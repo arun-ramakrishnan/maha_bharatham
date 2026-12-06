@@ -21,6 +21,9 @@ MODEL="$ROOT/models/bge-m3-q8_0.gguf"
 PORT=8734
 LOG="$ROOT/logs/bge-m3-server.log"
 JEMALLOC=/usr/lib/x86_64-linux-gnu/libjemalloc.so.2
+# Local venv python for the health probe (fall back to any python3).
+PY="$ROOT/.venv/bin/python3"
+[ -x "$PY" ] || PY=python3
 
 mkdir -p "$ROOT/logs"
 
@@ -35,7 +38,7 @@ health() {
         out=$(curl -s --max-time 45 http://127.0.0.1:$PORT/v1/embeddings \
             -H "Content-Type: application/json" \
             -d '{"input":["अग्निमीळे पुरोहितं"]}' || true)
-        code=$(echo "$out" | /home/arun/Research/findata-graph/.venv/bin/python3 -c "
+        code=$(echo "$out" | "$PY" -c "
 import json, sys
 try:
     d = json.load(sys.stdin)

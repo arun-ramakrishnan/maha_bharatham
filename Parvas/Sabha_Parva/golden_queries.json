@@ -1,0 +1,10 @@
+[
+  {"query": "Arjuna spares the architect Maya after rescuing him at Khāṇḍava", "expected": [[2,1,2]], "note": "opening: Maya spared"},
+  {"query": "Maya describes a wondrous hoard of precious gems beside Lake Bindusaras within the assembly hall", "expected": [[2,3,4]], "note": "crystal hall gems"},
+  {"query": "Nārada grew eager to behold the wondrous virtues of the assembly hall", "expected": [[2,11,5]], "note": "Kaccit-praśna praise"},
+  {"query": "Śiśupāla challenges Kṛṣṇa promising to cleave his limbs in battle", "expected": [[2,70,16]], "note": "defiance speech"},
+  {"query": "Kṛṣṇa severs Śiśupāla's head with his celestial discus in battle", "expected": [[2,70,50]], "note": "death verse"},
+  {"query": "Duryodhana mistakes a crystal-clear pool for solid ground and tumbles into the water", "expected": [[2,74,6]], "note": "crystal-floor fall"},
+  {"query": "Śakuni proposes challenging Yudhiṣṭhira to a gambling match to strip him of his kingdom", "expected": [[2,75,21]], "note": "dice plot"},
+  {"query": "Karṇa orders Duḥśāsana to strip Draupadī in the assembly", "expected": [[2,90,36]], "note": "disrobing command"}
+]

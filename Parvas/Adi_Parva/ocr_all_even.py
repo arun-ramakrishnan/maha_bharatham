@@ -7,7 +7,7 @@ sys.path.insert(0, BASE)
 from helpers.pdf.indra_engine import convert as indra_convert
 
 SRC = "/mnt/scratch/sync/Books/Sanskrit/MahaBharatha/Adi Parva/Adhyayas_1_260.pdf"
-OUTDIR = Path("/home/arun/Research/sanathanam/Adi_Parva/ocr_sanskrit")
+OUTDIR = Path("/home/arun/Research/sanathanam/Parvas/Adi_Parva/ocr_sanskrit")
 OUTDIR.mkdir(parents=True, exist_ok=True)
 
 # Even-numbered PDF pages carry Sanskrit (odd carry English). 4,523 pages total.

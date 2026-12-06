@@ -19,7 +19,7 @@ import duckdb
 import numpy as np
 import requests
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "helpers"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "helpers"))
 import parva_io  # noqa: E402
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"

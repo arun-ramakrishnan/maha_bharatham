@@ -2,20 +2,20 @@
 """Parva path conventions & shared IO for the sanathanam pipeline.
 
 Centralizes the per-parva paths (PDF, md pipeline, OCR slices, duckdb).
-The Adi parva lives at the historical location (Adi_Parva/…); new parvas
-follow the same layout.
+All parvas live under <ROOT>/Parvas/<Name>_Parva/.
 
 Conventions (parva number N, name e.g. "sabha"):
   PDF:       <SRC>/<Name> Parva/<file>.pdf        (source scan, outside repo)
   MD:        <PARVAS>/<Name>_Parva/pdf_pipeline/<md>
   OCR:       <PARVAS>/<Name>_Parva/ocr_sanskrit/even_*.txt
   DB:        <PARVAS>/<Name>_Parva/<short>.duckdb
-where <short> is the lowercased parva name (adi, sabha, vana, …).
+where <short> is the lowercased parva name (adi, sabha, vana, …) and
+<PARVAS> = <ROOT>/Parvas.
 """
 from pathlib import Path
 
 ROOT = Path("/home/arun/Research/sanathanam")
-PARVAS = ROOT / "Adi_Parva"  # legacy: Adi lives one level up; see parva_dir()
+PARVAS = ROOT / "Parvas"
 SRC_BOOKS = Path("/mnt/scratch/sync/Books/Sanskrit/MahaBharatha")
 
 # parva number → (dir name, short db name)
@@ -48,15 +48,12 @@ def parva_info(parva: int) -> tuple[str, Path, Path]:
             f"parva {parva} not registered in PARVA_MAP (helpers/parva_io.py)"
         )
     name, short = PARVA_MAP[parva]
-    if parva == 1:
-        parva_dir = PARVAS  # legacy Adi location
+    # names already end in "Parva" — don't double-append
+    stem = name.replace(" ", "_")
+    if stem.lower().endswith("_parva"):
+        parva_dir = PARVAS / stem
     else:
-        # names already end in "Parva" — don't double-append
-        stem = name.replace(" ", "_")
-        if stem.lower().endswith("_parva"):
-            parva_dir = ROOT / stem
-        else:
-            parva_dir = ROOT / f"{stem}_Parva"
+        parva_dir = PARVAS / f"{stem}_Parva"
     return short, parva_dir, parva_dir / f"{short}.duckdb"
 
 

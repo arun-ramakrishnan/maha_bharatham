@@ -4,6 +4,9 @@ How to add the next Mahābhārata parva to the sanathanam system. Written
 2026-12-06, after the Adi Parva pilot (see `PROJECT_MAP.md`, `ARCHITECTURE.md`).
 For the next agent session: follow this file top to bottom.
 
+> **Story rendering** (taking a shloka range → the detailed story-style
+> discussion) has its own procedure: `doc/procedures/story_render.md`.
+
 ## 0. Preflight — gather the source PDF
 
 - The source edition is the **bilingual Kumbhakonam (Southern) facing-page
@@ -20,7 +23,7 @@ For the next agent session: follow this file top to bottom.
   and short DB name (e.g. `2: ("Sabha Parva", "sabha")`).
 - Path conventions (implemented in `parva_io.py`):
   - dir: `<sanathanam>/<Name>_Parva/` (Adi is the historical exception at
-    `Adi_Parva/`)
+    `Parvas/Adi_Parva/`)
   - DB: `<dir>/<short>.duckdb`
   - md: `<dir>/pdf_pipeline/*.md`
   - OCR: `<dir>/ocr_sanskrit/even_*.txt`
@@ -62,7 +65,7 @@ For the next agent session: follow this file top to bottom.
 ## 3. Normalize verses → duckdb
 
 ```bash
-python3 Adi_Parva/normalize_verses.py --parva 2
+python3 Parvas/Adi_Parva/normalize_verses.py --parva 2
 ```
 
 - Reads the md, pulls `[2.A.V]`-style tags (parva number is now in the
@@ -76,7 +79,7 @@ python3 Adi_Parva/normalize_verses.py --parva 2
 ## 4. Attach Sanskrit from OCR
 
 ```bash
-python3 Adi_Parva/attach_sanskrit.py --parva 2
+python3 Parvas/Adi_Parva/attach_sanskrit.py --parva 2
 ```
 
 - Builds a page→adhyāya seed map from the md (`ADHYĀYA N **p**` → even page
@@ -85,10 +88,55 @@ python3 Adi_Parva/attach_sanskrit.py --parva 2
   rows remain missing after the 300-DPI pass, re-OCR those pages at 400 DPI
   (see `rerun_ocr_missing.py` pattern) and re-run attach — it only fills NULLs.
 
+## 4.5 Repair OCR marker-loss duplication in the `sanskrit` column
+
+Symptom: a verse row carries (a) a concatenated chunk spanning several ślokas
+(several `॥ N ॥` markers in one cell), (b) the same chunk copied verbatim
+across consecutive/nearby rows, or (c) a cell whose tail continues past its own
+marker into the next verse. Root cause: the page→verse splitter lost a verse-end
+marker and assigned the *rest of the page* to every subsequent row until the next
+marker, i.e. one chunk becomes N identical rows.
+
+Detection (run against `<parva>.duckdb`):
+
+```sql
+-- multi-marker cells (concatenation)
+SELECT adhyaya, verse, sanskrit FROM verses
+WHERE length(sanskrit) > 0 AND
+      regexp_count(sanskrit, '॥\s*[०-९]{3}\s*॥') > 1;
+-- exact duplicate chunks (same text sharing >1 row)
+SELECT sanskrit, count(*) FROM verses
+WHERE length(sanskrit) > 40 GROUP BY sanskrit HAVING count(*) > 1;
+```
+
+Repair, in order of preference:
+
+1. **Self-contained split** — if a duplicate group's chunk has exactly one
+   complete segment per member row, with the first segment's marker equal to the
+   first verse and the last segment's marker equal to the last verse, split the
+   chunk at `॥ N ॥` and assign segment *i* to verse *i* (2026-12-07: fixed 75
+   rows this way, ch.2/3).
+2. **OCR candidate restore** — for the rest, rebuild a per-chapter page window
+   (`even_*.txt`, chapter start/end pages) of all marker→text candidates, then
+   for each flagged row pick the first candidate for its verse number that
+   differs from the current (corrupt) cell. Sanity-check against the row's
+   `english` (e.g. v155 old "Rāma/Kṛṣṇa duo" vs English "dialogue of
+   Dharmarāja with Kṛṣṇā" → candidate was right). 2026-12-07: 14 rows fixed
+   this way (ch.2).
+3. **Do NOT blindly overwrite** — genuine repeated formula verses exist (e.g.
+   Parvasaṅgraha summary colophons repeat across parva entries); a candidate
+   that equals the current text is *not* a fix. Only touch flagged rows.
+
+Limitations (remaining as of 2026-12-07, ch.1–6): ~184 NULL/empty rows (lost
+markers, re-OCR at 400 DPI), ch.3 has ~11 missing/14 dup-groups where the
+needed verse appears on an **odd** page (OCR slices are even-pages only) — no
+auto-fix until odd-page slices exist. Always record a repair run in the
+Pipeline note of the affected render(s).
+
 ## 5. Embed
 
 ```bash
-python3 Adi_Parva/embed_verses.py --parva 2
+python3 Parvas/Adi_Parva/embed_verses.py --parva 2
 ```
 
 - Requires the serving leg: `helpers/llama_bge_servers.sh status` (bge-m3
@@ -99,7 +147,7 @@ python3 Adi_Parva/embed_verses.py --parva 2
 ## 6. Evaluate
 
 ```bash
-python3 Adi_Parva/eval_golden.py --parva 2 --golden <dir>/golden_queries.json
+python3 Parvas/Adi_Parva/eval_golden.py --parva 2 --golden <dir>/golden_queries.json
 ```
 
 - **Golden queries are per-parva and must be hand-verified anchors** — the

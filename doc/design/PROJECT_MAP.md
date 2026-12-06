@@ -24,7 +24,7 @@ work) and the path to scaling across the whole epic (>50K ślokas).
     that yields U+FFFD replacement chars via `pdftotext` and
     `pymupdf4llm` (see §3).
 
-### Extracted artifacts (all under `/home/arun/Research/sanathanam/Adi_Parva/`)
+### Extracted artifacts (all under `/home/arun/Research/sanathanam/Parvas/Adi_Parva/`)
 | File | Size | Meaning |
 |---|---|---|
 | `pdf_pipeline/Adhyayas_1_260.md` | 5.98 MB | full `pdf_conv_md.py` markdown, bilingual (Sanskrit even pages with U+FFFD garbage, English prose, apparatus) |

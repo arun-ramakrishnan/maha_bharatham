@@ -19,7 +19,7 @@ from pathlib import Path
 
 import duckdb
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "helpers"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "helpers"))
 import parva_io  # noqa: E402
 
 DEV = str.maketrans("०१२३४५६७८९", "0123456789")

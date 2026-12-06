@@ -30,6 +30,7 @@ HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 KEY_RE = re.compile(r"^(?:1\.)?(\d+)\.(\d+)$")
 
 _db_path = None
+PARVA = 1  # set from --parva in main(); used for display prefixes
 
 
 def db_connect():
@@ -80,7 +81,7 @@ def cmd_exact(key):
         db.close()
         return 1
     for a, v, vend, en, sk, bori in rows:
-        print(f"[1.{a}.{v}]" + (f"–{vend}" if vend != v else ""))
+        print(f"[{PARVA}.{a}.{v}]" + (f"–{vend}" if vend != v else ""))
         if bori:
             print(f"  BORI CE: {bori}")
         if en:
@@ -107,7 +108,7 @@ def cmd_semantic(q, k):
     ).fetchall()
     print(f"query: {q}  (backend=http :8734)\n")
     for adh, v, vend, en, sk, sim in rows:
-        print(f"[1.{adh}.{v}] sim={sim:.3f}")
+        print(f"[{PARVA}.{adh}.{v}] sim={sim:.3f}")
         if en:
             print("  EN:", " ".join(en.split())[:220])
         if sk:
@@ -118,7 +119,7 @@ def cmd_semantic(q, k):
 
 
 def main():
-    global _db_path
+    global _db_path, PARVA
     ap = argparse.ArgumentParser(description="sanathanam verse query front door")
     ap.add_argument("query", nargs="?", help="semantic query text")
     ap.add_argument("--exact", metavar="KEY", help="typed-key exact lookup (1.174.4)")
@@ -132,6 +133,7 @@ def main():
     except KeyError as e:
         print(f"error: {e}", file=sys.stderr)
         sys.exit(2)
+    PARVA = args.parva
 
     if args.status:
         sys.exit(cmd_status())

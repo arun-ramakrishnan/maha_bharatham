@@ -9,7 +9,7 @@ from pathlib import Path
 
 import duckdb
 
-ROOT = Path("/home/arun/Research/sanathanam/Adi_Parva")
+ROOT = Path("/home/arun/Research/sanathanam/Parvas/Adi_Parva")
 DB = ROOT / "adi.duckdb"
 
 KEY_RE = re.compile(r"^(?:1\.)?(\d+)\.(\d+)$")

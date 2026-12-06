@@ -40,7 +40,8 @@ __pycache__/
 *~
 .DS_Store
 
+# Server logs
+logs/
+
 # primary-extraction captures (regenerable from source PDF / chat share API)
-Adi_Parva/adi_parva_pdftotext.txt
-Adi_Parva/deepseek_share.json
-Adi_Parva/deepseek_transcript.md
+Parvas/Adi_Parva/adi_parva_pdftotext.txt

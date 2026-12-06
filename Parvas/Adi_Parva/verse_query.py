@@ -7,7 +7,7 @@ import duckdb
 import numpy as np
 import requests
 
-ROOT = Path("/home/arun/Research/sanathanam/Adi_Parva")
+ROOT = Path("/home/arun/Research/sanathanam/Parvas/Adi_Parva")
 DB = ROOT / "adi.duckdb"
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 

@@ -1,0 +1,228 @@
+# Procedure: Rendering a Shloka Range in the Detailed Story Style
+
+**Status:** live · **Owner:** agent sessions · **Last verified:** 2026-12-07
+
+This procedure lets any session take a parva + shloka range and produce the
+detailed, chapter-spanning story render this project uses for its Mahābhārata
+discussions (see `Parvas/Adi_Parva/stories/*.md` for exemplars).
+
+---
+
+## 1. Inputs
+
+- **Parva number** (`--parva N`; 1 = Adi, 2 = Sabha, … per
+  `helpers/parva_io.py` `PARVA_MAP`)
+- **Range** like `1.5.21-30` (adhyāya.verse–verse) or `1.4.11-1.5.10`
+  (cross-chapter). The user may say "next 10" — derive from the last
+  rendered range (covered below).
+
+## 2. Environment
+
+- Repo: `/home/arun/Research/sanathanam` (git, stgit-managed; DO NOT commit
+  or push unless explicitly asked)
+- Python: `.venv/bin/python3` (local venv; deps already installed)
+- Corpus DB per parva: `Parvas/<Name>_Parva/<short>.duckdb`
+  (e.g. `Parvas/Adi_Parva/adi.duckdb`)
+- Embedding server: `helpers/llama_bge_servers.sh status` (bge-m3 Q8_0 on
+  :8734) — start with `make bge-server` if down
+- Pipeline Makefile targets are PARVA-aware: `make query/exact/normalize/
+  attach/embed/eval PARVA=N`
+
+## 3. Locate the data (EXACT steps)
+
+### 3.1 Check what exists in the DB for the range
+
+```bash
+cd /home/arun/Research/sanathanam
+.venv/bin/python3 - <<'EOF'
+import sys; sys.path.insert(0,'helpers')
+import duckdb
+db=duckdb.connect("Parvas/<Name>_Parva/<short>.duckdb", read_only=True)
+# adhyaya A, verses a..b
+rows=db.execute("""
+  SELECT adhyaya, verse, verse_end, english, sanskrit, bori_ce, page
+  FROM verses WHERE adhyaya=? AND verse BETWEEN ? AND ? ORDER BY verse
+  """, [A, a, b]).fetchall()
+for r in rows: print(r)
+db.close()
+EOF
+```
+
+- If `sanskrit` is NULL for many rows: the attach step didn't cover them
+  (OCR marker loss). See §4.
+- If `sanskrit` of consecutive verses is **identical** (duplication
+  artifact): the OCR verse markers were lost on that page, and the attach
+  glued one verse's text onto neighbors. **Do not trust it** — re-extract
+  from the raw OCR page (§4.2).
+
+### 3.2 Find the md (English + apparatus) source
+
+The parsed md per parva:
+`Parvas/<Name>_Parva/pdf_pipeline/Adhyayas_*_*.md`
+
+Find the exact line numbers of the English verses:
+
+```bash
+grep -n "1.5.21\]\|1.5.22\]" Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md
+```
+
+Read the **full spread** from the first to the last verse line (about ±40
+lines): this contains the complete English translation (not truncated — the
+DB `english` column is the same text but may be truncated in display), the
+editorial "Spread" summaries, the BORI CE collation tables, and the
+variants. These apparatus notes are what make the analysis "detailed".
+
+### 3.3 Find the Sanskrit
+
+Raw OCR slices (per even/pdf page, Devanāgarī):
+`Parvas/Adi_Parva/ocr_sanskrit/even_XXXX-YYYY.txt`
+
+Page→adhyāya seeds: the md has `ADHYĀYA N **p**` headers (English page p;
+Sanskrit page = p-1). To find which even page carries a chapter/verse:
+
+```bash
+grep -n "ADHYĀYA 6 \*\*" Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md
+# → e.g. "... ADHYĀYA 6 **395**" ⇒ Sanskrit page 394 ( = 395-1)
+```
+
+Then extract that page from the OCR slice:
+
+```bash
+awk '/PDF page 394/,/PDF page 396/' Parvas/Adi_Parva/ocr_sanskrit/even_0390-0400.txt
+```
+
+(Use a slice file containing the page; if not present find the right range
+file.) Chapter titles and BORI CE placards are also there.
+
+## 4. Handling gaps / OCR artifacts
+
+### 4.1 Missing Sanskrit
+Rerun OCR at higher DPI (300 standard, targeted 400) on the affected even
+pages (see `doc/procedures/parva_parse.md` §OCR DPI), then
+`make attach PARVA=N`. Or fix rows individually from the raw OCR page text.
+
+### 4.2 Duplicate Sanskrit (marker loss)
+- Identify: SELECT — compare `sanskrit` of adjacent verses.
+- Fix: pull the real text from the raw OCR page (§3.3) and UPDATE the row:
+
+```bash
+.venv/bin/python3 - <<'EOF'
+import sys; sys.path.insert(0,'helpers')
+import duckdb
+db=duckdb.connect("Parvas/Adi_Parva/adi.duckdb")
+db.execute("UPDATE verses SET sanskrit=? WHERE adhyaya=? AND verse=?",
+           ["<devanagari text>", A, v])
+db.close()
+EOF
+```
+
+## 5. Embedding retrieval (for analysis + cross-references)
+
+Embeddings are used to *enrich the analysis* (thematic links, echoes
+elsewhere in the epic), not as the source of verse text.
+
+```bash
+# semantic top-k (default parva=1)
+.venv/bin/python3 helpers/sana_query.py "agney rasa, curse, truth vs falsehood" --parva 1 --topk 5
+# exact typed-key lookup
+.venv/bin/python3 helpers/sana_query.py --exact 1.6.12 --parva 1
+```
+
+- Cross-reference hits that matter (e.g. the later payoff of a promise,
+  the same lineage elsewhere) are quoted inside the Analysis/Story Analysis.
+- The user may ask for "skip the embedding cross ref display" — then use
+  embeddings only for the analysis body, don't print a table.
+
+## 6. Output format
+
+Produce a markdown file and — per user preference — also render inline in
+chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
+(e.g. `Parvas/Adi_Parva/stories/pauloma_1_5_21-30.md`).
+
+### Structure (from the exemplars)
+
+1. **Title + header block**: source edition (Kumbhakonam/Southern recension),
+   Adhyāya number & upaparva name, verse range, Sanskrit source (OCR page
+   numbers), BORI CE mapping line.
+2. **Per-verse sections** (one per verse, in order):
+   - Heading: `## 1.5.21 — short epithet`
+   - **Devanāgarī blockquote** (the full shloka, Devanāgarī only — never
+     romanized/transliterated, per user rule)
+   - **Translation** (full English, from the md, never truncated)
+   - **Plain-language "What happens"** — 1–2 sentences telling the literal
+     action in simple words, before any analysis. This anchors the reader.
+   - **Word-by-word unpacking** — the key Sanskrit terms, each glossed
+     inline (e.g. *hṛcchaya* = "heart-born desire", a name of Kāma;
+     *vicetāḥ* = "bereft of reason"). Show how compounds break down and
+     what they *mean* rather than just transliterate.
+   - **Imagery, sound & craft** — similes, metaphors, alliteration, the
+     meter's feel, how the verse is built (suspension across breaks,
+     participles, echoed words). Make the poetry visible.
+   - **The human moment** — the emotional/psychological layer: what the
+     characters feel, why it matters, the stakes.
+   - **Significance** — what this means for the story/epic, with
+     recension/apparatus notes where relevant.
+3. **Storyline** (right after the header, before the first verse): a
+   continuous prose thread that connects the scenes — what led here, what
+   happens in this block, what comes next. The blocks read like play
+   cut-scenes; the storyline restores the connective tissue between them
+   (refer to neighbor parvas in brackets, e.g. [Pauṣyaparva]).
+4. **Story Analysis** at the end — a *cogent story paragraph*, not a
+   structural breakdown:
+   - Open with a one-line thesis (what this block *is*).
+   - Then write continuous narrative prose — 2–4 substantial paragraphs —
+     that RETELS the block as a flowing story: what happens, what the
+     characters feel and intend, the tensions, the ironies, the stakes,
+     all woven into the narrative line rather than listed as bullets.
+     The insights (psychology, craft, thematic echoes) live *inside* the
+     prose, not in separate labeled sections.
+   - End with "what comes next" (the hook), still in prose or as a short
+     closing sentence.
+   - Short labeled notes (recension, embedding echoes) may follow AFTER
+     the narrative as compact footnotes, not as the main body.
+4. **Pipeline note**: any OCR fixes applied, BORI CE mapping notes.
+
+### Hard rules (user-set)
+- Native Sanskrit terms only (purohita, upādhyāya, ṛṣi, brāhmaṇa, yajña,
+  satra …) — never English calques like "chaplain".
+- Devanāgarī-only quotes (no IAST).
+- Full-shloka blockquotes (never key-word snippets).
+- Information in the render must trace to the md/OCR/DB; embeddings are
+  only for echo/linkage, never as a source of claims.
+- Every Sanskrit term that appears in the analysis gets a gloss the first
+  time — never assume the reader knows it.
+- Headers and bold lead-ins carry the structure; prose stays readable aloud
+  (short sentences, no pile-up of parentheticals).
+- Each per-verse heading carries the parva name in brackets, e.g.
+  `## 1.5.11 — The portrait of the ideal sage [Paulomaparva]` — so the
+  reader never loses which parva they are in.
+
+## 7. "Next 10" workflow
+
+- Track the last rendered range (name of the last story file).
+- Query the DB for the max verse of the current adhyāya; if the chapter
+  ends before the requested range (`SELECT MAX(verse) FROM verses WHERE
+  adhyaya=?`), either stop at the chapter end or bridge into the next
+  adhyāya as a natural story unit and say so explicitly (e.g. "1.5.31–36"
+  because ch.5 has 36 verses).
+- Don't silently cross into a new chapter: call it out in the title.
+
+## 8. Checklist before finishing
+- [ ] Every verse in the range has a Devanāgarī blockquote from the raw OCR
+      page (not DB copies that show duplication).
+- [ ] English translation comes from the md spread (full), not truncated DB
+      display.
+- [ ] BORI CE mapping / KM-only † markers noted where present.
+- [ ] Story Analysis synthesizes the whole set, not verse-by-verse echo.
+- [ ] File saved under `stories/`; if the user asked for it, also rendered
+      in chat.
+- [ ] No commits/pushes (user owns stgit).
+
+## 9. Cross-references
+- `doc/design/ARCHITECTURE.md` — data model & pipeline
+- `doc/design/PROJECT_MAP.md` — scaling plan
+- `doc/procedures/parva_parse.md` — ingestion/OCR runbook (DPI standards)
+- `helpers/parva_io.py` — path conventions, PARVA_MAP
+- `helpers/sana_query.py` — semantic/exact query CLI
+- Exemplar story files: `Parvas/Adi_Parva/stories/pauloma_1_6_1-10.md`,
+  `.../poushya_1_3_181-185.md`

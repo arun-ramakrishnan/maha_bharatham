@@ -21,8 +21,10 @@ import duckdb
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parva_io  # noqa: E402
 
-ATTACH = Path("/home/arun/Research/sanathanam/Adi_Parva/attach_sanskrit.py")
-EMBED = Path("/home/arun/Research/sanathanam/Adi_Parva/embed_verses.py")
+# Scripts live in the per-parva directory (Parvas/<Name>_Parva/).
+def _scripts(parva):
+    _, pdir, _ = parva_io.parva_info(parva)
+    return pdir / "attach_sanskrit.py", pdir / "embed_verses.py"
 
 DB = None
 
@@ -90,16 +92,18 @@ def main():
             print("wait for the background embed to finish, then retry")
             sys.exit(1)
 
+    attach_script, embed_script = _scripts(args.parva)
+
     if sk_missing:
         print("── attach_sanskrit.py ──")
         subprocess.run(
-            [sys.executable, str(ATTACH), "--parva", str(args.parva)], check=True
+            [sys.executable, str(attach_script), "--parva", str(args.parva)], check=True
         )
 
     if emb_missing:
         print("── embed_verses.py ──")
         subprocess.run(
-            [sys.executable, str(EMBED), "--parva", str(args.parva)], check=True
+            [sys.executable, str(embed_script), "--parva", str(args.parva)], check=True
         )
 
     db = db_connect(ro=True)

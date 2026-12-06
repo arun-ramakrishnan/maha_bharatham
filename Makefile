@@ -1,12 +1,16 @@
-PY = /home/arun/Research/findata-graph/.venv/bin/python3
+PY = .venv/bin/python3
 H = helpers
 PARVA ?= 1
+# Pipeline scripts are shared: they live in the Adi parva directory and take
+# --parva N to route to any parva's data dir (parva_info()). This resolves to
+# the script dir, not the DATA dir (which may lack copies of the scripts).
+SCRIPTS_DIR = $(shell $(PY) -c 'import sys; sys.path.insert(0,"helpers"); from parva_io import parva_info; print(parva_info(1)[1])')
 
 .PHONY: help bge-server bge-status bge-stop query exact fresh-check fresh-apply \
         normalize attach embed eval
 
 help:
-	@echo "sanathanam tooling (independent of findata-graph):"
+	@echo "sanathanam tooling (uses .venv, local to this repo):"
 	@echo "  PARVA=N (default 1) selects the parva for query/exact/fresh/normalize/attach/embed/eval"
 	@echo ""
 	@echo "  make bge-server    Start bge-m3 Q8_0 llama-server leg (:8734)"
@@ -37,16 +41,16 @@ exact:
 	$(PY) $(H)/sana_query.py --parva $(PARVA) --exact $(K)
 
 normalize:
-	$(PY) Adi_Parva/normalize_verses.py --parva $(PARVA)
+	$(PY) $(SCRIPTS_DIR)/normalize_verses.py --parva $(PARVA)
 
 attach:
-	$(PY) Adi_Parva/attach_sanskrit.py --parva $(PARVA)
+	$(PY) $(SCRIPTS_DIR)/attach_sanskrit.py --parva $(PARVA)
 
 embed:
-	$(PY) Adi_Parva/embed_verses.py --parva $(PARVA)
+	$(PY) $(SCRIPTS_DIR)/embed_verses.py --parva $(PARVA)
 
 eval:
-	$(PY) Adi_Parva/eval_golden.py --parva $(PARVA)
+	$(PY) $(SCRIPTS_DIR)/eval_golden.py --parva $(PARVA)
 
 fresh-check:
 	$(PY) $(H)/sana_fresh.py --check --parva $(PARVA)

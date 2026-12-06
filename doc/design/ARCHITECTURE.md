@@ -5,7 +5,9 @@ built (storage, embedding, serving, querying, refresh) so future sessions and
 the >50K-śloka scale-out (PROJECT_MAP.md §4) have one source of truth.
 
 Companion docs: `PROJECT_MAP.md` (sources, numbering/naming model, PDF
-pipeline, scaling plan, worked example).
+pipeline, scaling plan, worked example); `doc/procedures/parva_parse.md`
+(ingest runbook); `doc/procedures/story_render.md` (shloka-range → story
+rendering runbook).
 
 ---
 
@@ -13,19 +15,19 @@ pipeline, scaling plan, worked example).
 
 | Component | Path | Role |
 |---|---|---|
-| verses database | `Adi_Parva/adi.duckdb` | single corpus store (duckdb, single-writer) |
-| normalize | `Adi_Parva/normalize_verses.py` | md → `verses` table (10,961 rows) |
-| sanskrit attach | `Adi_Parva/attach_sanskrit.py` | OCR slices → `verses.sanskritkrit` |
-| embed | `Adi_Parva/embed_verses.py` | bge-m3 vecs → `verses.embedding` (backend switch) |
-| exact fetch | `Adi_Parva/verse_fetch.py` | typed-key exact lookup (pilot-era) |
-| semantic query | `Adi_Parva/verse_query.py` | cosine top-k (pilot-era) |
-| golden eval | `Adi_Parva/eval_golden.py` | MRR@10 over 14 golden queries |
+| verses database | `Parvas/Adi_Parva/adi.duckdb` | single corpus store (duckdb, single-writer) |
+| normalize | `Parvas/Adi_Parva/normalize_verses.py` | md → `verses` table (10,961 rows) |
+| sanskrit attach | `Parvas/Adi_Parva/attach_sanskrit.py` | OCR slices → `verses.sanskritkrit` |
+| embed | `Parvas/Adi_Parva/embed_verses.py` | bge-m3 vecs → `verses.embedding` (backend switch) |
+| exact fetch | `Parvas/Adi_Parva/verse_fetch.py` | typed-key exact lookup (pilot-era) |
+| semantic query | `Parvas/Adi_Parva/verse_query.py` | cosine top-k (pilot-era) |
+| golden eval | `Parvas/Adi_Parva/eval_golden.py` | MRR@10 over 14 golden queries |
 | server manager | `helpers/llama_bge_servers.sh` | start/stop/restart/status for :8734 leg |
 | query front door | `helpers/sana_query.py` | unified exact+semantic+status CLI |
 | refresh | `helpers/sana_fresh.py` | check/apply drift (search-fresh equivalent) |
 | glue | `Makefile` | targets for all of the above |
 | bge-m3 Q8_0 model | `models/bge-m3-q8_0.gguf` | 634.6 MB, 1024-d, served on :8734 |
-| ocr slices | `Adi_Parva/ocr_sanskrit/even_*.txt` | full 2,260 even-page Indra OCR output |
+| ocr slices | `Parvas/Adi_Parva/ocr_sanskrit/even_*.txt` | full 2,260 even-page Indra OCR output |
 
 ## 2. Storage schema (`verses`, adi.duckdb)
 

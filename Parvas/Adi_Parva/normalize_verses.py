@@ -18,7 +18,7 @@ from pathlib import Path
 
 import duckdb
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "helpers"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "helpers"))
 import parva_io  # noqa: E402
 
 # [P.A.V] or [P.A.V–W] or [P.A.V-W] or †-marked, P = parva number
