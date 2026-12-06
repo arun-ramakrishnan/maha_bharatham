@@ -1,0 +1,41 @@
+# ---- derived / heavy artifacts (regenerable from source PDFs) ----
+
+# Model weights (GGUF, ONNX) — not code; re-obtainable
+models/
+*.gguf
+*.onnx
+*.onnx_data
+
+# DuckDB corpus stores (build from md via normalize_verses.py)
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+
+# OCR slices (regenerate via ocr_all_even.py / indra)
+**/ocr_sanskrit/
+
+# pdf_pipeline derived outputs (md/json/verify/images)
+**/pdf_pipeline/
+
+# temp pipeline scratch
+**/scratch/
+
+# source copies of PDFs live outside the repo (/mnt/scratch/...)
+*.pdf
+
+# ---- env / editor / OS ----
+.env
+.envrc
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

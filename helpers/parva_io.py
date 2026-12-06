@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Parva path conventions & shared IO for the sanathanam pipeline.
+
+Centralizes the per-parva paths (PDF, md pipeline, OCR slices, duckdb).
+The Adi parva lives at the historical location (Adi_Parva/…); new parvas
+follow the same layout.
+
+Conventions (parva number N, name e.g. "sabha"):
+  PDF:       <SRC>/<Name> Parva/<file>.pdf        (source scan, outside repo)
+  MD:        <PARVAS>/<Name>_Parva/pdf_pipeline/<md>
+  OCR:       <PARVAS>/<Name>_Parva/ocr_sanskrit/even_*.txt
+  DB:        <PARVAS>/<Name>_Parva/<short>.duckdb
+where <short> is the lowercased parva name (adi, sabha, vana, …).
+"""
+from pathlib import Path
+
+ROOT = Path("/home/arun/Research/sanathanam")
+PARVAS = ROOT / "Adi_Parva"  # legacy: Adi lives one level up; see parva_dir()
+SRC_BOOKS = Path("/mnt/scratch/sync/Books/Sanskrit/MahaBharatha")
+
+# parva number → (dir name, short db name)
+PARVA_MAP = {
+    1: ("Adi Parva", "adi"),
+    2: ("Sabha Parva", "sabha"),
+    # 3: ("Vana Parva", "vana"),
+    # 4: ("Virata Parva", "virata"),
+    # 5: ("Udyoga Parva", "udyoga"),
+    # 6: ("Bhishma Parva", "bhishma"),
+    # 7: ("Drona Parva", "drona"),
+    # 8: ("Karna Parva", "karna"),
+    # 9: ("Shalya Parva", "shalya"),
+    # 10: ("Sauptika Parva", "sauptika"),
+    # 11: ("Stri Parva", "stri"),
+    # 12: ("Shanti Parva", "shanti"),
+    # 13: ("Anushasana Parva", "anushasana"),
+    # 14: ("Ashvamedhika Parva", "ashvamedhika"),
+    # 15: ("Ashramavasika Parva", "ashramavasika"),
+    # 16: ("Mausala Parva", "mausala"),
+    # 17: ("Mahaprasthanika Parva", "mahaprasthanika"),
+    # 18: ("Svargarohana Parva", "svargarohana"),
+}
+
+
+def parva_info(parva: int) -> tuple[str, Path, Path]:
+    """Return (short_name, parva_dir, db_path) for a parva number."""
+    if parva not in PARVA_MAP:
+        raise KeyError(
+            f"parva {parva} not registered in PARVA_MAP (helpers/parva_io.py)"
+        )
+    name, short = PARVA_MAP[parva]
+    if parva == 1:
+        parva_dir = PARVAS  # legacy Adi location
+    else:
+        # names already end in "Parva" — don't double-append
+        stem = name.replace(" ", "_")
+        if stem.lower().endswith("_parva"):
+            parva_dir = ROOT / stem
+        else:
+            parva_dir = ROOT / f"{stem}_Parva"
+    return short, parva_dir, parva_dir / f"{short}.duckdb"
+
+
+def md_path(parva: int, parva_dir: Path | None = None):
+    """Path to the pdf_pipeline markdown for a parva."""
+    short, pdir, _ = parva_info(parva)
+    pdir = parva_dir or pdir
+    mds = sorted((pdir / "pdf_pipeline").glob("*.md"))
+    if not mds:
+        raise FileNotFoundError(f"no md found under {pdir / 'pdf_pipeline'}")
+    return mds[0]
+
+
+def ocr_dir(parva: int, parva_dir: Path | None = None):
+    """Path to the OCR slice directory for a parva."""
+    _, pdir, _ = parva_info(parva)
+    return (parva_dir or pdir) / "ocr_sanskrit"
+
+
+def find_pdf(parva: int):
+    """Locate the source PDF under SRC_BOOKS for a parva (first match)."""
+    entry = PARVA_MAP.get(parva)
+    if not entry:
+        return None
+    name, _ = entry
+    folder = SRC_BOOKS / name
+    if not folder.exists():
+        return None
+    pdfs = sorted(folder.glob("*.pdf"))
+    return pdfs[0] if pdfs else None

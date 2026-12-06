@@ -1,0 +1,16 @@
+[
+  {"query": "a king must be secured first before a wife or wealth", "expected": [[1,174,25]], "note": "Brahamana maxim on kingship"},
+  {"query": "the self is greater than the family in calamity", "expected": [[1,172,37],[1,172,38],[1,172,39]], "note": "wife's dharma argument"},
+  {"query": "Bhima catches a hurled tree with one hand while eating with the other", "expected": [[1,177,40]], "note": "Baka battle"},
+  {"query": "each household supplies one human being and food to the demon by turns", "expected": [[1,174,20],[1,174,17],[1,174,13]], "note": "pact with Baka"},
+  {"query": "a daughter is a source of sorrow and should be given in marriage", "expected": [[1,173,11],[1,173,3]], "note": "daughter's plea"},
+  {"query": "the Pāṇḍavas disguised as ascetics begged for alms in Ekacakrā", "expected": [[1,171,5],[1,171,4],[1,171,10]], "note": "mendicancy"},
+  {"query": "no one performs only good or only evil deeds; both fruits are reaped", "expected": [[1,170,12],[1,170,13]], "note": "Vyasa karma doctrine"},
+  {"query": "a serpent sighs like a stricken elephant in grief", "expected": [[1,1,246],[1,1,244]], "note": "Dhṛtarāṣṭra swoon"},
+  {"query": "protect yourself even at the cost of wife and wealth", "expected": [[1,172,35],[1,172,34]], "note": "wife's rule"},
+  {"query": "the little boy promises to kill the demon with a blade of grass", "expected": [[1,173,24],[1,173,23]], "note": "son's blade"},
+  {"query": "Baka the man-eating demon dwells near the river Yamunā in a cave", "expected": [[1,174,4],[1,174,5]], "note": "Baka intro"},
+  {"query": "Kuntī says one of her five sons will carry the tribute and deliver you", "expected": [[1,175,3]], "note": "Kuntī's offer"},
+  {"query": "Yudhiṣṭhira protests that a mother must not abandon her son", "expected": [[1,176,8],[1,176,9]], "note": "Yudhiṣṭhira alarm"},
+  {"query": "Bhīma ate the cartload of food and then slew Baka crushing his spine", "expected": [[1,177,85],[1,177,86],[1,177,41]], "note": "slaying"}
+]
