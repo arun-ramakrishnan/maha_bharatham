@@ -43,9 +43,9 @@ For the next agent session: follow this file top to bottom.
 - Full even-page OCR: `ocr_all_even.py` (batch, resumable 8-page chunks) →
   `ocr_sanskrit/even_*.txt`.
 
-### OCR DPI — use 300 (or 400 for stragglers), NOT 200
+### OCR DPI — use 300 (targeted 400 for stragglers), NOT 200/500+
 
-- `helpers/pdf/indra_engine.py` defaults to `DPI = 200.0`.
+- `helpers/pdf/indra_engine.py` defaults to `DPI = 200.0` — **raise it**.
 - **Finding (2026-12-06, conclusive):** Indra @200 DPI loses verse-end
   markers (`॥ ११४ ॥` etc.) on some pages — the glyphs are too small.
   Run A/B on pages 48/86/162:
@@ -55,6 +55,9 @@ For the next agent session: follow this file top to bottom.
 - **Standard: 300 DPI for the full even-page pass.** If 300 leaves
   unrecovered rows, do a targeted 400 DPI pass on only those pages (union the
   results; the attach is idempotent and fills only NULLs). Never go to 500+.
+- Measured yield on Adi (401 missing rows): 300-DPI pass recovered ~175
+  rows; targeted 400 recovered ~31 more; the residual ~195 rows are
+  garbled-marker losses — accept as a documented gap (~98% coverage).
 
 ## 3. Normalize verses → duckdb
 

@@ -120,15 +120,35 @@ backend to validate retrieval quality in that space.
 - Embed transactions checkpoint per 10K rows (duckdb autocommits each
   `executemany`; explicit COMMIT errors, so none is issued).
 
-## 9. Known data-quality gap — 401 rows missing Sanskrit
+## 9. Known data-quality gap — 195 rows missing Sanskrit (final)
 
-`attach_sanskrit.py` matched 10,560/10,961 rows. The 401 missing rows span
-200 adhyāyas (worst: ch. 2 ×17, ch. 3 ×16, ch. 107 ×11, ch. 68 ×10).
-Root cause: **OCR verse-mark loss** — the OCR slice text is missing the
-`॥ n ॥` marker or has it garbled (e.g. page 48 marks `[115, 152, 113,
-154]`; page 86 jumps `206…209 → 250`), so the attach can't locate those
-verses. The Sanskrit text itself exists in the OCR; only the marker was
-lost. Fix options: repair markers via adjacent-verse interpolation or a
-second Indra OCR pass over the affected pages (mostly early chapters 1–3
-and scattered later ones); or fuzzy-match OCR lines against the English
-translation to attach by content.
+`attach_sanskrit.py` matched **10,766/10,961 rows (98.2%)**. The 195
+missing rows span ~100 adhyāyas (worst: ch. 1 ×3, ch. 2 ×11, ch. 3 ×11,
+then scattered singles). Root cause: **OCR verse-mark loss** — the marker
+`॥ n ॥` is garbled or absent in the OCR text (e.g. the 200-DPI run lost
+114 on page 48; 210 on page 86), so the attach can't locate those verses.
+The Sanskrit text itself exists; only the marker is lost.
+
+Recovery campaign (2026-12-06, conclusive):
+- 300-DPI re-OCR over 360 affected pages: 401 → 226 missing (filling
+  1,753 marker-lines).
+- 400-DPI targeted pass over the remaining 220 pages: 226 → 195 (only
+  ~31 net recoveries — the residue is stubborn, likely garbled rather than
+  small glyphs).
+- 500-DPI is *worse* (loses markers again — verified on page 48), so DPI
+  escalation has hit its ceiling.
+
+Decision: the 195 rows are a **documented, accepted gap** (user, m01635).
+Sanskrit coverage 98.2%. Future options if ever needed: fuzzy content-match
+against the English translation, or TeleOCR on the specific pages (slower,
+parked-loop risk).
+
+## 10. OCR DPI standard (finalized 2026-12-06)
+
+- **Indra OCR at 300 DPI is the default** for even-page Sanskrit passes.
+- A **targeted 400-DPI follow-up** on pages that still miss markers after
+  the 300 pass is worth ~30 more rows and is cheap; the batch scripts
+  (`rerun_ocr_missing.py` pattern) make it idempotent.
+- Never use 500+ DPI (regression). 200 DPI (Indra default) is insufficient
+  for verse-marker fidelity.
+- Worst the pipeline / `parva_parse.md` §2 already encode this.
