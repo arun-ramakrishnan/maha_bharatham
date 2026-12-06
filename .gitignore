@@ -39,3 +39,8 @@ __pycache__/
 *.swo
 *~
 .DS_Store
+
+# primary-extraction captures (regenerable from source PDF / chat share API)
+Adi_Parva/adi_parva_pdftotext.txt
+Adi_Parva/deepseek_share.json
+Adi_Parva/deepseek_transcript.md
