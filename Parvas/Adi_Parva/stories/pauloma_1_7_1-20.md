@@ -1,5 +1,5 @@
 # Paulomaparva — 1.7.1–20 (Agni's Answer, the Withdrawal, the World Without Fire)
-> **Chain:** [« 1.6.1–14](pauloma_1_6_1-14.md) · **1.7.1–20** · thread: Paulomaparva
+> **Chain:** [« 1.6.1–14](pauloma_1_6_1-14.md) · **1.7.1–20** · [1.7.21–31 »](pauloma_1_7_21-31.md) · thread: Paulomaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 7 — क्रोधेनाग्नेरात्मोपसंहारः ब्रह्मणः सान्त्वनं च ("Agni's self-withdrawal in wrath and Brahmā's conciliation"), verses 1–20.
 > **Sanskrit:** Indra OCR, pages 400 / 402 / 404 / 406.

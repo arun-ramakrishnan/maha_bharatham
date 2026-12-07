@@ -1,5 +1,5 @@
 # Paulomaparva — 1.6.1–14 (Cyavana's Birth, the Demon's Destruction, the River of Tears, the Curse)
-> **Chain:** [« 1.5.21–36](pauloma_1_5_21-36.md) · **1.6.1–14** · thread: Paulomaparva
+> **Chain:** [« 1.5.21–36](pauloma_1_5_21-36.md) · **1.6.1–14** · [1.7.1–20 »](pauloma_1_7_1-20.md) · thread: Paulomaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 6 (Cyavanotpattiḥ / Rakṣovināśaḥ / Agner Bhṛguśāpaśca), verses 1–14.
 > **Sanskrit:** Indra OCR, pages 394/396/398.
@@ -262,8 +262,8 @@ The irony is the entire point. Agni's truthfulness — the virtue that the demon
 **Embedding-confirmed resonances:**
 
 - 1.6.10 (sim 0.789) — the question that this block answers: "By whom were you disclosed to that Rākṣasa desirous of abducting you?"
-- 1.7.31 (sim 0.848) — "Thus did the Blessed Lord Agni receive that curse from Bhṛgu of old" — the curse confirmed.
-- 1.7.18 (sim 0.827) — "Agni has been cursed by Bhṛgu on a certain occasion…" — the gods' intervention and the boon.
+- 1.7.31 (sim 0.825) — "Thus did the Blessed Lord Agni receive that curse from Bhṛgu of old" — the curse confirmed.
+- 1.7.18 (sim 0.783) — "Agni has been cursed by Bhṛgu on a certain occasion…" — the gods' intervention and the boon.
 
 ---
 

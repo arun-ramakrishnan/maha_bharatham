@@ -84,10 +84,31 @@ Recension note / Embedding-confirmed resonances).
 | Range | Status | File |
 |---|---|---|
 | 1.7.1–20 | ✅ | pauloma_1_7_1-20.md |
-| 1.7.21–31 | ⏳ | pauloma_1_7_21-31.md |
+| 1.7.21–31 | ✅ | pauloma_1_7_21-31.md |
 
-## Adhyay 8 Paulomaparva — story of Ruru, betrothal to Pramadvarā (1–27)
+## Adhyay 8 Paulomaparva — story of Ruru, betrothal to Pramadvarā & serpent bite (1–27)
 | Range | Status | File |
 |---|---|---|
-| 1.8.1–20 | ⏳ | pauloma_1_8_1-20.md |
-| 1.8.21–27 | ⏳ | pauloma_1_8_21-27.md |
+| 1.8.1–20 | ✅ | pauloma_1_8_1-20.md |
+| 1.8.21–27 | ✅ | pauloma_1_8_21-27.md |
+
+## Adhyay 9 Paulomaparva — Ruru's grief, the half-life bargain & the resurrection (1–29)
+| Range | Status | File |
+|---|---|---|
+| 1.9.1–20 | ✅ | pauloma_1_9_1-20.md |
+| 1.9.21–29 | ✅ | pauloma_1_9_21-29.md |
+
+## Adhyay 10 Paulomaparva — Ruru confronts the ḍuṇḍubha; the curse question (1–8)
+| Range | Status | File |
+|---|---|---|
+| 1.10.1–8 | ⏳ | pauloma_1_10_1-8.md |
+
+## Adhyay 11 Paulomaparva — the ḍuṇḍubha's tale: Khagama, the curse & serpent birth (1–19)
+| Range | Status | File |
+|---|---|---|
+| 1.11.1–19 | ⏳ | pauloma_1_11_1-19.md |
+
+## Adhyay 12 Paulomaparva — Ruru asks of Janamejaya; bridge to the snake sacrifice (1–9)
+| Range | Status | File |
+|---|---|---|
+| 1.12.1–9 | ⏳ | pauloma_1_12_1-9.md |
