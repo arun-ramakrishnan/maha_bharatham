@@ -159,7 +159,7 @@ def _sana_chunk_leg(con, qvs, pfilter, ncut):
 
 
 def search_sana(qvs, q, db, topk, exact, parva=None, rrf=True, aliases=True,
-                chunks=True, label="sana"):
+                chunks=True, wlex=2.0, label="sana"):
     """Search the unified verse store (parva-scoped or full)."""
     hits = []
     if not leg_exists(db):
@@ -228,9 +228,10 @@ def search_sana(qvs, q, db, topk, exact, parva=None, rrf=True, aliases=True,
                     if ck:
                         legs.append([rowkey_by_idx[kx] for kx in ck if kx in rowkey_by_idx])
                 fused = {}
-                for leg in legs:
+                for li, leg in enumerate(legs):
+                    w = wlex if li == 1 else 1.0  # legs[1] is the lexical leg
                     for rank, i in enumerate(leg):
-                        fused[i] = fused.get(i, 0.0) + 1.0 / (60 + rank + 1)
+                        fused[i] = fused.get(i, 0.0) + w / (60 + rank + 1)
                 top_idx = [
                     i for i, _s in sorted(fused.items(), key=lambda kv: (-kv[1], kv[0]))[:topk]
                 ]
@@ -458,6 +459,8 @@ def main():
                     help="canonical-name query expansion (sana; default on)")
     ap.add_argument("--chunks", action=argparse.BooleanOptionalAction, default=True,
                     help="chunk-level leg when shloka_chunks is populated (sana; default on)")
+    ap.add_argument("--wlex", type=float, default=2.0,
+                    help="sana lexical-leg RRF weight (default 2.0; 1.0 = equal vote)")
     ap.add_argument("--fuse", action="store_true", help="cross-leg RRF: one ranked list over all legs (k=60)")
     args = ap.parse_args()
 
@@ -530,7 +533,7 @@ def main():
             hits = search_sana(
                 qvs, args.query, db, args.topk, args.exact,
                 parva=args.parva, rrf=args.rrf, aliases=args.aliases,
-                chunks=args.chunks, label=label,
+                chunks=args.chunks, wlex=args.wlex, label=label,
             )
         all_hits.extend(hits)
 

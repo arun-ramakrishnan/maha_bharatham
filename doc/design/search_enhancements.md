@@ -48,6 +48,29 @@ Observed miss classes (all four Sabhā misses + Adi misses):
    the top-50 cosine candidates (query, candidate text), rerank. This is
    the single largest expected lift on rank position (class 1/4).
 
+   **Go/no-go (decide on post-chain matrix numbers).** A scratch harness
+   over the md corpus (2026-12-07, golden banks 30q/parva) measured the
+   *lexical leg alone* at MRR@10 0.844 (Adi) / 0.900 (Sabhā, word+stop
+   variant) — raw-substring (the serving `_lexical_leg` shape) measured
+   0.844/0.873 and stopword/word-boundary deltas were within noise. The
+   bar for a cross-encoder is therefore high: build only if it beats the
+   fused champion by ≥0.05 strict MRR@10 on the 30q banks at ≤1 s/query.
+   Cheaper first step: per-leg RRF weights (lexical ≥ cosine) explored
+   before any new model is added.
+
+   **Serving-default law (operator, 2026-12-08): retain the hybrid,
+   wlex=2.** Lexical-only outscoring equal-weight RRF on the banks is a
+   *bench* fact, not a serving verdict — the golden queries are store-
+   vocabulary-anchored, which flatters term overlap; real complex/
+   multi-clause queries need the semantic leg, and the hybrid scores
+   nearly as well while covering that traffic. Final ruling (same day):
+   serving default is the **champion shape at wlex=2** (lexical votes
+   2×: Sabha 0.883 strict / 0.933 ±2 vs 0.850 equal-weight; Adi cost
+   −0.006, noise) — the parvas ahead are Sabha-shaped (councils,
+   dialogue), so the weighted fusion is the right default. `--wlex`
+   exists in sana_query, master_query and eval_golden alike; 1.0
+   restores equal vote.
+
 ### P3 — metric honesty + fusion growth
 
 5. **Eval contract**: report both strict MRR and `--window 1` MRR
@@ -150,3 +173,65 @@ Golden sets grown (md-derived, in-text verified): Sabhā 8→22, Adi
 14→21. New query classes: multi-verse events (expected lists), alias
 targets (Ajātaśatru 2.86.25), boundary beats. Numbers across old/new
 sets are not comparable — run both-sets baselines post-chain.
+
+## 6. Efficacy test + the apparatus gap → P4 slices (2026-12-08)
+
+**Efficacy test** (operator: "trace the lineage/life of Cyavana and tell
+me the whole story"): 8 probes, federated sana+katha. Verdict: rank-1
+correct on 4/6 phrasings (birth 1.6.2–3, purity 1.7.26, genealogy
+1.5.9/1.8.1–2, recap 1.67.45); the katha leg surfaced our own renders;
+exact-key fetch clean. Two miss classes found, both structural:
+
+1. **Story-unit queries fall outside verse content.** "Sukanya pierces
+   the anthill" → noise (0.65-sim Śakuni verses). Root-caused: the
+   Saukanyopākhyāna is NOT in this edition's Ādi body — the translation's
+   own apparatus note (`adi_parva_pdftotext.txt:12269`) cross-references
+   it to **3.122–125** (parva 3). The store is complete: 260/260 Adi
+   adhyāyas, 10,961/10,961 embedded. The catalog verses (1.2.170–171)
+   document the promise and retrieval surfaced them correctly — the
+   answer existed only in editorial prose, which no index covered.
+2. **IAST spelling variance kills the lexical leg.** First census greps
+   (`Saryat`) missed `Śaryāti`; only a full `kany` sweep settled it. The
+   lexical leg is exact-substring: `Kṛṣṇa`≠`Krsna`, `Śaryāti`≠`Saryati`.
+
+**Concession (operator pushback, verified)**: for *verse-moment* recall
+the existing verses+chunks suffice — "sighs like a serpent"/"faint" hit
+1.1.246 directly; the KM verse English is already explanatory. New
+tables are NOT for that. The gaps are story-unit navigation,
+cross-references, and editorial knowledge — all outside verse text by
+construction.
+
+### P4 slices
+
+**P4.1 — folded lexical leg (code-only).** Store a diacritic-stripped
+`english_folded` (NFD, combining marks removed) + `sanskritrit_folded`;
+fold the query side in `_lexical_leg` / master_query lexical SQL →
+`Śaryāti`==`Saryati`, `Kṛṣṇa`==`Krsna`. Extend `name_aliases.py`
+(sukanya, saryati groups). One-time column fill, no server.
+
+**P4.2 — apparatus leg (~4.3k prose sections; operator-approved embed
+pass).** The raw sources carry translator/editorial apparatus beyond the
+verses: per-spread summaries (`1.2.169–170 (Title): prose…`,
+`adi_parva_pdftotext.txt` 4,312 lines) + chapter-opening summaries.
+Parse → `apparatus` table in `Parvas/katha.duckdb` (prose-section store;
+`katha_fresh --apply` rebuilds only `sections`, so the table survives
+rebuilds; writes stay inside the one-writer law) → embed bge :8734
+(~40 min) → fuse as a serving leg. Content class no verse-derived table
+can carry: cross-parva pointers (the 3.122–125 case), recension notes
+(†, Kumbhakonam-vs-BORI), plot-level abstractions.
+
+**P4.3 — upaparva attribution (metadata, no embeddings).** Range map
+(upaparva → adhyaya_lo/hi) parsed from the Parvasaṅgraha catalogs;
+annotate verse hits with their upaparva; "which upaparva" becomes a join,
+not a search problem.
+
+**Per-parva ingest contract (future parvas).** The ingest is
+parva-parameterized: `apparatus_fresh.py --parva N` discovers
+`Parvas/<X>_Parva/<x>_parva_pdftotext.txt`, parses with layout-drift
+guards, `--check` prints counts + samples BEFORE `--apply`; rows are
+tagged `parva=N`; resume via `WHERE embedding IS NULL`; serving filters
+by parva only when asked — a new parva needs (1) the raw dropped in its
+dir, (2) `--check` → `--apply` → one serial embed pass. No serving-code
+changes. Known gap: Sabhā has no `*_pdftotext.txt` raw yet (its verses
+came from md spreads) — export or md-parse it before its apparatus pass.
+Procedure: `doc/procedures/apparatus_index.md`.

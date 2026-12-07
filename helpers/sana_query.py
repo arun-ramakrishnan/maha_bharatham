@@ -43,6 +43,7 @@ RRF_K = 60
 
 _db_path = None
 PARVA = 1  # set from --parva in main(); 0 = all parvas
+WLEX = 2.0  # lexical-leg RRF weight (legs[1]); operator default 2026-12-08 — Sabha-shaped parvas favor it, Adi loss is noise-level
 
 
 def db_connect():
@@ -147,11 +148,13 @@ def _lexical_leg(rows, terms):
     return [kx for kx, _c in scored]
 
 
-def _rrf_topk(legs, k=RRF_K, topk=8):
+def _rrf_topk(legs, k=RRF_K, topk=8, wlex=None):
+    wlex = WLEX if wlex is None else wlex
     fused = {}
-    for hits in legs:
+    for j, hits in enumerate(legs):
+        w = wlex if j == 1 else 1.0  # legs[1] is the lexical leg
         for i, kx in enumerate(hits):
-            fused[kx] = fused.get(kx, 0.0) + 1.0 / (k + i + 1)
+            fused[kx] = fused.get(kx, 0.0) + w / (k + i + 1)
     return sorted(fused.items(), key=lambda kv: (-kv[1], kv[0]))
 
 
@@ -186,7 +189,7 @@ def _chunk_leg(db, vecs, ncut):
     return [kx for kx, _s in order[:ncut]]
 
 
-def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True):
+def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None):
     db = db_connect()
     variants = name_aliases.variants(q) if aliases else [q]
     vecs = embed_http(variants)
@@ -237,7 +240,7 @@ def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True):
         chunk_leg = _chunk_leg(db, vecs, ncut)
         if chunk_leg:
             legs.append(chunk_leg)
-    fused = _rrf_topk(legs, topk=k)
+    fused = _rrf_topk(legs, topk=k, wlex=wlex)
     meta_by_key = {(r[0], r[1], r[2]): r for r in rows}
     for kx, fscore in fused:
         rparva, adh, v, vend, en, skt, _emb = meta_by_key[kx]
@@ -267,6 +270,8 @@ def main():
                     help="query-side canonical-name expansion (default on)")
     ap.add_argument("--chunks", action=argparse.BooleanOptionalAction, default=True,
                     help="chunk-level leg when shloka_chunks is populated (default on)")
+    ap.add_argument("--wlex", type=float, default=WLEX,
+                    help="lexical-leg RRF weight (default 2.0; 1.0 = equal vote)")
     args = ap.parse_args()
 
     _db_path = parva_io.SHLOKAS_DB
@@ -283,7 +288,8 @@ def main():
     if not args.query:
         ap.print_help()
         sys.exit(2)
-    sys.exit(cmd_semantic(args.query, args.topk, args.rrf, args.aliases, args.chunks))
+    sys.exit(cmd_semantic(args.query, args.topk, args.rrf, args.aliases, args.chunks,
+                          wlex=args.wlex))
 
 
 if __name__ == "__main__":

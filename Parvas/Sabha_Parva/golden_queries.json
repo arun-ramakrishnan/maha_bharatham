@@ -226,5 +226,85 @@
     42
    ]
   ]
+ },
+ {
+  "query": "relying on your counsel the righteous king will win everything, O Govinda",
+  "expected": [
+   [
+    2,
+    15,
+    14
+   ]
+  ]
+ },
+ {
+  "query": "we are surely no brahmins — I am the divine one come to crush you, their maternal cousin",
+  "expected": [
+   [
+    2,
+    22,
+    25
+   ]
+  ]
+ },
+ {
+  "query": "whose bones are sacred mantras and whose shoulders the sacrificial altar, the inner soul of all",
+  "expected": [
+   [
+    2,
+    45,
+    9
+   ]
+  ]
+ },
+ {
+  "query": "Indra recounted why the great-souled god took birth among mortals",
+  "expected": [
+   [
+    2,
+    58,
+    17
+   ]
+  ]
+ },
+ {
+  "query": "wrathful kings bark like hounds before the sleeping lion of the Vrishnis",
+  "expected": [
+   [
+    2,
+    63,
+    8
+   ]
+  ]
+ },
+ {
+  "query": "the twins bore spotless yak-tail whisks and the conch the Lord of Creatures gave Indra of old",
+  "expected": [
+   [
+    2,
+    79,
+    14
+   ]
+  ]
+ },
+ {
+  "query": "the radiant prince became lord of the seven continents and ruled the earth many long years",
+  "expected": [
+   [
+    2,
+    96,
+    36
+   ]
+  ]
+ },
+ {
+  "query": "enduring the insult in his heart and curbing his wrath, the proud prince left the Kuru assembly",
+  "expected": [
+   [
+    2,
+    99,
+    25
+   ]
+  ]
  }
 ]

@@ -114,15 +114,21 @@ def main() -> int:
 
     en = parse_md(args.parva)
     sk = ocr_sk(args.parva, args.adhyaya, args.lo, args.hi)
-    con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
+    con = None  # store compare is diagnostic; skip silently while a writer holds the lock
+    try:
+        con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
+    except Exception as e:
+        print(f"(store compare skipped: {e})")
     missing_en, missing_sk, mismatch = [], [], []
     for v in range(args.lo, args.hi + 1):
         key = (args.adhyaya, v)
-        row = con.execute(
-            "SELECT english FROM shlokas WHERE parva=? AND adhyaya=? AND verse=?",
-            [args.parva, args.adhyaya, v],
-        ).fetchone()
-        store_en = (row[0] or "").strip() if row else None
+        store_en = None
+        if con is not None:
+            row = con.execute(
+                "SELECT english FROM shlokas WHERE parva=? AND adhyaya=? AND verse=?",
+                [args.parva, args.adhyaya, v],
+            ).fetchone()
+            store_en = (row[0] or "").strip() if row else None
         md_en = en.get(key)
         if not md_en:
             missing_en.append(v)
@@ -133,7 +139,8 @@ def main() -> int:
         print(f"=== {args.parva}.{args.adhyaya}.{v}")
         print("EN:", md_en or "MISSING-IN-MD")
         print("SK:", sk.get(v, "MISSING-IN-OCR"))
-    con.close()
+    if con is not None:
+        con.close()
     print(f"\nmissing_en={missing_en} missing_sk={missing_sk} mismatch_vs_store={mismatch}")
     return 0
 

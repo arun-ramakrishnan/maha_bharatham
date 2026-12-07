@@ -302,5 +302,95 @@
     25
    ]
   ]
+ },
+ {
+  "query": "the ascetic vowed to accept only a bride freely given who bears his own name",
+  "expected": [
+   [
+    1,
+    14,
+    4
+   ]
+  ]
+ },
+ {
+  "query": "a mighty roar like thunder rose from the ocean churned with Mount Mandara by gods and demons",
+  "expected": [
+   [
+    1,
+    18,
+    31
+   ]
+  ]
+ },
+ {
+  "query": "the Maker of Light began to scorch the worlds toward destruction, and the sages approached the gods",
+  "expected": [
+   [
+    1,
+    24,
+    13
+   ]
+  ]
+ },
+ {
+  "query": "the summits of the mountain variegated with gems and gold shattered on every side",
+  "expected": [
+   [
+    1,
+    30,
+    27
+   ]
+  ]
+ },
+ {
+  "query": "slaying the foe swiftly by the might of his arms, the tiger among men brought consolation to the citizens",
+  "expected": [
+   [
+    1,
+    61,
+    30
+   ]
+  ]
+ },
+ {
+  "query": "the old king declared why the kingdom must by no means pass to the eldest",
+  "expected": [
+   [
+    1,
+    79,
+    23
+   ]
+  ]
+ },
+ {
+  "query": "word-arrows fly from the mouth; pierced by them a man grieves day and night",
+  "expected": [
+   [
+    1,
+    81,
+    20
+   ]
+  ]
+ },
+ {
+  "query": "no charm equals compassion, goodwill, generosity and sweet speech in the three worlds",
+  "expected": [
+   [
+    1,
+    81,
+    21
+   ]
+  ]
+ },
+ {
+  "query": "speak soothing words always, never harsh ones; give freely and never beg",
+  "expected": [
+   [
+    1,
+    81,
+    22
+   ]
+  ]
  }
 ]

@@ -60,6 +60,9 @@ def main():
     ap.add_argument("--model", choices=sorted(PORTS), default="bge")
     ap.add_argument("--column", default=None, help="override stored-vector column (e.g. embedding_gemma384)")
     ap.add_argument("--rrf", action="store_true", help="hybrid: fuse lexical leg + cosine leg via RRF (k=60)")
+    ap.add_argument("--lex", action="store_true", help="lexical leg ONLY (no embeds, no server)")
+    ap.add_argument("--wlex", type=float, default=2.0, metavar="W", help="RRF weight of the lexical leg (default 2.0 = serving default; cosine stays 1.0)")
+    ap.add_argument("--wlex", type=float, default=1.0, metavar="W", help="RRF weight of the lexical leg (cosine stays 1.0)")
     ap.add_argument("--aliases", action="store_true", help="query-side canonical-name expansion (max sim over variants)")
     ap.add_argument("--window", type=int, default=0, metavar="N", help="also report MRR accepting verse±N (same adhyaya)")
     ap.add_argument("--chunks", action="store_true", help="cosine leg over shloka_chunks (chunk-level vectors)")
@@ -106,7 +109,7 @@ def main():
 
     # numpy legs (RRF / aliases / chunks): load the whole vector universe
     # + lexical text once (vector columns live in the DB — no re-embed).
-    if args.rrf or args.aliases or args.chunks:
+    if args.rrf or args.aliases or args.chunks or args.lex:
         vec_rows = db.execute(
             f"SELECT adhyaya, verse, {col} FROM shlokas WHERE {col} IS NOT NULL{and_pfilter} ORDER BY adhyaya, verse"
         ).fetchall()
@@ -162,20 +165,23 @@ def main():
         scored.sort(key=lambda kv: (-kv[1], kv[0]))
         return [k for k, _c in scored]
 
-    def rrf_topk(legs, k=60, topk=10):
+    def rrf_topk(legs, k=60, topk=10, weights=None):
+        weights = weights or [1.0] * len(legs)
         fused = {}
-        for hits in legs:
+        for w, hits in zip(weights, legs):
             for i, key in enumerate(hits):
-                fused[key] = fused.get(key, 0.0) + 1.0 / (k + i + 1)
+                fused[key] = fused.get(key, 0.0) + w / (k + i + 1)
         ranked = sorted(fused.items(), key=lambda kv: (-kv[1], kv[0]))
         return [key for key, _s in ranked[:topk]]
 
     for g in GOLDEN_QUERIES:
         variants = name_aliases.variants(g["query"]) if args.aliases else [g["query"]]
-        vecs = [embed(v, args.model) for v in variants]
-        if args.rrf:
+        vecs = [] if args.lex else [embed(v, args.model) for v in variants]
+        if args.lex:
+            keys = lexical_leg(g["query"])[:10]
+        elif args.rrf:
             legs = [chunk_leg(vecs) if args.chunks else cosine_leg(vecs), lexical_leg(g["query"])]
-            keys = rrf_topk(legs)
+            keys = rrf_topk(legs, weights=[1.0, args.wlex])
         elif args.aliases or args.chunks:
             keys = (chunk_leg(vecs) if args.chunks else cosine_leg(vecs))[:10]
         else:

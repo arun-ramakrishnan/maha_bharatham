@@ -1,0 +1,353 @@
+#!/usr/bin/env python3
+"""apparatus_fresh — ingest the editorial apparatus (commentaries, spread
+summaries, chapter summaries) from the per-parva pdftotext raw into
+Parvas/katha.duckdb `apparatus`, then embed (bge-m3 :8734).
+
+Design: doc/design/search_enhancements.md §6 (P4.2). The apparatus is
+content class no verse-derived table can carry: cross-parva pointers
+(the Saukanyopākhyāna = 3.122–125 case), recension notes, plot-level
+abstractions. Chapter banners also yield the upaparva name per adhyāya
+(P4.3 mapping data).
+
+Entry shapes (adi_parva_pdftotext.txt):
+  chapter banner   PARVA I: ĀDIPARVA (PAULOMAPARVA) — ADHYĀYA 8
+  chapter title    PARVA I: ĀDIPARVA — ADHYĀYA 8 (STORY OF RURU — ...;
+                   may wrap lines, ends on a line closing the paren)
+  chapter intro    prose paragraph after the title, before the verses
+  spread summary   Adhyāya 1 · Spread 50 (1.1.246–250): Watching the...
+  commentary       1.2.169–170 (Prabhāsa Reunion & ...): After the Vṛṣṇi...
+
+Modes:
+  --check   parse + report counts/samples, no writes (default)
+  --apply   parse + rebuild the apparatus table (re-embeds only new rows:
+            embeddings carried over by natural key)
+  --embed   embed rows WHERE embedding IS NULL (bge :8734, serial law:
+            one embed job at a time — operator ruling 2026-12-08)
+
+Single-writer: katha.duckdb takes one writer; --apply refuses if locked.
+katha_fresh --apply rebuilds only `sections`, so `apparatus` survives
+katha rebuilds.
+"""
+
+import argparse
+import re
+import sys
+import time
+import unicodedata
+from pathlib import Path
+
+import duckdb
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+KATHA_DB = ROOT / "Parvas" / "katha.duckdb"
+
+BATCH = 32
+RETRIES = 5
+REQUEST_TIMEOUT = 120
+CHECKPOINT_EVERY = 10  # batches
+DIM = 1024  # bge-m3
+
+SESSION = requests.Session()
+SESSION.trust_env = False  # localhost servers: never route via env http_proxy
+
+CHAPTER_BANNER = re.compile(r"^PARVA [IVX]+: .+?\s*\(([^)]+)\)\s*—\s*ADHYĀYA\s*(\d+)\s*$")
+CHAPTER_TITLE = re.compile(r"^PARVA [IVX]+: .+?\s*—\s*ADHYĀYA\s*(\d+)\s*\((.+)$")
+# p.a.vlo–vhi (p and a may be multi-digit; vhi optional for single-verse notes)
+RANGE = r"(\d+)\.(\d+)\.(\d+)(?:[–-](\d+))?"
+SPREAD_SUMMARY = re.compile(
+    r"^Adhyāya\s*(\d+)\s*·\s*Spread\s*(\d+)\s*\(" + RANGE + r"\):\s*(.*)$")
+COMMENTARY = re.compile(r"^" + RANGE + r"\s*\(([^)]+)\):\s*(.*)$")
+PAGE_NO = re.compile(r"^\d{1,4}\s*$")
+VERSE_BLOCK = re.compile(r"^\s*†?\s*\[\d+\.\d+\.\d+\]")
+COMMENT_BANNER = re.compile(r"^COMMENTARY")
+
+
+def fold(text):
+    """ascii-fold: strip diacritics, lowercase (same law as name_aliases)."""
+    nfd = unicodedata.normalize("NFD", text)
+    return "".join(c for c in nfd if not unicodedata.combining(c)).lower()
+
+
+def discover_raw(parva):
+    """Parvas/<X>_Parva/<x>_parva_pdftotext.txt for a parva number."""
+    roman = {1: "adi", 2: "sabha"}
+    stem = roman.get(parva)
+    if stem is None:
+        sys.exit(f"no name stem registered for parva {parva} — extend `roman`")
+    hits = sorted((ROOT / "Parvas").glob(f"*/{stem}_parva_pdftotext.txt"))
+    if not hits:
+        sys.exit(f"no *_pdftotext.txt raw for parva {parva} under Parvas/*/ "
+                 f"(Sabhā's raw is a known gap — export it first)")
+    return hits[0]
+
+
+def parse_raw(path, parva_no):
+    """Return apparatus rows in document order.
+
+    Row kinds: chapter (adhyaya + upaparva + title + intro prose),
+    spread (verse-range summary), commentary (verse-range editorial note).
+    Prose lines with no start pattern continue the open entry; after a
+    chapter title they become that chapter's intro. Truly orphan prose is
+    counted, not stored.
+    """
+    lines = path.read_text(encoding="utf-8").splitlines()
+    rows = []
+    cur = None            # spread/commentary entry being accumulated
+    pend_ch = None        # chapter row waiting for its intro prose
+    upaparva = None
+    title_open = None     # chapter title accumulating wrapped lines
+    orphans = []
+
+    def flush():
+        nonlocal cur
+        if cur is not None:
+            cur["text"] = re.sub(r"\s+", " ", cur["text"]).strip()
+            if cur["text"]:
+                rows.append(cur)
+            cur = None
+
+    def close_chapter():
+        nonlocal pend_ch
+        if pend_ch is not None:
+            pend_ch["text"] = re.sub(r"\s+", " ", pend_ch["text"]).strip()
+            rows.append(pend_ch)
+            pend_ch = None
+
+    for ln in lines:
+        s = ln.strip()
+        if PAGE_NO.match(s) or not s:
+            continue
+        m = CHAPTER_BANNER.match(s)
+        if m:
+            flush()
+            close_chapter()
+            upaparva, _adh = m.group(1), int(m.group(2))
+            title_open = None
+            continue
+        m = CHAPTER_TITLE.match(s)
+        if m:
+            flush()
+            close_chapter()
+            title_open = [int(m.group(1)), m.group(2)]
+            if title_open[1].rstrip().endswith(")"):
+                pend_ch = _open_chapter(parva_no, upaparva, title_open)
+                title_open = None
+            continue
+        if title_open is not None:  # wrapped title continuation
+            title_open[1] += " " + s
+            if s.endswith(")"):
+                pend_ch = _open_chapter(parva_no, upaparva, title_open)
+                title_open = None
+            continue
+        if COMMENT_BANNER.match(s):
+            flush()
+            continue
+        m = SPREAD_SUMMARY.match(s)
+        if m:
+            flush()
+            close_chapter()
+            cur = {"parva": int(m.group(3)), "kind": "spread",
+                   "adhyaya": int(m.group(4)), "verse_lo": int(m.group(5)),
+                   "verse_hi": int(m.group(6) or m.group(5)),
+                   "upaparva": upaparva,
+                   "title": f"Spread {m.group(2)}", "text": m.group(7)}
+            continue
+        m = COMMENTARY.match(s)
+        if m:
+            flush()
+            close_chapter()
+            cur = {"parva": int(m.group(1)), "kind": "commentary",
+                   "adhyaya": int(m.group(2)), "verse_lo": int(m.group(3)),
+                   "verse_hi": int(m.group(4) or m.group(3)),
+                   "upaparva": upaparva,
+                   "title": m.group(5), "text": m.group(6)}
+            continue
+        if VERSE_BLOCK.match(s):
+            flush()  # verses terminate any open apparatus entry
+            close_chapter()  # chapter whose intro was empty
+            continue
+        if cur is not None:            # wrapped prose continuation
+            cur["text"] += " " + s
+        elif pend_ch is not None:      # chapter intro prose
+            pend_ch["text"] += " " + s
+        else:
+            orphans.append(s)
+    flush()
+    close_chapter()
+    return rows, orphans
+
+
+def _open_chapter(parva_no, upaparva, title_open):
+    adh, title = title_open
+    return {"parva": parva_no, "kind": "chapter", "adhyaya": adh,
+            "verse_lo": None, "verse_hi": None, "upaparva": upaparva,
+            "title": title.rstrip().rstrip(")"), "text": ""}
+
+
+def natural_key(r):
+    return (r["parva"], r["kind"], r["adhyaya"], r["verse_lo"],
+            r["verse_hi"], (r["title"] or "")[:80])
+
+
+def report(rows, orphans, label):
+    by_kind = {}
+    for r in rows:
+        by_kind[r["kind"]] = by_kind.get(r["kind"], 0) + 1
+    print(f"[{label}] rows: {len(rows)}  by kind: {by_kind}  "
+          f"orphan prose lines: {len(orphans)}")
+    adhs = sorted({r["adhyaya"] for r in rows if r["adhyaya"]})
+    if adhs:
+        gaps = [a for a in range(adhs[0], adhs[-1] + 1) if a not in set(adhs)]
+        print(f"  adhyaya coverage: {adhs[0]}–{adhs[-1]}"
+              + (f"  GAPS: {gaps}" if gaps else "  (contiguous)"))
+    ups = sorted({r["upaparva"] for r in rows if r["upaparva"]})
+    print(f"  upaparvas seen: {len(ups)}: {ups[:12]}")
+    for kind in ("chapter", "spread", "commentary"):
+        sample = [r for r in rows if r["kind"] == kind][:2]
+        for r in sample:
+            t = r["text"][:110]
+            print(f"  [{kind} {r['parva']}.{r['adhyaya']}.{r['verse_lo']}"
+                  f"–{r['verse_hi']}] {r['title']}: {t}…")
+    if orphans:
+        print(f"  !! orphan prose (no entry header): {orphans[:2]}")
+
+
+def table_exists(con, name):
+    return bool(con.execute(
+        "SELECT COUNT(*) FROM information_schema.tables WHERE table_name = ?",
+        [name]).fetchone()[0])
+
+
+def apply_rows(rows):
+    con = duckdb.connect(str(KATHA_DB))  # refuses if another writer holds it
+    try:
+        con.execute("BEGIN TRANSACTION")
+        old = {}
+        if table_exists(con, "apparatus"):
+            for r in con.execute(
+                    "SELECT parva, kind, adhyaya, verse_lo, verse_hi, title,"
+                    " text, embedding FROM apparatus").fetchall():
+                old[natural_key({"parva": r[0], "kind": r[1], "adhyaya": r[2],
+                                 "verse_lo": r[3], "verse_hi": r[4],
+                                 "title": r[5]})] = r[7]
+            con.execute("DELETE FROM apparatus")
+        else:
+            con.execute(
+                "CREATE TABLE apparatus (parva INTEGER, kind VARCHAR,"
+                " adhyaya INTEGER, verse_lo INTEGER, verse_hi INTEGER,"
+                " upaparva VARCHAR, title VARCHAR, text VARCHAR,"
+                f" embedding FLOAT[{DIM}])")
+        carried = 0
+        for r in rows:
+            emb = old.get(natural_key(r))
+            if emb is not None:
+                carried += 1
+            con.execute(
+                "INSERT INTO apparatus VALUES (?,?,?,?,?,?,?,?,?)",
+                [r["parva"], r["kind"], r["adhyaya"], r["verse_lo"],
+                 r["verse_hi"], r["upaparva"], r["title"], r["text"], emb])
+        con.execute("COMMIT")
+        total = con.execute("SELECT COUNT(*) FROM apparatus").fetchone()[0]
+        todo = con.execute(
+            "SELECT COUNT(*) FROM apparatus WHERE embedding IS NULL"
+        ).fetchone()[0]
+        print(f"apply: {total} rows ({carried} embeddings carried over); "
+              f"{todo} await embedding")
+    finally:
+        con.close()
+
+
+def embed_rows(port, batch, timeout, char_budget=16000):
+    """Length-aware packing: rows sorted longest-first, batches packed to a
+    char budget (~5.3k tokens) so no POST exceeds the timeout. `batch` is
+    the per-request row cap.
+    """
+    url = f"http://127.0.0.1:{port}/v1/embeddings"
+    con = duckdb.connect(str(KATHA_DB))
+    try:
+        total = con.execute("SELECT COUNT(*) FROM apparatus").fetchone()[0]
+        todo_rows = con.execute(
+            "SELECT rowid, length(text) FROM apparatus"
+            " WHERE embedding IS NULL ORDER BY length(text) DESC"
+        ).fetchall()
+        todo = len(todo_rows)
+        print(f"embed: {todo}/{total} rows on {url} "
+              f"(batch ≤{batch} rows, ≤{char_budget} chars, timeout {timeout}s)",
+              flush=True)
+        # pack longest-first into char-budgeted batches (stable order)
+        packs, cur, cur_chars = [], [], 0
+        for rid, ln in todo_rows:
+            if cur and (len(cur) >= batch or cur_chars + ln > char_budget):
+                packs.append(cur)
+                cur, cur_chars = [], 0
+            cur.append(rid)
+            cur_chars += ln
+        if cur:
+            packs.append(cur)
+        done = 0
+        t0 = time.time()
+        for batch_no, rids in enumerate(packs, 1):
+            marks = ",".join(str(r) for r in rids)
+            rows = con.execute(
+                f"SELECT rowid, text FROM apparatus"
+                f" WHERE rowid IN ({marks}) ORDER BY length(text) DESC"
+            ).fetchall()
+            texts = [r[1] for r in rows]
+            for attempt in range(RETRIES):
+                try:
+                    resp = SESSION.post(url, json={"input": texts},
+                                        timeout=timeout)
+                    resp.raise_for_status()
+                    vecs = [d["embedding"] for d in resp.json()["data"]]
+                    break
+                except (requests.RequestException, ValueError, KeyError) as e:
+                    if attempt == RETRIES - 1:
+                        raise RuntimeError(
+                            f"embed retries exhausted: {e}")
+                    time.sleep(2 * (attempt + 1))
+                    print(f"  retry {attempt + 1}/{RETRIES} ({e})", flush=True)
+            con.executemany(
+                "UPDATE apparatus SET embedding = ? WHERE rowid = ?",
+                [list(v) for v in zip(vecs, [r[0] for r in rows])])
+            done += len(rows)
+            if batch_no % CHECKPOINT_EVERY == 0:
+                con.execute("CHECKPOINT")
+            if batch_no % 5 == 0 or done == todo:
+                rate = done / max(time.time() - t0, 1)
+                eta = (todo - done) / max(rate, 0.01)
+                print(f"  {done}/{todo} rows embedded "
+                      f"({rate:.1f} rows/s, ETA {int(eta/60)} min)", flush=True)
+        print("embed: done", flush=True)
+    finally:
+        con.close()
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--parva", type=int, default=1, help="parva number")
+    ap.add_argument("--source", type=Path, default=None,
+                    help="explicit raw pdftotext path (overrides discovery)")
+    ap.add_argument("--apply", action="store_true",
+                    help="write the parsed rows into katha.duckdb")
+    ap.add_argument("--embed", action="store_true",
+                    help="embed rows missing embeddings")
+    ap.add_argument("--port", type=int, default=8734)
+    ap.add_argument("--batch", type=int, default=BATCH)
+    ap.add_argument("--timeout", type=int, default=300,
+                    help="per-POST timeout seconds (long texts need headroom)")
+    args = ap.parse_args()
+
+    raw = args.source or discover_raw(args.parva)
+    rows, orphans = parse_raw(raw, args.parva)
+    report(rows, orphans, raw.name)
+    if args.apply:
+        apply_rows(rows)
+    if args.embed:
+        embed_rows(args.port, args.batch, args.timeout)
+    if not args.apply and not args.embed:
+        print("check mode: no writes (pass --apply / --embed)")
+
+
+if __name__ == "__main__":
+    main()
