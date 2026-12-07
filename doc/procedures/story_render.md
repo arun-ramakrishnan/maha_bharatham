@@ -167,19 +167,22 @@ chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
    happens in this block, what comes next. The blocks read like play
    cut-scenes; the storyline restores the connective tissue between them
    (refer to neighbor parvas in brackets, e.g. [Pauṣyaparva]).
-4. **Story Analysis** at the end — a *cogent story paragraph*, not a
-   structural breakdown:
-   - Open with a one-line thesis (what this block *is*).
-   - Then write continuous narrative prose — 2–4 substantial paragraphs —
+4. **Story Analysis** at the end — *combined format* (locked by user
+   2026-12-07):
+   - Open with continuous narrative prose — 2–4 substantial paragraphs —
      that RETELS the block as a flowing story: what happens, what the
      characters feel and intend, the tensions, the ironies, the stakes,
-     all woven into the narrative line rather than listed as bullets.
-     The insights (psychology, craft, thematic echoes) live *inside* the
-     prose, not in separate labeled sections.
-   - End with "what comes next" (the hook), still in prose or as a short
-     closing sentence.
-   - Short labeled notes (recension, embedding echoes) may follow AFTER
-     the narrative as compact footnotes, not as the main body.
+     all woven into the narrative line.
+   - THEN restore the structured sections (mandatory, alongside prose):
+     * **The arc, scene by scene** — numbered scenes with verse ranges
+       and a one-line beat each.
+     * **Character studies** — each named character, one focused para.
+     * **Themes** — bullet list of thematic strands with verse refs.
+     * **What comes next** — the hook, forward-pointing.
+   - Short labeled notes follow after: **Recension note** + **Embedding-
+     confirmed resonances** (each compact, with verse refs).
+   - Both halves are mandatory: prose carries the story; sections carry
+     scannable analysis. Never drop one for the other.
 4. **Pipeline note**: any OCR fixes applied, BORI CE mapping notes.
 
 ### Hard rules (user-set)
@@ -196,6 +199,18 @@ chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
 - Each per-verse heading carries the parva name in brackets, e.g.
   `## 1.5.11 — The portrait of the ideal sage [Paulomaparva]` — so the
   reader never loses which parva they are in.
+- Name the output file to the ACTUAL rendered range, not the requested
+  range, when they differ (e.g. user asked "1.6.11–20" but ch.6 has only
+  14 verses → file `pauloma_1_6_1-14.md`, merged over 1.6.1–14). Say so
+  explicitly in the reply and in the Recension note.
+- Before rendering, check the DB for concatenated/garbled Sanskrit in the
+  range (same `sk_len` across consecutive rows = marker-loss dup; garbled
+  markers like ॥५३॥ for 13). If found, fix via `UPDATE` with the raw OCR
+  page as ground truth FIRST, then render — and record the fix in the
+  Pipeline note as done on the render date.
+- Embedding resonances: retrieve for the block (e.g. via
+  `helpers/sana_query.py`), keep the relevant hits (self-hit, payoff,
+  consequence/echo), drop thin ones; cite with sim values.
 
 ## 7. "Next 10" workflow
 
@@ -224,5 +239,7 @@ chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
 - `doc/procedures/parva_parse.md` — ingestion/OCR runbook (DPI standards)
 - `helpers/parva_io.py` — path conventions, PARVA_MAP
 - `helpers/sana_query.py` — semantic/exact query CLI
-- Exemplar story files: `Parvas/Adi_Parva/stories/pauloma_1_6_1-10.md`,
+- Exemplar story files: `Parvas/Adi_Parva/stories/pauloma_1_6_1-14.md`,
   `.../poushya_1_3_181-185.md`
+- Reference render (combined format, current): `Parvas/Adi_Parva/stories/
+  pauloma_1_6_1-14.md` — the canonical shape for future blocks

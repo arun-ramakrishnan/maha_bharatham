@@ -1,0 +1,327 @@
+# Parvasaṅgrahaparva — 1.2.281–300 [Parvasaṅgrahaparva]
+
+**Range:** 1.2.281–300 · **Upaparva:** Parvasaṅgrahaparva (Chapter 2) · **Edition:** Southern / Kumbhakonam recension, collated against BORI Critical Edition (BORI CE tags inline; † = Kumbhakonam-only unit omitted from BORI CE)
+**Source:** Adhyayas_1_260.pdf pp. 282–302 (Sanskrit OCR even pages 282–302) · Indra OCR + md spreads 57–60
+
+---
+
+## Storyline
+
+1. **The ninth book — Śalya** (1.2.281–290): the destruction of the foremost Kurus, Śalya's death at Yudhiṣṭhira's hands, Śakuni slain by Sahadeva, Duryodhana's lake, the mace-duel, Balarāma's arrival, the thighs shattered — 59 chapters, 3,220 ślokas.
+2. **The tenth book — Sauptika** (1.2.291–300): Duryodhana's vow, the three survivors at the banyan tree, the owl-and-crow lesson, the Rākṣasa at the camp-gate, Rudra's propitiation, and the massacre of the sleeping Pāñcālas.
+
+---
+
+## 1.2.281 — The battles recounted [Parvasaṅgrahaparva]
+
+> वृत्तानि चाथ युद्धानि कीर्त्यन्ते यत्र भागशः। विनाशः कुरुमुख्यानां शल्यपर्वणि कीर्त्यते ॥ २८१ ॥
+
+**What happens:** Wherein the battles that transpired are recounted in due sequence, and the destruction of the foremost Kurus is celebrated in the Śalyaparva.
+
+**Word-by-word:** *vṛttāni cātha yuddhāni kīrtyante yatra bhāgaśaḥ* — "and where the battles that happened are celebrated part by part"; *vināśaḥ kurumukhyānāṃ śalyaparvaṇi kīrtyate* — "the destruction of the foremost Kurus is declared in the Śalyaparva."
+
+**Craft:** The verse names the book by its double subject: the battles in sequence (*bhāgaśaḥ*) and the destruction of the Kurus — the Śalya book is the war's winding-down, told bookkeeping-style.
+
+**The human moment:** "The destruction of the foremost Kurus" is the catalogue's most direct admission yet: this is where the house of Kuru ends.
+
+**Significance:** BORI CE 1.2.174.
+
+## 1.2.282 — Śalya and Śakuni [Parvasaṅgrahaparva]
+
+> शल्यस्य निधनं चात्र धर्मराजान्महात्मनः। । शकुनेश्च वधोऽत्रैव सहदेवेन संयुगे ॥ २८२ ॥
+
+**What happens:** Herein too is the death of Śalya at the hands of high-souled Dharmarāja, and the slaying of Śakuni right here by Sahadeva in battle.
+
+**Word-by-word:** *śalyasya nidhanaṃ cātra dharmarājān mahātmanaḥ* — "and here the death of Śalya from the high-souled Dharma-king"; *śakuneś ca vadho 'traiva sahadevena saṃyuge* — "and the slaying of Śakuni right here by Sahadeva in war."
+
+**Craft:** The verse pairs the two deaths that complete the war's score: the last Kaurava commander and the gambler who started it all — both killed by the sons of Pāṇḍu in single combat.
+
+**The human moment:** Śakuni's death by Sahadeva — the second-youngest Pāṇḍava settling the dice-game — is the epic's quietest act of justice.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.283 — The lake [Parvasaṅgrahaparva]
+
+> । सैन्ये च हतभूयिष्ठे किंचिच्छिष्टे सुयोधनः। | हदं प्रविश्य यत्रासौ संस्तभ्यापोव्यवस्थितः ॥ २८३ ॥
+
+**What happens:** And when the army was nearly wiped out and only a remnant survived, wherein Suyodhana entered a lake and, congealing the waters, remained.
+
+**Word-by-word:** *sainye ca hatabhūyiṣṭhe kiñcic chiṣṭe suyodhanaḥ* — "and when the army was mostly killed and a little remained, Suyodhana"; *hradaṃ praviśya yatrāsau saṃstabhyāpo vyavasthitaḥ* — "entered a lake and stood there, having congealed the waters."
+
+**Craft:** The verse gives Duryodhana his strangest act: hiding *in water that he has hardened* — the king of the world freezing the lake around himself, a grotesque image of denial.
+
+**The human moment:** The lake is the epic's image of the last Kaurava's refusal — hiding in a pond while the war ends above.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.284 — The hunters' tidings [Parvasaṅgrahaparva]
+
+> ।प्रवृत्तिस्त्र चाख्याता यत्र भीमस्य लुब्धकैः। । क्षेपयुक्तैर्वचोभिश्च धर्मराजस्य धीमतः ॥ २८४ ॥
+
+**What happens:** Wherein tidings of him were reported to Bhīma by hunters, and by the taunting words of wise Dharmarāja.
+
+**Word-by-word:** *pravṛttis tatra cākhyātā yatra bhīmasya lubdhakaiḥ* — "where the news was told to Bhīma by hunters"; *kṣepayuktair vacobhiś ca dharmarājasya dhīmataḥ* — "and with taunt-bearing words of the wise Dharma-king."
+
+**Craft:** The verse records the chase: the hunters find Duryodhana, Bhīma learns, and Yudhiṣṭhira's taunts drive the duel — the war's last hunt.
+
+**The human moment:** The taunting words — Yudhiṣṭhira shaming his brother into the mace-fight — are the epic's way of making the final duel a matter of honor, not need.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.285 — Rising from the lake [Parvasaṅgrahaparva]
+
+> । हृदात्समुत्थितो यत्र धार्तराष्ट्रोऽत्यमर्षणः। । भीमेन गदया यु्द्धं यत्रासौ कृतवान्सह ॥ २८५ ॥
+
+**What happens:** Wherein the intensely wrathful son of Dhṛtarāṣṭra rose up from the lake and fought a mace-duel with Bhīma.
+
+**Word-by-word:** *hradāt samutthito yatra dhārtarāṣṭro 'tyamarṣaṇaḥ* — "where the excessively wrathful son of Dhṛtarāṣṭra rose from the lake"; *bhīmena gadayā yuddhaṃ yatrāsau kṛtavān saha* — "and fought a mace-battle with Bhīma."
+
+**Craft:** The verse marks the transition from hiding to standing: *samutthitaḥ* — "rose up" — the lake's waters releasing the king into his final fight.
+
+**The human moment:** Duryodhana, born with the thunderbolt's strength, chooses the mace — the weapon of his birth and his death.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.286 — Balarāma's arrival [Parvasaṅgrahaparva]
+
+> । समवाये च युद्धस्य रामस्यागमनं स्मृतम्। सरस्वत्याश्च तीर्थानां पुण्यता परिकीर्तिता ॥ २८६ ॥
+
+**What happens:** And at the juncture of the duel, the arrival of Rāma [Balarāma] is recalled, and the sanctity of the sacred fords of the Sarasvatī is celebrated.
+
+**Word-by-word:** *samavāye ca yuddhasya rāmasyāgamanaṃ smṛtam* — "and at the gathering of the battle, Rāma's arrival is remembered"; *sarasvatyāś ca tīrthānāṃ puṇyatā parikīrtitā* — "and the sacredness of the Sarasvatī's fords is proclaimed."
+
+**Craft:** The verse brackets the mace-duel with Balarāma's pilgrimage: the speaker of the *Balarāma-Gītā* arrives only to watch — and to be angered by Bhīma's foul blow.
+
+**The human moment:** Balarāma's rage at the thigh-stroke — and his raising of the plow against his own student's killer — is the duel's moral echo.
+
+**Significance:** BORI CE 1.2.175.
+
+## 1.2.287 — The mace-duel [Parvasaṅgrahaparva]
+
+> गदायुद्धं च तुमुलमत्रैव परिकीर्तितम्। । दुर्योधनस्य राज्ञोऽध यत्र भीमेन संयुगे ॥ २८७ ॥
+
+**What happens:** The tumultuous mace-duel is proclaimed right here, wherein King Duryodhana in combat with Bhīma...
+
+**Word-by-word:** *gadāyuddhaṃ ca tumulamatraiva parikīrtitam* — "and the uproarious mace-duel is celebrated right here"; *duryodhanasya rājño 'tha yatra bhīmena saṃyuge* — "of King Duryodhana, there, with Bhīma in battle."
+
+**Craft:** The verse's *tumulam* — "tumultuous" — is the catalogue's only sound-word: the duel's clamor reaches even the summary.
+
+**The human moment:** The duel of the two great mace-fighters is the war's last open combat — the meeting of the two whom the war began with.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.288 — The thighs shattered [Parvasaṅgrahaparva]
+
+> । ऊरू भग्रौ प्रसह्याजौ गदया भीमवेगया। नवमं पर्व निर्दिष्टमेतद्भुतमर्थवत् ॥ २८८ ॥
+
+**What happens:** Had both his thighs violently shattered in battle by a mace of terrible velocity — this is designated the ninth book, wondrous and rich in meaning.
+
+**Word-by-word:** *ūrū bhagnau prasahyājau gadayā bhīmavegayā* — "both thighs were broken violently in the arena by the mace of Bhīma's speed"; *navamaṃ parva nirdiṣṭam etad bhutam arthavat* — "this is pointed out as the ninth Parva, wondrous, meaningful."
+
+**Craft:** The verse names the blow that ends the war — the thigh-stroke, forbidden by the rules of mace-fighting — and lets the book's title carry the controversy: *bhutam arthavat*, "wondrous and significant."
+
+**The human moment:** The foul blow satisfies Yudhiṣṭhira's vow (to break the thighs) and stains Bhīma's victory; the epic lets both stand.
+
+**Significance:** BORI CE 1.2.176.
+
+## 1.2.289 — Śalya's chapters [Parvasaṅgrahaparva]
+
+> | एकोनपष्टिरध्यायाः पर्वण्यत्र प्रकीर्तिताः। । संख्याता बहुवृत्तान्ताः श्ोकसंख्याऽत्र कथ्यते ॥ २८९ ॥
+
+**What happens:** Fifty-nine chapters are proclaimed in this book, enumerated with manifold episodes; now the count of verses is told here.
+
+**Word-by-word:** *ekonaṣaṣṭir adhyāyāḥ parvaṇy atra prakīrtitāḥ* — "fifty-nine chapters are celebrated here in this Parva"; *saṅkhyātā bahuvṛttāntāḥ śloka-saṅkhyā 'tra kathyate* — "counted, rich in episodes; the number of ślokas is here told."
+
+**Craft:** The verse's self-reference — "now the count of verses is told here" — is the catalogue's most explicit metrical gesture, announcing its own arithmetic.
+
+**The human moment:** The chapter-counting is the epic's way of making its books feel built, not just told.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.290 — Śalya's ślokas [Parvasaṅgrahaparva]
+
+> त्रीणि श्लोकसहस्राणि द्वे शते विंशतिस्तथा। मुनिना संप्रणीतानि कौरवाणां यशोभृता ॥ २९० ॥
+
+**What happens:** Three thousand ślokas, two hundred, and twenty besides, composed by the sage who bears the renown of the Kauravas.
+
+**Word-by-word:** *trīṇi ślokasahasrāṇi dve śate viṃśatis tathā* — "three thousand ślokas, two hundred, and twenty"; *muninā saṃpraṇītāni kauravāṇāṃ yaśobhṛtā* — "composed by the sage who bears the Kurus' glory."
+
+**Craft:** The verse's final epithet — *kauravāṇāṃ yaśobhṛtā* — "bearing the glory of the Kauravas" — makes Vyāsa the family's renown-bearer: the author as the house's memory.
+
+**The human moment:** The count of 3,220 ślokas, attributed to the sage "who bears the Kurus' glory," ties the arithmetic to grief: the book's size is the family's fame.
+
+**Significance:** BORI CE 1.2.177.
+
+## 1.2.291 — The dreadful book [Parvasaṅgrahaparva]
+
+> अतः परं प्रवक्ष्यामि सौप्तिकं पर्व दारुणम्। भग्नोरं यत्र राजानं दुर्योधनममर्षणम् ॥ २९१ ॥
+
+**What happens:** Next I shall proclaim the dreadful Sauptikaparva, wherein King Duryodhana, his thighs shattered and filled with unyielding wrath...
+
+**Word-by-word:** *ataḥ paraṃ pravakṣyāmi sauptikaṃ parva dāruṇam* — "thereafter I will proclaim the Sauptika Parva, the dreadful"; *bhagnoram yatra rājānaṃ duryodhanam amarṣaṇam* — "where King Duryodhana, his thighs broken and unappeased."
+
+**Craft:** The verse's *dāruṇam* — "dreadful" — is the catalogue's admission of what comes next: the night-massacre, the book the compiler himself calls terrible.
+
+**The human moment:** Duryodhana, lying with broken thighs, will speak the words that send the three survivors to the night-killing.
+
+**Significance:** BORI CE 1.2.178.
+
+## 1.2.292 — The three chariots [Parvasaṅgrahaparva]
+
+> अपयातेषु पार्थेषु त्रयस्तेऽभ्याययू रथाः। कृतवर्मा कृपो द्रौणिः सायाह्ने रुधिरोक्षितम् ॥ २९२ ॥
+
+**What happens:** When the Pāṇḍavas had departed, those three chariot-warriors — Kṛtavarman, Kṛpa, and Droṇa's son [Aśvatthāman] — approached at evening, as he lay drenched in blood.
+
+**Word-by-word:** *apayāteṣu pārtheṣu trayas te 'bhyāyayū rathāḥ* — "when the Pārthas had gone away, those three chariots approached"; *kṛtavarmā kṛpo drauṇiḥ sāyāhne rudhirokṣitam* — "Kṛtavarman, Kṛpa, and Drauṇi, at evening, to him drenched in blood."
+
+**Craft:** The verse sets the book's stage: the three survivors at dusk, the drenched king — the scene that will produce the night's vow.
+
+**The human moment:** The three come to honor the fallen commander; they will leave to murder sleepers.
+
+**Significance:** BORI CE 1.2.179.
+
+## 1.2.293 — The vow [Parvasaṅgrahaparva]
+
+> । समेत्य दृशुर्भूमौ पतितं रणमूर्धनि। । प्रतिजज्ञे दृढक्रोधो द्रौणिर्यत्र महारथः ॥ २९३ ॥
+
+**What happens:** And coming together beheld him fallen upon the forefront of the battlefield; wherein the great chariot-warrior Droṇa's son, firm in fury...
+
+**Word-by-word:** *sametya dṛśur bhūmau patitaṃ raṇamūrdhani* — "having met, they saw him fallen on the earth at the war's front"; *pratijajñe dṛḍhakrodho drauṇir yatra mahārathaḥ* — "where Drauṇi, the great chariot-warrior, firm in anger, vowed."
+
+**Craft:** The verse's *pratijajñe* — "he vowed" — is the book's engine: the vow at the fallen king's side, the promise that becomes the massacre.
+
+**The human moment:** Aśvatthāman's vow, made over the broken body of Duryodhana, is the night's contract.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.294 — The oath [Parvasaṅgrahaparva]
+
+> अहत्वा सर्वपाञ्चालान्धृष्ट्यम्रपुरोगमान्। पाण्डवांश्च सहामात्यान्न विमोक्ष्यामि दंशनं ॥ २९४ ॥
+
+**What happens:** "Without slaying all the Pāñcālas led by Dhṛṣṭadyumna, and the Pāṇḍavas together with their ministers, I shall not unfasten my armor."
+
+**Word-by-word:** *ahatvā sarvapāñcālān dhṛṣṭadyumnapurogamān* — "without killing all the Pāñcālas headed by Dhṛṣṭadyumna"; *pāṇḍavāṃś ca sahāmātyān na vimokṣyāmi daṃśanam* — "and the Pāṇḍavas with their ministers, I will not loosen my armor."
+
+**Craft:** The verse quotes the vow directly — the only direct speech in this batch — giving Aśvatthāman's words the weight of reported oath.
+
+**The human moment:** The vow names Dhṛṣṭadyumna first: the man who killed Droṇa — the father's murderer is the son's target.
+
+**Significance:** BORI CE 1.2.180.
+
+## 1.2.295 — Toward the forest [Parvasaṅgrahaparva]
+
+> | यत्रैवमुक्त्वा राजानमपक्रम्य त्रयो रथाः। । सूर्यास्तमनवेलायामासेदुस्ते महद्धनम् ॥ २९५ ॥
+
+**What happens:** Wherein, having spoken thus to the king and departed, those three chariot-warriors at the hour of sunset reached a great forest.
+
+**Word-by-word:** *evam uktvā rājānam apakramya trayo rathāḥ* — "having spoken thus to the king and left, the three chariots"; *sūryāstamanavelāyām āsedus te mahad vanam* — "at the time of sunset they reached a great forest."
+
+**Craft:** The verse marks the threshold of the night: sunset, the forest, the three chariots — the transition from the daylight war to the night that will be worse.
+
+**The human moment:** "The hour of sunset" is the book's true beginning: the light leaving the world as the three ride into it.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.296 — The banyan and the owl [Parvasaṅgrahaparva]
+
+> |न्यग्रोधस्याथ महतो यत्राधस्ताद्भ्यवस्थिताः। । ततः काकान्बहून्नात्री रष्ट्रोलूकेन हिंसितान् ॥ २९६ ॥
+
+**What happens:** Wherein, resting beneath a mighty banyan tree, beholding in the night many crows slain by an owl...
+
+**Word-by-word:** *nyagrodhasyātha mahato yatrādhastād vyavasthitāḥ* — "where they stood beneath a great banyan tree"; *tataḥ kākān bahūn rātrau dṛṣṭvolūkena hiṃsitān* — "then, at night, [they] saw many crows killed by an owl."
+
+**Craft:** The verse is the book's parable-in-embryo: the owl killing crows at night — the lesson Aśvatthāman will take for the massacre.
+
+**The human moment:** The banyan tree and the owl are the Sauptika's emblem: the night's killing read as nature's law.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.297 — The mind set on slaughter [Parvasaṅgrahaparva]
+
+> । द्रौणिः क्रोधसमाविष्टः पितुर्वधमनुस्मरन्। | पाञ्चालानां प्रसुप्तानां वधं प्रति मनो दधे ॥ २९७ ॥
+
+**What happens:** Droṇa's son, possessed by wrath and brooding on his father's slaying, set his mind upon the slaughter of the sleeping Pāñcālas.
+
+**Word-by-word:** *drauṇiḥ krodhasamāviṣṭaḥ pitur vadham anusmaran* — "Drauṇi, possessed by anger, recalling his father's killing"; *pāñcālānāṃ prasuptānāṃ vadhaṃ prati mano dadhe* — "set his mind on the slaughter of the sleeping Pāñcālas."
+
+**Craft:** The verse names the act before it happens: *prasuptānām* — "of the sleeping" — the word that makes the massacre a crime beyond war.
+
+**The human moment:** The father's memory and the night's darkness: Aśvatthāman's grief turns murderous in the space of this verse.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.298 — The Rākṣasa at the gate [Parvasaṅgrahaparva]
+
+> । गत्वा च शिबिरद्धारि दुर्दरश तत्र राक्षसम्। | घोररूपमपश्यत्स दिवामावृत्य घिष्ठिरम् ॥ २९८ ॥
+
+**What happens:** And going to the gate of the camp, he beheld there a terrifying Rākṣasa of dreadful form, standing so as to fill the very sky.
+
+**Word-by-word:** *gatvā ca śibira-dvāri durdarśaṃ tatra rākṣasam* — "and going to the camp's gate, a terrible Rākṣasa there"; *ghorarūpam apaśyat sa divām āvṛtya tiṣṭhatam* — "he saw a dreadful-form one, standing covering the sky."
+
+**Craft:** The verse introduces the book's supernatural gatekeeper: the Rākṣasa — Śiva's guardian — who blocks the camp until propitiated.
+
+**The human moment:** The vision at the gate — the sky-filling form — is the book's crossing from human war into mythic horror.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.299 — Rudra propitiated [Parvasaṅgrahaparva]
+
+> 1 तेन व्याघातमख्राणां क्रियमाणमवेक्ष्य च। 1 द्रौणिर्यत्र विरूपाक्षं रुद्रमाराध्य सत्वरः ॥ २९९ ॥
+
+**What happens:** And seeing the neutralization of his weapons wrought by him, wherein Droṇa's son swiftly propitiated three-eyed Rudra.
+
+**Word-by-word:** *tena vyāghātam astrāṇāṃ kriyamāṇam avekṣya ca* — "and having seen the obstruction of his weapons being made by him"; *drauṇir yatra virūpākṣaṃ rudram ārādhya satvaraḥ* — "where Drauṇi, swift, propitiated the three-eyed Rudra."
+
+**Craft:** The verse is the book's theological hinge: the weapons are blocked by the god's guardian, and the warrior turns to the god himself — Rudra, the destroyer, the night's patron.
+
+**The human moment:** The propitiation of Rudra sanctifies the massacre in Aśvatthāman's mind: the killing becomes offering.
+
+**Significance:** Entirely Kumbhakonam-only (†).
+
+## 1.2.300 — The sleeping slain [Parvasaṅgrahaparva]
+
+> प्रसुप्तान्निशि विश्वस्तान्धृष्ट्युम्रपुरोगमान्। पाञ्चालान्सपरीवारान्द्रौपदेयांश्च सर्वशः ॥ ३०० ॥
+
+**What happens:** And [slew] the Pāñcālas led by Dhṛṣṭadyumna together with their attendants, and all the sons of Draupadī, sleeping trustfully in the night.
+
+**Word-by-word:** *prasuptān niśi viśvastān dhṛṣṭadyumnapurogamān* — "the sleeping, trusting ones at night, headed by Dhṛṣṭadyumna"; *pāñcālān saparīvārān draupadeyāṃś ca sarvaśaḥ* — "the Pāñcālas with their retinues, and all the sons of Draupadī."
+
+**Craft:** The verse's two adjectives — *prasuptān* (sleeping), *viśvastān* (trusting) — are the indictment: the massacre is of those who trusted the night. The catalogue lets the words stand without comment.
+
+**The human moment:** The sons of Draupadī — the five boys of the war's great hope — die in their sleep; the verse's list is the Sauptika's whole horror.
+
+**Significance:** BORI CE 1.2.181.
+
+---
+
+## Story Analysis [Parvasaṅgrahaparva]
+
+This batch closes the Śalya book and opens the Sauptika. The Śalya close is the war's finale in broad daylight: the last commanders fall, the lake hides the last king, the mace-duel ends the fighting, and the catalogue counts the ninth book's measures. The Sauptika opening is the turn to night: the vow, the forest, the owl, and the massacre — the book the compiler himself calls dreadful.
+
+### The arc, scene by scene [Parvasaṅgrahaparva]
+
+First, the Śalya book (281–290): the battles and the destruction of the Kurus, Śalya and Śakuni slain, Duryodhana's lake, the hunters' tidings, the rising from the water, Balarāma's arrival, the mace-duel, the thighs shattered, and the book's totals (59 chapters, 3,220 ślokas). Second, the Sauptika (291–300): Duryodhana's shattered body, the three survivors, the vow, the forest, the owl, the Rākṣasa, Rudra, and the sleeping slain.
+
+### Character studies [Parvasaṅgrahaparva]
+
+Duryodhana passes through the batch as the lake-hider and the thigh-broken king whose last words launch the night. Aśvatthāman is the book's dark center: the grieving son whose vow becomes massacre, whose propitiation of Rudra sanctifies it. Yudhiṣṭhira and Bhīma carry the mace-duel's moral weight — the taunts, the foul blow, the vow fulfilled. Śalya and Śakuni fall as the war's last score. Balarāma's brief arrival — the witness who leaves in anger — frames the duel's ethics.
+
+### Themes [Parvasaṅgrahaparva]
+
+The ruling theme is *the turn from day to night*: the Śalya book's daylight duels become the Sauptika's night-killing. Second, *the vow and its cost*: Aśvatthāman's vow, like Bhīma's, shapes the slaughter. Third, *trust betrayed*: the sleeping, trusting Pāñcālas — the massacre is a crime against the night's peace. Fourth, *the divine sanction of horror*: Rudra's propitiation, the Rākṣasa, the sky-filling form — the mythic frame that makes the massacre a sacrifice.
+
+### What comes next [Parvasaṅgrahaparva]
+
+The catalogue continues with the Strī book and the great closing books (1.2.301–396): the women's lamentation, the funeral rites, and the Śānti and Anuśāsana books — the war's long aftermath and the philosophical close.
+
+### Recension note [Parvasaṅgrahaparva]
+
+The batch mixes attested and Southern-only verses. Attested (BORI CE): 281 (1.2.174), 286 (175), 288 (176), 290 (177), 291 (178), 292 (179), 294 (180), 300 (181). Entirely Kumbhakonam-only (†): 282–285, 287, 289, 293, 295–299. The Kumbhakonam text preserves the lake-episode, the hunters' report, the owl-and-crow lesson, and the Rākṣasa/Rudra sequence that BORI's Parvasaṅgraha abstract omits.
+
+### Embedding-confirmed resonances [Parvasaṅgrahaparva]
+
+Embedding probes deferred (Sabhā embed server saturated). Structural resonances: 1.2.283–288 (the lake and the mace-duel) form the war's true end, echoed in the Strī book's lament; 1.2.291–300 (the Sauptika) is the direct prelude to the night-massacre episode itself; 1.2.296 (the owl and crow) is the book's most-quoted parable.
+
+### Pipeline note [Parvasaṅgrahaparva]
+
+Sanskrit for 1.2.281–300 synced from the OCR extraction map (ocr_verses_221_300.json, pages 282–302); 20/20 rows updated, zero null/empty. English and apparatus from the en_221_300.json / bori_map_221_300.json maps. Blockquotes verified against the DB verbatim.

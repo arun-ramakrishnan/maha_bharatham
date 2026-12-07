@@ -1,0 +1,385 @@
+# Anukramaṇikāparva — 1.1.121–140 (The Tree's Fruit; the Transmission; the Twin Trees of the Lineage)
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 121–140.
+> **Sanskrit:** Indra OCR, pages 52–58 (verses 121–125, 126–127, 132–133, 135, 136–139 were concatenated in the DB; 131 was missing — all corrected 2026-12-07 from the raw OCR pages; see pipeline note).
+> **BORI CE apparatus:** 121 → KM-only † (App. I No. 1; NK 1.1.93) · 122 → BORI CE 1.1.62–63 · 123 → 1.1.63 (lines 2–3 KM-only) · 124 → KM-only † (tally omitted in BORI CE) · 125 → BORI CE 1.1.64 · 126–128 → KM-only † (App. I No. 1; NK 1.1.108–109) · 129 → BORI CE 1.1.65 · 130 → BORI CE 1.1.66 · 131 → BORI CE 1.1.67 · 132 → BORI CE 1.1.68 · 133 → 1.1.69 (line 2 KM-only) · 134 → KM-only † (App. I No. 1) · 135 → 1.1.70 (lines 1–2 KM-only) · 136 → 1.1.70 (line 2 KM-only) · 137 → KM-only † (App. I No. 1) · 138 → BORI CE 1.1.71 · 139 → BORI CE 1.1.72 · 140 → BORI CE 1.1.73.
+
+---
+
+# Storyline
+
+[Anukramaṇikāparva]: the epic now turns from the divine frame to its own material history. Sauti will describe the tree's blossoming: the parvas, their events, all summarized by the Anukramaṇikā chapter. The transmission is recounted: Vyāsa first teaches Śuka, his son, then other worthy disciples, and the counts of the recensions are given — sixty lakhs [600,000] in the world of gods, fifteen hundred-thousand in the Pitṛ world, fourteen in the world of Rākṣasas and Yakṣas, and one hundred-thousand among men. Nārada recites to the gods, Asita Devala to the Pitṛs, Śuka to the Gandharvas, Yakṣas, and Rākṣasas; Vaiśampāyana, the righteous disciple of Vyāsa, causes the great-souled Janamejaya to hear it — and Sauti recites the one hundred-thousand-verse recension now. Then the famous pair of trees: Duryodhana is a tree made of wrath, with Karṇa as trunk, Śakuni as branches, Duḥśāsana as flowers and fruit, and the unwise Dhṛtarāṣṭra as root; Yudhiṣṭhira is a tree made of dharma, with Arjuna as trunk, Bhīmasena as branches, the twins as flowers and fruit, and Kṛṣṇa, Brahmā, and the Brāhmaṇas as root. The block closes with the Pāṇḍavas' origin story in brief: Pāṇḍu's conquests, his deer-hunting calamity, the two mothers' assent to the dharma-ordinance, Kuntī's invocation of Dharma, Vāyu, and Indra, and Mādrī's invocation of the Aśvins.
+
+**Scene 1 — the tree's fruit (121–125):** the Anukramaṇikā as the summary of all parvas; Vyāsa teaches Śuka first; the recension counts — sixty lakhs, fifteen hundred-thousand, fourteen, one hundred-thousand — in the gods' world, the Pitṛs' world, the Rākṣasa-Yakṣa world, and the human world.
+
+**Scene 2 — the transmission (126–128):** Nārada to the gods, Asita Devala to the Pitṛs, Śuka to the Gandharvas and Yakṣas; Vaiśampāyana to Janamejaya; Sauti recites the one hundred-thousand-verse recension.
+
+**Scene 3 — the twin trees (129–130):** the tree of wrath (Duryodhana: Karṇa, Śakuni, Duḥśāsana, Dhṛtarāṣṭra) and the tree of dharma (Yudhiṣṭhira: Arjuna, Bhīmasena, twins, Kṛṣṇa-Brahmā-Brāhmaṇas).
+
+**Scene 4 — the Pāṇḍavas' origin (131–140):** Pāṇḍu's conquests; the deer's death in mating; the calamity; the mothers' assent; Kuntī's invocations of Dharma, Vāyu, Indra; Mādrī's invocation of the Aśvins; the children's growth in the hermitages; Pāṇḍu's death on Śataśṛṅga; the sages bring the boys to Dhṛtarāṣṭra; the Kauravas' welcome.
+
+---
+
+## 1.1.121 — The tree's blossoming [Anukramaṇikāparva]
+
+> तस्य वृक्षस्य वक्ष्यामि शाखापुष्पफलोदयम्। स्वादुमेध्यरसोपेतमच्छेद्यमरैरपि ॥ १२१ ॥
+
+**What happens:** "Of that wondrous tree, I shall now describe the blossoming of branches, flowers, and fruits — endowed with sweet, pure juices, and uncuttable even by enemies."
+
+**Word-by-word:** *tasya vṛkṣasya vakṣyāmi* (of that tree I shall tell) · *śākhā-puṣpa-phala-udayam* (the arising of branches, flowers, and fruits) · *svādu-medhya-rasopetam* (endowed with sweet and pure juice) · *acchedyam araiḥ api* (uncuttable even by enemies).
+
+**Craft:** The tree-image is resumed: the epic promises to describe the tree's blooming — the parvas. *acchedyam araiḥ* — not to be cut even by foes — is the work's defiance.
+
+**The human moment:** The text is a tree no enemy can fell.
+
+**Significance:** KM-only † (App. I, No. 1). In Chitrashala NK it immediately follows the Bhārata-druma allegory, whereas Kumbhakonam intervenes with the Gaṇeśa episode (110–120).
+
+---
+
+## 1.1.122 — The Anukramaṇikā as ant [Anukramaṇikāparva]
+
+> अनुक्रमणिकाध्यायं वृत्तान्तं सर्वपर्वणाम्। इदं द्वैपायनः पूर्वं पुत्रमध्यापयच्छुकम् ॥ १२२ ॥
+
+**What happens:** "This introductory Anukramaṇikā chapter, summarizing the events of all the Parvas, Dvaipāyana first taught unto his son Śuka."
+
+**Word-by-word:** *anukramaṇikādhyāyaṃ vṛttāntaṃ sarva-parvaṇām* (the Anukramaṇikā chapter, the summary of all parvas) · *idam dvaipāyanaḥ pūrvam putram adhyāpayat śukam* (this Dvaipāyana first caused his son Śuka to study).
+
+**Craft:** The verse names the very chapter we are in and gives its first student: Śuka, the son. The epic's first teaching is the table of contents itself.
+
+**The human moment:** The poet's son is the first reader; the summary precedes the work.
+
+**Significance:** BORI CE 1.1.62–63.
+
+---
+
+## 1.1.123 — The other disciples [Anukramaṇikāparva]
+
+> ततोऽन्येभ्योऽनुरूपेभ्यः शिष्येभ्यः प्रददौ प्रभुः | षष्टिं शतसहस्राणि चकारान्यां स संहिताम्। १ त्रिंशच्छतसहस्रं च देवलोके प्रतिष्ठितम् ॥ १२३ ॥
+
+**What happens:** "Thereafter the mighty Lord imparted it unto other worthy disciples, and made another Saṃhitā of sixty hundred-thousand [verses]; and thirty hundred-thousand were established in the world of the gods."
+
+**Word-by-word:** *tataḥ anyebhyaḥ anurūpebhyaḥ śiṣyebhyaḥ pradadau prabhuḥ* (then the Lord gave it to other suitable disciples) · *ṣaṣṭim śata-sahasrāṇi cakāra anyām sa saṃhitām* (he made another Saṃhitā of sixty lakhs) · *triṃśat śata-sahasram ca deva-loke pratiṣṭhitam* (and thirty lakhs established in the world of gods).
+
+**Craft:** The counts begin: sixty and thirty hundred-thousand (lakhs) are recensions of the work in the divine register. The verse sets the cosmic scale of the text.
+
+**The human moment:** The work exists in different sizes in different worlds — a text of the universe.
+
+**Significance:** Partial BORI CE 1.1.63 (lines 2–3 KM-only). Digitized Kumbhakonam drops the final visarga in 123b *यु* (for *युः*; NK 1.1.105).
+
+---
+
+## 1.1.124 — The Pitṛs and the rest [Anukramaṇikāparva]
+
+> पित्र्े पञ्चदश प्रोक्तं रक्षोयक्षे चतुर्दश। एकं शतसहस्रं तु मानुषेषु प्रतिष्ठितम् ॥ १२४ ॥
+
+**What happens:** "Fifteen hundred-thousand are proclaimed in the world of the Pitṛs, fourteen in [the world of] the Rākṣasas and Yakṣas, and one hundred-thousand is established among men."
+
+**Word-by-word:** *pitrye pañcadaśa proktam* (fifteen [hundred-thousand] proclaimed in the Pitṛ-world) · *rakṣo-yakṣe caturdaśa* (fourteen in the Rākṣasa-Yakṣa [world]) · *ekam śata-sahasram tu mānuṣeṣu pratiṣṭhitam* (and one hundred-thousand established among men).
+
+**Craft:** The cosmic distribution of the text is completed: fifteen in the Pitṛ world, fourteen in the Rākṣasa-Yakṣa world, one hundred-thousand among men — the human recension is the one we hear.
+
+**The human moment:** Men get the largest single count; the human world is where the epic is fullest.
+
+**Significance:** KM-only † (App. I, No. 1). The cosmic sixty-lakh tally is omitted in BORI CE; NK 1.1.106 reads *पित्र्ये चैव*.
+
+---
+
+## 1.1.125 — The reciters [Anukramaṇikāparva]
+
+> नारदोऽश्रावयद्देवानसितो देवलः पितृन्। गन्धर्वयक्षरक्षांसि श्रावयामास वै शुकः ॥ १२५ ॥
+
+**What happens:** "Nārada recited it to the gods, Asita Devala to the Pitṛs, and Śuka caused the Gandharvas, Yakṣas, and Rākṣasas to hear it."
+
+**Word-by-word:** *nāradaḥ aśrāvayat devān* (Nārada caused the gods to hear) · *asitaḥ devalaḥ pitṝn* (Asita Devala, the Pitṛs) · *gandharva-yakṣa-rākṣāṃsi śrāvayāmāsa vai śukaḥ* (Śuka caused the Gandharvas, Yakṣas, Rākṣasas to hear).
+
+**Craft:** The transmission spreads across the hierarchies: gods, ancestors, and the semi-divine orders. Nārada is the heavenly bard; Śuka, the poet's son, carries the text to the liminal worlds.
+
+**The human moment:** The epic is recited everywhere — in heaven, in the ancestor-world, among the non-human.
+
+**Significance:** BORI CE 1.1.64.
+
+---
+
+## 1.1.126 — Vaiśampāyana and Janamejaya [Anukramaṇikāparva]
+
+> वैशंपायनविप्र्षिः श्रावयामास पार्थिवम्। पारिक्षितं महात्मानं नाम्ना तु जनमेजयम् ॥ १२६ ॥
+
+**What happens:** "The Brāhmaṇa-sage Vaiśampāyana caused the great-souled monarch, son of Parīkṣit, named Janamejaya, to hear it."
+
+**Word-by-word:** *vaiśampāyana-viprarṣiḥ* (the brahmarṣi Vaiśampāyana) · *śrāvayāmāsa pārthivam* (caused the king to hear) · *pārikṣitam mahātmānam nāmnā tu janamejayam* (the great-souled son of Parīkṣit, by name Janamejaya).
+
+**Craft:** The frame's inner audience is named: Janamejaya, the sacrificer at whose snake-sacrifice the epic will be recited. Vaiśampāyana is the first human reciter.
+
+**The human moment:** The king who asked becomes the king who hears.
+
+**Significance:** KM-only † (App. I, No. 1). Kumbhakonam adds this verse naming Janamejaya; NK preserves only 127–128.
+
+---
+
+## 1.1.127 — In this mortal world [Anukramaṇikāparva]
+
+> अस्मिंस्तु मानुषे लोके वैशंपायन उक्तवान्। शिष्यो व्यासस्य धर्मात्मा सर्ववेदविदां वरः ॥ १२७ ॥
+
+**What happens:** "In this mortal world, Vaiśampāyana proclaimed it — the righteous-souled disciple of Vyāsa, foremost among all knowers of the Vedas."
+
+**Word-by-word:** *asmiṃs tu mānuṣe loke* (in this human world) · *vaiśampāyanaḥ uktavān* (Vaiśampāyana proclaimed) · *śiṣyaḥ vyāsasya dharmātmā* (the righteous disciple of Vyāsa) · *sarva-veda-vidāṃ varaḥ* (best of all Veda-knowers).
+
+**Craft:** The human transmission is sealed: the disciple is named with his full credentials — righteous, supreme among Veda-knowers.
+
+**The human moment:** The epic's human chain is anchored: Vyāsa → Vaiśampāyana → Janamejaya → (Sauti, the present teller).
+
+**Significance:** KM-only † (App. I, No. 1).
+
+---
+
+## 1.1.128 — The recension of men [Anukramaṇikāparva]
+
+> एकं शतसहस्रं तु मयोक्तं वै निबोधत ॥ १२८ ॥
+
+**What happens:** "That single hundred-thousand-verse recension now being recited by me — learn it, indeed."
+
+**Word-by-word:** *ekam śata-sahasram tu mayā uktam vai nibodhata* (the one hundred-thousand[-verse recension] spoken by me, hear it).
+
+**Craft:** A closing ardha-śloka: Sauti names the recension he himself is reciting — one hundred-thousand verses, the human recension.
+
+**The human moment:** The teller binds himself to the count; we are hearing the one hundred-thousand.
+
+**Significance:** KM-only † (App. I, No. 1).
+
+---
+
+## 1.1.129 — The tree of wrath [Anukramaṇikāparva]
+
+> दुर्योधनो मन्युमयो महाद्रुमः कर्णः स्कन्धः शकुनिस्तस्य शाखाः। दुश्शासनः पुष्पफले समृद्द्धे मूलं राजा धृतराष्ट्रोऽमनीषि ॥ १२९ ॥
+
+**What happens:** "Duryodhana is a mighty tree made of wrath; Karṇa is its trunk, Śakuni its branches; Duḥśāsana is its flourishing flowers and fruit; the root is the unwise King Dhṛtarāṣṭra."
+
+**Word-by-word:** *duryodhanaḥ manyu-mayaḥ mahā-drumaḥ* (Duryodhana, a great tree made of wrath) · *karṇaḥ skandhaḥ śakuniḥ tasya śākhāḥ* (Karṇa the trunk; Śakuni its branches) · *duḥśāsanaḥ puṣpa-phale samṛddhe* (Duḥśāsana its flourishing flower-fruit) · *mūlam rājā dhṛtarāṣṭraḥ amanīṣi* (the root: King Dhṛtarāṣṭra, unwise).
+
+**Craft:** The famous tree of wrath: the anatomy of the Kaurava side is mapped onto a tree — wrath as substance, Karṇa as trunk, Śakuni as branches, Duḥśāsana as blossoms/fruit, and the unwise father as root. The allegory condemns the whole lineage in one image.
+
+**The human moment:** A dynasty is diagnosed as a tree growing from blindness.
+
+**Significance:** BORI CE 1.1.65. Digitized Kumbhakonam prints *धृतराष्ट्रोऽमनीषि* (for *अमनीषी*) and *कर्णः स्कन्धः* (vs. BORI CE/NK *स्कन्धः कर्णः*).
+
+---
+
+## 1.1.130 — The tree of dharma [Anukramaṇikāparva]
+
+> युधिष्ठिरे धर्ममयो महाद्रुमः स्कन्धोऽर्जुनो भीमसेनोऽस्य शाखाः। माद्रीसुतौ पुष्पफले समृद्धे मूलं कृष्णो ब्रह्म च ब्राह्मणाश्च ॥ १३० ॥
+
+**What happens:** "Yudhiṣṭhira is a mighty tree made of righteousness; Arjuna is its trunk, Bhīmasena its branches; the sons of Mādrī are its flourishing flowers and fruit; the root is Kṛṣṇa, Brahmā, and the Brāhmaṇas."
+
+**Word-by-word:** *yudhiṣṭhiraḥ dharma-mayaḥ mahā-drumaḥ* (Yudhiṣṭhira, a great tree made of dharma) · *skandhaḥ arjunaḥ bhīmasenaḥ asya śākhāḥ* (Arjuna the trunk; Bhīmasena its branches) · *mādrī-sutau puṣpa-phale samṛddhe* (the two sons of Mādrī its flourishing flower-fruit) · *mūlam kṛṣṇaḥ brahma ca brāhmaṇāś ca* (the root: Kṛṣṇa, Brahmā, and the Brāhmaṇas).
+
+**Craft:** The perfect mirror of 129: the Pāṇḍava side is a tree made of dharma, with Arjuna as trunk, Bhīmasena as branches, the twins as blossoms, and the divine root — Kṛṣṇa, Brahmā, the Brāhmaṇas. The two trees stand as the epic's moral geometry.
+
+**The human moment:** The same form, two substances: wrath and dharma, each growing from its root.
+
+**Significance:** BORI CE 1.1.66. Digitized Kumbhakonam prints a locative *युधिष्ठिरे* for the nominative *युधिष्ठिरः* (BORI CE/NK).
+
+---
+
+## 1.1.131 — Pāṇḍu's conquests [Anukramaṇikāparva]
+
+> पाण्डुर्जित्वा बहून्देशान्युधा विक्रमणेन च। अरण्ये मृगयाशीलो न्यवसत्सजनस्तथा ॥ १३१ ॥
+
+**What happens:** "Having conquered many realms by warfare and heroic prowess, King Pāṇḍu, devoted to the chase, dwelt in the forest, together with his people."
+
+**Word-by-word:** *pāṇḍuḥ jitvā bahūn deśān yudhā vikramaṇena ca* (Pāṇḍu, having conquered many regions by war and valor) · *araṇye mṛgayā-śīlaḥ nyavasat sa-janaḥ tathā* (dwelt in the forest, fond of hunting, with his people).
+
+**Craft:** The Pāṇḍava origin story begins with the father's double life: conqueror and hunter. His taste for the chase — *mṛgayā-śīlaḥ* — is set up as the cause of the coming calamity.
+
+**The human moment:** The warrior-king retreats to the forest; his pleasure will undo him.
+
+**Significance:** BORI CE 1.1.67. KM reads *सजनस्तथा* vs. BORI CE *सजनस्तदा* vs. NK *मुनिभिः सह*.
+
+---
+
+## 1.1.132 — The deer [Anukramaṇikāparva]
+
+> मृगव्यवायनिधनात्कृच्छ्रां प्राप स आपदम्। जन्मप्रभृति पार्थानां तत्राचारविधिक्रमः ॥ १३२ ॥
+
+**What happens:** "Through slaying a deer in the act of mating, he met with a dire calamity; from birth, the conduct and destiny of the Pārthas [began] there."
+
+**Word-by-word:** *mṛga-vyavāya-nidhanāt* (from the killing of a deer in intercourse) · *kṛcchrām prāpa sa āpadam* (he reached a severe misfortune) · *janma-prabhṛti pārthānām tatra ācāra-vidhi-kramaḥ* (from birth, the course of the Pārthas' conduct [begins] there).
+
+**Craft:** The curse of the mating deer — Pāṇḍu's arrow kills a deer (a rṣi in animal form) in union, earning the curse "you shall die in the act of love." The verse marks the pivot of the origin story.
+
+**The human moment:** A single transgression in the forest shapes the destiny of a dynasty.
+
+**Significance:** BORI CE 1.1.68. KM/NK read the ablative *मृगव्यवायनिधनात्* vs. BORI CE locative *मृगव्यवायनिधने*.
+
+---
+
+## 1.1.133 — The mothers' assent [Anukramaṇikāparva]
+
+> मात्रोरभ्युपपत्तिश्च धर्मोपनिषदं प्रति। धर्मानिलेन्द्रंस्ताभिः साऽऽजुहाव सुतवाञ्छया ॥ १३३ ॥
+
+**What happens:** "And there was the assent of the two mothers unto the secret ordinance of dharma; [Kuntī], desiring sons, invoked Dharma, Vāyu, and Indra with those [mantras]."
+
+**Word-by-word:** *mātroḥ abhyupapattiś ca dharmopaniṣadam prati* (the assent of the two mothers regarding the secret dharma-ordinance) · *dharma-anila-indraṃ tābhiḥ sā ājuhāva suta-vāñchayā* (she invoked Dharma, Wind, and Indra with them, desiring a son).
+
+**Craft:** The niyoga is framed as a *dharmopaniṣad* — a secret teaching of dharma — assented to by both mothers. Kuntī's invocations follow the dharmic order: Dharma first.
+
+**The human moment:** The mothers consent to the sacred means; the children are born of invocation, not of union.
+
+**Significance:** Partial BORI CE 1.1.69 (line 2 KM-only). BORI CE 1.1.69 reads *मात्रोरभ्युपपत्तिश्च धर्मोपनिषदं प्रति*; KM introduces a dittography duplicating 134a–d back into 133a–d.
+
+---
+
+## 1.1.134 — Kuntī's invocation [Anukramaṇikāparva]
+
+> ततो धर्मोपनिषदं भूत्वा भर्तुः प्रिया पृथा। धर्मानिलेन्द्रंस्ताभिः साऽऽजुहाव सुतवाञ्छया ॥ १३४ ॥
+
+**What happens:** "Then Pṛthā, beloved of her husband, having [received/heard] that secret ordinance of dharma, invoked Dharma, Vāyu, and Indra with those [mantras], desiring sons."
+
+**Word-by-word:** *tataḥ dharmopaniṣadam bhūtvā bhartuḥ priyā pṛthā* (then Pṛthā, beloved of her husband, having become [party to] the secret dharma-teaching) · *dharma-anila-indraṃ tābhiḥ sā ājuhāva suta-vāñchayā* (invoked Dharma, Vāyu, Indra with those [mantras], desiring sons).
+
+**Craft:** Kuntī's agency is explicit: she invokes, she desires. The children of Dharma, Vāyu, and Indra are born of her invocation — Yudhiṣṭhira, Bhīma, Arjuna.
+
+**The human moment:** A mother calls the gods; the gods answer with sons.
+
+**Significance:** KM-only † (App. I, No. 1). The edition notes KM prints a corrupt *साऽऽजुहाव* (for *सा आजुहाव*, 'having heard').
+
+---
+
+## 1.1.135 — Mādrī and the Aśvins [Anukramaṇikāparva]
+
+> तद्दत्तोपनिषन्माद्री चाश्विनावाजुहाव च। जाताः पार्थास्ततः सर्वे कुन्त्या माद्र्याश्च मन्त्रतः। तापसैः सह संवृद्धा मातृभ्यां परिरक्षिताः ॥ १३५ ॥
+
+**What happens:** "And Mādrī, imparted that secret lore by her, invoked the twin Aśvins. Then all the Pārthas were born of Kuntī and Mādrī by mantra; they grew up among the ascetics, protected by their mothers."
+
+**Word-by-word:** *tat-datta-upaniṣat mādrī ca aśvinau ājuhāva ca* (and Mādrī, having received the secret teaching, invoked the Aśvins) · *jātāḥ pārthāḥ tataḥ sarve kuntyāḥ mādryāś ca mantrataḥ* (then all Pārthas were born from Kuntī and Mādrī by mantra) · *tāpasaiḥ saha saṃvṛddhāḥ mātṛbhyām parirakṣitāḥ* (grew with the ascetics, protected by the mothers).
+
+**Craft:** The twin births complete the five: Kuntī's three (Dharma, Vāyu, Indra) and Mādrī's two (the Aśvins). The mode is mantra — divine invocation — and the mothers are protectors.
+
+**The human moment:** Five sons, two mothers, one sacred means; the ascetics are the nursery.
+
+**Significance:** Partial BORI CE 1.1.70 (lines 1–2 KM-only). 135a–d is a Southern expansion; 135e–f matches BORI CE 1.1.70 verbatim.
+
+---
+
+## 1.1.136 — In the hermitages [Anukramaṇikāparva]
+
+> मेध्यारण्येषु पुण्येषु महतामाश्रमेषु च। तेषु जातेषु सर्वेषु पाण्डवेषु महात्मसु ॥ १३६ ॥
+
+**What happens:** "In pure, holy forests and in the hermitages of great sages — after all those great-souled Pāṇḍavas were born..."
+
+**Word-by-word:** *medhya-araṇyeṣu puṇyeṣu mahatām āśrameṣu ca* (in pure, holy forests and hermitages of the great) · *teṣu jāteṣu sarveṣu pāṇḍaveṣu mahātmasu* (when the great-souled Pāṇḍavas were all born).
+
+**Craft:** The verse continues the setting: the boys are born and raised among the ascetics. The forest is not exile but origin — the Pāṇḍavas are children of the hermitage.
+
+**The human moment:** The court's future heroes begin as forest children.
+
+**Significance:** Partial BORI CE 1.1.70 (line 2 KM-only). 136a–b matches BORI CE 1.1.70 verbatim, completing 135e–f.
+
+---
+
+## 1.1.137 — The death of Pāṇḍu [Anukramaṇikāparva]
+
+> माद्र्या तु सह संगम्य ऋषिशापप्रभावतः। मृतः पाण्डुर्महापुण्ये शतमशृङ्गे महागिरौ ॥ १३७ ॥
+
+**What happens:** "Having united with Mādrī, through the power of the sage's curse, Pāṇḍu died on the great, highly holy mountain Śataśṛṅga."
+
+**Word-by-word:** *mādryā tu saha saṃgamya* (having united with Mādrī) · *ṛṣi-śāpa-prabhāvataḥ* (by the power of the sage's curse) · *mṛtaḥ pāṇḍuḥ mahā-puṇye śataśṛṅge mahā-girau* (Pāṇḍu died on the very holy great mountain Śataśṛṅga).
+
+**Craft:** The curse enacted: the deer-sage's words come true; Pāṇḍu dies in union with Mādrī on Śataśṛṅga. The verse is the hinge of the origin story — the father's death leaves the sons to the world.
+
+**The human moment:** The one act of love is fatal; the curse keeps its word.
+
+**Significance:** KM-only † (App. I, No. 1). This explicit narration of Pāṇḍu's death on Śataśṛṅga is a Kumbhakonam Southern expansion omitted in both BORI CE and NK.
+
+---
+
+## 1.1.138 — Brought to the Kauravas [Anukramaṇikāparva]
+
+> ऋषिभिश्च समानीता धार्तराष्ट्रान्रति स्वयम्। शिशवश्चाभिरूपाश्च जटिला ब्रह्मचारिणः ॥ १३८ ॥
+
+**What happens:** "And they were brought together by the sages themselves unto the household of Dhṛtarāṣṭra — the children, handsome, with matted locks, celibate students."
+
+**Word-by-word:** *ṛṣibhiś ca samānītāḥ dhārtarāṣṭrān prati svayam* (brought by the sages themselves to the Dhārtarāṣṭras) · *śiśavaḥ ca abhirūpāḥ ca jaṭilāḥ brahmacāriṇaḥ* (children, handsome, matted-haired, brahmacārins).
+
+**Craft:** The sages deliver the boys to the Kaurava household: the young princes appear as ascetic students — matted locks, celibate — a striking image of future kings.
+
+**The human moment:** The palace receives the forest's children; two worlds meet.
+
+**Significance:** BORI CE 1.1.71. KM reads *समानीता* ('brought together') vs. BORI CE 1.1.71 and NK 1.1.116.
+
+---
+
+## 1.1.139 — The sages' words [Anukramaṇikāparva]
+
+> पुत्राश्च भ्रातरश्चेमे शिष्याश्च सुहदश्च वः। पाण्डवा एत इत्युक्त्वा मुनयोऽन्तर्हितास्ततः ॥ १३९ ॥
+
+**What happens:** "'These are your sons and brothers, your disciples and your friends: these are the Pāṇḍavas.' Having said this, the sages vanished."
+
+**Word-by-word:** *putrāś ca bhrātaraś ceme śiṣyāś ca suhṛdaś ca vaḥ* (these are your sons, brothers, disciples, and friends) · *pāṇḍavā etā iti uktvā munayaḥ antardhitāḥ tataḥ* (having said "these are the Pāṇḍavas," the sages disappeared).
+
+**Craft:** The formal presentation: the sages assign the boys to the Kaurava house — sons, brothers, disciples, friends — then vanish. The adoption is complete with a vanishing act.
+
+**The human moment:** The children are handed over, and the messengers of their past dissolve into the forest.
+
+**Significance:** BORI CE 1.1.72 (verbatim).
+
+---
+
+## 1.1.140 — The welcome [Anukramaṇikāparva]
+
+> तांस्तैर्निवेदितान्दृष्टा पाण्डवान्कौरवास्तदा। शिष्टाश्च वर्णाः पौरा ये ते हर्षाच्यक्रुशुर्भृशम् ॥ १४० ॥
+
+**What happens:** "Beholding those Pāṇḍavas presented by them, the Kauravas then, and those cultured citizens of all varṇas, cried out loudly in joy."
+
+**Word-by-word:** *tāṃs tair niveditān dṛṣṭvā pāṇḍavān kauravāḥ tadā* (beholding the Pāṇḍavas presented by them, the Kauravas then) · *śiṣṭāś ca varṇāḥ paurāḥ ye te harṣāt vyakruśuḥ bhṛśam* (and the cultured citizens of the varṇas shouted aloud from joy).
+
+**Craft:** The arrival is public: Kauravas and citizens, all varṇas, cry out in joy. The reception is the first glimpse of the Pāṇḍavas' place in the public heart.
+
+**The human moment:** The city welcomes the forest's princes; the story of their life among the Kurus begins.
+
+**Significance:** BORI CE 1.1.73 (verbatim).
+
+---
+
+# Story Analysis
+
+This block closes the epic's self-account and opens its human story. It is a block of two halves: the transmission of the text, and the origin of the Pāṇḍavas. First, the epic's material history: Vyāsa teaches Śuka, his son, the Anukramaṇikā; then other disciples; and the cosmic recensions are numbered — sixty and thirty hundred-thousand in the divine worlds, fifteen in the Pitṛ world, fourteen in the Rākṣasa-Yakṣa world, and the one hundred-thousand among men that Sauti is now reciting. Nārada, Asita Devala, and Śuka carry the text to the gods, the ancestors, and the semi-divine beings; Vaiśampāyana carries it to Janamejaya; and we, through Sauti, receive the human recension. The frame is complete: the epic we are inside is the one hundred-thousand-verse recension, and its whole chain of reciters has been named.
+
+Then the twin trees — the block's most famous image. Duryodhana is a great tree made of wrath, with Karṇa as trunk, Śakuni as branches, Duḥśāsana as blossoms and fruit, and the unwise Dhṛtarāṣṭra as root. Yudhiṣṭhira is a great tree made of righteousness, with Arjuna as trunk, Bhīmasena as branches, the twins as blossoms and fruit, and Kṛṣṇa, Brahmā, and the Brāhmaṇas as root. The allegory is the epic's moral diagram: the same family, two trees, two substances — and the roots tell the whole tale, the blind king below the tree of wrath, the divine below the tree of dharma.
+
+The third movement is the Pāṇḍavas' origin: Pāṇḍu's conquests, his love of the chase, the fatal deer, the mothers' assent to the dharmopaniṣad, Kuntī's invocation of Dharma, Vāyu, and Indra, Mādrī's invocation of the Aśvins, the birth of the five by mantra, their growth among the ascetics, Pāṇḍu's death on Śataśṛṅga, and the sages' delivery of the boys to the Kaurava household. The block ends with the city's joyful shout — the arrival of the forest's princes — and the epic's human story is underway.
+
+**The arc, scene by scene:**
+
+1. **The tree's fruit (121–125):** the Anukramaṇikā chapter; Śuka the first student; the cosmic recensions (sixty, thirty, fifteen, fourteen, one hundred-thousand); Nārada, Asita Devala, Śuka as reciters.
+2. **The transmission (126–128):** Vaiśampāyana and Janamejaya; the human recension of one hundred-thousand, recited by Sauti.
+3. **The twin trees (129–130):** wrath's tree (Duryodhana–Karṇa–Śakuni–Duḥśāsana–Dhṛtarāṣṭra) and dharma's tree (Yudhiṣṭhira–Arjuna–Bhīmasena–twins–Kṛṣṇa/Brahmā/Brāhmaṇas).
+4. **The origin (131–140):** Pāṇḍu's conquests and the deer; the mothers' assent; Kuntī's mantras; Mādrī's Aśvins; the hermitage childhood; Pāṇḍu's death; the sages' delivery; the Kauravas' welcome.
+
+**Character studies:**
+
+- **Pāṇḍu** — the conqueror-hunter whose one fatal arrow to the mating deer earns the curse that shapes the story; he dies on Śataśṛṅga in union with Mādrī.
+- **Kuntī (Pṛthā)** — the mother who invokes Dharma, Vāyu, and Indra; her agency births the three elder Pāṇḍavas.
+- **Mādrī** — the second mother, who invokes the Aśvins; her sons are the twins, the blossoms of the tree.
+- **Dhṛtarāṣṭra** — the unwise root of the tree of wrath; his blindness is moral before it is physical.
+- **The sages** — the intermediaries who raise the boys and deliver them to the Kauravas.
+
+**Themes:**
+
+- **The text's cosmic transmission:** the recensions in the worlds of gods, Pitṛs, Rākṣasas, and men; the chain of reciters.
+- **The allegory of the two trees:** wrath vs. dharma as the two substances of the same family.
+- **Birth by invocation:** the Pāṇḍavas as mantra-born children of gods — dharma, wind, Indra, the Aśvins.
+- **The forest as origin:** the future kings are raised by ascetics before they enter the palace.
+
+**What comes next:** the block ends with the Pāṇḍavas' arrival in Hastināpura; the next verses continue their upbringing, their virtues, and the path to the great assemblies — leading to Arjuna's winning of Draupadī, the Rājasūya, and the envy of Duryodhana.
+
+**Recension note:** Mixed attestation: 122, 125, 129–132, 138–140 are BORI CE-attested (with partial-KM hemistichs at 123, 133, 135, 136); 121, 124, 126–128, 134, 137 are KM-only † (App. I No. 1). 137's explicit narration of Pāṇḍu's death is a KM Southern expansion.
+
+**Embedding-confirmed resonances:**
+
+- 1.1.129 — the tree of wrath: the query "Duryodhana tree of wrath, Karṇa trunk, Śakuni branches" hits 1.1.129 itself at sim 0.811, confirming the account's centrality.
+- 1.13.11 — "The wise disciple of Vyāsa recounted this unto the Brāhmaṇas" — the transmission chain from 126–127 (sim 0.786).
+- 1.129.19 — "upon the peerless mountain Śataśṛṅga, the illustrious Kuntī approached" — the scene of Pāṇḍu's death and the boys' childhood (sim 0.787).
+
+---
+
+**Pipeline note:** Verses 121–125, 126–127, 132–133, 135, and 136–139 were concatenated in the DB (OCR marker-loss on pages 52–58); verse 131 was missing entirely; 128, 129, 130, 134, 140 clean. Corrected 2026-12-07 by splitting/backfilling from raw OCR (even_0050-0064.txt pages 52/54/56/58). English from md spreads 25–28. BORI CE tags per the edition's apparatus (mixed; see header).

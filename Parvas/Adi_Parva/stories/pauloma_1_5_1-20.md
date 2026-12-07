@@ -1,12 +1,119 @@
-# Paulomaparva — 1.5.11–20 (Pulomā Appears; the Rākṣasa's Desire)
+# Paulomaparva — Ch. 5 (Bhṛgu Lineage): 1.5.1–10
 
-> **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 5 (Bhṛguvaṃśakathanam / Pulomāpahāraḥ), verses 11–20.
-> **Sanskrit:** Indra OCR, pages 384 & 386 (verses 16–20 corrected from OCR duplication on 2026-12-07; see pipeline note).
-> **BORI CE apparatus:** 11→1.5.9 · 12→1.5.10 · 13→1.5.11 · 14→1.5.12 · 15→1.5.13 · 16→1.5.14 · 17→1.5.15 · 18→1.5.16 · **19–20 = Kumbhakonam Vulgate only** (†, omitted in BORI CE, which jumps 1.5.16 → Agni's fire-hall at 1.5.17).
+> **Source:** Adi Parva, Kumbhakonam (Southern) recension. Adhyāya 5 (Bhṛguvaṃśakathanam / Pulomāpahāraḥ), verses 1–10.
+> **Sanskrit:** Indra OCR, even pages ~370–382 (corrected from OCR duplication on 2026-12-06).
+> **BORI CE apparatus (from the edition's collation tables):**
+> Ch. 5: 1→1.5.1 (middle line Kumbhakonam-only †; BORI reads six-quarter → four-quarter) · 2→1.5.2 · 3→1.5.3 · 4→1.5.4 · 5→1.5.5 · 6→1.5.5–6 (verse-boundary shift) · 7→1.5.6 (line 2 KM-only †) · **8 = Kumbhakonam Vulgate only** (†, omitted in BORI CE) · 9→1.5.7 · 10→1.5.8.
 
 ---
 
-# Storyline
+## Ch. 5 opens — the title
+
+The chapter is titled **Bhṛguvaṃśakathanam** ("the telling of Bhṛgu's lineage") / **Pulomāpahāraḥ** ("the abduction of Pulomā") / **Pulomāgrisaṃvādaśca** ("and the colloquy of Pulomā and Agni").
+
+### 1.5.1 — Śaunaka's question
+
+> पुराणमखिलं तात पिता तेऽधीतवान्पुरा। भारताध्ययनं सर्वं कृष्णद्वैपायनात्तदा। कच्चित्त्वमपि तत्सर्वमधीषे रौमहर्षणे ॥ १ ॥
+
+**Translation:** Śaunaka said: "Your father of old studied the entire Purāṇa, O dear one, and the whole study of the Bhārata from Kṛṣṇa Dvaipāyana at that time. Do you too recite all of that, O son of Romaharṣaṇa?"
+
+**Analysis:** This is a **six-quarter śloka** (satpāda) in the Kumbhakonam text — the middle line ("and the whole study of the Bhārata from Kṛṣṇa Dvaipāyana") is a Kumbhakonam-only addition (†); BORI CE 1.5.1 is a four-quarter verse that omits it and reads *lomaharṣaṇe*. The patronymic again: Sauti's father, Romaharṣaṇa (Lomaharṣaṇa), studied the Bhārata directly from Vyāsa — the chain of transmission is named in full.
+
+**Significance:** Śaunaka is not only asking for a story; he is asking Sauti to *certify his lineage of learning*. The epic's authenticity is built from such chains: Vyāsa → Romaharṣaṇa → Sauti → Śaunaka's assembly.
+
+### 1.5.2 — What the Purāṇa holds
+
+> पुराणे हि कथा दिव्या आदिवंशाश्च धीमताम्। कथ्यन्ते ये पुराऽस्माभिः श्रुतपूर्वाः पितुस्तव ॥ २ ॥
+
+**Translation:** "For in the Purāṇa are recounted divine narratives and the primeval lineages of the wise, which we heard in former times from your father."
+
+**Analysis:** *Ādi-vaṃśāḥ* — "primeval lineages" — the genealogical genre par excellence. Śaunaka positions the coming recitation within the Purāṇic corpus: divine tales (*kathā divyāḥ*) and ancestral lineages.
+
+**Significance:** The Bhārgava lineage is thus framed as *purāṇic* — the epic is consciously drawing on the Purāṇa genre of genealogy.
+
+### 1.5.3 — The request
+
+> तत्र वंशमहं पूर्वं श्रोतुमिच्छामि भार्गवम्। कथयस्व कथामेतां कल्याः स्मः श्रवणे तव ॥ ३ ॥
+
+**Translation:** "Among them, I desire first to hear the lineage of the Bhārgavas. Recount this narrative — we are ready and eager to hear it from you!"
+
+**Analysis:** *Bhārgavam* — "of Bhṛgu" — the lineage that will become the epic's own frame within the frame (Bhṛgu's descendants recur throughout the Mahābhārata). *Kalyāḥ smaḥ śravaṇe tava* — "we are ready (kalyāḥ) for hearing you" — the audience's formal consent.
+
+**Significance:** The Bhārgava lineage is chosen *first* among all narratives. This is a programmatic choice — the text will return to Bhṛgu's house again and again (Cyavana, Ruru, Śunaka, and later Uttaṅka-adjacent cycles).
+
+### 1.5.4 — Sauti's chain of transmission
+
+> यदधीतं पुरा सम्यन्द्धिजश्रेष्ठर्महात्मभिः। वैशांपायनविप्राग्यैस्तैश्चापि कथितं यथा ॥ ४ ॥
+
+**Translation:** Sauti said: "That which was properly studied of old by the great-souled foremost of the twice-born, headed by Vaiśampāyana and other eminent Brāhmaṇas, and just as it was recited by them—"
+
+**Analysis:** Here the chain doubles: Vaiśampāyana (Vyāsa's disciple, the epic's internal narrator) heads a list of brāhmaṇas who studied the text; then Sauti's father studied it from them, and Sauti from his father. The relay is: Vyāsa → Vaiśampāyana → (brāhmaṇas) → Romaharṣaṇa → Sauti.
+
+**Significance:** The epic is asserting multiple parallel transmission chains — the Bhārata was studied both by the *śrotriya* assembly at Janamejaya's satra (Vaiśampāyana) and by the sūta lineage (Sauti's father). Both streams converge in this telling.
+
+### 1.5.5 — The chain continues
+
+> यदधीतं च पित्रा मे सम्यक्चैव ततो मया। तावच्छणुष्व यो देवैः सेन्द्रैः सर्षिमरुद्गणैः ॥ ५ ॥
+
+**Translation:** "And that which was studied by my father, and thereafter thoroughly by me from him — hear now of that lineage which by the gods with Indra, the sages, and the Marut hosts—"
+
+**Analysis:** The sentence is deliberately left suspended (*tāvac chṛṇuṣva…* — "hear now…") across the verse break — it will resolve in 1.5.6. The catalogue of divine witnesses (*devaiḥ sendraiḥ sarṣi-marud-gaṇaiḥ*) establishes the cosmic audience for the lineage.
+
+**Significance:** The genealogy is witnessed by gods, sages, and storm-hosts — its authority is divine as much as human.
+
+### 1.5.6 — The lineage is revered
+
+> पूजितः प्रवरो वंशो भार्गवो भूगुनन्दन। इमं वंशमहं पूर्वं भार्गवं ते महामुने ॥ ६ ॥
+
+**Translation:** —is revered: that foremost lineage of the Bhārgavas, O delight of Bhṛgu's line! This very Bhārgava lineage I shall first [recount] unto you, O great sage—
+
+**Analysis:** *Pravarāḥ* — "foremost, excellent" — also the technical term for the line of ancestors invoked at ritual moments. The Bhārgava lineage is *pūjitaḥ* — revered. Kumbhakonam 1.5.6 spans BORI CE 1.5.5–6 (verse boundaries shift across recensions, per the apparatus).
+
+**Significance:** The genealogy is treated as a sacred object, worthy of worship — *vamśa* is not just pedigree, it is a ritual category.
+
+### 1.5.7 — Bhṛgu's birth
+
+> निगदामि यथायुक्तं पुराणाश्रयसंयुतम्। भूगुर्महर्षिर्भगवान्त्रह्मणा वै स्वयंभुवा ॥ ७ ॥
+
+**Translation:** I shall proclaim it as is fitting, united with the foundational lore of the Purāṇas. The blessed great sage Bhṛgu, by Brahmā the Self-Existent—
+
+**Analysis:** *Brahmaṇā vai svayambhuvā* — Bhṛgu is presented as born of Brahmā himself (the Self-Existent). The line is suspended across the verse break again — the birth story completes in 1.5.8. The second line is a Kumbhakonam-only hemistich (†); BORI CE 1.5.6 treats the material differently.
+
+**Significance:** Bhṛgu's origin from Brahmā makes the lineage *cosmogonic* — it reaches to the creation itself, the lineage of priests born from the creator's own mind/body.
+
+### 1.5.8 — Bhṛgu from the fire
+
+> वरुणस्य क्रतौ जातः पावकादिति नः श्रुतम्। भूगोः सुदयितः पुत्रश्ष्यवनो नाम भार्गवः ॥ ८ ॥
+
+**Translation:** Was born from the fire at the sacrifice of Varuṇa — thus have we heard. Bhṛgu's deeply beloved son was the Bhārgava named Cyavana.
+
+**Analysis:** **This entire verse is Kumbhakonam Vulgate only** (†) — it is omitted in BORI CE. The story: Bhṛgu was born from the sacrificial fire (*pāvaka*) of Varuṇa's sacrifice (*varuṇasya kratau*). This fire-birth is the mythic charter of the brahminical lineage — born of ritual fire, the priests are fire made human. His son Cyavana will be the great anti-hero of a later chapter (1.6).
+
+**Significance:** The fire-birth and the Varuṇa connection explain the lineage's ritual authority: born from the *agni* of a god's sacrifice, the Bhārgavas embody the sacrificial fire itself. (BORI CE omits it — a notable recension difference.)
+
+### 1.5.9 — Cyavana's heir
+
+> च्यवनस्य च दायादः प्रमतिर्नाम धार्मिकः। प्रमतेरप्यभूत्पुत्रो घृताच्यां रुरुरित्युत ॥ ९ ॥
+
+**Translation:** And Cyavana's heir was the righteous Pramati by name; and unto Pramati was born a son, Ruru, from [the Apsaras] Ghṛtācī.
+
+**Analysis:** The genealogy accelerates: Cyavana → Pramati → Ruru. Ruru is born from the Apsaras Ghṛtācī — the lineage has divine and celestial blood. (BORI CE 1.5.7 merges 1.5.8–9 into a six-quarter verse.)
+
+**Significance:** The Apsaras mother seeds the later Ruru story (a famous narrative of love, penance, and a snake's death — ch. 8–9). The genealogy is not just a list; it is a table of contents for future tales.
+
+### 1.5.10 — Śunaka, the ancient forebear
+
+> रुरोरपि सुतो जज्ञे शुनको वेदपारगः। प्रमद्धरायां धर्मात्मा तव पूर्वपितामहः ॥ १० ॥
+
+**Translation:** From Ruru likewise was born a son, Śunaka, who crossed to the farthest shore of the Vedas, righteous-souled, from Pramadvarā — he was your ancient forebear.
+
+**Analysis:** The genealogy lands home: **Śunaka is Śaunaka's own ancestor** (*tava pūrva-pitāmahaḥ* — "your ancient forebear"). The lineage being recited is the speaker's own family tree. Śunaka is *veda-pāragaḥ* — "one who has crossed to the far shore of the Vedas."
+
+**Significance:** The frame closes into a mirror: Sauti tells Śaunaka his own ancestry — and the Bhārgava lineage is revealed to be the lineage of the *listeners*. The epic's frame narrative is self-referential: the story of Bhṛgu's house is the story of the house that is listening.
+
+---
+
+## Storyline — 1.5.11–20 [Paulomaparva]
 
 We are inside the great frame of the epic, [Pauṣyaparva] having closed with Janamejaya's wrath and the seed of the Sarpa Satra. Now, in [Paulomaparva], Śaunaka has asked Sauti to recite the Bhārgava lineage (1.5.1–10) — and in asking how Cyavana earned his name (1.5.12), he unknowingly opens a story that begins in peace and ends in fire.
 
@@ -184,18 +291,39 @@ What comes next: this claim will be put to Agni, the fire, in the confrontation 
 
 ---
 
-# Story Analysis
+# Story Analysis — 1.5.1–10
 
-This block is the exposition of the Pulomāpahāraḥ — and it is built like a hinge: everything here is quiet, orderly, and domestic, precisely so that the violence to come will feel like a crack through a beloved home rather than a plot point. We open inside the frame of the epic, the scholar's table: Śaunaka has asked Sauti to unfold the lineage of the Bhārgavas, and now, pausing on the name of Cyavana, he asks the question that will secretly open a whole story — for in this world a name is never arbitrary, it is a compressed tale, and *Cyavana* means "the fallen one", a fall the audience has not yet seen. Sauti obliges, and the narrative steps down into the hermitage of Bhṛgu, the ideal of the brahminical household: a wife dearly beloved, the pure and renowned Pulomā, pregnant with the seed of her husband's line. There is a serene, almost sacred completeness to this picture — the even-tempered wife, the embryo taking form, the future itself waiting patiently — and the text slows to let us feel it, grammatically suspended like the pregnancy it describes.
+This block opens the first tale of the Paulomaparva. With the frame closed (1.4.11, rendered in pauloma_1_4_1-11.md), Śaunaka asks his first question — the Bhārgava lineage — and the answer is a genealogy that turns out to be his own. The request comes first: Śaunaka asks for the Bhārgava lineage before anything else, as if the epic itself must begin by grounding its own speakers. Sauti obliges, and authenticates his source — the transmission chain running Vyāsa → Vaiśampāyana / Romaharṣaṇa → Sauti — so that what follows is not invention but authorized memory. Then the lineage unfolds: Bhṛgu, fire-born from Varuṇa's sacrifice, begets Cyavana, who begets Pramati, who begets Ruru — born of the celestial nymph Ghṛtācī — who begets Śunaka, the very seer who is listening at this moment. The movement is from the universal to the personal: Brahmā's creation and the cosmic fire, down to the listener's own grandfather. The Mahābhārata's frame is thus a genealogy of ritual authority — the speaker and the listener are kin, joined through the fire-born line of Bhṛgu, and the story of Bhṛgu's house is the story of the house that is listening.
 
-Then the hinge turns. Bhṛgu, foremost of dharma's upholders, leaves for his ritual ablution — the very act of piety opening the door — and in the same instant the Rākṣasa named Puloman arrives at the hermitage. The names rhyme like fate: Puloman and Pulomā, the demon and the woman, nearly one word, almost a marriage of names that was once intended. He sees her, and the epic's psychology takes over: desire is not something he feels but something that *possesses* him, a spirit that enters and drains his reason — he is tormented and delighted at once, pain and pleasure fused, which is precisely what obsession is. And the tragedy is doubled by her virtue: Pulomā, lovely and blameless, does exactly what dharma demands — she honors the guest with forest fare, fruit and roots, performing the sacred duty of hospitality for the very man who is even then rejoicing at his chance to take her. Her kindness is the occasion of her danger, and the text makes sure we feel the irony before it lets us see the plot.
+**The arc, scene by scene:**
 
-The last two verses release the true spring of the story. Puloman exclaims "It is accomplished!" — before anything has been done — and we learn why: this is not a random ravisher but a claimant. Pulomā had once been chosen by him first; the grief of that broken betrothal has rankled in his heart for years, a wound that never healed, a wrong he believes he is owed. He is not merely lustful — he is grief turned predatory, carrying his grievance like a debt to collect. That belief is the engine of everything that follows: it will be put to Agni, the fire, as a legal case, and the verdict will hinge on the cruel distinction this block quietly sets up — being *first* is not the same as being *ritually valid*, and the truth-speaking sage of the opening verses has already planted the standard by which the fire itself will be judged. And all the while, in the silence of the hermitage, the embryo waits — Cyavana, the fallen one, already present, already ready to fall from the womb in wrath and answer the name-question with his own fire.
+1. **The request (1–3):** Śaunaka asks for the Bhārgava lineage first — the epic grounding its own speakers.
+2. **The transmission chain (4–5):** Sauti authenticates his source — Vyāsa → Vaiśampāyana / Romaharṣaṇa → Sauti.
+3. **The lineage itself (6–10):** Bhṛgu (fire-born from Varuṇa's sacrifice) → Cyavana → Pramati → Ruru (from Ghṛtācī) → Śunaka — Śaunaka's own forebear.
 
-**Recension note:** 19–20 are Kumbhakonam-only. Without them, BORI CE loses the demon's motive entirely — he becomes a random ravisher rather than a claimant with a case. The Kumbhakonam recension gives the story its moral complexity, and makes the Agni confrontation intelligible.
+**Character studies:**
 
-**Embedding-confirmed resonances:** the payoff at 1.6.12 (Pulomā's testimony: "by Agni was I pointed out to that Rākṣasa"); the weeping mother witnessed by Brahmā at 1.6.5; and the epic's recurring trope of the endangered brahmin household at 1.198.13.
+- **Śaunaka** — the listener who becomes the story's destination. His question makes the genealogy recursive: he asks for the lineage and receives his own ancestry. The audience is turned into the subject.
+- **Sauti** — the bard as authenticator. He does not simply narrate; he establishes the chain of custody of the tale, making himself a link in a sacred transmission.
+- **Bhṛgu** — the fire-born ancestor. His origin from Varuṇa's sacrifice makes the lineage's power literally fiery — a charter for everything that follows in the Paulomaparva.
+
+**Themes:**
+
+- **Genealogy as authorization:** to tell a story in this world is to prove your lineage — both the teller's and the tale's. The frame is the epic's claim about its own authority.
+- **Frame as mirror:** the Bhārgava lineage is the lineage of the listeners — the frame narrative is self-referential, collapsing the distance between story and audience.
+- **Fire as origin:** Bhṛgu's fire-birth seeds the whole parva — the fire that will judge, curse, and burn.
+
+**What comes next:** the frame closes into content — 1.5.11–20 (included here) opens Pulomā's peril, and 1.5.21–36 brings the confrontation with Agni and the curse.
+
+**Recension note:** 1.5.8 (Bhṛgu's fire-birth) is Kumbhakonam-only — BORI CE omits it entirely, making the lineage's origin less explicitly fire-born. The Kumbhakonam recension preserves the mythic charter; the critical edition prunes it.
+
+**Embedding-confirmed resonances:**
+
+- 1.8.1 (sim 0.825) — the exact continuation: "Cyavana begot upon Sukanyā… Pramati… Ruru… Śunaka" — Sauti's own later recitation of the same lineage.
+- 1.6.9 (sim 0.835) — the Cyavana–Sukanyā narrative (ch. 6) — the lineage's next chapter.
+- 1.2.2 (sim 0.817) — the Parvasaṅgraha summary — the epic's own table of contents, confirming this genealogy is the epic's spine.
+- 1.59.1 / 1.58.4 / 1.16.1 — the recurring Śaunaka–Sauti frame echoes.
 
 ---
 
-**Pipeline note:** Verses 16–20 carried duplicated Sanskrit in the DB (OCR marker-loss on page 386); corrected from raw OCR page 386 on 2026-12-07. BORI CE mapping per the edition's apparatus; 19–20 are KM-only †.
+**Pipeline note:** Sanskrit for ch. 5 rows was initially duplicated/absent in the DB (OCR marker-loss); corrected from OCR even pages and re-applied from renders on 2026-12-07 (v16–20 corrected from raw OCR page 386). Ch. 5 has 36 verses total; this file merges ranges 1–10 and 11–20 into a single 20-shloka render (2026-12-07). The ch. 4 closing verse 1.4.11 lives in pauloma_1_4_1-11.md; ch. 5 verses 21–36 remain in pauloma_1_5_21-30.md / pauloma_1_5_31-36.md.

@@ -1,8 +1,8 @@
-# Paulomaparva — 1.4.1–10 (The Frame Opens)
+# Paulomaparva — 1.4.1–11 (The Frame Opens)
 
-> **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 4 (Paulomaparva), verses 1–10.
+> **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 4 (Paulomaparva), verses 1–11.
 > **Sanskrit:** Indra OCR, pages 376 & 378 (corrected from OCR duplication on 2026-12-06; see pipeline note).
-> **BORI CE apparatus:** 1→BORI CE 1.4.2 (line 2 Kumbhakonam-only †) · 2→1.4.3 · 3→1.4.3 (line 2 KM-only †) · 4→1.4.4 · 5→1.4.5 · 6–10→1.4.6–10 (identical except noted variants).
+> **BORI CE apparatus:** 1→BORI CE 1.4.2 (line 2 Kumbhakonam-only †) · 2→1.4.3 · 3→1.4.3 (line 2 KM-only †) · 4→1.4.4 · 5→1.4.5 · 6–10→1.4.6–10 (identical except noted variants) · 11→BORI CE 1.4.11.
 
 ---
 
@@ -126,27 +126,51 @@
 
 ---
 
-# Story Analysis
+## 1.4.11 — Śaunaka takes his seat
 
-This is the **opening of a new narrative frame**: the Paulomaparva. The chapter is an overture — no story yet told, only the conditions for storytelling. And those conditions are ritual through and through:
+> ऋत्वक्ष्वथ सदस्येषु स वै गृहपतिस्तदा। उपविष्टेषूपविष्टः शौनकोऽथाब्रवीदिदम् ॥ ११ ॥
 
-1. **The narrator's obeisance** (1): Sauti stands with joined palms, offering the next tale like an oblation.
-2. **The audience's protocol** (2–3): the sages will question; the dīrgha-satra gives time.
-3. **The guru's authority** (4–7): Śaunaka is described, awaited, and given the throne — speech follows only his questioning.
-4. **The ritual completion** (8–10): Śaunaka finishes his duties, arrives, sits — and the frame closes.
+**Translation:** Then, when the officiating priests and the assembly members had taken their seats, that master of the household sacrifice, Śaunaka, took his seat and spoke these words.
 
-The Uttaṅka story (Pauṣya) is explicitly tied to the Sarpa Satra as *nimittāntaram* — "another cause." Each tale told in the satra is, in a sense, fuel for the great sacrifice. The frame narrative is not decorative; it is the epic's claim about itself: this text is a sacrificial performance.
+**Analysis:** *Gṛha-patiḥ* — "master of the ritual household" — the title recurs for Śaunaka. The protocol is complete: priests (*ṛtvikṣu*), assembly (*sadasyeṣu*), and preceptor all seated. The verb chain — *upaviṣṭeṣūpaviṣṭaḥ* (seated among the seated) — ritualizes the moment: Śaunaka's sitting completes the geometry of the assembly, and his speaking opens the storytelling.
 
-**Embedding cross-references** (retrieved from the Adi verse index, bge-m3 Q8_0, semantic search — the default path):
-
-- **1.16.1** (sim 0.798) — Śaunaka: "O Sauti, recount unto us once more in full detail this narrative of the righteous sage..." — the same framing voice, asking for the Āstīka tale
-- **1.68.146** (sim 0.786) — (frame echo, sacrificed assembly context)
-- **1.13.7** (sim 0.776) — Śaunaka: "I desire to hear without remainder this captivating tale..." — again the begging-of-narrative formula
-- **1.30.43** (sim 0.770) — (Anukramaṇikā-era summary echo)
-- For the Uttaṅka→Sarpa Satra link: **1.20.8** (sim 0.861), **1.11.18** (0.812), **1.60.1** (0.802), **1.56.11** (0.800) — the satra's frame and Takṣaka's pursuit
-
-The embedding retrieval confirms that the Śaunaka–Sauti framing is a *recurring* motif — the same gesture appears at 1.13, 1.16, and elsewhere, and the Uttaṅka thread is explicitly connected to the satra (1.20.8). The open questions of Pauloma will be answered by the same frame.
+**Significance:** The chapter closes on the threshold. The frame set in 1.4.1–10 is now physically complete — the guru is enthroned, and the next line he speaks will be a question. Storytelling is about to begin.
 
 ---
 
-**Pipeline note:** The Sanskrit for 1.4.4/5, 6/7, 9/10 was initially duplicated in the DB (OCR marker-loss artifact); corrected from OCR pages 376/378 source on 2026-12-06. The verse 1.4.11 (present in OCR/md, BORI CE 1.4.11) sits just beyond this render's range.
+# Story Analysis
+
+This is the opening of a new narrative frame: the Paulomaparva. The chapter is an overture — no story yet told, only the conditions for storytelling. And those conditions are ritual through and through. Sauti stands with joined palms, offering the next tale like an oblation; the sages will question, and the dīrgha-satra gives them time; Śaunaka is described, awaited, and given the throne — speech follows only his questioning. When Śaunaka finishes his duties, arrives, sits, and speaks, the frame closes and the storytelling can begin. The Uttaṅka story from the Pauṣyaparva is explicitly tied to the Sarpa Satra as *nimittāntaram* — "another cause" — and each tale told in the satra is, in a sense, fuel for the great sacrifice. The frame narrative is not decorative; it is the epic's claim about itself: this text is a sacrificial performance.
+
+**The arc, scene by scene:**
+
+1. **The narrator's obeisance (1):** Sauti stands with joined palms, offering the next tale like an oblation.
+2. **The audience's protocol (2–3):** the sages will question; the dīrgha-satra gives time.
+3. **The guru's authority (4–7):** Śaunaka is described, awaited, and given the throne — speech follows only his questioning.
+4. **The ritual completion (8–11):** Śaunaka finishes his duties, arrives, sits, and speaks — and the frame closes.
+
+**Character studies:**
+
+- **Sauti** — the bard as oblate: he offers the tale as a sacrifice, standing with joined palms. His role is liturgical.
+- **Śaunaka** — the guru whose authority gates the speech. Nothing is told until he asks; the frame makes the listener the priest of the telling.
+- **The sages** — the ritual audience, bound by the dīrgha-satra's time, their questions the engine of the narrative.
+
+**Themes:**
+
+- **Storytelling as sacrifice:** each tale is fuel for the satra; the frame is the epic's claim that this text is a sacrificial performance.
+- **Authority of the listener:** speech follows only the guru's questioning — the audience is not passive but priestly.
+- **Ritual time:** the dīrgha-satra gives the space for the whole epic — the frame is literally the ceremony that hosts it.
+
+**What comes next:** with the frame closed at 1.4.11, the Paulomaparva's first tale begins immediately — the Bhṛgu lineage (ch. 5) and Pulomā's story, whose fire will echo the satra's fire.
+
+**Recension note:** The Sanskrit for 1.4.4/5, 6/7, 9/10 was initially duplicated in the DB (OCR marker-loss artifact); corrected from OCR pages 376/378 on 2026-12-06. The closing verse 1.4.11 (BORI CE 1.4.11) is included in this render.
+
+**Embedding-confirmed resonances:**
+
+- 1.16.1 (sim 0.798) — Śaunaka: "O Sauti, recount unto us once more in full detail this narrative of the righteous sage…" — the same framing voice, asking for the Āstīka tale.
+- 1.13.7 (sim 0.776) — Śaunaka: "I desire to hear without remainder this captivating tale…" — again the begging-of-narrative formula.
+- 1.20.8 (sim 0.861) / 1.11.18 (0.812) / 1.60.1 (0.802) / 1.56.11 (0.800) — the Uttaṅka→Sarpa Satra link: the satra's frame and Takṣaka's pursuit.
+
+---
+
+**Pipeline note:** The Sanskrit for 1.4.4/5, 6/7, 9/10 was initially duplicated in the DB (OCR marker-loss artifact); corrected from OCR pages 376/378 on 2026-12-06, and re-applied from this render on 2026-12-07 (the DB still held duplicates until the merge). The closing verse 1.4.11 (BORI CE 1.4.11) is included in this render.
