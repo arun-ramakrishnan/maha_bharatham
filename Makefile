@@ -1,29 +1,32 @@
 PY = .venv/bin/python3
 H = helpers
-PARVA ?= 1
-# Pipeline scripts are shared: they live in the Adi parva directory and take
-# --parva N to route to any parva's data dir (parva_info()). This resolves to
-# the script dir, not the DATA dir (which may lack copies of the scripts).
-SCRIPTS_DIR = $(shell $(PY) -c 'import sys; sys.path.insert(0,"helpers"); from parva_io import parva_info; print(parva_info(1)[1])')
+# PARVA is optional everywhere it appears: 0 = whole unified store (default
+# for query/exact); eval defaults to Sabha (2, the RRF trial set).
+PARVA ?= 0
 
-.PHONY: help bge-server bge-status bge-stop query exact fresh-check fresh-apply \
-        normalize attach embed eval
+.PHONY: help bge-server bge-status bge-stop query exact eval \
+        sana-check sana-apply katha-check katha-fresh katha-query \
+        doc-fresh doc-query master-query search-fresh
 
 help:
-	@echo "sanathanam tooling (uses .venv, local to this repo):"
-	@echo "  PARVA=N (default 1) selects the parva for query/exact/fresh/normalize/attach/embed/eval"
+	@echo "sanathanam tooling (unified store Parvas/shlokas.duckdb + katha + doc + git legs):"
 	@echo ""
-	@echo "  make bge-server    Start bge-m3 Q8_0 llama-server leg (:8734)"
-	@echo "  make bge-status     Health probe: process + port + embedding dims"
-	@echo "  make bge-stop       Stop the leg (exact PID TERM)"
-	@echo "  make query Q=\"...\"  Semantic top-k verse retrieval (default top-8, PARVA-aware)"
-	@echo "  make exact K=1.174.4  Typed-key exact verse lookup (PARVA-aware)"
-	@echo "  make normalize       Build verse rows from pdf_pipeline md into parva DB"
-	@echo "  make attach          Attach sanskrit from OCR slices (PARVA-aware)"
-	@echo "  make embed           Embed missing rows via served Q8_0 (PARVA-aware)"
-	@echo "  make eval            Golden retrieval eval, MRR@10 (PARVA-aware)"
-	@echo "  make fresh-check     Drift report (verses / sanskrit / embedding, PARVA-aware)"
-	@echo "  make fresh-apply     Attach sanskrit + embed missing rows (PARVA-aware)"
+	@echo "  make bge-server      Start bge-m3 Q8_0 llama-server leg (:8734)"
+	@echo "  make bge-status      Health probe: process + port + embedding dims"
+	@echo "  make bge-stop        Stop the leg (exact PID TERM)"
+	@echo '  make query Q="..."   Semantic verse search (PARVA=0 all parvas, PARVA=N to scope)'
+	@echo '  make exact K=2.70.16 Typed-key verse lookup (PARVA=0 all, else per-parva)'
+	@echo "  make eval            Golden-set eval, MRR@10 (PARVA=2 Sabha default, RRF serving shape)"
+	@echo "  make sana-check      sana leg drift report (sanskrit/vector gaps)"
+	@echo "  make sana-apply      sana leg fill (embed missing rows via :8734)"
+	@echo "  make katha-check     katha story-index drift report"
+	@echo "  make katha-fresh     katha story-index rebuild"
+	@echo '  make katha-query Q="..."  Search story renders'
+	@echo "  make doc-fresh       doc leg index rebuild"
+	@echo '  make doc-query Q="..."    Search docs'
+	@echo '  make master-query Q="..." Federated search: sana+katha+doc+git legs'
+	@echo "  make search-fresh           Composite gate, all legs (exit 1 if stale)"
+	@echo "  make search-fresh APPLY=1   Rebuild every stale leg"
 
 bge-server:
 	$(H)/llama_bge_servers.sh start
@@ -40,20 +43,32 @@ query:
 exact:
 	$(PY) $(H)/sana_query.py --parva $(PARVA) --exact $(K)
 
-normalize:
-	$(PY) $(SCRIPTS_DIR)/normalize_verses.py --parva $(PARVA)
-
-attach:
-	$(PY) $(SCRIPTS_DIR)/attach_sanskrit.py --parva $(PARVA)
-
-embed:
-	$(PY) $(SCRIPTS_DIR)/embed_verses.py --parva $(PARVA)
-
 eval:
-	$(PY) $(SCRIPTS_DIR)/eval_golden.py --parva $(PARVA)
+	$(PY) Parvas/Adi_Parva/eval_golden.py --parva $(PARVA) --rrf
 
-fresh-check:
-	$(PY) $(H)/sana_fresh.py --check --parva $(PARVA)
+sana-check:
+	$(PY) $(H)/sana_fresh.py --check
 
-fresh-apply:
-	$(PY) $(H)/sana_fresh.py --apply --parva $(PARVA)
+sana-apply:
+	$(PY) $(H)/sana_fresh.py --apply
+
+katha-fresh:
+	$(PY) $(H)/katha_fresh.py --apply
+
+katha-check:
+	$(PY) $(H)/katha_fresh.py --check
+
+katha-query:
+	$(PY) $(H)/katha_query.py "$(Q)"
+
+doc-fresh:
+	$(PY) $(H)/fresh.py --apply --legs doc
+
+doc-query:
+	$(PY) $(H)/doc_query.py "$(Q)"
+
+master-query:
+	$(PY) $(H)/master_query.py "$(Q)"
+
+search-fresh:
+	$(PY) $(H)/fresh.py --check $(if $(APPLY),--apply)

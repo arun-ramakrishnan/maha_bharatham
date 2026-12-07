@@ -1,10 +1,230 @@
 [
-  {"query": "Arjuna spares the architect Maya after rescuing him at Khāṇḍava", "expected": [[2,1,2]], "note": "opening: Maya spared"},
-  {"query": "Maya describes a wondrous hoard of precious gems beside Lake Bindusaras within the assembly hall", "expected": [[2,3,4]], "note": "crystal hall gems"},
-  {"query": "Nārada grew eager to behold the wondrous virtues of the assembly hall", "expected": [[2,11,5]], "note": "Kaccit-praśna praise"},
-  {"query": "Śiśupāla challenges Kṛṣṇa promising to cleave his limbs in battle", "expected": [[2,70,16]], "note": "defiance speech"},
-  {"query": "Kṛṣṇa severs Śiśupāla's head with his celestial discus in battle", "expected": [[2,70,50]], "note": "death verse"},
-  {"query": "Duryodhana mistakes a crystal-clear pool for solid ground and tumbles into the water", "expected": [[2,74,6]], "note": "crystal-floor fall"},
-  {"query": "Śakuni proposes challenging Yudhiṣṭhira to a gambling match to strip him of his kingdom", "expected": [[2,75,21]], "note": "dice plot"},
-  {"query": "Karṇa orders Duḥśāsana to strip Draupadī in the assembly", "expected": [[2,90,36]], "note": "disrobing command"}
+ {
+  "query": "Arjuna spares the architect Maya after rescuing him at Khāṇḍava",
+  "expected": [
+   [
+    2,
+    1,
+    2
+   ]
+  ],
+  "note": "opening: Maya spared"
+ },
+ {
+  "query": "Maya describes a wondrous hoard of precious gems beside Lake Bindusaras within the assembly hall",
+  "expected": [
+   [
+    2,
+    3,
+    4
+   ]
+  ],
+  "note": "crystal hall gems"
+ },
+ {
+  "query": "Nārada grew eager to behold the wondrous virtues of the assembly hall",
+  "expected": [
+   [
+    2,
+    11,
+    5
+   ]
+  ],
+  "note": "Kaccit-praśna praise"
+ },
+ {
+  "query": "Śiśupāla challenges Kṛṣṇa promising to cleave his limbs in battle",
+  "expected": [
+   [
+    2,
+    70,
+    16
+   ]
+  ],
+  "note": "defiance speech"
+ },
+ {
+  "query": "Kṛṣṇa severs Śiśupāla's head with his celestial discus in battle",
+  "expected": [
+   [
+    2,
+    70,
+    50
+   ]
+  ],
+  "note": "death verse"
+ },
+ {
+  "query": "Duryodhana mistakes a crystal-clear pool for solid ground and tumbles into the water",
+  "expected": [
+   [
+    2,
+    74,
+    6
+   ]
+  ],
+  "note": "crystal-floor fall"
+ },
+ {
+  "query": "Śakuni proposes challenging Yudhiṣṭhira to a gambling match to strip him of his kingdom",
+  "expected": [
+   [
+    2,
+    75,
+    21
+   ]
+  ],
+  "note": "dice plot"
+ },
+ {
+  "query": "Karṇa orders Duḥśāsana to strip Draupadī in the assembly",
+  "expected": [
+   [
+    2,
+    90,
+    36
+   ]
+  ],
+  "note": "disrobing command"
+ },
+ {
+  "query": "the divine craftsman wrought a hall ringed with jeweled ramparts",
+  "expected": [
+   [
+    2,
+    3,
+    29
+   ]
+  ]
+ },
+ {
+  "query": "the Lord of the Gods sits on the supreme throne beside his great queen",
+  "expected": [
+   [
+    2,
+    7,
+    4
+   ]
+  ]
+ },
+ {
+  "query": "the kingdom waxed mighty under the king with counselors and merchant guilds",
+  "expected": [
+   [
+    2,
+    13,
+    17
+   ]
+  ]
+ },
+ {
+  "query": "a baby born in two halves joined into one whole heroic boy",
+  "expected": [
+   [
+    2,
+    17,
+    54
+   ]
+  ]
+ },
+ {
+  "query": "the heroes pressed onward toward the Magadhan capital full of citizens",
+  "expected": [
+   [
+    2,
+    21,
+    18
+   ]
+  ]
+ },
+ {
+  "query": "the enemy king sent his son forth with the family priest at the front",
+  "expected": [
+   [
+    2,
+    25,
+    53
+   ]
+  ]
+ },
+ {
+  "query": "steeds of hue like a parrot seized from a vanquished tribe",
+  "expected": [
+   [
+    2,
+    28,
+    27
+   ]
+  ]
+ },
+ {
+  "query": "the realm once guarded by the monkey sovereign and then his brother who aided Rama",
+  "expected": [
+   [
+    2,
+    32,
+    19
+   ]
+  ]
+ },
+ {
+  "query": "rules of duty assigned to the merchant and serving classes",
+  "expected": [
+   [
+    2,
+    41,
+    18
+   ]
+  ]
+ },
+ {
+  "query": "the mighty elder began to recount the wondrous birth of the god among the cowherds",
+  "expected": [
+   [
+    2,
+    51,
+    4
+   ]
+  ]
+ },
+ {
+  "query": "just as nymphs carry mead to the king of gods, the ocean brought a bronze pot of holy water",
+  "expected": [
+   [
+    2,
+    76,
+    36
+   ]
+  ]
+ },
+ {
+  "query": "when the son of Pandu loses himself to the madness of dice",
+  "expected": [
+   [
+    2,
+    86,
+    25
+   ]
+  ]
+ },
+ {
+  "query": "a vow to shatter a thigh with the mace in great battle",
+  "expected": [
+   [
+    2,
+    92,
+    32
+   ]
+  ]
+ },
+ {
+  "query": "bodies wrapped in deerskin, faces downcast in shame among gloating foes",
+  "expected": [
+   [
+    2,
+    101,
+    42
+   ]
+  ]
+ }
 ]

@@ -83,7 +83,7 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 7 Paulomaparva — Agni's withdrawal in wrath & Brahmā's conciliation (1–31)
 | Range | Status | File |
 |---|---|---|
-| 1.7.1–20 | ⏳ | pauloma_1_7_1-20.md |
+| 1.7.1–20 | ✅ | pauloma_1_7_1-20.md |
 | 1.7.21–31 | ⏳ | pauloma_1_7_21-31.md |
 
 ## Adhyay 8 Paulomaparva — story of Ruru, betrothal to Pramadvarā (1–27)

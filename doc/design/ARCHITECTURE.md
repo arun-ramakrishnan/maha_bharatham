@@ -15,7 +15,8 @@ rendering runbook).
 
 | Component | Path | Role |
 |---|---|---|
-| verses database | `Parvas/Adi_Parva/adi.duckdb` | single corpus store (duckdb, single-writer) |
+| vs database | `Parvas/Adi_Parva/adi.duckdb` | single corpus store (duckdb, single-writer) |
+| source base | https://itihasa.io/mahabharata | AI-assisted bilingual Kumbhakonam study edition (PDFs downloaded per parva under `/mnt/scratch/sync/Books/Sanskrit/MahaBharatha/`) |
 | normalize | `Parvas/Adi_Parva/normalize_verses.py` | md → `verses` table (10,961 rows) |
 | sanskrit attach | `Parvas/Adi_Parva/attach_sanskrit.py` | OCR slices → `verses.sanskritkrit` |
 | embed | `Parvas/Adi_Parva/embed_verses.py` | bge-m3 vecs → `verses.embedding` (backend switch) |
@@ -23,8 +24,14 @@ rendering runbook).
 | semantic query | `Parvas/Adi_Parva/verse_query.py` | cosine top-k (pilot-era) |
 | golden eval | `Parvas/Adi_Parva/eval_golden.py` | MRR@10 over 14 golden queries |
 | server manager | `helpers/llama_bge_servers.sh` | start/stop/restart/status for :8734 leg |
-| query front door | `helpers/sana_query.py` | unified exact+semantic+status CLI |
+| query front door | `helpers/sana_query.py` | unified exact+semantic+status CLI (source verses) |
 | refresh | `helpers/sana_fresh.py` | check/apply drift (search-fresh equivalent) |
+| story-render index | `helpers/katha_fresh.py` + `Parvas/katha.duckdb` | section-level index of `stories/*.md` (`sections` table) |
+| story query | `helpers/katha_query.py` | semantic/exact search over rendered stories |
+| doc index | `helpers/fresh.py` + `Parvas/doc_index.duckdb` | `doc_index(path, line_no, line_text)` lexical v1 |
+| doc query | `helpers/doc_query.py` | ILIKE search over doc/design + doc/procedures |
+| federated front door | `helpers/master_query.py` | fans out to sana:katha:doc legs (grouped/--flat) |
+| composite freshness | `helpers/fresh.py` | `--check`/`--apply` across all legs (`make search-fresh`) |
 | glue | `Makefile` | targets for all of the above |
 | bge-m3 Q8_0 model | `models/bge-m3-q8_0.gguf` | 634.6 MB, 1024-d, served on :8734 |
 | ocr slices | `Parvas/Adi_Parva/ocr_sanskrit/even_*.txt` | full 2,260 even-page Indra OCR output |

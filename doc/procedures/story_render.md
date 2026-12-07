@@ -67,10 +67,17 @@ grep -n "1.5.21\]\|1.5.22\]" Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md
 ```
 
 Read the **full spread** from the first to the last verse line (about ±40
-lines): this contains the complete English translation (not truncated — the
-DB `english` column is the same text but may be truncated in display), the
+lines): this contains the complete English translation, the
 editorial "Spread" summaries, the BORI CE collation tables, and the
 variants. These apparatus notes are what make the analysis "detailed".
+
+> **Correction (2026-12-07):** the earlier claim that the DB `english`
+> column "is the same text but may be truncated in display" was wrong —
+> ingestion had sliced each verse's translation to its FIRST PRINTED LINE
+> (~125 chars; 10,830/10,961 Adi rows < 200 chars). Repaired via
+> `helpers/fix_english_reslice.py` (md-join re-slice, 15,344/15,344
+> coverage, colophon stripped, no-shorter guard) + full re-embed.
+> Renders are unaffected either way: they pull the md spread directly.
 
 ### 3.3 Find the Sanskrit
 
@@ -119,13 +126,21 @@ EOF
 ## 5. Embedding retrieval (for analysis + cross-references)
 
 Embeddings are used to *enrich the analysis* (thematic links, echoes
-elsewhere in the epic), not as the source of verse text.
+elsewhere in the epic), not as the source of verse text. Two lenses now
+exist: `sana` (source verses) and `katha` (our own story renders), with
+the federated `master_query` as the single front door.
 
 ```bash
-# semantic top-k (default parva=1)
+# semantic top-k on source verses (default parva=1)
 .venv/bin/python3 helpers/sana_query.py "agney rasa, curse, truth vs falsehood" --parva 1 --topk 5
 # exact typed-key lookup
 .venv/bin/python3 helpers/sana_query.py --exact 1.6.12 --parva 1
+# semantic top-k on our rendered stories (katha index must be fresh)
+.venv/bin/python3 helpers/katha_query.py "Agni's curse pays off" --topk 5
+# federated: all legs at once
+.venv/bin/python3 helpers/master_query.py "Agni's curse pays off"
+# composite freshness gate: exit 0 if every leg is fresh
+.venv/bin/python3 helpers/fresh.py --check
 ```
 
 - Cross-reference hits that matter (e.g. the later payoff of a promise,
@@ -209,8 +224,11 @@ chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
   page as ground truth FIRST, then render — and record the fix in the
   Pipeline note as done on the render date.
 - Embedding resonances: retrieve for the block (e.g. via
-  `helpers/sana_query.py`), keep the relevant hits (self-hit, payoff,
-  consequence/echo), drop thin ones; cite with sim values.
+  `helpers/sana_query.py` for source verses, or `helpers/katha_query.py` /
+  `helpers/master_query.py` when the hit is one of our own story renders),
+  keep the relevant hits (self-hit, payoff, consequence/echo), drop thin
+  ones; cite with sim values. The katha index must be fresh first
+  (`make katha-check`; rebuild via `make katha-fresh`).
 
 ## 7. "Next 10" workflow
 
@@ -238,8 +256,32 @@ chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
 - `doc/design/PROJECT_MAP.md` — scaling plan
 - `doc/procedures/parva_parse.md` — ingestion/OCR runbook (DPI standards)
 - `helpers/parva_io.py` — path conventions, PARVA_MAP
-- `helpers/sana_query.py` — semantic/exact query CLI
+- `helpers/sana_query.py` — semantic/exact query CLI (source verses)
+- `helpers/katha_query.py` / `helpers/katha_fresh.py` — story-render index & search
+- `helpers/master_query.py` — federated front door (sana/katha/doc legs)
+- `helpers/doc_query.py` — doc leg search (doc/design + doc/procedures)
+- `helpers/fresh.py` — composite freshness gate (`make search-fresh`)
 - Exemplar story files: `Parvas/Adi_Parva/stories/pauloma_1_6_1-14.md`,
   `.../poushya_1_3_181-185.md`
 - Reference render (combined format, current): `Parvas/Adi_Parva/stories/
   pauloma_1_6_1-14.md` — the canonical shape for future blocks
+
+## 10. Chain navigation (post-render step)
+
+Every render carries a `> **Chain:**` line under its H1 linking the
+previous and next render in COVERAGE.md order (existing files only —
+⏳ pending rows never become dead links), plus the upa-parva thread
+label. This is what makes the files readable independently of the
+search stack: a reader can walk 1.5.21–36 → 1.6.1–14 → … without the
+CLI.
+
+- Generate/regenerate after each render batch:
+  `.venv/bin/python3 helpers/story_nav.py --apply` (idempotent; `--force`
+  rewrites stale links, e.g. after a new render lands).
+- Check coverage: `story_nav.py --check` (exit 1 = some render missing
+  the line).
+- COVERAGE.md section headers carry the upa-parva + description
+  (`## Adhyay N <Upaparva> — <description> (range)`); keep that shape.
+- After applying nav lines, re-index the katha leg
+  (`helpers/katha_fresh.py --apply`) — the H1 block is a section and
+  its text changed.

@@ -143,7 +143,12 @@ counts, ~75K in BORI). Plan:
    (Kumbhakonam number + BORI CE number + upaparva + adhyāya +
    Sanskrit text + English text + apparatus). The verify.json already
    gives per-page coverage per unit to catch OCR gaps.
-3. **Embeddings / search (deferred decision — ask user)**:
+ 3. **Embeddings / search (resolved 2026-12-07)**: hybrid pattern adopted —
+    `helpers/sana_query.py` (semantic + typed-key exact over verses),
+    `helpers/katha_query.py` (semantic over story renders), `helpers/doc_query.py`
+    (lexical v1 over docs), all under the federated `helpers/master_query.py`
+    with `helpers/fresh.py` as the composite freshness gate (`make search-fresh`).
+    (Historical options, kept for provenance:)
    - Option A: sentence-embeddings over the cleaned verse text (Sanskrit +
      English) in a vector store for semantic recall (repo pattern:
      `helpers/misc/master_query.py` federated index).

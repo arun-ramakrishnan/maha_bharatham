@@ -5,12 +5,18 @@ Mirrors the findata-graph helper shape (master_query / convo_query):
 one CLI, several modes, exact typed-key lookups never fall through to
 fuzzy search.
 
+Reads the unified verse store (Parvas/shlokas.duckdb — one `verses`
+table with a parva column; build via helpers/merge_verses_db.py).
+--parva N scopes everything to one parva (default 1; 0 = all parvas).
+
 Modes:
-  sana_query.py "<text>"          semantic top-k verse retrieval (default)
-  sana_query.py --exact 1.174.4   typed-key exact lookup (no fuzzy fallback)
-  sana_query.py --status          corpus status: rows, embedded, sanskrit coverage
-  sana_query.py --topk N          semantic mode result count (default 8)
-  sana_query.py --parva N         parva number (default 1; per-parva DB)
+  sana_query.py "<text>"            semantic top-k verse retrieval (default)
+  sana_query.py "<text>" --rrf      hybrid: cosine + lexical legs via RRF (k=60)
+  sana_query.py "<text>" --aliases  canonical-name expansion (Karṇa→Rādheya, …)
+  sana_query.py --exact 2.70.16     typed-key exact lookup (no fuzzy fallback)
+  sana_query.py --status            corpus status: rows, embedded, sanskrit coverage
+  sana_query.py --topk N            semantic mode result count (default 8)
+  sana_query.py --parva N           parva scope (default 1; 0 = all)
 
 Exit codes: 0 ok; 1 not-in-store (exact); 2 bad key / usage.
 """
@@ -23,14 +29,20 @@ import duckdb
 import numpy as np
 import requests
 
+SESSION = requests.Session()
+SESSION.trust_env = False  # localhost llama-server: never route via env http_proxy
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import name_aliases  # noqa: E402
 import parva_io  # noqa: E402
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
-KEY_RE = re.compile(r"^(?:1\.)?(\d+)\.(\d+)$")
+# any parva prefix: "2.70.16", "70.16"
+KEY_RE = re.compile(r"^(?:\d+\.)?(\d+)\.(\d+)$")
+RRF_K = 60
 
 _db_path = None
-PARVA = 1  # set from --parva in main(); used for display prefixes
+PARVA = 1  # set from --parva in main(); 0 = all parvas
 
 
 def db_connect():
@@ -39,25 +51,40 @@ def db_connect():
     except duckdb.IOException as e:
         print(f"duckdb read-only attach failed ({_db_path}) — writer lock held:")
         print(f"  {e}")
-        print("hint: a background embed/attach is running; query later, or")
-        print("      run `sana_fresh.py --check` to see drift.")
+        print("hint: a background embed/rebuild/merge is running; query later, or")
+        print("      run `helpers/fresh.py --check` to see drift.")
         sys.exit(1)
 
 
 def embed_http(texts):
-    r = requests.post(HTTP_URL, json={"input": list(texts)}, timeout=120)
+    r = SESSION.post(HTTP_URL, json={"input": list(texts)}, timeout=120)
     r.raise_for_status()
     return np.array([d["embedding"] for d in r.json()["data"]])
 
 
+def _parva_filter():
+    return f" AND parva = {int(PARVA)}" if PARVA else ""
+
+
 def cmd_status():
     db = db_connect()
-    total = db.execute("SELECT COUNT(*) FROM verses").fetchone()[0]
-    emb = db.execute("SELECT COUNT(*) FROM verses WHERE embedding IS NOT NULL").fetchone()[0]
-    sk = db.execute("SELECT COUNT(*) FROM verses WHERE sanskrit IS NOT NULL").fetchone()[0]
-    bori = db.execute("SELECT COUNT(*) FROM verses WHERE bori_ce IS NOT NULL").fetchone()[0]
-    print(f"verses            : {total}")
-    print(f"embedded (vec)    : {emb}")
+    total = db.execute("SELECT COUNT(*) FROM shlokas").fetchone()[0]
+    rows = db.execute(
+        "SELECT COUNT(*) FROM shlokas WHERE parva = ?", [PARVA]
+    ).fetchone()[0] if PARVA else total
+    emb = db.execute(
+        "SELECT COUNT(*) FROM shlokas WHERE embedding IS NOT NULL" + _parva_filter()
+    ).fetchone()[0]
+    sk = db.execute(
+        "SELECT COUNT(*) FROM shlokas WHERE sanskrit IS NOT NULL" + _parva_filter()
+    ).fetchone()[0]
+    bori = db.execute(
+        "SELECT COUNT(*) FROM shlokas WHERE bori_ce IS NOT NULL" + _parva_filter()
+    ).fetchone()[0]
+    scope = f"parva {PARVA}" if PARVA else "all parvas"
+    print(f"verses (store)     : {total}")
+    print(f"scope              : {scope} = {rows}")
+    print(f"embedded (vec)     : {emb}")
     print(f"sanskrit attached  : {sk}")
     print(f"bori_ce cross-ref : {bori}")
     db.close()
@@ -67,21 +94,25 @@ def cmd_status():
 def cmd_exact(key):
     m = KEY_RE.match(key.strip())
     if not m:
-        print(f"bad key {key!r}; expected e.g. 1.174.4")
+        print(f"bad key {key!r}; expected e.g. 2.70.16")
         return 2
     adh, verse = int(m.group(1)), int(m.group(2))
     db = db_connect()
     rows = db.execute(
-        "SELECT adhyaya, verse, verse_end, english, sanskrit, bori_ce "
-        "FROM verses WHERE adhyaya = ? AND verse = ?",
+        "SELECT parva, adhyaya, verse, verse_end, english, sanskrit, bori_ce "
+        "FROM shlokas WHERE parva = ? AND adhyaya = ? AND verse = ?",
+        [PARVA, adh, verse],
+    ).fetchall() if PARVA else db.execute(
+        "SELECT parva, adhyaya, verse, verse_end, english, sanskrit, bori_ce "
+        "FROM shlokas WHERE adhyaya = ? AND verse = ?",
         [adh, verse],
     ).fetchall()
     if not rows:
         print(f"not in store: {key}")
         db.close()
         return 1
-    for a, v, vend, en, sk, bori in rows:
-        print(f"[{PARVA}.{a}.{v}]" + (f"–{vend}" if vend != v else ""))
+    for rparva, a, v, vend, en, sk, bori in rows:
+        print(f"[{rparva}.{a}.{v}]" + (f"–{vend}" if vend != v else ""))
         if bori:
             print(f"  BORI CE: {bori}")
         if en:
@@ -92,27 +123,131 @@ def cmd_exact(key):
     return 0
 
 
-def cmd_semantic(q, k):
-    db = db_connect()
-    vec = embed_http([q])[0]
+def _load_universe(db):
+    """(keylist, normalized V, rows) for the numpy hybrid path."""
     rows = db.execute(
-        """
-        SELECT adhyaya, verse, verse_end, english, sanskrit,
-               list_cosine_similarity(CAST(embedding AS FLOAT[]), ?) AS sim
-        FROM verses
-        WHERE embedding IS NOT NULL
-        ORDER BY sim DESC
-        LIMIT ?
-        """,
-        [vec.tolist(), k],
+        "SELECT parva, adhyaya, verse, verse_end, english, sanskrit, embedding "
+        "FROM shlokas WHERE embedding IS NOT NULL" + _parva_filter()
     ).fetchall()
-    print(f"query: {q}  (backend=http :8734)\n")
-    for adh, v, vend, en, sk, sim in rows:
-        print(f"[{PARVA}.{adh}.{v}] sim={sim:.3f}")
+    V = np.vstack([np.asarray(r[6], dtype="float32") for r in rows])
+    V = V / np.maximum(np.linalg.norm(V, axis=1, keepdims=True), 1e-9)
+    keylist = [(r[0], r[1], r[2]) for r in rows]
+    return keylist, V, rows
+
+
+def _lexical_leg(rows, terms):
+    scored = []
+    for r in rows:
+        en = (r[4] or "").lower()
+        skt = (r[5] or "").lower()
+        c = sum(1 for t in terms if t in en or t in skt)
+        if c:
+            scored.append(((r[0], r[1], r[2]), c))
+    scored.sort(key=lambda kv: (-kv[1], kv[0]))
+    return [kx for kx, _c in scored]
+
+
+def _rrf_topk(legs, k=RRF_K, topk=8):
+    fused = {}
+    for hits in legs:
+        for i, kx in enumerate(hits):
+            fused[kx] = fused.get(kx, 0.0) + 1.0 / (k + i + 1)
+    return sorted(fused.items(), key=lambda kv: (-kv[1], kv[0]))
+
+
+def _chunk_leg(db, vecs, ncut):
+    """Chunk-level cosine leg -> ranked verse keys (max over chunk sims),
+    or None when the chunk table is empty/absent in scope."""
+    if PARVA:
+        n = db.execute(
+            "SELECT count(*) FROM shloka_chunks WHERE parva = ? AND embedding IS NOT NULL",
+            [PARVA],
+        ).fetchone()[0]
+    else:
+        n = db.execute(
+            "SELECT count(*) FROM shloka_chunks WHERE embedding IS NOT NULL"
+        ).fetchone()[0]
+    if not n:
+        return None
+    rows = db.execute(
+        "SELECT parva, adhyaya, verse, embedding FROM shloka_chunks "
+        "WHERE embedding IS NOT NULL" + _parva_filter()
+    ).fetchall()
+    best = {}
+    for qv in vecs:
+        qn = qv / max(float(np.linalg.norm(qv)), 1e-9)
+        for rp, adh, v, emb in rows:
+            e = np.asarray(emb, dtype="float32")
+            s = float(np.dot(e, qn) / max(float(np.linalg.norm(e)), 1e-9))
+            kx = (rp, adh, v)
+            if s > best.get(kx, -1.0):
+                best[kx] = s
+    order = sorted(best.items(), key=lambda kv: (-kv[1], kv[0]))
+    return [kx for kx, _s in order[:ncut]]
+
+
+def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True):
+    db = db_connect()
+    variants = name_aliases.variants(q) if aliases else [q]
+    vecs = embed_http(variants)
+    print(f"query: {q}  (backend=http :8734, parva={'all' if not PARVA else PARVA}, "
+          f"rrf={rrf}, aliases={aliases}, variants={len(vecs)})\n")
+
+    if not rrf and not aliases:
+        rows = db.execute(
+            """
+            SELECT parva, adhyaya, verse, verse_end, english, sanskrit,
+                   list_cosine_similarity(CAST(embedding AS FLOAT[]), ?) AS sim
+            FROM shlokas
+            WHERE embedding IS NOT NULL
+            """ + _parva_filter() + """
+            ORDER BY sim DESC
+            LIMIT ?
+            """,
+            [vecs[0].tolist(), k],
+        ).fetchall()
+        for rparva, adh, v, vend, en, sk, sim in rows:
+            print(f"[{rparva}.{adh}.{v}] sim={sim:.3f}")
+            if en:
+                print("  EN:", " ".join(en.split())[:220])
+            if sk:
+                print("  SK:", sk[:120])
+            print()
+        db.close()
+        return 0
+
+    keylist, V, rows = _load_universe(db)
+    ncut = max(k * 5, 40)
+    sims = None
+    for vec in vecs:
+        qn = vec / max(float(np.linalg.norm(vec)), 1e-9)
+        s = V @ qn
+        sims = s if sims is None else np.maximum(sims, s)
+    order = np.argsort(-sims)[:ncut]
+    cos_leg = [keylist[i] for i in order]
+    sim_by_key = {keylist[i]: float(sims[i]) for i in order}
+
+    terms = set(re.findall(r"\w+", q.lower()))
+    if aliases:
+        terms |= name_aliases.extra_terms(q)
+    lex_leg = _lexical_leg(rows, terms)[:ncut]
+
+    legs = [cos_leg, lex_leg]
+    if chunks:
+        chunk_leg = _chunk_leg(db, vecs, ncut)
+        if chunk_leg:
+            legs.append(chunk_leg)
+    fused = _rrf_topk(legs, topk=k)
+    meta_by_key = {(r[0], r[1], r[2]): r for r in rows}
+    for kx, fscore in fused:
+        rparva, adh, v, vend, en, skt, _emb = meta_by_key[kx]
+        sim = sim_by_key.get(kx)
+        score = f"sim={sim:.3f}" if sim is not None else "lex"
+        print(f"[{rparva}.{adh}.{v}] {score} rrf={fscore:.4f}")
         if en:
             print("  EN:", " ".join(en.split())[:220])
-        if sk:
-            print("  SK:", sk[:120])
+        if skt:
+            print("  SK:", skt[:120])
         print()
     db.close()
     return 0
@@ -122,16 +257,22 @@ def main():
     global _db_path, PARVA
     ap = argparse.ArgumentParser(description="sanathanam verse query front door")
     ap.add_argument("query", nargs="?", help="semantic query text")
-    ap.add_argument("--exact", metavar="KEY", help="typed-key exact lookup (1.174.4)")
+    ap.add_argument("--exact", metavar="KEY", help="typed-key exact lookup (2.70.16)")
     ap.add_argument("--status", action="store_true", help="corpus status")
     ap.add_argument("--topk", type=int, default=8)
-    ap.add_argument("--parva", type=int, default=1)
+    ap.add_argument("--parva", type=int, default=1, help="parva scope (1|2, 0=all)")
+    ap.add_argument("--rrf", action=argparse.BooleanOptionalAction, default=True,
+                    help="hybrid lexical+cosine via RRF k=60 (default on; --no-rrf for plain cosine)")
+    ap.add_argument("--aliases", action=argparse.BooleanOptionalAction, default=True,
+                    help="query-side canonical-name expansion (default on)")
+    ap.add_argument("--chunks", action=argparse.BooleanOptionalAction, default=True,
+                    help="chunk-level leg when shloka_chunks is populated (default on)")
     args = ap.parse_args()
 
-    try:
-        _short, _dir, _db_path = parva_io.parva_info(args.parva)
-    except KeyError as e:
-        print(f"error: {e}", file=sys.stderr)
+    _db_path = parva_io.SHLOKAS_DB
+    if not Path(_db_path).exists():
+        print(f"unified verse store missing: {_db_path}", file=sys.stderr)
+        print("build it: .venv/bin/python3 helpers/merge_verses_db.py", file=sys.stderr)
         sys.exit(2)
     PARVA = args.parva
 
@@ -142,7 +283,7 @@ def main():
     if not args.query:
         ap.print_help()
         sys.exit(2)
-    sys.exit(cmd_semantic(args.query, args.topk))
+    sys.exit(cmd_semantic(args.query, args.topk, args.rrf, args.aliases, args.chunks))
 
 
 if __name__ == "__main__":

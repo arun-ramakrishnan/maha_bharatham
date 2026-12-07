@@ -35,7 +35,7 @@ health() {
     local out code attempt
     code=unhealthy
     for attempt in 1 2 3; do
-        out=$(curl -s --max-time 45 http://127.0.0.1:$PORT/v1/embeddings \
+        out=$(curl -s --noproxy '*' --max-time 45 http://127.0.0.1:$PORT/v1/embeddings \
             -H "Content-Type: application/json" \
             -d '{"input":["अग्निमीळे पुरोहितं"]}' || true)
         code=$(echo "$out" | "$PY" -c "

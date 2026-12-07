@@ -12,6 +12,10 @@ For the next agent session: follow this file top to bottom.
 - The source edition is the **bilingual Kumbhakonam (Southern) facing-page
   study edition**: even pages = Sanskrit (Devanāgarī), odd pages = English,
   verse-by-verse BORI CE collation in the apparatus.
+- **Main source base**: https://itihasa.io/mahabharata (the AI-assisted
+  study edition that generates these PDFs; colophon credits Gemini Neon /
+  itihasa.io). This repo's inputs are the downloaded PDFs of that edition,
+  one per parva.
 - Place the PDF under:
   `/mnt/scratch/sync/Books/Sanskrit/MahaBharatha/<Name> Parva/*.pdf`
   (e.g. `Sabha Parva/Adhyayas_*.pdf`).
@@ -160,7 +164,7 @@ python3 Parvas/Adi_Parva/eval_golden.py --parva 2 --golden <dir>/golden_queries.
 ## 7. Verify end-to-end
 
 ```bash
-make fresh-check   # (add --parva) → expect embedding_missing=0
+make sana-check      # per-parva via script flag → expect embedding_missing=0
 make query Q="..." # semantic retrieval works on the new parva
 make exact K=2.1.1
 ```
