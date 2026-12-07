@@ -1,4 +1,5 @@
 # Pauṣyaparva — 1.3.1–20 (The Curse of Saramā → Janamejaya's Chaplain)
+> **Chain:** [« 1.2.381–396](parvasangraha_1_2_381-396.md) · **1.3.1–20** · [1.3.21–40 »](poushya_1_3_21-40.md) · thread: Pauṣyaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 3 (Pauṣyaparva), verses 1–20.
 > **Sanskrit:** Indra OCR, pages 288–298 (marker-split verified against DB; verses 11, 13, 18, 20 have no even-page Sanskrit — rendered from English).

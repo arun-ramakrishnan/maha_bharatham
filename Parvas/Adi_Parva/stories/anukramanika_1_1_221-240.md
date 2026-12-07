@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.221–240 (Karṇa, Droṇa, the Night, and the Curse)
+> **Chain:** [« 1.1.201–220](anukramanika_1_1_201-220.md) · **1.1.221–240** · [1.1.241–260 »](anukramanika_1_1_241-260.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 221–240.
 > **Sanskrit:** DB-corrected 2026-12-07 (OCR slices even_0098-0112.txt pages 90/92/94; concatenated sets split: 221–225, 226–228, 229–230, 231–235, 237–238, 239–240; singles clean: 236).

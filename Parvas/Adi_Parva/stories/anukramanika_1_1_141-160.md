@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.141–160 (The Pāṇḍavas in Hastināpura; Arjuna and Draupadī; the Rājasūya; the Seeds of the Dice Game)
+> **Chain:** [« 1.1.121–140](anukramanika_1_1_121-140.md) · **1.1.141–160** · [1.1.161–180 »](anukramanika_1_1_161-180.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 141–160.
 > **Sanskrit:** Indra OCR, pages 60–66 (verses 141–145, 146–148, 153, 155, 156–160 were concatenated in the DB — corrected 2026-12-07 from the raw OCR pages; see pipeline note).

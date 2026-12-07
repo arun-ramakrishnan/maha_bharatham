@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.21–40 (The Request for the Bhārata; the Invocation; Vyāsa's Composition)
+> **Chain:** [« 1.1.1–20](anukramanika_1_1_1-20.md) · **1.1.21–40** · [1.1.41–60 »](anukramanika_1_1_41-60.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 21–40.
 > **Sanskrit:** Indra OCR, pages 12–18 (verses 21–23, 26–28, 31–35, 36–40 were concatenated in the DB — corrected 2026-12-07 from the raw OCR pages; see pipeline note).

@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.161–180 (The Lament Begins: The Blind King's First Vow)
+> **Chain:** [« 1.1.141–160](anukramanika_1_1_141-160.md) · **1.1.161–180** · [1.1.181–200 »](anukramanika_1_1_181-200.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 161–180.
 > **Sanskrit:** Indra OCR, pages 68–74 (verses 161–162, 163–165, 166–170, 171–175, 176–177, 179–180 were concatenated in the DB — corrected 2026-12-07 from the raw OCR pages; see pipeline note).

@@ -1,4 +1,5 @@
 # Paulomaparva — 1.6.1–14 (Cyavana's Birth, the Demon's Destruction, the River of Tears, the Curse)
+> **Chain:** [« 1.5.21–36](pauloma_1_5_21-36.md) · **1.6.1–14** · thread: Paulomaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 6 (Cyavanotpattiḥ / Rakṣovināśaḥ / Agner Bhṛguśāpaśca), verses 1–14.
 > **Sanskrit:** Indra OCR, pages 394/396/398.

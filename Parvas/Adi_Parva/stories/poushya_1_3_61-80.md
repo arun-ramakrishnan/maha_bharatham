@@ -1,4 +1,5 @@
 # Pauṣyaparva — 1.3.61–80 (The Aśvins' Boon; Baida the Disciple)
+> **Chain:** [« 1.3.41–60](poushya_1_3_41-60.md) · **1.3.61–80** · [1.3.81–100 »](poushya_1_3_81-100.md) · thread: Pauṣyaparva
 
 > **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 3 (Pauṣyaparva), verses 61–80.
 > **Sanskrit:** Indra OCR, even pages 308–316 (marker-split verified against DB; all 20 verses attested).

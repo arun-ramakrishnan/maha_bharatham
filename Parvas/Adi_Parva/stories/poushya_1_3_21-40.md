@@ -1,4 +1,5 @@
 # Pauṣyaparva — 1.3.21–40 (Dhaumya's Disciples: Āruṇi → Upamanyu)
+> **Chain:** [« 1.3.1–20](poushya_1_3_1-20.md) · **1.3.21–40** · [1.3.41–60 »](poushya_1_3_41-60.md) · thread: Pauṣyaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 3 (Pauṣyaparva), verses 21–40.
 > **Sanskrit:** Indra OCR, pages 294–302 (marker-split verified against DB; verses 34 has no even-page Sanskrit — rendered from English).

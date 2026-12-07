@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.101–120 (Brahmā's Praise; the Addressingārata-Druma; the Gaṇeśa Scribe Pact)
+> **Chain:** [« 1.1.81–100](anukramanika_1_1_81-100.md) · **1.1.101–120** · [1.1.121–140 »](anukramanika_1_1_121-140.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 101–120.
 > **Sanskrit:** Indra OCR, pages 44–50 (verses 101–103 and 106–110 were concatenated in the DB — corrected 2026-12-07 from the raw OCR pages; see pipeline note).

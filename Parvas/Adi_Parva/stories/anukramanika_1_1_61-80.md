@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.61–80 (The Scope of the Work; the Threefold Bhārata; the Kuru Heirs)
+> **Chain:** [« 1.1.41–60](anukramanika_1_1_41-60.md) · **1.1.61–80** · [1.1.81–100 »](anukramanika_1_1_81-100.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 61–80.
 > **Sanskrit:** Indra OCR, pages 28–34 (verses 62–65, 67–70, 72–75, 77–80 were concatenated in the DB — corrected 2026-12-07 from the raw OCR pages; see pipeline note).

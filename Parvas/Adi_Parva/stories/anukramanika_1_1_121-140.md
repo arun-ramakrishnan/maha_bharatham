@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.121–140 (The Tree's Fruit; the Transmission; the Twin Trees of the Lineage)
+> **Chain:** [« 1.1.101–120](anukramanika_1_1_101-120.md) · **1.1.121–140** · [1.1.141–160 »](anukramanika_1_1_141-160.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 121–140.
 > **Sanskrit:** Indra OCR, pages 52–58 (verses 121–125, 126–127, 132–133, 135, 136–139 were concatenated in the DB; 131 was missing — all corrected 2026-12-07 from the raw OCR pages; see pipeline note).

@@ -1,4 +1,5 @@
 # Parvasaṅgrahaparva — 1.2.361–380 (Mausala Close → Svargaparva)
+> **Chain:** [« 1.2.341–360](parvasangraha_1_2_341-360.md) · **1.2.361–380** · [1.2.381–396 »](parvasangraha_1_2_381-396.md) · thread: Parvasaṅgrahaparva
 
 > **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 361–380.
 > **Sanskrit:** Indra OCR, even pages 276–282 (marker-split verified against DB; all 20 verses attested).

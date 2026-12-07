@@ -1,4 +1,5 @@
 # Paulomaparva — 1.4.1–11 (The Frame Opens)
+> **Chain:** [« 1.3.181–185](poushya_1_3_181-185.md) · **1.4.1–11** · [1.5.1–20 »](pauloma_1_5_1-20.md) · thread: Paulomaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 4 (Paulomaparva), verses 1–11.
 > **Sanskrit:** Indra OCR, pages 376 & 378 (corrected from OCR duplication on 2026-12-06; see pipeline note).

@@ -1,4 +1,5 @@
 # Paulomaparva — 1.5.21–36 (The Rākṣasa Confronts Agni → Agni's Dilemma and the Verdict)
+> **Chain:** [« 1.5.1–20](pauloma_1_5_1-20.md) · **1.5.21–36** · [1.6.1–14 »](pauloma_1_6_1-14.md) · thread: Paulomaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 5 (Bhṛguvaṃśakathanam / Pulomāpahāraḥ), verses 21–36.
 > **Sanskrit:** Indra OCR, pages 388–394.

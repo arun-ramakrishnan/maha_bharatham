@@ -1,4 +1,5 @@
 # Parvasaṅgrahaparva — 1.2.341–360 (Āśvamedhika → Mausala Open)
+> **Chain:** [« 1.2.321–340](parvasangraha_1_2_321-340.md) · **1.2.341–360** · [1.2.361–380 »](parvasangraha_1_2_361-380.md) · thread: Parvasaṅgrahaparva
 
 > **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 341–360.
 > **Sanskrit:** Indra OCR, even pages 268–276 (marker-split verified against DB; all 20 verses attested, no KM-only gaps in this batch).

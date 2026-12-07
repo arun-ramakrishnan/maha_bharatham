@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.1–20 (The Maṅgala; Sauti Arrives at Naimiṣāraṇya)
+> **Chain:** **1.1.1–20** · [1.1.21–40 »](anukramanika_1_1_21-40.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 1–20.
 > **Sanskrit:** Indra OCR, pages 4–10 (verses 6–15 were concatenated/garbled in the DB — corrected 2026-12-07 from the raw OCR page; see pipeline note).

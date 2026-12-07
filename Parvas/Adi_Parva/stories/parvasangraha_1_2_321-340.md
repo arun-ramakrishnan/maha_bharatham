@@ -1,4 +1,5 @@
 # Parvasaṅgrahaparva — 1.2.321–340 (Strī Close → Anuśāsana Open)
+> **Chain:** [« 1.2.301–320](parvasangraha_1_2_301-320.md) · **1.2.321–340** · [1.2.341–360 »](parvasangraha_1_2_341-360.md) · thread: Parvasaṅgrahaparva
 
 > **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 321–340.
 > **Sanskrit:** Indra OCR, even pages 260–268 (marker-split verified against DB; verse 331 is Kumbhakonam-only † — no even-page Sanskrit recovered, rendered from English).

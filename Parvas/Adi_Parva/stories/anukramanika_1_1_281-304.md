@@ -1,4 +1,5 @@
 # 1.1.281–304 — Anukramaṇikāparva: The Merits of the Chapter and the Etymology of Mahābhārata
+> **Chain:** [« 1.1.261–280](anukramanika_1_1_261-280.md) · **1.1.281–304** · [1.2.1–20 »](parvasangraha_1_2_1-20.md) · thread: Anukramaṇikāparva
 
 **File:** `anukramanika_1_1_281-304.md` (batches 16 & 17: 1.1.281–304, ch.1 close)
 

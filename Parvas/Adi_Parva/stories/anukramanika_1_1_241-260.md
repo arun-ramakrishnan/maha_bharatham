@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.241–260 (The Ten Survivors and Sañjaya's Consolation)
+> **Chain:** [« 1.1.221–240](anukramanika_1_1_221-240.md) · **1.1.241–260** · [1.1.261–280 »](anukramanika_1_1_261-280.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 241–260.
 > **Sanskrit:** DB-corrected 2026-12-07 (OCR slices even_0098-0112.txt pages 96/98/100/102; concatenated sets split: 242–243, 250, 251–252, 253–255, 256–258, 259–260; singles clean: 241, 244–249).

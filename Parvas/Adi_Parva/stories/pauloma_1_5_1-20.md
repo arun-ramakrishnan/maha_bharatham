@@ -1,4 +1,5 @@
 # Paulomaparva — Ch. 5 (Bhṛgu Lineage): 1.5.1–10
+> **Chain:** [« 1.4.1–11](pauloma_1_4_1-11.md) · **1.5.1–20** · [1.5.21–36 »](pauloma_1_5_21-36.md) · thread: Paulomaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension. Adhyāya 5 (Bhṛguvaṃśakathanam / Pulomāpahāraḥ), verses 1–10.
 > **Sanskrit:** Indra OCR, even pages ~370–382 (corrected from OCR duplication on 2026-12-06).

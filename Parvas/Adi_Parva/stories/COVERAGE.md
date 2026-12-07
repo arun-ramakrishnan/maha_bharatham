@@ -1,4 +1,4 @@
-# Adi Parva story-render coverage (1.1.1 → 1.6.14)
+# Adi Parva story-render coverage (1.1.1 → 1.8.27)
 
 Tracking file for the sequential backfill (batches of ≤20 ślokas, locked
 combined format). Status: ✅ done · ⏳ pending · ⚠️ needs OCR/DB fix first.
@@ -7,7 +7,7 @@ combined format). Status: ✅ done · ⏳ pending · ⚠️ needs OCR/DB fix fir
 + The arc scene-by-scene / Character studies / Themes / What comes next /
 Recension note / Embedding-confirmed resonances).
 
-## Ch.1 Anukramaṇikāparva (1–304)
+## Adhyay 1 Anukramaṇikāparva — arrival of Sauti at the sages' assembly (1–304)
 | Range | Status | File |
 |---|---|---|
 | 1.1.1–20 | ✅ | anukramanika_1_1_1-20.md |
@@ -26,7 +26,7 @@ Recension note / Embedding-confirmed resonances).
 | 1.1.261–280 | ✅ | anukramanika_1_1_261-280.md |
 | 1.1.281–304 | ✅ | anukramanika_1_1_281-304.md |
 
-## Ch.2 Parvasaṅgrahaparva (1–396)
+## Adhyay 2 Parvasaṅgrahaparva — Samantapañcaka & the epic's contents (1–396)
 | Range | Status | File |
 |---|---|---|
 | 1.2.1–20 | ✅ | parvasangraha_1_2_1-20.md |
@@ -50,7 +50,7 @@ Recension note / Embedding-confirmed resonances).
 | 1.2.361–380 | ✅ | parvasangraha_1_2_361-380.md |
 | 1.2.381–396 | ✅ | parvasangraha_1_2_381-396.md |
 
-## Ch.3 Pauṣyaparva (1–185)
+## Adhyay 3 Pauṣyaparva — Saramā's curse & the disciples of Dhaumya (1–185)
 | Range | Status | File |
 |---|---|---|
 | 1.3.1–20 | ✅ | poushya_1_3_1-20.md |
@@ -64,18 +64,30 @@ Recension note / Embedding-confirmed resonances).
 | 1.3.161–180 | ✅ | poushya_1_3_161-180.md |
 | 1.3.181–185 | ✅ | poushya_1_3_181-185.md |
 
-## Ch.4 Paulomaparva (1–11)
+## Adhyay 4 Paulomaparva — Sauti–Śaunaka dialogue opening (1–11)
 | Range | Status | File |
 |---|---|---|
 | 1.4.1–11 | ✅ | pauloma_1_4_1-11.md |
 
-## Ch.5 Paulomaparva (1–36)
+## Adhyay 5 Paulomaparva — Bhṛgu lineage, abduction of Pulomā & dialogue (1–36)
 | Range | Status | File |
 |---|---|---|
 | 1.5.1–20 | ✅ | pauloma_1_5_1-20.md |
 | 1.5.21–36 | ✅ | pauloma_1_5_21-36.md |
 
-## Ch.6 (1–14)
+## Adhyay 6 Paulomaparva — birth of Cyavana & destruction of Puloman (1–14)
 | Range | Status | File |
 |---|---|---|
 | 1.6.1–14 | ✅ | pauloma_1_6_1-14.md |
+
+## Adhyay 7 Paulomaparva — Agni's withdrawal in wrath & Brahmā's conciliation (1–31)
+| Range | Status | File |
+|---|---|---|
+| 1.7.1–20 | ⏳ | pauloma_1_7_1-20.md |
+| 1.7.21–31 | ⏳ | pauloma_1_7_21-31.md |
+
+## Adhyay 8 Paulomaparva — story of Ruru, betrothal to Pramadvarā (1–27)
+| Range | Status | File |
+|---|---|---|
+| 1.8.1–20 | ⏳ | pauloma_1_8_1-20.md |
+| 1.8.21–27 | ⏳ | pauloma_1_8_21-27.md |

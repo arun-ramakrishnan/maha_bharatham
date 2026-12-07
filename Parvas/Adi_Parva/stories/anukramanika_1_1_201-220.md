@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.201–220 (The War's Catalogue: Vows, Breaches, and the Grandsire)
+> **Chain:** [« 1.1.181–200](anukramanika_1_1_181-200.md) · **1.1.201–220** · [1.1.221–240 »](anukramanika_1_1_221-240.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 201–220.
 > **Sanskrit:** DB-corrected 2026-12-07 (OCR slices even_0082-0096.txt pages 82/84/86/88; concatenated sets split: 201–205, 206–209, 211–213, 214–215, 216–220).

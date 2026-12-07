@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.81–100 (Brahmā's Visit; the Inventory of the Epic; the Ratification)
+> **Chain:** [« 1.1.61–80](anukramanika_1_1_61-80.md) · **1.1.81–100** · [1.1.101–120 »](anukramanika_1_1_101-120.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 81–100.
 > **Sanskrit:** Indra OCR, pages 36–42 (verses 81–82, 83–85, 86–90, 92–95, 97–98 were concatenated in the DB; verse 91 was missing; 96, 99, 100 already clean — all corrected 2026-12-07 from the raw OCR pages; see pipeline note).

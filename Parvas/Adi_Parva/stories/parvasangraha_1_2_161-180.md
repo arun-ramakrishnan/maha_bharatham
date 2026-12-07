@@ -1,4 +1,5 @@
 # Parvasaṅgrahaparva — 1.2.161–180 [Parvasaṅgrahaparva]
+> **Chain:** [« 1.2.141–160](parvasangraha_1_2_141-160.md) · **1.2.161–180** · [1.2.181–200 »](parvasangraha_1_2_181-200.md) · thread: Parvasaṅgrahaparva
 
 **Range:** 1.2.161–180 · **Upaparva:** Parvasaṅgrahaparva (Chapter 2) · **Edition:** Southern / Kumbhakonam recension, collated against BORI Critical Edition (BORI CE tags inline; † = Kumbhakonam-only unit omitted from BORI CE)
 **Source:** Adhyayas_1_260.pdf pp. 190–196 (Sanskrit OCR even pages 190/192/194/196) · ABBYY/Indra OCR + md spreads 33–36

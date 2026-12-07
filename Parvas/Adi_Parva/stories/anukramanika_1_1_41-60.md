@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.41–60 (Vyāsa's Vision; the Cosmic Egg; the Wheel of Time; the Solar Lineages)
+> **Chain:** [« 1.1.21–40](anukramanika_1_1_21-40.md) · **1.1.41–60** · [1.1.61–80 »](anukramanika_1_1_61-80.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 41–60.
 > **Sanskrit:** Indra OCR, pages 20–26 (verses 41–44, 46–50, 51–52, 54–55, 56–58, 59–60 were concatenated in the DB — corrected 2026-12-07 from the raw OCR pages; see pipeline note).

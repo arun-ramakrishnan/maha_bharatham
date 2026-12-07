@@ -1,4 +1,5 @@
 # Pauṣyaparva — 1.3.41–60 (Upamanyu's Blindness; the Aśvins' Praise)
+> **Chain:** [« 1.3.21–40](poushya_1_3_21-40.md) · **1.3.41–60** · [1.3.61–80 »](poushya_1_3_61-80.md) · thread: Pauṣyaparva
 
 > **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 3 (Pauṣyaparva), verses 41–60.
 > **Sanskrit:** Indra OCR, even pages 302–310 (marker-split verified against DB; all 20 verses attested).

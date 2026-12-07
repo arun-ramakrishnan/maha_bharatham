@@ -1,4 +1,5 @@
 # Anukramaṇikāparva — 1.1.181–200 (The Refrain: Exile, Sacrifice, and the Coming War)
+> **Chain:** [« 1.1.161–180](anukramanika_1_1_161-180.md) · **1.1.181–200** · [1.1.201–220 »](anukramanika_1_1_201-220.md) · thread: Anukramaṇikāparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 1 (Anukramaṇikāparva), verses 181–200.
 > **Sanskrit:** DB-corrected 2026-12-07 (OCR slices even_0066-0080.txt pages 76/78/80; concatenated sets split: 181–183, 184–185, 188–190, 191–195, 196–198, 199–200).
