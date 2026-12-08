@@ -1,4 +1,4 @@
-# Adi Parva story-render coverage (1.1.1 → 1.8.27)
+# Adi Parva story-render coverage (1.1.1 → 1.12.9)
 
 Tracking file for the sequential backfill (batches of ≤20 ślokas, locked
 combined format). Status: ✅ done · ⏳ pending · ⚠️ needs OCR/DB fix first.
@@ -101,14 +101,14 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 10 Paulomaparva — Ruru confronts the ḍuṇḍubha; the curse question (1–8)
 | Range | Status | File |
 |---|---|---|
-| 1.10.1–8 | ⏳ | pauloma_1_10_1-8.md |
+| 1.10.1–8 | ✅ | pauloma_1_10_1-8.md |
 
 ## Adhyay 11 Paulomaparva — the ḍuṇḍubha's tale: Khagama, the curse & serpent birth (1–19)
 | Range | Status | File |
 |---|---|---|
-| 1.11.1–19 | ⏳ | pauloma_1_11_1-19.md |
+| 1.11.1–19 | ✅ | pauloma_1_11_1-19.md |
 
 ## Adhyay 12 Paulomaparva — Ruru asks of Janamejaya; bridge to the snake sacrifice (1–9)
 | Range | Status | File |
 |---|---|---|
-| 1.12.1–9 | ⏳ | pauloma_1_12_1-9.md |
+| 1.12.1–9 | ✅ | pauloma_1_12_1-9.md |

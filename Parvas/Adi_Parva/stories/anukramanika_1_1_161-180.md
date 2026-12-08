@@ -23,11 +23,13 @@
 
 > नातिप्रीतमनाश्चासीद्विवादांश्चान्वमोदत। द्यतादीननयान्योरान्विविधांश्चाप्युपैक्षत ॥ १६१ ॥
 
-**What happens:** "He [Dhṛtarāṣṭra] was not overly pleased at heart, and he indulged the disputes; he tolerated the evil courses beginning with the dice and the various others."
+**Translation:** "He [Dhṛtarāṣṭra] was not overly pleased at heart, and he indulged the disputes; he tolerated the evil courses beginning with the dice and the various others."
 
-**Word-by-word:** *na atiprīta-manāḥ ca āsīt* (and he was not very pleased at heart) · *vivādāṃś ca anvamodata* (he approved the quarrels) · *dyūtādīn anayān anyān vividhāṃś cāpy upaikṣata* (he tolerated the calamities beginning with dice and various others).
+**What happens:** He was not overly pleased at heart, and he indulged the disputes; he tolerated the evil courses beginning with the dice and the various others.
 
-**Craft:** The verse is the moral indictment: the blind king assented to the quarrels and passively tolerated the calamities. *anayān* — ruin, misrule — is strong.
+**Word-by-word:** *na atiprīta-manāḥ ca āsīt* — "and he was not very pleased at heart"; *vivādāṃś ca anvamodata* — "he approved the quarrels"; *dyūtādīn anayān anyān vividhāṃś cāpy upaikṣata* — "he tolerated the calamities beginning with dice and various others."
+
+**Imagery, sound & craft:** The verse is the moral indictment: the blind king assented to the quarrels and passively tolerated the calamities. *Anayān* — ruin, misrule — is strong, and the weak verb *upaikṣata*, "he tolerated," is the whole tragedy in one word: displeasure without action is complicity.
 
 **The human moment:** A king's displeasure is not enough; his tolerance is complicity.
 
@@ -39,11 +41,13 @@
 
 > निरस्य विदुरं भीष्मं द्रोणं शारद्धतं कृपम्। विग्रहे तुमुले तस्मिन्दहन्क्षत्रं परस्परम् ॥ १६२ ॥
 
-**What happens:** "Brushing aside Vidura, Bhīṣma, Droṇa, Śāradvata [Kṛpa], in that tumultuous conflict he burnt the warrior class, each against the other."
+**Translation:** "Brushing aside Vidura, Bhīṣma, Droṇa, Śāradvata [Kṛpa], in that tumultuous conflict he burnt the warrior class, each against the other."
 
-**Word-by-word:** *nirasya viduraṃ bhīṣmaṃ droṇaṃ śāradvataṃ kṛpam* (having set aside Vidura, Bhīṣma, Droṇa, Kṛpa) · *vigrahe tumule tasmin* (in that tumultuous war) · *dahan kṣatraṃ parasparam* (burning the Kṣatriya order mutually).
+**What happens:** Brushing aside Vidura, Bhīṣma, Droṇa, and Kṛpa, in that tumultuous conflict he burnt the warrior class, each against the other.
 
-**Craft:** The counselors' names are the catalogue of what was ignored; the verb *dahan* — burning — makes the king himself the fire.
+**Word-by-word:** *nirasya viduraṃ bhīṣmaṃ droṇaṃ śāradvataṃ kṛpam* — "having set aside Vidura, Bhīṣma, Droṇa, Kṛpa"; *vigrahe tumule tasmin* — "in that tumultuous war"; *dahan kṣatraṃ parasparam* — "burning the Kṣatriya order mutually."
+
+**Imagery, sound & craft:** The counselors' names are the catalogue of what was ignored; the verb *dahan* — burning — makes the king himself the fire. He did not merely permit the burn; the grammar hands him the torch.
 
 **The human moment:** The ignored wise men are the measure of the folly.
 
@@ -55,11 +59,13 @@
 
 > जयत्सु पाण्डुपुत्रेषु श्रत्वा सुमहदप्रियम्। दुर्योधनमतं ज्ञात्वा कर्णस्य शकुनेस्तथा ॥ १६३ ॥
 
-**What happens:** "When the sons of Pāṇḍu stood victorious, hearing that great unpleasantness, and knowing the counsel of Duryodhana, of Karṇa, and of Śakuni, [he lamented]."
+**Translation:** "When the sons of Pāṇḍu stood victorious, hearing that great unpleasantness, and knowing the counsel of Duryodhana, of Karṇa, and of Śakuni, [he lamented]."
 
-**Word-by-word:** *jayatsu pāṇḍu-putreṣu* (while the sons of Pāṇḍu were winning) · *śrutvā sumahad apriyam* (having heard the very great unpleasantness) · *duryodhana-matam jñātvā karṇasya śakuneḥ tathā* (and having known Duryodhana's intention, and Karṇa's and Śakuni's).
+**What happens:** When the sons of Pāṇḍu stood victorious, hearing that very great unpleasantness, and knowing the counsel of Duryodhana, Karṇa, and Śakuni, he lamented.
 
-**Craft:** The verse binds the war's outcome to its authors' counsel — the king knows exactly whose advice produced the ruin.
+**Word-by-word:** *jayatsu pāṇḍu-putreṣu* — "while the sons of Pāṇḍu were winning"; *śrutvā sumahad apriyam* — "having heard the very great unpleasantness"; *duryodhana-matam jñātvā karṇasya śakuneḥ tathā* — "and having known Duryodhana's intention, and Karṇa's and Śakuni's."
+
+**Imagery, sound & craft:** The verse binds the war's outcome to its authors' counsel — the king knows exactly whose advice produced the ruin. Knowledge here is no exoneration: he names the three counselors and still stands among them.
 
 **The human moment:** Knowing the cause does not spare the grief.
 
@@ -71,27 +77,30 @@
 
 > धृतराष्ट्रशचिं ध्यात्वा संजयं वाक्यमब्रवीत्। शृणु संजय सर्वं मे नचासूयितुम्हसि ॥ १६४ ॥
 
-**What happens:** "Dhṛtarāṣṭra, having brooded long, spoke this speech to Sañjaya: 'Listen, Sañjaya, to all of mine; you must not take it ill.'"
+**Translation:** "Dhṛtarāṣṭra, having brooded long, spoke this speech to Sañjaya: 'Listen, Sañjaya, to all of mine; you must not take it ill.'"
 
-**Word-by-word:** *dhṛtarāṣṭraḥ ciraṃ dhyātvā* (Dhṛtarāṣṭra, having pondered long) · *sañjayaṃ vākyam abravīt* (spoke words to Sañjaya) · *śṛṇu sañjaya sarvaṃ me na ca asūyitum harsi* (listen, Sañjaya, to all of mine; do not be offended).
+**What happens:** Dhṛtarāṣṭra, having brooded long, spoke this speech to Sañjaya: "Listen, Sañjaya, to all of mine; you must not take it ill."
 
-**Craft:** The frame of the whole lament: the king's monologue begins with a plea for patience. *asūyā* — grudge — is both the king's accusation of others and his own fear of being resented.
+**Word-by-word:** *dhṛtarāṣṭraḥ ciraṃ dhyātvā* — "Dhṛtarāṣṭra, having pondered long"; *sañjayaṃ vākyam abravīt* — "spoke words to Sañjaya"; *śṛṇu sañjaya sarvaṃ me na ca asūyitum harsi* — "listen, Sañjaya, to all of mine; do not be offended."
+
+**Imagery, sound & craft:** The frame of the whole lament: the king's monologue begins with a plea for patience. *Asūyā* — grudge — is both the king's accusation of others and his own fear of being resented: he wants to speak his grief without being resented for it.
 
 **The human moment:** The king wants to speak his grief without being resented for it.
 
 **Significance:** BORI CE 1.1.95–96.
 
 ---
-
 ## 1.1.165 — Learned, retentive [Anukramaṇikāparva]
 
 > श्रुतवानसि मेधावी बुद्धिमानप्रज्ञसंमतः। न विग्रहे मम मतिर्न च प्रीये कुलक्षये ॥ १६५ ॥
 
-**What happens:** "You are learned in scripture, retentive, intelligent, considered wise; my mind is not for war, nor do I rejoice in the destruction of the family."
+**Translation:** "You are learned in scripture, retentive, intelligent, considered wise; my mind is not for war, nor do I rejoice in the destruction of the family."
 
-**Word-by-word:** *śrutavān asi medhāvī buddhimān prajña-saṃmataḥ* (you are learned, wise, intelligent, esteemed for wisdom) · *na vigrahe mama matiḥ na ca prīye kula-kṣaye* (my mind is not for conflict, nor do I delight in the ruin of the line).
+**What happens:** "You are learned, retentive, intelligent, esteemed for wisdom; my mind is not for war, nor do I rejoice in the destruction of the family."
 
-**Craft:** The tribute to Sañjaya doubles as the king's self-presentation: he is no warmonger, he loves his family — yet the action refutes the claim. The irony is structural.
+**Word-by-word:** *śrutavān asi medhāvī buddhimān prajña-saṃmataḥ* — "you are learned, wise, intelligent, esteemed for wisdom"; *na vigrahe mama matiḥ na ca prīye kula-kṣaye* — "my mind is not for conflict, nor do I delight in the ruin of the line."
+
+**Imagery, sound & craft:** The tribute to Sañjaya doubles as the king's self-presentation: he is no warmonger, he loves his family — yet the action refutes the claim. The irony is structural: the man who let the war happen now disclaims all love of it.
 
 **The human moment:** The man who let the war happen now disclaims all love of it.
 
@@ -103,11 +112,13 @@
 
 > न मे विशेषः पुत्रेषु स्वेषु पाण्डुसुतेषु वा। वृ्द्धं मामभ्यसूयन्ति पुत्रा मन्युपरायणाः ॥ १६६ ॥
 
-**What happens:** "I make no distinction between my own sons and the sons of Pāṇḍu; but my sons, devoted to wrath, grudge me, the aged one."
+**Translation:** "I make no distinction between my own sons and the sons of Pāṇḍu; but my sons, devoted to wrath, grudge me, the aged one."
 
-**Word-by-word:** *na me viśeṣaḥ putreṣu sveṣu pāṇḍu-suteṣu vā* (I have no distinction among my own sons and Pāṇḍu's) · *vṛddhaṃ mām abhyasūyanti putrāḥ manyu-parāyaṇāḥ* (my sons, given over to anger, resent me, the old man).
+**What happens:** I make no distinction between my own sons and the sons of Pāṇḍu; but my sons, devoted to wrath, grudge me, the aged one.
 
-**Craft:** The claim of equal love is immediately undercut: the sons' resentment is the fact. *manyu-parāyaṇāḥ* — "whose refuge is wrath" — echoes the tree of wrath from 1.1.129.
+**Word-by-word:** *na me viśeṣaḥ putreṣu sveṣu pāṇḍu-suteṣu vā* — "I have no distinction among my own sons and Pāṇḍu's"; *vṛddhaṃ mām abhyasūyanti putrāḥ manyu-parāyaṇāḥ* — "my sons, given over to anger, resent me, the old man."
+
+**Imagery, sound & craft:** The claim of equal love is immediately undercut: the sons' resentment is the fact. *Manyu-parāyaṇāḥ* — "whose refuge is wrath" — echoes the tree of wrath from 1.1.129: the sons are the branches of that tree, and the father is its root, grieved by his own growth.
 
 **The human moment:** Love claims equality; conduct proves partiality.
 
@@ -119,11 +130,13 @@
 
 > अहं त्वचक्षुः कार्पण्यात्पत्रप्रीत्या सहामि तत्। मुह्यन्तं चानुमुह्यामि दुर्योधनमचेतनम् ॥ १६७ ॥
 
-**What happens:** "Helpless through blindness, I endure that out of love for my son; and I follow Duryodhana, the senseless one, in his delusion."
+**Translation:** "Helpless through blindness, I endure that out of love for my son; and I follow Duryodhana, the senseless one, in his delusion."
 
-**Word-by-word:** *aham tv acakṣuḥ kārpaṇyāt putra-prītyā sahāmi tat* (I, blind, endure it through weakness and love of son) · *muhyantaṃ cānumuhyāmi duryodhanam acetanam* (and I delude myself along with the deluded, senseless Duryodhana).
+**What happens:** I, blind, endure it through weakness and love of my son; and I follow Duryodhana, the senseless one, in his delusion — I delude myself along with him.
 
-**Craft:** *acakṣuḥ* is doubled: physical blindness and moral blindness. The king confesses following his son into delusion — a terrible self-portrait.
+**Word-by-word:** *aham tv acakṣuḥ kārpaṇyāt putra-prītyā sahāmi tat* — "I, blind, endure it through weakness and love of son"; *muhyantaṃ cānumuhyāmi duryodhanam acetanam* — "and I delude myself along with the deluded, senseless Duryodhana."
+
+**Imagery, sound & craft:** *Acakṣuḥ* doubled: physical blindness and moral blindness in a single word. The king confesses following his son into delusion — *anumuhyāmi*, "I am deluded along with him" — a terrible self-portrait in which love makes the father mimic the son's folly.
 
 **The human moment:** Love makes the father mimic the son's folly.
 
@@ -135,27 +148,30 @@
 
 > राजसूये श्रियं दृष्टा पाण्डवस्य महौजसः। तद्चावहसनं प्राप्य सभारोहणदर्शने ॥ १६८ ॥
 
-**What happens:** "Having beheld the royal splendor of the mighty Pāṇḍava at the Rājasūya, and having witnessed the mockery at the hall's ascent, [he was grieved]."
+**Translation:** "Having beheld the royal splendor of the mighty Pāṇḍava at the Rājasūya, and having witnessed the mockery at the hall's ascent, [he was grieved]."
 
-**Word-by-word:** *rājasūye śriyam dṛṣṭvā pāṇḍavasya mahaujasaḥ* (having seen the splendor of the great-spirited Pāṇḍava at the Rājasūya) · *tat ca avahasanaṃ prāpya sabhārohaṇa-darśane* (and having suffered that mockery at the sight of the hall's ascent).
+**What happens:** Having seen the splendor of the great-spirited Pāṇḍava at the Rājasūya, and having suffered that mockery at the sight of the hall's ascent, he was grieved.
 
-**Craft:** The two wounds named: the Rājasūya's splendor and the crystal-hall mockery. The verse anchors the envy in specific scenes.
+**Word-by-word:** *rājasūye śriyam dṛṣṭvā pāṇḍavasya mahaujasaḥ* — "having seen the splendor of the great-spirited Pāṇḍava at the Rājasūya"; *tat ca avahasanaṃ prāpya sabhārohaṇa-darśane* — "and having suffered that mockery at the sight of the hall's ascent."
+
+**Imagery, sound & craft:** The two wounds named: the Rājasūya's splendor and the crystal-hall mockery. The verse anchors the envy in specific scenes — the glory seen and the humiliation witnessed — and envy remembers both.
 
 **The human moment:** Envy remembers both the glory and the humiliation.
 
 **Significance:** BORI CE 1.1.99.
 
 ---
-
 ## 1.1.169 — Unable to conquer [Anukramaṇikāparva]
 
 > अमर्षितः स्वयं जेतुमशक्तः पाण्डवान्रणे। निरुत्साहश्च संप्राप्तुं सुश्रियं क्षत्रियोऽपि सन् ॥ १६९ ॥
 
-**What happens:** "Filled with indignation, unable himself to conquer the Pāṇḍavas in battle, and without enthusiasm to attain that great prosperity, even though a Kṣatriya…"
+**Translation:** "Filled with indignation, unable himself to conquer the Pāṇḍavas in battle, and without enthusiasm to attain that great prosperity, even though a Kṣatriya…"
 
-**Word-by-word:** *amarṣitaḥ svayaṃ jetum aśaktaḥ pāṇḍavān raṇe* (indignant, himself unable to conquer the Pāṇḍavas in war) · *nirutsāhaś ca saṃprāptuṃ suśriyam kṣatriyaḥ api san* (and listless to attain the fair fortune, though a Kṣatriya).
+**What happens:** Indignant, himself unable to conquer the Pāṇḍavas in battle, and without enthusiasm to attain that fair prosperity, even though a Kṣatriya.
 
-**Craft:** The king's impotence is confessed: neither conquest nor striving. The Kṣatriya self is betrayed by both.
+**Word-by-word:** *amarṣitaḥ svayaṃ jetum aśaktaḥ pāṇḍavān raṇe* — "indignant, himself unable to conquer the Pāṇḍavas in war"; *nirutsāhaś ca saṃprāptuṃ suśriyam kṣatriyaḥ api san* — "and listless to attain the fair fortune, though a Kṣatriya."
+
+**Imagery, sound & craft:** The king's impotence is confessed: neither conquest nor striving. The Kṣatriya self is betrayed by both — *amarṣitaḥ*, stung with indignation, yet *nirutsāha*, without spirit to act.
 
 **The human moment:** Being born to power does not confer the will to win it.
 
@@ -167,11 +183,13 @@
 
 > गान्धारराजसहितश्छद्मद्यूतममन्त्रयत्। तत्र यद्यद्यथा ज्ञातं मया संजय तच्छणु ॥ १७० ॥
 
-**What happens:** "Together with the king of Gandhāra [Śakuni], he counseled the deceitful dice game; whatever was known by me there, how it was — hear that, Sañjaya."
+**Translation:** "Together with the king of Gandhāra [Śakuni], he counseled the deceitful dice game; whatever was known by me there, how it was — hear that, Sañjaya."
 
-**Word-by-word:** *gāndhāra-rāja-sahitaḥ chadma-dyūtam amantrayat* (with the king of Gandhāra, he plotted the fraudulent dice) · *tatra yad yad yathā jñātaṃ mayā sañjaya tac chṛṇu* (whatever was learned there, and how, by me, Sañjaya — hear that).
+**What happens:** Together with the king of Gandhāra, he counseled the deceitful dice game; whatever was known by me there, and how it was — hear that, Sañjaya.
 
-**Craft:** The confession completes: Dhṛtarāṣṭra names the crime — *chadma-dyūtam*, deceitful dice — and then frames the ensuing catalogue as truthful report.
+**Word-by-word:** *gāndhāra-rāja-sahitaḥ chadma-dyūtam amantrayat* — "with the king of Gandhāra, he plotted the fraudulent dice"; *tatra yad yad yathā jñātaṃ mayā sañjaya tac chṛṇu* — "whatever was learned there, and how, by me, Sañjaya — hear that."
+
+**Imagery, sound & craft:** The confession completes: Dhṛtarāṣṭra names the crime — *chadma-dyūtam*, deceitful dice — and then frames the ensuing catalogue as truthful report. The king admits the plot and immediately turns to telling it as history.
 
 **The human moment:** The king admits the plot and immediately turns to telling it as history.
 
@@ -183,11 +201,13 @@
 
 > श्रुत्वा तु मम वाक्यानि बुद्धियुक्तानि तत्त्वतः। ततो ज्ञास्यसि मां सौते प्रज्ञाचक्षुषमित्युत ॥ १७१ ॥
 
-**What happens:** "Having heard my words, which are fitted with wisdom and truth, then you will know me, O Sūta, as one whose eye is wisdom."
+**Translation:** "Having heard my words, which are fitted with wisdom and truth, then you will know me, O Sūta, as one whose eye is wisdom."
 
-**Word-by-word:** *śrutvā tu mama vākyāni buddhi-yuktāni tattvataḥ* (having heard my words, joined with discernment, truly) · *tato jñāsyasi māṃ saute prajñācakṣuṣam iti uktam* (then you will know me, O Sūta, as one whose eyes are wisdom).
+**What happens:** Having heard my words, joined with discernment and truly fitted, then you will know me, O Sūta, as one whose eye is wisdom.
 
-**Craft:** The king crowns himself *prajñācakṣuṣaḥ* — "whose eye is wisdom" — the epithet that will define him (the blind seer). The irony is the crux: is his inner vision real?
+**Word-by-word:** *śrutvā tu mama vākyāni buddhi-yuktāni tattvataḥ* — "having heard my words, joined with discernment, truly"; *tato jñāsyasi māṃ saute prajñācakṣuṣam iti uktam* — "then you will know me, O Sūta, as one whose eyes are wisdom."
+
+**Imagery, sound & craft:** The king crowns himself *prajñācakṣuṣaḥ* — "whose eye is wisdom" — the epithet that will define him, the blind seer. The irony is the crux: is his inner vision real? The blind man stakes his title on his understanding, and the chapter will test the claim blow by blow.
 
 **The human moment:** The blind king stakes his title on his understanding.
 
@@ -199,27 +219,30 @@
 
 > यदाऽश्रौषं धनुरायम्य चित्रं विन्द्धं लक्ष्यं पातितं वै पृथिव्याम्। कृष्णां हतां प्रेक्षतां सर्वराज्ञां तदा नाशंसे विजयाय संजय ॥ १७२ ॥
 
-**What happens:** "When I heard that, bending the bow, the wonderful target was pierced and brought down to earth, while all the kings watched Kṛṣṇā being won — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that, bending the bow, the wonderful target was pierced and brought down to earth, while all the kings watched Kṛṣṇā being won — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrauṣam dhanuḥ āyamya citraṃ vinddhaṃ lakṣyaṃ pātitaṃ vai pṛthivyām* (when I heard: having strung the bow, the brilliant mark was pierced and felled to the ground) · *kṛṣṇāṃ hatāṃ prekṣatāṃ sarva-rājñām* (Kṛṣṇā being won while all the kings looked on) · *tadā na āśaṃse vijayāya sañjaya* (then I did not hope for victory, Sañjaya).
+**What happens:** When I heard that, having strung the bow, the wonderful target was pierced and felled to the earth, while all the kings watched Kṛṣṇā being won — then I did not hope for victory, Sañjaya.
 
-**Craft:** The refrain begins: the svayamvara of Draupadī is the first blow. *hatāṃ* — "won" (lit. 'obtained') — puns on the prize.
+**Word-by-word:** *yadā aśrauṣam dhanuḥ āyamya citraṃ vinddhaṃ lakṣyaṃ pātitaṃ vai pṛthivyām* — "when I heard: having strung the bow, the brilliant mark was pierced and felled to the ground"; *kṛṣṇāṃ hatāṃ prekṣatāṃ sarva-rājñām* — "Kṛṣṇā being won while all the kings looked on"; *tadā na āśaṃse vijayāya sañjaya* — "then I did not hope for victory, Sañjaya."
+
+**Imagery, sound & craft:** The refrain begins: the svayamvara of Draupadī is the first blow. *Hatāṃ* — "won" (lit. 'obtained') — puns on the prize, and the refrain *tadā na āśaṃse vijayāya sañjaya* — "then I did not hope for victory, Sañjaya" — becomes the rhythm of hope dying.
 
 **The human moment:** The first public defeat of the Kurus' hopes is Arjuna's archery.
 
 **Significance:** BORI CE 1.1.102.
 
 ---
-
 ## 1.1.173 — Subhadrā [Anukramaṇikāparva]
 
 > यदाऽश्रौषं द्वारकायां सुभद्रां प्रसह्योढां माधवीमर्जुनेन। इन्द्रप्रस्थं वृष्णिवीरौ च यातौ तदा नाशांसे विजयाय संजय ॥ १७३ ॥
 
-**What happens:** "When I heard that at Dvārakā, Subhadrā, the daughter of Madhu's race, was borne away by force by Arjuna, and the two Vṛṣṇi heroes went to Indraprastha — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that at Dvārakā, Subhadrā, the daughter of Madhu's race, was borne away by force by Arjuna, and the two Vṛṣṇi heroes went to Indraprastha — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrauṣam dvārakāyāṃ subhadrāṃ prasahya uḍhāṃ mādhavīṃ arjunena* (when I heard that at Dvārakā Subhadrā, the Mādhava maid, was carried off by force by Arjuna) · *indraprasthaṃ vṛṣṇi-vīrau ca yātau* (and the two Vṛṣṇi heroes went to Indraprastha) · *tadā na āśāṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that at Dvārakā Subhadrā was borne away by force by Arjuna, and the two Vṛṣṇi heroes went to Indraprastha — then I did not hope for victory, Sañjaya.
 
-**Craft:** The abduction marriage and the alliance of the Vṛṣṇis (Kṛṣṇa and Balarāma) further tighten the Pāṇḍavas' strength.
+**Word-by-word:** *yadā aśrauṣam dvārakāyāṃ subhadrāṃ prasahya uḍhāṃ mādhavīṃ arjunena* — "when I heard that at Dvārakā Subhadrā, the Mādhava maid, was carried off by force by Arjuna"; *indraprasthaṃ vṛṣṇi-vīrau ca yātau* — "and the two Vṛṣṇi heroes went to Indraprastha"; *tadā na āśāṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** The abduction marriage and the alliance of the Vṛṣṇis (Kṛṣṇa and Balarāma) further tighten the Pāṇḍavas' strength. Each refrain is a nail: another kingdom, another god, another hero joins the other side.
 
 **The human moment:** Every alliance of the Pāṇḍavas is a nail in the Kurus' hope.
 
@@ -231,11 +254,13 @@
 
 > यदाऽश्रौषं देवराजं प्रवृष्टं शरैर्दिव्यैर्वारितं चार्जुनेन। अग्निं तथा तर्पितं खाण्डवे च तदा नाशांसे विजयाय संजय ॥ १७४ ॥
 
-**What happens:** "When I heard that the King of the Gods, raining [weapons], was checked by Arjuna with divine arrows, and that Agni was likewise satisfied at Khāṇḍava — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the King of the Gods, raining [weapons], was checked by Arjuna with divine arrows, and that Agni was likewise satisfied at Khāṇḍava — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrauṣam deva-rājaṃ pra-vṛṣṭaṃ śaraiḥ divyaiḥ vāritaṃ ca arjunena* (when I heard the king of gods, raining, was stopped by Arjuna with celestial arrows) · *agniṃ tathā tarpitaṃ khāṇḍave ca* (and Agni was gratified at Khāṇḍava) · *tadā na āśāṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that the King of the Gods, raining weapons, was checked by Arjuna with divine arrows, and that Agni was likewise satisfied at Khāṇḍava — then I did not hope for victory, Sañjaya.
 
-**Craft:** The Khāṇḍava burning — Indra checked, Agni fed — is the divine sanction of the Pāṇḍavas' power.
+**Word-by-word:** *yadā aśrauṣam deva-rājaṃ pra-vṛṣṭaṃ śaraiḥ divyaiḥ vāritaṃ ca arjunena* — "when I heard the king of gods, raining, was stopped by Arjuna with celestial arrows"; *agniṃ tathā tarpitaṃ khāṇḍave ca* — "and Agni was gratified at Khāṇḍava"; *tadā na āśāṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** The Khāṇḍava burning — Indra checked, Agni fed — is the divine sanction of the Pāṇḍavas' power. When even the king of gods is turned back by Arjuna's arrows, mortal hopes fade with the rain.
 
 **The human moment:** When the gods themselves are defied successfully, mortal hopes fade.
 
@@ -247,11 +272,13 @@
 
 > यदाऽश्रौषं जातुषाद्धेस्मनस्ता- न्मुक्तान्पार्थान्पञ्च कुन्त्या समेतान्। युक्तं चैषां विदुरं स्वार्थसिन्द्धय तदा नाशंसे विजयाय संजय ॥ १७५ ॥
 
-**What happens:** "When I heard that the five Pārthas, together with Kuntī, were freed from the lac-house, and that Vidura was connected to them for the achievement of their purpose — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the five Pārthas, together with Kuntī, were freed from the lac-house, and that Vidura was connected to them for the achievement of their purpose — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrauṣam jātuṣād gṛhāt muktān pārthān pañca kuntyā sametān* (when I heard the five Pārthas were released from the lac-house, joined with Kuntī) · *yuktaṃ caiṣāṃ viduraṃ svārtha-siddhaye* (and Vidura was linked to them for their ends) · *tadā na āśaṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that the five Pārthas, together with Kuntī, were freed from the lac-house, and that Vidura was connected to them for the achievement of their purpose — then I did not hope for victory, Sañjaya.
 
-**Craft:** The escape from the burning lac-house is the first open sign that the plot failed; Vidura's quiet assistance marks the split in the royal house itself.
+**Word-by-word:** *yadā aśrauṣam jātuṣād gṛhāt muktān pārthān pañca kuntyā sametān* — "when I heard the five Pārthas were released from the lac-house, joined with Kuntī"; *yuktaṃ caiṣāṃ viduraṃ svārtha-siddhaye* — "and Vidura was linked to them for their ends"; *tadā na āśaṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** The escape from the burning lac-house is the first open sign that the plot failed; Vidura's quiet assistance marks the split in the royal house itself. The king knows his own house harbored the protectors of the Pāṇḍavas.
 
 **The human moment:** The king knows his own house harbored the protectors of the Pāṇḍavas.
 
@@ -263,27 +290,30 @@
 
 > यदाऽश्रीषं द्रौपदीं रङ्गमध्ये लक्ष्यं भित्त्वा निर्जितामर्जुनेन। शूरान्पञ्चालान्पाण्डवेयांश्च युक्तां- स्तदा नाशंसे विजयाय संजय ॥ १७६ ॥
 
-**What happens:** "When I heard that Draupadī, in the middle of the arena, was won by Arjuna after piercing the target, and that the brave Pāñcālas and the Pāṇḍaveyas were united — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Draupadī, in the middle of the arena, was won by Arjuna after piercing the target, and that the brave Pāñcālas and the Pāṇḍaveyas were united — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrīṣam draupadīṃ raṅga-madhye lakṣyaṃ bhitvā nirjitāṃ arjunena* (when I heard Draupadī, in the arena's midst, was won by Arjuna piercing the mark) · *śūrān pāñcālān pāṇḍaveyāṃś ca yuktān* (and the brave Pāñcālas were joined with the Pāṇḍaveyas) · *tadā na āśaṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that Draupadī, in the middle of the arena, was won by Arjuna after piercing the target, and that the brave Pāñcālas and the Pāṇḍaveyas were united — then I did not hope for victory, Sañjaya.
 
-**Craft:** The alliance with the Pāñcālas (Drupada) completes the eastern axis of Pāṇḍava power.
+**Word-by-word:** *yadā aśrīṣam draupadīṃ raṅga-madhye lakṣyaṃ bhitvā nirjitāṃ arjunena* — "when I heard Draupadī, in the arena's midst, was won by Arjuna piercing the mark"; *śūrān pāñcālān pāṇḍaveyāṃś ca yuktān* — "and the brave Pāñcālas were joined with the Pāṇḍaveyas"; *tadā na āśaṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** The alliance with the Pāñcālas (Drupada) completes the eastern axis of Pāṇḍava power. The refrain turns marriage into arithmetic: each union adds soldiers to the other ledger.
 
 **The human moment:** The marriage joins kingdoms; hope is arithmetic.
 
 **Significance:** KM-only † (App. I, No. 1). Vulgate expansion preserved in KM and NK (1.1.154).
 
 ---
-
 ## 1.1.177 — Jarāsandha slain [Anukramaṇikāparva]
 
 > यदाऽश्रौषं मागधानां वरिष्ठं जरासन्धं क्षत्रमध्ये ज्वलन्तम्। दोर्भ्यां हतं भीमसेनेन गत्वा तदा नाशंसे विजयाय संजय ॥ १७७ ॥
 
-**What happens:** "When I heard that Jarāsandha, foremost of the Magadhas, blazing amidst the Kṣatriyas, was slain by Bhīmasena with his two arms, having gone [there] — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Jarāsandha, foremost of the Magadhas, blazing amidst the Kṣatriyas, was slain by Bhīmasena with his two arms, having gone [there] — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrauṣam māgadhānāṃ variṣṭhaṃ jarāsandhaṃ kṣatra-madhye jvalantam* (when I heard Jarāsandha, best of Magadhas, blazing among the Kṣatriyas) · *dorbhyāṃ hataṃ bhīmasena gatvā* (slain by Bhīma's arms, having gone) · *tadā na āśaṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that Jarāsandha, foremost of the Magadhas, blazing amidst the Kṣatriyas, was slain by Bhīmasena with his two arms, having gone there — then I did not hope for victory, Sañjaya.
 
-**Craft:** Jarāsandha's death is the removal of the Pāṇḍavas' greatest rival emperor; the "two arms" detail recalls the wrestling death.
+**Word-by-word:** *yadā aśrauṣam māgadhānāṃ variṣṭhaṃ jarāsandhaṃ kṣatra-madhye jvalantam* — "when I heard Jarāsandha, best of Magadhas, blazing among the Kṣatriyas"; *dorbhyāṃ hataṃ bhīmasena gatvā* — "slain by Bhīma's arms, having gone"; *tadā na āśaṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** Jarāsandha's death is the removal of the Pāṇḍavas' greatest rival emperor; the "two arms" detail recalls the wrestling death. The refrain keeps its drumbeat: another obstacle falls, another hope with it.
 
 **The human moment:** The mightiest obstacle falls by raw strength.
 
@@ -295,11 +325,13 @@
 
 > यदाऽश्रौषं दिग्जये पाण्डुपुत्रै- ्वशीकृतान्भूमिपालान्प्रसह्य। महाक्रतुं राजसूयं कृतं च तदा नाशंसे विजयाय संजय ॥ १७८ ॥
 
-**What happens:** "When I heard that during their conquest of the directions, the Pāṇḍu sons subdued the earth-protectors by force, and the great rite, the Rājasūya, was performed — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that during their conquest of the directions, the Pāṇḍu sons subdued the earth-protectors by force, and the great rite, the Rājasūya, was performed — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrauṣam dig-jaye pāṇḍu-putraiḥ vaśī-kṛtān bhūmi-pālān prasahya* (when I heard that in the conquest of quarters, the sons of Pāṇḍu forcibly brought the kings under control) · *mahākratuṃ rājasūyaṃ kṛtaṃ ca* (and the great sacrifice, the Rājasūya, was made) · *tadā na āśaṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that during their conquest of the quarters the Pāṇḍu sons forcibly subdued the earth-protectors, and the great rite, the Rājasūya, was performed — then I did not hope for victory, Sañjaya.
 
-**Craft:** The conquest and consecration are the summit of the Pāṇḍavas' rise — the exact scene of Duryodhana's envy (1.1.156–160).
+**Word-by-word:** *yadā aśrauṣam dig-jaye pāṇḍu-putraiḥ vaśī-kṛtān bhūmi-pālān prasahya* — "when I heard that in the conquest of quarters, the sons of Pāṇḍu forcibly brought the kings under control"; *mahākratuṃ rājasūyaṃ kṛtaṃ ca* — "and the great sacrifice, the Rājasūya, was made"; *tadā na āśaṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** The conquest and consecration are the summit of the Pāṇḍavas' rise — the exact scene of Duryodhana's envy (1.1.156–160). Empire achieved by the rivals is the deepest grief for the king who let it happen.
 
 **The human moment:** Empire achieved by the rivals is the deepest grief for the king who let it happen.
 
@@ -311,11 +343,13 @@
 
 > यदाऽश्रीषं द्रौपदीमश्रुकण्ठीं सभां नीतां दुःखितामेकवस्राम्। रजस्वलां नाथवतीमनाथव- त्तदा नाशांसे विजयाय संजय ॥ १७९ ॥
 
-**What happens:** "When I heard that Draupadī, throat choked with tears, grieving, in a single garment, menstruous, having a lord yet as if lordless, was led into the assembly — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Draupadī, throat choked with tears, grieving, in a single garment, menstruous, having a lord yet as if lordless, was led into the assembly — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrīṣam draupadīṃ aśru-kaṇṭhīṃ sabhāṃ nītāṃ duḥkhitām eka-vasrām* (when I heard Draupadī, throat choked with tears, led to the hall, distressed, one-garmented) · *rajasvalāṃ nātha-vatīm anātha-vat* (menstruous, having a protector yet as if protectorless) · *tadā na āśāṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that Draupadī, throat choked with tears, grieving, in a single garment, menstruous, having a lord yet as if lordless, was led into the assembly — then I did not hope for victory, Sañjaya.
 
-**Craft:** The verse is the epic's most charged: the queen's humiliation in the Sabha — the single garment, the menstruous state, the paradox "having a lord, yet lordless." The refrain here becomes a moral verdict.
+**Word-by-word:** *yadā aśrīṣam draupadīṃ aśru-kaṇṭhīṃ sabhāṃ nītāṃ duḥkhitām eka-vasrām* — "when I heard Draupadī, throat choked with tears, led to the hall, distressed, one-garmented"; *rajasvalāṃ nātha-vatīm anātha-vat* — "menstruous, having a protector yet as if protectorless"; *tadā na āśāṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** The verse is the epic's most charged: the queen's humiliation in the Sabha — the single garment, the menstruous state, the paradox *nātha-vatīm anātha-vat*, "having a lord, yet lordless." The refrain here becomes a moral verdict: a kingdom that lets its queen be dragged has already lost more than a war.
 
 **The human moment:** A kingdom that lets its queen be dragged to the hall has already lost more than a war.
 
@@ -327,11 +361,13 @@
 
 > यदाऽश्रौषं वाससां तत्र राशिं समाक्षिपत्कितवो मन्दबुद्धिः। दुःशासनो गतवान्नैवं चान्तं तदा नाशंसे विजयाय संजय ॥ १८० ॥
 
-**What happens:** "When I heard that the dull-witted gambler Duḥśāsana flung the heap of garments there and did not reach the end — then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the dull-witted gambler Duḥśāsana flung the heap of garments there and did not reach the end — then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā aśrauṣam vāsasāṃ tatra rāśiṃ samākṣipat kitavaḥ manda-buddhiḥ* (when I heard the dull-witted gambler flung the heap of garments there) · *duḥśāsanaḥ gatavān na evaṃ ca antaṃ* (Duḥśāsana went and yet not to the end) · *tadā na āśaṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that the dull-witted gambler Duḥśāsana flung the heap of garments there and did not reach the end — then I did not hope for victory, Sañjaya.
 
-**Craft:** The disrobing attempt fails — the garments multiply endlessly (the divine protection of Draupadī). The "not reaching the end" is the sign of the Pāṇḍavas' divine backing.
+**Word-by-word:** *yadā aśrauṣam vāsasāṃ tatra rāśiṃ samākṣipat kitavaḥ manda-buddhiḥ* — "when I heard the dull-witted gambler flung the heap of garments there"; *duḥśāsanaḥ gatavān na evaṃ ca antaṃ* — "Duḥśāsana went and yet not to the end"; *tadā na āśaṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** The disrobing attempt fails — the garments multiply endlessly, the divine protection of Draupadī. The "not reaching the end," *naivam antam*, is the sign of the Pāṇḍavas' divine backing: the attempt itself reveals whose side the gods are on.
 
 **The human moment:** The very attempt to strip the queen reveals whose side the gods are on.
 

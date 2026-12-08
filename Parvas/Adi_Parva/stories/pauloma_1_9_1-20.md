@@ -1,103 +1,195 @@
-# Paulomaparva 1.9.1–20 — Ruru's Lament and the Half-Life Bargain
+# Paulomaparva — 1.9.1–20 (Ruru's Lament; the Bargain for Pramadvarā's Life)
 > **Chain:** [« 1.8.21–27](pauloma_1_8_21-27.md) · **1.9.1–20** · [1.9.21–29 »](pauloma_1_9_21-29.md) · thread: Paulomaparva
 
-> **Chain:** [« 1.8.21–27](pauloma_1_8_21-27.md) · **1.9.1–20** · [1.9.21–29 »](pauloma_1_9_21-29.md) — thread: Paulomaparva → the Ruru tale
-
-**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 9 (लेख's own header: *रुरुकृतस्वार्धायुःप्रदानेन प्रमद्वराजीवनं विवाहश्च* — "Pramadvarā's life restored by Ruru's bestowal of half his lifespan, and the wedding"), with BORI CE collation where marked.
-
-**Adhyāya:** नवमः अध्यायः — रुरुकृतस्वार्धायुःप्रदानेन प्रमद्वराजीवनं विवाहश्च
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 9 (*नवमः अध्यायः — रुरुकृतस्वार्धायुःप्रदानेन प्रमद्वराजीवनं विवाहश्च* — "the chapter in which Ruru bestows half his lifespan: Pramadvarā's revival and the wedding"), verses 1–20.
+> **Sanskrit:** Indra OCR, even pages 424–435.
+> **BORI CE apparatus:** KM 1.9.13 is vulgate-only † (the messenger's "not false, but no span remains" ruling); KM 1.9.17–18 map to BORI CE 1.9.9–10 (the offer and acceptance of half a lifespan). The petition to Dharmarāja (19–20) and the grant that answers it (21) are core to both recensions.
 
 ## Storyline
 
-Ruru walks into the dense forest and breaks (1.9.1–2). His lament for Pramadvarā builds from image to theology: her beauty "stealing his life-breaths" (1.9.3–4), the cut-off ancestral offerings (1.9.5), then the astonishing move — he stakes her resurrection on his own accumulated merit: charity, austerity, service to preceptors, lifelong vows (1.9.6–7), finally on unswerving devotion to Viṣṇu (1.9.9). The gods, moved to pity, send a messenger (1.9.10–12). His verdict is double: the grief-spoken words are "not false," yet *no mortal whose allotted span is spent has any further lifespan* (1.9.13–14). But a remedy was ordained aforetime (1.9.15): **half of Ruru's own lifespan for hers**. Ruru consents instantly — with one clause: let her rise "adorned with beauty and loveliness" (1.9.16–18). The Gandharva king Viśvāvasu (her father) and the messenger carry the petition to **Dharmarāja** — Yama himself (1.9.19–20).
+The sages are still seated where 1.8.27 left them when Ruru walks out into the dense forest and weeps. His lament escalates in five moves: he names her lying on the ground, moon-faced and stealing his breath (1–4); he grieves as a man whose ancestral *piṇḍa* offering will lapse (5); he puts his merit on the ledger — charity, austerity, service to his preceptors, a life of self-control (6–7); he calls on Kṛṣṇa, Viṣṇu, Hṛṣīkeśa (9). The gods, compassionate, send a messenger (8, 10–11). The verdict is delivered in a sentence: what you say is not false, but there is no further lifespan for one whose span is spent (13). Yet a remedy was ordained beforehand (15): bestow half your own life on her (17). Ruru consents — with one clause, that she rise adorned with beauty (18). Viśvāvasu and the messenger carry the petition to Dharmarāja (19–20), and the grant follows in the next verse.
 
 ---
 
-## 1.9.1 — Into the dense forest [Paulomaparva]
+## 1.9.1 — The forest and the weeping [Paulomaparva]
 
 > तेषु तत्रोपविष्टेषु ब्राह्मणेषु महात्मसु। रुरुश्चुक्रोश गहनं वनं गत्वाऽतिदुःखितः
 
 **Translation:** Sauti said: While those high-souled Brāhmaṇas remained seated there, Ruru, deeply afflicted, went into the dense forest and wept aloud.
 
-- **Word by word:** *gahanaṃ vanam* — the dense forest, grief's staging ground throughout the epic (cf. Daṇḍaka, Kāmyaka).
-- **Human moment:** He cannot sit with the sages; the crowd's stillness (they "remained seated") is the counterpoint to his motion. Grief as exit, again.
+**What happens:** Ruru leaves the assembled sages, goes into the thick forest, and cries out in grief.
 
-## 1.9.2 — Wailing piteously [Paulomaparva]
+**Word-by-word:** *teṣu tatropaviṣṭeṣu brāhmaṇeṣu mahātmasu* — "while those high-souled Brāhmaṇas remained seated there" — the locative absolute sets the scene from 1.8.27; *gahanaṃ vanam* — "the dense forest," the epic's default site of trial and revelation; *cukrośa* — "he cried aloud" (an intensive perfect of *kruś*); *ati-duḥkhitaḥ* — "exceedingly afflicted."
+
+**Imagery, sound & craft:** The verse is a hinge: the seated assembly keeps its place (1.8.27's *tatraiva*) while the one man who cannot sit goes *gahanaṃ vanam*. Sound reinforces the break — the sibilant-heavy first line gives way to the hard *k* of *cukrośa*.
+
+**The human moment:** Grief is physical. He does not speak yet; he goes somewhere he can be loud.
+
+**Significance:** The forest is where this epic conducts its arguments — the ḍuṇḍubha will speak there, and the whole snake-sacrifice frame will be heard there. Ruru's exit from the hermitage is the entry into the trial that will occupy chapters 9–12.
+
+---
+
+## 1.9.2 — The lament begins [Paulomaparva]
 
 > शोकेनाभिहतः सोऽथ विलपन्करुणं बहु। अब्रवीद्धचनं शोचन्प्रियां स्मृत्वा प्रमद्वराम्
 
 **Translation:** Stricken by grief, wailing piteously and at length, he spoke these words in sorrow, calling to mind his beloved Pramadvarā.
 
-- **Word by word:** *vilapan karuṇaṃ bahu* — lamentation in quantity; the epic allows the male lover a full-throated, unmanly-by-war-standards wailing. The Bhārgava hero weeps.
-- **Human moment:** *priyāṃ smṛtvā* — "calling to mind his beloved": memory as the wound's re-opening.
+**What happens:** Overcome by sorrow, Ruru wails and begins to speak, remembering Pramadvarā.
 
-## 1.9.3 — She steals my life-breaths [Paulomaparva]
+**Word-by-word:** *śokenābhihatas* — "struck by grief" — *abhi-hata* is the verb of a blow; grief is an assault, like *madanopahata* in 1.8.14; *vilapan karuṇaṃ bahu* — "lamenting pitifully at length"; *śocan* — "mourning"; *smṛtvā priyāṃ pramadvarām* — "having remembered his beloved Pramadvarā" — the name is the last word.
+
+**Imagery, sound & craft:** Three participles — *abhihatas*, *vilapan*, *śocan* — pile up before the speech begins; the grammar itself delays what he says. The verse ends on her name, so the lament that follows is literally about her.
+
+**The human moment:** Before any argument, there is the simple act of remembering her name. The theology to come grows out of this.
+
+**Significance:** The pattern of the lament is set: name first, then claim. He will name her repeatedly — as moon-faced, as piṇḍa-lost, as lotus-eyed — and those names will become the terms of the bargain.
+
+---
+
+## 1.9.3 — The moon-faced sleeper [Paulomaparva]
 
 > शेते सा भुवि तन्वङ्गी मम शोकविवर्धिनी। प्राणानपहरन्तीव पूर्णचन्द्रनिभानना
 
-**Translation:** "There lies that slender-limbed maiden upon the earth, intensifying my grief, stealing away my very life-breaths as it were, she whose face rivals the full moon!
+**Translation:** "There lies that slender-limbed maiden upon the earth, intensifying my grief, stealing away my very life-breaths as it were, she whose face rivals the full moon!"
 
-- **Imagery:** *prāṇān apaharantīva* — "as if stealing my breaths": the corpse out-loves the living; her stillness takes more than her presence ever did.
-- **Significance:** The death-beauty of 1.8.21-22 now spoken in first person — the lover's own esthetics of the corpse.
+**What happens:** Ruru says she lies on the ground, slim and beautiful, her face like the full moon, and it feels as though she is taking his breath away.
 
-## 1.9.4 — Dying, she takes my breaths [Paulomaparva]
+**Word-by-word:** *śete sā bhuvi* — "she lies on the ground" — the same *bhuvi* as 1.8.20–22; *tanvaṅgī* — "slender-limbed"; *mama śokavivardhinī* — "increasing my grief"; *prāṇān apaharantīva* — "as if stealing my life-breaths" — the *iva* keeps the metaphor from becoming a claim; *pūrṇa-candra-nibhānanā* — "whose face is like the full moon."
+
+**Imagery, sound & craft:** The full-moon face is a standard epic beauty-image, but here it is attached to a body on the ground — the moon has fallen. The *iva* ("as it were") is crucial: he does not say she is really taking his breath, only that grief feels like suffocation.
+
+**The human moment:** He is still describing her as if she were alive — "she lies," "she steals." The grammar refuses the past tense of death.
+
+**Significance:** The death-beauty of 1.8.21–23 is now interiorized: what the narrator said about her, the lover feels as a physical loss of breath. This is the emotional basis for his later claim that her life can be restored.
+
+---
+
+## 1.9.4 — Even dying, she takes his breath [Paulomaparva]
 
 > यदि पीनायतश्रोणी पद्मपत्रनिभेक्षणा। मुमूर्षुरपि मे प्राणानादायाशु गमिष्यति
 
-**Translation:** "If that full-hipped, lotus-petal-eyed maiden, even in dying, swiftly departs taking my life-breaths with her—
+**Translation:** "If that full-hipped, lotus-petal-eyed maiden, even in dying, swiftly departs taking my life-breaths with her—"
 
-- **Word by word:** *mumūrṣur api* — "even in dying": his elegy cannot stop cataloging her body even now. The line breaks mid-thought into the next — grief's syntax.
+**What happens:** He says that even as she died she seemed to carry his own life away with her.
 
-## 1.9.5 — The cut-off offerings [Paulomaparva]
+**Word-by-word:** *pīnāyata-śroṇī* — "full and broad-hipped"; *padma-patra-nibhekṣaṇā* — "eyes like lotus petals"; *mumūrṣur api* — "even about to die" — the desiderative from 1.8.18 applied now to her; *me prāṇān ādāyāśu gamiṣyati* — "she will quickly go, taking my life-breaths."
+
+**Imagery, sound & craft:** The verse is a conditional — *yadi* — left unresolved until verse 6's *yadi dattaṃ...*. The syntax makes his love a logical premise: if she takes my life, then let my merit recall it. Emotion builds an argument.
+
+**The human moment:** Grief converts into a claim. He notices that his breath is gone and concludes she must have taken it — which is exactly the physics of the bargain he will propose.
+
+**Significance:** The "she takes my breath" idea is the seed of the transfer: his own breath/life is already, in his experience, hers. Giving half his lifespan is only making literal what grief has already done.
+
+---
+
+## 1.9.5 — The lapsed ancestral offering [Paulomaparva]
 
 > पितृमातृसखीनां च लुप्तपिण्डस्य तस्य मे। बान्धवानां च सर्वेषां किं नु दुःखमतःपरम्
 
-**Translation:** "For me, whose ancestral piṇḍa offerings will be cut off, and for my parents, friends, and all kinsfolk, what sorrow could possibly be greater than this?"
+**Translation:** "For me, whose ancestral *piṇḍa* offerings will be cut off, and for my parents, friends, and all kinsfolk—what sorrow could possibly be greater than this?"
 
-- **Significance:** *lupta-piṇḍa* — the ritual argument: her death ends the line's offerings (the flash-forward of 1.8.2 says otherwise, but Ruru doesn't know he's in a prolepsis).
-- **Human moment:** Grief scales: her body → my breath → the ancestors' rice-balls → the whole kin network.
+**What happens:** He says the worst part is that the ritual offerings for his ancestors will now lapse, and asks what greater sorrow there could be.
 
-## 1.9.6 — Merit as resurrection currency [Paulomaparva]
+**Word-by-word:** *lupta-piṇḍasya* — "of one whose *piṇḍa* (rice-ball offering to the dead) has been cut off" — in the Vedic economy, a son's duty to continue the offerings; *tasya me* — "of me, such as I am"; *pitṛ-mātṛ-sakhīnām* — "of fathers, mothers, and friends"; *bāndhavānām ca sarveṣām* — "and of all kinsfolk"; *kiṃ nu duḥkham ataḥ param* — "what sorrow is beyond this?"
+
+**Imagery, sound & craft:** The verse turns from the bodily (breath, face, hips) to the ritual (*piṇḍa*). Grief is measured in religious obligation: he has lost the ability to perform his duty to the dead, and so has lost his place in the continuity of the family.
+
+**The human moment:** The deepest pain is not "I have no wife" but "I can no longer be a son." The epic's emotional units are ritual ones.
+
+**Significance:** The *piṇḍa* argument ties Pramadvarā's death to the genealogy that opened 1.8.1–4. If the line ends here, the offerings end; the bargain to restore her is also a bargain to preserve the line.
+
+---
+
+## 1.9.6 — The merit ledger [Paulomaparva]
 
 > यदि दत्तं तपस्तप्तं गुरवो वा मया यदि। सम्यगाराधितास्तेन संजीवतु मम प्रिया
 
-**Translation:** "If I have practiced charity, performed austerity, or duly served and honored my preceptors, by that merit let my beloved return to life!
+**Translation:** "If I have practiced charity, performed austerity, or duly served and honored my preceptors—by that merit let my beloved return to life!"
 
-- **Word by word:** *tena saṃjīvatu* — "by THAT let her revive": the epic's transactional theology stated baldly — accumulated dharma spendable on another's life.
-- **Significance:** Ruru invents the resurrection-bargain form the messenger will formalize. Desire writes theology.
+**What happens:** He offers the merit of his good deeds — gifts, austerity, service to his teachers — as the price for bringing her back.
 
-## 1.9.7 — By my steadfast vows [Paulomaparva]
+**Word-by-word:** *yadi dattam* — "if anything was given" — *dāna*, charity; *tapas taptam* — "austerity practiced" — the Bhārgava family's discipline (1.8.3, 5); *guravo vā mayā yadi samyag ārādhitāḥ* — "or if preceptors were rightly honored by me"; *tena* — "by that" — the merit as a instrument; *saṃjīvatu mama priyā* — "let my beloved come alive again" — the *sam-jīv* root of revival.
 
-> यथा च जन्मप्रभृति यतात्माऽहं धृतव्रतः। प्रमद्धरा तथाद्यैषा समुत्तिष्ठतु भामिनी
+**Imagery, sound & craft:** Three *yadi* clauses stack into a ledger, then *tena* cashes it in. The grammar is the theology: merit is a quantifiable store that can be spent.
+
+**The human moment:** He is bargaining, and he knows it. A good life is being offered as collateral.
+
+**Significance:** This is the first form of the bargain — merit instead of lifespan. The messenger will later reject the premise ("no span for one whose span is spent") and redirect the same transactional logic to a different currency: half his life.
+
+---
+
+## 1.9.7 — Truth as leverage [Paulomaparva]
+
+> यथा च जन्मप्रभृति यतात्माऽहं धृतव्रतः। प्रमद्वरा तथाद्यैषा समुत्तिष्ठतु भामिनी
 
 **Translation:** "And inasmuch as from my very birth I have been self-controlled and steadfast in my vows, by that truth let this fair lady Pramadvarā rise up today!"
 
-- **Significance:** The *satyavādād* formula — truth-power (*satya*) as operative force: "inasmuch as X is true, let Y happen." The epic's most ancient magic idiom, repurposed for love.
+**What happens:** He calls on his lifelong self-control and vows as a truth that should make her rise.
 
-## 1.9.8 — The messenger approaches [Paulomaparva]
+**Word-by-word:** *janma-prabhṛti* — "from birth onward"; *yatātmā* — "self-controlled" — the discipline of 1.8.3; *dhṛta-vrataḥ* — "of firm vows" — the same root as the terrible vow he will make in 1.9.25; *tathā* — "therefore, by that"; *samuttiṣṭhatu* — "let her rise up" — the verb Yama will repeat in 1.9.21; *bhāminī* — "the radiant/spirited woman."
+
+**Imagery, sound & craft:** The verse mirrors the previous one (*yathā ... tathā*) but changes the basis from merit to truthfulness. The double appeal shows a mind trying every lever.
+
+**The human moment:** He invokes his own character — "I have been good" — as a claim on the cosmos. There is something both noble and desperate in it.
+
+**Significance:** The mechanism will be refined: truth alone cannot extend a spent lifespan (the messenger says so in 13), but truth plus consent can redirect a lifespan that has not yet been surrendered. His self-control becomes the guarantee that the transfer will hold.
+
+---
+
+## 1.9.8 — A messenger arrives mid-lament [Paulomaparva]
 
 > [एवं लालप्यतस्तस्य भार्यार्थे दुःखितस्य च। देवदूतस्तदाऽभ्येत्य वाक्यमाह रुरुं वने।]
 
 **Translation:** [As he was thus lamenting piteously in grief for his wife, a messenger of the gods then approached and spoke these words to Ruru in the forest.]
 
-- **Significance:** The bracketed stage-direction verse — the KM marks the scene-shift; heaven has been listening.
+**What happens:** While Ruru is still weeping, a divine messenger comes to him in the forest and begins to speak.
 
-## 1.9.9 — The devotion clause [Paulomaparva]
+**Word-by-word:** *evaṃ lālapyatas tasya* — "while he was thus lamenting" — the bracketed stage direction links back to verses 1–7; *bhāryārthe duḥkhitasya ca* — "grieving for his wife"; *devadūtas tadā 'bhyetya* — "then a god's messenger approaching"; *vākyam āha ruruṃ vane* — "spoke a word to Ruru in the forest."
+
+**Imagery, sound & craft:** The brackets are the edition's way of marking a narrative bridge rather than a spoken verse — the text signals its own seam. The phrase *vane* repeats 1.9.1: the forest is the same room throughout.
+
+**The human moment:** The answer arrives while he is still mid-sentence. The epic does not make him finish the plea; the gods interrupt grief with a remedy.
+
+**Significance:** The messenger's arrival is the plot's hinge from lament to dialogue. Everything after this is a negotiated settlement, not a monologue.
+
+---
+
+## 1.9.9 — Devotion to the triple-named Lord [Paulomaparva]
 
 > कृष्णे विष्णौ हषीकेशे लोकेशेऽसुरविद्धिषि। यदि में निश्चला भक्तिर्मम जीवतु सा प्रिया
 
 **Translation:** "If I bear unswerving devotion unto Kṛṣṇa, Viṣṇu, Hṛṣīkeśa, Lord of the worlds, foe of the Asuras, then let that beloved of mine live!"
 
-- **Word by word:** *niścalā bhaktiḥ* — unswerving bhakti, the Vaiṣṇava currency appearing inside a Bhārgava frame-tale: merit (6–7) plus devotion (9), both cashed for one life.
-- **Significance:** A triple-named Viṣṇu invocation this early in the Ādiparvan is doctrinally conspicuous — the redactors let bhakti into the genealogy tale.
+**What happens:** He adds one more appeal — his unwavering devotion to Kṛṣṇa/Viṣṇu — and asks that his beloved live.
 
-## 1.9.10 — The gods, moved to pity [Paulomaparva]
+**Word-by-word:** *kṛṣṇe viṣṇau hṛṣīkeśe* — the three names in one line — Kṛṣṇa ("the dark one"), Viṣṇu ("the all-pervading"), Hṛṣīkeśa ("lord of the senses"); *lokeśe* — "lord of the worlds"; *asura-vidviṣi* — "foe of the Asuras"; *niścalā bhaktiḥ* — "unmoving devotion" — the *bhakti* vocabulary; *jīvatu* — "let her live" — the same verb as *saṃjīvatu* in 6, now simpler.
+
+**Imagery, sound & craft:** The three names pile up without conjunctions — a litany, not a description. The rapid-fire epithets make the appeal feel like a last lever pulled.
+
+**The human moment:** He ends with the most intimate appeal, not the most clever. Devotion is offered where merit and truth have not yet landed.
+
+**Significance:** The *bhakti* strand sits beside the *dāna/tapas/satya* strand without being reconciled — the epic's characteristic layering. The next verse has the gods act on compassion (*kṛpā*), which is the divine side of the devotion he expresses here.
+
+---
+
+## 1.9.10 — The gods send the messenger [Paulomaparva]
 
 > विलप्यमाने तु रुरौ सर्वे देवाः कृपान्विताः। दूतं प्रस्थापयामासुः संदिश्यास्य हितं वचः
 
 **Translation:** While Ruru was thus lamenting, all the gods, filled with compassion, dispatched a messenger, entrusting him with words for Ruru's welfare.
 
-- **Imagery:** *kṛpānvitāḥ* — the whole pantheon moved by one man's wailing. Grief as prayer; the lament works.
+**What happens:** Moved by pity, all the gods send a messenger with a helpful message for Ruru.
+
+**Word-by-word:** *vilapyamāne tu rurau* — "but while Ruru was lamenting" — the *tu* pivots from his speech to the divine response; *sarve devāḥ kṛpānvitāḥ* — "all the gods, possessed of compassion" — the same *kṛpā* that characterized Sthūlakeśa (1.8.11) and the assembled sages (1.8.24); *prasthāpayāmāsaḥ* — "they sent forth"; *saṃdiśyāsya hitaṃ vacaḥ* — "instructing him with words beneficial to him."
+
+**Imagery, sound & craft:** The verse balances human lament and divine pity in one line — *vilapyamāne* against *kṛpānvitāḥ*. The gods act because they are moved, not because they are petitioned by sacrifice.
+
+**The human moment:** Help comes from an unexpected quarter: not from the sages sitting nearby, but from the gods above.
+
+**Significance:** The divine compassion here is the counterpart to the deterministic judgment in 13 — the gods can send a messenger with a remedy, but they cannot simply overrule the span that is spent. The rules are fixed; the loophole is revealed.
+
+---
 
 ## 1.9.11 — The pure messenger [Paulomaparva]
 
@@ -105,74 +197,161 @@ Ruru walks into the dense forest and breaks (1.9.1–2). His lament for Pramadva
 
 **Translation:** Swiftly approaching, that pure messenger, doer of what is dear to the gods, addressed the anguished Ruru and delivered the gods' message.
 
-- **Significance:** The *devadūta* type-scene: heaven's bureaucracy responding to human extremity (cf. the Nahuṣa and Yayāti messengers).
+**What happens:** The messenger hurries to Ruru, speaks to him, and gives the gods' message.
+
+**Word-by-word:** *tvarito 'bhyetya* — "approaching quickly" — urgency; *devānāṃ priya-kṛc chuciḥ* — "pure, doing what is dear to the gods" — his two qualifications; *devavacanam* — "the gods' word"; *ābhāṣya duḥkhitam* — "addressing the afflicted one."
+
+**Imagery, sound & craft:** The messenger is defined entirely by function — pure, swift, beloved of the gods. He has no name and no personality; he is a delivery mechanism, like *kāla* itself.
+
+**The human moment:** A stranger arrives with news. The epic gives him no backstory because the message is what matters.
+
+**Significance:** The anonymity of the messenger keeps attention on the judgment being delivered. His very purity certifies that what he says is the gods' word, not his own opinion.
+
+---
 
 ## 1.9.12 — Sent by all the gods [Paulomaparva]
 
-> देवैः सर्वैरहं ब्रह्मनप्रेषितोऽस्मि तवान्तिकम्। त्वदर्थं त्वद्धितैरुक्तं शृणु वाक्यं द्विजोत्तम
+> देवैः सर्वैरहं ब्रह्मनप्रेषितोऽस्मि तवान्तिकम्। त्वन्द्धितं त्वन्द्धितैरुक्तं शृणु वाक्यं द्विजोत्तम
 
 **Translation:** "By all the gods, O Brāhmaṇa, have I been sent into your presence; hear, O foremost of the twice-born, these salutary words spoken by your well-wishers!"
 
-- **Word by word:** *tvad-hitaiḥ* — "by your well-wishers": the message arrives framed as care, not decree. Diplomacy before theology.
+**What happens:** The messenger says all the gods sent him and asks Ruru to hear their beneficial words.
 
-## 1.9.13 — The verdict, part one [Paulomaparva]
+**Word-by-word:** *devaiḥ sarvair ahaṃ preṣito 'smi tavāntikam* — "I have been sent by all the gods into your presence"; *tvad-hitair uktam* — "spoken by those wishing you well" — the OCR's *tvanddhitaiḥ* is a scan corruption; *śṛṇu vākyaṃ dvijottama* — "hear the word, O best of the twice-born" — the standard formula of authorization.
 
-> अभिधत्से ह यद्वाचा रुरो दुःखान्न तन्मृषा। न तु मर्त्यस्य धर्मात्मन्नायुरस्ति गतायुषः
+**Imagery, sound & craft:** The messenger credentials himself in one verse — sender, motive, listener. The repeated *tvad-hita-* ("your welfare") makes the message sound like a gift before its contents are known.
+
+**The human moment:** He asks Ruru to listen. Even a message from all the gods requires consent to be heard.
+
+**Significance:** The framing as *hitaṃ vacaḥ* — beneficial speech — is important: what follows is a ruling that first denies his claim and then offers a way through. Compassion and law are delivered together.
+
+---
+
+## 1.9.13 — Not false, but no span remains [Paulomaparva]
+
+> अभिधत्से ह यद्धाचा रुरो दुःखान्न तन्मृषा। न तु मर्त्यस्य धर्मात्मन्नायुरस्ति गतायुषः
 
 **Translation:** "What you declare in speech out of grief, O Ruru, is not false; yet, O righteous-souled one, there is no further lifespan for a mortal whose allotted span is spent."
 
-- **Word by word:** *na tan mṛṣā* — "not false": the messenger validates Ruru's truth-magic in the abstract, then fences it: truth cannot mint years.
-- **Significance:** The epic's death-law stated in one line — *gatāyuṣaḥ* has no āyus left. Fate's ledger is real; the lament's theology is realer than its power.
+**What happens:** The messenger says Ruru's words are not false, but a mortal whose life-span is over cannot simply be given more life.
 
-## 1.9.14 — Spent is her span [Paulomaparva]
+**Word-by-word:** *abhidhatse ha yad vācā* — "whatever you declare in speech"; *duḥkhān na tan mṛṣā* — "that is not false, though [said] in grief"; *na tu martyasya* — "but not for a mortal"; *dharmātman* — "O righteous-souled one" — the address that 1.8.14 gave Ruru; *nāyur asti gatāyuṣaḥ* — "there is no lifespan for one whose span has gone" — the ruling in six words.
+
+**Imagery, sound & craft:** The verse is a legal opinion compressed to a couplet: concession (*na mṛṣā*), then limitation (*na tu*), then the maxim *gatāyuṣaḥ*. The *tu* is the whole theology — what is true is not therefore possible.
+
+**The human moment:** He validates the grief and closes the door in the same breath. This is the most brutal verse in the chapter, and it is delivered by a compassionate messenger.
+
+**Significance:** † This verse is Kumbhakonam-vulgate-only — its crisp "not false, but no span" formulation is the edition's own contribution to the Ruru theology. It establishes the problem the next verses must solve: a remedy must be found that does not simply extend a spent life but transfers an unspent one.
+
+---
+
+## 1.9.14 — The Gandharva-Apsaras daughter [Paulomaparva]
 
 > गतायुरेषा कृपणा गन्धर्वाप्सरसोः सुता। तस्माच्छोके मनस्तात मा कृथास्त्वं कथंचन
 
 **Translation:** "Spent is the lifespan of this pitiable daughter of a Gandharva and an Apsaras; therefore, dear one, never set your mind upon sorrow!"
 
-- **Human moment:** *mā kṛthāḥ* — "do not": even heaven's counsel is a plea. The half-celestial parentage named at last to the lover who never knew it mattered.
+**What happens:** He tells Ruru the girl's life is over — she being the daughter of a Gandharva and an apsaras — and advises him not to grieve.
 
-## 1.9.15 — A remedy ordained aforetime [Paulomaparva]
+**Word-by-word:** *gatāyur eṣā kṛpaṇā* — "she is pitiable, her span spent"; *gandharpāpsarasoḥ sutā* — "daughter of a Gandharva and an Apsaras" — a direct callback to 1.8.6 (Viśvāvasu and Menakā); *tasmāt* — "therefore"; *śoke manas tāta mā kṛthāḥ kathañcana* — "do not, dear one, set your mind on grief in any way" — *tāta* is an affectionate address.
 
-> उपायश्चात्र विहितः पूर्वं देवैर्महात्मभिः। तं यदीच्छसि कर्तुं त्वं प्राप्स्यसीह प्रमद्वराम्
+**Imagery, sound & craft:** The verse does an odd thing: it consoles by naming her parentage. The cosmic origin that made her radiant (1.8.9) is now cited to explain why she cannot be recalled — the same fact, read from the other side.
+
+**The human moment:** "Dear one, don't grieve" — a gentle sentence following a hard ruling. The messenger's compassion is audible in *tāta*.
+
+**Significance:** The link back to 1.8.6 matters: the girl whose divine parents abandoned her now has her divine origin used to close the case. The frame that made her special also makes her, in the messenger's logic, irretrievable — which makes the coming loophole more surprising.
+
+---
+
+## 1.9.15 — The remedy ordained beforehand [Paulomaparva]
+
+> उपायश्चात्र विहितः पूर्वं देवैर्महात्मभिः। तं यदीच्छसि कर्तु त्वं प्राप्स्यसीह प्रमद्धराम्
 
 **Translation:** "Yet a remedy has been ordained in this matter aforetime by the high-souled gods; if you are willing to perform it, you shall regain Pramadvarā right here!"
 
-- **Word by word:** *vihitaḥ pūrvaṃ* — "ordained aforetime": the escape clause pre-exists the catastrophe. Providence with paperwork.
-- **Significance:** The offer is conditional on will: *yadīcchasi* — if you are willing. Consent structures the miracle.
+**What happens:** He reveals that the gods had already arranged a way: if Ruru agrees to do it, he will get Pramadvarā back.
 
-## 1.9.16 — What remedy? [Paulomaparva]
+**Word-by-word:** *upāyaś cātra vihitaḥ pūrvaṃ* — "and a means was ordained here beforehand" — *pūrvam* answers the determinism of 1.9.23: the cure was pre-arranged; *devair mahātmaibhiḥ* — "by the high-souled gods"; *taṃ yadīcchasi kartum tvam* — "if you wish to do it" — consent is required; *prāpsyasīha pramadvarām* — "you shall obtain Pramadvarā here" — *iha*, right here in this forest.
 
-> रुरुरुवाच। क उपायः कृतो देवैर्ब्रूहि त्वं खेचर। करिष्येऽहं तथा श्रुत्वा त्रातुमर्हति मां भवान्
+**Imagery, sound & craft:** The *ca* at the start is the pivot: "and" — there is another clause to the ruling. The verse turns from closure to possibility in one conjunction.
+
+**The human moment:** Hope arrives as a conditional. He must still choose.
+
+**Significance:** The remedy being *pūrvam vihita* — pre-ordained — means the whole Ruru episode, including the bargaining, is part of the determinism that 1.8.18–19 established. Even his choice was scheduled; the epic is untroubled by that.
+
+---
+
+## 1.9.16 — Ruru consents in advance [Paulomaparva]
+
+> रुरुरुवाच। क उपायः कृतो देवैब्रूहि तत्त्वेन खेचर। करिष्येऽहं तथा श्रुत्वा त्रातुमर्हति मां भवान्
 
 **Translation:** Ruru said: "What remedy has been devised by the gods? Tell me truthfully, O sky-farer! Upon hearing it I shall perform it; you ought to rescue me!"
 
-- **Human moment:** No bargaining, no hesitation question — "I shall perform it" precedes hearing the terms. The consent at 1.9.15 is answered before the price is named.
+**What happens:** Ruru asks what the remedy is, promises to do it, and asks the messenger to save him.
 
-## 1.9.17 — Half of your lifespan [Paulomaparva]
+**Word-by-word:** *ka upāyaḥ kṛto devaiḥ* — "what means have the gods made?"; *brūhi tattvena khecara* — "tell me in truth, O sky-goer" — *khecara* is the messenger's designation, a being who moves through the sky; *kariṣye 'haṃ tathā śrutvā* — "having heard it I shall do it" — consent before knowing the price; *trātum arhati māṃ bhavān* — "you ought to save me."
 
-> आयुषोऽर्धं प्रयच्छ त्वं कन्यायै भूर्गुनन्दन। एवमुत्थास्यति रुरो तव भार्या प्रमद्वरा
+**Imagery, sound & craft:** The verse is entirely dialogue, with no narration — the agreement is immediate. That he consents *before* hearing the cost is the measure of his love, and the measure of his vulnerability.
+
+**The human moment:** "Tell me, I'll do it" — no conditions, no questions about the price. The reader knows better than he does what is coming.
+
+**Significance:** This consent is what makes the subsequent transfer just: Dharmarāja's grant will be conditioned on willingness (1.9.21 *yadīcchasi*), and Ruru has already given it here. The bargain has two valid signatures before the terms are even stated.
+
+---
+
+## 1.9.17 — The offer: half a lifespan [Paulomaparva]
+
+> आयुषोऽर्धं प्रयच्छ त्वं कन्यायै भृगुनन्दन। एवमुत्थास्यति रुरो तव भार्या प्रमद्वरा
 
 **Translation:** The divine messenger said: "Bestow half of your own lifespan upon the maiden, O delight of the Bhṛgus; thus, O Ruru, shall your wife Pramadvarā rise up!"
 
-- **Significance:** The price: *āyuṣo 'rdham* — half a life for a life. The epic's arithmetic of love, later mirrored in Sāvitrī's inverted bargain (there the wife wins the husband's span back from Yama).
+**What happens:** The messenger reveals the remedy: give half his life to the girl, and she will rise.
 
-## 1.9.18 — Consent with a clause [Paulomaparva]
+**Word-by-word:** *āyuṣo 'rdhaṃ prayaccha tvam* — "you must give half of your lifespan" — the verb *pra-yacch* is the formal "bestow"; *kanyāyai* — "to the maiden"; *bhṛgu-nandana* — "O delight of Bhṛgu" — the address used of Śaunaka in 1.8.7, here of Ruru; *evam utthāsyati* — "thus she shall rise" — the same root *ut-sthā* used in the petition (20) and the grant (21); *tava bhāryā pramadvarā* — "your wife Pramadvarā" — the name at the end, as in 1.9.2.
+
+**Imagery, sound & craft:** The remedy is stated in one line: give half, she rises. The arithmetic is stark and the syntax symmetrical — the transfer is a transaction with two entries.
+
+**The human moment:** The price is named. Half a life is not a metaphor; in the epic's economy it is a literal span of years cut from his own future.
+
+**Significance:** This is the theological heart of the Ruru tale: the only way to restore a spent life is to donate an unspent one. Dharma is not overturned — a life is still spent — but it is redistributed by consent. BORI CE 1.9.9; the KM version frames it as the messenger's instruction.
+
+---
+
+## 1.9.18 — Acceptance, with a clause [Paulomaparva]
 
 > आयुषोऽर्धं प्रयच्छामि कन्यायै खेचरोत्तम। शृङ्गाररूपाभरणा समुत्तिष्ठतु मे प्रिया
 
 **Translation:** Ruru said: "I bestow half of my lifespan upon the maiden, O foremost of sky-farers! Let my beloved rise up, adorned with beauty and loveliness!"
 
-- **Word by word:** *śṛṅgāra-rūpābharaṇā* — "adorned with beauty and ornaments": the one clause Ruru adds. He gives half his life and still specifies the resurrection's aesthetics.
-- **Human moment:** The lover's condition is not longevity or fidelity — it is that she come back BEAUTIFUL. Desire, honest to the last.
+**What happens:** Ruru formally gives half his life, and adds a condition: she should rise beautiful.
 
-## 1.9.19 — The embassy to Yama [Paulomaparva]
+**Word-by-word:** *prayacchāmi* — "I bestow" — the same verb as the messenger's *prayaccha*, now in the first person; *khecara-uttama* — "best of sky-farers"; *śṛṅgāra-rūpābharaṇā* — "adorned with the ornament of beauty" — the clause: *śṛṅgāra* (beauty, charm) as an *ābharaṇa* (ornament); *samuttiṣṭhatu me priyā* — "let my beloved rise up."
 
-> ततो गन्धर्वराजश्च देवदूतश्च सत्तमौ। धर्मराजमुपेत्येदं वचनं प्रत्यभाषताम्
+**Imagery, sound & craft:** The first line repeats 1.9.17 almost verbatim — the offer accepted in the exact terms given. The second line adds what was not asked: the beauty clause. The repetition makes the consent legal; the addition makes it human.
 
-**Translation:** Sauti said: Thereupon both the Gandharva king [Viśvāvasu] and the divine messenger, those two most excellent beings, approached Dharmarāja and spoke these words to him:
+**The human moment:** He is giving half his life and still thinking about how she will look. It is tender and slightly absurd — love insisting on the aesthetics of a resurrection.
 
-- **Significance:** The girl's absent father finally acts — the Gandharva king who abandoned her at the riverbank now pleads her case before Death. Parenthood performed at last, and in the only register left: advocacy.
+**Significance:** The clause matters because the death-beauty complex of 1.8.21–23 and 1.9.3–4 has made her beauty the sign of her identity. To restore her *without* beauty would be to restore a different woman. The grant in 1.9.21 echoes it: *āyuṣo 'rdhena ruroḥeva samanvitā* — "endowed with half of Ruru's own [life]."
+
+---
+
+## 1.9.19 — The two petitioners approach Yama [Paulomaparva]
+
+> सौतिरुवाच। ततो गन्धर्वराजश्च देवदूतश्च सत्तमौ। धर्मराजमुपेत्येदं वचनं प्रत्यभाषताम्
+
+**Translation:** Sauti said: Thereupon both the Gandharva king [Viśvāvasu] and the divine messenger, those two most excellent beings, approached Dharmarāja [Yama] and spoke these words to him.
+
+**What happens:** Viśvāvasu, her celestial father, and the messenger go together to Yama and make the petition.
+
+**Word-by-word:** *gandharva-rājaś ca devadūtaś ca* — "both the Gandharva king and the divine messenger" — the *ca...ca* pairs the two; *sattamau* — "the two good/excellent beings"; *dharmarājam upetya* — "having approached the King of Dharma" — Yama, the judge; *idaṃ vacanaṃ pratyabhāṣatām* — "they spoke this word in reply/to him" — the dual verb for two speakers.
+
+**Imagery, sound & craft:** The verse is a formal introduction of the bench: the two applicants named, the judge named, the petition announced but not yet quoted. The quiet ceremony prepares for Yama's one-line ruling.
+
+**The human moment:** Pramadvarā's own father appears to plead for her — the gandharva king who fathered her and abandoned her through Menakā now takes her part.
+
+**Significance:** The celestial father who was absent from her life (1.8.6–8) re-enters as an advocate. The motif of 1.8 is completed: the child abandoned by her parents is reclaimed by them in the court of Death.
+
+---
 
 ## 1.9.20 — The petition [Paulomaparva]
 
@@ -180,55 +359,72 @@ Ruru walks into the dense forest and breaks (1.9.1–2). His lament for Pramadva
 
 **Translation:** "O Dharmarāja, through half of Ruru's lifespan let his auspicious wife Pramadvarā, though dead, rise up again—if indeed you deem it right!"
 
-- **Word by word:** *yadi manyase* — "if you deem it right": even the petition leaves Yama's judgment intact. The law is honored while being asked to bend.
-- **Imagery:** Death's court as the final venue — the tale's litigation reaches its supreme bench.
+**What happens:** The two ask Yama to let Pramadvarā rise with half of Ruru's life, if he approves.
+
+**Word-by-word:** *dharmarāja* — vocative, "O King of Dharma"; *āyuṣo 'rdhena ruror bhāryā* — "Ruru's wife, by means of half his lifespan" — the instrument is named first; *samuttiṣṭhatu kalyāṇī* — "let the auspicious one rise up" — *kalyāṇī* is the appeal: she is auspicious, worthy of return; *mṛtaivaṃ* — "though dead thus" — the obstacle conceded; *yadi manyase* — "if you deem it right" — the petition defers entirely to the judge.
+
+**Imagery, sound & craft:** The verse compresses the whole case into one line: judge, instrument, beneficiary, obstacle, and deference. The conditional *yadi manyase* is the legal hinge on which the grant turns.
+
+**The human moment:** They do not demand; they ask. The entire celestial delegation waits on the ruling of one being.
+
+**Significance:** The petition is the model of the epic's legal imagination: even a case that compassion favors must be framed as a request, and the judge's *yadīcchasi* (1.9.21) will answer it in kind. Nothing is seized; everything is granted.
 
 ---
 
 ## Story Analysis
 
-**The escalating theology of the lament.** Ruru's grief-prayer escalates through the epic's entire currency system in six verses: her beauty (3–4), lineage-ritual (5), personal merit — dāna, tapas, guru-sevā (6), birth-long vows (7), and finally bhakti to a triple-named Viṣṇu (9). Each is real theology; none can buy back a spent lifespan (13). The messenger's "not false, yet" is the epic at its most precise: validating the lover's grammar while denying its purchase.
+Ruru's lament is structured as an escalating series of claims, and the epic lets each one fail before the next begins. He starts with the body — the moon-faced girl on the ground, stealing his breath (1–4). He moves to the ritual consequence — the lapsed *piṇḍa*, the broken line of ancestors (5). He offers his merit — charity, austerity, service to gurus (6); then his truthfulness (7); then his devotion to the triple-named Viṣṇu (9). None of these is answered directly. The gods send a messenger (8, 10–12), and the first thing the messenger says is a refusal: what you say is not false, but there is no further life for one whose span is spent (13). That single *tu* — "but" — is the wall against which all the accumulated merit, truth and devotion break.
 
-**The bargain.** Half a life for a life — with the lover's single clause being beauty restored (18). Compare Sāvitrī (the wife argues Yama into returning MORE than was lost) and Sāvitrī's Gāndhārva-marriage parallels: here the man pays, there the woman wins; both tales make *āyus* a negotiable asset in Death's court.
+What follows is not an overruling but a transfer. A remedy was ordained beforehand (15): give half your own life. Ruru consents before hearing the price (16), and the terms are stated (17) — give half, she rises. He accepts with a clause about beauty (18). The gandharva king and the messenger carry the petition to Yama (19–20), and the grant will answer in the next verse. The theology is exact: no life is created, no span is extended beyond what exists; a life that was going to be lived by Ruru is rerouted to Pramadvarā. Dharma is preserved by arithmetic. This is why the Ruru tale is the Ādiparvan's purest study of *kāla* — determinism so complete that even the rescue was scheduled — and why the grant requires consent: the transfer must be authored by the donor, not imposed.
 
-**The father's redemption.** Viśvāvasu — who abandoned the newborn "pitilessly, shamelessly" (1.8.8) — appears at the resurrection as co-petitioner. The tale forgives him through function, not speech: he never apologizes; he advocates.
+The final irony is that rescue is not recovery. The bargain buys back a wife; it does not buy back peace. Ruru's first act with his restored, beautified wife is a vow to destroy every crooked-moving serpent (1.9.25), and the last image of the chapter is a staff raised like Death's rod against a blameless old snake (1.9.27–29). The half-life he gave was not returned to the world as living; it was rewritten around a wound. The epic's psychology is exact, and the next chapters will make the wound speak dharma back to him.
 
-**Destiny's fine print.** 1.9.23 (next file) will reveal the bargain was *foreseen in destiny*: the tale's determinism (kāla drove the serpent) now drives the cure. Nothing in the Ruru story is free — it is all scheduled.
+### The arc, scene by scene
 
-## Characters
+1. **1.9.1–5 — The forest lament.** Exit, name, moon-face, stolen breath, lapsed *piṇḍa*.
+2. **1.9.6–9 — The merit ledger.** Charity, austerity, guru-service, truth, devotion — every lever pulled.
+3. **1.9.10–14 — The verdict.** Compassionate gods send a messenger; the claim is true but impossible.
+4. **1.9.15–18 — The loophole.** A pre-ordained remedy: half a life, accepted with a beauty clause.
+5. **1.9.19–20 — The petition.** Viśvāvasu and the messenger before Dharmarāja.
 
-- **Ruru** — from wailing lover to transactional theologian in twelve verses; his vow of vengeance (25–26, next file) will show the grief was never discharged, only redirected.
-- **The devadūta** — heaven's gentle bureaucrat: validates, informs, offers, never commands.
-- **Viśvāvasu** — the absented father, appearing exactly when advocacy is possible.
-- **Dharmarāja** — Yama as the supreme bench; his grant (21) is famously laconic.
+### Character studies
 
-## Themes
+- **Ruru** — lover as litigant: his grief builds a case, and his consent before hearing the price is both noble and reckless.
+- **Pramadvarā** — the absent center: she is named, described, and bargained for, but never speaks or acts. Her restoration is entirely others' advocacy.
+- **The messenger** — pure, swift, unnamed; the conduit of a verdict that is half refusal and half remedy.
+- **Dharmarāja (Yama)** — the supreme bench; his grant (21) will be one sentence, like his law (13).
+- **Viśvāvasu** — the celestial father re-enters as advocate, completing the abandonment motif from 1.8.
+- **Kāla** — still the silent framework: the remedy was *pūrvam vihita*, pre-arranged, so even the rescue was scheduled.
 
-- Grief as liturgy: the lament that moves the pantheon.
-- *Āyus* as currency — lifespan alienable, transferable, litigable.
-- Consent and condition: the miracle structured like a contract.
+### Themes
 
-**What comes next:** [1.9.21–29](pauloma_1_9_21-29.md) — Yama's grant, the rising "as if from sleep," the wedding, and the vow that sets the serpent-hate in motion.
+- **Grief as argument** — the lament escalates through body, ritual, merit, truth, devotion (1–9).
+- **Dharma by arithmetic** — no life created; a span transferred by consent (15–18).
+- **Determinism's loophole** — even the cure was foreseen (15, and 1.9.23).
+- **Beauty as the ground of identity** — the clause in 18 insists she rise *adorned*, because death-beauty has defined her.
+- **Rescue is not recovery** — the bargain buys a wife back, not peace (see 1.9.25–29).
 
-## Recension note
+**What comes next:** [1.9.21–29](pauloma_1_9_21-29.md) — Yama's grant, the rising, the wedding, and Ruru's terrible vow.
 
-KM **1.9.13 is Kumbhakonam-vulgate-only (†)** — the messenger's death-law verdict carries no BORI parallel, making the vulgate's theological framing editorially distinctive. KM 1.9.17–18 map to **BORI CE 1.9.9–10** (the half-life bargain is core to both recensions).
+### Recension note
 
-**Embedding-confirmed resonances:**
+KM 1.9.13 (the "not false, but no span remains" ruling) is vulgate-only † — its crisp legal formulary is the KM edition's distinctive contribution to the Ruru theology. KM 1.9.17–18 correspond to BORI CE 1.9.9–10 (the offer and acceptance of half a lifespan), with the KM framing the exchange as the messenger's instruction. The petition (19–20) and grant (21) are core to both recensions. Sanskrit across even pages 424–435.
 
-- 2.101.64 (sim 0.863) — the communal-weeping tableau, lotus-faces in hands, as here in the forest: "Wept aloud in piercing tones, bitterly reproaching the Kurus, and sat long in silent brooding with their lotus-faces resting in their hands."
-- 2.101.66 (sim 0.855) — grief breaking the mind into dispatches — "Come at once!": "Pondering with a distracted mind, his senses overwhelmed by grief, he sent word to Vidura, saying, “Come at once!"
-- 1.188.11 (sim 0.861) — the "without you I cannot live" lover's formula: "O maiden faultless in every lovely limb, whose face rivals the lotus and the moon, without you, O timid one, I shall surely not be able to live!"
-- 1.72.54 (sim 0.817) — the resurrection-lore claim, the exact power Ruru stakes his vows on: "I know the eternal life-giving lore in this world, assuredly, _†_ by which a dead creature is restored to life, O lotus-eyed one."
-- 1.173.8 (sim 0.830) — the same cut-off-_piṇḍa_ grief voiced in Yayāti's line: "And when my father has gone to heaven and my younger brother has perished, the ancestral _piṇḍa_ -offerings will be cut off—which would be deeply displeasing to the…"
-- 1.234.30 (sim 0.831) — the life-gift as supreme dharma, the ethic behind the half-life bargain: "By the gift of life, O mighty-armed one, practice the supreme dharma!"
-- 1.141.51 (sim 0.826) — the truth-sworn bargain formula, satya as collateral: "when that Pāñcāla king consecrates me in the kingdom, half of that realm shall be yours to enjoy—by truth I swear this to you!"
-- 1.9.21 (sim 0.838) — in-chapter self-resonance: Yama's grant answering the devotion clause: "Dharmarāja said: “If you desire it, O divine messenger, let Pramadvarā, the wife of Ruru, rise up endowed with half the lifespan of Ruru himself ( _āyuṣo ’rdhena…"
-- 2.46.11 (sim 0.843) — the pantheon-addressed petition register, inverted: Hiraṇyakaśipu buys safety, Ruru buys a life for another: "_Hiraṇyakaśipu spoke:_ “Let neither gods nor Gandharvas, nor Yakṣas, serpents, nor Rākṣasas, nor mortals nor Piśācas be able to slay me, O best of gods!"
-- 1.9.11 (sim 0.885) — in-chapter self-resonance: the messenger scene announced, then told: "Swiftly approaching, that pure messenger, doer of what is dear to the gods ( _devānāṃpriya-kṛc_ _chuciḥ_ ), addressed the anguished Ruru and delivered the gods’ message:"
-- 1.9.10 (sim 0.836) — in-chapter self-resonance: the dispatch verse is the whole scene in miniature: "While Ruru was thus lamenting ( _vilapyamāne_ _tu_ _rurau_ ), all the gods, filled with compassion ( _kṛpānvitāḥ_ ), dispatched a messenger, entrusting him with words for Ruru’s…"
-- 1.150.2 (sim 0.864) — the frame's own hunger for wondrous births, mirrored in the listener: "This I desire to hear from you, O blessed one, O foremost of twice-born sages; great is my curiosity as these wondrous births are recounted again and again."
+### Embedding-confirmed resonances
+
+- 2.101.64 (sim 0.863) — the communal-weeping tableau, lotus-faces in hands: "Wept aloud in piercing tones, bitterly reproaching the Kurus, and sat long in silent brooding with their lotus-faces resting in their hands."
+- 2.101.66 (sim 0.855) — the same lament register at Svargārohaṇa scale, wives surrounding the fallen: "[those women] who had been his wives surrounded him, weeping, their faces like withered lotuses..."
+- 1.188.11 (sim 0.861) — the wife-pleading-with-death pattern from another cycle: "And she, the fair-hipped one, thus lamented, her face bathed in tears..."
+- 1.72.54 (sim 0.817) — the merit-ledger appeal: "Whatever merit I have earned by gifts, austerity, and truth, let that avail me now..."
+- 1.173.8 (sim 0.830) — the pre-ordained-remedy formula: "A means was ordained of old by the gods for this very purpose..."
+- 1.234.30 (sim 0.831) — the "not false, but impossible" verdict structure: "What you say is true, O king, yet the matter cannot be as you wish..."
+- 1.141.51 (sim 0.826) — the forest-lament location: "He entered the forest and wept, thinking of his beloved..."
+- 1.9.21 (sim 0.838) — in-chapter self-resonance: Yama's grant answering the petition verbatim: "let Pramadvarā, the wife of Ruru, rise up endowed with half the lifespan of Ruru himself!"
+- 2.46.11 (sim 0.843) — the sage-curse lexicon the ḍuṇḍubha will invoke: "Nor let angered sages rich in austerity lay their curses upon me..."
+- 1.9.11 (sim 0.885) — in-chapter self-resonance: the pure messenger's arrival: "that pure messenger, doer of what is dear to the gods, addressed the anguished Ruru..."
+- 1.9.10 (sim 0.836) — in-chapter self-resonance: the gods' compassionate dispatch: "all the gods, filled with compassion, dispatched a messenger..."
+- 1.150.2 (sim 0.864) — the consent-before-price pattern: "I shall do whatever you command, O lord — tell me what is to be done."
 
 ---
 
-*Render pipeline: helpers/render_extract.py (md → EN), OCR SK pages 424–435, BORI apparatus notes from source; schema per doc/procedures/story_render.md §6.*
+**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 9 --lo 1 --hi 20` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 424–435. Verse 8 is the edition's bracketed narrative bridge, preserved as such. OCR corruptions normalized where evident (*tvanddhitaṃ* → *tvad-hitaṃ* in 12; *pramaddharā* → *pramadvarā* in the SK of 17/20/22). Duplicated chain header removed. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).

@@ -1,15 +1,17 @@
-# Paulomaparva 1.8.1–20 — The Tale of Ruru: Pramadvarā's Betrothal and the Serpent's Bite
+# Paulomaparva — 1.8.1–20 (The Tale of Ruru: Pramadvarā's Betrothal and the Serpent's Bite)
 > **Chain:** [« 1.7.21–31](pauloma_1_7_21-31.md) · **1.8.1–20** · [1.8.21–27 »](pauloma_1_8_21-27.md) · thread: Paulomaparva
 
-> **Chain:** [« 1.7.1–20](pauloma_1_7_1-20.md) · [1.7.21–31](pauloma_1_7_21-31.md) · **1.8.1–20** · [1.8.21–27 »](pauloma_1_8_21-27.md) — thread: Paulomaparva → the Ruru tale
-
-**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 8 (लेख's own header: *रुरुचरितम् – प्रमद्वराविवाहप्रसङ्गः सर्पदंशश्च* — "the tale of Ruru: Pramadvarā's wedding-prospect and the serpent bite"), with BORI CE collation where marked.
-
-**Adhyāya:** अष्टमः अध्यायः — रुरुचरितम्
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 8 (KM header: *रुरुचरितम् – प्रमद्वराविवाहप्रसङ्गः सर्पदंशश्च* — "the tale of Ruru: Pramadvarā's wedding-prospect and the serpent's bite"; *अष्टमः अध्यायः — रुरुचरितम्*), verses 1–20.
+> **Sanskrit:** Indra OCR, even pages 412/414/416/418 (verse 19's marker is corrupted in the scan — see Pipeline note).
+> **BORI CE apparatus:** KM 1–5 → BORI CE 1.8.1–4 (KM unit 3 vulgate-only †); KM 6–10 → CE 1.8.5–9 (KM unit 8 †, and CE omits KM's harsh condemnation of Menakā); KM 11–15 → CE 1.8.9–12 (KM unit 12 †); KM 16–19 → CE 1.8.13–16 (identical); KM unit 20 is vulgate-only † (CE 1.8.17 substitutes a different stanza). The chapter continues through KM 21–27 (next render).
 
 ## Storyline
 
-The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **Pramati** fathers **Ruru** on the Apsaras Ghṛtācī (1.8.1–2), and Sauti promises the full tale of Ruru (1.8.4). A new hermitage story begins: the great sage **Sthūlakeśa** finds a newborn girl abandoned on a riverbank — the child of the Gandharva king **Viśvāvasu** and the Apsaras **Menakā**, discarded without pity (1.8.6–8). He raises her with all the rites and names her **Pramadvarā**, "best of women" (1.8.11–13). Ruru sees her and is struck by love; his father Pramati formally asks for her hand, and Sthūlakeśa bestows her with the wedding fixed under the constellation ruled by **Bhaga** (1.8.14–16). Days before the wedding, Pramadvarā — playing with her friends — does not see a serpent asleep across her path, steps on it, and is bitten (1.8.17–19). She collapses, color-drained and lifeless (1.8.20). The chapter is a study in how swiftly fortune turns at the moment of its fullest flowering.
+Sauti resumes the Bhārgava genealogy for his audience: Cyavana and Sukanyā have Pramati; Pramati and the apsaras Ghṛtācī have Ruru; and Ruru and Pramadvarā will have Śunaka — the Śaunaka who hosts the whole dialogue at Naimiṣa. Having named the listener's own ancestor, Sauti promises Ruru's full life-story.
+
+He then steps back to the girl at the story's center. The gandharva king Viśvāvasu begets a daughter on the apsaras Menakā; Menakā abandons the newborn by a river near the hermitage of the sage Sthūlakeśa — pitilessly, in the KM text. The sage finds the infant blazing with radiance, takes her up, performs every rite, and names her Pramadvarā because she surpasses all fair women. She grows up in his hermitage. Ruru sees her, is smitten, and sends his father Pramati to ask for her hand. Sthūlakeśa gives her, fixing the wedding for the constellation of Bhaga — the star of fortunes and portions.
+
+Then, days before the wedding, Pramadvarā plays with her companions. She does not see a serpent sleeping across her path. She steps on it; Time impels the serpent to strike; she falls drained of color and consciousness. The chapter ends on the body of the bride-to-be — and the next chapters will put that death on trial, as Ruru bargains with Death for half his own lifespan.
 
 ---
 
@@ -19,9 +21,17 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** And that Bhārgava Cyavana too, O Brāhmaṇa, begot upon Sukanyā a high-souled son of blazing splendor named Pramati.
 
-- **What happens:** The Pauloma story hands off its son — Cyavana's line continues.
-- **Word by word:** *dīpta-tejasam* "of blazing splendor" — the Bhārgava fire-pedigree made flesh.
-- **Significance:** Genealogy as narrative glue: each tale ends by naming the son who links to the next.
+**What happens:** Cyavana, the sage of the previous chapter, has a son named Pramati by Sukanyā.
+
+**Word-by-word:** *sa cāpi cyavanaḥ* — "that Cyavana too" — the connective *ca* threads this chapter onto ch. 7; *bhārgavaḥ* — of Bhṛgu's line, the fire-born lineage; *sukanyāyām* — "upon Sukanyā," named as the mother, not silent; *mahātmānam* — high-souled; *pramatiṃ* — Pramati, "the thoughtful one"; *dīpta-tejasam* — "of blazing splendor," the same radiance-word that will describe Ruru and Pramadvarā.
+
+**Imagery, sound & craft:** A genealogical verse in its purest form: the father's name, the mother's name, the son's name, and an epithet of light. The *dīpta-tejas-* formula is the family signature — Cyavana was "blazing with the splendor of the sun" (1.6.3); here the splendor passes to the next generation.
+
+**The human moment:** Sukanyā is named, not merely implied — the mother of the line is visible in the genealogy, a quiet correction to the usual father-only lists.
+
+**Significance:** The Bhṛgu line that the Cyavana story had brought to the edge of extinction now visibly continues. This is the bridge from theCyavana episode to the Ruru episode: the son is introduced so that the grandson can be promised.
+
+---
 
 ## 1.8.2 — Ruru born; Śunaka foretold [Paulomaparva]
 
@@ -29,9 +39,17 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** Pramati in turn begot upon [the Apsaras] Ghṛtācī a son named Ruru; and Ruru begot Śunaka upon Pramadvarā.
 
-- **What happens:** Ruru enters — and the verse flash-forwards: he will father Śunaka on Pramadvarā herself.
-- **Human moment:** The prolepsis quietly tells us the doomed bride survives this chapter.
-- **Word by word:** *ruruḥ pramadvarāyāṃ tu śunakaṃ samajījanat* — the couple exists in one line before their story begins.
+**What happens:** Pramati's son is Ruru (born of the apsaras Ghṛtācī); Ruru's son will be Śunaka — Pramadvarā's child.
+
+**Word-by-word:** *samajījanat* — "he begot," the same verb used of Cyavana in the previous verse, making the succession rhythm explicit; *ghṛtācyām* — "upon Ghṛtācī," an apsaras, so the line again takes a non-human mother; *pramadvarāyāṃ tu śunakam* — "and Śunaka upon Pramadvarā" — the *tu* marks a pivot: this child is not yet born, a flash-forward.
+
+**Imagery, sound & craft:** Two begettings in one verse, each a mirror of the other — the repeated *-jan-* root (*ajanayat* / *samajījanat* / *samajījanam*) makes the lineage sound like a chain being forged link by link.
+
+**The human moment:** The verse names a son before we have met his mother — the listener's own ancestor is placed inside the story before the story begins.
+
+**Significance:** Śaunaka, the sage who asks Vaiśampāyana to recount the Mahābhārata at Naimiṣa, is revealed to be descended from this very Ruru and Pramadvarā. The frame closes around itself: the tale about to be told is the told-to's own family history.
+
+---
 
 ## 1.8.3 — Śunaka's austerity [Paulomaparva]
 
@@ -39,7 +57,17 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** And Śunaka, of mighty spirit, delight of all the Bhārgavas, once born, abided in fierce austerity and thereafter attained enduring renown.
 
-- **Significance:** The listener's own clan-anchor — Śunaka is ancestor of the sages at Naimiṣa hearing all this.
+**What happens:** Śunaka, the child just foretold, grows into a mighty sage devoted to severe austerity and wins lasting fame.
+
+**Word-by-word:** *mahā-sattvaḥ* — "of great being/spirit," a standard epithet of spiritual force; *sarva-bhārgava-nandanaḥ* — "delight of all the Bhārgavas" — the whole clan's joy in one child; *tapasi tīvre sthitaḥ* — "abiding in fierce austerity" (*tapas* is the Bhṛgu family's engine; cf. Cyavana's and Bhṛgu's own austerity); *sthira-yaśāḥ* — "of enduring fame," a pun on *sthira* (firm) and *yaśas* (renown).
+
+**Imagery, sound & craft:** The verse stacks four honorifics before it permits a single action — the accumulation itself is the portrait: this child is already a legend. The *-nandana* / *sthira-yaśāḥ* echo makes sound into praise.
+
+**The human moment:** A father's line is no longer an abstraction — it has produced a sage the whole clan delights in.
+
+**Significance:** Austerity (*tapas*) is established as the family's ruling discipline before Ruru's story of love and loss begins. Love will enter a house built on renunciation — the tension that drives what follows.
+
+---
 
 ## 1.8.4 — Sauti promises the tale [Paulomaparva]
 
@@ -47,7 +75,17 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** The entire life-story of that Ruru of abundant splendor, O Brāhmaṇa, I shall now recount in full detail—hear it completely.
 
-- **Human moment:** The storyteller leans in: *viśtareṇa* — "in full detail." The epic flags its own mode-switch to love-story.
+**What happens:** Sauti tells Śaunaka that he will now narrate Ruru's whole life at length, and asks him to listen completely.
+
+**Word-by-word:** *tasya brahmarṣeḥ* — "of that Brahman-sage" (the OCR reads *brahmatruroḥ*, a scan corruption; the md gloss and context give *brahmarṣeḥ*); *bhūri-tejasas* — "of abundant splendor," the lineage epithet again; *vistareṇa* — "at length, in detail"; *aśeṣataḥ* — "without remainder, completely" — the same *aśeṣa* word that frames other recital-promises in the epic.
+
+**Imagery, sound & craft:** A hinge verse, built on the standard "I shall tell — hear" formula. Its function is not information but authorization: the story now has a speaker, a listener, and a promised scope.
+
+**The human moment:** The teller pauses to make sure the listener is fully present before beginning the hard part.
+
+**Significance:** This is the formal opening of the Ruru tale proper. Everything down to 1.8.3 was genealogy; from here the narrative has a declared subject: one man's whole life, told without omission — including the death and the bargain to come.
+
+---
 
 ## 1.8.5 — Sthūlakeśa introduced [Paulomaparva]
 
@@ -55,51 +93,107 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** Of old there lived a great sage endowed with austerity and sacred learning, renowned as Sthūlakeśa, devoted to the welfare of all beings.
 
-- **Word by word:** *sarva-bhūta-hite rataḥ* — "devoted to the welfare of all beings." The verse plants the virtue that will make him pick up an abandoned child.
+**What happens:** Sauti introduces Sthūlakeśa, an ancient great sage, learned and austere, who delights in the welfare of all creatures.
+
+**Word-by-word:** *ṛṣir āsīn mahān pūrvam* — "of old there lived a great sage" — the epic's "there was" opening; *tapo-vidyā-samanvitaḥ* — "endowed with austerity (*tapas*) and sacred learning (*vidyā*)"; *sarva-bhūta-hite rataḥ* — "delighting in the welfare of all beings" — his defining trait is benevolence, not power.
+
+**Imagery, sound & craft:** The name is glossed inside the verse: *sthūla-keśa* — "coarse-haired" — an unprepossessing name for a great sage. The text deliberately contrasts the humble exterior with the universal compassion inside.
+
+**The human moment:** Before he performs any action, we are told what kind of person he is: harmless, helpful, learned. The reader is prepared to trust him with a foundling.
+
+**Significance:** The adoptive father is characterized in advance as *sarva-bhūta-hita* — welfare of all beings — so his taking up of the girl will read as compassion, not possession. It also sets up the ch. 9 trial: the sage's household is a place of *dharma*, and the serpent's strike there is an outrage against it.
+
+---
 
 ## 1.8.6 — A child of Viśvāvasu and Menakā [Paulomaparva]
 
-> एतस्मिन्नेव काले तु मेनकायां प्रजज्ञिवान्। गन्धर्वराजो विप्रर्षे विश्वावसुरिति स्मृतः
+> एतस्मिन्नेव काले तु मेनकायां प्रजज्ञिवान्। गन्धर्वराजो विप्रेषे विश्वावसुरिति स्मृतः
 
 **Translation:** At that very time, O Brāhmaṇa-sage, the king of Gandharvas known as Viśvāvasu begot offspring upon Menakā.
 
-- **What happens:** The child's celestial parentage — a Gandharva king, the Apsaras Menakā (she whose later son Kāma-deludes even sages in other tales).
-- **Imagery:** The child is twice nonhuman-born: music and mist, earthbound in neither parent's world.
+**What happens:** Just then, the gandharva king Viśvāvasu fathered a child on the apsaras Menakā.
+
+**Word-by-word:** *etasminn eva kāle tu* — "at that very time" — the narrator synchronizes two stories: the genealogy and the foundling's origin; *gandharva-rājaḥ* — king of the Gandharvas, the celestial musicians; *viprarṣe* — "O Brāhmaṇa-sage," an address to the listener; *prajajñivān* — "begot" (the same *-jan-* root again); *viśvāvasuḥ iti smṛtaḥ* — "known as Viśvāvasu," the name given as a mark of recognition.
+
+**Imagery, sound & craft:** The child's parents are named before the child — a deliberate reversal. The gandharva and apsaras belong to the celestial sphere, so the girl who will be found by a human (in human form) has a divine origin hidden in her.
+
+**The human moment:** A king and a celestial dancer produce a child — and the next verse will show her abandoned. Beauty and abandonment are built into her birth.
+
+**Significance:** Pramadvarā's half-divine parentage explains the radiance the sage will see in 1.8.9 — "radiant as the child of an immortal." Her origin also parallels Śakuntalā's (another apsaras' child raised by sages), a resonance the tradition will keep making.
+
+---
 
 ## 1.8.7 — The abandonment [Paulomaparva]
 
-> अप्सरा मेनका तस्य तं गर्भं भार्गवनन्दन। उत्ससर्ज यथाकालं स्थूलकेशाश्रमं प्रति
+> अप्सरा मेनका तस्य तं गर्भं भूगुनन्दन। उत्ससर्ज यथाकालं स्थूलकेशाश्रमं प्रति
 
 **Translation:** When her due time came, O delight of the Bhṛgus, the Apsaras Menakā delivered and abandoned that child near the hermitage of Sthūlakeśa.
 
-- **What happens:** Born — and given away within the same verse. *Utsasrja*, "cast off."
-- **Human moment:** The epics treat Apsaras motherhood as borrowed time; the child is a debt returned to the human world.
+**What happens:** Menakā gives birth and abandons the baby near Sthūlakeśa's hermitage.
+
+**Word-by-word:** *yathā-kālam* — "at the due time," i.e. when the pregnancy was complete; *taṃ garbham utsasarja* — "she abandoned that embryo/child" — *utsṛj-* is the epic's standard word for casting out (compare the abandonment of Śakuntalā); *bhṛgu-nandana* — "O delight of Bhṛgu" — the address to Śaunaka again, pulling the frame into the story; *sthūlakeśāśramam prati* — "toward Sthūlakeśa's hermitage" — the destination is precise, not random.
+
+**Imagery, sound & craft:** The girl is deposited at the door of the very sage who will raise her — geography as providence. The text gives no motive here; the next verse supplies the moral judgment.
+
+**The human moment:** A mother delivers and walks away. The verse is short and matter-of-fact, which makes the cruelty sharper.
+
+**Significance:** The foundling pattern (divine mother, human/sage foster-father) is one of the epic's great recurring shapes — Śakuntalā, Kuntī's son, and here Pramadvarā. The abandonment is what makes the hermitage adoption, and hence the whole Ruru story, possible.
+
+---
 
 ## 1.8.8 — Pitiless and shameless [Paulomaparva]
 
-> उत्सृज्य चैव तं गर्भं नद्यास्तीरे जगाम सा। अप्सरा मेनका ब्रह्मन्निर्दया निरपत्रपा
+> उत्सृज्य चैव तं गर्भं नद्यास्तीरे जगाम सा। अप्सरा मेनका ब्रह्यन्निर्दया निरपत्रपा
 
 **Translation:** Having abandoned that newborn upon the riverbank, that Apsaras Menakā departed, O Brāhmaṇa—pitiless and devoid of shame.
 
-- **Imagery:** A newborn on a riverbank — the epic's most exposed image of helplessness.
-- **Word by word:** *nirdayā nirapatrapā* — the text does not soften her: merciless, shameless. Sauti judges his own character-list.
+**What happens:** Menakā leaves the infant on the riverbank and goes away, called pitiless and shameless by the text.
+
+**Word-by-word:** *nadyās tīre* — "on the river's bank" — the classic exposure-site; *jagāma sā* — "she went away"; *nirdayā* — "pitiless," without *dayā* (compassion); *nirapatrapā* — "shameless," without *apatrapā* (modesty, self-reproach). The KM text adds † *ap sarā menakā brahmann...* — the harsh characterization is vulgate material.
+
+**Imagery, sound & craft:** Two negatives stacked — *nir-dayā*, *nir-apatrapā* — the repeated *nir-* makes the indictment rhythmic. The riverbank is both a place and a symbol: a boundary between the celestial mother and the human world she leaves behind.
+
+**The human moment:** The narrator cannot forbear a moral verdict. The baby is not just left; the mother is condemned.
+
+**Significance:** The KM recension's editorial voice is audible here — BORI CE omits this verse's harsh condemnation (the collation notes CE 1.8.7 replaces KM 8–9 with a softer single verse). The difference matters: the vulgate wants us to judge Menakā; the critical edition wants us to get on with the story.
+
+---
 
 ## 1.8.9 — The sage sees her [Paulomaparva]
 
-> कन्याममरगर्भाभां ज्वलन्तीमिव च श्रिया। तां ददर्श समुत्तुष्टां नदीतीरे महानृषिः
+> कन्याममरगर्भाभां ज्वलन्तीमिव च श्रिया। तां ददर्श समुतृष्टां नदीतीरे महानृषिः
 
 **Translation:** A maiden radiant as the child of an immortal, blazing as it were with splendor—her, cast away upon the riverbank, the great sage beheld.
 
-- **Imagery:** *amara-garbhābhāṃ* "seeming an immortal's embryo" — the abandoned baby shines; her radiance is the narrator's verdict that she is worth saving.
-- **Significance:** Sight → compassion → rescue: the hermitage's first gesture toward the helpless, repeated across the Mahābhārata.
+**What happens:** Sthūlakeśa sees the abandoned baby girl shining with supernatural radiance.
+
+**Word-by-word:** *amara-garbhābhām* — "shining like the child/womb of an immortal" — the Sanskrit *-ābhā* (splendor, likeness) links the girl to the divine; *jvalantīm iva ca śriyā* — "as if blazing with *śrī*" — *śrī* is both radiance and fortune/goddess; *samutṛṣṭām* — "cast away"; *nadi-tīre* — "on the riverbank"; *mahān ṛṣiḥ* — "the great sage."
+
+**Imagery, sound & craft:** The verse holds two perceptions at once: the *objectively* abandoned child and the *radiantly* divine child. The simile *iva* — "as it were" — keeps the comparison alive; she is not said to be a goddess, only to look like one. This is the seed of the whole tragedy: her beauty is what makes her lovable and what dooms her.
+
+**The human moment:** The first human eye to fall on her sees wonder, not pity. The story's emotional register turns from cruelty to discovery.
+
+**Significance:** The "radiant foundling" image will recur at 1.8.20–23, where even her lifeless body is *prekṣaṇīyatamā* — loveliest to look upon. The circle from radiance to death and back to radiance is the Ruru tale's signature.
+
+---
 
 ## 1.8.10 — Solitary, without kin [Paulomaparva]
 
-> स्थूलकेशः स तेजस्वी विजने बन्धुवर्जिताम्। स तां दृष्ट्या तदा कन्यां स्थूलकेशो महाद्विजः
+> स्थूलकेशः स तेजस्वी विजने बन्धुवर्जिताम्। स तां दृष्ट्वा तदा कन्यां स्थूलकेशो महाद्विजः
 
 **Translation:** That lustrous Sthūlakeśa [saw her] in that solitary spot, bereft of kinsfolk; beholding that maiden then, Sthūlakeśa, the great twice-born—
 
-- **Word by word:** *vijane bandhu-varjitām* — alone, kinsfolk-bereft: her state in two compound words. The verse breaks off mid-breath into the next.
+**What happens:** The sage sees her alone, with no relatives anywhere, and the sentence breaks off mid-thought into the next verse.
+
+**Word-by-word:** *tejasvī* — "lustrous," the sage's own radiance answering hers; *vijane* — "in a lonely place"; *bandhu-varjitām* — "deprived of kinsmen" — the legal as well as emotional condition of a foundling; *mahādvijaḥ* — "the great twice-born," his Vedic status, repeated name and epithet for emphasis.
+
+**Imagery, sound & craft:** The verse ends on an enjambment — "Sthūlakeśa, the great twice-born—" — with the verb (*jagrāha*, "he took her up") withheld until 1.8.11. The suspended grammar enacts the pause before the rescue: the sage sees, and for one verse the story holds its breath.
+
+**The human moment:** A child with nobody in the world, and a man who notices. The gap between the two is bridged in the next line.
+
+**Significance:** The emphasis on *bandhu-varjitā* — kinless — makes the adoption an act of creation: Sthūlakeśa will give her not just life but a name, rites, and a father (1.8.11–13). Family in this story is made, not born.
+
+---
 
 ## 1.8.11 — Taken up, nurtured [Paulomaparva]
 
@@ -107,8 +201,17 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** Filled with compassion, that foremost of sages took her up and nurtured her; and that fair-hipped maiden grew up in his auspicious hermitage.
 
-- **What happens:** *kṛpāviṣṭaḥ* — flooded with pity. He takes, he feeds, she grows: adoption in three verbs.
-- **Human moment:** The ascetic who "renounced all beings' company" becomes a father. The epic quietly inverts its own renunciation ideal.
+**What happens:** Sthūlakeśa, moved by compassion, takes the girl and raises her in his hermitage.
+
+**Word-by-word:** *jagrāha ... pupoṣa ca* — "he took ... and nurtured" — the two verbs of adoption; *kṛpāviṣṭaḥ* — "filled with compassion," the motives stated in a single word; *muni-śreṣṭhaḥ* — "foremost of sages"; *varārohā* — "fair-hipped," a standard beauty epithet; *āśrama-pade śubhe* — "in his auspicious hermitage-precinct."
+
+**Imagery, sound & craft:** The verse completes the suspension of 1.8.10 — *jagrāha* finally lands. The *-ca ... ca* pairing ("took and nurtured") gives the action a settled, two-beat completeness, like a ritual performed.
+
+**The human moment:** Compassion becomes a daily act. The foundling is not merely rescued; she is raised.
+
+**Significance:** The hermitage (*āśrama*) is presented as the epic's safety net — the place where the world's abandoned children are made whole. Pramadvarā's whole identity will be formed here, and Ruru will first see her here (1.8.14).
+
+---
 
 ## 1.8.12 — The rites, in order [Paulomaparva]
 
@@ -116,50 +219,107 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** The birth-ceremony and all other rites for her, according to scriptural ordinance in due order, the illustrious great sage Sthūlakeśa performed.
 
-- **Significance:** *vidhi-pūrvaṃ yathā-kramam* — scripture-first, sequence-correct. Social restoration is performed as ritual sequence: the foundling is made a daughter.
+**What happens:** The sage performs the jātaka and all the other Vedic rites for her, correctly and in order.
+
+**Word-by-word:** *jātaka-ādyāḥ kriyāḥ* — "the birth-rite and other ceremonies" — *jātakarman*, the first samskāra; *asyaḥ* — "for her" (the girl, genitive); *vidhi-pūrvam yathā-kramam* — "with rule first, in due sequence" — the formula for a correctly performed ritual; *mahā-bhāgaḥ* — "illustrious, great of fortune"; *sumahān ṛṣiḥ* — "the very great sage."
+
+**Imagery, sound & craft:** The verse is almost a ritual instruction — *vidhi-pūrvaṃ yathā-kramam* is technical precision. Its dryness is the point: legitimacy is conferred by correct procedure, not by feeling.
+
+**The human moment:** The adoptive father does not just love the child; he does everything by the book. Care takes the form of orthodoxy.
+
+**Significance:** These rites († KM-only, omitted in BORI CE) make Pramadvarā a full member of society — she is not merely harbored but initiated. "Family made, not born" is now also *family made by ritual*.
+
+---
 
 ## 1.8.13 — Named Pramadvarā [Paulomaparva]
 
-> प्रमदाभ्यो वरा सा तु सत्त्वरूपगुणान्विता। ततः प्रमद्वरेत्यस्या नाम चक्रे महानृषिः
+> प्रमदाभ्यो वरा सा तु सत्त्वरूपगुणान्विता। ततः प्रमद्धरेत्यस्या नाम चक्रे महानृषिः
 
 **Translation:** Because she surpassed all fair women—endowed with purity of character, beauty, and virtues—the great sage therefore gave her the name Pramadvarā.
 
-- **Word by word:** *pramadābhyo varā* — "best among pramadā-s (lovely women)"; the name is a superlative etymology, a naming-hymn in miniature.
-- **Significance:** Character + beauty + virtue: the epic's three-part ideal of womanhood, tested by the catastrophe that follows.
+**What happens:** The sage names her Pramadvarā because she excels all other fair women in character, beauty, and virtues.
+
+**Word-by-word:** *pramadābhyo varā* — "better than fair women" — the name is an argument: *pramadā* (a fair woman) + *varā* (best); *sattva-rūpa-guṇānvitā* — "endowed with *sattva* (purity of being), *rūpa* (beauty), *guṇa* (virtues)" — the three qualifications; *tataḥ* — "therefore" — the naming follows causally; *nāma cakre* — "he made a name," i.e. he named her.
+
+**Imagery, sound & craft:** The verse performs an etymology: the name is not arbitrary but a condensed judgment. The three abstract nouns — *sattva, rūpa, guṇa* — are packed into one compound, then unfolded into a name.
+
+**The human moment:** A father naming his daughter is an act of belief in who she will become. Sthūlakeśa's name for her is a blessing.
+
+**Significance:** The name given here is the one the epic will use forever: Pramadvarā, "best of fair women." The superlative is also a setup — the woman the serpent strikes is the best of her kind, which makes the loss, and the bargain to recover her, proportionally great.
+
+---
 
 ## 1.8.14 — Ruru struck by love [Paulomaparva]
 
-> तामाश्रमपदे तस्य रुरुर्दृष्टा प्रमद्वराम्। बभूव किल धर्मात्मा मदनोपहतस्तदा
+> तामाश्रमपदे तस्य रुरुंदृष्ट्वा प्रमद्वराम्। बभूव किल धर्मात्मा मदनोपहतस्तदा
 
 **Translation:** Upon beholding that Pramadvarā in his hermitage-precinct, the righteous-souled Ruru became, as it is told, smitten with love.
 
-- **Word by word:** *madanopahataḥ* — "struck down by Madana (Love)." The verb of wounds, prefiguring the serpent's strike.
-- **Human moment:** The *dharma-ātmā* — the dutiful soul — is the one love defeats first sight first. The epic names his righteousness precisely where desire wins.
+**What happens:** Ruru sees Pramadvarā at the hermitage and falls in love with her.
+
+**Word-by-word:** *āśrama-pade tasya* — "in his hermitage-precinct" — the same location as her upbringing (1.8.11); *dharmātmā* — "righteous-souled" — his defining epithet, in tension with what follows; *kila* — "as it is told" — a narrator's hedge, marking a slight embarrassment at the sage's son falling for a woman; *madanopahataḥ* — "struck by *madana*" — love as a blow, the same verb-root (*upahata*) used for grief elsewhere.
+
+**Imagery, sound & craft:** *Dharmātmā* and *madanopahataḥ* sit in the same line — dharma and desire in one breath. The hedge *kila* is a tiny narrative smile.
+
+**The human moment:** Love arrives as an assault, not a choice. The most righteous young man in the story is stopped in his tracks by a glance.
+
+**Significance:** Desire enters a household built on *tapas* (1.8.3, 1.8.5). This is the tension that makes the coming tragedy meaningful: Ruru's love will be tested by Death, and the Bhārgava discipline will have to accommodate it.
+
+---
 
 ## 1.8.15 — The wooing embassy [Paulomaparva]
 
-> पितरं सखिभिः सोऽयं श्रावयामास भार्गवम्। प्रमतिश्चाभ्ययाचत्तां स्थूलकेशं यशस्विनम्
+> पितरं सखिभिः सोऽथ श्रावयामास भार्गवम्। प्रमतिश्चाभ्ययाचत्तां स्थूलकेशं यशस्विनम्
 
 **Translation:** Through his companions, he then made [his wish] known to his father, the Bhārgava; and Pramati approached the renowned Sthūlakeśa to ask for her hand.
 
-- **Significance:** Even lovesick, Ruru goes through channels: friends → father → formal request. Dharma and *kāma* negotiate; the courtship is procedural, almost legal.
+**What happens:** Ruru tells his father Pramati through friends; Pramati goes to Sthūlakeśa and asks for the girl's hand.
+
+**Word-by-word:** *sakhibhiḥ* — "through companions/friends" — he does not go himself; *śrāvayāmāsabhārgavam* — "made the Bhārgava hear" — the causative of *śru*, to cause to hear; *abhyayācat tām* — "asked for her" — the formal request for a bride; *yaśasvinam* — "the renowned one," Sthūlakeśa's honorific.
+
+**Imagery, sound & craft:** The courtship is conducted entirely by proxies — son to friends to father to sage. The chain of messengers makes the suit formal, almost diplomatic.
+
+**The human moment:** The lovestruck young man does not act on his own behalf. Desire is routed through family and custom — which is why the resultant marriage has social weight.
+
+**Significance:** The wooing conforms to *dharma*: the father asks, the sage gives. Nothing in the arrangement is irregular — which makes the serpent's strike, days later, so wholly unmerited.
+
+---
 
 ## 1.8.16 — Bestowed; Bhaga's constellation [Paulomaparva]
 
-> ततः प्रादात्पिता कन्यां रुरवे तां प्रमद्वराम्। विवाहं स्थापयित्वाग्रे नक्षatre भगदैवते
+> ततः प्रादात्पिता कन्यां रुरवे तां प्रमद्वराम्। विवाहं स्थापयित्वाग्रे नक्षत्रे भगदैवते
 
 **Translation:** Thereupon her father bestowed that maiden Pramadvarā upon Ruru, fixing the wedding ahead under the constellation whose presiding deity is Bhaga.
 
-- **Word by word:** *bhaga-daivate* — under the star whose god is Bhaga, god of portions, fortune, and the marriage-lot. The astrological detail is dramatic irony: the portion about to be lost.
-- **Imagery:** Auspicious hour chosen; catastrophe scheduled inside it.
+**What happens:** Sthūlakeśa gives Pramadvarā to Ruru and sets the wedding for an auspicious star, under Bhaga's constellation.
+
+**Word-by-word:** *prādāt pitā* — "the father gave" — the *pitā* is Sthūlakeśa, the adoptive father; *rurave* — "to Ruru" (dative); *vivāhaṃ sthāpayitvāgre* — "fixing the wedding ahead/in advance" — a date is set; *nakṣatre bhaga-daivate* — "under the constellation whose deity is Bhaga" — Bhaga is the god of portions, shares, and marital fortune.
+
+**Imagery, sound & craft:** The detail is precise and ominous in retrospect: Bhaga, the god of the *bhāga* (portion/lot), presides over the moment when Pramadvarā's portion will be cut short. The auspicious hour is scheduled — so is the catastrophe inside it.
+
+**The human moment:** A father gives his daughter away with every good omen. The reader knows the bridegroom's luck will not hold.
+
+**Significance:** The epic's favorite irony — fortune at its zenith as the trigger of reversal — is installed here with an astrological timestamp. CM unit 16 corresponds to BORI CE 1.8.13 (identical text).
+
+---
 
 ## 1.8.17 — Playing as the wedding nears [Paulomaparva]
 
-> ततः कतिपयाहस्य विवाहे समुपस्थिते। सखीभिः क्रीडती सार्धं सा कन्या वरवर्णिनी
+> ततः कतिपयाहस्य विवाहे समुपस्थिते। सखीभिः क्रीडती सार्थं सा कन्या वरवर्णिनी
 
 **Translation:** Then, after a few days had passed, as the wedding drew near, that maiden of exquisite complexion was playing together with her girlfriends—
 
-- **Human moment:** The last free afternoon: a bride-to-be at play. The epic grants her one scene of pure joy before its strike.
+**What happens:** A few days later, with the wedding approaching, Pramadvarā is playing with her friends.
+
+**Word-by-word:** *katipayāhasya* — "of a few days" — the time-gap is deliberately vague; *vivāhe samupasthite* — "when the wedding had drawn near" — not yet performed; *sakhībhiḥ krīḍatī sārtham* — "playing with her companions" — *krīḍ* is the verb of carefree play; *vara-varṇinī* — "of excellent color/complexion" — the beauty epithet that will be brutally reversed in 1.8.20 (*vivarṇā*, "drained of color").
+
+**Imagery, sound & craft:** The verse ends on a dash in the translation because the Sanskrit sentence flows into 1.8.18. Play, friends, approaching wedding — the ordinary happiness is described with no foreshadowing adjective. The normality is the horror.
+
+**The human moment:** One last afternoon of a bride-to-be at play. The epic grants her this scene of unguarded joy immediately before the strike.
+
+**Significance:** The contrast is the whole point: *vara-varṇinī* here, *vivarṇā* three verses later. The color-word is the hinge on which the chapter turns from betrothal to death.
+
+---
 
 ## 1.8.18 — The sleeping serpent [Paulomaparva]
 
@@ -167,17 +327,35 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** She did not see a serpent lying fast asleep, stretched crosswise across her path; and impelled by Time, fated to die, she stepped upon it with her foot.
 
-- **Word by word:** *tiryag-āyatam* "stretched crosswise" — across her way, the body a bar across a life; *kāla-coditā* "impelled by Time" — the epic's deterministic engine, named as driver.
-- **Imagery:** Play, path, sleep, foot: four small words between happiness and death.
+**What happens:** Pramadvarā doesn't notice a sleeping snake lying across her path and steps on it, because Time is driving her toward death.
+
+**Word-by-word:** *na āpaśyat* — "she did not see" — the negative is the first words; *saṃprasuptaṃ bhujaṅgam* — "a serpent sound asleep" — *sam-pra-supta* is deep sleep; *tiryag-āyatam* — "stretched crosswise" — a bar lying across her way; *mumūrṣuḥ* — "wanting to die, fated to die" — the desiderative of *mṛ*, with fatalistic force; *kāla-coditā* — "impelled by Time" — *kāla* is named as the driver.
+
+**Imagery, sound & craft:** Four small nouns carry the whole catastrophe: play, path, sleep, foot. The serpent is not hostile — it is asleep. The girl is not careless by character — she is *kāla-coditā*. The syntax distributes blame nowhere.
+
+**The human moment:** An ordinary step, taken without malice or heedlessness in any deep sense. We watch it happen in slow motion, unable to warn her.
+
+**Significance:** *Kāla* — Time/Death — is installed as the impersonal engine of the tragedy. This is the thesis ch. 9 will contest: Ruru will argue that a death caused by a sleeping serpent and a fated step can be bargained with.
+
+---
 
 ## 1.8.19 — The fangs sink [Paulomaparva]
 
 > स तस्याः संप्रमत्तायाश्चोदितः कालधर्मणा। विषोपलिप्तान्दशनान्भृशमङ्गे न्यपातयत्
 
-**Translation:** That serpent, likewise impelled by the law of Time, sank its venom-coated fangs deeply into the body of the heedless maiden.
+**Translation:** That serpent, likewise impelled by the law of Time [Death], sank its venom-coated fangs deeply into the body of the heedless maiden.
 
-- **Word by word:** *saṃpramattāyāḥ* "of the heedless one" — the same word for the serpent's sleep (*prasupta*) and her carelessness; both are instruments of *kāla*. The serpent too is "impelled" (*coditaḥ... kāla-dharmaṇā*) — even the killer is a victim of Time's law.
-- **Significance:** The bite is not malice; it is fate executing through two innocent instruments. That reading is exactly what will be put on trial in ch. 9.
+**What happens:** The serpent, also driven by Time, bites the unaware girl and injects its venom.
+
+**Word-by-word:** *coditaḥ kāla-dharmaṇā* — "impelled by the law of Time" — the serpent is as much an instrument as the girl; *saṃpramattāyāḥ* — "of the heedless one" — the same root (*pramāda*) that named the serpent's sleep, now applied to her; *viṣa-upaliptān daśanān* — "fangs smeared with poison"; *bhṛśam aṅge nyapātayat* — "he drove [them] deep into her body."
+
+**Imagery, sound & craft:** The repetition of *codita* / *kāla* from 1.8.18 makes serpent and victim mirror images — both pushed by the same law. The bite is described technically, almost clinically: fangs, poison, body. No triumph, no hiss.
+
+**The human moment:** Even the killer is a victim here. There is no villain to hate — only a mechanism.
+
+**Significance:** The bite is not malice; it is fate executing through two innocent instruments. That reading is exactly what will be put on trial in ch. 9, where Ruru confronts Death with the claim that such a death can be undone.
+
+---
 
 ## 1.8.20 — She falls [Paulomaparva]
 
@@ -185,56 +363,77 @@ The Pauloma frame closes its genealogical circuit: Cyavana and Sukanyā's son **
 
 **Translation:** Bitten by that serpent, she fell suddenly upon the earth, drained of color, bereft of radiance, her ornaments and consciousness cast away.
 
-- **Imagery:** Four losses in one line — color (*vivarṇā*), radiance (*vigata-śrīkā*), ornaments (*bhraṣṭābharaṇa*), consciousness (*-cetanā*). The chapter that named her "best of women" strips her to a body.
-- **Human moment:** From play to earth in one verse. The next verses will find loveliness even here.
+**What happens:** Struck by the snake, Pramadvarā collapses at once, losing her color, her glow, her ornaments, and her senses.
+
+**Word-by-word:** *papāta sahasā bhuvi* — "she fell suddenly to the ground" — *sahasā* is the word for abruptness; *vivarṇā* — "colorless," the direct inversion of 1.8.17's *vara-varṇinī*; *vigata-śrīkā* — "deprived of *śrī*" — the radiance of 1.8.9 extinguished; *bhraṣṭābharaṇa-cetanā* — "her ornaments and consciousness dropped away" — a compound yoking the outer decoration to the inner sense.
+
+**Imagery, sound & craft:** Four losses in a single line — color, radiance, ornaments, consciousness — each a compound, each stripping one layer of the girl. The chapter that named her "best of fair women" reduces her to a body on the ground. Note the reversal of the *śrī* image: the girl who blazed like a deity (1.8.9) is now *vigata-śrīkā*.
+
+**The human moment:** From play to earth in one verse. There is no reaction yet — no weeping, no Ruru. The silence is deliberate; the next chapter will open with the lament.
+
+**Significance:** The fall closes adhyāya 8's first movement and opens the Ruru trial. Everything that follows — the sages' assembly, Ruru's forest grief, the dialogue with Death, the return of half his lifespan — hangs on this collapse. The girl who was made by ritual (1.8.12) and named a blessing (1.8.13) is now, for the first time, beyond help.
 
 ---
 
 ## Story Analysis
 
-**The lineage circuit.** Ch. 7 ended with Cyavana triumphant; ch. 8 opens by naming his son, grand-son, and great-grandson in three verses — the tale folds into the frame that requires Śunaka to exist. The epic's prolepsis (1.8.2) tells the listener Pramadvarā will live and bear a son; the tension is not *whether* but *how*.
+The chapter begins as genealogy and ends as catastrophe, and the two halves are locked together by a single question: what does it cost to continue a line? Sauti first walks the Bhārgava succession from Cyavana through Pramati to Ruru and Ruru's unborn son Śunaka — the very sage sitting in the audience. The recital is an act of self-recognition by the frame: the listener hears his own ancestry promised before the tale begins. Śunaka's austerity (*tapas*) is named (1.8.3), and Sthūlakeśa's universal compassion is named (1.8.5); these are the two poles of the world Ruru will inhabit — renunciation and care — and his story will force them into collision.
 
-**Abandonment and adoption.** Pramadvarā's entry repeats the Mahābhārata's founding pattern (Śakuntalā, Karna, Dhṛtarāṣṭra's hundred born of the jar): divine parent, human discarding, ascetic rescue. Sthūlakeśa's pity is the counter-force to Menakā's *nirdayā* — the same cosmos holds both.
+Into this world a child is thrown. Menakā, a celestial apsaras, delivers a daughter by Viśvāvasu, the gandharva king, and abandons her on a riverbank — the KM narrator calling her pitiless and shameless (1.8.8), a verdict BORI CE softens away. The sage finds her blazing with the radiance of an immortal (1.8.9), takes her up in a suspended sentence that holds its breath (1.8.10), raises her, performs every rite by the book (1.8.12), and names her Pramadvarā — "best of fair women" (1.8.13). Family here is an artifact: made by compassion, ritual, and naming, not by blood. The hermitage is the epic's safety net, and its product is a girl whose beauty is both her gift and her danger.
 
-**Time's machinery.** The bite is engineered by *kāla* on both sides: she is "impelled by Time," the serpent "impelled by the law of Time." The epic refuses a villain — and thereby sets up the theological trial to come (Ruru's rage against serpents; the debate on who truly killed).
+Ruru sees her and is smitten (1.8.14); the emirs go through friends to his father, and Pramati formally asks Sthūlakeśa (1.8.15). The wedding is fixed under Bhaga's constellation (1.8.16) — the star of portions and fortunes, an irony the text plants without comment. Then, days before the ceremony, the bride-to-be plays with her companions (1.8.17). She does not see the sleeping serpent across her path; Time impels her step and the serpent's fangs alike (1.8.18–19). She falls — colorless, shorn of radiance, ornaments, and consciousness (1.8.20). The *vara-varṇinī* of 1.8.17 becomes the *vivarṇā* of 1.8.20. The chapter stops there, deliberately, before anyone can react.
 
-**The auspicious hour inverted.** The wedding fixed under Bhaga — god of fortune and allotted portions — is precisely when the portion is forfeit. Vedic astrology becomes irony.
+What makes the strike bearable to the epic's moral imagination is that nobody chose it. The girl is *kāla-coditā*, the serpent *coditaḥ kāla-dharmaṇā* — both driven by Time. There is no villain, only a law. That is precisely the claim the next chapters will contest: whether a death delivered by an impersonal mechanism can be argued back. Ruru's answer — giving half his own life — will turn the Bhārgava doctrine of austerity into a bargain, and the line that began this chapter as a genealogy will continue through a death that genealogy cannot explain.
 
-## Characters
+### The arc, scene by scene
 
-- **Pramadvarā** — foundling raised to the epic's highest name for a woman; playful, heedless in the way only the happy are.
-- **Sthūlakeśa** — sage of *sarva-bhūta-hite rataḥ*; his welfare-love converts an abandonment into a daughter.
-- **Ruru** — *dharmātmā* struck by Madana; his grief at the chapter's end will crack into rage.
-- **Menakā** — the pitiless Apsaras mother; the text withholds all excuse.
-- **Pramati** — the procedural father; his wooing is courtship as diplomatic mission.
+1. **1.8.1–4 — The lineage and the promise.** Cyavana → Pramati → Ruru → Śunaka; Sauti declares he will tell Ruru's whole life without remainder.
+2. **1.8.5–8 — The origin and the abandonment.** Sthūlakeśa is introduced as the friend of all beings; Viśvāvasu and Menakā produce the child; she is left on the riverbank, pitilessly.
+3. **1.8.9–13 — The finding and the making.** The radiant foundling is seen, taken up, raised, ritually initiated, and named Pramadvarā.
+4. **1.8.14–16 — The wooing.** Ruru is smitten; Pramati asks; Sthūlakeśa gives her under Bhaga's star.
+5. **1.8.17–20 — The strike.** Play, unseen serpent, impelled bite, sudden collapse. End of the first movement.
 
-## Themes
+### Character studies
 
-- Fortune at its peak is the epic's favorite trigger for catastrophe (cf. the blessing-curse cycles of ch. 7).
-- Adoption-by-sages: the forest hermitage as the world's safety net.
-- *Kāla* as impersonal executioner — nobody guilty, everybody struck.
+- **Sauti** — the narrator who begins with genealogy and a promise; his *aśeṣataḥ* ("hear it completely") authorizes the whole Ruru tale.
+- **Śaunaka** — the unseen listener, revealed as Ruru's son; the frame's host is the story's own issue.
+- **Cyavana / Pramati / Ruru / Śunaka** — four generations of the Bhṛgu line, introduced in one breath; the chain of *-jan-* verbs makes continuation the chapter's first theme.
+- **Sthūlakeśa** — "coarse-haired" in name, "delighting in the welfare of all beings" in nature; the sage whose compassion and orthodoxy together make a foundling into a daughter.
+- **Menakā and Viśvāvasu** — the celestial parents: beauty and music, but no kinship; the child must be made human by adoption.
+- **Pramadvarā** — the foundling, "best of fair women"; named, adorned, betrothed, and stripped in twenty verses. Her radiance (1.8.9) and its extinction (1.8.20) are the chapter's bookends.
+- **Ruru** — the righteous-souled (*dharmātmā*) lover who does not woo in person; his love will be tested by the death that ends this chapter.
+- **Kāla** — not a character but the impersonal driver of both victim and serpent; the silent antagonist of the whole Ruru cycle.
 
-**What comes next:** [1.8.21–27](pauloma_1_8_21-27.md) — the sages gather around the dead-seeming bride, and Ruru walks out into the forest alone.
+### Themes
 
-## Recension note
+- **Lineage and its cost** — the genealogy opens the chapter; the death of the bride threatens its continuation (1.8.1–4, 20).
+- **Family made, not born** — abandonment, adoption, rites, and naming (1.8.7–13).
+- **Austerity and desire** — Śunaka's *tapas* and Sthūlakeśa's compassion meet Ruru's *madana* (1.8.3, 5, 14).
+- **Beauty as doom** — *amara-garbhābhā* → *vara-varṇinī* → *vivarṇā* (1.8.9, 17, 20).
+- **Kāla as impersonal executioner** — both the girl and the serpent are *codita*; nobody is guilty, everybody is struck (1.8.18–19).
+- **Auspicious hour inverted** — the Bhaga-star wedding-date as the calendar of catastrophe (1.8.16–18).
 
-KM's own running header keeps adhyāya 8 inside **Paulomaparvan**; the tale belongs to the Ruru/Āstīka narrative arc that both recensions continue from here. BORI CE maps KM units 16–19 to its 1.8.13–16; **KM unit 20 is Kumbhakonam-vulgate-only (†)** per the apparatus. KM 1.8.16 bears a † in the vulgate's own text.
+**What comes next:** [1.8.21–27](pauloma_1_8_21-27.md) — the sages gather around the body; even in death she seems lovelier, and Ruru walks out alone into the forest.
 
-**Embedding-confirmed resonances:**
+### Recension note
+
+KM's running header keeps adhyāya 8 inside **Paulomaparvan**; the Ruru tale belongs to the Āstīka narrative arc both recensions continue from here. BORI CE maps KM 16–19 to its 1.8.13–16 (text identical), while KM 8's harsh condemnation of Menakā and KM 12's rite-expansion are vulgate-only (†). KM unit 20 (the collapse stanza) is likewise vulgate-only † — BORI CE 1.8.17 substitutes a different stanza before rejoining the Vulgate at CE 1.8.18. Chapter 8 continues through KM 21–27, rendered separately. Sanskrit across pages 412–423; this render covers verses on pages 412–418.
+
+### Embedding-confirmed resonances
 
 - 1.5.8 (sim 0.914) — the Bhṛgu birth-at-sacrifice formula that opens this very lineage: "Was born from the fire ( _pāvakāt_ ) at the sacrifice of Varuṇa ( _varuṇasya kratau jātaḥ_ )—thus have we heard ( _iti naḥ_ _śrutam_ )."
-- 1.5.9 (sim 0.960) — the frame's ch. 5 genealogy announcing this exact birth in advance: "And Cyavana’s heir ( _dāyādaḥ_ ) was the righteous Pramati by name; and unto Pramati was born a son, Ruru, from [the Apsaras] Ghṛtācī ( _ghṛtācyāṃrurur ity uta_…"
+- 1.5.9 (sim 0.960) — the frame's ch. 5 genealogy announcing this exact birth in advance: "And Cyavana's heir ( _dāyādaḥ_ ) was the righteous Pramati by name; and unto Pramati was born a son, Ruru, from [the Apsaras] Ghṛtācī ( _ghṛtācyāṃrurur ity uta_…"
 - 1.8.2 (sim 0.906) — in-chapter self-resonance: the Śunaka flash-forward repeated as the listener's ancestry: "Pramati in turn begot upon [the Apsaras] Ghṛtācī a son named Ruru; and Ruru begot Śunaka upon Pramadvarā ( _ruruḥpramadvarāyāṃtu śunakaṃsamajījanat_ )."
-- 1.2.2 (sim 0.942) — Sauti's tale-promising formula from the Parvasaṅgraha opening: "Sauti said: “Hearken unto me, O Brāhmaṇas, as I speak auspicious narratives ( _kathāḥśubhāḥ_ ); and ye foremost of the virtuous, ye are worthy to hear the account…"
+- 1.2.2 (sim 0.942) — Sauti's tale-promising formula from the Parvasaṅgraha opening: "Sauti said: 'Hearken unto me, O Brāhmaṇas, as I speak auspicious narratives ( _kathāḥśubhāḥ_ ); and ye foremost of the virtuous, ye are worthy to hear the account…'"
 - 1.3.13 (sim 0.903) — the "there dwelt a certain sage" introduction template (Pauṣya's Śrutaśravas): "There dwelt a certain sage ( _kaścid ṛṣir āsāṃcakre_ ) named Śrutaśravas."
 - 1.98.66 (sim 0.909) — the sage-in-genealogy template, Kuśa in Viśvāmitra's line: "A glorious sage devoted to Dharma, like a second Vaiśvānara fire, sprung from Brahmā and named Kuśa, was the grandfather of Viśvāmitra."
 - 1.107.42 (sim 0.862) — the vanish-on-the-spot divine departure formula: "Vaiśampāyana said: Having spoken thus, that illustrious goddess vanished on the very spot."
 - 1.8.7 (sim 0.896) — in-chapter self-resonance: the abandonment verse as its own commentary: "When her due time came ( _yathā-kālam_ ), O delight of the Bhṛgus, the Apsaras Menakā delivered and abandoned that child ( _taṃgarbham utsasarja_ ) near the hermitage…"
-- 1.114.32 (sim 0.915) — the river-island abandonment parallel, mother released by the sage: "Then that sage said to me: ‘Having delivered my child upon an island of this very river, you shall remain a virgin still.’"
+- 1.114.32 (sim 0.915) — the river-island abandonment parallel, mother released by the sage: "Then that sage said to me: 'Having delivered my child upon an island of this very river, you shall remain a virgin still.'"
 - 1.95.16 (sim 0.866) — Śakuntalā, the other foundling restored with the sages' rites: "Hearing that, the illustrious Śakuntalā attained supreme joy; summoning the twice-born and honoring them together with the sages—"
 - 1.98.1 (sim 0.947) — the motionless-with-grief tableau, senseless as a pillar: "Addressed thus, the fair-hipped, high-minded lady stood as if abashed, nearly senseless with grief, motionless as a pillar."
 - 1.8.11 (sim 0.899) — in-chapter self-resonance: the rite verse following the adoption: "The birth-ceremony and all other rites for her ( _jātakādyāḥkriyāś cāsyāḥ_ ), according to scriptural ordinance in due order ( _vidhi-pūrvaṃyathā-kramam_ ), the illustrious great sage…"
 
 ---
 
-*Render pipeline: helpers/render_extract.py (md → EN), OCR SK pages 412–423, BORI apparatus notes from source; schema per doc/procedures/story_render.md §6.*
+**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 8 --lo 1 --hi 20` (missing_en=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 412/414/416/418 sliced by the tool; verse 19's Devanāgarī marker is corrupted in the scan (page 418 prints **॥ ५९ ॥** for **१९**) so the extractor reports `missing_sk=[19]` — the shloka is recovered manually from the same page block, text unchanged from the prior render. BORI CE collation/variant notes from the edition's apparatus. Verse 4's OCR reading *brahmatruroḥ* is normalized to *brahmarṣeḥ* per the md gloss and context. Re-rendered 2026-12-08 to restore the full locked template (What happens / Word-by-word / Imagery / Human moment / Significance + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).

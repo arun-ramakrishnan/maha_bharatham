@@ -21,11 +21,13 @@
 
 > शोच्या गान्धारी पुत्रपौत्रैर्विहीना तथा वध्वा पितृभिर्भरातृभिश्च। कृतं कार्यं दुष्करं पाण्डवेयैः प्राप्तं राज्यमसपत्नं पुनस्तैः ॥ २४१ ॥
 
-**What happens:** "Pitiable is Gāndhārī, stripped of sons and grandsons, together with her daughter-in-law [Kuntī], her fathers, and brothers; the hard deed was done by the Pāṇḍaveyas; the kingdom without rivals was regained by them."
+**Translation:** "Pitiable is Gāndhārī, stripped of sons and grandsons, together with her daughter-in-law [Kuntī], her fathers, and brothers; the hard deed was done by the Pāṇḍaveyas; the kingdom without rivals was regained by them."
 
-**Word-by-word:** *śocyā gāndhārī putra-pautrair vihīnā* (pitiable Gāndhārī, deprived of sons and grandsons) · *tathā vadhvā pitṛbhir bhrātṛbhiś ca* (along with her daughter-in-law, fathers-in-law, and brothers) · *kṛtaṃ kāryaṃ duṣkaraṃ pāṇḍaveyaiḥ* (the deed wrought, hard of doing, by the Pāṇḍaveyas) · *prāptaṃ rājyam asapatnaṃ punas taiḥ* (the kingdom, unrivalled, regained by them) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Pitiable is Gāndhārī, stripped of sons and grandsons, together with her daughter-in-law, her fathers, and brothers; the hard deed was done by the Pāṇḍaveyas; the kingdom without rivals was regained by them.
 
-**Craft:** The king's pity for the queen-mother; the bitter arithmetic of the deed.
+**Word-by-word:** *śocyā gāndhārī putra-pautrair vihīnā* — "pitiable Gāndhārī, deprived of sons and grandsons"; *tathā vadhvā pitṛbhir bhrātṛbhiś ca* — "along with her daughter-in-law, fathers-in-law, and brothers"; *kṛtaṃ kāryaṃ duṣkaraṃ pāṇḍaveyaiḥ* — "the deed wrought, hard of doing, by the Pāṇḍaveyas"; *prāptaṃ rājyam asapatnaṃ punas taiḥ* — "the kingdom, unrivalled, regained by them"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The king's pity for the queen-mother: *śocyā*, pitiable, opens the verse like a bell. Even victory is an object of grief to the losers — the hard deed done, the rival-less kingdom regained, and every word lands as loss.
 
 **The human moment:** Even victory is an object of grief to the losers.
 
@@ -37,11 +39,13 @@
 
 > कष्टं युद्धे दश शेषाः श्रुता मे त्रयोऽस्माकं पाण्डवानां च सप्त। द्व्यूना विंशतिराहताऽक्षौहिणीनां तस्मिन्सङ्गामे भैरवे क्षत्रियाणाम् ॥ २४२ ॥
 
-**What happens:** "Alas! In the war, I have heard, ten survived: three of ours, seven of the Pāṇḍavas; of the akshauhinis, eighteen were struck down among the Kṣatriyas in that terrible battle."
+**Translation:** "Alas! In the war, I have heard, ten survived: three of ours, seven of the Pāṇḍavas; of the akshauhinis, eighteen were struck down among the Kṣatriyas in that terrible battle."
 
-**Word-by-word:** *kaṣṭaṃ yuddhe daśa śeṣāḥ śrutā me* (woe — in war ten survivors are heard by me) · *trayo 'smākaṃ pāṇḍavānāṃ ca sapta* (three of ours and seven of the Pāṇḍavas) · *dvyūnā viṃśatir āhatā 'kṣauhiṇīnām* (eighteen akshauhinis destroyed) · *tasmin saṅgrāme bhairave kṣatriyāṇām* (in that fearful conflict of the Kṣatriyas) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Alas! In the war, I have heard, ten survived: three of ours, seven of the Pāṇḍavas; eighteen akshauhinis were struck down among the Kṣatriyas in that terrible battle.
 
-**Craft:** The ledger of the war: ten from uncountable thousands.
+**Word-by-word:** *kaṣṭaṃ yuddhe daśa śeṣāḥ śrutā me* — "woe — in war ten survivors are heard by me"; *trayo 'smākaṃ pāṇḍavānāṃ ca sapta* — "three of ours and seven of the Pāṇḍavas"; *dvyūnā viṃśatir āhatā 'kṣauhiṇīnām* — "eighteen akshauhinis destroyed"; *tasmin saṅgrāme bhairave kṣatriyāṇām* — "in that fearful conflict of the Kṣatriyas"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The ledger of the war: ten from uncountable thousands. The king counts the dead and the living in one breath — *daśa śeṣāḥ*, ten survivors, the starkest arithmetic in the epic.
 
 **The human moment:** The king counts the dead and the living.
 
@@ -53,11 +57,13 @@
 
 > तमस्त्वतीव विस्तीर्ण मोह आविशतीव माम्। संज्ञां नोपलभे सूत मनो विद्वलतीव मे ॥ २४३ ॥
 
-**What happens:** "A vast darkness spreads 'round me; bewilderment seems to enter me; I do not perceive consciousness, O Sūta; my mind seems to reel."
+**Translation:** "A vast darkness spreads 'round me; bewilderment seems to enter me; I do not perceive consciousness, O Sūta; my mind seems to reel."
 
-**Word-by-word:** *tamas tv atīva vistīrṇam* (darkness, exceedingly vast) · *moha āviśatīva mām* (delusion as if entering me) · *saṃjñāṃ nopalabhe sūta* (I do not obtain consciousness, O Sūta) · *mano vidvalatīva me* (my mind as if whirling) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** A vast darkness spreads around me; bewilderment seems to enter me; I do not perceive consciousness, O Sūta; my mind seems to reel.
 
-**Craft:** The sensory collapse — the king's inner darkness mirroring his blindness.
+**Word-by-word:** *tamas tv atīva vistīrṇam* — "darkness, exceedingly vast"; *moha āviśatīva mām* — "delusion as if entering me"; *saṃjñāṃ nopalabhe sūta* — "I do not obtain consciousness, O Sūta"; *mano vidvalatīva me* — "my mind as if whirling"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The sensory collapse — the king's inner darkness mirroring his blindness. Grief is a physical drowning: *tamas*, darkness, spreads; *moha*, delusion, enters; consciousness itself is lost.
 
 **The human moment:** Grief is a physical drowning.
 
@@ -69,27 +75,30 @@
 
 > इत्युक्त्वा धृतराष्ट्रोऽथ विलप्य बहु दुःखितः। मूर्च्छितः पुनराश्वस्तः संजयं वाक्यमब्रवीत् ॥ २४४ ॥
 
-**What happens:** "Sauti said: Having spoken thus, Dhṛtarāṣṭra, lamenting much and deeply grieved, fainted; revived again, he spoke this speech to Sañjaya."
+**Translation:** "Sauti said: Having spoken thus, Dhṛtarāṣṭra, lamenting much and deeply grieved, fainted; revived again, he spoke this speech to Sañjaya."
 
-**Word-by-word:** *ity uktvā dhṛtarāṣṭro 'tha vilapya bahu duḥkhitaḥ* (thus speaking, Dhṛtarāṣṭra, lamenting much, sore afflicted) · *mūrcchitaḥ punar āśvastaḥ sañjayaṃ vākyam abravīt* (fainted; revived, he addressed speech to Sañjaya) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Sauti said: having spoken thus, Dhṛtarāṣṭra, lamenting much and deeply grieved, fainted; revived again, he spoke this speech to Sañjaya.
 
-**Craft:** The frame-narrative returns — Sauti telling the tale of the recitation.
+**Word-by-word:** *ity uktvā dhṛtarāṣṭro 'tha vilapya bahu duḥkhitaḥ* — "thus speaking, Dhṛtarāṣṭra, lamenting much, sore afflicted"; *mūrcchitaḥ punar āśvastaḥ sañjayaṃ vākyam abravīt* — "fainted; revived, he addressed speech to Sañjaya"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The frame-narrative returns — Sauti telling the tale of the recitation. The king's body fails with his hope; the faint is the lament's punctuation mark.
 
 **The human moment:** The king's body fails with his hope.
 
 **Significance:** BORI CE 1.1.160.
 
 ---
-
 ## 1.1.245 — The wish for death [Anukramaṇikāparva]
 
 > संजयैवं गते प्राणांस्त्यक्तुमिच्छामि मा चिरम्। स्तोकं ह्यपि न पश्यामि फलं जीवितधारणे ॥ २४५ ॥
 
-**What happens:** "Dhṛtarāṣṭra said: O Sañjaya, matters having come to this pass, I wish to give up my life; I see not even a little fruit in holding on to life."
+**Translation:** "Dhṛtarāṣṭra said: O Sañjaya, matters having come to this pass, I wish to give up my life; I see not even a little fruit in holding on to life."
 
-**Word-by-word:** *sañjayaivaṃ gate prāṇāṃs tyaktum icchāmi mā ciram* (O Sañjaya, things being so, I wish to abandon life-breaths, not long [delaying]) · *stokaṃ hy api na paśyāmi phalaṃ jīvita-dhāraṇe* (I see not even a little fruit in life's maintenance) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Dhṛtarāṣṭra said: O Sañjaya, matters having come to this pass, I wish to give up my life; I see not even a little fruit in holding on to life.
 
-**Craft:** The death-wish — the king's despair at its limit.
+**Word-by-word:** *sañjayaivaṃ gate prāṇāṃs tyaktum icchāmi mā ciram* — "O Sañjaya, things being so, I wish to abandon life-breaths, not long [delaying]"; *stokaṃ hy api na paśyāmi phalaṃ jīvita-dhāraṇe* — "I see not even a little fruit in life's maintenance"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The death-wish — the king's despair at its limit. When nothing remains, life itself is questioned: *stokam api*, not even a little, is the measure of the emptiness.
 
 **The human moment:** When nothing remains, life itself is questioned.
 
@@ -101,11 +110,13 @@
 
 > तं तथा वादिनं दीनं विलपन्तं महीपतिम्। निःश्वसन्तं यथा नागं मुह्ममानं पुनः पुनः ॥ २४६ ॥
 
-**What happens:** "Sauti said: Unto that wretched lord of the earth, speaking thus, lamenting, sighing like a serpent, fainting again and again…"
+**Translation:** "Sauti said: Unto that wretched lord of the earth, speaking thus, lamenting, sighing like a serpent, fainting again and again…"
 
-**Word-by-word:** *taṃ tathā vādinaṃ dīnaṃ vilapantaṃ mahīpatim* (him, thus speaking, wretched, lamenting, the lord of earth) · *niḥśvasantaṃ yathā nāgaṃ muhyamānaṃ punaḥ punaḥ* (sighing like an elephant, swooning repeatedly) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Sauti said: unto that wretched lord of the earth, speaking thus, lamenting, sighing like a serpent, fainting again and again.
 
-**Craft:** The animal simile — the elephant's sigh — the king's grief made almost bestial.
+**Word-by-word:** *taṃ tathā vādinaṃ dīnaṃ vilapantaṃ mahīpatim* — "him, thus speaking, wretched, lamenting, the lord of earth"; *niḥśvasantaṃ yathā nāgaṃ muhyamānaṃ punaḥ punaḥ* — "sighing like an elephant, swooning repeatedly"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The animal simile — the elephant's sigh — the king's grief made almost bestial. The ruler's majesty dissolved in sighing, swooning again and again.
 
 **The human moment:** The ruler's majesty dissolved in sighing.
 
@@ -117,11 +128,13 @@
 
 > गावल्गणिरिदं धीमान्महार्थं वाक्यमब्रवीत् ॥ २४७ ॥
 
-**What happens:** "The wise son of Gavalgaṇa [Sañjaya] spoke this speech of great import."
+**Translation:** "The wise son of Gavalgaṇa [Sañjaya] spoke this speech of great import."
 
-**Word-by-word:** *gāvalgaṇir idaṃ dhīmān mahārthaṃ vākyam abravīt* (the wise Gāvalgaṇi spoke this high-meaning speech) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** The wise son of Gavalgaṇa spoke this speech of great import.
 
-**Craft:** The single-line verse pivoting from lament to consolation.
+**Word-by-word:** *gāvalgaṇir idaṃ dhīmān mahārthaṃ vākyam abravīt* — "the wise Gāvalgaṇi spoke this high-meaning speech"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The single-line verse pivoting from lament to consolation. The counselor steps forward — and the whole register changes from grief to liturgy.
 
 **The human moment:** The counselor steps forward.
 
@@ -133,27 +146,30 @@
 
 > श्रुतवानसि वै राजन्महोत्साहान्महाबलान् ॥ २४८ ॥
 
-**What happens:** "Sañjaya said: Surely you have heard, O King, of the mighty-energied, mighty-armed [kings]."
+**Translation:** "Sañjaya said: Surely you have heard, O King, of the mighty-energied, mighty-armed [kings]."
 
-**Word-by-word:** *śrutavān asi vai rājan mahotsāhān mahābālān* (you have heard, O King, of the greatly enthusiastic, greatly strong) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Sañjaya said: surely you have heard, O King, of the mighty-energied, mighty-armed kings.
 
-**Craft:** The consulter begins with what the king has heard — the recension's pedagogy.
+**Word-by-word:** *śrutavān asi vai rājan mahotsāhān mahābālān* — "you have heard, O King, of the greatly enthusiastic, greatly strong"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The consulter begins with what the king has heard — the recension's pedagogy. Remembering the great is the first comfort offered.
 
 **The human moment:** Remembering the great is the first comfort.
 
 **Significance:** BORI CE 1.1.163.
 
 ---
-
 ## 1.1.249 — As Vyāsa and Nārada spoke [Anukramaṇikāparva]
 
 > द्वैपायनस्य वदतो नारदस्य च धीमतः। महत्सु राजवंशेषु गुणैः समुदितेषु च ॥ २४९ ॥
 
-**What happens:** "As Dvaipāyana and the wise Nārada spoke of them, among the great royal dynasties, possessed of qualities…"
+**Translation:** "As Dvaipāyana and the wise Nārada spoke of them, among the great royal dynasties, possessed of qualities…"
 
-**Word-by-word:** *dvaipāyanasya vadato nāradasya ca dhīmataḥ* (of Dvaipāyana speaking, and the wise Nārada) · *mahatsu rājavaṃśeṣu guṇaiḥ samuditeṣu ca* (among the great king-sequences, risen with virtues) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** As Dvaipāyana and the wise Nārada spoke of them, among the great royal dynasties, possessed of qualities.
 
-**Craft:** The authority of the two seers framing the list.
+**Word-by-word:** *dvaipāyanasya vadato nāradasya ca dhīmataḥ* — "of Dvaipāyana speaking, and the wise Nārada"; *mahatsu rājavaṃśeṣu guṇaiḥ samuditeṣu ca* — "among the great king-sequences, risen with virtues"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The authority of the two seers framing the list: the tradition itself consoles, speaking through Vyāsa and Nārada.
 
 **The human moment:** The tradition itself consoles.
 
@@ -165,11 +181,13 @@
 
 > जातान्दिव्याखविदुषः शक्रप्रतिमतेजसः। धर्मेण पृथिवीं जित्वा यजैरिष्ट्रप्तदक्षिणैः ॥ २५० ॥
 
-**What happens:** "Born conversant with celestial weapons, rivaling Indra in splendor, they conquered the earth by dharma and sacrificed with rites rich in dakṣiṇā."
+**Translation:** "Born conversant with celestial weapons, rivaling Indra in splendor, they conquered the earth by dharma and sacrificed with rites rich in dakṣiṇā."
 
-**Word-by-word:** *jātān divyāstra-viduṣaḥ śakra-pratima-tejasaḥ* (born, knowing divine weapons, of Indra-rivaling energy) · *dharmeṇa pṛthivīṃ jitvā yajair iṣṭā pradakṣiṇaiḥ* (conquering earth by dharma, worshipped with generous sacrifices) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Born conversant with celestial weapons, rivaling Indra in splendor, they conquered the earth by dharma and sacrificed with rites rich in dakṣiṇā.
 
-**Craft:** The ideal kingship: astra-vid, Indra-like, dharma-conquering, sacrificer.
+**Word-by-word:** *jātān divyāstra-viduṣaḥ śakra-pratima-tejasaḥ* — "born, knowing divine weapons, of Indra-rivaling energy"; *dharmeṇa pṛthivīṃ jitvā yajair iṣṭā pradakṣiṇaiḥ* — "conquering earth by dharma, worshipped with generous sacrifices"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The ideal kingship: astra-knowing, Indra-like, dharma-conquering, sacrificer. The pattern of kingship the dead embodied is set out before the names begin.
 
 **The human moment:** The pattern of kingship the dead embodied.
 
@@ -181,11 +199,13 @@
 
 > अस्मिल्लोके यशः प्राप्य ततः कालवशं गतान्। शैब्यं महारथं वीरं सृंजयं जयतां वरम् ॥ २५१ ॥
 
-**What happens:** "Who, having won renown in this world, passed thereafter under the sway of Time: Śaibya, the great chariot-warrior, the hero, Sṛñjaya, best of victors."
+**Translation:** "Who, having won renown in this world, passed thereafter under the sway of Time: Śaibya, the great chariot-warrior, the hero, Sṛñjaya, best of victors."
 
-**Word-by-word:** *asmiṃl loke yaśaḥ prāpya tataḥ kāla-vaśaṃ gatān* (having gained glory in this world, then gone under Time's control) · *śaibyaṃ mahārathaṃ vīraṃ sṛñjayaṃ jayatāṃ varam* (Śaibya, the mahāratha hero, Sṛñjaya, best of winners) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Who, having won renown in this world, passed thereafter under the sway of Time: Śaibya, the great chariot-warrior, the hero, Sṛñjaya, best of victors.
 
-**Craft:** *kāla-vaśam* — the sway of time — the consolation's core phrase.
+**Word-by-word:** *asmiṃl loke yaśaḥ prāpya tataḥ kāla-vaśaṃ gatān* — "having gained glory in this world, then gone under Time's control"; *śaibyaṃ mahārathaṃ vīraṃ sṛñjayaṃ jayatāṃ varam* — "Śaibya, the mahāratha hero, Sṛñjaya, best of winners"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Kāla-vaśam* — the sway of time — the consolation's core phrase. Even the best of victors go under Time; renown delays nothing.
 
 **The human moment:** Even the best of victors go under Time.
 
@@ -197,27 +217,30 @@
 
 > बाह्लीकं दमनं चैद्यं शर्यातिमजितं नलम् ॥ २५२ ॥
 
-**What happens:** "Bāhlīka, Damana, Caidya, Śaryāti, the unconquered [Ajita], and Nala."
+**Translation:** "Bāhlīka, Damana, Caidya, Śaryāti, the unconquered [Ajita], and Nala."
 
-**Word-by-word:** *bāhlīkaṃ damanaṃ caidyaṃ śaryātim ajitaṃ nalam* (Bāhlīka, Damana, Caidya, Śaryāti, Ajita, Nala) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Bāhlīka, Damana, Caidya, Śaryāti, the unconquered, and Nala.
 
-**Craft:** The measured catalogue — names as beads of mortality.
+**Word-by-word:** *bāhlīkaṃ damanaṃ caidyaṃ śaryātim ajitaṃ nalam* — "Bāhlīka, Damana, Caidya, Śaryāti, Ajita, Nala"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The measured catalogue — names as beads of mortality. Each name is a life that ended; the list's rhythm is the consolation.
 
 **The human moment:** Each name is a life that ended.
 
 **Significance:** BORI CE 1.1.167.
 
 ---
-
 ## 1.1.253 — More names [Anukramaṇikāparva]
 
 > विश्वामित्रममित्रघ्म्बरीषं महाबलम्। मरुत्तं मनुमिक्ष्वाकुं गयं भरतमेव च ॥ २५३ ॥
 
-**What happens:** "Viśvāmitra, slayer of foes, mighty Ambarīṣa, Marutta, Manu, Ikṣvāku, Gaya, and Bharata himself."
+**Translation:** "Viśvāmitra, slayer of foes, mighty Ambarīṣa, Marutta, Manu, Ikṣvāku, Gaya, and Bharata himself."
 
-**Word-by-word:** *viśvāmitram amitraghnaṃ ambarīṣaṃ mahābalam* (Viśvāmitra, foe-slayer, mighty Ambarīṣa) · *maruttaṃ manum ikṣvākuṃ gayaṃ bharatam eva ca* (Marutta, Manu, Ikṣvāku, Gaya, and Bharata) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Viśvāmitra, slayer of foes, mighty Ambarīṣa, Marutta, Manu, Ikṣvāku, Gaya, and Bharata himself.
 
-**Craft:** The ancestors' names — Bharata, the dynasty's own founder.
+**Word-by-word:** *viśvāmitram amitraghnaṃ ambarīṣaṃ mahābalam* — "Viśvāmitra, foe-slayer, mighty Ambarīṣa"; *maruttaṃ manum ikṣvākuṃ gayaṃ bharatam eva ca* — "Marutta, Manu, Ikṣvāku, Gaya, and Bharata"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The ancestors' names — Bharata, the dynasty's own founder, stands in the roll. Even the founder of the line is in the list; no one's name exempts them.
 
 **The human moment:** Even the founder of the line is in the list.
 
@@ -229,11 +252,13 @@
 
 > रामं दाशरथिं चैव शशबिन्दुं भगीरथम्। कृतवीर्यं महाभागं तथैव जनमेजयम् ॥ २५४ ॥
 
-**What happens:** "Rāma son of Daśaratha, Śaśabindu, Bhagīratha, the illustrious Kṛtavīrya, and likewise Janamejaya."
+**Translation:** "Rāma son of Daśaratha, Śaśabindu, Bhagīratha, the illustrious Kṛtavīrya, and likewise Janamejaya."
 
-**Word-by-word:** *rāmaṃ dāśarathiṃ caiva śaśabinduṃ bhagīratham* (Rāma Dāśarathi, Śaśabindu, Bhagīratha) · *kṛtavīryaṃ mahābhāgaṃ tathaiva janamejayaṃ* (Kṛtavīrya the greatly fortunate, and likewise Janamejaya) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Rāma son of Daśaratha, Śaśabindu, Bhagīratha, the illustrious Kṛtavīrya, and likewise Janamejaya.
 
-**Craft:** The catalogue crosses the two epics: Rāma alongside the Kuru ancestors.
+**Word-by-word:** *rāmaṃ dāśarathiṃ caiva śaśabinduṃ bhagīratham* — "Rāma Dāśarathi, Śaśabindu, Bhagīratha"; *kṛtavīryaṃ mahābhāgaṃ tathaiva janamejayaṃ* — "Kṛtavīrya the greatly fortunate, and likewise Janamejaya"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The catalogue crosses the two epics: Rāma alongside the Kuru ancestors. The listener's own ancestor Janamejaya is in the roll — the survivor's line is also mortal.
 
 **The human moment:** The listener's own ancestor Janamejaya is in the roll.
 
@@ -245,11 +270,13 @@
 
 > ययातिं शुभकर्माणं देवैयो याजितः स्वयम्। चैत्ययूपाङ्किता भूमिर्यस्येयं सवनाकरा ॥ २५५ ॥
 
-**What happens:** "And Yayāti of auspicious deeds, for whom the gods themselves officiated; whose earth is marked with sacrificial posts and is the mine of sacrifices."
+**Translation:** "And Yayāti of auspicious deeds, for whom the gods themselves officiated; whose earth is marked with sacrificial posts and is the mine of sacrifices."
 
-**Word-by-word:** *yayātiṃ śubha-karmāṇaṃ devair yo yājitaḥ svayam* (Yayāti, of good deeds, who was made to sacrifice by the gods themselves) · *caitya-yūpāṅkitā bhūmir yasyeyaṃ savanākarā* (whose earth is marked with caitya-pillars, a mine of soma-rites) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** And Yayāti of auspicious deeds, for whom the gods themselves officiated; whose earth is marked with sacrificial posts and is the mine of sacrifices.
 
-**Craft:** The supreme king of sacrifice — Yayāti — the archetype of glory ended.
+**Word-by-word:** *yayātiṃ śubha-karmāṇaṃ devair yo yājitaḥ svayam* — "Yayāti, of good deeds, who was made to sacrifice by the gods themselves"; *caitya-yūpāṅkitā bhūmir yasyeyaṃ savanākarā* — "whose earth is marked with caitya-pillars, a mine of soma-rites"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The supreme king of sacrifice — Yayāti — the archetype of glory ended. The mightiest sacrificer, too, is gone; his post-marked earth remains as testimony.
 
 **The human moment:** The mightiest sacrificer, too, is gone.
 
@@ -261,27 +288,30 @@
 
 > इति राज्ञां चतुर्विंशन्नारदेन सुर्षिणा। पुत्रशोकाभितप्ताय पुरा श्वैत्याय कीर्तितम् ॥ २५६ ॥
 
-**What happens:** "Thus the twenty-four kings were recounted of old by the divine sage Nārada to Śvaitra, tormented by grief for his son."
+**Translation:** "Thus the twenty-four kings were recounted of old by the divine sage Nārada to Śvaitra, tormented by grief for his son."
 
-**Word-by-word:** *iti rājñāṃ caturviṃśan nāradena suarṣiṇā* (thus of kings the twenty-four, by Nārada, the good seer) · *putra-śokābhitaptāya purā śwvaitryāya kīrtitam* (of old to Śvaitra, burning with son-grief, proclaimed) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Thus the twenty-four kings were recounted of old by the divine sage Nārada to Śvaitra, tormented by grief for his son.
 
-**Craft:** The frame-within-frame: Nārada's consolation to a grieving father, now reused for the king.
+**Word-by-word:** *iti rājñāṃ caturviṃśan nāradena suarṣiṇā* — "thus of kings the twenty-four, by Nārada, the good seer"; *putra-śokābhitaptāya purā śwvaitryāya kīrtitam* — "of old to Śvaitra, burning with son-grief, proclaimed"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The frame-within-frame: Nārada's consolation to a grieving father, now reused for the king. The grief of fathers is a pattern as old as kings.
 
 **The human moment:** The grief of fathers is a pattern as old as kings.
 
 **Significance:** BORI CE 1.1.170.
 
 ---
-
 ## 1.1.257 — Even mightier [Anukramaṇikāparva]
 
 > तेभ्यश्चान्ये गताः पूर्वं राजानो बलवत्तराः। महारथा महात्मानः सर्वैः समुदिता गुणैः ॥ २५७ ॥
 
-**What happens:** "And even earlier than those, other kings passed, mightier still: great chariot-warriors, great-souled, endowed with all virtues."
+**Translation:** "And even earlier than those, other kings passed, mightier still: great chariot-warriors, great-souled, endowed with all virtues."
 
-**Word-by-word:** *tebhyaś cānye gatāḥ pūrvam rājāno balavattarāḥ* (and from those, others went before — kings mightier) · *mahārathā mahātmānaḥ sarvaiḥ samuditā guṇaiḥ* (mahārathas, mahātmas, risen with all virtues) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** And even earlier than those, other kings passed, mightier still: great chariot-warriors, great-souled, endowed with all virtues.
 
-**Craft:** The escalation: those before were mightier still.
+**Word-by-word:** *tebhyaś cānye gatāḥ pūrvam rājāno balavattarāḥ* — "and from those, others went before — kings mightier"; *mahārathā mahātmānaḥ sarvaiḥ samuditā guṇaiḥ* — "mahārathas, mahātmas, risen with all virtues"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The escalation: those before were mightier still. Strength is no immunity — the consolation deepens by showing that even the mightiest precedents passed.
 
 **The human moment:** Strength is no immunity.
 
@@ -293,11 +323,13 @@
 
 > पूरुः कुर्यदुः शूरो विष्वगश्वो महाद्युतिः। अणुहो युवनाश्वश्च ककुत्स्थो विक्रमी रघुः ॥ २५८ ॥
 
-**What happens:** "Pūru, Kuru, Yadu, Śūra, Viṣvagaśva of great splendor, Aṇuha, Yuvanāśva, Kakutstha, the valiant Raghū."
+**Translation:** "Pūru, Kuru, Yadu, Śūra, Viṣvagaśva of great splendor, Aṇuha, Yuvanāśva, Kakutstha, the valiant Raghū."
 
-**Word-by-word:** *pūruḥ kuryad uḥ śūro viṣvagaśvo mahā-dyutiḥ* (Pūru, Kuru, Yadu, Śūra, Viṣvagaśva, great-radiant) · *aṇuho yuvanāśvaś ca kakutstho vikramī raghuḥ* (Aṇuha, Yuvanāśva, Kakutstha, Vikramī, Raghū) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Pūru, Kuru, Yadu, Śūra, Viṣvagaśva of great splendor, Aṇuha, Yuvanāśva, Kakutstha, the valiant Raghū.
 
-**Craft:** The roll of the solar and lunar dynasties.
+**Word-by-word:** *pūruḥ kuryad uḥ śūro viṣvagaśvo mahā-dyutiḥ* — "Pūru, Kuru, Yadu, Śūra, Viṣvagaśva, great-radiant"; *aṇuho yuvanāśvaś ca kakutstho vikramī raghuḥ* — "Aṇuha, Yuvanāśva, Kakutstha, Vikramī, Raghū"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The roll of the solar and lunar dynasties: the ancestors of both lines end alike. The confluence of the two great houses in one list is the consolation's universality.
 
 **The human moment:** The ancestors of both lines end alike.
 
@@ -309,11 +341,13 @@
 
 > विजयो वीतिहोत्रोऽङ्गो भवः श्वेतो बृहद्गुरुः। उशीनरः शतरथः कङ्को दुलिदुहो द्ुमः ॥ २५९ ॥
 
-**What happens:** "Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru, Uśīnara, Śataratha, Kaṅka, Duliduha, and Druma."
+**Translation:** "Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru, Uśīnara, Śataratha, Kaṅka, Duliduha, and Druma."
 
-**Word-by-word:** *vijayo vītihotro 'ṅgo bhavaḥ śveto bṛhadguruḥ* (Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru) · *uśīnaraḥ śatarathaḥ kaṅko duliduho drumaḥ* (Uśīnara, Śataratha, Kaṅka, Duliduha, Druma) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru, Uśīnara, Śataratha, Kaṅka, Duliduha, and Druma.
 
-**Craft:** The catalogue's rhythm — the names as a litany.
+**Word-by-word:** *vijayo vītihotro 'ṅgo bhavaḥ śveto bṛhadguruḥ* — "Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru"; *uśīnaraḥ śatarathaḥ kaṅko duliduho drumaḥ* — "Uśīnara, Śataratha, Kaṅka, Duliduha, Druma"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The catalogue's rhythm — the names as a litany. Each name a conquered world; the repetition itself performs the leveling.
 
 **The human moment:** Each name a conquered world.
 
@@ -325,11 +359,13 @@
 
 > दम्भोद्भवः परो वेनः सगरः संकृतिर्निमिः। अजेयः परशुः पुष्ट्रः शंभुर्देवावृधोऽनघः ॥ २६० ॥
 
-**What happens:** "Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi, Ajeya, Paraśu, Puṇḍra, Śambhu, and the sinless Devāvṛdha."
+**Translation:** "Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi, Ajeya, Paraśu, Puṇḍra, Śambhu, and the sinless Devāvṛdha."
 
-**Word-by-word:** *dambhodbhavaḥ paro venaḥ sagaraḥ saṅkṛtir nimiḥ* (Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi) · *ajeyaḥ paraśuḥ puṇḍraḥ śaṃbhur devāvṛdho 'naghaḥ* (Ajeya, Paraśu, Puṇḍra, Śambhu, sinless Devāvṛdha) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi, Ajeya, Paraśu, Puṇḍra, Śambhu, and the sinless Devāvṛdha.
 
-**Craft:** The final line of the roll — the names stop, the lesson remains.
+**Word-by-word:** *dambhodbhavaḥ paro venaḥ sagaraḥ saṅkṛtir nimiḥ* — "Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi"; *ajeyaḥ paraśuḥ puṇḍraḥ śaṃbhur devāvṛdho 'naghaḥ* — "Ajeya, Paraśu, Puṇḍra, Śambhu, sinless Devāvṛdha"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The final line of the roll — the names stop, the lesson remains. The end of the list is the beginning of acceptance: death is the common law.
 
 **The human moment:** The end of the list is the beginning of acceptance.
 

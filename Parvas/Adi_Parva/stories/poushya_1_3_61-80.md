@@ -1,333 +1,293 @@
-# Pauṣyaparva — 1.3.61–80 (The Aśvins' Boon; Baida the Disciple)
+# Pauṣyaparva 1.3.61–80 — The Aśvins Answer, and the Third Disciple
 > **Chain:** [« 1.3.41–60](poushya_1_3_41-60.md) · **1.3.61–80** · [1.3.81–100 »](poushya_1_3_81-100.md) · thread: Pauṣyaparva
 
-> **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 3 (Pauṣyaparva), verses 61–80.
-> **Sanskrit:** Indra OCR, even pages 308–316 (marker-split verified against DB; all 20 verses attested).
-> **BORI CE apparatus:** 64 ↔ 1.3.70/72, 68 ↔ 1.3.73–76, 72 ↔ 1.3.77/80, 76 ↔ 1.3.81–85, 80 ↔ 1.3.86–89 (drift; see Recension note).
+**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 3 (Pauṣyaparva), verses 61–80; BORI CE collation where marked. Sanskrit from OCR pages 310–318, with OCR noise stripped from the quoted shloka lines.
 
----
+## Storyline
 
-## Storyline — 1.3.61–80 [Pauṣyaparva]
-
-1. **The hymn continues** (61–66): the hidden Soma, the ten directions, the multiform colors, the homage, the embryo through the mouth; the boy confesses he cannot praise them adequately.
-2. **The Aśvins appear** (67–71): pleased by the praise, they reveal that the preceptor had praised them so before; they are well pleased with his devotion and restore his sight.
-3. **The boon and the blessing** (72–75): Upamanyu returns seeing; the preceptor rejoices and grants that the Vedas shine forth spontaneously to him.
-4. **Baida the second disciple** (76–79): another disciple, Baida (Veda), serves long and attains supreme welfare and omniscience, then completes his studentship.
-5. **The two Kṣatriyas approach** (80): Janamejaya and Pauṣya approach the Brāhmaṇa Baida.
+The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the ten directions, weave the world's colors, wear lotus garlands, and ride a wheel of twelve spokes in which all the gods abide. Then, from the bottom of the well, Upamanyu abandons praise for supplication: "I cannot praise you as I should, bereft of sight ... take refuge in you" (1.3.66). The twins appear with a **sweet cake** (1.3.67). The boy refuses to eat it before presenting it to his guru — and refuses again even when the gods tell him that Dhaumya himself once ate such a cake without presenting it (1.3.68–70). Pleased with this *guru-bhakti*, the Aśvins promise him golden teeth (his teacher's are black iron), sight, and supreme welfare (1.3.71). He returns to Dhaumya, recounts everything, and receives the same blessing given to Uddālaka: all the Vedas and Dharmaśāstras shall shine forth in him (1.3.72–75). The third disciple, **Baida (Veda)**, is then introduced: he serves in silence, yoked like an ox to cold, heat, hunger and thirst, and wins omniscience (1.3.76–78). His reward shapes his own teaching: when he has pupils of his own, he never orders them to serve — because he knows the misery of the guru's house (1.3.79). Janamejaya and Pauṣya then approach him to be their preceptor (1.3.80), and the frame closes around the story it began with.
 
 ---
 
 ## 1.3.61 — The hidden Soma [Pauṣyaparva]
 
-**What happens:** "O Aśvins of manifold deeds, ye concealed the immortal Soma."
+> अश्चविनाविन्दुमृतं वृत्तभूयौ तिरोधत्तामश्चिनौ दासपत्री। हित्वा गिरिमश्चिनौ गामुदाचरन्तौ तद्वृष्टिमह्वत्प्रस्थितौ बलस्य
 
-**Word-by-word:** *vṛtta-bhūyau* (of manifold deeds) *aśvinau* (O Aśvins) *indum* (the Soma-drop) *amṛtam* (immortal) *agūhathām* (ye concealed).
+**Translation:** "O Aśvins of manifold deeds, you concealed the immortal Soma among the Dāsapatnī waters; leaving the mountain, roaming over the earth, you set out swiftly for the rain of strength!"
 
-**Craft:** *Indu* (the bright drop) is the Soma's name; concealment is the gods' testing play.
-
-**The human moment:** The boy's hymn recounts the gods' own contests; praise is memory.
-
-**Significance:** The Soma-hiding is a Vedic motif of the Aśvins' cleverness.
-
----
+**What happens:** The hymn's first stanza recalls the twins' ancient deed: hiding the immortal moon/nectar and bringing fertilizing rain.
+**Word by word:** *indum amṛtam* — "the immortal moon/Soma"; *dāsa-patrī* — the waters called Dāsapatnīs; *hitvā girim* — "having left the mountain"; *vṛṣṭim ... balasya* — "the rain of strength"; *prasthitau ahnā* — "set forth in a day."
+**Imagery, sound & craft:** Concealment, departure, rain — a compact Vedic myth told in epithets. The hymn assumes the listener knows the story; its power is allusion.
+**The human moment:** A blind boy begins with a myth of hidden immortality — what is concealed can still be present.
+**Significance:** The hidden Soma is the first image of a treasure that cannot be seen — apt for a hymn sung without sight.
 
 ## 1.3.62 — The ten directions [Pauṣyaparva]
 
-**What happens:** "At the outset ye two generate the ten directions; together also [ye fill them]."
+> युवां दिशो जनयथो दशाग्रे समानं मूर्धि रथयानं वियन्ति। तासां यातमृषयोऽनुप्रयान्ति देवा मनुष्याः क्षितिमाचरन्ति
 
-**Word-by-word:** *diśaḥ* (directions) *janayathaḥ* (ye generate) *daśa* (ten) *agre* (at the outset) *saha* (together) *ca* (and).
+**Translation:** "You two generate the ten directions at the outset; together on high they traverse the common chariot-track; along their way the sages follow after, while gods and mortals move upon the earth."
 
-**Craft:** The ten directions are the full spatial cosmos; the Aśvins are cosmogonic generators.
-
-**The human moment:** The boy's vision is total—the gods as world-makers.
-
-**Significance:** The cosmogonic claim lifts the Aśvins to creator-status.
-
----
+**What happens:** The Aśvins are credited with making space itself — the ten directions — and with a chariot-path that sages, gods and humans share.
+**Word by word:** *diśaḥ daśa agre janayatho* — "you create the ten directions at the beginning"; *samānaṃ ratha-yānam* — "the common chariot-way"; *ṛṣayo ’nuprayānti* — "the sages follow after"; *kṣitim ācaranti* — "they move on the earth."
+**Imagery, sound & craft:** The stanza expands from cosmic origin (directions) to a shared road — a Vedic way of saying that all beings travel the same ordered path.
+**The human moment:** The blind boy locates himself in a universe with a road, even if he cannot see it.
+**Significance:** Creation, motion and pilgrimage are one image; the hymn is building a world around the well.
 
 ## 1.3.63 — The multiform colors [Pauṣyaparva]
 
-**What happens:** "Ye two fashion the multiform colors, and they pervade [all]."
+> युवां वर्णान्विकुरुथो विश्वरूपां- स्तेऽधिक्षियन्ते भुवनानि विश्वा। ते भानवोऽप्यनुसृताश्चरन्ति देवा मनुष्याः क्षितिमाचरन्ति
 
-**Word-by-word:** *varṇān* (colors) *vikuruthaḥ* (ye fashion) *viśvarūpān* (multiform) *te* (they) *viśanti* (pervade).
+**Translation:** "You two fashion the multiform colors of all forms; they pervade all the worlds; those beams of yours move ever following in course, while gods and mortals move upon the earth."
 
-**Craft:** *Viśvarūpa* (all-formed) is the cosmogonic term; color-form is the world's texture.
+**What happens:** The twins are praised as the makers of color and light, whose rays course through every world.
+**Word by word:** *varṇān viśva-rūpān vikurutho* — "you make manifold the all-formed colors"; *adhikṣiyante* — "they pervade/overspread"; *bhānavaḥ* — "rays, beams"; *anusṛtāḥ caranti* — "they run along in succession."
+**Imagery, sound & craft:** *Viśva-rūpān* — "of all forms" — is a visionary phrase in the mouth of one who has lost sight. The lines pile light upon light.
+**The human moment:** He sings of colors he cannot see, and of rays that follow one another like a procession.
+**Significance:** The hymn's answer to blindness is not darkness but an inventory of radiance.
 
-**The human moment:** The hymn's metaphysics: the gods weave appearance.
+## 1.3.64 — Homage and the lotus garland [Pauṣyaparva]
 
-**Significance:** The color-verse links the Aśvins to the Vedic creation-hymns.
+> तौ नासत्यावश्विनौ वां महेऽहं स्रजं च यां बिभूथः पुष्करस्य। तौ नासत्वावमृतावृतावृधा- वृते देवास्त्प्रपदे न सूते
 
----
+**Translation:** "I offer homage to you two, Nāsatyas and Aśvins, and to the lotus garland that you wear. You Nāsatyas, immortal, augmenters of order — without you the gods cannot attain their appointed share."
 
-## 1.3.64 — Homage to the Aśvins [Pauṣyaparva]
+**What happens:** The hymn turns from cosmic deeds to direct homage, naming the garland and the twins' indispensability to the gods.
+**Word by word:** *vāṃ mahe ’ham* — "I magnify/homage you two"; *srajaṃ puṣkarasya* — "a garland of lotus"; *amṛtāv ṛtāvṛdhau* — "immortal, increasers of ṛta (cosmic order)"; *ṛte* — "without you"; *na sūte* — "they cannot bring forth/attain."
+**Imagery, sound & craft:** The lotus garland is a single concrete detail amid abstractions — a tangible emblem of the gods' favor.
+**The human moment:** The worshiper brings his whole small self to the pair who wear flowers and sustain the divine order.
+**Significance:** *Ṛtāvṛdhau* — "augmenters of order" — links the physician twins to the same kāla/dharma structure that governs the wider epic.
 
-**What happens:** "Unto you two, Nāsatyas and Aśvins, I offer homage, and unto the lotus-garlanded [one]."
+## 1.3.65 — The strange embryo [Pauṣyaparva]
 
-**Word-by-word:** *vām* (unto you two) *mahe* (I offer) *aham* (I) *nāsatyau* (Nāsatyas) *aśvinau* (Aśvins) *padma-mālinam* (lotus-garlanded).
+> मुखेन गर्भ लभतां युवानौ गतासुरेतत्प्रपदेन सूते। सद्यो जातो मातरमत्ति गर्भ- स्तावश्चिनौ मुञ्चधो जीवसे गाम्
 
-**Craft:** *Mahe* (I offer) is the hymn's sacrificial verb; the epithets accumulate.
+**Translation:** "The two youths conceived an embryo through the mouth, whereas the mortal brings it forth by the lower path; straightway the newborn devours its mother — O Aśvins, release unto me sight for life's sake!"
 
-**The human moment:** The boy's homage is complete—he gives what he has: praise.
+**What happens:** A famous archaic riddle: the Aśvins' unusual conception and a newborn that eats its mother; then the plea — give me sight.
+**Word by word:** *mukhena garbhaṃ labhatām* — "they received an embryo through the mouth"; *prapadena sūte* — "she brings forth through the lower (birth) path"; *sadyo jātaḥ mātaram atti* — "born at once, it eats its mother"; *muñcatho jīvase gām* — "release [sight] for me to live."
+**Imagery, sound & craft:** The riddle's shock — a child eating its mother — is followed without transition by the request for sight. The wild image and the plain need sit side by side.
+**The human moment:** After dense myth, the boy finally asks for what he actually wants. The plea is short, almost inserted as an afterthought.
+**Significance:** The hymn's purpose surfaces: all this praise is a way of asking to see again.
 
-**Significance:** The lotus-garland detail is a late epic ornament on the Vedic pair.
+## 1.3.66 — "I cannot praise you" [Pauṣyaparva]
 
----
+> स्तोतुं न शक्रोमि गुणैर्भवन्तौ । चक्षुर्विहीनः पथि संप्रमोहः। दुर्गेऽहमस्मिन्पतितोऽस्मि कूपे | युवां शरण्यौ शरणं प्रपद्ये
 
-## 1.3.65 — The embryo through the mouth [Pauṣyaparva]
+**Translation:** "I am unable to praise you as your virtues deserve, bereft of sight and bewildered on the path. I have fallen into this impassable well; I resort to you two, O givers of refuge, for shelter!"
 
-**What happens:** "Through the mouth the two youths conceived the embryo."
+**What happens:** The hymn breaks into plain speech: he confesses his inability to praise and throws himself on the Aśvins' mercy.
+**Word by word:** *stotuṃ na śaknomi* — "I cannot praise"; *cakṣur-vihīnaḥ* — "deprived of sight"; *pathi sampramohaḥ* — "confused on the way"; *durge kūpe patitaḥ* — "fallen in a hard-to-escape well"; *śaraṇaṃ prapadye* — "I take refuge."
+**Imagery, sound & craft:** The meter stays Vedic but the diction becomes direct — four clauses, each one a simpler statement of helplessness. The fall, the blindness, the refuge.
+**The human moment:** This is the first unguarded cry in the whole sequence — no epithets, no riddles, just "I can't, and I'm stuck."
+**Significance:** The hymn's arc completes: elaborate praise leads to a simple surrender, which is what the gods answer.
 
-**Word-by-word:** *mukhena* (through the mouth) *garbham* (embryo) *labhatām* (they conceived) *yuvānau* (the two youths).
+## 1.3.67 — The sweet cake [Pauṣyaparva]
 
-**Craft:** The mouth-conception is a mythic detail (the Aśvins' birth-riddle); the hymn preserves the wonder.
+> सौतिरुवाच। एवमृग्भिश्चान्यैरस्तुवत्। इत्येवं तेनाभिष्ट्रतावश्विनावाजग्मतुराहतुश्चे प्रीतौ स्व एष तेऽपूपोशानैनमिति
 
-**The human moment:** The boy's praise accepts the gods' strangeness; devotion needs no explanation.
+**Translation:** Sauti said: Thus he praised them with these and other ṛc-verses. Extolled thus, the Aśvins came and said to him: "We are pleased with you; here is a cake for you — eat it!"
 
-**Significance:** The verse is one of the hymn's most opaque, archaizing lines.
+**What happens:** The hymn works: the twin physicians appear and offer a cake.
+**Word by word:** *ṛgbhiś ca anyaiḥ astuvat* — "he praised with these and other ṛc-verses"; *ājagmatuḥ* — "the two came"; *prītau svaḥ* — "we are pleased"; *eṣa te ’pūpaḥ* — "this is your cake"; *aśāna enam* — "eat it."
+**Imagery, sound & craft:** The gods arrive with food, not a magical eye-drop — the gift comes in the form of a kitchen object, an *apūpa* cake.
+**The human moment:** The boy's reward is held out in front of him, and he is told simply to eat.
+**Significance:** The test that began with forbidden food now returns as the offered food — the same axis, reversed.
 
----
+## 1.3.68 — "Not without presenting it to my guru" [Pauṣyaparva]
 
-## 1.3.66 — Unable to praise adequately [Pauṣyaparva]
+> स एवमुक्तः प्रत्युवाच नानृतमूचतुर्भगवन्तौ नत्वहमेतमपूपमुपयोक्तुमुत्सहे गुरवेऽनिवेद्येति
 
-**What happens:** "I am unable to praise you both according to your virtues."
+**Translation:** Thus addressed, he replied: "Your Reverences have spoken no falsehood, but I cannot bring myself to eat this cake without first presenting it to my preceptor."
 
-**Word-by-word:** *stotum* (to praise) *na* (not) *śaknomi* (I am able) *guṇaiḥ* (according to virtues) *bhavantau* (you both).
+**What happens:** Upamanyu refuses the divine cake until his guru has been offered it.
+**Word by word:** *na anṛtam ūcatuḥ* — "the two have not spoken falsehood"; *na tu utsahe* — "but I am not able/dare not"; *gurave anivedya* — "without offering to the guru."
+**Imagery, sound & craft:** The polite correction — "you are not lying, but..." — is a miniature of the boy's whole character: reverent and immovable.
+**The human moment:** Hunger, blindness, and a well cannot move him from the rule. The cake waits.
+**Significance:** The virtue the previous chapter's prohibitions drilled into him is now tested by a gift from the gods themselves.
 
-**Craft:** The confession of inadequacy (*na śaknomi*) is the hymn's humble close.
+## 1.3.69 — "Your guru did the same" [Pauṣyaparva]
 
-**The human moment:** The boy's praise ends where praise must—in its own limit.
+> ततस्तमश्विनावूचतुः। आवाभ्यां पुरस्ताद्भवत उपाध्यायेनैवमेवाभिष्ट्ताभ्यामपूपोदत्त उपयुक्तः स तेनानिवेद्य गुरवे त्वमपि तथैव कुरुष्व यथा कृतमुपाध्यायेनेति
 
-**Significance:** The humility is what earns the gods' appearance.
+**Translation:** Then the Aśvins said to him: "Long ago your preceptor praised us in just this way, and we gave him a cake, which he ate without presenting it to his guru. Do you likewise just as your preceptor did!"
 
----
+**What happens:** The gods counter with an precedent: Dhaumya himself once ate the cake without offering it first.
+**Word by word:** *purastāt bhavataḥ upādhyāyena* — "formerly by your preceptor"; *abhiṣṭutābhyām* — "by us when praised"; *apūpaḥ dattaḥ* — "a cake was given"; *anivedya gurave* — "without presenting to the guru"; *tathā kuruṣva* — "do likewise."
+**Imagery, sound & craft:** The argument from authority is turned inside out: the teacher's own lapse is cited as permission. The scene is a courtroom with two divine advocates.
+**The human moment:** The boy is offered the easiest possible excuse — his own guru did it. He still refuses.
+**Significance:** The test is now explicitly about whether virtue survives when the authority figure excuses it.
 
-## 1.3.67 — The praise is heard [Pauṣyaparva]
+## 1.3.70 — "I beg your pardon" [Pauṣyaparva]
 
-**What happens:** Sauti said: Thus with these and other ṛc-verses he praised them. Thus extolled, the [Aśvins] were pleased.
+> स एवमुक्तः प्रत्युवाच एत्प्रत्यनुनये भवन्तावश्विनौ नोत्सहेऽहमनिवेद्य गुरवेऽपूपमुपयोक्तुमिति
 
-**Word-by-word:** *iti* (thus) *ebhiḥ* (with these) *anyaiḥ ca* (and other) *ṛgbhiḥ* (with ṛc verses) *stutvā* (having praised) *stutaḥ* (extolled) *saḥ* (he) *...* (they were pleased).
+**Translation:** Thus addressed, he replied: "I beg your pardon for this, O Aśvins; I dare not eat the cake without presenting it to my preceptor."
 
-**Craft:** The narrator (Sauti) marks the hymn's genre—*ṛc* verses; the epic frames its own embedded Veda.
+**What happens:** He politely declines a second time, asking forgiveness but not changing his act.
+**Word by word:** *etat prati-anunaye* — "I entreat your pardon concerning this"; *bhavantau aśvinau* — "O Aśvins"; *na utsahe* — "I do not dare"; *anivedya gurave* — "without offering to the guru."
+**Imagery, sound & craft:** The repetition of 1.3.68's words, now with an apology added, makes refusal into a deliberate, twice-stated position.
+**The human moment:** He risks offending the very gods who came to heal him — and does it with courtesy.
+**Significance:** The pupil's *guru-bhakti* is verified by repetition under pressure; the gods' praise in the next verse is earned, not given.
 
-**The human moment:** The tale's narrator names the text within the text.
+## 1.3.71 — Golden teeth [Pauṣyaparva]
 
-**Significance:** The verse is the frame's seam: the hymn is sung, and the gods respond.
+> तमश्विनावाहतुः प्रीतौ स्वस्तवानया गुरुभक्त्या। उपाध्यायस्य ते कार्षण्णायसा दन्ता भवतोऽपि हिरण्मया भविष्यन्ति चक्षुष्मांश्च भविष्यसि श्रेयश्चावाप्स्यसीति
 
----
+**Translation:** The Aśvins said to him: "We are well pleased with this devotion of yours to your guru. Your preceptor's teeth are of black iron, but yours shall be of gold; you shall also become sighted, and you shall attain supreme welfare."
 
-## 1.3.68 — No falsehood [Pauṣyaparva]
-
-**What happens:** Thus addressed, he replied: "No falsehood have Your Reverences spoken."
-
-**Word-by-word:** *saḥ evam uktaḥ* (thus addressed) *pratyuvāca* (replied) *nānṛtam* (no falsehood) *ūcatuḥ* (ye spoke) *bhavantau* (Your Reverences).
-
-**Craft:** *Anṛta* (falsehood) is the moral key; the gods' word is truth itself.
-
-**The human moment:** The gods' first words confirm the boy's praise.
-
-**Significance:** Truth is the ground of the boon.
-
----
-
-## 1.3.69 — The preceptor praised us so [Pauṣyaparva]
-
-**What happens:** Then the Aśvins said: "Long ago, when your preceptor praised us in this very way…"
-
-**Word-by-word:** *purā* (long ago) *tava* (your) *upādhyāyaḥ* (preceptor) *asmān* (us) *anena eva* (in this very) *prakāreṇa* (way) *stutavān* (praised).
-
-**Craft:** The revelation links the disciple to the teacher—the same hymn, the same grace.
-
-**The human moment:** The boy's praise is inherited; his devotion continues a lineage.
-
-**Significance:** The guru-lineage is the tale's deep structure: the hymn passes from teacher to pupil.
-
----
-
-## 1.3.70 — The entreaty [Pauṣyaparva]
-
-**What happens:** Thus addressed, he replied: "For this I humbly entreat your pardon, O Aśvins."
-
-**Word-by-word:** *etat* (this) *praty* (in return) *kṣamāpayāmi* (I entreat pardon) *vām* (you both) *aśvinau* (O Aśvins).
-
-**Craft:** *Kṣamāpayāmi* (I ask forgiveness) is the humility-form; the boy asks pardon for [what?]—perhaps for the inadequacy of his praise.
-
-**The human moment:** The boy's humility is total; he asks forgiveness for his own praise.
-
-**Significance:** The pardon-request is the devotional posture.
-
----
-
-## 1.3.71 — Pleased with the devotion [Pauṣyaparva]
-
-**What happens:** To him the Aśvins said: "We are well pleased with this devotion of yours to your guru."
-
-**Word-by-word:** *prītau* (well pleased) *svaḥ* (we are) *guru-bhaktyā* (by devotion to the guru) *tava* (yours) *anayā* (with this).
-
-**Craft:** *Guru-bhakti* (devotion to the teacher) is named as the boon's cause—not the hymn, but the service.
-
-**The human moment:** The gods reward the disciple's loyalty, not his theology.
-
-**Significance:** The verse is the tale's moral: bhakti to the guru is the true worship.
-
----
+**What happens:** The twins reward the refusal: sight, supreme welfare, and golden teeth — better than the guru's iron ones.
+**Word by word:** *tavānayā guru-bhaktyā* — "by this guru-devotion of yours"; *kārṣṇāyasā dantāḥ* — "teeth of black iron"; *hiraṇmayā bhaviṣyanti* — "shall be golden"; *cakṣuṣmān bhaviṣyasi* — "you shall be sighted"; *śreyaḥ avāpsyasi* — "you shall gain the good."
+**Imagery, sound & craft:** The iron/gold contrast is delightfully concrete: the pupil's reward outdoes the teacher's equipment. The miracle is stated in the language of a boon-list.
+**The human moment:** The boy who would not eat the cake receives a better body — the reward arrives as a joke with a blessing inside it.
+**Significance:** Devotion to the guru is the cause of the cure; the epic states the causal link explicitly (*prītau ... guru-bhaktyā*).
 
 ## 1.3.72 — Sight restored [Pauṣyaparva]
 
-**What happens:** Thus addressed by the Aśvins, having regained his eyesight, he went into [the preceptor's presence].
+> स एवमुक्तोऽश्चिभ्यां लब्धचक्षुरुपाध्यायसकाशमागम्याभ्यवादयत्
 
-**Word-by-word:** *aśvinābhyām* (by the Aśvins) *evam uktaḥ* (thus addressed) *labdha-cakṣuḥ* (having regained eyesight) *saḥ* (he) *jagāma* (went) *...* (to the preceptor).
+**Translation:** Thus addressed by the Aśvins and having regained his sight, he came into his preceptor's presence and saluted him with reverence.
 
-**Craft:** *Labdha-cakṣuḥ* (sight obtained) is the recovery-formula; the gift is concrete.
+**What happens:** His eyes are restored and he returns to Dhaumya, bowing as always.
+**Word by word:** *labdha-cakṣuḥ* — "having obtained sight"; *upādhyāya-sakāśam* — "into the preceptor's presence"; *abhyavādayat* — "he saluted."
+**Imagery, sound & craft:** One line holds the entire payoff of the hymn — *labdha-cakṣuḥ* — followed immediately by the unchanged act of reverence.
+**The human moment:** Sight returns, and the first thing he does with it is bow to his teacher. The sequence is the moral of the episode.
+**Significance:** The cure does not change the relationship; it confirms it.
 
-**The human moment:** The boy sees again; the miracle is physical and moral.
+## 1.3.73 — He tells everything [Pauṣyaparva]
 
-**Significance:** Sight is the reward of inner vision.
+> आचचक्षे च स चास्य प्रीतिमान्बभूव
 
----
+**Translation:** And he recounted everything; and the preceptor became greatly pleased with him.
 
-## 1.3.73 — The preceptor's joy [Pauṣyaparva]
+**What happens:** Upamanyu narrates the hymn, the cake, and the Aśvins' boons; Dhaumya is delighted.
+**Word by word:** *ācacakṣe* — "he related in full"; *prītimān babhūva* — "he became pleased."
+**Imagery, sound & craft:** The verb *ācacakṣe* is fittingly a play on *cakṣus* — "he recounted," after "he received sight." Sound and sense touch.
+**The human moment:** Nothing is hidden now — the boy who had secret foods tells the whole story.
+**Significance:** Full disclosure completes the initiation; the guru's pleasure is the seal.
 
-**What happens:** And he recounted everything, and his preceptor became greatly pleased with him.
+## 1.3.74 — "As the Aśvins said" [Pauṣyaparva]
 
-**Word-by-word:** *ācacakṣe* (he recounted) *ca* (and) *tasya* (his) *upādhyāyaḥ* (preceptor) *prītaḥ* (pleased) *babhūva* (became) *bhṛśam* (greatly).
+> आह चैनं यथाऽश्विनावाहतुस्तथा त्वं श्रेयोऽवाप्स्यसीति
 
-**Craft:** *Ācacakṣe* (he told all) is the confession-verb; the teacher's joy is the tale's resolution.
+**Translation:** And he said to him: "Just as the Aśvins have spoken, so shall you attain supreme welfare."
 
-**The human moment:** The full account is shared; the test ends in mutual joy.
-
-**Significance:** The verse closes the Upamanyu episode's main arc.
-
----
-
-## 1.3.74 — As the Aśvins have spoken [Pauṣyaparva]
-
-**What happens:** And he said unto him: "Just as the Aśvins have spoken, even so shall it be for you."
-
-**Word-by-word:** *yathā* (just as) *aśvinau* (the Aśvins) *āhatuḥ* (have spoken) *tathā* (even so) *tava* (for you) *bhaviṣyati* (shall be).
-
-**Craft:** The ratification formula (*yathā … tathā*) converts the gods' word into the teacher's blessing.
-
-**The human moment:** The teacher confirms the divine promise; heaven and earth agree.
-
-**Significance:** The double ratification (gods + guru) is the tale's full authority.
-
----
+**What happens:** Dhaumya ratifies the gods' prediction.
+**Word by word:** *yathā aśvinau āhatuḥ* — "as the Aśvins said"; *tathā* — "so"; *śreyaḥ avāpsyasi* — "you shall obtain the good."
+**Imagery, sound & craft:** The sentence is deliberately formulaic — the human teacher echoes the divine boon, giving it his authority.
+**The human moment:** The guru adds nothing new; his agreement is the point. Heaven and the gurukula are in accord.
+**Significance:** The blessing is now double-attested — gods and guru say the same thing.
 
 ## 1.3.75 — The Vedas shine forth [Pauṣyaparva]
 
-**What happens:** "And all the Vedas shall shine forth spontaneously unto you."
+> सर्वे च ते वेदाःप्रतिभास्यन्ति सर्वाणि च धर्मशास्त्राणीति। एषा तस्यापि परीक्षोपमन्न्योः
 
-**Word-by-word:** *sarve* (all) *ca* (and) *te* (your) *vedāḥ* (Vedas) *pratibhāsyanti* (shall shine forth) *svayam* (spontaneously).
+**Translation:** "And all the Vedas shall shine forth spontaneously to you, and all the Dharmaśāstras as well." Such was the trial of Upamanyu also.
 
-**Craft:** *Pratibhā* (inspiration/revelation) is the term for self-born knowledge; the boon is gnosis.
+**What happens:** The same illumination-promise made to Uddālaka (1.3.31) is made here; the narrator marks the end of Upamanyu's *parīkṣā*.
+**Word by word:** *pratibhāsyanti* — "shall shine forth"; *dharmaśāstrāṇi* — "the dharmic treatises"; *eṣā ... parīkṣā* — "this was his trial."
+**Imagery, sound & craft:** The formula repeats 1.3.31 almost verbatim — a deliberate ring composition joining the two disciples' stories.
+**The human moment:** After blindness and cake and golden teeth, the final gift is the same one given to the boy who lay in the dike: understanding that comes by itself.
+**Significance:** The epic closes the second panel with the exact reward of the first; the pattern is complete.
 
-**The human moment:** The promise is the disciple's apotheosis: knowledge without study.
+## 1.3.76 — The third disciple, Baida [Pauṣyaparva]
 
-**Significance:** The verse is the tale's spiritual summit—the guru grants the Veda itself.
+> अथापरः शिष्यस्तस्यैवापोदस्य धौम्यस्य बैदो नाम तमुपाध्यायः समादिदेश वत्स बैद इहास्यतां तावन्मम गृहे कंचित्कालं शुश्रूषुणा च भवितव्यं श्रेयस्ते भविष्यतीति
 
----
+**Translation:** Now another disciple of that same Āpoda Dhaumya was named Baida [Veda]. His preceptor commanded him: "Dear Baida, stay here in my house for some time, and be devoted to service; supreme welfare shall be yours."
 
-## 1.3.76 — Baida the disciple [Pauṣyaparva]
+**What happens:** The third panel opens: Baida is told simply to live with the guru and serve.
+**Word by word:** *atha aparaḥ śiṣyaḥ* — "now another disciple"; *iha āsyatām* — "let him stay here"; *śuśrūṣuṇā bhavitavyam* — "one must be intent on service" (gerundive of obligation); *śreyaḥ te bhaviṣyati* — "welfare shall be yours."
+**Imagery, sound & craft:** No impossible errand this time — only an open-ended command to stay and serve. The third test will be duration, not ingenuity.
+**The human moment:** Baida receives no dramatic task; he receives a home and a duty.
+**Significance:** The trio of tests spans body (Āruṇi), cunning and hunger (Upamanyu), and endurance (Baida).
 
-**What happens:** Now that same Āpoda Dhaumya had another disciple named Baida [Veda]. His preceptor commanded [him].
+## 1.3.77 — Yoked like an ox [Pauṣyaparva]
 
-**Word-by-word:** *atha* (now) *tasya eva* (of that same) *āpoda-dhaumyasya* (of Āpoda Dhaumya) *anyaḥ* (another) *śiṣyaḥ* (disciple) *baidaḥ* (Baida) *nāma* (by name) *abhavat* (was) *...* (commanded).
+> स तथेत्युक्त्वा गुरुकुले दीर्घकालं गुरुशुश्रूषणपरोऽवसत्। गौरिव नित्यं गुरुणा धूर्षु नियोज्यमानः शीतोष्णक्षुतृष्णादुःखसहः सर्वत्राप्रतिकूलः स महतात्कालेन गुरुः परितोषं जगाम
 
-**Craft:** The formula *atha anyaḥ śiṣyaḥ* (now another disciple) opens the next tale in the series.
+**Translation:** Saying "So be it," he dwelt a long time in the guru's household, intent on serving his teacher. Constantly yoked by the guru to the yoke like an ox, bearing the hardships of cold, heat, hunger and thirst, never contrary in anything, after a great length of time the guru became fully satisfied with him.
 
-**The human moment:** The school continues; the teacher's house holds many students.
+**What happens:** Baida endures years of hard service without complaint until Dhaumya is perfectly pleased.
+**Word by word:** *gauḥ iva dhūrṣu niyojyamānaḥ* — "yoked to the yoke like an ox"; *śītoṣṇa-kṣut-tṛṣṇā-duḥkha-sahaḥ* — "enduring cold, heat, hunger, thirst and pain"; *sarvatrāpratikūlaḥ* — "never averse in anything"; *paritoṣaṃ jagāma* — "he attained complete satisfaction."
+**Imagery, sound & craft:** The ox-simile is the verse's center — patient, dumb, harnessed. The four hardships are listed as a single compound, a burden borne as one thing.
+**The human moment:** There is no miracle in this panel; there is only a boy who never says no. The epic honors endurance as much as inspiration.
+**Significance:** The third test is the hardest to narrate and the easiest to fail: simply keep serving, for a long time.
 
-**Significance:** Baida (Veda) is the second named disciple; his tale leads to the frame's Janamejaya/Pauṣya meeting.
+## 1.3.78 — Omniscience [Pauṣyaparva]
 
----
+> तत्परितोषाच्च श्रेयः सर्वज्ञतां चावाप। एषा तस्यापि परीक्षा बैदस्य
 
-## 1.3.77 — Long service [Pauṣyaparva]
+**Translation:** From that satisfaction he attained supreme welfare and omniscience. Such was the trial of Baida also.
 
-**What happens:** Saying "So be it," he dwelt for a long time in the preceptor's house devoted to serving him.
+**What happens:** Baida's reward is stated: the highest good and all-knowingness; the narrator marks the third *parīkṣā* complete.
+**Word by word:** *tat-paritoṣāt* — "from that satisfaction"; *sarvajñatām avāpa* — "he obtained omniscience"; *eṣā ... parīkṣā* — "this was the trial."
+**Imagery, sound & craft:** The reward is larger than the others' — not just Vedic shine but *sarvajñatā* — yet it takes one bare line.
+**The human moment:** The silent disciple, who never asked for anything, receives the most.
+**Significance:** The hierarchy of rewards inverts the hierarchy of drama; the least spectacular pupil gains the most.
 
-**Word-by-word:** *tatheti* ("so be it") *uktvā* (having said) *ciram* (for a long time) *upādhyāyasya* (of the preceptor) *gṛhe* (in the house) *uśuśrūṣamāṇaḥ* (serving) *uvāsa* (dwelt).
+## 1.3.79 — The teacher who would not yoke others [Pauṣyaparva]
 
-**Craft:** *Uśuśrūṣamāṇaḥ* (desirous of serving) is the desiderative participle—service as desire.
+> स उपाध्यायेनानुज्ञातः समावृत्तस्तस्माद्गुरुकुलवासाद्गṛहाश्रमं प्रत्यपद्यत। तस्यापि स्वगृहे वसतस्त्रयः शिष्या बभूवुः स शिष्यान्न किंचिदुवाच कर्म वा क्रियतां गुरुशुश्रूषा वेति। दुःखाभिज्ञो हि गुरुकुलवासस्य शिष्यान्परिक्लेशेन योजयितुं नेयेष
 
-**The human moment:** Baida's service is long and quiet; the tale values duration.
+**Translation:** Permitted by his preceptor, he completed his studentship and entered the householder's stage. He too, dwelling in his own home, had three disciples; yet he never said to them, "Do a task" or "Serve the guru," for, knowing from experience the hardship of life in a guru's house, he did not wish to yoke his pupils to affliction.
 
-**Significance:** The long service is the story's test—patience.
+**What happens:** Baida becomes a householder and a guru — and refuses to impose on his own students the sufferings he endured.
+**Word by word:** *samāvṛttaḥ* — "returned/completed his studentship"; *gṛhāśramam pratyapadyata* — "he entered the householder stage"; *duḥkhābhijñaḥ* — " intimately acquainted with suffering"; *parikleśena yojayitum neyeṣa* — "he did not wish to yoke them to hardship."
+**Imagery, sound & craft:** The verse's key image is the yoke again — but this time the former ox refuses to harness others. The simile of 1.3.77 returns as an ethical decision.
+**The human moment:** The pupil who never complained remembers the cold, the heat, the hunger — and spares the next generation. Compassion is knowledge earned in the body.
+**Significance:** The epic closes the apprenticeship cycle not with a rule but with a teacher's mercy — the test should not be repeated merely because it was survived.
 
----
+## 1.3.80 — Janamejaya and Pauṣya [Pauṣyaparva]
 
-## 1.3.78 — Supreme welfare and omniscience [Pauṣyaparva]
+> अथ कस्मिंश्चित्काले बैदं ब्राह्मणं जनमेजयः पौष्यश्च क्षत्रियावुपेत्योपाध्यायं वरयाञ्चक्रतुः
 
-**What happens:** And from his preceptor's satisfaction, he attained supreme welfare and omniscience.
+**Translation:** Now at a certain time two Kṣatriyas, Janamejaya and Pauṣya, approached the Brāhmaṇa Baida and chose him as their preceptor.
 
-**Word-by-word:** *upādhyāyasya* (of the preceptor) *prasādāt* (from the satisfaction) *śreyaḥ* (supreme welfare) *sarvajñatvam* (omniscience) *avāpa* (he attained).
-
-**Craft:** *Prasāda* (grace/satisfaction) is the guru's boon-form; *sarvajñatva* (omniscience) is the endpoint.
-
-**The human moment:** The guru's contentment is the engine of the disciple's attainment.
-
-**Significance:** The verse is the tale's moral formula: service → grace → gnosis.
-
----
-
-## 1.3.79 — Studentship completed [Pauṣyaparva]
-
-**What happens:** Permitted by his preceptor and having completed his studentship, after dwelling [there] he returned.
-
-**Word-by-word:** *anujñātaḥ* (permitted) *samāvṛttaḥ* (having completed studentship) *upādhyāyena* (by the preceptor) *vāsaṃ* (dwelling) *kṛtvā* (having done) *...* (he returned).
-
-**Craft:** *Samāvṛttaḥ* (returned from studentship) is the technical term for graduation; the guru's leave is the final gift.
-
-**The human moment:** The disciple leaves the house complete; the tale's cycle closes.
-
-**Significance:** The graduation formula marks the end of the guru-tale series.
-
----
-
-## 1.3.80 — The two Kṣatriyas [Pauṣyaparva]
-
-**What happens:** Now at a certain time, two Kṣatriyas—Janamejaya and Pauṣya—approached the Brāhmaṇa Baida.
-
-**Word-by-word:** *atha* (now) *kadācit* (at a certain time) *janamejayaḥ* (Janamejaya) *pauṣyaḥ ca* (and Pauṣya) *dvau* (two) *kṣatriyau* (Kṣatriyas) *baidam* (Baida) *brāhmaṇam* (the Brāhmaṇa) *upājagmatuḥ* (approached).
-
-**Craft:** The dual verb (*upājagmatuḥ*) marks the pair; the name Pauṣya gives the parva its title.
-
-**The human moment:** The frame's two royal visitors arrive—the Pauṣyaparva's namesake plot begins.
-
-**Significance:** This is the hinge: the disciple-tales yield to the Janamejaya/Pauṣya encounter that will occupy the rest of the parva.
+**What happens:** The frame snaps shut: the king Janamejaya and Pauṣya take Baida as guru, returning the narrative to its starting question.
+**Word by word:** *kasmiṃścit kāle* — "at a certain time"; *kṣatriyau* — "two Kṣatriyas"; *upetya* — "having approached"; *upādhyāyaṃ varayāñcakratuḥ* — "they chose him as preceptor" (the formal *vara* selection).
+**Imagery, sound & craft:** One line re-attaches the entire digression to the court: the boys' gurukula becomes the king's purohita question.
+**The human moment:** The king who asked the first question now becomes a pupil — the mirror the Pauṣyaparva has been building all along.
+**Significance:** Digression becomes frame: the snake-sacrifice will be taught by a teacher shaped by these three trials.
 
 ---
 
-# Story Analysis — 1.3.61–80
+## Story Analysis
 
-## The arc scene-by-scene
+The 1.3.61–80 block closes the Upamanyu episode and completes the triad of Dhaumya's disciples. The Aśvins answer the hymn with a cake, and the test shifts from what the pupil may *eat* to what he may *accept*. Twice he refuses the divine gift without first offering it to his guru; even the gods' argument that Dhaumya himself once ate such a cake cannot move him. The reward is stated with the causality the epic cares about: *prītau svaḥ tavānayā guru-bhaktyā* — "we are pleased with this guru-devotion of yours." Sight, golden teeth, welfare; then Dhaumya's own echo of the blessing and the same *pratibhā* promise given to Uddālaka. The two panels are now visibly one structure.
 
-The batch completes the Upamanyu tale and opens the Baida tale: (1) the hymn's second half (61–66); (2) the Aśvins' appearance and the boon (67–72); (3) the guru's ratification (73–75); (4) Baida's service and attainment (76–79); (5) the frame's visitors (80).
+The third panel is the quietest and, in its own way, the most radical. Baida receives no errand, no riddle, no forbidden food — only a command to stay and serve, which he does for years, "yoked like an ox." His reward is omniscience, the greatest in the cycle. And when he becomes a teacher, he refuses to pass on the hardship: knowing the *duḥkha* of the guru's house from the inside, he will not yoke his own pupils. The epic thus ends its apprentice-trilogy not with an ideal of severity but with a limit on it — the test is a means, not a heritage.
 
-## Character studies
+The frame is then pulled tight. Janamejaya and Pauṣya arrive to choose Baida as preceptor. The king who opened the Ādiparvan with a question about the snake-sacrifice is now a pupil in the same line as the dike-dweller, the cake-refuser, and the ox. The three trials have been teaching the reader how to read the rest of the epic: service can be a body, a cleverness, or an endurance — and each produces a different kind of knowledge.
 
-- **Upamanyu** (61–72): the hymnist whose humility earns the gods' grace.
-- **The Aśvins** (67–72): the twin physicians who reward guru-bhakti.
-- **Āpoda Dhaumya** (73–79): the guru who grants the Veda and releases his pupils.
-- **Baida** (76–80): the patient disciple; the host of the frame's encounter.
+## Characters
+
+- **Upamanyu** — the pupil whose devotion survives hunger, blindness and a divine exception; his great act is a second refusal.
+- **The Aśvins** — twin physicians who appear as patrons of poetry; they test the boy's loyalty before healing him, and reward him with sight and golden teeth.
+- **Dhaumya** — the guru who ratifies the divine boon and whose own past lapse becomes the boys' temptation.
+- **Baida (Veda)** — the third disciple: silent, yoked, omniscient; the one who refuses to reproduce his own suffering in his students.
+- **Janamejaya and Pauṣya** — the Kṣatriyas who close the frame by choosing a teacher from this line.
 
 ## Themes
 
-- **Guru-bhakti as the true worship** (71).
-- **The hymn as inherited lineage** (69): the same praise, teacher to pupil.
-- **Knowlessness as reward** (75): the Vedas shine spontaneously.
+- **Devotion verified under permission** — refusing the cake twice is stronger proof than any hymn.
+- **Sight as a reward for speech** — the boy who cannot see praises light, and his hymn is answered with a body that can.
+- **The hierarchy of trials** — body, wit, endurance; each disciple receives the knowledge his test could produce.
+- **The yoke returned** — Baida's ox-simile becomes an ethic: the suffering teacher will not yoke his pupils.
+- **Frame closure** — the king becomes a pupil; the digression is the answer to the opening question.
 
-## What comes next
-
-The parva turns to the Janamejaya/Pauṣya encounter (1.3.81+): the question of the snake-sacrifice begins to surface, and the frame moves toward its inner story.
+**What comes next:** [1.3.81–100](poushya_1_3_81-100.md) — Baida's teaching and the return to Janamejaya's line of inquiry; the Pauṣyaparva moves toward its close.
 
 ## Recension note
 
-BORI CE drift: anchors at 64 (1.3.70/72), 68 (1.3.73–76), 72 (1.3.77/80), 76 (1.3.81–85), 80 (1.3.86–89). All 20 verses attested.
+KM **1.3.61–80** maps to BORI CE roughly **1.3.70–83**: 66→CE 1.3.70, 70→CE 1.3.73, 72→CE 1.3.75, 76→CE 1.3.77, 78→CE 1.3.81–82, 80→CE 1.3.83. Verses 67, 68 and 76 carry KM-vulgate-only markers in the OCR; 66, 70 and 72 carry CE cross-tags. The Aśvin hymn (61–66) is the archaic stratum of this adhyāya. No KM-only † markers flagged in this range.
 
-## Embedding-confirmed resonances
+**Embedding-confirmed resonances:**
 
-Deferred (server saturated during embed5); ch.3 anchors pending.
+- Deferred (server saturated during embed5) — retrieval for this adhyāya was not computed; the in-chapter parallels below are textual, not embedding-confirmed.
+- 1.3.31 / 1.3.75 — the identical *pratibhā* blessing: Uddālaka and Upamanyu receive the same promise.
+- 1.3.41–60 — the forbidden foods and the well: the trial this block resolves.
+- 1.3.77 / 1.3.79 — the ox-yoke and the refusal to yoke others: Baida's suffering turned into his doctrine.
 
-## Pipeline note
+---
 
-Sanskrit for 61–80 recovered from even-page OCR (pages 308–316), marker-split verified against DB; 40/40 rows clean single-verse (updated 2026-12-07). Rendered 2026-12-07.
+*Render pipeline: helpers/render_extract.py (md → EN), OCR SK pages 310–318, BORI apparatus tags from source; schema per doc/procedures/story_render.md §6.*

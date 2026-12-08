@@ -1,333 +1,351 @@
-# Parvasaṅgrahaparva — 1.2.361–380 (Mausala Close → Svargaparva)
+# Parvasaṅgrahaparva 1.2.361–380 — The Great Departure, the Dog, and the Close of the Eighteen Books
 > **Chain:** [« 1.2.341–360](parvasangraha_1_2_341-360.md) · **1.2.361–380** · [1.2.381–396 »](parvasangraha_1_2_381-396.md) · thread: Parvasaṅgrahaparva
 
-> **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 361–380.
-> **Sanskrit:** Indra OCR, even pages 276–282 (marker-split verified against DB; all 20 verses attested).
-> **BORI CE apparatus:** 361–365 ↔ BORI CE 1.2.222–226 (attested, drift); 366–370 ↔ 1.2.227–231; 371–375 ↔ 1.2.232–236; 376–380 ↔ 1.2.237–241 (see Recension note).
+**Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 361–380.
+**Sanskrit:** Indra OCR, even pages 276–282 (marker-split verified against DB).
+**BORI CE apparatus:** the final books are counted compactly here; BORI's Svargārohaṇa is shorter than the Southern tradition's. See the Recension note.
 
 ---
 
-## Storyline — 1.2.361–380 [Parvasaṅgrahaparva]
+## Storyline
 
-1. **The weapons fail; renunciation** (361–362): Arjuna's weapons are unresponsive; seized by world-weariness, urged by Vyāsa, he resolves on the final journey.
-2. **The Mausala tally** (363–364): the sixteenth book — 8 adhyāyas, 20 ślokas more.
-3. **The great journey** (365–369): the Pāṇḍavas abandon the kingdom; at the Lauhitya sea they behold Agni, surrender Gāṇḍīva, walk on without looking back; the Svargaparva follows (3 adhyāyas, 320 ślokas).
-4. **The ascent** (370–378): Yudhiṣṭhira climbs with the dog; Dharma casts off the canine form; hell is shown under pretext; the bath in the celestial Gaṅgā; the reunion with Indra; 5 adhyāyas, 209 ślokas.
-5. **The Khilas** (379–380): the Harivaṃśa and Bhaviṣya supplements — 10,000 verses.
+The catalogue finishes the epic. Arjuna, having watched his weapons fail and the Vṛṣṇi wives ruined, is seized by world-weariness and, urged by Vyāsa, commends renunciation to Yudhiṣṭhira. The Mausala is counted at eight chapters, then the Mahāprasthāna opens: the Pāṇḍavas and Draupadī abandon the kingdom, walk to the Lauhitya sea, and Arjuna returns the Gāṇḍīva to Agni. One by one the brothers and Draupadī fall, and Yudhiṣṭhira presses on without looking back. The Svargārohaṇa follows: a celestial chariot arrives, Yudhiṣṭhira refuses to board without the dog, the dog is revealed as Dharma, and the king is shown hell under a pretext so that he hears his brothers' cries; then he bathes in the celestial Gaṅgā, casts off the mortal body, and rejoices among the gods. The eighteen books are enumerated, and the Khilas — the Harivaṃśa and the Bhaviṣya — are counted as the supplement that completes the whole.
 
 ---
 
-## 1.2.361 — The weapons' unresponsiveness [Parvasaṅgrahaparva]
+## 1.2.361 — Weapons fail, wives ruined, power is impermanent [Parvasaṅgrahaparva]
+> सर्वेषां चैव दिव्यानामस्त्राणामप्रसन्नताम्। नाशं वृष्णिकलत्राणां प्रभावानामनित्यताम्
 
-**What happens:** [He witnessed] the unresponsiveness of all his celestial weapons (*divyānām astrāṇām aprasannatā…*).
+**Translation:** [He witnessed] the unresponsiveness of all his celestial weapons ( *divyānām astrāṇām aprasannatām* ), the ruin of the Vṛṣṇi wives ( *vṛṣṇi-kalatrāṇām* ), and the impermanence of all worldly powers ( *prabhāvānām anityatām* ).
 
-**Word-by-word:** *divyānām* (of the celestial) *astrāṇām* (weapons) *aprasannatā* (non-responsiveness) *ca* (and) *dṛṣṭvā* (having seen).
+**What happens:** Arjuna sees that his divine weapons will not answer him, that the Vṛṣṇi women have been destroyed, and that all power is impermanent.
 
-**Craft:** *Aprasannatā* (unresponsiveness) is a strange word for weapons—they are personified, they refuse; the divine is withdrawing.
+**Word by word:** *sarvāṇi divyāni astrāṇi* — "all the celestial weapons"; *aprasannatām* — "unpropitiousness, refusal to respond"; *nāśaṃ vṛṣṇi-kalatrāṇām* — "the destruction of the Vṛṣṇi wives"; *prabhāvānām anityatām* — "the impermanence of powers."
 
-**The human moment:** The hero's power fails him at the moment he needs it; the gods have left the world.
+**Imagery, sound & craft:** *Aprasannatā* is the same word used of a deity who withholds grace — the weapons have become ungracious. Three losses are stacked in one verse: skill, family, and the very idea of power.
 
-**Significance:** This is the Mausala's final signal: Arjuna's astras are dead—the age of heroes is ending.
+**The human moment:** The man who won the war watches his tools go silent. Nothing he learned can help him now.
 
----
+**Significance:** This verse states the epic's final thesis: *anityatā*, impermanence, is the last lesson of the Mahābhārata.
 
-## 1.2.362 — World-weariness [Parvasaṅgrahaparva]
+## 1.2.362 — Arjuna commends renunciation [Parvasaṅgrahaparva]
+> दृष्ट्वा निर्वेदमापन्नो व्यासवाक्यप्रचोदितः। धर्मराजं समासाद्य संन्यासं समरोचयत्
 
-**What happens:** Beholding this, seized by world-weariness (*nirvedam āpannaḥ*) and urged by Vyāsa's counsel…
+**Translation:** Beholding this, seized by world-weariness ( *nirvedam āpannaḥ* ) and urged by Vyāsa's counsel ( *vyāsa-vākya-pracoditaḥ* ), he approached Dharmarāja [Yudhiṣṭhira] and commended renunciation ( *saṃnyāsaṃ samarocayat* ).
 
-**Word-by-word:** *nirvedam* (weariness of the world) *āpannaḥ* (fallen into) *vyāsasya* (of Vyāsa) *vacanāt* (from the counsel) *coditaḥ* (urged).
+**What happens:** Seeing all this, Arjuna falls into world-weariness, is urged on by Vyāsa's words, approaches Yudhiṣṭhira, and recommends renunciation.
 
-**Craft:** *Nirveda* (disgust with the world) is the technical term of the renunciant; Vyāsa's counsel is the push.
+**Word by word:** *dṛṣṭvā nirvedam āpannaḥ* — "having seen, he attained world-weariness"; *vyāsa-vākya-pracoditaḥ* — "impelled by Vyāsa's words"; *dharmarājaṃ samāsādya* — "having approached Dharmarāja"; *saṃnyāsaṃ samarocayat* — "he approved/recommended renunciation."
 
-**The human moment:** The hero's weariness is honest—he has seen everything end.
+**Imagery, sound & craft:** *Nirveda* returns from 1.2.325 — the same word that undid Yudhiṣṭhira now undoes Arjuna. The epic uses one vocabulary for all its broken victors.
 
-**Significance:** The verse is the pivot: the Pāṇḍavas' great journey begins in disillusion, not ambition.
+**The human moment:** The warrior recommends the one thing he was never trained for: letting go.
 
----
+**Significance:** Vyāsa's counsel frames the departure as instruction, not despair — the same pattern as Bhīṣma's teaching in the Śānti.
 
-## 1.2.363 — The Mausala tally [Parvasaṅgrahaparva]
+## 1.2.363 — The Mausala counted [Parvasaṅgrahaparva]
+> इत्येतन्मौसलं पर्व षोडशं परिकीर्तितम्। अध्यायाष्ट समाख्याताः श्लोकानां च शतत्रयम्
 
-**What happens:** Thus has been celebrated this sixteenth book, the Mausalaparva: eight Adhyāyas.
+**Translation:** Thus has been celebrated this sixteenth book, the *Mausalaparva*: eight Adhyāyas ( *adhyāyāṣṭau* ) are declared therein, and three hundred ślokas—
 
-**Word-by-word:** *ṣoḍaśam* (sixteenth) *parva* (book) *mausalam* (the Mausala) *aṣṭau* (eight) *adhyāyāḥ* (chapters) *kīrtitam* (celebrated).
+**What happens:** The Mausala is named the sixteenth book, with eight chapters and a verse count that begins at three hundred.
 
-**Craft:** The count formula closes the Mausala; *kīrtitam* (celebrated) dignifies the book of slaughter.
+**Word by word:** *iti etat mausalaṃ parva* — "thus this Mausala book"; *ṣoḍaśaṃ parikīrtitam* — "celebrated as the sixteenth"; *adhyāyāṣṭau samākhyātāḥ* — "eight chapters declared"; *ślokānāṃ ca śatatrayam* — "and three hundred verses."
 
-**The human moment:** The teller moves on; the destruction is filed away.
+**Imagery, sound & craft:** The shortest book gets the plainest accounting. After the drinking-hall, there is not much left to count.
 
-**Significance:** The 8-chapter count is the KM figure for the Mausala.
+**The human moment:** A whole clan's end occupies eight chapters — brevity as a form of grief.
 
----
+**Significance:** BORI's Mausala count differs; the Southern tradition keeps 320.
 
-## 1.2.364 — Twenty ślokas more [Parvasaṅgrahaparva]
+## 1.2.364 — The Mahāprasthāna announced [Parvasaṅgrahaparva]
+> श्लोकानां विंशतिश्चैव संख्याता तत्त्वदर्शिना। महाप्रस्थानिकं तस्मादूर्ध्वं सप्तदशं स्मृतम्
 
-**What happens:** —and twenty ślokas more (*viṃśatiś caiva*), reckoned by the seer of truth. Next after that is r[emembered]…
+**Translation:** —and twenty ślokas more ( *viṃśatiś caiva* ), reckoned by the seer of truth. Next after that is remembered the seventeenth book, the *Mahāprasthānikaparva*.
 
-**Word-by-word:** *viṃśatiḥ* (twenty) *ca eva* (indeed) *ślokāḥ* (verses) *tattva-darśinā* (by the seer of truth) *saṁkhyātāḥ* (reckoned) *tataḥ param* (thereafter).
+**What happens:** Twenty more verses close the Mausala at 320, and the seventeenth book, the Mahāprasthāna, is named.
 
-**Craft:** The precise tail (20) keeps the tally exact; the pivot formula *tataḥ param* opens the next book.
+**Word by word:** *ślokānāṃ viṃśatiś ca eva* — "and twenty of verses"; *saṅkhyātā tattva-darśinā* — "counted by the seer of truth"; *mahāprasthānikaṃ tasmād ūrdhvaṃ* — "the Mahāprasthānika after that"; *saptadaśaṃ smṛtam* — "remembered as the seventeenth."
 
-**The human moment:** The reciter's exactness is the audience's anchor.
+**Imagery, sound & craft:** *Mahāprasthāna* — "the great setting-out" — is a euphemism for death-journey that sounds like a departure for a country.
 
-**Significance:** The exact count is again a KM fingerprint.
+**The human moment:** The book's title refuses the word death. The Pāṇḍavas are not dying; they are leaving.
 
----
+**Significance:** The name fixes the tone of the final books: walking, not fighting.
 
-## 1.2.365 — Abandoning the kingdom [Parvasaṅgrahaparva]
+## 1.2.365 — The Great Departure begins [Parvasaṅgrahaparva]
+> यत्र राज्यं परित्यज्य पाण्डवाः पुरुषर्षभाः। द्रौपद्या सहिता देव्या महाप्रस्थानमास्थिताः
 
-**What happens:** —wherein, abandoning their kingdom (*rājyaṃparityajya*), the Pāṇḍavas, bulls among men, together [departed]…
+**Translation:** —wherein, abandoning their kingdom ( *rājyaṃ parityajya* ), the Pāṇḍavas, bulls among men, together with Queen Draupadī, embarked upon the Great Departure ( *mahāprasthānam āsthitāḥ* ).
 
-**Word-by-word:** *rājyaṃ* (kingdom) *parityajya* (having abandoned) *pāṇḍavāḥ* (the Pāṇḍavas) *puruṣarṣabhāḥ* (bulls among men) *saha* (together) *...* (departed).
+**What happens:** The Pāṇḍavas give up the kingdom and, with Queen Draupadī, set out on the Great Departure.
 
-**Craft:** *Puruṣarṣabhāḥ* (bulls among men) is the heroic epithet applied at the moment of renunciation—heroism is now leaving.
+**Word by word:** *yatra rājyaṃ parityajya* — "wherein, having abandoned the kingdom"; *pāṇḍavāḥ puruṣa-rṣabhāḥ* — "the Pāṇḍavas, bulls among men"; *draupadyā sahitā devyā* — "together with Queen Draupadī"; *mahāprasthānam āsthitāḥ* — "they stood upon the Great Departure."
 
-**The human moment:** The kings walk away from kingship; the epic's greatest renunciation begins.
+**Imagery, sound & craft:** *Āsthitāḥ* — "they took their stand upon" — makes the departure a posture, almost a rite. The kingdom is left as casually as a coat.
 
-**Significance:** The great journey (*mahāprasthāna*) is the Pāṇḍavas' final act—the book named for it follows.
+**The human moment:** Five people who won the world walk away from it together, in the same order they once entered exile.
 
----
+**Significance:** The departure mirrors the forest exile of the Vana Parva; the epic ends where its middle began.
 
-## 1.2.366 — The Lauhitya sea [Parvasaṅgrahaparva]
+## 1.2.366 — Agni at the Lauhitya sea [Parvasaṅgrahaparva]
+> यत्र तेऽग्निं ददृशिरे लौहित्यं प्राप्य सागरम्। यत्राग्निना चोदितश्च पार्थस्तस्मै महात्मने
 
-**What happens:** Wherein, upon reaching the Lauhitya sea (*lauhityaṃprāpya sāgaram*), they beheld Agni.
+**Translation:** Wherein, upon reaching the Lauhitya sea ( *lauhityaṃ prāpya sāgaram* ), they beheld Agni; and wherein, urged by Agni ( *agninā coditaḥ* ), Pārtha unto that high-souled deity—
 
-**Word-by-word:** *lauhityaṃ* (the Lauhitya) *prāpya* (having reached) *sāgaram* (the sea) *agniṃ* (Agni) *dṛṣṭvā* (having seen).
+**What happens:** Reaching the Lauhitya sea, they see Agni; urged by Agni, Arjuna turns to that great deity.
 
-**Craft:** *Lauhitya* (the red sea, the Brahmaputra's mouth) is a real geography; Agni's appearance is the divine visit.
+**Word by word:** *yatra te agniṃ dadṛśire* — "where they beheld Agni"; *lauhityaṃ prāpya sāgaram* — "having reached the Lauhitya sea"; *yatra agninā coditaḥ* — "where, urged by Agni"; *pārthas tasmai mahātmane* — "Pārtha to that high-souled one."
 
-**The human moment:** The travelers meet the fire-god at the world's edge—a threshold.
+**Imagery, sound & craft:** Fire at the edge of the sea: the two elements that will consume and receive the hero's weapons. The geography is symbolic before it is geographic.
 
-**Significance:** Agni's appearance links the journey to the epic's fire-themes (the Khāṇḍava burning, the fire-ordeals).
+**The human moment:** The god who gave the bow asks for it back. Arjuna's last act as a warrior is a return, not a strike.
 
----
+**Significance:** The Lauhitya episode closes the arc of the Gāṇḍīva that began in the Khāṇḍava forest.
 
-## 1.2.367 — Gāṇḍīva surrendered [Parvasaṅgrahaparva]
+## 1.2.367 — The Gāṇḍīva returned [Parvasaṅgrahaparva]
+> ददौ संपूज्य तद्दिव्यं गाण्डीवं धनुरुत्तमम्। यत्र भ्रातॄन्निपतितान्द्रौपदीं च युधिष्ठिरः
 
-**What happens:** —having duly worshipped him, surrendered that celestial bow Gāṇḍīva, foremost of bows.
+**Translation:** —having duly worshipped him, surrendered that celestial bow Gāṇḍīva, foremost of bows ( *gāṇḍīvaṃ dhanur uttamam* ); and wherein Yudhiṣṭhira, [seeing] his fallen brothers ( *bhrātṝn nipatitān* ) and Draupadī—
 
-**Word-by-word:** *pūjayitvā* (having worshipped) *gāṇḍīvaṃ* (Gāṇḍīva) *dhanuḥ* (the bow) *śreṣṭham* (foremost) *nyavedayat* (surrendered).
+**What happens:** Arjuna worships Agni and gives back the celestial Gāṇḍīva; and Yudhiṣṭhira sees his fallen brothers and Draupadī.
 
-**Craft:** The surrender of Gāṇḍīva is the hero's disarmament—the bow that won the war is given back.
+**Word by word:** *dadau saṃpūjya* — "he gave, having worshipped"; *tat divyaṃ gāṇḍīvaṃ dhanur uttamam* — "that celestial Gāṇḍīva, the foremost bow"; *yatra bhrātṝn nipatitān* — "where the brothers fallen"; *draupadīṃ ca yudhiṣṭhiraḥ* — "and Draupadī, Yudhiṣṭhira (saw)."
 
-**The human moment:** Arjuna gives away the instrument of his identity; the warrior becomes a pilgrim.
+**Imagery, sound & craft:** The two clauses are joined without a break: the bow goes into the fire and the family falls to the ground. Weapon and kin leave in the same sentence.
 
-**Significance:** Gāṇḍīva's surrender is the symbolic end of the warrior-age.
+**The human moment:** He gives up the instrument and immediately loses everyone it protected. The sequence is merciless.
 
----
+**Significance:** The Gāṇḍīva's return marks the formal end of Arjuna's heroic identity.
 
-## 1.2.368 — Without looking back [Parvasaṅgrahaparva]
+## 1.2.368 — Walking on without looking back [Parvasaṅgrahaparva]
+> दृष्ट्वा हित्वा जगामैव सर्वाननवलोकयन्। एतत्सप्तदशं पर्व महाप्रस्थानिकं स्मृतम्
 
-**What happens:** —beholding and leaving them all behind, pressed onward without looking back (*sarvān anavalokaya…*).
+**Translation:** —beholding and leaving them all behind, pressed onward without looking back ( *sarvān anavalokayan* ). This is remembered as the seventeenth book, the *Mahāprasthānikaparva*.
 
-**Word-by-word:** *sarvān* (all) *anavalokayan* (not looking back) *tyaktvā* (having left) *prayayau* (went on).
+**What happens:** Yudhiṣṭhira sees them fall, leaves them all, and walks on without looking back; this is the seventeenth book.
 
-**Craft:** *Anavalokayan* (not looking back) is the formula of final departure—the renunciant's gaze is forward.
+**Word by word:** *dṛṣṭvā hitvā jagāma eva* — "having seen, having left, he went on"; *sarvān anavalokayan* — "not looking back at any of them"; *etat saptadaśaṃ parva* — "this seventeenth book"; *mahāprasthānikaṃ smṛtam* — "remembered as the Mahāprasthānika."
 
-**The human moment:** The not-looking-back is both discipline and pain; the past is truly past.
+**Imagery, sound & craft:** *Anavalokayan* — "not looking" — is the verse's whole ethic. The refusal to turn is harder than the walking.
 
-**Significance:** The verse is the epic's own farewell gesture to its characters.
+**The human moment:** He does not stop for Draupadī, for Bhīma, for any of them. The last discipline is the refusal of grief's backward glance.
 
----
+**Significance:** The epic's final heroism is not combat but continuance — the same lesson Draupadī's fast and Dhṛtarāṣṭra's vision taught earlier.
 
-## 1.2.369 — The Svargaparva declared [Parvasaṅgrahaparva]
+## 1.2.369 — The Mahāprasthāna count [Parvasaṅgrahaparva]
+> यत्राध्यायास्त्रयः प्रोक्ताः श्लोकानां च शतत्रयम्। विंशतिश्च तथा श्लोकाः संख्यातास्तत्त्वदर्शिना
 
-**What happens:** Wherein three Adhyāyas are declared, along with three hundred ślokas and twenty [more].
+**Translation:** Wherein three Adhyāyas ( *adhyāyās trayaḥ* ) are declared, along with three hundred ślokas and twenty ślokas more, reckoned by the seer of truth.
 
-**Word-by-word:** *trayaḥ* (three) *adhyāyāḥ* (chapters) *tri-śatāni* (three hundred) *ślokāḥ* (verses) *viṃśatiḥ* (twenty) *ca* (and) *kīrtitāḥ* (declared).
+**What happens:** The Mahāprasthāna has three chapters and 320 verses.
 
-**Craft:** The count (3 chapters, 320 verses) is the Svargaparva's measure.
+**Word by word:** *yatra adhyāyās trayaḥ proktāḥ* — "wherein three chapters are declared"; *ślokānāṃ ca śatatrayam* — "and three hundred verses"; *viṃśatiś ca tathā ślokāḥ* — "and twenty verses likewise"; *saṅkhyātās tattva-darśinā* — "counted by the seer of truth."
 
-**The human moment:** The catalog continues even at heaven's gate.
+**Imagery, sound & craft:** Three chapters for the death of five people — the epic's most compressed arithmetic.
 
-**Significance:** The Svargaparva is the book of the ascent—the shortest of the ending books.
+**The human moment:** The shortest book is the one where everyone dies. Brevity is the only possible style here.
 
----
+**Significance:** The compact count makes the final book feel like a single breath exhaled.
 
-## 1.2.370 — Divine and superhuman [Parvasaṅgrahaparva]
+## 1.2.370 — The celestial chariot refused [Parvasaṅgrahaparva]
+> स्वर्गपर्व ततो ज्ञेयं दिव्यं यत्तदमानुषम्। प्राप्तं दैवरथं स्वर्गान्नेष्टवान्यत्र धर्मराट्
 
-**What happens:** Thereafter is to be known the Svargaparva, divine and superhuman (*divyaṃyat tad amānuṣam*).
+**Translation:** Thereafter is to be known the *Svargaparva*, divine and superhuman ( *divyaṃ yat tad amānuṣam* ), wherein Dharmarāja did not desire ( *neṣṭavān* ) to ascend the celestial chariot arrived from heaven ( *prāptaṃ daiva-rathaṃ svargāt* )—
 
-**Word-by-word:** *tataḥ* (thereafter) *svargam* (the Svarga) *parva* (book) *divyaṃ* (divine) *amānuṣam* (superhuman) *vijñeyam* (to be known).
+**What happens:** The Svarga Parva is named, and within it Yudhiṣṭhira refuses to board the divine chariot that has come down from heaven.
 
-**Craft:** *Amānuṣam* (beyond the human) marks the book's register—heaven is its setting.
+**Word by word:** *svarga-parva tato jñeyam* — "then the Svarga book is to be known"; *divyaṃ yat tad amānuṣam* — "which is divine, superhuman"; *prāptaṃ daiva-rathaṃ svargāt* — "the divine chariot arrived from heaven"; *na iṣṭavān yatra dharmarāṭ* — "wherein Dharmarāja did not wish (to mount)."
 
-**The human moment:** The story surpasses the human; the cosmology opens.
+**Imagery, sound & craft:** *Amānuṣa* — "not-human" — sets the register: this book is outside ordinary physics. And the human king's first act in it is refusal.
 
-**Significance:** The Svargaparva is the epic's last book proper, before the supplements.
+**The human moment:** Heaven offers a ride and Yudhiṣṭhira hesitates. His hesitation is the last test of his character.
 
----
+**Significance:** The refusal sets up the dog episode: the man who would not abandon a dog will not abandon anyone.
 
-## 1.2.371 — Without the dog [Parvasaṅgrahaparva]
+## 1.2.371 — The dog and compassion [Parvasaṅgrahaparva]
+> आरोढुं सुमहाप्राज्ञ आनृशंस्याच्छुना विना। तामस्याविचलां ज्ञात्वा स्थितिं धर्मे महात्मनः
 
-**What happens:** —to ascend, that man of exceeding wisdom, out of compassion (*ānṛśaṃsyāt*) without the dog…
+**Translation:** —to ascend, that man of exceeding wisdom, out of compassion ( *ānṛśaṃsyāt* ) without the dog ( *śunā vinā* ). Knowing that unshakeable steadfastness ( *avicalāṃ sthitim* ) in *dharma* of that high-souled king—
 
-**Word-by-word:** *ānṛśaṃsyāt* (out of compassion/non-cruelty) *śunā vinā* (without the dog) *āroḍhum* (to ascend) *ati-prajñaḥ* (the exceeding wise one) *na* (not) *icchati* (wishes).
+**What happens:** Out of compassion, the very wise king will not climb aboard without the dog; Dharma recognizes the unshakeable firmness of his stance.
 
-**Craft:** *Ānṛśaṃsya* (non-cruelty) is the epic's cardinal virtue—the refusal to abandon the helpless.
+**Word by word:** *āroḍhum* — "to mount"; *sumahāprājñaḥ* — "the exceedingly wise one"; *ānṛśaṃsyāt* — "from compassion/non-cruelty"; *śunā vinā* — "without the dog"; *avicalāṃ sthitim* — "unwavering stance"; *dharme mahātmanaḥ* — "in dharma, of the great soul."
 
-**The human moment:** Yudhiṣṭhira's refusal to enter heaven without the dog is the epic's moral summit.
+**Imagery, sound & craft:** *Ānṛśaṃsya* is a rare, beautiful word: the quality of not being cruel. It is the virtue that finally opens heaven.
 
-**Significance:** The dog (Dharma in disguise) tests the king; his compassion is the test passed.
+**The human moment:** After losing brothers, wife, and kingdom, he will not lose a stray dog. The smallest loyalty is the one that counts.
 
----
+**Significance:** The dog is Dharma in disguise; the test is whether Yudhiṣṭhira's dharma is public performance or private habit.
 
-## 1.2.372 — Dharma casts off the canine form [Parvasaṅgrahaparva]
+## 1.2.372 — The dog revealed as Dharma [Parvasaṅgrahaparva]
+> श्वरूपं यत्र तत्त्यक्त्वा धर्मेणासौ समन्वितः। स्वर्गं प्राप्तः स च तथा यातनाविपुला भृशम्
 
-**What happens:** —where Dharma cast off that canine form (*śva-rūpam*), and [Yudhiṣṭhira], united with Dharma, at[tained]…
+**Translation:** —where Dharma cast off that canine form ( *śva-rūpam* ), and [Yudhiṣṭhira], united with Dharma, attained heaven; and likewise [experienced] exceedingly vast torment ( *yātanāṃ vipulāṃ bhṛśam* )—
 
-**Word-by-word:** *dharmaḥ* (Dharma) *śva-rūpam* (the dog-form) *tyaktvā* (having cast off) *dharmeṇa* (with Dharma) *sahitaḥ* (united) *...* (attained).
+**What happens:** Dharma abandons the dog's form, Yudhiṣṭhira is united with Dharma and reaches heaven — and then undergoes immense torment.
 
-**Craft:** *Śva-rūpa* (dog-form) is the disguise; the reveal is the test's end.
+**Word by word:** *śva-rūpaṃ yatra tat tyaktvā* — "where, having abandoned that dog-form"; *dharmeṇa asau samanvitaḥ* — "he, joined with Dharma"; *svargaṃ prāptaḥ* — "attained heaven"; *yātanāṃ vipulāṃ bhṛśam* — "torment vast and intense."
 
-**The human moment:** The dog is the father—the king's compassion was filial without his knowing.
+**Imagery, sound & craft:** The verse turns on a dash: heaven, then torment. The syntax itself refuses to let reward be the end.
 
-**Significance:** The episode is the epic's proof that virtue is not performance; it is nature.
+**The human moment:** The union with Dharma is immediately followed by suffering. Even the righteous are not spared the sight of what they caused.
 
----
+**Significance:** The juxtaposition prepares the hell-vision: heaven without the brothers would be a lie.
 
-## 1.2.373 — Hell shown under pretext [Parvasaṅgrahaparva]
+## 1.2.373 — Hell shown under a pretext [Parvasaṅgrahaparva]
+> देवदूतेन नरकं यत्र व्याजेन दर्शितम्। शुश्राव यत्र धर्मात्मा भ्रातॄणां करुणागिरः
 
-**What happens:** —wherein, by a messenger of the gods, hell was shown to him under a pretext (*vyājena darśitam*).
+**Translation:** —wherein, by a messenger of the gods, hell was shown to him under a pretext ( *vyājena darśitam* ), and wherein that righteous soul heard the piteous cries of his brothers ( *bhrātṝṇāṃ karuṇā giraḥ* )—
 
-**Word-by-word:** *devadūtena* (by the gods' messenger) *vyājena* (under a pretext) *narakaḥ* (hell) *darśitaḥ* (shown) *yatra* (wherein).
+**What happens:** A divine messenger shows him hell under a pretext, and the righteous king hears his brothers' pitiful voices.
 
-**Craft:** *Vyājena* (under pretext) is the key—the vision is a test, not a punishment.
+**Word by word:** *deva-dūtena naraṃkaṃ* — "by the god's messenger, hell"; *yatra vyājena darśitam* — "where shown under a pretext"; *śuśrāva yatra dharmātmā* — "where the dharma-souled one heard"; *bhrātṝṇāṃ karuṇā giraḥ* — "the piteous words of his brothers."
 
-**The human moment:** The king sees his brothers in hell; the sight is the final trial of his steadfastness.
+**Imagery, sound & craft:** *Vyāja* — "pretext, disguise" — is the epic's own narrative method: it shows truth by pretending to show something else.
 
-**Significance:** The hell-vision is the epic's most paradoxical teaching: the virtuous suffer, and the king accepts even that.
+**The human moment:** He hears their voices before he sees them. Sound arrives first because grief is auditory.
 
----
+**Significance:** The hell-vision is a test of Yudhiṣṭhira's loyalty in the opposite direction: will he stay in heaven while his family suffers?
 
 ## 1.2.374 — Under Yama's decree [Parvasaṅgrahaparva]
+> निदेशे वर्तमानानां देशे तत्रैव वर्तताम्। अनुदर्शितश्च धर्मेण देवराज्ञा च पाण्डवः
 
-**What happens:** —who were abiding in that very region under [Yama's] decree (*nideśe vartamānānām*). Then, en[tering]…
+**Translation:** —who were abiding in that very region under [Yama's] decree ( *nideśe vartamānānām* ). Then, enlightened ( *anudarśitaḥ* ) by Dharma and by the King of the Gods [Indra], the Pāṇḍava—
 
-**Word-by-word:** *nideśe* (under the decree) *vartamānānām* (of those abiding) *tatra eva* (in that very place) *deśe* (region).
+**What happens:** The brothers are there under Yama's decree; then Dharma and Indra enlighten the Pāṇḍava.
 
-**Craft:** *Nideśa* (decree/authority) is the juridical word; the abiding is by order, not by desert.
+**Word by word:** *nideśe vartamānānām* — "of those abiding under command"; *deśe tatra eva vartatām* — "dwelling in that very place"; *anudarśitaś ca dharmeṇa* — "and shown/enlightened by Dharma"; *deva-rājñā ca pāṇḍavaḥ* — "and by the king of gods, the Pāṇḍava."
 
-**The human moment:** The brothers' presence in hell is an order the king must interpret.
+**Imagery, sound & craft:** *Nideśa* — decree — makes hell administrative rather than moral: the brothers are where they were sent, not where they chose.
 
-**Significance:** The episode prepares Yudhiṣṭhira's final, absolute acceptance—even the injustice is dharma's play.
+**The human moment:** The king learns that the suffering he sees is not final but procedural. That knowledge is the only mercy available.
 
----
+**Significance:** The episode reframes hell as a temporary vision, not a verdict — the epic's last act of interpretive kindness.
 
-## 1.2.375 — The celestial Gaṅgā [Parvasaṅgrahaparva]
+## 1.2.375 — The mortal body cast off [Parvasaṅgrahaparva]
+> आप्लुत्याकाशगङ्गायां देहं त्यक्त्वा स मानुषम्। स्वधर्मनिर्जितं स्थानं स्वर्गे प्राप्य स धर्मराट्
 
-**What happens:** —having bathed in the celestial Gaṅgā (*āplutyākāśa-gaṅgāyām*) and cast off his mortal body…
+**Translation:** —having bathed in the celestial Gaṅgā ( *āplutya ākāśa-gaṅgāyām* ) and cast off his mortal body ( *dehaṃ tyaktvā sa mānuṣam* ), attaining in heaven the realm won by his own *dharma* ( *svadharma-nirjitaṃ sthānam* ), that Dharmarāja—
 
-**Word-by-word:** *ākāśa-gaṅgāyām* (in the sky-Gaṅgā) *āplutya* (having bathed) *mānuṣaṃ* (mortal) *dehaṃ* (body) *tyaktvā* (having cast off).
+**What happens:** Yudhiṣṭhira bathes in the sky-Gaṅgā, sheds his human body, and reaches the heaven-realm won by his own dharma.
 
-**Craft:** *Ākāśa-gaṅgā* (the heavenly Gaṅgā, the Milky Way) is the cosmic river; the bath is the last purification.
+**Word by word:** *āplutya ākāśa-gaṅgāyām* — "having bathed in the sky-Gaṅgā"; *dehaṃ tyaktvā sa mānuṣam* — "having abandoned that human body"; *svadharma-nirjitaṃ sthānam* — "the place won by one's own dharma"; *svarge prāpya sa dharmarāṭ* — "having reached it in heaven, that Dharmarāja."
 
-**The human moment:** The body is shed like a garment; the king becomes pure spirit.
+**Imagery, sound & craft:** The river is *ākāśa-gaṅgā* — the Gaṅgā of the sky, the Milky Way as water. Bathing in it is a change of element, not a cleansing.
 
-**Significance:** The celestial bath is the epic's baptism into heaven.
+**The human moment:** He has to lose the body that carried him through the war before he can enter the peace that follows it.
 
----
+**Significance:** *Svadharma-nirjita* — "won by one's own dharma" — is the epic's definition of heaven: not granted, but earned by a life.
 
-## 1.2.376 — Honored by the gods [Parvasaṅgrahaparva]
+## 1.2.376 — Honoured among the gods [Parvasaṅgrahaparva]
+> मुमुदे पूजितः सर्वैः सेन्द्रैः सुरगणैः सह। एतदष्टादशं पर्व प्रोक्तं व्यासेन धीमता
 
-**What happens:** —rejoiced, honored by all the hosts of gods together with Indra (*sendraiḥsura-gaṇaiḥsaha*).
+**Translation:** —rejoiced, honored by all the hosts of gods together with Indra ( *sendraiḥ sura-gaṇaiḥ saha* ). Thus has been proclaimed this eighteenth book by the wise Vyāsa.
 
-**Word-by-word:** *sendraiḥ* (with Indra) *sura-gaṇaiḥ* (with the hosts of gods) *saha* (together) *pūjitaḥ* (honored) *mumude* (rejoiced).
+**What happens:** Yudhiṣṭhira rejoices, honoured by all the gods with Indra; the eighteenth book is declared by Vyāsa.
 
-**Craft:** *Sendraiḥ sura-gaṇaiḥ* (with Indra and the god-hosts) is the full celestial assembly; the king is welcomed.
+**Word by word:** *mumude pūjitaḥ sarvaiḥ* — "he rejoiced, honoured by all"; *sa-indraiḥ sura-gaṇaiḥ saha* — "together with the hosts of gods including Indra"; *etat aṣṭādaśaṃ parva* — "this eighteenth book"; *proktaṃ vyāsena dhīmatā* — "proclaimed by wise Vyāsa."
 
-**The human moment:** The exile of the world becomes the citizen of heaven.
+**Imagery, sound & craft:** *Mumude* — the epic's last emotional verb — is joy, and it arrives only after the hell-vision. Joy is the final position, not the middle one.
 
-**Significance:** The verse closes the Svargaparva's ascent—the king's reward.
+**The human moment:** The man who lost everyone is finally at ease, but only after seeing them again. The order matters.
 
----
+**Significance:** The eighteenth book is closed, and with it the narrative proper; only the accounting remains.
 
-## 1.2.377 — Five adhyāyas [Parvasaṅgrahaparva]
+## 1.2.377 — The Svargārohaṇa count [Parvasaṅgrahaparva]
+> अध्यायाः पञ्च संख्याताः पर्वण्यस्मिन्महात्मना। श्लोकानां द्वे शते चैव प्रसंख्याते तपोधनाः
 
-**What happens:** Five Adhyāyas are reckoned in this Parva by that high-souled sage, and two hu[ndred]…
+**Translation:** Five Adhyāyas ( *adhyāyāḥ pañca* ) are reckoned in this Parva by that high-souled sage, and two hundred ślokas ( *ślokānāṃ dve śate* ) are enumerated, O sages rich in austerity ( *tapodhanāḥ* )—
 
-**Word-by-word:** *pañca* (five) *adhyāyāḥ* (chapters) *asmin* (in this) *parve* (book) *mahātmanā* (by the high-souled one) *saṁkhyātāḥ* (reckoned) *dve śate* (two hundred) *ca* (and).
+**What happens:** The Svargārohaṇa has five chapters and two hundred verses, with nine more to come.
 
-**Craft:** The count (5 chapters, 200+) is the Svargaparva's measure; the catalog is closing.
+**Word by word:** *adhyāyāḥ pañca saṅkhyātāḥ* — "five chapters reckoned"; *parvaṇi asmin mahātmanā* — "in this book by the great soul"; *ślokānāṃ dve śate ca eva* — "and two hundreds of verses"; *prasaṅkhyāte tapodhanāḥ* — "enumerated, O ascetics."
 
-**The human moment:** The teller counts to the end; the structure holds.
+**Imagery, sound & craft:** The vocative *tapodhanāḥ* returns one last time — the audience is addressed at the very end, as at the beginning.
 
-**Significance:** The 5-chapter count is the KM figure for the Svargaparva.
+**The human moment:** The reciter turns to his listeners at the close. The epic ends as a conversation, not a monument.
 
----
+**Significance:** Five chapters and 209 verses make the Svargārohaṇa the shortest book of the eighteen.
 
-## 1.2.378 — Nine ślokas more [Parvasaṅgrahaparva]
+## 1.2.378 — The eighteen books complete [Parvasaṅgrahaparva]
+> नव श्लोकास्तथैवान्ये संख्याताः परमर्षिणा। अष्टादशैवमेतानि पर्वाण्येतान्यशेषतः
 
-**What happens:** —and nine ślokas more (*nava ślokāḥ*) are likewise reckoned by the supreme seer. Thus are these [books]…
+**Translation:** —and nine ślokas more ( *nava ślokāḥ* ) are likewise reckoned by the supreme seer. Thus are these eighteen Parvas enumerated in their entirety ( *aśeṣataḥ* ).
 
-**Word-by-word:** *nava* (nine) *ślokāḥ* (verses) *ca eva* (indeed) *tathā* (likewise) *paramarṣiṇā* (by the supreme seer) *saṁkhyātāḥ* (reckoned).
+**What happens:** Nine more verses are counted, and thus the eighteen Parvas are enumerated completely.
 
-**Craft:** The exact tail (9) closes the Svargaparva's count; the summary mode is exact to the last verse.
+**Word by word:** *nava ślokās tathaiva anye* — "and nine other verses likewise"; *saṅkhyātāḥ paramarṣiṇā* — "reckoned by the supreme seer"; *aṣṭādaśa evam etāni* — "thus these eighteen"; *parvāṇy etāny aśeṣataḥ* — "these books, without remainder."
 
-**The human moment:** Precision is closure; the teller finishes the books.
+**Imagery, sound & craft:** *Aśeṣataḥ* — "without remainder" — is the catalogue's closing claim of completeness. Nothing is left out of the count.
 
-**Significance:** The 209-verse total is the KM figure.
+**The human moment:** The whole war, all eighteen books, ends in a sentence about arithmetic. The epic's last word on itself is: it has been counted.
 
----
+**Significance:** This verse is the structural keystone of the Parvasaṅgraha: the eighteen-parva architecture is asserted here.
 
-## 1.2.379 — The Khilas [Parvasaṅgrahaparva]
+## 1.2.379 — The Khilas: Harivaṃśa and Bhaviṣya [Parvasaṅgrahaparva]
+> खिलेषु हरिवंशश्च भविष्यं च प्रकीर्तितम्। दश श्लोकसहस्राणि विंशच्छ्लोकशतानि च
 
-**What happens:** In the supplements (*khileṣu*), both the Harivaṃśa and the Bhaviṣya are celebrated: ten tho[usand]…
+**Translation:** In the supplements ( *khileṣu* ), both the *Harivaṃśa* and the *Bhaviṣya* are celebrated: ten thousand ślokas and twenty hundred [i.e., twelve thousand] ślokas—
 
-**Word-by-word:** *khileṣu* (in the supplements) *harivaṃśaḥ* (Harivaṃśa) *bhaviṣyaḥ ca* (and Bhaviṣya) *daśa* (ten) *sahasrāṇi* (thousands) *kīrtite* (celebrated).
+**What happens:** The supplements contain the Harivaṃśa and the Bhaviṣya, counted at twelve thousand verses.
 
-**Craft:** *Khila* (supplement) is the technical term for the appended books; the Harivaṃśa is the genealogy of Hari (Viṣṇu).
+**Word by word:** *khileṣu* — "in the supplements/appendices"; *harivaṃśaś ca bhaviṣyaṃ ca* — "both the Harivaṃśa and the Bhaviṣya"; *prakīrtitam* — "celebrated"; *daśa śloka-sahasrāṇi* — "ten thousand verses"; *viṃśac chloka-śatāni ca* — "and twenty hundreds of verses."
 
-**The human moment:** The epic acknowledges its own appendix; the tradition is self-aware.
+**Imagery, sound & craft:** *Khila* means "remainder" — the part left over after the main count. The epic admits it has appendices and counts them too.
 
-**Significance:** The Harivaṃśa (10,000 verses) is the great supplement—Kṛṣṇa's full biography.
+**The human moment:** A tradition that counts its supplements is a tradition afraid of losing anything.
 
----
+**Significance:** The Harivaṃśa (Kṛṣṇa's genealogy) travels with the Mahābhārata as its khila; this verse is the textual warrant.
 
-## 1.2.380 — The Khilas' reckoning [Parvasaṅgrahaparva]
+## 1.2.380 — The Parvasaṅgraha concluded [Parvasaṅgrahaparva]
+> खिलेषु हरिवंशे च संख्यातानि महर्षिणा। एतत्सर्वं समाख्यातं भारते पर्वसंग्रहः
 
-**What happens:** —are reckoned by the great seer in the Khilas and the Harivaṃśa. All this has been fully dec[lared]…
+**Translation:** —are reckoned by the great seer in the *Khilas* and the *Harivaṃśa*. All this has been fully declared as the *Parvasaṅgraha* [Summary of the Books] of the *Bhārata*.
 
-**Word-by-word:** *khileṣu* (in the supplements) *harivaṃśe ca* (and in the Harivaṃśa) *mahārṣiṇā* (by the great seer) *saṁkhyātāni* (reckoned) *sarvam etat* (all this) *samudāharitam* (fully declared).
+**What happens:** The count is sealed in the Khilas and Harivaṃśa, and the whole Parvasaṅgraha of the Bhārata is declared complete.
 
-**Craft:** The verse closes the catalogue of books; *samudāharitam* (fully declared) is the summary's verb of completion.
+**Word by word:** *khileṣu harivaṃśe ca* — "in the Khilas and the Harivaṃśa"; *saṅkhyātāni maharṣiṇā* — "reckoned by the great seer"; *etat sarvaṃ samākhyātam* — "all this fully declared"; *bhārate parva-saṅgrahaḥ* — "the book-summary of the Bhārata."
 
-**The human moment:** The teller declares the whole structure complete; the frame is closing.
+**Imagery, sound & craft:** The chapter ends by naming itself — *parvasaṅgrahaḥ* — the way a map ends by drawing its own legend.
 
-**Significance:** The verse is the Parvasaṅgrahaparva's own conclusion—the list of all books is done.
+**The human moment:** The listener has been told the whole story in summary and can now hear it in full. The catalogue is a promise kept twice.
 
----
+**Significance:** This verse closes the second adhyāya; the next chapter (1.3) begins the Pauṣyaparva proper, and the Āstīka frame resumes.
 
-# Story Analysis — 1.2.361–380
+## Story Analysis [Parvasaṅgrahaparva 1.2.361–380]
 
-## The arc scene-by-scene
+### Arc (beats 361–380)
+- Beat 1 (361–364): Arjuna sees weapons fail, wives ruined, power impermanent; Vyāsa urges renunciation; the Mausala is counted at eight chapters and 320 verses.
+- Beat 2 (365–369): The Mahāprasthāna — the Pāṇḍavas and Draupadī abandon the kingdom, reach the Lauhitya sea, Arjuna returns the Gāṇḍīva to Agni, the family falls, Yudhiṣṭhira walks on without looking back; three chapters, 320 verses.
+- Beat 3 (370–376): The Svargārohaṇa — the chariot refused without the dog, the dog revealed as Dharma, heaven followed by the hell-vision under a pretext, the mortal body shed in the sky-Gaṅgā, joy among the gods.
+- Beat 4 (377–380): The final counts — five chapters and 209 verses, eighteen books enumerated without remainder, the Khilas and Harivaṃśa counted, and the Parvasaṅgraha declared complete.
 
-The batch is the epic's finale in miniature: (1) the disarmament and world-weariness (361–362); (2) the Mausala's close (363–364); (3) the great journey and Agni's visitation (365–369); (4) the ascent, the dog, the hell-vision, the celestial bath (370–378); (5) the supplements' declaration (379–380).
+### Characters (361–380)
+- **Arjuna:** the warrior whose weapons go silent; he returns the bow and recommends renunciation.
+- **Yudhiṣṭhira:** the king who refuses heaven without a dog, walks past his fallen family without turning, and is shown hell so that joy can be honest.
+- **Draupadī:** falls on the road without a scene; her death is one clause in a departure.
+- **The dog / Dharma:** the smallest companion and the final test; disguised divinity rewards habit, not performance.
+- **Vyāsa:** counsels the renunciation that sets the last books in motion.
+- **Agni:** receives the Gāṇḍīva, closing the arc opened in the Khāṇḍava forest.
 
-## Character studies
+### Themes (361–380)
+- **Impermanence as last lesson:** *anityatā* is stated at the start of the batch and demonstrated by every verse after it.
+- **Refusal as heroism:** Yudhiṣṭhira's greatness is measured by what he will not do — abandon the dog, look back, take heaven cheaply.
+- **Counting as devotion:** the catalogue's arithmetic is a liturgical act; completeness (*aśeṣataḥ*) is a form of faithfulness.
+- **Joy after vision:** the epic places *mumude* after the hell-sight, insisting that happiness must be earned by seeing the worst.
+- **Self-naming:** the chapter closes by naming itself, making the summary part of the story it summarizes.
 
-- **Arjuna** (361–362, 367): the warrior who gives away his bow.
-- **Yudhiṣṭhira** (371–376): the king who refuses heaven without a dog and accepts even the vision of hell.
-- **Dharma** (372): the father in the dog's form.
-- **Vyāsa** (362): the counselor of the ending.
-
-## Themes
-
-- **Non-cruelty (*ānṛśaṃsya*)** as the cardinal virtue (371).
-- **The test of appearance:** the dog, the pretext of hell, the disguise of Dharma.
-- **Renunciation as the epic's final gesture.**
-
-## What comes next
-
-The final batch (381–396) closes the Parvasaṅgrahaparva with the akṣauhiṇī-summation, the encomium of the narrative, and the phalaśruti (the fruits of hearing).
+### What comes next (381 onward)
+- The final sixteen verses close the Parvasaṅgraha with the total counts and the colophon that hands the narrative back to the Āstīka frame.
+- 1.3 (Pauṣyaparva) then resumes the story of Janamejaya's sacrifice and the serpent-lineage.
 
 ## Recension note
 
-All 20 verses attested in BORI CE. The mapping drifts: 361–365 ↔ 1.2.222–226, 366–370 ↔ 227–231, 371–375 ↔ 232–236, 376–380 ↔ 237–241.
+The Southern tradition keeps the Svargārohaṇa at five chapters and 209 verses and the Mahāprasthāna at three chapters and 320 verses; BORI CE's counts differ slightly. The Khila material (Harivaṃśa, Bhaviṣya) is counted here at 12,000 verses, a Southern-tradition figure.
 
 ## Embedding-confirmed resonances
 
-Deferred (server saturated during embed5); anchors from this chapter confirmed earlier: 1.2.19 self 0.809, 1.2.30 self 0.826, 1.2.14↔1.2.381 0.825 (the latter linking this chapter's opening to its close).
+Deferred (server saturated during embed5); in-chapter parallels used instead: *nirveda* (362) answers 1.2.325 and 1.2.357; the dog-test (371) echoes Kuntī's elder-service (347) as a test of unglamorous loyalty; *anityatā* (361) answers the *mahābhāgya* claims of 1.2.335.
 
-## Pipeline note
-
-Sanskrit for 301–396 pulled from even-page OCR (pages 246–282) with marker-split verification; all 20 rows clean single-verse Sanskrit (verified 0 blockquote mismatches). Rendered 2026-12-07.
+_Provenance: Parvasaṅgrahaparva 1.2.361–380 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild)._

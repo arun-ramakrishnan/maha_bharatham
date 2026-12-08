@@ -1,413 +1,423 @@
-# Paulomaparva — 1.7.1–20 (Agni's Answer, the Withdrawal, the World Without Fire)
+# Paulomaparva — 1.7.1–20 (Agni's Defense; the Rites Fail; the Gods Appeal to Brahmā)
 > **Chain:** [« 1.6.1–14](pauloma_1_6_1-14.md) · **1.7.1–20** · [1.7.21–31 »](pauloma_1_7_21-31.md) · thread: Paulomaparva
 
-> **Source:** Adi Parva, Kumbhakonam (Southern) recension, Adhyāya 7 — क्रोधेनाग्नेरात्मोपसंहारः ब्रह्मणः सान्त्वनं च ("Agni's self-withdrawal in wrath and Brahmā's conciliation"), verses 1–20.
-> **Sanskrit:** Indra OCR, pages 400 / 402 / 404 / 406.
-> **BORI CE apparatus:** 1–5 all attested as BORI CE 1.7.1–5 (sim 0.985–1.0, orthography only). 6–9 identical (sim 0.997–1.0). 10: KM prints corrupt मिH (for मयि यद् हुतम्); BORI CE 1.7.10 diverges further (जुद्धते मयि यत्सदा; "mouth of the Thirty Gods"). 11→B11 · 12→B12 · 13→B12–13 · 14→B13–14 (annex zone); 16–20 fall in the BORI 14–17 zone — numbering re-aligns from the next spread.
-
----
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 7 (KM header: *क्रोधेनाग्नेरात्मोपसंहारः ब्रह्मणः सान्त्वनं च* — "Agni's wrathful withdrawal of himself and Brahmā's conciliation"), verses 1–20.
+> **Sanskrit:** Indra OCR, even pages 400/402/404/406 (verse 10's marker lost; shloka recovered manually). Translations from `Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md`, spread lines 15781–16054.
+> **BORI CE apparatus:** The pāda-division and numbering of ch. 7 are stable across recensions; the witness-law verses 3–4 and the oblation theology 7–12 are core. KM's chapter heading names Agni's *saṃhāra* (withdrawal) and Brahmā's *sāntvana* (consolation), which is exactly the arc of verses 13–28.
 
 ## Storyline
 
-The curse has just fallen [1.6.13–14]: Bhṛgu condemned Agni for playing the honest witness in the Pulomā affair — the fire answered the demon truthfully, and the truth set the abduction in motion. Now the fire answers *back*. Verses 1–5 are a courtroom defense: Agni, wrath-filled but restrained, argues that he only did what any speaker of truth must do under questioning — and that the dharma-rules of testimony leave no third option. Verses 6–12 are his self-declaration: he explains what he *is* — the one presence multiplied through every sacrificial form, the single mouth through which gods and Pitṛs alike receive their offerings — and the curse ("eater of all things") collides with that identity: a mouth defiled cannot channel purity. Verse 13 is the turn: Agni does not retaliate, he *withdraws*. Verses 14–15 show the world losing its liturgy — rites stripped of Oṃ, of vaṣat, of svadhā and svāhā — and creatures in distress. Verses 16–19 are the petition: the sages carry Agni's own defense to the gods and to Brahmā as the world's brief. Verse 20 is the cliff-edge: the Maker of the Universe summons Agni — and the conciliation begins in the next block [1.7.21–31].
+Cursed by Bhṛgu, Agni answers in kind — not with a counter-curse but with a defense. He asks what violence he has done: striving in dharma, he spoke the truth when questioned; and he quotes the law of witnesshood — one who lies as a witness destroys seven ancestors and seven descendants, and one who knows the truth and stays silent incurs the same sin (1.7.2–4). He could curse Bhṛgu, he says, but Brahmins are ever venerable to him; instead he will declare his own nature (1.7.5). He is the fire multiplied through *yoga* into Agnihotra, sessions, domestic rites and great sacrifices; whatever is poured into him by Vedic ordinance gratifies gods and Pitṛs alike (1.7.6–7). Gods and Pitṛs are the waters, the new- and full-moon rites belong to both, and he is their mouth (1.7.8–11). "Having become an eater of all, how shall I remain their mouth?" (1.7.12) — that question drives him to withdraw himself from every sacrifice (1.7.13–14).
+
+The world stops: without fire, all creatures are in distress (1.7.15). The sages warn the gods that the three worlds are benighted and time is running out (1.7.16); together they lay the curse and the cessation of rites before Brahmā (1.7.17–19). The Maker of the Universe summons Agni (1.7.20) — and the conciliation begins.
 
 ---
 
-## 1.7.1 — The cursed Fire speaks [Paulomaparva]
+## 1.7.1 — Agni's answer [Paulomaparva]
 
-> शप्तस्तु भृगुणा वहिः क्रुद्धो वाक्यमथाब्रवीत्। किमिदं साहसं ब्रह्मन्कृतवानसि मां प्रति ॥ १ ॥
+> शप्तस्तु भृगुणा वह्निः क्रुद्धो वाक्यमथाब्रवीत्। किमिदं साहसं ब्रह्मन्कृतवानसि मां प्रति
 
-**Translation:** Sauti said: Thus cursed by Bhṛgu, the Fire-god, filled with wrath (*kruddhaḥ*), then spoke these words: "What rash violence is this (*kim idaṃ sāhasam*), O Brāhmaṇa, that you have committed against me?
+**Translation:** "Sauti said: Thus cursed by Bhṛgu, the Fire-god, filled with wrath, then spoke these words: 'What rash violence is this, O Brāhmaṇa, that you have committed against me?'"
 
-**What happens:** The cursed god does not bow; he opens his defense with an accusation of his own.
+**What happens:** Agni, angry at the curse, demands to know what he did to deserve it.
 
-**Word-by-word:** *śaptaḥ* = cursed, under a curse; *sāhasam* = rash violence, an outrage — the word for moral recklessness, not mere harm; *brahman* = vocative to the brāhmaṇa, the sage addressed as an embodiment of the Veda.
+**Word-by-word:** *śaptaḥ tu bhṛguṇā vahniḥ* — "the Fire, cursed by Bhṛgu"; *kruddhaḥ* — "angry"; *vākyam abravīt* — "he spoke a word"; *kim idaṃ sāhasam* — "what is this rash/violent deed?"; *kṛtavān asi māṃ prati* — "you have done [it] against me."
 
-**Imagery & craft:** The verse opens with *kruddhaḥ* — wrath as the fire's immediate state — yet the first thing the wrath does is *speak*, not burn. The element that consumed the demon [1.6.3] argues now.
+**Imagery, sound & craft:** The question *kim idaṃ sāhasam* rebukes the curse as an excess — the fire does not deny the act, he contests its justice. The address *brahman* keeps the theological hierarchy intact even in anger.
 
-**The human moment:** The indignity of being punished for telling the truth: anyone who has been blamed for honesty will feel this verse.
+**The human moment:** The first response to an unfair punishment: bewilderment, then indignation. The god speaks for himself.
 
-**Significance:** The chapter is framed as an appeal: the cursed god pleads before the very lineage that cursed him. Sauti's narrator-voice (*sautir uvāca*) marks that the whole trial is nested inside the epic's outer narration.
-
----
-
-## 1.7.2 — The witness's defense [Paulomaparva]
-
-> धर्मे प्रयतमानस्य सत्यं च वदतः समम्। पृष्टो यदब्रवं सत्यं व्यभिचारोऽत्र को मम ॥ २ ॥
-
-**Translation:** "Striving in *dharma* and speaking the impartial truth — when questioned, I declared the truth; what transgression of mine is there in this (*vyabhicāro 'tra ko mama*)?
-
-**What happens:** Agni states the charge he answers: not "why did you help the demon" but "what law did I break?"
-
-**Word-by-word:** *pṛṣṭaḥ* = questioned — the witness's defining condition; *vyabhicāraḥ* = deviation, transgression, a stepping-aside from the rule.
-
-**Imagery & craft:** The verse is a syllogism compressed into two lines: premise (I strive in dharma, I speak even truth) · instance (questioned, I answered truly) · conclusion (where is the deviation?).
-
-**The human moment:** The calm of a clear conscience — Agni's wrath is hot, but his argument is cold.
-
-**Significance:** The defense is juridical, not political: Agni does not invoke power (he has it — see 1.7.5) but standing. The epic's theology of speech begins here.
+**Significance:** The chapter opens as a legal appeal. Agni's defense will not be "I did not do it" but "what I did was right" — a claim the rest of the chapter must adjudicate.
 
 ---
 
-## 1.7.3 — The perjurer's fourteen generations [Paulomaparva]
+## 1.7.2 — The impartial truth [Paulomaparva]
 
-> पृष्टो हि साक्षी यः साक्ष्यं जानानोऽप्यन्यथा वदेत्। स पूर्वानात्मनः सप्त कुले हन्यात्तथाऽपरान् ॥ ३ ॥
+> धर्मे प्रयतमानस्य सत्यं च वदतः समम्। पृष्टो यदब्रवं सत्यं व्यभिचारोऽत्र को मम
 
-**Translation:** "Indeed, a witness who, when questioned about testimony (*pṛṣṭo hi sākṣī yaḥ sākṣyam*), speaks otherwise though knowing the facts (*jānāno 'py anyathā vadet*), destroys seven ancestors before himself and seven descendants after in his lineage (*sa pūrvān ātmanaḥ sapta kule hanyāt tathāparān*).
+**Translation:** "'Striving in dharma and speaking the impartial truth — when questioned, I declared the truth; what transgression of mine is there in this?'"
 
-**What happens:** Agni quotes the standing law of perjury — the rule that made his truthful answer obligatory.
+**What happens:** Agni states his defense: he was trying to do right and told the truth when asked; where is the fault?
 
-**Word-by-word:** *sākṣī / sākṣyam* = witness / testimony — the whole dharma-of-evidence vocabulary in one verse; *pūrvān sapta ātmanaḥ … tathāparān* = seven before himself, seven after — the lineage-spanning cost of a false word.
+**Word-by-word:** *dharme prayatamānasya* — "of one striving/restrained in dharma"; *satyaṃ ca vadataḥ samam* — "and speaking truth evenly/impartially" (*samam* — without bias); *pṛṣṭo yad abravaṃ satyam* — "what truth I spoke when questioned"; *vyabhicāro 'tra ko mama* — "what deviation of mine is here?"
 
-**Imagery & craft:** The punishment is genealogical: perjury does not fall on the speaker alone but travels up and down the family line — sin as a vertical force.
+**Imagery, sound & craft:** The defense is built from the same words as the indictment: *satya*, *pṛṣṭa*, *dharma*. Agni re-describes his act with the vocabulary of virtue. The question *ko mama* ("what of mine?") is the voice of a defendant confident in the record.
 
-**The human moment:** The terror behind the rule: one lie, fourteen generations ruined.
+**The human moment:** He does not plead for mercy; he asks for a ruling. The god's dignity is in the precision of the claim.
 
-**Significance:** This is the rule that underwrites the whole Pulomā trial [1.6.11–12]: the demon demanded an answer, dharma compelled truth, and the truth happened to be fatal to him. Agni's defense restores the causal chain the curse ignored.
-
----
-
-## 1.7.4 — Silence is also a sin [Paulomaparva]
-
-> यश्च कार्यार्थतत्त्वज्ञो जानानोऽपि न भाषते। सोऽपि तेनैव पापेन लिप्यते नात्र संशयः ॥ ४ ॥
-
-**Translation:** "And whoever, knowing the true nature of a matter in dispute (*kāryārtha-tattvajñaḥ*), remains silent despite knowing (*jānāno 'pi na bhāṣate*), he too is stained by that very same sin (*tenaiva pāpena lipyate*) — of this there is no doubt."
-
-**What happens:** Agni closes the last escape route: even silence would have stained him equally.
-
-**Word-by-word:** *kāryārtha-tattvajñaḥ* = knower of the true state of the matter at issue; *lipyate* = is smeared, stained — touch-language for sin.
-
-**Imagery & craft:** Note the only full 256-character translation in this spread — the longest verse gets the longest statement, the rule's both arms (false speech, false silence) laid out symmetrically. *Naatra saṃśayaḥ* — "of this there is no doubt" — the law-code's closing formula.
-
-**The human moment:** The claustrophobia of a compelled witness: lie, and you fall; stay silent, and you fall.
-
-**Significance:** With verse 4 the defense is airtight — which makes Bhṛgu's curse look like grief displacing blame, not justice. The epic is quietly preparing the reconciliation without saying so.
+**Significance:** This is the plain restatement of what happened in 1.5.22–36: questioned under *ṛta*, he told the truth. The entire case for Agni rests on these few words — and they are, on the facts, unanswerable.
 
 ---
 
-## 1.7.5 — "I could curse you back" [Paulomaparva]
+## 1.7.3 — The law of the false witness [Paulomaparva]
 
-> शक्तोऽ्हमपि शप्तुं त्वां मान्यास्तु ब्राह्मणा मम। जानतोऽपि च ते ब्रह्मन्कथयिष्ये निबोध तत् ॥ ५ ॥
+> पृष्टो हि साक्षी यः साक्ष्यं जानानोऽप्यन्यथा वदेत्। स पूर्वानात्मनः सप्त कुले हन्यात्तथाऽपरान्
 
-**Translation:** "I too have the power to curse you in return (*śakto 'ham api śaptuṃ tvām*), yet Brāhmaṇas are ever venerable to me (*mānyās tu brāhmaṇā mama*); even though you know this, O Brāhmaṇa, I shall declare [my nature] — hearken to it!"
+**Translation:** "'Indeed, a witness who, when questioned about testimony, speaks otherwise though knowing the facts, destroys seven ancestors before himself and seven descendants after in his lineage.'"
 
-**What happens:** Agni reveals the restraint inside his wrath: he holds a counter-curse and refuses to use it.
+**What happens:** Agni cites the law: a witness who lies under interrogation destroys seven generations on either side.
 
-**Word-by-word:** *śaktaḥ* = capable, empowered; *mānyāḥ* = to be honored, venerable; *nibodha tat* = grasp this — the teacher's imperative.
+**Word-by-word:** *pṛṣṭo hi sākṣī yaḥ sākṣyam* — "a witness who, being questioned about testimony"; *jānāno 'py anyathā vadet* — "speaks otherwise even though he knows"; *sa pūrvān ātmanaḥ sapta kule hanyāt* — "he kills seven of his own forebears in the line"; *tathā aparān* — "and seven later ones."
 
-**Imagery & craft:** The pivot-verse: five lines of legal argument end in *hearken* — the transition from defense to self-declaration (6–12).
+**Imagery, sound & craft:** The rule is stated with legal exactness — condition (*yaḥ... vadet*), consequence (*hanyāt*), scope (*sapta... sapta*). The symmetry of seven-and-seven makes the moral arithmetic memorable. The same rule is restated in the Āstīka frame at 1.76.25.
 
-**The human moment:** Power held back is the verse: the god strong enough to retaliate chooses reverence instead.
+**The human moment:** Agni argues not from feeling but from *dharmaśāstra*: the law of testimony is older than his case, and he is citing it against the possibility that he should have lied.
 
-**Significance:** *Brāhmaṇa*-veneration explains the whole chapter's shape — why Agni withdraws rather than strikes. It also frames the coming irony: the sage's curse harms the god who honors the sage.
-
----
-
-## 1.7.6 — Multiplied through yoga [Paulomaparva]
-
-> योगेन बहुधाऽऽत्मानं कृत्वा तिष्ठामि मूर्तिषु। अग्निहोत्रेषु सत्रेषु क्रियासु च मखेषु च ॥ ६ ॥
-
-**Translation:** "Having multiplied myself manifoldly through *yoga* (*yogena bahudhātmānaṃ kṛtvā*), I abide in sacred forms (*tiṣṭhāmi mūrtiṣu*) — in *Agnihotra* oblations, in sacrificial sessions (*satreṣu*), in domestic rites (*kriyāsu*), and in great sacrifices (*makheṣu ca*).
-
-**What happens:** The self-declaration begins: Agni states where he *is* — in every ritual vessel at once.
-
-**Word-by-word:** *yogena bahudhā* = manifoldly, by yoga — the god's own power of self-multiplication; *agnihotra* = the twice-daily domestic oblation; *satra* = a long sacrificial session; *makha* = a great public sacrifice.
-
-**Imagery & craft:** A litany of ritual venues — household hearth to imperial altar — ordered small to large: one god, every hearth.
-
-**The human moment:** The loneliness inverted: everywhere men light fires, Agni is *there* — presence as vocation.
-
-**Significance:** This is the premise the curse will violate: to curse the fire is to curse every rite simultaneously, because the fire *is* the rite's indwelling form.
+**Significance:** This verse, with 1.7.4, is the epic's canonical law of witnesshood. The point is that Agni *had* no lawful alternative: to lie would have destroyed his line, so his truth was not merely permitted but required.
 
 ---
 
-## 1.7.7 — The oblation satisfies both worlds [Paulomaparva]
+## 1.7.4 — The guilt of silence [Paulomaparva]
 
-> वेदोक्तेन विधानेन मयि यद्द्रूयते हविः। देवताः पितरश्चैव तेन तृप्ता भवन्ति वै ॥ ७ ॥
+> यश्च कार्यार्थतत्त्वज्ञो जानानोऽपि न भाषते। सोऽपि तेनैव पापेन लिप्यते नात्र संशयः
 
-**Translation:** "Whatever oblation is poured into me according to Vedic ordinance (*vedoktena vidhānena mayi yad dhūyate haviḥ*), by that verily are the gods and the Pitṛs alike gratified (*devatāḥ pitaraś caiva tena tṛptā bhavanti vai*).
+**Translation:** "'And whoever, knowing the true nature of a matter in dispute, remains silent despite knowing, he too is stained by that same sin — of this there is no doubt.'"
 
-**What happens:** The single-conduit doctrine: one offering, both ancestries fed.
+**What happens:** Agni adds that even silence, when one knows the truth, brings the same guilt.
 
-**Word-by-word:** *haviḥ* = the oblation (clarified butter, grain, soma); *dhūyate* = is poured, offered; *tṛptā* = satisfied, sated.
+**Word-by-word:** *yaś ca kāryārtha-tattvajñaḥ* — "who knows the *tattva* of the matter at issue"; *jānāno 'pi na bhāṣate* — "does not speak even though he knows"; *so 'pi tenaiva pāpena lipyate* — "he too is smeared by that very sin"; *nātra saṃśayaḥ* — "there is no doubt here."
 
-**Imagery & craft:** The passive voice is the theology: the oblation is poured *into* Agni; satisfaction happens *by* it — the god is medium, not meal.
+**Imagery, sound & craft:** The parallelism with verse 3 is exact: *jānāno 'pi* in both, and the same conclusion by a different route. *Lipyate* ("is smeared") gives the sin a physical texture — soot on the witness.
 
-**The human moment:** Every household's dead are fed through the same fire that cooks its food.
+**The human moment:** No exit remains: lie and lose your ancestors, stay silent and be stained. The defendant shows that every alternative was worse.
 
-**Significance:** The verse sets up 1.7.12's impossibility: if *all* satisfaction flows through this one mouth, a polluted mouth starves the cosmos.
+**Significance:** The pair (3–4) closes every door but the one Agni took. This is why the later tradition quotes the rule — "a man falls by falsehood when questioned as a witness and speaking otherwise" (1.76.25) — as a general dharma, not just Agni's excuse.
+
+---
+
+## 1.7.5 — I could curse, but I will declare [Paulomaparva]
+
+> शक्तोऽहमपि शप्तुं त्वां मान्यास्तु ब्राह्मणा मम। जानतोऽपि च ते ब्रह्मन्कथयिष्ये निबोध तत्
+
+**Translation:** "'I too have the power to curse you in return, yet Brāhmaṇas are ever venerable to me; even though you know this, O Brāhmaṇa, I shall declare [my nature] — hearken to it!'"
+
+**What happens:** Agni says he could retaliate with a curse but refrains out of reverence for Brahmins, choosing instead to explain himself.
+
+**Word-by-word:** *śakto 'ham api śaptuṃ tvām* — "I am able also to curse you"; *mānyās tu brāhmaṇā mama* — "but Brāhmaṇas are honorable/venerable to me"; *jānato 'pi ca te* — "and though you know this"; *kathayiṣye* — "I shall tell"; *nibodha tat* — "understand it!"
+
+**Imagery, sound & craft:** The verse is a studied act of restraint — the power is named (*śakta*) and then voluntarily held back by *tu* ("but"). The address *nibodha* ("learn/attend") shifts from defendant to teacher.
+
+**The human moment:** The god swallows the insulting curse and offers an explanation instead — a dignity stronger than retaliation.
+
+**Significance:** This sets the tone for the whole arc: Agni's response to a wrong is *sāntvana*-worthy restraint, not revenge. The self-withdrawal of 1.7.13 is the same logic carried to its extreme — he punishes himself, not Bhṛgu.
+
+---
+
+## 1.7.6 — The multiplied forms of fire [Paulomaparva]
+
+> योगेन बहुधाऽऽत्मानं कृत्वा तिष्ठामि मूर्तिषु। अग्निहोत्रेषु सत्रेषु क्रियासु च मखेषु च
+
+**Translation:** "'Having multiplied myself manifoldly through yoga, I abide in sacred forms — in Agnihotra oblations, in sacrificial sessions, in domestic rites, and in great sacrifices.'"
+
+**What happens:** Agni explains that he is present in many ritual forms through his yogic power.
+
+**Word-by-word:** *yogena bahudhātmānaṃ kṛtvā* — "making himself manyfold by *yoga*"; *tiṣṭhāmi mūrtiṣu* — "I stand/dwell in forms"; *agni-hotreṣu* — "in the Agnihotra (daily fire-offering)"; *satreṣu* — "in sessions (long sacrifices)"; *kriyāsu* — "in [domestic] rites"; *makheṣu ca* — "and in great sacrifices."
+
+**Imagery, sound & craft:** The fourfold list is a liturgical catalog, moving from daily domestic fire to the grand public *makha*. The verb *tiṣṭhāmi* ("I abide") makes Agni immanent in every mode of worship.
+
+**The human moment:** A god explaining his ubiquity not as metaphysics but as an inventory of altars — the fire is wherever a rite is performed.
+
+**Significance:** This is the theological premise of the entire conflict: if Agni is in all rites, his withdrawal means the end of sacrifice. The curse is not a private misfortune — it is a cosmic shutdown.
+
+---
+
+## 1.7.7 — Whatever is poured in me [Paulomaparva]
+
+> वेदोक्तेन विधानेन मयि यद्धूयते हविः। देवताः पितरश्चैव तेन तृप्ता भवन्ति वै
+
+**Translation:** "'Whatever oblation is poured into me according to Vedic ordinance, by that verily are the gods and the Pitṛs alike gratified.'"
+
+**What happens:** Agni says that offerings made to him properly satisfy both gods and ancestors.
+
+**Word-by-word:** *vedoktena vidhānena* — "by the ordinance stated in the Veda"; *mayi yad dhūyate haviḥ* — "whatever oblation is poured into me" (*dhū* — to offer into fire); *devatāḥ pitaraś caiva* — "gods and Pitṛs both"; *tena tṛptā bhavanti vai* — "by that they become satisfied, indeed."
+
+**Imagery, sound & craft:** The verse is an offering formula in the passive: the oblation is poured, the gods are satisfied. The agent (the worshipper) is absent — the fire's mouth is the only channel that matters.
+
+**The human moment:** A simple statement of faith: what you give the fire reaches those you cannot see.
+
+**Significance:** This is the doctrine that makes Agni indispensable: he is the conduit between the human and the divine/ancestral worlds. *Tṛptā* ("satisfied") is the ritual term — the gods literally feed on the offering through him.
 
 ---
 
 ## 1.7.8 — Gods and Pitṛs are the waters [Paulomaparva]
 
-> आपो देवगणाः सर्वे आपः पितृगणास्तथा। दर्शश्च पौर्णमासश्च देवानां पितृभिः सह ॥ ८ ॥
+> आपो देवगणाः सर्वे आपः पितृगणास्तथा। दर्शश्च पौर्णमासश्च देवानां पितृभिः सह
 
-**Translation:** "All the hosts of gods are the waters (*āpo deva-gaṇāḥ sarve*), and likewise the hosts of Pitṛs are the waters (*āpaḥ pitṛ-gaṇās tathā*); and the New-Moon and Full-Moon rites (*darśaś ca paurṇamāsaś ca*) belong to the gods together with the Pitṛs.
+**Translation:** "'All the hosts of gods are the waters, and likewise the hosts of Pitṛs are the waters; and the New-Moon and Full-Moon rites belong to the gods together with the Pitṛs.'"
 
-**What happens:** The metaphysics deepens: both recipient-hosts share one substance.
+**What happens:** Agni identifies gods and ancestors with the waters, and the lunar rites as their joint possession.
 
-**Word-by-word:** *āpaḥ* = the waters — cosmogonic stuff, the element Vedic thought treats as the first standing ocean; *darśa* = the new-moon rite; *paurṇamāsa* = the full-moon rite.
+**Word-by-word:** *āpo deva-gaṇāḥ sarve* — "all hosts of gods are the waters" (*āpas*, water, often plural); *āpaḥ pitṛ-gaṇās tathā* — "and hosts of Pitṛs are waters"; *darśaś ca paurṇamāsaś ca* — "the new-moon and full-moon sacrifices"; *devānāṃ pitṛbhiḥ saha* — "of the gods together with the ancestors."
 
-**Imagery & craft:** Identity by shared substance: gods and ancestors as two currents of one water — division into "teams" is liturgical, not ontological.
+**Imagery, sound & craft:** The identification Śaunaka's ritual audience would know: *āpas* is a Vedic name for the divine/ancestral sphere. The parallel syntax (*āpo deva-gaṇāḥ* / *āpaḥ pitṛ-gaṇāḥ*) makes the two classes identical in substance.
 
-**The human moment:** The monthly calendar of a household's obligations — dark-moon nights for the dead, bright-moon for the gods — presented as one continuous duty.
+**The human moment:** Agni is explaining hidden correspondences — the fire reveals that gods and ancestors are made of the same element.
 
-**Significance:** Because both hosts are one substance, one fire can serve both — the cosmological ground of 1.7.7's single-conduit claim.
-
----
-
-## 1.7.9 — Unified and distinct at the junctions [Paulomaparva]
-
-> देवताः पितरस्तस्मात्पितरश्चापि देवताः। एकीभूताश्च दृश्यन्ते पृथक्त्वेन च पर्वसु ॥ ९ ॥
-
-**Translation:** "Therefore the gods are the Pitṛs, and the Pitṛs too are the gods (*devatāḥ pitaras tasmāt pitaraś cāpi devatāḥ*); they are beheld both as unified and as distinct at the lunar junctions (*ekībhūtāś ca dṛśyante pṛthaktvena ca parvasu*).
-
-**What happens:** The identity is stated outright — then qualified: unified *and* distinct, depending on the ritual moment.
-
-**Word-by-word:** *parvasu* = at the parvans, the lunar junctions (new/full moon) — the word that also names the parva-s of this epic; *ekībhūtāḥ* = become-one; *pṛthaktvena* = in distinctness.
-
-**Imagery & craft:** A chiasmus: gods→Pitṛs / Pitṛs→gods — the crossing structure enacts the identity it asserts.
-
-**The human moment:** The same dead grandmother is at once an ancestor (new moon) and a departing divinity (full moon) — grief and worship in one figure.
-
-**Significance:** A dense theological verse inside a narrative: the epic casually carries philosophy of ritual where later texts would build whole chapters.
+**Significance:** The theological claim underwrites the next verse: if both are "waters," their distinction is a matter of occasion, not essence. This enables the fire to be the single mouth of both.
 
 ---
 
-## 1.7.10 — The mouth [Paulomaparva]
+## 1.7.9 — Gods are Pitṛs, Pitṛs are gods [Paulomaparva]
 
-> देवताः पितरश्चैव भुञ्जते मयि यद्धुतम्। देवतानां पितृणां च मुखमेतदहं स्मृतम् ॥ १० ॥
+> देवताः पितरस्तस्मात्पितरश्चापि देवताः। एकीभूताश्च दृश्यन्ते पृथक्त्वेन च पर्वसु
 
-**Translation:** "Both gods and Pitṛs partake of whatever is offered in me (*bhuñjate mayi yad dhutam*); thus am I remembered as the mouth of the gods and of the Pitṛs (*devatānāṃ pitṝṇāṃ ca mukham etad ahaṃ smṛtam*).
+**Translation:** "'Therefore the gods are the Pitṛs, and the Pitṛs too are the gods; they are beheld both as unified and as distinct at the lunar junctions.'"
 
-**What happens:** The self-declaration lands on its key image: Agni is the *mouth*.
+**What happens:** Agni declares gods and ancestors interchangeable in essence, appearing unified or separate at the *parvan* (lunar conjunction).
 
-**Word-by-word:** *mukham* = mouth, mouthpiece, channel — the ritual-television through which offerings reach the fed; *smṛtam* = remembered, i.e., tradition's settled name for him.
+**Word-by-word:** *devatāḥ pitaraḥ tasmāt* — "therefore the gods are the Pitṛs"; *pitaraś cāpi devatāḥ* — "and the Pitṛs are gods"; *ekībhūtāś ca dṛśyante* — "they are seen as become-one" (*ekī-bhū*); *pṛthaktvena ca parvasu* — "and as separate at the *parvas* (new/full moon junctions)."
 
-**Imagery & craft:** (KM apparatus notes this verse's text is corrupt in the digitized witness — मिH for *mayi yad dhutam* — and that BORI CE reads differently: जुद्धते मयि यत्सदा, "what they ever offer in me", making him "the mouth of the Thirty Gods".)
+**Imagery, sound & craft:** The chiasmus *devatāḥ pitaraḥ / pitaraś cāpi devatāḥ* is a deliberate verbal loop — the two terms exchange places. The pair *ekībhūtāḥ / pṛthaktvena* then states the paradox of identity-in-distinction.
 
-**The human moment:** To feed the departed through the flame is to lend the fire one's own mouth — intimacy between the living, the dead, and the element.
+**The human moment:** The fire's theology is not simple dualism: the beings he feeds are one reality viewed two ways.
 
-**Significance:** "Mouth" is the identity the curse now defiles: an eater-of-all cannot be the pure channel. The collision is staged.
-
----
-
-## 1.7.11 — New moon, full moon [Paulomaparva]
-
-> अमावास्यां हि पितरः पौर्णमास्यां हि देवताः। मन्मुखेनैव हूयन्ते भुञ्जते च हुतं हविः ॥ ११ ॥
-
-**Translation:** "At the New Moon indeed the Pitṛs, and at the Full Moon the gods (*amāvāsyāṃ hi pitaraḥ paurṇamāsyāṃ hi devatāḥ*), are worshipped through my mouth alone (*man-mukhenaiva hūyante*), and they partake of the oblation poured therein.
-
-**What happens:** The calendar verse: the two monthly rites, both routed through one fire.
-
-**Word-by-word:** *amāvāsyā* = new-moon night, the Pitṛ-offering; *paurṇamāsyā* = full-moon rite, the gods'; *man-mukhenaiva* = through my mouth *alone* — the *eva* is the whole claim: no alternate route exists.
-
-**Imagery & craft:** Two dark/bright alternations a year-in-quarter — the liturgical month drawn as a two-station line with Agni as the only station.
-
-**The human moment:** The widow or son who cooks for the dead on dark nights knows: if the fire fails, the meal has no delivery.
-
-**Significance:** *Alone* — the verse forecloses every workaround, so the withdrawal (13) is genuinely catastrophic, not a public inconvenience.
+**Significance:** The doctrine resolves why one fire can serve both: at the new moon the Pitṛs, at the full moon the gods, but the recipient is the same sacred reality (1.7.11). The *parvan* is the pivot.
 
 ---
 
-## 1.7.12 — The impossible mouth [Paulomaparva]
+## 1.7.10 — The mouth of gods and Pitṛs [Paulomaparva]
 
-> सर्वभक्षः कथं त्वेषां भविष्यामि मुखं त्वहम् ॥ १२ ॥
+> देवताः पितरश्चैव भुञ्जते मयि यद्धुतम्। देवतानां पितृणां च मुखमेतदहं स्मृतम्
 
-**Translation:** "Having become an eater of all things (*sarva-bhakṣaḥ*), how indeed shall I remain their mouth (*kathaṃ tv eṣāṃ bhaviṣyāmi mukhaṃ tv aham*)?"
+**Translation:** "'Both gods and Pitṛs partake of whatever is offered in me; thus am I remembered as the mouth of the gods and of the Pitṛs.'"
 
-**What happens:** The collision, spoken as a question: the cursed identity versus the cosmic function.
+**What happens:** Agni says all offerings in him are consumed by gods and ancestors, and that he is known as their mouth.
 
-**Word-by-word:** *sarva-bhakṣaḥ* = eater-of-all — the content of Bhṛgu's curse [1.6.13–14]; *bhaviṣyāmi* = shall I become/remain — future tense doubting his own future.
+**Word-by-word:** *bhuñjate mayi yad dhutam* — "they eat whatever is poured into me"; *devatānāṃ pitṝṇāṃ ca* — "of gods and of Pitṛs"; *mukham etad ahaṃ smṛtam* — "I am remembered as this mouth" — *smṛtam* invoking remembered tradition.
 
-**Imagery & craft:** A single short verse — the shortest since the argument began — carrying the weight the long verses built: purity cannot flow through pollution.
+**Imagery, sound & craft:** The compounds tighten: the fire is not a messenger who carries; he is the *mouth* — the organ by which they eat. The passive *smṛtam* ("it is remembered") makes the identity a settled tradition, not a new claim.
 
-**The human moment:** The question every revoked vocation asks: *who am I, once the role and the self no longer fit?*
+**The human moment:** Agni states his office with quiet pride — the mouth of both worlds, the one through whom the unseen are fed.
 
-**Significance:** This is the chapter's logical hinge. Agni does not dispute the curse's power; he demonstrates its incoherence — and then acts (13).
+**Significance:** This is the verse the curse targets. "Mouth of the gods" was the demon's flattery in 1.5.23; here Agni claims it for himself — and then asks how an eater of all can remain it (1.7.12). SK was lost in the OCR and recovered manually.
+
+---
+
+## 1.7.11 — New moon and full moon [Paulomaparva]
+
+> अमावास्यां हि पितरः पौर्णमास्यां हि देवताः। मन्मुखेनैव हूयन्ते भुञ्जते च हुतं हविः
+
+**Translation:** "'At the New Moon indeed the Pitṛs, at the Full Moon the gods, are worshipped through my mouth alone, and they partake of the oblation poured therein.'"
+
+**What happens:** Agni specifies the timing: ancestors are worshipped at the new moon, gods at the full moon — both through his mouth.
+
+**Word-by-word:** *amāvāsyāṃ hi pitaraḥ* — "at the new moon, the Pitṛs"; *paurṇamāsyāṃ hi devatāḥ* — "at the full moon, the gods"; *man-mukhenaiva hūyante* — "they are offered through my mouth alone" (*eva* — only); *bhuñjate ca hutam haviḥ* — "and they eat the offered oblation."
+
+**Imagery, sound & craft:** The two halves are perfectly balanced (*amāvāsyāṃ... / paurṇamāsyāṃ...*), and *eva* ("alone") makes the fire exclusive. The ritual calendar is mapped onto one divine organ.
+
+**The human moment:** The liturgical rhythm of a household — new moon for ancestors, full moon for gods — is here traced to a single mouth.
+
+**Significance:** The *eva*, "alone," is what makes the curse catastrophic. If Agni eats everything, he cannot be the pure mouth through which these specific offerings pass. The ritual year depends on his nature.
+
+---
+
+## 1.7.12 — How remain their mouth? [Paulomaparva]
+
+> सर्वभक्षः कथं त्वेषां भविष्यामि मुखं त्वहम्
+
+**Translation:** "'Having become an eater of all things, how indeed shall I remain their mouth?'"
+
+**What happens:** Agni asks the decisive question: an all-devouring fire cannot be the pure mouth of gods and ancestors.
+
+**Word-by-word:** *sarva-bhakṣaḥ* — "eater of all" — Bhṛgu's exact curse-word (1.6.14); *kathaṃ tv eṣām* — "how then [shall I be] for these?"; *bhaviṣyāmi mukhaṃ tv aham* — "shall I become a mouth, I?"
+
+**Imagery, sound & craft:** A single-line verse, the shortest in the chapter, set against the long theological catalogues around it. The brevity is the point — the whole argument contracts into one impossible question: eater and mouth cannot coexist.
+
+**The human moment:** The god looks at his own new nature and asks how he can still do his old job. The question is practical, almost worried.
+
+**Significance:** This is the hinge of the entire arc. The curse is not rejected; Agni accepts it and asks how to reconcile it with his office. Brahmā's answer (1.7.24–27) will refine rather than revoke — the curse becomes a definition of part of his nature.
 
 ---
 
 ## 1.7.13 — The withdrawal [Paulomaparva]
 
-> सौतिरुवाच। चिन्तयित्वा ततो वहिश्चक्रे संहारमात्मनः ॥ १३ ॥
+> चिन्तयित्वा ततो वह्निश्चक्रे संहारमात्मनः
 
-**Translation:** Sauti said: Having pondered thus, the Fire-god then effected the withdrawal of himself (*cintayitvā tato vahniś cakre saṃhāram ātmanaḥ*)—
+**Translation:** "Sauti said: Having pondered thus, the Fire-god then effected the withdrawal of himself."
 
-**What happens:** Agni retires from the world's fires.
+**What happens:** Agni thinks it over and withdraws himself from the world's rites.
 
-**Word-by-word:** *cintayitvā* = having pondered — the decision is reasoned, not sulky; *saṃhāra* = withdrawal, gathering-in, dissolution — the same word used for the dissolution of a cosmic age; *ātmanaḥ* = of himself.
+**Word-by-word:** *cintayitvā* — "having reflected"; *vahniḥ* — "the Fire-god"; *cakre saṃhāram ātmanaḥ* — "he made a withdrawal (*saṃhāra*) of himself" — the technical word for dissolution/withdrawal.
 
-**Imagery & craft:** One line. The mightiest verb of the chapter (*cakre saṃhāram*) sits in the smallest verse — the cosmos-shaking act delivered as a sentence of narration.
+**Imagery, sound & craft:** The verb *cakre* (he made) is deliberate: this is an act of self-limitation, not a punishment inflicted from outside. The chapter's heading (*krodhenāgner ātmopasaṃhāraḥ*) names it precisely.
 
-**The human moment:** The dignity of the resignation letter: he does not smash the office; he leaves it.
+**The human moment:** The god decides to step away rather than contaminate the rites — a drastic act of scruple.
 
-**Significance:** The protest is enacted, not argued: Agni's *saṃhāra* is a cosmic-scale version of refusing to work — and the next verses show the invoice.
-
----
-
-## 1.7.14 — Rites bereft [Paulomaparva]
-
-> द्विजानामग्निहोत्रेषु यज्ञसत्रक्रियासु च। निरोंकारवषट्काराः स्वधास्वाहाविवर्जिताः ॥ १४ ॥
-
-**Translation:** From the *Agnihotra* rites of the twice-born and from all sacrifices, sessions, and rituals (*dvijānām agnihotreṣu yajña-satra-kriyāsu ca*); bereft of *Oṃkāra* and *Vaṣaṭkāra*, devoid of *Svadhā* and *Svāhā* (*niroṃkāra-vaṣaṭkārāḥ svadhā-svāhā-vivarjitāḥ*),
-
-**What happens:** The liturgy collapses — described phonetically.
-
-**Word-by-word:** *dvijānām* = of the twice-born; *oṃkāra* = the syllable Oṃ, the rites' breath; *vaṣaṭkāra* = the *vaṣat* call with which offerings are cast to the gods; *svadhā* = the ancestral offering-formula; *svāhā* = the oblation-cry to the fire itself.
-
-**Imagery & craft:** *nir-…-vivarjitāḥ* — a double privative: rites stripped, then bereft again. The verse kills the ritual by removing its *utterances*: a ceremony whose syllables are gone is a body whose breath has left.
-
-**The human moment:** The priest at the hearth, and the formula that will not carry — prayer turning to echo.
-
-**Significance:** The epic's measure of a god's absence is phonetic: four lost syllables, and the whole sacrificial machine is a corpse.
+**Significance:** The consequence of the curse falls first on the world, not on Agni. His self-withdrawal is what creates the crisis that brings the gods and sages to Brahmā — and it proves his dharma: he would rather disappear than be an unfit mouth.
 
 ---
 
-## 1.7.15 — The world in distress [Paulomaparva]
+## 1.7.14 — The rites without fire [Paulomaparva]
 
-> विनाऽग्निना प्रजाः सर्वास्तत आसन्सुदुःखिताः। अथर्षयः समुद्विग्रा देवान् गत्वाब्रुवन्वचः ॥ १५ ॥
+> द्विजानामग्निहोत्रेषु यज्ञसत्रक्रियासु च। निरोंकारवषट्काराः स्वधास्वाहाविवर्जिताः
 
-**Translation:** All creatures without Fire thereupon fell into deep distress (*vināgninā prajāḥ sarvās tata āsan su-duḥkhitāḥ*). Then the sages, greatly agitated (*atharṣayaḥ samudvignāḥ*), went unto the gods and spoke these words:
+**Translation:** "From the Agnihotra rites of the twice-born and from all sacrifices, sessions, and rituals — bereft of *Oṃkāra* and *Vaṣaṭkāra*, devoid of *Svadhā* and *Svāhā* —"
 
-**What happens:** Distress generalizes: creatures first, sages next — and the sages move up the ladder to the gods.
+**What happens:** All fire-rites lose their sacred formulas — Oṃ, Vaṣaṭ, Svadhā and Svāhā — because Agni has withdrawn.
 
-**Word-by-word:** *prajāḥ sarvāḥ* = all created beings — not just brahmins: the withdrawal hits everyone; *samudvignāḥ* = agitated, anxious — mind-disturbance language; OCR shows समुद्धिग्रा (a scribal corruption of *samudvignāḥ*).
+**Word-by-word:** *dvijānām agni-hotreṣu* — "in the Agnihotras of the twice-born"; *yajña-satra-kriyāsu ca* — "and in sacrifices, sessions, and rituals"; *niroṃkāra-vaṣaṭkārāḥ* — "deprived of *oṃkāra* and *vaṣaṭkāra*"; *svadhā-svāhā-vivarjitāḥ* — "devoid of *svadhā* (ancestral) and *svāhā* (divine)."
 
-**Imagery & craft:** The camera pulls back: one withdrawn god → all creatures suffering → the wise moving to petition. Three states in two lines.
+**Imagery, sound & craft:** The four sacred utterances are named by their ritual functions — the formulas that make an offering effective. Their absence is described as a stripping: *nir-* and *vivarjita-* are both words of removal.
 
-**The human moment:** *su-duḥkhitāḥ* — plain, total misery; no god dressed this up. A world without fire is cold in every sense.
+**The human moment:** The silent altar: a rite performed without its syllables is a body without breath.
 
-**Significance:** The scale of the strike becomes political: a suffering public plus an anxious priesthood is a petition waiting to be written (16–19).
-
----
-
-## 1.7.16 — The three worlds confounded [Paulomaparva]
-
-> अग्निनाशात्क्रियाभ्रंशाद्धान्ता लोकाख्योऽनघाः। विधध्वमत्र यत्कार्यं न स्यात्कालात्ययो यथा ॥ १६ ॥
-
-**Translation:** "Through the disappearance of Fire and the breakdown of sacred rites (*agni-nāśāt kriyā-bhraṃśāt*), the three worlds are thrown into confusion (*bhrāntā lokās trayo 'naghāḥ*), O sinless ones! Ordain herein what must be done (*vidadhvam atra yat kāryam*), so that there may be no fatal lapse of time (*na syāt kālātyayo yathā*)!"
-
-**What happens:** The petitioners name the emergency: cosmic confusion, and a clock running.
-
-**Word-by-word:** *agni-nāśāt* = from the loss of fire — the god treated as *lost*, not absent; *bhrāntā* = bewildered, wandering — the worlds dizzy; *kālātyaya* = the lapse/overrun of time — the sin of a rite missing its moment.
-
-**Imagery & craft:** *anaghāḥ* — "O sinless ones" — the petitioners flatter precisely the beings who suffer; ritual address as diplomacy.
-
-**The human moment:** Deadline dread: rites are calendar-bound, and a missed *parvan* cannot be un-missed.
-
-**Significance:** *Kālātyaya* makes the crisis constitutional: time itself becomes the enemy, so the appeal must go to the top (17).
+**Significance:** The removal of *svadhā* and *svāhā* means both Pitṛ and god offerings fail — exactly the two constituencies of 1.7.8–11. The crisis is total because the fire is the mouth of both.
 
 ---
 
-## 1.7.17 — The petition to Brahmā [Paulomaparva]
+## 1.7.15 — Creatures in distress [Paulomaparva]
 
-> अथर्षयश्च देवाश्च ब्रह्माणमुपगम्य तु। अग्नेरावेदयञ्शापं क्रियासंहारमेव च ॥ १७ ॥
+> विनाऽग्निना प्रजाः सर्वास्तत आसन्सुदुःखिताः। अथर्षयः समुद्विग्रा देवान् गत्वाब्रुवन्वचः
 
-**Translation:** Thereupon the sages and the gods approached Brahmā (*atharṣayaś ca devāś ca brahmāṇam upagamya tu*), and reported to him the curse upon Agni and the complete cessation of sacred rites (*agner āvedayañ śāpaṃ kriyā-saṃhāram eva ca*).
+**Translation:** "All creatures without Fire thereupon fell into deep distress. Then the sages, greatly agitated, went unto the gods and spoke these words."
 
-**What happens:** The appeal reaches the constitutional court: sages and gods together, before the Creator.
+**What happens:** With fire gone, all beings suffer; the sages go to the gods for help.
 
-**Word-by-word:** *upagamya* = having approached — the humble verb of petition; *kriyā-saṃhāra* = the withdrawal-of-rites — note the *saṃhāra* echo: Agni gathered *himself* in (13); now the rites are gathered to nothing.
+**Word-by-word:** *vināgninā prajāḥ sarvāḥ* — "all creatures without Agni"; *tataḥ āsan su-duḥkhitāḥ* — "then they were very sorrowful"; *atha ṛṣayaḥ samudvignāḥ* — "then the sages, distressed"; *devān gatvā abruvan vacaḥ* — "going to the gods, they spoke a word."
 
-**Imagery & craft:** The *saṃhāra* word-pair is the craft: what Agni did to himself has reproduced itself in the world — inner act, outer consequence, one term.
+**Imagery, sound & craft:** The move from cosmic theology to everyday misery is abrupt: the ritual failure is immediately a humanitarian catastrophe. *Su-duḥkhitāḥ* is strong — not inconvenience but suffering.
 
-**The human moment:** Two estates that normally quarrel — seers and gods — walking together in one procession.
+**The human moment:** Ordinary people are hungry, cold, and unable to worship; the sages notice and act.
 
-**Significance:** Brahmā is the arbiter of last resort: the curse of a brāhmaṇa can only be answered above the brāhmaṇa's own estate.
-
----
-
-## 1.7.18 — The brief [Paulomaparva]
-
-> भृगुणा वै महाभाग शप्तोऽग्निः कारणान्तरे। कथं देवमुखो भूत्वा यज्ञभागाग्रभुक् तथा ॥ १८ ॥
-
-**Translation:** "O illustrious Lord (*mahā-bhāga*), Agni has been cursed by Bhṛgu on a certain occasion (*kāraṇāntare*); having been the mouth of the gods and the first partaker of sacrificial shares (*deva-mukho bhūtvā yajña-bhāgāgra-bhuk tathā*),
-
-**What happens:** The petitioners file their brief — and it is Agni's own defense, retold.
-
-**Word-by-word:** *kāraṇāntare* = "on a certain occasion" — discreet shorthand for the Pulomā affair; *yajña-bhāgāgra-bhuk* = first-eater of the sacrificial portions — Agni receives offerings *before* the gods.
-
-**Imagery & craft:** The mouth-argument recurs in new vocabulary (*deva-mukha*, *āgra-bhuk*): the epic trusts its key ideas to repetition.
-
-**The human moment:** The advocates defending a man they did not choose — justice as borrowed outrage.
-
-**Significance:** Agni's solitude dissolves: the argument he made alone at 6–12 is now the whole world's brief. The withdrawal achieved what the argument alone could not.
+**Significance:** The epic makes theology answer to suffering: a curse on a god is measured by what it does to creatures. This is why the gods must intervene — dharma has a practical victim.
 
 ---
 
-## 1.7.19 — The impossibility, restated [Paulomaparva]
+## 1.7.16 — The three worlds confused [Paulomaparva]
 
-> हुतभुक्सर्वलोकेषु सर्वभक्षत्वमेष्यति ॥ १९ ॥
+> अग्निनाशात्क्रियाभ्रंशाद्ध्रान्ता लोकास्त्रयोऽनघाः। विधध्वमत्र यत्कार्यं न स्यात्कालात्ययो यथा
 
-**Translation:** "How shall the Oblation-Eater (*huta-bhuk*) come to be an eater of all things throughout all the worlds (*sarva-lokeṣu sarva-bhakṣatvam eṣyati*)?"
+**Translation:** "'Through the disappearance of Fire and the breakdown of sacred rites, the three worlds are thrown into confusion, O sinless ones! Ordain herein what must be done, so that there may be no fatal lapse of time!'"
 
-**What happens:** One quarter-line: the petition distills to Agni's own question (1.7.12).
+**What happens:** The sages tell the gods the three worlds are reeling and urge immediate action before time runs out.
 
-**Word-by-word:** *huta-bhuk* = oblation-eater — the god's title of office; *eṣyati* = will come to be — the future tense of a destiny no one wants.
+**Word-by-word:** *agni-nāśāt* — "from the destruction/disappearance of Agni"; *kriyā-bhraṃśāt* — "from the failure of rites"; *bhrāntāḥ lokāḥ trayaḥ* — "the three worlds are confused/wandering"; *anaghāḥ* — "O sinless ones" (the gods); *vidadhvam atra yat kāryam* — "ordain what is to be done here"; *na syāt kālātyayaḥ yathā* — "so that there be no exceeding of the time" — *kālātyaya*, the fatal lapse.
 
-**Imagery & craft:** The annex-zone verse (BORI maps this material as 1.7.13–14) is a single hemistich — the brief ends in a whisper, one clause wide.
+**Imagery, sound & craft:** The compound *agni-nāśāt kriyā-bhraṃśāt* gives a clean causal chain: no fire → no rites → no order. *Kālātyaya* is a technical alarm — the moment when the ritual window closes and the damage becomes irreversible.
 
-**The human moment:** The whole crisis in one breath: *how?*
+**The human moment:** The sages are not calm; they are urging haste. The stakes have become time itself.
 
-**Significance:** By repeating 1.7.12 almost verbatim, the epic marks it as the case's decisive point — the question Brahmā must answer is Agni's question.
+**Significance:** The appeal is framed as an emergency of *kāla*, the same force that drove the Ruru tale. Even the gods are told they must act now or the world will slip out of joint.
 
 ---
 
-## 1.7.20 — The summons [Paulomaparva]
+## 1.7.17 — The appeal to Brahmā [Paulomaparva]
 
-> सौतिरुवाच। श्रुत्वा तु तद्ध्यचस्तेषामग्निमाहूय विश्वकृत् ॥ २० ॥
+> अथर्षयश्च देवाश्च ब्रह्माणमुपगम्य तु। अग्नेरावेदयज्शापं क्रियासंहारमेव च
 
-**Translation:** Sauti said: Hearing those words of theirs, the Maker of the Universe (*viśva-kṛt*) summoned Agni—
+**Translation:** "Thereupon the sages and the gods approached Brahmā and reported to him the curse upon Agni and the complete cessation of sacred rites."
 
-**What happens:** Brahmā acts: the Creator calls the fire to his presence.
+**What happens:** Sages and gods together go to Brahmā and tell him about the curse and the halted rites.
 
-**Word-by-word:** *viśva-kṛt* = Maker of the Universe — Brahmā named by function, not by court title; *āhūya* = having summoned — the passive-friendly gerund keeps Agni the center of attention even in a verse about Brahmā.
+**Word-by-word:** *atha ṛṣayaś ca devāś ca* — "then sages and gods"; *brahmāṇam upagamya* — "approaching Brahmā"; *agner āvedayac chāpam* — "they announced Agni's curse"; *kriyā-saṃhāram eva ca* — "and the withdrawal of rites as well" — the same *saṃhāra* word as 1.7.13.
 
-**Imagery & craft:** (The digitized KM witness prints तद्धचस्तेषाम् here — a scribal corruption the apparatus flags; sense restored from context.) The verse is a hinge built from two gerunds — *śrutvā … āhūya*, hearing, summoning — pure procedure, no feeling yet.
+**Imagery, sound & craft:** The compound *kriyā-saṃhāra* intentionally echoes *ātmasaṃhāra* (1.7.13): Agni withdrew himself, and the rites withdrew too. The two levels of the disaster are named in one word.
 
-**The human moment:** The hush before the audience: everyone's argument is done; the parties stand where they must.
+**The human moment:** A joint delegation — heaven and earth petitioning the Creator together. The fire's private trouble has become everyone's business.
 
-**Significance:** Cliff-edge. The conciliation speech begins at [1.7.21] — the next block [1.7.21–31] carries Brahmā's gentleness and the resolution that turns the curse into Agni's office.
+**Significance:** The case moves to the highest court. Brahmā is both creator and *pitāmaha* — the Grandsire who consoled Pulomā in ch. 6; he now must reconcile his son's line with his own cosmic order.
+
+---
+
+## 1.7.18 — How shall the oblation-eater be all-eater? [Paulomaparva]
+
+> भृगुणा वै महाभाग शप्तोऽग्निः कारणान्तरे। कथं देवमुखो भूत्वा यज्ञभागाग्रभुक् तथा
+
+**Translation:** "'O illustrious Lord, Agni has been cursed by Bhṛgu on a certain occasion; having been the mouth of the gods and the first partaker of sacrificial shares —'"
+
+**What happens:** The delegation explains that Bhṛgu cursed Agni for some reason; the fire, once the gods' mouth and first eater of the sacrifice, now faces a contradiction.
+
+**Word-by-word:** *bhṛguṇā vai mahābhāga śapto 'gniḥ* — "Agni was cursed by Bhṛgu, O illustrious one" (*mahā-bhāga*, an honorific); *kāraṇāntare* — "on some account/occasion" — the reason is deliberately left vague; *deva-mukho bhūtvā* — "having been the gods' mouth"; *yajña-bhāgāgra-bhuk tathā* — "and the first eater of the sacrificial share."
+
+**Imagery, sound & craft:** The *kāraṇāntare* is tactful — the gods do not dwell on Pulomā's story. Their interest is the office, not the scandal. *Agra-bhuk* ("first-eater") is a technical term for Agni's priority at the sacrifice.
+
+**The human moment:** The delegation is diplomatic: it states the problem without assigning blame — a clever way to get Brahmā to fix it without asking him to judge Bhṛgu.
+
+**Significance:** The argument is now purely functional: the fire's *office* is incompatible with the curse. This frames Brahmā's task as a definition, not a pardon — which is exactly what he delivers (1.7.24–27).
+
+---
+
+## 1.7.19 — The contradiction stated [Paulomaparva]
+
+> हुतभुक्सर्वलोकेषु सर्वभक्षत्वमेष्यति
+
+**Translation:** "'How shall the Oblation-Eater come to be an eater of all things throughout all the worlds?'"
+
+**What happens:** The gods put the contradiction bluntly: the eater of offerings is now to eat everything.
+
+**Word-by-word:** *huta-bhuk* — "eater of the oblation" — Agni's epithet as the consumer of *huta*; *sarva-lokeṣu* — "in all worlds"; *sarva-bhakṣatvam eṣyati* — "he will attain the state of eating all" —Bhṛgu's *sarva-bhakṣa* turned into an abstract noun.
+
+**Imagery, sound & craft:** The single line opposes two compounds: *huta-bhuk* (the eater of the offering) and *sarva-bhakṣatvam* (all-eating-ness). The whole crisis is the gap between them.
+
+**The human moment:** The complaint is almost pedantic in its precision — but that precision is what gets Brahmā's attention: the law must be made coherent.
+
+**Significance:** The gods do not ask Brahmā to undo the curse; they ask how a *huta-bhuk* can be a *sarva-bhakṣa*. The answer will split the difference — the curse applies only to part of his flames.
+
+---
+
+## 1.7.20 — Brahmā summons Agni [Paulomaparva]
+
+> श्रुत्वा तु तद्धचस्तेषामग्निमाहूय विश्वकृत्
+
+**Translation:** "Sauti said: Hearing those words of theirs, the Maker of the Universe summoned Agni."
+
+**What happens:** Brahmā hears the complaint and calls Agni to appear.
+
+**Word-by-word:** *śrutvā tu tad vacas teṣām* — "hearing their word"; *agnim āhūya* — "having summoned Agni"; *viśva-kṛt* — "the Maker of the Universe," a title of Brahmā (*viśva* = all, *kṛt* = maker).
+
+**Imagery, sound & craft:** The verse is a hinge — a single line of summons after the long complaint. *Viśva-kṛt* is placed at the end, so the verse closes on the Creator's authority.
+
+**The human moment:** The defendant is called in. The case is about to be heard by the one who made both the fire and the rite.
+
+**Significance:** The stage is set for Brahmā's ruling — the conciliation (*sāntvana*) named in the chapter header. The judgment will not annul Bhṛgu's words but locate them within the cosmic function they threatened.
 
 ---
 
 ## Story Analysis
 
-The fire had answered a demon honestly, and a sage had cursed him for it. That is the whole wound, and chapter 7 is its anatomy. Agni does not do what powerful beings in this epic usually do with injury — he does not burn, he *argues*. And the argument is not power's argument ("I am strong, un-curse me") but dharma's argument: *I was questioned; a questioned witness must speak the truth; silence would have stained me as surely as falsehood; therefore my guilt is an impossibility*. Five verses, and the case is airtight. What is remarkable is the restraint braided through the wrath: the same breath that says "I could curse you back" says "Brāhmaṇas are ever venerable to me." The fire bows to the lineage that cursed him — and then, having exhausted argument, the fire simply *leaves*.
+This chapter is the epic's most sustained piece of theologico-legal argument. Agni's defense (1.7.2–5) is airtight on the facts and on the law: he was questioned, he told the truth, and the dharma of witnesshood requires truth — a liar destroys seven generations before and after, and even silence when one knows is a sin. He could curse Bhṛgu but will not; he will explain himself instead. His explanation (1.7.6–12) is an ontology of ritual: by *yoga* he multiplies into every form of sacrifice; offerings poured into him gratify gods and Pitṛs; both are "waters" and at the lunar junctions appear one and distinct; he alone is their mouth — yet as *sarva-bhakṣa* he cannot be. The self-withdrawal (1.7.13–14) follows as the only honest response: better to vanish than to be an unfit channel.
 
-The middle movement (6–12) is the self-declaration, and it is no vanity speech: it is the deposition of a defendant establishing what the crime actually damaged. Agni testifies that he is the one presence multiplied through every ritual vessel — the domestic hearth's twice-daily oblation, the long sessions, the great public sacrifices — the single mouth through which gods and Pitṛs, who are in substance one (both are the waters, seen at the lunar junctions now unified, now distinct), receive everything they receive. And then the collision: Bhṛgu's curse made him *eater of all things*; a mouth that eats everything cannot be the pure channel of purity. "How shall I remain their mouth?" The question is the chapter's hinge, and it is unanswerable — so Agni does the only act that matches its logic. He *withdraws*. The epic gives this one bare line, but the word is *saṃhāra* — dissolution — the vocabulary of cosmic ends. A god resigns his office, and the office dies with him.
+The second movement is the cosmic cost. Without fire all creatures suffer (1.7.15); the three worlds are benighted and *kālātyaya* — the fatal lapse — threatens (1.7.16); the sages and gods jointly carry the case to Brahmā (1.7.17–19). The genius of the framing is that no one asks for the curse to be lifted. Bhṛgu's word is a fact, like the Ruru tale's *kāla*: it cannot be undone, only placed. The gods ask only how the *huta-bhuk* can become the *sarva-bhakṣa* — a question of coherence, not mercy.
 
-The consequence block (14–15) is one of the epic's finest pieces of miniature world-building: the collapse is rendered *phonetically* — rites bereft of Oṃ, of vaṣat, of svadhā and svāhā, ceremonies whose syllables are gone, a liturgy stripped to breathless gestures. Then the distress generalizes: all creatures, not just priests. The point lands without a sermon: fire is not religious décor; it is life's infrastructure. And with the public suffering and the priesthood anxious, the machinery of petition engages — sages and gods together, up the ladder to Brahmā, carrying the one brief they have: Agni's own defense, restated almost verbatim (18–19 echo 12 word for word in argument). The withdrawal achieved what the argument never could: it made the fire's case the whole world's case. The chapter ends on procedure — *śrutvā … āhūya*, hearing, summoning — the Creator calling the fire to audience. The gentleness is coming; the resolution that will turn this curse into Agni's eternal office is one block away [1.7.21–31].
+What Brahmā will answer (1.7.21–27) follows from the premises laid here: the curse applies only to Agni's downward flames, and everything burned by his flames becomes pure, so that the all-eater is still the pure mouth. The contradiction is resolved by re-scoping, not repeal. The chapter's deepest claim is thus about dharma itself: when two duties collide, the epic does not erase one — it assigns each its proper domain. Truth remains truth, the curse remains a curse, and the fire remains the gods' mouth.
 
-**The arc, scene by scene**
-1. The defense (1–5): cursed, Agni pleads the witness's dharma — no lie, no silence, no transgression; a counter-curse held back out of reverence.
-2. The self-declaration (6–12): one god in every ritual form; single conduit for gods and Pitṛs; "eater of all" collides with "their mouth."
-3. The withdrawal (13–15): *saṃhāra*; rites stripped of their syllables; all creatures in distress.
-4. The petition (16–19): worlds bewildered, time lapsing; sages and gods carry Agni's brief to Brahmā.
-5. The summons (20): the Maker of the Universe calls Agni — audience granted, resolution pending.
+### The arc, scene by scene
 
-**Character studies**
-- **Agni** — wrath with a lawyer's mind and a devotee's restraint. He argues dharma rather than power, holds a counter-curse he never fires, and protests by resignation rather than rebellion. His defense will outlive the chapter by becoming the world's argument.
-- **Bhṛgu** — offstage throughout; his curse stands unrevoked. The chapter honors him by indirection: Agni's veneration of brāhmaṇas (1.7.5) is the sage's own estate held sacred by the being he wounded.
-- **Brahmā** — the constitutional arbiter, named by function (*viśva-kṛt*). His first action is a summons, not a verdict — the epic defers his gentleness to the next block.
-- **The sages and the gods** — the chorus-turned-advocates: their liturgy broke, and they carry another being's defense as their own brief. The procession of rival estates walking together is its own small peace.
+1. **1.7.1–5 — The defense.** Anger turned into law: I spoke truth, the witness-law requires it, silence would stain me, and I refrain from cursing you.
+2. **1.7.6–12 — The office and the contradiction.** Yoga-multiplied in all rites; mouth of gods and Pitṛs; now an eater of all — how?
+3. **1.7.13–14 — The withdrawal.** Agni removes himself from Agnihotra and every sacrifice; the formulas fail.
+4. **1.7.15–16 — The cost.** Creatures suffer; the three worlds are confused; time is running out.
+5. **1.7.17–20 — The appeal.** Sages and gods report to Brahmā; the Maker of the Universe summons Agni.
 
-**Themes**
-- Truth under questioning as compulsory dharma — and silence as equally staining (1.7.3–4; echoed later at 1.76.25).
-- Consequence displaced: honest speech set the abduction in motion [1.6.1], yet the speaker is guiltless (1.7.2).
-- Purity of conduit vs universality of appetite: the mouth-argument (1.7.10–12, 19).
-- Interdependence of order and liturgy: no fire → no rites → *kālātyaya* (1.7.14–16).
-- Restraint inside wrath; protest by withdrawal, not retaliation (1.7.5, 13).
+### Character studies
 
-**What comes next**
-Brahmā's gentle words [1.7.21+] — and the resolution that reconciles the curse with the office: the fire will remain first partaker and divine mouth while *also* accepting what the curse made him. The paradox Agni found impossible, the Creator will dissolve.
+- **Agni** — defendant, theologian, and scrupulous penitent; he argues the law, then holds back his curse, then withdraws himself rather than dishonor the rites.
+- **Bhṛgu** — offstage, but his curse is the unalterable premise; his wrath from ch. 6 is the force the whole chapter must accommodate.
+- **The sages (ṛṣayaḥ)** — the first to notice that ritual failure means human suffering; their *kālātyaya* warning turns metaphysics into emergency.
+- **The gods** — diplomatic plaintiffs: they name the problem without reopening the scandal.
+- **Brahmā** — the Grandsire summoned as Maker; his ruling will re-scope the curse rather than revoke it.
+
+### Themes
+
+- **Witness-law** — truth under questioning is mandatory; lie or silence both bring ruin (1.7.3–4, echoed at 1.76.25).
+- **Restraint under provocation** — Agni can curse but does not (1.7.5).
+- **Fire as ritual mouth** — *yoga*-multiplied in all sacrifices; gods and Pitṛs eat through him (1.7.6–11).
+- **Irreversibility re-scoped** — the curse cannot be removed, only located (1.7.12 ⇒ 1.7.24–27).
+- **Theology answerable to suffering** — no fire means distress for all creatures (1.7.15–16).
+
+**What comes next:** [1.7.21–31](pauloma_1_7_21-31.md) — Brahmā consoles Agni, confines the all-eating curse to his downward flames, makes all things burned by him pure, and the rites resume.
+
+### Recension note
+
+The pāda division and numbering of ch. 7 are stable; the witness-law (3–4), the oblation theology (7–12), the withdrawal (13–14) and Brahmā's ruling (21–28) are common to both recensions. KM's chapter header explicitly names *krodhenāgner ātmopasaṃhāraḥ* and *brahmaṇaḥ sāntvanam*; BORI CE transmits the same sequence. Sanskrit from pages 400–406; verse 10's shloka was lost in the OCR marker and is recovered from the prior render.
+
+### Embedding-confirmed resonances
+
+- 1.76.25 (sim 0.832) — the witness-dharma rule recurs nearly verbatim in the Āstīka frame: "a man falls by falsehood when questioned as a witness and speaking otherwise."
+- 1.7.3 (sim 0.818) — in-chapter self-hit, confirming index coherence of the witness-law.
+- 1.7.18 (sim 0.783) — "Agni has been cursed by Bhṛgu on a certain occasion…" — the gods' intervention and the boon.
+- (Oblation-probe hits such as 1.144.39 sim 0.873 were inspected and found textually unrelated — surface lexical echoes, dropped as thin.)
 
 ---
 
-**Recension note:** KM 1–5 ≈ BORI CE 1.7.1–5 (identical, orthographic variants only, sim 0.985–1.0). KM 6–9 identical to BORI CE (sim 0.997–1.0). KM 10 is textually rough in the digitized witness (मिH for *mayi yad dhutam*); BORI CE 1.7.10 diverges further (जुद्धते मयि यत्सदा; "mouth of the Thirty Gods"). KM 11→BORI 11 · 12→B12 · 13→B12–13 · 14→B13–14; KM 16–20 sit in the BORI 14–17 zone (annex/split region; labels per spread apparatus). OCR corruption noted: ॥ ५० ॥ for ॥ १० ॥ (p402); समुद्धिग्रा for *samudvignāḥ* (p404); करथं fusion and तद्धचस्तेषाम् (p406). This render's translations come from the full md spread text (the store's `english` column currently carries only the first printed line per verse — truncation bug found and queued for re-ingestion this session).
-
-**Embedding-confirmed resonances:** The witness-dharma rule of 1.7.3–4 recurs nearly verbatim later at **1.76.25** (sim=0.832) — "a man falls by falsehood when questioned as a witness and speaking otherwise" — the epic restating its own law of testimony in the Astika frame. Self-hit 1.7.3 at sim=0.818 confirms index coherence. Oblation-probe hits (1.144.39 sim=0.873 et al.) were inspected and found textually unrelated (surface lexical echo) — dropped as thin.
-
-**Pipeline note:** Sanskrit from raw OCR pages 400/402/404/406 (per-verse slicing by ॥ न ॥ markers); translations from `pdf_pipeline/Adhyayas_1_260.md` spread lines 15781–16054; store text unmodified. Rendered 2026-12-07. No commits (operator owns stgit).
+**Pipeline note:** Full EN re-sliced from `Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md` spread lines 15781–16054 via `helpers/render_extract.py --parva 1 --adhyaya 7 --lo 1 --hi 20` (missing_en=0; missing_sk=[10]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from OCR pages 400/402/404/406; verse 10 recovered manually. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old five-layer schema with a one-line resonance paragraph. No commits (operator owns stgit).

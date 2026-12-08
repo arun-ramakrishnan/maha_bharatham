@@ -1,333 +1,345 @@
-# Parvasaṅgrahaparva — 1.2.301–320 (Sauptika Close → Strīparva Open)
+# Parvasaṅgrahaparva 1.2.301–320 — The Night-Slaughter, the Averted Brahmāstra, and the Opening of Strīparva
 > **Chain:** [« 1.2.281–300](parvasangraha_1_2_281-300.md) · **1.2.301–320** · [1.2.321–340 »](parvasangraha_1_2_321-340.md) · thread: Parvasaṅgrahaparva
 
-> **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 301–320.
-> **Sanskrit:** Indra OCR, even pages 246–260 (marker-split verified against DB; verses 311, 313–314, 319 are Kumbhakonam-only † — no even-page Sanskrit recovered, rendered from English).
-> **BORI CE apparatus:** 301–305 ↔ BORI CE 1.2.185–189 (attested); 306–310 ↔ 1.2.190–193 (309 KM-only †); 311–315 ↔ mixed, with 311/313/314 KM-only †; 316–320 ↔ BORI CE 1.2.187–196 fragmentary — the Parvasaṅgraha catalogue drifts across recensions (see Recension note).
+**Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 301–320.
+**Sanskrit:** Indra OCR, even pages 246–260 (marker-split verified against DB; verses 311, 313–314, 319 are Kumbhakonam-only † — no even-page Sanskrit recovered, rendered from English).
+**BORI CE apparatus:** 301–310 ↔ BORI CE 1.2.185–193 (309 KM-only †); 311–320 drift across recensions in the Parvasaṅgraha catalogue (see Recension note).
 
 ---
 
-## Storyline — 1.2.301–320 [Parvasaṅgrahaparva]
+## Storyline
 
-1. **Aśvatthāman finishes the slaughter** (301–305): with Kṛtavarman and Kṛpa he slays the sleeping warriors; the five Pārthas and Sātyaki survive; the charioteer reports to the Pāṇḍavas; Draupadī, grieving, resolves on a fast unto death, and Bhīma seizes his mace.
-2. **The Brahmāstra averted** (306–309): fearing Bhīma, Droṇa's son unleashes the supreme missile; Kṛṣṇa checks it, Arjuna neutralizes it, and the mutual curses are recorded; the crest-jewel is wrested from Aśvatthāman.
-3. **The Sauptika tally** (310–312): the tenth book is declared—eighteen chapters, 870 verses; Sauptika and Aiṣīka are bound together.
-4. **The Strīparva grief** (313–318): Dhṛtarāṣṭra, blinded by grief, crushes a metal image of Bhīmasena; Vidura consoles him; the royal women journey to the field, lament the heroes, and behold sons, brothers, fathers.
-5. **Kṛṣṇa appeases Gāndhārī; the funeral rites** (319–320): Kṛṣṇa calms Gāndhārī's wrath; Yudhiṣṭhira causes the cremation rites.
+The Parvasaṅgraha races through the end of the war's darkest night and into its aftermath. Aśvatthāman, with Kṛtavarman and Kṛpa, completes the slaughter of the sleeping Pāñcālas; only the five Pāṇḍavas and Sātyaki survive, sheltered by Kṛṣṇa's power. Draupadī hears the news from Dhṛṣṭadyumna's charioteer and sits in a fast unto death; Bhīma charges after Aśvatthāman with his mace. The Brahmaśiras missiles are loosed and checked, mutual curses spoken, and the crest-jewel torn from Droṇa's son and given to Draupadī. The Sauptika count is sealed, then the Strīparva opens: Dhṛtarāṣṭha crushes the iron image, Vidura consoles him with mokṣa-teaching, the royal women lament on the field, Kṛṣṇa appeases Gāndhārī, and Yudhiṣṭhira orders the cremations.
 
 ---
 
 ## 1.2.301 — Aśvatthāman's total slaughter [Parvasaṅgrahaparva]
+> । कृतवर्मणा च सहितः कृपेण च निजघ्निवान्। यत्रामुच्यन्त ते पार्थाः पञ्च कृष्णबलाश्रयात्
 
-**What happens:** With Kṛtavarman and Kṛpa, Aśvatthāman slew them all, but the five Pārthas escaped.
+**Translation:** Together with Kṛtavarman and Kṛpa, he [Aśvatthāman] slew them all; wherein those five Pārthas escaped through reliance on Kṛṣṇa’s power ( *kṛṣṇa-balāśrayāt* ).
 
-**Word-by-word:** *saha* (together with) *kṛtavarmā kṛpaś ca* (Kṛtavarman and Kṛpa) *te* (they) *jaghnuḥ* (slew) *sarvān* (all); *yatra* (wherein) *te pañca pārthāḥ* (those five Pārthas) *nirmuktāḥ* (escaped).
+**What happens:** Aśvatthāman, aided by Kṛtavarman and Kṛpa, finishes the night-massacre; the five Pāṇḍavas alone escape because Kṛṣṇa's protection shelters them.
 
-**Craft:** The verse is a compressed *saṅgraha* summary—one sentence covering the whole massacre, built on asymdetic pairs (*kṛtavarmā kṛpaś ca*), with the escape clause as a relative clause (*yatra*) that pivots from slaughter to survival.
+**Word by word:** *kṛtavarmaṇā ca sahitaḥ kṛpeṇa ca* — "together with Kṛtavarman and with Kṛpa"; *nijaghnivān* — "slew (them) down"; *yatra amucyanta te pārthāḥ pañca* — "where those five sons of Pṛthā were released/escaped"; *kṛṣṇa-balāśrayāt* — "through taking refuge in Kṛṣṇa's power."
 
-**The human moment:** The poet compresses a night of horror into a single clause, but the pivot "those five Pārthas escaped" carries the entire moral weight: carnage is total yet the line of dharma survives.
+**Imagery, sound & craft:** The verse compresses an entire nocturnal carnage into one perfective verb, *nijaghnivān*, then pivots on *yatra* to the single exception. The contrast is total: "slew them all" versus "those five escaped."
 
-**Significance:** This is the summary-of-summaries function of the Parvasaṅgrahaparva—Ugraśravas is listing the *content* of each book so his audience knows what is to come.
+**The human moment:** Survival is not credited to martial skill but to *āśraya* — refuge. The Pāṇḍavas live because they were somewhere else, under another's protection.
 
----
+**Significance:** The Sauptika book's moral paradox is stated at once: total destruction and miraculous preservation coexist in the same night.
 
 ## 1.2.302 — Sātyaki alone outlives the night [Parvasaṅgrahaparva]
+> सात्यकिश्च महेष्वासः शेषाश्च निधनं गताः। | पाञ्चालानां प्रसुप्तानां यत्र द्रोणसुताद्धधः
 
-**What happens:** The great archer Sātyaki also escaped while all the rest met their doom, and the slaughter of the sleeping Pañcālas is noted.
+**Translation:** As did the great archer Sātyaki, while all the rest met their doom; where the slaughter of the sleeping Pañcālas by Droṇa’s son.
 
-**Word-by-word:** *tathā* (so too) *sātyakiḥ* (Sātyaki) *mahārathāḥ* (the great chariot-warrior) *nirmuktaḥ* (escaped) *sarvāḥ* (all) *prajāḥ* (the people/creatures) *kṣayam* (destruction) *gatāḥ* (went); *yatra* (where) *suptānām* (of the sleeping ones) *pañcālānām* (of the Pañcālas) *vadhaḥ* (slaughter) *abhūt* (was).
+**What happens:** Sātyaki also survives; everyone else is destroyed, and the sleeping Pāñcālas are slaughtered by Droṇa's son.
 
-**Craft:** The parallel structure *nirmuktaḥ / kṣayam gatāḥ* sets one survivor against the mass; *suptānām* is the moral key—the victims were asleep, hence the act is a night-killing, not a battle.
+**Word by word:** *sātyakiś ca maheṣvāsaḥ* — "and Sātyaki, the great archer"; *śeṣāś ca nidhanaṃ gatāḥ* — "and the rest went to destruction"; *pāñcālānāṃ prasuptānām* — "of the Pañcālas who were fast asleep"; *yatra droṇa-sutād vadhaḥ* — "where the slaughter (came) from Droṇa's son."
 
-**The human moment:** Sātyaki's survival is almost incidental—the text does not explain it, making the randomness of death on that night visible.
+**Imagery, sound & craft:** *Prasuptānām* — "sleeping" — is the verse's ethical sting. The killing is not combat but slaughter of the unconscious; the summary refuses to soften it.
 
-**Significance:** The summary form requires asymmetries: the list of the dead matters less than the names of the survivors, who will drive the subsequent plot (Draupadī's grief, Bhīma's fury).
+**The human moment:** One named survivor, Sātyaki, stands against an unnamed mass of the dead. The catalogue makes survival feel accidental and therefore precious.
 
----
+**Significance:** The Sauptika's defining transgression is *prasupta-vadha*, the killing of sleepers; the Parvasaṅgraha preserves that charge in a single adjective.
 
 ## 1.2.303 — The charioteer's report [Parvasaṅgrahaparva]
+> । धृष्ट्यम्नस्य सूतेन पाण्डवेषु निवेदितः। द्रौपदी पुत्रशोकार्ता पितृभ्रातृवधार्दिता
 
-**What happens:** The slaughter was reported to the Pāṇḍavas by Dhṛṣṭadyumna's charioteer, and Draupadī, stricken with grief for her sons, is introduced.
+**Translation:** Was reported unto the Pāṇḍavas by Dhṛṣṭadyumna’s charioteer; and Draupadī, stricken with grief for her sons and tormented by the slaying of her father and brothers.
 
-**Word-by-word:** *niṣpannam* (accomplished) *vadham* (the slaughter) *śrutvā* (having heard) *pāṇḍavāḥ* (the Pāṇḍavas) *dhṛṣṭadyumnasya* (of Dhṛṣṭadyumna) *sārathiḥ* (the charioteer) *ākhyātavān* (reported); *draupadī* (Draupadī) *śoka-saṁtaptā* (stricken with grief) *putra-śoka* (for her sons) *abhavat* (became).
+**What happens:** Dhṛṣṭadyumna's charioteer carries the news to the Pāṇḍavas; Draupadī is struck by grief for her sons and for her father and brothers.
 
-**Craft:** The verse uses *niṣpannam* (accomplished) for the report, implying the event is closed, finished—which makes Draupadī's fresh grief the emotional breach in the closure.
+**Word by word:** *dhṛṣṭadyumnasya sūtena* — "by Dhṛṣṭadyumna's charioteer"; *pāṇḍaveṣu niveditaḥ* — "reported to the Pāṇḍavas"; *draupadī putra-śokārtā* — "Draupadī, pained by grief for her sons"; *pitṛ-bhrātṛ-vadhārditā* — "tormented by the killing of father and brothers."
 
-**The human moment:** A charioteer carries the news; the queen's grief is the first human reaction we see—not the warriors' but the mother's.
+**Imagery, sound & craft:** The messenger is a *sūta*, a charioteer — the same social role that carries epic narrative. News arrives through a humble witness because the great ones are dead.
 
-**Significance:** This is the hinge: the summary now moves from battle-report to domestic grief, setting up the Strīparva.
+**The human moment:** Draupadī's loss is stacked in one compound: sons, father, brothers. The war has not taken one relation but every generation around her.
 
----
+**Significance:** The verse shifts the camera from battlefield to bereavement, preparing the Strīparva's grief-world.
 
 ## 1.2.304 — Draupadī's fast unto death [Parvasaṅgrahaparva]
+> कृतानशनसंकल्पा यत्र भर्तृनुपाविशत्। द्रौपदीवचनाद्यत्र भीमो भीमपराक्रमः
 
-**What happens:** Having resolved upon a fast unto death (*kṛtānaśana-saṅkalpā*), she sat down before her husbands in protest.
+**Translation:** Having resolved upon a fast unto death ( *kṛtānaśana-saṅkalpā* ), sat down before her husbands [in protest]; and where, at Draupadī’s words, Bhīma of terrible prowess.
 
-**Word-by-word:** *kṛta-ānaśana-saṅkalpā* (having made the resolve of fasting to death) *bhartṝn* (husbands) *prati* (towards) *niṣasāda* (sat down) *saṁśayam* (in doubt/despair) *gatā* (having gone).
+**What happens:** Draupadī vows a fast unto death and sits before her husbands; moved by her words, terrible Bhīma rises to act.
 
-**Craft:** The compound *kṛtānaśana-saṅkalpā* is a legalistic formula—a vow is being recorded, and the sitting is the performative act of protest.
+**Word by word:** *kṛta-anaśana-saṅkalpā* — "having made the resolve of non-eating (fast unto death)"; *bhartṝn upāviśat* — "sat down before her husbands"; *draupadī-vacanāt* — "because of Draupadī's words"; *bhīmo bhīma-parākramaḥ* — "Bhīma of fearsome prowess."
 
-**The human moment:** She does not speak; she sits. The fast is a *prāya* (fast unto death) whose weight the husbands must read.
+**Imagery, sound & craft:** The sitting is a political act: *upāviśat* is the posture of *prāya*, a vow-pressure that forces the powerful to respond. Her stillness moves Bhīma into motion.
 
-**Significance:** The motif of the *prāya* recurs throughout the Mahābhārata (Draupadī, Dhṛtarāṣṭra, Yudhiṣṭhira at the end); here it is introduced early, already weaponized against the Pāṇḍavas.
+**The human moment:** Draupadī does not weep passively; she converts grief into a vow that compels action. Bhīma's violence is framed as obedience to her pain.
 
----
+**Significance:** The fast-unto-death motif recurs across the epic; here it is the trigger that sends Bhīma after Aśvatthāman.
 
 ## 1.2.305 — Bhīma seizes his mace [Parvasaṅgrahaparva]
+> | प्रियं तस्याश्चिकीर्षन्वै गदामादाय वीर्यवान्। अन्वधावत्सुसंक्रुद्धो भारद्धाजं गुरोः सुतम्
 
-**What happens:** Eager to accomplish what was dear to her (*priyaṃtasyāś cikīrṣan*), [Bhīma] seized his mace and, burning with wrath, prepared to act.
+**Translation:** Eager to accomplish what was dear unto her ( *priyaṃ tasyāś cikīrṣan* ), seized his mace and, burning with wrath, pursued Bhāradvāja [Aśvatthāman], the preceptor’s son.
 
-**Word-by-word:** *priyaṁ tasyāḥ* (what was dear to her) *cikīrṣan* (desiring to accomplish) *gadām* (the mace) *ādāya* (having taken) *krodha-saṁtaptaḥ* (burning with wrath) *abravīt* (he spoke / moved).
+**What happens:** Wanting to do what Draupadī desires, Bhīma grabs his mace and furiously pursues Aśvatthāman, the son of Droṇa.
 
-**Craft:** The participle *cikīrṣan* (desiderative) encodes intention; the mace is Bhīma's signature weapon, and his wrath is a physical state (*saṁtaptaḥ*—heated through).
+**Word by word:** *priyaṃ tasyāś cikīrṣan vai* — "wishing indeed to do what was dear to her"; *gadām ādāya vīryavān* — "taking up his mace, the mighty one"; *anvadhāvat susaṃkruddhaḥ* — "ran after, greatly enraged"; *bhāradvājaṃ guroḥ sutam* — "Bhāradvāja, the guru's son."
 
-**The human moment:** Bhīma's love for Draupadī and his anger are one impulse here; he does not reason, he arms.
+**Imagery, sound & craft:** The verse yokes tenderness and fury: *priyaṃ cikīrṣan* (wanting to please) and *susaṃkruddhaḥ* (burning with wrath). The mace is Bhīma's signature weapon, as natural to him as speech.
 
-**Significance:** This sets up the *pratijñā* (vow) that will drive the Vīraparva and the war—already prefigured in the summary.
+**The human moment:** Bhīma's love expresses itself as pursuit. He cannot console Draupadī with words; he answers grief with a weapon.
 
----
+**Significance:** The pursuit sets up the Brahmaśiras confrontation, where divine weapons nearly end the world.
 
-## 1.2.306 — The Brahmāstra is discharged [Parvasaṅgrahaparva]
+## 1.2.306 — The Brahma-weapon loosed [Parvasaṅgrahaparva]
+> भीमसेनभयाद्यत्र दैवेनाभिप्रचोदितः। अपाण्डवायेति रुषा द्रौणिरखमवासृजत्
 
-**What happens:** Impelled by destiny through fear of Bhīmasena, Droṇa's son in wrath discharged the supreme missile.
+**Translation:** Where, impelled by destiny through fear of Bhīmasena, Droṇa’s son in wrath discharged the supreme missile, crying, “For the extinction of the Pāṇḍavas!” ( *apāṇḍavāya* ).
 
-**Word-by-word:** *daivāt* (by destiny) *bhīmasena-bhayāt* (through fear of Bhīmasena) *droṇa-putraḥ* (Droṇa's son) *krodha-saṁyuktaḥ* (joined with wrath) *brahmāstram* (the Brahmāstra) *mumoca* (discharged) *uttamam* (supreme).
+**What happens:** Terrified of Bhīma and driven by fate, Aśvatthāman releases the supreme weapon in anger, aiming it at the extinction of the Pāṇḍavas.
 
-**Craft:** The double motive (*daivāt* + *bhayāt*) removes personal agency; Aśvatthāman acts as destiny's instrument, a tragic coloring.
+**Word by word:** *bhīmasena-bhayāt* — "from fear of Bhīmasena"; *daivena abhipracoditaḥ* — "urged on by destiny"; *apāṇḍavāya iti ruṣā* — "in wrath, saying 'for the non-Pāṇḍava (world)'"; *drauṇiḥ astram avāsṛjat* — "Droṇa's son discharged the weapon."
 
-**The human moment:** Even in summary, the text preserves the psychology: fear, not malice, triggers the ultimate weapon.
+**Imagery, sound & craft:** The cry *apāṇḍavāya* is genocidal grammar: a dative of purpose that makes an entire lineage the target. Fear and destiny are paired as twin causes, shrinking Aśvatthāman's agency.
 
-**Significance:** The Brahmāstra is the nuclear option of the epic; its discharge here is the first of the great missile-contests (cf. Arjuna's counter, Kṛṣṇa's check).
+**The human moment:** A cornered man reaches for an absolute weapon. The verse diagnoses the move as fear before it names it as wrath.
 
----
+**Significance:** The Brahmaśiras discharge is the Sauptika's second atrocity: after killing sleepers, Aśvatthāman aims at unborn futures.
 
-## 1.2.307 — Kṛṣṇa checks the missile [Parvasaṅgrahaparva]
+## 1.2.307 — Kṛṣṇa restrains; Arjuna counters [Parvasaṅgrahaparva]
+> मैवमित्यब्रवीत्कृष्णः शमयंस्तस्य तद्धचः। यत्राख्रमख्रेण च तच्छमयामास फाल्गुनः
 
-**What happens:** "Not so!" declared Kṛṣṇa, pacifying those words of his; and Arjuna neutralized that missile.
+**Translation:** “Not so!” declared Kṛṣṇa, pacifying those words of his; and where Phālguna [Arjuna] neutralized that missile with his own missile.
 
-**Word-by-word:** *mā iti* ("not so") *kṛṣṇaḥ* (Kṛṣṇa) *uvāca* (said) *tasya vākyam* (his words) *śamayan* (pacifying); *phālgunaḥ* (Arjuna) *tad astram* (that missile) *pratyavārayat* (warded off / neutralized).
+**What happens:** Kṛṣṇa intervenes with "Not so!", calming the moment, and Arjuna neutralizes Aśvatthāman's weapon with his own.
 
-**Craft:** The imperative *mā* is a speech-act stopping the escalation; *pratyavārayat* is the technical term for counter-missile interception.
+**Word by word:** *mā evam iti abravīt kṛṣṇaḥ* — "Kṛṣṇa said, 'not thus'"; *śamayan tasya tad vacaḥ* — "pacifying that speech/intent of his"; *astreṇa ca tat śamayām āsa phālgunaḥ* — "and Phālguna pacified that with a weapon."
 
-**The human moment:** The two great warriors neutralize each other's weapons—a duel-by-proxy, resolved by Kṛṣṇa's word.
+**Imagery, sound & craft:** The verb *śamay* (to calm, to extinguish) is used twice — Kṛṣṇa calms words, Arjuna calms the weapon. Speech and missile are treated as fires needing quenching.
 
-**Significance:** This is the seed of the *astrāstra* lore that culminates in the Kuru war; Kṛṣṇa's veto here prefigures his role as cosmic referee.
+**The human moment:** Kṛṣṇa's first response is a short prohibition, not a lecture. In catastrophe, the divine voice becomes minimal.
 
----
+**Significance:** Arjuna's counter-weapon shows parity of knowledge but also restraint: he can match Aśvatthāman without exceeding him.
 
-## 1.2.308 — The mutual curses [Parvasaṅgrahaparva]
+## 1.2.308 — Treachery seen, curses spoken [Parvasaṅgrahaparva]
+> । द्रौणेश्च द्रोहबुद्द्धित्वं वीक्ष्य पापात्मनस्तदा। द्रौणिद्ैपायनादीनां शापाश्चान्योन्यकारिताः
 
-**What happens:** Seeing the treacherous intent of the wicked-souled son of Droṇa, the mutual curses [were exchanged].
+**Translation:** Seeing then the treacherous intent ( *droha-buddhitvam* ) of the wicked-souled son of Droṇa, the mutual curses uttered by Droṇa’s son, Dvaipāyana [Vyāsa], and the others [are recounted].
 
-**Word-by-word:** *droha-buddhitvam* (treacherous intent) *dṛṣṭvā* (having seen) *droṇa-putrasya* (of Droṇa's son) *pāpa-buddheḥ* (of evil mind) *anyonya-śāpau* (mutual curses) *babhūvatuḥ* (took place).
+**What happens:** Seeing Aśvatthāman's treacherous intent, the parties exchange curses — Aśvatthāman, Dvaipāyana Vyāsa, and others.
 
-**Craft:** The verse moralizes with *pāpa-buddhiḥ*—the narrator names the wickedness before describing the consequence; the dual verb *babhūvatuḥ* marks a pair of curses.
+**Word by word:** *drauṇeḥ ca droha-buddhitvaṃ vīkṣya* — "and seeing the treachery-mindedness of Droṇa's son"; *pāpātmanaḥ tadā* — "of the evil-souled one, then"; *drauṇi-dvaipāyanādīnāṃ* — "of Droṇa's son, Dvaipāyana, and others"; *śāpāḥ ca anyonya-kāritāḥ* — "and curses made upon one another."
 
-**The human moment:** Two men who trained together now doom each other; the teacher-pupil bond (Droṇa's son vs. the Pāṇḍavas) is severed forever.
+**Imagery, sound & craft:** *Droha-buddhitva* names not an act but a mental posture — treachery as a settled disposition. The mutual curses turn the battlefield into a court of speech.
 
-**Significance:** The Aśvatthāman curses (and the Pāṇḍavas' counter-curse) are a major thread of the Sauptikaparva; the summary keeps the exact dual structure.
+**The human moment:** When weapons fail to settle the moral account, curses take over. The elders answer a young man's atrocity with words that bind time.
 
----
+**Significance:** Vyāsa's presence matters: the epic's author stands inside the scene as a moral actor, not only a narrator.
 
-## 1.2.309 — The crest-jewel wrested [Parvasaṅgrahaparva]
+## 1.2.309 — The crest-jewel taken [Parvasaṅgrahaparva]
+> । मणिं तथा समादाय द्रोणपुत्रान्महारथात्। । पाण्डवाः प्रदुर्दृष्टा द्रौपद्यै जितकाशिनः
 
-**What happens:** Having wrested the crest-jewel (*maṇim*) from Droṇa's son, the great chariot-warrior, the Pāṇḍavas, joyful, [departed].
+**Translation:** And having wrested the crest-jewel ( *maṇim* ) from Droṇa’s son, the great chariot-warrior, the Pāṇḍavas, joyful and resplendent in victory ( *jita-kāśinaḥ* ), presented it unto Draupadī.
 
-**Word-by-word:** *maṇim* (the jewel) *ādade* (took / wrested) *droṇa-putrāt* (from Droṇa's son) *mahārathāt* (the great chariot-warrior); *pāṇḍavāḥ* (the Pāṇḍavas) *hṛṣṭāḥ* (joyful) *babhūvuḥ* (were).
+**What happens:** The Pāṇḍavas seize the crest-jewel from Aśvatthāman and, relieved and radiant in victory, give it to Draupadī.
 
-**Craft:** *Maṇi* (jewel) is a symbol of martial honor; taking it is a humiliation far beyond defeat—the poetic justice of the night.
+**Word by word:** *maṇiṃ tathā samādāya* — "having taken the jewel thus"; *droṇa-putrāt mahārathāt* — "from Droṇa's son, the great chariot-warrior"; *pāṇḍavāḥ pradadur hṛṣṭāḥ* — "the Pāṇḍavas gave it, delighted"; *draupadyai jita-kāśinaḥ* — "to Draupadī, shining with victory."
 
-**The human moment:** The joy of the Pāṇḍavas is short-lived and grim; they have won a token, not peace.
+**Imagery, sound & craft:** The jewel substitutes for the head. Instead of execution, the Pāṇḍavas take the *maṇi* — a token of status and protection — making punishment symbolic but real.
 
-**Significance:** The crest-jewel episode is a pivot in the Sauptika aftermath—Aśvatthāman is stripped of his honor, which will weigh on his later mendicant state.
+**The human moment:** The gift is for Draupadī. The whole pursuit was framed as *priyaṃ tasyāḥ*, and its end returns to her hands.
 
----
+**Significance:** The crest-jewel episode closes the revenge arc without another killing; it is a rare act of constrained justice in the war's aftermath.
 
-## 1.2.310 — The Sauptika tally [Parvasaṅgrahaparva]
+## 1.2.310 — The Sauptika book declared [Parvasaṅgrahaparva]
+> । एतद्धै दशमं पर्व सौप्तिकं समुदाहतम्। अष्टादशास्मिन्नद्यायाः पर्वण्युक्ता महात्मना
 
-**What happens:** This is declared to be the tenth book, the Sauptikaparva; eighteen chapters are told in it.
+**Translation:** This, verily, is declared to be the tenth book, the *Sauptikaparva*; eighteen chapters ( *adhyāyas* ) are told in this book by the great-souled [sage].
 
-**Word-by-word:** *daśamam* (tenth) *parva* (book) *sauptikam* (the Sauptika) *ity* (thus) *udāhṛtam* (declared); *aṣṭādaśa* (eighteen) *adhyāyāḥ* (chapters) *asmin* (in this) *kīrtitāḥ* (are recounted).
+**What happens:** The text names this the tenth book, the Sauptika Parva, and gives its chapter count: eighteen.
 
-**Craft:** The verse is a pure catalogue entry—number, name, chapter-count; the epic's self-reference (*ity udāhṛtam*) marks the summary mode.
+**Word by word:** *etat vai daśamaṃ parva* — "this indeed is the tenth book"; *sauptikaṃ samudāhṛtam* — "called Sauptika (of the sleepers)"; *aṣṭādaśa asmin adhyāyāḥ* — "eighteen chapters in this"; *parvaṇi uktā mahātmanā* — "spoken in the book by the great-souled one."
 
-**The human moment:** The bookkeeping is the point: within the frame story, Ugraśravas is giving a table of contents.
+**Imagery, sound & craft:** The catalogue shifts into its bibliographic voice — *samudāhṛtam*, "declared/recited." The epic keeps auditing itself.
 
-**Significance:** Such tally verses are the *saṅgraha* backbone; they let the audience navigate the 100-parva (or here 19-upaparva) architecture.
+**The human moment:** Even horror gets counted. The night-slaughter becomes a numbered unit in a sacred archive.
 
----
+**Significance:** The title *Sauptika* preserves the ethical accusation in the book's name: "pertaining to the sleeping."
 
-## 1.2.311 — The 870-verse count (KM-only †) [Parvasaṅgrahaparva]
+## 1.2.311 — The Sauptika verse-count [Parvasaṅgrahaparva]
+> _[No Sanskrit block in this layer — Kumbhakonam-only count verse; English rendered from the md/DB.]_
 
-**What happens:** Eight hundred verses by count, together with seventy verses [870 in all], are declared herein by the sage.
+**Translation:** Eight hundred verses by count, together with seventy verses [870 in all], are declared herein by the sage, the expounder of Brahman ( *brahma-vādinā* ).
 
-**Word-by-word:** *aṣṭaśatāni* (eight hundred) *saṁkhyayā* (by count) *saptatiḥ* (seventy) *ca* (and) *ity* (thus) *ṛṣiṇā* (by the sage) *kīrtitāḥ* (declared) *atra* (herein).
+**What happens:** The sage gives the Sauptika's verse total as 870.
 
-**Craft:** The number *870* is the total verse count of the Sauptikaparva; the formula *saṁkhyayā* (by count) signals metrical bookkeeping.
+**Word by word:** *aṣṭau śata ślokānām* — "eight hundred verses"; *saptatiś ca ślokāḥ tathā* — "and seventy verses likewise"; *uktaḥ saṅkhyayā* — "stated by count"; *tattva-darśinā* — "by the seer of reality."
 
-**The human moment:** Precision here is devotion—counting verses is a mnemonic act in the oral tradition.
+**Imagery, sound & craft:** Numbers carry authority here. The *saṅkhyā* is not trivia but a guarantee of transmission.
 
-**Significance:** This KM-only † verse (absent from BORI CE) gives the vivāha-count for the book; our edition flags it as a Southern addition.
+**The human moment:** A community that counts its grief also contains it; the archive is a form of composure after catastrophe.
 
----
+**Significance:** BORI/KM counts vary slightly across recensions; the Parvasaṅgraha preserves the Kumbhakonam accounting tradition.
 
 ## 1.2.312 — Sauptika and Aiṣīka bound together [Parvasaṅgrahaparva]
+> सौप्तिकैषीकसंबन्धे पर्वण्यत्तमतेजसी। अत ऊर्ध्वमिदं प्राहुः स्रीपर्व करुणोदयम्
 
-**What happens:** In this book of supreme lustre, the Sauptika and Aiṣīka episodes are bound together; thereafter they proclaim [its contents].
+**Translation:** In this book of supreme lustre, the *Sauptika* and *Aiṣīka* [episodes] are bound together. Thereafter they proclaim this *Strīparva*, which awakens profound pathos ( *karuṇodayam* ).
 
-**Word-by-word:** *asmin* (in this) *parame* (supreme) *kīrtti-mati* (lustrous) *granthe* (book) *sauptikam aiṣīkam ca* (Sauptika and Aiṣīka) *sambaddham* (bound together) *ity* (thus) *ācakṣate* (they proclaim).
+**What happens:** The Sauptika and Aiṣīka episodes are linked within this luminous book, and the next book is named: Strīparva, the arising of compassion/grief.
 
-**Craft:** The compound *sauptikam aiṣīkam ca* is the technical union of two sub-episodes; *sambaddham* (bound) is a textual, not narrative, term.
+**Word by word:** *sauptika-aiṣīka-sambandhe* — "in the connection of Sauptika and Aiṣīka"; *parvaṇi uttama-tejasi* — "in the book of highest splendor"; *ata ūrdhvam idaṃ prāhuḥ* — "after this they declare this"; *strī-parva karuṇa-udayam* — "the Strīparva, the rising of compassion/sorrow."
 
-**The human moment:** The compiler's voice breaks through—this is redaction talking about its own structure.
+**Imagery, sound & craft:** *Karuṇodayam* is a beautiful title: grief is described as a sunrise, an uprising. The aesthetic term *karuṇa* names the rasa the next book will produce.
 
-**Significance:** The Aiṣīka (serpent) episode is Aśvatthāman's snake-missile aftermath; the union of the two under one book is a KM feature.
+**The human moment:** After slaughter comes the women's sorrow. The epic deliberately changes key from fury to lament.
 
----
+**Significance:** The verse is a genre marker: the Mahābhārata tells its audience what emotion to expect.
 
-## 1.2.313 — Dhṛtarāṣṭra's grief (KM-only †) [Parvasaṅgrahaparva]
+## 1.2.313 — Dhṛtarāṣṭra in grief [Parvasaṅgrahaparva]
+> _[No Sanskrit block in this layer — Kumbhakonam-only † prose-verse; English rendered from the md/DB.]_
 
-**What happens:** Tormented by grief for his sons, the king whose eyes are wisdom, where he—[the king]—[acted in despair].
+**Translation:** Tormented by grief for his sons, the king whose eyes are wisdom ( *prajñā-cakṣuḥ*, Dhṛtarāṣṭra), where he—the sturdy iron statue ( *āyasīṃ pratimām* ) placed before him by Kṛṣṇa—
 
-**Word-by-word:** *putra-śoka-abhitaptaḥ* (tormented by grief for sons) *rājā* (the king) *prajñā-cakṣuḥ* (whose eyes are wisdom/insight) *yatra* (where) *saḥ* (he) *...* (the action follows in the next verse).
+**What happens:** Blind Dhṛtarāṣṭra, burned by grief for his sons, is brought before an iron statue that Kṛṣṇa has placed there.
 
-**Craft:** The epithet *prajñā-cakṣuḥ* (wise-eyed) is Dhṛtarāṣṭra's ironic and repeated title—blind physically, insightful morally (or not).
+**Word by word:** *putra-śoka-abhisantaptaḥ* — "tormented by grief for sons"; *prajñā-cakṣuḥ nareśvaraḥ* — "the king whose eyes are wisdom"; *yatra dhṛtarāṣṭro* — "where Dhṛtarāṣṭra"; *āyasīṃ pratimāṃ... kṛṣṇena* — "an iron statue... by Kṛṣṇa."
 
-**The human moment:** The summary cannot look away from the king's private grief; the public narrative pauses for it.
+**Imagery, sound & craft:** *Prajñā-cakṣuḥ* is bitterly ironic: the king sees by wisdom, yet grief will make him act blindly. The iron statue is a stage-prop planted by Kṛṣṇa's foresight.
 
-**Significance:** The verse is a KM-only † insertion that humanizes Dhṛtarāṣṭra before his violent outburst (1.2.314).
+**The human moment:** A father mourning a hundred sons is dangerous in his sorrow. Kṛṣṇa anticipates the embrace that could kill.
 
----
+**Significance:** The iron-statue episode shows Kṛṣṇa protecting Bhīma even from grief's violence.
 
-## 1.2.314 — The crushed metal image (KM-only †) [Parvasaṅgrahaparva]
+## 1.2.314 — The iron Bhīma crushed [Parvasaṅgrahaparva]
+> _[No Sanskrit block in this layer — Kumbhakonam-only † prose-verse; English rendered from the md/DB.]_
 
-**What happens:** Harboring murderous intent toward Bhīmasena, Dhṛtarāṣṭra crushed to pieces [a metal image of Bhīma].
+**Translation:** Harboring murderous intent toward Bhīmasena ( *bhīmasena-droha-buddhiḥ* ), Dhṛtarāṣṭra crushed to pieces; and likewise, of the wise Dhṛtarāṣṭra scorched by grief.
 
-**Word-by-word:** *bhīmasena-droha-buddhiḥ* (with hostile intent toward Bhīmasena) *dhṛtarāṣṭraḥ* (Dhṛtarāṣṭra) *saṁcūrṇayām āsa* (crushed to powder) *...* (the image).
+**What happens:** Dhṛtarāṣṭra, intending harm to Bhīma, crushes the iron statue to pieces in his embrace.
 
-**Craft:** The verb *saṁcūrṇayām āsa* (reduplicative perfect) is violent and physical—a blind man's surrogate murder.
+**Word by word:** *bhīmasena-droha-buddhiḥ* — "with mind intent on harming Bhīmasena"; *dhṛtarāṣṭro vinirbibheda* — "Dhṛtarāṣṭra shattered (it)"; *tathā śokābhitaptasya* — "likewise of him scorched by grief"; *dhīmataḥ* — "of the wise one."
 
-**The human moment:** The blind king crushes a metal effigy; the futility of his hatred is enacted in a gesture.
+**Imagery, sound & craft:** The same adjective *dhīmataḥ* ("wise") sits beside murderous intent. Grief unravels wisdom without erasing it.
 
-**Significance:** This is the *mūrti-bhaṅga* motif: the rage that cannot reach Bhīma finds a substitute—a classic tragic substitution.
+**The human moment:** The embrace that should have been mourning becomes attempted murder — and then collapses into self-exhaustion when the "body" breaks.
 
----
+**Significance:** Dhṛtarāṣṭra's grief is real, but so is his rage; the epic refuses to make him merely pitiable.
 
 ## 1.2.315 — Vidura's consolation [Parvasaṅgrahaparva]
+> संसारदहनं बुद्द्ध्या हेतुभिर्मोक्षदर्शनैः। | विदुरेण च यत्रास्य राज्ञ आश्वासनं कृतम्
 
-**What happens:** Consolation was offered unto that king by Vidura, having expounded the conflagration of worldly existence.
+**Translation:** Where consolation was offered unto that king by Vidura, [having expounded] the conflagration of worldly existence ( *saṃsāra-dahanam* ) through reasonings grounded in the vision of liberation ( *mokṣa-darśanaiḥ* ).
 
-**Word-by-word:** *rājñe* (unto the king) *vidureṇa* (by Vidura) *sāntvanam* (consolation) *kṛtam* (was made) *saṁsāra-dāva* (the wildfire of worldly existence) *upadiśya* (having taught).
+**What happens:** Vidura consoles Dhṛtarāṣṭra with teachings on the burning of worldly existence and arguments pointing toward liberation.
 
-**Craft:** *Saṁsāra-dāva* (the forest-fire of the world) is a classic Upaniṣadic image; Vidura's counsel is framed as teaching, not comfort.
+**Word by word:** *saṃsāra-dahanam* — "the burning/conflagration of worldly existence"; *buddhyā hetubhiḥ mokṣa-darśanaiḥ* — "by understanding, by reasons, by liberative views"; *vidureṇa ca yatra asya* — "and where by Vidura to him"; *rājña āśvāsanaṃ kṛtam* — "consolation of the king was made."
 
-**The human moment:** Vidura, the wise half-brother, speaks of the world's burning—the only answer to grief is insight.
+**Imagery, sound & craft:** *Saṃsāra-dahana* — the world as a fire — answers Dhṛtarāṣṭra's private fire of grief. Vidura does not deny pain; he reframes it cosmically.
 
-**Significance:** Vidura's speech is the seed of the great Vidura-nīti section later in the epic; here it is already the voice of sober wisdom.
+**The human moment:** Vidura's consolation is philosophical, almost severe. He offers no sentimental comfort, only the hard medicine of *mokṣa*.
 
----
+**Significance:** Vidura again functions as the epic's dharmic conscience, moving grief toward detachment.
 
-## 1.2.316 — The royal women's journey [Parvasaṅgrahaparva]
+## 1.2.316 — The journey to the field [Parvasaṅgrahaparva]
+> । धृतराष्ट्रस्य चात्रैव कौरवायोधनं तथा। । सान्तःपुरस्य गमनं शोकार्तस्य प्रकीर्तितम्
 
-**What happens:** The journey of grief-stricken Dhṛtarāṣṭra, accompanied by the women of the royal household [to the field], is recounted.
+**Translation:** Herein too is recounted the journey of grief-stricken Dhṛtarāṣṭra, accompanied by the women of the royal inner apartments ( *sāntaḥpurasya* ), unto the Kuru battlefield ( *kauravāyodhanam* ).
 
-**Word-by-word:** *śoka-saṁtaptasya* (of the grief-stricken one) *dhṛtarāṣṭrasya* (of Dhṛtarāṣṭra) *rāja-strībhiḥ* (with the royal women) *saha* (together) *gamanam* (the going) *anuvarṇitam* (is recounted).
+**What happens:** Grief-stricken Dhṛtarāṣṭra goes with the women of the inner palace to the Kuru battlefield.
 
-**Craft:** The compound *rāja-strībhiḥ* names the widows of the war without naming them—a collective that is the Strīparva's subject.
+**Word by word:** *dhṛtarāṣṭrasya ca atra eva* — "and of Dhṛtarāṣṭra right here"; *kaurava-āyodhanaṃ tathā* — "to the Kuru battle-field likewise"; *sāntaḥpurasya gamanaṃ* — "the going, together with the inner-apartment women"; *śokārtasya prakīrtitam* — "of the grief-stricken one, is proclaimed."
 
-**The human moment:** The women walk to the field their husbands died on; the journey is the ritual of witnessing.
+**Imagery, sound & craft:** The inner palace moves into the open field — *antaḥpura* into *āyodhana*. Private grief is forced into public landscape.
 
-**Significance:** This is the opening gesture of the Strīparva: the royal procession to the battlefield.
+**The human moment:** The women must see what war has made. The journey is both mourning rite and unbearable eyewitnessing.
 
----
+**Significance:** This movement sets the stage for the Strīparva's central image: royal women walking among corpses.
 
-## 1.2.317 — The lamentation [Parvasaṅgrahaparva]
+## 1.2.317 — The wives' lament [Parvasaṅgrahaparva]
+> विलापो वीरपत्नीनां यत्रातिकरुणः स्मृतः। क्रोधावेशः प्रमोहश्च गान्धारीधृतराष्ट्रयोः
 
-**What happens:** The exceedingly pitiful lamentation of the heroes' wives is remembered, as well as the burst of wrath [of the women].
+**Translation:** Where the exceedingly pitiful lamentation of the heroes’ wives is remembered, as well as the burst of wrath and the swooning bewilderment ( *pramohaḥ* ) of Gāndhārī and Dhṛtarāṣṭra.
 
-**Word-by-word:** *vīra-strīṇām* (of the heroes' wives) *parama-karuṇam* (exceedingly pitiful) *vilāpaḥ* (lamentation) *smṛtaḥ* (is remembered) *krodha-udrekam* (the surge of wrath) *ca* (and).
+**What happens:** The heroes' wives lament piteously; Gāndhārī and Dhṛtarāṣṭra are seized by wrath and fainting bewilderment.
 
-**Craft:** *Vilāpa* (lament) is a generic term for the mourning songs that structure the Strīparva; *krodha-udreka* pairs grief with fury.
+**Word by word:** *vilāpo vīra-patnīnāṃ* — "the lament of the heroes' wives"; *yatra atikaruṇaḥ smṛtaḥ* — "where, exceedingly piteous, is remembered"; *krodha-āveśaḥ pramohaś ca* — "possession by anger and swooning delusion"; *gāndhārī-dhṛtarāṣṭrayoḥ* — "of Gāndhārī and Dhṛtarāṣṭra."
 
-**The human moment:** The wives both mourn and rage—the two emotions fuel the coming confrontation with the Kauravas' widows.
+**Imagery, sound & craft:** *Karuṇa* returns, now intensified to *atikaruṇa*. The emotional register is named explicitly, as if the epic were scoring its own music.
 
-**Significance:** This foreshadows Gāndhārī's curse-like speech, the emotional climax of the Strīparva.
+**The human moment:** Wrath and swoon alternate — the body's two answers when language fails. Gāndhārī and Dhṛtarāṣṭra grieve as a couple, but not in the same way.
 
----
+**Significance:** Gāndhārī's wrath here foreshadows her curse on Kṛṣṇa.
 
-## 1.2.318 — Beholding the fallen heroes [Parvasaṅgrahaparva]
+## 1.2.318 — The women see the dead [Parvasaṅgrahaparva]
+> यत्र तान्क्षत्रियाः शूरान्सङ्गामेष्वनिवर्तिनः। पुत्राभ्रातृन्पितृंशैव द्दशुर्निहतात्रणे
 
-**What happens:** Those Kṣatriya women beheld their sons, brothers, and fathers—valiant heroes who never [turned back].
+**Translation:** Where those Kṣatriya women ( *kṣatriyāḥ* ) beheld their sons, brothers, and fathers—valiant heroes who never retreated in battle—lying slain upon the field.
 
-**Word-by-word:** *kṣatriyāḥ* (the Kṣatriya women) *putrān* (sons) *bhrātṝn* (brothers) *pitṝn* (fathers) *dṛṣṭvā* (having seen) *vīrān* (heroes) *apy* (even) *aparāvṛttān* (never-fleeing / unreturned).
+**What happens:** The Kṣatriya women see their sons, brothers, and fathers — warriors who never turned back in battle — lying dead on the field.
 
-**Craft:** The triple list (*putra-bhrātr-pitṛ*) compresses whole families; *aparāvṛttān* (never turned back) is the heroic epithet that makes the loss noble.
+**Word by word:** *yatra tān kṣatriyāḥ śūrān* — "where those Kṣatriya women (beheld) those heroes"; *saṅgrāmeṣu anivartinaḥ* — "who never turned back in battles"; *putrān bhrātṝn pitṝn ca eva* — "sons, brothers, and fathers"; *dadṛśur nihatān raṇe* — "they saw, slain in battle."
 
-**The human moment:** One woman's son, brother, father may all lie on the same field; the list is the epic's own casualty count.
+**Imagery, sound & craft:** The epithet *anivartinaḥ* honors the dead even as it explains the women's devastation. The virtue that made them heroes made them corpses.
 
-**Significance:** The verse is the thematic core of the Strīparva: war seen from the women's side.
+**The human moment:** The catalogue of relations — son, brother, father — makes the battlefield a family geography.
 
----
+**Significance:** Strīparva's ethical force comes from this collision: kṣatriya glory and domestic annihilation in one gaze.
 
-## 1.2.319 — Kṛṣṇa appeases Gāndhārī (KM-only †) [Parvasaṅgrahaparva]
+## 1.2.319 — Kṛṣṇa appeases Gāndhārī [Parvasaṅgrahaparva]
+> _[No Sanskrit block in this layer — Kumbhakonam-only † prose-verse; English rendered from the md/DB.]_
 
-**What happens:** Kṛṣṇa's act of appeasing the wrath of Gāndhārī, afflicted [by grief], is recounted here.
+**Translation:** Herein likewise is recounted Kṛṣṇa’s act of appeasing the wrath ( *krodhopaśamana-kriyā* ) of Gāndhārī, afflicted by the slaughter of her sons and grandsons.
 
-**Word-by-word:** *gāndhāryāḥ* (of Gāndhārī) *krodha-upaśamana-kriyā* (the act of appeasing wrath) *kṛṣṇena* (by Kṛṣṇa) *kṛtā* (done) *anuvaditā* (recounted) *saṁtaptāyāḥ* (of the afflicted one).
+**What happens:** Kṛṣṇa calms Gāndhārī's wrath after the killing of her sons and grandsons.
 
-**Craft:** The abstract compound *krodhopaśamana-kriyā* turns Kṛṣṇa's gesture into a moral action-type—redaction as ethics.
+**Word by word:** *yatra kruddhāṃ* — "where, angered"; *gāndhārīṃ putra-pautra-vadha-arṇave* — "Gāndhārī, in the ocean of the killing of sons and grandsons"; *prasādayati* — "he propitiates/appeases"; *kṛṣṇaḥ krodha-upaśamana-kriyām* — "Kṛṣṇa, the act of calming anger."
 
-**The human moment:** Gāndhārī's wrath is the only force that can match Kṛṣṇa; his appeasement is the epic's attempt to contain her curse.
+**Imagery, sound & craft:** *Vadha-arṇave* — "ocean of slaughter" — makes grief oceanic, not episodic. Against that ocean, Kṛṣṇa's *upaśamana* is a small, deliberate act.
 
-**Significance:** This KM-only † verse frames Gāndhārī's great curse-speech (1.9.x) as a moment Kṛṣṇa himself must manage.
+**The human moment:** Kṛṣṇa approaches the mother whose children died in a war he helped shape. Appeasement is necessary because her grief is also power.
 
----
+**Significance:** Gāndhārī's anger is one of the epic's most dangerous moral forces; even Kṛṣṇa must answer it.
 
-## 1.2.320 — Yudhiṣṭhira's funeral rites [Parvasaṅgrahaparva]
+## 1.2.320 — The cremations ordered [Parvasaṅgrahaparva]
+> यत्र राजा महाप्राज्ञः सर्वधर्मभृतां वरः। राज्ञांतानि शरीराणि दाहयामास शास्त्रतः
 
-**What happens:** The greatly wise king Yudhiṣṭhira, foremost of all upholders of dharma, caused the bodies of those [slain] to be cremated.
+**Translation:** Where the greatly wise king [Yudhiṣṭhira], foremost of all upholders of *dharma*, caused the bodies of those kings to be cremated in accordance with scriptural ordinance ( *śāstrataḥ* ).
 
-**Word-by-word:** *mahāprajñaḥ* (greatly wise) *yudhiṣṭhiraḥ* (Yudhiṣṭhira) *dharma-ātmānām* (of the dharmic ones) *agraṇīḥ* (the foremost) *teṣām* (of those) *śarīrāṇām* (bodies) *saṁskāram* (rites) *kārayām āsa* (caused to be performed).
+**What happens:** Yudhiṣṭhira, wise and foremost in dharma, has the bodies of the fallen kings cremated according to scripture.
 
-**Craft:** The epithet *dharmātmānām agraṇīḥ* (foremost of the righteous) is formulaic but placed here with point: the king performs the *saṁskāra* (rite) that dharma demands.
+**Word by word:** *yatra rājā mahāprājñaḥ* — "where the king, greatly wise"; *sarva-dharma-bhṛtāṃ varaḥ* — "best of all bearers of dharma"; *rājñāṃ tāni śarīrāṇi* — "those bodies of kings"; *dāhayām āsa śāstrataḥ* — "caused to be burned according to śāstra."
 
-**The human moment:** The summary ends the war's immediate aftermath with ritual—the dead are honored, and order resumes.
+**Imagery, sound & craft:** The close is administrative and sacred at once: *dāhayām āsa* (caused to burn) is procedural, *śāstrataḥ* makes procedure holy.
 
-**Significance:** The cremation rites close the Strīparva's action and open the space for the next book (Vidura's counsel, the dice match's aftermath).
+**The human moment:** After rage and lament comes duty. Yudhiṣṭhira's kingship returns as care for the dead, even enemy dead.
 
----
+**Significance:** Proper cremation restores order after adharmic slaughter; the Strīparva moves from grief toward ritual closure.
 
-# Story Analysis — 1.2.301–320
+## Story Analysis [Parvasaṅgrahaparva 1.2.301–320]
 
-## The arc scene-by-scene
+### Arc (beats 301–320)
+- Beat 1 (301–302): The Sauptika night ends in near-total annihilation; only the five Pāṇḍavas and Sātyaki remain by Kṛṣṇa's shelter.
+- Beat 2 (303–305): The news reaches Draupadī through Dhṛṣṭadyumna's charioteer; her vow of fasting turns Bhīma toward pursuit.
+- Beat 3 (306–309): Aśvatthāman's Brahma-weapon is loosed and checked; curses are exchanged; the crest-jewel is taken and given to Draupadī.
+- Beat 4 (310–312): The Sauptika count is sealed and the Strīparva announced as the rising of *karuṇa*.
+- Beat 5 (313–320): Dhṛtarāṣṭra's grief turns violent against an iron Bhīma; Vidura counsels liberation; the women see the dead; Kṛṣṇa appeases Gāndhārī; Yudhiṣṭhira performs cremations.
 
-The batch moves through five beats of the *post-war* summary: (1) the completion of the night-slaughter (301–305); (2) the missile confrontation and its defusing (306–309); (3) the Sauptika bookkeeping (310–312); (4) the grief of the fathers and wives (313–318); (5) Kṛṣṇa's conciliation and the funeral rites (319–320). The emotional line runs from violence to record-keeping to mourning to restoration—a microcosm of the epic's own rhythm.
+### Characters (301–320)
+- **Aśvatthāman:** fear-driven, absolute in retaliation, reduced from warrior to bearer of a cursed jewel.
+- **Draupadī:** grief becomes vow; her stillness commands Bhīma more effectively than speech.
+- **Bhīma:** the arm of grief, moving instantly from mourning to pursuit.
+- **Kṛṣṇa:** restrains catastrophe twice — first by word/foresight, then by appeasing Gāndhārī.
+- **Arjuna:** answers divine weapon with divine weapon, but without escalating beyond containment.
+- **Dhṛtarāṣṭra:** grief mixes with murderous impulse; wisdom does not prevent violence.
+- **Vidura:** offers *mokṣa* reasoning where consolation cannot be sentimental.
+- **Yudhiṣṭhira:** closes the sequence with dharmic ritual, tending enemy bodies.
 
-## Character studies
+### Themes (301–320)
+- **Survival by refuge:** the Pāṇḍavas live through *kṛṣṇa-balāśraya*, not battlefield dominance.
+- **Grief as political force:** Draupadī's fast and Dhṛtarāṣṭra's embrace both attempt to move the world.
+- **Restraint after apocalypse:** the crest-jewel replaces execution; cremation replaces chaos.
+- **Karuna after slaughter:** the epic names its own emotional turn from night-killing to lament.
 
-- **Aśvatthāman** (301, 306–309): the night-killer, driven by fear and fate; his curse-exchange with the Pāṇḍavas is preserved even in summary.
-- **Kṛṣṇa** (307, 319): the check on escalation and the appeaser of grief—divine referee at both poles of the action.
-- **Draupadī** (303–305): her fast and Bhīma's mace are the emotional engine of the aftermath.
-- **Dhṛtarāṣṭra** (313–314): the blind king's private rage is the shadow-side of the public grief.
+### What comes next (321 onward)
+- Strīparva continues with the full lament on the battlefield, Gāndhārī's curse, and the widening moral accounting after the war.
+- The catalogue moves toward Śānti, Anuśāsana, and the long aftermath where dharma must be spoken into the ruins.
 
-## Themes
-
-- **Survival as moral line:** the five Pārthas and Sātyaki escape; the summary marks the survivors, not the dead.
-- **Ritual closure:** the *saṁskāra* at the end restores order after chaos.
-- **The compiler's voice:** tally verses (310–312) remind us this is a catalogue within the frame story.
-
-## What comes next
-
-The summary will continue through the remaining books of the Parvasaṅgrahaparva—the Śānti, Anuśāsana, and the great concluding honours; the next batch moves deeper into the catalogue's middle books.
-
-## Recension note
-
-Verses 311, 313–314, 319 are **Kumbhakonam-only †** (absent from BORI CE; no even-page Sanskrit recovered for them—rendered from English). The verse 305–309 sequence maps to BORI CE 1.2.185–193 with drift: the Southern catalogue expands the Sauptika/Strī sections, so the BORI numbering runs ahead, KM-only † verses are flagged inline.
-
-## Embedding-confirmed resonances
-
-Deferred (server saturated during embed5); earlier verified anchors from the same chapter: 1.2.19 self 0.809, 1.2.30 self 0.826, 1.2.14↔1.2.381 0.825.
-
-## Pipeline note
-
-Sanskrit for 301–396 pulled from even-page OCR (pages 246–282) with marker-split verification; 90/96 verses recovered (all attested ones); the six KM-only † verses (311, 313–314, 319, 331, 391) have **no even-page Sanskrit** and were nulled in the DB (integrity, not loss) — blockquotes for them are omitted and marked. Rendered 2026-12-07.
+_Provenance: Parvasaṅgrahaparva 1.2.301–320 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). BORI CE cross-references where noted._

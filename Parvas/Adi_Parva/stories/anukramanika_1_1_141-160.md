@@ -25,11 +25,13 @@
 
 > आहुः केचिन्न तस्यैते तस्यैत इति चापरे। यदा चिरमृतः पाण्डुः कथं तस्येति चापरे ॥ १४१ ॥
 
-**What happens:** "Some said, 'These are not his!' while others declared, 'They are indeed his!' And still others [asked], 'Since Pāṇḍu died long ago, how can they be his?'"
+**Translation:** "Some said, 'These are not his!' while others declared, 'They are indeed his!' And still others [asked], 'Since Pāṇḍu died long ago, how can they be his?'"
 
-**Word-by-word:** *āhuḥ kecit na tasya ete tasya ete iti ca apare* (some said "these are not his," others "these are his") · *yadā ciramṛtaḥ pāṇḍuḥ kathaṃ tasya iti ca apare* (and others [said] "since Pāṇḍu died long ago, how [are they] his?").
+**What happens:** Some said "These are not his!", others "They are indeed his!", and still others asked, since Pāṇḍu died long ago, how can they be his?
 
-**Craft:** The crowd's wonder is dramatized in reported speech: paternity is the public's first question. The verse gives the epic's own answer to the mystery of the mantra-born sons.
+**Word-by-word:** *āhuḥ kecit na tasya ete tasya ete iti ca apare* — "some said 'these are not his,' others 'these are his'"; *yadā ciramṛtaḥ pāṇḍuḥ kathaṃ tasya iti ca apare* — "and others [said] 'since Pāṇḍu died long ago, how [are they] his?'"
+
+**Imagery, sound & craft:** The crowd's wonder is dramatized in reported speech, three voices arguing over paternity: denial, affirmation, objection. Paternity is the public's first question — the mantra-birth mystery stated as street debate, and the epic's own answer to it will be told slowly, over the whole work.
 
 **The human moment:** A city debates the parentage of its returning princes.
 
@@ -41,11 +43,13 @@
 
 > स्वागतं सर्वथा दिष्ट्या पाण्डोः पश्याम सन्ततिम्। उच्यतां स्वागतमिति वाचोऽश्रूयन्त सर्वशः ॥ १४२ ॥
 
-**What happens:** "'Welcome in every way! By good fortune we behold Pāṇḍu's offspring.' Thus the words 'welcome' were heard on all sides."
+**Translation:** "'Welcome in every way! By good fortune we behold Pāṇḍu's offspring.' Thus the words 'welcome' were heard on all sides."
 
-**Word-by-word:** *svāgataṃ sarvathā diṣṭyā pāṇḍoḥ paśyāma santatim* (welcome indeed; by fortune we see Pāṇḍu's line) · *ucyatāṃ svāgatam iti vācaḥ aśrūyanta sarvaśaḥ* (the words "let welcome be spoken" were heard everywhere).
+**What happens:** "Welcome in every way! By good fortune we behold Pāṇḍu's offspring" — the words "let welcome be spoken" were heard on all sides.
 
-**Craft:** The welcome is choral: the whole city speaks the single word *svāgatam*. The line confirms the adoption — the public accepts the boys as Pāṇḍu's progeny.
+**Word-by-word:** *svāgataṃ sarvathā diṣṭyā pāṇḍoḥ paśyāma santatim* — "welcome indeed; by fortune we see Pāṇḍu's line"; *ucyatāṃ svāgatam iti vācaḥ aśrūyanta sarvaśaḥ* — "the words 'let welcome be spoken' were heard everywhere."
+
+**Imagery, sound & craft:** The welcome is choral: the whole city speaks the single word *svāgatam*. After the dispute of 141, the line confirms the adoption — the public accepts the boys as Pāṇḍu's progeny, and the acceptance sounds like a single voice from every street.
 
 **The human moment:** A city's relief and joy in one word, repeated by all.
 
@@ -57,11 +61,13 @@
 
 > तस्मिन्नुपरते शब्दे दिशः सर्वा निनादयन्। अन्तर्हितानां भूतानां निःस्वनस्तुमुलीऽभवत् ॥ १४३ ॥
 
-**What happens:** "When that clamor subsided, making all the quarters resound, the tumult of the invisible beings became mighty."
+**Translation:** "When that clamor subsided, making all the quarters resound, the tumult of the invisible beings became mighty."
 
-**Word-by-word:** *tasmin uparate śabde* (when that sound ceased) · *diśaḥ sarvāḥ ninādayan* (making all the directions resound) · *antardhitānāṃ bhūtānāṃ niḥsvanaḥ tumulaḥ abhavat* (the roar of the hidden beings became loud).
+**What happens:** When that clamor subsided — leaving all the quarters resounding — the roar of the invisible beings became mighty.
 
-**Craft:** The scene's soundscape has two layers: the human shout, then the invisible beings' roar. The world itself acclaims the Pāṇḍavas' arrival.
+**Word-by-word:** *tasmin uparate śabde* — "when that sound ceased"; *diśaḥ sarvāḥ ninādayan* — "making all the directions resound"; *antardhitānāṃ bhūtānāṃ niḥsvanaḥ tumulaḥ abhavat* — "the roar of the hidden beings became loud."
+
+**Imagery, sound & craft:** The scene's soundscape has two layers: the human shout, then the invisible beings' roar answering it. The world itself acclaims the Pāṇḍavas' arrival; sound becomes the medium in which the epic announces that something momentous has entered the city.
 
 **The human moment:** Even the unseen world is moved; the arrival is cosmic.
 
@@ -73,27 +79,30 @@
 
 > पुष्यवृष्टिः शुभा गन्धाः शङ्कदुन्दुभिनिःस्वनाः। आसन्प्रवेशे पार्थानां तद्भुतमिवाभवत् ॥ १४४ ॥
 
-**What happens:** "A shower of blossoms, auspicious fragrances, and the resonant peals of conches and drums [happened] at the entry of the Pārthas — it was as if it were a wonder."
+**Translation:** "A shower of blossoms, auspicious fragrances, and the resonant peals of conches and drums [happened] at the entry of the Pārthas — it was as if it were a wonder."
 
-**Word-by-word:** *puṣpa-vṛṣṭiḥ śubhā gandhāḥ* (a shower of flowers, auspicious scents) · *śaṅkha-dundubhi-niḥsvanāḥ* (conch-and-drum sounds) · *āsan praveśe pārthānām tat bhūtam iva abhavat* (there were, at the Pārthas' entry; it was like a wonder).
+**What happens:** A shower of blossoms, auspicious fragrances, and the resonant peals of conches and drums at the Pārthas' entry — it was as if a wonder.
 
-**Craft:** The entry is a miniature festival: blossoms, scents, conches. The simile *tat bhūtam iva* — "as if supernatural" — marks the numinous quality of the moment.
+**Word-by-word:** *puṣpa-vṛṣṭiḥ śubhā gandhāḥ* — "a shower of flowers, auspicious scents"; *śaṅkha-dundubhi-niḥsvanāḥ* — "conch-and-drum sounds"; *āsan praveśe pārthānām tat bhūtam iva abhavat* — "there were, at the Pārthas' entry; it was like a wonder."
+
+**Imagery, sound & craft:** The entry is a miniature festival: blossoms, scents, conches. The simile *tat bhūtam iva* — "as if supernatural" — marks the numinous quality of the moment; the city greets the princes with the full sensorium of auspiciousness.
 
 **The human moment:** Nature and city join in blessing the princes' homecoming.
 
 **Significance:** BORI CE 1.1.77 (with the *निःस्वन* variant above).
 
 ---
-
 ## 1.1.145 — The citizens' joy [Anukramaṇikāparva]
 
 > तत्प्रीत्या चैव सर्वेषां पौराणां हर्षसंभवः। शब्द आसीन्महांस्त्र दिवस्पृक्कीर्तिवर्धनः ॥ १४५ ॥
 
-**What happens:** "And out of affection for them, a mighty uproar born of the delight of all the citizens arose, touching the sky, augmenting their fame."
+**Translation:** "And out of affection for them, a mighty uproar born of the delight of all the citizens arose, touching the sky, augmenting their fame."
 
-**Word-by-word:** *tat-prītyā caiva sarveṣāṃ paurāṇāṃ harṣa-saṃbhavaḥ* (from love of them, born of the citizens' joy) · *śabdaḥ āsīt mahān tra divas-pṛk kīrti-vardhanaḥ* (there was a great sound touching heaven, increasing fame).
+**What happens:** Out of affection for them, a mighty uproar born of all the citizens' joy arose, touching the sky and augmenting their fame.
 
-**Craft:** The human shout returns, now specified: it touches the sky and augments fame. The citizens' joy is the epic's first public verdict on the Pāṇḍavas.
+**Word-by-word:** *tat-prītyā caiva sarveṣāṃ paurāṇāṃ harṣa-saṃbhavaḥ* — "from love of them, born of the citizens' joy"; *śabdaḥ āsīt mahān tra divas-pṛk kīrti-vardhanaḥ* — "there was a great sound touching heaven, increasing fame."
+
+**Imagery, sound & craft:** The human shout returns, now specified: it touches the sky and augments fame. The citizens' joy is the epic's first public verdict on the Pāṇḍavas — and it is made of sound rising until it reaches the heavens.
 
 **The human moment:** A city's love is audible to the heavens.
 
@@ -105,11 +114,13 @@
 
 > तेऽधीत्य निखिलान्वेदाऽ्शाख्राणि विविधानि च। न्यवसन्पाण्डवास्तत्र पूजिता अकुतोभयाः ॥ १४६ ॥
 
-**What happens:** "Having studied all the Vedas and diverse treatises, those Pāṇḍavas dwelt there, honored, free from fear."
+**Translation:** "Having studied all the Vedas and diverse treatises, those Pāṇḍavas dwelt there, honored, free from fear."
 
-**Word-by-word:** *te adhītya nikhilān vedān śāstrāṇi vividhāni ca* (having studied all the Vedas and various śāstras) · *nyavasan pāṇḍavāḥ tatra pūjitāḥ akutobhayāḥ* (the Pāṇḍavas dwelt there, honored, fearless).
+**What happens:** Having studied all the Vedas and diverse treatises, the Pāṇḍavas dwelt there, honored and free from fear.
 
-**Craft:** The boys' education is stated in one verse: complete Vedas and treatises; their condition — honored and fearless. The court's education of the forest's children is complete.
+**Word-by-word:** *te adhītya nikhilān vedān śāstrāṇi vividhāni ca* — "having studied all the Vedas and various śāstras"; *nyavasan pāṇḍavāḥ tatra pūjitāḥ akutobhayāḥ* — "the Pāṇḍavas dwelt there, honored, fearless."
+
+**Imagery, sound & craft:** The boys' education is stated in one verse: complete Vedas and treatises; their condition — honored and fearless, *pūjitā akutobhayāḥ*. The court's education of the forest's children is complete: learning and safety together make the prince.
 
 **The human moment:** Learning and safety together make the prince.
 
@@ -121,11 +132,13 @@
 
 > युधिष्ठिरस्य शौचेन प्रीताः प्रकृतयोऽभवन्। धृत्या च भीमसेनस्य विक्रमेणार्जुनस्य च ॥ १४७ ॥
 
-**What happens:** "The subjects became delighted by Yudhiṣṭhira's purity, by Bhīmasena's fortitude, and by Arjuna's prowess."
+**Translation:** "The subjects became delighted by Yudhiṣṭhira's purity, by Bhīmasena's fortitude, and by Arjuna's prowess."
 
-**Word-by-word:** *yudhiṣṭhirasya śaucena prītāḥ prakṛtayaḥ abhavan* (the subjects were pleased by Yudhiṣṭhira's purity) · *dhṛtyā ca bhīmasenasya vikrameṇa arjunasya ca* (by Bhīma's constancy and Arjuna's valor).
+**What happens:** The subjects were delighted by Yudhiṣṭhira's purity, by Bhīma's fortitude, and by Arjuna's prowess.
 
-**Craft:** The virtues are distributed: purity, fortitude, valor — the three eldest's defining qualities. The people's love is reasoned, not mere enthusiasm.
+**Word-by-word:** *yudhiṣṭhirasya śaucena prītāḥ prakṛtayaḥ abhavan* — "the subjects were pleased by Yudhiṣṭhira's purity"; *dhṛtyā ca bhīmasenasya vikrameṇa arjunasya ca* — "by Bhīma's constancy and Arjuna's valor."
+
+**Imagery, sound & craft:** The virtues are distributed in parallel — purity (*śauca*), fortitude (*dhṛti*), valor (*vikrama*) — the three eldest's defining qualities, each named in its own ablative. The people's love is reasoned, not mere enthusiasm: each prince is loved for a distinct excellence.
 
 **The human moment:** A people recognizes the distinct virtues of its future kings.
 
@@ -137,27 +150,30 @@
 
 > गुरुशुश्रषया कुन्त्या यमयोर्विनयेन च। तुतोष लोकः सकलस्तेषां शौर्यगुणेन च ॥ १४८ ॥
 
-**What happens:** "By Kuntī's dutiful service to elders, by the humility of the twins, and by their valor and virtue, the whole world was pleased."
+**Translation:** "By Kuntī's dutiful service to elders, by the humility of the twins, and by their valor and virtue, the whole world was pleased."
 
-**Word-by-word:** *guru-śuśrūṣayā kuntyāḥ* (by Kuntī's service to elders) · *yamayoḥ vinayena ca* (by the twins' humility) · *tutoṣa lokaḥ sakalaḥ teṣāṃ śaurya-guṇena ca* (the whole world was pleased by their valor and good qualities).
+**What happens:** By Kuntī's dutiful service to elders, by the twins' humility, and by their valor and virtue, the whole world was pleased.
 
-**Craft:** The virtues complete the family portrait: the mother's service and the twins' humility join the three elders' qualities. The whole world (*sakalaḥ lokaḥ*) is the judge.
+**Word-by-word:** *guru-śuśrūṣayā kuntyāḥ* — "by Kuntī's service to elders"; *yamayoḥ vinayena ca* — "by the twins' humility"; *tutoṣa lokaḥ sakalaḥ teṣāṃ śaurya-guṇena ca* — "the whole world was pleased by their valor and good qualities."
+
+**Imagery, sound & craft:** The virtues complete the family portrait: the mother's service (*guru-śuśrūṣā*) and the twins' humility (*vinaya*) join the three elders' qualities. The whole world (*sakalaḥ lokaḥ*) is the judge — virtue here is a public good, pleasing everyone who beholds it.
 
 **The human moment:** A family's virtue is a public good; the world is satisfied.
 
 **Significance:** BORI CE 1.1.81. KM and BORI CE read *कुन्त्या* (genitive), whereas NK 1.1.126 reads *गुरुशुश्रूषया सहिष्णुत्वात्* (by service to elders and forbearance), applying both virtues to the brothers.
 
 ---
-
 ## 1.1.149 — Arjuna and Draupadī [Anukramaṇikāparva]
 
 > समवाये ततो राज्ञां कन्यां भर्तृस्वयंवराम्। प्राप्तवानर्जुनः कृष्णां कृत्वा कर्म सुदुष्करम् ॥ १४९ ॥
 
-**What happens:** "Thereafter, in the assembly of kings, having performed an exceedingly difficult feat, Arjuna won Kṛṣṇā [Draupadī], the maiden [given] to a husband by svayamvara."
+**Translation:** "Thereafter, in the assembly of kings, having performed an exceedingly difficult feat, Arjuna won Kṛṣṇā [Draupadī], the maiden [given] to a husband by svayamvara."
 
-**Word-by-word:** *samavāye tato rājñām* (then, in the assembly of kings) · *kanyāṃ bhartṛ-svayaṃvarām* (the maiden at the husband-choosing svayamvara) · *prāptavān arjunaḥ kṛṣṇāṃ kṛtvā karma su-duṣkaram* (Arjuna obtained Kṛṣṇā, having done an extremely difficult deed).
+**What happens:** Then, in the assembly of kings, having performed an exceedingly difficult feat, Arjuna won Kṛṣṇā, the maiden given to a husband by svayamvara.
 
-**Craft:** The svayamvara is summarized in one verse: the difficult deed (the fish-eye bow feat) and the winning of Draupadī. The verse is the epic's first move toward the marriage that will shape everything.
+**Word-by-word:** *samavāye tato rājñām* — "then, in the assembly of kings"; *kanyāṃ bhartṛ-svayaṃvarām* — "the maiden at the husband-choosing svayamvara"; *prāptavān arjunaḥ kṛṣṇāṃ kṛtvā karma su-duṣkaram* — "Arjuna obtained Kṛṣṇā, having done an extremely difficult deed."
+
+**Imagery, sound & craft:** The svayamvara is summarized in one verse: the difficult deed (the fish-eye bow feat) and the winning of Draupadī. The verse is the epic's first move toward the marriage that will shape everything — an entire parva folded into a single feat.
 
 **The human moment:** A feat of archery wins a wife; the difficulty is the measure of the worth.
 
@@ -169,11 +185,13 @@
 
 > ततः प्रभृति लोकेऽस्मिन्यूज्यः सर्वधनुष्मताम्। आदित्य इव दुष्पेक्ष्यः समरेष्वपि चाभवत् ॥ १५० ॥
 
-**What happens:** "From that time onward, in this world, he became revered by all bowmen, and hard to gaze upon in battles, like the sun."
+**Translation:** "From that time onward, in this world, he became revered by all bowmen, and hard to gaze upon in battles, like the sun."
 
-**Word-by-word:** *tataḥ prabhṛti loke asmin pūjyaḥ sarva-dhanuṣmatām* (from then on, in this world, honored among all bowmen) · *ādityaḥ iva duṣpekṣyaḥ samareṣu api ca abhavat* (and became hard to look at in battles, like the sun).
+**What happens:** From that time onward he became revered among all bowmen, and hard to gaze upon in battle, like the sun.
 
-**Craft:** The comparison is total: as the sun among lights, Arjuna among bowmen. The verse seals his reputation at the moment of the svayamvara.
+**Word-by-word:** *tataḥ prabhṛti loke asmin pūjyaḥ sarva-dhanuṣmatām* — "from then on, in this world, honored among all bowmen"; *ādityaḥ iva duṣpekṣyaḥ samareṣu api ca abhavat* — "and became hard to look at in battles, like the sun."
+
+**Imagery, sound & craft:** The comparison is total: as the sun among lights, Arjuna among bowmen. The verse seals his reputation at the moment of the svayamvara — greatness so bright it cannot be looked at directly.
 
 **The human moment:** Greatness is visible and blinding; fame is like sunlight.
 
@@ -185,11 +203,13 @@
 
 > स सर्वान्पार्थिवाञ्चित्वा सर्वाश्च महतो गणान्। आजहारार्जुनो राज्ञो राजसूयं महाक्रतुम् ॥ १५१ ॥
 
-**What happens:** "Having conquered all the kings of the earth and all the mighty confederate republics, Arjuna brought the great sacrifice Rājasūya for the king."
+**Translation:** "Having conquered all the kings of the earth and all the mighty confederate republics, Arjuna brought the great sacrifice Rājasūya for the king."
 
-**Word-by-word:** *sa sarvān pārthivān jitvā sarvāś ca mahataḥ gaṇān* (he, having conquered all kings and all great republics) · *ājahāra arjunaḥ rājñaḥ rājasūyam mahākratum* (Arjuna brought the Rājasūya, the great rite, for the king).
+**What happens:** Having conquered all the kings of the earth and all the mighty confederate republics, Arjuna brought the great Rājasūya sacrifice for the king.
 
-**Craft:** The Rājasūya — the imperial consecration — requires universal conquest; Arjuna supplies it. The verse is the epic's compressed account of the Pāṇḍavas' rise to empire.
+**Word-by-word:** *sa sarvān pārthivān jitvā sarvāś ca mahataḥ gaṇān* — "he, having conquered all kings and all great republics"; *ājahāra arjunaḥ rājñaḥ rājasūyam mahākratum* — "Arjuna brought the Rājasūya, the great rite, for the king."
+
+**Imagery, sound & craft:** The Rājasūya — the imperial consecration — requires universal conquest; Arjuna supplies it. The verse is the epic's compressed account of the Pāṇḍavas' rise to empire: conquest in service of sacrifice, power serving the ritual order.
 
 **The human moment:** Conquest is in service of sacrifice; power serves the ritual order.
 
@@ -201,27 +221,30 @@
 
 > युधिष्ठिरेण संप्राप्तो राजसूयो महाक्रतुः ॥ १५२ ॥
 
-**What happens:** "Thus was attained by Yudhiṣṭhira the grand Rājasūya sacrifice."
+**Translation:** "Thus was attained by Yudhiṣṭhira the grand Rājasūya sacrifice."
 
-**Word-by-word:** *yudhiṣṭhireṇa saṃprāptaḥ rājasūyaḥ mahākratuḥ* (by Yudhiṣṭhira was attained the Rājasūya, the great rite).
+**What happens:** Thus was the grand Rājasūya sacrifice attained by Yudhiṣṭhira.
 
-**Craft:** A single-line verse: the sovereign's achievement is stated flatly. The emperor's sacrifice is the summit of the Pāṇḍavas' early glory.
+**Word-by-word:** *yudhiṣṭhireṇa saṃprāptaḥ rājasūyaḥ mahākratuḥ* — "by Yudhiṣṭhira was attained the Rājasūya, the great rite."
+
+**Imagery, sound & craft:** A single-line verse: the sovereign's achievement stated flatly. The emperor's sacrifice is the summit of the Pāṇḍavas' early glory, and the flatness of the statement is itself the splendor — some attainments need no ornament.
 
 **The human moment:** The king's greatness is fulfilled in the ritual he sponsors.
 
 **Significance:** BORI CE 1.1.85.
 
 ---
-
 ## 1.1.153 — Jarāsandha and the Cedi king [Anukramaṇikāparva]
 
 > सुनयाद्धासुदेवस्य भीमार्जुनबलेन च। घातयित्वा जरासन्धं चैद्यं च बलगर्वितम् ॥ १५३ ॥
 
-**What happens:** "Through the wise policy of Vāsudeva and the might of Bhīma and Arjuna, [Yudhiṣṭhira] caused Jarāsandha and the arrogant Cedi king to be slain."
+**Translation:** "Through the wise policy of Vāsudeva and the might of Bhīma and Arjuna, [Yudhiṣṭhira] caused Jarāsandha and the arrogant Cedi king to be slain."
 
-**Word-by-word:** *sunayāt vāsudevasya* (by Vāsudeva's good counsel) · *bhīmārjuna-balena ca* (and by the strength of Bhīma and Arjuna) · *ghātayitvā jarāsandham caidyam ca bala-garvitam* (having caused Jarāsandha and the proud Cedi king to be killed).
+**What happens:** Through Vāsudeva's wise policy and the might of Bhīma and Arjuna, Jarāsandha and the arrogant Cedi king were caused to be slain.
 
-**Craft:** The two great obstacles to the Rājasūya are named: Jarāsandha (the Magadha emperor) and the Cedi king (Śiśupāla). The means — Kṛṣṇa's counsel, Bhīma's might — are the epic's formula for the rise.
+**Word-by-word:** *sunayāt vāsudevasya* — "by Vāsudeva's good counsel"; *bhīmārjuna-balena ca* — "and by the strength of Bhīma and Arjuna"; *ghātayitvā jarāsandham caidyam ca bala-garvitam* — "having caused Jarāsandha and the proud Cedi king to be killed."
+
+**Imagery, sound & craft:** The two great obstacles to the Rājasūya are named: Jarāsandha (the Magadha emperor) and the Cedi king (Śiśupāla). The means — Kṛṣṇa's counsel (*sunaya*), Bhīma's might — are the epic's formula for the rise: policy and strength together build an empire.
 
 **The human moment:** Empire is built by counsel and strength together.
 
@@ -233,11 +256,13 @@
 
 > दुर्योधनं समागच्छन्न्णानि ततस्ततः। मणिकाञ्चनरत्नानि गोहस्त्यश्वधनानि च ॥ १५४ ॥
 
-**What happens:** "Unto Duryodhana there came honorific tributes from every quarter — jewels, gold, gems, and wealth of cows, elephants, and horses."
+**Translation:** "Unto Duryodhana there came honorific tributes from every quarter — jewels, gold, gems, and wealth of cows, elephants, and horses."
 
-**Word-by-word:** *duryodhanaṃ samāgacchan arhaṇāni tatas tataḥ* (honors came to Duryodhana from here and there) · *maṇi-kāñcana-ratnāni go-hasti-aśva-dhanāni ca* (gems, gold, jewels, and wealth in cows, elephants, horses).
+**What happens:** Unto Duryodhana came honorific tributes from every quarter — jewels, gold, gems, and wealth of cows, elephants, and horses.
 
-**Craft:** The tributes of empire flow to the Kaurava prince — the tax of sovereignty. The verse marks Duryodhana's share of the imperial wealth and plants the seed of envy.
+**Word-by-word:** *duryodhanaṃ samāgacchan arhaṇāni tatas tataḥ* — "honors came to Duryodhana from here and there"; *maṇi-kāñcana-ratnāni go-hasti-aśva-dhanāni ca* — "gems, gold, jewels, and wealth in cows, elephants, horses."
+
+**Imagery, sound & craft:** The tributes of empire flow to the Kaurava prince — the tax of sovereignty. The verse marks Duryodhana's share of the imperial wealth and plants the seed of envy: the same prosperity that fills his storehouses will starve his peace.
 
 **The human moment:** Wealth arrives, and with it the beginnings of resentment.
 
@@ -249,11 +274,13 @@
 
 > विचित्राणि च वासांसि प्रावारावरणानि च। कम्बलाजिनरत्नानि राङ्कवास्तरणानि च ॥ १५५ ॥
 
-**What happens:** "And variegated garments, mantles and wraps [or tents and canopies], blankets, skins, jewels, and rugs of deer-wool [came to him]."
+**Translation:** "And variegated garments, mantles and wraps [or tents and canopies], blankets, skins, jewels, and rugs of deer-wool [came to him]."
 
-**Word-by-word:** *vicitrāṇi ca vāsāṃsi prāvārāvaraṇāni ca* (variegated clothes, upper garments, and coverings) · *kambalājina-ratnāni rāṅkava-āstaraṇāni ca* (blankets, skins, jewels, and rāṅkava spreads).
+**What happens:** And variegated garments, mantles and wraps, blankets, skins, jewels, and rugs of deer-wool came to him.
 
-**Craft:** The catalogue of luxury completes the tribute scene: textiles, skins, rugs. The abundance is the setting for the envy that follows.
+**Word-by-word:** *vicitrāṇi ca vāsāṃsi prāvārāvaraṇāni ca* — "variegated clothes, upper garments, and coverings"; *kambalājina-ratnāni rāṅkava-āstaraṇāni ca* — "blankets, skins, jewels, and rāṅkava spreads."
+
+**Imagery, sound & craft:** The catalogue of luxury completes the tribute scene: textiles, skins, rugs. The abundance is the setting for the envy that follows — possession of luxury does not cure envy; it feeds it.
 
 **The human moment:** Possession of luxury does not cure envy; it feeds it.
 
@@ -265,27 +292,30 @@
 
 > समृद्धां तां तथा दरष्ट्रा पाण्डवानां तदा श्रियम्। ईर्ष्यासमुत्थः सुमहांस्तस्य मन्युरजायत ॥ १५६ ॥
 
-**What happens:** "Beholding that flourishing majesty of the Pāṇḍavas, a very great wrath born of envy arose in him."
+**Translation:** "Beholding that flourishing majesty of the Pāṇḍavas, a very great wrath born of envy arose in him."
 
-**Word-by-word:** *samṛddhāṃ tāṃ tathā dṛṣṭvā pāṇḍavānāṃ tadā śriyam* (beholding the flourishing splendor of the Pāṇḍavas) · *īrṣyā-samutthaḥ sumahān tasya manyuḥ ajāyata* (a great anger born of envy arose in him).
+**What happens:** Beholding the Pāṇḍavas' flourishing majesty, a very great wrath born of envy arose in him.
 
-**Craft:** The pivot: prosperity generates envy; envy generates wrath. The verse is the psychological origin of the dice game and the war.
+**Word-by-word:** *samṛddhāṃ tāṃ tathā dṛṣṭvā pāṇḍavānāṃ tadā śriyam* — "beholding the flourishing splendor of the Pāṇḍavas"; *īrṣyā-samutthaḥ sumahān tasya manyuḥ ajāyata* — "a great anger born of envy arose in him."
+
+**Imagery, sound & craft:** The pivot: prosperity generates envy; envy generates wrath. The verse is the psychological origin of the dice game and the war — the moment *īmṛṣyā* (envy) is named as the womb of *manyu* (wrath).
 
 **The human moment:** Seeing another's flourishing can curdle into anger; the epic names the emotion precisely.
 
 **Significance:** BORI CE 1.1.88 (identical).
 
 ---
-
 ## 1.1.157 — Maya's hall [Anukramaṇikāparva]
 
 > विमानप्रतिमां तत्र मयेन सुकृतां सभाम्। पाण्डवानामुपहतां स दृष्टा पर्यतप्यत ॥ १५७ ॥
 
-**What happens:** "Seeing there the celestial-car-like Assembly Hall, wondrously fashioned by Maya, and belonging to the Pāṇḍavas, he was tormented."
+**Translation:** "Seeing there the celestial-car-like Assembly Hall, wondrously fashioned by Maya, and belonging to the Pāṇḍavas, he was tormented."
 
-**Word-by-word:** *vimāna-pratimāṃ tatra mayena su-kṛtāṃ sabhām* (the hall resembling a celestial car, well made by Maya, there) · *pāṇḍavānām upahṛtāṃ sa dṛṣṭvā par yatapyata* (seeing it offered to the Pāṇḍavas, he burned).
+**What happens:** Seeing there the celestial-car-like Assembly Hall, wondrously fashioned by Maya and belonging to the Pāṇḍavas, he was tormented.
 
-**Craft:** The Sabha is the second cause of Duryodhana's torment: the asura-architect Maya's crystal hall. The detail prepares the famous scene of the hall's illusory floor.
+**Word-by-word:** *vimāna-pratimāṃ tatra mayena su-kṛtāṃ sabhām* — "the hall resembling a celestial car, well made by Maya, there"; *pāṇḍavānām upahṛtāṃ sa dṛṣṭvā par yatapyata* — "seeing it offered to the Pāṇḍavas, he burned."
+
+**Imagery, sound & craft:** The Sabha is the second cause of Duryodhana's torment: the asura-architect Maya's crystal hall, *vimāna-pratimā*, like a celestial car. The detail prepares the famous scene of the hall's illusory floor — architecture as an instrument of envy.
 
 **The human moment:** Architecture becomes an instrument of envy; beauty hurts the jealous eye.
 
@@ -297,11 +327,13 @@
 
 > तत्रावहसितश्चासीत्त्रस्कन्दन्निव संभ्रमात्। प्रत्यक्षं वासुदेवस्य भीमेनानभिजातवत् ॥ १५८ ॥
 
-**What happens:** "There too he was mocked as he stumbled about in bewilderment — before Vāsudeva's eyes, by Bhīma, as if he were of low birth."
+**Translation:** "There too he was mocked as he stumbled about in bewilderment — before Vāsudeva's eyes, by Bhīma, as if he were of low birth."
 
-**Word-by-word:** *tatra avahasitaḥ ca āsīt praskandann iva saṃbhramāt* (there he was laughed at, stumbling as if in confusion) · *pratyakṣam vāsudevasya bhīmena anabhijāta-vat* (in Vāsudeva's very presence, by Bhīma, as if he were low-born).
+**What happens:** There too he was mocked as he stumbled about in bewilderment — before Vāsudeva's eyes, by Bhīma, as if he were of low birth.
 
-**Craft:** The humiliation is public and specific: Bhīma mocks Duryodhana's stumble on the illusory floor before Kṛṣṇa. The insult is the emotional fuel for the war.
+**Word-by-word:** *tatra avahasitaḥ ca āsīt praskandann iva saṃbhramāt* — "there he was laughed at, stumbling as if in confusion"; *pratyakṣam vāsudevasya bhīmena anabhijāta-vat* — "in Vāsudeva's very presence, by Bhīma, as if he were low-born."
+
+**Imagery, sound & craft:** The humiliation is public and specific: Bhīma mocks Duryodhana's stumble on the illusory floor before Kṛṣṇa. The insult — *anabhijāta-vat*, "as if low-born" — is the emotional fuel for the war; ridicule in front of equals is remembered longer than injury.
 
 **The human moment:** Ridicule in front of equals is the deepest wound; mockery is remembered longer than injury.
 
@@ -313,11 +345,13 @@
 
 > स भोगान्विविधान्मुञ्जन्रत्नानि विविधानि च। कथितो धृतराष्ट्रस्य विवर्णों हरिणः कृशः ॥ १५९ ॥
 
-**What happens:** "Even while enjoying varied luxuries and diverse jewels, he was reported to Dhṛtarāṣṭra as discolored, pale, and thin."
+**Translation:** "Even while enjoying varied luxuries and diverse jewels, he was reported to Dhṛtarāṣṭra as discolored, pale, and thin."
 
-**Word-by-word:** *sa bhogān vividhān bhuñjan ratnāni vividhāni ca* (enjoying various enjoyments and various jewels) · *kathitaḥ dhṛtarāṣṭrasya vivarṇaḥ hariṇaḥ kṛśaḥ* (he was told of to Dhṛtarāṣṭra as pale, yellow, and thin).
+**What happens:** Even while enjoying varied luxuries and diverse jewels, he was reported to Dhṛtarāṣṭra as pale, yellow, and thin.
 
-**Craft:** The paradox is clinical: surrounded by luxury, Duryodhana wastes away. His body reports what his mouth cannot — the envy that consumes him.
+**Word-by-word:** *sa bhogān vividhān bhuñjan ratnāni vividhāni ca* — "enjoying various enjoyments and various jewels"; *kathitaḥ dhṛtarāṣṭrasya vivarṇaḥ hariṇaḥ kṛśaḥ* — "he was told of to Dhṛtarāṣṭra as pale, yellow, and thin."
+
+**Imagery, sound & craft:** The paradox is clinical: surrounded by luxury, Duryodhana wastes away. His body reports what his mouth cannot — *vivarṇaḥ hariṇaḥ kṛśaḥ*, discolored, tawny, emaciated — the envy that consumes him made visible in flesh.
 
 **The human moment:** The body betrays the hidden passion; the father learns of the son's suffering through appearance.
 
@@ -329,11 +363,13 @@
 
 > अन्वजानात्ततो द्यूतं धृतराष्ट्रः सुतप्रियः। तच्छुत्वा वासुदेवस्य कोपः समभवन्महान् ॥ १६० ॥
 
-**What happens:** "Thereupon Dhṛtarāṣṭra, doting on his son, gave consent to the dice game; hearing that, a great wrath arose in Vāsudeva."
+**Translation:** "Thereupon Dhṛtarāṣṭra, doting on his son, gave consent to the dice game; hearing that, a great wrath arose in Vāsudeva."
 
-**Word-by-word:** *anvajānāt tataḥ dyūtam dhṛtarāṣṭraḥ suta-priyaḥ* (then Dhṛtarāṣṭra, fond of his son, assented to the dice) · *tat śrutvā vāsudevasya kopaḥ samabhavat mahān* (hearing that, Vāsudeva's great anger arose).
+**What happens:** Thereupon Dhṛtarāṣṭra, doting on his son, gave consent to the dice game; hearing that, a great wrath arose in Vāsudeva.
 
-**Craft:** The block ends at the threshold of the disaster: the father's doting consent is the door through which the dice enter. Vāsudeva's wrath is the divine counterpoint — the gods already know what the dice will bring.
+**Word-by-word:** *anvajānāt tataḥ dyūtam dhṛtarāṣṭraḥ suta-priyaḥ* — "then Dhṛtarāṣṭra, fond of his son, assented to the dice"; *tat śrutvā vāsudevasya kopaḥ samabhavat mahān* — "hearing that, Vāsudeva's great anger arose."
+
+**Imagery, sound & craft:** The block ends at the threshold of the disaster: the father's doting consent, *suta-priyaḥ*, is the door through which the dice enter. Vāsudeva's wrath is the divine counterpoint — the gods already know what the dice will bring.
 
 **The human moment:** A father's love for a son can authorize ruin; the story's tragedy begins with consent.
 

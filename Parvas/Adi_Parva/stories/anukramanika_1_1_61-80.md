@@ -7,9 +7,9 @@
 
 ---
 
-# Storyline
+## Storyline
 
-[Anukramaṇikāparva]: the vision has reached the human world, and now Sauti defines the epic's own scope and architecture. The lineages of Yayāti and Ikṣvāku, the realms of the royal sages, the abodes of all beings, the threefold esoteric mystery, the Vedas, Yoga, dharma-artha-kāma — all this, he says, the sage beheld, and all this is the defining scope of the work. Then the textual history: Vyāsa proclaimed the knowledge in both expanded and abridged forms; the learned recite the Bhārata from three traditional openings (Manu, Āstīka, Uparicara); some expound, others retain. The composition is recounted: the son of Satyavatī, acting at the command of his mother and of Bhīṣma, engendered in Vicitravīrya's field three Kaurava heirs like sacred fires — Dhṛtarāṣṭra, Pāṇḍu, Vidura — then returned to austerity, and after their passing bade Vaiśampāyana recite the Bhārata at Janamejaya's sacrifice. The moral exemplars are listed — Gāndhārī, Vidura, Kuntī, Vāsudeva, the Pāṇḍavas, the sons of Dhṛtarāṣṭra — and the threefold architecture is fixed: the 100,000-verse Mahābhārata with subordinate tales, the 24,000-verse Bhārata without them, and the 150-verse Anukramaṇikā epitome.
+The vision has reached the human world, and now Sauti defines the epic's own scope and architecture. The lineages of Yayāti and Ikṣvāku, the realms of the royal sages, the abodes of all beings, the threefold esoteric mystery, the Vedas, Yoga, dharma-artha-kāma — all this, he says, the sage beheld, and all this is the defining scope of the work. Then the textual history: Vyāsa proclaimed the knowledge in both expanded and abridged forms; the learned recite the Bhārata from three traditional openings (Manu, Āstīka, Uparicara); some expound, others retain. The composition is recounted: the son of Satyavatī, acting at the command of his mother and of Bhīṣma, engendered in Vicitravīrya's field three Kaurava heirs like sacred fires — Dhṛtarāṣṭra, Pāṇḍu, Vidura — then returned to austerity, and after their passing bade Vaiśampāyana recite the Bhārata at Janamejaya's sacrifice. The moral exemplars are listed — Gāndhārī, Vidura, Kuntī, Vāsudeva, the Pāṇḍavas, the sons of Dhṛtarāṣṭra — and the threefold architecture is fixed: the 100,000-verse Mahābhārata with subordinate tales, the 24,000-verse Bhārata without them, and the 150-verse Anukramaṇikā epitome.
 
 **Scene 1 — the scope (61–65):** the lineages, the abodes of beings, the threefold mystery, the Vedas and Yoga, dharma-artha-kāma, the treatises and statecraft — the defining scope of the work, first in brief, then in full.
 
@@ -25,15 +25,17 @@
 
 > ययातीक्ष्वाकुवंशश्च राजर्षीणां च सर्वशः। संभूता बहवो वंशा भूतसर्गाः सुविस्तराः ॥ ६१ ॥
 
-**What happens:** "And the lineages of Yayāti and Ikṣvāku, and of royal sages everywhere: many dynasties came into being, and vast creations of living beings."
+**Translation:** "And the lineages of Yayāti and Ikṣvāku, and of royal sages everywhere: many dynasties came into being, and vast creations of living beings."
 
-**Word-by-word:** *yayātīkṣvāku-vaṃśaś ca* (and the lineages of Yayāti and Ikṣvāku — the two great royal lines) · *rājarṣīṇāṃ ca sarvaśaḥ* (and of royal sages everywhere) · *saṃbhūtā bahavo vaṃśāḥ* (many dynasties came into being) · *bhūta-sargāḥ su-vistarāḥ* (vast creations of beings).
+**What happens:** The vision's human chapter opens with the two great royal stems — Yayāti's and Ikṣvāku's lineages, and royal sages everywhere: many dynasties, vast creations of beings.
 
-**Craft:** The verse names the two great genealogical stems — Yayāti's and Ikṣvāku's — and generalizes to all royal sages. The epic's scope is announced as genealogical: the whole world of kings.
+**Word-by-word:** *yayātīkṣvāku-vaṃśaś ca* — "and the lineages of Yayāti and Ikṣvāku," the two great dynastic stems (Lunar and Solar); *rājarṣīṇāṃ ca sarvaśaḥ* — "and of royal-sages everywhere"; *saṃbhūtā bahavo vaṃśāḥ* — "many dynasties came into being"; *bhūta-sargāḥ su-vistarāḥ* — "vast creations of beings," *sarga* = emission, creation.
 
-**The human moment:** The vision's human history is summarized: dynasties and creations, vast and ordered.
+**Imagery, sound & craft:** The verse names the two great genealogical stems and generalizes to all royal sages. The epic's scope is announced as genealogical: the whole world of kings. *Vaṃśa* — lineage, bamboo — carries its image quietly: dynasties are canes in one thicket, jointed generation on generation. Placing Ikṣvāku (Solar) beside Yayāti (Lunar) promises both great rivers of kingship will flow through this text.
 
-**Significance:** BORI CE 1.1.45. The verse opens the statement of the work's scope.
+**The human moment:** The vision's human history is summarized: dynasties and creations, vast and ordered. Where verse 60 delivered the Kuru stem from the Sun, verse 61 widens the frame to every royal house the epic will touch.
+
+**Significance:** BORI CE 1.1.45. The verse opens the statement of the work's scope — the first item in the *lakṣaṇa* (65) of everything Vyāsa beheld and the epic will contain.
 
 ---
 
@@ -41,15 +43,17 @@
 
 > भूतस्थानानि सर्वाणि रहस्यं त्रिविधं च यत्। वेदा योगः सविज्ञानो धर्मोऽर्थः काम एव च ॥ ६२ ॥
 
-**What happens:** "All the abodes of beings, and the threefold esoteric mystery, the Vedas, Yoga accompanied by realization, and dharma, artha, and kāma."
+**Translation:** "All the abodes of beings, and the threefold esoteric mystery, the Vedas, Yoga accompanied by realization, and dharma, artha, and kāma."
 
-**Word-by-word:** *bhūta-sthānāni sarvāṇi* (all the abodes of beings) · *rahasyaṃ trividhaṃ ca yat* (and the threefold esoteric mystery — the secret lore of the three Vedas, or the three-fold rahasya) · *vedāḥ* (the Vedas) · *yogaḥ sa-vijñānaḥ* (Yoga with realization) · *dharmo 'rthaḥ kāma eva ca* (dharma, artha, and kāma).
+**What happens:** A catalogue without verbs: all abodes of beings, the threefold esoteric mystery, the Vedas, Yoga with realization, and dharma, artha, kāma.
 
-**Craft:** The verse is a catalogue of the work's topics: being, mystery, Veda, Yoga, the three aims of life. The scope is total — ontological, esoteric, and practical.
+**Word-by-word:** *bhūta-sthānāni sarvāṇi* — "all the abodes/places of beings"; *rahasyaṃ trividhaṃ ca yat* — "and the threefold esoteric mystery," the secret lore in threefold form; *vedāḥ* — "the Vedas"; *yogaḥ sa-vijñānaḥ* — "Yoga accompanied by realization," practice with knowledge; *dharmo 'rthaḥ kāma eva ca* — "dharma, artha, and kāma," the three aims of life (mokṣa conspicuously withheld from the list).
 
-**The human moment:** The epic claims to contain everything: the world's abodes, its secrets, its science, its aims.
+**Imagery, sound & craft:** The verse is a catalogue of the work's topics: being, mystery, Veda, Yoga, the three aims of life. The scope is total — ontological, esoteric, and practical. The verbless list accumulates like the epithet-chains of the invocation (1.1.29–30): contents piled until the sheer mass makes the claim. Note the aims stop at three — kāma closes the human list; liberation will be the epic's undertow, not its table of contents.
 
-**Significance:** BORI CE 1.1.46.
+**The human moment:** The epic claims to contain everything: the world's abodes, its secrets, its science, its aims. A story that announces itself as containing *all places* and *all aims* has left mere narrative far behind — it is claiming to be a world.
+
+**Significance:** BORI CE 1.1.46. The catalogue's threads — abodes, mystery, Veda, Yoga, aims — are the table the following books will spread: cosmography, secret doctrine, scripture, discipline, and the politics of desire.
 
 ---
 
@@ -57,15 +61,17 @@
 
 > धर्मार्थकामयुक्तानि शाख्राणि विविधानि च। लोकयात्राविधानं च सर्व तदृष्टवानृषिः ॥ ६३ ॥
 
-**What happens:** "Manifold treatises united with dharma, artha, and kāma, and the ordering of worldly life — all that the sage beheld."
+**Translation:** "Manifold treatises united with dharma, artha, and kāma, and the ordering of worldly life — all that the sage beheld."
 
-**Word-by-word:** *dharmārtha-kāma-yuktāni śāstrāṇi vividhāni ca* (manifold treatises united with dharma, artha, kāma) · *loka-yātrā-vidhānaṃ ca* (and the ordering of worldly life — *loka-yātrā* = the going-on of the world) · *sarvaṃ tad dṛṣṭavān ṛṣiḥ* (all that the sage beheld).
+**What happens:** The manifold treatises joined to the three aims, and the ordering of worldly life entire — "all that the sage beheld."
 
-**Craft:** The verse completes the intellectual scope: treatises and worldly order. The verb *dṛṣṭavān* — "beheld" — returns to the vision: the sage saw all this.
+**Word-by-word:** *dharmārtha-kāma-yuktāni śāstrāṇi vividhāni ca* — "manifold treatises united with dharma, artha, and kāma"; *loka-yātrā-vidhānaṃ ca* — "and the ordering of the world's going-on," *loka-yātrā* = the course of worldly life; *sarvaṃ tad dṛṣṭavān ṛṣiḥ* — "all that the sage beheld/saw."
 
-**The human moment:** The epic's encyclopedia is grounded in the seer's vision, not in research.
+**Imagery, sound & craft:** The verse completes the intellectual scope: treatises and worldly order. The verb *dṛṣṭavān* — "beheld" — returns to the vision: the sage saw all this. Knowledge here is not compiled but *seen*, continuous with verses 41–42's yogic beholding: the encyclopedia's warrant is the seer's eye. *Lokayātrā* is the lovely compound — the world's "going-on," its traffic and procession — and *vidhāna*, its ordering-arrangement, promises the text will show how the procession is kept in order.
 
-**Significance:** BORI CE 1.1.47.
+**The human moment:** The epic's encyclopedia is grounded in the seer's vision, not in research. The claim doubles the epic's authority: what other texts learn, Vyāsa saw.
+
+**Significance:** BORI CE 1.1.47. Treatises + world-order close the scope-catalogue's intellectual wing; verse 64 adds the political wing, and 65 will pronounce the whole a definition.
 
 ---
 
@@ -73,15 +79,17 @@
 
 > नीतिर्भरतवंशस्य विस्तारश्चैव सर्वशः। इतिहासाः सवैयाख्या विविधाः श्रुतयोऽपि च ॥ ६४ ॥
 
-**What happens:** "The statecraft and full expanse of the Bharata lineage, chronicles accompanied by expositions, and diverse Vedic revelations."
+**Translation:** "The statecraft and full expanse of the Bharata lineage, chronicles accompanied by expositions, and diverse Vedic revelations."
 
-**Word-by-word:** *nītir bharata-vaṃśasya* (the statecraft of the Bharata lineage — *nīti* = polity, conduct) · *vistāraś caiva sarvaśaḥ* (and its full expanse) · *itihāsāḥ saha-vyākhyāḥ* (chronicles with expositions) · *vividhāḥ śrutaya 'pi ca* (and diverse Vedic revelations).
+**What happens:** The political and literary inventory: the statecraft and full expanse of the Bharata lineage, chronicles accompanied by expositions, and diverse revelations.
 
-**Craft:** The verse names the epic's own genres: polity (*nīti*), lineage (*vaṃśa*), history (*itihāsa*), revelation (*śruti*). The scope is literary as well as cosmic.
+**Word-by-word:** *nītir bharata-vaṃśasya* — "the statecraft (*nīti* = polity, conduct, wise policy) of the Bharata lineage"; *vistāraś caiva sarvaśaḥ* — "and [its] full expanse, everywhere"; *itihāsāḥ sahaja-vyākhyāḥ* — "chronicles together with expositions"; *vividhāḥ śrutayaḥ api ca* — "and diverse Vedic revelations (*śruti* = the heard scripture)."
 
-**The human moment:** The work is defined as the total integration of statecraft, history, and revelation.
+**Imagery, sound & craft:** The verse names the epic's own genres: polity (*nīti*), lineage (*vaṃśa*), history (*itihāsa*), revelation (*śruti*). The scope is literary as well as cosmic. *Itihāsāḥ sa-vyākhyāḥ* — histories *with their commentaries* — even promises exegesis inside the work: the text will explain itself. The verb-less catalogue continues its drumbeat; by now the omission of verbs itself asserts that the work simply *contains* these things.
 
-**Significance:** BORI CE 1.1.48 (the first half; the second half at 1.1.48 too in BORI's collation).
+**The human moment:** The work is defined as the total integration of statecraft, history, and revelation. A book claiming *nīti* and *śruti* together claims the palace and the altar in one binding.
+
+**Significance:** BORI CE 1.1.48 (the KM second half † per collation; see recension note). The genre-list completes the *lakṣaṇa* before verse 65 pronounces it.
 
 ---
 
@@ -89,15 +97,17 @@
 
 > इह सर्वमनुक्रान्तमुक्तं ग्रन्थस्य लक्षणम्। संक्षेपेणेतिहासस्य ततो वक्ष्यति विस्तरम् ॥ ६५ ॥
 
-**What happens:** "All this has been set forth in due order here as the defining scope of the work; having stated the chronicle in brief, he will next narrate it in detail."
+**Translation:** "All this has been set forth in due order here as the defining scope of the work; having stated the chronicle in brief, he will next narrate it in detail."
 
-**Word-by-word:** *iha sarvam anukrāntam* (here all is passed in due order — *anukrāntam* = enumerated, traversed) · *uktam granthasya lakṣaṇam* (the defining scope of the work is stated — *lakṣaṇa* = definition, scope) · *saṃkṣepeṇetihāsasya* (the chronicle in brief) · *tato vakṣyati vistaram* (he will then narrate the detail).
+**What happens:** The catalogue is sealed with a definition: all this, passed in due order, is the work's defining scope — the chronicle stated briefly; the detail will follow.
 
-**Craft:** The verse is the epic's self-description: this is the *lakṣaṇa* — the defining scope — of the grantha. The brief is stated; the detail will follow. The Anukramaṇikā is precisely this enumeration.
+**Word-by-word:** *iha sarvam anukrāntam* — "here all [has been] passed in due order," *anukrāntam* = enumerated, traversed in sequence; *uktam granthasya lakṣaṇam* — "the defining scope (*lakṣaṇa* = definition, characteristic mark) of the work (*grantha*) is stated"; *saṃkṣepeṇetihāsasya* — "[having told] the chronicle in brief"; *tato vakṣyati vistaram* — "then he will narrate the detail/expansion."
 
-**The human moment:** The teller steps back and names what the work is before unfolding it.
+**Imagery, sound & craft:** The verse is the epic's self-description: this is the *lakṣaṇa* — the defining scope — of the grantha. The brief is stated; the detail will follow. The Anukramaṇikā is precisely this enumeration. *Anukrāntam* is the chapter's own etymology performed: *anu-krama*, "after-stepping," the stepping-through of contents that gives the Anukramaṇikā its name. The text names its own method in the act of using it.
 
-**Significance:** BORI CE 1.1.48 (the KM-only second half †).
+**The human moment:** The teller steps back and names what the work is before unfolding it. A definition offered before a hundred thousand verses is an act of confidence — the architect shows the blueprint before the building.
+
+**Significance:** BORI CE 1.1.48 (the KM-only second half †). The verse is the Anukramaṇikā's charter: enumeration now, expansion later — the programme the rest of adhyāya 1 will execute parva by parva.
 
 ---
 
@@ -105,15 +115,17 @@
 
 > विस्ती्यैतन्महज्ज्ञानमृषिः संक्षिप्य चाब्रवीत्। इष्टं हि विदुषां लोके समासव्यासधारणम् ॥ ६६ ॥
 
-**What happens:** "Having expanded this great body of knowledge, the sage also proclaimed it in abridged form; for among the learned in this world, mastery of both condensation and elaboration is prized."
+**Translation:** "Having expanded this great body of knowledge, the sage also proclaimed it in abridged form; for among the learned in this world, mastery of both condensation and elaboration is prized."
 
-**Word-by-word:** *vistīrya etan mahaj jñānam* (having expanded this great knowledge) · *ṛṣiḥ saṃkṣipya cābravīt* (the sage also proclaimed it in abridged form) · *iṣṭaṃ hi viduṣāṃ loke* (for among the learned in the world it is prized) · *samāsa-vyāsa-dhāraṇam* (mastery of condensation and elaboration — *samāsa* = brief, *vyāsa* = expanded).
+**What happens:** The textual theory in one verse: the sage expanded this great knowledge, and also proclaimed it abridged — for the learned prize mastery of both condensation and elaboration.
 
-**Craft:** The verse is the textual theory: the same knowledge in two forms. The word *vyāsa* puns on the sage's name — the "expansion" is his nature.
+**Word-by-word:** *vistīrya etan mahaj jñānam* — "having expanded/spread out this great knowledge"; *ṛṣiḥ saṃkṣipya ca abravīt* — "the sage also proclaimed [it], having condensed [it]"; *iṣṭaṃ hi viduṣāṃ loke* — "for among the learned in the world [it is] prized/desired"; *samāsa-vyāsa-dhāraṇam* — "the holding of both abridgement and expansion," *samāsa* = compression, *vyāsa* = elaboration.
 
-**The human moment:** The learned value both forms; the epic exists in both.
+**Imagery, sound & craft:** The verse is the textual theory: the same knowledge in two forms. The word *vyāsa* puns on the sage's name — the "expansion" is his nature. *Samāsa* and *vyāsa* are also grammatical terms (compound and analysis), so the verse quietly aligns textual abridgement with linguistic condensation: the epic obeys the laws of Sanskrit itself. *Dhāraṇam*, "holding," makes mastery a retention — the scholar carries both forms in memory.
 
-**Significance:** BORI CE 1.1.49.
+**The human moment:** The learned value both forms; the epic exists in both. A text that survives by being digestible *and* oceanic has solved transmission: summary for the memory, ocean for the lifetime.
+
+**Significance:** BORI CE 1.1.49. The verse founds the threefold architecture of verses 78–80: expansion (100,000), core (24,000), condensation (150) are the *vyāsa/samāsa* pair made bibliographic.
 
 ---
 
@@ -121,15 +133,17 @@
 
 > मन्वादि भारतं केचिदास्तीकादि तथाऽपरे। तथोपरिचराद्यन्ये विप्राः सम्यगधीयिरे ॥ ६७ ॥
 
-**What happens:** "Some Brāhmaṇas duly study the Bhārata beginning with Manu, others beginning with Āstīka, and still others beginning with Uparicara."
+**Translation:** "Some Brāhmaṇas duly study the Bhārata beginning with Manu, others beginning with Āstīka, and still others beginning with Uparicara."
 
-**Word-by-word:** *manvādi bhārataṃ kecit* (some [study] the Bhārata beginning with Manu) · *āstīkādi tathā 'pare* (others beginning with Āstīka) · *tathoparicārādy anye* (still others beginning with Uparicara) · *viprāḥ samyag adhīyire* (the brāhmaṇas study duly).
+**What happens:** The recitation traditions are recorded: some brāhmaṇas study the Bhārata from Manu's opening, others from Āstīka's, still others from Uparicara's.
 
-**Craft:** The verse records the traditional recitation openings: Manu, Āstīka, Uparicara — three different starting points of the epic. The text's transmission is not monolithic; it has schools.
+**Word-by-word:** *manvādi bhārataṃ kecit* — "some [study] the Bhārata beginning with Manu"; *āstīkādi tathā 'pare* — "others likewise beginning with Āstīka"; *tathauparicārādy anye* — "still others beginning with Uparicara"; *viprāḥ samyag adhīyire* — "the brāhmaṇas study [it] duly, properly."
 
-**The human moment:** The epic is lived differently by different traditions — its openings vary.
+**Imagery, sound & craft:** The verse records the traditional recitation openings: Manu, Āstīka, Uparicara — three different starting points of the epic. The text's transmission is not monolithic; it has schools. Each opening is a different door into the same house: Manu's cosmogony-genealogy (the very vision of verses 41–60), Āstīka's snake-sacrifice frame, Uparicara's Cedi king — the three traditional *upodghātas*. *Samyak*, "duly," certifies all three as proper study.
 
-**Significance:** BORI CE 1.1.50.
+**The human moment:** The epic is lived differently by different traditions — its openings vary. The text admits its own plurality without anxiety: schools differ in their doors, not in their house.
+
+**Significance:** BORI CE 1.1.50. The three-openings verse is the tradition's map of itself — evidence that the Mahābhārata circulated in recensions and schools long before modern editors sorted them.
 
 ---
 
@@ -137,15 +151,17 @@
 
 > विविधं संहिताज्ञानं दीपयन्ति मनीषिणः। व्याख्यातुं कुशलाः केचिद्वन्थान्धारयितुं परे ॥ ६८ ॥
 
-**What happens:** "The wise illuminate this manifold knowledge of the Saṃhitā: some are skilled in expounding its meaning, while others excel in retaining the sacred text."
+**Translation:** "The wise illuminate this manifold knowledge of the Saṃhitā: some are skilled in expounding its meaning, while others excel in retaining the sacred text."
 
-**Word-by-word:** *vividhaṃ saṃhitā-jñānaṃ dīpayanti manīṣiṇaḥ* (the wise illuminate the manifold knowledge of the Saṃhitā) · *vyākhyātuṃ kuśalāḥ kecit* (some skilled in expounding) · *granthān dhārayituṃ pare* (others in retaining the texts).
+**What happens:** A portrait of the scholarly community at work: the wise illuminate the Saṃhitā's manifold knowledge — some skilled in expounding, others in retaining the text.
 
-**Craft:** The verse is a portrait of the scholarly community: two skills — exposition (*vyākhyā*) and retention (*dhāraṇa*). The epic's survival depends on both.
+**Word-by-word:** *vividhaṃ saṃhitā-jñānaṃ dīpayanti manīṣiṇaḥ* — "the wise illumine the manifold knowledge of the Compilation"; *vyākhyātuṃ kuśalāḥ kecit* — "some skilled at expounding"; *granthān dhārayituṃ pare* — "others at holding/retaining the texts."
 
-**The human moment:** The learned are divided by function but united in service to the text.
+**Imagery, sound & craft:** The verse divides the learned by gift: *vyākhyā*, exposition, and *dhāraṇa*, retention. The epic's survival depends on both. *Dīpayanti*, "they kindle, illuminate," casts scholarship as lamp-lighting — knowledge kept alight by being carried. The pairing is the institution's anatomy: commentators who explain and memorizers who preserve, two orders of mind serving one text.
 
-**Significance:** BORI CE 1.1.51.
+**The human moment:** The learned are divided by function but united in service to the text. The epic acknowledges its own priesthood — and quietly instructs its audience where value lies: in both kinds of carrying.
+
+**Significance:** BORI CE 1.1.51. With verse 66's *samāsa-vyāsa-dhāraṇa*, this verse completes the Anukramaṇikā's sociology of transmission: forms, schools, and skilled persons are the three carriers of the work.
 
 ---
 
@@ -153,15 +169,17 @@
 
 > तपसा ब्रह्मचर्येण व्यस्य वेदं सनातनम्। इतिहासमिमं चक्रे पुण्यं सत्यवतीत्सुतः ॥ ६९ ॥
 
-**What happens:** "Through austerity and celibate discipline, having divided and arranged the eternal Veda, the son of Satyavatī composed this sacred Itihāsa."
+**Translation:** "Through austerity and celibate discipline, having divided and arranged the eternal Veda, the son of Satyavatī composed this sacred Itihāsa."
 
-**Word-by-word:** *tapasā brahmacaryeṇa* (through austerity and celibate discipline) · *vyasya vedaṃ sanātanam* (having divided the eternal Veda) · *itihāsam imaṃ cakre puṇyam* (composed this sacred chronicle) · *satyavatī-sutaḥ* (the son of Satyavatī).
+**What happens:** The composition formula recurs, now in its transmission context: through tapas and brahmacarya, having divided the eternal Veda, Satyavatī's son composed this sacred Itihāsa.
 
-**Craft:** The verse repeats the composition formula (as at 1.1.39), this time attaching it to the transmission context. The dual feat — Veda-division and Bhārata-composition — is the epic's charter.
+**Word-by-word:** *tapasā brahmacaryeṇa* — "through austerity and celibate discipline"; *vyasya vedaṃ sanātanam* — "having divided/arranged the eternal Veda"; *itihāsam imaṃ cakre puṇyam* — "composed this sacred chronicle"; *satyavatī-sutaḥ* — "the son of Satyavatī," Vyāsa.
 
-**The human moment:** Composition is again an ascetic act: tapas and brahmacarya precede the work.
+**Imagery, sound & craft:** The verse repeats the composition formula (as at 1.1.39), this time attaching it to the transmission context. The dual feat — Veda-division and Bhārata-composition — is the epic's charter. The repetition itself is craft: the text tolls its origin-formula at each structural joint, the way a bell is struck again at each hour. *Vyāsa* the name *means* the divider (*vi-asya*) — the verse's *vyasya* ("having divided") makes the etymology audible.
 
-**Significance:** BORI CE 1.1.52.
+**The human moment:** Composition is again an ascetic act: tapas and brahmacarya precede the work. The formula insists, twice now, that this book was not written the way books are usually written — it was undergone.
+
+**Significance:** BORI CE 1.1.52. The repeated charter verse anchors composition to the transmission account: the text that schools expound and retainers hold was born of austerity, and the claim is renewed each time the frame turns.
 
 ---
 
@@ -169,15 +187,17 @@
 
 > पराशरात्मजो विद्धान्त्रह्मर्षिः संशितव्रतः। मातुर्नियोगाद्द्धर्मात्मा गाङ्गेयस्य च धीमतः ॥ ७० ॥
 
-**What happens:** "That learned Brahmarṣi of sharpened vows, the righteous son of Parāśara — acting at the command of his mother and of the sagacious son of Gaṅgā [Bhīṣma]—"
+**Translation:** "That learned Brahmarṣi of sharpened vows, the righteous son of Parāśara — acting at the command of his mother and of the sagacious son of Gaṅgā [Bhīṣma] —"
 
-**Word-by-word:** *parāśarātmajo vidvān* (the learned son of Parāśara) · *brahmarṣiḥ saṃśita-vrataḥ* (the Brahmarṣi of sharpened vows) · *mātur niyogāt* (at the command of his mother) · *dharmātmā gāṅgeyasya ca dhīmataḥ* (the righteous one, and of the sagacious son of Gaṅgā).
+**What happens:** The mandate verse: the learned son of Parāśara, Brahmarṣi of sharpened vows, righteous — acting at his mother's command and at sagacious Gaṅgeya's (Bhīṣma's).
 
-**Craft:** The verse is the mandate: Vyāsa acts at the command of Satyavatī (his mother) and Bhīṣma (Gaṅgā's son) — the two figures who will frame the epic's dynastic story. The sentence continues into the next verse.
+**Word-by-word:** *parāśarātmajo vidvān* — "the learned son of Parāśara"; *brahmarṣiḥ saṃśita-vrataḥ* — "the Brahmarṣi of sharpened vows"; *mātur niyogāt* — "at the command (*niyoga*) of his mother"; *dharmātmā gāṅgeyasya ca dhīmataḥ* — "the righteous-souled one, and of the sagacious son of Gaṅgā."
 
-**The human moment:** The composition is not only ascetic but obedient — Vyāsa's work is a duty to mother and family order.
+**Imagery, sound & craft:** The verse is the mandate: Vyāsa acts at the command of Satyavatī (his mother) and Bhīṣma (Gaṅgā's son) — the two figures who will frame the epic's dynastic story. The sentence continues into the next verse. *Niyoga* is the loaded word — appointment, injunction, also the levirate duty of the next verse: the same word commands both text and progeny, binding authorship and dynasty in one obligation. *Saṃśita-vrataḥ*, "of whetted vows," returns from 1.1.6.
 
-**Significance:** BORI CE 1.1.53.
+**The human moment:** The composition is not only ascetic but obedient — Vyāsa's work is a duty to mother and family order. The sage who saw the cosmos acts, here, as a son: the epic's origin is filial as much as visionary.
+
+**Significance:** BORI CE 1.1.53. The mandate (mother + Bhīṣma) authorizes everything that follows — the begetting of heirs (71) and the composition (69) alike. Authority in this text flows through command received, not genius asserted.
 
 ---
 
@@ -185,15 +205,17 @@
 
 > क्षेत्रे विचित्रवीर्यस्य कृष्णद्ैपायनः पुरा। त्रीनग्रीनिव कौरव्याञ्जनयामास वीर्यवान् ॥ ७१ ॥
 
-**What happens:** "In days of yore, potent Kṛṣṇa Dvaipāyana engendered in the field [wives] of Vicitravīrya three Kaurava heirs, like unto the three sacred sacrificial fires."
+**Translation:** "In days of yore, potent Kṛṣṇa Dvaipāyana engendered in the field [wives] of Vicitravīrya three Kaurava heirs, like unto the three sacred sacrificial fires."
 
-**Word-by-word:** *kṣetre vicitravīryasya* (in Vicitravīrya's field — the levirate niyoga) · *kṛṣṇadvaipāyanaḥ purā* (Kṛṣṇa Dvaipāyana of old) · *trīn agnīn iva kauravyān janayāmāsa* (engendered three Kaurava heirs like the three fires) · *vīryavān* (potent).
+**What happens:** The dynastic pivot: Kṛṣṇa Dvaipāyana, in Vicitravīrya's field, engendered three Kaurava heirs — like the three sacred fires.
 
-**Craft:** The verse is the epic's dynastic pivot: Vyāsa, by niyoga, fathers the three heirs — Dhṛtarāṣṭra, Pāṇḍu, Vidura — like three sacred fires. The simile is ritual: the heirs are fires of the lineage.
+**Word-by-word:** *kṣetre vicitravīryasya* — "in the field of Vicitravīrya," the wives in the levirate *niyoga*; *kṛṣṇadvaipāyanaḥ purā* — "Kṛṣṇa Dvaipāyana of old"; *trīn agnīn iva kauravyān janayāmāsa* — "he engendered three Kauravas like the three fires"; *vīryavān* — "potent, virile."
 
-**The human moment:** The composition of the text and the generation of the dynasty are the same act: Vyāsa creates both.
+**Imagery, sound & craft:** The verse is the epic's dynastic pivot: Vyāsa, by niyoga, fathers the three heirs — Dhṛtarāṣṭra, Pāṇḍu, Vidura — like three sacred fires. The simile is ritual: the heirs are fires of the lineage. *Kṣetra*, "field," is the text's own agricultural metaphor for the wife as field and the husband as seed-sower — the verse keeps the metaphor dead-serious: lineage is husbandry, and the dying king's field must be sown. The three fires — gārhapatya, āhavanīya, dakṣiṇāgni — make the three sons altar-flames of the house.
 
-**Significance:** BORI CE 1.1.54.
+**The human moment:** The composition of the text and the generation of the dynasty are the same act: Vyāsa creates both. The author stands inside his own story's causal chain — father of its protagonists, composer of their tale.
+
+**Significance:** BORI CE 1.1.54. Everything in the epic unfolds from this begetting: blind king, doomed king, wise counselor — the three fires whose light and burning are the plot.
 
 ---
 
@@ -201,15 +223,17 @@
 
 > उत्पाद्य धृतराष्ट्रं च पाण्डुं विदुरमेव च। जगाम तपसे धीमान्युनरेवाश्रमं प्रति ॥ ७२ ॥
 
-**What happens:** "Having begotten Dhṛtarāṣṭra, Pāṇḍu, and Vidura as well, the wise sage departed once more unto his hermitage to practice austerity."
+**Translation:** "Having begotten Dhṛtarāṣṭra, Pāṇḍu, and Vidura as well, the wise sage departed once more unto his hermitage to practice austerity."
 
-**Word-by-word:** *utpādya dhṛtarāṣṭraṃ ca pāṇḍuṃ viduram eva ca* (having begotten Dhṛtarāṣṭra, Pāṇḍu, and Vidura) · *jagāma tapase dhīmān* (the wise one went for austerity) · *punar evāśramaṃ prati* (once more to the hermitage).
+**What happens:** The niyoga done, the names now spoken — Dhṛtarāṣṭra, Pāṇḍu, Vidura — Vyāsa departs once more to his hermitage for austerity.
 
-**Craft:** The verse is the return: the niyoga done, Vyāsa re-enters the ascetic life. His kingship of the lineage is complete; his work is the text.
+**Word-by-word:** *utpādya dhṛtarāṣṭraṃ ca pāṇḍuṃ viduram eva ca* — "having begotten Dhṛtarāṣṭra, Pāṇḍu, and Vidura as well"; *jagāma tapase dhīmān* — "the wise one went unto austerity"; *punar evāśramaṃ prati* — "once more toward the hermitage."
 
-**The human moment:** The sage's role in the dynasty is transient; his enduring role is tapas and composition.
+**Imagery, sound & craft:** The verse is the return: the niyoga done, Vyāsa re-enters the ascetic life. His kingship of the lineage is complete; his work is the text. The naming deferred from verse 71 arrives now — three names in a row like three doorways opening onto three fates. *Punar eva*, "once more," stresses the rhythm of the sage's life: duty discharged in the world, then the hermitage resumed, as before.
 
-**Significance:** BORI CE 1.1.55.
+**The human moment:** The sage's role in the dynasty is transient; his enduring role is tapas and composition. He fathers the epic's actors and leaves them — the author's exit is built into the story as its first abdication.
+
+**Significance:** BORI CE 1.1.55. The return closes the dynastic parenthesis: officers of the plot are generated, the generator withdraws. What remains for Vyāsa is the telling itself.
 
 ---
 
@@ -217,15 +241,17 @@
 
 > तेषु जातेषु वृद्द्देषु गतेषु परमां गतिम्। अब्रवीद्भारतं लोके मानुषेऽस्मिन्महानृषिः ॥ ७३ ॥
 
-**What happens:** "When they had been born, grown to maturity, and departed unto the highest state [death], the great sage proclaimed the Bhārata in this human world."
+**Translation:** "When they had been born, grown to maturity, and departed unto the highest state [death], the great sage proclaimed the Bhārata in this human world."
 
-**Word-by-word:** *teṣu jāteṣu vṛddheṣu* (when they had been born and grown) · *gateṣu paramāṃ gatim* (and departed to the highest state) · *abravīd bhārataṃ loke mānuṣe 'smin* (he proclaimed the Bhārata in this human world) · *mahān ṛṣiḥ* (the great sage).
+**What happens:** The proclamation is timed after the heirs' lifetimes: born, grown, and gone to the highest state — then the great sage proclaimed the Bhārata in this human world.
 
-**Craft:** The verse times the proclamation: after the heirs' lifetimes. The epic is told to the human world when its protagonists have passed — the perspective is retrospective, complete.
+**Word-by-word:** *teṣu jāteṣu vṛddheṣu* — "when they had been born and grown great"; *gateṣu paramāṃ gatim* — "and departed to the highest state," death; *abravīd bhārataṃ loke mānuṣe 'smin* — "he proclaimed the Bhārata in this human world"; *mahān ṛṣiḥ* — "the great sage."
 
-**The human moment:** The tale exists after the events; the teller's world is the world of aftermath.
+**Imagery, sound & craft:** The verse times the proclamation: after the heirs' lifetimes. The epic is told to the human world when its protagonists have passed — the perspective is retrospective, complete. The locative absolutes — *jāteṣu... vṛddheṣu... gateṣu* — tick off a whole biography in grammar: born, grown, gone. Only when the story is *finished* can it be told whole; the teller's world is the world of aftermath.
 
-**Significance:** BORI CE 1.1.56.
+**The human moment:** The tale exists after the events; the teller's world is the world of aftermath. Vyāsa proclaims when there is no one left to contradict him — the epic's completeness is its elegy.
+
+**Significance:** BORI CE 1.1.56. The verse fixes the frame's temporality: composition (69) belongs to the heirs' generation, proclamation (73) to the generation after their deaths. The gap is the epic's own distance from its events.
 
 ---
 
@@ -233,15 +259,17 @@
 
 > जनमेजयेन पृष्टः सन्त्राह्मणैश्च सहस्रशः। शशास शिष्यमासीनं वैशांपायनमन्तिके ॥ ७४ ॥
 
-**What happens:** "Questioned by King Janamejaya and by Brāhmaṇas in their thousands, he commanded his disciple Vaiśampāyana, who was seated close by."
+**Translation:** "Questioned by King Janamejaya and by Brāhmaṇas in their thousands, he commanded his disciple Vaiśampāyana, who was seated close by."
 
-**Word-by-word:** *janamejayena pṛṣṭaḥ* (questioned by Janamejaya) · *sa brāhmaṇaiś ca sahasraśaḥ* (and by brāhmaṇas in their thousands) · *śaśāsa śiṣyam āsīnaṃ vaiśaṃpāyanam antike* (he commanded his seated disciple Vaiśampāyana, nearby).
+**What happens:** The frame's hinge closes: questioned by Janamejaya and by brāhmaṇas in their thousands, Vyāsa commands his seated-nearby disciple Vaiśampāyana.
 
-**Craft:** The verse is the frame's hinge: the question (Janamejaya) and the command (Vaiśampāyana). The recitation is authorized — a commanded telling.
+**Word-by-word:** *janamejayena pṛṣṭaḥ* — "questioned by Janamejaya"; *sa brāhmaṇaiś ca sahasraśaḥ* — "and by brāhmaṇas in their thousands"; *śaśāsa śiṣyam āsīnaṃ vaiśampāyanam antike* — "he commanded his disciple Vaiśampāyana, seated nearby."
 
-**The human moment:** The epic's inner audience (Janamejaya) and its first reciter (Vaiśampāyana) are brought together.
+**Imagery, sound & craft:** The verse is the frame's hinge: the question (Janamejaya) and the command (Vaiśampāyana). The recitation is authorized — a commanded telling. *Śaśāsa* — "he commanded, instructed, ruled" — is the verb of kings and teachers alike: the recitation that follows proceeds under orders, as a realm proceeds under a king. The disciple already seated *antike*, "at hand," has been waiting in the text since verse 18 — the command merely formalizes the boy's presence.
 
-**Significance:** BORI CE 1.1.57.
+**The human moment:** The epic's inner audience (Janamejaya) and its first reciter (Vaiśampāyana) are brought together. Question above, command below: the text's transmission runs on this two-stroke engine from here on.
+
+**Significance:** BORI CE 1.1.57. With 1.1.27 ("by Dvaipāyana's command") this verse certifies the inner recitation's legality — Vaiśampāyana speaks because he was told to, in the presence of the questioner.
 
 ---
 
@@ -249,15 +277,17 @@
 
 > स सदस्यैः सहासीनं श्रावयामास भारतम्। कर्मान्तरेषु यज्ञस्य चोद्यमानः पुनः पुनः ॥ ७५ ॥
 
-**What happens:** "Repeatedly urged during the ritual intervals of the sacrifice, he caused [Janamejaya], seated together with the sacrificial priests, to hear the Bhārata."
+**Translation:** "Repeatedly urged during the ritual intervals of the sacrifice, he caused [Janamejaya], seated together with the sacrificial priests, to hear the Bhārata."
 
-**Word-by-word:** *sa sadasyaiḥ sahāsīnam* (him seated with the sacrificial priests) · *śrāvayāmāsa bhāratam* (he caused [him] to hear the Bhārata) · *karmāntareṣu yajñasya* (in the intervals of the sacrifice's rites) · *codyamānaḥ punaḥ punaḥ* (urged again and again).
+**What happens:** The recitation scene: urging again and again in the sacrifice's ritual intervals, Vaiśampāyana makes the king seated with the priests hear the Bhārata.
 
-**Craft:** The verse is the recitation scene: the king and priests hear the tale in the intervals of the sacrifice. The frame is complete — the epic is a sacrificial interlude.
+**Word-by-word:** *sa sadasyaiḥ sahāsīnam* — "him, seated together with the *sadasyas*, the sacrificial priests"; *śrāvayāmāsa bhāratam* — "he caused [him] to hear the Bhārata"; *karmāntareṣu yajñasya* — "in the intervals between the rites of the sacrifice"; *codyamānaḥ punaḥ punaḥ* — "being urged, prompted, again and again."
 
-**The human moment:** The tale fills the ritual gaps; the sacrifice and the story are interwoven.
+**Imagery, sound & craft:** The verse is the recitation scene: the king and priests hear the tale in the intervals of the sacrifice. The frame is complete — the epic is a sacrificial interlude. The causative *śrāvayāmāsa* — "he *made* him hear" — keeps the command-structure audible: hearing itself is administered. And *punaḥ punaḥ*, "again and again," describes the rhythm of a twelve-year telling in the gaps of rite — the epic filling the silences of sacrifice.
 
-**Significance:** BORI CE 1.1.58.
+**The human moment:** The tale fills the ritual gaps; the sacrifice and the story are interwoven. A kingdom's penance becomes a library's birthplace — vengeance's altar hosts the teaching that will outlast the vengeance.
+
+**Significance:** BORI CE 1.1.58. The inner frame is now fully sealed: command (74), recitation (75), audience (Janamejaya with priests). Sauti's outer telling (1.1.16–20) is authorized by exact symmetry.
 
 ---
 
@@ -265,15 +295,17 @@
 
 > विस्तारं कुरुवंशस्य गान्धार्या धर्मशीलताम्। क्षत्तुः प्रज्ञां धृतिं कुन्त्याः सम्यग्द्रैपायनोब्रवीत् ॥ ७६ ॥
 
-**What happens:** "Dvaipāyana duly recounted the expansion of the Kuru lineage, the steadfast righteousness of Gāndhārī, the discerning wisdom of Vidura, and the enduring fortitude of Kuntī."
+**Translation:** "Dvaipāyana duly recounted the expansion of the Kuru lineage, the steadfast righteousness of Gāndhārī, the discerning wisdom of Vidura, and the enduring fortitude of Kuntī."
 
-**Word-by-word:** *vistāraṃ kuru-vaṃśasya* (the expansion of the Kuru lineage) · *gāndhāryā dharma-śīlatām* (Gāndhārī's righteousness — *dharma-śīla* = whose character is dharma) · *kṣattuḥ prajñām* (Vidura's wisdom — *kṣattṛ* = Vidura, the sūta-born) · *dhṛtiṃ kuntyāḥ* (Kuntī's fortitude).
+**What happens:** The content-catalogue turns moral: Vyāsa duly recounted the Kuru lineage's expansion, Gāndhārī's dharma-character, Vidura's wisdom, and Kuntī's fortitude.
 
-**Craft:** The verse is a catalogue of virtues attached to persons: lineage, righteousness, wisdom, fortitude. The epic's moral palette is sketched.
+**Word-by-word:** *vistāraṃ kuru-vaṃśasya* — "the expansion of the Kuru lineage"; *gāndhāryā dharma-śīlatām* — "Gāndhārī's being-of-dharma-character," *dharma-śīla* = whose nature is dharma; *kṣattuḥ prajñām* — "the wisdom of the Kṣattṛ," Vidura; *dhṛtiṃ kuntyāḥ* — "the fortitude/endurance of Kuntī"; *samyag draipāyano 'bravīt* — "Dvaipāyana duly [rightly] recounted."
 
-**The human moment:** The exemplars are the epic's own characters — the tale's moral content is embedded in its people.
+**Imagery, sound & craft:** The verse is a catalogue of virtues attached to persons: lineage, righteousness, wisdom, fortitude. The epic's moral palette is sketched. Four accusatives hang on the single verb *abravīt* at the verse's end — the syntax itself enumerates before it concludes, as the epic will. *Dharma-śīlatā* for Gāndhārī is a quiet marvel: the blindfolded queen of the doomed house praised first for dharma — the text insists on her rectitude before its catastrophe.
 
-**Significance:** BORI CE 1.1.59.
+**The human moment:** The exemplars are the epic's own characters — the tale's moral content is embedded in its people. Before transgression is narrated, the virtues it will violate are named.
+
+**Significance:** BORI CE 1.1.59. The verse begins the closing moral inventory (76–77) that fixes the epic's ethical geometry before the architecture verses (78–80) fix its size.
 
 ---
 
@@ -281,15 +313,17 @@
 
 > वासुदेवस्य माहात्म्यं पाण्डवानां च सत्यताम्। दुर्वृतं धार्तराष्ट्राणामुक्तवान्भगवानृषिः ॥ ७७ ॥
 
-**What happens:** "The Blessed Sage likewise proclaimed the supreme majesty of Vāsudeva, the truthfulness of the Pāṇḍavas, and the wicked conduct of the sons of Dhṛtarāṣṭra."
+**Translation:** "The Blessed Sage likewise proclaimed the supreme majesty of Vāsudeva, the truthfulness of the Pāṇḍavas, and the wicked conduct of the sons of Dhṛtarāṣṭra."
 
-**Word-by-word:** *vāsudevasya māhātmyam* (the majesty of Vāsudeva) · *pāṇḍavānāṃ ca satyatām* (the truthfulness of the Pāṇḍavas) · *durvṛttaṃ dhārtarāṣṭrāṇām* (the wicked conduct of the Dhārtarāṣṭras) · *uktavān bhagavān ṛṣiḥ* (the Blessed Sage proclaimed).
+**What happens:** The moral triad completes: the Blessed Sage proclaimed Vāsudeva's supreme majesty, the Pāṇḍavas' truthfulness, and the wicked conduct of the Dhārtarāṣṭras.
 
-**Craft:** The verse is a moral triad: Vāsudeva's majesty, the Pāṇḍavas' truth, the Dhārtarāṣṭras' wickedness. The epic's ethical geometry is drawn.
+**Word-by-word:** *vāsudevasya māhātmyam* — "the great-souledness/majesty of Vāsudeva," Kṛṣṇa; *pāṇḍavānāṃ ca satyatām* — "and the truthfulness of the Pāṇḍavas"; *durvṛttaṃ dhārtarāṣṭrāṇām* — "the ill-conduct of the sons of Dhṛtarāṣṭra"; *uktavān bhagavān ṛṣiḥ* — "the Blessed Sage proclaimed."
 
-**The human moment:** The tale's moral landscape is fixed: the divine, the true, and the wicked.
+**Imagery, sound & craft:** The verse is a moral triad: Vāsudeva's majesty, the Pāṇḍavas' truth, the Dhārtarāṣṭras' wickedness. The epic's ethical geometry is drawn. The three abstract nouns — *māhātmya*, *satyatā*, *durvṛtta* — ascend and crash in one line: divinity, virtue, vice. And the speaker is *bhagavān ṛṣiḥ*, the Blessed Sage — Vyāsa with the god-title returned (cf. 1.1.33), as if the inventory itself were a benediction.
 
-**Significance:** BORI CE 1.1.60.
+**The human moment:** The tale's moral landscape is fixed: the divine, the true, and the wicked. Before a single deed is narrated, the reader knows where the sympathies lie — the epic's judgments precede its evidence, as a frame always does.
+
+**Significance:** BORI CE 1.1.60. With 76 this verse is the epic's ethical frontispiece: four virtues and one vice, five faces of the coming storm, named before the enumeration of parvas begins.
 
 ---
 
@@ -297,15 +331,17 @@
 
 > इदं शतसहस्रं तु श्वोकानां पुण्यकर्मणाम्। उपाख्यानैः सह ज्ञेयं श्राव्यं भारतमुत्तमम् ॥ ७८ ॥
 
-**What happens:** "This work of one hundred thousand verses of righteous deeds, together with its subordinate narratives, is to be known as the supreme Bhārata worthy of recitation."
+**Translation:** "This work of one hundred thousand verses of righteous deeds, together with its subordinate narratives, is to be known as the supreme Bhārata worthy of recitation."
 
-**Word-by-word:** *idaṃ śata-sahasraṃ tu ślokānāṃ puṇya-karmaṇām* (this hundred-thousand[-verse work] of righteous deeds) · *upākhyānaiḥ saha* (with the subordinate narratives) · *jñeyaṃ śrāvyaṃ bhāratam uttamam* (is to be known as the supreme Bhārata worthy of recitation).
+**What happens:** The first size-specification: this work — a hundred thousand verses of righteous deeds, with its subordinate narratives — is the supreme Bhārata, fit to be heard.
 
-**Craft:** The verse is the first specification of the text's size: 100,000 verses with the subordinate tales. The number is the epic's traditional claim.
+**Word-by-word:** *idaṃ śata-sahasraṃ tu ślokānāṃ puṇya-karmaṇām* — "this [work], a hundred-thousand of verses, of righteous deeds"; *upākhyānaiḥ saha* — "together with the subordinate narratives"; *jñeyaṃ śrāvyaṃ bhāratam uttamam* — "[it is] to be known, fit-to-be-heard, the supreme Bhārata."
 
-**The human moment:** The work's monumental scale is asserted — a hundred thousand verses of righteous deeds.
+**Imagery, sound & craft:** The verse is the first specification of the text's size: 100,000 verses with the subordinate tales. The number is the epic's traditional claim. *Śata-sahasra* — "a hundred thousand" — lands with the weight of the whole tradition behind it: the ocean-text, epics within the epic, *upākhyānas* nested like cities in a kingdom. *Śrāvya*, "to-be-heard," keeps the work's oral being vocal even in its bibliographic self-description.
 
-**Significance:** KM-only †. BORI CE omits this verse; the critical edition's text-sizes differ.
+**The human moment:** The work's monumental scale is asserted — a hundred thousand verses of righteous deeds. To promise that much telling is to promise a life's listening; the audience at Naimiṣa is being offered twelve years' worth of nights.
+
+**Significance:** KM-only †. BORI CE omits this verse; the critical edition's text-sizes differ. The Southern tradition preserves the full ocean-claim in the frame itself.
 
 ---
 
@@ -313,15 +349,17 @@
 
 > चतुर्विशतिसाहस्रीं चक्रे भारतसंहिताम्। उपाख्यानैर्विना तावद्धारतं प्रोच्यते बुधैः ॥ ७९ ॥
 
-**What happens:** "He composed a Bhārata-saṃhitā of twenty-four thousand verses; that much alone, without the subordinate narratives, is called the Bhārata by the learned."
+**Translation:** "He composed a Bhārata-saṃhitā of twenty-four thousand verses; that much alone, without the subordinate narratives, is called the Bhārata by the learned."
 
-**Word-by-word:** *caturviṃśati-sāhasrīṃ cakre bhārata-saṃhitām* (he composed the twenty-four-thousand[-verse] Bhārata-saṃhitā) · *upākhyānair vinā tāvat* (that much, without the subordinate narratives) · *dhārataṃ procyate budhaiḥ* (is called the Bhārata by the learned).
+**What happens:** The second specification: a Bhārata-saṃhitā of twenty-four thousand verses — that much alone, without subordinate tales, is the Bhārata, say the learned.
 
-**Craft:** The verse is the textual architecture's second specification: 24,000 verses, without the subordinate tales. The learned distinguish this core from the larger work.
+**Word-by-word:** *caturviṃśati-sāhasrīṃ cakre bhārata-saṃhitām* — "he composed the twenty-four-thousand[-verse] Bhārata-Compilation"; *upākhyānair vinā tāvat* — "that much alone, without the subordinate narratives"; *bhārataṃ procyate budhaiḥ* — "[it] is called the Bhārata by the wise."
 
-**The human moment:** The text has a core and a periphery; the learned know the difference.
+**Imagery, sound & craft:** The verse is the textual architecture's second specification: 24,000 verses, without the subordinate tales. The learned distinguish this core from the larger work. The ocean (78) is now drained to its river: the *saṃhitā* proper, the narrative spine. *Budhaiḥ*, "by the learned," certifies the distinction socially — this is not the poet's fancy but the scholars' usage, the *dhāraṇa*-community's shelving system (68).
 
-**Significance:** BORI CE 1.1.61.
+**The human moment:** The text has a core and a periphery; the learned know the difference. Every great tradition eventually distinguishes the book from its encrustation — here the distinction is made inside the frame, by the frame's own custodians.
+
+**Significance:** BORI CE 1.1.61. The 24,000-verse core is the *vyāsa* of verse 66 made countable: the expanded main narrative without the *upākhyāna* accretions.
 
 ---
 
@@ -329,52 +367,57 @@
 
 > ततोऽध्यर्धशतं भूयः संक्षेपं कृतवानृषिः। अनुक्रमणिकाध्यायं वृत्तान्तं सर्वपर्वणाम् ॥ ८० ॥
 
-**What happens:** "Thereafter the sage further composed a condensation of one hundred and fifty verses — the Anukramaṇikā chapter summarizing the events of all the Parvas."
+**Translation:** "Thereafter the sage further composed a condensation of one hundred and fifty verses — the Anukramaṇikā chapter summarizing the events of all the Parvas."
 
-**Word-by-word:** *tato 'dhyardha-śataṃ bhūyaḥ* (thereafter, again, a hundred-and-fifty) · *saṃkṣepaṃ kṛtavān ṛṣiḥ* (the sage composed a condensation) · *anukramaṇikādhyāyaṃ* (the Anukramaṇikā chapter) · *vṛttāntaṃ sarva-parvaṇām* (the events-summary of all the parvas).
+**What happens:** The third specification: thereafter the sage made a further condensation of a hundred and fifty verses — the Anukramaṇikā chapter, the events-summary of all the parvas.
 
-**Craft:** The verse is the third specification: the 150-verse Anukramaṇikā — the table of contents of all parvas. The verse names the chapter we are in.
+**Word-by-word:** *tato 'dhyardha-śataṃ bhūyaḥ* — "thereafter, again, a hundred-and-fifty[-verse work]"; *saṃkṣepaṃ kṛtavān ṛṣiḥ* — "the sage composed a condensation"; *anukramaṇikādhyāyaṃ* — "the Anukramaṇikā chapter"; *vṛttāntaṃ sarva-parvaṇām* — "the account-essence of all the parvas."
 
-**The human moment:** The epic's architecture is complete: 100,000, 24,000, 150 — the large, the core, the epitome.
+**Imagery, sound & craft:** The verse is the third specification: the 150-verse Anukramaṇikā — the table of contents of all parvas. The verse names the chapter we are in. The cascade 100,000 → 24,000 → 150 performs the *samāsa* of verse 66 twice over, each stage a compression of the last, until the whole epic stands epitomized in the very list now beginning. *Adhyardha-śatam*, "a hundred and fifty," is oddly precise — the table of contents counts itself.
 
-**Significance:** BORI CE 1.1.62.
+**The human moment:** The epic's architecture is complete: 100,000, 24,000, 150 — the large, the core, the epitome. And the epitome is the chapter the reader is holding: the enumeration that follows is the 150-verse condensation doing its work.
+
+**Significance:** BORI CE 1.1.62. The verse is the hinge of the whole Anukramaṇikāparva: having fixed the text's sizes (78–80), the chapter proceeds to the 150-verse summary itself — the parva-by-parva table of contents.
 
 ---
 
-# Story Analysis
+## Story Analysis
 
-This block is the epic's self-definition and textual history. Sauti first declares the scope: the lineages of Yayāti and Ikṣvāku, the abodes of beings, the threefold esoteric mystery, the Vedas, Yoga, dharma-artha-kāma, the treatises and the ordering of worldly life, statecraft and chronicles — all this the sage beheld, and all this is the defining scope (lakṣaṇa) of the work. The claim is total: the Mahābhārata is not merely a story but an encyclopedia of being, mystery, and human aim, grounded in the seer's vision.
+This block is the epic's self-definition and textual history. Sauti first declares the scope: the lineages of Yayāti and Ikṣvāku, the abodes of beings, the threefold esoteric mystery, the Vedas, Yoga, dharma-artha-kāma, the treatises and the ordering of worldly life, statecraft and chronicles — all this the sage beheld, and all this is the defining scope (*lakṣaṇa*) of the work. The claim is total: the Mahābhārata is not merely a story but an encyclopedia of being, mystery, and human aim, grounded in the seer's vision.
 
 Then the transmission: Vyāsa proclaimed the knowledge in expanded and abridged forms, and the learned prize both. The recitation traditions are recorded — some study from Manu, others from Āstīka, others from Uparicara — and the scholarly community divides into expounders and retainers. The composition is located in the dynasty: the son of Satyavatī, at the command of his mother and of Bhīṣma, engendered in Vicitravīrya's field three Kaurava heirs like sacred fires — Dhṛtarāṣṭra, Pāṇḍu, Vidura — then returned to austerity, and after their passing commanded Vaiśampāyana to recite the Bhārata at Janamejaya's sacrifice.
 
 The block closes with the work's moral and textual architecture. The exemplars are named — Gāndhārī's righteousness, Vidura's wisdom, Kuntī's fortitude, Vāsudeva's majesty, the Pāṇḍavas' truthfulness, the Dhārtarāṣṭras' wickedness — and the threefold text is fixed: the 100,000-verse Mahābhārata with its subordinate tales, the 24,000-verse Bhārata without them, and the 150-verse Anukramaṇikā epitome that we are, at this very moment, inside.
 
-**The arc, scene by scene:**
+### The arc, scene by scene
 
-1. **The scope (61–65):** lineages, abodes, mystery, Veda, Yoga, the three aims, treatises, statecraft — the defining scope of the work.
-2. **The transmission (66–70):** expanded and abridged forms; the three openings; expounders and retainers; the composition at mother's and Bhīṣma's command.
-3. **The Kuru heirs (71–75):** the three fires; the return to austerity; the proclamation; the command to Vaiśampāyana; the recitation.
-4. **The architecture (76–80):** the moral exemplars; the 100,000 / 24,000 / 150-verse forms.
+1. **1.1.61–65 — The scope.** Lineages, abodes, mystery, Veda, Yoga, the three aims, treatises, statecraft — pronounced the *lakṣaṇa*, the defining scope of the work.
+2. **1.1.66–70 — The transmission.** Expanded and abridged forms prized by the learned; the three openings (Manu, Āstīka, Uparicara); expounders and retainers; the composition formula and the mandate of mother and Bhīṣma.
+3. **1.1.71–75 — The Kuru heirs.** The three fires begotten in Vicitravīrya's field; the return to tapas; the proclamation timed after their passing; the command to Vaiśampāyana; the recitation in the sacrifice's intervals.
+4. **1.1.76–80 — The architecture.** The moral exemplars and triad; the threefold text — 100,000 with tales, 24,000 without, 150-verse epitome.
 
-**Character studies:**
+### Character studies
 
 - **Vyāsa / Dvaipāyana** — the composer and progenitor: he begets the three heirs like fires, returns to tapas, and commands the recitation. His authorship is double — text and dynasty.
-- **Vaiśampāyana** — the first reciter, commanded and seated nearby: the epic's first voice.
-- **Janamejaya** — the inner audience: his question and his sacrifice host the telling.
-- **The exemplars** — Gāndhārī, Vidura, Kuntī, Vāsudeva, the Pāṇḍavas, the Dhārtarāṣṭras: the epic's moral palette.
+- **Vaiśampāyana** — the first reciter, commanded and seated nearby: the epic's first voice, authorized by question and command (1.1.74).
+- **Janamejaya** — the inner audience: his question and his sacrifice host the telling he will hear in the ritual gaps.
+- **The exemplars** — Gāndhārī, Vidura, Kuntī, Vāsudeva, the Pāṇḍavas, the Dhārtarāṣṭras: the epic's moral palette, named before the deeds.
 
-**Themes:**
+### Themes
 
-- **The epic as total knowledge:** the scope is ontological, esoteric, and practical — dharma, artha, kāma, Veda, Yoga.
-- **The threefold text:** 100,000 / 24,000 / 150 — the architecture of the tradition.
-- **Composition as dynasty:** Vyāsa's text and his heirs are one act.
-- **The commanded recitation:** the tale is told at the sacrifice, in the ritual intervals.
+- **The epic as total knowledge** — the scope is ontological, esoteric, and practical: dharma, artha, kāma, Veda, Yoga, statecraft (1.1.61–65).
+- **The threefold text** — 100,000 / 24,000 / 150: ocean, core, epitome — the *vyāsa/samāsa* pair made bibliographic (1.1.66, 78–80).
+- **Composition as dynasty** — Vyāsa's text and his heirs are one act; the author fathers his protagonists (1.1.69–72).
+- **The commanded recitation** — the tale is told at the sacrifice, in the ritual intervals, under orders (1.1.74–75).
+- **Transmission's sociology** — forms, schools, expounders, retainers: the work survives by its carriers (1.1.66–68).
 
-**What comes next:** the epic will now unfold its table of contents — the great enumeration of the parvas — beginning with the Anukramaṇikā's own list.
+**What comes next:** The epic now unfolds its table of contents — the great enumeration of the parvas, verse by verse — beginning with the Anukramaṇikā's own list of the eighteen books and their contents.
 
-**Recension note:** 64's second half, 65's second half, and 78 are KM-only †. The Kumbhakonam recension preserves the "statecraft" and "in brief, then in detail" clauses and the 100,000-verse claim; BORI CE's collation differs (64/65 both map near 1.1.48).
+### Recension note
 
-**Embedding-confirmed resonances:**
+64's second half, 65's second half, and 78 are KM-only †. The Kumbhakonam recension preserves the "statecraft and revelations" clause, the "briefly, then in detail" programme, and the 100,000-verse claim; BORI CE's collation differs (64/65 both map near 1.1.48). Sanskrit from OCR pages 28–34; the DB concatenations of verses 62–65, 67–70, 72–75, 77–80 were corrected 2026-12-07 from the raw OCR pages.
+
+### Embedding-confirmed resonances
 
 - 1.1.39 — the composition formula repeated at 69 (tapas, brahmacarya, Veda-division).
 - 1.1.16–20 — the snake-sacrifice frame, here completed by 74–75 (the command to recite).
@@ -382,4 +425,4 @@ The block closes with the work's moral and textual architecture. The exemplars a
 
 ---
 
-**Pipeline note:** Verses 62–65, 67–70, 72–75, 77–80 were concatenated in the DB (OCR marker-loss on pages 28–34); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 12–16.
+**Pipeline note:** Verses 62–65, 67–70, 72–75, 77–80 were concatenated in the DB (OCR marker-loss on pages 28–34); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 12–16. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.

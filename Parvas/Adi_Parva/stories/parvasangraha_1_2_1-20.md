@@ -1,279 +1,272 @@
-# Anukramaṇikāparva — 1.2.1–20 [Parvasaṅgrahaparva]
+# Parvasaṅgrahaparva 1.2.1–20 — Blood Lakes, a Boon, and the Arithmetic of Armies
 > **Chain:** [« 1.1.281–304](anukramanika_1_1_281-304.md) · **1.2.1–20** · [1.2.21–40 »](parvasangraha_1_2_21-40.md) · thread: Parvasaṅgrahaparva
 
-**Range:** 1.2.1–20 · **Upaparva:** Parvasaṅgrahaparva (Chapter 2) · **Edition:** Southern / Kumbhakonam recension, collated against BORI Critical Edition (BORI CE tags inline; † = Kumbhakonam-only unit omitted from BORI CE)
-**Source:** Adhyayas_1_260.pdf pp. 126–132 (Sanskrit OCR even pages 126/128/130/132) · ABBYY/Indra OCR + md spreads 1–4
-
----
+**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 2 (Parvasaṅgrahaparva), verses 1–20; BORI CE collation where marked. Sanskrit from OCR pages 126–132 (DB concatenation across verse-pairs corrected before render; 13/14 share length 83 — verified distinct texts).
 
 ## Storyline
 
-1. **The sages ask** about the truth of Samantapañcaka (1.2.1)
-2. **Sauti tells of Paraśurāma**: at the Tretā–Dvāpara juncture, he annihilated the Kṣatriyas and filled five lakes with blood for ancestral libations (1.2.2–5)
-3. **The forefathers' boon**: Ṛcīka and the Pitṛs appear, praise Rāma's filial devotion, grant a boon; Rāma asks release from the sin of wrathful slaughter and that the lakes become renowned tīrthas (1.2.6–10)
-4. **The naming of Samantapañcaka**: a region is named by its defining sign; near those lakes the Kuru–Pāṇḍava war was fought; eighteen Akṣauhiṇīs assembled there and perished (1.2.11–15)
-5. **The Akṣauhiṇī arithmetic begins**: Sauti is asked its measure; defines Patti (1 chariot, 1 elephant, 5 foot-soldiers, 3 horses), 3× Patti = Senāmukha, 3× Senāmukha = Gulma (1.2.16–20)
+The sages ask for the truth of Samantapañcaka — the field Sauti named and never explained (**1.2.1**) — and Sauti answers with blood. At the Tretā–Dvāpara juncture, Paraśurāma Rāma, impelled by wrath, exterminated the Kṣatriya order and filled five lakes with their blood (**1.2.2–5**). Standing in those lakes, stupefied with fury, he offered the blood itself to his fathers — and the fathers came. Headed by Ṛcīka they praised his devotion, offered a boon, and heard his twofold prayer: release from the sin, and holiness for the lakes (**1.2.6–10**). "So shall it be — forbear": Rāma desists. Then the account turns from deed to name: the region by the blood-watered lakes is celebrated as Samantapañcaka, for a land is called by the sign that marks it (**1.2.11–12**); and at the Dvāpara–Kali juncture the same ground drank again, when eighteen Akṣauhiṇīs of Kurus and Pāṇḍavas assembled there and perished (**1.2.13–15**). "Sacred and delightful," Sauti closes the geography (**1.2.16**) — and the sages ask the only remaining question: what, exactly, is an Akṣauhiṇī (**1.2.17–18**)? The answer begins with the smallest brick: one chariot, one elephant, five foot, three horse — a Patti; three Pattis a Senāmukha; three Senāmukhas a Gulma (**1.2.19–20**).
 
 ---
 
 ## 1.2.1 — The sages ask [Parvasaṅgrahaparva]
 
-**What happens:** The assembled sages ask Sauti to tell them, according to truth, the factual account of Samantapañcaka which he had mentioned.
+> समन्तपञ्चकमिति यदुक्तं सूतनन्दन। एतत्सर्वं यथातत्त्वं श्रोतुमिच्छामहे वयम् ॥ १ ॥
 
-**Word-by-word:** *samanta-pañcakam* — the five-fold surrounding (the five lakes); *iti yad uktam* — which was spoken of; *sūta-nandana* — O son of the Sūta; *etat sarvaṁ yathā-tattvam* — all this, as it truly is; *śrotum icchāmahe vayam* — we desire to hear.
-
-**Craft:** A frame-narrative hinge: the *sūta* (charioteer-bard) is addressed as *sūta-nandana* — Sauti himself is the son of a Sūta (Romaharṣaṇa). The verse's *yathā-tattvam* ("according to truth") sets a hermeneutic contract for the entire account that follows.
-
-**The human moment:** The sages are not merely curious; they ask for *truth*, not story — the epic frames its own narration as a truthful telling, binding the narrator to fact.
-
-**Significance:** Establishes Samantapañcaka as the site of the Bhārata war and the frame for the whole epic; the question-answer structure recurs throughout the Adi Parva.
+**Translation:** The sages said: "That which you mentioned as Samantapañcaka, O son of the Sūta — all of this we desire to hear according to the truth (*yathā-tattvam*)."
+**What happens:** The sages ask Sauti for the factual account of Samantapañcaka.
+**Word by word:** *samanta-pañcakam* — "the five-fold surrounding," the five lakes; *iti yad uktam* — "which was spoken of"; *sūta-nandana* — "O son of the Sūta"; *etat sarvaṁ yathā-tattvam* — "all this, as it truly is"; *śrotum icchāmahe vayam* — "we desire to hear."
+**Imagery, sound & craft:** The frame-narrative hinge. *Sūta-nandana* names Sauti as Romaharṣaṇa's son, and *yathā-tattvam* ("according to truth") sets the contract: not story, but truthful telling.
+**The human moment:** The audience demands truth before narrative — the epic binds its narrator to fact from the first line.
+**Significance:** Samantapañcaka is fixed as the war's site and the question-answer frame that will carry the whole Ādiparvan.
 
 ## 1.2.2 — Sauti's preface [Parvasaṅgrahaparva]
 
-**What happens:** Sauti bids the Brāhmaṇas listen as he speaks auspicious narratives; they are worthy to hear the account of Samantapañcaka.
+> शृणुध्वं मम भो विप्रा ब्रुवतश्च कथाः शुभाः। समन्तपञ्चकाख्यं च श्रोतुमर्हथ सत्तमाः ॥ २ ॥
 
-**Word-by-word:** *śṛṇudhvaṁ mama bho viprāḥ* — hearken to me, O Brāhmaṇas; *bruvataś ca kathāḥ śubhāḥ* — as I speak auspicious tales; *samanta-pañcakākhyaṁ ca* — the account named Samantapañcaka; *śrotum arhatha sattamāḥ* — you are worthy to hear, O best ones.
-
-**Craft:** *kathāḥ śubhāḥ* ("auspicious tales") — the bard filters: what will be told is chosen for its auspiciousness, a programmatic statement of the epic's salvific claims (cf. 1.2.281–302 later: recitation destroys sin).
-
-**The human moment:** Courtesy and framing — speaking *well* matters as much as speaking *truly*; the listeners are honored as competent recipients.
-
-**Significance:** The second verse is a miniature *praśasti*: the epic announces itself as auspicious discourse addressed to the worthy.
+**Translation:** Sauti said: "Hearken unto me, O Brāhmaṇas, as I speak auspicious narratives (*kathāḥ śubhāḥ*); and ye foremost of the virtuous, ye are worthy to hear the account named Samantapañcaka."
+**What happens:** Sauti bids the Brāhmaṇas listen: the tales are auspicious, and they are worthy hearers.
+**Word by word:** *śṛṇudhvaṁ mama bho viprāḥ* — "hearken to me, O Brāhmaṇas"; *bruvataś ca kathāḥ śubhāḥ* — "as I speak auspicious tales"; *samanta-pañcakākhyaṁ ca* — "and the account named Samantapañcaka"; *śrotum arhatha sattamāḥ* — "ye are worthy to hear, O best ones."
+**Imagery, sound & craft:** *Kathāḥ śubhāḥ* is programmatic — the bard announces selection by auspiciousness, the epic's salvific claim in miniature (cf. 1.2.281–302: recitation destroys sin).
+**The human moment:** Courtesy as poetics: speaking *well* matters as much as speaking *truly*, and the listeners are honored as competent recipients.
+**Significance:** A miniature *praśasti* — the epic presents itself as auspicious discourse for the worthy.
 
 ## 1.2.3 — Rāma's slaughter [Parvasaṅgrahaparva]
 
-**What happens:** At the juncture of Tretā and Dvāpara ages, Rāma (Paraśurāma), foremost of weapon-bearers, impelled by wrath, repeatedly slew the Kṣatriya race on earth.
+> त्रेताद्धापरयोः सन्धौ रामः शख्रभृतां वरः। असकृत्पार्थिवं क्षत्रं जघानामर्षचोदितः ॥ ३ ॥
 
-**Word-by-word:** *tretā-dvāparayoḥ sandhau* — at the meeting of the two ages; *rāmaḥ śastra-bhṛtāṁ varaḥ* — Rāma, best of those who bear weapons; *asakṛt pārthivaṁ kṣatraṁ* — repeatedly the earthly Kṣatriya race; *jaghāna amarṣa-coditaḥ* — he slew, impelled by indignation.
-
-**Craft:** *asakṛt* ("repeatedly") — three times, tradition says; the verse compresses a whole mythic career into one line; *amarṣa-coditaḥ* gives the moral engine: wrath, not policy, drives the extermination.
-
-**The human moment:** Rāma's carnage is presented without apology but with a cause — indignation at Kṣatriya arrogance — which the epic will later complicate (see 1.2.6–10: his own remorse).
-
-**Significance:** Grounds the *ava-tāra* logic: Paraśurāma clears the earth for the coming age; his violence is mythically necessary but ethically fraught — a tension the text immediately addresses.
+**Translation:** At the juncture of the Tretā and Dvāpara ages, Rāma [Paraśurāma], foremost of wielders of weapons, impelled by wrathful indignation (*amarṣa-coditaḥ*), repeatedly slew the earthly Kṣatriya race.
+**What happens:** At the age-juncture, Paraśurāma repeatedly exterminated the Kṣatriyas, driven by wrath.
+**Word by word:** *tretā-dvāparayoḥ sandhau* — "at the meeting of the two ages"; *rāmaḥ śastra-bhṛtāṁ varaḥ* — "Rāma, best of weapon-bearers"; *asakṛt pārthivaṁ kṣatram* — "repeatedly, the earthly Kṣatriya race"; *jaghāna amarṣa-coditaḥ* — "he slew, impelled by indignation."
+**Imagery, sound & craft:** *Asakṛt* ("repeatedly") compresses a whole mythic career — three exterminations, tradition says — into one line; *amarṣa-coditaḥ* names the engine as wrath, not policy.
+**The human moment:** Carnage without apology but with a cause: indignation at Kṣatriya arrogance. The epic will complicate this within five verses (1.2.6–10: his own remorse).
+**Significance:** The *avatāra* logic in one verse — Paraśurāma clears the earth for the coming age; mythically necessary, ethically fraught.
 
 ## 1.2.4 — Five lakes of blood [Parvasaṅgrahaparva]
 
-**What happens:** Having uprooted the entire Kṣatriya order by his own valor, he who shone with fire's brilliance made five lakes of blood in Samantapañcaka.
+> स सर्व क्षत्रमुत्साद्य स्ववीर्येणानलद्युतिः। समन्तपञ्चके पञ्च चकार रुधिरहदान् ॥ ४ ॥
 
-**Word-by-word:** *sa sarvaṁ kṣatram utsādya* — he, having destroyed all the Kṣatriyas; *sva-vīryeṇa anala-dyutiḥ* — by his own heroism, blazing like fire; *samanta-pañcake pañca cakāra rudhira-hradān* — in Samantapañcaka he made five blood-lakes.
-
-**Craft:** *anala-dyutiḥ* ("of fire's radiance") ties Rāma to the fire-god imagery running through the epic; the five *hradāḥ* (lakes) pun on the five-fold site name itself — the place becomes a monument of blood.
-
-**The human moment:** A landscape literally made of violence — the lakes are the earth's scar; the epic lets the image stand without commentary.
-
-**Significance:** *Hradāḥ* + *Samantapañcaka* = the site's etymology; this verse is the anchor for the name-explanation at 1.2.11–12.
+**Translation:** Having uprooted the entire Kṣatriya order by his own valor, he who shone with the brilliance of fire fashioned five lakes of blood in Samantapañcaka.
+**What happens:** Having destroyed all Kṣatriyas, Rāma the fire-bright made five blood-lakes at Samantapañcaka.
+**Word by word:** *sa sarvaṁ kṣatram utsādya* — "he, having destroyed all Kṣatriyas"; *sva-vīryeṇa anala-dyutiḥ* — "by his own heroism, blazing like fire"; *samanta-pañcake pañca cakāra rudhira-hradān* — "in Samantapañcaka he made five blood-lakes."
+**Imagery, sound & craft:** *Anala-dyutiḥ* ties Rāma to fire-imagery; the five *hradāḥ* pun on the site's own name — the place becomes a monument of blood.
+**The human moment:** A landscape made of violence. The epic lets the image stand without commentary.
+**Significance:** The etymological anchor: this verse is what 1.2.11–12 will explain the name *by*.
 
 ## 1.2.5 — Libations of blood [Parvasaṅgrahaparva]
 
-**What happens:** Stupefied with fury, standing in those blood-watered lakes, he gratified his ancestors with blood as *tarpaṇa* — so have we heard.
+> स तेषु रुधिराम्भःसु हृदेषु क्रोधमूर्च्छितः। पितृन्संतर्पयामास रुधिरेणेति नः श्रुतम् ॥ ५ ॥
 
-**Word-by-word:** *sa teṣu rudhira-ambhaḥsu hṛdeṣu krodha-mūrcchitaḥ* — he, in those blood-watered lakes, overcome with rage; *pitṝn santarpayām āsa rudhireṇa* — he satisfied his ancestors with blood; *iti naḥ śrutam* — thus we have heard.
-
-**Craft:** The Š: *rudhirāmbhaḥsu* (blood-as-water) inverts the normal *tarpaṇa* (water libation) — a deliberate, shocking transposition; the closing *iti naḥ śrutam* marks this as received lore, not invention.
-
-**The human moment:** A son performing the most sacred rite with the wrong substance — grief and rage made ritual; the ancestors accept it, which sanctifies the violence retroactively.
-
-**Significance:** This is the crux the sages will resolve: the boon sought at 1.2.8–9 (release from sin) answers the blood-offering's moral weight.
+**Translation:** Stupefied with fury, he stood in those blood-watered lakes and gratified his ancestors with blood — so have we heard (*iti naḥ śrutam*).
+**What happens:** Standing in the blood-lakes, rage-drunk, he offers blood as *tarpaṇa* to his fathers.
+**Word by word:** *sa teṣu rudhira-ambhaḥsu hṛdeṣu krodha-mūrcchitaḥ* — "he, in those blood-watered lakes, overcome with rage"; *pitṝn santarpayām āsa rudhireṇa* — "he satisfied his ancestors with blood"; *iti naḥ śrutam* — "thus we have heard."
+**Imagery, sound & craft:** *Rudhirāmbhaḥsu* (blood-as-water) inverts the normal water-libation — a deliberate, shocking transposition; closing *iti naḥ śrutam* marks received lore, not invention.
+**The human moment:** A son performing the holiest rite with the wrong substance — grief and rage made ritual. The ancestors accept it.
+**Significance:** The crux the boon will answer: 1.2.8–9's prayer for release is priced against this verse's moral weight.
 
 ## 1.2.6 — The Pitṛs appear [Parvasaṅgrahaparva]
 
-**What happens:** His ancestors, headed by Ṛcīka, approach Rāma and greet him: "O Rāma of great fortune, O Bhārgava, we are well pleased with you!"
+> अथर्चीकादयोऽभ्येत्य पितरो राममब्रुवन्। राम राम महाभाग प्रीताः स्म तव भार्गव ॥ ६ ॥
 
-**Word-by-word:** *atha ṛcīkādayaḥ pitaraḥ* — then the ancestors, beginning with Ṛcīka; *abhyetya rāmam abruvan* — approaching, they said to Rāma; *rāma rāma mahābhāga* — O Rāma, O Rāma, greatly fortunate one; *prītāḥ sma tava bhārgava* — we are pleased with you, O Bhārgava.
-
-**Craft:** The double vocative *rāma rāma* marks heightened emotion; *mahābhāga* (great-fated) prepares the boon; the genealogy is invoked via *bhārgava* (descendant of Bhṛgu) — Ṛcīka is the ancestral seer of the Bhārgava line.
-
-**The human moment:** The dead come to *praise* the living — the filial rite (blood-tarpaṇa) has been accepted; the family bond transcends death.
-
-**Significance:** Boon-granting ancestors are a standard epic device; here it legitimizes Rāma's violence as *sanctioned* by the line he served.
+**Translation:** Then his ancestors, headed by Ṛcīka, approached Rāma and said: "O Rāma, O Rāma of great fortune, O Bhārgava, we are well pleased with you!"
+**What happens:** The Pitṛs, Ṛcīka foremost, come to Rāma with praise.
+**Word by word:** *atha ṛcīkādayaḥ pitaraḥ* — "then the ancestors, beginning with Ṛcīka"; *abhyetya rāmam abruvan* — "approaching, they said to Rāma"; *rāma rāma mahābhāga* — "O Rāma, O Rāma, greatly fortunate one"; *prītāḥ sma tava bhārgava* — "we are pleased with you, O Bhārgava."
+**Imagery, sound & craft:** The doubled vocative *rāma rāma* carries heightened feeling; *bhārgava* invokes the lineage Ṛcīka himself founded — the ancestor greets his own blood.
+**The human moment:** The dead come to *praise* the living. The blood-tarpaṇa was accepted; the family bond holds past death.
+**Significance:** Ancestors as moral arbiters: they reward devotion and thereby legitimize, without excusing, the violence done in its name.
 
 ## 1.2.7 — Choose a boon [Parvasaṅgrahaparva] † (KM-only)
 
-**What happens:** The ancestors say: by this filial devotion and by your prowess, O mighty one, choose a boon — blessings unto you — whatever you desire, O hero of great splendor.
+> अनया पितृभक्त्या च विक्रमेण तव प्रभो। वरं वृणीष्व भद्रं ते यमिच्छसि महाद्युते ॥ ७ ॥
 
-**Word-by-word:** *anayā pitṛ-bhaktyā ca vikrameṇa tava prabho* — by this devotion to fathers and by your might, O lord; *varaṁ vṛṇīṣva bhadraṁ te* — choose a boon; good fortune to you; *yam icchasi mahādyute* — whatever you wish, O greatly radiant one.
-
-**Craft:** The boon-offer's formula is doubled (*varaṁ vṛṇīṣva*) and hedged with blessing (*bhadraṁ te*) — ritual courtesy; *mahādyute* echoes *anala-dyutiḥ* (1.2.4), linking radiance to worthiness.
-
-**The human moment:** The ancestors do not scold the slaughter; they reward the devotion — a striking moral economy where intent (filial pīety) outweighs act (massacre).
-
-**Significance:** † Kumbhakonam-only (omitted in BORI CE); BORI condenses the whole encounter into one verse (BORI CE 1.2.6). Its omission tightens but loses the emotional beat.
+**Translation:** "By this filial devotion and by your prowess, O mighty one, choose a boon — blessings unto you — whatever you desire, O hero of great splendor!"
+**What happens:** For his devotion and prowess, the fathers offer Rāma any boon he names.
+**Word by word:** *anayā pitṛ-bhaktyā ca vikrameṇa tava prabho* — "by this devotion to fathers and by your might, O lord"; *varaṁ vṛṇīṣva bhadraṁ te* — "choose a boon; good fortune to you"; *yam icchasi mahādyute* — "whatever you wish, O greatly radiant one."
+**Imagery, sound & craft:** The offer is doubled (*varaṁ vṛṇīṣva*) and cushioned with blessing (*bhadraṁ te*); *mahādyute* echoes *anala-dyutiḥ* (1.2.4) — radiance now marks worthiness, not terror.
+**The human moment:** No scolding for the slaughter. The ancestors reward intent (filial piety) over act (massacre) — a moral economy the next verse will test.
+**Significance:** † KM-only; BORI CE folds the whole encounter into one verse (BORI CE 1.2.6). The Southern text alone keeps the emotional beat.
 
 ## 1.2.8 — Rāma's request: release from sin [Parvasaṅgrahaparva] † (KM-only)
 
-**What happens:** Rāma answers: if my ancestors are pleased, and if I am worthy of grace, then regarding the Kṣatriya race uprooted by me while overcome by fury —
+> यदि मे पितरः प्रीता यद्यनुग्राह्यता मयि। यच्च रोषाभिभूतेन क्षत्रमुत्सादितं मया ॥ ८ ॥
 
-**Word-by-word:** *yadi me pitaraḥ prītāḥ* — if my fathers are pleased; *yady anugrāhyatā mayi* — if there is grace-worthiness in me; *yac ca roṣābhibhūtena kṣatram utsāditam mayā* — and what was uprooted by me, overcome by anger.
+**Translation:** Rāma said: "If my ancestors are pleased with me, and if I am worthy of grace, then regarding the Kṣatriya race uprooted by me while overcome by fury —"
+**What happens:** Rāma frames his plea conditionally: *if* you are pleased, *if* I am worthy — concerning what I destroyed in fury.
+**Word by word:** *yadi me pitaraḥ prītāḥ* — "if my fathers are pleased"; *yady anugrāhyatā mayi* — "if there is grace-worthiness in me"; *yac ca roṣābhibhūtena kṣatram utsāditam mayā* — "and what was uprooted by me, overcome by anger."
+**Imagery, sound & craft:** The double *yadi* builds a pleading staircase, and the verse breaks off mid-sentence — enjambment across the śloka boundary into 1.2.9, rare and deliberate.
+**The human moment:** He names his own state (*roṣābhibhūtena* — overcome by fury) as the act's agent. Self-knowledge, not excuse.
+**Significance:** The moral hinge: the hero who slew *in wrath* asks release *from sin* — the epic's earliest statement of the righteous-violence problem. † KM-only.
 
-**Craft:** The conditional *yadi… yadi…* sets up a two-fold pleading; the verse ends mid-sentence — *sandhi* across the verse boundary (enjambment) into 1.2.9, a rare syntactic carry in śloka meter.
+## 1.2.9 — May the lakes be sacred [Parvasaṅgrahaparva] † (KM-only)
 
-**The human moment:** The terrible admission: he names his own state (*roṣābhibhūtena* — overcome by fury) as the agent of the act — self-knowledge, not excuse.
+> अतश्च पापान्मुच्येऽहमेष मे प्रार्थितो वरः। हृदाश्च तीर्थभूता मे भवेयुर्भुवि विश्रुताः ॥ ९ ॥
 
-**Significance:** The moral hinge of the whole episode: the hero who slew *in wrath* asks to be released *from sin* — the epic's earliest articulation of the karmic problem of righteous violence. † KM-only.
-
-## 1.2.9 — May I be released; may the lakes be sacred [Parvasaṅgrahaparva] † (KM-only)
-
-**What happens:** Rāma prays: may I be released from that sin — this is my prayed-for boon; and may these lakes become sacred pilgrimage sites, renowned throughout the earth.
-
-**Word-by-word:** *ataś ca pāpān mucye 'ham* — and from that sin may I be released; *eṣa me prārthito varaḥ* — this is the boon I pray for; *hṛdāś ca tīrtha-bhūtāḥ me bhaveyur bhuvi viśrutāḥ* — and may the lakes become tīrthas, renowned on earth.
-
-**Craft:** The sine *tīrtha-bhūtāḥ* — blood-lakes become holy sites — is the episode's poetic kernel: the very substance of violence is transformed into the vehicle of purification.
-
-**The human moment:** A killer asking for grace *and* for the transformation of the killing-place into a place of pilgrimage — the deepest wish: that the horror be redeemed, not erased.
-
-**Significance:** This is the *boon* that later justifies the site's sanctity (1.2.11–16); the epic thus integrates mythic violence into sacred geography. † KM-only.
+**Translation:** "May I be released from that sin: this is my prayed-for boon; and may these lakes become sacred pilgrimage sites, renowned throughout the earth!"
+**What happens:** Two requests: absolution for himself, sanctity for the killing-ground.
+**Word by word:** *ataś ca pāpān mucye 'ham* — "and from that sin may I be released"; *eṣa me prārthito varaḥ* — "this is the boon I pray for"; *hṛdāś ca tīrtha-bhūtāḥ me bhaveyur bhuvi viśrutāḥ* — "and may the lakes become tīrthas, renowned on earth."
+**Imagery, sound & craft:** *Tīrtha-bhūtāḥ* is the episode's kernel: the substance of violence transfigured into the vehicle of purification. Horror redeemed, not erased.
+**The human moment:** A killer's deepest wish — not that the horror vanish, but that it *mean* something holy.
+**Significance:** This boon funds 1.2.11–16: the site's sanctity is granted before it is described. † KM-only.
 
 ## 1.2.10 — The boon granted; Rāma desists [Parvasaṅgrahaparva]
 
-**What happens:** "So shall it be!" the ancestors spoke; and restraining him with the words "Forbear!", they halted him — whereupon he desisted indeed.
+> एवं भविष्यतीत्येवं पितरस्तमथाब्रुवन्। तं क्षमस्वेति निषिषिधुस्ततः स विरराम ह ॥ १० ॥
 
-**Word-by-word:** *evaṁ bhaviṣyatīty evaṁ pitaras tam athābruvan* — the ancestors said, "so it shall be"; *taṁ kṣamasveti niṣiṣidhuḥ* — "forbear" they restrained him; *tataḥ sa virarāma ha* — then he truly desisted.
-
-**Craft:** *virarāma* (he ceased) is the episode's quiet close — no pomp, just a stop; *kṣamasva* ("forbear") puns on *kṣamā* (forgiveness/patience), planting the root of restraint in the same word as pardon.
-
-**The human moment:** The ancestors' gentle command does what rage could not: it *stops* Rāma. The cycle of wrath ends not by force but by a word — and by the promise of release.
-
-**Significance:** BORI CE ends the episode here (BORI CE 1.2.6), omitting 1.2.7–9; the narrative arc — wrath → remorse → release → desistance — is preserved in both recensions, but only the Kumbhakonam keeps the moral elaboration.
+**Translation:** "So shall it be!" thus his ancestors spoke unto him; and restraining him with the words "Forbear!", they halted him — whereupon he desisted indeed.
+**What happens:** The boon is granted with one word of restraint — and Rāma stops.
+**Word by word:** *evaṁ bhaviṣyatīty evaṁ pitaras tam athābruvan* — "the ancestors said: so it shall be"; *taṁ kṣamasveti niṣiṣidhuḥ* — "'forbear,' they restrained him"; *tataḥ sa virarāma ha* — "then he truly desisted."
+**Imagery, sound & craft:** *Virarāma* (he ceased) closes the episode without pomp — just a stop. *Kṣamasva* ("forbear") puns on *kṣamā* (patience/pardon): restraint and forgiveness share a root.
+**The human moment:** What rage could not do, a gentle command does. The wrath-cycle ends by word, not force — and by the promise of release.
+**Significance:** Both recensions land here (BORI CE 1.2.6 covers the encounter in one verse); the arc wrath → remorse → release → desistance survives in each, the moral elaboration only in KM.
 
 ## 1.2.11 — The region near the lakes [Parvasaṅgrahaparva]
 
-**What happens:** Sauti explains: the region lying near those blood-watered lakes has been celebrated as the sacred Samantapañcaka.
+> तेषां समीपे यो देशो हदानां रुधिराम्भसाम्। समन्तपञ्चकमिति पुण्यं तत्परिकीर्तितम् ॥ ११ ॥
 
-**Word-by-word:** *teṣāṁ samīpe yo deśo hradānāṁ rudhirāmbhasām* — the region near those blood-watered lakes; *samanta-pañcakam iti puṇyaṁ tat parikīrtitam* — is celebrated as Samantapañcaka, the sacred.
-
-**Craft:** *parikīrtitam* (celebrated/proclaimed) — the epic anchors the name in *fame*, not just geography; the adjective *puṇyam* (sacred) answers the earlier *tīrtha-bhūtāḥ* boon.
-
-**The human moment:** Geography as inherited story — the land itself is a memorial, and the name preserves what the lakes contain.
-
-**Significance:** First step of the name-etymology; links the boon (1.2.9) to the actual site.
+**Translation:** The region lying near those blood-watered lakes has been celebrated as the sacred Samantapañcaka.
+**What happens:** The land by the lakes is proclaimed holy Samantapañcaka.
+**Word by word:** *teṣāṁ samīpe yo deśo hradānāṁ rudhirāmbhasām* — "the region near those blood-watered lakes"; *samanta-pañcakam iti puṇyaṁ tat parikīrtitam* — "is celebrated as Samantapañcaka, the sacred."
+**Imagery, sound & craft:** *Parikīrtitam* roots the name in *fame*, not mere geography; *puṇyam* answers the granted *tīrtha-bhūtāḥ* (1.2.9) — boon become fact.
+**The human moment:** Geography as memorial: the land keeps what the lakes contain, and the name preserves it.
+**Significance:** First step of the name-etymology, cashing the boon of 1.2.9 into sacred geography.
 
 ## 1.2.12 — Naming by sign [Parvasaṅgrahaparva]
 
-**What happens:** By whatever distinctive sign a region is seen to be marked, by that very name the wise declare ought that region to be called.
+> येन लिङ्गेन यो देशो युक्तः समुपलक्ष्यते। तेनैव नाम्ना तं देशं वाच्यमाहुर्मनीषिणः ॥ १२ ॥
 
-**Word-by-word:** *yena liṅgena yo deśo yuktaḥ samupalakṣyate* — by whatever mark a region is distinguished; *tenaiva nāmnā taṁ deśaṁ vācyam āhur manīṣiṇaḥ* — by that very name the wise say it should be called.
-
-**Craft:** A gnomic couplet — the verse is a *laukika* (worldly) maxim, a folk principle of naming; the epic uses proverbial authority to justify the etymology.
-
-**The human moment:** A universal truth about language — how places get names from what marks them; the epic pauses for this small philosophical beat between blood and arithmetic.
-
-**Significance:** Justifies *Samantapañcaka* as "the five-fold surrounding" precisely because the five lakes mark it — the etymology completes with 1.2.11–13.
+**Translation:** By whatever distinctive sign a region is seen to be marked, by that very name, the wise declare, ought that region to be called.
+**What happens:** A general rule: lands are named for the mark that distinguishes them.
+**Word by word:** *yena liṅgena yo deśo yuktaḥ samupalakṣyate* — "by whatever mark a region is distinguished"; *tenaiva nāmnā taṁ deśaṁ vācyam āhur manīṣiṇaḥ* — "by that very name the wise say it should be called."
+**Imagery, sound & craft:** A gnomic couplet — folk wisdom (*laukika*) doing etymological work; proverbial authority carries what narrative asserted.
+**The human moment:** A small philosophical pause between blood and arithmetic — how places take names from what marks them.
+**Significance:** Closes the etymology with 1.2.11: Samantapañcaka is "the five-fold surrounding" because five lakes mark it.
 
 ## 1.2.13 — The war at Samantapañcaka [Parvasaṅgrahaparva]
 
-**What happens:** And when the interval between Dvāpara and Kali arrived, there took place at Samantapañcaka the war between the armies of the Kurus and the Pāṇḍavas.
+> अन्तरे चैव संप्राप्ते कलिद्धापरयोरभूत्। समन्तपञ्चके यु्द्धं कुरुपाण्डवसेनयोः ॥ १३ ॥
 
-**Word-by-word:** *antare caiva samprāpte kali-dvāparayoḥ* — when the interval of Kali and Dvāpara arrived; *samanta-pañcake yuddhaṁ kuru-pāṇḍava-senayoḥ* — the war of the Kuru and Pāṇḍava armies at Samantapañcaka.
-
-**Craft:** The verse yokes the mythic past (Rāma) to the epic present (Bhārata war) in one clause — both are *samantapañcaka* events; the age-juncture language (*sandhi*/antara) recurs from 1.2.3.
-
-**The human moment:** The same ground that held Paraśurāma's blood-lakes now holds the Kurukṣetra battlefield — the epic reads its own war as the second great sacrifice at the same altar.
-
-**Significance:** Identifies Kurukṣetra with Samantapañcaka — the central geographic claim that makes this upaparva the "index" of the whole Mahābhārata.
+**Translation:** And when the interval between the Dvāpara and Kali ages arrived, there took place at Samantapañcaka the war between the armies of the Kurus and the Pāṇḍavas.
+**What happens:** At the next age-juncture, the Kuru–Pāṇḍava war is fought on the same ground.
+**Word by word:** *antare caiva samprāpte kali-dvāparayoḥ* — "when the interval of Kali and Dvāpara arrived"; *samanta-pañcake yuddhaṁ kuru-pāṇḍava-senayoḥ* — "the war of the Kuru and Pāṇḍava armies at Samantapañcaka."
+**Imagery, sound & craft:** One clause yokes mythic past (Rāma) to epic present (the Bhārata war); the juncture-word (*antara*, answering 1.2.3's *sandhi*) makes the recurrence structural.
+**The human moment:** The same altar drinks twice — Kurukṣetra is read as the second great sacrifice on Rāma's ground.
+**Significance:** The geographic claim that makes this upaparva the epic's index: Kurukṣetra *is* Samantapañcaka.
 
 ## 1.2.14 — Eighteen Akṣauhiṇīs [Parvasaṅgrahaparva]
 
-**What happens:** In that supremely righteous land, free from terrain blemishes, eighteen Akṣauhiṇīs assembled, eager for battle.
+> तस्मिन्परमधर्मिष्ठे देशे भूदोषवर्जिते। अष्टादश समाजग्मुरक्षौहिण्यो युयुत्सया ॥ १४ ॥
 
-**Word-by-word:** *tasmin parama-dhramiṣṭhe deśe bhū-doṣa-varjite* — in that most righteous land, free from land-defects; *aṣṭādaśa samājagmuḥ akṣauhiṇyaḥ yuyutsayā* — eighteen Akṣauhiṇīs came together, desiring war.
-
-**Craft:** *bhū-doṣa-varjite* — the land's *purity* is emphasized precisely before the bloodshed; the irony is structural: the most righteous land hosts the greatest carnage.
-
-**The human moment:** The number *eighteen* is the epic's arithmetic of doom — eleven Kuru + seven Pāṇḍava armies; the verse's cool enumeration makes the scale felt.
-
-**Significance:** Sets up the Akṣauhiṇī question (1.2.16–20); the number will return at 1.2.381 (in the upaparva's later recapitulation).
+**Translation:** In that supremely righteous land, free from all blemishes of terrain, eighteen Akṣauhiṇīs assembled together, eager for battle.
+**What happens:** Eighteen Akṣauhiṇīs gather on flawless ground, keen for war.
+**Word by word:** *tasmin parama-dharmiṣṭhe deśe bhū-doṣa-varjite* — "in that most righteous land, free from land-defects"; *aṣṭādaśa samājagmuḥ akṣauhiṇyaḥ yuyutsayā* — "eighteen Akṣauhiṇīs came together, desiring war."
+**Imagery, sound & craft:** *Bhū-doṣa-varjite* stresses the land's purity precisely before the bloodshed — the irony is structural: the most righteous ground hosts the greatest carnage.
+**The human moment:** *Eighteen* — eleven Kuru, seven Pāṇḍava — stated coolly. Enumeration makes doom audible.
+**Significance:** Poses the question 1.2.17–18 will ask; the count returns at 1.2.381.
 
 ## 1.2.15 — The armies perish [Parvasaṅgrahaparva] † (KM-only; BORI CE 1.2.11 l1)
 
-**What happens:** Having converged upon that land, O twice-born ones, those armies met their destruction right there; thus did that name become established for that country, O Brāhmaṇas.
+> समेत्य तं द्विजास्ताश्च तत्रैव निधनं गताः। एतन्नामाभिनिर्वृत्तं तस्य देशस्य वै द्विजाः ॥ १५ ॥
 
-**Word-by-word:** *sametya taṁ dvijās tāś ca tatraiva nidhanaṁ gatāḥ* — having assembled there, O twice-born, they went to destruction right there; *etat nāma abhinirvṛttaṁ tasya deśasya vai dvijāḥ* — thus the name came to be established for that country.
+**Translation:** Having converged upon that land, O twice-born ones, those armies met their destruction right there; thus did that name become established for that country, O Brāhmaṇas.
+**What happens:** The gathered armies are destroyed on that very spot — and so the country's name was fixed.
+**Word by word:** *sametya taṁ dvijās tāś ca tatraiva nidhanaṁ gatāḥ* — "having assembled there, O twice-born, they went to destruction right there"; *etat nāma abhinirvṛttaṁ tasya deśasya vai dvijāḥ* — "thus the name came to be established for that country."
+**Imagery, sound & craft:** *Nidhanam* is the verse's dark center; the etymology doubles as memorial — the country named for what *happened to* it.
+**The human moment:** The dead stay nameless ("those armies") while the land keeps their memory in its name. Mass death becomes place.
+**Significance:** † KM first half (BORI CE 1.2.11 keeps the second); completes the etymology of 1.2.11–12.
 
-**Craft:** *nidhanam* (destruction) — the word is the verse's dark center; the name-etymology doubles as a *memorial*: the country is named for what happened *to* it, not what it was.
+## 1.2.16 — "Sacred and delightful" [Parvasaṅgrahaparva]
 
-**The human moment:** The dead are nameless — "those armies" — while the land keeps their memory in its name; mass death becomes place.
+> पुण्यश्च रमणीयश्च स देशो वः प्रकीर्तितः। तदेतत्कथितं सर्वं मया ब्राह्मणसत्तमाः।। यथा देशः स विख्यात्रिषु लोकेषु सुब्रताः ॥ १६ ॥
 
-**Significance:** † Kumbhakonam-only line (BORI CE keeps the second half as 1.2.11); completes the Samantapañcaka etymology begun at 1.2.11–12.
-
-## 1.2.16 — "Sacred and delightful" [Parvasaṅgrahaparva] (six-quarter; BORI CE 1.2.12)
-
-**What happens:** Sauti concludes: sacred and delightful has that region been proclaimed unto you; thus have I recounted all of it, O foremost of Brāhmaṇas, how that land is renowned throughout the three worlds, O sages of noble vows.
-
-**Word-by-word:** *puṇyaś ca ramaṇīyaś ca sa deśo vaḥ prakīrtitaḥ* — sacred and delightful is that region proclaimed to you; *tad etat kathitaṁ sarvaṁ mayā brāhmaṇa-sattamāḥ* — all this has been told by me, O best of Brāhmaṇas; *yathā deśaḥ sa vikhyātaḥ triṣu lokeṣu suvratāḥ* — how that land is renowned in the three worlds, O good-vowed ones.
-
-**Craft:** A six-quarter (*ṣatpada*) stanza in Kumbhakonam; BORI CE omits the opening hemistich and reads *mayā vo munī-sattamāḥ* / *viśrutāḥ*. The triple vocative (*brāhmaṇa-sattamāḥ … suvratāḥ*) dignifies the audience.
-
-**The human moment:** The bard closes his account with a benediction — the land is *sacred* because he has made it so by telling; speech consecrates.
-
-**Significance:** The Samantapañcaka narrative closes; the episode's fame-in-three-worlds claim matches the *parikīrtitam* of 1.2.11.
+**Translation:** "Sacred and delightful has that region been proclaimed unto you; thus have I recounted all of it, O foremost of Brāhmaṇas, how that land is renowned throughout the three worlds, O sages of noble vows."
+**What happens:** Sauti closes the geography: sacred, delightful, renowned in three worlds.
+**Word by word:** *puṇyaś ca ramaṇīyaś ca sa deśo vaḥ prakīrtitaḥ* — "sacred and delightful is that region proclaimed to you"; *tad etat kathitaṁ sarvaṁ mayā brāhmaṇa-sattamāḥ* — "all this has been told by me, O best of Brāhmaṇas"; *yathā deśaḥ sa vikhyātas triṣu lokeṣu suvratāḥ* — "how that land is renowned in the three worlds, O good-vowed ones."
+**Imagery, sound & craft:** A six-quarter KM stanza; BORI CE drops the opening hemistich. The triple vocative dignifies the audience as the telling ends.
+**The human moment:** The bard's benediction: the land is *sacred* because he has told it — speech consecrates.
+**Significance:** The Samantapañcaka narrative closes; *vikhyātas* answers 1.2.11's *parikīrtitam* — fame, thrice stated.
 
 ## 1.2.17 — The sages ask the measure [Parvasaṅgrahaparva]
 
-**What happens:** The sages say: that which you spoke of as Akṣauhiṇīs, O son of the Sūta — all of this we desire to hear exactly as it is.
+> अक्षौहिण्य इति प्रोक्तं यत्त्वया सूतनन्दन। एतदिच्छामहे श्रोतुं सर्वमेव यथातथम् ॥ १७ ॥
 
-**Word-by-word:** *akṣauhiṇī iti proktaṁ yat tvayā sūta-nandana* — what was spoken by you as Akṣauhiṇī, O son of the Sūta; *etad icchāmahe śrotuṁ sarvam eva yathā-tatham* — we desire to hear all of it, exactly as it is.
-
-**Craft:** The *yathā-tatham* (exactly as it is) echoes 1.2.1's *yathā-tattvam* — the frame closes its ring; the sages' thirst for *precision* sets up the arithmetic.
-
-**The human moment:** Curiosity about *measure* — the epic's audience wants the world quantified; the question is posed with courtly deference (*sūta-nandana*).
-
-**Significance:** Launches the Akṣauhiṇī enumeration — the technical heart of this upaparva — which continues in later chapters (1.2.21–22 etc.).
+**Translation:** The sages said: "That which was spoken of by you as Akṣauhiṇīs, O son of the Sūta — all of this we desire to hear exactly as it is (*yathā-tatham*)."
+**What happens:** The sages ask for the Akṣauhiṇī account, exactly as it is.
+**Word by word:** *akṣauhiṇī iti proktaṁ yat tvayā sūta-nandana* — "what was spoken by you as Akṣauhiṇī, O son of the Sūta"; *etad icchāmahe śrotuṁ sarvam eva yathā-tatham* — "we desire to hear all of it, exactly as it is."
+**Imagery, sound & craft:** *Yathā-tatham* rings against 1.2.1's *yathā-tattvam* — the frame's second question, now demanding *precision*.
+**The human moment:** Curiosity turns quantitative: the audience wants the world counted, and asks with courtly deference.
+**Significance:** Launches the enumeration — the technical heart of the upaparva, running through 1.2.21–22 and beyond.
 
 ## 1.2.18 — Tell us the exact measure [Parvasaṅgrahaparva]
 
-**What happens:** The sages press: tell us accurately the exact measure of an Akṣauhiṇī in men, horses, chariots, and elephants, for everything is known to you.
+> अक्नषौहिण्याः परीमाणं नराश्वरथदन्तिनाम्। यथावच्चैव नो ब्रूहि सर्वं हि विदितं तव ॥ १८ ॥
 
-**Word-by-word:** *akṣauhiṇyāḥ parīmāṇaṁ narāśva-ratha-dantinām* — the measure of an Akṣauhiṇī in men, horses, chariots, elephants; *yathāvac caiva no brūhi sarvaṁ hi viditaṁ tava* — tell us exactly, for everything is known to you.
-
-**Craft:** The compound *narāśva-ratha-dantinām* packs the whole taxonomy into one noun-chain — the verse's density mirrors the enumeration's precision; *pārīmāṇam* (measure) is the technical term.
-
-**The human moment:** The sages flatter the bard ("everything is known to you") — the epic acknowledges its own expertise with a smile of deference.
-
-**Significance:** Sets the contract for a numerical account; the numbers will be built brick by brick (Patti → Senāmukha → Gulma → … → Akṣauhiṇī).
+**Translation:** "Tell us accurately the exact measure of an Akṣauhiṇī in men, horses, chariots, and elephants, for everything is known to you."
+**What happens:** The sages specify the account: numbers of men, horses, chariots, elephants — "everything is known to you."
+**Word by word:** *akṣauhiṇyāḥ parīmāṇaṁ narāśva-ratha-dantinām* — "the measure of an Akṣauhiṇī in men, horses, chariots, elephants"; *yathāvac caiva no brūhi sarvaṁ hi viditaṁ tava* — "tell us exactly, for everything is known to you."
+**Imagery, sound & craft:** *Narāśva-ratha-dantinām* packs the taxonomy into one noun-chain; density mirrors precision. *Parīmāṇam* is the technician's word.
+**The human moment:** Flattery with a smile ("everything is known to you") — the epic owns its expertise.
+**Significance:** The contract for a numerical account, built brick by brick from the Patti up.
 
 ## 1.2.19 — The Patti unit [Parvasaṅgrahaparva]
 
-**What happens:** Sauti says: one chariot, one elephant, five foot-soldiers, and three horses — this is designated by experts as a Patti.
+> एको रथो गजश्चैको नराः पञ्च पदातयः। त्रयश्च तुरगास्तज्जैः पत्तिरित्यभिधीयते ॥ १९ ॥
 
-**Word-by-word:** *ekaḥ rathaḥ gajaś caikaḥ narāḥ pañca padātayaḥ* — one chariot, one elephant, five men, foot-soldiers; *trayaś ca turagāḥ* — and three horses; *pattiḥ ity abhidhīyate* — this is called a Patti.
-
-**Craft:** A pure enumeration verse — no ornament, only number; the *pattis* (infantry-file) name is derived from *patti* (soldier/section) — the smallest tactical unit.
-
-**The human moment:** The epic's arithmetic begins where war becomes manageable — a unit small enough to count; the solemnity of the enumeration makes the later eighteen-Akṣauhiṇī scale terrifying.
-
-**Significance:** The base of the military pyramid; every subsequent unit (Senāmukha, Gulma, Gaṇa, Vāhinī, Pṛtanā, Camū, Anīkinī, Akṣauhiṇī) is a power of three or ten of this.
+**Translation:** Sauti said: "One chariot, one elephant, five foot-soldiers, and three horses — this is designated by experts as a Patti."
+**What happens:** The base unit: 1 chariot, 1 elephant, 5 foot, 3 horse = one Patti.
+**Word by word:** *ekaḥ rathaḥ gajaś caikaḥ narāḥ pañca padātayaḥ* — "one chariot, one elephant, five men, foot-soldiers"; *trayaś ca turagāḥ* — "and three horses"; *pattiḥ ity abhidhīyate* — "this is called a Patti."
+**Imagery, sound & craft:** Pure enumeration, no ornament — only number. The soldier-word *patti* becomes the section's name: the smallest countable thing.
+**The human moment:** War made manageable — a unit small enough to count, stated with a solemnity that makes eighteen Akṣauhiṇīs terrifying by contrast.
+**Significance:** The pyramid's base: Senāmukha, Gulma, Gaṇa, Vāhinī, Pṛtanā, Camū, Anīkinī, Akṣauhiṇī all rise from this by threes and tens.
 
 ## 1.2.20 — Senāmukha and Gulma [Parvasaṅgrahaparva]
 
-**What happens:** Threefold this Patti the wise call a Senāmukha; and three Senāmukhas are designated as one Gulma.
+> पत्तिं तु त्रिगुणामेतामाहुः सेनामुखं बुधाः। त्रीणि सेनामुखान्येको गुल्म इत्यभिधीयते ॥ २० ॥
 
-**Word-by-word:** *pattiṁ tu triguṇām etām āhuḥ senāmukhaṁ budhāḥ* — threefold the Patti the wise call Senāmukha; *trīṇi senāmukhāny ekaḥ gulmaḥ ity abhidhīyate* — three Senāmukhas are called one Gulma.
-
-**Craft:** The tripling rule is stated twice in one verse (*triguṇām … trīṇi*), giving the sequence its rhythm; *gulma* (cluster) is the first unit large enough to be a "bush" of troops.
-
-**The human moment:** The listener is being taught to count war — and the tidiness of the numbers makes the coming eighteen-Akṣauhiṇī catastrophe feel all the more immense.
-
-**Significance:** The enumeration continues past this batch (1.2.21–22 and beyond); establishes the *power-of-three* pattern that heralds the epic's fascination with order at the edge of chaos.
+**Translation:** "Threefold this Patti the wise call a Senāmukha; and three Senāmukhas are designated as one Gulma."
+**What happens:** Triple the Patti → Senāmukha; triple that → Gulma.
+**Word by word:** *pattiṁ tu triguṇām etām āhuḥ senāmukhaṁ budhāḥ* — "threefold the Patti the wise call Senāmukha"; *trīṇi senāmukhāny ekaḥ gulmaḥ ity abhidhīyate* — "three Senāmukhas are called one Gulma."
+**Imagery, sound & craft:** The tripling rule stated twice (*triguṇām … trīṇi*) gives the sequence its rhythm; *gulma* ("bush, cluster") is the first unit big enough to feel like a mass.
+**The human moment:** The listener learns to count war — and the tidiness of the numbers makes the coming catastrophe feel all the more immense.
+**Significance:** The power-of-three pattern is set; 1.2.21–22 carry it to the Akṣauhiṇī.
 
 ---
 
-# Story Analysis
+## Story Analysis
 
-**The arc, scene by scene:** This chapter is a hinge: it moves from the *where* (Samantapañcaka, the holy geography) to the *who* (Paraśurāma, the wrathful ancestor-slayer) to the *what* (the Bhārata war, fought at the same site) — and finally to the *how much* (the Akṣauhiṇī arithmetic). Sauti builds the account as a frame-within-a-frame: the sages ask, he tells; within his telling, the ancestors appear and grant a boon; the boon sanctifies the site; the site becomes the war-ground; the war-ground demands quantification.
+**The hinge of the second chapter.** Sauti's first long answer moves through four stations — *where* (Samantapañcaka, the holy geography), *who* (Paraśurāma, the wrathful penitent), *what* (the Bhārata war on the same soil), *how much* (the Akṣauhiṇī arithmetic). The frame-within-a-frame does the work: sages ask, bard tells; inside his telling the ancestors appear and grant; the grant sanctifies the site; the site demands the war; the war demands the count.
 
-**Character studies:** *Sauti* — the bard as custodian: he answers with courtesy (*bho viprāḥ*), promises truth (*yathā-tattvam*), and performs the very auspiciousness he preaches. *Paraśurāma* — the wrathful hero who becomes the *penitent*: his arc (slay → mourn → ask release → desist) is the chapter's moral drama; his blood-lakes are transfigured into tīrthas by the ancestors' boon. *The Pitṛs* — ancestors as moral arbiters: they reward devotion, grant grace, and utter the single word (*kṣamasva*) that ends the violence. *The sages* — the audience with a thirst for both truth and number: their two questions (what is the truth? what is the measure?) frame the chapter.
+**Violence transfigured, not excused.** The blood-lakes could have stood as atrocity; instead the epic makes them *tīrthas* by boon. Rāma's arc — slay, mourn, ask release, desist — is the chapter's moral drama, and the ancestors' single word *kṣamasva* ends what no army could. The Southern text alone preserves the pleading (1.2.7–9, KM-only); BORI's compression keeps the shape but loses the remorse.
 
-**Themes:** (1) *Violence and purification* — blood becomes holy water; the epic refuses to let massacre stand as mere atrocity, insisting on transformation. (2) *The sanctity of place* — names carry memory; Samantapañcaka is what its name says because of what happened there. (3) *Frame and truth* — the epic announces its own truthfulness (*yathā-tattvam*) before embedding myth within myth. (4) *Order against chaos* — the military arithmetic (Patti → Gulma → …) is the epic's way of making catastrophe countable, and therefore bearable.
+**The sanctity of place.** Names carry memory. Samantapañcaka is what its name says *because* five lakes mark it (1.2.11–12), and Kurukṣetra inherits the holiness by identity (1.2.13). The land is a memorial; mass death becomes place (1.2.15).
 
-**What comes next:** The enumeration continues: 1.2.21 onward carries the tripling up to the Akṣauhiṇī (3 Gulmas = Gaṇa; 3 Gaṇas = Vāhinī; etc.), then the chapter recapitulates the parva-list that gives this upaparva its name — and the eighteen Akṣauhiṇīs return at 1.2.381. The next full story-batch (1.2.21–40) will complete the military arithmetic and begin the parva-enumeration.
+**Order against chaos.** The military arithmetic is the epic's way of making catastrophe countable, hence bearable. Patti → Senāmukha → Gulma is only the first tripling; the same power-of-three will climb to the Akṣauhiṇī and the eighteen will return at 1.2.381.
 
-**Recension note:** BORI CE condenses the whole ancestor-encounter into a single verse (BORI CE 1.2.6), omitting Kumbhakonam's 1.2.7–9 (†); it also compresses 1.2.16's opening hemistich and marks 1.2.15's first half as KM-only (BORI CE 1.2.11). The five-lakes narrative, the boon, and the name-etymology survive in both recensions — the divergence is in the *moral elaboration* (remorse, grace, restraint), which only the Southern text preserves in full.
+## Characters
+
+- **Sauti** — the custodian-bard: courteous (*bho viprāḥ*), truth-bound (*yathā-tattvam*), and himself the performer of the auspiciousness he preaches.
+- **Paraśurāma** — wrathful hero turned penitent: slay → mourn → ask → desist. His blood-tarpaṇa is accepted, his sin released, his ground sanctified.
+- **The Pitṛs** — ancestors as arbiters: Ṛcīka foremost, they reward devotion, grant grace, and stop violence with a word.
+- **The sages** — the audience that wants both truth and number: their two questions (what is the truth? what is the measure?) frame the chapter.
+
+## Themes
+
+- Violence and purification — blood becomes holy water.
+- The sanctity of place — the name preserves the deed.
+- Frame and truth — the epic warrants its own telling (*yathā-tattvam*, *yathā-tatham*).
+- Order against chaos — counting as consolation.
+
+**What comes next:** [1.2.21–40](parvasangraha_1_2_21-40.md) — the tripling climbs (Gulma → Gaṇa → Vāhinī → Pṛtanā → Camū → Anīkinī → Akṣauhiṇī) and the chapter turns to its parva-list, the catalogue that names this upaparva.
+
+## Recension note
+
+BORI CE condenses the whole ancestor-encounter into a single verse (BORI CE 1.2.6), omitting Kumbhakonam's 1.2.7–9 (†); it compresses 1.2.16's opening hemistich and keeps 1.2.15's second half as BORI CE 1.2.11. The five-lakes narrative, the boon, and the name-etymology survive in both recensions — the divergence is the *moral elaboration* (remorse, grace, restraint), preserved in full only by the Southern text.
 
 **Embedding-confirmed resonances:**
-- "Paraśurāma filled five lakes with blood offerings to ancestors" → self-hit 1.2.5 (sim 0.769), 1.2.11 (0.760); distant 1.237.17 "five tīrthas on the southern ocean shore" (0.754) — same *pañca-tīrtha* motif, different locale.
-- "Patti: three horses, five foot-soldiers, one chariot, one elephant" → self-hit 1.2.19 (sim 0.863); weak 1.128.27 / 1.139.9 (0.788) — no true payoff echo; dropped as thin.
-- "Eighteen Akṣauhiṇīs assembled at Samantapañcaka" → self-hit 1.2.14 (0.785) **and** payoff echo 1.2.381 (0.825) — the later recapitulation confirms the count (that verse lies in a future batch, 1.2.381).
-- No other cross-story echoes exceed 0.84; the chapter's themes are self-contained within Adi Parva.
 
-**Pipeline note:** DB rows 1.2.1–20 had concatenated/garbled Sanskrit (pairs 3/4, 6/7, 8/9, 12–15, 17/18) plus missing v1 and v11; all 20 rows were corrected from OCR pages 126/128/130/132 *before* this render (identical sk_len pairs remaining: 13/14 at 83 chars — verified distinct texts).
+- 1.2.5 (sim 0.769), 1.2.11 (0.760) — in-chapter self-resonance: the five blood-lakes and their sanctification; distant 1.237.17 (0.754), the same *pañca-tīrtha* motif on the southern ocean shore.
+- 1.2.19 (sim 0.863) — in-chapter self-resonance on the Patti definition; weak 1.128.27 / 1.139.9 (0.788) — no true payoff echo, dropped as thin.
+- 1.2.14 (0.785) self-hit **and** 1.2.381 (0.825) payoff echo — the eighteen-Akṣauhiṇī count confirmed by the chapter's later recapitulation.
+
+---
+
+*Render pipeline: Parvas/shlokas.duckdb (EN/SK, verse 6 TR trimmed of DB spillover), BORI apparatus notes from source; schema per doc/procedures/story_render.md §6.*

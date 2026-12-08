@@ -1,295 +1,310 @@
-# Parvasaṅgrahaparva — 1.2.241–260 [Parvasaṅgrahaparva]
+# Parvasaṅgrahaparva 1.2.241–260 — The Books of Udyoga, Bhīṣma, and Droṇa
 > **Chain:** [« 1.2.221–240](parvasangraha_1_2_221-240.md) · **1.2.241–260** · [1.2.261–280 »](parvasangraha_1_2_261-280.md) · thread: Parvasaṅgrahaparva
 
-**Range:** 1.2.241–260 · **Upaparva:** Parvasaṅgrahaparva (Chapter 2) · **Edition:** Southern / Kumbhakonam recension, collated against BORI Critical Edition (BORI CE tags inline; † = Kumbhakonam-only unit omitted from BORI CE)
-**Source:** Adhyayas_1_260.pdf pp. 246–264 (Sanskrit OCR even pages 246–264) · Indra OCR + md spreads 49–52
+**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 2 (Parvasaṅgrahaparva), verses 241–260; BORI CE collation where marked. Sanskrit from Indra OCR, even pages 246–264.
 
 ---
 
 ## Storyline
 
-1. **The fifth book — Udyoga** (1.2.241–243): the Parvasaṅgraha counts the Udyogaparva — Ratha/Atiratha enumeration, the Ambā episode, 186 chapters, 6,098 ślokas.
-2. **The sixth book — Bhīṣma** (1.2.244–253): Jambūkhaṇḍa's geography, the ten-day war, Kṛṣṇa's chariot-leap, Arjuna's despondency dispelled, Śikhaṇḍin at the fore, Bhīṣma felled; 117 chapters, 5,884 ślokas.
-3. **The seventh book — Droṇa** (1.2.254–259): the preceptor's consecration, his vow to capture Yudhiṣṭhira, the Saṃśaptakas, Bhagadatta and Supratīka, the slaying of Abhimanyu, and Jayadratha's death.
-4. **The deep-striking search** (1.2.260): Bhīma and Sātyaki plunge into the army in search of Pārtha — unassailable even by the gods.
-
+The catalogue enters the war books. The fifth book, the Udyoga, is counted first — the roll-call of Rathas and Atirathas, the Ambā episode, 186 chapters and 6,098 ślokas. The sixth book, the Bhīṣma, follows: the making of Jambūkhaṇḍa's geography, the ten-day battle, Kṛṣṇa's leap from the chariot with whip in hand, Arjuna's despondency dispelled, Śikhaṇḍin placed at the fore, and Bhīṣma felled onto his bed of arrows — 117 chapters and 5,884 ślokas. The seventh book, the Droṇa, begins with the preceptor's consecration and his vow to capture Yudhiṣṭhira, then passes through the Saṃśaptakas, Bhagadatta and his elephant Supratīka, the killing of Abhimanyu, and Jayadratha's death. The block closes with Bhīma and Sātyaki plunging into the unassailable Bhārata host in search of Pārtha.
 ---
 
 ## 1.2.241 — The fifth book named [Parvasaṅgrahaparva]
-
 > रथातिरथसंख्यानमम्बोपाख्यानमेव च। एतत्सुबहुवृत्तान्तं पञ्चमं पर्व भारते ॥ २४१ ॥
+
+**Translation:** The enumeration of _Rathas_ and _Atirathas_ ( _rathātirathasaṅkhyānam_ ) and the episode of Ambā ( _ambopākhyānam_ )— this fifth book in the Bhārata, rich in myriad events ( _subahuvṛttāntam_ ),
 
 **What happens:** The enumeration of Rathas and Atirathas, and the episode of Ambā — this fifth book in the Bhārata, rich in myriad events.
 
-**Word-by-word:** *rathātirathasaṅkhyānam* — "the enumeration of chariot-warriors and great chariot-warriors"; *ambopākhyānam eva ca* — "and indeed the episode of Ambā"; *etat subahu-vṛttāntam* — "this one rich in many events"; *pañcamaṃ parva bhārate* — "the fifth Parva of the Bhārata."
+**Word by word:** *rathātirathasaṅkhyānam* — "the enumeration of chariot-warriors and great chariot-warriors"; *ambopākhyānam eva ca* — "and indeed the episode of Ambā"; *etat subahu-vṛttāntam* — "this one rich in many events"; *pañcamaṃ parva bhārate* — "the fifth Parva of the Bhārata."
 
-**Craft:** The verse names the book by its *contents*, not its title: the two great episodes — the roll-call of warriors and the Ambā narrative — stand as synecdoches for the whole Udyoga. The catalogue's arithmetic is already visible in the phrasing: the book's events are "many" (*subahu-vṛttāntam*), preparing the numbers that follow.
+**Imagery, sound & craft:** The verse names the book by its *contents*, not its title: the two great episodes — the roll-call of warriors and the Ambā narrative — stand as synecdoches for the whole Udyoga. The catalogue's arithmetic is already visible in the phrasing: the book's events are "many" (*subahu-vṛttāntam*), preparing the numbers that follow.
 
 **The human moment:** Ambā's tragic story — the princess who becomes the instrument of Bhīṣma's death — is singled out here as one of the two defining contents of the book of peace-turned-war.
 
 **Significance:** BORI CE 1.2.150–151.
 
 ## 1.2.242 — Udyoga's chapters [Parvasaṅgrahaparva]
-
 > उद्योगपर्व निर्दिष्टं सन्धिविग्रहमिश्रितम्। | अध्यायानां शतं प्रोक्तं षडशीति्महर्षिणा ॥ २४२ ॥
+
+**Translation:** Is designated the _Udyogaparva_, compounded of peace and war ( _sandhivigrahamiśritam_ ); one hundred and eighty-six chapters ( _adhyāyānāṃśataṃ..._ _ṣaḍaśītiḥ_ ) have been declared by the great sage;
 
 **What happens:** The Udyogaparva is designated, compounded of peace and war; one hundred and eighty-six chapters have been proclaimed by the great seer.
 
-**Word-by-word:** *udyogaparva nirdiṣṭam* — "the Udyogaparva is pointed out"; *sandhivigrahamiśritam* — "mixed of conciliation and conflict"; *adhyāyānāṃ śataṃ proktaṃ ṣaḍaśītiḥ* — "a hundred and eighty-six chapters declared"; *maharṣiṇā* — "by the great seer."
+**Word by word:** *udyogaparva nirdiṣṭam* — "the Udyogaparva is pointed out"; *sandhivigrahamiśritam* — "mixed of conciliation and conflict"; *adhyāyānāṃ śataṃ proktaṃ ṣaḍaśītiḥ* — "a hundred and eighty-six chapters declared"; *maharṣiṇā* — "by the great seer."
 
-**Craft:** The defining compound *sandhivigrahamiśritam* — "mixed of peace and war" — is the book's whole program in three words: the Udyoga is where peace fails and war begins, and the two are inseparable there.
+**Imagery, sound & craft:** The defining compound *sandhivigrahamiśritam* — "mixed of peace and war" — is the book's whole program in three words: the Udyoga is where peace fails and war begins, and the two are inseparable there.
 
 **The human moment:** The count itself is part of the epic's self-awareness: the compiler knows exactly how many chapters he has built, and tells us so, like a scribe proud of his ledger.
 
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.243 — Udyoga's ślokas [Parvasaṅgrahaparva]
-
 > श्ोकानां षट् सहस्राणि तावन्त्येव शतानि च। श्योकाश्च नवतिः प्रोक्तास्तथैवाष्टौ महात्मना ॥ २४३ ॥
+
+**Translation:** Six thousand ślokas and just as many hundreds ( _tāvanty_ _eva_ _śatāni_ ), and ninety-eight ślokas ( _navatiḥ..._ _tathaivāṣṭau_ ) have been proclaimed by the high-souled one,
 
 **What happens:** Six thousand ślokas and just as many hundreds, and ninety-eight ślokas besides, have been proclaimed by the high-souled one.
 
-**Word-by-word:** *ṣaṭ sahasrāṇi* — "six thousands"; *tāvanty eva śatāni ca* — "and just as many hundreds"; *navatiḥ... tathaivāṣṭau* — "ninety... and likewise eight"; *proktāḥ mahātmanā* — "declared by the high-souled one."
+**Word by word:** *ṣaṭ sahasrāṇi* — "six thousands"; *tāvanty eva śatāni ca* — "and just as many hundreds"; *navatiḥ... tathaivāṣṭau* — "ninety... and likewise eight"; *proktāḥ mahātmanā* — "declared by the high-souled one."
 
-**Craft:** The verse performs the arithmetic in its body: six thousand, plus six hundred, plus ninety-eight — 6,698 in the Kumbhakonam count, a number that varies across recensions (BORI gives 6,342).
+**Imagery, sound & craft:** The verse performs the arithmetic in its body: six thousand, plus six hundred, plus ninety-eight — 6,698 in the Kumbhakonam count, a number that varies across recensions (BORI gives 6,342).
 
 **The human moment:** The exact tally gives the catalogue its character: this is a book that *knows itself*, that can weigh its own size.
 
 **Significance:** BORI CE 1.2.152–153 (counts differ by recension).
 
 ## 1.2.244 — The sixth book declared [Parvasaṅgrahaparva]
-
 > व्यासेनोदारमतिना पर्वण्यस्मिंस्तपोधनाः। अतः परं विचित्रार्थं भीष्मपर्व प्रचक्षते ॥ २४४ ॥
+
+**Translation:** By the noble-minded Vyāsa in this Parva, O ascetics rich in austerity. Next they declare the _Bhīṣmaparva_, wondrous in its themes ( _vicitrārtham_ ),
 
 **What happens:** By the noble-minded Vyāsa in this Parva, O ascetics rich in austerity; next they declare the Bhīṣmaparva, wondrous in its themes.
 
-**Word-by-word:** *vyāsena udāramatinā* — "by Vyāsa, the noble-minded"; *parvaṇi asmin* — "in this Parva"; *tapo-dhanāḥ* — "O you whose wealth is austerity" (the assembled sages); *ataḥ param vicitrārtham bhīṣmaparva pracakṣate* — "thereafter they call the Bhīṣmaparva, of marvelous meaning."
+**Word by word:** *vyāsena udāramatinā* — "by Vyāsa, the noble-minded"; *parvaṇi asmin* — "in this Parva"; *tapo-dhanāḥ* — "O you whose wealth is austerity" (the assembled sages); *ataḥ param vicitrārtham bhīṣmaparva pracakṣate* — "thereafter they call the Bhīṣmaparva, of marvelous meaning."
 
-**Craft:** The verse turns from accounting to address: *tapodhanāḥ* — "O ascetics" — is the catalogue's first direct apostrophe to the audience, making the enumeration a performance for the sages.
+**Imagery, sound & craft:** The verse turns from accounting to address: *tapodhanāḥ* — "O ascetics" — is the catalogue's first direct apostrophe to the audience, making the enumeration a performance for the sages.
 
 **The human moment:** The phrase "wondrous in its themes" is the first hint of the book's true subject — not the war's horrors but Bhīṣma's death, the epic's most layered scene.
 
 **Significance:** BORI CE 1.2.153–154.
 
 ## 1.2.245 — Jambūkhaṇḍa [Parvasaṅgrahaparva]
-
 > जम्बूखण्डविनिर्माणं यत्रोक्तं संजयेन ह। यत्र यौधि्ठिरं सैन्यं विषादमगमत्परम् ॥ २४५ ॥
+
+**Translation:** Where the formation of Jambūkhaṇḍa ( _jambūkhaṇḍavinirmāṇam_ ) was recounted by Sañjaya, and where Yudhiṣṭhira’s army fell into supreme dejection ( _viṣādam agamat param_ ).
 
 **What happens:** Where the formation of Jambūkhaṇḍa was recounted by Sañjaya, and where Yudhiṣṭhira's army fell into supreme dejection.
 
-**Word-by-word:** *jambūkhaṇḍavinirmāṇam* — "the structure of Jambū-dvīpa"; *yatroktaṃ sañjayena ha* — "where it was spoken by Sañjaya"; *yatra yaudhiṣṭhiraṃ sainyam* — "where Yudhiṣṭhira's army"; *viṣādam agamat param* — "reached utter despondency."
+**Word by word:** *jambūkhaṇḍavinirmāṇam* — "the structure of Jambū-dvīpa"; *yatroktaṃ sañjayena ha* — "where it was spoken by Sañjaya"; *yatra yaudhiṣṭhiraṃ sainyam* — "where Yudhiṣṭhira's army"; *viṣādam agamat param* — "reached utter despondency."
 
-**Craft:** The verse pairs geography and psychology: Sañjaya's cosmography (the earth-description) and the army's despair — the vast world-map is bracketed by the dread of the ten-day war.
+**Imagery, sound & craft:** The verse pairs geography and psychology: Sañjaya's cosmography (the earth-description) and the army's despair — the vast world-map is bracketed by the dread of the ten-day war.
 
 **The human moment:** The "supreme dejection" of Yudhiṣṭhira's host at the death of the fallen on day ten is the emotional prelude to the Gītā's setting.
 
 **Significance:** BORI CE 1.2.154–155.
 
 ## 1.2.246 — The ten days [Parvasaṅgrahaparva]
-
 > यत्र युद्धमभूद्धोरं दसाहानि सुदारुणम्। कश्मलं यत्र पार्थस्य वासुदेवो महामतिः ॥ २४६ ॥
+
+**Translation:** Where a dreadful, most fierce battle raged for ten days ( _daśāhāni_ _sudāruṇam_ ), and where the high-minded Vāsudeva [dispelled] the despondency ( _kaśmalam_ ) of Pārtha,
 
 **What happens:** Where a dreadful, most fierce battle raged for ten days, and where the high-minded Vāsudeva [dispelled] the despondency of Pārtha.
 
-**Word-by-word:** *yuddham abhūd ghoram* — "a terrible battle occurred"; *daśāhāni sudāruṇam* — "fierce for ten days"; *kaśmalam yatra pārthasya* — "where Pārtha's fainting"; *vāsudevo mahāmatiḥ* — "high-minded Vāsudeva [removed]."
+**Word by word:** *yuddham abhūd ghoram* — "a terrible battle occurred"; *daśāhāni sudāruṇam* — "fierce for ten days"; *kaśmalam yatra pārthasya* — "where Pārtha's fainting"; *vāsudevo mahāmatiḥ* — "high-minded Vāsudeva [removed]."
 
-**Craft:** The verse compresses the entire Bhīṣmaparva into two clauses: the ten-day war and the moment of Arjuna's crisis — the battle and the teaching.
+**Imagery, sound & craft:** The verse compresses the entire Bhīṣmaparva into two clauses: the ten-day war and the moment of Arjuna's crisis — the battle and the teaching.
 
 **The human moment:** Kṛṣṇa's name appears exactly where the despondency appears: the god is the answer to the crisis.
 
 **Significance:** BORI CE 1.2.155–156.
 
 ## 1.2.247 — Delusion dispelled [Parvasaṅgrahaparva]
-
 > मोहजं नाशयामास हेतुभिर्मोक्षदर्शिभिः। । समीक्ष्यादोक्षजः क्षिप्रं युधिष्ठिरहिते रतः ॥ २४७ ॥
+
+**Translation:** Born of delusion ( _mohajam_ ), through arguments revealing liberation ( _hetubhir mokṣadarśibhiḥ_ ); and where Adhokṣaja (Kṛṣṇa), devoted to Yudhiṣṭhira’s welfare, swiftly observing [Bhīṣma’s invincibility], _†_ **[1.2.248]** Leaping down swiftly from the chariot ( _rathād āplutya vegena_ ), the noble-minded Kṛṣṇa himself rushed fearlessly ( _vyapetabhīḥ_ ), whip in hand ( _pratodapāṇiḥ_ ), to slay Bhīṣma; _†_ **[1.2.249]** Where the Pāṇḍava, wielder of the Gāṇḍīva bow ( _gāṇḍīvadhanvā_ ), foremost of all weapon-bearers in battle, was struck by the whip of Kṛṣṇa’s words ( _vākyapratodābhihato_ ),
 
 **What happens:** [He] dispelled what was born of delusion through arguments revealing liberation; and Adhokṣaja (Kṛṣṇa), devoted to Yudhiṣṭhira's welfare, swiftly observing...
 
-**Word-by-word:** *mohajaṃ nāśayām āsa* — "he destroyed what arose from delusion"; *hetubhir mokṣadarśibhiḥ* — "by reasonings that reveal liberation"; *samīkṣya adhokṣajaḥ kṣipram* — "having observed, Adhokṣaja swiftly"; *yudhiṣṭhirahite rataḥ* — "intent on Yudhiṣṭhira's good."
+**Word by word:** *mohajaṃ nāśayām āsa* — "he destroyed what arose from delusion"; *hetubhir mokṣadarśibhiḥ* — "by reasonings that reveal liberation"; *samīkṣya adhokṣajaḥ kṣipram* — "having observed, Adhokṣaja swiftly"; *yudhiṣṭhirahite rataḥ* — "intent on Yudhiṣṭhira's good."
 
-**Craft:** The verse names the Gītā's method in two words: *mokṣadarśibhiḥ* — "with insight into liberation" — teaching aimed not at victory but at freedom from delusion.
+**Imagery, sound & craft:** The verse names the Gītā's method in two words: *mokṣadarśibhiḥ* — "with insight into liberation" — teaching aimed not at victory but at freedom from delusion.
 
 **The human moment:** Kṛṣṇa's devotion is to *Yudhiṣṭhira's* welfare here — the verse keeps the teaching's target the dharma-king, not the warrior alone.
 
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.248 — The chariot-leap [Parvasaṅgrahaparva]
-
 > । रथादाप्रुत्य वेगेन स्वयं कृष्ण उदारधीः। । प्रतोदपाणिराधावद्ीष्मं हन्तुं व्यपेतभीः ॥ २४८ ॥
+
+**Translation:** Leaping down swiftly from the chariot ( _rathād āplutya vegena_ ), the noble-minded Kṛṣṇa himself rushed fearlessly ( _vyapetabhīḥ_ ), whip in hand ( _pratodapāṇiḥ_ ), to slay Bhīṣma;
 
 **What happens:** Leaping down swiftly from the chariot, the noble-minded Kṛṣṇa himself rushed fearlessly, whip in hand, to slay Bhīṣma.
 
-**Word-by-word:** *rathād āplutya vegena* — "having leapt from the chariot with speed"; *svayaṃ kṛṣṇa udāradhīḥ* — "Kṛṣṇa himself, the generous-minded"; *pratodapāṇiḥ* — "with the whip in hand"; *ādhāvat bhīṣmaṃ hantuṃ vyapetabhīḥ* — "he ran to kill Bhīṣma, fear departed."
+**Word by word:** *rathād āplutya vegena* — "having leapt from the chariot with speed"; *svayaṃ kṛṣṇa udāradhīḥ* — "Kṛṣṇa himself, the generous-minded"; *pratodapāṇiḥ* — "with the whip in hand"; *ādhāvat bhīṣmaṃ hantuṃ vyapetabhīḥ* — "he ran to kill Bhīṣma, fear departed."
 
-**Craft:** The image is startling precisely because it is so human: the god, whip in hand, running on foot against the grandsire — the divine shedding its majesty for the fury of the moment.
+**Imagery, sound & craft:** The image is startling precisely because it is so human: the god, whip in hand, running on foot against the grandsire — the divine shedding its majesty for the fury of the moment.
 
 **The human moment:** Kṛṣṇa's vow "I will not lift a weapon" is broken in spirit here as he charges with the chariot-whip — the god's anger is the epic's most human god-moment.
 
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.249 — The whip of words [Parvasaṅgrahaparva]
-
 > । वाक्यप्रतोदाभिहतो यत्र कृष्णेन पाण्डवः। । गाण्डीवधन्वा समरे सर्वशख्भृतां वरः ॥ २४९ ॥
+
+**Translation:** Where the Pāṇḍava, wielder of the Gāṇḍīva bow ( _gāṇḍīvadhanvā_ ), foremost of all weapon-bearers in battle, was struck by the whip of Kṛṣṇa’s words ( _vākyapratodābhihato_ ),
 
 **What happens:** Where the Pāṇḍava, wielder of the Gāṇḍīva bow, foremost of all weapon-bearers in battle, was struck by the whip of Kṛṣṇa's words.
 
-**Word-by-word:** *vākyapratodābhihato* — "struck by the whip of words"; *yatra kṛṣṇena pāṇḍavaḥ* — "where the Pāṇḍava, by Kṛṣṇa"; *gāṇḍīvadhanvā samare* — "in battle, bearing the Gāṇḍīva"; *sarvadhānvṛtāṃ varaḥ* — "the best of all bowmen."
+**Word by word:** *vākyapratodābhihato* — "struck by the whip of words"; *yatra kṛṣṇena pāṇḍavaḥ* — "where the Pāṇḍava, by Kṛṣṇa"; *gāṇḍīvadhanvā samare* — "in battle, bearing the Gāṇḍīva"; *sarvadhānvṛtāṃ varaḥ* — "the best of all bowmen."
 
-**Craft:** The verse literalizes the metaphor: the *pratoda* (whip) of the previous verse becomes *vākyapratoda* — the whip of speech — the teaching rebukes the fainting hero.
+**Imagery, sound & craft:** The verse literalizes the metaphor: the *pratoda* (whip) of the previous verse becomes *vākyapratoda* — the whip of speech — the teaching rebukes the fainting hero.
 
 **The human moment:** Arjuna, the greatest archer, is "struck" by words — the epic's hierarchy where speech outranks weapons.
 
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.250 — Śikhaṇḍin at the fore [Parvasaṅgrahaparva]
-
 > शिखण्डिनं पुरस्कृत्य यत्र पार्थों महाधनुः। विनिध्नन्निशितैर्बाणै रथाद्धीष्ममपातयत् ॥ २५० ॥
+
+**Translation:** And placing Śikhaṇḍin at the fore ( _śikhaṇḍinaṃpuraskṛtya_ ), where the mighty-bowed Pārtha, piercing him with sharpened arrows ( _vinighnan niśitair bāṇaiḥ_ ), felled Bhīṣma from his chariot.
 
 **What happens:** And placing Śikhaṇḍin at the fore, where the mighty-bowed Pārtha, piercing him with sharpened arrows, felled Bhīṣma from his chariot.
 
-**Word-by-word:** *śikhaṇḍinaṃ puraskṛtya* — "having placed Śikhaṇḍin in front"; *yatra pārtho mahādhanuḥ* — "where Pārtha of the great bow"; *vinighnan niśitair bāṇaiḥ* — "striking with sharp arrows"; *rathād bhīṣmam apātayat* — "felled Bhīṣma from the chariot."
+**Word by word:** *śikhaṇḍinaṃ puraskṛtya* — "having placed Śikhaṇḍin in front"; *yatra pārtho mahādhanuḥ* — "where Pārtha of the great bow"; *vinighnan niśitair bāṇaiḥ* — "striking with sharp arrows"; *rathād bhīṣmam apātayat* — "felled Bhīṣma from the chariot."
 
-**Craft:** The verse preserves the moral geometry of Bhīṣma's fall: Śikhaṇḍin stands in front (the one Bhīṣma will not fight), Arjuna strikes from behind — the split-second of the grandsire's one vulnerability.
+**Imagery, sound & craft:** The verse preserves the moral geometry of Bhīṣma's fall: Śikhaṇḍin stands in front (the one Bhīṣma will not fight), Arjuna strikes from behind — the split-second of the grandsire's one vulnerability.
 
 **The human moment:** The two names together — Śikhaṇḍin (the woman-born) and Arjuna — enact the tragedy: Bhīṣma's own vow of celibacy is the cause of his death.
 
 **Significance:** BORI CE 1.2.157.
 
 ## 1.2.251 — The bed of arrows [Parvasaṅgrahaparva]
-
 > अस्मिल्लोके यशः प्राप्य ततः कालवशं गतान्। शैब्यं महारथं वीरं सृंजयं जयतां वरम् ॥ २५१ ॥
+
+**Translation:** And wherein Bhīṣma came to lie upon a bed of arrows ( _śara-talpa-gataḥ_ )—this extensive sixth book ( _ṣaṣṭham..._ _parva vistṛtam_ ) is proclaimed in the Bhārata.
 
 **What happens:** And wherein Bhīṣma came to lie upon a bed of arrows — this extensive sixth book is proclaimed in the Bhārata.
 
-**Word-by-word:** *asmin loke yaśaḥ prāpya* — "having attained fame in this world"; *tataḥ kālavashaṃ gatān* — "then gone under time's sway" (the fallen warriors); *śaibyaṃ mahārathaṃ vīraṃ sṛñjayaṃ jayatāṃ varam* — "[including] Śaibya, the great chariot-warrior, the hero Sṛñjaya, best of victors."
+**Word by word:** *asmin loke yaśaḥ prāpya* — "having attained fame in this world"; *tataḥ kālavashaṃ gatān* — "then gone under time's sway" (the fallen warriors); *śaibyaṃ mahārathaṃ vīraṃ sṛñjayaṃ jayatāṃ varam* — "[including] Śaibya, the great chariot-warrior, the hero Sṛñjaya, best of victors."
 
-**Craft:** The verse's tail is a list of the great fallen — Śaibya, Sṛñjaya — the catalogue's melancholy arithmetic: fame, then time, then the roll of the dead.
+**Imagery, sound & craft:** The verse's tail is a list of the great fallen — Śaibya, Sṛñjaya — the catalogue's melancholy arithmetic: fame, then time, then the roll of the dead.
 
 **The human moment:** Bhīṣma's "bed of arrows" is not named here directly, but the phrase shapes the whole book: the grandsire lying on the battlefield, waiting for the sun to turn.
 
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.252 — Bhīṣma's chapters [Parvasaṅgrahaparva]
-
 > अध्यायानां शतं प्रोक्तं तथा सप्तदशापरे। पञ्च श्लोकसहस्राणि संख्ययाष्टौ शतानि च ॥ २५२ ॥
+
+**Translation:** One hundred chapters are declared therein, and seventeen more besides ( _sapta-daśāpare_ ); five thousand ślokas and eight hundred in number ( _saṅkhyayāṣṭau śatāni ca_ ),
 
 **What happens:** One hundred chapters are declared therein, and seventeen more besides; five thousand ślokas and eight hundred in number.
 
-**Word-by-word:** *adhyāyānāṃ śataṃ proktaṃ* — "a hundred chapters proclaimed"; *tathā saptadaśāpare* — "and seventeen more beyond"; *pañca ślokasahasrāṇi* — "five thousand ślokas"; *saṅkhyayāṣṭau śatāni ca* — "and eight hundred by count."
+**Word by word:** *adhyāyānāṃ śataṃ proktaṃ* — "a hundred chapters proclaimed"; *tathā saptadaśāpare* — "and seventeen more beyond"; *pañca ślokasahasrāṇi* — "five thousand ślokas"; *saṅkhyayāṣṭau śatāni ca* — "and eight hundred by count."
 
-**Craft:** Again the arithmetic is the poetry: 117 chapters, 5,800 ślokas — but the BORI count differs (115 chapters, 5,841 ślokas), and the catalogue lets both stand in the recensions.
+**Imagery, sound & craft:** Again the arithmetic is the poetry: 117 chapters, 5,800 ślokas — but the BORI count differs (115 chapters, 5,841 ślokas), and the catalogue lets both stand in the recensions.
 
 **The human moment:** The numbers are the epic's own monument: it counts itself so that its scale will be believed.
 
 **Significance:** BORI CE 1.2.158–159.
 
 ## 1.2.253 — The count sealed [Parvasaṅgrahaparva]
-
 > झ्नोकाश्च चतुराशीतिरस्मिन्पर्वणि कीर्तिताः। व्यासेन वेदविदुषा संख्याता भीष्मपर्वणि ॥ २५३ ॥
+
+**Translation:** And eighty-four ślokas ( _ślokāś ca catur-āśītiḥ_ ) are celebrated in this book, enumerated by Vyāsa, knower of the Veda ( _veda-viduṣā_ ), in the Bhīṣmaparva.
 
 **What happens:** And eighty-four ślokas are celebrated in this book, enumerated by Vyāsa, knower of the Veda, in the Bhīṣmaparva.
 
-**Word-by-word:** *ślokāś ca caturāśītiḥ* — "and eighty-four ślokas"; *asmin parvaṇi kīrtitāḥ* — "are celebrated in this Parva"; *vyāsena vedaviduṣā* — "by Vyāsa, skilled in the Veda"; *saṅkhyātā bhīṣmaparvaṇi* — "counted in the Bhīṣmaparva."
+**Word by word:** *ślokāś ca caturāśītiḥ* — "and eighty-four ślokas"; *asmin parvaṇi kīrtitāḥ* — "are celebrated in this Parva"; *vyāsena vedaviduṣā* — "by Vyāsa, skilled in the Veda"; *saṅkhyātā bhīṣmaparvaṇi* — "counted in the Bhīṣmaparva."
 
-**Craft:** The verse is pure accounting, yet it closes the book's description with an image of the compiler himself — Vyāsa, "knower of the Veda," standing over his own count.
+**Imagery, sound & craft:** The verse is pure accounting, yet it closes the book's description with an image of the compiler himself — Vyāsa, "knower of the Veda," standing over his own count.
 
 **The human moment:** The self-reference — the author counting his own work — is the epic's signature gesture of authority.
 
 **Significance:** BORI CE 1.2.159.
 
 ## 1.2.254 — Droṇa consecrated [Parvasaṅgrahaparva]
-
 > द्रोणपर्व ततश्चित्रं बहुवृत्तान्तमुच्यते। । सैनापत्येऽभिषिक्तोऽथ यत्राचार्यः प्रतापवान् ॥ २५४ ॥
+
+**Translation:** Next is recited the wondrous Droṇaparva, rich in manifold episodes ( _citraṃbahu-vṛttāntam_ ), wherein the mighty preceptor ( _ācāryaḥpratāpavān_ ) was consecrated to the supreme command ( _saināpatye ’bhiṣiktaḥ_ ), _†_ **[1.2.255]** And to please Duryodhana ( _duryodhanasya prīty-artham_ ), that master of great celestial weapons ( _mahāstra-vit_ ) vowed the capture of the wise Dharmarāja, son of Pāṇḍu ( _grahaṇaṃdharmarājasya_ ).
 
 **What happens:** Next is recited the wondrous Droṇaparva, rich in manifold episodes, wherein the mighty preceptor was consecrated to the supreme command.
 
-**Word-by-word:** *droṇaparva tataś citram* — "then the wondrous Droṇaparva"; *bahu-vṛttāntam ucyate* — "is recited, rich in events"; *saināpatye 'bhiṣikto 'tha* — "then consecrated to the generalship"; *yatra ācāryaḥ pratāpavān* — "where the mighty preceptor."
+**Word by word:** *droṇaparva tataś citram* — "then the wondrous Droṇaparva"; *bahu-vṛttāntam ucyate* — "is recited, rich in events"; *saināpatye 'bhiṣikto 'tha* — "then consecrated to the generalship"; *yatra ācāryaḥ pratāpavān* — "where the mighty preceptor."
 
-**Craft:** The verb *abhiṣiktaḥ* — "consecrated" — is the royal ritual word: the teacher is crowned general, the transposition of brahmin and kṣatriya that defines the Droṇa book.
+**Imagery, sound & craft:** The verb *abhiṣiktaḥ* — "consecrated" — is the royal ritual word: the teacher is crowned general, the transposition of brahmin and kṣatriya that defines the Droṇa book.
 
 **The human moment:** Droṇa's acceptance of the command — against his own grief for his son — is the book's tragic engine.
 
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.255 — The vow to capture [Parvasaṅgrahaparva]
-
 > । दुर्योधनस्य प्रीत्यर्थं प्रतिज्ञे महास्खवित्। | ग्रहणं धर्मराजस्य पाण्डुपुत्रस्य धीमतः ॥ २५५ ॥
+
+**Translation:** And to please Duryodhana ( _duryodhanasya prīty-artham_ ), that master of great celestial weapons ( _mahāstra-vit_ ) vowed the capture of the wise Dharmarāja, son of Pāṇḍu ( _grahaṇaṃdharmarājasya_ ).
 
 **What happens:** And to please Duryodhana, that master of great celestial weapons vowed the capture of the wise Dharmarāja, son of Pāṇḍu.
 
-**Word-by-word:** *duryodhanasya prītyartham* — "for Duryodhana's pleasure"; *pratijñe mahāstravit* — "the knower of great weapons vowed"; *grahaṇaṃ dharmarājasya* — "the seizing of the Dharma-king"; *pāṇḍuputrasya dhīmataḥ* — "of the wise son of Pāṇḍu."
+**Word by word:** *duryodhanasya prītyartham* — "for Duryodhana's pleasure"; *pratijñe mahāstravit* — "the knower of great weapons vowed"; *grahaṇaṃ dharmarājasya* — "the seizing of the Dharma-king"; *pāṇḍuputrasya dhīmataḥ* — "of the wise son of Pāṇḍu."
 
-**Craft:** The verse names the vow that drives the whole book: Droṇa's pledge to *take prisoner* the dharma-king — a promise that will bend every battle around it.
+**Imagery, sound & craft:** The verse names the vow that drives the whole book: Droṇa's pledge to *take prisoner* the dharma-king — a promise that will bend every battle around it.
 
 **The human moment:** The teacher's vow, made to please the wrong prince, becomes the maze in which the war loses its way.
 
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.256 — The Saṃśaptakas [Parvasaṅgrahaparva]
-
 > यत्र संशप्तकाः पार्थमपनिन्यू रणाजिरात्। भगदत्तो महाराजो यत्र शक्रसमो युधि ॥ २५६ ॥
+
+**Translation:** Wherein the Saṃśaptakas drew Pārtha away from the battlefield ( _apaninyū_ _raṇājirāt_ ), and wherein the great king Bhagadatta, equal to Indra in combat ( _śakra-samo yudhi_ ),
 
 **What happens:** Wherein the Saṃśaptakas drew Pārtha away from the battlefield, and wherein the great king Bhagadatta, equal to Indra in combat...
 
-**Word-by-word:** *saṃśaptakāḥ pārtham apaninyū raṇājirāt* — "the Saṃśaptakas led Pārtha away from the arena of war"; *bhagadatto mahārājo* — "the great king Bhagadatta"; *yatra śakrasamo yudhi* — "where he, equal to Indra in battle."
+**Word by word:** *saṃśaptakāḥ pārtham apaninyū raṇājirāt* — "the Saṃśaptakas led Pārtha away from the arena of war"; *bhagadatto mahārājo* — "the great king Bhagadatta"; *yatra śakrasamo yudhi* — "where he, equal to Indra in battle."
 
-**Craft:** The verse stages the book's double movement: the group-vow of the Saṃśaptakas (who swear to die) draws Arjuna away — the very separation that makes Abhimanyu's death possible.
+**Imagery, sound & craft:** The verse stages the book's double movement: the group-vow of the Saṃśaptakas (who swear to die) draws Arjuna away — the very separation that makes Abhimanyu's death possible.
 
 **The human moment:** Bhagadatta, "equal to Indra," is the first of the great kings the book will sacrifice.
 
 **Significance:** BORI CE 1.2.160–161.
 
 ## 1.2.257 — Supratīka and Abhimanyu [Parvasaṅgrahaparva]
-
 > सुप्रतीकेन नागेन स हि शान्तः किरीटिना। यत्राभिमन्युं बहवो जघ्नुरेकं महारथाः ॥ २५७ ॥
+
+**Translation:** Was laid to rest together with his elephant Supratīka by the diademed Arjuna ( _supratīkena nāgena sa hi śāntaḥ_ _kirīṭinā_ ); wherein many great chariot-warriors slew Abhimanyu, fighting alone ( _jaghnur ekaṃmahārathāḥ_ ),
 
 **What happens:** Was laid to rest together with his elephant Supratīka by the diademed Arjuna; wherein many great chariot-warriors slew Abhimanyu, one [against many].
 
-**Word-by-word:** *supratīkena nāgena sa hi śāntaḥ kirīṭinā* — "he, with the elephant Supratīka, was pacified [slain] by the diademed one"; *yatra abhimanyuṃ bahavo jaghnur ekaṃ mahārathāḥ* — "where many great chariot-warriors killed Abhimanyu, the single one."
+**Word by word:** *supratīkena nāgena sa hi śāntaḥ kirīṭinā* — "he, with the elephant Supratīka, was pacified [slain] by the diademed one"; *yatra abhimanyuṃ bahavo jaghnur ekaṃ mahārathāḥ* — "where many great chariot-warriors killed Abhimanyu, the single one."
 
-**Craft:** The verse sets two deaths side by side: the elephant-king laid low by Arjuna, and the boy Abhimanyu ringed by many — the book's arithmetic of unequal combat.
+**Imagery, sound & craft:** The verse sets two deaths side by side: the elephant-king laid low by Arjuna, and the boy Abhimanyu ringed by many — the book's arithmetic of unequal combat.
 
 **The human moment:** "Many slew the one" — the phrase is the epic's own indictment of the killing of Abhimanyu, the war's defining injustice.
 
 **Significance:** BORI CE 1.2.161–162.
 
 ## 1.2.258 — The boy slain [Parvasaṅgrahaparva]
-
 > जयद्रथमुखा बालं शूरमप्राप्तयौवनम्। हतेऽभिमन्यौ क्रुद्धेन यत्र पार्थेन संयुगे ॥ २५८ ॥
+
+**Translation:** Led by Jayadratha—a heroic youth who had not yet reached manhood ( _bālaṃśūram_ _aprāpta-yauvanam_ ); and wherein, upon Abhimanyu’s slaying, the enraged Pārtha in battle,
 
 **What happens:** Led by Jayadratha — a heroic youth who had not yet reached manhood; and wherein, upon Abhimanyu's slaying, the enraged Pārtha in battle...
 
-**Word-by-word:** *jayadrathamukhāḥ* — "with Jayadratha at their head"; *bālaṃ śūram aprāptayauvanam* — "a boy, a hero, not yet arrived at youth"; *hate 'bhimanyau kruddhena* — "when Abhimanyu was slain, by the enraged"; *yatra pārthena saṃyuge* — "Pārtha in war."
+**Word by word:** *jayadrathamukhāḥ* — "with Jayadratha at their head"; *bālaṃ śūram aprāptayauvanam* — "a boy, a hero, not yet arrived at youth"; *hate 'bhimanyau kruddhena* — "when Abhimanyu was slain, by the enraged"; *yatra pārthena saṃyuge* — "Pārtha in war."
 
-**Craft:** The verse holds the two poles of the book: the *bāla* (boy) and the *kruddha* (enraged father) — innocence and vengeance — the Droṇa book's whole moral arc.
+**Imagery, sound & craft:** The verse holds the two poles of the book: the *bāla* (boy) and the *kruddha* (enraged father) — innocence and vengeance — the Droṇa book's whole moral arc.
 
 **The human moment:** "Not yet arrived at youth" is the epic's gentlest epithet for the slain boy — and the wound that Jayadratha must answer for.
 
 **Significance:** BORI CE 1.2.162–163.
 
 ## 1.2.259 — Jayadratha falls [Parvasaṅgrahaparva]
-
 > अक्नौहिणीः सप्त हत्वा हतो राजा जयद्रथः। । यत्र भीमो महाबाहुः सात्यकिश्च महारथः ॥ २५९ ॥
+
+**Translation:** Having slaughtered seven _akṣauhiṇīs_, slew King Jayadratha ( _hato_ _rājā_ _jayadrathaḥ_ ); wherein mighty-armed Bhīma and the great chariot-warrior Sātyaki, _†_ **[1.2.260]** By command of King Yudhiṣṭhira, in search of Pārtha ( _anveṣaṇārthaṃpārthasya_ ), penetrated the Bhārata host— unassailable even by the gods ( _apradhṛṣyāṃsurair api_ ).
 
 **What happens:** Having slaughtered seven akṣauhiṇīs, slew King Jayadratha; wherein mighty-armed Bhīma and the great chariot-warrior Sātyaki...
 
-**Word-by-word:** *akṣauhiṇīḥ sapta hatvā* — "having slain seven akṣauhiṇīs"; *hato rājā jayadrathaḥ* — "King Jayadratha was killed"; *yatra bhīmo mahābāhuḥ* — "where mighty-armed Bhīma"; *sātyakiś ca mahārathaḥ* — "and the great chariot-warrior Sātyaki."
+**Word by word:** *akṣauhiṇīḥ sapta hatvā* — "having slain seven akṣauhiṇīs"; *hato rājā jayadrathaḥ* — "King Jayadratha was killed"; *yatra bhīmo mahābāhuḥ* — "where mighty-armed Bhīma"; *sātyakiś ca mahārathaḥ* — "and the great chariot-warrior Sātyaki."
 
-**Craft:** The verse's arithmetic is the war's own: seven full armies, and one king — the scale of Arjuna's vengeance, measured in hosts.
+**Imagery, sound & craft:** The verse's arithmetic is the war's own: seven full armies, and one king — the scale of Arjuna's vengeance, measured in hosts.
 
 **The human moment:** The vow "I will kill Jayadratha before sunset or enter the fire" is the background of this verse's terrible counting.
 
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.260 — The search in the host [Parvasaṅgrahaparva]
-
 > । अन्वेषणार्थं पार्थस्य युधिष्ठिरन्पाज्ञया। । प्रविष्टौं भारतीं सेनामप्रधृष्यां सुरैरपि ॥ २६० ॥
+
+**Translation:** By command of King Yudhiṣṭhira, in search of Pārtha ( _anveṣaṇārthaṃpārthasya_ ), penetrated the Bhārata host— unassailable even by the gods ( _apradhṛṣyāṃsurair api_ ).
 
 **What happens:** By command of King Yudhiṣṭhira, in search of Pārtha, [Bhīma and Sātyaki] penetrated the Bhārata host — unassailable even by the gods.
 
-**Word-by-word:** *anveṣaṇārthaṃ pārthasya* — "for the purpose of seeking Pārtha"; *yudhiṣṭhirasyājñayā* — "by Yudhiṣṭhira's command"; *praviṣṭau bhāratīṃ senām* — "the two entered the Bhārata army"; *apradhṛṣyāṃ surair api* — "unconquerable even by the gods."
+**Word by word:** *anveṣaṇārthaṃ pārthasya* — "for the purpose of seeking Pārtha"; *yudhiṣṭhirasyājñayā* — "by Yudhiṣṭhira's command"; *praviṣṭau bhāratīṃ senām* — "the two entered the Bhārata army"; *apradhṛṣyāṃ surair api* — "unconquerable even by the gods."
 
-**Craft:** The verse closes the book's preview on a note of impossible entry: the army "unassailable even by the gods" — into which two men walk, looking for their friend.
+**Imagery, sound & craft:** The verse closes the book's preview on a note of impossible entry: the army "unassailable even by the gods" — into which two men walk, looking for their friend.
 
 **The human moment:** The search of Bhīma and Sātyaki is the emotional bridge into the Droṇa book's later events — brotherhood crossing the war's terrible lines.
 

@@ -1,279 +1,272 @@
-# Parvasaṅgrahaparva — 1.2.21–40 [Parvasaṅgrahaparva]
+# Parvasaṅgrahaparva 1.2.21–40 — The Completed Count and the Glory of the Tale
 > **Chain:** [« 1.2.1–20](parvasangraha_1_2_1-20.md) · **1.2.21–40** · [1.2.41–60 »](parvasangraha_1_2_41-60.md) · thread: Parvasaṅgrahaparva
 
-**Range:** 1.2.21–40 · **Upaparva:** Parvasaṅgrahaparva (Chapter 2) · **Edition:** Southern / Kumbhakonam recension, collated against BORI Critical Edition (BORI CE tags inline; † = Kumbhakonam-only unit omitted from BORI CE)
-**Source:** Adhyayas_1_260.pdf pp. 134–140 (Sanskrit OCR even pages 134/136/138/140) · ABBYY/Indra OCR + md spreads 5–8
-
----
+**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 2 (Parvasaṅgrahaparva), verses 21–40; BORI CE collation where marked. Sanskrit from Parvas/shlokas.duckdb (DB concatenations split before render; numerals invariant across recensions).
 
 ## Storyline
 
-1. **The military pyramid**: Patti → Senāmukha → Gulma → Gaṇa → Vāhinī → Pṛtanā → Camū → Anīkinī → Akṣauhiṇī (1.2.21–22)
-2. **The Akṣauhiṇī counted**: 21,870 chariots, 21,870 elephants, 109,350 foot-soldiers, 65,610 horses (1.2.23–27)
-3. **The eighteen divisions and their doom**: by this reckoning the Kuru–Pāṇḍava armies assembled at Kurukṣetra and perished (1.2.28–29)
-4. **The war ledger**: Bhīṣma 10 days, Droṇa 5, Karṇa 2, Śalya half a day, mace-duel, then the night massacre by Drauṇi, Hārdikya, and Gautama (1.2.30–32)
-5. **The Bhārata's own praise**: at the sages' session, Vaiśampāyana told the supreme narrative — Pauṣya, Pauloma, Āstika at its head — a wondrous itihāsa without which no story exists, on which poets depend (1.2.33–40)
+The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhinī, three Vāhinīs a Pṛtanā, three Pṛtanās a Camū, three Camūs an Anīkinī — and ten Anīkinīs an Akṣauhiṇī (**1.2.21–22**). Then the abstraction is cashed into flesh: 21,870 chariots (**1.2.23**), as many elephants (**1.2.24**), 109,350 foot (**1.2.25**), 65,610 horse (**1.2.26**) — "this, in full detail, is an Akṣauhiṇī" (**1.2.27**), and by that reckoning the two hosts numbered eighteen (**1.2.28**). Assembled on that ground they perished there, the Kauravas made the instrument and wondrous-deeded Time the agent (**1.2.29**). The commanders' ledger follows like a timetable of doom: Bhīṣma ten days, Droṇa five (**1.2.30**); Karṇa two, Śalya half a day, then the mace-duel (**1.2.31**); and at that day's close the night massacre — Drauṇi, Hārdikya, Gautama slaughtering Yudhiṣṭhira's sleeping, trusting army (**1.2.32**). Then the lens pulls back to the telling itself: the supreme Bhārata narrative, once told at Janamejaya's session by Vyāsa's wise disciple (**1.2.33**), opening — for the sake of fullness — with the fame of kings and, first of all, Pauṣya, Pauloma, Āstīka (**1.2.34**). What follows is praise of the tale in four similes: wondrous narrative embraced like dispassion by the wise (**1.2.35**); supreme Itihāsa as the Self is among knowables, as life among dear things (**1.2.36**); the story on which all stories depend, as the body depends on food (**1.2.37**); the Bhārata on which poets live, as retainers live on a noble lord (**1.2.38**); the depository of highest intellect, as all speech rests in vowels and consonants (**1.2.39**) — an epic "endowed with wisdom, wondrous in words and parvas, subtle in meaning and reasoning, adorned with the Vedas" (**1.2.40**).
 
 ---
 
 ## 1.2.21 — Gaṇa, Vāhinī, Pṛtanā [Parvasaṅgrahaparva]
 
-**What happens:** Sauti continues the threefold progression: three Gulmas make a Gaṇa, three Gaṇas a Vāhinī, three Vāhinīs a Pṛtanā.
+> त्रयो गुल्मा गणो नाम वाहिनी तु गणाखयः। स्मृतास्तिस्रस्तु वाहिन्यः पृतनेति विचक्षणैः ॥ २१ ॥
 
-**Word-by-word:** *trayo gulmā gaṇo nāma* — three Gulmas are named a Gaṇa; *vāhinī tu gaṇākhyaḥ* — a Vāhinī is called after Gaṇas (three Gaṇas); *smṛtās tisras tu vāhinyaḥ pṛtaneti* — three Vāhinīs are remembered as a Pṛtanā.
-
-**Craft:** The verse is a bare multiplicative ladder — *trayas / tisras* (three) repeated in varying gender agreement; the numerical chain becomes its own music.
-
-**The human moment:** After the horror of the blood-lakes, the bard offers the mind a ladder — countable units, each three times the last. Order is a comfort before the reckoning of doom.
-
-**Significance:** Continues the power-of-three structure from the Patti (1.2.19–20); builds toward the Akṣauhiṇī (1.2.22).
+**Translation:** "Three Gulmas are named a Gaṇa, and three Gaṇas a Vāhinī; three Vāhinīs are remembered by the discerning as a Pṛtanā."
+**What happens:** The tripling continues: 3 Gulmas = Gaṇa, 3 Gaṇas = Vāhinī, 3 Vāhinīs = Pṛtanā.
+**Word by word:** *trayo gulmā gaṇo nāma* — "three Gulmas are called Gaṇa"; *vāhinī tu gaṇā-trayaḥ* — "a Vāhinī is three Gaṇas"; *smṛtās tisras tu vāhinyaḥ pṛtaneti vicakṣaṇaiḥ* — "three Vāhinīs are remembered as Pṛtanā by the discerning."
+**Imagery, sound & craft:** The verse is a ladder with three rungs and no ornament; *vicakṣaṇaiḥ* ("by the discerning") lends the arithmetic scriptural weight.
+**The human moment:** Counting as composure — the epic teaches its audience to hold enormity in threes.
+**Significance:** Middle flight of the pyramid; the power-of-three set at 1.2.20 keeps climbing.
 
 ## 1.2.22 — Camū, Anīkinī, Akṣauhiṇī [Parvasaṅgrahaparva]
 
-**What happens:** Three Pṛtanās form a Camū, three Camūs an Anīkinī, and ten Anīkinīs the wise proclaim to be an Akṣauhiṇī.
+> चमूस्तु पृतनास्तिसस्तिस्श्चम्वस्त्वनीकिनी। अनीकिनीं दशगुणां प्राहुरक्षौहिणीं बुधाः ॥ २२ ॥
 
-**Word-by-word:** *camūs tu pṛtanāstisras* — a Camū is three Pṛtanās; *tisraś camūs tv anīkinī* — three Camūs an Anīkinī; *anīkinīṁ daśaguṇāṁ prāhur akṣauhiṇīṁ budhāḥ* — tenfold an Anīkinī, the wise call it Akṣauhiṇī.
+**Translation:** "Three Pṛtanās form a Camū, and three Camūs an Anīkinī; tenfold an Anīkinī the wise proclaim to be an Akṣauhiṇī."
+**What happens:** 3 Pṛtanās = Camū, 3 Camūs = Anīkinī, 10 Anīkinīs = Akṣauhiṇī — the pyramid's cap.
+**Word by word:** *camūs tu pṛtanās tisraḥ* — "a Camū is three Pṛtanās"; *tisraś camvas tv anīkinī* — "three Camūs an Anīkinī"; *anīkinīṁ daśaguṇāṁ prāhur akṣauhiṇīṁ budhāḥ* — "tenfold Anīkinī the wise call Akṣauhiṇī."
+**Imagery, sound & craft:** The break at the top — threes all the way, then a *tenfold* leap — gives the Akṣauhiṇī its shock of scale; the wise (*budhāḥ*) certify the sum.
+**The human moment:** The count that will kill: every unit so far was abstraction; this verse names the thing eighteen of which will die.
+**Significance:** The enumeration's crown. Verses 23–27 now fill it with bodies.
 
-**Craft:** The only break in the tripling is the final *daśaguṇam* (tenfold) — the last multiplication to the largest unit; the irregularity makes the Akṣauhiṇī feel like a threshold.
+## 1.2.23 — The chariots: 21,870 [Parvasaṅgrahaparva]
 
-**The human moment:** The sages' question is answered in a single line: the thing they wanted measured is now defined — and the definition is itself immense.
+> अक्नौहिण्याः प्रसंख्याता रथानां द्विजसत्तमाः। संख्यागणिततत्त्वज्ञैः सहस्राण्येकविंशतिः ॥ २३ ॥
 
-**Significance:** Patti = 1 chariot + 1 elephant + 5 foot + 3 horse; chaining 3× five times, then ×10, yields 21,870 chariots — the counts that follow verify this.
+**Translation:** "Of chariots in an Akṣauhiṇī, O foremost of the twice-born, those versed in the truth of numerical calculation have reckoned twenty-one thousand —"
+**What happens:** The chariot-count begins: 21,000, with more to come.
+**Word by word:** *akṣauhiṇyāḥ prasaṅkhyātā rathānāṁ dvija-sattamāḥ* — "of an Akṣauhiṇī are reckoned the chariots, O best of twice-born"; *saṅkhyā-gaṇita-tattvajñaiḥ sahasrāṇy ekaviṅśatiḥ* — "by knowers of the truth of number-calculation: twenty-one thousands."
+**Imagery, sound & craft:** The verse stops mid-number — *ekaviṅśatiḥ* hangs, and 24 completes it. Authority is cited before arithmetic: only *tattvajñas* may count war.
+**The human moment:** Deference before data: the bard bows to the counters before troubling the audience with thousands.
+**Significance:** First of four body-counts; the "800 and 70" of 1.2.24 belongs to this same sentence.
 
-## 1.2.23 — Chariots: 21,870 [Parvasaṅgrahaparva]
+## 1.2.24 — The elephants: 21,870 [Parvasaṅgrahaparva]
 
-**What happens:** Of chariots in an Akṣauhiṇī, O foremost of the twice-born, those versed in numerical calculation reckon twenty-one thousand [plus hundreds and seventy].
+> शतान्युपरि चैवाष्टौ तथा भूयश्च सप्ततिः। गजानां च परीमाणमेतदेव विनिर्दिशेत् ॥ २४ ॥
 
-**Word-by-word:** *akṣauhiṇyāḥ prasaṁkhyātā rathānāṁ dvijasattamāḥ* — counted in an Akṣauhiṇī, O best of twice-born, the chariots; *saṁkhyā-gaṇita-tattvajñaiḥ* — by those who know the truth of enumeration; *sahasrāṇy ekaviṁśatiḥ* — twenty-one thousands.
+**Translation:** "And eight hundred above that, and moreover seventy (21,870); and one should specify this very same measure for elephants as well."
+**What happens:** 21,000 + 800 + 70 chariots — and elephants in the identical number.
+**Word by word:** *śatāny upari caivāṣṭau tathā bhūyaś ca saptatiḥ* — "and eight hundreds above, and seventy more"; *gajānāṁ ca parīmāṇam etad eva vinirdiśet* — "of elephants too one should declare this same measure."
+**Imagery, sound & craft:** The number arrives in three hammer-blows (thousands, hundreds, tens); *etad eva* ("this very same") doubles the weight without a second count.
+**The human moment:** Chariot and elephant march in lockstep — the epic's symmetry is administrative: two arms, one figure.
+**Significance:** BORI CE reads the same figure with a variant first half; the numerals are invariant across recensions — the count is the tradition's common ground.
 
-**Craft:** The sages are addressed again as *dvijasattamāḥ* — the flattery of the learned audience; the phrase *saṁkhyā-gaṇita-tattvajñaiḥ* elevates arithmetic to a *tattva* (truth).
+## 1.2.25 — The foot: 109,350 [Parvasaṅgrahaparva]
 
-**The human moment:** The count is given on authority ("those who know") — the bard hands over the mantle to specialists, a rare moment of deference to expertise in the epic.
+> ज्ञेयं शतसहस्रं तु सहस्राणि नवैव तु। नराणामपि पञ्चाशच्छतानि त्रीणि चानघाः ॥ २५ ॥
 
-**Significance:** 3⁵ × 10 = 24,300 total combat units; with 1 chariot in 9 of the base units (1 of 10 components), 21,870 chariots — the arithmetic is consistent with 1.2.19–22.
+**Translation:** "And of foot-soldiers, O sinless ones, one should know the number to be one hundred thousand, plus nine thousand, plus three hundred and fifty (109,350)."
+**What happens:** The infantry total: 100,000 + 9,000 + 350.
+**Word by word:** *jñeyaṁ śata-sahasraṁ tu sahasrāṇi navaiva tu* — "to be known: a hundred thousand, and nine thousands"; *narāṇām api pañcāśac-chatāni trīṇi cānaghāḥ* — "of men too, three fifties of hundreds, O sinless ones" — i.e. 350.
+**Imagery, sound & craft:** The vocative *anaghāḥ* ("sinless ones") cleanses the audience mid-carnage-count; the number descends by magnitude — lakhs, thousands, hundreds — like a treasury being weighed.
+**The human moment:** Five-figure death, spoken gently to "sinless" hearers — the epic counts the doomed with courtesy.
+**Significance:** Largest of the four arms; the foot outnumber chariot and elephant five to one, as 1.2.19's Patti-ratio (5:1:1) required.
 
-## 1.2.24 — Elephants: 21,870 [Parvasaṅgrahaparva]
+## 1.2.26 — The horse: 65,610 [Parvasaṅgrahaparva]
 
-**What happens:** And eight hundred above that, and moreover seventy — 21,870; and one should specify this very same measure as the number of elephants.
+> पञ्च षष्टिसहस्राणि तथाश्वानां शतानि च। दशोत्तराणि षट् प्राहुर्यथावदिह संख्यया ॥ २६ ॥
 
-**Word-by-word:** *śatāny upari caivāṣṭau tathā bhūyaś ca saptatiḥ* — eight hundreds moreover, and seventy more; *gajānāṁ ca parīmāṇam etad eva vinirdiśet* — this same measure is to be specified for elephants.
+**Translation:** "And of horses, they declare the exact number here to be sixty-five thousand and six hundred plus ten (65,610)."
+**What happens:** The cavalry total: 65,000 + 600 + 10.
+**Word by word:** *pañca ṣaṣṭi-sahasrāṇi tathāśvānāṁ śatāni ca* — "sixty-five thousands of horses, and hundreds"; *daśottarāṇi ṣaṭ prāhur yathāvad iha saṅkhyayā* — "six with ten above, they declare exactly here by count."
+**Imagery, sound & craft:** *Yathāvad* ("exactly") and *saṅkhyayā* ("by count") double-stamp precision; the trailing *daśottarāṇi ṣaṭ* (610) lands like small change after lakhs.
+**The human moment:** Precision as piety — the counters refuse to round the doomed.
+**Significance:** Closes the four arms in Patti-proportion (3 horse : 1 chariot); 1.2.27 will seal the definition.
 
-**Craft:** The count is given in parts (*21,000 + 800 + 70*) — the spoken arithmetic of an oral tradition, each addition a separate beat.
+## 1.2.27 — "This is an Akṣauhiṇī" [Parvasaṅgrahaparva]
 
-**The human moment:** Elephants equal chariots — the two great engines of war are paired in number, as they are paired in the Patti unit.
+> एतामक्षौहिणीं प्राहुः संख्यातत्त्वविदो जनाः। यां वः कथितवानस्मि विस्तरेण तपोधनाः ॥ २७ ॥
 
-**Significance:** BORI CE 1.2.20 variant: *gajānāṁ tu parīmāṇam etad evātra nirdiśet* — the numbers themselves are invariant across recensions (apparatus: 100% agreement).
+**Translation:** "This do those who know the truth of numbers call an Akṣauhiṇī, which I have recounted unto you in full detail, O sages rich in austerity."
+**What happens:** The definition is sealed: what was detailed at length *is* the Akṣauhiṇī.
+**Word by word:** *etām akṣauhiṇīṁ prāhuḥ saṅkhyā-tattva-vido janāḥ* — "this Akṣauhiṇī proclaim the people who know number-truth"; *yāṁ vaḥ kathitavān asmi vistareṇa tapodhanāḥ* — "which I have told you in full, O austerity-rich ones."
+**Imagery, sound & craft:** *Vistareṇa* ("in full detail") looks back over five verses of arithmetic and signs the ledger; *tapodhanāḥ* pays the audience in the epic's highest currency — their own austerity.
+**The human moment:** The teacher sets down his chalk. Detail complete, the class may now use the word.
+**Significance:** The pyramid's foundation-stone: from here *akṣauhiṇī* is a usable noun — and 1.2.28 spends it at once.
 
-## 1.2.25 — Foot-soldiers: 109,350 [Parvasaṅgrahaparva]
+## 1.2.28 — Eighteen, exactly [Parvasaṅgrahaparva]
 
-**What happens:** And of foot-soldiers, O sinless ones, one hundred thousand plus nine thousand, plus five hundred and three hundred.
+> एतया संख्यया ह्यासन्कुरुपाण्डवसेनयोः। अक्षौहिण्यो द्विजश्रेष्ठाः पिण्डिताष्टादशैव तु ॥ २८ ॥
 
-**Word-by-word:** *jñeyaṁ śata-sahasraṁ tu sahasrāṇi navaiva tu* — know it as a hundred thousand and nine thousands; *narāṇām api pañcāśac chatāni trīṇi cānaghāḥ* — five hundred and three hundred of men, O sinless ones.
+**Translation:** "By this very reckoning, O foremost of the twice-born, the combined Akṣauhiṇīs of the Kuru and Pāṇḍava armies numbered exactly eighteen."
+**What happens:** The two hosts together: eighteen Akṣauhiṇīs, neither more nor less.
+**Word by word:** *etayā saṅkhyayā hy āsan kuru-pāṇḍava-senayoḥ* — "by this reckoning were, of the Kuru-and-Pāṇḍava armies"; *akṣauhiṇyo dvija-śreṣṭhāḥ piṇḍitāṣṭādaśaiva tu* — "the Akṣauhiṇīs, O best twice-born, totalled eighteen indeed."
+**Imagery, sound & craft:** *Piṇḍitā* ("lumped, totalled") is the accountant's verb; the triple emphatic *eva tu* bolts the number shut.
+**The human moment:** Eighteen — the audience already knows (1.2.14) and hears it confirmed by arithmetic. Foreknowledge does not soften.
+**Significance:** Joins 1.2.14 across the count: asserted there, *proved* here; the number will return a third time at 1.2.381.
 
-**Craft:** The compound is unpacked by expression rather than stated as a single number — 100,000 + 9,000 + 500 + 300 = 109,350; the additive form lets the listener *hear* the sum accumulate.
+## 1.2.29 — Assembled there, perished there [Parvasaṅgrahaparva]
 
-**The human moment:** The foot-soldiers outnumber every other arm — the epic quietly places the weight of war on the infantry.
+> समेतास्तत्र वै देशे तत्रैव निधनं गताः। कौरवान्कारणं कृत्वा कालेनाद्भुतकर्मणा ॥ २९ ॥
 
-**Significance:** 109,350 = 5 × 21,870; consistent with 5 foot-soldiers per Patti. BORI CE 1.2.21.
+**Translation:** "Assembled in that very land, right there they went to destruction, brought down by Time of wondrous deeds, making the Kauravas the instrument."
+**What happens:** On that ground they gathered and there they died — Time the agent, the Kauravas merely its tool.
+**Word by word:** *sametās tatra vai deśe tatraiva nidhanaṁ gatāḥ* — "assembled in that land, right there they went to destruction"; *kauravān kāraṇaṁ kṛtvā kālenādbhuta-karmaṇā* — "making the Kauravas the cause, by Time of wondrous deeds."
+**Imagery, sound & craft:** *Tatra … tatraiva* pins gathering and dying to one spot; *adbhuta-karmaṇā* makes Time an artist of catastrophe.
+**The human moment:** Blame is lifted off men and laid on Time — the epic's coldest comfort, offered while the count is still warm.
+**Significance:** The theology of the war in one verse: human quarrel as Time's instrument. *Nidhanaṁ* answers 1.2.15's *nidhanam* — the etymology's prophecy fulfilled.
 
-## 1.2.26 — Horses: 65,610 [Parvasaṅgrahaparva]
+## 1.2.30 — Bhīṣma ten days, Droṇa five [Parvasaṅgrahaparva]
 
-**What happens:** And of horses — five and sixty thousands, and six hundreds, plus ten — the exact number as stated here.
+> अहानि युयुधे भीष्मो दशैव परमाख्रवित्। अहानि पञ्च द्रोणस्तु ररक्ष कुरुवाहिनीम् ॥ ३० ॥
 
-**Word-by-word:** *pañca ṣaṣṭi-sahasrāṇi tathāśvānāṁ śatāni ca* — five and sixty thousands, and hundreds of horses; *daśottarāṇi ṣaṭ prāhur yathāvad iha saṁkhyayā* — six with ten over, they say, in due numerical order.
+**Translation:** "For ten days indeed fought Bhīṣma, knower of supreme weapons; and for five days Droṇa protected the Kuru host."
+**What happens:** The command ledger opens: Bhīṣma 10 days, Droṇa 5.
+**Word by word:** *ahāni yuyudhe bhīṣmo daśaiva paramāstravit* — "days fought Bhīṣma, ten indeed, knower of supreme weapons"; *ahāni pañca droṇas tu rarakṣa kuru-vāhinīm* — "five days Droṇa guarded the Kuru army."
+**Imagery, sound & craft:** *Yuyudhe* (fought) for Bhīṣma, *rarakṣa* (guarded) for Droṇa — attack versus defense in one verb-choice; the numbers halve like a dying pulse.
+**The human moment:** War as roster: the epic remembers its generals the way armies remember shifts.
+**Significance:** Opens the command-sequence 1.2.30–32 (10 + 5 + 2 + ½ + night); Bhīṣma's ten is the war's longest single tenure.
 
-**Craft:** *yathāvad iha saṁkhyayā* ("in proper order of number") — the bard certifies the sequence; 65,000 + 600 + 10 = 65,610 = 3 × 21,870, matching the three horses per Patti.
+## 1.2.31 — Karṇa two days, Śalya half, then the maces [Parvasaṅgrahaparva]
 
-**The human moment:** The arithmetic closes perfectly — a moment of satisfaction in a chapter built on dread.
+> अहनी युयुधे द्वे तु कर्णः परबलार्दनः। शल्योऽर्धदिवसं चैव गदायुद्धमतः परम् ॥ ३१ ॥
 
-**Significance:** BORI CE 1.2.22; the four arms (chariots, elephants, foot, horse) total 218,700 — the human cost of one Akṣauhiṇī.
+**Translation:** "For two days fought Karṇa, crusher of hostile forces; for half a day Śalya, and thereafter came the mace-duel."
+**What happens:** Karṇa 2 days, Śalya half a day, then Bhīma–Duryodhana with maces.
+**Word by word:** *ahanī yuyudhe dve tu karṇaḥ para-balārdanaḥ* — "two days fought Karṇa, crusher of enemy strength"; *śalyo 'rdha-divasaṁ caiva gadā-yuddham ataḥ param* — "Śalya half a day; thereafter the mace-fight."
+**Imagery, sound & craft:** The tenures shrink (10 → 5 → 2 → ½) like a countdown; *ataḥ param* ("after that") hands the war from armies to two men with clubs.
+**The human moment:** Command devolving to duel: the war that needed eighteen Akṣauhiṇīs ends as a wrestling match.
+**Significance:** Closes the day-war; 1.2.32 is what happens when even the duel's rules fail.
 
-## 1.2.27 — This is an Akṣauhiṇī [Parvasaṅgrahaparva]
+## 1.2.32 — The night massacre [Parvasaṅgrahaparva]
 
-**What happens:** This do those who know the truth of numbers call an Akṣauhiṇī — which I have recounted to you in full detail, O ascetics.
+> तस्यैव दिवसस्यान्ते द्रौणिहार्दिक्यगौतमाः। प्रसुप्तं निशि विश्वस्तं जन्नुयौंधिष्ठिरं बलम् ॥ ३२ ॥
 
-**Word-by-word:** *etām akṣauhiṇīṁ prāhuḥ saṁkhyā-tattva-vido janāḥ* — this, knowers of the truth of number call an Akṣauhiṇī; *yāṁ vaḥ kathitavān asmi vistareṇa tapodhanāḥ* — which I have told you in detail, O wealthy in austerity.
+**Translation:** "At the close of that very day, Drauṇi, Hārdikya, and Gautama slew the trusting, sleeping army of Yudhiṣṭhira in the night."
+**What happens:** That evening, Aśvatthāman, Kṛtavarman and Kṛpa murder the sleeping Pāñcāla remnant.
+**Word by word:** *tasyaiva divasasyānte drauṇi-hārdikya-gautamāḥ* — "at that very day's end, Drauṇi, Hārdikya, Gautama"; *prasuptaṁ niśi viśvastaṁ jaghnur yaudhiṣṭhiraṁ balam* — "they slew at night the sleeping, trusting Yudhiṣṭhira-army."
+**Imagery, sound & craft:** *Prasuptaṁ … viśvastam* (sleeping, trusting) is the verse's wound — the victims' innocence stated as the killers' indictment; three proper names where earlier verses had numbers.
+**The human moment:** The war's last rule broken: men killed unarmed, unwarned, in sleep. The catalogue does not flinch.
+**Significance:** The Sauptika atrocity in one verse; the command-ledger ends not with battle but with murder — setting the moral debt the epic never stops collecting.
 
-**Craft:** *tapodhanāḥ* ("rich in tapas") — the sages are addressed by their ascetic wealth, a pointed contrast with the material wealth just counted.
+## 1.2.33 — The frame: Śaunaka to Janamejaya [Parvasaṅgrahaparva]
 
-**The human moment:** The bard signs off his enumeration — a small pride in the completeness of the account (*vistareṇa*, in full).
+> यत्तु शौनक सत्रे ते भारताख्यानमुत्तमम्। जनमेजयस्य तत्सत्रे व्यासशिष्येण धीमता ॥ ३३ ॥
 
-**Significance:** BORI CE 1.2.23; the definition is now complete and can be multiplied by eighteen.
+**Translation:** "Now, O Śaunaka, that supreme Bhārata narrative at your sacrificial session — that was formerly recounted at Janamejaya's session by the wise disciple of Vyāsa."
+**What happens:** Sauti links frames: what he tells at Śaunaka's satra is what Vaiśampāyana told at Janamejaya's.
+**Word by word:** *yat tu śaunaka satre te bhāratākhyānam uttamam* — "which supreme Bhārata-tale, O Śaunaka, at your session"; *janamejayasya tat satre vyāsa-śiṣyeṇa dhīmatā* — "that, at Janamejaya's session, by Vyāsa's wise pupil."
+**Imagery, sound & craft:** The sentence spills past the verse (completed in 34) — the frame itself is too large for one śloka; *uttamam* ("supreme") is claimed before a word of story.
+**The human moment:** A bard crediting his source in public — lineage as honesty, the epic citing its chain of custody.
+**Significance:** The transmission verse: Naimiṣa hears what Janamejaya heard; BORI CE merges 33–34 into 1.2.29, keeping the chain but dropping the catalogue's first titles.
 
-## 1.2.28 — Eighteen Akṣauhiṇīs [Parvasaṅgrahaparva]
+## 1.2.34 — Pauṣya, Pauloma, Āstīka first [Parvasaṅgrahaparva]
 
-**What happens:** By this very reckoning, O foremost of twice-born, the combined Akṣauhiṇīs of the Kuru and Pāṇḍava armies were eighteen in number.
+> कथितं विस्तरार्थं च यशो वीर्यं महीक्षिताम्। पौष्यं तत्र च पौलोममास्तीकं चादितः स्मृतम् ॥ ३४ ॥
 
-**Word-by-word:** *etayā saṁkhyayā hy āsan kuru-pāṇḍava-senayoḥ* — by this reckoning were the Kuru and Pāṇḍava armies; *akṣauhiṇyo dvijaśreṣṭhāḥ piṇḍitāṣṭādaśaiva tu* — eighteen Akṣauhiṇīs in all, O best of twice-born.
+**Translation:** "Recounted in full expanse, celebrating the fame and prowess of kings; and therein the Pauṣya, Pauloma, and Āstīka narratives are remembered at the very beginning."
+**What happens:** The tale was told fully, kings' glory included — opening with Pauṣya, Pauloma, Āstīka.
+**Word by word:** *kathitaṁ vistarārthaṁ ca yaśo vīryaṁ mahīkṣitām* — "told for fullness, the fame and valor of kings"; *pauṣyaṁ tatra ca paulomam āstīkaṁ cāditaḥ smṛtam* — "Pauṣya, Pauloma, Āstīka are recalled there at the start."
+**Imagery, sound & craft:** *Āditaḥ* ("at the start") is the catalogue's table of contents in one word — the three upaparvas we have been rendering (1.3, 1.4–12, 1.13+) named in order.
+**The human moment:** The epic points at its own doorway: before kings and war, three stories — a warning that the tale begins sideways.
+**Significance:** Names our whole sweep: Pauṣya (1.3), Pauloma (1.4–12), Āstīka (1.13–53). BORI CE 1.2.29 keeps the frame, drops these titles.
 
-**Craft:** *piṇḍita* ("collected, aggregated") — the word compresses eighteen × 218,700 ≈ 3.9 million fighting men into a single epithet; the epic's scale is achieved by arithmetic, not description.
+## 1.2.35 — Embraced like dispassion [Parvasaṅgrahaparva]
 
-**The human moment:** The answer to 1.2.14's "eighteen" is now loaded with weight: each unit has a headcount, and the number stops being symbolic.
+> विचित्रार्थपदाख्यानमनेकसमयान्वितम्। प्रतिपन्नं नरैः प्राज्ैरवैराग्यमिव मोक्षिभिः ॥ ३५ ॥
 
-**Significance:** BORI CE 1.2.24; sets up 1.2.29's *tatraiva nidhanaṃ gatāḥ* — all of them died there.
+**Translation:** "A narrative of wondrous meanings and expressions, endowed with manifold traditions, resorted to by wise men just as dispassion is embraced by seekers of liberation."
+**What happens:** The tale is praised: manifold, wondrous, sought by the wise as vairāgya is by the liberation-bound.
+**Word by word:** *vicitrārtha-padākhyānam aneka-samayānvitam* — "a tale of wondrous meanings-and-words, rich in many doctrines"; *pratipannaṁ naraiḥ prājñair vairāgyam iva mokṣibhiḥ* — "taken up by wise men, as dispassion by the liberation-seekers."
+**Imagery, sound & craft:** The simile's vehicle (*vairāgya*) is itself the goal's doorway — the epic compares reading to renunciation, appetite to its cure.
+**The human moment:** Wisdom figured as embrace: the wise *take up* the tale the way seekers *take up* dispassion — deliberately, wholly.
+**Significance:** First of four praise-similes (35–38); the *aneka-samaya* ("many traditions") phrase owns the epic's doctrinal plurality outright.
 
-## 1.2.29 — They perished there [Parvasaṅgrahaparva]
+## 1.2.36 — As the Self, as life [Parvasaṅgrahaparva]
 
-**What happens:** Assembled in that very land, right there they went to destruction, the Kauravas being the cause, through Time of wondrous action.
+> आत्मेव वेदितव्येषु प्रियेष्विव हि जीवितम्। इतिहासः प्रधानार्थः श्रेष्ठः सर्वागमेष्वयम् ॥ ३६ ॥
 
-**Word-by-word:** *sametās tatra vai deśe tatraiva nidhanaṃ gatāḥ* — assembled in that land, right there they met destruction; *kauravān kāraṇaṁ kṛtvā kālenādbhuta-karmaṇā* — making the Kauravas the cause, through Time of amazing deeds.
+**Translation:** "As the Self is supreme among all objects of knowledge, and as life among all things dear, so is this Itihāsa of foremost purpose the greatest among all scriptures."
+**What happens:** Double simile: this Itihāsa stands to scriptures as Self to knowables, life to dear things.
+**Word by word:** *ātmeva veditavyeṣu priyeṣv iva hi jīvitam* — "as the Self among knowables, as life among dear things"; *itihāsaḥ pradhānārthaḥ śreṣṭhaḥ sarvāgameṣv ayam* — "this Itihāsa, of foremost purpose, is best among all āgamas."
+**Imagery, sound & craft:** Two vehicles, one tenor — metaphysics (*ātman*) and affect (*jīvitam*) yoked to crown a book; *pradhānārthaḥ* claims the epic *means* the most.
+**The human moment:** Supremacy argued through intimacy: what you know best, what you hold dearest — the tale claims both seats.
+**Significance:** The canon-claim in full: not one scripture among many but the *śreṣṭha* — greatest — of all.
 
-**Craft:** The double *tatra … tatraiva* (there … right there) hammers the location — the same ground as the blood-lakes; *kālena adbhuta-karmaṇā* assigns the ultimate agency to Time, echoing Sañjaya's Kālavāda (1.1.271–275).
+## 1.2.37 — No story without it [Parvasaṅgrahaparva]
 
-**The human moment:** The ledger closes with a moral distribution: the Kauravas are the *cause*, but Time is the *agent* — neither pure blame nor pure fatalism.
+> अनाश्रित्येदमाख्यानं कथा भुवि न विद्यते। आहारमनपाश्रित्य शरीरस्येव धारणम् ॥ ३७ ॥
 
-**Significance:** BORI CE 1.2.25; the corpus's repeated formula (cf. 1.2.15, 1.2.381) links the site, the doom, and Time.
+**Translation:** "Without relying upon this narrative, no story exists upon the earth — just as the sustenance of the body cannot exist without relying upon food."
+**What happens:** All stories depend on this one, as bodies depend on food.
+**Word by word:** *anāśrityedam ākhyānam kathā bhuvi na vidyate* — "without resort to this tale, no story exists on earth"; *āhāram anapāśritya śarīrasyaiva dhāraṇam* — "as the body's upkeep cannot be without resort to food."
+**Imagery, sound & craft:** Hunger as hermeneutics: stories *eat* this story. The body-food simile makes dependence visceral rather than literary.
+**The human moment:** Every teller fed by one kitchen — the epic figures itself as every narrative's meal.
+**Significance:** BORI CE relocates this to 1.2.240 (mid-parva-list); KM keeps it in the praise-cluster — same claim, different shelf.
 
-## 1.2.30 — Bhīṣma and Droṇa [Parvasaṅgrahaparva]
+## 1.2.38 — What poets live on [Parvasaṅgrahaparva]
 
-**What happens:** For ten days Bhīṣma, knower of supreme weapons, fought; for five days Droṇa protected the Kuru army.
+> तदेतद्भारतं नाम कविभिस्तूपजीव्यते। उदयतेप्सुभिर्भृत्यैरभिजात इवेश्वरः ॥ ३८ ॥
 
-**Word-by-word:** *ahāni yuyudhe bhīṣmo daśaiva paramāstravit* — ten days fought Bhīṣma, knower of the highest missiles; *ahāni pañca droṇas tu rarakṣa kuruvāhinīm* — five days Droṇa guarded the Kuru host.
-
-**Craft:** The war ledger begins — a stark *days-and-names* chronicle that will run through 1.2.32; *paramāstravit* marks Bhīṣma's mastery, *rarakṣa* (guarded) frames Droṇa as protector rather than aggressor.
-
-**The human moment:** The epic counts its heroes in days held — a commander's life measured by how long he kept the line.
-
-**Significance:** Strongest embedding echo in this batch (self-hit 1.2.30, sim 0.826; no strong cross-story payoff). BORI CE 1.2.26.
-
-## 1.2.31 — Karṇa, Śalya, mace-duel [Parvasaṅgrahaparva]
-
-**What happens:** For two days fought Karṇa, crusher of hostile forces; for half a day Śalya; thereafter came the mace-duel.
-
-**Word-by-word:** *ahanī yuyudhe dve tu karṇaḥ para-balārdanaḥ* — two days fought Karṇa, crusher of enemy forces; *śalyaḥ ardha-divasaṁ caiva gadā-yuddham ataḥ param* — Śalya half a day, then the mace-fight.
-
-**Craft:** The ever-shorter spans (10 / 5 / 2 / ½ day) create an accelerating rhythm, as if the war is running out of time — and out of commanders.
-
-**The human moment:** Half a day for Śalya — the compression is brutal; the mace-duel (Bhīma vs Duḥśāsana) arrives as a separate, climactic item.
-
-**Significance:** BORI CE 1.2.27; the "mace-duel" is the epic's turning-point vengeance, here only named in the ledger (will be narrated in later parvas).
-
-## 1.2.32 — Night massacre [Parvasaṅgrahaparva]
-
-**What happens:** At the close of that very day, Drauṇi (Aśvatthāman), Hārdikya (Kṛtavarman), and Gautama (Kṛpa) slew the trusting, sleeping army of Yudhiṣṭhira in the night.
-
-**Word-by-word:** *tasyaiva divasasyānte drauṇi-hārdikya-gautamāḥ* — at the end of that same day, Drauṇi, Hārdikya, Gautama; *prasuptaṁ niśi viśvastam … yudhiṣṭhiraṁ balam* — the sleeping, trusting host of Yudhiṣṭhira at night.
-
-**Craft:** The three names are given by *gotra*-patronymics — the social mask of the survivors; *viśvastam* (trusting) is the moral knife: the victims were killed *because* they trusted.
-
-**The human moment:** The ledger's darkest line — victory won by murdering the sleeping; the text states it flatly, without euphemism.
-
-**Significance:** BORI CE 1.2.28; the night massacre is the seed of the epic's later guilt and theBhārgava curse on Kṛṣṇa (narrated elsewhere).
-
-## 1.2.33 — The supreme Bhārata narrative [Parvasaṅgrahaparva] (BORI CE 1.2.29 l2 †)
-
-**What happens:** Now, O Śaunaka, that supreme Bhārata narrative at your sacrificial session — which was formerly recounted at Janamejaya's session by the wise disciple of Vyāsa (Vaiśampāyana) —
-
-**Word-by-word:** *yat tu śaunaka satre te bhāratākhyānam uttamam* — which, O Śaunaka, at your session, the supreme Bhārata narrative; *janamejayasya tat satre vyāsa-śiṣyeṇa dhīmatā* — at Janamejaya's session, by the wise disciple of Vyāsa.
-
-**Craft:** The verse assembling the *frame levels* — Vyāsa → Vaiśampāyana → Janamejaya → Sauti → Śaunaka; the bard names the chain that makes this narration authoritative.
-
-**The human moment:** The narrator steps back and points at the audience: "at *your* session, O Śaunaka" — the story acknowledges the gathering hearing it.
-
-**Significance:** BORI CE 1.2.29 merges 33–34 into one verse; Kumbhakonam's second line here is † (KM-only). Key transmission evidence for the text's self-positioning.
-
-## 1.2.34 — Pauṣya, Pauloma, Āstika [Parvasaṅgrahaparva] (BORI CE 1.2.34 l1 †)
-
-**What happens:** Recounted in full expanse, celebrating the fame and prowess of kings; and therein the Pauṣya, Pauloma, and Āstika narratives are remembered at the very beginning.
-
-**Word-by-word:** *kathitaṁ vistarārthaṁ ca yaśo vīryaṁ mahīkṣitām* — told in full detail, the fame and valor of kings; *pauṣyaṁ tatra ca paulomam āstikaṁ cāditaḥ smṛtam* — Pauṣya, Pauloma, and Āstika are recalled at the start.
-
-**Craft:** The verse names exactly the three upaparvas we have rendered (1.3 Pauṣya, 1.4–1.5 Pauloma, 1.7 Āstika) — the epic's own index confirms our backfill order.
-
-**The human moment:** A quiet act of self-reference: the narrative remembers its own beginnings, the snake-episode prelude that made the rest possible.
-
-**Significance:** BORI CE omits this line (1.2.29 merges 33–34); only the Southern recension explicitly lists Pauṣya and Āstika here.
-
-## 1.2.35 — Wondrous narrative, dispassion [Parvasaṅgrahaparva]
-
-**What happens:** A narrative of wondrous meanings and expressions, endowed with manifold traditions, resorted to by wise men just as dispassion is embraced by seekers of liberation.
-
-**Word-by-word:** *vicitrārtha-padākhyānam anekasamayānvitam* — a narrative of wondrous senses and words, replete with many conventions; *pratipannaṁ naraiḥ prājñair avairāgyam iva mokṣibhiḥ* — taken up by wise men as dispassion is by liberators.
-
-**Craft:** The analogy *avirāgyam iva mokṣibhiḥ* — wise men take the epic as *taking refuge* (pratipanna), the same verb used for the ascetic's embrace of dispassion — a bold assimilation of narrative to renunciation.
-
-**The human moment:** Story as spiritual practice: the wise don't merely read the Bhārata, they *resort to* it — the word choice is devotional.
-
-**Significance:** BORI CE 1.2.30; anticipates the later claim (1.2.281–302) that recitation destroys sin.
-
-## 1.2.36 — The Self, life, Itihāsa [Parvasaṅgrahaparva]
-
-**What happens:** As the Self is supreme among all objects of knowledge, and life among all dear things, so is this Itihāsa foremost among all traditions.
-
-**Word-by-word:** *ātmā iva veditavyeṣu priyeṣviva hi jīvitam* — like the Self among things to be known, and life among dear things; *itihāsaḥ pradhānārthaḥ śreṣṭhaḥ sarvāgameṣv ayam* — Itihāsa is the principal meaning, best of all scriptures.
-
-**Craft:** A triple simile with escalating stakes: Self → life → Itihāsa; the epic claims the same ultimacy for itself that the Upaniṣads claim for Ātman.
-
-**The human moment:** The text's self-praise is unembarrassed — because it is claiming not superiority but *kind*: the story is to scripture what the Self is to knowledge.
-
-**Significance:** BORI CE 1.2.31; one of the epic's most quoted self-definitions.
-
-## 1.2.37 — No story without it [Parvasaṅgrahaparva] (BORI CE 1.2.240)
-
-**What happens:** Without relying upon this narrative, no story exists upon earth — just as the body cannot be sustained without food.
-
-**Word-by-word:** *anāśrityedam ākhyānaṁ kathā bhuvi na vidyate* — without depending on this account, no tale is found on earth; *āhāram anapāśritya śarīrasyaiva dhāraṇam* — without food, the body's very sustenance [is impossible].
-
-**Craft:** The food analogy turns *kathā* (story) into a body and the Mahābhārata into its *āhāra* — the epic is the diet of all subsequent narration.
-
-**The human moment:** A sweeping claim, made with the calm of an axiom — the text positions itself as the condition of possibility for storytelling itself.
-
-**Significance:** BORI CE places this verse at the *end* of the adhyāya (1.2.240); Kumbhakonam here — a relocation, not an omission.
-
-## 1.2.38 — Poets depend on it [Parvasaṅgrahaparva] (BORI CE 1.2.241)
-
-**What happens:** This very epic named Bhārata is depended upon by poets, just as a noble-born lord is by aspiring attendants.
-
-**Word-by-word:** *tad etad bhārataṁ nāma kavibhis tūpajīvyate* — this Bhārata by name is lived upon by poets; *udayatepsubhir bhṛtyair abhijāta iva īśvaraḥ* — like a noble lord by retainers desiring advancement.
-
-**Craft:** *upajīvyate* (they live upon it) — the same root as *jīvitam* (1.2.36): the epic is literally the livelihood of poets, a self-aware claim of literary supremacy.
-
-**The human moment:** The bard knows his own worth — and compares his patron-text to a lord with dependents; flattery of the epic is flattery of the craft.
-
-**Significance:** BORI CE 1.2.241 (at chapter's end); Kumbhakonam prints a scribal corruption here, corrected by BORI/Nīlakaṇṭha per apparatus.
+**Translation:** "This very epic named Bhārata is depended upon by poets, just as a noble-born lord is served by retainers seeking advancement."
+**What happens:** Poets live off the Bhārata as servants live off a generous master.
+**Word by word:** *tad etad bhārataṁ nāma kavibhis tūpajīvyate* — "this Bhārata-named work is lived upon by poets"; *udayatepsubhir bhṛtyair abhijāta iveśvaraḥ* — "as a high-born lord by servants desiring rise."
+**Imagery, sound & craft:** Patronage as poetics: the epic is the *abhijāta īśvara* — well-born, able to feed clients; poets are frankly *bhṛtyas*, retainers.
+**The human moment:** Authorship confessed as dependence: every poet after Vyāsa eats at his table and hopes to rise.
+**Significance:** BORI CE moves this to 1.2.241 beside 37; the pair travels together in both recensions — the food and patronage similes are one thought.
 
 ## 1.2.39 — Highest intellect deposited [Parvasaṅgrahaparva]
 
-**What happens:** In this foremost Itihāsa has been deposited the highest intellect, as all speech — with its vowels and consonants — rests on the worlds and the Veda.
+> इतिहासोत्तमे यस्मिन्नर्पिता बुद्द्धिरुत्तमा। स्वरव्यञ्जनयोः कृत्त्रा लोकवेदाश्रयेव वाक् ॥ ३९ ॥
 
-**Word-by-word:** *itihāsottame yasmin arpitā buddhir uttamā* — in which, foremost Itihāsa, the highest understanding is deposited; *svara-vyañjanayos kṛtsnā loka-vedāśrayeva vāk* — all of speech, with vowel and consonant, resting on world and Veda.
+**Translation:** "In this foremost of Itihāsas has been deposited the highest intellect, just as all speech — resting upon both worldly usage and the Veda — rests in vowels and consonants."
+**What happens:** Supreme understanding is stored here, as all speech rests in vowels and consonants.
+**Word by word:** *itihāsottame yasminn arpitā buddhir uttamā* — "in which best-of-Itihāsas the highest intellect is deposited"; *svara-vyañjanayoḥ kṛtsnā loka-vedāśrayeva vāk* — "as entire speech, sheltered in world-and-Veda, rests in vowels and consonants."
+**Imagery, sound & craft:** Grammar as glory: *svara-vyañjana* (the alphabet's two halves) figure the epic as language's own treasury; *arpitā* ("deposited") makes Vyāsa a banker of wisdom.
+**The human moment:** Intellect you can draw on — the epic as reserve, not display: stored *for* the reader's need.
+**Significance:** Third treasure-simile (with 37–38): food, patronage, bank — the epic feeds, employs, and endows.
 
-**Craft:** The verse closes the linguistic circle: speech rests on Veda; the epic contains the highest buddhi; therefore the epic is the vessel of sacred utterance.
+## 1.2.40 — Wisdom, divisions, subtle reasoning [Parvasaṅgrahaparva]
 
-**The human moment:** The bard's final self-blessing — not "I have spoken well" but "the best mind has been placed here."
+> तस्य प्रज्ञाभिपन्नस्य विचित्रपदपर्वणः। सूक्ष्मार्थन्याययुक्तस्य वेदार्थैंभूषितस्य च ॥ ४० ॥
 
-**Significance:** BORI CE 1.2.32; the *buddhi* language will echo in 1.2.40's *prajñā*.
-
-## 1.2.40 — Subtle, decorated with Veda [Parvasaṅgrahaparva] (BORI CE 1.2.33 l2 †)
-
-**What happens:** [The Bhārata] whose chapters are wondrous, whose intention is subtle and reasoned, and which is adorned with the meaning of the Veda.
-
-**Word-by-word:** *tasya prajñābhipannasya vicitra-pada-parvaṇaḥ* — of that [text] possessed of wisdom, with wondrous word-sections; *sūkṣmārtha-nyāya-yuktasya vedārthair bhūṣitasya ca* — of subtle meaning joined to logic, adorned with Vedic senses.
-
-**Craft:** The batch ends mid-sentence — a forward-pointing relative clause (*tasya …*) completed in the next verses (1.2.41+); the adjectives stack like a wreath (*prajñā … vicitrārtha … nyāya … vedārtha*).
-
-**The human moment:** The text decks itself for the parva-catalogue that follows — the self-praise is a threshold ritual before the great index.
-
-**Significance:** BORI CE 1.2.33 (line 2 KM-only †) — also paralleled at BORI CE 1.1.16; the apparatus notes a Kumbhakonam typo corrected by the Critical Edition.
+**Translation:** "Of this epic — endowed with wisdom, possessing wondrous words and divisions, united with subtle meanings and reasoning, and adorned with the meanings of the Vedas —"
+**What happens:** A fourfold garland for the work: wisdom, wondrous parvas, subtle reasoning, Vedic adornment — the sentence completing beyond the verse.
+**Word by word:** *tasya prajñābhipannasya vicitra-pada-parvaṇaḥ* — "of it, wisdom-endowed, wondrous in words and joints"; *sūkṣmārtha-nyāya-yuktasya vedārthair bhūṣitasya ca* — "joined to subtle-meaning reasoning, and graced with Veda-meanings."
+**Imagery, sound & craft:** Four genitives, no verb — pure epithet, the sentence left open like a gate; *parvan* (joint/section) puns on the book's own divisions.
+**The human moment:** Praise that will not finish inside the line — the catalogue overflows its own measure, as if eighteen Akṣauhiṇīs of meaning stood behind it.
+**Significance:** The praise-cluster's crest; BORI CE 1.2.33 keeps the second half (†-marked) — the adornment survives, the catalogue's frame does not.
 
 ---
 
-# Story Analysis
+## Story Analysis
 
-**The arc, scene by scene:** The chapter completes its two movements: first the *counting of war* (1.2.21–32) — the abstract military ladder becomes a headcount, the headcount becomes eighteen divisions, the divisions become a ledger of commanders' days, and the ledger ends in a night massacre; then the *praise of the story* (1.2.33–40) — Sauti names the transmission chain, lists the upaparvas (including our own Pauṣya and Pauloma), and claims for the Bhārata the ultimacy of the Self, the necessity of food, and the livelihood of poets.
+**From count to credit.** The batch opens in arithmetic and closes in praise: having proved eighteen by addition (21–28), the chapter spends the sum on obituary (29–32) and then turns the book around to face its reader (33–40). The movement is deliberate — number, death, transmission, glory — as if the epic must earn its boast by first paying its bill of bodies.
 
-**Character studies:** *Sauti* — the bard as accountant and theologian: he counts armies with the same care he gives to sin and liberation; his authority rests on the transmission chain he names (1.2.33). *The sages* — the measuring audience: their demand for *parīmāṇam* (1.2.18) drives the chapter's arithmetic; they are addressed as *dvijasattamāḥ*, *anaghāḥ*, *tapodhanāḥ* — a succession of honorifics that flatters them into listening. *Time (Kāla)* — the true agent of 1.2.29: the Kauravas are the *cause*, but Time of wondrous action does the killing; the doctrine Sañjaya taught in 1.1.271–275 is applied to the war itself. *The Bhārata* — personified as a lord with retainers, a body with food, a vessel of buddhi: the text's self-portrait is the chapter's last character study.
+**The timetable of doom.** Bhīṣma's ten, Droṇa's five, Karṇa's two, Śalya's half-day: command tenures shrink like a dying pulse until armies give way to a duel and the duel to a night-murder. The Sauptika verse (32) is the ledger's black line — war ends not in battle but in the breaking of war's last rule, and the epic records it without flinching.
 
-**Themes:** (1) *Counting the unbearable* — 3ⁿ arithmetic and the day-ledger convert ~3.9 million deaths into manageable numbers; the epic's quantitative impulse is a form of mourning. (2) *Place and doom* — *tatraiva nidhanaṃ gatāḥ* returns (1.2.29, cf. 1.2.15): the holy ground is repeatedly the place where armies end. (3) *Transmission and authority* — Vyāsa → Vaiśampāyana → Janamejaya → Sauti → Śaunaka; the epic validates itself by naming its own chain. (4) *Itihāsa as scripture* — the Self/life analogies and the food analogy elevate story to the status of Veda without claiming to *be* Veda.
+**The frame owns its chain.** Verses 33–34 do openly what every telling does quietly: name the sessions (Śaunaka's, Janamejaya's), the teller (Vyāsa's disciple), and the doorway (Pauṣya, Pauloma, Āstīka — our three rendered threads). Lineage as honesty: the catalogue cites its custody before claiming its crown.
 
-**What comes next:** 1.2.41 onward continues the great parva-catalogue — the eighteen parvas and their numbered sections — which is the very "summary of the parvas" (*parvasaṅgraha*) that gives this upaparva its name; the twenty-first batch (1.2.41–60) will render that list. Note the striking internal echo at 1.2.381 (already in the corpus, future batch): the eighteen Akṣauhiṇīs and the "exceedingly dreadful war" — our 1.2.28–32 is the measured version of that later recapitulation.
+**Four similes of supremacy.** Dispassion (35), Self and life (36), food (37), patron-lord (38), alphabet-treasury (39) — the praise-cluster argues by appetite, dependence, and storage: the epic feeds stories, employs poets, banks intellect. Verse 40's verbless garland leaves the sentence open, as if meaning overflowed measure.
 
-**Recension note:** Numerals are invariant across recensions (apparatus: 100% agreement on 1.2.21–25) — recensional divergence here is structural, not numerical. The differences: 1.2.33–34 are merged in BORI CE 1.2.29 (Kumbhakonam's second line of 33 and first line of 34 are †); 1.2.37–38 are relocated by BORI CE to the chapter's close (1.2.240–241); 1.2.40 maps to BORI CE 1.2.33 with line 2 KM-only †. BORI readings smooth Kumbhakonam's scribal corruptions (1.2.24 *tu parīmāṇam etad evātra*, 1.2.27, 1.2.29, 1.2.38).
+## Characters
+
+- **The counters** — *saṅkhyā-tattvajñas*, *budhāḥ*, *vicakṣaṇaiḥ*: the discerners who certify each rung. Arithmetic wears robes here.
+- **Time (*kāla*)** — of wondrous deeds, the war's true agent; the Kauravas merely its instrument (29).
+- **The commanders** — Bhīṣma, Droṇa, Karṇa, Śalya: a shrinking roster ending in Drauṇi's night-knife.
+- **Sauti/Vaiśampāyana/Vyāsa** — the chain of custody, named at the handoff (33): pupil, disciple, source.
+
+## Themes
+
+- Number as consolation — catastrophe made countable, hence bearable.
+- Command devolving: armies → generals → duel → murder.
+- Transmission as warrant — the tale cites its sessions before its supremacy.
+- The epic as necessity — food, lord, alphabet: what stories, poets, and speech live on.
+
+**What comes next:** [1.2.41–60](parvasangraha_1_2_41-60.md) — the praise continues into the phalaśruti (the fruit of hearing) and the catalogue turns toward its parva-list proper.
+
+## Recension note
+
+Numerals are invariant: 21,870 / 21,870 / 109,350 / 65,610 and the eighteen stand identically in KM and BORI CE. BORI CE merges 33–34 into 1.2.29 (frame kept, opening titles dropped); relocates 37 → 1.2.240 and 38 → 1.2.241 (mid-parva-list); keeps 40's second half as 1.2.33 (†). The Southern text alone preserves the praise-cluster whole (35–40 unbroken) and the three doorway titles (Pauṣya, Pauloma, Āstīka) at 34.
 
 **Embedding-confirmed resonances:**
-- "Akshauhini military counting chariots horses elephants footsoldiers" → self-echo 1.2.19 (sim 0.809, the Patti base from the previous batch); 1.127.8 / 1.216.17 (0.789) are lexical "chariot/horse" coincidences, not payoffs — dropped as thin.
-- "Bhīṣma ten days, Droṇa five, Karṇa two, Śalya half day, night massacre" → self-hit 1.2.30 (sim 0.826); 1.66.15 / 1.217.10 (0.771) are unrelated — dropped.
-- "Itihāsa foremost scripture like Self among knowable, life among dear" → no strong hit (best 1.101.61 at 0.792, a Bhārata-name verse); the 1.2.36–39 cluster is self-contained at this index state — no resonances recorded.
-- Strongest cross-chapter payoff remains 1.2.14 ↔ 1.2.381 (0.825 from the prior batch); both verses belong to the same eighteen-Akṣauhiṇī thread.
 
-**Pipeline note:** DB rows 1.2.21–40 had concatenated Sanskrit (pairs 21–25, 26/27, 28–30, 31–39) — all 20 rows corrected from OCR pages 134/136/138/140 *before* this render; verified: no duplicate sk_len pairs, no null/empty Sanskrit. Embed3 (Sabhā) was running concurrently on :8734; resonance probes completed with timeouts but no data loss.
+- 1.2.30 (sim 0.826) — in-chapter self-resonance: the ten-and-five command ledger; the war's longest tenures anchor the timetable.
+- 1.2.14 (0.785) with payoff 1.2.381 (0.825) — carried forward: the eighteen-count proved here returns in the recapitulation.
+- Widow/fig comparisons (1.95.13, 1.57.35, 1.59.1) all ≤0.78 — dropped as thin; the food/praise verses echo only each other.
+
+---
+
+*Render pipeline: Parvas/shlokas.duckdb (EN/SK; BORI 24-variant and relocation tags from source); schema per doc/procedures/story_render.md §6.*

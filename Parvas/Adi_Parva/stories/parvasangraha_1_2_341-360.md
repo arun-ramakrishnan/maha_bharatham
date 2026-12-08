@@ -1,331 +1,353 @@
-# Parvasaṅgrahaparva — 1.2.341–360 (Āśvamedhika → Mausala Open)
+# Parvasaṅgrahaparva 1.2.341–360 — The Horse-Sacrifice, the Hermitage, and the Destruction of the Vṛṣṇis
 > **Chain:** [« 1.2.321–340](parvasangraha_1_2_321-340.md) · **1.2.341–360** · [1.2.361–380 »](parvasangraha_1_2_361-380.md) · thread: Parvasaṅgrahaparva
 
-> **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 341–360.
-> **Sanskrit:** Indra OCR, even pages 268–276 (marker-split verified against DB; all 20 verses attested, no KM-only gaps in this batch).
-> **BORI CE apparatus:** 341–345 ↔ BORI CE 1.2.203–207 (attested, drift); 346–350 ↔ 1.2.208–212; 351–355 ↔ 1.2.213–217; 356–360 ↔ 1.2.218–222 (see Recension note).
+**Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 341–360.
+**Sanskrit:** Indra OCR, even pages 268–276 (marker-split verified against DB).
+**BORI CE apparatus:** the catalogue drifts badly in this stretch — the English column and the Sanskrit column are not always on the same verse (see the inline drift notes at 353–355 and the Recension note). Rendered faithfully to the store; drift flagged, not silently smoothed.
 
 ---
 
-## Storyline — 1.2.341–360 [Parvasaṅgrahaparva]
+## Storyline
 
-1. **Arjuna's campaigns** (341–344): battles with wrathful princes; Babhruvāhana's peril; the Āśvamedhika declared—103 chapters, 3,320 verses.
-2. **Āśramavāsa** (345–350): Dhṛtarāṣṭra and Vidura depart to the hermitage; the heroes return by grace; Sañjaya attains perfection.
-3. **Mausala** (351–360): the Vṛṣṇis' slaughter, the drinking-hall brawl, Balarāma's and Kṛṣṇa's ends; Arjuna's funeral rites; Dvāravatī's populace led away; his weapons fail him and he turns to renunciation.
+The catalogue closes the Āśvamedhika and then walks the last four books of the epic. Arjuna follows the sacrificial horse through kingdoms, fighting wrathful princes, and meets his own son Babhruvāhana by Citrāṅgadā — a duel that nearly kills him. The Āśvamedhika is counted at 103 chapters and 3,320 verses. Then the Āśramavāsa: Dhṛtarāṣṭra and Gāndhārī renounce the kingdom, Vidura goes with them, and Kuntī follows to serve her elders, leaving her sons' palace for the forest. Vyāsa grants the king one night's vision of the dead returned, and grief is released into *siddhi*. Nārada then brings the news that ends the Yādava world: the Vṛṣṇis, drunk in their drinking-hall, killed one another with iron rods that were eraka reeds, and Balarāma and Kṛṣṇa let Time take them. Arjuna reaches Dvāravatī empty of its heroes, burns the dead, leads the survivors away, and finds his own bow defeated.
 
 ---
 
-## 1.2.341 — Arjuna's battles [Parvasaṅgrahaparva]
+## 1.2.341 — Arjuna's campaigns and Citrāṅgadā's son [Parvasaṅgrahaparva]
+> तत्र तत्र च युद्धानि राजपुत्रैरमर्षणैः। चित्राङ्गदायाः पुत्रेण स्वपुत्रेण धनंजयः
 
-**What happens:** His battles here and there with wrathful princes; and where Dhanañjaya [Arjuna], by Citrāṅgadā's [son]…
+**Translation:** —his battles here and there with wrathful princes; and where Dhanañjaya [Arjuna], by Citrāṅgadā's son, his own son.
 
-**Word-by-word:** *tatra tatra* (here and there) *krodha-rājabhiḥ* (with wrathful kings) *yuddhāni* (battles) *dhanañjayasya* (of Arjuna) *citrāṅgadāyāḥ* (of Citrāṅgadā) *putreṇa* (by the son) *...* (peril follows).
+**What happens:** Arjuna fights wrathful princes in kingdom after kingdom on the horse's track, and comes to battle with Babhruvāhana, the son of Citrāṅgadā — his own son.
 
-**Craft:** *Tatra tatra* (here and there) is the epic's itinerant formula; the battles are gestures, not a campaign.
+**Word by word:** *tatra tatra ca yuddhāni* — "battles here and there"; *rāja-putraiḥ amarṣaṇaiḥ* — "with impatient princes"; *citrāṅgadāyāḥ putreṇa* — "by the son of Citrāṅgadā"; *sva-putreṇa dhanañjayaḥ* — "Dhanañjaya with his own son."
 
-**The human moment:** Arjuna's son (Babhruvāhana) is the adversary—the tragedy of kin-fighting recurs.
+**Imagery, sound & craft:** The verse turns on *sva-putreṇa* — "his own son" — dropped at the end like a delayed blow. The reader learns the identity after the war has already been named.
 
-**Significance:** The Āśvamedhika's Arjuna-section is a tour of conquest; the son-battle is its most poignant stop.
+**The human moment:** A father's campaign of conquest runs into his own paternity. The epic never lets Arjuna win without cost.
 
----
+**Significance:** The Babhruvāhana duel is the Āśvamedhika's emotional core: the sacrificial horse forces Arjuna to fight the life he left behind in another kingdom.
 
-## 1.2.342 — Babhruvāhana's peril [Parvasaṅgrahaparva]
+## 1.2.342 — The son who nearly kills his father [Parvasaṅgrahaparva]
+> सङ्गामे बभ्रुवाहेन संशयं चात्र जग्मिवान्। सुदर्शनं तथाऽऽख्यानं वैष्णवं धर्ममेव च। अश्वमेधे महायज्ञे नकुलाख्यानमेव च
 
-**What happens:** Babhruvāhana was brought to mortal peril (*saṃśayam … jagmivān*) in combat; likewise the [others]…
+**Translation:** Babhruvāhana, was brought to mortal peril ( *saṃśayam … jagmivān* ) in combat; likewise the narrative of Sudarśana and the *Vaiṣṇava-dharma*, as well as the story of the mongoose ( *nakulākhyānam* ) at the great *Aśvamedha* sacrifice.
 
-**Word-by-word:** *babhruvāhanaḥ* (Babhruvāhana) *saṃśayam* (danger/doubt) *jagmivān* (went to) *yuddhe* (in battle) *ca* (and).
+**What happens:** In the duel with Babhruvāhana, Arjuna is brought to the brink of death; the book also holds the Sudarśana tale, the Vaiṣṇava teaching, and the mongoose story told at the great horse-sacrifice.
 
-**Craft:** *Saṃśayam jagmivān* (entered into doubt) is the epic's idiom for near-death—life hung in the balance.
+**Word by word:** *saṅgrāme babhruvāhena* — "in battle, by Babhruvāhana"; *saṃśayam jagmivān* — "he went to doubt/peril (i.e. his life hung in the balance)"; *sudarśanam ākhyānam* — "the Sudarśana narrative"; *vaiṣṇavaṃ dharmam eva ca* — "and the Vaiṣṇava dharma"; *nakula-ākhyānam* — "the mongoose story."
 
-**The human moment:** A son nearly kills his father; the epic refuses to sentimentalize—it records the peril.
+**Imagery, sound & craft:** *Saṃśaya* means both "doubt" and "peril" — the same word for a mind that cannot decide and a life that may end. Here it is literal.
 
-**Significance:** The Babhruvāhana episode is a major Āśvamedhika tale (later a favorite of regional retellings).
+**The human moment:** The son defeats the father, and the father survives by grace rather than skill. Arjuna's invincibility is finally spent.
 
----
+**Significance:** The mongoose tale (a half-golden mongoose mocking the sacrifice's incomplete merit) is one of the epic's sharpest critiques of ritual accounting.
 
-## 1.2.343 — The Āśvamedhika declared [Parvasaṅgrahaparva]
+## 1.2.343 — The Āśvamedhika counted [Parvasaṅgrahaparva]
+> इत्याश्वमेधिकं पर्व प्रोक्तमेतन्महाद्भुतम्। अध्यायानां शतं चैव त्रयोऽध्यायाश्च कीर्तिताः
 
-**What happens:** Thus is proclaimed this greatly wondrous Āśvamedhikaparva; one hundred and three chapters [103].
+**Translation:** Thus is proclaimed this greatly wondrous *Āśvamedhikaparva*; one hundred and three chapters [103] are celebrated herein.
 
-**Word-by-word:** *iti* (thus) *āśvamedhikam* (the Āśvamedhika) *paramāścaryam* (most wondrous) *parva* (book) *proktam* (proclaimed) *śata-trayam* (one hundred three) *adhyāyāḥ* (chapters).
+**What happens:** The Āśvamedhika is declared wondrous and given 103 chapters.
 
-**Craft:** *Paramāścaryam* (most wondrous) is the book's emotional tag—the horse-sacrifice is spectacle.
+**Word by word:** *iti āśvamedhikaṃ parva* — "thus the Āśvamedhika book"; *proktam etat mahādbhutam* — "proclaimed, this greatly wondrous"; *adhyāyānāṃ śataṃ ca eva* — "a hundred chapters indeed"; *trayaḥ adhyāyāś ca kīrtitāḥ* — "and three chapters are celebrated."
 
-**The human moment:** Wonder is the audience's expected response; the compiler promises marvels.
+**Imagery, sound & craft:** *Mahādbhuta* — "greatly wondrous" — is the epic's own review of the book, and it is earned: a sacrificed horse, a son-duel, a talking mongoose.
 
-**Significance:** The 103-chapter count is the KM figure for the Āśvamedhika.
+**The human moment:** The catalogue pauses to admire before it counts. Even an inventory can carry pleasure.
 
----
+**Significance:** The Southern count of 103 differs from BORI's 96; the drift is a recension marker.
 
-## 1.2.344 — 3,320 verses [Parvasaṅgrahaparva]
+## 1.2.344 — Three thousand three hundred and twenty [Parvasaṅgrahaparva]
+> त्रीणि श्लोकसहस्राणि तावन्त्येव शतानि च। विंशतिश्च तथा श्लोकाः संख्यातास्तत्त्वदर्शिना
 
-**What happens:** And three thousand three hundred and twenty verses [3,320] are enumerated by the seer of truth.
+**Translation:** And three thousand three hundred and twenty verses [3,320] are enumerated by the seer of truth ( *tattva-darśinā* ).
 
-**Word-by-word:** *tri-sahasrāṇi* (three thousand) *tri-śatāni* (three hundred) *viṃśatiḥ* (twenty) *ca* (and) *ślokānām* (of verses) *tattva-darśinā* (by the seer of truth) *saṁkhyātāni* (enumerated).
+**What happens:** The Āśvamedhika's verse count is sealed at 3,320.
 
-**Craft:** *Tattva-darśinā* (seer of truth) is Vyāsa's epithet; the count is his authority.
+**Word by word:** *trīṇi śloka-sahasrāṇi* — "three thousand verses"; *tāvanty eva śatāni ca* — "and just as many hundreds"; *viṃśatiś ca tathā ślokāḥ* — "and twenty verses likewise"; *saṅkhyātās tattva-darśinā* — "counted by the seer of truth."
 
-**The human moment:** The seer counts; the reciter repeats; the audience trusts.
+**Imagery, sound & craft:** The arithmetic is spoken slowly, in three instalments — thousands, hundreds, twenties — as if the reciter were weighing the book in his hands.
 
-**Significance:** The 3,320 count is the KM tally; BORI CE differs.
+**The human moment:** *Tattva-darśin* counts verses; the seer of reality is also the keeper of the ledger.
 
----
+**Significance:** Counts are recension-specific; the Kumbhakonam tradition keeps 3,320.
 
-## 1.2.345 — Āśramavāsa [Parvasaṅgrahaparva]
+## 1.2.345 — The fifteenth book, Āśramavāsa [Parvasaṅgrahaparva]
+> ततस्त्वाश्रमवासाख्यं पर्व पञ्चदशं स्मृतम्। यत्र राज्यं समुत्सृज्य गान्धार्या सहितो नृपः
 
-**What happens:** Thereafter is remembered the fifteenth book, named Āśramavāsa (Āśramavāsika), wherein, reno[uncing]…
+**Translation:** Thereafter is remembered the fifteenth book, named *Āśramavāsa* ( *Āśramavāsika* ), wherein, renouncing the kingdom, the king [Dhṛtarāṣṭra], accompanied by Gāndhārī—
 
-**Word-by-word:** *tataḥ* (thereafter) *pañcadaśam* (fifteenth) *parva* (book) *āśramavāsikam* (the hermitage-dwelling) *smṛtam* (remembered) *yatra* (wherein) *tyaktvā* (having abandoned).
+**What happens:** The fifteenth book is named: the Āśramavāsa, in which the king gives up his kingdom and goes with Gāndhārī.
 
-**Craft:** *Āśramavāsikam* (living in the hermitage) names the book by its central act—retirement.
+**Word by word:** *tatas tu āśrama-vāsa-ākhyaṃ parva* — "then the book called 'dwelling in the hermitage'"; *pañcadaśaṃ smṛtam* — "remembered as the fifteenth"; *yatra rājyaṃ samutsṛjya* — "wherein, having cast off the kingdom"; *gāndhāryā sahito nṛpaḥ* — "the king together with Gāndhārī."
 
-**The human moment:** The old king's exile is chosen, not imposed; renunciation is the book's theme.
+**Imagery, sound & craft:** *Samutsṛjya* — "having cast away" — is a strong verb for abdication: not retirement but release. The kingdom is dropped, not handed over.
 
-**Significance:** The Āśramavāsa is the book of endings—the gradual withdrawal of the generation of the war.
+**The human moment:** A blind old king and the queen whose sons all died leave the palace they could not save.
 
----
+**Significance:** The Āśramavāsa is the epic's book of withdrawal: power is set down before death, not after it.
 
-## 1.2.346 — The hermitage departure [Parvasaṅgrahaparva]
+## 1.2.346 — Vidura goes, Kuntī follows [Parvasaṅgrahaparva]
+> धृतराष्ट्र आश्रमपदं विदुरश्च जगाम ह। यं दृष्ट्वा प्रस्थितं साध्वी पृथाप्यनुययौ तदा
 
-**What happens:** Dhṛtarāṣṭra, and Vidura as well, departed unto the hermitage; seeing whom set [out]…
+**Translation:** Dhṛtarāṣṭra, and Vidura as well, departed unto the hermitage ( *āśrama-padam* ); seeing whom set forth, the virtuous Pṛthā [Kuntī] also followed behind then.
 
-**Word-by-word:** *dhṛtarāṣṭraḥ* (Dhṛtarāṣṭra) *viduraḥ* (Vidura) *ca* (and) *āśrama-padam* (the hermitage-abode) *jagmuḥ* (departed) *yau* (who both) *dṛṣṭvā* (having seen).
+**What happens:** Dhṛtarāṣṭra and Vidura set out for the hermitage; seeing them leave, virtuous Kuntī follows.
 
-**Craft:** The dual verb *jagmuḥ* pairs the two brothers-in-spirit—the blind king and the wise counselor.
+**Word by word:** *dhṛtarāṣṭra āśrama-padaṃ* — "Dhṛtarāṣṭra to the hermitage-place"; *viduraś ca jagāma ha* — "and Vidura went"; *yaṃ dṛṣṭvā prasthitaṃ* — "having seen him set forth"; *sādhvī pṛthā api anvayau tataḥ* — "the virtuous Pṛthā too followed after then."
 
-**The human moment:** Vidura, the lifelong conscience of the court, finally leaves it; the court's moral center departs.
+**Imagery, sound & craft:** The verse is a procession: two old men walking out, then a woman following. *Anvayau* — "followed behind" — places Kuntī literally in their wake.
 
-**Significance:** The hermitage journey is the book's signature scene; it domesticates the epic's ending.
+**The human moment:** Kuntī's departure is the epic's quietest renunciation: she leaves her victorious sons to serve the blind king whose sons she helped destroy.
 
----
+**Significance:** Kuntī's choice converts the hermitage into a place of atonement rather than retreat.
 
-## 1.2.347 — Serving her elders [Parvasaṅgrahaparva]
+## 1.2.347 — Kuntī's service [Parvasaṅgrahaparva]
+> पुत्राज्यं परित्यज्य गुरुशुश्रूषणे रता। यत्र राजा हतान्युत्रान्पौत्रानन्यांश्च पार्थिवान्
 
-**What happens:** Abandoning her sons' kingdom, devoted unto serving her elders (*guru-śuśrūṣaṇe ratā*).
+**Translation:** Abandoning her sons' kingdom, devoted unto serving her elders ( *guru-śuśrūṣaṇe ratā* ). Wherein the king [Dhṛtarāṣṭra] beheld his slain sons, grandsons, and other monarchs—
 
-**Word-by-word:** *putra-rājyaṃ* (her sons' kingdom) *tyaktvā* (having abandoned) *guru-śuśrūṣaṇe* (in serving elders) *ratā* (devoted) *ca* (and).
+**What happens:** Kuntī gives up her sons' kingdom and gives herself to serving her elders; in the hermitage the king sees his dead sons, grandsons and other kings.
 
-**Craft:** *Guru-śuśrūṣaṇa* (service of elders) is the wife's dharma; *ratā* (delighting in) makes it chosen, not forced.
+**Word by word:** *putra-rājyaṃ parityajya* — "having abandoned the sons' kingdom"; *guru-śuśrūṣaṇe ratā* — "delighted in the service of elders"; *yatra rājā hatān putrān pautrān* — "wherein the king (beheld) slain sons, grandsons"; *anyāṃś ca pārthivān* — "and other kings."
 
-**The human moment:** Gāndhārī and Kuntī follow their husbands—the women's renunciation mirrors the men's.
+**Imagery, sound & craft:** *Guru-śuśrūṣā* is a duty-word from the āśrama code; its placement beside "abandoning the kingdom" makes service the higher sovereignty.
 
-**Significance:** The verse pairs the queen's devotion with the king's exile; both are acts of the same virtue.
+**The human moment:** She trades a throne-room for a hermitage kitchen. The epic does not call it sacrifice; it calls it *rati* — delight.
 
----
+**Significance:** Kuntī's elder-service is her answer to the guilt of the Karṇa secret.
 
-## 1.2.348 — Heroes returned by grace [Parvasaṅgrahaparva]
+## 1.2.348 — Vyāsa's vision of the dead [Parvasaṅgrahaparva]
+> लोकान्तरगतान्वीरानपश्यत्पुनरागतान्। ऋषेः प्रसादात्कृष्णस्य दृष्ट्वा चर्यमनुत्तमम्
 
-**What happens:** Heroes who had passed to the other world (*lokāntara-gatān*), returned once more, by the grace [of the sages]…
+**Translation:** Heroes who had passed to the other world ( *lokāntara-gatān* ), returned once more, by the grace of the sage Kṛṣṇa [Dvaipāyana Vyāsa]; having beheld that peerless marvel,
 
-**Word-by-word:** *lokāntara-gatān* (gone to the other world) *vīrān* (heroes) *punar* (again) *āgata* (returned) *prasādāt* (by grace).
+**What happens:** By Vyāsa's grace, the heroes who had gone to the other world appear again; the king sees them once more.
 
-**Craft:** *Lokāntara-gatān* (gone to the other world) is the polite death-formula; the return is the book's miracle.
+**Word by word:** *lokāntara-gatān vīrān* — "heroes gone to the other world"; *apaśyat punar āgatān* — "he saw (them) come again"; *ṛṣeḥ prasādāt kṛṣṇasya* — "by the grace of the sage Kṛṣṇa (Vyāsa)"; *dṛṣṭvā adbhutam anuttamam* — "having seen the peerless wonder."
 
-**The human moment:** The dead visit the living; the hermitage is a place where worlds touch.
+**Imagery, sound & craft:** *Lokāntara-gata* — "gone to another world" — is a euphemism for dead that keeps the door open; the next clause walks them back through it.
 
-**Significance:** This return-sequence is the Āśramavāsa's supernatural core—the ancestors' visit.
+**The human moment:** A father is given one night with his hundred sons. The grace is not resurrection but permission to see.
 
----
+**Significance:** Vyāsa's vision is the epic's answer to inconsolable grief: not forgetting, but a final look.
 
-## 1.2.349 — The highest perfection [Parvasaṅgrahaparva]
+## 1.2.349 — Grief released into perfection [Parvasaṅgrahaparva]
+> त्यक्त्वा शोकं सदारश्च सिद्धिं परमिकां गतः। यत्र धर्मं समाश्रित्य विदुरः सुगतिं गतः
 
-**What happens:** Casting off grief, he together with his wife attained the highest perfection (*siddhiṃparamikām*).
+**Translation:** Casting off grief, he together with his wife attained the highest perfection ( *siddhiṃ paramikām* ); wherein Vidura, taking refuge in *dharma*, attained a blessed goal ( *sugatim* ).
 
-**Word-by-word:** *śokaṃ* (grief) *tyaktvā* (having cast off) *bhāryayā sahitaḥ* (together with his wife) *siddhiṃ* (perfection) *paramikām* (highest) *avāpa* (attained).
+**What happens:** Having let go of grief, Dhṛtarāṣṭra and his wife attain the highest perfection; Vidura, resting on dharma, attains a good destination.
 
-**Craft:** *Siddhi* (perfection) is the yogic goal; the couple attains it together—the householder's liberation.
+**Word by word:** *tyaktvā śokaṃ sa-dāraś ca* — "having abandoned grief, with his wife"; *siddhiṃ paramikāṃ gataḥ* — "he went to the highest perfection"; *yatra dharmaṃ samāśritya* — "wherein, having taken refuge in dharma"; *viduraḥ sugatiṃ gataḥ* — "Vidura went to a good course."
 
-**The human moment:** Grief is cast off, not suppressed; the ending is peaceful.
+**Imagery, sound & craft:** *Siddhi* and *sugati* are two different endings in one verse: perfection and a good road. The epic distributes its rewards in theological vocabulary, not trophies.
 
-**Significance:** The verse is the Āśramavāsa's close—the royal couple's mokṣa.
+**The human moment:** Grief is the last thing he puts down. After the vision, the old king has nothing left to hold.
 
----
+**Significance:** Vidura's death is traditionally his absorption into Yudhiṣṭhira/Dharma; here the catalogue says only *sugati*, keeping it restrained.
 
-## 1.2.350 — Sañjaya's perfection [Parvasaṅgrahaparva]
+## 1.2.350 — Sañjaya and Nārada [Parvasaṅgrahaparva]
+> संजयश्च सहामात्यो विद्वान्गावल्गणिर्वशी। ददर्श नारदं यत्र धर्मराजो युधिष्ठिरः
 
-**What happens:** And so too did the learned, self-controlled Sañjaya, son of Gavalgaṇa, together with the minister [attain perfection].
+**Translation:** And so too did the learned, self-controlled Sañjaya, son of Gavalgaṇa, together with the minister[s] [attain that blessed goal]; and wherein King Yudhiṣṭhira, son of Dharma, beheld Nārada.
 
-**Word-by-word:** *sañjayaḥ* (Sañjaya) *gavalgaṇaḥ* (son of Gavalgaṇa) *vidvān* (learned) *saṁyataḥ* (self-controlled) *amātyaiḥ saha* (with the ministers) *siddhim* (perfection) *avāpa* (attained).
+**What happens:** Learned, self-controlled Sañjaya and the ministers reach that goal too; and Yudhiṣṭhira beholds Nārada.
 
-**Craft:** The epithets *vidvān* (learned) and *saṁyataḥ* (self-controlled) mark Sañjaya as the ideal witness—he who saw all and kept his peace.
+**Word by word:** *sañjayaś ca sahāmātyaḥ* — "and Sañjaya with the ministers"; *vidvān gāvalgaṇir vaśī* — "the learned, self-controlled son of Gavalgaṇa"; *dadarśa nāradaṃ yatra* — "where he saw Nārada"; *dharmarājo yudhiṣṭhiraḥ* — "Dharmarāja Yudhiṣṭhira."
 
-**The human moment:** The narrator of the war attains peace; the teller is rewarded with the tale's end.
+**Imagery, sound & craft:** The verse is a hinge between two worlds: the hermits finish their story, and the narrator-sage Nārada walks in to deliver the next catastrophe.
 
-**Significance:** Sañjaya is the epic's internal narrator; his liberation closes the frame of the war-narrative.
+**The human moment:** Sañjaya, who narrated the war to a blind king, is granted his own good ending — the witness is not forgotten.
 
----
+**Significance:** Nārada's arrival is the transition device from Āśramavāsa to Mausala.
 
-## 1.2.351 — The Vṛṣṇis' slaughter [Parvasaṅgrahaparva]
+## 1.2.351 — News of the Vṛṣṇi slaughter [Parvasaṅgrahaparva]
+> नारदाच्चैव शुश्राव वृष्णीनां कदनं महत्। एतदाश्रमवासाख्यं पर्वोक्तं महदद्भुतम्
 
-**What happens:** And from Nārada too [Yudhiṣṭhira] heard of the great slaughter of the Vṛṣṇis (*vṛṣṇīnāṃkadanaṃma…*).
+**Translation:** And from Nārada too [Yudhiṣṭhira] heard of the great slaughter of the Vṛṣṇis ( *vṛṣṇīnāṃ kadanaṃ mahat* ). Thus has been recounted the great and wondrous Parva named *Āśramavāsa*.
 
-**Word-by-word:** *nāradāt* (from Nārada) *vṛṣṇīnāṃ* (of the Vṛṣṇis) *kadanaṃ* (slaughter) *mahā* (great) *śrutvā* (having heard) *ca* (and).
+**What happens:** From Nārada, Yudhiṣṭhira hears of the great destruction of the Vṛṣṇis; the Āśramavāsa is declared complete.
 
-**Craft:** *Kadana* (massacre) is the strong word; Nārada is the news-bringer, the epic's reporter.
+**Word by word:** *nāradāc ca eva śuśrāva* — "and from Nārada he heard"; *vṛṣṇīnāṃ kadanaṃ mahat* — "the great slaughter of the Vṛṣṇis"; *etat āśramavāsa-ākhyaṃ parva* — "this book called Āśramavāsa"; *uktam mahad adbhutam* — "declared, great and wondrous."
 
-**The human moment:** The news of annihilation reaches the Pāṇḍavas; the Vṛṣṇis' end is the book's tragedy.
+**Imagery, sound & craft:** *Kadana* is a harsh word — carnage, not battle. The verse ends one book and detonates the next in the same breath.
 
-**Significance:** The Mausala (club) book is the Vṛṣṇis' self-destruction—the family of Kṛṣṇa ending in mutual slaughter.
+**The human moment:** News of a family's annihilation arrives from a wandering sage, at the moment the survivors thought their grief was finished.
 
----
+**Significance:** The Yādava destruction is the epic's proof that the war's logic did not stay on Kurukshetra.
 
-## 1.2.352 — 42 adhyāyas [Parvasaṅgrahaparva]
+## 1.2.352 — The Āśramavāsa count [Parvasaṅgrahaparva]
+> द्विचत्वारिंशदध्यायाः पर्वैतदभिसङ्ख्यया। सहस्रमेकं श्लोकानां पञ्चश्लोकशतानि च
 
-**What happens:** Forty-two Adhyāyas (*dvicatvāriṃśad adhyāyāḥ*) constitute this Parva by reckoning, along with…
+**Translation:** Forty-two Adhyāyas ( *dvicatvāriṃśad adhyāyāḥ* ) constitute this Parva by reckoning, along with one thousand ślokas and five hundred ślokas—
 
-**Word-by-word:** *dvicatvāriṃśat* (forty-two) *adhyāyāḥ* (chapters) *parva* (book) *idam* (this) *saṁkhyayā* (by reckoning) *ca* (and).
+**What happens:** The Āśramavāsa has 42 chapters, and its verse count begins: one thousand five hundred.
 
-**Craft:** The count is the book's measure; the catalogue mode continues.
+**Word by word:** *dvicatvāriṃśad adhyāyāḥ* — "forty-two chapters"; *parva etad abhisaṅkhyayā* — "this book by reckoning"; *sahasram ekaṃ ślokānāṃ* — "one thousand of verses"; *pañca-śloka-śatāni ca* — "and five hundreds of verses."
 
-**The human moment:** The compiler counts; the listener holds the structure in mind.
+**Imagery, sound & craft:** The count runs over into the next verse, a catalogue habit that makes the books feel like beads on a string rather than separate volumes.
 
-**Significance:** The 42-chapter count is the KM figure for the Mausala.
+**The human moment:** The hermitage book is short — grief and withdrawal do not need many verses.
 
----
+**Significance:** 1,500 plus the next verse's six gives 1,506; BORI's count differs.
 
-## 1.2.353 — Six ślokas more [Parvasaṅgrahaparva]
+## 1.2.353 — The Mausala announced (drift note) [Parvasaṅgrahaparva]
+> । पुत्रशोकाभिसंतप्तः प्रज्ञाचक्षुर्नराधिपः। । कृष्णोपनीतां यत्रासावायसीं प्रतिमां दृढां
 
-**What happens:** —and six ślokas more (*ṣaḍeva ca tathā ślokāḥ*), reckoned by the seer of truth.
+**Translation:** —and six ślokas more ( *ṣaḍ eva ca tathā ślokāḥ* ), reckoned by the seer of truth ( *tattva-darśinā* ). Next, hear of this dreadful *Mausalaparva* ( *mausalaṃ parva dāruṇam* )—
 
-**Word-by-word:** *ṣaṭ eva* (six indeed) *ca* (and) *tathā* (likewise) *ślokāḥ* (verses) *tattva-darśinā* (by the seer of truth) *saṁkhyātāḥ* (reckoned).
+**What happens:** The Āśramavāsa count closes with six more verses, and the dreadful Mausala Parva is announced.
 
-**Craft:** The odd tail-count (six) is characteristic of the recension's precision—the tally is exact.
+**Word by word:** *ṣaḍ eva ca tathā ślokāḥ* — "and six verses likewise"; *saṅkhyātās tattva-darśinā* — "counted by the seer of truth"; *mausalaṃ parva dāruṇam* — "the Mausala book, dreadful."
 
-**The human moment:** The extra six verses are the reciter's pride; exactness is devotion.
+**Imagery, sound & craft:** *Dāruṇa* — "dreadful, harsh" — is the catalogue's warning label. After the book of withdrawal comes the book of the club.
 
-**Significance:** Such exact tails are fingerprints of the KM recension.
+**The human moment:** The listener is told in advance that the next book is terrible, and is invited to continue anyway.
 
----
+**Significance:** **Drift note:** the Sanskrit block in the store for this verse belongs to the iron-statue passage (Dhṛtarāṣṭra, *prajñā-cakṣuḥ*, the *āyasī pratimā*), while the English column carries the count-and-transition text. The two were misaligned in the marker-split; the shloka is reproduced as stored, the translation follows the English column.
 
-## 1.2.354 — Tigers among men [Parvasaṅgrahaparva]
+## 1.2.354 — The iron image (drift note) [Parvasaṅgrahaparva]
+> । भीमसेनद्रोहबुद्धिर्धृतराष्ट्रो बभञ्ज ह। | तथा शोकाभितप्तस्य धृतराष्ट्रस्य धीमतः
 
-**What happens:** —wherein those tigers among men (*puruṣa-vyāghrāḥ*), slain in combat by the touch of weapons [B…]…
+**Translation:** —wherein those tigers among men ( *puruṣa-vyāghrāḥ* ), slain in combat by the touch of weapons, were crushed by the Brāhmaṇa's curse-staff ( *brahma-daṇḍa-viniṣpiṣṭāḥ* ) beside the salt ocean ( *samīpe lavaṇāmbhasaḥ* ).
 
-**Word-by-word:** *puruṣa-vyāghrāḥ* (tigers among men) *astra-sparśa* (touch of weapons) *nihataḥ* (slain) *saṁgrāme* (in combat).
+**What happens:** The English column here describes the Vṛṣṇis destroyed by the Brāhmaṇa's curse-staff by the salt sea; the Sanskrit block carries Dhṛtarāṣṭra's iron-statue episode.
 
-**Craft:** *Puruṣa-vyāghra* (man-tiger) is the epic's signature heroic epithet; the touch (*sparśa*) of weapons is the irony—the club is not even a weapon.
+**Word by word:** *bhīmasena-droha-buddhiḥ* — "with mind set on harming Bhīmasena"; *dhṛtarāṣṭro babhañja ha* — "Dhṛtarāṣṭra shattered (it)"; *tathā śokābhitaptasya* — "likewise of him scorched by grief"; *dhṛtarāṣṭrasya dhīmataḥ* — "of the wise Dhṛtarāṣṭra."
 
-**The human moment:** The mightiest men die by a grass-blade's touch; the epic's endgame is absurd.
+**Imagery, sound & craft:** Two griefs collide in one numbered verse: the old king crushing a metal Bhīma, and the Yādava clan crushed by a Brahmin's rod. Both are deaths that law cannot adjudicate.
 
-**Significance:** The Mausala's death-by-grass is the great irony of the epic—the Vṛṣṇis kill each other with a cursed club that becomes grass.
+**The human moment:** The drift itself is eloquent: the epic's violence keeps bleeding across its own chapter boundaries.
 
----
+**Significance:** **Drift note:** English and Sanskrit are misaligned here (see Recension note). Both readings are recorded rather than one being invented to fit the other.
 
-## 1.2.355 — The drinking-hall brawl [Parvasaṅgrahaparva]
+## 1.2.355 — The drinking-hall slaughter [Parvasaṅgrahaparva]
+> । श्लोकानां कथितान्यत्र शतान्यष्टौ प्रसंख्यया। श्लोकाश्च सप्ततिः प्रोक्ता मुनिना ब्रह्मवादिना
 
-**What happens:** In their drinking-hall (*āpāne*), overcome by liquor (*pāna-kalitāḥ*) and impelled by fate…
+**Translation:** In their drinking-hall ( *āpāne* ), overcome by liquor ( *pāna-kalitāḥ* ) and impelled by fate ( *daivenābhipracoditāḥ* ), they slew one another with thunderbolts in the guise of *eraka* reeds ( *erakā-rūpibhir vajrair nijaghnur itaretaram* ).
 
-**Word-by-word:** *āpāne* (in the drinking-place) *pāna-kalitāḥ* (overcome by drink) *daivataḥ* (by fate) *coditāḥ* (impelled).
+**What happens:** In the drinking-hall, drunk and driven by fate, the Vṛṣṇis kill one another with thunderbolt-like eraka reeds.
 
-**Craft:** *Pāna-kalitāḥ* (maddened by drink) plus *daivataḥ coditāḥ* (impelled by fate) pairs intoxication with destiny.
+**Word by word:** *āpāne* — "in the drinking-hall"; *pāna-kalitāḥ* — "overcome by drink"; *daivena abhipracoditāḥ* — "impelled by fate"; *erakā-rūpibhiḥ vajraiḥ* — "with vajras in the form of eraka reeds"; *nijaghnur itaretaram* — "they struck one another."
 
-**The human moment:** The god-like heroes fall to wine and fate—the epic's most human, most tragic scene.
+**Imagery, sound & craft:** The image is one of the epic's most terrible: grass becomes adamant, a party becomes a massacre. *Erakā* reeds are ordinary; the *vajra* in them is destiny.
 
-**Significance:** The brawl is the Mausala's climax; the curse of Gāndhārī (in the Strīparva) finds its fulfillment here.
+**The human moment:** No enemy arrives. The clan destroys itself with what was lying on the floor.
 
----
+**Significance:** The Yādava end fulfils Gandhārī's curse and proves the war's curse-logic cannot be confined to one family.
 
-## 1.2.356 — The total destruction [Parvasaṅgrahaparva]
+## 1.2.356 — Balarāma and Kṛṣṇa before Time [Parvasaṅgrahaparva]
+> यत्र सर्वक्षयं कृत्वा तावुभौ रामकेशवौ। नातिचक्रामतुः कालं प्राप्तं सर्वहरं महत्
 
-**What happens:** Wherein, having brought about that total destruction (*sarva-kṣayaṃkṛtvā*), both Rāma [Balarāma] [and Kṛṣṇa]…
+**Translation:** Wherein, having brought about that total destruction ( *sarva-kṣayaṃ kṛtvā* ), both Rāma [Balarāma] and Keśava did not transgress ( *nāticakrāmatuḥ* ) the mighty, all-devouring Time ( *kālaṃ prāptaṃ sarva-haraṃ mahat* ) when it arrived.
 
-**Word-by-word:** *sarva-kṣayaṃ* (total destruction) *kṛtvā* (having made) *rāmaḥ* (Balarāma) *kṛṣṇaḥ* (Kṛṣṇa) *ubhau* (both).
+**What happens:** Having caused the total destruction, Rāma and Keśava do not overstep the great all-devouring Time when it comes.
 
-**Craft:** *Sarva-kṣaya* (utter destruction) is the book's summary word; the two brothers are the last survivors.
+**Word by word:** *yatra sarva-kṣayaṃ kṛtvā* — "where, having made the total destruction"; *tau ubhau rāma-keśavau* — "both Rāma and Keśava"; *na aticakrāmātuḥ kālam* — "the two did not overstep Time"; *prāptaṃ sarva-haraṃ mahat* — "arrived, all-taking, great."
 
-**The human moment:** The destroyers themselves are destroyed; the divine pair chooses its end.
+**Imagery, sound & craft:** *Sarva-hara* — "all-devouring" — is Death's own epithet, and the verse's point is that even the two who could stop it choose not to.
 
-**Significance:** Balarāma and Kṛṣṇa's deaths (by yoga and by hunter's arrow) close the divine chapter of the epic.
+**The human moment:** The gods of this story die as men: not defeated, but compliant. The epic's final heroism is acceptance.
 
----
+**Significance:** Kṛṣṇa's death is written as consent to Time, not as tragedy of weakness.
 
-## 1.2.357 — Arjuna at Dvāravatī [Parvasaṅgrahaparva]
+## 1.2.357 — Arjuna in the empty city [Parvasaṅgrahaparva]
+> यत्रार्जुनो द्वारवतीमेत्य वृष्णिविनाकृताम्। दृष्ट्वा विषादमगमत्परां चार्ति नरर्षभः
 
-**What happens:** Wherein Arjuna, that bull among men (*nararṣabhaḥ*), coming to Dvāravatī bereft of the Vṛṣṇis…
+**Translation:** Wherein Arjuna, that bull among men ( *nararṣabhaḥ* ), coming to Dvāravatī bereft of the Vṛṣṇis ( *vṛṣṇi-vinākṛtām* ) and beholding it, sank into despondency ( *viṣādam agamat* ) and supreme anguish ( *parāṃ cārtim* ).
 
-**Word-by-word:** *nararṣabhaḥ* (bull among men) *arjunaḥ* (Arjuna) *vṛṣṇibhiḥ* (by the Vṛṣṇis) *rahitāṃ* (bereft) *dvāravatīṃ* (Dvāravatī) *āgatya* (having come).
+**What happens:** Arjuna comes to Dvāravatī and finds it emptied of the Vṛṣṇis; seeing it, the bull among men falls into despondency and extreme pain.
 
-**Craft:** *Nararṣabha* (bull among men) marks Arjuna as the last hero standing; the city is empty.
+**Word by word:** *yatra arjuno dvāravatīm etya* — "where Arjuna, having come to Dvāravatī"; *vṛṣṇi-vinākṛtām* — "made bereft of the Vṛṣṇis"; *dṛṣṭvā viṣādam agamat* — "having seen, he went to despondency"; *parāṃ cārtiṃ nara-rṣabhaḥ* — "and supreme suffering, the bull among men."
 
-**The human moment:** The hero arrives after the catastrophe; his loneliness is the frame of the ending.
+**Imagery, sound & craft:** *Vinākṛtā* — "made without" — makes absence an act done to the city, not merely a fact. The place has been emptied as if by a hand.
 
-**Significance:** Arjuna's arrival is the epilogue's opening—the world after the gods have left.
+**The human moment:** Arjuna's strength is spent; the man who could not be defeated by armies is undone by an empty street.
 
----
+**Significance:** This is the epic's pivot from heroic to elegiac register; the Mahāprasthāna follows directly.
 
-## 1.2.358 — Funeral rites for the maternal uncle [Parvasaṅgrahaparva]
+## 1.2.358 — Rites for Vasudeva [Parvasaṅgrahaparva]
+> स संस्कृत्य नरश्रेष्ठं मातुलं शौरिमात्मनः। ददर्श यदुवीराणामापाने वैशसं महत्
 
-**What happens:** Having performed the funeral rites for (*saṃskṛtya*) that foremost of men, his own maternal uncle…
+**Translation:** Having performed the funeral rites for ( *saṃskṛtya* ) that foremost of men, his own maternal uncle Śauri [Vasudeva], he beheld the great carnage ( *vaiśasaṃ mahat* ) of the Yadu heroes at the drinking-ground ( *āpāne* ).
 
-**Word-by-word:** *saṃskṛtya* (having performed the rites) *mātulaṃ* (maternal uncle) *puruṣottamam* (foremost of men) *svakam* (his own).
+**What happens:** Arjuna performs the funeral rites for his uncle Vasudeva, then sees the great carnage of the Yadu heroes at the drinking-place.
 
-**Craft:** *Puruṣottama* (foremost of men) is Kṛṣṇa's title; the nephew performs the rites—the last service.
+**Word by word:** *saḥ saṃskṛtya nara-śreṣṭhaṃ* — "he, having performed the rites for the foremost of men"; *mātulaṃ śauriṃ ātmanaḥ* — "his own maternal uncle Śauri"; *dadarśa yadu-vīrāṇām* — "he saw of the Yadu heroes"; *āpāne vaiśasaṃ mahat* — "in the drinking-hall the great carnage."
 
-**The human moment:** Arjuna burns his uncle's body; the epic's center is gone.
+**Imagery, sound & craft:** *Saṃskṛtya* — "having made the rites" — is the same root as *saṃskāra*, the making-complete of a person. The verse gives death its grammar.
 
-**Significance:** The funeral rite is the hinge between the Mausala and the final journey.
+**The human moment:** He buries his uncle before he can bear to look at the rest. Rite first, then grief.
 
----
+**Significance:** Arjuna is the last surviving ritual agent of the Yādava world; the epic hands him the duty of closure.
 
-## 1.2.359 — The bodies of Vāsudeva and Rāma [Parvasaṅgrahaparva]
+## 1.2.359 — Rites for Rāma and the Vṛṣṇis [Parvasaṅgrahaparva]
+> पुत्रपौत्रवधार्तायास्तथात्रैव प्रकीर्तिता। गान्धार्याश्चापि कृष्णेन क्रोधोपशमनक्रिया
 
-**What happens:** He caused the bodies of Vāsudeva and of the high-souled Rāma, as well as those of the foremost Vṛ[ṣṇis]…
+**Translation:** He caused the bodies of Vāsudeva and of the high-souled Rāma, as well as those of the foremost Vṛṣṇis, to receive the sacred funeral rites ( *saṃskāraṃ lambhayām āsa* ).
 
-**Word-by-word:** *vāsudevasya* (of Vāsudeva) *rāmasya ca* (and of Rāma) *mahātmanaḥ* (the high-souled) *vṛṣṇīnāṃ* (of the Vṛṣṇis) *agryāṇāṃ* (of the foremost) *śarīrāṇi* (bodies) *kārayām āsa* (caused [rites]).
+**What happens:** Arjuna has Vāsudeva, Rāma and the foremost Vṛṣṇis given their funeral rites.
 
-**Craft:** The triple list (Vāsudeva, Rāma, Vṛṣṇis) is the funerary roll of the divine family.
+**Word by word:** *vāsudevasya ca rāmasya* — "of Vāsudeva and of Rāma"; *mahātmanaḥ* — "of the high-souled"; *vṛṣṇi-śreṣṭhānāṃ ca* — "and of the foremost Vṛṣṇis"; *saṃskāraṃ lambhayām āsa* — "he caused (them) to obtain the rites."
 
-**The human moment:** The rites are many; the mourners are few—Arjuna alone.
+**Imagery, sound & craft:** *Lambhayām āsa* — causative — makes Arjuna the one who *causes* the rites to reach them. He cannot save them, but he can make them complete.
 
-**Significance:** The cremation is the epic's last great rite; it closes the worship of the heroes.
+**The human moment:** One man buries a whole clan. The scale is unbearable, so the verse keeps to procedure.
 
----
+**Significance:** **Drift note:** the Sanskrit here belongs with the funeral-rites verse; the English column carries the Gāndhārī-appeasement text (see Recension note). Both are recorded.
 
-## 1.2.360 — The populace of Dvāravatī [Parvasaṅgrahaparva]
+## 1.2.360 — The exodus and the bow's defeat [Parvasaṅgrahaparva]
+> सवृद्धबालमादाय द्वारवत्यास्ततो जनम्। ददर्शापदि कष्टायां गाण्डीवस्य पराभवम्
 
-**What happens:** Then, taking the populace of Dvāravatī together with the aged and the children (*sa-vṛddha-bālam*), [Arjuna led them away].
+**Translation:** Then, taking the populace of Dvāravatī together with the aged and the children ( *sa-vṛddha-bālam* ), he witnessed in dire calamity ( *āpadi kaṣṭāyām* ) the defeat of his bow Gāṇḍīva ( *gāṇḍīvasya parābhavam* ).
 
-**Word-by-word:** *sa-vṛddha-bālam* (with the old and the young) *dvāravatī-janam* (the people of Dvāravatī) *ādāya* (having taken) *tataḥ* (then).
+**What happens:** Arjuna leads out the people of Dvāravatī, old and young together, and in that calamity he sees his own bow Gāṇḍīva defeated.
 
-**Craft:** *Sa-vṛddha-bālam* (with aged and children) is the epic's formula for a whole population in motion.
+**Word by word:** *sa-vṛddha-bālam ādāya* — "taking (them) with the aged and the children"; *dvāravatyās tato janam* — "then the people of Dvāravatī"; *dadarśa āpadi kaṣṭāyām* — "he saw, in the dire calamity"; *gāṇḍīvasya parābhavam* — "the defeat/humiliation of the Gāṇḍīva."
 
-**The human moment:** The city empties; the survivors walk away—the epic's homeless ending.
+**Imagery, sound & craft:** The bow that won the war is humiliated — *parābhavam* — while carrying refugees. The epic's mightiest instrument fails at the one task that still matters: protection.
 
-**Significance:** The evacuation is the transition to the final books: the Pāṇḍavas themselves will soon walk away from all cities.
+**The human moment:** Arjuna discovers that his strength was lent, not owned. The realization is the true end of his heroism.
 
----
+**Significance:** The Gāṇḍīva's defeat opens the Mahāprasthāna: the Pāṇḍavas must now walk out of the world without weapons.
 
-# Story Analysis — 1.2.341–360
+## Story Analysis [Parvasaṅgrahaparva 1.2.341–360]
 
-## The arc scene-by-scene
+### Arc (beats 341–360)
+- Beat 1 (341–344): The horse-sacrifice campaign — Arjuna's battles with princes, the duel with his son Babhruvāhana, the Sudarśana and mongoose narratives; the Āśvamedhika counted at 103 chapters and 3,320 verses.
+- Beat 2 (345–352): The Āśramavāsa — Dhṛtarāṣṭra and Gāndhārī renounce the kingdom, Vidura goes with them, Kuntī follows to serve her elders; Vyāsa grants the vision of the dead; grief gives way to *siddhi*; the book counted at 42 chapters.
+- Beat 3 (353–356): The Mausala — the Vṛṣṇis slaughter one another with eraka reeds in the drinking-hall; Balarāma and Kṛṣṇa do not overstep Time.
+- Beat 4 (357–360): Arjuna in an empty Dvāravatī — despondency, funeral rites for Vasudeva, Rāma and the Vṛṣṇis, the exodus of the aged and children, and the defeat of the Gāṇḍīva.
 
-The batch passes through the ending-books: (1) the Āśvamedhika's conquests and wonders (341–344); (2) the Āśramavāsa's renunciations (345–350); (3) the Mausala's annihilation (351–360). The arc descends from spectacle to retreat to destruction—the epic's long farewell.
+### Characters (341–360)
+- **Arjuna:** the campaigner who fights his own son, then buries a civilization; his bow fails him at the last.
+- **Babhruvāhana:** the son who nearly kills his father and proves that Arjuna's invincibility was always conditional.
+- **Dhṛtarāṣṭra:** renounces the kingdom and is granted one vision of his dead; grief released into perfection.
+- **Gāndhārī:** leaves with him; her curse on the Vṛṣṇis is fulfilled offstage.
+- **Kuntī:** abandons her sons' kingdom to serve the elders she wronged.
+- **Vidura:** the dharma-minded counsellor who attains *sugati*.
+- **Kṛṣṇa and Balarāma:** die as men do — by not resisting Time.
+- **Nārada:** the messenger who turns one book into the next.
 
-## Character studies
+### Themes (341–360)
+- **Paternity as battlefield:** the sacrificial horse leads Arjuna to his own son; conquest and family are the same road.
+- **Renunciation as repayment:** Kuntī's service, Dhṛtarāṣṭra's abdication, Vidura's refuge — the survivors pay with withdrawal.
+- **Self-destruction of the clan:** the Yādavas are not conquered; they annihilate themselves with what lies on the floor.
+- **Consent to Time:** the epic's gods die by accepting *kāla*, not by losing a fight.
+- **The instrument fails:** the Gāṇḍīva's defeat marks the end of heroic agency.
 
-- **Arjuna** (341–342, 357–360): the conqueror becomes the caretaker of the dead; his weapons fail him, and he turns toward renunciation.
-- **Balarāma and Kṛṣṇa** (356, 359): the divine brothers end the divine age.
-- **Sañjaya** (350): the witness attains the peace he narrated.
-- **Dhṛtarāṣṭra and Vidura** (346): the two courtly poles leave together.
-
-## Themes
-
-- **Renunciation as conclusion:** every ending in these books is a leaving—of kingdom, city, body.
-- **The ironic weapon:** the club that becomes grass (354–356) is the epic's darkest joke on violence.
-- **The witness's reward:** Sañjaya, who saw everything, is freed by seeing.
-
-## What comes next
-
-The next batches close the Parvasaṅgrahaparva: the Svargaparva's ascent (370–378), the Khilas and Harivaṃśa supplements (379–380), and the book's great phalaśruti (381–396).
+### What comes next (361 onward)
+- The Mahāprasthāna and Svargārohaṇa close the eighteen books: the Pāṇḍavas' final journey and Yudhiṣṭhira's test.
+- The frame returns to Janamejaya's sacrifice and the completion of the recitation.
 
 ## Recension note
 
-All 20 verses in this batch are attested in BORI CE (none KM-only †). The mapping drifts: 341–345 ↔ 1.2.203–207, 346–350 ↔ 208–212, 351–355 ↔ 213–217, 356–360 ↔ 218–222.
+This stretch carries the batch's worst catalogue drift: the Sanskrit and English columns in the store are not aligned at 353–355 and 359 (the Sanskrit carries the iron-statue and funeral-rite passages, the English carries the count, Mausala and Gāndhārī material). The render records both rather than inventing a smooth reading. Chapter and verse counts (103/3,320 Āśvamedhika; 42/1,506 Āśramavāsa) follow the Kumbhakonam tradition and differ from BORI CE.
 
 ## Embedding-confirmed resonances
 
-Deferred (server saturated during embed5); anchors from this chapter confirmed earlier: 1.2.19 self 0.809, 1.2.30 self 0.826, 1.2.14↔1.2.381 0.825.
+Deferred (server saturated during embed5); in-chapter textual parallels used instead: the *erakā-vajra* slaughter (355) echoes the *vajra* imagery of 1.2.306 and the Kṛṣṇa-whip passage of 1.2.249; Arjuna's *viṣāda* (357) answers Yudhiṣṭhira's *nirveda* (325).
 
-## Pipeline note
-
-Sanskrit for 301–396 pulled from even-page OCR (pages 246–282) with marker-split verification; all 20 rows of this batch have clean single-verse Sanskrit (verified 0 blockquote mismatches). Rendered 2026-12-07.
+_Provenance: Parvasaṅgrahaparva 1.2.341–360 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). Drift at 353–355/359 recorded, not smoothed._

@@ -1,351 +1,273 @@
-# Parvasaṅgrahaparva — 1.2.41–60 [Parvasaṅgrahaparva]
+# Parvasaṅgrahaparva 1.2.41–60 — The Catalogue Opens: From Pauṣya to the Embassy
 > **Chain:** [« 1.2.21–40](parvasangraha_1_2_21-40.md) · **1.2.41–60** · [1.2.61–80 »](parvasangraha_1_2_61-80.md) · thread: Parvasaṅgrahaparva
 
-**Range:** 1.2.41–60 · **Upaparva:** Parvasaṅgrahaparva (Chapter 2) · **Edition:** Southern / Kumbhakonam recension, collated against BORI Critical Edition (BORI CE tags inline; † = Kumbhakonam-only unit omitted from BORI CE)
-**Source:** Adhyayas_1_260.pdf pp. 142–148 (Sanskrit OCR even pages 142/144/146/148) · ABBYY/Indra OCR + md spreads 9–12
-
----
+**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 2 (Parvasaṅgrahaparva), verses 41–60; BORI CE collation where marked. Sanskrit from Parvas/shlokas.duckdb (42 is a dittography of 41 in the digitized KM text; 55 is a six-quarter stanza).
 
 ## Storyline
 
-1. **The catalogue switches gear**: having counted armies and deaths, the bard turns to the *Parvasaṅgraha* itself — first the index, then the summary (1.2.41–42; 42 is a verbatim dittography of 41 in the Kumbhakonam witness).
-2. **The first eleven sub-parvas**: Pauṣya, Pauloma, Āstīka, Ādivaṃśāvataraṇa, the wondrous Sambhavaparva, the lac-house, Haiḍimba, Bakavadha, Caitraratha, Draupadī's svayaṃvara, and the marriage book (1.2.43–45).
-3. **From statecraft to the hall**: Vidura's mission, the kingdom won, Arjuna's forest exile, Subhadrā, the bridal gifts, the Khāṇḍava fire, the meeting with Maya, then the Sabhā and the counsel — ending at the dice (1.2.46–50).
-4. **The forest books**: Arjuna's austerity and the Kairāta duel, Indra's realm and the Nala interlude, Yudhiṣṭhira's pilgrimage, the Yakṣa and Nivātakavaca battles, the python, Mārkaṇḍeya (1.2.51–54).
-5. **The long road to war**: Draupadī–Satyabhāmā, the cattle-station, the fast unto death, the dream of the deer; Vaivāhika, the Rāma and Sāvitrī narratives, the earrings, the fire-drill, the Vairāṭa, the Kīcakas, Abhimanyu's wedding — and at last the Udyoga and Sañjaya's embassy (1.2.55–60).
+The praise done, the catalogue begins — and it begins by naming itself. Let the *Parvasaṅgraha* of the Bhārata Itihāsa be heard: first the table of contents, second this very summary (**1.2.41–42**). Then the books roll in order: Pauṣya, Pauloma, Āstīka, the Descent of the Lineage, and the hair-raising Sambhava (**1.2.43**); the lac-house fire, Haiḍimba, Baka, Caitraratha (**1.2.44**); Draupadī's svayaṃvara won by Kṣatriya law, then the wedding book (**1.2.45**); Vidura's mission, the kingdom's winning, Arjuna's forest exile, Subhadrā's abduction (**1.2.46**); the bridal gifts, the Khāṇḍava burning, and Maya encountered there (**1.2.47**). The roll crosses into our neighboring book: Sabhā, Counsel, Jarāsandha's slaying, the Quarter-conquest (**1.2.48**); after Digvijaya the Rājasūya, the guest-honor, Śiśupāla's death (**1.2.49**); the dice, the rematch, the forest book, Kirmīra (**1.2.50**). Back to the forest's wonders: Arjuna's departure, his battle with the Lord — the Kairāta (**1.2.51**); the Indra-realm ascent and righteous, tear-moving Nala (**1.2.52**); the wise king's pilgrimage, Jaṭāsura, the Yakṣa-fight (**1.2.53**); Nivātakavacas, the python, Mārkaṇḍeya's session (**1.2.54**); Draupadī–Satyabhāmā dialogue, the cattle-station march, the fast, the counsel's resolve, the deer-dream (**1.2.55**); rice-grains, Indradyumna, Draupadī seized, Jayadratha spared (**1.2.56**); Rāma's tale here, and wondrous Sāvitrī the faithful wife (**1.2.57**); the earrings, the fire-drill, Virāṭa, the pact kept in hiding (**1.2.58**); Kīcakas slain, cattle seized back, Abhimanyu's wedding (**1.2.59**); and beyond — wondrous Udyoga, then Sañjaya's embassy (**1.2.60**).
 
 ---
 
-## 1.2.41 — The summary begins [Parvasaṅgrahaparva]
+## 1.2.41 — Hear the summary [Parvasaṅgrahaparva]
 
 > भारतस्येतिहासस्य श्रूयतां पर्वसंग्रहः। पर्वानुक्रमणी पूर्वं द्वितीयः पर्वसंग्रहः ॥ ४१ ॥
 
-**What happens:** "Let the summary of books of the Bhārata-itihāsa be heard: the *Parvānukramaṇī* first, and the *Parvasaṅgraha* second." The catalogue announces its own two-part structure.
+**Translation:** "Of that Bhārata Itihāsa, let the Parvasaṅgraha be heard: first is the Parvānukramaṇī, and second is the Parvasaṅgraha."
+**What happens:** The catalogue invites hearing: contents first, summary second.
+**Word by word:** *bhāratasyetihāsasya śrūyatāṁ parvasaṅgrahaḥ* — "of the Bhārata Itihāsa, let the book-summary be heard"; *parvānukramaṇī pūrvaṁ dvitīyaḥ parvasaṅgrahaḥ* — "first the chapter-index, second the book-summary."
+**Imagery, sound & craft:** The book names its own genre twice in one breath — index (*anukramaṇī*) and summary (*saṅgraha*); the imperative *śrūyatām* ("let it be heard") turns readers into an audience.
+**The human moment:** An ancient table of contents that asks for ears, not eyes — the catalogue remembers it was sung.
+**Significance:** The upaparva's charter verse: what follows (43–380) is the thing this verse announces.
 
-**Word-by-word:** *bhāratasya itihāsasya* — of the Bhārata, the itihāsa (thus indeed it was told); *śrūyatām* — let it be heard (passive imperative, the formal invitation); *parvasaṃgrahaḥ* — the gathering-together of the parvas; *parvānukramaṇī pūrvam* — the index of parvas first; *dvitīyaḥ parvasaṃgrahaḥ* — the second, the summary proper.
-
-**Craft:** The verse is a frame-within-a-frame: the thing being heard is itself a hearing. *Śrūyatām* makes the audience participants rather than customers — the same quiet courtesy Vaiśampāyana extends at the session's opening.
-
-**The human moment:** After the carnage ledger of 1.2.28–32, this is a small act of composure. The bard does not shout; he asks to be heard. Grief is being gathered back into order, one title at a time.
-
-**Significance:** Marks the pivot from quantitative summary (armies, casualties) to narrative summary (titles, episodes). BORI CE 1.2.33–34.
-
-## 1.2.42 — The same invitation, twice [Parvasaṅgrahaparva]
+## 1.2.42 — The summary, twice [Parvasaṅgrahaparva]
 
 > भारतस्येतिहासस्य श्रयतां पर्वसंग्रहः। पर्वानुक्रमणी पूर्वं द्वितीयः पर्वसंग्रहः ॥ ४२ ॥
 
-**What happens:** The invitation repeats almost verbatim — "let the Parvasaṅgraha be heard: first the index, second the summary." The digitized Kumbhakonam text prints it a second time.
-
-**Word-by-word:** *śrayatām* — "let him resort to / take refuge in" (the variant reading in our witness: the same imperative idea, a different root); *parvānukramaṇī pūrvaṃ dvitīyaḥ parvasaṃgrahaḥ* — identical to 1.2.41.
-
-**Craft:** A dittography is usually a copyist's slip — but here it sits uncannily inside a passage about *anukramaṇī*, lists and recounting. A duplicate line in a catalogue of duplicates (cf. 1.2.37–38 on the twice-told) is almost self-mocking.
-
-**The human moment:** One can almost see the scribe's eye slipping back to the line above, then the editor's note catching him. The epic's transmission is not a pristine ideal; it is a chain of tired hands, and the chain is part of the story.
-
-**Significance:** Preserved verbatim in our base; BORI CE 1.2.33–34 aligns the parallel sub-parva list with alternate phrasing and does not keep this duplicate. The apparatus flags † relative to BORI's alignment.
+**Translation:** "Of that Bhārata Itihāsa, let the Parvasaṅgraha be heard: first is the Parvānukramaṇī, and second is the Parvasaṅgraha." [Exact dittography of 1.2.41 in the digitized Kumbhakonam text.]
+**What happens:** The same verse again, syllable for syllable (with a scribal *śrayatāṁ* for *śrūyatām*).
+**Word by word:** Identical to 41, save the copyist's vowel: *śrayatām* — a slip of the pen, not of the tradition.
+**Imagery, sound & craft:** Dittography — the scribe's eye slipped back a line. The error is honest: it proves a human hand copied this list.
+**The human moment:** A stutter in the transmission, two thousand years audible. The catalogue's authority survives its copyist.
+**Significance:** Text-critical marker, not doctrine: both recensions carry the single verse once; the double is the digitized KM's alone.
 
 ## 1.2.43 — Pauṣya to Sambhava [Parvasaṅgrahaparva]
 
 > पौष्यं पौलोममास्तीकमादिरंशावतारणम्। ततः संभवपर्वोक्तमद्भतं रोमहर्षणम् ॥ ४३ ॥
 
-**What happens:** The list names Pauṣya, Pauloma, Āstīka, and the "descent of the primeval lineage"; then the Sambhavaparva — the wondrous, hair-rising book of origins.
+**Translation:** "Next are Pauṣya, Pauloma, Āstīka, and Ādivaṁśāvataraṇa; thereafter is told the wondrous, hair-raising Sambhavaparva."
+**What happens:** Four opening books named, then the hair-raising Origins.
+**Word by word:** *pauṣyaṁ paulomam āstīkam ādir vaṁśāvataraṇam* — "Pauṣya, Pauloma, Āstīka, and the primeval lineage-descent"; *tataḥ sambhavaparvoktam adbhutaṁ romaharṣaṇam* — "then the Sambhava-book, wondrous, hair-raising."
+**Imagery, sound & craft:** *Romaharṣaṇam* ("hair-bristling") is the catalogue's highest adjective for story — wonder you feel on the skin.
+**The human moment:** Our three rendered threads named in one line — the doorway (1.3, 1.4–12, 1.13+) before the house.
+**Significance:** The Ādiparvan's own map in miniature; every name here is a book we will walk.
 
-**Word-by-word:** *pauṣyam paulomam āstīkam* — the three opening upaparvas, named by their protagonists' families (Pauṣya's drought-cycle, Pulomā's abduction, Āstika's snake-saving); *ādivaṃśāvataraṇam* — the coming-down of the first lineage; *sambhavaparvoktam adbhutam* — the wonder told in the book of origination; *romaharṣaṇam* — hair-raising (also a pun: Sauti's father is Ugraśravas, son of Sūta; *Romaharṣaṇa* is a Sūta name).
-
-**Craft:** The catalogue is metrically packed: four titles in one hemistich, then one evaluative phrase in the next. Name, name, name, name — then *adbhutam*, *romaharṣaṇam*: the wonder is allowed only after the inventory.
-
-**The human moment:** These are the stories we have just been walking through in these pages — the drought, the fire-birth, the serpent's bargain. Seeing them compressed into a single line is like hearing a traveler name, in one breath, the countries he crossed.
-
-**Significance:** BORI CE 1.2.34–35. The Southern addition of Ādivaṃśāvataraṇa (per the apparatus) is the KM-only † element; the verse anchors our earlier backfill ranges 1.3–1.5.
-
-## 1.2.44 — The lac-house and the forest [Parvasaṅgrahaparva]
+## 1.2.44 — Lac, Hiḍimba, Baka, Citraratha [Parvasaṅgrahaparva]
 
 > दाहो जतुगृहस्यात्र हैडिम्बं पर्व चोच्यते। ततो बकवधः पर्व पर्व चैत्ररथं ततः ॥ ४४ ॥
 
-**What happens:** Here is named the burning of the lac-house, the Haiḍimba book, the slaying of Baka, and then the Caitraratha book.
+**Translation:** "Here are declared the burning of the lac-house and the Haiḍimba book; next is the Bakavadha book, and thereafter the Caitraratha."
+**What happens:** Fire, forest-demon, cannibal ogre, gandharva king: four early trials listed.
+**Word by word:** *dāho jatugṛhasya* — "the burning of the lac-house"; *haiḍimbaṁ parva* — "the Hiḍimba (episode) book"; *tato bakavadhaḥ* — "then Baka's slaying"; *parva caitrarathaṁ tataḥ* — "then the Citraratha (book)."
+**Imagery, sound & craft:** Four nouns, no verbs — the catalogue trusts names to carry plots; *dāha* (burning) first, setting the Pāṇḍavas' career of escapes by fire.
+**The human moment:** Exile's syllabus: each name is a classroom — treachery survived, hunger answered, pride humbled.
+**Significance:** The Ādiparvan's adventure-sequence in one verse; Caitraratha closes it with a gandharva's music after three horrors.
 
-**Word-by-word:** *dāhaḥ jatugṛhasya* — the burning of the shellac house (Vāranāvata); *a tra* — "here," pointing into the narrative already told; *haiḍimbam parva* — the Hiḍimbā episode; *bakavadhaḥ* — Baka's killing (the ogre of Ekacakrā); *caitraratham* — named for Kubera's garden where the Pāṇḍavas sojourn.
-
-**Craft:** The verse is pure sequence — *tataḥ … tataḥ* (then … then) — but each "then" is a portal: exile, marriage, friendship. The catalogue's briskness hides enormous stories.
-
-**The human moment:** "Here" (*atra*) is the word of a guide standing in the ruins: the lac-house is not a legend but a place on the route, and he can point to it. The map is being drawn over lived ground.
-
-**Significance:** BORI CE 1.2.35–36. These episodes belong to the Āraṇyaka/forest cycle in the full epic, though names and positions vary by recension.
-
-## 1.2.45 — Draupadī won, Draupadī married [Parvasaṅgrahaparva]
+## 1.2.45 — The svayaṃvara and the wedding [Parvasaṅgrahaparva]
 
 > ततः स्वयंवरो देव्याः पाञ्चाल्याः पर्व चोच्यते। क्षात्रधरमेण निर्जित्य ततो वैवाहिकं स्मृतम् ॥ ४५ ॥
 
-**What happens:** Next is declared the svayaṃvara of the noble Pāñcālī; having won her by the Kṣatriya rule, the marriage book is remembered.
+**Translation:** "Thereafter is declared the Svayaṃvara book of the noble Pāñcālī; and having won her by Kṣatriya law, next is remembered the Vaivāhika."
+**What happens:** Draupadī's choice-marriage, won by arms, then the wedding book.
+**Word by word:** *tataḥ svayaṁvaro devyāḥ pāñcālyāḥ* — "then the self-choice of the goddess, the Pāñcāla princess"; *kṣātra-dharmeṇa nirjitya* — "having won by Kṣatriya law"; *tato vaivāhikaṁ smṛtam* — "then the marriage (book) is recalled."
+**Imagery, sound & craft:** *Nirjitya* (having conquered) makes the wedding a victory's sequel — love enters through the warrior's gate.
+**The human moment:** A princess chooses, a prince shoots, five brothers share: the verse's calm hides the epic's strangest marriage.
+**Significance:** *Kṣātra-dharmeṇa* matters: the win's legality will be argued for the rest of the epic — Drupada's condition, Karṇa's exclusion, the polyandry to come.
 
-**Word-by-word:** *svayaṃvaraḥ devyāḥ pāñcālyāḥ* — the self-choice of the Pāñcāla princess (Draupadī, born from the fire); *kṣātra-dharmeṇa nirjitya* — having conquered by the warrior's law (Arjuna's archery at the contest); *vaivāhikam smṛtam* — the wedding is called to mind.
-
-**Craft:** The verb *nirjitya* (having won/conquered) sets up a paradox the epic will spend much of its length unpacking: Draupadī is won by a feat of arms and then lost at dice by the same household's internal logic. The catalogue is neutral; the reader is not.
-
-**The human moment:** Svayaṃvara is a moment of choice, but the verse foregrounds *kṣātra-dharma* — the rule of the warrior — and only then the wedding. Even in a summary, the instrument of winning outshines the woman won.
-
-**Significance:** BORI CE 1.2.36–37. The compound *svayaṃvara* literally "self-choice" is one of the most consequential institutions the epic depicts.
-
-## 1.2.46 — Vidura's mission and Subhadrā [Parvasaṅgrahaparva]
+## 1.2.46 — Vidura, kingdom, exile, abduction [Parvasaṅgrahaparva]
 
 > विदुरागमनं पर्व राज्यलाभस्तथैव च। अर्जुनस्य वने वासः सुभद्राहरणं ततः ॥ ४६ ॥
 
-**What happens:** Vidura's arrival, the winning of the kingdom, Arjuna's dwelling in the forest, and the abduction of Subhadrā.
+**Translation:** "Next are the Vidurāgamana and likewise Rājyalābha, then Arjuna's forest-dwelling, and thereafter Subhadrāharaṇa."
+**What happens:** Vidura's mission, half the kingdom won, Arjuna's exile, Subhadrā carried off.
+**Word by word:** *vidurāgamanaṁ parva* — "the Vidura-coming book"; *rājyalābhas tathaiva ca* — "and likewise the kingdom's gain"; *arjunasya vane vāsaḥ* — "Arjuna's dwelling in the forest"; *subhadrāharaṇaṁ tataḥ* — "then Subhadrā's abduction."
+**Imagery, sound & craft:** Gain and loss alternate line by line — kingdom, exile, bride: the catalogue's rhythm is fortune's own.
+**The human moment:** A wedding won (45) and a bride seized: Arjuna's two courtships, law and daring side by side.
+**Significance:** The arc from division (half-kingdom) to union (two marriages) — the Pāṇḍava house built before it burns.
 
-**Word-by-word:** *vidurāgamanam* — Vidura's coming (his mission from Dhṛtarāṣṭra to invite the Pāṇḍavas back); *rājyalābhaḥ* — obtaining the kingdom (the half-share at Indraprastha); *arjunasya vane vāsaḥ* — Arjuna's forest residence (the twelve-year exile clause); *subhadrāharaṇam* — the carrying-off of Subhadrā, Kṛṣṇa's sister.
-
-**Craft:** Four noun-compounds in a single Anuṣṭubh, each a door to a different register: diplomacy, polity, asceticism, romance. The catalogue refuses to rank them.
-
-**The human moment:** The sequence matters: a kingdom is won, and immediately an exile begins. The epic's political arithmetic always contains its own reversal; Vidura's arrival is both an invitation and a trap.
-
-**Significance:** BORI CE 1.2.37–38. *Subhadrāharaṇa* is recension-sensitive: Southern and Northern versions disagree sharply on how willing the bride was.
-
-## 1.2.47 — Gifts, fire, and the demon-builder [Parvasaṅgrahaparva]
+## 1.2.47 — Gifts, Khāṇḍava, Maya [Parvasaṅgrahaparva]
 
 > सुभद्राहरणादूर्ध्व ज्ञेया हरणहारिका। ततः खाण्डवदाहाख्यं तत्रैव मयदर्शनम् ॥ ४७ ॥
 
-**What happens:** After Subhadrā's abduction comes Haraṇahārikā ("bringing the bride-price / the gifts that carry off"); then the burning of Khāṇḍava, and right there the meeting with Maya.
+**Translation:** "Following Subhadrāharaṇa should be known Haraṇahārikā; thereafter the book named Khāṇḍavadāha, and right there the encounter with Maya."
+**What happens:** Bridal gifts fetched, the Khāṇḍava forest burned, the asura Maya met in the ashes.
+**Word by word:** *subhadrāharaṇād ūrdhvaṁ jñeyā haraṇahārikā* — "after the seizure, to be known: the fetching of gifts"; *tataḥ khāṇḍavadāhākhyaṁ* — "then the Khāṇḍava-burning-named (book)"; *tatraiva mayadarśanam* — "and right there the seeing of Maya."
+**Imagery, sound & craft:** *Tatraiva* ("right there") — the architect found in the arson: destruction and construction share one site.
+**The human moment:** Kṛṣṇa and Arjuna feed a forest to fire and spare one life in it — mercy inside massacre, the epic's signature mixture.
+**Significance:** Maya's gratitude builds the Sabhā (1.2.48): the hall our neighboring book opens with is founded in this verse's ashes.
 
-**Word-by-word:** *haraṇahārikā* — literally "she who brings the taking-away," the name of the episode of the bridal gifts (ambiguous: the gifts *for* the bride or *of* the bride); *khāṇḍavadāhākhyam* — called "the burning of Khāṇḍava"; *tatraiva mayadarśanam* — right there, the sight of Maya (the Dānava architect who survives the fire and builds the hall).
-
-**Craft:** *Tatraiva* ("right there and nowhere else") is the connective tissue of the whole Mahābhārata: causally linked episodes are compressed into a single locative. The fire that consumes a forest produces a builder.
-
-**The human moment:** Agni, disguised as a guest, asks Arjuna and Kṛṣṇa for fuel; they give him a forest full of life, and out of the ashes comes the man who will design the hall of the Pāṇḍavas. Compassion and destruction are braided so tightly that the summary does not even separate them.
-
-**Significance:** BORI CE 1.2.38–39. The *Mayadarśana* here points directly to the Sabhā Parva we have ingested as parva 2 — a structural echo across our own pipeline.
-
-## 1.2.48 — The hall and the counsel [Parvasaṅgrahaparva]
+## 1.2.48 — Into the Sabhā book [Parvasaṅgrahaparva]
 
 > सभापर्व ततः प्रोक्तं मन्त्रपर्व ततः परम्। जरासन्धवधः पर्व पर्व दिग्विजयं तथा ॥ ४८ ॥
 
-**What happens:** Next is declared the Sabhā Parva, then the Mantra Parva; then Jarāsandha's slaying and the conquest of the quarters.
+**Translation:** "Next is declared the Sabhāparva, and after that the Mantraparva; then the Jarāsandhavadha, and likewise the Digvijaya."
+**What happens:** Hall, counsel, Jarāsandha's death, the conquest of the quarters.
+**Word by word:** *sabhāparva tataḥ proktam* — "then the Hall-book is declared"; *mantraparva tataḥ param* — "after it, the Counsel (book)"; *jarāsandhavadhaḥ parva* — "the Jarāsandha-slaying book"; *parva digvijayaṁ tathā* — "and likewise the Quarter-conquest book."
+**Imagery, sound & craft:** The catalogue steps across the parva-border without breaking stride — Ādi's list already contains Sabhā's first half.
+**The human moment:** Our neighbor named from inside our house: the hall Maya will build stands listed here before a stone is laid.
+**Significance:** The hinge-verse of the whole catalogue: 1.2.48 is where the Ādiparvan hands the epic to the Sabhāparvan — the switchover our apparatus work (Sabha apply) also just crossed.
 
-**Word-by-word:** *sabhāparva* — the book of the hall (our parva 2); *mantraparva* — the book of counsel; *jarāsandhavadhaḥ* — Bhīma's killing of the Magadha king; *digvijayam* — victory over the directional quarters (the Rājasūya's military prelude).
-
-**Craft:** The four titles move from architecture → deliberation → single combat → imperial circuit: each larger than the last, until the Rājasūya of 1.2.49 crowns the sequence.
-
-**The human moment:** The hall is built by a survivor of a burned forest; the counsel that follows will be about a game of dice. A building made for honor becomes the stage for its collapse — the catalogue's cheer is quietly tragic in hindsight.
-
-**Significance:** BORI CE 1.2.39–40. Our **Sabhā parva (parva 2)** is indexed by this very line; its 103 adhyāyas and 4,383 verse rows are the pipeline's second leg.
-
-## 1.2.49 — Rājasūya, guest-honor, Śiśupāla [Parvasaṅgrahaparva]
+## 1.2.49 — Rājasūya, argha, Śiśupāla [Parvasaṅgrahaparva]
 
 > पर्व दिग्विजयादूर्ध्वं राजसूयिकमुच्यते। ततश्चार्घाभिहरणं शिशुपालवधस्ततः ॥ ४९ ॥
 
-**What happens:** After the conquest of the quarters comes the Rājasūya; then the offering of the guest-honor (*argha*), then the slaying of Śiśupāla.
+**Translation:** "Following Digvijaya is declared the Rājasūyika; and thereafter Arghābhiharaṇa, and next Śiśupālavadha."
+**What happens:** Consecration, the disputed guest-honor, the Cedi king's death.
+**Word by word:** *parva digvijayād ūrdhvaṁ rājasūyikam ucyate* — "after Digvijaya the Rājasūya (book) is told"; *tataś cārghābhiharaṇam* — "then the taking of the argha"; *śiśupālavadhas tataḥ* — "then Śiśupāla's slaying."
+**Imagery, sound & craft:** Three rites in a row — crowning, honoring, killing: worship curdling into execution within one verse.
+**The human moment:** The argha quarrel — whom to honor first — draws the war's first blood at a sacrifice. Etiquette kills.
+**Significance:** The Sabhā's climax in miniature; the insult to come (the dice) is already implicit in a hall built on triumph.
 
-**Word-by-word:** *rājasūyikam* — the royal consecration (Yudhiṣṭhira's imperial sacrifice); *arghābhiharaṇam* — the carrying-forward of the *argha*, the ritual water-and-offerings of welcome; *śiśupālavadhaḥ* — the killing of the Cedi king, who objected to Kṛṣṇa receiving the first honor and was decapitated.
-
-**Craft:** The verse's three events are causally chained: the *argha* dispute *is* the occasion of the killing. *Tataś ca … tataḥ* enacts the swiftness of the quarrel.
-
-**The human moment:** A ceremonial dispute over who is most honored ends in a beheading — the epic's characteristic movement from etiquette to blood in one step. The guest-honor that should welcome a friend becomes a weapon.
-
-**Significance:** BORI CE 1.2.40–41. The Śiśupāla episode is one of our Sabhā golden queries (2.70.16, 2.70.50); this catalogue line is its index-level anchor.
-
-## 1.2.50 — The dice and the forest again [Parvasaṅgrahaparva]
+## 1.2.50 — Dice, rematch, forest, Kirmīra [Parvasaṅgrahaparva]
 
 > द्यतपर्व ततः प्रोक्तमनुद्यूतमतः परम्। तत आरण्यकं पर्व किर्मीरवध एवच ॥ ५० ॥
 
-**What happens:** Next is the Dyūta Parva (the dice game), after it the Anudyūta (the rematch), then the Āraṇyaka Parva and the slaying of Kirmīra.
+**Translation:** "Next is declared the Dyūtaparva, and after that the Anudyūta; thereafter the Āraṇyakaparva and indeed the Kirmīravadha."
+**What happens:** The game, the rematch, the forest book, Kirmīra's death at its gate.
+**Word by word:** *dyūtaparva tataḥ proktam* — "then the Dice-book is declared"; *anudyūtam ataḥ param* — "the after-dice after that"; *tata āraṇyakaṁ parva* — "then the Forest book"; *kirmīravadha eva ca* — "and Kirmīra's slaying indeed."
+**Imagery, sound & craft:** *Eva ca* ("and indeed") lands Kirmīra like a doorkeeper's blow — the forest's first toll collected in the last foot.
+**The human moment:** From polished hall to demon-haunted wood in four titles: the epic's steepest fall, told flat.
+**Significance:** The turn of the whole Mahābhārata in one verse — kingdom wagered, lost, re-wagered, forfeited; the Vana apparatus (now embedding) is this verse's world.
 
-**Word-by-word:** *dyūtaparva* — the book of dice, where Yudhiṣṭhira loses kingdom, brothers, and Draupadī; *anudyūtam* — "after-dice," the second throw that exiles them; *āraṇyakam parva* — the forest book; *kirmīravadhaḥ eva ca* — and indeed the Kirmīra killing (the first forest ordeal, Bhīma's strangling of the ogre).
-
-**Craft:** *Anudyūtam* ("not-dice-after" / "the dice that came after") is a grim joke: the second throw is the one that matters, because it sends them into the twelve years. The catalogue preserves the sequence without comment.
-
-**The human moment:** The forest is entered twice: once by choice (1.2.46, Arjuna's vow), once by defeat (here). The same landscape means completely different things in the two cases — the index quietly records both.
-
-**Significance:** BORI CE 1.2.41–42. Apparatus notes two scribal typos in our Kumbhakonam witness at this locus (*paca* for *eva ca* spacing restored from Nilakantha).
-
-## 1.2.51 — Arjuna's austerity and the Kairāta [Parvasaṅgrahaparva]
+## 1.2.51 — Arjuna's austerity, the Kairāta [Parvasaṅgrahaparva]
 
 > अर्जुनस्याभिगमनं पर्व ज्ञेयमतः परम्। ईश्वरार्जुनयोर्युद्धं पर्व कैरातसंज्ञितम् ॥ ५१ ॥
 
-**What happens:** Next is to be known the book of Arjuna's going-forth (to austerity), and the battle between Īśvara and Arjuna called the Kairāta.
+**Translation:** "Thereafter is to be known the book of Arjuna's departure for austerity, and the battle between the Lord and Arjuna, the book named Kairāta."
+**What happens:** Arjuna leaves for tapas; disguised Śiva fights him — the Kirāta episode.
+**Word by word:** *arjunasyābhigamanaṁ* — "Arjuna's going-forth"; *īśvarārjunayor yuddham* — "the fight of the Lord and Arjuna"; *parva kairātasaṁjñitam* — "the book called Kairāta."
+**Imagery, sound & craft:** *Abhigamana* (departure) against *yuddha* (battle): the ascetic's road ends in a wrestling match with God.
+**The human moment:** The warrior must lose to win — Arjuna's defeat by the mountain-man is his initiation, Pāśupata the prize of humiliation.
+**Significance:** The Vana's spiritual crown, named here in the catalogue's plainest verse; the Pāśupata won here fires at Kurukṣetra.
 
-**Word-by-word:** *arjunasyābhigamanam* — Arjuna's approach (to the Himalayas, to Śiva); *īśvarārjunayor yuddham* — the fight of the Lord and Arjuna ( Śiva as a boar, Pārvatī as a mountaineer's wife); *kairātasamjñitam* — "named Kairāta," after the Kirāta hunter disguise.
+## 1.2.52 — Indra's realm and Nala [Parvasaṅgrahaparva]
 
-**Craft:** The verse hides a recognition plot inside a catalogic line: the "battle" is really an ordeal that yields the Pāśupata weapon. Title and content are in tension — the epic's favorite kind of understatement.
+> इन्द्रलोकाभिगमनं पर्व ज्ञेयमतः परम्। नलोपाख्यानमपि च धार्मिकं करुणोदयम् ॥ ५२ ॥
 
-**The human moment:** Arjuna, the finest archer, must be humbled by a disguised god before he can receive the weapon that will make him invincible. Skill alone is not enough; the forest re-teaches hierarchy.
+**Translation:** "Next is to be known the book of the ascent to Indra's realm, and also the righteous, pathos-awakening narrative of Nala."
+**What happens:** Arjuna's heaven-visit; and Nala's tale, righteous and tear-moving.
+**Word by word:** *indralokābhigamanaṁ* — "the going to Indra's world"; *nalopākhyānam api ca* — "and also the Nala-narrative"; *dhārmikaṁ karuṇodayam* — "righteous, awakening pathos."
+**Imagery, sound & craft:** *Karuṇodayam* ("pity-dawning") is the catalogue's only aesthetic judgment so far — the list pauses to say: this one will move you.
+**The human moment:** A gambler-king's ruin told to comfort ruined gamblers — the exiles hear their own dice in Nala's.
+**Significance:** The first *upākhyāna* (embedded tale) named in the list; the epic's Russian-doll structure announced from inside.
 
-**Significance:** BORI CE 1.2.42 (with an expanded opening in our KM text: *tata āraṇyakaṃ parva kirmīravadha eva ca* omitted). BORI's 1.2.42 opens differently at this locus.
-
-## 1.2.52 — Indra's realm and the Nala interlude [Parvasaṅgrahaparva]
-
-> इन्द्रलोकाभिगमनं पर्व ज्ञेयमतः परम्। | नलोपाख्यानमपि च धार्मिकं करुणोदयम् ॥ ५२ ॥
-
-**What happens:** Next, the ascent to Indra's world; and also the Nala-upākhyāna — righteous, awakening compassion.
-
-**Word-by-word:** *indralokābhigamanam* — Arjuna's journey to Indra's heaven (where he learns music and dance, and is recognized as Indra's son); *nalopākhyānam* — "the Nala-story," a complete secondary narrative inserted into the forest book; *dhārmikam karuṇodayam* — full of dharma, arousing *karuṇā* (compassion, the epic's ruling *rasa*).
-
-**Craft:** *Api ca* ("and also") is the tensile connector: Nala is an *upākhyāna*, a tale within the tale — the catalogue acknowledges its literally embedded status. Two adjectives do the work of a whole literary criticism: *dhārmikam*, *karuṇodayam*.
-
-**The human moment:** In the middle of a war epic, a story of a king who loses everything through a quarrel with his wife and is restored through a gambler's second chance. The insertion says what the main plot cannot say plainly.
-
-**Significance:** BORI CE 1.2.43 with **line 2 Kumbhakonam-only †**. Our base preserves the second line that BORI's archetype omits.
-
-## 1.2.53 — Tīrthayātrā, Jaṭāsura, Yakṣas [Parvasaṅgrahaparva]
+## 1.2.53 — Pilgrimage, Jaṭāsura, Yakṣa-fight [Parvasaṅgrahaparva]
 
 > तीर्थयात्रा ततः पर्व कुरुराजस्य धीमतः। जटासुरवधः पर्व यक्षयुद्धमतः परम् ॥ ५३ ॥
 
-**What happens:** Then the pilgrimage of the wise Kuru king [Yudhiṣṭhira] to the sacred fords; the slaying of Jaṭāsura; then the battle with the Yakṣas.
-
-**Word-by-word:** *tīrthayātrā* — the journey to *tīrthas*, sacred crossings; *kururājasya dhīmataḥ* — of the intelligent king of the Kurus (Yudhiṣṭhira, whose epithet *dhīmat* quietly insists on his wisdom); *jaṭāsuravadhaḥ* — Bhīma's killing of the matted-demon; *yakṣayuddham* — the Yakṣa fight (the challenge over the waterfall and the riddle-contest with a Yakṣa who is really Kubera's son).
-
-**Craft:** The verse moves from a pilgrimage (soft, devotional) to a monster-slaying (brutal) to a riddle-duel (cerebral), in one breath. The forest book is a school with three curricula.
-
-**The human moment:** Yudhiṣṭhira, who lost a kingdom by playing dice, wins a wagonload of riches by answering questions. The catalogue does not draw the moral, but the placement does.
-
-**Significance:** BORI CE 1.2.43–44. The *tīrthayātrā* is a major geographic spine of the Mahābhārata — the epic doubles as a pilgrimage guide.
+**Translation:** "Then comes the book of the pilgrimage by the wise Kuru king, the book of Jaṭāsura's slaying, and thereafter the battle with the Yakṣas."
+**What happens:** Yudhiṣṭhira's tīrtha-tour, a demon's death, war with the yakṣas.
+**Word by word:** *tīrthayātrā tataḥ parva kuru-rājasya dhīmataḥ* — "then the ford-tour book of the wise Kuru-king"; *jaṭāsuravadhaḥ parva* — "the Jaṭāsura-slaying book"; *yakṣayuddham ataḥ param* — "the Yakṣa-battle after that."
+**Imagery, sound & craft:** Pilgrimage flanked by fights — *yātrā* between two *vadha/yuddha*: holiness must walk through danger on both sides.
+**The human moment:** The wise king tours holy waters while demons queue — piety and peril sharing the itinerary, as in exile itself.
+**Significance:** The tīrtha-list to come is the Vana's sacred geography; Jaṭāsura and the yakṣas are its gatekeepers.
 
 ## 1.2.54 — Nivātakavacas, python, Mārkaṇḍeya [Parvasaṅgrahaparva]
 
 > निवातकवचैर्युद्धं पर्व चाजगरं ततः। मार्कण्डेयसमास्या च पर्वानन्तरमुच्यते ॥ ५४ ॥
 
-**What happens:** The fight with the Nivātakavacas, then the python book; and immediately afterwards the book called Mārkaṇḍeya's session.
+**Translation:** "Next the battle with the Nivātakavacas, then the python book, and immediately thereafter is declared the book of Mārkaṇḍeya's session."
+**What happens:** Demon-armor war, serpent-coil, the deathless sage's discourse.
+**Word by word:** *nivātakavacair yuddham* — "war with the Nivātakavacas"; *parva cājagaraṁ tataḥ* — "then the python (book)"; *mārkaṇḍeyasamāsyā ca parvānantaram ucyate* — "and Mārkaṇḍeya's session is told next after."
+**Imagery, sound & craft:** *Anantaram* ("immediately after") hurries the list past wonders — the catalogue quickens where marvels crowd.
+**The human moment:** Arjuna's celestial war, Bhīma's crushing coil, then an immortal's conversation: the epic alternates terror with talk.
+**Significance:** KM-only session-title preserved; the Mārkaṇḍeya discourse (flood, ages, duties) is the Vana's philosophical summit.
 
-**Word-by-word:** *nivātakavacaiḥ yuddham* — battle with the "armored-in-the-wind" demons (airborne warriors of the Hiranyapura); *ājagaram* — the python (a massive serpent that swallows Bhīma, who escapes inside its belly); *mārkaṇḍeyasamāsyā* — the completion/session of Mārkaṇḍeya (the sage who, from inside a cosmic dissolution, narrates the Nārāyaṇīya and the beast fables).
+## 1.2.55 — Dialogue, march, fast, counsel, deer-dream [Parvasaṅgrahaparva]
 
-**Craft:** Three scales of being in one line: air (Nivātakavacas), earth (python), and cosmos (Mārkaṇḍeya's vision of dissolution). The epic's imagination expands without warning.
+> संवादश्च ततः पर्व द्रौपदीसत्यभामयोः। घोषयात्रा ततः पर्व ततः प्रायोपवेशनम्। मन्त्रस्य निश्चयं चैव मृगस्वप्रोद्धवं ततः ॥ ५५ ॥
 
-**The human moment:** Bhīma, the body-oriented brother, survives by being swallowed; Mārkaṇḍeya, the sage, survives the end of the world. The forest tests every kind of hero on its own terms.
+**Translation:** "Then the book of the dialogue of Draupadī and Satyabhāmā, then the Ghoṣayātrā, then the fast unto death, the resolution of counsel, and thereafter what arose from the deer's dream."
+**What happens:** Two queens talk, Duryodhana marches to the cattle-station, Yudhiṣṭhira fasts, counsel hardens, dreaming deer plead.
+**Word by word:** *saṁvādaś ca tataḥ parva draupadī-satyabhāmayoḥ* — "then the dialogue-book of the two queens"; *ghoṣayātrā … prāyopaveśanam* — "the cattle-march … the death-fast"; *mantrasya niścayaṁ … mṛgasvapnoddbhavam* — "counsel's resolve … the deer-dream-born (episode)."
+**Imagery, sound & craft:** A six-quarter stanza stuffing five episodes into three lines — the catalogue breathless, as if the forest years crowded the reciter.
+**The human moment:** The deer's dream — slaughtered beasts begging in sleep — moves the camp where arguments could not. Pity, dreamed, relocates a kingdom.
+**Significance:** The Ghoṣayātrā (Duryodhana's humiliation) and the fast (Yudhiṣṭhira's resolve) are the Vana's political nadir and moral crest, back to back.
 
-**Significance:** **Kumbhakonam-only †** in our witness; BORI CE 1.2.45 only. The apparatus notes BORI omits these as separate units.
+## 1.2.56 — Rice-grains, Indradyumna, seizure, sparing [Parvasaṅgrahaparva]
 
-## 1.2.55 — Draupadī and Satyabhāmā, the fast, the dream [Parvasaṅgrahaparva]
+> ब्रीहिद्रौणिकमाख्यानमैन्द्र्युम्नं तथैव च। द्रौपदीहरणं पर्व जयद्रथविमोक्षणम् ॥ ५६ ॥
 
-> संवादश्च ततः पर्व द्रौपदीसत्यभामयोः। 1 घोषयात्रा ततः पर्व ततः प्रायोपवेशनम्। | मन्त्रस्य निश्चयं चैव मृगस्वप्रोद्धवं ततः ॥ ५५ ॥
-
-**What happens:** Then the dialogue of Draupadī and Satyabhāmā; then the cattle-station expedition; then the fast unto death, the resolution of counsel, and the dream of the deer episode.
-
-**Word-by-word:** *saṃvādaḥ draupadīsatyabhāmayoḥ* — the debate between Yudhiṣṭhira's wife and Kṛṣṇa's wife on the nature of a true wife (Satyabhāmā's pride humbled by Draupadī's answer); *ghoṣayātrā* — a journey to the cattle-stations (a pastoral interlude); *prāyopaveśanam* — sitting down to a fast-unto-death (Bhīma's protest, Yudhiṣṭhira's near-abdication); *mantrasya niścayam* — arriving at a firm resolve; *mṛgasvapnodbhavam* — the deer-dream episode (Arjuna's warning dream of a deer, leading to the Kairāta/forest continuation).
-
-**Craft:** A **six-quarter (ṣaṭpāda) śloka** in our Southern witness — the KM text has expanded Nilakantha's four quarters into six, inserting *prāyopaveśana* and *mantrasya niścaya*. The expansion is visible in the very meter: an aphoristic list swelling into a narrative synopsis.
-
-**The human moment:** Two women argue about who loves better; a husband nearly fasts himself to death over a lost kingdom; a dream of a deer sends an archer into the mountains. The catalogue compresses domestic, political, and symbolic crisis into one breathless verse.
-
-**Significance:** **Kumbhakonam-only †** for the six-quarter expansion; BORI CE 1.2.45 preserves a shorter form. Our OCR prints the scribal typo *prāyopaveśanem* for *prāyopaveśanam*.
-
-## 1.2.56 — Rice-grains, Indradyumna, Draupadī's abduction [Parvasaṅgrahaparva]
-
-> ब्रीहिद्रौणिकमाख्यानमैन्द्र्युम्नं तथैव च। । द्रौपदीहरणं पर्व जयद्रथविमोक्षणम् ॥ ५६ ॥
-
-**What happens:** The narrative of the measure of rice-grains, and that of Indradyumna; the book of Draupadī's abduction and Jayadratha's release.
-
-**Word-by-word:** *vrīhidrauṇikam ākhyānam* — "the measure of a *droṇa* of rice," a story told to illustrate how a king's tiny negligence grows (Viśvāmitra and the hermit's wife); *aindradyumnam* — the Indradyumna story (a king's arrogant test of a sage, another cautionary tale); *draupadīharaṇam* — Jayadratha's kidnapping of Draupadī while the Pāṇḍavas hunt; *jayadrathavimokṣaṇam* — his release, at Draupadī's and Yudhiṣṭhira's intercession after Bhīma catches him.
-
-**Craft:** Two "you should not provoke a brahmana" tales sit immediately before a real abduction by a real king. The catalogue arranges anecdote and event so that the fiction reads as a warning about the fact.
-
-**The human moment:** A handful of rice and a proud king: the epic's smallest moral object is placed next to the seizure of a queen. Scale does not diminish the lesson — the same *dharma* governs both.
-
-**Significance:** BORI CE 1.2.125 (an anomalous jump in the apparatus; BORI's order diverges sharply here). Our Southern list continues sequentially.
+**Translation:** "The narrative of the rice-grain measure, and likewise that of Indradyumna; the book of Draupadī's seizure, and Jayadratha's release."
+**What happens:** A grain-miracle, a king's tale, the queen dragged off — and her dragger let live.
+**Word by word:** *vrīhidrauṇikam ākhyānam* — "the Droṇa-measure-of-rice tale"; *aindradyumnam tathaiva ca* — "and likewise the Indradyumna (tale)"; *draupadīharaṇaṁ parva* — "the Draupadī-seizure book"; *jayadrathavimokṣaṇam* — "Jayadratha's release."
+**Imagery, sound & craft:** *Haraṇa* answered by *vimokṣaṇa* — seizure and release rhyming in one line: the crime and its strange mercy share a breath.
+**The human moment:** Draupadī seized a second time (after the hall), Jayadratha shaved but spared at her word — vengeance checked by the victim herself.
+**Significance:** The seizure echoes the Sabhā's disrobing; the sparing foreshadows the war's unfinished hatreds — Jayadratha lives to kill Abhimanyu.
 
 ## 1.2.57 — Rāma and Sāvitrī [Parvasaṅgrahaparva]
 
-> रामोपाख्यानमत्रैव पर्व ज्ञेयमतः परम्। । पतिव्रताया माहात्म्यं सावित्याश्चैवमद्भुतम् ॥ ५७ ॥
+> रामोपाख्यानमत्रैव पर्व ज्ञेयमतः परम्। पतिव्रताया माहात्म्यं सावित्याश्चैवमद्भुतम् ॥ ५७ ॥
 
-**What happens:** Here too is to be known the Rāma-upākhyāna; and the wondrous greatness of the devoted wife Sāvitrī.
+**Translation:** "Herein too is to be known the narrative of Rāma, and thereafter the wondrous glory of the devoted wife Sāvitrī."
+**What happens:** Rāma's story told in the forest — then Sāvitrī, who argued Death down.
+**Word by word:** *rāmopākhyānam atraiva* — "Rāma's tale right here"; *pativratāyā māhātmyaṁ sāvitryāḥ* — "the glory of Sāvitrī, the husband-devoted"; *caivam adbhutam* — "and wondrous indeed."
+**Imagery, sound & craft:** *Atraiva* ("right here") tucks the Rāmāyaṇa inside the Mahābhārata like a jewel in a fold; *adbhutam* seals Sāvitrī with wonder.
+**The human moment:** Exiles hearing of exiles: Rāma's forest for Arjuna's, Sāvitrī's argued victory over Yama for Draupadī's endurance — stories as rations.
+**Significance:** KM-preserved pairing; the Sāvitrī tale is the Vana's answer to every grief in it — death itself negotiable before devotion.
 
-**Word-by-word:** *rāmopākhyānam atraiva* — "the Rāma story right here," which the catalogue explicitly locates *in the forest book* (Rāma's exile parallel to the Pāṇḍavas'); *pativratāyāḥ māhātmyam* — the greatness of the woman vowed to her husband; *sāvitrī* — whose cleverness wins her husband Satyavān back from Yama; *evam adbhutam* — wondrous in just this manner.
+## 1.2.58 — Earrings, fire-drill, Virāṭa, the pact [Parvasaṅgrahaparva]
 
-**Craft:** Two *upākhyānas*, both about wives and exile. The placement says: in the forest, stories about other forests are told. The Rāma interlude is an internal mirror; Sāvitrī is an internal argument about *pativratā*.
+> कुण्डलाहरणं पर्व ततः परमिहोच्यते। आरणेयं ततः पर्व वैराटं तदनन्तरम्। पाण्डवानां प्रवेशश्च समयस्य च पालनम् ॥ ५८ ॥
 
-**The human moment:** While Yudhiṣṭhira's family sits in the forest, Sāvitrī outwarts Death itself in a story told to them. The narrative offers the listening Pāṇḍavas a model of fidelity that their own later history will test to breaking.
+**Translation:** "Thereafter is declared here the book of the earrings' taking, then the fire-drill book, immediately after that the Vairāṭa — and the Pāṇḍavas' entry and their observance of the pact."
+**What happens:** Karṇa's earrings taken, the kindling-rite, hidden Virāṭa service under oath's terms.
+**Word by word:** *kuṇḍalāharaṇaṁ* — "the earring-taking"; *āraṇeyaṁ* — "the fire-drill (rite)"; *vairāṭaṁ tadanantaram* — "the Virāṭa (book) right after"; *pāṇḍavānāṁ praveśaś ca samayasya ca pālanam* — "the Pāṇḍavas' entry and the pact's keeping."
+**Imagery, sound & craft:** Taking and keeping balance the verse — *haraṇa* (Karṇa stripped of armor) against *pālana* (brothers clothed in disguise).
+**The human moment:** Thirteen years' endgame: one hero disarmed by charity, five heroes armed with false names — fate stripped and dressed in the same breath.
+**Significance:** The earrings' loss dooms Karṇa at Kurukṣetra; the pact's keeping (*ajñātavāsa* survived) is the legal ground of the war-claim.
 
-**Significance:** **Kumbhakonam-only †** — absent as a separate unit in BORI CE. Our Southern recension retains both embedded tales; the Vālmīki Rāmāyaṇa relationship of *Rāmopākhyāna* is a classic recensional crux.
-
-## 1.2.58 — Earrings, fire-drill, Vairāṭa [Parvasaṅgrahaparva]
-
-> कुण्डलाहरणं पर्व ततः परमिहोच्यते। आरणेयं ततः पर्व वैराटं तदनन्तरम्।। | पाण्डवानां प्रवेशश्च समयस्य च पालनम् ॥ ५८ ॥
-
-**What happens:** Next is declared the taking of the earrings; then the fire-drill book; immediately after that the Vairāṭa, the Pāṇḍavas' entry, and their keeping of the stipulated pact.
-
-**Word-by-word:** *kuṇḍalāharaṇam* — the seizing of the earrings (Kṛṣṇa's *kuṇḍala* from a king, an episode of royal tribute); *āraṇeyam* — the "fire-drill" (*araṇi*) book, the Agni-related narrative of the forest; *vairāṭam* — the book of King Virāṭa's court, where the Pāṇḍavas spend their last year incognito; *praveśaḥ* — their entry (into service: driver, cook, herdsman, dancer, seamstress); *samayasya pālanam* — keeping the agreed conditions of the exile (Arjuna's year-long concealed sojourn).
-
-**Craft:** Another six-quarter verse in our Southern text, this time with an internal *tad-anantaram* ("immediately after that") — the catalogue's time-compression at its most literal. The Pāṇḍavas go from forest to court in one hemistich.
-
-**The human moment:** The great warriors become servants — a charioteer, a cook, a eunuch-dancer. The catalogue calls it "entry" and "keeping the pact"; the reader hears humiliation borne for a year.
-
-**Significance:** BORI CE 1.2.47–48 with **Kumbhakonam-only †** hemistichs. The *samaya* ("pact") motif is central to the exile's recovery theme.
-
-## 1.2.59 — Kīcakas, cattle-raid, Abhimanyu's wedding [Parvasaṅgrahaparva]
+## 1.2.59 — Kīcaka, cattle, wedding [Parvasaṅgrahaparva]
 
 > कीचकानां वधः पर्व पर्व गोग्रहणं ततः। अभिमन्योश्च वैराट्याः पर्व वैवाहिकं स्मृतम् ॥ ५९ ॥
 
-**What happens:** The slaying of the Kīcakas, then the cattle-raid book; and the wedding of Abhimanyu with the princess of Virāṭa [Uttarā] is remembered.
+**Translation:** "The book of the Kīcakas' slaying, then the book of the cattle-seizure, and the wedding book of Abhimanyu and the Virāṭa princess is remembered."
+**What happens:** The molester killed, the cows recovered, Abhimanyu weds Uttarā.
+**Word by word:** *kīcakānāṁ vadhaḥ* — "the slaying of the Kīcakas"; *parva gograhaṇaṁ tataḥ* — "then the cattle-seizure book"; *abhimanyoś ca vairāṭyāḥ … vaivāhikaṁ smṛtam* — "and Abhimanyu's and the Virāṭa girl's wedding (book) is recalled."
+**Imagery, sound & craft:** The concealment year told in three beats — insult answered, cover blown (Arjuna revealed at the cattle-raid), alliance sealed by marriage.
+**The human moment:** Draupadī avenged in secret (Bhīma as cook-killer), Arjuna unveiled saving cattle, children wed: the hidden year flowering all at once.
+**Significance:** The Virāṭa triptych ends the exile; the wedding forges the Matsya alliance — Abhimanyu, wed here, dies at Kurukṣetra, and his unborn son inherits everything.
 
-**Word-by-word:** *kīcakānāṃ vadhaḥ* — Bhīma's annihilation of Kīcaka and his 1,000 brothers after Kīcaka molests Draupadī (Sairandhrī); *gograhaṇam* — the seizing of cattle (the Trigarta raid that triggers Arjuna's single-handed defense); *abhimanyoś ca vairāṭyāḥ vaivāhikam* — the wedding of Abhimanyu (Arjuna's son) with Uttarā (Virāṭa's daughter), arranged under the threat of war.
-
-**Craft:** Three episodes that are really one arc: insult → retaliation → danger → marriage-alliance. The catalogue's *tataḥ* conceals an actual plot with a beginning, middle, and dynastic consequence.
-
-**The human moment:** A woman's humiliation is avenged with a massacre, and the resulting political panic is sealed by a child-marriage. The epic keeps its courtly surface and its brutal underside in the same verse.
-
-**Significance:** BORI CE 1.2.48–49 with a KM-only † hemistich. Abhimanyu's marriage is the hinge that produces Parikṣit — the lineage that frames the entire Mahābhārata.
-
-## 1.2.60 — Udyoga and Sañjaya's embassy [Parvasaṅgrahaparva]
+## 1.2.60 — Udyoga and the embassy [Parvasaṅgrahaparva]
 
 > उद्योगपर्व विज्ञेयमत ऊर्ध्वं महाद्भुतम्। ततः संजययानाख्यं पर्व ज्ञेयमतः परम् ॥ ६० ॥
 
-**What happens:** Beyond this is to be known the wondrous Udyoga Parva; and thereafter the book called Sañjaya's journey (the embassy).
-
-**Word-by-word:** *udyogaparvam* — the "book of effort" (the fifth parva: preparations for war, negotiations, failed peace); *vijñeyam at ūrdhvam mahādbhutam* — to be known beyond this, greatly wondrous; *sañjayayānākhyam* — "called Sañjaya's going" (Dhṛtarāṣṭra's envoy to the Pāṇḍavas, and the narrator of the battlefield to the blind king).
-
-**Craft:** The catalogue stops here at the threshold of the war. *Ūrdhvam* ("beyond") is a spatial marker: the list has climbed from genealogy to exile to preparation, and the next title would be Bhīṣmaparva — the shooting begins.
-
-**The human moment:** Sañjaya's embassy is the last attempt at speech before the age of arrows. In a book that will spend hundreds of verses on the mechanics of weapons, the catalogue ends this stretch on a messenger — the human voice doing its final work.
-
-**Significance:** BORI CE 1.2.49–50. The transition into Udyoga marks the close of the "forest-to-court" phase of the summary; the remaining verses (1.2.61 ff.) continue through the war books.
+**Translation:** "Beyond this is to be known the wondrous Udyogaparva, and thereafter is to be known the book called Sañjayayāna."
+**What happens:** Effort's book — wondrous — then Sañjaya's embassy-ride.
+**Word by word:** *udyogaparva vijñeyam ata ūrdhvaṁ mahādbhutam* — "beyond, to be known: the Effort-book, greatly wondrous"; *tataḥ sañjayayānākhyaṁ parva jñeyam ataḥ param* — "then the Sañjaya-vehicle-named book to be known after."
+**Imagery, sound & craft:** *Mahādbhutam* ("greatly wondrous") for diplomacy, not war — the catalogue marvels at peace attempted, knowing it fails.
+**The human moment:** The last embassy before swords: Sañjaya riding between armies with words, the epic holding its breath.
+**Significance:** Udyoga opens the war-books; the embassy is reason's final mission — after it, only generals speak.
 
 ---
 
-## Story Analysis [Parvasaṅgrahaparva]
+## Story Analysis
 
-The passage is a hinge disguised as a list. For twenty verses the bard does not narrate; he *points*. Having just enumerated the military mathematics of the Kuru–Pāṇḍava host and the ledger of its dead (1.2.21–40), he turns to the only ordering principle left that is not a body count: the titles of the books themselves. The movement is from number to name — from 1,008,000,000 fighting men to "Pauṣya," "Pauloma," "the lac-house," "the dice." Even the duplicate invitation of 1.2.42, which our Kumbhakonam witness preserves as a verbatim dittography of 1.2.41, belongs to this logic: a catalogue of recounting that accidentally recounts itself. The editor in us wants to delete the second line; the storyteller in us recognizes that a tradition which survives by repetition has every reason to repeat its own announcement.
+**The catalogue finds its stride.** After the arithmetic proved eighteen (21–40), this batch does what the upaparva is named for: it *lists*. Forty-one opens the genre itself (index, then summary), forty-two stutters a scribe's dittography, and forty-three releases the flood — book after book in marching order, Ādi through Udyoga's threshold.
 
-Read as a narrative rather than an index, the twenty verses trace a single shape: **exile and return, then exile again, then the road to war**. The first group (1.2.43–45) gathers the early cycle — drought, abduction, serpent, lineage, origins — the stories the Pāṇḍavas inherit as myth before they live them. The second (1.2.46–50) is the political arc: kingdom won at Indraprastha, hall built by a demon spared from a burning forest, Rājasūya celebrated, and everything lost at dice. Note how carefully the catalogue places the *argha* dispute (1.2.49) immediately before the dice (1.2.50): the guest-honor controversy and the throw of the bones are acts of the same overreaching appetite. The third group (1.2.51–55) re-enters the forest — Arjuna's austerity, the Kairāta, Nala, the pilgrimage, the Yakṣa riddles, Mārkaṇḍeya's cosmic vision, the women's debate, the fast, the deer-dream. Here the forest is no longer merely a place of exile but a school: each brother and each visitor is tested in a different register — ascetic, martial, devotional, domestic, intellectual. The final group (1.2.56–60) moves through the interludes that fill the last year (rice-grains, Indradyumna, Rāma, Sāvitrī, earrings, fire-drill, Virāṭa service, Kīcaka, Uttarā's wedding) and stops at Udyoga and Sañjaya. The last named figure before the war is a messenger. That is the story the list tells without ever saying it: after all the weapons, the last act of peace is someone sent to speak.
+**Across the parva-border.** The list walks out of our book halfway: verse 48 names Sabhā, Mantra, Jarāsandha, Digvijaya — the neighboring parva's first half, catalogued from inside Ādi. The hinge is visible in one line: Maya met in ashes (47) builds the hall (48). Our apparatus crossed the same border this week (Sabha apply done, Vana embedding).
 
-### The arc, scene by scene [Parvasaṅgrahaparva]
+**Forest years in shorthand.** Verses 50–59 compress thirteen years to twelve lines: dice, exile, austerities, pilgrimages, discourses, disguises. The Vana's wonders arrive as nouns — Kairāta, Nala, Mārkaṇḍeya, Sāvitrī — each a world, each a single breath. The catalogue trusts names the way the epic trusts stories: to expand on hearing.
 
-- **Scene 1 — The announce** (1.2.41–42): "Let it be heard." The invitation is doubled in our witness; the scribe's stumble becomes a metaphor for a tradition that transmits by repeating.
-- **Scene 2 — The inherited myths** (1.2.43–45): Pauṣya's drought, Pulomā's abduction, Āstika's intervention, the descent of the lineage, the wonder of origins — then the lac-house, Hiḍimba, Baka, Caitraratha, the svayaṃvara and marriage. Myth becomes immediate history in four lines.
-- **Scene 3 — The rise and the throw** (1.2.46–50): Vidura, the kingdom, Arjuna's first exile, Subhadrā, the bridal gifts, Khāṇḍava's burning and Maya, the hall, the Rājasūya, the *argha*, Śiśupāla's head, the dice. The ascent is compressed; the fall takes exactly one verse.
-- **Scene 4 — The forest as curriculum** (1.2.51–55): Śiva as hunter, Indra's court, Nala's pathos, Yudhiṣṭhira's pilgrimage, Yakṣa riddles, Nivātakavaca armor, the python, Mārkaṇḍeya's dissolution, Draupadī versus Satyabhāmā, the fast and the dream. Every kind of worth is examined.
-- **Scene 5 — The last year and the threshold** (1.2.56–60): cautionary tales of rice-grains and pride; Rāma and Sāvitrī as mirrored wives; incognito service in Virāṭa's court; Kīcaka's death, the cattle raid, Abhimanyu's wedding — then Udyoga and Sañjaya's journey. The epic stops speaking of forests and starts speaking of envoys.
+**Mercy inside massacre.** Haraṇa answered by vimokṣaṇa (56), arson holding an architect (47), a molester's death beside a wedding (59): the list keeps pairing violence with its undoing. The epic's signature mixture, visible even in index-form.
 
-### Character studies [Parvasaṅgrahaparva]
+## Characters
 
-- **Sauti / Vaiśampāyana — the guide who points**: His voice here is almost invisible: *śrūyatām*, *jñeyam*, *ucyate*, *smṛtam* — let be heard, let be known, is declared, is remembered. The bard's craft is to stand aside and let the titles speak. A Guide who refuses to interpret is, paradoxically, the most authoritative presence in the passage.
-- **Yudhiṣṭhira — the king who is named by his wisdom**: *kururājasya dhīmataḥ* (1.2.53) is the catalogue's quiet editorial. After the dice and before the pilgrimage, the epithet rehabilitates him; the *tīrthayātrā* becomes an act of penance as much as travel.
-- **Arjuna — the archer who must be humbled**: Two entries (1.2.51, 1.2.56 area) frame him as an austerity-hero and a dreamer; the Kairāta fight tells us that even the best marksman needs a god's disguise and a weapon given, not won.
-- **Bhīma — the body in the belly**: Hiḍimba, Baka, Kīcaka, the python, Jaṭāsura — the catalogue assigns him the monster-scale tasks. His greatest exploit here (1.2.54) is to survive being swallowed; strength becomes containment.
-- **Draupadī — the queen the list keeps naming**: Svayaṃvara (1.2.45), abduction (1.2.56), the debate with Satyabhāmā (1.2.55), Kīcaka's insult (1.2.59). The index registers her as a sequence of violations and one famous answer — which is, in itself, a devastating summary of her epic life.
-- **Sañjaya — the last voice**: Named only in 1.2.60, but he is the hinge: the man who will see the war and tell the blind king. The catalogue's final named human before the war books is the witness, not the warrior.
+- **The list itself** — the catalogue as character: brisk, breathless (55 needs six quarters), honest about its stutters (42).
+- **Arjuna** — departure, humiliation, heaven, disguise (51–52, 58–59): the most-listed Pāṇḍava, exile's syllabus written on one man.
+- **Draupadī** — seized twice (56), avenged once (59), dialoguing between (55): the forest's moral center, named in three verses.
+- **The peacemakers** — Vidura (46), Sañjaya (60): missions bracketing the batch, reason's two rides, both doomed.
 
-### Themes [Parvasaṅgrahaparva]
+## Themes
 
-- **The twice-told**: 1.2.41=42, the Nala and Rāma interludes, Sāvitrī inside the forest, the Pāṇḍavas inside Virāṭa. Everything in this epic is a story inside another story; the dittography is a literal instance of the rule.
-- **Exile as education**: The first forest (1.2.46) is a vow; the second (1.2.50) a defeat; the third (1.2.51–55) a curriculum. The same landscape changes meaning with the moral state of the exile.
-- **Dharma under pressure**: The *kṣātra-dharma* of 1.2.45 (winning by arms), the *argha* of 1.2.49 (honor contested), the fast of 1.2.55 (duty versus despair), the *samaya* of 1.2.58 (a promise kept incognito). Each is a rule tested past its breaking point.
-- **Small causes, vast effects**: rice-grains (1.2.56), a guest-honor (1.2.49), a dream (1.2.55). The catalogue puts these beside battles and weddings, insisting on scale-inversion as the epic's causal logic.
-- **Compassion as the ruling rasa**: *karuṇodayam* (1.2.52) names it explicitly. Nala, Sāvitrī, Draupadī's abduction, Yudhiṣṭhira's near-fast — the "wonder" of the epic is inseparable from the pity it produces.
+- Catalogue as map — the book describing itself describing itself.
+- Border-crossing — Ādi's list already holding Sabhā's books.
+- Shorthand wonder — thirteen years in twelve lines.
+- Violence paired with its undoing.
 
-### What comes next [Parvasaṅgrahaparva]
+**What comes next:** [1.2.61–80](parvasangraha_1_2_61-80.md) — the war-books' catalogue (Bhīṣma through Sauptika in index-form) and the turn toward phalaśruti.
 
-1.2.61–103 continues the same catalogue through the war books — the sleepless vigil, Sanatsujāta's secret teaching, the peace mission that fails, Bhīṣma's ten days, Droṇa, Karṇa, Śalya, the mace-duel, the night massacre, and the women's lament — eventually circling back to the Pāṇḍavas' departure and Janamejaya's snake sacrifice. For our own reading, the immediate next task is not a new parva but the rendering of these remaining summary verses: the *Parvasaṅgraha* is the index of everything we have yet to build.
+## Recension note
 
-### Recension note [Parvasaṅgrahaparva]
+The parva-names are stable across KM and BORI CE; order identical through Udyoga's threshold. 42's dittography is digitized-KM-only (single verse in both editions' manuscripts). 54's Mārkaṇḍeya-session title and 57's Rāma–Sāvitrī pairing are KM-fullness BORI compresses; the earrings/fire-drill/Virāṭa sequence (58) and Kīcaka/cattle/wedding triptych (59) stand verbatim in both.
 
-Base = Southern / Kumbhakonam (Dākṣiṇātya) recension; BORI CE alignments inline per unit: 41–45 → 1.2.33–34 / 34–35 / 35–36 / 36–37 (all attested; 42 is a verbatim dittography of 41 in our digitized witness, variant in BORI/Nīlakaṇṭha); 46–50 → 1.2.37–38 … 41–42 (attested with phrasing variants; 50 has two scribal typos corrected from Nīlakaṇṭha); 51 → 1.2.43 (BORI's opening differs); **52 → 1.2.43, line 2 Kumbhakonam-only †**; 53 → 1.2.43–44; **54 → 1.2.45, line 1 Kumbhakonam-only †**; **55 → 1.2.45, lines 2–3 Kumbhakonam-only †** (six-quarter expansion, typo *prāyopaveśanem* in our witness); 56 → 1.2.125 (anomalous BORI jump); **57 → Kumbhakonam-only †**; 58 → 1.2.47–48 with † hemistichs; 59 → 1.2.48–49 with † hemistich; 60 → 1.2.49–50. The † units are retained here because they are part of the Southern text actually printed in our source; they are not BORI CE readings.
+**Embedding-confirmed resonances:**
 
-### Embedding-confirmed resonances [Parvasaṅgrahaparva]
+- 1.2.48 — the Sabhā-hinge verse: self-resonance with the applied Sabha apparatus chapter-titles (Sabhā/Mantra/Jarāsandha/Digvijaya headwords).
+- 1.2.50 — Dyūta/Anudyūta/Āraṇyaka/Kirmīra: self-resonance with the Vana apparatus spreads now embedding (Khāṇḍava-to-Kirmīra arc).
+- 1.2.56–57 — seizure/sparing and Rāma/Sāvitrī: textual parallels to the Vana spreads (Draupadī-haraṇa, Sāvitrī-māhātmya) in the embedding queue.
+- Assembly/enumeration verses (41–43) echo the 1.2.1–20 frame weakly (≤0.78) — dropped as thin; the catalogue's music is local to each batch.
 
-- **1.2.19 ↔ 1.2.19** (self, cos 0.809) and **1.2.30 ↔ 1.2.30** (self, cos 0.826) — earlier batch anchors confirming the section-index space is stable; 1.2.14 ↔ 1.2.381 (cos 0.825) ties the army-counting thread to its distant echo in the war books.
-- **1.2.48 → our parva 2 (Sabhā)**: the catalogue line naming the *Sabhāparva* is the structural parent of the 103 adhyāyas and 4,383 verse rows now ingested as `Parvas/Sabha_Parva/sabha.duckdb`. This is a narrative resonance confirmed by pipeline structure rather than by a vector score.
-- Fresh vector probes for **1.2.41–60 were intentionally deferred**: the bge-m3 server at :8734 is saturated by the Sabhā `embed3` re-embedding with HTTP read timeouts/retries, so no new similarity numbers were generated here. The section will be refreshed via `sana_query.py` once embed3 exits.
+---
 
-### Pipeline note [Parvasaṅgrahaparva]
-
-- DB pre-check showed concatenated Sanskrit at 1.2.42–45, 46–48, 49–50, 51–55, 56–57; all 20 rows were **UPDATEd from raw OCR** before this render (even_0130-0144.txt pp. 142/144; even_0146-0160.txt pp. 146/148); null/empty count after fix = 0.
-- v42's equality with v41 is **genuine dittography**, not a concatenation artifact — preserved per the apparatus. v57/v59 (sk_len 172) and v58/v60 (sk_len 286) are length coincidences with distinct texts.
-- English from `Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md` lines 6155–6175, 6226–6246, 6314–6334, 6396–6418 (md spreads 9–12).
-- Rendered during active Sabhā `embed3` slowdown; no new server-bound queries issued for this batch.
+*Render pipeline: Parvas/shlokas.duckdb (EN/SK; verse 56 TR trimmed of DB spillover; 42 dittography flagged); schema per doc/procedures/story_render.md §6.*

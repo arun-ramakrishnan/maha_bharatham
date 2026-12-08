@@ -23,11 +23,13 @@
 
 > यदाऽश्रौषं वासुदेवे प्रयाते रथस्यैकामग्रतस्तिष्ठमानाम्। आर्तां पृथां सान्त्वितां केशवेन तदा नाशंसे विजयाय संजय ॥ २०१ ॥
 
-**What happens:** "When I heard that when Vāsudeva departed, Pṛthā [Kuntī], distressed, stood alone before the chariot, consoled by Keśava—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that when Vāsudeva departed, Pṛthā [Kuntī], distressed, stood alone before the chariot, consoled by Keśava—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *vāsudeve prayāte rathasyaikām agratas tiṣṭhamānām* (while Vāsudeva was departing, standing alone before the chariot) · *ārtāṃ pṛthāṃ sāntvitāṃ keśavena* (afflicted Pṛthā, consoled by Keśava) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that when Vāsudeva departed, Pṛthā, distressed, stood alone before the chariot, consoled by Keśava — then I did not hope for victory, Sañjaya.
 
-**Craft:** The mother's solitary grief is the human cost of the war; even the God consoles.
+**Word-by-word:** *vāsudeve prayāte rathasyaikām agratas tiṣṭhamānām* — "while Vāsudeva was departing, standing alone before the chariot"; *ārtāṃ pṛthāṃ sāntvitāṃ keśavena* — "afflicted Pṛthā, consoled by Keśava"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The mother's solitary grief is the human cost of the war; even the God consoles. The refrain hears a mother's tears at the threshold of the conflict as the war's first casualty report.
 
 **The human moment:** A mother's tears at the threshold of the conflict.
 
@@ -39,11 +41,13 @@
 
 > यदाऽश्रौषं मन्त्रिणं वासुदेवं तथा भीष्मं शान्तनवं च तेषाम्। भारद्वाजं चाशिषोऽनुब्रुवाणं तदा नाशंसे विजयाय संजय ॥ २०२ ॥
 
-**What happens:** "When I heard that Vāsudeva was their counselor, and Bhīṣma the son of Śāntanu, and Bhāradvāja [Droṇa] uttering blessings for them—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Vāsudeva was their counselor, and Bhīṣma the son of Śāntanu, and Bhāradvāja [Droṇa] uttering blessings for them—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *mantriṇam vāsudevaṃ tathā bhīṣmaṃ śāntanavaṃ ca teṣām* (Vāsudeva their minister, and Bhīṣma, Śāntanu's son) · *bhāradvājaṃ cāśiṣo 'nubruvāṇaṃ* (and Bhāradvāja reciting benedictions) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Vāsudeva was their counselor, and Bhīṣma son of Śāntanu, and Bhāradvāja uttering blessings for them — then I did not hope for victory, Sañjaya.
 
-**Craft:** The irony: the Kurus' own pillars bless their opponents.
+**Word-by-word:** *mantriṇam vāsudevaṃ tathā bhīṣmaṃ śāntanavaṃ ca teṣām* — "Vāsudeva their minister, and Bhīṣma, Śāntanu's son"; *bhāradvājaṃ cāśiṣo 'nubruvāṇaṃ* — "and Bhāradvāja reciting benedictions"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The irony: the Kurus' own pillars bless their opponents. The elders' hearts are with the side they must fight — Bhīṣma and Droṇa pronounce the benedictions that condemn their own army.
 
 **The human moment:** The elders' hearts are with the side they must fight.
 
@@ -55,11 +59,13 @@
 
 > यदा कर्णों भीष्ममुवाच वाक्यं नाहं योत्स्ये युध्यमाने त्वयीति। हित्वा सेनामपचक्राम चापि तदा नाशंसे विजयाय संजय ॥ २०३ ॥
 
-**What happens:** "When Karṇa spoke this speech to Bhīṣma, 'I shall not fight while you are fighting,' and, abandoning the army, withdrew—then I did not hope for victory, Sañjaya."
+**Translation:** "When Karṇa spoke this speech to Bhīṣma, 'I shall not fight while you are fighting,' and, abandoning the army, withdrew—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā karṇo bhīṣmam uvāca vākyaṃ nāhaṃ yotsye yudhyamāne tvayīti* (when Karṇa told Bhīṣma: I will not fight while you fight) · *hitvā senām apacakrāma cāpi* (and leaving the army he retired) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When Karṇa spoke this speech to Bhīṣma — "I shall not fight while you are fighting" — and, abandoning the army, withdrew — then I did not hope for victory, Sañjaya.
 
-**Craft:** The schism within the Kuru host — the two great warriors cannot share the field.
+**Word-by-word:** *yadā karṇo bhīṣmam uvāca vākyaṃ nāhaṃ yotsye yudhyamāne tvayīti* — "when Karṇa told Bhīṣma: I will not fight while you fight"; *hitvā senām apacakrāma cāpi* — "and leaving the army he retired"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The schism within the Kuru host — the two great warriors cannot share the field. Pride fractures the alliance before the battle even begins; the refrain hears the withdrawal as the army's first wound.
 
 **The human moment:** Pride fractures the alliance before the battle.
 
@@ -71,27 +77,30 @@
 
 > यदाऽश्रौषं वासुदेवार्जुनौ तौ तथा धनुर्गाण्डिवमप्रमेयम्। त्रीण्युग्रवीर्याणि समागतानि तदा नाशंसे विजयाय संजय ॥ २०४ ॥
 
-**What happens:** "When I heard that those two, Vāsudeva and Arjuna, along with the immeasurable bow Gāṇḍīva—three terrible powers—had come together—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that those two, Vāsudeva and Arjuna, along with the immeasurable bow Gāṇḍīva—three terrible powers—had come together—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *vāsudevārjunau tau tathā dhanur gāṇḍivam aprameyam* (Vāsudeva and Arjuna, and the boundless bow Gāṇḍīva) · *trīṇy ugra-vīryāṇi samāgatāni* (three fierce-vigored things united) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that those two, Vāsudeva and Arjuna, along with the immeasurable bow Gāṇḍīva — three terrible powers — had come together — then I did not hope for victory, Sañjaya.
 
-**Craft:** The arithmetic of doom: the God, the archer, the bow.
+**Word-by-word:** *vāsudevārjunau tau tathā dhanur gāṇḍivam aprameyam* — "Vāsudeva and Arjuna, and the boundless bow Gāṇḍīva"; *trīṇy ugra-vīryāṇi samāgatāni* — "three fierce-vigored things united"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The arithmetic of doom: the God, the archer, the bow — *trīṇy ugra-vīryāṇi*, three terrible powers, come together. Three forces united cannot be answered; the refrain counts them and despairs.
 
 **The human moment:** Three forces united cannot be answered.
 
 **Significance:** BORI CE 1.1.123.
 
 ---
-
 ## 1.1.205 — The cosmic form [Anukramaṇikāparva]
 
 > यदाऽश्रौषं कश्नलेनाभिपन्ने रथोपस्थे सीदमानेऽर्जुने वै। कृष्णं लोकान्दर्शयानं शरीरे तदा नाशंसे विजयाय संजय ॥ २०५ ॥
 
-**What happens:** "When I heard that when Arjuna, overcome by dejection, sank upon the chariot seat, Kṛṣṇa showed the worlds within his body—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that when Arjuna, overcome by dejection, sank upon the chariot seat, Kṛṣṇa showed the worlds within his body—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *kaśmalenābhipanne rathopasthe sīdamāne 'rjune vai* (Arjuna seized by fainting, drooping on the chariot-seat) · *kṛṣṇaṃ lokān darśayānaṃ śarīre* (Kṛṣṇa showing the worlds in his body) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that when Arjuna, overcome by dejection, sank upon the chariot-seat, Kṛṣṇa showed the worlds within his body — then I did not hope for victory, Sañjaya.
 
-**Craft:** The viśvarūpa — the vision that resolves the archer's grief.
+**Word-by-word:** *kaśmalenābhipanne rathopasthe sīdamāne 'rjune vai* — "Arjuna seized by fainting, drooping on the chariot-seat"; *kṛṣṇaṃ lokān darśayānaṃ śarīre* — "Kṛṣṇa showing the worlds in his body"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The viśvarūpa — the vision that resolves the archer's grief. The despairing warrior is shown the whole universe in the friend; the refrain hears the revelation as the end of all doubt on the other side.
 
 **The human moment:** The despairing warrior is shown the whole universe in the friend.
 
@@ -103,11 +112,13 @@
 
 > यदाऽश्रौषं भीष्ममित्रकर्शनं निन्नन्तमाजावयुतं रथानाम्। नैषां कशचिद्वध्यते ख्यातरूप- स्तदा नाशंसे विजयाय संजय ॥ २०६ ॥
 
-**What happens:** "When I heard that Bhīṣma, the tormentor of foes, slaying ten thousand chariot-warriors in battle, none of the renowned among them could be slain [by him]—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Bhīṣma, the tormentor of foes, slaying ten thousand chariot-warriors in battle, none of the renowned among them could be slain [by him]—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *bhīṣmam amitra-karśanam nighnantaṃ ājau ayutam rathānām* (Bhīṣma, the foe-tormentor, slaughtering ten thousand chariots in battle) · *naiṣāṃ kaścid vadhyate khyāta-rūpaḥ* (not one of them, renowned in form, was killable) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Bhīṣma, tormentor of foes, slaying ten thousand chariot-warriors in battle, none of the renowned among them could be slain by him — then I did not hope for victory, Sañjaya.
 
-**Craft:** The paradox: the grandsire slays ten thousand, yet the great names survive.
+**Word-by-word:** *bhīṣmam amitra-karśanam nighnantaṃ ājau ayutam rathānām* — "Bhīṣma, the foe-tormentor, slaughtering ten thousand chariots in battle"; *naiṣāṃ kaścid vadhyate khyāta-rūpaḥ* — "not one of them, renowned in form, was killable"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The paradox: the grandsire slays ten thousand, yet the great names survive. The slaughter's futility amid the immortals — even Bhīṣma's carnage cannot touch the ones who matter.
 
 **The human moment:** The slaughter's futility amid the immortals.
 
@@ -119,11 +130,13 @@
 
 > यदाऽश्रौषं चापगेयेन सङ्को स्वयं मृत्युं विहितं धार्मिकेण। तद्याकार्षुः पाण्डवेयाः प्रहृष्टा- स्तदा नाशंसे विजयाय संजय ॥ २०७ ॥
 
-**What happens:** "When I heard that by the son of the river [Bhīṣma], the righteous one, death was himself ordained in battle, and the Pāṇḍaveyas rejoiced—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that by the son of the river [Bhīṣma], the righteous one, death was himself ordained in battle, and the Pāṇḍaveyas rejoiced—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *āpageyena saṅkhye svayaṃ mṛtyuṃ vihitaṃ dhārmikeṇa* (by the dharmic Āpageya, death self-ordained in battle) · *tad yākārṣuḥ pāṇḍaveyāḥ prahṛṣṭāḥ* (at which the Pāṇḍaveyas were delighted) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that by the dharmic son of the river, death was himself ordained in battle, and the Pāṇḍaveyas rejoiced at it — then I did not hope for victory, Sañjaya.
 
-**Craft:** The grandsire hands the enemy his own death — the ultimate self-sacrifice.
+**Word-by-word:** *āpageyena saṅkhye svayaṃ mṛtyuṃ vihitaṃ dhārmikeṇa* — "by the dharmic Āpageya, death self-ordained in battle"; *tad yākārṣuḥ pāṇḍaveyāḥ prahṛṣṭāḥ* — "at which the Pāṇḍaveyas were delighted"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The grandsire hands the enemy his own death — the ultimate self-sacrifice. The enemy's joy at the revelation seals the tragedy; the refrain hears even generosity as defeat.
 
 **The human moment:** The enemy's joy at the revelation seals the tragedy.
 
@@ -135,27 +148,30 @@
 
 > यदाऽश्रौषं भीष्ममत्यन्तशूरं हतं पार्थेनाहवेष्वप्रधृष्यम्। शिखण्डिनं पुरतः स्थापयित्वा तदा नाशंसे विजयाय संजय ॥ २०८ ॥
 
-**What happens:** "When I heard that the supremely heroic Bhīṣma, unassailable in battles, was slain by Pārtha after placing Śikhaṇḍin in front—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the supremely heroic Bhīṣma, unassailable in battles, was slain by Pārtha after placing Śikhaṇḍin in front—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *bhīṣmam atyanta-śūraṃ hataṃ pārthenāhaveṣv apradhṛṣyam* (Bhīṣma, utterly heroic, unassailable in wars, slain by Pārtha) · *śikhaṇḍinaṃ purataḥ sthāpayitvā* (having placed Śikhaṇḍin before) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the supremely heroic Bhīṣma, unassailable in battles, was slain by Pārtha after placing Śikhaṇḍin in front — then I did not hope for victory, Sañjaya.
 
-**Craft:** The stratagem — the pāṇḍava weapon downturns the vow by Śikhaṇḍin's screen.
+**Word-by-word:** *bhīṣmam atyanta-śūraṃ hataṃ pārthenāhaveṣv apradhṛṣyam* — "Bhīṣma, utterly heroic, unassailable in wars, slain by Pārtha"; *śikhaṇḍinaṃ purataḥ sthāpayitvā* — "having placed Śikhaṇḍin before"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The stratagem — the Pāṇḍava weapon downturns the vow by Śikhaṇḍin's screen. The grandsire falls by the one convention he cannot answer; the refrain records the fall of the house's pillar.
 
 **The human moment:** The grandsire falls by the one convention he cannot answer.
 
 **Significance:** BORI CE 1.1.126.
 
 ---
-
 ## 1.1.209 — The bed of arrows [Anukramaṇikāparva]
 
 > यदाऽश्रौषं शरतल्पे शयानं वृद्धं वीरं सादितं चित्रपुङ्गैः। भीष्मं कृत्वा सोमकानल्पशेषां- स्तदा नाशांसे विजयाय संजय ॥ २०९ ॥
 
-**What happens:** "When I heard that the aged hero Bhīṣma, lying on a bed of arrows, made the Somakas few in remnant, pierced by well-shafted arrows—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the aged hero Bhīṣma, lying on a bed of arrows, made the Somakas few in remnant, pierced by well-shafted arrows—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *śara-talpe śayānaṃ vṛddhaṃ vīraṃ sāditaṃ citra-puṅgaiḥ* (on the arrow-couch lying, the aged hero brought low by painted shafts) · *bhīṣmaṃ kṛtvā somakān alpa-śeṣān* (Bhīṣma making the Somakas little-remaining) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the aged hero Bhīṣma, lying on a bed of arrows pierced by well-shafted arrows, had made the Somakas few in remnant — then I did not hope for victory, Sañjaya.
 
-**Craft:** The arrow-bed — the death-couch from which the grandsire remains a presence until the war's end.
+**Word-by-word:** *śara-talpe śayānaṃ vṛddhaṃ vīraṃ sāditaṃ citra-puṅgaiḥ* — "on the arrow-couch lying, the aged hero brought low by painted shafts"; *bhīṣmaṃ kṛtvā somakān alpa-śeṣān* — "Bhīṣma making the Somakas little-remaining"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The arrow-bed — the death-couch from which the grandsire remains a presence until the war's end. Even lying pierced, he makes the enemy few; the dying warrior still fights.
 
 **The human moment:** The dying warrior still fights.
 
@@ -167,11 +183,13 @@
 
 > यदाऽश्रौषं शान्ततवे शयाने पानीयार्थे चोदितेनार्जुनेन। भूमिं भित्त्वा तर्पितं तत्र भीष्मं तदा नाशंसे विजयाय संजय ॥ २१० ॥
 
-**What happens:** "When I heard that when Śāntanu's son lay there, urged by Arjuna for water, the earth was split and Bhīṣma there refreshed—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that when Śāntanu's son lay there, urged by Arjuna for water, the earth was split and Bhīṣma there refreshed—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *śāntanave śayāne pānīyārthe coditenārjunena* (when Śāntanu's son lay and was urged by Arjuna for water) · *bhūmiṃ bhitvā tarpitaṃ tatra bhīṣmaṃ* (the earth cleft and Bhīṣma refreshed) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that when Śāntanu's son lay there, urged for water by Arjuna, the earth was split and Bhīṣma there refreshed — then I did not hope for victory, Sañjaya.
 
-**Craft:** The single arrow summoning the water-vein — the act of devotion at the death-bed.
+**Word-by-word:** *śāntanave śayāne pānīyārthe coditenārjunena* — "when Śāntanu's son lay and was urged by Arjuna for water"; *bhūmiṃ bhitvā tarpitaṃ tatra bhīṣmaṃ* — "the earth cleft and Bhīṣma refreshed"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The single arrow summoning the water-vein — the act of devotion at the death-bed. The enemy serves the dying grandsire; devotion crosses the battle lines.
 
 **The human moment:** The enemy serves the dying grandsire.
 
@@ -183,11 +201,13 @@
 
 > यदाश्रौषं शुक्रसूर्यौं च युक्तौ कौन्तेयानामनुलोमौ जयाय। नित्यं चास्माञ्श्वापदा भीषयन्ति तदा नाशंसे विजयाय संजय ॥ २११ ॥
 
-**What happens:** "When I heard that Venus and the Sun, aligned, were favorable to the victory of Kuntī's sons, and beasts of prey ever terrify us—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Venus and the Sun, aligned, were favorable to the victory of Kuntī's sons, and beasts of prey ever terrify us—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *śukra-sūryau ca yuktau kaunteyānām anulomau jayāya* (Venus and Sun conjoined, propitious to the Kaunteyas' victory) · *nityaṃ cāsmāñ chvāpadā bhīṣayanti* (and wild beasts frighten us constantly) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Venus and the Sun, aligned, were favorable to the victory of Kuntī's sons, and the beasts of prey ever terrify us — then I did not hope for victory, Sañjaya.
 
-**Craft:** Cosmic and animal omens both turn against the Kurus.
+**Word-by-word:** *śukra-sūryau ca yuktau kaunteyānām anulomau jayāya* — "Venus and Sun conjoined, propitious to the Kaunteyas' victory"; *nityaṃ cāsmāñ chvāpadā bhīṣayanti* — "and wild beasts frighten us constantly"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** Cosmic and animal omens both turn against the Kurus: planets favorable above, beasts frightening below. The world itself seems to shift camps, and the refrain reads the sky as a verdict.
 
 **The human moment:** The world itself seems to shift camps.
 
@@ -199,27 +219,30 @@
 
 > यदा द्रोणो विविधानखमार्गा- न्निदर्शयन्समरे चित्रयोधी। न पाण्डवाञ्श्रेष्ठतरान्निहन्ति तदा नाशांसे विजयाय संजय ॥ २१२ ॥
 
-**What happens:** "When Droṇa, the variegated warrior, displaying various missile-paths in battle, does not slay the superior Pāṇḍavas—then I did not hope for victory, Sañjaya."
+**Translation:** "When Droṇa, the variegated warrior, displaying various missile-paths in battle, does not slay the superior Pāṇḍavas—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā droṇo vividhān astramārgān nidarśayan samare citra-yodhī* (when Droṇa, a citra-yodhī, demonstrating manifold weapon-courses in war) · *na pāṇḍavāñ chreṣṭhatarān nihanti* (does not kill the most excellent Pāṇḍavas) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When Droṇa, the variegated warrior, displaying various missile-paths in battle, does not slay the superior Pāṇḍavas — then I did not hope for victory, Sañjaya.
 
-**Craft:** The preceptor's restraint — he can, but he will not.
+**Word-by-word:** *yadā droṇo vividhān astramārgān nidarśayan samare citra-yodhī* — "when Droṇa, a citra-yodhī, demonstrating manifold weapon-courses in war"; *na pāṇḍavāñ chreṣṭhatarān nihanti* — "does not kill the most excellent Pāṇḍavas"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The preceptor's restraint — he can, but he will not. The teacher's refusal to strike the beloved pupils is entered in the refrain's ledger as another lost hope.
 
 **The human moment:** The teacher's refusal to strike the beloved pupils.
 
 **Significance:** BORI CE 1.1.130.
 
 ---
-
 ## 1.1.213 — The Saṃśaptakas [Anukramaṇikāparva]
 
 > यदाऽश्रौषं चास्मदीयान्महारथा- न्व्यवस्थितानर्जुनस्यान्तकाय। संशप्तकान्निहतानर्जुनेन तदा नाशांसे विजयाय संजय ॥ २१३ ॥
 
-**What happens:** "When I heard that our own great chariot-warriors, the Saṃśaptakas arrayed for Arjuna's destruction, were slain by Arjuna—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that our own great chariot-warriors, the Saṃśaptakas arrayed for Arjuna's destruction, were slain by Arjuna—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *cāsmadīyān mahārathān vyavasthitān arjunasyāntakāya* (our own mahārathas stationed for Arjuna's end) · *saṃśaptakān nihataān arjunena* (the Saṃśaptakas killed by Arjuna) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that our own great chariot-warriors, the Saṃśaptakas arrayed for Arjuna's destruction, were slain by Arjuna — then I did not hope for victory, Sañjaya.
 
-**Craft:** The oath-bound warriors and their annihilation; "Saṃśaptaka" itself means sworn.
+**Word-by-word:** *cāsmadīyān mahārathān vyavasthitān arjunasyāntakāya* — "our own mahārathas stationed for Arjuna's end"; *saṃśaptakān nihataān arjunena* — "the Saṃśaptakas killed by Arjuna"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The oath-bound warriors and their annihilation; "Saṃśaptaka" itself means sworn. Oaths meet oaths; the better archer keeps them best — and the refrain counts the sworn dead.
 
 **The human moment:** Oaths meet oaths; the better archer keeps them best.
 
@@ -231,11 +254,13 @@
 
 > यदाऽश्रौषं व्यूहमभेद्यमन्यै- भारद्वाजेनात्तशख्रेण गुप्तम्। भित्तवा सौभद्रं वीरमेकं प्रविष्टं तदा नाशंसे विजयाय संजय ॥ २१४ ॥
 
-**What happens:** "When I heard that the lone hero Saubhadra [Abhimanyu], having breached the array impenetrable to others, guarded by weapon-wielding Bhāradvāja, entered—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the lone hero Saubhadra [Abhimanyu], having breached the array impenetrable to others, guarded by weapon-wielding Bhāradvāja, entered—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *vyūham abhedyam anyaiḥ bhāradvājenātta-śastreṇa guptam* (the formation unbreakable by others, guarded by Bhāradvāja with raised weapons) · *bhitvā saubhadraṃ vīram ekam praviṣṭam* (breached by the single hero Saubhadra, entered) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the lone hero Saubhadra, having breached the array impenetrable to others and guarded by weapon-wielding Bhāradvāja, entered — then I did not hope for victory, Sañjaya.
 
-**Craft:** The boy's impossible breach — the heroism that will cost him his life.
+**Word-by-word:** *vyūham abhedyam anyaiḥ bhāradvājenātta-śastreṇa guptam* — "the formation unbreakable by others, guarded by Bhāradvāja with raised weapons"; *bhitvā saubhadraṃ vīram ekam praviṣṭam* — "breached by the single hero Saubhadra, entered"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The boy's impossible breach — heroism that will cost him his life. The youth proves his mettle in the jaws of the enemy; the refrain hears the entrance as doom, for both sides.
 
 **The human moment:** The youth proves his mettle in the jaws of the enemy.
 
@@ -247,11 +272,13 @@
 
 > यदाऽभिमन्युं परिवार्य बालं सर्वे हत्त्वा हृष्टरूपा बभूवुः। महारथाः पार्थमशक्नुवन्त- स्तदा नाशांसे विजयाय संजय ॥ २१५ ॥
 
-**What happens:** "When all our great chariot-warriors, unable to withstand Pārtha, surrounded the boy Abhimanyu, slew him, and became exultant—then I did not hope for victory, Sañjaya."
+**Translation:** "When all our great chariot-warriors, unable to withstand Pārtha, surrounded the boy Abhimanyu, slew him, and became exultant—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yadā 'bhimanyuṃ parivārya bālaṃ sarve hatvā hṛṣṭa-rūpā babhūvuḥ* (when all, surrounding the boy Abhimanyu, having killed him, were delighted) · *mahārathāḥ pārtham aśaknuvantaḥ* (the mahārathas who could not [withstand] Pārtha) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When all our great chariot-warriors, unable to withstand Pārtha, surrounded the boy Abhimanyu, slew him, and became exultant — then I did not hope for victory, Sañjaya.
 
-**Craft:** The bitterest verse: the child slain by those who could not face the father.
+**Word-by-word:** *yadā 'bhimanyuṃ parivārya bālaṃ sarve hatvā hṛṣṭa-rūpā babhūvuḥ* — "when all, surrounding the boy Abhimanyu, having killed him, were delighted"; *mahārathāḥ pārtham aśaknuvantaḥ* — "the mahārathas who could not [withstand] Pārtha"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The bitterest verse: the child slain by those who could not face the father. A boy's death at the hands of many is no victory — the refrain hears exultation as self-indictment.
 
 **The human moment:** A boy's death at the hands of many is no victory.
 
@@ -263,27 +290,30 @@
 
 > यदाऽश्रौषमभिमन्युं निहत्य हर्षान्मूढान्क्रोशतो धार्तराष्ट्रान्। क्रोधादुक्तं सैन्धवे चार्जुनेन तदा नाशंसे विजयाय संजय ॥ २१६ ॥
 
-**What happens:** "When I heard that after slaying Abhimanyu, the deluded sons of Dhṛtarāṣṭra shouted in exultation, and Arjuna spoke in wrath to Saindhava—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that after slaying Abhimanyu, the deluded sons of Dhṛtarāṣṭra shouted in exultation, and Arjuna spoke in wrath to Saindhava—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *abhimanyuṃ nihitya harṣān mūḍhān krośato dhārtarāṣṭrān* (having killed Abhimanyu, the foolish Dhārtarāṣṭras shouting from elation) · *krodhād uktaṃ saindhave cārjunena* (and spoken by Arjuna in rage to Saindhava) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that after slaying Abhimanyu the deluded sons of Dhṛtarāṣṭra shouted in exultation, and Arjuna spoke in wrath against Saindhava — then I did not hope for victory, Sañjaya.
 
-**Craft:** The juxtaposition: the shout and the vow.
+**Word-by-word:** *abhimanyuṃ nihitya harṣān mūḍhān krośato dhārtarāṣṭrān* — "having killed Abhimanyu, the foolish Dhārtarāṣṭras shouting from elation"; *krodhād uktaṃ saindhave cārjunena* — "and spoken by Arjuna in rage to Saindhava"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The juxtaposition: the shout and the vow. Exultation calls down the avenger; the refrain hears the shouting as the sound of a death sentence being pronounced on the shouters.
 
 **The human moment:** Exultation calls down the avenger.
 
 **Significance:** BORI CE 1.1.134.
 
 ---
-
 ## 1.1.217 — The Saindhava's end [Anukramaṇikāparva]
 
 > यदाऽश्रौषं सैन्धवार्थे प्रतिज्ञां प्रतिज्ञातां तद्धधायार्जुनेन। सत्यां तीर्णां शत्रुमध्ये च तेन तदा नाशांसे विजयाय संजय ॥ २१७ ॥
 
-**What happens:** "When I heard that for Saindhava's sake the vow sworn by Arjuna was fulfilled, crossed in the midst of enemies—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that for Saindhava's sake the vow sworn by Arjuna was fulfilled, crossed in the midst of enemies—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *saindhavārthe pratijñāṃ pratijñātāṃ dṛḍhām arjunena* (the vow sworn firm by Arjuna for Saindhava) · *satyāṃ tīrṇāṃ śatru-madhye ca tena* (true, crossed among enemies, by him) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the vow sworn by Arjuna for Saindhava's sake was fulfilled, true, crossed in the midst of enemies by him — then I did not hope for victory, Sañjaya.
 
-**Craft:** *tīrṇāṃ* — crossed — the vow as a river traversed.
+**Word-by-word:** *saindhavārthe pratijñāṃ pratijñātāṃ dṛḍhām arjunena* — "the vow sworn firm by Arjuna for Saindhava"; *satyāṃ tīrṇāṃ śatru-madhye ca tena* — "true, crossed among enemies, by him"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Tīrṇāṃ* — crossed — the vow as a river traversed. The vow fulfilled in the enemy's very midst: the refrain hears the crossing as proof that no array can hold the avenger.
 
 **The human moment:** The vow fulfilled in the enemy's very midst.
 
@@ -295,11 +325,13 @@
 
 > यदाऽश्रौषं श्रान्तहये धनंजये मुक्त्वा हयान्पाययित्वोपवृत्तान्। पुनर्युक्त्वा वासुदेवं प्रयातं तदा नाशांसे विजयाय संजय ॥ २१८ ॥
 
-**What happens:** "When I heard that when Dhanañjaya's horses were weary, [Vāsudeva] unharnessed the horses, watered them, and, reharnessing, departed—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that when Dhanañjaya's horses were weary, [Vāsudeva] unharnessed the horses, watered them, and, reharnessing, departed—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *śrānta-haye dhanañjaye muktvā hayān pāyayitvopavṛttān* (in Dhanañjaya's weary-horsed [chariot], releasing the horses, watering them, returning) · *punar yuktvā vāsudevaṃ prayātaṃ* (re-yoking, Vāsudeva advanced) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that when Dhanañjaya's horses were weary, he unharnessed the horses, watered them, returned, and re-yoked, and Vāsudeva departed — then I did not hope for victory, Sañjaya.
 
-**Craft:** The Lord serves as charioteer's charioteer — the humble divine labor.
+**Word-by-word:** *śrānta-haye dhanañjaye muktvā hayān pāyayitvopavṛttān* — "in Dhanañjaya's weary-horsed [chariot], releasing the horses, watering them, returning"; *punar yuktvā vāsudevaṃ prayātaṃ* — "re-yoking, Vāsudeva advanced"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The Lord serves as charioteer's charioteer — the humble divine labor. Even God tends the animals of the war; the refrain hears the watering as the cosmic order of service.
 
 **The human moment:** Even God tends the animals of the war.
 
@@ -311,11 +343,13 @@
 
 > यदाऽश्रौषं वाहनेष्वक्षमेषु रथोपस्थे तिष्ठता पाण्डवेन। सर्वान्योधान्वारितानर्जुनेन तदा नाशंसे विजयाय संजय ॥ २१९ ॥
 
-**What happens:** "When I heard that with the steeds unfit, the Pāṇḍava Arjuna, standing on the chariot seat, warded off all the warriors—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that with the steeds unfit, the Pāṇḍava Arjuna, standing on the chariot seat, warded off all the warriors—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *vāhaneṣv akṣameṣu rathopasthe tiṣṭhatā pāṇḍavena* (by the Pāṇḍava standing on the chariot-seat while the steeds were incapable) · *sarvān yodhān vāritān arjunena* (all warriors checked by Arjuna) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that with the steeds unfit, the Pāṇḍava, standing on the chariot-seat, warded off all the warriors — then I did not hope for victory, Sañjaya.
 
-**Craft:** The stationary chariot as a fortress.
+**Word-by-word:** *vāhaneṣv akṣameṣu rathopasthe tiṣṭhatā pāṇḍavena* — "by the Pāṇḍava standing on the chariot-seat while the steeds were incapable"; *sarvān yodhān vāritān arjunena* — "all warriors checked by Arjuna"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The stationary chariot as a fortress: footless, one man holds the field. With horses spent and the seat become a rampart, Arjuna alone checks the host.
 
 **The human moment:** Footless, one man holds the field.
 
@@ -327,11 +361,13 @@
 
 > यदाऽश्रीषं नागबलैः सुदुःसहं द्रोणानीकं युयुधानं प्रमथ्य। यातं वारष्णेयं यत्र तौ कृष्णपार्थौ तदा नाशंसे विजयाय संजय ॥ २२० ॥
 
-**What happens:** "When I heard that Yuyudhāna [Sātyaki], scion of the Vṛṣṇis, having shattered Droṇa's elephant-strong host so hard to endure, went where Kṛṣṇa and Pārtha were—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Yuyudhāna [Sātyaki], scion of the Vṛṣṇis, having shattered Droṇa's elephant-strong host so hard to endure, went where Kṛṣṇa and Pārtha were—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *nāga-balaiḥ suduḥsahaṃ droṇānīkaṃ yuyudhānaṃ pramathya* (Yuyudhāna crushing Droṇa's array, terrible with elephant-forces) · *yātaṃ vārṣṇeyaṃ yatra tau kṛṣṇapārthau* (the Vārṣṇeya gone where Kṛṣṇa and Pārtha were) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Yuyudhāna, scion of the Vṛṣṇis, having shattered Droṇa's elephant-strong host, so hard to endure, went where Kṛṣṇa and Pārtha were — then I did not hope for victory, Sañjaya.
 
-**Craft:** The lone path through the elephant-host to the divine pair.
+**Word-by-word:** *nāga-balaiḥ suduḥsahaṃ droṇānīkaṃ yuyudhānaṃ pramathya* — "Yuyudhāna crushing Droṇa's array, terrible with elephant-forces"; *yātaṃ vārṣṇeyaṃ yatra tau kṛṣṇapārthau* — "the Vārṣṇeya gone where Kṛṣṇa and Pārtha were"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The lone path through the elephant-host to the divine pair: the devotee cleaves to the two. The refrain hears even the journey to safety as another proof of the pair's gravity.
 
 **The human moment:** The devotee cleaves to the two.
 

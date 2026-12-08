@@ -25,495 +25,428 @@
 
 ## 1.1.281 — The power of study [Anukramaṇikāparva]
 
-### What happens
-"It is recounted in the world within ancient lore by learned men, the foremost sage-poets; the study of the Bhārata — even of a single quarter-verse (pāda) — purifies the faithful of all sins without remainder."
+> विद्धद्धिः कथ्यते लोके पुराणे कविसत्तमैः। भारताध्ययनं पुण्यमपि पादमधीयतः। श्रद्दधानस्य पूयन्ते सर्वपापान्यशेषतः ॥ २८१ ॥
 
-### Word-by-word
-- *purāṇe kavi-sattamaiḥ* — "in ancient lore by the most excellent poet-seers";
-- *bhāratādhyayanaṃ puṇyam api pādam adhīyataḥ* — "the study of the Bhārata — even of a pāda";
-- *śraddadhānasya pūyante sarvapāpāny aśeṣataḥ* — "of the faithful, all sins are purified without remainder".
+**Translation:** "It is recounted in the world within ancient lore by learned men, the foremost sage-poets; the study of the Bhārata — even of a single quarter-verse (pāda) — purifies the faithful of all sins without remainder."
 
-### Craft
-The claim escalates: not the whole epic, not a verse — a *quarter-verse*.
+**What happens:** It is recounted in the world within ancient lore by learned men, the foremost sage-poets; the study of the Bhārata — even of a single quarter-verse — purifies the faithful of all sins without remainder.
 
-### The human moment
-The promise is to the ordinary reader: you need not be a scholar; a pāda with faith suffices.
+**Word-by-word:** *purāṇe kavi-sattamaiḥ* — "in ancient lore by the most excellent poet-seers"; *bhāratādhyayanaṃ puṇyam api pādam adhīyataḥ* — "the study of the Bhārata — even of a pāda"; *śraddadhānasya pūyante sarvapāpāny aśeṣataḥ* — "of the faithful, all sins are purified without remainder".
 
-### Significance
-BORI CE 1.1.191 opens with KM 280 (omitting 281); Chitrashala Nilakantha retains 281. The 281a hemistich is KM-only †.
+**Imagery, sound & craft:** The claim escalates: not the whole epic, not a verse — a *quarter-verse*. The smallest unit of the text is made the bearer of the largest promise; textual minimalism becomes theological maximalism.
+
+**The human moment:** The promise is to the ordinary reader: you need not be a scholar; a pāda with faith suffices.
+
+**Significance:** BORI CE 1.1.191 opens with KM 280 (omitting 281); Chitrashala Nilakantha retains 281. The 281a hemistich is KM-only †.
 
 ---
 
 ## 1.1.282 — Gods and seers celebrated [Anukramaṇikāparva]
 
-### What happens
-"Herein are celebrated the gods, the divine seers, and the spotless Brahmarṣis, all of auspicious deeds, and likewise the Yakṣas and great serpents."
+> देवा देवर्षयो ह्यत्र तथा ब्रह्मर्षयोऽमलाः। कीर्त्यन्ते शुभकर्माणस्तथा यक्षा महोरगाः ॥ २८२ ॥
 
-### Word-by-word
-- *devarṣayaḥ* — "divine seers";
-- *brahmarṣayo 'malāḥ* — "spotless Brahman-seers";
-- *śubhakarmāṇaḥ* — "of auspicious deeds";
-- *yakṣā mahoragāḥ* — "Yakṣas and great serpents".
+**Translation:** "Herein are celebrated the gods, the divine seers, and the spotless Brahmarṣis, all of auspicious deeds, and likewise the Yakṣas and great serpents."
 
-### Craft
-The celebration is a *kīrtana* — a praising — not a mere mention; the cosmos itself is invited into the text.
+**What happens:** Herein are celebrated the gods, the divine seers, and the spotless Brahmarṣis, all of auspicious deeds, and likewise the Yakṣas and great serpents.
 
-### The human moment
-The chapter's power is that it praises the whole order of beings.
+**Word-by-word:** *devarṣayaḥ* — "divine seers"; *brahmarṣayo 'malāḥ* — "spotless Brahman-seers"; *śubhakarmāṇaḥ* — "of auspicious deeds"; *yakṣā mahoragāḥ* — "Yakṣas and great serpents".
 
-### Significance
-BORI CE 1.1.192: *śubhakarmāṇaḥ* (KM's *śumakarmāṇaḥ* is a scribal typo).
+**Imagery, sound & craft:** The celebration is a *kīrtana* — a praising — not a mere mention; the cosmos itself is invited into the text. Gods, seers, Yakṣas, serpents: the enumeration maps the whole vertical order of beings into one chapter.
+
+**The human moment:** The chapter's power is that it praises the whole order of beings.
+
+**Significance:** BORI CE 1.1.192: *śubhakarmāṇaḥ* (KM's *śumakarmāṇaḥ* is a scribal typo).
 
 ---
 
 ## 1.1.283 — The eternal Blessed Lord [Anukramaṇikāparva]
 
-### What happens
-"And herein is celebrated the eternal Blessed Lord Vāsudeva; for He is truth and ambrosia, purity, and indeed merit."
+> भगवान्वासुदेवश्च कीर्त्यतऽत्र सनातनः। स हि सत्यमृतं चैव पवित्रं पुण्यमेव च ॥ २८३ ॥
 
-### Word-by-word
-- *bhagavān vāsudevaś ca kīrtyate 'tra sanātanaḥ* — "the eternal Blessed Lord Vāsudeva is celebrated here";
-- *satya-amṛtaṃ* — "truth and ambrosia";
-- *pavitraṃ puṇyam eva ca* — "purity and indeed merit".
+**Translation:** "And herein is celebrated the eternal Blessed Lord Vāsudeva; for He is truth and ambrosia, purity, and indeed merit."
 
-### Craft
-Vāsudeva is identified with the abstract goods: truth, nectar, purity, merit — He is not praised *for* these; He *is* them.
+**What happens:** And herein is celebrated the eternal Blessed Lord Vāsudeva; for He is truth and ambrosia, purity, and indeed merit.
 
-### The human moment
-The chapter reveals what it truly celebrates beneath the names: a single eternal substance.
+**Word-by-word:** *bhagavān vāsudevaś ca kīrtyate 'tra sanātanaḥ* — "the eternal Blessed Lord Vāsudeva is celebrated here"; *satya-amṛtaṃ* — "truth and ambrosia"; *pavitraṃ puṇyam eva ca* — "purity and indeed merit".
 
-### Significance
-Attested BORI CE 1.1.193.
+**Imagery, sound & craft:** Vāsudeva is identified with the abstract goods: truth, nectar, purity, merit — He is not praised *for* these; He *is* them. Predication collapses into identity; the god is not good, goodness is him.
+
+**The human moment:** The chapter reveals what it truly celebrates beneath the names: a single eternal substance.
+
+**Significance:** Attested BORI CE 1.1.193.
 
 ---
 
 ## 1.1.284 — The everlasting Supreme Brahman [Anukramaṇikāparva]
 
-### What happens
-"He is the everlasting Supreme Brahman, the steadfast eternal Light; whose divine deeds the wise proclaim."
+> शाश्वतं ब्रह्म परमं ध्रुवं ज्योतिः सनातनम्। यस्य दिव्यानि कर्माणि कथयन्ति मनीषिणः ॥ २८४ ॥
 
-### Word-by-word
-- *śāśvataṃ brahma paramam* — "everlasting supreme Brahman";
-- *dhruvaṃ jyotiḥ sanātanam* — "steadfast eternal Light";
-- *yasy divyāni karmāṇi kathayanti manīṣiṇaḥ* — "whose divine deeds the wise tell".
+**Translation:** "He is the everlasting Supreme Brahman, the steadfast eternal Light; whose divine deeds the wise proclaim."
 
-### Craft
-The verse moves from abstract nouns to a relative clause — the deeds are secondary to the being.
+**What happens:** He is the everlasting Supreme Brahman, the steadfast eternal Light; whose divine deeds the wise proclaim.
 
-### The human moment
-The praise of the "deeds" is itself a concession to narrative; the being exceeds all telling.
+**Word-by-word:** *śāśvataṃ brahma paramam* — "everlasting supreme Brahman"; *dhruvaṃ jyotiḥ sanātanam* — "steadfast eternal Light"; *yasy divyāni karmāṇi kathayanti manīṣiṇaḥ* — "whose divine deeds the wise tell".
 
-### Significance
-BORI CE 1.1.194 reads *kathayanti manīṣiṇaḥ* (7-syllable in KM is a defect).
+**Imagery, sound & craft:** The verse moves from abstract nouns to a relative clause — the deeds are secondary to the being. From identity statements to reported deeds: theology grammatically demotes narrative.
+
+**The human moment:** The praise of the "deeds" is itself a concession to narrative; the being exceeds all telling.
+
+**Significance:** BORI CE 1.1.194 reads *kathayanti manīṣiṇaḥ* (7-syllable in KM is a defect).
 
 ---
-
 ## 1.1.285 — From whom proceeds the universe [Anukramaṇikāparva]
 
-### What happens
-"From whom proceeds the entire universe — non-existent, existent, and both-existent-and-non-existent; from Him [comes] the lineage, the activity, birth, death, and rebirth."
+> असत्सत्सदसचैव यस्माद्धिश्चं प्रवर्तते। सन्ततिश्च प्रवृत्तिश्च जन्ममृत्युपुनर्भवाः ॥ २८५ ॥
 
-### Word-by-word
-- *asat sat sadac caiva* — "non-existent, existent, and both";
-- *yasmād viśvaṃ pravartate* — "from whom the universe proceeds";
-- *santatiś ca pravṛttiś ca janma-mṛtyu-punar-bhavāḥ* — "lineage, activity, birth, death, rebirth".
+**Translation:** "From whom proceeds the entire universe — non-existent, existent, and both-existent-and-non-existent; from Him [comes] the lineage, the activity, birth, death, and rebirth."
 
-### Craft
-The three-fold ontology (non-existent / existent / both) is the Upaniṣadic schema of the world.
+**What happens:** From whom proceeds the entire universe — non-existent, existent, and both-existent-and-non-existent; from Him comes the lineage, the activity, birth, death, and rebirth.
 
-### The human moment
-The whole cycle of saṃsāra — birth, death, rebirth — is traced to one source.
+**Word-by-word:** *asat sat sadac caiva* — "non-existent, existent, and both"; *yasmād viśvaṃ pravartate* — "from whom the universe proceeds"; *santatiś ca pravṛttiś ca janma-mṛtyu-punar-bhavāḥ* — "lineage, activity, birth, death, rebirth".
 
-### Significance
-BORI CE 1.1.195: *yasmāddevāt* for KM's *yasmād viśvam*, and uncompounded *janma mṛtyuḥ punarbhavaḥ*.
+**Imagery, sound & craft:** The three-fold ontology (non-existent / existent / both) is the Upaniṣadic schema of the world. Every ontological box in the system is sourced to one origin — categorial completeness as devotion.
+
+**The human moment:** The whole cycle of saṃsāra — birth, death, rebirth — is traced to one source.
+
+**Significance:** BORI CE 1.1.195: *yasmāddevāt* for KM's *yasmād viśvam*, and uncompounded *janma mṛtyuḥ punarbhavaḥ*.
 
 ---
 
 ## 1.1.286 — The embodied self [Anukramaṇikāparva]
 
-### What happens
-"Both the embodied self constituted of the five elements and their qualities that is heard of herein, and what is beyond the Unmanifest — that alone is sung as He."
+> अध्यात्मं श्रूयते यत्र पञ्चभूतगुणात्मकम्। अव्यक्तादि परं यद्च स एव परिगीयते ॥ २८६ ॥
 
-### Word-by-word
-- *adhyātmam* — "the embodied/self-related";
-- *pañcabhūta-guṇātmakam* — "consisting of the five elements and their qualities";
-- *avyaktād ut param* — "higher than the Unmanifest";
-- *sa eva parigīyate* — "that alone is sung".
+**Translation:** "Both the embodied self constituted of the five elements and their qualities that is heard of herein, and what is beyond the Unmanifest — that alone is sung as He."
 
-### Craft
-The grammar splits the world into lower (five elements) and higher (beyond *avyakta*); both are one song.
+**What happens:** Both the embodied self constituted of the five elements and their qualities that is heard of herein, and what is beyond the Unmanifest — that alone is sung as He.
 
-### The human moment
-Even the inmost embodied self is not separate from the Lord — identity, not address.
+**Word-by-word:** *adhyātmam* — "the embodied/self-related"; *pañcabhūta-guṇātmakam* — "consisting of the five elements and their qualities"; *avyaktād ut param* — "higher than the Unmanifest"; *sa eva parigīyate* — "that alone is sung".
 
-### Significance
-BORI CE 1.1.196 reads *śrūyate 'tra* for KM's *śrūyate yatra*.
+**Imagery, sound & craft:** The grammar splits the world into lower (five elements) and higher (beyond *avyakta*); both are one song. *Parigīyate* — sung all around — makes praise itself the encompassing act: what is sung into one voice is already one.
+
+**The human moment:** Even the inmost embodied self is not separate from the Lord — identity, not address.
+
+**Significance:** BORI CE 1.1.196 reads *śrūyate 'tra* for KM's *śrūyate yatra*.
 
 ---
 
 ## 1.1.287 — Whom the liberated contemplate [Anukramaṇikāparva]
 
-### What happens
-"Whom the liberated ones, ever endowed with the power of contemplative yoga, contemplate — like the image in a mirror, do they see Him standing in their own self."
+> यं ध्यायन्ति सदा मुक्ता ध्यानयोगबलान्विताः। प्रतिबिम्बमिवादशें पस्यन्त्यात्मन्यवस्थितम् ॥ २८७ ॥
 
-### Word-by-word
-- *dhyāna-yoga-balānvitāḥ* — "endowed with the strength of contemplation-yoga";
-- *pratibimbam ivādarśe* — "like a reflection in a mirror";
-- *paśyanty ātmany avasthitam* — "they see Him as dwelling in the self".
+**Translation:** "Whom the liberated ones, ever endowed with the power of contemplative yoga, contemplate — like the image in a mirror, do they see Him standing in their own self."
 
-### Craft
-The mirror-image simile is the classic *darśana* figure: the Lord is not *in* the self as object, but as reflection in the eye that sees.
+**What happens:** Whom the liberated ones, ever endowed with the power of contemplative yoga, contemplate — like the image in a mirror, do they see Him standing in their own self.
 
-### The human moment
-Seeing Him "in the self" is seeing oneself as He — the mirror is the mind made still.
+**Word-by-word:** *dhyāna-yoga-balānvitāḥ* — "endowed with the strength of contemplation-yoga"; *pratibimbam ivādarśe* — "like a reflection in a mirror"; *paśyanty ātmany avasthitam* — "they see Him as dwelling in the self".
 
-### Significance
-BORI CE 1.1.197: *yattad yativarā muktāḥ* ("which foremost ascetics, the liberated").
+**Imagery, sound & craft:** The mirror-image simile is the classic *darśana* figure: the Lord is not *in* the self as object, but as reflection in the eye that sees. A reflection is visible only because the mirror is still; stillness, not effort, is the condition of the vision.
+
+**The human moment:** Seeing Him "in the self" is seeing oneself as He — the mirror is the mind made still.
+
+**Significance:** BORI CE 1.1.197: *yattad yativarā muktāḥ* ("which foremost ascetics, the liberated").
 
 ---
 
 ## 1.1.288 — Faith, discipline, attendance [Anukramaṇikāparva]
 
-### What happens
-"A man who, full of faith, ever disciplined, and ever devoted to dharma, attends to this chapter — is freed from sin."
+> श्रद्दधानः सदा युक्तः सदा धर्मपरायणः। आसेवन्निममध्यायं नरः पापात्प्रमुच्यते ॥ २८८ ॥
 
-### Word-by-word
-- *śraddadhānaḥ sadā yuktaḥ* — "faithful, ever disciplined";
-- *sadā dharma-parāyaṇaḥ* — "ever devoted to dharma";
-- *āsevan n imam adhyāyam* — "attending to this chapter";
-- *naraḥ pāpāt pramucyate* — "the man is freed from sin".
+**Translation:** "A man who, full of faith, ever disciplined, and ever devoted to dharma, attends to this chapter — is freed from sin."
 
-### Craft
-Three qualifications — faith, discipline, dharma-attachment — then the single promise.
+**What happens:** A man who, full of faith, ever disciplined, and ever devoted to dharma, attends to this chapter — is freed from sin.
 
-### The human moment
-The promise is conditional but universal: any *naraḥ* (man) who attends is freed.
+**Word-by-word:** *śraddadhānaḥ sadā yuktaḥ* — "faithful, ever disciplined"; *sadā dharma-parāyaṇaḥ* — "ever devoted to dharma"; *āsevan n imam adhyāyam* — "attending to this chapter"; *naraḥ pāpāt pramucyate* — "the man is freed from sin".
 
-### Significance
-BORI CE 1.1.198: *sadodyuktaḥ satyadharma-parāyaṇaḥ*.
+**Imagery, sound & craft:** Three qualifications — faith, discipline, dharma-attachment — then the single promise. The three *sadā*-compounds hammer a temporal insistence: not a mood but a practice.
+
+**The human moment:** The promise is conditional but universal: any *naraḥ* (man) who attends is freed.
+
+**Significance:** BORI CE 1.1.198: *sadodyuktaḥ satyadharma-parāyaṇaḥ*.
 
 ---
-
 ## 1.1.289 — Listening from the beginning [Anukramaṇikāparva]
 
-### What happens
-"A believer who continually listens to this Anukramaṇikā chapter of the Bhārata from the very beginning does not sink in difficulties."
+> अनुक्रमणिकाध्यायं भारतस्येममादितः। आस्तिकः सततं शृण्वन्न कृच्छ्रेष्ववसीदति ॥ २८९ ॥
 
-### Word-by-word
-- *āstikaḥ satataṃ śṛṇvan* — "a believer, continually listening";
-- *na kṛcchreṣv avasīdati* — "does not sink in straits".
+**Translation:** "A believer who continually listens to this Anukramaṇikā chapter of the Bhārata from the very beginning does not sink in difficulties."
 
-### Craft
-The verb *avasīdati* — to sink — is the same root used for the sinking boat of grief.
+**What happens:** A believer who continually listens to this Anukramaṇikā chapter of the Bhārata from the very beginning does not sink in difficulties.
 
-### The human moment
-The chapter is a life-line: listening repeatedly keeps one afloat in *kṛcchra* (crises).
+**Word-by-word:** *āstikaḥ satataṃ śṛṇvan* — "a believer, continually listening"; *na kṛcchreṣv avasīdati* — "does not sink in straits".
 
-### Significance
-BORI CE 1.1.199: *anukramaṇim adhyāyam*.
+**Imagery, sound & craft:** The verb *avasīdati* — to sink — is the same root used for the sinking boat of grief. Listening is figured as flotation: the chapter is buoyancy, not cargo.
+
+**The human moment:** The chapter is a life-line: listening repeatedly keeps one afloat in *kṛcchra* (crises).
+
+**Significance:** BORI CE 1.1.199: *anukramaṇim adhyāyam*.
 
 ---
 
 ## 1.1.290 — Reciting at both twilights [Anukramaṇikāparva]
 
-### What happens
-"By softly reciting even a small portion of the Anukramaṇī at both twilights, one is at once freed from the stain — as much as is accumulated by day and by night."
+> उभे सन्ध्ये जपन्किंचित्सद्यो मुच्येत किल्विषात्। अनुक्रमण्या यावत्स्यादह्वारात्र्या च संचितम् ॥ २९० ॥
 
-### Word-by-word
-- *ubhe sandhye japan kiñcit* — "muttering a little at both twilights";
-- *sadyo mucyeta kilviṣāt* — "he is freed at once from stain";
-- *yāvat syād ahorātryā ca saṃcitam* — "as much as is accumulated in a day-and-night".
+**Translation:** "By softly reciting even a small portion of the Anukramaṇī at both twilights, one is at once freed from the stain — as much as is accumulated by day and by night."
 
-### Craft
-*Kilviṣa* — stain — is the word for moral grime; the promise is *sadyaḥ*: immediate.
+**What happens:** By softly reciting even a small portion of the Anukramaṇī at both twilights, one is at once freed from the stain — as much as is accumulated by day and by night.
 
-### The human moment
-The ritual is small (a mutter), the claim is huge (daily stain erased) — the economy of the sacred.
+**Word-by-word:** *ubhe sandhye japan kiñcit* — "muttering a little at both twilights"; *sadyo mucyeta kilviṣāt* — "he is freed at once from stain"; *yāvat syād ahorātryā ca saṃcitam* — "as much as is accumulated in a day-and-night".
 
-### Significance
-Attested BORI CE 1.1.200.
+**Imagery, sound & craft:** *Kilviṣa* — stain — is the word for moral grime; the promise is *sadyaḥ*: immediate. The *sandhyā* times of minimal ritual effort receive maximal cleansing effect — the disproportion is the doctrine.
+
+**The human moment:** The ritual is small (a mutter), the claim is huge (daily stain erased) — the economy of the sacred.
+
+**Significance:** Attested BORI CE 1.1.200.
 
 ---
 
 ## 1.1.291 — The very body of the Bhārata [Anukramaṇikāparva]
 
-### What happens
-"For this is the very body of the Bhārata, both truth and ambrosia; like butter from curds, [so is it] as the Brāhmaṇa among bipeds."
+> भारतस्य वपुर्ह्येतत्सत्यं चामृतमेव च। नवनीतं यथा दध्नो द्विपदां ब्राह्मणो यथा ॥ २९१ ॥
 
-### Word-by-word
-- *bhāratasya vapur hy etat* — "for this is the body of the Bhārata";
-- *navanītaṃ yathā dadhnaḥ* — "like butter from curds";
-- *dvipadāṃ brāhmaṇo yathā* — "as the Brāhmaṇa among the two-footed".
+**Translation:** "For this is the very body of the Bhārata, both truth and ambrosia; like butter from curds, [so is it] as the Brāhmaṇa among bipeds."
 
-### Craft
-The similes come in a garland: body, truth, nectar, butter, Brāhmaṇa — each a superlative in its class.
+**What happens:** For this is the very body of the Bhārata, both truth and ambrosia; like butter from curds, it is as the Brāhmaṇa among bipeds.
 
-### The human moment
-The chapter declares itself the *essence* of the epic — the cream of the curd.
+**Word-by-word:** *bhāratasya vapur hy etat* — "for this is the body of the Bhārata"; *navanītaṃ yathā dadhnaḥ* — "like butter from curds"; *dvipadāṃ brāhmaṇo yathā* — "as the Brāhmaṇa among the two-footed".
 
-### Significance
-Attested BORI CE 1.1.201.
+**Imagery, sound & craft:** The similes come in a garland: body, truth, nectar, butter, Brāhmaṇa — each a superlative in its class. The *navanīta* (butter) image insists the essence is extracted, not added — the chapter is what churning yields.
+
+**The human moment:** The chapter declares itself the *essence* of the epic — the cream of the curd.
+
+**Significance:** Attested BORI CE 1.1.201.
 
 ---
 
 ## 1.1.292 — As the Āraṇyaka among Vedas [Anukramaṇikāparva]
 
-### What happens
-"Just as the Āraṇyaka stands foremost among the Vedas, and ambrosia among herbs; as the ocean among waters, and the cow among quadrupeds."
+> आरण्यकं च वेदेभ्य ओषधिभ्योऽमृतं यथा। हदानामुदधिः श्रेष्ठो गौर्वरिष्ठा चतुष्पदाम् ॥ २९२ ॥
 
-### Word-by-word
-- *āraṇyakaṃ ca vedebhyaḥ* — "the Āraṇyaka among the Vedas";
-- *oṣadhībhyo 'mṛtaṃ yathā* — "ambrosia among herbs";
-- *hradānām udadhiḥ śreṣṭhaḥ* — "the ocean best among waters";
-- *gauḥ variṣṭhā catuṣpadām* — "the cow best among quadrupeds".
+**Translation:** "Just as the Āraṇyaka stands foremost among the Vedas, and ambrosia among herbs; as the ocean among waters, and the cow among quadrupeds."
 
-### Craft
-A double stanza of superlatives: Veda-Āraṇyaka, herb-ambrosia, water-ocean, quadruped-cow.
+**What happens:** Just as the Āraṇyaka stands foremost among the Vedas, and ambrosia among herbs; as the ocean among waters, and the cow among quadrupeds.
 
-### The human moment
-Each simile is homely — butter, cow, ocean — the sacred is not distant from the everyday.
+**Word-by-word:** *āraṇyakaṃ ca vedebhyaḥ* — "the Āraṇyaka among the Vedas"; *oṣadhībhyo 'mṛtaṃ yathā* — "ambrosia among herbs"; *hradānām udadhiḥ śreṣṭhaḥ* — "the ocean best among waters"; *gauḥ variṣṭhā catuṣpadām* — "the cow best among quadrupeds".
 
-### Significance
-KM v292 is † with BORI CE 1.1.202 line 1 KM-only (half-śloka phase shift: KM inserts 292, shifting boundaries through 300).
+**Imagery, sound & craft:** A double stanza of superlatives: Veda-Āraṇyaka, herb-ambrosia, water-ocean, quadruped-cow. Four domains — scripture, medicine, geography, pastoral life — are mustered as witnesses to one ranking principle.
+
+**The human moment:** Each simile is homely — butter, cow, ocean — the sacred is not distant from the everyday.
+
+**Significance:** KM v292 is † with BORI CE 1.1.202 line 1 KM-only (half-śloka phase shift: KM inserts 292, shifting boundaries through 300).
 
 ---
-
 ## 1.1.293 — Foremost among Itihāsas [Anukramaṇikāparva]
 
-### What happens
-"Even as these are supreme, so is the Bhārata declared foremost among all Itihāsas; and whoever causes even a Brāhmaṇa to hear a pāda of it, with faith…"
+> यथैतानीतिहासानां तथा भारतमुच्यते। यश्चैनं श्रावयेच्छ्रन्द्धे ब्राह्मणान्पादमन्ततः ॥ २९३ ॥
 
-### Word-by-word
-- *itihāsānām* — "among Itihāsas";
-- *śrāvayec chraddhe brāhmaṇān pādam antataḥ* — "causes Brāhmaṇas to hear even a last pāda with faith".
+**Translation:** "Even as these are supreme, so is the Bhārata declared foremost among all Itihāsas; and whoever causes even a Brāhmaṇa to hear a pāda of it, with faith…"
 
-### Craft
-The verse is left open — the promise continues into the next.
+**What happens:** Even as these are supreme, so is the Bhārata declared foremost among all Itihāsas; and whoever causes even a Brāhmaṇa to hear a pāda of it, with faith…
 
-### The human moment
-Not just private study but *śrāvaṇa* — causing others to hear — is the good deed.
+**Word-by-word:** *itihāsānām* — "among Itihāsas"; *śrāvayec chraddhe brāhmaṇān pādam antataḥ* — "causes Brāhmaṇas to hear even a last pāda with faith".
 
-### Significance
-BORI CE 1.1.202 reads *yathaitāni variṣṭhāni*.
+**Imagery, sound & craft:** The verse is left open — the promise continues into the next. Enjambment across the śloka boundary makes the merit syntax spill past its container, like the ancestral reward spilling into verse 294.
+
+**The human moment:** Not just private study but *śrāvaṇa* — causing others to hear — is the good deed.
+
+**Significance:** BORI CE 1.1.202 reads *yathaitāni variṣṭhāni*.
 
 ---
 
 ## 1.1.294 — Food and drink for ancestors [Anukramaṇikāparva]
 
-### What happens
-"For him imperishable food and drink wait upon his ancestors; with Itihāsas and Purāṇas should the Veda be supplemented."
+> अक्षय्यमन्नपानं वै पितृंस्तस्योपतिष्ठते। इतिहासपुराणाभ्यां वेदं समुपबृंहयेत् ॥ २९४ ॥
 
-### Word-by-word
-- *akṣayyam anna-pānaṃ vai pitṝṃs tasyopatiṣṭhate* — "imperishable food and drink attend his ancestors";
-- *vedaṃ samupabṛṃhayet* — "should strengthen/supplement the Veda".
+**Translation:** "For him imperishable food and drink wait upon his ancestors; with Itihāsas and Purāṇas should the Veda be supplemented."
 
-### Craft
-The ancestral promise is concrete — *akṣayya* (imperishable) offerings — then the pedagogical law.
+**What happens:** For him imperishable food and drink wait upon his ancestors; with Itihāsas and Purāṇas should the Veda be supplemented.
 
-### The human moment
-The epic justifies itself: the Veda alone is incomplete; it needs the Itihāsa-Purāṇa supplement.
+**Word-by-word:** *akṣayyam anna-pānaṃ vai pitṝṃs tasyopatiṣṭhate* — "imperishable food and drink attend his ancestors"; *vedaṃ samupabṛṃhayet* — "should strengthen/supplement the Veda".
 
-### Significance
-BORI CE 1.1.203 reads *tatpitṝṃs tasyopatiṣṭhate*; KM's *pitṛṃsaḥ* is a typo.
+**Imagery, sound & craft:** The ancestral promise is concrete — *akṣayya* (imperishable) offerings — then the pedagogical law. *Samupabṛṃhayet* (one should strengthen alongside) gives the supplement a building metaphor: the Veda is a structure the epic shores up.
+
+**The human moment:** The epic justifies itself: the Veda alone is incomplete; it needs the Itihāsa-Purāṇa supplement.
+
+**Significance:** BORI CE 1.1.203 reads *tatpitṝṃs tasyopatiṣṭhate*; KM's *pitṛṃsaḥ* is a typo.
 
 ---
 
 ## 1.1.295 — The Veda fears the man of scant learning [Anukramaṇikāparva]
 
-### What happens
-"The Veda fears a man of scant learning, thinking, 'This one will betray me!' Having known this Kārṣṇa Veda (the Bhārata), one teaches it and obtains the goal."
+> बिभेत्यल्पश्रुताद्वेदो मामयं प्रतरिष्यति। कार्ष्णं वेदमिमं विद्धाश्रावयित्वार्थमश्रुते ॥ २९५ ॥
 
-### Word-by-word
-- *bibheti alpaśrutād vedaḥ* — "the Veda fears him of little learning";
-- *mām ayaṃ pratariṣyati* — "this one will cross me" (betray/pass beyond);
-- *kārṣṇaṃ vedam imaṃ viditvā* — "having known this Kārṣṇa Veda";
-- *śrāvayitvārtham aśnute* — "having caused it to be heard, he obtains the goal".
+**Translation:** "The Veda fears a man of scant learning, thinking, 'This one will betray me!' Having known this Kārṣṇa Veda (the Bhārata), one teaches it and obtains the goal."
 
-### Craft
-The personified Veda is a wonderful image: it fears the shallow man as a boat fears a bad sailor.
+**What happens:** The Veda fears a man of scant learning, thinking, "This one will betray me!" Having known this Kārṣṇa Veda (the Bhārata), one teaches it and obtains the goal.
 
-### The human moment
-The Bhārata is the "Kārṣṇa Veda" — the Veda of Kṛṣṇa — safe to teach because it carries meaning with it.
+**Word-by-word:** *bibheti alpaśrutād vedaḥ* — "the Veda fears him of little learning"; *mām ayaṃ pratariṣyati* — "this one will cross me" (betray/pass beyond); *kārṣṇaṃ vedam imaṃ viditvā* — "having known this Kārṣṇa Veda"; *śrāvayitvārtham aśnute* — "having caused it to be heard, he obtains the goal".
 
-### Significance
-BORI CE 1.1.204–205; Chitrashala Nilakantha reads *prahariṣyati* ("will strike me").
+**Imagery, sound & craft:** The personified Veda is a wonderful image: it fears the shallow man as a boat fears a bad sailor. *Pratariṣyati* hovers between "betray" and "cross over" — the fear is of drowning the teaching in transit.
+
+**The human moment:** The Bhārata is the "Kārṣṇa Veda" — the Veda of Kṛṣṇa — safe to teach because it carries meaning with it.
+
+**Significance:** BORI CE 1.1.204–205; Chitrashala Nilakantha reads *prahariṣyati* ("will strike me").
 
 ---
 
 ## 1.1.296 — Freed even from bhrūṇahatyā [Anukramaṇikāparva]
 
-### What happens
-"Without a doubt he would cast off even sins beginning with bhrūṇahatyā (slaying an embryo or learned Brāhmaṇa); whoever, being ritually pure, recites this chapter on every parvan day."
+> भ्रणहत्यादिकं चापि पापं जह्यादसंशयम्। य इमं शुचिरध्यायं पठेत्पर्वणि पर्वणि ॥ २९६ ॥
 
-### Word-by-word
-- *bhrūṇahatyādikaṃ pāpam* — "sins beginning with embryo-slaying";
-- *śucir adhyāyam* — "pure, the chapter";
-- *paṭhet parvaṇi parvaṇi* — "recites on every parvan".
+**Translation:** "Without a doubt he would cast off even sins beginning with bhrūṇahatyā (slaying an embryo or learned Brāhmaṇa); whoever, being ritually pure, recites this chapter on every parvan day."
 
-### Craft
-*Bhrūṇahatyā* is among the gravest of sins — the promise is that the chapter outweighs even this.
+**What happens:** Without a doubt he would cast off even sins beginning with bhrūṇahatyā (slaying an embryo or learned Brāhmaṇa); whoever, being ritually pure, recites this chapter on every parvan day.
 
-### The human moment
-The promise is maximal: the worst stain, the simplest rite.
+**Word-by-word:** *bhrūṇahatyādikaṃ pāpam* — "sins beginning with embryo-slaying"; *śucir adhyāyam* — "pure, the chapter"; *paṭhet parvaṇi parvaṇi* — "recites on every parvan".
 
-### Significance
-BORI CE 1.1.206 line 1 = KM-only (†); 296 also parallels 1.56.18.
+**Imagery, sound & craft:** *Bhrūṇahatyā* is among the gravest of sins — the promise is that the chapter outweighs even this. The reduplicated *parvaṇi parvaṇi* makes the rite periodic; rhythm itself is the antidote to the gravest stain.
+
+**The human moment:** The promise is maximal: the worst stain, the simplest rite.
+
+**Significance:** BORI CE 1.1.206 line 1 = KM-only (†); 296 also parallels 1.56.18.
 
 ---
-
 ## 1.1.297 — The whole epic as good as studied [Anukramaṇikāparva]
 
-### What happens
-"By him, in my judgment, the entire Bhārata is as good as studied; and whoever with faith listens to this ancient (āṃṣa) [teaching] perpetually…"
+> अधीतं भारतं तेन कृत्त्रं स्यादिति मे मतिः। यश्चैनं शृणुयान्नित्यमार्षं श्रद्ध्रासमन्वितः ॥ २९७ ॥
 
-### Word-by-word
-- *adʰītaṃ bhārataṃ tena* — "by him the Bhārata is studied";
-- *kṛtsnaṃ syād iti me matiḥ* — "the whole, in my judgment";
-- *āṃṣaṃ śraddhrā samanvitaḥ* — "endowed with faith in the ārṣa (seer-sprung) text".
+**Translation:** "By him, in my judgment, the entire Bhārata is as good as studied; and whoever with faith listens to this ancient (ārṣa) [teaching] perpetually…"
 
-### Craft
-The teacher's own *matiḥ* (judgment) is invoked — a personal guarantee.
+**What happens:** By him, in my judgment, the entire Bhārata is as good as studied; and whoever with faith listens to this ancient (ārṣa) teaching perpetually…
 
-### The human moment
-Faith (śraddhā) is the recurring condition; the text's authority is *ārṣa* — from seers.
+**Word-by-word:** *adhītaṃ bhārataṃ tena* — "by him the Bhārata is studied"; *kṛtsnaṃ syād iti me matiḥ* — "the whole, in my judgment"; *ārṣaṃ śraddhayā samanvitaḥ* — "endowed with faith in the ārṣa (seer-sprung) text".
 
-### Significance
-BORI CE 1.1.206–207.
+**Imagery, sound & craft:** The teacher's own *matiḥ* (judgment) is invoked — a personal guarantee. The first person breaks the impersonal phalaśruti register: Sauti stakes his own verdict on the claim.
+
+**The human moment:** Faith (śraddhā) is the recurring condition; the text's authority is *ārṣa* — from seers.
+
+**Significance:** BORI CE 1.1.206–207.
 
 ---
 
 ## 1.1.298 — Long life, renown, heaven [Anukramaṇikāparva]
 
-### What happens
-"That man attains long life, renown, and heavenly ascent. On one side were placed the four Vedas, and on the other this Bhārata alone —"
+> स दीर्घमायुः कीर्ति च स्वर्गतिं चाप्नुयान्नरः। एकतश्चतुरो वेदा भारतं चैतदेकतः ॥ २९८ ॥
 
-### Word-by-word
-- *dīrgham āyuḥ kīrti ca svargatiṃ cāpnuyān naraḥ* — "the man attains long life, renown, heaven-ascent";
-- *ekataś caturo vedā bhārataṃ caitad ekataḥ* — "on one side the four Vedas, on the other this single Bhārata".
+**Translation:** "That man attains long life, renown, and heavenly ascent. On one side were placed the four Vedas, and on the other this Bhārata alone —"
 
-### Craft
-The weighing-image is prepared: the "single Bhārata" against the four Vedas.
+**What happens:** That man attains long life, renown, and heavenly ascent. On one side were placed the four Vedas, and on the other this Bhārata alone —
 
-### The human moment
-Merit is pictured as weight — the epic's promise is that it alone balances the Vedic four.
+**Word-by-word:** *dīrgham āyuḥ kīrti ca svargatiṃ cāpnuyān naraḥ* — "the man attains long life, renown, heaven-ascent"; *ekataś caturo vedā bhārataṃ caitad ekataḥ* — "on one side the four Vedas, on the other this single Bhārata".
 
-### Significance
-BORI CE 1.1.207–208 (the weighing is condensed there into a 6-pāda verse).
+**Imagery, sound & craft:** The weighing-image is prepared: the "single Bhārata" against the four Vedas. The parallel *ekataḥ … ekataḥ* (one side / the other side) constructs the balance before it is weighed — syntax as scales.
+
+**The human moment:** Merit is pictured as weight — the epic's promise is that it alone balances the Vedic four.
+
+**Significance:** BORI CE 1.1.207–208 (the weighing is condensed there into a 6-pāda verse).
 
 ---
 
 ## 1.1.299 — The weighing of old [Anukramaṇikāparva]
 
-### What happens
-"In olden time, all the gods together, assembling, weighed it on a balance; when it exceeded the four Vedas together with their mysteries…"
+> पुरा किल सुरैः सर्वैंः समेत्य तुलया धृतम्। चतुर्भ्यः सरहस्येभ्यो वेदेभ्यो ह्यधिकं यदा ॥ २९९ ॥
 
-### Word-by-word
-- *purā kila suraiḥ sarvaiḥ sametya tulayā dhṛtam* — "of old, by all the gods assembling, held on a balance";
-- *caturbhyaḥ sarahasyebhyo vedebhyo hy adhikaṃ yadā* — "when it was more than the four Vedas with their Upaniṣads".
+**Translation:** "In olden time, all the gods together, assembling, weighed it on a balance; when it exceeded the four Vedas together with their mysteries…"
 
-### Craft
-The myth of the weighing is the charter of the epic's self-understanding.
+**What happens:** In olden time, all the gods together, assembling, weighed it on a balance; when it exceeded the four Vedas together with their mysteries…
 
-### The human moment
-The gods themselves are the first audience of the epic's greatness.
+**Word-by-word:** *purā kila suraiḥ sarvaiḥ sametya tulayā dhṛtam* — "of old, by all the gods assembling, held on a balance"; *caturbhyaḥ sarahasyebhyo vedebhyo hy adhikaṃ yadā* — "when it was more than the four Vedas with their Upaniṣads".
 
-### Significance
-KM-only † (omitted in BORI CE, which condenses into 1.1.208).
+**Imagery, sound & craft:** The myth of the weighing is the charter of the epic's self-understanding. *Kila* ("it is said, of old") signals received myth inside the phalaśruti — the balance is literally an adjudication the gods themselves perform.
+
+**The human moment:** The gods themselves are the first audience of the epic's greatness.
+
+**Significance:** KM-only † (omitted in BORI CE, which condenses into 1.1.208).
 
 ---
 
 ## 1.1.300 — From that time, Mahābhārata [Anukramaṇikāparva]
 
-### What happens
-"From that time onward it has been proclaimed in this world as the Mahābhārata; because, being weighed, it exceeded [the Vedas] in greatness and in weight."
+> तदाप्रभृति लोकेऽस्मिन्महाभारतमुच्यते। महत्त्वे च गुरुत्वे च घ्रियमाणं यतोऽधिकम् ॥ ३०० ॥
 
-### Word-by-word
-- *tadāprabhṛti loke 'smin mahābhāratam ucyate* — "from then in this world it is called Mahābhārata";
-- *mahattve ca gurutve ca dhriyamāṇaṃ yato 'dhikam* — "since it was more when weighed in greatness and in heaviness".
+**Translation:** "From that time onward it has been proclaimed in this world as the Mahābhārata; because, being weighed, it exceeded [the Vedas] in greatness and in weight."
 
-### Craft
-The name is explained by a myth: *mahā* (great) + *bhārata* (Bharata's [story] / weight).
+**What happens:** From that time onward it has been proclaimed in this world as the Mahābhārata; because, being weighed, it exceeded the Vedas in greatness and in weight.
 
-### The human moment
-The epic's self-naming is a story the epic tells about itself.
+**Word-by-word:** *tadāprabhṛti loke 'smin mahābhāratam ucyate* — "from then in this world it is called Mahābhārata"; *mahattve ca gurutve ca dhriyamāṇaṃ yato 'dhikam* — "since it was more when weighed in greatness and in heaviness".
 
-### Significance
-BORI CE 1.1.208 line 1 KM-only (†), the weighing condensed into 1.1.208.
+**Imagery, sound & craft:** The name is explained by a myth: *mahā* (great) + *bhārata* (Bharata's [story] / weight). The *tathā*-structure — weighed, exceeded, therefore named — is a complete etymological syllogism in miniature.
+
+**The human moment:** The epic's self-naming is a story the epic tells about itself.
+
+**Significance:** BORI CE 1.1.208 line 1 KM-only (†), the weighing condensed into 1.1.208.
 
 ---
-
 ## 1.1.301 — Greatness and weightiness [Anukramaṇikāparva]
 
-### What happens
-"On account of its greatness and its weightiness, it is called the Mahābhārata; whoever knows its etymology (nirukti) is freed from all sins."
+> महत्त्वाद्भारवत्त्वाच्य महाभारतमुच्यते। निरुक्तमस्य यो वेद सर्वपापैः प्रमुच्यते ॥ ३०१ ॥
 
-### Word-by-word
-- *mahattvād bhāravattvāc ca mahābhāratam ucyate* — "because of greatness and weightiness it is called Mahābhārata";
-- *niruktam asya yo veda sarvapāpaiḥ pramucyate* — "who knows its etymology is freed from all sins".
+**Translation:** "On account of its greatness and its weightiness, it is called the Mahābhārata; whoever knows its etymology (nirukti) is freed from all sins."
 
-### Craft
-The *nirukti* is double: greatness *and* weight — *mahā-bhārata* is both "great Bhārata" and "the great weight."
+**What happens:** On account of its greatness and its weightiness, it is called the Mahābhārata; whoever knows its etymology is freed from all sins.
 
-### The human moment
-Knowledge of the name's meaning is itself salvific — the etymology is a mantra.
+**Word-by-word:** *mahattvād bhāravattvāc ca mahābhāratam ucyate* — "because of greatness and weightiness it is called Mahābhārata"; *niruktam asya yo veda sarvapāpaiḥ pramucyate* — "who knows its etymology is freed from all sins".
 
-### Significance
-Attested verbatim BORI CE 1.1.209 (Madhvācārya quotes it in MBTN 2.10).
+**Imagery, sound & craft:** The *nirukti* is double: greatness *and* weight — *mahā-bhārata* is both "great Bhārata" and "the great weight." Two ablatives (*mahattvād bhāravattvāc ca*) make the pun load-bearing: the name carries its meaning the way the book carries its weight.
+
+**The human moment:** Knowledge of the name's meaning is itself salvific — the etymology is a mantra.
+
+**Significance:** Attested verbatim BORI CE 1.1.209 (Madhvācārya quotes it in MBTN 2.10).
 
 ---
 
 ## 1.1.302 — The defilements [Anukramaṇikāparva]
 
-### What happens
-"Austerity is no defilement, Vedic study is no defilement, natural Vedic ordinance is no defilement, nor is strenuous acquisition of wealth a defilement; those very same acts, when tainted by [evil intention], are the defilement."
+> तपो न कल्कः अध्ययनं न कल्कः स्वाभाविको वेदविधिर्न कल्कः। प्रसह्य वित्ताहरणं न कल्कः तान्येव भावोपहतानि कल्कः ॥ ३०२ ॥
 
-### Word-by-word
-- *tapo na kalkaḥ* — "austerity is no stain";
-- *adhyayanaṃ na kalkaḥ* — "study is no stain";
-- *svābhāviko vedavidhir na kalkaḥ* — "natural Vedic ordinance is no stain";
-- *prasahya vittāharaṇaṃ na kalkaḥ* — "strenuous acquisition of wealth is no stain";
-- *tāny eva bhāvopahatāni kalkaḥ* — "those very [acts], when tainted by intention, are the stain".
+**Translation:** "Austerity is no defilement, Vedic study is no defilement, natural Vedic ordinance is no defilement, nor is strenuous acquisition of wealth a defilement; those very same acts, when tainted by [evil intention], are the defilement."
 
-### Craft
-A superb ethical nuance: the act is not the stain; the *bhāva* — the inner state — is. This is the epic's sharpest statement of moral intentionalism.
+**What happens:** Austerity is no defilement, Vedic study is no defilement, natural Vedic ordinance is no defilement, nor is strenuous acquisition of wealth a defilement; those very same acts, when tainted by evil intention, are the defilement.
 
-### The human moment
-No outer act is condemned; the entire weight falls on the tainting intention.
+**Word-by-word:** *tapo na kalkaḥ* — "austerity is no stain"; *adhyayanaṃ na kalkaḥ* — "study is no stain"; *svābhāviko vedavidhir na kalkaḥ* — "natural Vedic ordinance is no stain"; *prasahya vittāharaṇaṃ na kalkaḥ* — "strenuous acquisition of wealth is no stain"; *tāny eva bhāvopahatāni kalkaḥ* — "those very [acts], when tainted by intention, are the stain".
 
-### Significance
-Attested BORI CE 1.1.210 (KM fuses *tapo na kalkaḥ* without space — a typographical convention).
+**Imagery, sound & craft:** A superb ethical nuance: the act is not the stain; the *bhāva* — the inner state — is. This is the epic's sharpest statement of moral intentionalism. The anaphoric *na kalkaḥ* refrain beats four times, then reverses — the rhythm enacts the turn from act to intention.
+
+**The human moment:** No outer act is condemned; the entire weight falls on the tainting intention.
+
+**Significance:** Attested BORI CE 1.1.210 (KM fuses *tapo na kalkaḥ* without space — a typographical convention).
 
 ---
 
 ## 1.1.303 — Colophon [Anukramaṇikāparva]
 
-### What happens
-"Thus ends, in the great Mahābhārata, in the Ādiparva, in the Anukramaṇikāparva, the first chapter."
+> इति श्रीमन्महाभारते आदिपर्वणि अनुक्रमणिकापर्वणि प्रथमोऽध्यायः।। १ ॥ ३०३ ॥
 
-### Word-by-word
-- *iti śrīmanmahābhārate ādiparvaṇi anukramaṇikāparvaṇi prathamo 'dhyāyaḥ* — colophon formula.
+**Translation:** "Thus ends, in the great Mahābhārata, in the Ādiparva, in the Anukramaṇikāparva, the first chapter."
 
-### Craft
-The colophon binds the nested frames: Mahābhārata → Ādiparva → Anukramaṇikāparva → ch. 1.
+**What happens:** Thus ends, in the great Mahābhārata, in the Ādiparva, in the Anukramaṇikāparva, the first chapter.
 
-### Significance
-KM-only † (colophon units excluded from BORI CE's numbered sequence; KM prints *śrīmanmāhābhārate* — a lengthening typo).
+**Word-by-word:** *iti śrīmanmahābhārate ādiparvaṇi anukramaṇikāparvaṇi prathamo 'dhyāyaḥ* — colophon formula.
+
+**Imagery, sound & craft:** The colophon binds the nested frames: Mahābhārata → Ādiparva → Anukramaṇikāparva → ch. 1. Three locatives stack the architecture of transmission in one breath — each nesting level named as the seal is pressed.
+
+**The human moment:** A chapter that began with a blind king asking for a report ends by sealing its own borders: the frame remembers itself.
+
+**Significance:** KM-only † (colophon units excluded from BORI CE's numbered sequence; KM prints *śrīmanmāhābhārate* — a lengthening typo).
 
 ---
 
 ## 1.1.304 — The parva concludes [Anukramaṇikāparva]
 
-### What happens
-"The Anukramaṇikāparva is concluded."
+> अनुक्रमणिकापर्व समाप्तम् ॥ ३०४ ॥
 
-### Word-by-word
-- *anukramaṇikāparva samāptam* — "the Anukramaṇikāparva is complete".
+**Translation:** "The Anukramaṇikāparva is concluded."
 
-### Craft
-A single sentence — the parva's seal.
+**What happens:** The Anukramaṇikāparva is concluded.
 
-### Significance
-KM-only † (Chitrashala Nilakantha reads *anukramaṇīparva samāptam*).
+**Word-by-word:** *anukramaṇikāparva samāptam* — "the Anukramaṇikāparva is complete".
+
+**Imagery, sound & craft:** A single sentence — the parva's seal. After three hundred verses of framing, promising, and weighing, the close is three words in Sanskrit: no flourish survives the seal.
+
+**The human moment:** The smallest possible ending for the chapter that contains the whole epic's self-description — the table of contents closes on itself.
+
+**Significance:** KM-only † (Chitrashala Nilakantha reads *anukramaṇīparva samāptam*).
 
 ---
 
@@ -537,4 +470,4 @@ Then the myth of the weighing: the gods set the four Vedas (with their mysteries
 - 1.1.283–285 (Vāsudeva as truth/ambrosia/Supreme Brahman) ↔ 1.79.23 and 1.5.1 (the hymn-like praise registers cluster around the same vocabulary of *sanātana*, *paramam*, *jyotiḥ*).
 - 1.1.302 (no act is a defilement, only the tainted intention) ↔ 1.5.31–36 (Agni's dilemma: he accepts the curse rather than taint his truth — the same intentionalist logic).
 
-**Pipeline note:** Sanskrit for 281–304 recovered from OCR pages 116–124 (even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len across adjacent verses) — all 24 verses re-split and updated. BORI CE mapping per apparatus; KM-only † flagged. ch.1 (Anukramaṇikāparva) now fully covered: 1.1.1–304 ✅.
+**Pipeline note (quotes added 2026-12-09 from shlokas.duckdb; 297/302 gloss typos fixed):** Sanskrit for 281–304 recovered from OCR pages 116–124 (even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len across adjacent verses) — all 24 verses re-split and updated. BORI CE mapping per apparatus; KM-only † flagged. ch.1 (Anukramaṇikāparva) now fully covered: 1.1.1–304 ✅.

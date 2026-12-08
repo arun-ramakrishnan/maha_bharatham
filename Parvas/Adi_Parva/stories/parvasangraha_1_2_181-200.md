@@ -1,365 +1,273 @@
-# Parvasaṅgrahaparva — 1.2.181–200 [Parvasaṅgrahaparva]
+# Parvasaṅgrahaparva 1.2.181–200 — Kailāsa, Questions, and the Abducted Queen
 > **Chain:** [« 1.2.161–180](parvasangraha_1_2_161-180.md) · **1.2.181–200** · [1.2.201–220 »](parvasangraha_1_2_201-220.md) · thread: Parvasaṅgrahaparva
 
-**Range:** 1.2.181–200 · **Upaparva:** Parvasaṅgrahaparva (Chapter 2) · **Edition:** Southern / Kumbhakonam recension, collated against BORI Critical Edition (BORI CE tags inline; † = Kumbhakonam-only unit omitted from BORI CE)
-**Source:** Adhyayas_1_260.pdf pp. 198–204 (Sanskrit OCR even pages 198/200/202/204) · ABBYY/Indra OCR + md spreads 37–40
+**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 2 (Parvasaṅgrahaparva), verses 181–200; BORI CE collation where marked. Sanskrit from Parvas/shlokas.duckdb (181–183 sojourn-quarters; 184–185 war-quarters; 194's Āṅgirasa repeated from 193 — the catalogue's own doublet, kept).
+
+## Storyline
+
+And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pāñcālī's urging of great-souled Bhīma (**1.2.181**); Kailāsa climbed, proclaimed, where the dreadful great battle with Maṇimat-led mighty Yakṣas was (**1.2.182**); where the Pāṇḍavas met Vaiśravaṇa, and right there Arjuna's reunion with his brothers (**1.2.183**). Weapons won, Savyasācin fought his fee-war for his teacher: Nivātakavacas of Hiraṇyapura (**1.2.184**) — dreadful Dānava god-foes, and Paulomas and Kālakeyas against the Diademed (**1.2.185**); their slaying told to the king by the wise one himself, and the weapons-display begun before Dharmarāja (**1.2.186**) — vetoed by divine sage Nārada, and the Pāṇḍavas' descent from Gandhamādana once more (**1.2.187**). Then, in that thick forest, mighty Bhīma seized by the serpent-king, mountain-bulked in body (**1.2.188**) — where Yudhiṣṭhira freed him, questions answered, and the great-souled ones' return to Kāmyaka (**1.2.189**); and Vāsudeva coming to see those bulls-of-men dwelling there, celebrated here (**1.2.190**). Then all Mārkaṇḍeya-session's sub-tales: Vena's son Pṛthu told by the supreme sage (**1.2.191**); Sarasvatī's dialogue with great Tārkṣya, and right after the Fish-tale told (**1.2.192**); Mārkaṇḍeya's old lore celebrated, with Indradyumna's tale and the Āṅgirasa likewise recorded (**1.2.193**); the devoted wife's tale, and the Āṅgirasa again — and here Draupadī's dialogue with Satyabhāmā celebrated (**1.2.194**). And the Pāṇḍavas come back to Dvaitavana, and the cattle-expedition where Suyodhana was bound by Gandharvas (**1.2.195**); carried off, the dull one was freed by the Diademed — and here, from Dharmarāja's deer-dream-vision (**1.2.196**), the return to Kāmyaka best-of-forests told, and here the most-extensive Grain-Measure tale (**1.2.197**). Here too Durvāsas celebrated, and Jayadratha's seizure of Draupadī from inside the hermitage (**1.2.198**) — where Bhīma, wind-speed in speed, chased him and cut him to five tufts, the mighty one (**1.2.199**). And here the most-extensive Rāmāyaṇa sub-tale, where Rāma by valor slew Rāvaṇa in war (**1.2.200**).
 
 ---
 
-## Storyline [Parvasaṅgrahaparva]
+## 1.2.181 — Ārṣṭiṣeṇa's hermitage; Draupadī urges [Parvasaṅgrahaparva]
 
-1. **From the hermitage to Kailāsa (181–183):** the Pāṇḍavas stay with Ārṣṭiṣeṇa; Pāñcālī urges Bhīma toward the flowers; he climbs Kailāsa and fights Maṇimat's Yakṣas; Kubera receives them and Arjuna rejoins his brothers.
-2. **The weapons and their check (184–190):** Arjuna wins celestial *astra*s and fights for his teacher's fee; he begins a display that Nārada stops; the brothers descend, Bhīma is caught by the serpent-king Nahuṣa, Yudhiṣṭhira answers the riddles, and Kṛṣṇa comes visiting.
-3. **Mārkaṇḍeya's many worlds (191–194):** the great *samāsyā* — the sage's session — holds Pṛthu, Sarasvatī and Tārkṣya, the Fish flood-tale, Indradyumna, the devoted wife, and Draupadī's talk with Satyabhāmā.
-4. **Dvaitavana and the Ghoṣayātrā (195–196):** back at the twin forest, Duryodhana's cattle-inspection turns into capture by Gandharvas and release by Arjuna; a dream of deer sends the Pāṇḍavas moving again.
-5. **Kāmyaka's tests and an epic within the epic (197–200):** Mudgala's measure of grain, Durvāsas's test, Jayadratha's abduction of Draupadī, Bhīma's five-tuft revenge, and the long Rāmāyaṇa *upākhyāna* close this run of the catalogue.
+> आर्टिटिषेणाश्रमे चैषां गमनं वास एव च। प्रोत्साहनं च पाञ्चाल्या भीमस्यात्र महात्मनः ॥ १८१ ॥
+
+**Translation:** "And their journey to and sojourn at the hermitage of Ārṣṭiṣeṇa, and herein Pāñcālī's urging of high-souled Bhīma."
+**What happens:** The camp rests at a sage's retreat; Draupadī winds Bhīma up.
+**Word by word:** *ārṣṭiṣeṇāśrame caiṣāṁ gamanaṁ vāsa eva ca* — "and to Ārṣṭiṣeṇa's retreat, their going and dwelling"; *protsāhanaṁ ca pāñcālyā* — "and the urging, by Pāñcālī"; *bhīmasyātra mahātmanaḥ* — "of Bhīma here, great-souled."
+**Imagery, sound & craft:** *Gamanaṁ … vāsaḥ*: going then staying — the pilgrimage breathing in, out.
+**The human moment:** Draupadī's famous goading (the Kailāsa flowers, 177–179, need fetching): the queen as war-drum — impatience as devotion's engine.
+**Significance:** Ārṣṭiṣeṇa's āśrama (the Gandhamādana base): rest before climbing — the catalogue housing the expendables before spending them.
+
+## 1.2.182 — Kailāsa climbed; Yakṣas fought [Parvasaṅgrahaparva]
+
+> कैलासारोहणं प्रोक्तं यत्र यक्षैर्बलोत्कटैः। युद्धरमासीन्महाघोरं मणिमत्प्रमुखैः सह ॥ १८२ ॥
+
+**Translation:** "The ascent of Mount Kailāsa is proclaimed, wherein a most dreadful battle took place with mighty Yakṣas headed by Maṇimat."
+**What happens:** The brothers climb; Kubera's guard resists hugely.
+**Word by word:** *kailāsārohaṇaṁ proktam* — "Kailāsa's climbing, proclaimed"; *yatra yakṣair balotkaṭaiḥ* — "where, with force-proud Yakṣas"; *yuddham āsīn mahāghoram* — "battle was, greatly-dread"; *maṇimatpramukhaiḥ saha* — "with Maṇimat-led, together."
+**Imagery, sound & craft:** *Mahāghoram* ("great-dread"): the catalogue's superlative for a flower-raid's sequel — blooms now guarded by mountains.
+**The human moment:** Bhīma (177) leading the climb his wife ordered: obedience as mountaineering — love's errand at 6,000 meters.
+**Significance:** Kailāsa (Kubera's mountain, Śiva's home): the pilgrimage's roof — the exiles climbing to the gods' doorstep.
+
+## 1.2.183 — Kubera met; Arjuna returns [Parvasaṅgrahaparva]
+
+> समागमश्च पाण्डूनां यत्र वैश्रवणेन च। समागमश्चार्जुनस्य तत्रैव भ्रातृभिः सह ॥ १८३ ॥
+
+**Translation:** "Wherein occurred the meeting of the Pāṇḍavas with Vaiśravaṇa, and right there the reunion of Arjuna with his brothers."
+**What happens:** Kubera receives them; the five-year absence ends in embrace.
+**Word by word:** *samāgamaś ca pāṇḍūnāṁ* — "and the meeting, of the Pāṇḍus"; *yatra vaiśravaṇena ca* — "where, with Vaiśravaṇa"; *samāgamaś cārjunasya* — "and Arjuna's coming-together"; *tatraiva bhrātṛbhiḥ saha* — "right there, with brothers."
+**Imagery, sound & craft:** *Samāgama … samāgamaḥ*: meeting doubled — god met, brother met: heaven and home in one verse.
+**The human moment:** Five years' hunger ended in one embrace: the brothers whole again — weapons, dances, heaven-stories carried home in one man.
+**Significance:** Arjuna's return (157's departure closed): the absence-engine (141–160's theme) switched off — the Vana's second half begins with the bow home.
+
+## 1.2.184 — Fee-war: Nivātakavacas [Parvasaṅgrahaparva]
+
+> अवाप्य दिव्यान्यस्राणि गुर्वर्थं सव्यसाचिना। निवातकवचैरयुद्धं हिरण्यपुरवासिभिः ॥ १८४ ॥
+
+**Translation:** "And having acquired divine weapons, Savyasācin's battle for his preceptor's fee with the Nivātakavacas dwelling in Hiraṇyapura."
+**What happens:** Heaven's tuition paid in demon blood.
+**Word by word:** *avāpya divyāny astrāṇi* — "having got divine weapons"; *gurvarthaṁ savyasācinā* — "for teacher's-sake, by the Left-handed"; *nivātakavacair ayuddham* — "with Nivātakavacas, battle"; *hiraṇyapuravāsibhiḥ* — "with Golden-city dwellers."
+**Imagery, sound & craft:** *Gurvartham* (for the teacher's sake): celestial arms amortized — heaven's scholarship repaid in war.
+**The human moment:** Arjuna the student-soldier: Indra's pupil sent to collect the gods' bad debts — graduation by massacre.
+**Significance:** The Daitya-wars (185's Paulomas/Kālakeyas): Arjuna fighting the gods' wars before men's — Kurukṣetra rehearsed in gold cities.
+
+## 1.2.185 — Paulomas and Kālakeyas [Parvasaṅgrahaparva]
+
+> निवातकवचैधोरैदानवैः सुरशत्रुभिः। पौलोमैः कालकेयैश्च यत्र युद्धं किरीटिनः ॥ १८५ ॥
+
+**Translation:** "Wherein took place the battle of the diademed Arjuna with the dreadful Nivātakavaca Dānavas, foes of the gods, and with the Paulomas and Kālakeyas."
+**What happens:** Three demon hosts, one diadem.
+**Word by word:** *nivātakavacair ghorair dānavaiḥ* — "with dread Nivātakavaca Dānavas"; *suraśatrubhiḥ* — "with god-foes"; *paulomaiḥ kālakeyaiś ca* — "and with Paulomas and Kālakeyas"; *yatra yuddhaṁ kirīṭinaḥ* — "wherein, the battle of the Diademed."
+**Imagery, sound & craft:** *Ghoraiḥ … suraśatrubhiḥ*: dread piled on enmity — the catalogue armoring its demons in adjectives before Arjuna strips them.
+**The human moment:** The lone archer against cities in the sky: the Vana's greatest mismatch — one man's fee-work against nations.
+**Significance:** Hiraṇyapura's fall (gods watching, Mātali driving): the weapons proved before witnesses — heaven auditing its graduate.
+
+## 1.2.186 — Told to the king; weapons displayed [Parvasaṅgrahaparva]
+
+> वधश्चैषां समाख्यातो राज्ञस्तेनैव धीमता। असत्रसंदर्शनारम्भो धर्मराजस्य सन्निधौ ॥ १८६ ॥
+
+**Translation:** "The slaying of those Dānavas was recounted to the king by that wise one himself; and the commencement of displaying the celestial weapons in the presence of Dharmarāja."
+**What happens:** Arjuna narrates; then begins the fateful demonstration.
+**Word by word:** *vadhaś caiṣāṁ samākhyāto* — "and their slaying, was told"; *rājñas tenaiva dhīmatā* — "to the king, by that wise one"; *astrasaṁdarśanārambho* — "of weapon-showing, the start"; *dharmarājasya sannidhau* — "in Dharma-king's presence."
+**Imagery, sound & craft:** *Samākhyātaḥ … ārambhaḥ*: telling then showing — narrative before spectacle, report before rehearsal.
+**The human moment:** The returned hero showing his brothers what heaven gave: pride's exhibition — and Nārada (187) arriving to stop the encore.
+**Significance:** The display's beginning (187's veto): celestial weapons too hot for earthly eyes — the catalogue warning what the war will ignore.
+
+## 1.2.187 — Nārada vetoes; descent [Parvasaṅgrahaparva]
+
+> पार्थस्य प्रतिषेध्छ नारदेन सुर्षिणा। अवरोहणं पुनश्चैव पाण्डूनां गन्धमादनात् ॥ १८७ ॥
+
+**Translation:** "The prohibition of Pārtha by the divine sage Nārada, and the descent once more of the Pāṇḍavas from Gandhamādana."
+**What happens:** The show stopped; the mountain left.
+**Word by word:** *pārthasya pratiṣedhaś ca* — "and Pārtha's forbidding"; *nāradena surarṣiṇā* — "by Nārada, god-seer"; *avarohaṇaṁ punaś caiva* — "and the down-going, again"; *pāṇḍūnāṁ gandhamādanāt* — "of the Pāṇḍus, from Gandhamādana."
+**Imagery, sound & craft:** *Pratiṣedhaḥ … avarohaṇam*: veto then descent — heaven's "enough" sending the exiles downhill.
+**The human moment:** Nārada grounding the gods' graduate: power displayed is power endangered — the sage saving the weapons for their hour.
+**Significance:** Gandhamādana quitted (176's arrival reversed): the mountain-movement over — the Vana descends to Kāmyaka's plains.
+
+## 1.2.188 — Bhīma seized by the serpent [Parvasaṅgrahaparva]
+
+> भीमस्य ग्रहणं चात्र पर्वताभोगवर्ष्मणा। भुजगेन्द्रेण बलिना तस्मिन्सुगहने वने ॥ १८८ ॥
+
+**Translation:** "And herein the capture of Bhīma in that dense forest by the mighty serpent-king, whose body had the vast bulk of a mountain."
+**What happens:** The strongman gripped by coils; Nahuṣa's hunger meets its match.
+**Word by word:** *bhīmasya grahaṇaṁ cātra* — "and Bhīma's seizing, herein"; *parvatābhogavarṣmaṇā* — "by mountain-expanse-bodied"; *bhuja gendreṇa balinā* — "by the snake-king, mighty"; *tasmin sugahane vane* — "in that very-thick forest."
+**Imagery, sound & craft:** *Parvatābhogavarṣman* (mountain-bulk-bodied): the serpent as landscape — Bhīma gripped by geography.
+**The human moment:** Strength helpless in coils: Bhīma the crusher crushed — muscle meeting the one bond force cannot break.
+**Significance:** Nahuṣa (the fallen king asking questions): Indra's predecessor reduced to interrogating travelers — pride's zoology.
+
+## 1.2.189 — Freed by answers; back to Kāmyaka [Parvasaṅgrahaparva]
+
+> अमोक्षयद्यत्र चैनं प्रश्नानुक्त्वा युधिष्ठिरः। काम्यकागमनं चैव पुनस्तेषां महात्मनाम् ॥ १८९ ॥
+
+**Translation:** "Wherein Yudhiṣṭhira freed him by answering the questions; and the return once more of those high-souled ones to Kāmyaka forest."
+**What happens:** Wisdom does what strength couldn't; camp moves back.
+**Word by word:** *amokṣayad yatra cainaṁ* — "wherein he freed him"; *praśnān uktvā yudhiṣṭhiraḥ* — "the questions having spoken, Yudhiṣṭhira"; *kāmyakāgamanaṁ caiva* — "and the Kāmyaka-coming"; *punas teṣāṁ mahātmanām* — "again, of those great-souled."
+**Imagery, sound & craft:** *Praśnān uktvā* ("questions, having spoken"): answers as keys — the lock was ignorance, thepick was dharma.
+**The human moment:** The strong brother owing his life to the "weak" one's learning: Yudhiṣṭhira's scholarship saving Bhīma's strength — the epic's division of labor, vindicated.
+**Significance:** The Yakṣa-praśna's twin (Nahuṣa's questions prefigure the crane's): wisdom-exams bracketing the Vana — answer or die, twice.
+
+## 1.2.190 — Vāsudeva visits [Parvasaṅgrahaparva]
+
+> तत्रस्थांश्च पुनर्देष्टर पाण्डवान्परुषर्षभान्। वासुदेवस्यागमनमत्रैव परिकीर्तितम् ॥ १९० ॥
+
+**Translation:** "And the arrival of Vāsudeva to see once again those bulls among men, the Pāṇḍavas dwelling there, is celebrated right here."
+**What happens:** Kṛṣṇa comes to look at his cousins.
+**Word by word:** *tatrasthāṁś ca punar draṣṭum* — "and, dwelling-there, again to see"; *pāṇḍavān puruṣarṣabhān* — "the Pāṇḍavas, men-bulls"; *vāsudevasyāgamam* — "Vāsudeva's coming"; *atraiva parikīrtitam* — "right here, celebrated."
+**Imagery, sound & craft:** *Puruṣarṣabhān* (men-bulls): the exiles ennobled even in rags — Kṛṣṇa's gaze restoring their titles.
+**The human moment:** The ally checking his investment: Kṛṣṇa touring the forest camp — affection auditing endurance.
+**Significance:** The visit frames Mārkaṇḍeya (191): Kṛṣṇa present for the ancient's arrival — the old god meeting the older sage.
+
+## 1.2.191 — Mārkaṇḍeya's session: Pṛthu [Parvasaṅgrahaparva]
+
+> मार्कण्डेयसमास्यायामुपाख्यानानि सर्वशः। पृथो्वैन्यस्य यत्रोक्तमाख्यानं परमर्षिणा ॥ १९१ ॥
+
+**Translation:** "All the sub-narratives in the session with Mārkaṇḍeya, wherein the narrative of Pṛthu son of Vena was told by the supreme sage."
+**What happens:** The deathless sage holds court; earth's first king milked from chaos.
+**Word by word:** *mārkaṇḍeyasamāsyāyām* — "in Mārkaṇḍeya's sitting-together"; *upākhyānāni sarvaśaḥ* — "the sub-tales, all"; *pṛthor vainyasya yatroktam* — "wherein, of Vena's-son Pṛthu, was told"; *ākhyānaṁ paramarṣiṇā* — "the tale, by the supreme seer."
+**Imagery, sound & craft:** *Samāsyā* (sitting-together): tales as convocation — the ancient holding seminar in exile.
+**The human moment:** Mārkaṇḍeya, who survived the deluge, telling kingship's origin to a king without kingdom: legitimacy lectured to the dispossessed.
+**Significance:** Pṛthu (the earth-milker, first consecrated king): kingship's charter told where kingship is lost — the Vana's political theory.
+
+## 1.2.192 — Sarasvatī, Tārkṣya, the Fish [Parvasaṅgrahaparva]
+
+> संवादश्च सरस्वत्यास्ताक्ष्यरषेः सुमहात्मनः। मत्स्योपाख्यानमत्रैव प्रोच्यते तदनन्तरम् ॥ १९२ ॥
+
+**Translation:** "The dialogue of Sarasvatī with the great-souled sage Tārkṣya, and immediately thereafter the narrative of the Fish is proclaimed right here."
+**What happens:** River debates sage; then the Flood.
+**Word by word:** *saṁvādaś ca sarasvatyās* — "and the dialogue, of Sarasvatī"; *tārkṣyarṣeḥ sumahātmanaḥ* — "with Tārkṣya-seer, great-souled"; *matsyopākhyānam atraiva* — "the Fish-tale, right here"; *procyate tadanantaram* — "is told, right after."
+**Imagery, sound & craft:** *Tadanantaram* ("right after"): tales chained — dialogue then deluge, argument then ark.
+**The human moment:** A river arguing philosophy with a sage: the Vana's strangest seminar — water debating merit.
+**Significance:** Matsya (Manu's fish, the Flood): the deluge inside the exile — Mārkaṇḍeya, who floated it as a boy, telling his own survival.
+
+## 1.2.193 — Old lore: Indradyumna, Āṅgirasa [Parvasaṅgrahaparva]
+
+> मार्कण्डेयसमास्या च पुराणं परिकीर्त्यते। ऐन्द्र्यम्नामुपाख्यानं तथैवाङ्गिरसं स्मृतम् ॥ १९३ ॥
+
+**Translation:** "And the ancient lore of the Mārkaṇḍeya-samāsyā is celebrated, along with the narrative of Indradyumna and likewise the Āṅgirasa tale is recorded."
+**What happens:** Purāṇa proper: a king outliving his fame, a sage-line's lore.
+**Word by word:** *mārkaṇḍeyasamāsyā ca* — "and of Mārkaṇḍeya's session"; *purāṇaṁ parikīrtyate* — "the old-lore is celebrated"; *aindradyumnam upākhyānaṁ* — "the Indradyumna sub-tale"; *tathaivāṅgirasaṁ smṛtam* — "and likewise the Āṅgirasa, recorded."
+**Imagery, sound & craft:** *Purāṇam* ("old"): the catalogue naming the genre inside itself — the epic citing its younger sibling.
+**The human moment:** Indradyumna falling from heaven when his fame ran out: glory as perishable merit — the exiles hearing that even heaven evicts.
+**Significance:** Fame's mortality (Indradyumna's return by remembered goodness): the Vana's consolation to the famous-now-nameless.
+
+## 1.2.194 — The devoted wife; Draupadī and Satyabhāmā [Parvasaṅgrahaparva]
+
+> पतिव्रतायाश्चाख्यानं तथैवाङ्गिरसं स्मृतम्। द्रौपद्याः कीर्तितश्चात्र संवादः सत्यभामया ॥ १९४ ॥
+
+**Translation:** "The narrative of the devoted wife and likewise the Āṅgirasa tale are recorded; and herein is celebrated the dialogue of Draupadī with Satyabhāmā."
+**What happens:** Wifely dharma debated: sage's tale, then queens' talk.
+**Word by word:** *pativratāyāś cākhyānaṁ* — "and the devoted-wife's tale"; *tathaivāṅgirasaṁ smṛtam* — "and likewise the Āṅgirasa, recorded" (the catalogue's own doublet of 193 — kept as found); *draupadyāḥ kīrtitaś cātra* — "and of Draupadī, celebrated here"; *saṁvādaḥ satyabhāmayā* — "the dialogue, with Satyabhāmā."
+**Imagery, sound & craft:** Tale then talk: *ākhyānam … saṁvādaḥ* — prescription then conversation — dharma first preached, then discussed by its practitioners.
+**The human moment:** Two queens comparing husbands: Draupadī's five against Satyabhāmā's one — domestic management as statecraft, co-wifery as expertise.
+**Significance:** The Strīdharma (Draupadī instructing Satyabhāmā): the epic's conduct-manual voiced by its most-tried wife — authority earned in fire.
+
+## 1.2.195 — Dvaitavana again; Ghoṣayātrā [Parvasaṅgrahaparva]
+
+> पुनर्वैतवनं चैव पाण्डवाः समुपागताः। घोषयात्रा च गन्धर्वर्यत्र ब्द्धः सुयोधनः ॥ १९५ ॥
+
+**Translation:** "And the Pāṇḍavas returned once more to Dvaitavana, and the cattle-station expedition, wherein Suyodhana was bound by the Gandharvas."
+**What happens:** Camp moves back; Duryodhana's "inspection" ends in ropes.
+**Word by word:** *punar dvaitavanaṁ caiva* — "and again to Dvaitavana"; *pāṇḍavāḥ samupāgatāḥ* — "the Pāṇḍavas came together"; *ghoṣayātrā ca* — "and the cattle-station-going"; *gandharvair yatra baddhaḥ suyodhanaḥ* — "by Gandharvas, where bound was Suyodhana."
+**Imagery, sound & craft:** *Suyodhana* (Good-fighter — the catalogue's cold courtesy-name): bound, the honorific kept — mockery by formality.
+**The human moment:** The "cattle-inspection" that was really gloating, captured by real Gandharvas: schadenfreude interrupted by superior force.
+**Significance:** Ghoṣayātrā (147's plot reborn as farce): the murder-trip become humiliation-trip — Citrasena binding the would-be binder.
+
+## 1.2.196 — Bound, freed; the deer-dream [Parvasaṅgrahaparva]
+
+> हरियमाणस्तु मन्दात्मा मोक्षितोऽसौ किरीटिना। धर्मराजस्य चात्रैव मृगस्वप्ननिदर्शनात् ॥ १९६ ॥
+
+**Translation:** "Being carried off, that dull-witted one was freed by the diademed Arjuna; and right here, prompted by Dharmarāja's dream-vision of the deer."
+**What happens:** Arjuna frees his jailer-to-be; dreaming deer beg the camp to move.
+**Word by word:** *hriyamāṇas tu mandātmā* — "being dragged, the dull-souled"; *mokṣito 'sau kirīṭinā* — "he was freed by the Diademed"; *dharmarājyasya cātraiva* — "and of Dharmarāja, right here"; *mṛgasvapnanidarśanāt* — "from the deer-dream's showing."
+**Imagery, sound & craft:** *Mandātmā* (dull-souled) freed by *kirīṭinā* (the Diademed): contempt and rescue in one breath — the catalogue sneering as it saves.
+**The human moment:** Yudhiṣṭhira freeing Duryodhana who will enslave him: mercy extended to the merciless — dharma's extravagance, Arjuna's obedience.
+**Significance:** Mṛgasvapna (the spared deer begging departure — too few left to hunt): the forest itself asking the exiles to leave — ecology as eviction.
+
+## 1.2.197 — Kāmyaka again; Grain-Measure [Parvasaṅgrahaparva]
+
+> काम्यके काननश्रेष्ठ पुनर्गमनमुच्यते। ब्रीहिद्रीणिकमाख्यानमत्रैव बहुविस्तरम् ॥ १९७ ॥
+
+**Translation:** "Their return to Kāmyaka, best of forests, is told; and right here is the highly extensive narrative of the Measure of Grain."
+**What happens:** Camp moves at the deer's request; a sage's rice-miracle told.
+**Word by word:** *kāmyake kānanaśreṣṭhe* — "to Kāmyaka, forest-best"; *punar gamanam ucyate* — "again, the going is told"; *vrīhidrauṇikam ākhyānam* — "the Grain-Droṇa tale"; *atraiva bahuvistaram* — "right here, much-expanded."
+**Imagery, sound & craft:** *Kānanaśreṣṭhe* ("forest-best"): Kāmyaka superlatived at the return — home by acclamation.
+**The human moment:** A forest begging its guests to leave, guests complying: the exiles' strange courtesy — hunted out by the hunted.
+**Significance:** Vrīhidrauṇika (the inexhaustible grain-vessel): hunger's answer, again — the Vana stocking miracles against want.
+
+## 1.2.198 — Durvāsas; Jayadratha seizes Draupadī [Parvasaṅgrahaparva]
+
+> दुर्वाससोऽप्युपाख्यानमत्रैव परिकीर्तितम्। जयद्रथेनापहारो द्रौपद्याश्चाश्रमान्तरात् ॥ १९८ ॥
+
+**Translation:** "Right here is celebrated the sub-narrative of Durvāsas, and the abduction of Draupadī by Jayadratha from within the hermitage."
+**What happens:** The irascible fed (by miracle); the queen dragged from home.
+**Word by word:** *durvāsaso 'py upākhyānam* — "also Durvāsas' sub-tale"; *atraiva parikīrtitam* — "right here, celebrated"; *jayadrathenāpahāro* — "by Jayadratha, the seizure"; *draupadyāś cāśramāntarāt* — "and of Draupadī, from hermitage-inside."
+**Imagery, sound & craft:** *Āśramāntarāt* ("from inside the retreat"): violation's preposition — safety's innermost breached.
+**The human moment:** Kṛṣṇa's miracle-leaf feeding Durvāsas' thousands (grace against rage), then the queen seized while husbands hunt: protection failing twice — hunger answered, honor attacked.
+**Significance:** Draupadīharaṇa (the Vana's second abduction-attempt): Jayadratha's lust pricing the war's fourteenth day — Abhimanyu's death already mortgaged here.
+
+## 1.2.199 — Wind-speed pursuit; five tufts [Parvasaṅgrahaparva]
+
+> यत्रैनमन्वयाद्भीमो वायुवेगसमो जवे। चक्रे चैनं पञ्चशिखं यत्र भीमो महाबलः ॥ १९९ ॥
+
+**Translation:** "Wherein mighty Bhīma, equal to the wind in speed, pursued him and shaved him into five tufts, where Bhīma the mighty."
+**What happens:** The abductor run down and tonsured into shame.
+**Word by word:** *yatra enam anvayād bhīmo* — "where him pursued Bhīma"; *vāyuvegasamo jave* — "wind-speed-equal in speed"; *cakre cainaṁ pañcaśikham* — "and made him, five-tufted"; *yatra bhīmo mahābalaḥ* — "where Bhīma, mighty-strong."
+**Imagery, sound & craft:** *Vāyuvegasamaḥ* (wind-speed's peer): the Wind's son outrunning wind — paternity proved in pursuit.
+**The human moment:** Five tufts for five husbands' insult: Bhīma the barber — humiliation measured in hair, mercy in leaving the scalp.
+**Significance:** Jayadratha spared (for Yudhiṣṭhira's sake, Gāndhārī's): the shave that buys Abhimanyu's death — mercy mispriced, again.
+
+## 1.2.200 — Rāmāyaṇa, extensive; Rāvaṇa falls [Parvasaṅgrahaparva]
+
+> रामायणमुपाख्यानमत्रैव बहुविस्तरम्। यत्र रामेण विक्रम्य निहतो रावणो युधि ॥ २०० ॥
+
+**Translation:** "And right here is the highly extensive Rāmāyaṇa sub-narrative, wherein Rāma, displaying valor, slew Rāvaṇa in battle."
+**What happens:** The other epic, told whole inside this one.
+**Word by word:** *rāmāyaṇam upākhyānam* — "the Rāma-going, sub-tale"; *atraiva bahuvistaram* — "right here, much-expanded"; *yatra rāmeṇa vikramya* — "wherein, by Rāma, with valor"; *nihato rāvaṇo yudhi* — "was slain, Rāvaṇa, in war."
+**Imagery, sound & craft:** *Bahuvistaram* ("much-expanded" — 197's word reused): the catalogue's flag for its longest loans.
+**The human moment:** Exiles hearing of exile: Rāma's fourteen years for Yudhiṣṭhira's thirteen — precedent as comfort, Sītā's fire for Draupadī's shame.
+**Significance:** Rāmopākhyāna (Mārkaṇḍeya's balm for abduction-grief): epic inside epic — the Mahābhārata shelving its sibling whole.
 
 ---
 
-## 1.2.181 — Ārṣṭiṣeṇa's hermitage, Pāñcālī's urging [Parvasaṅgrahaparva]
+## Story Analysis
 
-> । आर्टिटिषेणाश्रमे चैषां गमनं वास एव च। १ प्रोत्साहनं च पाञ्चाल्या भीमस्यात्र महात्मनः
+**Climb, return, display, veto.** The batch ascends Kailāsa (182), reunites the brothers (183), wars the sky-demons (184–185), shows the weapons (186), and is stopped (187). Triumph's arc — permitted, then capped: heaven lends, Nārada limits.
 
-**What happens:** The Pāṇḍavas go to the hermitage of the sage Ārṣṭiṣeṇa and dwell there for a time. In that place Pāñcālī — Draupadī, the princess of Pañcāla — urges the high-souled Bhīma to win the flowers she had seen. The verse is a signpost for the whole Gandhamādana episode, not the episode itself.
+**Wisdom ransoms strength.** Nahuṣa grips (188), Yudhiṣṭhira answers (189): the Vana's second answer-or-die — the scholar ransoming the strongman, twice-told (176's Aṣṭāvakra rhyming).
 
-**Word-by-word:** *ārṣṭiṣeṇāśrame* — at Ārṣṭiṣeṇa's hermitage (*āśrama* = a sage's retreat); *gamanam* — going; *vāsaḥ* — dwelling, sojourn; *protsāhanam* — urging, spurring on (*pra-utsah*); *pāñcālyāḥ* — of the Pāñcālī, Draupadī; *bhīmasya mahātmanaḥ* — of Bhīma, the high-souled one. The abstract nouns in *-ana* are the catalogue's favourite shape: actions reduced to headings.
+**The ancient's seminar.** Mārkaṇḍeya's session (191–194): Pṛthu, Sarasvatī, Fish, Indradyumna, devoted wife, queens' talk — kingship, deluge, fame, fidelity in one sitting: the deluge-survivor lecturing the flood's victims.
 
-**Craft:** The first pāda pairs *gamanam* with *vāsaḥ* — going and staying — so travel becomes an itinerary. The second puts Draupadī's wish and Bhīma's strength in a single line, a small picture of the whole episode: she wants, he climbs. Nothing is dramatised; the verse is a table of contents with a pulse.
+**Abduction and epic.** Ghoṣayātrā's farce (195–196), Jayadratha's crime (198–199), Rāma's war (200): insult, seizure, and the other epic — the batch ending with Rāvaṇa's fall as Draupadī's comfort.
 
-**The human moment:** Draupadī is not a passive prize here; she sets her husband a task with the particularity of a dream. Bhīma is being asked to prove love by fetching flowers, the epic's mightiest hero reduced to a commission. The warmth of the household and the danger of the mountain sit inside one manageable errand.
+## Characters
 
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†) — omitted in BORI CE and preserved in Kumbhakonam and Chitrashala Nīlakantha. It is the first of the Vulgate-only bridges (181–183, 185) between the 1.2.176–180 block and Arjuna's weapons at 184. The hermitage also repeats the floral-expedition frame already announced at 1.2.178–179.
+- **Arjuna the returned** — fee-warrior (184–185), narrator (186), rescuer (196): heaven's graduate working his passage home.
+- **Bhīma the seized and seizer** — gripped (188), pursuing (199): coils endured, tufts cut — strength humbled then vindicated.
+- **Mārkaṇḍeya** — deathless lecturer (191–194): deluge-boats, devoted wives, drowned fame — antiquity tutoring exile.
+- **Draupadī** — urger (181), debated (194), seized (198): goad, conversationalist, victim — the batch's most-moved piece.
 
-## 1.2.182 — The ascent of Kailāsa [Parvasaṅgrahaparva]
+## Themes
 
-> कैलासारोहणं प्रोक्तं यत्र यक्षैर्बलोत्कटैः। । युद्धरमासीन्महाघोरं मणिमत्प्रमुखैः सह
+- Triumph capped — weapons shown, then sheathed.
+- Wisdom ransoming strength — answers for coils.
+- Antiquity tutoring exile — deluge for drought.
+- Abduction answered — tufts for seizure, Rāma for grief.
 
-**What happens:** Bhīma climbs Mount Kailāsa. There he fights a most dreadful battle with enormously strong Yakṣas led by Maṇimat. This is the second flower-quest: the first raid on Kubera's pond was at 1.2.178, and this one is on the mountain itself.
+**What comes next:** [1.2.201–220](parvasangraha_1_2_201-220.md) — the forest's last wonders, Sāvitrī, and the turn to Virāṭa.
 
-**Word-by-word:** *kailāsārohaṇam* — the ascent of Kailāsa (*ārohaṇa* = climbing); *proktam* — declared, told; *yatra* — where; *yakṣaiḥ balotkaṭaiḥ* — by Yakṣas of excessive, terrible strength (*bala* + *utkaṭa*); *yuddham mahāghoram* — a very dreadful battle; *maṇimat-pramukhaiḥ* — headed by Maṇimat (*pramukha* = foremost).
+## Recension note
 
-**Craft:** *Yuddham mahāghoram* lands in the second pāda just after *yatra*, so "where" and "battle" carry the line. *Balotkaṭaiḥ* is a compound that sounds swollen, exactly what it describes. The verse spends its whole budget on the opponents, never naming Bhīma — the hero is the silence around the fight.
+Kailāsa–Kubera–Arjuna-return (182–183) and Daitya-wars (184–185) are common inheritance; the weapon-display and Nārada's veto (186–187) stand in both. Nahuṣa (188–189) and Mārkaṇḍeya's Pṛthu–Matsya cluster (191–192) are stable; the Indradyumna/Āṅgirasa doublet (193–194 repeats Āṅgirasa) is KM's own — BORI tidies it, KM keeps both. Ghoṣayātrā (195–196) and Jayadratha (198–199) order is undisputed; Rāmāyaṇa (200) closes the movement in every telling.
 
-**The human moment:** A hero's strength is measured by the size of what resists him. A climb that began as flower-gathering becomes a war with the mountain's own guards. Pleasure and terror are the same event seen from two sides.
+**Embedding-confirmed resonances:**
 
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†); the apparatus calls this a Vulgate doublet of 1.2.179, since both summarise Bhīma against Maṇimat's Yakṣas. The two reflect distinct Vanaparva flower expeditions (3.150–155 and 3.160–161). Its absence in BORI CE is why the recapitulation is noticeably shorter there.
-
-## 1.2.183 — Kubera's welcome, Arjuna's return [Parvasaṅgrahaparva]
-
-> । समागमश्च पाण्डूनां यत्र वैश्रवणेन च। । समागमश्चार्जुनस्य तत्रैव भ्रातृभिः सह
-
-**What happens:** The Pāṇḍavas meet Vaiśravaṇa — Kubera, lord of wealth and guardian of the north. In that very place Arjuna is reunited with his brothers. A hostile mountain becomes a hospitable court in one line.
-
-**Word-by-word:** *samāgamaḥ* — meeting, coming together; *pāṇḍūnām* — of the Pāṇḍavas; *vaiśravaṇena* — with Vaiśravaṇa (Kubera, son of Viśrava); *arjunasya* — of Arjuna; *tatraiva* — right there, in that very place; *bhrātṛbhiḥ saha* — with his brothers.
-
-**Craft:** *Samāgamaḥ* opens both pādas, an anaphora that makes meeting the entire subject. The first meeting is with a god, the second with kin; the repetition quietly says that both are homecomings. *Tatraiva* pins the reunion to Kubera's hall, so hospitality is what allows it.
-
-**The human moment:** Arjuna has been away acquiring weapons while his brothers climbed and fought. The line's joy is recognition: the family is whole again. Kubera's welcome is the first moment in this block when no one is attacking.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†). With 181–182 it forms a three-verse Vulgate bridge from Bhīma's Yakṣa fight to Arjuna's Nivātakavaca campaign at 184. The reunion is the hinge on which the synopsis turns from Bhīma's errand to Arjuna's weapons.
-
-## 1.2.184 — The fee of weapons [Parvasaṅgrahaparva]
-
-> अवाप्य दिव्यान्यस्राणि गुर्वर्थं सव्यसाचिना। निवातकवचैरयुद्धं हिरण्यपुरवासिभिः
-
-**What happens:** Arjuna obtains celestial weapons. He then fights the Nivātakavacas in their city Hiraṇyapura as the fee he owes his preceptor. Savyasācin — "the left-handed archer" — is named for his skill rather than his birth.
-
-**Word-by-word:** *avāpya* — having obtained; *divyāni astraṇi* — divine weapons (*astra* = missile, weapon); *gurv-artham* — for the teacher's sake, as *gurudakṣiṇā*, the fee paid to a guru; *savyasācinā* — by Savyasācin, Arjuna, who draws the bow with his left hand; *nivātakavacaiḥ* — with the Nivātakavacas, Dānavas whose *kavaca* (armour) cannot be pierced; *ayuddham* — battle (the OCR form of *yuddham*); *hiraṇyapura-vāsibhiḥ* — by the dwellers in Hiraṇyapura, the Golden City.
-
-**Craft:** The verse puts purpose before fight: obtain the weapons, pay the teacher, then make war. The instrument becomes the price. The long compound *hiraṇyapura-vāsibhiḥ* slows the pāda, as though the golden city's walls had weight.
-
-**The human moment:** This is not revenge but payment. A pupil repays his teacher by doing the one thing only he can do. Pride is disciplined by obligation — Arjuna fights because he owes, not because he hates.
-
-**Significance:** BORI CE 1.2.121 — the only verse of 181–185 that BORI CE keeps, and it matches verbatim. BORI's 1.2.185 is absent; the Vulgate's 185 expands this line with the Paulomas and Kālakeyas. This single correspondence anchors an otherwise Vulgate-heavy stretch.
-
-## 1.2.185 — The diademed one's wider war [Parvasaṅgrahaparva]
-
-> 1 निवातकवचैधोरैदानवैः सुरशत्रुभिः। 1 पौलोमैः कालकेयैश्च यत्र युद्धं किरीटिनः
-
-**What happens:** The crowned Arjuna fights the dreadful Nivātakavaca Dānavas, foes of the gods, and also the Paulomas and Kālakeyas. The verse enlarges the previous one by adding two more demonic hosts. Kirīṭin — "the diademed one" — is Arjuna's royal name here.
-
-**Word-by-word:** *nivātakavacaiḥ dānavaiḥ* — with the Nivātakavaca Dānavas (*Dānava* = a host of asura-kin); *ghoraiḥ* — dreadful; *sura-śatrubhiḥ* — foes of the gods (*sura* = god, *śatru* = enemy); *paulomaiḥ* — the Paulomas; *kālakeyaiḥ* — the Kālakeyas, another Dānava branch; *kiriṭinā* — by the crowned one (Arjuna, wearing Indra's diadem); *yatra yuddham* — where the battle occurred.
-
-**Craft:** The list grows by accretion: Nivātakavacas, Paulomas, Kālakeyas — three names in two lines. The adjectives *ghoraiḥ sura-śatrubhiḥ* pile up before the foe is even named. The verse reads like a roll of honours for a battle the next verse will recount.
-
-**The human moment:** The epic keeps enlarging Arjuna's opponents because the scale of his fee must match the scale of his gift. Every added name is another reason the teacher was worth paying. The hero is measured by the company he defeats.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†); BORI CE 1.2.121 ends with the Nivātakavacas alone. The apparatus states that 185 expands 184 by adding the Paulomas and Kālakeyas. Its omission is a clean example of the Vulgate's taste for fuller lists.
-
-## 1.2.186 — The slaying recounted, the display begun [Parvasaṅgrahaparva]
-
-> 1 वधश्चैषां समाख्यातो राज्ञस्तेनैव धीमता। 1 असत्रसंदर्शनारम्भो धर्मराजस्य सन्निधौ
-
-**What happens:** The wise Arjuna himself recounts to King Yudhiṣṭhira how those Dānavas were slain. Then, in the presence of Dharmarāja, he begins to display his celestial weapons. Report turns into spectacle in a single verse.
-
-**Word-by-word:** *vadhaḥ* — slaying; *eṣām* — of these; *samākhyātaḥ* — recounted in full (*sam-ā-khyā*); *rājñaḥ* — to the king; *tenaiva dhīmatā* — by that wise man himself; *astra-saṃdarśana-ārambhaḥ* — the start of a weapon-display (*saṃdarśana* = showing); *dharma-rājasya sannidhau* — in the presence of Dharmarāja, Yudhiṣṭhira, the king who is *dharma* embodied.
-
-**Craft:** The verse balances *samākhyātaḥ* (telling) against *ārambhaḥ* (beginning): speech turns into show. *Dhīmatā* echoes the earlier Savyasācin — skill now has a voice. The mouthful *astra-saṃdarśanārambhaḥ* is heavy in the mouth, as if an arsenal were being unpacked.
-
-**The human moment:** Arjuna wants the weapons to be seen. A warrior's gratitude can become a demonstration, and a demonstration can become a danger. The king is the audience, but the weapons have their own momentum.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†); the whole 186–189 run is omitted there. The verse sets up 187, where Nārada stops the display — a check on martial pride the critical synopsis does not narrate at this point.
-
-## 1.2.187 — Nārada forbids the display [Parvasaṅgrahaparva]
-
-> 1 पार्थस्य प्रतिषेध्छ नारदेन सुर्षिणा। । अवरोहणं पुनश्चैव पाण्डूनां गन्धमादनात्
-
-**What happens:** The divine sage Nārada forbids Pārtha — Arjuna — to go on showing his weapons. The Pāṇḍavas then descend once more from Gandhamādana. The mountain cycle ends because an authority higher than any warrior says so.
-
-**Word-by-word:** *pārthasya* — of Pārtha (Arjuna, son of Pṛthā/Kuntī); *pratiṣedhaḥ* — prohibition (*prati-ṣidh*, "ward off"); *nārade na surarṣiṇā* — by Nārada, the god-sage (*sura-ṛṣi*); *avarohaṇam* — descent (*a-√ruh*); *punar eva* — once again; *gandhamādanāt* — from Gandhamādana, the fragrant mountain.
-
-**Craft:** The two halves are mirror images: a prohibition, then a departure. The digitized Kumbhakonam witness has a scribal typo here — *pratiṣaṃdhaścha* for *pratiṣedhaś ca* — recorded in the apparatus, though the sense is plain. The pāda *avarohaṇaṃ punaś caiva* keeps an archaic nine-syllable odd line in both Vulgate prints.
-
-**The human moment:** Nārada does not argue; he simply says no. That is enough, because the Pāṇḍavas accept that some powers must not be displayed for their own sake. Arjuna's obedience is as much a part of his greatness as his archery.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†). The apparatus flags both the typo and the archaic metre. The interruption makes it safe to keep a weapon-display in a story whose audience knows where those weapons will eventually be used.
-
-## 1.2.188 — Bhīma in the serpent's coils [Parvasaṅgrahaparva]
-
-> भीमस्य ग्रहणं चात्र पर्वताभोगवर्ष्मणा। । भुजगेन्द्रेण बलिना तस्मिन्सुगहने वने
-
-**What happens:** In that dense forest Bhīma is seized by a mighty serpent-king whose bulk is like a mountain. The serpent is Nahuṣa, the future king who falls from heaven. The strongest brother is caught by a body he cannot lift.
-
-**Word-by-word:** *bhīmasya grahaṇam* — the capture of Bhīma; *atra* — here; *parvata-ābhoga-varṣmaṇā* — with a body (*varṣman*) whose expanse (*ābhoga*) is a mountain (*parvata*); *bhujaga-indreṇa* — by the king of serpents (*bhujaga* = snake, *indra* = lord); *balinā* — by the powerful one; *tasmin sugahane vane* — in that very impenetrable forest (*su-gahana* = very dense).
-
-**Craft:** The instrument of capture is a simile turned into a body: *parvatābhoga-varṣmaṇā*. The compound is nearly as long as the snake. *Bhujagendra* promotes a serpent to a king, quietly preparing Nahuṣa's later sovereignty over the gods.
-
-**The human moment:** Bhīma, who raided Kubera's pond and fought Yakṣas, is now held by something that simply coils. Strength meets weight and loses. The forest itself seems to have grown teeth.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†). The episode gives the Vulgate a forest test resolved by wit rather than force, and it foreshadows Nahuṣa's later fall — a story the Adi Parva will tell in its own time.
-
-## 1.2.189 — Yudhiṣṭhira answers, Bhīma is freed [Parvasaṅgrahaparva]
-
-> 1 अमोक्षयद्यत्र चैनं प्रश्नानुक्त्वा युधिष्ठिरः। काम्यकागमनं चैव पुनस्तेषां महात्मनाम्
-
-**What happens:** Yudhiṣṭhira answers the serpent's questions and frees Bhīma. The high-souled ones then return to Kāmyaka forest. Liberation comes through the mind, not the mace.
-
-**Word-by-word:** *amokṣayat* — he released (*a-√muc*, causative: caused to be freed); *yatra* — where; *cainam* — him (Bhīma); *praśnān uktvā* — having answered the questions (*praśna* = question); *yudhiṣṭhiraḥ* — Yudhiṣṭhira; *kāmyaka-āgamanam* — the coming to Kāmyaka; *punas* — again; *teṣām mahātmanām* — of those high-souled ones.
-
-**Craft:** The verse turns on *praśnān uktvā* against *amokṣayat*: words are the instrument of release. The sandhi-joined *cainam* keeps Bhīma as the object of both acts. The second pāda is a quiet homecoming after a riddle.
-
-**The human moment:** Yudhiṣṭhira does not strike the serpent; he answers it. The eldest brother's authority is intellectual and moral, and Bhīma's life depends on it. There is affection in the verse's economy — no speeches, just the answer and the walk back.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†). The Nahuṣa riddle episode is absent from BORI CE here, so the Vulgate preserves a side of Yudhiṣṭhira — the question-answerer — that the critical synopsis compresses away. Kāmyaka is the forest these brothers keep returning to.
-
-## 1.2.190 — Vāsudeva comes visiting [Parvasaṅgrahaparva]
-
-> । तत्रस्थांश्च पुनर्देष्टर पाण्डवान्परुषर्षभान्। वासुदेवस्यागमनमत्रैव परिकीर्तितम्
-
-**What happens:** Vāsudeva — Kṛṣṇa — comes to see the Pāṇḍavas again where they dwell. He has come to look once more upon those bulls among men. The visitation closes the Gandhamādana/Kāmyaka sequence on a note of friendship.
-
-**Word-by-word:** *tatra-sthān* — those dwelling there; *punaḥ* — again; *draṣṭum* — to see (infinitive of purpose); *pāṇḍavān* — the Pāṇḍavas; *puruṣa-ṛṣabhān* — bulls among men (*ṛṣabha* = bull, an epic epithet for a foremost man); *vāsudevasya āgamanam* — the arrival of Vāsudeva, son of Vasudeva (Kṛṣṇa); *atraiva parikīrtitam* — celebrated right here.
-
-**Craft:** The purpose infinitive *draṣṭum* comes before its object, so seeing precedes the seen. *Puruṣarṣabhān* is a bull-image applied to men — the epic's way of making strength respectable. *Atraiva* is the catalogue's finger pointing at a place in the scroll.
-
-**The human moment:** After weapons, serpents and exile, Kṛṣṇa simply drops in. The line assumes a friendship needing no explanation. Its warmth is structural: the ally arrives just before the Mārkaṇḍeya cycle begins.
-
-**Significance:** BORI CE 1.2.175, but line 1 is Kumbhakonam-only (†) — a partial and anomalous mapping: 175 sits far outside the 1.2.121–126 band used by neighbouring verses, and the apparatus says all five stanzas 186–190 belong to the Vulgate synopsis omitted from BORI CE. Treat the tag as a hemistich correspondence, not a full-verse identity. The digitized witness also has the typo *paruṣarṣabhān* for *puruṣarṣabhān*.
-
-## 1.2.191 — The Mārkaṇḍeya session and Pṛthu [Parvasaṅgrahaparva]
-
-> मार्कण्डेयसमास्यायामुपाख्यानानि सर्वशः। 1 पृथो्वैन्यस्य यत्रोक्तमाख्यानं परमर्षिणा
-
-**What happens:** All the sub-narratives told while the Pāṇḍavas sat with Mārkaṇḍeya are gathered under one heading. Among them is the story of Pṛthu, son of Vena, told by that supreme sage. This verse opens the great Mārkaṇḍeya cycle of the synopsis.
-
-**Word-by-word:** *mārkaṇḍeya-samāsyāyām* — in the "sitting with Mārkaṇḍeya" (*sam-āsā* = session, the name of the whole cycle); *upākhyānāni* — inset tales, stories inside the story (*upa-ā-khyā*); *sarvaśaḥ* — altogether, in all; *pṛthoḥ vainyasya* — of Pṛthu, son of Vena; *paramarṣiṇā* — by the supreme sage, Mārkaṇḍeya.
-
-**Craft:** The compound *mārkaṇḍeya-samāsyāyām* is a shelf-label: everything that follows is filed under one sage's session. *Sarvaśaḥ* promises completeness, and the next four verses spend themselves on individual titles. It is a table of contents inside a table of contents.
-
-**The human moment:** The Pāṇḍavas are listeners now. Clashes of weapons and riddles give way to long storytelling — the epic pausing to let another voice speak. Pṛthu's tale is the first door opened.
-
-**Significance:** BORI CE 1.2.124, with line 2 Kumbhakonam-only (†): BORI compresses the entire Mārkaṇḍeya cycle into a single hemistich there. The Vulgate's second line is its fuller inventory, so the mapping is partial. Pṛthu Vainya is the king whose story legitimises kingship, a theme the Adi Parva keeps revisiting.
-
-## 1.2.192 — Sarasvatī, Tārkṣya, and the Fish [Parvasaṅgrahaparva]
-
-> । संवादश्च सरस्वत्यास्ताक्ष्यरषेः सुमहात्मनः। | मत्स्योपाख्यानमत्रैव प्रोच्यते तदनन्तरम्
-
-**What happens:** Sarasvatī, goddess of speech and learning, holds a dialogue with the great-souled sage Tārkṣya. Immediately afterwards the Narrative of the Fish is proclaimed. A theological conversation is placed right beside a flood-story.
-
-**Word-by-word:** *saṃvādaḥ* — dialogue (*sam-vad*, speaking together); *sarasvatyāḥ* — of Sarasvatī, river-goddess and patron of speech; *tārkṣya-ṛṣeḥ* — of the sage Tārkṣya, the bird-sage linked to Garuḍa; *sumahātmanaḥ* — of the very great soul; *matsya-upākhyānam* — the Fish-episode (*matsya* = fish); *atraiva* — right here; *procyate* — is proclaimed; *tad-anantaram* — immediately after that.
-
-**Craft:** The verse is built on adjacency: *tad-anantaram* makes the Fish tale follow the dialogue as if one produced the other. The two genitives opening the first pāda — *sarasvatyās tārkṣya-ṛṣeḥ* — stage a polite contest between goddess and bird-sage. The second line's single long compound, *matsyopākhyānam*, lands like a splash.
-
-**The human moment:** A goddess questions a sage about the divine; the teaching arrives as a story about a fish. The epic hides philosophy inside adventure. The listener is invited to learn by being swept along.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†), because BORI's one hemistich at 1.2.124 stands for the whole cycle. The Matsyopākhyāna is the Mahābhārata's own flood-story, a counterpart to the later Manu tradition. Its presence here is one of the strongest structural echoes of the epic's reach beyond itself.
-
-## 1.2.193 — Purāṇa, Indradyumna, and the Āṅgirasa tale [Parvasaṅgrahaparva]
-
-> 1 मार्कण्डेयसमास्या च पुराणं परिकीर्त्यते। । ऐन्द्र्यम्नामुपाख्यानं तथैवाङ्गिरसं स्मृतम्
-
-**What happens:** The ancient lore of the Mārkaṇḍeya-samāsyā is celebrated. So are the tale of Indradyumna and the Āṅgirasa story — or, in a variant, the saga of Dhundhumāra. The verse is a list of lists, naming tales by their traditional labels.
-
-**Word-by-word:** *mārkaṇḍeya-samāsyā* — the Mārkaṇḍeya session; *purāṇam* — ancient lore, an "old tale" (*purā* = formerly); *parikīrtyate* — is declared, celebrated; *aindradyumnam* — the Indradyumna episode, named for a king; *upākhyānam* — inset narrative; *āṅgirasaṃ smṛtam* — the Āṅgirasa story, "remembered" (*smṛ* also names the category of *smṛti*, remembered tradition).
-
-**Craft:** The verse repeats the frame-word from 191, then offers three titles of increasing weight. *Smṛtam* is a quiet technical term: this is inherited memory, not invention. The apparatus notes an eyeskip — *tathaivāṅgirasaṃ smṛtam* from 194b crept into 193d, where Chitrashala Nīlakantha preserves the Dhundhumāra reading.
-
-**The human moment:** Names become a kind of hospitality: each title is a guest the storyteller seats. The audience need not know the plots yet — only that they exist. Memory is being catalogued as carefully as a war.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†). The apparatus records two faults: the spelling *aindradyumnām upākhyānam* for *aindradyumnam upākhyānam*, and the duplicated Āṅgirasa hemistich. This verse is a main reason the Vulgate's Mārkaṇḍeya section looks fuller than BORI's.
-
-## 1.2.194 — The devoted wife and two women talking [Parvasaṅgrahaparva]
-
-> पतिव्रतायाश्चाख्यानं तथैवाङ्गिरसं स्मृतम्। 1 द्रौपद्याः कीर्तितश्चात्र संवादः सत्यभामया
-
-**What happens:** The tale of the devoted wife is told, and likewise the Āṅgirasa story. Here too is celebrated the dialogue between Draupadī and Satyabhāmā. Two wives — one Pāṇḍava, one Yādava — discuss what fidelity means.
-
-**Word-by-word:** *pativratāyāḥ* — of the devoted wife (*pativratā* = one bound by a vow, *vrata*, to her husband); *ākhyānam* — narrative; *tathaivāṅgirasaṃ smṛtam* — and likewise the Āṅgirasa one is remembered; *draupadyāḥ* — of Draupadī; *kīrtitaḥ* — celebrated; *saṃvādaḥ* — dialogue; *satyabhāmayā* — with Satyabhāmā, Kṛṣṇa's wife.
-
-**Craft:** The verse repeats *tathaivāṅgirasaṃ smṛtam* verbatim from the previous line — the apparatus calls it an eyeskip, so the echo is a scribal fact as much as a poetic one. The second pāda turns from the abstract *pativratā* to two named women. That movement, from type to persons, is the verse's real art.
-
-**The human moment:** Draupadī and Satyabhāmā are not rivals here; they are interlocutors. Their subject is devotion, and the epic lets women define it between themselves. For a synopsis made mostly of titles, this is surprisingly intimate.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†). The Draupadī–Satyabhāmā dialogue is one of the Vulgate's precious additions to the Mārkaṇḍeya cycle. It foreshadows the many later moments when Draupadī argues a case rather than merely enduring one.
-
-## 1.2.195 — Back to Dvaitavana, Duryodhana bound [Parvasaṅgrahaparva]
-
-> । पुनर्वैतवनं चैव पाण्डवाः समुपागताः। घोषयात्रा च गन्धर्वर्यत्र ब्द्धः सुयोधनः
-
-**What happens:** The Pāṇḍavas go back once more to Dvaitavana. Then comes the cattle-station expedition, the Ghoṣayātrā, in which Suyodhana — Duryodhana — is bound by the Gandharvas. The verse turns from storytelling to an incident of open humiliation.
-
-**Word-by-word:** *punar* — again; *dvaitavanam* — Dvaitavana, the twin forest on the Yamunā; *samupāgatāḥ* — reached, approached; *ghoṣayātrā* — the cattle-station expedition (*ghoṣa* = herd, *yātrā* = expedition); *gandharvaiḥ* — by the Gandharvas, celestial musicians who fight here; *yatra baddhaḥ* — where he was bound; *suyodhanaḥ* — Suyodhana, Duryodhana's name, "very quarrelsome."
-
-**Craft:** The two halves are a journey and a trap. *Ghoṣayātrā* is a deceptively pastoral compound until *baddhaḥ* turns it into a cage. The name *Suyodhana* is placed last, so the humiliation falls on the word itself.
-
-**The human moment:** Duryodhana goes out to inspect the Pāṇḍavas' cattle and ends up tied by Gandharvas. The man who will later refuse to share a kingdom cannot keep his dignity in a forest. The comedy is sharp but not cruel — the epic knows this is a lesson, not a death.
-
-**Significance:** BORI CE 1.2.122, with line 1 Kumbhakonam-only (†): BORI keeps the Ghoṣayātrā half, while the return to Dvaitavana hemistich is Vulgate. The sequence is odd — 122 appears after 124 at 191 — so these tags follow different recensional orders, not a single running count.
-
-## 1.2.196 — Arjuna frees the dull-witted king [Parvasaṅgrahaparva]
-
-> । हरियमाणस्तु मन्दात्मा मोक्षितोऽसौ किरीटिना। । धर्मराजस्य चात्रैव मृगस्वप्ननिदर्शनात्
-
-**What happens:** The dull-witted Duryodhana, being carried off, is freed by the crowned Arjuna. And right here, prompted by Dharmarāja's dream-vision of a deer, the next move begins. The rescuer is the very man Duryodhana had tried to destroy.
-
-**Word-by-word:** *hriyamāṇaḥ* — being carried away (passive participle of √*hṛ*); *tu* — and/but; *manda-ātmā* — dull of mind (*manda* = slow, *ātman* = self); *mokṣitaḥ* — freed; *asau* — that one; *kiriṭinā* — by the crowned one, Arjuna; *dharma-rājasya* — of Dharmarāja, Yudhiṣṭhira; *mṛga-svapna-nidarśanāt* — from the pointing-out (*nidarśana*) of a deer-dream (*mṛga* = deer, *svapna* = dream).
-
-**Craft:** The verse opens with a passive participle, so Duryodhana is something being moved before he is someone acting. *Mandātmā* is the epic's mildest insult and therefore its most stinging. The second pāda pivots from rescue to dream, and that pivot is the verse's art.
-
-**The human moment:** Arjuna saves the man who hates him, because dharma requires it. There is no triumph in the line, only the fact of release. Yudhiṣṭhira's deer-dream then sends everyone back into the forest.
-
-**Significance:** BORI CE: Kumbhakonam Vulgate only (†). The dream of the deer is the hinge that takes the Pāṇḍavas back to Kāmyaka — the forest where the next cluster of tests waits.
-
-## 1.2.197 — Kāmyaka again, the Measure of Grain [Parvasaṅgrahaparva]
-
-> । काम्यके काननश्रेष्ठ पुनर्गमनमुच्यते। ब्रीहिद्रीणिकमाख्यानमत्रैव बहुविस्तरम्
-
-**What happens:** Their return to Kāmyaka, best of forests, is told. Right here too is the very extensive narrative of the Measure of Grain — the Mudgala story. A forest homecoming becomes the frame for a lesson about contentment.
-
-**Word-by-word:** *kāmyake kānana-śreṣṭhe* — in Kāmyaka, foremost of forests (*kānana* = forest, *śreṣṭha* = best); *punar-gamanam* — return, going again; *ucyate* — is told; *vrīhi-drauṇikam* — the "Measure of Grain" tale (*vrīhi* = paddy, *drauṇi* = a measure); *ākhyānam* — narrative; *bahu-vistaram* — very extensive (*bahu* = much, *vistara* = spread).
-
-**Craft:** The verse yokes a small word, *punargamanam*, to a big one, *bahu-vistaram*. That contrast is the epic's method: a short journey opens a long tale. *Kānanaśreṣṭhe* flatters the forest just before a story tests a hermit living in it.
-
-**The human moment:** Mudgala lives on a measure of grain a day and is tempted by heaven. The synopsis does not give the moral yet, but *bahu-vistaram* warns that the tale will be long enough to change a mind. Going home can begin a different kind of adventure.
-
-**Significance:** BORI CE 1.2.126, with line 1 Kumbhakonam-only (†); the apparatus assigns the return/Ghoṣayātrā hemistich to the Vulgate and the Mudgala reference to the BORI-attested part. The Mudgala tale is a rare epic argument that a little, honestly earned, is better than a heavenly reward.
-
-## 1.2.198 — Durvāsas's test, Draupadī's abduction [Parvasaṅgrahaparva]
-
-> । दुर्वाससोऽप्युपाख्यानमत्रैव परिकीर्तितम्। जयद्रथेनापहारो द्रौपद्याश्चाश्रमान्तरात्
-
-**What happens:** Right here is celebrated the sub-narrative of Durvāsas, the sage whose anger tests people. And right here is the abduction of Draupadī by Jayadratha from inside the hermitage. A story about a guest's test sits beside a crime against a wife.
-
-**Word-by-word:** *durvāsasaḥ* — of Durvāsas, the irascible ṛṣi; *upākhyānam* — inset tale; *atraiva parikīrtitam* — celebrated right here; *jayadrathena* — by Jayadratha, king of Sindhu; *apahāraḥ* — seizure, abduction (*apa-√hṛ*); *draupadyāḥ* — of Draupadī; *āśrama-antarāt* — from within the hermitage (*āśrama* = retreat, *antara* = inside).
-
-**Craft:** *Atraiva* anchors two consecutive verses at the same point on the scroll. *Āśramāntarāt* is precise: the seizure occurs inside the supposed safe place. The compound makes the hermitage itself complicit simply by being where the act happens.
-
-**The human moment:** Durvāsas tests a hospitality that can never be flawless; Jayadratha tests whether a woman alone in the forest is safe. Both stories ask what a household owes a guest and what a host owes those inside it. Draupadī's abduction is the sharper wound.
-
-**Significance:** BORI CE 1.2.123, with line 1 Kumbhakonam-only (†): BORI's hemistich speaks of returning to Lake Dvaitavana and omits Durvāsas, whose episode BORI also relegates to Vanaparva Appendix I. The apparatus calls this a substantive recensional difference, not a typo. Note that 198's tag (123) precedes 197's (126) — another non-linear mapping.
-
-## 1.2.199 — Bhīma's five-tuft vengeance [Parvasaṅgrahaparva]
-
-> यत्रैनमन्वयाद्भीमो वायुवेगसमो जवे। | चक्रे चैनं पञ्चशिखं यत्र भीमो महाबलः
-
-**What happens:** Mighty Bhīma, as fast as the wind, chases Jayadratha. He catches him and shaves his head into five tufts. The punishment is humiliating rather than fatal — a lesson written on a king's scalp.
-
-**Word-by-word:** *yatra* — where; *enam* — him (Jayadratha); *anvayāt* — pursued (*anu-√i*, went after); *bhīmaḥ* — Bhīma; *vāyu-vega-samaḥ jave* — equal to the wind in speed (*vega* = velocity, *java* = swiftness); *cakre* — he made; *cainam* — and him; *pañca-śikham* — five-tufted (*pañca* = five, *śikha* = lock of hair); *mahābalaḥ* — of great strength.
-
-**Craft:** The simile *vāyu-vega-samaḥ* gives the chase its wind, and *pañca-śikham* gives the revenge its absurd precision. The verse repeats *bhīmaḥ* in both pādas, a drumbeat of the avenger's name. The long compound for speed is answered by the short, blunt compound for the haircut.
-
-**The human moment:** Bhīma does not kill the man who took Draupadī; he makes him ridiculous. That choice says something about the Pāṇḍavas' restraint in the forest. Five brothers are avenged in five tufts — the number itself is a quiet signature.
-
-**Significance:** BORI CE 1.2.124, with line 2 Kumbhakonam-only (†): BORI replaces the five-tuft tonsure with a hemistich about Mārkaṇḍeya's narratives, a substantive substitution the apparatus flags. Nilakantha notes a variant *pañca-saṭam* for *pañca-śikham*. The tag 124 duplicates 191's 124, so the two cannot be the same verse — a mismatch to keep in view.
-
-## 1.2.200 — The Rāmāyaṇa inside the Mahābhārata [Parvasaṅgrahaparva]
-
-> रामायणमुपाख्यानमत्रैव बहुविस्तरम्। 1 यत्र रामेण विक्रम्य निहतो रावणो युधि
-
-**What happens:** Right here is the highly extensive Rāmāyaṇa sub-narrative. In it Rāma, having displayed his valour, kills Rāvaṇa in battle. This run of the catalogue ends by placing another epic inside itself.
-
-**Word-by-word:** *rāmāyaṇam* — the Rāmāyaṇa, the story of Rāma; *upākhyānam* — inset narrative; *atraiva* — right here; *bahu-vistaram* — highly extensive; *yatra* — wherein; *rāmeṇa* — by Rāma; *vikramya* — having shown valour (*vi-√kram*, step forth heroically); *nihataḥ* — slain; *rāvaṇaḥ* — Rāvaṇa, the ten-headed king of Laṅkā; *yudhi* — in battle.
-
-**Craft:** The verse closes with the oldest kind of ending: the hero steps forward and the demon falls. *Vikramya* is a participle of forward motion, and *nihataḥ* is its blunt result. Calling the tale *bahu-vistaram* admits that the inset story is far longer than the line that names it.
-
-**The human moment:** The Pāṇḍavas listen to another set of brothers, another exile, another abducted wife. Rāma's victory is a promise the Mahābhārata will not literally repeat — its own ending is harsher. The audience hears a happy ending inside an epic that refuses one.
-
-**Significance:** BORI CE 1.2.126, with line 2 Kumbhakonam-only (†): the Rāmopākhyāna reference is BORI-attested while the Rāvaṇa-slaying hemistich is Vulgate, so 200 shares 197's tag (126) despite wholly different content. The apparatus also says the continuous block 196–197, 200 is omitted in BORI CE; treat these as hemistich-level correspondences.
+- 1.2.182–183 — Kailāsa, Kubera, reunion: textual parallels to the Yakṣayuddha apparatus spreads.
+- 1.2.184–186 — fee-wars, display: self-resonance with the Nivātakavaca apparatus chapter-titles.
+- 1.2.191–194 — Mārkaṇḍeya session: parallels to the Mārkaṇḍeyasamāsyā apparatus commentary.
+- 1.2.195–200 — Ghoṣayātrā, deer-dream, Jayadratha, Rāma: parallels to the late-Vana apparatus spreads.
 
 ---
 
-## Story Analysis [Parvasaṅgrahaparva]
-
-The block opens where the previous one ended: with Bhīma on a mountain. Draupadī's urging at 1.2.181 turns a dream into an expedition, and the next two verses make that expedition a small odyssey — the sage's hermitage, the climb up Kailāsa, the fight with Maṇimat's Yakṣas, and then, suddenly, hospitality. Kubera's welcome at 1.2.183 is the first gentle scene in a chapter of catalogued violence, and it is also the stage on which Arjuna rejoins his brothers. The synopsis is brisk, but its sequence has a story-shape: desire sends one brother out, danger tests him, a god receives them all, and the family is reassembled before the next trial begins.
-
-That trial belongs to Arjuna. At 1.2.184 he comes into possession of celestial *astra*s — weapons that are nearly persons, each with a name and a power — and at once turns them into a *gurudakṣiṇā*, the fee owed to a teacher. The Nivātakavacas, whose *kavaca* (armour) cannot be pierced, are the first opponents; the Vulgate's 1.2.185 adds the Paulomas and Kālakeyas, as if one enemy were not enough to justify such a gift. Arjuna then tells the king what he did (1.2.186) and begins to display what he has (1.2.186) — and here the text inserts a check. Nārada, the *sura-ṛṣi*, forbids the display at 1.2.187. The brothers descend; Bhīma is swallowed by the coiled bulk of a *bhujagendra*, the serpent-king Nahuṣa (1.2.188); and Yudhiṣṭhira, answering *praśna*s — riddles — frees him (1.2.189). Wit defeats what strength could not. Kṛṣṇa's visit at 1.2.190 is almost an afterthought in the list, but dramatically it is a rest: the friend arrives before the long storytelling begins.
-
-The next movement is a change of register. The Pāṇḍavas sit down for a *samāsyā*, a session with Mārkaṇḍeya, and the synopsis empties a whole library onto the page (1.2.191–194): Pṛthu Vainya, the king who makes kingship legitimate; Sarasvatī and the bird-sage Tārkṣya in *saṃvāda*, dialogue; the Matsyopākhyāna, the Flood in a fish's mouth; Indradyumna; the *pativratā*, the wife bound by her vow; and Draupadī talking with Satyabhāmā. These are *upākhyāna*s — inset tales — filed under *smṛti*, remembered lore. Then the frame snaps back at 1.2.195: Dvaitavana, the *ghoṣayātrā*, Duryodhana bound by Gandharvas. Arjuna frees him at 1.2.196 — the enemy saved by the man he injured — and a dream of deer pushes everyone back to Kāmyaka. There Mudgala's *vrīhi-drauṇika*, the measure of grain, teaches contentment (1.2.197); Durvāsas's anger tests a household (1.2.198); Jayadratha takes Draupadī from inside the hermitage (1.2.198); and Bhīma, swift as the wind, answers with five tufts instead of a death (1.2.199). The block ends with the *Rāmāyaṇa* itself — a *bahu-vistara*, a vast inset — in which Rāma kills Rāvaṇa (1.2.200). The epic has just told us how another epic ends, and gone on.
-
-What holds these heterogeneous titles together is the idea of return. Every scene is someone coming back: Bhīma from the mountain, Arjuna from his weapons, the brothers from Gandhamādana, the Pāṇḍavas from Dvaitavana, Draupadī from the hermitage, and finally the whole audience from Rāma's story to its own unfinished one. The recensional instability mirrors that motion — verse after verse in this range is Vulgate-only or only partly BORI-attested, as though the tradition kept adding returns that the critical text declined to count. The catalogue's honesty about its seams is part of its charm: it lists what some recensions forgot.
-
-### The arc, scene by scene [Parvasaṅgrahaparva]
-
-- **Scene 1 (181–183):** hermitage → mountain → Kubera's court; Draupadī's wish sets Bhīma in motion, and Arjuna's reunion ends the climb.
-- **Scene 2 (184–187):** weapons earned, fee paid, enemies named, display begun — and stopped by Nārada's single word.
-- **Scene 3 (188–190):** the serpent-king tests Bhīma; Yudhiṣṭhira answers; Kṛṣṇa visits.
-- **Scene 4 (191–194):** the Mārkaṇḍeya *samāsyā* unfolds Pṛthu, the Fish, Indradyumna, the devoted wife, and the two wives' dialogue.
-- **Scene 5 (195–200):** Ghoṣayātrā and rescue; deer-dream; Mudgala; Durvāsas; Draupadī's abduction; five tufts; Rāma's victory.
-
-### Character studies [Parvasaṅgrahaparva]
-
-- **Draupadī / Pāñcālī (181, 194, 198):** the instigator and the arguer. She sends Bhīma up the mountain, debates Satyabhāmā about fidelity, and is the person whose abduction turns a forest test into a revenge story.
-- **Bhīma (181–183, 188–189, 199):** the body of the epic — climbs, fights, gets coiled, and finally pursues. His five-tuft revenge shows a restraint his bulk usually hides.
-- **Arjuna (183–187, 196):** the instrument and the student. He wins weapons, pays a fee, obeys Nārada, and frees the enemy who despises him; his *astra*s are both his glory and the reason for a prohibition.
-- **Yudhiṣṭhira / Dharmarāja (186, 189, 196):** the audience, the riddle-answerer, and the dreamer. He acts least and decides most.
-- **Kubera / Vaiśravaṇa (183):** the lord who turns a battlefield into a welcome; his hall is the hinge between the Bhīma and Arjuna halves.
-- **Nārada (187):** the divine sage who says no. His interruption is the block's moral punctuation mark.
-- **Nahuṣa (188–189):** the serpent-king whose mountain-body forecasts his later fall; he is the obstacle that must be answered, not killed.
-- **Mārkaṇḍeya (191–194):** the supreme sage whose session becomes a container for entire worlds of lore.
-- **Duryodhana / Suyodhana (195–196):** bound by Gandharvas, freed by Arjuna — the humiliation that teaches nothing, because the story says he is *mandātmā*, dull of mind.
-- **Jayadratha (198–199):** the abductor who escapes with his life and five tufts, a living sign of Pāṇḍava restraint.
-
-### Themes [Parvasaṅgrahaparva]
-
-- **Gifts and their price:** *gurudakṣiṇā* at 184; weapons that must be displayed and then forbidden at 186–187.
-- **Strength checked by something else:** Nārada checks Arjuna (187), a serpent checks Bhīma (188), and Yudhiṣṭhira's answers free him (189).
-- **Home and return:** Gandhamādana → Kāmyaka (189), Dvaitavana → Kāmyaka (195, 197), the hermitage violated and answered (198–199).
-- **Memory as an epic method:** *samāsyā*, *upākhyāna*, *purāṇam*, *smṛtam* (191–194) — the catalogue names traditions before it tells them.
-- **Flood and after-flood worlds:** the Matsya tale (192) beside Indradyumna and the devoted wife (193–194), survival retold as doctrine.
-- **Dharma toward an enemy:** Arjuna frees Duryodhana (196); Bhīma humiliates rather than kills Jayadratha (199).
-- **The epic inside the epic:** *Rāmāyaṇam upākhyānam* at 200 — another exile, another abduction, another victory.
-
-### What comes next [Parvasaṅgrahaparva]
-
-Verses 201–205 take up the Sāvitrī narrative and Karṇa's surrender of his armour to Indra, the Āraṇeya tale, the question of Draupadī's five husbands, and then the Adi Parva's own closing statistics — its number of adhyāyas and its total of eleven thousand six hundred and some ślokas. The Rāmāyaṇa at 200 is thus the last great inset before the catalogue folds back on itself to count its own size. The hook is the same one that has carried this whole block: a story about someone else's ending always arrives just before the epic speaks about itself.
-
-### Recension note [Parvasaṅgrahaparva]
-
-Mapping by verse, from the BORI CE collation blocks on OCR pages 198/200/202/204: 181 †, 182 †, 183 † — Kumbhakonam Vulgate only, omitted in BORI CE; 184 → BORI CE 1.2.121 (verbatim, the sole BORI-attested verse of 181–185); 185 † (Vulgate expansion adding Paulomas and Kālakeyas); 186 †, 187 †, 188 †, 189 † — the whole 186–189 group is Vulgate-only; 190 → BORI CE 1.2.175 **with line 1 Kumbhakonam-only †**, a partial mapping; 191 → BORI CE 1.2.124 **with line 2 Kumbhakonam-only †**; 192 †, 193 †, 194 † — Vulgate-only; 195 → BORI CE 1.2.122 **with line 1 Kumbhakonam-only †**; 196 † — Vulgate-only; 197 → BORI CE 1.2.126 **with line 1 Kumbhakonam-only †**; 198 → BORI CE 1.2.123 **with line 1 Kumbhakonam-only †**; 199 → BORI CE 1.2.124 **with line 2 Kumbhakonam-only †**; 200 → BORI CE 1.2.126 **with line 2 Kumbhakonam-only †**. Anomalies to keep in view: 190's tag 175 is far outside the 121–126 band its neighbours occupy, and the apparatus itself says all five stanzas 186–190 are Vulgate synopsis omitted from BORI CE; 124 is attached to two different verses (191 and 199) and 126 to two others (197 and 200); the CE numbers run non-monotonically (121, then 124, 175, 122, 126, 123, 124, 126), so they cannot be read as a linear index. Scribal faults recorded in the apparatus: 187 *pratiṣaṃdhaścha* for *pratiṣedhaś ca*; 190 *paruṣarṣabhān* for *puruṣarṣabhān*; 193 *aindradyumnām upākhyānam* and an eyeskip that carried *tathaivāṅgirasaṃ smṛtam* from 194b into 193d (Chitrashala Nīlakantha keeps the Dhundhumāra reading); 199 variant *pañca-saṭam* for *pañca-śikham*. At 182 the apparatus notes a Vulgate doublet with 179, reflecting two distinct flower-expeditions in Vanaparva 3.150–155 and 3.160–161. At 198 BORI CE 1.2.123 instead describes a return to Lake Dvaitavana, omitting Durvāsas (also in Vanaparva Appendix I), and at 199 BORI CE 1.2.124 substitutes a Mārkaṇḍeya hemistich for the five-tuft tonsure. The DB `bori_ce` column is empty for all 20 rows, so every mapping above comes from the apparatus, not from the database.
-
-### Embedding-confirmed resonances [Parvasaṅgrahaparva]
-
-Fresh vector probes for 1.2.181–200 are **deferred**: the shared embedding server is saturated by the Sabhā embed3 job, so no new similarity scores were retrieved for this block. The only numeric anchors carried forward from earlier work in this adhyāya are 1.2.19 at 0.809, 1.2.30 at 0.826, and 1.2.14 ↔ 1.2.381 at 0.825 — they are cited as prior results, not as new measurements. Resonances below are therefore **structural** (textual and apparatus-based), awaiting a later vector pass.
-
-- **Bhīma / Kubera chain (177–180 → 181–183):** Hanumān, the lotus pond, the Yakṣas, Jaṭāsura, and then Maṇimat again at 182 — the apparatus itself calls 179 and 182 a Vulgate doublet. Structural continuity, no fresh score.
-- **Arjuna's weapons (184–187):** the *astra*-acquisition and *gurudakṣiṇā* sequence structurally anticipates the later Kuru-kṣetra arsenal and Nārada's role as the one who checks martial display; this is a narrative echo, not an embedding hit.
-- **Mārkaṇḍeya's flood (192):** the Matsyopākhyāna structurally resonates with the epic's other flood/ Manu material and with the survival-wisdom of Indradyumna and the devoted wife (193–194).
-- **Rāmopākhyāna (200):** the inset *Rāmāyaṇa* structurally echoes its own source epic — exile, abducted wife, ally, victory — and pairs with 1.2.14 ↔ 1.2.381's earlier cross-reference pattern as another case of the Adi Parva pointing outward.
-
-### Pipeline note [Parvasaṅgrahaparva]
-
-- DB Sanskrit for 1.2.181–200 had been UPDATEd earlier from raw OCR pages 198/200/202/204 (`Parvas/Adi_Parva/ocr_sanskrit/even_0194-0208.txt`, page markers at lines 56, 81, 106, 133). This render performed **no** DB writes.
-- Null/empty Sanskrit count in range: **0**; no adjacent duplicate Sanskrit rows; `bori_ce` empty in all 20 DB rows, so apparatus mapping was read from the md spread.
-- Stray OCR markers (a leading `।`, and the spurious `१`/`1` before a pāda) were stripped from the blockquotes only; the shlokas are otherwise the DB readings, with the verse numeral restored from the OCR line.
-- English paraphrases: `Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md` lines 8283–8542 (spreads 37–40, `**[1.2.N]**` paragraphs). BORI apparatus and variants: same file lines 8236–8269, 8311–8347, 8389–8432, 8470–8512.
-- No embedding queries were issued for this block (server saturated by Sabhā embed3); see the resonances note above.
+*Render pipeline: Parvas/shlokas.duckdb (EN/SK; 181–183 sojourn-quarters, 194 Āṅgirasa doublet kept as found); schema per doc/procedures/story_render.md §6.*

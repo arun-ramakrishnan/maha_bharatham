@@ -23,11 +23,13 @@
 
 > यदाऽश्रौषं हतराज्यं युधिष्ठिरं पराजितं सौबलेनाक्षवत्याम्। अन्वागतं भ्रातृ�िरप्रमेयै- स्तदा नाशंसे विजयाय संजय ॥ १८१ ॥
 
-**What happens:** "When I heard that Yudhiṣṭhira, bereft of his kingdom, defeated at the dice game by Subala's son [Śakuni], was accompanied by his immeasurable brothers—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Yudhiṣṭhira, bereft of his kingdom, defeated at the dice game by Subala's son [Śakuni], was accompanied by his immeasurable brothers—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *hatarājyam* (whose kingdom was lost) · *yudhiṣṭhiraṃ parājitaṃ saubalenākṣavatyām* (Yudhiṣṭhira defeated by Subala's son at the dice-board) · *anvāgataṃ bhrātṛbhir aprameyaiḥ* (followed by his boundless brothers) · *tadā na āśaṃse vijayāya sañjaya* (then I hoped not for victory).
+**What happens:** When I heard that Yudhiṣṭhira, bereft of his kingdom, defeated at the dice game by Subala's son, was accompanied by his immeasurable brothers — then I did not hope for victory, Sañjaya.
 
-**Craft:** The refrain opens on the pivotal defeat; note the pun *akṣavatyām* — at the dice board, the arena of the *akṣa*.
+**Word-by-word:** *hatarājyam* — "whose kingdom was lost"; *yudhiṣṭhiraṃ parājitaṃ saubalenākṣavatyām* — "Yudhiṣṭhira defeated by Subala's son at the dice-board"; *anvāgataṃ bhrātṛbhir aprameyaiḥ* — "followed by his boundless brothers"; *tadā na āśaṃse vijayāya sañjaya* — "then I hoped not for victory."
+
+**Imagery, sound & craft:** The refrain opens on the pivotal defeat; note the pun *akṣavatyām* — at the dice board, the arena of the *akṣa*. The loss of the kingdom is the origin of all that follows, and the king's grief is retrospective all the way down.
 
 **The human moment:** The loss of the kingdom is the origin of all that follows; the king's grief is retrospective.
 
@@ -39,11 +41,13 @@
 
 > यदाश्रौषं विविधास्तत्र चेष्टा धर्मात्मनां प्रस्थितानां वनाय। ज्येष्ठप्रीत्या क्लिष्यतां पाण्डवानां तदा नाशंसे विजयाय संजय ॥ १८२ ॥
 
-**What happens:** "When I heard of the various undertakings there, of the righteous-souled Pāṇḍavas setting out for the forest, toiling for the elder's pleasure—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard of the various undertakings there, of the righteous-souled Pāṇḍavas setting out for the forest, toiling for the elder's pleasure—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *vividhās tatra ceṣṭāḥ* (manifold efforts there) · *dharmātmanāṃ prasthitānāṃ vanāya* (of the dharmic ones marching to the forest) · *jyeṣṭha-prītyā kliṣyatāṃ pāṇḍavānām* (of the Pāṇḍavas suffering for the eldest's contentment) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard of the various undertakings there, of the righteous-souled Pāṇḍavas setting out for the forest, toiling for the eldest's pleasure — then I did not hope for victory, Sañjaya.
 
-**Craft:** *jyeṣṭha-prītyā* — obedience to the elder brother — presents the exile as willing self-abnegation.
+**Word-by-word:** *vividhās tatra ceṣṭāḥ* — "manifold efforts there"; *dharmātmanāṃ prasthitānāṃ vanāya* — "of the dharmic ones marching to the forest"; *jyeṣṭha-prītyā kliṣyatāṃ pāṇḍavānām* — "of the Pāṇḍavas suffering for the eldest's contentment"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Jyeṣṭha-prītyā* — obedience to the elder brother — presents the exile as willing self-abnegation. The brothers do not drag their feet to the forest; they toil *for* Yudhiṣṭhira's pleasure, and the unity is the strength the refrain keeps discovering.
 
 **The human moment:** They suffer cheerfully for the eldest; their unity is their strength.
 
@@ -55,11 +59,13 @@
 
 > यदाऽश्रौषं स्नातकानां सहस्रै- रन्वागतं धर्मराजं वनस्थम्। भिक्षाभुजां ब्राह्मणानां महात्मनां तदा नाशंसे विजयाय संजय ॥ १८३ ॥
 
-**What happens:** "When I heard that the King of Dharma, dwelling in the forest, was followed by thousands of high-souled brāhmaṇas, wearers of the *snātaka* vow, eating alms-food—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the King of Dharma, dwelling in the forest, was followed by thousands of high-souled brāhmaṇas, wearers of the *snātaka* vow, eating alms-food—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *snātakānāṃ sahasraiḥ anvāgataṃ dharmarājaṃ vanastham* (followed by thousands of snātakas, the dharmarāja residing in the forest) · *bhikṣā-bhujāṃ brāhmaṇānāṃ mahātmanām* (of the great-souled brāhmaṇas eating alms) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the King of Dharma, dwelling in the forest, was followed by thousands of high-souled, alms-eating brāhmaṇas who had taken the snātaka vow — then I did not hope for victory, Sañjaya.
 
-**Craft:** The image of the exiled king honored by ascetics — a wandering court of renunciants.
+**Word-by-word:** *snātakānāṃ sahasraiḥ anvāgataṃ dharmarājaṃ vanastham* — "followed by thousands of snātakas, the dharmarāja residing in the forest"; *bhikṣā-bhujāṃ brāhmaṇānāṃ mahātmanām* — "of the great-souled brāhmaṇas eating alms"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The image of the exiled king honored by ascetics — a wandering court of renunciants. Even in exile the king retains his moral magnetism; the forest peoples itself around him.
 
 **The human moment:** Even in exile the king retains his moral magnetism.
 
@@ -71,27 +77,30 @@
 
 > यदाऽश्रौषं वनवासेन पार्था- न्समागतान्महर्षिभिः पुराणैः। उपास्यमानान्सगणैर्जातसख्यां- स्तदा नारांसे विजयाय संजर्य ॥ १८४ ॥
 
-**What happens:** "When I heard that by forest exile the Pārthas, having met with the ancient great seers, were being attended, their friendship born—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that by forest exile the Pārthas, having met with the ancient great seers, were being attended, their friendship born—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *vanavāsena pārthān samāgatān maharṣibhiḥ purāṇaiḥ* (Pārthas united by forest-life with ancient great seers) · *upāsyamānān sagaṇair jātasakhyān* (served by their disciples, friendship formed) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that by forest exile the Pārthas, having met with the ancient great seers, were being attended by them, their friendship born — then I did not hope for victory, Sañjaya.
 
-**Craft:** The line *jātasakhyān* — "their friendship born" — marks the realm of sages made kin.
+**Word-by-word:** *vanavāsena pārthān samāgatān maharṣibhiḥ purāṇaiḥ* — "Pārthas united by forest-life with ancient great seers"; *upāsyamānān sagaṇair jātasakhyān* — "served by their disciples, friendship formed"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Jātasakhyān* — "their friendship born" — marks the realm of sages made kin. Exile converts to alliance: the forest peoples the Pāṇḍavas' side with ancient seers.
 
 **The human moment:** Exile converts to alliance; the forest peoples the Pāṇḍavas' side.
 
 **Significance:** KM-only † (BORI CE has a different shorter verse here; the Kirāta stanza is the Southern replacement).
 
 ---
-
 ## 1.1.185 — Heaven's weapons [Anukramaṇikāparva]
 
 > यदाश्रौषं त्रिदिवस्थं धनंजयं शक्रात्साक्षाद्दिव्यमस्रं यथावत्। अधीयानं शंसितं सत्यसन्धं तदा नाशंसे विजयाय संजय ॥ १८५ ॥
 
-**What happens:** "When I heard that Dhanañjaya, stationed in the triple heaven, received from Indra himself the divine weapons as they ought to be, praising, true to his promise—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Dhanañjaya, stationed in the triple heaven, received from Indra himself the divine weapons as they ought to be, praising, true to his promise—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *tridivasthaṃ dhanañjayaṃ śakrāt sākṣād divyam astraṃ yathāvat* (Dhanañjaya in heaven, from Indra in person the celestial weapons duly) · *adhīyānaṃ śaṃsitaṃ satyasaṃdham* (parsing, praised, truth-bound) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Dhanañjaya, stationed in the triple heaven, received from Indra himself the divine weapons as they ought to be — praised, true to his promise — then I did not hope for victory, Sañjaya.
 
-**Craft:** *satyasaṃdham* — firm in truth — an epithet for Arjuna; the weapons are the promise of war.
+**Word-by-word:** *tridivasthaṃ dhanañjayaṃ śakrāt sākṣād divyam astraṃ yathāvat* — "Dhanañjaya in heaven, from Indra in person the celestial weapons duly"; *adhīyānaṃ śaṃsitaṃ satyasaṃdham* — "parsing, praised, truth-bound"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Satyasaṃdham* — firm in truth — an epithet for Arjuna; the weapons received in heaven are the promise of war. Divine sanction arms the exile, and the refrain hears the arming as its own sentence.
 
 **The human moment:** Divine sanction arms the exile.
 
@@ -103,11 +112,13 @@
 
 > यदाऽश्रौषं कालकेयास्ततस्ते पौलोमानो वरदानाच्च दृप्ताः। देवैरजेया निर्जिताश्चर्जुनेन तदा नाशंसे विजयाय संजय ॥ १८६ ॥
 
-**What happens:** "When I heard that those Kālakeyas and Paulomas, puffed up by the granting of boons, unconquerable by the gods, were conquered by Arjuna—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that those Kālakeyas and Paulomas, puffed up by the granting of boons, unconquerable by the gods, were conquered by Arjuna—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *kālakeyās tatas te paulomāno varadānāc ca dṛptāḥ* (the Kālakeyas and Paulomas, proud through boon-gifts) · *devair ajeyā nirjitāś cārjunena* (unconquerable by gods, conquered by Arjuna) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that those Kālakeyas and Paulomas, puffed up by the boons granted them, unconquerable by the gods, were conquered by Arjuna — then I did not hope for victory, Sañjaya.
 
-**Craft:** *ajeyā* — utterly unassailable — makes Arjuna's victory superlative.
+**Word-by-word:** *kālakeyās tatas te paulomāno varadānāc ca dṛptāḥ* — "the Kālakeyas and Paulomas, proud through boon-gifts"; *devair ajeyā nirjitāś cārjunena* — "unconquerable by gods, conquered by Arjuna"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Ajeyā* — utterly unassailable — makes Arjuna's victory superlative: what the gods could not do, one archer does. The refrain's arithmetic keeps compounding against the Kurus.
 
 **The human moment:** What the gods could not do, one archer does.
 
@@ -119,11 +130,13 @@
 
 > यदाऽश्रौषमसुराणां वधार्थे किरीटिनं यान्तममित्रकर्शनम्। कृतार्थं चाप्यागतं शक्रलोका- त्तदा नाशंसे विजयाय संजय ॥ १८७ ॥
 
-**What happens:** "When I heard that Kirīṭin [Arjuna], the tormentor of foes, went for the slaughter of the asuras and returned accomplished from Indra's world—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Kirīṭin [Arjuna], the tormentor of foes, went for the slaughter of the asuras and returned accomplished from Indra's world—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *asurāṇāṃ vadhārthe kirīṭinaṃ yāntam amitrakarśanam* (Kirīṭin going for the asuras' destruction, the enemy-tormentor) · *kṛtārthaṃ cāpy āgataṃ śakralokāt* (and come back fulfilled from Śakra's world) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Kirīṭin, the tormentor of foes, went for the slaughter of the asuras and returned accomplished from Indra's world — then I did not hope for victory, Sañjaya.
 
-**Craft:** The diadem-crowned hero's mission has its own arc: go, slay, return — with success.
+**Word-by-word:** *asurāṇāṃ vadhārthe kirīṭinaṃ yāntam amitrakarśanam* — "Kirīṭin going for the asuras' destruction, the enemy-tormentor"; *kṛtārthaṃ cāpy āgataṃ śakralokāt* — "and come back fulfilled from Śakra's world"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The diadem-crowned hero's mission has its own arc: go, slay, return — with success. Accomplishment reported equals hope dashed; the refrain is a metronome over the Pāṇḍavas' résumé.
 
 **The human moment:** Accomplishment reported equals hope dashed.
 
@@ -135,27 +148,30 @@
 
 > यदाऽश्रौषं तीर्थयात्राप्रवृत्तं पाण्डोः सुतं सहितं लोमशेन। बृहदश्वादक्षहदयं च प्राप्तं तदा नाशंसे विजयाय संजय ॥ १८८ ॥
 
-**What happens:** "When I heard that the son of Pāṇḍu [Yudhiṣṭhira], set upon the pilgrimage of holy places, accompanied by Lomasha, attained the heart of the tale from Bṛhadaśva—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the son of Pāṇḍu [Yudhiṣṭhira], set upon the pilgrimage of holy places, accompanied by Lomasha, attained the heart of the tale from Bṛhadaśva—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *tīrtha-yātrā-pravṛttaṃ pāṇḍoḥ sutaṃ sahitaṃ lomaśena* (Pāṇḍu's son engaged in tīrtha-pilgrimage, with Lomasha) · *bṛhadaśvād akṣahṛdayaṃ ca prāptaṃ* (and obtained the heart of dice from Bṛhadaśva) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the son of Pāṇḍu, set upon the pilgrimage of holy places and accompanied by Lomasha, attained the heart of dice from Bṛhadaśva — then I did not hope for victory, Sañjaya.
 
-**Craft:** *akṣahṛdayam* — the heart of the dice — the secret science of gambling, given to the one whom dice had defeated.
+**Word-by-word:** *tīrtha-yātrā-pravṛttaṃ pāṇḍoḥ sutaṃ sahitaṃ lomaśena* — "Pāṇḍu's son engaged in tīrtha-pilgrimage, with Lomasha"; *bṛhadaśvād akṣahṛdayaṃ ca prāptaṃ* — "and obtained the heart of dice from Bṛhadaśva"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Akṣahṛdayam* — the heart of the dice — the secret science of gambling, given to the one whom dice had defeated. The loser of the dice is taught by the king who never lost — Nala's story becomes Yudhiṣṭhira's remedy.
 
 **The human moment:** The loser of the dice is taught by the king who never lost — Nala's story.
 
 **Significance:** KM-only † (unique to KM; absent from BORI CE constituted text).
 
 ---
-
 ## 1.1.189 — The meeting with Kubera [Anukramaṇikāparva]
 
 > यदाऽश्रौषं वैश्रवणेन सार्थ समागतं भीममन्यांश्च पार्थान्। तस्मिन्देशे मानुषाणामगम्ये तदा नाशंसि विजयाय संजया ॥ १८९ ॥
 
-**What happens:** "When I heard that Bhīma and the other Pārthas had met along with Vaiśravaṇa [Kubera] in that region inaccessible to mortals—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Bhīma and the other Pārthas had met along with Vaiśravaṇa [Kubera] in that region inaccessible to mortals—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *vaiśravaṇena sārthaṃ samāgataṃ bhīmam anyāṃś ca pārthān* (Bhīma and the other Pārthas met with Vaiśravaṇa) · *tasmin deśe mānuṣāṇām agamye* (in that land unattainable by humans) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Bhīma and the other Pārthas had met with Vaiśravaṇa in that region inaccessible to mortals — then I did not hope for victory, Sañjaya.
 
-**Craft:** The king of wealth's company signals transcendence of human limits.
+**Word-by-word:** *vaiśravaṇena sārthaṃ samāgataṃ bhīmam anyāṃś ca pārthān* — "Bhīma and the other Pārthas met with Vaiśravaṇa"; *tasmin deśe mānuṣāṇām agamye* — "in that land unattainable by humans"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The king of wealth's company signals transcendence of human limits. In the land *mānuṣāṇām agamye* — inaccessible to mortals — the Pārthas walk with Kubera: divine friendship marks their path as extraordinary.
 
 **The human moment:** Divine friendship marks their path as extraordinary.
 
@@ -167,11 +183,13 @@
 
 > यदाऽश्रौषं घोषयात्रागतानां बन्धं गन्धर्वर्मोक्षणं चार्जुनेन। स्वेषां सुतानां कर्णबुद्धौ रतानां तदा नाशंसे विजयाय संजय ॥ १९० ॥
 
-**What happens:** "When I heard of the capture of my own sons—who had gone on the cattle-inspection expedition, delighting in Karṇa's counsel—by the Gandharvas, and their release by Arjuna—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard of the capture of my own sons—who had gone on the cattle-inspection expedition, delighting in Karṇa's counsel—by the Gandharvas, and their release by Arjuna—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *ghoṣa-yātrāgatānāṃ bandhaṃ gandharvaiḥ mokṣaṇaṃ cārjunena* (of those gone on the ghōṣa-yātrā: the capture by Gandharvas and the deliverance by Arjuna) · *sveṣāṃ sutānāṃ karṇabuddhau ratānām* (of my sons devoted to Karṇa's counsel) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard of the capture of my own sons, who had gone on the cattle-inspection expedition delighting in Karṇa's counsel, by the Gandharvas — and their release by Arjuna — then I did not hope for victory, Sañjaya.
 
-**Craft:** The humiliation: his sons captured, and the deliverer is the very rival.
+**Word-by-word:** *ghoṣa-yātrāgatānāṃ bandhaṃ gandharvaiḥ mokṣaṇaṃ cārjunena* — "of those gone on the ghōṣa-yātrā: the capture by Gandharvas and the deliverance by Arjuna"; *sveṣāṃ sutānāṃ karṇabuddhau ratānām* — "of my sons devoted to Karṇa's counsel"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The humiliation: his sons captured, and the deliverer is the very rival. Rescue by one's enemy doubles the shame — the refrain hears mercy as defeat.
 
 **The human moment:** Rescue by one's enemy doubles the shame.
 
@@ -183,11 +201,13 @@
 
 > यदाऽश्रौषं यक्षरूपेण धर्म समागतं धर्मराजेन सूत। प्रश्नान्कांश्चिद्धिब्रुवाणं च सम्यक् तदा नाशंसे विजयाय संजय ॥ १९१ ॥
 
-**What happens:** "When I heard, O Sūta, that Dharma himself in the form of a Yakṣa had met with the King of Dharma, answering his questions rightly—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard, O Sūta, that Dharma himself in the form of a Yakṣa had met with the King of Dharma, answering his questions rightly—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *yakṣa-rūpeṇa dharmam samāgataṃ dharmarājena sūta* (Dharma in Yakṣa-form met with the dharmarāja, O Sūta) · *praśnān kāṃś cid dhī-bruvāṇaṃ ca samyak* (answering certain subtle questions rightly) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard, O Sūta, that Dharma himself in Yakṣa-form had met the King of Dharma, answering his questions rightly — then I did not hope for victory, Sañjaya.
 
-**Craft:** The riddling Yakṣa resolved; the answerer proves the king's wisdom.
+**Word-by-word:** *yakṣa-rūpeṇa dharmam samāgataṃ dharmarājena sūta* — "Dharma in Yakṣa-form met with the dharmarāja, O Sūta"; *praśnān kāṃś cid dhī-bruvāṇaṃ ca samyak* — "answering certain subtle questions rightly"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The riddling Yakṣa resolved; the answerer proves the king's wisdom. Wisdom itself is the boon earned at the lake — Yudhiṣṭhira's answer buys his brothers' lives.
 
 **The human moment:** Wisdom itself is the boon earned.
 
@@ -199,27 +219,30 @@
 
 > यदाऽश्रौषं न विदुर्मामकास्तान् प्रच्छन्नरूपान्वसतः पाण्डवेयान्। विराटराष्ट्रे सह कृष्णया च तदा नाशंसे विजयाय संजय ॥ १९२ ॥
 
-**What happens:** "When I heard that my people could not know those Pāṇḍaveyas dwelling in disguise in Virāṭa's kingdom with Kṛṣṇā—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that my people could not know those Pāṇḍaveyas dwelling in disguise in Virāṭa's kingdom with Kṛṣṇā—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *na vidur māmakās tān pracchanna-rūpān vasataḥ pāṇḍaveyān* (my men knew not those Pāṇḍaveyas dwelling in hidden forms) · *virāṭa-rāṣṭre saha kṛṣṇayā ca* (in Virāṭa's realm with Kṛṣṇā) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that my people could not know those Pāṇḍaveyas dwelling in disguise in Virāṭa's kingdom with Kṛṣṇā — then I did not hope for victory, Sañjaya.
 
-**Craft:** The spies' blindness inverts the king's own blindness: he who watches cannot see.
+**Word-by-word:** *na vidur māmakās tān pracchanna-rūpān vasataḥ pāṇḍaveyān* — "my men knew not those Pāṇḍaveyas dwelling in hidden forms"; *virāṭa-rāṣṭre saha kṛṣṇayā ca* — "in Virāṭa's realm with Kṛṣṇā"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The spies' blindness inverts the king's own blindness: he who watches cannot see. The incognito year is the ultimate evasion of the court's intelligence — the watched king reportson the failure of watching.
 
 **The human moment:** The incognito year is the ultimate evasion of the court's intelligence.
 
 **Significance:** KM-only †.
 
 ---
-
 ## 1.1.193 — The Kīcakas [Anukramaṇikāparva]
 
 > यदाऽश्रौषं कीचकानां वरिष्ठं निषूदितं भ्रातृशतेन सार्धम्। द्रौपद्यथे भीमसेनेन सङ्को तदा नाशंसे विजयाय संजय ॥ १९३ ॥
 
-**What happens:** "When I heard that the foremost of the Kīcakas, along with his hundred brothers, was slain by Bhīmasena for Draupadī's sake—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the foremost of the Kīcakas, along with his hundred brothers, was slain by Bhīmasena for Draupadī's sake—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *kīcakānāṃ variṣṭhaṃ niṣūditaṃ bhrātṛ-śatena sārdham* (the chief Kīcaka destroyed together with a hundred brothers) · *draupadya-rthe bhīmasenena saṅkhye* (by Bhīmasena in battle for Draupadī) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the foremost of the Kīcakas, along with his hundred brothers, was slain by Bhīmasena for Draupadī's sake in battle — then I did not hope for victory, Sañjaya.
 
-**Craft:** The revenge for Draupadī's molestation is a single night's work.
+**Word-by-word:** *kīcakānāṃ variṣṭhaṃ niṣūditaṃ bhrātṛ-śatena sārdham* — "the chief Kīcaka destroyed together with a hundred brothers"; *draupadya-rthe bhīmasenena saṅkhye* — "by Bhīmasena in battle for Draupadī"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The revenge for Draupadī's molestation is a single night's work: a hundred brothers fall with their chief. The insult to the queen is repaid in blood, and the refrain hears the repayment as doom.
 
 **The human moment:** The insult to the queen is repaid in blood.
 
@@ -231,11 +254,13 @@
 
 > यदाऽश्रौषं मामकानां वरिष्ठा- न्धनंजयेनैकरथेन भग्नान्। विराट्राष्ट्रे वसता महात्मना तदा नाशंसे विजयाय संजय ॥ १९४ ॥
 
-**What happens:** "When I heard that the foremost of my warriors were routed by the high-souled [Arjuna], dwelling as a single chariot-warrior in Virāṭa's kingdom—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the foremost of my warriors were routed by the high-souled [Arjuna], dwelling as a single chariot-warrior in Virāṭa's kingdom—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *māmakānāṃ variṣṭhān dhanañjayenaika-rathena bhagnān* (the best of mine broken by Dhanañjaya with one chariot) · *virāṭa-rāṣṭre vasatā mahātmanā* (by the great-souled one dwelling in Virāṭa's realm) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the foremost of my warriors were routed by the high-souled one dwelling as a single chariot-warrior in Virāṭa's kingdom — then I did not hope for victory, Sañjaya.
 
-**Craft:** *eka-rathena* — by a single chariot — the arithmetic of the hidden hero.
+**Word-by-word:** *māmakānāṃ variṣṭhān dhanañjayenaika-rathena bhagnān* — "the best of mine broken by Dhanañjaya with one chariot"; *virāṭa-rāṣṭre vasatā mahātmanā* — "by the great-souled one dwelling in Virāṭa's realm"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Eka-rathena* — by a single chariot — the arithmetic of the hidden hero: one disguised warrior, unhorsed and unrecognized, routs the best of the Kurus. The refrain's ledger turns subtraction into dread.
 
 **The human moment:** One disguised warrior defeats an army.
 
@@ -247,11 +272,13 @@
 
 > यदाऽश्रौषं सत्कृतां मत्स्यराज्ञा सुतां दत्तामुत्तरामर्जुनाय। तां चार्जुनः प्रत्यगृह्मात्सुतार्थे तदा नाशंसे विजयाय संजय ॥ १९५ ॥
 
-**What happens:** "When I heard that the king of Matsya, honoring him, gave his daughter Uttarā to Arjuna, and Arjuna accepted her for his son—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that the king of Matsya, honoring him, gave his daughter Uttarā to Arjuna, and Arjuna accepted her for his son—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *satkṛtāṃ matsyarājñā sutāṃ dattām uttarām arjunāya* (by the Matsya king honored, the daughter Uttarā given to Arjuna) · *tāṃ cārjunaḥ pratyagṛhṇāt sutārthe* (and Arjuna accepted her for his son's sake) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that the king of Matsya, honoring him, gave his daughter Uttarā to Arjuna, and Arjuna accepted her for his son's sake — then I did not hope for victory, Sañjaya.
 
-**Craft:** *sutārthe* — for the son — the union for Abhimanyu; alliance by marriage again.
+**Word-by-word:** *satkṛtāṃ matsyarājñā sutāṃ dattām uttarām arjunāya* — "by the Matsya king honored, the daughter Uttarā given to Arjuna"; *tāṃ cārjunaḥ pratyagṛhṇāt sutārthe* — "and Arjuna accepted her for his son's sake"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** *Sutārthe* — for the son — the union for Abhimanyu; alliance by marriage again. Even the disguised year's one gift, a bride for the next generation, is entered in the refrain's ledger of lost hope.
 
 **The human moment:** The enemy's marriage binds new strength.
 
@@ -263,27 +290,30 @@
 
 > यदाऽश्रौषं निर्जितस्याधनस्य प्रन्नाजितस्य स्वजनात्प्रच्युतस्य। अक्षौहिणीः सप्त युधिष्ठिरस्य तदा नाशंसे विजयाय संजय ॥ १९६ ॥
 
-**What happens:** "When I heard that seven akshauhinis belonged to Yudhiṣṭhira—though defeated, impoverished, exiled, fallen from his kin—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that seven akshauhinis belonged to Yudhiṣṭhira—though defeated, impoverished, exiled, fallen from his kin—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *nirjitasyādhanasya pravrājitasya svajanāt prac yutasya* (of the conquered, penniless, exiled, cut off from kin) · *akṣauhiṇīḥ sapta yudhiṣṭhirasya* (seven akshauhinis — Yudhiṣṭhira's) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that seven akshauhinis belonged to Yudhiṣṭhira — though defeated, impoverished, exiled, fallen from his kin — then I did not hope for victory, Sañjaya.
 
-**Craft:** The paradox spikes: he who has nothing commands seven armies.
+**Word-by-word:** *nirjitasyādhanasya pravrājitasya svajanāt prac yutasya* — "of the conquered, penniless, exiled, cut off from kin"; *akṣauhiṇīḥ sapta yudhiṣṭhirasya* — "seven akshauhinis — Yudhiṣṭhira's"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The paradox spikes: he who has nothing commands seven armies. The verse piles the privatives — conquered, penniless, exiled, kinless — and then counters with the seven *akṣauhiṇīḥ*: poverty of state, wealth of loyalty.
 
 **The human moment:** Poverty of state, wealth of loyalty.
 
 **Significance:** BORI CE 1.1.116 (partial).
 
 ---
-
 ## 1.1.197 — Kṛṣṇa's stride [Anukramaṇikāparva]
 
 > यदाऽश्रौषं माधवं वासुदेवं सर्वात्मना पाण्डवार्थे निविष्टम्। यस्येमां गां विक्रममेकमाहु- स्तदा नाशांसे विजयाय संजय ॥ १९७ ॥
 
-**What happens:** "When I heard that Mādhava Vāsudeva was wholly committed to the Pāṇḍavas' cause—he of whom they say this earth is but one stride—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Mādhava Vāsudeva was wholly committed to the Pāṇḍavas' cause—he of whom they say this earth is but one stride—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *mādhavaṃ vāsudevaṃ sarvātmanā pāṇḍavārthe niviṣṭam* (Mādhava Vāsudeva entered with his whole being into the Pāṇḍavas' cause) · *yasyemāṃ gāṃ vikramam ekam āhuḥ* (whose single stride this earth is declared) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Mādhava Vāsudeva was wholly committed to the Pāṇḍavas' cause — he of whom they say this earth is but one stride — then I did not hope for victory, Sañjaya.
 
-**Craft:** The cosmic stride — Vāmana's — makes the ally of the Pāṇḍavas the Trivikrama.
+**Word-by-word:** *mādhavaṃ vāsudevaṃ sarvātmanā pāṇḍavārthe niviṣṭam* — "Mādhava Vāsudeva entered with his whole being into the Pāṇḍavas' cause"; *yasyemāṃ gāṃ vikramam ekam āhuḥ* — "whose single stride this earth is declared"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The cosmic stride — Vāmana's — makes the ally of the Pāṇḍavas the Trivikrama. When God's step is the ally's, odds die; the refrain can only register the scale and despair.
 
 **The human moment:** When God's step is the ally's, odds die.
 
@@ -295,11 +325,13 @@
 
 > यदाऽश्रौषं नरनारायणौ तौ कृष्णार्जुनौ वदतो नारदस्य। अहं द्रष्टा ब्रह्मलोके च सम्यक् तदा नाशंसे विजयाय संजय ॥ १९८ ॥
 
-**What happens:** "When I heard from Nārada declaring that those two, Kṛṣṇa and Arjuna, are Nara and Nārāyaṇa—whom I have seen in Brahmā's world—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard from Nārada declaring that those two, Kṛṣṇa and Arjuna, are Nara and Nārāyaṇa—whom I have seen in Brahmā's world—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *nara-nārāyaṇau tau kṛṣṇārjunau vadato nāradasya* (Nara and Nārāyaṇa — those Kṛṣṇa and Arjuna, as Nārada declares) · *aham draṣṭā brahmaloke ca samyak* (I myself have beheld them in the Brahmā-world) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard from Nārada declaring that those two, Kṛṣṇa and Arjuna, are Nara and Nārāyaṇa, whom I myself have beheld in Brahmā's world — then I did not hope for victory, Sañjaya.
 
-**Craft:** The king's own vision in the higher world authenticates the divine pair.
+**Word-by-word:** *nara-nārāyaṇau tau kṛṣṇārjunau vadato nāradasya* — "Nara and Nārāyaṇa — those Kṛṣṇa and Arjuna, as Nārada declares"; *aham draṣṭā brahmaloke ca samyak* — "I myself have beheld them in the Brahmā-world"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The king's own vision in the higher world authenticates the divine pair. Seeing God and his companion — recorded in Brahma-loka — hope itself is surrendered.
 
 **The human moment:** Seeing God and his companion, hope itself is surrendered.
 
@@ -311,11 +343,13 @@
 
 > यदाऽश्रौषं लोकहिताय कृष्णं शमार्थिनमुपयातं कुरूणाम्। शमं कुर्वाणमकृतार्थं च यातं तदा नाशंसे विजयाय संजय ॥ १९९ ॥
 
-**What happens:** "When I heard that Kṛṣṇa came to the Kurus seeking peace for the welfare of the worlds, and, though making peace, departed without achieving his purpose—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that Kṛṣṇa came to the Kurus seeking peace for the welfare of the worlds, and, though making peace, departed without achieving his purpose—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *loka-hitāya kṛṣṇaṃ śamārthinam upayātaṃ kurūṇām* (Kṛṣṇa come to the Kurus seeking peace for the world's good) · *śamaṃ kurvāṇam akṛtārthaṃ ca yātaṃ* (making peace, yet going unfulfilled) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that Kṛṣṇa came to the Kurus seeking peace for the welfare of the worlds, and, though making peace, departed without achieving his purpose — then I did not hope for victory, Sañjaya.
 
-**Craft:** The failed embassy: the offer of peace refused, the war made inevitable.
+**Word-by-word:** *loka-hitāya kṛṣṇaṃ śamārthinam upayātaṃ kurūṇām* — "Kṛṣṇa come to the Kurus seeking peace for the world's good"; *śamaṃ kurvāṇam akṛtārthaṃ ca yātaṃ* — "making peace, yet going unfulfilled"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The failed embassy: the offer of peace refused, the war made inevitable. When the peacemaker leaves empty-handed, the house has doomed itself.
 
 **The human moment:** When the peacemaker leaves empty-handed, the house has doomed itself.
 
@@ -327,11 +361,13 @@
 
 > बुद्धिं कृतां निग्रहे केशवस्य। तं चात्मानं बहुधा दर्शयानं तदा नाशंसे विजयाय संजय ॥ २०० ॥
 
-**What happens:** "When I heard that a design was made to seize Keśava, and he showed himself in many forms—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that a design was made to seize Keśava, and he showed himself in many forms—then I did not hope for victory, Sañjaya."
 
-**Word-by-word:** *buddhiṃ kṛtāṃ nigrahe keśavasya* (the intent formed for Keśava's seizure) · *taṃ cātmānaṃ bahudhā darśayānaṃ* (and him showing himself manifoldly) · *tadā na āśaṃse vijayāya sañjaya*.
+**What happens:** When I heard that a design was made to seize Keśava, and he showed himself in many forms — then I did not hope for victory, Sañjaya.
 
-**Craft:** The attempted arrest of the divine envoy and the cosmic display (viśvarūpa).
+**Word-by-word:** *buddhiṃ kṛtāṃ nigrahe keśavasya* — "the intent formed for Keśava's seizure"; *taṃ cātmānaṃ bahudhā darśayānaṃ* — "and him showing himself manifoldly"; *tadā na āśaṃse vijayāya sañjaya*.
+
+**Imagery, sound & craft:** The attempted arrest of the divine envoy and the cosmic display — to lay hands on the manifest God is to forfeit the world. The refrain ends the prelude at the moment of sacrilege.
 
 **The human moment:** To lay hands on the manifest God is to forfeit the world.
 

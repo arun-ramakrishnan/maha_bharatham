@@ -1,15 +1,13 @@
-# Paulomaparva 1.8.21–27 — The Death-Beauty of Pramadvarā; the Sages Gather
-> **Chain:** [« 1.8.1–20](pauloma_1_8_1-20.md) · **1.8.21–27** · thread: Paulomaparva
+# Paulomaparva — 1.8.21–27 (The Death-Beauty of Pramadvarā; the Sages Gather)
+> **Chain:** [« 1.8.1–20](pauloma_1_8_1-20.md) · **1.8.21–27** · [1.9.1–20 »](pauloma_1_9_1-20.md) · thread: Paulomaparva
 
-> **Chain:** [« 1.8.1–20](pauloma_1_8_1-20.md) · **1.8.21–27** · [1.9 »](#) — thread: Paulomaparva → the Ruru tale
-
-**Source:** Kumbhakonam (KM) vulgate, Ādiparvan, adhyāya 8 (continuation), with BORI CE apparatus notes.
-
-**Adhyāya:** अष्टमः अध्यायः — रुरुचरितम् (contd.)
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 8 (continuation), verses 21–27 — the last seven units of *रुरुचरितम् — प्रमद्वराविवाहप्रसङ्गः सर्पदंशश्च*.
+> **Sanskrit:** Indra OCR, even pages 420/422 (verse 20's collapse opens on page 418; the chapter closes on page 422 with the Paulomaparva colophon).
+> **BORI CE apparatus:** KM 21 → CE 1.8.17 (partial: line 1 KM-only); KM 22–23 → CE 1.8.18–19 (identical); KM 24 → CE 1.8.20; KM 25 → CE 1.8.21 (partial: line 1 KM-only); KM 26 → CE 1.8.21–22; KM 27 → CE 1.8.22 (partial: line 2 KM-only). The death-stanza itself (KM unit 20) is vulgate-only † — see [1.8.1–20](pauloma_1_8_1-20.md).
 
 ## Storyline
 
-Pramadvarā lies lifeless — and the epic does something unbearable: it insists the dead girl has become **even more beautiful**. Tresses unbound, lotus-radiant, she seems only fast asleep; her stillness deepens her loveliness (1.8.21–22). Her father Sthūlakeśa and the hermitage's ascetics find her motionless on the ground (1.8.23), and the great sages assemble — a full roster of the forest's names (1.8.24–25), Pramati and Ruru among them (1.8.26). All weep in pity; Ruru, racked with anguish, walks out alone (1.8.27). The chapter-within-a-chapter ends on an empty space where the bridegroom stood.
+Pramadvarā lies lifeless — and the epic does something almost unbearable: it insists the dead girl has become **more lovely to look upon than ever**. Tresses unbound, life-breath gone, unbearable to behold, she is yet *prekṣaṇīyatamā* (1.8.21). She seems only fast asleep, and her slender waist grows even more captivating to the heart (1.8.22). Her foster-father and the hermitage ascetics find her lying motionless on the ground with the radiance of a lotus (1.8.23). Then the sages assemble — two verses of names, a census of the forest's inhabitants (1.8.24–25), among them Pramati with his son Ruru (1.8.26). All weep in pity; but Ruru, racked with anguish, goes out alone, while the sages remain seated (1.8.27). The chapter ends not with the corpse but with the empty place where the bridegroom had been standing.
 
 ---
 
@@ -19,8 +17,17 @@ Pramadvarā lies lifeless — and the epic does something unbearable: it insists
 
 **Translation:** Bringing desolation unto those kinsfolk, her tresses unbound, bereft of life-breath, though unbearable to behold, she became yet more lovely to look upon.
 
-- **Word by word:** *aprekṣaṇīyā … prekṣaṇīyatamā bhavat* — "unbeholdable → most beholdable." The superlative built on the negative root: the same stem denies and then outdoes itself. This is the verse's whole theology of beauty: death perfects it.
-- **Imagery:** *mukta-mūrdhajā* — hair unbound, the classical sign of mourning and of bridehood undone.
+**What happens:** The dead girl's hair has come loose; she has no breath left — and the text says she is more beautiful than before.
+
+**Word-by-word:** *nirānanda-karī teṣāṃ bandhūnām* — "bringing *nirānanda* (joylessness) to her kinsfolk" — the grief is measured in the community, not in her; *mukta-mūrdhajā* — "with hair unbound" — the classical sign both of mourning and of a bride's loosened braid; *vyasuḥ* — "without *asum* (life-breath)" — death stated plainly; *aprekṣaṇīyā* — "not fit to be looked upon"; *prekṣaṇīyatamābhavat* — "she became most fit to be looked upon." The same stem *prekṣ* first denied, then raised to a superlative.
+
+**Imagery, sound & craft:** The verse is built on a single reversal: *a-prekṣaṇīyā* → *prekṣaṇīyatamā*. The negative prefix is stripped and the superlative added in the same breath — the grammar performs the transformation it describes. The unbound hair (*mukta-mūrdhajā*) is the visual pivot: the sign of the bride undone becomes the sign of beauty released.
+
+**The human moment:** The epic refuses the easy pity. It does not say the girl is pitiable; it says she is *lovelier*. That jars against the grief of the kinsfolk named in the first half of the line.
+
+**Significance:** This is one of the Mahābhārata's most unsettling esthetic claims — death perfects beauty rather than destroying it. It will be repeated in the next verse and then echoed wherever the epic contemplates a beautiful corpse (the Jaratkāru parallel, 1.163.34, is already indexed). The tradition later systematizes this border of *karuṇa* (pathos) and *śānta* (quietude); here it is raw and unexplained.
+
+---
 
 ## 1.8.22 — As if fast asleep [Paulomaparva]
 
@@ -28,8 +35,17 @@ Pramadvarā lies lifeless — and the epic does something unbearable: it insists
 
 **Translation:** Stricken by the serpent's venom upon the earth, she seemed as though merely fast asleep; and that slender-waisted maiden grew even more captivating to the heart.
 
-- **Word by word:** *prasuptevā* — "as if asleep": the same sleep the serpent enjoyed in 1.8.18. Poisons and sleep, victim and killer, share one vocabulary.
-- **Human moment:** The girl who was playing is now beyond play — and the narrator, unbearably, keeps praising her waist. Grief and eroticism side by side; the epic does not resolve them.
+**What happens:** Lying on the ground poisoned by the snake, she looks as if she were only sleeping, and her beauty seems deeper than before.
+
+**Word-by-word:** *prasuptevābhavat* — "she became as if fast asleep" — *prasupta* is the very word used of the serpent in 1.8.18; *bhūvi sarpa-viṣārditā* — "on the ground, afflicted by serpent poison"; *bhūyo manohara-tarā* — "even more heart-captivating"; *tanu-madhyamā* — "slender-waisted" — the beauty epithet the narrator cannot leave alone.
+
+**Imagery, sound & craft:** The comparison is hedged with *iva* — "as it were" — the text will not say she is asleep, only that she looks it. The echo of the serpent's *prasupta* folds victim and killer into one vocabulary, exactly as *kāla* folded them into one causation in 1.8.18–19. Sleep, poison, and beauty occupy a single line.
+
+**The human moment:** The narrator keeps praising the waist of a girl who is dead. Grief and erotic admiration sit side by side without either canceling the other — an discomfort the text never resolves.
+
+**Significance:** The "death as sleep" image gives Ruru's coming refusal to accept the death its psychological plausibility: she does not look dead, so he can argue she need not stay dead. The estheticization of the corpse is what makes the resurrection drama possible.
+
+---
 
 ## 1.8.23 — The father beholds her [Paulomaparva]
 
@@ -37,24 +53,53 @@ Pramadvarā lies lifeless — and the epic does something unbearable: it insists
 
 **Translation:** Her father beheld her, and likewise the other ascetics, lying motionless upon the ground with the radiance of a lotus.
 
-- **Imagery:** *padma-varcasam* — lotus-splendor. A corpse described in the language of the shrine.
-- **Significance:** The adoptive father's sight-line opens the grief sequence: he who picked her up on the riverbank must now see her on the ground.
+**What happens:** Sthūlakeśa and the other ascetics see her lying still on the ground, shining like a lotus.
+
+**Word-by-word:** *dadarśa tāṃ pitā* — "her father saw her" — the same verb (*dṛś*) that opened her story in 1.8.9; *ye caivānye tapasvinaḥ* — "and the other ascetics"; *viceṣṭamānāṃ patitām* — "lying, not stirring, fallen"; *bhūtale* — "on the ground" (the same *bhuvi* of 1.8.20); *padma-varcasam* — "lotus-splendor."
+
+**Imagery, sound & craft:** A corpse is described in the language of the shrine — *padma-varcas*, the lotus radiance of a deity or a saint. The *caiva ... caiva* pairing ("both the father and the ascetics") makes the sight collective: this is a community seeing, not a private grief.
+
+**The human moment:** The man who took her up from a riverbank (1.8.11) now sees her on the ground. His second sight of her closes his arc within the arc — the finder becomes the mourner.
+
+**Significance:** The father's sight-line opens the grief sequence that the next verses expand into an assembly. The lotus image also keeps the chapter's bookend intact: the girl who blazed like a deity (1.8.9) is still radiant in death.
+
+---
 
 ## 1.8.24 — The sages assemble (I) [Paulomaparva]
 
 > ततः सर्वे द्विजवराः समाजग्मुः कृपान्विताः। स्वस्त्यात्रेयो महाजानुः कुशिकः शङ्कुमेखलः
 
-**Translation:** Then all the foremost twice-born sages assembled there, filled with compassion: Svastyātreya, Mahājānu, Kuśika, and Śaṅkhamekhala;
+**Translation:** Then all the foremost twice-born sages assembled there, filled with compassion: Svastyātreya, Mahājānu, Kuśika, and Śaṅkhamekhala.
 
-- **Significance:** The epic rolls out its hermitage census — the community of ch. 1's Naimiṣa frame made local and personal.
+**What happens:** The leading Brāhmaṇa sages gather at the hermitage, moved by pity — among them Svastyātreya, Mahājānu, Kuśika and Śaṅkhamekhala.
+
+**Word-by-word:** *sarve dvija-varāḥ* — "all the foremost twice-born" — *dvija* marks the Vedic status of the assembled; *samājagmuḥ* — "they came together" — the assembly verb of the epic's great councils; *kṛpānvitāḥ* — "filled with compassion" — the same *kṛpā* that moved Sthūlakeśa to take her up (1.8.11); the four names — *Svastyātreya, Mahājānu, Kuśika, Śaṅkhamekhala* — are given without epithets, as a roll.
+
+**Imagery, sound & craft:** The verse moves from the general ("all the foremost twice-born") to the particular (four names) in one line — a census formula. The repetition of *-ātreya / -jānu / -kuśika / -mekhala* gives the list a chant-like cadence.
+
+**The human moment:** Grief mobilizes a community. The first response to the death is not speech but arrival.
+
+**Significance:** The hermitage is shown to be a society, not a solitary retreat — the ch. 1 Naimiṣa frame made local and personal. These witnesses will also be the audience for the resurrection debate; their compassion is the moral ground on which Ruru's case will stand.
+
+---
 
 ## 1.8.25 — The sages assemble (II) [Paulomaparva]
 
 > उद्दालकः कठश्चैव श्वेतश्चैव महायशाः। भरद्वाजः कौणकृत्स्य आर्ष्टिषेणोऽथ गौतमः
 
-**Translation:** Uddālaka and Kaṭha, and the greatly renowned Śveta, Bharadvāja, Kauṇakṛtsya, Ārṣṭiṣeṇa, and Gautama;
+**Translation:** Uddālaka and Kaṭha, and the greatly renowned Śveta, Bharadvāja, Kauṇakṛtsya, Ārṣṭiṣeṇa, and Gautama.
 
-- **Significance:** Eight more names — Uddālaka and Bharadvāja will recur across the epic. Death assembles the whole tradition around one girl.
+**What happens:** Seven more great sages arrive — Uddālaka, Kaṭha, Śveta, Bharadvāja, Kauṇakṛtsya, Ārṣṭiṣeṇa and Gautama.
+
+**Word-by-word:** *caiva ... caiva* — "both ... and" — the pairing links the names into a single procession; *mahāyaśāḥ* — "of great renown" — a collective epithet for the whole group; *atha* — "and then" — the final connector of the list. Several names (*Uddālaka, Bharadvāja, Gautama*) recur across the epic's other books — this is the tradition assembling itself around one girl.
+
+**Imagery, sound & craft:** A pure catalog verse, with no verb — the naming *is* the action. The OCR corrupts three forms (*śretaś caiva*, *kauṇakutsa*, *ārṭṭiṣeṇo 'dha*); the vetted Sanskrit follows the edition's collation and the earlier render.
+
+**The human moment:** The roll-call is longer than any individual's grief. The epic measures the magnitude of the loss by the number of people who came.
+
+**Significance:** The roster establishes Pramadvarā's social reality: the abandoned foundling now has a whole Vedic community as kin. This is the payoff of the adoption and rites in 1.8.11–13 — she dies with more mourners than most queens.
+
+---
 
 ## 1.8.26 — Father and son present [Paulomaparva]
 
@@ -62,7 +107,17 @@ Pramadvarā lies lifeless — and the epic does something unbearable: it insists
 
 **Translation:** Pramati together with his son [Ruru], and other forest-dwelling sages. Beholding that maiden lifeless, stricken by the serpent's venom—
 
-- **Human moment:** The bridegroom's line arrives at the bride's body. The verse withholds his reaction for one more breath.
+**What happens:** Pramati arrives with Ruru and other forest ascetics; they see the girl dead from the snake's poison — and the sentence breaks off.
+
+**Word-by-word:** *pramatiḥ saha putreṇa* — "Pramati with his son" — the father-son pair of 1.8.15 now reunited at the scene; *tathānye vanavāsinaḥ* — "and other forest-dwellers"; *vyasum* — "lifeless" — the same word as 1.8.21's *vyasuḥ*; *bhujaṅgasya viṣārditām* — "afflicted by the serpent's poison" — echoing 1.8.22.
+
+**Imagery, sound & craft:** The verse ends in suspension — "beholding ... lifeless ... stricken—" — with the main verb (*ruruduḥ*, "they wept") withheld until 1.8.27. The withheld verb makes the reader wait inside the moment of seeing, as the assembly does.
+
+**The human moment:** The bridegroom's line arrives at the bride's body. Ruru is present but unnamed here — named as "his son," placed inside the family rather than foregrounded.
+
+**Significance:** The genealogy that opened the chapter (1.8.1–4) returns physically: Pramati and Ruru stand over the body. The line that was promised as continuity now faces its possible end.
+
+---
 
 ## 1.8.27 — Ruru goes out alone [Paulomaparva]
 
@@ -70,48 +125,66 @@ Pramadvarā lies lifeless — and the epic does something unbearable: it insists
 
 **Translation:** Overwhelmed with pity, they wept aloud; but Ruru, racked with anguish, went forth outside, while all those foremost twice-born sages remained seated right there.
 
-- **Word by word:** *ruruduḥ* (they wept) — the verb that echoes Ruru's own name; *ārtaḥ* — racked, agonized; *bahir yayau* — he went OUT. Everyone else sits; the lover cannot.
-- **Human moment:** The chapter ends not with the corpse but with the empty doorway. Grief here is motion away from the group — and the next chapter begins with what he does out there.
+**What happens:** The sages weep where they are; Ruru, in anguish, walks out of the hermitage alone.
+
+**Word-by-word:** *ruruduḥ kṛpayāviṣṭāḥ* — "they wept, overcome by pity" — the verb's *ru-* echoes Ruru's own name, an acoustic coincidence the epic may well have intended; *ruruḥ tvārtaḥ* — "but Ruru, agonized" — the *tu* pivots sharply from the group; *bahir yayau* — "he went outside" — the motion word; *tatraivopāviśaṃstadā* — "they sat down right there" — the stillness word.
+
+**Imagery, sound & craft:** The whole verse is built on one opposition of place: *bahir* (outside) versus *tatra eva* (right there). The *tu* is the hinge. Sound reinforces it — the initial *ruruduḥ* / *ruruḥ* makes the name ring inside the weeping.
+
+**The human moment:** The chapter ends not with the corpse but with the empty doorway. Grief here is motion away from the group: the one who cannot sit still is the one whose story continues.
+
+**Significance:** The split between assembly and exit is the hinge into ch. 9. Everyone else can weep in place; Ruru must go out into the forest, and what he does there — the lament, the encounter, the bargain with Death — is the next movement of the tale.
 
 ---
 
 ## Story Analysis
 
-**Beauty at the threshold.** 1.8.21–22 are among the epic's most unsettling esthetic moves: the corpse is *prekṣaṇīyatamā*, more-than-ever worth seeing. The epic aestheticizes death without denying it — the girl is dead (*vyasuḥ*, life-breath gone), and lovelier. Classical poetics would later systematize this as the *śānta*/karuṇa border; here it is raw.
+The second half of adhyāya 8 performs a maneuver the epic returns to often: it refuses to let death have the last word on what a person looks like. Pramadvarā is *vyasuḥ* — breathless — and yet *prekṣaṇīyatamā*, most worth looking upon (1.8.21). She is poisoned on the ground and yet only *prasuptevā*, as if asleep (1.8.22). The text says both things at once and does not reconcile them. The unbound hair, the lotus radiance, the slender waist: the vocabulary of the bride and the vocabulary of the shrine are applied to a body that can no longer wear either. This is not denial of death but its intensification — the girl is dead *and* lovelier, and the tension is the point. Classical poetics would later name the border between *karuṇa* and *śānta*; here the epic simply states it and moves on.
 
-**The census of grief.** Two verses of names (24–25) do narrative work: the hermitage is a society, and the girl its daughter. Pramadvarā the foundling dies with more kin present than most queens.
+The response to the death is communal. Two whole verses (1.8.24–25) are nothing but names — Svastyātreya, Mahājānu, Kuśika, Śaṅkhamekhala, Uddālaka, Kaṭha, Śveta, Bharadvāja, Kauṇakṛtsya, Ārṣṭiṣeṇa, Gautama — followed by Pramati and Ruru and the forest-dwellers (1.8.26). The foundling abandoned on a riverbank dies surrounded by the whole Vedic community. This is the quiet payoff of the adoption sequence in 1.8.11–13: the rites and the naming made her somebody's daughter, and now that somebody is everybody. The census also does structural work — it supplies the witnesses before whom the coming argument with Death will be heard, and it establishes that Ruru's grievance is not merely private.
 
-**Exit vs. assembly.** The chapter's last line splits the crowd: sages sit and weep *in place*; Ruru alone goes *bahir* (out). The epic consistently marks grief's intensity by geography — the one who cannot sit still is the one whose story continues.
+Then the chapter splits its community in two. The sages weep *kṛpayāviṣṭāḥ* and remain seated *tatra eva*; Ruru, *ārtaḥ*, goes *bahir* — outside (1.8.27). The geography is the psychology: the intensity of grief is measured by the inability to stay still. Everything the epic has built in these seven verses — a beauty that survives death, a community that claims the dead, a lover who cannot remain with the group — is aimed at the next chapter, where Ruru will refuse the finality of the fall and offer half his own life to reverse it. The death-beauty of 1.8.21–22 is what makes that refusal conceivable: a girl who only looks asleep can be argued back from sleep.
 
-## Characters
+### The arc, scene by scene
 
-- **Pramadvarā** — transfigured: the text lingers on her radiance, refusing the ugly death.
-- **Sthūlakeśa** — father now in fact, not only title; his second sight of her (riverbank → ground) closes his arc within the arc.
-- **Ruru** — *ārtaḥ*, the agonized; his solitary exit is the hinge to the resurrection drama of ch. 9.
-- **The sages' roster** — the epic's institutional grief; also the witnesses who will hear the coming debate.
+1. **1.8.21–22 — The transfigured body.** Unbound hair, breathless, yet more lovely; poisoned on the ground, yet as if asleep. The death-beauty thesis, stated twice.
+2. **1.8.23 — The first sight.** Sthūlakeśa and the ascetics find her, lotus-radiant, motionless. The finder becomes the mourner.
+3. **1.8.24–25 — The census.** Eleven named sages assemble, compassion personified as a roll-call.
+4. **1.8.26 — The family arrives.** Pramati with Ruru, other forest-dwellers; the sight-line held in suspension.
+5. **1.8.27 — The exit.** Weeping in place versus going out alone — the chapter's final image is a doorway, not a corpse.
 
-## Themes
+### Character studies
 
-- Death-beauty: the epic's most dangerous esthetic claim, stated twice.
-- Community vs. solitude in mourning.
-- The foundling who belonged to everyone dies in everyone's arms.
+- **Pramadvarā** — transfigured in death; the text lingers on her radiance and refuses the ugly version. Her beauty is the claim the whole subsequent drama rests on.
+- **Sthūlakeśa** — father in fact, not merely in title; his second sight of her (riverbank → ground) completes his arc within the arc. He does not speak — the assembly arrives around him.
+- **Ruru** — *ārtaḥ*, the agonized; unnamed in 1.8.26, named only to exit in 1.8.27. His solitary departure is the hinge into the resurrection drama.
+- **Pramati** — the father of the genealogy now physically present at the death; the line introduced in 1.8.1–4 stands over its own possible end.
+- **The sages' roster** — institutional grief; the witnesses who will hear the debate to come. Eleven names are an argument: the foundling belonged to all of them.
 
-**What comes next:** ch. 9 — Ruru in the forest resolves to give up his own life; a being from the sky (the serpent in celestial form) offers the terms of Pramadvarā's restoration.
+### Themes
 
-## Recension note
+- **Death-beauty** — the epic's most dangerous esthetic claim, stated twice and never qualified (1.8.21–22).
+- **Beauty as sleep** — the dead girl looks *prasupta*, like the serpent that killed her; the shared vocabulary erases the distance between victim and instrument (1.8.22 vs 1.8.18).
+- **Community versus solitude in mourning** — the assembly sits; the lover walks out (1.8.24–27).
+- **The foundling who belonged to everyone** — the abandoned riverbank child dies with a Vedic census around her (1.8.23–26).
+- **Kinship made by ritual** — the payoff of the adoption, rites and naming in 1.8.11–13.
 
-BORI CE maps KM units 21–27 within its Āstīka-adjacent sequence (KM 1.8.16–19 ↔ BORI 1.8.13–16 per the apparatus); KM **unit 20 is Kumbhakonam-vulgate-only (†)** — the death-verse itself has no critical-edition parallel, making the vulgate's estheticizing beat editorially distinctive.
+**What comes next:** [1.9.1–20](pauloma_1_9_1-20.md) — Ruru in the forest, lamenting; a celestial being offers him the terms on which Pramadvarā can be restored.
 
-**Embedding-confirmed resonances:**
+### Recension note
+
+KM's running header keeps adhyāya 8 inside **Paulomaparvan**; the chapter closes here with the vulgate's colophon. BORI CE tracks KM 21–27 as CE 1.8.17–22 with several *partial* mappings where only one hemistich is KM-only (see header). The death-stanza itself (KM unit 20) has no critical-edition parallel — CE 1.8.17 substitutes a different stanza — which makes the vulgate's estheticizing beat editorially distinctive. Sanskrit across even pages 418–422; this render covers units on pages 420 and 422.
+
+### Embedding-confirmed resonances
 
 - 2.91.6 (sim 0.943) — beauty inverted as suffering: Draupadī's violated delicacy against Pramadvarā's transfigured stillness: "She whom the Pāṇḍavas could not bear to see brushed even by the wind within her palace of old—that very woman they endure today being laid hands upon…"
 - 1.163.34 (sim 0.911) — the maiden-sleeping-on-earth image: Jaratkāru, the other snake-tale bride: "this most delicate of women, accustomed to costly beds—behold her today sleeping upon the earth, so utterly unworthy of such a lot!"
 - 2.66.2 (sim 0.958) — the parents-witnessing-a-child's-doom tableau: "At this, his mother and father trembled in terror along with all their kin; beholding that monstrous portent, the two of them resolved to abandon him."
-- 1.144.2 (sim 0.914) — the assembly name-roster formula, the epic's census of witnesses: "in the presence of Kṛpa, Somadatta, the wise Vāhlīka, Gaṅgā’s son Bhīṣma, Vyāsa, and Vidura:"
+- 1.144.2 (sim 0.914) — the assembly name-roster formula, the epic's census of witnesses: "in the presence of Kṛpa, Somadatta, the wise Vāhlīka, Gaṅgā's son Bhīṣma, Vyāsa, and Vidura:"
 - 1.201.18 (sim 0.970) — the same catalog convention at Yadava scale: "Akrūra, Sātyaki, the great-minded Uddhava, Kṛtavarman son of Hṛdika, Pṛthu, and Vipṛthu; Vidūratha, Kaṅka, Śaṅku with Gaveṣaṇa, Āśāvaha, Aniruddha, Samīka, and Sārimejaya;"
 - 1.80.13 (sim 0.953) — the forest-departure succession motif closing Yayāti's line: "King Yayāti, son of Nahuṣa, having joyfully consecrated his youngest son Pūru in the kingdom, thereupon went forth into the forest."
 - 2.101.64 (sim 0.957) — the communal-weeping tableau, lotus-faces resting in hands: "Wept aloud in piercing tones, bitterly reproaching the Kurus, and sat long in silent brooding with their lotus-faces resting in their hands."
 
 ---
 
-*Render pipeline: helpers/render_extract.py (md → EN), OCR SK pages 418–421, BORI apparatus notes from source; schema per doc/procedures/story_render.md §6.*
+**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 8 --lo 21 --hi 27` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 420/422 sliced by the tool; three OCR corruptions in the 1.8.25 name-list normalized to the edition's vetted spellings (*śveta*, *kauṇakṛtsya*, *ārṣṭiṣeṇa*). Duplicated chain header removed and the next-file link corrected to `pauloma_1_9_1-20.md`. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).

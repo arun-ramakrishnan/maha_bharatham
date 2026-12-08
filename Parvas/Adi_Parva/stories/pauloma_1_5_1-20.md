@@ -1,324 +1,419 @@
-# Paulomaparva — Ch. 5 (Bhṛgu Lineage): 1.5.1–10
+# Paulomaparva — 1.5.1–20 (The Bhṛgu Lineage; Pulomā and the Coming of Puloman)
 > **Chain:** [« 1.4.1–11](pauloma_1_4_1-11.md) · **1.5.1–20** · [1.5.21–36 »](pauloma_1_5_21-36.md) · thread: Paulomaparva
 
-> **Source:** Adi Parva, Kumbhakonam (Southern) recension. Adhyāya 5 (Bhṛguvaṃśakathanam / Pulomāpahāraḥ), verses 1–10.
-> **Sanskrit:** Indra OCR, even pages ~370–382 (corrected from OCR duplication on 2026-12-06).
-> **BORI CE apparatus (from the edition's collation tables):**
-> Ch. 5: 1→1.5.1 (middle line Kumbhakonam-only †; BORI reads six-quarter → four-quarter) · 2→1.5.2 · 3→1.5.3 · 4→1.5.4 · 5→1.5.5 · 6→1.5.5–6 (verse-boundary shift) · 7→1.5.6 (line 2 KM-only †) · **8 = Kumbhakonam Vulgate only** (†, omitted in BORI CE) · 9→1.5.7 · 10→1.5.8.
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 5 (KM header: *भृगुवंशकथनम् — पुलोमापहारः पुलोमाग्रिसंवादश्च* — "the telling of Bhṛgu's lineage; the abduction of Pulomā and her colloquy with Agni"), verses 1–20.
+> **Sanskrit:** Indra OCR, even pages 380–386 (marker-loss in verses 16–20 corrected 2026-12-07).
+> **BORI CE apparatus:** 1→1.5.1 (KM's middle line is vulgate-only †; CE has a four-quarter verse reading *lomaharṣaṇe*); 2→1.5.2; 3→1.5.3; 4→1.5.4; 5→1.5.5; 6→CE 1.5.5–6 (boundary shift); 7→1.5.6 (line 2 KM-only †); **8 = Kumbhakonam-vulgate-only †**, omitted in BORI CE; 9→1.5.7; 10→1.5.8; 11→1.5.9; 12→1.5.10. KM's old-claim verses 19–20 are omitted by BORI CE — a decisive recension difference.
+
+## Storyline
+
+Śaunaka opens by certifying the chain of transmission: Sauti's father Romaharṣaṇa studied the whole Purāṇa and the Bhārata from Kṛṣṇa Dvaipāyana (Vyāsa); Sauti studied it from his father; and Śaunaka asks first for the Bhārgava lineage. Sauti agrees to recount it, "united with the foundational lore of the Purāṇas." Bhṛgu, the great sage, was born of Brahmā the Self-Existent — in the KM text, specifically from the fire of Varuṇa's sacrifice (verse 8, omitted by BORI CE). His son Cyavana, Cyavana's son Pramati, Pramati's son Ruru by the apsaras Ghṛtācī, and Ruru's son Śunaka — "your ancient forebear," the very Śaunaka listening — complete the genealogy.
+
+Śaunaka then asks why Cyavana is so celebrated. Sauti answers with the story that will occupy the rest of the Adi Parva's first movement: Bhṛgu's beloved wife Pulomā is pregnant with the child who will be Cyavana. While Bhṛgu goes to his ablutions, the Rākṣasa Puloman enters the hermitage — a former suitor of Pulomā, still rankling at her father's choice of Bhṛgu. He welcomes himself with forest fare, desires her, and goes to the fire-sanctuary to interrogate Agni: "You are the mouth of the gods — declare whose wife this is, for I chose her first." In verses 21–36 the fire will be forced to choose between truth and hell, and will tell the truth, sealing his own curse.
 
 ---
 
-## Ch. 5 opens — the title
+## 1.5.1 — Śaunaka's question [Paulomaparva]
 
-The chapter is titled **Bhṛguvaṃśakathanam** ("the telling of Bhṛgu's lineage") / **Pulomāpahāraḥ** ("the abduction of Pulomā") / **Pulomāgrisaṃvādaśca** ("and the colloquy of Pulomā and Agni").
-
-### 1.5.1 — Śaunaka's question
-
-> पुराणमखिलं तात पिता तेऽधीतवान्पुरा। भारताध्ययनं सर्वं कृष्णद्वैपायनात्तदा। कच्चित्त्वमपि तत्सर्वमधीषे रौमहर्षणे ॥ १ ॥
+> पुराणमखिलं तात पिता तेऽधीतवान्पुरा। भारताध्ययनं सर्वं कृष्णद्वैपायनात्तदा। कच्चित्त्वमपि तत्सर्वमधीषे रौमहर्षणे
 
 **Translation:** Śaunaka said: "Your father of old studied the entire Purāṇa, O dear one, and the whole study of the Bhārata from Kṛṣṇa Dvaipāyana at that time. Do you too recite all of that, O son of Romaharṣaṇa?"
 
-**Analysis:** This is a **six-quarter śloka** (satpāda) in the Kumbhakonam text — the middle line ("and the whole study of the Bhārata from Kṛṣṇa Dvaipāyana") is a Kumbhakonam-only addition (†); BORI CE 1.5.1 is a four-quarter verse that omits it and reads *lomaharṣaṇe*. The patronymic again: Sauti's father, Romaharṣaṇa (Lomaharṣaṇa), studied the Bhārata directly from Vyāsa — the chain of transmission is named in full.
+**What happens:** Śaunaka asks Sauti whether he has mastered the whole body of lore his father learned from Vyāsa.
 
-**Significance:** Śaunaka is not only asking for a story; he is asking Sauti to *certify his lineage of learning*. The epic's authenticity is built from such chains: Vyāsa → Romaharṣaṇa → Sauti → Śaunaka's assembly.
+**Word-by-word:** *purāṇam akhilam* — "the entire Purāṇa"; *tāta* — "dear one," an affectionate address; *bhāratādhyayanaṃ sarvam* — "the whole study of the Bhārata"; *kṛṣṇa-dvaipāyanāt* — "from Kṛṣṇa Dvaipāyana," Vyāsa's patronymic; * adhīṣe* — "do you study/recite?"; *rauharṣaṇe* — "O son of Romaharṣaṇa" (BORI CE reads *lomaharṣaṇe*).
 
-### 1.5.2 — What the Purāṇa holds
+**Imagery, sound & craft:** A six-quarter śloka in the KM vulgate (the middle line about the Bhārata is † Kumbhakonam-only); BORI CE's four-quarter version drops it. The verse is an *authenticating question* — it asks not for information but for credentials. The chain Vyāsa → Romaharṣaṇa → Sauti → Śaunaka is laid down in one breath.
 
-> पुराणे हि कथा दिव्या आदिवंशाश्च धीमताम्। कथ्यन्ते ये पुराऽस्माभिः श्रुतपूर्वाः पितुस्तव ॥ २ ॥
+**The human moment:** A student asking his teacher if he is truly prepared — the warmth of *tāta* softens the formidable scope of the question.
+
+**Significance:** The epic opens its narrative by insisting on a linchpin of transmission. What follows is not a story invented by a bard but a text received, studied, and recited — the Bhārgava tale is certified before it is told.
+
+---
+
+## 1.5.2 — What the Purāṇa holds [Paulomaparva]
+
+> पुराणे हि कथा दिव्या आदिवंशाश्च धीमताम्। कथ्यन्ते ये पुराऽस्माभिः श्रुतपूर्वाः पितुस्तव
 
 **Translation:** "For in the Purāṇa are recounted divine narratives and the primeval lineages of the wise, which we heard in former times from your father."
 
-**Analysis:** *Ādi-vaṃśāḥ* — "primeval lineages" — the genealogical genre par excellence. Śaunaka positions the coming recitation within the Purāṇic corpus: divine tales (*kathā divyāḥ*) and ancestral lineages.
+**What happens:** Śaunaka names the contents of the Purāṇa: divine tales and ancient lineages heard from Sauti's father.
 
-**Significance:** The Bhārgava lineage is thus framed as *purāṇic* — the epic is consciously drawing on the Purāṇa genre of genealogy.
+**Word-by-word:** *kathā divyāḥ* — "divine narratives"; *ādi-vaṃśāḥ ca dhīmatām* — "and primeval lineages of the wise"; *kathyante* — "are recounted"; *pūrvam* — "formerly"; *pituḥ tava* — "from your father."
 
-### 1.5.3 — The request
+**Imagery, sound & craft:** The two genres named — *kathā* (narrative) and *vaṃśa* (lineage) — are exactly what the next 300 verses will supply. The verse is generic in form but programmatic in function: it defines the requested genre.
 
-> तत्र वंशमहं पूर्वं श्रोतुमिच्छामि भार्गवम्। कथयस्व कथामेतां कल्याः स्मः श्रवणे तव ॥ ३ ॥
+**The human moment:** Śaunaka locates the coming tale inside a body of lore already shared between families — the hearing is an inheritance.
 
-**Translation:** "Among them, I desire first to hear the lineage of the Bhārgavas. Recount this narrative — we are ready and eager to hear it from you!"
+**Significance:** The Bhārgava lineage is framed as *purāṇic* genealogy — not a digression but the genre the sages came to hear. This is why chapter 5 begins with a lineage before it begins with a plot.
 
-**Analysis:** *Bhārgavam* — "of Bhṛgu" — the lineage that will become the epic's own frame within the frame (Bhṛgu's descendants recur throughout the Mahābhārata). *Kalyāḥ smaḥ śravaṇe tava* — "we are ready (kalyāḥ) for hearing you" — the audience's formal consent.
+---
 
-**Significance:** The Bhārgava lineage is chosen *first* among all narratives. This is a programmatic choice — the text will return to Bhṛgu's house again and again (Cyavana, Ruru, Śunaka, and later Uttaṅka-adjacent cycles).
+## 1.5.3 — The request [Paulomaparva]
 
-### 1.5.4 — Sauti's chain of transmission
+> तत्र वंशमहं पूर्वं श्रोतुमिच्छामि भार्गवम्। कथयस्व कथामेतां कल्याः स्मः श्रवणे तव
 
-> यदधीतं पुरा सम्यन्द्धिजश्रेष्ठर्महात्मभिः। वैशांपायनविप्राग्यैस्तैश्चापि कथितं यथा ॥ ४ ॥
+**Translation:** "Among them, I desire first to hear the lineage of the Bhārgavas. Recount this narrative—we are ready and eager to hear it from you!"
+
+**What happens:** Śaunaka asks specifically for the Bhārgava lineage first.
+
+**Word-by-word:** *tatra* — "among them"; *vaṃśam ... bhārgavam* — "the Bhārgava lineage"; *pūrvam* — "first"; *śrotum icchāmi* — "I wish to hear"; *kathayasva* — "tell, recount"; *kalyāḥ smaḥ śravaṇe tava* — "we are ready (*kalyāḥ*) to hear you."
+
+**Imagery, sound & craft:** The request is courteous and insistently formal — *kalyāḥ smaḥ* is the audience's declaration of readiness, a ritual formula of consent.
+
+**The human moment:** A listener choosing his subject — and choosing the one lineage that will run through the whole epic like a seam.
+
+**Significance:** "First" (*pūrvam*) is loaded: the text will repeatedly return to Bhṛgu's house — Cyavana, Ruru, Śunaka, Uttanka — so Śaunaka's choice is also the epic's structural choice.
+
+---
+
+## 1.5.4 — Sauti's chain of transmission [Paulomaparva]
+
+> यदधीतं पुरा सम्यन्द्धिजश्रेष्ठर्महात्मभिः। वैशांपायनविप्राग्यैस्तैश्चापि कथितं यथा
 
 **Translation:** Sauti said: "That which was properly studied of old by the great-souled foremost of the twice-born, headed by Vaiśampāyana and other eminent Brāhmaṇas, and just as it was recited by them—"
 
-**Analysis:** Here the chain doubles: Vaiśampāyana (Vyāsa's disciple, the epic's internal narrator) heads a list of brāhmaṇas who studied the text; then Sauti's father studied it from them, and Sauti from his father. The relay is: Vyāsa → Vaiśampāyana → (brāhmaṇas) → Romaharṣaṇa → Sauti.
+**What happens:** Sauti begins his reply by naming the earlier teachers from whom the text was received.
 
-**Significance:** The epic is asserting multiple parallel transmission chains — the Bhārata was studied both by the *śrotriya* assembly at Janamejaya's satra (Vaiśampāyana) and by the sūta lineage (Sauti's father). Both streams converge in this telling.
+**Word-by-word:** *yad adhītam purā samyak* — "what was well studied of old"; *dvija-śreṣṭhaiḥ mahātmabhiḥ* — "by the foremost twice-born, great-souled ones"; *vaiśaṃpāyana-viprāgraiḥ* — "headed by Vaiśampāyana the Brāhmaṇa"; *yathā kathitam* — "just as it was recited."
 
-### 1.5.5 — The chain continues
+**Imagery, sound & craft:** The sentence is deliberately suspended — it will not complete until verse 5 names Sauti's father and himself. The relay has two streams: Vaiśampāyana's assembly at Janamejaya's sacrifice, and the sūta lineage of Romaharṣaṇa.
 
-> यदधीतं च पित्रा मे सम्यक्चैव ततो मया। तावच्छणुष्व यो देवैः सेन्द्रैः सर्षिमरुद्गणैः ॥ ५ ॥
+**The human moment:** Before telling a tale of fire and abduction, the bard spends a verse on humility — he is the last link in a chain, not its source.
 
-**Translation:** "And that which was studied by my father, and thereafter thoroughly by me from him — hear now of that lineage which by the gods with Indra, the sages, and the Marut hosts—"
-
-**Analysis:** The sentence is deliberately left suspended (*tāvac chṛṇuṣva…* — "hear now…") across the verse break — it will resolve in 1.5.6. The catalogue of divine witnesses (*devaiḥ sendraiḥ sarṣi-marud-gaṇaiḥ*) establishes the cosmic audience for the lineage.
-
-**Significance:** The genealogy is witnessed by gods, sages, and storm-hosts — its authority is divine as much as human.
-
-### 1.5.6 — The lineage is revered
-
-> पूजितः प्रवरो वंशो भार्गवो भूगुनन्दन। इमं वंशमहं पूर्वं भार्गवं ते महामुने ॥ ६ ॥
-
-**Translation:** —is revered: that foremost lineage of the Bhārgavas, O delight of Bhṛgu's line! This very Bhārgava lineage I shall first [recount] unto you, O great sage—
-
-**Analysis:** *Pravarāḥ* — "foremost, excellent" — also the technical term for the line of ancestors invoked at ritual moments. The Bhārgava lineage is *pūjitaḥ* — revered. Kumbhakonam 1.5.6 spans BORI CE 1.5.5–6 (verse boundaries shift across recensions, per the apparatus).
-
-**Significance:** The genealogy is treated as a sacred object, worthy of worship — *vamśa* is not just pedigree, it is a ritual category.
-
-### 1.5.7 — Bhṛgu's birth
-
-> निगदामि यथायुक्तं पुराणाश्रयसंयुतम्। भूगुर्महर्षिर्भगवान्त्रह्मणा वै स्वयंभुवा ॥ ७ ॥
-
-**Translation:** I shall proclaim it as is fitting, united with the foundational lore of the Purāṇas. The blessed great sage Bhṛgu, by Brahmā the Self-Existent—
-
-**Analysis:** *Brahmaṇā vai svayambhuvā* — Bhṛgu is presented as born of Brahmā himself (the Self-Existent). The line is suspended across the verse break again — the birth story completes in 1.5.8. The second line is a Kumbhakonam-only hemistich (†); BORI CE 1.5.6 treats the material differently.
-
-**Significance:** Bhṛgu's origin from Brahmā makes the lineage *cosmogonic* — it reaches to the creation itself, the lineage of priests born from the creator's own mind/body.
-
-### 1.5.8 — Bhṛgu from the fire
-
-> वरुणस्य क्रतौ जातः पावकादिति नः श्रुतम्। भूगोः सुदयितः पुत्रश्ष्यवनो नाम भार्गवः ॥ ८ ॥
-
-**Translation:** Was born from the fire at the sacrifice of Varuṇa — thus have we heard. Bhṛgu's deeply beloved son was the Bhārgava named Cyavana.
-
-**Analysis:** **This entire verse is Kumbhakonam Vulgate only** (†) — it is omitted in BORI CE. The story: Bhṛgu was born from the sacrificial fire (*pāvaka*) of Varuṇa's sacrifice (*varuṇasya kratau*). This fire-birth is the mythic charter of the brahminical lineage — born of ritual fire, the priests are fire made human. His son Cyavana will be the great anti-hero of a later chapter (1.6).
-
-**Significance:** The fire-birth and the Varuṇa connection explain the lineage's ritual authority: born from the *agni* of a god's sacrifice, the Bhārgavas embody the sacrificial fire itself. (BORI CE omits it — a notable recension difference.)
-
-### 1.5.9 — Cyavana's heir
-
-> च्यवनस्य च दायादः प्रमतिर्नाम धार्मिकः। प्रमतेरप्यभूत्पुत्रो घृताच्यां रुरुरित्युत ॥ ९ ॥
-
-**Translation:** And Cyavana's heir was the righteous Pramati by name; and unto Pramati was born a son, Ruru, from [the Apsaras] Ghṛtācī.
-
-**Analysis:** The genealogy accelerates: Cyavana → Pramati → Ruru. Ruru is born from the Apsaras Ghṛtācī — the lineage has divine and celestial blood. (BORI CE 1.5.7 merges 1.5.8–9 into a six-quarter verse.)
-
-**Significance:** The Apsaras mother seeds the later Ruru story (a famous narrative of love, penance, and a snake's death — ch. 8–9). The genealogy is not just a list; it is a table of contents for future tales.
-
-### 1.5.10 — Śunaka, the ancient forebear
-
-> रुरोरपि सुतो जज्ञे शुनको वेदपारगः। प्रमद्धरायां धर्मात्मा तव पूर्वपितामहः ॥ १० ॥
-
-**Translation:** From Ruru likewise was born a son, Śunaka, who crossed to the farthest shore of the Vedas, righteous-souled, from Pramadvarā — he was your ancient forebear.
-
-**Analysis:** The genealogy lands home: **Śunaka is Śaunaka's own ancestor** (*tava pūrva-pitāmahaḥ* — "your ancient forebear"). The lineage being recited is the speaker's own family tree. Śunaka is *veda-pāragaḥ* — "one who has crossed to the far shore of the Vedas."
-
-**Significance:** The frame closes into a mirror: Sauti tells Śaunaka his own ancestry — and the Bhārgava lineage is revealed to be the lineage of the *listeners*. The epic's frame narrative is self-referential: the story of Bhṛgu's house is the story of the house that is listening.
+**Significance:** The epic asserts parallel transmission channels converging in this telling; its authority rests on the chain, and the chain is named twice (here and in 1.5.5) for emphasis.
 
 ---
 
-## Storyline — 1.5.11–20 [Paulomaparva]
+## 1.5.5 — The chain continues [Paulomaparva]
 
-We are inside the great frame of the epic, [Pauṣyaparva] having closed with Janamejaya's wrath and the seed of the Sarpa Satra. Now, in [Paulomaparva], Śaunaka has asked Sauti to recite the Bhārgava lineage (1.5.1–10) — and in asking how Cyavana earned his name (1.5.12), he unknowingly opens a story that begins in peace and ends in fire.
+> यदधीतं च पित्रा मे सम्यक्चैव ततो मया। तावच्छणुष्व यो देवैः सेन्द्रैः सर्षिमरुद्गणैः
 
-**Scene 1 — the portrait (11):** a portrait of the ideal sage, all virtue, no name. The standard is set.
+**Translation:** "And that which was studied by my father, and thereafter thoroughly by me from him—hear now of that lineage which by the gods with Indra, the sages, and the Marut hosts—"
 
-**Scene 2 — the question (12):** Śaunaka asks about the name "Cyavana". The answer will be the rest of the parva.
+**What happens:** Sauti completes the chain — father to son — and turns to the lineage itself.
 
-**Scene 3 — the household (13–15):** Bhṛgu's beloved wife Pulomā carries his embryo. He leaves for a ritual bath — and in the same instant, the Rākṣasa Puloman arrives at the hermitage. Safety ends exactly when piety begins.
+**Word-by-word:** *pitrā me* — "by my father"; *tato mayā* — "then by me"; *tāvat śṛṇuṣva* — "now hear"; *devaiḥ sendraiḥ* — "by the gods with Indra"; *sad ṛṣi-marud-gaṇaiḥ* — "with the hosts of sages and Maruts."
 
-**Scene 4 — the beholding (16–18):** the demon sees her, and desire possesses him like a spirit; she offers him hospitality while he secretly rejoices at the chance to take her. The smooth surface of dharma and the smoldering interior of obsession now share one stage.
+**Imagery, sound & craft:** Another enjambment — the relative *yaḥ* ("which") carries across into verse 6 before its predicate (*pūjitaḥ*, "is revered") arrives. The grammar enacts the relay: the sentence, like the lore, is passed hand to hand.
 
-**Scene 5 — the claim (19–20):** we learn the demon's true motive: Pulomā had once been chosen by him first. He is not a random ravisher — he is a claimant, nursing an old wound that ever rankles in his heart.
+**The human moment:** The bard finally says "hear" — the audience is invited in after the credentials are complete.
 
-What comes next: this claim will be put to Agni, the fire, in the confrontation of 1.5.21–30 — and the verdict will hinge on whether being *first* is the same as being *ritually valid*. Whether embryo — Cyavana — waits in the wings, ready to fall and to answer the name-question with his own fire.
+**Significance:** The genealogy is said to be honored even by the gods, Indra, the ṛṣis and the Maruts — its status is cosmic before it is human.
 
 ---
 
-## 1.5.11 — The portrait of the ideal sage [Paulomaparva]
+## 1.5.6 — The lineage revered [Paulomaparva]
 
-> तपस्वी च यशस्वी च श्रुतवान्त्रह्मवित्तमः। धार्मिकः सत्यवादी च नियतो नियताशनः ॥ ११ ॥
+> पूजितः प्रवरो वंशो भार्गवो भूगुनन्दन। इमं वंशमहं पूर्वं भार्गवं ते महामुने
 
-**What happens:** The narrator describes someone with seven stacked virtues — ascetic, famous, learned, a master of Brahman-knowledge, righteous, truthful, self-restrained, and disciplined in eating. We don't yet know who; the description is the point.
+**Translation:** "—is revered: that foremost lineage of the Bhārgavas, O delight of Bhṛgu's line! This very Bhārgava lineage I shall first recount unto you, O great sage—"
 
-**Word-by-word:** *tapasvī* (ascetic, one who burns with tapas) · *yaśasvī* (renowned) · *śrutavān* (one who has heard/studied the scriptures) · *brahma-vittamaḥ* (foremost knower of Brahman) · *dhārmikaḥ* (righteous) · *satya-vādī* (truth-speaking) · *niyataḥ* (self-restrained) · *niyatāśanaḥ* (regulated in diet). The verse is a chain of epithets — the Sanskrit reads like a drumbeat of virtues, each a separate claim.
+**What happens:** Sauti names the Bhārgava lineage as revered and promises to tell it first.
 
-**Craft:** The verse is an *anuṣṭubh* śloka built entirely from compounds and epithets — no action verb. It's a formal portrait, like a royal inscription praising a king. The final two epithets (*niyataḥ*, *niyatāśanaḥ*) share a root (*ni-yam*, "to hold back") — the sound echoes the sense: restraint echoes restraint.
+**Word-by-word:** *pūjitaḥ* — "revered, honored"; *pravaraḥ vaṃśaḥ* — "foremost/excellent lineage" (*pravara* is also the ritual term for the ancestral line invoked at sacrifices); *bhārgavaḥ* — "of Bhṛgu"; *bhṛgu-nandana* — "O delight of Bhṛgu," an address to Śaunaka; *mahāmune* — "O great sage."
 
-**The human moment:** This is how the epic introduces its ideal brāhmaṇa: not by deeds yet, but by character. The audience is being told: *this* is the kind of man whose story we are about to hear — and by extension, the standard against which the Rākṣasa will fail.
+**Imagery, sound & craft:** The suspended sentence of 1.5.5 finally lands on *pūjitaḥ*. The word *pravara* quietly introduces the ritual vocabulary that will define the line: Bhṛgu's descendants are the priests *par excellence*.
 
-**Significance:** *satya-vādī* — truth-speaking — is the seed of the entire arc. The story to come is a meditation on truth: who tells it, who withholds it, who is destroyed by it. The ideal sage is defined by truth before the plot even begins.
+**The human moment:** The teller bows to the lineage he is about to narrate — reverence is built into the recital.
+
+**Significance:** The lineage's ritual eminence (*pravara*, *pūjita*) explains why the epic will keep returning to it: the Bhārgavas are not merely a family but the sacerdotal spine of the tradition. This verse spans BORI CE 1.5.5–6 — a boundary shift between recensions.
+
+---
+
+## 1.5.7 — Bhṛgu's birth begins [Paulomaparva]
+
+> निगदामि यथायुक्तं पुराणाश्रयसंयुतम्। भूगुर्महर्षिर्भगवान्त्रह्मणा वै स्वयंभुवा
+
+**Translation:** "I shall proclaim it as is fitting, united with the foundational lore of the Purāṇas. The blessed great sage Bhṛgu, by Brahmā the Self-Existent—"
+
+**What happens:** Sauti promises a proper recital and begins Bhṛgu's origin: born from Brahmā.
+
+**Word-by-word:** *nigadāmi* — "I proclaim/recite"; *yathā-yuktam* — "as is fitting, appropriately"; *purāṇa-āśraya-saṃyutam* — "joined to the support/foundation of the Purāṇas"; *bhṛguḥ maharṣiḥ bhagavān* — "Bhṛgu, the great sage, the blessed one"; *brahmaṇā vai svayambhuvā* — "by Brahmā, the Self-Existent" (instrumental).
+
+**Imagery, sound & craft:** The verse breaks mid-sentence again — Bhṛgu's birth is completed only in verse 8. The threefold stacking *maharṣiḥ bhagavān* raises him above ordinary sages before the birth is even described.
+
+**The human moment:** The genealogy begins not with a name but with a_status — the audience is being told why this family matters.
+
+**Significance:** Bhṛgu is declared *brahma-jāta*, born of Brahmā himself. The KM text adds a second line (†) that embeds his birth in Varuṇa's sacrifice — the founding myth of the priestly line as fire-made-human.
+
+---
+
+## 1.5.8 — Bhṛgu from the fire [Paulomaparva]
+
+> वरुणस्य क्रतौ जातः पावकादिति नः श्रुतम्। भूगोः सुदयितः पुत्रश्च्यवनो नाम भार्गवः
+
+**Translation:** "Was born from the fire at the sacrifice of Varuṇa—thus have we heard. Bhṛgu's deeply beloved son was the Bhārgava named Cyavana."
+
+**What happens:** Bhṛgu is born from the sacrificial fire of Varuṇa; his son is Cyavana.
+
+**Word-by-word:** *varuṇasya kratau* — "at Varuṇa's sacrifice/rite"; *jātaḥ pāvakāt* — "born from the fire (*pāvaka*, the purifier)"; *iti naḥ śrutam* — "thus have we heard" — the epic's formula for received tradition; *su-dayitaḥ putraḥ* — "a dearly beloved son"; *cyavanaḥ nāma* — "named Cyavana."
+
+**Imagery, sound & craft:** The whole verse is a mythic charter in two half-lines: fire + sacrifice + birth. The phrase *iti naḥ śrutam* marks it as inherited lore, not invented story. **This entire verse is Kumbhakonam-vulgate-only (†)** — BORI CE omits it, so the critical edition's Bhārgava line lacks this explicit fire-origin.
+
+**The human moment:** The birth is heard, not seen — the tradition says "we were told," and that is enough.
+
+**Significance:** Born from the fire of a god's sacrifice, the Bhārgavas embody the ritual fire itself. This is the mythic basis of their authority — and the reason Agni's later curse on Bhṛgu's descendant is a family quarrel among flames.
+
+---
+
+## 1.5.9 — Cyavana's heir; Ruru [Paulomaparva]
+
+> च्यवनस्य च दायादः प्रमतिर्नाम धार्मिकः। प्रमतेरप्यभूत्पुत्रो घृताच्यां रुरुरित्युत
+
+**Translation:** "And Cyavana's heir was the righteous Pramati by name; and unto Pramati was born a son, Ruru, from [the Apsaras] Ghṛtācī."
+
+**What happens:** Cyavana's son is Pramati; Pramati's son by the apsaras Ghṛtācī is Ruru.
+
+**Word-by-word:** *dāyādaḥ* — "heir, son" (the legal word of inheritance); *pramatiḥ nāma dhārmikaḥ* — "Pramati by name, the righteous one"; *abhūt putraḥ* — "there was a son"; *ghṛtācyām* — "from Ghṛtācī," an apsaras; *ruruḥ iti uta* — "Ruru, indeed." BORI CE merges KM 8–9 into a six-quarter verse 1.5.7.
+
+**Imagery, sound & craft:** The genealogy accelerates: one verse, two generations, each with a named mother. The celestial mothers (Ghṛtācī here, Pramadvarā next) keep the line semi-divine.
+
+**The human moment:** A son is called an *heir* — continuity is legal as well as biological. The family that began in fire now continues through women whose names are preserved.
+
+**Significance:** This is the genealogy Sauti will repeat in 1.8.1–2 — Ruru is the bridge from the Bhārgava origin myth to the snake-bite tale, and Ghṛtācī's name is the first sign that the line's women matter.
+
+---
+
+## 1.5.10 — Śunaka, the ancient forebear [Paulomaparva]
+
+> रुरोरपि सुतो जज्ञे शुनको वेदपारगः। प्रमद्धरायां धर्मात्मा तव पूर्वपितामहः
+
+**Translation:** "From Ruru likewise was born a son, Śunaka, who crossed to the farthest shore of the Vedas, righteous-souled, from Pramadvarā—he was your ancient forebear."
+
+**What happens:** Ruru and Pramadvarā's son is Śunaka, master of the Vedas — Śaunaka's own ancestor.
+
+**Word-by-word:** *sutaḥ jajñe* — "a son was born"; *śunakaḥ veda-pāragaḥ* — "Śunaka, gone to the far shore (*pāra*) of the Vedas"; *dharmātmā* — "righteous-souled"; *pramadvarāyām* — "from Pramadvarā"; *tava pūrva-pitāmahaḥ* — "your ancient grandfather/forebear" — addressed to Śaunaka.
+
+**Imagery, sound & craft:** The genealogy ends where the audience sits. *Veda-pāraga* is a figure of crossing — the sage has forded the whole Veda. The address *tava* folds the frame into the story.
+
+**The human moment:** The teller looks at his listener and says: this man is your ancestor. The recital becomes self-recognition.
+
+**Significance:** This is the frame's closure: Śaunaka, who commissioned the telling, is the line's issue. The Bhārgava genealogy is not a prelude to the epic — it is the epic's own listener's family history (cf. 1.8.2's *śunakaṃ samajījanat*).
+
+---
+
+## 1.5.11 — The ideal sage's portrait [Paulomaparva]
+
+> तपस्वी च यशस्वी च श्रुतवान्ब्रह्मवित्तमः। धार्मिकः सत्यवादी च नियतो नियताशनः
+
+**Translation:** "Ascetic and renowned, deeply learned in scripture, foremost among knowers of Brahman, righteous, truth-speaking, self-restrained, and regulated in his diet."
+
+**What happens:** The genealogy pauses to describe the qualities of the ideal Brāhmaṇa in a chain of epithets.
+
+**Word-by-word:** *tapasvī* — "ascetic, one who burns with *tapas*"; *yaśasvī* — "renowned"; *śrutavān* — "learned in what has been heard (the Vedas)"; *brahma-vittamaḥ* — "foremost of Brahman-knowers"; *dhārmikaḥ* — "righteous"; *satya-vādī* — "truth-speaking"; *niyataḥ* — "self-restrained"; *niyatāśanaḥ* — "regulated in food."
+
+**Imagery, sound & craft:** Eight epithets, no verb — a formal portrait like an inscription. The last two share the root *ni-yam* ("hold back"), so sound echoes sense: restraint repeating restraint.
+
+**The human moment:** The epic defines its ideal by character before deed: the audience is told the standard against which the coming Rākṣasa will fail.
+
+**Significance:** *Satya-vādī* — truth-speaking — is the seed of the entire arc. The story to come is a meditation on truth: who tells it, who withholds it, who is destroyed by it. This verse is the moral charter of chapters 5–7.
 
 ---
 
 ## 1.5.12 — The question that opens the story [Paulomaparva]
 
-> सूतपुत्र यथा तस्य भार्गवस्य महात्मनः। च्यवनत्वं परिख्यातं तन्ममाचक्ष्व पृच्छतः ॥ १२ ॥
+> सूतपुत्र यथा तस्य भार्गवस्य महात्मनः। च्यवनत्वं परिख्यातं तन्ममाचक्ष्व पृच्छतः
 
-**What happens:** Śaunaka asks Sauti: "How did Cyavana get his celebrated name, O son of the Sūta?"
+**Translation:** "O son of the Sūta, recount unto me how the name 'Cyavana' became celebrated for that great-souled Bhārgava!"
 
-**Word-by-word:** *sūta-putra* (son of the Sūta — Sauti's patronymic, a courteous address that also fixes his bardic lineage) · *cyavanatvam* (the state of being Cyavana — i.e. the name itself) · *parikhyātam* (celebrated, well-known) · *ācakṣva* (tell, recount) · *pṛcchataḥ* (to me who asks).
+**What happens:** Śaunaka asks why Cyavana is called Cyavana — the question that launches the actual narrative.
 
-**Craft:** The verse is entirely framed as oral performance — "tell me who asks." The word *cyavanatvam* is deliberately placed to make the name itself the puzzle. Names in this epic are never arbitrary; they are compressed stories.
+**Word-by-word:** *sūta-putra* — "son of the Sūta," Sauti's patronymic; *cyavanatvam* — "the state of being Cyavana" — the name itself made into a puzzle; *parikhyātam* — "celebrated, well known"; *ācakṣva* — "tell me"; *pṛcchataḥ* — "to me who ask."
 
-**The human moment:** Śaunaka isn't just curious — he's a listener who wants the *etymology* unfolded as narrative. There's a warm, scholarly intimacy here: the sage asking the bard to unpack a word into a tale.
+**Imagery, sound & craft:** The verse is framed as oral performance — "tell me, the one asking." The name *cyavana* ("fallen one") is planted as the riddle whose answer is the coming story of the fall from the womb.
 
-**Significance:** This question sets up the entire [Paulomaparva] story. The answer to "how did Cyavana get his name" will be the whole remaining chapter — because the name means "the fallen one," and we will see exactly what he fell from and into. The story is an etymology.
+**The human moment:** A listener wants a word unfolded into a tale — a warm, scholarly intimacy between sage and bard.
+
+**Significance:** This is the true opening of the Pauloma story: the entire remaining arc answers "how did Cyavana get his name?" Names in this epic are compressed narratives, and this one is a whole chapter.
 
 ---
 
-## 1.5.13 — Pulomā, the beloved wife [Paulomaparva]
+## 1.5.13 — Pulomā, the wife, and the embryo [Paulomaparva]
 
-> भूगोः सुदयिता भार्या पुलोमेत्यभिविश्रुता। तस्यां समभवद्रभो भूगुवीर्यसमुद्भवः ॥ १३ ॥
+> भूगोः सुदयिता भार्या पुलोमेत्यभिविश्रुता। तस्यां समभवद्गर्भो भूगुवीर्यसमुद्भवः
 
-**What happens:** Sauti begins: Bhṛgu had a dearly beloved wife named Pulomā, and in her was conceived an embryo from Bhṛgu's own vital power.
+**Translation:** "Bhṛgu had a dearly beloved wife, renowned by the name of Pulomā. In her was conceived an embryo sprung from Bhṛgu's vital seed."
 
-**Word-by-word:** *sudayitā* (dearly beloved — *su-* intensifies *dayitā*, "cherished") · *abhiviśrutā* (renowned, famous) · *bhṛgu-vīrya-samudbhavaḥ* (sprung from Bhṛgu's virile power — *vīrya* = vigor/seed, *samudbhava* = arising from). The embryo is described *through the father*: his power, his lineage.
+**What happens:** Bhṛgu's wife Pulomā becomes pregnant with his child.
 
-**Craft:** The verse moves from the wife to the embryo in one breath — two characters introduced in two lines, both defined by their relation to Bhṛgu. The name *Pulomā* is placed first in its line, resonant with the demon *Puloman* we'll meet soon — the audience, hearing the near-identical names, may already sense a connection.
+**Word-by-word:** *su-dayitā bhāryā* — "dearly beloved wife"; *pulomā iti abhiviśrutā* — "renowned as Pulomā"; *samabhavat garbhaḥ* — "an embryo came to be"; *bhṛgu-vīrya-samudbhavaḥ* — "originating from Bhṛgu's *vīrya* (vital seed/energy)."
 
-**The human moment:** There is tenderness in *sudayitā* — "dearly beloved" — the text insists Bhṛgu loves this wife. The household is harmonious, fertile, ideal. That's exactly what makes the coming intrusion so violating.
+**Imagery, sound & craft:** Two characters introduced in one verse, each defined by relation to Bhṛgu (wife, seed). The name Pulomā stands first in its line — resonant with *Puloman*, the demon not yet named, so the audience may already sense the connection.
 
-**Significance:** Pulomā's purity and the embryo's divine lineage are established *before* any danger. When the Rākṣasa arrives, we already know what's at stake: not just a woman, but the mother of a future sage, the vessel of a lineage.
+**The human moment:** A pregnancy announced in the middle of a genealogy — the abstract line becomes a household with a woman at its center.
+
+**Significance:** The child in Pulomā's womb is Cyavana, whose name and story Śaunaka asked for. The plot now has its physical premise: an unborn sage, a beloved wife, and a hermitage.
 
 ---
 
 ## 1.5.14 — The embryo takes form [Paulomaparva]
 
-> तस्मिन्गभेऽथ संभूते पुलोमायां भूगृद्धह। समये समशीलिन्यां धर्मपत्यां यशस्विनः ॥ १४ ॥
+> तस्मिन्गर्भेऽथ संभूते पुलोमायां भूगृद्धह। समये समशीलिन्यां धर्मपत्यां यशस्विनः
 
-**What happens:** When the embryo had formed in Pulomā — in due time, within that righteous, even-tempered wife of the illustrious sage — (the sentence is left hanging, to complete in the next verse).
+**Translation:** "When that embryo had taken form within Pulomā, O upholder of Bhṛgu's line, in due time within that righteous wife of even temperament belonging to the illustrious sage—"
 
-**Word-by-word:** *garbhe sambhūte* (when the embryo had come into being) · *sama-śīlinyām* (of even temperament — *sama* = equal/steady, *śīlinī* = having a disposition) · *dharmapatyām* (righteous wife — *dharma* + *patnī*, wife of dharma) · *yaśasvinaḥ* (of the renowned one, i.e. Bhṛgu).
+**What happens:** As the pregnancy advances, Bhṛgu — called upon to uphold his line — goes out; the sentence continues into verse 15.
 
-**Craft:** The verse deliberately *suspends* — grammar hangs mid-air, the sentence incomplete, exactly like a pregnancy waiting to resolve. The syntax mimics the waiting. Note the quiet epithets: *sama-śīlinyām* (even-tempered) and *dharmapatyām* (righteous wife) — the mother is steady, calm, dharmic.
+**Word-by-word:** *tasmin garbhe saṃbhūte* — "when that embryo had come into being"; *pulomāyām* — "in Pulomā"; *bhṛgu-udvaha* — "O you who carry/bear Bhṛgu (his line)" — an address to Sauti or Śaunaka; *samaye* — "at the due time"; *sama-śīlinyām* — "of even/fair disposition"; *dharma-patnyām* — "in his righteous wife"; *yaśasvinaḥ* — "of the illustrious one" (Bhṛgu).
 
-**The human moment:** The image is of a household in perfect, patient anticipation. The wife is serene; the embryo is forming; the future is pregnant (literally) with the story.
+**Imagery, sound & craft:** The verse is a hinge built on a locative absolute ("the embryo having been formed") and breaks off before the main event. The address *bhṛgu-udvaha* keeps the lineage theme alive even in a domestic scene.
 
-**Significance:** The embryonic Cyavana is already present but silent. This is the same child who will later *fall* from the womb in wrath and burn a demon to ashes. The calm of this verse is the stillness before that fire.
+**The human moment:** A wife's pregnancy is described from outside — she is "of even temperament," "righteous," defined by her husband's illustriousness. The story's women are introduced through their men.
+
+**Significance:** The time marker *samaye* ("in due time") and the unfinished grammar create suspense: the birth is imminent, but the next verse brings a visitor instead.
 
 ---
 
-## 1.5.15 — Bhṛgu departs; danger arrives [Paulomaparva]
+## 1.5.15 — Bhṛgu departs; Puloman arrives [Paulomaparva]
 
-> अभिषेकाय निष्क्रान्ते भूगौ धर्मभूृतां वरे। आश्रमं तस्य रक्षोऽथ पुलोमाऽभ्याजगाम ह ॥ १५ ॥
+> अभिषेकाय निष्क्रान्ते भूगौ धर्मभृतां वरे। आश्रमं तस्य रक्षोऽथ पुलोमाऽभ्याजगाम ह
 
-**What happens:** When Bhṛgu — foremost of dharma's upholders — left for his ritual bath, a Rākṣasa named Puloman arrived at the hermitage.
+**Translation:** "Once, when Bhṛgu, foremost of the upholders of dharma, had gone forth for his ritual ablution, a Rākṣasa named Puloman arrived at his hermitage."
 
-**Word-by-word:** *abhiṣekāya* (for the ritual ablution/bathing ceremony) · *niṣkrānte* (having gone out) · *dharma-bhṛtāṃ vare* (foremost among bearers of dharma) · *rakṣaḥ pulomā* (the Rākṣasa named Puloman — the name now explicitly appears, echoing Pulomā) · *abhyājagāma* (came to, approached — the verb of arrival, with a sense of deliberate approach).
+**What happens:** While Bhṛgu is away performing his ablutions, the demon Puloman comes to the hermitage.
 
-**Craft:** The verse is a hinge: departure in the first half, arrival in the second. The names Puloman/Pulomā sit at the two ends of the verse, almost colliding. The demon arrives *because* the husband is gone — the timing is not accidental; it is narrative necessity, and the text lets us feel the trap closing.
+**Word-by-word:** *abhiṣekāya niṣkrānte* — "having gone out for the consecrating bath"; *bhṛgau dharma-bhṛtāṃ vare* — "Bhṛgu, best of dharma's upholders"; *āśramam tasya* — "to his hermitage"; *rakṣaḥ pulomā* — "the Rākṣasa Puloman"; *abhyājagāma ha* — "came near, indeed."
 
-**The human moment:** The hermitage is momentarily unguarded by its master. The wife is alone (with the embryo). The audience feels the vulnerability — the exact moment safety ends.
+**Imagery, sound & craft:** The intrusion is stated in one clean line — Bhṛgu out, demon in. The near-identical names *Pulomā* / *Puloman* now stand in adjacent verses; the echo is deliberate.
 
-**Significance:** The *abhiṣeka* (ritual bath) is a daily brahminical act — Bhṛgu left for *dharma*, and dharma is precisely what is about to be tested. The husband's piety creates the opportunity for the violation.
+**The human moment:** The husband leaves for a ritual bath, and the old suitor arrives. The domestic rhythm is broken in a single sentence.
+
+**Significance:** The plot's engine is set up: the pregnancy, the absent husband, the former suitor. Everything that follows — the interrogation of Agni, the curse, Cyavana's birth — flows from this one arrival.
 
 ---
 
 ## 1.5.16 — Desire seizes the Rākṣasa [Paulomaparva]
 
-> तं प्रविश्याश्रमं दष्ट्ा भूगोर्भार्यामनिन्दिताम्। हच्छयेन समाविष्टो विचेताः समपद्यत ॥ १६ ॥
+> तं प्रविश्याश्रमं दष्ट्वा भूगोर्भार्यामनिन्दिताम्। हृच्छयेन समाविष्टो विचेताः समपद्यत
 
-**What happens:** Entering the hermitage and seeing Bhṛgu's blameless wife, the Rākṣasa is seized by heart-born desire and loses his wits.
+**Translation:** "Entering that hermitage and beholding Bhṛgu's blameless wife, he was possessed by heart-born desire and became bereft of reason."
 
-**Word-by-word:** *hṛcchayena* (by heart-born desire — *hṛt* = heart + *śaya* = lying; this is a classical name of Kāma, the god of love, "he who lies in the heart") · *samāviṣṭaḥ* (possessed, penetrated — the same verb used for divine possession) · *vicetāḥ* (bereft of reason — *vi-* = apart + *cetāḥ* = consciousness; literally "out of his mind").
+**What happens:** Puloman sees Pulomā and is overwhelmed by desire, losing his senses.
 
-**Craft:** The verse names the mechanism precisely: desire is not an emotion *he has* — it is a force that *possesses* him (*samāviṣṭaḥ*), like a spirit. And the result is cognitive: *vicetāḥ*, reason gone. The text is doing psychology through vocabulary: desire is an invasion, and the mind is its casualty.
+**Word-by-word:** *praviśya āśramam* — "entering the hermitage"; *dṛṣṭvā* — "having seen"; *bhṛgoḥ bhāryām aninditām* — "Bhṛgu's blameless wife"; *hṛc-chayena samāviṣṭaḥ* — "possessed by heart-born (*hṛcchaya*) desire"; *vicetāḥ samapadyata* — "he became one who has lost (*vi-*) consciousness (*cetāḥ*)."
 
-**The human moment:** This is the moment the demon's humanity (if he has any) begins to erode. He sees, he burns, he stops thinking. We've all seen the aftermath of such a look — the epic is describing the anatomy of obsession.
+**Imagery, sound & craft:** Desire is qualified as *hṛcchaya* — "heart-born" — an illness rising from within rather than a choice. The verbs *āviṣṭa* (possessed) and *vicetāḥ* (unconscious) frame the demon as a man overtaken, not calculating.
 
-**Significance:** The epic's theory of *kāma* (desire) is on display: it is not merely wanting, it is *derangement*. Later, the same root will drive the confrontation with Agni. The Rākṣasa is not yet evil — he is *possessed*, which is its own tragedy.
+**The human moment:** A visitor becomes a predator in one line — and the narrator calls the object of his desire *aninditā*, blameless, so the sympathy is entirely with her.
+
+**Significance:** The demon's desire is presented as a kind of madness, which complicates his later legal claim. He will argue prior right; the text has already shown his passion as a loss of reason.
 
 ---
 
 ## 1.5.17 — Pulomā's hospitality [Paulomaparva]
 
-> अभ्यागतं तु तद्रक्षः पुलोमा चारुदर्शना। न्यमन्त्रयत वन्येन फलमूलादिना तदा ॥ १७ ॥
+> अभ्यागतं तु तद्रक्षः पुलोमा चारुदर्शना। न्यमन्त्रयत वन्येन फलमूलादिना तदा
 
-**What happens:** Pulomā — lovely of face — sees the Rākṣasa has come as a guest, and welcomes him with forest fare: fruits, roots, and the like.
+**Translation:** "Pulomā of lovely countenance, seeing that Rākṣasa arrived as a guest, graciously welcomed him with forest fare of fruits, roots, and the like."
 
-**Word-by-word:** *cāru-darśanā* (lovely of countenance — *cāru* = beautiful + *darśanā* = appearance) · *abhyāgatam* (arrived as a guest) · *nyamantrayata* (she invited/welcomed) · *vanyena phala-mūlādinā* (with wild fare — fruits, roots, and such — *vanya* = of the forest, the standard hermitage offering).
+**What happens:** Pulomā receives the demon courteously as a guest, offering him fruit and roots.
 
-**Craft:** The verse lingers on her beauty (*cāru-darśanā*) right at the moment she performs her duty. The juxtaposition is deliberate: she is lovely, and she is hospitable — she is everything a hostess should be, and the demon is burning with desire even as she serves him fruit.
+**Word-by-word:** *abhyāgatam* — "arrived, come as a guest"; *rakṣaḥ* — "the Rākṣasa"; *cāru-darśanā* — "lovely to look upon"; *nyamantrayata* — "she invited/welcomed"; *vanyena phala-mūlādinā* — "with forest produce — fruits, roots, and so on."
 
-**The human moment:** The irony is thick and painful. She is doing the right thing — honoring a guest, which is a sacred duty (*atithi-deva*, "the guest is a god") — while the guest is plotting her abduction. Her kindness is the very occasion of her danger.
+**Imagery, sound & craft:** The courtesy is exact: *abhyāgata* is the ritual word for a guest, and *vanya* food is the hermitage's proper hospitality. The verse's politeness is the trap — the guest will repay it with abduction.
 
-**Significance:** Hospitality is sacred in this world; the Rākṣasa's violation will be a double sin — against a woman *and* against the guest-host bond. The text makes sure we feel her innocence as she performs dharma for the man who will try to destroy her dharma.
+**The human moment:** A pregnant woman offers food to a stranger in her husband's absence. Her dignity is in the welcome, not in fear.
+
+**Significance:** The hospitalityverse establishes Pulomā as the mistress of the hermitage — her later testimony (1.6.12) will carry the same quiet authority. It also makes the demon's betrayal of guest-right (*abhyāgata*) part of his guilt.
 
 ---
 
 ## 1.5.18 — The Rākṣasa rejoices [Paulomaparva]
 
-> तां तु रक्षस्तदा ब्रह्मन्हृच्छयेनाभिपीडितम्। दृष्ट्या हृष्टमभूद्राजञ्चिहीर्षुस्तामनिन्दिताम् ॥ १८ ॥
+> तां तु रक्षस्तदा ब्रह्मन्हृच्छयेनाभिपीडितम्। दृष्ट्वा हृष्टमभूद्राजञ्जिहीर्षुस्तामनिन्दिताम्
 
-**What happens:** But the Rākṣasa, tormented by that heart-born desire, rejoiced at seeing her — eager to carry off the blameless lady.
+**Translation:** "But that Rākṣasa, O Brāhmaṇa, tormented by heart-born passion, rejoiced upon seeing her, O king [of sages], eager to carry off that blameless lady."
 
-**Word-by-word:** *hṛcchayenābhipīḍitam* (tormented by heart-born desire — *abhi-pīḍita* = pressed upon, afflicted) · *hṛṣṭam abhūt* (he became delighted/elated) · *jihīrṣuḥ* (eager to carry off — the desiderative form of *hṛ*, "to take": literally "he-who-desires-to-take") · *aninditām* (blameless — *a-* negates *nindita*, "blamed"; the recurring epithet).
+**What happens:** The demon, burning with desire, is delighted at the sight of her and resolves to abduct her.
 
-**Craft:** The verse is built on two participles that clash: he is *tormented* (*abhipīḍitam*) *and* *rejoicing* (*hṛṣṭam*). Pain and pleasure fuse — that's obsession. And the desiderative *jihīrṣuḥ* is a grammatical marvel: Sanskrit can fold "he wants to take" into a single word, and the epic uses it precisely here, and will repeat it in the confrontation (1.5.25, 30).
+**Word-by-word:** *hṛc-chayena abhipīḍitam* — "oppressed by heart-born desire"; *dṛṣṭvā hṛṣṭam abhūt* — "seeing her, he rejoiced"; *rājan* — "O king" (address to Śaunaka); *jihīrṣuḥ* — "desiring to carry off" (desiderative of *hṛ*); *tām aninditām* — "that blameless woman."
 
-**The human moment:** This is the step from feeling to intention. Torment has become delight, and delight has become a plan. The word *jihīrṣuḥ* marks the exact moment wanting becomes *about to act*.
+**Imagery, sound & craft:** The *hṛcchaya* of verse 16 returns as *abhipīḍita* — the inner sickness has become an outer compulsion. The desiderative *jihīrṣuḥ* makes abduction an active wanting, not yet a deed.
 
-**Significance:** *aninditām* — "blameless" — is the text's moral anchor. Whatever the demon plots, the wife is innocent. The word will recur (1.6.5) as Brahmā beholds her weeping — the blamelessness is the frame through which the whole tragedy is judged.
+**The human moment:** His joy at seeing her is the moment the reader knows the visit will turn violent — the happiness is predatory.
 
----
-
-## 1.5.19 — The old claim (Kumbhakonam-only †) [Paulomaparva]
-
-> जातमित्यब्रवीत्कार्य जिहीर्षुरमुदितः शुभाम्। सा हि पूर्वं वृता तेन पुलोम्ना तु शुचिस्मिता ॥ १९ ॥
-
-**What happens:** "It is accomplished!" he exclaims, elated — for of old, that sweetly smiling maiden had been chosen by this very Puloman.
-
-**Word-by-word:** *jātam iti* ("it is born/done!" — the cry of achievement) · *jihīrṣuḥ* (eager to take, again) · *amuditaḥ* (elated) · *śubhām* (fair, auspicious) · *vṛtā* (chosen, selected — the past participle of *vṛ*, "to choose", the same verb used in marriage contexts) · *śuci-smitā* (sweetly smiling — *śuci* = bright/pure + *smitā* = smiling).
-
-**Craft:** The exclamation *jātam iti* is startling — "it is accomplished!" before anything has been done. The verse collapses past and future: the old choice (*vṛtā pūrvaṃ*) and the new resolve (*jihīrṣuḥ*) are packed into one breath. The smiling maiden (*śuci-smitā*) is described with tenderness even as she's claimed.
-
-**The human moment:** Now we understand his glee. This isn't a random grab — the demon believes he has a *right*. She was promised to him first. His joy is the joy of a claimant finally collecting a debt. That belief is the engine of everything that follows.
-
-**Significance:** This verse — Kumbhakonam-only, omitted in BORI CE — is the moral crux of the whole story. It gives the demon a *case*: he was first. The entire Agni confrontation (1.5.21–36) is the trial of that claim. Without this verse, the demon is a mere ravisher; with it, he is a litigant.
+**Significance:** The verse holds the crime still at the level of intention: he wants to take her. The next verses will supply the legal argument he uses to license that wanting.
 
 ---
 
-## 1.5.20 — The rankling grievance (Kumbhakonam-only †) [Paulomaparva]
+## 1.5.19 — The old claim [Paulomaparva]
 
-> तस्य तत्किल्बिषं नित्यं हृदि वर्तति भार्गव ॥ २० ॥
+> जातमित्यब्रवीत्कार्यं जिहीर्षुरमुदितः शुभाम्। सा हि पूर्वं वृता तेन पुलोम्ना तु शुचिस्मिता
 
-**What happens:** That grievance ever rankled in his heart, O Bhārgava.
+**Translation:** "'My purpose is accomplished!' he exclaimed, elated and eager to abduct that fair lady—for of old, that sweetly smiling maiden had been chosen by that very Puloman."
 
-**Word-by-word:** *kilbiṣam* (grievance, offence, wrong — the word also means "sin"; it carries moral weight) · *nityam* (always, eternally) · *hṛdi vartati* (abides in the heart — *hṛd* = heart, *vartati* = moves/dwells).
+**What happens:** The demon rejoices that his chance has come: Pulomā had once been chosen by him.
 
-**Craft:** The verse is a single, short, grave line — the only one in the block that stands almost alone. The brevity itself is expressive: a grievance that "ever abides" is a permanent resident, a wound that never heals. The word *kilbiṣam* is chosen with care — it is not merely "grudge," it is *wrong done to one*, a moral debt.
+**Word-by-word:** *jātam iti abravīt kāryam* — "he said 'the task is born/accomplished'"; *jihīrṣuḥ* — "wanting to carry her off"; *amuditaḥ* — "delighted"; *śubhām* — "the fair one"; *sā hi pūrvam vṛtā tena* — "she was indeed formerly chosen by him"; *pulomnyā tu śuci-smītā* — "by Puloman, the sweetly smiling one."
 
-**The human moment:** The demon has been carrying this for years. The broken betrothal wasn't a passing disappointment; it became his core. We see now why he is *tormented* (1.5.18) rather than merely lustful: his desire is fused with a sense of injury. Obsession is grief turned predatory.
+**Imagery, sound & craft:** **KM-only †** — omitted in BORI CE. The verse gives the demon a *case*: prior choice. The phrase *śuci-smītā* (sweetly smiling) is unexpectedly tender on the lips of a ravisher.
 
-**Significance:** This closes the motivation set. The Rākṣasa is a fully motivated character: old wound + present beauty + belief in his right = the abduction. The Kumbhakonam recension's inclusion of 19–20 makes him tragic in a way the BORI CE text (which omits them) does not.
+**The human moment:** He mistakes an old claim for a present right — and the text lets us see the self-deception in his delight.
+
+**Significance:** This is the moral crux of the whole story. Without these KM-only verses (19–20), the demon is a mere ravisher; with them, he is a litigant with a grievance. The entire Agni confrontation is the trial of that claim.
 
 ---
 
-# Story Analysis — 1.5.1–10
+## 1.5.20 — The rankling grievance [Paulomaparva]
 
-This block opens the first tale of the Paulomaparva. With the frame closed (1.4.11, rendered in pauloma_1_4_1-11.md), Śaunaka asks his first question — the Bhārgava lineage — and the answer is a genealogy that turns out to be his own. The request comes first: Śaunaka asks for the Bhārgava lineage before anything else, as if the epic itself must begin by grounding its own speakers. Sauti obliges, and authenticates his source — the transmission chain running Vyāsa → Vaiśampāyana / Romaharṣaṇa → Sauti — so that what follows is not invention but authorized memory. Then the lineage unfolds: Bhṛgu, fire-born from Varuṇa's sacrifice, begets Cyavana, who begets Pramati, who begets Ruru — born of the celestial nymph Ghṛtācī — who begets Śunaka, the very seer who is listening at this moment. The movement is from the universal to the personal: Brahmā's creation and the cosmic fire, down to the listener's own grandfather. The Mahābhārata's frame is thus a genealogy of ritual authority — the speaker and the listener are kin, joined through the fire-born line of Bhṛgu, and the story of Bhṛgu's house is the story of the house that is listening.
+> तस्य तत्किल्बिषं नित्यं हृदि वर्तति भार्गव
 
-**The arc, scene by scene:**
+**Translation:** "That grievance ever rankled within his heart, O Bhārgava."
 
-1. **The request (1–3):** Śaunaka asks for the Bhārgava lineage first — the epic grounding its own speakers.
-2. **The transmission chain (4–5):** Sauti authenticates his source — Vyāsa → Vaiśampāyana / Romaharṣaṇa → Sauti.
-3. **The lineage itself (6–10):** Bhṛgu (fire-born from Varuṇa's sacrifice) → Cyavana → Pramati → Ruru (from Ghṛtācī) → Śunaka — Śaunaka's own forebear.
+**What happens:** The demon's old resentment at losing Pulomā has never left him.
 
-**Character studies:**
+**Word-by-word:** *tasya tat kilbiṣam* — "that sin/fault/grievance of his"; *nityam* — "always"; *hṛdi vartati* — "abides in his heart"; *bhārgava* — "O Bhārgava" (the address to the listener).
 
-- **Śaunaka** — the listener who becomes the story's destination. His question makes the genealogy recursive: he asks for the lineage and receives his own ancestry. The audience is turned into the subject.
-- **Sauti** — the bard as authenticator. He does not simply narrate; he establishes the chain of custody of the tale, making himself a link in a sacred transmission.
-- **Bhṛgu** — the fire-born ancestor. His origin from Varuṇa's sacrifice makes the lineage's power literally fiery — a charter for everything that follows in the Paulomaparva.
+**Imagery, sound & craft:** A single hemistich, **also KM-only †**. The word *kilbiṣa* means both sin and grudge — the demon's claim is already morally ambiguous in the very word used for it.
 
-**Themes:**
+**The human moment:** The grievance is *nityam* — always there. Years have not cooled it; the old wound has been waiting in the heart for a moment like this.
 
-- **Genealogy as authorization:** to tell a story in this world is to prove your lineage — both the teller's and the tale's. The frame is the epic's claim about its own authority.
-- **Frame as mirror:** the Bhārgava lineage is the lineage of the listeners — the frame narrative is self-referential, collapsing the distance between story and audience.
-- **Fire as origin:** Bhṛgu's fire-birth seeds the whole parva — the fire that will judge, curse, and burn.
+**Significance:** The motivation set is complete: old wound + present beauty + belief in prior right = the abduction. The Kumbhakonam recension makes the demon tragic in a way BORI CE, which omits 19–20, does not.
 
-**What comes next:** the frame closes into content — 1.5.11–20 (included here) opens Pulomā's peril, and 1.5.21–36 brings the confrontation with Agni and the curse.
+---
 
-**Recension note:** 1.5.8 (Bhṛgu's fire-birth) is Kumbhakonam-only — BORI CE omits it entirely, making the lineage's origin less explicitly fire-born. The Kumbhakonam recension preserves the mythic charter; the critical edition prunes it.
+## Story Analysis
 
-**Embedding-confirmed resonances:**
+The chapter opens with a chain of transmission and closes with a demon at the doors of the fire. Between those two frames sits the whole charter of the Bhṛgus: born of Brahmā, and — in the KM vulgate — born specifically from the fire of Varuṇa's sacrifice. That single verse (1.5.8, omitted by BORI CE) is the mythic heart of the Adi Parva's first movement: the priestly line is ritual fire made human, which is why the later conflict with Agni is not a fight between strangers but a family quarrel among flames. The genealogy is then run down to Śaunaka himself — "your ancient forebear" (1.5.10) — so the frame is sealed before the story begins.
+
+The story proper starts with a question about a name: how did Cyavana, "the fallen one," get his name? (1.5.12). The answer is not yet given — it is deferred through the pregnancy of Pulomā (1.5.13–14) to the moment Bhṛgu leaves for his ablutions and Puloman arrives (1.5.15). From that instant, the chapter is a study in competing claims. The demon's desire is described as *hṛcchaya* — heart-born, a madness (1.5.16) — yet he immediately recruits a legal argument: Pulomā was first chosen by him, and her father gave her falsely to Bhṛgu (1.5.19, 24). Pulomā, for her part, is characterized entirely by courtesy and blamelessness: she welcomes him as a guest with forest fare (1.5.17), and the narrator calls her *aninditā* twice. The moral asymmetry is installed before either side speaks to Agni.
+
+Then the demon goes to the fire-sanctuary and puts the question to Agni "by cosmic truth" (1.5.21–22): whose wife is she? He invokes Agni as the gods' mouth (1.5.23), as the dweller within all beings and witness to merit and sin (1.5.28), and demands a truthful word even while he watches (1.5.30). The question seems simple; it is actually a trap. Agni is caught between two duties — truth to the questioner and loyalty to Bhṛgu, whose curse he fears (1.5.31–32). The rest of the chapter (21–36) is that dilemma unfolding, and the resolution — Agni tells the truth, distinguishing the demon's uncovenanted choice from Bhṛgu's ritual marriage (1.5.33–36) — will save his honesty and cost him his nature. The seed of the curse is planted in a fire-sanctuary, in a question asked *ṛtena*, by truth.
+
+### The arc, scene by scene
+
+1. **1.5.1–6 — The credentials.** Śaunaka asks for the Purāṇa's divine tales and lineages; Sauti names the chain Vyāsa → Vaiśampāyana → Romaharṣaṇa → himself and promises the Bhārgava line.
+2. **1.5.7–10 — The genealogy.** Bhṛgu from Brahmā (and from Varuṇa's fire in KM); Cyavana, Pramati, Ruru, and Śunaka — the listener's forebear.
+3. **1.5.11–12 — The pivot.** The ideal sage's eight virtues, crowned by *satya-vādī*; Śaunaka asks for Cyavana's name-story.
+4. **1.5.13–18 — The intrusion.** Pulomā's pregnancy; Bhṛgu's absence; Puloman's arrival, desire, and welcome.
+5. **1.5.19–20 — The grievance.** KM-only verses give the demon a prior claim — and the epic a litigant.
+6. **1.5.21–36 (next render) — The trial at the fire.** Agni is questioned under *ṛta* and must choose.
+
+### Character studies
+
+- **Śaunaka** — the listener who certifies the transmission and chooses the subject; his own ancestry is the answer to his first question.
+- **Sauti** — the bard who names his authorities before he speaks; the human link in a chain that begins with Vyāsa.
+- **Bhṛgu** — fire-born sage, progenitor of the line, absent from the scene at the moment of danger; his ritual authority is the source of the conflict to come.
+- **Pulomā** — beloved wife, pregnant, courteous, blameless; the object of competing claims who will later be the decisive witness (1.6.12).
+- **Puloman** — the former suitor: desire disguised as a legal claim; the KM recension makes him tragic, BORI CE leaves him merely criminal.
+- **Agni** — not yet speaking, already the requested witness; his dilemma is prepared by every invocation of him as truth's mouth.
+
+### Themes
+
+- **Transmission and authority** — the text is certified before it is told (1.5.1–6).
+- **Fire-born lineage** — Bhṛgu from Varuṇa's sacrifice; the Bhārgavas as fire made human (1.5.8, † KM-only).
+- **Truth as character** — *satya-vādī* heads the ideal sage's portrait and becomes the plot's engine (1.5.11, 22–36).
+- **Prior claim versus ritual right** — the demon's *pūrvam vṛtā* against Bhṛgu's *veda-dṛṣṭena karmaṇā* (1.5.19, 35).
+- **Guest-right violated** — Pulomā welcomes the *abhyāgata* with forest fare; the predator repays hospitality with abduction (1.5.17–18).
+
+**What comes next:** [1.5.21–36](pauloma_1_5_21-36.md) — the demon questions Agni in the fire-sanctuary; the god, fearing both hell and Bhṛgu's curse, tells the truth and seals his fate.
+
+### Recension note
+
+KM 1.5.1 is a six-quarter verse whose middle line is vulgate-only (†); BORI CE reads four quarters and *lomaharṣaṇe*. KM 1.5.8 (Bhṛgu's fire-birth) and KM 19–20 (the demon's prior claim and rankling grievance) are **entirely omitted by BORI CE** — the most consequential recension difference in the chapter: without them the fire-birth charter vanishes and the demon is a ravisher, not a litigant. KM 6 spans CE 1.5.5–6; KM 9 → CE 1.5.7; KM 12 → CE 1.5.10. Sanskrit pages 380–386; verses 16–20 were corrected from raw OCR on 2026-12-07.
+
+### Embedding-confirmed resonances
 
 - 1.8.1 (sim 0.825) — the exact continuation: "Cyavana begot upon Sukanyā… Pramati… Ruru… Śunaka" — Sauti's own later recitation of the same lineage.
 - 1.6.9 (sim 0.835) — the Cyavana–Sukanyā narrative (ch. 6) — the lineage's next chapter.
@@ -327,4 +422,4 @@ This block opens the first tale of the Paulomaparva. With the frame closed (1.4.
 
 ---
 
-**Pipeline note:** Sanskrit for ch. 5 rows was initially duplicated/absent in the DB (OCR marker-loss); corrected from OCR even pages and re-applied from renders on 2026-12-07 (v16–20 corrected from raw OCR page 386). Ch. 5 has 36 verses total; this file merges ranges 1–10 and 11–20 into a single 20-shloka render (2026-12-07). The ch. 4 closing verse 1.4.11 lives in pauloma_1_4_1-11.md; ch. 5 verses 21–36 remain in pauloma_1_5_21-30.md / pauloma_1_5_31-36.md.
+**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 5 --lo 1 --hi 20` (missing_en=0; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 380–386 sliced by the tool; leading BORI apparatus labels stripped from the verse blocks. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used a mixed Translation/Analysis schema with a stray mid-file Storyline heading. No commits (operator owns stgit).
