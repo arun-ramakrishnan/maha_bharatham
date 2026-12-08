@@ -62,6 +62,7 @@ def sana_legs():
 
 def all_legs():
     legs = sana_legs()
+    legs.append((0, "apparatus", KATHA_DB))
     legs.append((0, "katha", KATHA_DB))
     legs.append((0, "doc", DOC_DB))
     legs.append((0, "git", None))  # db=None: live `git log`, always fresh
@@ -175,12 +176,12 @@ def search_sana(qvs, q, db, topk, exact, parva=None, rrf=True, aliases=True,
             rows = con.execute(
                 """SELECT parva, adhyaya, verse, english, sanskrit, page
                    FROM shlokas
-                   WHERE (english ILIKE '%' || ? || '%'
+                   WHERE (english_folded ILIKE '%' || ? || '%'
                       OR sanskrit ILIKE '%' || ? || '%')"""
                 + pfilter
                 + """
                    ORDER BY parva, adhyaya, verse LIMIT ?""",
-                [q, q, topk],
+                [name_aliases.fold(q), q, topk],
             ).fetchall()
             for rparva, adhyaya, verse, english, sanskrit, page in rows:
                 hits.append(
@@ -194,12 +195,13 @@ def search_sana(qvs, q, db, topk, exact, parva=None, rrf=True, aliases=True,
                 )
         else:
             rows = con.execute(
-                "SELECT parva, adhyaya, verse, english, sanskrit, page, embedding "
+                "SELECT parva, adhyaya, verse, english, sanskrit, "
+                "english_folded, page, embedding "
                 "FROM shlokas WHERE embedding IS NOT NULL" + pfilter
             ).fetchall()
             if not rows:
                 return hits
-            embs = np.vstack([np.asarray(r[6], dtype="float32") for r in rows])
+            embs = np.vstack([np.asarray(r[7], dtype="float32") for r in rows])
             embs = embs / np.maximum(np.linalg.norm(embs, axis=1, keepdims=True), 1e-9)
             sims = None
             for qv in qvs:
@@ -209,12 +211,12 @@ def search_sana(qvs, q, db, topk, exact, parva=None, rrf=True, aliases=True,
             cos_leg = list(np.argsort(-sims))
             sim_by_idx = {i: float(sims[i]) for i in cos_leg}
             if rrf:
-                terms = set(re.findall(r"\w+", q.lower()))
+                terms = set(re.findall(r"\w+", name_aliases.fold(q)))
                 if aliases:
                     terms |= name_aliases.extra_terms(q)
                 lex_scored = []
                 for i, r in enumerate(rows):
-                    en = (r[3] or "").lower()
+                    en = r[5] or (r[3] or "").lower()
                     skt = (r[4] or "").lower()
                     c = sum(1 for t in terms if t in en or t in skt)
                     if c:
@@ -238,7 +240,7 @@ def search_sana(qvs, q, db, topk, exact, parva=None, rrf=True, aliases=True,
             else:
                 top_idx = cos_leg[:topk]
             for i in top_idx:
-                rparva, adhyaya, verse, english, sanskrit, page, _emb = rows[i]
+                rparva, adhyaya, verse, english, sanskrit, _folded, page, _emb = rows[i]
                 tag = f"{rparva}.{adhyaya}.{verse}"
                 hits.append(
                     (
@@ -283,6 +285,52 @@ def search_katha(qv, q, topk, exact):
             scored.sort(key=lambda x: -x[0])
             for s, file_, heading, verse_range, text in scored[:topk]:
                 hits.append(("katha", f"{file_}:{heading}", text[:160], s, verse_range or ""))
+    finally:
+        con.close()
+    return hits
+
+
+def search_apparatus(qv, q, topk, exact):
+    """Editorial apparatus leg: chapter intros, spread summaries, commentary.
+
+    Lives in katha.duckdb's `apparatus` table (see helpers/apparatus_fresh.py)
+    — separate leg because its rows are story-unit prose, not verses.
+    """
+    hits = []
+    if not leg_exists(KATHA_DB):
+        return [("apparatus", None, f"index missing ({KATHA_DB})", 0.0, "")]
+    con = _connect(KATHA_DB)
+    if con is None:
+        return [("apparatus", None, "locked (writer busy)", 0.0, "")]
+    try:
+        if exact:
+            rows = con.execute(
+                """SELECT parva, kind, adhyaya, verse_lo, verse_hi, upaparva,
+                          title, text FROM apparatus
+                   WHERE text ILIKE '%' || ? || '%'
+                   ORDER BY parva, adhyaya, verse_lo LIMIT ?""",
+                [q, topk],
+            ).fetchall()
+        else:
+            rows = con.execute(
+                """SELECT parva, kind, adhyaya, verse_lo, verse_hi, upaparva,
+                          title, text, embedding FROM apparatus
+                   WHERE embedding IS NOT NULL"""
+            ).fetchall()
+        scored = []
+        for r in rows:
+            p, kind, adh, vlo, vhi, upa, title, text = r[:8]
+            rng = f"{adh}.{vlo}" + (f"–{vhi}" if vhi and vhi != vlo else "")
+            tag = f"[aparva {upa or ''} {kind} {rng}] {title or ''}".strip()
+            if exact:
+                scored.append((1.0, tag, text, (f"Adi {rng}")))
+            else:
+                if r[8] is None:
+                    continue
+                scored.append((cosine(qv, r[8]), tag, text, f"Adi {rng}"))
+        scored.sort(key=lambda x: -x[0])
+        for s, tag, text, extra in scored[:topk]:
+            hits.append(("apparatus", tag, text[:160], s, extra))
     finally:
         con.close()
     return hits
@@ -444,7 +492,9 @@ def main():
     ap = argparse.ArgumentParser(description="federated search front door")
     ap.add_argument("query", nargs="?", default=None)
     ap.add_argument("--exact", action="store_true", help="lexical ILIKE (no server)")
-    ap.add_argument("--legs", default=None, help="comma list: sana,katha,doc,git")
+    ap.add_argument("--legs", default=None, help="comma list: sana,apparatus,katha,doc,git")
+    ap.add_argument("--no-apparatus", action="store_true",
+                    help="drop the apparatus leg (editorial prose; on by default)")
     ap.add_argument("--parva", type=int, default=None, help="sana leg parva filter (None = all)")
     ap.add_argument("--topk", type=int, default=8)
     ap.add_argument("--limit", type=int, default=None)
@@ -523,10 +573,14 @@ def main():
         if not leg_exists(db):
             print(f"[{label}] index missing ({db})", file=sys.stderr)
             continue
+        if label == "apparatus" and args.no_apparatus:
+            continue
         if label == "doc":
             hits = search_doc(qvs[0] if qvs else None, args.query, args.topk, args.exact)
         elif label == "katha":
             hits = search_katha(qvs[0] if qvs else None, args.query, args.topk, args.exact)
+        elif label == "apparatus":
+            hits = search_apparatus(qvs[0] if qvs else None, args.query, args.topk, args.exact)
         elif label == "git":
             hits = search_git(args.query, args.topk)
         else:

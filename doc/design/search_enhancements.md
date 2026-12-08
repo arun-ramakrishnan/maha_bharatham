@@ -203,11 +203,16 @@ construction.
 
 ### P4 slices
 
-**P4.1 — folded lexical leg (code-only).** Store a diacritic-stripped
-`english_folded` (NFD, combining marks removed) + `sanskritrit_folded`;
-fold the query side in `_lexical_leg` / master_query lexical SQL →
-`Śaryāti`==`Saryati`, `Kṛṣṇa`==`Krsna`. Extend `name_aliases.py`
-(sukanya, saryati groups). One-time column fill, no server.
+**P4.1 — folded lexical leg (code-only). LANDED 2026-12-08.** Stored
+diacritic-stripped `english_folded` (NFD, combining marks removed) on
+`shlokas` (all 15,344 rows); query side folded in `_lexical_leg` /
+master_query lexical SQL + exact path → `Śaryāti`==`Saryati`,
+`Kṛṣṇa`==`Krsna`. `name_aliases.py` extended (cyavana/chyavana,
+sukanya/saukanya, saryati/sharyati groups). DESIGN LAW: folding is
+ENGLISH-ONLY — NFD-strip destroys Devanagari matras, `sanskrit` stays
+exact-match. Smoke: bare `sukanya` exact now hits 1.2.170 + 1.8.1
+(was 0.65-sim Śakuni noise); folded lexical leg returns 1.63.13 for the
+`Śayyāti` spelling variant. No new table; no server work.
 
 **P4.2 — apparatus leg (~4.3k prose sections; operator-approved embed
 pass).** The raw sources carry translator/editorial apparatus beyond the

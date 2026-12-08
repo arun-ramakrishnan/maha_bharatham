@@ -72,3 +72,9 @@ master-query:
 
 search-fresh:
 	$(PY) $(H)/fresh.py --check $(if $(APPLY),--apply)
+
+apparatus-check:
+	$(PY) $(H)/apparatus_fresh.py --check
+
+db-backup:
+	$(PY) $(H)/backup_stores.py --keep 3 --verify

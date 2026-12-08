@@ -127,10 +127,11 @@ def cmd_exact(key):
 def _load_universe(db):
     """(keylist, normalized V, rows) for the numpy hybrid path."""
     rows = db.execute(
-        "SELECT parva, adhyaya, verse, verse_end, english, sanskrit, embedding "
+        "SELECT parva, adhyaya, verse, verse_end, english, sanskrit, "
+        "english_folded, embedding "
         "FROM shlokas WHERE embedding IS NOT NULL" + _parva_filter()
     ).fetchall()
-    V = np.vstack([np.asarray(r[6], dtype="float32") for r in rows])
+    V = np.vstack([np.asarray(r[7], dtype="float32") for r in rows])
     V = V / np.maximum(np.linalg.norm(V, axis=1, keepdims=True), 1e-9)
     keylist = [(r[0], r[1], r[2]) for r in rows]
     return keylist, V, rows
@@ -139,7 +140,7 @@ def _load_universe(db):
 def _lexical_leg(rows, terms):
     scored = []
     for r in rows:
-        en = (r[4] or "").lower()
+        en = r[6] or (r[4] or "").lower()  # english_folded, pre-lowered
         skt = (r[5] or "").lower()
         c = sum(1 for t in terms if t in en or t in skt)
         if c:
@@ -189,7 +190,49 @@ def _chunk_leg(db, vecs, ncut):
     return [kx for kx, _s in order[:ncut]]
 
 
-def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None):
+def _apparatus_note(vec, k=3):
+    """Top apparatus notes for a query vector (katha.duckdb `apparatus`).
+
+    Displayed as narrative context under the verse hits — never fused
+    into verse ranks (different key space). Skips with a note when the
+    store is locked (writer held by an embed/rebuild).
+    """
+    adb = parva_io.PARVAS / "katha.duckdb"
+    if not adb.exists():
+        return
+    try:
+        con = duckdb.connect(str(adb), read_only=True)
+    except duckdb.IOException as e:
+        print(f"(apparatus leg skipped: store busy — {e})")
+        return
+    try:
+        rows = con.execute(
+            "SELECT parva, kind, adhyaya, verse_lo, verse_hi, upaparva, "
+            "title, text, embedding FROM apparatus "
+            "WHERE embedding IS NOT NULL"
+        ).fetchall()
+        if not rows:
+            return
+        qn = vec / max(float(np.linalg.norm(vec)), 1e-9)
+        scored = []
+        for r in rows:
+            e = np.asarray(r[8], dtype="float32")
+            en = float(e / max(float(np.linalg.norm(e)), 1e-9) @ qn)
+            scored.append((en, r))
+        scored.sort(key=lambda t: -t[0])
+        print("— apparatus context —")
+        for sim, (p, kind, adh, vlo, vhi, upa, title, text, _e) in scored[:k]:
+            rng = f"{adh}.{vlo}" + (f"–{vhi}" if vhi and vhi != vlo else "")
+            head = " ".join((text or "").split())[:180]
+            print(f"  [apparatus {p} {kind} {rng}] {title or upa or ''}")
+            print(f"    sim={sim:.3f}  {head}…")
+        print()
+    finally:
+        con.close()
+
+
+def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None,
+                 apparatus=True):
     db = db_connect()
     variants = name_aliases.variants(q) if aliases else [q]
     vecs = embed_http(variants)
@@ -230,7 +273,7 @@ def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None):
     cos_leg = [keylist[i] for i in order]
     sim_by_key = {keylist[i]: float(sims[i]) for i in order}
 
-    terms = set(re.findall(r"\w+", q.lower()))
+    terms = set(re.findall(r"\w+", name_aliases.fold(q)))
     if aliases:
         terms |= name_aliases.extra_terms(q)
     lex_leg = _lexical_leg(rows, terms)[:ncut]
@@ -243,7 +286,7 @@ def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None):
     fused = _rrf_topk(legs, topk=k, wlex=wlex)
     meta_by_key = {(r[0], r[1], r[2]): r for r in rows}
     for kx, fscore in fused:
-        rparva, adh, v, vend, en, skt, _emb = meta_by_key[kx]
+        rparva, adh, v, vend, en, skt, _folded, _emb = meta_by_key[kx]
         sim = sim_by_key.get(kx)
         score = f"sim={sim:.3f}" if sim is not None else "lex"
         print(f"[{rparva}.{adh}.{v}] {score} rrf={fscore:.4f}")
@@ -252,6 +295,8 @@ def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None):
         if skt:
             print("  SK:", skt[:120])
         print()
+    if apparatus and rrf:
+        _apparatus_note(vecs[0])
     db.close()
     return 0
 
@@ -272,6 +317,8 @@ def main():
                     help="chunk-level leg when shloka_chunks is populated (default on)")
     ap.add_argument("--wlex", type=float, default=WLEX,
                     help="lexical-leg RRF weight (default 2.0; 1.0 = equal vote)")
+    ap.add_argument("--apparatus", action=argparse.BooleanOptionalAction, default=True,
+                    help="apparatus-context block under verse hits (default on)")
     args = ap.parse_args()
 
     _db_path = parva_io.SHLOKAS_DB
@@ -289,7 +336,7 @@ def main():
         ap.print_help()
         sys.exit(2)
     sys.exit(cmd_semantic(args.query, args.topk, args.rrf, args.aliases, args.chunks,
-                          wlex=args.wlex))
+                          wlex=args.wlex, apparatus=args.apparatus))
 
 
 if __name__ == "__main__":

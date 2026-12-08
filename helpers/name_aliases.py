@@ -36,6 +36,9 @@ ALIAS_GROUPS = [
     {"drona", "dronacharya", "dronacarya"},
     {"balarama", "baladeva", "balabhadra"},
     {"maya", "mayasura"},
+    {"cyavana", "chyavana", "cayvana"},
+    {"sukanya", "saukanya", "shukanya"},
+    {"saryati", "sharyati", "saryaty"},
 ]
 
 _WORD_RE = {}

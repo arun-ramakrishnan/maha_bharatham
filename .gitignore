@@ -45,3 +45,4 @@ logs/
 
 # primary-extraction captures (regenerable from source PDF / chat share API)
 Parvas/Adi_Parva/adi_parva_pdftotext.txt
+Parvas/db-backup/

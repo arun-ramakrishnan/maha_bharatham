@@ -26,7 +26,7 @@ SHLOKAS_DB = PARVAS / "shlokas.duckdb"
 PARVA_MAP = {
     1: ("Adi Parva", "adi"),
     2: ("Sabha Parva", "sabha"),
-    # 3: ("Vana Parva", "vana"),
+    3: ("Vana Parva", "vana"),
     # 4: ("Virata Parva", "virata"),
     # 5: ("Udyoga Parva", "udyoga"),
     # 6: ("Bhishma Parva", "bhishma"),
