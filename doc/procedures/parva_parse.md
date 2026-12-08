@@ -66,15 +66,18 @@ For the next agent session: follow this file top to bottom.
   rows; targeted 400 recovered ~31 more; the residual ~195 rows are
   garbled-marker losses — accept as a documented gap (~98% coverage).
 
-## 3. Normalize verses → duckdb
+## 3. Normalize verses → the UNIFIED store (single-DB era, 2026-12-08)
 
 ```bash
-python3 Parvas/Adi_Parva/normalize_verses.py --parva 2
+.venv/bin/python3 helpers/normalize_verses.py --parva 2          # run: --dry-run first
 ```
 
-- Reads the md, pulls `[2.A.V]`-style tags (parva number is now in the
-  regex), writes `<sabha>.duckdb` with schema:
-  `parva, adhyaya, verse, verse_end, english, bori_ce, sanskrit, page, embedding`.
+- `helpers/normalize_verses.py` replaces the legacy per-parva
+  `Parvas/<X>_Parva/normalize_verses.py` (those are frozen; their DBs live
+  in `Parvas/legacy/`). It parses the md `[P.A.V]` tags and REPLACES the
+  parva's rows in `Parvas/shlokas.duckdb` (guard refuses the rewrite when
+  the parva already has embedded rows unless `--force`), filling
+  `english_folded` inline; `sanskrit` + `embedding` start NULL.
 - Verify row count against the edition's claim:
   ```bash
   python3 helpers/sana_query.py --parva 2 --status
@@ -83,7 +86,7 @@ python3 Parvas/Adi_Parva/normalize_verses.py --parva 2
 ## 4. Attach Sanskrit from OCR
 
 ```bash
-python3 Parvas/Adi_Parva/attach_sanskrit.py --parva 2
+.venv/bin/python3 helpers/attach_sanskrit.py --parva 2           # unified store, NULL-only fill
 ```
 
 - Builds a page→adhyāya seed map from the md (`ADHYĀYA N **p**` → even page
@@ -140,13 +143,16 @@ Pipeline note of the affected render(s).
 ## 5. Embed
 
 ```bash
-python3 Parvas/Adi_Parva/embed_verses.py --parva 2
+.venv/bin/python3 helpers/embed_alt.py --unified --parva 2 --port 8734 --column embedding
 ```
 
+- ONE embed job at a time against :8734 (operator law) — new parvas queue
+  behind whatever is running.
 - Requires the serving leg: `helpers/llama_bge_servers.sh status` (bge-m3
   Q8_0 GGUF on :8734). If down: `make bge-server`.
-- Embeds `english [SEP] sanskrit` (bilingual) in 10K-row checkpoints.
+- Embeds `english [SEP] sanskrit` (bilingual) in checkpointed batches of 32.
 - Only NULL embedding rows are processed (resumable).
+- The legacy per-parva `Parvas/<X>_Parva/embed_verses.py` is frozen.
 
 ## 6. Evaluate
 

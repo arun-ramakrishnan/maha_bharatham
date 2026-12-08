@@ -29,12 +29,17 @@ detection from `PARVA I: … — ADHYĀYA N` headers (19 upaparvas).
 
 ```bash
 Q=".venv/bin/python3 helpers"
-$Q/apparatus_fresh.py --check          # counts + samples, NO writes
-$Q/apparatus_fresh.py --apply          # upsert rows (embeddings carried by natural key)
-$Q/apparatus_fresh.py --embed --port 8734   # NULL-only, resumable
+$Q/apparatus_fresh.py --parva 3        # DEFAULT = check: counts + samples, NO writes
+$Q/apparatus_fresh.py --parva 3 --apply     # upsert rows (embeddings carried by natural key)
+$Q/apparatus_fresh.py --parva 3 --embed --port 8734   # NULL-only, resumable
 ```
 
-- **`--check` before `--apply`, always** — layout drift in a new parva's
+There is no `--check` flag — bare invocation IS check mode; only
+`--apply`/`--embed` write. New parva first needs its name stem in
+`apparatus_fresh.discover_raw`'s `roman` map (currently 1: adi,
+2: sabha, 3: vana).
+
+- **Bare check mode before `--apply`, always** — layout drift in a new parva's
   pdftotext changes the line grammar; check prints orphan-line count +
   samples so drift is visible before rows land.
 - **Embedding is the only server work** — length-aware packing is
@@ -42,8 +47,26 @@ $Q/apparatus_fresh.py --embed --port 8734   # NULL-only, resumable
   1,614, max 3,114 — ~3× verse cost). `--embed` packs ≤32 rows AND
   ≤16,000 chars per POST, timeout 300 s. One embed job at a time
   (see memory law); verse embeds queue behind it.
-- **Re-apply safety**: `--apply` on an applied parva re-inserts rows and
-  carries existing embeddings by natural key — no accidental NULL-out.
+- **Rowids never cached across packs** — embed targets are natural keys;
+  rowids are re-resolved fresh inside the same per-pack transaction as
+  their updates. DuckDB UPDATE is internally delete+append and CHECKPOINT
+  compaction reorganizes row groups, so a rowid snapshot goes stale
+  mid-run and later `UPDATE … WHERE rowid = ?` silently match zero rows
+  (bit twice: Sabha 2026-12-07, apparatus 2026-12-08 — both logged
+  "done" while a contiguous low-rowid block stayed NULL). Chapter rows
+  carry NULL verse ranges, so `= ?`/`IN` equality silently misses them
+  too — joins use `IS NOT DISTINCT FROM`.
+- **Census, not counter** — every `--embed` run ends with
+  `count(embedding)` from the store ("census verified 0 NULL" or a NULL
+  sample); the loop's own tally counts attempts and has lied twice.
+- **Re-apply safety**: `--apply` on an applied parva is a PER-PARVA
+  replace — it deletes and re-inserts only that parva's rows, carrying
+  embeddings by natural key (Python-side, so the NULL verse ranges of
+  chapter rows carry too); other parvas are untouched (the original
+  unscoped `DELETE` would have wiped every other parva — fixed before
+  Vana's apply). Rows carry a stable table-global `id INTEGER`
+  (next = MAX(id)+1, never reused) that embed_rows keys on instead of
+  rowid.
 
 ## Serving
 

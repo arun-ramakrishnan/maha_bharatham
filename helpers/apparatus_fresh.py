@@ -71,7 +71,7 @@ def fold(text):
 
 def discover_raw(parva):
     """Parvas/<X>_Parva/<x>_parva_pdftotext.txt for a parva number."""
-    roman = {1: "adi", 2: "sabha"}
+    roman = {1: "adi", 2: "sabha", 3: "vana"}
     stem = roman.get(parva)
     if stem is None:
         sys.exit(f"no name stem registered for parva {parva} — extend `roman`")
@@ -220,8 +220,14 @@ def table_exists(con, name):
 
 
 def apply_rows(rows):
+    """Per-parva REPLACE: this parva's rows are deleted and re-inserted
+    (embeddings carried by natural key); other parvas' rows are untouched.
+    ids are table-global and never reused (next_id = MAX(id)+1 before the
+    delete) so surviving rows' ids stay stable for embed_rows.
+    """
     con = duckdb.connect(str(KATHA_DB))  # refuses if another writer holds it
     try:
+        parva = rows[0]["parva"]
         con.execute("BEGIN TRANSACTION")
         old = {}
         if table_exists(con, "apparatus"):
@@ -231,22 +237,26 @@ def apply_rows(rows):
                 old[natural_key({"parva": r[0], "kind": r[1], "adhyaya": r[2],
                                  "verse_lo": r[3], "verse_hi": r[4],
                                  "title": r[5]})] = r[7]
-            con.execute("DELETE FROM apparatus")
+            next_id = con.execute(
+                "SELECT COALESCE(MAX(id) + 1, 0) FROM apparatus").fetchone()[0]
+            con.execute("DELETE FROM apparatus WHERE parva = ?", [parva])
         else:
             con.execute(
                 "CREATE TABLE apparatus (parva INTEGER, kind VARCHAR,"
                 " adhyaya INTEGER, verse_lo INTEGER, verse_hi INTEGER,"
                 " upaparva VARCHAR, title VARCHAR, text VARCHAR,"
-                f" embedding FLOAT[{DIM}])")
+                f" embedding FLOAT[{DIM}], id INTEGER)")
+            next_id = 0
         carried = 0
-        for r in rows:
+        for i, r in enumerate(rows):
             emb = old.get(natural_key(r))
             if emb is not None:
                 carried += 1
             con.execute(
-                "INSERT INTO apparatus VALUES (?,?,?,?,?,?,?,?,?)",
+                "INSERT INTO apparatus VALUES (?,?,?,?,?,?,?,?,?,?)",
                 [r["parva"], r["kind"], r["adhyaya"], r["verse_lo"],
-                 r["verse_hi"], r["upaparva"], r["title"], r["text"], emb])
+                 r["verse_hi"], r["upaparva"], r["title"], r["text"], emb,
+                 next_id + i])
         con.execute("COMMIT")
         total = con.execute("SELECT COUNT(*) FROM apparatus").fetchone()[0]
         todo = con.execute(
@@ -262,13 +272,21 @@ def embed_rows(port, batch, timeout, char_budget=16000):
     """Length-aware packing: rows sorted longest-first, batches packed to a
     char budget (~5.3k tokens) so no POST exceeds the timeout. `batch` is
     the per-request row cap.
+
+    Updates key on the STABLE id column, never on rowid: DuckDB rowids are
+    unstable across UPDATE (internally delete+append) and CHECKPOINT
+    compaction, so a rowid snapshot goes stale mid-run and later UPDATEs
+    silently match zero rows (2026-12-07 Sabha + 2026-12-08 apparatus
+    both claimed done while a low-rowid block stayed NULL). Progress is
+    counted from the store, not from attempts, and the run ends with a
+    census.
     """
     url = f"http://127.0.0.1:{port}/v1/embeddings"
     con = duckdb.connect(str(KATHA_DB))
     try:
         total = con.execute("SELECT COUNT(*) FROM apparatus").fetchone()[0]
         todo_rows = con.execute(
-            "SELECT rowid, length(text) FROM apparatus"
+            "SELECT id, length(text) FROM apparatus"
             " WHERE embedding IS NULL ORDER BY length(text) DESC"
         ).fetchall()
         todo = len(todo_rows)
@@ -285,13 +303,21 @@ def embed_rows(port, batch, timeout, char_budget=16000):
             cur_chars += ln
         if cur:
             packs.append(cur)
-        done = 0
+
+        def null_count():
+            return con.execute(
+                "SELECT COUNT(*) FROM apparatus WHERE embedding IS NULL"
+            ).fetchone()[0]
+
+        done, misses = 0, 0
         t0 = time.time()
-        for batch_no, rids in enumerate(packs, 1):
-            marks = ",".join(str(r) for r in rids)
+        for batch_no, ids in enumerate(packs, 1):
+            marks = ",".join("?" for _ in ids)
+            con.execute("BEGIN TRANSACTION")
             rows = con.execute(
-                f"SELECT rowid, text FROM apparatus"
-                f" WHERE rowid IN ({marks}) ORDER BY length(text) DESC"
+                f"SELECT id, text FROM apparatus WHERE id IN ({marks})"
+                " AND embedding IS NULL ORDER BY length(text) DESC",
+                ids,
             ).fetchall()
             texts = [r[1] for r in rows]
             for attempt in range(RETRIES):
@@ -308,9 +334,16 @@ def embed_rows(port, batch, timeout, char_budget=16000):
                     time.sleep(2 * (attempt + 1))
                     print(f"  retry {attempt + 1}/{RETRIES} ({e})", flush=True)
             con.executemany(
-                "UPDATE apparatus SET embedding = ? WHERE rowid = ?",
+                "UPDATE apparatus SET embedding = ? WHERE id = ?",
                 [list(v) for v in zip(vecs, [r[0] for r in rows])])
-            done += len(rows)
+            con.execute("COMMIT")
+            nulled = null_count()
+            done_before = done
+            done = todo - nulled
+            matched = done - done_before
+            misses += len(rows) - matched
+            if misses and batch_no % 5 == 0:
+                print(f"  WARN {misses} unmatched rows so far", flush=True)
             if batch_no % CHECKPOINT_EVERY == 0:
                 con.execute("CHECKPOINT")
             if batch_no % 5 == 0 or done == todo:
@@ -318,7 +351,17 @@ def embed_rows(port, batch, timeout, char_budget=16000):
                 eta = (todo - done) / max(rate, 0.01)
                 print(f"  {done}/{todo} rows embedded "
                       f"({rate:.1f} rows/s, ETA {int(eta/60)} min)", flush=True)
-        print("embed: done", flush=True)
+        leftover = null_count()
+        if leftover:
+            print(f"embed: INCOMPLETE — {leftover} rows still NULL; sample:",
+                  flush=True)
+            for r in con.execute(
+                "SELECT parva, kind, adhyaya, verse_lo, title FROM apparatus"
+                " WHERE embedding IS NULL LIMIT 5"
+            ).fetchall():
+                print(f"  {r}", flush=True)
+        else:
+            print("embed: done, census verified 0 NULL", flush=True)
     finally:
         con.close()
 
