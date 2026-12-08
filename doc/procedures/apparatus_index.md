@@ -17,8 +17,16 @@ rebuilds only `sections`, so apparatus survives story rebuilds):
 parva INT, kind TEXT,          -- chapter | spread | commentary
 adhyaya INT, verse_lo INT, verse_hi INT,
 upaparva TEXT, title TEXT, text TEXT,
-embedding FLOAT[1024]          -- bge-m3 Q8_0 via :8734
+embedding_granite FLOAT[384]   -- granite-embedding-97M-r2 via :8733
 ```
+
+Granite is the ONLY apparatus model (operator ruling 2026-12-08): apparatus
+rows are long editorial prose where bge-m3's 1024-d model ran at
+~0.2–0.4 rows/s on this 4-core box. The legacy bge `embedding FLOAT[1024]`
+column was dropped on 2026-12-08 (backup:
+`Parvas/db-backup/katha_backup.pre-bge-drop.db`). Verse/katha/doc legs
+remain on bge-m3 (:8734); serving pairs each leg with its own model's
+query vector, so nothing else was re-embedded.
 
 Parsed from `Parvas/<X>_Parva/<x>_parva_pdftotext.txt` by
 `helpers/apparatus_fresh.py`. Adi baseline: 260 chapter rows + 2,000
@@ -31,7 +39,7 @@ detection from `PARVA I: … — ADHYĀYA N` headers (19 upaparvas).
 Q=".venv/bin/python3 helpers"
 $Q/apparatus_fresh.py --parva 3        # DEFAULT = check: counts + samples, NO writes
 $Q/apparatus_fresh.py --parva 3 --apply     # upsert rows (embeddings carried by natural key)
-$Q/apparatus_fresh.py --parva 3 --embed --port 8734   # NULL-only, resumable
+$Q/apparatus_fresh.py --parva 3 --embed                # NULL-only, resumable (granite :8733)
 ```
 
 There is no `--check` flag — bare invocation IS check mode; only
@@ -45,8 +53,11 @@ There is no `--check` flag — bare invocation IS check mode; only
 - **Embedding is the only server work** — length-aware packing is
   mandatory: apparatus texts are paragraphs (Adi median 422 chars, p90
   1,614, max 3,114 — ~3× verse cost). `--embed` packs ≤32 rows AND
-  ≤16,000 chars per POST, timeout 300 s. One embed job at a time
-  (see memory law); verse embeds queue behind it.
+  ≤16,000 chars per POST, timeout 300 s, granite :8733. Measured
+  2026-12-08: granite 2.2–7.7 rows/s (bge had been 0.2–0.4 rows/s);
+  `--concurrency 2` gives no gain (server saturated), so one POST in
+  flight is the default. One embed job at a time (see memory law);
+  verse embeds queue behind it.
 - **Rowids never cached across packs** — embed targets are natural keys;
   rowids are re-resolved fresh inside the same per-pack transaction as
   their updates. DuckDB UPDATE is internally delete+append and CHECKPOINT
@@ -57,7 +68,7 @@ There is no `--check` flag — bare invocation IS check mode; only
   carry NULL verse ranges, so `= ?`/`IN` equality silently misses them
   too — joins use `IS NOT DISTINCT FROM`.
 - **Census, not counter** — every `--embed` run ends with
-  `count(embedding)` from the store ("census verified 0 NULL" or a NULL
+  `count(embedding_granite)` from the store ("census verified 0 NULL" or a NULL
   sample); the loop's own tally counts attempts and has lied twice.
 - **Re-apply safety**: `--apply` on an applied parva is a PER-PARVA
   replace — it deletes and re-inserts only that parva's rows, carrying

@@ -7,8 +7,10 @@ Legs (v1):
   katha  — story renders (Parvas/katha.duckdb, `sections` table)
   doc    — design/procedure docs (Parvas/doc_index.duckdb, `doc_index` table)
 
-Semantic mode embeds the query via the served bge-m3 Q8_0 (:8734),
-ranks each leg's rows by cosine similarity, and groups hits by leg.  --flat
+Semantic mode embeds the query via bge-m3 Q8_0 (:8734) for verse/katha/doc,
+and via granite (:8733, 384-d) for the apparatus leg only (operator ruling
+2026-12-08), ranks each leg's rows by cosine similarity, and groups hits by
+leg.  --flat
 merges into one score-ranked list.  --exact switches to lexical ILIKE
 substring search (no server needed).  --rrf fuses a lexical leg with the
 cosine leg per sana hit (k=60); --aliases expands canonical names
@@ -42,6 +44,7 @@ import name_aliases  # noqa: E402
 import parva_io  # noqa: E402
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
+APPARATUS_URL = "http://127.0.0.1:8733/v1/embeddings"  # granite, apparatus only
 ROOT = parva_io.ROOT
 KATHA_DB = ROOT / "Parvas" / "katha.duckdb"
 DOC_DB = ROOT / "Parvas" / "doc_index.duckdb"
@@ -103,11 +106,11 @@ def _freshness(db_path):
     return (total == 0 or emb != total), total, emb
 
 
-def embed_query(q, dim=1024):
+def embed_query(q, url=HTTP_URL, dim=1024):
     last_err = None
     for attempt in range(RETRIES):
         try:
-            r = SESSION.post(HTTP_URL, json={"input": [q]}, timeout=REQUEST_TIMEOUT)
+            r = SESSION.post(url, json={"input": [q]}, timeout=REQUEST_TIMEOUT)
             r.raise_for_status()
             return np.array(r.json()["data"][0]["embedding"], dtype="float32")
         except (requests.RequestException, ValueError, KeyError) as e:
@@ -115,6 +118,14 @@ def embed_query(q, dim=1024):
             if attempt == RETRIES - 1:
                 raise RuntimeError(f"embed failed: {last_err}")
     raise RuntimeError(f"embed failed: {last_err}")
+
+
+def embed_apparatus_query(q):
+    """Query vector for the granite-only apparatus leg (384-d, :8733)."""
+    v = embed_query(q, url=APPARATUS_URL, dim=384)
+    if len(v) != 384:
+        raise RuntimeError(f"apparatus query dim {len(v)} != 384")
+    return v
 
 
 def cosine(q, v):
@@ -290,15 +301,19 @@ def search_katha(qv, q, topk, exact):
     return hits
 
 
-def search_apparatus(qv, q, topk, exact):
+def search_apparatus(qv, q, topk, exact, aqv=None):
     """Editorial apparatus leg: chapter intros, spread summaries, commentary.
 
     Lives in katha.duckdb's `apparatus` table (see helpers/apparatus_fresh.py)
     — separate leg because its rows are story-unit prose, not verses.
+    Semantic scoring uses the GRANITE column only (:8733 query vector);
+    all other legs keep their bge-m3 vectors (:8734).
     """
     hits = []
     if not leg_exists(KATHA_DB):
         return [("apparatus", None, f"index missing ({KATHA_DB})", 0.0, "")]
+    if not exact and aqv is None:
+        return [("apparatus", None, "granite query vector unavailable (:8733)", 0.0, "")]
     con = _connect(KATHA_DB)
     if con is None:
         return [("apparatus", None, "locked (writer busy)", 0.0, "")]
@@ -312,10 +327,14 @@ def search_apparatus(qv, q, topk, exact):
                 [q, topk],
             ).fetchall()
         else:
+            cols = {r[1] for r in con.execute(
+                "PRAGMA table_info(apparatus)").fetchall()}
+            if "embedding_granite" not in cols:
+                return [("apparatus", None, "no granite apparatus column yet", 0.0, "")]
             rows = con.execute(
                 """SELECT parva, kind, adhyaya, verse_lo, verse_hi, upaparva,
-                          title, text, embedding FROM apparatus
-                   WHERE embedding IS NOT NULL"""
+                          title, text, embedding_granite FROM apparatus
+                   WHERE embedding_granite IS NOT NULL"""
             ).fetchall()
         scored = []
         for r in rows:
@@ -327,7 +346,7 @@ def search_apparatus(qv, q, topk, exact):
             else:
                 if r[8] is None:
                     continue
-                scored.append((cosine(qv, r[8]), tag, text, f"Adi {rng}"))
+                scored.append((cosine(aqv, r[8]), tag, text, f"Adi {rng}"))
         scored.sort(key=lambda x: -x[0])
         for s, tag, text, extra in scored[:topk]:
             hits.append(("apparatus", tag, text[:160], s, extra))
@@ -568,6 +587,14 @@ def main():
             print(f"error: {e}", file=sys.stderr)
             return 1
 
+    aqv = None
+    if (not args.exact and not args.no_apparatus
+            and any(l[1] == "apparatus" for l in legs)):
+        try:
+            aqv = embed_apparatus_query(args.query)
+        except RuntimeError as e:
+            print(f"warning: apparatus leg unavailable — {e}", file=sys.stderr)
+
     all_hits = []
     for _p, label, db in legs:
         if not leg_exists(db):
@@ -580,7 +607,8 @@ def main():
         elif label == "katha":
             hits = search_katha(qvs[0] if qvs else None, args.query, args.topk, args.exact)
         elif label == "apparatus":
-            hits = search_apparatus(qvs[0] if qvs else None, args.query, args.topk, args.exact)
+            hits = search_apparatus(qvs[0] if qvs else None, args.query,
+                                    args.topk, args.exact, aqv=aqv)
         elif label == "git":
             hits = search_git(args.query, args.topk)
         else:

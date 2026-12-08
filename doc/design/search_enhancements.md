@@ -220,8 +220,11 @@ verses: per-spread summaries (`1.2.169–170 (Title): prose…`,
 `adi_parva_pdftotext.txt` 4,312 lines) + chapter-opening summaries.
 Parse → `apparatus` table in `Parvas/katha.duckdb` (prose-section store;
 `katha_fresh --apply` rebuilds only `sections`, so the table survives
-rebuilds; writes stay inside the one-writer law) → embed bge :8734
-(~40 min) → fuse as a serving leg. Content class no verse-derived table
+rebuilds; writes stay inside the one-writer law) → embed granite :8733
+into `embedding_granite FLOAT[384]` (operator ruling 2026-12-08: apparatus
+rows are long prose, where bge-m3 ran at 0.2–0.4 rows/s; granite measured
+2.2–7.7 rows/s, and the bge apparatus column was dropped) → fuse as a
+serving leg whose query vector comes from :8733. Content class no verse-derived table
 can carry: cross-parva pointers (the 3.122–125 case), recension notes
 (†, Kumbhakonam-vs-BORI), plot-level abstractions.
 
@@ -237,6 +240,6 @@ guards, `--check` prints counts + samples BEFORE `--apply`; rows are
 tagged `parva=N`; resume via `WHERE embedding IS NULL`; serving filters
 by parva only when asked — a new parva needs (1) the raw dropped in its
 dir, (2) `--check` → `--apply` → one serial embed pass. No serving-code
-changes. Known gap: Sabhā has no `*_pdftotext.txt` raw yet (its verses
-came from md spreads) — export or md-parse it before its apparatus pass.
+changes. Sabhā's raw now exists (`Parvas/Sabha_Parva/sabha_parva_pdftotext.txt`,
+2,689 rows, applied 2026-12-08).
 Procedure: `doc/procedures/apparatus_index.md`.

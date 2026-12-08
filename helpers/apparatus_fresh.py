@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
 """apparatus_fresh — ingest the editorial apparatus (commentaries, spread
 summaries, chapter summaries) from the per-parva pdftotext raw into
-Parvas/katha.duckdb `apparatus`, then embed (bge-m3 :8734).
+Parvas/katha.duckdb `apparatus`, then embed.
+
+Operator ruling 2026-12-08: granite (:8733, 384-d) is the ONLY model for
+apparatus — its rows are long editorial prose, where bge-m3's 1024-d model
+ran at ~0.2–0.4 rows/s on this 4-core box. The legacy bge-m3 column
+`embedding FLOAT[1024]` was deprecated and DROPPED (backup:
+Parvas/db-backup/katha_backup.pre-bge-drop.db); granite owns the single
+`embedding_granite FLOAT[384]` column. Verse/katha/doc legs stay on bge.
 
 Design: doc/design/search_enhancements.md §6 (P4.2). The apparatus is
 content class no verse-derived table can carry: cross-parva pointers
@@ -21,10 +28,13 @@ Modes:
   --check   parse + report counts/samples, no writes (default)
   --apply   parse + rebuild the apparatus table (re-embeds only new rows:
             embeddings carried over by natural key)
-  --embed   embed rows WHERE embedding IS NULL (bge :8734, serial law:
-            one embed job at a time — operator ruling 2026-12-08)
+  --embed   embed rows WHERE embedding_granite IS NULL (granite :8733,
+            384-d). One DB writer; --concurrency N sends N POSTs in flight
+            to the shared server — operator ruling 2026-12-08.
 
 Single-writer: katha.duckdb takes one writer; --apply refuses if locked.
+Two client processes cannot share the DB write lock, so parallelism lives
+in --concurrency (HTTP only); llama-server (-np 2) queues the rest.
 katha_fresh --apply rebuilds only `sections`, so `apparatus` survives
 katha rebuilds.
 """
@@ -34,6 +44,7 @@ import re
 import sys
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import duckdb
@@ -46,7 +57,8 @@ BATCH = 32
 RETRIES = 5
 REQUEST_TIMEOUT = 120
 CHECKPOINT_EVERY = 10  # batches
-DIM = 1024  # bge-m3
+DIM_GRANITE = 384  # granite-embedding-97M-multilingual-r2
+COLUMN_GRANITE = "embedding_granite"
 
 SESSION = requests.Session()
 SESSION.trust_env = False  # localhost servers: never route via env http_proxy
@@ -219,9 +231,19 @@ def table_exists(con, name):
         [name]).fetchone()[0])
 
 
+def ensure_granite_column(con):
+    """Add the granite column to an existing apparatus table (no rewrite)."""
+    cols = {r[1] for r in con.execute("PRAGMA table_info(apparatus)").fetchall()}
+    if COLUMN_GRANITE not in cols:
+        con.execute(
+            f"ALTER TABLE apparatus ADD COLUMN {COLUMN_GRANITE} "
+            f"FLOAT[{DIM_GRANITE}]")
+
+
 def apply_rows(rows):
     """Per-parva REPLACE: this parva's rows are deleted and re-inserted
-    (embeddings carried by natural key); other parvas' rows are untouched.
+    (granite embeddings carried by natural key); other parvas' rows are
+    untouched.
     ids are table-global and never reused (next_id = MAX(id)+1 before the
     delete) so surviving rows' ids stay stable for embed_rows.
     """
@@ -231,9 +253,11 @@ def apply_rows(rows):
         con.execute("BEGIN TRANSACTION")
         old = {}
         if table_exists(con, "apparatus"):
+            ensure_granite_column(con)
             for r in con.execute(
                     "SELECT parva, kind, adhyaya, verse_lo, verse_hi, title,"
-                    " text, embedding FROM apparatus").fetchall():
+                    " text, embedding_granite FROM apparatus"
+            ).fetchall():
                 old[natural_key({"parva": r[0], "kind": r[1], "adhyaya": r[2],
                                  "verse_lo": r[3], "verse_hi": r[4],
                                  "title": r[5]})] = r[7]
@@ -245,33 +269,41 @@ def apply_rows(rows):
                 "CREATE TABLE apparatus (parva INTEGER, kind VARCHAR,"
                 " adhyaya INTEGER, verse_lo INTEGER, verse_hi INTEGER,"
                 " upaparva VARCHAR, title VARCHAR, text VARCHAR,"
-                f" embedding FLOAT[{DIM}], id INTEGER)")
+                f" embedding_granite FLOAT[{DIM_GRANITE}], id INTEGER)")
             next_id = 0
         carried = 0
         for i, r in enumerate(rows):
-            emb = old.get(natural_key(r))
-            if emb is not None:
+            emb_granite = old.get(natural_key(r))
+            if emb_granite is not None:
                 carried += 1
             con.execute(
-                "INSERT INTO apparatus VALUES (?,?,?,?,?,?,?,?,?,?)",
+                "INSERT INTO apparatus (parva, kind, adhyaya, verse_lo,"
+                " verse_hi, upaparva, title, text,"
+                " embedding_granite, id) VALUES (?,?,?,?,?,?,?,?,?,?)",
                 [r["parva"], r["kind"], r["adhyaya"], r["verse_lo"],
-                 r["verse_hi"], r["upaparva"], r["title"], r["text"], emb,
-                 next_id + i])
+                 r["verse_hi"], r["upaparva"], r["title"], r["text"],
+                 emb_granite, next_id + i])
         con.execute("COMMIT")
         total = con.execute("SELECT COUNT(*) FROM apparatus").fetchone()[0]
-        todo = con.execute(
-            "SELECT COUNT(*) FROM apparatus WHERE embedding IS NULL"
+        todo_granite = con.execute(
+            "SELECT COUNT(*) FROM apparatus WHERE embedding_granite IS NULL"
         ).fetchone()[0]
-        print(f"apply: {total} rows ({carried} embeddings carried over); "
-              f"{todo} await embedding")
+        print(f"apply: {total} rows ({carried} granite embeddings carried "
+              f"over); {todo_granite} await granite")
     finally:
         con.close()
 
 
-def embed_rows(port, batch, timeout, char_budget=16000):
+def embed_rows(port, batch, timeout, char_budget=16000, concurrency=1,
+               dim=DIM_GRANITE, parva=None):
     """Length-aware packing: rows sorted longest-first, batches packed to a
     char budget (~5.3k tokens) so no POST exceeds the timeout. `batch` is
-    the per-request row cap.
+    the per-request row cap; `concurrency` is the number of POSTs in flight
+    against the shared llama-server (DB writes stay single-threaded).
+    Granite is the only apparatus model (operator ruling 2026-12-08); the
+    legacy bge `embedding` column was dropped, so there is no column choice.
+    `parva` (when given) scopes the NULL scan to one parva, so the operator's
+    chosen order Sabha → Vana → Adi is respected.
 
     Updates key on the STABLE id column, never on rowid: DuckDB rowids are
     unstable across UPDATE (internally delete+append) and CHECKPOINT
@@ -284,10 +316,14 @@ def embed_rows(port, batch, timeout, char_budget=16000):
     url = f"http://127.0.0.1:{port}/v1/embeddings"
     con = duckdb.connect(str(KATHA_DB))
     try:
+        ensure_granite_column(con)
+        psql = " AND parva = ?" if parva else ""
+        pparams = [parva] if parva else []
         total = con.execute("SELECT COUNT(*) FROM apparatus").fetchone()[0]
         todo_rows = con.execute(
             "SELECT id, length(text) FROM apparatus"
-            " WHERE embedding IS NULL ORDER BY length(text) DESC"
+            f" WHERE {COLUMN_GRANITE} IS NULL{psql} ORDER BY length(text) DESC",
+            pparams,
         ).fetchall()
         todo = len(todo_rows)
         print(f"embed: {todo}/{total} rows on {url} "
@@ -306,58 +342,83 @@ def embed_rows(port, batch, timeout, char_budget=16000):
 
         def null_count():
             return con.execute(
-                "SELECT COUNT(*) FROM apparatus WHERE embedding IS NULL"
+                f"SELECT COUNT(*) FROM apparatus WHERE {COLUMN_GRANITE} IS NULL{psql}",
+                pparams,
             ).fetchone()[0]
+
+        def fetch(ids):
+            marks = ",".join("?" for _ in ids)
+            return con.execute(
+                f"SELECT id, text FROM apparatus WHERE id IN ({marks})"
+                f" AND {COLUMN_GRANITE} IS NULL{psql} ORDER BY length(text) DESC",
+                ids + pparams,
+            ).fetchall()
+
+        def post(rows):
+            # one Session per worker: requests.Session is not thread-safe
+            session = requests.Session()
+            session.trust_env = False
+            texts = [r[1] for r in rows]
+            try:
+                for attempt in range(RETRIES):
+                    try:
+                        resp = session.post(url, json={"input": texts},
+                                            timeout=timeout)
+                        resp.raise_for_status()
+                        vecs = [d["embedding"] for d in resp.json()["data"]]
+                        if vecs and len(vecs[0]) != dim:
+                            raise RuntimeError(
+                                f"model dim {len(vecs[0])} != {dim} for "
+                                f"column {COLUMN_GRANITE} on {url}")
+                        return vecs
+                    except (requests.RequestException, ValueError, KeyError) as e:
+                        if attempt == RETRIES - 1:
+                            raise RuntimeError(f"embed retries exhausted: {e}")
+                        time.sleep(2 * (attempt + 1))
+                        print(f"  retry {attempt + 1}/{RETRIES} ({e})",
+                              flush=True)
+            finally:
+                session.close()
 
         done, misses = 0, 0
         t0 = time.time()
-        for batch_no, ids in enumerate(packs, 1):
-            marks = ",".join("?" for _ in ids)
-            con.execute("BEGIN TRANSACTION")
-            rows = con.execute(
-                f"SELECT id, text FROM apparatus WHERE id IN ({marks})"
-                " AND embedding IS NULL ORDER BY length(text) DESC",
-                ids,
-            ).fetchall()
-            texts = [r[1] for r in rows]
-            for attempt in range(RETRIES):
-                try:
-                    resp = SESSION.post(url, json={"input": texts},
-                                        timeout=timeout)
-                    resp.raise_for_status()
-                    vecs = [d["embedding"] for d in resp.json()["data"]]
-                    break
-                except (requests.RequestException, ValueError, KeyError) as e:
-                    if attempt == RETRIES - 1:
-                        raise RuntimeError(
-                            f"embed retries exhausted: {e}")
-                    time.sleep(2 * (attempt + 1))
-                    print(f"  retry {attempt + 1}/{RETRIES} ({e})", flush=True)
-            con.executemany(
-                "UPDATE apparatus SET embedding = ? WHERE id = ?",
-                [list(v) for v in zip(vecs, [r[0] for r in rows])])
-            con.execute("COMMIT")
-            nulled = null_count()
-            done_before = done
-            done = todo - nulled
-            matched = done - done_before
-            misses += len(rows) - matched
-            if misses and batch_no % 5 == 0:
-                print(f"  WARN {misses} unmatched rows so far", flush=True)
-            if batch_no % CHECKPOINT_EVERY == 0:
-                con.execute("CHECKPOINT")
-            if batch_no % 5 == 0 or done == todo:
-                rate = done / max(time.time() - t0, 1)
-                eta = (todo - done) / max(rate, 0.01)
-                print(f"  {done}/{todo} rows embedded "
-                      f"({rate:.1f} rows/s, ETA {int(eta/60)} min)", flush=True)
+        checkpoint_windows = max(1, CHECKPOINT_EVERY // concurrency)
+        with ThreadPoolExecutor(max_workers=concurrency) as pool:
+            for start in range(0, len(packs), concurrency):
+                window = packs[start:start + concurrency]
+                fetched = [(ids, fetch(ids)) for ids in window]
+                pending = [(ids, rows, pool.submit(post, rows))
+                           for ids, rows in fetched if rows]
+                con.execute("BEGIN TRANSACTION")
+                for ids, rows, future in pending:
+                    vecs = future.result()
+                    con.executemany(
+                        f"UPDATE apparatus SET {COLUMN_GRANITE} = ? WHERE id = ?",
+                        [list(v) for v in zip(vecs, [r[0] for r in rows])])
+                con.execute("COMMIT")
+                nulled = null_count()
+                done_before = done
+                done = todo - nulled
+                misses += sum(len(rows) for _, rows, _ in pending) - (done - done_before)
+                batch_no = min(start + len(window), len(packs))
+                window_no = start // concurrency + 1
+                if misses and window_no % 5 == 0:
+                    print(f"  WARN {misses} unmatched rows so far", flush=True)
+                if window_no % checkpoint_windows == 0:
+                    con.execute("CHECKPOINT")
+                if window_no % 5 == 0 or done == todo:
+                    rate = done / max(time.time() - t0, 1)
+                    eta = (todo - done) / max(rate, 0.01)
+                    print(f"  {done}/{todo} rows embedded "
+                          f"({rate:.1f} rows/s, ETA {int(eta/60)} min)", flush=True)
         leftover = null_count()
         if leftover:
             print(f"embed: INCOMPLETE — {leftover} rows still NULL; sample:",
                   flush=True)
             for r in con.execute(
                 "SELECT parva, kind, adhyaya, verse_lo, title FROM apparatus"
-                " WHERE embedding IS NULL LIMIT 5"
+                f" WHERE {COLUMN_GRANITE} IS NULL{psql} LIMIT 5",
+                pparams,
             ).fetchall():
                 print(f"  {r}", flush=True)
         else:
@@ -375,10 +436,12 @@ def main():
                     help="write the parsed rows into katha.duckdb")
     ap.add_argument("--embed", action="store_true",
                     help="embed rows missing embeddings")
-    ap.add_argument("--port", type=int, default=8734)
+    ap.add_argument("--port", type=int, default=8733)
     ap.add_argument("--batch", type=int, default=BATCH)
     ap.add_argument("--timeout", type=int, default=300,
                     help="per-POST timeout seconds (long texts need headroom)")
+    ap.add_argument("--concurrency", type=int, default=1,
+                    help="POSTs in flight to the shared server (DB stays single-writer)")
     args = ap.parse_args()
 
     raw = args.source or discover_raw(args.parva)
@@ -387,7 +450,8 @@ def main():
     if args.apply:
         apply_rows(rows)
     if args.embed:
-        embed_rows(args.port, args.batch, args.timeout)
+        embed_rows(args.port, args.batch, args.timeout,
+                   concurrency=args.concurrency, parva=args.parva)
     if not args.apply and not args.embed:
         print("check mode: no writes (pass --apply / --embed)")
 
