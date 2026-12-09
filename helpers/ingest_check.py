@@ -45,6 +45,7 @@ DEV = str.maketrans("०१२३४५६७८९", "0123456789")
 DEFAULT_BASELINE = parva_io.ROOT / "doc" / "ingest_baseline.json"
 # metrics compared against the baseline (monotonic: higher = worse)
 GATED = ("null", "fragment", "multi_marker", "dup_groups")
+DEFAULT_GLOSS_REVIEW = parva_io.ROOT / "Parvas" / "database" / "gloss_review"
 
 
 def marks_of(s):
@@ -95,6 +96,108 @@ def store_counts(rows):
 def regressed(base_entry, out):
     """Gated metrics worse than the baseline entry (empty list = fine)."""
     return [f"{k} {base_entry[k]}→{out[k]}" for k in GATED if out[k] > base_entry[k]]
+
+
+# ---- gloss witness (report-only; parva_parse §4.6 residue review) ----
+# The `english` cells often quote the Sanskrit phrase in italics (_gloss_,
+# usually IAST). Transliterate the cell to IAST and test whether the quoted
+# glosses occur (consonant skeleton; sandhi/visarga tolerant). A mismatch
+# means either an OCR error inside the cell (the gloss carries the right
+# reading) or an EN↔SK shift — always worth a page check, never auto-fixed.
+AV = {
+    "अ": "a", "आ": "ā", "इ": "i", "ई": "ī", "उ": "u", "ऊ": "ū", "ऋ": "ṛ",
+    "ॠ": "ṝ", "ए": "e", "ऐ": "ai", "ओ": "o", "औ": "au",
+    "क": "k", "ख": "kh", "ग": "g", "घ": "gh", "ङ": "ṅ", "च": "c", "छ": "ch",
+    "ज": "j", "झ": "jh", "ञ": "ñ", "ट": "ṭ", "ठ": "ṭh", "ड": "ḍ", "ढ": "ḍh",
+    "ण": "ṇ", "त": "t", "थ": "th", "द": "d", "ध": "dh", "न": "n", "प": "p",
+    "फ": "ph", "ब": "b", "भ": "bh", "म": "m", "य": "y", "र": "r", "ल": "l",
+    "व": "v", "श": "ś", "ष": "ṣ", "स": "s", "ह": "h",
+}
+MTR = {"ा": "ā", "ि": "i", "ी": "ī", "ु": "u", "ू": "ū", "ृ": "ṛ", "ॄ": "ṝ",
+       "े": "e", "ै": "ai", "ो": "o", "ौ": "au"}
+VIRAMA = "्"
+GLOSS = re.compile(r"_([^_]{4,})_")
+SK_CONS = re.compile(r"[bB]h|[kgcjṭḍtdpbyrvlśṣshmṇṅñṛwqz]")
+
+
+def dv_iast(s):
+    """Devanagari → IAST (approximate; consonants carry the inherent a)."""
+    out = []
+    for c in s:
+        if c == VIRAMA:
+            if out and out[-1].endswith("a"):
+                out[-1] = out[-1][:-1]
+        elif c in MTR:
+            if out and out[-1].endswith("a") and out[-1] != "a":
+                out[-1] = out[-1][:-1] + MTR[c]
+            elif out and out[-1] == "a":
+                out[-1] = MTR[c]
+        elif c in AV:
+            out.append(AV[c] + "a" if c not in "अआइईउऊऋॠएऐओऔ" else AV[c])
+        else:
+            out.append(c)
+    return "".join(out)
+
+
+def skel(t):
+    """Consonant skeleton: drop vowels/punctuation, anusvāra/visarga → m/h."""
+    t = re.sub(r"[\*\[\]\d.]+", "", t)
+    t = (t.replace("ं", "म").replace("ः", "ह").replace("ṃ", "m")
+          .replace("ḥ", "h").replace("-", "").replace(" ", "")
+          .replace("'", "").replace("’", ""))
+    return "".join(ch for ch in dv_iast(t) if SK_CONS.match(ch))
+
+
+def glosses(en):
+    """Quoted Sanskrit phrases from the english cell (best effort)."""
+    out = []
+    for g in GLOSS.findall(en or ""):
+        g = g.strip(" .,;:()'’")
+        if "**" in g or not re.search(r"[a-zA-Z]", g):
+            continue
+        if re.search(r"[A-Za-z]{3,} (the|of|and|to|in|is|a) ", g):
+            continue  # an English phrase caught by the italics regex
+        out.append(g)
+    return out
+
+
+def gloss_flag(sk, en):
+    """→ (status, glosses): hit | near | mismatch | None (no usable gloss)."""
+    gl = glosses(en)
+    if not gl:
+        return None, gl
+    ssk = skel(re.sub(r"॥[^॥]*॥", " ", sk or ""))
+    for g in gl:
+        gs = skel(g)
+        if len(gs) >= 4 and gs in ssk:
+            return "hit", gl
+    for g in gl:
+        gs = skel(g)
+        if len(gs) >= 6 and any(x in ssk for x in (gs[:-1], gs[:-2], gs[1:], gs[1:-1])):
+            return "near", gl
+        if len(gs) >= 8 and gs[:6] in ssk and gs[-4:] in ssk:
+            return "near", gl
+    if any(len(skel(g)) >= 5 for g in gl):
+        return "mismatch", gl
+    return None, gl  # only short/uncertain glosses — inconclusive
+
+
+def gloss_census(db, parva):
+    """Per-parva gloss-witness census + the flagged rows (mismatch only)."""
+    rows = db.execute(
+        "SELECT adhyaya, verse, sanskrit, english FROM shlokas "
+        "WHERE parva=? AND sanskrit IS NOT NULL", [parva]).fetchall()
+    out = {"gloss_hit": 0, "gloss_near": 0, "gloss_mismatch": 0, "gloss_no_english": 0}
+    flagged = []
+    for a, v, s, e in rows:
+        st, gl = gloss_flag(s, e)
+        if st is None:
+            out["gloss_no_english"] += 1
+        else:
+            out[f"gloss_{st}"] += 1
+            if st == "mismatch":
+                flagged.append((a, v, gl, s))
+    return out, flagged
 
 
 def census_parva(db, parva):
@@ -162,7 +265,9 @@ def census_parva(db, parva):
         found = any(page_marks.get(p, set()) & allowed for p in range(max(2, lo - 2), hi + 3, 2))
         out["marker_present" if found else "marker_lost"] += 1
 
-    return short, out
+    gloss, flagged = gloss_census(db, parva)
+    out.update(gloss)
+    return short, out, flagged
 
 
 def main():
@@ -171,22 +276,44 @@ def main():
     ap.add_argument("--check", action="store_true", help="gate against the baseline")
     ap.add_argument("--update-baseline", action="store_true")
     ap.add_argument("--baseline", type=Path, default=DEFAULT_BASELINE)
+    ap.add_argument("--gloss-review", type=Path, nargs="?", const=DEFAULT_GLOSS_REVIEW,
+                    default=None, metavar="DIR",
+                    help="write per-parva gloss-mismatch review lists here "
+                         f"(bare flag = {DEFAULT_GLOSS_REVIEW})")
     args = ap.parse_args()
 
     db = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
     try:
         parvas = [args.parva] if args.parva else sorted(parva_io.PARVA_MAP)
+        review_dir = args.gloss_review or (
+            DEFAULT_GLOSS_REVIEW if not args.parva else None)
         results = {}
         for p in parvas:
-            short, out = census_parva(db, p)
+            short, out, flagged = census_parva(db, p)
             results[str(p)] = out
             print(f"parva {p} ({short}): " + " ".join(
                 f"{k}={out[k]}" for k in
                 ("rows", "null", "fragment", "multi_marker", "dup_groups",
                  "marker_lost", "marker_present", "no_bracket", "no_context",
                  "dup_ocr_pages")))
+            print(f"  gloss (report-only): hit={out['gloss_hit']} "
+                  f"near={out['gloss_near']} mismatch={out['gloss_mismatch']} "
+                  f"no_english={out['gloss_no_english']}")
             if out["seed_issue"]:
                 print(f"  SEED MAP BROKEN: {out['seed_issue']}")
+            if review_dir and flagged:
+                review_dir.mkdir(parents=True, exist_ok=True)
+                rp = review_dir / f"gloss_mismatch_p{p}.md"
+                with rp.open("w", encoding="utf-8") as f:
+                    f.write(f"# gloss mismatches — parva {p} ({len(flagged)} rows)\n\n")
+                    f.write("English quotes Sanskrit (_gloss_); the cell lacks it. "
+                            "Either an OCR glyph error inside the cell (the gloss "
+                            "carries the right reading) or an EN↔SK shift — check "
+                            "against the page before fixing.\n\n")
+                    for a, v, gl, s in flagged:
+                        f.write(f"- {p}.{a}.{v} | gloss={[g[:36] for g in gl[:3]]}"
+                                f" | SK: {s[:80]}\n")
+                print(f"  gloss review list: {rp} ({len(flagged)} rows)")
     finally:
         db.close()
 

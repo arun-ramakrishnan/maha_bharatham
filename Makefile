@@ -81,7 +81,7 @@ search-fresh:
 	$(PY) $(H)/fresh.py --check $(if $(APPLY),--apply)
 
 ingest-check:
-	$(PY) $(H)/ingest_check.py --check
+	$(PY) $(H)/ingest_check.py --check --gloss-review
 
 # render-side gate: cheap store census (the GATED four), no OCR scan
 preflight:

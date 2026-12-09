@@ -193,16 +193,19 @@ def main() -> int:
         con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
     except duckdb.Error as e:
         print(f"(store compare skipped: {e})")
-    missing_en, missing_sk, mismatch = [], [], []
+    missing_en, missing_sk, mismatch, gloss_bad = [], [], [], []
     for v in range(args.lo, args.hi + 1):
         key = (args.adhyaya, v)
         store_en = None
+        store_sk = None
         if con is not None:
             row = con.execute(
-                "SELECT english FROM shlokas WHERE parva=? AND adhyaya=? AND verse=?",
+                "SELECT english, sanskrit FROM shlokas WHERE parva=? AND adhyaya=? AND verse=?",
                 [args.parva, args.adhyaya, v],
             ).fetchone()
-            store_en = _store_body(row[0]) if row else None
+            if row:
+                store_en = _store_body(row[0])
+                store_sk = row[1]
         md_en = en.get(key)
         if not md_en:
             missing_en.append(v)
@@ -210,12 +213,21 @@ def main() -> int:
             mismatch.append(v)
         if v not in sk:
             missing_sk.append(v)
+        gl_st, gl = (None, [])
+        if store_sk and store_en is not None:
+            gl_st, gl = ingest_check.gloss_flag(store_sk, row[0] if row else "")
         print(f"=== {args.parva}.{args.adhyaya}.{v}")
         print("EN:", md_en or "MISSING-IN-MD")
         print("SK:", sk.get(v, "MISSING-IN-OCR"))
+        if gl_st == "mismatch":
+            gloss_bad.append(v)
+            print(f"GL: MISMATCH (store cell lacks its english gloss "
+                  f"{[g[:30] for g in gl[:2]]} — OCR error or EN↔SK shift; "
+                  f"see gloss review list)")
     if con is not None:
         con.close()
-    print(f"\nmissing_en={missing_en} missing_sk={missing_sk} mismatch_vs_store={mismatch}")
+    print(f"\nmissing_en={missing_en} missing_sk={missing_sk} "
+          f"mismatch_vs_store={mismatch} gloss_mismatch={gloss_bad}")
     gaps = []
     if missing_en:
         gaps.append(f"missing_en={missing_en}")
@@ -223,6 +235,8 @@ def main() -> int:
         gaps.append(f"missing_sk={missing_sk}")
     if mismatch:
         gaps.append(f"mismatch_vs_store={mismatch}")
+    if gloss_bad:
+        gaps.append(f"gloss_mismatch={gloss_bad}")
     if not gaps:
         print("gaps: none")
         return 0

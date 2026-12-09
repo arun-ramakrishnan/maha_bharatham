@@ -177,7 +177,97 @@ reports, `--apply` writes in one transaction):
    rows newly touched).
 4. **Reading tier** — explicit witnessed fixes only (story-render
    gloss or apparatus note as witness), guarded on the expected
-   substring being present (5 applied at first run).
+   substring being present (5 applied at first run). Two entry forms:
+   `old=None` fills only an empty cell; `old=<text>` replaces that
+   substring. The guard is checked against the cell as the earlier
+   phases left it **and against the original cell**, so a whole-cell
+   reading (`old` = the entire current blob) outranks whatever the
+   clean-split/consensus/pattern tiers proposed.
+
+### Residue review — the misread-marker disease (2026-12-09)
+
+After the first run 110 rows stayed pending (90 segment-consensus, 16
+pattern-tier proposals) and were reviewed one by one against the row's
+`english` before applying (67 applied via `--keys-file`, the reviewed
+accepts). The 39 rejected proposals exposed the mechanism behind every
+remaining multi-marker cell:
+
+- A blob is a run of **consecutive verses** whose chunk landed in two
+  rows: the row named by its last marker (correct) and the row named by
+  a **misread marker**. The misread is always a digit swap
+  **१ ↔ ५** (`१२`→`५२`, `१३`→`५३`, `१९`→`५९`, `१०१`→`१०५`,
+  `४१`→`४५`, `१११`→`१५५`), which is why it survives the text-layer
+  agreement gate (one digit off, rest identical).
+- A segment-consensus "own split" of such a blob **launders the wrong
+  verse into a well-formed cell**: the row keeps the segment whose
+  marker equals its own number, but that marker is the misread one.
+  The cell then passes every census metric while holding another
+  verse. **Never accept a split without the `english` witness.**
+- Recovery (37→0 multi-marker cells): enumerate renumberings where
+  the true numbers are consecutive and each differs from the read
+  marker only by ५→१ (`/mnt/data/tmp` scratch generator, 37 blobs,
+  every one unique). In 34 blobs the true rows already held the right
+  text — the blob was a stray copy and its own row was an *orphan*
+  holding no text of its own. Three segments filled NULL rows
+  (1.191.16, 1.219.31, 3.81.111). The 38 orphans were transcribed from
+  the page image (Sanskrit pages are the even 1-based pages, 5 verses
+  per page; band-render the lines between markers at 340 dpi) and
+  written as whole-cell reading entries.
+
+Lessons:
+
+- **`english` is the identity witness**; a marker equal to the row
+  number is not. Accept a proposal only when the carved Sanskrit says
+  what the row's translation says.
+- **Half markers**: a verse-end whose closing `॥` was lost
+  (`… मोदते ॥ १८` + next verse) is invisible to the marker regex and
+  lets the next verse spill into the cell. Search for orphan `॥ अंक`
+  without a closing `॥`.
+- **LaTeX apparatus tags** (`$$[ B O R I … ]$$`) must be stripped by a
+  LaTeX-aware rule placed *before* the digit rules; the generic rule
+  shreds them into digits. The apparatus table
+  (`Parvas/database/katha.duckdb`, `apparatus`) already carries the
+  BORI mapping, so stripping loses nothing.
+- **The PDF text layer is a locator, not a source.** Its markers are
+  reliable for finding the page; its letters are font-mangled in ways
+  that do not form a substitution cipher (cluster garbles such as
+  `र्द`→`दर्श`, plus Arabic/Cyrillic/PUA codepoints). The `apparatus`
+  `spread` rows are English summaries, not Sanskrit. Read the image.
+- **Scan all multi-marker cells, not only the proposed ones** — the
+  conflicts phase B could not resolve (two candidates) had the same
+  structure and fell to the same renumbering.
+- **Some cells carry a markdown heading** (`## वैशंपायन उवाच।` inside
+  `sanskrit`, e.g. 1.143.1, 3.308.1). Harmless to the census; strip at
+  render or in a later hygiene pass.
+- **Out of scope, still open**: text-level OCR noise inside
+  well-formed cells (`जम्मुरुग्रं`, `दष्ट्या`, `रख्नैः`), present
+  identically in the stray copies — a separate pass. About six of the
+  38 transcriptions have one uncertain cluster each (3.269.15,
+  3.290.15, 3.308.5, 3.81.155, 1.214.15, 1.157.5); they are far better
+  than the wrong blob but deserve a second look at 500 dpi.
+- 3.97.11–15 was a second shape of the same disease, an **off-by-one
+  inside well-formed cells**: v11 was NULL and its verse sat at the head
+  of row 15's cell; row 12 kept only its second half; row 15's own verse
+  (`एते च नातिधनिनो…`) was absent. The `english` flagged it (row 15
+  translated a request for wealth, the cell held "a wind arose"); the
+  page (Vana p.1730) settled all three. Nothing was multi-marker, so
+  the four gated metrics were green throughout.
+- **The `english` cell often quotes the Sanskrit** (italic `_gloss_`,
+  usually IAST). Transliterating the cell to IAST and testing whether
+  the quoted glosses occur turns the witness into a machine check.
+  Probe 2026-12-09 (consonant skeleton, anusvāra/visarga normalised):
+  Vana 12,158 rows → 6,747 hit, 892 near (sandhi/hyphen), 1,337
+  mismatch (11%), 2,160 without a usable gloss; Adi 137 mismatches
+  (1.3%; 75% of rows carry no gloss); Sabha 182 (4.2%; 91% carry no
+  gloss). A sampled page of the Vana mismatches was almost all glyph
+  OCR errors where the gloss carries the right reading
+  (`संशितन्रतम्`/saṃśitavratam, `श्रभृतां`/śastra-bhṛtāṃ,
+  `पद्िनी`/padminī), plus a few true EN↔SK shifts (3.80.127,
+  3.153.11). Coverage is limited by the translation, not the method:
+  it is a full check for Vana, partial for Adi, near-blind for Sabha.
+  Probe script: `/mnt/data/tmp/opencode/gloss_probe.py` (scratch).
+- Never pipe an `--apply` run through `head`/`grep`: the closed pipe
+  kills python mid-transaction. Redirect to a file.
 
 Changed rows get `embedding=NULL` (vectors are bilingual
 `english [SEP] sanskrit`, §5) — **run this repair BEFORE the §5 embed
@@ -185,7 +275,9 @@ of a new parva**, and re-embed changed rows after a repair run.
 Record every run in the affected renders' Pipeline notes (§4.5).
 Post-repair census 2026-12-09: pipe 7,845→0, double-daṇḍa
 5,664→0, multi-marker 19,320→373 (conflict residue), dup groups
-5,728→63, watchlist 548→13.
+5,728→63, watchlist 548→13. After the residue review and recovery
+(same day): multi-marker 19,320→**0** in all three parvas, NULL cells
+107→104, baseline re-adopted (`doc/ingest_baseline.json`).
 
 ## 4.7 Guard rails against silent ingest damage
 
@@ -224,6 +316,9 @@ the plan for review.
 | Rows written without their own marker (a fragment by construction) | `with_marker()` appends `॥ N ॥`; `ingest_check.fragment` fails the gate if it regresses |
 | NULL rows with no provenance (OCR lost the marker vs attach bug vs never OCR'd) | `helpers/ingest_check.py` classifies each NULL: `marker_lost` (marker in no bracketing OCR page), `marker_present` (marker IS there → attach/parse bug), `no_bracket` |
 | Structural damage re-entering the store after re-ingest (multi-marker chunks, dup groups, fragments) | `ingest_check` metrics `multi_marker / dup_groups / fragment` compared to a baseline |
+| A verse sitting in the wrong row under a well-formed cell (misread १↔५ marker; every census metric green) | No automated guard yet — the witness is the row's `english`. `fix_sanskrit` proposals are applied through `--keys-file` (reviewed accepts only), never wholesale; a split that cannot be checked against `english` stays pending |
+| OCR glyph error inside a well-formed cell, or an EN↔SK shift (`गोपुच्छक्षेषु`/gopuccharkṣeṣu, `पद्िनी`/padminī) | **Gloss witness, report-only**: the `english` cell usually quotes the Sanskrit phrase (`_gloss_`, IAST); `ingest_check` transliterates the cell and reports `gloss hit/near/mismatch/no_english` per parva, and `--gloss-review DIR` writes per-parva mismatch lists to `Parvas/database/gloss_review/`. `render_extract` runs the same check per rendered verse and **fails the render** on `gloss_mismatch` (like the other gaps; `--allow-gaps '<reason>'` overrides). Coverage is bounded by the translation: near-full for Vana, partial for Adi, near-blind for Sabha |
+| A reading-tier fix silently skipped because an earlier phase had already rewritten the cell | Phase D matches `old` against the original cell too and overrides the earlier proposal |
 | Regressions going unnoticed | `make ingest-check` (`ingest_check.py --check`) exits 1 when any gated metric is worse than `doc/ingest_baseline.json` (tracked, unlike the store); `--update-baseline` after a deliberate repair |
 | Story renders built from a regressed store — the gap becomes a quiet line in a Pipeline note | `helpers/render_extract.py` runs the census preflight (same `ingest_check.store_counts` + `regressed`) before extracting anything: `--no-preflight` skips it, and a regressed parva exits 1 |
 | `missing_en` / `missing_sk` / `mismatch_vs_store` printed but never failing (the exit code was 0 by construction) | same tool exits 1 on gaps; `--allow-gaps '<reason>'` exits 0 and the reason belongs in the Pipeline note. The store `english` cell carries the `**[1.1.1]**` key prefix the md spread does not — `_store_body()` strips it, else every verse is a false mismatch |
@@ -235,7 +330,9 @@ Workflow: after any attach/repair `--apply`:
 .venv/bin/python3 helpers/attach_sanskrit_tl.py --parva N            # dry run + census
 .venv/bin/python3 helpers/attach_sanskrit_tl.py --parva N --apply    # backup-guarded
 .venv/bin/python3 helpers/embed_alt.py --unified --parva 0 --port 8734 --column embedding
-make ingest-check            # census gate (baseline diff)
+make ingest-check            # census gate (baseline diff) + gloss report line
+.venv/bin/python3 helpers/ingest_check.py --gloss-review   # refresh the per-parva
+                              # gloss mismatch lists (Parvas/database/gloss_review/)
 make maint-check             # read-only health: ingest gate + katha drift + block census
 .venv/bin/python3 helpers/attach_sanskrit.py --parva N --strict
 ```

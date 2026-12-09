@@ -1,4 +1,4 @@
-# Adi Parva story-render coverage (1.1.1 → 1.12.9)
+# Adi Parva story-render coverage (1.1.1 → 1.20.19)
 
 Tracking file for the sequential backfill (batches of ≤20 ślokas, locked
 combined format). Status: ✅ done · ⏳ pending · ⚠️ needs OCR/DB fix first.
@@ -112,3 +112,49 @@ Recension note / Embedding-confirmed resonances).
 | Range | Status | File |
 |---|---|---|
 | 1.12.1–9 | ✅ | pauloma_1_12_1-9.md |
+
+## Adhyay 13 Āstīkaparva — Jaratkāru's vision of his suspended ancestors (1–36)
+| Range | Status | File |
+|---|---|---|
+| 1.13.1–20 | ⏳ | astika_1_13_1-20.md |
+| 1.13.21–36 | ⏳ | astika_1_13_21-36.md |
+
+## Adhyay 14 Āstīkaparva — marriage of Jaratkāru to Vāsuki's sister (1–7)
+| Range | Status | File |
+|---|---|---|
+| 1.14.1–7 | ⏳ | astika_1_14_1-7.md |
+
+## Adhyay 15 Āstīkaparva — birth of Āstīka & the serpents' deliverance (1–11)
+| Range | Status | File |
+|---|---|---|
+| 1.15.1–11 | ⏳ | astika_1_15_1-11.md |
+
+## Adhyay 16 Āstīkaparva — boons of Kadrū & Vinatā; birth of the serpents & Aruṇa (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.16.1–20 | ⏳ | astika_1_16_1-20.md |
+| 1.16.21–28 | ⏳ | astika_1_16_21-28.md |
+
+## Adhyay 17 Āstīkaparva — council of the gods for the churning of the ocean (1–13)
+| Range | Status | File |
+|---|---|---|
+| 1.17.1–13 | ⏳ | astika_1_17_1-13.md |
+
+## Adhyay 18 Āstīkaparva — Samudramanthana: the churning, amṛta & Mohinī (1–60)
+| Range | Status | File |
+|---|---|---|
+| 1.18.1–20 | ⏳ | astika_1_18_1-20.md |
+| 1.18.21–40 | ⏳ | astika_1_18_21-40.md |
+| 1.18.41–60 | ⏳ | astika_1_18_41-60.md |
+
+## Adhyay 19 Āstīkaparva — beheading of Rāhu & the great battle of gods and asuras (1–33)
+| Range | Status | File |
+|---|---|---|
+| 1.19.1–20 | ⏳ | astika_1_19_1-20.md |
+| 1.19.21–33 | ⏳ | astika_1_19_21-33.md |
+
+## Adhyay 20 Āstīkaparva — the wager of Kadrū & Vinatā; Kadrū's curse on the serpents (1–19)
+| Range | Status | File |
+|---|---|---|
+| 1.20.1–19 | ⏳ | astika_1_20_1-19.md |
+
