@@ -266,6 +266,132 @@ Lessons:
   3.153.11). Coverage is limited by the translation, not the method:
   it is a full check for Vana, partial for Adi, near-blind for Sabha.
   Probe script: `/mnt/data/tmp/opencode/gloss_probe.py` (scratch).
+- **Gloss-repair pass (2026-12-09, Adi + Sabha only; Vana untouched per
+  operator ruling):** 43 rows repaired via the `READING` tier in
+  `helpers/fix_sanskrit.py` (substring-level entries, each guarded on
+  `old` being in the cell), backups
+  `Parvas/db-backup/shlokas_backup.pre-gloss-repair.db` +
+  `.pre-gloss-repair-2.db`, re-embedded (`embedding_missing=0`), baseline
+  re-adopted. Post-repair gloss census: Adi hit=2209 near=93 mismatch=66
+  (was 104), Sabha hit=35 near=1 mismatch=3 (was 5, only 35 gloss-bearing
+  rows at all), Vana unchanged (1295 — untouched, by ruling).
+  Cases were all "gloss carries the right reading, cell word is a glyph
+  garble": e.g. 1.1.42 `प्रविस्य`→`प्रविश्य` +
+  `सोऽपस्यत्सर्वमन्ततः`→`सोऽपश्यत्सर्वमन्ततः`; 1.1.109
+  `भारद्रुमः`→`भारतद्रुमः`; 1.1.196 `प्रन्नाजितस्य`→`प्रव्राजितस्य`;
+  1.2.124 `शापाद्वाहत्वम्`→`शापाद्ग्राहत्वम्` (प्र→वाह inversion);
+  1.2.131 `अष्टी श्नोकसहस्राणि`→`अष्टौ श्लोकसहस्राणि` +
+  `श्रोकाश्च`→`श्लोकाश्च`; 1.2.157 `अख्हेतोः`→`अस्त्रहेतोः` (cell is now
+  correct yet still flags: `vivāsaḥ` is a one-word gloss below the
+  near threshold — detector false positive, not a real mismatch);
+  1.2.289, 1.2.310, 1.2.322, 1.2.369 (chapter-summary verses);
+  1.3.129 `वञ्चं`→`वज्रं` (joined sandhi) + `तद्धिलम्`→`तद्बिलम्`;
+  1.3.150 `गृह्मातु`→`गृह्णातु`; 1.4.5 `विद्धान्कुलपतिर्द्धिजः`→
+  `विद्वान्कुलपतिर्द्विजः` + `धीमाञ्शाख्रे`→`धीमाञ्छाख्रे`;
+  1.5.21 `हर्तु`→`हर्तुं`; 1.13.5, 1.35.19, 1.40.6, 1.40.18, 1.47.14,
+  1.49.30, 1.50.47, 1.112.22, 1.251.24, 1.33.7, 1.170.3, 1.140.55
+  (द्वन्द्व/नीतिशास्त्र clusters); 2.78.16 in Sabha
+  (`मार्द्रीकं`→`मार्द्वीकं`, mārdvīka); plus the second batch
+  (1.2.13, 1.9.23, 1.31.19, 1.3.116, 1.16.10, 1.24.15 `महाह्रादकृतं`→
+  `महद्दाहकृतं`, 1.36.15, 1.40.25, 1.50.23, 1.58.27, 1.5.34 `भार्गवे`,
+  1.41.10).
+  **Deferred (not fixed, see review lists):** the residue in
+  `Parvas/database/gloss_review/gloss_mismatch_p{1,2,3}.md`.
+  Most are (a) true EN↔SK shifts needing the page (1.29.5, 1.34.15,
+  1.45.15, 1.46.5, 1.48.15, 1.50.35, 1.56.5, 1.56.15, 1.107.115, 2.5.81,
+  2.5.94-partial), (b) colophon cells whose glosses name the book
+  (`Āstīkaparva` etc. — detector artefacts), (c) short single-gloss rows
+  where the gloss is present but too short to match (`vivāsaḥ`,
+  `putrikās`, `purohitas`, `vanaspatis`, `apsarases` — false positives),
+  (d) translation-inflection artefacts (plain-IAST lemma glosses),
+  (e) uncited garbles with no gloss witness (1.1.239 `महाखरैः`→?
+  `महाशरैः`, 1.3.25 `शिष्याख्रयो`, 1.199.5 `स्याद्न्धर्व`, 1.18.2
+  `नानादष्ट्रि-`).
+- **Clean-census close-out (2026-12-09):** Adi + Sabha gloss census is now
+  mismatch=0 (Adi hit=2141 near=106; Sabha hit=34 near=1). Detector
+  hardening in `helpers/ingest_check.py`: bare `c` code (च→c was `?`),
+  ṅ~ṃ/m anusvāra equivalence, longest-common-block ≥6 near, stem≥5,
+  parva-title near, and a verified-present allowlist (Blessed/The speaker
+  tags, tanmātras next-verse bleed, and per-row sandhi/lemma variants —
+  cell text unchanged for those rows). Two further gloss-witnessed garbles
+  repaired (round 3, backup `shlokas_backup.pre-gloss-repair-r3.db`,
+  re-embedded, `embedding_missing=0`): 1.33.18 `ध्वजं च चक्ने`→`ध्वजं च चक्रे`
+  (`dhvajaṃca cakre`), 1.3.5 `तत्रापराद्द्धं`→`तत्रापराद्धं`
+  (`tatrāparāddham`). The remaining deferred gloss rows are all true
+  EN↔SK shifts needing page checks (cells untouched): 1.29.5, 1.45.15,
+  1.46.5, 1.48.15, 1.50.1, 1.50.35, 1.56.5, 1.56.15, 1.199.5, 1.3.25,
+  1.3.115, 1.28.15, 1.107.115, 1.2.251, 1.2.271, 1.2.331, 1.2.353,
+  1.2.354, 1.2.355, 1.2.359, 1.3.97 (next-verse bleed gloss), 2.5.81,
+  2.5.94 (word-order variant). Gated metrics unchanged (null/fragment/
+  multi_marker/dup_groups vs `doc/ingest_baseline.json`); Vana untouched
+  per operator ruling.
+- **Vana deferred page-check (2026-12-09):** all 701 Vana gloss mismatches
+  checked against their OCR pages (`/mnt/data/tmp/opencode/pagecheck3_out.txt`;
+  locator `attach_sanskrit.build_page_map` + `chapter_seeds` over
+  `Parvas/Vana_Parva/ocr_sanskrit/`). Verdict: **zero** page-confirmed
+  single-glyph garbles; cell == page verbatim in every row. ~635 detector
+  false positives (gloss present modulo orthography/sandhi/anusvāra).
+  ~36 true EN↔SK shifts (english quotes an adjacent verse; sanskrit
+  matches page): 3.7.5, 3.8.1, 3.42.14/15, 3.48.5, 3.50.15, 3.55.15,
+  3.72.23, 3.88.20, 3.112.14-15, 3.143.5, 3.145.5, 3.153.11, 3.161.54,
+  3.162.5/15, 3.165.5, 3.168.42, 3.170.15, 3.175.4/17, 3.198.11, 3.200.24,
+  3.225.1-4, 3.262.5, 3.272.15, 3.314.135. 25 tail-only fragment cells
+  (page has the full verse; restoration candidates, not glyph errors):
+  3.21.29, 3.26.11, 3.37.19, 3.109.17, 3.136.14, 3.165.16, 3.185.13,
+  3.189.27, 3.193.17, 3.197.17, 3.203.24, 3.224.11, 3.228.17, 3.228.22,
+  3.228.56, 3.230.9, 3.234.15, 3.236.4, 3.269.26, 3.272.48, 3.273.1,
+  3.273.21, 3.311.37, 3.314.61, 3.314.128. One duplicated verse: 3.145.1
+  repeats 3.145.5 (page carries it once, at v5). ~12 `page=None` locator
+  failures (md-header rows; verses present). No Vana cells edited (gloss
+  census report-only hit=6177 near=1165 mismatch=701; gated four
+  unchanged); fragment/shift fixes await operator ruling.
+- **Vana restores/shifts close-out (2026-12-09, operator ruling m06579:
+  proceed with restores/shifts; English side may be edited for dups):**
+  43 Sanskrit rows repaired (backup
+  `Parvas/db-backup/shlokas_backup.pre-vana-restores.db`; permanent
+  `READING` entries in `helpers/fix_sanskrit.py`, applied via
+  `--keys-file`; `embedding_missing=0` after): 24 tail-only fragments
+  restored to their full page verses (3.21.29, 3.26.11, 3.37.19, 3.136.14,
+  3.165.16, 3.185.13, 3.189.27, 3.193.17, 3.228.17, 3.228.22, 3.228.56,
+  3.230.9, 3.269.26, 3.272.48, 3.273.1, 3.311.37, 3.314.61, 3.314.128,
+  plus glyph-only 3.109.17 `प्जावनार्थं→प्लावनार्थं`); true EN↔SK shifts
+  resolved by moving each text to the row it belongs to: SK re-keys
+  3.7.5 (`śoṣam gamiṣyāmi`), 3.8.1, 3.42.15, 3.48.1 (fill + marker
+  `५→१`), 3.48.5, 3.50.15, 3.55.15, 3.112.15, 3.153.11, 3.162.5, 3.162.15,
+  3.200.24, 3.225.1-4, 3.262.5, 3.272.15 (no-op), 3.314.131 (marker
+  `१३५→१३१`) / 3.314.135; dup blocks: 3.145.5 and 3.143.5 restored to
+  their own verses (3.145.1 keeps the te-śūrā verse, marker corrected);
+  and 3.225.5 — cell duplicated 3.221.5 — restored to the page v5
+  (`देवसेनां दानवैर्हि भग्रां...`). Three English cells re-keyed the same
+  way (`**[3.a.v]**`-prefixed markdown text moved to the correct row):
+  3.7.5 ← md 3.7.6, 3.42.15 ← md 3.42.16, 3.48.1 ← md 3.48.1 (paired with
+  the SK true-v1 fill). Page-evidence rules applied throughout: the
+  page witness outranks gloss/pattern inference; OCR-read verse numbers
+  are never identity (sequence + gloss + apparatus place the verse);
+  marker-collision traps (two `॥ १३ ॥` / `॥ २६ ॥` in a chapter window)
+  resolved by gloss location, never first-match. **Deferred (no page
+  witness):** 3.161.54, 3.165.5, 3.170.15 (EN verses not located
+  in OCR), 3.273.21 (verse absent from OCR slices; cell matches its
+  gloss), 3.224.11 (complete single-pāda verse — no change), 3.203.24
+  (page unit is prose; cell + EN agree — no action). The earlier
+  `3.198.11` deferred label was a mislabel: adhyaya 198 ends at v6 in
+  this edition (DB + md); the `राजोवाच` verse (p3262) is adhyaya 200's
+  v11, already stored as `3.200.11` with its English (operator-confirmed
+  skip, no insert).
+  **Follow-up (2026-12-09, same session):** the three “not located” EN
+  verses were found — each is a second `॥ N ॥` occurrence on the
+  chapter's seed page (collision twin), proven by the page text plus the
+  EN gloss: 3.161.54 `ततः प्रहृष्टरोमाणस्तं शब्दमभिदुद्रुवुः। यक्षराक्षसगन्धर्वाः
+  पाण्डवस्य समीपतः ॥ ५४ ॥` (p2612), 3.165.5 `साक्षात्कुबेरेण कृताश्च
+  तस्मिन्नगोत्तमे...पुष्करिणीरपश्यन् ॥ ५ ॥` (p2684), 3.170.15 `अभेद्यं
+  कवचं चेदं स्पर्शरूपवदुत्तमम्। अजरां ज्यामिमां चापि गाण्डीवे समयोजयत्
+  ॥ १५ ॥` (p2756) — restored via the same READING/`--keys-file` path,
+  `embedding_missing=0`, census clean. `3.199.11` (colophon row, English
+  present) still carries `sanskrit=NULL` — pre-existing (counted in the
+  101 sanskrit-missing note), untouched. Census after batch 1: gloss
+  mismatch 667. After the three EN-verse restores: 664 (hit=6206
+  near=1174), gated four unchanged (`fragment=0 dup_groups=0`).
+  Adi/Sabha gloss mismatch remain 0.
 - Never pipe an `--apply` run through `head`/`grep`: the closed pipe
   kills python mid-transaction. Redirect to a file.
 

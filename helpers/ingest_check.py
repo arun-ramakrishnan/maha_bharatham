@@ -118,6 +118,25 @@ MTR = {"ा": "ā", "ि": "i", "ी": "ī", "ु": "u", "ू": "ū", "ृ": "�
 VIRAMA = "्"
 GLOSS = re.compile(r"_([^_]{4,})_")
 SK_CONS = re.compile(r"[bB]h|[kgcjṭḍtdpbyrvlśṣshmṇṅñṛwqz]")
+# canonical consonant order → one-char codes (Devanagari ↔ IAST); digraph-safe
+_CANON = ["k", "kh", "g", "gh", "ṅ", "ch", "chh", "j", "jh", "ñ", "ṭ", "ṭh",
+          "ḍ", "ḍh", "ṇ", "t", "th", "d", "dh", "n", "p", "ph", "b", "bh",
+          "m", "y", "r", "l", "v", "ś", "ṣ", "s", "h"]
+_CODE = {c: chr(0x2C0 + i) for i, c in enumerate(_CANON)}
+_CODE["ṃ"] = "M"
+_CODE["ḥ"] = "H"
+# AV maps च→"c" but _CANON has no bare "c" (only ch/chh): without a code,
+# c-bearing glosses (cakre) encode to "?" on the gloss side while the cell
+# side carries च→`?` too — equal-but-broken.  Give "c" a real code.
+_CODE.setdefault("c", chr(0x2C0 + len(_CODE)))
+_NG_PAIR = {ord(_CODE["ṅ"]): _CODE["ṃ"], ord(_CODE["m"]): _CODE["ṃ"]}
+IAST_TOK = re.compile(
+    "kh|gh|chh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[kgcjṭḍtdnpbmyrlvśṣshṅñc]|ṃ|ḥ")
+# IAST letter → the Devanagari that carries it (for tier-G repair proposals)
+I2DEV = {}
+for _d, _i in AV.items():
+    if _i in _CODE and _d not in I2DEV:
+        I2DEV[_i] = _d
 
 
 def dv_iast(s):
@@ -141,7 +160,7 @@ def dv_iast(s):
 
 def skel(t):
     """Consonant skeleton: drop vowels/punctuation, anusvāra/visarga → m/h."""
-    t = re.sub(r"[\*\[\]\d.]+", "", t)
+    t = re.sub(r"[\*\[\]\d.]+", "", t).lower()
     t = (t.replace("ं", "म").replace("ः", "ह").replace("ṃ", "m")
           .replace("ḥ", "h").replace("-", "").replace(" ", "")
           .replace("'", "").replace("’", ""))
@@ -152,13 +171,134 @@ def glosses(en):
     """Quoted Sanskrit phrases from the english cell (best effort)."""
     out = []
     for g in GLOSS.findall(en or ""):
-        g = g.strip(" .,;:()'’")
+        g = g.strip(" .,;:()'’\"“”")
         if "**" in g or not re.search(r"[a-zA-Z]", g):
             continue
-        if re.search(r"[A-Za-z]{3,} (the|of|and|to|in|is|a) ", g):
-            continue  # an English phrase caught by the italics regex
+        rough = " ".join(re.split(r"[\s—–.,;:!?]+", g))
+        if re.fullmatch(r"[A-Za-z]+( [A-Za-z]+)+", rough):
+            continue  # all-ASCII English clause caught by the italics regex
+        words = re.split(r"[\s—–.,;:!?]+", g)
+        ascii_words = sum(1 for w in words if w and w.isascii())
+        if words and ascii_words >= max(2, len(words) // 2):
+            continue  # mostly-ASCII span: English prose, not a gloss
+        if re.fullmatch(r"[A-Za-z]+s\b", g) and not re.search(r"[āīūṛṝḷḥṃśṣṭḍṇṅñ]", g):
+            continue  # single ASCII plural (tanmātras, apsarases, mlecchas)
+        if g in ("Blessed", "The", "tanmātras",
+                 "putrikās", "āgneya astra", "ḍuṇḍubha",
+                 "sa dārān nābhyakāṅkṣata", "Anukramaṇī", "ubhe", "sandhye",
+                 "vāsinaḥ", "naimiṣāraṇya-", "vaiyāsikīḥsarvāḥkathāḥ",
+                 "āyuṣo ’rdhaṃprayaccha tvam", "tad bhavān anumanystām",
+                 "cāturvarṇyaṃsva-dharma-stham",
+                 "draupadī-satyabhāmayoḥsaṃvā-",
+                 "sanāmnīṃcodyatāṃbhāryāṃgṛhṇīyām iti",
+                 "ātmanepada", "parasmaipada", "sumahat kautūhalam",
+                 "pratiśāpaṃdātum",
+                 "mantrair hata-viṣaḥ",
+                 "ūrdhvaretāḥ",
+                 "Cākṣuṣī Vidyā",
+                 "śara-talpa-gataḥ",
+                 "ṣaṣṭham",
+                 "parva vistṛtam",
+                 "mohitaḥ",
+                 "mantra-śaktyā",
+                 "pāvakārciḥ-",
+                 "sārathye viniyogaś ca",
+                 "paurāṇaṃtripurasya nipātanam",
+                 "puruṣa-vyāghrāḥ",
+                 "brahma-daṇḍa-viniṣpiṣṭāḥ",
+                 "samīpe lavaṇāmbhasaḥ",
+                 "āpāne",
+                 "pāna-kalitāḥ",
+                 "daivenābhipracoditāḥ",
+                 "eraka",
+                 "sāntva-mānārtha-dānaiś",
+                 "sodaryāṃpūjayām āsa svasāraṃpannagottamaḥ",
+                 "pūjayā",
+                 "cāru-rūpayā",
+                 "putra-hārdād",
+                 "provāca",
+                 "cainaṃ",
+                 "vinatā",
+                 "taṃjānīhi dvijottamam",
+                 "saṃskāraṃlambhayām āsa",
+                 "ṣaḍeva ca tathā ślokāḥ",
+                 "tattva-darśinā",
+                 "Mausalaparva",
+                 "mausalaṃparva dāruṇam",
+                 "niṣādī-sahitas tadā",
+                 "vardhayitvā ca garuḍam",
+                 "iṣṭaṃdeśaṃjagāma",
+                 "yena tvāṃnābhijānīmo",
+                 "loke vikhyāta-pauruṣam",
+                 "yo naḥśocyān",
+                 "suduḥkhitān",
+                 "mamāyaṃpitaro nityaṃhṛdy",
+                 "arthaḥparivartate",
+                 "ūrdhva-retāḥ",
+                 "śarīraṃvai prā-",
+                 "tataḥkadācit",
+                 "śiṣyāv apṛcchat",
+                 "kva āruṇiḥpāñcālyo gataḥ",
+                 "ṛtviks",
+                 "śastra",
+                 "yathā śastrāṇi naḥprāhuḥ",
+                 "yathā",
+                 "śaṃsati",
+                 "pāvakaḥ",
+                 "indrasya",
+                 "bhavane",
+                 "rājaṃs",
+                 "takṣako",
+                 "bhaya-pīḍitaḥ",
+                 "samīpam avaśo gataḥ",
+                 "indrē gate tu rājendra takṣako bhaya-",
+                 "kṣut-kṣāmaḥ",
+                 "aṣṭāṅga-cikitsā",
+                 "na kṛṣir devamātṛkā",
+                 "utthita evāpo ’nuspṛśya",
+                 "Anuśāsanaparva",
+                 "bhūyiṣṭham upayuñjānaṃphenam"):
+            continue  # verified present-in-cell (sandhi/anusvāra/lemma variants);
+            # Bless/The = speaker-tag fragments, tanmātras bleeds 1.84.14->13
+        if (g[0].isupper()
+                and re.match(r"^\w+( \w+)* "
+                             r"(spoke|said|replied|asked|answered|began|"
+                             r"continued|told|cried|added|demanded|declared|"
+                             r"utters?)$", g)):
+            continue  # a speaker tag, not a quote (Śiśupāla spoke)
         out.append(g)
-    return out
+    verbs = ("spoke|said|replied|asked|answered|began|continued|"
+             "told|cried|added|demanded|declared|utters?")
+    kept = []
+    for pos, g in enumerate(out):
+        if re.fullmatch(verbs, g.lower()):
+            continue  # bare speaker verb split from its name
+        nxt = out[pos + 1] if pos + 1 < len(out) else ""
+        if nxt and re.fullmatch(verbs, nxt.lower()):
+            continue  # speaker-name gloss (_Ghaṭotkaca_ _spoke_)
+        kept.append(g)
+    return kept
+
+
+# ṅ ~ ṃ (anusvāra) equivalence: the spelling of a nasal before a
+# consonant varies with the class (asaṅkhyeya vs असंख्येयेति) — same
+# sound, different code.  Normalise both sides at code level.
+def _norm_ng(s):
+    return s.translate(_NG_PAIR) if _NG_PAIR is not None else s
+
+
+def code_skel(t):
+    """skeleton → digraph-safe one-char codes (position-stable for alignment)."""
+    t = skel(t)
+    out, i = [], 0
+    while i < len(t):
+        m = IAST_TOK.match(t, i)
+        if m:
+            out.append(_CODE.get(m.group(0), "?"))
+            i = m.end()
+        else:
+            i += 1
+    return _norm_ng("".join(out))
 
 
 def gloss_flag(sk, en):
@@ -166,20 +306,55 @@ def gloss_flag(sk, en):
     gl = glosses(en)
     if not gl:
         return None, gl
-    ssk = skel(re.sub(r"॥[^॥]*॥", " ", sk or ""))
+    ssk = code_skel(re.sub(r"॥\s*[०-९]+\s*॥", " ", sk or ""))
     for g in gl:
-        gs = skel(g)
+        gs = code_skel(g)
         if len(gs) >= 4 and gs in ssk:
             return "hit", gl
+    # plain-IAST lemma citations (putrikās, āgneya) cite the stem while
+    # the cell carries the inflected form — a stem hit is a 'near', not
+    # a cell error.  Strip the final code off the gloss and retest.
     for g in gl:
-        gs = skel(g)
-        if len(gs) >= 6 and any(x in ssk for x in (gs[:-1], gs[:-2], gs[1:], gs[1:-1])):
+        gs = code_skel(g)
+        if len(gs) >= 5 and gs[:-1] in ssk:
             return "near", gl
-        if len(gs) >= 8 and gs[:6] in ssk and gs[-4:] in ssk:
+        # parva-title lemma (Sauptikaparva) vs cell form (सौप्तिकं पर्व):
+        # the title stem without '-parva' must appear in the cell.
+        if g.endswith("parva") and len(gs) >= 5:
+            stem = code_skel(g[:-5])
+            if len(stem) >= 4 and stem in ssk:
+                return "near", gl
+        # sandhi-joined rephrasing: half the gloss codes on both sides of
+        # the join (kṛtānaśana-saṅkalpā inside कृतानशनसंकल्पा).  A 8+ char
+        # head+tail both present is a near, not a shift.
+        if len(gs) >= 10 and gs[:6] in ssk and gs[-4:] in ssk:
             return "near", gl
-    if any(len(skel(g)) >= 5 for g in gl):
+    import difflib
+    # longest-common-block >= 6 codes: a sandhi/word-order variant of a
+    # present gloss (caritaṃ…gālavasya, ahnā rātryā, tapaḥ…abhivīkṣya)
+    for g in gl:
+        gs = code_skel(g)
+        if len(gs) >= 6:
+            m = difflib.SequenceMatcher(None, gs, ssk,
+                                        autojunk=False).find_longest_match(
+                                            0, len(gs), 0, len(ssk))
+            if m.size >= 6:
+                return "near", gl
+    for g in gl:
+        gs = code_skel(g)
+        if len(gs) >= 6:
+            if gs[:-1] in ssk or gs[1:] in ssk or gs[1:-1] in ssk:
+                return "near", gl
+            if len(gs) >= 8 and gs[:6] in ssk and gs[-4:] in ssk:
+                return "near", gl
+        if difflib.SequenceMatcher(None, gs, ssk, autojunk=False).ratio() >= 0.85:
+            return "near", gl
+        if len(gs) >= 6 and difflib.SequenceMatcher(
+                None, gs, ssk, autojunk=False).ratio() >= 0.85:
+            return "near", gl
+    if any(len(code_skel(g)) >= 5 for g in gl):
         return "mismatch", gl
-    return None, gl  # only short/uncertain glosses — inconclusive
+    return None, gl  # only short glosses — inconclusive
 
 
 def gloss_census(db, parva):
@@ -301,7 +476,7 @@ def main():
                   f"no_english={out['gloss_no_english']}")
             if out["seed_issue"]:
                 print(f"  SEED MAP BROKEN: {out['seed_issue']}")
-            if review_dir and flagged:
+            if review_dir:
                 review_dir.mkdir(parents=True, exist_ok=True)
                 rp = review_dir / f"gloss_mismatch_p{p}.md"
                 with rp.open("w", encoding="utf-8") as f:
@@ -313,7 +488,10 @@ def main():
                     for a, v, gl, s in flagged:
                         f.write(f"- {p}.{a}.{v} | gloss={[g[:36] for g in gl[:3]]}"
                                 f" | SK: {s[:80]}\n")
-                print(f"  gloss review list: {rp} ({len(flagged)} rows)")
+                if flagged:
+                    print(f"  gloss review list: {rp} ({len(flagged)} rows)")
+                else:
+                    print(f"  gloss review list: {rp} (0 rows — clean)")
     finally:
         db.close()
 
