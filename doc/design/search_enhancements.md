@@ -243,3 +243,162 @@ dir, (2) `--check` → `--apply` → one serial embed pass. No serving-code
 changes. Sabhā's raw now exists (`Parvas/Sabha_Parva/sabha_parva_pdftotext.txt`,
 2,689 rows, applied 2026-12-08).
 Procedure: `doc/procedures/apparatus_index.md`.
+
+## 7. Apparatus quality pass — eval harness, score space, serving fixes (2026-12-08/09)
+
+The P4.2 apparatus leg shipped on plumbing evidence (two-query smoke).
+This pass puts a measurement under it and fixes what the measurement
+exposes. Procedure detail lives in `doc/procedures/apparatus_index.md`;
+this section records the design findings and decisions.
+
+**Eval harness.** `Parvas/Adi_Parva/eval_golden.py --apparatus` scores
+`Parvas/katha.duckdb` → `apparatus` on `embedding_granite` (384-d,
+:8733), reusing the verse eval's top-10/MRR code with `--rrf` /
+`--lex` / `--window` / `--aliases` semantics intact. Golden set:
+`Parvas/katha_golden.json`, 41 hand-verified anchors
+(`[parva, kind, adhyaya, verse_lo]`; 26 initial + 15 added mid-pass).
+Queries are deliberately name-free paraphrases — a hard regime, since
+real queries carry the proper nouns the lexical leg latches onto. Two
+metrics because rows overlap (a chapter row, its spread rows and its
+commentary rows describe the same passage): **strict** (exact row in
+top-10) and **adhyaya±1** (`--window 1`, any row of the same passage
+counts). 41 anchors detect a big win; they do not license weight
+tuning — if tuning starts, the set must grow to ~60–80 and split
+tune/holdout first.
+
+**Was granite a downgrade from bge? No evidence of it.** Like-for-like
+A/B on the only surviving bge sample — Adi subset, 6 anchors, 6,785
+rows (the pre-drop backup `Parvas/db-backup/katha_backup.pre-bge-drop.db`
+is the sole holder of bge apparatus vectors): strict 0/6 for both
+models; adhyaya±1 MRR granite 0.667 (hit@1 3/6, hit@3 5/6) vs bge
+0.565 (hit@1 2/6, hit@3 4/6). Chapter rows never win outright under
+either model — concrete spread rows beat abstract chapter rows on
+paraphrase queries. Small sample, stated plainly; no full-corpus bge
+baseline exists or can be reconstructed without a re-embed.
+
+**41-query results (live store, verified identical to backup):**
+
+| config | strict MRR@10 | adhyaya±1 MRR@10 |
+|---|---|---|
+| plain cosine | 0.038 (4/41) | 0.293 (24/41, dedup) |
+| + RRF fusion (lexical ×2.0) | 0.150 (8/41) | 0.416 (27/41) |
+| whitened cosine alone (offline) | 0.099 (8/41) | 0.344 (25/41) |
+
+On the original 26 anchors the same pattern: plain 0.051 / 0.340 →
+RRF 0.199 / 0.465. **Lexical fusion is the dominant lever**, not the
+embedding model and not dedup alone (dedup: 0.289 → 0.293 — flat on a
+top-hit metric, but it buys top-3 breadth the metric cannot see).
+Mean-centering alone *hurt* ±1 (0.289 → 0.240); full PCA whitening
+helped (strict hits 4 → 8). A chapter-row boost (+0.01…0.05) did
+nothing — a row hundreds of places back is not lifted by a tie-break.
+The verse leg, untouched by all of this, re-baselined at Adi golden
+MRR@10 0.578 (23/30).
+
+**Diagnosis: score-space compression.** Apparatus rows sit in a tight
+cosine band (~0.83–0.87) — anisotropy from mean-pooling long prose —
+so rank is decided by noise. The findata-graph corpus names the same
+disease twice: "the space is anisotropic, so no threshold works"
+(`doc/local/engineering/emeans_algorithm.md:373`, findata repo) and
+"short generic texts sit near the centroid"
+(`helpers/maintenance/rebuild_git_search.py:114`) — the second is
+exactly why chapter rows lose. Two findata candidates were checked and
+closed: granite is **symmetric with no instruction prefixes**
+(`doc/local/evaluations/emb_gemma_assessment.md:5`;
+`helpers/core/local_embedder.py:86-88`) — the prefix lever (worth
+MRR 1.000 → 0.880 on gemma when omitted) does not exist here; and an
+e-means/cluster search leg was measured in findata §8 and loses to
+plain cosine (covers 64.2% of corpus; its unique hits are the
+worse-matched part) — verdict there was "no leg", and it stands.
+
+**Landed serving fixes (2026-12-09, no re-embed):**
+- **Dedup by (parva, adhyaya)** in `helpers/master_query.py`
+  (`search_apparatus`) and `helpers/sana_query.py` (`_apparatus_note`):
+  top-3 shows three different passages, not three views of one.
+- **Alias variants on the apparatus query vector** in
+  `master_query.py`: granite embeddings of every `name_aliases`
+  variant, max-over-variants scoring like the verse leg. (The
+  `sana_query` context block still embeds the raw query only.)
+- Eval gained `--dedup` to score the serving configuration honestly.
+
+**Open decisions, in order:**
+1. **Land whitening?** Offline it is the best pure-cosine config
+   (0.344 vs 0.289 ±1). Landing means storing the corpus centroid +
+   PCA rotation and transforming query vectors at serving time (or
+   transforming stored vectors) — a small schema/serving change, and
+   it should be fused with the lexical leg, whose interaction with
+   whitening is unmeasured. Needs an explicit go-ahead; the transform
+   must be recomputed on every apparatus re-embed.
+2. **Kind gate**: retrieve chapter rows on title text alone, since
+   their short abstract prose collapses to the centroid.
+3. **Cross-encoder rerank** of top-30 candidates — the standard fix
+   once a bi-encoder plateaus, but it costs a new local model and
+   ~100–300 ms/query; last resort, not first.
+
+**State at close (2026-12-09):** katha story store rebuilt (1,226
+sections / 58 files, `--check` clean); apparatus 16,374 rows, granite
+NULL = 0; live-store eval reproduces the backup numbers exactly.
+
+## 8. Implementation pass (2026-12-09): lexical fusion landed, whitening measured and rejected for serving
+
+Operator go-ahead: "implement the search improvs" (m02385). The pass
+landed the fusion + lexical fixes, built the whitening infrastructure,
+and measured both decisions below. Cross-encoder rerank remains
+unbuilt (no local reranker model on the box; still last resort).
+
+**Landed in `helpers/master_query.py` apparatus leg** (was cosine-only):
+cosine (max over alias-variant granite vectors, stacked numpy) fused
+via RRF (k=60, lexical weight 2.0 = `--wlex` serving default) with a
+lexical leg over title+text. Two lexical fixes were forced by the
+first smoke, which ranked Sabha 91/92 at 4–5 behind Adi junk:
+**folding** (NFD-strip via regex sub, `_fold_fast`, ~0.4 s corpus-wide;
+ascii `draupadi` now matches `draupadī`) and **idf weighting**
+(`log((N+1)/(df+1))+1` per term; stopwords no longer tie every row).
+Dedup by (parva, adhyaya) kept; the displayed tag is taken from the
+chapter row of the passage when one exists (title beats "Spread 10"),
+snippet text stays the best-matching row's own. Exact (`--exact`) path
+unchanged apart from the same dedup/parva-name fixes.
+
+**Measured (41 anchors, live store, `eval_golden.py --apparatus`):**
+
+| config | strict MRR@10 | adhyaya±1 MRR@10 |
+|---|---|---|
+| cosine + dedup | 0.038 | 0.293 |
+| lexical (folded+idf) alone + dedup | 0.220 | 0.462 |
+| **RRF fusion + dedup (serving)** | **0.167** | **0.565** (37/41; hit@1 18/41, hit@3 27/41) |
+| RRF + prefer-chapter representative | 0.339 | 0.565 (identical ±1) |
+
+Prefer-chapter swaps only the representative row at the same rank, so
+±1 is identical by construction and the strict gain is an
+anchor-distribution artifact (31/41 anchors are chapter rows) bought
+by showing the chapter intro instead of the passage-specific row that
+matched. NOT adopted: serving keeps the best-matching row's text with
+the chapter row's title as tag — same passage retrieval, more
+informative snippet.
+
+**Whitening: built, measured, rejected for serving.**
+`helpers/whiten_apparatus.py --apply` fitted PCA whitening (383/384
+dims kept, eigen floor 1e-6·max) into `embedding_white FLOAT[383]` +
+`Parvas/apparatus_whitening.npz` (backup first:
+`Parvas/db-backup/katha_backup.pre-whiten.db`); stored-white eval
+reproduces the on-the-fly numbers exactly (0.091 / 0.344).
+`apparatus_fresh.py` carries `embedding_white` by natural key on
+per-parva replace (verified on a scratch DB copy: 2,689/2,689 Sabha
+rows carried, other parvas untouched). But whitening **loses where it
+matters**: under RRF fusion 0.393 vs 0.416 (old lexical), and on a
+12-query named A/B (the real query distribution) MRR@10 0.421 vs raw
+0.546 — "Draupadi disrobing", "Yaksha questions", "Astika stops the
+snake sacrifice" passages vanish entirely, and the sana context block
+returns unrelated commentary for "Uttanka earrings". It only lifts
+name-free paraphrase in cosine-only mode (0.289 → 0.344), a regime
+serving no longer uses. Decision: **no serving leg reads the white
+column** (`master_query` fused leg and `sana_query` cosine context
+both stay raw granite); the column/npz/script remain as experiment
+infrastructure. Revisit only if a cosine-only paraphrase surface
+appears.
+
+**Verified:** Draupadi smoke now tops with Sabha 89 chapter tag +
+matched spread text (was Adi junk under v1 lexical); sana context for
+"Uttanka earrings" back to correct spread 3.105; exact path smoke OK;
+all touched modules compile; total master apparatus query ~2.6 s
+(fold + lexical scan over 16,374 rows is the cost — accepted).
+

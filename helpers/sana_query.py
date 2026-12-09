@@ -208,6 +208,14 @@ def _apparatus_note(vec, k=3):
     their bge-m3 vectors. Displayed as narrative context under the verse
     hits — never fused into verse ranks (different key space). Skips with
     a note when the store is locked (writer held by an embed/rebuild).
+
+    Scoring is cosine-only on RAW granite: whitened vectors
+    (helpers/whiten_apparatus.py) lift name-free paraphrase queries
+    (adhyaya±1 MRR 0.289 -> 0.344) but DEgrade named queries (12-query
+    A/B: MRR@10 0.546 raw vs 0.421 whitened; "Uttanka earrings" top hit
+    becomes unrelated commentary). Real queries carry names, so this
+    leg stays raw — see design §7. The white column/npz remain for
+    experiments, not serving.
     """
     adb = parva_io.PARVAS / "katha.duckdb"
     if not adb.exists():
@@ -230,15 +238,25 @@ def _apparatus_note(vec, k=3):
         ).fetchall()
         if not rows:
             return
-        qn = vec / max(float(np.linalg.norm(vec)), 1e-9)
-        scored = []
-        for r in rows:
-            e = np.asarray(r[8], dtype="float32")
-            en = float(e / max(float(np.linalg.norm(e)), 1e-9) @ qn)
-            scored.append((en, r))
+        qn = (np.asarray(vec, dtype="float32")
+              / max(float(np.linalg.norm(vec)), 1e-9))
+        V = np.vstack([np.asarray(r[8], dtype="float32") for r in rows])
+        Vn = V / np.maximum(np.linalg.norm(V, axis=1, keepdims=True), 1e-9)
+        sims = Vn @ qn
+        scored = [(float(sims[i]), r) for i, r in enumerate(rows)]
         scored.sort(key=lambda t: -t[0])
+        seen = set()
+        kept = []
+        for sim, r in scored:
+            key = (r[0], r[2])  # (parva, adhyaya): one view per passage
+            if key in seen:
+                continue
+            seen.add(key)
+            kept.append((sim, r))
+            if len(kept) >= k:
+                break
         print("— apparatus context —")
-        for sim, (p, kind, adh, vlo, vhi, upa, title, text, _e) in scored[:k]:
+        for sim, (p, kind, adh, vlo, vhi, upa, title, text, _e) in kept:
             rng = f"{adh}.{vlo}" + (f"–{vhi}" if vhi and vhi != vlo else "")
             head = " ".join((text or "").split())[:180]
             print(f"  [apparatus {p} {kind} {rng}] {title or upa or ''}")

@@ -59,6 +59,10 @@ REQUEST_TIMEOUT = 120
 CHECKPOINT_EVERY = 10  # batches
 DIM_GRANITE = 384  # granite-embedding-97M-multilingual-r2
 COLUMN_GRANITE = "embedding_granite"
+# Whitened derivative of the granite column (helpers/whiten_apparatus.py);
+# carried by natural key like granite, refilled by whiten_apparatus --apply.
+DIM_WHITE = 383
+COLUMN_WHITE = "embedding_white"
 
 SESSION = requests.Session()
 SESSION.trust_env = False  # localhost servers: never route via env http_proxy
@@ -238,6 +242,11 @@ def ensure_granite_column(con):
         con.execute(
             f"ALTER TABLE apparatus ADD COLUMN {COLUMN_GRANITE} "
             f"FLOAT[{DIM_GRANITE}]")
+    if COLUMN_WHITE not in cols:
+        con.execute(
+            f"ALTER TABLE apparatus ADD COLUMN {COLUMN_WHITE} "
+            f"FLOAT[{DIM_WHITE}]")
+    return cols
 
 
 def apply_rows(rows):
@@ -252,15 +261,21 @@ def apply_rows(rows):
         parva = rows[0]["parva"]
         con.execute("BEGIN TRANSACTION")
         old = {}
+        old_white = {}
         if table_exists(con, "apparatus"):
-            ensure_granite_column(con)
+            cols_before = ensure_granite_column(con)
+            has_white = COLUMN_WHITE in cols_before
             for r in con.execute(
                     "SELECT parva, kind, adhyaya, verse_lo, verse_hi, title,"
-                    " text, embedding_granite FROM apparatus"
+                    " text, embedding_granite, "
+                    + (COLUMN_WHITE if has_white else "NULL") +
+                    " FROM apparatus"
             ).fetchall():
-                old[natural_key({"parva": r[0], "kind": r[1], "adhyaya": r[2],
-                                 "verse_lo": r[3], "verse_hi": r[4],
-                                 "title": r[5]})] = r[7]
+                key = natural_key({"parva": r[0], "kind": r[1], "adhyaya": r[2],
+                                   "verse_lo": r[3], "verse_hi": r[4],
+                                   "title": r[5]})
+                old[key] = r[7]
+                old_white[key] = r[8]
             next_id = con.execute(
                 "SELECT COALESCE(MAX(id) + 1, 0) FROM apparatus").fetchone()[0]
             con.execute("DELETE FROM apparatus WHERE parva = ?", [parva])
@@ -269,20 +284,23 @@ def apply_rows(rows):
                 "CREATE TABLE apparatus (parva INTEGER, kind VARCHAR,"
                 " adhyaya INTEGER, verse_lo INTEGER, verse_hi INTEGER,"
                 " upaparva VARCHAR, title VARCHAR, text VARCHAR,"
-                f" embedding_granite FLOAT[{DIM_GRANITE}], id INTEGER)")
+                f" embedding_granite FLOAT[{DIM_GRANITE}],"
+                f" embedding_white FLOAT[{DIM_WHITE}], id INTEGER)")
             next_id = 0
         carried = 0
         for i, r in enumerate(rows):
             emb_granite = old.get(natural_key(r))
+            emb_white = old_white.get(natural_key(r))
             if emb_granite is not None:
                 carried += 1
             con.execute(
                 "INSERT INTO apparatus (parva, kind, adhyaya, verse_lo,"
                 " verse_hi, upaparva, title, text,"
-                " embedding_granite, id) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                " embedding_granite, embedding_white, id)"
+                " VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                 [r["parva"], r["kind"], r["adhyaya"], r["verse_lo"],
                  r["verse_hi"], r["upaparva"], r["title"], r["text"],
-                 emb_granite, next_id + i])
+                 emb_granite, emb_white, next_id + i])
         con.execute("COMMIT")
         total = con.execute("SELECT COUNT(*) FROM apparatus").fetchone()[0]
         todo_granite = con.execute(

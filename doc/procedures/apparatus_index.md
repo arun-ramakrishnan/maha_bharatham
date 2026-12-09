@@ -82,17 +82,64 @@ There is no `--check` flag — bare invocation IS check mode; only
 ## Serving
 
 `master_query.py` federates it as its own leg (`--legs sana,apparatus,…`,
-default on; `--no-apparatus` to drop). `sana_query.py` shows a top-3
-"apparatus context" block under verse hits (`--no-apparatus` disables).
-The leg skips with a note when katha.duckdb is writer-locked — never
-blocks verse serving.
+default on; `--no-apparatus` to drop). That leg fuses granite cosine
+(max over alias variants) with a folded, idf-weighted lexical leg via
+RRF (k=60, `wlex` default 2.0), dedupes by (parva, adhyaya), and tags
+hits with the passage's chapter-row title. `sana_query.py` shows a
+top-3 "apparatus context" block under verse hits (cosine-only, raw
+granite; `--no-apparatus` disables). The leg skips with a note when
+katha.duckdb is writer-locked — never blocks verse serving.
+
+`embedding_white` (PCA-whitened derivative, `helpers/whiten_apparatus.py`)
+exists in the store + `Parvas/apparatus_whitening.npz` as experiment
+infrastructure only — **no serving leg reads it** (measured worse
+under fusion and on named queries; design §8). Re-running
+`whiten_apparatus.py --apply` after an embed pass is optional and
+only needed to keep the experimental column fresh.
+
+## Eval
+
+`Parvas/Adi_Parva/eval_golden.py --apparatus` scores this leg against
+`Parvas/katha_golden.json` (41 name-free paraphrases; anchors are
+`[parva, kind, adhyaya, verse_lo]`). Cosine-only by default; `--rrf`
+adds the lexical leg at the serving weight (`--wlex 2.0`), `--lex`
+runs lexical alone, `--dedup` mirrors the serving leg's one-row-per-
+(parva, adhyaya) rule.
+
+Two metrics, because rows overlap: **strict** (the exact row in the
+top 10) and **adhyaya±N** (`--window 1`: any chapter / spread /
+commentary row in the same parva within one adhyaya — the same
+passage reached through a different row is not a miss).
+
+Baseline (2026-12-09, granite-384, 41 queries, live store): plain
+cosine + dedup strict MRR@10 0.038 (4/41), adhyaya±1 0.293 (24/41);
+lexical alone (folded+idf) + dedup 0.220 / 0.462; serving config
+`--rrf --dedup` (folded+idf lexical, wlex 2.0) strict 0.167 (10/41),
+adhyaya±1 0.565 (37/41, hit@1 18/41, hit@3 27/41).
+Name-free paraphrase is a deliberately hard regime — the lexical leg
+and real queries carry names. Re-run after any model, pooling, or
+parser change; the golden set is append-only so numbers stay
+comparable. Score-space experiments (mean-centering, PCA whitening
+via `--whiten` / `--column embedding_white`, chapter prior,
+prefer-chapter) and all decisions are recorded in
+`doc/design/search_enhancements.md` §7–8.
+
+A/B on the Adi subset (6 queries; the only parva where the backup still
+holds bge apparatus vectors, 6,785 rows): strict 0/6 for both models
+with adhyaya±1 granite MRR 0.667 (hit@1 3/6, hit@3 5/6) vs bge 0.565
+(hit@1 2/6, hit@3 4/6) — the granite swap did not cost retrieval
+quality on the one like-for-like sample available. Chapter rows are
+never the exact top hit in either model; the right passage surfaces
+through its spread rows, which is why ±N adhyaya is the honest metric.
 
 ## Known gaps
 
-- Sabhā has no `sabha_parva_pdftotext.txt` raw (its verses came from md
-  spreads) — export or md-parse before a Sabhā apparatus pass.
 - Folding is English-only (`fold()` NFD-strip destroys Devanagari
   matras); `sanskrit` stays exact-match in the lexical leg.
+- A pre-granite backup (`Parvas/db-backup/katha_backup.pre-bge-drop.db`)
+  still carries the dropped bge `embedding` column for Adi (6,785 rows)
+  and 598 Vana rows — the only surviving bge apparatus vectors, kept for
+  A/B on the Adi subset.
 
 ## Backup
 

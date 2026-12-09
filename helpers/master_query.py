@@ -29,9 +29,11 @@ Usage:
 Exit codes: 0 ok, 1 missing/stale required leg, 2 usage.
 """
 import argparse
+import math
 import re
 import subprocess
 import sys
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -301,18 +303,54 @@ def search_katha(qv, q, topk, exact):
     return hits
 
 
-def search_apparatus(qv, q, topk, exact, aqv=None):
+PARVA_NAMES = {1: "Adi", 2: "Sabha", 3: "Vana"}
+_COMBINING = re.compile(r"[\u0300-\u036f]+")
+
+
+def _fold_fast(text):
+    """NFD + strip Latin combining marks + lower (C-speed chunks).
+
+    Corpus-wide per query, so it cannot afford name_aliases.fold's
+    per-char generator (~1.2 s); this is ~0.4 s over the apparatus
+    corpus and identical for Latin-script text. Devanagari marks are
+    kept (folding stays English-only, design law P4.1).
+    """
+    return _COMBINING.sub("", unicodedata.normalize("NFD", text)).lower()
+
+
+def search_apparatus(qv, q, topk, exact, aqvs=None, aliases=True, wlex=2.0):
     """Editorial apparatus leg: chapter intros, spread summaries, commentary.
 
     Lives in katha.duckdb's `apparatus` table (see helpers/apparatus_fresh.py)
     — separate leg because its rows are story-unit prose, not verses.
     Semantic scoring uses the GRANITE column only (:8733 query vector);
     all other legs keep their bge-m3 vectors (:8734).
+
+    `aqvs` (alias variants) are scored max-over-variants like the verse leg.
+    The cosine leg is fused with a lexical leg (folded, idf-weighted
+    term overlap over title+text, aliases expanded) via RRF (k=60,
+    lexical weight `wlex`,
+    serving default 2.0) — on the 41-anchor apparatus golden set this
+    fusion is worth adhyaya±1 MRR 0.293 (cosine+dedup) -> 0.565
+    (eval_golden.py --apparatus --rrf --dedup, folded+idf lexical).
+    Whitened vectors lift cosine-only paraphrase retrieval (0.344) but
+    lose under fusion (0.393) and lose badly on named queries (12-query
+    A/B MRR@10 0.421 vs 0.546 raw), so NO serving leg uses them; the
+    white column + helpers/whiten_apparatus.py are experiment-only
+    (design §8). This leg deliberately stays on raw granite.
+
+    Results are deduplicated by (parva, adhyaya): a chapter row, its spread
+    rows and its commentary rows all describe the same passage, so without
+    dedup the top-3 becomes three views of one chapter and loses breadth.
+    The displayed tag is taken from the chapter row of the passage when
+    one exists (a meaningful title beats "Spread 10"); the snippet text
+    stays the best-matching row's own text.
     """
     hits = []
     if not leg_exists(KATHA_DB):
         return [("apparatus", None, f"index missing ({KATHA_DB})", 0.0, "")]
-    if not exact and aqv is None:
+    vecs = [v for v in (aqvs or []) if v is not None] or ([qv] if qv is not None else [])
+    if not exact and not vecs:
         return [("apparatus", None, "granite query vector unavailable (:8733)", 0.0, "")]
     con = _connect(KATHA_DB)
     if con is None:
@@ -334,22 +372,79 @@ def search_apparatus(qv, q, topk, exact, aqv=None):
             rows = con.execute(
                 """SELECT parva, kind, adhyaya, verse_lo, verse_hi, upaparva,
                           title, text, embedding_granite FROM apparatus
-                   WHERE embedding_granite IS NOT NULL"""
+                   WHERE embedding_granite IS NOT NULL
+                   ORDER BY parva, adhyaya, verse_lo, kind"""
             ).fetchall()
-        scored = []
-        for r in rows:
-            p, kind, adh, vlo, vhi, upa, title, text = r[:8]
-            rng = f"{adh}.{vlo}" + (f"–{vhi}" if vhi and vhi != vlo else "")
-            tag = f"[aparva {upa or ''} {kind} {rng}] {title or ''}".strip()
-            if exact:
-                scored.append((1.0, tag, text, (f"Adi {rng}")))
-            else:
-                if r[8] is None:
+
+        def _tag_extra(r):
+            p_, kind_, adh_, vlo_, vhi_, upa_, title_, _text_ = r[:8]
+            rng_ = f"{adh_}.{vlo_}" + (f"–{vhi_}" if vhi_ and vhi_ != vlo_ else "")
+            tag_ = f"[aparva {upa_ or ''} {kind_} {rng_}] {title_ or ''}".strip()
+            return tag_, f"{PARVA_NAMES.get(p_, 'P' + str(p_))} {rng_}"
+
+        if exact:
+            seen_e = set()
+            for r in rows:
+                key_e = (r[0], r[2])
+                if key_e in seen_e:
                     continue
-                scored.append((cosine(aqv, r[8]), tag, text, f"Adi {rng}"))
-        scored.sort(key=lambda x: -x[0])
-        for s, tag, text, extra in scored[:topk]:
-            hits.append(("apparatus", tag, text[:160], s, extra))
+                seen_e.add(key_e)
+                tag_e, extra_e = _tag_extra(r)
+                hits.append(("apparatus", tag_e, (r[7] or "")[:160], 1.0, extra_e))
+                if len(hits) >= topk:
+                    break
+            return hits
+
+        # semantic: cosine (max over alias variants) fused with lexical via RRF
+        V = np.vstack([np.asarray(r[8], dtype="float32") for r in rows])
+        Vn = V / np.maximum(np.linalg.norm(V, axis=1, keepdims=True), 1e-9)
+        Q = np.vstack([np.asarray(v, dtype="float32") for v in vecs])
+        Q = Q / np.maximum(np.linalg.norm(Q, axis=1, keepdims=True), 1e-9)
+        sims = (Vn @ Q.T).max(axis=1)
+        cos_rank = list(np.argsort(-sims))
+        terms = sorted(set(re.findall(r"\w+", _fold_fast(q))))
+        if aliases:
+            terms = sorted(set(terms) | name_aliases.extra_terms(q))
+        # folded, idf-weighted term overlap: folding makes ascii query
+        # terms match diacritic row text (draupadi ~ draupadī); idf stops
+        # stopwords ("the", "in") from tying every row at the same count.
+        present = []
+        df = dict.fromkeys(terms, 0)
+        for i_, r in enumerate(rows):
+            hay_ = _fold_fast(f"{r[6] or ''} {r[7] or ''}")
+            hits_ = [t for t in terms if t in hay_]
+            if hits_:
+                present.append((i_, hits_))
+                for t in hits_:
+                    df[t] += 1
+        n_rows = len(rows)
+        lex_scored = [
+            (i_, sum(math.log((n_rows + 1) / (df[t] + 1)) + 1.0 for t in hits_))
+            for i_, hits_ in present
+        ]
+        lex_scored.sort(key=lambda kv: (-kv[1], kv[0]))
+        lex_rank = [i_ for i_, _c in lex_scored]
+        fused = {}
+        for w_, ranking_ in ((1.0, cos_rank), (wlex, lex_rank)):
+            for rank_, i_ in enumerate(ranking_):
+                fused[i_] = fused.get(i_, 0.0) + w_ / (60 + rank_ + 1)
+        fused_rank = sorted(fused, key=lambda i_: -fused[i_])
+        chapter_of = {}
+        for i_, r in enumerate(rows):
+            if r[1] == "chapter":
+                chapter_of[(r[0], r[2])] = i_
+        seen = set()
+        for i_ in fused_rank:
+            r = rows[i_]
+            key = (r[0], r[2])
+            if key in seen:
+                continue
+            seen.add(key)
+            rep = rows[chapter_of[key]] if key in chapter_of else r
+            tag, extra = _tag_extra(rep)
+            hits.append(("apparatus", tag, (r[7] or "")[:160], fused[i_], extra))
+            if len(hits) >= topk:
+                break
     finally:
         con.close()
     return hits
@@ -587,11 +682,12 @@ def main():
             print(f"error: {e}", file=sys.stderr)
             return 1
 
-    aqv = None
+    aqvs = None
     if (not args.exact and not args.no_apparatus
             and any(l[1] == "apparatus" for l in legs)):
+        avars = name_aliases.variants(args.query) if args.aliases else [args.query]
         try:
-            aqv = embed_apparatus_query(args.query)
+            aqvs = [embed_apparatus_query(v) for v in avars]
         except RuntimeError as e:
             print(f"warning: apparatus leg unavailable — {e}", file=sys.stderr)
 
@@ -608,7 +704,8 @@ def main():
             hits = search_katha(qvs[0] if qvs else None, args.query, args.topk, args.exact)
         elif label == "apparatus":
             hits = search_apparatus(qvs[0] if qvs else None, args.query,
-                                    args.topk, args.exact, aqv=aqv)
+                                    args.topk, args.exact, aqvs=aqvs,
+                                    aliases=args.aliases, wlex=args.wlex)
         elif label == "git":
             hits = search_git(args.query, args.topk)
         else:
