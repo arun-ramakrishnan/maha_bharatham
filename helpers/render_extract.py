@@ -8,18 +8,30 @@ SK: per-verse Devanagari from the raw OCR even-page text, sliced by
 KM ॥ न ॥ markers within the adhyaya's page bounds (store `sanskrit`
 is page-glued and misaligned in KM/BORI annex zones).
 
+GATING (2026-12-09): this tool is the render's last checkpoint, so it
+fails instead of reporting.
+  * Preflight — the cheap store census (`null / fragment / multi_marker /
+    dup_groups`) for `--parva` is compared to doc/ingest_baseline.json
+    before anything is extracted; a regressed store refuses to render.
+    `--no-preflight` skips it (diagnostics only).
+  * Gaps — exit 1 when the range has `missing_en`, `missing_sk` or a
+    `mismatch_vs_store`; `--allow-gaps '<reason>'` exits 0 and the reason
+    belongs in the Pipeline note (doc/procedures/story_render.md §6).
+
 Usage:
   .venv/bin/python3 helpers/render_extract.py --parva 1 --adhyaya 7 --lo 1 --hi 20
+  .venv/bin/python3 helpers/render_extract.py --parva 3 --preflight-only
 """
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import parva_io  # noqa: E402
-
-import duckdb  # noqa: E402
+import duckdb
+import ingest_check
+import parva_io
 
 _DEV_RE = re.compile(r"[\u0900-\u097F]")
 _SKIP_RE = re.compile(
@@ -32,14 +44,21 @@ _VERSERE = re.compile(r"\*\*\[(\d+)\.(\d+)\.(\d+)\]\s*[^*]*\*\* ?(.*)")
 # verse keys can carry a footnote-junk prefix (_†_ ) from the previous verse's
 # apparatus spilling onto the line — strip it; the key is still the anchor
 _DAGGER = re.compile(r"^(?:_†_\s*)+")
-_PAGESPLIT = re.compile(r"===== PDF page (\d+) =====\n(.*?)(?====== PDF page|\Z)", re.S)
+_PAGESPLIT = re.compile(r"===== PDF page (\d+) =====\n(.*?)(?====== PDF page|\Z)", re.DOTALL)
 _MARK = re.compile(r"॥\s*([०-९\d]+)\s*॥")
 _DEV2INT = str.maketrans("०१२३४५६७८९", "0123456789")
 
 
+def _store_body(s: str | None) -> str:
+    """Store `english` carries the `**[1.1.1]**` key prefix, the md spread does
+    not — compare bodies. Without this every verse reports a mismatch."""
+    m = _VERSERE.search(s or "")
+    return (m.group(4) if m else (s or "")).strip()
+
+
 def parse_md(parva: int) -> dict[tuple[int, int], str]:
     """(adhyaya, verse) -> full joined EN translation from the md spreads."""
-    short, pdir, _ = parva_io.parva_info(parva)
+    _short, pdir, _ = parva_io.parva_info(parva)
     out: dict[tuple[int, int], str] = {}
     for path in sorted((pdir / "pdf_pipeline").glob("*.md")):
         cur = None
@@ -62,7 +81,7 @@ def chapter_pages(parva: int) -> dict[int, tuple[int, int]]:
     """adhyaya -> (first_sk_page, last_sk_page) from md 'ADHYĀYA N **p**'
     headers (English page p; Sanskrit page = p-1). Chapter start = its
     minimum SK page; end = next chapter's start - 1."""
-    short, pdir, _ = parva_io.parva_info(parva)
+    _short, pdir, _ = parva_io.parva_info(parva)
     pages_by_ch: dict[int, list[int]] = {}
     for path in sorted((pdir / "pdf_pipeline").glob("*.md")):
         for m in re.finditer(r"ADHYĀYA (\d+) \*\*(\d+)\*\*", Path(path).read_text()):
@@ -104,20 +123,75 @@ def ocr_sk(parva: int, adhyaya: int, lo: int, hi: int) -> dict[int, str]:
     return sk
 
 
+def preflight(parva: int) -> int:
+    """Store census gate for `parva` (0 = every baselined parva).
+
+    Cheap by construction: pure store SQL through `ingest_check.store_counts`
+    — the OCR page scan and `marker_lost` classification stay in
+    `make ingest-check`, which is the deep census. Guarding HERE is the
+    point: a regressed store silently becomes a gap in the rendered
+    markdown, and the render is what gets published.
+    """
+    base_path = ingest_check.DEFAULT_BASELINE
+    if not base_path.exists():
+        print(f"preflight: no baseline at {base_path} — skipped", file=sys.stderr)
+        return 0
+    base = json.loads(base_path.read_text())
+    parvas = sorted(int(p) for p in base) if parva == 0 else [parva]
+    con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
+    rc = 0
+    try:
+        for p in parvas:
+            b = base.get(str(p))
+            if not b:
+                print(f"preflight: parva {p} has no baseline entry — skipped", file=sys.stderr)
+                continue
+            out = ingest_check.store_counts(ingest_check.fetch_rows(con, p))
+            worse = ingest_check.regressed(b, out)
+            if worse:
+                rc = 1
+                print(f"preflight: parva {p} REGRESSED vs baseline — " + ", ".join(worse),
+                      file=sys.stderr)
+            else:
+                print(f"preflight: parva {p} at/under baseline ("
+                      + " ".join(f"{k}={out[k]}" for k in ingest_check.GATED) + ")")
+    finally:
+        con.close()
+    if rc:
+        print("preflight: fix the store before rendering (make ingest-check for the full "
+              "census; doc/procedures/parva_parse.md §4.7)", file=sys.stderr)
+    return rc
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--parva", type=int, required=True)
-    ap.add_argument("--adhyaya", type=int, required=True)
-    ap.add_argument("--lo", type=int, required=True)
-    ap.add_argument("--hi", type=int, required=True)
+    ap.add_argument("--adhyaya", type=int)
+    ap.add_argument("--lo", type=int)
+    ap.add_argument("--hi", type=int)
+    ap.add_argument("--preflight-only", action="store_true",
+                    help="run the store census gate and exit")
+    ap.add_argument("--no-preflight", action="store_true",
+                    help="skip the store census gate (diagnostics only)")
+    ap.add_argument("--allow-gaps", metavar="REASON",
+                    help="exit 0 despite gaps; record REASON in the Pipeline note")
     args = ap.parse_args()
+
+    if args.preflight_only:
+        return preflight(args.parva)
+    if args.adhyaya is None or args.lo is None or args.hi is None:
+        ap.error("--adhyaya, --lo and --hi are required (or use --preflight-only)")
+    if not args.no_preflight:
+        rc = preflight(args.parva)
+        if rc:
+            return rc
 
     en = parse_md(args.parva)
     sk = ocr_sk(args.parva, args.adhyaya, args.lo, args.hi)
     con = None  # store compare is diagnostic; skip silently while a writer holds the lock
     try:
         con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
-    except Exception as e:
+    except duckdb.Error as e:
         print(f"(store compare skipped: {e})")
     missing_en, missing_sk, mismatch = [], [], []
     for v in range(args.lo, args.hi + 1):
@@ -128,7 +202,7 @@ def main() -> int:
                 "SELECT english FROM shlokas WHERE parva=? AND adhyaya=? AND verse=?",
                 [args.parva, args.adhyaya, v],
             ).fetchone()
-            store_en = (row[0] or "").strip() if row else None
+            store_en = _store_body(row[0]) if row else None
         md_en = en.get(key)
         if not md_en:
             missing_en.append(v)
@@ -142,7 +216,24 @@ def main() -> int:
     if con is not None:
         con.close()
     print(f"\nmissing_en={missing_en} missing_sk={missing_sk} mismatch_vs_store={mismatch}")
-    return 0
+    gaps = []
+    if missing_en:
+        gaps.append(f"missing_en={missing_en}")
+    if missing_sk:
+        gaps.append(f"missing_sk={missing_sk}")
+    if mismatch:
+        gaps.append(f"mismatch_vs_store={mismatch}")
+    if not gaps:
+        print("gaps: none")
+        return 0
+    if args.allow_gaps:
+        print(f"GAPS (allowed: {args.allow_gaps}) — " + ", ".join(gaps))
+        return 0
+    print("GAPS — incomplete render: " + ", ".join(gaps), file=sys.stderr)
+    print("  recover the text and re-run, or pass --allow-gaps '<reason>' and record "
+          "the reason in the Pipeline note (doc/procedures/story_render.md §6)",
+          file=sys.stderr)
+    return 1
 
 
 if __name__ == "__main__":

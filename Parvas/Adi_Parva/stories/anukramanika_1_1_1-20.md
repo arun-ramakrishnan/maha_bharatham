@@ -59,7 +59,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 ## 1.1.3 — Homage to Dharma and Kṛṣṇa [Anukramaṇikāparva]
 
-> नमो धर्माय महते नमः कृष्णाय वेधसे। ब्राह्मणेभ्यो नमस्कृत्य धर्मान्वक्ष्यामि शाश्वतान् ॥ ३ ॥
+> नमो धर्माय महते नमः कृष्णाय वेधसे। १ ब्राह्मणेभ्यो नमस्कृत्य धर्मान्वक्ष्यामि शाश्वतान् ॥ ३ ॥
 
 **Translation:** "Homage unto mighty Dharma, homage unto Kṛṣṇa the Ordainer; having saluted the brāhmaṇas, I shall declare the eternal dharmas."
 

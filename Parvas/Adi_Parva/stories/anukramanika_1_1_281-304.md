@@ -25,7 +25,7 @@
 
 ## 1.1.281 — The power of study [Anukramaṇikāparva]
 
-> विद्धद्धिः कथ्यते लोके पुराणे कविसत्तमैः। भारताध्ययनं पुण्यमपि पादमधीयतः। श्रद्दधानस्य पूयन्ते सर्वपापान्यशेषतः ॥ २८१ ॥
+> विद्धद्धिः कथ्यते लोके पुराणे कविसत्तमैः। भारताध्ययनं पुण्यमपि पादमधीयतः। श्रद्धानस्य पूयन्ते सर्वपापान्यशेषतः ॥ २८१ ॥
 
 **Translation:** "It is recounted in the world within ancient lore by learned men, the foremost sage-poets; the study of the Bhārata — even of a single quarter-verse (pāda) — purifies the faithful of all sins without remainder."
 
@@ -132,7 +132,7 @@
 
 ## 1.1.287 — Whom the liberated contemplate [Anukramaṇikāparva]
 
-> यं ध्यायन्ति सदा मुक्ता ध्यानयोगबलान्विताः। प्रतिबिम्बमिवादशें पस्यन्त्यात्मन्यवस्थितम् ॥ २८७ ॥
+> यं ध्यायन्ति सदा मुक्ता ध्यानयोगबलान्विताः। प्रतिबिम्बमिवादर्शे पस्यन्त्यात्मन्यवस्थितम् ॥ २८७ ॥
 
 **Translation:** "Whom the liberated ones, ever endowed with the power of contemplative yoga, contemplate — like the image in a mirror, do they see Him standing in their own self."
 
@@ -150,7 +150,7 @@
 
 ## 1.1.288 — Faith, discipline, attendance [Anukramaṇikāparva]
 
-> श्रद्दधानः सदा युक्तः सदा धर्मपरायणः। आसेवन्निममध्यायं नरः पापात्प्रमुच्यते ॥ २८८ ॥
+> श्रद्धानः सदा युक्तः सदा धर्मपरायणः। आसेवन्निममध्यायं नरः पापात्प्रमुच्यते ॥ २८८ ॥
 
 **Translation:** "A man who, full of faith, ever disciplined, and ever devoted to dharma, attends to this chapter — is freed from sin."
 
@@ -309,7 +309,7 @@
 ---
 ## 1.1.297 — The whole epic as good as studied [Anukramaṇikāparva]
 
-> अधीतं भारतं तेन कृत्त्रं स्यादिति मे मतिः। यश्चैनं शृणुयान्नित्यमार्षं श्रद्ध्रासमन्वितः ॥ २९७ ॥
+> अधीतं भारतं तेन कृत्त्रं स्यादिति मे मतिः। यश्चैनं शृणुयान्नित्यमार्षं श्रद्धासमन्वितः ॥ २९७ ॥
 
 **Translation:** "By him, in my judgment, the entire Bhārata is as good as studied; and whoever with faith listens to this ancient (ārṣa) [teaching] perpetually…"
 
@@ -398,7 +398,7 @@
 
 ## 1.1.302 — The defilements [Anukramaṇikāparva]
 
-> तपो न कल्कः अध्ययनं न कल्कः स्वाभाविको वेदविधिर्न कल्कः। प्रसह्य वित्ताहरणं न कल्कः तान्येव भावोपहतानि कल्कः ॥ ३०२ ॥
+> तपो न कल्कः अध्ययनं नकल्कः स्वाभाविको वेदविधिर्न कल्कः। प्रसह्य वित्ताहरणं न कल्कः तान्येव भावोपहतानि कल्कः ॥ ३०२ ॥
 
 **Translation:** "Austerity is no defilement, Vedic study is no defilement, natural Vedic ordinance is no defilement, nor is strenuous acquisition of wealth a defilement; those very same acts, when tainted by [evil intention], are the defilement."
 

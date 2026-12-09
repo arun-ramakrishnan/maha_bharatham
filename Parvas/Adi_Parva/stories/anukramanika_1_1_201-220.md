@@ -181,7 +181,7 @@
 
 ## 1.1.210 — Water from the earth [Anukramaṇikāparva]
 
-> यदाऽश्रौषं शान्ततवे शयाने पानीयार्थे चोदितेनार्जुनेन। भूमिं भित्त्वा तर्पितं तत्र भीष्मं तदा नाशंसे विजयाय संजय ॥ २१० ॥
+> यदाऽश्रौषं शान्तनवे शयाने पानीयार्थे चोदितेनार्जुनेन। भूमिं भित्त्वा तर्पितं तत्र भीष्मं तदा नाशंसे विजयाय संजय ॥ २१० ॥
 
 **Translation:** "When I heard that when Śāntanu's son lay there, urged by Arjuna for water, the earth was split and Bhīṣma there refreshed—then I did not hope for victory, Sañjaya."
 

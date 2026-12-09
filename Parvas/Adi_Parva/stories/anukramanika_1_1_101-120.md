@@ -59,7 +59,7 @@
 
 ## 1.1.103 — The full moon [Anukramaṇikāparva]
 
-> पुराणपूर्णचन्द्रेण श्रुतिज्योत्राप्रकाशिना। नृणां कुमुदसौम्यानां कृतं बुद्द्धिप्रसनादम् ॥ १०३ ॥
+> पुराणपूर्णचन्द्रेण श्रुतिज्योत्राप्रकाशिना। नृणां कुमुदसौम्यानां कृतं बुद्धिप्रसनादम् ॥ १०३ ॥
 
 **Translation:** "'By the full moon of the Purāṇas, radiating the moonlight of Śruti, the gladdening of intellect has been effected for humankind, gentle as the night-lotus.'"
 
@@ -248,7 +248,7 @@
 
 ## 1.1.114 — The request [Anukramaṇikāparva]
 
-> पूजितश्चोपविष्टश्च व्यासेनोक्तस्तदानघ। लेखको भारतस्यास्य भव त्वं गणनायक॥। मयैव प्रोच्यमानस्य मनसा कल्पितस्य च ॥ ११४ ॥
+> पूजितश्चोपविष्टश्च व्यासेनोक्तस्तदानघ। लेखको भारतस्यास्य भव त्वं गणनायक। मयैव प्रोच्यमानस्य मनसा कल्पितस्य च ॥ ११४ ॥
 
 **Translation:** "'Duly worshipped and seated, he was then addressed by Vyāsa, O sinless one: 'Be the scribe of this Bhārata, O leader of the gaṇas, as it is being recited by me and conceived in my mind.''"
 
@@ -284,7 +284,7 @@
 
 ## 1.1.116 — Vyāsa's counter-condition [Anukramaṇikāparva]
 
-> व्यासोऽप्युवाच तं देवमबुद्द्धा मा लिख क्वचित्। ओमित्युक्त्वा गणेशोपि बभूव किल लेखकः ॥ ११६ ॥
+> व्यासोऽप्युवाच तं देवमबुद्धा मा लिख क्वचित्। ओमित्युक्त्वा गणेशोपि बभूव किल लेखकः ॥ ११६ ॥
 
 **Translation:** "'Vyāsa too spoke unto that god: 'Do not write anywhere without having comprehended [the meaning].' Having spoken 'Om', Gaṇeśa indeed became the scribe.'"
 

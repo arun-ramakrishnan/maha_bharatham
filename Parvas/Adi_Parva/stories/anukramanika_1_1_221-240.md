@@ -357,7 +357,7 @@
 
 ## 1.1.240 — The mutual curses [Anukramaṇikāparva]
 
-> द्वैपायनः केशवो द्रोणपुत्रं परस्परेणाभिशापैः शशाप। बु्द्धा चाहं बुद्द्धिहीनोऽद्य सूत संतप्ये वै पुत्रपौत्रैश्च हीनः ॥ २४० ॥
+> द्वैपायनः केशवो द्रोणपुत्रं परस्परेणाभिशापैः शशाप। बु्द्धा चाहं बुद्धिहीनोऽद्य सूत संतप्ये वै पुत्रपौत्रैश्च हीनः ॥ २४० ॥
 
 **Translation:** "Dvaipāyana [Vyāsa] and Keśava cursed Droṇa's son with mutual imprecations; and I, bereft of wisdom, today, O Sūta, grieve, stripped of sons and grandsons."
 

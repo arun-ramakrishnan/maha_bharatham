@@ -95,7 +95,7 @@
 ---
 ## 1.1.265 — By hundreds and by thousands [Anukramaṇikāparva]
 
-> एते चान्ये च राजानः शतशोऽथ सहस्रशः। श्रूयन्ते शतशश्चान्ये सङ्काताश्चैव पद्मशः ॥ २६५ ॥
+> एते चान्ये च राजानः शतशोऽथ सहस्रशः। श्रूयन्ते शतशश्चान्ये सङ्ख्याताश्चैव पद्मशः ॥ २६५ ॥
 
 **Translation:** "These and other kings besides, by hundreds and by thousands, are heard of in tradition — by hundreds more, and are reckoned even by *padmas*."
 
@@ -184,7 +184,7 @@
 
 ## 1.1.270 — You are learned [Anukramaṇikāparva]
 
-> श्रुतवानसि मेधावी बु्द्धिमन्प्राज्ञसंमतः। येषां शास्त्रानुगा बुद्द्धिन ते मुह्यन्ति भारत ॥ २७० ॥
+> श्रुतवानसि मेधावी बु्द्धिमन्प्राज्ञसंमतः। येषां शास्त्रानुगा बुद्धिन ते मुह्यन्ति भारत ॥ २७० ॥
 
 **Translation:** "You are learned in scripture, retentive, discerning, and esteemed by the wise; those whose minds follow scripture do not get deluded, O Bhārata."
 
@@ -308,7 +308,7 @@
 ---
 ## 1.1.277 — Knowing past, present, future [Anukramaṇikāparva]
 
-> अतीतानागता भावा ये च वर्तन्ति सांप्रतम्। तान्कालनिर्मितान्बुद्द्धा न संज्ञां हातुमर्हसि ॥ २७७ ॥
+> अतीतानागता भावा ये च वर्तन्ति सांप्रतम्। तान्कालनिर्मितान्बुद्धा न संज्ञां हातुमर्हसि ॥ २७७ ॥
 
 **Translation:** "Knowing that all things past, future, and those occurring in the present are fashioned by Time, you ought not to abandon your presence of mind."
 

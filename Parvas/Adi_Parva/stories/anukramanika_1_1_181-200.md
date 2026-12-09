@@ -21,7 +21,7 @@
 
 ## 1.1.181 — The kingdom stripped [Anukramaṇikāparva]
 
-> यदाऽश्रौषं हतराज्यं युधिष्ठिरं पराजितं सौबलेनाक्षवत्याम्। अन्वागतं भ्रातृ�िरप्रमेयै- स्तदा नाशंसे विजयाय संजय ॥ १८१ ॥
+> यदाऽश्रौषं हतराज्यं युधिष्ठिरं पराजितं सौबलेनाक्षवत्याम्। अन्वागतं भ्रातृभिरप्रमेयै- स्तदा नाशंसे विजयाय संजय ॥ १८१ ॥
 
 **Translation:** "When I heard that Yudhiṣṭhira, bereft of his kingdom, defeated at the dice game by Subala's son [Śakuni], was accompanied by his immeasurable brothers—then I did not hope for victory, Sañjaya."
 

@@ -155,6 +155,7 @@ Active stores live in `Parvas/database/` (katha, shlokas, doc_index).
   >= 20 MB AND >= 10% of file (post-maint breach exits 1 and points at
   a swap rebuild — DuckDB VACUUM does not always return freed blocks
   to the file; the census is the metric, findata `store_sweep.py`
-  doctrine). `make maint-check` runs the read-only census only.
+  doctrine). `make maint-check` runs the read-only health pass:
+  `ingest-check` + `katha-check` + the block census (any red leg fails it).
 - `make db-backup` — legacy lane into `Parvas/db-backup/` (named manual
   backups live there: pre-bge-drop, pre-whiten).

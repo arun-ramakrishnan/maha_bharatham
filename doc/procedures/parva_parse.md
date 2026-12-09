@@ -140,6 +140,132 @@ needed verse appears on an **odd** page (OCR slices are even-pages only) — no
 auto-fix until odd-page slices exist. Always record a repair run in the
 Pipeline note of the affected render(s).
 
+## 4.6 Repair glyph/pattern-tier OCR errors in the `sanskrit` column
+
+§4.5 covers structural damage (concatenated/duplicated chunks). A
+second, systematic tier sits *inside* otherwise well-formed cells —
+Indra OCR glyph errors that survive the marker machinery:
+
+- stray `|` and standalone ASCII `1` / `॥I` (daṇḍa misreads at line
+  starts), `। ।` double-daṇḍa artifacts, leading orphan `।`;
+- line-break hyphenation (`पार्था- न्समागतान्`);
+- systematic glyph misreads: `बुद्द्ध` for बुद्धि, `श्रद्दधा` for
+  श्रद्धा, `द्ध्रा` for द्धा.
+
+**Census first** (2026-12-09, all ingested parvas): per-parva counts
+of NULL/empty cells, ASCII artifacts, `|`, `। ।`, hyphenation,
+multi-marker cells, duplicate chunks, and the watchlist clusters.
+The 2026-12-09 census found the §4.5 structural damage had
+*re-entered* the unified store (19,320/27,555 multi-marker rows):
+the 2026-12-07 repairs landed on the legacy per-parva DBs, and the
+2026-12-08 unified re-ingest (normalize → attach from raw OCR
+slices) rebuilt the chunks. Lesson: **repairs must land in the
+unified store, and census after every re-ingest.**
+
+**Repair: `helpers/fix_sanskrit.py`** (backup to
+`Parvas/db-backup/shlokas_backup.pre-sanskrit-fix.db` first; `--dry-run`
+reports, `--apply` writes in one transaction):
+
+1. **Clean split** — identical chunk across a consecutive
+   same-adhyāya span exactly covered by its markers: split at markers
+   (2026-12-09: 14,962 rows).
+2. **Segment consensus** — per (adhyāya, verse) segment map from all
+   remaining cells; assign where every copy agrees (5,133 rows).
+   Conflicting segments (483 rows) and missing segments (575) are
+   reported for §4.5 method-2/manual handling — never guessed.
+3. **Pattern tier** — the unambiguous artifact rules above (2,228
+   rows newly touched).
+4. **Reading tier** — explicit witnessed fixes only (story-render
+   gloss or apparatus note as witness), guarded on the expected
+   substring being present (5 applied at first run).
+
+Changed rows get `embedding=NULL` (vectors are bilingual
+`english [SEP] sanskrit`, §5) — **run this repair BEFORE the §5 embed
+of a new parva**, and re-embed changed rows after a repair run.
+Record every run in the affected renders' Pipeline notes (§4.5).
+Post-repair census 2026-12-09: pipe 7,845→0, double-daṇḍa
+5,664→0, multi-marker 19,320→373 (conflict residue), dup groups
+5,728→63, watchlist 548→13.
+
+## 4.7 Guard rails against silent ingest damage
+
+Every glitch below occurred on real runs; each guard exists because the
+failure was silent, not loud.
+
+### The numbering authority: the PDF text layer
+
+The Sanskrit PDF carries a text layer whose **letters** are font-mangled
+(`हाभारतेवनपवर्` for `महाभारते वनपर्वणि`) but whose **verse-end numbers are
+printed correctly** (`॥ १५ ॥`). Indra OCR does the opposite: letters are
+right, digits are wrong (`१५` → `५५`, `११` → `५१`), and several verses are
+flattened onto one line.
+
+Consequence: **never key a Sanskrit segment by its OCR-read number.**
+`258 of 260` Adi, `103 of 103` Sabha and `309 of 315` Vana adhyayas carry
+the exact printed sequence `1..N` in the text layer — that sequence, not
+the OCR digits, is the identity of a verse.
+
+`helpers/attach_sanskrit_tl.py` implements it: per page, zip the OCR
+segments (split at every `॥ … ॥`) with the text-layer numbers for the same
+page, and accept the zip only when both counts are equal and the two
+number sequences agree at ≥50% of positions (a shifted zip collapses that
+agreement, so a page with a missed or spurious marker is skipped instead of
+shifting its neighbours). Scope is defective rows only — `sanskrit` NULL,
+a cell with more than two `॥` pairs (flattened blob), or a cell with no
+marker at all. Healthy rows are never rewritten; `--dump plan.json` writes
+the plan for review.
+
+| failure it prevents | guard |
+|---|---|
+| Chapter-window collapse: `build_page_map` maps EVERY seeded page, so inverting it (`{a: pg for pg, a in ...}`) keeps the LAST page of a chapter and OCR targets shrink to slivers | `attach_sanskrit.chapter_seeds(page_map)` — first page per adhyaya, monotonic-validated (raises on a broken seed map). This is the only sanctioned window source for OCR targeting, bracket windows and coverage checks. |
+| Attach "processed N lines" while most lines matched nothing | attach census prints `marker_lines / filled / already / no_row / dropped_no_adhyaya` + remaining NULLs; `--strict` exits 1 on dropped lines, >5% unmatched markers, or markers that matched nothing. |
+| Marker dropped because a slice chunk starts before any chapter seed | `pages_no_context` in the census (`parse_slice(diag=...)`) |
+| Verse lost or duplicated because its printed number was mis-OCR'd (`१५`→`५५`), or two verses flattened onto one line | `helpers/attach_sanskrit_tl.py` — sequence identity from the text layer, page-level count+agreement gate |
+| Rows written without their own marker (a fragment by construction) | `with_marker()` appends `॥ N ॥`; `ingest_check.fragment` fails the gate if it regresses |
+| NULL rows with no provenance (OCR lost the marker vs attach bug vs never OCR'd) | `helpers/ingest_check.py` classifies each NULL: `marker_lost` (marker in no bracketing OCR page), `marker_present` (marker IS there → attach/parse bug), `no_bracket` |
+| Structural damage re-entering the store after re-ingest (multi-marker chunks, dup groups, fragments) | `ingest_check` metrics `multi_marker / dup_groups / fragment` compared to a baseline |
+| Regressions going unnoticed | `make ingest-check` (`ingest_check.py --check`) exits 1 when any gated metric is worse than `doc/ingest_baseline.json` (tracked, unlike the store); `--update-baseline` after a deliberate repair |
+| Story renders built from a regressed store — the gap becomes a quiet line in a Pipeline note | `helpers/render_extract.py` runs the census preflight (same `ingest_check.store_counts` + `regressed`) before extracting anything: `--no-preflight` skips it, and a regressed parva exits 1 |
+| `missing_en` / `missing_sk` / `mismatch_vs_store` printed but never failing (the exit code was 0 by construction) | same tool exits 1 on gaps; `--allow-gaps '<reason>'` exits 0 and the reason belongs in the Pipeline note. The store `english` cell carries the `**[1.1.1]**` key prefix the md spread does not — `_store_body()` strips it, else every verse is a false mismatch |
+| A stale katha index or a regressed store hiding behind "green" tooling | `make maint-check` = `ingest-check` + `katha-check` + `db_maint.py --check`: one read-only health command, any leg red fails it |
+
+Workflow: after any attach/repair `--apply`:
+
+```bash
+.venv/bin/python3 helpers/attach_sanskrit_tl.py --parva N            # dry run + census
+.venv/bin/python3 helpers/attach_sanskrit_tl.py --parva N --apply    # backup-guarded
+.venv/bin/python3 helpers/embed_alt.py --unified --parva 0 --port 8734 --column embedding
+make ingest-check            # census gate (baseline diff)
+make maint-check             # read-only health: ingest gate + katha drift + block census
+.venv/bin/python3 helpers/attach_sanskrit.py --parva N --strict
+```
+
+The gate that protects the *output* is the render-side preflight, because a
+regressed store is only harmful once it becomes markdown:
+
+```bash
+make preflight PARVA=N       # cheap census (no OCR scan), PARVA=0 = all parvas
+.venv/bin/python3 helpers/render_extract.py --parva N --preflight-only
+.venv/bin/python3 helpers/render_extract.py --parva N --adhyaya A --lo L --hi H
+                             # preflight, then fail on missing_en/missing_sk/mismatch
+```
+
+`make katha-fresh` depends on `preflight`, so the story index cannot be rebuilt
+from a regressed store. The deep census (`marker_lost` classification, OCR page
+scan) stays in `make ingest-check` — the preflight is the fast four-metric gate.
+
+If the census shows `marker_present` rows, the OCR has the text and the
+attach/parse path is at fault — fix the matcher, do not re-OCR. If
+`marker_lost` dominates, the marker is not on any bracketing page: re-OCR
+exactly those windows at 400 DPI (never 500+), or leave the row NULL —
+a wrong attribution is worse than a gap.
+
+Recovery applies must (a) refuse without a store backup, (b) print a plan
+census by class (NULL-fill / fragment / blob-replace / conflicts), and
+(c) null the `embedding` of every changed row so the vector leg cannot
+serve a stale vector. After applying, re-embed, then
+`ingest-check --update-baseline`.
+
 ## 5. Embed
 
 ```bash

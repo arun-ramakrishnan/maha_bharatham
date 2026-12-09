@@ -59,7 +59,7 @@
 
 ## 1.1.123 — The other disciples [Anukramaṇikāparva]
 
-> ततोऽन्येभ्योऽनुरूपेभ्यः शिष्येभ्यः प्रददौ प्रभुः | षष्टिं शतसहस्राणि चकारान्यां स संहिताम्। १ त्रिंशच्छतसहस्रं च देवलोके प्रतिष्ठितम् ॥ १२३ ॥
+> ततोऽन्येभ्योऽनुरूपेभ्यः शिष्येभ्यः प्रददौ प्रभुः। षष्टिं शतसहस्राणि चकारान्यां स संहिताम्। त्रिंशच्छतसहस्रं च देवलोके प्रतिष्ठितम् ॥ १२३ ॥
 
 **Translation:** "Thereafter the mighty Lord imparted it unto other worthy disciples, and made another Saṃhitā of sixty hundred-thousand [verses]; and thirty hundred-thousand were established in the world of the gods."
 

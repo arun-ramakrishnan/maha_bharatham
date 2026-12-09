@@ -7,6 +7,7 @@ PARVA ?= 0
 .PHONY: help bge-server bge-status bge-stop query exact eval \
         sana-check sana-apply katha-check katha-fresh katha-query \
         doc-fresh doc-query master-query search-fresh \
+        ingest-check preflight \
         maint maint-check snapshot db-backup
 
 help:
@@ -21,15 +22,17 @@ help:
 	@echo "  make sana-check      sana leg drift report (sanskrit/vector gaps)"
 	@echo "  make sana-apply      sana leg fill (embed missing rows via :8734)"
 	@echo "  make katha-check     katha story-index drift report"
-	@echo "  make katha-fresh     katha story-index rebuild"
+	@echo "  make katha-fresh     katha story-index rebuild (runs the preflight gate first)"
 	@echo '  make katha-query Q="..."  Search story renders'
+	@echo "  make preflight       Render-side store gate (cheap census vs baseline; PARVA=N)"
 	@echo "  make doc-fresh       doc leg index rebuild"
 	@echo '  make doc-query Q="..."    Search docs'
 	@echo '  make master-query Q="..." Federated search: sana+katha+doc+git legs'
 	@echo "  make search-fresh           Composite gate, all legs (exit 1 if stale)"
 	@echo "  make search-fresh APPLY=1   Rebuild every stale leg"
+	@echo "  make ingest-check           Post-ingest census gate (NULLs, fragments, dup chunks) vs baseline"
 	@echo "  make maint                  db_maint (vacuum/analyze + dead-block census) + snapshot"
-	@echo "  make maint-check            Dead-block census only (read-only)"
+	@echo "  make maint-check            Read-only health: dead-block census + ingest gate + katha drift"
 	@echo "  make snapshot               zstd recovery points into db-backups/ (gitignored)"
 
 bge-server:
@@ -56,7 +59,7 @@ sana-check:
 sana-apply:
 	$(PY) $(H)/sana_fresh.py --apply
 
-katha-fresh:
+katha-fresh: preflight
 	$(PY) $(H)/katha_fresh.py --apply
 
 katha-check:
@@ -77,6 +80,13 @@ master-query:
 search-fresh:
 	$(PY) $(H)/fresh.py --check $(if $(APPLY),--apply)
 
+ingest-check:
+	$(PY) $(H)/ingest_check.py --check
+
+# render-side gate: cheap store census (the GATED four), no OCR scan
+preflight:
+	$(PY) $(H)/render_extract.py --parva $(PARVA) --preflight-only
+
 apparatus-check:
 	$(PY) $(H)/apparatus_fresh.py --check
 
@@ -86,7 +96,7 @@ db-backup:
 snapshot:
 	$(PY) $(H)/backup_stores.py --out db-backups --keep 3 --verify
 
-maint-check:
+maint-check: ingest-check katha-check
 	$(PY) $(H)/db_maint.py --check
 
 maint:

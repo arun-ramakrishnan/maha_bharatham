@@ -1,0 +1,20 @@
+{
+ "1": {
+  "null": 37,
+  "fragment": 29,
+  "multi_marker": 63,
+  "dup_groups": 24
+ },
+ "2": {
+  "null": 16,
+  "fragment": 5,
+  "multi_marker": 1,
+  "dup_groups": 0
+ },
+ "3": {
+  "null": 55,
+  "fragment": 0,
+  "multi_marker": 24,
+  "dup_groups": 5
+ }
+}
