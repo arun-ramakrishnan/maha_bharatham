@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """apparatus_fresh — ingest the editorial apparatus (commentaries, spread
 summaries, chapter summaries) from the per-parva pdftotext raw into
-Parvas/katha.duckdb `apparatus`, then embed.
+Parvas/database/katha.duckdb `apparatus`, then embed.
 
 Operator ruling 2026-12-08: granite (:8733, 384-d) is the ONLY model for
 apparatus — its rows are long editorial prose, where bge-m3's 1024-d model
@@ -51,7 +51,7 @@ import duckdb
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-KATHA_DB = ROOT / "Parvas" / "katha.duckdb"
+KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 
 BATCH = 32
 RETRIES = 5

@@ -2,10 +2,10 @@
 """master-query: federated front door over all sanathanam search legs.
 
 Legs (v1):
-  sana   — source verses (Parvas/shlokas.duckdb, unified `verses` table
+  sana   — source verses (Parvas/database/shlokas.duckdb, unified `verses` table
            with a parva column; helpers/merge_verses_db.py)
-  katha  — story renders (Parvas/katha.duckdb, `sections` table)
-  doc    — design/procedure docs (Parvas/doc_index.duckdb, `doc_index` table)
+  katha  — story renders (Parvas/database/katha.duckdb, `sections` table)
+  doc    — design/procedure docs (Parvas/database/doc_index.duckdb, `doc_index` table)
 
 Semantic mode embeds the query via bge-m3 Q8_0 (:8734) for verse/katha/doc,
 and via granite (:8733, 384-d) for the apparatus leg only (operator ruling
@@ -48,8 +48,8 @@ import parva_io  # noqa: E402
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 APPARATUS_URL = "http://127.0.0.1:8733/v1/embeddings"  # granite, apparatus only
 ROOT = parva_io.ROOT
-KATHA_DB = ROOT / "Parvas" / "katha.duckdb"
-DOC_DB = ROOT / "Parvas" / "doc_index.duckdb"
+KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
+DOC_DB = ROOT / "Parvas" / "database" / "doc_index.duckdb"
 SESSION = requests.Session()
 SESSION.trust_env = False  # localhost servers: never route via env http_proxy
 SESSION.headers.update({"Connection": "close"})

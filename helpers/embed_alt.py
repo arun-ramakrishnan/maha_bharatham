@@ -53,7 +53,7 @@ def main():
     ap.add_argument("--port", type=int, default=8732)
     ap.add_argument("--column", default="embedding_gemma")
     ap.add_argument("--unified", action="store_true",
-                    help="fill Parvas/shlokas.duckdb instead of the per-parva db")
+                    help="fill Parvas/database/shlokas.duckdb instead of the per-parva db")
     args = ap.parse_args()
 
     if args.unified:

@@ -6,10 +6,11 @@ PARVA ?= 0
 
 .PHONY: help bge-server bge-status bge-stop query exact eval \
         sana-check sana-apply katha-check katha-fresh katha-query \
-        doc-fresh doc-query master-query search-fresh
+        doc-fresh doc-query master-query search-fresh \
+        maint maint-check snapshot db-backup
 
 help:
-	@echo "sanathanam tooling (unified store Parvas/shlokas.duckdb + katha + doc + git legs):"
+	@echo "sanathanam tooling (unified store Parvas/database/shlokas.duckdb + katha + doc + git legs):"
 	@echo ""
 	@echo "  make bge-server      Start bge-m3 Q8_0 llama-server leg (:8734)"
 	@echo "  make bge-status      Health probe: process + port + embedding dims"
@@ -27,6 +28,9 @@ help:
 	@echo '  make master-query Q="..." Federated search: sana+katha+doc+git legs'
 	@echo "  make search-fresh           Composite gate, all legs (exit 1 if stale)"
 	@echo "  make search-fresh APPLY=1   Rebuild every stale leg"
+	@echo "  make maint                  db_maint (vacuum/analyze + dead-block census) + snapshot"
+	@echo "  make maint-check            Dead-block census only (read-only)"
+	@echo "  make snapshot               zstd recovery points into db-backups/ (gitignored)"
 
 bge-server:
 	$(H)/llama_bge_servers.sh start
@@ -78,3 +82,13 @@ apparatus-check:
 
 db-backup:
 	$(PY) $(H)/backup_stores.py --keep 3 --verify
+
+snapshot:
+	$(PY) $(H)/backup_stores.py --out db-backups --keep 3 --verify
+
+maint-check:
+	$(PY) $(H)/db_maint.py --check
+
+maint:
+	$(PY) $(H)/db_maint.py
+	$(MAKE) snapshot

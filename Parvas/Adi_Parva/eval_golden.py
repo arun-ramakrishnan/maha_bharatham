@@ -5,7 +5,7 @@ Queries are semantic (English/Sanskrit, conceptual) with expected anchor
 verses. We compute top-10 retrieval and report whether any expected verse
 appears, plus mean reciprocal rank.
 
-Backend: the unified verse store `Parvas/shlokas.duckdb` (--parva N scopes
+Backend: the unified verse store `Parvas/database/shlokas.duckdb` (--parva N scopes
 every query to that parva; vectors live in per-model columns — embeds
 already stored, only query embeds hit servers). `--model gemma` evaluates
 the side column `embedding_gemma` (768-d) with query vectors from the
@@ -15,7 +15,7 @@ matryoshka-truncated derivative `embedding_gemma512` (512-d: slice
 identically.
 
 `--apparatus` evaluates the editorial apparatus instead of verses: rows
-live in `Parvas/katha.duckdb` → `apparatus` (chapter openings, spread
+live in `Parvas/database/katha.duckdb` → `apparatus` (chapter openings, spread
 summaries, commentary), scored on `embedding_granite` (384-d, :8733 —
 operator ruling 2026-12-08: apparatus is granite-only). Its keys are
 `(parva, kind, adhyaya, verse_lo)` because the three kinds can share a
@@ -255,7 +255,7 @@ def main():
                     help="scope to one parva (verse mode defaults to 1; apparatus mode = all)")
     ap.add_argument("--apparatus", action="store_true",
                     help="evaluate the editorial apparatus (katha.duckdb, granite) instead of verses")
-    ap.add_argument("--db", type=Path, default=None, help="override store (default Parvas/shlokas.duckdb)")
+    ap.add_argument("--db", type=Path, default=None, help="override store (default Parvas/database/shlokas.duckdb)")
     ap.add_argument("--golden", type=Path, default=None)
     ap.add_argument("--model", choices=sorted(PORTS), default=None,
                     help="query model (verse default bge, apparatus default granite)")

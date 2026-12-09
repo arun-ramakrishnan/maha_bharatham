@@ -3,7 +3,7 @@
 
 Single-DB successor of the legacy per-parva Parvas/<X>_Parva/normalize_verses.py
 (those are frozen; their per-parva DBs live in Parvas/legacy/). Rows land in
-Parvas/shlokas.duckdb `shlokas` tagged with the parva number, embedding NULL
+Parvas/database/shlokas.duckdb `shlokas` tagged with the parva number, embedding NULL
 (embed pass fills it, resumable) and english_folded filled inline.
 
 Verse rows carry BOTH numberings (Kumbhakonam `3.14.7` and inline BORI CE

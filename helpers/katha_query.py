@@ -33,7 +33,7 @@ import parva_io  # noqa: E402
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 ROOT = parva_io.ROOT
-KATHA_DB = ROOT / "Parvas" / "katha.duckdb"
+KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 MISSING_HINT = "run `katha_fresh.py --apply` to build the index"
 
 # Fallback to default root when parva_io is importable but ROOT missing
@@ -42,7 +42,7 @@ if not KATHA_DB.parent.exists():
     import parva_io  # type: ignore # noqa: E402
 
     ROOT = parva_io.ROOT
-    KATHA_DB = ROOT / "Parvas" / "katha.duckdb"
+    KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 
 
 def db_connect():

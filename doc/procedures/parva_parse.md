@@ -75,7 +75,7 @@ For the next agent session: follow this file top to bottom.
 - `helpers/normalize_verses.py` replaces the legacy per-parva
   `Parvas/<X>_Parva/normalize_verses.py` (those are frozen; their DBs live
   in `Parvas/legacy/`). It parses the md `[P.A.V]` tags and REPLACES the
-  parva's rows in `Parvas/shlokas.duckdb` (guard refuses the rewrite when
+  parva's rows in `Parvas/database/shlokas.duckdb` (guard refuses the rewrite when
   the parva already has embedded rows unless `--force`), filling
   `english_folded` inline; `sanskrit` + `embedding` start NULL.
 - Verify row count against the edition's claim:

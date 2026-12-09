@@ -10,7 +10,7 @@ carry. This procedure owns that corpus: parse → apply → embed → serve.
 
 ## Store shape
 
-Table `apparatus` in `Parvas/katha.duckdb` (NOT a new DB — katha_fresh
+Table `apparatus` in `Parvas/database/katha.duckdb` (NOT a new DB — katha_fresh
 rebuilds only `sections`, so apparatus survives story rebuilds):
 
 ```
@@ -91,7 +91,7 @@ granite; `--no-apparatus` disables). The leg skips with a note when
 katha.duckdb is writer-locked — never blocks verse serving.
 
 `embedding_white` (PCA-whitened derivative, `helpers/whiten_apparatus.py`)
-exists in the store + `Parvas/apparatus_whitening.npz` as experiment
+exists in the store + `bench_data/whitening/apparatus_whitening.npz` as experiment
 infrastructure only — **no serving leg reads it** (measured worse
 under fusion and on named queries; design §8). Re-running
 `whiten_apparatus.py --apply` after an embed pass is optional and
@@ -141,7 +141,20 @@ through its spread rows, which is why ±N adhyaya is the honest metric.
   and 598 Vana rows — the only surviving bge apparatus vectors, kept for
   A/B on the Adi subset.
 
-## Backup
+## Backup + maintenance
 
-`helpers/backup_stores.py --keep 3 --verify` covers katha.duckdb (hence
-apparatus) alongside shlokas + doc_index; Makefile: `make db-backup`.
+Active stores live in `Parvas/database/` (katha, shlokas, doc_index).
+
+- `make snapshot` — zstd recovery points for all three stores into
+  repo-root `db-backups/` (gitignored, findata-style) + timestamped
+  `history/` (keep 3), verified (`helpers/backup_stores.py --out
+  db-backups --keep 3 --verify`).
+- `make maint` — `helpers/db_maint.py` (per-store dead-block census →
+  CHECKPOINT + VACUUM + ANALYZE → re-census; locked stores skipped,
+  never blocked on) then `make snapshot`. Dead-space warn threshold:
+  >= 20 MB AND >= 10% of file (post-maint breach exits 1 and points at
+  a swap rebuild — DuckDB VACUUM does not always return freed blocks
+  to the file; the census is the metric, findata `store_sweep.py`
+  doctrine). `make maint-check` runs the read-only census only.
+- `make db-backup` — legacy lane into `Parvas/db-backup/` (named manual
+  backups live there: pre-bge-drop, pre-whiten).

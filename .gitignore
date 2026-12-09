@@ -45,6 +45,10 @@ logs/
 
 # primary-extraction captures (regenerable from source PDF / chat share API)
 Parvas/Adi_Parva/adi_parva_pdftotext.txt
+# Parvas/database/ holds the active *.duckdb stores + whitening npz (derived)
+Parvas/database/
+bench_data/
+db-backups/
 Parvas/db-backup/
 
 Parvas/Vana_Parva/vana_parva_pdftotext.txt

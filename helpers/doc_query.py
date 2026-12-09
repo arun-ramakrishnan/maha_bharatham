@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """doc-query: search the doc leg (design + procedure notes).
 
-Index: Parvas/doc_index.duckdb → doc_index(path, line_no, line_text[, embedding]).
+Index: Parvas/database/doc_index.duckdb → doc_index(path, line_no, line_text[, embedding]).
 v1 lexical via ILIKE; if an embedding column exists and is populated, semantic
 mode ranks by cosine (bge-m3 Q8_0 @ :8734).
 
@@ -28,7 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parva_io  # noqa: E402
 
 ROOT = parva_io.ROOT
-DOC_DB = ROOT / "Parvas" / "doc_index.duckdb"
+DOC_DB = ROOT / "Parvas" / "database" / "doc_index.duckdb"
 DOC_GLOBS = ("doc/design/**/*.md", "doc/procedures/**/*.md")
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 SESSION = requests.Session()

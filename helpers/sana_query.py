@@ -5,7 +5,7 @@ Mirrors the findata-graph helper shape (master_query / convo_query):
 one CLI, several modes, exact typed-key lookups never fall through to
 fuzzy search.
 
-Reads the unified verse store (Parvas/shlokas.duckdb — one `verses`
+Reads the unified verse store (Parvas/database/shlokas.duckdb — one `verses`
 table with a parva column; build via helpers/merge_verses_db.py).
 --parva N scopes everything to one parva (default 1; 0 = all parvas).
 
@@ -217,7 +217,7 @@ def _apparatus_note(vec, k=3):
     leg stays raw — see design §7. The white column/npz remain for
     experiments, not serving.
     """
-    adb = parva_io.PARVAS / "katha.duckdb"
+    adb = parva_io.PARVAS / "database" / "katha.duckdb"
     if not adb.exists():
         return
     try:

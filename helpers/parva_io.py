@@ -20,7 +20,7 @@ SRC_BOOKS = Path("/mnt/scratch/sync/Books/Sanskrit/MahaBharatha")
 
 # unified verse store (merge_verses_db.py): one table, parva column.
 # Per-parva <short>.duckdb files remain as frozen merge inputs.
-SHLOKAS_DB = PARVAS / "shlokas.duckdb"
+SHLOKAS_DB = PARVAS / "database" / "shlokas.duckdb"
 
 # parva number → (dir name, short db name)
 PARVA_MAP = {

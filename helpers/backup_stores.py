@@ -39,12 +39,12 @@ def discover_stores():
     return [p for p in hits if "legacy" not in p.parts]
 
 
-def backup_one(src: Path, keep: int, verify: bool) -> bool:
+def backup_one(src: Path, keep: int, verify: bool, backup_dir: Path) -> bool:
     import duckdb
 
-    BACKUP_DIR.mkdir(parents=True, exist_ok=True)
-    (BACKUP_DIR / "history").mkdir(exist_ok=True)
-    dst = BACKUP_DIR / f"{src.stem}_backup.db"
+    backup_dir.mkdir(parents=True, exist_ok=True)
+    (backup_dir / "history").mkdir(exist_ok=True)
+    dst = backup_dir / f"{src.stem}_backup.db"
     try:
         con = duckdb.connect(str(src), read_only=True)
     except duckdb.IOException as e:
@@ -65,11 +65,11 @@ def backup_one(src: Path, keep: int, verify: bool) -> bool:
                    check=True)
     tmp.unlink()
     ts = time.strftime("%Y%m%d_%H%M%S")
-    hist = BACKUP_DIR / "history" / f"{src.stem}_{ts}.db.zst"
+    hist = backup_dir / "history" / f"{src.stem}_{ts}.db.zst"
     hist.write_bytes(zst.read_bytes())
     if verify:
         subprocess.run(["zstd", "-t", str(zst)], check=True)
-    for old in sorted((BACKUP_DIR / "history").glob(f"{src.stem}_*.db.zst"))[
+    for old in sorted((backup_dir / "history").glob(f"{src.stem}_*.db.zst"))[
         :-keep
     ]:
         old.unlink()
@@ -84,12 +84,16 @@ def main():
                     help="timestamped history copies per store")
     ap.add_argument("--verify", action="store_true",
                     help="test-decompress each archive after writing")
+    ap.add_argument("--out", type=Path, default=BACKUP_DIR,
+                    help="backup directory (default Parvas/db-backup/; "
+                         "make snapshot passes db-backups/)")
     args = ap.parse_args()
     stores = discover_stores()
     if not stores:
         sys.exit("no active stores found under Parvas/")
-    print(f"backup: {len(stores)} stores -> {BACKUP_DIR}")
-    ok = sum(backup_one(p, args.keep, args.verify) for p in stores)
+    out_dir = args.out if args.out.is_absolute() else ROOT / args.out
+    print(f"backup: {len(stores)} stores -> {out_dir}")
+    ok = sum(backup_one(p, args.keep, args.verify, out_dir) for p in stores)
     print(f"done: {ok}/{len(stores)} backed up")
     return 0 if ok == len(stores) else 1
 

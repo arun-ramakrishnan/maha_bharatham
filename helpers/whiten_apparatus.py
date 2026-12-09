@@ -7,12 +7,12 @@ renormalize, rotate by inverse-sqrt eigenvalues) spreads the space out:
 on Parvas/katha_golden.json (41 anchors) cosine-only adhyaya±1 MRR@10
 0.289 -> 0.344, strict hits 4 -> 8 (doc/design/search_enhancements.md §7).
 
-What --apply does, in one writer transaction on Parvas/katha.duckdb:
+What --apply does, in one writer transaction on Parvas/database/katha.duckdb:
   1. fit mu + W on all rows with embedding_granite (same recipe as the
      eval's --whiten: normalize -> center -> renormalize -> whiten,
      eigen floor 1e-6 * max, expected kept dim 383)
   2. (re)create column embedding_white FLOAT[383] and fill it
-  3. write Parvas/apparatus_whitening.npz {mu, W, evals, n} atomically
+  3. write bench_data/whitening/apparatus_whitening.npz {mu, W, evals, n} atomically
 Serving (master_query / sana_query apparatus legs) loads the npz,
 transforms query vectors with it, and scores against embedding_white;
 rows whose white vector is NULL fall back to transforming their granite
@@ -36,8 +36,8 @@ import duckdb
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-KATHA_DB = ROOT / "Parvas" / "katha.duckdb"
-NPZ_PATH = ROOT / "Parvas" / "apparatus_whitening.npz"
+KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
+NPZ_PATH = ROOT / "bench_data" / "whitening" / "apparatus_whitening.npz"
 DIM_WHITE = 383  # eigenvalues > 1e-6*max on the current corpus; asserted at fit
 
 

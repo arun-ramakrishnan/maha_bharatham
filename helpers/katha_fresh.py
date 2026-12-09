@@ -2,7 +2,7 @@
 """katha-fresh: build/refresh the katha story-render index.
 
 Indexes every section (##-heading) of Parvas/**/stories/*.md into
-Parvas/katha.duckdb. One row per section with parva, file, heading,
+Parvas/database/katha.duckdb. One row per section with parva, file, heading,
 verse_range (parsed from the first heading), text, and a bge-m3 Q8_0
 embedding (served @ :8734).
 
@@ -27,7 +27,7 @@ import parva_io  # noqa: E402
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 ROOT = parva_io.ROOT
-KATHA_DB = ROOT / "Parvas" / "katha.duckdb"
+KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 STORIES_GLOB = "**/stories/*.md"
 
 BATCH = 16  # gentle on the shared :8734 server (Sabhā embed3 also uses it)

@@ -26,7 +26,7 @@ import master_query  # noqa: E402 (leg paths + _freshness)
 import doc_query  # noqa: E402 (DOC_DB, _doc_lines)
 
 ROOT = parva_io.ROOT
-DOC_DB = ROOT / "Parvas" / "doc_index.duckdb"
+DOC_DB = ROOT / "Parvas" / "database" / "doc_index.duckdb"
 DOC_GLOBS = ("doc/design/**/*.md", "doc/procedures/**/*.md")
 
 LEGS = ("sana", "katha", "doc")

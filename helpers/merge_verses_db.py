@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-time merge: per-parva verse DBs -> unified Parvas/shlokas.duckdb.
+"""One-time merge: per-parva verse DBs -> unified Parvas/database/shlokas.duckdb.
 
 The per-parva split (adi.duckdb, sabha.duckdb) predates the unified
 katha/doc indexes and drifted (Adi lacks the side embed columns). The
@@ -21,7 +21,7 @@ import duckdb
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parva_io  # noqa: E402
 
-OUT_DB = parva_io.PARVAS / "shlokas.duckdb"
+OUT_DB = parva_io.PARVAS / "database" / "shlokas.duckdb"
 # embed columns in canonical order (missing in a source -> NULL)
 EMBED_COLS = ["embedding", "embedding_gemma", "embedding_gemma512", "embedding_granite"]
 CORE_COLS = ["adhyaya", "verse", "verse_end", "english", "sanskrit", "bori_ce", "page"]
