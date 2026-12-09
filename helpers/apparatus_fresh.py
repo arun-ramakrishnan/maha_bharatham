@@ -418,7 +418,6 @@ def embed_rows(port, batch, timeout, char_budget=16000, concurrency=1,
                 done_before = done
                 done = todo - nulled
                 misses += sum(len(rows) for _, rows, _ in pending) - (done - done_before)
-                batch_no = min(start + len(window), len(packs))
                 window_no = start // concurrency + 1
                 if misses and window_no % 5 == 0:
                     print(f"  WARN {misses} unmatched rows so far", flush=True)

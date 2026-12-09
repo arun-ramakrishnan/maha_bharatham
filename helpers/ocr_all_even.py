@@ -14,9 +14,10 @@ BASE = "/home/arun/Research/findata-graph"
 sys.path.insert(0, BASE)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-import pymupdf  # noqa: E402
-from helpers.pdf.indra_engine import convert as indra_convert  # noqa: E402
-from parva_io import find_pdf, ocr_dir  # noqa: E402
+import pymupdf
+from helpers.pdf.indra_engine import convert as indra_convert
+from parva_io import find_pdf, ocr_dir
+
 
 def main():
     ap = argparse.ArgumentParser()

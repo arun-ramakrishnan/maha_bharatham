@@ -29,11 +29,10 @@ import sys
 from pathlib import Path
 
 import duckdb
-import numpy as np
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
+import parva_io
 
 BATCH = 32
 REQUEST_TIMEOUT = 60

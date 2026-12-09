@@ -15,15 +15,14 @@ Exit codes: 0 all fresh / 1 stale or missing / 2 usage.
 import argparse
 import subprocess
 import sys
-from datetime import datetime, timezone
 from pathlib import Path
 
 import duckdb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
-import master_query  # noqa: E402 (leg paths + _freshness)
-import doc_query  # noqa: E402 (DOC_DB, _doc_lines)
+import doc_query
+import master_query
+import parva_io
 
 ROOT = parva_io.ROOT
 DOC_DB = ROOT / "Parvas" / "database" / "doc_index.duckdb"
@@ -116,6 +115,7 @@ def apply_leg(label):
             r = subprocess.run(
                 [sys.executable, str(Path(__file__).resolve().parent / "sana_fresh.py"),
                  "--apply", "--parva", str(parva)],
+                check=False,
             )
             rc = rc or r.returncode
         return rc
@@ -124,6 +124,7 @@ def apply_leg(label):
         return subprocess.run(
             [sys.executable, str(Path(__file__).resolve().parent / "katha_fresh.py"),
              "--apply"],
+            check=False,
         ).returncode
     if label == "doc":
         return build_doc_index()

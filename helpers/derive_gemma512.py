@@ -18,7 +18,7 @@ import duckdb
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "helpers"))
-import parva_io  # noqa: E402
+import parva_io
 
 MRL = 512
 SRC = "embedding_gemma"

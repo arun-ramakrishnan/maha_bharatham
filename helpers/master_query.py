@@ -34,7 +34,7 @@ import re
 import subprocess
 import sys
 import unicodedata
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import duckdb
@@ -42,8 +42,8 @@ import numpy as np
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import name_aliases  # noqa: E402
-import parva_io  # noqa: E402
+import name_aliases
+import parva_io
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 APPARATUS_URL = "http://127.0.0.1:8733/v1/embeddings"  # granite, apparatus only
@@ -156,7 +156,7 @@ def _sana_chunk_leg(con, qvs, pfilter, ncut):
             "SELECT parva, adhyaya, verse, embedding FROM shloka_chunks "
             "WHERE embedding IS NOT NULL" + pfilter
         ).fetchall()
-    except Exception:
+    except duckdb.Error:
         return []
     if not rows:
         return []
@@ -377,7 +377,7 @@ def search_apparatus(qv, q, topk, exact, aqvs=None, aliases=True, wlex=2.0):
             ).fetchall()
 
         def _tag_extra(r):
-            p_, kind_, adh_, vlo_, vhi_, upa_, title_, _text_ = r[:8]
+            p_, kind_, adh_, vlo_, vhi_, upa_, title_, _text = r[:8]
             rng_ = f"{adh_}.{vlo_}" + (f"–{vhi_}" if vhi_ and vhi_ != vlo_ else "")
             tag_ = f"[aparva {upa_ or ''} {kind_} {rng_}] {title_ or ''}".strip()
             return tag_, f"{PARVA_NAMES.get(p_, 'P' + str(p_))} {rng_}"
@@ -555,7 +555,7 @@ def rrf_fuse(all_hits):
     for hit in all_hits:
         by_leg.setdefault(hit[0], []).append(hit)
     fused = {}
-    for leg, hits in by_leg.items():
+    for hits in by_leg.values():
         for rank, hit in enumerate(hits, 1):
             key = (hit[1], hit[2])
             prev, best = fused.get(key, (0.0, hit))
@@ -639,12 +639,10 @@ def main():
 
     legs = all_legs()
     if args.legs:
-        wanted = set(x.strip() for x in args.legs.split(","))
+        wanted = {x.strip() for x in args.legs.split(",")}
         selected = []
         for l in legs:
-            if l[1] in wanted:
-                selected.append(l)
-            elif any(l[1].startswith(w + ":") for w in wanted):
+            if l[1] in wanted or any(l[1].startswith(w + ":") for w in wanted):
                 selected.append(l)
         legs = selected
         found = {l[1] for l in legs}
@@ -657,7 +655,7 @@ def main():
             return 2
 
     if args.age_guard:
-        now = datetime.now(timezone.utc)
+        now = datetime.now(UTC)
         filtered = []
         for _p, label, db in legs:
             if db is None:
@@ -666,7 +664,7 @@ def main():
             if not leg_exists(db):
                 filtered.append((_p, label, db))
                 continue
-            age_days = (now - datetime.fromtimestamp(Path(db).stat().st_mtime, tz=timezone.utc)).days
+            age_days = (now - datetime.fromtimestamp(Path(db).stat().st_mtime, tz=UTC)).days
             if age_days > args.age_guard:
                 print(f"[age-guard] skipping {label} (index {age_days}d old)", file=sys.stderr)
             else:

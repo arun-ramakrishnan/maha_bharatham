@@ -63,7 +63,7 @@ def parva_info(parva: int) -> tuple[str, Path, Path]:
 
 def md_path(parva: int, parva_dir: Path | None = None):
     """Path to the pdf_pipeline markdown for a parva."""
-    short, pdir, _ = parva_info(parva)
+    _short, pdir, _ = parva_info(parva)
     pdir = parva_dir or pdir
     mds = sorted((pdir / "pdf_pipeline").glob("*.md"))
     if not mds:

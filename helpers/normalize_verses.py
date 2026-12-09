@@ -29,8 +29,8 @@ from pathlib import Path
 import duckdb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import name_aliases  # noqa: E402
-import parva_io  # noqa: E402
+import name_aliases
+import parva_io
 
 # [P.A.V] or [P.A.V–W] or [P.A.V-W] or †-marked, P = parva number
 VERSE_TAG = re.compile(r"\[(\d+)\.(\d+)\.(\d+)(?:[–\-](\d+))?\]")

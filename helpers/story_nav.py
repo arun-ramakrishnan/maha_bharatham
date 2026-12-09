@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
+import parva_io
 
 ROOT = parva_io.ROOT
 COVERAGE = ROOT / "Parvas" / "Adi_Parva" / "stories" / "COVERAGE.md"

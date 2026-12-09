@@ -19,7 +19,7 @@ from pathlib import Path
 import duckdb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
+import parva_io
 
 OUT_DB = parva_io.PARVAS / "database" / "shlokas.duckdb"
 # embed columns in canonical order (missing in a source -> NULL)

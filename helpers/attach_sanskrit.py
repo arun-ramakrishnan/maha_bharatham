@@ -22,12 +22,13 @@ Usage:
 import argparse
 import re
 import sys
+from itertools import pairwise
 from pathlib import Path
 
 import duckdb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
+import parva_io
 
 DEV = str.maketrans("०१२३४५६७८९", "0123456789")
 
@@ -71,7 +72,7 @@ def chapter_seeds(page_map):
     for pg in sorted(page_map):
         first.setdefault(page_map[pg], pg)
     adhs = sorted(first)
-    for a, b in zip(adhs, adhs[1:]):
+    for a, b in pairwise(adhs):
         if not (a < b and first[a] < first[b]):
             raise ValueError(
                 f"non-monotonic seed map: adhyaya {a} page {first[a]} vs "
@@ -134,7 +135,7 @@ def main():
                     help="exit 1 when the census is suspicious (see docstring)")
     args = ap.parse_args()
 
-    short, parva_dir, _legacy_db = parva_io.parva_info(args.parva)
+    _short, parva_dir, _legacy_db = parva_io.parva_info(args.parva)
     md = args.md or parva_io.md_path(args.parva, parva_dir)
     ocr = args.ocr_dir or parva_io.ocr_dir(args.parva, parva_dir)
 

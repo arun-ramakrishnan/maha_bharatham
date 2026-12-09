@@ -15,9 +15,7 @@ Usage:
 Exit codes: 0 ok, 1 index missing/stale, 2 usage.
 """
 import argparse
-import re
 import sys
-from datetime import datetime, timezone
 from pathlib import Path
 
 import duckdb
@@ -25,7 +23,7 @@ import numpy as np
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
+import parva_io
 
 ROOT = parva_io.ROOT
 DOC_DB = ROOT / "Parvas" / "database" / "doc_index.duckdb"

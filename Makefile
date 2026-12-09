@@ -88,7 +88,7 @@ preflight:
 	$(PY) $(H)/render_extract.py --parva $(PARVA) --preflight-only
 
 apparatus-check:
-	$(PY) $(H)/apparatus_fresh.py --check
+	$(PY) $(H)/apparatus_fresh.py
 
 db-backup:
 	$(PY) $(H)/backup_stores.py --keep 3 --verify

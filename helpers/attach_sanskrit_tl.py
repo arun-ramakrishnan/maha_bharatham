@@ -34,14 +34,14 @@ import duckdb
 import pymupdf
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
-from attach_sanskrit import build_page_map, chapter_seeds  # noqa: E402
-from fix_sanskrit import pattern_fix  # noqa: E402
+import parva_io
+from attach_sanskrit import build_page_map, chapter_seeds
+from fix_sanskrit import pattern_fix
 
 DEV = str.maketrans("०१२३४५६७८९", "0123456789")
 UNDEV = {str(i): c for i, c in enumerate("०१२३४५६७८९")}
 MARK = re.compile(r"॥\s*([०-९]+)\s*॥")
-BLOCK = re.compile(r"===== PDF page (\d+) =====(.*?)(?====== PDF page |\Z)", re.S)
+BLOCK = re.compile(r"===== PDF page (\d+) =====(.*?)(?====== PDF page |\Z)", re.DOTALL)
 APPARATUS = re.compile(r"\[BORI CE[^\]]*\]|\$\$[^$]*\$\$")
 SEG = re.compile(r"([^॥]{5,}?)\s*॥\s*[०-९]+\s*॥")
 AGREE_MIN = 0.60

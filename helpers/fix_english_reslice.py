@@ -17,10 +17,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import parva_io  # noqa: E402
-from render_extract import parse_md  # noqa: E402
-
-import duckdb  # noqa: E402
+import duckdb
+import parva_io
+from render_extract import parse_md
 
 _PREFIX = re.compile(r"^\*\*\[\d+\.\d+\.\d+\]\*\* ?")
 _COLOPHON = re.compile(r"\*\*_Thus ends .*$")

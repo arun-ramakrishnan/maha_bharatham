@@ -17,7 +17,6 @@ Modes:
 Exit codes: 0 ok; 1 index missing ifstale; 2 usage error.
 """
 import argparse
-import re
 import sys
 from pathlib import Path
 
@@ -29,7 +28,7 @@ SESSION = requests.Session()
 SESSION.trust_env = False  # localhost llama-server: never route via env http_proxy
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
+import parva_io
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 ROOT = parva_io.ROOT
@@ -39,7 +38,7 @@ MISSING_HINT = "run `katha_fresh.py --apply` to build the index"
 # Fallback to default root when parva_io is importable but ROOT missing
 if not KATHA_DB.parent.exists():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-    import parva_io  # type: ignore # noqa: E402
+    import parva_io  # type: ignore
 
     ROOT = parva_io.ROOT
     KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"

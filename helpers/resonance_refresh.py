@@ -26,11 +26,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import parva_io  # noqa: E402
-
-import duckdb  # noqa: E402
-import numpy as np  # noqa: E402
-import requests  # noqa: E402
+import duckdb
+import numpy as np
+import parva_io
+import requests
 
 SECTION = "**Embedding-confirmed resonances:**"
 URL = "http://127.0.0.1:8734/v1/embeddings"
@@ -207,7 +206,7 @@ def rewrite_file(path, rows, V, min_sim=0.35, max_probes=12, topn=5):
             continue
         echo = alts[0]
         er, ea, ev, etxt = rows[echo]
-        efrag, es = best_sentence(etxt, qv, V, rows, echo)
+        efrag, _es = best_sentence(etxt, qv, V, rows, echo)
         s = float(sims[echo])
         lines.append(
             f"- {er}.{ea}.{ev} (sim {s:.3f}) — \"{efrag}\""

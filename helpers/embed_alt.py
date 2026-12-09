@@ -18,7 +18,7 @@ import duckdb
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "helpers"))
-import parva_io  # noqa: E402
+import parva_io
 
 BATCH = 32
 REQUEST_TIMEOUT = 60

@@ -15,7 +15,6 @@ The embedding loop uses ORDER BY rowid (the Sabhā lesson).
 """
 import argparse
 import sys
-from datetime import datetime, timezone
 from pathlib import Path
 
 import duckdb
@@ -23,7 +22,7 @@ import numpy as np
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
+import parva_io
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 ROOT = parva_io.ROOT
@@ -50,13 +49,13 @@ def discover_stories():
         parts = rel.parts
         parva = 0
         try:
-            short, _dir, _db = parva_io.parva_info(0)
-        except Exception:
-            short = None
+            _short, _dir, _db = parva_io.parva_info(0)
+        except KeyError:
+            _short = None
         # map dir name -> parva number
         for n in (1, 2):
             try:
-                short, _dir, _db = parva_io.parva_info(n)
+                _short, _dir, _db = parva_io.parva_info(n)
             except KeyError:
                 continue
             if len(parts) > 1 and parts[1] == _dir.name:
@@ -89,7 +88,7 @@ def sectionize(path):
                 yield current, "\n".join(buf).strip()
             current = line[3:].strip()
             buf = []
-        elif line.startswith("# ") or line.startswith("### "):
+        elif line.startswith(("# ", "### ")):
             continue
         else:
             buf.append(line)

@@ -35,7 +35,6 @@ Parvas/db-backup/shlokas_backup.pre-sanskrit-fix.db.
 """
 import argparse
 import re
-import shutil
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -43,7 +42,7 @@ from pathlib import Path
 import duckdb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parva_io  # noqa: E402
+import parva_io
 
 DB = parva_io.SHLOKAS_DB
 BACKUP = Path("/home/arun/Research/sanathanam/Parvas/db-backup/shlokas_backup.pre-sanskrit-fix.db")

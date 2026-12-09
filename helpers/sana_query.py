@@ -33,8 +33,8 @@ SESSION = requests.Session()
 SESSION.trust_env = False  # localhost llama-server: never route via env http_proxy
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import name_aliases  # noqa: E402
-import parva_io  # noqa: E402
+import name_aliases
+import parva_io
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 APPARATUS_URL = "http://127.0.0.1:8733/v1/embeddings"  # granite, apparatus only
@@ -321,7 +321,7 @@ def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None,
     fused = _rrf_topk(legs, topk=k, wlex=wlex)
     meta_by_key = {(r[0], r[1], r[2]): r for r in rows}
     for kx, fscore in fused:
-        rparva, adh, v, vend, en, skt, _folded, _emb = meta_by_key[kx]
+        rparva, adh, v, _vend, en, skt, _folded, _emb = meta_by_key[kx]
         sim = sim_by_key.get(kx)
         score = f"sim={sim:.3f}" if sim is not None else "lex"
         print(f"[{rparva}.{adh}.{v}] {score} rrf={fscore:.4f}")
