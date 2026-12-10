@@ -4,7 +4,7 @@
 The apparatus cosine space is heavily anisotropic (row-pair cosines sit
 in a ~0.83–0.87 band), so rank is decided by noise. Whitening (center,
 renormalize, rotate by inverse-sqrt eigenvalues) spreads the space out:
-on Parvas/katha_golden.json (41 anchors) cosine-only adhyaya±1 MRR@10
+on Parvas/eval/katha_golden.json (41 anchors) cosine-only adhyaya±1 MRR@10
 0.289 -> 0.344, strict hits 4 -> 8 (doc/design/search_enhancements.md §7).
 
 What --apply does, in one writer transaction on Parvas/database/katha.duckdb:
@@ -21,7 +21,7 @@ granite — this script is purely additive over embedding_granite.
 
 Re-run after every apparatus embed pass (the transform is corpus-wide):
   helpers/apparatus_fresh.py --embed ... && helpers/whiten_apparatus.py --apply
-Take a backup before the first apply (Parvas/db-backup/).
+Take a backup before the first apply (db-backups/).
 
 Modes:
   --check   fit + report (dims, eigen range, white census), no writes

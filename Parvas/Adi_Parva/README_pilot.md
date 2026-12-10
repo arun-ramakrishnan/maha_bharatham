@@ -34,5 +34,7 @@ python3 verse_fetch.py 1.174.4   # exact key lookup
 ## Notes
 - duckdb is single-writer: never run two scripts on `adi.duckdb` at once (embed holds the lock).
 - `page` column maps English spread to PDF page; Sanskrit pages are even and one ahead.
-- Embedding backend: `helpers/llama_bge_servers.sh` serves `../models/bge-m3-q8_0.gguf` (Q8_0, 1024-d) on :8734 — required for embed/query/eval. ONNX fallback was removed (2026-12-06).
+- Embedding backend: `helpers/llama_servers.sh` (generic leg manager) serves
+  `../models/bge-m3-q8_0.gguf` (Q8_0, 1024-d) on :8734 (`make bge-server`;
+  the A/B granite-embedding-97m-r2 leg is :8735, `make granite-server`) — required for embed/query/eval. ONNX fallback was removed (2026-12-06).
 - The canonical front door is `helpers/sana_query.py` and `helpers/sana_fresh.py` (see `Makefile`).

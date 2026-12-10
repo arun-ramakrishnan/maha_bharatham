@@ -8,7 +8,7 @@ Legs (v1):
   doc    — design/procedure docs (Parvas/database/doc_index.duckdb, `doc_index` table)
 
 Semantic mode embeds the query via bge-m3 Q8_0 (:8734) for verse/katha/doc,
-and via granite (:8733, 384-d) for the apparatus leg only (operator ruling
+and via granite (:8735, 384-d) for the apparatus leg only (operator ruling
 2026-12-08), ranks each leg's rows by cosine similarity, and groups hits by
 leg.  --flat
 merges into one score-ranked list.  --exact switches to lexical ILIKE
@@ -46,7 +46,7 @@ import name_aliases
 import parva_io
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
-APPARATUS_URL = "http://127.0.0.1:8733/v1/embeddings"  # granite, apparatus only
+APPARATUS_URL = "http://127.0.0.1:8735/v1/embeddings"  # granite, apparatus only
 ROOT = parva_io.ROOT
 KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 DOC_DB = ROOT / "Parvas" / "database" / "doc_index.duckdb"
@@ -123,7 +123,7 @@ def embed_query(q, url=HTTP_URL, dim=1024):
 
 
 def embed_apparatus_query(q):
-    """Query vector for the granite-only apparatus leg (384-d, :8733)."""
+    """Query vector for the granite-only apparatus leg (384-d, :8735)."""
     v = embed_query(q, url=APPARATUS_URL, dim=384)
     if len(v) != 384:
         raise RuntimeError(f"apparatus query dim {len(v)} != 384")
@@ -323,7 +323,7 @@ def search_apparatus(qv, q, topk, exact, aqvs=None, aliases=True, wlex=2.0):
 
     Lives in katha.duckdb's `apparatus` table (see helpers/apparatus_fresh.py)
     — separate leg because its rows are story-unit prose, not verses.
-    Semantic scoring uses the GRANITE column only (:8733 query vector);
+    Semantic scoring uses the GRANITE column only (:8735 query vector);
     all other legs keep their bge-m3 vectors (:8734).
 
     `aqvs` (alias variants) are scored max-over-variants like the verse leg.
@@ -351,7 +351,7 @@ def search_apparatus(qv, q, topk, exact, aqvs=None, aliases=True, wlex=2.0):
         return [("apparatus", None, f"index missing ({KATHA_DB})", 0.0, "")]
     vecs = [v for v in (aqvs or []) if v is not None] or ([qv] if qv is not None else [])
     if not exact and not vecs:
-        return [("apparatus", None, "granite query vector unavailable (:8733)", 0.0, "")]
+        return [("apparatus", None, "granite query vector unavailable (:8735)", 0.0, "")]
     con = _connect(KATHA_DB)
     if con is None:
         return [("apparatus", None, "locked (writer busy)", 0.0, "")]

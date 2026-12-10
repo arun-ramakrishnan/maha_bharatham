@@ -163,7 +163,7 @@ slices) rebuilt the chunks. Lesson: **repairs must land in the
 unified store, and census after every re-ingest.**
 
 **Repair: `helpers/fix_sanskrit.py`** (backup to
-`Parvas/db-backup/shlokas_backup.pre-sanskrit-fix.db` first; `--dry-run`
+`db-backups/shlokas_backup.pre-sanskrit-fix.db` first; `--dry-run`
 reports, `--apply` writes in one transaction):
 
 1. **Clean split** — identical chunk across a consecutive
@@ -270,7 +270,7 @@ Lessons:
   operator ruling):** 43 rows repaired via the `READING` tier in
   `helpers/fix_sanskrit.py` (substring-level entries, each guarded on
   `old` being in the cell), backups
-  `Parvas/db-backup/shlokas_backup.pre-gloss-repair.db` +
+  `db-backups/shlokas_backup.pre-gloss-repair.db` +
   `.pre-gloss-repair-2.db`, re-embedded (`embedding_missing=0`), baseline
   re-adopted. Post-repair gloss census: Adi hit=2209 near=93 mismatch=66
   (was 104), Sabha hit=35 near=1 mismatch=3 (was 5, only 35 gloss-bearing
@@ -348,7 +348,7 @@ Lessons:
 - **Vana restores/shifts close-out (2026-12-09, operator ruling m06579:
   proceed with restores/shifts; English side may be edited for dups):**
   43 Sanskrit rows repaired (backup
-  `Parvas/db-backup/shlokas_backup.pre-vana-restores.db`; permanent
+  `db-backups/shlokas_backup.pre-vana-restores.db`; permanent
   `READING` entries in `helpers/fix_sanskrit.py`, applied via
   `--keys-file`; `embedding_missing=0` after): 24 tail-only fragments
   restored to their full page verses (3.21.29, 3.26.11, 3.37.19, 3.136.14,
@@ -497,7 +497,7 @@ serve a stale vector. After applying, re-embed, then
 
 - ONE embed job at a time against :8734 (operator law) — new parvas queue
   behind whatever is running.
-- Requires the serving leg: `helpers/llama_bge_servers.sh status` (bge-m3
+- Requires the serving leg: `helpers/llama_servers.sh status bge` (bge-m3
   Q8_0 GGUF on :8734). If down: `make bge-server`.
 - Embeds `english [SEP] sanskrit` (bilingual) in checkpointed batches of 32.
 - Only NULL embedding rows are processed (resumable).

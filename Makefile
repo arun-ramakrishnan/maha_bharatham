@@ -4,7 +4,7 @@ H = helpers
 # for query/exact); eval defaults to Sabha (2, the RRF trial set).
 PARVA ?= 0
 
-.PHONY: help bge-server bge-status bge-stop query exact eval \
+.PHONY: help bge-server bge-status bge-stop granite-server granite-status granite-stop query exact eval \
         sana-check sana-apply katha-check katha-fresh katha-query \
         doc-fresh doc-query master-query search-fresh \
         ingest-check preflight \
@@ -13,9 +13,13 @@ PARVA ?= 0
 help:
 	@echo "sanathanam tooling (unified store Parvas/database/shlokas.duckdb + katha + doc + git legs):"
 	@echo ""
-	@echo "  make bge-server      Start bge-m3 Q8_0 llama-server leg (:8734)"
+	@echo "  make bge-server      Start bge-m3 Q8_0 llama-server leg (:8734, 1024-d)"
 	@echo "  make bge-status      Health probe: process + port + embedding dims"
 	@echo "  make bge-stop        Stop the leg (exact PID TERM)"
+	@echo "  make granite-server  Start granite-embedding-97m-r2 leg (:8735, 384-d) — embed_alt A/B leg"
+	@echo "  make granite-status  Health probe for the granite leg"
+	@echo "  make granite-stop    Stop the granite leg"
+	@echo "                       (both legs via helpers/llama_servers.sh; bare args = all legs)"
 	@echo '  make query Q="..."   Semantic verse search (PARVA=0 all parvas, PARVA=N to scope)'
 	@echo '  make exact K=2.70.16 Typed-key verse lookup (PARVA=0 all, else per-parva)'
 	@echo "  make eval            Golden-set eval, MRR@10 (PARVA=2 Sabha default, RRF serving shape)"
@@ -36,13 +40,22 @@ help:
 	@echo "  make snapshot               zstd recovery points into db-backups/ (gitignored)"
 
 bge-server:
-	$(H)/llama_bge_servers.sh start
+	$(H)/llama_servers.sh start bge
 
 bge-status:
-	$(H)/llama_bge_servers.sh status
+	$(H)/llama_servers.sh status bge
 
 bge-stop:
-	$(H)/llama_bge_servers.sh stop
+	$(H)/llama_servers.sh stop bge
+
+granite-server:
+	$(H)/llama_servers.sh start granite
+
+granite-status:
+	$(H)/llama_servers.sh status granite
+
+granite-stop:
+	$(H)/llama_servers.sh stop granite
 
 query:
 	$(PY) $(H)/sana_query.py --parva $(PARVA) "$(Q)"

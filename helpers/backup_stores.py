@@ -9,8 +9,8 @@ on connect — that is a normal "busy", logged and skipped, never a
 backup failure.
 
 Layout (mirrors findata db-backup/):
-  Parvas/db-backup/<name>_backup.db.zst      last-good, overwritten
-  Parvas/db-backup/history/<name>_<ts>.zst   timestamped, last N kept
+  db-backups/<name>_backup.db.zst            last-good, overwritten
+  db-backups/history/<name>_<ts>.zst         timestamped, last N kept
 
 Usage:
   python3 helpers/backup_stores.py             # backup all stores
@@ -29,7 +29,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BACKUP_DIR = ROOT / "Parvas" / "db-backup"
+BACKUP_DIR = ROOT / "db-backups"
 HISTORY_KEEP = 3
 
 # discovered: every active store under Parvas/ (legacy/ excluded)
@@ -85,8 +85,8 @@ def main():
     ap.add_argument("--verify", action="store_true",
                     help="test-decompress each archive after writing")
     ap.add_argument("--out", type=Path, default=BACKUP_DIR,
-                    help="backup directory (default Parvas/db-backup/; "
-                         "make snapshot passes db-backups/)")
+                    help="backup directory (default db-backups/; "
+                         "--out overrides)")
     args = ap.parse_args()
     stores = discover_stores()
     if not stores:

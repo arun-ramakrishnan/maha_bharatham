@@ -3,11 +3,11 @@
 summaries, chapter summaries) from the per-parva pdftotext raw into
 Parvas/database/katha.duckdb `apparatus`, then embed.
 
-Operator ruling 2026-12-08: granite (:8733, 384-d) is the ONLY model for
+Operator ruling 2026-12-08: granite (:8735, 384-d) is the ONLY model for
 apparatus — its rows are long editorial prose, where bge-m3's 1024-d model
 ran at ~0.2–0.4 rows/s on this 4-core box. The legacy bge-m3 column
 `embedding FLOAT[1024]` was deprecated and DROPPED (backup:
-Parvas/db-backup/katha_backup.pre-bge-drop.db); granite owns the single
+db-backups/katha_backup.pre-bge-drop.db); granite owns the single
 `embedding_granite FLOAT[384]` column. Verse/katha/doc legs stay on bge.
 
 Design: doc/design/search_enhancements.md §6 (P4.2). The apparatus is
@@ -28,7 +28,7 @@ Modes:
   --check   parse + report counts/samples, no writes (default)
   --apply   parse + rebuild the apparatus table (re-embeds only new rows:
             embeddings carried over by natural key)
-  --embed   embed rows WHERE embedding_granite IS NULL (granite :8733,
+  --embed   embed rows WHERE embedding_granite IS NULL (granite :8735,
             384-d). One DB writer; --concurrency N sends N POSTs in flight
             to the shared server — operator ruling 2026-12-08.
 
@@ -453,7 +453,7 @@ def main():
                     help="write the parsed rows into katha.duckdb")
     ap.add_argument("--embed", action="store_true",
                     help="embed rows missing embeddings")
-    ap.add_argument("--port", type=int, default=8733)
+    ap.add_argument("--port", type=int, default=8735)
     ap.add_argument("--batch", type=int, default=BATCH)
     ap.add_argument("--timeout", type=int, default=300,
                     help="per-POST timeout seconds (long texts need headroom)")

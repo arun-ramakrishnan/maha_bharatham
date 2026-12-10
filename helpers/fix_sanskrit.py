@@ -31,7 +31,7 @@ Usage:
   .venv/bin/python3 helpers/fix_sanskrit.py --dry-run [--report FILE]
   .venv/bin/python3 helpers/fix_sanskrit.py --apply   [--report FILE]
 --apply refuses to run unless the backup exists at
-Parvas/db-backup/shlokas_backup.pre-sanskrit-fix.db.
+db-backups/shlokas_backup.pre-sanskrit-fix.db.
 """
 import argparse
 import json
@@ -46,7 +46,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parva_io
 
 DB = parva_io.SHLOKAS_DB
-BACKUP = Path("/home/arun/Research/sanathanam/Parvas/db-backup/shlokas_backup.pre-sanskrit-fix.db")
+BACKUP = Path("/home/arun/Research/sanathanam/db-backups/shlokas_backup.pre-sanskrit-fix.db")
 MARK = re.compile(r"॥\s*([०-९]+)\s*॥")
 DEV = str.maketrans("०१२३४५६७८९", "0123456789")
 
@@ -402,6 +402,38 @@ READING = [
     (3, 165, 5, 'तस्मिन्नगेन्द्रे वसतां तु तेषां महात्मनां सद्भतमास्थितानाम्। रतिः प्रमोदश्च बभूव तेषामाकाङ्गतां दर्शनमर्जुनस्य ॥ ५ ॥', 'साक्षात्कुबेरेण कृताश्च तस्मि- न्नगोत्तमे संवृतकूटगुल्माः। कादम्बकारण्डवहंसजुष्टाः पद्माकुलाः पुष्करिणीरपश्यन् ॥ ५ ॥'),
     # 3.170.15: EN-verse restore (EN gloss verbatim on page; cell held adjacent verse)
     (3, 170, 15, 'निवातकवचा नाम दानवा मम शत्रवः। समुद्रकुक्षिमाश्रित्य दुर्गे प्रतिवसन्त्युत ॥ १५ ॥', 'अभेद्यं कवचं चेदं स्पर्शरूपवदुत्तमम्। अजरां ज्यामिमां चापि गाण्डीवे समयोजयत् ॥ १५ ॥'),
+    # 2026-12-10 Adi 1.16 story-render pass: gloss+BORI 1.14.x witnessed
+    # single-glyph garbles. Kept as correct sandhi/real readings:
+    # v3 निरतस्तव, आचष्टैतद्यथाऽऽख्यानं; v12 धार्यौ, गर्भाविति (गर्भौ+इति);
+    # v14 दशतीर्दश (gloss "ten hundreds of eggs", BORI 1.14.12);
+    # v22 करिष्यस्यनङ्गं (kariṣyasi+anaṅgaṃ i+a→ya), धीरया (gloss verbatim).
+    # v5 ब्रह्मान्रजापतिसुते flagged unresolved print anomaly (BORI 1.14.5
+    # shape matches; apparatus silent) — kept verbatim.
+    (1, 16, 2, 'श्वक्ष्णाक्षरपदं', 'श्लक्ष्णाक्षरपदं'),  # gloss ślakṣṇākṣara-padam; same family as 1.50.26
+    (1, 16, 3, 'पिता तेत्वं', 'पिता ते त्वं'),  # apparatus p474: digitized KM fuses तेत्वं for ते त्वं
+    (1, 16, 5, 'आस्तां भगिन्यौ', 'आसां भगिन्यौ'),  # gloss "these" (āsāṃ); आस्तां not a word
+    (1, 16, 5, 'समुपेतेऽद्धुतेऽनघ', 'समुपेतेऽद्भुतेऽनघ'),  # gloss 'dbhute; BORI 1.14.5
+    (1, 16, 6, 'कद्रश्च विनता', 'कद्रूश्च विनता'),  # gloss kadrūś ca; BORI 1.14.6 कद्रू
+    (1, 16, 7, 'धर्मपत्रीभ्यां', 'धर्मपत्नीभ्यां'),  # gloss "lawful wives" (dharmapatnībhyaḥ)
+    (1, 16, 8, 'वरखियौ', 'वराण्यौ'),  # BORI 1.14.7–8 वराण्यौ (the two boon-seekers)
+    (1, 16, 8, 'वन्ने कद्रूः', 'वव्रे कद्रूः'),  # BORI वव्रे; gloss "Kadrū chose"
+    (1, 16, 9, 'विनता वन्ने', 'विनता वव्रे'),  # BORI 1.14.8 वव्रे; gloss "Vinatā chose"
+    (1, 16, 13, 'वरसन्तुष्टे', 'वरसंतुष्टे'),  # page 478 + BORI 1.14.11 संतुष्टे; pure purity-check catch
+    (1, 16, 17, 'न व्यद्ृश्यत', 'न व्यदृश्यत'),  # spacing artifact द्ृ→दृ
+    (1, 16, 17, 'त्रीडिता', 'व्रीडिता'),  # gloss vrīḍitā "filled with shame"; BORI व्रीड
+    (1, 16, 19, 'क्रोधसंख्धः', 'क्रोधसंरब्धः'),  # gloss krodha-saṃrabdhaḥ "inflamed with wrath"
+    (1, 16, 24, 'दछ्ठा तमरुणं', 'ददर्श तमरुणं'),  # gloss "beheld"; KM† दृर्; udyan sahasrāṃśuḥ beheld Aruṇa
+    (1, 16, 28, 'भूगुशार्दूल', 'भृगुशार्दूल'),  # gloss "tiger among the Bhṛgus"; BORI 1.14.23 भृगु; same as 1.15.11
+    # 2026-12-10 Adi 1.17 story-render pass: gloss+BORI 1.15.x witnessed.
+    # v13 मन्थध्वयुदधिं KEPT — both KM print (page 490) and BORI 1.15.13 show
+    # यु-संधि shape (edition spelling precedent, like 1.15.1 dhakṣyaty).
+    (1, 17, 8, 'नानापतगस्वैश्च', 'नानापतगसङ्घैश्च'),  # gloss nānā-pataga-saṅghaiś ca; BORI 1.15.8
+    (1, 17, 9, 'बहुरत्राचितं', 'बहुरत्नाचितं'),  # gloss bahu-ratnācitaṃ śubham; BORI 1.15.9
+    (1, 17, 9, 'अनन्तकल्पमद्धन्धं', 'अनन्तकल्पमद्वन्द्वं'),  # gloss advandvam; BORI 1.15.9
+    # 1.17.12: KM print + BORI 1.15.12 both spell देवैरसुरसङ्घैश्च WITHOUT separate
+    # अ — correct sandhi: visarga→र् then र्+अ merges into bare र (r+a = ra, र's
+    # inherent vowel IS the a). NEVER re-insert अ here (my first attempt did; reverted).
+    (1, 17, 12, 'देवैरअसुरसङ्घैश्च', 'देवैरसुरसङ्घैश्च'),  # revert over-correction; gloss devair asura-saṅghaiś ca; BORI 1.15.12
 
 ]
 

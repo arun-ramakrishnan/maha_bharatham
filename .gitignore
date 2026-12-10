@@ -1,7 +1,7 @@
 # ---- derived / heavy artifacts (regenerable from source PDFs) ----
 
 # Model weights (GGUF, ONNX) — not code; re-obtainable
-models/
+models
 *.gguf
 *.onnx
 *.onnx_data
@@ -48,8 +48,7 @@ Parvas/Adi_Parva/adi_parva_pdftotext.txt
 # Parvas/database/ holds the active *.duckdb stores + whitening npz (derived)
 Parvas/database/
 bench_data/
-db-backups/
-Parvas/db-backup/
+db-backups
 
 Parvas/Vana_Parva/vana_parva_pdftotext.txt
 Parvas/Sabha_Parva/sabha_parva_pdftotext.txt

@@ -16,7 +16,7 @@ identically.
 
 `--apparatus` evaluates the editorial apparatus instead of verses: rows
 live in `Parvas/database/katha.duckdb` → `apparatus` (chapter openings, spread
-summaries, commentary), scored on `embedding_granite` (384-d, :8733 —
+summaries, commentary), scored on `embedding_granite` (384-d, :8735 —
 operator ruling 2026-12-08: apparatus is granite-only). Its keys are
 `(parva, kind, adhyaya, verse_lo)` because the three kinds can share a
 verse range; golden entries are `[parva, kind, adhyaya, verse_lo]`.
@@ -43,7 +43,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "helpers"))
 import parva_io  # noqa: E402
 import name_aliases  # noqa: E402
 
-PORTS = {"bge": 8734, "gemma": 8732, "gemma512": 8732, "granite": 8733}
+PORTS = {"bge": 8734, "gemma": 8732, "gemma512": 8732, "granite": 8735}
 MRL = {"gemma": 768, "gemma512": 512}
 KATHA_DB = parva_io.SHLOKAS_DB.parent / "katha.duckdb"
 

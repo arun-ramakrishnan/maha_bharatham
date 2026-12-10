@@ -23,7 +23,7 @@ discussions (see `Parvas/Adi_Parva/stories/*.md` for exemplars).
 - Python: `.venv/bin/python3` (local venv; deps already installed)
 - Corpus DB per parva: `Parvas/<Name>_Parva/<short>.duckdb`
   (e.g. `Parvas/Adi_Parva/adi.duckdb`)
-- Embedding server: `helpers/llama_bge_servers.sh status` (bge-m3 Q8_0 on
+- Embedding server: `helpers/llama_servers.sh status bge` (bge-m3 Q8_0 on
   :8734) — start with `make bge-server` if down
 - Pipeline Makefile targets are PARVA-aware: `make query/exact/normalize/
   attach/embed/eval PARVA=N`

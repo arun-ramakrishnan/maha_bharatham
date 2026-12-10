@@ -255,7 +255,7 @@ this section records the design findings and decisions.
 `Parvas/katha.duckdb` → `apparatus` on `embedding_granite` (384-d,
 :8733), reusing the verse eval's top-10/MRR code with `--rrf` /
 `--lex` / `--window` / `--aliases` semantics intact. Golden set:
-`Parvas/katha_golden.json`, 41 hand-verified anchors
+`Parvas/eval/katha_golden.json`, 41 hand-verified anchors
 (`[parva, kind, adhyaya, verse_lo]`; 26 initial + 15 added mid-pass).
 Queries are deliberately name-free paraphrases — a hard regime, since
 real queries carry the proper nouns the lexical leg latches onto. Two
@@ -268,7 +268,7 @@ tune/holdout first.
 
 **Was granite a downgrade from bge? No evidence of it.** Like-for-like
 A/B on the only surviving bge sample — Adi subset, 6 anchors, 6,785
-rows (the pre-drop backup `Parvas/db-backup/katha_backup.pre-bge-drop.db`
+rows (the pre-drop backup `db-backups/katha_backup.pre-bge-drop.db`
 is the sole holder of bge apparatus vectors): strict 0/6 for both
 models; adhyaya±1 MRR granite 0.667 (hit@1 3/6, hit@3 5/6) vs bge
 0.565 (hit@1 2/6, hit@3 4/6). Chapter rows never win outright under
@@ -379,7 +379,7 @@ informative snippet.
 `helpers/whiten_apparatus.py --apply` fitted PCA whitening (383/384
 dims kept, eigen floor 1e-6·max) into `embedding_white FLOAT[383]` +
 `Parvas/apparatus_whitening.npz` (backup first:
-`Parvas/db-backup/katha_backup.pre-whiten.db`); stored-white eval
+`db-backups/katha_backup.pre-whiten.db`); stored-white eval
 reproduces the on-the-fly numbers exactly (0.091 / 0.344).
 `apparatus_fresh.py` carries `embedding_white` by natural key on
 per-parva replace (verified on a scratch DB copy: 2,689/2,689 Sabha

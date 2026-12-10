@@ -37,7 +37,7 @@ import name_aliases
 import parva_io
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
-APPARATUS_URL = "http://127.0.0.1:8733/v1/embeddings"  # granite, apparatus only
+APPARATUS_URL = "http://127.0.0.1:8735/v1/embeddings"  # granite, apparatus only
 # any parva prefix: "2.70.16", "70.16"
 KEY_RE = re.compile(r"^(?:\d+\.)?(\d+)\.(\d+)$")
 RRF_K = 60
@@ -65,7 +65,7 @@ def embed_http(texts):
 
 
 def embed_apparatus_http(text):
-    """Query vector for the granite apparatus leg only (384-d, :8733)."""
+    """Query vector for the granite apparatus leg only (384-d, :8735)."""
     r = SESSION.post(APPARATUS_URL, json={"input": [text]}, timeout=120)
     r.raise_for_status()
     v = np.array([d["embedding"] for d in r.json()["data"]])[0]
@@ -204,7 +204,7 @@ def _chunk_leg(db, vecs, ncut):
 def _apparatus_note(vec, k=3):
     """Top apparatus notes for a GRANITE query vector (katha.duckdb).
 
-    Reads `embedding_granite FLOAT[384]` only (:8733); other legs keep
+    Reads `embedding_granite FLOAT[384]` only (:8735); other legs keep
     their bge-m3 vectors. Displayed as narrative context under the verse
     hits — never fused into verse ranks (different key space). Skips with
     a note when the store is locked (writer held by an embed/rebuild).
@@ -334,7 +334,7 @@ def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None,
         try:
             _apparatus_note(embed_apparatus_http(q))
         except (requests.RequestException, RuntimeError) as e:
-            print(f"(apparatus context skipped: granite :8733 — {e})")
+            print(f"(apparatus context skipped: granite :8735 — {e})")
     db.close()
     return 0
 

@@ -23,7 +23,7 @@ rendering runbook).
 | exact fetch | `Parvas/Adi_Parva/verse_fetch.py` | typed-key exact lookup (pilot-era) |
 | semantic query | `Parvas/Adi_Parva/verse_query.py` | cosine top-k (pilot-era) |
 | golden eval | `Parvas/Adi_Parva/eval_golden.py` | MRR@10 over 14 golden queries |
-| server manager | `helpers/llama_bge_servers.sh` | start/stop/restart/status for :8734 leg |
+| server manager | `helpers/llama_servers.sh` | start/stop/restart/status, leg-table driven: bge (:8734) + granite (:8735) |
 | query front door | `helpers/sana_query.py` | unified exact+semantic+status CLI (source verses) |
 | refresh | `helpers/sana_fresh.py` | check/apply drift (search-fresh equivalent) |
 | story-render index | `helpers/katha_fresh.py` + `Parvas/katha.duckdb` | section-level index of `stories/*.md` (`sections` table) |

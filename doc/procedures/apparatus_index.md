@@ -24,7 +24,7 @@ Granite is the ONLY apparatus model (operator ruling 2026-12-08): apparatus
 rows are long editorial prose where bge-m3's 1024-d model ran at
 ~0.2–0.4 rows/s on this 4-core box. The legacy bge `embedding FLOAT[1024]`
 column was dropped on 2026-12-08 (backup:
-`Parvas/db-backup/katha_backup.pre-bge-drop.db`). Verse/katha/doc legs
+`db-backups/katha_backup.pre-bge-drop.db`). Verse/katha/doc legs
 remain on bge-m3 (:8734); serving pairs each leg with its own model's
 query vector, so nothing else was re-embedded.
 
@@ -100,7 +100,7 @@ only needed to keep the experimental column fresh.
 ## Eval
 
 `Parvas/Adi_Parva/eval_golden.py --apparatus` scores this leg against
-`Parvas/katha_golden.json` (41 name-free paraphrases; anchors are
+`Parvas/eval/katha_golden.json` (41 name-free paraphrases; anchors are
 `[parva, kind, adhyaya, verse_lo]`). Cosine-only by default; `--rrf`
 adds the lexical leg at the serving weight (`--wlex 2.0`), `--lex`
 runs lexical alone, `--dedup` mirrors the serving leg's one-row-per-
@@ -136,7 +136,7 @@ through its spread rows, which is why ±N adhyaya is the honest metric.
 
 - Folding is English-only (`fold()` NFD-strip destroys Devanagari
   matras); `sanskrit` stays exact-match in the lexical leg.
-- A pre-granite backup (`Parvas/db-backup/katha_backup.pre-bge-drop.db`)
+- A pre-granite backup (`db-backups/katha_backup.pre-bge-drop.db`)
   still carries the dropped bge `embedding` column for Adi (6,785 rows)
   and 598 Vana rows — the only surviving bge apparatus vectors, kept for
   A/B on the Adi subset.
@@ -157,5 +157,5 @@ Active stores live in `Parvas/database/` (katha, shlokas, doc_index).
   to the file; the census is the metric, findata `store_sweep.py`
   doctrine). `make maint-check` runs the read-only health pass:
   `ingest-check` + `katha-check` + the block census (any red leg fails it).
-- `make db-backup` — legacy lane into `Parvas/db-backup/` (named manual
+- `make db-backup` — legacy lane into `db-backups/` (named manual
   backups live there: pre-bge-drop, pre-whiten).
