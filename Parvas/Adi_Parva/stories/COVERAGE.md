@@ -143,18 +143,132 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 18 Āstīkaparva — Samudramanthana: the churning, amṛta & Mohinī (1–60)
 | Range | Status | File |
 |---|---|---|
-| 1.18.1–20 | ⏳ | astika_1_18_1-20.md |
-| 1.18.21–40 | ⏳ | astika_1_18_21-40.md |
-| 1.18.41–60 | ⏳ | astika_1_18_41-60.md |
+| 1.18.1–20 | ✅ | astika_1_18_1-20.md |
+| 1.18.21–40 | ✅ | astika_1_18_21-40.md |
+| 1.18.41–60 | ✅ | astika_1_18_41-60.md |
 
 ## Adhyay 19 Āstīkaparva — beheading of Rāhu & the great battle of gods and asuras (1–33)
 | Range | Status | File |
 |---|---|---|
-| 1.19.1–20 | ⏳ | astika_1_19_1-20.md |
-| 1.19.21–33 | ⏳ | astika_1_19_21-33.md |
+| 1.19.1–20 | ✅ | astika_1_19_1-20.md |
+| 1.19.21–33 | ✅ | astika_1_19_21-33.md |
 
 ## Adhyay 20 Āstīkaparva — the wager of Kadrū & Vinatā; Kadrū's curse on the serpents (1–19)
 | Range | Status | File |
 |---|---|---|
-| 1.20.1–19 | ⏳ | astika_1_20_1-19.md |
+| 1.20.1–19 | ✅ | astika_1_20_1-19.md |
+
+## Adhyay 21 Āstīkaparva — journey of Kadrū & Vinatā across the ocean to view Uccaiḥśravas (1–18)
+| Range | Status | File |
+|---|---|---|
+| 1.21.1–18 | ⏳ | astika_1_21_1-18.md |
+
+## Adhyay 22 Āstīkaparva — serpents darken Uccaiḥśravas's tail; Vinatā's enslavement (1–12)
+| Range | Status | File |
+|---|---|---|
+| 1.22.1–12 | ⏳ | astika_1_22_1-12.md |
+
+## Adhyay 23 Āstīkaparva — birth of Garuḍa & hymn of the gods to the mighty bird (1–29)
+| Range | Status | File |
+|---|---|---|
+| 1.23.1–20 | ⏳ | astika_1_23_1-20.md |
+| 1.23.21–29 | ⏳ | astika_1_23_21-29.md |
+
+## Adhyay 24 Āstīkaparva — wrath of Sūrya & appointment of Aruṇa as his charioteer (1–24)
+| Range | Status | File |
+|---|---|---|
+| 1.24.1–20 | ⏳ | astika_1_24_1-20.md |
+| 1.24.21–24 | ⏳ | astika_1_24_21-24.md |
+
+## Adhyay 25 Āstīkaparva — Garuḍa bears the serpents & Kadrū's hymn to Indra (1–17)
+| Range | Status | File |
+|---|---|---|
+| 1.25.1–17 | ⏳ | astika_1_25_1-17.md |
+
+## Adhyay 26 Āstīkaparva — Indra's cooling rains & the serpents' arrival at the ocean (1–8)
+| Range | Status | File |
+|---|---|---|
+| 1.26.1–8 | ⏳ | astika_1_26_1-8.md |
+
+## Adhyay 27 Āstīkaparva — Garuḍa learns of Vinatā's servitude & the ransom of amṛta (1–16)
+| Range | Status | File |
+|---|---|---|
+| 1.27.1–16 | ⏳ | astika_1_27_1-16.md |
+
+## Adhyay 28 Āstīkaparva — Garuḍa's departure for amṛta & devouring of the Niṣādīs (1–25)
+| Range | Status | File |
+|---|---|---|
+| 1.28.1–20 | ⏳ | astika_1_28_1-20.md |
+| 1.28.21–25 | ⏳ | astika_1_28_21-25.md |
+
+## Adhyay 29 Āstīkaparva — sparing the brāhmaṇa, Kaśyapa's counsel & seizing the elixir's guardians (1–49)
+| Range | Status | File |
+|---|---|---|
+| 1.29.1–20 | ⏳ | astika_1_29_1-20.md |
+| 1.29.21–40 | ⏳ | astika_1_29_21-40.md |
+| 1.29.41–49 | ⏳ | astika_1_29_41-49.md |
+
+## Adhyay 30 Āstīkaparva — rescuing the Vālakhilyas on the banyan bough & Garuḍa's flight (1–53)
+| Range | Status | File |
+|---|---|---|
+| 1.30.1–20 | ⏳ | astika_1_30_1-20.md |
+| 1.30.21–40 | ⏳ | astika_1_30_21-40.md |
+| 1.30.41–53 | ⏳ | astika_1_30_41-53.md |
+
+## Adhyay 31 Āstīkaparva — austerity of the Vālakhilyas & Garuḍa's onslaught (1–38)
+| Range | Status | File |
+|---|---|---|
+| 1.31.1–20 | ⏳ | astika_1_31_1-20.md |
+| 1.31.21–38 | ⏳ | astika_1_31_21-38.md |
+
+## Adhyay 32 Āstīkaparva — Garuḍa's fierce battle with the gods & rout of the celestials (1–25)
+| Range | Status | File |
+|---|---|---|
+| 1.32.1–20 | ⏳ | astika_1_32_1-20.md |
+| 1.32.21–25 | ⏳ | astika_1_32_21-25.md |
+
+## Adhyay 33 Āstīkaparva — Garuḍa seizes the amṛta & exchanges boons with Indra (1–26)
+| Range | Status | File |
+|---|---|---|
+| 1.33.1–20 | ⏳ | astika_1_33_1-20.md |
+| 1.33.21–26 | ⏳ | astika_1_33_21-26.md |
+
+## Adhyay 34 Āstīkaparva — Indra's friendship, Vinatā's freedom & the serpents' servitude (1–35)
+| Range | Status | File |
+|---|---|---|
+| 1.34.1–20 | ⏳ | astika_1_34_1-20.md |
+| 1.34.21–35 | ⏳ | astika_1_34_21-35.md |
+
+## Adhyay 35 Āstīkaparva — enumeration of the principal serpent-kings (1–19)
+| Range | Status | File |
+|---|---|---|
+| 1.35.1–19 | ⏳ | astika_1_35_1-19.md |
+
+## Adhyay 36 Āstīkaparva — austerity of Śeṣa & Brahmā's mandate to uphold the earth (1–26)
+| Range | Status | File |
+|---|---|---|
+| 1.36.1–20 | ⏳ | astika_1_36_1-20.md |
+| 1.36.21–26 | ⏳ | astika_1_36_21-26.md |
+
+## Adhyay 37 Āstīkaparva — council of the serpents to avert Kadrū's curse (1–34)
+| Range | Status | File |
+|---|---|---|
+| 1.37.1–20 | ⏳ | astika_1_37_1-20.md |
+| 1.37.21–34 | ⏳ | astika_1_37_21-34.md |
+
+## Adhyay 38 Āstīkaparva — Elāpatra's speech & Brahmā's prophecy of Āstīka's birth (1–21)
+| Range | Status | File |
+|---|---|---|
+| 1.38.1–21 | ⏳ | astika_1_38_1-21.md |
+
+## Adhyay 39 Āstīkaparva — Vāsuki guards his sister Jaratkāru on Elāpatra's counsel (1–15)
+| Range | Status | File |
+|---|---|---|
+| 1.39.1–15 | ⏳ | astika_1_39_1-15.md |
+
+## Adhyay 40 Āstīkaparva — etymology of Jaratkāru & King Parīkṣit's fateful hunt (1–32)
+| Range | Status | File |
+|---|---|---|
+| 1.40.1–20 | ⏳ | astika_1_40_1-20.md |
+| 1.40.21–32 | ⏳ | astika_1_40_21-32.md |
 

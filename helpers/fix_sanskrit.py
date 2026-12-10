@@ -434,6 +434,73 @@ READING = [
     # अ — correct sandhi: visarga→र् then र्+अ merges into bare र (r+a = ra, र's
     # inherent vowel IS the a). NEVER re-insert अ here (my first attempt did; reverted).
     (1, 17, 12, 'देवैरअसुरसङ्घैश्च', 'देवैरसुरसङ्घैश्च'),  # revert over-correction; gloss devair asura-saṅghaiś ca; BORI 1.15.12
+    # 2026-12-10 Adi 1.18/1.19 story-render pass (page OCR 400-DPI + gloss witnessed).
+    (1, 18, 53, 'महाकायस्तुदन्तो', 'महाकायश्चतुर्दन्तो'),  # gloss mahā-kāyaś catur-danto mahā-gajaḥ; page 512 OCR
+    (1, 18, 53, 'कामवृक्षंश्च कौस्तुभमथाप्सरोगणाः', 'कामवृक्षश्च कौस्तुभश्चाप्सरोगणः'),  # page 512 OCR verbatim (text-layer misread)
+    (1, 19, 18, 'आहाकारः समभवत्त्र तत्र', 'आहाकारः समभवत्तत्र तत्र'),  # gloss āhākāraḥ samabhavat tatra tatra sahasraśaḥ; page 522 OCR
+    # 2026-12-10 Adi 1.18-1.20 gloss-witnessed non-word garbles (store == page OCR; print-level quirks).
+    (1, 18, 6, 'विष्णुर्रह्मणा', 'विष्णुर्ब्रह्मणा'),  # EN "replied Viṣṇu together with Brahmā"
+    (1, 18, 12, 'वज्जेणन्द्रो', 'वज्रेणेन्द्रो'),  # gloss vajreṇendro
+    (1, 18, 14, 'पाश्िष्टा', 'पाश्लिष्टा'),  # gloss upāśliṣṭāḥ
+    (1, 18, 16, 'माश्चिष्ठा', 'माश्लिष्टा'),  # gloss āśliṣṭāḥ
+    (1, 18, 16, 'शिर उत्क्निप्य', 'शिर उत्क्षिप्य'),  # gloss śira utkṣipya
+    (1, 18, 23, 'त्यक्षं त्रिशुलिनं रुद्रे', 'त्र्यक्षं त्रिशूलिनं रुद्रम्'),  # gloss tryakṣaṃ triśūlinaṃ rudram
+    (1, 18, 23, 'तज्ञात्वा', 'तज्ज्ञात्वा'),  # gloss taj jñātvā
+    (1, 18, 24, 'दवेदेवेशो', 'देवदेवेशो'),  # gloss deva-deveśaḥ
+    (1, 18, 25, 'अपिबत्तद्धिषं', 'अपिबत्तद्विषं'),  # gloss apibat tad viṣaṃ
+    (1, 18, 27, 'पुनर्जम्मुश्चक्कर्वै', 'पुनर्जग्मुश्चक्रुर्वै'),  # gloss punar jagmuḥ … cakrur vai
+    (1, 18, 29, 'धूमसङ्काः संभूता मेघसङ्काः', 'धूमसङ्घाः संभूता मेघसङ्घाः'),  # gloss saṅghāḥ
+    (1, 18, 29, 'सुरगणाऽश्रम', 'सुरगणांश्रम'),  # gloss sura-gaṇān śrama-
+    (1, 18, 30, 'गिरिकूटाग्रात्रच्युताः', 'गिरिकूटाग्रात्प्रच्युताः'),  # gloss giri-kūṭāgrāt pracyutāḥ
+    (1, 18, 35, 'चाग्रिर्चिर्भिः', 'चाग्निरर्चिर्भिः'),  # gloss cāgniḥ arcirbhiḥ
+    (1, 18, 35, 'आवृूणोन्मन्दरं', 'आवृणोन्मन्दरं'),  # gloss āvṛṇon
+    (1, 18, 36, 'कुञ्जरांस्त्र सिंहांश्चैव', 'कुञ्जरांस्तत्र सिंहांश्चैव'),  # gloss dadāha kuñjarāṃs tatra
+    (1, 18, 38, 'नानाविधास्त्र सुख्रुवुः', 'नानाविधाः सुस्रुवुः'),  # gloss susruvuḥ sāgarāmbhasi
+    (1, 18, 40, 'तञ्चातमुदकं', 'तज्जातमुदकं'),  # gloss taj jātam udakaṃ
+    (1, 18, 40, 'अभूद्धृतम्', 'अभूद्घृतम्'),  # gloss abhūd ghṛtam
+    (1, 18, 41, 'ब्रह्यन्नोद्धवत्यमृतं', 'ब्रह्मन्नोद्भवत्यमृतं'),  # gloss brahman nodbhavaty amṛtaṃ
+    (1, 18, 42, 'चिराखब्धमिदं', 'चिरारब्धमिदं'),  # gloss cirārabdham idaṃ
+    (1, 18, 43, 'मृतमत्थितम्', 'मृतमुत्थितम्'),  # gloss na cātrāmṛtam utthitam
+    (1, 18, 46, 'सर्वैमन्दरः', 'सर्वैर्मन्दरः'),  # gloss kalaśaḥ sarvaiḥ mandaraḥ
+    (1, 18, 47, 'भूयश्चक्रिरे', 'भूयश्चक्रुरे'),  # gloss cakrure bhṛśam ākulam
+    (1, 18, 49, 'शतसहस्रांशर्मथ्यमानात्तु', 'शतसहस्रांशुर्मथ्यमानात्तु'),  # gloss śata-sahasrāṃśuḥ … mathyamānāt tu
+    (1, 18, 49, 'शीतांशुरुज्वलः', 'शीतांशुरुज्ज्वलः'),  # gloss śītāṃśur ujjvalaḥ
+    (1, 18, 51, 'नारायणउरोगतः', 'नारायणोरोगतः'),  # gloss nārāyaṇa-urogataḥ
+    (1, 18, 55, 'दृष्ट्या दानवानां', 'दृष्ट्वा दानवानां'),  # gloss etad atyadbhutaṃ dṛṣṭvā
+    (1, 18, 55, 'अमृतार्थें महान्नादो', 'अमृतार्थे महान्नादो'),  # clamoring for the nectar (amṛtārthe)
+    (1, 18, 56, 'खीरूपमद्भुतं', 'स्त्रीरूपमद्भुतं'),  # gloss strī-rūpam adbhutaṃ
+    (1, 18, 57, 'सर्वें तद्गतमानसाः', 'सर्वे तद्गतमानसाः'),  # gloss sarve tad-gata-mānasāḥ
+    (1, 18, 58, 'पक्का च प्रति दानवैः', 'पङ्क्त्या च प्रति दानवैः'),  # gloss paṅktyā ca prati dānavaiḥ
+    (1, 18, 59, 'चुक्कुशुः', 'चुक्रुशुः'),  # gloss na daityāṃs te ca cukruśuḥ
+    (1, 19, 9, 'विस्फुर्द्धरणीतले', 'विस्फुरद्धरणीतले'),  # gloss visphurad dharaṇī-tale
+    (1, 19, 10, 'वनद्धीपां', 'वनद्वीपां'),  # gloss sa-parvata-vana-dvīpām
+    (1, 19, 11, 'चन्द्रसर्याभ्यां', 'चन्द्रसूर्याभ्यां'),  # EN "against the Moon and the Sun"
+    (1, 19, 12, 'त्रीरूपमतुलं', 'स्त्रीरूपमतुलं'),  # gloss strī-rūpam atulaṃ
+    (1, 19, 15, 'निपेतुर्घरणीतले', 'निपेतुर्धरणीतले'),  # same pada glossed dharaṇī-tale at 1.19.9
+    (1, 19, 19, 'सन्निकरषे', 'संनिकर्षे'),  # gloss saṃnikarṣe ca muṣṭibhiḥ
+    (1, 19, 21, 'युद्ध्े', 'युद्धे'),  # gloss sutumule yuddhe
+    (1, 19, 21, 'देवौं', 'देवौ'),  # gloss nara-nārāyaṇau devau
+    (1, 19, 22, 'धनुर्दष्ठा', 'धनुर्दृष्ट्वा'),  # gloss dhanur dṛṣṭvā
+    (1, 19, 22, 'तच्चयक्रं', 'तच्चक्रं'),  # gloss tac cakraṃ
+    (1, 19, 23, 'मण्डलं ।', 'मण्डलं।'),  # OCR spacing before danda
+    (1, 19, 25, 'दन्तकज्चलन', 'दन्तकज्वलन'),  # gloss antaka-jvalana-samāna-varcasam
+    (1, 19, 31, 'प्रविविशुर्दिताः', 'प्रविविशुरर्दिताः'),  # gloss mahāsurāḥ praviviśur arditāḥ suraiḥ
+    (1, 20, 2, 'कद्टूर्विनताम', 'कद्रूर्विनताम'),  # gloss tadā kadrūr vinatām idam abravīt
+    (1, 20, 2, 'किंवर्णों', 'किंवर्णो'),  # gloss uccaiḥśravā hi kiṃ-varṇo
+    (1, 20, 6, 'कद्र्जिद्यं', 'कद्रूर्जिह्मं'),  # gloss kadrūr jihmaṃ cikīrṣatī
+    (1, 20, 7, 'ताऽ्शशाप', 'तांश्शशाप'),  # gloss tāñ śaśāpa bhujaṃgamān
+    (1, 20, 9, 'कद्वा दैवादतीव', 'कद्र्वा दैवादतीव'),  # gloss kadrvā daivād atīva hi
+    (1, 20, 10, 'सर्वर्वाचं', 'सर्वैर्वाचं'),  # gloss sārdhaṃ deva-gaṇaiḥ sarvair vācaṃ tām
+    (1, 20, 10, 'प्रेक्य सर्पाणां', 'प्रेक्ष्य सर्पाणां'),  # gloss bahutvaṃ prekṣya sarpāṇāṃ
+    (1, 20, 10, 'सार्ध देवगणैः', 'सार्धं देवगणैः'),  # gloss sārdhaṃ deva-gaṇaiḥ
+    (1, 20, 11, 'विषत्वान्द्धि', 'विषत्वाद्धि'),  # gloss tīkṣṇa-viṣatvād dhi
+    (1, 20, 13, 'कद्रं च तां', 'कद्रूं च तां'),  # gloss pūjya kadrūṃ ca tāṃ tadā
+    (1, 20, 16, 'प्रजापतिम्। १ प्रादाद्धिषहरीं', 'प्रजापतिम्। प्रादाद्विषहरीं'),  # stray footnote digit; gloss prādād viṣa-harīṃ
+    (1, 20, 16, 'कस्यपाय', 'कश्यपाय'),  # gloss kaśyapāya mahātmane
+    (1, 20, 17, 'कद्वातु', 'कद्र्वा तु'),  # gloss kadrvā tu
+    (1, 20, 17, 'अद्धिग्रः', 'उद्विग्नः'),  # gloss udvignaḥ śāpatas tasyāḥ
+    (1, 20, 17, 'कद्रं कर्कोटको', 'कद्रूं कर्कोटको'),  # Kadrū (acc.) addressed Karkoṭaka
+    (1, 20, 18, 'बालो भूत्वाञ्चनप्रभः', 'वालो भूत्वाञ्चनप्रभः'),  # gloss vālo bhūtvāñjana-prabhaḥ
 
 ]
 
