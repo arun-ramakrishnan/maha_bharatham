@@ -1,0 +1,149 @@
+# 1.26.1–8 — Indra's Rain, and the Serpents' Arrival [Āstīkaparva]
+> **Chain:** [« 1.25.1–17](astika_1_25_1-17.md) · **1.26.1–8** · thread: Adi Parva
+
+> **Source:** Kumbhakonam (Southern) vulgate, Ādiparva — Āstīkaparva, Adhyāya 26 (इन्द्रेण जलवर्षणं सर्पाणां रमणकद्वीपगमनं च — "Indra's raining and the serpents' going to the island of Rāmaṇīyaka"), complete, verses 1.26.1–8 of 8.
+> **Sanskrit source:** OCR pages 582–585.
+> **BORI CE mapping:** KM 1.26 continues the BORI 1.21–1.23 sequence; no apparatus markers survive in the OCR excerpt of this chapter, and the rain-and-island transition is vulgate narrative leading into BORI 1.23 (marked at KM 1.27.2).
+
+## Storyline
+
+The hymn works. Kadrū has barely finished speaking when Indra — the god drawn by bay horses — covers the whole sky with dark blue clouds. He tells them to rain amṛta; they answer with lightning and a downpour so huge that the firmament looks like a cosmos in dissolution, the sky seeming to dance with billowing sheets of water. Moon and sun vanish behind the cloud; the Nāgas, who a moment ago were scorching in mid-air, know supreme joy. Earth fills on every side, and the cool water sinks to Rasātala, the serpents' own underworld. Covered with countless waves, the earth disappears — and the serpents, with their mother, arrive at Rāmaṇīyaka. In eight verses the element of their suffering has become the element of their delight, and the poem has moved them to the place where the price of their rescue will be named [1.27].
+
+## 1.26.1 — The Sky Covered [Āstīkaparva]
+
+> एवं स्तुतस्तदा कद्र्वा भगवान्हरिवाहनः। नीलजीमूतसंघातैः सर्वमम्बरमावृणोत् ॥ १ ॥
+
+**Translation:** Sauti said: Thus praised then by Kadrū, the Blessed Lord drawn by bay steeds overspread the entire firmament with masses of dark blue rain-clouds.
+
+**What happens:** Praised by Kadrū, Indra covers the whole sky with dark blue clouds.
+
+**Word-by-word:** _evaṃ stutas tadā kadrvā_ thus praised then by Kadrū; _bhagavān hari-vāhanaḥ_ the blessed one whose vehicle is bay steeds; _nīla-jīmūta-saṃghātaiḥ_ with masses of dark-blue rain-clouds; _sarvam ambaram āvṛṇot_ he covered the whole firmament.
+
+**Imagery, sound & craft:** _Evam stutaḥ_ is the hinge: the eleven-verse hymn takes effect in the first half-line after it. _Nīla-jīmūta-saṃghātaiḥ_ is pure color and mass — dark blue, heaped, cloud — and _hari-vāhana_ reminds us that the rain-god arrives in a chariot, as the Sun does.
+
+**The human moment:** The answer comes so quickly it feels like an echo.
+
+**Significance:** The hymn is not decorative: in this epic praise is a technology, and it works. The god addressed as every element [1.25.10–15] now becomes the weather itself.
+
+## 1.26.2 — "Pour Forth Amṛta" [Āstīkaparva]
+
+> मेघानाज्ञापयामास वर्षध्वमृतं शुभम्। ते मेघा मुमुचुस्तोयं प्रभूतं विद्युदुज्ज्वलाः ॥ २ ॥
+
+**Translation:** He commanded the clouds: "Pour forth auspicious nectar-like rain!" Blazing with lightning, those clouds released water in abundance.
+
+**What happens:** Indra orders the clouds to rain nectar-like water; lightning-lit clouds let loose abundant water.
+
+**Word-by-word:** _meghān ājñāpayām āsa_ he commanded the clouds; _varṣadhvam amṛtaṃ śubham_ rain auspicious nectar; _te meghā mumucus toyaṃ prabhūtam_ those clouds released abundant water; _vidyud-ujjvalāḥ_ blazing with lightning.
+
+**Imagery, sound & craft:** _Amṛtam_ is the very drink Rāhu stole in the Sun's tale [1.24.8]: the word crosses from myth into weather. The command is not a request — Indra is the lord of clouds and they obey as the serpents obey their mother.
+
+**The human moment:** Rescue that arrives as an order given to weather.
+
+**Significance:** Rain is amṛta here — life-giving, death-defying — and the same amṛta will become the serpent's price in the next chapter. The epic keeps one word for both gifts and bargains.
+
+## 1.26.3 — The Heavens Seem Dissolved [Āstīkaparva]
+
+> परस्परमिवात्यर्थं गर्जन्तः सततं दिवि। संवर्तितमिवाकाशं जलदैः सुमहाद्भुतैः ॥ ३ ॥
+
+**Translation:** Roaring ceaselessly and vehemently against one another in the sky, those wondrous clouds made the heavens seem as though dissolved in cosmic cataclysm.
+
+**What happens:** The clouds roar against each other; the sky looks like it is being rolled up at the end of an age.
+
+**Word-by-word:** _parasparam ivātyarthaṃ garjantaḥ satataṃ divi_ roaring at each other vehemently, continually in the sky; _saṃvartitam ivākāśam_ the sky as though rolled up/dissolved; _jaladaiḥ sumahādbhutaiḥ_ by those very wondrous clouds.
+
+**Imagery, sound & craft:** _Saṃvartita_ is the technical word for the world's dissolution (_saṃvarta-kalpa_): the storm looks like an apocalypse. The _iva_ ("as though") keeps it a simile — the poets know the difference between a rainstorm and an age-ending, and want the reader to feel it anyway.
+
+**The human moment:** Relief that sounds exactly like the end of the world.
+
+**Significance:** The storm is described with the vocabulary of destruction because the serpents have just been rescued from destruction: the same sounds, now harmless, are weather instead of fate.
+
+## 1.26.4 — The Sky Dances [Āstīkaparva]
+
+> सृजद्भिरतुलं तोयमजस्रं सुमहारवैः। संप्रनृत्तमिवाकाशं धारोर्मिभिरनेकशः ॥ ४ ॥
+
+**Translation:** Pouring forth peerless water unceasingly with mighty roars, until the sky seemed to dance wildly with countless billowing sheets of rain.
+
+**What happens:** The clouds pour incessant water with huge roars; the sky seems to dance with the waves of rain.
+
+**Word-by-word:** _sṛjadbhir atulaṃ toyam ajasram sumahāravyaiḥ_ by those pouring unmatched water without pause, with very great roars; _saṃpranṛttam ivākāśam_ the sky as though dancing outright; _dhārormibhir anekaśaḥ_ by the waves of rain-streams in many ways.
+
+**Imagery, sound & craft:** _Saṃpranṛttam_ — "dancing" — returns the ocean's dance of 1.22.11 (_nṛtyantam iva cormibhiḥ_), now lifted into the sky: rain-waves become the same dancer the sea was. The compound _dhārormi_ ("wave of a stream") makes every fall of water a tide.
+
+**The human moment:** The sky itself joining the celebration of the rescued.
+
+**Significance:** The poets' trick of making nature a dancer (the _iva_ of 1.22.11) is reused here to bless rather than to describe: the weather is happy for the serpents.
+
+## 1.26.5 — Unbroken Downpour [Āstīkaparva]
+
+> मेघस्तनितनिर्घोषैर्विद्युत्पवनकम्पितैः। तैर्मेघैः सततासारं वर्षद्भिरनिशं तदा ॥ ५ ॥
+
+**Translation:** With thunderous cloud-roars, quivering with lightning and wind, as those clouds poured an unbroken downpour day and night.
+
+**What happens:** Thunder roars, lightning and wind shake the clouds, and rain falls without stopping day or night.
+
+**Word-by-word:** _megha-stanita-nirghoṣaiḥ_ with the thunderous roar of clouds; _vidyut-pavana-kampitaiḥ_ shaken by lightning and wind; _tair meghaiḥ satatāsāraṃ varṣadbhir aniśaṃ tadā_ by those clouds pouring a continual flood, unceasingly then.
+
+**Imagery, sound & craft:** _Stanita_ is a "thunder-clap" from the same root as a woman's breast (stana) — the cloud's voice in the epic's sound-palette. _Satatāsāram_ — "continuous flow" — piles on _aniśam_ ("without night"): the rain refuses even to stop at dark.
+
+**The human moment:** A downpour that has stopped being an event and become the weather.
+
+**Significance:** The storm's duration measures Indra's answer: the hymn asked for abundance [1.25.9], and the giving is literally unbroken.
+
+## 1.26.6 — Moon and Sun Gone [Āstīkaparva]
+
+> नष्टचन्द्रार्ककिरणमम्बरं समपद्यत। नागानामुत्तमो हर्षस्तथा वर्षति वासवे ॥ ६ ॥
+
+**Translation:** The firmament became bereft of the rays of moon and sun, and supreme joy came upon the Nāgas as Vāsava poured down rain thus.
+
+**What happens:** With moon and sun hidden, the Nāgas feel supreme joy while Indra rains.
+
+**Word-by-word:** _naṣṭa-candrārka-kiraṇam ambaraṃ samapadyata_ the sky became one whose moon-and-sun rays were lost; _nāgānām uttamo harṣaḥ_ the highest joy of the Nāgas; _tathā varṣati vāsave_ as Vāsava thus rains.
+
+**Imagery, sound & craft:** The serpents' joy is measured by the disappearance of light: the sun that cooked them [1.25.6] is now gone. _Vāsava_ — Indra's patronymic — is kept in its locative form here (grammatical "when Vāsava rains"); the print's -e is not a garble.
+
+**The human moment:** Darkness as relief.
+
+**Significance:** The element of suffering is inverted into its opposite within six verses: the same sky, the same travellers, now sheltered rather than scorched. The upaparva's great theme — the transformation of danger by worship — is stated in weather.
+
+## 1.26.7 — Water to Rasātala [Āstīkaparva]
+
+> आपूर्यत मही चापि सलिलेन समन्ततः। रसातलमनुप्राप्तं शीतलं विमलं जलम् ॥ ७ ॥
+
+**Translation:** The earth too was filled on every side with water, and cool, stainless water reached all the way down to Rasātala.
+
+**What happens:** Earth fills with water everywhere, and the cool pure water descends to Rasātala.
+
+**Word-by-word:** _āpūryata mahī cāpi salilena samantataḥ_ and the earth was filled on all sides with water; _rasātalam anuprāptam_ reached Rasātala; _śītalaṃ vimalaṃ jalam_ cool, stainless water.
+
+**Imagery, sound & craft:** The axis of the world is watered from the clouds to _rasātala_, the underworld realm of the Nāgas: the relief reaches precisely their home. _Śītala-vimala_ — cool and stainless — is the opposite of the _saṃtaptā_ ("scorched") that began their trouble.
+
+**The human moment:** The rescue goes all the way down to where they live.
+
+**Significance:** The rain is not only surface weather: it penetrates to the serpents' world. Kadrū's hymn asked for a raft [1.25.8]; what arrives is a flood that reaches the bottom of the cosmos.
+
+## 1.26.8 — Rāmaṇīyaka [Āstīkaparva]
+
+> तदा भूरभवच्छन्ना जलोर्मिभिरनेकशः। रामणीयकमागच्छन्मात्रा सह भुजंगमाः ॥ ८ ॥
+
+**Translation:** Then the earth became covered over with countless billowing waves of water, and the serpents arrived at Rāmaṇīyaka together with their mother.
+
+**What happens:** With the earth hidden under waves, the serpents reach Rāmaṇīyaka island with their mother.
+
+**Word-by-word:** _tadā bhūr abhavac channā jalormibhir anekaśaḥ_ then the earth became covered with countless water-waves; _rāmaṇīyakam āgacchan mātrā saha bhujaṃgamāḥ_ the serpents came to Rāmaṇīyaka with their mother.
+
+**Imagery, sound & craft:** The chapter ends on a destination named only in its last word: after seven verses of weather, _rāmaṇīyakam_ lands like an answer. _Bhujaṃgamāḥ_ ("moving on the earth"?) is the epic's word for a serpent — "arth-movers", creatures who glide — and here they are sky-carried instead.
+
+**The human moment:** Arrival after the storm: the family together, still in motion.
+
+**Significance:** The isolated island is where the serpents' pact will be renegotiated: carried there by the son they enslaved, they will soon ask him to fetch the amṛta [1.27]. The rain brought them to the place of their next bargain.
+
+---
+
+**Recension note:** KM 1.26 is the short narrative bridge between Kadrū's hymn (KM/BORI 1.21 region) and the Rāmaṇīyaka bargain (BORI 1.23, marked at KM 1.27.2). The OCR excerpt preserves no BORI apparatus markers in this chapter; the rain-scene itself is told with the vulgate's characteristic compound-heavy weather language.
+
+**Pipeline note (6 word-level Sanskrit fixes across 5 rows, render-time 2026-12-11):** verse 1 कद्वा→कद्र्वा; 2 वर्षध्म→वर्षध्वं and विद्युदुळ्वलाः→विद्युदुज्ज्वलाः; 3 सुमहाद्धुतैः→सुमहाद्भुतैः; 4 सृजद्धिरतुलं→सृजद्भिरतुलं; 5 तैमेंघैः→तैर्मेघैः. Each is a non-word or print artifact whose intended reading is given by the italicised gloss in the English cell. Also recorded: the OCR markdown's Sanskrit for verse 1 was lost to page-misalignment; the store's cell is intact and is the blockquote's source. Kept: verse 6's locative वासवे ("when Vāsava rains") — grammatical, not a garble.
+
+**Embedding-confirmed resonances:**
+
+- **1.26.6 ↔ 1.120.10** ( _sim 0.807_ ) — "the Sun god, making his path through the midst of the clouds, descended and stood before that broad-eyed maiden Pṛthā" — the Sun and the cloud-host recur in Kuntī's conception-scene: the sky that hides the Sun here becomes the route by which another sun takes a human form.
+- **1.26.6 ↔ 1.205.65** ( _sim 0.797_ ) — "like the moon and sun risen free of clouds on a full-moon night" — the inverse image: moon and sun _hidden_ here, _unclouded_ there; two chapters measure joy by the visibility of the lights.
