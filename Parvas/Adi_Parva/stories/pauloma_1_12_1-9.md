@@ -1,5 +1,5 @@
 # Paulomaparva — 1.12.1–9 (Ruru Asks of Janamejaya; the Sage Vanishes; the Tale Goes Home)
-> **Chain:** [« 1.11.1–19](pauloma_1_11_1-19.md) · **1.12.1–9** · thread: Paulomaparva (close) · [Āstīka next →](#)
+> **Chain:** [« 1.11.1–19](pauloma_1_11_1-19.md) · **1.12.1–9** · [1.13.1–20 »](astika_1_13_1-20.md) · thread: Paulomaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 12 (*द्वादशः अध्यायः — अहिंसाधर्मोपसंहारः जनमेजयसर्पसत्रप्रस्तावश्च* — "the conclusion of the dharma of non-injury; the proposal of Janamejaya's snake-sacrifice"), verses 1–9 — the close of Paulomaparva.
 > **Sanskrit:** Indra OCR, even pages 448/450 (English pages 449–451).

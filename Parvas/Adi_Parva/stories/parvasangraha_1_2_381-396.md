@@ -1,5 +1,5 @@
 # Parvasaṅgrahaparva 1.2.381–396 — The Eighteen Days, the Praise of the Bhārata, and the Colophon
-> **Chain:** [« 1.2.361–380](parvasangraha_1_2_361-380.md) · **1.2.381–396** · [1.3.1–20 »](poushya_1_3_1-20.md) · thread: Parvasaṅgrahaparva → Pauṣyaparva
+> **Chain:** [« 1.2.361–380](parvasangraha_1_2_361-380.md) · **1.2.381–396** · [1.3.1–20 »](poushya_1_3_1-20.md) · thread: Parvasaṅgrahaparva
 
 **Source:** Ādi Parva, Kumbhakonam (Southern) recension, Adhyāya 2 (Parvasaṅgrahaparva), verses 381–396 — the closing verses of the chapter.
 **Sanskrit:** Indra OCR, even pages 282–288 (marker-split verified against DB). Verse 391 is Kumbhakonam-only † with no recovered Sanskrit.

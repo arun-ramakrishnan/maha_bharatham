@@ -77,7 +77,7 @@ def apparatus_main(args):
         print(f"error: apparatus store missing ({db_path})", file=sys.stderr)
         sys.exit(2)
     col = args.column or "embedding_granite"
-    golden_path = args.golden or (KATHA_DB.parent / "katha_golden.json")
+    golden_path = args.golden or (KATHA_DB.parent / "eval" / "katha_golden.json")
     if not golden_path.exists():
         print(f"error: golden set missing ({golden_path})", file=sys.stderr)
         sys.exit(2)

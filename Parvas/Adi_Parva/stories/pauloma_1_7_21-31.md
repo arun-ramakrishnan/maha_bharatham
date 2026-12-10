@@ -1,5 +1,5 @@
 # Paulomaparva — 1.7.21–31 (Brahmā's Ruling: The Curse Refined, the Rites Restored)
-> **Chain:** [« 1.7.1–20](pauloma_1_7_1-20.md) · **1.7.21–31** · thread: Paulomaparva (Āstīka-parva follows)
+> **Chain:** [« 1.7.1–20](pauloma_1_7_1-20.md) · **1.7.21–31** · [1.8.1–20 »](pauloma_1_8_1-20.md) · thread: Paulomaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 7 (conclusion), verses 21–31 — *brahmaṇaḥ sāntvanam*, Brahmā's conciliation of Agni.
 > **Sanskrit:** Indra OCR, even pages 406/408 (verse-level slicing from the chapter's ADHYĀYA headers; store text matches — unlike the earlier 1.7.1–20 render, which predated the EN-truncation fix).
