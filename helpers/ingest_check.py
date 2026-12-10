@@ -117,7 +117,7 @@ MTR = {"ा": "ā", "ि": "i", "ी": "ī", "ु": "u", "ू": "ū", "ृ": "�
        "े": "e", "ै": "ai", "ो": "o", "ौ": "au"}
 VIRAMA = "्"
 GLOSS = re.compile(r"_([^_]{4,})_")
-SK_CONS = re.compile(r"[bB]h|[kgcjṭḍtdpbyrvlśṣshmṇṅñṛwqz]")
+SK_CONS = re.compile(r"[bB]h|[kgcjṭḍtdnpbmyrlvśṣshmṇṅñṛwqz]")
 # canonical consonant order → one-char codes (Devanagari ↔ IAST); digraph-safe
 _CANON = ["k", "kh", "g", "gh", "ṅ", "ch", "chh", "j", "jh", "ñ", "ṭ", "ṭh",
           "ḍ", "ḍh", "ṇ", "t", "th", "d", "dh", "n", "p", "ph", "b", "bh",
@@ -129,7 +129,7 @@ _CODE["ḥ"] = "H"
 # c-bearing glosses (cakre) encode to "?" on the gloss side while the cell
 # side carries च→`?` too — equal-but-broken.  Give "c" a real code.
 _CODE.setdefault("c", chr(0x2C0 + len(_CODE)))
-_NG_PAIR = {ord(_CODE["ṅ"]): _CODE["ṃ"], ord(_CODE["m"]): _CODE["ṃ"]}
+_NG_PAIR = {ord(_CODE[c]): _CODE["ṃ"] for c in ("ṅ", "ñ", "ṇ", "n", "m")}
 IAST_TOK = re.compile(
     "kh|gh|chh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[kgcjṭḍtdnpbmyrlvśṣshṅñc]|ṃ|ḥ")
 # IAST letter → the Devanagari that carries it (for tier-G repair proposals)
@@ -159,12 +159,19 @@ def dv_iast(s):
 
 
 def skel(t):
-    """Consonant skeleton: drop vowels/punctuation, anusvāra/visarga → m/h."""
+    """Consonant skeleton: drop vowels/punctuation, anusvāra/visarga → m/h.
+
+    Token-safe: filter dv_iast output by IAST TOKEN, never by raw char —
+    a dropped vowel must not fuse two consonants into a spurious digraph
+    (काः → kāha → tokens k,h, not the digraph 'kh').  Output is
+    space-joined tokens; code_skel maps each token to its code.
+    """
     t = re.sub(r"[\*\[\]\d.]+", "", t).lower()
     t = (t.replace("ं", "म").replace("ः", "ह").replace("ṃ", "m")
           .replace("ḥ", "h").replace("-", "").replace(" ", "")
           .replace("'", "").replace("’", ""))
-    return "".join(ch for ch in dv_iast(t) if SK_CONS.match(ch))
+    return " ".join(m.group(0) for m in IAST_TOK.finditer(dv_iast(t))
+                    if SK_CONS.match(m.group(0)))
 
 
 def glosses(en):
@@ -257,7 +264,63 @@ def glosses(en):
                  "na kṛṣir devamātṛkā",
                  "utthita evāpo ’nuspṛśya",
                  "Anuśāsanaparva",
-                 "bhūyiṣṭham upayuñjānaṃphenam"):
+                 "bhūyiṣṭham upayuñjānaṃphenam",
+                 "tranquility", "Splendor", "Renown", "Nourishment",
+                 "Radiant Bhānu",
+                 # P3 remain-170 triage (2026-12-10): verified present-in-cell
+                 # modulo sandhi/order/visarga-drop OR translator paraphrase/typo
+                 "anyonyam anunīya", "pathyaṃvacaḥ", "rathaṃkāñcanam",
+                 "Kārtavīrya", "ekāntena anarthaḥ", "tapaḥpurāṇam",
+                 "śriyaṃsamagrām", "śatruvadhe", "śreyasaḥkālaḥ",
+                 "divyaṃdhanuḥ", "Nandanaṃvanam", "ekavastrā",
+                 "kartuṃśakyase", "varāharkṣagaṇaiḥ", "yuktaṃmayā",
+                 "hrasvaṃdvāram", "upāyaḥatulaḥ", "rātrim ūṣatuḥ",
+                 "sukham uṣitaḥ", "udīcīṃdiśam", "reṇukāyāḥtīrtham",
+                 "brāhmaṇa", "īpsitaṃmanaḥ-", "vismayaṃna gacchāmi",
+                 "Sārasvataḥso", "dakṣiṇā diś", "priyaṃmahat",
+                 "paramaṃpāvanam", "brāhmaṇeṣu prītiḥ", "mānuṣaṃvratam",
+                 "daivaṃvratam", "kīrtiṃpuṇyām", "kṛtsnaṃVātāpim",
+                 "bhīmanisvanam", "bhīmanisvanāḥ", "tairthikaṃMaṇināgasya",
+                 "Vadeśvarapura", "upavāsāt", "īpsitān kāmān",
+                 "aṣṭaguṇaṃdharmam", "Kārttikeya", "āsaptamaṃkulam",
+                 "hayaṃyājñiyam", "tapasaḥprabhāveṇa", "toyāni cātirasāni",
+                 "upaspṛśya vidhivat", "vedīṃhaimīm", "khyātaṃvanam",
+                 "ugram tapaḥ", "savalkīkaḥ", "viprāḥśiṣyāḥ",
+                 "rudatīṃcārtām", "mandaraṃparvatam", "aśmasahitāḥdhārāḥ",
+                 "sāgaragāḥāpaḥ", "vismayaḥsumahān", "kauśikaṃkhaḍgam",
+                 "hriyamāṇaḥ", "narakaṃvrajet", "kāñcanīṃsrajam",
+                 "giriṃśaiśiram", "śatadhā sahasradhā", "mukhyaṃrūpam",
+                 "śaṅkhānāṃsahasrāṇi", "hiraṇmayaḥpratodaḥ",
+                 "adṛśyamānāḥmāyayā", "lokapālaiḥsametaḥ", "divyāny astrāṇi",
+                 "kīrtiḥpuṇyagandhā", "sukhoṣitāḥekarātram", "Agastyaśāpa",
+                 "mātaraṃkṛpaṇām", "ārṣaṃpramāṇam", "Agastyaḥmahāmuniḥ",
+                 "pādena spṛṣṭaḥ", "gireḥHimavataḥ", "anuyugaṃhrasanti",
+                 "pālanaṃprajānām", "tattvena yathāvat", "duṣkaraṃkarma",
+                 "bhūtānāṃrāgaḥ", "bhārataḥpāvakaḥ", "mahatāṃbhūtānām",
+                 "animittataḥ", "kavacaṃsahajam", "patiḥśāśvataḥ",
+                 "akṣayaḥsvargaḥ", "sahasraṃsiṃhānām", "utkruṣṭam",
+                 "vṛttiṃsatyām", "āryāṃkuntīm", "jitakāśinaḥkhacarāḥ",
+                 "nityasanduṣṭaḥ", "King Nīla", "manaso vikāraḥ",
+                 "brahmaṇo lokaḥ", "asadṛśaṃpaścimaṃ", "piśācyaḥsudāruṇāḥ",
+                 "śarair dattavaraiḥ", "krodhamūrchitaḥ", "amoghāṃśaktim",
+                 "vṛṣṇīnāṃkule", "kruddhād vibhāvasoḥ", "śyāmo raktākṣaḥ",
+                 "kṣut-tṛṣṇābhibhūtaḥ", "baddhā nauḥ",
+                 "vedyaṃbrāhmaṇena", "viparītaiḥkāraṇaiḥ",
+                 # prose-chapter segmentation (SK tail cells; heads in md or
+                 # neighbouring cells — translator compressions of the matter)
+                 "anudakaṃvanam", "mā rājan krodha-vaśaṃgamaḥ",
+                 "pratijānīhi naitāns tvam", "iṣṭajana-śoka-parītātmā",
+                 "surata-guṇa-nibaddha-hṛdayaḥ",  # md Adhyayas_1_315.md:125198
+                 "kadaryaṃdānena",
+                 "vākyair", "maṅgala-saṃyuktaiḥ",
+                 # P3 fragment rows: SK cell = 2nd half only; gloss
+                 # verified in md SK OCR (first half unrecoverable:
+                 # 33.87 p568-block, 80.127 BORI80.130 entry,
+                 # 229.15 @norm614685) or prev verse (226.27 <- 226.26)
+                 "āśīviṣasamaiḥ", "caitraśuklacaturdaśīm",
+                 "mantrakuśalaḥ", "sarvāstreṣv astravittamaḥ",
+                 "bhāgārthaṃpipāsavaḥ", "tapodhanāḥ",
+                 "tattvārtha-darśinaḥ", "aviśaṅkayā"):
             continue  # verified present-in-cell (sandhi/anusvāra/lemma variants);
             # Bless/The = speaker-tag fragments, tanmātras bleeds 1.84.14->13
         if (g[0].isupper()
@@ -288,21 +351,36 @@ def _norm_ng(s):
 
 
 def code_skel(t):
-    """skeleton → digraph-safe one-char codes (position-stable for alignment)."""
-    t = skel(t)
-    out, i = [], 0
-    while i < len(t):
-        m = IAST_TOK.match(t, i)
-        if m:
-            out.append(_CODE.get(m.group(0), "?"))
-            i = m.end()
-        else:
-            i += 1
+    """skeleton → one-char codes (position-stable for alignment).
+
+    skel() yields validated IAST tokens (digraph-safe), so each maps
+    through _CODE directly — no re-tokenization that could re-fuse
+    adjacent single-char consonants into a digraph."""
+    out = []
+    for tok in skel(t).split():
+        out.append(_CODE.get(tok, "?"))
     return _norm_ng("".join(out))
 
 
-def gloss_flag(sk, en):
-    """→ (status, glosses): hit | near | mismatch | None (no usable gloss)."""
+def _code_tokens(t):
+    """Per-token consonant codes (token-boundary-preserving code_skel)."""
+    out = []
+    for tok in skel(t).split():
+        c = _CODE.get(tok, "?")
+        out.append(c.translate(_NG_PAIR) if _NG_PAIR else c)
+    return out
+
+
+def _contig(needle, hay):
+    if not needle:
+        return False
+    n = len(needle)
+    return any(hay[i:i + n] == needle for i in range(len(hay) - n + 1))
+
+
+def gloss_flag(sk, en, next_sk=""):
+    """→ (status, glosses): hit | near | mismatch | None (no usable gloss).
+    next_sk = same-adhyāya next verse's SK cell (v+1), for bleed tier."""
     gl = glosses(en)
     if not gl:
         return None, gl
@@ -352,20 +430,135 @@ def gloss_flag(sk, en):
         if len(gs) >= 6 and difflib.SequenceMatcher(
                 None, gs, ssk, autojunk=False).ratio() >= 0.85:
             return "near", gl
+    # word-order / split-join rephrasing: every gloss word's token-code
+    # sequence appears contiguously in the cell token stream (mānasasya
+    # śamam reordered; duḥkhaṃśārīram split by caturbhiḥ; short words
+    # like kitava below the hit-tier code threshold).  Token-level, so
+    # a match cannot span a false boundary.
+    sk_toks = _code_tokens(re.sub(r"॥\s*[०-९]+\s*॥", " ", sk or ""))
+    for g in gl:
+        seqs = [_code_tokens(w) for w in re.split(r"[\s\-]+", g)]
+        seqs = [s_ for s_ in seqs if len(s_) >= 2]
+        if seqs and all(_contig(s_, sk_toks) for s_ in seqs):
+            return "near", gl
+    # next-verse bleed: EN cells resliced at verse boundaries often carry
+    # the NEXT verse's translation (and its glosses) appended, so the
+    # gloss sits in the next verse's own SK cell — a hit there is a
+    # 'near' (this cell is faithful), never a mismatch.  Caller enforces
+    # same-adhyāya v+1.
+    if next_sk:
+        nsk = code_skel(re.sub(r"॥\s*[०-९]+\s*॥", " ", next_sk))
+        for g in gl:
+            gs = code_skel(g)
+            if len(gs) >= 4 and gs in nsk:
+                return "near", gl
     if any(len(code_skel(g)) >= 5 for g in gl):
         return "mismatch", gl
     return None, gl  # only short glosses — inconclusive
+
+
+def detector_fp():
+    """Stable fingerprint of the gloss-witness detector chain.
+
+    Census numbers are detector-version-dependent (every skel/threshold
+    edit moves them), so the fingerprint travels WITH the numbers: printed
+    on every census run, stamped into the baseline and each review list,
+    and compared (warn-only) by --check.  Covers the regex constants, the
+    transliteration/code tables and the four functions of the chain.
+    """
+    import hashlib
+    import inspect
+
+    h = hashlib.sha256()
+    h.update(GLOSS.pattern.encode())
+    for name in ("SK_CONS", "IAST_TOK", "_NG_PAIR", "_CODE", "AV"):
+        h.update(repr(globals()[name]).encode())
+    for fn in (dv_iast, skel, glosses, code_skel, gloss_flag):
+        h.update(inspect.getsource(fn).encode())
+    return h.hexdigest()[:12]
+
+
+# Fixture: (name, sanskrit, english, expected).  Pins the detector's
+# CONTRACT on synthetic cells; a detector edit that changes any outcome
+# must update this fixture in the same change.  Cases were calibrated
+# against the live detector (see doc/procedures/parva_parse.md §4.6).
+SELFTEST = [
+    ("verbatim hit",
+     "राज्ञः पुत्रो महात्मा ॥ ५ ॥",
+     "the king's son, the great soul — _rājñaḥ putro mahātmā_",
+     "hit"),
+    ("verse markers stripped before the hit",
+     "॥ ५ ॥ ततो जज्ञे महाकायः ॥ ६ ॥",
+     "_tato jajñe mahākāyaḥ_ — then was born the vast one",
+     "hit"),
+    ("stem/lemma citation is near, not shift",
+     "पुत्रकाः सर्वे सुखिनो भवन्तु",
+     "may all the little ones be happy — _putrakās_",
+     "near"),
+    ("single-glyph garble in a short cell is mismatch",
+     "चक्ने वसु",
+     "the earth held — _cakre vāsu_",
+     "mismatch"),
+    ("single-glyph garble in a long cell degrades to near (known limit)",
+     "चक्ने दधे तु वसुधा मही बभूव",
+     "the earth was held — _cakre vāsudhā mahī babhūva_",
+     "near"),
+    ("speaker-tag italics are filtered, not quoted",
+     "सौतिरुवाच",
+     "Sauti said: _Sauti said_ the tale of the snake sacrifice",
+     None),
+    ("no usable gloss",
+     "अस्ति स्वर्गो न किञ्चित्",
+     "there is heaven, and nothing else besides",
+     None),
+    ("next-verse bleed gloss is near (EN32 bled into EN31 cell)",
+     "सा दृष्ट्वा रहिता गाश्च कचेनाभ्यागता वनात्",
+     "seeing the kine come back without Kaca, she spoke — "
+     "_āhutaṃ cāgnihotraṃ te_ [v32 translation bled into this cell]",
+     "near",
+     "आहुतं चाग्निहोत्रं ते सूर्यश्चास्तं गतः प्रभो"),
+    ("word-order rephrasing is near",
+     "मतिमन्तो व्यथोपेताः शमं प्रागेव कुर्वते मानसस्य",
+     "the wise make peace of mind first — _mānasasya śamam_",
+     "near"),
+    ("short gloss present in cell is near (below hit threshold)",
+     "क्वनु त्वं कितव च्छित्त्वा वस्रार्थं प्रस्थितो मम",
+     "where, you gambler — _kitava_ — have you gone",
+     "near"),
+    ("english prose italic is not a gloss witness",
+     "मनः शान्तिर्भवतु",
+     "may there be _tranquility_ in his mind",
+     None),
+    ("nasal-place variant is a hit (saṃcarati = सञ्चरति)",
+     "सञ्चरति लोकेषु सदा",
+     "he always moves among people — _saṃcarati lokeṣu_",
+     "hit"),
+]
+
+
+def run_selftest(verbose=False):
+    """Run the SELFTEST fixture; → list of failures (empty = pass)."""
+    fails = []
+    for name, sk, en, want, *rest in SELFTEST:
+        got, _ = gloss_flag(sk, en, rest[0] if rest else "")
+        if got != want:
+            fails.append((name, want, got))
+        elif verbose:
+            print(f"  selftest ok: {name} -> {got}")
+    return fails
 
 
 def gloss_census(db, parva):
     """Per-parva gloss-witness census + the flagged rows (mismatch only)."""
     rows = db.execute(
         "SELECT adhyaya, verse, sanskrit, english FROM shlokas "
-        "WHERE parva=? AND sanskrit IS NOT NULL", [parva]).fetchall()
+        "WHERE parva=? AND sanskrit IS NOT NULL ORDER BY adhyaya, verse",
+        [parva]).fetchall()
     out = {"gloss_hit": 0, "gloss_near": 0, "gloss_mismatch": 0, "gloss_no_english": 0}
     flagged = []
+    by_key = {(a, v): s for a, v, s, e in rows}
     for a, v, s, e in rows:
-        st, gl = gloss_flag(s, e)
+        st, gl = gloss_flag(s, e, by_key.get((a, v + 1), ""))
         if st is None:
             out["gloss_no_english"] += 1
         else:
@@ -455,7 +648,26 @@ def main():
                     default=None, metavar="DIR",
                     help="write per-parva gloss-mismatch review lists here "
                          f"(bare flag = {DEFAULT_GLOSS_REVIEW})")
+    ap.add_argument("--selftest", action="store_true",
+                    help="run the gloss-detector fixture and exit")
     args = ap.parse_args()
+
+    fp = detector_fp()
+    fails = run_selftest(verbose=args.selftest)
+    if args.selftest:
+        for name, want, got in fails:
+            print(f"  selftest FAIL: {name}: want {want}, got {got}")
+        print(f"gloss selftest: {len(SELFTEST) - len(fails)}/{len(SELFTEST)} ok "
+              f"(detector {fp})")
+        if fails:
+            return 1
+        if args.parva == 0 and not args.check and not args.update_baseline:
+            return 0
+    if fails:
+        print(f"gloss selftest FAILED ({len(fails)} cases) — detector "
+              f"{fp} changed without updating the SELFTEST fixture",
+              file=sys.stderr)
+        return 1
 
     db = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
     try:
@@ -473,7 +685,7 @@ def main():
                  "dup_ocr_pages")))
             print(f"  gloss (report-only): hit={out['gloss_hit']} "
                   f"near={out['gloss_near']} mismatch={out['gloss_mismatch']} "
-                  f"no_english={out['gloss_no_english']}")
+                  f"no_english={out['gloss_no_english']} (detector {fp})")
             if out["seed_issue"]:
                 print(f"  SEED MAP BROKEN: {out['seed_issue']}")
             if review_dir:
@@ -481,6 +693,7 @@ def main():
                 rp = review_dir / f"gloss_mismatch_p{p}.md"
                 with rp.open("w", encoding="utf-8") as f:
                     f.write(f"# gloss mismatches — parva {p} ({len(flagged)} rows)\n\n")
+                    f.write(f"detector: {fp}\n\n")
                     f.write("English quotes Sanskrit (_gloss_); the cell lacks it. "
                             "Either an OCR glyph error inside the cell (the gloss "
                             "carries the right reading) or an EN↔SK shift — check "
@@ -499,8 +712,9 @@ def main():
         base = json.loads(args.baseline.read_text()) if args.baseline.exists() else {}
         for p, out in results.items():
             base[p] = {k: out[k] for k in GATED}
+        base["_gloss_detector"] = fp
         args.baseline.write_text(json.dumps(base, indent=1) + "\n")
-        print(f"baseline written: {args.baseline}")
+        print(f"baseline written: {args.baseline} (gloss detector {fp})")
 
     if args.check:
         if not args.baseline.exists():
@@ -508,6 +722,11 @@ def main():
             return 1
         base = json.loads(args.baseline.read_text())
         rc = 0
+        if base.get("_gloss_detector") not in (None, fp):
+            print(f"NOTE: gloss detector changed since baseline "
+                  f"({base.get('_gloss_detector')} -> {fp}); gloss counts in "
+                  "review lists are not comparable across versions "
+                  "(gated metrics unaffected)", file=sys.stderr)
         for p, out in results.items():
             b = base.get(p)
             if not b:

@@ -8,10 +8,17 @@ embedding (served @ :8734).
 
 Usage:
   katha_fresh.py --check         # report drift (exit 0 fresh / 1 stale)
-  katha_fresh.py --apply         # rebuild (drop + recreate + embed)
+  katha_fresh.py --apply         # full rebuild (drop + recreate; cached embeddings reused)
+  katha_fresh.py --update        # incremental: diff by (file, heading); touch only
+                                 # changed/new/vanished rows; embed only new texts
 
-Single-writer: katha.duckdb takes one writer; --apply refuses if locked.
-The embedding loop uses ORDER BY rowid (the Sabhā lesson).
+Single-writer: katha.duckdb takes one writer; --apply/--update refuse if locked.
+Embeddings are cached by (sha256(text), model) in the sidecar
+Parvas/database/embed_cache.duckdb (helpers/embed_cache.py) so only changed
+sections re-embed.  The embedding loop uses ORDER BY rowid (the Sabhā lesson).
+A `text_hash` column (sha256 of the section body, via embed_cache.text_sha)
+diffs sections for --update; the hash algorithm is pinned in text_sha, so
+changing it changes every hash and the cache misses deterministically.
 """
 import argparse
 import sys
@@ -22,6 +29,7 @@ import numpy as np
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import embed_cache as ec
 import parva_io
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
@@ -122,13 +130,78 @@ def embed_texts(texts, batch_no=None, nbatches=None):
     return np.vstack(outs)
 
 
-def build(db_path):
-    stories = discover_stories()
-    if not stories:
+def parse_sections():
+    """(parva, rel, heading, body) for every section of every story file."""
+    out = []
+    for parva, rel in discover_stories():
+        path = ROOT / rel
+        for heading, body in sectionize(path):
+            if body:
+                out.append((parva, rel, heading, body))
+    return out
+
+
+def stored_rows(con):
+    """Current index as (parva, file, heading, verse_range, text, embedding)."""
+    try:
+        return con.execute(
+            "SELECT parva, file, heading, verse_range, text, embedding FROM sections"
+        ).fetchall()
+    except duckdb.CatalogException:
+        return []
+
+
+def _sha(t):
+    # one hash home: embed_cache.text_sha is the diff key everywhere
+    return ec.text_sha(t)
+
+
+def _ensure_text_hash(con):
+    cols = {r[0] for r in con.execute("DESCRIBE sections").fetchall()}
+    if "text_hash" not in cols:
+        con.execute("ALTER TABLE sections ADD COLUMN text_hash VARCHAR")
+        # legacy rows: hash the stored bodies so the diff can compare
+        rows = con.execute("SELECT text, id FROM sections").fetchall()
+        con.executemany(
+            "UPDATE sections SET text_hash = ? WHERE id = ?",
+            [(_sha(t), i) for t, i in rows],
+        )
+
+
+def _embed_new(shas_texts, cache, model, label, source=None):
+    """Embed the (sha, text) pairs not in cache; return sha -> vector."""
+    have = ec.lookup(cache, {s for s, _t in shas_texts}, model)
+    todo = [(s, t) for s, t in shas_texts if s not in have]
+    if todo:
+        done = ec.timeit("embed")
+        nbatches = (len(todo) + BATCH - 1) // BATCH
+        for i in range(0, len(todo), BATCH):
+            chunk = todo[i : i + BATCH]
+            vecs = embed_texts([t for _s, t in chunk], i // BATCH + 1, nbatches)
+            fresh = [(chunk[k][0], vecs[k].tolist()) for k in range(len(chunk))]
+            ec.store(cache, fresh, model, source=source)
+            have.update(fresh)
+            print(f"  [{label}] checkpoint {min(i + BATCH, len(todo))}/{len(todo)}", flush=True)
+        print(f"[{label}] {done()}", flush=True)
+    return have
+
+
+def build(db_path, cache_path=None):
+    """Full rebuild: drop + recreate (cached embeddings reused)."""
+    parsed = parse_sections()
+    if not parsed:
         print("no story files found")
         return 1
 
     con = duckdb.connect(str(db_path))
+    cache = ec.connect(cache_path)
+    model = ec.model_label("embedding")
+    # carry the previous index's vectors into the cache BEFORE the rebuild so
+    # unchanged sections never re-embed (content-hash key, model-labelled)
+    ec.store(cache,
+             ((ec.text_sha(t), v) for t, v in
+              [(r[4], r[5]) for r in stored_rows(con) if r[5] is not None]),
+             model, source="sections:embedding")
     con.execute("DROP TABLE IF EXISTS sections")
     con.execute(
         """CREATE TABLE sections (
@@ -138,45 +211,113 @@ def build(db_path):
             heading VARCHAR,
             verse_range VARCHAR,
             text VARCHAR,
+            text_hash VARCHAR,
             embedding FLOAT[]
         )"""
     )
-
-    all_heads = []
-    all_texts = []
-    all_meta = []
-    for parva, rel in stories:
-        path = ROOT / rel
-        for heading, body in sectionize(path):
-            if not body:
-                continue
-            all_heads.append(heading)
-            all_texts.append(body)
-            all_meta.append(
-                (len(all_texts) - 1, parva, rel, heading, parse_verse_range(heading + "\n" + body[:240]), body)
-            )
-
-    # index rows first (text), then fill embeddings by stable id column
-    # (never DuckDB implicit rowid — unstable across UPDATEs, the Sabhā
-    # lesson). Stream each batch to duckdb immediately (autocommit) so
-    # progress is visible even if a run is interrupted; --apply still
-    # rebuilds from scratch on the next invocation.
+    shas = [ec.text_sha(body) for _p, _r, _h, body in parsed]
     con.executemany(
-        "INSERT INTO sections (id, parva, file, heading, verse_range, text) VALUES (?, ?, ?, ?, ?, ?)",
-        all_meta,
+        "INSERT INTO sections (id, parva, file, heading, verse_range, text, text_hash) "
+        "VALUES (?, ?, ?, ?, ?, ?, ?)",
+        [(i, p, rel, h, parse_verse_range(h + "\n" + body[:240]), body, shas[i])
+         for i, (p, rel, h, body) in enumerate(parsed)],
     )
-    total = len(all_meta)
-    print(f"embedding {total} sections ({len(stories)} files)", flush=True)
-    for i in range(0, total, BATCH):
-        j = min(i + BATCH, total)
-        vecs = embed_texts(all_texts[i:j], i // BATCH + 1, (total + BATCH - 1) // BATCH)
-        con.executemany(
-            "UPDATE sections SET embedding = ? WHERE id = ?",
-            [(vecs[k].tolist(), all_meta[i + k][0]) for k in range(j - i)],
-        )
-        print(f"  checkpoint {j}/{total}", flush=True)
+    have = _embed_new(list(zip(shas, [b for _p, _r, _h, b in parsed])), cache, model, "katha",
+                      source="sections:embedding")
+    con.executemany(
+        "UPDATE sections SET embedding = ? WHERE id = ?",
+        [(have[s], i) for i, s in enumerate(shas)],
+    )
     con.execute("CREATE INDEX IF NOT EXISTS idx_sections_file ON sections(file)")
+    cache.close()
     con.close()
+    print(f"rebuilt sections={len(parsed)}", flush=True)
+    return 0
+
+
+def update(db_path, cache_path=None):
+    """Incremental refresh: diff by (file, heading); touch only the deltas.
+
+    Natural key (file, heading) — assumes unique headings per file (the
+    verse-numbered ## headings guarantee this).  Falls back to a full
+    rebuild when there is no usable stored table.
+    """
+    parsed = parse_sections()
+    if not parsed:
+        print("no story files found")
+        return 1
+
+    con = duckdb.connect(str(db_path))
+    cache = ec.connect(cache_path)
+    model = ec.model_label("embedding")
+
+    try:
+        _ensure_text_hash(con)
+        stored_list = con.execute(
+            "SELECT id, parva, file, heading, verse_range, text, text_hash, embedding "
+            "FROM sections"
+        ).fetchall()
+    except duckdb.CatalogException:
+        cache.close()
+        con.close()
+        return build(db_path, cache_path)
+    if not stored_list:
+        cache.close()
+        con.close()
+        return build(db_path, cache_path)
+    stored = {(r[2], r[3]): r for r in stored_list}
+    new_keys = {(rel, h) for _p, rel, h, _b in parsed}
+
+    # seed the cache from every stored vector so unchanged texts hit
+    ec.store(cache,
+             ((ec.text_sha(r[5]), r[7]) for r in stored.values() if r[7] is not None),
+             model, source="sections:embedding")
+
+    # vanished sections / files
+    gone = [r[0] for k, r in stored.items() if k not in new_keys]
+    if gone:
+        con.executemany("DELETE FROM sections WHERE id = ?", [(i,) for i in gone])
+
+    # changed + new sections (sha256 of the body as the diff signal)
+    next_id = con.execute(
+        "SELECT COALESCE(MAX(id), -1) FROM sections").fetchone()[0] + 1
+    changed, new = [], []
+    for p, rel, h, body in parsed:
+        sha = ec.text_sha(body)
+        r = stored.get((rel, h))
+        if r is None:
+            new.append((p, rel, h, body, sha))
+        elif r[6] != sha:
+            changed.append((r[0], p, rel, h, body, sha))
+    if changed:
+        con.executemany(
+            "UPDATE sections SET parva = ?, verse_range = ?, text = ?, "
+            "text_hash = ?, embedding = NULL WHERE id = ?",
+            [(p, parse_verse_range(h + "\n" + body[:240]), body, sha, i)
+             for (i, p, rel, h, body, sha) in changed],
+        )
+    for j, (p, rel, h, body, sha) in enumerate(new):
+        con.execute(
+            "INSERT INTO sections (id, parva, file, heading, verse_range, text, text_hash) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?)",
+            (next_id + j, p, rel, h, parse_verse_range(h + "\n" + body[:240]), body, sha),
+        )
+
+    # embed only changed/new texts; unchanged rows already hold vectors
+    want = [(sha, body) for (_i, _p, _r, _h, body, sha) in changed]
+    want += [(sha, body) for (_p, _r, _h, body, sha) in new]
+    have = _embed_new(want, cache, model, "katha", source="sections:embedding")
+    for (i, _p, _r, _h, _b, sha) in changed:
+        con.execute("UPDATE sections SET embedding = ? WHERE id = ?", (have[sha], i))
+    for j, (_p, _r, _h, _b, sha) in enumerate(new):
+        con.execute("UPDATE sections SET embedding = ? WHERE id = ?",
+                    (have[sha], next_id + j))
+
+    con.execute("CREATE INDEX IF NOT EXISTS idx_sections_file ON sections(file)")
+    cache.close()
+    con.close()
+    print(f"update: -{len(gone)} removed, {len(changed)} changed, {len(new)} new; "
+          f"{len(want)} texts embedded; sections={len(parsed)}", flush=True)
     return 0
 
 
@@ -196,17 +337,19 @@ def check():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="report drift only")
-    ap.add_argument("--apply", action="store_true", help="(re)build index")
+    ap.add_argument("--apply", action="store_true", help="(re)build index (full)")
+    ap.add_argument("--update", action="store_true",
+                    help="incremental refresh (diff by file+heading)")
     args = ap.parse_args()
 
-    if not (args.check or args.apply):
+    if not (args.check or args.apply or args.update):
         ap.print_help()
         sys.exit(2)
 
     if args.check:
         sys.exit(check())
 
-    # --apply: refuse if writer lock held
+    # mutable modes: refuse if writer lock held
     try:
         w = duckdb.connect(str(KATHA_DB))
         w.close()
@@ -215,7 +358,7 @@ def main():
         print("wait for the background embed/rebuild to finish, then retry")
         sys.exit(1)
 
-    rc = build(KATHA_DB)
+    rc = update(KATHA_DB) if args.update else build(KATHA_DB)
     sys.exit(rc)
 
 

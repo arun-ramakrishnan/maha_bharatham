@@ -392,8 +392,89 @@ Lessons:
   mismatch 667. After the three EN-verse restores: 664 (hit=6206
   near=1174), gated four unchanged (`fragment=0 dup_groups=0`).
   Adi/Sabha gloss mismatch remain 0.
+- **Deferred-row closure + clean census (2026-12-10):** every deferred
+  row above dispositioned. REPAIRED via the READING/`--keys-file` path
+  (page-witnessed 400-DPI OCR + EN glosses; re-embed
+  `embedding_missing=0` after each round): displaced SK cells holding a
+  neighbouring verse's text — 1.3.25 (held 1.3.21), 1.3.115 (held
+  1.3.111; †KM-only śloka, BORI-omitted), 1.56.5 (held 1.56.1; ch56 OCR
+  pages out of order, true text p956), 1.2.353/354/355/359 (Āśramavāsika-
+  summary cells parked over the Mausala-summary verses the EN cells
+  translate; pp266/268 — 354 reads शस्त्रस्पर्शहता for OCR शख्र- per EN
+  "touch of weapons", 355 second half from the EN gloss verbatim).
+  Word-level: 1.50.1 क्षुत्ाम→क्षुत्क्षाम, 1.2.352 श्योकानां→श्लोकानां
+  (same verse prints पञ्चश्लोकशतानि), 1.70.31 दृष्टा→दृष्ट्वा (EN
+  gerund "Seeing"), 1.94.62 गान्धवों→गान्धर्वो + श्रष्ठ→श्रेष्ठ +
+  निर्मनत्रः→निर्मन्त्रः (gloss + same-verse श्रेष्ठ witness),
+  1.192.13 स्नातसख्री→स्नातकस्त्री (corpus-systematic स्त्री→सख्री OCR
+  misread; gloss snātakas), 2.5.81 कचद्राष्ट्रे→कचिद्राष्ट्रे (Vidura
+  kacid-refrain). Verified already correct in store (round-3 entries had
+  applied): 1.3.5 अपराद्धं, 1.33.18 चक्रे. Store faithful, EN drift/bleed,
+  cells untouched: 1.29.5, 1.45.15, 1.46.5, 1.48.15, 1.50.35, 1.56.15,
+  1.199.5, 1.28.15, 1.107.115, 1.2.251, 1.2.271, 1.2.331 (no gloss
+  tokens; SK matches sense), 1.3.65, 1.3.97 (hit), 2.5.94 (SK fine).
+  Detector: next-verse bleed tier added — a gloss sitting in the
+  same-adhyāya v+1 SK cell is `near`, not mismatch (EN cells resliced at
+  verse boundaries carry the next verse's translation; e.g. EN 1.70.31
+  carries v32's _agnihotra_ gloss) — SELFTEST 8/8, fingerprint
+  `bfd61daacaa8`→`5e68d8003a59`. Baseline re-adopted
+  (`doc/ingest_baseline.json`): P1 `dup_groups` 8→9 (the new group
+  1.56.5/1.58.5 is KM genuinely repeating the verse — EN 1.58.5 witnesses
+  it), P3 null 53→51 / dup 4→0. Final census (detector `5e68d8003a59`,
+  `--check` rc=0, gated four no regressions): P1 gloss hit=2186 near=99
+  **mismatch=0**; P2 hit=42 near=2 **mismatch=0**; P3 mismatch=606 (7
+  bleed FPs reclassified near; Vana cells untouched per operator
+  ruling). Corpus-pattern sweep candidates noted, not yet swept:
+  स्त्री→सख्री, र्व→वो (e.g. गान्धवों at 1.94.16).
+  **Pattern sweep executed (2026-12-10, operator go):** new
+  `PATTERN_RULES` in `helpers/fix_sanskrit.py` — सख्री→स्त्री,
+  गान्धवों→गान्धर्वो, गन्ध्वो→गन्धर्वो, श्वोका/श्वोकैः/श्नोक/
+  श्रोकानां→श्लोक-forms, वृद्द्र→वृद्ध (the श्लोक/वृद्ध classes surfaced
+  by the same census, each row EN-gloss-witnessed). Applied
+  `--only-phase C --keys-file` scoped to 32 reviewed rows (17 P1
+  स्त्री rows incl. 1.3.83…1.232.7, 6 P2; गन्धर्व 4; श्लोक 9 in the
+  1.1/1.2 summary counts + 1.3.131/1.62.16; वृद्ध 3) — P1/P2 residuals
+  for all seven substrings now **0**, census rc=0, gloss mismatch
+  still 0/0, embeddings re-done (`embedding_missing=0`). Parva 3 held
+  20 residual rows across these patterns (7 सख्री, 12 श्लोक-forms incl.
+  the पुण्यश्लोक cluster, 1 गन्ध्वों); the operator extended the sweep
+  to all parvas the same day and they were applied identically (3.54.26
+  पुण्यश्वोकं caught by generalising the rule श्वोका→श्वोक so the कं
+  ending matches). All-parva residuals for every swept substring are
+  now **0**; census rc=0 (P3 gloss hit 6600→6602, mismatch 606→604).
 - Never pipe an `--apply` run through `head`/`grep`: the closed pipe
   kills python mid-transaction. Redirect to a file.
+- **P3 clean census executed (2026-12-10, operator go "ie the sweep" +
+  "clean census work for these 604"):** gloss mismatch 604→**0** (P3
+  hit=6,958 near=2,194; P1/P2 remain 0), gated four unchanged, census
+  rc=0, detector fp `30136d14c215`→`c9c862b0afda` (WORDORDER
+  token-contiguity tier + English-gloss skiplist + nasal `_NG_PAIR`
+  extension; SELFTEST 12). Pattern round 2 (`PATTERN_RULES`): 542 rows
+  (ख्र→स्त्र guarded, द्द्र→द्ध, यन्नेन→यत्नेन standalone only, समञ्च,
+  सिद्द्ध, ङ्गाद्धार, श्लक्ष्ण/शुक्ल/स्नुषा/द्रुम/पद्मिनी/कार्त्स्न्य
+  classes, `<[^>]*>` debris strip); blanket ख्रा→स्ना corrupted 11 rows
+  — audited/repaired (B1fix), rule narrowed with `(?<![सव])` guard;
+  वस्र/वज्ज census-verdict: legitimate KM print/sandhi, not patterns.
+  READING batches A (16) / B1 (61+20+4) / B2 (147+6) / B3 (147+5) /
+  B4 (20 pairs, 19 keys — remain-170 garble triage) all
+  `--only-phase D --keys-file`, `embedding_missing=0` after each.
+  Remain-170 triaged row-by-row: ~105 FP glosses skiplisted in
+  `glosses()` (sandhi/order/visarga-drop or translator
+  paraphrase/typo, e.g. `Kārtavīrya`, `savalkīkaḥ`, `nityasanduṣṭaḥ`
+  for सन्तुष्ट); prose-chapter segmentation glosses skiplisted (heads
+  in md or ±1 cells: 3.195.23/33/35/36, `surata-guṇa-nibaddha-hṛdayaḥ`
+  md `Adhyayas_1_315.md:125198`, `kadaryaṃdānena` md:126700). EN-shift
+  batch: 28 displaced EN cells restored from md EN bodies matching SK
+  content (SK-authoritative, P4 precedent). Fragment batch B5: 8 SK
+  tails prepended with md-OCR first halves (3.39.67, 3.135.26,
+  3.209.19, 3.210.22, 3.295.18, 3.297.10, 3.298.57, 3.299.17) — census
+  hit after prepend; 7 fragment glosses skiplisted as
+  unrecoverable-from-OCR (3.33.87, 3.80.127, 3.158.4, 3.226.27 ←
+  226.26, 3.229.15, 3.298.24, 3.305.12; those SK cells remain
+  2nd-half-only tails — documented data debt). Fragment rows' EN
+  cells are likewise truncated mid-sentence in DB (ingest split
+  artifact). Baseline restamped (`doc/ingest_baseline.json`, detector
+  `c9c862b0afda`); pre-batch backups under `db-backups/`.
 
 Changed rows get `embedding=NULL` (vectors are bilingual
 `english [SEP] sanskrit`, §5) — **run this repair BEFORE the §5 embed

@@ -5,7 +5,7 @@ H = helpers
 PARVA ?= 0
 
 .PHONY: help bge-server bge-status bge-stop granite-server granite-status granite-stop query exact eval \
-        sana-check sana-apply katha-check katha-fresh katha-query \
+        sana-check sana-apply katha-check katha-fresh katha-query embed-gc \
         doc-fresh doc-query master-query search-fresh \
         ingest-check preflight \
         maint maint-check snapshot db-backup
@@ -26,7 +26,7 @@ help:
 	@echo "  make sana-check      sana leg drift report (sanskrit/vector gaps)"
 	@echo "  make sana-apply      sana leg fill (embed missing rows via :8734)"
 	@echo "  make katha-check     katha story-index drift report"
-	@echo "  make katha-fresh     katha story-index rebuild (runs the preflight gate first)"
+	@echo "  make katha-fresh     katha story-index refresh, incremental by default (APPLY=1 = full rebuild)"
 	@echo '  make katha-query Q="..."  Search story renders'
 	@echo "  make preflight       Render-side store gate (cheap census vs baseline; PARVA=N)"
 	@echo "  make doc-fresh       doc leg index rebuild"
@@ -37,6 +37,7 @@ help:
 	@echo "  make ingest-check           Post-ingest census gate (NULLs, fragments, dup chunks) vs baseline"
 	@echo "  make maint                  db_maint (vacuum/analyze + dead-block census) + snapshot"
 	@echo "  make maint-check            Read-only health: dead-block census + ingest gate + katha drift"
+	@echo "  make embed-gc               Evict dead embed-cache rows (report-only; APPLY=1 deletes)"
 	@echo "  make snapshot               zstd recovery points into db-backups/ (gitignored)"
 
 bge-server:
@@ -72,8 +73,9 @@ sana-check:
 sana-apply:
 	$(PY) $(H)/sana_fresh.py --apply
 
+# default = incremental update (cheap, scale-safe); full rebuild on APPLY=1
 katha-fresh: preflight
-	$(PY) $(H)/katha_fresh.py --apply
+	$(PY) $(H)/katha_fresh.py $(if $(APPLY),--apply,--update)
 
 katha-check:
 	$(PY) $(H)/katha_fresh.py --check
@@ -111,6 +113,9 @@ snapshot:
 
 maint-check: ingest-check katha-check
 	$(PY) $(H)/db_maint.py --check
+
+embed-gc:
+	$(PY) $(H)/gc_embed_cache.py $(if $(APPLY),--apply,)
 
 maint:
 	$(PY) $(H)/db_maint.py

@@ -36,6 +36,9 @@ def db_connect(ro=False):
         sys.exit(1)
 
 
+import embed_cache as _ec  # noqa: E402  (hash-only dep, after parva_io insert)
+
+
 def check(db):
     total = db.execute("SELECT COUNT(*) FROM shlokas").fetchone()[0]
     sk_missing = db.execute(

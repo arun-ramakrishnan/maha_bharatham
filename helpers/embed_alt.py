@@ -18,6 +18,7 @@ import duckdb
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "helpers"))
+import embed_cache as ec
 import parva_io
 
 BATCH = 32
@@ -78,25 +79,45 @@ def main():
         f"WHERE {args.column} IS NULL{parva_where} ORDER BY parva, adhyaya, verse"
     ).fetchall()
     total = len(rows)
-    n_batches = (total + BATCH - 1) // BATCH
-    print(f"{short}: embedding {total} rows via :{args.port} -> {args.column} ({n_batches} batches)", flush=True)
+    texts = [((c[3] or "") + "\n" + (c[4] or "")).strip() for c in rows]
+    # content-hash cache: identical texts (duplicate chunks, reverted fixes,
+    # repeat runs) never re-embed; the model label keeps vector spaces apart.
+    model = ec.model_label(args.column)
+    cache = ec.connect()
+    shas = [ec.text_sha(t) for t in texts]
+    have = ec.lookup(cache, set(shas), model)
+    uniq = {}
+    for t, s in zip(texts, shas):
+        if s not in have:
+            uniq.setdefault(s, t)
+    todo = list(uniq.items())
+    n_batches = (len(todo) + BATCH - 1) // BATCH
+    print(f"{short}: {total} rows via :{args.port} -> {args.column}: "
+          f"{total - sum(1 for s in shas if s not in uniq)} texts cached, "
+          f"{len(todo)} to embed ({n_batches} batches)", flush=True)
 
-    for i in range(0, total, BATCH):
-        chunk = rows[i : i + BATCH]
-        texts = [((c[3] or "") + "\n" + (c[4] or "")).strip() for c in chunk]
-        vecs = embed_batch(texts, url)
+    for i in range(0, len(todo), BATCH):
+        chunk = todo[i : i + BATCH]
+        vecs = embed_batch([t for _s, t in chunk], url)
+        fresh = [(chunk[k][0], vecs[k]) for k in range(len(chunk))]
+        ec.store(cache, fresh, model,
+                 source=f"{'shloka' if tbl == 'shlokas' else 'chunks'}:"
+                        f"{args.column.removeprefix('embedding') or 'bge'}")
+        have.update(fresh)
+        print(f"  batch {i // BATCH + 1}/{n_batches} done", flush=True)
+        if (i // BATCH + 1) % 10 == 0 or i + BATCH >= len(todo):
+            cache.execute("CHECKPOINT")
+            print(f"  checkpoint {min(i + BATCH, len(todo))}/{len(todo)}", flush=True)
+
+    if rows:
         con.executemany(
             f"UPDATE {tbl} SET {args.column} = ? WHERE parva = ? AND adhyaya = ? AND verse = ?",
-            [(vecs[k], chunk[k][0], chunk[k][1], chunk[k][2]) for k in range(len(chunk))],
+            [(have[s], c[0], c[1], c[2]) for c, s in zip(rows, shas)],
         )
-        print(f"  batch {i // BATCH + 1}/{n_batches} done", flush=True)
-        if (i // BATCH + 1) % 10 == 0 or i + BATCH >= total:
-            con.execute("CHECKPOINT")
-            print(f"  checkpoint {i + BATCH}/{total}", flush=True)
-
+    cache.close()
     con.execute("CHECKPOINT")
     done = con.execute(f"SELECT COUNT(*) FROM {tbl} WHERE {args.column} IS NOT NULL").fetchone()[0]
-    print(f"done: {done}/{total} embedded ({short}.{args.column})", flush=True)
+    print(f"done: {done} rows with {args.column} ({short})", flush=True)
     con.close()
 
 

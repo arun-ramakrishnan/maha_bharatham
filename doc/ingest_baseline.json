@@ -3,7 +3,7 @@
   "null": 34,
   "fragment": 29,
   "multi_marker": 0,
-  "dup_groups": 8
+  "dup_groups": 9
  },
  "2": {
   "null": 16,
@@ -12,9 +12,10 @@
   "dup_groups": 0
  },
  "3": {
-  "null": 53,
+  "null": 51,
   "fragment": 0,
   "multi_marker": 0,
-  "dup_groups": 4
- }
+  "dup_groups": 0
+ },
+ "_gloss_detector": "c9c862b0afda"
 }

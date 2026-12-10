@@ -400,19 +400,38 @@ def embed_rows(port, batch, timeout, char_budget=16000, concurrency=1,
 
         done, misses = 0, 0
         t0 = time.time()
+        # write-through cache (findata embed_cache doctrine): lookups on the
+        # main thread, stores on the main thread only (duckdb con is not
+        # thread-safe); the pool never touches the cache
+        import embed_cache as _ec
+        cache = _ec.connect(_ec.CACHE_DB)
+        cache_model = _ec.model_label(COLUMN_GRANITE)
+        cache_label = f"apparatus:{COLUMN_GRANITE}"
         checkpoint_windows = max(1, CHECKPOINT_EVERY // concurrency)
         with ThreadPoolExecutor(max_workers=concurrency) as pool:
             for start in range(0, len(packs), concurrency):
                 window = packs[start:start + concurrency]
                 fetched = [(ids, fetch(ids)) for ids in window]
-                pending = [(ids, rows, pool.submit(post, rows))
-                           for ids, rows in fetched if rows]
+                # cache pass (main thread): serve hits from the cache, post
+                # only misses; the pool never touches the cache
+                pending = []
+                for ids, rows in fetched:
+                    shas = [_ec.text_sha(r[1]) for r in rows]
+                    have = _ec.lookup(cache, set(shas), cache_model)
+                    miss_rows = [r for r, s in zip(rows, shas) if s not in have]
+                    pending.append((rows, shas, have, miss_rows,
+                                    pool.submit(post, miss_rows) if miss_rows else None))
                 con.execute("BEGIN TRANSACTION")
-                for ids, rows, future in pending:
-                    vecs = future.result()
+                for rows, shas, have, miss_rows, future in pending:
+                    if future is not None:
+                        vecs = future.result()
+                        miss_shas = [s for s in shas if s not in have]
+                        fresh = [(s, v) for s, v in zip(miss_shas, vecs)]
+                        _ec.store(cache, fresh, cache_model, source=cache_label)
+                        have.update(fresh)
                     con.executemany(
                         f"UPDATE apparatus SET {COLUMN_GRANITE} = ? WHERE id = ?",
-                        [list(v) for v in zip(vecs, [r[0] for r in rows])])
+                        [(have[s], r[0]) for r, s in zip(rows, shas)])
                 con.execute("COMMIT")
                 nulled = null_count()
                 done_before = done
