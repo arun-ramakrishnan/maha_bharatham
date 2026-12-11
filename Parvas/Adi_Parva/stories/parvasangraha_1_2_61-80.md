@@ -241,6 +241,13 @@ The catalogue stays with Udyoga's diplomacy: Dhṛtarāṣṭra's sleepless anxi
 
 **Wisdom after water.** Libations (75), funerals (76), crowning (77) — then fifty days of instruction from a dying man (78–80). The epic's longest teaching grows directly out of its largest grave: Śānti needs Śmaśāna first.
 
+### The arc, scene by scene
+
+1. **1.2.61–1.2.65** (1.2) — The sleepless king and Sānatsujāta; Peace-talks, the Lord's journey, Mātali, Gālava; Sāvitra to sixteen kings.
+2. **1.2.66–1.2.70** (1.2) — Śveta, then the march; Counting champions, Ulūka's embassy; Ambā and Bhīṣma's consecration.
+3. **1.2.71–1.2.75** (1.2) — Abhimanyu, the Vow, Jayadratha, Ghaṭotkaca; Droṇa's fall, the Nārāyaṇa weapon; Karṇa, Śalya, the lake, the maces.
+4. **1.2.76–1.2.80** (1.2) — Funerals and the false Brahmin; Crowning and house-sharing; Śānti: kings, crisis, liberation.
+
 ## Characters
 
 - **Dhṛtarāṣṭra** — awake with worry (61): the blind king who sees too late, listed at the peace's head.
@@ -268,5 +275,9 @@ War-book titles and numerals stand identically in KM and BORI CE. BORI CE's Udyo
 - Udyoga titles (61–67) echo the Sabha apparatus Mantra/Digvijaya headwords weakly (≤0.78) — dropped; diplomacy's vocabulary is local to each parva.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; six-quarter verses kept whole; 78 colophon-mark flagged); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; six-quarter verses kept whole; 78 colophon-mark flagged); schema per doc/procedures/story_render.md §6.*

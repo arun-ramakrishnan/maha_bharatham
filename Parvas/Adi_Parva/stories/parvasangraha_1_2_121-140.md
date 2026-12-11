@@ -241,6 +241,13 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 **Counting as colophon.** 227 chapters, 8,884 ślokas (130–131): the tradition auditing book one mid-list — numbers as seal, the epic countersigning its own enormity before spending book two.
 
+### The arc, scene by scene
+
+1. **1.2.121–1.2.125** (1.2) — Entering for the Brahmin; The compact honored; Ulūpī; Fords, a son, five freed.
+2. **1.2.126–1.2.130** (1.2) — Gifts and Abhimanyu; Draupadī's sons; stroll by the Yamunā; Discus, bow, burning, rescues.
+3. **1.2.131–1.2.135** (1.2) — Eight thousand eight hundred eighty-four; The second book: Sabhā; Nārada's worlds, Rājasūya, Jarāsandha.
+4. **1.2.136–1.2.140** (1.2) — Mocked on the hall floor; Fury, dice, Śakuni wins; Boat from the sea.
+
 ## Characters
 
 - **Arjuna/Phālguna/Pārtha/Kirīṭin** — four names in twenty verses: intruder, exile, lover, burner — the batch's protagonist by epithet-count.
@@ -269,5 +276,9 @@ The Ādi-colophon numbers (130–131) vary by recension and manuscript — KM's 
 - Colophon counts (130–131) echo 84–85 weakly (≤0.77) — dropped; numbers resonate with numbers only.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 121 syncopated opening, 138–139 cross-verse sentence kept whole); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; 121 syncopated opening, 138–139 cross-verse sentence kept whole); schema per doc/procedures/story_render.md §6.*

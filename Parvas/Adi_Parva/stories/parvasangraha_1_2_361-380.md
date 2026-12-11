@@ -315,6 +315,10 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.361–380]
 
+The close of the catalogue: the Pāṇḍavas' last journey and Yudhiṣṭhira's test in the Svargārohaṇa, then the return to Janamejaya's sacrifice and the completion of the recitation. The beats are the epic's own farewell: the great departure, the dog of dharma, the refusal to enter heaven without the others, the final exchange that reframes everything told before.
+
+The argument is that the frame and the tale close together: the king who asked hears the end, and the bard who told finishes. The last parva is counted like all the others, but its content is the undoing of counting: what can be measured reaches its limit and hands over to what cannot.
+
 ### Arc (beats 361–380)
 - Beat 1 (361–364): Arjuna sees weapons fail, wives ruined, power impermanent; Vyāsa urges renunciation; the Mausala is counted at eight chapters and 320 verses.
 - Beat 2 (365–369): The Mahāprasthāna — the Pāṇḍavas and Draupadī abandon the kingdom, reach the Lauhitya sea, Arjuna returns the Gāṇḍīva to Agni, the family falls, Yudhiṣṭhira walks on without looking back; three chapters, 320 verses.
@@ -349,3 +353,7 @@ The Southern tradition keeps the Svargārohaṇa at five chapters and 209 verses
 Deferred (server saturated during embed5); in-chapter parallels used instead: *nirveda* (362) answers 1.2.325 and 1.2.357; the dog-test (371) echoes Kuntī's elder-service (347) as a test of unglamorous loyalty; *anityatā* (361) answers the *mahābhāgya* claims of 1.2.335.
 
 _Provenance: Parvasaṅgrahaparva 1.2.361–380 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild)._
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.
+

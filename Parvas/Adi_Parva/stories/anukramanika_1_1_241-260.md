@@ -7,7 +7,7 @@
 
 ---
 
-# Storyline
+## Storyline
 
 [Anukramaṇikāparva]: the lament crests and turns. Gāndhārī, stripped of sons and grandsons, is pitied; the count of survivors: ten — three of ours, seven of the Pāṇḍavas — from twenty akshauhinis; darkness and bewilderment seize the king; he faints; on recovering, he speaks of relinquishing life; Sañjaya, the wise son of Gavalgaṇa, consoles him: hear of the kings of old — those the divine sage Nārada recited to the grieving Śvaitra: Śaibya, Sṛñjaya, Bāhlīka, Damana, Caidya, Śaryāti, Ajita, Nala, Viśvāmitra, Ambarīṣa, Marutta, Manu, Ikṣvāku, Gaya, Bharata, Rāma, Śaśabindu, Bhagīratha, Kṛtavīrya, Janamejaya, Yayāti, and the twenty-four kings; and others before them: Pūru, Kuru, Yadu, Śūra, Viṣvagaśva, Aṇuha, Yuvanāśva, Kakutstha, Raghū, Vijaya, Vītihotra, Aṅga, Bhava, Śveta, Bṛhadguru, Uśīnara, Śataratha, Kaṅka, Duliduha, Druma, Dambhodbhava, Para, Vena, Sagara, Saṅkṛti, Nimi, Ajeya, Paraśu, Puṇḍra, Śambhu, Devāvṛdha — all passed under Time's sway; thus death is the common law.
 
@@ -373,7 +373,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 This block closes the Anukramaṇikā's frame-lament and opens the consolation. The count of survivors is the starkest arithmetic in the epic: ten from countless. The king's grief collapses into faint, and Sañjaya's reply is the great roll-call of kings—the recension's own cure for grief: the examples of the mighty dead. The catalogue itself is framed by Nārada's consolation to Śvaitra, a father grieving for his son: the king's grief is itself placed in a line of grieving fathers.
 

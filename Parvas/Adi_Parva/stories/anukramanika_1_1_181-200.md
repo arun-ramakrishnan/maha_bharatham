@@ -7,7 +7,7 @@
 
 ---
 
-# Storyline
+## Storyline
 
 [Anukramaṇikāparva]: the blind king's refrain — "then I did not hope for victory, Sañjaya" — marches through the Pāṇḍavas' exile and the war's prelude. Each verse is a report: Yudhiṣṭhira stripped of his kingdom; the Pāṇḍavas' forest sojourn attended by sages; Arjuna's climb to Indra's heaven for the divine weapons; the slaughter of the Kālakeyas and Paulomas, the pilgrimage, Kubera's encounter; the capture of the Kurus by the Gandharvas; Dharma's riddle at the lake; the incognito year in Virāṭa; the Kīcakas' slaughter; Uttarā bestowed on Arjuna; the seven akshauhinis raised by Yudhiṣṭhira; Kṛṣṇa's all-in commitment; Nara–Nārāyaṇa identity; the futile peace mission; Karṇa's vow not to fight while Bhīṣma fights; the trio of Gāṇḍīva and the two charioteers; the cosmic form shown to Arjuna; Bhīṣma's slaughter of ten thousand, the fall of the grandsire upon Śikhaṇḍin's shield, the bed of arrows, the water raised from the earth; the favorable planets; Droṇa's display and restraint; the annihilation of the Saṃśaptakas; Abhimanyu's breach of the vyūha; the boy's death and Arjuna's vow against Jayadratha; the Saindhava slain; the horses rested and reharnessed; the single hero Yuyudhāna's path to Kṛṣṇa; Karṇa sparing Bhīma; the warriors who would not suffer Jayadratha; the spear from Indra spent on Ghaṭotkaca; Droṇa slaying at the preceptor's yogic fast; Nakula's chariot-duel with Aśvatthāman; the Nārāyaṇa missile unleashed and baffled; the blood-drinking of Duḥśāsana; Karṇa slain; Duryodhana's fall; the night raid; the Brahmaśiras pacified; the curse on Aśvatthāman; Gāndhārī's grief; the ten survivors; the king's faint.
 
@@ -375,7 +375,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 This block is the second surge of the refrain. The reports now roll past the exile into the war's run-up. The king's catalogue is a shape of grief: each verse is an item on a list of things that should not have been, and yet were—the Pāṇḍavas honored in exile, blessed by sages, armed by Indra, redeemed by Dharma's riddle, allied by royal marriages, backed by seven armies, accompanied by the Lord himself. The narrative logic is inverse: the more glorious the Pāṇḍavas, the deeper the Kurus' defeat. The refrain becomes an anti-triumphal psalm—the enemy's annals read by the one who let them become the enemy.
 

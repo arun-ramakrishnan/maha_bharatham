@@ -241,6 +241,13 @@ The sages ask for the truth of Samantapañcaka — the field Sauti named and nev
 
 **Order against chaos.** The military arithmetic is the epic's way of making catastrophe countable, hence bearable. Patti → Senāmukha → Gulma is only the first tripling; the same power-of-three will climb to the Akṣauhiṇī and the eighteen will return at 1.2.381.
 
+### The arc, scene by scene
+
+1. **1.2.1–1.2.5** (1.2) — The sages ask; Sauti's preface; Rāma's slaughter.
+2. **1.2.6–1.2.10** (1.2) — The Pitṛs appear; Choose a boon [Parvasaṅgrahaparva] † (KM-only); Rāma's request: release from sin [Parvasaṅgrahaparva] † (KM-only).
+3. **1.2.11–1.2.15** (1.2) — The region near the lakes; Naming by sign; The war at Samantapañcaka.
+4. **1.2.16–1.2.20** (1.2) — "Sacred and delightful"; The sages ask the measure; Tell us the exact measure.
+
 ## Characters
 
 - **Sauti** — the custodian-bard: courteous (*bho viprāḥ*), truth-bound (*yathā-tattvam*), and himself the performer of the auspiciousness he preaches.
@@ -268,5 +275,9 @@ BORI CE condenses the whole ancestor-encounter into a single verse (BORI CE 1.2.
 - 1.2.14 (0.785) self-hit **and** 1.2.381 (0.825) payoff echo — the eighteen-Akṣauhiṇī count confirmed by the chapter's later recapitulation.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK, verse 6 TR trimmed of DB spillover), BORI apparatus notes from source; schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK, verse 6 TR trimmed of DB spillover), BORI apparatus notes from source; schema per doc/procedures/story_render.md §6.*

@@ -7,7 +7,7 @@
 
 ---
 
-# Storyline
+## Storyline
 
 [Anukramaṇikāparva]: the catalogue of the war's omens and violences. Kuntī's grief at the chariot when Vāsudeva departs; the counselors Bhīṣma and Droṇa blessing the side they will fight; Karṇa's vow not to fight while the grandsire fights; the trio of Gāṇḍīva, Kṛṣṇa, and Arjuna; the cosmic form shown to the dejected archer; Bhīṣma's carnage of ten thousand; his self-disclosure of the means of his death; his fall before Śikhaṇḍin; the arrow-bed; the water drawn from earth by Arjuna's single arrow; the planets favoring the Pāṇḍavas; Droṇa's lethal restraint; the oath-bound Saṃśaptakas annihilated; Abhimanyu's lone breach of the impenetrable vyūha; the boy surrounded and slain despite the great charioteers' inability to withstand Pārtha; the shout of the Dhārtarāṣṭras; Arjuna's vow; the Saindhava's end; the weary horses rested and reharnessed; the standing warrior's single-handed defense; Yuyudhāna's shattered path through the elephant-host.
 
@@ -375,7 +375,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 This block is the war itself telescoped into the refrain. The king's catalogue moves from omens to events: the planets, the preceptor's restraint, the annihilation of the oath-bound, the boy's death, the vow, the Saindhava, the horses, the standing defense, the Vārṣṇeya's path. Throughout, the repeated structure compresses the great war into a series of images, each closing with the same hopeless phrase. The technique is anaphoric litany — the "when I heard" that makes grief a ritual.
 

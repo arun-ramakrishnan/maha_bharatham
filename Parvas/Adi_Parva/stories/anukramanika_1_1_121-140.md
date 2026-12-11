@@ -7,7 +7,7 @@
 
 ---
 
-# Storyline
+## Storyline
 
 [Anukramaṇikāparva]: the epic now turns from the divine frame to its own material history. Sauti will describe the tree's blossoming: the parvas, their events, all summarized by the Anukramaṇikā chapter. The transmission is recounted: Vyāsa first teaches Śuka, his son, then other worthy disciples, and the counts of the recensions are given — sixty lakhs [600,000] in the world of gods, fifteen hundred-thousand in the Pitṛ world, fourteen in the world of Rākṣasas and Yakṣas, and one hundred-thousand among men. Nārada recites to the gods, Asita Devala to the Pitṛs, Śuka to the Gandharvas, Yakṣas, and Rākṣasas; Vaiśampāyana, the righteous disciple of Vyāsa, causes the great-souled Janamejaya to hear it — and Sauti recites the one hundred-thousand-verse recension now. Then the famous pair of trees: Duryodhana is a tree made of wrath, with Karṇa as trunk, Śakuni as branches, Duḥśāsana as flowers and fruit, and the unwise Dhṛtarāṣṭra as root; Yudhiṣṭhira is a tree made of dharma, with Arjuna as trunk, Bhīmasena as branches, the twins as flowers and fruit, and Kṛṣṇa, Brahmā, and the Brāhmaṇas as root. The block closes with the Pāṇḍavas' origin story in brief: Pāṇḍu's conquests, his deer-hunting calamity, the two mothers' assent to the dharma-ordinance, Kuntī's invocation of Dharma, Vāyu, and Indra, and Mādrī's invocation of the Aśvins.
 
@@ -377,7 +377,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 This block closes the epic's self-account and opens its human story. It is a block of two halves: the transmission of the text, and the origin of the Pāṇḍavas. First, the epic's material history: Vyāsa teaches Śuka, his son, the Anukramaṇikā; then other disciples; and the cosmic recensions are numbered — sixty and thirty hundred-thousand in the divine worlds, fifteen in the Pitṛ world, fourteen in the Rākṣasa-Yakṣa world, and the one hundred-thousand among men that Sauti is now reciting. Nārada, Asita Devala, and Śuka carry the text to the gods, the ancestors, and the semi-divine beings; Vaiśampāyana carries it to Janamejaya; and we, through Sauti, receive the human recension. The frame is complete: the epic we are inside is the one hundred-thousand-verse recension, and its whole chain of reciters has been named.
 

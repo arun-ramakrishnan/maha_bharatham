@@ -241,6 +241,13 @@ The catalogue closes the war-books and opens the supplement: the hermitage-dwell
 
 **Injury into descent.** Every birth here is damaged: Bharata of abandonment, Vasus of a curse, Bhīṣma of a vow, Dharma of an unjust impaling. The dynasty's seed is sown in wounds — the catalogue's quiet thesis, that glory grows from injury.
 
+### The arc, scene by scene
+
+1. **1.2.81–1.2.85** (1.2) — Hermitage, sons seen, Nārada; Mausala, Departure, Ascent; Harivaṃśa the Supplement.
+2. **1.2.86–1.2.90** (1.2) — The summary resumes; Sambhava to svayaṃvara retold; Wedding, Vidura, kingdom.
+3. **1.2.91–1.2.95** (1.2) — Ocean churned, sacrifice vowed; From sacrifice, the story; Heroes, Vyāsa, divine portions.
+4. **1.2.96–1.2.100** (1.2) — Bharata is born; The Vasus return; Bhīṣma's birth and vow.
+
 ## Characters
 
 - **Vyāsa** — compiler and content: utterer of the hundred (84), island-born hero of the theogony (93), arranger of the tale that stops the sacrifice (92).
@@ -269,5 +276,9 @@ The coda-block (81–85) stands in both recensions (BORI CE 1.2.67–71); KM's s
 - Catalogue-to-catalogue echoes (43↔86–90) ≤0.80 — dropped as thin; each pass sings separately.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; six-quarter 89 and syncopated 91 kept whole; recension tags from source); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; six-quarter 89 and syncopated 91 kept whole; recension tags from source); schema per doc/procedures/story_render.md §6.*

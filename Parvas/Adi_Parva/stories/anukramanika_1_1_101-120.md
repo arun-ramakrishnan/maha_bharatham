@@ -7,7 +7,7 @@
 
 ---
 
-# Storyline
+## Storyline
 
 [Anukramaṇikāparva]: Brahmā's blessing continues in a cascade of light-images: Vyāsa is the Sun of the Bhārata, the full moon of the Purāṇas, the lamp of Itihāsa. Then the epic paints itself as a **divine tree** — seed, roots, trunk, branches, leaves, flowers, fruits — enumerating the parvas as its anatomy, and ends the metaphor with the declaration that the Bhārata-druma is imperishable and will be the livelihood of all poets. The pivot comes: the poem needs a scribe, and Vyāsa calls Gaṇeśa to mind. Gaṇeśa arrives on the instant, is worshipped and seated, and accepts the scribe's office on one condition: his stylus must never pause. Vyāsa sets the counter-condition: Gaṇeśa must not write what he does not understand — and the sage playfully fashions a knot of riddle-verses to make the god pause. The pact stands; the act of writing begins, and the rest is the epic itself.
 
@@ -369,7 +369,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 With this block the epic's frame completes itself, and the whole composition myth is told. Brahmā's blessing is a cascade of light and tree images: Vyāsa is the Sun of the Bhārata, the full moon of the Purāṇas, the lamp of Itihāsa; the epic itself is a tree whose seed is the table of contents we are reading, whose roots are the Pauloma and Āstīka, whose trunk and branches and leaves and blossoms and fruit are the parvas — culminating in the Śānti as fruit, the Aśvamedha as nectar, and the entire imperishable tree as the subsistence of all future poets. Then the second movement: the scribe. No human can write this work; Brahmā directs Vyāsa to remember Gaṇeśa. The god arrives at the thought, is worshipped and seated, and accepts on one condition: his stylus must never halt. Vyāsa counters: do not write what you do not understand — and to enforce it, he playfully ties a textual knot. The eight thousand and eight hundred secret ślokas are the riddle; Sañjaya may or may not know them; and when the omniscient god pauses to think, the poet composes ahead. The act of writing is thus a continuous negotiation between the divine scribe's unbroken hand and the poet's unbroken invention.
 

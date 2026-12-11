@@ -315,6 +315,10 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.321–340]
 
+Strīparva opens the long reckoning: the women of both houses come to the field, and the epic gives them the floor. Gāndhārī's curse on Kṛṣṇa is the block's spine: the god who restrained every weapon is himself put under a word, and accepts it. Kuntī's confession of Karṇa is the second movement: a secret kept for a lifetime surfaces only among the dead. The catalogue of the fallen, named one by one, turns the battlefield into a roll of the dynasty.
+
+The argument is that grief is a form of truth-telling: what war suppressed, the women say. The curse and the confession are both disclosures, and both are accepted without rebuttal. The parva moves from counting corpses to assigning guilt to admitting love, and the book's title (the women's book) is earned by giving them the decisive speeches.
+
 ### Arc (beats 321–340)
 - Beat 1 (321–324): The water-rites for the dead become the occasion of Kuntī's confession; the Strīparva is named as the book of tears and counted at 775 verses.
 - Beat 2 (325–331): The Śāntiparva is announced as the enlarger of the intellect; Yudhiṣṭhira's remorse after causing the deaths of kin is named as its occasion; 329 chapters and 14,732 verses are sealed.
@@ -341,3 +345,11 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 - The frame returns to Janamejaya's sacrifice, where the whole recitation is being heard.
 
 _Provenance: Parvasaṅgrahaparva 1.2.321–340 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). BORI CE cross-references where noted; verse 331 KM-only † with no recovered Sanskrit._
+
+### Embedding-confirmed resonances [Parvasaṅgrahaparva]
+
+Embedding probes deferred (Sabhā embed server saturated). Structural resonances: 1.2.321–330 (the women on the field) is the lament the Sabhā-parva cannot show; 1.2.331–340 (Kuntī's confession of Karṇa) is the secret answered by 1.2.311's curse of Gāndhārī; the Kṛṣṇa-curse here is fulfilled in 1.2.355.
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.

@@ -315,6 +315,10 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.301–320]
 
+The Sauptika night closes the war not with a battle but with an aftermath: five survivors, a mother's vow, a pursuit, and a weapon that must be talked down. Aśvatthāman's missile is answered by Arjuna's, but the real containment is Kṛṣṇa's presence and the exchange of curses that reduces a warrior to a jewel-bearer. Then the book turns to grief: Dhṛtarāṣṭra's embrace turned violent against an iron Bhīma, Vidura's counsel of liberation, the women walking the field of the dead, Gāndhārī appeased, the cremations ordered. The counting of the Sauptika and the announcement of the Strīparva seal the transition from war to lament.
+
+The block's structural argument is that after the war the only contests left are between mourners: the blind king against Bhīma, the mother against Kṛṣṇa, grief against dharma. Vidura's counsel is the hinge: the violence of the living must yield to the liberation of the dead, and the cremation rites are the first act of the restored order.
+
 ### Arc (beats 301–320)
 - Beat 1 (301–302): The Sauptika night ends in near-total annihilation; only the five Pāṇḍavas and Sātyaki remain by Kṛṣṇa's shelter.
 - Beat 2 (303–305): The news reaches Draupadī through Dhṛṣṭadyumna's charioteer; her vow of fasting turns Bhīma toward pursuit.
@@ -343,3 +347,11 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 - The catalogue moves toward Śānti, Anuśāsana, and the long aftermath where dharma must be spoken into the ruins.
 
 _Provenance: Parvasaṅgrahaparva 1.2.301–320 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). BORI CE cross-references where noted._
+
+### Embedding-confirmed resonances [Parvasaṅgrahaparva]
+
+Embedding probes deferred (Sabhā embed server saturated). Structural resonances: 1.2.306 (the Brahma-weapon checked) echoes the war's many divine weapons; 1.2.313 (Dhṛtarāṣṭra's violence) answers 1.2.280 (his grief begun); 1.2.320 (the cremations ordered) is the Strīparva's opening action.
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.

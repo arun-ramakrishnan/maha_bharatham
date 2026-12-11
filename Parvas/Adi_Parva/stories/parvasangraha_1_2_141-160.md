@@ -241,6 +241,13 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 
 **Counting as threshold.** 78 chapters, 2,511 ślokas (141–142): the Sabhā weighed and shelved; the Āraṇyaka announced *mahat* (142) — great, because thirteen years must fit inside.
 
+### The arc, scene by scene
+
+1. **1.2.141–1.2.145** (1.2) — Seventy-eight chapters; Eleven more; the great third book; The march out; citizens follow.
+2. **1.2.146–1.2.150** (1.2) — Vidura goes, Vidura returns; The forest-murder plot; Vyāsa speeds in; Surabhi.
+3. **1.2.151–1.2.155** (1.2) — Kṛṣṇa's rage soothed; Lament and consolation; Saubha slain; households sheltered.
+4. **1.2.156–1.2.160** (1.2) — Vyāsa's lore; To Kāmyaka; Arjuna leaves; Kirāta, guardians, weapons.
+
 ## Characters
 
 - **Vyāsa** — sprinter (148), pedagogue (156): arriving fast, gifting lore — the author stage-managing both rescue and arming.
@@ -269,5 +276,9 @@ Forest-march verses (143–150) stand substantially in both recensions; the Sura
 - Colophon counts (141–142) echo 130–131 weakly (≤0.77) — dropped; each book's numbers stand alone.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 143–149 march-quarters, 152 lament-spellings normalized); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; 143–149 march-quarters, 152 lament-spellings normalized); schema per doc/procedures/story_render.md §6.*

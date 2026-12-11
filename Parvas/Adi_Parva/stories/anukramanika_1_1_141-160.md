@@ -7,7 +7,7 @@
 
 ---
 
-# Storyline
+## Storyline
 
 [Anukramaṇikāparva]: the epic's summary of its own story now unfolds in the human world. The Pāṇḍavas have arrived in Hastināpura; the citizens wonder aloud — "These are not his!" "They are indeed his!" — and the welcome is universal: "Welcome in every way! By good fortune we behold Pāṇḍu's offspring." The sound of the crowd shakes the quarters; auspicious blossoms, scents, and conches announce the entry of the Pārthas. The boys study all the Vedas and treatises, and the people are delighted by Yudhiṣṭhira's purity, Bhīma's fortitude, Arjuna's valor, Kuntī's service, and the twins' humility. Then the great deeds: Arjuna wins Draupadī at the svayamvara, performing an exceedingly difficult feat, and from that time he becomes revered among all bowmen as the sun among stars. Yudhiṣṭhira conquers all kings and republics, and the great Rājasūya sacrifice is attained; by Vāsudeva's counsel and Bhīma-Arjuna's might, Jarāsandha and the arrogant Cedi king are slain, and honorific tributes flow to Duryodhana from every quarter. But envy is born: beholding the Pāṇḍavas' flourishing majesty and the crystal Assembly Hall built by Maya, Duryodhana is tormented — he stumbles, is mocked by Bhīma before Vāsudeva, grows thin and pale even amid luxuries — and Dhṛtarāṣṭra, doting on his son, gives consent to the dice game, to Vāsudeva's great wrath.
 
@@ -377,7 +377,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 This block is the epic's first sustained human narrative after the self-description of the work: it is the story of how the Pāṇḍavas rise and how the seeds of the great conflict are sown. The arc runs from the city's welcome — the disputed paternity, the choral "welcome", the auspicious entry, the citizens' joy — through the princes' education and the people's delight in their distinct virtues, to the deeds: Arjuna's winning of Draupadī, the conquests, the Rājasūya, the slaying of Jarāsandha and the Cedi king, and the flow of tributes. The second half is the turning point: Duryodhana's envy, the torment at Maya's crystal hall, the mockery by Bhīma before Vāsudeva, his physical wasting amid luxuries, and Dhṛtarāṣṭra's doting consent to the dice game — to Vāsudeva's great wrath.
 

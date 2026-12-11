@@ -241,6 +241,13 @@ The praise done, the catalogue begins — and it begins by naming itself. Let th
 
 **Mercy inside massacre.** Haraṇa answered by vimokṣaṇa (56), arson holding an architect (47), a molester's death beside a wedding (59): the list keeps pairing violence with its undoing. The epic's signature mixture, visible even in index-form.
 
+### The arc, scene by scene
+
+1. **1.2.41–1.2.45** (1.2) — Hear the summary; The summary, twice; Pauṣya to Sambhava.
+2. **1.2.46–1.2.50** (1.2) — Vidura, kingdom, exile, abduction; Gifts, Khāṇḍava, Maya; Into the Sabhā book.
+3. **1.2.51–1.2.55** (1.2) — Arjuna's austerity, the Kairāta; Indra's realm and Nala; Pilgrimage, Jaṭāsura, Yakṣa-fight.
+4. **1.2.56–1.2.60** (1.2) — Rice-grains, Indradyumna, seizure, sparing; Rāma and Sāvitrī; Earrings, fire-drill, Virāṭa, the pact.
+
 ## Characters
 
 - **The list itself** — the catalogue as character: brisk, breathless (55 needs six quarters), honest about its stutters (42).
@@ -269,5 +276,9 @@ The parva-names are stable across KM and BORI CE; order identical through Udyoga
 - Assembly/enumeration verses (41–43) echo the 1.2.1–20 frame weakly (≤0.78) — dropped as thin; the catalogue's music is local to each batch.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; verse 56 TR trimmed of DB spillover; 42 dittography flagged); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; verse 56 TR trimmed of DB spillover; 42 dittography flagged); schema per doc/procedures/story_render.md §6.*

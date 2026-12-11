@@ -139,6 +139,34 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 ---
 
+---
+
+## Story Analysis
+
+The hymn works. Indra covers the whole sky with dark blue clouds and tells them to rain amṛta. The firmament looks like a cosmos dissolving; the sky seems to dance with sheets of water. Moon and sun vanish behind cloud, and the Nāgas, who were scorching in mid-air, know supreme joy. Earth fills on every side and cool water sinks to Rasātala, the serpents' underworld. Covered with waves, the earth disappears, and the serpents with their mother arrive at Rāmaṇīyaka.
+
+### The arc, scene by scene
+
+1. **1.26.1–1.26.5** — The Sky Covered; "Pour Forth Amṛta"; The Heavens Seem Dissolved.
+2. **1.26.6–1.26.8** — Moon and Sun Gone; Water to Rasātala; Rāmaṇīyaka.
+
+### Character studies
+
+- **Indra**
+- **the clouds**
+- **the Nāgas**
+- **Kadrū**
+- **Vinatā**
+- **Garuḍa**
+
+### Themes
+
+- Rain as answer: the cool counter to the Sun.
+- Underworld as refuge: Rasātala receives the water and the serpents.
+- The storm as cosmic dissolution-image.
+
+**What comes next:** Drenched and delighted, the Nāgas reach Viśvakarman's island [1.27.1–16].
+
 **Recension note:** KM 1.26 is the short narrative bridge between Kadrū's hymn (KM/BORI 1.21 region) and the Rāmaṇīyaka bargain (BORI 1.23, marked at KM 1.27.2). The OCR excerpt preserves no BORI apparatus markers in this chapter; the rain-scene itself is told with the vulgate's characteristic compound-heavy weather language.
 
 **Pipeline note (6 word-level Sanskrit fixes across 5 rows, render-time 2026-12-11):** verse 1 कद्वा→कद्र्वा; 2 वर्षध्म→वर्षध्वं and विद्युदुळ्वलाः→विद्युदुज्ज्वलाः; 3 सुमहाद्धुतैः→सुमहाद्भुतैः; 4 सृजद्धिरतुलं→सृजद्भिरतुलं; 5 तैमेंघैः→तैर्मेघैः. Each is a non-word or print artifact whose intended reading is given by the italicised gloss in the English cell. Also recorded: the OCR markdown's Sanskrit for verse 1 was lost to page-misalignment; the store's cell is intact and is the blockquote's source. Kept: verse 6's locative वासवे ("when Vāsava rains") — grammatical, not a garble.

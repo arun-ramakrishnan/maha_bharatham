@@ -7,7 +7,7 @@
 
 ---
 
-# Storyline
+## Storyline
 
 [Anukramaṇikāparva]: Karṇa spares Bhīma, having him in reach; the great warriors refuse to suffer the Saindhava's slaying; the spear from Indra is spent upon Ghaṭotkaca; Droṇa, entered upon the yogic fast, is slain by Dhṛṣṭadyumna; Nakula's single-combat with Aśvatthāman; the Nārāyaṇa missile unleashed and baffled; Bhīma drinks Duḥśāsana's blood; Karṇa, unassailable, is slain; Yudhiṣṭhira conquers Droṇa's son, Duḥśāsana, and Kṛtavarman; Śalya, who vied even with Kṛṣṇa, is slain; the wicked Śakuni, root of the dice-feud, is slain by Sahadeva; Duryodhana, exhausted and alone, stands in the lake; the Pāṇḍavas with Vāsudeva provoke him; he dies unfairly by club, through Vāsudeva's counsel; the night raid on the sleeping Pāñcālas; Aśvatthāman's supreme weapon; the Brahmaśiras pacified; the gem surrendered; the curse upon the womb; the mutual curses of Vyāsa and Keśava; Gāndhārī's grief; the ten survivors; the king's darkness; his faint.
 
@@ -373,7 +373,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 This block carries the war to its end and its aftermath. The catalogue reaches its moral depth: the sparing of Bhīma, the wasted spear, Droṇa's dishonored death, the Nārāyaṇa missile baffled, the blood-drinking, the fall of the great names, Duryodhana's hiding and unfair death, the night massacre, the curse, the embryo's revival, and the king's grief. The refrain continues throughout, but the tone shifts: from the loss of hope to the loss of everything.
 

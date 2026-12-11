@@ -450,7 +450,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 This final stretch of the *Anukramaṇikāparva* is the epic's charter-narrative about itself. Sauti — reciting to the sages at the *satra* — turns the chapter into a set of claims about the power of the text being recited. The logic is the logic of *śruti* and *smṛti*: the Veda fears the shallow man; the Bhārata, as the "Kārṣṇa Veda," is safe because it carries its own meaning. The superimposed similes — the body, truth, ambrosia, butter from curds, the Brāhmaṇa among bipeds, the Āraṇyaka among Vedas, the ocean among waters, the cow among quadrupeds — build a *garland of superlatives*: within each class, the Bhārata is the best.
 

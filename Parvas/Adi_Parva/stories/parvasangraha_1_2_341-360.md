@@ -315,6 +315,10 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.341–360]
 
+The last four books are compressed into twenty beats: the horse-sacrifice campaign in which Arjuna fights his own son, the renunciation of the elders and Kuntī's service, the self-destruction of the Vṛṣṇis in the drinking-hall, and Arjuna in empty Dvāravatī with a useless bow. The sequence is a deliberate descent: victory in the field, withdrawal from the kingdom, annihilation of the clan, and the failure of the hero's instrument.
+
+The argument is that the epic's ending is subtraction, not triumph. Every agency is surrendered in turn: the weapon, the kingdom, the elders, the clan, and finally the bow. The counts attached to each book (the Āśvamedhika at 103 chapters, the Āśramavāsa at 42) keep the monumental scale visible while the content narrows to grief and consent to Time.
+
 ### Arc (beats 341–360)
 - Beat 1 (341–344): The horse-sacrifice campaign — Arjuna's battles with princes, the duel with his son Babhruvāhana, the Sudarśana and mongoose narratives; the Āśvamedhika counted at 103 chapters and 3,320 verses.
 - Beat 2 (345–352): The Āśramavāsa — Dhṛtarāṣṭra and Gāndhārī renounce the kingdom, Vidura goes with them, Kuntī follows to serve her elders; Vyāsa grants the vision of the dead; grief gives way to *siddhi*; the book counted at 42 chapters.
@@ -351,3 +355,7 @@ This stretch carries the batch's worst catalogue drift: the Sanskrit and English
 Deferred (server saturated during embed5); in-chapter textual parallels used instead: the *erakā-vajra* slaughter (355) echoes the *vajra* imagery of 1.2.306 and the Kṛṣṇa-whip passage of 1.2.249; Arjuna's *viṣāda* (357) answers Yudhiṣṭhira's *nirveda* (325).
 
 _Provenance: Parvasaṅgrahaparva 1.2.341–360 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). Drift at 353–355/359 recorded, not smoothed._
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.
+

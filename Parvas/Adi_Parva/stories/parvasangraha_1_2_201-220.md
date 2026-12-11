@@ -241,6 +241,13 @@ Right here too Sāvitrī proclaimed — and Karṇa's surrender of his earrings 
 
 **Choice as climax.** Kṛṣṇa's offer (220): the batch ending on a question — me or an army — the epic's hinge phrased as options.
 
+### The arc, scene by scene
+
+1. **1.2.201–1.2.205** (1.2) — Sāvitrī; Karṇa's earrings; The spear; Dharma schools his son; Westward with boons; Āraṇyaka sealed.
+2. **1.2.206–1.2.210** (1.2) — Hear Vairāṭa; the śamī tree; Weapons hung; disguises donned; Kīcaka slain.
+3. **1.2.211–1.2.215** (1.2) — Hair-raising battle; Virāṭa freed; Cattle freed; Kurus raid; Pārtha beats all Kurus.
+4. **1.2.216–1.2.220** (1.2) — Sixty-seven; two thousand fifty; Veda-wise; Udyoga fifth; Upaplāvya; two suppliants.
+
 ## Characters
 
 - **Karṇa the giver** — earrings surrendered (201), spear banked (202): charity as disarmament — generosity purchasing death.
@@ -268,5 +275,9 @@ Sāvitrī–Karṇa–Āraṇeya close (201–203) and Āraṇyaka colophon (204
 - 1.2.218–220 — Upaplāvya, the offer: self-resonance with the Udyoga apparatus embassy-legs.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 201–203 forest-close, 204–217 colophons, 218–220 embassy-quarters); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; 201–203 forest-close, 204–217 colophons, 218–220 embassy-quarters); schema per doc/procedures/story_render.md §6.*

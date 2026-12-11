@@ -241,6 +241,13 @@ The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhi
 
 **Four similes of supremacy.** Dispassion (35), Self and life (36), food (37), patron-lord (38), alphabet-treasury (39) — the praise-cluster argues by appetite, dependence, and storage: the epic feeds stories, employs poets, banks intellect. Verse 40's verbless garland leaves the sentence open, as if meaning overflowed measure.
 
+### The arc, scene by scene
+
+1. **1.2.21–1.2.25** (1.2) — Gaṇa, Vāhinī, Pṛtanā; Camū, Anīkinī, Akṣauhiṇī; The chariots: 21,870.
+2. **1.2.26–1.2.30** (1.2) — The horse: 65,610; "This is an Akṣauhiṇī"; Eighteen, exactly.
+3. **1.2.31–1.2.35** (1.2) — Karṇa two days, Śalya half, then the maces; The night massacre; The frame: Śaunaka to Janamejaya.
+4. **1.2.36–1.2.40** (1.2) — As the Self, as life; No story without it; What poets live on.
+
 ## Characters
 
 - **The counters** — *saṅkhyā-tattvajñas*, *budhāḥ*, *vicakṣaṇaiḥ*: the discerners who certify each rung. Arithmetic wears robes here.
@@ -268,5 +275,9 @@ Numerals are invariant: 21,870 / 21,870 / 109,350 / 65,610 and the eighteen stan
 - Widow/fig comparisons (1.95.13, 1.57.35, 1.59.1) all ≤0.78 — dropped as thin; the food/praise verses echo only each other.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; BORI 24-variant and relocation tags from source); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; BORI 24-variant and relocation tags from source); schema per doc/procedures/story_render.md §6.*

@@ -247,9 +247,76 @@ chat. File target: `Parvas/<Name>_Parva/stories/<upaparva>_<range>.md`
       display.
 - [ ] BORI CE mapping / KM-only † markers noted where present.
 - [ ] Story Analysis synthesizes the whole set, not verse-by-verse echo.
+- [ ] `make story-check` passes on the new file (structural + quality floors,
+      see §8.1) — run it BEFORE flipping COVERAGE to ✅.
 - [ ] File saved under `stories/`; if the user asked for it, also rendered
       in chat.
 - [ ] No commits/pushes (user owns stgit).
+
+### 8.1 Inline judging (mechanical gate + self-review rubric)
+
+The render is judged twice, inline, before it is marked done:
+
+1. **Mechanical gate (deterministic, blocking).** Right after writing the
+   file run:
+
+   ```bash
+   .venv/bin/python3 helpers/story_check.py Parvas/<X>_Parva/stories/<file>.md
+   ```
+
+   (or `make story-check PARVA=N` for the whole parva; `RANGE=1.41.1-20`
+   narrows to a verse range, `CHANGED=1` to files dirty vs HEAD). It
+   enforces the
+   locked template AND the quality floors (retelling ≥ 60 prose words,
+   arc ≥ 2 beats, characters ≥ 2, themes ≥ 2, per-verse fields at verse
+   count). A FAIL means the render is not done: fix and re-run. Do not flip
+   COVERAGE or build a Chain link on a failing file.
+
+2. **Self-review rubric (judgment, blocking on any "no").** The rendering
+   agent re-reads its own output against this list and either fixes the
+   file or records the reason in the Pipeline note:
+   - Retelling fidelity: every claim in the Story Analysis traces to the
+     md/OCR/DB of this range; no invented characters, events, or numbers.
+   - Synthesis, not echo: the retelling argues about the block as a whole;
+     it is not a paraphrase of the per-verse sections.
+   - Arc completeness: every scene beat in the Storyline appears in the arc
+     list, with verse ranges.
+   - Character coverage: every named character of the block appears in the
+     character studies (or a reason is given for grouping).
+   - Theme evidence: each theme cites at least one verse.
+   - What-comes-next: points to a real next range (COVERAGE order) or says
+     the chapter/parva ends.
+   - Verbatim discipline: Devanāgarī blockquotes match the store cell
+     exactly; any repair is listed in the Pipeline note.
+
+   When a separate reviewing agent is used (subagent pass), it runs this
+   same rubric against the file and returns PASS / findings; the findings
+   are applied before COVERAGE is flipped.
+
+Only after 1 and 2 pass: flip COVERAGE to ✅, then `story_nav.py --apply`.
+
+### 8.2 Bulk rubric pass (out-of-loop, on request only)
+
+Operator ruling (2026-12-12): the bulk judge is expensive at story
+granularity and is NOT part of the main render loop. The hot path is
+§8.1 (mechanical gate + self-review); the bulk judge is a separate
+phase the operator asks for, never a step of a render.
+
+- **Trigger:** operator says "bulk judge" (or an arc ends and the
+  operator wants an independent pass). Never automatic, never a
+  silent skip.
+- **Mechanical half:** `make story-check PARVA=N` over every render of the
+  parva (the script gate is cheap, always run it).
+- **Judgment half:** dispatch one reviewer subagent per file (or per
+  small group) running the §8.1 rubric; collect PASS / findings; apply
+  findings; fix any file that fails, then re-run `story_nav --apply`.
+- **Record:** the batch's findings go into the affected files' Pipeline
+  notes (or a single dated `bulk_judge` note per file), so the extra
+  pass leaves the same trail as the inline one.
+- **COVERAGE:** flipping is governed by the mechanical gate, not by the
+  bulk judge: a file that passes `story_check` is ✅ even if the bulk
+  judge has not run on it. A bulk-judge finding is a defect report to
+  fix, not a reason a mechanically-passing row stays ⏳.
 
 ## 9. Cross-references
 - `doc/design/ARCHITECTURE.md` — data model & pipeline

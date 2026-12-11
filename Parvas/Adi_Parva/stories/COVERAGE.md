@@ -275,14 +275,14 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 41 āstīkaparva — PARĪKṢIT PLACES A DEAD SERPENT ON ŚAMĪKA & ŚṚṄGIN’S SEVEN-DAY CURSE (1–34)
 | Range | Status | File |
 |---|---|---|
-| 1.41.1–20 | ⏳ | astika_1_41_1-20.md |
-| 1.41.21–34 | ⏳ | astika_1_41_21-34.md |
+| 1.41.1–20 | ✅ | astika_1_41_1-20.md |
+| 1.41.21–34 | ✅ | astika_1_41_21-34.md |
 
 ## Adhyay 42 āstīkaparva — ŚAMĪKA’S REBUKE, GAURAMUKHA’S WARNING & PARĪKṢIT’S SINGLE-PILLAR TOWER (1–43)
 | Range | Status | File |
 |---|---|---|
-| 1.42.1–20 | ⏳ | astika_1_42_1-20.md |
-| 1.42.21–40 | ⏳ | astika_1_42_21-40.md |
+| 1.42.1–20 | ✅ | astika_1_42_1-20.md |
+| 1.42.21–43 | ✅ | astika_1_42_21-43.md |
 | 1.42.41–43 | ⏳ | astika_1_42_41-43.md |
 
 ## Adhyay 43 āstīkaparva — DUEL OF TAKṢAKA & KAŚYAPA AND THE FATAL BITE OF KING PARĪKṢIT (1–39)
@@ -331,10 +331,8 @@ Recension note / Embedding-confirmed resonances).
 | Range | Status | File |
 |---|---|---|
 | 1.50.1–20 | ⏳ | astika_1_50_1-20.md |
-| 1.50.21–30 | ⏳ | astika_1_50_21-30.md |
-| 1.50.32–51 | ⏳ | astika_1_50_32-51.md |
-| 1.50.52–55 | ⏳ | astika_1_50_52-55.md |
-| ⚠️ verse-index gaps (store): 1.50.31 no-SK | ⚠️ | render in verse order; gap verses have EN only — check OCR before rendering |
+| 1.50.21–40 | ⏳ | astika_1_50_21-40.md |
+| 1.50.41–55 | ⏳ | astika_1_50_41-55.md |
 
 ## Adhyay 51 āstīkaparva — JANAMEJAYA’S VOW OF THE SNAKE SACRIFICE & RITUAL CONSECRATION (1–17)
 | Range | Status | File |
@@ -412,14 +410,13 @@ Recension note / Embedding-confirmed resonances).
 | 1.63.1–20 | ⏳ | sambhava_1_63_1-20.md |
 | 1.63.21–40 | ⏳ | sambhava_1_63_21-40.md |
 | 1.63.41–60 | ⏳ | sambhava_1_63_41-60.md |
-| 1.63.61–72 | ⏳ | sambhava_1_63_61-72.md |
-| 1.63.74–89 | ⏳ | sambhava_1_63_74-89.md |
-| ⚠️ verse-index gaps (store): 1.63.73 no-SK | ⚠️ | render in verse order; gap verses have EN only — check OCR before rendering |
+| 1.63.61–80 | ⏳ | sambhava_1_63_61-80.md |
+| 1.63.81–89 | ⏳ | sambhava_1_63_81-89.md |
 
 ## Adhyay 64 Saṃbhavaparva — SYNOPSIS OF THE UPARICARA, VYĀSA & BHĪṢMA BIRTH-NARRATIVES (1–0)
 | Range | Status | File |
 |---|---|---|
-| 1.64.1–— | ⚠️ | no SK rows in store (chapter placeholder only) |
+| 1.64.1–— | ⚠️ | synopsis only, no render target (Southern editorial synopsis; no SK verses) |
 
 ## Adhyay 65 Saṃbhavaparva — EARTH’S BURDEN, BRAHMĀ’S DECREE & INDRA’S PLEA TO NĀRĀYAṆA (1–57)
 | Range | Status | File |
@@ -451,11 +448,10 @@ Recension note / Embedding-confirmed resonances).
 | 1.68.41–60 | ⏳ | sambhava_1_68_41-60.md |
 | 1.68.61–80 | ⏳ | sambhava_1_68_61-80.md |
 | 1.68.81–100 | ⏳ | sambhava_1_68_81-100.md |
-| 1.68.101–117 | ⏳ | sambhava_1_68_101-117.md |
-| 1.68.119–138 | ⏳ | sambhava_1_68_119-138.md |
-| 1.68.139–158 | ⏳ | sambhava_1_68_139-158.md |
-| 1.68.159–167 | ⏳ | sambhava_1_68_159-167.md |
-| ⚠️ verse-index gaps (store): 1.68.118 no-SK | ⚠️ | render in verse order; gap verses have EN only — check OCR before rendering |
+| 1.68.101–120 | ⏳ | sambhava_1_68_101-120.md |
+| 1.68.121–140 | ⏳ | sambhava_1_68_121-140.md |
+| 1.68.141–160 | ⏳ | sambhava_1_68_141-160.md |
+| 1.68.161–167 | ⏳ | sambhava_1_68_161-167.md |
 
 ## Adhyay 69 Saṃbhavaparva — ORIGINS OF THE LUNAR DYNASTY & YAYĀTI’S EXCHANGE OF YOUTH WITH PŪRU (1–61)
 | Range | Status | File |

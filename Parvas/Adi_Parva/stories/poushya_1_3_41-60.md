@@ -261,6 +261,13 @@ The hymn itself (1.3.55–60) is a striking stratum inside the narrative: archai
 
 Structurally, the block repeats the earlier Āruṇi panel: an impossible situation, a guru's call in the forest, a voice answering from an unexpected place. This time the rescue is not a renaming but a restoration of sight — and the hymn will answer in the next chapters with the Aśvins' cure, the well's water, and the boy's flowering as a Vedic seer. The gentle rule-test has become a mystical initiation.
 
+### The arc, scene by scene
+
+1. **1.3.41–1.3.45** (1.3) — "This is not a righteous service"; Obedience renewed; Still plump.
+2. **1.3.46–1.3.50** (1.3) — No alms, no begging, no milk; The calves' foam; Even the foam is forbidden.
+3. **1.3.51–1.3.55** (1.3) — "Surely he is angry"; The shout from the well; The cause: arka leaves.
+4. **1.3.56–1.3.60** (1.3) — Golden birds, Nāsatya and Dasra; The quail released; Sixty and three hundred cows.
+
 ## Characters
 
 - **Dhaumya** — the guru whose prohibitions are ethical arguments and whose final prescription is a practice; he searches for the missing boy with the same *vatsa* he used for Āruṇi.
@@ -290,5 +297,9 @@ KM **1.3.41–60** corresponds to BORI CE roughly **1.3.46–69**, with signific
 - 1.3.61–80 — the Aśvins' response and the restoration of sight: the hymn's answer.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: helpers/render_extract.py (md → EN), OCR SK pages 302–310 (misattachments flagged), BORI apparatus tags from source; schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: helpers/render_extract.py (md → EN), OCR SK pages 302–310 (misattachments flagged), BORI apparatus tags from source; schema per doc/procedures/story_render.md §6.*

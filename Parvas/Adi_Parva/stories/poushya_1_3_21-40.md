@@ -261,6 +261,13 @@ The second panel also sets up the Pauṣyaparva's larger argument. The pattern h
 
 Finally, the text's own fragility is part of the record. The OCR for 1.3.21–25 carries duplicated and drifted verse markers, and verse 34 has no Sanskrit block at all; the render keeps those gaps visible rather than papering over them. A tale about the transmission of a teacher's word survives through a transmission that has itself lost words — an apt, if accidental, emblem.
 
+### The arc, scene by scene
+
+1. **1.3.21–1.3.25** (1.3) — Three disciples; The impossible errand; The water will not be stopped.
+2. **1.3.26–1.3.30** (1.3) — "Let us all go"; "Come, my dear son"; He springs up.
+3. **1.3.31–1.3.35** (1.3) — The blessing: Vedas shine forth; He departs; Upamanyu, the second disciple.
+4. **1.3.36–1.3.40** (1.3) — "I live on alms"; Alms must first be presented; The teacher takes everything.
+
 ## Characters
 
 - **Āpoda Dhaumya** — the guru; tests with small, impossible errands, calls with *vatsa*, renames and blesses. His apparent severity is pedagogy; his love is the release.
@@ -291,5 +298,9 @@ KM **1.3.21** expands the opening before BORI CE **1.3.19**; the CE mapping for 
 - 1.3.53–62 — the archaic hymn to the Ādityas (360 cows, the rimless 720-spoke wheel): the reward of the pupil who endured.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: helpers/render_extract.py (md → EN), OCR SK pages 294–302 (verse-marker drift noted), BORI apparatus tags from source; schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: helpers/render_extract.py (md → EN), OCR SK pages 294–302 (verse-marker drift noted), BORI apparatus tags from source; schema per doc/procedures/story_render.md §6.*

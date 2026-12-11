@@ -255,6 +255,10 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.381–396]
 
+The final stretch of the Parvasaṅgraha rounds off the sum of the eighteen books and returns the poem to its own telling. The tail beats gather the last books' aftermath and the closing formula that makes the catalogue complete.
+
+The argument is formal rather than narrative: a table of contents must end, and the epic makes its ending a mirror of its beginning. The last verses are the seal on the count, preparing the reader for the transition out of the summary into the actual text.
+
 ### Arc (beats 381–396)
 - Beat 1 (381): The last battle fact — eighteen armies, eighteen days.
 - Beat 2 (382–390): The praise of the Bhārata — the Veda-knower who lacks it is not wise; it is *artha*, *dharma* and *kāma* teaching; after it no other story pleases (cuckoo and crow); poets are fed by it (elements, sky, mind, food, courtiers); no poet surpasses it (householder simile).
@@ -289,3 +293,7 @@ Verse 391 is Kumbhakonam-only † with no recovered Sanskrit. The *māhātmya* v
 Deferred (server saturated during embed5); in-chapter parallels used instead: the eighteen/eighteen symmetry (381) echoes the eighteen-parva count sealed at 1.2.378; *dharma* as the only kin (391) answers the *anityatā* of 1.2.361 and the abdications of 1.2.345–349; the ship/ocean image (396) answers the "ocean of slaughter" (*vadha-arṇava*) of 1.2.319.
 
 _Provenance: Parvasaṅgrahaparva 1.2.381–396 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). Verse 391 KM-only †; store drift at 382/392 flagged._
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: see the render tail line. No OCR/store fixes were applied in this pass.
+

@@ -316,6 +316,8 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 This batch closes the Droṇa book and opens the Karṇa book. The Droṇa close is a roll of the dead — Saṃśaptakas, kings, demons, Aśvatthāman's weapon, the great totals — and the Karṇa opening is a study of the war's most tragic figure: the charioteer-king, the sparing of Yudhiṣṭhira, the brothers' quarrel, and the fulfilled vow.
 
+The Droṇa book's end is a roll of the dead, each name a weight in the totals; the Karṇa book's opening is the war's most tragic figure given his stage: the charioteer-king, the spared enemy, the quarrel of brothers, and the vow kept at the cost of everything. The catalogue keeps its two registers at once — accounting and elegy.
+
 ### The arc, scene by scene [Parvasaṅgrahaparva]
 
 First, the Droṇa book's end (261–269): the Saṃśaptakas annihilated, the kings and Nārāyaṇa troops fallen, Aśvatthāman's weapon, the Āgneya and Rudra glories, and the book's totals (170 chapters, 8,909 ślokas). Second, the Karṇa book (270–279): Śalya's appointment, the harsh dialogue and the Swan-Crow fable, the duels, Yudhiṣṭhira's peril, the brothers' wrath and reconciliation, the blood-vow fulfilled, Karṇa's death, and the book's totals (69 chapters, 4,964 ślokas). Third, the Śalya book announced (279–280): the last commander and his consecration.

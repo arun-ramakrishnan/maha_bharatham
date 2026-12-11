@@ -241,6 +241,13 @@ Where dull, ill-minded Duryodhana chose the army, while Dhanañjaya chose unfigh
 
 **Muster.** 237–240 report, ready, march, message: Hari home, gear readied, columns counted, Ulūka sent — the batch ending on war's eve-word (*śvobhāvini*).
 
+### The arc, scene by scene
+
+1. **1.2.221–1.2.225** (1.2) — Army taken; the Friend taken; Śalya waylaid with feasts; "Aid me"; pledged, he proceeds.
+2. **1.2.226–1.2.230** (1.2) — Sañjaya dispatched; Sleeplessness from worry; Vidura's strange wholesome words.
+3. **1.2.231–1.2.235** (1.2) — Kṛṣṇa goes himself for peace; Refused, though begging both sides' good; Dambhodbhava; Mātali's groom-quest.
+4. **1.2.236–1.2.240** (1.2) — Karṇa counselled on the chariot; declines; Hari reports all as it happened; Counsel taken; war-gear readied.
+
 ## Characters
 
 - **Duryodhana the chooser-and-refuser** — army taken (221), peace refused (232), insult sent (240): quantity's man to the end.
@@ -269,5 +276,9 @@ Choice-passages (221–223: army, Śalya) and embassy-opening (224–226) are co
 - 1.2.237–240 — report, muster, Ulūka: parallels to the mobilization apparatus commentary.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 221–223 choice-quarters, 227–230 night-counsel, 236 chariot-counsel regular); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; 221–223 choice-quarters, 227–230 night-counsel, 236 chariot-counsel regular); schema per doc/procedures/story_render.md §6.*

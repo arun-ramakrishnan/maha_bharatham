@@ -378,7 +378,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 Sañjaya has been the epic's clearest-eyed witness: he watched the game of dice, the court's cruelty, the war — and here, at the threshold of the *Anukramaṇikāparva*, he performs the first great grief-counsel of the Mahābhārata. The roll-call of kings is not an antiquarian list; it is the *proof-text* for a cosmic law. Every name — Devāhvaya, Nala, Anaraṇya, Bṛhadbala — is a case study in mortality. The catalog's power is that it refuses to distinguish the virtuous from the vicious: all went to destruction. The wise and mighty, the possessors of every virtue, the kings "far greater than your sons" — all are *nidhanaṃ gatāḥ*, gone to final destruction. This is the blade of the Kālavāda: if even the fully virtuous were not spared, then grief over the unworthy is not just futile — it is categories a category error about how the world works.
 

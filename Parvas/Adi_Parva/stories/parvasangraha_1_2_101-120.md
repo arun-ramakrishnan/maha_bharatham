@@ -241,6 +241,13 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 
 **The catalogue's longest sentence.** Verses 109–112 chain by participles (*śrutya … pracoditāḥ … yayau*); 120 suspends its king into 121. The index, for twenty verses, writes in paragraphs — narrative pulling the list into story.
 
+### The arc, scene by scene
+
+1. **1.2.101–1.2.105** (1.2) — The boon-born line; Vāraṇāvata and the snare; Vidura's coded counsel.
+2. **1.2.106–1.2.110** (1.2) — Bhīma slays Hiḍimba; Vyāsa's command at Ekacakrā; Hidden life, Baka, amazement.
+3. **1.2.111–1.2.115** (1.2) — Aṅgāraparṇa beaten, befriended; Tapatī, Vasiṣṭha, Aurva; The target pierced.
+4. **1.2.116–1.2.120** (1.2) — The potter's hall; Drupada's anguish; Five Indras; a superhuman wedding; Vidura fetched, Keśava seen.
+
 ## Characters
 
 - **Vidura** — warner (103), tunneller-by-word (104), fetcher (118): the wise appear at every hinge, always arriving, never staying.
@@ -269,5 +276,9 @@ Early verses stand in both recensions through the Ekacakrā block; divergences c
 - Frame echoes (101↔34, 119↔46) ≤0.79 — dropped; the recap's self-quotations score below the threshold.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 107 q2 and 109/111/116–117/119–120 KM-only flags, 104 synonym-variant from source); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; 107 q2 and 109/111/116–117/119–120 KM-only flags, 104 synonym-variant from source); schema per doc/procedures/story_render.md §6.*

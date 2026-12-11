@@ -241,6 +241,13 @@ Right here the righteous, pathos-born tale of Nala — Damayantī's steadfastnes
 
 **Kinship across epics.** Hanumān (178) — the Rāmāyaṇa walking into the Mahābhārata: brothers by wind, epics by blood — the catalogue admitting its sibling.
 
+### The arc, scene by scene
+
+1. **1.2.161–1.2.165** (1.2) — Nala, righteous and pathos-born; Heart of Dice; Lomaśa descends; Tidings of Arjuna.
+2. **1.2.166–1.2.170** (1.2) — Gaya's splendor; Agastya: Vātāpi and Lopāmudrā; Ṛśyaśṛṅga and Rāma.
+3. **1.2.171–1.2.175** (1.2) — Youth restored; Māndhātṛ; Jantu: a son sacrificed, a hundred won; Hawk and Dove: Śibi tested.
+4. **1.2.176–1.2.180** (1.2) — Father recovered; Yavakrīta; Gandhamādana; Bhīma dispatched; the Wind's son; Hanumān in plantains; the pond raided.
+
 ## Characters
 
 - **Bṛhadaśva** — physician (160–162): Nala-teller, dice-heart giver — grief's doctor with two prescriptions.
@@ -269,5 +276,9 @@ Nala-frame (160–162) and pilgrimage-list (163–166) order is stable across re
 - 1.2.177–180 — Hanumān, pond-raid, Jaṭāsura: parallels to the Gandhamādana apparatus spreads.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 164 single-quarter second half, 167–180 regular); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; 164 single-quarter second half, 167–180 regular); schema per doc/procedures/story_render.md §6.*

@@ -7,7 +7,7 @@
 
 ---
 
-# Storyline
+## Storyline
 
 [Anukramaṇikāparva]: the epic's self-summary pivots from the Pāṇḍavas' rise to their suffering, framed in Dhṛtarāṣṭra's voice. Sañjaya has reported the war; the blind king begins his lament. He is not pleased by what he has heard, and he has indulged the disputes that led there. He pushed aside Vidura, Bhīṣma, Droṇa, and Kṛpa; he let the kinsmen burn each other in the terrible clash. When the Pāṇḍavas stood victorious, he heard it as the greatest unpleasantness — knowing Duryodhana, Karṇa, and Śakuni had contributed. He brooded, then speaks to Sañjaya: "You are learned, retentive, wise; do not take it ill that I say — I have no mind for this war, I take no pleasure in the ruin of the family." Then the self-reproach: he makes no distinction between his own sons and Pāṇḍu's; his sons, bent on wrath, envy him in his old age. "I am blind [in my conduct] through weakness, and I endure it out of love for my son — I follow Duryodhana in his folly." He saw the Pāṇḍava's splendor at the Rājasūya, and the mockery at the hall; he could not conquer them himself, and lost enthusiasm for even striving; together with the king of Gandhāra, he plotted the deceitful dice game. Yet he asserts the account is truthful — and now the refrain begins: **"When I heard that…, I did not hope for victory, Sañjaya."** This is the great catalogue of the war's horrors, each framed as an "I heard" that collapses hope. The block closes at the siege of the Sabha: Draupadī dragged into the hall in a single garment, weeping; the dull-witted gambler Duḥśāsana flinging the heap of garments — and the refrain still rings: no hope of victory.
 
@@ -375,7 +375,7 @@
 
 ---
 
-# Story Analysis
+## Story Analysis
 
 This block is the hinge of the Anukramaṇikā's second half: its beginning has Dhṛtarāṣṭra's self-portrait, and its end the first strokes of the catalogue of grief. The king's monologue is a confession with a frame: he protests he made no distinction between the two sets of sons, yet names the plotting of Duryodhana, Karṇa, and Śakuni; he calls himself *prajñācakṣuṣaḥ* — "whose eye is wisdom" — yet admits he followed his son into delusion; he claims no love of war, yet has just described himself as "burning the Kṣatriya order" by his tolerance. The self-reproach is layered: the mockery at the crystal hall, the impotence to conquer, the plot of the deceitful dice. And then the refrain begins — *tadā na āśaṃse vijayāya sañjaya*, "then I did not hope for victory, Sañjaya" — and it is the rhythm of the whole rest of the chapter: blow after blow reported, each ending in the collapse of hope.
 

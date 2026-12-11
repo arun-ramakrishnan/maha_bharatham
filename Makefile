@@ -7,7 +7,7 @@ PARVA ?= 0
 .PHONY: help bge-server bge-status bge-stop granite-server granite-status granite-stop query exact eval \
         sana-check sana-apply katha-check katha-fresh katha-query embed-gc \
         doc-fresh doc-query master-query search-fresh \
-        ingest-check preflight \
+        ingest-check preflight story-check \
         maint maint-check snapshot db-backup
 
 help:
@@ -35,6 +35,7 @@ help:
 	@echo "  make search-fresh           Composite gate, all legs (exit 1 if stale)"
 	@echo "  make search-fresh APPLY=1   Rebuild every stale leg"
 	@echo "  make ingest-check           Post-ingest census gate (NULLs, fragments, dup chunks) vs baseline"
+	@echo "  make story-check            Story-render structural gate: locked template blocks (PARVA=N renders)"
 	@echo "  make maint                  db_maint (vacuum/analyze + dead-block census) + snapshot"
 	@echo "  make maint-check            Read-only health: dead-block census + ingest gate + katha drift"
 	@echo "  make embed-gc               Evict dead embed-cache rows (report-only; APPLY=1 deletes)"
@@ -74,7 +75,7 @@ sana-apply:
 	$(PY) $(H)/sana_fresh.py --apply
 
 # default = incremental update (cheap, scale-safe); full rebuild on APPLY=1
-katha-fresh: preflight
+katha-fresh: preflight story-check
 	$(PY) $(H)/katha_fresh.py $(if $(APPLY),--apply,--update)
 
 katha-check:
@@ -97,6 +98,9 @@ search-fresh:
 
 ingest-check:
 	$(PY) $(H)/ingest_check.py --check --gloss-review
+
+story-check:
+	$(PY) $(H)/story_check.py --parva $(if $(filter 0,$(PARVA)),1,$(PARVA)) $(if $(RANGE),--range $(RANGE),) $(if $(CHANGED),--changed,)
 
 # render-side gate: cheap store census (the GATED four), no OCR scan
 preflight:

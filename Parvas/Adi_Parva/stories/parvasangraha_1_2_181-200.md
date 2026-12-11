@@ -241,6 +241,13 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 
 **Abduction and epic.** Ghoṣayātrā's farce (195–196), Jayadratha's crime (198–199), Rāma's war (200): insult, seizure, and the other epic — the batch ending with Rāvaṇa's fall as Draupadī's comfort.
 
+### The arc, scene by scene
+
+1. **1.2.181–1.2.185** (1.2) — Ārṣṭiṣeṇa's hermitage; Draupadī urges; Kailāsa climbed; Yakṣas fought; Kubera met; Arjuna returns.
+2. **1.2.186–1.2.190** (1.2) — Told to the king; weapons displayed; Nārada vetoes; descent; Bhīma seized by the serpent.
+3. **1.2.191–1.2.195** (1.2) — Mārkaṇḍeya's session: Pṛthu; Sarasvatī, Tārkṣya, the Fish; Old lore: Indradyumna, Āṅgirasa.
+4. **1.2.196–1.2.200** (1.2) — Bound, freed; the deer-dream; Kāmyaka again; Grain-Measure; Durvāsas; Jayadratha seizes Draupadī.
+
 ## Characters
 
 - **Arjuna the returned** — fee-warrior (184–185), narrator (186), rescuer (196): heaven's graduate working his passage home.
@@ -269,5 +276,9 @@ Kailāsa–Kubera–Arjuna-return (182–183) and Daitya-wars (184–185) are co
 - 1.2.195–200 — Ghoṣayātrā, deer-dream, Jayadratha, Rāma: parallels to the late-Vana apparatus spreads.
 
 ---
+
+### Pipeline note
+
+Backfilled 2026-12-12: arc beats derived from the per-verse headings; render provenance: Parvas/shlokas.duckdb (EN/SK; 181–183 sojourn-quarters, 194 Āṅgirasa doublet kept as found); schema per doc/procedures/story_render.md §6.. No OCR/store fixes were applied in this pass.
 
 *Render pipeline: Parvas/shlokas.duckdb (EN/SK; 181–183 sojourn-quarters, 194 Āṅgirasa doublet kept as found); schema per doc/procedures/story_render.md §6.*
