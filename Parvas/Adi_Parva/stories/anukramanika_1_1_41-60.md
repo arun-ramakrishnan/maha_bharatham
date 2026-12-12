@@ -41,7 +41,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 ## 1.1.42 — Entering yoga [Anukramaṇikāparva]
 
-> प्रविस्य योगं ज्ञानेन सोऽपस्यत्सर्वमन्ततः ॥ ४२ ॥
+> प्रविश्य योगं ज्ञानेन सोऽपश्यत्सर्वमन्ततः ॥ ४२ ॥
 
 **Translation:** "Entering into yoga through supreme knowledge, he beheld everything in its entirety."
 

@@ -139,7 +139,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 ## 1.12.8 — Ask for the Āstīka narrative [Paulomaparva]
 
-> अपृच्छत्पितरं भूयः स आस्तीकस्य वचस्तदा। आख्यापयत्तदाख्यानं डुण्डुभेनाथ कीर्तितम्
+> अपृच्छत्पितरं भूयः स आस्तीकस्य वचस्तदा। आख्यापयत्तदाऽऽख्यानं डुण्डुभेनाथ कीर्तितम् ॥ ८ ॥
 
 **Translation:** He further questioned his father then concerning the account of Āstīka, asking him to narrate that sacred tale that had been mentioned by the ḍuṇḍubha.
 

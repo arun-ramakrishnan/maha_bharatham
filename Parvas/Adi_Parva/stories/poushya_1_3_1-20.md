@@ -103,7 +103,7 @@ A divine hound's son wanders into Janamejaya's long sacrifice at Kurukṣetra an
 
 ## 1.3.6 — The denial [Pauṣyaparva]
 
-> स तां पुनरुवाच नापराध्यामि किंचिन्नावेक्षे हवींषि नावलिह इति
+> स तां पुनरुवाच नापराध्यामि किंचिन्नावेक्षे हवीषि नावलिह इति ॥ ६ ॥
 
 **Translation:** "He spoke unto her again: 'I commit no offense whatsoever; I neither cast my eyes upon the sacrificial oblations nor lick them.'"
 
@@ -121,7 +121,7 @@ A divine hound's son wanders into Janamejaya's long sacrifice at Kurukṣetra an
 
 ## 1.3.7 — Saramā approaches the sacrifice [Pauṣyaparva]
 
-> तच्छुत्वा तस्य माता सरमा पुत्रदुःखार्ता तत्सत्रमुपागच्द्यत्र स जनमेजयः सह भ्रातृभिर्दीर्घसत्रमुपास्ते
+> तच्छुत्वा तस्य माता सरमा पुत्रदुःखार्ता तत्सत्रमुपागच्छ्यत्र स जनमेजयः सह भ्रातृभिर्दीर्घसत्रमुपास्ते ॥ ७ ॥
 
 **Translation:** "Hearing that, his mother Saramā, afflicted with sorrow for her son, approached that sacrificial session where Janamejaya sat attending the prolonged rite with his brothers."
 
@@ -139,7 +139,7 @@ A divine hound's son wanders into Janamejaya's long sacrifice at Kurukṣetra an
 
 ## 1.3.8 — The demand for justice [Pauṣyaparva]
 
-> स तया क्रुद्धया तत्रोक्तोऽयं मे पुत्रो न किंचिदपराध्यति नावेक्षते हवींषि नावलेढि किमर्थमभिहत इति
+> स तया क्रुद्धरया तत्रोक्तोऽयं मे पुत्रो न किंचिदपराध्यति नावेक्षते हवीषि नावलेढि किमर्थमभिहत इति ॥ ८ ॥
 
 **Translation:** "There he was addressed by her in wrath: 'This son of mine commits no offense whatsoever; he neither looks upon the oblations nor licks them. For what reason was he beaten?'"
 
@@ -157,7 +157,7 @@ A divine hound's son wanders into Janamejaya's long sacrifice at Kurukṣetra an
 
 ## 1.3.9 — Silence and the curse [Pauṣyaparva]
 
-> न किंचिदुक्तवन्तस्ते सा तानुवाच यस्मादयमभिहतोऽनपकारी तस्मादृष्टं त्वां भयमागमिष्यतीति
+> १ न किंचिदुक्तवन्तस्ते सा तानुवाच यस्मादयमभिहतोऽनपकारी तस्मादृष्टं त्वां भयमागमिष्यतीति
 
 **Translation:** "They spoke not a single word in reply. She said unto them: 'Because this guiltless one was beaten, therefore an unforeseen terror shall come upon you!'"
 
@@ -207,7 +207,7 @@ A divine hound's son wanders into Janamejaya's long sacrifice at Kurukṣetra an
 
 ## 1.3.12 — The hunting trip [Pauṣyaparva]
 
-> स कदाचिन्मृगयां गतः पारिक्षितो जनमेजयः कस्मिश्चित्स्वविषय आश्रममपश्यत्
+> स तस्मिन्सत्रे समाप्ते हास्तिनपुरं प्रत्येत्य पुरोहितमनुरूपमन्विच्छमानः परं यत्नमकरोद्यो मे पापकृत्यां शमयेदिति II l स कदाचिन्मृगयां गतः पारिक्षितो जनमेजयः कस्मिश्चित्स्वविषय आश्रममपश्यत्
 
 **Translation:** "Once upon a time, gone forth a-hunting, Janamejaya son of Parikṣit beheld a hermitage somewhere within his own kingdom."
 
@@ -241,7 +241,7 @@ A divine hound's son wanders into Janamejaya's long sacrifice at Kurukṣetra an
 
 ## 1.3.14 — The chaplain chosen [Pauṣyaparva]
 
-> तस्य तं पुत्रमभिगम्य जनमेजयः पारिक्षितः पौरोहित्याय वव्रे
+> तस्य तं पुत्रमभिगम्य जनमेजयः पारिक्षितः पौरोहित्याय वन्ने ॥ १४ ॥
 
 **Translation:** "Approaching that son of his, Janamejaya son of Parikṣit chose him for the office of royal chaplain."
 

@@ -33,7 +33,7 @@ The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhi
 
 ## 1.2.23 — The chariots: 21,870 [Parvasaṅgrahaparva]
 
-> अक्नौहिण्याः प्रसंख्याता रथानां द्विजसत्तमाः। संख्यागणिततत्त्वज्ञैः सहस्राण्येकविंशतिः ॥ २३ ॥
+> अक्षौहिण्याः प्रसंख्याता रथानां द्विजसत्तमाः। संख्यागणिततत्त्वज्ञैः सहस्राण्येकविंशतिः ॥ २३ ॥
 
 **Translation:** "Of chariots in an Akṣauhiṇī, O foremost of the twice-born, those versed in the truth of numerical calculation have reckoned twenty-one thousand —"
 **What happens:** The chariot-count begins: 21,000, with more to come.
@@ -110,7 +110,7 @@ The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhi
 
 ## 1.2.30 — Bhīṣma ten days, Droṇa five [Parvasaṅgrahaparva]
 
-> अहानि युयुधे भीष्मो दशैव परमाख्रवित्। अहानि पञ्च द्रोणस्तु ररक्ष कुरुवाहिनीम् ॥ ३० ॥
+> अहानि युयुधे भीष्मो दशैव परमास्त्रवित्। अहानि पञ्च द्रोणस्तु ररक्ष कुरुवाहिनीम् ॥ ३० ॥
 
 **Translation:** "For ten days indeed fought Bhīṣma, knower of supreme weapons; and for five days Droṇa protected the Kuru host."
 **What happens:** The command ledger opens: Bhīṣma 10 days, Droṇa 5.
@@ -209,7 +209,7 @@ The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhi
 
 ## 1.2.39 — Highest intellect deposited [Parvasaṅgrahaparva]
 
-> इतिहासोत्तमे यस्मिन्नर्पिता बुद्द्धिरुत्तमा। स्वरव्यञ्जनयोः कृत्त्रा लोकवेदाश्रयेव वाक् ॥ ३९ ॥
+> इतिहासोत्तमे यस्मिन्नर्पिता बुद्धिरुत्तमा। स्वरव्यञ्जनयोः कृत्त्रा लोकवेदाश्रयेव वाक् ॥ ३९ ॥
 
 **Translation:** "In this foremost of Itihāsas has been deposited the highest intellect, just as all speech — resting upon both worldly usage and the Veda — rests in vowels and consonants."
 **What happens:** Supreme understanding is stored here, as all speech rests in vowels and consonants.

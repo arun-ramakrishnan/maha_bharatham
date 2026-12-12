@@ -123,7 +123,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 ## 1.7.7 — Whatever is poured in me [Paulomaparva]
 
-> वेदोक्तेन विधानेन मयि यद्धूयते हविः। देवताः पितरश्चैव तेन तृप्ता भवन्ति वै
+> वेदोक्तेन विधानेन मयि यन्द्रूयते हविः। देवताः पितरश्चैव तेन तृप्ता भवन्ति वै ॥ ७ ॥
 
 **Translation:** "'Whatever oblation is poured into me according to Vedic ordinance, by that verily are the gods and the Pitṛs alike gratified.'"
 
@@ -159,7 +159,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 ## 1.7.9 — Gods are Pitṛs, Pitṛs are gods [Paulomaparva]
 
-> देवताः पितरस्तस्मात्पितरश्चापि देवताः। एकीभूताश्च दृश्यन्ते पृथक्त्वेन च पर्वसु
+> देवताः पितरस्तस्मात्पितरश्चापि देवताः। एकीभूताश्च दश्यन्ते पृथक्त्वेन च पर्वसु ॥ ९ ॥
 
 **Translation:** "'Therefore the gods are the Pitṛs, and the Pitṛs too are the gods; they are beheld both as unified and as distinct at the lunar junctions.'"
 
@@ -177,7 +177,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 ## 1.7.10 — The mouth of gods and Pitṛs [Paulomaparva]
 
-> देवताः पितरश्चैव भुञ्जते मयि यद्धुतम्। देवतानां पितृणां च मुखमेतदहं स्मृतम्
+> देवताः पितरश्चैव भुञ्चते मयि यन्द्धुतम्। देवतानां पितृणां च मुखमेतदहं स्मृतम् ॥ १० ॥
 
 **Translation:** "'Both gods and Pitṛs partake of whatever is offered in me; thus am I remembered as the mouth of the gods and of the Pitṛs.'"
 
@@ -285,7 +285,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 ## 1.7.16 — The three worlds confused [Paulomaparva]
 
-> अग्निनाशात्क्रियाभ्रंशाद्ध्रान्ता लोकास्त्रयोऽनघाः। विधध्वमत्र यत्कार्यं न स्यात्कालात्ययो यथा
+> अग्निनाशात्क्रियाभ्रंशाभ्रान्ता लोकास्त्रयोऽनघाः। विधध्वमत्र यत्कार्यं न स्यात्कालात्ययो यथा ॥ १६ ॥
 
 **Translation:** "'Through the disappearance of Fire and the breakdown of sacred rites, the three worlds are thrown into confusion, O sinless ones! Ordain herein what must be done, so that there may be no fatal lapse of time!'"
 

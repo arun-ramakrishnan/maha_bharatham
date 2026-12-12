@@ -44,7 +44,7 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 ## 1.2.124 — Crocodiles and the Prabhāsa meeting [Parvasaṅgrahaparva]
 
-> शापाद्वाहत्वमापन्ना ब्राह्मणस्य तपस्विनः। प्रभासतीरथे पार्थेन कृष्णस्य च समागमः ॥ १२४ ॥
+> शापाद्ग्राहत्वमापन्ना ब्राह्मणस्य तपस्विनः। प्रभासतीरथे पार्थेन कृष्णस्य च समागमः ॥ १२४ ॥
 
 **Translation:** "Who had been reduced to crocodile form through the curse of an ascetic Brāhmaṇa; and at Prabhāsa-tīrtha, Kṛṣṇa's meeting with Pārtha."
 **What happens:** The nymphs' curse explained; then, at Prabhāsa, the cousins meet.
@@ -66,7 +66,7 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 ## 1.2.126 — Gifts and Abhimanyu [Parvasaṅgrahaparva]
 
-> गृहीत्वा हरणं प्राप्ते कृष्णे देवकिनन्दने। अभिमन्योश्च सुभद्रायां जन्म चोत्तमतेजसः ॥ १२६ ॥
+> गृहीत्वा हरणं प्राप्ते कृष्णे देवकिनन्दने। अभिमन्योः सुभद्रायां जन्म चोत्तमतेजसः ॥ १२६ ॥
 
 **Translation:** "When Kṛṣṇa, son of Devakī, arrived bringing the bridal gifts, the birth of Abhimanyu of supreme splendor from Subhadrā."
 **What happens:** Kṛṣṇa comes gift-laden; Abhimanyu is born blazing.
@@ -99,7 +99,7 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 ## 1.2.129 — Mandapāla's sons; the first book sealed [Parvasaṅgrahaparva]
 
-> महर्षेर्मन्दपालस्य शार्गा तनयसंभवः। इत्येतदादिपर्वोक्तं प्रथमं बहु विस्तरम् ॥ १२९ ॥
+> महर्षर्मन्दपालस्य शार्गा तनयसंभवः। इत्येतदादिपर्वोक्तं प्रथमं बहु विस्तरम् ॥ १२९ ॥
 
 **Translation:** "And the birth of sons to the great sage Mandapāla by the Śārṅgī bird — thus has been declared this vast first book, the Ādiparva."
 **What happens:** A sage's bird-wife bears; the first book closes, vast.
@@ -121,7 +121,7 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 ## 1.2.131 — Eight thousand eight hundred eighty-four [Parvasaṅgrahaparva]
 
-> अष्टी श्नोकसहस्राणि अष्टी श्लोकशतानि च। श्रोकाश्च चतुराशीतिर्मुनिनोक्ता महात्मना ॥ १३१ ॥
+> अष्टौ श्लोकसहस्राणि अष्टी श्लोकशतानि च। श्लोकाश्च चतुराशीतिर्मुनिनोक्ता महात्मना ॥ १३१ ॥
 
 **Translation:** "Eight thousand ślokas and eight hundred ślokas, and eighty-four ślokas have been proclaimed by the great-souled sage."
 **What happens:** 8,000 + 800 + 84 = 8,884 verses, the sage's utterance.
@@ -198,7 +198,7 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 ## 1.2.138 — Boat from the sea [Parvasaṅgrahaparva]
 
-> यत्र द्यूतार्णवे मग्नां द्रौपदीं नौरिवार्णवात्। धृतराष्ट्रो महाप्राज्ञः स्रुषां परमदुःखिताम् ॥ १३८ ॥
+> यत्र द्यूतार्णवे मग्नां द्रौपदीं नौरिवार्णवात्। धृतराष्ट्रो महाप्राज्ञः स्नुषां परमदुःखिताम् ॥ १३८ ॥
 
 **Translation:** "Where, sunk in the ocean of gambling, his deeply afflicted daughter-in-law Draupadī, like a boat from the sea, the greatly wise Dhṛtarāṣṭra —"
 **What happens:** Draupadī drowning in the dice-ocean; the old king reaches out (verb in 139).

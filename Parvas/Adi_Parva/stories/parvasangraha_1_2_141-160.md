@@ -22,7 +22,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 
 ## 1.2.142 — Eleven more; the great third book [Parvasaṅgrahaparva]
 
-> श्वोकाश्चैकादश ज्ञेयाः पर्वण्यस्मिन्द्रिजोत्तमाः। अतः परं तृतीयं तु ज्ञेयमारण्यकं महत् ॥ १४२ ॥
+> श्लोकाश्चैकादश ज्ञेयाः पर्वण्यस्मिन्द्रिजोत्तमाः। अतः परं तृतीयं तु ज्ञेयमारण्यकं महत् ॥ १४२ ॥
 
 **Translation:** "And eleven ślokas are to be known in this book, O foremost of the twice-born; thereafter is to be known the great third book, the Āraṇyaka."
 **What happens:** 11 verses more; then book three, the great Forest book.
@@ -99,7 +99,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 
 ## 1.2.149 — Maitreya curses Duryodhana [Parvasaṅgrahaparva]
 
-> मैत्रेयागमनं चात्र राज्ञश्चैवानुशासनम्। शापोत्सर्गश्च तेनैव राज्ञो दुर्योधनस्य च ॥ १४९ ॥
+> (मैत्रेयागमनं चात्र राज्ञश्चैवानुशासनम्। शापोत्सर्गश्च तेनैव राज्ञो दुर्योधनस्य च ॥ १४९ ॥
 
 **Translation:** "Here too the arrival of Maitreya and his admonition to the king, and the utterance of a curse by him upon King Duryodhana."
 **What happens:** The sage counsels; the prince sneers, slapping his thigh; the sage curses it broken.
@@ -187,7 +187,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 
 ## 1.2.157 — To Kāmyaka; Arjuna leaves [Parvasaṅgrahaparva]
 
-> गमनं काम्यके चापि व्यासे प्रतिगते ततः। अख्हेतोर्विवासश्च पार्थस्यामिततेजसः ॥ १५७ ॥
+> गमनं काम्यके चापि व्यासे प्रतिगते ततः। अस्त्रहेतोर्विवासश्च पार्थस्यामिततेजसः ॥ १५७ ॥
 
 **Translation:** "Then, when Vyāsa had departed, their journey to Kāmyaka forest, and the departure into exile of Pārtha of immeasurable splendor for the sake of celestial weapons."
 **What happens:** Camp moves to Kāmyaka; Arjuna leaves alone for weapons.

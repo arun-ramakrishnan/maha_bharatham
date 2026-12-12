@@ -33,7 +33,7 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 
 ## 1.2.103 — Vidura's coded counsel [Parvasaṅgrahaparva]
 
-> हितोपदेशश्च पथि धर्मराजस्य धीमतः। विदुरेण कृतो यत्र हितार्थ म्मेच्छभाषया ॥ १०३ ॥
+> हितोपदेशश्च पथि धर्मराजस्य धीमतः। विदुरेण कृतो यत्र हितार्थं म्लेच्छभाषया ॥ १०३ ॥
 
 **Translation:** "Where salutary counsel on the road was imparted to the wise Dharmarāja by Vidura for his welfare in a foreign tongue."
 **What happens:** On the road, Vidura warns Yudhiṣṭhira — in code.
@@ -77,7 +77,7 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 
 ## 1.2.107 — Vyāsa's command at Ekacakrā [Parvasaṅgrahaparva]
 
-> महर्षेर्दर्शनं चैव व्यासस्यामिततेजसः। तदाज्ञयैकचक्रायां ब्राह्मणस्य निवेशने ॥ १०७ ॥
+> महर्षर्दर्शनं चैव व्यासस्यामिततेजसः। तदाज्ञयैकचक्रायां ब्राह्मणस्य निवेशने ॥ १०७ ॥
 
 **Translation:** "And the meeting with the great sage Vyāsa of boundless splendor, and by his command, at Ekacakrā in the dwelling of a Brāhmaṇa."
 **What happens:** Vyāsa met; at his order, the family lodges with a Brāhmaṇa at Ekacakrā.
@@ -110,7 +110,7 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 
 ## 1.2.110 — Curious road to the svayaṃvara [Parvasaṅgrahaparva]
 
-> द्रौपदीं प्रार्थयन्तस्ते स्वयंवरदिदक्षया। पञ्चालानभितो जग्मुर्यत्र कौतूहलान्विताः ॥ ११० ॥
+> द्रीपदीं प्रार्थयन्तस्ते स्वयंवरदिदक्षया। पञ्चालानभितो जग्मुर्यत्र कौतूहलान्विताः ॥ ११० ॥
 
 **Translation:** "Desiring Draupadī and eager to behold her svayaṃvara, filled with curiosity, they journeyed toward the land of the Pañcālas."
 **What happens:** Hopeful, curious, the five walk to the contest.
@@ -165,7 +165,7 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 
 ## 1.2.115 — Rāma and Kṛṣṇa guess [Parvasaṅgrahaparva]
 
-> दृष्ट्वा तयोश्च तद्धीर्यमप्रमेयममानुषम्। शङ्कमानौ पाण्डवांस्तान् रामकृष्णौ महामती ॥ ११५ ॥
+> रष्ट्या तयोश्च तद्धीर्यमप्रमेयममानुषम्। शङ्कमानौ पाण्डवांस्तान् रामकृष्णौ महामती ॥ ११५ ॥
 
 **Translation:** "And beholding that immeasurable, superhuman prowess of those two, the great-minded Rāma and Kṛṣṇa suspected them to be the Pāṇḍavas."
 **What happens:** Balarāma and Kṛṣṇa watch, measure, and guess aright.
@@ -176,7 +176,7 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 
 ## 1.2.116 — The potter's hall; Drupada's anguish [Parvasaṅgrahaparva]
 
-> जग्मतुस्तैः समागन्तुं शालां भार्गववेश्मनि। पञ्चानामेकपत्नीत्वे विमर्शों द्रुपदस्य च ॥ ११६ ॥
+> जम्मतुस्तैः समागन्तुं शालां भार्गववेश्मनि। पञ्चानामेकपत्नीत्वे विमर्शों द्रुपदस्य च ॥ ११६ ॥
 
 **Translation:** "They both went to meet them at the hall in the potter's dwelling; and Drupada's deliberation over the single wifehood to five husbands."
 **What happens:** The Yādavas visit the potters' lodge; Drupada wrestles with polyandry.

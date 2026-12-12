@@ -49,7 +49,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 ## 1.4.3 — Śaunaka in the fire-sanctuary [Paulomaparva]
 
-> तत्र भगवान्कुलपतिस्तु शौनकोऽग्निशरणमध्यास्ते। दीर्घसत्रत्वात्सर्वाः कथाः श्रोतुं कालोस्ति
+> तत्र भगवान् कुलपतिस्तु शौनकोऽग्निशरणमध्यास्ते। दीर्घसत्रत्वात्सर्वाः कथाः श्रोतुं कालोस्ति ॥ ३ ॥
 
 **Translation:** "'Yonder, the blessed Kulapati Śaunaka now abides within the fire-sanctuary. Because this is a long sacrificial session, there is ample time to hear all the narratives.'"
 
@@ -67,7 +67,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 ## 1.4.4 — The knower of all narrative kinds [Paulomaparva]
 
-> योऽसौ दिव्याः कथा वेद देवतासुरसंश्रिताः। मनुष्योरगगन्धर्वकथा वेद च सर्वशः
+> यौऽसौ दिव्याः कथा वेद देवतासुरसंश्रिताः। मनुष्योरगगन्धर्वकथा वेद च सर्वशः ॥ ४ ॥
 
 **Translation:** "'He it is who knows the divine narratives rooted in gods and Asuras, and who likewise knows in every detail the tales of men, serpents, and Gandharvas.'"
 
@@ -85,7 +85,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 ## 1.4.5 — The preceptor of this sacrifice [Paulomaparva]
 
-> स चाप्यस्मिन्मखे सौते विद्वान्कुलपतिर्द्विजः। दक्षो धृतव्रतो धीमान्शास्त्रे चारण्यके गुरुः
+> स चाप्यस्मिन्मखे सौते विद्वान्कुलपतिर्द्विजः। दक्षो धृतव्रतो धीमाञ्छास्त्रे चारण्यके गुरुः ॥ ५ ॥
 
 **Translation:** "'And in this very sacrifice, O Sauti, that learned twice-born Kulapati is our preceptor — capable, steadfast in vows, wise, and a master in both the scriptural canon and the Āraṇyakas.'"
 
@@ -103,7 +103,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 ## 1.4.6 — Truth-speaking, tranquil, revered [Paulomaparva]
 
-> सत्यवादी शमपरस्तपस्वी नियतव्रतः। सर्वेषामेव नो मान्यः स तावत्प्रतिपाल्यताम्
+> सत्यवादी शमपरस्तपस्वी नियतब्रतः। सर्वेषामेव नो मान्यः स तावत्त्रतिपाल्यताम् ॥ ६ ॥
 
 **Translation:** "'Truth-speaking, devoted to inner tranquility, ascetic, and steadfast in his vows, he is revered by every one of us; therefore let him be awaited for a while.'"
 
@@ -157,7 +157,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 ## 1.4.9 — Śaunaka completes his duties [Paulomaparva]
 
-> सोऽथ विप्रर्षभः सर्वं कृत्वा कार्यं यथाविधि। देवान्वाग्भिः पितृनद्भिस्तर्पयित्वाऽऽजगाम ह
+> सोऽथ विप्र्षभः सर्वं कृत्वा कार्यं यथाविधि। देवान्वाग्भिः पितृनद्धिस्तर्पयित्वाऽऽजगाम ह ॥ ९ ॥
 
 **Translation:** "Thereupon that bull among Brāhmaṇas, having performed all his duties in due ordinance, and having satiated the gods with Vedic recitations and the ancestors with water-offerings, came forth."
 
@@ -175,7 +175,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 ## 1.4.10 — The assembly in the pavilion [Paulomaparva]
 
-> यत्र ब्रह्मर्षयः सिद्धाः सुखासीना धृतव्रताः। यज्ञायतनमाश्रित्य सूतपुत्रपुरःसराः
+> यत्र ब्रह्मर्षयः सिन्द्धाः सुखासीना धृतव्रताः। यज्ञायतनमाश्रित्य सूतपुत्रपुरःसराः ॥ १० ॥
 
 **Translation:** "To the place where those perfected Brahmarṣis of steadfast vows were seated at ease within the sacrificial pavilion, placing the Sūta's son at their forefront."
 
@@ -193,7 +193,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 ## 1.4.11 — Śaunaka takes his seat [Paulomaparva]
 
-> ऋत्विक्ष्वथ सदस्येषु स वै गृहपतिस्तदा। उपविष्टेषूपविष्टः शौनकोऽथाब्रवीदिदम्
+> ऋत्वक्ष्वथ सदस्येषु स वै गृहपतिस्तदा। उपविष्टेषूपविष्टः शौनकोऽथाब्रवीदिदम् ॥ ११ ॥
 
 **Translation:** "Then, when the officiating priests and the assembly members had taken their seats, that master of the household sacrifice, Śaunaka, took his seat and spoke these words."
 

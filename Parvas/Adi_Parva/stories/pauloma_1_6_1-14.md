@@ -33,7 +33,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 ## 1.6.2 — The falling embryo; the name Cyavana [Paulomaparva]
 
-> ततः स गर्भो निवसन्कुक्षौ भृगुकुलोद्ह। रोषान्मातुश्च्युतः कुक्षेश्च्यवनस्तेन सोऽभवत्
+> ततः स गर्भों निवसन्कुक्षौ भूगुकुलोद्धह। रोषान्मातुश्ष्युतः कुक्षेश्यवनस्तेन सोऽभवत् ॥ २ ॥
 
 **Translation:** "Thereupon, O upholder of Bhṛgu's lineage, that embryo dwelling within the womb slipped forth from the mother's belly in wrath; therefore he became known as Cyavana."
 
@@ -105,7 +105,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 ## 1.6.6 — Consolation; the river from tears [Paulomaparva]
 
-> सान्त्वयामास भगवान्वधूं ब्रह्मा पितामहः। अश्रुबिन्दूद्भवा तस्याः प्रावर्तत महानदी
+> सान्त्वयामास भगवान्वधूं ब्रह्मा पितामहः। अश्रुबिन्द्धवा तस्याः प्रावर्तत महानदी ॥ ६ ॥
 
 **Translation:** "The Blessed Lord Brahmā, the Grandsire, gently consoled his daughter-in-law; born from the drops of her tears, a great river began to flow forth."
 
@@ -123,7 +123,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 ## 1.6.7 — The river follows her [Paulomaparva]
 
-> आवर्तन्ती सृतिं तस्या भृगोः पत्न्यास्तपस्विनः। तस्या मार्गं सृतवतीं दृष्ट्वा tu सरितं तदा
+> आवर्तन्ती सृति तस्या भूगोः पल्यास्तपस्विनः। तस्या मार्गं सृतवतीं दृष्टा तु सरितं तदा ॥ ७ ॥
 
 **Translation:** "Following the path of that ascetic Bhṛgu's wife, [it flowed along]; seeing that river coursing after her track—"
 
@@ -141,7 +141,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 ## 1.6.8 — Vadhūsarā named [Paulomaparva]
 
-> नाम तस्यास्तदा नद्याश्चक्रे लोकपितामहः। वधूसरेति भगवांश्च्यवनस्याश्रमं प्रति
+> नाम तस्यास्तदा नद्याश्चक्रे लोकपितामहः। वधूसरेति भगवांश्यवनस्याश्रमं प्रति ॥ ८ ॥
 
 **Translation:** "The Blessed Grandsire of the worlds then named that river 'Vadhūsarā' — 'Following the Bride' — flowing toward the hermitage of Cyavana."
 
@@ -249,7 +249,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 ## 1.6.14 — The curse: eater of all [Paulomaparva]
 
-> इति श्रुत्वा पुलोमाया भूगुः परममन्युमान्। शशापाग्निमतिक्रुद्धः सर्वभक्षो भविष्यसि
+> इति श्रुत्वा पुलोमाया भूगुः परममन्युमान्। शशापाग्निमतिक्रुद्धरः सर्वभक्षो भविष्यसि ॥ १४ ॥
 
 **Translation:** "Sauti said: Hearing these words from Pulomā, Bhṛgu, filled with supreme wrath and exceedingly incensed, cursed Agni: 'You shall become an eater of all things!'"
 

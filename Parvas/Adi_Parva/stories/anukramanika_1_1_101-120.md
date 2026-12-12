@@ -161,7 +161,7 @@
 **Significance:** KM-only † (App. I, No. 1). The edition flags two digitized Kumbhakonam syllable drops that disrupt meter: *अश्षमेधामुतसस्वाश्रम-* (missing र for *अश्वमेधामृतरसस्वाश्रम-*, NK 1.1.91) and *भारद्रम:* (missing त for *भारतद्रम:*, NK 1.1.92).
 ## 1.1.109 — The imperishable tree [Anukramaṇikāparva]
 
-> सर्वेषां कविमुख्यानामुपजीव्यो भविष्यति। पर्जन्यइव भूतानामक्षयो भारद्रुमः ॥ १०९ ॥
+> सर्वेषां कविमुख्यानामुपजीव्यो भविष्यति। पर्जन्यइव भूतानामक्षयो भारतद्रुमः ॥ १०९ ॥
 
 **Translation:** "'This imperishable Tree of the Bhārata shall be the source of sustenance for all foremost poets, even as the rain-cloud is for creatures.'"
 

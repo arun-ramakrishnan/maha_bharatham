@@ -26,7 +26,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** BORI CE 1.2.174.
 
 ## 1.2.282 — Śalya and Śakuni [Parvasaṅgrahaparva]
-> शल्यस्य निधनं चात्र धर्मराजान्महात्मनः। । शकुनेश्च वधोऽत्रैव सहदेवेन संयुगे ॥ २८२ ॥
+> शल्यस्य निधनं चात्र धर्मराजान्महात्मनः। शकुनेश्च वधोऽत्रैव सहदेवेन संयुगे ॥ २८२ ॥
 
 **Translation:** Herein too is the death of Śalya at the hands of high-souled Dharmarāja ( _dharmarājān_ _mahātmanaḥ_ ), and the slaying of Śakuni right here by Sahadeva in battle ( _sahadevena saṃyuge_ ); _†_ **[1.2.283]** And when the army was nearly wiped out and only a remnant survived ( _hata-bhūyiṣṭhe kiñcic-chiṣṭe_ ), wherein Suyodhana entered a lake and, congealing the waters ( _saṃstabhyāpo_ ), remained concealed; _†_ **[1.2.284]** Wherein tidings of him were reported to Bhīma by hunters ( _pravṛttis tatra cākhyātā..._ _lubdhakaiḥ_ ), and by the taunting words of wise Dharmarāja ( _kṣepa-yuktair vacobhiś ca_ ), _†_ **[1.2.285]** Wherein the intensely wrathful son of Dhṛtarāṣṭra rose up from the lake ( _hradāt_ _samutthitaḥ_ ) and fought a mace-duel with Bhīma ( _bhīmena gadayā yuddham..._ _kṛtavān saha_ ).
 
@@ -41,7 +41,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.283 — The lake [Parvasaṅgrahaparva]
-> । सैन्ये च हतभूयिष्ठे किंचिच्छिष्टे सुयोधनः। | हदं प्रविश्य यत्रासौ संस्तभ्यापोव्यवस्थितः ॥ २८३ ॥
+> सैन्ये च हतभूयिष्ठे किंचिच्छिष्टे सुयोधनः। हदं प्रविश्य यत्रासौ संस्तभ्यापोव्यवस्थितः ॥ २८३ ॥
 
 **Translation:** And when the army was nearly wiped out and only a remnant survived ( _hata-bhūyiṣṭhe kiñcic-chiṣṭe_ ), wherein Suyodhana entered a lake and, congealing the waters ( _saṃstabhyāpo_ ), remained concealed;
 
@@ -56,7 +56,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.284 — The hunters' tidings [Parvasaṅgrahaparva]
-> ।प्रवृत्तिस्त्र चाख्याता यत्र भीमस्य लुब्धकैः। । क्षेपयुक्तैर्वचोभिश्च धर्मराजस्य धीमतः ॥ २८४ ॥
+> प्रवृत्तिस्त्र चाख्याता यत्र भीमस्य लुब्धकैः। क्षेपयुक्तैर्वचोभिश्च धर्मराजस्य धीमतः ॥ २८४ ॥
 
 **Translation:** Wherein tidings of him were reported to Bhīma by hunters ( _pravṛttis tatra cākhyātā..._ _lubdhakaiḥ_ ), and by the taunting words of wise Dharmarāja ( _kṣepa-yuktair vacobhiś ca_ ),
 
@@ -71,7 +71,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.285 — Rising from the lake [Parvasaṅgrahaparva]
-> । हृदात्समुत्थितो यत्र धार्तराष्ट्रोऽत्यमर्षणः। । भीमेन गदया यु्द्धं यत्रासौ कृतवान्सह ॥ २८५ ॥
+> हृदात्समुत्थितो यत्र धार्तराष्ट्रोऽत्यमर्षणः। भीमेन गदया यु्द्धं यत्रासौ कृतवान्सह ॥ २८५ ॥
 
 **Translation:** Wherein the intensely wrathful son of Dhṛtarāṣṭra rose up from the lake ( _hradāt_ _samutthitaḥ_ ) and fought a mace-duel with Bhīma ( _bhīmena gadayā yuddham..._ _kṛtavān saha_ ).
 
@@ -86,7 +86,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.286 — Balarāma's arrival [Parvasaṅgrahaparva]
-> । समवाये च युद्धस्य रामस्यागमनं स्मृतम्। सरस्वत्याश्च तीर्थानां पुण्यता परिकीर्तिता ॥ २८६ ॥
+> समवाये च युद्धस्य रामस्यागमनं स्मृतम्। सरस्वत्याश्च तीर्थानां पुण्यता परिकीर्तिता ॥ २८६ ॥
 
 **Translation:** And at the juncture of the duel ( _samavāye_ _ca_ _yuddhasya_ ), the arrival of Rāma [Balarāma] is recalled, and the sanctity of the sacred fords of the Sarasvatī ( _sarasvatyāś ca tīrthānāṃpuṇyatā_ ) is celebrated;
 
@@ -101,7 +101,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** BORI CE 1.2.175.
 
 ## 1.2.287 — The mace-duel [Parvasaṅgrahaparva]
-> गदायुद्धं च तुमुलमत्रैव परिकीर्तितम्। । दुर्योधनस्य राज्ञोऽध यत्र भीमेन संयुगे ॥ २८७ ॥
+> गदायुद्धं च तुमुलमत्रैव परिकीर्तितम्। दुर्योधनस्य राज्ञोऽध यत्र भीमेन संयुगे ॥ २८७ ॥
 
 **Translation:** The tumultuous mace-duel ( _gadā-yuddhaṃca tumulam_ ) is proclaimed right here, wherein King Duryodhana in combat with Bhīma
 
@@ -116,7 +116,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.288 — The thighs shattered [Parvasaṅgrahaparva]
-> । ऊरू भग्रौ प्रसह्याजौ गदया भीमवेगया। नवमं पर्व निर्दिष्टमेतद्भुतमर्थवत् ॥ २८८ ॥
+> ऊरू भग्रौ प्रसह्याजौ गदया भीमवेगया। नवमं पर्व निर्दिष्टमेतद्भुतमर्थवत् ॥ २८८ ॥
 
 **Translation:** Had both his thighs violently shattered in battle ( _ūrū bhagnau prasahyājau_ ) by a mace of terrible velocity ( _gadayā_ _bhīma-vegayā_ )—this is designated the ninth book, wondrous and rich in meaning ( _adbhutam arthavat_ ). _†_ **[1.2.289]** Fifty-nine chapters are proclaimed in this book ( _ekona-ṣaṣṭir adhyāyāḥ_ ), enumerated with manifold episodes; now the count of verses is told here:
 
@@ -132,7 +132,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 ## 1.2.289 — Śalya's chapters [Parvasaṅgrahaparva]
 
-> | एकोनपष्टिरध्यायाः पर्वण्यत्र प्रकीर्तिताः। । संख्याता बहुवृत्तान्ताः श्ोकसंख्याऽत्र कथ्यते ॥ २८९ ॥
+> एकोनषष्टिरध्यायाः पर्वण्यत्र प्रकीर्तिताः। संख्याता बहुवृत्तान्ताः श्ोकसंख्याऽत्र कथ्यते ॥ २८९ ॥
 **Translation:** Fifty-nine chapters are proclaimed in this book ( _ekona-ṣaṣṭir adhyāyāḥ_ ), enumerated with manifold episodes; now the count of verses is told here:
 
 **What happens:** Fifty-nine chapters are proclaimed in this book, enumerated with manifold episodes; now the count of verses is told here.
@@ -191,7 +191,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** BORI CE 1.2.179.
 
 ## 1.2.293 — The vow [Parvasaṅgrahaparva]
-> । समेत्य दृशुर्भूमौ पतितं रणमूर्धनि। । प्रतिजज्ञे दृढक्रोधो द्रौणिर्यत्र महारथः ॥ २९३ ॥
+> समेत्य दृशुर्भूमौ पतितं रणमूर्धनि। प्रतिजज्ञे दृढक्रोधो द्रौणिर्यत्र महारथः ॥ २९३ ॥
 
 **Translation:** And coming together beheld him fallen upon the forefront of the battlefield ( _bhūmau patitaṃraṇa-mūrdhani_ ); wherein the great chariot-warrior Droṇa’s son, firm in fury ( _dṛḍha-krodho drauṇiḥ_ ), vowed:
 
@@ -222,7 +222,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 ## 1.2.295 — Toward the forest [Parvasaṅgrahaparva]
 
-> | यत्रैवमुक्त्वा राजानमपक्रम्य त्रयो रथाः। । सूर्यास्तमनवेलायामासेदुस्ते महद्धनम् ॥ २९५ ॥
+> यत्रैवमुक्त्वा राजानमपक्रम्य त्रयो रथाः। सूर्यास्तमनवेलायामासेदुस्ते महद्धनम् ॥ २९५ ॥
 **Translation:** Wherein, having spoken thus to the king and departed ( _apakramya trayo rathāḥ_ ), those three chariot-warriors at the hour of sunset ( _sūryāstamana-velāyām_ ) reached a great forest.
 
 **What happens:** Wherein, having spoken thus to the king and departed, those three chariot-warriors at the hour of sunset reached a great forest.
@@ -237,7 +237,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 ## 1.2.296 — The banyan and the owl [Parvasaṅgrahaparva]
 
-> |न्यग्रोधस्याथ महतो यत्राधस्ताद्भ्यवस्थिताः। । ततः काकान्बहून्नात्री रष्ट्रोलूकेन हिंसितान् ॥ २९६ ॥
+> न्यग्रोधस्याथ महतो यत्राधस्ताद्भ्यवस्थिताः। ततः काकान्बहून्नात्री रष्ट्रोलूकेन हिंसितान् ॥ २९६ ॥
 **Translation:** Wherein, resting beneath a mighty banyan tree ( _nyagrodhasyātha mahato..._ _adhastād vyavasthitāḥ_ ), beholding in the night many crows slain by an owl ( _kākān bahūn rātrau dṛṣṭvolūkena hiṃsitān_ ),
 
 **What happens:** Wherein, resting beneath a mighty banyan tree, beholding in the night many crows slain by an owl...
@@ -251,7 +251,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.297 — The mind set on slaughter [Parvasaṅgrahaparva]
-> । द्रौणिः क्रोधसमाविष्टः पितुर्वधमनुस्मरन्। | पाञ्चालानां प्रसुप्तानां वधं प्रति मनो दधे ॥ २९७ ॥
+> द्रौणिः क्रोधसमाविष्टः पितुर्वधमनुस्मरन्। पाञ्चालानां प्रसुप्तानां वधं प्रति मनो दधे ॥ २९७ ॥
 
 **Translation:** Droṇa’s son, possessed by wrath ( _krodha-samāviṣṭaḥ_ ) and brooding on his father’s slaying ( _pitur vadham anus-_ _maran_ ), set his mind upon the slaughter of the sleeping Pāñcālas ( _prasuptānāṃvadhaṃprati mano dadhe_ ).
 
@@ -266,7 +266,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.298 — The Rākṣasa at the gate [Parvasaṅgrahaparva]
-> । गत्वा च शिबिरद्धारि दुर्दरश तत्र राक्षसम्। | घोररूपमपश्यत्स दिवामावृत्य घिष्ठिरम् ॥ २९८ ॥
+> गत्वा च शिबिरद्धारि दुर्दरश तत्र राक्षसम्। घोररूपमपश्यत्स दिवामावृत्य घिष्ठिरम् ॥ २९८ ॥
 
 **Translation:** And going to the gate of the camp ( _gatvā ca śibira-dvāri_ ), he beheld there a terrifying Rākṣasa of dreadful form ( _durdarśaṃ..._ _ghora-rūpam_ ), standing so as to fill the very sky ( _divam āvṛtya dhiṣṭhitam_ );
 
@@ -282,7 +282,7 @@ The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śal
 
 ## 1.2.299 — Rudra propitiated [Parvasaṅgrahaparva]
 
-> 1 तेन व्याघातमख्राणां क्रियमाणमवेक्ष्य च। 1 द्रौणिर्यत्र विरूपाक्षं रुद्रमाराध्य सत्वरः ॥ २९९ ॥
+> तेन व्याघातमस्त्राणां क्रियमाणमवेक्ष्य च। द्रौणिर्यत्र विरूपाक्षं रुद्रमाराध्य सत्वरः ॥ २९९ ॥
 **Translation:** And seeing the neutralization of his weapons wrought by him ( _vyāghātam astrāṇāṃkriyamāṇam avekṣya ca_ ), wherein Droṇa’s son swiftly propitiated three-eyed Rudra ( _virūpākṣaṃrudram ārādhya satvaraḥ_ ),
 
 **What happens:** And seeing the neutralization of his weapons wrought by him, wherein Droṇa's son swiftly propitiated three-eyed Rudra.

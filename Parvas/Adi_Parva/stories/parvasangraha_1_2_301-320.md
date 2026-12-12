@@ -14,7 +14,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 ---
 
 ## 1.2.301 — Aśvatthāman's total slaughter [Parvasaṅgrahaparva]
-> । कृतवर्मणा च सहितः कृपेण च निजघ्निवान्। यत्रामुच्यन्त ते पार्थाः पञ्च कृष्णबलाश्रयात्
+> कृतवर्मणा च सहितः कृपेण च निजघ्निवान्। यत्रामुच्यन्त ते पार्थाः पञ्च कृष्णबलाश्रयात् ॥ ३०१ ॥
 
 **Translation:** Together with Kṛtavarman and Kṛpa, he [Aśvatthāman] slew them all; wherein those five Pārthas escaped through reliance on Kṛṣṇa’s power ( *kṛṣṇa-balāśrayāt* ).
 
@@ -29,7 +29,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** The Sauptika book's moral paradox is stated at once: total destruction and miraculous preservation coexist in the same night.
 
 ## 1.2.302 — Sātyaki alone outlives the night [Parvasaṅgrahaparva]
-> सात्यकिश्च महेष्वासः शेषाश्च निधनं गताः। | पाञ्चालानां प्रसुप्तानां यत्र द्रोणसुताद्धधः
+> सात्यकिश्च महेष्वासः शेषाश्च निधनं गताः। पाञ्चालानां प्रसुप्तानां यत्र द्रोणसुताद्धधः ॥ ३०२ ॥
 
 **Translation:** As did the great archer Sātyaki, while all the rest met their doom; where the slaughter of the sleeping Pañcālas by Droṇa’s son.
 
@@ -44,7 +44,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** The Sauptika's defining transgression is *prasupta-vadha*, the killing of sleepers; the Parvasaṅgraha preserves that charge in a single adjective.
 
 ## 1.2.303 — The charioteer's report [Parvasaṅgrahaparva]
-> । धृष्ट्यम्नस्य सूतेन पाण्डवेषु निवेदितः। द्रौपदी पुत्रशोकार्ता पितृभ्रातृवधार्दिता
+> धृष्ट्यम्नस्य सूतेन पाण्डवेषु निवेदितः। द्रौपदी पुत्रशोकार्ता पितृभ्रातृवधार्दिता ॥ ३०३ ॥
 
 **Translation:** Was reported unto the Pāṇḍavas by Dhṛṣṭadyumna’s charioteer; and Draupadī, stricken with grief for her sons and tormented by the slaying of her father and brothers.
 
@@ -74,7 +74,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** The fast-unto-death motif recurs across the epic; here it is the trigger that sends Bhīma after Aśvatthāman.
 
 ## 1.2.305 — Bhīma seizes his mace [Parvasaṅgrahaparva]
-> | प्रियं तस्याश्चिकीर्षन्वै गदामादाय वीर्यवान्। अन्वधावत्सुसंक्रुद्धो भारद्धाजं गुरोः सुतम्
+> प्रियं तस्याश्चिकीर्षन्वै गदामादाय वीर्यवान्। अन्वधावत्सुसंक्रुद्धो भारद्धाजं गुरोः सुतम् ॥ ३०५ ॥
 
 **Translation:** Eager to accomplish what was dear unto her ( *priyaṃ tasyāś cikīrṣan* ), seized his mace and, burning with wrath, pursued Bhāradvāja [Aśvatthāman], the preceptor’s son.
 
@@ -104,7 +104,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** The Brahmaśiras discharge is the Sauptika's second atrocity: after killing sleepers, Aśvatthāman aims at unborn futures.
 
 ## 1.2.307 — Kṛṣṇa restrains; Arjuna counters [Parvasaṅgrahaparva]
-> मैवमित्यब्रवीत्कृष्णः शमयंस्तस्य तद्धचः। यत्राख्रमख्रेण च तच्छमयामास फाल्गुनः
+> मैवमित्यब्रवीत्कृष्णः शमयंस्तस्य तद्धचः। यत्रास्त्रमस्त्रेण च तच्छमयामास फाल्गुनः ॥ ३०७ ॥
 
 **Translation:** “Not so!” declared Kṛṣṇa, pacifying those words of his; and where Phālguna [Arjuna] neutralized that missile with his own missile.
 
@@ -119,7 +119,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** Arjuna's counter-weapon shows parity of knowledge but also restraint: he can match Aśvatthāman without exceeding him.
 
 ## 1.2.308 — Treachery seen, curses spoken [Parvasaṅgrahaparva]
-> । द्रौणेश्च द्रोहबुद्द्धित्वं वीक्ष्य पापात्मनस्तदा। द्रौणिद्ैपायनादीनां शापाश्चान्योन्यकारिताः
+> द्रौणेश्च द्रोहबुद्धित्वं वीक्ष्य पापात्मनस्तदा। द्रौणिद्ैपायनादीनां शापाश्चान्योन्यकारिताः ॥ ३०८ ॥
 
 **Translation:** Seeing then the treacherous intent ( *droha-buddhitvam* ) of the wicked-souled son of Droṇa, the mutual curses uttered by Droṇa’s son, Dvaipāyana [Vyāsa], and the others [are recounted].
 
@@ -134,7 +134,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** Vyāsa's presence matters: the epic's author stands inside the scene as a moral actor, not only a narrator.
 
 ## 1.2.309 — The crest-jewel taken [Parvasaṅgrahaparva]
-> । मणिं तथा समादाय द्रोणपुत्रान्महारथात्। । पाण्डवाः प्रदुर्दृष्टा द्रौपद्यै जितकाशिनः
+> मणिं तथा समादाय द्रोणपुत्रान्महारथात्। पाण्डवाः प्रदुर्दृष्टा द्रौपद्यै जितकाशिनः ॥ ३०९ ॥
 
 **Translation:** And having wrested the crest-jewel ( *maṇim* ) from Droṇa’s son, the great chariot-warrior, the Pāṇḍavas, joyful and resplendent in victory ( *jita-kāśinaḥ* ), presented it unto Draupadī.
 
@@ -149,7 +149,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** The crest-jewel episode closes the revenge arc without another killing; it is a rare act of constrained justice in the war's aftermath.
 
 ## 1.2.310 — The Sauptika book declared [Parvasaṅgrahaparva]
-> । एतद्धै दशमं पर्व सौप्तिकं समुदाहतम्। अष्टादशास्मिन्नद्यायाः पर्वण्युक्ता महात्मना
+> एतद्धै दशमं पर्व सौप्तिकं समुदाहतम्। अष्टादशास्मिन्नध्यायाः पर्वण्युक्ता महात्मना ॥ ३१० ॥
 
 **Translation:** This, verily, is declared to be the tenth book, the *Sauptikaparva*; eighteen chapters ( *adhyāyas* ) are told in this book by the great-souled [sage].
 
@@ -224,7 +224,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** Dhṛtarāṣṭra's grief is real, but so is his rage; the epic refuses to make him merely pitiable.
 
 ## 1.2.315 — Vidura's consolation [Parvasaṅgrahaparva]
-> संसारदहनं बुद्द्ध्या हेतुभिर्मोक्षदर्शनैः। | विदुरेण च यत्रास्य राज्ञ आश्वासनं कृतम्
+> संसारदहनं बुद्ध्या हेतुभिर्मोक्षदर्शनैः। विदुरेण च यत्रास्य राज्ञ आश्वासनं कृतम् ॥ ३१५ ॥
 
 **Translation:** Where consolation was offered unto that king by Vidura, [having expounded] the conflagration of worldly existence ( *saṃsāra-dahanam* ) through reasonings grounded in the vision of liberation ( *mokṣa-darśanaiḥ* ).
 
@@ -239,7 +239,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** Vidura again functions as the epic's dharmic conscience, moving grief toward detachment.
 
 ## 1.2.316 — The journey to the field [Parvasaṅgrahaparva]
-> । धृतराष्ट्रस्य चात्रैव कौरवायोधनं तथा। । सान्तःपुरस्य गमनं शोकार्तस्य प्रकीर्तितम्
+> धृतराष्ट्रस्य चात्रैव कौरवायोधनं तथा। सान्तःपुरस्य गमनं शोकार्तस्य प्रकीर्तितम् ॥ ३१६ ॥
 
 **Translation:** Herein too is recounted the journey of grief-stricken Dhṛtarāṣṭra, accompanied by the women of the royal inner apartments ( *sāntaḥpurasya* ), unto the Kuru battlefield ( *kauravāyodhanam* ).
 
@@ -284,7 +284,7 @@ The Parvasaṅgraha races through the end of the war's darkest night and into it
 **Significance:** Strīparva's ethical force comes from this collision: kṣatriya glory and domestic annihilation in one gaze.
 
 ## 1.2.319 — Kṛṣṇa appeases Gāndhārī [Parvasaṅgrahaparva]
-> _[No Sanskrit block in this layer — Kumbhakonam-only † prose-verse; English rendered from the md/DB.]_
+> पुत्रपौत्रवधार्तायास्तथात्रैव प्रकीर्तिता। गान्धार्याश्चापि कृष्णेन क्रोधोपशमनक्रिया ॥ ३१९ ॥
 
 **Translation:** Herein likewise is recounted Kṛṣṇa’s act of appeasing the wrath ( *krodhopaśamana-kriyā* ) of Gāndhārī, afflicted by the slaughter of her sons and grandsons.
 

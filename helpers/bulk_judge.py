@@ -24,6 +24,7 @@ agent can batch-dispatch them itself.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -38,6 +39,29 @@ sys.path.insert(0, str(ROOT / "helpers"))
 import parva_io  # noqa: E402
 
 STORIES = ROOT / "Parvas"
+
+# Verdict cache (resume marker), mirroring story_check.py's convention:
+# beside the stores in Parvas/database, keyed by (path, mtime, size, sha,
+# JUDGE_VERSION, model). Only new/changed renders are re-judged; --force
+# re-judges everything. The cache survives runs, unlike summary.json.
+JUDGE_VERSION = "1"
+
+
+def _cache_path() -> Path:
+    return parva_io.SHLOKAS_DB.parent / "bulk_judge_cache.json"
+
+
+def _load_cache(p: Path):
+    try:
+        return json.loads(p.read_text())
+    except Exception:
+        return {}
+
+
+def _key(path: Path, text: str, model: str | None):
+    return {"mtime": path.stat().st_mtime_ns, "size": path.stat().st_size,
+            "sha": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+            "ver": JUDGE_VERSION, "model": model or "(harness default)"}
 
 RUBRIC = """You are judging ONE story render of the Mahabharata (Kumbhakonam vulgate).
 Score it against this rubric; be terse and evidence-based.
@@ -169,6 +193,8 @@ def main(argv=None):
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--model")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true",
+                    help="re-judge even files already cached with the same content key")
     ap.add_argument("--outdir", type=Path, default=Path(tempfile.gettempdir()) / "opencode" / "bulk_judge")
     a = ap.parse_args(argv)
 
@@ -178,11 +204,10 @@ def main(argv=None):
     if not files:
         files = sorted((parva_io.PARVAS / parva_io.PARVA_MAP[a.parva][0].replace(" ", "_")).glob("stories/*.md"))
     files = [f if f.is_absolute() else (ROOT / f) for f in files]
-    files = [f for f in files if f.exists()]
+    files = [f for f in files if f.exists() and file_span(f) is not None]  # drop COVERAGE.md etc.
     if not files:
         raise SystemExit("no files to judge")
 
-    print(f"judging {len(files)} file(s) with {a.workers} worker(s)", file=sys.stderr)
     prompts = {f: build_prompt(f) for f in files}
 
     if a.dry_run:
@@ -194,26 +219,50 @@ def main(argv=None):
         return 0
 
     a.outdir.mkdir(parents=True, exist_ok=True)
-    results = {}
 
-    def job(f):
-        out = run_llm(prompts[f], a.model)
-        (a.outdir / (f.stem + ".verdict.txt")).write_text(out, encoding="utf-8")
-        return f, parse_verdict(out)
+    cache = _load_cache(_cache_path())
+    to_judge = []
+    cached_results = {}
+    for f in files:
+        ent = cache.get(f.name)
+        if ent and not a.force and ent.get("key") == _key(f, prompts[f], a.model) \
+                and ent.get("verdict") in ("PASS", "FAIL"):
+            cached_results[f.name] = {"verdict": ent["verdict"], "findings": ent["findings"]}
+            print(f"SKIP (cached) {f.name}")
+        else:
+            to_judge.append(f)
+    print(f"judging {len(to_judge)} file(s) with {a.workers} worker(s), "
+          f"{len(cached_results)} served from cache", file=sys.stderr)
+    if not to_judge:
+        results = cached_results
+    else:
+        results = dict(cached_results)
 
-    with ThreadPoolExecutor(max_workers=a.workers) as ex:
-        futs = {ex.submit(job, f): f for f in files}
-        for fut in as_completed(futs):
-            f = futs[fut]
-            try:
-                _, (verdict, findings) = fut.result()
-                results[f.name] = {"verdict": verdict, "findings": findings}
-                print(f"{verdict:4s} {f.name}")
-                for ln in findings:
-                    print(f"     {ln}")
-            except Exception as e:  # keep the batch alive on one failure
-                results[f.name] = {"verdict": "ERR", "findings": [str(e)[:200]]}
-                print(f"ERR  {f.name}: {e}")
+        def job(f):
+            out = run_llm(prompts[f], a.model)
+            (a.outdir / (f.stem + ".verdict.txt")).write_text(out, encoding="utf-8")
+            return f, parse_verdict(out)
+
+        cache_dirty = False
+        with ThreadPoolExecutor(max_workers=a.workers) as ex:
+            futs = {ex.submit(job, f): f for f in to_judge}
+            for fut in as_completed(futs):
+                f = futs[fut]
+                try:
+                    _, (verdict, findings) = fut.result()
+                    results[f.name] = {"verdict": verdict, "findings": findings}
+                    cache[f.name] = {"key": _key(f, prompts[f], a.model),
+                                     "verdict": verdict, "findings": findings}
+                    cache_dirty = True
+                    print(f"{verdict:4s} {f.name}")
+                    for ln in findings:
+                        print(f"     {ln}")
+                except Exception as e:  # keep the batch alive on one failure
+                    results[f.name] = {"verdict": "ERR", "findings": [str(e)[:200]]}
+                    print(f"ERR  {f.name}: {e}")
+                if cache_dirty:
+                    _cache_path().write_text(json.dumps(cache, indent=1), encoding="utf-8")
+                    cache_dirty = False
 
     summary = a.outdir / "summary.json"
     summary.write_text(json.dumps(results, indent=1), encoding="utf-8")

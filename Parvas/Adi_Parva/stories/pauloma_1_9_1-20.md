@@ -121,7 +121,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 ## 1.9.7 — Truth as leverage [Paulomaparva]
 
-> यथा च जन्मप्रभृति यतात्माऽहं धृतव्रतः। प्रमद्वरा तथाद्यैषा समुत्तिष्ठतु भामिनी
+> यथा च जन्मप्रभृति यतात्माऽहं धृतव्रतः। प्रमद्धरा तथाद्यैषा समुत्तिष्ठतु भामिनी ॥ ७ ॥
 
 **Translation:** "And inasmuch as from my very birth I have been self-controlled and steadfast in my vows, by that truth let this fair lady Pramadvarā rise up today!"
 
@@ -283,7 +283,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 ## 1.9.16 — Ruru consents in advance [Paulomaparva]
 
-> रुरुरुवाच। क उपायः कृतो देवैब्रूहि तत्त्वेन खेचर। करिष्येऽहं तथा श्रुत्वा त्रातुमर्हति मां भवान्
+> क उपायः कृतो देवैबूहि त्त्वेन खेचर। करिष्येऽहं तथा श्रुत्वा त्रातुमर्हति मां भवान् ॥ १६ ॥
 
 **Translation:** Ruru said: "What remedy has been devised by the gods? Tell me truthfully, O sky-farer! Upon hearing it I shall perform it; you ought to rescue me!"
 
@@ -301,7 +301,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 ## 1.9.17 — The offer: half a lifespan [Paulomaparva]
 
-> आयुषोऽर्धं प्रयच्छ त्वं कन्यायै भृगुनन्दन। एवमुत्थास्यति रुरो तव भार्या प्रमद्वरा
+> आयुषोऽर्ध प्रयच्छ त्वं कन्यायै भूगुनन्दन। एवमुत्थास्यति रुरो तव भार्या प्रयद्धरा ॥ १७ ॥
 
 **Translation:** The divine messenger said: "Bestow half of your own lifespan upon the maiden, O delight of the Bhṛgus; thus, O Ruru, shall your wife Pramadvarā rise up!"
 
@@ -337,7 +337,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 ## 1.9.19 — The two petitioners approach Yama [Paulomaparva]
 
-> सौतिरुवाच। ततो गन्धर्वराजश्च देवदूतश्च सत्तमौ। धर्मराजमुपेत्येदं वचनं प्रत्यभाषताम्
+> धर्मराजमुपेत्येदं वचनं प्रत्यभाषताम् ॥ १९ ॥
 
 **Translation:** Sauti said: Thereupon both the Gandharva king [Viśvāvasu] and the divine messenger, those two most excellent beings, approached Dharmarāja [Yama] and spoke these words to him.
 
@@ -355,7 +355,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 ## 1.9.20 — The petition [Paulomaparva]
 
-> धर्मराजायुषोऽर्धेन रुरोर्भार्या प्रमद्वरा। समुत्तिष्ठतु कल्याणी मृतैवं यदि मन्यसे
+> धर्मराजायुषोऽधेन रुरोर्भार्या प्रमद्धरा। समुत्तिष्ठतु कल्याणी मृतैवं यदि मन्यसे ॥ २० ॥
 
 **Translation:** "O Dharmarāja, through half of Ruru's lifespan let his auspicious wife Pramadvarā, though dead, rise up again—if indeed you deem it right!"
 

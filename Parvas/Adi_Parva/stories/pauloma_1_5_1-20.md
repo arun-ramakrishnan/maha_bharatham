@@ -141,7 +141,7 @@
 
 ## 1.5.8 — Bhṛgu from the fire [Paulomaparva]
 
-> वरुणस्य क्रतौ जातः पावकादिति नः श्रुतम्। भूगोः सुदयितः पुत्रश्च्यवनो नाम भार्गवः
+> वरुणस्य क्रतौ जातः पावकादिति नः श्रुतम्। भूगोः सुदयितः पुत्रश्ष्यवनो नाम भार्गवः ॥ ८ ॥
 
 **Translation:** "Was born from the fire at the sacrifice of Varuṇa—thus have we heard. Bhṛgu's deeply beloved son was the Bhārgava named Cyavana."
 
@@ -195,7 +195,7 @@
 
 ## 1.5.11 — The ideal sage's portrait [Paulomaparva]
 
-> तपस्वी च यशस्वी च श्रुतवान्ब्रह्मवित्तमः। धार्मिकः सत्यवादी च नियतो नियताशनः
+> तपस्वी च यशस्वी च श्रुतवान्त्रह्मवित्तमः। धार्मिकः सत्यवादी च नियतो नियताशनः ॥ ११ ॥
 
 **Translation:** "Ascetic and renowned, deeply learned in scripture, foremost among knowers of Brahman, righteous, truth-speaking, self-restrained, and regulated in his diet."
 
@@ -231,7 +231,7 @@
 
 ## 1.5.13 — Pulomā, the wife, and the embryo [Paulomaparva]
 
-> भूगोः सुदयिता भार्या पुलोमेत्यभिविश्रुता। तस्यां समभवद्गर्भो भूगुवीर्यसमुद्भवः
+> भूगोः सुदयिता भार्या पुलोमेत्यभिविश्रुता। तस्यां समभवद्रभो भूगुवीर्यसमुद्भवः ॥ १३ ॥
 
 **Translation:** "Bhṛgu had a dearly beloved wife, renowned by the name of Pulomā. In her was conceived an embryo sprung from Bhṛgu's vital seed."
 
@@ -249,7 +249,7 @@
 
 ## 1.5.14 — The embryo takes form [Paulomaparva]
 
-> तस्मिन्गर्भेऽथ संभूते पुलोमायां भूगृद्धह। समये समशीलिन्यां धर्मपत्यां यशस्विनः
+> तस्मिन्गभेऽथ संभूते पुलोमायां भूगृद्धह। समये समशीलिन्यां धर्मपत्यां यशस्विनः ॥ १४ ॥
 
 **Translation:** "When that embryo had taken form within Pulomā, O upholder of Bhṛgu's line, in due time within that righteous wife of even temperament belonging to the illustrious sage—"
 
@@ -267,7 +267,7 @@
 
 ## 1.5.15 — Bhṛgu departs; Puloman arrives [Paulomaparva]
 
-> अभिषेकाय निष्क्रान्ते भूगौ धर्मभृतां वरे। आश्रमं तस्य रक्षोऽथ पुलोमाऽभ्याजगाम ह
+> अभिषेकाय निष्क्रान्ते भूगौ धर्मभूृतां वरे। आश्रमं तस्य रक्षोऽथ पुलोमाऽभ्याजगाम ह ॥ १५ ॥
 
 **Translation:** "Once, when Bhṛgu, foremost of the upholders of dharma, had gone forth for his ritual ablution, a Rākṣasa named Puloman arrived at his hermitage."
 
@@ -285,7 +285,7 @@
 
 ## 1.5.16 — Desire seizes the Rākṣasa [Paulomaparva]
 
-> तं प्रविश्याश्रमं दष्ट्वा भूगोर्भार्यामनिन्दिताम्। हृच्छयेन समाविष्टो विचेताः समपद्यत
+> तं प्रविश्याश्रमं दष्ट्ा भूगोर्भार्यामनिन्दिताम्। हच्छयेन समाविष्टो विचेताः समपद्यत ॥ १६ ॥
 
 **Translation:** "Entering that hermitage and beholding Bhṛgu's blameless wife, he was possessed by heart-born desire and became bereft of reason."
 
@@ -321,7 +321,7 @@
 
 ## 1.5.18 — The Rākṣasa rejoices [Paulomaparva]
 
-> तां तु रक्षस्तदा ब्रह्मन्हृच्छयेनाभिपीडितम्। दृष्ट्वा हृष्टमभूद्राजञ्जिहीर्षुस्तामनिन्दिताम्
+> तां तु रक्षस्तदा ब्रह्मन्हृच्छयेनाभिपीडितम्। दृष्ट्या हृष्टमभूद्राजञ्चिहीर्षुस्तामनिन्दिताम् ॥ १८ ॥
 
 **Translation:** "But that Rākṣasa, O Brāhmaṇa, tormented by heart-born passion, rejoiced upon seeing her, O king [of sages], eager to carry off that blameless lady."
 
@@ -339,7 +339,7 @@
 
 ## 1.5.19 — The old claim [Paulomaparva]
 
-> जातमित्यब्रवीत्कार्यं जिहीर्षुरमुदितः शुभाम्। सा हि पूर्वं वृता तेन पुलोम्ना तु शुचिस्मिता
+> जातमित्यब्रवीत्कार्य जिहीर्षुरमुदितः शुभाम्। सा हि पूर्वं वृता तेन पुलोम्ना तु शुचिस्मिता ॥ १९ ॥
 
 **Translation:** "'My purpose is accomplished!' he exclaimed, elated and eager to abduct that fair lady—for of old, that sweetly smiling maiden had been chosen by that very Puloman."
 

@@ -67,7 +67,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 ## 1.11.4 — The curse [Paulomaparva]
 
-> यथावीर्यस्त्वया सर्पः कृतोऽयं मद्धिभीषया। तथावीर्यो भुजंगस्त्वं मम शापाद्भविष्यसि
+> यथावीर्यस्त्वया सर्पः कृतोऽयं मद्धिभीषया। तथावी्यो भुजंगस्त्वं मम शापाद्भविष्यसि ॥ ४ ॥
 
 **Translation:** "'Of whatever strength this serpent fashioned by you to frighten me is, of that very strength a serpent you shall become through my curse!'"
 
@@ -85,7 +85,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 ## 1.11.5 — Knowing the power of austerity [Paulomaparva]
 
-> तस्याहं तपसो वीर्यं जानन्नासं तपोधन। भृशमुद्भिग्रहदयस्तमवोचमहं तदा
+> तस्याहं तपसो वीर्यं जानन्नासं तपोधन। भृशमुद्धिग्रहदयस्तमवोचमहं तदा ॥ ५ ॥
 
 **Translation:** "Knowing as I did the potency of his austerity, O ascetic, with a deeply agitated heart I then spoke unto him—"
 
@@ -103,7 +103,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 ## 1.11.6 — The plea of jest [Paulomaparva]
 
-> प्रणतः संभ्रमादचैव प्राञ्जलिः पुरतः स्थितः। सखेति हसतेदं ते नर्मार्थं वै कृतं मया
+> प्रणतः संभ्रमादचैव प्राञ्जलिः पुरतः स्थितः। सखेति हसतेदं ते नर्मार्थ वै कृतं मया ॥ ६ ॥
 
 **Translation:** "Bowed down in trembling agitation, standing before him with joined palms, [I pleaded:] 'As a friend, laughing, this was done by me only for jest!'"
 
@@ -121,7 +121,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 ## 1.11.7 — Ask forgiveness, withdraw the curse [Paulomaparva]
 
-> क्षन्तुमर्हसि मे ब्रह्मऽशापोऽयं विनिवर्त्यताम्। सोऽथ मामब्रवद्दृष्ट्वा भृशमुद्भिग्रचेतसम्
+> क्षन्तुमर्हसि मे ब्रह्मऽ्शापोऽयं विनिवर्त्यताम्। सोऽथ मामब्रवद्दृष्ठा भृशमुद्धिग्रचेतसम् ॥ ७ ॥
 
 **Translation:** "'You ought to forgive me, O Brāhmaṇa; let this curse be withdrawn!' Then he, beholding me deeply distressed in mind, spoke unto me—"
 
@@ -175,7 +175,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 ## 1.11.10 — The prophecy of Ruru [Paulomaparva]
 
-> उत्पत्स्यति रुरुर्नाम प्रमतेरात्मजः शुचिः। तं दृष्ट्वा शापमोक्षस्ते भविता नचिरादिव। एवमुक्तस्तु तेनाहमुरगत्वमवाप्तवान्
+> उत्पत्स्यति रुरुर्नाम प्रमतेरात्मजः शुचिः। तं दृष्ट्या शापमोक्षस्ते भविता नचिरादिव। एवमुक्तस्तु तेनाहमुरगत्वमवाप्तवान् ॥ १० ॥
 
 **Translation:** "'There shall be born a pure son of Pramati named Ruru; upon beholding him, release from the curse shall swiftly come to you.' Thus addressed by him, I attained the state of a serpent."
 
@@ -211,7 +211,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 ## 1.11.12 — The sage reappears [Paulomaparva]
 
-> सौतिरुवाच। स डौण्डुभं परित्यज्य रूपं विप्रर्षभस्तदा। स्वरूपं भास्वरं भूयः प्रतिपेदे महायशाः
+> स डौण्डुभं परित्यज्य रूपं विप्र्षभस्तदा। स्वरूपं भास्वरं भूयः प्रतिपेदे महायशाः ॥ १२ ॥
 
 **Translation:** Sauti said: Casting off that ḍuṇḍubha form, that bull among Brāhmaṇas of great renown thereupon regained his own resplendent form.
 
@@ -247,7 +247,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 ## 1.11.14 — A Brāhmaṇa is ever gentle [Paulomaparva]
 
-> तस्मात्प्राणभृतः सर्वान्न हिंस्याद्भ्राह्मणः क्वचित्। ब्राह्मणः सौम्य एवेह भवतीति परा श्रुतिः
+> तस्मात्प्राणभृतः सर्वान्न हिंस्याद्भाह्मणः क्वचित्। ब्राह्मणः सौम्य एवेह भवतीति परा श्रुतिः ॥ १४ ॥
 
 **Translation:** "Therefore a Brāhmaṇa should never harm any living creature whatsoever; 'a Brāhmaṇa is ever gentle in this world'—such is the supreme Vedic revelation."
 
@@ -283,7 +283,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 ## 1.11.16 — The Kṣatriya's dharma is not yours [Paulomaparva]
 
-> ब्राह्मणस्य परो धर्मो वेदानां धारणापि च। क्षत्रियस्य हि यो धर्मः स नेहेष्येत वै तव
+> ब्राह्मणस्य परो धर्मों वेदानां धारणापि च। क्षत्रियस्य हि यो धर्मः स नेहेष्येत वै तव ॥ १६ ॥
 
 **Translation:** "The supreme dharma of a Brāhmaṇa is likewise the upholding of the Vedas; indeed, what is the dharma of a Kṣatriya is not approved for you in this world."
 

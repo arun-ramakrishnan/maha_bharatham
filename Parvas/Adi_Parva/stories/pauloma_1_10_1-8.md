@@ -49,7 +49,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 ## 1.10.3 — Not all serpents are the same [Paulomaparva]
 
-> अन्ये ते भुजगा ब्रह्मन्नन्ये दशन्तीह मानवान्। डुण्डुभानहिगन्धेन न त्वं हिंसितुमर्हसि
+> अन्ये ते भुजगा ब्रह्मान्ये दशन्तीह मानवान्। डुण्डुभानहिगन्धेन न त्वं हिंसितुम्हसि ॥ ३ ॥
 
 **Translation:** The ḍuṇḍubha said: "Different are those serpents, O Brāhmaṇa, that bite human beings in this world! Merely on account of a serpent-resemblance, you ought not to harm ḍuṇḍubhas."
 
@@ -103,7 +103,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 ## 1.10.6 — Who are you? [Paulomaparva]
 
-> उवाच चैनं भगवान्रुरुः संशमयन्निव। केन त्वं भुजग ब्रूहि कोऽसीमां विक्रियां गतः
+> उवाच चैनं भगवाच्रुरुः संशमयन्निव। केन त्वं भुजग ब्रूहि कोऽसीमां विक्रियां गतः ॥ ६ ॥
 
 **Translation:** And the venerable Ruru spoke unto him as though reassuring him: "Tell me, O serpent—who are you, and by whom have you been brought to this transformation?"
 
@@ -139,7 +139,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 ## 1.10.8 — Why, and for how long? [Paulomaparva]
 
-> किमर्थं शप्तवान्कुद्धो द्विजस्त्वां भुजगोत्तम। कियantaṃ चैव कालं ते वपुरेतद्भविष्यति
+> किमर्थं शप्तवान्कुद्धो द्विजस्त्वां भुजगोत्तम। कियन्तं चैव कालं ते वपुरेतद्धविष्यसि ॥ ८ ॥
 
 **Translation:** Ruru said: "For what reason, O foremost of serpents, did that enraged twice-born one curse you? And for how long a time shall this body of yours endure?"
 

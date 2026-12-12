@@ -110,7 +110,7 @@
 
 ## 1.1.206 — Bhīṣma's carnage [Anukramaṇikāparva]
 
-> यदाऽश्रौषं भीष्ममित्रकर्शनं निन्नन्तमाजावयुतं रथानाम्। नैषां कशचिद्वध्यते ख्यातरूप- स्तदा नाशंसे विजयाय संजय ॥ २०६ ॥
+> यदाऽश्रौषं भीष्ममित्रकर्शनं निन्नन्तमाजावयुतं रथानाम्। नैषां कशचिद्वध्यते ख्यातरूपस्तदा नाशंसे विजयाय संजय ॥ २०६ ॥
 
 **Translation:** "When I heard that Bhīṣma, the tormentor of foes, slaying ten thousand chariot-warriors in battle, none of the renowned among them could be slain [by him]—then I did not hope for victory, Sañjaya."
 
@@ -128,7 +128,7 @@
 
 ## 1.1.207 — The self-disclosure [Anukramaṇikāparva]
 
-> यदाऽश्रौषं चापगेयेन सङ्को स्वयं मृत्युं विहितं धार्मिकेण। तद्याकार्षुः पाण्डवेयाः प्रहृष्टा- स्तदा नाशंसे विजयाय संजय ॥ २०७ ॥
+> यदाऽश्रौषं चापगेयेन सङ्को स्वयं मृत्युं विहितं धार्मिकेण। तद्याकार्षुः पाण्डवेयाः प्रहृष्टास्तदा नाशंसे विजयाय संजय ॥ २०७ ॥
 
 **Translation:** "When I heard that by the son of the river [Bhīṣma], the righteous one, death was himself ordained in battle, and the Pāṇḍaveyas rejoiced—then I did not hope for victory, Sañjaya."
 
@@ -163,7 +163,7 @@
 ---
 ## 1.1.209 — The bed of arrows [Anukramaṇikāparva]
 
-> यदाऽश्रौषं शरतल्पे शयानं वृद्धं वीरं सादितं चित्रपुङ्गैः। भीष्मं कृत्वा सोमकानल्पशेषां- स्तदा नाशांसे विजयाय संजय ॥ २०९ ॥
+> यदाऽश्रौषं शरतल्पे शयानं वृद्धं वीरं सादितं चित्रपुङ्गैः। भीष्मं कृत्वा सोमकानल्पशेषांस्तदा नाशांसे विजयाय संजय ॥ २०९ ॥
 
 **Translation:** "When I heard that the aged hero Bhīṣma, lying on a bed of arrows, made the Somakas few in remnant, pierced by well-shafted arrows—then I did not hope for victory, Sañjaya."
 
@@ -217,7 +217,7 @@
 
 ## 1.1.212 — Droṇa's display [Anukramaṇikāparva]
 
-> यदा द्रोणो विविधानखमार्गा- न्निदर्शयन्समरे चित्रयोधी। न पाण्डवाञ्श्रेष्ठतरान्निहन्ति तदा नाशांसे विजयाय संजय ॥ २१२ ॥
+> यदा द्रोणो विविधानखमार्गान्निदर्शयन्समरे चित्रयोधी। न पाण्डवाञ्श्रेष्ठतरान्निहन्ति तदा नाशांसे विजयाय संजय ॥ २१२ ॥
 
 **Translation:** "When Droṇa, the variegated warrior, displaying various missile-paths in battle, does not slay the superior Pāṇḍavas—then I did not hope for victory, Sañjaya."
 
@@ -234,7 +234,7 @@
 ---
 ## 1.1.213 — The Saṃśaptakas [Anukramaṇikāparva]
 
-> यदाऽश्रौषं चास्मदीयान्महारथा- न्व्यवस्थितानर्जुनस्यान्तकाय। संशप्तकान्निहतानर्जुनेन तदा नाशांसे विजयाय संजय ॥ २१३ ॥
+> यदाऽश्रौषं चास्मदीयान्महारथान्व्यवस्थितानर्जुनस्यान्तकाय। संशप्तकान्निहतानर्जुनेन तदा नाशांसे विजयाय संजय ॥ २१३ ॥
 
 **Translation:** "When I heard that our own great chariot-warriors, the Saṃśaptakas arrayed for Arjuna's destruction, were slain by Arjuna—then I did not hope for victory, Sañjaya."
 
@@ -252,7 +252,7 @@
 
 ## 1.1.214 — Abhimanyu's breach [Anukramaṇikāparva]
 
-> यदाऽश्रौषं व्यूहमभेद्यमन्यै- भारद्वाजेनात्तशख्रेण गुप्तम्। भित्तवा सौभद्रं वीरमेकं प्रविष्टं तदा नाशंसे विजयाय संजय ॥ २१४ ॥
+> यदाऽश्रौषं व्यूहमभेद्यमन्यैभारद्वाजेनात्तशस्त्रेण गुप्तम्। भित्तवा सौभद्रं वीरमेकं प्रविष्टं तदा नाशंसे विजयाय संजय ॥ २१४ ॥
 
 **Translation:** "When I heard that the lone hero Saubhadra [Abhimanyu], having breached the array impenetrable to others, guarded by weapon-wielding Bhāradvāja, entered—then I did not hope for victory, Sañjaya."
 
@@ -270,7 +270,7 @@
 
 ## 1.1.215 — The boy's death [Anukramaṇikāparva]
 
-> यदाऽभिमन्युं परिवार्य बालं सर्वे हत्त्वा हृष्टरूपा बभूवुः। महारथाः पार्थमशक्नुवन्त- स्तदा नाशांसे विजयाय संजय ॥ २१५ ॥
+> यदाऽभिमन्युं परिवार्य बालं सर्वे हत्त्वा हृष्टरूपा बभूवुः। महारथाः पार्थमशक्नुवन्तस्तदा नाशांसे विजयाय संजय ॥ २१५ ॥
 
 **Translation:** "When all our great chariot-warriors, unable to withstand Pārtha, surrounded the boy Abhimanyu, slew him, and became exultant—then I did not hope for victory, Sañjaya."
 

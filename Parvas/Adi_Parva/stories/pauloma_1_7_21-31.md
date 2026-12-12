@@ -13,7 +13,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 ## 1.7.21 — The Maker speaks gently [Paulomaparva]
 
-> उवाच वचनं श्लक्ष्णं भूतभावनमव्ययम्। लोकानामिह सर्वेषां त्वं कर्ता चान्त एव च
+> उवाच वचनं श्क्ष्णं भूतभावनमव्ययम्। लोकानामिह सर्वेषां त्वं कर्ता चान्त एव च ॥ २१ ॥
 
 **Translation:** "And spoke gentle words unto him, the creator of beings, the imperishable one: 'Of all these worlds here, you are both the maker and the destroyer.'"
 
@@ -31,7 +31,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 ## 1.7.22 — Upholder of the three worlds [Paulomaparva]
 
-> त्वं धारयसि लोकांस्त्रीन्क्रियाणां च प्रवर्तकः। स तथा कुरु लोकेश नोच्छिद्येरन्यथा क्रियाः
+> त्वं धारयसि लोकांस्रीन्क्रियाणां च प्रवर्तकः। स तथा कुरु लोकेश नोच्छिद्येरन्यथा क्रियाः ॥ २२ ॥
 
 **Translation:** "'You uphold the three worlds and are the initiator of all sacred rites; therefore act in such a manner, O Lord of the worlds, that sacred rites may not be cut off.'"
 
@@ -85,7 +85,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 ## 1.7.25 — The flesh-eating form; the sun's rays [Paulomaparva]
 
-> क्रव्यादा च तनुर्या ते सा सर्वं भक्षयिष्यति। यथा सूर्यांशुभिः स्पृष्टं सर्वं शुचि विभाव्यते
+> क्रव्यादा च तनुर्या ते सा सर्वं भक्षयिष्यति। यथा सूर्याशुभिः स्पृष्टं सर्वं शुचि विभाव्यते ॥ २५ ॥
 
 **Translation:** "'And that flesh-eating form of yours — she shall consume all things. Just as everything touched by the rays of the sun is deemed pure —'"
 
@@ -103,7 +103,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 ## 1.7.26 — What your flames burn is pure [Paulomaparva]
 
-> तथा त्वदर्चिर्निर्दग्धं सर्वं शुचि भविष्यति। त्वमग्ने परमं तेजः स्वप्रभावाद्धि निर्गतम्
+> तथा त्वदर्चिरनिर्दग्धं सर्वं शुचि भविष्यति। त्वमग्ने परमं तेजः स्वप्रभावाद्धिनिर्गतम् ॥ २६ ॥
 
 **Translation:** "'Even so, whatever is thoroughly consumed by your flames shall become utterly pure! You, O Agni, are supreme radiance; [that curse] issued forth indeed from your own power.'"
 
@@ -121,7 +121,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 ## 1.7.27 — Make the sage's curse true [Paulomaparva]
 
-> स्वतेजसैव तं शापं कुरु सत्यमृषर्विभो। देवानां चात्मनो भागं गृहाण त्वं मुखे हुतम्
+> स्वतेजसैव तं शापं कुरु सत्यमूषर्विभो। देवानां चात्मनो भागं गृहाण त्वं मुखे हुतम् ॥ २७ ॥
 
 **Translation:** "'By your own splendor, O All-Pervading One, make true that curse of the sage, and receive in your mouth the sacrificial share offered to the gods and to yourself!'"
 
@@ -139,7 +139,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 ## 1.7.28 — "So be it" [Paulomaparva]
 
-> एवमस्त्विति तं वह्निः प्रत्युवाच पितामहम्। जगाम शासनं कर्तुं देवस्य परमेष्ठिनः
+> एवमस्त्विति तं वह्धिः प्रत्युवाच पितामहम्। जगाम शासनं कर्तु देवस्य परमेष्ठिनः ॥ २८ ॥
 
 **Translation:** "Sauti said: 'So be it!' — thus did the Fire-god reply to the Grandsire, and went forth to carry out the command of the supreme Lord."
 
@@ -193,7 +193,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 ## 1.7.31 — The ancient history named [Paulomaparva]
 
-> एवं स भगवाञ्छापं लेभेऽग्नि्द्भृगुतः पुरा। एवमेष पुरावृत्त इतिहासोऽग्निशापजः। पुलोम्रश्च विनाशोऽयं च्यवनस्य च संभवः
+> एवं स भगवाञ्छापं लेभेऽग्नि्भूगुतः पुरा। एवमेष पुरा वृत्त इतिहासोऽग्निशापजः। पुलोम्रश्च विनाशोऽयं च्यवनस्य च संभवः ॥ ३१ ॥
 
 **Translation:** "Thus did the Blessed Lord Agni receive that curse from Bhṛgu of old. Thus took place this ancient history born of Agni's curse — along with the destruction of Puloman and the birth of Cyavana."
 

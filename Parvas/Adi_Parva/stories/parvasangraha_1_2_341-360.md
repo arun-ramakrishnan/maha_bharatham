@@ -89,7 +89,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** The Āśramavāsa is the epic's book of withdrawal: power is set down before death, not after it.
 
 ## 1.2.346 — Vidura goes, Kuntī follows [Parvasaṅgrahaparva]
-> धृतराष्ट्र आश्रमपदं विदुरश्च जगाम ह। यं दृष्ट्वा प्रस्थितं साध्वी पृथाप्यनुययौ तदा
+> धृतराष्ट्रोश्रमपदं विदुरश्च जगाम ह। यं दृष्टा प्रस्थितं साध्वी पृथाप्यनुययौ तदा ॥ ३४६ ॥
 
 **Translation:** Dhṛtarāṣṭra, and Vidura as well, departed unto the hermitage ( *āśrama-padam* ); seeing whom set forth, the virtuous Pṛthā [Kuntī] also followed behind then.
 
@@ -104,7 +104,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** Kuntī's choice converts the hermitage into a place of atonement rather than retreat.
 
 ## 1.2.347 — Kuntī's service [Parvasaṅgrahaparva]
-> पुत्राज्यं परित्यज्य गुरुशुश्रूषणे रता। यत्र राजा हतान्युत्रान्पौत्रानन्यांश्च पार्थिवान्
+> पुत्राज्यं परित्यज्य गुरुशुश्रषणे रता। यत्र राजा हतान्युत्रान्पौत्रानन्यांश्च पार्थिवान् ॥ ३४७ ॥
 
 **Translation:** Abandoning her sons' kingdom, devoted unto serving her elders ( *guru-śuśrūṣaṇe ratā* ). Wherein the king [Dhṛtarāṣṭra] beheld his slain sons, grandsons, and other monarchs—
 
@@ -119,7 +119,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** Kuntī's elder-service is her answer to the guilt of the Karṇa secret.
 
 ## 1.2.348 — Vyāsa's vision of the dead [Parvasaṅgrahaparva]
-> लोकान्तरगतान्वीरानपश्यत्पुनरागतान्। ऋषेः प्रसादात्कृष्णस्य दृष्ट्वा चर्यमनुत्तमम्
+> लोकान्तरगतान्वीरानपश्यत्पुनरागतान्। ऋषेः प्रसादात्कृष्णस्य दष्टाश्चर्यमनुत्तमम् ॥ ३४८ ॥
 
 **Translation:** Heroes who had passed to the other world ( *lokāntara-gatān* ), returned once more, by the grace of the sage Kṛṣṇa [Dvaipāyana Vyāsa]; having beheld that peerless marvel,
 
@@ -149,7 +149,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** Vidura's death is traditionally his absorption into Yudhiṣṭhira/Dharma; here the catalogue says only *sugati*, keeping it restrained.
 
 ## 1.2.350 — Sañjaya and Nārada [Parvasaṅgrahaparva]
-> संजयश्च सहामात्यो विद्वान्गावल्गणिर्वशी। ददर्श नारदं यत्र धर्मराजो युधिष्ठिरः
+> संजयश्च सहामात्यो विद्धान्गावल्गणिर्वशी। ददर्श नारदं यत्र धर्मराजो युधिष्ठिरः ॥ ३५० ॥
 
 **Translation:** And so too did the learned, self-controlled Sañjaya, son of Gavalgaṇa, together with the minister[s] [attain that blessed goal]; and wherein King Yudhiṣṭhira, son of Dharma, beheld Nārada.
 
@@ -164,7 +164,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** Nārada's arrival is the transition device from Āśramavāsa to Mausala.
 
 ## 1.2.351 — News of the Vṛṣṇi slaughter [Parvasaṅgrahaparva]
-> नारदाच्चैव शुश्राव वृष्णीनां कदनं महत्। एतदाश्रमवासाख्यं पर्वोक्तं महदद्भुतम्
+> नारदाचैव शुश्राव वृष्णीनां कदनं महत्। एतदाश्रमवासाख्यं पर्वोक्तं महदद्भुतम् ॥ ३५१ ॥
 
 **Translation:** And from Nārada too [Yudhiṣṭhira] heard of the great slaughter of the Vṛṣṇis ( *vṛṣṇīnāṃ kadanaṃ mahat* ). Thus has been recounted the great and wondrous Parva named *Āśramavāsa*.
 
@@ -179,7 +179,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** The Yādava destruction is the epic's proof that the war's logic did not stay on Kurukshetra.
 
 ## 1.2.352 — The Āśramavāsa count [Parvasaṅgrahaparva]
-> द्विचत्वारिंशदध्यायाः पर्वैतदभिसङ्ख्यया। सहस्रमेकं श्लोकानां पञ्चश्लोकशतानि च
+> द्विचत्वारिंशदध्यायाः पर्वैतदभिसङ्कया। सहस्रमेकं श्लोकानां पञ्चश्लोकशतानि च ॥ ३५२ ॥
 
 **Translation:** Forty-two Adhyāyas ( *dvicatvāriṃśad adhyāyāḥ* ) constitute this Parva by reckoning, along with one thousand ślokas and five hundred ślokas—
 
@@ -194,7 +194,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** 1,500 plus the next verse's six gives 1,506; BORI's count differs.
 
 ## 1.2.353 — The Mausala announced (drift note) [Parvasaṅgrahaparva]
-> । पुत्रशोकाभिसंतप्तः प्रज्ञाचक्षुर्नराधिपः। । कृष्णोपनीतां यत्रासावायसीं प्रतिमां दृढां
+> षडेव च तथा श्लोकाः संख्यातास्तत्वदर्शिना। अतः परं निबोधेदं मौसलं पर्व दारुणम् ॥ ३५३ ॥
 
 **Translation:** —and six ślokas more ( *ṣaḍ eva ca tathā ślokāḥ* ), reckoned by the seer of truth ( *tattva-darśinā* ). Next, hear of this dreadful *Mausalaparva* ( *mausalaṃ parva dāruṇam* )—
 
@@ -209,7 +209,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** **Drift note:** the Sanskrit block in the store for this verse belongs to the iron-statue passage (Dhṛtarāṣṭra, *prajñā-cakṣuḥ*, the *āyasī pratimā*), while the English column carries the count-and-transition text. The two were misaligned in the marker-split; the shloka is reproduced as stored, the translation follows the English column.
 
 ## 1.2.354 — The iron image (drift note) [Parvasaṅgrahaparva]
-> । भीमसेनद्रोहबुद्धिर्धृतराष्ट्रो बभञ्ज ह। | तथा शोकाभितप्तस्य धृतराष्ट्रस्य धीमतः
+> यत्र ते पुरुषव्याघ्राः शस्त्रस्पर्शहता युधि। ब्रह्मदण्डविनिष्पिष्टाः समीपे लवणाम्भसः ॥ ३५४ ॥
 
 **Translation:** —wherein those tigers among men ( *puruṣa-vyāghrāḥ* ), slain in combat by the touch of weapons, were crushed by the Brāhmaṇa's curse-staff ( *brahma-daṇḍa-viniṣpiṣṭāḥ* ) beside the salt ocean ( *samīpe lavaṇāmbhasaḥ* ).
 
@@ -224,7 +224,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** **Drift note:** English and Sanskrit are misaligned here (see Recension note). Both readings are recorded rather than one being invented to fit the other.
 
 ## 1.2.355 — The drinking-hall slaughter [Parvasaṅgrahaparva]
-> । श्लोकानां कथितान्यत्र शतान्यष्टौ प्रसंख्यया। श्लोकाश्च सप्ततिः प्रोक्ता मुनिना ब्रह्मवादिना
+> आपाने पानकलिता दैवेनाभिप्रचोदिताः। एरकारूपिभिर्वज्रैर्निजघ्नुरितरेतरम् ॥ ३५५ ॥
 
 **Translation:** In their drinking-hall ( *āpāne* ), overcome by liquor ( *pāna-kalitāḥ* ) and impelled by fate ( *daivenābhipracoditāḥ* ), they slew one another with thunderbolts in the guise of *eraka* reeds ( *erakā-rūpibhir vajrair nijaghnur itaretaram* ).
 
@@ -254,7 +254,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** Kṛṣṇa's death is written as consent to Time, not as tragedy of weakness.
 
 ## 1.2.357 — Arjuna in the empty city [Parvasaṅgrahaparva]
-> यत्रार्जुनो द्वारवतीमेत्य वृष्णिविनाकृताम्। दृष्ट्वा विषादमगमत्परां चार्ति नरर्षभः
+> यत्र्जुनो द्वारवतीमेत्य वृष्णिविनाकृताम्। दष्ट्या विषादमगमत्परां चार्ति नर्षभः ॥ ३५७ ॥
 
 **Translation:** Wherein Arjuna, that bull among men ( *nararṣabhaḥ* ), coming to Dvāravatī bereft of the Vṛṣṇis ( *vṛṣṇi-vinākṛtām* ) and beholding it, sank into despondency ( *viṣādam agamat* ) and supreme anguish ( *parāṃ cārtim* ).
 
@@ -284,7 +284,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 **Significance:** Arjuna is the last surviving ritual agent of the Yādava world; the epic hands him the duty of closure.
 
 ## 1.2.359 — Rites for Rāma and the Vṛṣṇis [Parvasaṅgrahaparva]
-> पुत्रपौत्रवधार्तायास्तथात्रैव प्रकीर्तिता। गान्धार्याश्चापि कृष्णेन क्रोधोपशमनक्रिया
+> शरीरं वासुदेवस्य रामस्य च महात्मनः। संस्कारं लम्भयामास वृष्णीनां च प्रधानतः ॥ ३५९ ॥
 
 **Translation:** He caused the bodies of Vāsudeva and of the high-souled Rāma, as well as those of the foremost Vṛṣṇis, to receive the sacred funeral rites ( *saṃskāraṃ lambhayām āsa* ).
 

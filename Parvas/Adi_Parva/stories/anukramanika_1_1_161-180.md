@@ -39,7 +39,7 @@
 
 ## 1.1.162 — Brushing aside the counselors [Anukramaṇikāparva]
 
-> निरस्य विदुरं भीष्मं द्रोणं शारद्धतं कृपम्। विग्रहे तुमुले तस्मिन्दहन्क्षत्रं परस्परम् ॥ १६२ ॥
+> निरस्य विदुरं भीष्मं द्रोणं शारद्वतं कृपम्। विग्रहे तुमुले तस्मिन्दहन्क्षत्रं परस्परम् ॥ १६२ ॥
 
 **Translation:** "Brushing aside Vidura, Bhīṣma, Droṇa, Śāradvata [Kṛpa], in that tumultuous conflict he burnt the warrior class, each against the other."
 
@@ -270,7 +270,7 @@
 
 ## 1.1.175 — The lac-house [Anukramaṇikāparva]
 
-> यदाऽश्रौषं जातुषाद्धेस्मनस्ता- न्मुक्तान्पार्थान्पञ्च कुन्त्या समेतान्। युक्तं चैषां विदुरं स्वार्थसिन्द्धय तदा नाशंसे विजयाय संजय ॥ १७५ ॥
+> यदाऽश्रौषं जातुषाद्धेस्मनस्तान्मुक्तान्पार्थान्पञ्च कुन्त्या समेतान्। युक्तं चैषां विदुरं स्वार्थसिन्द्धय तदा नाशंसे विजयाय संजय ॥ १७५ ॥
 
 **Translation:** "When I heard that the five Pārthas, together with Kuntī, were freed from the lac-house, and that Vidura was connected to them for the achievement of their purpose — then I did not hope for victory, Sañjaya."
 
@@ -288,7 +288,7 @@
 
 ## 1.1.176 — Draupadī won [Anukramaṇikāparva]
 
-> यदाऽश्रीषं द्रौपदीं रङ्गमध्ये लक्ष्यं भित्त्वा निर्जितामर्जुनेन। शूरान्पञ्चालान्पाण्डवेयांश्च युक्तां- स्तदा नाशंसे विजयाय संजय ॥ १७६ ॥
+> यदाऽश्रीषं द्रौपदीं रङ्गमध्ये लक्ष्यं भित्त्वा निर्जितामर्जुनेन। शूरान्पञ्चालान्पाण्डवेयांश्च युक्तांस्तदा नाशंसे विजयाय संजय ॥ १७६ ॥
 
 **Translation:** "When I heard that Draupadī, in the middle of the arena, was won by Arjuna after piercing the target, and that the brave Pāñcālas and the Pāṇḍaveyas were united — then I did not hope for victory, Sañjaya."
 
@@ -323,7 +323,7 @@
 
 ## 1.1.178 — The conquests and Rājasūya [Anukramaṇikāparva]
 
-> यदाऽश्रौषं दिग्जये पाण्डुपुत्रै- ्वशीकृतान्भूमिपालान्प्रसह्य। महाक्रतुं राजसूयं कृतं च तदा नाशंसे विजयाय संजय ॥ १७८ ॥
+> यदाऽश्रौषं दिग्जये पाण्डुपुत्रै्वशीकृतान्भूमिपालान्प्रसह्य। महाक्रतुं राजसूयं कृतं च तदा नाशंसे विजयाय संजय ॥ १७८ ॥
 
 **Translation:** "When I heard that during their conquest of the directions, the Pāṇḍu sons subdued the earth-protectors by force, and the great rite, the Rājasūya, was performed — then I did not hope for victory, Sañjaya."
 
@@ -341,7 +341,7 @@
 
 ## 1.1.179 — Draupadī dragged [Anukramaṇikāparva]
 
-> यदाऽश्रीषं द्रौपदीमश्रुकण्ठीं सभां नीतां दुःखितामेकवस्राम्। रजस्वलां नाथवतीमनाथव- त्तदा नाशांसे विजयाय संजय ॥ १७९ ॥
+> यदाऽश्रीषं द्रौपदीमश्रुकण्ठीं सभां नीतां दुःखितामेकवस्राम्। रजस्वलां नाथवतीमनाथवत्तदा नाशांसे विजयाय संजय ॥ १७९ ॥
 
 **Translation:** "When I heard that Draupadī, throat choked with tears, grieving, in a single garment, menstruous, having a lord yet as if lordless, was led into the assembly — then I did not hope for victory, Sañjaya."
 

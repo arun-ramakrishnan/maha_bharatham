@@ -85,7 +85,7 @@ Pramadvarā lies lifeless — and the epic does something almost unbearable: it 
 
 ## 1.8.25 — The sages assemble (II) [Paulomaparva]
 
-> उद्दालकः कठश्चैव श्वेतश्चैव महायशाः। भरद्वाजः कौणकृत्स्य आर्ष्टिषेणोऽथ गौतमः
+> उद्दालकः कठश्चैव श्रेतश्चैव महायशाः। भरद्धाजः कौणकुत्स आर्टिटषेणोऽध गौतमः ॥ २५ ॥
 
 **Translation:** Uddālaka and Kaṭha, and the greatly renowned Śveta, Bharadvāja, Kauṇakṛtsya, Ārṣṭiṣeṇa, and Gautama.
 
@@ -103,7 +103,7 @@ Pramadvarā lies lifeless — and the epic does something almost unbearable: it 
 
 ## 1.8.26 — Father and son present [Paulomaparva]
 
-> प्रमतिः सह पुत्रेण तथान्ये वनवासिनः। तां ते कन्यां व्यसं दृष्ट्वा भुजंगस्य विषार्दिताम्
+> प्रमतिः सह पुत्रेण तथान्ये वनवासिनः। तां ते कन्यां व्यसं दषट्टा भुजंगस्य विषार्दिताम् ॥ २६ ॥
 
 **Translation:** Pramati together with his son [Ruru], and other forest-dwelling sages. Beholding that maiden lifeless, stricken by the serpent's venom—
 
@@ -121,7 +121,7 @@ Pramadvarā lies lifeless — and the epic does something almost unbearable: it 
 
 ## 1.8.27 — Ruru goes out alone [Paulomaparva]
 
-> रुरुदुः कृपयाऽविष्टा रुरुस्त्वार्तो बहिर्ययौ। ते च सर्वे द्विजश्रेष्ठास्तत्रैवोपाविशंस्तदा
+> रुरुदुः कृपयाऽविष्टा रुरुस्त्वातों बहिर्ययौ। ते च सर्वे द्विजश्रेष्ठास्तत्रैवोपाविशंस्तदा ॥ २७ ॥
 
 **Translation:** Overwhelmed with pity, they wept aloud; but Ruru, racked with anguish, went forth outside, while all those foremost twice-born sages remained seated right there.
 

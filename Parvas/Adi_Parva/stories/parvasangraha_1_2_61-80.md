@@ -88,7 +88,7 @@ The catalogue stays with Udyoga's diplomacy: Dhṛtarāṣṭra's sleepless anxi
 
 ## 1.2.68 — Ambā and Bhīṣma's consecration [Parvasaṅgrahaparva]
 
-> अम्बोपाख्यानमत्रैव पर्व ज्ञेयमतः परम्। भीष्माभिषेचनं पर्व ततश्चाद्भुतमुच्यते ॥ ६८ ॥
+> अम्बोपाख्यानमत्रैव पर्व ज्ञेयमतः परम्।। भीष्माभिषेचनं पर्व ततश्चाद्भुतमुच्यते ॥ ६८ ॥
 
 **Translation:** "Herein too is to be known the narrative of Ambā, and thereafter is declared the wondrous book of Bhīṣma's consecration."
 **What happens:** Ambā's wrong and vow; Bhīṣma anointed commander — wondrously.
@@ -99,7 +99,7 @@ The catalogue stays with Udyoga's diplomacy: Dhṛtarāṣṭra's sleepless anxi
 
 ## 1.2.69 — Jambūkhaṇḍa and the Bhūmi [Parvasaṅgrahaparva]
 
-> जम्बूखण्डविनिर्माणं पर्वोक्तं तदनन्तरम्। भूमिपर्व ततः प्रोक्तं द्वीपविस्तारकीर्तनम् ॥ ६९ ॥
+> जम्बूखण्डविनिर्माणं पर्वोक्तं तदनन्तरम्।। भूमिपर्व ततः प्रोक्तं द्वीपविस्तारकीर्तनम् ॥ ६९ ॥
 
 **Translation:** "Immediately thereafter is declared the book of the formation of Jambūkhaṇḍa, and then is proclaimed the Bhūmiparva, which celebrates the extent of the continents."
 **What happens:** The island-realm's shaping; then Earth herself, continent by continent.

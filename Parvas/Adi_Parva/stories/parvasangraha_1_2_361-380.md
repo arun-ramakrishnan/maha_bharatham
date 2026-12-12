@@ -14,7 +14,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 ---
 
 ## 1.2.361 — Weapons fail, wives ruined, power is impermanent [Parvasaṅgrahaparva]
-> सर्वेषां चैव दिव्यानामस्त्राणामप्रसन्नताम्। नाशं वृष्णिकलत्राणां प्रभावानामनित्यताम्
+> सर्वेषां चैव दिव्यानामखाणामप्रसन्नताम्। नाशं वृष्णिकलत्राणां प्रभावानामनित्यताम् ॥ ३६१ ॥
 
 **Translation:** [He witnessed] the unresponsiveness of all his celestial weapons ( *divyānām astrāṇām aprasannatām* ), the ruin of the Vṛṣṇi wives ( *vṛṣṇi-kalatrāṇām* ), and the impermanence of all worldly powers ( *prabhāvānām anityatām* ).
 
@@ -29,7 +29,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** This verse states the epic's final thesis: *anityatā*, impermanence, is the last lesson of the Mahābhārata.
 
 ## 1.2.362 — Arjuna commends renunciation [Parvasaṅgrahaparva]
-> दृष्ट्वा निर्वेदमापन्नो व्यासवाक्यप्रचोदितः। धर्मराजं समासाद्य संन्यासं समरोचयत्
+> दष्ट्टा निर्वेदमापन्नो व्यासवाक्यप्रचोदितः। धर्मराजं समासाद्य संन्यासं समरोचयत् ॥ ३६२ ॥
 
 **Translation:** Beholding this, seized by world-weariness ( *nirvedam āpannaḥ* ) and urged by Vyāsa's counsel ( *vyāsa-vākya-pracoditaḥ* ), he approached Dharmarāja [Yudhiṣṭhira] and commended renunciation ( *saṃnyāsaṃ samarocayat* ).
 
@@ -59,7 +59,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** BORI's Mausala count differs; the Southern tradition keeps 320.
 
 ## 1.2.364 — The Mahāprasthāna announced [Parvasaṅgrahaparva]
-> श्लोकानां विंशतिश्चैव संख्याता तत्त्वदर्शिना। महाप्रस्थानिकं तस्मादूर्ध्वं सप्तदशं स्मृतम्
+> श्लोकानां विंशतिश्चैव संख्याता त्त्वदर्शिना। महाप्रस्थानिकं तस्मादूर्ध्वं सप्तदशं स्मृतम् ॥ ३६४ ॥
 
 **Translation:** —and twenty ślokas more ( *viṃśatiś caiva* ), reckoned by the seer of truth. Next after that is remembered the seventeenth book, the *Mahāprasthānikaparva*.
 
@@ -89,7 +89,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** The departure mirrors the forest exile of the Vana Parva; the epic ends where its middle began.
 
 ## 1.2.366 — Agni at the Lauhitya sea [Parvasaṅgrahaparva]
-> यत्र तेऽग्निं ददृशिरे लौहित्यं प्राप्य सागरम्। यत्राग्निना चोदितश्च पार्थस्तस्मै महात्मने
+> यत्र तेऽग्निं द्दशिरे लौहित्यं प्राप्य सागरम्। यत्राग्निना चोदितश्च पार्थस्तस्मै महात्मने ॥ ३६६ ॥
 
 **Translation:** Wherein, upon reaching the Lauhitya sea ( *lauhityaṃ prāpya sāgaram* ), they beheld Agni; and wherein, urged by Agni ( *agninā coditaḥ* ), Pārtha unto that high-souled deity—
 
@@ -104,7 +104,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** The Lauhitya episode closes the arc of the Gāṇḍīva that began in the Khāṇḍava forest.
 
 ## 1.2.367 — The Gāṇḍīva returned [Parvasaṅgrahaparva]
-> ददौ संपूज्य तद्दिव्यं गाण्डीवं धनुरुत्तमम्। यत्र भ्रातॄन्निपतितान्द्रौपदीं च युधिष्ठिरः
+> ददौ संपूज्य तद्दिव्यं गाण्डीवं धनुरुत्तमम्। यत्र भ्रातृन्निपतितान्द्रौपदीं च युधिष्ठिरः ॥ ३६७ ॥
 
 **Translation:** —having duly worshipped him, surrendered that celestial bow Gāṇḍīva, foremost of bows ( *gāṇḍīvaṃ dhanur uttamam* ); and wherein Yudhiṣṭhira, [seeing] his fallen brothers ( *bhrātṝn nipatitān* ) and Draupadī—
 
@@ -119,7 +119,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** The Gāṇḍīva's return marks the formal end of Arjuna's heroic identity.
 
 ## 1.2.368 — Walking on without looking back [Parvasaṅgrahaparva]
-> दृष्ट्वा हित्वा जगामैव सर्वाननवलोकयन्। एतत्सप्तदशं पर्व महाप्रस्थानिकं स्मृतम्
+> दृष्ट्रा हित्वा जगामैव सर्वाननवलोकयन्। एतत्सप्तदशं पर्व महाप्रस्थानिकं स्मृतम् ॥ ३६८ ॥
 
 **Translation:** —beholding and leaving them all behind, pressed onward without looking back ( *sarvān anavalokayan* ). This is remembered as the seventeenth book, the *Mahāprasthānikaparva*.
 
@@ -164,7 +164,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** The refusal sets up the dog episode: the man who would not abandon a dog will not abandon anyone.
 
 ## 1.2.371 — The dog and compassion [Parvasaṅgrahaparva]
-> आरोढुं सुमहाप्राज्ञ आनृशंस्याच्छुना विना। तामस्याविचलां ज्ञात्वा स्थितिं धर्मे महात्मनः
+> आरोदुं सुमहाप्राज्ञ आनृशंस्याच्छुना विना। तामस्याविचलां ज्ञात्वा स्थितिं धर्में महात्मनः ॥ ३७१ ॥
 
 **Translation:** —to ascend, that man of exceeding wisdom, out of compassion ( *ānṛśaṃsyāt* ) without the dog ( *śunā vinā* ). Knowing that unshakeable steadfastness ( *avicalāṃ sthitim* ) in *dharma* of that high-souled king—
 
@@ -179,7 +179,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** The dog is Dharma in disguise; the test is whether Yudhiṣṭhira's dharma is public performance or private habit.
 
 ## 1.2.372 — The dog revealed as Dharma [Parvasaṅgrahaparva]
-> श्वरूपं यत्र तत्त्यक्त्वा धर्मेणासौ समन्वितः। स्वर्गं प्राप्तः स च तथा यातनाविपुला भृशम्
+> श्वरूपं यत्र तत्त्यक्त्वा धर्मेणासौ समन्वितः। स्वर्गं प्राप्तःसच तथा यातनाविपुला भृशम् ॥ ३७२ ॥
 
 **Translation:** —where Dharma cast off that canine form ( *śva-rūpam* ), and [Yudhiṣṭhira], united with Dharma, attained heaven; and likewise [experienced] exceedingly vast torment ( *yātanāṃ vipulāṃ bhṛśam* )—
 
@@ -194,7 +194,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** The juxtaposition prepares the hell-vision: heaven without the brothers would be a lie.
 
 ## 1.2.373 — Hell shown under a pretext [Parvasaṅgrahaparva]
-> देवदूतेन नरकं यत्र व्याजेन दर्शितम्। शुश्राव यत्र धर्मात्मा भ्रातॄणां करुणागिरः
+> देवदूतेन नरकं यत्र व्याजेन दर्शितम्। शुश्राव यत्र धर्मात्मा भ्रातृणां करुणागिरः ॥ ३७३ ॥
 
 **Translation:** —wherein, by a messenger of the gods, hell was shown to him under a pretext ( *vyājena darśitam* ), and wherein that righteous soul heard the piteous cries of his brothers ( *bhrātṝṇāṃ karuṇā giraḥ* )—
 
@@ -224,7 +224,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** The episode reframes hell as a temporary vision, not a verdict — the epic's last act of interpretive kindness.
 
 ## 1.2.375 — The mortal body cast off [Parvasaṅgrahaparva]
-> आप्लुत्याकाशगङ्गायां देहं त्यक्त्वा स मानुषम्। स्वधर्मनिर्जितं स्थानं स्वर्गे प्राप्य स धर्मराट्
+> आप्नुत्याकाशगङ्गायां देहं त्यक्त्वा स मानुषम्। स्वधर्मनिर्जितं स्थानं स्वर्गे प्राप्य स धर्मराट् ॥ ३७५ ॥
 
 **Translation:** —having bathed in the celestial Gaṅgā ( *āplutya ākāśa-gaṅgāyām* ) and cast off his mortal body ( *dehaṃ tyaktvā sa mānuṣam* ), attaining in heaven the realm won by his own *dharma* ( *svadharma-nirjitaṃ sthānam* ), that Dharmarāja—
 
@@ -254,7 +254,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** The eighteenth book is closed, and with it the narrative proper; only the accounting remains.
 
 ## 1.2.377 — The Svargārohaṇa count [Parvasaṅgrahaparva]
-> अध्यायाः पञ्च संख्याताः पर्वण्यस्मिन्महात्मना। श्लोकानां द्वे शते चैव प्रसंख्याते तपोधनाः
+> अध्यायाः पञ्च संख्याताः पर्वम्यस्मिन्महात्मना। श्योकानां द्वे शते चैव प्रसंख्याते तपोधनाः ॥ ३७७ ॥
 
 **Translation:** Five Adhyāyas ( *adhyāyāḥ pañca* ) are reckoned in this Parva by that high-souled sage, and two hundred ślokas ( *ślokānāṃ dve śate* ) are enumerated, O sages rich in austerity ( *tapodhanāḥ* )—
 
@@ -284,7 +284,7 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 **Significance:** This verse is the structural keystone of the Parvasaṅgraha: the eighteen-parva architecture is asserted here.
 
 ## 1.2.379 — The Khilas: Harivaṃśa and Bhaviṣya [Parvasaṅgrahaparva]
-> खिलेषु हरिवंशश्च भविष्यं च प्रकीर्तितम्। दश श्लोकसहस्राणि विंशच्छ्लोकशतानि च
+> खिलेषु हरिवंशश्च भविष्यं च प्रकीर्तितम्। दश श्लोकसहस्राणि विंशच्छोकशतानि च ॥ ३७९ ॥
 
 **Translation:** In the supplements ( *khileṣu* ), both the *Harivaṃśa* and the *Bhaviṣya* are celebrated: ten thousand ślokas and twenty hundred [i.e., twelve thousand] ślokas—
 

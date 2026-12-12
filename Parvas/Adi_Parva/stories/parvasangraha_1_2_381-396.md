@@ -29,7 +29,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 **Significance:** The eighteen/eighteen pairing becomes the Mahābhārata's signature number, echoed in the eighteen books.
 
 ## 1.2.382 — The Veda-knower who does not know this [Parvasaṅgrahaparva]
-> यो विद्याच्चतुरो वेदान्साङ्गोपनिषदो द्विजः। न चाख्यानमिदं विद्यान्नैव स स्याद्विचक्षणः
+> यो विद्याच्चतुरो वेदान्साङ्गोपनिषदो द्विजः। न चाख्यानमिदं विद्यान्नैव स स्याद्धिचक्षणः ॥ ३८२ ॥
 
 **Translation:** A twice-born who may know the four Vedas together with their auxiliary limbs and Upaniṣads ( *sāṅgopaniṣadaḥ* ), yet does not know this narrative ( *ākhyānam idam* ), would by no means be truly wise ( *naiva sa syād vicakṣaṇaḥ* ).
 
@@ -44,7 +44,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 **Significance:** This is one of the strongest self-claims in Indian literature: the Mahābhārata presents itself as necessary to wisdom, not optional to it.
 
 ## 1.2.383 — A treatise on all three aims [Parvasaṅgrahaparva]
-> अर्थशास्त्रमिदं प्रोक्तं धर्मशास्त्रमिदं महत्। कामशास्त्रमिदं प्रोक्तं व्यासेनामितबुद्धिना
+> अर्थशास्मिदं प्रोक्तं धर्मशास्त्रमिदं महत्। कामशास्त्रमिदं प्रोक्तं व्यासेनामितबुद्धिना ॥ ३८३ ॥
 
 **Translation:** This has been proclaimed a treatise on polity and wealth ( *artha-śāstram* ), this a great treatise on righteousness ( *dharma-śāstram* ), and this a treatise on desire ( *kāma-śāstram* ) by Vyāsa of boundless intellect ( *amita-buddhinā* ).
 
@@ -59,7 +59,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 **Significance:** This verse is the classic textual warrant for reading the Mahābhārata as *dharmaśāstra* as well as *itihāsa*.
 
 ## 1.2.384 — The cuckoo and the crow [Parvasaṅgrahaparva]
-> श्रुत्वा त्विदमुपाख्यानं श्राव्यमन्यन्न रोचते। पुंस्कोकिलगिरं श्रुत्वा रूक्षा ध्वाङ्क्षस्य वागिव
+> श्रुत्वा त्विदमुपाख्यानं श्राव्यमन्यन्न रोचते। पुंस्कोकिलगिरं श्रुत्वा रूक्षा ध्वाङ्गुस्य वागिव ॥ ३८४ ॥
 
 **Translation:** Having heard this noble narrative ( *upākhyānam* ), nothing else meant to be heard gives delight — just as, having heard the song of a male cuckoo ( *puṃskokila-giram* ), the harsh cawing of a crow ( *rūkṣā dhvāṅkṣasya vāk* ) does not please.
 
@@ -74,7 +74,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 **Significance:** The cuckoo/crow simile became a standard topos for praising a superior text in later Sanskrit poetics.
 
 ## 1.2.385 — Poets draw from it as from the elements [Parvasaṅgrahaparva]
-> इतिहासोत्तमादस्माच्चायन्ते कविबुद्धयः। पञ्चभ्य इव भूतेभ्यो लोकसंविधयस्त्रयः
+> इतिहासोत्तमादस्माञ्चायन्ते कविबुद्धयः। पञ्चभ्य इव भूतेभ्यो लोकसंविधयख्रयः ॥ ३८५ ॥
 
 **Translation:** From this foremost of histories ( *itihāsottamād asmāt* ) spring the inspirations of poets ( *kavi-buddhayaḥ* ), just as from the five great elements ( *pañcabhya iva bhūtebhyaḥ* ) arise the three cosmic orders ( *loka-saṃvidhayas trayaḥ* ).
 
@@ -164,7 +164,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 **Significance:** The gṛhastha simile aligns the epic's authority with the householder's centrality in Brahmanical social thought.
 
 ## 1.2.391 — Dharma alone goes with you [Parvasaṅgrahaparva]
-> _[No Sanskrit block in this layer — Kumbhakonam-only † verse; English rendered from the md/DB.]_
+> धरमें मतिर्भवतु वः सततोत्थितानां स ह्योक एव परलोकगतस्य बन्धुः। अर्थाः स्रियश्च निपुणैरपि सेव्यमाना नैवाप्तभावमुपयान्ति न च स्थिरत्वम् ॥ ३९१ ॥
 
 **Translation:** May your minds, ever striving ( *satatotthitānām* ), be fixed upon *dharma*, for *dharma* alone is the kinsman ( *bandhuḥ* ) of one who has departed to the next world ( *paraloka-gatasya* ); wealth and women, even when courted by the most skillful ( *nipuṇair api sevyamānāḥ* ), never attain true constancy ( *āpta-bhāvam* ) nor permanence ( *sthiratvam* ).
 
@@ -194,7 +194,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 **Significance:** This is the classic *māhātmya* claim that recitation substitutes for pilgrimage — the doctrinal core of the Bhārata's later liturgical use.
 
 ## 1.2.393 — Sins of the day released at dusk [Parvasaṅgrahaparva]
-> यदह्ना कुरुते पापं ब्राह्मणस्त्विन्द्रियैश्चरन्। महाभारतमाख्याय सन्ध्यां मुच्यति पश्चिमाम्
+> यदह्वा कुरुते पाप ब्राह्मणस्त्विन्द्रियैश्वरन्। महाभारतमाख्याय सन्ध्यां मुच्यति पश्चिमाम् ॥ ३९३ ॥
 
 **Translation:** Whatever sin a Brāhmaṇa commits by day ( *yad ahnā kurute pāpam* ), roaming with his senses ( *indriyaiś caran* ), by reciting the Mahābhārata he is released from it at the evening twilight ( *sandhyāṃ mucyati paścimām* ).
 
@@ -224,7 +224,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 **Significance:** Together with 393, this pair defines the epic's daily liturgical economy.
 
 ## 1.2.395 — A hundred gold-horned cows, or one hearing [Parvasaṅgrahaparva]
-> यो गोशतं कनकशृङ्गमयं ददाति विप्राय वेदविदुषे च बहुश्रुताय। पुण्यां च भारतकथां शृणुयाच्च नित्यं तुल्यं फलं भवति तस्य च तस्य चैव
+> यो गोशतं कनकशृङ्गमयं ददाति विप्राय वेदविदुषे च बहुश्रुताय। पुण्यां च भारतकथां शृणुयाद्च नित्यं तुल्यं फलं भवति तस्य च तस्य चैव ॥ ३९५ ॥
 
 **Translation:** Between one who bestows a hundred gold-horned cows ( *go-śataṃ kanaka-śṛṅgamayam* ) upon a Brāhmaṇa learned in the Vedas and deeply erudite, and one who listens daily to the sacred story of the *Bhārata*, equal is the merit ( *tulyaṃ phalam* ) of the one and of the other.
 
@@ -239,7 +239,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 **Significance:** This is the *māhātmya*'s social claim — the epic's audience is not limited by wealth.
 
 ## 1.2.396 — The ocean crossed by a ship [Parvasaṅgrahaparva]
-> आख्यानं तदिदमनुत्तमं महार्थं विज्ञेयं महदिह पर्वसंग्रहेण। श्रुत्वादौ भवति नृणां सुखावगाहं विस्तीर्णं लवणजलं यथा प्लवेन
+> आख्यानं तदिदमनुत्तमं महार्थ विज्ञेयं महदिह पर्वसंग्रहेण। श्रुत्वादौ भवति नृणां सुखावगाहं विस्तीर्णं लवणजलं यथा प्ुवेन ॥ ३९६ ॥
 
 **Translation:** This unsurpassed, deeply meaningful, mighty narrative ( *ākhyānaṃ tad idam anuttamaṃ mahārtham* ) is to be known here through the *Parvasaṅgraha*: having heard it at the outset ( *śrutvā ādau* ), the epic becomes easy for men to fathom ( *sukhāvagāham* ), just as the vast salt ocean is easily crossed by means of a vessel ( *yathā plavena* ).
 

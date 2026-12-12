@@ -26,7 +26,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 **Significance:** BORI CE 1.2.150–151.
 
 ## 1.2.242 — Udyoga's chapters [Parvasaṅgrahaparva]
-> उद्योगपर्व निर्दिष्टं सन्धिविग्रहमिश्रितम्। | अध्यायानां शतं प्रोक्तं षडशीति्महर्षिणा ॥ २४२ ॥
+> उद्योगपर्व निर्दिष्टं सन्धिविग्रहमिश्रितम्। अध्यायानां शतं प्रोक्तं षडशीति्महर्षिणा ॥ २४२ ॥
 
 **Translation:** Is designated the _Udyogaparva_, compounded of peace and war ( _sandhivigrahamiśritam_ ); one hundred and eighty-six chapters ( _adhyāyānāṃśataṃ..._ _ṣaḍaśītiḥ_ ) have been declared by the great sage;
 
@@ -101,7 +101,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 **Significance:** BORI CE 1.2.155–156.
 
 ## 1.2.247 — Delusion dispelled [Parvasaṅgrahaparva]
-> मोहजं नाशयामास हेतुभिर्मोक्षदर्शिभिः। । समीक्ष्यादोक्षजः क्षिप्रं युधिष्ठिरहिते रतः ॥ २४७ ॥
+> मोहजं नाशयामास हेतुभिर्मोक्षदर्शिभिः। समीक्ष्यादोक्षजः क्षिप्रं युधिष्ठिरहिते रतः ॥ २४७ ॥
 
 **Translation:** Born of delusion ( _mohajam_ ), through arguments revealing liberation ( _hetubhir mokṣadarśibhiḥ_ ); and where Adhokṣaja (Kṛṣṇa), devoted to Yudhiṣṭhira’s welfare, swiftly observing [Bhīṣma’s invincibility], _†_ **[1.2.248]** Leaping down swiftly from the chariot ( _rathād āplutya vegena_ ), the noble-minded Kṛṣṇa himself rushed fearlessly ( _vyapetabhīḥ_ ), whip in hand ( _pratodapāṇiḥ_ ), to slay Bhīṣma; _†_ **[1.2.249]** Where the Pāṇḍava, wielder of the Gāṇḍīva bow ( _gāṇḍīvadhanvā_ ), foremost of all weapon-bearers in battle, was struck by the whip of Kṛṣṇa’s words ( _vākyapratodābhihato_ ),
 
@@ -116,7 +116,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.248 — The chariot-leap [Parvasaṅgrahaparva]
-> । रथादाप्रुत्य वेगेन स्वयं कृष्ण उदारधीः। । प्रतोदपाणिराधावद्ीष्मं हन्तुं व्यपेतभीः ॥ २४८ ॥
+> रथादाप्रुत्य वेगेन स्वयं कृष्ण उदारधीः। प्रतोदपाणिराधावद्ीष्मं हन्तुं व्यपेतभीः ॥ २४८ ॥
 
 **Translation:** Leaping down swiftly from the chariot ( _rathād āplutya vegena_ ), the noble-minded Kṛṣṇa himself rushed fearlessly ( _vyapetabhīḥ_ ), whip in hand ( _pratodapāṇiḥ_ ), to slay Bhīṣma;
 
@@ -131,7 +131,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.249 — The whip of words [Parvasaṅgrahaparva]
-> । वाक्यप्रतोदाभिहतो यत्र कृष्णेन पाण्डवः। । गाण्डीवधन्वा समरे सर्वशख्भृतां वरः ॥ २४९ ॥
+> वाक्यप्रतोदाभिहतो यत्र कृष्णेन पाण्डवः। गाण्डीवधन्वा समरे सर्वशख्भृतां वरः ॥ २४९ ॥
 
 **Translation:** Where the Pāṇḍava, wielder of the Gāṇḍīva bow ( _gāṇḍīvadhanvā_ ), foremost of all weapon-bearers in battle, was struck by the whip of Kṛṣṇa’s words ( _vākyapratodābhihato_ ),
 
@@ -206,7 +206,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 **Significance:** BORI CE 1.2.159.
 
 ## 1.2.254 — Droṇa consecrated [Parvasaṅgrahaparva]
-> द्रोणपर्व ततश्चित्रं बहुवृत्तान्तमुच्यते। । सैनापत्येऽभिषिक्तोऽथ यत्राचार्यः प्रतापवान् ॥ २५४ ॥
+> द्रोणपर्व ततश्चित्रं बहुवृत्तान्तमुच्यते। सैनापत्येऽभिषिक्तोऽथ यत्राचार्यः प्रतापवान् ॥ २५४ ॥
 
 **Translation:** Next is recited the wondrous Droṇaparva, rich in manifold episodes ( _citraṃbahu-vṛttāntam_ ), wherein the mighty preceptor ( _ācāryaḥpratāpavān_ ) was consecrated to the supreme command ( _saināpatye ’bhiṣiktaḥ_ ), _†_ **[1.2.255]** And to please Duryodhana ( _duryodhanasya prīty-artham_ ), that master of great celestial weapons ( _mahāstra-vit_ ) vowed the capture of the wise Dharmarāja, son of Pāṇḍu ( _grahaṇaṃdharmarājasya_ ).
 
@@ -221,7 +221,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.255 — The vow to capture [Parvasaṅgrahaparva]
-> । दुर्योधनस्य प्रीत्यर्थं प्रतिज्ञे महास्खवित्। | ग्रहणं धर्मराजस्य पाण्डुपुत्रस्य धीमतः ॥ २५५ ॥
+> दुर्योधनस्य प्रीत्यर्थं प्रतिज्ञे महास्खवित्। ग्रहणं धर्मराजस्य पाण्डुपुत्रस्य धीमतः ॥ २५५ ॥
 
 **Translation:** And to please Duryodhana ( _duryodhanasya prīty-artham_ ), that master of great celestial weapons ( _mahāstra-vit_ ) vowed the capture of the wise Dharmarāja, son of Pāṇḍu ( _grahaṇaṃdharmarājasya_ ).
 
@@ -281,7 +281,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 **Significance:** BORI CE 1.2.162–163.
 
 ## 1.2.259 — Jayadratha falls [Parvasaṅgrahaparva]
-> अक्नौहिणीः सप्त हत्वा हतो राजा जयद्रथः। । यत्र भीमो महाबाहुः सात्यकिश्च महारथः ॥ २५९ ॥
+> अक्नौहिणीः सप्त हत्वा हतो राजा जयद्रथः। यत्र भीमो महाबाहुः सात्यकिश्च महारथः ॥ २५९ ॥
 
 **Translation:** Having slaughtered seven _akṣauhiṇīs_, slew King Jayadratha ( _hato_ _rājā_ _jayadrathaḥ_ ); wherein mighty-armed Bhīma and the great chariot-warrior Sātyaki, _†_ **[1.2.260]** By command of King Yudhiṣṭhira, in search of Pārtha ( _anveṣaṇārthaṃpārthasya_ ), penetrated the Bhārata host— unassailable even by the gods ( _apradhṛṣyāṃsurair api_ ).
 
@@ -296,7 +296,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.260 — The search in the host [Parvasaṅgrahaparva]
-> । अन्वेषणार्थं पार्थस्य युधिष्ठिरन्पाज्ञया। । प्रविष्टौं भारतीं सेनामप्रधृष्यां सुरैरपि ॥ २६० ॥
+> अन्वेषणार्थं पार्थस्य युधिष्ठिरन्पाज्ञया। प्रविष्टौं भारतीं सेनामप्रधृष्यां सुरैरपि ॥ २६० ॥
 
 **Translation:** By command of King Yudhiṣṭhira, in search of Pārtha ( _anveṣaṇārthaṃpārthasya_ ), penetrated the Bhārata host— unassailable even by the gods ( _apradhṛṣyāṃsurair api_ ).
 

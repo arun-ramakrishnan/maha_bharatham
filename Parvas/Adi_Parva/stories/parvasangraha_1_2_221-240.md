@@ -33,7 +33,7 @@ Where dull, ill-minded Duryodhana chose the army, while Dhanañjaya chose unfigh
 
 ## 1.2.223 — "Aid me"; pledged, he proceeds [Parvasaṅgrahaparva]
 
-> वरदं तं वरं वन्ने साहाय्यं क्रियतां मम। शल्यस्तस्मै प्रतिश्रुत्य जगामोद्दिश्य पाण्डवान् ॥ २२३ ॥
+> वरदं तं वरं वव्रे साहाय्यं क्रियतां मम। शल्यस्तस्मै प्रतिश्रुत्य जगामोद्दिश्य पाण्डवान् ॥ २२३ ॥
 
 **Translation:** "Solicited a boon from that boon-giver: 'Let assistance be rendered unto me!' Having pledged his word to him, Śalya proceeded toward the Pāṇḍavas."
 **What happens:** The tricked king promises; keeps walking to the other camp.
@@ -198,7 +198,7 @@ Where dull, ill-minded Duryodhana chose the army, while Dhanañjaya chose unfigh
 
 ## 1.2.238 — Counsel taken; war-gear readied [Parvasaṅgrahaparva]
 
-> ते तस्य वचनं श्रुत्वा मन्त्रयित्वा च यद्द्धितम्। साङ्कामिकं ततः सर्वं सञ्चं युद्धाय निर्ययुः ॥ २३८ ॥
+> ते तस्य वचनं श्रुत्वा मन्त्रयित्वा च यद्धितम्। साङ्ग्रामिकं ततः सर्वं सञ्चं युद्धाय निर्ययुः ॥ २३८ ॥
 
 **Translation:** "Having heard his words and deliberated on what was salutary, those scorchers of foes made ready all preparations for war."
 **What happens:** Heard, counselled, armed.

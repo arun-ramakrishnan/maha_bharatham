@@ -33,7 +33,7 @@ The sages ask for the truth of Samantapañcaka — the field Sauti named and nev
 
 ## 1.2.3 — Rāma's slaughter [Parvasaṅgrahaparva]
 
-> त्रेताद्धापरयोः सन्धौ रामः शख्रभृतां वरः। असकृत्पार्थिवं क्षत्रं जघानामर्षचोदितः ॥ ३ ॥
+> त्रेताद्धापरयोः सन्धौ रामः शस्त्रभृतां वरः। असकृत्पार्थिवं क्षत्रं जघानामर्षचोदितः ॥ ३ ॥
 
 **Translation:** At the juncture of the Tretā and Dvāpara ages, Rāma [Paraśurāma], foremost of wielders of weapons, impelled by wrathful indignation (*amarṣa-coditaḥ*), repeatedly slew the earthly Kṣatriya race.
 **What happens:** At the age-juncture, Paraśurāma repeatedly exterminated the Kṣatriyas, driven by wrath.
@@ -143,7 +143,7 @@ The sages ask for the truth of Samantapañcaka — the field Sauti named and nev
 
 ## 1.2.13 — The war at Samantapañcaka [Parvasaṅgrahaparva]
 
-> अन्तरे चैव संप्राप्ते कलिद्धापरयोरभूत्। समन्तपञ्चके यु्द्धं कुरुपाण्डवसेनयोः ॥ १३ ॥
+> अन्तरे चैव संप्राप्ते कलिद्वापरयोरभूत्। समन्तपञ्चके युद्धं कुरुपाण्डवसेनयोः ॥ १३ ॥
 
 **Translation:** And when the interval between the Dvāpara and Kali ages arrived, there took place at Samantapañcaka the war between the armies of the Kurus and the Pāṇḍavas.
 **What happens:** At the next age-juncture, the Kuru–Pāṇḍava war is fought on the same ground.

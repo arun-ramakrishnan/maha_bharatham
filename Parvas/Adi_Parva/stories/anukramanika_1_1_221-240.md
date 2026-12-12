@@ -73,7 +73,7 @@
 
 ## 1.1.224 — The discharge [Anukramaṇikāparva]
 
-> यदाऽश्रौषं कर्णघटोत्कचाभ्यां युद्द्रे मुक्तां सूतपुत्रेण शक्तिम्। यया वध्यः समरे सव्यसाची तदा नाशांसे विजयाय संजय ॥ २२४ ॥
+> यदाऽश्रौषं कर्णघटोत्कचाभ्यां युद्धे मुक्तां सूतपुत्रेण शक्तिम्। यया वध्यः समरे सव्यसाची तदा नाशांसे विजयाय संजय ॥ २२४ ॥
 
 **Translation:** "When I heard that in the duel of Karṇa and Ghaṭotkaca, the son of the Sūta discharged the spear by which S avyasācī [Arjuna] was to be slain in battle—then I did not hope for victory, Sañjaya."
 
@@ -161,7 +161,7 @@
 ---
 ## 1.1.229 — Karṇa's death [Anukramaṇikāparva]
 
-> यदाऽश्रौषं कर्णमत्यन्तशूरं हतं पार्थेनाहवेष्वप्रभृष्यम्। तस्मिन्भ्रातृणाम् विग्रहे देवगुह्ये तदा नाशंसे विजयाय संजय ॥ २२९ ॥
+> यदाऽश्रौषं कर्णमत्यन्तशूरं हतं पार्थेनाहवेष्वप्रधृष्यम्। तस्मिन्भ्रातृणाम् विग्रहे देवगुह्ये तदा नाशंसे विजयाय संजय ॥ २२९ ॥
 
 **Translation:** "When I heard that Karṇa, the supremely heroic, unassailable in battle, was slain by Pārtha in that bloody, god-hidden fratricidal struggle—then I did not hope for victory, Sañjaya."
 
@@ -286,7 +286,7 @@
 
 ## 1.1.236 — The night raid [Anukramaṇikāparva]
 
-> यदाऽश्रौषं द्रोणपुत्रादिभिस्तै- हतान्पञ्चालान्द्रौपदेयांश्च सुप्तान्। कृतं बीभत्समयशस्यं च कर्म तदा नाशंसे विजयाय संजय ॥ २३६ ॥
+> यदाऽश्रौषं द्रोणपुत्रादिभिस्तैहतान्पञ्चालान्द्रौपदेयांश्च सुप्तान्। कृतं बीभत्समयशस्यं च कर्म तदा नाशंसे विजयाय संजय ॥ २३६ ॥
 
 **Translation:** "When I heard that the sleeping Pāñcālas and the sons of Draupadī were slain by Droṇa's son and his companions, and a deed was done that is repellent and dishonorable—then I did not hope for victory, Sañjaya."
 
@@ -303,7 +303,7 @@
 ---
 ## 1.1.237 — The supreme weapon [Anukramaṇikāparva]
 
-> यदाऽश्रौषं भीमसेनानुयाते- नाश्वत्थाम्ना परमास्तरं प्रयुक्तम्। क्रुद्धेनैषीकमवधीद्येन गर्भ तदा नाशंसे विजयाय संजय ॥ २३७ ॥
+> यदाऽश्रौषं भीमसेनानुयातेनाश्वत्थाम्ना परमास्तरं प्रयुक्तम्। क्रुद्धेनैषीकमवधीद्येन गर्भ तदा नाशंसे विजयाय संजय ॥ २३७ ॥
 
 **Translation:** "When I heard that Aśvatthāman, pursued by Bhīmasena, discharged in fury the supreme weapon, by which the embryo was struck down—then I did not hope for victory, Sañjaya."
 
@@ -321,7 +321,7 @@
 
 ## 1.1.238 — The Brahmaśiras pacified [Anukramaṇikāparva]
 
-> यदाऽश्रौषं ब्रह्मशिरोऽर्जुनेन स्वस्तीत्युक्त्वाऽ्खमख्रेण शान्तम्। अश्वत्थाम्ना मणिरत्नं च दत्तं तदा नाशंसे विजयाय संजय ॥ २३८ ॥
+> यदाऽश्रौषं ब्रह्मशिरोऽर्जुनेन स्वस्तीत्युक्त्वाऽ्खमस्त्रेण शान्तम्। अश्वत्थाम्ना मणिरत्नं च दत्तं तदा नाशंसे विजयाय संजय ॥ २३८ ॥
 
 **Translation:** "When I heard that the Brahmaśiras was pacified by Arjuna with his own weapon after uttering 'may there be welfare,' and the jewel was given by Aśvatthāman—then I did not hope for victory, Sañjaya."
 
@@ -357,7 +357,7 @@
 
 ## 1.1.240 — The mutual curses [Anukramaṇikāparva]
 
-> द्वैपायनः केशवो द्रोणपुत्रं परस्परेणाभिशापैः शशाप। बु्द्धा चाहं बुद्धिहीनोऽद्य सूत संतप्ये वै पुत्रपौत्रैश्च हीनः ॥ २४० ॥
+> द्वैपायनः केशवो द्रोणपुत्रं परस्परेणाभिशापैः शशाप। बुद्धा चाहं बुद्धिहीनोऽद्य सूत संतप्ये वै पुत्रपौत्रैश्च हीनः ॥ २४० ॥
 
 **Translation:** "Dvaipāyana [Vyāsa] and Keśava cursed Droṇa's son with mutual imprecations; and I, bereft of wisdom, today, O Sūta, grieve, stripped of sons and grandsons."
 

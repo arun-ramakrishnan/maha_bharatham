@@ -23,7 +23,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.42 — Obedience renewed [Pauṣyaparva]
 
-> स तथेत्युक्त्वा गा अरक्षद्रक्षित्वा च पुनरुपाध्यायगृहमागम्योपाध्यायस्याग्रतः स्थित्वा नमश्चक्रे
+> (sounc .3.41] स तथेत्युक्त्वा गा अरक्षद्रक्षित्वा च पुनरुपाध्यायगृहमागम्योपाध्यायस्याग्रतः स्थित्वा नमश्चक्रे
 
 **Translation:** Saying "So be it," he tended the cows and, having guarded them, returned again to the preceptor's house, stood before him and bowed.
 
@@ -35,7 +35,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.43 — Still plump [Pauṣyaparva]
 
-> तमुपाध्यायस्तथापि पीवानमेव दष्ट्या पुनरुवाच। [BORI CE 1.3.43] वत्सोपमन्यो अहं ते सर्वं भैक्ष्यं गृह्मामि न चान्यद्वरसि पीवानसि भृशं केन वृत्ति कल्पयसीति
+> (posicr .3.42] तमुपाध्यायस्तथापि पीवानमेव दष्ट्या पुनरुवाच। वत्सोपमन्यो अहं ते सर्वं भैक्ष्यं गृह्मामि न चान्यद्वरसि पीवानसि भृशं केन वृत्ति कल्पयसीति ॥ ४३ ॥
 
 **Translation:** Seeing him still just as plump, the preceptor spoke again: "Dear Upamanyu, I take all your alms and you do not go elsewhere — yet you are very stout. How do you sustain yourself?"
 
@@ -71,7 +71,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.46 — No alms, no begging, no milk [Pauṣyaparva]
 
-> [BORI CE 1.3.46] तमुपाध्यायः पीवानमेव दृष्ट्रोवाच। [BORI CE 1.3.39] वत्सोपमन्यो भैक्ष्यं नाश्नासि न चान्यच्चरसि पयो न पिबसि पीवानसि भूशं केनेदानीं वृत्तिं कल्पयसीति
+> तमुपाध्यायः पीवानमेव दृष्ट्रोवाच। वत्सोपमन्यो भैक्ष्यं नाश्नासि न चान्यच्चरसि पयो न पिबसि पीवानसि भूशं केनेदानीं वृत्तिं कल्पयसीति ॥ ४६ ॥
 
 **Translation:** The preceptor saw him still plump and said: "Dear Upamanyu, you eat no alms, you beg nowhere else, you drink no milk — yet you are very stout. How do you live now?"
 
@@ -119,7 +119,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.50 — Blindness, then the well [Pauṣyaparva]
 
-> *[OCR block at this verse is misattached (a Janamejaya–Saramā passage); the Sanskrit for the blindness and fall is not available in the slice — rendered from English.]*
+> स तैर्कपत्र्भक्षितैः क्षारतिक्तकटुरूक्षैस्तीक्ष्णविपाकैश्चक्षुष्युपहतोऽन्धो बभूव। ततः सोऽन्धोऽपि चङ्कम्यमाणः कूपेऽपतत्। अथ तस्मिन्ननागच्छति सूर्ये चास्ताचलावलम्बिनि उपाध्यायः शिष्यानवोचत् ॥ ५० ॥
 
 **Translation:** From those arka leaves — caustic, bitter, pungent, harsh and fiery in digestion — his eyes were struck and he became blind. As he stumbled about, he fell into a well. When he did not return and the sun rested on the western mountain, the preceptor spoke to his disciples:
 
@@ -143,7 +143,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.52 — The shout from the well [Pauṣyaparva]
 
-> स उपाध्यायस्य आह्वानवचनं श्रुत्वा प्रत्युवाचोच्चैरयमस्मिन्कूपे पतितोऽहमिति। तमुपाध्यायः प्रत्युवाच कथं त्वमस्मिन्कूपे पतित इति
+> १ स उपाध्यायस्य आह्वानवचनं श्रुत्वा प्रत्युवाचोच्चैरयमस्मिन्कूपे पतितोऽहमिति। तमुपाध्यायः प्रत्युवाच कथं त्वमस्मिन्कूपे पतित इति ॥ ५२ ॥
 
 **Translation:** Hearing his preceptor's call, he shouted back loudly: "Here I am — I have fallen into this well!" The preceptor said to him: "How did you fall into this well?"
 
@@ -155,7 +155,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.53 — The cause: arka leaves [Pauṣyaparva]
 
-> *[OCR block at this verse is misattached (a Somaśravas passage); the Sanskrit of the reply is not available in the slice — rendered from English.]*
+> स उपाध्यायं प्रत्युवाच अर्कपत्राणि भक्षयित्वान्धीभूतोस्म्यतश्चङ्गम्यमाणः कूपे पतित इति। (passassan watsway) १ तमुपाध्यायः प्रत्युवाच ॥ ५३ ॥
 
 **Translation:** He replied to his preceptor: "Having eaten arka leaves, I became blind, and so, stumbling about, I fell into this well." To him the preceptor replied:
 
@@ -179,7 +179,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.55 — Foremost goers, celestial eagles [Pauṣyaparva]
 
-> प्रपूर्वगौ पूर्वजौ चित्रभानू गिरा वां शंसामि तपसा ह्यनन्तौ। दिव्यौ सुपर्णौ विरजौ विमाना- वधिक्षिपन्तौ भुवनानि विश्वा
+> प्रपूर्वगौ पूर्वजौ चित्रभानू गिरा वां शंसामि तपसा ह्यनन्तौ। दिव्यौ सुपर्णौ विरजौ विमानावधिक्षिपन्तौ भुवनानि विश्वा ॥ ५५ ॥
 
 **Translation:** "Ye foremost goers, primeval-born, of variegated radiance — with speech I praise you both, boundless through austerity; celestial eagles, stainless, moving in aerial chariots, who overspread all the worlds!"
 
@@ -191,7 +191,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.56 — Golden birds, Nāsatya and Dasra [Pauṣyaparva]
 
-> हिरण्मयौ शकुनी सांपरायौ नासत्यदस्रौ सुनसौ वैजयन्तौ। शुक्रुं वयन्तौ तरसा सुवेमा- वधिव्ययन्तावसितं विवस्वतः
+> हिरण्मयौ शकुनी सांपरायौ नासत्यदस्रौ सुनसौ वैजयन्तौ। शुक्रुं वयन्तौ तरसा सुवेमावधिव्ययन्तावसितं विवस्वतः ॥ ५६ ॥
 
 **Translation:** "Golden birds, propitious for the hereafter — Nāsatya and Dasra, fair-nosed, victorious, skilled weavers who swiftly weave the bright and cast away the dark of Vivasvat!"
 
@@ -203,7 +203,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.57 — The quail released [Pauṣyaparva]
 
-> ग्रस्तां सुपर्णस्य बलेन वर्तिका- ममुञ्चतामश्चिनौ सौभगाय। तावत्सुवृत्तावनमं तमाय या- वसत्तमा गा अरुणा उदावहत्
+> ग्रस्तां सुपर्णस्य बलेन वर्तिकाममुञ्चतामश्चिनौ सौभगाय। तावत्सुवृत्तावनमं तमाय यावसत्तमा गा अरुणा उदावहत् ॥ ५७ ॥
 
 **Translation:** "O Aśvins, you released the quail seized by the might of a falcon, for good fortune; I bow to you two of noble course, to whom the ardent sacrificer brought even cows of inferior kind, O ruddy ones!"
 
@@ -215,7 +215,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.58 — Sixty and three hundred cows [Pauṣyaparva]
 
-> षष्टिश्व गावखरिशताश्च धेनव एकं वत्सं सुवते तं दुहन्ति। नानागोष्ठा विहिता एकदोहना- स्तावश्विनौ दुहतो घर्मुक्थ्यम्
+> षष्टिश्व गावखरिशताश्च धेनव एकं वत्सं सुवते तं दुहन्ति। नानागोष्ठा विहिता एकदोहनास्तावश्विनौ दुहतो घर्मुक्थ्यम् ॥ ५८ ॥
 
 **Translation:** "Sixty cows and three hundred milch-cows bring forth a single calf and milk it; assigned to diverse stalls, milked by one, they yield for the Aśvins the praiseworthy gharma offering!"
 
@@ -227,7 +227,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.59 — The rimless wheel [Pauṣyaparva]
 
-> *[OCR block at this verse is misattached (a Janamejaya dialogue); the Sanskrit of the wheel-hymn stanza is not available in the slice — rendered from English.]*
+> एकां नाभिं सप्त शता अराः श्रिताः प्रधिष्वन्या विंशतिर्पिता अराः। अनेमि चक्रं परिवर्ततेऽजरं मायाऽश्विनौ समनक्ति चर्षणी ॥ ५९ ॥
 
 **Translation:** "Upon a single hub rest seven hundred spokes, and upon the fellies are fixed twenty spokes besides; rimless, that unaging wheel revolves — O Aśvins, creative wisdom anoints and manifests you!"
 
@@ -239,7 +239,7 @@ Dhaumya closes every loophole. First the second-round alms are ruled **unrighteo
 
 ## 1.3.60 — The twelve-spoked wheel [Pauṣyaparva]
 
-> एकं चक्रं वर्तते द्वादशारं षण्णाभिमेकाक्षममृतस्य धारणम्। यस्मिन्देवा अधि विश्वे विषक्ता- स्तावश्विनौ मुञ्चतो मा विषीदतम्
+> एकं चक्रं वर्तते द्वादशारं षण्णाभिमेकाक्षममृतस्य धारणम्। यस्मिन्देवा अधि विश्वे विषक्तास्तावश्विनौ मुञ्चतो मा विषीदतम् ॥ ६० ॥
 
 **Translation:** "One single wheel revolves, twelve-spoked, six-hubbed, single-axled, the bearer of nectar, in which all the gods are fixed — O Aśvins, as you release me, let me not despair!"
 

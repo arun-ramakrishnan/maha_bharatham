@@ -59,7 +59,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 ## 1.1.63 — The treatises [Anukramaṇikāparva]
 
-> धर्मार्थकामयुक्तानि शाख्राणि विविधानि च। लोकयात्राविधानं च सर्व तदृष्टवानृषिः ॥ ६३ ॥
+> धर्मार्थकामयुक्तानि शास्त्राणि विविधानि च। लोकयात्राविधानं च सर्व तदृष्टवानृषिः ॥ ६३ ॥
 
 **Translation:** "Manifold treatises united with dharma, artha, and kāma, and the ordering of worldly life — all that the sage beheld."
 
@@ -329,7 +329,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 ## 1.1.78 — The hundred thousand [Anukramaṇikāparva]
 
-> इदं शतसहस्रं तु श्वोकानां पुण्यकर्मणाम्। उपाख्यानैः सह ज्ञेयं श्राव्यं भारतमुत्तमम् ॥ ७८ ॥
+> इदं शतसहस्रं तु श्लोकानां पुण्यकर्मणाम्। उपाख्यानैः सह ज्ञेयं श्राव्यं भारतमुत्तमम् ॥ ७८ ॥
 
 **Translation:** "This work of one hundred thousand verses of righteous deeds, together with its subordinate narratives, is to be known as the supreme Bhārata worthy of recitation."
 

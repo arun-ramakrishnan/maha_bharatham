@@ -21,7 +21,7 @@
 
 ## 1.1.181 — The kingdom stripped [Anukramaṇikāparva]
 
-> यदाऽश्रौषं हतराज्यं युधिष्ठिरं पराजितं सौबलेनाक्षवत्याम्। अन्वागतं भ्रातृभिरप्रमेयै- स्तदा नाशंसे विजयाय संजय ॥ १८१ ॥
+> यदाऽश्रौषं हतराज्यं युधिष्ठिरं पराजितं सौबलेनाक्षवत्याम्। अन्वागतं भ्रातृभिरप्रमेयैस्तदा नाशंसे विजयाय संजय ॥ १८१ ॥
 
 **Translation:** "When I heard that Yudhiṣṭhira, bereft of his kingdom, defeated at the dice game by Subala's son [Śakuni], was accompanied by his immeasurable brothers—then I did not hope for victory, Sañjaya."
 
@@ -57,7 +57,7 @@
 
 ## 1.1.183 — Followed by sages [Anukramaṇikāparva]
 
-> यदाऽश्रौषं स्नातकानां सहस्रै- रन्वागतं धर्मराजं वनस्थम्। भिक्षाभुजां ब्राह्मणानां महात्मनां तदा नाशंसे विजयाय संजय ॥ १८३ ॥
+> यदाऽश्रौषं स्नातकानां सहस्रैरन्वागतं धर्मराजं वनस्थम्। भिक्षाभुजां ब्राह्मणानां महात्मनां तदा नाशंसे विजयाय संजय ॥ १८३ ॥
 
 **Translation:** "When I heard that the King of Dharma, dwelling in the forest, was followed by thousands of high-souled brāhmaṇas, wearers of the *snātaka* vow, eating alms-food—then I did not hope for victory, Sañjaya."
 
@@ -75,7 +75,7 @@
 
 ## 1.1.184 — Joined by ancient sages [Anukramaṇikāparva]
 
-> यदाऽश्रौषं वनवासेन पार्था- न्समागतान्महर्षिभिः पुराणैः। उपास्यमानान्सगणैर्जातसख्यां- स्तदा नारांसे विजयाय संजर्य ॥ १८४ ॥
+> यदाऽश्रौषं वनवासेन पार्थान्समागतान्महर्षिभिः पुराणैः। उपास्यमानान्सगणैर्जातसख्यांस्तदा नारांसे विजयाय संजर्य ॥ १८४ ॥
 
 **Translation:** "When I heard that by forest exile the Pārthas, having met with the ancient great seers, were being attended, their friendship born—then I did not hope for victory, Sañjaya."
 
@@ -128,7 +128,7 @@
 
 ## 1.1.187 — Kirīṭin returns [Anukramaṇikāparva]
 
-> यदाऽश्रौषमसुराणां वधार्थे किरीटिनं यान्तममित्रकर्शनम्। कृतार्थं चाप्यागतं शक्रलोका- त्तदा नाशंसे विजयाय संजय ॥ १८७ ॥
+> यदाऽश्रौषमसुराणां वधार्थे किरीटिनं यान्तममित्रकर्शनम्। कृतार्थं चाप्यागतं शक्रलोकात्तदा नाशंसे विजयाय संजय ॥ १८७ ॥
 
 **Translation:** "When I heard that Kirīṭin [Arjuna], the tormentor of foes, went for the slaughter of the asuras and returned accomplished from Indra's world—then I did not hope for victory, Sañjaya."
 
@@ -252,7 +252,7 @@
 
 ## 1.1.194 — Routed [Anukramaṇikāparva]
 
-> यदाऽश्रौषं मामकानां वरिष्ठा- न्धनंजयेनैकरथेन भग्नान्। विराट्राष्ट्रे वसता महात्मना तदा नाशंसे विजयाय संजय ॥ १९४ ॥
+> यदाऽश्रौषं मामकानां वरिष्ठान्धनंजयेनैकरथेन भग्नान्। विराट्राष्ट्रे वसता महात्मना तदा नाशंसे विजयाय संजय ॥ १९४ ॥
 
 **Translation:** "When I heard that the foremost of my warriors were routed by the high-souled [Arjuna], dwelling as a single chariot-warrior in Virāṭa's kingdom—then I did not hope for victory, Sañjaya."
 
@@ -288,7 +288,7 @@
 
 ## 1.1.196 — Seven akshauhinis [Anukramaṇikāparva]
 
-> यदाऽश्रौषं निर्जितस्याधनस्य प्रन्नाजितस्य स्वजनात्प्रच्युतस्य। अक्षौहिणीः सप्त युधिष्ठिरस्य तदा नाशंसे विजयाय संजय ॥ १९६ ॥
+> यदाऽश्रौषं निर्जितस्याधनस्य प्रव्राजितस्य स्वजनात्प्रच्युतस्य। अक्षौहिणीः सप्त युधिष्ठिरस्य तदा नाशंसे विजयाय संजय ॥ १९६ ॥
 
 **Translation:** "When I heard that seven akshauhinis belonged to Yudhiṣṭhira—though defeated, impoverished, exiled, fallen from his kin—then I did not hope for victory, Sañjaya."
 
@@ -305,7 +305,7 @@
 ---
 ## 1.1.197 — Kṛṣṇa's stride [Anukramaṇikāparva]
 
-> यदाऽश्रौषं माधवं वासुदेवं सर्वात्मना पाण्डवार्थे निविष्टम्। यस्येमां गां विक्रममेकमाहु- स्तदा नाशांसे विजयाय संजय ॥ १९७ ॥
+> यदाऽश्रौषं माधवं वासुदेवं सर्वात्मना पाण्डवार्थे निविष्टम्। यस्येमां गां विक्रममेकमाहुस्तदा नाशांसे विजयाय संजय ॥ १९७ ॥
 
 **Translation:** "When I heard that Mādhava Vāsudeva was wholly committed to the Pāṇḍavas' cause—he of whom they say this earth is but one stride—then I did not hope for victory, Sañjaya."
 

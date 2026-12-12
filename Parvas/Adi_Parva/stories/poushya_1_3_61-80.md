@@ -35,7 +35,7 @@ The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the t
 
 ## 1.3.63 — The multiform colors [Pauṣyaparva]
 
-> युवां वर्णान्विकुरुथो विश्वरूपां- स्तेऽधिक्षियन्ते भुवनानि विश्वा। ते भानवोऽप्यनुसृताश्चरन्ति देवा मनुष्याः क्षितिमाचरन्ति
+> युवां वर्णान्विकुरुथो विश्वरूपांस्तेऽधिक्षियन्ते भुवनानि विश्वा। ते भानवोऽप्यनुसृताश्चरन्ति देवा मनुष्याः क्षितिमाचरन्ति ॥ ६३ ॥
 
 **Translation:** "You two fashion the multiform colors of all forms; they pervade all the worlds; those beams of yours move ever following in course, while gods and mortals move upon the earth."
 
@@ -47,7 +47,7 @@ The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the t
 
 ## 1.3.64 — Homage and the lotus garland [Pauṣyaparva]
 
-> तौ नासत्यावश्विनौ वां महेऽहं स्रजं च यां बिभूथः पुष्करस्य। तौ नासत्वावमृतावृतावृधा- वृते देवास्त्प्रपदे न सूते
+> तौ नासत्यावश्विनौ वां महेऽहं स्रजं च यां बिभूथः पुष्करस्य। तौ नासत्वावमृतावृतावृधावृते देवास्त्प्रपदे न सूते ॥ ६४ ॥
 
 **Translation:** "I offer homage to you two, Nāsatyas and Aśvins, and to the lotus garland that you wear. You Nāsatyas, immortal, augmenters of order — without you the gods cannot attain their appointed share."
 
@@ -59,7 +59,7 @@ The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the t
 
 ## 1.3.65 — The strange embryo [Pauṣyaparva]
 
-> मुखेन गर्भ लभतां युवानौ गतासुरेतत्प्रपदेन सूते। सद्यो जातो मातरमत्ति गर्भ- स्तावश्चिनौ मुञ्चधो जीवसे गाम्
+> मुखेन गर्भ लभतां युवानौ गतासुरेतत्प्रपदेन सूते। सद्यो जातो मातरमत्ति गर्भस्तावश्चिनौ मुञ्चधो जीवसे गाम् ॥ ६५ ॥
 
 **Translation:** "The two youths conceived an embryo through the mouth, whereas the mortal brings it forth by the lower path; straightway the newborn devours its mother — O Aśvins, release unto me sight for life's sake!"
 
@@ -71,7 +71,7 @@ The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the t
 
 ## 1.3.66 — "I cannot praise you" [Pauṣyaparva]
 
-> स्तोतुं न शक्रोमि गुणैर्भवन्तौ । चक्षुर्विहीनः पथि संप्रमोहः। दुर्गेऽहमस्मिन्पतितोऽस्मि कूपे | युवां शरण्यौ शरणं प्रपद्ये
+> स्तोतुं न शक्रोमि गुणैर्भवन्तौ । चक्षुर्विहीनः पथि संप्रमोहः। दुर्गेऽहमस्मिन्पतितोऽस्मि कूपे युवां शरण्यौ शरणं प्रपद्ये ॥ ६६ ॥
 
 **Translation:** "I am unable to praise you as your virtues deserve, bereft of sight and bewildered on the path. I have fallen into this impassable well; I resort to you two, O givers of refuge, for shelter!"
 
@@ -83,7 +83,7 @@ The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the t
 
 ## 1.3.67 — The sweet cake [Pauṣyaparva]
 
-> सौतिरुवाच। एवमृग्भिश्चान्यैरस्तुवत्। इत्येवं तेनाभिष्ट्रतावश्विनावाजग्मतुराहतुश्चे प्रीतौ स्व एष तेऽपूपोशानैनमिति
+> १ सौतिरुवाच। एवमृग्भिश्चान्यैरस्तुवत्। इत्येवं तेनाभिष्ट्रतावश्विनावाजग्मतुराहतुश्चे प्रीतौ स्व एष तेऽपूपोशानैनमिति ॥ ६७ ॥
 
 **Translation:** Sauti said: Thus he praised them with these and other ṛc-verses. Extolled thus, the Aśvins came and said to him: "We are pleased with you; here is a cake for you — eat it!"
 
@@ -131,7 +131,7 @@ The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the t
 
 ## 1.3.71 — Golden teeth [Pauṣyaparva]
 
-> तमश्विनावाहतुः प्रीतौ स्वस्तवानया गुरुभक्त्या। उपाध्यायस्य ते कार्षण्णायसा दन्ता भवतोऽपि हिरण्मया भविष्यन्ति चक्षुष्मांश्च भविष्यसि श्रेयश्चावाप्स्यसीति
+> soaccis) तमश्विनावाहतुः प्रीतौ स्वस्तवानया गुरुभक्त्या। उपाध्यायस्य ते कार्षण्णायसा दन्ता भवतोऽपि हिरण्मया भविष्यन्ति चक्षुष्मांश्च भविष्यसि श्रेयश्चावाप्स्यसीति ॥ ७१ ॥
 
 **Translation:** The Aśvins said to him: "We are well pleased with this devotion of yours to your guru. Your preceptor's teeth are of black iron, but yours shall be of gold; you shall also become sighted, and you shall attain supreme welfare."
 
@@ -203,7 +203,7 @@ The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the t
 
 ## 1.3.77 — Yoked like an ox [Pauṣyaparva]
 
-> स तथेत्युक्त्वा गुरुकुले दीर्घकालं गुरुशुश्रूषणपरोऽवसत्। गौरिव नित्यं गुरुणा धूर्षु नियोज्यमानः शीतोष्णक्षुतृष्णादुःखसहः सर्वत्राप्रतिकूलः स महतात्कालेन गुरुः परितोषं जगाम
+> स तथेत्युक्त्वा गुरुकुले दीर्घकालं गुरुशुश्रूषणपरोऽवसत्। गौरिव नित्यं गुरुणा धूर्षु नियोज्यमानः शीतोष्णक्षत्ृष्णादुःखसहः सर्वत्राप्रतिकूलस्तस्य महतात्कालेन गुरुः परितोषं जगाम ॥ ७७ ॥
 
 **Translation:** Saying "So be it," he dwelt a long time in the guru's household, intent on serving his teacher. Constantly yoked by the guru to the yoke like an ox, bearing the hardships of cold, heat, hunger and thirst, never contrary in anything, after a great length of time the guru became fully satisfied with him.
 
@@ -227,7 +227,7 @@ The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the t
 
 ## 1.3.79 — The teacher who would not yoke others [Pauṣyaparva]
 
-> स उपाध्यायेनानुज्ञातः समावृत्तस्तस्माद्गुरुकुलवासाद्गṛहाश्रमं प्रत्यपद्यत। तस्यापि स्वगृहे वसतस्त्रयः शिष्या बभूवुः स शिष्यान्न किंचिदुवाच कर्म वा क्रियतां गुरुशुश्रूषा वेति। दुःखाभिज्ञो हि गुरुकुलवासस्य शिष्यान्परिक्लेशेन योजयितुं नेयेष
+> स उपाध्यायेनानुज्ञातः समावृत्तस्तस्माद्गुरुकुलवासाट्वहाश्रमं प्रत्यपद्यत। तस्यापि स्वगृहे वसतखयः शिष्या बभूवुः स शिष्यान्न किंचिदुवाच कर्म वा क्रियतां गुरुशुश्रषा वेति। दुःखाभिज्ञो हि गुरुकुलवासस्य शिष्यान्परिक्केशेन योजयितुं नेयेष ॥ ७९ ॥
 
 **Translation:** Permitted by his preceptor, he completed his studentship and entered the householder's stage. He too, dwelling in his own home, had three disciples; yet he never said to them, "Do a task" or "Serve the guru," for, knowing from experience the hardship of life in a guru's house, he did not wish to yoke his pupils to affliction.
 

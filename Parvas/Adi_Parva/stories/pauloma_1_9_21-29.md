@@ -13,7 +13,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 ## 1.9.21 — Yama's grant [Paulomaparva]
 
-> प्रमद्वरा रुरोर्भार्या देवदूत यदीच्छसि। उत्तिष्ठत्वायुषोऽर्धेन रुरोरेव समन्विता
+> प्रमद्धरा रुरोर्भार्या देवदूत यदीच्छसि। उत्तिष्ठत्वायुषोऽर्धेन रुरोरेव समन्विता ॥ २१ ॥
 
 **Translation:** Dharmarāja said: "If you desire it, O divine messenger, let Pramadvarā, the wife of Ruru, rise up endowed with half the lifespan of Ruru himself!"
 
@@ -31,7 +31,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 ## 1.9.22 — She rises as if from sleep [Paulomaparva]
 
-> एवमुक्ते ततः कन्या सोदतिष्ठत्प्रमद्वरा। रुरोस्तस्यायुषोऽर्धेन सुप्तेव वरवर्णिनी
+> एवमुक्ते ततः कन्या सोदतिष्ठत्रमद्धरा। रुरोस्तस्यायुषोऽरधेन सुप्तेव वरवर्णिनी ॥ २२ ॥
 
 **Translation:** Sauti said: Upon these words being spoken, that maiden Pramadvarā of exquisite complexion rose up, endowed with half of Ruru's lifespan, as though merely awakened from sleep.
 
@@ -49,7 +49,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 ## 1.9.23 — Destiny's fine print [Paulomaparva]
 
-> एतदृष्टं भविष्ये हि रुरोरुत्तमतेजसः। आयुषोऽतिप्रवृद्धस्य भार्यार्थेऽर्धमलुप्यत
+> आयुषोऽतिप्रवृद्धस्य भार्यार्थेऽर्धमलुप्यत ॥ २३ ॥
 
 **Translation:** "For this indeed had been foreseen in the destiny of Ruru of supreme splendor: that half of his exceedingly long lifespan would be curtailed for his wife's sake."
 
@@ -85,7 +85,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 ## 1.9.25 — The vow [Paulomaparva]
 
-> स लब्ध्वा दुर्लभां भार्यां पद्मकिञ्जल्कसुप्रभाम्। व्रतं चक्रे विनाशाय जिह्मगानां धृतव्रतः
+> स लब्वा दुर्लभां भार्यां पद्मकिञ्चल्कसुप्रभाम्। ब्रतं चक्रे विनाशाय जिह्मगानां धृतत्रतः ॥ २५ ॥
 
 **Translation:** Having obtained that hard-won wife radiant as lotus-filaments, he, steadfast in his resolve, undertook a vow for the destruction of all crooked-moving serpents.
 
@@ -103,7 +103,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 ## 1.9.26 — Wrath as habit [Paulomaparva]
 
-> स दृष्ट्वा जिह्मगान्सर्वांस्तीव्रकोपसमन्वितः। अभिहन्ति यथासत्त्वं गृह्य प्रहरणं सदा
+> स दृष्ट्टा जिह्मगान्सर्वांस्तीव्रकोपसमन्वितः। अभिहन्ति यथासत्त्वं गृह्य प्रहरणं सदा ॥ २६ ॥
 
 **Translation:** Whenever he beheld any crooked-moving serpents, filled with fierce wrath, he would ever strike them down with all his might, seizing whatever weapon was at hand.
 
@@ -121,7 +121,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 ## 1.9.27 — The aged ḍuṇḍubha [Paulomaparva]
 
-> स कदाचिद्वनं विप्रो रुरुरभ्यागमन्महत्। शयानं तत्र चापश्यड्डुण्डुभं वयसान्वितम्
+> स कदाचिद्धनं विप्रो रुरुरभ्यागमन्महत्। शयानं तत्र चापश्यङ्गुण्डुभं वयसान्वितम् ॥ २७ ॥
 
 **Translation:** One day that Brāhmaṇa Ruru entered a vast forest, and there he beheld an aged ḍuṇḍubha snake lying quietly at rest.
 

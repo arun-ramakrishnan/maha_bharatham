@@ -11,7 +11,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 ---
 
 ## 1.2.261 — The Saṃśaptakas ended [Parvasaṅgrahaparva]
-> संशप्तकावशेषं च कृतं निःशेषमाहवे। | संशप्तकानां वीराणां कोट्यो नव महात्मनाम् ॥ २६१ ॥
+> संशप्तकावशेषं च कृतं निःशेषमाहवे। संशप्तकानां वीराणां कोट्यो नव महात्मनाम् ॥ २६१ ॥
 
 **Translation:** And the remnant of the Saṃśaptakas was utterly wiped out in battle ( _kṛtaṃniḥśeṣam_ _āhave_ ); nine crores of those high-souled Saṃśaptaka heroes _†_ **[1.2.262]** Were dispatched to the abode of Yama ( _prāpitā yama-sādanam_ ) by the diademed Arjuna bursting forth; and the sons of Dhṛtarāṣṭra, as well as the stone-hurling warriors ( _pāṣāṇa-yodhinaḥ_ ), _†_ **[1.2.263]** And the Nārāyaṇa cowherd-warriors, wondrous fighters in combat ( _samare_ _citra-yodhinaḥ_ ); Alambuṣa, Śrutāyus, and the valiant Jalasandha,
 
@@ -27,7 +27,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 ## 1.2.262 — Sent to Yama [Parvasaṅgrahaparva]
 
-> 1 किरीटिनाभिनिष्क्रम्य प्रापिता यमसादनम्। 1 धृतराष्ट्रस्य पुत्राश्च तथा पाषाणयोधिनः ॥ २६२ ॥
+> किरीटिनाभिनिष्क्रम्य प्रापिता यमसादनम्। धृतराष्ट्रस्य पुत्राश्च तथा पाषाणयोधिनः ॥ २६२ ॥
 **Translation:** Were dispatched to the abode of Yama ( _prāpitā yama-sādanam_ ) by the diademed Arjuna bursting forth; and the sons of Dhṛtarāṣṭra, as well as the stone-hurling warriors ( _pāṣāṇa-yodhinaḥ_ ),
 
 **What happens:** Were dispatched to the abode of Yama by the diademed Arjuna bursting forth; and the sons of Dhṛtarāṣṭra, as well as the stone-hurling warriors...
@@ -42,7 +42,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 ## 1.2.263 — The Nārāyaṇa warriors [Parvasaṅgrahaparva]
 
-> | नारायणाश्च गोपालाः समरे चित्रयोधिनः। | अलम्बुषः श्रुतायुश्च जलसन्धश्च वीर्यवान् ॥ २६३ ॥
+> नारायणाश्च गोपालाः समरे चित्रयोधिनः। अलम्बुषः श्रुतायुश्च जलसन्धश्च वीर्यवान् ॥ २६३ ॥
 **Translation:** And the Nārāyaṇa cowherd-warriors, wondrous fighters in combat ( _samare_ _citra-yodhinaḥ_ ); Alambuṣa, Śrutāyus, and the valiant Jalasandha,
 
 **What happens:** And the Nārāyaṇa cowherd-warriors, wondrous fighters in combat; Alambuṣa, Śrutāyus, and the valiant Jalasandha...
@@ -87,7 +87,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 ## 1.2.266 — The Āgneya and Rudra [Parvasaṅgrahaparva]
 
-> 1 आग्रेयं कीर्त्यते यत्र रुद्रमाहात्म्यमुत्तमम्। | व्यासस्य चाप्यागमनं माहात्म्यं कृष्णपार्थयोः ॥ २६६ ॥
+> आग्रेयं कीर्त्यते यत्र रुद्रमाहात्म्यमुत्तमम्। व्यासस्य चाप्यागमनं माहात्म्यं कृष्णपार्थयोः ॥ २६६ ॥
 **Translation:** Wherein the Āgneya weapon is celebrated, along with the supreme majesty of Rudra ( _rudra-māhātmyam_ _uttamam_ ), the arrival of Vyāsa, and the greatness of Kṛṣṇa and Pārtha ( _māhātmyaṃkṛṣṇa-pārthayoḥ_ ).
 
 **What happens:** Wherein the Āgneya weapon is celebrated, along with the supreme majesty of Rudra, the arrival of Vyāsa, and the greatness of Kṛṣṇa and Pārtha.
@@ -192,7 +192,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 ## 1.2.273 — The slayings [Parvasaṅgrahaparva]
 
-> 1 वधः पाण्ड्यस्य च तथा अश्वत्थाम्ना महात्मना। दण्डसेनस्य च ततो दण्डस्य च वधस्तथा ॥ २७३ ॥
+> वधः पाण्ड्यस्य च तथा अश्वत्थाम्ना महात्मना। दण्डसेनस्य च ततो दण्डस्य च वधस्तथा ॥ २७३ ॥
 **Translation:** And the slaying of Pāṇḍya by high-souled Aśvatthāman, and thereafter the slaying of Daṇḍasena and likewise of Daṇḍa;
 
 **What happens:** And the slaying of Pāṇḍya by high-souled Aśvatthāman, and thereafter the slaying of Daṇḍasena and likewise of Daṇḍa.
@@ -206,7 +206,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.274 — Yudhiṣṭhira's peril [Parvasaṅgrahaparva]
-> द्वैरथे यत्र कर्णेन धर्मराजो युधिष्ठिरः। । संशयं गमितो युद्द्धे मिषतां सर्वधन्विनाम् ॥ २७४ ॥
+> द्वैरथे यत्र कर्णेन धर्मराजो युधिष्ठिरः। संशयं गमितो युद्द्धे मिषतां सर्वधन्विनाम् ॥ २७४ ॥
 
 **Translation:** Wherein in single chariot-combat ( _dvairathe_ ) Dharmarāja Yudhiṣṭhira was brought into grave peril by Karṇa in battle ( _saṃśayaṃgamito yuddhe_ ), even as all the bowmen looked on ( _miṣatāṃsarva-dhanvinām_ );
 
@@ -221,7 +221,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.275 — The brothers' wrath [Parvasaṅgrahaparva]
-> अन्योन्यं प्रति च क्रोधो युधिष्ठिरकिरीटिनोः। | यत्रैवानुनयः प्रोक्तो माधवेनार्जुनस्य हि ॥ २७५ ॥
+> अन्योन्यं प्रति च क्रोधो युधिष्ठिरकिरीटिनोः। यत्रैवानुनयः प्रोक्तो माधवेनार्जुनस्य हि ॥ २७५ ॥
 
 **Translation:** And the mutual wrath of Yudhiṣṭhira and the diademed Arjuna ( _anyonyaṃprati_ _ca_ _krodhaḥ_ ), and wherein Mādhava’s gentle conciliation of Arjuna ( _anunayaḥprokto mādhavenārjunasya_ ) is declared.
 
@@ -236,7 +236,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 **Significance:** Entirely Kumbhakonam-only (†).
 
 ## 1.2.276 — The vow fulfilled [Parvasaṅgrahaparva]
-> । प्रतिज्ञापूर्वकं चापि वक्षो दुःशासनस्य च। | भित्त्वा वृकोदरो रक्तं पीतवान्यत्र संयुगे ॥ २७६ ॥
+> प्रतिज्ञापूर्वकं चापि वक्षो दुःशासनस्य च। भित्त्वा वृकोदरो रक्तं पीतवान्यत्र संयुगे ॥ २७६ ॥
 
 **Translation:** And wherein Vṛkodara [Bhīma], true to his vow ( _pratijñā-pūrvakaṃcāpi_ ), tore open Duḥśāsana’s chest in battle and drank his blood ( _raktaṃpītavān yatra saṃyuge_ );
 
@@ -281,7 +281,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 **Significance:** BORI CE 1.2.172.
 
 ## 1.2.279 — Śalya's book [Parvasaṅgrahaparva]
-> । चतुःषष्टिस्तथा श्नोकाः पर्वण्यस्मिन्रकीर्तिताः। अतः परं विचित्रार्थं शल्यपर्व प्रकीर्तितम् ॥ २७९ ॥
+> चतुःषष्टिस्तथा श्लोकाः पर्वण्यस्मिन्रकीर्तिताः। अतः परं विचित्रार्थं शल्यपर्व प्रकीर्तितम् ॥ २७९ ॥
 
 **Translation:** And sixty-four ślokas besides ( _catuḥ-ṣaṣṭis_ _tathā_ _ślokāḥ_ ) are proclaimed in this book. Next is celebrated the Śalyaparva of manifold meaning ( _vicitrārthaṃśalya-parva_ ).
 
@@ -296,7 +296,7 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 **Significance:** BORI CE 1.2.173.
 
 ## 1.2.280 — The commander of the slain [Parvasaṅgrahaparva]
-> हतप्रवीरे सैन्ये तु नेता मद्रेश्वरोऽभवत्। 1 यत्र कौमारमाख्यानमभिषेकस्य कर्म च ॥ २८० ॥
+> हतप्रवीरे सैन्ये तु नेता मद्रेश्वरोऽभवत्। यत्र कौमारमाख्यानमभिषेकस्य कर्म च ॥ २८० ॥
 
 **Translation:** When the army’s foremost heroes had been slain ( _hata-pravīre_ _sainye_ _tu_ ), the Lord of Madra [Śalya] became commander ( _netā_ _madreśvaro_ _’bhavat_ ); wherein are told the narrative of Kumāra ( _kaumāram_ _ākhyānam_ ) and the rite of consecration ( _abhiṣekasya karma ca_ ).
 

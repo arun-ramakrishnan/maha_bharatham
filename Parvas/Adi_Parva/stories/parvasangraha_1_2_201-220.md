@@ -154,7 +154,7 @@ Right here too Sāvitrī proclaimed — and Karṇa's surrender of his earrings 
 
 ## 1.2.214 — Uttarā for Abhimanyu [Parvasaṅgrahaparva]
 
-> विराटेनोत्तरा दत्ता स्रुषा यत्र किरीटिनः। अभिमन्युं समुद्दिश्य सौभद्रमरिघातिनम् ॥ २१४ ॥
+> विराटेनोत्तरा दत्ता स्नुषा यत्र किरीटिनः। अभिमन्युं समुद्दिश्य सौभद्रमरिघातिनम् ॥ २१४ ॥
 
 **Translation:** "Where Uttarā was bestowed by Virāṭa as daughter-in-law unto Kirīṭin, with Abhimanyu, son of Subhadrā and slayer of foes, in view."
 **What happens:** The princess given — not to Arjuna, but his son.
@@ -176,7 +176,7 @@ Right here too Sāvitrī proclaimed — and Karṇa's surrender of his earrings 
 
 ## 1.2.216 — Sixty-seven; two thousand fifty [Parvasaṅgrahaparva]
 
-> सप्तषष्टिरथो पूर्णाः श्वोकानामपि मे शृणु। श्रोकानां द्वे सहस्रे तु श्वोकाः पञ्चाशदेव तु ॥ २१६ ॥
+> सप्तषष्टिरथो पूर्णाः श्लोकानामपि मे शृणु। श्लोकानां द्वे सहस्रे तु श्लोकाः पञ्चाशदेव तु ॥ २१६ ॥
 
 **Translation:** "Sixty-seven full chapters — hear from me also of the ślokas: two thousand ślokas and fifty more."
 **What happens:** 67 chapters, 2,050 verses.

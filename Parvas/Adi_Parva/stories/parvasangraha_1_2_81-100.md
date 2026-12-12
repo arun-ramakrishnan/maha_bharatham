@@ -121,7 +121,7 @@ The catalogue closes the war-books and opens the supplement: the hermitage-dwell
 
 ## 1.2.91 — Ocean churned, sacrifice vowed [Parvasaṅgrahaparva]
 
-> क्षीरोदमथनं चैव जन्मोच्चैःश्रवसस्तथा। यजतः सर्पसत्रेण राज्ञः पारिक्षितस्य च ॥ ९१ ॥
+> क्ीरोदमथनं चैव जन्मोच्चैःश्रवसस्तथा। यजतः सर्पसत्रेण राज्ञः पारिक्षितस्य च ॥ ९१ ॥
 
 **Translation:** "And likewise the churning of the Milk Ocean and the birth of Uccaiḥśravas, as well as the snake-sacrifice performed by the king, son of Parikṣit."
 **What happens:** Amṛta churned, the white horse foaled, Janamejaya's serpent-holocaust vowed.
@@ -187,7 +187,7 @@ The catalogue closes the war-books and opens the supplement: the hermitage-dwell
 
 ## 1.2.97 — The Vasus return [Parvasaṅgrahaparva]
 
-> वसूनां पुनरुत्पत्तिर्भागीरथ्यां महात्मनाम्। शन्तनोर्वेश्मनि पुनस्तेषां चारोहणं दिवि ॥ ९७ ॥
+> वसूनां पुनरुत्पत्िर्भागीरथ्यां महात्मनाम्। शन्तनोर्वेश्मनि पुनस्तेषां चारोहणं दिवि ॥ ९७ ॥
 
 **Translation:** "The rebirth of the high-souled Vasus in Bhāgīrathī in the house of Śantanu, and their ascent back to heaven."
 **What happens:** The eight Vasus born of Gaṅgā to Śantanu, seven drowned back to heaven at once.

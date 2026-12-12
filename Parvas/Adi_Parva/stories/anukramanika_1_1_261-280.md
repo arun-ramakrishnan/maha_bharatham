@@ -184,7 +184,7 @@
 
 ## 1.1.270 — You are learned [Anukramaṇikāparva]
 
-> श्रुतवानसि मेधावी बु्द्धिमन्प्राज्ञसंमतः। येषां शास्त्रानुगा बुद्धिन ते मुह्यन्ति भारत ॥ २७० ॥
+> श्रुतवानसि मेधावी बुद्धिमन्प्राज्ञसंमतः। येषां शास्त्रानुगा बुद्धिन ते मुह्यन्ति भारत ॥ २७० ॥
 
 **Translation:** "You are learned in scripture, retentive, discerning, and esteemed by the wise; those whose minds follow scripture do not get deluded, O Bhārata."
 

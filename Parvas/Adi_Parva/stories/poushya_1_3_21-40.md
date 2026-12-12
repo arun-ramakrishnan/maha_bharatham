@@ -11,7 +11,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.21 — Three disciples [Pauṣyaparva]
 
-> एतस्मिन्न्न्तरे कश्चिटृषिर्धौम्यो नामापोदस्तस्य शिष्याख्यो बभूवुः
+> एतस्मिन्न्तरे कश्चिटृषिर्धौम्यो नामापोदस्तस्य शिष्याख्यो बभूवुः ॥ २१ ॥
 
 **Translation:** In the meantime there was a certain sage named Āpoda Dhaumya; he had three disciples.
 
@@ -23,7 +23,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.22 — The impossible errand [Pauṣyaparva]
 
-> उपमन्युरारुणिर्वैदश्चेति स एकं शिष्यंमारुणिं पाञ्चाल्यं प्रेषयामास गच्छ केदारखण्डं बधानेति
+> उपमन्युरारुणिबैंदश्चेति स एकं शिष्यंमारुणिं पाञ्चाल्यं प्रेषयामास गच्छ केदारखण्डं बधानेति ॥ २२ ॥
 
 **Translation:** Upamanyu, Āruṇi and Veda were they; of them he sent one disciple, Āruṇi of Pañcāla, saying: "Go, mend the breach in the field-dike!"
 
@@ -35,7 +35,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.23 — The water will not be stopped [Pauṣyaparva]
 
-> स उपाध्यायेन संदिष्ट आरुणिः पाञ्चाल्यस्तत्र गत्वा तत्केदारखण्डं ब्द्धुं नाशकत्। स क्लिष्यमानोऽपस्यदुपायं भवत्वेवं करिष्यामीति
+> स उपाध्यायेन संदिष्ट आरुणिः पाञ्चाल्यस्त्र गत्वा तत्केदारखण्डं ब्द्धुं नाशकत्। स क्लिष्यमानोऽपश्यदुपायं भवत्वेवं करिष्यामीति ॥ २३ ॥
 
 **Translation:** Instructed thus by his preceptor, Āruṇi of Pañcāla went there but could not stop up that field-dike. As he struggled, he saw a means: "Very well — this is what I shall do."
 
@@ -59,7 +59,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.25 — "Where has Āruṇi gone?" [Pauṣyaparva]
 
-> एतस्मिन्नन्तरे कश्चिदृषिर्धौंम्यो नामापोदस्तस्य शिष्याख्रयो बभूवुः *[OCR block here repeats the opening of 1.3.21; the question's Sanskrit is not recoverable from the slice — rendered from English.]*
+> ततः कदाचिदुपाध्याय आपोदो धौम्यः शिष्यावपृच्छत् क्व आरुणिः पाञ्चाल्यो गत इति ॥ २५ ॥
 
 **Translation:** After some time the preceptor Āpoda Dhaumya asked his two disciples: "Where has Āruṇi of Pañcāla gone?"
 
@@ -131,7 +131,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.31 — The blessing: Vedas shine forth [Pauṣyaparva]
 
-> यस्माच्च त्वया मद्धचनमनुष्ठितं तस्माच्छ्रेयोऽवाप्स्यसि। सर्वे च ते वेदाः प्रतिभास्यन्ति सर्वाणि च धर्मशाख्राणीति
+> यस्माच्च त्वया मद्धचनमनुष्ठितं तस्माच्छ्रेयोऽवाप्स्यसि। सर्वे च ते वेदाः प्रतिभास्यन्ति सर्वाणि च धर्मशास्त्राणीति ॥ ३१ ॥
 
 **Translation:** "And because my word was carried out by you, therefore you shall attain supreme good. All the Vedas shall shine forth spontaneously to you, and all the Dharmaśāstras as well."
 
@@ -155,7 +155,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.33 — Upamanyu, the second disciple [Pauṣyaparva]
 
-> अथापरः शिष्यस्तस्यैवायोदस्य धौम्यस्योपमन्युर्नाम। | तं चोपाध्यायः प्रेषयामास वत्सोपमन्यो गा रक्षस्वेति
+> अथापरः शिष्यस्तस्यैवायोदस्य धौम्यस्योपमन्युर्नाम। तं चोपाध्यायः प्रेषयामास वत्सोपमन्यो गा रक्षस्वेति ॥ ३३ ॥
 
 **Translation:** Now there was another disciple of that same Āpoda Dhaumya, named Upamanyu. Him the preceptor sent, saying: "Dear boy Upamanyu, tend the cattle!"
 
@@ -203,7 +203,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.37 — Alms must first be presented [Pauṣyaparva]
 
-> मय्यनिवेद्य भैक्ष्यं नोपयोक्तव्यमिति। | स तथेत्युक्तो भैक्ष्यं चरित्वोपाध्यायाय न्यवेदयत्
+> मय्यनिवेद्य भैक्ष्यं नोपयोक्तव्यमिति। स तथेत्युक्तो भैक्ष्यं चरित्वोपाध्यायाय न्यवेदयत् ॥ ३७ ॥
 
 **Translation:** "Begged alms must not be consumed without first presenting them to me." Instructed thus, he went begging and presented the alms to his preceptor.
 
@@ -239,7 +239,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 ## 1.3.40 — The second round [Pauṣyaparva]
 
-> भगवते निवेद्य पूर्वमपरं चरामि तेन वृत्तिं कल्पयामीति तमुपाध्यायः प्रत्युवाच
+> स एवमुक्त उपाध्यायं प्रत्युवाच। भगवते निवेद्य पूर्वमपरं चरामि तेन वृत्तिं कल्पयामीति तमुपाध्यायः प्रत्युवाच ॥ ४० ॥
 
 **Translation:** "Having first presented alms to Your Reverence, I beg a second round, and by that I sustain myself." To him the preceptor replied—
 

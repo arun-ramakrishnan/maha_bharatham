@@ -13,7 +13,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 ## 1.5.21 — The opportunity and the fire [Paulomaparva]
 
-> इदमन्तरमित्येवं हर्तुं चक्रे मनस्तदा। अथाग्निशरणेऽपश्यज्ज्वलन्तं जातवेदसम्
+> इदमन्तरमित्येवं हर्तुं चक्रे मनस्तदा। अथाग्निशरणेऽपश्यज्वलन्तं जातवेदसम् ॥ २१ ॥
 
 **Translation:** "'This is my opportunity!' — thus resolving, he set his mind upon carrying her off. Then, within the fire-sanctuary, he beheld the blazing Jātavedas [Agni]."
 
@@ -49,7 +49,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 ## 1.5.23 — The mouth of the gods [Paulomaparva]
 
-> मुखं त्वमसि देवानां वद पावक पृच्छते। मया हीयं वृता पूर्वं भार्यार्थे वरवर्णिनी
+> मुखं त्वमसि देवानां वद पावक पृच्छते। मया हीयं वृता पूर्व भार्याथे वरवर्णिनी ॥ २३ ॥
 
 **Translation:** "'You are the very mouth of the gods; speak, O Purifier, to one who asks! For of old this fair-complexioned lady was chosen by me for a wife.'"
 
@@ -103,7 +103,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 ## 1.5.26 — The unacceptable claim [Paulomaparva]
 
-> मत्पूर्वभार्यां यदिमां भृगुराप सुमध्यमाम्। असंमतमिदं मेऽद्य हरिष्याम्याश्रमादिमाम्
+> मत्पूर्वभार्यां यदिमां भृगुराप सुमध्यमाम्। असंमतमिदं मेऽ्द्य हरिष्याम्याश्रमादिमाम् ॥ २६ ॥
 
 **Translation:** "'That Bhṛgu obtained this slender-waisted lady who was formerly my wife! This is unacceptable to me today; I shall carry her off from this hermitage!'"
 
@@ -157,7 +157,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 ## 1.5.29 — The accusation renewed [Paulomaparva]
 
-> मत्पूर्वभार्याऽपहता भूगुणाऽनृतकारिणा। सेयं यदि तथा मे त्वं सत्यमाख्यातुमर्हसि
+> मत्पूर्वभार्याऽपहता भूगुणाऽनृतकारिणा। सेयं यदि तथा मे त्वं सत्यमाख्यातुम्हसि ॥ २९ ॥
 
 **Translation:** "'My former wife was carried off by Bhṛgu, the doer of falsehood. If she is indeed such, then you ought to declare the truth unto me.'"
 
@@ -175,7 +175,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 ## 1.5.30 — Speak while I look on [Paulomaparva]
 
-> श्रुत्वा त्वत्तो भूगोर्भार्यां हरिष्याम्याश्रमादिमाम्। जातवेदः पश्यतस्ते वद सत्यां गिरं मम
+> श्रुत्वा त्वत्तो भूगोर्भायां हरिष्याम्याश्रमादिमाम्। जातवेदः पश्यतस्ते वद सत्यां गिरं मम ॥ ३० ॥
 
 **Translation:** "'Having heard from you, I shall carry off Bhṛgu's wife from this hermitage; even while you look on, O Jātavedas, speak a truthful utterance unto me!'"
 
@@ -193,7 +193,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 ## 1.5.31 — Either way, ruin [Paulomaparva]
 
-> तस्यैतद्धचनं श्रुत्वा सप्तर्चिर्दुःखितोऽभवत्। सत्यं वदामि यदि मे शापः स्याद्ब्रह्मवित्तमात्
+> तस्यैतद्धचनं श्रुत्वा सप्तर्चिर्दुःखितोऽभवत्। सत्यं वदामि यदि मे शापः स्याद्भह्मवित्तमात् ॥ ३१ ॥
 
 **Translation:** "Sauti said: 'Hearing these words of his, the Seven-Flamed One became deeply distressed: "If I speak the truth, a curse will fall upon me from that foremost knower of Brahman—""
 
@@ -211,7 +211,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 ## 1.5.32 — Fear of hell [Paulomaparva]
 
-> असत्यं चेदहं ब्रूयां पतिष्ये नरकान्ध्रुवम्। भीतोऽनृताच्च शापाच्च भृगोरित्यब्रवीच्छनैः
+> असत्यं चेदहं ब्रूयां पतिष्ये नरकान्ध्रुवम्। भीतोऽनृताच्च शापाद्य भूगोरित्यब्रवीच्छनैः ॥ ३२ ॥
 
 **Translation:** "'Yet if I utter falsehood, I shall surely fall into the hells!' Thus fearful alike of untruth and of Bhṛgu's curse, he spoke slowly."
 
@@ -247,7 +247,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 ## 1.5.34 — The father's better match [Paulomaparva]
 
-> पित्रा तु भूगवे दत्ता पुलोमेयं यशस्विनी। ददाति न पिता तुभ्यं वरलोभान्महायशाः
+> पित्रा तु भार्गवे दत्ता पुलोमेयं यशस्विनी। ददाति न पिता तुभ्यं वरलोभान्महायशाः ॥ ३४ ॥
 
 **Translation:** "'Rather, this illustrious Pulomā was bestowed upon Bhṛgu by her father; her renowned father did not give her unto you, out of desire for a nobler bridegroom.'"
 

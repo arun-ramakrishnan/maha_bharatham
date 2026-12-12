@@ -44,7 +44,9 @@ Right here the righteous, pathos-born tale of Nala — Damayantī's steadfastnes
 
 ## 1.2.164 — Pilgrimage undertaken [Parvasaṅgrahaparva]
 
-> तीर्थानां च फलप्राप्तिः पुण्यत्वं चापि कीर्तितम्
+> संदेशादर्जुनस्यात्र तीर्थाभिगमनक्रिया। तीर्थानां च फलप्राप्तिः पुण्यत्वं चापि कीर्तितम् ॥ १६४ ॥
+
+ तीर्थानां च फलप्राप्तिः पुण्यत्वं चापि कीर्तितम् ॥ १६४ ॥
 
 **Translation:** "At Arjuna's message, the undertaking of pilgrimage to sacred fords, and the attainment of fruits and sanctity of the tīrthas are proclaimed herein."
 **What happens:** On the exile's word, the camp walks the fords.

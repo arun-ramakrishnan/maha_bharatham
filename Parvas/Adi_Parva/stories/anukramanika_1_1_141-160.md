@@ -112,7 +112,7 @@
 
 ## 1.1.146 — Study of the Vedas [Anukramaṇikāparva]
 
-> तेऽधीत्य निखिलान्वेदाऽ्शाख्राणि विविधानि च। न्यवसन्पाण्डवास्तत्र पूजिता अकुतोभयाः ॥ १४६ ॥
+> तेऽधीत्य निखिलान्वेदाऽ्शास्त्राणि विविधानि च। न्यवसन्पाण्डवास्तत्र पूजिता अकुतोभयाः ॥ १४६ ॥
 
 **Translation:** "Having studied all the Vedas and diverse treatises, those Pāṇḍavas dwelt there, honored, free from fear."
 

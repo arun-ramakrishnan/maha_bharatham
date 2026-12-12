@@ -14,7 +14,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 ---
 
 ## 1.2.321 — The water-libations and Kuntī's revelation [Parvasaṅgrahaparva]
-> तोयकर्मणि चारब्धे राज्ञामुदकदानिके। गूढोत्पन्नस्य चाख्यानं कर्णस्य पृथयात्मनः
+> तोयकर्मणि चारख्धे राज्ञामुदकदानिके। गूढोत्पन्नस्य चाख्यानं कर्णस्य पृथयात्मनः ॥ ३२१ ॥
 
 **Translation:** And when the water-libation rites ( *toya-karmaṇi … udaka-dānike* ) for the fallen kings had begun, the revelation by Pṛthā [Kuntī] of Karṇa as her own secretly born ( *gūḍhotpannasya* ) son.
 
@@ -29,7 +29,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** The Karṇa revelation is the moral centre of the Strīparva: the war's greatest enemy was the family's eldest son.
 
 ## 1.2.322 — The eleventh book named [Parvasaṅgrahaparva]
-> सुतस्यैतदिह प्रोक्तं व्यासेन परमर्षिणा। एतदेकादशं पर्व शोकवैक्लव्यकारणम्
+> सुतस्यैतदिह प्रक्तं व्यासेन परमर्षिणा। एतदेकादशं पर्व शोकवैक्लव्यकारणम् ॥ ३२२ ॥
 
 **Translation:** All this is told herein by the supreme sage Vyāsa. This eleventh book, which induces grief and emotional overwhelm ( *śoka-vaiklavya-kāraṇam* ).
 
@@ -44,7 +44,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** The Strīparva's title in this recension doubles as a reader's advisory.
 
 ## 1.2.323 — The book of tears [Parvasaṅgrahaparva]
-> प्रणीतं सज्जनमनोवैक्लव्याश्रुप्रवर्तकम्। सप्तविंशतिरध्यायाः पर्वण्यस्मिन्प्रकीर्तिताः
+> प्रणीतं सञ्जनमनोवैक्रव्याश्रुप्रवर्तकम्। सप्तविंशतिरध्यायाः पर्वण्यस्मिन्प्रकीर्तिताः ॥ ३२३ ॥
 
 **Translation:** Was composed as a mover of distress and tears in the hearts of the virtuous ( *sajjana-mano-vaiklavyāśru-pravartakam* ). Twenty-seven chapters are proclaimed in this book.
 
@@ -59,7 +59,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** The catalogue preserves an ancient theory of reception: scripture is authenticated by the grief it produces.
 
 ## 1.2.324 — The Strī count sealed [Parvasaṅgrahaparva]
-> श्लोकसप्तशती चापि पञ्चसप्ततिसंयुता। संख्यया भारताख्यानमुक्तं व्यासेन धीमता
+> श्ोकसप्तशती चापि पञ्चसप्ततिसंयुता। संख्यया भारताख्यानमुक्तं व्यासेन धीमता ॥ ३२४ ॥
 
 **Translation:** And seven hundred verses joined with seventy-five [775 verses] by count — thus is this Bhārata narrative told by the wise Vyāsa.
 
@@ -89,7 +89,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** The Śāntiparva's frame is therapeutic: Yudhiṣṭhira's despair is the occasion for the epic's longest teaching.
 
 ## 1.2.326 — The cost of the war [Parvasaṅgrahaparva]
-> घातयित्वा पितॄन्भ्रातॄन्पुत्रान्संबन्धिमातुलान्। शान्तिपर्वणि धर्माश्च व्याख्याताः शारतल्पिकाः
+> घातयित्वा पितृन्भ्रातृन्पत्रान्संबन्धिमातुलान्। शान्तिपर्वणि धर्माश्च व्याख्याताःशारतल्पिकाः ॥ ३२६ ॥
 
 **Translation:** Having caused the slaying of fathers, brothers, sons, kinsmen, and maternal uncles. In the *Śāntiparva* are expounded the *dharmas* of the arrow-bed ( *śāra-talpikāḥ* ).
 
@@ -104,7 +104,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** The phrase *śāra-talpika dharmas* names an entire genre of teaching delivered from a deathbed of weapons.
 
 ## 1.2.327 — Dharmas for the hour of peril [Parvasaṅgrahaparva]
-> राजभिर्वेदितव्यास्ते सम्यग्ज्ञानबुभुत्सुभिः। आपद्धर्माश्च तत्रैव कालहेतुप्रदर्शिनः
+> राजभिर्वेदितव्यास्ते सम्यग्ञानबुभुत्सुभिः। आपद्धर्माश्च तत्रैव कालहेतुप्रदर्शिनः ॥ ३२७ ॥
 
 **Translation:** Which ought to be mastered by kings eager for true discernment ( *samyag-jñāna-bubhutsubhiḥ* ); and therein too are the *dharmas* for times of distress ( *āpad-dharmāḥ* ), illuminating the exigencies of time and circumstance ( *kāla-hetu-pradarśinaḥ* ).
 
@@ -119,7 +119,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** Emergency ethics — the Kauravas' and Pāṇḍavas' wartime compromises — find their theoretical home here.
 
 ## 1.2.328 — The gain of comprehension [Parvasaṅgrahaparva]
-> यान्बुद्ध्वा पुरुषः सम्यक्सर्वज्ञत्वमवाप्नुयात्। मोक्षधर्माश्च कथिता विचित्रा बहुविस्तराः
+> यान्बुद्धा पुरुषः सम्यक्सर्वज्ञत्वमवाप्नुयात्। मोक्षधर्माश्च कथिता विचित्रा बहुविस्तराः ॥ ३२८ ॥
 
 **Translation:** By rightly comprehending which, a person attains comprehensive discernment ( *sarvajñatvam* ); and the *dharmas* of liberation ( *mokṣa-dharmāḥ* ) are also recounted, wondrously varied and of vast scope.
 
@@ -134,7 +134,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** *Mokṣa-dharma* names the sub-book that will carry the epic's most philosophical passages.
 
 ## 1.2.329 — The Śānti chapter count [Parvasaṅgrahaparva]
-> द्वादशं पर्व निर्दिष्टमेतत्प्राज्ञजनप्रियम्। अत्र पर्वणि विज्ञेयमध्यायानां शतत्रयम्
+> द्वादशं पर्व निर्दिष्टमेत्प्राज्ञजनप्रियम्। अत्र पर्वणि विज्ञेयमध्यायानां शतत्रयम् ॥ ३२९ ॥
 
 **Translation:** This twelfth book is designated as dear to the wise ( *prājña-jana-priyam* ). In this book are to be known three hundred chapters.
 
@@ -149,7 +149,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** The count continues into the next verse; the catalogue is mid-arithmetic.
 
 ## 1.2.330 — Three hundred and twenty-nine chapters [Parvasaṅgrahaparva]
-> विंशतिं चैव तथाध्याया नव चैव तपोधनाः। चतुर्दशसहस्राणि तथा सप्तशतानि च
+> विंशच्चैव तथाध्याया नव चैव तपोधाः। चतुर्दशसहस्राणि तथा सप्तशतानि च ॥ ३३० ॥
 
 **Translation:** Together with twenty-nine more chapters [329 in all], O ascetics rich in austerity; and fourteen thousand seven hundred—
 
@@ -164,7 +164,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** 14,700 plus the next verse's 32 gives the Kumbhakonam Śānti total of 14,732.
 
 ## 1.2.331 — The Śānti total and the Anuśāsana announced [Parvasaṅgrahaparva]
-> _[No Sanskrit block in this layer — Kumbhakonam-only † count verse; English rendered from the md/DB.]_
+> सप्तश्लोकास्तथैवात्र पञ्चविंशतिसंख्यया। अत ऊर्ध्वं च विज्ञेयमनुशासनमुत्तमम् ॥ ३३१ ॥
 
 **Translation:** And likewise seven and twenty-five verses by count [14,732 verses herein]. Next after this is to be known the supreme *Anuśāsanaparva*.
 
@@ -179,7 +179,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** This is the only verse in the batch with no recovered Sanskrit (KM-only †); the count reconciles 14,700 + 32.
 
 ## 1.2.332 — Yudhiṣṭhira regains his nature [Parvasaṅgrahaparva]
-> यत्र प्रकृतिमापन्नः श्रुत्वा धर्मविनिश्चयम्। भीष्माद्भागीरथीपुत्रात्कुरुराजो युधिष्ठिरः
+> यत्र प्रकृतिमापन्नः श्रुत्वा धर्मविनिश्चयम्। भीष्माद्ागीरथीपुत्रात्कुरुराजो युधिष्ठिरः ॥ ३३२ ॥
 
 **Translation:** Wherein the Kuru king Yudhiṣṭhira regained his natural composure ( *prakṛtim āpannaḥ* ), having heard the ascertainment of *dharma* from Bhīṣma, son of Bhāgīrathī [Gaṅgā].
 
@@ -194,7 +194,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** This verse is the therapeutic climax of the Śānti frame: despair answered by instruction from the arrow-bed.
 
 ## 1.2.333 — Law, profit, and the fruit of gifts [Parvasaṅgrahaparva]
-> व्यवहारोऽत्र कात्स्न्येन धर्मार्थीयः प्रकीर्तितः। विविधानां च दानानां फलयोगाः प्रकीर्तिताः
+> व्यवहारोऽत्र कात्स्येन धर्मार्थीयः प्रकीर्तितः। विविधानां च दानानां फलयोगाः प्रकीर्तिताः ॥ ३३३ ॥
 
 **Translation:** Herein is proclaimed in its entirety jurisprudence and conduct ( *vyavahāraḥ* ) conducive to *dharma* and *artha*, and the fruitions ( *phala-yogāḥ* ) of manifold gifts are celebrated.
 
@@ -299,7 +299,7 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 **Significance:** Parikṣit's birth is the hinge to the frame story: Janamejaya, his son, will hear the epic.
 
 ## 1.2.340 — Kṛṣṇa revives the child [Parvasaṅgrahaparva]
-> दग्धस्यास्त्राग्निना पूर्वं कृष्णात्संजीवनं पुनः। चर्यायां हयमुत्सृष्टं पाण्डवस्यानुगच्छतः
+> दग्धस्यास्राग्निना पूर्वं कृष्णात्संजीवनं पुनः। चर्यायां हयमुत्सृष्टं पाण्डवस्यानुगच्छतः ॥ ३४० ॥
 
 **Translation:** And the revival ( *sañjīvanam* ) by Kṛṣṇa of him [Parikṣit] who had earlier been scorched by the fire of the missile; and of the Pāṇḍava [Arjuna] following the released sacrificial horse on its circuit ( *caryāyām* )—
 

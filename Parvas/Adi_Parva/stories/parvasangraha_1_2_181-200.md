@@ -11,7 +11,7 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 
 ## 1.2.181 — Ārṣṭiṣeṇa's hermitage; Draupadī urges [Parvasaṅgrahaparva]
 
-> आर्टिटिषेणाश्रमे चैषां गमनं वास एव च। प्रोत्साहनं च पाञ्चाल्या भीमस्यात्र महात्मनः ॥ १८१ ॥
+> आर्टिटिषेणाश्रमे चैषां गमनं वास एव च। १ प्रोत्साहनं च पाञ्चाल्या भीमस्यात्र महात्मनः ॥ १८१ ॥
 
 **Translation:** "And their journey to and sojourn at the hermitage of Ārṣṭiṣeṇa, and herein Pāñcālī's urging of high-souled Bhīma."
 **What happens:** The camp rests at a sage's retreat; Draupadī winds Bhīma up.
@@ -143,7 +143,7 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 
 ## 1.2.193 — Old lore: Indradyumna, Āṅgirasa [Parvasaṅgrahaparva]
 
-> मार्कण्डेयसमास्या च पुराणं परिकीर्त्यते। ऐन्द्र्यम्नामुपाख्यानं तथैवाङ्गिरसं स्मृतम् ॥ १९३ ॥
+> मार्कण्डेयसमास्या च पुराणं परिकीर्त्यते। ऐन्द्रद्युम्नमुपाख्यानं तथैवाङ्गिरसं स्मृतम् ॥ १९३ ॥
 
 **Translation:** "And the ancient lore of the Mārkaṇḍeya-samāsyā is celebrated, along with the narrative of Indradyumna and likewise the Āṅgirasa tale is recorded."
 **What happens:** Purāṇa proper: a king outliving his fame, a sage-line's lore.

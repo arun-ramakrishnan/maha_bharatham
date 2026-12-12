@@ -198,7 +198,7 @@ The praise done, the catalogue begins — and it begins by naming itself. Let th
 
 ## 1.2.58 — Earrings, fire-drill, Virāṭa, the pact [Parvasaṅgrahaparva]
 
-> कुण्डलाहरणं पर्व ततः परमिहोच्यते। आरणेयं ततः पर्व वैराटं तदनन्तरम्। पाण्डवानां प्रवेशश्च समयस्य च पालनम् ॥ ५८ ॥
+> कुण्डलाहरणं पर्व ततः परमिहोच्यते। आरणेयं ततः पर्व वैराटं तदनन्तरम्।। पाण्डवानां प्रवेशश्च समयस्य च पालनम् ॥ ५८ ॥
 
 **Translation:** "Thereafter is declared here the book of the earrings' taking, then the fire-drill book, immediately after that the Vairāṭa — and the Pāṇḍavas' entry and their observance of the pact."
 **What happens:** Karṇa's earrings taken, the kindling-rite, hidden Virāṭa service under oath's terms.

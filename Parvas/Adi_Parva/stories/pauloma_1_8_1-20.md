@@ -71,7 +71,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 ## 1.8.4 — Sauti promises the tale [Paulomaparva]
 
-> तस्य ब्रह्मर्षेरूर्ध्वं सर्वं चरितं भूरितेजसः। विस्तरेण प्रवक्ष्यामि तच्छृणु त्वमशेषतः
+> तस्य ब्रह्मत्रुरोः सर्वं चरितं भूरितेजसः। विस्तरेण प्रवक्ष्यामि तच्छणु त्वमशेषतः ॥ ४ ॥
 
 **Translation:** The entire life-story of that Ruru of abundant splendor, O Brāhmaṇa, I shall now recount in full detail—hear it completely.
 
@@ -161,7 +161,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 ## 1.8.9 — The sage sees her [Paulomaparva]
 
-> कन्याममरगर्भाभां ज्वलन्तीमिव च श्रिया। तां ददर्श समुतृष्टां नदीतीरे महानृषिः
+> कन्याममरगर्भाभां ज्वलन्तीमिव च श्रिया। तां ददर्श समुत्ृष्टां नदीतीरे महानृषिः ॥ ९ ॥
 
 **Translation:** A maiden radiant as the child of an immortal, blazing as it were with splendor—her, cast away upon the riverbank, the great sage beheld.
 
@@ -179,7 +179,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 ## 1.8.10 — Solitary, without kin [Paulomaparva]
 
-> स्थूलकेशः स तेजस्वी विजने बन्धुवर्जिताम्। स तां दृष्ट्वा तदा कन्यां स्थूलकेशो महाद्विजः
+> स्थूलकेशः स तेजस्वी विजने बन्धुवर्जिताम्। स तां दृष्ट्या तदा कन्यां स्थूलकेशो महाद्धिजः ॥ १० ॥
 
 **Translation:** That lustrous Sthūlakeśa [saw her] in that solitary spot, bereft of kinsfolk; beholding that maiden then, Sthūlakeśa, the great twice-born—
 
@@ -251,7 +251,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 ## 1.8.14 — Ruru struck by love [Paulomaparva]
 
-> तामाश्रमपदे तस्य रुरुंदृष्ट्वा प्रमद्वराम्। बभूव किल धर्मात्मा मदनोपहतस्तदा
+> तामाश्रमपदे तस्य रुर्दृष्टा प्रमद्धराम्। बभूव किल धर्मात्मा मदनोपहतस्तदा ॥ १४ ॥
 
 **Translation:** Upon beholding that Pramadvarā in his hermitage-precinct, the righteous-souled Ruru became, as it is told, smitten with love.
 
@@ -269,7 +269,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 ## 1.8.15 — The wooing embassy [Paulomaparva]
 
-> पितरं सखिभिः सोऽथ श्रावयामास भार्गवम्। प्रमतिश्चाभ्ययाचत्तां स्थूलकेशं यशस्विनम्
+> पितरं सखिभिः सोऽध श्रावयामास भार्गवम्। प्रमतिश्चाभ्ययाचत्तां स्थूलकेशं यशस्विनम् ॥ १५ ॥
 
 **Translation:** Through his companions, he then made [his wish] known to his father, the Bhārgava; and Pramati approached the renowned Sthūlakeśa to ask for her hand.
 
@@ -287,7 +287,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 ## 1.8.16 — Bestowed; Bhaga's constellation [Paulomaparva]
 
-> ततः प्रादात्पिता कन्यां रुरवे तां प्रमद्वराम्। विवाहं स्थापयित्वाग्रे नक्षत्रे भगदैवते
+> ततः प्रादात्पिता कन्यां रुरवे तां प्रमद्धराम्। विवाहं स्थापयित्वाग्रे नक्षत्रे भगदैवते ॥ १६ ॥
 
 **Translation:** Thereupon her father bestowed that maiden Pramadvarā upon Ruru, fixing the wedding ahead under the constellation whose presiding deity is Bhaga.
 
@@ -305,7 +305,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 ## 1.8.17 — Playing as the wedding nears [Paulomaparva]
 
-> ततः कतिपयाहस्य विवाहे समुपस्थिते। सखीभिः क्रीडती सार्थं सा कन्या वरवर्णिनी
+> ततः कतिपयाहस्य विवाहे समुपस्थिते। सखीभिः क्रीडती सार्थ सा कन्यावरवर्णिनी ॥ १७ ॥
 
 **Translation:** Then, after a few days had passed, as the wedding drew near, that maiden of exquisite complexion was playing together with her girlfriends—
 
