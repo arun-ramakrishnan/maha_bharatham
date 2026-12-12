@@ -4,7 +4,8 @@ H = helpers
 # for query/exact); eval defaults to Sabha (2, the RRF trial set).
 PARVA ?= 0
 
-.PHONY: help bge-server bge-status bge-stop granite-server granite-status granite-stop query exact eval \
+.PHONY: help llamacpp-start llamacpp-health llamacpp-stop llamacpp-restart \
+        bge-server bge-status bge-stop granite-server granite-status granite-stop query exact eval \
         sana-check sana-apply katha-check katha-fresh katha-query embed-gc \
         doc-fresh doc-query master-query search-fresh \
         ingest-check preflight story-check \
@@ -13,6 +14,10 @@ PARVA ?= 0
 help:
 	@echo "sanathanam tooling (unified store Parvas/database/shlokas.duckdb + katha + doc + git legs):"
 	@echo ""
+	@echo "  make llamacpp-start  Start BOTH embed legs (bge :8734 + granite :8735)"
+	@echo "  make llamacpp-health Health probe both legs: process + port + dims (exit 1 = unhealthy)"
+	@echo "  make llamacpp-stop   Stop both legs (exact PID TERM, 15s port-free wait)"
+	@echo "  make llamacpp-restart  Stop then start both legs"
 	@echo "  make bge-server      Start bge-m3 Q8_0 llama-server leg (:8734, 1024-d)"
 	@echo "  make bge-status      Health probe: process + port + embedding dims"
 	@echo "  make bge-stop        Stop the leg (exact PID TERM)"
@@ -40,6 +45,20 @@ help:
 	@echo "  make maint-check            Read-only health: dead-block census + ingest gate + katha drift"
 	@echo "  make embed-gc               Evict dead embed-cache rows (report-only; APPLY=1 deletes)"
 	@echo "  make snapshot               zstd recovery points into db-backups/ (gitignored)"
+
+# unified toggles: no leg arg = all legs (llama_servers.sh LEGS table is
+# the source of truth for ports/models/dims — flags live there, not here)
+llamacpp-start:
+	$(H)/llama_servers.sh start
+
+llamacpp-health:
+	$(H)/llama_servers.sh status
+
+llamacpp-stop:
+	$(H)/llama_servers.sh stop
+
+llamacpp-restart:
+	$(H)/llama_servers.sh restart
 
 bge-server:
 	$(H)/llama_servers.sh start bge

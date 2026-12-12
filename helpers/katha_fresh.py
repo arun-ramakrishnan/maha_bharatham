@@ -39,8 +39,13 @@ KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 STORIES_GLOB = "**/stories/*.md"
 
 BATCH = int(os.environ.get("KATHA_BATCH", "16"))
-# gentle on the shared :8734 server (Sabhā embed3 also uses it)
-REQUEST_TIMEOUT = 120
+# generous per-POST budget: a full 16-section batch can need ~150s on the
+# 4-core box, and a client timeout makes llama-server DISCARD its in-flight
+# tasks, so a too-tight budget turns every retry into wasted recompute
+# (2026-12-13: 120s wedged the astika_42 batch forever — 5 identical
+# re-posts, zero checkpoints).  Keep KATHA_BATCH sized so the wall stays
+# under this budget.
+REQUEST_TIMEOUT = int(os.environ.get("KATHA_REQUEST_TIMEOUT", "600"))
 SESSION = requests.Session()
 SESSION.trust_env = False  # localhost servers: never route via env http_proxy
 SESSION.headers.update({"Connection": "close"})
