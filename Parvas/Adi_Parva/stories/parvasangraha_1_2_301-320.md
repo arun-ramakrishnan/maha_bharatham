@@ -335,12 +335,17 @@ The block's structural argument is that after the war the only contests left are
 - **Dhṛtarāṣṭra:** grief mixes with murderous impulse; wisdom does not prevent violence.
 - **Vidura:** offers *mokṣa* reasoning where consolation cannot be sentimental.
 - **Yudhiṣṭhira:** closes the sequence with dharmic ritual, tending enemy bodies.
+- **Sātyaki:** the one named survivor besides the Pāṇḍavas (1.2.302) — exceptional archery as a form of refuge.
+- **Kṛtavarman and Kṛpa:** grouped with Aśvatthāman as the night's raiders (1.2.301) — the coreicipants the catalogue records in one breath.
+- **Dhṛṣṭadyumna:** slain offstage, present through his charioteer (1.2.303) — the general whose sūta carries the news that starts the block.
+- **Vyāsa:** party to the mutual curses (1.2.308) — the author inside the scene, cursing and cursed.
+- **Gāndhārī:** wrath, fainting, and appeasement (1.2.317, 1.2.319) — grief as a power even Kṛṣṇa must answer.
 
 ### Themes (301–320)
-- **Survival by refuge:** the Pāṇḍavas live through *kṛṣṇa-balāśraya*, not battlefield dominance.
-- **Grief as political force:** Draupadī's fast and Dhṛtarāṣṭra's embrace both attempt to move the world.
-- **Restraint after apocalypse:** the crest-jewel replaces execution; cremation replaces chaos.
-- **Karuna after slaughter:** the epic names its own emotional turn from night-killing to lament.
+- **Survival by refuge:** the Pāṇḍavas live through *kṛṣṇa-balāśraya*, not battlefield dominance (1.2.301).
+- **Grief as political force:** Draupadī's fast and Dhṛtarāṣṭra's embrace both attempt to move the world (1.2.304, 313–314).
+- **Restraint after apocalypse:** the crest-jewel replaces execution; cremation replaces chaos (1.2.309, 320).
+- **Karuna after slaughter:** the epic names its own emotional turn from night-killing to lament (1.2.312).
 
 ### What comes next (321 onward)
 - Strīparva continues with the full lament on the battlefield, Gāndhārī's curse, and the widening moral accounting after the war.
@@ -350,7 +355,7 @@ _Provenance: Parvasaṅgrahaparva 1.2.301–320 — Kumbhakonam/Southern recensi
 
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 
-Embedding probes deferred (Sabhā embed server saturated). Structural resonances: 1.2.306 (the Brahma-weapon checked) echoes the war's many divine weapons; 1.2.313 (Dhṛtarāṣṭra's violence) answers 1.2.280 (his grief begun); 1.2.320 (the cremations ordered) is the Strīparva's opening action.
+Embedding probes deferred (Sabhā embed server saturated). Structural resonances (all members store verses in this range): 1.2.301 ↔ 1.2.302 (the five sheltered survivors and the one named archer — annihilation and its exceptions in consecutive verses); 1.2.306 ↔ 1.2.307 (the supreme weapon loosed *apāṇḍavāya* and the missile that answers it — escalation and containment adjacent); 1.2.317 ↔ 1.2.319 (the wives' lament and Kṛṣṇa's appeasing of Gāndhārī — grief spoken, then grief answered).
 
 ### Pipeline note
 

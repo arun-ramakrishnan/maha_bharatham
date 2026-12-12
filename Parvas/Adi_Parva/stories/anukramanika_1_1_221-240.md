@@ -9,11 +9,11 @@
 
 ## Storyline
 
-[Anukramaṇikāparva]: Karṇa spares Bhīma, having him in reach; the great warriors refuse to suffer the Saindhava's slaying; the spear from Indra is spent upon Ghaṭotkaca; Droṇa, entered upon the yogic fast, is slain by Dhṛṣṭadyumna; Nakula's single-combat with Aśvatthāman; the Nārāyaṇa missile unleashed and baffled; Bhīma drinks Duḥśāsana's blood; Karṇa, unassailable, is slain; Yudhiṣṭhira conquers Droṇa's son, Duḥśāsana, and Kṛtavarman; Śalya, who vied even with Kṛṣṇa, is slain; the wicked Śakuni, root of the dice-feud, is slain by Sahadeva; Duryodhana, exhausted and alone, stands in the lake; the Pāṇḍavas with Vāsudeva provoke him; he dies unfairly by club, through Vāsudeva's counsel; the night raid on the sleeping Pāñcālas; Aśvatthāman's supreme weapon; the Brahmaśiras pacified; the gem surrendered; the curse upon the womb; the mutual curses of Vyāsa and Keśava; Gāndhārī's grief; the ten survivors; the king's darkness; his faint.
+[Anukramaṇikāparva]: Karṇa spares Bhīma, having him in reach; the great warriors refuse to suffer the Saindhava's slaying; the spear from Indra is spent upon Ghaṭotkaca; Droṇa, entered upon the yogic fast, is slain by Dhṛṣṭadyumna; Nakula's single-combat with Aśvatthāman; the Nārāyaṇa missile unleashed and baffled; Bhīma drinks Duḥśāsana's blood; Karṇa, unassailable, is slain; Yudhiṣṭhira conquers Droṇa's son, Duḥśāsana, and Kṛtavarman; Śalya, who vied even with Kṛṣṇa, is slain; the wicked Śakuni, root of the dice-feud, is slain by Sahadeva; Duryodhana, exhausted and alone, stands in the lake; the Pāṇḍavas with Vāsudeva provoke him; he dies unfairly by club, through Vāsudeva's counsel; the night raid on the sleeping Pāñcālas; Aśvatthāman's supreme weapon; the Brahmaśiras pacified; the gem surrendered; the curse upon the womb; the mutual curses of Vyāsa and Keśava; the king's torment, stripped of sons and grandsons.
 
 **Scene 1 — the decline (221–230):** Karṇa spares Bhīma; the warriors' tolerance; the spear; Droṇa's fast and death; Nakula's duel; the Nārāyaṇa missile; the blood-drinking; Karṇa's death.
 
-**Scene 2 — the end (231–240):** Yudhiṣṭhira's conquests; Śalya; Śakuni; Duryodhana's lake; the unfair club; the night raid; Aśvatthāman's weapon; the Brahmaśiras; the gem; the curse; Gāndhārī; the survivors; the darkness.
+**Scene 2 — the end (231–240):** Yudhiṣṭhira's conquests; Śalya; Śakuni; Duryodhana's lake; the unfair club; the night raid; Aśvatthāman's weapon; the Brahmaśiras; the gem; the womb-curse and the mutual curses of Vyāsa and Keśava; the king's torment.
 
 ---
 
@@ -75,7 +75,7 @@
 
 > यदाऽश्रौषं कर्णघटोत्कचाभ्यां युद्धे मुक्तां सूतपुत्रेण शक्तिम्। यया वध्यः समरे सव्यसाची तदा नाशांसे विजयाय संजय ॥ २२४ ॥
 
-**Translation:** "When I heard that in the duel of Karṇa and Ghaṭotkaca, the son of the Sūta discharged the spear by which S avyasācī [Arjuna] was to be slain in battle—then I did not hope for victory, Sañjaya."
+**Translation:** "When I heard that in the duel of Karṇa and Ghaṭotkaca, the son of the Sūta discharged the spear by which Savyasācī [Arjuna] was to be slain in battle—then I did not hope for victory, Sañjaya."
 
 **What happens:** When I heard that in the duel of Karṇa and Ghaṭotkaca the son of the Sūta discharged the spear by which Savyasācī was to be slain in battle — then I did not hope for victory, Sañjaya.
 
@@ -382,7 +382,7 @@ The killing of Duryodhana (233–235) is the emotional pivot: the father's accou
 **The arc, scene by scene:**
 
 1. **The decline (221–230):** Karṇa's mercy; the warriors' failure; the spear; Droṇa; Nakula; the Nārāyaṇa; the blood; Karṇa's death; Yudhiṣṭhira's conquests.
-2. **The end (231–240):** Śalya; Śakuni; Duryodhana; the lake; the unfair club; the night raid; the weapon; the Brahmaśiras; the gem; the curse; the king's grief.
+2. **The end (231–240):** Śalya; Śakuni; Duryodhana; the lake; the unfair club; the night raid; the weapon; the Brahmaśiras; the gem; the womb-curse and the mutual curses of Vyāsa and Keśava; the king's torment.
 
 **Character studies:**
 
@@ -391,13 +391,27 @@ The killing of Duryodhana (233–235) is the emotional pivot: the father's accou
 - **Duryodhana** — the hidden king, provoked, slain unfairly — the son of the grieving father.
 - **Aśvatthāman** — the avenger of the night, cursed.
 - **Dhṛtarāṣṭra** — the king who condemns even the victories, whose grief is now total.
+- **Bhīma** — spared by Karṇa when within reach, reviled and prodded with the bow's tip (221); later the blood-drinker whom no one can ward off (228).
+- **Ghaṭotkaca** — the dread Rākṣasa upon whom Indra's spear, meant for Arjuna, is spent through Mādhava's diversion (223–224).
+- **Dhṛṣṭadyumna** — the slayer of the fast-practicing Droṇa on his chariot-deck — a deed the verse itself marks as a transgression of dharma (225).
+- **Nakula** — Mādrī's son holding Droṇa's son to an even single-combat, wheeling in the battle-circles (226).
+- **Yudhiṣṭhira** — the king of dharma who conquers Droṇa's son, Duḥśāsana, and Kṛtavarman, then slays the Madra king who vied even with Kṛṣṇa (230–231).
+- **Duḥśāsana** — the brother whose blood Bhīma drinks (228), and one of those Yudhiṣṭhira vanquishes (230).
+- **Śalya** — king of Madra, who ever vied even with Kṛṣṇa; he endures Saindhava's slaying with the old guard (222) and falls to Yudhiṣṭhira (231).
+- **Śakuni** — the root of the dice-feud, mighty in sorcery, slain by Sahadeva (232).
+- **Sahadeva** — the slayer of Śakuni, the feud's end (232).
+- **Kṛtavarman and Kṛpa** — grouped with the old guard who endured Saindhava's slaying (222) and whom Yudhiṣṭhira later conquers (230).
+- **Keśava (Kṛṣṇa, Vāsudeva)** — the counselor whose counsel makes the club-strike unfair (235) and who, with Dvaipāyana, curses Droṇa's son (240).
+- **Dvaipāyana (Vyāsa)** — with Keśava, the author of the mutual imprecations laid on Droṇa's son (240).
+- **Uttarā (Virāṭa's daughter)** — the mother in whose womb the supreme weapon strikes, and the object of Hari's promise "I shall bring him back to life!" (239).
+- **The Pāñcālas and the sons of Draupadī** — the sleeping victims of the night raid (236), whose slaughter the king's own catalogue brands a loathsome deed.
 
 **Themes:**
 
-- **The war's moral nadir:** the night raid, the unfair club, the blood-drinking.
-- **The fall of the great:** every name that once defined the house.
-- **The curse and the promise:** the embryo's death and Hari's revival.
-- **The father's verdict:** even his own side's deeds are condemned.
+- **The war's moral nadir:** the night raid, the unfair club, the blood-drinking (1.1.228, 235–236).
+- **The fall of the great:** every name that once defined the house (1.1.225, 229, 231–233).
+- **The curse and the promise:** the embryo's death and Hari's revival (1.1.237, 239).
+- **The father's verdict:** even his own side's deeds are condemned (1.1.225, 235–236).
 
 **What comes next:** the brief lament of Gāndhārī, the ten survivors, the king's faint, and Sañjaya's long consolation with the roll of ancient kings.
 

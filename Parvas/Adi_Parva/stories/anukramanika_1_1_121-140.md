@@ -9,11 +9,11 @@
 
 ## Storyline
 
-[Anukramaṇikāparva]: the epic now turns from the divine frame to its own material history. Sauti will describe the tree's blossoming: the parvas, their events, all summarized by the Anukramaṇikā chapter. The transmission is recounted: Vyāsa first teaches Śuka, his son, then other worthy disciples, and the counts of the recensions are given — sixty lakhs [600,000] in the world of gods, fifteen hundred-thousand in the Pitṛ world, fourteen in the world of Rākṣasas and Yakṣas, and one hundred-thousand among men. Nārada recites to the gods, Asita Devala to the Pitṛs, Śuka to the Gandharvas, Yakṣas, and Rākṣasas; Vaiśampāyana, the righteous disciple of Vyāsa, causes the great-souled Janamejaya to hear it — and Sauti recites the one hundred-thousand-verse recension now. Then the famous pair of trees: Duryodhana is a tree made of wrath, with Karṇa as trunk, Śakuni as branches, Duḥśāsana as flowers and fruit, and the unwise Dhṛtarāṣṭra as root; Yudhiṣṭhira is a tree made of dharma, with Arjuna as trunk, Bhīmasena as branches, the twins as flowers and fruit, and Kṛṣṇa, Brahmā, and the Brāhmaṇas as root. The block closes with the Pāṇḍavas' origin story in brief: Pāṇḍu's conquests, his deer-hunting calamity, the two mothers' assent to the dharma-ordinance, Kuntī's invocation of Dharma, Vāyu, and Indra, and Mādrī's invocation of the Aśvins.
+[Anukramaṇikāparva]: the epic now turns from the divine frame to its own material history. Sauti will describe the tree's blossoming: the parvas, their events, all summarized by the Anukramaṇikā chapter. The transmission is recounted: Vyāsa first teaches Śuka, his son, then other worthy disciples, and the counts of the recensions are given — Vyāsa composes sixty śata-sahasrāṇi (sixty hundred-thousand, 6,000,000 verses), of which thirty hundred-thousand abide in the world of gods, fifteen hundred-thousand in the Pitṛ world, fourteen in the world of Rākṣasas and Yakṣas, and one hundred-thousand among men. Nārada recites to the gods, Asita Devala to the Pitṛs, Śuka to the Gandharvas, Yakṣas, and Rākṣasas; Vaiśampāyana, the righteous disciple of Vyāsa, causes the great-souled Janamejaya to hear it — and Sauti recites the one hundred-thousand-verse recension now. Then the famous pair of trees: Duryodhana is a tree made of wrath, with Karṇa as trunk, Śakuni as branches, Duḥśāsana as flowers and fruit, and the unwise Dhṛtarāṣṭra as root; Yudhiṣṭhira is a tree made of dharma, with Arjuna as trunk, Bhīmasena as branches, the twins as flowers and fruit, and Kṛṣṇa, Brahmā, and the Brāhmaṇas as root. The block closes with the Pāṇḍavas' origin story in brief: Pāṇḍu's conquests, his deer-hunting calamity, the two mothers' assent to the dharma-ordinance, Kuntī's invocation of Dharma, Vāyu, and Indra, and Mādrī's invocation of the Aśvins.
 
-**Scene 1 — the tree's fruit (121–125):** the Anukramaṇikā as the summary of all parvas; Vyāsa teaches Śuka first; the recension counts — sixty lakhs, fifteen hundred-thousand, fourteen, one hundred-thousand — in the gods' world, the Pitṛs' world, the Rākṣasa-Yakṣa world, and the human world.
+**Scene 1 — the tree's fruit (121–125):** the Anukramaṇikā as the summary of all parvas; Vyāsa teaches Śuka first; the recension counts — sixty hundred-thousand in all, of which thirty abide in the gods' world, fifteen in the Pitṛs' world, fourteen in the Rākṣasa-Yakṣa world, and one hundred-thousand in the human world.
 
-**Scene 2 — the transmission (126–128):** Nārada to the gods, Asita Devala to the Pitṛs, Śuka to the Gandharvas and Yakṣas; Vaiśampāyana to Janamejaya; Sauti recites the one hundred-thousand-verse recension.
+**Scene 2 — the transmission (126–128):** Nārada to the gods, Asita Devala to the Pitṛs, Śuka to the Gandharvas, Yakṣas, and Rākṣasas; Vaiśampāyana to Janamejaya; Sauti recites the one hundred-thousand-verse recension.
 
 **Scene 3 — the twin trees (129–130):** the tree of wrath (Duryodhana: Karṇa, Śakuni, Duḥśāsana, Dhṛtarāṣṭra) and the tree of dharma (Yudhiṣṭhira: Arjuna, Bhīmasena, twins, Kṛṣṇa-Brahmā-Brāhmaṇas).
 
@@ -379,7 +379,7 @@
 
 ## Story Analysis
 
-This block closes the epic's self-account and opens its human story. It is a block of two halves: the transmission of the text, and the origin of the Pāṇḍavas. First, the epic's material history: Vyāsa teaches Śuka, his son, the Anukramaṇikā; then other disciples; and the cosmic recensions are numbered — sixty and thirty hundred-thousand in the divine worlds, fifteen in the Pitṛ world, fourteen in the Rākṣasa-Yakṣa world, and the one hundred-thousand among men that Sauti is now reciting. Nārada, Asita Devala, and Śuka carry the text to the gods, the ancestors, and the semi-divine beings; Vaiśampāyana carries it to Janamejaya; and we, through Sauti, receive the human recension. The frame is complete: the epic we are inside is the one hundred-thousand-verse recension, and its whole chain of reciters has been named.
+This block closes the epic's self-account and opens its human story. It is a block of two halves: the transmission of the text, and the origin of the Pāṇḍavas. First, the epic's material history: Vyāsa teaches Śuka, his son, the Anukramaṇikā; then other disciples; and the cosmic recensions are numbered — sixty hundred-thousand in all, thirty of them abiding in the divine worlds, fifteen in the Pitṛ world, fourteen in the Rākṣasa-Yakṣa world, and the one hundred-thousand among men that Sauti is now reciting. Nārada, Asita Devala, and Śuka carry the text to the gods, the ancestors, and the semi-divine beings; Vaiśampāyana carries it to Janamejaya; and we, through Sauti, receive the human recension. The frame is complete: the epic we are inside is the one hundred-thousand-verse recension, and its whole chain of reciters has been named.
 
 Then the twin trees — the block's most famous image. Duryodhana is a great tree made of wrath, with Karṇa as trunk, Śakuni as branches, Duḥśāsana as blossoms and fruit, and the unwise Dhṛtarāṣṭra as root. Yudhiṣṭhira is a great tree made of righteousness, with Arjuna as trunk, Bhīmasena as branches, the twins as blossoms and fruit, and Kṛṣṇa, Brahmā, and the Brāhmaṇas as root. The allegory is the epic's moral diagram: the same family, two trees, two substances — and the roots tell the whole tale, the blind king below the tree of wrath, the divine below the tree of dharma.
 
@@ -399,13 +399,24 @@ The third movement is the Pāṇḍavas' origin: Pāṇḍu's conquests, his lov
 - **Mādrī** — the second mother, who invokes the Aśvins; her sons are the twins, the blossoms of the tree.
 - **Dhṛtarāṣṭra** — the unwise root of the tree of wrath; his blindness is moral before it is physical.
 - **The sages** — the intermediaries who raise the boys and deliver them to the Kauravas.
+- **Vyāsa (Dvaipāyana)** — the teacher of the summary: he first instructs his son Śuka, then other worthy disciples, and composes the sixty-hundred-thousand-verse saṃhitā apportioned to the worlds (1.1.122–123).
+- **Śuka** — the poet's son and first student, later the reciter who carries the text to the Gandharvas, Yakṣas, and Rākṣasas (1.1.122, 125).
+- **Nārada** — the divine bard who recites the text to the gods (1.1.125).
+- **Asita Devala** — the seer who recites it to the Pitṛs (1.1.125).
+- **Vaiśampāyana** — Vyāsa's righteous disciple, foremost among knowers of the Vedas, who proclaims the human recension to Janamejaya (1.1.126–127).
+- **Janamejaya** — the great-souled son of Parīkṣit, the human end of the transmission chain (1.1.126).
+- **Duryodhana** — the wrath-tree itself, *manyu-maya*: a great tree made of anger, rooted in his unwise father (1.1.129).
+- **Karṇa** — the trunk of the wrath-tree, bearing its branches and blossoms (1.1.129).
+- **Śakuni** — a branch of the wrath-tree (1.1.129).
+- **Duḥśāsana** — the wrath-tree's flourishing flowers and fruit (1.1.129).
+- **Yudhiṣṭhira** — the dharma-tree itself, *dharma-maya*, rooted in Kṛṣṇa, Brahmā, and the Brāhmaṇas (1.1.130).
 
 **Themes:**
 
-- **The text's cosmic transmission:** the recensions in the worlds of gods, Pitṛs, Rākṣasas, and men; the chain of reciters.
-- **The allegory of the two trees:** wrath vs. dharma as the two substances of the same family.
-- **Birth by invocation:** the Pāṇḍavas as mantra-born children of gods — dharma, wind, Indra, the Aśvins.
-- **The forest as origin:** the future kings are raised by ascetics before they enter the palace.
+- **The text's cosmic transmission:** the recensions in the worlds of gods, Pitṛs, Rākṣasas, and men; the chain of reciters (1.1.122–128).
+- **The allegory of the two trees:** wrath vs. dharma as the two substances of the same family (1.1.129–130).
+- **Birth by invocation:** the Pāṇḍavas as mantra-born children of gods — dharma, wind, Indra, the Aśvins (1.1.133–135).
+- **The forest as origin:** the future kings are raised by ascetics before they enter the palace (1.1.131, 136–138).
 
 **What comes next:** the block ends with the Pāṇḍavas' arrival in Hastināpura; the next verses continue their upbringing, their virtues, and the path to the great assemblies — leading to Arjuna's winning of Draupadī, the Rājasūya, and the envy of Duryodhana.
 

@@ -40,7 +40,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 **Word by word:** *vanavāsaṁ prayāteṣu pāṇḍaveṣu mahātmasu* — "on the great-souled Pāṇḍavas' forest-going-forth"; *paurānugamanaṁ caiva* — "and the citizens' after-going"; *dharmaputrasya dhīmataḥ* — "of Dharma's wise son."
 **Imagery, sound & craft:** The opening quarter syncopated (*prayāteṣu*, "on their having set out"): the verse begins mid-march — grammar already walking.
 **The human moment:** A kingdom emptying behind its exiles: love as procession — the citizens' feet voting against the dice.
-**Significance:** The forest-march (Yudhiṣṭhira sends them back, 1.2.144's context): loyalty's futile parade — the first of the Vana's farewells.
+**Significance:** The forest-march: loyalty's futile parade — the first of the Vana's farewells.
 
 ## 1.2.144 — Worshipping the Sun for food [Parvasaṅgrahaparva]
 
@@ -83,7 +83,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 **What happens:** Karṇa urges; Duryodhana plans murder in exile.
 **Word by word:** *karṇaprotsāhanāc caiva* — "and at Karṇa's urging-on"; *dhārtarāṣṭrasya durmateḥ* — "of Dhṛtarāṣṭra's son, the ill-minded"; *vanasthān pāṇḍavān hantum* — "the forest-standing Pāṇḍavas to kill"; *mantro duryodhanasya ca* — "and Duryodhana's counsel."
 **Imagery, sound & craft:** *DURmateḥ* (ill-minded) after *mantra* (counsel): wisdom's word rotted by its adjective — counsel as conspiracy.
-**The human moment:** Thirteen years' exile insufficient: envy demanding murder where cheating already won — hatred's arithmetic never balances.
+**The human moment:** Exile insufficient: envy demanding murder where cheating already won — hatred's arithmetic never balances.
 **Significance:** The Ghoṣayātrā's seed (1.2.55's cattle-march): the "hunting trip" that will humiliate Duryodhana is plotted here as assassination.
 
 ## 1.2.148 — Vyāsa speeds in; Surabhi [Parvasaṅgrahaparva]
@@ -102,21 +102,21 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 > (मैत्रेयागमनं चात्र राज्ञश्चैवानुशासनम्। शापोत्सर्गश्च तेनैव राज्ञो दुर्योधनस्य च ॥ १४९ ॥
 
 **Translation:** "Here too the arrival of Maitreya and his admonition to the king, and the utterance of a curse by him upon King Duryodhana."
-**What happens:** The sage counsels; the prince sneers, slapping his thigh; the sage curses it broken.
+**What happens:** The sage arrives, admonishes the king, and his curse falls upon King Duryodhana.
 **Word by word:** *maitreyāgamanaṁ cātra* — "and Maitreya's coming, here"; *rājñaś caivānuśāsanam* — "and to the king, instruction"; *śāpotsargaś ca tenaiva* — "and curse-release by him"; *rājño duryodhanasya ca* — "on King Duryodhana."
 **Imagery, sound & craft:** *Anuśāsanam … śāpotsargaḥ*: teaching then cursing — instruction's two fates in one verse: accepted counsel or discharged doom.
-**The human moment:** A thigh slapped in contempt, a thigh doomed to breaking: the body keeps the insult's accounts — Bhīma will collect at the maces.
-**Significance:** Maitreya's curse is the war's second mortgage: Duryodhana's thigh pre-broken, thirteen years early.
+**The human moment:** The admonition scorned returns as a curse — counsel's failure converted into fate.
+**Significance:** Maitreya's curse is the war's second mortgage: doom banked in the forest-book against the war-books to come.
 
 ## 1.2.150 — Kirmīra falls; kin stream in [Parvasaṅgrahaparva]
 
 > किर्मीरस्य वधश्चात्र भीमसेनेन संयुगे। वृष्णीनामागमश्चात्र पाञ्चालानां च सर्वशः ॥ १५० ॥
 
 **Translation:** "Here too the slaying of Kirmīra in combat by Bhīmasena, and the arrival of the Vṛṣṇis and of the Pañcālas from all sides."
-**What happens:** Bhīma kills the Rākṣasa brother-avenger; allied clans flood the camp.
+**What happens:** Bhīma slays the Rākṣasa Kirmīra in fair combat; the Vṛṣṇis and Pañcālas arrive from all sides.
 **Word by word:** *kirmīrasya vadhaś cātra* — "and Kirmīra's slaying, here"; *bhīmasenena saṁyuge* — "by Bhīmasena in fair fight"; *vṛṣṇīnām āgamaś cātra* — "and the Vṛṣṇis' coming here"; *pāñcālānāṁ ca sarvaśaḥ* — "and the Pañcālas', from all sides."
 **Imagery, sound & craft:** *Saṁyuge* (in fair fight): the catalogue insists — no ambush this time, a duel; then *sarvaśaḥ* (from all sides): solitude ending in kinship.
-**The human moment:** Hiḍimba's brother avenged upon the avenger: the forest's blood-debt paid current — and the camp filling with cousins as the woods empty of monsters.
+**The human moment:** A monster slain in open combat while kin stream in from all sides: the camp filling with cousins as the woods empty of terrors.
 **Significance:** Kāmyaka's muster: the exile stops being five-and-one-wife and becomes a court-in-waiting — Vṛṣṇis and Pañcālas as the war's advance guard.
 
 ## 1.2.151 — Kṛṣṇa's rage soothed [Parvasaṅgrahaparva]
@@ -138,15 +138,15 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 **What happens:** Draupadī weeps before Kṛṣṇa; Kṛṣṇa answers grief with promise.
 **Word by word:** *paridevanaṁ ca pāñcālyāḥ* — "and Pāñcālī's wailing"; *vāsudevasya sannidhau* — "in Vāsudeva's presence"; *āśvāsanaṁ ca kṛṣṇena* — "and the comforting, by Kṛṣṇa"; *duḥkhārtāyāḥ prakīrtitam* — "of the pain-stricken queen, is proclaimed."
 **Imagery, sound & craft:** *Paridevanam … āśvāsanam*: wailing answered by warming (ā-śvas: to breathe-easy) — grief and relief in balanced nouns.
-**The human moment:** "You will see the Bhārata women weep as I weep": Draupadī's vow of unbound hair — consolation as revenge-promissory-note.
-**Significance:** The Vana's emotional charter: Kṛṣṇa's pledge underwrites thirteen years of patience — every later endurance cites this verse's comfort.
+**The human moment:** A queen's lament answered by God: consolation that steadies grief without erasing it.
+**Significance:** The Vana's emotional charter: Kṛṣṇa's consolation underwrites the forest's patience — every later endurance cites this verse's comfort.
 
 ## 1.2.153 — Saubha slain; households sheltered [Parvasaṅgrahaparva]
 
 > तथा सौभवधाख्यानमत्रैवोक्तं महर्षिणा। सुभद्रायाः सपुत्रायाः कृष्णेन द्वारकां पुरीम् ॥ १५३ ॥
 
 **Translation:** "Likewise the narrative of the slaying of Saubha is told right here by the great sage; and the taking of Subhadrā together with her son by Kṛṣṇa to the city of Dvārakā."
-**What happens:** Śālva's flying fort downed (in Kṛṣṇa's tale); Subhadrā and Abhimanyu conveyed to safety.
+**What happens:** The narrative of Saubha's slaying told by the great sage; Subhadrā and her son taken by Kṛṣṇa to Dvārakā.
 **Word by word:** *tathā saubhavadhākhyānam atraivoktaṁ maharṣiṇā* — "likewise Saubha-slaying's tale, right here told by the great seer"; *subhadrāyāḥ saputrāyāḥ* — "of Subhadrā, with-son"; *kṛṣṇena dvārakāṁ purīm* — "by Kṛṣṇa, to Dvārakā city" (taking).
 **Imagery, sound & craft:** *Atraiva* ("right here"): Kṛṣṇa narrating his own war inside the cousins' exile — story within wandering.
 **The human moment:** The warrior-mother evacuated with her boy: Subhadrā sheltered where Draupadī stays — two queens' opposite exiles, one protected, one enduring.
@@ -182,7 +182,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 **What happens:** Vyāsa comes, pledges, grants Yudhiṣṭhira the *pratismṛti* lore.
 **Word by word:** *samīpaṁ pāṇḍuputrāṇāṁ vyāsasyāgamanaṁ tathā* — "likewise, to Pāṇḍu's sons' nearness, Vyāsa's coming"; *pratiśrutya atha vidyāyā dānaṁ rājño maharṣiṇā* — "having pledged, then of lore the gift, to the king, by the great seer."
 **Imagery, sound & craft:** *Pratiśrutya* ("having assured"): the gift needs a promise first — lore as consolation prize, granted with guarantee.
-**The human moment:** The grandfather arming the grandson who will not fight for thirteen years: knowledge as patience-capital — learn now, use at Kurukṣetra.
+**The human moment:** The sage arming the king with lore for the years ahead: knowledge as patience-capital — learn now, use when it counts.
 **Significance:** The *pratismṛti* (remembrance-lore) will fetch Arjuna's weapons-journey (157–159): Vyāsa's gift is the exile's turning gear.
 
 ## 1.2.157 — To Kāmyaka; Arjuna leaves [Parvasaṅgrahaparva]
@@ -193,7 +193,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 **What happens:** Camp moves to Kāmyaka; Arjuna leaves alone for weapons.
 **Word by word:** *gamanaṁ kāmyake cāpi* — "and the going to Kāmyaka"; *vyāse pratigate tataḥ* — "on Vyāsa's having gone back, then"; *astrahetoḥ vivāsaś ca* — "and for weapons'-sake, the away-dwelling"; *pārthasyāmitatejasaḥ* — "of Pārtha, of measureless fire."
 **Imagery, sound & craft:** *Vivāsa* (away-dwelling): exile within exile — Arjuna's solitude inside the family's solitude, banishment squared.
-**The human moment:** The brothers watching their best bow walk north alone: the camp's sword leaving its sheath — five years of waiting priced in one departure.
+**The human moment:** The brothers watching their best bow walk north alone: the camp's sword leaving its sheath — an absence priced into a single departure.
 **Significance:** The weapons-quest launched (158–159): the Vana's second half is this absence — everything till his return happens *without* Arjuna.
 
 ## 1.2.158 — Kirāta, guardians, weapons [Parvasaṅgrahaparva]
@@ -216,7 +216,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 **Word by word:** *mahendralokagamanaṁ cārthaṁ ca kirīṭinaḥ* — "and Mahendra-world-going, and for weapons'-sake, of the Diademed"; *yatra cintā samutpannā* — "where worry uprose"; *dhṛtarāṣṭrasya bhūyasī* — "of Dhṛtarāṣṭra, immense."
 **Imagery, sound & craft:** *Bhūyasī* ("immense, again-great"): anxiety as crop — sown at the dice (137), reaped at heaven's gate.
 **The human moment:** The old king doing the math: enemy archers collecting god-weapons overhead while his sons feast below — dread as belated accounting.
-**Significance:** Indralokābhigamana expanded; the Prajāgara returns as *cintā* — Dhṛtarāṣṭra's sleeplessness now has five years of cause.
+**Significance:** Indralokābhigamana expanded; the Prajāgara returns as *cintā* — Dhṛtarāṣṭra's dread given its verse.
 
 ## 1.2.160 — Bṛhadaśva visits the afflicted [Parvasaṅgrahaparva]
 
@@ -226,7 +226,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 **What happens:** The sage comes; the king weeps his ruin aloud.
 **Word by word:** *darśanaṁ bṛhadaśvasya* — "Bṛhadaśva's visiting"; *maharṣer bhāvitātmanaḥ* — "of the great seer, self-perfected"; *yudhiṣṭhirasya cārtasya* — "and of afflicted Yudhiṣṭhira"; *vyasane paridevanam* — "in ruin, the wailing."
 **Imagery, sound & craft:** *Bhāvitātman* (cultivated-self) meeting *ārtasya* (afflicted): perfection visiting wreckage — the sage as mirror the king cannot face.
-**The human moment:** Yudhiṣṭhira's famous envy — "Nala lost more and bore it": grief seeking precedent, the sufferer shopping for a worse sufferer.
+**The human moment:** The afflicted king lamenting his calamity before a visiting sage: grief seeking a listener, the sufferer witnessed.
 **Significance:** Nala's tale gets its frame: Bṛhadaśva tells the gambler-king to the gambler-king — narrative as medicine, dosed by a master.
 
 ---
@@ -237,30 +237,42 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 
 **Rage banked, grief aired.** Kṛṣṇa's fury soothed (151), Draupadī's lament heard and answered (152): the batch's emotional center is a pacification and a promise — fury deferred to Kurukṣetra, grief insured by God.
 
-**The absence engine.** Vyāsa's lore (156) sends Arjuna away (157); Kirāta, guardians, Indra (158–159) fill his five years; Dhṛtarāṣṭra's dread (159) and Yudhiṣṭhira's lament (160) fill the camp's. The Vana runs on a missing archer — presence through lack.
+**The absence engine.** Vyāsa's lore (156) sends Arjuna away (157); Kirāta, guardians, Indra (158–159) fill his absence; Dhṛtarāṣṭra's dread (159) and Yudhiṣṭhira's lament (160) fill the camp's. The Vana runs on a missing archer — presence through lack.
 
-**Counting as threshold.** 78 chapters, 2,511 ślokas (141–142): the Sabhā weighed and shelved; the Āraṇyaka announced *mahat* (142) — great, because thirteen years must fit inside.
+**Counting as threshold.** 78 chapters, 2,511 ślokas (141–142): the Sabhā weighed and shelved; the Āraṇyaka announced *mahat* (142) — great, because the exile's years must fit inside.
 
 ### The arc, scene by scene
 
-1. **1.2.141–1.2.145** (1.2) — Seventy-eight chapters; Eleven more; the great third book; The march out; citizens follow.
-2. **1.2.146–1.2.150** (1.2) — Vidura goes, Vidura returns; The forest-murder plot; Vyāsa speeds in; Surabhi.
-3. **1.2.151–1.2.155** (1.2) — Kṛṣṇa's rage soothed; Lament and consolation; Saubha slain; households sheltered.
-4. **1.2.156–1.2.160** (1.2) — Vyāsa's lore; To Kāmyaka; Arjuna leaves; Kirāta, guardians, weapons.
+1. **1.2.141–1.2.145** (1.2) — Seventy-eight chapters; Eleven more; the great third book; The march out; citizens follow; Worshipping the Sun for food; Food by grace; Vidura cast off.
+2. **1.2.146–1.2.150** (1.2) — Vidura goes, Vidura returns; The forest-murder plot; Vyāsa speeds in; Surabhi; Maitreya curses Duryodhana; Kirmīra falls; kin stream in.
+3. **1.2.151–1.2.155** (1.2) — Kṛṣṇa's rage soothed; Lament and consolation; Saubha slain; households sheltered; Sons escorted; Dvaitavana entered; Two dialogues.
+4. **1.2.156–1.2.160** (1.2) — Vyāsa's lore; To Kāmyaka; Arjuna leaves; Kirāta, guardians, weapons; Indra's realm; Dhṛtarāṣṭra's dread; Bṛhadaśva visits the afflicted.
 
 ## Characters
 
 - **Vyāsa** — sprinter (148), pedagogue (156): arriving fast, gifting lore — the author stage-managing both rescue and arming.
-- **Maitreya** — counsellor turned curser (149): instruction's two fates — the thigh doomed where counsel failed.
+- **Maitreya** — counsellor turned curser (149): instruction's two fates — the curse discharged where counsel failed.
 - **Kṛṣṇa** — rage (151), comfort (152), conveyance (153): fury, solace, logistics — the ally as whole government.
 - **Arjuna the absent** — soothed god (151), departed quester (157–159): present in others' verses, gone in his own.
+- **Yudhiṣṭhira** — the son of Dharma whom the citizens follow (143), the afflicted king lamenting before Bṛhadaśva (160): the exile's measure, from procession to lament.
+- **Draupadī** — the grief-struck queen consoled by Kṛṣṇa (152): the forest's sorrow given its audience.
+- **Dhṛtarāṣṭra** — rejector of Vidura's salutary counsel (145), owner of immense dread (159): the king whose refusals return as fear.
+- **Vidura** — speaker of salutary counsel, cast off, recalled (145–146): wisdom exiled and returned.
+- **Duryodhana** — plotter of the forest-murder (147), cursed at Maitreya's visit (149): the forest-books open with his designs.
+- **Karṇa** — instigator of the murder-plot (147): the urging behind the wicked counsel.
+- **Bhīma** — slayer of Kirmīra in fair combat (150): the exile's muscle keeping the forest clear.
+- **Kirmīra** — the Rākṣasa slain in combat (150): one terror cleared as kin stream in.
+- **Subhadrā and Abhimanyu** — mother and son conveyed to Dvārakā (153): the family lodged safely out of the story's way.
+- **Dhṛṣṭadyumna** — escort of Draupadī's sons (154): the ally keeping the children moving.
+- **Bṛhadaśva** — the self-cultivated sage visiting the afflicted (160): Nala's door-bearer.
+- **Śakuni** — winner-by-deceit heard of here (151): the dice's report still traveling.
 
 ## Themes
 
-- Exile housed — food, kin, lore before wonders.
-- Vetoed murder — Vyāsa and Maitreya staying Heaven's hand.
-- Banked fury, aired grief — emotions scheduled.
-- Absence as engine — the missing archer driving all.
+- Exile housed — food, kin, lore before wonders (1.2.144–145, 150, 156).
+- Vetoed murder — Vyāsa and Maitreya staying Heaven's hand (1.2.147–149).
+- Banked fury, aired grief — emotions scheduled (1.2.151–152).
+- Absence as engine — the missing archer driving all (1.2.157–159).
 
 **What comes next:** [1.2.161–180](parvasangraha_1_2_161-180.md) — Nala at length, the pilgrimage circuit, and the forest's middle years.
 
@@ -270,10 +282,9 @@ Forest-march verses (143–150) stand substantially in both recensions; the Sura
 
 **Embedding-confirmed resonances:**
 
-- 1.2.144–145 — Sun-worship and food-grace: textual parallels to the Dhaumya apparatus spreads; the Akṣaya-vessel story echoes here.
-- 1.2.151–152 — rage soothed, lament answered: parallels to the Kṛṣṇa-consolation apparatus commentary.
-- 1.2.157–159 — quest, Kirāta, Indra-realm: self-resonance with the Kairāta/Indraloka apparatus chapter-titles.
-- Colophon counts (141–142) echo 130–131 weakly (≤0.77) — dropped; each book's numbers stand alone.
+- 1.2.147 (the forest-murder plot) ↔ 1.2.149 (Maitreya's curse upon Duryodhana) — the scheme and its check: the plot entered, the sage's answer two verses later.
+- 1.2.152 (Pāñcālī's lament consoled by Kṛṣṇa) ↔ 1.227.42 (Dhṛtarāṣṭra, perceiving his sons' distress, speaks) — grief answered by a witness in both: lament and consoling speech.
+- 1.2.150 (Kirmīra slain in combat) ↔ 1.2.158 (the battle with Mahādeva in Kirāta form) — two forest combats indexed: one won by force, one by endurance.
 
 ---
 

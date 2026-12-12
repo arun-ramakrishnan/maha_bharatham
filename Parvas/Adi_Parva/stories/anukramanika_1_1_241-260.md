@@ -390,19 +390,23 @@ The psychology is precise: the king's despair is answered not by argument but by
 - **Gāndhārī** — the mother stripped of all sons.
 - **Sañjaya** — the counselor whose consolation is the tradition itself.
 - **Nārada / Śvaitra** — the frame of the consolation, the grieving father of old.
+- **Sauti** — the reciter whose own voice frames the scene: he tells how the king lamented, swooned, and was brought back to himself (244, 246).
+- **Dvaipāyana (Vyāsa)** — with Nārada, the authority behind the roll: the sages who spoke of the mighty men born in illustrious royal lineages (249).
+- **Yayāti** — the archetype inside the catalogue: the king whose sacrifice the gods themselves officiated and whose altars marked the earth (255).
+- **Rāma Dāśarathi and Janamejaya** — grouped with the great names of the closing roll: the other epic's hero and the future king stand in the same line of the dead (254).
 
 **Themes:**
 
-- **The common law of Time:** all the mighty pass; the grief is universal.
-- **The liturgy of names:** the catalogue as a form of consolation.
-- **The father's grief:** repeated — Śvaitra, Dhṛtarāṣṭra, and all kings.
-- **The end of hope and its transmutation:** from despair to acceptance.
+- **The common law of Time:** all the mighty pass; the grief is universal (1.1.251, 257).
+- **The liturgy of names:** the catalogue as a form of consolation (1.1.252–254, 258–260).
+- **The father's grief:** repeated — Śvaitra, Dhṛtarāṣṭra, and all kings (1.1.244, 256).
+- **The end of hope and its transmutation:** from despair to acceptance (1.1.245, 248).
 
-**What comes next:** the Anukramaṇikāparva closes; the recital continues with the story of the Kauravas and Pāṇḍavas, the origins of the line, and the transition to the first regular parvas (Āstīka, etc.).
+**What comes next:** the roll-call closes with its last waves of names (261–265), then the moral verdict on the old kings, the doctrine of Time — the Kālavāda — and the king's assent (266–280).
 
 **Recension note:** All of 241–260 are BORI CE-attested (with partial attestations at 246, 249–251, 254). The roll of kings is one of the most stable passages in the chapter.
 
-**Embedding-confirmed resonances:** "sanjaya consoles king" → 1.128.31 (0.762) and "dhritarashtra laments" → 1.129.8 (0.747) are the nearest semantic echoes to this closing sequence; retained as marginal, not promoted.
+**Embedding-confirmed resonances:** 1.1.256 (Nārada consoles Śvaitya, scorched by grief for his son) ↔ 1.227.42 (Dhṛtarāṣṭra, perceiving his sons' distress, speaks) — both seat grief in a father watching his sons. (The earlier labels "sanjaya consoles king" → 1.128.31 and "dhritarashtra laments" → 1.129.8 failed store verification — those verses are Śvetaketu defending his mother and Mādrī invoking Dharma — so the pair was replaced.)
 
 ---
 

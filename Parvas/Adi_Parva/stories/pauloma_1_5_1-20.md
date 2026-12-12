@@ -9,7 +9,7 @@
 
 Śaunaka opens by certifying the chain of transmission: Sauti's father Romaharṣaṇa studied the whole Purāṇa and the Bhārata from Kṛṣṇa Dvaipāyana (Vyāsa); Sauti studied it from his father; and Śaunaka asks first for the Bhārgava lineage. Sauti agrees to recount it, "united with the foundational lore of the Purāṇas." Bhṛgu, the great sage, was born of Brahmā the Self-Existent — in the KM text, specifically from the fire of Varuṇa's sacrifice (verse 8, omitted by BORI CE). His son Cyavana, Cyavana's son Pramati, Pramati's son Ruru by the apsaras Ghṛtācī, and Ruru's son Śunaka — "your ancient forebear," the very Śaunaka listening — complete the genealogy.
 
-Śaunaka then asks why Cyavana is so celebrated. Sauti answers with the story that will occupy the rest of the Adi Parva's first movement: Bhṛgu's beloved wife Pulomā is pregnant with the child who will be Cyavana. While Bhṛgu goes to his ablutions, the Rākṣasa Puloman enters the hermitage — a former suitor of Pulomā, still rankling at her father's choice of Bhṛgu. He welcomes himself with forest fare, desires her, and goes to the fire-sanctuary to interrogate Agni: "You are the mouth of the gods — declare whose wife this is, for I chose her first." In verses 21–36 the fire will be forced to choose between truth and hell, and will tell the truth, sealing his own curse.
+Śaunaka then asks why Cyavana is so celebrated. Sauti answers with the story that will occupy the rest of the Adi Parva's first movement: Bhṛgu's beloved wife Pulomā is pregnant with the child who will be Cyavana. While Bhṛgu goes to his ablutions, the Rākṣasa Puloman enters the hermitage — a former suitor of Pulomā, still rankling at her father's choice of Bhṛgu. Pulomā welcomes him with forest fare; he desires her, and goes to the fire-sanctuary to interrogate Agni: "You are the mouth of the gods — declare whose wife this is, for I chose her first." In verses 21–36 the fire will be forced to choose between truth and hell, and will tell the truth, sealing his own curse.
 
 ---
 
@@ -165,7 +165,7 @@
 
 **What happens:** Cyavana's son is Pramati; Pramati's son by the apsaras Ghṛtācī is Ruru.
 
-**Word-by-word:** *dāyādaḥ* — "heir, son" (the legal word of inheritance); *pramatiḥ nāma dhārmikaḥ* — "Pramati by name, the righteous one"; *abhūt putraḥ* — "there was a son"; *ghṛtācyām* — "from Ghṛtācī," an apsaras; *ruruḥ iti uta* — "Ruru, indeed." BORI CE merges KM 8–9 into a six-quarter verse 1.5.7.
+**Word-by-word:** *dāyādaḥ* — "heir, son" (the legal word of inheritance); *pramatiḥ nāma dhārmikaḥ* — "Pramati by name, the righteous one"; *abhūt putraḥ* — "there was a son"; *ghṛtācyām* — "from Ghṛtācī," an apsaras; *ruruḥ iti uta* — "Ruru, indeed." BORI CE omits KM 8 († vulgate-only) and carries KM 9 as its 1.5.7.
 
 **Imagery, sound & craft:** The genealogy accelerates: one verse, two generations, each with a named mother. The celestial mothers (Ghṛtācī here, Pramadvarā next) keep the line semi-divine.
 
@@ -253,7 +253,7 @@
 
 **Translation:** "When that embryo had taken form within Pulomā, O upholder of Bhṛgu's line, in due time within that righteous wife of even temperament belonging to the illustrious sage—"
 
-**What happens:** As the pregnancy advances, Bhṛgu — called upon to uphold his line — goes out; the sentence continues into verse 15.
+**What happens:** As the pregnancy advances, the verse holds on the address to the listener — *bhṛgūdvaha*, "O you who carry Bhṛgu's line" — before its main clause arrives; Bhṛgu's own departure for his ablution belongs to verse 15.
 
 **Word-by-word:** *tasmin garbhe saṃbhūte* — "when that embryo had come into being"; *pulomāyām* — "in Pulomā"; *bhṛgu-udvaha* — "O you who carry/bear Bhṛgu (his line)" — an address to Sauti or Śaunaka; *samaye* — "at the due time"; *sama-śīlinyām* — "of even/fair disposition"; *dharma-patnyām* — "in his righteous wife"; *yaśasvinaḥ* — "of the illustrious one" (Bhṛgu).
 
@@ -345,9 +345,9 @@
 
 **What happens:** The demon rejoices that his chance has come: Pulomā had once been chosen by him.
 
-**Word-by-word:** *jātam iti abravīt kāryam* — "he said 'the task is born/accomplished'"; *jihīrṣuḥ* — "wanting to carry her off"; *amuditaḥ* — "delighted"; *śubhām* — "the fair one"; *sā hi pūrvam vṛtā tena* — "she was indeed formerly chosen by him"; *pulomnyā tu śuci-smītā* — "by Puloman, the sweetly smiling one."
+**Word-by-word:** *jātam iti abravīt kāryam* — "he said 'the task is born/accomplished'"; *jihīrṣuḥ* — "wanting to carry her off"; *amuditaḥ* — "delighted"; *śubhām* — "the fair one"; *sā hi pūrvam vṛtā tena* — "she was indeed formerly chosen by him"; *pulomnā* — "by that very Puloman"; *śuci-smitā* — "sweetly smiling," the narrator's epithet for Pulomā, the maiden he claims to have chosen.
 
-**Imagery, sound & craft:** **KM-only †** — omitted in BORI CE. The verse gives the demon a *case*: prior choice. The phrase *śuci-smītā* (sweetly smiling) is unexpectedly tender on the lips of a ravisher.
+**Imagery, sound & craft:** **KM-only †** — omitted in BORI CE. The verse gives the demon a *case*: prior choice. The phrase *śuci-smītā* (sweetly smiling) — the narrator's tender epithet for Pulomā — sits strangely against what the demon intends for her.
 
 **The human moment:** He mistakes an old claim for a present right — and the text lets us see the self-deception in his delight.
 
@@ -377,9 +377,9 @@
 
 The chapter opens with a chain of transmission and closes with a demon at the doors of the fire. Between those two frames sits the whole charter of the Bhṛgus: born of Brahmā, and — in the KM vulgate — born specifically from the fire of Varuṇa's sacrifice. That single verse (1.5.8, omitted by BORI CE) is the mythic heart of the Adi Parva's first movement: the priestly line is ritual fire made human, which is why the later conflict with Agni is not a fight between strangers but a family quarrel among flames. The genealogy is then run down to Śaunaka himself — "your ancient forebear" (1.5.10) — so the frame is sealed before the story begins.
 
-The story proper starts with a question about a name: how did Cyavana, "the fallen one," get his name? (1.5.12). The answer is not yet given — it is deferred through the pregnancy of Pulomā (1.5.13–14) to the moment Bhṛgu leaves for his ablutions and Puloman arrives (1.5.15). From that instant, the chapter is a study in competing claims. The demon's desire is described as *hṛcchaya* — heart-born, a madness (1.5.16) — yet he immediately recruits a legal argument: Pulomā was first chosen by him, and her father gave her falsely to Bhṛgu (1.5.19, 24). Pulomā, for her part, is characterized entirely by courtesy and blamelessness: she welcomes him as a guest with forest fare (1.5.17), and the narrator calls her *aninditā* twice. The moral asymmetry is installed before either side speaks to Agni.
+The story proper starts with a question about a name: how did Cyavana, "the fallen one," get his name? (1.5.12). The answer is not yet given — it is deferred through the pregnancy of Pulomā (1.5.13–14) to the moment Bhṛgu leaves for his ablutions and Puloman arrives (1.5.15). From that instant, the chapter is a study in competing claims. The demon's desire is described as *hṛcchaya* — heart-born, a madness (1.5.16) — yet he immediately recruits a legal argument: Pulomā was first chosen by him, and the grievance still rankles (1.5.19–20). Pulomā, for her part, is characterized entirely by courtesy and blamelessness: she welcomes him as a guest with forest fare (1.5.17), and the narrator calls her *aninditā* twice. The moral asymmetry is installed before either side speaks to Agni.
 
-Then the demon goes to the fire-sanctuary and puts the question to Agni "by cosmic truth" (1.5.21–22): whose wife is she? He invokes Agni as the gods' mouth (1.5.23), as the dweller within all beings and witness to merit and sin (1.5.28), and demands a truthful word even while he watches (1.5.30). The question seems simple; it is actually a trap. Agni is caught between two duties — truth to the questioner and loyalty to Bhṛgu, whose curse he fears (1.5.31–32). The rest of the chapter (21–36) is that dilemma unfolding, and the resolution — Agni tells the truth, distinguishing the demon's uncovenanted choice from Bhṛgu's ritual marriage (1.5.33–36) — will save his honesty and cost him his nature. The seed of the curse is planted in a fire-sanctuary, in a question asked *ṛtena*, by truth.
+The demon's elation completes the setup: he exclaims that his purpose is accomplished, eager to carry her off (1.5.18–19), because of old the sweetly smiling maiden had been chosen by him — a claim the KM text lets rankle in his heart without end (1.5.19–20). The trial of that claim — the demon's interrogation of Agni in the fire-sanctuary and the fire's verdict — belongs to the next render (1.5.21–36); what this block plants is the litigation itself, a grievance that will be argued by truth in the presence of fire.
 
 ### The arc, scene by scene
 
@@ -398,13 +398,16 @@ Then the demon goes to the fire-sanctuary and puts the question to Agni "by cosm
 - **Pulomā** — beloved wife, pregnant, courteous, blameless; the object of competing claims who will later be the decisive witness (1.6.12).
 - **Puloman** — the former suitor: desire disguised as a legal claim; the KM recension makes him tragic, BORI CE leaves him merely criminal.
 - **Agni** — not yet speaking, already the requested witness; his dilemma is prepared by every invocation of him as truth's mouth.
+- **The Bhārgava line (grouping: Cyavana, Pramati, Ruru, Śunaka)** — the genealogy of 1.5.8–11: Bhṛgu's beloved son Cyavana — the very name whose story Śaunaka requests (1.5.12) — then Cyavana's heir Pramati, Pramati's son Ruru by the Apsaras Ghṛtācī (1.5.9), and Ruru's son Śunaka by Pramadvarā, veda-pāragaḥ, "your ancient forebear" (1.5.10–11).
+- **The transmission chain (grouping: Vyāsa, Vaiśampāyana, Romaharṣaṇa)** — the authorities named in 1.5.1 and 1.5.4: Kṛṣṇa Dvaipāyana (Vyāsa), from whom Romaharṣaṇa studied the whole Purāṇa and Bhārata; the eminent Brāhmaṇas headed by Vaiśampāyana who recited it; and Romaharṣaṇa, Sauti's father.
+- **Brahmā and Varuṇa (grouping: the fire-charter)** — the Self-Existent from whom Bhṛgu is born (1.5.7) and the lord in whose sacrifice's fire that birth takes place (1.5.7–8, † KM-only).
 
 ### Themes
 
 - **Transmission and authority** — the text is certified before it is told (1.5.1–6).
 - **Fire-born lineage** — Bhṛgu from Varuṇa's sacrifice; the Bhārgavas as fire made human (1.5.8, † KM-only).
-- **Truth as character** — *satya-vādī* heads the ideal sage's portrait and becomes the plot's engine (1.5.11, 22–36).
-- **Prior claim versus ritual right** — the demon's *pūrvam vṛtā* against Bhṛgu's *veda-dṛṣṭena karmaṇā* (1.5.19, 35).
+- **Truth as character** — *satya-vādī* heads the ideal sage's portrait, the very virtue the fire-trial will test (1.5.11).
+- **Prior claim as grievance** — the demon's *pūrvam vṛtā*, an old choice remembered without end (1.5.19–20).
 - **Guest-right violated** — Pulomā welcomes the *abhyāgata* with forest fare; the predator repays hospitality with abduction (1.5.17–18).
 
 **What comes next:** [1.5.21–36](pauloma_1_5_21-36.md) — the demon questions Agni in the fire-sanctuary; the god, fearing both hell and Bhṛgu's curse, tells the truth and seals his fate.
@@ -413,12 +416,13 @@ Then the demon goes to the fire-sanctuary and puts the question to Agni "by cosm
 
 KM 1.5.1 is a six-quarter verse whose middle line is vulgate-only (†); BORI CE reads four quarters and *lomaharṣaṇe*. KM 1.5.8 (Bhṛgu's fire-birth) and KM 19–20 (the demon's prior claim and rankling grievance) are **entirely omitted by BORI CE** — the most consequential recension difference in the chapter: without them the fire-birth charter vanishes and the demon is a ravisher, not a litigant. KM 6 spans CE 1.5.5–6; KM 9 → CE 1.5.7; KM 12 → CE 1.5.10. Sanskrit pages 380–386; verses 16–20 were corrected from raw OCR on 2026-12-07.
 
-### Embedding-confirmed resonances
+### Structural resonances (embedding retrieval deferred)
 
-- 1.8.1 (sim 0.825) — the exact continuation: "Cyavana begot upon Sukanyā… Pramati… Ruru… Śunaka" — Sauti's own later recitation of the same lineage.
-- 1.6.9 (sim 0.835) — the Cyavana–Sukanyā narrative (ch. 6) — the lineage's next chapter.
-- 1.2.2 (sim 0.817) — the Parvasaṅgraha summary — the epic's own table of contents, confirming this genealogy is the epic's spine.
-- 1.59.1 / 1.58.4 / 1.16.1 — the recurring Śaunaka–Sauti frame echoes.
+- Store-verified in-range pairs (both members in 1.5.1–20); embedding retrieval was not computed for this block:
+- 1.5.1 ↔ 1.5.4–5 — the certification mirrored: Śaunaka asks what Sauti's father studied from Kṛṣṇa Dvaipāyana (1); Sauti answers with his chain — "studied by my father, and thereafter thoroughly by me" (4–5) — question and credential in the same terms.
+- 1.5.10 ↔ 1.5.12 — the forebear and the question: Śunaka named "your ancient forebear" (10) is the listener who then asks how Cyavana's name became celebrated (12) — genealogy turned into curiosity.
+- 1.5.13 ↔ 1.5.15 — the pregnancy and the absence: the embryo conceived in Pulomā (13) is the state Bhṛgu leaves unguarded when he goes out for his ablution (15) — the vulnerability the plot exploits.
+- 1.5.17 ↔ 1.5.19 — the welcome and the claim: Pulomā graciously welcomes the guest with forest fare (17); the guest answers with a rankling prior choice of her (19) — hospitality repaid with litigation.
 
 ---
 

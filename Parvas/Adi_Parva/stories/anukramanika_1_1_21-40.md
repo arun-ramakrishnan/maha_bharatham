@@ -422,9 +422,9 @@ The block closes with the epic's theory of its own transmission. Poets past, pre
 
 ### Embedding-confirmed resonances
 
-- 1.1.16–20 — the frame's first movement: Sauti's answer at the sacrifice, mirrored in this block's request and vow.
-- 1.1.29–31 — the Vedāntic invocation, echoed later in the epic's philosophical books.
-- 1.1.40 — Vyāsa's composition scene, the origin recalled in the epic's colophons.
+- 1.1.27 ↔ 1.1.16–18 — the request names the very scene the frame told: "which Vaiśampāyana accurately recited for King Janamejaya when questioned at the sacrificial session by Dvaipāyana's command" (1.1.27) restates the frame's sarpa-satra recitation (1.1.16–18).
+- 1.1.29–31 ↔ 1.1.2 — the Vedāntic invocation of the Primeval Person beyond being and non-being echoes the opening hymn to Nārāyaṇa, "untouched by the three guṇas... unborn, all-pervading" (1.1.2) — the same transcendent Lord saluted twice.
+- 1.1.40 ↔ 1.1.8 — Vyāsa's composition scene on the darbha mat at the Himālaya's foot is the origin of what Sauti credentials himself with: "I know all the narratives composed by Vyāsa" (1.1.8).
 
 ---
 

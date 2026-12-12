@@ -243,10 +243,10 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 ### The arc, scene by scene
 
-1. **1.2.121–1.2.125** (1.2) — Entering for the Brahmin; The compact honored; Ulūpī; Fords, a son, five freed.
-2. **1.2.126–1.2.130** (1.2) — Gifts and Abhimanyu; Draupadī's sons; stroll by the Yamunā; Discus, bow, burning, rescues.
-3. **1.2.131–1.2.135** (1.2) — Eight thousand eight hundred eighty-four; The second book: Sabhā; Nārada's worlds, Rājasūya, Jarāsandha.
-4. **1.2.136–1.2.140** (1.2) — Mocked on the hall floor; Fury, dice, Śakuni wins; Boat from the sea.
+1. **1.2.121–1.2.125** (1.2) — Entering for the Brahmin; The compact honored; Ulūpī; Fords, a son, five freed; Crocodiles and the Prabhāsa meeting; Subhadrā won.
+2. **1.2.126–1.2.130** (1.2) — Gifts and Abhimanyu; Draupadī's sons; stroll by the Yamunā; Discus, bow, burning, rescues; Mandapāla's sons; the first book sealed; Two hundred twenty-seven chapters.
+3. **1.2.131–1.2.135** (1.2) — Eight thousand eight hundred eighty-four; The second book: Sabhā; Nārada's worlds, Rājasūya, Jarāsandha; Girivraja freed; quarters conquered; Tribute, argha, Śiśupāla.
+4. **1.2.136–1.2.140** (1.2) — Mocked on the hall floor; Fury, dice, Śakuni wins; Boat from the sea; Hauled out; called back; Beaten, exiled; Sabhā told.
 
 ## Characters
 
@@ -254,13 +254,26 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 - **Duryodhana** — mocked (136), furious (137), pardoned-then-relapsed (139): envy as plot-engine, shame as fuel.
 - **Dhṛtarāṣṭra the wise-too-late** — boat-hauler (138–139): wisdom that rescues and cannot restrain.
 - **Draupadī** — sons' mother (127), dice-stake (137), sea-boat (138): the batch's still center, around which men gamble.
+- **Kṛṣṇa** — met at Prabhāsa (124), gift-giver (126), stroller by the Yamunā (127), conqueror who frees Girivraja (134): the ally threaded through exile's roads.
+- **Subhadrā** — won (125), mother of Abhimanyu (126): the marriage that yields the heir.
+- **Abhimanyu** — born (126): the son whose arrival follows his mother's winning.
+- **Ulūpī** — the Nāga union (122): water-kin giving the exile a son.
+- **Babhruvāhana** — born of the fords (123): one more son indexed on the road.
+- **Nārada** — worlds-shower before the Rājasūya (133): the sage whose tales provoke the conquest.
+- **Jarāsandha** — slain (133): the obstacle between the hall and the rite.
+- **Śiśupāla** — slain at the argha (135): the insult crowning the consecration.
+- **Bhīma** — hall-floor mocker (136): the remembered insult re-enacted.
+- **Śakuni** — the dice's winner (137): skill in deceit as the hall's engine.
+- **Vyāsa** — counter of 227 chapters and 8,884 ślokas (130–131): the author as auditor.
+- **Maya** — freed from the flames (128): the asura architect owed by fire.
+- **Māṇḍapāla** — father of the bird-sons (129): a sage's parenthood sung.
 
 ## Themes
 
-- Covenant enforced — vows as exile-machines.
-- Exile as curriculum — wandering that arms.
-- Hall built, hall bet — architecture gambled.
-- Rescue revoked — freedom re-diced.
+- Covenant enforced — vows as exile-machines (1.2.121–122).
+- Exile as curriculum — wandering that arms (1.2.122–128).
+- Hall built, hall bet — architecture gambled (1.2.132, 136–137).
+- Rescue revoked — freedom re-diced (1.2.138–139).
 
 **What comes next:** [1.2.141–160](parvasangraha_1_2_141-160.md) — the forest years indexed (Kairāta through Sāvitrī) and the catalogue's turn toward the war-books' muster.
 
@@ -270,10 +283,8 @@ The Ādi-colophon numbers (130–131) vary by recension and manuscript — KM's 
 
 **Embedding-confirmed resonances:**
 
-- 1.2.128 — discus, bow, Khāṇḍava, Maya, serpent: self-resonance with the Vana apparatus spreads (now granite-complete); the burn-index echoes the burn-spreads.
-- 1.2.132–136 — hall, Nārada, Digvijaya, Rājasūya, mockery: textual parallels to the Sabha apparatus chapter-titles (granite-embedded).
-- 1.2.137–140 — dice, boat, rematch, exile: parallels to the Dyūta/Anudyūta apparatus commentary.
-- Colophon counts (130–131) echo 84–85 weakly (≤0.77) — dropped; numbers resonate with numbers only.
+- 1.2.125 (Subhadrā won) ↔ 1.247.62 (Subhadrā brings forth the hero Abhimanyu) — the winning and the heir it produces.
+- 1.2.136 (mocked on the hall floor) ↔ 1.2.140 (beaten, exiled) — the insult and the exile it detonates: the Sabhā-index opened and closed by one man's pride.
 
 ---
 

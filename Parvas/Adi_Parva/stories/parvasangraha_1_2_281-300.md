@@ -7,7 +7,7 @@
 
 ## Storyline
 
-The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śalya killed by Yudhiṣṭhira, Śakuni slain by Sahadeva, Duryodhana hiding in the lake, the mace-duel, Balarāma's arrival, and the shattering of Duryodhana's thighs — 59 chapters and 3,220 ślokas. The tenth book, the Sauptika, then follows Duryodhana's vow, the three survivors gathered at the banyan tree, the lesson of the owl and the crow, the Rākṣasa posted at the camp-gate, the propitiation of Rudra, and the massacre of the sleeping Pāñcālas.
+The ninth book, the Śalya, recounts the destruction of the foremost Kurus: Śalya killed by Yudhiṣṭhira, Śakuni slain by Sahadeva, Duryodhana hiding in the lake, the mace-duel, Balarāma's arrival, and the shattering of Duryodhana's thighs — 59 chapters and 3,220 ślokas. The tenth book, the Sauptika, then follows the vow of Droṇa's son — Aśvatthāman, firm in fury, swearing that he will not unfasten his armor until he has slain the Pāñcālas led by Dhṛṣṭadyumna and the Pāṇḍavas with their ministers — the three survivors gathered at the banyan tree, the lesson of the owl and the crow, the Rākṣasa posted at the camp-gate, the propitiation of Rudra, and the massacre of the sleeping Pāñcālas.
 ---
 
 ## 1.2.281 — The battles recounted [Parvasaṅgrahaparva]
@@ -322,11 +322,11 @@ First, the Śalya book (281–290): the battles and the destruction of the Kurus
 
 ### Character studies [Parvasaṅgrahaparva]
 
-Duryodhana passes through the batch as the lake-hider and the thigh-broken king whose last words launch the night. Aśvatthāman is the book's dark center: the grieving son whose vow becomes massacre, whose propitiation of Rudra sanctifies it. Yudhiṣṭhira and Bhīma carry the mace-duel's moral weight — the taunts, the foul blow, the vow fulfilled. Śalya and Śakuni fall as the war's last score. Balarāma's brief arrival — the witness who leaves in anger — frames the duel's ethics.
+Duryodhana passes through the batch as the lake-hider and the thigh-broken king whose last words launch the night. Aśvatthāman is the book's dark center: the grieving son whose vow becomes massacre, whose propitiation of Rudra sanctifies it. Yudhiṣṭhira and Bhīma carry the mace-duel's moral weight — the taunts, the foul blow, the vow fulfilled. Śalya and Śakuni fall as the war's last score. Balarāma's brief arrival — the witness who leaves in anger — frames the duel's ethics. Sahadeva takes Śakuni in battle — the dice-player paid by the youngest of the five (1.2.282). Kṛtavarman and Kṛpa complete the three chariot-warriors who approach the blood-drenched king at evening (1.2.292). Dhṛṣṭadyumna is twice named — the leader of the Pāñcālas in Aśvatthāman's oath (1.2.294) and first among the sleeping slain (1.2.300). Rudra, three-eyed Virūpākṣa, is the god swiftly propitiated once the camp-gate Rākṣasa neutralizes the weapons (1.2.298–299).
 
 ### Themes [Parvasaṅgrahaparva]
 
-The ruling theme is *the turn from day to night*: the Śalya book's daylight duels become the Sauptika's night-killing. Second, *the vow and its cost*: Aśvatthāman's vow, like Bhīma's, shapes the slaughter. Third, *trust betrayed*: the sleeping, trusting Pāñcālas — the massacre is a crime against the night's peace. Fourth, *the divine sanction of horror*: Rudra's propitiation, the Rākṣasa, the sky-filling form — the mythic frame that makes the massacre a sacrifice.
+The ruling theme is *the turn from day to night*: the Śalya book's daylight duels become the Sauptika's night-killing (1.2.287–288, 296–297, 300). Second, *the vow and its cost*: Aśvatthāman's oath — unarmored until the Pāñcālas and the Pāṇḍavas with their ministers fall — sets the massacre in motion (1.2.293–294). Third, *trust betrayed*: the sleeping, trusting Pāñcālas — the massacre is a crime against the night's peace (1.2.300). Fourth, *the divine sanction of horror*: Rudra's propitiation, the Rākṣasa, the sky-filling form — the mythic frame that makes the massacre a sacrifice (1.2.298–299).
 
 ### What comes next [Parvasaṅgrahaparva]
 
@@ -338,7 +338,7 @@ The batch mixes attested and Southern-only verses. Attested (BORI CE): 281 (1.2.
 
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 
-Embedding probes deferred (Sabhā embed server saturated). Structural resonances: 1.2.283–288 (the lake and the mace-duel) form the war's true end, echoed in the Strī book's lament; 1.2.291–300 (the Sauptika) is the direct prelude to the night-massacre episode itself; 1.2.296 (the owl and crow) is the book's most-quoted parable.
+Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, both members in the store: 1.2.282 ↔ 1.2.287–288 — the war's last duels: Śalya falls to Yudhiṣṭhira and Śakuni to Sahadeva (282), as the mace-duel ends with Duryodhana's thighs shattered (287–288) — the leaders falling one by one. 1.2.283 ↔ 1.2.284–285 — the concealment and its breach: Suyodhana enters the lake and congeals the waters (283), until the hunters' tidings and the taunting words of Dharmarāja bring him up from it (284–285). 1.2.293–294 ↔ 1.2.300 — the vow and its dark keeping: Droṇa's son, firm in fury, vows not to unfasten his armor until the Pāñcālas and Pāṇḍavas fall (293–294), and the sleeping, trusting Pāñcālas led by Dhṛṣṭadyumna and the sons of Draupadī are slain (300) — the oath kept in the worst way. 1.2.296 ↔ 1.2.297 — the omen and the resolve: many crows slain by an owl in the night (296); brooding on his father's slaying, Droṇa's son sets his mind on the sleeping Pāñcālas (297) — the parable become plan.
 
 ### Pipeline note [Parvasaṅgrahaparva]
 

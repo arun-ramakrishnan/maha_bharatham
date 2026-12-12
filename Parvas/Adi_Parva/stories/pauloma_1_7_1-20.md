@@ -225,7 +225,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **The human moment:** The god looks at his own new nature and asks how he can still do his old job. The question is practical, almost worried.
 
-**Significance:** This is the hinge of the entire arc. The curse is not rejected; Agni accepts it and asks how to reconcile it with his office. Brahmā's answer (1.7.24–27) will refine rather than revoke — the curse becomes a definition of part of his nature.
+**Significance:** This is the hinge of the entire arc. The curse is not rejected; Agni accepts it and asks how to reconcile it with his office. The reconciliation itself is not delivered here — this block hands the question over, and the next render (1.7.21–31) takes it up.
 
 ---
 
@@ -333,7 +333,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **The human moment:** The delegation is diplomatic: it states the problem without assigning blame — a clever way to get Brahmā to fix it without asking him to judge Bhṛgu.
 
-**Significance:** The argument is now purely functional: the fire's *office* is incompatible with the curse. This frames Brahmā's task as a definition, not a pardon — which is exactly what he delivers (1.7.24–27).
+**Significance:** The argument is now purely functional: the fire's *office* is incompatible with the curse. This frames Brahmā's task as a definition, not a pardon — the task the next render (1.7.21–31) takes up.
 
 ---
 
@@ -379,7 +379,7 @@ This chapter is the epic's most sustained piece of theologico-legal argument. Ag
 
 The second movement is the cosmic cost. Without fire all creatures suffer (1.7.15); the three worlds are benighted and *kālātyaya* — the fatal lapse — threatens (1.7.16); the sages and gods jointly carry the case to Brahmā (1.7.17–19). The genius of the framing is that no one asks for the curse to be lifted. Bhṛgu's word is a fact, like the Ruru tale's *kāla*: it cannot be undone, only placed. The gods ask only how the *huta-bhuk* can become the *sarva-bhakṣa* — a question of coherence, not mercy.
 
-What Brahmā will answer (1.7.21–27) follows from the premises laid here: the curse applies only to Agni's downward flames, and everything burned by his flames becomes pure, so that the all-eater is still the pure mouth. The contradiction is resolved by re-scoping, not repeal. The chapter's deepest claim is thus about dharma itself: when two duties collide, the epic does not erase one — it assigns each its proper domain. Truth remains truth, the curse remains a curse, and the fire remains the gods' mouth.
+What Brahmā will answer belongs to the next render (1.7.21–31). This block supplies the premises and nothing more: Bhṛgu's curse cannot be repealed — his word is fact, like the Ruru tale's *kāla* — and the office of the gods' mouth cannot simply lapse (1.7.10–12, 18–19). How both can hold at once is the question the gods ask (1.7.19) and the question the chapter's successor must answer. The deepest claim already on the table is about dharma itself: when two duties collide, the epic does not erase one — it must assign each its proper domain. Truth remains truth, the curse remains a curse, and the fire must somehow remain the gods' mouth.
 
 ### The arc, scene by scene
 
@@ -402,7 +402,7 @@ What Brahmā will answer (1.7.21–27) follows from the premises laid here: the 
 - **Witness-law** — truth under questioning is mandatory; lie or silence both bring ruin (1.7.3–4, echoed at 1.76.25).
 - **Restraint under provocation** — Agni can curse but does not (1.7.5).
 - **Fire as ritual mouth** — *yoga*-multiplied in all sacrifices; gods and Pitṛs eat through him (1.7.6–11).
-- **Irreversibility re-scoped** — the curse cannot be removed, only located (1.7.12 ⇒ 1.7.24–27).
+- **Irreversibility re-scoped** — the curse cannot be removed, only placed (1.7.12, 19); how its fact and the fire's office can both stand is the question handed to the next render.
 - **Theology answerable to suffering** — no fire means distress for all creatures (1.7.15–16).
 
 **What comes next:** [1.7.21–31](pauloma_1_7_21-31.md) — Brahmā consoles Agni, confines the all-eating curse to his downward flames, makes all things burned by him pure, and the rites resume.
@@ -411,12 +411,13 @@ What Brahmā will answer (1.7.21–27) follows from the premises laid here: the 
 
 The pāda division and numbering of ch. 7 are stable; the witness-law (3–4), the oblation theology (7–12), the withdrawal (13–14) and Brahmā's ruling (21–28) are common to both recensions. KM's chapter header explicitly names *krodhenāgner ātmopasaṃhāraḥ* and *brahmaṇaḥ sāntvanam*; BORI CE transmits the same sequence. Sanskrit from pages 400–406; verse 10's shloka was lost in the OCR marker and is recovered from the prior render.
 
-### Embedding-confirmed resonances
+### Structural resonances (embedding retrieval deferred)
 
-- 1.76.25 (sim 0.832) — the witness-dharma rule recurs nearly verbatim in the Āstīka frame: "a man falls by falsehood when questioned as a witness and speaking otherwise."
-- 1.7.3 (sim 0.818) — in-chapter self-hit, confirming index coherence of the witness-law.
-- 1.7.18 (sim 0.783) — "Agni has been cursed by Bhṛgu on a certain occasion…" — the gods' intervention and the boon.
-- (Oblation-probe hits such as 1.144.39 sim 0.873 were inspected and found textually unrelated — surface lexical echoes, dropped as thin.)
+- Store-verified in-range pairs (both members in 1.7.1–20); embedding retrieval was not computed for this block:
+- 1.7.3 ↔ 1.7.4 — the two branches of witness-law: the false witness "destroys seven ancestors before himself and seven descendants after" (3), and "whoever, knowing, remains silent... is stained by that very same sin" (4) — speaking falsely and not speaking at all, one guilt.
+- 1.7.12 ↔ 1.7.19 — the same question asked twice in two halls: Agni in his own defense, "having become an eater of all things, how shall I remain their mouth?" (12); the gods before Brahmā, "how shall the Oblation-Eater come to be an eater of all things throughout all the worlds?" (19) — the dilemma outlives the defendant.
+- 1.7.13 ↔ 1.7.14 — the withdrawal and its signature: "the Fire-god then effected the withdrawal of himself" (13), spelled out as rites "bereft of Oṃkāra and Vaṣaṭkāra, devoid of Svadhā and Svāhā" (14) — an absence measured in missing formulas.
+- 1.7.2 ↔ 1.7.5 — defense and restraint in one breath: "when questioned, I declared the truth; what transgression of mine is there?" (2); "I too have the power to curse you in return, yet Brāhmaṇas are ever venerable to me" (5) — the law invoked and the retaliation declined.
 
 ---
 

@@ -9,7 +9,7 @@
 
 ## Storyline
 
-[Anukramaṇikāparva]: the catalogue of the war's omens and violences. Kuntī's grief at the chariot when Vāsudeva departs; the counselors Bhīṣma and Droṇa blessing the side they will fight; Karṇa's vow not to fight while the grandsire fights; the trio of Gāṇḍīva, Kṛṣṇa, and Arjuna; the cosmic form shown to the dejected archer; Bhīṣma's carnage of ten thousand; his self-disclosure of the means of his death; his fall before Śikhaṇḍin; the arrow-bed; the water drawn from earth by Arjuna's single arrow; the planets favoring the Pāṇḍavas; Droṇa's lethal restraint; the oath-bound Saṃśaptakas annihilated; Abhimanyu's lone breach of the impenetrable vyūha; the boy surrounded and slain despite the great charioteers' inability to withstand Pārtha; the shout of the Dhārtarāṣṭras; Arjuna's vow; the Saindhava's end; the weary horses rested and reharnessed; the standing warrior's single-handed defense; Yuyudhāna's shattered path through the elephant-host.
+[Anukramaṇikāparva]: the catalogue of the war's omens and violences. Kuntī's grief at the chariot when Vāsudeva departs; the counselors Bhīṣma and Droṇa blessing the side they will fight; Karṇa's vow not to fight while the grandsire fights; the trio of Gāṇḍīva, Kṛṣṇa, and Arjuna; the cosmic form shown to the dejected archer; Bhīṣma's carnage of ten thousand; his self-disclosure of the means of his death; his fall before Śikhaṇḍin; the arrow-bed; the earth split at Arjuna's urging and Bhīṣma refreshed with water; the planets favoring the Pāṇḍavas; Droṇa's lethal restraint; the oath-bound Saṃśaptakas annihilated; Abhimanyu's lone breach of the impenetrable vyūha; the boy surrounded and slain despite the great charioteers' inability to withstand Pārtha; the shout of the Dhārtarāṣṭras; Arjuna's vow; the Saindhava's end; the weary horses rested and reharnessed; the standing warrior's single-handed defense; Yuyudhāna's shattered path through the elephant-host.
 
 **Scene 1 — omens and vows (201–207):** Kuntī's lament; the double-sided blessings; Karṇa's vow; the trio; the cosmic form; Bhīṣma's slaughter; his self-disclosure.
 
@@ -189,7 +189,7 @@
 
 **Word-by-word:** *śāntanave śayāne pānīyārthe coditenārjunena* — "when Śāntanu's son lay and was urged by Arjuna for water"; *bhūmiṃ bhitvā tarpitaṃ tatra bhīṣmaṃ* — "the earth cleft and Bhīṣma refreshed"; *tadā na āśaṃse vijayāya sañjaya*.
 
-**Imagery, sound & craft:** The single arrow summoning the water-vein — the act of devotion at the death-bed. The enemy serves the dying grandsire; devotion crosses the battle lines.
+**Imagery, sound & craft:** The cleft earth summoning the water-vein — the act of devotion at the death-bed. The enemy serves the dying grandsire; devotion crosses the battle lines.
 
 **The human moment:** The enemy serves the dying grandsire.
 
@@ -379,13 +379,13 @@
 
 This block is the war itself telescoped into the refrain. The king's catalogue moves from omens to events: the planets, the preceptor's restraint, the annihilation of the oath-bound, the boy's death, the vow, the Saindhava, the horses, the standing defense, the Vārṣṇeya's path. Throughout, the repeated structure compresses the great war into a series of images, each closing with the same hopeless phrase. The technique is anaphoric litany — the "when I heard" that makes grief a ritual.
 
-The emotional center is Abhimanyu (214–216): the boy's lone breach, his death at the hands of many, the shout, and the vow. The Bhīṣma sequence (206–210) gives the grandfather's glory and end. The two deaths bracket the block: the grandsire of the house and the son of the house — each dying as the others watch.
+The emotional center is Abhimanyu (214–216): the boy's lone breach, his death at the hands of many, the shout, and the vow. The Bhīṣma sequence (206–210) gives the grandfather's glory and fall. The two falls bracket the block: the grandsire of the house and the son of the house — but only the boy dies here; the grandsire lies alive on his bed of arrows, still cutting down the Somakas and drinking the water drawn from the cleft earth (209–210). The piece narrates his fall, not his death.
 
 **The arc, scene by scene:**
 
 1. **Omens and vows (201–207):** Kuntī; double blessings; Karṇa; trio; cosmic form; Bhīṣma's carnage; self-disclosure.
 2. **The grandsire's end (208–210):** fall; arrow-bed; water.
-3. **The war's turns (211–220):** planets; Droṇa; Saṃśaptakas; Abhimanyu; death; vow; Saindhava; horses; standing defense; Yuyudhāna.
+3. **The war's turns (211–220):** planets; Droṇa; Saṃśaptakas; Abhimanyu; his death and the Dhārtarāṣṭras' exultant shout folded into Arjuna's vow; Saindhava; horses; standing defense; Yuyudhāna.
 
 **Character studies:**
 
@@ -393,13 +393,19 @@ The emotional center is Abhimanyu (214–216): the boy's lone breach, his death 
 - **Abhimanyu** — the boy-hero, the breach, the death, the vow that avenges him.
 - **Arjuna** — the vow-keeper, the water-giver, the standing fortress.
 - **Kṛṣṇa** — charioteer, counselor, the one who waters the horses.
+- **Kuntī** — the mother at the chariot: her grief before the departing Vāsudeva (201) sets the block's key, that victory itself will be a wound.
+- **Karṇa** — bound by his word to Bhīṣma, he will not fight while the grandsire fights and abandons the host (203) — the schism inside the Kuru army.
+- **Droṇa** — the preceptor on the far side: he pronounces blessings on the men he must fight (202), then displays every celestial weapon-course in battle yet lays none of the foremost Pāṇḍavas low (212).
+- **Śikhaṇḍin** — the screen placed in front of Pārtha: pointedly, the grandsire's fall happens before Śikhaṇḍin (208).
+- **Saindhava (Jayadratha)** — the target of Arjuna's wrathful vow (216), which is carried to fulfillment in the enemies' very midst (217).
+- **Yuyudhāna (Sātyaki)** — the Vṛṣṇi scion who shatters Droṇa's elephant-host and then goes to where Kṛṣṇa and Pārtha stand (220).
 
 **Themes:**
 
-- **The litany of grief:** each victory of the other side is a wound.
-- **The price of war:** the child slain, the grandsire felled.
-- **The unbreachable breached:** vows and arrays both fall.
-- **The divine presence:** in the chariot, the mid-field, the death-bed.
+- **The litany of grief:** each victory of the other side is a wound (1.1.201, 206–207).
+- **The price of war:** the child slain, the grandsire felled (1.1.208, 215).
+- **The unbreachable breached:** vows and arrays both fall — Karṇa's withdrawal (1.1.203), the impenetrable vyūha pierced by the boy (1.1.214), Arjuna's vow carried to fulfillment (1.1.217).
+- **The divine presence:** in the chariot, the mid-field, the death-bed (1.1.204–205, 218, 210).
 
 **What comes next:** Karṇa's battles and his sparing of Bhīma; the warriors who would not suffer Jayadratha; the spear spent on Ghaṭotkaca; Droṇa's fast and death; Nakula's duel; the Nārāyaṇa missile; the blood-drinking; Karṇa's death; Duryodhana's fall; the night raid; the Brahmaśiras; the curse; Gāndhārī's grief; the survivors; Sañjaya's consolation.
 

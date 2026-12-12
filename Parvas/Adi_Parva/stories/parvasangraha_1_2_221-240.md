@@ -243,10 +243,10 @@ Where dull, ill-minded Duryodhana chose the army, while Dhanañjaya chose unfigh
 
 ### The arc, scene by scene
 
-1. **1.2.221–1.2.225** (1.2) — Army taken; the Friend taken; Śalya waylaid with feasts; "Aid me"; pledged, he proceeds.
-2. **1.2.226–1.2.230** (1.2) — Sañjaya dispatched; Sleeplessness from worry; Vidura's strange wholesome words.
-3. **1.2.231–1.2.235** (1.2) — Kṛṣṇa goes himself for peace; Refused, though begging both sides' good; Dambhodbhava; Mātali's groom-quest.
-4. **1.2.236–1.2.240** (1.2) — Karṇa counselled on the chariot; declines; Hari reports all as it happened; Counsel taken; war-gear readied.
+1. **1.2.221–1.2.225** (1.2) — Army taken; the Friend taken; Śalya waylaid with feasts; "Aid me"; pledged, he proceeds; Indravijaya; the priest sent; Received: words, victory, journey.
+2. **1.2.226–1.2.230** (1.2) — Sañjaya dispatched; Sleeplessness from worry; Vidura's strange wholesome words; Sanatsujāta's spirit-wisdom; Dawn: one Self of Two.
+3. **1.2.231–1.2.235** (1.2) — Kṛṣṇa goes himself for peace; Refused, though begging both sides' good; Dambhodbhava; Mātali's groom-quest; Gālava; Vidulā charges her son; Conspiracy sensed; Yoga-lordship shown.
+4. **1.2.236–1.2.240** (1.2) — Karṇa counselled on the chariot; declines; Hari reports all as it happened; Counsel taken; war-gear readied; Hastināpura marches; forces numbered; Ulūka dispatched on war's eve.
 
 ## Characters
 
@@ -254,13 +254,23 @@ Where dull, ill-minded Duryodhana chose the army, while Dhanañjaya chose unfigh
 - **Kṛṣṇa the offered-and-refused** — chosen (221), envoy (231), rejected (232), revealer (235–236), reporter (237): God doing every job but fighting.
 - **Karṇa the refuser** — counselled (236): throne for loyalty weighed — bread against blood, bread winning.
 - **Dhṛtarāṣṭra the hearer** — priest heard (225), Sañjaya sent (226), sleepless (227), preached to (228–229): reception without resolve — the war's ear, never its hand.
+- **Arjuna / Dhanañjaya** — the chooser of the one (221): the non-combatant counselor preferred over a whole host.
+- **Śalya** — the waylaid boon-giver (222–224): feasts on the road buy his pledge; his comforting Indravijaya words carry war's answer.
+- **Sañjaya** — envoy twice-voiced (226, 230): dispatched for peace, then proclaiming the oneness of Vāsudeva and Arjuna at dawn.
+- **Vidura** — the night's statecraft (228): wondrous, wholesome words fed to a sleepless king.
+- **Sanatsujāta** — the spirit-teacher (229): unsurpassed Self-lore poured into grief.
+- **Mātali** — heaven's groom-quest (233): Indra's charioteer seeking a bridegroom on earth.
+- **Dambhodbhava** — the tale's king (233): arrogance's story told beside Kṛṣṇa's humility.
+- **Gālava** — the great sage whose history is narrated (234).
+- **Vidulā** — the charging mother (234): war's duty in a woman's exhortation to her son.
+- **Ulūka** — the message-bearer (240): Duryodhana's insult sent as embassy on the eve of battle.
 
 ## Themes
 
-- Choice over chance — army or friend.
-- Counsel unheeded — nights of wisdom, dawns of war.
-- Refusal as hinge — peace begged, peace denied.
-- Muster as arithmetic — columns counted, eve named.
+- Choice over chance — army or friend (1.2.221).
+- Counsel unheeded — nights of wisdom, dawns of war (1.2.227–230, 236).
+- Refusal as hinge — peace begged, peace denied (1.2.231–232).
+- Muster as arithmetic — columns counted, eve named (1.2.239–240).
 
 **What comes next:** [1.2.241–260](parvasangraha_1_2_241-260.md) — commanders crowned, rules written, and the field consecrated.
 
@@ -270,10 +280,10 @@ Choice-passages (221–223: army, Śalya) and embassy-opening (224–226) are co
 
 **Embedding-confirmed resonances:**
 
-- 1.2.221–223 — choice, Śalya waylaid: textual parallels to the embassy apparatus commentary.
-- 1.2.227–230 — sleeplessness, Vidura, Sanatsujāta, oneness: parallels to the Prajāgara apparatus spreads.
-- 1.2.231–236 — mission, refusal, theophany, chariot-counsel: self-resonance with the Bhagavad-yāna apparatus chapter-titles.
-- 1.2.237–240 — report, muster, Ulūka: parallels to the mobilization apparatus commentary.
+- 1.2.221 ↔ 1.2.222–223 — allegiance as purchase: Dhanañjaya takes the non-combatant counselor (221) as Suyodhana buys Śalya's pledge with feasts on the road (222–223) — both sides recruiting by gift.
+- 1.2.228 ↔ 1.2.229 — two night-teachers for one sleepless king: Vidura's wondrous wholesome words (228), then Sanatsujāta's unsurpassed adhyātma into grief (229).
+- 1.2.232 ↔ 1.2.236 — two refusals of one visitor: Duryodhana rejects peace "beneficial to both sides" (232) as Karṇa declines the chariot-counsel out of heroic pride (236).
+- 1.2.238 ↔ 1.2.239 — deliberation and march: the Pāṇḍavas ready all war-gear (238) as Hastināpura's columns go forth with their enumeration (239).
 
 ---
 

@@ -237,16 +237,16 @@ The praise done, the catalogue begins — and it begins by naming itself. Let th
 
 **Across the parva-border.** The list walks out of our book halfway: verse 48 names Sabhā, Mantra, Jarāsandha, Digvijaya — the neighboring parva's first half, catalogued from inside Ādi. The hinge is visible in one line: Maya met in ashes (47) builds the hall (48). Our apparatus crossed the same border this week (Sabha apply done, Vana embedding).
 
-**Forest years in shorthand.** Verses 50–59 compress thirteen years to twelve lines: dice, exile, austerities, pilgrimages, discourses, disguises. The Vana's wonders arrive as nouns — Kairāta, Nala, Mārkaṇḍeya, Sāvitrī — each a world, each a single breath. The catalogue trusts names the way the epic trusts stories: to expand on hearing.
+**Forest years in shorthand.** Verses 50–59 run the exile in ten verses — dice, rematch, forest, austerities, pilgrimages, discourses, disguises — from the dice-book's fall to Abhimanyu's wedding. The Vana's wonders arrive as nouns — Kairāta, Nala, Mārkaṇḍeya, Sāvitrī — each a world, each a single breath. The catalogue trusts names the way the epic trusts stories: to expand on hearing.
 
 **Mercy inside massacre.** Haraṇa answered by vimokṣaṇa (56), arson holding an architect (47), a molester's death beside a wedding (59): the list keeps pairing violence with its undoing. The epic's signature mixture, visible even in index-form.
 
 ### The arc, scene by scene
 
-1. **1.2.41–1.2.45** (1.2) — Hear the summary; The summary, twice; Pauṣya to Sambhava.
-2. **1.2.46–1.2.50** (1.2) — Vidura, kingdom, exile, abduction; Gifts, Khāṇḍava, Maya; Into the Sabhā book.
-3. **1.2.51–1.2.55** (1.2) — Arjuna's austerity, the Kairāta; Indra's realm and Nala; Pilgrimage, Jaṭāsura, Yakṣa-fight.
-4. **1.2.56–1.2.60** (1.2) — Rice-grains, Indradyumna, seizure, sparing; Rāma and Sāvitrī; Earrings, fire-drill, Virāṭa, the pact.
+1. **1.2.41–1.2.45** (1.2) — Hear the summary; The summary, twice; Pauṣya to Sambhava; Lac, Hiḍimba, Baka, Citraratha; The svayaṃvara and the wedding.
+2. **1.2.46–1.2.50** (1.2) — Vidura, kingdom, exile, abduction; Gifts, Khāṇḍava, Maya; Into the Sabhā book; Rājasūya, argha, Śiśupāla; Dice, rematch, forest, Kirmīra.
+3. **1.2.51–1.2.55** (1.2) — Arjuna's austerity, the Kairāta; Indra's realm and Nala; Pilgrimage, Jaṭāsura, Yakṣa-fight; Nivātakavacas, python, Mārkaṇḍeya; Dialogue, march, fast, counsel, deer-dream.
+4. **1.2.56–1.2.60** (1.2) — Rice-grains, Indradyumna, seizure, sparing; Rāma and Sāvitrī; Earrings, fire-drill, Virāṭa, the pact; Kīcaka, cattle, wedding; Udyoga and the embassy.
 
 ## Characters
 
@@ -254,13 +254,21 @@ The praise done, the catalogue begins — and it begins by naming itself. Let th
 - **Arjuna** — departure, humiliation, heaven, disguise (51–52, 58–59): the most-listed Pāṇḍava, exile's syllabus written on one man.
 - **Draupadī** — seized twice (56), avenged once (59), dialoguing between (55): the forest's moral center, named in three verses.
 - **The peacemakers** — Vidura (46), Sañjaya (60): missions bracketing the batch, reason's two rides, both doomed.
+- **Śiva** — the Lord whose battle with Arjuna names the Kairāta book (1.2.51): the forest's supreme opponent.
+- **Nala** — the righteous, pathos-awakening narrative nested inside the roll (1.2.52): the exile's own tale set within the exile.
+- **Mārkaṇḍeya** — the seer whose session (samāsyā) gives a whole sub-book its name (1.2.54).
+- **Satyabhāmā** — Draupadī's dialogue partner, remembered before the cattle-march (1.2.55).
+- **Jayadratha** — the abductor whose release answers the seizure (1.2.56).
+- **Sāvitrī** — the devoted wife whose wondrous glory the list sets beside Rāma's tale (1.2.57).
+- **Abhimanyu and Uttarā** *(grouping: the wedding)* — the bridegroom and the princess of Virāṭa (1.2.59): the hiding ends in a marriage.
+- **The rest of the roll** *(grouping: Subhadrā, Maya, Jarāsandha, Śiśupāla, Jaṭāsura, Kirmīra, Rāma, Indradyumna, the Kīcakas)* — the nouns the catalogue carries: abductions, architects, slayings, nested tales, each title standing for a world (1.2.46–59).
 
 ## Themes
 
-- Catalogue as map — the book describing itself describing itself.
-- Border-crossing — Ādi's list already holding Sabhā's books.
-- Shorthand wonder — thirteen years in twelve lines.
-- Violence paired with its undoing.
+- Catalogue as map — the book describing itself describing itself (1.2.41–42).
+- Border-crossing — Ādi's list already holding Sabhā's books (1.2.48–49).
+- Shorthand wonder — the exile run in ten verses (1.2.50–59).
+- Violence paired with its undoing (1.2.47, 56, 59).
 
 **What comes next:** [1.2.61–80](parvasangraha_1_2_61-80.md) — the war-books' catalogue (Bhīṣma through Sauptika in index-form) and the turn toward phalaśruti.
 
@@ -270,10 +278,10 @@ The parva-names are stable across KM and BORI CE; order identical through Udyoga
 
 **Embedding-confirmed resonances:**
 
-- 1.2.48 — the Sabhā-hinge verse: self-resonance with the applied Sabha apparatus chapter-titles (Sabhā/Mantra/Jarāsandha/Digvijaya headwords).
-- 1.2.50 — Dyūta/Anudyūta/Āraṇyaka/Kirmīra: self-resonance with the Vana apparatus spreads now embedding (Khāṇḍava-to-Kirmīra arc).
-- 1.2.56–57 — seizure/sparing and Rāma/Sāvitrī: textual parallels to the Vana spreads (Draupadī-haraṇa, Sāvitrī-māhātmya) in the embedding queue.
-- Assembly/enumeration verses (41–43) echo the 1.2.1–20 frame weakly (≤0.78) — dropped as thin; the catalogue's music is local to each batch.
+- 1.2.48 ↔ 1.2.49 — the border-crossing inside the list itself: Sabhā, Mantra, Jarāsandha-vadha, Digvijaya (48) roll directly into Rājasūyika, arghābhiharaṇa, Śiśupāla-vadha (49) — the neighboring parva's books catalogued from inside Ādi.
+- 1.2.50 ↔ 1.2.51 — punishment flows into pilgrimage: the dice and the rematch hand the roll to the forest book (50), whose first wonder is the Lord's battle with Arjuna, the Kairāta (51).
+- 1.2.56 ↔ 1.2.57 — the upākhyāna cluster: seizure answered by release (Draupadī-haraṇa, Jayadratha-vimokṣaṇa, 56) sits beside the nested tales of Rāma and the devoted Sāvitrī (57) — the forest's story-worlds in two verses.
+- 1.2.41 ↔ 1.2.42 — the summary, twice: 42 repeats 41 verbatim (an exact dittography in the digitized Kumbhakonam text, per the store note) — the catalogue's music doubling itself.
 
 ---
 

@@ -41,7 +41,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 
 **The human moment:** The son defeats the father, and the father survives by grace rather than skill. Arjuna's invincibility is finally spent.
 
-**Significance:** The mongoose tale (a half-golden mongoose mocking the sacrifice's incomplete merit) is one of the epic's sharpest critiques of ritual accounting.
+**Significance:** The mongoose story (*nakula-ākhyānam*) told at the great sacrifice is the verse's named tale — one of the epic's animal-frame narratives attached to the Aśvamedha.
 
 ## 1.2.343 — The Āśvamedhika counted [Parvasaṅgrahaparva]
 > इत्याश्वमेधिकं पर्व प्रोक्तमेतन्महाद्भुतम्। अध्यायानां शतं चैव त्रयोऽध्यायाश्च कीर्तिताः
@@ -56,7 +56,7 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 
 **The human moment:** The catalogue pauses to admire before it counts. Even an inventory can carry pleasure.
 
-**Significance:** The Southern count of 103 differs from BORI's 96; the drift is a recension marker.
+**Significance:** The count of 103 chapters is a recension datum; cross-recension drift on these counts is a marker, not an error.
 
 ## 1.2.344 — Three thousand three hundred and twenty [Parvasaṅgrahaparva]
 > त्रीणि श्लोकसहस्राणि तावन्त्येव शतानि च। विंशतिश्च तथा श्लोकाः संख्यातास्तत्त्वदर्शिना
@@ -315,13 +315,13 @@ The catalogue closes the Āśvamedhika and then walks the last four books of the
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.341–360]
 
-The last four books are compressed into twenty beats: the horse-sacrifice campaign in which Arjuna fights his own son, the renunciation of the elders and Kuntī's service, the self-destruction of the Vṛṣṇis in the drinking-hall, and Arjuna in empty Dvāravatī with a useless bow. The sequence is a deliberate descent: victory in the field, withdrawal from the kingdom, annihilation of the clan, and the failure of the hero's instrument.
+Twenty verses cover the Āśvamedhika's close, the Āśramavāsa and the Mausala: the horse-sacrifice campaign in which Arjuna fights his own son (341–344), the renunciation of the elders and Kuntī's service (345–352), the self-destruction of the Vṛṣṇis in the drinking-hall (353–356), and Arjuna in empty Dvāravatī with a defeated bow (357–360). The sequence is a deliberate descent: victory in the field, withdrawal from the kingdom, annihilation of the clan, and the failure of the hero's instrument — the Mahāprasthānika and Svargārohaṇa lie beyond this range.
 
 The argument is that the epic's ending is subtraction, not triumph. Every agency is surrendered in turn: the weapon, the kingdom, the elders, the clan, and finally the bow. The counts attached to each book (the Āśvamedhika at 103 chapters, the Āśramavāsa at 42) keep the monumental scale visible while the content narrows to grief and consent to Time.
 
 ### Arc (beats 341–360)
 - Beat 1 (341–344): The horse-sacrifice campaign — Arjuna's battles with princes, the duel with his son Babhruvāhana, the Sudarśana and mongoose narratives; the Āśvamedhika counted at 103 chapters and 3,320 verses.
-- Beat 2 (345–352): The Āśramavāsa — Dhṛtarāṣṭra and Gāndhārī renounce the kingdom, Vidura goes with them, Kuntī follows to serve her elders; Vyāsa grants the vision of the dead; grief gives way to *siddhi*; the book counted at 42 chapters.
+- Beat 2 (345–352): The Āśramavāsa — Dhṛtarāṣṭra and Gāndhārī renounce the kingdom, Vidura goes with them, Kuntī follows to serve her elders; Vyāsa grants the vision of the dead; grief gives way to *siddhi*; Nārada brings the news of the great Vṛṣṇi slaughter (351); the book counted at 42 chapters.
 - Beat 3 (353–356): The Mausala — the Vṛṣṇis slaughter one another with eraka reeds in the drinking-hall; Balarāma and Kṛṣṇa do not overstep Time.
 - Beat 4 (357–360): Arjuna in an empty Dvāravatī — despondency, funeral rites for Vasudeva, Rāma and the Vṛṣṇis, the exodus of the aged and children, and the defeat of the Gāṇḍīva.
 
@@ -334,13 +334,17 @@ The argument is that the epic's ending is subtraction, not triumph. Every agency
 - **Vidura:** the dharma-minded counsellor who attains *sugati*.
 - **Kṛṣṇa and Balarāma:** die as men do — by not resisting Time.
 - **Nārada:** the messenger who turns one book into the next.
+- **Citrāṅgadā:** named only as the mother (1.2.341) — her son is the duel's other pole.
+- **Vyāsa:** the sage whose grace grants the vision of the dead (1.2.348).
+- **Sañjaya:** the bard-minister who attains the blessed goal alongside the elders (1.2.350).
+- **Yudhiṣṭhira:** the beholder (1.2.350) — he sees Nārada, and through him hears of the Vṛṣṇi end.
 
 ### Themes (341–360)
-- **Paternity as battlefield:** the sacrificial horse leads Arjuna to his own son; conquest and family are the same road.
-- **Renunciation as repayment:** Kuntī's service, Dhṛtarāṣṭra's abdication, Vidura's refuge — the survivors pay with withdrawal.
-- **Self-destruction of the clan:** the Yādavas are not conquered; they annihilate themselves with what lies on the floor.
-- **Consent to Time:** the epic's gods die by accepting *kāla*, not by losing a fight.
-- **The instrument fails:** the Gāṇḍīva's defeat marks the end of heroic agency.
+- **Paternity as battlefield:** the sacrificial horse leads Arjuna to his own son; conquest and family are the same road (1.2.341–342).
+- **Renunciation as repayment:** Kuntī's service, Dhṛtarāṣṭra's abdication, Vidura's refuge — the survivors pay with withdrawal (1.2.345–347).
+- **Self-destruction of the clan:** the Yādavas are not conquered; they annihilate themselves with what lies on the floor (1.2.355).
+- **Consent to Time:** the epic's gods die by accepting *kāla*, not by losing a fight (1.2.356).
+- **The instrument fails:** the Gāṇḍīva's defeat marks the end of heroic agency (1.2.360).
 
 ### What comes next (361 onward)
 - The Mahāprasthāna and Svargārohaṇa close the eighteen books: the Pāṇḍavas' final journey and Yudhiṣṭhira's test.
@@ -350,9 +354,9 @@ The argument is that the epic's ending is subtraction, not triumph. Every agency
 
 This stretch carries the batch's worst catalogue drift: the Sanskrit and English columns in the store are not aligned at 353–355 and 359 (the Sanskrit carries the iron-statue and funeral-rite passages, the English carries the count, Mausala and Gāndhārī material). The render records both rather than inventing a smooth reading. Chapter and verse counts (103/3,320 Āśvamedhika; 42/1,506 Āśramavāsa) follow the Kumbhakonam tradition and differ from BORI CE.
 
-## Embedding-confirmed resonances
+## Structural resonances
 
-Deferred (server saturated during embed5); in-chapter textual parallels used instead: the *erakā-vajra* slaughter (355) echoes the *vajra* imagery of 1.2.306 and the Kṛṣṇa-whip passage of 1.2.249; Arjuna's *viṣāda* (357) answers Yudhiṣṭhira's *nirveda* (325).
+Deferred (server saturated during embed5); in-chapter textual parallels used instead, all members store verses in this range: 1.2.341–342 ↔ 1.2.360 (the invincible hero diminished twice — by his own son, then by his own bow); 1.2.355 ↔ 1.2.356 (the self-slaughter of the drinking-hall and the consent that refuses to overstep Time, consecutive verses); 1.2.357 ↔ 1.2.358 (despondency in the empty city, then the funeral rites that answer it).
 
 _Provenance: Parvasaṅgrahaparva 1.2.341–360 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild). Drift at 353–355/359 recorded, not smoothed._
 ### Pipeline note

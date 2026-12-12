@@ -7,7 +7,7 @@
 
 ## Storyline
 
-Sauti resumes the Bhārgava genealogy for his audience: Cyavana and Sukanyā have Pramati; Pramati and the apsaras Ghṛtācī have Ruru; and Ruru and Pramadvarā will have Śunaka — the Śaunaka who hosts the whole dialogue at Naimiṣa. Having named the listener's own ancestor, Sauti promises Ruru's full life-story.
+Sauti resumes the Bhārgava genealogy for his audience: Cyavana and Sukanyā have Pramati; Pramati and the apsaras Ghṛtācī have Ruru; and Ruru and Pramadvarā will have Śunaka — of the same Bhārgava line as Śaunaka, the host of the whole dialogue at Naimiṣa; the verse itself says only that Ruru begot Śunaka upon Pramadvarā (the frame's host is spelled Śaunaka, the son here Śunaka). Having named the line that runs toward the listener, Sauti promises Ruru's full life-story.
 
 He then steps back to the girl at the story's center. The gandharva king Viśvāvasu begets a daughter on the apsaras Menakā; Menakā abandons the newborn by a river near the hermitage of the sage Sthūlakeśa — pitilessly, in the KM text. The sage finds the infant blazing with radiance, takes her up, performs every rite, and names her Pramadvarā because she surpasses all fair women. She grows up in his hermitage. Ruru sees her, is smitten, and sends his father Pramati to ask for her hand. Sthūlakeśa gives her, fixing the wedding for the constellation of Bhaga — the star of fortunes and portions.
 
@@ -47,7 +47,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **The human moment:** The verse names a son before we have met his mother — the listener's own ancestor is placed inside the story before the story begins.
 
-**Significance:** Śaunaka, the sage who asks Vaiśampāyana to recount the Mahābhārata at Naimiṣa, is revealed to be descended from this very Ruru and Pramadvarā. The frame closes around itself: the tale about to be told is the told-to's own family history.
+**Significance:** The verse says only that Ruru begot Śunaka upon Pramadvarā — the line running on toward the present frame. The host of the Naimiṣa session, spelled Śaunaka, is of this same ancestry (ch. 5 named Ruru's son "your ancient forebear"); this render keeps the two spellings apart — the verse's Śunaka is the forebear, the frame's Śaunaka the listener who hears it told.
 
 ---
 
@@ -377,11 +377,11 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 ## Story Analysis
 
-The chapter begins as genealogy and ends as catastrophe, and the two halves are locked together by a single question: what does it cost to continue a line? Sauti first walks the Bhārgava succession from Cyavana through Pramati to Ruru and Ruru's unborn son Śunaka — the very sage sitting in the audience. The recital is an act of self-recognition by the frame: the listener hears his own ancestry promised before the tale begins. Śunaka's austerity (*tapas*) is named (1.8.3), and Sthūlakeśa's universal compassion is named (1.8.5); these are the two poles of the world Ruru will inhabit — renunciation and care — and his story will force them into collision.
+The chapter begins as genealogy and ends as catastrophe, and the two halves are locked together by a single question: what does it cost to continue a line? Sauti first walks the Bhārgava succession from Cyavana through Pramati to Ruru and Ruru's son Śunaka — the line from which the frame's own Śaunaka comes (ch. 5 named Ruru's son the listener's ancient forebear). The recital is an act of self-recognition by the frame: the listener hears the ancestry that runs toward him before the tale begins. Śunaka's austerity (*tapas*) is named (1.8.3), and Sthūlakeśa's universal compassion is named (1.8.5); these are the two poles of the world Ruru will inhabit — renunciation and care — and his story will force them into collision.
 
 Into this world a child is thrown. Menakā, a celestial apsaras, delivers a daughter by Viśvāvasu, the gandharva king, and abandons her on a riverbank — the KM narrator calling her pitiless and shameless (1.8.8), a verdict BORI CE softens away. The sage finds her blazing with the radiance of an immortal (1.8.9), takes her up in a suspended sentence that holds its breath (1.8.10), raises her, performs every rite by the book (1.8.12), and names her Pramadvarā — "best of fair women" (1.8.13). Family here is an artifact: made by compassion, ritual, and naming, not by blood. The hermitage is the epic's safety net, and its product is a girl whose beauty is both her gift and her danger.
 
-Ruru sees her and is smitten (1.8.14); the emirs go through friends to his father, and Pramati formally asks Sthūlakeśa (1.8.15). The wedding is fixed under Bhaga's constellation (1.8.16) — the star of portions and fortunes, an irony the text plants without comment. Then, days before the ceremony, the bride-to-be plays with her companions (1.8.17). She does not see the sleeping serpent across her path; Time impels her step and the serpent's fangs alike (1.8.18–19). She falls — colorless, shorn of radiance, ornaments, and consciousness (1.8.20). The *vara-varṇinī* of 1.8.17 becomes the *vivarṇā* of 1.8.20. The chapter stops there, deliberately, before anyone can react.
+Ruru sees her and is smitten (1.8.14); through his companions he makes his wish known to his father the Bhārgava, and Pramati formally asks Sthūlakeśa (1.8.15). The wedding is fixed under Bhaga's constellation (1.8.16) — the star of portions and fortunes, an irony the text plants without comment. Then, days before the ceremony, the bride-to-be plays with her companions (1.8.17). She does not see the sleeping serpent across her path; Time impels her step and the serpent's fangs alike (1.8.18–19). She falls — colorless, shorn of radiance, ornaments, and consciousness (1.8.20). The *vara-varṇinī* of 1.8.17 becomes the *vivarṇā* of 1.8.20. The chapter stops there, deliberately, before anyone can react.
 
 What makes the strike bearable to the epic's moral imagination is that nobody chose it. The girl is *kāla-coditā*, the serpent *coditaḥ kāla-dharmaṇā* — both driven by Time. There is no villain, only a law. That is precisely the claim the next chapters will contest: whether a death delivered by an impersonal mechanism can be argued back. Ruru's answer — giving half his own life — will turn the Bhārgava doctrine of austerity into a bargain, and the line that began this chapter as a genealogy will continue through a death that genealogy cannot explain.
 
@@ -396,7 +396,8 @@ What makes the strike bearable to the epic's moral imagination is that nobody ch
 ### Character studies
 
 - **Sauti** — the narrator who begins with genealogy and a promise; his *aśeṣataḥ* ("hear it completely") authorizes the whole Ruru tale.
-- **Śaunaka** — the unseen listener, revealed as Ruru's son; the frame's host is the story's own issue.
+- **Śaunaka** — the unseen listener; ch. 5 named Ruru's son Śunaka as his ancient forebear, and this block's genealogy runs toward him — the frame's host is the story's own issue (the verse here says only "Ruru begot Śunaka"; the spellings Śunaka/Śaunaka stand apart in this render).
+- **Sukanyā and Ghṛtācī (the celestial mothers, grouping)** — named in the resumed genealogy (1.8.1–2) as the mothers of the line's men: Cyavana's wife Sukanyā bears Pramati, and the Apsaras Ghṛtācī bears Ruru — the same mothers ch. 5 named, re-entered as the tale begins.
 - **Cyavana / Pramati / Ruru / Śunaka** — four generations of the Bhṛgu line, introduced in one breath; the chain of *-jan-* verbs makes continuation the chapter's first theme.
 - **Sthūlakeśa** — "coarse-haired" in name, "delighting in the welfare of all beings" in nature; the sage whose compassion and orthodoxy together make a foundling into a daughter.
 - **Menakā and Viśvāvasu** — the celestial parents: beauty and music, but no kinship; the child must be made human by adoption.
@@ -417,9 +418,9 @@ What makes the strike bearable to the epic's moral imagination is that nobody ch
 
 ### Recension note
 
-KM's running header keeps adhyāya 8 inside **Paulomaparvan**; the Ruru tale belongs to the Āstīka narrative arc both recensions continue from here. BORI CE maps KM 16–19 to its 1.8.13–16 (text identical), while KM 8's harsh condemnation of Menakā and KM 12's rite-expansion are vulgate-only (†). KM unit 20 (the collapse stanza) is likewise vulgate-only † — BORI CE 1.8.17 substitutes a different stanza before rejoining the Vulgate at CE 1.8.18. Chapter 8 continues through KM 21–27, rendered separately. Sanskrit across pages 412–423; this render covers verses on pages 412–418.
+KM's running header keeps adhyāya 8 inside **Paulomaparvan**; the Ruru tale belongs to the Āstīka narrative arc both recensions continue from here. BORI CE maps KM 16–19 to its 1.8.13–16 (text identical), while KM 8's harsh condemnation of Menakā and KM 12's rite-expansion are vulgate-only (†). KM unit 20 (the collapse stanza) is likewise vulgate-only † — BORI CE 1.8.17 substitutes a different stanza before rejoining the Vulgate at CE 1.8.18. Chapter 8 continues through KM 21–27, rendered separately. Sanskrit across pages 412–423; this render covers verses on pages 412–418. Emendations applied in the apparatus layers (translations/word-by-word) against the store-verbatim OCR blockquotes, listed here: 14 — रुर्दृष्टा is read रुरुंदृष्ट्वा and प्रमद्धराम् is read प्रमद्वराम्; 15 — सोऽध is read सोऽथ; 16 — प्रमद्धराम् is read प्रमद्वराम्; 17 — सार्थ is read सार्थं and कन्यावरवर्णिनी is read कन्या वरवर्णिनी. The blockquote text itself is left untouched.
 
-### Embedding-confirmed resonances
+### Structural resonances (embedding retrieval deferred; store compare skipped — Vana embed chain held the shlokas write lock)
 
 - 1.5.8 (sim 0.914) — the Bhṛgu birth-at-sacrifice formula that opens this very lineage: "Was born from the fire ( _pāvakāt_ ) at the sacrifice of Varuṇa ( _varuṇasya kratau jātaḥ_ )—thus have we heard ( _iti naḥ_ _śrutam_ )."
 - 1.5.9 (sim 0.960) — the frame's ch. 5 genealogy announcing this exact birth in advance: "And Cyavana's heir ( _dāyādaḥ_ ) was the righteous Pramati by name; and unto Pramati was born a son, Ruru, from [the Apsaras] Ghṛtācī ( _ghṛtācyāṃrurur ity uta_…"
@@ -432,7 +433,7 @@ KM's running header keeps adhyāya 8 inside **Paulomaparvan**; the Ruru tale bel
 - 1.114.32 (sim 0.915) — the river-island abandonment parallel, mother released by the sage: "Then that sage said to me: 'Having delivered my child upon an island of this very river, you shall remain a virgin still.'"
 - 1.95.16 (sim 0.866) — Śakuntalā, the other foundling restored with the sages' rites: "Hearing that, the illustrious Śakuntalā attained supreme joy; summoning the twice-born and honoring them together with the sages—"
 - 1.98.1 (sim 0.947) — the motionless-with-grief tableau, senseless as a pillar: "Addressed thus, the fair-hipped, high-minded lady stood as if abashed, nearly senseless with grief, motionless as a pillar."
-- 1.8.11 (sim 0.899) — in-chapter self-resonance: the rite verse following the adoption: "The birth-ceremony and all other rites for her ( _jātakādyāḥkriyāś cāsyāḥ_ ), according to scriptural ordinance in due order ( _vidhi-pūrvaṃyathā-kramam_ ), the illustrious great sage…"
+- 1.8.12 (sim 0.899) — in-chapter self-resonance: the rite verse following the adoption: "The birth-ceremony and all other rites for her ( _jātakādyāḥkriyāś cāsyāḥ_ ), according to scriptural ordinance in due order ( _vidhi-pūrvaṃyathā-kramam_ ), the illustrious great sage…"
 
 ---
 

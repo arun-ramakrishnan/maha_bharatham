@@ -314,9 +314,9 @@ The Droṇa book is closed out: the Saṃśaptakas wiped out, the great kings fa
 
 ## Story Analysis [Parvasaṅgrahaparva]
 
-This batch closes the Droṇa book and opens the Karṇa book. The Droṇa close is a roll of the dead — Saṃśaptakas, kings, demons, Aśvatthāman's weapon, the great totals — and the Karṇa opening is a study of the war's most tragic figure: the charioteer-king, the sparing of Yudhiṣṭhira, the brothers' quarrel, and the fulfilled vow.
+This batch closes the Droṇa book and opens the Karṇa book. The Droṇa close is a roll of the dead — Saṃśaptakas, kings, demons, Aśvatthāman's weapon, the great totals — and the Karṇa opening is a study of the war's most tragic figure: the charioteer-king, the peril he brings Yudhiṣṭhira into, the brothers' quarrel, and the fulfilled vow.
 
-The Droṇa book's end is a roll of the dead, each name a weight in the totals; the Karṇa book's opening is the war's most tragic figure given his stage: the charioteer-king, the spared enemy, the quarrel of brothers, and the vow kept at the cost of everything. The catalogue keeps its two registers at once — accounting and elegy.
+The Droṇa book's end is a roll of the dead, each name a weight in the totals; the Karṇa book's opening is the war's most tragic figure given his stage: the charioteer-king, the enemy he drives to the brink before all the watching bowmen, the quarrel of brothers, and the vow kept at the cost of everything. The catalogue keeps its two registers at once — accounting and elegy.
 
 ### The arc, scene by scene [Parvasaṅgrahaparva]
 
@@ -324,11 +324,11 @@ First, the Droṇa book's end (261–269): the Saṃśaptakas annihilated, the k
 
 ### Character studies [Parvasaṅgrahaparva]
 
-Karṇa is the center: the sparing of Yudhiṣṭhira, the fable of the Swan, the death in single combat — the catalogue gives him the book's most human moments. Śalya is the reluctant instrument: charioteer, taunter, and finally commander of the slain. Aśvatthāman carries the Droṇa close with his weapon of wrath. Bhīma's vow-fulfillment is the book's rawest scene; Arjuna and Yudhiṣṭhira's quarrel, and Kṛṣṇa's mediation, its most domestic. Vyāsa stands over all as the compiler who counts and reflects.
+Karṇa is the center: the peril he brings Yudhiṣṭhira into before the watching bowmen, the harsh exchange and the fable of the Swan, the death in single combat — the catalogue gives him the book's most human moments. Śalya is the reluctant instrument: charioteer, taunter, and finally commander of the slain. Aśvatthāman carries the Droṇa close with his weapon of wrath. Bhīma's vow-fulfillment is the book's rawest scene; Arjuna and Yudhiṣṭhira's quarrel, and Kṛṣṇa's mediation, its most domestic. Vyāsa stands over all as the compiler who counts and reflects. The Droṇa close's roll groups its fallen without individual fates (1.2.262–264): the sons of Dhṛtarāṣṭra and the stone-hurling warriors dispatched by Arjuna, Alambuṣa, Śrutāyus and the valiant Jalasandha, and the named elders — Bhūriśravas (Saumadatti), Virāṭa, Drupada and Ghaṭotkaca — slain in the Droṇa itself, with Droṇa's own fall the trigger of Aśvatthāman's fury (1.2.264–265). The Karṇa book's dead are named in single lines: Duḥśāsana, whose opened chest pays Bhīma's vow (1.2.276), and Pāṇḍya, Daṇḍasena and Daṇḍa, struck down by high-souled Aśvatthāman (1.2.272–273).
 
 ### Themes [Parvasaṅgrahaparva]
 
-The ruling theme is *the vow*: Saṃśaptakas' vow, Bhīma's vow, Karṇa's word to Kuntī, Aśvatthāman's grief — the book is a machinery of sworn words. Second, *the mercy in the war*: Karṇa sparing Yudhiṣṭhira, the god mediating between brothers — the smallest graces inside the slaughter. Third, *the author's grief*: Vyāsa "reflecting upon the Droṇaparva" before moving on. Fourth, *the commander of the dead*: Śalya leading an army whose heroes are already gone.
+The ruling theme is *the vow*: the Saṃśaptakas annihilated, Bhīma's blood-vow, Aśvatthāman's indignant wrath — the book is a machinery of sworn words (1.2.261, 265, 276). Second, *mediation in the war*: the god's gentle conciliation of Arjuna amid the brothers' mutual wrath — the smallest graces inside the slaughter (1.2.275). Third, *the author's grief*: Vyāsa "reflecting upon the Droṇaparva" before moving on (1.2.270). Fourth, *the commander of the dead*: Śalya leading an army whose heroes are already gone (1.2.280).
 
 ### What comes next [Parvasaṅgrahaparva]
 
@@ -336,11 +336,11 @@ The catalogue continues with the Śalya, Sauptika, and Strī books (1.2.281–30
 
 ### Recension note [Parvasaṅgrahaparva]
 
-The batch mixes attested and Southern-only verses. Attested (BORI CE): 264 (1.2.164), 265 (165), 267 (166), 268 (166–167), 269 (167–168), 270 (168–169), 271 (169), 272 (170), 277 (171–172), 278 (172), 279 (173). Entirely Kumbhakonam-only (†): 261–263, 266, 273–276, 280. The Kumbhakonam text preserves the vow-fulfillment verse (276) and the Karṇa-spares-Yudhiṣṭhira sequence (274–275) that BORI's Parvasaṅgraha abstract omits.
+The batch mixes attested and Southern-only verses. Attested (BORI CE): 264 (1.2.164), 265 (165), 267 (166), 268 (166–167), 269 (167–168), 270 (168–169), 271 (169), 272 (170), 277 (171–172), 278 (172), 279 (173). Entirely Kumbhakonam-only (†): 261–263, 266, 273–276, 280. The Kumbhakonam text preserves the Bhīma vow-fulfillment verse (276) and the Karṇa-versus-Yudhiṣṭhira sequence (274–275) that BORI's Parvasaṅgraha abstract omits.
 
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 
-Embedding probes deferred (Sabhā embed server saturated). Structural resonances: 1.2.276 (the blood-vow) looks back to Draupadī's disrobing and forward to the Karṇa book's reckoning; 1.2.274 (Karṇa sparing Yudhiṣṭhira) resonates with Kuntī's appeal to Karṇa; 1.2.272 (Swan and Crow) is the book's most-quoted fable; 1.2.265 (Nārāyaṇa weapon) prefigures the Sauptika's terrible night.
+Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, both members in the store: 1.2.261 ↔ 1.2.262 — the annihilation and its dispatch: nine crores of Saṃśaptaka heroes (261) are sent to Yama's abode by the diademed Arjuna (262) — the number and its consequence in consecutive verses. 1.2.265 ↔ 1.2.273 — one wrath, two registers: when Droṇa falls, the indignant Aśvatthāman unleashes the fierce Nārāyaṇa weapon (265); the same high-souled one later slays Pāṇḍya, Daṇḍasena and Daṇḍa (273). 1.2.271 ↔ 1.2.272 — the appointment and the friction it breeds: Śalya is made charioteer (271) and is at once the taunting voice in the harsh exchange and the Swan-Crow fable (272). 1.2.276 ↔ 1.2.277 — the vow and its neighbor: Bhīma, true to his vow, tears open Duḥśāsana's chest and drinks his blood (276); the very next verse closes the book on Karṇa slain in single combat by Pārtha (277) — the two promised deaths back to back.
 
 ### Pipeline note [Parvasaṅgrahaparva]
 

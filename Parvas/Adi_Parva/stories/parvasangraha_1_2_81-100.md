@@ -239,14 +239,14 @@ The catalogue closes the war-books and opens the supplement: the hermitage-dwell
 
 **The second pass as genealogy.** The recap (86–100) is not repetition but descent: books (86–89), sages' lines (90), gods' portions (91–95), then human seed — Śakuntalā (96), Gaṅgā (97), Bhīṣma's vow (98–99), Vidura's curse-birth (100). Cosmos narrows to womb to vow to curse: theogony funneling to biography.
 
-**Injury into descent.** Every birth here is damaged: Bharata of abandonment, Vasus of a curse, Bhīṣma of a vow, Dharma of an unjust impaling. The dynasty's seed is sown in wounds — the catalogue's quiet thesis, that glory grows from injury.
+**Injury into descent.** Every birth here is conditioned: Bharata whose very name founds the dynasty (96), the Vasus reborn in Gaṅgā's house only to climb back to heaven (97), Bhīṣma of pooled fire and a vow (98), Dharma born of a sage's curse (100). The dynasty's seed is sown in stipulations — the catalogue's quiet thesis, that glory grows from constraint.
 
 ### The arc, scene by scene
 
-1. **1.2.81–1.2.85** (1.2) — Hermitage, sons seen, Nārada; Mausala, Departure, Ascent; Harivaṃśa the Supplement.
-2. **1.2.86–1.2.90** (1.2) — The summary resumes; Sambhava to svayaṃvara retold; Wedding, Vidura, kingdom.
-3. **1.2.91–1.2.95** (1.2) — Ocean churned, sacrifice vowed; From sacrifice, the story; Heroes, Vyāsa, divine portions.
-4. **1.2.96–1.2.100** (1.2) — Bharata is born; The Vasus return; Bhīṣma's birth and vow.
+1. **1.2.81–1.2.85** (1.2) — Hermitage, sons seen, Nārada; Mausala, Departure, Ascent; Harivaṃśa the Supplement; Bhaviṣya and the hundred sealed; Eighteen, duly told at Naimiṣa.
+2. **1.2.86–1.2.90** (1.2) — The summary resumes; Sambhava to svayaṃvara retold; Wedding, Vidura, kingdom; Exile, seizure, gifts, fire; Bhṛgu's spread, Nāgas and Garuḍa.
+3. **1.2.91–1.2.95** (1.2) — Ocean churned, sacrifice vowed; From sacrifice, the story; Heroes, Vyāsa, divine portions; The genitive catalogue; Other beings, Kaṇva's grove.
+4. **1.2.96–1.2.100** (1.2) — Bharata is born; The Vasus return; Bhīṣma's birth and vow; Pledge kept, brothers guarded; Vicitravīrya throned, Dharma curse-born.
 
 ## Characters
 
@@ -254,13 +254,26 @@ The catalogue closes the war-books and opens the supplement: the hermitage-dwell
 - **Janamejaya** — the sacrificer whose revenge occasions the epic (91–92): fury converting to hearing, the frame's engine.
 - **Bhīṣma** — pooled fire (98), refused throne, kept pledge, guarded brothers (98–99): the regent in miniature before his war-books.
 - **Vidura/Dharma** — curse-born (100): wisdom entering the world as punishment — the counsellor's origin explains his fate.
+- **Nārada** — arrival announced (81): counsel by visitation, the frame's messenger.
+- **Kaṃsa** — his slaying filed in the Supplement (83): the tyrant preserved in the khila.
+- **Pāñcālī** — the svayaṃvara retold at speed (87): the wedding remembered in one verse.
+- **Arjuna** — exile, seizure, dowry, Khāṇḍava's burning (89): the crowded years compressed.
+- **Subhadrā** — seized, her dowry fetched (89): the approved abduction.
+- **Śakuntalā** — at Kaṇva's hermitage she bears Duṣyanta's son (95–96): one mother, one name that christens the epic.
+- **Duṣyanta** — fathers Bharata (96): the king whose union gives the story its name.
+- **Bharata** — the eponym (96): by his name the Bhārata dynasty is famed through the worlds.
+- **Śantanu** — in whose house the Vasus are reborn (97): the silent father of the twice-born river-sons.
+- **Gaṅgā (Bhāgīrathī)** — womb of the Vasus' rebirth, door of their ascent (97): river as mother.
+- **Citrāṅgada** — the elder brother guarded, then slain (99): the regent's first charge.
+- **Vicitravīrya** — the younger brother guarded and throned (99–100): power held in trust.
+- **Aṇīmāṇḍavya** — his curse brings Dharma among mortals (100): the sage whose word seeds Vidura.
 
 ## Themes
 
-- Ending before beginning — coda first, recap after.
-- The tradition counting itself — hundred, eighteen, duly.
-- Descent as damage — every origin a wound.
-- Sacrifice stopped by story — the epic as intervention.
+- Ending before beginning — coda first, recap after (1.2.81–86).
+- The tradition counting itself — hundred, eighteen, duly (1.2.84–85).
+- Descent as damage — vow and curse mark the seed-line (1.2.97–98, 100).
+- Sacrifice stopped by story — the epic as intervention (1.2.91–92).
 
 **What comes next:** [1.2.101–120](parvasangraha_1_2_101-120.md) — the catalogue's third movement: Yayāti's line, Śakuntalā at length, and the Pūru genealogy toward the Pāṇḍavas' birth.
 
@@ -270,10 +283,9 @@ The coda-block (81–85) stands in both recensions (BORI CE 1.2.67–71); KM's s
 
 **Embedding-confirmed resonances:**
 
-- 1.2.84 (parvaśata seal) and 1.2.85 (eighteen at Naimiṣa) — self-resonance with the frame verses 1.2.1/17; the count seals the count.
-- 1.2.96 (Bharata eponym) — textual parallel to the Śakuntalā apparatus commentary; KM-only preservation noted.
-- 1.2.97 — Vasu rebirth verbatim across recensions; resonance with the Gaṅgā–Śantanu apparatus spreads.
-- Catalogue-to-catalogue echoes (43↔86–90) ≤0.80 — dropped as thin; each pass sings separately.
+- 1.2.84 (the hundred sub-books sealed) ↔ 1.2.85 (eighteen books duly told at Naimiṣa) — consecutive seal-verses: the count sealing the count.
+- 1.2.89 (Subhadrā seized, dowry fetched) ↔ 1.247.62 (Subhadrā brings forth the hero Abhimanyu) — the abduction entered in the index and the birth it yields.
+- 1.2.97 (the Vasus reborn in Bhāgīrathī) ↔ 1.2.98 (Bhīṣma born of pooled fiery portions) — adjacent birth-verses: the river's womb and the fire's confluence.
 
 ---
 

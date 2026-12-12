@@ -1,170 +1,319 @@
 #!/usr/bin/env python3
-"""fresh: composite freshness gate for the federated master_query legs.
+"""Composite freshness gate over all seven search legs.
 
-Runs the per-leg drift checks (sana per parva, katha, doc) and reports a
-single verdict.  `--apply` rebuilds every stale leg (sana attach+embed,
-katha full rebuild, doc index rebuild) — main-tree only.
+`make search-fresh` runs `fresh.py --check` (exit 1 if any leg is stale);
+`make search-fresh APPLY=1` converges every leg that has a mechanical
+rebuild.  Legs (v2, 2026-12-12 — replaces the v1 three-leg NULL-embed-only
+gate, which could not see content drift):
+
+  sana       verse store embeds (shlokas.duckdb) — NULL-embed count AND a
+             sha256 over (parva, adhyaya, verse, sanskrit, english) compared
+             against the stamp in fresh_stamps.json
+  katha      story-render sections (katha.duckdb `sections`) — delegated to
+             katha_fresh.py --check (per-section text_hash vs live re-parse)
+  apparatus  katha.duckdb `apparatus` — NULL embedding_granite count AND a
+             sha256 over (id, text) against the stamp
+  doc        doc_index over doc/design/** + doc/procedures/** — sha256 of the
+             live file set against the stamp (v1 was lexically always-fresh)
+  story      render blockquotes vs store cells, verbatim (inline audit);
+             content comparison is the check itself — no stamp
+  ingest     the four gated census metrics vs doc/ingest_baseline.json;
+             regression vs baseline = stale — no stamp
+  git        HEAD stamp — stale when HEAD moved since the last apply
+             (surfaces "new git content"; the git-log leg itself is live)
+
+`--apply` rebuilds: sana (sana_fresh --apply), katha (katha_fresh --update),
+apparatus (apparatus_fresh --apply --embed), doc (in-process rebuild), git
+(restamp).  story applies only when explicitly selected (`--legs story` — it
+rewrites render blockquotes via helpers/render_resync.py); ingest is
+report-only in both modes (converge via fix_sanskrit READING batches).
 
 Usage:
-  fresh.py --check            # report per-leg drift (exit 1 if any stale/missing)
-  fresh.py --apply            # rebuild all stale legs (idempotent)
-  fresh.py --check --legs katha,sana
-
-Exit codes: 0 all fresh / 1 stale or missing / 2 usage.
+  fresh.py --check [--legs sana,katha,...]
+  fresh.py --check --apply          # make search-fresh APPLY=1
 """
 import argparse
+import hashlib
+import json
 import subprocess
 import sys
+import time
+from datetime import UTC, datetime
 from pathlib import Path
 
 import duckdb
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import doc_query
-import master_query
 import parva_io
+from master_query import KATHA_DB, _freshness  # noqa: E402
 
 ROOT = parva_io.ROOT
+SHLOKAS_DB = parva_io.SHLOKAS_DB
 DOC_DB = ROOT / "Parvas" / "database" / "doc_index.duckdb"
+STAMPS = ROOT / "Parvas" / "database" / "fresh_stamps.json"
 DOC_GLOBS = ("doc/design/**/*.md", "doc/procedures/**/*.md")
+STORIES_DIR = ROOT / "Parvas" / "Adi_Parva" / "stories"
 
-LEGS = ("sana", "katha", "doc")
-
-
-def sana_legs():
-    return master_query.sana_legs()
+LEGS = ("sana", "katha", "apparatus", "doc", "story", "ingest", "git")
 
 
-def leg_freshness(label):
-    if label == "katha":
-        return master_query._freshness(master_query.KATHA_DB)
-    if label == "doc":
-        return master_query._freshness(DOC_DB)
-    # sana — freshness = all registered parvas fresh
-    stale = False
-    total = emb = 0
-    for _p, _l, db in sana_legs():
-        s, t, e = master_query._freshness(db)
-        stale = stale or s
-        total += t
-        emb += e
-    return stale, total, emb
+def _load_stamps() -> dict:
+    try:
+        return json.loads(STAMPS.read_text())
+    except Exception:
+        return {}
 
 
-def check(legs):
-    rc = 0
+def _save_stamps(stamps: dict) -> None:
+    STAMPS.write_text(json.dumps(stamps, indent=1))
 
-    def _report(label, stale, total, emb):
-        nonlocal rc
-        detail = "rows=? (lock held — writer busy)" if total == -1 else f"rows={total} embedded={emb}"
-        state = "STALE" if stale else "fresh"
-        if stale:
-            rc = 1
-        print(f"  {label:10s} {detail} {state}")
 
-    for label in legs:
-        if label == "sana":
-            for _p, _l, db in sana_legs():
-                if not Path(db).exists():
-                    print(f"  sana MISSING ({db})")
-                    rc = 1
-                    continue
-                _report(label, *master_query._freshness(db))
+def _now() -> str:
+    return datetime.now(UTC).isoformat(timespec="seconds")
+
+
+def _sha_rows(db: Path, table: str, cols: str, order: str = "") -> str:
+    con = duckdb.connect(str(db), read_only=True)
+    try:
+        h = hashlib.sha256()
+        for row in con.execute(f"SELECT {cols} FROM {table} {order}").fetchall():
+            h.update("".join("" if c is None else str(c) for c in row).encode("utf-8"))
+            h.update(b"")
+    finally:
+        con.close()
+    return h.hexdigest()
+
+
+def _null_embeds(db: Path, table: str, col: str) -> int:
+    con = duckdb.connect(str(db), read_only=True)
+    try:
+        return con.execute(f"SELECT COUNT(*) FROM {table} WHERE {col} IS NULL").fetchone()[0]
+    finally:
+        con.close()
+
+
+def _head() -> str:
+    out = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, cwd=ROOT)
+    return out.stdout.strip()
+
+
+# --------------------------------------------------------------------------- #
+# leg checks — each returns (stale, detail, apply_hint)
+# --------------------------------------------------------------------------- #
+
+def leg_sana():
+    emb = _null_embeds(SHLOKAS_DB, "shlokas", "embedding")
+    if emb:
+        return True, f"embedding_missing={emb}", "sana_fresh --apply"
+    h = _sha_rows(SHLOKAS_DB, "shlokas", "parva, adhyaya, verse, sanskrit, english", "ORDER BY parva, adhyaya, verse")
+    stamps = _load_stamps()
+    st = stamps.get("sana")
+    if not st or st.get("hash") != h:
+        return True, "content hash differs from stamp" if st else "no stamp", "restamp (content changes need no rebuild when embeddings cover all rows)"
+    return False, "fresh", ""
+
+
+def leg_katha():
+    r = subprocess.run([sys.executable, str(ROOT / "helpers" / "katha_fresh.py"), "--check"],
+                       capture_output=True, text=True, cwd=ROOT)
+    tail = (r.stdout + r.stderr).strip().splitlines()
+    detail = tail[-1] if tail else f"rc={r.returncode}"
+    return r.returncode != 0, detail, "katha_fresh --update"
+
+
+def leg_apparatus():
+    emb = _null_embeds(KATHA_DB, "apparatus", "embedding_granite")
+    if emb:
+        return True, f"embedding_granite_missing={emb}", "apparatus_fresh --apply --embed"
+    h = _sha_rows(KATHA_DB, "apparatus", "id, text", "ORDER BY id")
+    stamps = _load_stamps()
+    st = stamps.get("apparatus")
+    if not st or st.get("hash") != h:
+        return True, "content hash differs from stamp" if st else "no stamp", "apparatus_fresh --apply"
+    return False, "fresh", ""
+
+
+def leg_doc():
+    h = hashlib.sha256()
+    n = 0
+    for g in DOC_GLOBS:
+        for p in sorted(ROOT.glob(g)):
+            h.update(p.name.encode("utf-8"))
+            h.update(p.read_bytes())
+            n += 1
+    stamps = _load_stamps()
+    st = stamps.get("doc")
+    if not st or st.get("hash") != h.hexdigest():
+        return True, f"{n} doc files, hash {'differs from stamp' if st else 'unstamped'}", "rebuild doc_index"
+    return False, f"{n} doc files fresh", ""
+
+
+def leg_story():
+    sys.path.insert(0, str(ROOT / "helpers"))
+    import render_resync
+    exact, drift, _files = render_resync.audit(1)
+    if drift:
+        return True, f"blockquote drift={drift}", "render_resync --apply"
+    return False, f"blockquotes verbatim ({exact})", ""
+
+
+def leg_ingest():
+    sys.path.insert(0, str(ROOT / "helpers"))
+    import ingest_check
+    base_path = ingest_check.DEFAULT_BASELINE
+    if not base_path.exists():
+        return True, "no baseline", "--update-baseline after convergence"
+    base = json.loads(base_path.read_text())
+    con = duckdb.connect(str(SHLOKAS_DB), read_only=True)
+    try:
+        rows = ingest_check.fetch_rows(con, 1)
+    finally:
+        con.close()
+    out = ingest_check.store_counts(rows)
+    worse = ingest_check.regressed(base.get("1"), out)
+    if worse:
+        return True, "regressed: " + ", ".join(worse), "fix via fix_sanskrit batches"
+    return False, " ".join(f"{k}={out[k]}" for k in ingest_check.GATED), ""
+
+
+def leg_git():
+    stamps = _load_stamps()
+    st = stamps.get("git")
+    head = _head()
+    if not st or st.get("head") != head:
+        return True, f"HEAD {head[:12]} {'unstamped' if not st else 'moved since ' + st.get('head', '?')[:12]}", "restamp"
+    return False, f"HEAD {head[:12]}", ""
+
+
+CHECKS = {
+    "sana": leg_sana,
+    "katha": leg_katha,
+    "apparatus": leg_apparatus,
+    "doc": leg_doc,
+    "story": leg_story,
+    "ingest": leg_ingest,
+    "git": leg_git,
+}
+
+
+# --------------------------------------------------------------------------- #
+# apply paths
+# --------------------------------------------------------------------------- #
+
+def _run(cmd: list, label: str) -> bool:
+    print(f"  [{label}] $ {' '.join(cmd)}")
+    r = subprocess.run(cmd, cwd=ROOT)
+    return r.returncode == 0
+
+
+def apply_legs(stale_legs: list, selected: set, apply_story: bool) -> None:
+    stamps = _load_stamps()
+    for leg in stale_legs:
+        if leg not in selected:
             continue
-        if label == "katha" and not Path(master_query.KATHA_DB).exists():
-            print(f"  katha MISSING ({master_query.KATHA_DB})")
-            rc = 1
-            continue
-        if label == "doc" and not Path(DOC_DB).exists():
-            print(f"  doc MISSING ({DOC_DB})")
-            rc = 1
-            continue
-        _report(label, *leg_freshness(label))
-    return rc
+        print(f"apply {leg}:")
+        if leg == "sana":
+            if _run([sys.executable, str(ROOT / "helpers" / "sana_fresh.py"), "--apply", "--parva", "1"], "sana"):
+                emb = _null_embeds(SHLOKAS_DB, "shlokas", "embedding")
+                if emb == 0:
+                    stamps["sana"] = {"hash": _sha_rows(SHLOKAS_DB, "shlokas", "parva, adhyaya, verse, sanskrit, english", "ORDER BY parva, adhyaya, verse"), "at": _now()}
+                    _save_stamps(stamps)
+        elif leg == "katha":
+            _run([sys.executable, str(ROOT / "helpers" / "katha_fresh.py"), "--update"], "katha")
+        elif leg == "apparatus":
+            if _null_embeds(KATHA_DB, "apparatus", "embedding_granite") == 0:
+                # table fully embedded — the only drift is the stamp
+                stamps["apparatus"] = {"hash": _sha_rows(KATHA_DB, "apparatus", "id, text", "ORDER BY id"), "at": _now()}
+                _save_stamps(stamps)
+                print("  [apparatus] table healthy — stamped")
+            else:
+                if _run([sys.executable, str(ROOT / "helpers" / "apparatus_fresh.py"), "--apply", "--embed"], "apparatus"):
+                    stamps["apparatus"] = {"hash": _sha_rows(KATHA_DB, "apparatus", "id, text", "ORDER BY id"), "at": _now()}
+                    _save_stamps(stamps)
+        elif leg == "doc":
+            build_doc_index()
+            h = hashlib.sha256()
+            for g in DOC_GLOBS:
+                for p in sorted(ROOT.glob(g)):
+                    h.update(p.name.encode("utf-8"))
+                    h.update(p.read_bytes())
+            stamps["doc"] = {"hash": h.hexdigest(), "at": _now()}
+            _save_stamps(stamps)
+        elif leg == "story":
+            if apply_story:
+                _run([sys.executable, str(ROOT / "helpers" / "render_resync.py"), "--apply"], "story")
+            else:
+                print("  [story] skipped — rewrite renders only via --legs story (invasive)")
+        elif leg == "git":
+            stamps["git"] = {"head": _head(), "at": _now()}
+            _save_stamps(stamps)
+            print("  [git] HEAD stamped")
+        elif leg == "ingest":
+            print("  [ingest] report-only — converge via fix_sanskrit READING batches, then --update-baseline")
 
 
 def build_doc_index():
     """Rebuild the doc leg (lexical v1): doc_index(path, line_no, line_text)."""
+    import doc_query
     lines = doc_query._doc_lines()
     con = duckdb.connect(str(DOC_DB))
     try:
         con.execute("DROP TABLE IF EXISTS doc_index")
-        con.execute(
-            """CREATE TABLE doc_index (
-                path VARCHAR,
-                line_no INTEGER,
-                line_text VARCHAR
-            )"""
-        )
-        con.executemany(
-            "INSERT INTO doc_index (path, line_no, line_text) VALUES (?, ?, ?)",
-            lines,
-        )
+        con.execute("CREATE TABLE doc_index (path VARCHAR, line_no INTEGER, line_text VARCHAR)")
+        con.executemany("INSERT INTO doc_index (path, line_no, line_text) VALUES (?, ?, ?)", lines)
         con.execute("CREATE INDEX IF NOT EXISTS idx_doc_path ON doc_index(path)")
     finally:
         con.close()
     print(f"  doc index rebuilt: {len(lines)} lines")
-    return 0
-
-
-def apply_leg(label):
-    if label == "sana":
-        rc = 0
-        for parva, _l, _db in sana_legs():
-            print(f"── sana parva {parva} ──")
-            r = subprocess.run(
-                [sys.executable, str(Path(__file__).resolve().parent / "sana_fresh.py"),
-                 "--apply", "--parva", str(parva)],
-                check=False,
-            )
-            rc = rc or r.returncode
-        return rc
-    if label == "katha":
-        print("── katha ──")
-        return subprocess.run(
-            [sys.executable, str(Path(__file__).resolve().parent / "katha_fresh.py"),
-             "--apply"],
-            check=False,
-        ).returncode
-    if label == "doc":
-        return build_doc_index()
-    return 2
 
 
 def main():
+    t0 = time.time()
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--apply", action="store_true")
-    ap.add_argument("--legs", default=None, help="comma list: sana,katha,doc")
-    args = ap.parse_args()
+    ap.add_argument("--legs", default=None,
+                    help="comma-separated leg subset (default: all seven; "
+                         "story apply is invasive — only runs when --legs names it)")
+    a = ap.parse_args()
 
-    if not (args.check or args.apply):
-        ap.print_help()
-        return 2
+    default_all = a.legs is None
+    selected = {x.strip() for x in (a.legs or ",".join(LEGS)).split(",") if x.strip()}
+    unknown = selected - set(LEGS)
+    if unknown:
+        raise SystemExit(f"unknown legs: {sorted(unknown)}; have: {', '.join(LEGS)}")
 
-    legs = list(LEGS)
-    if args.legs:
-        legs = [x.strip() for x in args.legs.split(",")]
-        bad = set(legs) - set(LEGS)
-        if bad:
-            print(f"unknown leg(s): {sorted(bad)}", file=sys.stderr)
-            return 2
-
-    if args.check:
-        print("freshness report:")
-        return check(legs)
-
-    # --apply
-    rc = 0
-    for label in legs:
-        stale, _t, _e = leg_freshness(label)
-        if not stale:
-            print(f"{label}: already fresh — skipped")
+    print("freshness report (v2):")
+    stale = []
+    for leg in LEGS:
+        if leg not in selected:
             continue
-        rc = rc or apply_leg(label)
+        try:
+            bad, detail, hint = CHECKS[leg]()
+        except Exception as e:
+            bad, detail, hint = True, f"ERROR {type(e).__name__}: {e}", "investigate"
+        print(f"  {leg:10s} {'STALE' if bad else 'fresh':6s} {detail}" + (f"  [apply: {hint}]" if bad and hint else ""))
+        if bad:
+            stale.append(leg)
 
-    print("\nfinal freshness:")
-    rc = rc or check(list(LEGS))
+    if a.apply and stale:
+        apply_legs(stale, selected, apply_story=not default_all)
+        print("post-apply recheck:")
+        rc = 0
+        for leg in LEGS:
+            if leg not in selected:
+                continue
+            try:
+                bad, detail, hint = CHECKS[leg]()
+            except Exception as e:
+                bad, detail, hint = True, f"ERROR {type(e).__name__}: {e}", "investigate"
+            print(f"  {leg:10s} {'STALE' if bad else 'fresh':6s} {detail}")
+            if bad:
+                rc = 1
+    else:
+        rc = 1 if stale else 0
+
+    print(f"elapsed {time.time() - t0:.1f}s — {'ALL FRESH' if not stale else 'stale legs: ' + ', '.join(stale)}")
     return rc
 
 

@@ -46,7 +46,7 @@ BLOCKS = [
     ("NEXT", r"What comes next"),
     ("RECENSION", r"Recension note"),
     ("PIPELINE", r"Pipeline note"),
-    ("RESONANCES", r"Embedding-confirmed resonances|Embedding resonances"),
+    ("RESONANCES", r"[Rr]esonances\b"),
 ]
 
 SA_RE = re.compile(r"^## Story Analysis\b", re.M)
@@ -193,7 +193,7 @@ def check_file(path):
 # size, content sha256, CHECK_VERSION). Only new/changed files are
 # re-judged; --changed limits the run to files dirty or new vs HEAD.
 
-CHECK_VERSION = "1"
+CHECK_VERSION = "2"  # 2: RESONANCES pattern widened beyond Embedding-* headings
 
 
 def _cache_path(parva_dir: Path) -> Path:

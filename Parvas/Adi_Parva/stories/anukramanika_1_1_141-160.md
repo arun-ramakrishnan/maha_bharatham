@@ -9,13 +9,13 @@
 
 ## Storyline
 
-[Anukramaṇikāparva]: the epic's summary of its own story now unfolds in the human world. The Pāṇḍavas have arrived in Hastināpura; the citizens wonder aloud — "These are not his!" "They are indeed his!" — and the welcome is universal: "Welcome in every way! By good fortune we behold Pāṇḍu's offspring." The sound of the crowd shakes the quarters; auspicious blossoms, scents, and conches announce the entry of the Pārthas. The boys study all the Vedas and treatises, and the people are delighted by Yudhiṣṭhira's purity, Bhīma's fortitude, Arjuna's valor, Kuntī's service, and the twins' humility. Then the great deeds: Arjuna wins Draupadī at the svayamvara, performing an exceedingly difficult feat, and from that time he becomes revered among all bowmen as the sun among stars. Yudhiṣṭhira conquers all kings and republics, and the great Rājasūya sacrifice is attained; by Vāsudeva's counsel and Bhīma-Arjuna's might, Jarāsandha and the arrogant Cedi king are slain, and honorific tributes flow to Duryodhana from every quarter. But envy is born: beholding the Pāṇḍavas' flourishing majesty and the crystal Assembly Hall built by Maya, Duryodhana is tormented — he stumbles, is mocked by Bhīma before Vāsudeva, grows thin and pale even amid luxuries — and Dhṛtarāṣṭra, doting on his son, gives consent to the dice game, to Vāsudeva's great wrath.
+[Anukramaṇikāparva]: the epic's summary of its own story now unfolds in the human world. The Pāṇḍavas have arrived in Hastināpura; the citizens wonder aloud — "These are not his!" "They are indeed his!" — and the welcome is universal: "Welcome in every way! By good fortune we behold Pāṇḍu's offspring." The sound of the crowd shakes the quarters; auspicious blossoms, scents, and conches announce the entry of the Pārthas. The boys study all the Vedas and treatises, and the people are delighted by Yudhiṣṭhira's purity, Bhīma's fortitude, Arjuna's valor, Kuntī's service, and the twins' humility. Then the great deeds: Arjuna wins Draupadī at the svayamvara, performing an exceedingly difficult feat, and from that time he becomes revered by all bowmen and, even in battles, hard to gaze upon like the blazing sun. Having conquered all the kings of the earth and all the mighty confederate republics, Arjuna procures the grand Rājasūya for King Yudhiṣṭhira; through the wise policy of Vāsudeva and the might of Bhīma and Arjuna, Jarāsandha and the power-proud Caidya are slain, and honorific tributes flow to Duryodhana from every quarter. But envy is born: beholding the Pāṇḍavas' flourishing majesty and the crystal Assembly Hall built by Maya, Duryodhana is tormented — he stumbles, is mocked by Bhīma before Vāsudeva, grows thin and pale even amid luxuries — and Dhṛtarāṣṭra, doting on his son, gives consent to the dice game, to Vāsudeva's great wrath.
 
 **Scene 1 — the arrival (141–145):** the crowd's dispute ('these are not his / they are indeed his'), the welcome, the cosmic auspiciousness of the entry.
 
 **Scene 2 — the upbringing (146–148):** study of the Vedas and treatises; the virtues that delight the people — Yudhiṣṭhira's purity, Bhīma's fortitude, Arjuna's valor, Kuntī's service, the twins' humility.
 
-**Scene 3 — the great deeds (149–155):** Arjuna wins Draupadī at the svayamvara and becomes the sun of bowmen; the conquests; the Rājasūya; Jarāsandha and the Cedi king slain; the tributes to Duryodhana.
+**Scene 3 — the great deeds (149–155):** Arjuna wins Draupadī at the svayamvara and is revered by all bowmen; Arjuna's conquests procure the Rājasūya for Yudhiṣṭhira; Jarāsandha and the Caidya slain by Vāsudeva's policy and Bhīma-Arjuna's might; the tributes to Duryodhana.
 
 **Scene 4 — the envy (156–160):** Duryodhana beholds the Pāṇḍavas' splendor and Maya's crystal hall; the mockery; his wasting; Dhṛtarāṣṭra's consent to the dice game; Vāsudeva's wrath.
 
@@ -191,7 +191,7 @@
 
 **Word-by-word:** *tataḥ prabhṛti loke asmin pūjyaḥ sarva-dhanuṣmatām* — "from then on, in this world, honored among all bowmen"; *ādityaḥ iva duṣpekṣyaḥ samareṣu api ca abhavat* — "and became hard to look at in battles, like the sun."
 
-**Imagery, sound & craft:** The comparison is total: as the sun among lights, Arjuna among bowmen. The verse seals his reputation at the moment of the svayamvara — greatness so bright it cannot be looked at directly.
+**Imagery, sound & craft:** The comparison is precise: *pūjyaḥ* among all bowmen, *duṣprekṣyaḥ* in battle — like the blazing sun, hard to look at directly. The verse seals his reputation at the moment of the svayamvara — greatness so bright it cannot be looked at directly.
 
 **The human moment:** Greatness is visible and blinding; fame is like sunlight.
 
@@ -398,23 +398,29 @@ The block is thus a compressed version of the epic's whole moral argument: prosp
 - **Bhīma** — the mocker: his mockery of the stumbling prince is the insult that will be repaid.
 - **Dhṛtarāṣṭra** — the doting father whose consent opens the door to ruin.
 - **Vāsudeva** — the counselor and the wrathful witness: his anger at the dice is the divine alarm.
+- **Kuntī** — the mother whose dutiful service to elders pleases the whole world alongside her sons' virtues (1.1.148).
+- **The twins** — the sons of Mādrī, whose humility completes the catalogue of virtues that delights all people (1.1.148).
+- **Draupadī / Kṛṣṇā** — the bride won at the svayamvara by Arjuna's exceedingly difficult feat before all the assembled kings (1.1.149).
+- **Jarāsandha** — the great obstacle to the Rājasūya, caused to be slain through Vāsudeva's wise policy and Bhīma-Arjuna's might (1.1.153).
+- **The Caidya (Śiśupāla)** — the power-proud Cedi king, slain alongside Jarāsandha in the same campaign (1.1.153).
+- **Maya** — the wondrous builder of the celestial-car-like Assembly Hall whose splendor kindles Duryodhana's torment (1.1.157).
 
 **Themes:**
 
-- **Envy as a consuming illness:** Duryodhana's wasting amid luxury — the body's testimony to hidden passion.
-- **The public as judge:** the citizens love virtue; the court's envy corrodes.
-- **Prosperity as the seed of conflict:** the Rājasūya's tributes feed the envy that becomes the war.
-- **The father's blindness:** Dhṛtarāṣṭra's doting consent is the moral echo of his physical blindness.
+- **Envy as a consuming illness:** Duryodhana's wasting amid luxury — the body's testimony to hidden passion (1.1.156–159).
+- **The public as judge:** the citizens love virtue; the court's envy corrodes (1.1.141–148).
+- **Prosperity as the seed of conflict:** the Rājasūya's tributes feed the envy that becomes the war (1.1.154–157).
+- **The father's blindness:** Dhṛtarāṣṭra's doting consent is the moral echo of his physical blindness (1.1.159–160).
 
-**What comes next:** the dice game will be played, the kingdom staked and lost, and the Pāṇḍavas will go into exile; but first the epic will tell of the Sabha itself, Draupadī's disrobing, and the wrath that gathers — the story the Anukramaṇikā here foreshadows in a single verse.
+**What comes next:** the summary continues into 1.1.161–180 — Dhṛtarāṣṭra hears of Duryodhana's ruinous resolve (with Karṇa and Śakuni), dismisses Vidura, Bhīṣma, Droṇa, and Kṛpa, and confesses to Sañjaya his own doting blindness ("Helpless through blindness and out of paternal affection, I endure it all; I share the delusion of the senseless Duryodhana"), before the refrain "then I had no hope of victory" begins its tally of the Pāṇḍavas' triumphs. The Sabha's catastrophe and the dice game this block sets up lie beyond it; the Anukramaṇikāparva itself runs on to its close at 1.1.304.
 
 **Recension note:** Only 155 is KM-only † (App. I No. 1) in this block; all other verses are BORI CE-attested (141–154, 156–160), with noted variants at 141, 143, 146, 148, 157, 158.
 
 **Embedding-confirmed resonances:**
 
-- 1.1.129–130 — the twin trees: the origin of Duryodhana's wrath (129) and Yudhiṣṭhira's dharma (130) underpin this block's conflict (sim 0.811).
-- 1.218.69 — "They report that in the assembly they have won lotus-eyed Draupadī" — the svayamvara's aftermath (sim 0.788).
-- 1.129.19 — Śataśṛṅga and Kuntī — the childhood that this block completes (sim 0.787).
+- 1.1.129–130 — the twin trees: Duryodhana's wrath-tree with Karṇa trunk, Śakuni branches, Duḥśāsana blossoms (129) and Yudhiṣṭhira's dharma-tree rooted in Kṛṣṇa, Brahmā, and the Brāhmaṇas (130) — the moral diagram this block enacts, envy under the blind root, empire under the divine root.
+- 1.1.149 ↔ 1.218.69 — the svayamvara feat won before all the kings (149) echoes where it matters later: "They report that in the assembly they have won lotus-eyed Draupadī, a match for themselves in all virtues, conduct, and steadfastness" (1.218.69).
+- 1.129.19 ↔ 1.1.141–145 — the forest origin — "In that forest abounding in deer, upon the peerless mountain Śataśṛṅga, the illustrious Kuntī approached Dharma for Pāṇḍu's sake" (1.129.19) — stands behind the city's wonder when those hermitage princes enter Hastināpura and the sound shakes the quarters (141–145).
 
 ---
 

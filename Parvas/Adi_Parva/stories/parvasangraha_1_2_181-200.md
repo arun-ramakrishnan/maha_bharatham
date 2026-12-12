@@ -28,7 +28,7 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 **What happens:** The brothers climb; Kubera's guard resists hugely.
 **Word by word:** *kailāsārohaṇaṁ proktam* — "Kailāsa's climbing, proclaimed"; *yatra yakṣair balotkaṭaiḥ* — "where, with force-proud Yakṣas"; *yuddham āsīn mahāghoram* — "battle was, greatly-dread"; *maṇimatpramukhaiḥ saha* — "with Maṇimat-led, together."
 **Imagery, sound & craft:** *Mahāghoram* ("great-dread"): the catalogue's superlative for a flower-raid's sequel — blooms now guarded by mountains.
-**The human moment:** Bhīma (177) leading the climb his wife ordered: obedience as mountaineering — love's errand at 6,000 meters.
+**The human moment:** Bhīma (181) leading the climb his wife ordered: obedience as mountaineering — love's errand up Kailāsa's flank.
 **Significance:** Kailāsa (Kubera's mountain, Śiva's home): the pilgrimage's roof — the exiles climbing to the gods' doorstep.
 
 ## 1.2.183 — Kubera met; Arjuna returns [Parvasaṅgrahaparva]
@@ -36,10 +36,10 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 > समागमश्च पाण्डूनां यत्र वैश्रवणेन च। समागमश्चार्जुनस्य तत्रैव भ्रातृभिः सह ॥ १८३ ॥
 
 **Translation:** "Wherein occurred the meeting of the Pāṇḍavas with Vaiśravaṇa, and right there the reunion of Arjuna with his brothers."
-**What happens:** Kubera receives them; the five-year absence ends in embrace.
+**What happens:** Kubera receives them; the separation ends in embrace — Arjuna's reunion with his brothers met right there.
 **Word by word:** *samāgamaś ca pāṇḍūnāṁ* — "and the meeting, of the Pāṇḍus"; *yatra vaiśravaṇena ca* — "where, with Vaiśravaṇa"; *samāgamaś cārjunasya* — "and Arjuna's coming-together"; *tatraiva bhrātṛbhiḥ saha* — "right there, with brothers."
 **Imagery, sound & craft:** *Samāgama … samāgamaḥ*: meeting doubled — god met, brother met: heaven and home in one verse.
-**The human moment:** Five years' hunger ended in one embrace: the brothers whole again — weapons, dances, heaven-stories carried home in one man.
+**The human moment:** The long absence ended in one embrace: the brothers whole again — weapons, dances, heaven-stories carried home in one man.
 **Significance:** Arjuna's return (157's departure closed): the absence-engine (141–160's theme) switched off — the Vana's second half begins with the bow home.
 
 ## 1.2.184 — Fee-war: Nivātakavacas [Parvasaṅgrahaparva]
@@ -235,7 +235,7 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 
 **Climb, return, display, veto.** The batch ascends Kailāsa (182), reunites the brothers (183), wars the sky-demons (184–185), shows the weapons (186), and is stopped (187). Triumph's arc — permitted, then capped: heaven lends, Nārada limits.
 
-**Wisdom ransoms strength.** Nahuṣa grips (188), Yudhiṣṭhira answers (189): the Vana's second answer-or-die — the scholar ransoming the strongman, twice-told (176's Aṣṭāvakra rhyming).
+**Wisdom ransoms strength.** Nahuṣa grips (188), Yudhiṣṭhira answers (189): the Vana's answer-or-die — questions ransom the strongman where force could not.
 
 **The ancient's seminar.** Mārkaṇḍeya's session (191–194): Pṛthu, Sarasvatī, Fish, Indradyumna, devoted wife, queens' talk — kingship, deluge, fame, fidelity in one sitting: the deluge-survivor lecturing the flood's victims.
 
@@ -243,10 +243,10 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 
 ### The arc, scene by scene
 
-1. **1.2.181–1.2.185** (1.2) — Ārṣṭiṣeṇa's hermitage; Draupadī urges; Kailāsa climbed; Yakṣas fought; Kubera met; Arjuna returns.
-2. **1.2.186–1.2.190** (1.2) — Told to the king; weapons displayed; Nārada vetoes; descent; Bhīma seized by the serpent.
-3. **1.2.191–1.2.195** (1.2) — Mārkaṇḍeya's session: Pṛthu; Sarasvatī, Tārkṣya, the Fish; Old lore: Indradyumna, Āṅgirasa.
-4. **1.2.196–1.2.200** (1.2) — Bound, freed; the deer-dream; Kāmyaka again; Grain-Measure; Durvāsas; Jayadratha seizes Draupadī.
+1. **1.2.181–1.2.185** (1.2) — Ārṣṭiṣeṇa's hermitage; Draupadī urges; Kailāsa climbed; Yakṣas fought; Kubera met; Arjuna returns; Fee-war: Nivātakavacas; Paulomas and Kālakeyas.
+2. **1.2.186–1.2.190** (1.2) — Told to the king; weapons displayed; Nārada vetoes; descent; Bhīma seized by the serpent; Freed by answers; back to Kāmyaka; Vāsudeva visits.
+3. **1.2.191–1.2.195** (1.2) — Mārkaṇḍeya's session: Pṛthu; Sarasvatī, Tārkṣya, the Fish; Old lore: Indradyumna, Āṅgirasa; The devoted wife; Draupadī and Satyabhāmā; Dvaitavana again; Ghoṣayātrā.
+4. **1.2.196–1.2.200** (1.2) — Bound, freed; the deer-dream; Kāmyaka again; Grain-Measure; Durvāsas; Jayadratha seizes Draupadī; Wind-speed pursuit; five tufts; Rāmāyaṇa, extensive; Rāvaṇa falls.
 
 ## Characters
 
@@ -254,13 +254,23 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 - **Bhīma the seized and seizer** — gripped (188), pursuing (199): coils endured, tufts cut — strength humbled then vindicated.
 - **Mārkaṇḍeya** — deathless lecturer (191–194): deluge-boats, devoted wives, drowned fame — antiquity tutoring exile.
 - **Draupadī** — urger (181), debated (194), seized (198): goad, conversationalist, victim — the batch's most-moved piece.
+- **Yudhiṣṭhira** — the question-answerer (189) and the deer-dreamer (196): the king who frees by knowledge and marches by conscience.
+- **Kṛṣṇa / Vāsudeva** — the visitor to the forest (190): the ally who seeks the exiles where they are.
+- **Nārada** — the veto (187): the divine sage who caps triumph with discipline.
+- **Kubera / Vaiśravaṇa** — the host on his own mountain (183): wealth's god meeting poverty's kings.
+- **Satyabhāmā** — Draupadī's interlocutor (194): the queens' talk held inside the forest.
+- **Duryodhana / Suyodhana** — bound by Gandharvas, freed by Arjuna (195–196): the mocker rescued by the mocked.
+- **Jayadratha** — the abductor (198): seizure answered by Bhīma's razor (199).
+- **Durvāsas** — the remembered guest (198): the sage of terrible temper carried as a sub-narrative's name.
+- **Rāma and Rāvaṇa** *(grouping: the nested epic)* — the other war (200): Rāma's valor, Rāvaṇa's fall — the comfort-story told to the exiled.
+- **Pṛthu and Sarasvatī** *(grouping: the session's lectures)* — Pṛthu Vainya's kingship tale (191) and Sarasvatī's dialogue with Tārkṣya (192): the seminar's opening disquisitions.
 
 ## Themes
 
-- Triumph capped — weapons shown, then sheathed.
-- Wisdom ransoming strength — answers for coils.
-- Antiquity tutoring exile — deluge for drought.
-- Abduction answered — tufts for seizure, Rāma for grief.
+- Triumph capped — weapons shown, then sheathed (1.2.184–187).
+- Wisdom ransoming strength — answers for coils (1.2.188–189).
+- Antiquity tutoring exile — deluge for drought (1.2.191–194).
+- Abduction answered — tufts for seizure, Rāma for grief (1.2.195–199, 200).
 
 **What comes next:** [1.2.201–220](parvasangraha_1_2_201-220.md) — the forest's last wonders, Sāvitrī, and the turn to Virāṭa.
 
@@ -270,10 +280,10 @@ Kailāsa–Kubera–Arjuna-return (182–183) and Daitya-wars (184–185) are co
 
 **Embedding-confirmed resonances:**
 
-- 1.2.182–183 — Kailāsa, Kubera, reunion: textual parallels to the Yakṣayuddha apparatus spreads.
-- 1.2.184–186 — fee-wars, display: self-resonance with the Nivātakavaca apparatus chapter-titles.
-- 1.2.191–194 — Mārkaṇḍeya session: parallels to the Mārkaṇḍeyasamāsyā apparatus commentary.
-- 1.2.195–200 — Ghoṣayātrā, deer-dream, Jayadratha, Rāma: parallels to the late-Vana apparatus spreads.
+- 1.2.183 ↔ 1.2.190 — the forest as meeting-place: the Pāṇḍavas meet Vaiśravaṇa and Arjuna rejoins his brothers (183); Vāsudeva arrives "to see once again those bulls among men" (190) — heaven and kin both come to the exiles.
+- 1.2.188 ↔ 1.2.195 — two seizures, two rescues: the serpent-king's coils take Bhīma (188) as the Gandharvas' bonds take Suyodhana (195) — each captive freed by another's virtue (answers, 189; valor, 196).
+- 1.2.198 ↔ 1.2.199 — the crime and its signature: Jayadratha's abduction of Draupadī from the hermitage (198) answered by Bhīma shaving him into five tufts (199).
+- 1.2.194 ↔ 1.2.200 — fidelity's stories for the forest: the devoted wife's narrative beside Draupadī–Satyabhāmā's dialogue (194) and the Rāmāyaṇa where Rāma slays Rāvaṇa (200) — Sītā's war told where Sītā's like was seized.
 
 ---
 

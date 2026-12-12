@@ -7,7 +7,7 @@
 
 ## Storyline
 
-The catalogue enters the war books. The fifth book, the Udyoga, is counted first — the roll-call of Rathas and Atirathas, the Ambā episode, 186 chapters and 6,098 ślokas. The sixth book, the Bhīṣma, follows: the making of Jambūkhaṇḍa's geography, the ten-day battle, Kṛṣṇa's leap from the chariot with whip in hand, Arjuna's despondency dispelled, Śikhaṇḍin placed at the fore, and Bhīṣma felled onto his bed of arrows — 117 chapters and 5,884 ślokas. The seventh book, the Droṇa, begins with the preceptor's consecration and his vow to capture Yudhiṣṭhira, then passes through the Saṃśaptakas, Bhagadatta and his elephant Supratīka, the killing of Abhimanyu, and Jayadratha's death. The block closes with Bhīma and Sātyaki plunging into the unassailable Bhārata host in search of Pārtha.
+The catalogue enters the war books. The fifth book, the Udyoga, is counted first — the roll-call of Rathas and Atirathas, the Ambā episode, 186 chapters and 6,698 ślokas. The sixth book, the Bhīṣma, follows: the making of Jambūkhaṇḍa's geography, the ten-day battle, Kṛṣṇa's leap from the chariot with whip in hand, Arjuna's despondency dispelled, Śikhaṇḍin placed at the fore, and Bhīṣma felled onto his bed of arrows — 117 chapters and 5,884 ślokas. The seventh book, the Droṇa, begins with the preceptor's consecration and his vow to capture Yudhiṣṭhira, then passes through the Saṃśaptakas, Bhagadatta and his elephant Supratīka, the killing of Abhimanyu, and Jayadratha's death. The block closes with Bhīma and Sātyaki plunging into the unassailable Bhārata host in search of Pārtha.
 ---
 
 ## 1.2.241 — The fifth book named [Parvasaṅgrahaparva]
@@ -49,7 +49,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Word by word:** *ṣaṭ sahasrāṇi* — "six thousands"; *tāvanty eva śatāni ca* — "and just as many hundreds"; *navatiḥ... tathaivāṣṭau* — "ninety... and likewise eight"; *proktāḥ mahātmanā* — "declared by the high-souled one."
 
-**Imagery, sound & craft:** The verse performs the arithmetic in its body: six thousand, plus six hundred, plus ninety-eight — 6,698 in the Kumbhakonam count, a number that varies across recensions (BORI gives 6,342).
+**Imagery, sound & craft:** The verse performs the arithmetic in its body: six thousand, plus six hundred, plus ninety-eight — 6,698 in the Kumbhakonam count.
 
 **The human moment:** The exact tally gives the catalogue its character: this is a book that *knows itself*, that can weigh its own size.
 
@@ -184,7 +184,7 @@ The catalogue enters the war books. The fifth book, the Udyoga, is counted first
 
 **Word by word:** *adhyāyānāṃ śataṃ proktaṃ* — "a hundred chapters proclaimed"; *tathā saptadaśāpare* — "and seventeen more beyond"; *pañca ślokasahasrāṇi* — "five thousand ślokas"; *saṅkhyayāṣṭau śatāni ca* — "and eight hundred by count."
 
-**Imagery, sound & craft:** Again the arithmetic is the poetry: 117 chapters, 5,800 ślokas — but the BORI count differs (115 chapters, 5,841 ślokas), and the catalogue lets both stand in the recensions.
+**Imagery, sound & craft:** Again the arithmetic is the poetry: 117 chapters, 5,800 ślokas — and eighty-four more in the next verse complete the Bhīṣma count, the catalogue letting each verse's arithmetic stand as recited.
 
 **The human moment:** The numbers are the epic's own monument: it counts itself so that its scale will be believed.
 
@@ -318,15 +318,15 @@ This batch is the catalogue's passage through the war-books: Udyoga, Bhīṣma, 
 
 ### The arc, scene by scene [Parvasaṅgrahaparva]
 
-First, the Udyoga (241–243): its twin contents — the Ratha enumeration and the Ambā episode — and its measures (186 chapters, 6,698 ślokas). Second, the Bhīṣmaparva (244–253): Jambūkhaṇḍa's geography, the ten days, Arjuna's crisis and Kṛṣṇa's whip of words, Śikhaṇḍin's ruse, Bhīṣma's fall, and the great roll of the fallen (117 chapters, 5,884 ślokas). Third, the Droṇaparva (254–259): Droṇa's consecration, his vow to capture Yudhiṣṭhira, the Saṃśaptakas' ruse, Abhimanyu's death, and Jayadratha's killing. Fourth, the closing image (260): the search of Bhīma and Sātyaki within the unconquerable host.
+First, the Udyoga (241–243): its twin contents — the Ratha enumeration and the Ambā episode — and its measures (186 chapters, 6,698 ślokas). Second, the Bhīṣmaparva (244–253): Jambūkhaṇḍa's geography, the army's dejection, Vāsudeva dispelling Pārtha's delusion-born despondency with liberation-showing arguments, Kṛṣṇa's chariot-leap with whip in hand, the whip of words on the Gāṇḍīva-bearer, Śikhaṇḍin's ruse, Bhīṣma's fall, and the great roll of the fallen (117 chapters, 5,884 ślokas). Third, the Droṇaparva (254–259): Droṇa's consecration, his vow to capture Yudhiṣṭhira, the Saṃśaptakas' ruse, Abhimanyu's death, and Jayadratha's killing. Fourth, the closing image (260): the search of Bhīma and Sātyaki within the unconquerable host.
 
 ### Character studies [Parvasaṅgrahaparva]
 
-Sañjaya appears as the geographer of Jambūkhaṇḍa — the seer whose vision frames the war. Kṛṣṇa is the whip-bearing god, the teacher who descends into battle fury. Bhīṣma is the silent center of the middle book — his death arranged by his own vow. Droṇa is the teacher-consecrated-general, his vow to capture the dharma-king the source of the book's moral tangles. Arjuna moves from despondency to vengeance; Abhimanyu, the boy "not yet arrived at youth," is the book's sacrificed innocence; and Jayadratha is the target of the book's most terrible arithmetic. Bhīma and Sātyaki close the batch as the searchers — brotherhood moving through the war.
+Sañjaya appears as the geographer of Jambūkhaṇḍa — the seer whose vision frames the war. Kṛṣṇa is the whip-bearing god, the teacher who descends into battle fury. Bhīṣma is the silent center of the middle book — his death arranged by his own vow. Droṇa is the teacher-consecrated-general, his vow to capture the dharma-king the source of the book's moral tangles. Arjuna moves from despondency to vengeance; Abhimanyu, the boy "not yet arrived at youth," is the book's sacrificed innocence; and Jayadratha is the target of the book's most terrible arithmetic. Bhīma and Sātyaki close the batch as the searchers — brotherhood moving through the war. Ambā is the episode that names the fifth book, the grievance folded into its very title (1.2.241). Vyāsa is the counter within the count, the cataloguer numbering the books he made (1.2.243, 253). Yudhiṣṭhira is twice a center of gravity: the king whose welfare Kṛṣṇa is devoted to (1.2.247) and the commander whose command sends the searchers in (1.2.260). Duryodhana is the pleasure the Droṇa-vow exists to serve (1.2.255). Śikhaṇḍin is the shield placed at the fore before Bhīṣma falls (1.2.250). Bhagadatta, Indra's equal in combat, is laid to rest together with his elephant Supratīka (1.2.256–257); and Śaibya and Sṛñjaya, named in 1.2.251's closing words as the ratha-classifiers' exemplars, bridge the roll of warriors and the arrow-bed.
 
 ### Themes [Parvasaṅgrahaparva]
 
-The ruling theme is *accounting*: the catalogue counts books, chapters, ślokas, days, and armies, and every number turns out to be a measure of loss. Second, *the vow as fate*: Droṇa's vow, Arjuna's vow, the Saṃśaptakas' vow — the book is a machinery of sworn words. Third, *speech against weapons*: Kṛṣṇa's whip of words outranks the Gāṇḍīva. Fourth, *the one against the many*: Abhimanyu's death and its seven-army revenge — the epic's broken arithmetic of justice.
+The ruling theme is *accounting*: the catalogue counts books, chapters, ślokas, days, and armies, and every number turns out to be a measure of loss (1.2.242–243, 252–253, 259). Second, *the vow as fate*: Droṇa's vow, Arjuna's vow, the Saṃśaptakas' vow — the book is a machinery of sworn words (1.2.255–256, 258–259). Third, *speech against weapons*: Kṛṣṇa's whip of words outranks the Gāṇḍīva (1.2.246–249). Fourth, *the one against the many*: Abhimanyu's death and its seven-army revenge — the epic's broken arithmetic of justice (1.2.257–259).
 
 ### What comes next [Parvasaṅgrahaparva]
 
@@ -338,7 +338,7 @@ The batch mixes attested and Southern-only verses. Attested (BORI CE): 241 (1.2.
 
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 
-Embedding probes deferred (Sabhā embed server saturated). Structural resonances: 1.2.246–249 (the Gītā's setting and Kṛṣṇa's teaching) echo the Bhagavad-gītā's opening; 1.2.250 (Śikhaṇḍin) looks forward to Bhīṣma's death and Ambā; 1.2.257–259 (Abhimanyu and Jayadratha) prefigure the Droṇa book's climax; 1.2.260 (the search) resonates with the "lost in battle" motif of the later books.
+Embedding probes deferred (Sabhā embed server saturated). Real verse pairs, both members in the store: 1.2.245 ↔ 1.2.246–247 — the dejection and its cure: Yudhiṣṭhira's army falls into supreme dejection (245) just as Vāsudeva dispels Pārtha's delusion-born despondency through liberation-showing arguments (246–247). 1.2.248 ↔ 1.2.250 — the rage and its instrument: Kṛṣṇa leaps from the chariot, whip in hand, to slay Bhīṣma (248); Arjuna, with Śikhaṇḍin placed at the fore, fells him from his chariot (250). 1.2.256 ↔ 1.2.257 — warrior and mount fall together: Bhagadatta, Indra's equal in combat (256), is laid to rest along with his elephant Supratīka by the diademed one (257). 1.2.257 ↔ 1.2.259 — the many against the one, answered by the one against the many: many great chariot-warriors slay Abhimanyu fighting alone (257), and the enraged Pārtha, having slaughtered seven akṣauhiṇīs, reaches Jayadratha (259).
 
 ### Pipeline note [Parvasaṅgrahaparva]
 

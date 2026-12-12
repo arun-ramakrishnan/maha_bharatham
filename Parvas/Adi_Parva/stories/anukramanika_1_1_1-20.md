@@ -391,14 +391,15 @@ The block is thus a triple frame: the epic as a *jaya* (victory-utterance) bless
 
 - **Sauti / Ugraśravas** — the bard as devotee: he bows, he offers, he occupies the indicated seat. His authority is derived — he heard what was recited — and his tale is "resting upon deeds."
 - **Śaunaka and the sages** — the purified assembly: courteous, eager, their curiosity the engine of the telling.
-- **Nārāyaṇa / Nara** — the divine frame: the epic's own pair, blessed at the threshold, whose story the whole text shadows.
+- **Nārāyaṇa / Nara** — the divine frame: the epic's own pair, blessed at the threshold (1.1.1–2), whose story the whole text shadows. *(Grouping: the maṅgala with them names the other presiding divinities the verses invoke — **Sarasvatī**, the goddess of speech whose presence authorizes a poem of words (1.1.1); **Dharma**, whose eternal ordinances the poet vows to expound (1.1.3); and **Kṛṣṇa / Vāsudeva**, hailed first in the Oṃ litany (1.1.4).)*
+- **The transmission chain — Vyāsa / Kṛṣṇa Dvaipāyana, Vaiśampāyana, Janamejaya, Parīkṣit** — the four links of hearing: the narratives are composed by Vyāsa (1.1.8, 1.1.17), recited in proper order by his pupil Vaiśampāyana (1.1.18) at the snake-sacrifice of the royal sage Janamejaya, son of Parīkṣit (1.1.16–17), and re-told from that hearing by Sauti.
 
 **Themes:**
 
-- **Maṅgala as authorization:** the epic opens with bows that bless the telling, the authorship, and the audience.
-- **The frame as genealogy of hearing:** composition (Vyāsa) → recitation (Vaiśampāyana) → transmission (Sauti) → the audience (Śaunaka's sages).
+- **Maṅgala as authorization:** the epic opens with bows that bless the telling, the authorship, and the audience (1.1.1–4).
+- **The frame as genealogy of hearing:** composition (Vyāsa) → recitation (Vaiśampāyana) → transmission (Sauti) → the audience (Śaunaka's sages) — the chain named at 1.1.16–18.
 - **Self-naming and self-location:** the Mahābhārata names itself (18) and stands at the battlefield (20).
-- **The victory-utterance:** the epic is a *jaya* — a triumphant declaration, not merely a war chronicle.
+- **The victory-utterance:** the epic is a *jaya* — a triumphant declaration, not merely a war chronicle (1.1.1).
 
 **What comes next:** Sauti's answer has established the setting; the epic will now unfold its own table of contents (the Anukramaṇikā's great enumeration) and move toward the tale of the snake-sacrifice itself.
 
@@ -406,9 +407,9 @@ The block is thus a triple frame: the epic as a *jaya* (victory-utterance) bless
 
 **Embedding-confirmed resonances:**
 
-- 1.1.16–20 — the snake-sacrifice frame, revisited throughout the epic (the answer here is the seed of the whole telling).
-- 1.3.1–10 — the Saramā curse, where Janamejaya's own story begins to feed the satra frame.
-- 1.3.181–185 — the Pauṣya close, where the satra's cause is made concrete (Takṣaka).
+- 1.1.16–18 ↔ 1.3.1–10 — the snake-sacrifice frame (Janamejaya's sarpa-satra, where Sauti heard Vaiśampāyana recite) meets the satra frame again at Kurukṣetra: the beating of Saramā's guiltless son and her parting word — "an unforeseen terror shall come upon you" (1.3.9) — is the seed of the whole telling.
+- 1.1.16 ↔ 1.3.7–9 — the satra whose cause the frame verse anticipates: Saramā, wrathful, confronts the sacrifice where her son was beaten, and her curse is the summons that will bring Janamejaya's snake-sacrifice into being.
+- 1.1.16 ↔ 1.3.182 — wrath against Takṣaka made concrete at the Pauṣya close: "the king blazed with wrath against Takṣaka, kindled by the oblation of Uttaṅka's words" — the anger the snake-sacrifice of verse 16 will answer.
 
 ---
 

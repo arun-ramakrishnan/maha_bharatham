@@ -384,13 +384,17 @@ Sañjaya has been the epic's clearest-eyed witness: he watched the game of dice,
 
 The doctrine itself is a rare philosophical passage inside the epic's story-telling: *kālaḥ sṛjati bhūtāni, kālaḥ saṃharate prajāḥ* — Time creates beings, Time withdraws them — a cycle of creation and absorption that is pictured as impartial, sleepless, and impossible to overstep. The consolation offered to Dhṛtarāṣṭra is not "be brave" but "be present": *saṃjñām* — presence of mind — is the only possible response to a law that is already in operation. The king's response is the epic's model of acceptance: *diṣṭyedam āgatam* — "by destiny has this come to pass." It is not resignation; it is the taking of refuge in *dhṛti* — fortitude — which is the very name of the king (Dhṛtarāṣṭra = "he whose kingdom is fortitude").
 
-**The arc, scene by scene:** the roll-call's grand finale (spread 53) → the moral verdict on the old kings (54) → the praise of Dhṛtarāṣṭra's own learning (54) → the Kālavāda proper (55–56) → the consolation and the king's assent (56).
+**The arc, scene by scene:** the roll-call closes — names by the hundred and the thousand (261–265) → the moral verdict on the old kings, and on your sons (266–269) → the gentle jab: you yourself are learned (270) → the middle path in royal conduct (271) → the Kālavāda proper (272–276) → the consolation and the king's assent (277–280).
 
 **Character studies:**
 - **Sañjaya** is the ideal *sūta*: he tells the truth in the form of a teaching, and his teaching is effective — the king is restored.
 - **Dhṛtarāṣṭra** is given one of his finest hours: he *hears*, and he *assents*. His fortitude is not narrative filler but the ethical payoff of the whole Kālavāda.
+- **Sauti (son of Gavalgaṇi)** — the restorer within the scene: he is the one who brings Dhṛtarāṣṭra back to composure before the teaching lands (278).
+- **Kṛṣṇa Dvaipāyana** — the sage invoked at the close: out of compassion for the welfare of the worlds, he proclaimed this sacred Upaniṣad (280).
+- **Nala of Niṣadha** — the most famous name in the closing roll (261), one more mighty king in the line of the dead.
+- **The sons of Dhṛtarāṣṭra** — the counter-example the verdict names: evil-minded, wrath-scorched, greedy, ill-conducted — grief for whom the king is told he ought not feel (269).
 
-**Themes:** Time as the one impartial agent; grief as an error of attention; the middle path in royal conduct; the epic itself as *Upaniṣad* (secret teaching) for the welfare of worlds.
+**Themes:** Time as the one impartial agent (1.1.273–276); grief as an error of attention (1.1.270, 277); the middle path in royal conduct (1.1.271); the epic itself as *Upaniṣad* (secret teaching) for the welfare of worlds (1.1.280).
 
 **What comes next:** The chapter closes with the Upaniṣad-framing (280); the *Anukramaṇikāparva* will conclude with the etymology of Mahābhārata and the meritorious power of study (281–304).
 

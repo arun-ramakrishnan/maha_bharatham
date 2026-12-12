@@ -243,10 +243,10 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 
 ### The arc, scene by scene
 
-1. **1.2.101–1.2.105** (1.2) — The boon-born line; Vāraṇāvata and the snare; Vidura's coded counsel.
-2. **1.2.106–1.2.110** (1.2) — Bhīma slays Hiḍimba; Vyāsa's command at Ekacakrā; Hidden life, Baka, amazement.
-3. **1.2.111–1.2.115** (1.2) — Aṅgāraparṇa beaten, befriended; Tapatī, Vasiṣṭha, Aurva; The target pierced.
-4. **1.2.116–1.2.120** (1.2) — The potter's hall; Drupada's anguish; Five Indras; a superhuman wedding; Vidura fetched, Keśava seen.
+1. **1.2.101–1.2.105** (1.2) — The boon-born line; Vāraṇāvata and the snare; Vidura's coded counsel; Tunnel and sleepers; Purocana burns; Hiḍimbā appears.
+2. **1.2.106–1.2.110** (1.2) — Bhīma slays Hiḍimba; Vyāsa's command at Ekacakrā; Hidden life, Baka, amazement; Kṛṣṇā born; the road to Pañcāla; Curious road to the svayaṃvara.
+3. **1.2.111–1.2.115** (1.2) — Aṅgāraparṇa beaten, befriended; Tapatī, Vasiṣṭha, Aurva; The target pierced; Śalya and Karṇa beaten off; Rāma and Kṛṣṇa guess.
+4. **1.2.116–1.2.120** (1.2) — The potter's hall; Drupada's anguish; Five Indras; a superhuman wedding; Vidura fetched, Keśava seen; Half a kingdom, one wife's covenant; Sunda-Upasunda; Yudhiṣṭhira seated.
 
 ## Characters
 
@@ -254,13 +254,22 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 - **Bhīma** — ogre-slayer twice (106, 108), king-beater (114): appetite as instrument — eating tribute, breaking armies.
 - **Arjuna** — exile, abductor, gandharva-beater, target-piercer (110–113): the batch's engine, winning everything including a family.
 - **Drupada** — vow-father turned agonizer (116): revenge achieved (a son, a daughter married to heroes), peace destroyed by the means.
+- **Kṛṣṇa** — guessing archer with Rāma (115), seen at the potter's hall (118): presence as recognition's ally.
+- **Draupadī (Kṛṣṇā)** — born of sacrifice (109), won at the target (113), seated at the batch's end (120): the flame-born wife at the center.
+- **Yudhiṣṭhira** — hearer of the coded counsel (103), seated last (120): the eldest ending the batch enthroned.
+- **Karṇa** — beaten off unrecognized (114): the first rival repelled before he knows whom he fights.
+- **Vyāsa** — granter of the boon-born line (101), commander at Ekacakrā (107): the author steering survival.
+- **Duryodhana** — plotter of the lac-house snare (102): exile plotted in the same breath as blessing.
+- **Hiḍimbā with Hiḍimba and Baka** — the Rākṣasī who weds, the ogres who fall (105–108): the forest's first alliance and first executions.
+- **Aṅgāraparṇa** — the gandharva beaten, then befriended (111): an enemy converted into an ally.
+- **Śalya** — beaten off at the svayaṃvara (114): one more king-outing repelled.
 
 ## Themes
 
-- Ash to altar — resurrection indexed.
-- Excellence betraying disguise.
-- Desire administered — covenant against catastrophe.
-- Warning as narrative — Sunda told so Pāṇḍavas need not repeat.
+- Ash to altar — resurrection indexed (1.2.102–105).
+- Excellence betraying disguise (1.2.113–115).
+- Desire administered — covenant against catastrophe (1.2.119–120).
+- Warning as narrative — Sunda told so Pāṇḍavas need not repeat (1.2.120).
 
 **What comes next:** [1.2.121–140](parvasangraha_1_2_121-140.md) — the covenant's price (Arjuna's intrusion and exile), Subhadrā, and the Khāṇḍava burning told at length.
 

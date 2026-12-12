@@ -21,6 +21,7 @@ diffs sections for --update; the hash algorithm is pinned in text_sha, so
 changing it changes every hash and the cache misses deterministically.
 """
 import argparse
+import os
 import sys
 from pathlib import Path
 
@@ -37,7 +38,8 @@ ROOT = parva_io.ROOT
 KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 STORIES_GLOB = "**/stories/*.md"
 
-BATCH = 16  # gentle on the shared :8734 server (Sabhā embed3 also uses it)
+BATCH = int(os.environ.get("KATHA_BATCH", "16"))
+# gentle on the shared :8734 server (Sabhā embed3 also uses it)
 REQUEST_TIMEOUT = 120
 SESSION = requests.Session()
 SESSION.trust_env = False  # localhost servers: never route via env http_proxy
@@ -306,12 +308,21 @@ def update(db_path, cache_path=None):
     # embed only changed/new texts; unchanged rows already hold vectors
     want = [(sha, body) for (_i, _p, _r, _h, body, sha) in changed]
     want += [(sha, body) for (_p, _r, _h, body, sha) in new]
+    # backfill: rows whose text is already stored but whose vector is NULL —
+    # e.g. a killed run committed text before its embedding loop finished;
+    # the text-diff above never sees them, so repair them here.
+    nulls = con.execute(
+        "SELECT id, text, text_hash FROM sections WHERE embedding IS NULL"
+    ).fetchall()
+    want += [(r[2], r[1]) for r in nulls]
     have = _embed_new(want, cache, model, "katha", source="sections:embedding")
     for (i, _p, _r, _h, _b, sha) in changed:
         con.execute("UPDATE sections SET embedding = ? WHERE id = ?", (have[sha], i))
     for j, (_p, _r, _h, _b, sha) in enumerate(new):
         con.execute("UPDATE sections SET embedding = ? WHERE id = ?",
                     (have[sha], next_id + j))
+    for (i, _t, sha) in nulls:
+        con.execute("UPDATE sections SET embedding = ? WHERE id = ?", (have[sha], i))
 
     con.execute("CREATE INDEX IF NOT EXISTS idx_sections_file ON sections(file)")
     cache.close()
@@ -322,16 +333,43 @@ def update(db_path, cache_path=None):
 
 
 def check():
+    """Content-aware drift check: live re-parse vs stored sections.
+
+    Fresh = every live section (file, heading) is stored with identical text
+    and there are no vanished sections.  Embedding coverage is reported but
+    does not gate here (a changed section re-embeds on --update via the
+    embed cache).
+    """
     if not KATHA_DB.exists():
         print(f"katha index missing ({KATHA_DB})")
         return 1
-    con = duckdb.connect(str(KATHA_DB), read_only=True)
-    total = con.execute("SELECT COUNT(*) FROM sections").fetchone()[0]
-    emb = con.execute("SELECT COUNT(*) FROM sections WHERE embedding IS NOT NULL").fetchone()[0]
-    con.close()
-    fresh = total > 0 and emb == total
-    print(f"sections={total} embedded={emb}")
-    return 0 if fresh else 1
+    parsed = parse_sections()
+    if not parsed:
+        print("no story files found")
+        return 1
+    try:
+        con = duckdb.connect(str(KATHA_DB), read_only=True)
+    except duckdb.IOException as e:
+        print(f"REFUSED: duckdb writer lock held ({e})")
+        return 1
+    try:
+        rows = con.execute("SELECT file, heading, text, embedding FROM sections").fetchall()
+    except duckdb.CatalogException:
+        print("sections table missing")
+        return 1
+    finally:
+        con.close()
+    stored = {(r[0], r[1]): (r[2], r[3]) for r in rows}
+    live = {(rel, h): body for _p, rel, h, body in parsed}
+    new = [k for k in live if k not in stored]
+    gone = [k for k in stored if k not in live]
+    changed = [k for k in live if k in stored and stored[k][0] != live[k]]
+    emb = sum(1 for k in live if k in stored and stored[k][1] is not None)
+    print(f"sections: live={len(live)} stored={len(stored)} new={len(new)} "
+          f"gone={len(gone)} changed={len(changed)} embedded={emb}")
+    if new or gone or changed or emb < len(stored):
+        print("stale — run katha_fresh --update")
+    return 0 if not (new or gone or changed or emb < len(stored)) else 1
 
 
 def main():

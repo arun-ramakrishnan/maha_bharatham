@@ -49,7 +49,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The thought is known: and there, in person, the Blessed Lord Brahmā, preceptor of the worlds, arrives.
 
-**Word-by-word:** *tasya tat cintitaṃ jñātvā* — "having known that thought of his"; *ṛṣer vaiśampāyanasya* — "of the sage Dvaipāyana" (the apparatus reads the epithet for Vyāsa; see note); *tatra ājagāma bhagavān brahmā* — "there arrived the Blessed Lord Brahmā"; *loka-guruḥ svayam* — "the preceptor of the worlds, himself/in person."
+**Word-by-word:** *tasya tat cintitaṃ jñātvā* — "having known that thought of his"; *ṛṣer vai(pā)yanasya* — "of the sage Dvaipāyana (Vyāsa; the transmitted *vaipāyanasya* — not the reciter Vaiśampāyana)"; *tatra ājagāma bhagavān brahmā* — "there arrived the Blessed Lord Brahmā"; *loka-guruḥ svayam* — "the preceptor of the worlds, himself/in person."
 
 **Imagery, sound & craft:** The divine visit is motivated by thought-reading: *jñātvā cintitam*. Brahmā is *loka-guruḥ* — the world-teacher arrives because a teaching question arose. *Svayam*, "in person," is the emphasis: not a messenger, not a dream — the preceptor of worlds in his own body, on the errand of a puddle-sized worry. The theology is tender: omniscience attends to pedagogy.
 
@@ -109,7 +109,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **The human moment:** Ritual completes reverence: the circumambulation is the body's bow, and the sage stands near the seat, not upon it. The author of the cosmos' story takes the attendant's place in his own scene.
 
-**Significance:** KM-only † (App. I, No. 1). The edition flags two digitized Kumbhakonam scribal typos: *हिरण्यमर्भम्* (for *हिरण्यगर्भम्*) and *परिवृत्यासनभ्यासे* (for *परिवृत्यासनाभ्याशे*, NK 1.1.59).
+**Significance:** KM-only † (App. I, No. 1). The edition flags the digitized Kumbhakonam scribal typo *हिरण्यमर्भम्* (for *हिरण्यगर्भम्*); the fourth pāda already reads the correct *परिवृत्यासनाभ्याशे* (cf. NK 1.1.59).
 
 ---
 
@@ -163,7 +163,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **The human moment:** The epic claims the Veda's authority, not merely its story; Vyāsa is the Veda's divider and its elaborator. Before the god, the author lists scripture itself among his poem's contents.
 
-**Significance:** KM-only † (App. I, No. 1). The apparatus notes the digitized Kumbhakonam prints *वेद् च* (missing anusvāra for *वेदं च*, NK 1.1.62). The inventory (88–95) that follows is the fullest contents-list the frame provides.
+**Significance:** KM-only † (App. I, No. 1). The cell reads the compound cleanly — *ब्रह्मन्वेदरहस्यं च* — with no lacuna or missing anusvāra. The inventory (88–95) that follows is the fullest contents-list the frame provides.
 
 ---
 
@@ -181,7 +181,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **The human moment:** The text claims to hold time itself — past, present, future — within its unfolding. Vyāsa's inventory now claims not topics but tenses.
 
-**Significance:** KM-only † (App. I, No. 1). The apparatus flags the digitized Kumbhakonam *इतिहासपुरापानाम्* (scribal typo प for णा, standard *इतिहासपुराणानाम्*); NK reads *उन्मेषम्* ("unfolding") for Kumbhakonam *उन्मेषम्* (opening and closing).
+**Significance:** KM-only † (App. I, No. 1). The apparatus flags the digitized Kumbhakonam *इतिहासपुरापानाम्* (scribal typo प for णा, standard *इतिहासपुराणानाम्*); the cell's *उन्मेषं* agrees with NK's *उन्मेषम्* ("unfolding") — no reading difference here.
 
 ---
 
@@ -235,7 +235,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **The human moment:** Knowledge of the sky and the scripture belong to one encyclopedia. In Vyāsa's inventory, to measure a nakṣatra and to gloss a hymn are the same kind of act.
 
-**Significance:** KM-only † (App. I, No. 1). The apparatus notes the digitized Kumbhakonam prints *ग्रहनक्षत्रताराणां* missing anusvāra for *ग्रहनक्षत्रताराणां* (standard neuter plural *ताराणां*).
+**Significance:** KM-only † (App. I, No. 1). The cell already reads the standard neuter plural *ग्रहनक्षत्रताराणां* — no corruption here; the inventory moves from the stars and ages to the three Vedas and the Veda's doctrine of the self.
 
 ---
 
@@ -253,7 +253,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **The human moment:** The encyclopedia includes even the karmic grammar of births. After the sciences of the living, the poem claims the *how* of being born at all — divine births and human births under one causal law.
 
-**Significance:** KM-only † (App. I, No. 1). Kumbhakonam reads *नैकाश्रयम्* ("thus birth resting on manifold supports/causes"), whereas Chitrashala NK 1.1.67 reads *नैकाश्रयम्* ("birth strictly commensurate with its karmic cause").
+**Significance:** KM-only † (App. I, No. 1). The cell reads *नैकाश्रयं जन्म* — birth resting on manifold supports/causes, the sciences above listed as its divine and human grounds (the same string in NK 1.1.67, so no variant).
 
 ---
 
@@ -325,7 +325,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **The human moment:** The creator ranks the poet by inner realization, not outer penance. Brahmā's praise answers Vyāsa's anxiety with a valuation: you are not merely the best writer; you are the best knower present.
 
-**Significance:** KM-only † (App. I, No. 1). The edition flags two digitized Kumbhakonam typos: *तपोविशिष्टदपि* (for *तपोविशिष्टादपि*) and *श्रेष्ठव्यम्* (scribal corruption for *श्रेष्ठतमम्*, which restores the 8-syllable Anuṣṭubh; NK 1.1.71 reads *विशिष्टाद्धिप्रसंचयात्* / *मन्ये श्रेष्ठतमं त्वां वै*).
+**Significance:** KM-only † (App. I, No. 1). The edition flags the digitized Kumbhakonam typo *तपोविशिष्टदपि* (for *तपोविशिष्टादपि*); the third pāda already reads the correct *श्रेष्ठतमं*, matching NK 1.1.71 (*मन्ये श्रेष्ठतमं त्वां वै*).
 
 ---
 
@@ -414,7 +414,7 @@ The deep structure of the block is the inventory. Verses 88–95 are an encyclop
 
 ### Recension note
 
-All twenty verses 1.1.81–100 are Kumbhakonam Vulgate-only, omitted from BORI CE constituted text (Appendix I, No. 1); 1.1.100 is unique to the Kumbhakonam recension (absent from Chitrashala Nilakaṇṭha, which places the 81–85 block after 1.1.70). The edition flags digitized Kumbhakonam scribal typos at 85 (हिरण्यमर्भम् / परिवृत्यासनभ्यासे), 88 (वेद् च), 92 (missing anusvāra), 97 (तपोविशिष्टदपि / श्रेष्ठव्यम्), and 100 (नोज्वलियम्). Verse 91 was missing from the DB and recovered 2026-12-07 from the raw OCR page.
+All twenty verses 1.1.81–100 are Kumbhakonam Vulgate-only, omitted from BORI CE constituted text (Appendix I, No. 1); 1.1.100 is unique to the Kumbhakonam recension (absent from Chitrashala Nilakaṇṭha, which places the 81–85 block after 1.1.70). The digitized Kumbhakonam cells carry scribal typos at 85 (हिरण्यमर्भम्), 89 (इतिहासपुरापानाम्), 97 (तपोविशिष्टदपि), and 100 (नोज्वलियम्); 82, 88, 92, and 93 read clean against the standard text (ऋषेर्वैपायनस्य च; ब्रह्मन्वेदरहस्यं च; ग्रहनक्षत्रताराणां; नैकाश्रयं जन्म). Verse 91 was missing from the DB and recovered 2026-12-07 from the raw OCR page.
 
 ### Embedding-confirmed resonances
 

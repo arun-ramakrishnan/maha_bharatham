@@ -13,7 +13,7 @@
 
 **Scene 1 — the light-images (101–104):** Brahmā's praise: the Sun of the Bhārata dispels humanity's darkness; the full moon of the Purāṇas sheds the moonlight of Śruti; the lamp of Itihāsa destroys the veil of delusion.
 
-**Scene 2 — the tree (105–109):** the Bhārata as a tree: seed (Saṃgrahādhyāya), roots (Pauloma, Āstīka), trunk and branches (Sambhava, Āraṇyaka, Virāṭa, Udyoga, Bhīṣma, Droṇa), leaves (§ flowers (Karṇa, Śalya, Sauptika, Śānti), fruit and nectar (Aśvamedha, Āśramavāsika, Mausala), and the imperishable source of sustenance for all poets.
+**Scene 2 — the tree (105–109):** the Bhārata as a tree: seed (Saṃgrahādhyāya), roots (Pauloma, Āstīka), trunk and branches (Sambhava, Āraṇyaka, Virāṭa, Udyoga, Bhīṣma, Droṇa), leaves and flowers (Karṇa, Śalya), shade (Strī and Aiṣīka), fruit and nectar (Śānti, Aśvamedha, Āśramavāsika, Mausala), and the imperishable source of sustenance for all poets.
 
 **Scene 3 — the scribe's call (110–115):** "Let Gaṇeśa be called to mind"; Vyāsa calls Heramba; Gaṇeśāna, fulfiller of devotees' thoughts, arrives at once; the worship, the seat, the request: "Be the scribe of this Bhārata"; and Gaṇeśa's condition — the stylus must never halt.
 
@@ -130,13 +130,13 @@
 
 > कर्णपर्वसितैः पुष्पैः शल्यपर्वसुगन्धिभिः। स्रीपर्वैषीकविश्रामः शान्तिपर्वमहाफलः ॥ १०७ ॥
 
-**Translation:** "'Adorned with the Karṇaparva as its white blossoms and the Śalyaparva as their sweet fragrance, with the Sauptikaparva as a reed-like resting place, and the Śāntiparva as its great fruit.'"
+**Translation:** "'Adorned with the Karṇaparva as its white blossoms and the Śalyaparva as their sweet fragrance, offering cooling shade in the Strīparva and Aiṣīka, and bearing the Śāntiparva as its mighty fruit.'"
 
-**What happens:** The tree comes into flower and fruit: white blossoms of Karṇa, fragrance of Śalya, a reed-rest in the Sauptika, and the great fruit — Śānti.
+**What happens:** The tree comes into flower and fruit: white blossoms of Karṇa, fragrance of Śalya, cooling shade in the Strīparva and Aiṣīka, and the great fruit — Śānti.
 
-**Word-by-word:** *karṇa-parva-sitaiḥ puṣpaiḥ* — "with the Karṇaparva as white blossoms (*sita* = white)"; *śalya-parva-su-gandhibhiḥ* — "with the Śalyaparva as fragrant (sweet-scented)"; *sauptika-parvaiṣīka-viśrāmaḥ* — "with the Sauptikaparva as a reed's resting place (*aiṣīka* = made of reeds, reed-like)"; *śānti-parva-mahāphalaḥ* — "with Śāntiparva as the great fruit."
+**Word-by-word:** *karṇa-parva-sitaiḥ puṣpaiḥ* — "with the Karṇaparva as white blossoms (*sita* = white)"; *śalya-parva-su-gandhibhiḥ* — "with the Śalyaparva as fragrant (sweet-scented)"; *strī-parvaiṣīka-viśrāmaḥ* — "with the Strīparva and Aiṣīka as its resting place (*viśrāma* = rest, repose; *aiṣīka* = the Aiṣīka upa-parva)"; *śānti-parva-mahāphalaḥ* — "with Śāntiparva as the great fruit."
 
-**Imagery, sound & craft:** The season turns with a moral botany: Karṇa — the tragic radiant hero — is white blossom; Śalya, the last commander, is fragrance, the scent that lingers after. The Sauptika, the night-raid, is only a reed-rest: fragile, hollow, a place where nothing rests safely. And the great fruit of the whole war-tree is Śānti — peace. The metaphor delivers the epic's thesis in an image: war blossoms, but peace is what it is *for*.
+**Imagery, sound & craft:** The season turns with a moral botany: Karṇa — the tragic radiant hero — is white blossom; Śalya, the last commander, is fragrance, the scent that lingers after. The Strīparva and Aiṣīka, the women's lament over the fallen and its close, are the tree's shade: the one cool, grieving rest after the heat of battle. And the great fruit of the whole war-tree is Śānti — peace. The metaphor delivers the epic's thesis in an image: war blossoms, but peace is what it is *for*.
 
 **The human moment:** Peace is the fruit of the tree of war. The praise pauses to let that paradox ripen.
 
@@ -301,11 +301,11 @@
 
 > ग्रन्थग्रन्थिं तदा चक्रे मुनिर्गूढं कुतूहलात्। यस्मिन्प्रतिज्ञया प्राह मुनिर्वैपायनस्त्विदम् ॥ ११७ ॥
 
-**Translation:** "'Then the sage playfully fashioned a hidden textual knot, concerning which the sage Vaiśampāyana declared by his vow: 'This is the knot.''"
+**Translation:** "'Then the sage playfully fashioned a hidden textual knot, concerning which the sage Dvaipāyana declared with a solemn pledge.'"
 
-**What happens:** Then the sage, out of playfulness, fashioned a hidden knot in the text — the knot about which Vaiśampāyana would declare by his vow.
+**What happens:** Then the sage, out of playfulness, fashioned a hidden knot in the text — the knot about which Dvaipāyana (Vyāsa) would declare with a solemn pledge.
 
-**Word-by-word:** *grantha-granthim tadā cakre muniḥ gūḍham kutūhalāt* — "the sage then made a hidden knot of the text, out of curiosity/playfulness"; *yasmin pratijñayā prāha muniḥ vaiśampāyanaḥ tu idam* — "about which the sage Vaiśampāyana declared by pledge: this [is it]."
+**Word-by-word:** *grantha-granthim tadā cakre muniḥ gūḍham kutūhalāt* — "the sage then made a hidden knot of the text, out of curiosity/playfulness"; *yasmin pratijñayā prāha muniḥ vai(pā)yanaḥ tv idam* — "about which the sage Dvaipāyana [Vyāsa; transmitted *vaipāyanaḥ*] declared by pledge: this [is it]."
 
 **Imagery, sound & craft:** The *grantha-granthi*, textual knot, is a deliberately created difficulty: a passage whose meaning is hidden, engineered to force the scribe's pause. *Kutūhalāt* — out of playfulness, out of the poet's delight in riddling — is the motive: Vyāsa outwits his own condition by tying a knot whose untying the god must wait for. Composition as craft becomes composition as game.
 
@@ -387,12 +387,15 @@ The story that emerges is the epic's own theory of itself: writing is a pact bet
 - **Brahmā** — the granter of the epic's mandate, here departing after blessing the work and prescribing the scribe.
 - **Vyāsa** — at his most human: he summons the god, sets the condition of understanding, ties the knot out of playfulness, and composes ahead during the god's pause.
 - **Gaṇeśāna / Heramba / Gaṇeśa** — the god of beginnings and remover of obstacles, who becomes the scribe: obedient to the seek, yet forced to pause by the sage's riddle. His presence makes the epic's writing sacred.
+- **Śuka** — Vyāsa's son and fellow knower: named beside his father as keeper of the eight thousand and eight hundred hidden ślokas (1.1.118).
+- **Sañjaya** — the third knower of the hidden core — "or perhaps not," the verse allows (1.1.118); the doubt is part of the secret.
+- **Satyavatī** — named only within Vyāsa's patronymic, *vyāsaḥ satyavatī-sutaḥ* (1.1.112): the poet's human mother standing inside the divine frame.
 
 **Themes:**
 
-- **The text as a living organism:** the tree of the parvas; the epic that grows, blossoms, and bears fruit.
-- **Composition as a pact:** memory and inspiration, divine scribe and human poet, unbroken writing and unbroken understanding.
-- **The hidden core:** the knot of eight thousand and eight hundred ślokas — the text's secret that not even the omniscient can break.
+- **The text as a living organism:** the tree of the parvas; the epic that grows, blossoms, and bears fruit (1.1.105–109).
+- **Composition as a pact:** memory and inspiration, divine scribe and human poet, unbroken writing and unbroken understanding (1.1.110–116, 120).
+- **The hidden core:** the knot of eight thousand and eight hundred ślokas — the text's secret that not even the omniscient can break (1.1.117–119).
 
 **What comes next:** after the pact, Sauti will describe the tree's fruit — enumerating the parvas in order, and then the great lineage of the Bhārata's transmission: Vyāsa teaches Śuka, then Vaiśampāyana, and the counts of the recensions in the worlds of the gods, the Pitṛs, and men.
 
@@ -400,7 +403,7 @@ The story that emerges is the epic's own theory of itself: writing is a pact bet
 
 **Embedding-confirmed resonances:**
 
-- 1.1.116 — the pact itself echoes the framing of the whole transmission story (sim 0.750 for "Gaṇeśa invoked to write the Bhārata").
+- 1.1.116 ↔ 1.1.118 — Vyāsa's counter-condition, "Do not write anywhere without having comprehended [the meaning]" (116), and the secret it creates — "I know them, Śuka knows them, and Sañjaya knows them, or perhaps does not" (118): the pact's pause is the hidden core's birth.
 - 1.13.11 — the transmission chain: "The wise disciple of Vyāsa recounted this unto the Brāhmaṇas" (sim 0.786).
 - 1.1.129 — the tree-image returns at 129–130 in the twin trees of Duryodhana and Yudhiṣṭhira (sim 0.811 for "Duryodhana tree of wrath").
 

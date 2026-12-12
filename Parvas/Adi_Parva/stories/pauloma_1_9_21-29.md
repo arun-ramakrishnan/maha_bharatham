@@ -177,7 +177,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 The restoration arc closes in four verses and the tale immediately shows what the bargain did not price. Yama's grant is one sentence (21); she rises as if from sleep (22); destiny's footnote reveals the half-life curtailment was foreseen (23); the wedding is celebrated in a single verse by two fathers and a pair "each seeking the other's welfare" (24). Then comes the pivot: Ruru, having obtained his hard-won wife, *radiant as lotus-filaments*, undertakes a vow to destroy every crooked-moving serpent (25). Half his life bought her back; it did not buy back his peace. The epic's psychology is exact — rescue is not recovery.
 
-Determinism is now complete. 1.9.23 admits the cure was pre-seen, just as the bite was pre-driven in 1.8.18–19. The Ruru tale is the Ādiparvan's purest *kāla*-narrative: no villain, no contingency — serpent, bride, bargain, marriage, even the vengeance-vow all scheduled. What remains for a human under determinism is exactly what the next chapter debates: conduct. The ḍuṇḍubha's question in 29 is the hinge — *adya*, "today I did no wrong" — because it introduces individual innocence into a story that has so far run on collective forces.
+Determinism is now complete. 1.9.23 admits the cure was pre-seen, just as the bite was pre-driven in 1.8.18–19. The Ruru tale is the Ādiparvan's purest *kāla*-narrative: no villain, no contingency — serpent, bride, bargain, marriage all scheduled; only the vengeance-vow is Ruru's own, taken after the wedding (1.9.25), and that is exactly what destiny leaves to a man. What remains for a human under determinism is exactly what the next chapter debates: conduct. The ḍuṇḍubha's question in 29 is the hinge — *adya*, "today I did no wrong" — because it introduces individual innocence into a story that has so far run on collective forces.
 
 The chapter's structure is an inversion of ch. 8's. There, an innocent maiden stepped on a sleeping serpent and died; here, a sage stands over a resting serpent with a staff like Death's rod. The same image — a body on the ground — now commands the opposite sympathy. Yama's court in 19–21 is replaced by a forest court in 27–29: no bench, no messenger, just a Brahmin with a weapon and a serpent appealing to his dharma. The grief of 1.8 was never discharged; it was only given an object. What the next two chapters will show is that the object was a teacher.
 
@@ -196,6 +196,7 @@ The chapter's structure is an inversion of ch. 8's. There, an innocent maiden st
 - **Ruru** — lover → litigant → avenger. His wrath in 26 is the chapter's true resurrection scene: the man who half-died for her now half-lives for the kill.
 - **The ḍuṇḍubha** — aged, resting, speaking dharma to a staff-wielding Brahmin: the tale's moral center entering the stage.
 - **Kāla** — the unseen author of both the bite and the cure; now imitated by Ruru, who raises Death's rod by choice.
+- **Sauti (grouping note: the narrator)** — the voice that reports the rising (1.9.22, "Sauti said"); he stands outside the tale, and every "Sauti said" marks the seam between event and telling.
 
 ### Themes
 

@@ -205,7 +205,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **The human moment:** The storyteller signs off. The listener has been taken from the lineage to the fire, and back to the lineage in Cyavana.
 
-**Significance:** The whole Pauloma episode is framed as an *itihāsa* born of a curse — the fire's punishment is its generative cause. Cyavana, the child born in the abduction, is the line's future; the curse that nearly ended the rites becomes the origin of the story itself. Āstīka-parva follows.
+**Significance:** The whole Pauloma episode is framed as an *itihāsa* born of a curse — the fire's punishment is its generative cause. Cyavana, the child born in the abduction, is the line's future; the curse that nearly ended the rites becomes the origin of the story itself. The Paulomaparva continues: the next render (1.8.1–20) re-recites the Bhārgava lineage and opens the Ruru tale.
 
 ---
 
@@ -232,6 +232,7 @@ The colophon (1.7.31) completes the circle by naming the whole thing an *itihās
 - **Bhṛgu** — never appearing, yet his curse is the unalterable premise the whole ruling honors.
 - **The ṛṣis and devarṣis** — plaintiffs who depart satisfied; their resumed rites are the proof the ruling worked.
 - **Cyavana** — named in the colophon as one of the episode's fruits: the child whose fall began the chain.
+- **Puloman (the colophon's other name, grouping)** — absent from the scene but named in the closing verse (1.7.31) beside Cyavana: "the destruction of Puloman and the birth of Cyavana" — the abductor whose death is counted among the tale's outcomes, sealing the arc his desire began.
 
 ### Themes
 
@@ -241,7 +242,7 @@ The colophon (1.7.31) completes the circle by naming the whole thing an *itihās
 - **Assent as closure** — *evam astu* ends the argument (1.7.28; cf. 1.250.5).
 - **Curse as origin** — the *itihāsa* is "born of Agni's curse" (1.7.31).
 
-**What comes next:** thread: Paulomaparva closes here; the next Adi Parva arc is Āstīka-parva.
+**What comes next:** [1.8.1–20](pauloma_1_8_1-20.md) — the Paulomaparva continues: Sauti re-recites the Bhārgava lineage (Cyavana, Pramati, Ruru, Śunaka) and the Ruru tale opens; the Āstīka-parva itself begins later, at 1.13.
 
 ### Recension note
 

@@ -255,7 +255,7 @@ The Parvasaṅgraha ends by turning from the story to the story's own glory. Eig
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.381–396]
 
-The final stretch of the Parvasaṅgraha rounds off the sum of the eighteen books and returns the poem to its own telling. The tail beats gather the last books' aftermath and the closing formula that makes the catalogue complete.
+The final stretch of the Parvasaṅgraha rounds off the sum of the eighteen books and returns the poem to its own telling. The tail beats are the epic praising itself: the Veda-knower without the Bhārata is not wise (382), the cuckoo-and-crow verdict on every other story (384), the poets fed by it (389), the liturgical promises of sin-release and merit (392–395), and the closing ship-image that makes the catalogue complete (396).
 
 The argument is formal rather than narrative: a table of contents must end, and the epic makes its ending a mirror of its beginning. The last verses are the seal on the count, preparing the reader for the transition out of the summary into the actual text.
 
@@ -269,16 +269,16 @@ The argument is formal rather than narrative: a table of contents must end, and 
 ### Characters (381–396)
 No narrative characters act in these verses; the cast is the text itself and its audience.
 - **Vyāsa:** named as the source — his lips issue the Bhārata; his boundless intellect guarantees it.
-- **The twice-born listener:** addressed directly as *dvijāḥ* and *tapodhanāḥ*; the reader is the only figure on stage.
+- **The twice-born listener:** addressed directly as *dvijāḥ* (386); the reader is the only figure on stage.
 - **The poets:** later makers who live off the epic and cannot surpass it.
 
 ### Themes (381–396)
-- **Necessity of story for wisdom:** Vedic learning without the Bhārata is explicitly called not-wisdom.
-- **Totality of the trivarga:** *artha*, *dharma*, *kāma* — the epic claims all three domains.
-- **Narrative as nourishment and element:** food, sky, mind, ocean — the text is described in the grammar of necessity, not luxury.
-- **Hearing as ritual:** recitation replaces pilgrimage and matches extravagant donation in merit.
-- **Dharma as the only portable good:** wealth and pleasure are named non-constant in the same breath as the benediction.
-- **Summary as boat:** the chapter explains its own function — to make the ocean enterable.
+- **Necessity of story for wisdom:** Vedic learning without the Bhārata is explicitly called not-wisdom (1.2.382).
+- **Totality of the trivarga:** *artha*, *dharma*, *kāma* — the epic claims all three domains (1.2.383).
+- **Narrative as nourishment and element:** food, sky, mind, ocean — the text is described in the grammar of necessity, not luxury (1.2.385–388).
+- **Hearing as ritual:** recitation replaces pilgrimage and matches extravagant donation in merit (1.2.392–395).
+- **Dharma as the only portable good:** wealth and pleasure are named non-constant in the same breath as the benediction (1.2.391).
+- **Summary as boat:** the chapter explains its own function — to make the ocean enterable (1.2.396).
 
 ### What comes next (1.3 onward)
 - The Pauṣyaparva begins: Janamejaya's sacrifice, the dog's curse, Śṛṅgin's prophecy, and the frame that will carry the whole Bhārata.

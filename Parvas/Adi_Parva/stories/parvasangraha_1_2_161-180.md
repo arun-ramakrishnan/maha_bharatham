@@ -245,10 +245,10 @@ Right here the righteous, pathos-born tale of Nala — Damayantī's steadfastnes
 
 ### The arc, scene by scene
 
-1. **1.2.161–1.2.165** (1.2) — Nala, righteous and pathos-born; Heart of Dice; Lomaśa descends; Tidings of Arjuna.
-2. **1.2.166–1.2.170** (1.2) — Gaya's splendor; Agastya: Vātāpi and Lopāmudrā; Ṛśyaśṛṅga and Rāma.
-3. **1.2.171–1.2.175** (1.2) — Youth restored; Māndhātṛ; Jantu: a son sacrificed, a hundred won; Hawk and Dove: Śibi tested.
-4. **1.2.176–1.2.180** (1.2) — Father recovered; Yavakrīta; Gandhamādana; Bhīma dispatched; the Wind's son; Hanumān in plantains; the pond raided.
+1. **1.2.161–1.2.165** (1.2) — Nala, righteous and pathos-born; Heart of Dice; Lomaśa descends; Tidings of Arjuna; Pilgrimage undertaken at Arjuna's message; Pulastya's circuit; their own.
+2. **1.2.166–1.2.170** (1.2) — Gaya's splendor; Agastya: Vātāpi and Lopāmudrā; Ṛśyaśṛṅga and Rāma; Kārtavīrya falls; Prabhāsa reunion; Sukanyā; the Aśvins given Soma.
+3. **1.2.171–1.2.175** (1.2) — Youth restored; Māndhātṛ; Jantu: a son sacrificed, a hundred won; Hawk and Dove: Śibi tested; Aṣṭāvakra debates Bandin; Bandin falls.
+4. **1.2.176–1.2.180** (1.2) — Father recovered; Yavakrīta; Gandhamādana; Bhīma dispatched; the Wind's son; Hanumān in plantains; the pond raided; Battle with Rākṣasas and Yakṣas; Jaṭāsura slain; Vṛṣaparvan.
 
 ## Characters
 
@@ -256,13 +256,25 @@ Right here the righteous, pathos-born tale of Nala — Damayantī's steadfastnes
 - **Lomaśa** — heaven's mailman (162–163): news-bringer, pilgrimage-guide — the absent made present by report.
 - **Bhīma/Vṛkodara** — flower-fetcher, pond-raider, abductor-slayer (177–180): love's muscle — the batch's arm, commissioned by a wish.
 - **The tested kings** — Nala, Śibi, Somaka, Māndhātṛ: kingship examined in dice, scales, sacrifice, infancy.
+- **Damayantī** — steadfastness shown in the Nala-tale (161): constancy as the tale's second hero.
+- **Arjuna** — the message that launches the pilgrimage (163–164): the absent archer directing the present ones.
+- **Nārada** — teller of Pulastya's circuit (165): the mobile sage adding his route to the map.
+- **Agastya** — Vātāpi's devourer, Lopāmudrā's husband (167): appetite and domesticity in one sage.
+- **Lopāmudrā** — approached for progeny (167): the wife whose union completes the sage.
+- **Ṛśyaśṛṅga** — the lifelong celibate (168): innocence as a talisman.
+- **Paraśurāma (Rāma Jāmadagnya)** — deeds of abundant splendor (168): the axe-armed Brahmin indexed en route.
+- **Cyavana** — the Bhārgava who makes the Aśvins Soma-drinkers (170) and is restored to youth (171): old age reversed, ritual law rewritten.
+- **The Aśvins (Nāsatyas)** — given Soma at Śaryāti's rite (170): the twin physicians raising the fallen.
+- **Sukanyā** — her narrative named (170): the girl whose devotion powers Cyavana's reversal.
+- **Aṣṭāvakra** — debater of Bandin (174), recoverer of his ocean-cast father (176): the crooked-limbed sage straightening the argument.
+- **Bandin** — foremost of logicians, son of Varuṇa, defeated (175): the champion whose fall frees the fathers.
 
 ## Themes
 
-- Grief medicated — Nala for Yudhiṣṭhira.
-- Walking as worship — fords for the weaponless years.
-- Tales as curriculum — every ford a faculty.
-- Devotion as battle — flowers fetched by force.
+- Grief medicated — Nala for Yudhiṣṭhira (1.2.160–162).
+- Walking as worship — fords for the weaponless years (1.2.164–165).
+- Tales as curriculum — every ford a faculty (1.2.167–172).
+- Devotion as battle — flowers fetched by force (1.2.177–178).
 
 **What comes next:** [1.2.181–200](parvasangraha_1_2_181-200.md) — the forest's late wonders and the turn toward Virāṭa.
 
@@ -272,10 +284,10 @@ Nala-frame (160–162) and pilgrimage-list (163–166) order is stable across re
 
 **Embedding-confirmed resonances:**
 
-- 1.2.161–162 — Nala and Dice-Heart: textual parallels to the Nalopākhyāna apparatus chapter-titles.
-- 1.2.164–166 — fords, Pulastya, Gaya: parallels to the Tīrthayātrā apparatus spreads.
-- 1.2.173–176 — Śibi, Aṣṭāvakra, Yavakrīta: self-resonance with the Dharmavyādha-adjacent apparatus commentary.
-- 1.2.177–180 — Hanumān, pond-raid, Jaṭāsura: parallels to the Gandhamādana apparatus spreads.
+- 1.2.161 (the Nala-tale entered in the index) ↔ 1.2.160 (Bṛhadaśva's visit and Yudhiṣṭhira's lament) — the frame-visit and the tale it dispenses, adjacent verses.
+- 1.2.167 (Agastya devours Vātāpi) ↔ 1.2.170 (Cyavana makes the Aśvins Soma-drinkers) — two tīrtha-legends of sage-power remaking the rules.
+- 1.2.173 (Indra, Agni, and Dharma test Śibi) ↔ 1.2.175 (Aṣṭāvakra defeats Bandin) — two tests won against examiners: one by self-giving, one by argument.
+- 1.2.178 (the lotus pond raided for Mandāra flowers) ↔ 1.2.179 (the mighty battle with Rākṣasas and Yakṣas) — the raid and the war it wakes, consecutive verses.
 
 ---
 

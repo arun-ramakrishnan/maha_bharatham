@@ -241,7 +241,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 > स एवमुक्त उपाध्यायं प्रत्युवाच। भगवते निवेद्य पूर्वमपरं चरामि तेन वृत्तिं कल्पयामीति तमुपाध्यायः प्रत्युवाच ॥ ४० ॥
 
-**Translation:** "Having first presented alms to Your Reverence, I beg a second round, and by that I sustain myself." To him the preceptor replied—
+**Translation:** Thus questioned, he replied to his preceptor: "Having first presented alms to Your Reverence, I beg a second round, and by that I sustain myself." To him the preceptor replied—
 
 **What happens:** Upamanyu reveals the workaround: he gives the first collection to his guru, then begs again quietly to eat.
 **Word by word:** *bhagavate nivedya pūrvam* — "having first offered to Your Reverence"; *aparaṃ carāmi* — "I go about for another [round]" (*car* = to wander/beg); *tena vṛttiṃ kalpayāmi* — "by that I arrange my living."
@@ -255,7 +255,7 @@ The king's fear of Saramā's curse has been put to rest — for now — by the s
 
 The block is built as two panels of the same test. In the first, Āruṇi meets an impossible command with his body: the water cannot be dammed, so he becomes the dam. In the second, Upamanyu meets an impossible rule with ingenuity: everything he begs must go to the guru, so he begs twice. Both disciples surrender; both also *find a way*. The epic refuses to Separate obedience from resourcefulness — the ideal pupil is neither a rebel nor a machine.
 
-The emotional structure is a call-and-response. Dhaumya's *vatsa* — "dear son" — is spoken in 1.3.22 and again in 1.3.35; the boy who lies down in the breach springs up instantly at the sound of that voice (1.3.27–28), and the boy who is plump despite everything is questioned with amusement, not rage. The harshness belongs to the *test*, never to the *relationship*. This is why the ordeal ends the moment the guru calls, and why the reward is a loving act: a name (Uddālaka) and a blessing (*pratibhā*, spontaneous illumination).
+The emotional structure is a call-and-response. Dhaumya's *vatsa* — "dear son" — is spoken in 1.3.27 and again at 1.3.33, 1.3.35, and 1.3.39; the boy who lies down in the breach springs up instantly at the sound of that voice (1.3.27–28), and the boy who is plump despite everything is questioned with amusement, not rage. The harshness belongs to the *test*, never to the *relationship*. This is why the ordeal ends the moment the guru calls, and why the reward is a loving act: a name (Uddālaka) and a blessing (*pratibhā*, spontaneous illumination).
 
 The second panel also sets up the Pauṣyaparva's larger argument. The pattern here — impossible task, unnoticed miracle, a body that refuses to explain itself — is precisely what Uttaṅka will live through at greater cost: the guru's demands will grow, the earrings must be won from the dead, and the snake-sacrifice will depend on it. The epic is teaching the rules of the gurukula in a gentle register before it tests them in a terrifying one. Even the frame mirrors: Janamejaya chose a purohita; these boys chose a guru. Kingship and studentship are both forms of surrender to a word.
 
@@ -263,10 +263,10 @@ Finally, the text's own fragility is part of the record. The OCR for 1.3.21–25
 
 ### The arc, scene by scene
 
-1. **1.3.21–1.3.25** (1.3) — Three disciples; The impossible errand; The water will not be stopped.
-2. **1.3.26–1.3.30** (1.3) — "Let us all go"; "Come, my dear son"; He springs up.
-3. **1.3.31–1.3.35** (1.3) — The blessing: Vedas shine forth; He departs; Upamanyu, the second disciple.
-4. **1.3.36–1.3.40** (1.3) — "I live on alms"; Alms must first be presented; The teacher takes everything.
+1. **1.3.21–1.3.25** (1.3) — Three disciples; The impossible errand; The water will not be stopped; The disciple becomes the dam; "Where has Āruṇi gone?"
+2. **1.3.26–1.3.30** (1.3) — "Let us all go"; "Come, my dear son"; He springs up; "Here I am"; Uddālaka.
+3. **1.3.31–1.3.35** (1.3) — The blessing: Vedas shine forth; He departs; Upamanyu, the second disciple; Guarding the cows by day; The plump disciple.
+4. **1.3.36–1.3.40** (1.3) — "I live on alms"; Alms must first be presented; The teacher takes everything; Still plump; The second round.
 
 ## Characters
 
@@ -278,11 +278,11 @@ Finally, the text's own fragility is part of the record. The OCR for 1.3.21–25
 
 ## Themes
 
-- **The test as rite of body and will** — obedience is absolute, but the disciple must find his own way; surrender and invention are one.
-- **The name is the biography** — Uddālaka compresses an entire episode into a word; the epic will keep renaming this way.
-- **Learning by devotion** — the Vedas shine forth *spontaneously*; understanding follows surrender, not the reverse.
-- **The rule and the workaround** — Upamanyu's second round turns ethics into a puzzle; the tale asks where keeping the letter stops being keeping the faith.
-- **Digression as preparation** — the gentle apprenticeship teaches the pattern that Uttaṅka's harder story will break.
+- **The test as rite of body and will** — obedience is absolute, but the disciple must find his own way; surrender and invention are one (1.3.23–24, 37–40).
+- **The name is the biography** — Uddālaka compresses an entire episode into a word; the epic will keep renaming this way (1.3.30).
+- **Learning by devotion** — the Vedas shine forth *spontaneously*; understanding follows surrender, not the reverse (1.3.31).
+- **The rule and the workaround** — Upamanyu's second round turns ethics into a puzzle; the tale asks where keeping the letter stops being keeping the faith (1.3.37–40).
+- **Digression as preparation** — the gentle apprenticeship (1.3.21–24, 33–40) teaches the pattern that Uttaṅka's harder story will break.
 
 **What comes next:** [1.3.41–60](poushya_1_3_41-60.md) — the guru forbids even the second alms; Upamanyu eats ārka leaves, loses his sight, and finds the well; the hymn to the Ādityas follows.
 
@@ -290,12 +290,13 @@ Finally, the text's own fragility is part of the record. The OCR for 1.3.21–25
 
 KM **1.3.21** expands the opening before BORI CE **1.3.19**; the CE mapping for this stretch runs 2→1.3.2, 3→1.3.3, 4–10→1.3.4–10, 11→1.3.11. In this range the OCR apparatus tags mark 21→**CE 1.3.19** and 29/30→**CE 1.3.28/1.3.29**; verses 25–28 carry partial attestation tags (soacciss / powiceiss / pasasam sig only) and verse 27 is vulgate-only. The 33–40 run maps approximately to **CE 1.3.33–38** with drift. No KM-only † markers in this range. Sanskrit verse-markers for 21–25 are duplicated/drifting in the OCR slice; verse 34 has no Sanskrit block; both gaps are flagged inline above.
 
-**Embedding-confirmed resonances:**
+**Structural resonances (embedding retrieval deferred):**
 
-- Deferred (server saturated during embed5) — resonance retrieval for this adhyāya was not computed; the in-chapter parallels below are textual, not embedding-confirmed.
-- 1.3.33–42 — Upamanyu's alms-test and its escalation: the sibling panel to Āruṇi's dike.
-- 1.3.43–52 — the ārka-leaves blindness and the well: the hidden source finally surfaces.
-- 1.3.53–62 — the archaic hymn to the Ādityas (360 cows, the rimless 720-spoke wheel): the reward of the pupil who endured.
+- Deferred (server saturated during embed5) — resonance retrieval for this adhyāya was not computed; the pairs below are textual, store-verified.
+- 1.3.22 ↔ 1.3.33 — two errands, one guru: "go, mend the breach in the field-dike" (22) and "tend the cattle" (33) open the two panels of the same apprenticeship.
+- 1.3.24 ↔ 1.3.29 — the dam and its report: Āruṇi lies in the breach and the water stands still (24); springing up, he reports exactly that — "having lain down inside this field-dike to block the irrepressible outflowing water" (29) — deed and confession in matching words.
+- 1.3.30 ↔ 1.3.31 — the name and the promise: "you shall indeed be known by the name Uddālaka" for bursting the dike (30) is followed at once by "all the Vedas shall shine forth spontaneously unto you" (31) — the deed rewarded twice over.
+- 1.3.35 ↔ 1.3.39 — the repeated puzzle: the guru finds him plump and asks how he sustains himself (35), takes all his alms, finds him plump again and asks again (39) — the same question returns as the test tightens.
 
 ---
 

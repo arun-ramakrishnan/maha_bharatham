@@ -359,7 +359,7 @@ The ḍuṇḍubha's tale is a study in the irrevocability of speech and the pos
 
 The doctrine that follows (13–17) is earned by the narrative. *Ahiṃsā paramo dharmaḥ* is spoken by a former serpent to a man who raised Death's rod; the three virtues — non-injury, truth, forbearance (15) — are exactly the things the ḍuṇḍubha needed and did not get when he was a boy (he got truth without forbearance). The varna teaching in 16–17 is not abstract legislation but a diagnosis of Ruru's error: he had been wielding the Kṣatriya's rod, fierceness and protection while bearing the Brahmin's name. The epic is careful to honor the Kṣatriya's sphere — the rod is real; it simply is not his.
 
-The final movement turns outward, from Ruru's private grief to the great frame of the Mahābhārata. At Janamejaya's sacrifice, serpents were both killed and delivered, and the deliverer was a Brahmin, Āstīka (18–19). The Ruru story, which opened with a serpent biting a bride, ends by handing the listener over to the tale of the snake-sacrifice — the very narrative that Janamejaya is having recited at Naimiṣa. The ḍuṇḍubha's teaching is thus also a structural hinge: it reconciles the serpent as victim and serpent as enemy, and it turns the student's grief into a question about the whole epic's framing story.
+The final movement turns outward, from Ruru's private grief to the great frame of the Mahābhārata. At Janamejaya's sacrifice, serpents were both killed and delivered, and the deliverer was a Brahmin, Āstīka (18–19). The Ruru story, which opened with a serpent biting a bride, ends by handing the listener over to the tale of the snake-sacrifice — the very narrative Sauti is reciting at Naimiṣa, and that Janamejaya will hear told at his own rite. The ḍuṇḍubha's teaching is thus also a structural hinge: it reconciles the serpent as victim and serpent as enemy, and it turns the student's grief into a question about the whole epic's framing story.
 
 ### The arc, scene by scene
 
@@ -372,10 +372,12 @@ The final movement turns outward, from Ruru's private grief to the great frame o
 
 ### Character studies
 
-- **Khagama / Sahasrapāt** — the sage inside the serpent; his truthful word binds him, and a second word frees him. He teaches from experience, not theory.
+- **Khagama** — the fierce friend whose truthful curse binds; potent of speech and tapas (1.11.1, 3–4), softened only by the promise he adds (9–10).
+- **Sahasrapāt** — the sage inside the serpent (1.11.7); the boy jest-maker (1.11.2) and the teacher after release are one figure, listed here once: his truthful word bound him, and a second word frees him — he teaches from experience, not theory.
 - **Ruru** — the prophesied liberator who did not know his own role; addressed throughout by his best names (*vara*, *dvijottama*, *apratimaujas*).
-- **The boy Sahasrapāt** — the jest-maker; the epic does not excuse him, but it does not damn him either.
-- **Āstīka** — named but absent, the Brahmin who will reconcile killing and saving at the snake-sacrifice.
+- **Pramati** — the father named in the prophecy (1.11.10): the line through which the curse's remedy will arrive.
+- **Janamejaya** — the sacrificer at whose rite serpents were both killed and rescued (1.11.18): the future listener whose story this teaching foreshadows.
+- **Āstīka** — named but absent, the Brahmin who will reconcile killing and saving at the snake-sacrifice (1.11.19).
 
 ### Themes
 
@@ -393,7 +395,7 @@ KM 1–5 correspond to BORI CE 1.11.1–5; 6–10 to CE 1.11.6–10 (KM 10 adds 
 
 ### Embedding-confirmed resonances
 
-- 1.11.13 (sim 0.958) — in-chapter self-resonance: the maxim itself, the axis of the whole teaching: "Non-injury is the supreme dharma, O best of all living beings."
+- 1.11.13 ↔ 1.11.14 (structural pair) — the maxim and its first consequence, consecutive verses: "Non-injury is the supreme dharma" → "a Brāhmaṇa should never harm any living creature whatsoever."
 - 1.10.4 (sim 0.921) — the defense that prepared this doctrine: "Sharing the same calamities yet distinct in natures... a knower of dharma should not harm ḍuṇḍubhas."
 - 1.9.13 (sim 0.914) — the same law of the spoken word Ruru heard: "What you declare in speech out of grief is not false; yet there is no further lifespan for a mortal whose span is spent."
 - 2.46.12 (sim 0.906) — fear of a Brahmin's curse, here shown from the cursed one's side: "Nor let angered sages rich in austerity lay their curses upon me..."
@@ -402,8 +404,8 @@ KM 1–5 correspond to BORI CE 1.11.1–5; 6–10 to CE 1.11.6–10 (KM 10 adds 
 - 1.148.31 (sim 0.869) — the rod of Death image that opened the confrontation: "mighty-armed Bhīmasena, resembling Death with his staff in hand..."
 - 1.80.13 (sim 0.861) — forest-departure as succession: "having joyfully consecrated his youngest son Pūru... [Yayāti] went forth into the forest."
 - 1.9.15 (sim 0.858) — the "remedy ordained beforehand" pattern: "a remedy has been ordained in this matter aforetime by the high-souled gods."
-- 1.11.18 (sim 0.902) — in-chapter self-resonance: the sacrifice where snakes are both killed and delivered: "the slaughter of serpents... and also the rescue of the terrified serpents by a Brāhmaṇa."
-- 1.11.19 (sim 0.935) — in-chapter self-resonance: the name that closes the teaching: "By Āstīka, foremost of the twice-born, endowed with austerity, vigor, and strength..."
+- 1.11.18 ↔ 1.11.19 (structural pair) — the sacrifice and its savior, consecutive verses: "the slaughter of serpents... and the rescue by a Brāhmaṇa" → "by Āstīka, foremost of the twice-born."
+- 1.11.3 ↔ 1.11.8 (structural pair) — the curser's fire and the curser's grief: "burning me as it were with wrath" → "sighing warmly again and again"; the truthful word that cannot bend, felt in the body.
 
 ---
 

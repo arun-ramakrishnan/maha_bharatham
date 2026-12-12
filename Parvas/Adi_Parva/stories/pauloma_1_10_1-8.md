@@ -145,7 +145,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** Ruru asks why the Brahmin cursed him and how long the serpent-body will last.
 
-**Word-by-word:** *kim-arthaṃ śaptavān kuddhaḥ dvijaḥ* — "why did the angry twice-born curse [you]?" — note that Ruru says *dvija*, the word he himself is (1.10.2's *vipraḥ*): the class guilt is audible; *bhujagottama* — "best of serpents," his new respectful address; *kiyantaṃ caiva kālam* — "and for how long a time"; *vapur etad bhaviṣyati* — "this body of yours will be" — the question about the curse's duration.
+**Word-by-word:** *kim-arthaṃ śaptavān kuddhaḥ dvijaḥ* — "why did the angry twice-born curse [you]?" — note that Ruru says *dvija*, the word he himself is (the ḍuṇḍubha's own *viprasya* at 1.10.7): the class guilt is audible; *bhujagottama* — "best of serpents," his new respectful address; *kiyantaṃ caiva kālam* — "and for how long a time"; *vapur etad bhaviṣyati* — "this body of yours will be" — the question about the curse's duration.
 
 **Imagery, sound & craft:** The two questions mirror 1.10.6's *ko 'si / kena* — now *kim-artham / kiyantam*. The alliteration *ki-ki* makes the curiosity insistent.
 
@@ -161,7 +161,7 @@ The chapter is a Courtroom scene in which the verdict is reversed by a single se
 
 The rest is a conversion of register. The slayer becomes interviewer (*saṃśamayann iva*, 6); the defendant becomes a senior colleague, the ancient sage Sahasrapāt, cursed into serpent-form by a Brāhmaṇa (7); and Ruru's two questions — why, and for how long — turn the encounter from judgment into inquiry (8). The *ahiṃsā* teaching will be proclaimed in 1.11.13, but its conditions are prepared here: the victim must first be recognized as a person, and the judge must be willing to ask instead of strike. The epic is careful about the mechanism — Ruru does not abandon his vow because of an abstract principle; he stays his hand because he sees fear in a creature he had classified as vermin.
 
-There is also a quiet irony running through the chapter. Ruru tells the serpent it will be *mokṣyase* — "released" from life (2) — while the serpent's whole story is about release from a curse, and the encounter will indeed bring that release. Ruru speaks of *dvija* and *vipra* as the class that cursed the sage (7–8), not noticing that these are his own class. The student about to be taught is introduced by the text as *bhagavān* (6) only after he lowers the staff. These touches make the ḍuṇḍubha's coming sermon feel earned rather than imposed.
+There is also a quiet irony running through the chapter. Ruru tells the serpent it will be *mokṣyase* — "released" from life (2) — while the serpent's whole story is about release from a curse, and the encounter will indeed bring that release. The ḍuṇḍubha himself names the class that cursed him — *śāpena viprasya* (7) — while Ruru's question speaks of the angry *dvija* (8); neither remarks that these are Ruru's own class. The student about to be taught is introduced by the text as *bhagavān* (6) only after he lowers the staff. These touches make the ḍuṇḍubha's coming sermon feel earned rather than imposed.
 
 ### The arc, scene by scene
 
@@ -177,6 +177,7 @@ There is also a quiet irony running through the chapter. Ruru tells the serpent 
 - **The ḍuṇḍubha** — the defendant who argues taxonomy and then reveals biography; calm, precise, and never abusive.
 - **Sahasrapāt** — the sage inside the serpent; his name ("thousand-footed") is itself a border between the two forms.
 - **The unnamed Brāhmaṇa who cursed him** — present only as a class and an anger (*śāpena viprasya*, *kuddhaḥ dvijaḥ*), which makes Ruru's self-recognition uncomfortable.
+- **Sauti (grouping note: the narrator)** — frames the reprieve (1.10.5, "Sauti said"); the seam-marker reminding us the trial is being told, not witnessed.
 
 ### Themes
 

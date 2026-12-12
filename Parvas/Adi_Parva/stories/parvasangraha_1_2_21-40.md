@@ -239,14 +239,14 @@ The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhi
 
 **The frame owns its chain.** Verses 33–34 do openly what every telling does quietly: name the sessions (Śaunaka's, Janamejaya's), the teller (Vyāsa's disciple), and the doorway (Pauṣya, Pauloma, Āstīka — our three rendered threads). Lineage as honesty: the catalogue cites its custody before claiming its crown.
 
-**Four similes of supremacy.** Dispassion (35), Self and life (36), food (37), patron-lord (38), alphabet-treasury (39) — the praise-cluster argues by appetite, dependence, and storage: the epic feeds stories, employs poets, banks intellect. Verse 40's verbless garland leaves the sentence open, as if meaning overflowed measure.
+**Five similes of supremacy.** Dispassion (35), Self and life (36), food (37), patron-lord (38), alphabet-treasury (39) — the praise-cluster argues by appetite, dependence, and storage: the epic feeds stories, employs poets, banks intellect. Verse 40's verbless garland leaves the sentence open, as if meaning overflowed measure.
 
 ### The arc, scene by scene
 
-1. **1.2.21–1.2.25** (1.2) — Gaṇa, Vāhinī, Pṛtanā; Camū, Anīkinī, Akṣauhiṇī; The chariots: 21,870.
-2. **1.2.26–1.2.30** (1.2) — The horse: 65,610; "This is an Akṣauhiṇī"; Eighteen, exactly.
-3. **1.2.31–1.2.35** (1.2) — Karṇa two days, Śalya half, then the maces; The night massacre; The frame: Śaunaka to Janamejaya.
-4. **1.2.36–1.2.40** (1.2) — As the Self, as life; No story without it; What poets live on.
+1. **1.2.21–1.2.25** (1.2) — Gaṇa, Vāhinī, Pṛtanā; Camū, Anīkinī, Akṣauhiṇī; The chariots: 21,870; The elephants: 21,870; The foot: 109,350.
+2. **1.2.26–1.2.30** (1.2) — The horse: 65,610; "This is an Akṣauhiṇī"; Eighteen, exactly; Assembled there, perished there; Bhīṣma ten days, Droṇa five.
+3. **1.2.31–1.2.35** (1.2) — Karṇa two days, Śalya half, then the maces; The night massacre; The frame: Śaunaka to Janamejaya; Pauṣya, Pauloma, Āstīka first; Embraced like dispassion.
+4. **1.2.36–1.2.40** (1.2) — As the Self, as life; No story without it; What poets live on; Highest intellect deposited; Wisdom, divisions, subtle reasoning.
 
 ## Characters
 
@@ -254,13 +254,16 @@ The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhi
 - **Time (*kāla*)** — of wondrous deeds, the war's true agent; the Kauravas merely its instrument (29).
 - **The commanders** — Bhīṣma, Droṇa, Karṇa, Śalya: a shrinking roster ending in Drauṇi's night-knife.
 - **Sauti/Vaiśampāyana/Vyāsa** — the chain of custody, named at the handoff (33): pupil, disciple, source.
+- **Yudhiṣṭhira** — named here only as the owner of the army that trusted and slept (1.2.32): the most trusting commander loses his men without a waking blow.
+- **Drauṇi, Hārdikya, and Gautama** *(grouping: the night raiders)* — Aśvatthāman, Kṛtavarman, and Kṛpa (1.2.32): the three who end the war at night, after arms were already laid down.
+- **Śaunaka and Janamejaya** *(grouping: the two sessions)* — the hosts of the two tellings (1.2.33): the supreme narrative was told at Janamejaya's session by Vyāsa's wise disciple, and is retold now at Śaunaka's satra.
 
 ## Themes
 
-- Number as consolation — catastrophe made countable, hence bearable.
-- Command devolving: armies → generals → duel → murder.
-- Transmission as warrant — the tale cites its sessions before its supremacy.
-- The epic as necessity — food, lord, alphabet: what stories, poets, and speech live on.
+- Number as consolation — catastrophe made countable, hence bearable (1.2.23–28).
+- Command devolving: armies → generals → duel → murder (1.2.30–32).
+- Transmission as warrant — the tale cites its sessions before its supremacy (1.2.33–34).
+- The epic as necessity — food, lord, alphabet: what stories, poets, and speech live on (1.2.37–39).
 
 **What comes next:** [1.2.41–60](parvasangraha_1_2_41-60.md) — the praise continues into the phalaśruti (the fruit of hearing) and the catalogue turns toward its parva-list proper.
 
@@ -270,7 +273,7 @@ Numerals are invariant: 21,870 / 21,870 / 109,350 / 65,610 and the eighteen stan
 
 **Embedding-confirmed resonances:**
 
-- 1.2.30 (sim 0.826) — in-chapter self-resonance: the ten-and-five command ledger; the war's longest tenures anchor the timetable.
+- 1.2.30 ↔ 1.2.31 — the command ledger's dying pulse: Bhīṣma's ten days and Droṇa's five (30) shrink to Karṇa's two, Śalya's half, then the mace-duel (31).
 - 1.2.14 (0.785) with payoff 1.2.381 (0.825) — carried forward: the eighteen-count proved here returns in the recapitulation.
 - Widow/fig comparisons (1.95.13, 1.57.35, 1.59.1) all ≤0.78 — dropped as thin; the food/praise verses echo only each other.
 

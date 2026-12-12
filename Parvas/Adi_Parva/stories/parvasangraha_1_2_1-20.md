@@ -244,9 +244,9 @@ The sages ask for the truth of Samantapañcaka — the field Sauti named and nev
 ### The arc, scene by scene
 
 1. **1.2.1–1.2.5** (1.2) — The sages ask; Sauti's preface; Rāma's slaughter.
-2. **1.2.6–1.2.10** (1.2) — The Pitṛs appear; Choose a boon [Parvasaṅgrahaparva] † (KM-only); Rāma's request: release from sin [Parvasaṅgrahaparva] † (KM-only).
+2. **1.2.6–1.2.10** (1.2) — The Pitṛs appear; Choose a boon [Parvasaṅgrahaparva] † (KM-only); Rāma's request: release from sin [Parvasaṅgrahaparva] † (KM-only); The boon granted; Rāma desists.
 3. **1.2.11–1.2.15** (1.2) — The region near the lakes; Naming by sign; The war at Samantapañcaka.
-4. **1.2.16–1.2.20** (1.2) — "Sacred and delightful"; The sages ask the measure; Tell us the exact measure.
+4. **1.2.16–1.2.20** (1.2) — "Sacred and delightful"; The sages ask the measure; Tell us the exact measure; The Patti unit; Senāmukha and Gulma.
 
 ## Characters
 
@@ -257,10 +257,10 @@ The sages ask for the truth of Samantapañcaka — the field Sauti named and nev
 
 ## Themes
 
-- Violence and purification — blood becomes holy water.
-- The sanctity of place — the name preserves the deed.
-- Frame and truth — the epic warrants its own telling (*yathā-tattvam*, *yathā-tatham*).
-- Order against chaos — counting as consolation.
+- Violence and purification — blood becomes holy water (1.2.4–5, 8–10).
+- The sanctity of place — the name preserves the deed (1.2.11–12).
+- Frame and truth — the epic warrants its own telling (*yathā-tattvam*, *yathā-tatham*) (1.2.1–2).
+- Order against chaos — counting as consolation (1.2.13–14, 19–20).
 
 **What comes next:** [1.2.21–40](parvasangraha_1_2_21-40.md) — the tripling climbs (Gulma → Gaṇa → Vāhinī → Pṛtanā → Camū → Anīkinī → Akṣauhiṇī) and the chapter turns to its parva-list, the catalogue that names this upaparva.
 
@@ -270,9 +270,9 @@ BORI CE condenses the whole ancestor-encounter into a single verse (BORI CE 1.2.
 
 **Embedding-confirmed resonances:**
 
-- 1.2.5 (sim 0.769), 1.2.11 (0.760) — in-chapter self-resonance: the five blood-lakes and their sanctification; distant 1.237.17 (0.754), the same *pañca-tīrtha* motif on the southern ocean shore.
-- 1.2.19 (sim 0.863) — in-chapter self-resonance on the Patti definition; weak 1.128.27 / 1.139.9 (0.788) — no true payoff echo, dropped as thin.
-- 1.2.14 (0.785) self-hit **and** 1.2.381 (0.825) payoff echo — the eighteen-Akṣauhiṇī count confirmed by the chapter's later recapitulation.
+- 1.2.5 ↔ 1.2.11 — the five blood-lakes and their sanctification (in-chapter), echoed beyond it by 1.237.17: "On the southern ocean shore there are five tīrthas, sacred and delightful" — the same pañca-tīrtha motif sounding on another shore.
+- 1.2.19 ↔ 1.2.20 — the Patti brick and its first use: one chariot, one elephant, five foot, three horse (19) triples into Senāmukha and Gulma (20) — the definition immediately applied.
+- 1.2.14 ↔ 1.2.381 — the eighteen-Akṣauhiṇī count set here ("eighteen Akṣauhiṇīs of Kurus and Pāṇḍavas assembled", 14) is confirmed at the chapter's recapitulation: "Eighteen akṣauhiṇīs assembled with the desire to fight... that exceedingly dreadful war lasted for eighteen days" (1.2.381).
 
 ---
 

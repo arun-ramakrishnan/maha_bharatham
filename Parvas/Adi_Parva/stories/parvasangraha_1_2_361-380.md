@@ -315,9 +315,9 @@ The catalogue finishes the epic. Arjuna, having watched his weapons fail and the
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.361–380]
 
-The close of the catalogue: the Pāṇḍavas' last journey and Yudhiṣṭhira's test in the Svargārohaṇa, then the return to Janamejaya's sacrifice and the completion of the recitation. The beats are the epic's own farewell: the great departure, the dog of dharma, the refusal to enter heaven without the others, the final exchange that reframes everything told before.
+The close of the catalogue: the Pāṇḍavas' last journey and Yudhiṣṭhira's test in the Svargārohaṇa, then the arithmetic that ends the count — eighteen books enumerated without remainder, the Khila material counted, and the Parvasaṅgraha declared complete (377–380). The beats are the epic's own farewell: the great departure, the dog of dharma, the refusal to enter heaven without the others, the final exchange that reframes everything told before. The recitation-frame's return to Janamejaya's sacrifice resumes only in 1.3.
 
-The argument is that the frame and the tale close together: the king who asked hears the end, and the bard who told finishes. The last parva is counted like all the others, but its content is the undoing of counting: what can be measured reaches its limit and hands over to what cannot.
+The argument is that the tale closes by being counted: the last parva is inventoried like all the others, but its content is the undoing of counting — what can be measured reaches its limit and hands over to what cannot. The frame (the king who asked) will hear the finish only when the recitation resumes.
 
 ### Arc (beats 361–380)
 - Beat 1 (361–364): Arjuna sees weapons fail, wives ruined, power impermanent; Vyāsa urges renunciation; the Mausala is counted at eight chapters and 320 verses.
@@ -332,13 +332,14 @@ The argument is that the frame and the tale close together: the king who asked h
 - **The dog / Dharma:** the smallest companion and the final test; disguised divinity rewards habit, not performance.
 - **Vyāsa:** counsels the renunciation that sets the last books in motion.
 - **Agni:** receives the Gāṇḍīva, closing the arc opened in the Khāṇḍava forest.
+- **Indra:** co-enlightener with Dharma on the road (1.2.374) and the honored host among the god-hosts at heaven's reception (1.2.376).
 
 ### Themes (361–380)
-- **Impermanence as last lesson:** *anityatā* is stated at the start of the batch and demonstrated by every verse after it.
-- **Refusal as heroism:** Yudhiṣṭhira's greatness is measured by what he will not do — abandon the dog, look back, take heaven cheaply.
-- **Counting as devotion:** the catalogue's arithmetic is a liturgical act; completeness (*aśeṣataḥ*) is a form of faithfulness.
-- **Joy after vision:** the epic places *mumude* after the hell-sight, insisting that happiness must be earned by seeing the worst.
-- **Self-naming:** the chapter closes by naming itself, making the summary part of the story it summarizes.
+- **Impermanence as last lesson:** *anityatā* is stated at the start of the batch and demonstrated by every verse after it (1.2.361).
+- **Refusal as heroism:** Yudhiṣṭhira's greatness is measured by what he will not do — abandon the dog, look back, take heaven cheaply (1.2.370–371).
+- **Counting as devotion:** the catalogue's arithmetic is a liturgical act; completeness (*aśeṣataḥ*) is a form of faithfulness (1.2.377–378).
+- **Joy after vision:** the epic places *mumude* after the hell-sight, insisting that happiness must be earned by seeing the worst (1.2.376).
+- **Self-naming:** the chapter closes by naming itself, making the summary part of the story it summarizes (1.2.380).
 
 ### What comes next (381 onward)
 - The final sixteen verses close the Parvasaṅgraha with the total counts and the colophon that hands the narrative back to the Āstīka frame.
@@ -348,9 +349,9 @@ The argument is that the frame and the tale close together: the king who asked h
 
 The Southern tradition keeps the Svargārohaṇa at five chapters and 209 verses and the Mahāprasthāna at three chapters and 320 verses; BORI CE's counts differ slightly. The Khila material (Harivaṃśa, Bhaviṣya) is counted here at 12,000 verses, a Southern-tradition figure.
 
-## Embedding-confirmed resonances
+## Structural resonances
 
-Deferred (server saturated during embed5); in-chapter parallels used instead: *nirveda* (362) answers 1.2.325 and 1.2.357; the dog-test (371) echoes Kuntī's elder-service (347) as a test of unglamorous loyalty; *anityatā* (361) answers the *mahābhāgya* claims of 1.2.335.
+Deferred (server saturated during embed5); in-chapter parallels used instead, all members store verses in this range: 1.2.361 ↔ 1.2.362 (the weapons' silence and the counsel of renunciation it produces, consecutive verses); 1.2.370 ↔ 1.2.371 (refusal stated, then refusal's reason — heaven declined for a dog's sake); 1.2.378 ↔ 1.2.379 (the count and its remainder: eighteen books sealed, then the Khila material counted after).
 
 _Provenance: Parvasaṅgrahaparva 1.2.361–380 — Kumbhakonam/Southern recension; English and Sanskrit from Adi_parva_shlokas.db (canonical store, 2026-12-06 rebuild)._
 ### Pipeline note

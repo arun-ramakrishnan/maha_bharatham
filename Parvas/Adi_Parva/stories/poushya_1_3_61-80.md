@@ -5,7 +5,7 @@
 
 ## Storyline
 
-The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the ten directions, weave the world's colors, wear lotus garlands, and ride a wheel of twelve spokes in which all the gods abide. Then, from the bottom of the well, Upamanyu abandons praise for supplication: "I cannot praise you as I should, bereft of sight ... take refuge in you" (1.3.66). The twins appear with a **sweet cake** (1.3.67). The boy refuses to eat it before presenting it to his guru — and refuses again even when the gods tell him that Dhaumya himself once ate such a cake without presenting it (1.3.68–70). Pleased with this *guru-bhakti*, the Aśvins promise him golden teeth (his teacher's are black iron), sight, and supreme welfare (1.3.71). He returns to Dhaumya, recounts everything, and receives the same blessing given to Uddālaka: all the Vedas and Dharmaśāstras shall shine forth in him (1.3.72–75). The third disciple, **Baida (Veda)**, is then introduced: he serves in silence, yoked like an ox to cold, heat, hunger and thirst, and wins omniscience (1.3.76–78). His reward shapes his own teaching: when he has pupils of his own, he never orders them to serve — because he knows the misery of the guru's house (1.3.79). Janamejaya and Pauṣya then approach him to be their preceptor (1.3.80), and the frame closes around the story it began with.
+The hymn continues (61–66): the Aśvins hide the immortal Soma, generate the ten directions, weave the world's colors, and wear lotus garlands. Then, from the bottom of the well, Upamanyu abandons praise for supplication: "I cannot praise you as I should, bereft of sight ... take refuge in you" (1.3.66). The twins appear with a **sweet cake** (1.3.67). The boy refuses to eat it before presenting it to his guru — and refuses again even when the gods tell him that Dhaumya himself once ate such a cake without presenting it (1.3.68–70). Pleased with this *guru-bhakti*, the Aśvins promise him golden teeth (his teacher's are black iron), sight, and supreme welfare (1.3.71). He returns to Dhaumya, recounts everything, and receives the same blessing given to Uddālaka: all the Vedas and Dharmaśāstras shall shine forth in him (1.3.72–75). The third disciple, **Baida (Veda)**, is then introduced: he serves in silence, yoked like an ox to cold, heat, hunger and thirst, and wins omniscience (1.3.76–78). His reward shapes his own teaching: when he has pupils of his own, he never orders them to serve — because he knows the misery of the guru's house (1.3.79). Janamejaya and Pauṣya then approach him to be their preceptor (1.3.80), and the frame closes around the story it began with.
 
 ---
 
@@ -261,14 +261,15 @@ The frame is then pulled tight. Janamejaya and Pauṣya arrive to choose Baida a
 
 ### The arc, scene by scene
 
-1. **1.3.61–1.3.65** (1.3) — The hidden Soma; The ten directions; The multiform colors.
-2. **1.3.66–1.3.70** (1.3) — "I cannot praise you"; The sweet cake; "Not without presenting it to my guru".
-3. **1.3.71–1.3.75** (1.3) — Golden teeth; Sight restored; He tells everything.
-4. **1.3.76–1.3.80** (1.3) — The third disciple, Baida; Yoked like an ox; Omniscience.
+1. **1.3.61–1.3.65** (1.3) — The hidden Soma; The ten directions; The multiform colors; Homage and the lotus garland; The strange embryo.
+2. **1.3.66–1.3.70** (1.3) — "I cannot praise you"; The sweet cake; "Not without presenting it to my guru"; "Your guru did the same"; "I beg your pardon".
+3. **1.3.71–1.3.75** (1.3) — Golden teeth; Sight restored; He tells everything; "As the Aśvins said"; The Vedas shine forth.
+4. **1.3.76–1.3.80** (1.3) — The third disciple, Baida; Yoked like an ox; Omniscience; The teacher who would not yoke others; Janamejaya and Pauṣya.
 
 ## Characters
 
 - **Upamanyu** — the pupil whose devotion survives hunger, blindness and a divine exception; his great act is a second refusal.
+- **Āruṇi / Uddālaka (the first pupil, by grouping)** — named in this render only as the pattern's origin: the dike-dweller renamed by his deed in 1.3.21–40, whose closing blessing Upamanyu's reward here repeats (1.3.75).
 - **The Aśvins** — twin physicians who appear as patrons of poetry; they test the boy's loyalty before healing him, and reward him with sight and golden teeth.
 - **Dhaumya** — the guru who ratifies the divine boon and whose own past lapse becomes the boys' temptation.
 - **Baida (Veda)** — the third disciple: silent, yoked, omniscient; the one who refuses to reproduce his own suffering in his students.
@@ -276,24 +277,25 @@ The frame is then pulled tight. Janamejaya and Pauṣya arrive to choose Baida a
 
 ## Themes
 
-- **Devotion verified under permission** — refusing the cake twice is stronger proof than any hymn.
-- **Sight as a reward for speech** — the boy who cannot see praises light, and his hymn is answered with a body that can.
-- **The hierarchy of trials** — body, wit, endurance; each disciple receives the knowledge his test could produce.
-- **The yoke returned** — Baida's ox-simile becomes an ethic: the suffering teacher will not yoke his pupils.
-- **Frame closure** — the king becomes a pupil; the digression is the answer to the opening question.
+- **Devotion verified under permission** — refusing the cake twice is stronger proof than any hymn (1.3.68, 70).
+- **Sight as a reward for speech** — the boy who cannot see praises light, and his hymn is answered with a body that can (1.3.65–66, 71–72).
+- **The hierarchy of trials** — body, wit, endurance; each disciple receives the knowledge his test could produce (1.3.75, 78).
+- **The yoke returned** — Baida's ox-simile becomes an ethic: the suffering teacher will not yoke his pupils (1.3.77, 79).
+- **Frame closure** — the king becomes a pupil; the digression is the answer to the opening question (1.3.80).
 
 **What comes next:** [1.3.81–100](poushya_1_3_81-100.md) — Baida's teaching and the return to Janamejaya's line of inquiry; the Pauṣyaparva moves toward its close.
 
 ## Recension note
 
-KM **1.3.61–80** maps to BORI CE roughly **1.3.70–83**: 66→CE 1.3.70, 70→CE 1.3.73, 72→CE 1.3.75, 76→CE 1.3.77, 78→CE 1.3.81–82, 80→CE 1.3.83. Verses 67, 68 and 76 carry KM-vulgate-only markers in the OCR; 66, 70 and 72 carry CE cross-tags. The Aśvin hymn (61–66) is the archaic stratum of this adhyāya. No KM-only † markers flagged in this range.
+KM **1.3.61–80** maps to BORI CE roughly **1.3.70–83**: 66→CE 1.3.70, 70→CE 1.3.73, 72→CE 1.3.75, 76→CE 1.3.77, 78→CE 1.3.81–82, 80→CE 1.3.83. Verses 67, 68 and 76 carry KM-vulgate-only markers in the OCR; 66, 70 and 72 carry CE cross-tags. The Aśvin hymn (61–66) is the archaic stratum of this adhyāya. KM-only † markers: the store cell for 1.3.74 carries the † marker (merged †74–75), in addition to the vulgate-only markers at 67, 68 and 76.
 
-**Embedding-confirmed resonances:**
+**Structural resonances (embedding retrieval deferred):**
 
-- Deferred (server saturated during embed5) — retrieval for this adhyāya was not computed; the in-chapter parallels below are textual, not embedding-confirmed.
-- 1.3.31 / 1.3.75 — the identical *pratibhā* blessing: Uddālaka and Upamanyu receive the same promise.
-- 1.3.41–60 — the forbidden foods and the well: the trial this block resolves.
-- 1.3.77 / 1.3.79 — the ox-yoke and the refusal to yoke others: Baida's suffering turned into his doctrine.
+- Deferred (server saturated during embed5) — retrieval for this adhyāya was not computed; the pairs below are textual, store-verified.
+- 1.3.65 ↔ 1.3.72 — the plea and its answer: "release unto me sight for life" from the well (65); "having regained his eyesight, he went into the presence of his preceptor" (72).
+- 1.3.67 ↔ 1.3.70 — the gift and its refusal: "here is a sweet cake for you — eat it!" (67) met by "I dare not consume the cake without presenting it to my preceptor" (70).
+- 1.3.77 ↔ 1.3.79 — the yoke and the refusal to yoke: "yoked by his preceptor to burdens like an ox... enduring cold, heat, hunger and thirst" (77) becomes "he did not wish to yoke his pupils to hardship" (79).
+- 1.3.31 ↔ 1.3.75 — the identical *pratibhā* blessing: "all the Vedas shall shine forth spontaneously unto you, and all the Dharmaśāstras as well" spoken over Uddālaka (31) and repeated over Upamanyu (75).
 
 ---
 

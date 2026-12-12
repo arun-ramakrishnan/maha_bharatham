@@ -395,6 +395,7 @@ The final irony is that rescue is not recovery. The bargain buys back a wife; it
 - **Dharmarāja (Yama)** — the supreme bench; his grant (21) will be one sentence, like his law (13).
 - **Viśvāvasu** — the celestial father re-enters as advocate, completing the abandonment motif from 1.8.
 - **Kāla** — still the silent framework: the remedy was *pūrvam vihita*, pre-arranged, so even the rescue was scheduled.
+- **Kṛṣṇa / Viṣṇu / Hṛṣīkeśa (grouping note: one Lord, three names)** — the triple-named deity of Ruru's devotion-appeal (1.9.9): the lament's final lever, invoked without a merged theology.
 
 ### Themes
 

@@ -315,13 +315,13 @@ The catalogue turns from the battlefield to the archive of books that follow it.
 
 ## Story Analysis [Parvasaṅgrahaparva 1.2.321–340]
 
-Strīparva opens the long reckoning: the women of both houses come to the field, and the epic gives them the floor. Gāndhārī's curse on Kṛṣṇa is the block's spine: the god who restrained every weapon is himself put under a word, and accepts it. Kuntī's confession of Karṇa is the second movement: a secret kept for a lifetime surfaces only among the dead. The catalogue of the fallen, named one by one, turns the battlefield into a roll of the dynasty.
+Strīparva opens the long reckoning at the water-rites: libations for the fallen kings become the occasion of Kuntī's confession — a secret kept for a lifetime surfaces only among the dead (321). The book is named and counted as the epic's book of tears (322–324). The block then turns prescriptive: the Śāntiparva is announced as the enlarger of the intellect, occasioned by Yudhiṣṭhira's remorse, its dharmas named and its 14,732 verses sealed (325–331); the Anuśāsana is inventoried from jurisprudence to the secret of place and time, closed by Bhīṣma's ascent (332–338); and the Āśvamedhika opens with Saṃvarta and Marutta, Parikṣit's birth and revival (339–340).
 
-The argument is that grief is a form of truth-telling: what war suppressed, the women say. The curse and the confession are both disclosures, and both are accepted without rebuttal. The parva moves from counting corpses to assigning guilt to admitting love, and the book's title (the women's book) is earned by giving them the decisive speeches.
+The argument is that grief is met with prescription: the block moves from the rite (water for the dead) to the confession (Kuntī's), and then from remorse to remedy — a Śānti to enlarge the intellect, an Anuśāsana to fix conduct, and an Aśvamedha to walk the earth again. Each book is announced with its occasion and sealed with its count: grief is answered by curriculum rather than by consolation.
 
 ### Arc (beats 321–340)
 - Beat 1 (321–324): The water-rites for the dead become the occasion of Kuntī's confession; the Strīparva is named as the book of tears and counted at 775 verses.
-- Beat 2 (325–331): The Śāntiparva is announced as the enlarger of the intellect; Yudhiṣṭhira's remorse after causing the deaths of kin is named as its occasion; 329 chapters and 14,732 verses are sealed.
+- Beat 2 (325–331): The Śāntiparva is announced as the enlarger of the intellect; Yudhiṣṭhira's remorse after causing the deaths of kin is named as its occasion; its dharmas — on the arrow-bed (326), in emergencies (327), and for liberation (328) — are named; 329 chapters and 14,732 verses are sealed.
 - Beat 3 (332–338): The Anuśāsana is described — jurisprudence, gifts, worthy recipients, conduct, truth, cows and Brāhmaṇas, the secret of place and time — and Bhīṣma's ascent to heaven closes it at 146 chapters and 8,000 verses.
 - Beat 4 (339–340): The Āśvamedhika opens with Saṃvarta and Marutta, the golden hoard, Parikṣit's birth, and Kṛṣṇa's revival of the burned child while Arjuna follows the sacrificial horse.
 
@@ -332,13 +332,16 @@ The argument is that grief is a form of truth-telling: what war suppressed, the 
 - **Vyāsa:** named as the source of the whole account, the guarantor behind the catalogue.
 - **Kṛṣṇa:** appears at the end as reviver of the dead child — the epic's last image of him in the summary is life-giving, not war-making.
 - **Parikṣit:** born and revived; he is the future the epic hands to its audience.
+- **Karṇa:** the secretly-born eldest, disclosed by Kuntī at the water-rites (1.2.321) — the confession's dead addressee.
+- **Saṃvarta and Marutta:** the matched pair whose tale, with its golden hoard, opens the Āśvamedhika's index (1.2.339).
+- **Arjuna:** the following horse (1.2.340) — the great archer present in the block only as guard to the sacrificial steed.
 
 ### Themes (321–340)
-- **Confession after the rite:** truth arrives too late to change anything, which is exactly when the epic makes people speak it.
-- **Book as medicine:** the sequence *śoka-vaiklavya* → *buddhi-vardhana* → *dharma-niścaya* is a prescription: grief, then understanding, then certainty.
-- **Law after war:** jurisprudence, gifts, and conduct are the rebuilding materials of a destroyed order.
-- **Situational dharma:** *deśa-kāla* is named as the secret of the dharmas — the epic's own key to its hardest cases.
-- **Continuation over triumph:** the catalogue ends its arc not with a victory but with a revived infant and a horse walking the earth.
+- **Confession after the rite:** truth arrives too late to change anything, which is exactly when the epic makes people speak it (1.2.321).
+- **Book as medicine:** the sequence *śoka-vaiklavya* → *buddhi-vardhana* → *dharma-niścaya* is a prescription: grief, then understanding, then certainty (1.2.322–323, 325, 337).
+- **Law after war:** jurisprudence, gifts, and conduct are the rebuilding materials of a destroyed order (1.2.333–334).
+- **Situational dharma:** *deśa-kāla* is named as the secret of the dharmas — the epic's own key to its hardest cases (1.2.335).
+- **Continuation over triumph:** the catalogue ends its arc not with a victory but with a revived infant and a horse walking the earth (1.2.339–340).
 
 ### What comes next (341 onward)
 - The catalogue continues through the Āśramavāsa, Mausala, Mahāprasthāna and Svargārohaṇa books, closing the eighteen-parva account.
@@ -348,7 +351,7 @@ _Provenance: Parvasaṅgrahaparva 1.2.321–340 — Kumbhakonam/Southern recensi
 
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 
-Embedding probes deferred (Sabhā embed server saturated). Structural resonances: 1.2.321–330 (the women on the field) is the lament the Sabhā-parva cannot show; 1.2.331–340 (Kuntī's confession of Karṇa) is the secret answered by 1.2.311's curse of Gāndhārī; the Kṛṣṇa-curse here is fulfilled in 1.2.355.
+Embedding probes deferred (Sabhā embed server saturated). Structural resonances (all members store verses in this range): 1.2.321 ↔ 1.2.340 (a confession that names the dead son, a revival that restores the living one — both verses answer death with continuation); 1.2.322 ↔ 1.2.325 (the book of grief named, then the book of intellect-enlargement prescribed — diagnosis and remedy adjacent); 1.2.332 ↔ 1.2.337 (remorse at the start of the dharmic consultation, certainty of dharma declared at its close).
 
 ### Pipeline note
 

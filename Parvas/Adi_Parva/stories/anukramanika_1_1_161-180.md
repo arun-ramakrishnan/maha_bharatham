@@ -383,7 +383,7 @@ The chosen blows are the epic's great turning points: the svayamvara, the abduct
 
 **The arc, scene by scene:**
 
-1. **The confession (161–170):** not pleased; indulged disputes; ignored the counselors; the victory heard; the brooding plea; no distinction; blindness; the Rājasūya and mockery; impotence; the dice plot.
+1. **The confession (161–170):** not pleased; indulged disputes; ignored the counselors; the victory heard; the brooding plea; no distinction; blindness and following Duryodhana in delusion; the Rājasūya and mockery; impotence; the dice plot.
 2. **The refrains begin (171–174):** the fish-eyes; Subhadrā; Indra checked; Khāṇḍava.
 3. **The collapse of hope (175–180):** the lac-house; Draupadī won; Jarāsandha; the Rājasūya; the Sabha drag; the garments.
 
@@ -393,13 +393,23 @@ The chosen blows are the epic's great turning points: the svayamvara, the abduct
 - **Sañjaya** — the listener, the wise reporter, the recipient of the confession.
 - **Duryodhana, Karṇa, Śakuni** — the counselors whose plotting the king indicts while absolving himself.
 - **Draupadī** — the victim whose humiliation is the refrain's moral core.
+- **Vidura** — brushed aside with the elders when the king acquiesced (1.1.162); the counselor devoted to the Pārthas' welfare who figures in their escape from the house of lac (1.1.175).
+- **Bhīṣma, Droṇa, and Kṛpa** *(grouping: the elders brushed aside)* — the grandsire, the preceptor, and Kṛpa son of Śaradvat, whose counsel the king sets aside amid the tumult of conflict (1.1.162).
+- **Arjuna** — the refrain's repeated hero: he wins Kṛṣṇā at the target (1.1.172), carries off Subhadrā from Dvārakā (1.1.173), repels Indra's rain with celestial shafts at Khāṇḍava (1.1.174), and wins Draupadī in the arena (1.1.176).
+- **Bhīmasena** — slays Jarāsandha with his bare arms (1.1.177).
+- **Jarāsandha** — foremost of the Māgadhas, blazing amid the Kṣatriyas, sought out and slain by Bhīma (1.1.177).
+- **Duḥśāsana** — the dull-witted gambler pulling at the heap of garments that never reaches its end (1.1.180).
+- **Subhadrā** — of Madhu's race, forcibly carried off from Dvārakā and wedded by Arjuna (1.1.173).
+- **Kṛṣṇa and Balarāma** — the two Vṛṣṇi heroes who journey in amity to Indraprastha after Subhadrā's wedding (1.1.173).
+- **Indra** — the King of Gods, pouring forth rain, repelled by Arjuna's celestial shafts while Agni is satiated in the Khāṇḍava forest (1.1.174).
+- **Kuntī** — escapes the house of lac unharmed, together with the five Pārthas (1.1.175).
 
 **Themes:**
 
-- **The blindness of the king:** both literal and moral; the eye of wisdom claimed but not exercised.
-- **The refrain as judgment:** "then I did not hope for victory" — the king's hope dies with each proof of the Pāṇḍavas' worth.
-- **Tolerance as complicity:** the king's passive assent is a form of burning.
-- **The divine signs:** Khāṇḍava, the endless garments — the gods' favor tracked by the losing side.
+- **The blindness of the king:** both literal and moral; the eye of wisdom claimed but not exercised (1.1.166–167, 171).
+- **The refrain as judgment:** "then I did not hope for victory" — the king's hope dies with each proof of the Pāṇḍavas' worth (1.1.172–180).
+- **Tolerance as complicity:** the king's passive assent is a form of burning (1.1.161–162).
+- **The divine signs:** Khāṇḍava, the endless garments — the gods' favor tracked by the losing side (1.1.174, 180).
 
 **What comes next:** the catalogue continues — the brothers' trials in exile, the Virāṭa sojourn, the great war, the deaths of Bhīṣma, Droṇa, Karṇa, and the twins' revenge — each announced by the refrain, up to the final tally of the dead.
 
@@ -407,8 +417,8 @@ The chosen blows are the epic's great turning points: the svayamvara, the abduct
 
 **Embedding-confirmed resonances:**
 
-- 1.247.62 — Abhimanyu's birth: "Subhadrā brought forth the hero Abhimanyu, bull-eyed" (sim 0.763 for "Abhimanyu killed surrounded by warriors") — the line of the Pāṇḍavas that this chapter's refrains mourn.
-- 1.227.42 — Gāndhārī's sons' grief: "Gāndhārī's sons were plunged in grief along with their partisans" (sim 0.835 for "Gāndhārī lamenting for her slain sons") — the aftermath of the lament that begins here.
+- 1.1.173 ↔ 1.247.62 — Subhadrā of Madhu's race carried off from Dvārakā and wedded by Arjuna (173) and the fruit of that wedding: "Long-armed, broad-chested, bull-eyed, subduer of foes—Subhadrā brought forth the hero Abhimanyu, bull among men" (1.247.62) — the next generation this chapter's refrains stand before.
+- 1.1.179 ↔ 1.227.42 — Draupadī dragged protectorless into the hall (179) and the same Sabha's aftermath: "Gāndhārī's sons, however, were all plunged in grief along with their partisans" (1.227.42) — the humiliation's sorrow seen from the Kaurava side.
 - 1.129.8 — Kuntī's invocation: "Authorized thus by Pāṇḍu, she set her mind upon invoking" (sim 0.747) — the origin of the Pāṇḍavas this lament grieves.
 
 ---

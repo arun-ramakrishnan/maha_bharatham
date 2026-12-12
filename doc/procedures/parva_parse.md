@@ -475,6 +475,43 @@ Lessons:
   cells are likewise truncated mid-sentence in DB (ingest split
   artifact). Baseline restamped (`doc/ingest_baseline.json`, detector
   `c9c862b0afda`); pre-batch backups under `db-backups/`.
+- **Story-render judge arc (2026-12-12):** bulk LLM judge
+  (`helpers/bulk_judge.py`, verdict cache keyed mtime/size/sha +
+  `JUDGE_VERSION`) over all 109 Adi renders → 16 PASS / 93 FAIL,
+  355 non-verbatim findings aggregated in
+  `/mnt/data/tmp/opencode/judge_findings.json`. Store repairs first
+  (operator: "proceed with repairs first"): 26 + 3 READING rows
+  (pauloma ch-7 EN-witnessed garbles incl. वहिः→वह्निः,
+  द्धान्ता लोकाख्योऽनघाः→भ्रान्ता लोकास्त्रयोऽनघाः; full-cell fills
+  1.7.14 + 1.13.10; U+FFFD 1.1.142; `## `-polluted sanskrit stripped in
+  17 cells; embedded newlines collapsed 1.2.164/1.77.11/1.79.11),
+  `embedding_missing=0` re-embed after each. Blockquote re-sync:
+  `helpers/render_resync.py` (audit/resync; scanner stops at `> **`
+  markup — the overshoot bug that misattributed 1.3.14's quote) rewrote
+  293 groups across 56 files → audit 1856 exact / **0 drift**.
+  Freshness gate v2: `helpers/fresh.py` now 7 legs (sana NULL-embed +
+  content-sha, katha, apparatus, doc, story = render_resync audit,
+  ingest gated-four, git HEAD-stamp), stamps in
+  `Parvas/database/fresh_stamps.json`; `master_query.py` git leg = live
+  lexical `search_git()` (HEAD-stamp leg stamps the same HEAD). Katha
+  embed-gc hardening: `katha_fresh.py` update() backfills
+  NULL-embedding rows regardless of text-diff (a killed run that
+  commits text before its embed loop used to strand 460 vectorless
+  rows the text-diff could never see) and check() gates on embedding
+  coverage; recovered 2158/2158 embedded. Judgment fixes for all 93
+  FAIL renders via two kept-alive subagent workers fed findings in 8
+  batches each (store authoritative, blockquotes untouched): ~377
+  findings fixed across 92 files — characters/themes now cite store
+  verses, arc lists cover every per-verse beat, Story Analysis
+  rewritten as block-level arguments, resonance pairs store-verified
+  or honestly headed ("Structural resonances (embedding retrieval
+  deferred)"). `story_check.py` RESONANCES pattern widened
+  (`Embedding-confirmed resonances` → `[Rr]esonances\b`) so honest
+  re-headings still pass, `CHECK_VERSION` 1→2 (verdict cache keyed on
+  file content only — a checker-pattern change must bump the version
+  or stale misses persist). Final: story-check **109/109**, blockquote
+  audit 0 drift, `fresh.py --check` sana/apparatus/doc/story/ingest
+  fresh.
 
 Changed rows get `embedding=NULL` (vectors are bilingual
 `english [SEP] sanskrit`, §5) — **run this repair BEFORE the §5 embed

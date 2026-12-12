@@ -402,6 +402,11 @@ The block closes with the work's moral and textual architecture. The exemplars a
 - **Vaiśampāyana** — the first reciter, commanded and seated nearby: the epic's first voice, authorized by question and command (1.1.74).
 - **Janamejaya** — the inner audience: his question and his sacrifice host the telling he will hear in the ritual gaps.
 - **The exemplars** — Gāndhārī, Vidura, Kuntī, Vāsudeva, the Pāṇḍavas, the Dhārtarāṣṭras: the epic's moral palette, named before the deeds.
+- **Satyavatī** — named in the patronymic *satyavatī-sutaḥ* (1.1.69): the mother whose son carries her name into the double authorship of text and dynasty.
+- **Parāśara** — the father, *parāśara-ātmajaḥ* (1.1.70): the seer's line behind the sage "of sharpened vows".
+- **Bhīṣma (Gāṅgeya)** — the wise grandfather whose command, with the mother's niyoga, authorizes the begetting of heirs (1.1.70).
+- **Vicitravīrya** — the king in whose "field" the three fires are sown (1.1.71): the dynasty's empty center that Vyāsa's act fills.
+- **Dhṛtarāṣṭra and Pāṇḍu** *(grouping with Vidura)* — the heirs begotten like fires (1.1.72): the two rival kings the epic will tell, with Vidura the third.
 
 ### Themes
 
@@ -419,9 +424,9 @@ The block closes with the work's moral and textual architecture. The exemplars a
 
 ### Embedding-confirmed resonances
 
-- 1.1.39 — the composition formula repeated at 69 (tapas, brahmacarya, Veda-division).
-- 1.1.16–20 — the snake-sacrifice frame, here completed by 74–75 (the command to recite).
-- 1.1.60 — the Kuru lineage, here continued at 76 (the expansion of the Kuru lineage).
+- 1.1.69 ↔ 1.1.39 — the composition formula repeated: "having divided the eternal Veda through austerity and celibate discipline... the son of Satyavatī composed this holy chronicle" (1.1.39) returns at 69 with tapas and brahmacarya named.
+- 1.1.74–75 ↔ 1.1.16–18 — the frame's recitation given its mechanism: the sarpa-satra where "Vaiśampāyana recited in proper order" (1.1.16–18) is here explained — Janamejaya's question, the Brāhmaṇas' thousandfold asking, and Vyāsa's command to Vaiśampāyana (74–75).
+- 1.1.76 ↔ 1.1.60 — the Kuru lineage's two ends: from the sons of Sahasrajyoti "sprang this lineage of the Kurus, and those of the Yadus and of Bharata" (1.1.60) — the expansion Dvaipāyana recounts in detail at 76.
 
 ---
 

@@ -259,29 +259,30 @@ The then-turn is decisive: Dhaumya does not heal the boy himself. He diagnoses c
 
 The hymn itself (1.3.55–60) is a striking stratum inside the narrative: archaic ṛc-verses about twin golden birds, a released quail, sixty-and-three-hundred cows, and two wheels — one rimless with 700 spokes, one twelve-spoked holding all the gods. A blind boy recites a cosmology of light. The sequence is not decorative; it answers the blindness with the most ancient image of ordered motion the tradition has, and ends with a single human line — *mā viṣīdatam*, "let me not despair."
 
-Structurally, the block repeats the earlier Āruṇi panel: an impossible situation, a guru's call in the forest, a voice answering from an unexpected place. This time the rescue is not a renaming but a restoration of sight — and the hymn will answer in the next chapters with the Aśvins' cure, the well's water, and the boy's flowering as a Vedic seer. The gentle rule-test has become a mystical initiation.
+Structurally, the block repeats the earlier Āruṇi panel: an impossible situation, a guru's call in the forest, a voice answering from an unexpected place. This time the rescue is not a renaming but a restoration of sight — prescribed by the guru (1.3.54) and pleaded for in the hymn's own last line, *mā viṣīdatam*, "let me not despair" (1.3.60). The gentle rule-test has become a mystical initiation.
 
 ### The arc, scene by scene
 
-1. **1.3.41–1.3.45** (1.3) — "This is not a righteous service"; Obedience renewed; Still plump.
-2. **1.3.46–1.3.50** (1.3) — No alms, no begging, no milk; The calves' foam; Even the foam is forbidden.
-3. **1.3.51–1.3.55** (1.3) — "Surely he is angry"; The shout from the well; The cause: arka leaves.
-4. **1.3.56–1.3.60** (1.3) — Golden birds, Nāsatya and Dasra; The quail released; Sixty and three hundred cows.
+1. **1.3.41–1.3.45** (1.3) — "This is not a righteous service"; Obedience renewed; Still plump; The milk of the cows; "So be it" again.
+2. **1.3.46–1.3.50** (1.3) — No alms, no begging, no milk; The calves' foam; Even the foam is forbidden; The arka leaves; Blindness, then the well.
+3. **1.3.51–1.3.55** (1.3) — "Surely he is angry"; The shout from the well; The cause: arka leaves; "Praise the Aśvins"; Foremost goers, celestial eagles.
+4. **1.3.56–1.3.60** (1.3) — Golden birds, Nāsatya and Dasra; The quail released; Sixty and three hundred cows; The rimless wheel; The twelve-spoked wheel.
 
 ## Characters
 
 - **Dhaumya** — the guru whose prohibitions are ethical arguments and whose final prescription is a practice; he searches for the missing boy with the same *vatsa* he used for Āruṇi.
 - **Upamanyu** — the pupil who surrenders alms, milk and foam, eats poison in hunger, and sings his way back toward sight. His instrument is speech when every other faculty fails.
+- **Vivasvat** — the sun-father named once, in the hymn's weaving image: the Aśvins, "skilled weavers," swiftly weave the bright and cast off the dark of Vivasvat (1.3.56) — night unwoven from the sun's cloth.
 - **The calves** — the unnoticed victims whose foam the boy drank; their suffering is the reason the last loophole closes.
 - **The Aśvins** — twin divine physicians and golden birds, invoked as primordial, limitless weavers of light; the hymn's addressees and the tale's healing power.
 
 ## Themes
 
-- **Renunciation as an escalating experiment** — each forbidden food makes the hidden source more startling; the point is not hunger but what survives it.
-- **Ethics of the alms** — the guru's "you obstruct others" turns a private workaround into a social wrong.
-- **Blindness and vision** — physical darkness answered by a hymn of radiance; the blind pupil sees the wheel of the year.
-- **The guru as prescriber, not healer** — the practice must be performed by the pupil; initiation is delegated.
-- **Vedic speech as medicine** — archaic meter preserved inside an epic narrative becomes the instrument of cure.
+- **Renunciation as an escalating experiment** — each forbidden food makes the hidden source more startling; the point is not hunger but what survives it (1.3.41–48).
+- **Ethics of the alms** — the guru's "you obstruct others" turns a private workaround into a social wrong (1.3.41, 48).
+- **Blindness and vision** — physical darkness answered by a hymn of radiance; the blind pupil sees the wheel of the year (1.3.49–50, 54–60).
+- **The guru as prescriber, not healer** — the practice must be performed by the pupil; initiation is delegated (1.3.54).
+- **Vedic speech as medicine** — archaic meter preserved inside an epic narrative becomes the instrument of cure (1.3.54–55).
 
 **What comes next:** [1.3.61–80](poushya_1_3_61-80.md) — the Aśvins answer the hymn; the blind boy's sight is restored, and the Dhaumya cycle moves toward its next wonder.
 
@@ -289,12 +290,13 @@ Structurally, the block repeats the earlier Āruṇi panel: an impossible situat
 
 KM **1.3.41–60** corresponds to BORI CE roughly **1.3.46–69**, with significant drift: anchors at 44 (CE 1.3.46/39/48–49), 48 (CE 1.3.50/52–53), 52 (CE 1.3.59–61), 56 (CE 1.3.62–65), 60 (CE 1.3.66–69). The Aśvin hymn stanzas (55–60) are marked vulgate-only at several points in the OCR. Sanskrit blocks for verses 50, 53 and 59 are misattached to unrelated passages in this slice and are marked inline; the remaining seventeen verses carry usable Sanskrit. No KM-only † markers flagged in this range.
 
-**Embedding-confirmed resonances:**
+**Structural resonances (embedding retrieval deferred):**
 
-- Deferred (server saturated during embed5) — retrieval for this adhyāya was not computed; the in-chapter parallels below are textual, not embedding-confirmed.
-- 1.3.21–40 — Āruṇi's dike and the *vatsa*-call that ended his ordeal: the template repeated at the well.
-- 1.3.49–50 — the arka leaves and blindness: the pivot from rule-test to rescue.
-- 1.3.61–80 — the Aśvins' response and the restoration of sight: the hymn's answer.
+- Deferred (server saturated during embed5) — retrieval for this adhyāya was not computed; the pairs below are textual, store-verified.
+- 1.3.41 ↔ 1.3.48 — one moral logic, twice: the second round obstructs other mendicants' livelihood (41) as the foam obstructs the calves (48) — each loophole closed by naming a social wrong.
+- 1.3.49 ↔ 1.3.53 — the transgression and its confession: he "ate leaves of the arka plant" in hunger (49); "having eaten arka leaves, I became blind" (53) — act and report in the same words.
+- 1.3.51 ↔ 1.3.52 — the call and the answer from below: "O Upamanyu, where are you, dear child? Come!" (51) met by "Here am I, fallen into this well!" (52) — the same summons pattern that once drew Āruṇi from the dike.
+- 1.3.54 ↔ 1.3.60 — prescription and plea: "praise the Aśvins... they will make you sighted once again" (54) closes on "let me not despair" (60) — the cure commanded and the cure awaited.
 
 ---
 

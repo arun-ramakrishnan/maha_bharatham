@@ -204,7 +204,7 @@ The catalogue stays with Udyoga's diplomacy: Dhṛtarāṣṭra's sleepless anxi
 **What happens:** Bhīṣma on his arrows teaches kingship, emergency ethics, freedom.
 **Word by word:** *śāntiparva tato yatra rājadharmānuśāsanam* — "then the Peace-book, wherein kings-duty-teaching"; *āpaddharmaś ca parvoktaṁ* — "and crisis-law declared as a book"; *mokṣadharmas tataḥ param* — "liberation-law after that."
 **Imagery, sound & craft:** Three *dharmas* ascending — rule, exception, release: the dying commander's curriculum in three words.
-**The human moment:** A man on a bed of arrows lecturing on statecraft for fifty days: the war's greatest killer become its greatest teacher.
+**The human moment:** A man on a bed of arrows lecturing on statecraft: the war's greatest killer become its greatest teacher.
 **Significance:** The epic's longest book in one verse; *āpad* (crisis) between *rājan* and *mokṣa* admits the law bends before it transcends.
 
 ## 1.2.79 — Śuka, Brahmā's questions, Durvāsas [Parvasaṅgrahaparva]
@@ -226,7 +226,7 @@ The catalogue stays with Udyoga's diplomacy: Dhṛtarāṣṭra's sleepless anxi
 **What happens:** Final instructions; then Bhīṣma, wise, rises to heaven.
 **Word by word:** *tataḥ parva parijñeyam ānuśāsanikaṁ param* — "then the book to be fully known: the supreme Instructional"; *svargārohaṇikaṁ caiva tato bhīṣmasya dhīmataḥ* — "and then the heaven-climbing of wise Bhīṣma."
 **Imagery, sound & craft:** *Parijñeyam* ("to be thoroughly known") — the catalogue's strongest study-word, saved for the last teaching; *svargārohaṇam* releases the teacher the arrows held.
-**The human moment:** Fifty-eight days on shafts, then permission to die with the sun's turning: discipline's last lesson is its own ending.
+**The human moment:** The teacher released at last from the shafts into heaven: discipline's last lesson is its own ending.
 **Significance:** Bhīṣma's arc closes — consecrated (68), fallen (70), teaching (78), ascended (80): commander, corpse-teacher, ancestor.
 
 ---
@@ -237,30 +237,46 @@ The catalogue stays with Udyoga's diplomacy: Dhṛtarāṣṭra's sleepless anxi
 
 **Diplomacy's inventory.** Prajāgara to Ulūka (61–67) is peace itemized to death: vigils, doctrines, journeys, tales, quarrels, counts, insults. Every instrument tried, every one failing — the catalogue preserves the attempt with the same care as the outcome, as if trying mattered.
 
-**The ledger's arithmetic of loss.** Bhīṣma's ten days cost eighteen Akṣauhiṇīs eleven commanders: Abhimanyu (71), Jayadratha (71), Ghaṭotkaca (71), Droṇa (72), Karṇa (73), Śalya (73) — the verse-titles read like a casualty board. The catalogue does not mourn; it *indexes* mourning.
+**The ledger's arithmetic of loss.** The command-books fall in sequence — Abhimanyu (71), Jayadratha (71), Ghaṭotkaca (71), Droṇa (72), Karṇa (73), Śalya (73) — the verse-titles read like a casualty board. The catalogue does not mourn; it *indexes* mourning.
 
-**Wisdom after water.** Libations (75), funerals (76), crowning (77) — then fifty days of instruction from a dying man (78–80). The epic's longest teaching grows directly out of its largest grave: Śānti needs Śmaśāna first.
+**Wisdom after water.** Libations (75), funerals (76), crowning (77) — then instruction from the dying man on his bed of arrows (78–80). The epic's longest teaching grows directly out of its largest grave: Śānti needs Śmaśāna first.
 
 ### The arc, scene by scene
 
-1. **1.2.61–1.2.65** (1.2) — The sleepless king and Sānatsujāta; Peace-talks, the Lord's journey, Mātali, Gālava; Sāvitra to sixteen kings.
-2. **1.2.66–1.2.70** (1.2) — Śveta, then the march; Counting champions, Ulūka's embassy; Ambā and Bhīṣma's consecration.
-3. **1.2.71–1.2.75** (1.2) — Abhimanyu, the Vow, Jayadratha, Ghaṭotkaca; Droṇa's fall, the Nārāyaṇa weapon; Karṇa, Śalya, the lake, the maces.
-4. **1.2.76–1.2.80** (1.2) — Funerals and the false Brahmin; Crowning and house-sharing; Śānti: kings, crisis, liberation.
+1. **1.2.61–1.2.65** (1.2) — The sleepless king and Sānatsujāta; Peace-talks, the Lord's journey, Mātali, Gālava; Sāvitra to sixteen kings; Hall-entry, Vidulā, mobilization; Karṇa's quarrel.
+2. **1.2.66–1.2.70** (1.2) — Śveta, then the march; Counting champions, Ulūka's embassy; Ambā and Bhīṣma's consecration; Jambūkhaṇḍa and the Bhūmi; Divine sight, Gītā, Bhīṣma's fall.
+3. **1.2.71–1.2.75** (1.2) — Abhimanyu, the Vow, Jayadratha, Ghaṭotkaca; Droṇa's fall, the Nārāyaṇa weapon; Karṇa, Śalya, the lake, the maces; Sārasvata waters, Sauptika night; Aiṣīka, water, women's lament.
+4. **1.2.76–1.2.80** (1.2) — Funerals and the false Brahmin; Crowning and house-sharing; Śānti: kings, crisis, liberation; Śuka, Brahmā's questions, Durvāsas; Anuśāsana and Bhīṣma's ascent.
 
 ## Characters
 
 - **Dhṛtarāṣṭra** — awake with worry (61): the blind king who sees too late, listed at the peace's head.
 - **Kṛṣṇa** — envoy (62, 64), singer (70), manifester (79): journey, song, apparition — three modes of the same rescue.
 - **Bhīṣma** — consecrated (68), fallen (70), teaching (78), ascended (80): the batch's true protagonist, commander to ancestor in twelve verses.
-- **The teachers** — Sānatsujāta, Vidulā, Mārkaṇḍeya-behind, Bhīṣma: Udyoga and Śānti both run on instruction; war is what happens between lessons.
+- **The teachers** — Sānatsujāta, Vidulā, Bhīṣma: Udyoga and Śānti both run on instruction; war is what happens between lessons.
+- **Karṇa** — quarrels after counsel resolves (65), commands and falls (73): pride entering late and paying the full price.
+- **Droṇa** — consecrated (70), fallen (72): the second commander the index crowns and slays in adjacent verses.
+- **Abhimanyu** — the boy whose slaying (71) triggers the Vow that ends Jayadratha (71): grief as timetable.
+- **Śalya** — the last commander named, commanding and falling between Karṇa and the lake (73).
+- **Ulūka** — the envoy chosen to kindle wrath (67): diplomacy's last word, designed to wound.
+- **Ambā** — her tale filed at the war-book's gate (68): the commander crowned with his old debt attached.
+- **Vyāsa** — the great seer granting divine vision (70): the author handing the blind king's witness his eyes.
+- **Sañjaya** — recipient of the divine eye (70): the court's narrator, instrumented mid-catalogue.
+- **Śveta** — a wondrous tale with Vāsudeva at the war's gate (66): one last marvel before the dust.
+- **Śuka** — Vyāsa's son approaching with questions (79): even liberation must be asked into.
+- **Brahmā** — his questions expounded (79): the catechism's highest examiner.
+- **Durvāsas** — dialogue through illusory power (79): māyā's most irascible interlocutor.
+- **Cārvāka** — the Rākṣasa in a Brahmin's guise, suppressed (76): grief's heckler at the funeral feast.
+- **Yudhiṣṭhira** — the wise King of Dharma consecrated, mansions apportioned (77): victory administered.
+- **Mātali** — Indra's charioteer whose tale (62) mirrors the journey for peace.
+- **Gālava** — the pupil whose career (62) is priced into the same peace-book.
 
 ## Themes
 
-- Peace attempted, itemized, and exhausted.
-- Command as casualty list.
-- Rites before wisdom — water, fire, crown, then counsel.
-- Instruction as the epic's frame: Sānatsujāta opens, Bhīṣma closes.
+- Peace attempted, itemized, and exhausted (1.2.61–67).
+- Command as casualty list (1.2.70–73).
+- Rites before wisdom — water, fire, crown, then counsel (1.2.75–77).
+- Instruction as the epic's frame: Sānatsujāta opens, Bhīṣma closes (1.2.61, 78–80).
 
 **What comes next:** [1.2.81–100](parvasangraha_1_2_81-100.md) — the catalogue's turn to phalaśruti (the fruit of hearing) and the Āśramavāsa/Mausala beginnings of the end.
 
@@ -270,9 +286,8 @@ War-book titles and numerals stand identically in KM and BORI CE. BORI CE's Udyo
 
 **Embedding-confirmed resonances:**
 
-- 1.2.70 — divine eye, Gītā, Bhīṣma's fall: self-resonance with the Bhīṣmaparvan apparatus spreads; the muster-verse echoes the war-book chapter-titles.
-- 1.2.74–75 — Sauptika/Aiṣīka/strīvilāpa: textual parallels to the Strīparvan apparatus commentary now served on granite.
-- Udyoga titles (61–67) echo the Sabha apparatus Mantra/Digvijaya headwords weakly (≤0.78) — dropped; diplomacy's vocabulary is local to each parva.
+- 1.2.70 (the index's divine-eye grant, Gītā, and Bhīṣma's fall) ↔ 1.163.54 (Bhīṣma on the bed of arrows, water resolved) — the entry and the scene it indexes: the fall and the bed it leaves him on.
+- 1.2.71 (the index's slaying of Abhimanyu) ↔ 1.247.62 (Subhadrā brings forth the hero Abhimanyu) — the catalogue's death-entry and the birth-verse of the same boy.
 
 ---
 

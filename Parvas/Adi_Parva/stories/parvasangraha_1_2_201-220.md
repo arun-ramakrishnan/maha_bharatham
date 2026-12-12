@@ -243,10 +243,10 @@ Right here too Sāvitrī proclaimed — and Karṇa's surrender of his earrings 
 
 ### The arc, scene by scene
 
-1. **1.2.201–1.2.205** (1.2) — Sāvitrī; Karṇa's earrings; The spear; Dharma schools his son; Westward with boons; Āraṇyaka sealed.
-2. **1.2.206–1.2.210** (1.2) — Hear Vairāṭa; the śamī tree; Weapons hung; disguises donned; Kīcaka slain.
-3. **1.2.211–1.2.215** (1.2) — Hair-raising battle; Virāṭa freed; Cattle freed; Kurus raid; Pārtha beats all Kurus.
-4. **1.2.216–1.2.220** (1.2) — Sixty-seven; two thousand fifty; Veda-wise; Udyoga fifth; Upaplāvya; two suppliants.
+1. **1.2.201–1.2.205** (1.2) — Sāvitrī; Karṇa's earrings; The spear; Dharma schools his son; Westward with boons; Āraṇyaka sealed; Two hundred sixty-nine chapters; Eleven thousand six hundred sixty-four.
+2. **1.2.206–1.2.210** (1.2) — Hear Vairāṭa; the śamī tree; Weapons hung; disguises donned; Kīcaka slain; Spies every way; No trace; Trigartas raid.
+3. **1.2.211–1.2.215** (1.2) — Hair-raising battle; Virāṭa freed; Cattle freed; Kurus raid; Pārtha beats all Kurus; Uttarā for Abhimanyu; Fourth book told.
+4. **1.2.216–1.2.220** (1.2) — Sixty-seven; two thousand fifty; Veda-wise; Udyoga fifth; Upaplāvya; two suppliants; "Lend us aid"; Me, or an army.
 
 ## Characters
 
@@ -254,13 +254,22 @@ Right here too Sāvitrī proclaimed — and Karṇa's surrender of his earrings 
 - **Arjuna the chosen and chooser** — fee-wars done (203), Kurus beaten (213), Kṛṣṇa chosen (220): the batch's arc from graduate to elector.
 - **Duryodhana the counter** — spies sent (209), army chosen (220): quantity over quality, twice — spies failing, soldiers losing.
 - **Kṛṣṇa the offered** — unarmed or innumerable (220): wisdom against weight — the friend as alternative to force.
+- **Sāvitrī** — the devoted wife whose episode closes the forest (201): fidelity's triumph remembered at the forest's edge.
+- **Indra / Purandara** — taker and giver (201–202): he takes Karṇa's earrings and grants the śakti for a single foe's slaying.
+- **Dharma** — father and teacher (202): the god instructing his son in the Āraṇeya episode.
+- **Virāṭa** — the host-king (206–214): his city shelters the disguised, his cattle draw the raid, his daughter seals the peace.
+- **Kīcaka** — the lust-afflicted courtier (208): his soliciting of Pāñcālī costs him Vṛkodara's wrath.
+- **Draupadī / Pāñcālī** — the solicited (208): her danger in Virāṭa's court drives the batch's single killing.
+- **Bhīma / Vṛkodara** — rescuer twice (208, 211): Kīcaka slain for her sake, Virāṭa freed while carried off.
+- **Uttarā and Abhimanyu** *(grouping: the wedding)* — Uttarā bestowed by Virāṭa as daughter-in-law to Kirīṭin, with Abhimanyu son of Subhadrā in view (214): the disguise ends in a betrothal.
+- **The Trigartas** — the raid's first movers (210–211): they draw Virāṭa out in battle so the Kurus can strike the cattle.
 
 ## Themes
 
-- Books sealed by count — 269/11,664; 67/2,050.
-- Disguise's triumph and breach — spies foiled, Kurus routed.
-- Giving as disarming — earrings, spear, self.
-- Choice over chance — friend or army.
+- Books sealed by count — 269/11,664; 67/2,050 (1.2.204–205, 216).
+- Disguise's triumph and breach — spies foiled, Kurus routed (1.2.207, 209–210, 213).
+- Giving as disarming — earrings, spear, self (1.2.201–202, 220).
+- Choice over chance — friend or army (1.2.218–220).
 
 **What comes next:** [1.2.221–240](parvasangraha_1_2_221-240.md) — embassies multiply, armies muster, and the war's machinery assembles.
 

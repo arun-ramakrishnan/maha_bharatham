@@ -318,6 +318,7 @@ The cost is the point. Agni has told the truth under oath and thereby taken Bh�
 ### Character studies
 
 - **Puloman** — a claimant who uses sacred oaths to pursue a predatory end; his *manyu* (1.5.25) is already the chapter's engine of rage.
+- **Sauti (the frame's speaker, grouping)** — named as the narrating voice at the trial's hinges (1.5.27, 31): the bard who stages the demon's pressure and the fire's fear as reported speech, holding the courtroom at arm's length.
 - **Agni** — the blazing Purifier who is questioned *ṛtena* and trapped; his slow speech (*śanaiḥ*) and closing creed make him the epic's model of truth under duress.
 - **Pulomā** — absent from the trial, present as its object; her father's choice of a better bridegroom (1.5.34) is the only account given of her own marital destiny.
 - **Bhṛgu** — offstage, but his curse is the first horn of the dilemma; his Vedic marriage is the fact that wins the case.
@@ -336,12 +337,13 @@ The cost is the point. Agni has told the truth under oath and thereby taken Bh�
 
 BORI CE maps KM 21–36 onto CE 1.5.17–32 with several KM-only † units (notably 23, 26, 30) and a compacted closing sequence; the critical edition keeps the interrogation but prunes some of the demon's repeated accusations. Sanskrit pages 388–392; verse 31's OCR marker was lost and its shloka recovered from the raw page slice. The previous two files (`1.5.21–30`, `1.5.31–36`) were merged into this single 16-verse render on 2026-12-07.
 
-### Embedding-confirmed resonances
+### Structural resonances (embedding retrieval deferred)
 
-- 1.6.12 (sim 0.811) — the payoff: Pulomā: "by Agni was I pointed out to that Rākṣasa" — the fire's betrayal confirmed.
-- 1.5.22 (sim 0.800) — self-hit (the question to Agni).
-- 1.6.1 (sim 0.789) — the Cyavana–Sukanyā arc opens (the fire-born son's story).
-- 1.23.11 (0.756) / 1.250.5 (0.755) — later-era echoes (Yayāti-era, late-Adi).
+- Store-verified in-range pairs (both members in 1.5.21–36); embedding retrieval was not computed for this block (Vana embed chain held the shlokas write lock):
+- 1.5.22 ↔ 1.5.30 — the oath and the leverage: "I ask you by cosmic truth" (22) becomes "speak a truthful utterance even while you look on" (30) — a question escalated into compulsion.
+- 1.5.23 ↔ 1.5.28 — two invocations of Agni's own nature: "the very mouth of the gods" (23) and "like a witness unto merits and sins" within all beings (28) — the demon drafts the god's titles as the lever.
+- 1.5.31 ↔ 1.5.32 — the dilemma in parallel: "if I speak the truth, a curse from the foremost knower of Brahman" (31); "if I utter falsehood, I shall surely fall into the hells" (32) — two duties, equal ruin.
+- 1.5.33 ↔ 1.5.34 — the concession and its reversal: "this Pulomā was indeed chosen by you first" conceded (33), then out-ranked — her father "did not give her unto you, out of desire for a nobler bridegroom" (34) — the fact kept, its meaning re-scoped.
 
 ---
 

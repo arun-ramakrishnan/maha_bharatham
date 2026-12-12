@@ -183,7 +183,7 @@ A divine hound's son wanders into Janamejaya's long sacrifice at Kurukṣetra an
 
 **Imagery, sound & craft:** The two states — *sambhrānta* (sudden panic) and *viṣaṇṇa* (settled despair) — mark the curse's two phases: the shock and then the long shadow. No blockquote: this verse's Sanskrit is missing from the even-page OCR.
 
-**The human moment:** The king who will one day hold a sacrifices of hundred-thousands of snakes begins here as a frightened man in a pavilion.
+**The human moment:** The king whose fear will one day grow into an institution begins here as a frightened man in a pavilion.
 
 **Significance:** The curse has already achieved its first effect before any serpent appears. Fear is the seed from which the Sarpa Satra grows.
 
@@ -289,7 +289,7 @@ A divine hound's son wanders into Janamejaya's long sacrifice at Kurukṣetra an
 
 **The human moment:** A father tells a king the inconvenient truth about his son — and does so before the king can withdraw.
 
-**Significance:** The serpent-birth is the hidden link: the king cursed by a serpent's kin now hires a serpent's son as his priest. The Sarpa Satra's human and serpent lines are already intertwined.
+**Significance:** The serpent-birth is the hidden irony: the king made fearful by a hound's curse now hires a serpent's son as his priest. The Sarpa Satra's human and serpent lines are already intertwined.
 
 ---
 
@@ -373,7 +373,7 @@ The final movement turns fear into institution. The terrified king wants a *puro
 2. **1.3.3–6 — The inquisition.** Saramā asks, suspects, and hears the precise alibi: no looking, no licking.
 3. **1.3.7–9 — The curse.** She confronts the silent princes and calls down an unseen terror.
 4. **1.3.10–11 — The response.** The king is terrified and seeks a chaplain who can still the curse-force.
-5. **1.3.12–20 — The priest.** Hunting, he finds Śrutaśravas and Somaśravas; accepts the serpent-birth and the secret vow; brings him home and demands absolute obedience.
+5. **1.3.12–20 — The priest.** Hunting, he finds Śrutaśravas and Somaśravas; accepts the serpent-birth, the one Mahādeva exception, and the secret vow; brings him home, demands absolute obedience, and marches on Takṣaśilā.
 
 ### Character studies
 
@@ -382,6 +382,8 @@ The final movement turns fear into institution. The terrified king wants a *puro
 - **Janamejaya** — king, penitent-by-proxy, and future sacrificer; his fear becomes an institution.
 - **Śrutaśravas** — the father who discloses the inconvenient terms; his honesty is the contract's foundation.
 - **Somaśravas** — the serpent-born ascetic whose power has one limit and whose vow has none: the unseen engine of the Uttaṅka tale to come.
+- **Śrutasena, Ugrasena and Bhīmasena** — the king's three brothers, the beaters named at the offense (1.3.1); their silence before Saramā, not their blows, calls the curse down.
+- **Mahādeva** — the one exception (1.3.17): the chaplain can still every curse-force except a deed of Śiva; the limit keeps the epic's magic honest.
 
 ### Themes
 

@@ -143,11 +143,11 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 ## Story Analysis
 
-The hymn works. Indra covers the whole sky with dark blue clouds and tells them to rain amṛta. The firmament looks like a cosmos dissolving; the sky seems to dance with sheets of water. Moon and sun vanish behind cloud, and the Nāgas, who were scorching in mid-air, know supreme joy. Earth fills on every side and cool water sinks to Rasātala, the serpents' underworld. Covered with waves, the earth disappears, and the serpents with their mother arrive at Rāmaṇīyaka.
+This eight-verse block is a study in answered prayer: every element that tortured the serpents returns transformed. The sun whose rays made them swoon (1.25.6) is blotted out by the very clouds Indra sends (1.26.6); the fire of the sky becomes rain commanded as "auspicious nectar-like rain" (1.26.2); and the flood sinks all the way to Rasātala, the serpents' own underworld (1.26.7). Even the apocalyptic imagery — the heavens as though "dissolved in cosmic cataclysm" (1.26.3), the sky "dancing" with billowing sheets of water (1.26.4) — serves comfort, not destruction: the epic borrows the language of world-dissolution to stage a rescue. And the block closes on arrival, not on salvation: the serpents reach Rāmaṇīyaka with their mother (1.26.8), the pleasant place where the price of their joy will be named [1.27].
 
 ### The arc, scene by scene
 
-1. **1.26.1–1.26.5** — The Sky Covered; "Pour Forth Amṛta"; The Heavens Seem Dissolved.
+1. **1.26.1–1.26.5** — The Sky Covered; "Pour Forth Amṛta"; The Heavens Seem Dissolved; The Sky Dances; Unbroken Downpour.
 2. **1.26.6–1.26.8** — Moon and Sun Gone; Water to Rasātala; Rāmaṇīyaka.
 
 ### Character studies
@@ -161,9 +161,9 @@ The hymn works. Indra covers the whole sky with dark blue clouds and tells them 
 
 ### Themes
 
-- Rain as answer: the cool counter to the Sun.
-- Underworld as refuge: Rasātala receives the water and the serpents.
-- The storm as cosmic dissolution-image.
+- Rain as answer: the cool counter to the Sun (1.26.1–2, 6).
+- Underworld as refuge: Rasātala receives the water and the serpents (1.26.7–8).
+- The storm as cosmic dissolution-image (1.26.3–5).
 
 **What comes next:** Drenched and delighted, the Nāgas reach Viśvakarman's island [1.27.1–16].
 

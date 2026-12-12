@@ -458,11 +458,11 @@ Then the myth of the weighing: the gods set the four Vedas (with their mysteries
 
 **The arc, scene by scene:** the quarter-verse promise (281) → the content of the praise: gods, Vāsudeva, Brahman, the self (282–290) → the similes of quintessence (291–295) → the weighing myth and name (296–300) → the etymology, the ethics, the colophon (301–304).
 
-**Character studies:** Sauti here speaks as the epic's self-conscious custodian — he is not narrating events but installing the text itself into the world. His voice becomes, briefly, the voice of the tradition; the "foremost of sages" Kṛṣṇa Dvaipāyana is invoked as the author whose compassion (kāruṇya) framed the whole.
+**Character studies:** Sauti here speaks as the epic's self-conscious custodian — he is not narrating events but installing the text itself into the world. His voice becomes, briefly, the voice of the tradition; the "foremost of sages" Kṛṣṇa Dvaipāyana is invoked as the author whose compassion (kāruṇya) framed the whole. **Vāsudeva** is the chapter's central figure — the eternal Blessed Lord celebrated as Truth and Cosmic Order, the everlasting Supreme Brahman, the steadfast Light from whom the universe proceeds (283–285): the only figure the chapter praises rather than narrates.
 
-**Themes:** the self-legitimating power of scripture; faith (śraddhā) as the condition of efficacy; intentionalism in ethics; the epic as the fifth Veda; the myth of the weighing as the origin of a name.
+**Themes:** the self-legitimating power of scripture (1.1.281, 288–289); faith (śraddhā) as the condition of efficacy (1.1.281, 297); intentionalism in ethics (1.1.302); the epic as the fifth Veda (1.1.292–295, 298); the myth of the weighing as the origin of a name (1.1.298–301).
 
-**What comes next:** The parva closes; the next parva — the *Parvasaṅgrahaparva* (ch. 2) — will enumerate the contents of the eighteen parvas, the number of chapters, and the measure of the armies (akṣauhiṇī).
+**What comes next:** none — this is the end of the section. With the etymology, the colophon, and the parva-conclusion verse, chapter 1 of the Adi Parva — the *Anukramaṇikāparva* — closes here at 1.1.304. The recital continues in the next chapter, the *Parvasaṅgraha* (1.2), which enumerates the contents of the eighteen parvas and the measure of the armies (akṣauhiṇī).
 
 **Recension note:** BORI CE attests 282–290, 291, 293–298, 300 (partial), 301–302; KM-only † units: 281a, 292, 299, 300a, 303, 304. Half-śloka phase shift across 292–300 (KM inserts 292; BORI condenses the weighing into 1.1.208).
 
