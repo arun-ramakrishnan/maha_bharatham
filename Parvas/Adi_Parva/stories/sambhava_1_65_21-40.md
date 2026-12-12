@@ -1,0 +1,347 @@
+# Saṃbhavaparva 1.65.21–40 (The Burden on Earth)
+
+> **Chain:** [« 1.65.1–20](sambhava_1_65_1-20.md) · **1.65.21–40** · [next »](sambhava_1_65_41-57.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 65, verses 21–40.
+> **Sanskrit:** Indra OCR even-page slices; store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-12); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 65 ↔ BORI CE ch 58.
+
+## Storyline
+
+The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking cows to the plough and fed even the emaciated (1.65.21); men did not milk cows while calves still drank the foam, and merchants sold with true weights (1.65.22). Men looked only to dharma in all their acts (1.65.23); every varṇa kept its own duty, so dharma nowhere declined (1.65.24); cows, women, and trees each bore in season (1.65.25). Filled to overflowing in the Kṛta age (1.65.26), the world of men was yet the field where Asuras took birth among kings (1.65.27): the Daityas, many times defeated in war by the Ādityas and cast from heaven's dominion, were born on earth (1.65.28), wanting godhood among men and entering varied wombs (1.65.29) — cows, horses, asses, camels, buffaloes, carnivores, elephants, and wild beasts (1.65.30). With those born and still being born, Earth could no longer bear herself (1.65.31). Some kings were born with great arrogance, sons of Diti and Danu fallen from that world (1.65.32); mighty, haughty, of manifold forms, they overran the sea-girt earth (1.65.33), oppressing Brāhmaṇas, Kṣatriyas, Vaiśyas, and Śūdras alike and tormenting other creatures by their might (1.65.34), terrifying and slaughtering hosts of beings by the hundred thousand (1.65.35), harassing great sages in their hermitages, hostile to Brāhmaṇas, drunk with valor and pride (1.65.36). Thus oppressed by those great Asuras puffed up with strength, Earth approached Brahmā (1.65.37); neither the hosts of beings nor the serpents could uphold the mountain-laden earth overrun by the Dānavas (1.65.38). Earth, burdened and afraid, took refuge with the Grandfather of all beings (1.65.39) and, surrounded by blessed gods, twice-born, and great sages, beheld the imperishable Brahmā, creator of the worlds (1.65.40).
+
+## 1.65.21–30 — The Kṛta Age Closes and the Asuras Are Born [Saṃbhavaparva]
+
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन्
+
+**Translation:** "And the Vaiśyas here on earth, having agriculture carried out with cattle, did not yoke cows to the plough, and they sustained even those that were emaciated."
+
+**What happens:** Vaiśyas farm with cattle but never yoke cows, and feed even the weak.
+
+**Word-by-word:** *kṛṣiṃ kārayantaḥ gobhiḥ* (causing ploughing by the cattle) · *na yuñjate dhuri gāḥ* (they do not yoke cows to the shaft) · *kṛśāṅgān api ajīvayan* (they kept alive even the emaciated).
+
+**Imagery, sound & craft:** A small detail of compassion carries the age's gentleness.
+
+**The human moment:** Farmers sparing their cows.
+
+**Significance:** It shows dharma reaching even animals.
+
+> फेनपांश्च तथा वत्सान्न दुहन्ति स्म मानवाः। न कूटमानैर्वणिजः पण्यं विक्रीणते तदा
+
+**Translation:** "Nor did men milk cows while their calves were still drinking milk-foam; nor did merchants then sell their wares with false weights and measures."
+
+**What happens:** No milking while calves drink; no false weights in trade.
+
+**Word-by-word:** *phenapān vatsān* (calves drinking foam) · *na duhanti sma* (they did not milk) · *kūṭamānaiḥ* (with false measures) · *na vikrīṇate* (they did not sell).
+
+**Imagery, sound & craft:** Two kinds of honesty: toward animals and toward customers.
+
+**The human moment:** A market with no cheating.
+
+**Significance:** It defines economic virtue.
+
+> कर्माणि च नरव्याघ्र धरमोंपेतानि मानवाः। धर्ममेवानुपश्यन्तश्चक्कर्धर्मपरायणाः
+
+**Translation:** "Men performed all their actions in conformity with dharma, O tiger among men, looking ever to dharma and wholly devoted to dharma."
+
+**What happens:** Men act only with dharma in view.
+
+**Word-by-word:** *karmāṇi dharmopetāni* (acts joined with dharma) · *dharmam eva anupaśyantaḥ* (seeing only dharma) · *dharmaparāyaṇāḥ* (wholly devoted to dharma).
+
+**Imagery, sound & craft:** The triple use of the root *dhṛ* drenches the verse in dharma.
+
+**The human moment:** A person who checks every act against right.
+
+**Significance:** It summarizes the age's inner life.
+
+> स्वकर्मनिरताश्चासन्सर्वे वर्णा नराधिप। एवं तदा नरव्याघ्र धर्मों न हसते क्वचित्
+
+**Translation:** "All the varṇas were intent upon their own proper duties, O lord of men; thus in that age, O tiger among men, dharma suffered no decline anywhere."
+
+**What happens:** Each varṇa keeps its duty; dharma nowhere declines.
+
+**Word-by-word:** *svakarmaniratāḥ* (intent on their own duty) · *sarve varṇāḥ* (all the orders) · *dharmaḥ na hasate kvacit* (dharma does not fail anywhere).
+
+**Imagery, sound & craft:** The odd verb *hasate* (from *hā*, to forsake) sounds like "laughs"; the print reading is kept.
+
+**The human moment:** A society where each does their part.
+
+**Significance:** It states the epic's vision of order.
+
+> काले गावः प्रसूयन्ते नार्यश्च भरतर्षभ। भवन्त्यृतुषु वृक्षाणां पुष्पाणि च फलानि च
+
+**Translation:** "In due season the cows brought forth young, and so did women, O bull of the Bharatas; and in their proper seasons the trees bore both blossoms and fruits."
+
+**What happens:** Cows, women, and trees all bear in season.
+
+**Word-by-word:** *kāle gāvaḥ prasūyante* (cows calve in time) · *nāryaḥ* (women) · *ṛtuṣu vṛkṣāṇām puṣpāṇi ca phalāni ca* (blossoms and fruits of trees in season).
+
+**Imagery, sound & craft:** The threefold parallel of fertility is a hymn to order.
+
+**The human moment:** Nature in step with itself.
+
+**Significance:** It closes the golden-age picture.
+
+> एवं कृतयुगे सम्यग्वर्तमाने तदा नृप। आपूर्यत मही कृत्त्रा प्राणिभिर्बहुभिर्भृशम्
+
+**Translation:** "While the Kṛta age thus duly prevailed then, O king, the entire earth became filled to overflowing with multitudes of living beings."
+
+**What happens:** The earth overflows with many beings.
+
+**Word-by-word:** *kṛtayuge samyak vartamāne* (the Kṛta age proceeding properly) · *āpūryata mahī* (the earth was filled) · *prāṇibhiḥ bahubhiḥ bhṛśam* (with very many creatures).
+
+**Imagery, sound & craft:** "Filled to overflowing" is the hinge: abundance becomes pressure.
+
+**The human moment:** Too much life on one world.
+
+**Significance:** It prepares the burden motif.
+
+> एवं समुदिते लोके मानुषे भरतर्षभ। असुरा जज्ञिरे क्षेत्रे राज्ञां तु मनुजेश्वर
+
+**Translation:** "When the human world was thus flourishing in joy, O bull of the Bharatas, Asuras were born in the lineages of kings, O lord of men."
+
+**What happens:** Asuras take birth among royal lineages.
+
+**Word-by-word:** *samudite loke mānuṣe* (the human world risen) · *asurā jajñire* (Asuras were born) · *kṣetre rājñām* (in the field of kings).
+
+**Imagery, sound & craft:** "Field of kings" is the text's word for lineage.
+
+**The human moment:** Ambition reborn in royal sons.
+
+**Significance:** It begins the earth's burden.
+
+> आदित्यैर्हि तदा दैत्या बहुशो निर्जिता युधि। ऐश्वर्याद्धेशिताः स्वर्गात्संबभूवुः क्षिताविह
+
+**Translation:** "For the Daityas, repeatedly vanquished in battle by the Ādityas and cast down from sovereignty in heaven, took birth here upon the earth."
+
+**What happens:** Defeated Daityas, fallen from heaven, are born on earth.
+
+**Word-by-word:** *ādityaiḥ bahuśaḥ nirjitāḥ yudhi* (many times defeated in war by the Ādityas) · *aiśvaryāt heśitāḥ svargāt* (cast from heavenly dominion) · *saṃbabhūvuḥ kṣitau* (took birth on earth).
+
+**Imagery, sound & craft:** Cosmic politics become human war.
+
+**The human moment:** The fallen seeking a second chance.
+
+**Significance:** It explains why the Asuras are in kings.
+
+> इह देवत्वमिच्छन्तो मानुषेषु तपस्विनः। जज्जिरे भुवि भूतेषु तेषु तेष्वसुरा विभो
+
+**Translation:** "Desiring godlike dominion here among men, those proud Asuras, O lord, were born on earth among various creatures—"
+
+**What happens:** Wanting godhood among men, Asuras enter many wombs.
+
+**Word-by-word:** *devaratvam icchantaḥ* (wishing godhood) · *mānuṣeṣu* (among men) · *jajñire bhuvī bhūteṣu teṣu teṣu* (born among this and that being).
+
+**Imagery, sound & craft:** "Among this and that" opens out into a bestiary.
+
+**The human moment:** Pride seeking a stage.
+
+**Significance:** It broadens the avatāra theme.
+
+> गोष्वश्वेषु च राजेन्द्र खरोष्ट्रमहिषेषु च। क्रव्यात्सु चैव भूतेषु गजेषु च मृगेषु च
+
+**Translation:** "among cows and horses, O best of kings, among asses, camels, and buffaloes, and among flesh-eating creatures, elephants, and wild beasts."
+
+**What happens:** The Asuras' wombs range across the animal world.
+
+**Word-by-word:** *goṣu aśveṣu* (in cows and horses) · *khareṣu uṣṭreṣu mahiṣeṣu* (in asses, camels, buffaloes) · *kravyātsu* (in flesh-eaters) · *gajeṣu mṛgeṣu* (in elephants and deer).
+
+**Imagery, sound & craft:** The catalogue is chanted like a litany.
+
+**The human moment:** A world where even beasts are fallen gods.
+
+**Significance:** It universalizes the Asura presence.
+
+## 1.65.31–40 — Earth's Burden and Her Flight to Brahmā [Saṃbhavaparva]
+
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा
+
+**Translation:** "With those who were already born here, O protector of the earth, and those still being born, this Earth could no longer sustain herself by herself."
+
+**What happens:** Earth can no longer bear herself.
+
+**Word-by-word:** *jātaiḥ jāyamānaiś ca* (by the born and being born) · *na śaśāka dhārayitum* (could not bear) · *ātmānam ātmanā* (herself by herself).
+
+**Imagery, sound & craft:** The doubled *ātman* ("herself by herself") makes the earth almost a person.
+
+**The human moment:** The grief of carrying too much.
+
+**Significance:** It personifies the earth as sufferer.
+
+> अथ जाता महीपालाः केचिद्धहुमदान्विताः। दितेः पुत्रा दनोश्चैव तदा लोकादिह च्युताः
+
+**Translation:** "Then certain kings were born filled with great arrogance—sons of Diti and of Danu who had fallen here from that celestial world."
+
+**What happens:** Arrogant kings, sons of Diti and Danu, appear.
+
+**Word-by-word:** *ke cid bahumadānvitāḥ* (some filled with great arrogance) · *diteḥ putrāḥ* (sons of Diti) · *loka iha cyutāḥ* (fallen here from that world).
+
+**Imagery, sound & craft:** "Fallen" ties the kings to the Asuras above.
+
+**The human moment:** Power inherited from elsewhere.
+
+**Significance:** It names the Asura mothers.
+
+> वीर्यवन्तोऽवलिप्तास्ते नानारूपधरा महीम्। इमां सागरपर्यन्तां परीयुररिमर्दनाः
+
+**Translation:** "Mighty, haughty, assuming manifold forms, those crushers of foes roamed over this entire earth bounded by the sea."
+
+**What happens:** Mighty, haughty Asura-kings overrun the whole earth.
+
+**Word-by-word:** *vīryavantaḥ* (mighty) · *avalipṭāḥ* (haughty) · *nānārūpadharāḥ* (taking many forms) · *parīyuḥ* (went about).
+
+**Imagery, sound & craft:** "Many forms" echoes their animal births.
+
+**The human moment:** Pride let loose.
+
+**Significance:** It pictures the oppression to come.
+
+> ब्राह्मणान्क्षत्रियान्वैश्याञ्शुद्राश्चैवाप्यपीडयन्। अन्यानि चैव सत्वानि पीडयामासुरोजसा
+
+**Translation:** "They oppressed Brāhmaṇas, Kṣatriyas, Vaiśyas, and Śūdras alike, and by their fierce might they tormented all other living beings as well."
+
+**What happens:** All four varṇas and all creatures are oppressed.
+
+**Word-by-word:** *brāhmaṇān kṣatriyān vaiśyān śūdrān ca api apīḍayan* (they oppressed the four orders) · *anyāni satvāni* (other beings) · *pīḍayām āsuḥ ojasā* (they tormented with might).
+
+**Imagery, sound & craft:** The full list of castes shows a total tyranny.
+
+**The human moment:** No one safe.
+
+**Significance:** It justifies divine intervention.
+
+> त्रासयन्तोऽभिनिच्नन्तः सर्वभूतगणांश्च ते। विचेरुः सर्वशो राजन्महीं शतसहस्रशः
+
+**Translation:** "Terrifying and slaughtering all hosts of creatures, they wandered everywhere over the earth, O king, by the hundreds of thousands."
+
+**What happens:** They terrify and slay creatures, roaming in hundreds of thousands.
+
+**Word-by-word:** *trāsayantaḥ* (terrifying) · *abhinicnantaḥ* (cutting down) · *śatasahasraśaḥ* (by hundred-thousands).
+
+**Imagery, sound & craft:** Numbers turn cruelty into an army.
+
+**The human moment:** A world of fear.
+
+**Significance:** It magnifies the burden.
+
+> आश्रमस्थान्महर्षीश्च धर्षयन्तस्ततस्ततः। अब्रह्मण्या वीर्यमदा मत्ता मदबलेन च
+
+**Translation:** "Harassing the great sages dwelling in hermitages on every side, hostile to Brāhmaṇas, intoxicated with the pride of prowess and crazed with the strength of arrogance—"
+
+**What happens:** They harass sages in hermitages, drunk with power.
+
+**Word-by-word:** *āśramasthān maharṣīḥ dhṛṣayantaḥ* (harassing the great sages in hermitages) · *abrahmaṇyāḥ* (hostile to Brāhmaṇas) · *mattāḥ madabalena* (intoxicated by the strength of pride).
+
+**Imagery, sound & craft:** "Intoxicated" is the epic's word for hubris.
+
+**The human moment:** Sages who cannot protect themselves.
+
+**Significance:** It shows the burden has spiritual victims.
+
+> एवं वीर्यबलोत्सिक्तैरभूरियं तैर्महासुरैः। पीड्यमाना मही राजन्त्रह्माणमुपचक्रमे
+
+**Translation:** "By those great Asuras thus puffed up with valor and might, this Earth, sorely oppressed, O king, approached Brahmā."
+
+**What happens:** Oppressed Earth goes to Brahmā.
+
+**Word-by-word:** *vīryabalotsiktaiḥ* (exalted with strength) · *pīḍyamānā mahī* (the earth being oppressed) · *upacakrame* (approached).
+
+**Imagery, sound & craft:** The earth walks: a bold image of the cosmos complaining.
+
+**The human moment:** A victim seeking the highest help.
+
+**Significance:** It turns the tale toward the gods' council.
+
+> न ह्यमी भूतसत्वौघाः पन्नगाः सनगां महीम्। तदा धारयितुं शेकुराक्रान्तां दानवैर्बलात्
+
+**Translation:** "For neither those hosts of mighty earth-bearing beings nor the serpents could then sustain the mountain-laden earth, overrun by the Dānavas through force."
+
+**What happens:** Even the elephant hosts and serpents cannot hold the earth.
+
+**Word-by-word:** *bhūtasatvaughāḥ pannagāḥ* (the hosts of beings and the serpents) · *sanagām mahīm* (the earth with mountains) · *ākrāntām dānavaiḥ balāt* (overrun by the Dānavas by force).
+
+**Imagery, sound & craft:** The image of serpents bearing the earth is ancient cosmology.
+
+**The human moment:** The strongest bearers failing.
+
+**Significance:** It explains why the gods must act.
+
+> ततो मही महीपाल भारार्ता भयपीडिता। जगाम शरणं देवं सर्वभूतपितामहम्
+
+**Translation:** "Then Earth, O protector of the earth, weighed down by her burden and afflicted with fear, went for refuge to the god who is the Grandfather of all beings."
+
+**What happens:** Earth, burdened and afraid, takes refuge with Brahmā.
+
+**Word-by-word:** *bhārārtā* (pained by burden) · *bhayapīḍitā* (afflicted by fear) · *śaraṇaṃ jagāma* (went for refuge) · *sarvabhūtapītāmaham* (grandfather of all beings).
+
+**Imagery, sound & craft:** Two pains (burden and fear) make her plea urgent.
+
+**The human moment:** Fear under responsibility.
+
+**Significance:** It sets up the divine plan.
+
+> सा संवृतं महाभागैर्देवद्धिजमहर्षिभिः। ददर्श देवं ब्रह्माणं लोककर्तारमव्ययम्
+
+**Translation:** "Surrounded by greatly blessed gods, twice-born ones, and great sages, she beheld the god Brahmā, the imperishable creator of the worlds."
+
+**What happens:** Earth beholds Brahmā amid gods, brāhmaṇas, and sages.
+
+**Word-by-word:** *saṃvṛtam mahābhāgaiḥ* (surrounded by the greatly blessed) · *devadvijamaharṣibhiḥ* (by gods, twice-born, and great sages) · *lokakartāram avyayam* (the imperishable maker of worlds).
+
+**Imagery, sound & craft:** The court of Brahmā is the universe's assembly.
+
+**The human moment:** A petitioner before a great court.
+
+**Significance:** It opens the divine council.
+
+---
+
+## Story Analysis
+
+This range turns the golden age inside out. The first six verses continue the Kṛta-age litany (1.65.21–26) with small ethics of cattle and commerce, then the same crowded earth becomes a womb for Asuras (1.65.27–30). The craft pivots on one word: the earth "filled to overflowing" (1.65.26) is no longer paradise but pressure. The Asuras are not foreign invaders; they are the reborn defeated gods, taking animal and royal forms, and so the oppression of all four varṇas (1.65.34) is cosmology acted out as tyranny. The section closes on the earth walking to Brahmā (1.65.37–40), a cosmic victim seeking the highest court.
+
+## The Arc, Scene by Scene
+
+1. **1.65.21–25** — The Kṛta age's small virtues: cattle, trade, duty, seasons.
+2. **1.65.26** — The earth overflows with beings.
+3. **1.65.27–30** — Asuras are born among kings and beasts.
+4. **1.65.31–33** — Earth cannot bear herself; haughty sons of Diti and Danu overrun her.
+5. **1.65.34–36** — Oppression of all varṇas, creatures, and sages.
+6. **1.65.37–40** — Earth goes to Brahmā, and the council begins.
+
+## Character studies
+
+- **Earth (Mahī)** — the burdened sufferer who walks to the highest court (1.65.31, 37, 39).
+- **The Asuras (sons of Diti and Danu)** — defeated gods reborn as kings and beasts (1.65.28–33).
+- **The Brāhmaṇas, Kṣatriyas, Vaiśyas, Śūdras** — the four orders under a common yoke (1.65.34).
+- **The great sages** — hermits harassed in their hermitages (1.65.36).
+- **Brahmā** — the imperishable maker of worlds, court of appeal (1.65.40).
+
+## Themes
+
+- **Abundance and burden** — fullness becomes oppression (1.65.26, 31).
+- **Rebirth and karma of the gods** — the Asuras are fallen gods (1.65.28–29).
+- **Tyranny against all orders** — no varṇa escapes (1.65.34).
+- **The earth as person** — she suffers, walks, and fears (1.65.31, 37, 39).
+- **Refuge in the highest** — the earth seeks Brahmā (1.65.39–40).
+
+## What Comes Next
+
+[1.65.41–57](sambhava_1_65_41-57.md) — Brahmā's command and the gods' descent.
+
+---
+
+### Recension Note
+
+KM ch 65 ↔ BORI CE ch 58. Store print artifacts quoted verbatim (1.65.23 *धरमोंपेतानि*, 1.65.24 *धर्मों न हसते*, 1.65.26 *कृत्त्रा*, 1.65.29 *जज्जिरे*, 1.65.32 *महीपालाः*, 1.65.35 *अभिनिच्नन्तः*, 1.65.37 *राजन्त्रह्माणमुपचक्रमे*, 1.65.40 *देवद्धिजमहर्षिभिः*). Not corrected.
+
+### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.65.21–40)
+
+No missing English; no store mismatch; no gloss mismatch. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+### Embedding-Confirmed Resonances
+
+Store-computed pairs within this range fall below the 0.80 threshold; none retained. Structural resonances:
+- **1.65.26 ↔ 1.65.31** (same chapter) — the same earth: first overflowing, then unable to bear.
+- **1.65.28 ↔ 1.65.32** (same chapter) — the Daityas' fall from heaven and the sons of Diti and Danu born here.

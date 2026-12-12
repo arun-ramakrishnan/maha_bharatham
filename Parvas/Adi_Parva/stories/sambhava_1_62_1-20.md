@@ -1,0 +1,344 @@
+# Saṃbhavaparva 1.62.1–20 (Praise of the Bhārata: Frame and Colophon)
+
+> **Chain:** [« 1.61.21–40](sambhava_1_61_21-40.md) · **1.62.1–20** · [next thread »](sambhava_1_62_21-40.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 62, verses 1–20.
+> **Sanskrit:** Indra OCR even-page slices; store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-12); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 62 ↔ BORI CE ch 56; 1.62.3 carries BORI markers.
+
+## Storyline
+
+Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: never satiated by the deeds of his forebears, he wants to know why the Pāṇḍavas endured affliction, how Bhīma restrained his wrath, how Draupadī spared the Dhārtarāṣṭras with her angry gaze, how the brothers followed Yudhiṣṭhira into the dice calamity, and how Arjuna alone, with Kṛṣṇa as charioteer, sent the great armies to the world of the ancestors (1.62.1–11). Vaiśampāyana answers that the sacred narrative of Kṛṣṇa Dvaipāyana is vast and sequential; he praises Vyāsa as revered in all worlds, the son of Satyavatī. He declares the work to be one hundred thousand verses of meritorious deeds, with sub-narratives, and numbers it: two thousand chapters, one hundred sub-parvas, ninety plus ten thousand verses, gathered into eighteen parvas (1.62.12–16). Hearing it grants the abode of Brahman and equality with the gods; it equals the Vedas and is the highest of things to be heard; in it are taught worldly prosperity, desire, and the intellect poised for liberation; and the reciter who teaches it to noble, generous, truthful, non-skeptical men attains true fulfillment (1.62.17–20).
+
+## 1.62.1–11 — Janamejaya's Request [Saṃbhavaparva]
+
+**जनमेजय उवाच।**
+
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत्
+
+**Translation:** "Janamejaya said: You have narrated in brief, O best of the twice-born, the entire narrative of the Mahābhārata, the great chronicle of the Kurus."
+
+**What happens:** Janamejaya acknowledges the brief telling of the Mahābhārata.
+
+**Word-by-word:** *samāsena* (in brief) · *ākhyānam* (narrative) · *kurūṇāṃ caritam mahat* (the great chronicle of the Kurus).
+
+**Imagery, sound & craft:** The frame king is the epic's first listener, and his politeness sets the tone of the whole recitation.
+
+**The human moment:** A king wanting more of his own family's story.
+
+**Significance:** It opens the great frame of the epic.
+
+> कथां त्वनघ चित्रार्थां कथयस्व तपोधन।
+
+**Translation:** "Recount now, O sinless one rich in austerity, this story of wondrous import; an intense eagerness has arisen in me to hear it in full detail."
+
+**What happens:** He asks for the story of wondrous import in full detail.
+
+**Word-by-word:** *anagha* (sinless) · *citrārthām* (of wondrous import) · *vistara-śravaṇe* (in hearing at length) · *kautūhalam atīva* (intense eagerness).
+
+**Imagery, sound & craft:** "Wondrous import" (*citrārtha*) promises meaning, not just events.
+
+**The human moment:** The hunger of a listener.
+
+**Significance:** It licenses the epic's enormous length.
+
+> [BORI CE 1.56.1]
+
+**Translation:** "Therefore you ought to narrate this to me again at length, for I am never satiated while hearing the great deeds of my forebears."
+
+**What happens:** He asks for a full retelling, never satiated by his ancestors' deeds.
+
+**Imagery, sound & craft:** "Never satiated" is the epic's own definition of itself.
+
+**The human moment:** Love of one's family history.
+
+**Significance:** It frames the whole as a family romance.
+
+> न तत्कारणमल्पं वै धर्मज्ञा यत्र पाण्डवाः। अवध्यान्सर्वशो जच्नुः प्रशस्यन्ते च मानवैः
+
+**Translation:** "Surely no trivial cause lay behind that conflict in which the dharma-knowing Pāṇḍavas slew even the unslayable on every side, and yet are praised by humankind."
+
+**What happens:** He wonders at the great cause: the Pāṇḍavas slew the unslayable and are praised.
+
+**Word-by-word:** *na tat kāraṇam alpam* (that cause was no small thing) · *avadhān sarvataḥ jaghnuḥ* (slew the unslayable on all sides) · *prasasyante ca mānavaiḥ* (and are praised by men).
+
+**Imagery, sound & craft:** The paradox of heroic killing and praise is the epic's moral engine.
+
+**The human moment:** A descendant troubled by his ancestors' violence.
+
+**Significance:** It raises the epic's central question of dharma and war.
+
+> किमर्थ ते नरव्याघ्राः शक्ताः सन्तो ह्यनागसः। प्रयुज्यमानान्संक्रेशानक्षान्तवन्तो दुरात्मनाम्
+
+**Translation:** "Why did those tigers among men, though mighty and blameless, patiently endure the afflictions inflicted upon them by the wicked-minded?"
+
+**What happens:** Why did the mighty, blameless tiger-men endure the wicked's torments?
+
+**Word-by-word:** *śaktāḥ santaḥ* (though capable) · *anāgasaḥ* (blameless) · *saṃkleśān akṣāntavantaḥ* (endured the torments) · *durātmanām* (of the wicked).
+
+**Imagery, sound & craft:** The tiger-image contrasts with the patience.
+
+**The human moment:** The question everyone asks of the patient strong.
+
+**Significance:** It sets up the epic's ethics of endurance.
+
+> कथं नागायुतप्राणो बाहुशाली वृकोदरः। परिक्निश्यन्नपि क्रोधं धृतवान्वै द्विजोत्तम
+
+**Translation:** "How did Vṛkodara of mighty arms, endowed with the strength of ten thousand elephants, restrain his wrath even while suffering torment, O best of the twice-born?"
+
+**What happens:** How did Bhīma, strong as ten thousand elephants, hold back rage?
+
+**Word-by-word:** *nāgāyuta-prāṇaḥ* (life-force of ten thousand elephants) · *bāhuśālī* (mighty-armed) · *krodham dhṛtavān* (held back anger).
+
+**Imagery, sound & craft:** "Ten thousand elephants" is the epic's favorite measure of Bhīma.
+
+**The human moment:** The effort of not striking back.
+
+**Significance:** It singles out Bhīma's restraint as a marvel.
+
+> कथं सा द्रौपदी कृष्णा क्लिश्यमाना दुरात्मभिः। शक्ता सती धार्तराष्ट्रान्नादहत्क्रोधचक्षुषा
+
+**Translation:** "How did that Draupadī Kṛṣṇā, though tormented by the wicked and fully capable of doing so, refrain from burning the Dhārtarāṣṭras to ashes with her gaze of wrath?"
+
+**What happens:** How did Draupadī, though capable, not burn the Dhārtarāṣṭras with her angry gaze?
+
+**Word-by-word:** *klíśyamānā durātmabhiḥ* (tormented by the wicked) · *śaktā satī* (though capable) · *krodhacakṣuṣā* (with the eye of anger).
+
+**Imagery, sound & craft:** The angry gaze that could burn: the epic gives women's power a near-magical image.
+
+**The human moment:** Humiliation endured at the dice hall.
+
+**Significance:** It points forward to the great humiliation scene.
+
+> कथं व्यसनिनं द्युते पार्थौं माद्रीसुतौ तदा। अन्वयुस्ते नरव्याघ्रा बाध्यमाना दुरात्मभिः
+
+**Translation:** "How did those two Pārthas and the two sons of Mādrī—tigers among men—follow him who had fallen into the calamity of dice, even as they were harassed by the wicked?"
+
+**What happens:** How did the four brothers follow the dice-stricken one while harassed?
+
+**Word-by-word:** *vyasaninam dyūte* (afflicted in the dice game) · *anvayuḥ* (followed).
+
+**Imagery, sound & craft:** "Fallen into calamity" frames the dice as a disaster, not a game.
+
+**The human moment:** Solidarity in ruin.
+
+**Significance:** It names the dice as the epic's hinge.
+
+> कथं धर्मभृतां श्रेष्ठः सुतो धर्मस्य धर्मवित्। अन्हः परमं क्ेशं सोढवान्स युधिष्ठिरः
+
+**Translation:** "How did Yudhiṣṭhira, foremost of dharma's upholders, son of Dharma and knower of dharma, though utterly undeserving of it, endure the utmost affliction?"
+
+**What happens:** How did Yudhiṣṭhira, the dharma-king, endure the utmost affliction undeservedly?
+
+**Word-by-word:** *dharmabhṛtāṃ śreṣṭhaḥ* (foremost of dharma's upholders) · *anarhaḥ* (undeserving) · *paramaṃ kleśam sāḍhavān* (endured the utmost affliction).
+
+**Imagery, sound & craft:** The triple "dharma" is deliberate: the just man suffers most.
+
+**The human moment:** Why do the good suffer?
+
+**Significance:** It frames the epic's theodicy.
+
+> कथं च बहुलाः सेनाः पाण्डवः कृष्णसारथिः। अस्यन्नेकोऽनयत्सर्वाः पितृलोकं धनंजयः
+
+**Translation:** "And how did the Pāṇḍava Dhanañjaya, with Kṛṣṇa as his charioteer, discharging arrows all alone, send those vast armies to the world of the ancestors?"
+
+**What happens:** How did Arjuna, with Kṛṣṇa as charioteer, alone send vast armies to the ancestors' world?
+
+**Word-by-word:** *bahulāḥ senāḥ* (vast armies) · *asyañ chanekaḥ* (shooting arrows all alone) · *pitṛlokaṃ anayat* (sent to the world of the ancestors).
+
+**Imagery, sound & craft:** "To the world of the ancestors" is a euphemism for death that keeps the epic's ritual world.
+
+**The human moment:** One man against armies.
+
+**Significance:** It announces the war, compressed into a question.
+
+> एतदाचक्ष्व मे सर्वं यथावृत्तं तपोधन। यद्यद्च कृतवन्तस्ते तत्रतत्र महारथाः
+
+**Translation:** "Tell me all of this just as it happened, O rich in austerity, and everything that those great chariot-warriors accomplished in every place."
+
+**What happens:** He asks for everything, exactly as it happened, of the great chariot-warriors.
+
+**Word-by-word:** *yathāvṛttam* (as it happened) · *tatra tatra* (in every place) · *mahārathāḥ* (great chariot-warriors).
+
+**Imagery, sound & craft:** "As it happened" is the epic's truth-claim.
+
+**The human moment:** A king wanting the record, not the legend.
+
+**Significance:** It closes the frame question and opens the answer.
+
+## 1.62.12–20 — Vaiśampāyana's Answer: Praise of the Bhārata [Saṃbhavaparva]
+
+**वैशंपायन उवाच।**
+
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः
+
+**Translation:** "Vaiśampāyana said: Pause a moment, O great king; vast is the sequential scope of this sacred narrative that must be declared, as uttered by Kṛṣṇa Dvaipāyana."
+
+**What happens:** Vaiśampāyana asks for patience: the sacred narrative is vast.
+
+**Word-by-word:** *kṣaṇaṃ kuru* (wait a moment) · *vipulaḥ ayam anukramaḥ* (vast is this sequence) · *puṇyākhyānasya* (of the sacred narrative) · *kṛṣṇadvaipāyaneritaḥ* (spoken by Kṛṣṇa Dvaipāyana).
+
+**Imagery, sound & craft:** "Pause a moment" is a storyteller's wink at the epic's length.
+
+**The human moment:** A narrator measuring his breath before a long road.
+
+**Significance:** It names Vyāsa as the source.
+
+> महषेः सर्वलोकेषु पूजितस्य महात्मनः। प्रवक्ष्यामि मतं कृत्त्रं व्यासस्यामिततेजसः
+
+**Translation:** "I shall proclaim the entire doctrine of that great-souled, immeasurably radiant sage Vyāsa, who is revered throughout all the worlds."
+
+**What happens:** He will proclaim the entire doctrine of Vyāsa, revered in all worlds.
+
+**Word-by-word:** *sarvalokeṣu pūjitasya* (revered in all worlds) · *mataṃ kṛtsnam* (the entire doctrine) · *amitatejasaḥ* (of immeasurable radiance).
+
+**Imagery, sound & craft:** The honorifics stack, making the recitation an act of worship.
+
+**The human moment:** A disciple's reverence.
+
+**Significance:** It authorizes the text as sacred.
+
+> इदं शतसहस्रं हि श्लोकानां पुण्यकर्मणाम्। सत्यवत्यात्मजेनेह व्याख्यातममितौजसा
+
+**Translation:** "This work of one hundred thousand verses of meritorious deeds was expounded here by the son of Satyavatī, of boundless vigor."
+
+**What happens:** The hundred-thousand-verse work was expounded by Satyavatī's son.
+
+**Word-by-word:** *śatasahasram ślokānām* (a hundred thousand verses) · *puṇyakarmaṇām* (of meritorious deeds) · *satyavatyātmaja* (son of Satyavatī).
+
+**Imagery, sound & craft:** The number is itself a monument.
+
+**The human moment:** Pride in a colossal inheritance.
+
+**Significance:** It gives the epic's traditional size.
+
+> | उपाख्यानैः सह ज्ञेयं श्राव्यं भारतमुत्तमम्। | संक्षेपेण तु वक्ष्यामि सर्वमेतन्नराधिप
+
+**Translation:** "Together with its sub-narratives, this supreme Bhārata is to be known and heard; yet I shall first set forth all of this in due order, O ruler of men."
+
+**What happens:** The Bhārata with its sub-stories is to be heard; he will set it forth in order.
+
+**Word-by-word:** *upākhyānaiḥ saha* (with sub-narratives) · *śrāvyam* (to be heard) · *saṃkṣepeṇa* (in brief).
+
+**Imagery, sound & craft:** The epic knowingly contains other epics.
+
+**The human moment:** A teacher promising the whole while beginning.
+
+**Significance:** It shows the text's nested structure.
+
+> । अध्यायानां सह्स्रे द्वे पर्वणां शतमेव च। । श्वोकानां तु सहस्राणि नवतिश्च दशैव च। | ततोऽष्टादशभिः पर्वैः संगृहीतं महर्षिणा
+
+**Translation:** "Two thousand chapters, one hundred sub-parvas, and ninety plus ten thousand verses—all this was subsequently gathered by the great sage into eighteen parvas."
+
+**What happens:** The numbers: 2,000 chapters, 100 sub-parvas, 90+10 thousand verses, 18 parvas.
+
+**Word-by-word:** *dve sahasre adhyāyānām* (two thousand chapters) · *śataṃ parvaṇām* (a hundred sub-parvas) · *navatiś ca daśaiva ca ślokānāṃ sahasrāṇi* (ninety and ten thousand verses) · *aṣṭādaśabhiḥ parvaiḥ saṅgṛhītam* (gathered into eighteen parvas).
+
+**Imagery, sound & craft:** A colophon inside the story: the epic counts itself.
+
+**The human moment:** The satisfaction of an exact inventory.
+
+**Significance:** It is the classic Mahābhārata colophon of extent.
+
+> य इदं श्रावयेद्विद्धान्ये चेदं शृणुयुर्नराः। ते ब्रह्मणः स्थानमेत्य प्राप्नुयुदेवतुल्यताम्
+
+**Translation:** "The learned man who causes this to be heard, and those men who listen to it, attain the abode of Brahman and achieve equality with the gods."
+
+**What happens:** Reciters and listeners attain Brahman's abode and god-equality.
+
+**Word-by-word:** *śrāvayet* (causes to be heard) · *śṛṇuyuḥ* (listen) · *brahmaṇaḥ sthānam* (the abode of Brahman) · *devatulyatām* (equality with the gods).
+
+**Imagery, sound & craft:** The reward converts listening into ritual.
+
+**The human moment:** The hope of the devout.
+
+**Significance:** It explains why the epic was recited at sacrifices.
+
+> इदं हि वेदैः समितं पवित्रमपि चोत्तमम्। शराव्याणामुत्तमं चेदं पुराणमृषिसंस्तुतम्
+
+**Translation:** "For this work is equal to the Vedas, sanctifying and supreme; among all things worthy to be heard, this ancient chronicle is the highest, extolled by the seers."
+
+**What happens:** Equal to the Vedas, purifying, supreme among things to be heard, praised by seers.
+
+**Word-by-word:** *vedaiḥ samitam* (equal to the Vedas) · *pavitram* (purifying) · *śrāvyāṇāṃ uttamam* (highest of things to be heard) · *pūrāṇam ṛṣisaṃstutam* (ancient chronicle praised by seers).
+
+**Imagery, sound & craft:** The epic claims Vedic status for itself.
+
+**The human moment:** A community's pride in its story.
+
+**Significance:** It marks the epic's self-understanding as a fifth Veda.
+
+> अस्मिन्नर्थश्च कामश्च निखिलेनोपदेक्ष्यते। इतिहासे महापुण्ये बुद्द्धिश्च परिनैष्ठिकी
+
+**Translation:** "In this exceedingly meritorious history are completely taught worldly prosperity and desire, as well as the intellect poised for final liberation."
+
+**What happens:** In it are taught all of prosperity and desire, and the intellect poised for liberation.
+
+**Word-by-word:** *arthaś ca kāmaś ca* (prosperity and desire) · *nihilena upadekṣyate* (fully taught) · *buddhiḥ ca parinaiṣṭhikī* (and the intellect fixed on the final goal).
+
+**Imagery, sound & craft:** It quietly adds liberation to the classic pair of aims.
+
+**The human moment:** A text that claims to teach everything worth wanting.
+
+**Significance:** It states the epic's scope of knowledge.
+
+> अक्षुद्रान्दानशीलांश्च सत्यशीलाननास्तिकान्। कार्ष्णं वेदमिमं विद्धाञ्छ्रावयित्वाऽर्थमश्चुते
+
+**Translation:** "By reciting this Veda of Kṛṣṇa to men who are noble, generous, truthful, and free of skepticism, a learned reciter attains true fulfillment."
+
+**What happens:** Reciting the Veda of Kṛṣṇa to noble, generous, truthful, non-skeptical men wins true fulfillment.
+
+**Word-by-word:** *akṣudrān* (not petty) · *dānaśīlān* (generous) · *satyasīlān* (truthful) · *anāstikān* (free of skepticism) · *kārṣṇaṃ vedam imam* (this Veda of Kṛṣṇa) · *arthaṃ aśnute* (attains the goal).
+
+**Imagery, sound & craft:** The audience is a moral filter: only the worthy should hear.
+
+**The human moment:** A teacher choosing his listeners.
+
+**Significance:** It closes the range with the epic's conditions for benefit.
+
+---
+
+## Story Analysis
+
+This short chapter is pure frame and colophon: no events, only the king's hunger and the bard's answer. Janamejaya's questions (1.62.1–11) form a mini-table of contents for the whole epic: patience (Bhīma, Draupadī, Yudhiṣṭhira), dice, and war (Arjuna). Vaiśampāyana's reply (1.62.12–20) is the epic praising itself: its size (100,000 verses, 2,000 chapters, 18 parvas), its sanctity (equal to the Vedas), and its audience (the noble non-skeptic). The idiom is priestly and precise, and the effect is to turn the recitation into a ritual whose reward is Brahman's abode. For the story-renderer, the chapter is a hinge: it closes the Āstīka program and opens the Saṃbhavaparva's long account of origins.
+
+## The Arc, Scene by Scene
+
+1. **1.62.1–3** — Janamejaya asks for the full telling, never satiated.
+2. **1.62.4–11** — The questions: patience of the Pāṇḍavas, Bhīma's wrath, Draupadī's gaze, the dice, Yudhiṣṭhira's suffering, Arjuna's war.
+3. **1.62.12–16** — Vaiśampāyana: vast is the sequence; the work of 100,000 verses; the colophon numbers.
+4. **1.62.17–20** — The merit of hearing; equality with the Vedas; the aims taught; the worthy audience.
+
+## Character studies
+
+- **Janamejaya** — the eager heir who wants the full story of his line (1.62.1–11).
+- **Vaiśampāyana** — the bard-disciple who weighs the telling and praises the source (1.62.12–20).
+- **Vyāsa (Kṛṣṇa Dvaipāyana)** — the unseen author, son of Satyavatī, extolled as universal (1.62.13–14).
+
+## Themes
+
+- **Story and memory** — the king's hunger for his own history (1.62.1–11).
+- **Scale as sanctity** — the numbers of the epic as a monument (1.62.14–16).
+- **The fifth Veda** — the epic claiming Vedic equality and merit (1.62.17–19).
+- **The worthy listener** — the moral conditions of hearing (1.62.20).
+
+## What Comes Next
+
+[1.62.21–40](sambhava_1_62_21-40.md) — the praise continues.
+
+---
+
+### Recension Note
+
+KM ch 62 ↔ BORI CE ch 56. 1.62.3 in the store carries BORI CE markers (1.56.1–2) instead of the KM cell; the store text follows (स भवान्विस्तरेणेमां…). Store print artifacts quoted verbatim (1.62.4 *जच्नुः* for *jaghnuḥ*, 1.62.5 *संक्रेशान्*, 1.62.6 *परिक्निश्यन्*, 1.62.9 *अन्हः परमं क्ेशं*, 1.62.12 leading dandas and pipes, 1.62.16 *सह्स्रे*/*श्वोकानां*, 1.62.18 *शराव्याणाम्*, 1.62.20 *विद्धाञ्छ्रावयित्वाऽर्थमश्चुते*). Not corrected.
+
+### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.62.1–20)
+
+No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9). Verse 3 store cell carries BORI CE markers; the BORI cell follows inside the same store cell.
+
+### Embedding-Confirmed Resonances
+
+Store-computed pairs within this range fall below the 0.80 threshold; none retained. Structural resonances:
+- **1.62.14 ↔ 1.62.16** — the same extent (100,000 verses) stated twice: once as merit, once as colophon.
+- **1.61.1 ↔ 1.62.12** (adjacent) — two invocations by Vaiśampāyana, the first opening the Āstīka frame, the second the Bhārata praise.

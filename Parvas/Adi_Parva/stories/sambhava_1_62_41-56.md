@@ -1,0 +1,289 @@
+# Saṃbhavaparva 1.62.41–56 (The Name Mahābhārata and the Final Blessing)
+
+> **Chain:** [« 1.62.21–40](sambhava_1_62_21-40.md) · **1.62.41–56** · [next thread »](sambhava_1_63_1-20.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 62, verses 41–56.
+> **Sanskrit:** Indra OCR even-page slices; store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-12); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 62 ↔ BORI CE ch 56.
+
+## Storyline
+
+The praise concludes with the meaning of the name. Whatever sin a man commits by day through senses or mind, knowingly or not, all melts away on merely hearing this narrative: because it recounts the great birth of the Bharatas, it is called the Mahābhārata; and he who knows this etymology is freed from all sins (1.62.41–43). Recited, it releases mortals from great sin; in three years the illustrious Kṛṣṇa Dvaipāyana uttered it, ever vigilant, pure, and able, abiding in austerity and vows, from the very beginning (1.62.44–45). Therefore it should be heard by brāhmaṇas of firm vows: those who cause it to be heard and those who listen need never grieve over deeds done or undone (1.62.46–47). The man desiring dharma should hear the whole; even heaven does not give such contentment as hearing this (1.62.48–49). Hearing with faith and virtue, and reciting it, brings the merit of both the Rājasūya and Aśvamedha sacrifices (1.62.50). As the ocean and Meru are famed treasuries of jewels, so is the Bhārata (1.62.51). It is equal to the Vedas, pure, supreme, pleasant to the ear, and fostering noble character (1.62.52). He who gifts this Bhārata to a reciter has gifted the whole ocean-girdled earth (1.62.53). Then the address to Janamejaya: hear this divine, joy-giving narrative for merit and victory (1.62.54); through three unremitting years the sage composed it (1.62.55); hear it as I proclaim it (1.62.56).
+
+## 1.62.41–50 — The Etymology and the Merit [Saṃbhavaparva]
+
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत्
+
+**Translation:** "Whatever sin a man commits by day through his senses or his mind, whether knowingly or unknowingly,"
+
+**What happens:** Sin done by senses or mind, knowingly or not.
+
+**Word-by-word:** *enaḥ* (sin) · *indriyair manasā api vā* (by the senses or the mind) · *jñānāt ajñānato vā* (knowingly or unknowingly).
+
+**Imagery, sound & craft:** "Knowingly or unknowingly" covers the careless as well as the culpable.
+
+**The human moment:** Everyone does wrong without meaning to.
+
+**Significance:** It widens the promise's audience to all.
+
+> तन्महाभारताख्यानं श्रुत्वैव प्रविलीयते। भरतानां महञ्जन्म महाभारतमुच्यते
+
+**Translation:** "all of it melts away upon merely hearing this Mahābhārata narrative. Because it recounts the great birth of the Bharatas, it is called the Mahābhārata."
+
+**What happens:** All melts away on hearing it; the name means "the great birth of the Bharatas."
+
+**Word-by-word:** *mahābhāratākhyānam* (the narrative called Mahābhārata) · *śrutvaiva praviliyate* (melts away just on hearing) · *bharatānāṃ mahat janma* (the great birth of the Bharatas).
+
+**Imagery, sound & craft:** The melting image makes sin a substance, and hearing a fire.
+
+**The human moment:** Relief at being cleansed.
+
+**Significance:** It gives the epic's name-etymology.
+
+> निरुक्तमस्य यो वेद सर्वपापैः प्रमुच्यते। भरतानां महञ्जन्म महाभारतमुच्यते
+
+**Translation:** "He who knows the etymology of this name is freed from all sins; because it recounts the great birth of the Bharatas, it is called the Mahābhārata."
+
+**What happens:** Knowing this etymology frees from all sins; the name is repeated.
+
+**Word-by-word:** *niruktam asya yaḥ veda* (who knows its etymology) · *sarvapāpaiḥ pramucyate* (freed from all sins).
+
+**Imagery, sound & craft:** The refrained line "bharatānāṃ mahat janma…" acts like a chorus.
+
+**The human moment:** The satisfaction of understanding a name.
+
+**Significance:** It adds knowledge to hearing as a path of merit.
+
+> । महतो ह्योनसो मर्त्यान्मोचयेदनुकीर्तितः। 1 त्रिभिर्वर्षर्महाभागः कृष्णद्वैपायनोऽब्रवीत्
+
+**Translation:** "When recited and celebrated, it releases mortals from great sin. In three years the illustrious Kṛṣṇa Dvaipāyana uttered it;"
+
+**What happens:** Recited, it releases from great sin; in three years Vyāsa uttered it.
+
+**Word-by-word:** *mahataḥ enasaḥ martyān mocayet* (frees mortals from great sin) · *anukīrtitaḥ* (when celebrated) · *tribhiḥ varṣaiḥ* (in three years).
+
+**Imagery, sound & craft:** "Three years" humanizes the colossal text: even a sage labors.
+
+**The human moment:** The long work of a lifetime's telling.
+
+**Significance:** It grounds the epic's size in effort.
+
+> 1 नित्योत्थितः शुचिः शक्तो महाभारतमादितः। | तपोनियममास्थाय कृतमेतन्महर्षिणा
+
+**Translation:** "ever vigilant, pure, and capable, abiding in austerity and disciplined vows, the great sage composed this Mahābhārata from the very beginning."
+
+**What happens:** The great sage, ever awake and pure, made it under austerity and vows.
+
+**Word-by-word:** *nityotthitaḥ* (ever arisen/vigilant) · *śuciḥ śaktaḥ* (pure, capable) · *taponiyamam āsthāya* (resorting to austerity and discipline).
+
+**Imagery, sound & craft:** The portrait of the sage at work is itself a small story.
+
+**The human moment:** Discipline behind a masterpiece.
+
+**Significance:** It explains why the text is holy: it was made under vow.
+
+> । तस्मान्नियमसंयुक्तैः श्रोतव्यं ब्राह्मणैरिदम्। | कृष्णप्रोक्तामिमां पुण्यां भारतीमुत्तमां कथाम्
+
+**Translation:** "Therefore this sacred, supreme Bhārata tale proclaimed by Kṛṣṇa should be heard by brāhmaṇas observing disciplined vows."
+
+**What happens:** Brāhmaṇas of vows should hear this sacred Bhārata tale told by Kṛṣṇa (Vyāsa).
+
+**Word-by-word:** *niyamasaṃyuktaiḥ brāhmaṇaiḥ* (by brāhmaṇas joined to vows) · *kṛṣṇaproktām* (proclaimed by Kṛṣṇa) · *bhāratīm uttamām kathām* (the supreme Bhārata tale).
+
+**Imagery, sound & craft:** "Kṛṣṇa-proclaimed" is an unusual attribution for Vyāsa.
+
+**The human moment:** A sacred text meeting a prepared reader.
+
+**Significance:** It shows the epic's ritual audience.
+
+> 1 श्रावयिष्यन्ति ये विप्रा ये च श्रोष्यन्ति मानवाः। | सर्वथा वर्तमाना वै न ते शोच्याः कृताकृतैः
+
+**Translation:** "Those brāhmaṇas who shall cause it to be heard, and those men who shall listen to it—however they may fare in life—need never grieve over deeds done or undone."
+
+**What happens:** Reciters and listeners need never grieve over what they did or didn't do.
+
+**Word-by-word:** *śrāvayiṣyanti* (will cause to be heard) · *śroṣyanti* (will hear) · *sarvathā vartamānāḥ* (faring in every way) · *na te śocyāḥ* (they are not to be mourned).
+
+**Imagery, sound & craft:** The promise touches the epic's deepest fear: regret.
+
+**The human moment:** Forgiveness for a life's mistakes.
+
+**Significance:** It is the epic's consolation.
+
+> | नरेण धर्मकामेन सर्वः श्रोतव्य इत्यपि। | निखिलेनेतिहासोऽयं ततः सिन्द्धिमवाप्रुयात्
+
+**Translation:** "A man desirous of dharma should hear this entire history in full; thereby he shall attain spiritual perfection."
+
+**What happens:** A dharma-desiring man should hear all of it and attain perfection.
+
+**Word-by-word:** *dharmakāmena* (desiring dharma) · *sarvaḥ śrotavyaḥ* (should be entirely heard) · *siddhim avāpnuyāt* (attains perfection).
+
+**Imagery, sound & craft:** "In full" stresses completeness of listening.
+
+**The human moment:** The patience of a real listener.
+
+**Significance:** It justifies the epic's length as a discipline.
+
+> | न तां स्वर्गगति प्राप्य तुष्टिं प्राप्नोति मानवः। यां श्रुत्वैवं महापुण्यमितिहासमुपाश्चुते
+
+**Translation:** "Even upon attaining the path to heaven, a mortal does not experience such contentment as he enjoys upon hearing this exceedingly sacred history."
+
+**What happens:** Heaven's contentment does not equal hearing this history.
+
+**Word-by-word:** *svargagatim prāpya* (having attained the path to heaven) · *na tāṃ tuṣṭim prāpnoti* (does not attain that contentment) · *mahāpuṇyam itihāsam* (the very meritorious history).
+
+**Imagery, sound & craft:** An audacious claim: story beats paradise.
+
+**The human moment:** The joy of a good tale.
+
+**Significance:** It shows how highly the tradition placed the epic.
+
+> । शृण्वञ्श्राद्द्धः पुण्यशीलः श्रावयंश्चेदमद्भुतम्। | नरः फलमवाप्रोति राजसूयाश्वमेधयोः
+
+**Translation:** "Hearing and reciting this wondrous work with faith and virtuous conduct, a man obtains the merit of both the Rājasūya and the Aśvamedha sacrifices."
+
+**What happens:** Hearing and reciting it with faith wins the merit of Rājasūya and Aśvamedha.
+
+**Word-by-word:** *śṛṇvan śraddhaḥ* (hearing with faith) · *śrāvayan ca* (and causing to hear) · *phalam avāpnoti rājasūyāśvamedhayoḥ* (obtains the fruit of Rājasūya and Aśvamedha).
+
+**Imagery, sound & craft:** The two great royal sacrifices as a yardstick for listening.
+
+**The human moment:** Devotion as a substitute for wealth.
+
+**Significance:** It shows the epic's economy of merit.
+
+## 1.62.51–56 — The Jewel, the Gift, and the Invitation [Saṃbhavaparva]
+
+> यथा समुद्रो भगवान्यथा मेरुर्महागिरिः। उभौ ख्यातौ रत्रनिधी तथा भारतमुच्यते
+
+**Translation:** "Just as the blessed ocean and the great mountain Meru are both famed as treasuries of jewels, even so is the Bhārata declared to be."
+
+**What happens:** As ocean and Meru are jewel-treasuries, so is the Bhārata.
+
+**Word-by-word:** *samudraḥ bhagavān* (the blessed ocean) · *meruḥ mahāgiriḥ* (great mountain Meru) · *ratnanidhī* (jewel-treasuries) · *tathā bhāratam ucyate* (so is the Bhārata called).
+
+**Imagery, sound & craft:** The cosmic geography (ocean, Meru) becomes a metaphor for literary wealth.
+
+**The human moment:** Wonder at abundance.
+
+**Significance:** It pictures the epic as a treasure-house.
+
+> ।इदं हि वेदैः समितं पवित्रमपि चोत्तमम्। । श्राव्यं श्रुतिसुखं चैव पावनं शीलवर्धनम्
+
+**Translation:** "For this is equal to the Vedas, sanctifying and supreme, worthy to be heard, pleasant to the ear, purifying, and fostering noble character."
+
+**What happens:** Equal to the Vedas, supreme, pleasant, purifying, character-building.
+
+**Word-by-word:** *vedaiḥ samitam* (equal to the Vedas) · *pavitram* (purifying) · *śrutisukham* (pleasant to the ear) · *pāvanaṃ śīlavardhanam* (purifying, character-increasing).
+
+**Imagery, sound & craft:** A cluster of adjectives, each a promise.
+
+**The human moment:** The pleasure of listening.
+
+**Significance:** It balances ritual power with aesthetic delight.
+
+> 1 य इदं भारतं राजन्वाचकाय प्रयच्छति। | तेन सर्वा मही दत्ता भवेत्सागरमेखला
+
+**Translation:** "He who gifts this Bhārata to a reciter, O king, has thereby gifted the entire ocean-girdled earth."
+
+**What happens:** Gifting the Bhārata to a reciter equals gifting the whole earth.
+
+**Word-by-word:** *vācakāya prayacchati* (gives to a reciter) · *sarvā mahī dattā* (all the earth given) · *sāgaramekhalā* (ocean-girdled).
+
+**Imagery, sound & craft:** "Ocean-girdled earth" is the epic's favorite image for the world.
+
+**The human moment:** The generosity of giving a book.
+
+**Significance:** It elevates textual patronage above royal giving.
+
+> | पारिक्षित कथां दिव्यां पुण्याय विजयाय च। । कथ्यमानां मया कृत्त्रां शृणु हर्षकरीमिमाम्
+
+**Translation:** "O son of Parikṣit, hear this entire divine, joy-giving narrative being recounted by me for merit and for victory."
+
+**What happens:** Janamejaya is addressed: hear this divine, joy-giving tale for merit and victory.
+
+**Word-by-word:** *pārikṣita* (O son of Parikṣit) · *divyām* (divine) · *puṇyāya vijayāya ca* (for merit and victory) · *harṣakarīm* (joy-giving).
+
+**Imagery, sound & craft:** The vocative pulls the frame back into the present of the telling.
+
+**The human moment:** A storyteller turning to his listener.
+
+**Significance:** It bridges colophon and story.
+
+> त्रिभिर्व्षैः सदोत्थायी कृष्णद्वैपायनो मुनिः। महाभारतमाख्यानं कृतवानिदमद्भुतम्
+
+**Translation:** "Through three years of unremitting diligence, the sage Kṛṣṇa Dvaipāyana composed this wondrous narrative of the Mahābhārata."
+
+**What happens:** In three years of unremitting effort the sage made this wondrous epic.
+
+**Word-by-word:** *tribhiḥ varṣaiḥ* (three years) · *sadotthāyī* (ever rising to work) · *adbhutam* (wondrous).
+
+**Imagery, sound & craft:** The repetition of "three years" (also 1.62.44) stamps the fact.
+
+**The human moment:** The cost of great work.
+
+**Significance:** It closes the praise with the maker's labor.
+
+> । शृणु कीर्तयतस्तन्म इतिहासं पुरातनम्
+
+**Translation:** "Hear therefore this ancient history as I proclaim it to you."
+
+**What happens:** Hear this ancient history as I tell it.
+
+**Word-by-word:** *kīrtayataḥ* (as I proclaim) · *itihāsam purātanam* (ancient history).
+
+**Imagery, sound & craft:** A simple pivot from praise to narration.
+
+**The human moment:** The invitation everyone has heard from a storyteller.
+
+**Significance:** It ends the praise and begins the Saṃbhavaparva proper.
+
+---
+
+## Story Analysis
+
+These sixteen verses are the epic's coda of praise, and their craft is that of a ritual invitation. The name-etymology (1.62.41–43) is the intellectual heart: "Mahābhārata" explained as "the great birth of the Bharatas," with knowledge of the etymology itself saving. The motif of three years (1.62.44, 55) repeated at both ends gives the chapter a frame of labor. The promises escalate from sin-removal to sacrifice-merit to the gift of the earth, and then abruptly soften into "hear this joy-giving tale" (1.62.54): the colophon turns back into a story. The tone is liturgical but not cold; the images of the ocean and Meru (1.62.51) and the repeated "melt away" (1.62.42) keep it sensory. This is the epic imagining its own hearers and blessing them.
+
+## The Arc, Scene by Scene
+
+1. **1.62.41–43** — Sin melts; the name explained twice.
+2. **1.62.44–45** — Three years; the sage's austerity.
+3. **1.62.46–49** — Vowed hearers; no grief; perfection; more than heaven.
+4. **1.62.50–53** — Sacrifice-merit; the jewel-treasury; Veda-equality; the gift of the earth.
+5. **1.62.54–56** — The address to Janamejaya: hear it for merit and victory.
+
+## Character studies
+
+- **Kṛṣṇa Dvaipāyana (Vyāsa)** — ever vigilant, pure, austere: the sage as worker (1.62.44–45, 55).
+- **Janamejaya (Pārikṣita)** — the addressed king, invited into the tale (1.62.54).
+- **The reciter and hearer** — a pair whose merit is inseparable (1.62.47, 50, 53).
+- **The brāhmaṇa** — the vowed custodian of the epic's transmission (1.62.46).
+
+## Themes
+
+- **The name as teaching** — etymology as a path of merit (1.62.41–43).
+- **Labor and sanctity** — three years of unremitting work (1.62.44–45, 55).
+- **Consolation** — no grief over deeds done or undone (1.62.47).
+- **The treasure of story** — ocean and Meru as metaphors (1.62.51).
+- **Gift and merit** — the earth for a book (1.62.53).
+
+## What Comes Next
+
+[1.63.1–20](sambhava_1_63_1-20.md) — the Saṃbhavaparva proper: the solar and lunar lineages and the seer lines.
+
+---
+
+### Recension Note
+
+KM ch 62 ↔ BORI CE ch 56. Store print artifacts quoted verbatim (1.62.41 *अह्वा*, 1.62.44 *त्रिभिर्वर्षर्महाभागः*, 1.62.48 *सिन्द्धिमवाप्रुयात्*, 1.62.50 *श्राद्द्धः*, 1.62.51 *रत्रनिधी*, 1.62.55 *त्रिभिर्व्षैः सदोत्थायी*). Not corrected.
+
+### Pipeline Note (2026-12-12, helpers/render_extract.py, range 1.62.41–56)
+
+No missing English; no store mismatch; no gloss mismatch. Extract preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+### Embedding-Confirmed Resonances
+
+Store-computed pairs within this range fall below the 0.80 threshold; none retained. Structural resonances:
+- **1.62.42 ↔ 1.62.43** — the same name-etymology twice: first as hearing, then as understanding.
+- **1.62.44 ↔ 1.62.55** (same chapter) — "three years" repeated at frame start and end.

@@ -282,163 +282,156 @@ Recension note / Embedding-confirmed resonances).
 | Range | Status | File |
 |---|---|---|
 | 1.42.1–20 | ✅ | astika_1_42_1-20.md |
-| 1.42.21–43 | ✅ | astika_1_42_21-43.md |
-| 1.42.41–43 | ⏳ | astika_1_42_41-43.md |
+| 1.42.21–40 | ✅ | astika_1_42_21-40.md |
+| 1.42.41–43 | ✅ | astika_1_42_41-43.md |
 
 ## Adhyay 43 āstīkaparva — DUEL OF TAKṢAKA & KAŚYAPA AND THE FATAL BITE OF KING PARĪKṢIT (1–39)
 | Range | Status | File |
 |---|---|---|
-| 1.43.1–20 | ⏳ | astika_1_43_1-20.md |
-| 1.43.21–39 | ⏳ | astika_1_43_21-39.md |
+| 1.43.1–20 | ✅ | astika_1_43_1-20.md |
+| 1.43.21–39 | ✅ | astika_1_43_21-39.md |
 
 ## Adhyay 44 āstīkaparva — CONSECRATION OF KING JANAMEJAYA & HIS MARRIAGE TO VAPUṢṬAMĀ (1–11)
 | Range | Status | File |
 |---|---|---|
-| 1.44.1–11 | ⏳ | astika_1_44_1-11.md |
+| 1.44.1–11 | ✅ | astika_1_44_1-11.md |
 
 ## Adhyay 45 āstīkaparva — JARATKĀRU BEHOLDS HIS SUSPENDED ANCESTORS & HEARS THEIR PLEA (1–34)
 | Range | Status | File |
 |---|---|---|
-| 1.45.1–20 | ⏳ | astika_1_45_1-20.md |
-| 1.45.21–34 | ⏳ | astika_1_45_21-34.md |
+| 1.45.1–20 | ✅ | astika_1_45_1-20.md |
+| 1.45.21–34 | ✅ | astika_1_45_21-34.md |
 
 ## Adhyay 46 āstīkaparva — JARATKĀRU’S QUEST FOR A NAMESAKE BRIDE (1–23)
 | Range | Status | File |
 |---|---|---|
-| 1.46.1–20 | ⏳ | astika_1_46_1-20.md |
-| 1.46.21–23 | ⏳ | astika_1_46_21-23.md |
+| 1.46.1–20 | ✅ | astika_1_46_1-20.md |
+| 1.46.21–23 | ✅ | astika_1_46_21-23.md |
 
 ## Adhyay 47 āstīkaparva — MARRIAGE OF JARATKĀRU, CONCEPTION OF ĀSTĪKA & THE SAGE’S DEPARTURE (1–43)
 | Range | Status | File |
 |---|---|---|
-| 1.47.1–20 | ⏳ | astika_1_47_1-20.md |
-| 1.47.21–40 | ⏳ | astika_1_47_21-40.md |
-| 1.47.41–43 | ⏳ | astika_1_47_41-43.md |
+| 1.47.1–20 | ✅ | astika_1_47_1-20.md |
+| 1.47.21–43 | ✅ | astika_1_47_21-43.md |
 
 ## Adhyay 48 āstīkaparva — VĀSUKI CONSOLES HIS SISTER, BIRTH OF ĀSTĪKA & ETYMOLOGY OF HIS NAME (1–22)
 | Range | Status | File |
 |---|---|---|
-| 1.48.1–20 | ⏳ | astika_1_48_1-20.md |
-| 1.48.21–22 | ⏳ | astika_1_48_21-22.md |
+| 1.48.1–22 | ✅ | astika_1_48_1-22.md |
 
 ## Adhyay 49 āstīkaparva — JANAMEJAYA QUESTIONS HIS MINISTERS ON HIS FATHER’S DEATH (1–31)
 | Range | Status | File |
 |---|---|---|
-| 1.49.1–20 | ⏳ | astika_1_49_1-20.md |
-| 1.49.21–31 | ⏳ | astika_1_49_21-31.md |
+| 1.49.1–20 | ✅ | astika_1_49_1-20.md |
+| 1.49.21–31 | ✅ | astika_1_49_21-31.md |
 
 ## Adhyay 50 āstīkaparva — THE WOODCUTTER’S WITNESS TO TAKṢAKA & KAŚYAPA IN THE FOREST (1–55)
 | Range | Status | File |
 |---|---|---|
-| 1.50.1–20 | ⏳ | astika_1_50_1-20.md |
-| 1.50.21–40 | ⏳ | astika_1_50_21-40.md |
-| 1.50.41–55 | ⏳ | astika_1_50_41-55.md |
+| 1.50.1–20 | ✅ | astika_1_50_1-20.md |
+| 1.50.21–40 | ✅ | astika_1_50_21-40.md |
+| 1.50.41–55 | ✅ | astika_1_50_41-55.md |
 
 ## Adhyay 51 āstīkaparva — JANAMEJAYA’S VOW OF THE SNAKE SACRIFICE & RITUAL CONSECRATION (1–17)
 | Range | Status | File |
 |---|---|---|
-| 1.51.1–17 | ⏳ | astika_1_51_1-17.md |
+| 1.51.1–17 | ✅ | astika_1_51_1-17.md |
 
 ## Adhyay 52 āstīkaparva — THE SERPENTS PLUNGE HELPLESSLY INTO THE SACRIFICIAL FIRE (1–11)
 | Range | Status | File |
 |---|---|---|
-| 1.52.1–11 | ⏳ | astika_1_52_1-11.md |
+| 1.52.1–11 | ✅ | astika_1_52_1-11.md |
 
 ## Adhyay 53 āstīkaparva — THE OFFICIATING PRIESTS, INDRA’S SHELTER OF TAKṢAKA & VĀSUKI’S ALARM (1–26)
 | Range | Status | File |
 |---|---|---|
-| 1.53.1–20 | ⏳ | astika_1_53_1-20.md |
-| 1.53.21–26 | ⏳ | astika_1_53_21-26.md |
+| 1.53.1–26 | ✅ | astika_1_53_1-26.md |
 
 ## Adhyay 54 āstīkaparva — ĀSTĪKA CONSOLES VĀSUKI & PROCEEDS TO THE SNAKE SACRIFICE (1–30)
 | Range | Status | File |
 |---|---|---|
-| 1.54.1–20 | ⏳ | astika_1_54_1-20.md |
-| 1.54.21–30 | ⏳ | astika_1_54_21-30.md |
+| 1.54.1–30 | ✅ | astika_1_54_1-30.md |
 
 ## Adhyay 55 āstīkaparva — ĀSTĪKA’S ELOQUENT PRAISE OF KING JANAMEJAYA’S SACRIFICE (1–17)
 | Range | Status | File |
 |---|---|---|
-| 1.55.1–17 | ⏳ | astika_1_55_1-17.md |
+| 1.55.1–17 | ✅ | astika_1_55_1-17.md |
 
 ## Adhyay 56 āstīkaparva — JANAMEJAYA GRANTS A BOON TO ĀSTĪKA AS TAKṢAKA HANGS IN MIDAIR (1–27)
 | Range | Status | File |
 |---|---|---|
-| 1.56.1–20 | ⏳ | astika_1_56_1-20.md |
-| 1.56.21–27 | ⏳ | astika_1_56_21-27.md |
+| 1.56.1–27 | ✅ | astika_1_56_1-27.md |
 
 ## Adhyay 57 āstīkaparva — ENUMERATION OF THE SERPENTS CONSUMED IN THE SNAKE SACRIFICE (1–24)
 | Range | Status | File |
 |---|---|---|
-| 1.57.1–20 | ⏳ | astika_1_57_1-20.md |
-| 1.57.21–24 | ⏳ | astika_1_57_21-24.md |
+| 1.57.1–24 | ✅ | astika_1_57_1-24.md |
 
 ## Adhyay 58 āstīkaparva — ĀSTĪKA HALTS THE SNAKE SACRIFICE, RECEIVES THE SERPENTS’ BOON & CLOSE OF ĀSTĪKAPARVA (1–34)
 | Range | Status | File |
 |---|---|---|
-| 1.58.1–20 | ⏳ | astika_1_58_1-20.md |
-| 1.58.21–34 | ⏳ | astika_1_58_21-34.md |
+| 1.58.1–34 | ✅ | astika_1_58_1-34.md |
 
 ## Adhyay 59 āstīkaparva — ŚAUNAKA REQUESTS THE MAHĀBHĀRATA & SAUTI’S PLEDGE (1–10)
 | Range | Status | File |
 |---|---|---|
-| 1.59.1–10 | ⏳ | astika_1_59_1-10.md |
+| 1.59.1–10 | ✅ | astika_1_59_1-10.md |
 
 ## Adhyay 60 āstīkaparva — VYĀSA’S ARRIVAL AT THE SNAKE SACRIFICE & COMMISSIONING OF VAIŚAṂPĀYANA (1–24)
 | Range | Status | File |
 |---|---|---|
-| 1.60.1–20 | ⏳ | astika_1_60_1-20.md |
-| 1.60.21–24 | ⏳ | astika_1_60_21-24.md |
+| 1.60.1–20 | ✅ | astika_1_60_1-20.md |
+| 1.60.21–24 | ✅ | astika_1_60_21-24.md |
 
 ## Adhyay 61 Saṃbhavaparva — VAIŚAṂPĀYANA’S CONCISE EPITOME OF THE MAHĀBHĀRATA (1–58)
 | Range | Status | File |
 |---|---|---|
-| 1.61.1–20 | ⏳ | sambhava_1_61_1-20.md |
-| 1.61.21–40 | ⏳ | sambhava_1_61_21-40.md |
-| 1.61.41–58 | ⏳ | sambhava_1_61_41-58.md |
+| 1.61.1–20 | ✅ | sambhava_1_61_1-20.md |
+| 1.61.21–40 | ✅ | sambhava_1_61_21-40.md |
+| 1.61.41–58 | ✅ | sambhava_1_61_41-58.md |
 
 ## Adhyay 62 Saṃbhavaparva — BHĀRATA-PRAŚAṂSĀ THE GREATNESS & FRUITS OF HEARING THE MAHĀBHĀRATA (1–56)
 | Range | Status | File |
 |---|---|---|
-| 1.62.1–20 | ⏳ | sambhava_1_62_1-20.md |
-| 1.62.21–40 | ⏳ | sambhava_1_62_21-40.md |
-| 1.62.41–56 | ⏳ | sambhava_1_62_41-56.md |
+| 1.62.1–20 | ✅ | sambhava_1_62_1-20.md |
+| 1.62.21–40 | ✅ | sambhava_1_62_21-40.md |
+| 1.62.41–56 | ✅ | sambhava_1_62_41-56.md |
 
 ## Adhyay 63 Saṃbhavaparva — THE PROSE GENEALOGY OF THE PŪRU DYNASTY (BORI CE 1.90) (1–89)
 | Range | Status | File |
 |---|---|---|
-| 1.63.1–20 | ⏳ | sambhava_1_63_1-20.md |
-| 1.63.21–40 | ⏳ | sambhava_1_63_21-40.md |
-| 1.63.41–60 | ⏳ | sambhava_1_63_41-60.md |
-| 1.63.61–80 | ⏳ | sambhava_1_63_61-80.md |
-| 1.63.81–89 | ⏳ | sambhava_1_63_81-89.md |
+| 1.63.1–20 | ✅ | sambhava_1_63_1-20.md |
+| 1.63.21–40 | ✅ | sambhava_1_63_21-40.md |
+| 1.63.41–60 | ✅ | sambhava_1_63_41-60.md |
+| 1.63.61–80 | ✅ | sambhava_1_63_61-80.md |
+| 1.63.81–89 | ✅ | sambhava_1_63_81-89.md |
 
-## Adhyay 64 Saṃbhavaparva — SYNOPSIS OF THE UPARICARA, VYĀSA & BHĪṢMA BIRTH-NARRATIVES (1–0)
+## Adhyay 64 Saṃbhavaparva — SYNOPSIS OF THE UPARICARA, VYĀSA & BHĪṢMA BIRTH-NARRATIVES (1–1)
 | Range | Status | File |
 |---|---|---|
-| 1.64.1–— | ⚠️ | synopsis only, no render target (Southern editorial synopsis; no SK verses) |
+| 1.64.1 | N/A | synopsis only, no render target (Southern editorial synopsis; no SK verses) |
 
 ## Adhyay 65 Saṃbhavaparva — EARTH’S BURDEN, BRAHMĀ’S DECREE & INDRA’S PLEA TO NĀRĀYAṆA (1–57)
 | Range | Status | File |
 |---|---|---|
-| 1.65.1–20 | ⏳ | sambhava_1_65_1-20.md |
-| 1.65.21–40 | ⏳ | sambhava_1_65_21-40.md |
-| 1.65.41–57 | ⏳ | sambhava_1_65_41-57.md |
+| 1.65.1–20 | ✅ | sambhava_1_65_1-20.md |
+| 1.65.21–40 | ✅ | sambhava_1_65_21-40.md |
+| 1.65.41–57 | ✅ | sambhava_1_65_41-57.md |
 
 ## Adhyay 66 Saṃbhavaparva — DESCENT OF THE GODS & LINEAGES OF DAKṢA’S THIRTEEN DAUGHTERS (1–57)
 | Range | Status | File |
 |---|---|---|
-| 1.66.1–20 | ⏳ | sambhava_1_66_1-20.md |
-| 1.66.21–40 | ⏳ | sambhava_1_66_21-40.md |
-| 1.66.41–57 | ⏳ | sambhava_1_66_41-57.md |
+| 1.66.1–20 | ✅ | sambhava_1_66_1-20.md |
+| 1.66.21–40 | ✅ | sambhava_1_66_21-40.md |
+| 1.66.41–57 | ✅ | sambhava_1_66_41-57.md |
 
 ## Adhyay 67 Saṃbhavaparva — LINEAGES OF THE SAGES, RUDRAS, VASUS, BHĀRGAVAS & ALL CREATURES (1–78)
 | Range | Status | File |
 |---|---|---|
-| 1.67.1–20 | ⏳ | sambhava_1_67_1-20.md |
-| 1.67.21–40 | ⏳ | sambhava_1_67_21-40.md |
-| 1.67.41–60 | ⏳ | sambhava_1_67_41-60.md |
-| 1.67.61–78 | ⏳ | sambhava_1_67_61-78.md |
+| 1.67.1–20 | ✅ | sambhava_1_67_1-20.md |
+| 1.67.21–40 | ✅ | sambhava_1_67_21-40.md |
+| 1.67.41–60 | ✅ | sambhava_1_67_41-60.md |
+| 1.67.61–78 | ✅ | sambhava_1_67_61-78.md |
 
 ## Adhyay 68 Saṃbhavaparva — AṂŚĀVATARAṆA THE DESCENT OF DEVAS & ASURAS AS EARTHLY HEROES (1–167)
 | Range | Status | File |
