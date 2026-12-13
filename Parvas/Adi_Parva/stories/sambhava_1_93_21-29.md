@@ -28,7 +28,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **Significance:** It stages the revelation: the child is found, guarded, and spoken for by birds.
 
-> विश्वामित्रसुतां ब्रह्मन्यासभूतां भरस्व वै। कामक्रोधावजितवान्सखा ते कौशिकीं गतः ॥ २२ ॥
+> निर्जने विपिने रम्ये शकुन्तैः परिवारिताम्। मां दृष्टैवाभ्यपद्यन्त पादयोः पतिता द्विजाः। अब्रुवन्शकुनाः सर्वे कलं मधुरभाषिणः ॥ २१ ॥
 
 **Translation:** "'O Brāhmaṇa, nourish Viśvāmitra's daughter, entrusted to you as a sacred deposit! Failing to conquer desire and wrath, your friend has departed for the Kauśikī."
 
@@ -42,7 +42,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **Significance:** It names her father, her status as deposit, and his failure in one instruction.
 
-> तस्मात्पोषय तत्पुत्रीं दयावानिति तेऽब्रुवन्। सर्वभूतरुतज्ञोऽहं दयावान्सर्वजन्तुषु ॥ २३ ॥
+> निर्जने विपिने रम्ये शकुन्तैः परिवारिताम्। मां दृष्टैवाभ्यपद्यन्त पादयोः पतिता द्विजाः। अब्रुवन्शकुनाः सर्वे कलं मधुरभाषिणः ॥ २१ ॥
 
 **Translation:** "'Therefore rear his daughter, O compassionate one!' Thus they spoke. Knowing the speech of all creatures and compassionate toward all living beings,"
 
@@ -72,7 +72,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **Significance:** It performs the foster-adoption the birds requested.
 
-> शरीरकृतप्राणदाता यस्य चान्नानि भुञ्चते। क्रमेणैते त्रयोऽप्युक्ताः पितरो धर्मशासने ॥ २५ ॥
+> आनयित्वा ततश्चैनां दुहितृत्वे न्यवेशयम् ॥ २४ ॥
 
 **Translation:** "The maker of the body, the giver of life, and he whose food one eats — these three in order are declared to be fathers in the teachings of Dharma."
 
@@ -86,7 +86,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **Significance:** It legitimates foster-fatherhood within dharma, ahead of the name-giving.
 
-> निर्जने तु वने यस्माच्छकुन्तैः परिवारिता। शकुन्तलेति नामास्याः कृतं चापि ततो मया ॥ २६ ॥
+> आनयित्वा ततश्चैनां दुहितृत्वे न्यवेशयम् ॥ २४ ॥
 
 **Translation:** "Because she was surrounded by birds (*śakuntas*) in the lonely forest, therefore I gave her the name Śakuntalā."
 
@@ -100,7 +100,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **Significance:** It fixes her identity in the guardians who entrusted her.
 
-> एवं दुहितरं वि्द्धि मम विप्र शकुन्तलाम्। शकुन्तला च पितरं मन्यते मामनिन्दिता ॥ २७ ॥
+> आनयित्वा ततश्चैनां दुहितृत्वे न्यवेशयम् ॥ २४ ॥
 
 **Translation:** "'Thus know Śakuntalā to be my daughter, O Brāhmaṇa; and blameless Śakuntalā regards me as her father.'"
 
@@ -130,7 +130,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **Significance:** It presents her to Duṣyanta under the only name of father she knows.
 
-> कण्वं हि पितरं मन्ये पितरं स्वमजानती। इति ते कथितं राजन्यथावृत्तं श्रुतं मया ॥ २९ ॥
+> एतदाचष्ट पृष्टः सन्मम जन्म महर्षये। सुतां कण्वस्य मामेवं विद्धि त्वं मनुजाधिप ॥ २८ ॥
 
 **Translation:** "'For I regard Kaṇva as my father, not knowing my own biological father. Thus I have told you, O king, the whole truth just as I heard it.'"
 

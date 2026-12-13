@@ -28,7 +28,7 @@ Yayāti answers Aṣṭaka's question about eating without sin by prescribing th
 
 **Significance:** The answer to "how eat without sin?" is measure itself — each order's discipline made countable, the student's appetite left unbounded by design.
 
-> इत्येवं कारणैज्ेयमष्टकैतच्छभाशुभम् ॥ २२ ॥
+> अष्टी ग्रासा मुनेः प्रोक्ताः षोडशारण्यवासिनः। द्धात्रिंशत्तु गृहस्थस्य अमितं ब्रह्मचारिणः ॥ २१ ॥
 
 **Translation:** "Thus, O Aṣṭaka, by these principles should good and evil be understood."
 

@@ -28,9 +28,9 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It formalizes the avatāra.
 
-> [BORI CE 1.59.1]
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 >
-> आदिश्य च स्वयं शक्रः सर्वानेव दिवौकसः। निर्जगाम पुनस्तस्माल्क्षयान्नारायणस्य ह
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "And having himself instructed all the dwellers of heaven, Śakra departed once more from that abode of Nārāyaṇa."
 
@@ -44,9 +44,9 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It shifts from counsel to movement.
 
-> [BORI CE 1.59.2]
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 >
-> तेऽमरारिविनाशाय सर्वलोकहिताय च। अवतेरुः क्रमेणैव महीं स्वर्गाद्दिवौकसः
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "For the destruction of the foes of the immortals and for the welfare of all the worlds, those dwellers of heaven descended in due order from heaven to the earth."
 
@@ -60,7 +60,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It states the avatāra's double aim.
 
-> ततो ब्रह्मर्षिवंशेषु पार्थिवर्षिकुलेषु च। जज्िरे राजशार्दूल यथाकामं दिवौंकसः
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "Then, in the lineages of Brāhmaṇa sages and in the families of royal sages, the celestials took birth according to their wish, O tiger among kings."
 
@@ -74,7 +74,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It links gods to the epic's heroes.
 
-> दानवात्राक्षसांश्चैव गन्धर्वान्पन्नगांस्तथा। पुरुषादानि चान्यानि जघ्नुः सत्वान्यनेकशः
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "And in great numbers they slew Dānavas, Rākṣasas, Gandharvas, Pannagas, and other man-eating beings."
 
@@ -88,7 +88,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It shows the descent's purpose in blood.
 
-> दानवा राक्षसाश्चैव गन्धर्वाः पन्नगास्तथा। न तान्बलस्थान्बाल्येऽपि जप्नुर्भरतसत्तम
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "Neither Dānavas nor Rākṣasas nor Gandharvas nor Pannagas could slay them, mighty as they were, even in their childhood, O best of the Bharatas."
 
@@ -102,7 +102,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It marks them as divine.
 
-> जनमेजय उवाच। देवदानवसङ्गानां गन्धर्वाप्सरसां तथा। मानवानां च सर्वेषां तथा वै यक्षरक्षसाम्
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "Janamejaya said: Of the hosts of Devas and Dānavas, of Gandharvas and Apsarases, of all human beings, and likewise of Yakṣas and Rākṣasas,"
 
@@ -116,7 +116,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It requests the cosmic genealogy.
 
-> श्रोतुमिच्छामि तत्त्वेन संभवं कृत्त्रमादितः। । प्राणिनां चैव सर्वेषां संभवं वक्तुमर्हसि
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "I wish to hear in truth the entire origin from the very beginning; you ought to recount the origin of all living creatures."
 
@@ -130,7 +130,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It opens the lineage lists.
 
-> वैशम्पायन उवाच। हन्त ते कथयिष्यामि नमस्कृत्य स्वयंभुवे। सुरादीनामहं सम्यग्लोकानां प्रभवाप्ययम्
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "Vaiśampāyana said: Come, having bowed to the Self-Born, I shall relate to you in full the origination and dissolution of the worlds, beginning with the gods."
 
@@ -144,7 +144,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It announces a cosmogony.
 
-> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। मरीचिरत्र्यङ्गिरसौ पुलस्त्यः पुलहः क्रतुः
+> अथ नारायणेनेन्द्रश्चकार सह संविदम्। अवतर्तुं महीं स्वर्गादंशतः सहितः सुरैः ॥ १ ॥
 
 **Translation:** "Six great sages are renowned as the mind-born sons of Brahmā: Marīci, Atri, Aṅgiras, Pulastya, Pulaha, and Kratu."
 
@@ -174,7 +174,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It frames the lists that follow.
 
-> अदितिर्दितिर्दनुः काला दनायुः सिंहिका तथा। क्रोधा प्राधा च विश्वा च विनता कपिला मुनिः ॥ १२ ॥
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "Aditi, Diti, Danu, Kālā, Danāyu, Siṃhikā, Krodhā, Prādhā, Viśvā, Vinatā, Kapilā, Muni,"
 
@@ -188,7 +188,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It structures the whole genealogy.
 
-> कद्रूश्च मनुजव्याघ्र दक्षकन्यैव भारत। एतासां वीर्यसंपन्नं पुत्रपौत्रमनन्तकम् ॥ १३ ॥
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "and Kadrū, O tiger among men—each a daughter of Dakṣa, O Bhārata. Their sons and grandsons, endowed with prowess, are without number."
 
@@ -202,7 +202,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It sets the cosmic scale.
 
-> अदित्यां द्वादशादित्याः संभूता भुवनेश्वराः। ये राजन्नामतस्तांस्ते कीर्तयिष्यामि भारत
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "In Aditi were born the twelve Ādityas, lords of the worlds; I shall recount them to you by name, O king, O Bhārata:"
 
@@ -216,7 +216,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It begins the god-list.
 
-> धाता मित्रोऽर्यमा शक्रो वरुणस्त्वंश एव च। भगो विवस्वान्यूषा च सविता दशमस्तथा
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "Dhātṛ, Mitra, Aryaman, Śakra, Varuṇa, Aṃśa, Bhaga, Vivasvat, Pūṣan, and Savitṛ as the tenth;"
 
@@ -230,7 +230,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It leads to the special last two.
 
-> एकादशस्तथा त्वष्टा द्वादशो विष्णुरुच्यते। जघन्यजस्तु सर्वेषामादित्यानां गुणाधिकः
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "the eleventh is Tvaṣṭṛ, and the twelfth is called Viṣṇu—though born last of all the Ādityas, he surpasses them all in excellences."
 
@@ -244,7 +244,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It exalts Viṣṇu among the gods.
 
-> एक एव दितेः पुत्रो हिरण्यकशिपुः स्मृतः। नाम्ना ख्यातास्तु तस्येमे पञ्च पुत्रा महात्मनः
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "Diti had a single son, remembered as Hiraṇyakaśipu; and that great-souled one had five sons renowned by name:"
 
@@ -258,7 +258,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It shifts from gods to Asuras.
 
-> प्रह्मादः पूर्वजस्तेषां संह्मादस्तदनन्तरम्। अनुह्वादस्तृतीयोऽभूत्तस्माच्च शिबिबाष्कलौ
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "Prahlāda was the eldest of them, Saṃhlāda came after him, Anuhlāda was the third, and after him were Śibi and Bāṣkala."
 
@@ -272,7 +272,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It traces the Asura line.
 
-> प्रह्मादस्य त्रयः पुत्राः ख्याताः सर्वत्र भारत। विरोचनश्च कुम्भश्च निकुम्भश्चेति भारत ॥ १९ ॥
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "Prahlāda had three sons famed everywhere, O Bhārata: Virocana, Kumbha, and Nikumbha, O Bhārata."
 
@@ -286,7 +286,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **Significance:** It prepares Bali's line.
 
-> विरोचनस्य पुत्रोऽभूद्धलिरेकः प्रतापवान्। बलेश्च प्रथितः पुत्रो बाणो नाम महासुरः
+> मरीचेः कश्यपः पुत्रः कश्यपात्तु इमाः प्रजाः। प्रजज्ञिरे महाभागा दक्षकन्यास्त्रयोदश ॥ ११ ॥
 
 **Translation:** "Virocana had a single mighty son, Bali; and Bali's celebrated son was the great Asura named Bāṇa,"
 

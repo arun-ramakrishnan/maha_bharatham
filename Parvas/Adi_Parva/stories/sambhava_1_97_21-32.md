@@ -28,7 +28,7 @@
 
 **Significance:** It stages the homage the palace must refuse or accept.
 
-> स्तम्भमालिङ्क राजानं प्रसीदस्वेत्युवाच सा। शाकुन्तलोपि राजानमभिवाद्य कृताञ्चलिः ॥ २२ ॥
+> अभिवादय राजानं पितरं ते दृढब्रतम्। एवमुक्त्वा सुतं तत्र लज्जानतमुखी स्थिता ॥ २१ ॥
 
 **Translation:** "Clinging to a pillar, she said to the king, 'Be gracious!' Meanwhile Śakuntalā's son bowed to the king with joined palms."
 
@@ -42,7 +42,7 @@
 
 **Significance:** It divides their postures: hers clinging, his folded — both unanswered yet.
 
-> हर्षेणोत्फुल्लनयनो राजानं चान्ववैक्षत। दुष्यन्तो धर्मबुद्भ्या तु चिन्तयन्नेव सोब्रवीत् ॥ २३ ॥
+> अभिवादय राजानं पितरं ते दृढब्रतम्। एवमुक्त्वा सुतं तत्र लज्जानतमुखी स्थिता ॥ २१ ॥
 
 **Translation:** "With eyes wide open in delight, the boy gazed intently upon the king; and Duṣyanta, pondering with a dharmic mind, spoke:"
 
@@ -56,7 +56,7 @@
 
 **Significance:** It gives the king's coming words the weight of considered dharma.
 
-> किमागमनकार्यं ते ब्रूहि त्वं वरवर्णिनि। करिष्यामि न संदेहः सपुत्राया विशेषतः ॥ २४ ॥
+> अभिवादय राजानं पितरं ते दृढब्रतम्। एवमुक्त्वा सुतं तत्र लज्जानतमुखी स्थिता ॥ २१ ॥
 
 **Translation:** "'What is the purpose of your coming? Tell me, O fair-complexioned lady; I shall surely fulfill it without doubt, especially for one accompanied by her son.'"
 
@@ -86,7 +86,7 @@
 
 **Significance:** It states the fact the court must answer.
 
-> तस्मात्पुत्रस्त्वया राजन्यौवराज्येऽभिषिच्यताम्। यथोक्तमाश्रमे तस्मिन्वर्तस्व पुरुषोत्तम ॥ २६ ॥
+> प्रसीदस्व महाराज वक्ष्यामि पुरुषोत्तम। एष पुत्रो हि ते राजन्मय्युत्पन्नः परंतप ॥ २५ ॥
 
 **Translation:** "'Therefore, O king, let this son be consecrated by you in the office of crown prince; act toward him as you promised in that hermitage, O foremost of men.'"
 
@@ -100,7 +100,7 @@
 
 **Significance:** It converts maternity into a demand for investiture.
 
-> मया समागमे पूर्वं कृतः स समयस्त्वया। तत्त्वं स्मर महाबाहो कण्वाश्रमपदं प्रति ॥ २७ ॥
+> प्रसीदस्व महाराज वक्ष्यामि पुरुषोत्तम। एष पुत्रो हि ते राजन्मय्युत्पन्नः परंतप ॥ २५ ॥
 
 **Translation:** "'Recall, O mighty-armed one, that solemn compact which you made earlier at the time of our union in the precincts of Kaṇva's hermitage.'"
 
@@ -130,7 +130,7 @@
 
 **Significance:** It gives the forgetting a mechanism — other women, court pleasures — before the denial.
 
-> स धारयन्मनस्येनां सपुत्रां सस्मितां तदा। तदोपगृह्य मनसा चिरं सुखमवाप सः ॥ २९ ॥
+> तस्योपभोगसक्तस्य स्त्रीषु चान्यासु भारत। शकुन्तला सपुत्रा च मनस्यन्तरधीयत ॥ २८ ॥
 
 **Translation:** "Yet holding her smiling image with her son in his mind then, and embracing her mentally, he experienced deep joy for a long moment."
 
@@ -160,7 +160,7 @@
 
 **Significance:** It opens the triple denial (vv.30–32).
 
-> मैथुनं च वृथा नाहं गच्छेयमिति मे मतिः। नाभिजानामि कल्याणि त्वया सह समागमम् ॥ ३१ ॥
+> सोऽथ श्रुत्वापि तद्धाक्यं तस्या राजा स्मरन्नपि। अब्रवीन्न स्मरामीति त्वया भद्रे समागमम् ॥ ३० ॥
 
 **Translation:** "'It is my conviction that I would never indulge in idle intercourse; I do not recognize any union with you, O blessed one.'"
 
@@ -174,7 +174,7 @@
 
 **Significance:** It repeats the denial as doctrine: no recognition, because no such man.
 
-> धर्मार्थकामसंबन्धं न स्मरामि त्वया सह। गच्छ वा तिष्ठ वा कामं यद्धापीच्छसि तत्कुरु ॥ ३२ ॥
+> सोऽथ श्रुत्वापि तद्धाक्यं तस्या राजा स्मरन्नपि। अब्रवीन्न स्मरामीति त्वया भद्रे समागमम् ॥ ३० ॥
 
 **Translation:** "'I recall no bond of dharma, artha, and kāma with you. Go or stay as you please, or do whatever else you wish!'"
 

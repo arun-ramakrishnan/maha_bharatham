@@ -28,7 +28,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It opens the *uttara* (later) account by restaging Pūru's consecration, the hinge 1.78 left pending.
 
-> उषित्वा च वने वासं ब्राह्मणैः संशितन्नतः। फलमूलाशनो दान्तस्ततः स्वर्गमितो गतः ॥ २ ॥
+> एवं स नाहुषो राजा ययातिः पुत्रमीप्सितम्। राज्येऽभिषिच्य मुदितो वानप्रस्थोऽभवन्मुनिः ॥ १ ॥
 
 **Translation:** "Having dwelt in the forest with Brahmins, firm in his vows, subsisting on fruits and roots and self-restrained, he went from here to heaven."
 
@@ -42,7 +42,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It states the forest-to-heaven causality the later tale will complicate (fall, suspension, re-ascent).
 
-> स गतः स्वर्निवासं तं निवसन्मुदितः सुखी। कालेन नातिमहता पुनः शक्रेण पातितः ॥ ३ ॥
+> एवं स नाहुषो राजा ययातिः पुत्रमीप्सितम्। राज्येऽभिषिच्य मुदितो वानप्रस्थोऽभवन्मुनिः ॥ १ ॥
 
 **Translation:** "Having reached that heavenly abode and dwelling there joyful and happy, after no very long time he was cast down again by Śakra."
 
@@ -56,7 +56,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It installs the oscillation — forest, heaven, fall — that Janamejaya's questions will probe.
 
-> साधुभिः संगतिं लब्वा पुनः स्वर्गमुपेयिवान् ॥ ४ ॥
+> एवं स नाहुषो राजा ययातिः पुत्रमीप्सितम्। राज्येऽभिषिच्य मुदितो वानप्रस्थोऽभवन्मुनिः ॥ १ ॥
 
 **Translation:** "Having gained the company of the virtuous, he attained heaven once more."
 
@@ -86,7 +86,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It commissions the detailed account of fall and suspension that verses 6–8 report in brief and the rest of the adhyāya will tell.
 
-> निपतन्प्रच्युतः स्वर्गादप्राप्तो मेदिनीतलम्। स्थित आसीदन्तरिक्षे स तदेति श्रुतं मया ॥ ६ ॥
+> स्वर्गतश्च पुनर्न्ह्मन्निवसन्देववेश्मनि। कालेन नातिमहता कथं शक्रेण पातितः ॥ ५ ॥
 
 **Translation:** "Falling and displaced from heaven, without reaching the surface of the earth, he remained suspended in mid-air at that time — so I have heard."
 
@@ -100,7 +100,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It fixes the fall's strange terminus — suspension — which the assembly of kings will resolve upward (1.87).
 
-> तत एव पुनश्चापि गतः स्वर्गमिति श्रुतम्। राज्ञा वसुमता सार्थमष्टकेन च वीर्यवान् ॥ ७ ॥
+> स्वर्गतश्च पुनर्न्ह्मन्निवसन्देववेश्मनि। कालेन नातिमहता कथं शक्रेण पातितः ॥ ५ ॥
 
 **Translation:** "And from that very place, I have heard, that mighty king went back again to heaven, together with King Vasumanas and Aṣṭaka,"
 
@@ -114,7 +114,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It names the company of re-ascent, whose deeds 1.87 narrated and 1.81ff. will reopen.
 
-> प्रतर्दनेन शिबिना समेत्य किल संसदि। कर्मणा केन स दिवं पुनः प्राप्तो महीपतिः ॥ ८ ॥
+> स्वर्गतश्च पुनर्न्ह्मन्निवसन्देववेश्मनि। कालेन नातिमहता कथं शक्रेण पातितः ॥ ५ ॥
 
 **Translation:** "having met in assembly, it is said, with Pratardana and Śibi. By what deed did that monarch regain heaven?"
 
@@ -128,7 +128,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It formulates the adhyāya's remaining question, which Vaiśampāyana's promise (v.12) accepts.
 
-> सर्वमेतदशेषेण श्रोतुमिच्छामि तत्त्वतः। कथ्यमानं त्वया विप्र विप्र्षिगणसंनिधौ ॥ ९ ॥
+> स्वर्गतश्च पुनर्न्ह्मन्निवसन्देववेश्मनि। कालेन नातिमहता कथं शक्रेण पातितः ॥ ५ ॥
 
 **Translation:** "All of this in its entirety I wish to hear in truth as it is narrated by you, O Brahmin, in the presence of the assembly of Brahmin-sages."
 
@@ -158,7 +158,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It identifies Yayāti as Kuru-line increaser — the ancestor whose forest life the tale now replays.
 
-> तस्य विस्तीर्णयशसः सत्यकीर्तेर्महात्मनः। चरितं श्रोतुमिच्छामि दिवि चेह च सर्वशः ॥ ११ ॥
+> देवराजसमो ह्यासीद्ययातिः पृथिवीपतिः। वर्धनः कुरुवंशस्य विभावसुसमद्युतिः ॥ १० ॥
 
 **Translation:** "I wish to hear in full the conduct, both in heaven and on earth, of that great-souled king of wide renown and true fame."
 
@@ -172,7 +172,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It specifies the *uttara-kathā*'s scope — conduct (*carita*) in both worlds.
 
-> हन्त ते कथयिष्यामि ययातेरुत्तरां कथाम्। दिवि चेह च पुण्यार्थां सर्वपापप्रणाशिनीम् ॥ १२ ॥
+> देवराजसमो ह्यासीद्ययातिः पृथिवीपतिः। वर्धनः कुरुवंशस्य विभावसुसमद्युतिः ॥ १० ॥
 
 **Translation:** "Vaiśampāyana said: Come, I shall narrate to you the later story of Yayāti, sacred in its import both in heaven and on earth, and destroyer of all sins."
 
@@ -202,7 +202,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It restages verse 1 in detail, now naming Pūru, whose acceptance (1.78.21ff.) made the forest possible.
 
-> अन्त्येषु स विनिक्षिप्य पुत्रान्यदुपुरोगमान्। फलमूलाशनो राजा वने संन्यवसच्चिरम् ॥ १४ ॥
+> ययातिर्नाहुषो राजा पूरुं पुत्रं कनीयसम्। राज्येऽभिषिच्य मुदितः प्रावब्राज वनं तदा ॥ १३ ॥
 
 **Translation:** "Having settled his sons headed by Yadu in the outlying borderlands, that king lived long in the forest subsisting on fruits and roots."
 
@@ -216,7 +216,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It distributes the sons and leaves the king alone with the ordinance's disciplines.
 
-> शंसितात्मा जितक्रोधस्तर्पयन्पितृदेवताः। अग्निंश्च विधिवज्जुह्वन् वानप्रस्थविधानतः ॥ १५ ॥
+> ययातिर्नाहुषो राजा पूरुं पुत्रं कनीयसम्। राज्येऽभिषिच्य मुदितः प्रावब्राज वनं तदा ॥ १३ ॥
 
 **Translation:** "Self-disciplined and having conquered anger, gratifying the ancestors and the gods, and offering oblations to the sacred fires according to rule in the vānaprastha ordinance,"
 
@@ -230,7 +230,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It defines the *vānaprastha* Yayāti actually lived, against the indulgence he had begged (1.78).
 
-> अतिथीन्पूजयामास वन्येन हविषा विभुः। शिलोऽ्छवृत्तिमास्थाय शेषान्नकृतभोजनः ॥ १६ ॥
+> ययातिर्नाहुषो राजा पूरुं पुत्रं कनीयसम्। राज्येऽभिषिच्य मुदितः प्रावब्राज वनं तदा ॥ १३ ॥
 
 **Translation:** "that mighty one honored guests with wild forest offerings, adopting the livelihood of gleaning ears and grains, and eating only the remnants of food."
 
@@ -260,7 +260,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It inverts 1.78's request: instead of borrowed youth for pleasure, refused youth followed by a millennium of restraint.
 
-> ततश्च वायुभक्षोऽभूत्संवत्सरमतन्द्रितः। तथा पञ्चाग्रिमध्ये च तपस्तेपे स वत्सरम् ॥ १८ ॥
+> पूर्णं वर्षसहस्रं च एवंवृत्तिरभून्नूपः। अब्भक्षः शरदस्तिंशदासीन्नियतवाङ्गनाः ॥ १७ ॥
 
 **Translation:** "Thereafter he subsisted on air alone for a full year without slackening, and likewise performed austerity amidst the five fires for a year."
 
@@ -274,7 +274,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **Significance:** It records the *pañcāgni* austerity, classical extremity, before the one-foot stance.
 
-> एकपादः स्थितश्चासीत्षण्मासाननिलाशनः। पुण्यकीर्तिस्ततः स्वरगे जगामावृत्य रोदसी ॥ १९ ॥
+> पूर्णं वर्षसहस्रं च एवंवृत्तिरभून्नूपः। अब्भक्षः शरदस्तिंशदासीन्नियतवाङ्गनाः ॥ १७ ॥
 
 **Translation:** "Standing on one foot, he lived on wind alone for six months; then, of sacred renown, he pervaded heaven and earth and ascended to heaven."
 

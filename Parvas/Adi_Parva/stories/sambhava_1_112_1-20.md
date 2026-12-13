@@ -22,7 +22,7 @@ Satyavatī, afflicted, grieving for her son, performs his funeral rites with her
 
 **Word-by-word:** tataḥ (then) · satyavatī (Satyavatī) · dīnā (afflicted) · kṛpaṇā (pitiable) · putragṛdhinī (grieving for her son) · putrasya (her son's) · kṛtvā (having performed) · kāryāṇi (funeral rites) · snuṣābhyāṃ (with daughters-in-law) · saha (together) · bhārata (O Bhārata)
 
-> समाश्वास्य स्रुषे ते च भर्तृशोकनिपीडिते। धर्मं च पितृवंशं च मातृवंशं च भामिनी। प्रसमीक्ष्य महाभागा गाङ्गेयं वाक्यमब्रवीत् ॥ २ ॥
+> ततः सत्यवती दीना कृपणा पुत्रगृद्धिनी। पुत्रस्य कृत्वा कार्याणि स्नुषाभ्यां सह भारत ॥ १ ॥
 
 **Translation:** and having consoled those two daughters-in-law overwhelmed by sorrow for their husband, the noble, illustrious lady reflected upon _dharma_, the paternal lineage, and the maternal lineage, and spoke to Gaṅgā’s son:
 
@@ -30,7 +30,7 @@ Satyavatī, afflicted, grieving for her son, performs his funeral rites with her
 
 **Word-by-word:** samāśvāsya (having consoled) · snuṣe (daughters-in-law) · te (those two) · ca (and) · bhartṛśokanipīḍite (overwhelmed by sorrow for husband) · dharmaṃ (upon dharma) · ca (and) · pitṛvaṃśaṃ (paternal lineage) · ca (and) · mātṛvaṃśaṃ (maternal lineage) · ca (and) · bhāminī (noble lady) · prasamīkṣya (having reflected) · mahābhāgā (illustrious) · gāṅgeyaṃ (Gaṅgā's son) · vākyam (words) · abravīt (spoke)
 
-> दुःखार्दिता तु सा देवी मञ्जन्ती शोकसागरे। शन्तनोर्ध्मनित्यस्य कौरव्यस्य यशस्विनः। त्वयि पिण्डश्च कीर्तिश्च संतानश्च प्रतिष्ठितः ॥ ३ ॥
+> ततः सत्यवती दीना कृपणा पुत्रगृद्धिनी। पुत्रस्य कृत्वा कार्याणि स्नुषाभ्यां सह भारत ॥ १ ॥
 
 **Translation:** Tormented by sorrow and sinking in an ocean of grief, the queen said: “In you rest the ancestral offerings, the fame, and the continuity of lineage of the illustrious Kuru king Śāntanu, ever steadfast in _dharma_ .
 
@@ -38,7 +38,7 @@ Satyavatī, afflicted, grieving for her son, performs his funeral rites with her
 
 **Word-by-word:** duḥkhārditā (tormented by sorrow) · tu (but) · sā (she) · devī (queen) · majjantī (sinking) · śokasāgare (in ocean of grief) · śāntanoḥ (of Śāntanu) · dharmánityasya (ever steadfast in dharma) · kauravyasya (of Kuru king) · yaśasvinaḥ (illustrious) · tvayi (in you) · piṇḍaḥ (ancestral offerings) · ca (and) · kīrtiḥ (fame) · ca (and) · saṃtānaḥ (continuity) · pratiṣṭhitaḥ (rest)
 
-> भ्राता विचित्रवीर्यस्ते भूतानामन्तमेयिवान्। यथाकर्म शुभं कृत्वा स्वर्गोपगमनं ध्रुवम्। यथा चायुर्धुवं सत्ये त्वयि धर्मस्तथा ध्रुवः ॥ ४ ॥
+> ततः सत्यवती दीना कृपणा पुत्रगृद्धिनी। पुत्रस्य कृत्वा कार्याणि स्नुषाभ्यां सह भारत ॥ १ ॥
 
 **Translation:** Your brother Vicitravīrya has gone to the end of all beings. Just as ascent to heaven is certain upon performing auspicious deeds, and just as life-span is fixed upon truth, so is _dharma_ firmly established in you.
 
@@ -64,7 +64,7 @@ Satyavatī certifies him (5–6): you know all dharmas in brief and detail, the 
 
 **Word-by-word:** vettha (you know) · dharmān (dharmas) · dharmajña (O knower of dharma) · samāsena (in brief) · itareṇa (and in detail) · ca (and) · vividhāḥ (manifold) · tvaṃ (you) · śrutīḥ (Vedic revelations) · vettha (you know) · vedāṅgāni (Vedāṅgas) · ca (and) · sarvaśaḥ (in entirety)
 
-> व्यवस्थानं च ते धरमें कुलाचारं च लक्षये। प्रतिपत्ति च कृच्छ्रेषु शुक्राङ्गिरसयोरिव ॥ ६ ॥
+> वेत्थ धर्मांश्च धर्मज्ञ समासेनेतरेण च। विविधास्त्वं श्रुतीर्वेत्थ वेदाङ्गानि च सर्वशः ॥ ५ ॥
 
 **Translation:** I see your steadfastness in _dharma_, your observance of family custom, and your resourcefulness in times of distress—like that of Śukra and Bṛhaspati.
 
@@ -72,7 +72,7 @@ Satyavatī certifies him (5–6): you know all dharmas in brief and detail, the 
 
 **Word-by-word:** vyavasthānaṃ (steadfastness) · ca (and) · te (your) · dharme (in dharma) · kulācāraṃ (observance of family custom) · ca (and) · lakṣaye (I see) · pratipattiṃ (resourcefulness) · ca (and) · kṛच्छreṣu (in distress) · śukrāngirasayoḥ (of Śukra and Bṛhaspati) · iva (like)
 
-> तस्मात्सुभृशमाश्वस्य त्वयि धर्मभृतां वर। कार्ये त्वां विनियोक्ष्यामि तच्छुत्वा कर्तुमर्हसि ॥ ७ ॥
+> वेत्थ धर्मांश्च धर्मज्ञ समासेनेतरेण च। विविधास्त्वं श्रुतीर्वेत्थ वेदाङ्गानि च सर्वशः ॥ ५ ॥
 
 **Translation:** Therefore, placing full confidence in you, O foremost of upholders of _dharma_, I shall appoint you to a task; hearing it, you ought to carry it out.
 
@@ -98,7 +98,7 @@ My son (8): your valiant brother, so dear to you, has gone to heaven still a you
 
 **Word-by-word:** mama (my) · putraḥ (son) · tava (your) · bhrātā (brother) · vīryavān (valiant) · supriyaḥ (so deeply dear) · ca (and) · te (to you) · bālaḥ (youth) · eva (while still) · gataḥ (gone) · svargam (to heaven) · aputraḥ (without a son) · puruṣaṛṣabha (O bull among men)
 
-> इमे महिष्यौ भ्रातुस्ते काशिराजसुते शुभे। रूपयौवनसंपन्ने पुत्रकामे च भारत ॥ ९ ॥
+> मम पुत्रस्तव भ्राता वीर्यवान्सुप्रियश्च ते। बाल एव गतः स्वर्गमपुत्रः पुरुषर्षभ ॥ ८ ॥
 
 **Translation:** Here are these two auspicious queens of your brother, daughters of the king of Kāśī, endowed with beauty and youth and longing for sons, O Bhārata.
 
@@ -106,7 +106,7 @@ My son (8): your valiant brother, so dear to you, has gone to heaven still a you
 
 **Word-by-word:** ime (here are) · mahiṣyau (queens) · bhrātuḥ (of your brother) · te (your) · kāśirājasute (daughters of Kāśī king) · śubhe (auspicious) · rūpayauvanasampanne (endowed with beauty and youth) · putrakāme (longing for sons) · ca (and) · bhārata (O Bhārata)
 
-> तयोरुत्पादयापत्यं सन्तानाय कुलस्य नः। मन्नियोगान्महाबाहो धर्मं कर्तुमिहार्हसि ॥ १० ॥
+> मम पुत्रस्तव भ्राता वीर्यवान्सुप्रियश्च ते। बाल एव गतः स्वर्गमपुत्रः पुरुषर्षभ ॥ ८ ॥
 
 **Translation:** Beget offspring upon them for the continuity of our lineage! By my command, O mighty-armed one, you ought to fulfill this _dharma_ here.
 
@@ -114,7 +114,7 @@ My son (8): your valiant brother, so dear to you, has gone to heaven still a you
 
 **Word-by-word:** tayoḥ (upon them) · utpādaya (beget) · apatyam (offspring) · saṃtanāya (for continuity) · kulasya (of lineage) · naḥ (our) · matniyogāt (by my command) · mahābāho (O mighty-armed) · dharmaṃ (dharma) · kartum (to fulfill) · iha (here) · arhasi (you ought)
 
-> राज्ये चैवाभिषिच्यस्व भारताननुशाधि च। दारांश्च कुरु धरमेण मा निमज्जीः पितामहान् ॥ ११ ॥
+> मम पुत्रस्तव भ्राता वीर्यवान्सुप्रियश्च ते। बाल एव गतः स्वर्गमपुत्रः पुरुषर्षभ ॥ ८ ॥
 
 **Translation:** Be consecrated in the kingdom and govern the Bhāratas! Take wives according to _dharma_ ; do not plunge your ancestors into ruin!”
 
@@ -140,7 +140,7 @@ Addressed thus by mother and friends, the scorcher of foes, righteous Bhīṣma 
 
 **Word-by-word:** tathocya-mānaḥ (addressed thus) · mātrā (by mother) · saḥ (he) · suhadbhiḥ (by friends) · ca (and) · parantapaḥ (scorcher of foes) · iti (thus) · uvāca (spoke) · atha (then) · dharmātmā (righteous) · dharmyam (grounded in dharma) · eva (wholly) · uttaraṃ (reply) · vacaḥ (words)
 
-> असंशयं परो धर्मस्त्वया मातरुदाहतः। त्वमपत्यं प्रति च मे प्रतिज्ञां वेत्थ वै परां ॥ १३ ॥
+> तथोच्यमानो मात्रा स सुहद्भिश्च परन्तपः। इत्युवाचाथ धर्मात्मा धर्म्यमेवोत्तरं वचः ॥ १२ ॥
 
 **Translation:** “Without doubt, O mother, the highest _dharma_ has been declared by you; yet you know well my supreme vow regarding offspring.
 
@@ -148,7 +148,7 @@ Addressed thus by mother and friends, the scorcher of foes, righteous Bhīṣma 
 
 **Word-by-word:** asaṃśayam (without doubt) · paraḥ (highest) · dharmaḥ (dharma) · tvayā (by you) · mātaḥ (O mother) · udāhṛtaḥ (declared) · tvam (you) · apatyam (offspring) · prati (regarding) · ca (and) · me (my) · pratijñāṃ (vow) · vettha (you know) · vai (well) · parāṃ (supreme)
 
-> जानासि च यथावृत्तं शुल्कहेतोस्त्वदन्तरे। स सत्यवति सत्यं ते प्रतिजानाम्यहं पुनः ॥ १४ ॥
+> तथोच्यमानो मात्रा स सुहद्भिश्च परन्तपः। इत्युवाचाथ धर्मात्मा धर्म्यमेवोत्तरं वचः ॥ १२ ॥
 
 **Translation:** You also know all that transpired on your account for the sake of your bride-price. Therefore, O Satyavatī, I renew my pledge of truth to you once more:
 
@@ -156,7 +156,7 @@ Addressed thus by mother and friends, the scorcher of foes, righteous Bhīṣma 
 
 **Word-by-word:** jānāsi (you know) · ca (and) · yathāvṛttam (all that transpired) · śulkahētos (for sake of bride-price) · tvadantare (on your account) · saḥ (that) · satyavati (O Satyavatī) · satyam (truth) · te (to you) · pratijānāmy (I renew pledge) · aham (I) · punaḥ (once more)
 
-> परित्यजेयं त्रैलोक्यं राज्यं देवेषु वा पुनः। यद्धाऽप्यधिकमेताभ्यां न तु सत्यं कथंचन ॥ १५ ॥
+> तथोच्यमानो मात्रा स सुहद्भिश्च परन्तपः। इत्युवाचाथ धर्मात्मा धर्म्यमेवोत्तरं वचः ॥ १२ ॥
 
 **Translation:** I would renounce the three worlds, or sovereignty even among the gods, or whatever is greater than both of these—but never, under any circumstance, would I renounce truth!
 
@@ -182,7 +182,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Word-by-word:** tyajet (may abandon) · ca (and) · pṛthivī (earth) · gandham (fragrance) · āpaḥ (water) · ca (and) · rasam (its own taste) · ātmanaḥ (itself) · jyotiḥ (fire) · tathā (likewise) · tyajet (may abandon) · rūpam (form) · vāyuḥ (wind) · sparśaguṇam (quality of touch) · tyajet (may abandon)
 
-> प्रभां समुत्सृजेदकों धूमकेतुस्तथोष्णताम्। त्यजेच्छब्दं तथाऽऽकाशं सोमः शीतांशुतां त्यजेत् ॥ १७ ॥
+> त्यजेच्च पृथिवी गन्धमापश्च रसमात्मनः। ज्योतिस्तथा त्यजेद्रूपं वायुः स्पर्शगुणं त्यजेत् ॥ १६ ॥
 
 **Translation:** the sun may cast off its radiance, and fire its heat; space may abandon sound, and the moon its cool-rayed nature;
 
@@ -190,7 +190,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Word-by-word:** prabhāṃ (radiance) · samutsṛjet (may cast off) · arkaḥ (sun) · dhūmaketuḥ (fire) · tathā (likewise) · uṣṇatām (heat) · tyajet (may abandon) · śabdaṃ (sound) · tathā (likewise) · ākāśam (space) · somaḥ (moon) · śītāṃśutāṃ (cool-rayed nature) · tyajet (may abandon)
 
-> विक्रमं वृत्रहा जह्याद्धर्म जह्याच्य धर्मराट्। न त्वहं सत्यमुत्त्रष्ट्र व्यवसेयं कथंचन ॥ १८ ॥
+> त्यजेच्च पृथिवी गन्धमापश्च रसमात्मनः। ज्योतिस्तथा त्यजेद्रूपं वायुः स्पर्शगुणं त्यजेत् ॥ १६ ॥
 
 **Translation:** the slayer of Vṛtra may abandon valor, and the King of Dharma may abandon _dharma_ —yet never would I resolve to cast aside truth under any circumstance!
 
@@ -198,7 +198,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Word-by-word:** vikramam (valor) · vṛtrahā (slayer of Vṛtra) · jahya (may abandon) · dharma (dharma) · jahya (may abandon) · dharmarāṭ (King of Dharma) · na (never) · tu (but) · aham (I) · satyam (truth) · utsraṣṭum (to cast aside) · vyavaseyaṃ (I would resolve) · kathaṃcana (under any circumstance)
 
-> तन्न जात्वन्यथा कुर्यां लोकानामपि संक्षये। अमरत्वस्य वा हेतोत्रैलोक्यस्य धनस्य च ॥ १९ ॥
+> त्यजेच्च पृथिवी गन्धमापश्च रसमात्मनः। ज्योतिस्तथा त्यजेद्रूपं वायुः स्पर्शगुणं त्यजेत् ॥ १६ ॥
 
 **Translation:** Never would I act otherwise, even at the dissolution of the worlds, nor for the sake of immortality, nor for the wealth of the three worlds!”
 
@@ -206,7 +206,7 @@ Earth may abandon fragrance, water its taste, fire form, wind touch (16); sun ra
 
 **Word-by-word:** tat (therefore) · na (never) · jātu (ever) · anyathā (otherwise) · kuryāṃ (I would act) · lokānām (of worlds) · api (even) · saṃkṣaye (at dissolution) · amaratvasya (for immortality) · vā (or) · hetos (for sake) · trailokyasya (of three worlds) · dhansya (for wealth) · ca (and)
 
-> एवमुक्ता तु पुत्रेण भूरिद्रविणतेजसा। माता सत्यवती भीष्ममुवाच तदनन्तरम् ॥ २० ॥
+> त्यजेच्च पृथिवी गन्धमापश्च रसमात्मनः। ज्योतिस्तथा त्यजेद्रूपं वायुः स्पर्शगुणं त्यजेत् ॥ १६ ॥
 
 **Translation:** Addressed thus by her son of immense strength and fiery energy, Mother Satyavatī then spoke again to Bhīṣma:
 

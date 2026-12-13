@@ -28,7 +28,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **Significance:** It gives the heavenly race a moral result: precedence belongs to the immeasurable.
 
-> एवं वृत्तो हीनिषेवश्च यस्मात्तस्माच्छिबिरत्यगाद्वै रथेन ॥ ४२ ॥
+> दानं तपः सत्यमथाऽपि धर्मो हीः श्रीः क्षमा सौम्यमथो विधित्सा। राजन्नेतान्यप्रमेयाणि राज्ञः शिबेः स्थितान्यप्रतिमस्य बुद्भ्या ॥ ४१ ॥
 
 **Translation:** "Because such is his conduct and he is ever devoted to moral modesty, therefore has Śibi indeed outstripped all others in his chariot."
 
@@ -58,7 +58,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **Significance:** It reopens identity now that merit is settled.
 
-> पृच्छामि त्वां नृपते ब्रूहि सत्यं कुतश्च कश्चासि सुतश्च कस्य। कृतं त्वया यद्द्धि न तस्य कर्ता लोके त्वदन्यः क्षत्रियो ब्राह्मणो वा ॥ ४४ ॥
+> अथाष्टकः पुनरेवान्वपृच्छन्मातामहं कौतुकेनेन्द्रकल्पम् ॥ ४३ ॥
 
 **Translation:** "'I ask you, O lord of men — speak the truth! Whence are you, who are you, and whose son? For no other Kṣatriya or Brāhmaṇa in this world could accomplish what you have done!'"
 
@@ -72,7 +72,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **Significance:** It forces the hidden name into the open (1.87.45).
 
-> ययातिरस्मि नहुषस्य पुत्रः पूरोः पिता सार्वभौमस्त्विहासम्। गुह्यं चार्थं मामकेभ्यो ब्रवीमि मातामहोऽहं भवतां प्रकाशम् ॥ ४५ ॥
+> अथाष्टकः पुनरेवान्वपृच्छन्मातामहं कौतुकेनेन्द्रकल्पम् ॥ ४३ ॥
 
 **Translation:** "Yayāti said: 'I am Yayāti, son of Nahuṣa and father of Pūru; once I was universal sovereign on earth. To my own kin I disclose this hidden truth openly: I am your maternal grandfather.'"
 
@@ -102,7 +102,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **Significance:** It supplies the merit-account that carried him to heaven and, through his daughter, carries the descendants too.
 
-> अदामहं पृथिवीं ब्राह्मणेभ्यः पूर्णामिमामखिलां वाहनेन। गोभिः सुवर्णेन धनैश्च मुख्यैस्तदाऽददं गाः शतमर्बुदानि ॥ ४७ ॥
+> सर्वामिमां पृथिवीं निर्जिगाय दत्त्वा प्रतस्थे विपिनं ब्राह्मणेभ्यः। मेध्यानश्वानेकशतान्सुरूपांस्तदा देवाः पुण्यभाजो भवन्ति ॥ ४६ ॥
 
 **Translation:** "'I bestowed upon the Brāhmaṇas this whole earth teeming with conveyances, cattle, gold, and choicest riches — in that age I gave away a hundred arbudas of cows.'"
 
@@ -132,7 +132,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **Significance:** It aligns Yayāti's personal credit with the cosmic order his descendants now see.
 
-> यदष्टक प्रब्रवीमीह सत्यं प्रतर्दनं चौषदश्विं तथैव। सर्वे च लोका मुनयश्च देवाः सत्येन पूज्या इति मे मनोगतम् ॥ ४९ ॥
+> सत्येन मे द्यौश्च वसुन्धरा च तथैवाग्निज्वलते मानुषेषु। न मे वृथा व्याहतमेव वाक्यं सत्यं हि सन्तः प्रतिपूजयन्ति ॥ ४८ ॥
 
 **Translation:** "'Whatever Truth I declare here to you, O Aṣṭaka, and likewise to Pratardana and the son of Oṣadaśva — all worlds, sages, and gods are to be worshipped through Truth: such is my settled conviction.'"
 
@@ -162,7 +162,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **Significance:** It sends the *phalaśruti* that frames Vaiśampāyana's narration to Janamejaya.
 
-> वैशंपायन उवाच। एवं राजा स महात्मा ह्यतीव स्वैदौहित्रैस्तारितोऽमित्रसाह। त्यक्त्वा महीं परमोदारकर्मा स्वर्गं गतः कर्मभिर्व्याप्य पृथ्वीम् ॥ ५१ ॥
+> यो नः स्वर्गजितः सर्वान्यथावृत्तं निवेदयेत्। अनसूयुर्द्रिजाग्रेभ्यः स लभेन्नः सलोकताम् ॥ ५० ॥
 
 **Translation:** "Vaiśampāyana said: Thus that supremely great-souled king, delivered by his own daughter's sons, O crusher of foes, having relinquished the earth after deeds of utmost munificence, pervaded the earth with his acts and attained heaven."
 

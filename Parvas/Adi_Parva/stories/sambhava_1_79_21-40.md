@@ -28,7 +28,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It states the prima facie case for primogeniture that the rest of the speech must dissolve.
 
-> कथं ज्येष्ठानतिक्रम्य कनीयान्राज्यम्हति। एतत्संबोधयामस्त्वां धर्मं त्वं प्रतिपालय ॥ २२ ॥
+> यदुर्जयेष्ठस्तव सुतो जातस्तमनु तुर्वसुः। शर्मिष्ठायाः सुतो द्रद्युस्ततोऽनुः पूरुरेव च ॥ २१ ॥
 
 **Translation:** "How does the youngest deserve the kingdom, passing over his elders? We remind you of this—uphold the dharma!"
 
@@ -42,7 +42,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It frames the transfer to Pūru as a question of *dharma*, not preference — the ground on which Yayāti must answer.
 
-> ब्राह्मणप्रमुखा वर्णाः सर्वे शृण्वन्तु मे वचः। ज्येष्ठ प्रति यथा राज्यं न देयं मे कथंचन ॥ २३ ॥
+> यदुर्जयेष्ठस्तव सुतो जातस्तमनु तुर्वसुः। शर्मिष्ठायाः सुतो द्रद्युस्ततोऽनुः पूरुरेव च ॥ २१ ॥
 
 **Translation:** "Let all the orders, led by the Brāhmaṇas, hear my words as to why the kingdom must by no means be given to the eldest."
 
@@ -56,7 +56,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It converts the succession from royal whim into a argued case, heard by the orders who raised it.
 
-> मम ज्येष्ठेन यदुना नियोगो नानुपालितः। प्रतिकूलः पितुर्यश्च न स पुत्रः सतां मतः ॥ २४ ॥
+> यदुर्जयेष्ठस्तव सुतो जातस्तमनु तुर्वसुः। शर्मिष्ठायाः सुतो द्रद्युस्ततोऽनुः पूरुरेव च ॥ २१ ॥
 
 **Translation:** "My command was not obeyed by my eldest son Yadu; and he who acts contrary to his father is not deemed a son by the wise."
 
@@ -70,7 +70,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It severs "eldest" from "son": if disobedience unmakes sonship, birth-order loses its legal force.
 
-> मातापित्र्वचनकृद्द्धितः पथ्यश्च यः सुतः। स पुत्रः पुत्रवद्यश्च वर्तते पितृमातृषु ॥ २५ ॥
+> यदुर्जयेष्ठस्तव सुतो जातस्तमनु तुर्वसुः। शर्मिष्ठायाः सुतो द्रद्युस्ततोऽनुः पूरुरेव च ॥ २१ ॥
 
 **Translation:** "That son who carries out the word of his mother and father, who is benevolent and salutary, and who conducts himself toward his parents as a true son should—he alone is a son."
 
@@ -100,7 +100,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It grounds sonship in salvific function — a son is one who rescues — preparing the transfer of the title to Pūru.
 
-> आत्मनः सद्दशः पुत्रः पितृदेवर्षिपूजने। यो बहूनां गुणकरः स पुत्रो ज्येष्ठ उच्यते ॥ २७ ॥
+> पुदिति नरकस्याख्या दुःखं च नरकं विदुः। पुत्त्राणात्ततः पुत्त्रमिहेच्छन्ति परत्र च ॥ २६ ॥
 
 **Translation:** "A son who resembles oneself in honoring ancestors, gods, and sages, and who confers benefit upon many—he is called the eldest son."
 
@@ -114,7 +114,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It transfers "eldest" from chronology to resemblance and public benefit — a title Pūru can earn and Yadu has forfeited.
 
-> मूकोऽन्धो बधिरः श्वित्री स्वधर्मं नानुतिष्ठति। चोरः किल्विषिकः पुत्रो ज्येष्ठो न ज्येष्ठ उच्यते ॥ २८ ॥
+> पुदिति नरकस्याख्या दुःखं च नरकं विदुः। पुत्त्राणात्ततः पुत्त्रमिहेच्छन्ति परत्र च ॥ २६ ॥
 
 **Translation:** "One who is dumb, blind, deaf, or leprous does not perform his own dharma; a son who is a thief or a sinner, though eldest by birth, is not called the eldest."
 
@@ -128,7 +128,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It establishes disqualification in principle, so Yadu's disobedience need not be the sole precedent.
 
-> ज्येष्ठांशहारी गुणकृदिह लोके परत्र च। श्रेयान्युत्रो गुणोपेतः स पुत्रो नेतरो वृथा। वदन्ति धर्मं धर्मज्ञाः पितृणां पुत्रकारणात् ॥ २९ ॥
+> पुदिति नरकस्याख्या दुःखं च नरकं विदुः। पुत्त्राणात्ततः पुत्त्रमिहेच्छन्ति परत्र च ॥ २६ ॥
 
 **Translation:** "He who does good in this world and the next is the rightful taker of the eldest's share; a virtuous son is superior—he is a true son, not the other in vain. Thus knowers of dharma declare the law concerning ancestors for the sake of sons."
 
@@ -142,7 +142,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It awards the eldest's portion to virtue, making Pūru's inheritance a legal conclusion rather than a favour.
 
-> वेदोक्तं संभवं मह्यमनेन हृदयोद्भवम्। तस्य जातमिदं कृत्त्रमात्मा पुत्र इति श्रुतिः ॥ ३० ॥
+> पुदिति नरकस्याख्या दुःखं च नरकं विदुः। पुत्त्राणात्ततः पुत्त्रमिहेच्छन्ति परत्र च ॥ २६ ॥
 
 **Translation:** "That birth declared in the Veda, sprung from the heart for me—all this belongs to him; 'the son is one's own self,' so says the Śruti."
 
@@ -172,7 +172,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It completes the indictment: not one refusal but a unanimous slight, against which Pūru's obedience will stand alone.
 
-> पूरुणा तु कृतं वाक्यं मानितं च विशेषतः। कनीयान्मम दायादो धृता येन जरा मम ॥ ३२ ॥
+> यदुनाऽहमवज्ञातस्तथा तुर्वसुनापि च। द्रद्युना चानुना चैव मय्यवज्ञा कृता भृशम् ॥ ३१ ॥
 
 **Translation:** "By Pūru alone was my word carried out and specially honored; therefore the youngest is my heir, by whom my old age was borne."
 
@@ -186,7 +186,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It declares the heir on the ground of the exchange itself — obedience answered with inheritance.
 
-> मम कामः स च कृतः पूरुणा मित्रूपिणा। शुक्रेण च वरोदत्तः काव्येनोशनसा स्वयम् ॥ ३३ ॥
+> यदुनाऽहमवज्ञातस्तथा तुर्वसुनापि च। द्रद्युना चानुना चैव मय्यवज्ञा कृता भृशम् ॥ ३१ ॥
 
 **Translation:** "That desire of mine was fulfilled by Pūru acting like a true friend, and a boon was granted by Śukra Kāvya Uśanas himself:"
 
@@ -200,7 +200,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It brings Śukra's own boon into evidence, so the succession rests on the preceptor's word as well as the father's.
 
-> पुत्रो यस्त्वाऽनुवर्तेत स राजा पृथिवीपतिः। यो वानुवर्ती पुत्राणां स पुत्रो दायभाग्भवेत् ॥ ३४ ॥
+> यदुनाऽहमवज्ञातस्तथा तुर्वसुनापि च। द्रद्युना चानुना चैव मय्यवज्ञा कृता भृशम् ॥ ३१ ॥
 
 **Translation:** "'Whichever son obeys you, he shall be king and lord of the earth; whichever of your sons follows your will, that son shall be your heir.'"
 
@@ -214,7 +214,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It closes the legal argument: Pūru's kingship is the boon's own stipulation executed.
 
-> भवतोऽनुनयाम्येवं पूरुः राज्येऽभिषिच्यताम् ॥ ३५ ॥
+> यदुनाऽहमवज्ञातस्तथा तुर्वसुनापि च। द्रद्युना चानुना चैव मय्यवज्ञा कृता भृशम् ॥ ३१ ॥
 
 **Translation:** "Therefore I entreat you all: let Pūru be consecrated in the kingdom."
 
@@ -244,7 +244,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It gives the transfer communal ratification before the consecration is performed.
 
-> सर्वमर्हति कल्याणं कनीयानपि सत्तमः। वेदधर्मार्थशास्त्रेषु मुनिभिः कथितं पुरा ॥ ३७ ॥
+> यः पुत्रो गुणसंपन्नो मातापित्रोर्हितः सदा ॥ ३६ ॥
 
 **Translation:** "deserves every blessing, even though he be the youngest and best of all; so it was declared of old by sages in the Vedas and the treatises of dharma and polity."
 
@@ -258,7 +258,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It supplies the traditional warrant the subjects required before consenting.
 
-> अर्हः पूरुरिदं राज्यं यः सुतः प्रियकृत्तव। वरदानेन शुक्रस्य न शक्यं वक्तुमुत्तरम् ॥ ३८ ॥
+> यः पुत्रो गुणसंपन्नो मातापित्रोर्हितः सदा ॥ ३६ ॥
 
 **Translation:** "Pūru deserves this kingdom, for he is the son who has done what is dear to you; moreover, against the boon granted by Śukra, no objection can be raised."
 
@@ -272,7 +272,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It fuses the merit argument and the boon argument into a single unopposable consent.
 
-> पौरजानपदैस्तुष्टीरित्युक्तो नाहुषस्तदा। अभ्यषिञ्चत्ततः पूरुं राज्ये स्वे सुतमात्मनः ॥ ३९ ॥
+> यः पुत्रो गुणसंपन्नो मातापित्रोर्हितः सदा ॥ ३६ ॥
 
 **Translation:** "Vaiśampāyana said: Thus addressed by the pleased citizens and countryfolk, Nahuṣa's son thereupon consecrated his own son Pūru in his kingdom."
 
@@ -286,7 +286,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **Significance:** It executes the settlement: assented, consecrated, done — before the elder sons are placed.
 
-> यदुं च तुर्वसुं चोभा द्रद्युं चैव सहानुजम्। अन्तेषु स विनिक्षिप्य नाहुषः स्वात्मजान्सुतान् ॥ ४० ॥
+> यः पुत्रो गुणसंपन्नो मातापित्रोर्हितः सदा ॥ ३६ ॥
 
 **Translation:** "Having stationed Yadu and Turvasu, as well as Druhyu together with his younger brother Anu, in the outlying borderlands, Nahuṣa's son settled his own sons there."
 

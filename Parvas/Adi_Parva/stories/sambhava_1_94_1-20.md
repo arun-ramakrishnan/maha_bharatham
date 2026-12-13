@@ -28,7 +28,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It converts beholding (1.92) into an offer, with the offer's terms to follow.
 
-> सुवर्णमालां वासांसि कुण्डले परिहाटके। नानापत्तनजे शुभ्रे मणिरत्ने च शोभने ॥ २ ॥
+> सुव्यक्तं राजपुत्री त्वं यथा कल्याणि भाषसे। भार्या मे भव सुश्रोणि ब्रूहि किं करवाणि ते ॥ १ ॥
 
 **Translation:** "Garlands of gold, fine garments, earrings of pure gold, bright and lustrous gems and jewels born in many distant cities —"
 
@@ -42,7 +42,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It suspends the gift-list into verse 3's total offer.
 
-> आहरामि तवाद्याहं निष्कादीन्यजिनानि च। सर्वं राज्यं तवाद्यास्तु भार्या मे भव शोभने ॥ ३ ॥
+> सुव्यक्तं राजपुत्री त्वं यथा कल्याणि भाषसे। भार्या मे भव सुश्रोणि ब्रूहि किं करवाणि ते ॥ १ ॥
 
 **Translation:** "all these, along with golden neck-ornaments and fine deerskins, I shall bring for you this very day! Let my entire kingdom be yours today; become my wife, O lovely one."
 
@@ -56,7 +56,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It completes the material proposal before the ritual one (v.4).
 
-> गान्धर्वेण च मां भीरु विवाहेनैहि सुन्दरि। विवाहानां हि रम्भोरु गान्धर्वः श्रेष्ठ उच्यते ॥ ४ ॥
+> सुव्यक्तं राजपुत्री त्वं यथा कल्याणि भाषसे। भार्या मे भव सुश्रोणि ब्रूहि किं करवाणि ते ॥ १ ॥
 
 **Translation:** "'Come to me, O timid beauty, through the gāndharva form of marriage; for among all forms of marriage, O maiden with thighs like plantain-stems, the gāndharva is declared the highest.'"
 
@@ -86,7 +86,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It states the counter-premise: gift belongs to the father.
 
-> पिता हि मे प्रभुर्नित्यं दैवतं परमं मम। यस्मै मां दास्यति पिता स मे भर्ता भविष्यति ॥ ६ ॥
+> फलाहारो गतो राजन्पिता मे इत आश्रमात्। मुहूर्त संप्रतीक्षस्व स मां तुभ्यं प्रदास्यति ॥ ५ ॥
 
 **Translation:** "'For my father is ever my lord and my supreme deity; to whomever my father bestows me, he alone shall become my husband.'"
 
@@ -100,7 +100,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It grounds her refusal in the father's double authority.
 
-> पिता रक्षति कौमारे भर्ता रक्षति यौवने। पुत्रस्तु स्थाविरे भावे न स्त्री स्वातन्त्र्यमर्हति ॥ ७ ॥
+> फलाहारो गतो राजन्पिता मे इत आश्रमात्। मुहूर्त संप्रतीक्षस्व स मां तुभ्यं प्रदास्यति ॥ ५ ॥
 
 **Translation:** "'A father guards a woman in her maidenhood, a husband guards her in her youth, and a son in her old age; a woman does not deserve independence.'"
 
@@ -114,7 +114,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It supplies the dharma maxim her refusal stands on.
 
-> अमन्यमाना राजेन्द्र पितरं मे तपस्विनम्। अधर्मेण हि धर्मिष्ठ कथं वरमुपास्महे ॥ ८ ॥
+> फलाहारो गतो राजन्पिता मे इत आश्रमात्। मुहूर्त संप्रतीक्षस्व स मां तुभ्यं प्रदास्यति ॥ ५ ॥
 
 **Translation:** "'Disregarding my ascetic father, O foremost of kings, how could I unrighteously accept a husband, O knower of dharma?'"
 
@@ -144,7 +144,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It pivots to her warning (vv.10–12) about what such heaps do when lit.
 
-> मन्युप्रहरणा विप्रा न विप्राः शखरपाणयः ॥ १० ॥
+> मामैवं वद कल्याणि तपोराशिं दमात्मकम् ॥ ९ ॥
 
 **Translation:** "Śakuntalā said: 'Wrath is the weapon of Brahmins; Brahmins do not carry arms of steel.'"
 
@@ -158,7 +158,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It states the premise her similes (vv.11–12) will prove.
 
-> मन्युना घ्रन्ति ते शत्रून्वज्रेणेन्द्र इवासुरान्। अग्निदहति तेजोभिः सूर्यों दहति रस्मिभिः ॥ ११ ॥
+> मामैवं वद कल्याणि तपोराशिं दमात्मकम् ॥ ९ ॥
 
 **Translation:** "'With their wrath they slay their foes just as Indra slays the Asuras with his thunderbolt. Fire burns with its flames, and the sun burns with its rays;'"
 
@@ -172,7 +172,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It escalates the warning from proverb to cosmic pattern.
 
-> राजा दहति दण्डेन ब्राह्मणो मन्युना दहेत्। क्रोधिता मन्युना घ्नन्ति वज्जपाणिरिवासुरान् ॥ १२ ॥
+> मामैवं वद कल्याणि तपोराशिं दमात्मकम् ॥ ९ ॥
 
 **Translation:** "'a king burns with his rod of punishment, but a Brahmin burns with his wrath. When angered, they destroy with their fury just as the thunderbolt-wielding Indra destroys the Asuras.'"
 
@@ -202,7 +202,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It removes the deterrent and restates desire as fact.
 
-> आत्मनो बन्धुरात्मैव गतिरात्मैव चात्मनः। आत्मनैवात्मनो दानं कर्तुमरहसि धर्मतः ॥ १४ ॥
+> जाने भद्रे महर्षि तं तस्य मन्युर्न विद्यते। इच्छामि त्वां वरारोहे भजमानामनिन्दिते। त्वदर्थं मां स्थितं विन्द्धि त्वद्गतं हि मनो मम ॥ १३ ॥
 
 **Translation:** "'One's own self is one's own kinsman, and one's own self is one's own refuge; therefore you may righteously make the gift of yourself by yourself.'"
 
@@ -232,7 +232,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It opens the eight-form doctrine on which his case rests.
 
-> गान्धर्वो राक्षसश्चैव पैशाचश्चाष्टमः स्मृतः। तेषांधर्म्यान्यथापूर्वं मनुः स्वायंभुवोऽब्रवीत् ॥ १६ ॥
+> अष्टावेव समासेन विवाहा धर्मतः स्मृताः। ब्राह्मो दैवस्तथैवार्षः प्राजापत्यस्तथाऽऽसुरः ॥ १५ ॥
 
 **Translation:** "'the gāndharva, the rākṣasa, and the paiśāca declared as the eighth. Among these, Svāyambhuva Manu proclaimed which are righteous in descending order.'"
 
@@ -246,7 +246,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It completes the eight and invokes the source for ranking them.
 
-> प्रशस्तांश्चतुरः पूर्वा्त्राह्मणस्योपधारय। षडानुपूर्या क्षत्रस्य विन्द्धि धर्म्याननिन्दिते ॥ १७ ॥
+> अष्टावेव समासेन विवाहा धर्मतः स्मृताः। ब्राह्मो दैवस्तथैवार्षः प्राजापत्यस्तथाऽऽसुरः ॥ १५ ॥
 
 **Translation:** "'Understand that the first four are commended for a Brahmin; and know, O blameless maiden, that six in due order are righteous for a Kṣatriya.'"
 
@@ -260,7 +260,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It places six forms, gāndharva among them, within Kṣatriya righteousness.
 
-> राज्ञां तु राक्षसोऽप्युक्तो विद्वुदेष्वासुरः स्मृतः। पञ्चानां तु त्रयो धर्म्या अधर्म्यौं द्वौ स्मृताविह ॥ १८ ॥
+> अष्टावेव समासेन विवाहा धर्मतः स्मृताः। ब्राह्मो दैवस्तथैवार्षः प्राजापत्यस्तथाऽऽसुरः ॥ १५ ॥
 
 **Translation:** "'For kings, even the rākṣasa is sanctioned, while for Vaiśyas and Śūdras the āsura is prescribed. Among the five, three are righteous and two are declared unrighteous here.'"
 
@@ -274,7 +274,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It narrows the field: three righteous among five named, the stage set for v.19's exclusion.
 
-> पैशाच आसुरश्चैव न कर्तव्यौ कदाचन। अनेन विधिना कार्यो धर्मस्यैषा गतिः स्मृता ॥ १९ ॥
+> अष्टावेव समासेन विवाहा धर्मतः स्मृताः। ब्राह्मो दैवस्तथैवार्षः प्राजापत्यस्तथाऽऽसुरः ॥ १५ ॥
 
 **Translation:** "'The paiśāca and the āsura must never be practiced at any time. One should act according to this rule — such is the established course of dharma.'"
 
@@ -288,7 +288,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **Significance:** It bars the two forms no one may use, herding the argument to gāndharva and rākṣasa.
 
-> गान्धर्वराक्षसौ क्षत्रे धर्म्यों तौ मा विशङ्किथाः। पृथग्वा यदि वा मिश्रौ कर्तव्यौ नात्र संशयः ॥ २० ॥
+> अष्टावेव समासेन विवाहा धर्मतः स्मृताः। ब्राह्मो दैवस्तथैवार्षः प्राजापत्यस्तथाऽऽसुरः ॥ १५ ॥
 
 **Translation:** "'Both the gāndharva and the rākṣasa are righteous for the Kṣatriya order — have no doubt about them! Whether taken separately or combined, they may be practiced; of this there is no doubt.'"
 

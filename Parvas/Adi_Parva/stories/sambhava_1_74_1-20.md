@@ -28,7 +28,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It opens the confrontation.
 
-> नाधर्मश्चरितो राजन्सद्यः फलति गौरिव। शनैरावर्त्यमानो हि कर्तुर्मूलानि कृन्तति ॥ २ ॥
+> ततः काव्यो भूगुश्रेष्ठः समन्युरुपगम्य ह। वृषपर्वाणमासीनमित्युवाचाविचारयन् ॥ १ ॥
 
 **Translation:** "Unrighteousness once committed, O king, does not bear fruit immediately like a cow giving milk; rather, turning back gradually, it cuts away the very roots of the doer."
 
@@ -42,7 +42,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It states the ripening doctrine.
 
-> पुत्रेषु वा नष्तूषु वा न चेदात्मनि पश्यति। फलत्येव ध्रुवं पापं गुरुभुक्तमिवोदरे ॥ ३ ॥
+> ततः काव्यो भूगुश्रेष्ठः समन्युरुपगम्य ह। वृषपर्वाणमासीनमित्युवाचाविचारयन् ॥ १ ॥
 
 **Translation:** "If not seen in oneself, it manifests in sons or grandsons; sin surely ripens like heavy food eaten in the stomach."
 
@@ -56,7 +56,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It deepens the threat.
 
-> अधीयानं हितं राजन्क्षमावन्तं जितेन्द्रियम्। यदघातयथा विप्रं कचमाङ्गिरसं तदा। अपापशीलं धर्मज्ञं शुश्रूषुं मद्गहे रतम् ॥ ४ ॥
+> ततः काव्यो भूगुश्रेष्ठः समन्युरुपगम्य ह। वृषपर्वाणमासीनमित्युवाचाविचारयन् ॥ १ ॥
 
 **Translation:** "Studious, benevolent, O king, forbearing and self-controlled — when you had that brāhmaṇa Kaca, son of Aṅgiras, slain — sinless, righteous, obedient, devoted to my household;"
 
@@ -70,7 +70,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It enters the first crime.
 
-> शर्मिष्ठया देवयानी क्ूरमुक्ता बहु प्रभो। विप्रकृत्य च संरम्भात्कूपे क्षिप्ठा मनस्विनी ॥ ५ ॥
+> ततः काव्यो भूगुश्रेष्ठः समन्युरुपगम्य ह। वृषपर्वाणमासीनमित्युवाचाविचारयन् ॥ १ ॥
 
 **Translation:** "And now Devayānī, proud of spirit, has been spoken to cruelly and at length by Śarmiṣṭhā, O lord, and after being insulted was flung into a well in fury."
 
@@ -84,7 +84,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It enters the second crime.
 
-> सा न कल्पेत वासाय तयाहं रहितः कथम्। वसेयमिह तस्मात्ते त्यजामि विषयं नृूप ॥ ६ ॥
+> ततः काव्यो भूगुश्रेष्ठः समन्युरुपगम्य ह। वृषपर्वाणमासीनमित्युवाचाविचारयन् ॥ १ ॥
 
 **Translation:** "She will not consent to remain here; how could I dwell here bereft of her? Therefore, O king, I abandon your realm."
 
@@ -98,7 +98,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It pronounces the departure.
 
-> वधादनर्हतस्तस्य वधाच्च दुहितुर्मम। वृषपर्वन्निबोधेदं त्यक्ष्यामि त्वां सबान्धवम्। स्थातुं त्वद्धिषये राजन्न शक्ष्यामि त्वया सह ॥ ७ ॥
+> ततः काव्यो भूगुश्रेष्ठः समन्युरुपगम्य ह। वृषपर्वाणमासीनमित्युवाचाविचारयन् ॥ १ ॥
 
 **Translation:** "Because of the slaughter of that undeserving youth and the attempted murder of my daughter, know this, O Vṛṣaparvan: I shall forsake you together with your kinsmen; I cannot stay in your kingdom with you, O king."
 
@@ -112,7 +112,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It makes the departure irrevocable in form.
 
-> मा शोच वृषपर्वसत्वं मा क्रुध्यस्व विशांपते। स्थातुं ते विषये राजन्न शक्ष्यामि तया विना। अस्या गतिर्गतिर्मह्यं प्रियमस्याः प्रियं मम ॥ ८ ॥
+> ततः काव्यो भूगुश्रेष्ठः समन्युरुपगम्य ह। वृषपर्वाणमासीनमित्युवाचाविचारयन् ॥ १ ॥
 
 **Translation:** "Do not grieve, O Vṛṣaparvan, do not be angry, O lord of peoples; I cannot remain in your realm without her — her course is my course, what is dear to her is dear to me."
 
@@ -142,7 +142,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It pleads the defence of ignorance.
 
-> अहो मामभिजानासि दैत्य मिथ्याप्रलापिनम्। यथेममात्मनो दोषं न नियच्छस्युपेक्षसे ॥ १० ॥
+> यदि ब्रह्मन्यातयामि यदि वा क्रोशयाम्यहम्। शर्मिष्ठया देवयानीं तेन गच्छाम्यसद्गतिम् ॥ ९ ॥
 
 **Translation:** "Śukra said: ‘Aha! You take me for a babbler of falsehoods, O Daitya, inasmuch as you do not check this fault of yours, and instead overlook it.’"
 
@@ -156,7 +156,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It rejects the defence.
 
-> नाधर्मं न मृषावादं त्वयि जानामि भार्गव। त्वयि धर्मश्च सत्यं च तत्प्रसीदतु नो भवान् ॥ ११ ॥
+> यदि ब्रह्मन्यातयामि यदि वा क्रोशयाम्यहम्। शर्मिष्ठया देवयानीं तेन गच्छाम्यसद्गतिम् ॥ ९ ॥
 
 **Translation:** "Vṛṣaparvan said: ‘I know neither unrighteousness nor falsehood in you, O Bhārgava; in you abide dharma and truth — therefore be gracious to us!’"
 
@@ -170,7 +170,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It begs grace.
 
-> यद्यस्मानपहाय त्वमितो गच्छसि भार्गव। समुद्रं संप्रवेक्ष्यामि पूर्वं मद्धान्धवैः सह ॥ १२ ॥
+> यदि ब्रह्मन्यातयामि यदि वा क्रोशयाम्यहम्। शर्मिष्ठया देवयानीं तेन गच्छाम्यसद्गतिम् ॥ ९ ॥
 
 **Translation:** "‘If, abandoning us, you depart from here, O Bhārgava, I shall first enter the ocean together with my kinsmen,'"
 
@@ -184,7 +184,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It begins the threats.
 
-> पातालमथवा चाग्निं नान्यदस्ति परायणम्। यद्येव देवान्गच्छेस्त्वं मां च त्यक्त्वा ग्रहाधिप। सर्वत्यागं ततः कृत्वा प्रविशामि हुताशनम् ॥ १३ ॥
+> यदि ब्रह्मन्यातयामि यदि वा क्रोशयाम्यहम्। शर्मिष्ठया देवयानीं तेन गच्छाम्यसद्गतिम् ॥ ९ ॥
 
 **Translation:** "‘Or Pātāla, or fire — there is no other refuge. If you thus go over to the gods forsaking me, O lord of planets, then renouncing all, I shall enter the fire.’"
 
@@ -214,7 +214,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It refuses the suicide-bargain.
 
-> प्रसाद्यतां देवयानी जीवितं यत्र मे स्थितम्। योगक्षेमकरस्तेऽहमिन्द्रस्येव बृहस्पतिः ॥ १५ ॥
+> समुद्रं प्रविशध्वं वा दिशो वा द्रवतासुराः। दुहितुर्नाप्रियं सोढुं शक्तोऽहं दयिता हि मे ॥ १४ ॥
 
 **Translation:** "Śukra said: ‘Let Devayānī be appeased, in whom my very life resides! Then I shall secure your welfare and prosperity, as Bṛhaspati does for Indra.’"
 
@@ -228,7 +228,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It turns the negotiation.
 
-> यत्किंचिदसुरेन्द्राणां विद्यते वसु भार्गव। भुवि हस्तिगवाश्वं च तस्य त्वं मम चेश्वरः ॥ १६ ॥
+> समुद्रं प्रविशध्वं वा दिशो वा द्रवतासुराः। दुहितुर्नाप्रियं सोढुं शक्तोऽहं दयिता हि मे ॥ १४ ॥
 
 **Translation:** "‘Whatever wealth belongs to the lords of Asuras on earth — elephants, cattle, and horses — of that, and of me as well, you are the master, O Bhārgava.’"
 
@@ -242,7 +242,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It makes the offer total.
 
-> यत्किंचिदस्ति द्रविणं दैत्यन्द्राणां महासुर। तस्येश्वरोस्मि यद्येषा देवयानी प्रसाद्यताम् ॥ १७ ॥
+> समुद्रं प्रविशध्वं वा दिशो वा द्रवतासुराः। दुहितुर्नाप्रियं सोढुं शक्तोऽहं दयिता हि मे ॥ १४ ॥
 
 **Translation:** "Śukra said: ‘If I am the master of whatever wealth belongs to the Daitya lords, O great Asura, then let this Devayānī be propitiated!’"
 
@@ -272,7 +272,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It moves the settlement to her court.
 
-> यदि त्वमीश्वरस्तात राज्ञो वित्तस्य भार्गव। नाभिजानामि तत्तेऽहं राजा तु वदतु स्वयम् ॥ १९ ॥
+> एवमुक्तस्तथेत्याह वृषपर्वा महाकविम्। देवयान्यन्तिकं गत्वा तमर्थं प्राह भार्गवः ॥ १८ ॥
 
 **Translation:** "Devayānī said: ‘If you are master of the king’s wealth, O father Bhārgava, I do not know that directly — let the king himself say so.’"
 
@@ -286,7 +286,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **Significance:** It requires the king's personal submission.
 
-> शुक्रस्य वचनं श्रुत्वा वृषपर्वा सबान्धवः। देवयानि प्रसीदेति पपात भुवि पादयोः ॥ २० ॥
+> एवमुक्तस्तथेत्याह वृषपर्वा महाकविम्। देवयान्यन्तिकं गत्वा तमर्थं प्राह भार्गवः ॥ १८ ॥
 
 **Translation:** "Hearing Śukra’s words, Vṛṣaparvan together with his kinsmen fell upon the ground at her feet, saying, ‘Be gracious, O Devayānī!’"
 

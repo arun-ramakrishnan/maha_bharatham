@@ -28,7 +28,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It completes the first account.
 
-> आहूतो विद्यया भद्रे भार्गवेण महात्मना। त्वत्समीपमिहायातः कथंचित्प्राप्तजीवितः ॥ ४२ ॥
+> इत्युक्तमात्रे मां हत्वा पेषीकृत्वा तु दानवाः। दत्त्वा शालावृकेभ्यस्तु सुखं जग्मुः स्वमालयं ॥ ४१ ॥
 
 **Translation:** "'Summoned by the lore by the great-souled Bhārgava, O blessed one, I have come back to your presence, somehow regaining my life.'"
 
@@ -42,7 +42,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It closes the fiction's first episode.
 
-> हतोऽहमिति चाचख्यौ पृष्टो ब्राह्मणकन्यया। स पुनर्देवयान्योक्तः पुष्पाण्याहर मे द्धिज ॥ ४३ ॥
+> इत्युक्तमात्रे मां हत्वा पेषीकृत्वा तु दानवाः। दत्त्वा शालावृकेभ्यस्तु सुखं जग्मुः स्वमालयं ॥ ४१ ॥
 
 **Translation:** "'Thus, questioned by the Brāhmaṇa maiden, he told her, “I was slain.” Again, told by Devayānī, “Bring me flowers, O twice-born,”'"
 
@@ -56,7 +56,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It launches the second murder.
 
-> वनं ययौ कचो विप्रो दशुर्दानवाश्च तम्। पुनस्तं पेषयित्वा तु समुद्राम्भस्यमिश्रयन् ॥ ४४ ॥
+> इत्युक्तमात्रे मां हत्वा पेषीकृत्वा तु दानवाः। दत्त्वा शालावृकेभ्यस्तु सुखं जग्मुः स्वमालयं ॥ ४१ ॥
 
 **Translation:** "'the Brāhmaṇa Kaca went to the forest, and the Dānavas saw him; grinding him to paste once more, they mixed him into the waters of the ocean.'"
 
@@ -70,7 +70,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It records the second death.
 
-> चिरं गतं पुनः कन्या पित्रे तं संन्यवेदयत्। विप्रेण पुनराहूतो विद्यया गुरुदेहजः। पुनरावृत्य तद्धृत्तं न्यवेदयत तद्यथा ॥ ४५ ॥
+> इत्युक्तमात्रे मां हत्वा पेषीकृत्वा तु दानवाः। दत्त्वा शालावृकेभ्यस्तु सुखं जग्मुः स्वमालयं ॥ ४१ ॥
 
 **Translation:** "'When he was long delayed, the maiden again informed her father; summoned anew by the Brāhmaṇa’s lore, the son of the preceptor returned once more and related all that had happened.'"
 
@@ -100,7 +100,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It sets the belly-voice trap.
 
-> अपिबत्सुरया सार्धं कचभस्म भूगृद्धहः। सा सायन्तनवेलायामगोपा गाः समागताः ॥ ४७ ॥
+> ततस्तृतीयं हत्वा तं दग्ध्वा कृत्वा च चूर्णशः। प्रायच्छन्त्राह्मणायैव सुरायामसुरास्तथा ॥ ४६ ॥
 
 **Translation:** "'The scion of Bhṛgu drank Kacha’s ashes together with the wine. At the hour of dusk, the kine returned without their herdsman.'"
 
@@ -114,7 +114,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It lodges Kaca where the summons cannot reach him ordinarily.
 
-> देवयानी शङ्कमाना दृष्ट्या पितरमब्रवीत्। पुष्पाहारः प्रेषणकृत्कचस्तात न दृश्यते ॥ ४८ ॥
+> ततस्तृतीयं हत्वा तं दग्ध्वा कृत्वा च चूर्णशः। प्रायच्छन्त्राह्मणायैव सुरायामसुरास्तथा ॥ ४६ ॥
 
 **Translation:** "'Filled with foreboding, Devayānī saw her father and spoke: “The flower-gatherer, the performer of errands — Kaca, O father, is not to be seen!'"
 
@@ -128,7 +128,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It reports the third death.
 
-> व्यक्तं हतो मृतो वापि कचस्तात भविष्यति। तं विना न च जीवेयं कचं सत्यं ब्रवीमि ते ॥ ४९ ॥
+> ततस्तृतीयं हत्वा तं दग्ध्वा कृत्वा च चूर्णशः। प्रायच्छन्त्राह्मणायैव सुरायामसुरास्तथा ॥ ४६ ॥
 
 **Translation:** "'Clearly Kaca must have been slain or died, O father; without Kaca I could not live — this truth I tell you.'"
 
@@ -158,7 +158,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It stages the comedy-turned-horror.
 
-> बृहस्पतेः सुतः पुत्रि कचः प्रेतगतिं गतः। विद्यया जीवितोऽप्येवं हन्यते करवाम किम् ॥ ५१ ॥
+> श्रुत्वा पुत्रीवचः काव्यो मन्त्रेणाहूतवान्कचम्। ज्ञात्वा बहिष्ठमज्ञात्वा स्वकुक्षिस्थं कचं नृप ॥ ५० ॥
 
 **Translation:** "'My daughter, Kaca, the son of Bṛhaspati, has gone the way of the dead; though revived by my lore, he is slain again and again — what can we do?'"
 
@@ -172,7 +172,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It admits the summons failed for reasons he cannot name.
 
-> मैवं शुचो मा रुद देवयानि न त्वादृशी मर्त्यमनुप्रशोचते। यस्यास्तव ब्रह्म च ब्राह्मणाश्च सेन्द्रा देवा वसवोऽथाश्विनौ च ॥ ५२ ॥
+> श्रुत्वा पुत्रीवचः काव्यो मन्त्रेणाहूतवान्कचम्। ज्ञात्वा बहिष्ठमज्ञात्वा स्वकुक्षिस्थं कचं नृप ॥ ५० ॥
 
 **Translation:** "'Grieve not thus, weep not, O Devayānī! One like you does not mourn for a mortal — you before whom the Veda and Brāhmaṇas, the gods with Indra, the Vasus, and the Aśvins,'"
 
@@ -186,7 +186,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It measures Śukra's power-world before the fall.
 
-> सुरद्धिषश्चैव जगच्च सर्वमुपस्थाने सन्नमन्ति प्रभावात्। अशक्योऽसौ जीवयितुं द्विजातिः संजीवितो वध्यते चैव भूयः ॥ ५३ ॥
+> श्रुत्वा पुत्रीवचः काव्यो मन्त्रेणाहूतवान्कचम्। ज्ञात्वा बहिष्ठमज्ञात्वा स्वकुक्षिस्थं कचं नृप ॥ ५० ॥
 
 **Translation:** "'and the foes of the gods and the whole world bow down in attendance through my power. Impossible is it to keep that twice-born alive: revived, he is slain again!'"
 
@@ -216,7 +216,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It refuses the consolation.
 
-> स ब्रह्मचारी च तपोधनश्च सदोत्थितः कर्मसु चैव दक्षः। कचस्य मार्ग प्रतिपत्स्ये न भोक्ष्ये प्रियो हि मे तात कचोऽभिरूपः ॥ ५५ ॥
+> यस्याङ्गिरा वृद्धतमः पितामहो बृहस्पतिश्चापि पिता तपोनिधिः। ऋषेः पुत्रं तमथो वापि पौत्रं कथं न शोचेयमहं न रुद्याम् ॥ ५४ ॥
 
 **Translation:** "'He is a brahmacārin, rich in austerity, ever alert and diligent in his duties. I shall follow Kaca’s path and eat no more — for dear to me, O father, is handsome Kaca!'"
 
@@ -230,7 +230,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It compels the final call.
 
-> असंशयं मामसुरा द्विषन्ति ये मे शिष्यं नागसं सूदयन्ति। अब्राह्मणं कर्तुमिच्छन्ति रौद्रास्ते मां यथा प्रस्तुतं दानवैहि। अप्यस्य पापस्य भवेदिहान्तः कं ब्रह्महत्या न दहेदपीन्द्रम् ॥ ५६ ॥
+> यस्याङ्गिरा वृद्धतमः पितामहो बृहस्पतिश्चापि पिता तपोनिधिः। ऋषेः पुत्रं तमथो वापि पौत्रं कथं न शोचेयमहं न रुद्याम् ॥ ५४ ॥
 
 **Translation:** "'Undoubtedly the Asuras hate me, since they slay my blameless disciple; fierce as they are, they seek to strip me of Brāhmaṇahood, as has now been set in motion by the Dānavas. May there be an end here to this sin — whom would the murder of a Brāhmaṇa not burn, even Indra himself!'"
 
@@ -260,7 +260,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It triggers the answer from within.
 
-> कचोऽपि राजन्स महानुभावो विद्याबलाल्लब्धमतिर्महात्मा। गुरोर्हि भीतो विद्यया चोपहूतः। शनैर्वाक्यं जठरे व्याजहार ॥ ५८ ॥
+> संचोदितो देवयान्या महर्षिः पुनराह्वयत्। संरम्भेणैव काव्यो हि बृहस्पतिसुतं कचम् ॥ ५७ ॥
 
 **Translation:** "'And Kaca too, O king, that great-souled and noble one, regaining consciousness by the power of the lore, yet fearful of his preceptor when summoned by the vidyā, spoke softly from within the belly:'"
 
@@ -274,7 +274,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It presents the voice.
 
-> प्रसीद भगवन्मह्यं कचोऽहमभिवादये। यथा बहुमतः पुत्रस्तथा मन्यतु मां भवान् ॥ ५९ ॥
+> संचोदितो देवयान्या महर्षिः पुनराह्वयत्। संरम्भेणैव काव्यो हि बृहस्पतिसुतं कचम् ॥ ५७ ॥
 
 **Translation:** "'Be gracious to me, O revered one! I am Kaca; I salute you. Look upon me as you would upon a deeply cherished son.'"
 
@@ -288,7 +288,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **Significance:** It identifies the voice.
 
-> तमब्रवीत्केन पथोपनीतस्त्वं चोदरे तिष्ठसि ब्रूहि विप्र। अस्मिन्मुहूर्ते ह्यसुरान्विनाश्य गच्छामि देवानहमद्य विप्र ॥ ६० ॥
+> संचोदितो देवयान्या महर्षिः पुनराह्वयत्। संरम्भेणैव काव्यो हि बृहस्पतिसुतं कचम् ॥ ५७ ॥
 
 **Translation:** "'By what path were you brought here, that you stand inside my belly? Tell me, O Brāhmaṇa! This very instant, destroying the Asuras, I shall go over to the gods today, O Brāhmaṇa!'"
 

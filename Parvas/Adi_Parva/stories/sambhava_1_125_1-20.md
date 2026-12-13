@@ -22,7 +22,7 @@ Abiding there too in highest austerity, valiant king became pleasing to behold f
 
 **Word-by-word:** तत्रापि तपसि श्रेष्ठे (abiding there too in highest austerity) · वर्तमानः स वीर्यवान् (that valiant king abiding) · सिद्धचारणसङ्घानां (for the hosts of Siddhas and Cāraṇas) · बभूव प्रियदर्शनः (became pleasing to behold)
 
-> शुश्रूषुरनहंवादी संयतात्मा जितेन्द्रियः। स्वर्गं गन्तुं पराक्रान्तः स्वेन वीर्येण भारत ॥ २ ॥
+> तत्रापि तपसि श्रेष्ठे वर्तमानः स वीर्यवान्। सिद्धचारणसङ्कानां बभूव प्रियदर्शनः ॥ १ ॥
 
 **Translation:** Obedient in service, free from egotism, self-controlled, and master of his senses, he strove with his own spiritual vigour to attain heaven, O Bhārata.
 
@@ -30,7 +30,7 @@ Abiding there too in highest austerity, valiant king became pleasing to behold f
 
 **Word-by-word:** शुश्रूषुरनहंवादी (obedient in service, free from egotism) · संयतात्मा जितेन्द्रियः (self-controlled, master of his senses) · स्वर्गं गन्तुं पराक्रान्तः (he strove to attain heaven) · स्वेन वीर्येण भारत (with his own spiritual vigour, O Bhārata)
 
-> केषांचिदभवद्धाता केषांचिदभवत्सखा। ऋषयस्त्वपरे चैनं पुत्रवत्पर्यपालयन् ॥ ३ ॥
+> तत्रापि तपसि श्रेष्ठे वर्तमानः स वीर्यवान्। सिद्धचारणसङ्कानां बभूव प्रियदर्शनः ॥ १ ॥
 
 **Translation:** To some he became a brother, to others a friend, while still other sages cherished and protected him like a son.
 
@@ -38,7 +38,7 @@ Abiding there too in highest austerity, valiant king became pleasing to behold f
 
 **Word-by-word:** केषांचिदभवद्धाता (to some he became a brother) · केषांचिदभवत्सखा (to others a friend) · ऋषयस्त्वपरे चैनम् (while still other sages) · पुत्रवत्पर्यपालयन् (cherished and protected him like a son)
 
-> स तु कालेन महता प्राप्य निष्कल्मषं तपः। ब्रह्म्षिसदृशः पाण्डुर्बभूव भरतर्षभ ॥ ४ ॥
+> तत्रापि तपसि श्रेष्ठे वर्तमानः स वीर्यवान्। सिद्धचारणसङ्कानां बभूव प्रियदर्शनः ॥ १ ॥
 
 **Translation:** In the course of a long time, having attained spotless austerity, Pāṇḍu became equal to a Brahmarṣi, O bull of the Bharatas.
 
@@ -64,7 +64,7 @@ Then on new-moon, strict-vowed great sages assembled, set forth desiring to beho
 
 **Word-by-word:** अमावास्यां तु सहिता (then, on a new-moon day, assembled together) · ऋषयः संशितव्रताः (those great sages of strict vows) · ब्रह्माणं द्रष्टुकामास्ते (desiring to behold Lord Brahmā) · संप्रतस्थुर्महर्षयः (set forth, the great seers)
 
-> संप्रयातानृषीन्दृष्ठा पाण्डुर्वचनमब्रवीत्। भवन्तः क्व गमिष्यन्ति ब्रूत मे वदतां वराः ॥ ६ ॥
+> अमावास्यां तु सहिता ऋषयः संशितन्रताः। ब्रह्माणं द्रष्टुकामास्ते संप्रतस्थुर्महर्षयः ॥ ५ ॥
 
 **Translation:** Seeing the sages setting forth, Pāṇḍu spoke these words: “Where are your honours going? Tell me, O foremost of speakers.”
 
@@ -72,7 +72,7 @@ Then on new-moon, strict-vowed great sages assembled, set forth desiring to beho
 
 **Word-by-word:** संप्रयातानृषीन्दृष्ठ्वा (seeing the sages setting forth) · पाण्डुर्वचनमब्रवीत् (Pāṇḍu spoke these words) · भवन्तः क्व गमिष्यन्ति (where are your honours going) · ब्रूत मे वदतां वराः (tell me, O foremost of speakers)
 
-> समावायो महानद्य ब्रह्मलोके महात्मनाम्। देवानां च ऋषीणां च पितृणां च महात्मनाम्। वयं तत्र गमिष्यामो द्रष्टरकामाः स्वयंभुवम् ॥ ७ ॥
+> अमावास्यां तु सहिता ऋषयः संशितन्रताः। ब्रह्माणं द्रष्टुकामास्ते संप्रतस्थुर्महर्षयः ॥ ५ ॥
 
 **Translation:** The sages said: “Today there is a great convocation of the high-souled ones in Brahmaloka—of the gods, the sages, and the high-souled ancestors. We are going thither, desiring to behold the Self-Born Lord.”
 
@@ -98,7 +98,7 @@ Rising at once, eager to go with great sages, longing to cross to heaven's furth
 
 **Word-by-word:** पाण्डुरुत्थाय सहसा (rising up at once, Pāṇḍu) · गन्तुकामो महर्षिभिः (eager to go along with the great sages) · सवर्गपारं तितीर्षुः (longing to cross over to the further shore of heaven; store print सवर्गपारं) · स शतमशूङ्गादुदङ्मुखः (he turned northward from Śataśṛṅga)
 
-> प्रतस्थे सह पत्रीभ्यामब्गुवंस्तं च तापसाः। उपर्युपरि गच्छन्तः शैलराजमुदुङ्गुखाः ॥ ९ ॥
+> पाण्डुरुत्थाय सहसा गन्तुकामो महर्षिभिः। सवर्गपारं तितीर्षुः स शतमशूङ्गादुदङ्गेखः ॥ ८ ॥
 
 **Translation:** and set forth together with his two wives; thereupon the ascetics addressed him: “Ascending higher and higher up the King of Mountains, facing north,
 
@@ -124,7 +124,7 @@ We have beheld upon lovely peak many impassable regions, chariot-crowded, song-r
 
 **Word-by-word:** दृष्टवन्तो गिरौ रम्ये (we have beheld upon this lovely peak; store दष्टवन्तो print) · दुर्गान्देशान्बहून्वयम् (many impassable regions) · विमानशतसंबाधाम् (crowded with hundreds of celestial chariots) · गीतस्वरनिनादिताम् (resounding with strains of song)
 
-> आक्रीडभूमिं देवानां गन्धर्वाप्सरसां तथा। उद्यानानि कुबेरस्य समानि विषमाणि च ॥ ११ ॥
+> दष्टवन्तो गिरौ रम्ये दुर्गान्देशान्बहून्वयम्। विमानशतसंबाधां गीतस्वरनिनादिताम् ॥ १० ॥
 
 **Translation:** the pleasure-ground of the gods, Gandharvas, and Apsarases, and the gardens of Kubera, both level and rugged,
 
@@ -132,7 +132,7 @@ We have beheld upon lovely peak many impassable regions, chariot-crowded, song-r
 
 **Word-by-word:** आक्रीडभूमिं देवानाम् (the pleasure-ground of the gods) · गन्धर्वाप्सरसां तथा (and of Gandharvas and Apsarases) · उद्यानानि कुबेरस्य (the gardens of Kubera) · समानि विषमाणि च (both level and rugged)
 
-> महानदीनितम्बांश्च गहनान्गिरिगह्लरान्। सन्ति नित्यहिमा देशा निर्वृक्षमृगपक्षिणः ॥ १२ ॥
+> दष्टवन्तो गिरौ रम्ये दुर्गान्देशान्बहून्वयम्। विमानशतसंबाधां गीतस्वरनिनादिताम् ॥ १० ॥
 
 **Translation:** as well as the banks of great rivers and dense mountain caverns. There lie regions of perpetual snow, devoid of trees, beasts, and birds.
 
@@ -140,7 +140,7 @@ We have beheld upon lovely peak many impassable regions, chariot-crowded, song-r
 
 **Word-by-word:** महानदीनितम्बांश्च (as well as the banks of great rivers) · गहनान्गिरिगह्वरान् (and dense mountain caverns) · सन्ति नित्यहिमा देशाः (there lie regions of perpetual snow) · निर्वृक्षमृगपक्षिणः (devoid of trees, beasts, and birds)
 
-> सन्ति क्वचिन्महादयों दुर्गाः काश्चिद्वरासदाः। नातिक्रामेत पक्षी यान्कुत एवेतरे मृगाः ॥ १३ ॥
+> दष्टवन्तो गिरौ रम्ये दुर्गान्देशान्बहून्वयम्। विमानशतसंबाधां गीतस्वरनिनादिताम् ॥ १० ॥
 
 **Translation:** In places there are vast chasms, impassable and hard to approach, which not even a bird could cross—how much less other creatures!
 
@@ -166,7 +166,7 @@ Only wind moves there, and Siddhas and supreme sages; how could these two royal 
 
 **Word-by-word:** गच्छन्त्यौ शैलराजेऽस्मिन् (how indeed could these two royal princesses walk upon this King of Mountains) · राजपुत्र्यौ कथं न्विमे (store half-verse; the verses other half is quoted in the preceding extract slot: only wind, Siddhas and supreme sages move there)
 
-> न सीदेतामदुःखाहें मा गमो भरतर्षभ ॥ १५ ॥
+> गच्छन्त्यौ शैलराजेऽस्मिन्राजपुत्र्यौ कथं न्विमे ॥ १४ ॥
 
 **Translation:** Let these two, who do not deserve suffering, not perish of exhaustion; do not go, O bull of the Bharatas!”
 
@@ -174,7 +174,7 @@ Only wind moves there, and Siddhas and supreme sages; how could these two royal 
 
 **Word-by-word:** न सीदेतामदुःखार्हे (let these two, who do not deserve suffering, not perish of exhaustion) · मा गमो भरतर्षभ (do not go, O bull of the Bharatas!)
 
-> अप्रजस्य महाभागा न द्वारं परिचक्षते ॥ १६ ॥
+> गच्छन्त्यौ शैलराजेऽस्मिन्राजपुत्र्यौ कथं न्विमे ॥ १४ ॥
 
 **Translation:** Pāṇḍu said: “O illustrious ones, they declare that for a childless man there is no doorway
 
@@ -182,7 +182,7 @@ Only wind moves there, and Siddhas and supreme sages; how could these two royal 
 
 **Word-by-word:** अप्रजस्य महाभागा (O illustrious ones, for a childless man) · न द्वारं परिचक्षते (they declare there is no doorway)
 
-> स्वरगे तेनाभितप्तोऽहमप्रजस्तु ब्रवीमि वः। सोऽहमुग्रेण तपसा सभार्यस्त्यक्तजीवितः ॥ १७ ॥
+> गच्छन्त्यौ शैलराजेऽस्मिन्राजपुत्र्यौ कथं न्विमे ॥ १४ ॥
 
 **Translation:** into heaven; tormented by that thought, I, who am childless, speak to you: abandoning all attachment to life, together with my wives, through fierce austerity
 
@@ -190,7 +190,7 @@ Only wind moves there, and Siddhas and supreme sages; how could these two royal 
 
 **Word-by-word:** स्वर्गे तेनाभितप्तोऽहम् (into heaven — tormented by that thought, I; store स्वरगे print) · अप्रजस्तु ब्रवीमि वः (childless, speak to you) · सोऽहमुग्रेण तपसा (I, together with my wives, through fierce austerity) · सभार्यस्त्यक्तजीवितः (having abandoned all attachment to life)
 
-> अनपत्योऽपि विन्देयं स्वर्गमुग्रेण कर्मणा ॥ १८ ॥
+> गच्छन्त्यौ शैलराजेऽस्मिन्राजपुत्र्यौ कथं न्विमे ॥ १४ ॥
 
 **Translation:** even though childless, I would win heaven through stern endeavour.”
 
@@ -216,7 +216,7 @@ Sages: indeed, O righteous-souled one, we behold for you auspicious, god-like (1
 
 **Word-by-word:** अस्ति वै तव धर्मात्मन् (indeed, O righteous-souled one, we behold for you) · विग्ने देवोपमं शुभम् (auspicious, god-like [store विग्ने print kept])
 
-> दैवोद्दिष्टं नरव्याघ्र कर्मणेहोपपादय ॥ २० ॥
+> अस्ति वै तव धर्मात्मन्विग्न देवोपमं शुभम् ॥ १९ ॥
 
 **Translation:** and sinless progeny, O king, with our divine vision. Bring about through effort here what has been ordained by destiny, O tiger among men!”
 

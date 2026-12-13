@@ -28,7 +28,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It commissions the fourfold definition that follows, order by order.
 
-> आहूताध्यायी गुरुकर्मस्वचोद्यः पूर्वोत्थायी चरमं चोपशायी। मृदुर्दान्तो धृतिमानप्रमत्तः स्वाध्यायशीलः सिध्यति ब्रह्मचारी ॥ २ ॥
+> चरन्ृहस्थः कथमेति धर्मान्कथं भिक्षुः कथमाचार्यकर्मा। वानप्रस्थः सत्पथे सन्निविष्टो बहून्यस्मिन्संप्रति वेदयन्ति ॥ १ ॥
 
 **Translation:** "Yayāti said: Studying when summoned, needing no urging in service to his preceptor, rising first and retiring last, gentle, self-controlled, steadfast, vigilant, and devoted to Vedic recitation—thus the celibate student attains perfection."
 
@@ -42,7 +42,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It gives the first order its portrait in conduct, not doctrine.
 
-> धर्मागतं प्राप्य धनं यजेत दद्यात्सदैवातिथीन्भोजयेच्च। अनाददानश्च परैरदत्तं सैषा गृहस्थोपनिषत्पुराणी ॥ ३ ॥
+> चरन्ृहस्थः कथमेति धर्मान्कथं भिक्षुः कथमाचार्यकर्मा। वानप्रस्थः सत्पथे सन्निविष्टो बहून्यस्मिन्संप्रति वेदयन्ति ॥ १ ॥
 
 **Translation:** "Acquiring wealth by righteous means, let him offer sacrifices, give charity constantly, feed guests, and never take what has not been given by others: this is the ancient secret teaching (upaniṣad) of the householder."
 
@@ -56,7 +56,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It defines the second order as circulation — wealth in by dharma, out by gift.
 
-> स्ववीर्यजीवी वृजिनान्निवृत्तो दाता परेभ्यो न परोपतापी। तादङ्गनिः सिद्धिमुपैति मुख्यां वसन्नरण्ये नियताहारचेष्टः ॥ ४ ॥
+> चरन्ृहस्थः कथमेति धर्मान्कथं भिक्षुः कथमाचार्यकर्मा। वानप्रस्थः सत्पथे सन्निविष्टो बहून्यस्मिन्संप्रति वेदयन्ति ॥ १ ॥
 
 **Translation:** "Living by his own exertion, turned away from sin, generous to others and causing pain to none—such a sage, dwelling in the forest with regulated diet and conduct, attains the foremost perfection."
 
@@ -70,7 +70,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It gives the third order its portrait between exertion and inoffensiveness.
 
-> अशिल्पजीवी गुणवांश्चैव नित्यं जितेन्द्रियः सर्वतो विप्रयुक्तः। अनोकशायी लघुरल्पप्रसारश्वरन्देशानेकचरः स भिक्षुः ॥ ५ ॥
+> चरन्ृहस्थः कथमेति धर्मान्कथं भिक्षुः कथमाचार्यकर्मा। वानप्रस्थः सत्पथे सन्निविष्टो बहून्यस्मिन्संप्रति वेदयन्ति ॥ १ ॥
 
 **Translation:** "Not living by any craft, ever virtuous, with senses conquered, detached from all sides, sleeping wherever night falls without a home, unencumbered, of minimal wants, wandering alone across lands—he is a true mendicant (bhikṣu)."
 
@@ -100,7 +100,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It converts the forest-going of 1.85.4 into an event with a date.
 
-> दशैव पूर्वान्दश चापरांश्च ज्ञातीनथात्मानमथैकविंशम्। अरण्यवासी सुकृते दधाति विमुच्यारण्ये स्वशरीरधातून् ॥ ७ ॥
+> रात्र्या यया वाऽभिजिताश्च लोका भवन्ति कामाभिजिताः सुखाश्च। तामेव रात्रिं प्रयतेत विद्वानरण्यसंस्थो भवितुं यतात्मा ॥ ६ ॥
 
 **Translation:** "Ten generations before him, ten after him, and himself as the twenty-first—the forest-dweller establishes all his kinsmen in pure merit upon casting off the elements of his own body in the forest."
 
@@ -114,7 +114,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It gives the forest-order a retrospective, familial fruit.
 
-> कतिस्विदेव मुनयः कति मौनानि चाप्युत। भवन्तीति तदाचक्ष्व श्रोतुमिच्छामहे वयम् ॥ ८ ॥
+> रात्र्या यया वाऽभिजिताश्च लोका भवन्ति कामाभिजिताः सुखाश्च। तामेव रात्रिं प्रयतेत विद्वानरण्यसंस्थो भवितुं यतात्मा ॥ ६ ॥
 
 **Translation:** "Aṣṭaka said: How many kinds of sages (munis) are there, and how many kinds of silent austerity (maunas)? Declare this to us, for we wish to hear."
 
@@ -128,7 +128,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It opens the muni-definition sequence that will occupy the rest of the range.
 
-> अरण्ये वसतो यस्य ग्रामो भवति पृष्ठतः। ग्रामे वा वसतोऽरण्यं स मुनिः स्याज्जनाधिप ॥ ९ ॥
+> रात्र्या यया वाऽभिजिताश्च लोका भवन्ति कामाभिजिताः सुखाश्च। तामेव रात्रिं प्रयतेत विद्वानरण्यसंस्थो भवितुं यतात्मा ॥ ६ ॥
 
 **Translation:** "Yayāti said: He for whom, while dwelling in the forest, the village lies behind his back—or for whom, while dwelling in the village, the forest lies behind—he is a true muni, O lord of men."
 
@@ -158,7 +158,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It converts definition into procedure for the following pair of verses.
 
-> न ग्राम्यमुपयुञ्जीत य आरण्यो मुनिर्भवेत्। तथास्य वसतोऽरण्ये ग्रामो भवति पृष्ठतः ॥ ११ ॥
+> कर्थंस्विद्धसतोऽरण्ये ग्रामो भवति पृष्ठतः। ग्रामे वा वसतोऽरण्यं कथं भवति पृष्ठतः ॥ १० ॥
 
 **Translation:** "Let the forest-dwelling sage make use of nothing belonging to the village; thus, as he dwells in the forest, the village is left behind his back."
 
@@ -172,7 +172,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It answers the first limb of 1.85.10 with practice, not place.
 
-> अनग्निरनिकेतश्चाप्यगोत्रचरणो मुनिः। कौपीनाच्छादनं यावत्तावदिच्छेद्च चीवरम् ॥ १२ ॥
+> कर्थंस्विद्धसतोऽरण्ये ग्रामो भवति पृष्ठतः। ग्रामे वा वसतोऽरण्यं कथं भवति पृष्ठतः ॥ १० ॥
 
 **Translation:** "Without sacred fire, without a fixed dwelling, stripped of lineage (gotra) and Vedic school (caraṇa), the sage desires only as much rag-cloth as suffices to cover his loins."
 
@@ -186,7 +186,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It specifies the village-less sage's equipment — near nothing, and that near nothing desired only.
 
-> यावत्त्राणाभिसन्धानं तावदिच्छेद्य भोजनम्। तथाऽस्य वसतो ग्रामेऽरण्यं भवति पृष्ठतः ॥ १३ ॥
+> कर्थंस्विद्धसतोऽरण्ये ग्रामो भवति पृष्ठतः। ग्रामे वा वसतोऽरण्यं कथं भवति पृष्ठतः ॥ १० ॥
 
 **Translation:** "And he desires only as much food as sustains the vital breath; thus, even while dwelling in a village, the solitude of the forest stays with him."
 
@@ -216,7 +216,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It brings the taxonomy to its head-term: the silent one perfected.
 
-> धौतदन्तं कृत्तनखं सदा स्रातमलङ्गतम्। असितं सितकर्माणं कस्तम्हति नार्चितुम् ॥ १५ ॥
+> यस्तु कामान्परित्यज्य त्यक्तकर्मा जितेन्द्रियः। आतिष्ठेद्च मुनि्मौनं स लोके सिद्धिमाप्रुयात् ॥ १४ ॥
 
 **Translation:** "With teeth cleansed, nails pared, ever bathed, adorned, unbound, and pure in action—who would not deem it fitting to revere such a sage?"
 
@@ -230,7 +230,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It grounds a question of rank (who reverses whom) in visible discipline.
 
-> तपसा कर्शितः क्षामः क्षीणमांसास्थिशोणितः। स च लोकमिमं जित्वा लोकं विजयते परम् ॥ १६ ॥
+> यस्तु कामान्परित्यज्य त्यक्तकर्मा जितेन्द्रियः। आतिष्ठेद्च मुनि्मौनं स लोके सिद्धिमाप्रुयात् ॥ १४ ॥
 
 **Translation:** "Emaciated and worn down by austerity, his flesh, bone, and blood depleted—conquering this world, he wins the world beyond."
 
@@ -244,7 +244,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It states the emaciated sage's conquest as the range's ascetic climax.
 
-> यदा भवति निर्द्र्द्रो मुनिमौनं समास्थितः। अथ लोकमिमं जित्वा लोकं विजयते परम् ॥ १७ ॥
+> यस्तु कामान्परित्यज्य त्यक्तकर्मा जितेन्द्रियः। आतिष्ठेद्च मुनि्मौनं स लोके सिद्धिमाप्रुयात् ॥ १४ ॥
 
 **Translation:** "When the sage becomes free from the pairs of opposites and firmly established in silence (mauna), then, having conquered this world, he wins the supreme realm."
 
@@ -274,7 +274,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It caps the sage's portraits with the grazing muni's immortality-fitness.
 
-> सामान्यधर्मः सर्वेषां क्रोधो लोभो द्वुहाऽक्षमा। विहाय मत्सरं शाठ्यं दर्प दम्भं च पैशुनम्। क्रोधं लोभं ममत्वं च यस्य नास्ति स धर्मवित् ॥ १९ ॥
+> आस्येन तु यदाऽहारं गोवन्मृगयते मुनिः। अथास्य लोकः सर्वोऽयं सोऽमृतत्वाय कल्पते ॥ १८ ॥
 
 **Translation:** "As the common dharma for all [is freedom from] anger, greed, malice, and intolerance: casting aside envy, deceit, arrogance, hypocrisy, and slander—he in whom anger, greed, and possessiveness do not exist is a true knower of dharma."
 
@@ -288,7 +288,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **Significance:** It universalises the muni-ethic into a dharma for every order asked about in 1.85.1.
 
-> नित्याशनो ब्रह्मचारी गृहस्थो वनगो मुनिः। नाधर्ममशनात्प्राप्येत्कथं ब्रूहीह पृच्छते ॥ २० ॥
+> आस्येन तु यदाऽहारं गोवन्मृगयते मुनिः। अथास्य लोकः सर्वोऽयं सोऽमृतत्वाय कल्पते ॥ १८ ॥
 
 **Translation:** "How may the student, householder, forest-dweller, and ascetic—eating daily—avoid incurring sin through eating? Tell me here as I ask."
 

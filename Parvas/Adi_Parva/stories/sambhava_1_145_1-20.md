@@ -22,7 +22,7 @@ Vaiśampāyana said: with the Kuru prince and Bhīma, foremost of the strong, st
 
 **Word-by-word:** कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे (Vaiśaṃpāyana said: With the Kuru prince and Bhīma, foremost of the strong) · पक्षपातकृतस्नेहः स द्विधेवाभवञ्जनः (standing in the arena, the assembly split as it were in two, their affection driven by partisanship.)
 
-> जय हे कुरुराजेति जय हे भीम इत्युत। पुरुषाणां सुविपुलाः प्रणादाः सहसोत्थिताः ॥ २ ॥
+> कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे। पक्षपातकृतस्नेहः स द्विधेवाभवञ्जनः ॥ १ ॥
 
 **Translation:** ‘Victory, O Kuru king!’ ‘Victory, O Bhīma!’—loud, thunderous roars of men suddenly erupted from the crowd.
 
@@ -30,7 +30,7 @@ Vaiśampāyana said: with the Kuru prince and Bhīma, foremost of the strong, st
 
 **Word-by-word:** जय हे कुरुराजेति जय हे भीम इत्युत (‘Victory, O Kuru king!’ ‘Victory) · पुरुषाणां सुविपुलाः प्रणादाः सहसोत्थिताः (O Bhīma!’—loud, thunderous roars of men suddenly erupted from the crowd.)
 
-> ततः क्षब्धार्णवनिभं रङ्गमालोक्य बुद्धिमान्। भारद्धाजः प्रियं पुत्रमश्वत्थामानमब्रवीत् ॥ ३ ॥
+> कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे। पक्षपातकृतस्नेहः स द्विधेवाभवञ्जनः ॥ १ ॥
 
 **Translation:** Then, beholding the arena resembling a tempestuous ocean, the wise Bhāradvāja spoke to his dear son Aśvatthāman:
 
@@ -38,7 +38,7 @@ Vaiśampāyana said: with the Kuru prince and Bhīma, foremost of the strong, st
 
 **Word-by-word:** ततः क्षब्धार्णवनिभं रङ्गमालोक्य बुद्धिमान् (Then) · भारद्धाजः प्रियं पुत्रमश्वत्थामानमब्रवीत् (beholding the arena resembling a tempestuous ocean, the wise Bhāradvāja spoke to his dear son Aśvatthāman:)
 
-> वारयैतौ महावीयौ कृतयोग्यावुभावपि। मा भूद्रङ्गप्रकोपोऽयं भीमदुर्योधनोद्धवः ॥ ४ ॥
+> कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे। पक्षपातकृतस्नेहः स द्विधेवाभवञ्जनः ॥ १ ॥
 
 **Translation:** ‘Restrain both of these greatly mighty, thoroughly trained heroes! Let no riot erupt in this arena born of Bhīma and Duryodhana!’
 
@@ -64,7 +64,7 @@ Vaiśampāyana said: rising swiftly, Aśvatthāman checked them both, saying: it
 
 **Word-by-word:** तत उत्थाय वेगेन अश्वत्थामा न्यवारयत् · गुरोराज्ञा भीम इति गान्धारे गुरुशासनम् · अलं शिक्षाकृतं वेगमलं साहसमित्युत (Vaiśaṃpāyana said: Rising swiftly, Aśvatthāman checked them both, saying: ‘It is the preceptor’s command, O Bhīma! O son of Gāndhārī, it is the guru’s decree! Enough of this display of trained fury, enough of rashness!’)
 
-> ततस्तावुद्यतगदौ गुरुपुत्रेण वारितौ। युगान्तानिलसंक्षुब्धौ महावेलाविवार्णवौ ॥ ६ ॥
+> तत उत्थाय वेगेन अश्वत्थामा न्यवारयत्। गुरोराज्ञा भीम इति गान्धारे गुरुशासनम्। अलं शिक्षाकृतं वेगमलं साहसमित्युत ॥ ५ ॥
 
 **Translation:** Then those two with raised maces were restrained by the preceptor’s son, like two mighty oceans with towering tides churned by the winds at the end of an age.
 
@@ -72,7 +72,7 @@ Vaiśampāyana said: rising swiftly, Aśvatthāman checked them both, saying: it
 
 **Word-by-word:** ततस्तावुद्यतगदौ गुरुपुत्रेण वारितौ (Then those two with raised maces were restrained by the preceptor’s son) · युगान्तानिलसंक्षुब्धौ महावेलाविवार्णवौ (like two mighty oceans with towering tides churned by the winds at the end of an age.)
 
-> ततो रङ्गङ्गणगतो द्रोणो वचनमब्रवीत्। निवार्य वादित्रगणं महामेघनिभस्वनम् ॥ ७ ॥
+> तत उत्थाय वेगेन अश्वत्थामा न्यवारयत्। गुरोराज्ञा भीम इति गान्धारे गुरुशासनम्। अलं शिक्षाकृतं वेगमलं साहसमित्युत ॥ ५ ॥
 
 **Translation:** Then Droṇa, stepping into the courtyard of the arena and silencing the orchestra of instruments that roared like great thunderclouds, spoke these words:
 
@@ -80,7 +80,7 @@ Vaiśampāyana said: rising swiftly, Aśvatthāman checked them both, saying: it
 
 **Word-by-word:** ततो रङ्गङ्गणगतो द्रोणो वचनमब्रवीत् (Then Droṇa) · निवार्य वादित्रगणं महामेघनिभस्वनम् (stepping into the courtyard of the arena and silencing the orchestra of instruments that roared like great thunderclouds, spoke these words:)
 
-> यो मे पुत्रात्त्रियतरः सर्वशखविशारदः। ऐन्द्रिन्द्रानुजसमः स पार्थो दृश्यतामिति ॥ ८ ॥
+> तत उत्थाय वेगेन अश्वत्थामा न्यवारयत्। गुरोराज्ञा भीम इति गान्धारे गुरुशासनम्। अलं शिक्षाकृतं वेगमलं साहसमित्युत ॥ ५ ॥
 
 **Translation:** ‘He who is dearer to me than my own son, skilled in all weapons, the son of Indra and equal to Indra’s younger brother Viṣṇu—let that Pārtha now be beheld!’
 
@@ -106,7 +106,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **Word-by-word:** आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा (At the preceptor’s word, having performed auspicious rites) · ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः (the youth entered—wearing lizard-skin arm- and finger-guards, with full quiver and bow in hand,)
 
-> काञ्चनं कवचं बिभ्रत्प्रत्यद्ृश्यत फाल्गुनः। सार्कः सेन्द्रायुधतडित्ससभ्ध्य इव तोयदः ॥ १० ॥
+> आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा। ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः ॥ ९ ॥
 
 **Translation:** clad in golden armor, Phālguna appeared before them like a dark rain-cloud accompanied by the sun, a rainbow, lightning, and the evening twilight.
 
@@ -114,7 +114,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **Word-by-word:** काञ्चनं कवचं बिभ्रत्प्रत्यद्ृश्यत फाल्गुनः (clad in golden armor, Phālguna appeared before them like a dark rain-cloud accompanied by the sun) · सार्कः सेन्द्रायुधतडित्ससभ्ध्य इव तोयदः (a rainbow, lightning, and the evening twilight.)
 
-> ततः सर्वस्य रङ्गस्य समुत्पिञ्चलकोऽभवत्। प्रावाद्यन्त च वाद्यानि सशङ्कानि समन्ततः ॥ ११ ॥
+> आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा। ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः ॥ ९ ॥
 
 **Translation:** Then a wave of rapturous excitement swept through the entire arena, and musical instruments along with conches were sounded on every side.
 
@@ -122,7 +122,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **Word-by-word:** ततः सर्वस्य रङ्गस्य समुत्पिञ्चलकोऽभवत् (Then a wave of rapturous excitement swept through the entire arena) · प्रावाद्यन्त च वाद्यानि सशङ्कानि समन्ततः (and musical instruments along with conches were sounded on every side.)
 
-> एष कुन्तीसुतः श्रीमानेष मध्यमपाण्डवः। एष पुत्रो महेन्द्रस्य कुरूणामेष रक्षिता ॥ १२ ॥
+> आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा। ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः ॥ ९ ॥
 
 **Translation:** The spectators exclaimed: ‘Here is the illustrious son of Kuntī! Here is the middle Pāṇḍava! Here is the son of great Indra! Here is the protector of the Kurus!’
 
@@ -130,7 +130,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **Word-by-word:** एष कुन्तीसुतः श्रीमानेष मध्यमपाण्डवः · एष पुत्रो महेन्द्रस्य कुरूणामेष रक्षिता (The spectators exclaimed: ‘Here is the illustrious son of Kuntī! Here is the middle Pāṇḍava! Here is the son of great Indra! Here is the protector of the Kurus!’)
 
-> एषोऽखविदुषां श्रेष्ठ एष धर्मभृतां वरः। एष शीलवतां चापि शीलज्ञाननिधिः परः ॥ १३ ॥
+> आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा। ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः ॥ ९ ॥
 
 **Translation:** ‘Here is the foremost of those versed in weapons! Here is the best of upholders of dharma! Here too is the supreme treasury of good conduct and wisdom among the virtuous!’
 
@@ -156,7 +156,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **Word-by-word:** इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः (Vaiśaṃpāyana said: Such tumultuous praises uttered by the spectators were heard on all sides) · कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् (and Kuntī’s bosom was drenched with tears mingled with flowing breast-milk.)
 
-> तेन शब्देन महता पूर्णश्रुतिरथाब्रवीत्। धृतराष्ट्रो नरसश्रेष्ठो विदुरं हृष्टमानसः ॥ १५ ॥
+> इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः। कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् ॥ १४ ॥
 
 **Translation:** His ears filled with that mighty roar, Dhṛtarāṣṭra, best of men, delighted in mind, then spoke to Vidura:
 
@@ -164,7 +164,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **Word-by-word:** तेन शब्देन महता पूर्णश्रुतिरथाब्रवीत् (His ears filled with that mighty roar, Dhṛtarāṣṭra) · धृतराष्ट्रो नरसश्रेष्ठो विदुरं हृष्टमानसः (best of men, delighted in mind, then spoke to Vidura:)
 
-> क्षत्तः क्षब्धार्णवनिभः किमेष सुमहास्वनः। सहसैवोत्थितो र्गे भिन्दन्निव नभस्तलम् ॥ १६ ॥
+> इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः। कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् ॥ १४ ॥
 
 **Translation:** ‘O Kṣattṛ, what is this tremendous roar, like a churning ocean, that has suddenly risen in the arena as if splitting the vault of the sky?’
 
@@ -172,7 +172,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **Word-by-word:** क्षत्तः क्षब्धार्णवनिभः किमेष सुमहास्वनः (‘O Kṣattṛ, what is this tremendous roar) · सहसैवोत्थितो र्गे भिन्दन्निव नभस्तलम् (like a churning ocean, that has suddenly risen in the arena as if splitting the vault of the sky?’)
 
-> एष पार्थों महाराज फाल्गुनः पाण्डुनन्दनः। अवतीर्णः सकवचस्त्रैष सुमहास्वनः ॥ १७ ॥
+> इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः। कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् ॥ १४ ॥
 
 **Translation:** Vidura said: ‘O great king, it is Pārtha, Phālguna, son of Pāṇḍu, who has descended into the arena clad in armor—hence this mighty roar!’
 
@@ -180,7 +180,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **Word-by-word:** एष पार्थों महाराज फाल्गुनः पाण्डुनन्दनः (Vidura said: ‘O great king, it is Pārtha) · अवतीर्णः सकवचस्त्रैष सुमहास्वनः (Phālguna, son of Pāṇḍu, who has descended into the arena clad in armor—hence this mighty roar!’)
 
-> धन्योऽस्म्यनुगृहीतोऽस्मि रक्षितोऽस्मि महामते। पृथारणिसमुद्धूतैखिभिः पाण्डववह्िभिः ॥ १८ ॥
+> इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः। कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् ॥ १४ ॥
 
 **Translation:** Dhṛtarāṣṭra said: ‘Blessed am I! Favored am I! Protected am I, O great-minded one, by these three Pāṇḍava fires kindled from the fire-stick of Pṛthā!’
 
@@ -206,7 +206,7 @@ Vaiśampāyana said: when that jubilant arena had somehow settled back to order,
 
 **Word-by-word:** तस्मिन्प्रमुदिते रङ्गे कथंचित्प्रत्युपस्थिते (Vaiśaṃpāyana said: When that jubilant arena had somehow settled back to order) · दर्शयामास बीभत्सुराचार्यायाख्लाघवम् (Bībhatsu displayed before his preceptor his supreme dexterity in weapons.)
 
-> आग्रेयेनासृजद्धद्धिं वारुणेनासृजत्पयः। वायव्येनासृजद्धह्वि पार्जन्येनासृजन्द्धनान् ॥ २० ॥
+> तस्मिन्प्रमुदिते रङ्गे कथंचित्प्रत्युपस्थिते। दर्शयामास बीभत्सुराचार्यायाख्लाघवम् ॥ १९ ॥
 
 **Translation:** With the Āgneya weapon he conjured fire; with the Vāruṇa he created water; with the Vāyavya he raised the wind; and with the Pārjanya he summoned rain-clouds.
 

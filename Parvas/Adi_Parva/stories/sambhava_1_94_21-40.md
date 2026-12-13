@@ -28,7 +28,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It hands the floor back to Śakuntalā for her terms.
 
-> यदि धर्मपथस्वेष यदि चात्मा प्रभुर्मम। प्रदाने पौरवश्रेष्ठ शृणु मे समयं प्रभो ॥ २२ ॥
+> सा त्वं मम सकामस्य सकामा वरवर्णिनी। गान्धर्वेण विवाहेन भार्या भवितुमर्हसि ॥ २१ ॥
 
 **Translation:** "Śakuntalā said: 'If this indeed be the path of dharma, and if I myself am my own mistress in bestowing myself, O foremost of the Pauravas, then hear my condition, O lord.'"
 
@@ -42,7 +42,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It frames the condition as an exercise of the very right he argued for.
 
-> सत्यं मे प्रतिजानीहि यथा वक्ष्याम्यहं रहः। मयि जायेत यः पुत्रः स भवेत्त्वदनन्तरः ॥ २३ ॥
+> सा त्वं मम सकामस्य सकामा वरवर्णिनी। गान्धर्वेण विवाहेन भार्या भवितुमर्हसि ॥ २१ ॥
 
 **Translation:** "'Pledge me your solemn truth in private as I shall state it: the son who is born to me shall become your successor —'"
 
@@ -56,7 +56,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It states the condition whose breach will drive 1.96–97.
 
-> युवराजो महाराज सत्यमेतद्भवीमि ते। यद्येतदेवं दुष्यन्त अस्तु मे सङ्गमस्त्वया ॥ २४ ॥
+> सा त्वं मम सकामस्य सकामा वरवर्णिनी। गान्धर्वेण विवाहेन भार्या भवितुमर्हसि ॥ २१ ॥
 
 **Translation:** "'the crown prince, O great king! This truth I speak to you. If it shall be so, Duṣyanta, then let my union with you take place.'"
 
@@ -86,7 +86,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It elicits her second demand, the rite itself.
 
-> ख्यातो लोकप्रवादोयं विवाह इति शास्त्रतः। वैवाहिकीं क्रियां सन्तः प्रशंसन्ति प्रजाहिताम् ॥ २६ ॥
+> तस्यास्तु सर्वं संश्रुत्य यथोक्तं स विशांपतिः। दुष्यन्तः पुनरेवाह यद्यदिच्छसि तद्धद ॥ २५ ॥
 
 **Translation:** "Śakuntalā said: 'Well known in the world is the saying regarding marriage grounded in scripture: the righteous praise the nuptial rite as beneficial to offspring.'"
 
@@ -100,7 +100,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It moves from succession to ritual legitimacy.
 
-> लोकप्रवादशान्त्यर्थं विवाहं विधिना कुरु। सन्त्यत्र यज्ञपात्राणि दर्भाः सुमनसोऽक्षताः ॥ २७ ॥
+> तस्यास्तु सर्वं संश्रुत्य यथोक्तं स विशांपतिः। दुष्यन्तः पुनरेवाह यद्यदिच्छसि तद्धद ॥ २५ ॥
 
 **Translation:** "'To silence public reproach, perform our marriage according to ordinance; here are sacrificial vessels, darbha grass, flowers, and unbroken grains.'"
 
@@ -114,7 +114,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It orders the rite that will make the union speakable.
 
-> यथा युक्तो विवाहः स्यात्तथा युक्ता प्रजा भवेत्। तस्मादाज्यं हविर्लाजाः सिकता ब्राह्मणास्तव ॥ २८ ॥
+> तस्यास्तु सर्वं संश्रुत्य यथोक्तं स विशांपतिः। दुष्यन्तः पुनरेवाह यद्यदिच्छसि तद्धद ॥ २५ ॥
 
 **Translation:** "'As the marriage is duly ordered, so shall the offspring be duly endowed; therefore let clarified butter, oblations, parched grain, sacred sands, and your Brahmins be brought,'"
 
@@ -128,7 +128,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It specifies the rite's materials and ministers.
 
-> वैवाहिकानि चान्यानि समस्तानीह पार्थिव। दुरुक्तमपि राजेन्द्र क्षन्तव्यं धर्मकारणात् ॥ २९ ॥
+> तस्यास्तु सर्वं संश्रुत्य यथोक्तं स विशांपतिः। दुष्यन्तः पुनरेवाह यद्यदिच्छसि तद्धद ॥ २५ ॥
 
 **Translation:** "'along with all other nuptial requisites right here, O king! And even if I have spoken amiss, O foremost of monarchs, forgive me for the sake of dharma.'"
 
@@ -158,7 +158,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It accepts both conditions and opens the escort-promise.
 
-> यथा त्वमर्हा सुश्रोणि मन्यसे तद्भवीमि ते। एवमुक्त्वा स राजर्षिस्तामनिन्दितगामिनीम् ॥ ३१ ॥
+> एवमस्त्विति तां राजा प्रत्युवाचाविचारयन्। अपि च त्वां हि नेष्यामि नगरं स्वं शुचिस्मिते ॥ ३० ॥
 
 **Translation:** "'in a manner worthy of you, O fair-hipped one — what you deem fitting, that I promise you.' Having spoken thus to that maiden of faultless gait,"
 
@@ -172,7 +172,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It pivots from promise to performance.
 
-> पुरोहितं समाहूय वचनं युक्तमब्रवीत्। राजपुत्र्या यदुक्तं वै न वृथा कर्तुमुत्सहे ॥ ३२ ॥
+> एवमस्त्विति तां राजा प्रत्युवाचाविचारयन्। अपि च त्वां हि नेष्यामि नगरं स्वं शुचिस्मिते ॥ ३० ॥
 
 **Translation:** "he summoned his royal priest and spoke these fitting words: 'I cannot let what the princess has spoken go in vain.'"
 
@@ -186,7 +186,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It converts her demand into royal command.
 
-> क्रियाहीनो हि न भवेन्मम पुत्रो महाद्युतिः। तथा कुरुष्व शास्रोक्तं विवाहं मा चिरंकुरु ॥ ३३ ॥
+> एवमस्त्विति तां राजा प्रत्युवाचाविचारयन्। अपि च त्वां हि नेष्यामि नगरं स्वं शुचिस्मिते ॥ ३० ॥
 
 **Translation:** "'Lest my son of great splendor be deprived of sacred rites, perform the marriage as enjoined by scripture — do not delay!'"
 
@@ -200,7 +200,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It commissions the priest with her rationale attached.
 
-> एवमुक्तो नृपतिना द्विजः परमयन्त्रितः। शोभनं राजराजेति विधिना कृतवान्द्धिजः ॥ ३४ ॥
+> एवमस्त्विति तां राजा प्रत्युवाचाविचारयन्। अपि च त्वां हि नेष्यामि नगरं स्वं शुचिस्मिते ॥ ३० ॥
 
 **Translation:** "Thus addressed by the monarch, that most disciplined Brahmin replied, 'Excellent, O king of kings!' and performed the rite according to ordinance."
 
@@ -230,7 +230,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It consummates the marriage contractually.
 
-> विश्वास्य चैनां स प्रायादब्रवीच्च पुनः पुनः। प्रेषयिष्ये तवार्थाय वाहिनीं चतुरङ्गिणीम् ॥ ३६ ॥
+> शासनाद्धिप्रमुख्यस्य कृतकौतुकमङ्गलः। जग्राह विधिवत्पाणावुवास च तया सह ॥ ३५ ॥
 
 **Translation:** "Having reassured her, he set out and said again and again: 'I shall dispatch for your sake a fourfold royal escort,'"
 
@@ -244,7 +244,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It opens the escort-description that closes the chapter-segment.
 
-> त्रैविद्यवृद्धैः सहितां नानाराजजनैः सह। शिबिकासहस्रैः सहिता स्वयमायान्ति बान्धवाः ॥ ३७ ॥
+> शासनाद्धिप्रमुख्यस्य कृतकौतुकमङ्गलः। जग्राह विधिवत्पाणावुवास च तया सह ॥ ३५ ॥
 
 **Translation:** "'accompanied by elders learned in the threefold Veda, together with diverse royal personages; our kinsmen themselves shall come with a thousand palanquins,'"
 
@@ -258,7 +258,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It specifies the honour-economy of her transfer.
 
-> मूकाश्चैव किराताश्च कुब्जा वामनकैः सह। सहिताः कञ्चुकिवरैर्वाहिनी सूतमागधैः ॥ ३८ ॥
+> शासनाद्धिप्रमुख्यस्य कृतकौतुकमङ्गलः। जग्राह विधिवत्पाणावुवास च तया सह ॥ ३५ ॥
 
 **Translation:** "'along with mute guards, Kirāta attendants, hunchbacks, and dwarfs, accompanied by chief chamberlains, bards, and panegyrists — an escort'"
 
@@ -272,7 +272,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It crowds the promised procession into completeness.
 
-> शङ्वुदुन्दुभिनिर्घोषैर्वनं च समुपैष्यति। तथा त्वामानयिष्यामि नगरं स्वं शुचिस्मिते ॥ ३९ ॥
+> शासनाद्धिप्रमुख्यस्य कृतकौतुकमङ्गलः। जग्राह विधिवत्पाणावुवास च तया सह ॥ ३५ ॥
 
 **Translation:** "'that shall approach this forest with the resonant blasts of conches and kettledrums. In that manner shall I conduct you to my own city, O maiden of radiant smile!'"
 
@@ -286,7 +286,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **Significance:** It fixes the manner (*tathā*) of her fetching.
 
-> अन्यथा त्वां न नेष्यामि स्वनिवेशमसत्कृताम्। सर्वमङ्गलसत्कारैः सुभ्रु सत्यं करोमि ते ॥ ४० ॥
+> शासनाद्धिप्रमुख्यस्य कृतकौतुकमङ्गलः। जग्राह विधिवत्पाणावुवास च तया सह ॥ ३५ ॥
 
 **Translation:** "'In no other way shall I bring you to my palace unhonored; with all auspicious rites and honors I shall fetch you — this truth I pledge to you, O fair-browed one.'"
 

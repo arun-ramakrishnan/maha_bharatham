@@ -28,7 +28,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It states the exchange-request nakedly.
 
-> तं पुत्रो दैवयानेयः पूर्वजो वाक्यमब्रवीत्। किं कार्यं भवतः कार्यमस्माकं यौवनेन ते ॥ ४२ ॥
+> यौवनेन चरन्कामान्युवा युवतिभिः सह। विहर्तुमहमिच्छामि साह्यं कुरुत पुत्रकाः ॥ ४१ ॥
 
 **Translation:** "To him the eldest son, born of Devayānī, spoke these words: ‘What purpose of yours is to be accomplished by means of our youth?’"
 
@@ -42,7 +42,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It forces the full explanation.
 
-> ययातिरब्रवीत्तं वै जरा मे प्रतिगृह्यताम्। यौवनेन त्वदीयेन चरेयं विषयानहम् ॥ ४३ ॥
+> यौवनेन चरन्कामान्युवा युवतिभिः सह। विहर्तुमहमिच्छामि साह्यं कुरुत पुत्रकाः ॥ ४१ ॥
 
 **Translation:** "Yayāti replied to him: ‘Let my old age be taken upon yourself; with your youth I would enjoy the objects of the senses."
 
@@ -56,7 +56,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It makes the request explicit.
 
-> यजतो दीर्घसत्रैमे शापाद्योशनसो मुनेः। कामार्थः परिहीणोऽयं तप्येयं तेन पुत्रकाः ॥ ४४ ॥
+> यौवनेन चरन्कामान्युवा युवतिभिः सह। विहर्तुमहमिच्छामि साह्यं कुरुत पुत्रकाः ॥ ४१ ॥
 
 **Translation:** "Because I was engaged in long sacrificial sessions and because of the curse of the sage Uśanas, my pursuit of Kāma has been cut short; on that account I suffer, O sons."
 
@@ -70,7 +70,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It supplies the plea's justification.
 
-> मामकेन शरीरेण राज्यमेकः प्रशास्तु वः। अहं तन्वाऽभिनवया युवा काममवाप्रुयाम् ॥ ४५ ॥
+> यौवनेन चरन्कामान्युवा युवतिभिः सह। विहर्तुमहमिच्छामि साह्यं कुरुत पुत्रकाः ॥ ४१ ॥
 
 **Translation:** "Let one of you govern the kingdom in my aged body, while I, young in a fresh body, attain the pleasures of desire.’"
 
@@ -100,7 +100,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It isolates Pūru's act.
 
-> राजंश्चराभिनवया तन्वा यौवनगोचरः। अहं जरां समादाय राज्ये स्थास्यामि तेज्ञया ॥ ४७ ॥
+> ते न तस्य प्रत्यगृह्वन्यदुप्रभृतयो जराम्। तमब्रवीत्ततः पूरुः कनीयान्सत्यविक्रमः ॥ ४६ ॥
 
 **Translation:** "‘O king, roam as one in the prime of youth in a fresh body! Taking your old age upon myself, I shall abide in the kingdom at your command.’"
 
@@ -114,7 +114,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It consents in full.
 
-> एवमुक्तः स राजर्षिस्तपोवीर्यसमाश्रयात्। संचारयामास जरां तदा पुत्रे महात्मनि ॥ ४८ ॥
+> ते न तस्य प्रत्यगृह्वन्यदुप्रभृतयो जराम्। तमब्रवीत्ततः पूरुः कनीयान्सत्यविक्रमः ॥ ४६ ॥
 
 **Translation:** "Thus addressed, that royal sage, relying on the power of his austerity, transferred his old age into his highsouled son."
 
@@ -128,7 +128,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It effects the swap.
 
-> पौरवेणाथ वयसा राजा यौवनमास्थितः। यायातेनापि वयसा राज्यं पूरुरकारयत् ॥ ४९ ॥
+> ते न तस्य प्रत्यगृह्वन्यदुप्रभृतयो जराम्। तमब्रवीत्ततः पूरुः कनीयान्सत्यविक्रमः ॥ ४६ ॥
 
 **Translation:** "Then, established in youth through Pūru’s years, the king enjoyed life; while Pūru governed the kingdom in Yayāti’s aged frame."
 
@@ -158,7 +158,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It lengths the experiment to its limit.
 
-> ययातिरपि पत्रीभ्यां दीर्घकालं विहत्य च। विश्वाच्या सहितो रेमे पुन्ै्रथे वने ॥ ५१ ॥
+> ततो वर्षसहस्राणि ययातिरपराजितः। स्थितः स नृपशार्दूलः शार्दूलसमविक्रमः ॥ ५० ॥
 
 **Translation:** "Yayāti too, having sported for a long time with his two wives, delighted again with Viśvācī in the Caitraratha grove."
 
@@ -172,7 +172,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It extends the pleasure-catalogue to its limit.
 
-> नाध्यगच्छत्तदा तृप्तिं कामानां स महायशाः। अवेत्य मनसा राजन्निमां गाथां तदा जगौ ॥ ५२ ॥
+> ततो वर्षसहस्राणि ययातिरपराजितः। स्थितः स नृपशार्दूलः शार्दूलसमविक्रमः ॥ ५० ॥
 
 **Translation:** "Yet that illustrious king found no satiety in desires; realizing this in his mind, O king, he then sang this verse:"
 
@@ -186,7 +186,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It introduces the famous gāthā.
 
-> न जातु कामः कामानामुपभोगेन शाम्यति। हविषा कृष्णव्मेव भूय एवाभिवर्धते ॥ ५३ ॥
+> ततो वर्षसहस्राणि ययातिरपराजितः। स्थितः स नृपशार्दूलः शार्दूलसमविक्रमः ॥ ५० ॥
 
 **Translation:** "‘Never is desire extinguished by the enjoyment of desired objects; like fire fed with clarified butter, it only blazes up all the more."
 
@@ -200,7 +200,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It states the gāthā's first law.
 
-> यत्पृथिव्यां ब्रीहियवं हिरण्यं पशवः स्रियः। नालमेकस्य तत्सर्वमिति मत्वा शमं ब्रजेत् ॥ ५४ ॥
+> ततो वर्षसहस्राणि ययातिरपराजितः। स्थितः स नृपशार्दूलः शार्दूलसमविक्रमः ॥ ५० ॥
 
 **Translation:** "All the rice and barley on earth, all the gold, cattle, and women—all of it is not enough for a single craving man; knowing this, one should attain peace."
 
@@ -214,7 +214,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It states the gāthā's second law.
 
-> यदा न कुरुते पापं सर्वभूतेषु कर्हिचित्। कर्मणा मनसा वाचा ब्रह्म संपद्यते तदा ॥ ५५ ॥
+> ततो वर्षसहस्राणि ययातिरपराजितः। स्थितः स नृपशार्दूलः शार्दूलसमविक्रमः ॥ ५० ॥
 
 **Translation:** "When a person commits no evil toward any living being at any time, in deed, mind, or speech, then he attains Brahman.’"
 
@@ -228,7 +228,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It states the gāthā's third law.
 
-> न बिभेति यदा चायं यदा चास्मान्न बिभ्यति। यदा नेच्छति न द्रेष्टि ब्रह्म संपद्यते तदा ॥ ५६ ॥
+> ततो वर्षसहस्राणि ययातिरपराजितः। स्थितः स नृपशार्दूलः शार्दूलसमविक्रमः ॥ ५० ॥
 
 **Translation:** "‘And when he fears none and none fears him, when he neither craves nor hates, then he attains Brahman.’"
 
@@ -242,7 +242,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It completes the gāthā.
 
-> इत्यवेक्ष्य महाप्राज्ञः कामानां फल्गुतां नृप। समाधाय मनो बुन्द्या प्रत्यगृह्माञ्जरां सुतात् ॥ ५७ ॥
+> ततो वर्षसहस्राणि ययातिरपराजितः। स्थितः स नृपशार्दूलः शार्दूलसमविक्रमः ॥ ५० ॥
 
 **Translation:** "Recognizing thus the hollowness of desires, O king, the greatly wise monarch steadied his mind with discernment and took back his old age from his son."
 
@@ -258,7 +258,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 ## 1.69.58–60 — Youth Restored; Pūru Consecrated [Saṃbhavaparva]
 
-> ततो वर्षसहस्रान्ते ययातिरपराजितः। दत्त्वा च यौवनं राजा पूरुं राज्येऽभिषिच्य च। अतृप्त एव कामानां पूरं पुत्रमुवाच ह ॥ ५८ ॥
+> ततो वर्षसहस्रान्ते ययातिरपराजितः। दत्वा च यौवनं राजा पूरुं राज्येऽभिषिच्य च। अतृप्त एव कामानां पूरं पुत्रमुवाच ह ॥ ५८ ॥
 
 **Translation:** "Then, at the end of a thousand years, the unconquered Yayāti—having restored youth to Pūru and consecrated him in the kingdom—still unsated in desires, spoke to his son Pūru:"
 
@@ -272,7 +272,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It frames the blessing that follows.
 
-> त्वया दायादवानस्मि त्वं मे वंशकरः सुतः। पौरवो वंश इति ते ख्यातिं लोके गमिष्यति ॥ ५९ ॥
+> ततो वर्षसहस्रान्ते ययातिरपराजितः। दत्वा च यौवनं राजा पूरुं राज्येऽभिषिच्य च। अतृप्त एव कामानां पूरं पुत्रमुवाच ह ॥ ५८ ॥
 
 **Translation:** "‘Through you I am blessed with a true heir; you are my son who continues the line. Your dynasty shall win renown in the world as the Paurava lineage.’"
 
@@ -286,7 +286,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **Significance:** It founds the Paurava line by grant.
 
-> ततः स नृपशार्दूल पूरं राज्येऽभिषिच्य च। ततः सुचरितं कृत्वा भूगुतुङ्गे महातपाः ॥ ६० ॥
+> ततो वर्षसहस्रान्ते ययातिरपराजितः। दत्वा च यौवनं राजा पूरुं राज्येऽभिषिच्य च। अतृप्त एव कामानां पूरं पुत्रमुवाच ह ॥ ५८ ॥
 
 **Translation:** "Vaiśampāyana said: Thereupon, O tiger among kings, having consecrated Pūru in the kingdom, that great ascetic performed righteous deeds at Bhṛgutuṅga,"
 

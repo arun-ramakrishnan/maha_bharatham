@@ -22,7 +22,7 @@ Vaiśampāyana tells of Śūra, foremost Yadu, father of Vasudeva, whose daughte
 
 **Word-by-word:** शूरो नाम यदुश्रेष्ठो (a foremost Yadu named Śūra) · वसुदेवपिताऽभवत् (father of Vasudeva was) · तस्य कन्या पृथा नाम (his daughter named Pṛthā) · रूपेणाप्रतिमा भुवि (peerless in beauty upon the earth)
 
-> पितृष्वस्रीयाय स तामनपत्याय भारत। अग्रयमग्रे प्रतिज्ञाय स्वस्यापत्यं स सत्यवाक् ॥ २ ॥
+> शूरो नाम यदुश्रेष्ठो वसुदेवपिताऽभवत्। तस्य कन्या पृथा नाम रूपेणाप्रतिमा भुवि ॥ १ ॥
 
 **Translation:** O Bhārata, that truthful man had earlier promised his firstborn child to his childless paternal aunt’s son.
 
@@ -30,7 +30,7 @@ Vaiśampāyana tells of Śūra, foremost Yadu, father of Vasudeva, whose daughte
 
 **Word-by-word:** पितृष्वस्रीयाय स तामनपत्याय भारत (O Bhārata, that truthful man had earlier promised her to his childless paternal aunt's son) · अग्रयमग्रे प्रतिज्ञाय (having formerly promised his firstborn child) · स्वस्यापत्यं स सत्यवाक् (his own?, that truth-teller)
 
-> अग्रजामथ तां कन्यां शूरोऽनुग्रहकाङ्भिणे। प्रददौं कुन्तिभोजाय सखा सख्ये महात्मने ॥ ३ ॥
+> शूरो नाम यदुश्रेष्ठो वसुदेवपिताऽभवत्। तस्य कन्या पृथा नाम रूपेणाप्रतिमा भुवि ॥ १ ॥
 
 **Translation:** Accordingly, Śūra, as friend to friend, gave that firstborn maiden to the high-souled Kuntibhoja, who longed for that favor.
 
@@ -56,7 +56,7 @@ Appointed in her adoptive father's house to honor Brāhmaṇas and guests, she w
 
 **Word-by-word:** नियुक्ता सा पितुर्गेहे (appointed in her father's house) · ब्राह्मणातिथिपूजने (to honor Brāhmaṇas and guests) · उग्रं पर्यचरत्त्र (she waited there upon a fierce one) · ब्राह्मणं संशितव्रतम् (Brāhmaṇa of strict vows)
 
-> निगूढनिश्चयं धमे यं तं दुर्वाससं विदुः। तमुग्रं संशितात्मानं सर्वयज्नैरतोषयत् ॥ ५ ॥
+> नियुक्ता सा पितुर्गेहे ब्राह्मणातिथिपूजने। उग्रं पर्यचरत्त्र ब्राह्मणं संशितव्रतम् ॥ ४ ॥
 
 **Translation:** him whom men know as Durvāsas, whose resolve in dharma was deeply concealed. That fierce sage of disciplined self she gratified with every effort.
 
@@ -64,7 +64,7 @@ Appointed in her adoptive father's house to honor Brāhmaṇas and guests, she w
 
 **Word-by-word:** निगूढनिश्चयं धमे (whose resolve in dharma was deeply concealed; store print dhame kept) · यं तं दुर्वाससं विदुः (him whom men know as Durvāsas) · तमुग्रं संशितात्मानं (that fierce, disciplined-self sage) · सर्वयज्नैरतोषयत् (she gratified with every effort; store sarva-yajnair print kept)
 
-> दध्याज्यकादिभिर्नित्यं व्यञ्चनैः प्रत्यहं शुभा। सहस्रसङ्कौयोंगीन्द्रमुपचारदनुत्तमा ॥ ६ ॥
+> नियुक्ता सा पितुर्गेहे ब्राह्मणातिथिपूजने। उग्रं पर्यचरत्त्र ब्राह्मणं संशितव्रतम् ॥ ४ ॥
 
 **Translation:** Day after day, that auspicious and peerless maiden waited upon the lord of yogins with curds, clarified butter, and a thousand varieties of delicacies.
 
@@ -90,7 +90,7 @@ At year's end Durvāsas bestowed the unsurpassed mantra on illustrious Pṛthā,
 
 **Word-by-word:** दुर्वासा वत्सरस्यान्ते (Durvāsas at year's end) · ददौ मन्त्रमनुत्तमम् (bestowed an unsurpassed mantra) · यशस्विन्यै पृथायै तदापद्धर्मान्ववेक्षया (upon illustrious Pṛthā, foreseeing a future crisis in dharma) · अभिचाराभिसंयुक्तमब्रवीच्चैव तां मुनिः (a mantra joined with compelling power — and the sage spoke to her)
 
-> यं यं देवं त्वमेतेन मन्त्रेणावाहयिष्यसि। तस्य तस्य प्रभावेण तव पुत्रो भविष्यति ॥ ८ ॥
+> दुर्वासा वत्सरस्यान्ते ददौ मन्त्रमनुत्तमम्। यशस्विन्यै पृथायै तदापद्धर्मान्ववेक्षया। अभिचाराभिसंयुक्तमब्रवीच्चैव तां मुनिः ॥ ७ ॥
 
 **Translation:** “Whichever god you summon with this mantra, through that very god’s power a son shall be born to you.”
 
@@ -98,7 +98,7 @@ At year's end Durvāsas bestowed the unsurpassed mantra on illustrious Pṛthā,
 
 **Word-by-word:** यं यं देवं त्वमेतेन मन्त्रेणावाहयिष्यसि (whichever god you summon with this mantra) · तस्य तस्य प्रभावेण (through that very god's power) · तव पुत्रो भविष्यति (a son shall be born to you)
 
-> तथोक्ता सा तु विप्रेण कुन्ती कौतूहलान्विता। कन्या सती देवमर्कमाजुहाव यशस्विनी ॥ ९ ॥
+> दुर्वासा वत्सरस्यान्ते ददौ मन्त्रमनुत्तमम्। यशस्विन्यै पृथायै तदापद्धर्मान्ववेक्षया। अभिचाराभिसंयुक्तमब्रवीच्चैव तां मुनिः ॥ ७ ॥
 
 **Translation:** Thus addressed by that Brāhmaṇa, the illustrious Kuntī, filled with curiosity while still a maiden, invoked the Sun god Arka.
 
@@ -124,7 +124,7 @@ Making his path through the clouds, the Sun descended and stood before broad-eye
 
 **Word-by-word:** ततो घनान्तरं कृत्वा स्वमार्गं (making his path through the midst of the clouds) · तपनस्तदा (the Sun then) · उपतस्थे स तां कन्यां (descended and stood before that maiden) · पृथां पृथुललोचनाम् (Pṛthā, broad-eyed)
 
-> सा ददर्श तमायान्तं भास्करं लोकभावनम्। विस्मिता चानवद्याङ्गी दष्ट्ा तन्महद्भुतम् ॥ ११ ॥
+> ततो घनान्तरं कृत्वा स्वमार्गं तपनस्तदा। उपतस्थे स तां कन्यां पृथां पृथुललोचनाम् ॥ १० ॥
 
 **Translation:** She beheld the radiant Sun, creator of the worlds, approaching, and the faultless-limbed maiden was filled with wonder at seeing that great marvel.
 
@@ -132,7 +132,7 @@ Making his path through the clouds, the Sun descended and stood before broad-eye
 
 **Word-by-word:** सा ददर्श तमायान्तं (she beheld the radiant Sun approaching) · भास्करं लोकभावनम् (creator of the worlds) · विस्मिता चानवद्याङ्गी (faultless-limbed maiden filled with wonder) · दष्ट्ा तन्महद्भुतम् (at seeing that great marvel; store print kept)
 
-> साब्रवीद्भगवन्कस्त्वमाविर्भूतो ममाग्रतः ॥ १२ ॥
+> ततो घनान्तरं कृत्वा स्वमार्गं तपनस्तदा। उपतस्थे स तां कन्यां पृथां पृथुललोचनाम् ॥ १० ॥
 
 **Translation:** She said: “O blessed one, who are you who have manifested before me?”
 
@@ -158,7 +158,7 @@ Making his path through the clouds, the Sun descended and stood before broad-eye
 
 **Word-by-word:** आहूतोपस्थितं भद्रे (O auspicious one of pure smile) · ऋषिमन्त्रेण चोदितम् (impelled by the sage's mantra) · विन्द्धि मां पुत्रलाभाय (know me, come to grant you a son) · देवमर्कं शुचिस्मिते (the Sun god Arka, O pure-smiling one)
 
-> पुत्रस्ते निर्मितः सुभ्रु शृणु महारक्छुभानने। आदित्ये कुण्डले बिभ्रत्कवचं चैव मामकम् ॥ १४ ॥
+> आहूतोपस्थितं भद्रे ऋषिमन्त्रेण चोदितम्। विन्द्धि मां पुत्रलाभाय देवमर्कं शुचिस्मिते ॥ १३ ॥
 
 **Translation:** “O fair-browed, large-eyed, lovely-faced maiden, hear this: a son has been fashioned for you, wearing my own solar earrings and armor.
 
@@ -166,7 +166,7 @@ Making his path through the clouds, the Sun descended and stood before broad-eye
 
 **Word-by-word:** पुत्रस्ते निर्मितः सुभ्रु (O fair-browed maiden, a son has been fashioned for you) · शृणु महारक्छुभानने (hear this: O lovely-faced one; store print mahārak- kept) · आदित्ये कुण्डले बिभ्रत्कवचं चैव मामकम् (wearing my own solar earrings and armor)
 
-> शस्त्रास्त्राणामभेद्यश्च भविष्यति शुचिस्मिते। नास्य किंचिददेयं च ब्राह्मणेभ्यो भविष्यति ॥ १५ ॥
+> आहूतोपस्थितं भद्रे ऋषिमन्त्रेण चोदितम्। विन्द्धि मां पुत्रलाभाय देवमर्कं शुचिस्मिते ॥ १३ ॥
 
 **Translation:** “O pure-smiling one, he shall be impenetrable to all weapons and missiles, and there shall be nothing that he will refuse to give to Brāhmaṇas.”
 
@@ -174,7 +174,7 @@ Making his path through the clouds, the Sun descended and stood before broad-eye
 
 **Word-by-word:** शस्त्रास्त्राणामभेद्यश्च (impenetrable to all weapons and missiles) · भविष्यति शुचिस्मिते (he shall be, O pure-smiling one) · नास्य किंचिददेयं च (nothing he will refuse to give) · ब्राह्मणेभ्यो भविष्यति (to Brāhmaṇas shall there be)
 
-> चोद्यमानो मया चापि न क्षमं चिन्तयिष्यति। दास्यत्येव हि विप्रेभ्यो मानी चैव भविष्यति ॥ १६ ॥
+> आहूतोपस्थितं भद्रे ऋषिमन्त्रेण चोदितम्। विन्द्धि मां पुत्रलाभाय देवमर्कं शुचिस्मिते ॥ १३ ॥
 
 **Translation:** “Even when urged by me, he will not weigh what is expedient; he will surely give to Brāhmaṇas, and he shall be proud and high-minded.”
 
@@ -200,7 +200,7 @@ Kuntī replies: a maiden dependent on father, with no desire for a man (17); a B
 
 **Word-by-word:** एवमुक्ता ततः कुन्ती (thus addressed, Kuntī) · गोपतिं प्रत्युवाच ह। (replied to the lord of rays) · कन्या पितृवशा चाहम् (I am a maiden dependent on my father) · पुरुषार्थों न चैव मे (and I have no desire for a man)
 
-> कश्चिन्मे ब्राह्मणः प्रादाद्धरं विद्यां च शत्रुहन्। तद्धिजिज्ञासयाऽऽङ्वानं कृतवत्यस्मि ते विभो ॥ १८ ॥
+> एवमुक्ता ततः कुन्ती गोपतिं प्रत्युवाच ह। कन्या पितृवशा चाहं पुरुषार्थों न चैव मे ॥ १७ ॥
 
 **Translation:** “O slayer of foes, a certain Brāhmaṇa gave me a boon and a sacred spell; out of curiosity to test it, O lord, I performed your invocation.
 
@@ -208,7 +208,7 @@ Kuntī replies: a maiden dependent on father, with no desire for a man (17); a B
 
 **Word-by-word:** कश्चिन्मे ब्राह्मणः प्रादाद्धरं विद्यां च शत्रुहन् (O slayer of foes, a certain Brāhmaṇa gave me a boon and a sacred spell) · तद्विजिज्ञासयाऽऽह्वानं (out of curiosity to test it, I performed your invocation; store print kept) · कृतवत्यस्मि ते विभो (your invocation, O lord)
 
-> एतस्मिन्नपराधे त्वां शिरसाऽहं प्रसादये। योषितो हि सदा रक्ष्यास्त्वपराधेऽपि नित्यशः ॥ १९ ॥
+> एवमुक्ता ततः कुन्ती गोपतिं प्रत्युवाच ह। कन्या पितृवशा चाहं पुरुषार्थों न चैव मे ॥ १७ ॥
 
 **Translation:** “For this offense I bow my head and beg your grace; women, indeed, are always to be protected, even when they commit an offense.”
 
@@ -216,7 +216,7 @@ Kuntī replies: a maiden dependent on father, with no desire for a man (17); a B
 
 **Word-by-word:** एतस्मिन्नपराधे त्वां (for this offense, to you) · शिरसाऽहं प्रसादये (I bow my head and beg your grace) · योषितो हि सदा रक्ष्याः (women indeed are always to be protected) · त्वपराधेऽपि नित्यशः (even when they commit an offense, always)
 
-> वेदाहं सर्वमेवैतद्युर्वासा वरं ददौ। संत्यज्य भयमेवेह क्रियतां सङ्गमो मम ॥ २० ॥
+> एवमुक्ता ततः कुन्ती गोपतिं प्रत्युवाच ह। कन्या पितृवशा चाहं पुरुषार्थों न चैव मे ॥ १७ ॥
 
 **Translation:** Sūrya said: “I know all of this—the very boon that Durvāsas gave you. Cast aside your fear here and let union with me take place.”
 

@@ -28,7 +28,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **Significance:** It roots the Bhārgava line in Brahmā himself.
 
-> भूगोः पुत्रः कविर्विद्धाऽ्छुक्रः कविसुतो ग्रहः। त्रैलोक्यप्राणयात्रार्थ वर्षावर्षे भयाभये। स्वयंभुवा नियुक्तः सन्भुवनं परिधावति
+> यान्कीर्तयित्वा मनुजः सर्वपापैः प्रमुच्यते। ब्रह्मणो हृदयं भित्वा निःसृतो भगवान्भूगुः ॥ ४१ ॥
 
 **Translation:** "Bhṛgu's son was the learned Kavi, and Kavi's son was the planet Śukra; appointed by the Self-Born for the sustenance of life in the three worlds—over rain and drought, fear and security—he courses around the universe."
 
@@ -42,7 +42,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **Significance:** It explains the planet Venus's role.
 
-> योगाचारयों महाबुद्धिदैत्यानामभवद्गुरुः। सुराणां चापि मेधावी ब्रह्मचारी यत्रतः
+> यान्कीर्तयित्वा मनुजः सर्वपापैः प्रमुच्यते। ब्रह्मणो हृदयं भित्वा निःसृतो भगवान्भूगुः ॥ ४१ ॥
 
 **Translation:** "That great-minded master of yoga, intelligent, celibate, and firm in his vows, became the preceptor of the Daityas, and likewise of the gods."
 
@@ -56,7 +56,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **Significance:** It shows Śukra's double role.
 
-> तस्मिन्नियुक्ते विधिना योगक्षेमाय भार्गवे। अन्यमुत्पादयामास पुत्रं भृगुरनिन्दितम्
+> यान्कीर्तयित्वा मनुजः सर्वपापैः प्रमुच्यते। ब्रह्मणो हृदयं भित्वा निःसृतो भगवान्भूगुः ॥ ४१ ॥
 
 **Translation:** "When that Bhārgava was thus appointed by ordinance for the acquisition and preservation of the worlds, Bhṛgu begot another blameless son:"
 
@@ -70,7 +70,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **Significance:** It introduces Cyavana.
 
-> आरुषी तु मनोः कन्या तस्य पत्नी मनीषिणः। और्वस्तस्यां समभवदूरं भित्त्वा महायशाः
+> यान्कीर्तयित्वा मनुजः सर्वपापैः प्रमुच्यते। ब्रह्मणो हृदयं भित्वा निःसृतो भगवान्भूगुः ॥ ४१ ॥
 
 **Translation:** "Āruṣī, daughter of Manu, was the wife of that wise sage; in her was born the widely famed Aurva, splitting open her thigh."
 
@@ -86,7 +86,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
-> द्वौ पुत्रौ ब्रह्मणस्त्वन्यौ ययोस्तिष्ठति लक्षणम्। लोके धाता विधाता च यौ स्थितौ मनुना सह
+> यान्कीर्तयित्वा मनुजः सर्वपापैः प्रमुच्यते। ब्रह्मणो हृदयं भित्वा निःसृतो भगवान्भूगुः ॥ ४१ ॥
 
 **Translation:** "Brahmā had two other sons, in whom rests the defining mark in the world: Dhātā and Vidhātā, who ever abide alongside Manu."
 
@@ -100,7 +100,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It adds to the divine administration.
 
-> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः
+> यान्कीर्तयित्वा मनुजः सर्वपापैः प्रमुच्यते। ब्रह्मणो हृदयं भित्वा निःसृतो भगवान्भूगुः ॥ ४१ ॥
 
 **Translation:** "Their very sister is the auspicious goddess Lakṣmī, whose abode is the lotus; her mind-born sons are the sky-coursing steeds."
 
@@ -130,7 +130,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It explains the Vedic drink's origin.
 
-> प्रजानामन्नकामानामन्योन्यपरिभक्षणात्। अधर्मस्त्र संजातः सर्वभूतविनाशकः
+> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः ॥ ५१ ॥
 
 **Translation:** "From creatures, craving food, devouring one another, Adharma was born there—the destroyer of all beings."
 
@@ -144,7 +144,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It explains evil as a by-product of hunger.
 
-> तस्यापि निर्क्तिर्भार्या नैरक्रता येन राक्षसाः। घोरास्तस्यास्त्रयः पुत्राः पापकर्मरताः सदा
+> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः ॥ ५१ ॥
 
 **Translation:** "His wife was Nirṛti, from whom the Nairṛta Rākṣasas take their name; she had three terrible sons, ever devoted to sinful deeds:"
 
@@ -158,7 +158,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It links adharma to the Rākṣasas.
 
-> भयो महाभयश्चैव मृत्ुर्भूतान्तकस्तथा। न तस्य भार्या पुत्रो वा कश्चिदस्त्यन्तको हि सः
+> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः ॥ ५१ ॥
 
 **Translation:** "Bhaya, Mahābhaya, and Mṛtyu, the ender of beings; he has neither wife nor son, for he is the Ender himself."
 
@@ -172,7 +172,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It completes Adharma's grim line.
 
-> काकीं स्येनीं तथा भासीं धृतराष्ट्री तथा शुकीम्। ताम्रा तु सुषुवे देवी पञ्चैता लोकविश्रुताः
+> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः ॥ ५१ ॥
 
 **Translation:** "The goddess Tāmrā gave birth to these five world-famed daughters: Kākī, Śyenī, Bhāsī, Dhṛtarāṣṭrī, and Śukī."
 
@@ -186,7 +186,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It opens the bird genealogy.
 
-> उलूकान्सुषुवे काकी स्येनी स्येनान्व्यजायत। भासी भासानजनयद्रुघ्रां बैव जनाधिप
+> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः ॥ ५१ ॥
 
 **Translation:** "Kākī gave birth to owls, Śyenī brought forth hawks, and Bhāsī bore the bhāsa birds and vultures, O lord of men."
 
@@ -200,7 +200,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It explains bird species by descent.
 
-> धृतराष्ट्री तु हंसांश्च कलहंसांश्च सर्वशः। चक्रवाकांश्च भद्रा तु जनयामास सैव तु
+> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः ॥ ५१ ॥
 
 **Translation:** "Dhṛtarāṣṭrī brought forth swans and kalahaṃsas everywhere, and that auspicious one herself also bore the cakravāka birds."
 
@@ -214,7 +214,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It continues the bird lists.
 
-> धूम्रायास्तु धरः पुत्रो ब्रह्मविद्यो ध्रुवस्तथा। चन्द्रमास्तु मनस्विन्याः श्वासायाः श्वसनस्तथा
+> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः ॥ ५१ ॥
 
 **Translation:** "And the renowned Śukī gave birth to parrots alone—endowed with auspicious virtues and honored with every favorable mark."
 
@@ -228,7 +228,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **Significance:** It closes the five bird lines.
 
-> नव क्रोधवशा नारीः प्रजज्ञे क्रोधसंभवाः। मृगी च मृगमन्दा च हरी भद्रमना अपि
+> तयोरेव स्वसा देवी लक्ष्मीः पद्मगृहा शुभा। तस्यास्तु मानसाः पुत्रास्तुरगा व्योमचारिणः ॥ ५१ ॥
 
 **Translation:** "Krodhavaśā brought forth nine daughters born of wrath: Mṛgī, Mṛgamandā, Harī, and Bhadramanā;"
 

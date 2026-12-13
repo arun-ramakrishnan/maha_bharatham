@@ -28,7 +28,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It shows the epic's religious function as penance.
 
-> । मुच्यते सर्वपापेभ्यो राहुणा चन्द्रमा यथा। जयो नामेतिहासोऽयं श्रोतव्यो विजिगीषुणा
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "He is freed from all sins like the moon released from Rāhu; this history named ‘Jaya’ (Victory) should be heard by one desirous of conquest."
 
@@ -42,7 +42,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It records the epic's alternate name, Jaya.
 
-> महीं विजयते राजा शत्रंश्चापि पराजयेत्। इदं पुंसवनं श्रेष्ठमिदं स्वस्त्ययनं महत्
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "A king conquers the earth and defeats his foes; this is the foremost rite for the birth of a son, and a great auspicious blessing."
 
@@ -56,7 +56,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It shows the epic's place in royal ritual life.
 
-> महिषीयुवराजाभ्यां श्रोतव्यं बहुशस्तथा। | वीरं जनयते पुत्रं कन्यां वा राज्यभागिनीम्
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "It should be heard repeatedly by the chief queen and the crown prince; she then gives birth to a heroic son, or to a daughter destined to share in sovereignty."
 
@@ -70,7 +70,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It reveals the epic's courtly use.
 
-> धर्मशास्रमिदं पुण्यमर्थशाख्मिदं परम्। मोक्षशाख्मिदं प्रोक्तं व्यासेनामितबुद्धिना
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "This is a sacred treatise on dharma, a supreme treatise on polity and wealth, and a treatise on liberation proclaimed by Vyāsa of boundless intellect."
 
@@ -84,7 +84,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It defines the epic's genre as all-encompassing.
 
-> धमें चारथे च कामे च मोक्षे च भरतर्षभ। यदिहास्ति तदन्यत्र यन्नेहास्ति न कुत्रचित्
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "In dharma, in artha, in kāma, and in mokṣa, O bull of the Bharatas—whatever is found here may be found elsewhere, but what is not here is nowhere else."
 
@@ -98,7 +98,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It is the classic self-description of the Mahābhārata.
 
-> इदं हि ब्राह्मणैलोंके आख्यातं ब्राह्मणेष्विह
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "[and] this has been recited in the world by brāhmaṇas among brāhmaṇas."
 
@@ -112,7 +112,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It shows the epic's transmission.
 
-> संप्रत्याचक्षते चेदं तथा श्रोष्यन्ति चापरे। पुत्राः शुश्रषवः सन्तिप्रेष्याश्च प्रियकारिणः
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "Men narrate it even now, and others shall hear it in the future; obedient sons and agreeable attendants abide in the house of one who hears it."
 
@@ -126,9 +126,9 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It shows the epic's continuity through recitation.
 
-> [BORI CE 1.56.33] [BORI CE 1.56.33] [Kumbhakonam Vulgate only]
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
-> भरतानां महज्जन्म शृण्वतामनसूयताम्। नास्ति व्याधिभयं तेषां परलोकभयं कुतः
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "For those who listen without envy to this great birth of the Bharatas, there is no fear of disease—how much less any fear of the hereafter?"
 
@@ -142,9 +142,9 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It ties the epic to health and salvation.
 
-> $$[ B O R I \, C E \ 1 . 5 6 . 2 4 ]$$
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
-> शरीरेण कृतं पापं वाचा च मनसैव च। सर्वं संत्यजति क्षिप्रं य इदं शृणुयान्नरः
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "Whatever sin a man has committed by body, by speech, or by mind, he swiftly casts it all off when he hears this chronicle."
 
@@ -158,7 +158,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It closes the penance promise.
 
-> धन्यं यशस्यमायुष्यं पुण्यं स्वर्ग्यं तथैव च। कृष्णद्वैपायनेनेदं कृतं पुण्यचिकीर्षुणा
+> भ्रूणहत्याकृतं चापि पापं जह्मादसंशयम्। इतिहासमिमं श्रुत्वा पुरुषोऽपि सुदारुणः ॥ २१ ॥
 
 **Translation:** "Conferring wealth, fame, longevity, merit, and heaven alike, this work was composed by Kṛṣṇa Dvaipāyana, desirous of fostering righteousness."
 
@@ -188,7 +188,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It grounds the epic's origin in fame.
 
-> । सर्वविद्यावदातानां लोके प्रथितकर्मणाम्। । य इदं मानवो लोके पुण्यार्थं ब्राह्मणाञ्छुचीन्
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "men purified by all branches of learning and famed in the world for their deeds. The mortal who, for the sake of merit in this world, causes pure brāhmaṇas"
 
@@ -202,7 +202,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It sets the reward the next verse completes.
 
-> | श्रावयेत महापुण्यं तस्य धर्मः सनातनः। । कुरूणां प्रथितं वंशं कीर्तयन्सततं शुचिः
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "to hear this exceedingly sacred work obtains eternal dharma; and he who, ever pure, constantly celebrates the renowned lineage of the Kurus"
 
@@ -216,7 +216,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It links recitation to dharma.
 
-> | वंशमाप्रोति विपुलं लोके पूज्यतमो भवेत्। | योऽधीते भारतं पुण्यं ब्राह्मणो नियतव्रतः
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "attains a vast progeny and becomes most revered in the world. The brāhmaṇa of disciplined vows who studies the sacred Bhārata"
 
@@ -230,7 +230,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It moves from patron to student.
 
-> । चतुरो वार्षिकान्मासान्सर्वपापैः प्रमुच्यते। | विज्ञेयः स च वेदानां पारगो भारतं पठन्
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "during the four months of the rainy season is freed from all sins; and reciting the Bhārata, he is to be regarded as one who has crossed to the far shore of the Vedas."
 
@@ -244,7 +244,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It places the epic in the Vedic curriculum.
 
-> । देवा राजर्षयो ह्यात्र पुण्या ब्रहार्षयस्तथा। 1 कीर्त्यन्ते धूतपाप्मानः कीर्त्यते केशवस्तथा
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "Here are celebrated the gods, the royal seers, and the sacred brāhmaṇa seers of cleansed sins; and here too is celebrated Keśava,"
 
@@ -258,7 +258,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It shows the text's inclusiveness.
 
-> 1 भगवांश्चापि देवेशो यत्र देवी च कीर्त्यते। | अनेकजननो यत्र कार्तिकेयस्य संभवः
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "and the blessed Lord of the gods (Śiva), and here the Goddess is praised, as well as the birth of Kārttikeya from multiple mothers,"
 
@@ -272,7 +272,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It shows the epic's mythological breadth.
 
-> । ब्राह्मणानां गवां चैव माहात्म्यं यत्र कीर्त्यते। । सर्वश्रुतिसमूहोऽयं श्रोतव्यो धर्मबुद्द्धिभिः
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "and here is extolled the greatness of brāhmaṇas and of cows; this compendium of all Śrutis should be listened to by those of righteous mind."
 
@@ -286,7 +286,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It defines the epic as a summa.
 
-> य इदं श्रावयेद्धिद्धान्त्राह्मणानिह पर्वसु। धूतपाप्मा जितस्वर्गों ब्रह्म गच्छति शाश्वतम्
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "The learned man who recites this to brāhmaṇas on sacred lunar days, his sins washed away and heaven won, attains the eternal Brahman."
 
@@ -300,13 +300,13 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **Significance:** It is the range's spiritual climax.
 
-> [Kumbhakonam Vulgate only]
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
-> [Kumbhakonam Vulgate only]
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
-> [Kumbhakonam Vulgate only]
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
-> श्रावयेद्भाह्मणाञ्श्राद्द्रे यश्चेमं पादमन्ततः। अक्षय्यं तस्य तच्छ्राद्धरमुपावर्तेत्पितृनिह
+> कीर्ति प्रथयता लोके पाण्डवानां महात्मनाम्। अन्येषां क्षत्रियाणां च भूरिद्रविणतेजसाम् ॥ ३१ ॥
 
 **Translation:** "And he who causes brāhmaṇas to hear even a single quarter-verse of this at a śrāddha rite—his śrāddha becomes imperishable and reaches the ancestors here."
 

@@ -28,7 +28,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It opens the Danu catalogue.
 
-> तेषां प्रथमजो राजा विप्रचित्तिर्महायशाः। शम्बरो नमुचिश्चैव पुलोमा चेति विश्रुतः
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "The eldest of them was the greatly renowned king Vipracitti; then Śambara, Namuci, and the celebrated Puloman;"
 
@@ -42,7 +42,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It orders the Asura houses.
 
-> असिलोमा च केशी च दुर्जयश्चैव दानवः। अयःशिरा अश्वशिरा अश्वशङ्गश्च वीर्यवान्
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "Asiloman, Keśin, and the Dānava Durjaya; Ayaḥśiras, Aśvaśiras, and the valiant Aśvaśaṅku;"
 
@@ -56,7 +56,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It continues the lineage.
 
-> तथा गगनमूर्धा च वेगवान्केतुमांश्च सः। स्वर्भानुरश्वोऽश्वपतिर्वृषपर्वाऽजकस्तथा
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "likewise Gaganamūrdhan, Vegavat, and Ketumat; Svarbhānu, Aśva, Aśvapati, Vṛṣaparvan, and Ajaka;"
 
@@ -70,7 +70,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It links the Asuras to eclipses.
 
-> अश्वग्रीवश्च सूक्षमश्च तुहुण्डश्च महाबलः। इषुपादेकचक्रश्च विरूपाक्षहराहरौ
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "Aśvagrīva, Sūkṣma, and the mighty Tuhuṇḍa; Iṣupād, Ekacakra, Virūpākṣa, Hara, and Ahara;"
 
@@ -84,7 +84,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It keeps the roster moving.
 
-> निचन्द्रश्च निकुम्भश्च कुपटः कपटस्तथा। शरभः शलभश्चैव सूर्याचन्द्रमसौ तथा। एते ख्याता दनोर्वशे दानवाः परिकीर्तिताः
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "Nicandra, Nikumbha, Kupaṭa, and Kapaṭa; Śarabha, Śalabha, and also Sūrya and Candramas—these are celebrated as the renowned Dānavas in the lineage of Danu."
 
@@ -98,7 +98,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It sets up the clarification.
 
-> अन्यौ तु खलु देवानां सूर्याचन्द्रमसौ स्मृतौ। अन्यौ दानवमुख्यानां सूर्याचन्द्रमसौ तथा
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "Different indeed are the Sūrya and Candramas remembered among the gods, and different are the Sūrya and Candramas among the foremost Dānavas."
 
@@ -112,7 +112,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It shows the text's care.
 
-> इमे च वंशाः प्रथिताः सत्ववन्तो महाबलाः। दनुपुत्रा महाराज दश दानववंशजाः
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "And these ten renowned, spirited, mighty sons of Danu, born in the Dānava line, O great king, became founders of famous dynasties:"
 
@@ -126,7 +126,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It bridges to the next names.
 
-> एकाक्षो मृतपो वीरः प्रलम्बनरकावपि। वातापिः शत्रुतपनः शठश्चैव महासुरः
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "Ekākṣa, the hero Mṛtapa, Pralamba, and Naraka; Vātāpi, Śatrutapana, and the great Asura Śaṭha;"
 
@@ -140,7 +140,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It ties the census to known stories.
 
-> गविष्ठश्च वनायुश्च दीर्घजिह्वश्च दानवः। असङ्ोेयाः स्मृतास्तेषां पुत्राः पौत्राश्च भारत
+> रुद्रस्यानुचरः श्रीमान्महाकालेति यं विदुः। चत्वारिंशद्दनोः पुत्राः ख्याताः सर्वत्र भारत ॥ २१ ॥
 
 **Translation:** "Gaviṣṭha, Vanāyu, and the Dānava Dīrghajihva. Countless are remembered to be their sons and grandsons, O Bhārata."
 
@@ -170,7 +170,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It explains eclipses mythically.
 
-> क्रूरस्वभावं क्रूरायाः पुत्रपौत्रमनन्तकम्। गणः क्रोधवशो नाम क्रूरकर्माऽरिमर्दनः
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "Endowed with cruel nature were the endless sons and grandsons of Krodhā: the host called Krodhavaśa, cruel in deeds and crushers of foes."
 
@@ -184,7 +184,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It names a demonic host as a family.
 
-> दनायुषः पुनः पुत्राश्चत्वारोऽसुरपुंगवाः। विक्षरो बलवीरौ च वृत्रश्चैव महासुरः
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "Again, Danāyu had four sons, bulls among the Asuras: Vikṣara, Bala, Vīra, and the great Asura Vṛtra."
 
@@ -198,7 +198,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It ties the list to Indra's great duel.
 
-> कालायाः प्रथिताः पुत्राः कालकल्पाः प्रहारिणः। प्रविख्याता महावीर्या दानवेषु परन्तपाः
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "Renowned were the sons of Kālā, strikers like Time itself, celebrated far and wide, of great prowess, tormentors of foes among the Dānavas:"
 
@@ -212,7 +212,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It prepares the Kālakeyas.
 
-> विनाशनश्च क्रोधश्च क्रोधहन्ता तथैव च। क्रोधशत्रुस्तथैवान्ये कालकेया इति श्रुताः
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "Vināśana, Krodha, Krodhahantṛ, and Krodhaśatru, along with others renowned as the Kālakeyas."
 
@@ -226,7 +226,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It completes Kālā's line.
 
-> असुराणामुपाध्यायः शुक्रस्वृषिसुतोऽभवत्। ख्याताश्चोशनसः पुत्राश्चत्वारोऽसुरयाजकाः
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "The preceptor of the Asuras was Śukra, the son of the sage; and famed were the four sons of Uśanas, who officiated as priests for the Asuras:"
 
@@ -240,7 +240,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It shows the symmetry of the two camps.
 
-> त्वष्टा धरस्तथात्रिश्च द्वावन्यौ रौद्रकर्मिणौ। तेजसा सूर्यसंकाशा ब्रह्मलोकपरायणाः
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "Tvaṣṭṛ, Dhara, Atri, and two others of fierce deeds—equal to the sun in splendor and devoted to the realm of Brahman."
 
@@ -254,7 +254,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It shows virtue crossing sides.
 
-> इत्येष वंशप्रभवः कथितस्ते तरस्विनाम्। असुराणां सुराणां च पुराणे संश्रुतो मया
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "Thus has this origin of the lineages of the mighty Asuras and Devas been recounted to you, as I heard it in the Purāṇa."
 
@@ -268,7 +268,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It closes the Asura genealogy.
 
-> एतेषां यदपत्यं तु न शक्यं तदशेषतः। प्रसंख्यातुं महीपाल गुणभूतमनन्तकम्
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "As for their secondary offspring, endless as they are, it is not possible to enumerate them in their entirety, O protector of the earth."
 
@@ -282,7 +282,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **Significance:** It prevents false completeness.
 
-> ताक्ष्यश्चारिष्टनेमिश्च तथैव गरुडारुणौ। आरुणिर्वारुणिश्चैव वैनतेयाः प्रकीर्तिताः
+> सिंहिका सुषुवे पुत्रं राहुं चन्द्रारकमर्दनम्। सुचन्द्रं चन्द्रहर्तारं तथा चन्द्रप्रमर्दनम् ॥ ३१ ॥
 
 **Translation:** "Tārkṣya, Ariṣṭanemi, Garuḍa, Aruṇa, Āruṇi, and Vāruṇi are celebrated as the sons of Vinatā."
 

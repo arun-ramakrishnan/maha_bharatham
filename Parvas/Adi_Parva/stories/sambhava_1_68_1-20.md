@@ -28,7 +28,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It opens the Aṃśāvataraṇa, the frame for every birth to come.
 
-> अन्येषां चैव भूतानां संभवं भगवन्नहम्। श्रोतुमिच्छामि त्त्ेन मानुषेषु महात्मनाम्। जन्म कर्म च भूतानामेतेषामनुपूर्वशः ॥ २ ॥
+> जरासन्धादीनां संभवः।। द्रोणादीनां संभवः। ॥। धृतराष्ट्रादीनां संभवः। ॥ दुर्योधनादीनां संभवः।। ॥। युधिष्ठिरादीनां संभवः॥ ॥ धृष्टद्युम्रादीनां संभवः॥ ॥। पृथाचरित्रं। कर्णोत्पत्तिश्च।।। बलरामादीनां संभवः।। ॥ द्रौपदीसंभवः॥ ।। कुन्तीमाद्र्योः संभवः।। ॥ जनमेजय उवाच। देवानां दानवानां च गन्धर्वोरगरक्षसाम्। सिंहव्याघ्रमृगाणां च पन्नगानां पतत्त्रिणाम् ॥ १ ॥
 
 **Translation:** "—and of all other great-souled beings, O blessed sage, I desire to hear in truth the origin, birth, and deeds among mortals in due succession."
 
@@ -74,7 +74,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It explains Jarāsandha's outsized strength as an Asura's return.
 
-> दितेः पुत्रस्तु यो राजन्हिरण्यकशिपुः स्मृतः। स जज्ञे मानुषे लोके शिशुपालो नर्षभः ॥ ५ ॥
+> विप्रचित्तिरिति ख्यातो य आसीद्दानवर्षभः। जरासन्ध इति ख्यातः स आसीन्मनुजर्षभः ॥ ४ ॥
 
 **Translation:** "And he who is remembered as Diti's son Hiraṇyakaśipu, O king, was born in the mortal world as that bull among men, Śiśupāla."
 
@@ -88,7 +88,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It names the enemy whose death closes the Rājasūya.
 
-> संह्ाद इति विख्यातः प्रह्मादस्यानुजस्तु यः। स शल्य इति विख्यातो जज्ञे वाहीकपुङ्गवः ॥ ६ ॥
+> विप्रचित्तिरिति ख्यातो य आसीद्दानवर्षभः। जरासन्ध इति ख्यातः स आसीन्मनुजर्षभः ॥ ४ ॥
 
 **Translation:** "He who was renowned as Saṃhlāda, the younger brother of Prahlāda, was born as the celebrated Śalya, foremost bull of the Vāhīkas."
 
@@ -102,7 +102,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It gives the Kauravas' later chariot-king his demon line.
 
-> अनुह्वादस्तु तेजस्वी योऽभूत्ख्यातो जघन्यजः। धृष्टकेतुरिति ख्यातः स बभूव नरेश्वरः ॥ ७ ॥
+> विप्रचित्तिरिति ख्यातो य आसीद्दानवर्षभः। जरासन्ध इति ख्यातः स आसीन्मनुजर्षभः ॥ ४ ॥
 
 **Translation:** "And the fiery Anuhlāda, renowned as the youngest brother, became the lord of men celebrated as Dhṛṣṭaketu."
 
@@ -116,7 +116,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It completes the Hiraṇyakaśipu brotherhood in mortal dress.
 
-> यस्तु राजज्शिबर्नाम दैतेयः परिकीर्तितः। द्रुम इत्यभिविख्यातः स आसीद्भुवि पार्थिवः ॥ ८ ॥
+> विप्रचित्तिरिति ख्यातो य आसीद्दानवर्षभः। जरासन्ध इति ख्यातः स आसीन्मनुजर्षभः ॥ ४ ॥
 
 **Translation:** "He who is praised among the Daityas by the name Śibi, O king, became the ruler on earth celebrated as Druma."
 
@@ -130,7 +130,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It adds Druma of the Matsya tale to the Asura roll.
 
-> बाष्कलो नाम यस्तेषामासीदसुरसत्तमः। भगदत्त इति ख्यातः स जज्ञे पुरुषर्षभः ॥ ९ ॥
+> विप्रचित्तिरिति ख्यातो य आसीद्दानवर्षभः। जरासन्ध इति ख्यातः स आसीन्मनुजर्षभः ॥ ४ ॥
 
 **Translation:** "He who was the foremost of Asuras among them, named Bāṣkala, was born as that bull among men renowned as Bhagadatta."
 
@@ -144,7 +144,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It arms Bhagadatta's later fight with Abhimanyu's father's generation.
 
-> अयःशिरा अश्वशिरा अयःशङ्कश्च वीर्यवान्। तथा गगनमूर्धा च वेगवांश्चात्र पञ्चमः ॥ १० ॥
+> विप्रचित्तिरिति ख्यातो य आसीद्दानवर्षभः। जरासन्ध इति ख्यातः स आसीन्मनुजर्षभः ॥ ४ ॥
 
 **Translation:** "Ayaḥśiras, Aśvaśiras, the valiant Ayaḥśaṅku, Gaganamūrdhan, and Vegavat as the fifth among them—"
 
@@ -158,7 +158,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It gathers the five who become Kekaya kings.
 
-> पञ्चैते जज्जिरे राजन्वीर्यवन्तो महासुराः। केकयेषु महात्मानः पार्थिवर्षभसत्तमाः। केतुमानिति विख्यातो यस्ततोऽन्यःप्रतापवान् ॥ ११ ॥
+> विप्रचित्तिरिति ख्यातो य आसीद्दानवर्षभः। जरासन्ध इति ख्यातः स आसीन्मनुजर्षभः ॥ ४ ॥
 
 **Translation:** "—these five valiant great Asuras, O king, were born among the Kekayas as great-souled, foremost bulls among earthly kings. And another mighty one renowned as Ketumat—"
 
@@ -188,7 +188,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It carries the descent-pairing formula into the Kekaya roll.
 
-> उग्रसेन इति ख्यात उग्रकर्मा नराधिपः। यस्त्वश्व इति विख्यातः श्रीमानासीन्महासुरः ॥ १३ ॥
+> अमितौजा इति ख्यातः सोग्रकर्मा नराधिपः। स्वर्भानुरिति विख्यातः श्रीमान्यस्तु महासुरः ॥ १२ ॥
 
 **Translation:** "—became the lord of men of fierce deeds renowned as Ugrasena. And he who was the illustrious great Asura celebrated as Aśva—"
 
@@ -202,7 +202,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It ties the Vṛṣṇi circle into the Asura roll.
 
-> अशोको नाम राजाऽभून्महावीयोऽपराजितः। तस्मादवरजो यस्तु राजन्नश्वपतिः स्मृतः ॥ १४ ॥
+> अमितौजा इति ख्यातः सोग्रकर्मा नराधिपः। स्वर्भानुरिति विख्यातः श्रीमान्यस्तु महासुरः ॥ १२ ॥
 
 **Translation:** "—became the invincible king of great prowess named Aśoka. And he who was younger than him, remembered as Aśvapati, O king—"
 
@@ -216,7 +216,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It names Aśvapati, Uppalavaṇu's father, later Sātyavatī's tale.
 
-> दैतेयः सोऽभवद्राजा हार्दिक्यो मनुजर्षभः। वृषपर्वेति विख्यातः श्रीमान्यस्तु महासुरः ॥ १५ ॥
+> अमितौजा इति ख्यातः सोग्रकर्मा नराधिपः। स्वर्भानुरिति विख्यातः श्रीमान्यस्तु महासुरः ॥ १२ ॥
 
 **Translation:** "—that Daitya became the bull among men, King Hārdikya. And he who was the illustrious great Asura renowned as Vṛṣaparvan—"
 
@@ -230,7 +230,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It names the Daitya Hārdikya, renowned as Vṛṣaparvan.
 
-> दीर्घप्रज्ञ इति ख्यातः पृथिव्यां सोऽभवन्नूपः। अजकस्त्ववरो राजन्य आसीद्ध्षपर्वणः ॥ १६ ॥
+> अमितौजा इति ख्यातः सोग्रकर्मा नराधिपः। स्वर्भानुरिति विख्यातः श्रीमान्यस्तु महासुरः ॥ १२ ॥
 
 **Translation:** "—became the king on earth renowned as Dīrghaprajña. And he who was the younger brother of Vṛṣaparvan, Ajaka, O king—"
 
@@ -244,7 +244,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It completes the trio around Vṛṣaparvan's house.
 
-> स शाल्व इति विख्यातः पृथिव्यामभवन्नूपः। अश्वग्रीव इति ख्यातः सत्ववान्यो महासुरः ॥ १७ ॥
+> अमितौजा इति ख्यातः सोग्रकर्मा नराधिपः। स्वर्भानुरिति विख्यातः श्रीमान्यस्तु महासुरः ॥ १२ ॥
 
 **Translation:** "—became the king on earth celebrated as Śālva. And he who was the resolute great Asura renowned as Aśvagrīva—"
 
@@ -258,7 +258,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It sets up Śālva's later grudge against Kṛṣṇa.
 
-> रोचमान इति ख्यातः पृथिव्यां सोऽभवन्न्पः। सूक्षमस्तु मतिमात्राजन्कीर्तिमान्यः प्रकीर्तितः ॥ १८ ॥
+> अमितौजा इति ख्यातः सोग्रकर्मा नराधिपः। स्वर्भानुरिति विख्यातः श्रीमान्यस्तु महासुरः ॥ १२ ॥
 
 **Translation:** "—became the king on earth renowned as Rocamāna. And he who was celebrated as the wise and famous Sūkṣma, O king—"
 
@@ -272,7 +272,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It keeps the pairing litany moving without pause.
 
-> बृहद्रथ इति ख्यातः क्षितावासीत्स पार्थिवः। तुहुण्ड इति विख्यातो य आसीदसुरोत्तमः ॥ १९ ॥
+> अमितौजा इति ख्यातः सोग्रकर्मा नराधिपः। स्वर्भानुरिति विख्यातः श्रीमान्यस्तु महासुरः ॥ १२ ॥
 
 **Translation:** "—became the earthly ruler renowned as Bṛhadratha. And he who was the foremost Asura celebrated as Tuhuṇḍa—"
 
@@ -286,7 +286,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **Significance:** It thickens Magadha's claim to be the Asuras' earthly seat.
 
-> सेनाबिन्दुरिति ख्यातः स बभूव नराधिपः। इषुमान्नाम यस्तेषामसुराणां बलाधिकः ॥ २० ॥
+> अमितौजा इति ख्यातः सोग्रकर्मा नराधिपः। स्वर्भानुरिति विख्यातः श्रीमान्यस्तु महासुरः ॥ १२ ॥
 
 **Translation:** "—became the lord of men renowned as Senābindu. And he who was named Iṣumat, exceeding in strength among those Asuras—"
 

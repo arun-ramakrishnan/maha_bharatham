@@ -28,7 +28,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It widens the promise's audience to all.
 
-> तन्महाभारताख्यानं श्रुत्वैव प्रविलीयते। भरतानां महञ्जन्म महाभारतमुच्यते
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "all of it melts away upon merely hearing this Mahābhārata narrative. Because it recounts the great birth of the Bharatas, it is called the Mahābhārata."
 
@@ -42,7 +42,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It gives the epic's name-etymology.
 
-> निरुक्तमस्य यो वेद सर्वपापैः प्रमुच्यते। भरतानां महञ्जन्म महाभारतमुच्यते
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "He who knows the etymology of this name is freed from all sins; because it recounts the great birth of the Bharatas, it is called the Mahābhārata."
 
@@ -56,7 +56,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It adds knowledge to hearing as a path of merit.
 
-> । महतो ह्योनसो मर्त्यान्मोचयेदनुकीर्तितः। 1 त्रिभिर्वर्षर्महाभागः कृष्णद्वैपायनोऽब्रवीत्
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "When recited and celebrated, it releases mortals from great sin. In three years the illustrious Kṛṣṇa Dvaipāyana uttered it;"
 
@@ -70,7 +70,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It grounds the epic's size in effort.
 
-> 1 नित्योत्थितः शुचिः शक्तो महाभारतमादितः। | तपोनियममास्थाय कृतमेतन्महर्षिणा
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "ever vigilant, pure, and capable, abiding in austerity and disciplined vows, the great sage composed this Mahābhārata from the very beginning."
 
@@ -84,7 +84,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It explains why the text is holy: it was made under vow.
 
-> । तस्मान्नियमसंयुक्तैः श्रोतव्यं ब्राह्मणैरिदम्। | कृष्णप्रोक्तामिमां पुण्यां भारतीमुत्तमां कथाम्
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "Therefore this sacred, supreme Bhārata tale proclaimed by Kṛṣṇa should be heard by brāhmaṇas observing disciplined vows."
 
@@ -98,7 +98,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It shows the epic's ritual audience.
 
-> 1 श्रावयिष्यन्ति ये विप्रा ये च श्रोष्यन्ति मानवाः। | सर्वथा वर्तमाना वै न ते शोच्याः कृताकृतैः
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "Those brāhmaṇas who shall cause it to be heard, and those men who shall listen to it—however they may fare in life—need never grieve over deeds done or undone."
 
@@ -112,7 +112,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It is the epic's consolation.
 
-> | नरेण धर्मकामेन सर्वः श्रोतव्य इत्यपि। | निखिलेनेतिहासोऽयं ततः सिन्द्धिमवाप्रुयात्
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "A man desirous of dharma should hear this entire history in full; thereby he shall attain spiritual perfection."
 
@@ -126,7 +126,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It justifies the epic's length as a discipline.
 
-> | न तां स्वर्गगति प्राप्य तुष्टिं प्राप्नोति मानवः। यां श्रुत्वैवं महापुण्यमितिहासमुपाश्चुते
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "Even upon attaining the path to heaven, a mortal does not experience such contentment as he enjoys upon hearing this exceedingly sacred history."
 
@@ -140,7 +140,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It shows how highly the tradition placed the epic.
 
-> । शृण्वञ्श्राद्द्धः पुण्यशीलः श्रावयंश्चेदमद्भुतम्। | नरः फलमवाप्रोति राजसूयाश्वमेधयोः
+> अह्वा यदेनः क्रियते इन्द्रियैर्मनसाऽपि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत् ॥ ४१ ॥
 
 **Translation:** "Hearing and reciting this wondrous work with faith and virtuous conduct, a man obtains the merit of both the Rājasūya and the Aśvamedha sacrifices."
 
@@ -170,7 +170,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It pictures the epic as a treasure-house.
 
-> ।इदं हि वेदैः समितं पवित्रमपि चोत्तमम्। । श्राव्यं श्रुतिसुखं चैव पावनं शीलवर्धनम्
+> यथा समुद्रो भगवान्यथा मेरुर्महागिरिः। उभौ ख्यातौ रत्रनिधी तथा भारतमुच्यते ॥ ५१ ॥
 
 **Translation:** "For this is equal to the Vedas, sanctifying and supreme, worthy to be heard, pleasant to the ear, purifying, and fostering noble character."
 
@@ -184,7 +184,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It balances ritual power with aesthetic delight.
 
-> 1 य इदं भारतं राजन्वाचकाय प्रयच्छति। | तेन सर्वा मही दत्ता भवेत्सागरमेखला
+> यथा समुद्रो भगवान्यथा मेरुर्महागिरिः। उभौ ख्यातौ रत्रनिधी तथा भारतमुच्यते ॥ ५१ ॥
 
 **Translation:** "He who gifts this Bhārata to a reciter, O king, has thereby gifted the entire ocean-girdled earth."
 
@@ -198,7 +198,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It elevates textual patronage above royal giving.
 
-> | पारिक्षित कथां दिव्यां पुण्याय विजयाय च। । कथ्यमानां मया कृत्त्रां शृणु हर्षकरीमिमाम्
+> यथा समुद्रो भगवान्यथा मेरुर्महागिरिः। उभौ ख्यातौ रत्रनिधी तथा भारतमुच्यते ॥ ५१ ॥
 
 **Translation:** "O son of Parikṣit, hear this entire divine, joy-giving narrative being recounted by me for merit and for victory."
 
@@ -212,7 +212,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It bridges colophon and story.
 
-> त्रिभिर्व्षैः सदोत्थायी कृष्णद्वैपायनो मुनिः। महाभारतमाख्यानं कृतवानिदमद्भुतम्
+> यथा समुद्रो भगवान्यथा मेरुर्महागिरिः। उभौ ख्यातौ रत्रनिधी तथा भारतमुच्यते ॥ ५१ ॥
 
 **Translation:** "Through three years of unremitting diligence, the sage Kṛṣṇa Dvaipāyana composed this wondrous narrative of the Mahābhārata."
 
@@ -226,7 +226,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **Significance:** It closes the praise with the maker's labor.
 
-> । शृणु कीर्तयतस्तन्म इतिहासं पुरातनम्
+> यथा समुद्रो भगवान्यथा मेरुर्महागिरिः। उभौ ख्यातौ रत्रनिधी तथा भारतमुच्यते ॥ ५१ ॥
 
 **Translation:** "Hear therefore this ancient history as I proclaim it to you."
 

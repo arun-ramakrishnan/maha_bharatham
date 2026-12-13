@@ -28,7 +28,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It links the cosmogony to the Āstīka tale.
 
-> भीमसेनोग्रसेनौ च सुपर्णों वरुणस्तथा। गोपतिर्धृतराष्ट्र्च सूर्यवर्चाश्च सप्तमः
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "Bhīmasena, Ugrasena, Suparṇa, Varuṇa, Gopati, Dhṛtarāṣṭra, and Sūryavarcas as the seventh;"
 
@@ -42,7 +42,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It shows the epic's double world.
 
-> सत्यवागर्कपर्णश्च प्रयुतश्चापि विश्रुतः। भीमश्चित्ररथश्चैव विख्यातः सर्वविद्धशी
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "Satyavāc, Arkaparṇa, the renowned Prayuta, Bhīma, and Citraratha—famed, all-knowing, and self-controlled;"
 
@@ -56,7 +56,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It builds the celestial court.
 
-> तथा शालिशिरा राजन्पर्जन्यश्च चतुर्दशः। कलिः पञ्चदशस्तेषां नारदश्चैव षोडशः।। इत्येते देवगन्धर्वा मौनेयाः परिकीर्तिताः
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "likewise Śāliśiras, O king, Parjanya as the fourteenth, Kali as the fifteenth among them, and Nārada as the sixteenth: these are celebrated as the Mauneya Devagandharvas."
 
@@ -70,7 +70,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It ties the lineages to the narrator's own world.
 
-> अथ प्रभूतान्यन्यानि कीर्तयिष्यामि भारत। अनवद्यां मनुं वंशामसुरां मार्गणप्रियाम्
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "Now I shall recount other abundant lineages, O Bhārata: Anavadyā, Manu, Vaṃśā, Asurā, Mārgaṇapriyā,"
 
@@ -84,7 +84,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It widens the genealogy to women.
 
-> अरूपां सुभगां भासीमिति प्राधा व्यजायत। सिन्द्धः पूर्णश्च बर्हिश्च पूर्णायुश्च महायशाः
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "Arūpā, Subhagā, and Bhāsī—these did Prādhā bring forth. Siddha, Pūrṇa, Barhis, and the greatly famed Pūrṇāyus;"
 
@@ -98,7 +98,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It organizes celestials by mother.
 
-> ब्रह्मचारी रतिगुणः सुपर्णश्चैव सप्तमः। विश्वावसुश्च भानुश्च सुचन्द्रो दशमस्तथा
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "Brahmacārin, Ratiguṇa, Suparṇa as the seventh, Viśvāvasu, Bhānu, and Sucandra as the tenth:"
 
@@ -112,7 +112,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It completes the group.
 
-> इत्येते देवगन्धर्वाः प्राधेयाः परिकीर्तिताः। इमं त्वप्सरसां वंशं विदितं पुण्यलक्षणम्
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "these are celebrated as the Prādheya Devagandharvas. And this renowned, auspicious-featured lineage of the Apsarases"
 
@@ -126,7 +126,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It prepares the Apsaras catalogue.
 
-> अरिष्टाऽसूत सुभगा देवी देवर्षितः पुरा। अलम्बुषा मिश्रकेशी विद्युत्पर्णा तिलोत्तमा
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "the blessed goddess Ariṣṭā bore of old from the divine sage: Alambuṣā, Miśrakeśī, Vidyutparṇā, Tilottamā,"
 
@@ -140,7 +140,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It explains the Apsarases' origin.
 
-> अरुणा रक्षिता चैव रम्भा तद्धन्मनोरमा। केशिनी च सुबाहुश्च सुरता सुरजा तथा
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "Aruṇā, Rakṣitā, Rambhā, and likewise Manoramā; Keśinī, Subāhu, Suratā, and Surajā;"
 
@@ -154,7 +154,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It continues the list.
 
-> सुप्रिया चातिबाहुश्च विख्यातौ च हाहा हूहूः। तुम्बुरुश्चेति चत्वारः स्मृता गन्धर्वसत्तमाः
+> शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः। कूर्मश्च कुलिकश्चैव काद्रवेयाः प्रकीर्तिताः ॥ ४१ ॥
 
 **Translation:** "Supriyā, and Atibāhu, together with the renowned Hāhā and Hūhū, and Tumburu—these four are remembered as the foremost of Gandharvas."
 
@@ -184,11 +184,11 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It completes the daughters' offspring.
 
-> $$[ B O R I \, C E \ 1 . 5 9 . 1 1 ]$$
+> अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा। अप्यते कपिलायास्तु पुराणे परिकीर्तितम् ॥ ५२ ॥
 >
-> [BORI CE 1.59.12]
+> अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा। अप्यते कपिलायास्तु पुराणे परिकीर्तितम् ॥ ५२ ॥
 >
-> कद्रूश्च मनुजव्याघ्र दक्षकन्यैव भारत। एतासां वीर्यसंपन्नं पुत्रपौत्रमनन्तकम्
+> अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा। अप्यते कपिलायास्तु पुराणे परिकीर्तितम् ॥ ५२ ॥
 
 **Translation:** "Thus has the origin of all living beings been duly recounted to you by me in full, as well as that of the Gandharvas and Apsarases,"
 
@@ -202,7 +202,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It concludes the catalogue.
 
-> भुजंगानां सुपर्णानां रुद्राणां मरुतां तथा। गवां च ब्राह्मणानां च श्रीमतां पुण्यकर्मणाम्
+> अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा। अप्यते कपिलायास्तु पुराणे परिकीर्तितम् ॥ ५२ ॥
 
 **Translation:** "of serpents, Suparṇas, Rudras, and Maruts, and of cows and illustrious Brāhmaṇas of meritorious deeds."
 
@@ -216,7 +216,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It universalizes the genealogy.
 
-> आयुष्यश्ैव पुण्यश्च धन्यः श्रुतिसुखावहः। श्रोतव्यश्चैव सततं श्राव्यश्चैवानसूयता
+> अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा। अप्यते कपिलायास्तु पुराणे परिकीर्तितम् ॥ ५२ ॥
 
 **Translation:** "Longevity-bestowing, meritorious, auspicious, and delightful to the ear—this account should ever be heard and recited by one free from envy."
 
@@ -230,7 +230,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It marks the chapter as a merit-ritual.
 
-> इमं तु वंशं नियमेन यः पठे- न्महात्मनां ब्राह्मणदेवसन्निधौ। अपत्यलाभं लभते स पुष्कलं श्रियं यशः प्रेत्य च शोभनां गतिम्
+> अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा। अप्यते कपिलायास्तु पुराणे परिकीर्तितम् ॥ ५२ ॥
 
 **Translation:** "Whoever with regular discipline recites this genealogy of the great-souled ones in the presence of Brāhmaṇas and gods obtains abundant progeny, prosperity, renown, and after death a noble goal."
 
@@ -244,9 +244,9 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **Significance:** It shows how the epic is used, not just heard.
 
-> [BORI CE 1.59.52]
+> अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा। अप्यते कपिलायास्तु पुराणे परिकीर्तितम् ॥ ५२ ॥
 >
-> | संभवपर्वणि षट्दृष्टितमोऽध्यायः॥1 66
+> अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा। अप्यते कपिलायास्तु पुराणे परिकीर्तितम् ॥ ५२ ॥
 
 **Translation:** "Thus ends the sixty-sixth Adhyāya in the Sambhavaparva."
 

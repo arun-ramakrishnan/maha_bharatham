@@ -28,7 +28,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It transfers companionship from the sage-host to the child.
 
-> तथा शोकपरीताङ्गी धृतिमालम्ब्य दुःखिता। गतेषु तेषु विप्रेषु राजमार्गेण भामिनी ॥ २ ॥
+> गतान्मुनिगणान्दृष्टा पुत्रं संगृह्य पाणिना। मातापितृभ्यां रहिता यथा शोचन्ति दारकाः ॥ १ ॥
 
 **Translation:** "so too that distressed, radiant lady, her limbs overcome with sorrow, steadied herself with resolve and, once those Brāhmaṇas had gone, walked along the royal highway."
 
@@ -42,7 +42,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It sends her alone into the city the sages refused (1.96.82).
 
-> पुत्रेणैव सहायेन सा जगाम शनैः शनैः। अदृष्टपूर्वान्पश्यन्वै राजमार्गेण पौरवः ॥ ३ ॥
+> गतान्मुनिगणान्दृष्टा पुत्रं संगृह्य पाणिना। मातापितृभ्यां रहिता यथा शोचन्ति दारकाः ॥ १ ॥
 
 **Translation:** "With her son as her sole companion, she walked slowly on; and the Paurava boy, gazing along the royal avenue at sights never seen before —"
 
@@ -56,7 +56,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It suspends his gaze into the city-catalogue of v.4.
 
-> हर्म्यप्रासादचैत्यांश्च सभा दिव्या विचित्रिताः। कौतूहलसमाविष्टो दृष्ट्या विस्मयमागतः ॥ ४ ॥
+> गतान्मुनिगणान्दृष्टा पुत्रं संगृह्य पाणिना। मातापितृभ्यां रहिता यथा शोचन्ति दारकाः ॥ १ ॥
 
 **Translation:** "mansions, palaces, sanctuaries, and splendid painted assembly halls — was filled with curiosity and overcome with wonder at what he beheld."
 
@@ -86,7 +86,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It opens the citizens' praise-catalogues that mirror the boy's marks (vv.10–13).
 
-> मुखेन चन्द्रेसदृशीं श्रिया पद्मालयासमाम्। स्मितेन कुन्दसदृशीं पद्मगर्भसमत्वचम् ॥ ६ ॥
+> सर्वे ब्रुवन्ति तां दृष्ट्या पद्महीनामिव श्रियम्। गत्या च सिंहीसदृशीं कोकिलेन स्वरे समाम् ॥ ५ ॥
 
 **Translation:** "'Her face is like the moon, her radiance like that of lotus-dwelling Lakṣmī; her smile is like jasmine blossoms, and her complexion like the inner petals of a lotus.'"
 
@@ -100,7 +100,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It continues the body-catalogue to its completion.
 
-> पद्मपत्रविशालाक्षीं तप्तजाम्बूनदप्रभाम्। करान्तमितमध्यैषा सुकेशी संहतस्तनी ॥ ७ ॥
+> सर्वे ब्रुवन्ति तां दृष्ट्या पद्महीनामिव श्रियम्। गत्या च सिंहीसदृशीं कोकिलेन स्वरे समाम् ॥ ५ ॥
 
 **Translation:** "'Her eyes are wide as lotus petals, her luster like burnished river-gold; her waist can be spanned by a hand, her hair is lovely, and her breasts are firm and close-set.'"
 
@@ -114,7 +114,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It brings her catalogue to the waist — the body's measure.
 
-> जघनं सुविशालं वै ऊरू करिकरोपमौ। रक्ततुङ्गतलौ पादौ धरण्यां सुप्रतिष्ठितौ ॥ ८ ॥
+> सर्वे ब्रुवन्ति तां दृष्ट्या पद्महीनामिव श्रियम्। गत्या च सिंहीसदृशीं कोकिलेन स्वरे समाम् ॥ ५ ॥
 
 **Translation:** "'Her hips are shapely and broad, her thighs like the trunks of elephants; her feet, with rosy arched soles, rest firmly upon the earth.'"
 
@@ -128,7 +128,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It completes her portrait from face to feet.
 
-> एवं रूपसमायुक्ता स्वर्गलोकादिवागता। इति स्म सर्वेऽमन्यन्त दुष्यन्तनगरे जनाः ॥ ९ ॥
+> सर्वे ब्रुवन्ति तां दृष्ट्या पद्महीनामिव श्रियम्। गत्या च सिंहीसदृशीं कोकिलेन स्वरे समाम् ॥ ५ ॥
 
 **Translation:** "'Endowed with such beauty, she seems to have descended from the heavenly world!' Thus did all the citizens in Duṣyanta's city think."
 
@@ -158,7 +158,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It opens the mark-catalogue paralleling 1.95.18–19.
 
-> सिंहोरस्कः सिंहबलः सिंहविक्रान्तगाम्ययम्। पृथ्वंसः पृथुवक्षाश्च छत्राकारशिरा महान् ॥ ११ ॥
+> पुनः पुनरवोचंस्ते शाकुन्तलगुणानपि। सिंहेक्षणः सिंहदुष्ट्रः सिंहस्कन्धो महाभुजः ॥ १० ॥
 
 **Translation:** "'Lion-chested and lion-strong, he strides with the prowess of a lion; broad-shouldered and wide-chested, this great boy has a head shaped like a royal parasol.'"
 
@@ -172,7 +172,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It continues the marks from body to gait to head.
 
-> पाणिपादतले रक्तो रक्तास्यो दुन्दुभिस्वनः। राजलक्षणयुक्तश्च राजश्रीश्चास्य लक्ष्यते ॥ १२ ॥
+> पुनः पुनरवोचंस्ते शाकुन्तलगुणानपि। सिंहेक्षणः सिंहदुष्ट्रः सिंहस्कन्धो महाभुजः ॥ १० ॥
 
 **Translation:** "'The palms of his hands and soles of his feet are ruddy, his face is glowing, and his voice resounds like a kettledrum; he bears the marks of sovereignty, and royal glory shines visibly upon him.'"
 
@@ -186,7 +186,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It states the marks' meaning outright before the resemblance-verdict (v.13).
 
-> आकारेण च रूपेण शरीरेणापि तेजसा। दुष्यन्तेन समो ह्येष कस्य पुत्रो भविष्यति ॥ १३ ॥
+> पुनः पुनरवोचंस्ते शाकुन्तलगुणानपि। सिंहेक्षणः सिंहदुष्ट्रः सिंहस्कन्धो महाभुजः ॥ १० ॥
 
 **Translation:** "'In build, in beauty, in frame, and in radiance, he is the very image of Duṣyanta! Whose son could this boy be?'"
 
@@ -200,7 +200,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It makes recognition public knowledge before the throne's denial.
 
-> एवं ब्रुवन्तस्ते सर्वे प्रशशंसुः सहस्रशः। युक्तिवादानवोचन्त सर्वाः प्राणभृतः स्रियः ॥ १४ ॥
+> पुनः पुनरवोचंस्ते शाकुन्तलगुणानपि। सिंहेक्षणः सिंहदुष्ट्रः सिंहस्कन्धो महाभुजः ॥ १० ॥
 
 **Translation:** "Speaking thus, all of them praised them a thousandfold; and all the living women of the city uttered words full of shrewd discernment."
 
@@ -230,7 +230,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It contrasts public recognition with her coming private plea.
 
-> वेश्मद्धारं समासाद्य विद्वला सा नृपात्मजा। चिन्तयामास सहसा कार्यगौरवकारणात् ॥ १६ ॥
+> बान्धवा इव सख्नेहा अनुजग्मुः शकुन्तलाम्। पौराणां तद्धचः श्रुत्वा तूष्णींभूता शकुन्तला ॥ १५ ॥
 
 **Translation:** "Reaching the palace gate, that princess grew agitated and suddenly reflected upon the gravity of her errand."
 
@@ -244,7 +244,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It pauses her at the boundary between street and court.
 
-> लञ्चया च परीताङ्गी राजन्राजसमक्षतः। अघृणा किं नु वक्ष्यामि दुष्यन्तं मम कारणात् ॥ १७ ॥
+> बान्धवा इव सख्नेहा अनुजग्मुः शकुन्तलाम्। पौराणां तद्धचः श्रुत्वा तूष्णींभूता शकुन्तला ॥ १५ ॥
 
 **Translation:** "'Overcome with modesty, how shall I — seeming shameless before the king in open court — address Duṣyanta on my own behalf?'"
 
@@ -258,7 +258,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It states the plea's anticipated misreading.
 
-> एवमुक्त्वा तु कृपणा चिन्तयन्ती शकुन्तला। अभिसृत्य च राजानं वेदिता सा प्रवेशिता ॥ १८ ॥
+> बान्धवा इव सख्नेहा अनुजग्मुः शकुन्तलाम्। पौराणां तद्धचः श्रुत्वा तूष्णींभूता शकुन्तला ॥ १५ ॥
 
 **Translation:** "'Having spoken thus in distress and reflecting deeply, Śakuntalā approached the king and, duly announced, was ushered in —'"
 
@@ -272,7 +272,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It brings her from highway to presence (v.19).
 
-> सह तेन कुमारेण तरुणादित्यवर्चसा। सिंहासनस्थं राजानं महेन्द्रसदृशद्युतिम् ॥ १९ ॥
+> बान्धवा इव सख्नेहा अनुजग्मुः शकुन्तलाम्। पौराणां तद्धचः श्रुत्वा तूष्णींभूता शकुन्तला ॥ १५ ॥
 
 **Translation:** "'together with that boy who shone with the splendor of the young sun, [before] the king seated upon his lion-throne, equal in brilliance to great Indra.'"
 
@@ -286,7 +286,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **Significance:** It stages the audience whose next acts are homage and denial (1.97.20ff.).
 
-> शकुन्तला नतशिराः परं हर्षमवाप्य च। पूजयित्वा यथान्यायमब्रवीत्तं शकुन्तला ॥ २० ॥
+> बान्धवा इव सख्नेहा अनुजग्मुः शकुन्तलाम्। पौराणां तद्धचः श्रुत्वा तूष्णींभूता शकुन्तला ॥ १५ ॥
 
 **Translation:** "'Bowing her head and attaining supreme joy at the sight of him, Śakuntalā paid homage according to proper custom and addressed him.'"
 

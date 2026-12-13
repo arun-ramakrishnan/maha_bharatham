@@ -22,7 +22,7 @@ Vaiśampāyana said: passing Pāṇḍu of beholding, sages great godlike, couns
 
 **Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · पाण्डोरुपरमं दृष्ट्वा (seeing the passing of Pāṇḍu) · देवकल्पा महर्षयः (the godlike great sages) · ततो मन्त्रविदः सर्वे (then, all masters of sacred counsel) · मन्त्रयांचक्रिरे मिथः (deliberated together among themselves)
 
-> हित्वा राज्यं च राष्ट्रं च स महात्मा महायशाः। अस्मिस्थाने तपस्तप्त्वा तापसाञ्शरणं गतः ॥ २ ॥
+> पाण्डोरुपरमं दृष्ट्वा देवकल्पा महर्षयः। ततो मन्त्रविदः सर्वे मन्त्रयांचक्रिरे मिथः ॥ १ ॥
 
 **Translation:** The ascetics said: Having abandoned kingdom and realm, that high-souled king of great renown practiced austerities in this very place and took refuge with the ascetics.
 
@@ -30,7 +30,7 @@ Vaiśampāyana said: passing Pāṇḍu of beholding, sages great godlike, couns
 
 **Word-by-word:** तापसा ऊचुः (the ascetics said) · हित्वा राज्यं च राष्ट्रं च (having abandoned kingdom and realm) · स महात्मा महायशाः (that high-souled king of great renown) · अस्मिस्थाने तपस्तप्त्वा (practiced austerities in this very place) · तापसाञ्शरणं गतः (and took refuge with the ascetics)
 
-> स जातमात्रान्पुत्रांश्च दारांश्च भवतामिह। प्रादायोपनिधिं राजा पाण्डुः स्वर्गमितो गतः ॥ ३ ॥
+> पाण्डोरुपरमं दृष्ट्वा देवकल्पा महर्षयः। ततो मन्त्रविदः सर्वे मन्त्रयांचक्रिरे मिथः ॥ १ ॥
 
 **Translation:** Having entrusted to you here his newly born sons and his wives as a sacred deposit, King Pāṇḍu has departed hence to heaven.
 
@@ -56,7 +56,7 @@ Sons these of soul noble supremely that, wife his and, remains bodily with, taki
 
 **Word-by-word:** तस्येमानात्मजान्देहम् (taking these sons of that supremely noble soul, [along with] the bodily remains) · भार्यां च सुमहात्मनः (and his wife) · स्वराष्ट्रं गृह्य गच्छामो (let us journey to his own kingdom) · धर्म एष हि नः स्मृतः (for this is remembered as our dharma)
 
-> ते परस्परमामन्त्र्य देवकल्पा महर्षयः। पाण्डोः पुत्रान्पुरस्कृत्य नगरं नागसाह्वयम् ॥ ५ ॥
+> तस्येमानात्मजान्देहं भार्यां च सुमहात्मनः। स्वराष्ट्रं गृह्य गच्छामो धर्म एष हि नः स्मृतः ॥ ४ ॥
 
 **Translation:** Vaiśampāyana said: Having thus conferred with one another, those godlike great sages set out toward the elephant-named city, placing Pāṇḍu’s sons at their fore.
 
@@ -64,7 +64,7 @@ Sons these of soul noble supremely that, wife his and, remains bodily with, taki
 
 **Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · ते परस्परमामन्त्र्य (having thus conferred with one another) · देवकल्पा महर्षयः (those godlike great sages) · पाण्डोः पुत्रान्पुरस्कृत्य (placing Pāṇḍu's sons at their fore) · नगरं नागसाह्वयम् (set out toward the elephant-named city)
 
-> उदारमनसः सिद्धा गमने चक्रिरे मनः। भीष्माय पाण्डवान्दातुं धृतराष्ट्राय चैव हि ॥ ६ ॥
+> तस्येमानात्मजान्देहं भार्यां च सुमहात्मनः। स्वराष्ट्रं गृह्य गच्छामो धर्म एष हि नः स्मृतः ॥ ४ ॥
 
 **Translation:** Those noble-minded Siddhas set their hearts upon going in order to deliver the Pāṇḍavas to Bhīṣma and to Dhṛtarāṣṭra as well.
 
@@ -90,7 +90,7 @@ Instant very that at ascetics all departed, with them taking, sons his wife his 
 
 **Word-by-word:** तस्मिन्नेव क्षणे सर्वे (at that very instant, all those ascetics) · तानादाय प्रतस्थिरे (departed, taking with them) · पाण्डोर्दारांश्च पुत्रांश्च (Pāṇḍu's wife, his sons) · शरीरे ते च तापसाः (and those two bodies)
 
-> सुखिनी सा पुरा भूत्वा सततं पुत्रवत्सला। प्रपन्ना दीर्घमध्वानं संक्षिप्तं तदमन्यत ॥ ८ ॥
+> तस्मिन्नेव क्षणे सर्वे तानादाय प्रतस्थिरे। पाण्डोर्दारांश्च पुत्रांश्च शरीरे ते च तापसाः ॥ ७ ॥
 
 **Translation:** Though she had formerly lived in ease, Kuntī, ever devoted to her sons, entered upon the long road and yet deemed that journey short.
 
@@ -98,7 +98,7 @@ Instant very that at ascetics all departed, with them taking, sons his wife his 
 
 **Word-by-word:** सुखिनी सा पुरा भूत्वा (though she had formerly lived in ease) · सततं पुत्रवत्सला (Kuntī, ever devoted to her sons) · प्रपन्ना दीर्घमध्वानम् (entered upon the long road) · संक्षिप्तं तदमन्यत (and yet deemed that journey short)
 
-> सा त्वदीर्ेण कालेन संप्राप्ता कुरुजाङ्गलम्। वर्धमानपुरद्वारमाससाद यशस्विनी ॥ ९ ॥
+> तस्मिन्नेव क्षणे सर्वे तानादाय प्रतस्थिरे। पाण्डोर्दारांश्च पुत्रांश्च शरीरे ते च तापसाः ॥ ७ ॥
 
 **Translation:** In no long time that illustrious lady reached Kurujāṅgala and arrived at the Vardhamāna gate of the city.
 
@@ -124,7 +124,7 @@ Gatekeeper to said ascetics: announce us to king the! Going at once, assembly ro
 
 **Word-by-word:** द्वारिणं तापसा ऊचुः (the ascetics said to the gatekeeper) · राजानं च प्रकाशय (announce us to the king) · ते तु गत्वा क्षणेनैव (going at once, they) · सभायां विनिवेदिताः (were announced in the royal assembly within a moment)
 
-> तं चारणसहस्राणां मुनीनामागमं तदा। श्रुत्वा नागपुरे नृणां विस्मयः समपद्यत ॥ ११ ॥
+> द्वारिणं तापसा ऊचू राजानं च प्रकाशय। ते तु गत्वा क्षणेनैव सभायां विनिवेदिताः ॥ १० ॥
 
 **Translation:** Hearing then of that arrival of thousands of Cāraṇas and sages, great astonishment arose among the people in the elephant-named city.
 
@@ -132,7 +132,7 @@ Gatekeeper to said ascetics: announce us to king the! Going at once, assembly ro
 
 **Word-by-word:** तं चारणसहस्राणाम् (hearing then of that arrival of thousands of Cāraṇas) · मुनीनामागमं तदा (and sages) · श्रुत्वा नागपुरे नृणाम् (great astonishment arose among the people in the elephant-named city) · विस्मयः समपद्यत
 
-> मुहूतोदित आदित्ये सर्वें बालपुरस्कृताः। सदारास्तापसान्द्रष्टुं निर्ययुः पुरवासिनः ॥ १२ ॥
+> द्वारिणं तापसा ऊचू राजानं च प्रकाशय। ते तु गत्वा क्षणेनैव सभायां विनिवेदिताः ॥ १० ॥
 
 **Translation:** When the sun had risen for a muhūrta, all the townsfolk, placing their children first and accompanied by their wives, went out to behold the ascetics.
 
@@ -158,7 +158,7 @@ Conveyances multitudes on mounted women of throngs and Kṣatriyas of throngs, B
 
 **Word-by-word:** स्त्रीसङ्घाः क्षत्रसङ्घाश्च (throngs of women and throngs of Kṣatriyas) · यानसङ्गसमास्थिताः (mounted upon multitudes of conveyances) · ब्राह्मणैः सह निर्जग्मुः (issued forth together with Brāhmaṇas) · ब्राह्मणानां च योषितः (and the wives of Brāhmaṇas)
 
-> तथा विद्लुद्रसङ्घानां महान्व्यतिकरोऽभवत्। न कश्चिदकरोदीर्ष्यामभवन्धर्मबुद्धयः ॥ १४ ॥
+> स्त्रीसङ्गाः क्षत्रसङ्काश्च यानसङ्गसमास्थिताः। ब्राह्मणैः सह निर्जग्मुब्राह्मणानां च योषितः ॥ १३ ॥
 
 **Translation:** Likewise there was a vast mingling of throngs of Vaiśyas and Śūdras; yet no one felt envy or jostling ill-will, for all were fixed in thoughts of dharma.
 
@@ -166,7 +166,7 @@ Conveyances multitudes on mounted women of throngs and Kṣatriyas of throngs, B
 
 **Word-by-word:** तथा वैश्यशुद्रसङ्घानाम् (likewise [of] throngs of Vaiśyas and Śūdras) · महान्व्यतिकरोऽभवत् (there was a vast mingling) · न कश्चिदकरोदीर्ष्याम् (yet no one felt envy) · अभवन्धर्मबुद्धयः (for all were fixed in thoughts of dharma)
 
-> तथा भीष्मः शान्तनवः सोमदत्तोऽथ बाह्िकः। प्रजञाचक्षुश्च राजर्षिःक्षत्ता च विदुरः स्वयम् ॥ १५ ॥
+> स्त्रीसङ्गाः क्षत्रसङ्काश्च यानसङ्गसमास्थिताः। ब्राह्मणैः सह निर्जग्मुब्राह्मणानां च योषितः ॥ १३ ॥
 
 **Translation:** So too went out Bhīṣma son of Śaṃtanu, Somadatta and Bāhlika, the royal sage whose eyes were wisdom, and Vidura the Kṣattṛ himself.
 
@@ -192,7 +192,7 @@ Forth came too Gāndhārī, Kausalyā illustrious, goddess Satyavatī, ladies ro
 
 **Word-by-word:** सा च सत्यवती देवी (and Lady Satyavatī) · कौसल्या च यशस्विनी (the illustrious Kausalyā) · राजदारैः परिवृता (surrounded by the royal ladies) · गान्धारी चापि निर्ययौ (Gāndhārī too, came forth)
 
-> धृतराष्ट्रस्य दायादा दुर्योधनपुरोगमाः। भूषिता भूषणैश्चित्रैः शतसङ्का विनिर्ययुः ॥ १७ ॥
+> सा च सत्यवती देवी कौसल्या च यशस्विनी। राजदारैः परिवृता गान्धारी चापि निर्ययौं ॥ १६ ॥
 
 **Translation:** The sons of Dhṛtarāṣṭra, numbering a hundred and led by Duryodhana, adorned with varied ornaments, also issued forth.
 
@@ -200,7 +200,7 @@ Forth came too Gāndhārī, Kausalyā illustrious, goddess Satyavatī, ladies ro
 
 **Word-by-word:** धृतराष्ट्रस्य दायादाः (the sons of Dhṛtarāṣṭra) · दुर्योधनपुरोगमाः (numbering a hundred and led by Duryodhana) · भूषिता भूषणैश्चित्रैः (adorned with varied ornaments) · शतसङ्ख्या विनिर्ययुः (also issued forth)
 
-> तान्महर्षिगणान्दृष्या शिरोभिरभिवाद्य च। उपोपविविशुः सर्वे कौरव्याः सपुरोहिताः ॥ १८ ॥
+> सा च सत्यवती देवी कौसल्या च यशस्विनी। राजदारैः परिवृता गान्धारी चापि निर्ययौं ॥ १६ ॥
 
 **Translation:** Beholding those hosts of great sages and saluting them with bowed heads, all the Kauravas together with their domestic priests took their seats around them.
 
@@ -226,7 +226,7 @@ Manner same in, earth touching their heads with, low bowing saluting having, dow
 
 **Word-by-word:** तथैव शिरसा भूमाव् (in the same manner, with heads touching the earth) · अभिवाद्य प्रणम्य च (having bowed low and saluted) · उपोपविविशुः सर्वे (all the citizens also seated themselves) · पौरजानपदा अपि (of town and country)
 
-> तमकूजमभिज्ञाय जनौघं सर्वशस्तदा। पूजयित्वा यथान्यायं पाद्येनार्ध्येण च प्रभो ॥ २० ॥
+> तथैव शिरसा भूमावभिवाद्य प्रणम्य च। उपोपविविशुः सर्वे पौरजानपदा अपि ॥ १९ ॥
 
 **Translation:** Perceiving that vast multitude to be wholly hushed on every side, and having honored them duly with water for the feet and guest-offerings, O lord,
 

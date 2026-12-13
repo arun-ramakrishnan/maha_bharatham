@@ -28,7 +28,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It removes every prior excuse — the refusal that follows must rest on the vow alone (1.76.22).
 
-> तदाप्रभृति दृष्ट्या त्वां स्मराम्यनिशमुत्तमे। अब्रवीदुशना काव्यो देवयानीं यदाऽवहम्। नेयमाह्वयितव्या ते शयने वार्षपर्वणी ॥ २२ ॥
+> वेद्नि त्वां शीलसंपन्नां दैत्यकन्यामनिन्दिताम्। रूपं च ते न पश्यामि सूच्यग्रमपि निन्दितम् ॥ २१ ॥
 
 **Translation:** "Yayāti said: Ever since I first beheld you, O noble lady, I have thought of you unceasingly. Yet when I wedded Devayānī, Uśanas Kāvya commanded me: 'This daughter of Vṛṣaparvan must never be invited to your bed!'"
 
@@ -58,7 +58,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It quotes the contract whose letter the rest of the debate interprets.
 
-> न नर्मयुक्तमनृतं हिनस्ति न स्त्रीषु राजन्न विवाहकाले। प्राणात्यये सर्वधनापहारे पञ्चानृतान्याहुरपातकानि ॥ २४ ॥
+> देवयान्याः प्रियं कृत्वा शर्मिष्ठामपि पोषय ॥ २३ ॥
 
 **Translation:** "Śarmiṣṭhā said: Untruth spoken in jest does not injure, nor to women, O king, nor at the time of marriage, nor in mortal peril, nor when all one's wealth is being seized — these five falsehoods the wise declare free of sin."
 
@@ -72,7 +72,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It supplies the legal category — *apātaka*, sinless — under which a merciful falsehood to Śukra could shelter.
 
-> पृष्टं तु साक्ष्ये प्रवदन्तमन्यथा वदन्ति मिथ्या पतितं नरेन्द्र। एकार्थतायां तु समाहितायां मिथ्या वदन्तं ह्यनृतं हिनस्ति ॥ २५ ॥
+> देवयान्याः प्रियं कृत्वा शर्मिष्ठामपि पोषय ॥ २३ ॥
 
 **Translation:** "They say a man falls by falsehood when questioned as a witness and speaking otherwise, O king; yet when unity of purpose is established, untruth destroys him who speaks falsely."
 
@@ -86,7 +86,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It carves out the shared-purpose space in which king and Śarmiṣṭhā can act together (1.76.26).
 
-> अनृतं नानृतं स्त्रीषु परिहासविवाहयोः। आत्मप्राणार्थघाते च तदेवोत्तमतां ब्रजेत् ॥ २६ ॥
+> देवयान्याः प्रियं कृत्वा शर्मिष्ठामपि पोषय ॥ २३ ॥
 
 **Translation:** "Untruth is no untruth regarding women, in jest or at weddings, or when one's own life or wealth is threatened — indeed, it becomes the highest good."
 
@@ -116,7 +116,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It blocks her first route (permitted untruth) and forces the argument onto vow and *dharma* (1.76.29ff.).
 
-> समावेतौ मतौ राजन्पतिः सख्याश्च यः पतिः। समं विवाहमित्याहुः सख्या मेऽसि वृतः पतिः ॥ २८ ॥
+> राजा प्रमाणं भूतानां स नश्येत मृषा वदन्। अर्थकृच्छ्रमपि प्राप्य न मिथ्या कर्तुमुत्सहे ॥ २७ ॥
 
 **Translation:** "Śarmiṣṭhā said: Both are held equal, O king — one's own husband and one's friend's husband. Marriage is declared shared in common; since my friend chose you, you are my husband too."
 
@@ -146,7 +146,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It grounds her claim in Śukra's own act, not merely in her desire.
 
-> सुवर्णमणिमुक्तानि वस्राण्याभरणानि च। याचितृणां ददासि त्वं गोभूम्यादीनि यानि च ॥ ३० ॥
+> सह दत्तास्मि काव्येन देवयान्या मनीषिणा। पूज्या पोषयितव्येति न मृषा कर्तुमर्हसि ॥ २९ ॥
 
 **Translation:** "Gold, gems, and pearls, garments and ornaments, cattle, land, and the like — all these you bestow upon petitioners."
 
@@ -160,7 +160,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It sets up the distinction between external gift and the gift of the body (1.76.31).
 
-> बहिःस्थं दानमित्युक्तं न शरीराश्रितं नृप। दुष्करं पुत्रदानं च आत्मदानं च दुष्करम् ॥ ३१ ॥
+> सह दत्तास्मि काव्येन देवयान्या मनीषिणा। पूज्या पोषयितव्येति न मृषा कर्तुमर्हसि ॥ २९ ॥
 
 **Translation:** "All that is called external giving, O king, not giving that rests in one's own body; hard is the gift of a son, and hard is the gift of oneself."
 
@@ -174,7 +174,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It reframes her request from alms to the supreme *dāna*, the self-gift.
 
-> शरीरदानात्तत्सर्वं दत्तं भवति मारिष। यस्य यस्य यथा कामस्तस्य तस्य ददाम्यहम् ॥ ३२ ॥
+> सह दत्तास्मि काव्येन देवयान्या मनीषिणा। पूज्या पोषयितव्येति न मृषा कर्तुमर्हसि ॥ २९ ॥
 
 **Translation:** "By the gift of one's body, all else is already given, O noble sir! 'To each according to his desire I give' —"
 
@@ -188,7 +188,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It makes the body-gift logically total: whoever gives himself has given everything else already.
 
-> इत्युक्त्वा नगरे राजंस्त्रिकालं घोषितं त्वया। त्वयोक्तमनृतं राजन्वृथा घोषितमेव वा। तत्सत्यं कुरु राजेन्द्र यथा वैश्रवणस्तथा ॥ ३३ ॥
+> सह दत्तास्मि काव्येन देवयान्या मनीषिणा। पूज्या पोषयितव्येति न मृषा कर्तुमर्हसि ॥ २९ ॥
 
 **Translation:** "so have you had proclaimed thrice daily in your city, O king! Were your words false, O king, or was that proclamation in vain? Make it true, O best of kings, just like Vaiśravaṇa!"
 
@@ -218,7 +218,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It accepts the vow-logic whole: now only the content of asking remains (1.76.35–37).
 
-> धनं वा यदि वा किंचिद्राज्यं वाऽपि शुचिस्मिते ॥ ३५ ॥
+> दातव्यं याचमानेभ्य इति मे ब्रतमाहितम्। त्वं च याचसि मां कामं ब्रूहि किं करवाणि ते ॥ ३४ ॥
 
 **Translation:** "shall I give you wealth, or anything else, or even a kingdom, O sweet-smiling lady?"
 
@@ -232,7 +232,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It clears the menu so her actual request can stand alone.
 
-> अधर्मात्पाहि मां राजन्धर्मं च प्रतिपादय ॥ ३६ ॥
+> दातव्यं याचमानेभ्य इति मे ब्रतमाहितम्। त्वं च याचसि मां कामं ब्रूहि किं करवाणि ते ॥ ३४ ॥
 
 **Translation:** "Śarmiṣṭhā said: Save me from unrighteousness, O king, and establish me in dharma!"
 
@@ -246,7 +246,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It states the plea in its purest form, which verse 41 will answer with the same verb, *pratyapādayat*.
 
-> नान्यं वृणे पुत्रकामा पुत्रात्परतरं न च। त्वत्तोऽपत्यवती लोके चरेयं धर्ममुत्तमम् ॥ ३७ ॥
+> दातव्यं याचमानेभ्य इति मे ब्रतमाहितम्। त्वं च याचसि मां कामं ब्रूहि किं करवाणि ते ॥ ३४ ॥
 
 **Translation:** "Longing for a son, I choose nothing else, for there is nothing higher than a son; having offspring by you, may I practice the highest dharma in this world."
 
@@ -260,7 +260,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It defines the gift she takes the vow to mean — and verse 41 grants exactly this.
 
-> त्रय एवाधना राजन्भार्या दासस्तथा सुतः। यत्ते समधिगच्छन्ति यस्यैते तस्य तद्द्धनम् ॥ ३८ ॥
+> दातव्यं याचमानेभ्य इति मे ब्रतमाहितम्। त्वं च याचसि मां कामं ब्रूहि किं करवाणि ते ॥ ३४ ॥
 
 **Translation:** "Three alone are without property, O king — a wife, a slave, and a son: whatever they acquire belongs to him to whom they belong."
 
@@ -290,7 +290,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **Significance:** It supplies the cosmic premise under the legal and vow arguments that precede it.
 
-> देवयान्या भुजिष्याऽस्मि वश्या च तव भार्गवी। सा चाहं च त्वया राजन्भजनीये भजस्व माम् ॥ ४० ॥
+> पुत्रार्थं भर्तृपोषार्थं सख्रियः सृष्टाः स्वयंभुवा। अपतिर्वापि या कन्या अनपत्या च या भवेत्। तासां जन्म वृथा लोके गतिस्तासां न विद्यते ॥ ३९ ॥
 
 **Translation:** "I am the maidservant of Devayānī, and Bhārgavī is subject to you. Therefore both she and I, O king, are yours to cherish — accept me!"
 

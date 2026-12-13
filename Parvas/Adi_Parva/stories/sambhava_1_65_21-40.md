@@ -28,7 +28,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It shows dharma reaching even animals.
 
-> फेनपांश्च तथा वत्सान्न दुहन्ति स्म मानवाः। न कूटमानैर्वणिजः पण्यं विक्रीणते तदा
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "Nor did men milk cows while their calves were still drinking milk-foam; nor did merchants then sell their wares with false weights and measures."
 
@@ -42,7 +42,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It defines economic virtue.
 
-> कर्माणि च नरव्याघ्र धरमोंपेतानि मानवाः। धर्ममेवानुपश्यन्तश्चक्कर्धर्मपरायणाः
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "Men performed all their actions in conformity with dharma, O tiger among men, looking ever to dharma and wholly devoted to dharma."
 
@@ -56,7 +56,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It summarizes the age's inner life.
 
-> स्वकर्मनिरताश्चासन्सर्वे वर्णा नराधिप। एवं तदा नरव्याघ्र धर्मों न हसते क्वचित्
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "All the varṇas were intent upon their own proper duties, O lord of men; thus in that age, O tiger among men, dharma suffered no decline anywhere."
 
@@ -70,7 +70,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It states the epic's vision of order.
 
-> काले गावः प्रसूयन्ते नार्यश्च भरतर्षभ। भवन्त्यृतुषु वृक्षाणां पुष्पाणि च फलानि च
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "In due season the cows brought forth young, and so did women, O bull of the Bharatas; and in their proper seasons the trees bore both blossoms and fruits."
 
@@ -84,7 +84,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It closes the golden-age picture.
 
-> एवं कृतयुगे सम्यग्वर्तमाने तदा नृप। आपूर्यत मही कृत्त्रा प्राणिभिर्बहुभिर्भृशम्
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "While the Kṛta age thus duly prevailed then, O king, the entire earth became filled to overflowing with multitudes of living beings."
 
@@ -98,7 +98,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It prepares the burden motif.
 
-> एवं समुदिते लोके मानुषे भरतर्षभ। असुरा जज्ञिरे क्षेत्रे राज्ञां तु मनुजेश्वर
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "When the human world was thus flourishing in joy, O bull of the Bharatas, Asuras were born in the lineages of kings, O lord of men."
 
@@ -112,7 +112,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It begins the earth's burden.
 
-> आदित्यैर्हि तदा दैत्या बहुशो निर्जिता युधि। ऐश्वर्याद्धेशिताः स्वर्गात्संबभूवुः क्षिताविह
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "For the Daityas, repeatedly vanquished in battle by the Ādityas and cast down from sovereignty in heaven, took birth here upon the earth."
 
@@ -126,7 +126,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It explains why the Asuras are in kings.
 
-> इह देवत्वमिच्छन्तो मानुषेषु तपस्विनः। जज्जिरे भुवि भूतेषु तेषु तेष्वसुरा विभो
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "Desiring godlike dominion here among men, those proud Asuras, O lord, were born on earth among various creatures—"
 
@@ -140,7 +140,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It broadens the avatāra theme.
 
-> गोष्वश्वेषु च राजेन्द्र खरोष्ट्रमहिषेषु च। क्रव्यात्सु चैव भूतेषु गजेषु च मृगेषु च
+> कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह। युञ्चते धुरि नो गाश्च कृशाङ्गांश्चाप्यजीवयन् ॥ २१ ॥
 
 **Translation:** "among cows and horses, O best of kings, among asses, camels, and buffaloes, and among flesh-eating creatures, elephants, and wild beasts."
 
@@ -170,7 +170,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It personifies the earth as sufferer.
 
-> अथ जाता महीपालाः केचिद्धहुमदान्विताः। दितेः पुत्रा दनोश्चैव तदा लोकादिह च्युताः
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "Then certain kings were born filled with great arrogance—sons of Diti and of Danu who had fallen here from that celestial world."
 
@@ -184,7 +184,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It names the Asura mothers.
 
-> वीर्यवन्तोऽवलिप्तास्ते नानारूपधरा महीम्। इमां सागरपर्यन्तां परीयुररिमर्दनाः
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "Mighty, haughty, assuming manifold forms, those crushers of foes roamed over this entire earth bounded by the sea."
 
@@ -198,7 +198,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It pictures the oppression to come.
 
-> ब्राह्मणान्क्षत्रियान्वैश्याञ्शुद्राश्चैवाप्यपीडयन्। अन्यानि चैव सत्वानि पीडयामासुरोजसा
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "They oppressed Brāhmaṇas, Kṣatriyas, Vaiśyas, and Śūdras alike, and by their fierce might they tormented all other living beings as well."
 
@@ -212,7 +212,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It justifies divine intervention.
 
-> त्रासयन्तोऽभिनिच्नन्तः सर्वभूतगणांश्च ते। विचेरुः सर्वशो राजन्महीं शतसहस्रशः
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "Terrifying and slaughtering all hosts of creatures, they wandered everywhere over the earth, O king, by the hundreds of thousands."
 
@@ -226,7 +226,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It magnifies the burden.
 
-> आश्रमस्थान्महर्षीश्च धर्षयन्तस्ततस्ततः। अब्रह्मण्या वीर्यमदा मत्ता मदबलेन च
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "Harassing the great sages dwelling in hermitages on every side, hostile to Brāhmaṇas, intoxicated with the pride of prowess and crazed with the strength of arrogance—"
 
@@ -240,7 +240,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It shows the burden has spiritual victims.
 
-> एवं वीर्यबलोत्सिक्तैरभूरियं तैर्महासुरैः। पीड्यमाना मही राजन्त्रह्माणमुपचक्रमे
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "By those great Asuras thus puffed up with valor and might, this Earth, sorely oppressed, O king, approached Brahmā."
 
@@ -254,7 +254,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It turns the tale toward the gods' council.
 
-> न ह्यमी भूतसत्वौघाः पन्नगाः सनगां महीम्। तदा धारयितुं शेकुराक्रान्तां दानवैर्बलात्
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "For neither those hosts of mighty earth-bearing beings nor the serpents could then sustain the mountain-laden earth, overrun by the Dānavas through force."
 
@@ -268,7 +268,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It explains why the gods must act.
 
-> ततो मही महीपाल भारार्ता भयपीडिता। जगाम शरणं देवं सर्वभूतपितामहम्
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "Then Earth, O protector of the earth, weighed down by her burden and afflicted with fear, went for refuge to the god who is the Grandfather of all beings."
 
@@ -282,7 +282,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **Significance:** It sets up the divine plan.
 
-> सा संवृतं महाभागैर्देवद्धिजमहर्षिभिः। ददर्श देवं ब्रह्माणं लोककर्तारमव्ययम्
+> जातैरिह महीपाल जायमानैश्च तैर्मही। न शशाकात्मनात्मानमियं धारयितुं धरा ॥ ३१ ॥
 
 **Translation:** "Surrounded by greatly blessed gods, twice-born ones, and great sages, she beheld the god Brahmā, the imperishable creator of the worlds."
 

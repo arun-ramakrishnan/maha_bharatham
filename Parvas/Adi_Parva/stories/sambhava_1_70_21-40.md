@@ -28,7 +28,7 @@
 
 **Significance:** It enrolls Kaca.
 
-> कचस्तु तं तथेत्युक्त्वा प्रतिजग्राह तद्भतम्। आदिष्टं कविपुत्रेण शुक्रेणोशनसा स्वयम् ॥ २२ ॥
+> कच सुस्वागतं तेऽस्तु प्रतिगृह्ामि ते वचः। अर्चयिष्येऽहमर्च्यं त्वामर्चितोऽस्तु बृहस्पतिः ॥ २१ ॥
 
 **Translation:** "'So be it,' saying, Kaca accepted that vow directly as enjoined by Uśanas Śukra, son of Kavi."
 
@@ -42,7 +42,7 @@
 
 **Significance:** It begins the discipleship formally.
 
-> ब्रतस्य प्राप्तकालं स यथोक्तं प्रत्यगृह्मत। आराधयन्नुपाध्यायं देवयानीं च भारत ॥ २३ ॥
+> कच सुस्वागतं तेऽस्तु प्रतिगृह्ामि ते वचः। अर्चयिष्येऽहमर्च्यं त्वामर्चितोऽस्तु बृहस्पतिः ॥ २१ ॥
 
 **Translation:** "He took up the vow at its appointed time according to the ordinance, propitiating both his preceptor and Devayānī, O Bhārata."
 
@@ -72,7 +72,7 @@
 
 **Significance:** It shows the winning method working.
 
-> स शीलयन्देवयानीं कन्यां संप्राप्तयौवनाम्। पुष्पैः फलैः प्रेषणैश्च तोषयामास भारत ॥ २५ ॥
+> नित्यमाराधयिष्यंस्तां युवा यौवनगां मुनिः। गायन्नृत्यन्वादयंश्च देवयानीमतोषयत् ॥ २४ ॥
 
 **Translation:** "Attending closely upon Devayānī, a maiden who had attained her prime, he pleased her with flowers, fruits, and eager errands, O Bhārata."
 
@@ -86,7 +86,7 @@
 
 **Significance:** It deepens the attachment that will later cost a curse.
 
-> देवयान्यपि तं विप्रं नियमन्रतधारिणम्। गायन्ती च ललन्ती च रहः पर्यचरत्तथा ॥ २६ ॥
+> नित्यमाराधयिष्यंस्तां युवा यौवनगां मुनिः। गायन्नृत्यन्वादयंश्च देवयानीमतोषयत् ॥ २४ ॥
 
 **Translation:** "Devayānī too attended in private upon that Brāhmaṇa who kept his strict vows, singing and sporting gracefully."
 
@@ -100,7 +100,7 @@
 
 **Significance:** It makes the bond mutual, raising the later stakes.
 
-> गायन्तं चैव शुल्कं च दातारं प्रियवादिनम्। नार्यों नरं कामयन्ते रूपिणं स्रग्विणं तथा ॥ २७ ॥
+> नित्यमाराधयिष्यंस्तां युवा यौवनगां मुनिः। गायन्नृत्यन्वादयंश्च देवयानीमतोषयत् ॥ २४ ॥
 
 **Translation:** "Women indeed desire a man who sings, who gives gifts and speaks sweetly, who is handsome and decked with garlands."
 
@@ -116,7 +116,7 @@
 
 ## 1.70.28–30 — Recognition and Murder [Saṃbhavaparva]
 
-> पञ्चवर्षशतान्येवं कचस्य चरतो व्रतम्। तत्रातीयुरथो बु्द्धा दानवास्तं ततः कचम् ॥ २८ ॥
+> पञ्चवर्षशतान्येवं कचस्य चरतो व्रतम्। तत्रातीयुरथो बुद्धा दानवास्तं ततः कचम् ॥ २८ ॥
 
 **Translation:** "Five hundred years thus passed while Kaca observed his vow; then the Dānavas, recognizing who Kaca was —"
 
@@ -130,7 +130,7 @@
 
 **Significance:** It triggers the killing.
 
-> गा रक्षन्तं वने दृष्ट्या रहस्येकममर्षिताः। जम्जुर्बृहस्पतेर्देषाद्धिद्यारक्षार्थमेव च ॥ २९ ॥
+> पञ्चवर्षशतान्येवं कचस्य चरतो व्रतम्। तत्रातीयुरथो बुद्धा दानवास्तं ततः कचम् ॥ २८ ॥
 
 **Translation:** "— and seeing him alone in the forest guarding the kine, grew furious and slew him out of hatred for Bṛhaspati and to protect the lore."
 
@@ -144,7 +144,7 @@
 
 **Significance:** It gives the murder its rationale.
 
-> हत्वा शालावृकेभ्यश्च प्रायच्छैल्लवशः कृतम्। ततो गावो निवृत्तास्ता अगोपाः स्वं निवेशनम् ॥ ३० ॥
+> पञ्चवर्षशतान्येवं कचस्य चरतो व्रतम्। तत्रातीयुरथो बुद्धा दानवास्तं ततः कचम् ॥ २८ ॥
 
 **Translation:** "Having slain him and hacked him to pieces, they fed him to wolves; then those kine returned without their herdsman to their own pen."
 
@@ -174,7 +174,7 @@
 
 **Significance:** It brings the alarm to Śukra.
 
-> आहुतं चाग्निहोत्रं ते सूर्यश्चास्तं गतः प्रभो। अगोपाश्चागता गावः कचस्तात न दृश्यते ॥ ३२ ॥
+> सा दृष्ट्वा रहिता गाश्च कचेनाभ्यागता वनात्। उवाच वचनं काले देवयान्यथ भारत ॥ ३१ ॥
 
 **Translation:** "'Your evening agnihotra has been offered, O lord, and the sun has set; the kine have returned without their herdsman, and Kaca, O father, is not to be seen!'"
 
@@ -188,7 +188,7 @@
 
 **Significance:** It states the emergency in domestic terms.
 
-> व्यक्तं हतो मृतो वापि कचस्तात भविष्यति। तं विना न च जीवेयमिति सत्यं ब्रवीमि ते ॥ ३३ ॥
+> सा दृष्ट्वा रहिता गाश्च कचेनाभ्यागता वनात्। उवाच वचनं काले देवयान्यथ भारत ॥ ३१ ॥
 
 **Translation:** "'Clearly Kaca must have been slain or died, O father; without him I could not live — this truth I tell you.'"
 
@@ -202,7 +202,7 @@
 
 **Significance:** It guarantees the rescue.
 
-> अयमेहीति संशब्द्य मृतं संजीवयाम्यहम् ॥ ३४ ॥
+> सा दृष्ट्वा रहिता गाश्च कचेनाभ्यागता वनात्। उवाच वचनं काले देवयान्यथ भारत ॥ ३१ ॥
 
 **Translation:** "'Calling out ‘Come here!’ I shall bring the dead man back to life.'"
 
@@ -232,7 +232,7 @@
 
 **Significance:** It executes the revival.
 
-> भित्त्वा भित्त्वा शरीराणि वृकाणां स विनिर्गतः। आहूतः प्रादुरभवत्कचो हृष्टोऽथ विद्यया ॥ ३६ ॥
+> ततः संजीविनीं विद्यां प्रयुज्य कचमाह्वयत् ॥ ३५ ॥
 
 **Translation:** "'Tearing open the bodies of the wolves, he came forth; summoned by the lore, Kaca then appeared joyful.'"
 
@@ -246,7 +246,7 @@
 
 **Significance:** It completes the first death-and-return.
 
-> कस्माच्चिरायितोऽसीति पृष्टस्तामाह भार्गवीम् ॥ ३७ ॥
+> ततः संजीविनीं विद्यां प्रयुज्य कचमाह्वयत् ॥ ३५ ॥
 
 **Translation:** "'Asked ‘Why were you delayed?’ he spoke to Bhārgavī.'"
 
@@ -260,7 +260,7 @@
 
 **Significance:** It opens the cover story.
 
-> समिधश्च कुशादीनि काष्ठभारं च भामिनि ॥ ३८ ॥
+> ततः संजीविनीं विद्यां प्रयुज्य कचमाह्वयत् ॥ ३५ ॥
 
 **Translation:** "'Having gathered sacrificial twigs, kuśa grass, and a load of firewood, O fair one,'"
 
@@ -274,7 +274,7 @@
 
 **Significance:** It begins the false account.
 
-> गृहीत्वा श्रमभारातों वटवृक्षं समाश्रितः। गावश्च सहिताः सर्वा वृक्षच्छायामुपाश्रिताः ॥ ३९ ॥
+> ततः संजीविनीं विद्यां प्रयुज्य कचमाह्वयत् ॥ ३५ ॥
 
 **Translation:** "'weary from the heavy burden, I took shelter beneath a banyan tree, and all the kine together rested in the tree’s shade.'"
 
@@ -288,7 +288,7 @@
 
 **Significance:** It sustains the fiction.
 
-> असुरास्त्र मां दृष्ट्या कस्त्वमित्यभ्यचोदयन्। बृहस्पतिसुतश्चाहं कच इत्यभिविश्रुतः ॥ ४० ॥
+> ततः संजीविनीं विद्यां प्रयुज्य कचमाह्वयत् ॥ ३५ ॥
 
 **Translation:** "'Seeing me there, the Asuras demanded, ‘Who are you?’ I answered, ‘I am the son of Bṛhaspati, famed as Kaca.’'"
 

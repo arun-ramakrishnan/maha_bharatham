@@ -28,7 +28,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It lands the marriage in the capital.
 
-> देवयान्याश्चानुमते सुतां तां वृषपर्वणः। अशोकवनिकाभ्याशे गृहं कृत्वा न्यवेशयत् ॥ २ ॥
+> ययातिः स्वपुरं प्राप्य महेन्द्रपुरसंनिभम्। प्रविश्यान्तःपुरं तत्र देवयानीं न्यवेशयत् ॥ १ ॥
 
 **Translation:** "And with Devayānī's consent, he built a dwelling beside the Aśoka grove and lodged Vṛṣaparvan's daughter there,"
 
@@ -42,7 +42,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It houses Śarmiṣṭhā beside the grove.
 
-> वृतां दासीसहस्रेण शर्मिष्ठां वार्षपर्वणीम्। वासोभिरन्नपानैश्च संविभज्य सुसत्कृताम् ॥ ३ ॥
+> ययातिः स्वपुरं प्राप्य महेन्द्रपुरसंनिभम्। प्रविश्यान्तःपुरं तत्र देवयानीं न्यवेशयत् ॥ १ ॥
 
 **Translation:** "surrounded by her thousand maidservants, honoring Śarmiṣṭhā, daughter of Vṛṣaparvan, well with garments, food, and drink."
 
@@ -56,7 +56,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It completes the settlement's terms in goods.
 
-> देवयान्या तु सहितः स नृपो नहुषात्मजः। प्रीत्या परमया युक्तो मुमुदे शाश्वतीः समाः ॥ ४ ॥
+> ययातिः स्वपुरं प्राप्य महेन्द्रपुरसंनिभम्। प्रविश्यान्तःपुरं तत्र देवयानीं न्यवेशयत् ॥ १ ॥
 
 **Translation:** "Accompanied by Devayānī, that king, son of Nahuṣa, filled with supreme affection, rejoiced for endless years."
 
@@ -86,7 +86,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It sets the grove as everyone's meeting-ground.
 
-> तत्रैव तां तु निर्दिश्य राज्ञा सह ययौ गृहम्। एवमेव सह प्रीत्या बहु कालं मुमोद च ॥ ६ ॥
+> अशोकवनिकामध्ये देवयानी समागता। शर्मिष्ठया सा क्रीडित्वा रमणीये मनोरमे ॥ ५ ॥
 
 **Translation:** "and leaving her there, returned to the palace with the king. Thus in mutual affection he rejoiced for a long time,"
 
@@ -100,7 +100,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It restates the settlement's geography.
 
-> विजहार बहूनब्दान्देववन्मुदितः सुखी ॥ ७ ॥
+> अशोकवनिकामध्ये देवयानी समागता। शर्मिष्ठया सा क्रीडित्वा रमणीये मनोरमे ॥ ५ ॥
 
 **Translation:** "and sported for many years, happy and delighted like a god."
 
@@ -114,7 +114,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It closes the idyll's first phase.
 
-> ऋतुकाले तु संप्राप्ते देवयानी वराङ्गना। लेभे गर्भ प्रथमतः कुमारं च व्यजायत ॥ ८ ॥
+> अशोकवनिकामध्ये देवयानी समागता। शर्मिष्ठया सा क्रीडित्वा रमणीये मनोरमे ॥ ५ ॥
 
 **Translation:** "When her fertile season arrived, lovely Devayānī conceived her first child and gave birth to a son."
 
@@ -128,7 +128,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It gives Devayānī her son — and the plot its clock.
 
-> गते वर्षसहस्रे तु शर्मिष्ठा वार्षपर्वणी। ददर्श यौवनं प्राप्ता ऋतुं सा चान्वचिन्तयत् ॥ ९ ॥
+> अशोकवनिकामध्ये देवयानी समागता। शर्मिष्ठया सा क्रीडित्वा रमणीये मनोरमे ॥ ५ ॥
 
 **Translation:** "When a thousand years had passed, Śarmiṣṭhā, daughter of Vṛṣaparvan, attained youth, beheld her fertile season, and reflected:"
 
@@ -158,7 +158,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It stages the prayer-scene.
 
-> आदशे मुखमुद्धीक्ष्य भर्तुर्दर्शनलालसा। शोकमोहसमाविष्टा वचनं चेदमब्रवीत् ॥ ११ ॥
+> शुद्धा स्राता तु शर्मिष्ठा सर्वालङ्कारशोभिता। अशोकशाखामालम्ब्य सुपुष्पस्तबकैर्वृताम् ॥ १० ॥
 
 **Translation:** "Looking at her face in a mirror, yearning for the sight of a husband, overwhelmed by grief and bewilderment, she spoke these words:"
 
@@ -172,7 +172,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It voices the desire the quarantine forbade.
 
-> अशोक शोकापनुद शोकोपहतचेतसाम्। त्वन्नामानं कुरुष्वाद्य प्रियसंदर्शनेन माम्। एवमुक्तवती सा तु शर्मिष्ठा पुनरब्रवीत् ॥ १२ ॥
+> शुद्धा स्राता तु शर्मिष्ठा सर्वालङ्कारशोभिता। अशोकशाखामालम्ब्य सुपुष्पस्तबकैर्वृताम् ॥ १० ॥
 
 **Translation:** "“O Aśoka, dispeller of grief for those whose hearts are smitten by sorrow, make me true to your name today by granting the sight of my beloved!” Having spoken thus, Śarmiṣṭhā spoke again:"
 
@@ -186,7 +186,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It names the grove as fate's address.
 
-> ऋतुकालश्च संप्राप्तो न च मेऽस्ति वृतः पतिः। किं प्राप्तं किं नु कर्तव्यं किं वा कृत्वा सुखं भवेत् ॥ १३ ॥
+> शुद्धा स्राता तु शर्मिष्ठा सर्वालङ्कारशोभिता। अशोकशाखामालम्ब्य सुपुष्पस्तबकैर्वृताम् ॥ १० ॥
 
 **Translation:** "“My fertile season has arrived, yet I have no chosen husband. What has befallen me? What ought I to do? By doing what can I find happiness?"
 
@@ -200,7 +200,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It poses the file's central problem.
 
-> देवयानी प्रजाताऽसौ वृथाऽहं प्राप्तयौवना। यथा तया वृतो भर्ता तथैवाहं वृणोमि तम् ॥ १४ ॥
+> शुद्धा स्राता तु शर्मिष्ठा सर्वालङ्कारशोभिता। अशोकशाखामालम्ब्य सुपुष्पस्तबकैर्वृताम् ॥ १० ॥
 
 **Translation:** "Devayānī there has borne offspring, while I have attained youth in vain! Just as she chose him as her husband, even so do I choose him."
 
@@ -214,7 +214,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It claims the rival's own precedent as warrant.
 
-> राज्ञा पुत्रफलं देयमिति मे निश्चिता मतिः। अपीदानीं स धर्मात्मा ईयान्मे दर्शनं रहः ॥ १५ ॥
+> शुद्धा स्राता तु शर्मिष्ठा सर्वालङ्कारशोभिता। अशोकशाखामालम्ब्य सुपुष्पस्तबकैर्वृताम् ॥ १० ॥
 
 **Translation:** "The king must grant me the fruit of a son—such is my settled resolve. Would that the righteous king might come to my sight in private now!”"
 
@@ -228,7 +228,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It drafts the plea she will shortly make.
 
-> केशैर्बन्द्धा तु राजानं याचेऽहं सद्दशं पतिम्। स्पृहेदिदं देवयानी पुत्रमीक्ष्य पुनःपुनः। क्रीडन्नन्तःपुरे तस्याः क्वचित्क्षणमवाप्य च ॥ १६ ॥
+> शुद्धा स्राता तु शर्मिष्ठा सर्वालङ्कारशोभिता। अशोकशाखामालम्ब्य सुपुष्पस्तबकैर्वृताम् ॥ १० ॥
 
 **Translation:** "“Holding the king fast, I shall beg a fitting husband of him! Devayānī would envy this, beholding a son again and again, sporting in her inner chamber whenever he finds a moment.”"
 
@@ -258,7 +258,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It brings the king to the grove.
 
-> तमेकं रहिते दष्टा शर्मिष्ठा चारुहासिनी। प्रत्युद्रम्याञ्जलिं कृत्वा राजानं वाक्यमब्रवीत् ॥ १८ ॥
+> अथ निष्क्रम्य राजाऽसौ तस्मिन्काले यद्दच्छया। अशोकवनिकाभ्याशे शर्मिष्ठां प्राप तिष्ठतीम् ॥ १७ ॥
 
 **Translation:** "Seeing him alone in that solitary place, sweet-smiling Śarmiṣṭhā stepped forward to meet him, joined her palms in salutation, and spoke to the king:"
 
@@ -272,7 +272,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It opens the direct address.
 
-> सोमस्येन्द्रस्य विष्णोर्वा यमस्य वरुणस्य वा। तव वा नाहुष गृहे कः सख्रियं द्रष्ट्रमर्हति ॥ १९ ॥
+> अथ निष्क्रम्य राजाऽसौ तस्मिन्काले यद्दच्छया। अशोकवनिकाभ्याशे शर्मिष्ठां प्राप तिष्ठतीम् ॥ १७ ॥
 
 **Translation:** "Śarmiṣṭhā said: In the house of Soma, Indra, Viṣṇu, Yama, Varuṇa, or in your house, O Nāhuṣa, who dare even look upon a woman?"
 
@@ -286,7 +286,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **Significance:** It frames her visibility as a guarded honour.
 
-> रूपाभिजनशीलैहि त्वं राजन्वेत्थ मां सदा। सा त्वां याचे प्रसाद्याहमृतुं देहि नराधिप ॥ २० ॥
+> अथ निष्क्रम्य राजाऽसौ तस्मिन्काले यद्दच्छया। अशोकवनिकाभ्याशे शर्मिष्ठां प्राप तिष्ठतीम् ॥ १७ ॥
 
 **Translation:** "You have always known me, O king, for my beauty, noble birth, and character. Conciliating you, I beseech you—grant me my fertile season, O lord of men!"
 

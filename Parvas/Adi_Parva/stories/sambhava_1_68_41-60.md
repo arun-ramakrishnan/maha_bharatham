@@ -28,7 +28,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It opens the brotherhood stretch of the roll.
 
-> द्वितीयो विक्षराद्यस्तु नराधिप महासुरः। पाण्ड्यराष्ट्राधिप इति विख्यातः सोऽभवन्नूपः ॥ ४२ ॥
+> दनायुषस्तु पुत्राणां चतुर्णा प्रवरोऽसुरः। विक्षरो नाम तेजस्वी वसुमित्रो नृपः स्मृतः ॥ ४१ ॥
 
 **Translation:** "The great Asura who was second after Vikṣara, O lord of men, became the king renowned as the sovereign of the Pāṇḍya realm."
 
@@ -42,7 +42,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It plants the Pāṇḍyas in the Asura roll.
 
-> बली वीर इति ख्यातो यस्त्वासीदसुरोत्तमः। पौण्ड्रमात्स्यक इत्येवं बभूव स नराधिपः ॥ ४३ ॥
+> दनायुषस्तु पुत्राणां चतुर्णा प्रवरोऽसुरः। विक्षरो नाम तेजस्वी वसुमित्रो नृपः स्मृतः ॥ ४१ ॥
 
 **Translation:** "He who was the foremost Asura renowned as the mighty Vīra became the lord of men known as Pauṇḍramātsyaka."
 
@@ -56,7 +56,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It extends the roll's map along the eastern rivers.
 
-> वृत्र इत्यभिविख्यातो यस्तु राजन्महासुरः। मणिमान्नाम राजर्षिः स बभूव नराधिपः ॥ ४४ ॥
+> दनायुषस्तु पुत्राणां चतुर्णा प्रवरोऽसुरः। विक्षरो नाम तेजस्वी वसुमित्रो नृपः स्मृतः ॥ ४१ ॥
 
 **Translation:** "He who was the great Asura celebrated as Vṛtra, O king, became the royal sage and lord of men named Maṇimat."
 
@@ -70,7 +70,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It baptizes Maṇimat — later of the Tripura tale — with Vṛtra's soul.
 
-> क्रोधहन्तेति यस्तस्य बभूवावरजोऽसुरः। दण्ड इत्यभिविख्यातः स आसीन्नृपतिः क्षितौ ॥ ४५ ॥
+> दनायुषस्तु पुत्राणां चतुर्णा प्रवरोऽसुरः। विक्षरो नाम तेजस्वी वसुमित्रो नृपः स्मृतः ॥ ४१ ॥
 
 **Translation:** "And the Asura named Krodhahantṛ, who was his younger brother, became the ruler on earth celebrated as Daṇḍa."
 
@@ -84,7 +84,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It sets up the Daṇḍa tale of the Bhārgava curse-landscape.
 
-> क्रोधवर्धन इत्येवं यस्त्वन्यः परिकीर्तितः। दण्डधार इति ख्यातः सोऽभवन्मनुजर्षभः ॥ ४६ ॥
+> दनायुषस्तु पुत्राणां चतुर्णा प्रवरोऽसुरः। विक्षरो नाम तेजस्वी वसुमित्रो नृपः स्मृतः ॥ ४१ ॥
 
 **Translation:** "He who is celebrated as another among them, Krodhavardhana, became the bull among men renowned as Daṇḍadhāra."
 
@@ -114,7 +114,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It frames the octet that follows.
 
-> मगधेषु जयत्सेनस्तेषामासीत्स पार्थिवः। अष्टानां प्रवरस्तेषां कालेयानां महासुरः ॥ ४८ ॥
+> कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः। जज्जिरे राजशार्दूल शार्दूलसमविक्रमाः ॥ ४७ ॥
 
 **Translation:** "Among them, the foremost great Asura of those eight Kāleyas became that ruler in Magadha, Jayatsena."
 
@@ -128,7 +128,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It makes Magadha the roll's demon-capital.
 
-> द्धितीयस्तु ततस्तेषां श्रीमान्हरिहयोपमः। अपराजित इत्येवं स बभूव नराधिपः ॥ ४९ ॥
+> कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः। जज्जिरे राजशार्दूल शार्दूलसमविक्रमाः ॥ ४७ ॥
 
 **Translation:** "The second among them, illustrious and equal to Indra of the bay steeds, became the lord of men known as Aparājita."
 
@@ -142,7 +142,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It keeps the octet's superlatives escalating in order.
 
-> तृतीयस्तु महातेजा महामायो महासुरः। निषादाधिपतिर्ज्ञे भुवि भीमपराक्रमः ॥ ५० ॥
+> कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः। जज्जिरे राजशार्दूल शार्दूलसमविक्रमाः ॥ ४७ ॥
 
 **Translation:** "The third, a great Asura of great radiance and great illusion, was born on earth as the lord of the Niṣādas, of terrible prowess."
 
@@ -156,7 +156,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It maps the octet onto the epic's margins (Niṣādas).
 
-> तेषामन्यतमो यस्तु चतुर्थः परिकीर्तितः। श्रेणिमानिति विख्यातः क्षितौ राजर्षिसत्तमः ॥ ५१ ॥
+> कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः। जज्जिरे राजशार्दूल शार्दूलसमविक्रमाः ॥ ४७ ॥
 
 **Translation:** "He among them who is celebrated as the fourth became the best of royal sages on earth, renowned as Śreṇimat."
 
@@ -170,7 +170,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It contributes the roll's merchant-state to the map.
 
-> पञ्चमस्त्वभवत्तेषां प्रवरो यो महासुरः। महौजा इति विख्यातो बभूवेह परन्तपः ॥ ५२ ॥
+> कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः। जज्जिरे राजशार्दूल शार्दूलसमविक्रमाः ॥ ४७ ॥
 
 **Translation:** "He who was the foremost great Asura, the fifth among them, became on earth the scorcher of foes renowned as Mahaujas."
 
@@ -184,7 +184,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It keeps the octet's countdown moving.
 
-> षष्ठस्तु मतिमान्यो वै तेषामासीन्महासुरः। अभीरुरिति विख्यातः क्षितौ राजर्षिसत्तमः ॥ ५३ ॥
+> कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः। जज्जिरे राजशार्दूल शार्दूलसमविक्रमाः ॥ ४७ ॥
 
 **Translation:** "He who was the wise sixth great Asura among them became the best of royal sages on earth, renowned as Abhīru."
 
@@ -198,7 +198,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It carries another rājarṣi into the roll.
 
-> समुद्रसेनस्तु नृपस्तेषामेवाभवद्गणात्। विश्रुतः सागरान्तायां क्षितौ धर्मार्थतत्त्ववित् ॥ ५४ ॥
+> कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः। जज्जिरे राजशार्दूल शार्दूलसमविक्रमाः ॥ ४७ ॥
 
 **Translation:** "From that very host arose King Samudrasena, celebrated across the ocean-bounded earth, knower of the truth of Dharma and Artha."
 
@@ -212,7 +212,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It gives the roll its theorist of the four aims (here, two).
 
-> बृहन्नामाष्टमस्तेषां कालेयानां नराधिप। बभूव राजा धर्मात्मा सर्वभूतहिते रतः ॥ ५५ ॥
+> कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः। जज्जिरे राजशार्दूल शार्दूलसमविक्रमाः ॥ ४७ ॥
 
 **Translation:** "And the eighth of those Kāleyas, O lord of men, became the righteous king named Bṛhat, devoted to the welfare of all beings."
 
@@ -228,7 +228,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 ## 1.68.56–60 — Kukṣi, Krathana, Darada; the Krodhavaśa Host Announced [Saṃbhavaparva]
 
-> । कुक्षिस्तु राजन्विख्यातो दानवानां महाबलः। | पार्वतीय इति ख्यातः काञ्चनाचलसन्निभः ॥ ५६ ॥
+> कुक्षिस्तु राजन्विख्यातो दानवानां महाबलः। पार्वतीय इति ख्यातः काञ्चनाचलसन्निभः ॥ ५६ ॥
 
 **Translation:** "The mighty Kukṣi, celebrated among the Dānavas, O king, became renowned as Pārvatīya, resembling a golden mountain."
 
@@ -242,7 +242,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It warns the reader that descent-names repeat like heirloom titles.
 
-> | क्रथनश्च महावीर्यः श्रीमान्राजा महासुरः। । सूर्याक्ष इति विख्यातः क्षितौ जज्ञे महीपतिः ॥ ५७ ॥
+> कुक्षिस्तु राजन्विख्यातो दानवानां महाबलः। पार्वतीय इति ख्यातः काञ्चनाचलसन्निभः ॥ ५६ ॥
 
 **Translation:** "And the greatly valiant, illustrious great Asura King Krathana was born on earth as the monarch renowned as Sūryākṣa."
 
@@ -256,7 +256,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It prepares the solar pair ending the range.
 
-> असुराणां तु यः सकूर्यः श्रीमांश्चैव महासुरः। दरदो नाम बाह्लीको वरः सर्वमहीक्षिताम् ॥ ५८ ॥
+> कुक्षिस्तु राजन्विख्यातो दानवानां महाबलः। पार्वतीय इति ख्यातः काञ्चनाचलसन्निभः ॥ ५६ ॥
 
 **Translation:** "And he who was the illustrious great Asura Sūrya among the Asuras became the Bāhlīka named Darada, foremost of all earthly kings."
 
@@ -270,7 +270,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It closes the singles with the solar descent.
 
-> गणः क्रोधवशो नाम यस्ते राजन्प्रकीर्तितः। ततः संजजिरे वीराः क्षिताविह नराधिपाः ॥ ५९ ॥
+> कुक्षिस्तु राजन्विख्यातो दानवानां महाबलः। पार्वतीय इति ख्यातः काञ्चनाचलसन्निभः ॥ ५६ ॥
 
 **Translation:** "From that host named Krodhavaśa which was declared to you, O king, heroic lords of men were born here on earth:"
 
@@ -284,7 +284,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **Significance:** It opens the next descent-block: the Krodhavaśa sons.
 
-> मद्रकः कर्णवेष्टश्च सिद्द्ार्थः कीटकस्तथा। सुवीरश्च सुबाहुश्च महावीरोऽथ बाह्लिकः ॥ ६० ॥
+> कुक्षिस्तु राजन्विख्यातो दानवानां महाबलः। पार्वतीय इति ख्यातः काञ्चनाचलसन्निभः ॥ ५६ ॥
 
 **Translation:** "Madraka, Karṇaveṣṭa, Siddhārtha, and Kīṭaka; Suvīra, Subāhu, and the greatly heroic Bāhlika;"
 

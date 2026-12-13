@@ -22,7 +22,7 @@ Janamejaya: what age in Elephant-named City Pāṇḍavas arrived? God-born they
 
 **Word-by-word:** कस्मिन्वयसि संप्राप्ताः (at what age did they arrive) · पाण्डवा गजसाह्यम् (the Pāṇḍavas in the Elephant-named City) · समपद्यन्त देवेभ्यः (born as they were from the gods) · तेषामायुश्च किं परम् (what too was the full span of their lives?)
 
-> पाण्डवानामिहायुष्यं शृणु कौरवनन्दन। जगाम हास्तिनपुरं षोडशाब्दो युधिष्ठिरः ॥ २ ॥
+> कस्मिन्वयसि संप्राप्ताः पाण्डवा गजसाह्यम्। समपद्यन्त देवेभ्यस्तेषामायुश्च किं परम् ॥ १ ॥
 
 **Translation:** Vaiśampāyana said: Hear, O delight of the Kurus, the full lifespan of the Pāṇḍavas as told here: Yudhiṣṭhira was sixteen years old when he went to Hāstinapura.
 
@@ -30,7 +30,7 @@ Janamejaya: what age in Elephant-named City Pāṇḍavas arrived? God-born they
 
 **Word-by-word:** पाण्डवानामिहायुष्यम् (the full lifespan of the Pāṇḍavas as told here) · शृणु कौरवनन्दन (hear, O delight of the Kurus) · जगाम हास्तिनपुरम् (Yudhiṣṭhira was ... when he went to Hāstinapura) · षोडशाब्दो युधिष्ठिरः (sixteen years old, Yudhiṣṭhira)
 
-> भीमसेनः पञ्चदशो बीभत्सुरवै चतुर्दशः। त्रयोदशाब्दौ च यमौ जग्मतुर्नागसाह्वयम् ॥ ३ ॥
+> कस्मिन्वयसि संप्राप्ताः पाण्डवा गजसाह्यम्। समपद्यन्त देवेभ्यस्तेषामायुश्च किं परम् ॥ १ ॥
 
 **Translation:** Bhīmasena was fifteen, Bībhatsu (Arjuna) was fourteen, and the twin brothers were thirteen years old when they journeyed to the Elephant-named City.
 
@@ -56,7 +56,7 @@ There thirteen years Dhṛtarāṣṭra-sons with dwelt; lac-house escaping afte
 
 **Word-by-word:** तत्र त्रयोदशाब्दानि (there they dwelt for thirteen years) · धार्तराष्ट्रः सहोषिताः (together with the sons of Dhṛtarāṣṭra) · षण्मासांश्चातुषगृहान्मुक्ताः (for six months after escaping the house of lac) · जातो घटोत्कचः (during which time Ghaṭotkaca was born)
 
-> षण्मासानेकचक्रायां वर्ष पाञ्चालके गृहे। धार्तराष्ट्रः सहोषित्वा पञ्च वर्षाणि भारत ॥ ५ ॥
+> तत्र त्रयोदशाब्दानि धार्तराष्ट्रः सहोषिताः। षण्मासाञ्चातुषगृहान्मुक्ता जातो घटोत्कचः ॥ ४ ॥
 
 **Translation:** six months in Ekacakrā, and one full year in the house of the Pāñcāla king; and then, O Bhārata, they dwelt five years more alongside the sons of Dhṛtarāṣṭra.
 
@@ -64,7 +64,7 @@ There thirteen years Dhṛtarāṣṭra-sons with dwelt; lac-house escaping afte
 
 **Word-by-word:** षण्मासानेकचक्रायाम् (six months in Ekacakrā) · वर्षं पाञ्चालके गृहे (and one full year in the house of the Pāñcāla king) · धार्तराष्ट्रः सहोषित्वा (and then, O Bhārata, they dwelt) · पञ्च वर्षाणि भारत (five years more alongside the sons of Dhṛtarāṣṭra)
 
-> इन्द्रप्रस्थे वसन्तस्ते त्रीणि वर्षाणि विंशतिम्। द्वादशाब्दानथैकं च बभूवर्यूतनिर्जिताः ॥ ६ ॥
+> तत्र त्रयोदशाब्दानि धार्तराष्ट्रः सहोषिताः। षण्मासाञ्चातुषगृहान्मुक्ता जातो घटोत्कचः ॥ ४ ॥
 
 **Translation:** Dwelling in Indraprastha for twenty-three years, they were then defeated at dice and spent twelve years in the forest followed by one year incognito.
 
@@ -90,7 +90,7 @@ Sea-girt earth thirty-six years enjoyed having, king, great-souled those wholly 
 
 **Word-by-word:** भुक्त्वा षट्त्रिंशतं राजन् (having enjoyed ... for thirty-six years, O king) · सागरान्तां वसुन्धराम् (the sea-girt earth) · मासैः षद्धिर्महात्मानः (those great-souled ones, in six months) · सर्वे कृष्णपरायणाः (all wholly devoted to Kṛṣṇa, departed)
 
-> राज्ये परीक्षितं स्थाप्य दिष्टां गतिमवाप्रुवन्। एवं युधिष्ठिरस्यासीदायुरष्टोत्तरं शतम् ॥ ८ ॥
+> भुक्त्वा षट्विंशतं राजन्सागरान्तां वसुन्धराम्। मासैः षद्धिर्महात्मानः सर्वे कृष्णपरायणाः ॥ ७ ॥
 
 **Translation:** establishing Parīkṣit upon the throne and attaining their destined celestial goal. Thus, Yudhiṣṭhira’s full span of life was one hundred and eight years.
 
@@ -98,7 +98,7 @@ Sea-girt earth thirty-six years enjoyed having, king, great-souled those wholly 
 
 **Word-by-word:** राज्ये परीक्षितं स्थाप्य (establishing Parīkṣit upon the throne) · दिष्टां गतिमवाप्रुवन् (and attaining their destined celestial goal) · एवं युधिष्ठिरस्यासीद् (thus, Yudhiṣṭhira's full span of life was) · आयुरष्टोत्तरं शतम् (one hundred and eight years)
 
-> अर्जुनात्केशवो ज्येष्ठसखिभिर्मासैर्महाद्युतिः। कृष्णात्संकर्षणो ज्येष्ठस्तिभिर्मासैर्महाबलः ॥ ९ ॥
+> भुक्त्वा षट्विंशतं राजन्सागरान्तां वसुन्धराम्। मासैः षद्धिर्महात्मानः सर्वे कृष्णपरायणाः ॥ ७ ॥
 
 **Translation:** Keśava (Kṛṣṇa) of great splendor was older than Arjuna by three months, and mighty Saṅkarṣaṇa (Balarāma) was older than Kṛṣṇa by three months.
 
@@ -124,7 +124,7 @@ Meanwhile great-energy Pāṇḍu five sons mountain upon beholding exceedingly 
 
 **Word-by-word:** पाण्डुः पञ्चमहातेजाः (meanwhile, Pāṇḍu of great energy) · तान्पश्यन्पर्वते सुतान् (beholding those five sons upon the mountain) · रेमे स काश्यपयुतः (delighted exceedingly there, accompanied by the sage Kāśyapa) · पत्नीभ्यां सुभृशं तदा (with his two wives then)
 
-> सुपुष्पितवने काले प्रवृ्त मधुमाधवे। पूर्णे चतुर्दशे वर्षे फल्गुनस्य च धीमतः ॥ ११ ॥
+> पाण्डुः पञ्चमहातेजास्तान्पश्यन्पर्वते सुतान्। रेमे स काश्यपयुतः पत्नीभ्यां सुभृशं तदा ॥ १० ॥
 
 **Translation:** In the season of blossoming woods, when spring (Caitra and Vaiśākha) had set in, and wise Phalguna (Arjuna) had completed his fourteenth year,
 
@@ -132,7 +132,7 @@ Meanwhile great-energy Pāṇḍu five sons mountain upon beholding exceedingly 
 
 **Word-by-word:** सुपुष्पितवने काले (in the season of blossoming woods) · प्रवृत्ते मधुमाधवे (when spring had set in; store प्रवृ्त print) · पूर्णे चतुर्दशे वर्षे (had completed his fourteenth year) · फल्गुनस्य च धीमतः (wise Phalguna's)
 
-> यस्मिन्नृक्षे समुत्पन्नः पार्थस्तस्य च धीमतः। तस्मिन्नत्तरफल्गुन्यां प्रवृत्ते स्वस्तिवाचने ॥ १२ ॥
+> पाण्डुः पञ्चमहातेजास्तान्पश्यन्पर्वते सुतान्। रेमे स काश्यपयुतः पत्नीभ्यां सुभृशं तदा ॥ १० ॥
 
 **Translation:** on that very asterism of Uttaraphalgunī under which wise Pārtha was born, while auspicious benedictions were being performed,
 
@@ -158,7 +158,7 @@ Guarding of unmindful momentarily Kuntī, brāhmaṇa-feeding engrossed, family 
 
 **Word-by-word:** रक्षणे विस्मृता कुन्ती (Kuntī became momentarily unmindful of guarding Pāṇḍu) · व्यग्रा ब्राह्मणभोजने (engrossed in feeding the brāhmaṇas) · पुरोहितेन सहितान् (along with the family priest) · ब्राह्मणान्पर्यवेषयत् (as she served the brāhmaṇas)
 
-> दर्शनीयांस्ततः पुत्रान्पाण्डुः पञ्च महावने। तान्पश्यन्पर्वते रम्ये स्वबाहुबलमाश्रितः ॥ १४ ॥
+> रक्षणे विस्मृता कुन्ती व्यग्रा ब्राह्मणभोजने। पुरोहितेन सहितान्त्राह्मणान्पर्यवेषयत् ॥ १३ ॥
 
 **Translation:** Beholding those five handsome sons in the great forest upon that lovely mountain, Pāṇḍu lived relying on the strength of his own arms.
 
@@ -184,7 +184,7 @@ Once flowering woods season in — spring, creatures enchanter all — forest ki
 
 **Word-by-word:** सुपुष्पितवने काले (once, in the season of flowering woods) · कदाचिन्मधुमाधवे (in spring) · भूतसंमोहने (the enchanter of all creatures) · राजा सभार्यो व्यचरद्वनम् (the king wandered through the forest accompanied by his wife)
 
-> पलाशैस्तिलकैश्चूतैश्चम्पकैः पारिभद्कैः। अन्यैश्च बहुभिर्वृक्षैः फलपुष्पसमृद्द्धिभिः ॥ १६ ॥
+> सुपुष्पितवने काले कदाचिन्मधुमाधवे। भूतसंमोहने राजा सभार्यो व्यचरद्वनम् ॥ १५ ॥
 
 **Translation:** Adorned with palāśa, tilaka, mango, campaka, and pāribhadraka trees, and many other trees rich with fruit and blossom,
 
@@ -192,7 +192,7 @@ Once flowering woods season in — spring, creatures enchanter all — forest ki
 
 **Word-by-word:** पलाशैस्तिलकैश्चूतैश्चम्पकैः पारिभद्रकैः (adorned with palāśa, tilaka, mango, campaka, and pāribhadraka trees) · अन्यैश्च बहुभिर्वृक्षैः (and many other trees) · फलपुष्पसमृद्द्धिभिः (rich with fruit and blossom)
 
-> जलस्थानैश्च विविधैः पद्मिनीभिश्च शोभितम्। पाण्डोर्वनं तत्संप्रेक्य प्रजज्ञे हदि मन्मथः ॥ १७ ॥
+> सुपुष्पितवने काले कदाचिन्मधुमाधवे। भूतसंमोहने राजा सभार्यो व्यचरद्वनम् ॥ १५ ॥
 
 **Translation:** and graced with varied pools and lotus ponds—beholding that forest, love (Manmatha) was awakened in Pāṇḍu’s heart.
 
@@ -218,7 +218,7 @@ Gladdened mind there wandering immortal like as, him Mādrī alone followed afte
 
 **Word-by-word:** प्रहृष्टमनसं तत्र (as he wandered there with a gladdened mind) · विचरन्तं यथाऽमरम् (like an immortal) · तं माद्रयनुजगामैका (Mādrī alone followed after him) · वसनं बिभ्रती शुभम् (wearing a lovely garment)
 
-> समीक्षमाणः स तु तां वयःस्थां तनुवाससम्। तस्य कामः प्रववृते गहनेऽग्निरिवोद्गतः ॥ १९ ॥
+> प्रहृष्टमनसं तत्र विचरन्तं यथाऽमरम्। तं माद्रयनुजगामैका वसनं बिभ्रती शुभम् ॥ १८ ॥
 
 **Translation:** Gazing upon her in the bloom of youth, clad in gossamer raiment, his passion blazed up like a fire breaking out in a dense thicket.
 
@@ -226,7 +226,7 @@ Gladdened mind there wandering immortal like as, him Mādrī alone followed afte
 
 **Word-by-word:** समीक्षमाणः स तु ताम् (gazing upon her) · वयःस्थां तनुवाससम् (in the bloom of youth, clad in gossamer raiment) · तस्य कामः प्रववृते (his passion blazed up) · गहनेऽग्निरिवोद्गतः (like a fire breaking out in a dense thicket)
 
-> रहस्येकां तु तां दृष्टा राजा राजीवलोचनाम्। न शशाक नियन्तुं तं कामं कामवशीकृतः ॥ २० ॥
+> प्रहृष्टमनसं तत्र विचरन्तं यथाऽमरम्। तं माद्रयनुजगामैका वसनं बिभ्रती शुभम् ॥ १८ ॥
 
 **Translation:** Seeing that lotus-eyed lady alone in a secluded spot, the king, mastered by desire, could no longer restrain that passion.
 

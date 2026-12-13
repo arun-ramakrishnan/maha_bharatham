@@ -22,7 +22,7 @@ Thus addressed, dharma-knowing king spoke again excellent righteousness-imbued w
 
 **Word-by-word:** एवमुक्तस्तया राजा (thus addressed by her, the king) · तां देवीं पुनरब्रवीत् (spoke again to that queen) · धर्मवित् (knower of dharma; store धर्मवित्) · धर्मसंयुक्तमिदं वचनमुत्तमम् (these excellent words imbued with righteousness)
 
-> एवमेतत्पुरा कुन्ति व्युषिताश्वश्चकार ह। यथा त्वयोक्तं कल्याणि स ह्यासीदमरोपमः ॥ २ ॥
+> एवमुक्तस्तया राजा तां देवीं पुनरब्रवीत्। धर्मवि्द्धर्मसंयुक्तमिदं वचनमुत्तमम् ॥ १ ॥
 
 **Translation:** Pāṇḍu said: Indeed, O Kuntī, Vyuṣitāśva acted just so in ancient times, O auspicious one, as you have related—for he was the equal of the immortals.
 
@@ -30,7 +30,7 @@ Thus addressed, dharma-knowing king spoke again excellent righteousness-imbued w
 
 **Word-by-word:** एवमेतत्पुरा कुन्ति (indeed so, in ancient times, O Kuntī) · व्युषिताश्वश्चकार ह (Vyuṣitāśva acted just so) · यथा त्वयोक्तं कल्याणि (as you have related, O auspicious one) · स ह्यासीदमरोपमः (for he was the equal of the immortals)
 
-> अथ त्विदं प्रवक्ष्यामि धर्मत्त्ं निबोध मे। पुराणमृषिभिर्दृष्टं धर्मविद्धिरमहात्मभिः ॥ ३ ॥
+> एवमुक्तस्तया राजा तां देवीं पुनरब्रवीत्। धर्मवि्द्धर्मसंयुक्तमिदं वचनमुत्तमम् ॥ १ ॥
 
 **Translation:** Now, however, I shall declare to you the true essence of dharma; listen to me—that ancient law perceived by the great-souled sages who know righteousness.
 
@@ -56,7 +56,7 @@ Formerly women unenclosed, will-wandering, pleasure-seeking, independent (4); st
 
 **Word-by-word:** अनावृताः किल पुरा (in former times women were unenclosed) · स्त्रिया आसन्वरानने (O fair-faced one) · कामचारविहारिण्यः (wandering at will for their own pleasure) · स्वतन्त्राश्चारुहासिनि (and wholly independent, O sweetly smiling lady)
 
-> तासां व्युद्रमाणानां कौमारात्सुभगे पतीन्। नाध्मोंऽभूद्धरारोहे स हि धर्मः पुराऽभवत् ॥ ५ ॥
+> अनावृताः किल पुरा श्रिय आसन्वरानने। कामचारविहारिण्यः स्वतन्त्राश्चारुहासिनि ॥ ४ ॥
 
 **Translation:** When they strayed from their husbands even from maidenhood, O fortunate one, no unrighteousness attached to them, O lovely-hipped queen; for such was the dharma of old.
 
@@ -64,7 +64,7 @@ Formerly women unenclosed, will-wandering, pleasure-seeking, independent (4); st
 
 **Word-by-word:** तासां व्युद्रमाणानां (when they strayed) · कौमारात्सुभगे पतीन् (from their husbands even from maidenhood, O fortunate one) · नाधर्मोऽभूद्धरारोहे (no unrighteousness attached, O lovely-hipped queen) · स हि धर्मः पुराऽभवत् (for such was the dharma of old)
 
-> तं चैव धर्म पौराणं तिर्यग्योनिगताः प्रजाः। अद्याप्यनुविधीयन्ते कामक्रोधविवर्जिताः ॥ ६ ॥
+> अनावृताः किल पुरा श्रिय आसन्वरानने। कामचारविहारिण्यः स्वतन्त्राश्चारुहासिनि ॥ ४ ॥
 
 **Translation:** Even today creatures born in animal wombs follow that very ancient law, free from both passion and anger.
 
@@ -90,7 +90,7 @@ Tradition-seen law honored by great sages, respected even today among Northern K
 
 **Word-by-word:** प्रमाणदृष्टो धरमोऽयं (this law, seen in authoritative tradition) · पूज्यते च महर्षिभिः (is honored by great sages) · उत्तरेषु च रम्भोरु (even today, O fair-thighed one) · कुरुष्वद्यापि पूज्यते (it is respected among the Northern Kurus) · स्त्रीणामनुग्रहकरः (bestowing favor upon women) · स हि धर्मः सनातनः (that indeed is the eternal dharma)
 
-> नाग्निस्तृप्यति काष्ठानां नापगानां महोदधिः। नान्तकः सर्वभूतानां न पुंसां वामलोचनाः ॥ ८ ॥
+> प्रमाणदृष्टो धरमोऽयं पूज्यते च महर्षिभिः। उत्तरेषु च रम्भोरु कुरुष्वद्यापि पूज्यते। स्त्रीणामनुग्रहकरः स हि धर्मः सनातनः ॥ ७ ॥
 
 **Translation:** Fire is never sated with logs, nor the great ocean with rivers, nor Death with all living beings, nor lovely-eyed women with men.
 
@@ -98,7 +98,7 @@ Tradition-seen law honored by great sages, respected even today among Northern K
 
 **Word-by-word:** नाग्निस्तृप्यति काष्ठानाम् (fire is never sated with logs) · नापगानां महोदधिः (nor the great ocean with rivers) · नान्तकः सर्वभूतानाम् (nor Death with all living beings) · न पुंसां वामलोचनाः (nor lovely-eyed women with men)
 
-> एवं तृष्णा तु नारीणां पुरुषं पुरुषं प्रति। अगम्यागमनं खीणां नास्ति नित्यं शुचिस्मिते ॥ ९ ॥
+> प्रमाणदृष्टो धरमोऽयं पूज्यते च महर्षिभिः। उत्तरेषु च रम्भोरु कुरुष्वद्यापि पूज्यते। स्त्रीणामनुग्रहकरः स हि धर्मः सनातनः ॥ ७ ॥
 
 **Translation:** Such is the craving of women for man after man; for women there is never any forbidden union, O brightly smiling one.
 
@@ -124,7 +124,7 @@ Seeing man secretly — son, grandson, even brother — some women's longing aro
 
 **Word-by-word:** पुत्रं वा किल पौत्रं वा (whether son or grandson) · कासांचिद्भ्रातरं तथा (of some, even brother) · रहसीह नरं रष्ट्टा (seeing a man in secret; store रष्ट्टा print) · योनिरुक्क्रिद्यते तदा (the longing of some women is aroused at that very moment)
 
-> एतत्स्वाभाविकं खीणां न निमित्तकृतं शुभे। अस्मिंस्तु लोके नचिरान्मर्यादेयं शुचिस्मिते ॥ ११ ॥
+> पुत्रं वा किल पौत्रं वा कासांचिद्धातरं तथा। रहसीह नरं रष्ट्टा योनिरुक्क्रिद्यते तदा ॥ १० ॥
 
 **Translation:** This is innate to women and not brought about by external cause, O auspicious one. Yet in this world, O sweetly smiling lady, this moral boundary has existed only for a short time.
 
@@ -150,7 +150,7 @@ Hear by whom and why established in full: great sage Uddālaka was, so heard (12
 
 **Word-by-word:** स्थापिता येन यस्माच्च (by whom and for what reason it was established) · तन्मे विस्तरतः शृणु (hear from me in full) · बभूवोद्दालको नाम (there was a great sage named Uddālaka) · महर्षिरिति नः श्रुतम् (so we have heard)
 
-> श्वेतकेतुरिति ख्यातः पुत्रस्तस्याभवन्मुनिः। मर्यादेयं कृता तेन धर्म्या वै श्वेतकेतुना ॥ १३ ॥
+> स्थापिता येन यस्माच्च तन्मे विस्तरतः शृणु। बभूवोद्दालको नाम महर्षिरिति नः श्रुतम् ॥ १२ ॥
 
 **Translation:** He had a sage-son renowned as Śvetaketu. By that Śvetaketu was this righteous boundary instituted.
 
@@ -158,7 +158,7 @@ Hear by whom and why established in full: great sage Uddālaka was, so heard (12
 
 **Word-by-word:** श्वेतकेतुरिति ख्यातः (renowned as Śvetaketu) · पुत्रस्तस्याभवन्मुनिः (he had a sage-son) · मर्यादेयं कृता तेन (by that Śvetaketu was this righteous boundary instituted) · धर्म्या वै श्वेतकेतुना (righteous, by Śvetaketu)
 
-> कोपात्कमलपत्राक्षि यदर्थं तन्निबोध मे ॥ १४ ॥
+> स्थापिता येन यस्माच्च तन्मे विस्तरतः शृणु। बभूवोद्दालको नाम महर्षिरिति नः श्रुतम् ॥ १२ ॥
 
 **Translation:** Listen to me, O lotus-eyed one, as to why he did so out of anger.
 
@@ -184,7 +184,7 @@ Hear by whom and why established in full: great sage Uddālaka was, so heard (12
 
 **Word-by-word:** श्वेतकेतोः पिता देवि (Śvetaketu's father, O queen) · तप उग्रं समास्थितः (undertook fierce austerity) · ग्रीष्मे पञ्चतपा भूत्वा (in summer he sat amid five fires) · वर्षास्वाकाशगोऽभवत् (and in the rains he remained beneath the open sky)
 
-> शिशिरे सलिलस्थायी सह पत्या महातपाः। उद्दालकं तपस्यन्तं नियमेन समाहितम् ॥ १६ ॥
+> श्वेतकेतोः पिता देवि तप उग्रं समास्थितः। ग्रीष्मे पञ्चतपा भूत्वा वर्षास्वाकाशगोऽभवत् ॥ १५ ॥
 
 **Translation:** In the winter season that great ascetic stood immersed in water together with his wife. While Uddālaka practiced austerity, steadfast in his vow,
 
@@ -192,7 +192,7 @@ Hear by whom and why established in full: great sage Uddālaka was, so heard (12
 
 **Word-by-word:** शिशिरे सलिलस्थायी (in the winter season stood immersed in water) · सह पत्न्या महातपाः (that great ascetic together with his wife) · उद्दालकं तपस्यन्तम् (while Uddālaka practiced austerity) · नियमेन समाहितम् (steadfast in his vow)
 
-> तस्य पुत्रः श्वेतकेतुः परिचर्यां चकार ह। अभ्यागच्छड्विजः कश्चिद्धलीपलितसंततः ॥ १७ ॥
+> श्वेतकेतोः पिता देवि तप उग्रं समास्थितः। ग्रीष्मे पञ्चतपा भूत्वा वर्षास्वाकाशगोऽभवत् ॥ १५ ॥
 
 **Translation:** his son Śvetaketu attended upon him with service. Just then a certain Brahmin arrived, covered with wrinkles and gray hair.
 
@@ -200,7 +200,7 @@ Hear by whom and why established in full: great sage Uddālaka was, so heard (12
 
 **Word-by-word:** तस्य पुत्रः श्वेतकेतुः (his son Śvetaketu) · परिचर्यां चकार ह (attended upon him with service) · अभ्यागच्छद्विजः कश्चित् (just then a certain Brahmin arrived) · ज्वलीपलितसंततः (covered with wrinkles and gray hair; store print kept)
 
-> तं दृष्टैव मुनिः प्रीतः पूजयामास शाखतः। स्वागतेन च पाद्येन मृदुवाक्यैश्च भारत ॥ १८ ॥
+> श्वेतकेतोः पिता देवि तप उग्रं समास्थितः। ग्रीष्मे पञ्चतपा भूत्वा वर्षास्वाकाशगोऽभवत् ॥ १५ ॥
 
 **Translation:** On seeing him, the delighted sage honored him according to scripture—with words of welcome, water for the feet, and gentle speech, O Bhārata.
 
@@ -208,7 +208,7 @@ Hear by whom and why established in full: great sage Uddālaka was, so heard (12
 
 **Word-by-word:** तं दृष्ट्वैव मुनिः प्रीतः (on seeing him, the delighted sage) · पूजयामास शास्त्रतः (honored him according to scripture) · स्वागतेन च पाद्येन (with words of welcome, water for the feet) · मृदुवाक्यैश्च भारत (and gentle speech, O Bhārata)
 
-> शाकमूलफलाद्यैश्च वन्यैरन्यैरपूजयत्। ्षुत्पिपासाश्रमेणार्तः पूजितश्च महर्षिणा ॥ १९ ॥
+> श्वेतकेतोः पिता देवि तप उग्रं समास्थितः। ग्रीष्मे पञ्चतपा भूत्वा वर्षास्वाकाशगोऽभवत् ॥ १५ ॥
 
 **Translation:** He worshipped him with forest vegetables, roots, fruits, and other woodland fare. Tormented by hunger, thirst, and fatigue, and duly honored by the great sage,
 
@@ -216,7 +216,7 @@ Hear by whom and why established in full: great sage Uddālaka was, so heard (12
 
 **Word-by-word:** शाकमूलफलाद्यैश्च (with forest vegetables, roots, fruits) · वन्यैरन्यैरपूजयत् (and other woodland fare worshipped him) · क्षुत्पिपासाश्रमेणार्तः (tormented by hunger, thirst, and fatigue; store क्षुत् print) · पूजितश्च महर्षिणा (duly honored by the great sage)
 
-> विश्रान्तो मुनिमासाद्य पर्यपृच्छड्विजस्तदा। उद्दालक महर्षे त्वं सत्यं में ब्रूहि माऽनृतम् ॥ २० ॥
+> श्वेतकेतोः पिता देवि तप उग्रं समास्थितः। ग्रीष्मे पञ्चतपा भूत्वा वर्षास्वाकाशगोऽभवत् ॥ १५ ॥
 
 **Translation:** the rested Brahmin approached the ascetic and questioned him: ‘O great sage Uddālaka, tell me the truth, and not a falsehood.’
 

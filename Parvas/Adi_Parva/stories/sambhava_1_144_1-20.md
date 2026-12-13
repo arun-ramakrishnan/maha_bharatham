@@ -22,7 +22,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **Word-by-word:** कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत (Vaiśaṃpāyana said: Seeing the sons of Dhṛtarāṣṭra and the sons of Pāṇḍu fully accomplished in arms, O Bhārata) · दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् (Droṇa addressed King Dhṛtarāṣṭra, lord of men,)
 
-> कृपस्य सोमदत्तस्य बाह्लीकस्य च धीमतः। गाङ्गेयस्य च सान्निध्ये व्यासस्य विदुरस्य च ॥ २ ॥
+> कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ १ ॥
 
 **Translation:** in the presence of Kṛpa, Somadatta, the wise Vāhlīka, Gaṅgā’s son Bhīṣma, Vyāsa, and Vidura:
 
@@ -30,7 +30,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **Word-by-word:** कृपस्य सोमदत्तस्य बाह्लीकस्य च धीमतः (in the presence of Kṛpa, Somadatta, the wise Vāhlīka) · गाङ्गेयस्य च सान्निध्ये व्यासस्य विदुरस्य च (Gaṅgā’s son Bhīṣma, Vyāsa, and Vidura:)
 
-> राजन्संप्राप्तविद्यास्ते कुमाराः कुरुसत्तम। ते दर्शयेयुः स्वां शिक्षां राजन्ननुमते तव ॥ ३ ॥
+> कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ १ ॥
 
 **Translation:** ‘O King, best of the Kurus, your princes have completed their education; with your permission, O monarch, let them display their skill.’
 
@@ -38,7 +38,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **Word-by-word:** राजन्संप्राप्तविद्यास्ते कुमाराः कुरुसत्तम (‘O King, best of the Kurus, your princes have completed their education) · ते दर्शयेयुः स्वां शिक्षां राजन्ननुमते तव (with your permission, O monarch, let them display their skill.’)
 
-> ततोऽब्रवीन्महाराजः प्रहृष्टेनान्तरात्मना ॥ ४ ॥
+> कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ १ ॥
 
 **Translation:** Then the great king spoke with a deeply delighted heart:
 
@@ -46,7 +46,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **Word-by-word:** ततोऽब्रवीन्महाराजः प्रहृष्टेनान्तरात्मना (Then the great king spoke with a deeply delighted heart:)
 
-> कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांशच भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ ५ ॥
+> कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ १ ॥
 
 **Translation:** Dhṛtarāṣṭra said: ‘O Bhāradvāja, foremost of the twice-born, a great deed has been accomplished by you!’
 
@@ -72,7 +72,7 @@ Today, out of sorrow, I envy men endowed with sight, who will behold my sons dis
 
 **Word-by-word:** यदानुमन्यसे कालं यस्मिन्देशे यथायथा (‘Whatever time you approve, in whatever place) · तथातथा विधानाय स्वयमाज्ञापयस्व माम् (and in whatever manner, command me yourself for making those arrangements.’)
 
-> अस्तरहेतोः पराक्रान्तान्ये मे द्रक्ष्यन्ति पुत्रकान् ॥ ७ ॥
+> यदानुमन्यसे कालं यस्मिन्देशे यथायथा। तथातथा विधानाय स्वयमाज्ञापयस्व माम् ॥ ६ ॥
 
 **Translation:** ‘Today, out of sorrow, I envy men endowed with sight, who will behold my sons displaying their prowess in arms.’
 
@@ -80,7 +80,7 @@ Today, out of sorrow, I envy men endowed with sight, who will behold my sons dis
 
 **Word-by-word:** अस्तरहेतोः पराक्रान्तान्ये मे द्रक्ष्यन्ति पुत्रकान् (‘Today, out of sorrow, I envy men endowed with sight, who will behold my sons displaying their prowess in arms.’)
 
-> क्षत्तर्यद्गुरुराचार्यों ब्रवीति कुरु तत्तथा। न हीद्दशं प्रियं मन्ये भविता धर्मवत्सल ॥ ८ ॥
+> यदानुमन्यसे कालं यस्मिन्देशे यथायथा। तथातथा विधानाय स्वयमाज्ञापयस्व माम् ॥ ६ ॥
 
 **Translation:** ‘O Kṣattṛ, whatever the preceptor and guru commands, carry it out accordingly; for I deem nothing dearer than this will ever come to pass, O lover of dharma.’
 
@@ -88,7 +88,7 @@ Today, out of sorrow, I envy men endowed with sight, who will behold my sons dis
 
 **Word-by-word:** क्षत्तर्यद्गुरुराचार्यों ब्रवीति कुरु तत्तथा (‘O Kṣattṛ, whatever the preceptor and guru commands) · न हीद्दशं प्रियं मन्ये भविता धर्मवत्सल (carry it out accordingly; for I deem nothing dearer than this will ever come to pass, O lover of dharma.’)
 
-> ततो राजानमामन्त्रय विदुरानुमतोपि हि। भारद्धाजो महाप्राज्ञो मापयामास मेदिनीम् ॥ ९ ॥
+> यदानुमन्यसे कालं यस्मिन्देशे यथायथा। तथातथा विधानाय स्वयमाज्ञापयस्व माम् ॥ ६ ॥
 
 **Translation:** Then, taking leave of the king, the greatly wise Bhāradvāja—approved by Vidura—went out and measured the ground.
 
@@ -114,7 +114,7 @@ Level, treeless, free of thickets, and sloping gently toward the north — on th
 
 **Word-by-word:** समामवृक्षां निर्गुल्मामुदक्प्रवणसंस्थिताम् (Level, treeless) · तस्यां भूमौ बलिं चक्रे तिथौ नक्षत्रपूजिते (free of thickets, and sloping gently toward the north—on that ground he offered a ritual oblation on a lunar day blessed by auspicious constellations.)
 
-> अवघुष्टं पुरं चापि तदर्थं भरतर्षभ। रङ्गभूमौ सुविपुलं शास्तरदृष्टं यथाविधि ॥ ११ ॥
+> समामवृक्षां निर्गुल्मामुदक्प्रवणसंस्थिताम्। तस्यां भूमौ बलिं चक्रे तिथौ नक्षत्रपूजिते ॥ १० ॥
 
 **Translation:** A proclamation was sounded throughout the city for that purpose, O bull of the Bharatas; and on the arenaground, vast and laid out according to the scriptures,
 
@@ -122,7 +122,7 @@ Level, treeless, free of thickets, and sloping gently toward the north — on th
 
 **Word-by-word:** अवघुष्टं पुरं चापि तदर्थं भरतर्षभ (A proclamation was sounded throughout the city for that purpose, O bull of the Bharatas) · रङ्गभूमौ सुविपुलं शास्तरदृष्टं यथाविधि (and on the arenaground, vast and laid out according to the scriptures,)
 
-> प्रेक्षागारं सुविहितं चक्रुस्ते तस्य शिल्पिनः। रक्षां सर्वायुधोपेतां खीणां चैव नर्षभ ॥ १२ ॥
+> समामवृक्षां निर्गुल्मामुदक्प्रवणसंस्थिताम्। तस्यां भूमौ बलिं चक्रे तिथौ नक्षत्रपूजिते ॥ १० ॥
 
 **Translation:** the king’s artisans constructed a well-ordered viewing pavilion, furnished with all weapons for protection and set apart for the royal ladies as well, O bull among men.
 
@@ -130,7 +130,7 @@ Level, treeless, free of thickets, and sloping gently toward the north — on th
 
 **Word-by-word:** प्रेक्षागारं सुविहितं चक्रुस्ते तस्य शिल्पिनः (the king’s artisans constructed a well-ordered viewing pavilion) · रक्षां सर्वायुधोपेतां खीणां चैव नर्षभ (furnished with all weapons for protection and set apart for the royal ladies as well, O bull among men.)
 
-> मञ्चांश्च कारयामासुर्यत्र जानपदा जनाः। विपुलानुच्छ्रयोपेताञ्शिबिकाश्च महाधनाः ॥ १३ ॥
+> समामवृक्षां निर्गुल्मामुदक्प्रवणसंस्थिताम्। तस्यां भूमौ बलिं चक्रे तिथौ नक्षत्रपूजिते ॥ १० ॥
 
 **Translation:** There the citizens of the realm also had lofty, spacious galleries and costly palanquin-stands erected.
 
@@ -156,7 +156,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **Word-by-word:** तस्मिस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा · सान्तःपुरः सहामात्यो व्यासस्यानुमते तदा · भीष्मं प्रमुखतः कृत्वा कृपं चाचार्यसत्तमम् (Then, when that day arrived, the king, accompanied by his counsellors— together with his inner household and ministers, with Vyāsa’s approval—placing Bhīṣma at the fore along with Kṛpa, best of preceptors,)
 
-> बाह्मीकं सोमदत्तं च भूरिश्रवसमेव च। कुरूनन्यांश्च सचिवानादाय नगराद्धहिः ॥ १५ ॥
+> तस्मिस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा। सान्तःपुरः सहामात्यो व्यासस्यानुमते तदा। भीष्मं प्रमुखतः कृत्वा कृपं चाचार्यसत्तमम् ॥ १४ ॥
 
 **Translation:** taking along Bāhlīka, Somadatta, Bhūriśravas, and the other Kurus and ministers, proceeded outside the city.
 
@@ -164,7 +164,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **Word-by-word:** बाह्मीकं सोमदत्तं च भूरिश्रवसमेव च (taking along Bāhlīka, Somadatta) · कुरूनन्यांश्च सचिवानादाय नगराद्धहिः (Bhūriśravas, and the other Kurus and ministers, proceeded outside the city.)
 
-> रङ्गभूमिं समासाद्य ब्राह्मणैः सहितो नृपः ॥ १६ ॥
+> तस्मिस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा। सान्तःपुरः सहामात्यो व्यासस्यानुमते तदा। भीष्मं प्रमुखतः कृत्वा कृपं चाचार्यसत्तमम् ॥ १४ ॥
 
 **Translation:** Reaching the arena-ground accompanied by Brāhmaṇas, the king
 
@@ -172,7 +172,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **Word-by-word:** रङ्गभूमिं समासाद्य ब्राह्मणैः सहितो नृपः (Reaching the arena-ground accompanied by Brāhmaṇas, the king)
 
-> मुक्ताजालपरिक्षिप्तं वैदूर्यमणिशोभितम्। शातकुम्भमयं दिव्यं प्रेक्षागारमुपागमत् ॥ १७ ॥
+> तस्मिस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा। सान्तःपुरः सहामात्यो व्यासस्यानुमते तदा। भीष्मं प्रमुखतः कृत्वा कृपं चाचार्यसत्तमम् ॥ १४ ॥
 
 **Translation:** entered the resplendent viewing pavilion wrought of pure gold, draped with networks of pearls, and adorned with beryl gems.
 
@@ -198,7 +198,7 @@ The illustrious Gāndhārī and Kuntī, O foremost of victors, along with all th
 
 **Word-by-word:** गान्धारी च महाभागा कुन्ती च जयतां वर (The illustrious Gāndhārī and Kuntī, O foremost of victors) · श्रियश्च राज्ञः सर्वास्ताः सप्रेष्याः सपरिच्छदाः (along with all the king’s womenfolk, attended by their maids and retinues,)
 
-> हर्षादारुरुहुर्मञ्चान्मेरुं देवस्खियो यथा। ब्राह्मणक्षत्रियाद्यं च चातुर्वण्यं पुराद्युतम् ॥ १९ ॥
+> गान्धारी च महाभागा कुन्ती च जयतां वर। श्रियश्च राज्ञः सर्वास्ताः सप्रेष्याः सपरिच्छदाः ॥ १८ ॥
 
 **Translation:** joyfully ascended the galleries like celestial women ascending Mount Meru. And the four social orders— Brāhmaṇas, Kṣatriyas, and the rest—rushed forth from the city,
 
@@ -206,7 +206,7 @@ The illustrious Gāndhārī and Kuntī, O foremost of victors, along with all th
 
 **Word-by-word:** हर्षादारुरुहुर्मञ्चान्मेरुं देवस्खियो यथा (joyfully ascended the galleries like celestial women ascending Mount Meru. And the four social orders— Brāhmaṇas) · ब्राह्मणक्षत्रियाद्यं च चातुर्वण्यं पुराद्युतम् (Kṣatriyas, and the rest—rushed forth from the city,)
 
-> दर्शनेप्सुः समभ्यागात्कुमाराणां कृताखताम्। क्षणेनैकस्थतां तत्र दर्शनेप्सुर्जगाम ह ॥ २० ॥
+> गान्धारी च महाभागा कुन्ती च जयतां वर। श्रियश्च राज्ञः सर्वास्ताः सप्रेष्याः सपरिच्छदाः ॥ १८ ॥
 
 **Translation:** eager to behold the princes’ mastery of arms; in a single moment, eager to watch, that throng gathered into one dense mass there.
 

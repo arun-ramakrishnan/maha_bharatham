@@ -22,7 +22,7 @@ Janamejaya: from beginning recounted Dhṛtarāṣṭra hundred-sons birth sage-
 
 **Word-by-word:** जनमेजय उवाच (Janamejaya said) · धृतराष्ट्रस्य पुत्राणाम् (you have recounted from the beginning the birth of Dhṛtarāṣṭra's hundred sons) · आदितः कथितं त्वया (recounted by you from the beginning) · ऋषेः प्रसादात्तु शतम् (through the sage's grace, a hundred) · न च कन्या प्रकीर्तिता (yet no daughter was then proclaimed)
 
-> वैश्यापुत्रो युयुत्सुश्च कन्या चैका शताधिका। गान्धारराजदुहिता शतपुत्रेति चानघ ॥ २ ॥
+> धृतराष्ट्रस्य पुत्राणामादितः कथितं त्वया। ऋषेः प्रसादात्तु शतं न च कन्या प्रकीर्तिता ॥ १ ॥
 
 **Translation:** You spoke of Yuyutsu, the Vaiśyā’s son, and one daughter beyond the hundred; yet the princess of Gandhāra, O sinless one, was declared the mother of a hundred sons
 
@@ -30,7 +30,7 @@ Janamejaya: from beginning recounted Dhṛtarāṣṭra hundred-sons birth sage-
 
 **Word-by-word:** वैश्यापुत्रो युयुत्सुश्च (you spoke of Yuyutsu, the Vaiśyā's son) · कन्या चैका शताधिका (and one daughter beyond the hundred) · गान्धारराजदुहिता (yet the princess of Gandhāra) · शतपुत्रेति चानघ (was declared the mother of a hundred sons, O sinless one)
 
-> उक्ता महर्षिणा तेन व्यासेनामिततेजसा। कथं त्विदानीं भगवन्कन्यां त्वं तु ब्रवीषि मे ॥ ३ ॥
+> धृतराष्ट्रस्य पुत्राणामादितः कथितं त्वया। ऋषेः प्रसादात्तु शतं न च कन्या प्रकीर्तिता ॥ १ ॥
 
 **Translation:** by that great sage Vyāsa of boundless splendor. How then, O reverend one, do you now tell me of a daughter?
 
@@ -56,7 +56,7 @@ If flesh-mass hundred portions sage-great-by made, Subala-daughter again bear-of
 
 **Word-by-word:** यदि भागशतं पेशी (if the mass of flesh was divided into a hundred portions) · कृता तेन महर्षिणा (made so by that great sage) · न प्रजास्यति चेद्भूयः (and if Subala's daughter did not desire to bear offspring again) · सौबलेयी कर्थंचन (in any way)
 
-> कथं तु संभवस्तस्या दुःशलाया वदस्व मे। यथावदिह विप्रषे परं मेऽत्र कुतूहलम् ॥ ५ ॥
+> यदि भागशतं पेशी कृता तेन महर्षिणा।न प्रजास्यति चेद्भूयः सौबलेयी करथंचन ॥ ४ ॥
 
 **Translation:** how then did the birth of Duḥśalā come about? Tell me truthfully, O brahmin sage, for my curiosity in this matter is supreme.
 
@@ -82,7 +82,7 @@ Vaiśampāyana: well-framed question, Pāṇḍu-descendant; tell you I. Blessed
 
 **Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · साध्वयं प्रश्न उद्दिष्टः (well-framed is this question) · पाण्डवेय ब्रवीमि ते (O descendant of Pāṇḍu; I shall tell you) · तां मांसपेशीं भगवान् (that mass of flesh, the blessed one) · स्वयमेव महातपाः (that blessed great ascetic himself [took])
 
-> शीताभिरद्भधिरासिच्य भागं भागमकल्पयत्। यो यथा कल्पितो भागस्तंत धात्र्या तथा नृप ॥ ७ ॥
+> साध्वयं प्रश्न उद्दिष्टः पाण्डवेय ब्रवीमि ते। तां मांसपेशीं भगवान्स्वयमेव महातपाः ॥ ६ ॥
 
 **Translation:** sprinkled it with cool water, and apportioned it piece by piece. Each portion as it was fashioned, the nurse, O king,
 
@@ -90,7 +90,7 @@ Vaiśampāyana: well-framed question, Pāṇḍu-descendant; tell you I. Blessed
 
 **Word-by-word:** शीताभिरद्भिर्धिरासिच्य (sprinkled it with cool water; store print kept) · भागं भागमकल्पयत् (and apportioned it piece by piece) · यो यथा कल्पितो भागः (each portion as it was fashioned) · तंत धात्र्या तथा नृप (the nurse [cast] it so, O king)
 
-> घृतपूर्णेषु कुण्डेषु एकैकं प्राक्षिपत्तदा। एतस्मिन्नन्तरे साध्वी गान्धारी सुदृढव्रता ॥ ८ ॥
+> साध्वयं प्रश्न उद्दिष्टः पाण्डवेय ब्रवीमि ते। तां मांसपेशीं भगवान्स्वयमेव महातपाः ॥ ६ ॥
 
 **Translation:** cast one by one into the jars filled with clarified butter. Meanwhile, the chaste Gāndhārī, steadfast in her vows,
 
@@ -116,7 +116,7 @@ Daughter-affection bond upon reflecting, fair-limbed illustrious sage to nothing
 
 **Word-by-word:** दुहितुः स्नेहसंयोगम् (reflecting upon the bond of affection for a daughter) · अनुध्याय वराङ्गना (fair-limbed, illustrious woman) · नाब्रवीत्तमृषिं किंचित् (said nothing to the sage out of reverence) · गौरवाद्य यशस्विनी (illustrious [with reverence]) · मनसा चिन्तयद्देवी (yet the noble lady thought in her mind) · एतत्पुत्रशतं मम (these hundred sons of mine)
 
-> भविष्यति न संदेहो न ब्रवीत्यन्यथा मुनिः। ममेयं परमा तुष्टिर्दुहिता मे भवेद्यदि ॥ १० ॥
+> दुहितुः स्नेहसंयोगमनुध्याय वराङ्गना। नाब्रवीत्तमृषिं किंचिद्वौरवाद्य यशस्विनी। मनसा चिन्तयद्देवी एतत्पुत्रशतं मम ॥ ९ ॥
 
 **Translation:** will surely come to be—there is no doubt, for the sage never speaks otherwise. Yet it would be my supreme delight if I were also to have a daughter!’
 
@@ -142,7 +142,7 @@ Girl-beyond-hundred one youngest-all will be; daughter's-son-born worlds-from th
 
 **Word-by-word:** एका शताधिका बाला (one girl beyond the hundred) · भविष्यति कनीयसी (will be the youngest of all) · ततो दौहित्रजाल्लोकाद् (thereby my husband shall not be excluded from the heavenly worlds won through a daughter's son) · अबाह्योऽसौ पतिर्मम (my husband [shall not be excluded])
 
-> अधिका किल नारीणां प्रीतिर्जामातृजा भवेत्। यदि नाम ममापि स्याद्युहितैका शताधिका ॥ १२ ॥
+> एका शताधिका बाला भविष्यति कनीयसी। ततो दौहित्रजाल्लोकादबाह्योऽसौ पतिर्मम ॥ ११ ॥
 
 **Translation:** Greater indeed, it is said, is women’s affection born of a son-in-law. If only I too might have a single daughter beyond the hundred,
 
@@ -168,7 +168,7 @@ Fulfilled-life I would feel, sons-and-daughter's-sons-surrounded. Truly austerit
 
 **Word-by-word:** कृतकृत्या भवेयं वै (I would truly feel my life fulfilled) · पुत्रदौहित्रसंवृता (surrounded by sons and daughter's sons; store पुत्रदौहिन्र print) · यदि सत्यं तपस्तप्तम् (if I have truly practiced austerity) · दत्तं वाऽप्यथवा हुतम् (given gifts, or offered oblations)
 
-> गुरवस्तोषिता वापि तथाऽस्तु दुहिता मम। एतस्मिन्नेव काले तु कृष्णद्वैपायनः स्वयम् ॥ १४ ॥
+> कृतकृत्या भवेयं वै पुत्रदौहिन्रसंवृता। यदि सत्यं तपस्तप्तं दत्तं वाऽप्यथवा हुतम् ॥ १३ ॥
 
 **Translation:** or gratified my elders, then let a daughter be mine!’ At that very moment, Kṛṣṇa Dvaipāyana himself,
 
@@ -194,7 +194,7 @@ Blessed best-of-sages then flesh-mass was dividing; jars counted being as, great
 
 **Word-by-word:** व्यभजत्स तदा पेशीं (the blessed best of sages was dividing the mass of flesh then) · भगवानृषिसत्तमः (blessed best of sages) · गण्यमानेषु कुण्डेषु (and as the jars were being counted) · शते पूर्णे महात्मना (when the full hundred had been reached by the great-souled one)
 
-> अभवच्यापरं खण्डं वामहस्ते तदा किल। गणयित्वा शतं पूर्णमंशानामाह सौबलीम् ॥ १६ ॥
+> व्यभजत्स तदा पेशीं भगवानृषिसत्तमः। गण्यमानेषु कुण्डेषु शते पूर्णे महात्मना ॥ १५ ॥
 
 **Translation:** there remained yet another fragment in his left hand, it is said. Having counted the full hundred portions, he spoke to Subala’s daughter:
 
@@ -202,7 +202,7 @@ Blessed best-of-sages then flesh-mass was dividing; jars counted being as, great
 
 **Word-by-word:** अभवच्यापरं खण्डं (there remained yet another fragment) · वामहस्ते तदा किल (in his left hand, it is said, then) · गणयित्वा शतं पूर्णम् (having counted the full hundred portions) · अंशानामाह सौबलीम् (he spoke to Subala's daughter)
 
-> पूर्णं पुत्रशतं त्वेतन्न मिथ्या वागुदाहता। दैवयोगाच्च भागैकः परिशिष्टः शतात्परः ॥ १७ ॥
+> व्यभजत्स तदा पेशीं भगवानृषिसत्तमः। गण्यमानेषु कुण्डेषु शते पूर्णे महात्मना ॥ १५ ॥
 
 **Translation:** Vyāsa said: Here is your full hundred of sons; no false word has been spoken. Yet by the working of destiny, one single portion remains left over beyond the hundred.
 
@@ -228,7 +228,7 @@ Daughter fortunate your this shall become, desired just as (18)! Vaiśampāyana 
 
 **Word-by-word:** एषा ते सुभगा कन्या (this shall become your fortunate daughter) · भविष्यति यथेप्सिता (just as you desired!)
 
-> ततोऽन्यं घृतकुम्भं च समानाय्य महातपाः ॥ १९ ॥
+> एषा ते सुभगा कन्या भविष्यति यर्थेप्सिता ॥ १८ ॥
 
 **Translation:** Vaiśampāyana said: Then that great ascetic had another jar of clarified butter brought,
 
@@ -236,7 +236,7 @@ Daughter fortunate your this shall become, desired just as (18)! Vaiśampāyana 
 
 **Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · ततोऽन्यं घृतकुम्भं च (then that great ascetic had another jar of clarified butter brought) · समानाय्य महातपाः (great ascetic [having brought])
 
-> तं चापि प्राक्षिपत्तत्र कन्याभागं तपोधनः। संभूता चैव कालेन सर्वेषां च यवीयसी ॥ २० ॥
+> एषा ते सुभगा कन्या भविष्यति यर्थेप्सिता ॥ १८ ॥
 
 **Translation:** and the sage rich in austerity placed that daughter-portion into it as well. In due course she was born, the youngest of them all.
 

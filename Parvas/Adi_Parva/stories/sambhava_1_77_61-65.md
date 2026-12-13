@@ -28,7 +28,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **Significance:** It restates the offence the curse was meant to cure as the reason for easing it.
 
-> नाहं मृषा ब्रवीम्येतञ्चरां प्राप्तोऽसि भूमिप। जरां त्वेतां त्वमन्यस्मिन्संक्रामय यदीच्छसि ॥ ६२ ॥
+> अतृप्तो यौवनस्याहं देवयान्यां भूगृद्धह। प्रसादं कुरु मे ब्रह्मञ्चरेयं न विशेच्च माम् ॥ ६१ ॥
 
 **Translation:** "Śukra said: “I do not speak falsely—you have already incurred old age, O lord of the earth. However, transfer this old age onto another, if you wish.”"
 
@@ -58,7 +58,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **Significance:** It attaches a dynasty's fortunes to a single act of filial exchange.
 
-> संक्रामयिष्यसि जरां यथेष्टं नहुषात्मज। मामनुध्याय भावेन न च पापमवाप्स्यसि ॥ ६४ ॥
+> राज्यभाक्स भवेद्भह्यन्पुण्यभाक्कीर्तिभाक्तथा। यो मे दद्याद्धयः पुत्रस्तद्भवाननुमन्यताम् ॥ ६३ ॥
 
 **Translation:** "Śukra said: “You shall transfer your old age at will, O son of Nahuṣa; meditating on me with devotion, you shall incur no sin."
 
@@ -72,7 +72,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **Significance:** It moralises the mechanism before it is used.
 
-> वयो दास्यति ते पुत्रो यः स राजा भविष्यति। आयुष्मान्कीर्तिमांश्चैव बह्लपत्यस्तथैव च ॥ ६५ ॥
+> राज्यभाक्स भवेद्भह्यन्पुण्यभाक्कीर्तिभाक्तथा। यो मे दद्याद्धयः पुत्रस्तद्भवाननुमन्यताम् ॥ ६३ ॥
 
 **Translation:** "Whichever son gives you his youth shall become king—long-lived, renowned, and blessed with abundant progeny.”"
 

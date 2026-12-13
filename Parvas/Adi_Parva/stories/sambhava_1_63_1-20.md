@@ -28,7 +28,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It opens the Saṃbhavaparva's longest genealogical stretch.
 
-> | अव्यक्तप्रभवो ब्रह्मा शाश्वतो नित्य अव्ययः। । तस्मान्मरीचिः संजज्ञे दक्षश्चैव प्रजापतिः
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "From the Unmanifest arose Brahmā, eternal, constant, and imperishable. From him were born Marīci and also Dakṣa, the Lord of Creatures."
 
@@ -42,7 +42,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It roots the Pūru dynasty in creation.
 
-> । अङ्गुष्ठादक्षमसृज्यक्षर्भ्यां च मरीचिनम्। | मरीचेः कश्यपः पुत्रो दक्षस्य दुहिताऽऽदितिः
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "From his thumb he created Dakṣa, and from his two eyes Marīci. Marīci's son was Kaśyapa, and Dakṣa's daughter was Aditi."
 
@@ -56,7 +56,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It joins the two mythic stocks that the Pūru line descends from.
 
-> अदित्यां कश्यपाद्धिवस्वान्। विवस्वतो मनुर्मनोरिला
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "In Aditi, from Kaśyapa, was born Vivasvān; from Vivasvān came Manu, and from Manu came Ilā."
 
@@ -70,7 +70,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It reaches Manu, the ancestor of humanity.
 
-> इलायाः पुरूरवाः। पुरूरवस आयुः। आयुषो नहुषः। नहुषस्य ययातिः
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "From Ilā was born Purūravas; from Purūravas, Āyus; from Āyus, Nahuṣa; and from Nahuṣa, Yayāti."
 
@@ -84,7 +84,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** Yayāti will father the five tribes.
 
-> ययातेद्धे भर्ये बभूवतुः। उशनसो दुहिता देवयानी वृषपर्वणश्च दुहिता शर्मिष्ठा नाम
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "Yayāti had two wives: Devayānī, the daughter of Uśanas, and Śarmiṣṭhā by name, the daughter of Vṛṣaparvan."
 
@@ -98,7 +98,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It explains the branching into five peoples.
 
-> तत्रानुवंशो भवति। यदुं च तुर्वसुं चैव देवयानी व्यजायत। द्रद्युं चानुं च पूरुं च शर्मिष्ठा वार्षपर्वणी
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "Concerning this there is a genealogical verse: Devayānī bore Yadu and Turvasu; Śarmiṣṭhā, daughter of Vṛṣaparvan, bore Druhyu, Anu, and Pūru."
 
@@ -112,7 +112,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It creates the five tribes of the epic's politics.
 
-> तत्र यदोर्यादवाः।
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "Among them, from Yadu came the Yādavas,"
 
@@ -126,7 +126,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** The Yādavas include Kṛṣṇa's line.
 
-> पूरोः पौरवाः। पूरोर्भार्या कौसल्या बभूव। तस्यामस्य जज्ञे जनमेजयः
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "and from Pūru the Pauravas. Pūru's wife was Kausalyā; in her was born to him Janamejaya."
 
@@ -140,7 +140,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It starts the specific royal line toward the epic's kings.
 
-> स त्रीन्हयमेधानाजहार। विश्वजिता चेष्ट्टा वनं प्रविवेश
+> पूरोर्वंशमहं धन्यं राज्ञाममिततेजसाम्। प्रवक्ष्यामि पितृणां ते तेषां नामानि मे शृणु ॥ १ ॥
 
 **Translation:** "He performed three horse-sacrifices, and having worshipped with the Viśvajit sacrifice, he entered the forest."
 
@@ -170,7 +170,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It illustrates how epic names grow from deeds.
 
-> प्राचीन्वांस्तु खल्वाश्मकीमुपयेमे यादवीम्। तस्यामस्य जज्ञे शय्यातिः
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Prācīnvān indeed married Aśmakī, a Yādava princess; in her was born to him Śayyāti."
 
@@ -184,7 +184,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It shows alliance among the tribes.
 
-> १ शय्यातिस्तु त्रिशङ्कोद्देहितरं वराङ्गीं नामोपयेमे तस्यामस्य जनेऽहंयातिः
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Śayyāti married Varāṅgī by name, the daughter of Triśaṅku; in her was born to him Ahaṃyāti."
 
@@ -198,7 +198,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It thickens the line's mythic connections.
 
-> अहंयातिस्तु खलु कृतवीर्यदुहितरं भानुमतीं नामोपयेमे। तस्यामस्य जज्ञे सार्वभौमः
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Ahaṃyāti indeed married Bhānumatī by name, the daughter of Kṛtavīrya; in her was born to him Sārvabhauma."
 
@@ -212,7 +212,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It moves toward the epic's royal dynasties.
 
-> सार्वभौमस्तु खलु जित्वाऽऽजहार कैकयीं सुन्दरां नाम तामुपयेमे। तस्यामस्य जज्ञे जयत्सेनः
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Sārvabhauma indeed conquered and carried off Sundarā by name, a princess of Kekaya, and married her; in her was born to him Jayatsena."
 
@@ -226,7 +226,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It shows the epic's matter-of-fact warrior culture.
 
-> जयत्सेनस्तु खलु वैदर्भीमुपयेमे सुश्रवां नाम। तस्यामस्य जज्ञेऽपराचीनः
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Jayatsena indeed married Suśravā by name, a princess of Vidarbha; in her was born to him Aparācīna."
 
@@ -240,7 +240,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It marks a shift of the line's orientation.
 
-> अपराचीनस्तु खलु वैदर्भीमपरामुपयेमे मर्यादां नाम। | तस्यामस्य जज्ञेऽरिहः
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Aparācīna indeed married another princess of Vidarbha, Maryādā by name; in her was born to him Ariha."
 
@@ -254,7 +254,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It shows the aristocratic habit of virtue-names.
 
-> । अरिहः खल्वाङ्गीमुपयेमे। तस्यामस्य जज्ञे महाभौमः
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Ariha indeed married a princess of Aṅga; in her was born to him Mahābhauma."
 
@@ -268,7 +268,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It continues the Paurava line.
 
-> महाभौमस्तु खलु प्रसेनजिद्दुहितरमुपयेमे सुयज्ञां नाम। तस्यामस्य जज्ञे अयुतानायी
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Mahābhauma indeed married Suyajñā by name, the daughter of Prasenajit; in her was born to him Ayutānāyī."
 
@@ -282,7 +282,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **Significance:** It sets up the name-explanation.
 
-> यः पुरुषमेधे पुरुषाणामयुतमानयत्त्तस्यायुतानायित्वम्
+> यः प्राचीं दिशं जिगाय। यावत्सूर्योदयात् तत्तस्य प्राचीनत्वम् ॥ ११ ॥
 
 **Translation:** "Because in the Puruṣamedha sacrifice he brought forward ten thousand men, from that arose his name Ayutānāyī."
 

@@ -28,7 +28,7 @@ Yayāti closes his account of the heights he enjoyed: "Thus much is known to me,
 
 **Significance:** It closes Yayāti's catalogue of worlds with the mechanism of departure — spent merit.
 
-> अहो कष्टं क्षीणपुण्यो ययातिः पतत्यसौ पुण्यकृत्पुण्यकीर्तिः। तानब्रुवं पतमानस्ततोऽहं सतां मध्ये निपतेयं कथं नु ॥ २२ ॥
+> एतावन्मे विदितं राजसिंह ततो भ्रष्टोऽहं नन्दनात्क्नीणपुण्यः। वाचोऽश्रौषं चान्तरिक्षे सुराणां सानुक्रोशाः शोचतां मां नरेन्द्र ॥ २१ ॥
 
 **Translation:** “ ‘Alas, the pity! With merit exhausted, yonder Yayāti falls—he of righteous deeds and sacred renown!’ Falling, I then asked them: ‘How indeed might I fall amidst the virtuous?’
 
@@ -42,7 +42,7 @@ Yayāti closes his account of the heights he enjoyed: "Thus much is known to me,
 
 **Significance:** It converts a tumble into a directed descent and earns the guidance that follows.
 
-> तैराख्याता भवतां यज्ञभूमिः समीक्ष्य चेमां त्वरितमुपागतोऽस्मि। हविर्गन्धं देशिकं यज्ञभूमेधूमापाङ्गं प्रतिगृह्य प्रतीतः ॥ २३ ॥
+> एतावन्मे विदितं राजसिंह ततो भ्रष्टोऽहं नन्दनात्क्नीणपुण्यः। वाचोऽश्रौषं चान्तरिक्षे सुराणां सानुक्रोशाः शोचतां मां नरेन्द्र ॥ २१ ॥
 
 **Translation:** “By them was pointed out your sacrificial ground; beholding it, I have come swiftly hither, gladdened as I caught the fragrance of the oblation—the edge of its rising smoke serving as guide to your sacred precinct.”
 

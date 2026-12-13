@@ -28,7 +28,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **Significance:** The chapter's teaching opens as a request for sequence — *krameṇa*, gradually — which Yayāti answers not with a ladder but with a warning.
 
-> तपश्च दानं च शमो दमश्च हीरार्जवं सर्वभूतानुकम्पा। नश्यन्ति मानेन तमोऽभिभूताः पुंसः सदैवेति वदन्ति सन्तः ॥ २२ ॥
+> किंस्वित्कृत्वा लभते तात लोकान्मर्त्यः श्रेष्ठांस्तपसा विद्यया च। तन्मे पृष्टः शंस सर्वं यथावच्छुभौल्लोकान्येन गच्छेक्रमेण ॥ २१ ॥
 
 **Translation:** "'Austerity, charity, serenity, self-restraint, modesty, uprightness, and compassion for all beings— overcome by darkness through pride, all these perish for a man at all times,' so declare the wise."
 
@@ -42,7 +42,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **Significance:** The verse establishes the chapter's single mechanism: pride does not oppose the virtues, it dissolves them from inside.
 
-> अधीयानः पण्डितंमन्यमानो यो विद्यया हन्ति यशः परेषाम्। तस्यान्तवन्तश्च भवन्ति लोका न चास्य तद्भहम फलं ददाति ॥ २३ ॥
+> किंस्वित्कृत्वा लभते तात लोकान्मर्त्यः श्रेष्ठांस्तपसा विद्यया च। तन्मे पृष्टः शंस सर्वं यथावच्छुभौल्लोकान्येन गच्छेक्रमेण ॥ २१ ॥
 
 **Translation:** "He who studies the Veda while fancying himself a scholar, and uses his learning to destroy the reputation of others—his worlds are finite, and that Vedic learning yields him no fruit."
 
@@ -56,7 +56,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **Significance:** Knowledge joins austerity as a practice pride can hollow out; the finite worlds are the wages of learning used as rank.
 
-> चत्वारि कर्माण्यभयङ्कराणि भयं प्रयच्छन्त्ययथाकृतानि। मानाग्निहोत्रमुत मानमौनं मानेनाधीतमुत मानयज्ञः ॥ २४ ॥
+> किंस्वित्कृत्वा लभते तात लोकान्मर्त्यः श्रेष्ठांस्तपसा विद्यया च। तन्मे पृष्टः शंस सर्वं यथावच्छुभौल्लोकान्येन गच्छेक्रमेण ॥ २१ ॥
 
 **Translation:** "Four deeds that normally bestow fearlessness bring fear instead when wrongly performed: an Agnihotra done out of pride, silence kept out of pride, Vedic study done out of pride, and sacrifice offered out of pride."
 
@@ -86,7 +86,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **Significance:** Honour is relocated: the good honour the good, so reputation among them needs no management, and the wicked's opinion is simply unavailable as a court.
 
-> इति द्यामिति यज इत्यधीय इति ब्रतम्। इत्येतानि भयान्याहुस्तानि वर्ज्यानि सर्वशः ॥ २६ ॥
+> न मानमान्यो मुदमाददीत न सन्तापं प्राप्नुयाद्यावमानात्। सन्तः सतः पूजयन्तीह लोके नासाधवः साधुबुद्धिं लभन्ते ॥ २५ ॥
 
 **Translation:** "'Thus I will give, thus I sacrifice, thus I study, such is my vow!'—these, the wise say, are sources of fear, and must be shunned altogether."
 
@@ -100,7 +100,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **Significance:** The verse names the performative vow as fear-production, completing the catalogue of pride's disguises before the alternative is stated.
 
-> ये चाश्रयं वेदयन्ते पुराणं मनीषिणो मानसमार्गरुद्धम्। तन्निःश्रेयस्तेन संयोगमेत्य परां शान्तिं प्राप्रुयुः प्रेत्य चेह ॥ २७ ॥
+> न मानमान्यो मुदमाददीत न सन्तापं प्राप्नुयाद्यावमानात्। सन्तः सतः पूजयन्तीह लोके नासाधवः साधुबुद्धिं लभन्ते ॥ २५ ॥
 
 **Translation:** "And those wise sages who realize the ancient Refuge—attainable only along the path of the controlled mind— that is the supreme good; attaining union with It, they reach supreme peace both here and hereafter."
 

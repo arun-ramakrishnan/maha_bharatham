@@ -28,7 +28,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It prompts the boast that ends Yayāti's heaven.
 
-> नाहं देवमनुष्येषु गन्धर्वेषु महर्षिषु। आत्मनस्तपसा तुल्यं कंचित्पश्यामि वासव ॥ २ ॥
+> सर्वाणि कर्माणि समाप्य राजन् गृहं परित्यज्य वनं गतोऽसि। तत्त्वां पृच्छामि नहुषस्य पुत्र केनासि तुल्यस्तपसा ययाते ॥ १ ॥
 
 **Translation:** "Yayāti said: Among gods and mortals, Gandharvas and great ṛṣis, I behold none equal to myself in austerity, O Vāsava!"
 
@@ -42,7 +42,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It commits the fault the next verse names.
 
-> यदाऽवमंस्थाः सदृशः श्रेयसश्च अल्पीयसश्चाविदितप्रभावः। तस्माल्लोकास्त्वन्तवन्तस्तवेमे क्षीणे पुण्ये पतिताऽस्यद्य राजन् ॥ ३ ॥
+> सर्वाणि कर्माणि समाप्य राजन् गृहं परित्यज्य वनं गतोऽसि। तत्त्वां पृच्छामि नहुषस्य पुत्र केनासि तुल्यस्तपसा ययाते ॥ १ ॥
 
 **Translation:** "Indra said: Since, unaware of their true power, you have disdained your equals, your betters, and even those beneath you—therefore these worlds of yours have reached their end; with merit exhausted, you shall fall today, O king!"
 
@@ -72,7 +72,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It turns the sentence into a landing-place.
 
-> इन्द्र उवाच। सतां सकाशे पतिताऽसि राजंश्ष्युतः प्रतिष्ठां यत्र लब्धासि भूयः। एतद्धिदित्वा च पुनर्ययाते त्वं माऽवमंस्थाः सद्ृशः श्रेयसश्च ॥ ५ ॥
+> सुर्षिगन्धर्वनरावमानाक्षयं गता मे यदि शक्रलोकाः। इच्छाम्यहं सुरलोकाद्धिहीनः सतां मध्ये पतितुं देवराज ॥ ४ ॥
 
 **Translation:** "Indra said: Into the presence of the virtuous shall you fall, O king, where, though cast down, you shall once more win firm standing; and knowing this, O Yayāti, never again disdain your equals or your betters."
 
@@ -86,7 +86,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It fixes the fall's destination and its lesson.
 
-> ततः प्रहायामरराजजुष्टान्पुण्याँल्लोकान्पतमानं ययातिम्। संप्रक्ष्य राजर्षिवरोऽष्टकस्तमुवाच सद्धर्मविधानगोप्ता ॥ ६ ॥
+> सुर्षिगन्धर्वनरावमानाक्षयं गता मे यदि शक्रलोकाः। इच्छाम्यहं सुरलोकाद्धिहीनः सतां मध्ये पतितुं देवराज ॥ ४ ॥
 
 **Translation:** "Vaiśampāyana said: Then, beholding Yayāti falling from those sacred worlds cherished by the king of the immortals, Aṣṭaka, foremost of royal sages and guardian of the ordinances of true dharma, addressed him."
 
@@ -116,7 +116,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It names the spectacle Aṣṭaka's assembly has come to meet.
 
-> दृष्ट्टा च त्वां सूर्यपथात्पतन्तं वैश्वानरार्कद्युतिमप्रमेयम्। किं नु स्विदेतत्पततीति सर्वे वितर्कयन्तः परिमोहिताः स्मः ॥ ८ ॥
+> कस्त्वं युवा वासवतुल्यरूपः स्वतेजसा दीप्यमानो यथाऽ्निः। पतस्युदीर्णाम्बुधरान्धकारात्खात्खेचराणां प्रवरो यथाऽर्कः ॥ ७ ॥
 
 **Translation:** "Seeing you plunge from the path of the sun, immeasurable, gleaming with the splendor of Vaiśvānara and Arka, we were all bewildered, wondering in awe, ‘What marvel can this be that falls?’"
 
@@ -130,7 +130,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It establishes the wonder from which Aṣṭaka speaks.
 
-> दृष्ट्टा च त्वां धिष्ठितं देवमागें शक्रार्कविष्णुप्रतिमप्रभावम्। अभ्युद्रतास्त्वां वयमद्य सर्वे तत्त्वं प्रपाते तव जिज्ञासमानाः ॥ ९ ॥
+> कस्त्वं युवा वासवतुल्यरूपः स्वतेजसा दीप्यमानो यथाऽ्निः। पतस्युदीर्णाम्बुधरान्धकारात्खात्खेचराणां प्रवरो यथाऽर्कः ॥ ७ ॥
 
 **Translation:** "Seeing you poised upon the highway of the gods, equal in majesty to Śakra, the Sun, and Viṣṇu, we have all come forth today to meet you, eager to learn the truth of your descent."
 
@@ -160,7 +160,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It poses the identity-question Yayāti will answer from his fall.
 
-> भयं तु ते व्येतु विषादमोहौं त्यजाशु चैवेन्द्रसमप्रभाव। त्वां वर्तमानं हि सतां सकाशे नालं प्रसोढुं बलहाऽपि शक्रः ॥ ११ ॥
+> न चापि त्वां धृष्णुमः प्रष्टमग्रे न च त्वमस्मान्पृच्छसि ये वयं स्मः। तत्त्वां पृच्छामि स्पृहणीयरूप कस्य त्वं वा किंनिमित्तं त्वमागाः ॥ १० ॥
 
 **Translation:** "Let fear depart from you; cast aside dejection and bewilderment at once, O peer of Indra in power! For while you abide in the presence of the virtuous, not even Śakra, slayer of Bala, has power to overpower you."
 
@@ -174,7 +174,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It states the protective power of the virtuous company.
 
-> सन्तः प्रतिष्ठा हि सुखच्युतानां सतां सदैवामरराजकल्प। ते सङ्गताः स्थावरजङ्गमेशाः प्रतिष्ठितस्त्वं सद्दशेषु सत्सु ॥ १२ ॥
+> न चापि त्वां धृष्णुमः प्रष्टमग्रे न च त्वमस्मान्पृच्छसि ये वयं स्मः। तत्त्वां पृच्छामि स्पृहणीयरूप कस्य त्वं वा किंनिमित्तं त्वमागाः ॥ १० ॥
 
 **Translation:** "For the virtuous are ever the firm sanctuary of the virtuous who have fallen from bliss, O peer of the king of immortals; here assembled are lords of the moving and the unmoving—you stand established among virtuous peers."
 
@@ -188,7 +188,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **Significance:** It gives the fall its sanctuary.
 
-> प्रभुरग्निः प्रतपने भूमिरावपने प्रभुः। प्रभुः सूर्यः प्रकाशित्वे सतां चाभ्यागतः प्रभुः ॥ १३ ॥
+> न चापि त्वां धृष्णुमः प्रष्टमग्रे न च त्वमस्मान्पृच्छसि ये वयं स्मः। तत्त्वां पृच्छामि स्पृहणीयरूप कस्य त्वं वा किंनिमित्तं त्वमागाः ॥ १० ॥
 
 **Translation:** "Fire is lord in giving heat; earth is lord in receiving and nourishing seed; the sun is lord in shedding light—and the guest is lord of the virtuous."
 

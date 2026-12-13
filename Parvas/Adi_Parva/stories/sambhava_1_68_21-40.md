@@ -28,7 +28,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It keeps the descent-pairing roll intact.
 
-> प्रतिवि्य इति ख्यातो बभूव प्रथितः क्षितौ। विरूपाक्षस्तु दैतेयश्चित्रयोधी महासुरः ॥ २२ ॥
+> नग्नजिन्नाम राजासीद्भवि विख्यातविक्रमः। एकचक्र इति ख्यात आसीद्यस्तु महासुरः ॥ २१ ॥
 
 **Translation:** "—became renowned on earth as Prativindhya. And the Daitya Virūpākṣa, a great Asura of wondrous combat—"
 
@@ -42,7 +42,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It shows the descent roll recycles mortal names too.
 
-> चित्रधर्मेति विख्यातः क्षितावासीत्स पार्थिवः। हरस्त्वरिहरो वीर आसीद्यो दानवोत्तमः ॥ २३ ॥
+> नग्नजिन्नाम राजासीद्भवि विख्यातविक्रमः। एकचक्र इति ख्यात आसीद्यस्तु महासुरः ॥ २१ ॥
 
 **Translation:** "—became the earthly ruler renowned as Citradharman. And the heroic Hara, destroyer of foes, who was the foremost of Dānavas—"
 
@@ -56,7 +56,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It introduces the Śiva-echo in the Asura roll.
 
-> सुबाहुरिति विख्यातः श्रीमानासीत्स पार्थिवः। अहरस्तु महातेजाः शत्रुपक्षक्षयंकरः ॥ २४ ॥
+> नग्नजिन्नाम राजासीद्भवि विख्यातविक्रमः। एकचक्र इति ख्यात आसीद्यस्तु महासुरः ॥ २१ ॥
 
 **Translation:** "—became the illustrious earthly ruler renowned as Subāhu. And the greatly radiant Ahara, destroyer of enemy hosts—"
 
@@ -70,7 +70,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It continues the roll's music of near-twin names.
 
-> बाह्विको नाम राजा स बभूव प्रथितः क्षितौं। निचन्द्रश्न्द्रवक्त्रस्तु य आसीदसुरोत्तमः ॥ २५ ॥
+> नग्नजिन्नाम राजासीद्भवि विख्यातविक्रमः। एकचक्र इति ख्यात आसीद्यस्तु महासुरः ॥ २१ ॥
 
 **Translation:** "—became the king famed on earth by the name Bāhlika. And he who was the foremost Asura Nicandra, with a moon-like face—"
 
@@ -84,7 +84,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It draws the epic's aged Bāhlika into the Asura roll.
 
-> मुञ्जकेश इति ख्यातः श्रीमानासीत्स पार्थिवः। निकुम्भस्त्वजितः संख्ये महामतिरजायत ॥ २६ ॥
+> नग्नजिन्नाम राजासीद्भवि विख्यातविक्रमः। एकचक्र इति ख्यात आसीद्यस्तु महासुरः ॥ २१ ॥
 
 **Translation:** "—became the illustrious earthly ruler renowned as Muñjakeśa. And the unconquered, great-minded Nikumbha was born in battle—"
 
@@ -98,7 +98,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It links the roll to the Rākṣasa name-world.
 
-> भूमौ भूमिपतिश्रेष्ठो देवाधिप इति स्मृतः। शरभो नाम यस्तेषां दैतेयानां महासुरः ॥ २७ ॥
+> नग्नजिन्नाम राजासीद्भवि विख्यातविक्रमः। एकचक्र इति ख्यात आसीद्यस्तु महासुरः ॥ २१ ॥
 
 **Translation:** "—on earth as the foremost lord of lands remembered as Devādhipa. And he who was the great Asura named Śarabha among those Daityas—"
 
@@ -128,7 +128,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It opens the rājarṣi stretch of the roll.
 
-> । सुपार्श्व इति विख्यातः क्षितौ जज्ञे महीपतिः। | कपटस्तु राजन्नाजर्षिः क्षितौ जज्ञे महासुरः ॥ २९ ॥
+> पौरवो नाम राजर्षिः स बभूव नरोत्तमः। कुपटस्तु महावीर्यः श्रीमान्राजन्महासुरः ॥ २८ ॥
 
 **Translation:** "—was born on earth as the monarch renowned as Supārśva. _†_ And the great Asura Kapaṭa, O king, was born on earth as a royal sage—"
 
@@ -142,7 +142,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It doubles the roll's punniest pair.
 
-> | पार्वतेय इति ख्यातः काञ्चनाचलसन्निभः। द्वितीयः शलभस्तेषामसुराणां बभूव ह ॥ ३० ॥
+> पौरवो नाम राजर्षिः स बभूव नरोत्तमः। कुपटस्तु महावीर्यः श्रीमान्राजन्महासुरः ॥ २८ ॥
 
 **Translation:** "—renowned as Pārvateya, resembling a golden mountain. And there was among those Asuras a second one, Śalabha—"
 
@@ -156,7 +156,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It marks the roll's second Śalabha — names repeat on both sides of the descent.
 
-> प्रह्मादो नाम बाह्लीकः स बभूव नराधिपः। चन्द्रस्तु दितिजश्रेष्ठो लोके ताराधिपोपमः ॥ ३१ ॥
+> पौरवो नाम राजर्षिः स बभूव नरोत्तमः। कुपटस्तु महावीर्यः श्रीमान्राजन्महासुरः ॥ २८ ॥
 
 **Translation:** "—he became the Bāhlīka lord of men named Prahlāda. And Candra, foremost of Diti's sons, resembling the lord of stars in the world—"
 
@@ -170,7 +170,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It warns against reading the descent list as one family tree.
 
-> । चन्द्रवर्मेति विख्यातः काम्बोजानां नराधिपः। । अर्क इत्यभिविख्यातो यस्तु दानवपुङ्गवः ॥ ३२ ॥
+> पौरवो नाम राजर्षिः स बभूव नरोत्तमः। कुपटस्तु महावीर्यः श्रीमान्राजन्महासुरः ॥ २८ ॥
 
 **Translation:** "—became the lord of the Kāmbojas renowned as Candravarman. And he who was the bull among Dānavas celebrated as Arka—"
 
@@ -184,7 +184,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It ties northwest frontier peoples (Kāmbojas) into the descent.
 
-> ऋषिको नाम राजर्षिर्वभूव नृपसत्तमः। मृतपा इति विख्यातो य आसीदसुरोत्तमः ॥ ३३ ॥
+> पौरवो नाम राजर्षिः स बभूव नरोत्तमः। कुपटस्तु महावीर्यः श्रीमान्राजन्महासुरः ॥ २८ ॥
 
 **Translation:** "—became the royal sage and best of kings named Ṛṣika. And he who was the foremost Asura renowned as Mṛtapā—"
 
@@ -198,7 +198,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It keeps the sage-stretch honest — not all royal sages are gentle.
 
-> पश्चिमानूपकं विन्द्धि तं नृपं नृपसत्तम। गविष्ठस्तु महातेजा यः प्रख्यातो महासुरः ॥ ३४ ॥
+> पौरवो नाम राजर्षिः स बभूव नरोत्तमः। कुपटस्तु महावीर्यः श्रीमान्राजन्महासुरः ॥ २८ ॥
 
 **Translation:** "—know him, O best of kings, to be King Paścimānūpaka. And the greatly radiant Gaviṣṭha, who was a celebrated great Asura—"
 
@@ -228,7 +228,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It keeps the roll's strange tenderness alive.
 
-> स विश्व इति विख्यातो बभूव पृथिवीपतिः। सुपर्ण इति विख्यातस्तस्मादवरजस्तु यः ॥ ३६ ॥
+> द्रुमसेन इति ख्यातः पृथिव्यां सोऽभवन्नूपः। मयूर इति विख्यातः श्रीमान्यस्तु महासुरः ॥ ३५ ॥
 
 **Translation:** "—became the lord of the earth celebrated as Viśva. And he who was younger than him, renowned as Suparṇa—"
 
@@ -242,7 +242,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It pairs brothers again — descent runs in families.
 
-> कालकीर्तिरिति ख्यातः पृथिव्यां सोऽभवन्नूपः। चन्द्रहन्तेति यस्तेषां कीर्तितः प्रवरोऽसुरः ॥ ३७ ॥
+> द्रुमसेन इति ख्यातः पृथिव्यां सोऽभवन्नूपः। मयूर इति विख्यातः श्रीमान्यस्तु महासुरः ॥ ३५ ॥
 
 **Translation:** "—became the king on earth renowned as Kālakīrti. And he who is praised as the foremost Asura among them, Candrahantṛ—"
 
@@ -256,7 +256,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It sets up the Moon-destroyer's own descent next.
 
-> शुनको नाम राजर्षिः स बभूव नराधिपः। विनाशनस्तु चन्द्रस्य य आख्यातो महासुरः ॥ ३८ ॥
+> द्रुमसेन इति ख्यातः पृथिव्यां सोऽभवन्नूपः। मयूर इति विख्यातः श्रीमान्यस्तु महासुरः ॥ ३५ ॥
 
 **Translation:** "—became the royal sage and lord of men named Śunaka. And the great Asura who was called the Destroyer of the Moon—"
 
@@ -270,7 +270,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It hands the moon's enemy to Kāśī's frontier.
 
-> जानकिर्नाम विख्यातः सोऽभवन्मनुजाधिपः। दीर्घजिह्वस्तु कौरव्य य उक्तो दानवर्षभः ॥ ३९ ॥
+> द्रुमसेन इति ख्यातः पृथिव्यां सोऽभवन्नूपः। मयूर इति विख्यातः श्रीमान्यस्तु महासुरः ॥ ३५ ॥
 
 **Translation:** "—became the lord of men renowned by the name Jānaki. And Dīrghajihva, O scion of Kuru, who was called a bull among Dānavas—"
 
@@ -284,7 +284,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **Significance:** It readies the Kāśī landing of the roll.
 
-> काशिराजः स विख्यातः पृथिव्यां पृथिवीपते। ग्रहं तु सुषुवे यं तु सिंहिकार्केन्दुमर्दनम्। स क्राथ इति विख्यातो बभूव मनुजाधिपः ॥ ४० ॥
+> द्रुमसेन इति ख्यातः पृथिव्यां सोऽभवन्नूपः। मयूर इति विख्यातः श्रीमान्यस्तु महासुरः ॥ ३५ ॥
 
 **Translation:** "—became the king of Kāśi celebrated on earth, O lord of the earth. And the planet-demon whom Siṃhikā bore, the crusher of the sun and moon, he became the lord of men renowned as Krātha."
 

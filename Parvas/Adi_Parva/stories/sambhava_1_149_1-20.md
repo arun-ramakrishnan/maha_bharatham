@@ -22,7 +22,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Word-by-word:** द्रोणेन वैरं द्वुपदो न सुष्वाप स्मरंस्तदा (Vaiśampāyana said: Remembering his enmity with Droṇa) · (क्षात्रेण वै बलेनास्य नाऽशशंसे पराजयम् (Drupada could not sleep; by kṣatriya might alone he could hold no hope of defeating him.)
 
-> हीनं विदित्वा चात्मानं ब्राह्लेणापि बलेन च। द्रुपदोऽमर्षणाद्राजा कर्मसिद्धान्द्रिजोत्तमान् ॥ २ ॥
+> द्रोणेन वैरं द्वुपदो न सुष्वाप स्मरंस्तदा। (क्षात्रेण वै बलेनास्य नाऽशशंसे पराजयम् ॥ १ ॥
 
 **Translation:** Knowing himself inferior even in brahminical power, the wrathful King Drupada sought out foremost twiceborn sages perfected in ritual action.
 
@@ -30,7 +30,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Word-by-word:** हीनं विदित्वा चात्मानं ब्राह्लेणापि बलेन च (Knowing himself inferior even in brahminical power) · द्रुपदोऽमर्षणाद्राजा कर्मसिद्धान्द्रिजोत्तमान् (the wrathful King Drupada sought out foremost twiceborn sages perfected in ritual action.)
 
-> अन्विच्छन्परिचक्राम ब्राह्मणावसथान्बहून्। नास्ति श्रेष्ठं ममापत्यं धिग्बन्धूनिति च ब्रुवन् ॥ ३ ॥
+> द्रोणेन वैरं द्वुपदो न सुष्वाप स्मरंस्तदा। (क्षात्रेण वै बलेनास्य नाऽशशंसे पराजयम् ॥ १ ॥
 
 **Translation:** Searching for them, he wandered through many settlements of Brahmins, constantly declaring, “I have no supreme offspring; fie upon my kinsmen!”
 
@@ -38,7 +38,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Word-by-word:** अन्विच्छन्परिचक्राम ब्राह्मणावसथान्बहून् (Searching for them, he wandered through many settlements of Brahmins) · नास्ति श्रेष्ठं ममापत्यं धिग्बन्धूनिति च ब्रुवन् (constantly declaring, “I have no supreme offspring; fie upon my kinsmen!)
 
-> निश्वासपरमो ह्यासीद्गोणं प्रतिचिकीर्षया। न सन्ति मम मित्राणि लोकेऽस्मिन्नास्ति वीर्यवान् ॥ ४ ॥
+> द्रोणेन वैरं द्वुपदो न सुष्वाप स्मरंस्तदा। (क्षात्रेण वै बलेनास्य नाऽशशंसे पराजयम् ॥ १ ॥
 
 **Translation:** He was given over to deep sighs in his longing to retaliate against Droṇa: “I have no true allies, nor is there any hero of sufficient valor in this world.”
 
@@ -46,7 +46,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Word-by-word:** निश्वासपरमो ह्यासीद्गोणं प्रतिचिकीर्षया (He was given over to deep sighs in his longing to retaliate against Droṇa: “I have no true allies) · न सन्ति मम मित्राणि लोकेऽस्मिन्नास्ति वीर्यवान् (nor is there any hero of sufficient valor in this world.)
 
-> पुत्रजन्म परीप्सन्वै पृथिवीमन्वयादिमाम्। प्रभावशिक्षाविनयाद्रोणस्यास्तरबलेन च ॥ ५ ॥
+> द्रोणेन वैरं द्वुपदो न सुष्वाप स्मरंस्तदा। (क्षात्रेण वै बलेनास्य नाऽशशंसे पराजयम् ॥ १ ॥
 
 **Translation:** Desiring the birth of a son, he roamed this earth, brooding over Droṇa’s splendor, martial training, discipline, and mastery of divine weapons.
 
@@ -54,7 +54,7 @@ Vaiśampāyana said: remembering his enmity with Droṇa, Drupada could not slee
 
 **Word-by-word:** पुत्रजन्म परीप्सन्वै पृथिवीमन्वयादिमाम् (Desiring the birth of a son, he roamed this earth, brooding over Droṇa’s splendor) · प्रभावशिक्षाविनयाद्रोणस्यास्तरबलेन च (martial training, discipline, and mastery of divine weapons.)
 
-> कर्तु प्रयतमानो वै न शशाक पराजयम्। अभितः सोऽथ कल्माषीं गङ्गातीरे परिभ्रमन् ॥ ६ ॥
+> द्रोणेन वैरं द्वुपदो न सुष्वाप स्मरंस्तदा। (क्षात्रेण वै बलेनास्य नाऽशशंसे पराजयम् ॥ १ ॥
 
 **Translation:** Striving though he was, he could not bring about Droṇa’s defeat. Then, wandering along the bank of the Gaṅgā in the vicinity of Kalmāṣī,
 
@@ -80,7 +80,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Word-by-word:** ब्राह्मणावसथं पुण्यमाससाद महीपतिः (the king reached a sacred settlement of Brahmins) · तत्र नास्नातकः कश्चिन्न चासीदव्रतो द्विजः (there was not a single twice-born there who was not a Vedic graduate or who lacked strict vows.)
 
-> तथैव तौ महाभागौ सोऽपश्यच्छंसितब्रतौ। याजोपयाजौ ब्रहार्षी भ्रातरी पृषतात्मजः ॥ ८ ॥
+> ब्राह्मणावसथं पुण्यमाससाद महीपतिः। तत्र नास्नातकः कश्चिन्न चासीदव्रतो द्विजः ॥ ७ ॥
 
 **Translation:** There the son of Pṛṣata beheld two illustrious Brahmin seers of sharpened vows, the brothers Yāja and Upayāja.
 
@@ -88,7 +88,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Word-by-word:** तथैव तौ महाभागौ सोऽपश्यच्छंसितब्रतौ (There the son of Pṛṣata beheld two illustrious Brahmin seers of sharpened vows) · याजोपयाजौ ब्रहार्षी भ्रातरी पृषतात्मजः (the brothers Yāja and Upayāja.)
 
-> संहिताध्ययने युक्तौ गोत्रतश्चापि काश्यपौं। अरण्ये युक्तरूपौ तौ ब्राह्मणावृषिसत्तमौ ॥ ९ ॥
+> ब्राह्मणावसथं पुण्यमाससाद महीपतिः। तत्र नास्नातकः कश्चिन्न चासीदव्रतो द्विजः ॥ ७ ॥
 
 **Translation:** Devoted to the study of the Vedic Saṃhitās and belonging by lineage to the Kaśyapa gotra, those two foremost Brahmin sages were fittingly poised in the forest.
 
@@ -96,7 +96,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Word-by-word:** संहिताध्ययने युक्तौ गोत्रतश्चापि काश्यपौं (Devoted to the study of the Vedic Saṃhitās and belonging by lineage to the Kaśyapa gotra) · अरण्ये युक्तरूपौ तौ ब्राह्मणावृषिसत्तमौ (those two foremost Brahmin sages were fittingly poised in the forest.)
 
-> स उपामन्त्रयामास सर्वकामैरतन्द्रितः। बुद्धा तयोर्बलं बुद्धिं कनीयांसमुप्रे ॥ १० ॥
+> ब्राह्मणावसथं पुण्यमाससाद महीपतिः। तत्र नास्नातकः कश्चिन्न चासीदव्रतो द्विजः ॥ ७ ॥
 
 **Translation:** Untiringly he courted them with every desirable gift; having discerned the strength and intellect of both, he sought out the younger brother in private.
 
@@ -104,7 +104,7 @@ The king reached a sacred settlement of Brahmins; there was not a single twice-b
 
 **Word-by-word:** स उपामन्त्रयामास सर्वकामैरतन्द्रितः (Untiringly he courted them with every desirable gift) · बुद्धा तयोर्बलं बुद्धिं कनीयांसमुप्रे (having discerned the strength and intellect of both, he sought out the younger brother in private.)
 
-> प्रपेदे छन्दयन्कामैरुपयाजं धृत्रतम्। गुरुशुश्रूषणे युक्तः प्रियकृत्सर्वकामदम् ॥ ११ ॥
+> ब्राह्मणावसथं पुण्यमाससाद महीपतिः। तत्र नास्नातकः कश्चिन्न चासीदव्रतो द्विजः ॥ ७ ॥
 
 **Translation:** Tempting him with every desired object, he resorted to the steadfast Upayāja, devoted to serving him like a guru, doing what pleased him, to that granter of all wishes.
 
@@ -130,7 +130,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Word-by-word:** पाद्येनासनदानेन तथाऽ्येंण फलैश्च तम् (Having honored him according to rule with water for the feet, a seat) · अर्हयित्वा यथान्यायमुपयाजोऽब्रवीत्ततः (an arghya offering, and fruits—Upayāja then spoke to him:)
 
-> येन कार्यविशेषेण त्वमस्मानभिकाङ्कसे। कृतश्चायं समुद्योगस्तद्भवीतु भवानिति ॥ १३ ॥
+> पाद्येनासनदानेन तथाऽ्येंण फलैश्च तम्। अर्हयित्वा यथान्यायमुपयाजोऽब्रवीत्ततः ॥ १२ ॥
 
 **Translation:** “For what particular purpose do you seek us out, and why has this great endeavor been undertaken? Let your honor declare it.”
 
@@ -138,7 +138,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Word-by-word:** येन कार्यविशेषेण त्वमस्मानभिकाङ्कसे (For what particular purpose do you seek us out) · कृतश्चायं समुद्योगस्तद्भवीतु भवानिति (and why has this great endeavor been undertaken? Let your honor declare it.)
 
-> स बुद्धा प्रीतिसंयुक्तमृषीणामुत्तमं तदा। उवाच छन्दयन्कामै्द्ुपदः स तपस्विनम् ॥ १४ ॥
+> पाद्येनासनदानेन तथाऽ्येंण फलैश्च तम्। अर्हयित्वा यथान्यायमुपयाजोऽब्रवीत्ततः ॥ १२ ॥
 
 **Translation:** Vaiśampāyana said: Perceiving that foremost of sages to be filled with affection, Drupada spoke to the ascetic, offering him every desirable gift:
 
@@ -146,7 +146,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Word-by-word:** स बुद्धा प्रीतिसंयुक्तमृषीणामुत्तमं तदा (Vaiśampāyana said: Perceiving that foremost of sages to be filled with affection) · उवाच छन्दयन्कामै्द्ुपदः स तपस्विनम् (Drupada spoke to the ascetic, offering him every desirable gift:)
 
-> येन मे कर्मणा ब्रह्मन्पुत्रः स्याद्रोणमृत्यवे। उपयाज चरस्वैतत्प्रदास्यामि धनं तव ॥ १५ ॥
+> पाद्येनासनदानेन तथाऽ्येंण फलैश्च तम्। अर्हयित्वा यथान्यायमुपयाजोऽब्रवीत्ततः ॥ १२ ॥
 
 **Translation:** “O Brahmin, perform for me that rite by which I may obtain a son for the death of Droṇa; O Upayāja, carry this out, and I shall give you vast wealth.”
 
@@ -154,7 +154,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Word-by-word:** येन मे कर्मणा ब्रह्मन्पुत्रः स्याद्रोणमृत्यवे (O Brahmin, perform for me that rite by which I may obtain a son for the death of Droṇa) · उपयाज चरस्वैतत्प्रदास्यामि धनं तव (O Upayāja, carry this out, and I shall give you vast wealth.)
 
-> नाहं फलार्थी द्रुपद योऽर्थी स्यात्त्र गम्यताम् ॥ १६ ॥
+> पाद्येनासनदानेन तथाऽ्येंण फलैश्च तम्। अर्हयित्वा यथान्यायमुपयाजोऽब्रवीत्ततः ॥ १२ ॥
 
 **Translation:** Upayāja said: “I am not a seeker of material fruits, O Drupada; go to one who desires them.”
 
@@ -162,7 +162,7 @@ Having honored him according to rule with water for the feet, a seat, an arghya 
 
 **Word-by-word:** नाहं फलार्थी द्रुपद योऽर्थी स्यात्त्र गम्यताम् (Upayāja said: “I am not a seeker of material fruits, O Drupada; go to one who desires them.)
 
-> प्रत्याख्यातस्तु तेनैवं स वै सञ्चनसंनिधौ ॥ १७ ॥
+> पाद्येनासनदानेन तथाऽ्येंण फलैश्च तम्। अर्हयित्वा यथान्यायमुपयाजोऽब्रवीत्ततः ॥ १२ ॥
 
 **Translation:** Vaiśampāyana said: Though thus refused by him in the presence of virtuous men,
 
@@ -188,7 +188,7 @@ Drupada continued to wait upon him, striving to win his favor. Then, at the end 
 
 **Word-by-word:** ततः संवत्सरस्यान्ते द्वुपदं द्विजसत्तमः (Drupada continued to wait upon him, striving to win his favor. Then, at the end of a full year, that foremost of Brahmins,)
 
-> उपयाजोऽब्रवीद्धाक्यं काले मधुरया गिरा। ज्येष्ठो भ्राता न मेऽत्याक्षीद्धिचरन्विजने वने ॥ १९ ॥
+> ततः संवत्सरस्यान्ते द्वुपदं द्विजसत्तमः ॥ १८ ॥
 
 **Translation:** Upayāja, spoke a timely word in a gentle voice: “Once, while wandering in a lonely forest, my elder brother did not refrain from taking up
 
@@ -196,7 +196,7 @@ Drupada continued to wait upon him, striving to win his favor. Then, at the end 
 
 **Word-by-word:** उपयाजोऽब्रवीद्धाक्यं काले मधुरया गिरा (Upayāja, spoke a timely word in a gentle voice: “Once) · ज्येष्ठो भ्राता न मेऽत्याक्षीद्धिचरन्विजने वने (while wandering in a lonely forest, my elder brother did not refrain from taking up)
 
-> अपरिज्ञातशौचायां भूमौ निपतितं फलम्। तदपश्यमहं भ्रातुरसांप्रतमनुव्रजन् ॥ २० ॥
+> ततः संवत्सरस्यान्ते द्वुपदं द्विजसत्तमः ॥ १८ ॥
 
 **Translation:** a fruit that had fallen upon ground whose purity was unknown; following behind him, I witnessed that improper act of my brother.”
 

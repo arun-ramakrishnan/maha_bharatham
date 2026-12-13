@@ -28,7 +28,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It launches the search.
 
-> त्वरया निर्ययौ दुःखान्मार्गमाणः सुतां वने। दष्ट्ा दुहितरं काव्यो देवयानीं ततो वने ॥ ४२ ॥
+> शर्मिष्ठया महाभाग दुहित्रा वृषपर्वणः। श्रुत्वा दुहितरं काव्यस्तत्र शर्मिष्ठया हताम् ॥ ४१ ॥
 
 **Translation:** "Kāvya hurried forth in grief, searching for his daughter in the forest. Then, beholding his daughter Devayānī in the forest,"
 
@@ -42,7 +42,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It brings him to her.
 
-> बाहुभ्यां संपरिष्वज्य दुःखितो वाक्यमब्रवीत्। आत्मदोषैर्नियच्छन्ति सर्वे दुःखसुखे जनाः ॥ ४३ ॥
+> शर्मिष्ठया महाभाग दुहित्रा वृषपर्वणः। श्रुत्वा दुहितरं काव्यस्तत्र शर्मिष्ठया हताम् ॥ ४१ ॥
 
 **Translation:** "he clasped her in his arms and, filled with sorrow, spoke these words: ‘Through their own faults all people bring upon themselves both sorrow and joy;'"
 
@@ -56,7 +56,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It sets the consolation's frame.
 
-> मन्ये दुश्वरितं तेऽस्ति यस्येयं निष्कृतिः कृता ॥ ४४ ॥
+> शर्मिष्ठया महाभाग दुहित्रा वृषपर्वणः। श्रुत्वा दुहितरं काव्यस्तत्र शर्मिष्ठया हताम् ॥ ४१ ॥
 
 **Translation:** "I think there must be some past misdeed of yours, of which this is the expiation.”"
 
@@ -86,7 +86,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It opens the deposition.
 
-> शर्मिष्ठया यदुक्ताऽस्मि दुहित्रा वृषपर्वणः। सत्यं किलैतत्सा प्राह दैत्यानामसि गायनः ॥ ४६ ॥
+> निष्कृतिमेंऽस्तु वा मास्तु शृणुष्वावहितो मम ॥ ४५ ॥
 
 **Translation:** "‘Hear what was said to me by Śarmiṣṭhā, the daughter of Vṛṣaparvan! She declared it to be the truth that you are merely a hired singer of the Daityas!’"
 
@@ -100,7 +100,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It states the grievance's public form.
 
-> एवं हि मे कथयति शर्मिष्ठा वार्षपर्वणी। वचनं तीक्ष्णपरुषं क्रोधरक्तेक्षणा भृशम् ॥ ४७ ॥
+> निष्कृतिमेंऽस्तु वा मास्तु शृणुष्वावहितो मम ॥ ४५ ॥
 
 **Translation:** "‘Thus indeed did Śarmiṣṭhā, Vṛṣaparvan’s daughter, speak to me — words sharp and harsh, her eyes intensely reddened with wrath:'"
 
@@ -114,7 +114,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It frames the quoted insult.
 
-> स्तुवतो दुहिता नित्यं याचतः प्रतिगृह्वतः। अहं तु स्तूयमानस्य ददतोऽप्रतिगृह्मतः ॥ ४८ ॥
+> निष्कृतिमेंऽस्तु वा मास्तु शृणुष्वावहितो मम ॥ ४५ ॥
 
 **Translation:** "‘You are the daughter of one who always praises, begs, and accepts gifts, whereas I am the daughter of one who is praised, who gives, and never accepts gifts!’"
 
@@ -128,7 +128,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It enters the insult into evidence.
 
-> इदं मामाह शर्मिष्ठा दुहिता वृषपर्वणः। क्रोधसंरक्तनयना दर्पपूर्णा पुनः पुनः ॥ ४९ ॥
+> निष्कृतिमेंऽस्तु वा मास्तु शृणुष्वावहितो मम ॥ ४५ ॥
 
 **Translation:** "‘This did Śarmiṣṭhā, the daughter of Vṛṣaparvan, say to me again and again, her eyes inflamed with anger and filled with arrogance.'"
 
@@ -142,7 +142,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It aggravates the charge.
 
-> यद्यहं स्तुवतस्तात दुहिता प्रतिगृह्गतः। प्रसादयिष्ये शर्मिष्ठामित्युक्ता तु सखी मया ॥ ५० ॥
+> निष्कृतिमेंऽस्तु वा मास्तु शृणुष्वावहितो मम ॥ ४५ ॥
 
 **Translation:** "‘If indeed, O father, I am the daughter of a praiser and receiver of gifts, then I shall go and propitiate Śarmiṣṭhā — so I told my companion!’"
 
@@ -156,7 +156,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It establishes her restraint.
 
-> उक्ताप्येवं भृशं मां सा निगृह्य विजने वने। कूपे प्रक्षेपयामास प्रक्षिप्य गृहमागमत् ॥ ५१ ॥
+> निष्कृतिमेंऽस्तु वा मास्तु शृणुष्वावहितो मम ॥ ४५ ॥
 
 **Translation:** "‘Even after I spoke thus, she seized me roughly in the lonely forest, threw me into a well, and having cast me in, returned home!’"
 
@@ -186,7 +186,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It reverses the charge.
 
-> वृषपर्वैव तद्धेद शक्रो राजा च नाहुषः। अचिन्त्यं ब्रह्म निर्दछन्द्धमैश्वरं हि बलं मम ॥ ५३ ॥
+> स्तुवतो दुहिता न त्वं याचतः प्रतिगृह्मतः। अस्तोतुः स्तूयमानस्य दुहिता देवयान्यसि ॥ ५२ ॥
 
 **Translation:** "‘Vṛṣaparvan himself knows this, as do Śakra and King Nāhuṣa: for my power is the inconceivable, non-dual, sovereign Brahman!’"
 
@@ -200,7 +200,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It grounds the vindication in testimony.
 
-> जानामि जीविनीं विद्यां लोकेस्मिज्शाश्वतीं घ्रुवम्। मृतः संजीवते जन्तुर्यया कमललोचने ॥ ५४ ॥
+> स्तुवतो दुहिता न त्वं याचतः प्रतिगृह्मतः। अस्तोतुः स्तूयमानस्य दुहिता देवयान्यसि ॥ ५२ ॥
 
 **Translation:** "‘I know the eternal life-giving lore in this world, assuredly, by which a dead creature is restored to life, O lotus-eyed one.'"
 
@@ -214,7 +214,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It states his power's headline.
 
-> कत्थनं स्वगुणानां च कृत्वा तप्यति सञ्जनः। ततो वक्तुमशक्तोऽस्मित्वं मे जानासि यद्धलम् ॥ ५५ ॥
+> स्तुवतो दुहिता न त्वं याचतः प्रतिगृह्मतः। अस्तोतुः स्तूयमानस्य दुहिता देवयान्यसि ॥ ५२ ॥
 
 **Translation:** "‘Yet a good man feels pained when boasting of his own virtues; therefore I am unable to speak further — you yourself know what my power is.'"
 
@@ -228,7 +228,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It pivots from power to forgiveness.
 
-> तस्मादुत्तिष्ठ गच्छामः स्वगृहं कुलनन्दिनि। क्षमां कृत्वा विशालाक्षि क्षमासारा हि साधवः ॥ ५६ ॥
+> स्तुवतो दुहिता न त्वं याचतः प्रतिगृह्मतः। अस्तोतुः स्तूयमानस्य दुहिता देवयान्यसि ॥ ५२ ॥
 
 **Translation:** "‘Therefore arise, O delight of our lineage, let us return to our own home; practice forbearance, O wide-eyed one, for the righteous have forgiveness as their essence.'"
 
@@ -242,7 +242,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It states the counsel she will refuse.
 
-> यच्च किंचित्सर्वगतं भूमौ वा यदि वा दिवि। तस्याहमीश्वरो नित्यं तुष्टेनोक्तः स्वयंभुवा ॥ ५७ ॥
+> स्तुवतो दुहिता न त्वं याचतः प्रतिगृह्मतः। अस्तोतुः स्तूयमानस्य दुहिता देवयान्यसि ॥ ५२ ॥
 
 **Translation:** "‘Whatever exists pervading everything, whether on earth or in heaven, of all that I have been declared the eternal lord by the pleased Self-Born.'"
 
@@ -256,7 +256,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It completes the self-portrait.
 
-> अहं जलं विमुञ्चामि प्रजानां हितकाम्यया। पुष्णाम्यौषधयः सर्वा इति सत्यं ब्रवीमि ते ॥ ५८ ॥
+> स्तुवतो दुहिता न त्वं याचतः प्रतिगृह्मतः। अस्तोतुः स्तूयमानस्य दुहिता देवयान्यसि ॥ ५२ ॥
 
 **Translation:** "‘It is I who release the waters for the welfare of all creatures, and I who nourish all the herbs — this is the truth I tell you!’"
 
@@ -270,7 +270,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **Significance:** It closes the vindication at cosmic scale.
 
-> एवं विषादमापन्नां मन्युना संप्रपीडिताम्। वचनैर्मधुरैः श्रक्ष्णैः सान्त्वयामास तां पिता ॥ ५९ ॥
+> स्तुवतो दुहिता न त्वं याचतः प्रतिगृह्मतः। अस्तोतुः स्तूयमानस्य दुहिता देवयान्यसि ॥ ५२ ॥
 
 **Translation:** "Thus, as she was plunged in dejection and tormented by wrath, her father consoled her with sweet and soothing words."
 

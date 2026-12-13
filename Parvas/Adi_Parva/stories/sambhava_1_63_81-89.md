@@ -28,7 +28,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **Significance:** It completes the progeny list.
 
-> विराटस्य दुहितरमुत्तरां नामाभिमन्युरुपयेमे। तस्यामस्य परासुर्गभोऽजायत
+> ततो मणलूरुपतिकन्यायां चित्राङ्गदायामर्जुनः पुत्रमुत्पादयामास बभ्चुवाहनं नाम। १ एते त्रयोदश पुत्राः पाण्डवानाम् ॥ ८१ ॥
 
 **Translation:** "Abhimanyu married Uttarā by name, the daughter of Virāṭa; in her was born to him a lifeless child."
 
@@ -42,7 +42,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **Significance:** It sets up the famous revival.
 
-> तमुत्सङ्गे प्रतिजग्राह पृथा नियोगात्पुरुषोत्तमस्य। षाण्मासिकं गर्भमहं जीवयामि पादस्पर्शादिति वासुदेव उवाच
+> ततो मणलूरुपतिकन्यायां चित्राङ्गदायामर्जुनः पुत्रमुत्पादयामास बभ्चुवाहनं नाम। १ एते त्रयोदश पुत्राः पाण्डवानाम् ॥ ८१ ॥
 
 **Translation:** "Pṛthā received him upon her lap at the command of the Supreme Person; Vāsudeva declared, ‘By the touch of my foot I shall revive this six-month child!’"
 
@@ -56,7 +56,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **Significance:** It shows Kṛṣṇa's saving role for the dynasty.
 
-> । अहं जीवयामि कुमारमनन्तवीर्यं जात एवायमजायत। | अभिमन्योः सत्येन चेयं पृथिवी धारयत्विति वासुदेवस्य पादस्पर्शात्सजीवोऽजायत। | नाम तस्याकरोत्सुभद्रा
+> ततो मणलूरुपतिकन्यायां चित्राङ्गदायामर्जुनः पुत्रमुत्पादयामास बभ्चुवाहनं नाम। १ एते त्रयोदश पुत्राः पाण्डवानाम् ॥ ८१ ॥
 
 **Translation:** "‘I revive this boy of boundless prowess—he is born indeed!’ Saying ‘By the truth of Abhimanyu may this earth uphold him,’ through the touch of Vāsudeva's foot he came to life; and Subhadrā gave him his name:"
 
@@ -70,7 +70,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **Significance:** It explains the name Parikṣit.
 
-> परिक्षीणे कुले जात उत्तरायां परंतपः। | परिक्षिदभवत्तस्मात्सौभद्रात्तु यशस्विनः
+> ततो मणलूरुपतिकन्यायां चित्राङ्गदायामर्जुनः पुत्रमुत्पादयामास बभ्चुवाहनं नाम। १ एते त्रयोदश पुत्राः पाण्डवानाम् ॥ ८१ ॥
 
 **Translation:** "Because that scorcher of foes was born in Uttarā when the dynasty was wasted away, therefore the son of Subhadrā's illustrious son became Parikṣit."
 
@@ -84,7 +84,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **Significance:** He will be the epic's frame-king's father.
 
-> परीक्षित्तु खलु भद्रवतीं नामोपयेमे। तस्यां तत्र भवाञ्चनमेजयः
+> ततो मणलूरुपतिकन्यायां चित्राङ्गदायामर्जुनः पुत्रमुत्पादयामास बभ्चुवाहनं नाम। १ एते त्रयोदश पुत्राः पाण्डवानाम् ॥ ८१ ॥
 
 **Translation:** "Parikṣit indeed married Bhadravatī by name; in her was born Your Honour, Janamejaya."
 
@@ -98,7 +98,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **Significance:** It reaches the epic's frame-listener.
 
-> जनमेजयात्तु भवतः खलु वपुष्टमायां पुत्रौी द्वौ शतानीकः शङ्कुकर्णश्च
+> ततो मणलूरुपतिकन्यायां चित्राङ्गदायामर्जुनः पुत्रमुत्पादयामास बभ्चुवाहनं नाम। १ एते त्रयोदश पुत्राः पाण्डवानाम् ॥ ८१ ॥
 
 **Translation:** "From Your Honour Janamejaya, in Vapuṣṭamā, were born two sons: Śatānīka and Śaṅkukarṇa."
 
@@ -112,7 +112,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **Significance:** It extends the line to the listener's sons.
 
-> शतानीकस्तु खलु वैदेहीमुपयेमे। तस्यामस्य जज्ञे पुत्रोऽश्वमेधदत्तः
+> ततो मणलूरुपतिकन्यायां चित्राङ्गदायामर्जुनः पुत्रमुत्पादयामास बभ्चुवाहनं नाम। १ एते त्रयोदश पुत्राः पाण्डवानाम् ॥ ८१ ॥
 
 **Translation:** "Śatānīka indeed married a princess of Videha; in her was born to him a son, Aśvamedhadatta."
 
@@ -126,7 +126,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **Significance:** It closes the Pāṇḍava line's roster.
 
-> इत्येष पूरोर्वंशस्तु पाण्डवानां च कीर्तितः। पूरोर्वंशमिमं श्रुत्वा सर्वपापैः प्रमुच्यते
+> ततो मणलूरुपतिकन्यायां चित्राङ्गदायामर्जुनः पुत्रमुत्पादयामास बभ्चुवाहनं नाम। १ एते त्रयोदश पुत्राः पाण्डवानाम् ॥ ८१ ॥
 
 **Translation:** "Thus has this lineage of Pūru and of the Pāṇḍavas been proclaimed; having heard this lineage of Pūru, one is released from all sins."
 

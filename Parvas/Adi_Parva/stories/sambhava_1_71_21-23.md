@@ -28,7 +28,7 @@ Having thus spoken to Devayānī, Kaca, best of the twice-born, goes swiftly to 
 
 **Significance:** It closes the sojourn.
 
-> तमागतमभिप्रेक्ष्य देवा इन्द्रपुरोगमाः। बृहस्पतिं सभाज्येदं कचं वचनमब्रुवन् ॥ २२ ॥
+> एवमुक्त्वा द्विजश्रेष्ठो देवयानीं कचस्तदा। त्रिदशेशालयं शीघ्रं जगाम द्विजसत्तमः ॥ २१ ॥
 
 **Translation:** "Seeing him returned, the gods with Indra at their head paid honor to Bṛhaspati and addressed these words to Kaca:"
 
@@ -42,7 +42,7 @@ Having thus spoken to Devayānī, Kaca, best of the twice-born, goes swiftly to 
 
 **Significance:** It stages the ratification.
 
-> यत्वयास्मद्द्धितं कर्म कृतं वै परमाद्भुतम्। न ते यशः प्रणशिता भागभाक्च भविष्यसि ॥ २३ ॥
+> एवमुक्त्वा द्विजश्रेष्ठो देवयानीं कचस्तदा। त्रिदशेशालयं शीघ्रं जगाम द्विजसत्तमः ॥ २१ ॥
 
 **Translation:** "The gods said: ‘Because you have accomplished this supremely wondrous deed for our welfare, your fame shall never perish, and you shall become a sharer in the sacrificial offerings!’"
 

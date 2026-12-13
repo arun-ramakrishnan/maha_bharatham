@@ -28,7 +28,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It stages the ascent that the coming fall will reverse.
 
-> देवलोकं ब्रह्मलोकं संचरन्पुण्यकृद्धशी। अवसत्पृथिवीपालो दीर्घकालमिति श्रुतिः ॥ २ ॥
+> स्वर्गतः स तु राजेन्द्रो निवसन्देववेश्मनि। पूजितस्रिदशैः साध्यैर्मरुद्धिर्वसुभिस्तथा ॥ १ ॥
 
 **Translation:** "Moving freely between the world of the gods and the realm of Brahmā, self-mastered and rich in merit, the protector of the earth abode there for a long age—so runs the sacred tradition."
 
@@ -42,7 +42,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It extends Yayāti's tenure in heaven before the audit begins.
 
-> स कदाचिन्नुपश्रेष्ठो ययातिः शक्रमागमत्। कथान्ते तत्र शक्रेण स पृष्टः पृथिवीपतिः ॥ ३ ॥
+> स्वर्गतः स तु राजेन्द्रो निवसन्देववेश्मनि। पूजितस्रिदशैः साध्यैर्मरुद्धिर्वसुभिस्तथा ॥ १ ॥
 
 **Translation:** "Once that noblest of monarchs, Yayāti, went to wait upon Śakra; and at the close of their converse there, the lord of earth was questioned by Śakra."
 
@@ -56,7 +56,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It sets the question that frames Yayāti's whole teaching.
 
-> यदा स पूरुस्तव रूपेण राजञ्जरां गृहीत्वा प्रचचार भूमौ। तदा च राज्यं संप्रदायैव तस्मै त्वया किमुक्तः कथयेह सत्यम् ॥ ४ ॥
+> स्वर्गतः स तु राजेन्द्रो निवसन्देववेश्मनि। पूजितस्रिदशैः साध्यैर्मरुद्धिर्वसुभिस्तथा ॥ १ ॥
 
 **Translation:** "Śakra said: When Pūru, O king, taking on your decrepitude in your very guise, walked the earth, and you conferred the sovereignty upon him—what counsel did you speak to him? Tell me the truth here."
 
@@ -86,7 +86,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It restates the partition that the counsel explains.
 
-> न च कुर्यान्नरो दैन्यं शाठ्यं क्रोधं तथैव च। जैह्म्यं च मत्सरं वैरं सर्वत्रेदं न कारयेत् ॥ ६ ॥
+> गङ्गायमुनयोर्मध्ये कृत्स्रोयं विषयस्तव। मध्ये पृथिव्यास्त्वं राजा भ्रातरोऽन्त्याधिपास्तव ॥ ५ ॥
 
 **Translation:** "A man must never indulge in abjectness, guile, wrath, crookedness, malice, or enmity; nowhere should he bring any of these into being."
 
@@ -100,7 +100,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It establishes the counsel's grammar of un-doing.
 
-> मातरं पितरं ज्येष्ठं विद्धांसं च तपोधनम्। क्षमावन्तं च राजेन्द्र नावमन्येत बुद्धिमान् ॥ ७ ॥
+> गङ्गायमुनयोर्मध्ये कृत्स्रोयं विषयस्तव। मध्ये पृथिव्यास्त्वं राजा भ्रातरोऽन्त्याधिपास्तव ॥ ५ ॥
 
 **Translation:** "A wise lord of kings must never disdain his mother, his father, an elder, a learned sage, one rich in austerity, or a man endowed with forbearance."
 
@@ -114,7 +114,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It binds the heir's conduct toward those above him.
 
-> शक्तस्तु क्षमते नित्यमशक्तः क्रुध्यते नरः। दुर्जनः सुजनं द्रेष्टि दुर्बलो बलवत्तरम् ॥ ८ ॥
+> गङ्गायमुनयोर्मध्ये कृत्स्रोयं विषयस्तव। मध्ये पृथिव्यास्त्वं राजा भ्रातरोऽन्त्याधिपास्तव ॥ ५ ॥
 
 **Translation:** "The strong man ever practices forbearance, whereas the weak man gives way to rage; the wicked man hates the virtuous, and the weak envies the stronger."
 
@@ -144,7 +144,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It extends the psychology from strength to every register of deficiency.
 
-> निर्गुणो गुणवन्तं च पुत्रैतत्कलिलक्षणम्। विपरीतं च राजेन्द्र एतेषु कृतलक्षणम् ॥ १० ॥
+> रूपवन्तमरूपी च धनवन्तं च निर्धनः। अकर्मी कर्मिणं द्वेष्टि धार्मिकं च नधार्मिकः ॥ ९ ॥
 
 **Translation:** "The virtueless hates the virtuous—O son, this is the mark of the Kali age; and the reverse among all these, O lord of kings, is the mark of the Kṛta age."
 
@@ -158,7 +158,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It lifts the counsel into a philosophy of history.
 
-> ब्राह्मणो वाथ वा राजा वैश्यो वा शुद्र एव वा। प्रशस्तेषु प्रसक्ताश्चेतप्रशस्यन्ते यशस्विनः ॥ ११ ॥
+> रूपवन्तमरूपी च धनवन्तं च निर्धनः। अकर्मी कर्मिणं द्वेष्टि धार्मिकं च नधार्मिकः ॥ ९ ॥
 
 **Translation:** "Whether Brāhmaṇa or king, Vaiśya or Śūdra—those who devote themselves to worthy deeds are praised and win lasting renown."
 
@@ -172,7 +172,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It states the counsel's universal standard.
 
-> तस्मात्प्रशस्ते राजेन्द्र नरः सक्तमना भवेत्। अलोकज्ञा ह्यप्रशस्ता भ्रातरस्ते ह्यबुन्द्धयः ॥ १२ ॥
+> रूपवन्तमरूपी च धनवन्तं च निर्धनः। अकर्मी कर्मिणं द्वेष्टि धार्मिकं च नधार्मिकः ॥ ९ ॥
 
 **Translation:** "Therefore, O lord of kings, a man should keep his mind steadfastly fixed upon what is praiseworthy; ignorant of the world's ways, uncommendable, and lacking wisdom were your brothers."
 
@@ -202,7 +202,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It closes the remembered counsel's account of the brothers.
 
-> त्वं हि धर्मविदो राजन्कत्थसे धर्मुत्तमम्। कथयस्व पुनर्मेऽद्य लोकवृत्तान्तमुत्तमम् ॥ १४ ॥
+> अन्त्याधिपतयः सर्वे ह्यभवन्गुरुशासनात् ॥ १३ ॥
 
 **Translation:** "Indra said: You indeed, O king, are foremost among knowers of dharma, and you proclaim the highest dharma; tell me further today the noblest rule of worldly conduct."
 
@@ -216,7 +216,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It prompts the second, general teaching.
 
-> अक्रोधनः क्रोधनेभ्यो विशिष्टस्तथा तितिक्षुरतितिक्षोर्विशिष्टः। अमानुषेभ्यो मानुषाश्च प्रधाना विद्धांस्तथैवाविदुषः प्रधानः ॥ १५ ॥
+> अन्त्याधिपतयः सर्वे ह्यभवन्गुरुशासनात् ॥ १३ ॥
 
 **Translation:** "Yayāti said: The unangry man is superior to the wrathful, and the forbearing is superior to the unforbearing; humans stand foremost over non-humans, and likewise the wise man stands foremost over the ignorant."
 
@@ -230,7 +230,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It states the hierarchy of forbearance that the next verses unpack.
 
-> आक्रुष्यमानो नाक्रोशेन्मन्युरेव तितिक्षतः। आक्रोष्टारं निर्दहति सुकृतं चास्य विन्दति ॥ १६ ॥
+> अन्त्याधिपतयः सर्वे ह्यभवन्गुरुशासनात् ॥ १३ ॥
 
 **Translation:** "Reviled, one should not revile in return; the very indignation of the forbearing man burns up the reviler and wins for him that reviler's accumulated merit."
 
@@ -260,7 +260,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It first forbids wounding speech outright.
 
-> अरुन्तुदं पुरुषं तीक्ष्णवाचं वाक्कण्टकैर्वितुदन्तं मनुष्यान्। विद्यादलक्ष्मीकतमं जनानां मुखे निबन्द्धां निर्तिं वहन्तम् ॥ १८ ॥
+> नारुन्तुदः स्यान्न नृशंसवादी न हीनतः परमभ्याददीत। ययाऽस्य वाचा पर उद्धिजेत न तां वदेद्वुशतीं पापलोक्याम् ॥ १७ ॥
 
 **Translation:** "A man who probes raw wounds, sharp of tongue, goring mortals with thorn-like words—know him to be the most luckless of men, bearing Nirṛti, the deity of perdition, bound upon his very mouth."
 
@@ -274,7 +274,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It brands wounding speech as self-destroying.
 
-> सद्भिः पुरस्तादभिपूजितः स्यात्सद्भिस्तथा पृष्ठतो रक्षितः स्यात्। सदाऽसतामतिवादांस्तितिक्षेत्सतां वृत्तं चाददीतार्यवृत्तः ॥ १९ ॥
+> नारुन्तुदः स्यान्न नृशंसवादी न हीनतः परमभ्याददीत। ययाऽस्य वाचा पर उद्धिजेत न तां वदेद्वुशतीं पापलोक्याम् ॥ १७ ॥
 
 **Translation:** "Let a man be honored before him by the virtuous, and guarded from behind by the virtuous; let him ever endure the outrageous taunts of the wicked, and, noble in conduct, make the ways of the good his own."
 
@@ -288,7 +288,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **Significance:** It prescribes the company and temper of the forbearing man.
 
-> वाक्सायका वदनान्निष्पतन्ति यैराहतः शोचति रात्र्यहानि। परस्य ये मर्मसु संपतन्ति तान्पण्डितो नावसृजेत्परेषु ॥ २० ॥
+> नारुन्तुदः स्यान्न नृशंसवादी न हीनतः परमभ्याददीत। ययाऽस्य वाचा पर उद्धिजेत न तां वदेद्वुशतीं पापलोक्याम् ॥ १७ ॥
 
 **Translation:** "Word-arrows fly forth from the mouth; pierced by them, a man grieves through nights and days; those that strike the vital spots of another—never should a wise man loose them against others."
 

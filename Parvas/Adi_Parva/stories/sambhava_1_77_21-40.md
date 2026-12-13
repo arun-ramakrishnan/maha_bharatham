@@ -28,7 +28,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It converts the plea of the grove (1.76) into an established, years-long fact.
 
-> तस्मादेव तु राजर्षः शर्मिष्ठा वार्षपर्वणी। द्रु्यं चानुं च पूरुं च त्रीन्कुमारानजीजनत् ॥ २२ ॥
+> ततस्तु नाहुषो राजा शर्मिष्ठां प्राप्य बुद्धिमान्। रेमे च सुचिरं कालं तया शर्मिष्ठया सह ॥ २१ ॥
 
 **Translation:** "From that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan, gave birth to three sons—Druhyu, Anu, and Pūru."
 
@@ -58,7 +58,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It restages the Aśoka grove of 1.76 as a court of discovery.
 
-> ददर्श च तदा तत्र कुमारान्देवरूपिणः। क्रीडमानान्सुविश्रब्धान्विस्मिता चेदमब्रवीत् ॥ २४ ॥
+> ततः काले तु कस्मिंश्चिद्देवयानी शुचिस्मिता। ययातिसहिता राजञ्चगाम रहितं वनम् ॥ २३ ॥
 
 **Translation:** "There she beheld boys of godlike form playing fearlessly in complete trust, and filled with wonder she spoke these words:"
 
@@ -72,7 +72,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It makes the boys' bodies the proof that speech will only confirm.
 
-> कस्यैते दारका राजन्देवपुत्रोपमाः शुभाः। वर्चसा रूपतश्चैव सदृशा मे मतास्तव ॥ २५ ॥
+> ततः काले तु कस्मिंश्चिद्देवयानी शुचिस्मिता। ययातिसहिता राजञ्चगाम रहितं वनम् ॥ २३ ॥
 
 **Translation:** "Devayānī said: “Whose are these auspicious boys, O King, equal to sons of the gods? In luster and in beauty they seem to me just like you!”"
 
@@ -86,7 +86,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It turns a compliment about beauty into a question of ownership.
 
-> एवं पृषट्टा तु राजानं कुमारान्पर्यपृच्छत ॥ २६ ॥
+> ततः काले तु कस्मिंश्चिद्देवयानी शुचिस्मिता। ययातिसहिता राजञ्चगाम रहितं वनम् ॥ २३ ॥
 
 **Translation:** "Vaiśampāyana said: Having thus questioned the king, she proceeded to question the boys."
 
@@ -116,7 +116,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It voices the official identity under which the boys have been raised.
 
-> ऋषिश्च ब्राह्मणश्चैव द्विजातिश्चैव नः पिता। शर्मिष्ठा नानृतं ब्रूते देवयानि क्षमस्व नः ॥ २८ ॥
+> तस्मिन्काले तु तच्छुत्वा धात्री तेषां वचोऽब्रवीत्। किं न ब्रूत कुमारा वः पितरं वै द्विजर्षभम् ॥ २७ ॥
 
 **Translation:** "The boys said: “A ṛṣi, a Brahmin, a twice-born is our father! Śarmiṣṭhā does not speak an untruth—forgive us, O Devayānī!”"
 
@@ -130,7 +130,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It states the "sage" fiction in the boys' own mouths, where it can no longer hold.
 
-> किंनामधेयगोत्रो वः पुत्रका ब्राह्मणः पिता। १ प्रब्रूत तत्त्वतः क्षिप्रं कश्चासौ क्व च वर्तते ॥ २९ ॥
+> तस्मिन्काले तु तच्छुत्वा धात्री तेषां वचोऽब्रवीत्। किं न ब्रूत कुमारा वः पितरं वै द्विजर्षभम् ॥ २७ ॥
 
 **Translation:** "Devayānī said: “Of what name and lineage is your Brahmin father, my little sons? Tell me truly and quickly— who is he, and where does he dwell?”"
 
@@ -144,7 +144,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It forces the anonymity of the "sage" to specify itself, and fail.
 
-> प्रब्रुत मे यथा तथ्यं श्रोतुमिच्छामि तं ह्यहम्। एवमुक्ताः कुमारास्ते देवयान्या सुमध्यया ॥ ३० ॥
+> तस्मिन्काले तु तच्छुत्वा धात्री तेषां वचोऽब्रवीत्। किं न ब्रूत कुमारा वः पितरं वै द्विजर्षभम् ॥ २७ ॥
 
 **Translation:** "“Tell me according to the truth, for I wish to hear of him.” Thus addressed by slender-waisted Devayānī, those boys—"
 
@@ -174,7 +174,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It converts resemblance into identification: the king is the father, named.
 
-> इत्युक्त्वा सहितास्ते तु राजानमुपचक्रमुः। नाभ्यनन्दत ता्राजा देवयान्यास्तदान्तिके ॥ ३२ ॥
+> तेऽदर्शयन्प्रदेशिन्या तमेव नृपसत्तमम्। शर्मिष्ठां मातरं चैव तथाऽऽचख्युश्च दारकाः ॥ ३१ ॥
 
 **Translation:** "Vaiśampāyana said: Having spoken thus, all together they approached the king; but the king did not welcome them there in Devayānī’s presence."
 
@@ -188,7 +188,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It lets the king's body answer where his tongue will not.
 
-> रुदन्तस्तेऽथ शर्मिष्ठामभ्युर्बालकास्ततः। अविब्रुवन्ती किंचिद्च राजानं चारुलोचना ॥ ३३ ॥
+> तेऽदर्शयन्प्रदेशिन्या तमेव नृपसत्तमम्। शर्मिष्ठां मातरं चैव तथाऽऽचख्युश्च दारकाः ॥ ३१ ॥
 
 **Translation:** "Weeping, those little boys then ran back to Śarmiṣṭhā. Speaking not a single word to the king, that fair-eyed lady [Śarmiṣṭhā]"
 
@@ -202,7 +202,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It shifts the scene from the boys' exposure to the women's confrontation.
 
-> नातिदूराच्च राजानं सा चातिष्ठदवाङ्गुखी। श्रुत्वा तेषां तु बालानां सत्रीड इव पार्थिवः ॥ ३४ ॥
+> तेऽदर्शयन्प्रदेशिन्या तमेव नृपसत्तमम्। शर्मिष्ठां मातरं चैव तथाऽऽचख्युश्च दारकाः ॥ ३१ ॥
 
 **Translation:** "stood not far from the king with her face cast down. Hearing the words of those boys, the king stood as if overcome with shame,"
 
@@ -216,7 +216,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It stages shame as geography — near, but not facing.
 
-> १ प्रतिवक्तुमशक्तोऽभूतूष्णींभूतोऽभवन्नूपः। दष्ट्ा तु तेषां बालानां प्रणयं पार्थिवं प्रति ॥ ३५ ॥
+> तेऽदर्शयन्प्रदेशिन्या तमेव नृपसत्तमम्। शर्मिष्ठां मातरं चैव तथाऽऽचख्युश्च दारकाः ॥ ३१ ॥
 
 **Translation:** "unable to reply, and became completely silent. Seeing, however, the affection of those boys toward the king—"
 
@@ -246,7 +246,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It names the deception in the deceiver's own vocabulary.
 
-> ययातिमेवं राजानं त्वं गोपायसि भामिनि। पूर्वमेव मया प्रोक्तं त्वया तु वृजिनं कृतम् ॥ ३७ ॥
+> बुद्धा तु तत्त्वतो देवी शर्मिष्ठामिदमब्रवीत्। अभ्यागच्छति मां कश्चिदषिरित्येवमब्रवीः ॥ ३६ ॥
 
 **Translation:** "Thus you have been hiding King Yayāti, O proud woman! Even before, I told you—you have committed a sin!"
 
@@ -260,7 +260,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It reframes adultery-with-the-king as concealment from the mistress.
 
-> मदधीना सती कस्मादकार्षीर्विप्रियं मम। तमेवाऽऽसुरधर्मं त्वमास्थिता न बिभेषि मे ॥ ३८ ॥
+> बुद्धा तु तत्त्वतो देवी शर्मिष्ठामिदमब्रवीत्। अभ्यागच्छति मां कश्चिदषिरित्येवमब्रवीः ॥ ३६ ॥
 
 **Translation:** "Being dependent on me, why have you done what is hateful to me? Resorted once again to that very demonic code, do you have no fear of me?”"
 
@@ -274,7 +274,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It invokes the 1.75 settlement's terms as the law broken.
 
-> यदुक्तमृषिरित्येव तत्सत्यं चारुहासिनि। न्यायतो धर्मतश्चैव चरन्ती न बिभेमि ते ॥ ३९ ॥
+> बुद्धा तु तत्त्वतो देवी शर्मिष्ठामिदमब्रवीत्। अभ्यागच्छति मां कश्चिदषिरित्येवमब्रवीः ॥ ३६ ॥
 
 **Translation:** "Śarmiṣṭhā said: “What I said—that he is a sage—is indeed true, O sweetly smiling one! Acting in accordance with justice and dharma, I have no fear of you."
 
@@ -288,7 +288,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **Significance:** It meets the charge of lying with a plea of literal truth.
 
-> यदा त्वया वृतो भर्ता वृत एव तदा मया। सखीभर्ता हि धर्मेण भर्ता भवति शोभने ॥ ४० ॥
+> बुद्धा तु तत्त्वतो देवी शर्मिष्ठामिदमब्रवीत्। अभ्यागच्छति मां कश्चिदषिरित्येवमब्रवीः ॥ ३६ ॥
 
 **Translation:** "When you chose your husband, at that very moment he was chosen by me as well; for by dharma, a friend’s husband becomes one’s own husband, O fair one!”"
 

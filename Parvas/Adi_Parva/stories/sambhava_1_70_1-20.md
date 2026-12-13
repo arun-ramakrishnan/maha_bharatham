@@ -28,7 +28,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It poses the adhyāya's question.
 
-> एतदिच्छम्यहं श्रोतुं विस्तरेण तपोधन। आनुपूर्या च मे शंस राज्ञो वंशकरान्पृथक् ॥ २ ॥
+> ययातिः पूर्वजोऽस्माकं दशमो यः प्रजापतेः। कथं स शुक्रतनयां लेभे परमदुर्लभाम् ॥ १ ॥
 
 **Translation:** "I wish to hear this in full detail, O ascetic rich in penance; recount to me in due order, one by one, the royal founders of our lineage."
 
@@ -42,7 +42,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It expands the question to the dynastic catalogue.
 
-> ययातिरासीन्नृपतिर्देवराजसमद्युतिः। तं शुक्रवृषपर्वाणौ वन्नाते वै यथा पुरा ॥ ३ ॥
+> ययातिः पूर्वजोऽस्माकं दशमो यः प्रजापतेः। कथं स शुक्रतनयां लेभे परमदुर्लभाम् ॥ १ ॥
 
 **Translation:** "Yayāti was a king radiant as the lord of the gods; of old, both Śukra and Vṛṣaparvan chose him."
 
@@ -56,7 +56,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It names the two fathers-to-be.
 
-> तत्तेऽहं संप्रवक्ष्यामि पृच्छते जनमेजय। देवयान्याश्च संयोगं ययातेर्नाहुषस्य च ॥ ४ ॥
+> ययातिः पूर्वजोऽस्माकं दशमो यः प्रजापतेः। कथं स शुक्रतनयां लेभे परमदुर्लभाम् ॥ १ ॥
 
 **Translation:** "To you who ask, O Janamejaya, I shall relate in full the union of Devayānī and Yayāti, son of Nahuṣa."
 
@@ -86,7 +86,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It sets the war's stakes.
 
-> जिगीषया ततो देवा वत्रिरेऽङ्गिरसं मुनिम्। पौरोहित्येन याज्यार्थे काव्यं तूशनसं परे ॥ ६ ॥
+> सुराणामसुराणां च समजायत वै मिथः। ऐश्वर्य प्रति संघर्षसखैलोक्ये सचराचरे ॥ ५ ॥
 
 **Translation:** "Desiring victory, the gods chose the sage Āṅgirasa for the office of royal priest over their sacrifices, while their rivals chose Kāvya Uśanas."
 
@@ -100,7 +100,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It establishes the symmetric priesthood that will break asymmetric.
 
-> ब्रा्मणौ तावुभौ नित्यमन्योन्यस्पर्धिनौ भृशम्। तत्र देवा निजप्नुर्यान्दानवान्युधि संगतान् ॥ ७ ॥
+> सुराणामसुराणां च समजायत वै मिथः। ऐश्वर्य प्रति संघर्षसखैलोक्ये सचराचरे ॥ ५ ॥
 
 **Translation:** "Those two Brāhmaṇas were ever fiercely rivalrous with one another. Whatever Dānavas the gods slew when met in battle —"
 
@@ -114,7 +114,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It states the gods' side of the exchange.
 
-> तान्युनर्जीवयामास काव्यो विद्याबलाश्रयात्। ततस्ते पुनरुत्थाय योधयांचक्रिरे सुरान् ॥ ८ ॥
+> सुराणामसुराणां च समजायत वै मिथः। ऐश्वर्य प्रति संघर्षसखैलोक्ये सचराचरे ॥ ५ ॥
 
 **Translation:** "— Kāvya restored them to life again by the power of his lore; rising up anew, they once more fought the gods."
 
@@ -128,7 +128,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It reveals the asymmetry that drives the plot.
 
-> असुरास्तु निजप्नुर्यान्सुरान्समरमूर्धनि। न तान्सञ्जीवयामास बृहस्पतिरुदारधीः ॥ ९ ॥
+> सुराणामसुराणां च समजायत वै मिथः। ऐश्वर्य प्रति संघर्षसखैलोक्ये सचराचरे ॥ ५ ॥
 
 **Translation:** "But whatever Suras the Asuras slew in the vanguard of battle, the noble-minded Bṛhaspati could not bring them back to life."
 
@@ -142,7 +142,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It names the deficit.
 
-> न हि वेद स तां विद्यां यां काव्योवेत्ति वीर्यवान्। सञ्जीविनीं ततो देवा विषादमगमन्परम् ॥ १० ॥
+> सुराणामसुराणां च समजायत वै मिथः। ऐश्वर्य प्रति संघर्षसखैलोक्ये सचराचरे ॥ ५ ॥
 
 **Translation:** "For he did not know that lore — the Sañjīvinī — which the mighty Kāvya knew; therefore the gods fell into the deepest dejection."
 
@@ -172,7 +172,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It chooses the agent.
 
-> भजमानान्भजस्वास्मान्कुरु नः साह्यमुत्तमम्। या सा विद्या निवसति ब्राह्मणेऽमिततेजसि ॥ १२ ॥
+> ते तु देवा भयोद्धिग्राः काव्यादुशनसस्तदा। ऊचुः कचमुपागम्य ज्येष्ठं पुत्रं बृहस्पतेः ॥ ११ ॥
 
 **Translation:** "'Cherish us who cherish you, and render us the highest aid! That lore which abides in the Brāhmaṇa of boundless splendor —'"
 
@@ -186,7 +186,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It states the errand's object.
 
-> शुक्रे तामाहर क्षिप्रं भागभाङ्गो भविष्यसि। वृषपर्वसमीपे हि शक्यो द्रष्ट्र त्वया द्धिजः ॥ १३ ॥
+> ते तु देवा भयोद्धिग्राः काव्यादुशनसस्तदा। ऊचुः कचमुपागम्य ज्येष्ठं पुत्रं बृहस्पतेः ॥ ११ ॥
 
 **Translation:** "'— in Śukra — bring it swiftly, and you shall become a sharer in our sacrificial portion. Indeed, you can find that twice-born sage near Vṛṣaparvan;'"
 
@@ -200,7 +200,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It prices the mission.
 
-> रक्षते दानवांस्तत्र न स रक्षत्यदानवान्। तमाराधयितुं शक्तो भवान्पूर्ववयाः कविम् ॥ १४ ॥
+> ते तु देवा भयोद्धिग्राः काव्यादुशनसस्तदा। ऊचुः कचमुपागम्य ज्येष्ठं पुत्रं बृहस्पतेः ॥ ११ ॥
 
 **Translation:** "'there he protects the Dānavas and protects not those who are non-Dānavas. You, being in the prime of youth, are able to propitiate that sage Kavi,'"
 
@@ -214,7 +214,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It justifies the choice of agent.
 
-> देवयानीं च दयितां सुतां तस्य महात्मनः। त्वमाराधयितुं शक्तो नान्यः कश्चन विद्यते ॥ १५ ॥
+> ते तु देवा भयोद्धिग्राः काव्यादुशनसस्तदा। ऊचुः कचमुपागम्य ज्येष्ठं पुत्रं बृहस्पतेः ॥ ११ ॥
 
 **Translation:** "'and Devayānī, the beloved daughter of that great-souled one — you alone are able to win them over; there is none other.'"
 
@@ -228,7 +228,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It completes the brief: father and daughter, both to be won.
 
-> शीलदाक्षिण्यमाधु्यैराचारेण दमेन च। देवयान्यां हि तुष्टायां विद्यां तां प्राप्यसि ध्रुवम् ॥ १६ ॥
+> ते तु देवा भयोद्धिग्राः काव्यादुशनसस्तदा। ऊचुः कचमुपागम्य ज्येष्ठं पुत्रं बृहस्पतेः ॥ ११ ॥
 
 **Translation:** "'By good character, courtesy, sweetness, right conduct, and self-restraint — once Devayānī is pleased, you shall surely obtain that lore.'"
 
@@ -258,7 +258,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It launches the mission.
 
-> स गत्वा त्वरितो राजन्देवैः संप्रेषितः कचः। असुरेन्द्रपुर शुक्रं दृष्ट्रा वाक्यमुवाच ह ॥ १८ ॥
+> तथेत्युक्त्वा ततः प्रायाद्वहस्पतिसुतः कचः। तदाऽभिपूजितो देवैः समीपे वृषपर्वणः ॥ १७ ॥
 
 **Translation:** "Having gone swiftly, O king, dispatched by the gods, Kaca beheld Śukra in the city of the Asura-lord and spoke these words:"
 
@@ -272,7 +272,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It stages the petition.
 
-> ऋषेरङ्गिरसः पौत्रं पुत्रं साक्षाद्वहस्पतेः। नाम्ना कच इति ख्यातं शिष्यं गृह्मातु मां भवान् ॥ १९ ॥
+> तथेत्युक्त्वा ततः प्रायाद्वहस्पतिसुतः कचः। तदाऽभिपूजितो देवैः समीपे वृषपर्वणः ॥ १७ ॥
 
 **Translation:** "'Accept me as your disciple, O revered one — me, the grandson of the sage Aṅgiras, the very son of Bṛhaspati, known by the name Kaca.'"
 
@@ -286,7 +286,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **Significance:** It makes the petition's audacity explicit.
 
-> ब्रह्मचर्यं चरिष्यामि त्वय्यहं परमं गुरौ। अनुमन्यस्व मां ब्रह्मन्सहस्रं परिवत्सरान् ॥ २० ॥
+> तथेत्युक्त्वा ततः प्रायाद्वहस्पतिसुतः कचः। तदाऽभिपूजितो देवैः समीपे वृषपर्वणः ॥ १७ ॥
 
 **Translation:** "'I shall practice the highest vow of brahmacarya under you as my preceptor; grant me leave, O Brāhmaṇa, for a thousand years.'"
 

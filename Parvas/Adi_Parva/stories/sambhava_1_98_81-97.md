@@ -28,7 +28,7 @@
 
 **Significance:** It names abandonment's pattern: kin first, husband now.
 
-> कामं त्वया परित्यक्ता गमिष्याम्यहमाश्रमम्। इमं बालं तु संत्यक्तुं नार्हस्यात्मजमात्मना ॥ ८२ ॥
+> किं नु कर्माशुभं पूर्वं कृतवत्यस्मि पार्थिव। यदहं बान्धवैस्त्यक्ता बाल्ये संप्रति वै त्वया ॥ ८१ ॥
 
 **Translation:** "'Be it so — cast off by thee, I shall return to my hermitage; yet this child, thy own son, thou oughtest not to abandon of thy own will!'"
 
@@ -58,7 +58,7 @@
 
 **Significance:** It opens the generalizing contempt that will consume the segment.
 
-> अश्रद्धेयमिदं वाक्यं कथयन्ती न लञ्चसे। विशेषतो मत्सकाशे दुष्टतापसि गम्यताम् ॥ ८४ ॥
+> न पुत्रमभिजानामि त्वयि जातं शकुन्तले। असत्यवचना नार्यः कस्ते श्रद्द्वास्यते वचः ॥ ८३ ॥
 
 **Translation:** "'Art thou not ashamed to utter so incredible a tale, especially in my very presence? Begone, O wicked ascetic woman!'"
 
@@ -72,7 +72,7 @@
 
 **Significance:** It escalates from disbelief to expulsion-order.
 
-> क्व महर्षिस्तपस्युग्रः क्वाप्सराः सा च मेनका। क्व च त्वमेवं कृपणा तापसीवेषधारिणी ॥ ८५ ॥
+> न पुत्रमभिजानामि त्वयि जातं शकुन्तले। असत्यवचना नार्यः कस्ते श्रद्द्वास्यते वचः ॥ ८३ ॥
 
 **Translation:** "'Where is that great sage fierce in austerity, and where that Apsaras Menakā — and where art thou, so wretched a creature clad in an ascetic's garb?'"
 
@@ -102,7 +102,7 @@
 
 **Significance:** It mocks the marks the city praised (1.97.12–13) as implausibility.
 
-> सुनिकृष्टा च योनिस्ते पुंश्चली प्रतिभासि मे। यद्दच्छया कामरागाञ्चाता मेनकया ह्यसि ॥ ८७ ॥
+> अतिकायश्च पुत्रस्ते बालोऽतिबलवानयम्। कथमल्पेन कालेन सालस्कन्ध इवोद्रतः ॥ ८६ ॥
 
 **Translation:** "'Most base is thy origin, and thou appearest to me a wanton woman; for out of lawless whim and sensual passion wast thou born of Menakā.'"
 
@@ -116,7 +116,7 @@
 
 **Significance:** It replaces the compact-question with sexual slander.
 
-> सर्वमेव परोक्षं मे यत्त्वं वदसि तापसि। सर्वा वामाः श्रियो लोके सर्वाः कामपरायणाः ॥ ८८ ॥
+> अतिकायश्च पुत्रस्ते बालोऽतिबलवानयम्। कथमल्पेन कालेन सालस्कन्ध इवोद्रतः ॥ ८६ ॥
 
 **Translation:** "'All that thou sayest, O ascetic woman, is utterly beyond my knowledge. All women in this world are perverse; all are given over to lust.'"
 
@@ -130,7 +130,7 @@
 
 **Significance:** It generalizes her case into doctrine about women.
 
-> सर्वाः स्त्रियः परवशाः सर्वाः क्रोधसमाकुलाः। असत्योक्ताः स्रियः सर्वा न कण्वं वक्तुम्हसि ॥ ८९ ॥
+> अतिकायश्च पुत्रस्ते बालोऽतिबलवानयम्। कथमल्पेन कालेन सालस्कन्ध इवोद्रतः ॥ ८६ ॥
 
 **Translation:** "'All women are unruly and ever agitated by wrath; all women are declared untruthful — thou hast no right to invoke Kaṇva!'"
 
@@ -160,7 +160,7 @@
 
 **Significance:** It inverts the nurture-evidence (1.98.69–70) into stigma.
 
-> स चापि निरनुक्रोशः क्षत्रयोनिः पिता तव। विश्वामित्रो ब्राह्मणत्वे लुब्धः कामपरायणः ॥ ९१ ॥
+> मेनका निरनुक्रोशा बन्धकी जननी तव। यया हिमवतः पादे निर्माल्यवदुपेक्षिता ॥ ९० ॥
 
 **Translation:** "'Pitiless too was thy Kṣatriya-born father, Viśvāmitra — covetous of Brahminhood and enslaved to desire.'"
 
@@ -174,7 +174,7 @@
 
 **Significance:** It completes the parental indictment.
 
-> सुषाव सुरनारी मां विश्वामित्राद्यथेष्टतः। अहो जानामि ते जन्म कुत्सितं कुलटे जनैः ॥ ९२ ॥
+> मेनका निरनुक्रोशा बन्धकी जननी तव। यया हिमवतः पादे निर्माल्यवदुपेक्षिता ॥ ९० ॥
 
 **Translation:** "'A celestial nymph bore me from Viśvāmitra at her pleasure!' — ah, O wanton woman, well do I know thy birth, despised by all men!"
 
@@ -188,7 +188,7 @@
 
 **Significance:** It claims counter-knowledge: *jānāmi*, I know — against her telling.
 
-> मेनकाऽप्सरसां श्रेष्ठा महर्षिश्चापि ते पिता। तयोरपत्यं कस्मात्त्वं पुंश्चलीवाभिभाषसे ॥ ९३ ॥
+> मेनका निरनुक्रोशा बन्धकी जननी तव। यया हिमवतः पादे निर्माल्यवदुपेक्षिता ॥ ९० ॥
 
 **Translation:** "'Even granting that Menakā is foremost among Apsarases and thy father a great sage, how is it that thou, the offspring of such parents, speakest like a harlot?'"
 
@@ -202,7 +202,7 @@
 
 **Significance:** It turns her evidence (1.98.65–68) against her a second time.
 
-> जातिश्चापि निकृष्टा ते कुलीनेति विजल्पसे। जनयित्वा त्वमुत्सृष्टा कोकिलेन परैर्भृता ॥ ९४ ॥
+> मेनका निरनुक्रोशा बन्धकी जननी तव। यया हिमवतः पादे निर्माल्यवदुपेक्षिता ॥ ९० ॥
 
 **Translation:** "'Low indeed is thy birth, yet thou prattlest of being high-born! Begotten and cast off like a cuckoo's brood, thou wast reared by strangers,'"
 
@@ -232,7 +232,7 @@
 
 **Significance:** It suspends into the dismissal's final offer.
 
-> ब्रुवन्ती राजसान्निध्ये गम्यतां यत्र चेच्छसि। सुवर्णमणिमुक्तानि वखत्राण्याभरणानि च ॥ ९६ ॥
+> अरिष्टैरिव दुर्बुद्धिः कण्वो वर्धयिता पिता। अश्रद्धेयमिदं वाक्यं यत्त्वं जल्पसि तापसि ॥ ९५ ॥
 
 **Translation:** "'speaking thus in the presence of the king — depart wherever thou wilt! Gold, jewels, pearls, fine robes, and ornaments —'"
 
@@ -246,7 +246,7 @@
 
 **Significance:** It prices what the compact had made priceless.
 
-> यदिहेच्छसि भोगार्थं तापसि प्रतिगृह्यताम्। नाहं त्वां द्रष्ट्रमिच्छामि यथेष्ट गम्यतामितः ॥ ९७ ॥
+> अरिष्टैरिव दुर्बुद्धिः कण्वो वर्धयिता पिता। अश्रद्धेयमिदं वाक्यं यत्त्वं जल्पसि तापसि ॥ ९५ ॥
 
 **Translation:** "'if thou desirest these here for thy enjoyment, O ascetic woman, accept them! I have no wish to look upon thee; begone from hence at thy pleasure.'"
 

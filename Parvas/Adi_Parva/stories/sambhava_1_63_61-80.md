@@ -28,7 +28,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It is the cause of Pāṇḍu's death.
 
-> १ इति मृगव्रतचारिणा ऋषिणा शप्तः। स विषण्णरूपः पाण्डुस्तं शापं परिहरन्नोपसर्पति भार्ये
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "Thus cursed by the sage observing the deer-vow, Pāṇḍu, dejected in appearance, avoided approaching his two wives in order to ward off that curse."
 
@@ -42,7 +42,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It sets the tension that the next verses resolve.
 
-> | कदाचित्स आह। स्वचापल्यादिदं प्राप्तवानहम्। पुराणेषु पठ्यमानं शृणोमि नानपत्यस्य लोकाः सन्तीति
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "On one occasion he said: ‘Through my own recklessness I have met with this; I hear it recited in the Purāṇas that there are no heavenly worlds for the childless.’"
 
@@ -56,7 +56,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It motivates the begetting by others.
 
-> सा त्वं मदर्थे पुत्रानुत्पादयेति कुन्तीमुवाच
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "‘Therefore, do you beget sons for my sake,’ he said to Kuntī."
 
@@ -70,7 +70,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It begins the divine begetting.
 
-> सा कुन्ती पुत्रानुत्पादयामास धर्माद्युधिष्टठिरं मारुताद्ीमसेनमिन्द्रादर्जुनमिति। स हृष्टरूपः पाण्डुरुवाच। १ इयं ते सपत्नी भवति माद्रयनपत्या ब्रीडिता साध्वी अस्यामपत्यमुत्पाद्यतामिति
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "Kuntī begot sons: Yudhiṣṭhira from Dharma, Bhīmasena from Marut, and Arjuna from Indra. Delighted in appearance, Pāṇḍu said: ‘This co-wife of yours, Mādrī, is childless, bashful, and virtuous; let offspring be begotten in her as well.’"
 
@@ -84,7 +84,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It creates the five brothers' unequal divine mix.
 
-> । सा कुन्ती तस्यै माद्र्यै तथेति ब्रतमादिदेश। | ततस्तस्यां नकुलसहदेवौ यमावश्विभ्यां जज्ञाते
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "Kuntī said ‘So be it,’ and imparted the sacred rite to Mādrī; thereupon the twins Nakula and Sahadeva were born in her from the Aśvins."
 
@@ -98,7 +98,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It completes the Pāṇḍava family.
 
-> माद्रीं तु खलु स्वलङ्क्तां रष्ट्रा पाण्डुर्भावं चक्रे। स तां प्राप्यैव विदेहत्वं प्राप्तः
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "Beholding Mādrī finely adorned, Pāṇḍu conceived desire; and the very moment he embraced her, he attained the bodiless state."
 
@@ -112,7 +112,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It closes Pāṇḍu's story with tragic precision.
 
-> | ततस्तेन सह चितामन्वारुरोह माद्री। कुन्तीं चोवाच यमयोरार्ययाऽप्रमत्तया भवितव्यमिति
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "Thereupon Mādrī ascended the funeral pyre along with him, and said to Kuntī: ‘My noble sister must be ever watchful over the twins.’"
 
@@ -126,7 +126,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It shows satī as a heroic choice.
 
-> १ ततः पञ्चपाण्डवान्सह कुन्त्या हास्तिनपुरं नयन्ति स्म तपस्विनः
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "Then the ascetics led the five Pāṇḍavas together with Kuntī to Hāstinapura."
 
@@ -140,7 +140,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It moves the story back to court.
 
-> । तत्र भीष्माय धृतराष्ट्रिविदुरयोः पाण्डोः स्वर्गगमनं याथातथ्यं निवेदयन्तिस्म तपस्विनः
+> योऽकृतार्थं हि मां ग्रूर बाणेनाम्ना मृगन्रतम्। त्वामप्येतादृशो भावः क्षिप्रमेवागमिष्यति ॥ ६१ ॥
 
 **Translation:** "There the ascetics reported truthfully to Bhīṣma, Dhṛtarāṣṭra, and Vidura the departure of Pāṇḍu to heaven."
 
@@ -170,7 +170,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It is the first great act of Kaurava malice.
 
-> | तांश्च विदुरो मोक्षयामास। ततो भीमो हिडिम्बं हत्वा पुत्रमुत्पादयामास हिडिम्बायां घटोत्कचं नाम
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "Vidura rescued them; thereupon Bhīma slew Hiḍimba and begot upon Hiḍimbā a son named Ghaṭotkaca."
 
@@ -184,7 +184,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It marks Vidura's recurring role as savior.
 
-> | ततश्चैकचक्रां जग्मुः कुशलिनः। । ततः पाञ्चालविषयं गत्वा स्वयंवरे द्रौपदीं लब्ध्वाऽर्धराज्यं प्राप्येन्द्रप्रस्थनिवासिनस्तस्यां पुत्रानुत्पादयामासुद्रौंपद्याम्
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "Then they went safely to Ekacakrā; thereafter, going to the land of the Pañcālas, they won Draupadī at her svayaṃvara, obtained half the kingdom, and dwelt in Indraprastha, and begot sons upon Draupadī,"
 
@@ -198,7 +198,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It is a miniature of the epic's first books.
 
-> ## श्रुतसेनं सहदेव इति
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "[...and] Śrutasena, Sahadeva [begot]."
 
@@ -212,7 +212,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It completes the Draupadī sons' list.
 
-> । रैब्यस्य कन्यां देवकीं नामोपयेमे युधिष्ठिरः। तस्यां पुत्रं जनयामास यौधेयं नाम
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "Yudhiṣṭhira married Devakī by name, the daughter of Śaibya; in her he begot a son named Yaudheya."
 
@@ -226,7 +226,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It shows the family's expansion.
 
-> 1 भीमसेनस्तु वाराणस्यां काशिराजकन्यां जलन्धरां नामोपयेमे स्वयंवरस्थां। १ तस्यामस्य जज्ञे शर्वत्रातः
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "Bhīmasena married Jalandharā by name, the daughter of the king of Kāśī, at her svayaṃvara in Vārāṇasī; in her was born to him Śarvatrāta."
 
@@ -240,7 +240,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It extends Bhīma's story beyond Draupadī.
 
-> अर्जुनस्तु खलु द्वारवतीं गत्वा भगवतो वासुदेवस्य भगिनीं सुभद्रां नामोदवहद्धार्यं। तस्यामभिमन्युं नाम पुत्रं जनयामास
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "Arjuna indeed went to Dvāravatī and married Subhadrā by name, the sister of the Blessed Lord Vāsudeva; in her he begot a son named Abhimanyu."
 
@@ -254,7 +254,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** Abhimanyu will be the war's young tragedy.
 
-> नकुलस्तु खलु चैद्यां रेणुमतीं नामोदवहत्। तस्यां पुत्रं जनयामास निरमित्रं नाम
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "Nakula indeed married Reṇumatī by name, a princess of Cedi; in her he begot a son named Niramitra."
 
@@ -268,7 +268,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It completes the sons' list.
 
-> सहदेवस्तु खलु माद्रीमेव स्वयंवरे विजयां नामोदवहद्धार्याम्। तस्यां पुत्रं जनयामास सुहोत्रं नाम
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "Sahadeva indeed married Vijayā by name, a princess of Madra, at her svayaṃvara; in her he begot a son named Suhotra."
 
@@ -282,7 +282,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **Significance:** It closes the five brothers' lines.
 
-> भीमसेनश्च पूर्वमेव हिडिम्बायां राक्षस्यां पुत्रमुत्पादयामास घटोत्कचं नाम। अर्जुनस्तु नागकन्यायामुलूप्यामिरावन्तं नाम पुत्रं जनयामास
+> पाण्डवान्सह कुन्त्या जतुगृहे दाहयितुकामो धृतराष्ट्रात्मजोऽभूत् ॥ ७१ ॥
 
 **Translation:** "And Bhīmasena had even earlier begotten upon the rākṣasī Hiḍimbā a son named Ghaṭotkaca; and Arjuna begot upon the Nāga maiden Ulūpī a son named Irāvant."
 

@@ -28,7 +28,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It frames the genealogy.
 
-> मृगव्याधश्च सर्पश्च निर्रतिश्च महायशाः। अजैकपादहिर्बिध्यः पिनाकी च परन्तपः
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "Mṛgavyādha, Sarpa, the widely famed Nirṛti, Ajaikapād, Ahirbudhnya, and Pinākin, scorcher of foes;"
 
@@ -42,11 +42,11 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It builds the Rudra list.
 
-> [BORI CE 1.60.1]
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 >
-> [BORI CE 1.60.2]
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 >
-> दहनोऽथेश्वरश्चैव कपाली च महाद्युतिः। स्थाणुर्भगश्च भगवान् रुद्रा एकादश स्मृताः
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "Dahana, Īśvara, the resplendent Kapālin, Sthāṇu, and the blessed Bhaga—these are remembered as the eleven Rudras."
 
@@ -60,7 +60,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It completes the storm-gods.
 
-> मरीचिरङ्गिरा अत्रिः पुलस्त्यः पुलहः क्रतुः। षडेते ब्रह्मणः पुत्रा वीर्यवन्तो महर्षयः
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "Marīci, Aṅgiras, Atri, Pulastya, Pulaha, and Kratu—these six powerful great sages are the sons of Brahmā."
 
@@ -74,7 +74,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It sets the sages' lines.
 
-> त्रयस्त्वङ्गिरसः पुत्रा लोके सर्वत्र विश्रुताः। बृहस्पतिरुतथ्यश्च संवर्तश्च धृतव्रताः
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "Three sons of Aṅgiras are famous everywhere in the world: Bṛhaspati, Utathya, and Saṃvarta, all firm in their vows."
 
@@ -88,7 +88,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It links sages to divine ritual.
 
-> अत्रेस्तु बहवः पुत्राः श्रूयन्ते मनुजाधिप। सर्वे वेदविदः सिद्धाः शान्तात्मानो महर्षयः
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "Many sons of Atri are heard of, O lord of men—all knowers of the Vedas, perfected beings, serene-souled great sages."
 
@@ -102,7 +102,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It shows the sages' abundance.
 
-> राक्षसाश्च पुलस्त्यस्य वानराः किन्नरास्तथा। यक्षाश्च मनुजव्याघ्र पुत्रास्तस्य च धीमतः
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "Of Pulastya were born the Rākṣasas, the Vānaras, and the Kinnaras, and the Yakṣas too, O tiger among men, were sons of that wise sage."
 
@@ -116,7 +116,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It ties Rāvaṇa's race to a sage.
 
-> पुलहस्य सुता राजज्शरभाश्च प्रकीर्तिताः। सिंहाः किंपुरुषा व्याघ्रा ऋक्षा ईहामृगास्तथा
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "The sons of Pulaha, O king, are proclaimed to be the Śarabhas, lions, Kimpuruṣas, tigers, bears, and wolves."
 
@@ -130,7 +130,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It explains why animals are sacred kin.
 
-> क्रतोः क्रतुसमाः पुत्राः पतङ्गसहचारिणः। विश्रुताश्रिषु लोकेषु सत्यन्रतपरायणाः
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "Kratu's sons, equal to Kratu himself, are the companions of the sun, famed in the three worlds and devoted to vows of truth."
 
@@ -144,7 +144,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It closes the six sages' lines.
 
-> दक्षस्वजायताङ्गुष्ठादक्षिणाद्भगवानृषिः। ब्रह्मणः पृथिवीपाल शान्तात्मा सुमहातपाः
+> ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः। एकादश सुताः स्थाणोः ख्याताः परमतेजसः ॥ १ ॥
 
 **Translation:** "From the right thumb of Brahmā was born the blessed sage Dakṣa, O protector of the earth, serene-souled and of immense austerity."
 
@@ -174,7 +174,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It roots the cosmic mothers.
 
-> ताः सर्वास्त्वनवद्याङ्कः कन्याः कमललोचनाः। पुत्रिकाः स्थापयामास नष्टपुत्रः प्रजापतिः
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "Having lost his sons, the Prajāpati appointed all those lotus-eyed daughters of faultless limbs as appointed daughters (putrikās)."
 
@@ -188,7 +188,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It explains the daughters' status.
 
-> ददौ स दश धर्माय सप्तविंशतिमिन्दवे। दिव्येन विधिना राजन्कस्यपाय त्रयोदश
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "By divine rite, O king, he gave ten to Dharma, twenty-seven to the Moon, and thirteen to Kaśyapa."
 
@@ -202,7 +202,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It organizes the cosmos.
 
-> नामतो धर्मपल्यस्ताः कीर्त्यमाना निबोध मे। कीर्तिर्लक्ष्मीर्धृतिरमेधा पुष्टिः श्रद्ध्रा क्रिया तथा
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "Hear from me the names of those wives of Dharma as they are recited: Kīrti, Lakṣmī, Dhṛti, Medhā, Puṣṭi, Śraddhā, and Kriyā;"
 
@@ -216,7 +216,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It allegorizes dharma's components.
 
-> बुद्धिलज्जा मतिश्चैव पत्यो धर्मस्य ता दश। द्वाराण्येतानि धर्मस्य विहितानि स्वयंभुवा
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "Buddhi, Lajjā, and Mati—those ten are the wives of Dharma, ordained by the Self-Born as the gateways to Dharma."
 
@@ -230,7 +230,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It personifies ethics.
 
-> सप्तविंशतिः सोमस्य पतल्यो लोकस्य विश्रुताः। कालस्य नयने युक्ताः सोमपल्ल्यः शुचिव्रताः
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "The twenty-seven wives of Soma are famed throughout the world; pure in their vows, those wives of Soma are engaged in regulating time."
 
@@ -244,7 +244,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It explains the calendar mythically.
 
-> सर्वा नक्षत्रयोगिन्यो लोकयात्राविधानतः। पैतामहो मुनिर्देवस्तस्य पुत्रः प्रजापतिः। तस्याष्टौ वसवः पुत्रास्तेषां वक्ष्यामि विस्तरम्
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "All of them are associated with the lunar mansions for ordering the course of the world. The sage-god sprung from the Grandsire had the Prajāpati as his kin, whose eight sons are the Vasus—of them I shall speak in detail."
 
@@ -258,7 +258,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It bridges to the Vasu lines.
 
-> धरो ध्रुवश्च सोमश्च अहश्चैवानिलोऽनलः। प्रत्यूषश्च प्रभासश्च वसवोऽष्टौ प्रकीर्तिताः
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "Dhara, Dhruva, Soma, Ahas, Anila, Anala, Pratyūṣa, and Prabhāsa—these are proclaimed the eight Vasus."
 
@@ -272,7 +272,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It sets up their sons.
 
-> धूम्रायास्तु धरः पुत्रो ब्रह्मविद्यो भ्रुवस्तथा। चन्द्रमास्तु मनस्विन्याः श्वासायाः श्वसनस्तथा ॥ १९ ॥
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "Dhara was the son of Dhūmrā, and likewise Dhruva, knower of Brahman; Candramas was born of Manasvinī, and Śvasana of Śvāsā;"
 
@@ -286,7 +286,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **Significance:** It gives each Vasu a mother.
 
-> रतायाश्चाप्यहः पुत्रः शाण्डिल्याश्च हुताशनः। प्रत्यूषश्च प्रभासश्च प्रभातायाः सुतौ स्मृतौ
+> वामादजायताङ्ग्ाद्धार्या तस्य महात्मनः। तस्यां पञ्चाशतं कन्याः स एवाजनयन्मुनिः ॥ ११ ॥
 
 **Translation:** "Ahas was the son of Ratā, and Hutāśana of Śāṇḍilī; Pratyūṣa and Prabhāsa are remembered as the two sons of Prabhātā."
 

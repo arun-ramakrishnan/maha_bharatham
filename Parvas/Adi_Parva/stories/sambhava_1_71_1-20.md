@@ -28,7 +28,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It sets the scene.
 
-> कऋषेरङ्गिरसः पौत्र वृत्तेनाभिजनेन च। भ्राजसे विद्यया चैव तपसा च दमेन च ॥ २ ॥
+> समावृतब्रतं तं तु विसृष्टं गुरुणा कचम्। प्रस्थितं त्रिदशावासं देवयान्यब्रवीदिदम् ॥ १ ॥
 
 **Translation:** "'O grandson of the sage Aṅgiras, you shine forth by your conduct and noble birth, as well as by your learning, austerity, and self-restraint.'"
 
@@ -42,7 +42,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It establishes his worthiness.
 
-> ऋषिर्यथाङ्गिरा मान्यः पितुर्मम महायशाः। तथा मान्यश्च पूज्यश्च मम भूयो बृहस्पतिः ॥ ३ ॥
+> समावृतब्रतं तं तु विसृष्टं गुरुणा कचम्। प्रस्थितं त्रिदशावासं देवयान्यब्रवीदिदम् ॥ १ ॥
 
 **Translation:** "'Just as the greatly renowned sage Aṅgiras is revered by my father, even more so is Bṛhaspati both venerable and worthy of my worship.'"
 
@@ -56,7 +56,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It grounds the suit in existing honour.
 
-> एवं ज्ञात्वा विजानीहि यद्भवीमि तपोधन। व्रतस्थे नियमोपेते यथा वर्ताम्यहं त्वयि ॥ ४ ॥
+> समावृतब्रतं तं तु विसृष्टं गुरुणा कचम्। प्रस्थितं त्रिदशावासं देवयान्यब्रवीदिदम् ॥ १ ॥
 
 **Translation:** "'Knowing this, O rich in austerity, understand what I say — remember how I have conducted myself toward you while you stood firm in your vows and observances.'"
 
@@ -70,7 +70,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It transitions to the proposal itself.
 
-> स समावृतविद्यो मां भक्तां भजितुमर्हसि। गृहाण पाणिं विधिवन्मम मन्त्रपुरस्कृतम् ॥ कच उवाच ॥ ५ ॥
+> समावृतब्रतं तं तु विसृष्टं गुरुणा कचम्। प्रस्थितं त्रिदशावासं देवयान्यब्रवीदिदम् ॥ १ ॥
 
 **Translation:** "'Now that you have completed your studies, you ought to accept me who am devoted to you; take my hand in marriage according to the rites, accompanied by sacred mantras.' Kaca said:"
 
@@ -100,7 +100,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It establishes the refusal's ground: worship, not desire's absence.
 
-> प्राणेभ्योऽपि प्रियतरा भार्गवस्य महात्मनः। त्वं भद्रे धर्मतः पूज्या गुरुपुत्री सदा मम ॥ ७ ॥
+> पूज्यो मान्यश्च भगवान्यथा तव पिता मम। तथा त्वमनवद्याङ्गि पूजनीयतरा मम ॥ ६ ॥
 
 **Translation:** "'Dearer than life itself to the high-souled Bhārgava, you, O blessed lady, are ever to be revered by me in accordance with dharma as my preceptor’s daughter.'"
 
@@ -114,7 +114,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It states the prohibition.
 
-> यथा मम गुर्नित्यं मान्यः शुक्रः पिता तव। देवयानि तथैव त्वं नैवं मां वक्तुम्हसि ॥ ८ ॥
+> पूज्यो मान्यश्च भगवान्यथा तव पिता मम। तथा त्वमनवद्याङ्गि पूजनीयतरा मम ॥ ६ ॥
 
 **Translation:** "'Just as your father Śukra, my guru, is always to be honored by me, so too are you, O Devayānī; you ought not to speak to me thus.'"
 
@@ -144,7 +144,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It answers the prohibition on its own ground.
 
-> असुरहन्यमाने च कच त्वयि पुनःपुनः। तदाप्रभृति या प्रीतिस्तां त्वमद्य स्मरस्व मे ॥ १० ॥
+> गुरुपुत्रस्य पुत्रो वै न त्वं पुत्रश्च मे पितुः। तस्मात्पूज्यश्च मान्यश्च ममापि त्वं द्विजोत्तम ॥ ९ ॥
 
 **Translation:** "'And when you were being slain again and again by the Asuras, O Kaca, remember today the affection I have borne for you from that time onward.'"
 
@@ -158,7 +158,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It appeals to shared catastrophe.
 
-> सौहार्दे चानुरागे च वेत्थ मे भक्तिमुत्तमाम्। न मामर्हसि धर्मज्ञ त्यक्तुं भक्तामनागसम् ॥ ११ ॥
+> गुरुपुत्रस्य पुत्रो वै न त्वं पुत्रश्च मे पितुः। तस्मात्पूज्यश्च मान्यश्च ममापि त्वं द्विजोत्तम ॥ ९ ॥
 
 **Translation:** "'You know my supreme devotion in both friendship and romantic love; O knower of dharma, you ought not to abandon me, who am devoted and blameless.'"
 
@@ -188,7 +188,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It restates the prohibition in comparative form.
 
-> यत्रोषितं विशालाक्षि त्वया चन्द्रनिभानने। तत्राहमुषितो भद्रे कुक्षौ काव्यस्य भामिनि ॥ १३ ॥
+> अनियोज्ये नियोक्तुं मां देवयानि न चा्हसि। प्रसीद सुभ्चु त्वं मह्यं गुरोर्गुरुतरा शुभे ॥ १२ ॥
 
 **Translation:** "'In the very place where you once dwelt, O wide-eyed one with a face like the moon, there too have I dwelt, O blessed and proud lady — within the womb of Kāvya.'"
 
@@ -202,7 +202,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It grounds the refusal in embodied fact.
 
-> भगिनी धर्मतो मे त्वं मैवं वोचः सुमध्यमे। सुखमस्म्युषितो भद्रे न मन्युर्विद्यते मम ॥ १४ ॥
+> अनियोज्ये नियोक्तुं मां देवयानि न चा्हसि। प्रसीद सुभ्चु त्वं मह्यं गुरोर्गुरुतरा शुभे ॥ १२ ॥
 
 **Translation:** "'By dharma you are my sister, O slender-waisted one; do not speak thus. I have dwelt here happily, O blessed lady, and I harbor no resentment.'"
 
@@ -216,7 +216,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It completes the refusal's courtesy.
 
-> आपृच्छे त्वां गमिष्यामि शिवमाशंस मे पथि। अविरोधेन धर्मस्य स्मर्तव्योऽस्मि कथान्तरे। अप्रमत्तोत्थिता नित्यमाराधय गुरुं मम ॥ १५ ॥
+> अनियोज्ये नियोक्तुं मां देवयानि न चा्हसि। प्रसीद सुभ्चु त्वं मह्यं गुरोर्गुरुतरा शुभे ॥ १२ ॥
 
 **Translation:** "'I take my leave of you and shall depart; wish me well upon my path. Without breach of dharma, remember me in the course of conversation, and ever alert and diligent, attend upon my preceptor.'"
 
@@ -246,7 +246,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It pronounces the first curse.
 
-> गुरुपुत्रीति कृत्वाऽहं प्रत्याचक्षे न दोषतः। गुरुणा चाननुज्ञातः काममेवं शपस्व माम् ॥ १७ ॥
+> यदि मां धर्मकामार्थे प्रत्याख्यास्यसि याचितः। ततः कच न ते विद्या सिद्धिमेषा गमिष्यति ॥ १६ ॥
 
 **Translation:** "'It is solely because you are my guru’s daughter that I decline you, not from any fault in you — and I am not permitted by my guru; curse me thus if you will.'"
 
@@ -260,7 +260,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It accepts the curse's coming.
 
-> आर्ष धर्म ब्रुवाणोऽहं देवयानि यथा त्वया। शप्तो ह्यनहः शापस्य कामतोऽद्य न धर्मतः ॥ १८ ॥
+> यदि मां धर्मकामार्थे प्रत्याख्यास्यसि याचितः। ततः कच न ते विद्या सिद्धिमेषा गमिष्यति ॥ १६ ॥
 
 **Translation:** "'Since, O Devayānī, while speaking the dharma of the sages, I have been cursed by you today out of passion and not out of dharma, though undeserving of a curse,'"
 
@@ -274,7 +274,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It grounds the counter-curse.
 
-> तस्माद्भवत्या यः कामो न तथा स भविष्यति। ऋषिपुत्रो न ते कश्चिज्जातु पाणिं ग्रहीष्यति ॥ १९ ॥
+> यदि मां धर्मकामार्थे प्रत्याख्यास्यसि याचितः। ततः कच न ते विद्या सिद्धिमेषा गमिष्यति ॥ १६ ॥
 
 **Translation:** "'therefore that desire which you cherish shall never come to pass: no son of a sage shall ever take your hand in marriage!'"
 
@@ -288,7 +288,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **Significance:** It pronounces the counter-curse.
 
-> फलिष्यति न ते विद्या यत्त्वं मामात्थ तत्तथा। अध्यापयिष्यामि तु यं तस्य विद्या फलिष्यति ॥ २० ॥
+> यदि मां धर्मकामार्थे प्रत्याख्यास्यसि याचितः। ततः कच न ते विद्या सिद्धिमेषा गमिष्यति ॥ १६ ॥
 
 **Translation:** "'As for what you said to me — ‘your lore shall not bear fruit’ — so be it; yet whomever I shall teach it to, in him that lore shall bear fruit!'"
 

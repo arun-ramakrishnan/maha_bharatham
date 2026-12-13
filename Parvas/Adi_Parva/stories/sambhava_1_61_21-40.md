@@ -28,7 +28,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** Vidura's last save completes his role from the previous range.
 
-> | न्यवसन्त महात्मानो मात्रा सह परन्तपाः। । धृतराष्ट्रेण चाज्ञप्ता उषिता जातुषे गृहे
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "had dwelt there, great-souled scorchers of foes, together with their mother; commanded by Dhṛtarāṣṭra, they lived in the house of lac."
 
@@ -42,7 +42,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It keeps Dhṛtarāṣṭra's responsibility in view.
 
-> | पुरोचनाद्रक्षमाणाः संवत्सरमतन्द्रिताः। । सुरुङ्गां कारयित्वा तु विदुरेण प्रचोदिताः
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "Guarding themselves vigilantly for a year against Purocana, they had a subterranean tunnel dug at the prompting of Vidura."
 
@@ -56,7 +56,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It shows strategy, not just destiny, saving the heroes.
 
-> । आदीप्य जातुषं वेश्म द्वा चैव पुरोचनम्। १ प्राद्रवन्भयसंविग्ना मात्रा सह परन्तपाः
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "Setting fire to the house of lac and burning Purocana himself, those scorchers of foes fled in alarm together with their mother."
 
@@ -70,7 +70,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It ends the first major episode of the epic's main story.
 
-> | दद्दशुर्दारुणं रक्षो हिडिम्बं वननिर्झरे। | हत्वा च तं राक्षसेन्द्रं भीताः समवबोधनात्
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "At a forest waterfall they beheld the terrible rākṣasa Hiḍimba; and having slain that lord of rākṣasas, fearful of discovery,"
 
@@ -84,7 +84,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It introduces the rākṣasa world with which Bhīma will have a recurring relationship.
 
-> । निशि संप्राद्रवन्पार्था धार्तराष्ट्रामयार्दिताः। | प्राप्ता हिडिम्बा भीमेन यत्र जातो घटोत्कचः
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "the sons of Pṛthā fled by night, harassed by fear of Dhṛtarāṣṭra's sons; Bhīma won Hiḍimbā, of whom Ghaṭotkaca was born."
 
@@ -98,7 +98,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It plants Ghaṭotkaca, who will fight and die in the great war.
 
-> | एकचक्रां ततो हत्वा पाण्डवाः संशितन्रताः। 1 वेदाध्ययनसंपन्नास्तेऽभवन्त्रह्मचारिणः
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "Going thence to Ekacakrā, the Pāṇḍavas of rigid vows became celibate students accomplished in Vedic recitation."
 
@@ -112,7 +112,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It marks the exile's scholarly interlude.
 
-> । ते तत्र नियताः कालं कंचिदूषुर्नर्षभाः। | मात्रा सहैकचक्रायां ब्राह्मणस्य निवेशने
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "Self-restrained, those bulls among men dwelt there for some time with their mother in Ekacakrā, in the house of a brāhmaṇa."
 
@@ -126,9 +126,9 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It sets the stage for the Baka episode.
 
-> [Kumbhakonam Vulgate only] [Kumbhakonam Vulgate only] [Kumbhakonam Vulgate only]
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 >
-> | तत्राससाद क्षुधितं पुरुषादं वृकोदरः। । भीमसेनो महाबाहुर्बकं नाम महाबलम्
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "There mighty-armed Bhīmasena Vṛkodara encountered the ravenous man-eater, the hugely powerful demon named Baka."
 
@@ -142,7 +142,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It is Bhīma's second monster-kill, building his heroic identity.
 
-> । तं चापि पुरुषव्याघ्रो बाहुवीर्येण पाण्डवः। | निहत्य तरसा वीरो नागरान्पर्यसान्त्वयत्
+> तेन मुक्ता जतुगृहान्निशीथे प्राद्रवन्वनम्। ततः संप्राप्य कौन्तेया नगरं वारणावतम् ॥ २१ ॥
 
 **Translation:** "And that tiger among men, the heroic Pāṇḍava, slaying him swiftly by the might of his arms, brought consolation to the citizens."
 
@@ -172,7 +172,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** Draupadī's entry is a pivot of the whole epic.
 
-> ते तत्र द्रौपदीं लब्वा परिसंवत्सरोषिताः। विदिता हास्तिनपुरं प्रत्याजग्मुररिन्दमाः
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "Having obtained Draupadī there and dwelt for a full year, those subduers of foes, now publicly known, returned to Hāstinapura."
 
@@ -186,7 +186,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It moves the story back to the political center.
 
-> ते उक्ता धृतराष्ट्रेण राज्ञा शान्तनवेन च। भ्रातृभिर्विग्रहस्तात कथं वो न भवेदिति
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "They were addressed by King Dhṛtarāṣṭra and by the son of Śantanu: ‘How may strife with your brothers not arise, dear ones?’"
 
@@ -200,7 +200,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It shows the court trying, half-heartedly, for peace.
 
-> अस्माभिः खाण्डवप्रस्थे युष्मद्धासोऽनुचिन्तितः। तस्माञ्जनपदोपेतं सुविभक्तमहापथम्
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "We have decided upon Khāṇḍavaprastha as your dwelling; therefore, to that region endowed with provinces and well-laid highways,"
 
@@ -214,7 +214,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It sets the stage for Indraprastha's rise.
 
-> वासाय खाण्डवप्रस्थं ब्रजध्वं गतमत्सराः। तयोस्ते वचनाञ्चग्मुः सह सर्वैः सुहञ्चनैः
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "go to Khāṇḍavaprastha to dwell, free from rivalry.’ At the word of those two, they departed together with all their friends and kinsmen."
 
@@ -228,7 +228,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It begins the Kāṇḍava (Khāṇḍava) kingdom.
 
-> नगरं खाण्डवप्रस्थं रत्नान्यादाय सर्वशः। तत्र ते न्यवसन्पार्थाः संवत्सरगणांन्बहून्
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "Taking treasures from every side, those Pārthas dwelt in the city of Khāṇḍavaprastha for many a span of years,"
 
@@ -242,7 +242,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It marks the Pāṇḍavas' golden age of growth.
 
-> वशे शस्तरप्रतापेन कुर्वन्तोऽन्यान्महीभृतः। एवं धर्मप्रधानास्ते सत्यव्रतपरायणाः
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "bringing other monarchs under their sway by the splendor of their arms; thus devoted to dharma and steadfast in vows of truth,"
 
@@ -256,7 +256,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It contrasts the Pāṇḍavas' rule with the Kauravas' plots.
 
-> अप्रमत्तोत्थिताः क्षान्ताः प्रतपन्तोऽहितान्बहून्। अजयद्धीमसेनस्तु दिशं प्राचीं महायशाः
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "vigilant, energetic, forbearing, and scorching many foes—then the illustrious Bhīmasena conquered the eastern quarter;"
 
@@ -270,7 +270,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It displays the Pāṇḍavas' collective kingship.
 
-> उदीचीमर्जुनो वीरः प्रतीचीं नकुलस्तथा। दक्षिणां सहदेवस्तु विजिग्ये परवीरहा
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "heroic Arjuna conquered the northern quarter, Nakula the western, and Sahadeva, slayer of enemy heroes, conquered the southern quarter."
 
@@ -284,7 +284,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **Significance:** It makes the Pāṇḍavas a world-power before the war.
 
-> एवं चक्रुरिमां सर्वे वशे कृत्त्रां वसुन्धराम्। पञ्चभिः सूर्यसङ्कारैः सूर्येण च विराजता
+> ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्। श्रुत्वा चैवाभ्यगच्छन्त गत्वा चैवालभन्त ताम् ॥ ३१ ॥
 
 **Translation:** "Thus they all brought this entire earth under their sway; with those five radiant as the sun, together with the shining sun itself:"
 

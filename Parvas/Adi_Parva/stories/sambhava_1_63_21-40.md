@@ -28,7 +28,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It resumes the list after 1.63.20.
 
-> अक्रोधनस्तु खलु कालिङ्गीं कण्डूं नामोपयेमे। तस्यामस्य जज्ञे देवातिथिः
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Akrodhana indeed married Kaṇḍū by name, a princess of Kaliṅga; in her was born to him Devātithi."
 
@@ -42,7 +42,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It shows the list's indifference to elegance.
 
-> देवातिथिस्तु खलु वैदर्भीमुपयेमे मर्यादां नाम तस्यामस्य जज्ञे ऋचः
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Devātithi indeed married Maryādā by name, a princess of Vidarbha; in her was born to him Ṛca."
 
@@ -56,7 +56,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It continues the Paurava chain.
 
-> | ऋचस्तु खलु वामदेव्यामङ्गराजकन्यायामृक्षं पुत्रमजीजनत्
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Ṛca indeed begot a son Ṛkṣa upon Vāmadevī, a daughter of the king of Aṅga."
 
@@ -70,7 +70,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It adds another clan-alliance.
 
-> ऋक्षस्तु खलु तक्षकदुहितरं ज्वलन्तीं नामोपयेमे। तस्यामन्त्यनारमुत्पादयामास
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Ṛkṣa indeed married Jvalantī by name, the daughter of Takṣaka; in her he begot Antyanāra."
 
@@ -84,7 +84,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It ties the dynastic list to the epic's surrounding stories.
 
-> अन्त्यनारस्तु खलु सरस्वत्यां द्वादशवार्षिकं सत्रमाजहार। तमुदवसाने सरस्वत्यभिगम्य भर्तारं वरयामास
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Antyanāra indeed performed a twelve-year sacrificial session on the banks of the Sarasvatī; at its conclusion, Sarasvatī approached him and chose him as her husband."
 
@@ -98,7 +98,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It makes the line sacred by divine marriage.
 
-> तस्यां पुत्रं जनयामास त्रख्नुं नाम।
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "In her he begot a son named Trasnu."
 
@@ -112,7 +112,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It joins myth to the king-list.
 
-> | अत्रानुवंशो भवति
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Concerning this there is a genealogical verse:"
 
@@ -126,7 +126,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It marks the oral-poetic texture of the list.
 
-> त्रख्रुं सरस्वती पुत्रमन्त्यनारादजीजनत्। इलिलं जनयामास कालिन्द्यांत्रस्कुरात्मजम्
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Sarasvatī bore the son Trasnu from Antyanāra; Trasnu begot his son Ilila upon Kālindī."
 
@@ -140,7 +140,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It shows the oral process of preservation.
 
-> इलिलस्तु रथन्तर्यां दुष्यन्तादीन्पञ्च पुत्रानजीजनत्
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Ilila begot five sons headed by Duṣyanta upon Rathantarī."
 
@@ -154,7 +154,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** Duṣyanta will be the father of Bhārata.
 
-> | दुष्यन्तस्तु लाक्षीं नाम भागीरथीमुपयेमे तस्यामस्य जज्ञे जनमेजयः
+> अयुतानायी तु खलु पृथुश्रवसो दुहितरमुपयेमे भासां नाम। तस्यामस्य जज्ञेऽक्रोधनः ॥ २१ ॥
 
 **Translation:** "Duṣyanta married Lākṣī by name, a daughter of Bhāgīrathī; in her was born to him Janamejaya."
 
@@ -184,7 +184,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** Bharata is the ancestor of the Bhāratas and the epic itself.
 
-> तत्रेमौ श्लोकौ भवतः। माता भख्रा पितुः पुत्रो यस्माञ्चातः स एव सः। भरस्व पुत्रं दौष्यन्ति सत्यमाह शकुन्तला
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "Concerning this there are these two verses: The mother is a leather pouch; the son belongs to the father—he from whom the son is born is that very son himself. Support your son, O descendant of Duṣyanta; Śakuntalā speaks the truth!"
 
@@ -198,7 +198,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It preserves the kernel of the Śakuntalā legend inside the bare list.
 
-> रेतोधाः पुत्र उन्नयति नरदेव यमक्षयात्। त्वं चास्य धाता गर्भस्य सत्यमाह शकुन्तला
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "O lord of men, a son rescues the sower of his seed from the abode of Yama; and you are the begetter of this child—Śakuntalā speaks the truth!"
 
@@ -212,7 +212,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It shows how the epic compresses a great drama into two verses.
 
-> ततोऽस्य भरतत्वम्।
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "From that arose his name Bharata."
 
@@ -226,7 +226,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It names the epic's central ancestor.
 
-> भरतस्तु खलु काशेयीं सार्वसेनीमुपयेमे सुनन्दां नाम। तस्यामस्य जज्ञे भुमन्युः
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "Bharata indeed married Sunandā by name, a princess of Kāśī, daughter of Sarvasena; in her was born to him Bhumanyu."
 
@@ -240,7 +240,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It shows how epic levels all heroes into the line.
 
-> भुमन्युस्तु खलु दाशार्हीमुपयेमे सुवर्णां नाम। तस्यामस्य जज्ञे सुहोत्रः
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "Bhumanyu indeed married Suvarṇā by name, a princess of the Daśārhas; in her was born to him Suhotra."
 
@@ -254,7 +254,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It advances toward Hastin.
 
-> सुहोत्रस्तु खल्वैक्ष्वाकीमुपयेमे जयन्तीं नाम। तस्यामस्य जज्ञे हस्ती। य इदं पुरं निर्मापयामास
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "Suhotra indeed married Jayantī by name, a princess of the Ikṣvāku line; in her was born to him Hastin, who caused this city to be built."
 
@@ -268,7 +268,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It explains Hāstinapura, where the whole epic happens.
 
-> तस्माद्धास्तिनपुरत्वम्।
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "From him comes its name Hāstinapura."
 
@@ -282,7 +282,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It localizes the epic.
 
-> हस्ती खलु त्रैगर्तीमुपयेमे यशोदां नाम तस्यामस्य जज्ञे विकुञ्जनः
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "Hastin indeed married Yaśodā by name, a princess of Trigarta; in her was born to him Vikuñjata."
 
@@ -296,7 +296,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It continues the city's dynasty.
 
-> विकुञ्चनस्तु खलु दाशार्हीमुपयेमे सुन्दरां नाम। तस्यामस्य जज्ञेऽजमीढः
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "Vikuñjana indeed married Sundarā by name, a princess of the Daśārhas; in her was born to him Ajamīḍha."
 
@@ -310,7 +310,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It reaches the great progenitor Ajamīḍha.
 
-> । अजमीढस्य तु चतुर्विशतिपुत्रशतं बभूव। कैकय्यां नागायां गान्धार्यां विमलायामृक्षायामिति
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "Ajamīḍha had twenty-four hundred sons—born of Kaikeyī, Nāgā, Gāndhārī, Vimalā, and Ṛkṣā."
 
@@ -324,7 +324,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **Significance:** It explains the branching of royal lines.
 
-> पृथग्वंशकर्तारो नृपतयः। । तत्र अजमीढादृक्षायां संवरणो जज्ञे स वंशकरः
+> सएव दुष्यन्तो विश्वामित्रदुहितरं शकुन्तलां नामोपयेमे। तस्यामस्य जज्ञे भरतः ॥ ३१ ॥
 
 **Translation:** "They became kings founding separate dynasties; among them, from Ajamīḍha in Ṛkṣā was born Saṃvaraṇa, the continuator of the main lineage."
 

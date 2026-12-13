@@ -28,7 +28,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It converts the catalogue of 1.83 into a causal inquiry.
 
-> ज्ञातिः सुहत्स्वजनो वा यथेह क्षीणे वित्ते त्यज्यते मानवैर्हि। तथा तत्र क्षीणपुण्यं मनुष्यं त्यजन्ति सद्यः सेश्वरा देवसङ्काः ॥ २ ॥
+> यदाऽवसो नन्दने कामरूपी संवत्सराणामयुतं शतानाम्। किं कारणं कार्तयुगप्रधान हित्वा च त्वं वसुधामन्वपद्यः ॥ १ ॥
 
 **Translation:** "Just as in this world a kinsman, friend, or relative is forsaken by men once his wealth is exhausted, so there in heaven the hosts of gods together with their lord at once forsake the mortal whose merit is spent."
 
@@ -42,7 +42,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It demystifies expulsion into a social mechanism the listener already knows.
 
-> तस्मिन्कथं क्षीणपुण्या भवन्ति संमुह्यते मेऽत्र मनोऽतिमात्रम्। किं वा विशिष्टाः कस्य धामोपयान्ति तद्धै ब्रूहि क्षेत्रवित्त्वं मतो मे ॥ ३ ॥
+> यदाऽवसो नन्दने कामरूपी संवत्सराणामयुतं शतानाम्। किं कारणं कार्तयुगप्रधान हित्वा च त्वं वसुधामन्वपद्यः ॥ १ ॥
 
 **Translation:** "Aṣṭaka said: How do men become exhausted of merit in that realm? My mind is exceedingly bewildered at this. And endowed with what qualities, to whose abode do they go? Tell me this indeed, for I deem you a knower of the field."
 
@@ -56,7 +56,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It presses the analogy of 1.84.2 for its mechanism and destination.
 
-> इमं भौमं नरकं ते पतन्ति लालप्यमाना नरदेव सर्वे। ते कङ्कगोमायुबलाशनार्थे क्षीणे पुण्ये बहुधा प्र्रजन्ति ॥ ४ ॥
+> यदाऽवसो नन्दने कामरूपी संवत्सराणामयुतं शतानाम्। किं कारणं कार्तयुगप्रधान हित्वा च त्वं वसुधामन्वपद्यः ॥ १ ॥
 
 **Translation:** "They all fall into this earthly hell, O king of men, lamenting bitterly; their merit spent, they wander about in manifold ways merely to nourish bodies destined to be food for hosts of vultures and jackals."
 
@@ -86,7 +86,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It pivots from moral warning to the mechanics Aṣṭaka will now probe.
 
-> यदा तु तान्वितुदन्ते वयांसि तथा गृध्राः शितिकण्ठाः पतङ्गाः। कथं भवन्ति कथमाभवन्ति न भौममन्यं नरकं शृणोमि ॥ ६ ॥
+> तस्मादेतद्धर्जनीयं नरेन्द्र दुष्टं लोके ग्हणीयं च कर्म। आख्यातं ते पार्थिव सर्वमेव भूयश्चेदानीं वद किं ते वदामि ॥ ५ ॥
 
 **Translation:** "When birds, vultures, peacocks, and winged creatures tear them apart, how do they continue to exist, and how do they come to be reborn? For I hear of no other earthly hell."
 
@@ -100,7 +100,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It forces the doctrine from destination (1.84.4) into persistence and return.
 
-> ऊर्ध्वं देहात्कर्मणो जम्भमाणाद्व्यक्तं पृथिव्यामनुसंचरन्ति। इमं भौमं नरकं ते पतन्ति नावेक्षन्ते वर्षपूगाननेकान् ॥ ७ ॥
+> तस्मादेतद्धर्जनीयं नरेन्द्र दुष्टं लोके ग्हणीयं च कर्म। आख्यातं ते पार्थिव सर्वमेव भूयश्चेदानीं वद किं ते वदामि ॥ ५ ॥
 
 **Translation:** "After leaving the body, impelled by their awakening karma, they visibly roam again upon the earth; falling into this earthly hell, they take no heed of the many multitudes of years that slip away."
 
@@ -114,7 +114,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It answers "how do they exist" with karma-propelled re-roaming.
 
-> षष्टिं सहस्राणि पतन्ति व्योम्नि तथा अशीतिं परिवत्सराणि। तान्वै तुदन्ति पततः प्रपातं भीमा भौमा राक्षसास्तीक्ष्णदष्ट्राः ॥ ८ ॥
+> तस्मादेतद्धर्जनीयं नरेन्द्र दुष्टं लोके ग्हणीयं च कर्म। आख्यातं ते पार्थिव सर्वमेव भूयश्चेदानीं वद किं ते वदामि ॥ ५ ॥
 
 **Translation:** "For sixty thousand and eighty thousand years they dwell in heaven before they fall; and as they plunge down the precipice, dreadful, sharp-fanged earthly demons torment them."
 
@@ -144,7 +144,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It specifies the exact gap — intactness through piercing — the embryology will fill.
 
-> अस्रं रेतः पुष्पफलानुपृक्तमन्वेति तद्धै पुरुषेण सृष्टम्। स वै तस्या रज आपद्यते वै स गर्भभूतः समुपैति तत्र ॥ १० ॥
+> यदेनसस्ते पततस्तुदन्ति भीमा भौमा राक्षसास्तीक्षणदंष्ट्राः। कथं भवन्ति कथमाभवन्ति कथंभूता गर्भभूता भवन्ति ॥ ९ ॥
 
 **Translation:** "Yayāti said: The seed, commingled with the subtle essence of merit as flower and fruit, enters the maternal blood when emitted by the male; thus the soul attains the woman’s menstrual fluid and, becoming an embryo, comes to dwell therein."
 
@@ -158,7 +158,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It answers "in what state" with the seed-state, carrying merit's essence.
 
-> वनस्पतीनोषधीश्चाविशन्ति आपो वायुं पृथिवीं चान्तरिक्षम्। चतुष्पदं द्विपदं चापि सर्वमेवंभूता गर्भभूता भवन्ति ॥ ११ ॥
+> यदेनसस्ते पततस्तुदन्ति भीमा भौमा राक्षसास्तीक्षणदंष्ट्राः। कथं भवन्ति कथमाभवन्ति कथंभूता गर्भभूता भवन्ति ॥ ९ ॥
 
 **Translation:** "They enter trees and healing herbs, the waters, wind, earth, and mid-air, and likewise every quadruped and biped; in this very manner do they come to be conceived in the womb."
 
@@ -172,7 +172,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It widens rebirth from a human morality tale to a cosmic circulation.
 
-> अन्यद्वपुर्विदधातीह गर्भमुताहोस्वित्स्वेन कायेन याति। आपद्यमानो नरयोनिमेतामाचक्ष्व मे संशयात्परब्रवीमि ॥ १२ ॥
+> यदेनसस्ते पततस्तुदन्ति भीमा भौमा राक्षसास्तीक्षणदंष्ट्राः। कथं भवन्ति कथमाभवन्ति कथंभूता गर्भभूता भवन्ति ॥ ९ ॥
 
 **Translation:** "Does the soul entering this human womb fashion a new body here, or does it enter with its own pre-existing body? Explain this to me, for I ask out of doubt."
 
@@ -202,7 +202,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It completes the questionnaire: body, senses, awareness — by what means each?
 
-> वायुः समुत्कर्षति गर्भयोनिमृतौ रेतः पुष्पफलानुपृक्तम्। स तत्र तन्मात्रकृताधिकारः क्रमेण संवर्धयतीह गर्भम् ॥ १४ ॥
+> शरीरदेहातिसमुच्छ्रयं च चक्षुःश्रोत्रे लभते केन संज्ञाम्। एतत्त्त्वं सर्वमाचक्ष्व पृष्टः क्षेत्रज्ञं त्वां तात मन्याम सर्वे ॥ १३ ॥
 
 **Translation:** "In due season the vital wind draws the seed, imbued with karmic flower and fruit, into the uterine receptacle; exercising its formative function through the subtle elements (tanmātras), it gradually nurtures the embryo here."
 
@@ -216,7 +216,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It answers "by what means" with wind, season, and subtle elements.
 
-> स जायमानो विगृहीतमात्रः संज्ञामधिष्ठाय ततो मनुष्यः। स श्रोत्राभ्यां वेदयतीह शब्दं स वै रूपं पश्यति चक्षुषा च ॥ १५ ॥
+> शरीरदेहातिसमुच्छ्रयं च चक्षुःश्रोत्रे लभते केन संज्ञाम्। एतत्त्त्वं सर्वमाचक्ष्व पृष्टः क्षेत्रज्ञं त्वां तात मन्याम सर्वे ॥ १३ ॥
 
 **Translation:** "Born as soon as it assumes a distinct bodily form, and presiding over conscious awareness, it then becomes a human being: with its two ears it perceives sound here, and with its eye it beholds form."
 
@@ -230,7 +230,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It dates the human being from the body's distinctness, not from breath.
 
-> प्राणेन गन्धं जिह्वयाऽथो रसं च त्वचा स्पर्शं मनसा वेदभावम्। इत्यष्टकेहोपहितं हि विन्द्धि महात्मनः प्राणभृतः शरीरे ॥ १६ ॥
+> शरीरदेहातिसमुच्छ्रयं च चक्षुःश्रोत्रे लभते केन संज्ञाम्। एतत्त्त्वं सर्वमाचक्ष्व पृष्टः क्षेत्रज्ञं त्वां तात मन्याम सर्वे ॥ १३ ॥
 
 **Translation:** "With the nose it knows scent, with the tongue flavor, with the skin touch, and with the mind mental states; know, O Aṣṭaka, that all this is superposed upon the body of the great-souled living being."
 
@@ -260,7 +260,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It opens the final movement from conception to departure and re-entry.
 
-> हित्वा सोऽसून्सुप्तवन्निष्टनित्वा पुरोधाय सुकृतं दुष्कृतं वा। अन्यां योनि पवनाग्रानुसारी हित्वा देहं भजते राजसिंह ॥ १८ ॥
+> यः संस्थितः पुरुषो दह्यते वा निखन्यते वापि निकृष्यते वा। अभावभूतः स विनाशमेत्य केनात्मानं चेतयते परस्तात् ॥ १७ ॥
 
 **Translation:** "Taking up his vital breaths, groaning like one in sleep, and placing his good or evil deeds before him, he abandons the gross body and, following the vanguard of the wind, enters another womb, O lion among kings."
 
@@ -274,7 +274,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It answers the instrument-question: breaths, groaning, deeds before him — the portable self.
 
-> पुण्यां योनिं पुण्यकृतो ब्रजन्ति पापां योनिं पापकृतो ब्रजन्ति। कीटाः पतङ्गाश्च भवन्ति पापा न मे विवक्षास्ति महानुभाव ॥ १९ ॥
+> यः संस्थितः पुरुषो दह्यते वा निखन्यते वापि निकृष्यते वा। अभावभूतः स विनाशमेत्य केनात्मानं चेतयते परस्तात् ॥ १७ ॥
 
 **Translation:** "Doers of merit go to a meritorious womb; doers of evil go to a sinful womb; the wicked become worms and insects—I have no desire to dwell upon them, O noble one."
 
@@ -288,7 +288,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **Significance:** It grades rebirth by deed, completing the circulation doctrine.
 
-> चतुष्पदा द्विपदाः षट्ददाश्च तथाभूता गर्भभूता भवन्ति। आख्यातमेतन्निखिलेन सर्वं भूयस्तु किं पृच्छसि राजसिंह ॥ २० ॥
+> यः संस्थितः पुरुषो दह्यते वा निखन्यते वापि निकृष्यते वा। अभावभूतः स विनाशमेत्य केनात्मानं चेतयते परस्तात् ॥ १७ ॥
 
 **Translation:** "Quadrupeds, bipeds, and six-footed creatures—in this very manner do they come to be born from wombs. All this has been fully declared; what more do you ask, O lion among kings?"
 

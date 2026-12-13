@@ -30,7 +30,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It opens the great frame of the epic.
 
-> कथां त्वनघ चित्रार्थां कथयस्व तपोधन।
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "Recount now, O sinless one rich in austerity, this story of wondrous import; an intense eagerness has arisen in me to hear it in full detail."
 
@@ -44,7 +44,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It licenses the epic's enormous length.
 
-> [BORI CE 1.56.1]
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "Therefore you ought to narrate this to me again at length, for I am never satiated while hearing the great deeds of my forebears."
 
@@ -56,7 +56,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It frames the whole as a family romance.
 
-> न तत्कारणमल्पं वै धर्मज्ञा यत्र पाण्डवाः। अवध्यान्सर्वशो जच्नुः प्रशस्यन्ते च मानवैः
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "Surely no trivial cause lay behind that conflict in which the dharma-knowing Pāṇḍavas slew even the unslayable on every side, and yet are praised by humankind."
 
@@ -70,7 +70,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It raises the epic's central question of dharma and war.
 
-> किमर्थ ते नरव्याघ्राः शक्ताः सन्तो ह्यनागसः। प्रयुज्यमानान्संक्रेशानक्षान्तवन्तो दुरात्मनाम्
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "Why did those tigers among men, though mighty and blameless, patiently endure the afflictions inflicted upon them by the wicked-minded?"
 
@@ -84,7 +84,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It sets up the epic's ethics of endurance.
 
-> कथं नागायुतप्राणो बाहुशाली वृकोदरः। परिक्निश्यन्नपि क्रोधं धृतवान्वै द्विजोत्तम
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "How did Vṛkodara of mighty arms, endowed with the strength of ten thousand elephants, restrain his wrath even while suffering torment, O best of the twice-born?"
 
@@ -98,7 +98,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It singles out Bhīma's restraint as a marvel.
 
-> कथं सा द्रौपदी कृष्णा क्लिश्यमाना दुरात्मभिः। शक्ता सती धार्तराष्ट्रान्नादहत्क्रोधचक्षुषा
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "How did that Draupadī Kṛṣṇā, though tormented by the wicked and fully capable of doing so, refrain from burning the Dhārtarāṣṭras to ashes with her gaze of wrath?"
 
@@ -112,7 +112,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It points forward to the great humiliation scene.
 
-> कथं व्यसनिनं द्युते पार्थौं माद्रीसुतौ तदा। अन्वयुस्ते नरव्याघ्रा बाध्यमाना दुरात्मभिः
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "How did those two Pārthas and the two sons of Mādrī—tigers among men—follow him who had fallen into the calamity of dice, even as they were harassed by the wicked?"
 
@@ -126,7 +126,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It names the dice as the epic's hinge.
 
-> कथं धर्मभृतां श्रेष्ठः सुतो धर्मस्य धर्मवित्। अन्हः परमं क्ेशं सोढवान्स युधिष्ठिरः
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "How did Yudhiṣṭhira, foremost of dharma's upholders, son of Dharma and knower of dharma, though utterly undeserving of it, endure the utmost affliction?"
 
@@ -140,7 +140,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It frames the epic's theodicy.
 
-> कथं च बहुलाः सेनाः पाण्डवः कृष्णसारथिः। अस्यन्नेकोऽनयत्सर्वाः पितृलोकं धनंजयः
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "And how did the Pāṇḍava Dhanañjaya, with Kṛṣṇa as his charioteer, discharging arrows all alone, send those vast armies to the world of the ancestors?"
 
@@ -154,7 +154,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It announces the war, compressed into a question.
 
-> एतदाचक्ष्व मे सर्वं यथावृत्तं तपोधन। यद्यद्च कृतवन्तस्ते तत्रतत्र महारथाः
+> कथितं वै समासेन त्वया सर्वं द्विजोत्तम। महाभारतमाख्यानं कुरूणां चरितं महत् ॥ १ ॥
 
 **Translation:** "Tell me all of this just as it happened, O rich in austerity, and everything that those great chariot-warriors accomplished in every place."
 
@@ -186,7 +186,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It names Vyāsa as the source.
 
-> महषेः सर्वलोकेषु पूजितस्य महात्मनः। प्रवक्ष्यामि मतं कृत्त्रं व्यासस्यामिततेजसः
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः ॥ १२ ॥
 
 **Translation:** "I shall proclaim the entire doctrine of that great-souled, immeasurably radiant sage Vyāsa, who is revered throughout all the worlds."
 
@@ -200,7 +200,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It authorizes the text as sacred.
 
-> इदं शतसहस्रं हि श्लोकानां पुण्यकर्मणाम्। सत्यवत्यात्मजेनेह व्याख्यातममितौजसा
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः ॥ १२ ॥
 
 **Translation:** "This work of one hundred thousand verses of meritorious deeds was expounded here by the son of Satyavatī, of boundless vigor."
 
@@ -214,7 +214,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It gives the epic's traditional size.
 
-> | उपाख्यानैः सह ज्ञेयं श्राव्यं भारतमुत्तमम्। | संक्षेपेण तु वक्ष्यामि सर्वमेतन्नराधिप
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः ॥ १२ ॥
 
 **Translation:** "Together with its sub-narratives, this supreme Bhārata is to be known and heard; yet I shall first set forth all of this in due order, O ruler of men."
 
@@ -228,7 +228,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It shows the text's nested structure.
 
-> । अध्यायानां सह्स्रे द्वे पर्वणां शतमेव च। । श्वोकानां तु सहस्राणि नवतिश्च दशैव च। | ततोऽष्टादशभिः पर्वैः संगृहीतं महर्षिणा
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः ॥ १२ ॥
 
 **Translation:** "Two thousand chapters, one hundred sub-parvas, and ninety plus ten thousand verses—all this was subsequently gathered by the great sage into eighteen parvas."
 
@@ -242,7 +242,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It is the classic Mahābhārata colophon of extent.
 
-> य इदं श्रावयेद्विद्धान्ये चेदं शृणुयुर्नराः। ते ब्रह्मणः स्थानमेत्य प्राप्नुयुदेवतुल्यताम्
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः ॥ १२ ॥
 
 **Translation:** "The learned man who causes this to be heard, and those men who listen to it, attain the abode of Brahman and achieve equality with the gods."
 
@@ -256,7 +256,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It explains why the epic was recited at sacrifices.
 
-> इदं हि वेदैः समितं पवित्रमपि चोत्तमम्। शराव्याणामुत्तमं चेदं पुराणमृषिसंस्तुतम्
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः ॥ १२ ॥
 
 **Translation:** "For this work is equal to the Vedas, sanctifying and supreme; among all things worthy to be heard, this ancient chronicle is the highest, extolled by the seers."
 
@@ -270,7 +270,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It marks the epic's self-understanding as a fifth Veda.
 
-> अस्मिन्नर्थश्च कामश्च निखिलेनोपदेक्ष्यते। इतिहासे महापुण्ये बुद्द्धिश्च परिनैष्ठिकी
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः ॥ १२ ॥
 
 **Translation:** "In this exceedingly meritorious history are completely taught worldly prosperity and desire, as well as the intellect poised for final liberation."
 
@@ -284,7 +284,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **Significance:** It states the epic's scope of knowledge.
 
-> अक्षुद्रान्दानशीलांश्च सत्यशीलाननास्तिकान्। कार्ष्णं वेदमिमं विद्धाञ्छ्रावयित्वाऽर्थमश्चुते
+> क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः ॥ १२ ॥
 
 **Translation:** "By reciting this Veda of Kṛṣṇa to men who are noble, generous, truthful, and free of skepticism, a learned reciter attains true fulfillment."
 

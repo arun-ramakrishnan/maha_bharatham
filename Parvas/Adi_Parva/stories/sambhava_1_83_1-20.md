@@ -28,7 +28,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It frames the whole discourse as a fallen sovereign teaching from below heaven.
 
-> अहं हि पूर्वों वयसा भवद्भ्यस्तेनाभिवादं भवतां न प्रयुञ्चे। यो विद्यया तपसा जन्मना वा वृद्धः स पूज्यो भवति द्विजानाम् ॥ २ ॥
+> अहं ययातिर्नहुषस्य पुत्रः पूरोः पिता सर्वभूतावमानात्। प्रभ्रंशितः सुरसिद्धर्षिलोकात्परिच्युतः प्रपताम्यल्पपुण्यः ॥ १ ॥
 
 **Translation:** "“Because I am senior to you in years, I do not offer you formal salutation; for whoever is elder by learning, austerity, or birth is venerable to the twice-born.”"
 
@@ -42,7 +42,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It sets the terms of precedence the dialogue will contest.
 
-> अवादीस्त्वं वयसा यः प्रवृद्धः स वै राजन्नाभ्यधिकः कथ्यते च। यो विद्यया तपसा संप्रवृद्धः स एव पूज्यो भवति द्विजानाम् ॥ ३ ॥
+> अहं ययातिर्नहुषस्य पुत्रः पूरोः पिता सर्वभूतावमानात्। प्रभ्रंशितः सुरसिद्धर्षिलोकात्परिच्युतः प्रपताम्यल्पपुण्यः ॥ १ ॥
 
 **Translation:** "Aṣṭaka said: “You declared that one advanced in years is venerable—yet he, O king, is not deemed superior on that account alone; he who is matured in learning and austerity—he alone is truly venerable to the twice-born.”"
 
@@ -72,7 +72,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It grounds his fall in disdain's bent posture rather than in fate alone.
 
-> अभूद्धनं मे विपुलं गतं तद्विचेष्टमानो नाधिगन्ता तदस्मि। एवं प्रधार्यात्महिते निविष्टो यो वर्तते स विजानाति जीवः ॥ ५ ॥
+> प्रतिकूलं कर्मणां पापमाहुस्तद्धर्ततेऽप्रवणे पापलोक्यम्। सन्तोऽसतां नानुवर्तन्ति चैतद्यथा चैषामनुकूलास्तथाऽऽसन् ॥ ४ ॥
 
 **Translation:** "“Vast was the wealth of merit I once possessed, and now it is gone; though striving, I can no longer recover it. Reflecting upon this, the living soul who abides steadfast in the true good of the self truly understands.”"
 
@@ -86,7 +86,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It converts loss into the discourse's premise: teaching from irrecoverable ruin.
 
-> महाधनो यो यजते सुयज्ञैर्यः सर्वविद्यासु विनीतबुद्धिः। वेदानधीत्य तपसा योज्य देहं दिवं स यायात्पुरुषो वीतमोहः ॥ ६ ॥
+> प्रतिकूलं कर्मणां पापमाहुस्तद्धर्ततेऽप्रवणे पापलोक्यम्। सन्तोऽसतां नानुवर्तन्ति चैतद्यथा चैषामनुकूलास्तथाऽऽसन् ॥ ४ ॥
 
 **Translation:** "“He who, richly endowed, offers noble sacrifices, whose intellect is disciplined in all sciences, who studies the Vedas and yokes his body with austerity—that man, freed from delusion, ascends to heaven."
 
@@ -100,7 +100,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It recalls the machinery of ascent whose exhaustion 1.83.1 announced.
 
-> नानाभावा बहवो जीवलोके दैवाधीना नष्टचेष्टाधिकाराः। तत्त्राप्य न विहन्येत धीरो दिष्टं बलीय इति मत्वाऽऽत्मबुद्भ्या ॥ ७ ॥
+> प्रतिकूलं कर्मणां पापमाहुस्तद्धर्ततेऽप्रवणे पापलोक्यम्। सन्तोऽसतां नानुवर्तन्ति चैतद्यथा चैषामनुकूलास्तथाऽऽसन् ॥ ४ ॥
 
 **Translation:** "“Manifold states exist in the world of the living, subject to fate and stripped of independent striving; encountering each in turn, the steadfast sage should not be shaken, holding within his own mind that destiny is the stronger."
 
@@ -130,7 +130,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It makes equanimity a syllogism from destiny's supremacy.
 
-> दुः्खैर्न तप्येन्न सुखैः प्रहष्येत्समेन वर्तेत सदैव धीरः। दिष्टं बलीय इति मन्यमानो न संज्वरेन्नापि हृष्येत्कथंचित् ॥ ९ ॥
+> सुखं हि जन्तुर्यदि वाऽपि दुःखं दैवाधीनं विन्दते नात्मशक्त्या। तस्मादिष्टं बलवन्मन्यमानो न संज्वरेन्नापि हृष्येत्करथंचित् ॥ ८ ॥
 
 **Translation:** "“Let the steadfast sage neither grieve in sorrows nor exult in pleasures, but walk ever in equanimity; deeming destiny the stronger, let him never be fevered nor elated."
 
@@ -144,7 +144,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It crystallises the doctrine into a portable rule of conduct.
 
-> भये न मुह्याम्यष्टकाहं कदाचित्सन्तापो मे मानसो नास्ति कश्चित्। धाता यथा मां विदधीत लोके ध्रुवं तथाऽहं भवितेति मत्वा ॥ १० ॥
+> सुखं हि जन्तुर्यदि वाऽपि दुःखं दैवाधीनं विन्दते नात्मशक्त्या। तस्मादिष्टं बलवन्मन्यमानो न संज्वरेन्नापि हृष्येत्करथंचित् ॥ ८ ॥
 
 **Translation:** "“I am never bewildered in peril, O Aṣṭaka, nor does any mental torment afflict me; for I hold firmly that however the Ordainer shapes my lot in the world, so shall I surely be.”"
 
@@ -174,7 +174,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It universalises impermanence from the king's case to all born things.
 
-> अनित्यतां सुखदुःखस्य बुद्धा कस्मात्संतापमष्टकाहं भजेयम्। किं कुर्या वै किं च कृत्वा न तप्ये तस्मात्सन्तापं वर्जयाम्यप्रमत्तः ॥ १२ ॥
+> संस्वेदजा अण्डजाश्चोद्धिदश्च सरीसृपाः कृमयोऽथाप्सु मत्स्याः। तथाश्मनस्तृणकाष्ठं च सवे दिष्टक्षये स्वां प्रकृतिं भजन्ति ॥ ११ ॥
 
 **Translation:** "“Having discerned the impermanence of pleasure and pain, why, O Aṣṭaka, should I yield to anguish? What could I do, and by doing what would I escape grief? Therefore, vigilant, I cast aside all torment.”"
 
@@ -188,7 +188,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It seals the destiny-discourse with a practical refusal.
 
-> एवं ब्रुवाणं नृपति ययातिमथाष्टकः पुनरेवान्वपृच्छत्। मातामहं सर्वगुणोपपन्नं तत्रस्थितं स्वर्गलोके यथावत् ॥ १३ ॥
+> संस्वेदजा अण्डजाश्चोद्धिदश्च सरीसृपाः कृमयोऽथाप्सु मत्स्याः। तथाश्मनस्तृणकाष्ठं च सवे दिष्टक्षये स्वां प्रकृतिं भजन्ति ॥ ११ ॥
 
 **Translation:** "Vaiśampāyana said: To King Yayāti speaking thus, Aṣṭaka once more put a question—to his maternal grandfather, endowed with all virtues, abiding right there in the celestial expanse as was fitting."
 
@@ -202,7 +202,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It reintroduces narrative question into the teaching, turning to the worlds catalogue.
 
-> ये ये लोकाः पार्थिवेन्द्रप्रधानास्त्वया भुक्ता यं च कालं यथावत्। तान्मे राजन्ब्रूहि सर्वान्यथावक्षेत्रज्ञवद्भाषसे त्वं हि धर्मान् ॥ १४ ॥
+> संस्वेदजा अण्डजाश्चोद्धिदश्च सरीसृपाः कृमयोऽथाप्सु मत्स्याः। तथाश्मनस्तृणकाष्ठं च सवे दिष्टक्षये स्वां प्रकृतिं भजन्ति ॥ ११ ॥
 
 **Translation:** "Aṣṭaka said: “All those foremost worlds you enjoyed, O sovereign, and the measure of time you spent in each— tell me all of them accurately, O king, for you expound the dharmas like a Knower of the Field.”"
 
@@ -232,7 +232,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It begins the ladder whose top rung the fall will empty.
 
-> ततः पुरीं पुरुहूतस्य रम्यां सहस्रद्धारां शतयोजनायताम्। अध्यावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १६ ॥
+> राजाऽहमासमिह सार्वभौमस्ततो लोकान्महतश्चाजयं वै। तत्रावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १५ ॥
 
 **Translation:** "“Next I dwelt for a full thousand years in the lovely city of Puruhūta, with its thousand gates and hundredyojana span; and thence I attained a still higher world."
 
@@ -246,7 +246,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It advances the ascent one rung, same term, higher rent.
 
-> ततो दिव्यमजरं प्राप्य लोकं प्रजापतेर्लोकपतेर्दुरापम्। तत्रावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १७ ॥
+> राजाऽहमासमिह सार्वभौमस्ततो लोकान्महतश्चाजयं वै। तत्रावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १५ ॥
 
 **Translation:** "“Next, having reached the divine, ageless world of Prajāpati, lord of worlds—so hard to attain—there too I dwelt for a full thousand years, and thence I attained a still higher world."
 
@@ -276,7 +276,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It fixes the summit from which the next verse's cry will drop him.
 
-> तथाऽऽवसं नन्दने कामरूपी संवत्सराणामयुतं शतानाम्। सहाप्सरोभिर्विहरन्पुण्यगन्धान्पश्यन्नगान्पुष्पितांश्चारुरूपान् ॥ १९ ॥
+> स देवदेवस्य निवेशने च विहत्य लोकानवसं यथेष्टम्। संपूज्यमानश्रिदशैः समस्तैस्तुल्यप्रभावद्युतिरीश्वराणाम् ॥ १८ ॥
 
 **Translation:** "“Likewise I dwelt in the Nandana grove, assuming forms at will, for a myriad hundreds of years, sporting with Apsarases and beholding lovely flowering trees of sacred fragrance."
 
@@ -290,7 +290,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **Significance:** It prepares the messenger's cry by exhausting delight's term.
 
-> तत्र स्थितं मां देव सुखेषु सक्तं कालेऽतीते महति ततोऽतिमात्रम्। दूतो देवानामब्रवीदुग्रूपो ध्वंसेत्युद्धत्रिः प्रुतेन स्वरेण ॥ २० ॥
+> स देवदेवस्य निवेशने च विहत्य लोकानवसं यथेष्टम्। संपूज्यमानश्रिदशैः समस्तैस्तुल्यप्रभावद्युतिरीश्वराणाम् ॥ १८ ॥
 
 **Translation:** "“While I dwelt there, absorbed in celestial delights, after a vast expanse of time had passed beyond measure, a fierce-visaged messenger of the gods cried out to me aloud three times in a protracted, resounding tone: ‘Fall!’ ”"
 

@@ -28,7 +28,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It closes chapter 68's account and opens the vaṃśa.
 
-> इमं तु भूय इच्छामि कुरूणां वंशमादितः। कथ्यमानं त्वया विप्र विप्र्षिगणसन्निधौ ॥ २ ॥
+> त्वत्तः श्रुतमिदं ब्रह्मन्देवदानवरक्षसाम्। अंशावतरणं सम्यग्गन्धर्वाप्सरसां तथा ॥ १ ॥
 
 **Translation:** "Now, O twice-born sage, I wish to hear from you once again the lineage of the Kurus from its very beginning, narrated in the presence of this assembly of Brāhmaṇa-seers."
 
@@ -42,7 +42,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It commissions the vaṃśāvalī proper.
 
-> धर्मार्थकामसहितं राजर्षीणां प्रकीर्तितम्। पवित्रं कीर्त्यमानं मे निबोधेदं मनीषिणाम् ॥ ३ ॥
+> त्वत्तः श्रुतमिदं ब्रह्मन्देवदानवरक्षसाम्। अंशावतरणं सम्यग्गन्धर्वाप्सरसां तथा ॥ १ ॥
 
 **Translation:** "Vaiśampāyana said: Hear now from me this sacred, celebrated lineage of royal sages—endowed with Dharma, Artha, and Kāma—as it is recited for the wise."
 
@@ -56,7 +56,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It sets the vaṃśa's scope: aims, not just names.
 
-> प्रजापतेस्तु दक्षस्य मनोवैवस्वतस्य च। भरतस्य कुरोः पूरोराजमीढस्य चानघ ॥ ४ ॥
+> त्वत्तः श्रुतमिदं ब्रह्मन्देवदानवरक्षसाम्। अंशावतरणं सम्यग्गन्धर्वाप्सरसां तथा ॥ १ ॥
 
 **Translation:** "Listen, O sinless one, to the lineage of Prajāpati Dakṣa and of Manu Vaivasvata, of Bharata, Kuru, Pūru, and Ajamīḍha—"
 
@@ -70,7 +70,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It maps the chapters ahead.
 
-> यादवानामिमं वंशं कौरवाणां च सर्वशः। तथैव भरतानां च पुण्यं स्वस्त्ययनं महत् ॥ ५ ॥
+> त्वत्तः श्रुतमिदं ब्रह्मन्देवदानवरक्षसाम्। अंशावतरणं सम्यग्गन्धर्वाप्सरसां तथा ॥ १ ॥
 
 **Translation:** "this entire dynasty of the Yādavas, of the Kauravas, and likewise of the Bhāratas, which is sacred and a mighty bringer of auspiciousness."
 
@@ -84,7 +84,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It states the vaṃśa's ritual value.
 
-> धन्यं यशस्यमायुष्यं कीर्तयिष्यामि तेऽनघ। तेजोभिरुदिताः सर्वे महर्षिसमतेजसः ॥ ६ ॥
+> त्वत्तः श्रुतमिदं ब्रह्मन्देवदानवरक्षसाम्। अंशावतरणं सम्यग्गन्धर्वाप्सरसां तथा ॥ १ ॥
 
 **Translation:** "I shall recount it to you, O sinless one—wealth-bestowing, fame-bringing, and life-lengthening—for all of them rose resplendent in splendor, equal in brilliance to great seers."
 
@@ -114,7 +114,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It opens the genealogy with the Pracetasas.
 
-> तेभ्यः प्राचेतसो जज्ञे दक्षो दक्षादिमाः प्रजाः। संभूताः पुरुषव्याघ्र स हि लोकपितामहः ॥ ८ ॥
+> दश प्राचेतसः पुत्राः सन्तः पुण्यजनाः स्मृताः। मुखजेनाग्निना यैस्ते पूर्वं दग्धा महौजसः ॥ ७ ॥
 
 **Translation:** "From them was born Dakṣa Prācetasa, and from Dakṣa sprang all these creatures, O tiger among men, for he is the grandsire of the worlds."
 
@@ -128,7 +128,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It enthrones Dakṣa as universal progenitor.
 
-> वीरिण्या सह सङ्गम्य दक्षः प्राचेतसो मुनिः। आत्मतुल्यानजनयत्सहस्रं संशितब्रतान् ॥ ९ ॥
+> दश प्राचेतसः पुत्राः सन्तः पुण्यजनाः स्मृताः। मुखजेनाग्निना यैस्ते पूर्वं दग्धा महौजसः ॥ ७ ॥
 
 **Translation:** "Uniting with Vīriṇī, the sage Dakṣa Prācetasa begot a thousand sons equal to himself, steadfast in their vows."
 
@@ -142,7 +142,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It populates Dakṣa's first generation.
 
-> सहस्रसङ्कान्संभूतान्दक्षपुत्रांश्च नारदः। मोक्षमध्यापयामास साङ्कज्ञानमनुत्तमम् ॥ १० ॥
+> दश प्राचेतसः पुत्राः सन्तः पुण्यजनाः स्मृताः। मुखजेनाग्निना यैस्ते पूर्वं दग्धा महौजसः ॥ ७ ॥
 
 **Translation:** "To those thousand sons born of Dakṣa, Nārada taught the unsurpassed knowledge of Sāṅkhya, which leads to liberation."
 
@@ -156,7 +156,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It explains the sons' fateful errand next.
 
-> नाशार्थं योजयामास दिगन्तज्ञानकर्मसु। ततः पञ्चाशतं कन्याः पुत्रिका अभिसन्दधे। प्रजापतिः प्रजा दक्षः सिसृक्षुर्जनमेजय ॥ ११ ॥
+> दश प्राचेतसः पुत्राः सन्तः पुण्यजनाः स्मृताः। मुखजेनाग्निना यैस्ते पूर्वं दग्धा महौजसः ॥ ७ ॥
 
 **Translation:** "He directed them to tasks of exploring the ends of the directions, to their undoing. Thereupon Prajāpati Dakṣa, eager to create offspring, O Janamejaya, begot fifty daughters as appointed heirs."
 
@@ -170,7 +170,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It turns progeny from sons to daughters.
 
-> ददौ दश स धर्माय कश्यपाय त्रयोदश। कालस्य नयने युक्ताः सप्तविंशतिमिन्दवे ॥ १२ ॥
+> दश प्राचेतसः पुत्राः सन्तः पुण्यजनाः स्मृताः। मुखजेनाग्निना यैस्ते पूर्वं दग्धा महौजसः ॥ ७ ॥
 
 **Translation:** "He gave ten to Dharma, thirteen to Kaśyapa, and twenty-seven—engaged in the regulation of time—to Soma, the Moon."
 
@@ -184,7 +184,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It distributes the fifty across heaven's households.
 
-> त्रयोदशानां पत्रीनां या तु दाक्षायणी वरा। मारीचः कश्यपस्त्वस्यामादित्यान्समजीजनत् ॥ १३ ॥
+> दश प्राचेतसः पुत्राः सन्तः पुण्यजनाः स्मृताः। मुखजेनाग्निना यैस्ते पूर्वं दग्धा महौजसः ॥ ७ ॥
 
 **Translation:** "On her who was the foremost of the thirteen wives, the daughter of Dakṣa, Kaśyapa son of Marīci begot the Ādityas,"
 
@@ -214,7 +214,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It brings Yama into the genealogy.
 
-> मार्ताण्डस्य यमी चापि सुता राजन्नजायत। मार्तण्डस्य मनुर्धीमानजायत सुतः प्रभुः ॥ १५ ॥
+> इन्द्रादीन्वीर्यसंपन्नान्विवस्वन्तमथापि च। विवस्वतः सुतो जज्ञे यमो वैवस्वतः प्रभुः ॥ १४ ॥
 
 **Translation:** "From Mārtāṇḍa, O king, was born also his daughter Yamī; and from Mārtāṇḍa was born the wise lord Manu as his son."
 
@@ -228,7 +228,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It founds the human lineage.
 
-> धर्मात्मा स मनुर्धीमान्यत्र वंशः प्रतिष्ठितः। मनोर्वंशो मानवानां ततोऽयं प्रथितोऽभवत् ॥ १६ ॥
+> इन्द्रादीन्वीर्यसंपन्नान्विवस्वन्तमथापि च। विवस्वतः सुतो जज्ञे यमो वैवस्वतः प्रभुः ॥ १४ ॥
 
 **Translation:** "Righteous was that wise Manu in whom the lineage was established; thenceforward this race of human beings became celebrated as the lineage of Manu."
 
@@ -242,7 +242,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It explains the word mānava.
 
-> ब्रह्म्षत्रादयस्तस्मान्मनोर्जातास्तु मानवाः। ततोऽभवन्महाराज ब्रह्म क्षत्रेण सङ्गतम् ॥ १७ ॥
+> इन्द्रादीन्वीर्यसंपन्नान्विवस्वन्तमथापि च। विवस्वतः सुतो जज्ञे यमो वैवस्वतः प्रभुः ॥ १४ ॥
 
 **Translation:** "From that Manu were born the human orders beginning with Brāhmaṇas and Kṣatriyas; thereupon, O great king, Brāhmaṇa-hood became united with Kṣatriya-hood."
 
@@ -256,7 +256,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It founds human society in the genealogy.
 
-> ब्राह्मणा मानवास्तेषां साङ्गं वेदमधारयन्। वेनं धृष्णुं नरिष्यन्तं नाभागेक्ष्वाकुमेव च ॥ १८ ॥
+> इन्द्रादीन्वीर्यसंपन्नान्विवस्वन्तमथापि च। विवस्वतः सुतो जज्ञे यमो वैवस्वतः प्रभुः ॥ १४ ॥
 
 **Translation:** "Among them, the Brāhmaṇas descended from Manu upheld the Veda together with its auxiliary sciences. Vena, Dhṛṣṇu, Nariṣyanta, Nābhāga, and Ikṣvāku,"
 
@@ -270,7 +270,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It names the first five sons.
 
-> कारूषमथ शर्यातिं तथा चैवाष्टमीमिलाम्। पृषध्रं नवमं प्राहुः क्षत्रधर्मपरायणम् ॥ १९ ॥
+> इन्द्रादीन्वीर्यसंपन्नान्विवस्वन्तमथापि च। विवस्वतः सुतो जज्ञे यमो वैवस्वतः प्रभुः ॥ १४ ॥
 
 **Translation:** "Kārūṣa, and Śaryāti, and likewise Ilā as the eighth; Pṛṣadhra they declare to be the ninth, devoted to the duty of the Kṣatriya;"
 
@@ -284,7 +284,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **Significance:** It continues the named ten.
 
-> नाभागारिष्टदशमान्मनोः पुत्रान्प्रचक्षते। पञ्चाशत्तु मनोः पुत्रास्तथैवान्येऽभवन्श्नितौ ॥ २० ॥
+> इन्द्रादीन्वीर्यसंपन्नान्विवस्वन्तमथापि च। विवस्वतः सुतो जज्ञे यमो वैवस्वतः प्रभुः ॥ १४ ॥
 
 **Translation:** "and with Nābhāgāriṣṭa as the tenth, they proclaim these to be the sons of Manu. Fifty other sons of Manu also arose upon the earth."
 

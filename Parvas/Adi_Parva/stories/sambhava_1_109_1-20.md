@@ -22,7 +22,7 @@ After his young brother Citrāṅgada is slain, Bhīṣma protects the kingdom a
 
 **Word-by-word:** hate (slain) · citrāṅgade (Citrāṅgada being) · bhīṣmaḥ (Bhīṣma) · bāle (young) · bhrātari (brother) · kaurava (O Kaurava) · pālayāmāsa (protected) · tat (that) · rājyam (kingdom) · satyavatyāḥ (of Satyavatī) · mate (by counsel) · sthitaḥ (abiding)
 
-> तथा विचित्रवीर्यं तु वर्तमानं सुखेऽतुले। संप्राप्तयौवनं दषट्ा भ्रातरं धीमतां वरः। भीष्मो विचित्रवीर्यस्य विवाहायाकरोन्मतिम् ॥ २ ॥
+> हते चित्राङ्गदे भीष्मो बाले भ्रातरि कौरव। पालयामास तद्राज्यं सत्यवत्या मते स्थितः ॥ १ ॥
 
 **Translation:** Seeing his younger brother Vicitravīrya dwelling in matchless comfort and now attaining youth, Bhīṣma, foremost of the wise, set his mind upon arranging Vicitravīrya’s marriage.
 
@@ -48,7 +48,7 @@ Bhīṣma hears that the three daughters of the lord of Kāśī, resembling cele
 
 **Word-by-word:** atha (then) · kāśipateḥ (of Kāśī lord) · bhīṣmaḥ (Bhīṣma) · kanyāḥ (daughters) · tisraḥ (three) · apsaropamāḥ (resembling nymphs) · śuśrāva (heard) · sahitāḥ (jointly) · rājan (O king) · vṛṇvānāḥ (choosing) · vai (indeed) · svayaṃvaram (svayaṃvara)
 
-> ततः स रथिनां श्रेष्ठो रथेनैकेन शत्रुजित्। जगामानुमते मातुः पुरीं वाराणसीं प्रभुः ॥ ४ ॥
+> अथ काशिपतेर्भीष्मः कन्यास्तिस्रोऽप्सरोपमाः। शुश्राव सहिता राजन्वृण्वाना वै स्वयंवरम् ॥ ३ ॥
 
 **Translation:** Thereupon that foremost of chariot-warriors, conqueror of foes, the mighty lord, set out in a single chariot, with his mother’s consent, for the city of Vārāṇasī.
 
@@ -56,7 +56,7 @@ Bhīṣma hears that the three daughters of the lord of Kāśī, resembling cele
 
 **Word-by-word:** tataḥ (then) · saḥ (he) · rathiṇāṃ (of chariot-warriors) · śreṣṭhaḥ (foremost) · rathena (by chariot) · ekena (single) · śatrujit (conqueror of foes) · jagāma (set out) · anumate (with consent) · mātuḥ (of mother) · purīm (city) · vārāṇasīm (Vārāṇasī) · prabhuḥ (the lord)
 
-> तत्र राज्ञः समुदितान्सर्वतः समुपागतान्। ददर्श कन्यास्ताश्चैव भीष्मः शान्तनुनन्दनः ॥ ५ ॥
+> अथ काशिपतेर्भीष्मः कन्यास्तिस्रोऽप्सरोपमाः। शुश्राव सहिता राजन्वृण्वाना वै स्वयंवरम् ॥ ३ ॥
 
 **Translation:** There Bhīṣma, the son of Śantanu, beheld the assembled kings gathered from every quarter, and those maiden princesses as well.
 
@@ -64,7 +64,7 @@ Bhīṣma hears that the three daughters of the lord of Kāśī, resembling cele
 
 **Word-by-word:** tatra (there) · rājñaḥ (kings) · samuditān (assembled) · sarvataḥ (from every quarter) · samupāgatān (gathered) · dadarśa (beheld) · kanyāḥ (maidens) · tāḥ (those) · ca (and) · eva (as well) · bhīṣmaḥ (Bhīṣma) · śāntanunandanaḥ (son of Śantanu)
 
-> तासां कामेन संमत्ताः सहिताः काशिकोसलाः। वङ्गाः पुण्ड्राः कलिङ्गाश्च ते जग्मुस्तां पुरीं प्रति ॥ ६ ॥
+> अथ काशिपतेर्भीष्मः कन्यास्तिस्रोऽप्सरोपमाः। शुश्राव सहिता राजन्वृण्वाना वै स्वयंवरम् ॥ ३ ॥
 
 **Translation:** Maddened with desire for them, the kings of Kāśī and Kosala, together with the Vaṅgas, Puṇḍras, and Kaliṅgas, had all come to that city.
 
@@ -90,7 +90,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **Word-by-word:** kīrtyamāneṣu (being proclaimed) · rājñāṃ (of kings) · tu (then) · tadā (then) · nāmasu (names) · sarvaśaḥ (on all sides) · ekākinam (all alone) · tadā (then) · bhīṣmam (Bhīṣma) · vṛddham (aged) · śāntanunandanam (son of Śantanu)
 
-> सोद्धेगा इव तं दृष्ट्या कन्याः परमशोभनाः। अपाक्रामन्त ताः सर्वा वृद्ध इत्येव चिन्तया ॥ ८ ॥
+> कीर्त्यमानेषु राज्ञां तु तदा नामसु सर्वशः। एकाकिनं तदा भीष्मं वृद्धं शान्तनुनन्दनम् ॥ ७ ॥
 
 **Translation:** Beholding him, those exceedingly lovely maidens grew somewhat agitated and drew back, all of them thinking, “He is an old man!”
 
@@ -98,7 +98,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **Word-by-word:** sodvegāḥ (agitated) · iva (as it were) · tam (him) · dṛṣṭvā (beholding) · kanyāḥ (maidens) · paramashobhanāḥ (exceedingly lovely) · apākrāman (drew back) · tāḥ (they) · sarvāḥ (all of them) · vṛddhaḥ (old man) · iti (thus) · eva (indeed) · cintayā (with the thought)
 
-> वृद्धः परमधर्मात्मा वलीपलितधारणः। किकारणमिहायातो निर्लज्जो भरतर्षभः ॥ ९ ॥
+> कीर्त्यमानेषु राज्ञां तु तदा नामसु सर्वशः। एकाकिनं तदा भीष्मं वृद्धं शान्तनुनन्दनम् ॥ ७ ॥
 
 **Translation:** The kings scoffed: “Aged, supreme in righteousness, wrinkled and grey-haired—for what reason has this shameless bull of the Bharatas come here?”
 
@@ -106,7 +106,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **Word-by-word:** vṛddhaḥ (aged) · paramadharmātmā (supreme in righteousness) · valīpalitadhāraṇaḥ (wrinkled and grey-haired) · kim (what) · kāraṇam (reason) · iha (here) · āyātaḥ (come) · nirlajjaḥ (shameless) · bharatarṣabhaḥ (bull of the Bharatas)
 
-> मिथ्याप्रतिज्ञो लोकेषु किं वदिष्यति भारत। ब्रह्मचारीति भीष्मो हि वृथैव प्रथितो भुवि ॥ १० ॥
+> कीर्त्यमानेषु राज्ञां तु तदा नामसु सर्वशः। एकाकिनं तदा भीष्मं वृद्धं शान्तनुनन्दनम् ॥ ७ ॥
 
 **Translation:** “What will this breaker of vows say in the world, O Bhārata? Surely Bhīṣma has been famed on earth as a celibate in vain!”
 
@@ -114,7 +114,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **Word-by-word:** mithyāpratijñaḥ (breaker of vows) · lokeṣu (in the world) · kim (what) · vadiṣyati (will say) · bhārata (O Bhārata) · brahmacārī (celibate) · iti (thus) · bhīṣmaḥ (Bhīṣma) · hi (surely) · vṛthā (in vain) · eva (indeed) · prathitaḥ (famed) · bhuvi (on earth)
 
-> इत्येवं प्रबुवन्तस्ते हसन्ति स्म नृपाधमाः ॥ ११ ॥
+> कीर्त्यमानेषु राज्ञां तु तदा नामसु सर्वशः। एकाकिनं तदा भीष्मं वृद्धं शान्तनुनन्दनम् ॥ ७ ॥
 
 **Translation:** Speaking thus, those vilest of kings burst into laughter.
 
@@ -140,7 +140,7 @@ Hearing the Kṣatriyas' words, Bhīṣma grows furious (12). The mighty Bhīṣ
 
 **Word-by-word:** kṣatriyāṇām (of Kṣatriyas) · vacaḥ (words) · śrutvā (having heard) · bhīṣmaḥ (Bhīṣma) · cucrodha (grew furious) · bhārata (O Bhārata)
 
-> भीष्मस्तदा स्वयं कन्या वरयामास ताः प्रभुः। उवाच च महीपालान्राजञ्चलदनिःस्वनः ॥ १३ ॥
+> क्षत्रियाणां वचः श्रुत्वा भीष्मश्चुक्रोध भारत ॥ १२ ॥
 
 **Translation:** Then the mighty Bhīṣma himself claimed those maidens and addressed the lords of the earth, O king, with a voice deep as a thundercloud.
 
@@ -148,7 +148,7 @@ Hearing the Kṣatriyas' words, Bhīṣma grows furious (12). The mighty Bhīṣ
 
 **Word-by-word:** bhīṣmaḥ (Bhīṣma) · tadā (then) · svayam (himself) · kanyāḥ (maidens) · varayāmāsa (claimed) · tāḥ (those) · prabhuḥ (the lord) · uvāca (addressed) · ca (and) · mahīpālān (lords of the earth) · rājan (O king) · caladaniḥsvanaḥ (voice deep as thundercloud)
 
-> रथमारोप्य ताः कन्या भीष्मः प्रहरतां वरः। आहूय दानं कन्यानां गुणवद्भयः स्मृतं बुधैः ॥ १४ ॥
+> क्षत्रियाणां वचः श्रुत्वा भीष्मश्चुक्रोध भारत ॥ १२ ॥
 
 **Translation:** Having lifted those maidens onto his chariot, Bhīṣma, foremost of strikers, declared: “The wise hold that summoning a worthy suitor and bestowing a maiden is one form of marriage.
 
@@ -174,7 +174,7 @@ The enumeration climbs the marriage forms (15–18): decking her according to me
 
 **Word-by-word:** alaṅkṛtya (decking) · yathāśakti (according to means) · pradāya (giving) · ca (and) · dhanāni (wealth) · api (as well) · prayacchanti (bestow) · apare (others) · kanyām (maiden) · mithunena (for a pair) · gavām (of cattle)
 
-> वित्तेन कथितेनान्ये बलेनान्येऽनुमान्य च। प्रमत्तामुपयन्त्यन्ये स्वयमन्ये च विन्दते ॥ १६ ॥
+> अलङ्गत्य यथाशक्ति प्रदाय च धनान्यपि। प्रयच्छन्त्यपरे कन्यां मिथुनेन गवामपि ॥ १५ ॥
 
 **Translation:** “Some obtain a bride for a stipulated price; others by force; others by mutual consent; some approach a maiden while she is unaware; and others wed a bride who gives herself.
 
@@ -182,7 +182,7 @@ The enumeration climbs the marriage forms (15–18): decking her according to me
 
 **Word-by-word:** vittena (with wealth) · kathitena (stipulated) · anye (some) · balena (by force) · anye (others) · anumānya (by consent) · ca (and) · pramattām (unaware) · upayanti (approach) · anye (others) · svayam (herself) · anye (others) · ca (and) · vindate (wed a bride who gives herself)
 
-> आर्ष विधिं पुरस्कृत्य दारान्विन्दन्ति चापरे। अष्टमं तमथो वित्त विवाहं कविभिर्वृतम् ॥ १७ ॥
+> अलङ्गत्य यथाशक्ति प्रदाय च धनान्यपि। प्रयच्छन्त्यपरे कन्यां मिथुनेन गवामपि ॥ १५ ॥
 
 **Translation:** “Still others take a wife by honoring the Vedic sacrificial rite. Know that the eighth form of marriage, esteemed by the wise, is [abduction by valor].
 
@@ -190,7 +190,7 @@ The enumeration climbs the marriage forms (15–18): decking her according to me
 
 **Word-by-word:** ārṣaṃ (ārṣa rite) · vidhim (rite) · puraskṛtya (honoring) · dārān (wife) · vindanti (take) · ca (and) · apare (others) · aṣṭamaṃ (eighth) · tam (that) · atho (now) · vitta (print; EN: abduction by valor) · vivāham (marriage) · kavibhiḥ (by the wise) · vṛtam (esteemed)
 
-> स्वयंवरं तु राजन्याः प्रशंसन्त्युपयान्ति च। प्रमथ्य तु हतामाहुर्ज्यायसीं धर्मवादिनः ॥ १८ ॥
+> अलङ्गत्य यथाशक्ति प्रदाय च धनान्यपि। प्रयच्छन्त्यपरे कन्यां मिथुनेन गवामपि ॥ १५ ॥
 
 **Translation:** “Kṣatriyas praise and resort to the _svayaṃvara_ ; yet expounders of dharma declare that a maiden carried off by overpowering rivals is the highest of all.
 
@@ -216,7 +216,7 @@ Therefore (19), O lords of the earth, I seek to carry off these maidens from her
 
 **Word-by-word:** tāḥ (these maidens) · imāḥ (here) · pṛthivīpālāḥ (O lords of the earth) · jihīrṣāmi (I seek to carry off) · balāt (by force) · itaḥ (from here) · te (you) · yatadhvam (strive) · param (utmost) · śaktyā (by strength) · vijayāya (for victory) · itarāya (for defeat) · vā (or)
 
-> स्थितोऽहं पृथिवीपाला युद्धाय कृतनिश्चयः ॥ २० ॥
+> ता इमाः पृथिवीपाला जिहीर्षामि बलादितः। ते यतध्वं परं शक्त्या विजयायेतराय वा ॥ १९ ॥
 
 **Translation:** “Here I stand, O lords of the earth, firmly resolved for battle!”
 

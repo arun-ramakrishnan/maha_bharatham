@@ -27,7 +27,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The six-sun image is the epitome's signature compression — an entire war foretold in a sky. Yudhiṣṭhira's gesture frames every later event as his choice, not fate's.
 
-> 1 वनं प्रस्थापयामास तेजस्वी सत्यविक्रमः। १ प्राणेभ्योऽपि प्रियतरं भ्रातरं सव्यसाचिनम् ॥ ४२ ॥
+> षद्लुर्येवाभवत्पृथ्वी पाण्डवैः सत्यविक्रमैः। ततो निमित्ते कस्मिश्चिद्धर्मराजो युधिष्ठिरः ॥ ४१ ॥
 
 **Translation:** "resplendent and of truthful prowess, sent forth to the forest his ambidextrous brother, dearer to him than life itself—"
 
@@ -57,7 +57,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The precise duration is the epitome's way of honoring detail without slowing: the year-and-month is the seed-gestation of Arjuna's later glory.
 
-> तीर्थयात्रां च कृतवान्नागकन्यामवाप च। | पाण्ड्यस्य तनयां लब्ध्वा तत्र ताभ्यांसहोषितः ॥ ४४ ॥
+> अर्जुनं पुरुषव्याप्रं स्थिरात्मानं गुणैर्युतम्। स वै संवत्सरं पूर्ण मासं चैकं वने वसन् ॥ ४३ ॥
 
 **Translation:** "he performed a pilgrimage to sacred waters and won the nāga maiden; and having obtained the daughter of the Pāṇḍya king, he dwelt there with those two."
 
@@ -87,7 +87,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** Hṛṣīkeśa (Kṛṣṇa) entering the epitome here is the pivot: from this point the cousins' fates are braided.
 
-> अनुजां वासुदेवस्य सुभद्रां भद्रभाषिणीम्। सा शचीव महेन्द्रेण श्रीः कृष्णेनेव सङ्गता ॥ ४६ ॥
+> ततोऽगच्छ्द्धषीकेशं द्वारवत्यां कदाचन। लब्धवांस्तत्र बीभत्सुर्भार्यां राजीवलोचनाम् ॥ ४५ ॥
 
 **Translation:** "Subhadrā of auspicious speech, the younger sister of Vāsudeva; she was united with the Pāṇḍava Arjuna like Śacī with great Indra, or Śrī with Kṛṣṇa."
 
@@ -101,7 +101,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** Subhadrā's marriage is the seed of Abhimanyu and the dynasty's continuation — the epitome quietly plants it here.
 
-> सुभद्रा युयुजे प्रीत्या पाण्डवेनार्जुनेन ह। अतर्पयद्य कौन्तेयः खाण्डवे हव्यवाहनम् ॥ ४७ ॥
+> ततोऽगच्छ्द्धषीकेशं द्वारवत्यां कदाचन। लब्धवांस्तत्र बीभत्सुर्भार्यां राजीवलोचनाम् ॥ ४५ ॥
 
 **Translation:** "Subhadrā was joined in love with the Pāṇḍava Arjuna; and the son of Kuntī gratified the Fire-god, bearer of oblations, in the Khāṇḍava forest."
 
@@ -131,7 +131,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The epitome states the alliance as theorem: Pārtha + Keśava = no heavy task. It is the book's standing formula for victory.
 
-> व्यवसायसहायस्य विष्णोः शत्रुवधेष्विव। पार्थायाग्नि्ददौ चापि गाण्डीवं धनुरुत्तमम् ॥ ४९ ॥
+> बीभत्सुर्वासुदेवेन सहितो नृपसत्तम। नातिभारो हि पार्थस्य केशवेन सहाभवत् ॥ ४८ ॥
 
 **Translation:** "just as for Viṣṇu aided by his own resolve in the slaying of his foes. Agni also gave to Pārtha the supreme bow Gāṇḍīva,"
 
@@ -145,7 +145,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The bow is the instrument of the entire war to come; the epitome records its origin in one line.
 
-> इषुधी चाक्षयैर्बाणै रथं च कपिलक्षणम्। मोक्षयामास बीभत्सुर्मयं यत्र महासुरम् ॥ ५० ॥
+> बीभत्सुर्वासुदेवेन सहितो नृपसत्तम। नातिभारो हि पार्थस्य केशवेन सहाभवत् ॥ ४८ ॥
 
 **Translation:** "two quivers with inexhaustible arrows, and a chariot bearing the monkey emblem; there Bībhatsu spared the great asura Maya."
 
@@ -175,7 +175,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The epitome names the psychological cause of the catastrophe: not enmity but greed, *lobha*, in the "dull-witted" king.
 
-> ततोऽक्षैर्वञ्चयित्वा च सौबलेन युधिष्ठिरम्। वनं प्रस्थापयामास सप्तवर्षाणि पञ्च च ॥ ५२ ॥
+> स चकार सभां दिव्यां सर्वरन्नसमाचिताम्। तस्यां दुर्योधनो मन्दो लोभं चक्रे सुदुर्मतिः ॥ ५१ ॥
 
 **Translation:** "Then, having cheated Yudhiṣṭhira at dice through the son of Subala, he banished them to the forest for seven years and five,"
 
@@ -189,7 +189,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The dice are the hinge of the whole book; the epitome gives them exactly three words: *akṣaiḥ vañcayitvā*.
 
-> अज्ञातमेकं राष्ट्रे च ततो वर्षं त्रयोदशम्। ततश्चतुर्दशे वर्षें याचमानाः स्वकं वसु ॥ ५३ ॥
+> स चकार सभां दिव्यां सर्वरन्नसमाचिताम्। तस्यां दुर्योधनो मन्दो लोभं चक्रे सुदुर्मतिः ॥ ५१ ॥
 
 **Translation:** "and for one thirteenth year to be spent incognito within a populated realm. Then, in the fourteenth year, asking back their own rightful wealth,"
 
@@ -203,7 +203,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The incognito year is the promise's last term; the request converts lawful waiting into a claim.
 
-> नालभन्त महाराज ततो युद्धरमवर्तत। ततस्ते क्षत्रमुत्साद्य हत्वा दुर्योधनं नृपम् ॥ ५४ ॥
+> स चकार सभां दिव्यां सर्वरन्नसमाचिताम्। तस्यां दुर्योधनो मन्दो लोभं चक्रे सुदुर्मतिः ॥ ५१ ॥
 
 **Translation:** "they did not receive it, O great king; thereupon the war broke out. Then, having uprooted the kṣatriya host and slain King Duryodhana,"
 
@@ -233,7 +233,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The sacrifices are the restoration of order after destruction; the aśvamedha re-draws the map of dharma.
 
-> धृतराष्ट्रे गते स्वर्गं विदुरे पञ्चतां गते। | गमयित्वा क्रियां स्वर्ग्यां राज्ञाममिततेजसाम् ॥ ५६ ॥
+> राज्यं विहतभूयिष्ठं प्रत्यपद्यन्त पाण्डवाः। इष्टा क्रतुंश्च विविधानश्वमेधादिकान्बहून् ॥ ५५ ॥
 
 **Translation:** "When Dhṛtarāṣṭra had gone to heaven and Vidura had passed into the five elements, having performed the funerary rites leading to heaven for those kings of boundless energy,"
 
@@ -247,7 +247,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** Vidura's dissolution into the elements returns him to the world's body; Dhṛtarāṣṭra's heaven completes the elder generation.
 
-> स्वं धाम याते वाष्गेये कृष्णदारान्प्रक्ष्य च। । महाप्रस्थानिकं कृत्वा गताः स्वर्गमनुत्तमम् ॥ ५७ ॥
+> राज्यं विहतभूयिष्ठं प्रत्यपद्यन्त पाण्डवाः। इष्टा क्रतुंश्च विविधानश्वमेधादिकान्बहून् ॥ ५५ ॥
 
 **Translation:** "and when Vārṣṇeya had departed to his own supreme abode, having protected Kṛṣṇa's wives and undertaken the Great Journey, they attained the unsurpassed heaven."
 
@@ -261,7 +261,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **Significance:** The Great Journey converts the whole story into a procession toward heaven; the Pāṇḍavas' end is an attainment, *gataḥ svargam anuttamam*.
 
-> एवमेतत्पुरावृत्तं तेषामक्किष्टकर्मणाम्। भेदो राज्यविनाशश्च जयश्च जयतांवर ॥ ५८ ॥
+> राज्यं विहतभूयिष्ठं प्रत्यपद्यन्त पाण्डवाः। इष्टा क्रतुंश्च विविधानश्वमेधादिकान्बहून् ॥ ५५ ॥
 
 **Translation:** "Thus occurred of old that history of those men of untiring deeds—their dissension, the ruin of the kingdom, and their victory, O foremost of conquerors."
 

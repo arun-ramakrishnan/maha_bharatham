@@ -28,7 +28,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It opens the waiting that tests both pledges of 1.94.
 
-> शकुन्तला चिन्तयन्ती राजानं कार्यगौरवात्। दिवारात्रमनिद्रैव स्रानभोजनवर्जिता ॥ २ ॥
+> प्रतिज्ञाय च दुष्यन्ते प्रतियाते दिने दिने। गर्भश्च ववृधे तस्यां राजपुत्र्यां महात्मनः ॥ १ ॥
 
 **Translation:** "Brooding over the king because of the gravity of the matter, Śakuntalā passed day and night sleepless, abstaining from bathing and food."
 
@@ -42,7 +42,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It embodies the waiting the escort-promise will answer or fail.
 
-> राजप्रेषणिका विप्राश्चतुरङ्गबलान्विताः। अद्य श्रो वा परश्वो वा समायान्तीति निश्चिता ॥ ३ ॥
+> प्रतिज्ञाय च दुष्यन्ते प्रतियाते दिने दिने। गर्भश्च ववृधे तस्यां राजपुत्र्यां महात्मनः ॥ १ ॥
 
 **Translation:** "She remained convinced that Brāhmaṇas dispatched by the king, escorted by a fourfold army, would arrive today, tomorrow, or the day after."
 
@@ -56,7 +56,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It quotes his escort-promise (1.94.36–39) back as her daily expectation.
 
-> दिनान्पक्षानृतून्मासानयनानि च सर्वशः। गण्यमानानि वर्षाणि व्यतीयुस्त्रीणि भारत ॥ ४ ॥
+> प्रतिज्ञाय च दुष्यन्ते प्रतियाते दिने दिने। गर्भश्च ववृधे तस्यां राजपुत्र्यां महात्मनः ॥ १ ॥
 
 **Translation:** "As days, fortnights, seasons, months, and half-years were counted one by one in every way, three full years elapsed, O Bhārata."
 
@@ -86,7 +86,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It introduces the counsel that releases her to give birth.
 
-> शृणु भद्रे लोकवृत्तं श्रुत्वा यद्रोचते तव। तत्कुरुष्व हितं देवि नावमान्यं गुरोर्वचः ॥ ६ ॥
+> त्रिषु वर्षेषु पूर्णेषु ऋषेर्वचनगौरवात्। ऋषिपत्त्यः सुबहुशो हेतुमद्धाक्यमब्रुवन् ॥ ५ ॥
 
 **Translation:** "The wives of the ṛṣis said: 'Hear the way of the world, auspicious one, and having heard it, do what pleases you and is for your good, O lady; a guru's word must never be disregarded.'"
 
@@ -100,7 +100,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It frames her birth-decision as obedience, not desperation.
 
-> देवानां दैवतं विष्णुर्विप्राणामस्यन्ब्रह्म च। नारीणां दैवतं भर्ता लोकानां ब्राह्मणो गुरुः ॥ ७ ॥
+> त्रिषु वर्षेषु पूर्णेषु ऋषेर्वचनगौरवात्। ऋषिपत्त्यः सुबहुशो हेतुमद्धाक्यमब्रुवन् ॥ ५ ॥
 
 **Translation:** "'Viṣṇu is the deity of the gods, and Fire and the Veda are the deities of the Brāhmaṇas; the husband is the deity of women, and the Brāhmaṇa is the guru of all worlds.'"
 
@@ -114,7 +114,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It theologizes the counsel: her father's word outranks her waiting.
 
-> सूतिकाले प्रसूष्वेति भगवांस्ते पिताऽब्रवीत्। करिष्यामीति कर्तव्यं तदा ते सुकृतं भवेत् ॥ ८ ॥
+> त्रिषु वर्षेषु पूर्णेषु ऋषेर्वचनगौरवात्। ऋषिपत्त्यः सुबहुशो हेतुमद्धाक्यमब्रुवन् ॥ ५ ॥
 
 **Translation:** "'Your revered father declared, "Give birth at the appointed time of delivery." If you act with the resolve "I shall do so," then merit will be yours.'"
 
@@ -144,7 +144,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It delivers the child the condition named.
 
-> त्रिषु वर्षेषु पूर्णेषु प्राजायत शकुन्तला। रूपौदार्यगुणोपेतं दौष्यन्तिं जनमेजय ॥ १० ॥
+> पत्रीनां वचनं श्रुत्वा साधु साध्वित्यचिन्तयत्। गर्भ सुषाव वामोरूः कुमारममितौजसम् ॥ ९ ॥
 
 **Translation:** "When the three years were completed, Śakuntalā gave birth to Duṣyanta's son, endowed with beauty, generosity, and noble qualities, O Janamejaya."
 
@@ -158,7 +158,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It restates the birth under the father's name — *dauṣyanti*, Duṣyanta's son.
 
-> जाते तस्मिन्न्तरिक्षात्पुष्यवृष्टिः पपात ह। देवदुन्दुभयो नेदुर्नृतुश्चाप्सरोगणाः ॥ ११ ॥
+> पत्रीनां वचनं श्रुत्वा साधु साध्वित्यचिन्तयत्। गर्भ सुषाव वामोरूः कुमारममितौजसम् ॥ ९ ॥
 
 **Translation:** "When he was born, a shower of flowers fell from the sky; celestial kettledrums resounded, and troops of Apsarases danced."
 
@@ -172,7 +172,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It ratifies the birth cosmically before Śakra speaks.
 
-> गायद्धि्मधुरं तत्र देवैः शक्रोऽभ्युवाच ह। शकुन्तले तव सुतश्चक्रवर्ती भविष्यति ॥ १२ ॥
+> पत्रीनां वचनं श्रुत्वा साधु साध्वित्यचिन्तयत्। गर्भ सुषाव वामोरूः कुमारममितौजसम् ॥ ९ ॥
 
 **Translation:** "While the gods sang sweetly there, Śakra spoke aloud: 'O Śakuntalā, your son shall become a universal emperor.'"
 
@@ -186,7 +186,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It prophesies the son's universal rule, exceeding her condition's crown-princeship.
 
-> बलं तेजश्च रूपं च न समं भुवि केनचित्। आहर्ता वाजिमेधस्य शतसङ्कास्य पौरवः ॥ १३ ॥
+> पत्रीनां वचनं श्रुत्वा साधु साध्वित्यचिन्तयत्। गर्भ सुषाव वामोरूः कुमारममितौजसम् ॥ ९ ॥
 
 **Translation:** "'His strength, radiance, and beauty will have no equal on earth; this Paurava shall be the performer of a hundred horse sacrifices.'"
 
@@ -200,7 +200,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It specifies his unparalleled quality and sacrificial career.
 
-> अनेकैरपि साहस्रै राजसूयादिभिर्मखैः। स्वार्थं ब्राह्मणसात्कृत्वा दक्षिणाममितां ददत् ॥ १४ ॥
+> पत्रीनां वचनं श्रुत्वा साधु साध्वित्यचिन्तयत्। गर्भ सुषाव वामोरूः कुमारममितौजसम् ॥ ९ ॥
 
 **Translation:** "'Through many Rājasūya and other sacrifices reckoned in the thousands, he shall bestow his own wealth upon Brāhmaṇas, giving immeasurable sacrificial fees.'"
 
@@ -230,7 +230,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It moves the birth from marvel to household fact.
 
-> शकुन्तला च तच्छुत्वा परं हर्षमवाप सा।द्विजानाहूय मुनिभिः सत्कृत्य च महायशाः ॥ १६ ॥
+> देवतानां वचः श्रुत्वा कण्वाश्रमनिवासिनः। सभाजयन्तः कण्वस्य सुतां सर्वे महर्षयः ॥ १५ ॥
 
 **Translation:** "Hearing that, the illustrious Śakuntalā attained supreme joy; summoning the twice-born and honoring them together with the sages —"
 
@@ -244,7 +244,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It restores her agency in the hermitage's ritual economy.
 
-> जातकर्मादिसंस्कारं कण्वः पुण्यवतां वरः। तस्याथ कारयामास वर्धमानस्य चासकृत् ॥ १७ ॥
+> देवतानां वचः श्रुत्वा कण्वाश्रमनिवासिनः। सभाजयन्तः कण्वस्य सुतां सर्वे महर्षयः ॥ १५ ॥
 
 **Translation:** "Kaṇva, foremost of the meritorious, repeatedly caused the natal rites and subsequent sacraments to be performed for the growing boy."
 
@@ -258,7 +258,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It regularizes the boy's life within hermitage order.
 
-> यथाविधि यथान्यायं क्रियाः सर्वास्त्वकारयत्। दन्तैः शुक्कैः शिखरिभिःसिंहसंहननोऽभवत् ॥ १८ ॥
+> देवतानां वचः श्रुत्वा कण्वाश्रमनिवासिनः। सभाजयन्तः कण्वस्य सुतां सर्वे महर्षयः ॥ १५ ॥
 
 **Translation:** "He had all the rites duly performed according to ordinance and propriety; and the boy came to possess white, pointed teeth and a lion-like physique."
 
@@ -272,7 +272,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It links ritual propriety to the child's emerging marks.
 
-> चक्राङ्कितकरः श्रीमान्स्वयं विष्णुरिवापरः। चतुष्किष्कुर्महातेजा महामूर्धा महाबलः ॥ १९ ॥
+> देवतानां वचः श्रुत्वा कण्वाश्रमनिवासिनः। सभाजयन्तः कण्वस्य सुतां सर्वे महर्षयः ॥ १५ ॥
 
 **Translation:** "His palms were marked with the discus; glorious, he seemed a second Viṣṇu himself — four cubits tall, of great splendor, broad-headed, and immensely strong."
 
@@ -286,7 +286,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **Significance:** It completes the mark-catalogue that names him emperor-to-be.
 
-> कुमारो देवगर्भाभः स तत्राशु व्यवर्धत। ऋषेर्भयात्तु दुष्यन्तः स्मरन्नैवाह्मयत्तदा ॥ २० ॥
+> देवतानां वचः श्रुत्वा कण्वाश्रमनिवासिनः। सभाजयन्तः कण्वस्य सुतां सर्वे महर्षयः ॥ १५ ॥
 
 **Translation:** "That boy, shining like the offspring of a god, grew swiftly there; meanwhile Duṣyanta, though remembering, did not summon her then out of fear of the ṛṣi."
 

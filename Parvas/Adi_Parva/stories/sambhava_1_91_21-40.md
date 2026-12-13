@@ -28,7 +28,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It sets the passage's movement from landscape to audience.
 
-> यतिभिर्वालखिल्यैश्च वृतं मुनिगणान्वितम्। अग्नयगारैश्च बहुभिः पुष्पसंस्तरसंस्तृतम् ॥ २२ ॥
+> नानावृक्षसमाकीर्ण संप्रज्लितपावकम्। तं तदाऽप्रतिमं श्रीमानाश्रमं प्रत्यपूजयत् ॥ २१ ॥
 
 **Translation:** "surrounded by ascetics and Vālakhilya sages, filled with assemblies of munis, furnished with numerous fire-sanctuaries and strewn with beds of flowers,"
 
@@ -42,7 +42,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It peoples the hermitage before Duṣyanta is admitted to it (vv.37ff.).
 
-> महाकच्छैर्वृहद्धिश्व विभ्राजितमतीव च। मालिनीमभितो राजन्नदीं पुण्यां सुखोदकाम् ॥ २३ ॥
+> नानावृक्षसमाकीर्ण संप्रज्लितपावकम्। तं तदाऽप्रतिमं श्रीमानाश्रमं प्रत्यपूजयत् ॥ २१ ॥
 
 **Translation:** "exceedingly resplendent with towering kaccha trees and vast groves, lying on both sides of the sacred, sweet-watered river Mālinī, O king,"
 
@@ -56,7 +56,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It names the Mālinī, the river of the Śakuntalā episode to come (1.92ff.).
 
-> नैकपक्षिगणाकीर्णा तपोवनमनोरमाम्। तत्रव्यालमृगान्सौम्यान्पश्यन्प्रीतिमवाप सः ॥ २४ ॥
+> नानावृक्षसमाकीर्ण संप्रज्लितपावकम्। तं तदाऽप्रतिमं श्रीमानाश्रमं प्रत्यपूजयत् ॥ २१ ॥
 
 **Translation:** "thronged with flocks of diverse birds and enchanting as a penance-grove; beholding even fierce wild beasts rendered gentle there, he felt great joy."
 
@@ -86,7 +86,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It moves the king from beholding (v.24) to approaching (v.25) to entering (v.32).
 
-> नदीं चाश्रमसंश्चिष्टां पुण्यतोयां ददर्श सः। सर्वप्राणभृतां तत्र जननीमिव धिष्ठिताम् ॥ २६ ॥
+> तं चाप्रतिरथः श्रीमानाश्रमं प्रत्यपद्यत। देवलोकप्रतीकाशं सर्वतः सुमनोहरम् ॥ २५ ॥
 
 **Translation:** "He beheld the sacred-watered river clinging close to the hermitage, abiding there like the very mother of all living creatures,"
 
@@ -100,7 +100,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It consecrates the Mālinī as the episode's presiding presence.
 
-> सचक्रवाकपुलिनां पुष्पफेनप्रवाहिनीम्। सकिन्नरगणावासां वानर्षनिषेविताम् ॥ २७ ॥
+> तं चाप्रतिरथः श्रीमानाश्रमं प्रत्यपद्यत। देवलोकप्रतीकाशं सर्वतः सुमनोहरम् ॥ २५ ॥
 
 **Translation:** "with sandy banks frequented by cakravāka birds, carrying streams of flower-petals and foam, inhabited by bands of Kinnaras, and visited by monkeys and bears,"
 
@@ -114,7 +114,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It completes the river's population before her sacred sound (v.28).
 
-> पुण्यस्वाध्यायसंघुष्टां पुलिनैरुपशोभिताम्। मत्तवारणशार्दूलभुजगेन्द्रनिषेविताम् ॥ २८ ॥
+> तं चाप्रतिरथः श्रीमानाश्रमं प्रत्यपद्यत। देवलोकप्रतीकाशं सर्वतः सुमनोहरम् ॥ २५ ॥
 
 **Translation:** "resounding with sacred Vedic recitation, graced with sandbanks, and frequented by rutting elephants, tigers, and lordly serpents."
 
@@ -144,7 +144,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It locates the sage's seat on the mother-river's bank.
 
-> नदीमाश्रमसंब्द्धां दष्ट्याश्रमपदं तथा। चकाराभिप्रवेशाय मतिं स नृपतिस्तदा ॥ ३० ॥
+> तस्यास्तीरे भगवतः काश्यपस्य महात्मनः। आश्रमप्रवरं रम्यं महर्षिगणसेवितम् ॥ २९ ॥
 
 **Translation:** "Seeing that river linked with the hermitage and the hermitage-precinct itself, the king then made up his mind to enter."
 
@@ -158,7 +158,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It converts beholding (vv.21–29) into the intention verse 32 enacts.
 
-> अलङ्गतं द्रीपवत्या मालिन्या रम्यतीरया। नरनारायणस्थानं गङ्गयेवोपशोभितम् ॥ ३१ ॥
+> तस्यास्तीरे भगवतः काश्यपस्य महात्मनः। आश्रमप्रवरं रम्यं महर्षिगणसेवितम् ॥ २९ ॥
 
 **Translation:** "Adorned by the island-studded Mālinī with its lovely banks, it shone like the hermitage of Nara and Nārāyaṇa graced by the Gaṅgā."
 
@@ -172,7 +172,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It elevates the site from royal visit to cosmic station.
 
-> मत्तबर्हिणसंघुष्टं प्रविवेश महद्धनम्। तत्स चैत्ररथप्रख्यं समुपेत्य नर्षभः ॥ ३२ ॥
+> तस्यास्तीरे भगवतः काश्यपस्य महात्मनः। आश्रमप्रवरं रम्यं महर्षिगणसेवितम् ॥ २९ ॥
 
 **Translation:** "Resounding with exultant peacocks, he entered that great forest; approaching that grove resembling Kubera's Caitraratha garden,"
 
@@ -186,7 +186,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It enacts verse 30's resolve and suspends the sentence into verse 33's purpose.
 
-> अतीव गुणसंपन्नमनिर्देश्यं च वर्चसा। महर्षि कार्यपं द्रष्टरमथ कण्वं तपोधनम् ॥ ३३ ॥
+> तस्यास्तीरे भगवतः काश्यपस्य महात्मनः। आश्रमप्रवरं रम्यं महर्षिगणसेवितम् ॥ २९ ॥
 
 **Translation:** "richly endowed with virtues and indescribable in its radiance, in order to behold the great sage Kāśyapa — Kaṇva, rich in austerity —"
 
@@ -216,7 +216,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It isolates the king for the unarmed audience that follows (1.92).
 
-> मुनिं विरजसं द्रष्टर गमिष्यामि तपोधनम्। काश्यपं स्थीयतामत्र यावदागमनं मम ॥ ३५ ॥
+> ध्वजिनीमश्वसंबाधां पदातिगजसङ्कुलाम्। अवस्थाप्य वनद्धारि सेनामिदमुवाच सः ॥ ३४ ॥
 
 **Translation:** "I shall go to behold the stainless, austerity-rich sage Kāśyapa; remain here until my return."
 
@@ -230,7 +230,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It makes the audience solitary, as verse 37's insignia-laying confirms.
 
-> तद्धनं नन्दनप्रख्यमासाद्य मनुजेश्वरः॥ क्षुत्पिपासे जहौं राजा मुदं चावाप पुष्कलाम् ॥ ३६ ॥
+> ध्वजिनीमश्वसंबाधां पदातिगजसङ्कुलाम्। अवस्थाप्य वनद्धारि सेनामिदमुवाच सः ॥ ३४ ॥
 
 **Translation:** "Reaching that forest resembling Nandana, the lord of men cast off hunger and thirst and attained abundant joy."
 
@@ -244,7 +244,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It marks the threshold-crossing's physiological sign before the insignia are laid aside (v.37).
 
-> सामात्यो राजलिङ्गनि सोपनीय नराधिपः। पुरोहितसहायश्च जगामाश्रममुत्तमम् ॥ ३७ ॥
+> ध्वजिनीमश्वसंबाधां पदातिगजसङ्कुलाम्। अवस्थाप्य वनद्धारि सेनामिदमुवाच सः ॥ ३४ ॥
 
 **Translation:** "Putting aside his royal insignia, that lord of men, accompanied by his minister and royal priest, proceeded to the supreme hermitage,"
 
@@ -274,7 +274,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It suspends the audience-scene into verses 39–40's soundscape.
 
-> विस्मयोत्फुल्लनयनो राजा प्रीतो बभूवह। ऋचो बह्नुचमुख्यैश्च प्रेरयमाणाः पदक्रमैः। शुश्राव मनुजव्याघ्रो विततेष्चिह कर्मसु ॥ ३९ ॥
+> दिदृक्षुस्त्र तमृषिं तपोराशिमथाव्ययम्। ब्रह्मलोकप्रतीकाशमाश्रमं सोऽभिवीक्ष्य ह। षद्वदोद्रीतसंघुष्टं नानाद्धिजगणायुतम् ॥ ३८ ॥
 
 **Translation:** "With eyes wide in wonder, the king was deeply delighted; and that tiger among men heard Ṛgvedic hymns being chanted in pada and krama recitations by foremost Ṛgvedic scholars amidst ongoing Vedic sacrifices,"
 
@@ -288,7 +288,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **Significance:** It brings the Ṛgveda's sound to the king's ear, first of the three Vedas' catalogue (vv.39–40).
 
-> यज्ञविद्याङ्गविद्धिश्व यजुर्विद्धिश्च शोभितम्। मधुरैः सामगीतैश्च ऋषिभिर्नियतत्रतैः ॥ ४० ॥
+> दिदृक्षुस्त्र तमृषिं तपोराशिमथाव्ययम्। ब्रह्मलोकप्रतीकाशमाश्रमं सोऽभिवीक्ष्य ह। षद्वदोद्रीतसंघुष्टं नानाद्धिजगणायुतम् ॥ ३८ ॥
 
 **Translation:** "Graced by experts in the auxiliary branches of sacrificial lore and knowers of the Yajurveda, and by disciplined sages chanting sweet Sāmaveda melodies."
 

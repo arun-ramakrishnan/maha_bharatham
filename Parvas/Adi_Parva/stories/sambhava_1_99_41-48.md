@@ -28,7 +28,7 @@
 
 **Significance:** It culminates the likeness-argument begun at 1.98: the boy's body itself testifies.
 
-> सादृश्येनोद्धृतं बिम्बं तव देहाद्धिशांपते। तातेति भाषमाणं वै मा स्म राजन्वृथा कृथाः ॥ ४२ ॥
+> धृष्णुप्रकृतिभावौ च आवर्ता रोमराजयः। समा यस्य यदा स्युस्ते तस्य पुत्रो न संशयः ॥ ४१ ॥
 
 **Translation:** "'He is a living image drawn forth in exact likeness from your own body, O lord of peoples; do not render in vain, O king, his calling you ‘Father!’'"
 
@@ -58,7 +58,7 @@
 
 **Significance:** It answers denial with inevitability: recognition can only ratify what will happen.
 
-> शकुन्तले तव सुतश्चक्रवर्ती भविष्यति। एवमुक्तं महेन्द्रेण भविष्यति न चान्यथा ॥ ४४ ॥
+> ऋते च गर्दभीक्षीरात्पयः पास्यति मे सुतः। ऋतेपि त्वां च दुष्यन्त शैलराजावतंसिकाम्। चतुरन्तामिमामुर्वी पुत्रो मे पालयिष्यति ॥ ४३ ॥
 
 **Translation:** "'O Śakuntalā, your son shall become a universal sovereign’ — thus was it proclaimed by Mahendra himself, and so shall it come to pass, never otherwise.'"
 
@@ -88,7 +88,7 @@
 
 **Significance:** It records the witnesses' non-answer that the celestial voice (1.100.2ff.) will shortly break.
 
-> असाक्षिणी मन्दभाग्या गमिष्यामि यथागतम् ॥ ४६ ॥
+> साक्षित्वे बहवो ह्युक्ता देवदूतादयो मया। न ब्रुवन्ति तथा सत्यमुताहो नानृतं किल ॥ ४५ ॥
 
 **Translation:** "'Witnessless and luckless as I am, I shall go back even as I came.'"
 
@@ -118,7 +118,7 @@
 
 **Significance:** It validates her power at the moment of apparent defeat.
 
-> संनियम्यात्मनोऽङ्गेषु ततः क्रोधाग्निमात्मजम्। प्रस्थितैवानवद्याङ्गी सह पुत्रेण वै वनम् ॥ ४८ ॥
+> एतावदुक्त्वा वचनं प्रातिष्ठत शकुन्तला। तस्याः क्रोधसमुत्थोग्निः सधूमो मूर्ध्यदृश्यत ॥ ४७ ॥
 
 **Translation:** "'Then, restraining within her own limbs that fire of wrath sprung from herself, the faultless-limbed queen set out with her son for the forest.'"
 

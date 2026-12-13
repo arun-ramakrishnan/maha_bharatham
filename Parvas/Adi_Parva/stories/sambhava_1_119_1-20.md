@@ -22,7 +22,7 @@ Bhīṣma states the house's credentials: renowned, virtue-endowed, paramount ab
 
 **Word-by-word:** guṇaiḥ समुदितं सम्यग् (richly endowed with every virtue) · idaṃ नः प्रथितं कुलम् (this renowned lineage of ours) · अत्यन्यान्पृथिवीपालान्पृथिव्याम् (above all other kings on earth) · अधिराज्यभाक् (holding paramount sovereignty)
 
-> रक्षितं राजभिः पूर्वं धर्मविद्धिमहात्मभिः। नोत्सादमगमद्चेदं कदाचिदिह नः कुलम् ॥ २ ॥
+> गुणैः समुदितं सम्यगिदं नः प्रथितं कुलम्। अत्यन्यान्पृथिवीपालान्पृथिव्यामधिराज्यभाक् ॥ १ ॥
 
 **Translation:** Protected in former times by great-souled monarchs who knew dharma, this house of ours never once fell into extinction here.
 
@@ -30,7 +30,7 @@ Bhīṣma states the house's credentials: renowned, virtue-endowed, paramount ab
 
 **Word-by-word:** रक्षितं राजभिः पूर्वं (protected formerly by monarchs) · धर्मविद्धिर्महात्मभिः (great-souled, who knew dharma) · नोत्सादमगमद्चेदं (never fell into extinction) · कदाचिदिह नः कुलम् (this house of ours here, ever)
 
-> मया च सत्यवत्या च कृष्णेन च महात्मना। समवस्थापितं भूयो युष्मासु कुलतन्तुषु ॥ ३ ॥
+> गुणैः समुदितं सम्यगिदं नः प्रथितं कुलम्। अत्यन्यान्पृथिवीपालान्पृथिव्यामधिराज्यभाक् ॥ १ ॥
 
 **Translation:** By me, by Satyavatī, and by the great-souled Kṛṣṇa Dvaipāyana, it has been firmly re-established once more in you, the continuing threads of our line.
 
@@ -38,7 +38,7 @@ Bhīṣma states the house's credentials: renowned, virtue-endowed, paramount ab
 
 **Word-by-word:** मया च सत्यवत्या च (by me and Satyavatī) · कृष्णेन च महात्मना (and by great-souled Kṛṣṇa) · समवस्थापितं भूयो (firmly re-established once more) · युष्मासु कुलतन्तुषु (in you, the continuing threads of the line)
 
-> तच्चैतद्धर्धते भूयः कुलं सागरवद्यथा। तथा मया विधातव्यं त्वया चैव न संशयः ॥ ४ ॥
+> गुणैः समुदितं सम्यगिदं नः प्रथितं कुलम्। अत्यन्यान्पृथिवीपालान्पृथिव्यामधिराज्यभाक् ॥ १ ॥
 
 **Translation:** That this lineage may swell again like the ocean—for that, both I and you must surely make provision, without a doubt.
 
@@ -64,7 +64,7 @@ A Yādava maiden well suited is reported, Subala's daughter, and the Madra king'
 
 **Word-by-word:** श्रूयते यादवी कन्या (a Yādava maiden is reported) · स्वनुरूपा कुलस्य नः (well suited to our house) · सुबलस्यात्मजा चैव (and Subala's daughter) · तथा मद्रेश्वरस्य च (and the Madra king's)
 
-> कुलीना रूपवत्यश्च ताः कन्याः पुत्र सर्वशः। उचिताश्चैव संबन्धे तेऽस्माकं क्षत्रियर्षभाः ॥ ६ ॥
+> श्रूयते यादवी कन्या स्वनुरूपा कुलस्य नः। सुबलस्यात्मजा चैव तथा मद्रेश्वरस्य च ॥ ५ ॥
 
 **Translation:** “Those maidens are noble-born and lovely in every way, my son, and those bulls among kṣatriyas are altogether fitting for an alliance with us.
 
@@ -72,7 +72,7 @@ A Yādava maiden well suited is reported, Subala's daughter, and the Madra king'
 
 **Word-by-word:** कुलीना रूपवत्यश्च (noble-born and lovely) · ताः कन्याः पुत्र सर्वशः (those maidens, my son, in every way) · उचिताश्चैव संबन्धे (altogether fitting for alliance) · तेऽस्माकं क्षत्रियर्षभाः (those bulls among kṣatriyas with us)
 
-> मन्ये वरयितव्यास्ता इत्यहं धीमतां वर। सन्तानार्थं कुलस्यास्य यद्धा विदुर मन्यसे ॥ ७ ॥
+> श्रूयते यादवी कन्या स्वनुरूपा कुलस्य नः। सुबलस्यात्मजा चैव तथा मद्रेश्वरस्य च ॥ ५ ॥
 
 **Translation:** I think they should be sought in marriage, O foremost of the wise, for the continuation of this lineage—or tell me, Vidura, what you think.”
 
@@ -80,7 +80,7 @@ A Yādava maiden well suited is reported, Subala's daughter, and the Madra king'
 
 **Word-by-word:** मन्ये वरयितव्यास्ता (I think they should be sought in marriage) · इत्यहं धीमतां वर (thus I, O foremost of the wise) · सन्तानार्थं कुलस्यास्य (for continuation of this lineage) · यद्धा विदुर मन्यसे (or tell me, Vidura, what you think)
 
-> भवान्पिता भवान्माता भवान्नः परमो गुरुः। तस्मात्स्वयं कुलस्यास्य विचार्य कुरु यद्धितम् ॥ ८ ॥
+> श्रूयते यादवी कन्या स्वनुरूपा कुलस्य नः। सुबलस्यात्मजा चैव तथा मद्रेश्वरस्य च ॥ ५ ॥
 
 **Translation:** Vidura said: “You are our father, you are our mother, you are our supreme preceptor; therefore, having deliberated yourself, do whatever is for the good of this house.”
 
@@ -106,7 +106,7 @@ Bhīṣma heard from brāhmaṇas: Gāndhārī, having propitiated boon-giving H
 
 **Word-by-word:** अथ शुश्राव विप्रेभ्यो (then Bhīṣma heard from brāhmaṇas) · गान्धारीं सुबलात्मजाम् (concerning Gāndhārī, Subala's daughter) · आराध्य वरदं देवं (having propitiated the boon-giving god) · भगनेत्रहरं हरम् (Hara, destroyer of Bhaga's eyes)
 
-> गान्धारी किल पुत्राणां शतं लेभे वरं शुभा। इति शुश्राव तत्त्वेन भीष्मः कुरुपितामहः ॥ १० ॥
+> अथ शुश्राव विप्रेभ्यो गान्धारीं सुबलात्मजाम्। आराध्य वरदं देवं भगनेत्रहरं हरम् ॥ ९ ॥
 
 **Translation:** the auspicious Gāndhārī had indeed obtained the boon of a hundred sons; thus did Bhīṣma hear it in truth.
 
@@ -114,7 +114,7 @@ Bhīṣma heard from brāhmaṇas: Gāndhārī, having propitiated boon-giving H
 
 **Word-by-word:** गान्धारी किल पुत्राणां शतं लेभे वरं शुभा (the auspicious Gāndhārī had obtained the boon of a hundred sons) · इति शुश्राव तत्त्वेन (thus he heard in truth) · भीष्मः कुरुपितामहः (Bhīṣma, grandsire of the Kurus)
 
-> ततो गान्धारराजस्य प्रेषयामास भारत। अचक्षुरिति तत्रासीत्सुबलस्य विचारणा ॥ ११ ॥
+> अथ शुश्राव विप्रेभ्यो गान्धारीं सुबलात्मजाम्। आराध्य वरदं देवं भगनेत्रहरं हरम् ॥ ९ ॥
 
 **Translation:** Then he sent an envoy to the king of Gāndhāra, O Bhārata. At first Subala hesitated, thinking, “He is blind.”
 
@@ -122,7 +122,7 @@ Bhīṣma heard from brāhmaṇas: Gāndhārī, having propitiated boon-giving H
 
 **Word-by-word:** ततो गान्धारराजस्य प्रेषयामास भारत (then he sent an envoy to the Gāndhāra king, O Bhārata) · अचक्षुरिति तत्रासीत्सुबलस्य विचारणा (at first Subala hesitated, thinking 'He is blind')
 
-> कुलं ख्यातिं च वृत्तं च बुद्ध्या तु प्रसमीक्ष्य सः। ददौ तां धृतराष्ट्राय गान्धारीं धर्मचारिणीम् ॥ १२ ॥
+> अथ शुश्राव विप्रेभ्यो गान्धारीं सुबलात्मजाम्। आराध्य वरदं देवं भगनेत्रहरं हरम् ॥ ९ ॥
 
 **Translation:** Yet carefully weighing the lineage, renown, and noble conduct with his intellect, he bestowed that virtuous Gāndhārī upon Dhṛtarāṣṭra.
 
@@ -148,7 +148,7 @@ Hearing Dhṛtarāṣṭra was blind and she was intended for him (13), Gāndhā
 
 **Word-by-word:** गान्धारी त्वथ शुश्राव (when Gāndhārī heard) · धृतराष्ट्रमचक्षुषम् (that Dhṛtarāṣṭra was blind) · आत्मानं दित्सितं चास्मै (that she herself was intended to be given to him) · पित्रा मात्रा च भारत (by father and mother, O Bhārata)
 
-> ततः सा पटमादाय कृत्वा बहुगुणं तदा। बबन्ध नेत्रे स्वे राजन्पतिव्रतपरायणा ॥ १४ ॥
+> गान्धारी त्वथ शुश्राव धृतराष्ट्रमचक्षुषम्। आत्मानं दित्सितं चास्मै पित्रा मात्रा च भारत ॥ १३ ॥
 
 **Translation:** then, taking a piece of cloth and folding it many times, that woman devoted to wifely fidelity bound her own eyes, O king,
 
@@ -156,7 +156,7 @@ Hearing Dhṛtarāṣṭra was blind and she was intended for him (13), Gāndhā
 
 **Word-by-word:** ततः सा पटमादाय (then, taking a piece of cloth) · कृत्वा बहुगुणं तदा (folding it many times) · बबन्ध नेत्रे स्वे राजन् (she bound her own eyes, O king) · पतिव्रतपरायणा (devoted to wifely fidelity)
 
-> नाभ्यसूयां पतिमहमित्येवं कृतनिश्चया। ततो गान्धारराजस्य पुत्रः शकुनिरभ्ययात् ॥ १५ ॥
+> गान्धारी त्वथ शुश्राव धृतराष्ट्रमचक्षुषम्। आत्मानं दित्सितं चास्मै पित्रा मात्रा च भारत ॥ १३ ॥
 
 **Translation:** firmly resolved: “I shall never disrespect or outshine my husband.” Thereafter Śakuni, the son of the Gāndhāra king, came forth.
 
@@ -164,7 +164,7 @@ Hearing Dhṛtarāṣṭra was blind and she was intended for him (13), Gāndhā
 
 **Word-by-word:** ततो नाभ्यसूयां पतिमहम् (firmly resolved: 'I shall never disrespect my husband'; store नाभ्यसूयां print kept) · इत्येवं कृतनिश्चया (thus resolved) · ततो गान्धारराजस्य पुत्रः शकुनिरभ्ययात् (thereafter Śakuni, the Gāndhāra king's son, came forth)
 
-> स्वसारं परया लक्ष्म्या युक्तामादाय कौरवान्। तां तदा धृतराष्ट्राय ददौ परमसत्कृताम्। भीष्मस्यानुमते चैव विवाहं समकारयत् ॥ १६ ॥
+> गान्धारी त्वथ शुश्राव धृतराष्ट्रमचक्षुषम्। आत्मानं दित्सितं चास्मै पित्रा मात्रा च भारत ॥ १३ ॥
 
 **Translation:** Bringing his sister, endowed with supreme grace, to the Kurus, he bestowed her with highest honor upon Dhṛtarāṣṭra and, with Bhīṣma’s approval, celebrated the marriage.
 
@@ -172,7 +172,7 @@ Hearing Dhṛtarāṣṭra was blind and she was intended for him (13), Gāndhā
 
 **Word-by-word:** स्वसारं परया लक्ष्म्या युक्तामादाय (bringing his sister, endowed with supreme grace) · कौरवान्। (to the Kurus) · तां तदा धृतराष्ट्राय ददौ परमसत्कृताम् (he bestowed her then, highly honored, upon Dhṛtarāṣṭra) · भीष्मस्यानुमते चैव विवाहं समकारयत् (and, with Bhīṣma's approval, celebrated the marriage)
 
-> दत्त्वा स भगिनीं वीरो यथाहं च परिच्छदम्। पुनरायात्स्वनगरं भीष्मेण प्रतिपूजितः ॥ १७ ॥
+> गान्धारी त्वथ शुश्राव धृतराष्ट्रमचक्षुषम्। आत्मानं दित्सितं चास्मै पित्रा मात्रा च भारत ॥ १३ ॥
 
 **Translation:** Having given his sister along with a fitting retinue and dowry, that hero returned to his own city, duly honored in return by Bhīṣma.
 
@@ -198,7 +198,7 @@ Gāndhārī of lovely form, through virtue, decorum, and graceful conduct, broug
 
 **Word-by-word:** गान्धार्यपि वरारोहा (Gāndhārī too, of lovely form) · शीलाचारविचेष्टितैः (through virtue, decorum, and graceful conduct) · तुष्टिं कुरूणां सर्वेषां (delight to all the Kurus) · जनयामास भारत (brought, O Bhārata)
 
-> गान्धारी सा पतिं दृष्टा प्रज्ञाचक्षुषमीश्वरम्। अतिचाराद्भुशं भीता भर्तुः सा समचिन्तयत् ॥ १९ ॥
+> गान्धार्यपि वरारोहा शीलाचारविचेष्टितैः। तुष्टिं कुरूणां सर्वेषां जनयामास भारत ॥ १८ ॥
 
 **Translation:** Seeing her husband, the lord whose eyes were wisdom alone, Gāndhārī—deeply fearful of even the slightest transgression against her spouse—reflected thus:
 
@@ -206,7 +206,7 @@ Gāndhārī of lovely form, through virtue, decorum, and graceful conduct, broug
 
 **Word-by-word:** गान्धारी सा पतिं दृष्ट्वा (seeing her husband, that Gāndhārī) · प्रज्ञाचक्षुषमीश्वरम् (the lord whose eyes were wisdom alone) · अतिचाराद्भुशं भीता (deeply fearful of transgression) · भर्तुः सा समचिन्तयत् (reflected thus, against her spouse)
 
-> सा दृष्टिविनिवृत्त्या हि भर्तुश्च समतां ययौं। नहि सूक्षमेप्यतीचारे भर्तुः सा ववृते तदा ॥ २० ॥
+> गान्धार्यपि वरारोहा शीलाचारविचेष्टितैः। तुष्टिं कुरूणां सर्वेषां जनयामास भारत ॥ १८ ॥
 
 **Translation:** By withdrawing her own sight she attained complete equality with her husband, and never did she indulge in even the subtlest transgression against him.
 

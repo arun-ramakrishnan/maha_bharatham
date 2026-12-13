@@ -28,7 +28,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It opens the recognition scene by which the fallen king regains a name among kin.
 
-> भवत्या यत्कृतमिदं वन्दनं पादयोरिह। कोयं देवोपमो राजा याऽभिवन्दसि मे वद ॥ २२ ॥
+> दिविष्ठं प्राप्तमाज्ञाय ववन्दे पितरं तदा। तदा वसुमनापृच्छन्मातरं वै तपस्विनीम् ॥ २१ ॥
 
 **Translation:** "'Whose feet are these to which your ladyship has just offered reverence here? Who is this godlike king whom you salute? Tell me!'"
 
@@ -42,7 +42,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It elicits the revelation of 1.87.23.
 
-> शृणुध्वं सहिताः पुत्रा नाहुषोयं पिता मम। ययातिर्मम पुत्राणां मातामह इति स्मृतः ॥ २३ ॥
+> दिविष्ठं प्राप्तमाज्ञाय ववन्दे पितरं तदा। तदा वसुमनापृच्छन्मातरं वै तपस्विनीम् ॥ २१ ॥
 
 **Translation:** "Mādhavī said: Listen together, O my sons: this son of Nahuṣa is my father; Yayāti is remembered as the maternal grandfather of all my sons."
 
@@ -56,7 +56,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It gives the descendants the ancestor whose fall and rescue the rest of the passage settles.
 
-> पूरुं मे भ्रातरं राज्ये समावेश्य दिवं गतः। केन वा कारणेनैवमिह प्राप्तो महायशाः ॥ २४ ॥
+> दिविष्ठं प्राप्तमाज्ञाय ववन्दे पितरं तदा। तदा वसुमनापृच्छन्मातरं वै तपस्विनीम् ॥ २१ ॥
 
 **Translation:** "Having installed my brother Pūru upon the throne, he ascended to heaven; for what reason, then, has this greatly renowned sovereign arrived here in such a state?"
 
@@ -86,7 +86,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It confirms the fall and triggers the transfer of Mādhavī's own austerities.
 
-> माधवी पितरं प्राह दौहित्रपरिवारितम्। तपसा निर्जिताँल्लोकान्प्रतिगृह्लीष्व मामकान् ॥ २६ ॥
+> तस्यास्तद्धचनं श्रुत्वा स्वर्गाद्धष्ट इति चाब्रवीत्। सा पुत्रस्य वचः श्रुत्वा संभ्रमाविष्टचेतना ॥ २५ ॥
 
 **Translation:** "Mādhavī spoke to her father, surrounded by his daughter's sons: 'Accept, O father, the worlds I myself have conquered through austerity.'"
 
@@ -100,7 +100,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It makes the transfer explicit — her austerity-worlds become his heaven-restoration.
 
-> पुत्राणामिव पौत्राणां धर्मादधिगतं धनम्। स्वार्थमेव वदन्तीह ऋषयो धर्मपाठकाः। तस्माद्दानेन तपसा चास्माकं दिवमाव्रज ॥ २७ ॥
+> तस्यास्तद्धचनं श्रुत्वा स्वर्गाद्धष्ट इति चाब्रवीत्। सा पुत्रस्य वचः श्रुत्वा संभ्रमाविष्टचेतना ॥ २५ ॥
 
 **Translation:** "'The wealth lawfully won through Dharma by sons and grandsons is declared by sages versed in Dharma to be as one's very own; therefore, by our charity and austerity, ascend to heaven!'"
 
@@ -114,7 +114,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It supplies the doctrinal warrant for shared merit across the daughter's line.
 
-> यदि धर्मफलं ह्येतच्छोभनं भविता तव। दुहित्रा चैव दौहित्रैस्तारितोऽहं महात्मभिः ॥ २८ ॥
+> तस्यास्तद्धचनं श्रुत्वा स्वर्गाद्धष्ट इति चाब्रवीत्। सा पुत्रस्य वचः श्रुत्वा संभ्रमाविष्टचेतना ॥ २५ ॥
 
 **Translation:** "Yayāti said: 'If this fruit of Dharma shall indeed redound to your own good, then I have truly been delivered by my daughter and by my great-souled daughter's sons.'"
 
@@ -144,7 +144,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It founds the *dauhitra*'s purifier-status at Śrāddha, the passage's lasting ritual consequence.
 
-> त्रीणि चात्र प्रशंसन्ति शौचमक्रोधमत्वराम्। भोक्तारः परिवेष्टारः श्रावितारः पवित्रकाः ॥ ३० ॥
+> तस्मात्पवित्रं दौहित्रमद्यप्रभृति पैतृके। त्रीणि श्राद्धे पवित्राणि दौहित्रः कुतपस्तिलाः ॥ २९ ॥
 
 **Translation:** "'And three qualities do the wise praise therein: purity, freedom from anger, and unhurried calm — so that the partakers, the servers, and the reciters become true purifiers.'"
 
@@ -158,7 +158,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It defines the human conditions under which the purifiers purify.
 
-> दिवसस्याष्टमे भागे मन्दीभवति भास्करे। स कालः कुतपो नाम पितृणां दत्तमक्षयम् ॥ ३१ ॥
+> तस्मात्पवित्रं दौहित्रमद्यप्रभृति पैतृके। त्रीणि श्राद्धे पवित्राणि दौहित्रः कुतपस्तिलाः ॥ २९ ॥
 
 **Translation:** "'In the eighth division of the day, when the Sun begins to soften his heat — that hour is called Kutapa, when whatever is offered to the ancestors becomes imperishable.'"
 
@@ -172,7 +172,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It gives the *kutapa* its definition within the Śrāddha teaching.
 
-> तिलाः पिशाचाद्रक्षन्ति दर्भा रक्षन्ति राक्षसात्। रक्षन्ति श्रोत्रियाः पर्किं यतिभिर्भुक्तमक्षयम् ॥ ३२ ॥
+> तस्मात्पवित्रं दौहित्रमद्यप्रभृति पैतृके। त्रीणि श्राद्धे पवित्राणि दौहित्रः कुतपस्तिलाः ॥ २९ ॥
 
 **Translation:** "'Sesame seeds ward off Piśācas, and darbha grass wards off Rākṣasas; Vedic scholars safeguard the dining row, and what is eaten by renunciates becomes imperishable.'"
 
@@ -186,7 +186,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It completes the purifiers' functions: warding, guarding, imperishable-making.
 
-> लब्ध्या पात्रं तु विद्धांसं श्रोत्रियं सुव्रतं शुचिम्। १ स कालः कालतो दत्तं नान्यथा काल इष्यते ॥ ३३ ॥
+> तस्मात्पवित्रं दौहित्रमद्यप्रभृति पैतृके। त्रीणि श्राद्धे पवित्राणि दौहित्रः कुतपस्तिलाः ॥ २९ ॥
 
 **Translation:** "'Yet whenever one finds a worthy recipient — learned, versed in the Veda, steadfast in vows, and pure — that very moment is the true sacred hour; given at such a time, no other hour is sought.'"
 
@@ -216,7 +216,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It moves the company from teaching (vv.29–33) to ascent.
 
-> आतिष्ठ स्वरथं राजन्विक्रमस्व विहायसम्। वयमप्यनुयास्यामो यदा कालो भविष्यति ॥ ३५ ॥
+> एवमुक्त्वा ययातिस्तु पुनः प्रोवाच बुद्धिमान्। सर्वे ह्यवभृथस्नातास्त्वरध्वं कार्यगौरवात् ॥ ३४ ॥
 
 **Translation:** "Aṣṭaka said: 'Ascend your own chariot, O king, and stride forth into the sky; we too shall follow after you whenever our appointed time arrives.'"
 
@@ -230,7 +230,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It stages the courteous deferral that Yayāti's next verse overturns.
 
-> सर्वैरिदानीं गन्तव्यं सह स्वर्गजितो वयम्। एष नो विरजाः पन्था दृश्यते देवसन्नः ॥ ३६ ॥
+> एवमुक्त्वा ययातिस्तु पुनः प्रोवाच बुद्धिमान्। सर्वे ह्यवभृथस्नातास्त्वरध्वं कार्यगौरवात् ॥ ३४ ॥
 
 **Translation:** "Yayāti said: 'All of us must depart together even now, for we have conquered heaven together; behold before us this dustless path leading to the abode of the gods!'"
 
@@ -260,7 +260,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It musters the ascent's company whose race verse 39 will adjudicate.
 
-> तेऽधिरुह्य रथान्सवे प्रयाता नृपसत्तमाः। आक्रमन्तो दिवं भाभिर्धमेणावृत्य रोदसी ॥ ३८ ॥
+> अष्टकश्च शिविश्चैव काशेयश्च प्रतर्दनः। ऐक्ष्वाकवो वसुमनाश्चत्वारो भूमिपास्तदा। सर्वें ह्यवभृथस्नाताः स्वर्गताः साधवः सह ॥ ३७ ॥
 
 **Translation:** "Mounting their chariots, all those foremost among kings set forth, striding into heaven with their splendour and enveloping both heaven and earth with their Dharma."
 
@@ -274,7 +274,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It sets the measured departure that Śibi's outstripping (v.39) will disturb.
 
-> अहं मन्ये पूर्वमेकोऽस्मि गन्ता सखा चेन्द्रः सर्वथा मे महात्मा। कस्मादेवं शिबिरौशीनरोऽयमएकोऽत्यगात्सर्ववेगेन वाहान् ॥ ३९ ॥
+> अष्टकश्च शिविश्चैव काशेयश्च प्रतर्दनः। ऐक्ष्वाकवो वसुमनाश्चत्वारो भूमिपास्तदा। सर्वें ह्यवभृथस्नाताः स्वर्गताः साधवः सह ॥ ३७ ॥
 
 **Translation:** "Aṣṭaka said: 'I had thought that I alone would go foremost, for great-souled Indra is in every way my friend; why, then, has this Śibi Auśīnara alone outstripped all our steeds at full speed?'"
 
@@ -288,7 +288,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **Significance:** It poses the merit-question that verse 40 answers and verses 41–42 gloss (next file).
 
-> अददद्याचमानाय यावद्धित्तमविन्दत। उशीनरस्य पुत्रोऽयं तस्माच्छ्रेष्ठोहि वः शिबिः ॥ ४० ॥
+> अष्टकश्च शिविश्चैव काशेयश्च प्रतर्दनः। ऐक्ष्वाकवो वसुमनाश्चत्वारो भूमिपास्तदा। सर्वें ह्यवभृथस्नाताः स्वर्गताः साधवः सह ॥ ३७ ॥
 
 **Translation:** "Yayāti said: 'Whatever wealth he ever acquired, he gave away to every supplicant; therefore this son of Uśīnara, Śibi, stands foremost among you all.'"
 

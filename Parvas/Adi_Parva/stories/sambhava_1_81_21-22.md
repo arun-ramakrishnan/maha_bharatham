@@ -28,7 +28,7 @@ Yayāti concludes his teaching to Śakra in heaven. There is no captivating char
 
 **Significance:** It names the positive counterpart to the forbidden wounding word.
 
-> तस्मात्सान्त्वं सदा वाच्यं न वाच्यं परुषं क्वचित्। पूज्यान्संपूजयेद्यान्न च याचेत्कदाचन ॥ २२ ॥
+> नहीदृशं संवननं त्रिषु लोकेषु विद्यते। दया मैत्री च भूतेषु दानं च मधुरा च वाक् ॥ २१ ॥
 
 **Translation:** "Therefore soothing words must always be spoken, and harsh speech never anywhere; one should honor those worthy of reverence, give freely, and never beg."
 

@@ -28,7 +28,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It opens the slaughter in the register of agitation, not sport.
 
-> पातयामास दुष्यन्तो निर्बिभेद च सायकैः। दूरस्थान्सायकैः कांश्चिदभिनत्स नराधिपः ॥ २२ ॥
+> लोडयामास दुष्यन्तः सूदयन्विविधान्मृगान्। बाणगोचरसंप्राप्तास्त्र व्याप्रगणान्बहून् ॥ २१ ॥
 
 **Translation:** "Duṣyanta felled and pierced through with his shafts. Some distant beasts that lord of men pierced with his arrows,"
 
@@ -42,7 +42,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It establishes the hunt's totality that the herd-flight (1.90.26–28) will answer.
 
-> अभ्याशमागतांश्चान्यान्खङ्गेन निरकृन्तत। कांश्चिदेणान्समाजघ्ने शक्त्या शक्तिमतां वरः ॥ २३ ॥
+> लोडयामास दुष्यन्तः सूदयन्विविधान्मृगान्। बाणगोचरसंप्राप्तास्त्र व्याप्रगणान्बहून् ॥ २१ ॥
 
 **Translation:** "While others that came close he cut down with his sword; and certain antelopes that foremost of the mighty struck down with his spear."
 
@@ -56,7 +56,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It turns the forest's nearness (1.90.18–20) into a killing-range.
 
-> गदामण्डलतत्त्वज्ञश्चचारामितविक्रमः। तोमरैरसिभिश्चापि गदामुसलकम्पनैः ॥ २४ ॥
+> लोडयामास दुष्यन्तः सूदयन्विविधान्मृगान्। बाणगोचरसंप्राप्तास्त्र व्याप्रगणान्बहून् ॥ २१ ॥
 
 **Translation:** "Skilled in the circular maneuvers of the mace, that king of boundless valor ranged about; with javelins and swords, and with the brandishing of maces and clubs,"
 
@@ -86,7 +86,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It widens the slaughter from game to fauna entire.
 
-> लोड्यमानं महारण्यं तत्यजुः स्म मृगाधिपाः। तत्र विद्वुतयूथानि हतयूथपतीनि च ॥ २६ ॥
+> चचार स विनिध्वन्वै वन्यांस्त्र मृगद्धिजान्। राज्ञा चाद्भुतवीर्येण योधैश्च समरप्रियैः ॥ २५ ॥
 
 **Translation:** "The monarchs of the beasts abandoned that great forest as it was being churned up; and there, with herds scattered and their herd-leaders slain,"
 
@@ -100,7 +100,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It grants the animals a polity, so their rout reads as a kingdom falling.
 
-> मृगयूथान्यथौत्सुक्याच्छब्दं चक्रुस्ततस्ततः। शुष्काश्चापि नदीर्गत्वा जलनैराश्यकर्शिताः ॥ २७ ॥
+> चचार स विनिध्वन्वै वन्यांस्त्र मृगद्धिजान्। राज्ञा चाद्भुतवीर्येण योधैश्च समरप्रियैः ॥ २५ ॥
 
 **Translation:** "The herds of deer, out of panic and distress, cried out on every side; running to dried-up rivers, emaciated by despair of water,"
 
@@ -114,7 +114,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It transfers the terror from the hunt to the land itself, which offers no refuge.
 
-> व्यायामक्कान्तहदयाः पतन्ति स्म विचेतसः। क्षुत्पिपासापरीताश्च श्रान्ताश्च पतिता भुवि ॥ २८ ॥
+> चचार स विनिध्वन्वै वन्यांस्त्र मृगद्धिजान्। राज्ञा चाद्भुतवीर्येण योधैश्च समरप्रियैः ॥ २५ ॥
 
 **Translation:** "Their hearts exhausted by exertion, they collapsed unconscious; overcome by hunger and thirst, and worn out, they fell upon the ground."
 
@@ -144,7 +144,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It converts slaughter into sustenance, the camp feeding off its own devastation.
 
-> भक्षयन्ति स्म मांसानि प्रकुट्य विधिवत्तदा। तत्र केचिद्रजा मत्ता बलिनः शस्त्रविक्षताः ॥ ३० ॥
+> केचित्त्र नरव्याघ्रैरभक्षयन्त बुभुक्षितैः। केचिदग्निमथोत्पाद्य संसाध्य च वनेचराः ॥ २९ ॥
 
 **Translation:** "Ate the flesh after cutting it up in due fashion. Meanwhile, certain powerful rutting wild elephants there, wounded by weapons,"
 
@@ -158,7 +158,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It juxtaposes the camp's order against the elephants' wounding flight.
 
-> संकोच्याग्रकरान्भीता प्राद्रवन्ति स्म वेगिताः। शकृन्मूत्रं सृजन्तश्च क्षरन्तः शोणितं बहु ॥ ३१ ॥
+> केचित्त्र नरव्याघ्रैरभक्षयन्त बुभुक्षितैः। केचिदग्निमथोत्पाद्य संसाध्य च वनेचराः ॥ २९ ॥
 
 **Translation:** "Curling up their trunks in terror, fled with great speed, voiding dung and urine and streaming copious blood."
 
@@ -172,7 +172,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **Significance:** It is the hunt's most unflinching verse — splendour and filth in one flight.
 
-> वन्या गजवरास्तत्र मृदुर्मनुजान्बहून्। तद्धनं बलमेघेन शरधारेण संवृतम्। व्यरोचत मृगाकीर्ण राज्ञा हतमृगाधिपम् ॥ ३२ ॥
+> केचित्त्र नरव्याघ्रैरभक्षयन्त बुभुक्षितैः। केचिदग्निमथोत्पाद्य संसाध्य च वनेचराः ॥ २९ ॥
 
 **Translation:** "Those mighty wild elephants trampled many men there. Enveloped by the cloud of the army pouring down showers of arrows, that forest—strewn with deer and with its lions slain by the king—shone resplendently."
 

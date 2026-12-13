@@ -28,7 +28,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It opens the discovery that governs the episode: the sage absent, the maiden present.
 
-> सोऽपश्यमानस्तमृषिं शून्यं दषट्ा तथाऽऽश्रम्। उवाच क इहेत्युचैर्वनं सन्नादयन्निव ॥ २ ॥
+> ततो गच्छन्महाबाहुरेकोऽमात्यान्विसृज्य तान्। नापश्यद्याश्रमे तस्मिंस्तमृषिं संशितत्रतम् ॥ १ ॥
 
 **Translation:** "Not seeing the sage and beholding the hermitage empty, he called out loudly, 'Who is here?', making the forest resound as it were."
 
@@ -42,7 +42,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It elicits the entrance of verse 3.
 
-> श्रुत्वाऽथ तस्य तं शब्दं कन्या श्रीरिव रूपिणी। निश्चक्रामाश्रमात्तस्मात्तापसीवेषधारिणी ॥ ३ ॥
+> ततो गच्छन्महाबाहुरेकोऽमात्यान्विसृज्य तान्। नापश्यद्याश्रमे तस्मिंस्तमृषिं संशितत्रतम् ॥ १ ॥
 
 **Translation:** "Hearing that voice of his, a maiden like Śrī incarnate stepped forth from that hermitage, wearing the garb of a female ascetic."
 
@@ -72,7 +72,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It reciprocates the king's beholding (1.91.38): gazer and gazed exchange places.
 
-> रूपयौवनसंपन्ना शीलाचारवती शुभा। सा तमायतपद्ाक्षं व्यूढोरस्कं महाभुजम् ॥ ५ ॥
+> सा तं दृष्ट्रैव राजानं दुष्यन्तमसितेक्षणा। सुप्रीताऽभ्यागतं तं तु पूज्यं प्राप्तमथेश्वरम् ॥ ४ ॥
 
 **Translation:** "Endowed with beauty and youth, possessed of noble conduct and virtue, auspicious, she beheld him with long lotus-like eyes, broad chest, and mighty arms —"
 
@@ -86,7 +86,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It completes her portrait and his, mirror-tropes (lotus-eye, mighty arm) interchanged.
 
-> सिंहस्कन्धं दीर्घबाहुं सर्वलक्षणपूजितम्। स्पृष्टं मधुरया वाचा साऽब्रवीज्जनमेजय ॥ ६ ॥
+> सा तं दृष्ट्रैव राजानं दुष्यन्तमसितेक्षणा। सुप्रीताऽभ्यागतं तं तु पूज्यं प्राप्तमथेश्वरम् ॥ ४ ॥
 
 **Translation:** "Lion-shouldered, long-armed, honoured for every auspicious mark — to him, touched by her sweet voice, she spoke, O Janamejaya."
 
@@ -116,7 +116,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It establishes Śakuntalā's competence as hermitage-host before she is known as Kaṇva's daughter.
 
-> पप्रच्छानामयं राजन्कुशलं च नराधिपम्। यथावदर्चयित्वाऽथ पृष्ट्या चानामयं तदा ॥ ८ ॥
+> स्वागतं त इति क्षिप्रमुवाच प्रतिपूज्य च। आसनेनार्चयित्वा च पाद्येना्येण चैव हि ॥ ७ ॥
 
 **Translation:** "she asked the lord of men about his health and well-being, O king. Then, having worshipped him according to rule and inquired after his welfare,"
 
@@ -130,7 +130,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It completes the guest-rite before the business-question of verse 9.
 
-> उवाच स्मयमानेव किं कार्यं क्रियतामिति। आश्रमस्याभिगमने किं त्वं कार्यं चिकीर्षसि ॥ ९ ॥
+> स्वागतं त इति क्षिप्रमुवाच प्रतिपूज्य च। आसनेनार्चयित्वा च पाद्येना्येण चैव हि ॥ ७ ॥
 
 **Translation:** "she said, smiling as it were, 'What service may be done for you? What purpose do you desire to accomplish in coming to this hermitage?'"
 
@@ -144,7 +144,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It elicits the king's self-introduction (vv.11–13).
 
-> कस्त्वमद्येह संप्राप्तो महर्षेराश्रमं शुभम्। तामब्रवीत्ततो राजा कन्यां मधुरभाषिणीम् ॥ १० ॥
+> स्वागतं त इति क्षिप्रमुवाच प्रतिपूज्य च। आसनेनार्चयित्वा च पाद्येना्येण चैव हि ॥ ७ ॥
 
 **Translation:** "'Who are you, who have arrived today at the auspicious hermitage of the great sage?' Then the king spoke to that sweet-spoken maiden."
 
@@ -174,7 +174,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It identifies Duṣyanta as Īlina's son (1.88.15–17), grounding the meeting in the Pūru-line.
 
-> दुष्यन्त इति मे नाम सत्यं पुष्करलोचने। आगतोऽहं महाभागमृषिं कण्वमुपासितुम् ॥ १२ ॥
+> दृष्ट्या सर्वानवद्याङ्गीं यथावत्प्रतिपूजितः। राजर्षेस्तस्य पुत्रोऽहमिलिनस्य महात्मनः ॥ ११ ॥
 
 **Translation:** "'Duṣyanta is my name in truth, O lotus-eyed one. I have come to pay homage to the illustrious sage Kaṇva.'"
 
@@ -188,7 +188,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It names him to her: names exchanged are the episode's first intimacy (cf. v.17's reciprocal demand).
 
-> क्व गतो भगवान्भद्रे तन्ममाचक्ष्व शोभने ॥ १३ ॥
+> दृष्ट्या सर्वानवद्याङ्गीं यथावत्प्रतिपूजितः। राजर्षेस्तस्य पुत्रोऽहमिलिनस्य महात्मनः ॥ ११ ॥
 
 **Translation:** "'Where has the blessed one gone, O auspicious one? Tell me that, O fair lady.'"
 
@@ -202,7 +202,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It elicits the absence-notice that keeps the king in the hermitage (v.14).
 
-> गतः पिता मे भगवान्फलान्याहर्तुमाश्रमात्। मुहूर्त संप्रतीक्षस्व द्रष्टास्येनमुपागतम् ॥ १४ ॥
+> दृष्ट्या सर्वानवद्याङ्गीं यथावत्प्रतिपूजितः। राजर्षेस्तस्य पुत्रोऽहमिलिनस्य महात्मनः ॥ ११ ॥
 
 **Translation:** "Śakuntalā said: 'My blessed father has gone from the hermitage to gather fruits. Wait a moment, and you shall see him when he returns.'"
 
@@ -232,7 +232,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It suspends the sentence into verse 16's description and speech.
 
-> विभ्राजमानां वपुषा तपसा च दमेन च। रूपयौवनसंपन्नामित्युवाच महीपतिः ॥ १६ ॥
+> अपश्यमानस्तमृषिं तथा चोक्तस्तया च सः। तां दषट्ा च वरारोहां श्रीमतीं चारुहासिनीम् ॥ १५ ॥
 
 **Translation:** "shining with beauty, austerity, and self-restraint, endowed with loveliness and youth — to her the lord of earth spoke thus:"
 
@@ -246,7 +246,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It sets the terms of the confession that follows: he desires the ascetic, not despite the garb.
 
-> का त्वं कस्यासि सुश्रोणि किमर्थं चागता वनम्। एवंरूपगुणोपेता कुतस्त्वमसि शोभने ॥ १७ ॥
+> अपश्यमानस्तमृषिं तथा चोक्तस्तया च सः। तां दषट्ा च वरारोहां श्रीमतीं चारुहासिनीम् ॥ १५ ॥
 
 **Translation:** "'Who are you? Whose daughter are you, O fair-hipped one, and for what reason have you come to the forest? Possessed of such beauty and virtues, whence are you, O lovely lady?'"
 
@@ -260,7 +260,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It voices the desire verse 18 confesses outright.
 
-> दर्शनादेव हि शुभे त्वया मेऽपहतं मनः। इच्छामि त्वामहं ज्ञातुं तन्ममाचक्ष्व शोभने ॥ १८ ॥
+> अपश्यमानस्तमृषिं तथा चोक्तस्तया च सः। तां दषट्ा च वरारोहां श्रीमतीं चारुहासिनीम् ॥ १५ ॥
 
 **Translation:** "'By the very sight of you, O auspicious one, my heart has been stolen away! I wish to know you; tell me that, O fair one.'"
 
@@ -274,7 +274,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It names lovesickness's mechanism (sight-theft) that the gāndharva-choice (v.20) will answer.
 
-> स्थितोस्म्यमितसौभाग्ये विवक्षुश्चास्मि किंचन। शृणु मे नागनासोरु वचनं मत्तकाशिनि ॥ १९ ॥
+> अपश्यमानस्तमृषिं तथा चोक्तस्तया च सः। तां दषट्ा च वरारोहां श्रीमतीं चारुहासिनीम् ॥ १५ ॥
 
 **Translation:** "'I stand here, O lady of boundless fortune, and I wish to speak something to you; hear my words, O maiden with thighs like an elephant's trunk, O enchanting one.'"
 
@@ -288,7 +288,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **Significance:** It clears the ear — and the consent — for the choice declared next.
 
-> राजर्षेरन्वये जातः पूरोरस्मि विशेषतः। वृण्वे त्वामद्य सुश्रोणि दुष्यन्तो वरवर्णिनि ॥ २० ॥
+> अपश्यमानस्तमृषिं तथा चोक्तस्तया च सः। तां दषट्ा च वरारोहां श्रीमतीं चारुहासिनीम् ॥ १५ ॥
 
 **Translation:** "'Born in the lineage of the royal sage Pūru in particular, I, Duṣyanta, choose you today, O fair-hipped, fair-complexioned one!'"
 

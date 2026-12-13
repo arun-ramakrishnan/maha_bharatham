@@ -28,7 +28,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It opens the negotiation.
 
-> मृगलिप्सुरहं भद्रे पानीयार्थमुपागतः। बहुधाऽप्यनुयुक्तोऽस्मि तदनुज्ञातुमर्हसि ॥ २२ ॥
+> केनास्यर्थेन नृपते इमं देशमुपागतः। जिघृक्षु्वारिजं किंचिदथवा मृगलिप्सया ॥ २१ ॥
 
 **Translation:** "Yayāti said: ‘Seeking deer, O blessed lady, I came here for water. I have been detained long enough; pray grant me leave to go.’"
 
@@ -42,7 +42,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It attempts exit.
 
-> द्वाभ्यां कन्यासहस्राभ्यां दास्या शर्मिष्ठया सह। त्वदधीनाऽस्मि भद्रं ते सखा भर्ता च मे भव ॥ २३ ॥
+> केनास्यर्थेन नृपते इमं देशमुपागतः। जिघृक्षु्वारिजं किंचिदथवा मृगलिप्सया ॥ २१ ॥
 
 **Translation:** "Devayānī said: ‘Together with two thousand maidens and my maid Śarmiṣṭhā, I am yours to command — blessings on you! Be my friend and husband.’"
 
@@ -72,7 +72,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It motivates his careful speech.
 
-> विन्द्ध्यौशनसि भद्रं ते न त्वामहोऽस्मि भामिनि। अविवाह्या हि राजानो देवयानि पितुस्तव ॥ २५ ॥
+> असुरेन्द्रसुतामीक्ष्य तस्यां सक्तेन चेतसा। शर्मिष्ठा महिषी मह्यमिति मत्वा वचोऽब्रवीत् ॥ २४ ॥
 
 **Translation:** "Yayāti said: ‘Know this, O daughter of Uśanas — blessings on you, O passionate lady — I am not worthy of you; kings are not eligible to wed from your father’s house, O Devayānī.’"
 
@@ -86,7 +86,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It opens the legal debate.
 
-> परभार्या स्वसा श्रेष्ठा सगोत्रा पतिता खुरुषा। अवरा भिक्षुकाऽस्वस्था अगम्याः कीर्तिता बुधैः ॥ २६ ॥
+> असुरेन्द्रसुतामीक्ष्य तस्यां सक्तेन चेतसा। शर्मिष्ठा महिषी मह्यमिति मत्वा वचोऽब्रवीत् ॥ २४ ॥
 
 **Translation:** "Another’s wife, a sister, a woman of higher caste, a sagotrā, a fallen woman, a daughter-in-law, a woman of lower station, a mendicant, or an ailing woman — these are declared forbidden by the wise."
 
@@ -100,7 +100,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It grounds the refusal in dharma-list.
 
-> संसृष्टं ब्रह्मणा क्षत्रं क्षत्रेण ब्रह्म संहितम्। अन्यत्वमस्ति न तयोरेकान्ततरमास्थिते। ऋषिश्चाप्यृषिपुत्रश्च नाहुषाङ्ग वहस्व माम् ॥ २७ ॥
+> असुरेन्द्रसुतामीक्ष्य तस्यां सक्तेन चेतसा। शर्मिष्ठा महिषी मह्यमिति मत्वा वचोऽब्रवीत् ॥ २४ ॥
 
 **Translation:** "Devayānī said: ‘The Kṣatriya order is blended with the Brāhmaṇa, and the Brāhmaṇa is joined with the Kṣatriya. There is no separateness between the two, for they abide in the closest union. You are a sage and a sage’s son, O Nāhuṣa — come, wed me!’"
 
@@ -114,7 +114,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It counters the catalogue.
 
-> एकदेहोद्वा वर्णाश्चत्वारोऽपि वराङ्गने। पृथग्धर्माः पृथक्शौचास्तेषां तु ब्राह्मणो वरः ॥ २८ ॥
+> असुरेन्द्रसुतामीक्ष्य तस्यां सक्तेन चेतसा। शर्मिष्ठा महिषी मह्यमिति मत्वा वचोऽब्रवीत् ॥ २४ ॥
 
 **Translation:** "Yayāti said: ‘Though all four varṇas sprang from a single body, O lovely lady, their duties are distinct and their purities distinct; and among them the Brāhmaṇa is supreme.’"
 
@@ -144,7 +144,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It presses the hand-claim.
 
-> कथं नु मे मनस्विन्याः पाणिमन्यः पुमान्स्पृशेत्। गृहीतमृषिपुत्रेण स्वयं वाप्यृषिणा त्वया ॥ ३० ॥
+> पाणि धर्मों नाहुषाऽयं न पुंभिः सेवितः पुरा। तं मे त्वमग्रहीरग्रे वृणोमि त्वामहं ततः ॥ २९ ॥
 
 **Translation:** "‘How could any other man touch the hand of a proud woman like me, once it has been grasped by you — a sage’s son and a sage yourself?’"
 
@@ -158,7 +158,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It completes her case.
 
-> क्ुद्धादाशीविषात्सर्पाज्वलनात्सर्वतोमुखात्। दुराधर्षतरो विप्रो ज्ञेयः पुंसा विजानता ॥ ३१ ॥
+> पाणि धर्मों नाहुषाऽयं न पुंभिः सेवितः पुरा। तं मे त्वमग्रहीरग्रे वृणोमि त्वामहं ततः ॥ २९ ॥
 
 **Translation:** "Yayāti said: ‘More dangerous to provoke than an enraged venomous serpent or a blazing all-consuming fire is a Brāhmaṇa — so a wise man must know.’"
 
@@ -172,7 +172,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It shifts ground to fear.
 
-> कथमाशीविषात्सर्पाज्वलनात्सर्वतोमुखात्। दुराधर्षतरो विप्र इत्यात्थ पुरुषर्षभ ॥ ३२ ॥
+> पाणि धर्मों नाहुषाऽयं न पुंभिः सेवितः पुरा। तं मे त्वमग्रहीरग्रे वृणोमि त्वामहं ततः ॥ २९ ॥
 
 **Translation:** "Devayānī said: ‘Why do you say, O bull among men, that a Brāhmaṇa is more dangerous to provoke than a venomous serpent or an all-consuming fire?'"
 
@@ -186,7 +186,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It elicits the explanation.
 
-> एकमाशीविषो हन्ति श्ख्रेणैकश्च वध्यते। हन्ति विप्रः सराष्ट्राणि पुराण्यपि हि कोपितः ॥ ३३ ॥
+> पाणि धर्मों नाहुषाऽयं न पुंभिः सेवितः पुरा। तं मे त्वमग्रहीरग्रे वृणोमि त्वामहं ततः ॥ २९ ॥
 
 **Translation:** "Yayāti said: ‘A venomous serpent kills only one, and a weapon slays only one; but an angered Brāhmaṇa destroys whole kingdoms along with their cities!’"
 
@@ -200,7 +200,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It justifies his caution.
 
-> दुराधर्षतरो विप्रस्तस्माद्धीरु मतो मम। अतोऽदत्तां च पित्रा त्वां भद्रे न विवहाम्यहम् ॥ ३४ ॥
+> पाणि धर्मों नाहुषाऽयं न पुंभिः सेवितः पुरा। तं मे त्वमग्रहीरग्रे वृणोमि त्वामहं ततः ॥ २९ ॥
 
 **Translation:** "‘Therefore, O timid lady, I deem a Brāhmaṇa far more terrible to provoke. Hence, O fair one, I will not wed you unless you are given by your father.’"
 
@@ -230,7 +230,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It resolves the debate.
 
-> तिष्ठ राजन्मुहूर्त च प्रेषयिष्याम्यहं पितुः। गच्छ त्वं धात्रिके शीघ्रं ब्रह्मकल्पमिहानय। स्वयंवरे वृतं शीघ्रं निवेदय च नाहुषम् ॥ ३६ ॥
+> दत्तां वहस्व तन्मा त्वं पित्रा राजन्वृतो मया। अयाचतो भयं नास्ति दत्तां च प्रतिगृह्वतः ॥ ३५ ॥
 
 **Translation:** "‘Wait a moment, O king, while I send word to my father. Go swiftly, O nurse, and bring that Brahmā-like sage here; report quickly that Nāhuṣa has been chosen in my svayaṃvara!’"
 
@@ -244,7 +244,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It summons the father.
 
-> त्वरितं देवयान्याथ संदिष्टं पितुरात्मनः। सर्वं निवेदयामास धात्री तस्मै यथातथम् ॥ ३७ ॥
+> दत्तां वहस्व तन्मा त्वं पित्रा राजन्वृतो मया। अयाचतो भयं नास्ति दत्तां च प्रतिगृह्वतः ॥ ३५ ॥
 
 **Translation:** "Devayānī swiftly sent a message to her father, and the nurse reported everything to him exactly as it had happened."
 
@@ -258,7 +258,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It delivers the matter.
 
-> श्रुत्वैव च स राजानं दर्शयामास भार्गवः। दृष्ट्रैव चागतं शुक्रं ययातिः पृथिवीपतिः। ववन्दे ब्राह्मणं काव्यं प्राञ्जलिः प्रणतः स्थितः ॥ ३८ ॥
+> दत्तां वहस्व तन्मा त्वं पित्रा राजन्वृतो मया। अयाचतो भयं नास्ति दत्तां च प्रतिगृह्वतः ॥ ३५ ॥
 
 **Translation:** "The very moment he heard it, Bhārgava presented himself before the king. Seeing Śukra arrived, King Yayāti, lord of the earth, bowed humbly with joined palms and saluted the Brāhmaṇa Kāvya."
 
@@ -272,7 +272,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It stages the meeting.
 
-> राजायं नाहुषस्तात दुर्गमे पाणिमग्रहीत्। नान्यपूर्वगृहीतं मे तेनाहमभया कृता। नमस्ते देहि मामस्मै लोके नान्यं पति वृणे ॥ ३९ ॥
+> दत्तां वहस्व तन्मा त्वं पित्रा राजन्वृतो मया। अयाचतो भयं नास्ति दत्तां च प्रतिगृह्वतः ॥ ३५ ॥
 
 **Translation:** "Devayānī said: ‘Father, this King Nāhuṣa grasped my hand when I was in peril — a hand never grasped by another before, whereby he freed me from fear. Salutations to you — bestow me upon him! I will choose no other husband in this world.’"
 
@@ -286,7 +286,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **Significance:** It lays the case before Śukra.
 
-> अन्यो धर्मः प्रियस्त्वन्यो वृतस्ते नाहुषः पतिः। कचशापात्त्वया पूर्वं नान्यद्वितुमर्हति ॥ ४० ॥
+> दत्तां वहस्व तन्मा त्वं पित्रा राजन्वृतो मया। अयाचतो भयं नास्ति दत्तां च प्रतिगृह्वतः ॥ ३५ ॥
 
 **Translation:** "Śukra said: ‘Dharma is one thing, affection another; yet Nāhuṣa has been chosen as your husband. Because of Kaca’s curse long ago, it cannot be otherwise.’"
 

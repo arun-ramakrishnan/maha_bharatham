@@ -28,7 +28,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It frames her speech as pleading, evidence by evidence.
 
-> राजन्सर्षपमात्राणि परच्छिद्राणि पस्यसि। आत्मनो बिल्वमात्राणि पश्यन्नपि न पश्यसि ॥ २ ॥
+> दुष्यन्तशकुन्तलाविवादः ॥ १ ॥
 
 **Translation:** "Śakuntalā said: 'O king, you espy the faults of others though they be tiny as mustard seeds; yet your own faults, vast as bilva fruits, you see and still refuse to see!'"
 
@@ -42,7 +42,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It opens her counter-case: the denier's fault-perception is selective.
 
-> मेनका त्रिदशेष्वेव त्रिदशाश्चानु मेनकाम्। ममैवोद्रिच्यते जन्म दुष्यन्त तव जन्मतः ॥ ३ ॥
+> दुष्यन्तशकुन्तलाविवादः ॥ १ ॥
 
 **Translation:** "'Menakā is numbered among the thirty-three gods themselves, and the gods follow in Menakā's train; therefore my birth, O Duṣyanta, far surpasses yours.'"
 
@@ -72,7 +72,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It reverses the court's spatial hierarchy (1.98.85).
 
-> महेन्द्रस्य कुबेरस्य यमस्य वरुणस्य च। भवनान्यनुसंयामि प्रभावं पश्य मे नृप ॥ ५ ॥
+> क्षितौ चरसि राजंस्त्वमन्तरिक्षे चराम्यहम्। आवयोरन्तरं पस्य मेरुसर्षपयोरिव ॥ ४ ॥
 
 **Translation:** "'At will I visit the celestial palaces of Mahendra, Kubera, Yama, and Varuṇa; behold my sovereign power, O ruler of men!'"
 
@@ -86,7 +86,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It asserts power independent of the throne before her.
 
-> पुरा नरवरः पुत्र उर्वश्यां जनितस्तदा। आयुर्नाम महाराज तव पूर्वपितामहः ॥ ६ ॥
+> क्षितौ चरसि राजंस्त्वमन्तरिक्षे चराम्यहम्। आवयोरन्तरं पस्य मेरुसर्षपयोरिव ॥ ४ ॥
 
 **Translation:** "'In days of old, a foremost of men — a son named Āyus — was begotten upon the nymph Urvaśī; and he, O great king, was your own remote forefather!'"
 
@@ -100,7 +100,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It dissolves the maternal-taint charge with his own pedigree (1.99.7).
 
-> महर्षयश्च बहवः क्षत्रियाश्च परन्तपाः। अप्सरःसु ऋषीणां च मातृदोषो न विद्यते ॥ ७ ॥
+> क्षितौ चरसि राजंस्त्वमन्तरिक्षे चराम्यहम्। आवयोरन्तरं पस्य मेरुसर्षपयोरिव ॥ ४ ॥
 
 **Translation:** "'Many great sages and foe-scorching Kṣatriyas were born of apsarases and seers, and no maternal taint attaches to them.'"
 
@@ -130,7 +130,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It introduces the mirror-argument as shared wisdom, not personal attack.
 
-> विरूपो यावदादशें नात्मनो वीक्षते मुखम्। मन्यते तावदात्मानमन्येभ्यो रूपवत्तरम् ॥ ९ ॥
+> सत्यश्चापि प्रवादोऽयं प्रक्ष्यामि च ते नृप। निदर्शनार्थं न द्वेषाच्छुत्वा तक्षन्तुमर्हसि ॥ ८ ॥
 
 **Translation:** "'So long as a misshapen man does not behold his own face in a mirror, so long does he deem himself fairer of form than all other men.'"
 
@@ -144,7 +144,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It diagnoses denial as optics, not malice — curable by seeing.
 
-> यदा तु रूपमादशें विरूपं सोऽभिवीक्षते। तदा हीमांस्तु जानीयादन्तरं नेतरं जनम् ॥ १० ॥
+> सत्यश्चापि प्रवादोऽयं प्रक्ष्यामि च ते नृप। निदर्शनार्थं न द्वेषाच्छुत्वा तक्षन्तुमर्हसि ॥ ८ ॥
 
 **Translation:** "'Only when he beholds his own disfigured likeness in the glass does he — struck with shame — discern the difference, and cease to judge another man.'"
 
@@ -158,7 +158,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It completes the mustard/bilva optics in a universal proverb.
 
-> अतीव रूपसंपन्नो न कंचिदवमन्यते। अतीव जल्पन्दुर्वाचो भवतीह विहेतुकः ॥ ११ ॥
+> सत्यश्चापि प्रवादोऽयं प्रक्ष्यामि च ते नृप। निदर्शनार्थं न द्वेषाच्छुत्वा तक्षन्तुमर्हसि ॥ ८ ॥
 
 **Translation:** "'One truly endowed with surpassing beauty despises no one; he who incessantly utters harsh abuse becomes in this world a groundless reviler.'"
 
@@ -188,7 +188,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It brands fault-pleasure as bestial, not judicial.
 
-> सत्यधर्मच्युतात्युंसः क्रुद्धादाशीविषादिव। सुनास्तिकोऽप्युद्धिजते जनः किं पुनरास्तिकः ॥ १३ ॥
+> पांसुपातेन हृष्यन्ति कुञ्चरा मदशालिनः। तथा परिवदन्नन्यन्दृष्टो भवति दुर्मतिः ॥ १२ ॥
 
 **Translation:** "'From a man fallen from truth and dharma — as from an enraged venomous serpent — even an utter unbeliever recoils in dread; how much more a believer?'"
 
@@ -202,7 +202,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It replaces his shame-demand with cosmic recoil.
 
-> स्वयमुत्पाद्य पुत्रं वै सद्दशं योऽवमन्यते। तस्य देवाः श्रियं घ्रन्ति तत्रैनं कलिराविशेत् ॥ १४ ॥
+> पांसुपातेन हृष्यन्ति कुञ्चरा मदशालिनः। तथा परिवदन्नन्यन्दृष्टो भवति दुर्मतिः ॥ १२ ॥
 
 **Translation:** "'He who begets a son in his own likeness and then disowns him — the gods destroy his fortune, and right there Kali enters into him.'"
 
@@ -216,7 +216,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It names the denier's spiritual consequence (cf. 1.99.15).
 
-> अभव्येऽप्यन्तेऽशुन्द्धे नास्तिके पापकर्मणि। दुराचारे कलिर्याशु न कलिर्धर्मचारिषु ॥ १५ ॥
+> पांसुपातेन हृष्यन्ति कुञ्चरा मदशालिनः। तथा परिवदन्नन्यन्दृष्टो भवति दुर्मतिः ॥ १२ ॥
 
 **Translation:** "'For Kali swiftly possesses the wretched, the untruthful, the impure, the faithless, the evildoer, and the wicked of conduct; never does Kali alight upon those who walk in dharma.'"
 
@@ -246,7 +246,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It brands selective hearing as appetite, not judgment.
 
-> प्राज्ञस्तु जल्पतां पुंसां श्रुत्वा वाचः शुभाशुभाः। गुणवद्धाक्यमादत्ते हंसः क्षीरमिवाम्भसि ॥ १७ ॥
+> मूर्खो हि जल्पतां पुंसां श्रुत्वा वाचः शुभाशुभाः। अशुभं वाक्यमादत्ते पुरीषमिव सूकरः ॥ १६ ॥
 
 **Translation:** "'Whereas a wise man, listening to men converse in words both fair and foul, extracts the speech rich in virtue — even as a swan draws milk from water.'"
 
@@ -260,7 +260,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It offers the king the swan's role (cf. 1.99.16).
 
-> आत्मनो दुष्टभावत्वं जानन्नीचोऽप्रसन्नधीः। परेषामपि जानाति स्वधर्मसदृशान्गुणान् ॥ १८ ॥
+> मूर्खो हि जल्पतां पुंसां श्रुत्वा वाचः शुभाशुभाः। अशुभं वाक्यमादत्ते पुरीषमिव सूकरः ॥ १६ ॥
 
 **Translation:** "'A base man of clouded mind, conscious of the depravity of his own nature, imagines the qualities of others too to mirror his own character.'"
 
@@ -274,7 +274,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It explains the court's misjudgment without excusing it.
 
-> दह्यमानास्तु तीव्रेण नीचाः परयशोग्निना। अशक्तास्तद्गतिं गन्तुं ततो निन्दां प्रकुर्वते ॥ १९ ॥
+> मूर्खो हि जल्पतां पुंसां श्रुत्वा वाचः शुभाशुभाः। अशुभं वाक्यमादत्ते पुरीषमिव सूकरः ॥ १६ ॥
 
 **Translation:** "'Scorched fiercely by the fire of another's renown, base men — powerless to attain that same stature — resort to calumny.'"
 
@@ -288,7 +288,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **Significance:** It motives the slander she has endured (1.98) in one image.
 
-> अन्यान्परिवदन्साधुर्यथा हि परितप्यते। तथा परिवदन्न्यान्दृष्टो भवति दुर्जनः ॥ २० ॥
+> मूर्खो हि जल्पतां पुंसां श्रुत्वा वाचः शुभाशुभाः। अशुभं वाक्यमादत्ते पुरीषमिव सूकरः ॥ १६ ॥
 
 **Translation:** "'Just as a righteous soul is pained whenever he speaks ill of others, so a wicked man exults in slandering others.'"
 

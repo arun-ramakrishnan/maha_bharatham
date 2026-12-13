@@ -28,7 +28,7 @@ The sages speak together: "We have failed to keep the word spoken by our truth-s
 
 **Significance:** It states the withdrawal's ground: a master's command already broken by proximity.
 
-> किं कारणं प्रवे्ष्यामो नगरं दुर्जनैर्वृतम्। त्यक्तसङ्गस्य च मुनेर्नगरे किं प्रयोजनम् ॥ ८२ ॥
+> उक्तं भगवता वाक्यं न कृतं सत्यवादिना। पुरप्रवेशनं नात्र कर्तव्यमिति शासनम् ॥ ८१ ॥
 
 **Translation:** "'For what reason should we enter a town filled with wicked people? And what business has a sage who has renounced all attachment inside a city?'"
 
@@ -42,7 +42,7 @@ The sages speak together: "We have failed to keep the word spoken by our truth-s
 
 **Significance:** It universalizes the refusal: not this city, but city as such.
 
-> गमिष्यामो वनं तस्माद्रङ्गायामुनसङ्गमम्। एवमुक्त्वा मुनिगणाः प्रतिजम्मुर्यथागतम् ॥ ८३ ॥
+> उक्तं भगवता वाक्यं न कृतं सत्यवादिना। पुरप्रवेशनं नात्र कर्तव्यमिति शासनम् ॥ ८१ ॥
 
 **Translation:** "'Therefore let us return to the forest at the confluence of the Gaṅgā and Yamunā!' Having spoken thus, the companies of sages went back by the way they had come."
 

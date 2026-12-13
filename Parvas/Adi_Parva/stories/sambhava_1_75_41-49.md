@@ -28,7 +28,7 @@
 
 **Significance:** It bestows the bride.
 
-> अधरमों न स्पृशेदेष महान्मामिह भार्गव। वर्णसंकरजो ब्रह्मन्निति त्वां प्रवृणोम्यहम् ॥ ४२ ॥
+> वृतोऽनया पतिर्वीर सुतया त्वं मेष्टया। स्वयं ग्रहे महान्दोषो ब्राह्मण्या वर्णसंकरात्। गृहाणेमां मया दत्तां महिषीं नहुषात्मज ॥ ४१ ॥
 
 **Translation:** "Yayāti said: ‘O Bhārgava, O Brāhmaṇa, I ask this boon of you — that this great transgression born of caste-mixture may never touch me here.’"
 
@@ -42,7 +42,7 @@
 
 **Significance:** It requests the absolution.
 
-> अधर्मात्त्वां विमुञ्चामि शृणु त्वं वरमीप्सितम्। अस्मिन्विवाहे मा म्ासीरहं पापं नुदामि ते ॥ ४३ ॥
+> वृतोऽनया पतिर्वीर सुतया त्वं मेष्टया। स्वयं ग्रहे महान्दोषो ब्राह्मण्या वर्णसंकरात्। गृहाणेमां मया दत्तां महिषीं नहुषात्मज ॥ ४१ ॥
 
 **Translation:** "Śukra said: ‘I absolve you from all transgression — hear and accept your desired boon! Do not falter in this marriage; I myself dispel your sin.’"
 
@@ -56,7 +56,7 @@
 
 **Significance:** It grants the immunity.
 
-> वहस्व भार्यां धर्मेण देवयानीं सुमध्यमाम्। अनया सह संप्रीतिमतुलां समवाप्नुहि ॥ ४४ ॥
+> वृतोऽनया पतिर्वीर सुतया त्वं मेष्टया। स्वयं ग्रहे महान्दोषो ब्राह्मण्या वर्णसंकरात्। गृहाणेमां मया दत्तां महिषीं नहुषात्मज ॥ ४१ ॥
 
 **Translation:** "‘Wed slender-waisted Devayānī as your wife according to dharma, and attain matchless joy together with her.’"
 
@@ -86,7 +86,7 @@
 
 **Significance:** It lays the first term.
 
-> रहस्येनां समाहूय न वदर्न च संस्पृशेः। वहस्व भार्यां भद्रं ते यथा काममवाप्स्यसि ॥ ४६ ॥
+> इयं चापि कुमारी ते शर्मिष्ठा वार्षपर्वणी। संपूज्या सततं राजन्मा चैनां शयने ह्वयेः ॥ ४५ ॥
 
 **Translation:** "‘Do not summon her in secret, nor speak privately with her, nor touch her. Wed your bride — blessings on you! You shall attain all you desire.’"
 
@@ -116,7 +116,7 @@
 
 **Significance:** It solemnizes the marriage.
 
-> लब्ध्या शुक्रान्महद्धित्तं देवयानीं तदोत्तमाम्। द्विसहस्रेण कन्यानां तथा शर्मिष्ठया सह ॥ ४८ ॥
+> एवमुक्तो ययातिस्तु शुक्रं कृत्वा प्रदक्षिणम्। शास्रोक्तविधिना राजा विवाहमकरोच्छभम् ॥ ४७ ॥
 
 **Translation:** "Receiving vast wealth from Śukra along with noble Devayānī, two thousand maidens, and Śarmiṣṭhā as well,"
 
@@ -130,7 +130,7 @@
 
 **Significance:** It completes the settlement's delivery.
 
-> संपूजितश्च शुक्रेण दैत्यैश्च नृपसत्तमः। जगाम स्वपुरं हृष्टोऽनुज्ञातोऽथ महात्मना ॥ ४९ ॥
+> एवमुक्तो ययातिस्तु शुक्रं कृत्वा प्रदक्षिणम्। शास्रोक्तविधिना राजा विवाहमकरोच्छभम् ॥ ४७ ॥
 
 **Translation:** "honored by Śukra and the Daityas, that best of kings took leave of the great-souled sage and returned joyfully to his own capital."
 

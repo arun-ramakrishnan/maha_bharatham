@@ -28,7 +28,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It frames the chapter as an answer.
 
-> यदर्थमिह संभूता देवकल्पा महारथाः। भुवि तन्मे महाभाग सम्यगाख्यातुमर्हसि
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "For what purpose those god-like great chariot-warriors were born here upon the earth—that, O greatly blessed one, you ought to relate to me in full."
 
@@ -42,9 +42,9 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It sets the theme of avatāra.
 
-> ## वैशम्पायन उवाच।
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 >
-> रहस्यं खल्विदं राजन्देवानामिति नः श्रुतम्। तत्तु ते कथयिष्यामि नमस्कृत्वा स्वयंभुवे
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "Vaiśampāyana said: This is indeed a secret of the gods, O king, as we have heard it; yet, having bowed to the Self-Born (Brahmā), I shall relate it to you."
 
@@ -58,7 +58,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It frames the coming chapters as divine knowledge.
 
-> त्रिःसप्तकृत्वः पृथिवीं कृत्वा निःक्षत्रियां पुरा। जामदग्यस्तपस्तेपे महेन्द्रे पर्वतोत्तमे
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "In ancient times, having cleared the earth of Kṣatriyas thrice seven times, the son of Jamadagni (Paraśurāma) performed austerities upon Mahendra, the foremost of mountains."
 
@@ -72,7 +72,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It explains the Kṣatriya vacuum.
 
-> तदा निःक्षत्रिये लोके भार्गवेण कृते सति। ब्राह्मणान्क्षत्रिया राजन्सुतार्थिन्योऽभिचक्रमुः
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "Then, when the world had been made devoid of Kṣatriyas by the scion of Bhṛgu, the Kṣatriya women, O king, desiring sons, approached the Brāhmaṇas."
 
@@ -86,7 +86,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It explains a mixed origin of the Kṣatriya lines.
 
-> ताभिः सह समापेतुर्राह्मणाः संशितव्रताः। ऋतावृतौ नरव्याघ्र न कामान्नानृतौ तथा
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "With them united the Brāhmaṇas of rigid vows, O tiger among men, strictly in their fertile season—never out of lust, nor out of season."
 
@@ -100,7 +100,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It keeps the new Kṣatriyas dharmic in origin.
 
-> तेभ्यश्च लेभिरे गर्भ क्षत्रियास्ताः सहस्रशः। ततः सुषुविरे राजन्षत्रियान्वीर्यवत्तरान्
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "From them those Kṣatriya women conceived by the thousands; and thereafter, O king, they brought forth Kṣatriyas of surpassing vigor,"
 
@@ -114,7 +114,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It restores the warrior order.
 
-> कुमारांश्च कुमारीश्च पुनः क्षत्राभिवृद्धये। एवं तद्भाह्मणैः क्षत्रं क्षत्रियासु तपस्विभिः
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "both boys and girls, for the renewed flourishing of the Kṣatriya race. Thus was that Kṣatriya order begotten upon Kṣatriya women by ascetic Brāhmaṇas,"
 
@@ -128,7 +128,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It completes the repopulation.
 
-> जातं वृद्द्धं च धर्मेण सुदीर्ेणायुषान्वितम्। चत्वारोऽपि ततो वर्णा बभूवुर्राह्मणोत्तराः
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "born and nourished in dharma, endowed with exceedingly long life. Thereafter all four varṇas flourished with the Brāhmaṇas at their head."
 
@@ -142,7 +142,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It sets up the Kṛta age that follows.
 
-> अभ्यगच्छन्नृतौ नारीं न कामान्नानृतौ तथा। तथैवान्यानि भूतानि तिर्यग्योनिगतान्यपि
+> य एते कीर्तिता ब्रह्मन्ये चान्ये नानुकीर्तिताः। सम्यक्ताञ्श्रोतुमिच्छामिराज्ञश्चान्यान्सहस्रशः ॥ १ ॥
 
 **Translation:** "Men approached their wives only in season, never from lust nor out of season; and so likewise did all other creatures, even those born in animal wombs."
 
@@ -172,7 +172,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It establishes the golden age's bliss.
 
-> ताः प्रजाः पृथिवीपाल धर्मन्रतपरायणाः। आधिभिर्व्याधिभिश्चैव विमुक्ताः सर्वशो नराः
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "Those subjects, O protector of the earth, were wholly devoted to vows of dharma; and men were entirely freed from both mental anguish and bodily disease."
 
@@ -186,7 +186,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It shows the epic's picture of the ideal age.
 
-> अथेमां सागरोपान्तां गां गजेन्द्रगताखिलाम्। अध्यतिष्ठत्पुनः क्षत्रं सशैलवनपत्तनाम्
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "Then the Kṣatriya order once more ruled over this entire ocean-bordered earth, O you of lordly elephant gait, with all its mountains, forests, and cities."
 
@@ -200,7 +200,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It reverses Paraśurāma's work.
 
-> प्रशासति पुनःक्षत्रे धर्मेणेमां वसुन्धराम्। ब्राह्मणाद्यास्ततो वर्णा लेभिरे मुदमुत्तमाम्
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "While the Kṣatriyas once again governed this earth in accordance with dharma, the Brāhmaṇas and the other varṇas attained supreme joy."
 
@@ -214,7 +214,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It defines good kingship functionally.
 
-> कामक्रोधोद्भवान्दोषान्निरस्य च नराधिपाः। धर्मेण दण्डं दण्डेषु प्रणयन्तोऽन्वपालयन्
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "Casting aside the faults born of desire and wrath, the kings protected their subjects by administering the rod of justice according to dharma upon those deserving punishment."
 
@@ -228,7 +228,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It shows the ethics of rule.
 
-> तथा धर्मपरेक्षत्रे सहस्राक्षः शतक्रतुः। स्वादु देशे च काले च ववर्षाप्याययन्प्रजाः
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "When the Kṣatriya order was thus devoted to dharma, the thousand-eyed Indra, performer of a hundred sacrifices, poured down sweet rain in the right place and at the right time, nourishing all creatures."
 
@@ -242,7 +242,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It encodes the ancient theory of cosmic order.
 
-> न बाल एव म्रियते तदा कश्चिज्जनाधिप। न च स्श्रियं प्रजानाति कश्चिदप्राप्तयौवनाम्
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "No one died in childhood then, O lord of men, nor did any man know a woman who had not yet attained her youth."
 
@@ -256,7 +256,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It shows the age's gentleness.
 
-> एवमायुष्मतीभिस्तु प्रजाभिर्भरतर्षभ। इयं सागरपर्यन्ता समापूर्यत मेदिनी
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "Thus with long-lived subjects, O bull of the Bharatas, this earth reaching to the ocean's rim was filled to the full."
 
@@ -270,7 +270,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It prepares the earth's burden.
 
-> ईजिरे च महायज्ञैः क्षत्रिया बहुदक्षिणैः। साङ्गोपनिषदान्वेदान्विप्राश्चाधीयते तदा
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "The Kṣatriyas sacrificed with great offerings rich in sacrificial gifts, and the Brāhmaṇas then studied the Vedas together with their auxiliary limbs and Upaniṣads."
 
@@ -284,7 +284,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **Significance:** It defines the golden age's culture.
 
-> न च विक्रीणते ब्रह्य ब्राह्मणाश्च तदा नृप। न च शुद्रसमभ्याशे वेदानुद्धारयन्त्युत
+> ऋतौ दारांश्च गच्छन्ति तत्तथा भरतर्षभ। ततोऽवर्धन्त धरमेण सहस्रशतजीविनः ॥ ११ ॥
 
 **Translation:** "Nor did the Brāhmaṇas sell the Veda then, O king, nor did they recite the Vedas in the immediate presence of a Śūdra."
 

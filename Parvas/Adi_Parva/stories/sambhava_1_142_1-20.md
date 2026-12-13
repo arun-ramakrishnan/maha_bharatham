@@ -22,7 +22,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **Word-by-word:** प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह (Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of Pāṇḍu) · पौत्रानादाय तान्सर्वान्वसूनि विविधानि च (bringing forward all those grandsons along with various kinds of wealth,)
 
-> शिष्य इति ददौ राजन्द्रोणाय विधिपूर्वकम्। तदा द्रोणोऽब्रवीद्धाक्यं भीष्मं बुद्धिमतां वरम् ॥ २ ॥
+> प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह। पौत्रानादाय तान्सर्वान्वसूनि विविधानि च ॥ १ ॥
 
 **Translation:** he formally offered them to Droṇa, O king, saying, “These are your disciples.” Then Droṇa spoke these words to Bhīṣma, foremost of the wise:
 
@@ -30,7 +30,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **Word-by-word:** शिष्य इति ददौ राजन्द्रोणाय विधिपूर्वकम् (he formally offered them to Droṇa, O king) · तदा द्रोणोऽब्रवीद्धाक्यं भीष्मं बुद्धिमतां वरम् (saying, “These are your disciples.” Then Droṇa spoke these words to Bhīṣma, foremost of the wise:)
 
-> कृपस्तिष्ठति चाचार्यः शस्तज्ञः प्राज्ञसंमतः। मयि तिष्ठति चेद्धिप्रो वैमनस्यं गमिष्यति ॥ ३ ॥
+> प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह। पौत्रानादाय तान्सर्वान्वसूनि विविधानि च ॥ १ ॥
 
 **Translation:** “Kṛpa already abides here as preceptor—skilled in weapons and esteemed by the wise. If I remain here, that Brāhmaṇa will fall into resentment.
 
@@ -38,7 +38,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **Word-by-word:** कृपस्तिष्ठति चाचार्यः शस्तज्ञः प्राज्ञसंमतः (Kṛpa already abides here as preceptor—skilled in weapons and esteemed by the wise. If I remain here) · मयि तिष्ठति चेद्धिप्रो वैमनस्यं गमिष्यति (that Brāhmaṇa will fall into resentment.)
 
-> युष्मान्किंचिच्च याचित्वा धनं संगृह्य हर्षितः। स्वमाश्रमपदं राजन्गमिष्यामि यथागतम् ॥ ४ ॥
+> प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह। पौत्रानादाय तान्सर्वान्वसूनि विविधानि च ॥ १ ॥
 
 **Translation:** Therefore, asking some modest wealth from you and accepting it gladly, O king, I shall return to my own hermitage just as I came.”
 
@@ -64,7 +64,7 @@ When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, 
 
 **Word-by-word:** एवमुक्ते तु विप्रेन्रं भीष्मः प्रहरतां वरः (When the foremost of Brāhmaṇas had spoken thus, Bhīṣma) · अब्रवीद्रोणमाचार्यमुख्यं शस्त्रविदां वरम् (best of strikers, addressed Droṇa, chief of preceptors and foremost of those learned in weapons:)
 
-> कृपस्तिष्ठतु पूज्यश्च भर्तव्यश्च मया सदा। त्वं गुरुर्भव पौत्राणामाचार्यस्त्वं मतो मम। प्रतिगृह्ीष्व पुत्रांस्त्वमस्तज्ञान्कुरु वै सदा ॥ ६ ॥
+> एवमुक्ते तु विप्रेन्रं भीष्मः प्रहरतां वरः। अब्रवीद्रोणमाचार्यमुख्यं शस्त्रविदां वरम् ॥ ५ ॥
 
 **Translation:** “Let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me. Accept these boys and make them ever skilled in celestial weapons.”
 
@@ -72,7 +72,7 @@ When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, 
 
 **Word-by-word:** कृपस्तिष्ठतु पूज्यश्च भर्तव्यश्च मया सदा · त्वं गुरुर्भव पौत्राणामाचार्यस्त्वं मतो मम · प्रतिगृह्ीष्व पुत्रांस्त्वमस्तज्ञान्कुरु वै सदा (Let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me. Accept these boys and make them ever skilled in celestial weapons.)
 
-> ततः संपूजितो द्रोणो भीष्मेण द्विपदां वरः। विशश्राम महातेजाः पूजितः कुरुवेश्मनि ॥ ७ ॥
+> एवमुक्ते तु विप्रेन्रं भीष्मः प्रहरतां वरः। अब्रवीद्रोणमाचार्यमुख्यं शस्त्रविदां वरम् ॥ ५ ॥
 
 **Translation:** Vaiśampāyana said: Then Droṇa, foremost of men, duly honored by Bhīṣma, rested in great splendor, revered in the house of the Kurus.
 
@@ -98,7 +98,7 @@ When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and o
 
 **Word-by-word:** विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान् (When that preceptor had rested) · शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च (Bhīṣma brought forth his Kuru grandsons and offered them as disciples along with manifold riches.)
 
-> गृहं च सुपरिच्छन्नं धनधान्यसमाकुलम्। भारद्धाजाय सुप्रीतः प्रत्यपादयत प्रभुः ॥ ९ ॥
+> विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान्। शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च ॥ ८ ॥
 
 **Translation:** And the lord joyfully presented to Bhāradvāja a well-furnished, finely plastered house teeming with wealth and grain.
 
@@ -106,7 +106,7 @@ When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and o
 
 **Word-by-word:** गृहं च सुपरिच्छन्नं धनधान्यसमाकुलम् (And the lord joyfully presented to Bhāradvāja a well-furnished) · भारद्धाजाय सुप्रीतः प्रत्यपादयत प्रभुः (finely plastered house teeming with wealth and grain.)
 
-> स ताज्शिष्यान्महेष्वासः प्रतिजग्राह कौरवान्। पाण्डवान्धार्तराष्ट्राश्च द्रोणो मुदितमानसः ॥ १० ॥
+> विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान्। शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च ॥ ८ ॥
 
 **Translation:** That mighty bowman gladly accepted those Kuru disciples— both the Pāṇḍavas and the sons of Dhṛtarāṣṭra— with a delighted heart.
 
@@ -114,7 +114,7 @@ When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and o
 
 **Word-by-word:** स ताज्शिष्यान्महेष्वासः प्रतिजग्राह कौरवान् · पाण्डवान्धार्तराष्ट्राश्च द्रोणो मुदितमानसः (That mighty bowman gladly accepted those Kuru disciples— both the Pāṇḍavas and the sons of Dhṛtarāṣṭra— with a delighted heart.)
 
-> प्रतिगृह्य च तान्सर्वान्द्रोणो वचनमब्रवीत्। रहस्येकः प्रतीतात्मा कृतोपसदनांस्तथा ॥ ११ ॥
+> विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान्। शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च ॥ ८ ॥
 
 **Translation:** Having accepted all of them, Droṇa, gratified at heart and alone in private, spoke these words to those who had performed the rites of discipleship:
 
@@ -140,7 +140,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **Word-by-word:** कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते (Droṇa said: “A certain cherished purpose revolves within my heart. Once you have mastered weapons) · कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः (you must grant it to me—speak now, O sinless ones.)
 
-> तच्छुत्वा कौरवेयास्ते तूष्णीमासन्विशांपते। अर्जुनस्तु ततः सर्वं प्रतिज्ञे परन्तप ॥ १३ ॥
+> कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते। कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः ॥ १२ ॥
 
 **Translation:** Vaiśampāyana said: Hearing that, those Kuru princes remained silent, O lord of the people; Arjuna alone, however, O scorcher of foes, pledged to fulfill it all.
 
@@ -148,7 +148,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **Word-by-word:** तच्छुत्वा कौरवेयास्ते तूष्णीमासन्विशांपते (Vaiśampāyana said: Hearing that, those Kuru princes remained silent, O lord of the people) · अर्जुनस्तु ततः सर्वं प्रतिज्ञे परन्तप (Arjuna alone, however, O scorcher of foes, pledged to fulfill it all.)
 
-> ततोऽर्जुनं तदा मूर्धि समाघ्राय पुनः पुनः। प्रीतिपूर्वं परिष्वज्य प्ररुरोद मुदा तदा ॥ १४ ॥
+> कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते। कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः ॥ १२ ॥
 
 **Translation:** Then Droṇa kissed Arjuna’s head again and again, embraced him affectionately, and wept tears of joy.
 
@@ -156,7 +156,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **Word-by-word:** ततोऽर्जुनं तदा मूर्धि समाघ्राय पुनः पुनः (Then Droṇa kissed Arjuna’s head again and again) · प्रीतिपूर्वं परिष्वज्य प्ररुरोद मुदा तदा (embraced him affectionately, and wept tears of joy.)
 
-> अश्वत्थामानमाहूय द्रोणो वचनमब्रवीत्। सखायं वि्द्धि ते पार्थं मया दत्तः प्रगृह्मताम् ॥ १५ ॥
+> कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते। कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः ॥ १२ ॥
 
 **Translation:** Summoning Aśvatthāman, Droṇa spoke these words: “Know Pārtha to be your companion; given by me, let him be received as such.”
 
@@ -182,7 +182,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **Word-by-word:** साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत् (Excellent, excellent!” exclaimed Pārtha, embracing him) · अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः (and spoke thus: “From this day onward, O foremost of Brāhmaṇas, I am wholly at your command by dharma.)
 
-> शिष्योऽहं त्वत्प्रसादेन जीवामि द्विजसत्तम। इत्युक्त्वा तु तदा पार्थः पादौ जग्राह पाण्डवः ॥ १७ ॥
+> साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
 
 **Translation:** I am your disciple, and I live by your grace, O best of the twice-born.” Having spoken thus, Pārtha the Pāṇḍava clasped his teacher’s feet.
 
@@ -190,7 +190,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **Word-by-word:** शिष्योऽहं त्वत्प्रसादेन जीवामि द्विजसत्तम (I am your disciple, and I live by your grace) · इत्युक्त्वा तु तदा पार्थः पादौ जग्राह पाण्डवः (O best of the twice-born.” Having spoken thus, Pārtha the Pāṇḍava clasped his teacher’s feet.)
 
-> ततो द्रोणः पाण्डुपुत्रानस्त्राणि विविधानि च। ग्राहयामास दिव्यानि मानुषाणि च वीर्यवान् ॥ १८ ॥
+> साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
 
 **Translation:** Then the mighty Droṇa instructed the sons of Pāṇḍu in manifold weapons, both celestial and human.
 
@@ -198,7 +198,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **Word-by-word:** ततो द्रोणः पाण्डुपुत्रानस्त्राणि विविधानि च (Then the mighty Droṇa instructed the sons of Pāṇḍu in manifold weapons) · ग्राहयामास दिव्यानि मानुषाणि च वीर्यवान् (both celestial and human.)
 
-> राजपुत्रास्तथा चान्ये समेत्य भरतर्षभ। अभिजग्मुस्ततो द्रोणमस्रार्थे द्विजसत्तमम् ॥ १९ ॥
+> साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
 
 **Translation:** Other princes too, assembling together, O bull of the Bharatas, approached Droṇa, the foremost of Brāhmaṇas, seeking mastery of weapons.
 
@@ -206,7 +206,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **Word-by-word:** राजपुत्रास्तथा चान्ये समेत्य भरतर्षभ (Other princes too, assembling together, O bull of the Bharatas) · अभिजग्मुस्ततो द्रोणमस्रार्थे द्विजसत्तमम् (approached Droṇa, the foremost of Brāhmaṇas, seeking mastery of weapons.)
 
-> वृष्णयश्चान्धकाश्चैव नानादेश्याश्च पार्थिवाः। सूतपुत्रश्च राधेयो गुरुं द्रोणमियात्तदा ॥ २० ॥
+> साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
 
 **Translation:** Vṛṣṇis and Andhakas, kings from diverse lands, and Rādheya, the charioteer’s son, likewise came to the preceptor Droṇa at that time.
 

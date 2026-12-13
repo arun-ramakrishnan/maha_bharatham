@@ -28,7 +28,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It finishes the sentence begun against Druhyu by turning refusal into terrain.
 
-> बस्तानां च गवां चैव शिबिकायास्तथैव च। उड्डपप्रुवसंतारो यत्र नित्यं भविष्यति ॥ २२ ॥
+> यत्राश्वरथमुख्यानामश्वानां स्याद्गतं न च। हस्तिनां पीठकानां च गर्दभानां तथैव च ॥ २१ ॥
 
 **Translation:** "nor for goats, cattle, or litters, where crossing must ever be made by rafts and boats—"
 
@@ -58,7 +58,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It opens the last refusal before the turn to Pūru.
 
-> जीर्णः शिशुवदादत्ते कालेऽन्नमशुचिर्यथा। न जुहोति च कालेऽग्निं तां जरां नाभिकामये ॥ २४ ॥
+> अनो त्वं प्रतिपद्यस्व पाप्मानं जरया सह। एकं वर्षसह्स्रं तु चरेयं यौवनेन ते ॥ २३ ॥
 
 **Translation:** "Anu said: An old man eats food out of season like an impure child, and does not offer oblations to the sacred fire at the proper time; such old age I do not desire."
 
@@ -72,7 +72,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It gives the refusals their most priestly form: old age as ritual failure.
 
-> यत्त्वं मे हदयाङ्जातो वयः स्वं न प्रयच्छसि। जरादोषस्त्वया प्रोक्तस्तस्मात्त्वं प्रतिलप्स्यसे ॥ २५ ॥
+> अनो त्वं प्रतिपद्यस्व पाप्मानं जरया सह। एकं वर्षसह्स्रं तु चरेयं यौवनेन ते ॥ २३ ॥
 
 **Translation:** "Yayāti said: Since you, born from my own heart, will not give me your youth, you shall yourself suffer the very faults of old age that you have described."
 
@@ -86,7 +86,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It converts Anu's argument into his sentence.
 
-> प्रजाश्च यौवनप्राप्ता विनशिष्यन्त्यनो तव। अग्निप्रस्कन्दनपरस्त्वं चाप्येवं भविष्यसि ॥ २६ ॥
+> अनो त्वं प्रतिपद्यस्व पाप्मानं जरया सह। एकं वर्षसह्स्रं तु चरेयं यौवनेन ते ॥ २३ ॥
 
 **Translation:** "Your offspring, O Anu, shall perish upon reaching youth, and you yourself shall become one who neglects the sacred fires."
 
@@ -116,7 +116,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It names the known quantity the transfer requires: a son who will not break the word.
 
-> पूरो त्वं मे प्रियः पुत्रस्त्वं वरीयान्भविष्यसि। जरा वली च मांतात पलितानि च पर्यगुः ॥ २८ ॥
+> प्रत्याख्यातश्चतुर्भिश्च शप्त्वा तान्यदुपूर्वकान्। पूरोः सकाशमगमन्मत्त्वा पूरुमलङ्कनम् ॥ २७ ॥
 
 **Translation:** "Yayāti said: O Pūru, you are my beloved son; you shall become the foremost of all. Old age, wrinkles, and grey hairs have overtaken me, O dear one,"
 
@@ -130,7 +130,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It reopens the offer with a promise of precedence attached.
 
-> काव्यस्योशनसः शापान्न च तृप्तोऽस्मि यौवने। पूरो त्वं प्रतिपद्यस्व पाप्मानं जरया सह। कंचित्कालं चरेयं वै विषयान्वयसातव ॥ २९ ॥
+> प्रत्याख्यातश्चतुर्भिश्च शप्त्वा तान्यदुपूर्वकान्। पूरोः सकाशमगमन्मत्त्वा पूरुमलङ्कनम् ॥ २७ ॥
 
 **Translation:** "through the curse of Kāvya Uśanas, yet I am not satiated with youth. O Pūru, take upon yourself this affliction together with my old age; for some time I would enjoy the pleasures of the senses with your youth."
 
@@ -144,7 +144,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It restates the bargain at its gentlest and names Śukra's curse as its cause.
 
-> पूर्णे वर्षसहस्रे तु पुनर्दास्यामि यौवनम्। स्वं चैव प्रतिपत्स्यामि पाप्मानं जरया सह ॥ ३० ॥
+> प्रत्याख्यातश्चतुर्भिश्च शप्त्वा तान्यदुपूर्वकान्। पूरोः सकाशमगमन्मत्त्वा पूरुमलङ्कनम् ॥ २७ ॥
 
 **Translation:** "When a full thousand years have elapsed, I shall return your youth and take back my own affliction along with old age."
 
@@ -174,7 +174,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It gives the transfer its consenting will.
 
-> गुरोवै वचनं पुण्यं स्वर्ग्यमायुष्करं नृणाम्। गुरुप्रसादात्त्रैलोक्यमन्वशासच्छतक्रतुः ॥ ३२ ॥
+> एवमुक्तः प्रत्युवाच पूरुः पितरमञ्चसा। यदात्थ मां महाराज तत्करिष्यामि ते वचः ॥ ३१ ॥
 
 **Translation:** "The command of a guru is sacred, heaven-bestowing, and life-giving for men; it was through the grace of his guru that Indra of a hundred sacrifices ruled the three worlds."
 
@@ -188,7 +188,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It grounds private filial consent in the epic's guru doctrine.
 
-> गुरोरनुमतं प्राप्य सर्वान्कामानवाप्नुयात्। १ यावदिच्छसि तावच्च धारयिष्यामि ते जराम् ॥ ३३ ॥
+> एवमुक्तः प्रत्युवाच पूरुः पितरमञ्चसा। यदात्थ मां महाराज तत्करिष्यामि ते वचः ॥ ३१ ॥
 
 **Translation:** "By obtaining the approval of one’s guru, one attains all desires; for as long as you wish, I shall bear your old age."
 
@@ -202,7 +202,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It removes every limit the brothers pleaded, by refusing to set one.
 
-> प्रतिपत्स्यामि ते राजन्पाप्मानं जरया सह। गृहाण यौवनं मत्तश्चर कामान्यथेप्सितान् ॥ ३४ ॥
+> एवमुक्तः प्रत्युवाच पूरुः पितरमञ्चसा। यदात्थ मां महाराज तत्करिष्यामि ते वचः ॥ ३१ ॥
 
 **Translation:** "I shall take upon myself, O king, your affliction together with your old age; receive my youth from me and enjoy pleasures as you desire."
 
@@ -216,7 +216,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It enacts the swap in speech, a verse before the rite.
 
-> जरयाहं प्रतिच्छन्नो वयोरूपधरस्तव। यौवनं भवते दत्त्वा चरिष्यामि यथात्थमाम् ॥ ३५ ॥
+> एवमुक्तः प्रत्युवाच पूरुः पितरमञ्चसा। यदात्थ मां महाराज तत्करिष्यामि ते वचः ॥ ३१ ॥
 
 **Translation:** "Clothed in your old age and bearing the form of your years, I shall give my youth to you and act just as you have bidden me."
 
@@ -246,7 +246,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **Significance:** It prices the consent in the currency the next chapter will contest: the kingdom itself.
 
-> एवमुक्त्वा ययातिस्तु स्मृत्वा काव्यं महातपाः। संक्रामयामास जरां तदा पूरौ महात्मनि ॥ ३७ ॥
+> पूरो प्रीतोऽस्मि ते वत्स प्रीतश्चेदं ददामि ते। सर्वकामसमृद्धा ते प्रजा राज्ये भविष्यति ॥ ३६ ॥
 
 **Translation:** "Vaiśampāyana said: Having spoken thus, Yayāti of great austerity called Kāvya to mind and thereupon transferred his old age into the great-souled Pūru."
 

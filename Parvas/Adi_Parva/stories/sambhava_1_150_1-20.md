@@ -22,7 +22,7 @@ Janamejaya said: O Brahmin sage, I wish to hear of the origin of Drupada as well
 
 **Word-by-word:** द्रुपदस्यापि विप्रषे श्रोतुमिच्छामि संभवम् (Janamejaya said: “O Brahmin sage) · कथं चापि समुत्पन्नः कथमस्त्राण्यवाप्तवान् (I wish to hear of the origin of Drupada as well—how he was born and how he acquired his weapons.)
 
-> एतदिच्छामि भगवंस्वत्तः श्रोतुं द्विजोत्तम। कौतूहलं जन्मसु मे कीर्त्यमानेष्वनेकशः ॥ २ ॥
+> द्रुपदस्यापि विप्रषे श्रोतुमिच्छामि संभवम्। कथं चापि समुत्पन्नः कथमस्त्राण्यवाप्तवान् ॥ १ ॥
 
 **Translation:** This I desire to hear from you, O blessed one, O foremost of twice-born sages; great is my curiosity as these wondrous births are recounted again and again.”
 
@@ -48,7 +48,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **Word-by-word:** राजा बभूव पाञ्चालः पुत्रार्थी पुत्रकारणात् (Vaiśampāyana said: “There was a king of the Pāñcālas who) · वनं गतो महाराजस्तपस्तेपे सुदारुणम् (desiring a son, went to the forest for the sake of offspring and performed exceedingly severe austerity.)
 
-> आराधयन्त्रयत्नेन महर्षीन्संशितव्रतान्। तस्य संतप्यमानस्य वने मृगगणायुते ॥ ४ ॥
+> राजा बभूव पाञ्चालः पुत्रार्थी पुत्रकारणात्। वनं गतो महाराजस्तपस्तेपे सुदारुणम् ॥ ३ ॥
 
 **Translation:** Diligently propitiating the great seers of sharpened vows, while that king practiced mortification in the forest filled with herds of deer,
 
@@ -56,7 +56,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **Word-by-word:** आराधयन्त्रयत्नेन महर्षीन्संशितव्रतान् (Diligently propitiating the great seers of sharpened vows) · तस्य संतप्यमानस्य वने मृगगणायुते (while that king practiced mortification in the forest filled with herds of deer,)
 
-> कालस्तु सुमहान्राजन्नत्ययात्सुतकारणात्। स तु राजा महातेजास्तपस्तीव्रं समाददे ॥ ५ ॥
+> राजा बभूव पाञ्चालः पुत्रार्थी पुत्रकारणात्। वनं गतो महाराजस्तपस्तेपे सुदारुणम् ॥ ३ ॥
 
 **Translation:** a very long time passed, O king, in his quest for a son; yet that monarch of great splendor undertook still fiercer penance.”
 
@@ -64,7 +64,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **Word-by-word:** कालस्तु सुमहान्राजन्नत्ययात्सुतकारणात् (a very long time passed, O king) · स तु राजा महातेजास्तपस्तीव्रं समाददे (in his quest for a son; yet that monarch of great splendor undertook still fiercer penance.)
 
-> कंचित्कालं वायुभक्षो निराहारस्तथैव च। तथैव तु महाबाहोर्वरतमानस्य भारत ॥ ६ ॥
+> राजा बभूव पाञ्चालः पुत्रार्थी पुत्रकारणात्। वनं गतो महाराजस्तपस्तेपे सुदारुणम् ॥ ३ ॥
 
 **Translation:** “For a time he subsisted solely upon air, and likewise went entirely without food; as that mighty-armed monarch continued thus, O Bhārata,
 
@@ -90,7 +90,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **Word-by-word:** कालस्तस्य महाराज यातो वै नृपसत्तम (a long stretch of time passed by for him, O foremost of kings. Then) · ततो नातिचिरात्काले वसन्ते कामदीपने (not long thereafter, in the season of spring that kindles desire,)
 
-> फुल्लाशोकवने चैव प्राणिनां सुमनोहरे। नद्यास्तीरं ततो गत्वा गङ्गायाः पद्मलोचनः ॥ ८ ॥
+> कालस्तस्य महाराज यातो वै नृपसत्तम। ततो नातिचिरात्काले वसन्ते कामदीपने ॥ ७ ॥
 
 **Translation:** in a blossoming Aśoka grove enchanting to all living beings, the lotus-eyed king went to the bank of the river Gaṅgā.
 
@@ -98,7 +98,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **Word-by-word:** फुल्लाशोकवने चैव प्राणिनां सुमनोहरे (in a blossoming Aśoka grove enchanting to all living beings) · नद्यास्तीरं ततो गत्वा गङ्गायाः पद्मलोचनः (the lotus-eyed king went to the bank of the river Gaṅgā.)
 
-> नियमस्थश्च राजासीत्तदा भरतसत्तम। ततो नातिचिरात्काले वनं तन्मनुजेश्वर ॥ ९ ॥
+> कालस्तस्य महाराज यातो वै नृपसत्तम। ततो नातिचिरात्काले वसन्ते कामदीपने ॥ ७ ॥
 
 **Translation:** There the king remained steadfast in his vows, O best of the Bharatas. Then, not long afterward, into that very forest, O lord of men,
 
@@ -106,7 +106,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **Word-by-word:** नियमस्थश्च राजासीत्तदा भरतसत्तम (There the king remained steadfast in his vows, O best of the Bharatas. Then) · ततो नातिचिरात्काले वनं तन्मनुजेश्वर (not long afterward, into that very forest, O lord of men,)
 
-> संप्राप्ता ह्यप्सरा राजन्मेनकेत्यभिविश्रुता। पुष्पद्रुमान्सञ्चमाना राज्ञो दर्शनमागमत् ॥ १० ॥
+> कालस्तस्य महाराज यातो वै नृपसत्तम। ततो नातिचिरात्काले वसन्ते कामदीपने ॥ ७ ॥
 
 **Translation:** there came the renowned Apsaras named Menakā; decking herself among the flowering trees, she came within the king’s sight.”
 
@@ -132,7 +132,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **Word-by-word:** न ददर्श तु सा राजंस्त्र स्थानगतं नृपम् (She did not see the king standing there in that spot, O monarch) · दृष्ट्रा चाप्सरसं तां तु शुक्रं राज्ञोऽपतद्भुवि (yet upon beholding that Apsaras, the king’s seed fell to the ground.)
 
-> ततः स राजा राजेन्द्र लञ्चया नृपतिः स्वयम्। पद्भ्यामाक्रमतायुष्मंस्ततस्तु द्वुपदोऽभवत् ॥ १२ ॥
+> न ददर्श तु सा राजंस्त्र स्थानगतं नृपम्। दृष्ट्रा चाप्सरसं तां तु शुक्रं राज्ञोऽपतद्भुवि ॥ ११ ॥
 
 **Translation:** Then that king of kings, overcome with bashfulness, himself stepped upon it with his feet, O long-lived one—and from that, Drupada came into being.
 
@@ -140,7 +140,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **Word-by-word:** ततः स राजा राजेन्द्र लञ्चया नृपतिः स्वयम् (Then that king of kings, overcome with bashfulness) · पद्भ्यामाक्रमतायुष्मंस्ततस्तु द्वुपदोऽभवत् (himself stepped upon it with his feet, O long-lived one—and from that, Drupada came into being.)
 
-> ततस्तु तपसा तस्य राजर्षेर्भावितात्मनः। (पुत्रः समभवच्छीघ्रं पदोस्तस्य क्रमेण तु ॥ १३ ॥
+> न ददर्श तु सा राजंस्त्र स्थानगतं नृपम्। दृष्ट्रा चाप्सरसं तां तु शुक्रं राज्ञोऽपतद्भुवि ॥ ११ ॥
 
 **Translation:** For by the power of the austerity of that self-perfected royal sage, a son swiftly sprang forth right from the tread of his feet.
 
@@ -148,7 +148,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **Word-by-word:** ततस्तु तपसा तस्य राजर्षेर्भावितात्मनः (For by the power of the austerity of that self-perfected royal sage) · (पुत्रः समभवच्छीघ्रं पदोस्तस्य क्रमेण तु (a son swiftly sprang forth right from the tread of his feet.)
 
-> तेनास्य ऋषयः सर्वे समागम्य तपोधनाः। नाम चक्कुर्हि विद्धांसो द्रुपदोऽस्त्विति भारत ॥ १४ ॥
+> न ददर्श तु सा राजंस्त्र स्थानगतं नृपम्। दृष्ट्रा चाप्सरसं तां तु शुक्रं राज्ञोऽपतद्भुवि ॥ ११ ॥
 
 **Translation:** Therefore all the learned sages rich in austerity assembled and bestowed upon him the name: ‘Let him be called Drupada!’ O Bhārata.
 
@@ -174,7 +174,7 @@ And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily
 
 **Word-by-word:** स तस्यैवाश्रमे राजन्भरद्वाजस्य भारत (And in the very hermitage of Bharadvāja, O king, O Bhārata) · ववृधे सुमुखं तत्र कामैः सर्वर्नुपोत्तम (he grew up happily there, blessed with every comfort, O best of monarchs.)
 
-> पाञ्चालोऽपि हि राजेन्द्र स्वराज्यं गतवान्प्रभुः। भरद्धाजस्य विद्यार्थं सुतं दत्वा महात्मनः ॥ १६ ॥
+> स तस्यैवाश्रमे राजन्भरद्वाजस्य भारत। ववृधे सुमुखं तत्र कामैः सर्वर्नुपोत्तम ॥ १५ ॥
 
 **Translation:** “The Pāñcāla lord also returned to his own kingdom, O king of kings, having entrusted his son to the greatsouled Bharadvāja for education.
 
@@ -182,7 +182,7 @@ And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily
 
 **Word-by-word:** पाञ्चालोऽपि हि राजेन्द्र स्वराज्यं गतवान्प्रभुः (The Pāñcāla lord also returned to his own kingdom) · भरद्धाजस्य विद्यार्थं सुतं दत्वा महात्मनः (O king of kings, having entrusted his son to the greatsouled Bharadvāja for education.)
 
-> स कुमारस्ततो राजन्द्रोणेन सहितो वने। वेदांश्चाधिजगे साङ्गान्धनुर्वेदांश्च भारत ॥ १७ ॥
+> स तस्यैवाश्रमे राजन्भरद्वाजस्य भारत। ववृधे सुमुखं तत्र कामैः सर्वर्नुपोत्तम ॥ १५ ॥
 
 **Translation:** Then that boy, together with Droṇa in the forest, O king, studied the Vedas with their auxiliary limbs and the science of archery as well, O Bhārata.
 
@@ -208,7 +208,7 @@ Filled with supreme joy, he roamed happily in the forest; and while he was livin
 
 **Word-by-word:** परया स मुदा युक्तो विचचार वने सुखम् (Filled with supreme joy) · तस्यैवं वर्तमानस्य वने वनचरैः सह (he roamed happily in the forest; and while he was living thus in the woods together with the forest-dwellers,)
 
-> कालेनातिचिराद्राजन्पिता स्वर्गमुपेयिवान्। स समागम्य पाञ्चालैः पाञ्चालेष्वभिषेचितः ॥ १९ ॥
+> परया स मुदा युक्तो विचचार वने सुखम्। तस्यैवं वर्तमानस्य वने वनचरैः सह ॥ १८ ॥
 
 **Translation:** after a long time, O king, his father ascended to heaven; then, meeting with the Pāñcālas, he was consecrated king over the Pāñcāla realm.
 
@@ -216,7 +216,7 @@ Filled with supreme joy, he roamed happily in the forest; and while he was livin
 
 **Word-by-word:** कालेनातिचिराद्राजन्पिता स्वर्गमुपेयिवान् (after a long time, O king, his father ascended to heaven) · स समागम्य पाञ्चालैः पाञ्चालेष्वभिषेचितः (then, meeting with the Pāñcālas, he was consecrated king over the Pāñcāla realm.)
 
-> प्राप्तश्च राज्यं राजेन्द्र सुहदां प्रीतिवर्धनः। राज्यं ररक्ष धर्मेण यथा चेन्द्रस्खिविष्टपम् ॥ २० ॥
+> परया स मुदा युक्तो विचचार वने सुखम्। तस्यैवं वर्तमानस्य वने वनचरैः सह ॥ १८ ॥
 
 **Translation:** Having attained the kingdom, O king of kings, that enhancer of his friends’ delight protected the realm in accordance with dharma, just as Indra guards heaven.
 

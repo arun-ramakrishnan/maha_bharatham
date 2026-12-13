@@ -26,7 +26,7 @@ Yayāti completes the rule he has been expounding to the falling king's would-be
 
 **Significance:** It states the rule by which every offer in the next adhyāya will be judged.
 
-> ब्रुवाणमेवं नृपतिं ययातिं नृपोत्तमो वसुमानब्रवीत्तम् ॥ २२ ॥
+> कार्यं तत्र प्रथमं धर्मकार्य यन्नो विरुध्यादर्थकामौ स धर्मः ॥ २१ ॥
 
 **Translation:** "To King Yayāti as he spoke thus, Vasumanas, foremost of kings, addressed these words."
 

@@ -28,7 +28,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It establishes Kaca's intact mind for what follows.
 
-> असुरैः सुरायां भवतोऽस्मि दत्तो हत्वा दग्ध्वा चूर्णयित्वा च काव्य। ब्राह्मीं मायां चासुरीं विप्र मायां त्वयि स्थिते कथमेवातिवर्तेत् ॥ ६२ ॥
+> तव प्रसादान्न जहाति मां स्मृतिः स्मरामि सर्वं यच्च यथा च वृत्तम्। नत्वेवं स्यात्तपसः संक्षयो मे ततः क्लेशं घोरमिमं सहामि ॥ ६१ ॥
 
 **Translation:** "'By the Asuras I was given to you in wine, after they slew, burned, and powdered me, O Kāvya. While you stand here, how could Brāhmī māyā or Āsurī māyā ever prevail over you?'"
 
@@ -42,7 +42,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It justifies waiting rather than bursting.
 
-> किं ते प्रियं करवाण्यद्य वत्से वधेन मे जीवितं स्यात्कचस्य। नान्यत्र कुक्षर्मम भेदनेन दृश्येत्कचो मद्गतो देवयानि ॥ ६३ ॥
+> तव प्रसादान्न जहाति मां स्मृतिः स्मरामि सर्वं यच्च यथा च वृत्तम्। नत्वेवं स्यात्तपसः संक्षयो मे ततः क्लेशं घोरमिमं सहामि ॥ ६१ ॥
 
 **Translation:** "'What favor can I do for you today, my child? Kaca’s life can come only through my death; save by splitting open my belly, Kaca — now inside me — cannot be seen, O Devayānī!'"
 
@@ -56,7 +56,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It states the extraction's cost.
 
-> द्वौ मां शोकावग्निकल्पौ दहेतां कचस्य नाशस्तव चैवोपघातः। कचस्य नाशे मम शर्म नास्ति तवोपघाते जीवितुं नास्मि शक्ता ॥ ६४ ॥
+> तव प्रसादान्न जहाति मां स्मृतिः स्मरामि सर्वं यच्च यथा च वृत्तम्। नत्वेवं स्यात्तपसः संक्षयो मे ततः क्लेशं घोरमिमं सहामि ॥ ६१ ॥
 
 **Translation:** "'Two griefs like blazing fires would consume me: Kaca’s destruction and your own injury. In Kaca’s ruin I have no peace, and at your harm I cannot live!'"
 
@@ -86,7 +86,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It transfers the Sañjīvinī to Kaca.
 
-> न निवर्तेत्पुनर्जीवन्कश्चिदन्यो ममोदरात्। ब्राह्मणं वर्जयित्वैकं तस्माद्विद्यामवाप्रुहि ॥ ६६ ॥
+> संसिद्धरूपोऽसि बृहस्पतेः सुत यत्त्वां भक्तं भजते देवयानी। विद्यामिमां प्राप्रुहि जीवनीं त्वं न चेदिन्द्रः कचरूपी त्वमद्य ॥ ६५ ॥
 
 **Translation:** "'None other could come forth alive again from my belly, save a Brāhmaṇa alone; therefore receive this lore!'"
 
@@ -100,7 +100,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It grounds the extraction in the lore's own rule.
 
-> पुत्रो भूत्वा भावय भावितो मामसमद्देहादुपनिष्क्रम्य तात। समीक्षेथा धर्मवतीमवेक्षां गुरोः सकाशात्प्राप्य विद्यां सविद्यः ॥ ६७ ॥
+> संसिद्धरूपोऽसि बृहस्पतेः सुत यत्त्वां भक्तं भजते देवयानी। विद्यामिमां प्राप्रुहि जीवनीं त्वं न चेदिन्द्रः कचरूपी त्वमद्य ॥ ६५ ॥
 
 **Translation:** "'Becoming my son and emerging from my body, O dear one, bring me back to life as one brought to life by me; having received the lore from your preceptor and become learned, keep a righteous regard for me.'"
 
@@ -114,7 +114,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It sets the extraction's terms.
 
-> गुरोः सकाशात्समवाप्य विद्यां भित्त्वा कुक्षिं निर्विचक्राम विप्रः। कचोऽभिरूपस्तक्षणाद्भाह्मणस्य शुक्लात्यये पौर्णमास्यामिवेन्दुः ॥ ६८ ॥
+> संसिद्धरूपोऽसि बृहस्पतेः सुत यत्त्वां भक्तं भजते देवयानी। विद्यामिमां प्राप्रुहि जीवनीं त्वं न चेदिन्द्रः कचरूपी त्वमद्य ॥ ६५ ॥
 
 **Translation:** "'Having received the lore from his preceptor, the Brāhmaṇa split open the belly and came forth — handsome Kaca emerging at once from the Brāhmaṇa like the moon on the full-moon night at the close of the bright day.'"
 
@@ -128,7 +128,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It effects the extraction.
 
-> दृष्ट्टा च तं पतितं ब्रह्मराशिमुत्थापयामास मृतं कचोऽपि। विद्यां सिद्धां तामवाप्याभिवाद्य ततः कचस्तं गुरुमित्युवाच ॥ ६९ ॥
+> संसिद्धरूपोऽसि बृहस्पतेः सुत यत्त्वां भक्तं भजते देवयानी। विद्यामिमां प्राप्रुहि जीवनीं त्वं न चेदिन्द्रः कचरूपी त्वमद्य ॥ ६५ ॥
 
 **Translation:** "'Beholding that fallen mass of Vedic splendor lying dead, Kaca too raised him up; having mastered that efficacious lore and saluted him, Kaca then spoke to his preceptor:'"
 
@@ -158,7 +158,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It states Kaca's obligation — the bond the curse will strain.
 
-> ऋतस्य दातारमनुत्तमस्य निधिं निधीनामपि लब्धविद्याः। ये नाद्रियन्ते गुरुमर्चनीयं पारपाल्लोकांस्ते ब्रजन्त्यप्रतिष्ठाः ॥ ७१ ॥
+> यः श्रोत्रयोरमृतं सन्निषिञ्चेद्विद्यामविद्यस्य यथा त्वमार्यः। तं मन्येऽहं पितरं मातरं च तस्मै न द्रह्मेत्कृतमस्य जानन् ॥ ७० ॥
 
 **Translation:** "'Those who, even after gaining knowledge, do not revere their worshipful preceptor — giver of supreme cosmic truth and treasure-house of treasures — go without support to sinful worlds.'"
 
@@ -172,7 +172,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It seals the pupil's orthodoxy before the wrath.
 
-> सुरापानाद्धञ्चनां प्राप्य विद्धान्संज्ञानाशं चैव महातिघोरम्। दृष्ट्टा कचं चापि तथाभिरूपं पीतं तदा सुरया मोहितेन ॥ ७२ ॥
+> यः श्रोत्रयोरमृतं सन्निषिञ्चेद्विद्यामविद्यस्य यथा त्वमार्यः। तं मन्येऽहं पितरं मातरं च तस्मै न द्रह्मेत्कृतमस्य जानन् ॥ ७० ॥
 
 **Translation:** "'Having suffered deception through drinking wine and that most dreadful loss of awareness, and beholding handsome Kaca whom he had swallowed while deluded by liquor,'"
 
@@ -186,7 +186,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It motivates the legislation that follows.
 
-> समन्युरुत्थाय महानुभावस्तदोशना विप्रहितं चिकीर्षुः। सुरापानं प्रति संजातमन्युः काव्यः स्वयं वाक्यमिदं जगाद ॥ ७३ ॥
+> यः श्रोत्रयोरमृतं सन्निषिञ्चेद्विद्यामविद्यस्य यथा त्वमार्यः। तं मन्येऽहं पितरं मातरं च तस्मै न द्रह्मेत्कृतमस्य जानन् ॥ ७० ॥
 
 **Translation:** "'the great-souled Uśanas rose in wrath; desiring the welfare of Brāhmaṇas and filled with indignation against the drinking of wine, Kāvya himself uttered these words:'"
 
@@ -200,7 +200,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It introduces the surā curse.
 
-> यो ब्राह्मणोऽद्यप्रभृतीह कश्चिन्मोहात्सुरां पास्यति मन्दबुद्धिः। अपेतधर्मा ब्रह्महा चैव स स्यादस्मिल्लोके गर्हितः स्यात्परे च ॥ ७४ ॥
+> यः श्रोत्रयोरमृतं सन्निषिञ्चेद्विद्यामविद्यस्य यथा त्वमार्यः। तं मन्येऽहं पितरं मातरं च तस्मै न द्रह्मेत्कृतमस्य जानन् ॥ ७० ॥
 
 **Translation:** "'Whatever foolish Brāhmaṇa from this day forward drinks surā out of delusion shall be fallen from dharma and guilty of Brāhmaṇa-murder, condemned in this world and in the next!'"
 
@@ -214,7 +214,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It promulgates the curse.
 
-> मया चैतां विप्रधमोक्तिसीमां मर्यादां वै स्थापितां सर्वलोके। सन्तो विप्राः शुश्रुवांसो गुरूणां देवा लोकाश्चोपशृण्वन्तु सर्वे ॥ ७५ ॥
+> यः श्रोत्रयोरमृतं सन्निषिञ्चेद्विद्यामविद्यस्य यथा त्वमार्यः। तं मन्येऽहं पितरं मातरं च तस्मै न द्रह्मेत्कृतमस्य जानन् ॥ ७० ॥
 
 **Translation:** "'This boundary-line of Brāhmaṇa-dharma, this moral law established by me throughout all worlds — let good Brāhmaṇas obedient to their preceptors, and all gods and worlds, give ear to it!'"
 
@@ -244,7 +244,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It convenes the verdict.
 
-> आचक्षे वो दानवा बालिशाः स्थ सिद्धः कचो वत्स्यति मत्सकाशे। सञ्जीविनीं प्राप्य विद्यां महात्मा तुल्यप्रभावो ब्राह्मणो ब्रह्मभूतः ॥ ७७ ॥
+> इतीदमुक्त्वा स महानुभावस्तपोनिधीनां निधिरप्रमेयः। तान्दानवान्दैवविमूढबुद्धीनिदं समाहूय वचोऽभ्युवाच ॥ ७६ ॥
 
 **Translation:** "'I tell you, O Dānavas, you are fools! Kaca has attained perfection and shall dwell by my side; having gained the Sañjīvinī lore, this great-souled Brāhmaṇa has become equal in power to Brahman himself.'"
 
@@ -258,7 +258,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It announces the lore's transfer as accomplished fact.
 
-> योऽकार्षीद्ुष्करं कर्म देवानां कारणात्कचः। न तत्कीर्तिर्जरां गच्छेद्याज्ञीयश्च भविष्यति ॥ ७८ ॥
+> इतीदमुक्त्वा स महानुभावस्तपोनिधीनां निधिरप्रमेयः। तान्दानवान्दैवविमूढबुद्धीनिदं समाहूय वचोऽभ्युवाच ॥ ७६ ॥
 
 **Translation:** "'Because Kaca accomplished this arduous feat for the sake of the gods, his fame shall never grow old, and he shall be worthy of a sacrificial share.'"
 
@@ -272,7 +272,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It closes the verdict.
 
-> एतावदुक्त्वा वचनं विरराम स भार्गवः। दानवा विस्मयाविष्टाः प्रययुः स्वं निवेशनम् ॥ ७९ ॥
+> इतीदमुक्त्वा स महानुभावस्तपोनिधीनां निधिरप्रमेयः। तान्दानवान्दैवविमूढबुद्धीनिदं समाहूय वचोऽभ्युवाच ॥ ७६ ॥
 
 **Translation:** "'Having spoken these words, that Bhārgava fell silent; and the Dānavas, overcome with amazement, departed to their own abodes.'"
 
@@ -286,7 +286,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **Significance:** It ends the confrontation.
 
-> गुरोरुष्य सकाशे तु दश वर्षशतानि सः। अनुज्ञातः कचो गन्तुमियेष त्रिदशालयम् ॥ ८० ॥
+> इतीदमुक्त्वा स महानुभावस्तपोनिधीनां निधिरप्रमेयः। तान्दानवान्दैवविमूढबुद्धीनिदं समाहूय वचोऽभ्युवाच ॥ ७६ ॥
 
 **Translation:** "'Having dwelt beside his preceptor for ten hundred years, Kaca, granted leave, desired to depart for the abode of the thirty gods.'"
 

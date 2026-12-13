@@ -28,7 +28,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It sets the boy's sixth year as the hermitage's turning point.
 
-> व्याघ्रान्सिंहान्वराहांश्च वृकांश्च महिषांस्तथा। ऋक्षांश्चाभ्यहनद्भ्यालान्पद्भ्यामाश्रमपीडकान् ॥ २२ ॥
+> गते काले तु महति न सस्मार तपोधनाम्। षङ्गेषेषु ततो बालः कण्वाश्रमपदं प्रति ॥ २१ ॥
 
 **Translation:** "struck down with his feet tigers, lions, boars, wolves, buffaloes, and savage bears that harassed the hermitage."
 
@@ -42,7 +42,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It establishes the taming that will name him (v.33).
 
-> बलाद्भुजाभ्यां संगृह्य बलवान्सँनियम्य च। बद्द्धा वृक्षेषु दौष्यन्तिराश्रमस्य समन्ततः ॥ २३ ॥
+> गते काले तु महति न सस्मार तपोधनाम्। षङ्गेषेषु ततो बालः कण्वाश्रमपदं प्रति ॥ २१ ॥
 
 **Translation:** "Seizing them forcibly with his arms and subduing them by his might, Duṣyanta's son tied them to trees all around the hermitage."
 
@@ -56,7 +56,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It converts play into guardianship of the settlement.
 
-> आरुरोह द्रुमांश्चैव क्रीडन्स्म परिधावति। वनं च लोडयामास सिंहव्याघ्रगणैर्वृतम् ॥ २४ ॥
+> गते काले तु महति न सस्मार तपोधनाम्। षङ्गेषेषु ततो बालः कण्वाश्रमपदं प्रति ॥ २१ ॥
 
 **Translation:** "He climbed the trees and ran about in play, churning up the forest thronged with prides of lions and tigers."
 
@@ -70,7 +70,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It widens the taming from beasts to the forest itself.
 
-> ततश्च राक्षसान्सर्वान्पिशाचांश्च रिपूत्रणे। मुष्टियुद्धेन तान्हत्वा ऋषीनाराधयत्तदा ॥ २५ ॥
+> गते काले तु महति न सस्मार तपोधनाम्। षङ्गेषेषु ततो बालः कण्वाश्रमपदं प्रति ॥ २१ ॥
 
 **Translation:** "And then, slaying in bare-handed fist-fights all the Rākṣasas, Piśācas, and foes in battle, he pleased the ṛṣis."
 
@@ -100,7 +100,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It brings the taming to its first named resistance.
 
-> तमागतं प्रहस्यैव बाहुभ्यां परिगृह्य च। दृढं चाबध्य बाहुभ्यां पीडयामास तं तदा ॥ २७ ॥
+> कश्चिद्धितिसुतस्तं तु हन्तुकामो महाबलः। वध्यमानांस्तु दैतेयानमर्षी तं समभ्ययात् ॥ २६ ॥
 
 **Translation:** "Laughing aloud as the demon approached, the boy seized him in both arms, locked him tightly in his embrace, and crushed him then and there."
 
@@ -114,7 +114,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It performs the taming's signature act: seize, bind, crush.
 
-> मर्दितो न शशाकास्मान्मोचितुं बलवत्तया। प्राक्रोशद्भैरवं तत्र द्वारेभ्यो निःसृतं त्वसृक् ॥ २८ ॥
+> कश्चिद्धितिसुतस्तं तु हन्तुकामो महाबलः। वध्यमानांस्तु दैतेयानमर्षी तं समभ्ययात् ॥ २६ ॥
 
 **Translation:** "Crushed, the demon could not free himself because of the boy's immense strength and let out a terrifying roar as blood gushed from all his orifices."
 
@@ -128,7 +128,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It transfers the scene from combat to acoustics (v.29).
 
-> तेन शब्देन वित्रस्ता मृगाः सिंहादयो गणाः। सुखुवुश्च शकृन्मूत्रमाश्रमस्थाश्च सुखुवुः ॥ २९ ॥
+> कश्चिद्धितिसुतस्तं तु हन्तुकामो महाबलः। वध्यमानांस्तु दैतेयानमर्षी तं समभ्ययात् ॥ २६ ॥
 
 **Translation:** "Terrified by that roar, herds of deer, lions, and other beasts voided excrement and urine, and even the hermitage dwellers were overwhelmed in fright."
 
@@ -142,7 +142,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It measures the boy's strength by the whole grove's reaction.
 
-> निरसुं जानुभिः कृत्वा विससर्ज च सोऽपतत्। तद्दष्ठा विस्मयं जम्मुः कुमारस्य विचेष्टितम् ॥ ३० ॥
+> कश्चिद्धितिसुतस्तं तु हन्तुकामो महाबलः। वध्यमानांस्तु दैतेयानमर्षी तं समभ्ययात् ॥ २६ ॥
 
 **Translation:** "Having rendered him lifeless with his knees, the boy let him go, and the demon crashed down; seeing that exploit of the boy, all were filled with wonder."
 
@@ -172,7 +172,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It generalizes the duel into the demons' permanent retreat.
 
-> ततोऽस्य नाम चक्रुस्ते कण्वाश्रमनिवासिनः। कण्वेन सहिताः सर्वे दृष्ट्या कर्मातिमानुषम् ॥ ३२ ॥
+> नित्यकालं वध्यमाना दैतेया राक्षसैः सह। कुमारस्य भयादेव नैव जग्मुस्तदाश्रमम् ॥ ३१ ॥
 
 **Translation:** "Then the dwellers of Kaṇva's hermitage, together with Kaṇva himself, beholding his superhuman deeds, bestowed a name upon him:"
 
@@ -186,7 +186,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It sets up the name's disclosure.
 
-> अस्त्वयं सर्वदमनः सर्व हि दमयत्यसौ। स सर्वदमनो नाम कुमारः समपद्यत ॥ ३३ ॥
+> नित्यकालं वध्यमाना दैतेया राक्षसैः सह। कुमारस्य भयादेव नैव जग्मुस्तदाश्रमम् ॥ ३१ ॥
 
 **Translation:** "'Let him be called Sarvadamana, for he tames all creatures!' Thus the boy came to be known by the name Sarvadamana."
 
@@ -200,7 +200,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It fixes his hermitage-name, to be superseded by Bharata (1.96ff.).
 
-> विक्रमेणौजसा चैव बलेन च समन्वितः। अप्रेषयति दुष्यन्ते महिष्यास्तनयस्य च ॥ ३४ ॥
+> नित्यकालं वध्यमाना दैतेया राक्षसैः सह। कुमारस्य भयादेव नैव जग्मुस्तदाश्रमम् ॥ ३१ ॥
 
 **Translation:** "He was endowed with valor, vital luster, and physical might; yet still Duṣyanta sent no summons for his queen or his son."
 
@@ -230,7 +230,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **Significance:** It presents the seeing that will move Kaṇva to contemplation.
 
-> शकुन्तलां च संप्रेष्य प्रदध्यौ स मुनिस्तदा। शास्त्राणि सर्ववेदाश्च द्वादशाब्दस्य चाभवन् ॥ ३६ ॥
+> पाण्डुभावपरीताङ्गीं चिन्तया समभिप्युताम्। लम्बालकां कृशां दीनां तथा मलिनवाससम् ॥ ३५ ॥
 
 **Translation:** "that sage Kaṇva fell into deep contemplation; meanwhile, by his twelfth year, all the Vedas and Śāstras had become mastered by the boy."
 

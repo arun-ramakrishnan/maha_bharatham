@@ -28,7 +28,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It clears the stage for Ilā's line.
 
-> सा वै तस्याभवन्माता पिता चैवेति नः श्रुतम्। त्रयोदश समुद्रस्य द्वीपानश्न्पुरूरवाः ॥ २२ ॥
+> अन्योन्यभेदात्ते सर्वें विनेशुरिति नः श्रुतम्। पुरूरवास्ततो विद्धानिलायां समपद्यत ॥ २१ ॥
 
 **Translation:** "She indeed became both his mother and his father, so have we heard. Enjoying sovereignty over the thirteen islands of the ocean, Purūravas—"
 
@@ -42,7 +42,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It launches Purūravas' brief sovereignty.
 
-> अमानुषर्ृतः सत्वैर्मानुषः सन्महायशाः। विप्रैः स विग्रहं चक्ने वीर्योॉन्मत्तः पुरूरवाः ॥ २३ ॥
+> अन्योन्यभेदात्ते सर्वें विनेशुरिति नः श्रुतम्। पुरूरवास्ततो विद्धानिलायां समपद्यत ॥ २१ ॥
 
 **Translation:** "surrounded by superhuman beings though himself a mortal of great renown—intoxicated with his own prowess, waged hostility against the Brāhmaṇas."
 
@@ -56,7 +56,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It sets his curse-clock ticking.
 
-> जहार च स विप्राणां रत्नान्यु्क्रोशतामपि। सनत्कुमारस्तं राजन्त्रह्मलोकादुपेत्य ह ॥ २४ ॥
+> अन्योन्यभेदात्ते सर्वें विनेशुरिति नः श्रुतम्। पुरूरवास्ततो विद्धानिलायां समपद्यत ॥ २१ ॥
 
 **Translation:** "He seized the jewels of the Brāhmaṇas even as they cried out in distress. Then Sanatkumāra, O king, descended from the world of Brahmā,"
 
@@ -70,7 +70,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It brings the refusal-scene.
 
-> अनुदर्शं ततश्चक्रे प्रत्यगृह्मान्न चाप्यसौ। ततो महर्षिभिः क्रुद्धैः सद्यः शप्तो व्यनश्यत ॥ २५ ॥
+> अन्योन्यभेदात्ते सर्वें विनेशुरिति नः श्रुतम्। पुरूरवास्ततो विद्धानिलायां समपद्यत ॥ २१ ॥
 
 **Translation:** "and offered him wise counsel; yet Purūravas would not accept it. Thereupon, cursed on the spot by the enraged great seers, he perished."
 
@@ -84,7 +84,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It kills Purūravas by his own obstinacy.
 
-> लोभान्वितो बलमदान्नष्टसंज्ञो नराधिपः। स हि गन्धर्वलोकस्थानुर्वश्या सहितो विराट् ॥ २६ ॥
+> अन्योन्यभेदात्ते सर्वें विनेशुरिति नः श्रुतम्। पुरूरवास्ततो विद्धानिलायां समपद्यत ॥ २१ ॥
 
 **Translation:** "Overcome by greed and deprived of judgment through intoxication with power, that monarch fell. Yet it was he who, resplendent and united with Urvaśī,"
 
@@ -98,7 +98,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It pivots to his compensating deed.
 
-> आनिनाय क्रियार्थेऽग्रीन्यथावद्धिहितांश्रिधा। षट् सुता जज्जिरे चैलादायुर्धीमानमावसुः ॥ २७ ॥
+> अन्योन्यभेदात्ते सर्वें विनेशुरिति नः श्रुतम्। पुरूरवास्ततो विद्धानिलायां समपद्यत ॥ २१ ॥
 
 **Translation:** "brought down the fires dwelling in the Gandharva world, duly divided threefold for sacrificial rites. Six sons were born to Aila: the wise Āyus, Dhīmat, Amāvasu,"
 
@@ -128,7 +128,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It completes Āyus's eleven.
 
-> स्वर्भानवी सुतानेतानायोः पुत्रान्प्रचक्षते। आयुषो नहुषः पुत्रो धीमान्सत्यपराक्रमः ॥ २९ ॥
+> रढायुश्च वनायुश्च शतायुश्चोर्वशीसुताः। नहुषं वृदधशर्माणं रजिं गयमनेनसम् ॥ २८ ॥
 
 **Translation:** "these five sons born of Svarbhānavī are proclaimed as the sons of Āyus. Āyus’s son Nahuṣa, wise and of true valor,"
 
@@ -142,7 +142,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It singles out Nahuṣa for the throne.
 
-> राज्यं शशास सुमहद्द्रमेण पृथिवीपते। पितृन्देवानृषीन्विप्रान्गन्धर्वोरगराक्षसान् ॥ ३० ॥
+> रढायुश्च वनायुश्च शतायुश्चोर्वशीसुताः। नहुषं वृदधशर्माणं रजिं गयमनेनसम् ॥ २८ ॥
 
 **Translation:** "ruled a vast kingdom righteously, O lord of the earth; honoring the Pitṛs, gods, seers, Brāhmaṇas, Gandharvas, Nāgas, and Rākṣasas,"
 
@@ -156,7 +156,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It establishes Nahuṣa's early righteousness.
 
-> नहुषः पालयामास ब्रह्म्षत्रमथो विशः। स हत्वा दस्युसंघातानृषीन्करमदापयत् ॥ ३१ ॥
+> रढायुश्च वनायुश्च शतायुश्चोर्वशीसुताः। नहुषं वृदधशर्माणं रजिं गयमनेनसम् ॥ २८ ॥
 
 **Translation:** "Nahuṣa protected the Brāhmaṇas, Kṣatriyas, and Vaiśyas as well. Having slain hosts of Dasyus, he forced even the seers to pay tribute,"
 
@@ -170,7 +170,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It begins Nahuṣa's corruption.
 
-> पशुवद्चैव तान्पृष्ठ वाहयामास वीर्यवान्। कारयामास चेन्द्रत्वमभिभूय दिवौकसः ॥ ३२ ॥
+> रढायुश्च वनायुश्च शतायुश्चोर्वशीसुताः। नहुषं वृदधशर्माणं रजिं गयमनेनसम् ॥ २८ ॥
 
 **Translation:** "and in his might made them carry him on their backs like beasts; overpowering the dwellers of heaven, he exercised the sovereignty of Indra"
 
@@ -184,7 +184,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It peaks Nahuṣa's pride before the fall.
 
-> तेजसा तपसा चैव विक्रमेणौजसा तथा। विक्षिष्टो नहुषः शप्तः सद्यो ह्यजगरोऽभवत्। यतिं ययाति संयातिमायातिमयतिं ध्रुवम् ॥ ३३ ॥
+> रढायुश्च वनायुश्च शतायुश्चोर्वशीसुताः। नहुषं वृदधशर्माणं रजिं गयमनेनसम् ॥ २८ ॥
 
 **Translation:** "through his splendor, austerity, prowess, and vigor. Stripped of all these and cursed, Nahuṣa instantly became a python. Yati, Yayāti, Saṃyāti, Āyāti, Ayati, and Dhruva—"
 
@@ -214,7 +214,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It leaves Yayāti as the line's carrier.
 
-> ययातिर्नाहुषः सम्राडासीत्सत्यपराक्रमः। स पालयामास महीमीजे च बहुभिर्मखैः ॥ ३५ ॥
+> नहुषो जनयामास षट् सुतान्प्रियवादिनः। यतिस्तु योगमास्थाय ब्रह्मीभूतोऽभवन्मुनिः ॥ ३४ ॥
 
 **Translation:** "while Yayāti, son of Nahuṣa, became a universal emperor of true valor; he protected the earth and worshipped with many sacrifices."
 
@@ -228,7 +228,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It enthrones Yayāti.
 
-> अतिभक्त्ा पितृनर्चन्देवांश्च प्रयतः सदा। अन्वगृह्मात्त्रजाः सर्वा ययातिरपराजितः ॥ ३६ ॥
+> नहुषो जनयामास षट् सुतान्प्रियवादिनः। यतिस्तु योगमास्थाय ब्रह्मीभूतोऽभवन्मुनिः ॥ ३४ ॥
 
 **Translation:** "Worshipping the Pitṛs and the gods with supreme devotion, ever self-restrained, the unconquered Yayāti cherished all his subjects."
 
@@ -242,7 +242,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It defines the emperor before his decline.
 
-> तस्य पुत्रा महेष्वासाः सर्वैः समुदिता गुणैः। देवयान्यां महाराज शर्मिष्ठायां च जज़िरे ॥ ३७ ॥
+> नहुषो जनयामास षट् सुतान्प्रियवादिनः। यतिस्तु योगमास्थाय ब्रह्मीभूतोऽभवन्मुनिः ॥ ३४ ॥
 
 **Translation:** "To him were born sons who were mighty bowmen, endowed with every virtue, upon Devayānī and Śarmiṣṭhā, O great king."
 
@@ -256,7 +256,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It introduces the five brothers.
 
-> देवयान्यामजायेतां यदुस्तुर्वसुरेव च। द्रद्युशानुश्च पूरुश्च शर्मिष्ठायां च जजिरे ॥ ३८ ॥
+> नहुषो जनयामास षट् सुतान्प्रियवादिनः। यतिस्तु योगमास्थाय ब्रह्मीभूतोऽभवन्मुनिः ॥ ३४ ॥
 
 **Translation:** "Of Devayānī were born Yadu and Turvasu; and Druhyu, Anu, and Pūru were born of Śarmiṣṭhā."
 
@@ -270,7 +270,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It assigns the five to their two houses.
 
-> स शाश्वतीः समा राजनप्रजा धर्मेण पालयन्। जरामारच्छन्महाघोरां नाहुषो रूपनाशिनीम् ॥ ३९ ॥
+> नहुषो जनयामास षट् सुतान्प्रियवादिनः। यतिस्तु योगमास्थाय ब्रह्मीभूतोऽभवन्मुनिः ॥ ३४ ॥
 
 **Translation:** "Protecting his subjects righteously for countless years, O king, the son of Nahuṣa was overtaken by terrible old age, the destroyer of beauty."
 
@@ -284,7 +284,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **Significance:** It brings the youth-exchange speech.
 
-> जराऽभिभूतः पुत्रान्स राजा वचनमब्रवीत्। यदुं पूरं तुर्वसुं च द्रुह्युं चानुं च भारत ॥ ४० ॥
+> नहुषो जनयामास षट् सुतान्प्रियवादिनः। यतिस्तु योगमास्थाय ब्रह्मीभूतोऽभवन्मुनिः ॥ ३४ ॥
 
 **Translation:** "Overwhelmed by decrepitude, the king spoke these words to his sons—to Yadu, Pūru, Turvasu, Druhyu, and Anu, O Bhārata:"
 

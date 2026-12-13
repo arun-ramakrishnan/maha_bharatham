@@ -28,7 +28,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** Kuru names the epic's central people.
 
-> कुरुस्तु खलु दाशारहीमुपयेमे शुभाङ्गीं नाम। तस्यामस्य ज्ञे विदूरथः
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "Kuru indeed married Śubhāṅgī by name, a princess of the Daśārhas; in her was born to him Vidūratha."
 
@@ -42,7 +42,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It advances the Kuru line.
 
-> विदूरथस्तु खलु मागधीमुपयेमे संप्रियां नाम। | तस्यामस्य जज्ञेऽनश्वान्
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "Vidūratha indeed married Saṃpriyā by name, a princess of Magadha; in her was born to him Anaśvān."
 
@@ -56,7 +56,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It continues the list.
 
-> अनश्वांस्तु खलु मागधीमुपयेमेऽमृतां नाम। तस्यामस्य जज्ञे परिक्षित्
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "Anaśvān indeed married Amṛtā by name, a princess of Magadha; in her was born to him Parikṣit."
 
@@ -70,7 +70,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It links to the Janamejaya frame.
 
-> परिक्षित्खलु बाहुकामुपयेमे सुवेषां नाम। तस्यामस्य जज्ञे भीमसेनः
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "Parikṣit indeed married Suveṣā by name, a princess of Bāhuka; in her was born to him Bhīmasena."
 
@@ -84,7 +84,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It shows the shallow name-pool of the tradition.
 
-> भीमसेनस्तु खलु कैकयीमुपयेमे सुकुमारीं नाम। तस्यामस्य जज्ञे परिश्रवाः
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "Bhīmasena indeed married Sukumārī by name, a princess of Kekaya; in her was born to him Pariśravas,"
 
@@ -98,7 +98,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** Pariśravas is the future Pratīpa.
 
-> यमाहुः प्रतीप इति। प्रतीपस्तु खलु शैव्यामुपयेमे सुनन्दीं नाम। तस्यां त्रीन्पुत्रानुत्पादयामास देवापिं शन्तनुं बाह्लीकं चेति
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "whom they call Pratīpa. Pratīpa indeed married Sunandī by name, a princess of the Śibis; in her he begot three sons: Devāpi, Śantanu, and Bāhlīka."
 
@@ -112,7 +112,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** Śantanu's birth sets up Bhīṣma.
 
-> देवापिस्तु खलु बाल एवारण्यं प्रविवेश। शन्तनुस्तु महीपालोऽभवत
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "Devāpi indeed entered the forest while still a boy, and Śantanu became the protector of the earth."
 
@@ -126,7 +126,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It explains the succession.
 
-> । तत्र श्लोको भवति।
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "Concerning this there is a verse:"
 
@@ -140,7 +140,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It introduces the name-etymology.
 
-> यं यं कराभ्यां स्पृशति जीर्ण स सुखमश्नुते। पुनर्युवा च भवति तस्मात्तं शन्तनुं विदुः
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "Whichever aged man he touches with his two hands experiences joy and becomes young again; therefore they know him as Śantanu."
 
@@ -154,7 +154,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It explains his name and reputation.
 
-> तदस्य शन्तनुत्वं। शन्तनुस्तु खलु गङ्गां भागीरथीमुपयेमे तस्यामस्य ज्ञे देवन्रतः। यमाहुर्भीष्म इति
+> संवरणस्तु वैवस्वतीं तपतीं नामोपयेमे। तस्यामस्य जज्ञे कुरुः ॥ ४१ ॥
 
 **Translation:** "From that comes his name Śantanu. Śantanu indeed married Gaṅgā Bhāgīrathī; in her was born to him Devavrata, whom they call Bhīṣma."
 
@@ -184,7 +184,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It shows Bhīṣma's defining sacrifice.
 
-> तस्यां पूर्वं पराशरात्कन्यागभों द्वैपायनः। तस्यामेव शन्तनोद्धौं पुत्रौ बभूवतुः चित्राङ्गदो विचित्रवीर्यश्च
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "In her earlier, while a maiden, Dvaipāyana had been conceived from Parāśara; in that very Satyavatī were born two sons to Śantanu: Citrāṅgada and Vicitravīrya."
 
@@ -198,7 +198,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It explains Vyāsa's half-brother relation to the kings.
 
-> चित्राङ्गदस्तु प्राप्तराज्य एव गन्धर्वेण निहतः। ततो विचित्रवीरयों राजा बभूव
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "Citrāṅgada, even after attaining the kingdom, was slain by a Gandharva; thereupon Vicitravīrya became king."
 
@@ -212,7 +212,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It leads to Vicitravīrya's childlessness.
 
-> । विचित्रवीर्यस्तु खलुकाशिराजस्य सुते अम्बिकाम्बालिके उदवहत्। विचित्रवीर्योऽनुत्पन्नापत्य एव विदेहत्वं प्राप्तः
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "Vicitravīrya indeed married Ambikā and Ambālikā, the two daughters of the king of Kāśī; yet Vicitravīrya attained the bodiless state without having begotten any offspring."
 
@@ -226,7 +226,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It sets up the niyoga that produces the epic's heroes.
 
-> | ततः सत्यवती चिन्तयामास कथं नु खलु शन्तनोः पिण्डविच्छेदो न स्यादिति
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "Then Satyavatī reflected: ‘How indeed may the offering of ancestral rice-balls to Śantanu not be cut off?’"
 
@@ -240,7 +240,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It shows the religious stakes of succession.
 
-> | साथ द्वैपायनं चिन्तयामास सोऽग्रतः स्थितः किं करवाणीति। | तं सत्यवत्युवाच भ्राता तेऽनपत्य एव स्वर्गतः तस्यार्थेऽपत्यमुत्पादयेति
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "Then she thought of Dvaipāyana, and he stood before her saying, ‘What shall I do?’ Satyavatī said to him, ‘Your brother has gone to heaven childless; beget offspring for his sake.’"
 
@@ -254,7 +254,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It is the epic's founding moment of niyoga.
 
-> स परमित्युवाच स तत्र त्रीन्युत्रानुत्पादयामास धृतराष्ट्रं पाण्डुं विदुरं चेति
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "He said, ‘So be it,’ and thereupon he begot three sons: Dhṛtarāṣṭra, Pāṇḍu, and Vidura."
 
@@ -268,7 +268,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It is the epic's genealogical climax.
 
-> धृतराष्ट्रत्युत्रशतं बभूव गान्धार्यां वरदानाद्वैपायनस्य तेषां च धार्तराष्ट्राणां चत्वारः प्रधानाः दुर्योधनो दुश्शासनो विकर्णश्चित्रसेनश्चेति
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "From Dhṛtarāṣṭra a hundred sons were born in Gāndhārī through the boon of Dvaipāyana; and among those sons of Dhṛtarāṣṭra four were foremost: Duryodhana, Duḥśāsana, Vikarṇa, and Citrasena."
 
@@ -282,7 +282,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It introduces the epic's antagonists.
 
-> । पाण्डेस्तु कुन्ती माद्रीति ख्रीरत्ने बभूवतुः। । स मृगयां चरन्मैथुनगतमृषिं मृगचारिणं बाणेन जघान
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "Pāṇḍu had two jewels among women as wives, Kuntī and Mādrī. While hunting, he struck with an arrow a sage roaming in deer-form who was engaged in union."
 
@@ -296,7 +296,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **Significance:** It explains Pāṇḍu's death and his sons' special births.
 
-> स बाणविन्द्धर उवाच पाण्डुम्। 1 अत्र श्लोको भवति
+> भीष्मस्तु खलु पितुः प्रियचिकीर्षया सत्यवतीमानयामास मातरं। यामाहुः कालीति ॥ ५१ ॥
 
 **Translation:** "Pierced by the arrow, he spoke to Pāṇḍu. Concerning this there is a verse:"
 

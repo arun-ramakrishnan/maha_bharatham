@@ -28,7 +28,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It reopens the Bharata inquiry that the Purava genealogy (1.88) prepared and 1.90 will sharpen.
 
-> पौरवाणां वंशकरो दुष्यन्तो नाम वीर्यवान्। पृथिव्याश्चतुरन्ताया गोप्ता भरतसत्तम ॥ २ ॥
+> भगवन्विस्तरेणेह भरतस्य महात्मनः। जन्म कर्म च सुश्रूषोस्तन्मे शंसितुमर्हसि ॥ १ ॥
 
 **Translation:** "Vaiśaṃpāyana said: There was a mighty perpetuator of the Paurava lineage named Duṣyanta, O best of the Bharatas, who was the protector of the earth bounded by the four oceans."
 
@@ -42,7 +42,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It installs Duṣyanta as the hinge between the Paurava line and Bharata's birth.
 
-> चतुर्भागं भुवः कृत्त्रं यो भुङ्गे मनुजेश्वरः। समुद्रावरणांश्चापि देशान्स समितिंजयः ॥ ३ ॥
+> भगवन्विस्तरेणेह भरतस्य महात्मनः। जन्म कर्म च सुश्रूषोस्तन्मे शंसितुमर्हसि ॥ १ ॥
 
 **Translation:** "That lord of men, victorious in battle, enjoyed the entire fourfold expanse of the earth as well as all lands bordered by the seas."
 
@@ -56,7 +56,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It quantifies Duṣyanta's dominion before qualifying its character.
 
-> आप्टेच्छावधिकान्सर्वान्स भुङ्गे रिपुमर्दनः। रत्नाकरसमुद्रान्तांश्चातुर्वरणप्यजनावृतान् ॥ ४ ॥
+> भगवन्विस्तरेणेह भरतस्य महात्मनः। जन्म कर्म च सुश्रूषोस्तन्मे शंसितुमर्हसि ॥ १ ॥
 
 **Translation:** "That crusher of foes ruled all territories extending up to the Mleccha frontiers, bounded by the gem-bearing oceans and populated by the four social orders."
 
@@ -86,7 +86,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It states the moral premise of the ideal-rule catalogue that follows.
 
-> धर्में रतिं सेवमाना धर्मार्थावभिपेदिरे। तदा नरा नरव्याघ्र तस्मिञ्चनपदेश्वरे ॥ ६ ॥
+> न वर्णसङ्करकरो न कृष्याकरकृञ्जनः। न पापकृत्कश्चिदासीत्तस्मित्राजनि शासति ॥ ५ ॥
 
 **Translation:** "Devoted to delight in dharma, men attained both righteousness and prosperity under that lord of the realm, O tiger among men."
 
@@ -100,7 +100,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It makes the subjects' character, not merely the king's force, the reign's achievement.
 
-> नासीद्योरभयं तात न क्षुधाभयमण्वपि। नासीद्ध्याधिभयं चापि तस्मिञ्चनपदेश्वरे ॥ ७ ॥
+> न वर्णसङ्करकरो न कृष्याकरकृञ्जनः। न पापकृत्कश्चिदासीत्तस्मित्राजनि शासति ॥ ५ ॥
 
 **Translation:** "There was no fear of thieves, dear one, not even an atom of fear of hunger, nor any fear of disease while he ruled the kingdom."
 
@@ -114,7 +114,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It gives the ideal reign its classic negative portrait — fearlessness from every quarter.
 
-> स्वधमें रेमिरे वर्णा दैवे कर्मणि निःस्पूहाः। तमाश्रित्य महीपालमासंश्चैवाकुतोभयाः ॥ ८ ॥
+> न वर्णसङ्करकरो न कृष्याकरकृञ्जनः। न पापकृत्कश्चिदासीत्तस्मित्राजनि शासति ॥ ५ ॥
 
 **Translation:** "The social orders delighted in their own allotted duties, indifferent to fate-bound or desire-driven rites; relying upon that protector of the earth, they lived free from fear from any quarter."
 
@@ -144,7 +144,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It anchors the moral order in the agricultural one — cosmos consenting to the reign.
 
-> स्वकर्मनिरता विप्रा नानृतं तेषु विद्यते। स चाद्भुतमहावीयों वज्जसंहननो युवा ॥ १० ॥
+> कालवर्षी च पर्जन्यः सस्यानि रसवन्ति च। सर्वरत्रसमृद्द्धा च मही पशुमती तथा ॥ ९ ॥
 
 **Translation:** "The Brahmins were devoted to their own duties, and no falsehood existed among them; and the king himself was a youth of wondrous mighty prowess, with a body as compact and firm as the thunderbolt."
 
@@ -158,7 +158,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It joins moral veracity below with physical supremacy above in a single breath.
 
-> उद्यम्य मन्दरं दोरभ्यां वहेत्सवनकाननम्। चतुष्पथगदायुद्धे सर्वप्रहरणेषु च ॥ ११ ॥
+> कालवर्षी च पर्जन्यः सस्यानि रसवन्ति च। सर्वरत्रसमृद्द्धा च मही पशुमती तथा ॥ ९ ॥
 
 **Translation:** "Lifting Mount Mandara with his two arms, he could bear it together with its groves and forests; he was adept in the fourfold paths of mace-combat and in all weapons."
 
@@ -188,7 +188,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It completes the portrait of capacity that the calm of the next verse will govern.
 
-> अक्षोभ्यत्वेऽर्णवसमः सहिष्णुत्वे धरासमः। संमतः स महीपालः प्रसन्नपुरराष्ट्रवान् ॥ १३ ॥
+> नागपृष्ठेऽश्वपृष्ठे च बभूव परिनिष्ठितः। बले विष्णुसमश्चासीत्तेजसा भास्करोपमः ॥ १२ ॥
 
 **Translation:** "In unshakable composure he was like the ocean, and in forbearance like the earth; esteemed was that protector of the earth, with contented cities and countryside."
 
@@ -202,7 +202,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **Significance:** It turns the strength-catalogue toward temperance, preparing the dharma-governance of the close.
 
-> भूयो धर्मपरैभावैर्मुदितं जनमादिशत् ॥ १४ ॥
+> नागपृष्ठेऽश्वपृष्ठे च बभूव परिनिष्ठितः। बले विष्णुसमश्चासीत्तेजसा भास्करोपमः ॥ १२ ॥
 
 **Translation:** "Evermore, through dispositions devoted to dharma, he governed his joyous subjects."
 

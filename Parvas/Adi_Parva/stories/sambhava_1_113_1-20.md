@@ -22,7 +22,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **Word-by-word:** jāmadandhyena (by son of Jamadagni; store print jāmadanyena) · rāmeṇa (by Rāma) · pituḥ (of father) · vadham (slaying) · amṛṣyatā (unable to bear) · rājā (king) · paraśunā (with axe) · pūrvam (formerly) · haihayādhipatiḥ (lord of Haihayas) · hataḥ (struck down)
 
-> शतानि दशबाहूनां निकृत्तान्यर्जुनस्य वै। लोकस्याचरितो धर्मस्तेनाति किल दुश्वरः ॥ २ ॥
+> जामद्येन रामेण पितुर्वधममृष्यता। राजा परशुना पूर्व हैहयाधिपतिर्हतः ॥ १ ॥
 
 **Translation:** The ten hundred arms of Arjuna (Kārtavīrya) were severed; by him (Rāma) was performed a deed of dharma exceedingly difficult to accomplish in the world.
 
@@ -30,7 +30,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **Word-by-word:** śatāni (ten hundred) · daśabāhūnām (of Arjuna) · nikṛttāni (were severed) · arjunasya (of Arjuna) · vai (indeed) · lokasya (of world) · ācaritaḥ (performed) · dharmaḥ (deed of dharma) · tena (by him) · ati (exceedingly) · kila (indeed) · duścaraḥ (difficult to accomplish)
 
-> पुनश्च धनुरादाय महासत्राणि प्रमुञ्चता। निर्दग्धं क्षत्रमसकृद्रथेन जयता महीम् ॥ ३ ॥
+> जामद्येन रामेण पितुर्वधममृष्यता। राजा परशुना पूर्व हैहयाधिपतिर्हतः ॥ १ ॥
 
 **Translation:** Taking up his bow again and discharging mighty celestial weapons, he repeatedly consumed the Kṣatriyas as he conquered the earth from his chariot.
 
@@ -38,7 +38,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **Word-by-word:** punaḥ (again) · ca (and) · dhanur (bow) · ādāya (taking up) · mahāsatrāṇi (mighty celestial weapons; store print) · promuñcatā (by him discharging) · nirdagdham (consumed) · kṣatram (Kṣatriyas) · asakṛt (repeatedly) · rathena (from chariot) · jayatā (conquering) · mahīm (earth)
 
-> एवमुद्यावचैरसखैर्भार्गवेण महात्मना। त्रिःसप्तकृत्वः पृथिवी कृता निःक्षत्रिया पुरा ॥ ४ ॥
+> जामद्येन रामेण पितुर्वधममृष्यता। राजा परशुना पूर्व हैहयाधिपतिर्हतः ॥ १ ॥
 
 **Translation:** Thus, with weapons of every kind, the high-souled Bhārgava twenty-one times rendered the earth devoid of Kṣatriyas in days of old.
 
@@ -64,7 +64,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **Word-by-word:** evam (thus) · niḥkṣatriye (bereft of Kṣatriyas) · loke (world) · kṛte (made) · tena (by that) · maharṣiṇā (great sage) · tataḥ (then) · saṃbhūya (gathered together) · sarvābhiḥ (by all) · kṣatriyābhiḥ (Kṣatriya women) · samantataḥ (from every quarter)
 
-> उत्पादितान्यपत्यानि ब्राह्मणैवेदपारगैः। पाणिग्राहस्य तनय इति वेदेषु निश्चितम् ॥ ६ ॥
+> एवं निःक्षत्रिये लोके कृते तेन महर्षिणा। ततः संभूय सर्वाभिः क्षत्रियाभिः समन्ततः ॥ ५ ॥
 
 **Translation:** Offspring were begotten by Brāhmaṇas who had mastered the Vedas; ‘the son belongs to the one who took the wife’s hand’—thus is it settled in the Vedas.
 
@@ -72,7 +72,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **Word-by-word:** utpāditāni (were begotten) · apatyāni (offspring) · brāhmaṇaiḥ (by Brāhmaṇas) · vedapāragaiḥ (who had mastered the Vedas) · pāṇigrāhasya (of one who took wife's hand) · tanayaḥ (son belongs) · iti (thus) · vedeṣu (in Vedas) · niścitam (settled)
 
-> धर्म मनसि संस्थाप्य ब्राह्मणांस्ताः समभ्ययुः। लोकेऽप्याचरितो दृष्टः क्षत्रियाणां पुनर्भवः ॥ ७ ॥
+> एवं निःक्षत्रिये लोके कृते तेन महर्षिणा। ततः संभूय सर्वाभिः क्षत्रियाभिः समन्ततः ॥ ५ ॥
 
 **Translation:** Establishing dharma firmly in their minds, they approached the Brāhmaṇas; thus was the rebirth of the Kṣatriyas seen practiced in the world.
 
@@ -80,7 +80,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **Word-by-word:** dharmaṃ (dharma) · manasi (in minds) · saṃsthāpya (establishing firmly) · brāhmaṇān (Brāhmaṇas) · tāḥ (they) · samabhyayuḥ (approached) · loke (in world) · api (too) · ācaritaḥ (practiced) · dṛṣṭaḥ (seen) · kṣatriyāṇāṃ (of Kṣatriyas) · punarbhavaḥ (rebirth)
 
-> ततः पुनः समुदितं क्षत्रं समभवत्तदा। इमं चैवात्र वक्ष्येऽहमितिहासं पुरातनम् ॥ ८ ॥
+> एवं निःक्षत्रिये लोके कृते तेन महर्षिणा। ततः संभूय सर्वाभिः क्षत्रियाभिः समन्ततः ॥ ५ ॥
 
 **Translation:** Thence once again did a flourishing Kṣatriya order arise at that time; and on this very subject I shall recite to you an ancient chronicle.
 
@@ -106,7 +106,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Word-by-word:** atha (formerly) · ucathyāḥ (Ucathyā) · iti (by name) · khyātaḥ (renowned) · āsīt (was) · dhīmān (wise) · ṛṣiḥ (sage) · purā (formerly) · mamatā (Mamatā) · nāma (named) · tasya (his) · āsīt (was) · dhāryā (wife) · paramasaṃmatā (exceedingly esteemed)
 
-> उचथ्यस्य यवीयांस्तु पुरोधा्िदिवौकसाम्। बृहस्पतिर्वृहत्तेजा ममतामन्वपद्यत ॥ १० ॥
+> अथोचथ्य इति ख्यात आसीद्धीमानृषिः पुरा। ममता नाम तस्यासीद्धार्या परमसंमता ॥ ९ ॥
 
 **Translation:** Now Ucathyā’s younger brother, the preceptor of the dwellers of heaven, Bṛhaspati of mighty splendor, approached Mamatā (desiring union).
 
@@ -114,7 +114,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Word-by-word:** ucathyasya (of Ucathyā) · yavīyān (younger brother) · tu (now) · purodhāḥ (preceptor; store print) · diva-okasām (of dwellers of heaven) · bṛhaspatiḥ (Bṛhaspati) · bṛhattejāḥ (of mighty splendor) · mamatām (Mamatā) · anvapadyata (approached)
 
-> उवाच ममता तं तु देवरं वदतां वरम्। अन्तर्वत्री त्वहं भ्रात्रा ज्येष्ठेनारम्यतामिति ॥ ११ ॥
+> अथोचथ्य इति ख्यात आसीद्धीमानृषिः पुरा। ममता नाम तस्यासीद्धार्या परमसंमता ॥ ९ ॥
 
 **Translation:** Mamatā spoke to that brother-in-law, foremost of speakers: ‘I am pregnant by your elder brother; pray desist!’
 
@@ -122,7 +122,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Word-by-word:** uvāca (spoke) · mamatā (Mamatā) · tam (to him) · tu (then) · devam (brother-in-law) · vadatāṃ (of speakers) · varaṃ (foremost) · antarvatnī (pregnant) · tvam (I am) · aham (I) · bhrātrā (by elder brother) · jyeṣṭhena (by elder; store print) · uparamatām (pray desist)
 
-> अयं च मे महाभाग कुक्षावेव बृहस्पते। औचथ्यो देवमत्रापि षडङ्गं प्रत्यधीयत ॥ १२ ॥
+> अथोचथ्य इति ख्यात आसीद्धीमानृषिः पुरा। ममता नाम तस्यासीद्धार्या परमसंमता ॥ ९ ॥
 
 **Translation:** ‘Moreover, O illustrious Bṛhaspati, this son of Ucathyā even within my womb has already mastered the Veda together with its six auxiliaries.’
 
@@ -130,7 +130,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **Word-by-word:** ayaṃ (this son) · ca (and) · me (my) · mahābhāga (O illustrious) · kukṣāv (within womb) · eva (even) · bṛhaspate (O Bṛhaspati) · aucathyaḥ (son of Ucathyā) · deva (O god) · atra (here) · api (even) · ṣaḍaṅgam (six auxiliaries with Veda) · pratyadhīyata (has mastered)
 
-> अमोघरेतास्त्वं चापि द्वयोर्नास्त्यत्र संभवः। तस्मादेवं गते त्वद्य उपारमितुमर्हसि ॥ १३ ॥
+> अथोचथ्य इति ख्यात आसीद्धीमानृषिः पुरा। ममता नाम तस्यासीद्धार्या परमसंमता ॥ ९ ॥
 
 **Translation:** ‘And you too are of unfailing seed; there is no room here for two. Therefore, matters standing thus, you ought to desist today.’
 
@@ -156,7 +156,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **Word-by-word:** evam (thus) · uktaḥ (addressed) · tadā (then) · samyak (rightly) · bṛhaspatiḥ (Bṛhaspati) · udāradhīḥ (of lofty intellect) · kāmātmānam (passion-ridden mind) · tadātmānaṃ (his own self) · na (not) · śaśāka (could) · niyantrium (restrain; store print)
 
-> स बभूव ततः कामी तया सार्थमकामया। उत्सृजन्तं तु तं रेतः स गर्भस्थोऽभ्यभाषत ॥ १५ ॥
+> एवमुक्तस्तदा सम्यक् बृहस्पतिरुदारधीः। कामात्मानं तदात्मानं न शशाक नियच्छितुम् ॥ १४ ॥
 
 **Translation:** Full of desire, he then united with her against her will; and as he released his seed, the one abiding in the womb addressed him.
 
@@ -164,7 +164,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **Word-by-word:** saḥ (he) · babhūva (was) · tataḥ (then) · kāmī (full of desire) · tayā (with her) · sārtham (together) · akāmayā (against her will) · utsṛjantam (releasing) · tu (then) · tam (him) · retaḥ (seed) · saḥ (the one) · garbhasthaḥ (abiding in womb) · abhyabhāṣata (addressed)
 
-> भोस्तात मा गमः कामं द्वयोर्नास्तीह संभवः। अल्पावकाशो भगवन्पूर्वं चाहमिहागतः ॥ १६ ॥
+> एवमुक्तस्तदा सम्यक् बृहस्पतिरुदारधीः। कामात्मानं तदात्मानं न शशाक नियच्छितुम् ॥ १४ ॥
 
 **Translation:** ‘O father (uncle), do not indulge in desire! There is no room here for two; the space is small, O blessed one, and I arrived here first.’
 
@@ -172,7 +172,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **Word-by-word:** bhoḥ (O) · tāta (father/uncle) · mā (do not) · gamaḥ (indulge in) · kāmam (desire) · dvayoḥ (for two) · nāsti (no) · iha (here) · saṃbhavaḥ (room) · alpāvakāśaḥ (space is small) · bhagavan (O blessed one) · pūrvam (first) · ca (and) · aham (I) · iha (here) · āgataḥ (arrived)
 
-> अमोघरेताश्च भवान्न पीडां कर्तुमर्हति। अश्रुत्वैव तु तद्धाक्यं गर्भस्थस्य बृहस्पतिः ॥ १७ ॥
+> एवमुक्तस्तदा सम्यक् बृहस्पतिरुदारधीः। कामात्मानं तदात्मानं न शशाक नियच्छितुम् ॥ १४ ॥
 
 **Translation:** ‘And you are of unfailing seed; you ought not to cause me distress.’ Yet disregarding the words of the child in the womb, Bṛhaspati—
 
@@ -198,7 +198,7 @@ Approaching lovely-eyed Mamatā solely for union, Bṛhaspati proceeds; perceivi
 
 **Word-by-word:** jagāma (approached) · maithunāya (for union) · eva (solely) · mamatāṃ (Mamatā) · cārulocanām (lovely-eyed) · śukrotsargam (emission of seed) · tataḥ (then) · buddhvā (perceiving) · tasyāḥ (her) · garbhagataḥ (abiding in her womb) · muniḥ (sage)
 
-> पद्भ्यामारोधयन्मार्ग शुक्रस्य च बृहस्पतेः। स्थानमप्राप्तमथ तच्छुक्रं प्रतिहतं तदा ॥ १९ ॥
+> जगाम मैथुनायैव ममतां चारुलोचनाम्। शुक्रोत्सर्गं ततो बुद्धा तस्या गर्भगतो मुनिः ॥ १८ ॥
 
 **Translation:** Blocked the path of Bṛhaspati’s seed with his feet. Failing to reach its place and thus repelled, that seed—
 
@@ -206,7 +206,7 @@ Approaching lovely-eyed Mamatā solely for union, Bṛhaspati proceeds; perceivi
 
 **Word-by-word:** padbhyām (with feet) · ārodhayat (blocked) · mārgaṃ (path) · śukrasya (of seed) · ca (and) · bṛhaspateḥ (of Bṛhaspati) · sthānam (place) · aprāptam (failing to reach) · atha (then) · tat (that) · śukraṃ (seed) · pratihataṃ (repelled) · tadā (then)
 
-> पपात सहसा भूमौ ततः क्रुद्धो बृहस्पतिः। तं दृष्ट्रा पतितं शुक्रं शशाप स रुषान्वितः ॥ २० ॥
+> जगाम मैथुनायैव ममतां चारुलोचनाम्। शुक्रोत्सर्गं ततो बुद्धा तस्या गर्भगतो मुनिः ॥ १८ ॥
 
 **Translation:** Fell suddenly upon the ground. Then, enraged at seeing that fallen seed, Bṛhaspati, filled with wrath, cursed him.
 

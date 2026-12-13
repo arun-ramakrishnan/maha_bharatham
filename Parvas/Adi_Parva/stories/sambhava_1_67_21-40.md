@@ -28,7 +28,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It links the elements to time.
 
-> सोमस्य तु सुतो वर्चा वर्चस्वी येन जायते। मनोहरायाः शिशिरः प्राणोऽथ रमणस्तथा
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "Soma's son was Varcas, through whom one becomes radiant; and of Manoharā were born Śiśira, Prāṇa, and Ramaṇa."
 
@@ -42,7 +42,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It continues the Vasu lines.
 
-> अह्हः सुतस्तथा ज्योतिः शमः शान्तस्तथा मुनिः। अग्ने पुत्रः कुमारस्तु श्रीमाञ्छरवणालयः
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "Ahas's sons were Jyotis, Śama, Śānta, and Muni; and Agni's son was the glorious Kumāra, who dwells in the reed-thicket."
 
@@ -56,7 +56,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It introduces the Kārttikeya story.
 
-> तस्य शाखो विशाखश्च नैगमेयश्च पृष्ठजः। कृत्तिकाभ्युपपत्तेश्च कार्तिकेय इति स्मृतः
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "Born after him were Śākha, Viśākha, and Naigameya; and because the Kṛttikās accepted him as their son, he is remembered as Kārttikeya."
 
@@ -70,7 +70,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It ties myth to naming.
 
-> अनिलस्य शिवा भार्या तस्याः पुत्रो मनोजवः। अविज्ञातगतिश्चैव द्वौ पुत्रावनिलस्य तु
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "Anila's wife was Śivā, and her son was Manojava; together with Avijñātagati, these were the two sons of Anila."
 
@@ -84,7 +84,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It completes the wind's line.
 
-> प्रत्यूषस्य विदुः पुत्रमृषिं नाम्नाऽथ देवलम्। द्वौ पुत्रौ देवलस्यापि क्षमावन्तौ मनीषिणौ। बृहस्पतेस्तु भगिनी वरस्तरी ब्रह्मवादिनी
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "They know Pratyūṣa's son to be the sage named Devala; Devala too had two forbearing, wise sons. Now Bṛhaspati's sister was an eminent woman, an expounder of Brahman,"
 
@@ -98,7 +98,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It introduces Viśvakarmā's mother.
 
-> योगसिन्द्धा जगत्कृत्त्रमसक्ता विचचार ह। प्रभासस्य तु भार्या सा वसूनामष्टमस्य ह
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "perfected in yoga, who wandered detached throughout the entire universe; she became the wife of Prabhāsa, the eighth of the Vasus."
 
@@ -112,7 +112,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It sets up the craftsman-god's birth.
 
-> विश्वकर्मा महाभागो जज्ञे शिल्पप्रजापतिः। कर्ता शिल्पसहस्राणां त्रिदशानां च वर्धकिः
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "From them was born Viśvakarmā, the illustrious Prajāpati of crafts—creator of thousands of arts and master builder of the thirty gods;"
 
@@ -126,7 +126,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It exalts human craftsmanship.
 
-> भूषणानां च सर्वेषां कर्ता शिल्पवतां वरः। यो दिव्यानि विमानानि त्रिदशानां चकार ह
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "maker of all ornaments, foremost of artisans, who fashioned the celestial aerial chariots of the thirty gods,"
 
@@ -140,7 +140,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It grounds mythic technology.
 
-> मनुष्याश्चोपजीवन्ति यस्य शिल्पं महात्मनः। पूजयन्ति च यं नित्यं विश्वकर्माणमव्ययम्
+> धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा। आपस्य पुत्रो वैतण्ड्यः श्रमः शान्तोमुनिस्तथा। ध्रुवस्य पुत्रो भगवान्कालो लोकप्रकालनः ॥ २१ ॥
 
 **Translation:** "by whose craft human beings subsist, and whom they ever worship as the imperishable Viśvakarmā."
 
@@ -170,7 +170,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It personifies Dharma.
 
-> त्रयस्तस्य वराः पुत्राः सर्वभूतमनोहराः। शमः कामश्च हर्षश्च तेजसा लोकधारिणः
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "He had three noble sons, captivating to all beings: Śama, Kāma, and Harṣa, who sustain the worlds by their splendor."
 
@@ -184,7 +184,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It shows dharma's inner complexity.
 
-> कामस्य तु रतिर्भार्या शमस्य प्राप्तिरङ्गना। नन्दा तु भार्या हर्षस्य यासु लोकाः प्रतिष्ठिताः
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "Kāma's wife is Rati, Śama's consort is Prāpti, and Harṣa's wife is Nandā, in whom the worlds are established."
 
@@ -198,7 +198,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It completes an allegorical family.
 
-> मरीचेः कश्यपः पुत्रः कश्यपस्य सुरासुराः। जज्जिरे नृपशार्दूल लोकानां प्रभवस्तु सः
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "Marīci's son was Kaśyapa, and from Kaśyapa were born the gods and the Asuras, O tiger among kings; he is the very source of the worlds."
 
@@ -212,7 +212,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It summarizes the epic's cosmic conflict.
 
-> त्वाष्ट्री तु सवितुर्भार्या वडवारूपधारिणी। असूयत महाभागा सान्तरिक्षेऽश्विनावुभौ
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "Tvaṣṭṛ's daughter, wife of Savitṛ, assuming the form of a mare, gave birth in the mid-air to both the Aśvins, O illustrious one."
 
@@ -226,7 +226,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It explains the twin physicians' birth.
 
-> द्वादशैवादितेः पुत्राः शक्रमुख्या नराधिप। तेषामवरजो विष्णुर्त्र लोकाः प्रतिष्ठिताः
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "Twelve indeed are the sons of Aditi, headed by Śakra, O lord of men; the youngest of them is Viṣṇu, in whom the worlds are established."
 
@@ -240,7 +240,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It repeats Viṣṇu's supremacy.
 
-> त्रयस्त्रिंशत इत्येते देवास्तेषामहं तव। अन्वयं संप्रवक्ष्यामि पक्षैश्च कुलतो गणान्
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "These are the thirty-three gods; I shall duly recount to you their lineage, along with their divisions and hosts by family."
 
@@ -254,7 +254,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It structures the pantheon.
 
-> रुद्राणामपरः पक्षः साध्यानां मरुतां तथा। वसूनां भार्गवं विद्याद्विश्वेदेवांस्तथैव च
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "Know that the Sādhyas and the Maruts form a further division of the Rudras, and that the Bhārgavas and the Viśvedevas belong to the side of the Vasus."
 
@@ -268,7 +268,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It maps divine alliances.
 
-> वैनतेयस्तु गरुडो बलवानरुणस्तथा। बृहस्पतिश्च भगवानादित्येष्वेव गण्यते
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "Garuḍa son of Vinatā, the mighty Aruṇa, and the blessed Bṛhaspati are reckoned among the Ādityas themselves."
 
@@ -282,7 +282,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **Significance:** It shows the flexibility of mythic genealogy.
 
-> अश्विनौ गुह्यकान्विन्द्धि सर्वोषध्यस्तथा पशून्। एते देवगणा राजन्कीर्तितास्तेऽनुपूर्वशः
+> स्तनं तु दक्षिणं भित्त्वा ब्रह्मणो नरविग्रहः। निःसृतो भगवान्धर्मः सर्वलोकसुखावहः ॥ ३१ ॥
 
 **Translation:** "Know the Guhyakas, all medicinal herbs, and the cattle to belong to the Aśvins. Thus, O king, have these divine hosts been recounted to you in order,"
 

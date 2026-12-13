@@ -22,7 +22,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **Word-by-word:** पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः (Vaiśampāyana said: Seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra fully accomplished in the science of arms) · गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः (the preceptor considered that the proper time had arrived for his teacher’s fee.)
 
-> अख्शिक्षामनुज्ञातात्रङ्गद्धारमुपागतान्। भारद्धाजस्ततस्तांस्तु सर्वानेवाभ्यभाषत ॥ २ ॥
+> पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः। गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः ॥ १ ॥
 
 **Translation:** Thereupon Bhāradvāja addressed all those princes who had been instructed in the discipline of weapons and had assembled at the gate of the arena.
 
@@ -30,7 +30,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **Word-by-word:** अख्शिक्षामनुज्ञातात्रङ्गद्धारमुपागतान् · भारद्धाजस्ततस्तांस्तु सर्वानेवाभ्यभाषत (Thereupon Bhāradvāja addressed all those princes who had been instructed in the discipline of weapons and had assembled at the gate of the arena.)
 
-> इच्छामि दत्तां सहितां मह्यं परमदक्षिणाम्। एवमुक्तास्ततः सर्वे शिष्या द्रोणमथाब्रुवन्। भगवन्किं प्रयच्छाम आज्ञापयतु नो गुरुः ॥ ३ ॥
+> पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः। गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः ॥ १ ॥
 
 **Translation:** “I desire that you together grant me my supreme fee.” Thus addressed, all the pupils spoke to Droṇa: “O revered master, what shall we give? Let our preceptor command us!”
 
@@ -38,7 +38,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **Word-by-word:** इच्छामि दत्तां सहितां मह्यं परमदक्षिणाम् · एवमुक्तास्ततः सर्वे शिष्या द्रोणमथाब्रुवन् · भगवन्किं प्रयच्छाम आज्ञापयतु नो गुरुः (I desire that you together grant me my supreme fee.” Thus addressed, all the pupils spoke to Droṇa: “O revered master, what shall we give? Let our preceptor command us!)
 
-> ततः शिष्यान्समाहूय आचार्योंऽर्थमचोदयत्। द्रोणः सर्वानशेषेण दक्षिणार्थं महीपते ॥ ४ ॥
+> पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः। गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः ॥ १ ॥
 
 **Translation:** Then, O lord of the earth, having summoned all his disciples without exception, the preceptor Droṇa urged them for the sake of his teacher’s fee.
 
@@ -46,7 +46,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **Word-by-word:** ततः शिष्यान्समाहूय आचार्योंऽर्थमचोदयत् (Then, O lord of the earth) · द्रोणः सर्वानशेषेण दक्षिणार्थं महीपते (having summoned all his disciples without exception, the preceptor Droṇa urged them for the sake of his teacher’s fee.)
 
-> पञ्चालराजं द्रुपदं गृहीत्वा रणमूर्धनि। पर्यानयत भद्रं वः सा स्यात्परमदक्षिणा ॥ ५ ॥
+> पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः। गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः ॥ १ ॥
 
 **Translation:** “Having seized Drupada, the king of the Pañcālas, in the forefront of battle, bring him here to me—blessings upon you! That shall be my supreme gurudakṣiṇā.”
 
@@ -72,7 +72,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **Word-by-word:** तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः (Saying “So be it,” all those swift strikers set out in their chariots together with Droṇa) · आचार्यधनदानार्थं द्रोणेन सहिता ययुः (eager to bestow the preceptor’s fee.)
 
-> ततोऽभिजम्मुः पञ्चालान्निघ्न्तस्ते नर्षभाः। ममृदुस्तस्य नगरं द्ुपदस्य महौजसः ॥ ७ ॥
+> तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः। आचार्यधनदानार्थं द्रोणेन सहिता ययुः ॥ ६ ॥
 
 **Translation:** Then those bulls among men marched against the Pañcālas, striking them down, and began to crush the capital city of the mighty Drupada.
 
@@ -80,7 +80,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **Word-by-word:** ततोऽभिजम्मुः पञ्चालान्निघ्न्तस्ते नर्षभाः (Then those bulls among men marched against the Pañcālas) · ममृदुस्तस्य नगरं द्ुपदस्य महौजसः (striking them down, and began to crush the capital city of the mighty Drupada.)
 
-> दुर्योधनश्च कर्णश्च युयुत्सुश्च महाबलः। दुःशासनो विकर्णश्च जलसन्धः सुलोचनः ॥ ८ ॥
+> तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः। आचार्यधनदानार्थं द्रोणेन सहिता ययुः ॥ ६ ॥
 
 **Translation:** Duryodhana and Karṇa, the mighty Yuyutsu, Duḥśāsana, Vikarṇa, Jalasandha, and Sulocana—
 
@@ -88,7 +88,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **Word-by-word:** दुर्योधनश्च कर्णश्च युयुत्सुश्च महाबलः (Duryodhana and Karṇa, the mighty Yuyutsu, Duḥśāsana) · दुःशासनो विकर्णश्च जलसन्धः सुलोचनः (Vikarṇa, Jalasandha, and Sulocana—)
 
-> एते चान्ये च बहवः कुमारा बहुविक्रमाः। अहं पूर्वमहं पूर्वमित्येवं क्षत्रियर्षभाः ॥ ९ ॥
+> तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः। आचार्यधनदानार्थं द्रोणेन सहिता ययुः ॥ ६ ॥
 
 **Translation:** these and many other princes of great valor, bulls among kṣatriyas, raced forward crying, “I first! I first!”
 
@@ -96,7 +96,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **Word-by-word:** एते चान्ये च बहवः कुमारा बहुविक्रमाः (these and many other princes of great valor, bulls among kṣatriyas) · अहं पूर्वमहं पूर्वमित्येवं क्षत्रियर्षभाः (raced forward crying, “I first! I first!)
 
-> ततो वररथारूढाः कुमाराः सादिभिः सह। प्रविश्य नगरं सर्वे राजमार्गमुपाययुः ॥ १० ॥
+> तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः। आचार्यधनदानार्थं द्रोणेन सहिता ययुः ॥ ६ ॥
 
 **Translation:** Then those princes, mounted upon splendid chariots and accompanied by horsemen, entered the city and advanced along the royal highway.
 
@@ -122,7 +122,7 @@ At that moment, king O, hearing of and beholding that mighty host, the Pañcāla
 
 **Word-by-word:** तस्मिन्काले तु पाञ्चालः श्रुत्वा दष्ट्या महद्धलम् (At that moment, O king) · १ भ्रातृभिः सहितो राजंस्त्वरया निर्ययौ गृहात् (hearing of and beholding that mighty host, the Pañcāla monarch sallied forth in haste from his palace together with his brothers.)
 
-> ततस्तु कृतसन्नाहा यज्ञसेनसहोदराः। शरवर्षाणि मुञ्चन्तः प्रणेदुः सर्व एव ते ॥ १२ ॥
+> तस्मिन्काले तु पाञ्चालः श्रुत्वा दष्ट्या महद्धलम्। १ भ्रातृभिः सहितो राजंस्त्वरया निर्ययौ गृहात् ॥ ११ ॥
 
 **Translation:** Then Yajñasena’s brothers, clad in armor and discharging showers of arrows, all raised a mighty war-cry.
 
@@ -130,7 +130,7 @@ At that moment, king O, hearing of and beholding that mighty host, the Pañcāla
 
 **Word-by-word:** ततस्तु कृतसन्नाहा यज्ञसेनसहोदराः (Then Yajñasena’s brothers) · शरवर्षाणि मुञ्चन्तः प्रणेदुः सर्व एव ते (clad in armor and discharging showers of arrows, all raised a mighty war-cry.)
 
-> ततो रथेन शुभ्रेण समासाद्य तु कौरवान्। यज्ञसेनः शरान्घोरान्वर्ष युधि दुर्जयः ॥ १३ ॥
+> तस्मिन्काले तु पाञ्चालः श्रुत्वा दष्ट्या महद्धलम्। १ भ्रातृभिः सहितो राजंस्त्वरया निर्ययौ गृहात् ॥ ११ ॥
 
 **Translation:** Then Yajñasena, invincible in battle, approaching the Kauravas upon his gleaming white chariot, rained terrible arrows upon them.
 
@@ -156,7 +156,7 @@ Now beforehand, having taken counsel, Pārtha had spoken to his preceptor Droṇ
 
 **Word-by-word:** पूर्वमेव तु संमन्त्य पार्थों द्रोणमथाऽब्रवीत् (Now beforehand, having taken counsel) · दर्पोंद्रेकात्कुमाराणामाचार्यं द्विजसत्तमम् (Pārtha had spoken to his preceptor Droṇa, the foremost of twiceborn men, on account of the overweening pride of those princes:)
 
-> एषां पराक्रमस्यान्ते वयं कुर्याम साहसम्। एतैरशक्यः पाञ्चालो ग्रहीतुं रणमूर्धनि ॥ १५ ॥
+> पूर्वमेव तु संमन्त्य पार्थों द्रोणमथाऽब्रवीत्। दर्पोंद्रेकात्कुमाराणामाचार्यं द्विजसत्तमम् ॥ १४ ॥
 
 **Translation:** “After their display of prowess has run its course, we shall undertake the daring feat; by these men the Pañcāla king cannot be captured in the forefront of battle.”
 
@@ -164,7 +164,7 @@ Now beforehand, having taken counsel, Pārtha had spoken to his preceptor Droṇ
 
 **Word-by-word:** एषां पराक्रमस्यान्ते वयं कुर्याम साहसम् (After their display of prowess has run its course) · एतैरशक्यः पाञ्चालो ग्रहीतुं रणमूर्धनि (we shall undertake the daring feat; by these men the Pañcāla king cannot be captured in the forefront of battle.)
 
-> एवमुक्त्वा तु कौन्तेयो भ्रातृभिः सहितोऽनघः। अर्धक्रोशे तु नगरादतिष्ठद्धहिरेव सः ॥ १६ ॥
+> पूर्वमेव तु संमन्त्य पार्थों द्रोणमथाऽब्रवीत्। दर्पोंद्रेकात्कुमाराणामाचार्यं द्विजसत्तमम् ॥ १४ ॥
 
 **Translation:** Having spoken thus, the sinless son of Kuntī, accompanied by his brothers, remained stationed outside the city at a distance of half a krośa.
 
@@ -190,7 +190,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **Word-by-word:** द्रुपदः कौरवान्दृष्ठा प्राधावत समन्ततः (Beholding the Kauravas) · शरजालेन महता मोहयन्कौरवीं चमूम् (Drupada charged on every side, bewildering the Kuru army with a dense net of arrows.)
 
-> तमुद्यतं रथेनैकमाशुकारिणमाहवे। अनेकमिव सन्त्रासान्मेनिरे तत्र कौरवाः ॥ १८ ॥
+> द्रुपदः कौरवान्दृष्ठा प्राधावत समन्ततः। शरजालेन महता मोहयन्कौरवीं चमूम् ॥ १७ ॥
 
 **Translation:** Though he fought upon a single chariot, so swift was his hand in battle that the terrified Kauravas fancied him to be many.
 
@@ -198,7 +198,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **Word-by-word:** तमुद्यतं रथेनैकमाशुकारिणमाहवे (Though he fought upon a single chariot) · अनेकमिव सन्त्रासान्मेनिरे तत्र कौरवाः (so swift was his hand in battle that the terrified Kauravas fancied him to be many.)
 
-> द्वुपदस्य शरा घोरा विचेरुः सर्वतोदिशम्। ततः शङ्काश्च भेर्यश्च मृदङ्गाश्च सहस्रशः ॥ १९ ॥
+> द्रुपदः कौरवान्दृष्ठा प्राधावत समन्ततः। शरजालेन महता मोहयन्कौरवीं चमूम् ॥ १७ ॥
 
 **Translation:** Drupada’s dreadful shafts ranged across every quarter; then thousands of conches, kettle-drums, and tabors
 
@@ -206,7 +206,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **Word-by-word:** द्वुपदस्य शरा घोरा विचेरुः सर्वतोदिशम् (Drupada’s dreadful shafts ranged across every quarter; then thousands of conches) · ततः शङ्काश्च भेर्यश्च मृदङ्गाश्च सहस्रशः (kettle-drums, and tabors)
 
-> प्रावाद्यन्त महाराज पञ्चालानां निवेशने। सिंहनादश्च संजज्ञे पञ्चालानां महात्मनाम् ॥ २० ॥
+> द्रुपदः कौरवान्दृष्ठा प्राधावत समन्ततः। शरजालेन महता मोहयन्कौरवीं चमूम् ॥ १७ ॥
 
 **Translation:** sounded forth, O great king, within the Pañcāla citadel, and a mighty lion-roar arose from the high-souled Pañcālas.
 

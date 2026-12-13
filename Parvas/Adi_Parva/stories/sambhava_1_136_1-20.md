@@ -22,7 +22,7 @@ Dhṛtarāṣṭra said: Vidura O, rites funeral all kings among lion that Pā�
 
 **Word-by-word:** धृतराष्ट्र उवाच (Dhṛtarāṣṭra said) · पाण्डोर्विदुर सर्वाणि (O Vidura, have all the funeral rites of lion among kings Pāṇḍu performed) · प्रेतकार्याणि कारय (cause [them] to be performed) · राजवद्राजसिंहस्य (in royal fashion, of that lion among kings) · माद्र्याश्चैव विशेषतः (and especially those of Mādrī)
 
-> पशून्वासांसि रत्नानि धनानि विविधानि च। पाण्डोः प्रयच्छ माद्र्याश्च येभ्यो यावच्च वाञ्छितम् ॥ २ ॥
+> पाण्डोर्विदुर सर्वाणि प्रेतकार्याणि कारय। राजवद्राजसिंहस्य माद्र्याश्चैव विशेषतः ॥ १ ॥
 
 **Translation:** Give away cattle, garments, jewels, and varied wealth on behalf of Pāṇḍu and Mādrī to whomsoever desires them, and as much as they wish.
 
@@ -48,7 +48,7 @@ Honor due perform may Mādrī to Kuntī that arrange so — veiled well kept her
 
 **Word-by-word:** यथा च कुन्ती सत्कारम् (arrange that Kuntī may perform due honor) · कुर्यान्माद्रयास्तथा कुरु (to Mādrī, so arrange) · यथा न वायुर्नादित्यः (see that neither the wind nor the sun) · पश्येतां तां सुसंवृताम् (beholds her, kept well veiled)
 
-> न शोच्यः पाण्डुरनघः प्रशस्यः स नराधिपः। यस्य पञ्च सुता वीरा जाताः सुरसुतोपमाः ॥ ४ ॥
+> यथा च कुन्ती सत्कारं कुर्यान्माद्रयास्तथा कुरु। यथा न वायुर्नादित्यः पश्येतां तां सुसंवृताम् ॥ ३ ॥
 
 **Translation:** Sinless Pāṇḍu is not to be mourned; that lord of men is to be praised, to whom five heroic sons like the children of the gods have been born.”
 
@@ -74,7 +74,7 @@ Vaiśampāyana said: to him 'be it so' saying, Bhārata O, with Bhīṣma togeth
 
 **Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · विदुरस्तं तथेत्युक्त्वा (saying 'so be it' to him, Vidura) · भीष्मेण सह भारत (together with Bhīṣma, O Bhārata) · पाण्डुं संस्कारयामास (arranged for Pāṇḍu's cremation) · देशे परमपूजिते (in a most revered place)
 
-> ततस्तु नगरा्तूर्णमाज्यगन्धपुरस्कृताः। निर्हताः पावका दीप्ताः पाण्डो राजन्पुरोहितैः ॥ ६ ॥
+> विदुरस्तं तथेत्युक्त्वा भीष्मेण सह भारत। पाण्डुं संस्कारयामास देशे परमपूजिते ॥ ५ ॥
 
 **Translation:** Then, O king, Pāṇḍu’s blazing sacred fires, preceded by clarified butter and fragrances, were swiftly brought out from the city by the royal priests.
 
@@ -100,7 +100,7 @@ Adorned palanquin that then having, garlands seasonal with and fragrances choice
 
 **Word-by-word:** अथैनामार्तवैः पुष्पैः (having adorned that [palanquin] with seasonal flowers) · गन्धैश्च विविधैर्वरैः (and diverse choice fragrances) · शिबिकां तामलङ्कृत्य (having decorated that palanquin) · वाससाऽऽच्छाद्य सर्वशः (and draped it completely with fine cloth)
 
-> तां तथा शोभितां माल्यैर्वासोभिश्च महाधनैः। अमात्या ज्ञातयश्चैनं सुहदश्चोपतस्थिरे ॥ ८ ॥
+> अथैनामार्तवैः पुष्पर्गन्धैश्च विविधैवरैः। शिबिकां तामलङ्कृत्य वाससाऽऽच्छाद्य सर्वशः ॥ ७ ॥
 
 **Translation:** ministers, kinsmen, and friends attended upon him as it shone with garlands and costly garments.
 
@@ -108,7 +108,7 @@ Adorned palanquin that then having, garlands seasonal with and fragrances choice
 
 **Word-by-word:** तां तथा शोभितां माल्यैः (as it shone with garlands) · वासोभिश्च महाधनैः (and costly garments) · अमात्या ज्ञातयश्चैनम् (ministers, kinsmen) · सुहदश्चोपतस्थिरे (and friends attended upon him)
 
-> नृसिंहं नरयुक्तेन परमालङ्क्तेन तम्। अवहन् यानमुख्येन सह माद्र्या सुसंवृतम् ॥ ९ ॥
+> अथैनामार्तवैः पुष्पर्गन्धैश्च विविधैवरैः। शिबिकां तामलङ्कृत्य वाससाऽऽच्छाद्य सर्वशः ॥ ७ ॥
 
 **Translation:** In that foremost, richly decked vehicle borne by men, they carried that lion among men, well shrouded, together with Mādrī.
 
@@ -134,7 +134,7 @@ Graced procession then they — umbrella white with, whisk fly tail yak and, sou
 
 **Word-by-word:** पाण्डुरेणातपत्रेण (with a white umbrella) · चामरव्यजनेन च (and yak-tail fly-whisks) · सर्ववादित्रनादैश्च (and the sounds of all musical instruments) · समलञ्चक्रिरे ततः (then they graced [the procession])
 
-> रत्नानि चाप्युपादाय बहूनि शतशो नराः। प्रददुः काङ्गुमाणेभ्यः पाण्डोस्तस्यौर्ध्वदेहिके ॥ ११ ॥
+> पाण्डुरेणातपत्रेण चामरव्यजनेन च। सर्ववादित्रनादैश्व समलञ्चक्रिरे ततः ॥ १० ॥
 
 **Translation:** Hundreds of men, taking up abundant jewels, distributed them to all who desired them at Pāṇḍu’s funeral rites.
 
@@ -142,7 +142,7 @@ Graced procession then they — umbrella white with, whisk fly tail yak and, sou
 
 **Word-by-word:** रत्नानि चाप्युपादाय (hundreds of men, taking up abundant jewels) · बहूनि शतशो नराः · प्रददुः काङ्गुमाणेभ्यः (distributed them to all who desired them) · पाण्डोस्तस्यौर्ध्वदेहिके (at Pāṇḍu's funeral rites)
 
-> अथ च्छत्राणि शुभ्राणि चामराणि बृहन्ति च। आजहूः कौरवस्यार्थे वासांसि रुचिराणि च ॥ १२ ॥
+> पाण्डुरेणातपत्रेण चामरव्यजनेन च। सर्ववादित्रनादैश्व समलञ्चक्रिरे ततः ॥ १० ॥
 
 **Translation:** Others brought white parasols, large yak-tail fly-whisks, and radiant garments for the sake of the Kaurava king.
 
@@ -168,7 +168,7 @@ Before him moved onward — by priests robed white fed oblations with, adorned w
 
 **Word-by-word:** याजकैः शुक्रुवासोभिः (sacrificial fires, fed with oblations by white-robed priests) · यमाना हुताशनाः · अगच्छन्नग्रतस्तस्य (moved blazing before him) · दीप्यमानाः स्वलङ्गताः (and well-adorned)
 
-> ब्राह्मणाः क्षत्रिया वैश्याः शुद्राश्चैव सहस्रशः। रुदन्तः शोकसंतप्ता अनुजग्मुर्नराधिपम् ॥ १४ ॥
+> याजकैः शुक्रुवासोभिर्यमाना हुताशनाः। अगच्छन्नग्रतस्तस्य दीप्यमानाः स्वलङ्गताः ॥ १३ ॥
 
 **Translation:** Brāhmaṇas, Kṣatriyas, Vaiśyas, and Śūdras by the thousands followed the lord of men, weeping and scorched with grief.
 
@@ -176,7 +176,7 @@ Before him moved onward — by priests robed white fed oblations with, adorned w
 
 **Word-by-word:** ब्राह्मणाः क्षत्रिया वैश्याः (Brāhmaṇas, Kṣatriyas, Vaiśyas) · शुद्राश्चैव सहस्रशः (and Śūdras by the thousands) · रुदन्तः शोकसंतप्ताः (weeping and scorched with grief) · अनुजग्मुर्नराधिपम् (followed the lord of men)
 
-> अयमस्मानपाहाय दुःखे चाधाय शाश्वते। कृत्वा चास्माननाथांश्च क्व यास्यति नराधिपः ॥ १५ ॥
+> याजकैः शुक्रुवासोभिर्यमाना हुताशनाः। अगच्छन्नग्रतस्तस्य दीप्यमानाः स्वलङ्गताः ॥ १३ ॥
 
 **Translation:** “Abandoning us and plunging us into endless sorrow, plunging us into endless sorrow — leaving us without a protector, whither is this lord of men departing?”
 
@@ -202,7 +202,7 @@ Aloud wailing — all Pāṇḍavas, Vidura Bhīṣma too and, Bhūriśravas kin
 
 **Word-by-word:** क्रोशन्तः पाण्डवाः सर्वे (wailing aloud, all the Pāṇḍavas) · भीष्मो विदुर एव च (Bhīṣma, Vidura too) · बाह्लीकः सोमदत्तश्च (Bāhlika, Somadatta) · तथा भूरिश्रवा नृपः (and King Bhūriśravas)
 
-> अन्योन्यं वै समाश्चिष्य अनुजग्मुः सहस्रशः। रमणीये वनोद्देशे गङ्गातीरे समे शुभे ॥ १७ ॥
+> क्रोशन्तः पाण्डवाः सर्वे भीष्मो विदुर एव च। बाह्लीकः सोमदत्तश्च तथा भूरिश्रवा नृपः ॥ १६ ॥
 
 **Translation:** embracing one another, followed along by the thousands. In a charming woodland spot, level and auspicious, on the bank of the Gaṅgā,
 
@@ -210,7 +210,7 @@ Aloud wailing — all Pāṇḍavas, Vidura Bhīṣma too and, Bhūriśravas kin
 
 **Word-by-word:** अन्योन्यं वै समाश्लिष्य (embracing one another) · अनुजग्मुः सहस्रशः (followed along by the thousands) · रमणीये वनोद्देशे (in a charming woodland spot) · गङ्गातीरे समे शुभे (on the bank of the Gaṅgā, level and auspicious)
 
-> न्यासयामासुरथ तां शिबिकां सत्यवादिनः। सभार्यस्य नृसिंहस्य पाण्डोरक्गिष्टकर्मणः ॥ १८ ॥
+> क्रोशन्तः पाण्डवाः सर्वे भीष्मो विदुर एव च। बाह्लीकः सोमदत्तश्च तथा भूरिश्रवा नृपः ॥ १६ ॥
 
 **Translation:** they set down that palanquin of the truthful lion among men, Pāṇḍu of unwearied deeds, together with his wife.
 
@@ -236,7 +236,7 @@ Body his then, fragrance every with perfumed, wood aloe kālīyaka dark pure wit
 
 **Word-by-word:** ततस्तस्य शरीरं तु (then his body) · सर्वगन्धाधिवासितम् (perfumed with every fragrance) · शुचिकालीयकादिग्धम् (anointed with pure dark kālīyaka aloe-wood) · दिव्यचन्दनरूषितम् (and smeared with divine sandal paste)
 
-> पर्यषिञ्चञ्चलेनाशु शातकुम्भमयैर्घटैः। चन्दनेन च शुक्गेन सर्वतः समलेपयन् ॥ २० ॥
+> ततस्तस्य शरीरं तु सर्वगन्धाधिवासितम्। शुचिकालीयकादिग्धं दिव्यचन्दनरूषितम् ॥ १९ ॥
 
 **Translation:** they swiftly bathed with water from golden pitchers, and anointed all over with white sandalwood,
 

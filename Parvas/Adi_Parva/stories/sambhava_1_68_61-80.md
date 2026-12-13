@@ -28,7 +28,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It begins the host's roll-call.
 
-> दन्तवक्त्रश्च नामासीद्दर्जयश्चैव दानवः। रुक्मी च नृपशार्दूलो राजा च जनमेजयः ॥ ६२ ॥
+> क्रथो विचित्रः सुरथः श्रीमान्नीलश्च भूमिपः। चीरवासाश्च कौरव्य भूमिपालश्च नामतः ॥ ६१ ॥
 
 **Translation:** "and the Dānava named Dantavakra and Durjaya; Rukmin, the tiger among kings, and King Janamejaya;"
 
@@ -42,7 +42,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It folds the frame-tale into the descent.
 
-> आषाढो वायुवेगश्च भूरितेजास्तथैव च। एकलव्यः सुमित्रश्च वाटधानोऽथ गोमुखः ॥ ६३ ॥
+> क्रथो विचित्रः सुरथः श्रीमान्नीलश्च भूमिपः। चीरवासाश्च कौरव्य भूमिपालश्च नामतः ॥ ६१ ॥
 
 **Translation:** "Āṣāḍha, Vāyuvega, and Bhūritejas likewise; Ekalavya, Sumitra, Vāṭadhāna, and Gomukha;"
 
@@ -56,7 +56,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It seeds the Krodhavaśa block with the epic's most poignant archer.
 
-> कारूषकाश्च राजानः क्षेमधूर्तिस्तथैव च। श्रुतायुरुद्धहश्चैव बृहत्सेनस्तथैव च ॥ ६४ ॥
+> क्रथो विचित्रः सुरथः श्रीमान्नीलश्च भूमिपः। चीरवासाश्च कौरव्य भूमिपालश्च नामतः ॥ ६१ ॥
 
 **Translation:** "the Kārūṣaka kings, and Kṣemadhūrti likewise; Śrutāyus, Udvaha, and Bṛhatsena likewise;"
 
@@ -70,7 +70,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It keeps the host's multitude moving without pause.
 
-> क्षेमोग्रतीर्थः कुहरः कलिङ्गेषु नराधिपः। मतिमांश्च मनुष्येन्द्र ईश्वरश्चेति विश्रुतः ॥ ६५ ॥
+> क्रथो विचित्रः सुरथः श्रीमान्नीलश्च भूमिपः। चीरवासाश्च कौरव्य भूमिपालश्च नामतः ॥ ६१ ॥
 
 **Translation:** "Kṣemogratīrtha, Kuhara, the lord of men among the Kaliṅgas, Matimat, O lord of men, and he who was famed as Īśvara."
 
@@ -84,7 +84,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It completes the host's catalogue before its summary verse.
 
-> गणात्क्रोधवशादेष राजपूगोऽभवल्क्नितौ। जातः पुरा महाभागो महाकीर्तिर्महाबलः ॥ ६६ ॥
+> क्रथो विचित्रः सुरथः श्रीमान्नीलश्च भूमिपः। चीरवासाश्च कौरव्य भूमिपालश्च नामतः ॥ ६१ ॥
 
 **Translation:** "From the Krodhavaśa host this multitude of kings arose on earth, born of old, greatly fortunate, of great renown and great might."
 
@@ -114,7 +114,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It arms Mathurā's tyrant with an Asura past.
 
-> यस्त्वासीद्देवको नाम देवराजसमद्युतिः। स गन्धर्वपतिर्मुख्यः क्षितौ जज्ञे नराधिपः ॥ ६८ ॥
+> कालनेमिरिति ख्यातो दानवानां महाबलः। स कंस इति विख्यात उग्रसेनसुतो बली ॥ ६७ ॥
 
 **Translation:** "He who was named Devaka, equal in splendor to the king of the gods, was born on earth as a chief lord of Gandharvas becoming a king."
 
@@ -144,7 +144,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It makes the Aṃśāvataraṇa self-exemplifying.
 
-> धन्विनां नृपशार्दूल यः सर्वास्त्रविदुत्तमः। धनुर्वेदे च वेदे च यं तं वेदविदो विदुः। वरिष्ठं चित्रकर्माणं द्रोणं स्वकुलवर्धनम् ॥ ७० ॥
+> बृहस्पतेर्वृहत्कीर्तर्देवर्षर्विन्द्धि भारत। अंशाद्रोणं समुत्पन्नं भारद्धाजमयोनिजम् ॥ ६९ ॥
 
 **Translation:** "who was the foremost knower of all weapons among bowmen, O tiger among kings; whom knowers of the Veda recognize as supreme in both the Dhanurveda and the Veda, Droṇa of wondrous deeds, increaser of his own lineage."
 
@@ -158,7 +158,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It gives the Pāṇḍavas' teacher his full credentials.
 
-> महादेवान्तकाभ्यां च कामात्क्रोधाद्य भारत। एकत्वमुपसंपद्य जज्ञे शूरः परन्तपः ॥ ७१ ॥
+> बृहस्पतेर्वृहत्कीर्तर्देवर्षर्विन्द्धि भारत। अंशाद्रोणं समुत्पन्नं भारद्धाजमयोनिजम् ॥ ६९ ॥
 
 **Translation:** "From Mahādeva and Antaka, and from Kāma and Krodha, O Bhārata, attaining unity together, was born the heroic scorcher of foes,"
 
@@ -172,7 +172,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It announces Aśvatthāman's composite soul before naming him.
 
-> अश्वत्थामा महावीर्यः शत्रुपक्षभयावहः। वीरः कमलपत्राक्षः क्षितावासीन्नराधिपः ॥ ७२ ॥
+> बृहस्पतेर्वृहत्कीर्तर्देवर्षर्विन्द्धि भारत। अंशाद्रोणं समुत्पन्नं भारद्धाजमयोनिजम् ॥ ६९ ॥
 
 **Translation:** "Aśvatthāman of great prowess, inspiring terror in the enemy host—a lotus-eyed hero who dwelt on earth, O lord of men."
 
@@ -202,7 +202,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It explains the saddest nursery in the epic.
 
-> तेषामवरजो भीष्मः कुरूणामभयङ्करः। मतिमान्वेदविद्धाम्मी शत्रुपक्षक्षयङ्करः ॥ ७४ ॥
+> जज्िरे वसवस्त्वष्टौ गङ्गायां शन्तनोः सुताः। वसिष्ठस्य च शापेन नियोगाद्धासवस्य च ॥ ७३ ॥
 
 **Translation:** "The youngest of them was Bhīṣma, bestower of fearlessness upon the Kurus—wise, knower of the Veda, eloquent, destroyer of enemy hosts,"
 
@@ -216,7 +216,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It names the patriarch-to-be as a sentenced god's last share.
 
-> जामदग्येन रामेण सर्वास्त्रविदुषां वरः। योऽयुध्यत महातेजा भार्गवेण महात्मना ॥ ७५ ॥
+> जज्िरे वसवस्त्वष्टौ गङ्गायां शन्तनोः सुताः। वसिष्ठस्य च शापेन नियोगाद्धासवस्य च ॥ ७३ ॥
 
 **Translation:** "the foremost among knowers of all weapons, of great radiance, who fought in battle with the great-souled Bhārgava Rāma, son of Jamadagni."
 
@@ -246,7 +246,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It recruits the Rudras for the Kuruks' court counsel.
 
-> शकुनिर्नाम यस्त्वासीद्राजा लोके महारथः। द्वापरं विद्द्धि तं राजन्संभूतमरिमर्दनम् ॥ ७७ ॥
+> यस्तु राजन्कृपो नाम ब्रह्मर्षिरभवत्क्षितौ। रुद्राणां तु गणाद्धि्धि संभूतमतिपौरुषम् ॥ ७६ ॥
 
 **Translation:** "And he who was the great chariot-warrior king in the world named Śakuni—know him, O king, to be Dvāpara incarnate, crusher of foes."
 
@@ -260,7 +260,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It explains Śakuni's dharma-blind brilliance as an epoch, not a vice.
 
-> सात्यकिः सत्यसन्धश्च योऽसौ वृष्णिकुलोद्धहः। पक्षात्स जज्ञे मरुतां देवानामरिमर्दनः ॥ ७८ ॥
+> यस्तु राजन्कृपो नाम ब्रह्मर्षिरभवत्क्षितौ। रुद्राणां तु गणाद्धि्धि संभूतमतिपौरुषम् ॥ ७६ ॥
 
 **Translation:** "And Sātyaki, true to his vows, that upholder of the Vṛṣṇi lineage, crusher of foes, was born from the faction of the Marut gods."
 
@@ -274,7 +274,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It recruits the Maruts for the Vṛṣṇi bloodline.
 
-> द्रुपदश्चैव राजर्षिस्तत एवाभवद्रणात्। मानुषे नृप लोकेऽस्मिन्सर्वशखभृतां वरः ॥ ७९ ॥
+> यस्तु राजन्कृपो नाम ब्रह्मर्षिरभवत्क्षितौ। रुद्राणां तु गणाद्धि्धि संभूतमतिपौरुषम् ॥ ७६ ॥
 
 **Translation:** "And the royal sage Drupada also sprang from that very host, O king—foremost of all weapon-bearers in this mortal world."
 
@@ -288,7 +288,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **Significance:** It adds Drupada's feud-fuelled house to the Marut share.
 
-> ततश्च कृतवर्माणं वि्द्धि राजञ्चनाधिपम्। तमप्रतिमकर्माणं क्षत्रियर्षभसत्तमम् ॥ ८० ॥
+> यस्तु राजन्कृपो नाम ब्रह्मर्षिरभवत्क्षितौ। रुद्राणां तु गणाद्धि्धि संभूतमतिपौरुषम् ॥ ७६ ॥
 
 **Translation:** "From that same host, O king, know Kṛtavarman to have arisen, that ruler of men of matchless deeds, foremost bull among Kṣatriyas."
 

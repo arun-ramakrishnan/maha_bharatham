@@ -28,7 +28,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **Significance:** It states the insult's somatic effect.
 
-> न ह्यतो दुष्करतरं मन्ये लोकेष्वपि त्रिषु। यः सपत्नश्रियं दीप्तां हीनश्रीः पर्युपासते ॥ २२ ॥
+> वाग्दुरुक्तं महाघोरं दुहितुर्वुषपर्वणः। मम मश्नाति हृदयमग्निकाम इवारणिम् ॥ २१ ॥
 
 **Translation:** "Nothing, I deem, is harder to endure even in all the three worlds than when one of diminished fortune must wait upon a rival’s blazing splendor."
 
@@ -42,7 +42,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **Significance:** It universalizes the grievance.
 
-> मरणं शोभनं तस्य इति विद्धञ्जना विदुः। १ अवमानमवाप्रोति शनैर्नीचसमागमात् ॥ २३ ॥
+> वाग्दुरुक्तं महाघोरं दुहितुर्वुषपर्वणः। मम मश्नाति हृदयमग्निकाम इवारणिम् ॥ २१ ॥
 
 **Translation:** "Death is preferable for such a person — so the wise know; one gradually incurs humiliation from association with the base."
 
@@ -72,7 +72,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **Significance:** It grounds the prohibition in wound-mechanics.
 
-> निरोहेदायुधैश्छिन्नं संरोहेद्दग्धमग्निना। वाक्क्षतं च न संरोहेदाशरीरं शरीरिणाम् ॥ २५ ॥
+> अतिवादा वक्त्रतो निःसरन्ति यैराहतः शोचति रात्र्यहानि। परस्य वै मर्मसु ते पतन्ति । तस्मान्द्धीरो नैव मुञ्चेत्परेषु ॥ २४ ॥
 
 **Translation:** "What is severed by weapons heals, and what is burned by fire heals; but a wound dealt by speech never heals as long as embodied beings live."
 
@@ -86,7 +86,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **Significance:** It states the unhealable.
 
-> संरोहति शरैर्विद्धं वनं परशुना हतम्। वाचा दुरुक्तं बीभत्सं न संरोहेत वाक्क्षतम् ॥ २६ ॥
+> अतिवादा वक्त्रतो निःसरन्ति यैराहतः शोचति रात्र्यहानि। परस्य वै मर्मसु ते पतन्ति । तस्मान्द्धीरो नैव मुञ्चेत्परेषु ॥ २४ ॥
 
 **Translation:** "What is pierced by arrows heals, and a forest felled by an axe grows back; yet a loathsome wound inflicted by harsh speech never heals."
 

@@ -28,7 +28,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It restages the encounter.
 
-> तेन दासीसहस्रेण सार्ध शर्मिष्ठया तदा। तमेव देशं संप्राप्ता यथाकामं चचार सा ॥ २ ॥
+> अथ दीर्घस्य कालस्य देवयानी नृपोत्तम। वनं तदेव निर्याता क्रीडार्थ वरवर्णिनी ॥ १ ॥
 
 **Translation:** "Accompanied by Śarmiṣṭhā and that thousand of maidservants, she reached the very same spot and wandered there at her pleasure."
 
@@ -42,7 +42,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It displays the settlement.
 
-> ताभिः सखीभिः सहिता सर्वाभिर्मुदिता भृशम्। क्रीडन्त्योऽभिरताः सर्वाः पिबन्त्यो मधुमाधवीं ॥ ३ ॥
+> अथ दीर्घस्य कालस्य देवयानी नृपोत्तम। वनं तदेव निर्याता क्रीडार्थ वरवर्णिनी ॥ १ ॥
 
 **Translation:** "Joined by all those companions, exceedingly delighted, they all sported and reveled, drinking sweet madhumādhvī wine,"
 
@@ -56,7 +56,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It sets the tableau's mood.
 
-> खादन्त्यो विविधान्भक्ष्यान्विदशन्त्यः फलानि च। पुनश्च नाहुषो राजा मृगलिप्सुर्यदृच्छया ॥ ४ ॥
+> अथ दीर्घस्य कालस्य देवयानी नृपोत्तम। वनं तदेव निर्याता क्रीडार्थ वरवर्णिनी ॥ १ ॥
 
 **Translation:** "eating varied delicacies and biting into fruits. Meanwhile, King Yayāti, son of Nahuṣa, eager for game, once more by chance —"
 
@@ -70,7 +70,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It brings him back.
 
-> तमेव देशं संप्राप्तो जलार्थी श्रमकर्शितः। ददर्श देवयानीं स शर्मिष्ठां ताश्च योषितः ॥ ५ ॥
+> अथ दीर्घस्य कालस्य देवयानी नृपोत्तम। वनं तदेव निर्याता क्रीडार्थ वरवर्णिनी ॥ १ ॥
 
 **Translation:** "— arrived at that very spot, seeking water and worn out by fatigue, and beheld Devayānī, Śarmiṣṭhā, and all those maidens."
 
@@ -100,7 +100,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It opens the tableau's hierarchy.
 
-> रूपेणाप्रतिमां तासां खीणां मध्ये वराङ्गनाम्। आसनाद्य ततः किंचिद्धिहीनां हेमभूषिताम् ॥ ७ ॥
+> पिबन्तीर्ललमानाश्च दिव्याभरणभूषिताः। आसनप्रवरे दिव्ये सर्वरन्नविभूषिते। उपविष्टां च दद्दशे देवयानीं शुचिस्मिताम् ॥ ६ ॥
 
 **Translation:** "matchless in beauty among all those women, a lovely lady; and seated slightly below her throne, adorned with gold,"
 
@@ -114,7 +114,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It places the second figure.
 
-> असुरेन्द्रसुतां चापि निषण्णां चारुहासिनीम्। ददर्श पादौं विप्रायाः संवहन्तीमनिन्दिताम् ॥ ८ ॥
+> पिबन्तीर्ललमानाश्च दिव्याभरणभूषिताः। आसनप्रवरे दिव्ये सर्वरन्नविभूषिते। उपविष्टां च दद्दशे देवयानीं शुचिस्मिताम् ॥ ६ ॥
 
 **Translation:** "he also saw the smiling, blameless daughter of the Asura king, seated and gently massaging the Brāhmaṇa maiden’s feet."
 
@@ -128,7 +128,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It completes the tableau's statement.
 
-> गायन्त्योऽथ प्रनृत्यन्त्यो वादयन्त्योऽथ भारत। दृष्टा ययातिमतुलं लञ्चयाऽवनताः स्थिताः ॥ ९ ॥
+> पिबन्तीर्ललमानाश्च दिव्याभरणभूषिताः। आसनप्रवरे दिव्ये सर्वरन्नविभूषिते। उपविष्टां च दद्दशे देवयानीं शुचिस्मिताम् ॥ ६ ॥
 
 **Translation:** "Singing, dancing, and playing music, O Bhārata, upon seeing matchless Yayāti they stood with heads bowed in modesty."
 
@@ -158,7 +158,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It elicits the identifications.
 
-> आख्यास्याम्यहमादत्स्व वचनं मे नराधिप। शुक्रो नामासुरगुरुः सुतां जानीहि तस्य माम् ॥ ११ ॥
+> द्वाभ्यां कन्यासहस्राभ्यां द्वे कन्ये परिवारिते। गोत्रे च नामनी चैव द्वयोः पृच्छम्यहं शुभे ॥ १० ॥
 
 **Translation:** "Devayānī said: ‘I shall tell you — hear my words, O lord of men. The preceptor of the Asuras is named Śukra; know me to be his daughter.'"
 
@@ -172,7 +172,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It names the first lady.
 
-> इयं च मे सखी दासी यत्राहं तत्र गामिनी। दुहिता दानवेन्द्रस्य शर्मिष्ठा वृषपर्वणः ॥ १२ ॥
+> द्वाभ्यां कन्यासहस्राभ्यां द्वे कन्ये परिवारिते। गोत्रे च नामनी चैव द्वयोः पृच्छम्यहं शुभे ॥ १० ॥
 
 **Translation:** "‘And this is my companion and maidservant, who follows me wherever I go — Śarmiṣṭhā, the daughter of Vṛṣaparvan, king of the Dānavas.’"
 
@@ -202,7 +202,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It opens the wonder-speech.
 
-> नैव देवी न गन्धर्वी न यक्षी न च किन्नरी। नैवंरूपा मया नारी दृष्टपूर्वा महीतले ॥ १४ ॥
+> कथं तु ते सखी दासी कन्येयं वरवर्णिनी। असुरेन्द्रसुता सुभ्रूः परं कौतूहलं हि मे ॥ १३ ॥
 
 **Translation:** "‘Neither goddess nor Gandharvī, neither Yakṣī nor Kinnarī — never before have I beheld on earth a woman of such beauty.’"
 
@@ -216,7 +216,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It measures her against every category.
 
-> श्रीरिवायतपद्माक्षी सर्वलक्षणशोभना। असुरेन्द्रसुता कन्या सर्वालङ्कारभूषिता ॥ १५ ॥
+> कथं तु ते सखी दासी कन्येयं वरवर्णिनी। असुरेन्द्रसुता सुभ्रूः परं कौतूहलं हि मे ॥ १३ ॥
 
 **Translation:** "‘Like Śrī herself with wide lotus eyes, graced with every auspicious mark, this daughter of the Asura lord shines with every ornament.’"
 
@@ -230,7 +230,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It peaks the wonder-speech's praise.
 
-> दैवेनोपहता सुभ्रूरुताहो तपसापि वा। अन्यथैषाऽनवद्याङ्गी दासी नेह भविष्यति ॥ १६ ॥
+> कथं तु ते सखी दासी कन्येयं वरवर्णिनी। असुरेन्द्रसुता सुभ्रूः परं कौतूहलं हि मे ॥ १३ ॥
 
 **Translation:** "‘Struck by destiny, is this lovely-browed maiden — or else by ascetic power? Otherwise this faultless-limbed girl would never be a maid here.’"
 
@@ -244,7 +244,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It poses the causal question.
 
-> अस्या रूपेण ते रूपं न किंचित्सदृशं भवेत्। पुरा दुश्वरितेनेयं तव दासी भवत्यहो ॥ १७ ॥
+> कथं तु ते सखी दासी कन्येयं वरवर्णिनी। असुरेन्द्रसुता सुभ्रूः परं कौतूहलं हि मे ॥ १३ ॥
 
 **Translation:** "‘Your beauty cannot in the least compare with hers; alas, through some past misdeed she has become your maid!’"
 
@@ -274,7 +274,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It closes his causal inquiry.
 
-> राजवद्रूपवेषौं ते ब्राह्मीं वाचं बिभर्षि च। को नाम त्वं कुतश्चासि कस्य पुत्रश्च शंस मे ॥ १९ ॥
+> सर्व एव नरश्रेष्ठ विधानमनुवर्तते। विधानविहितं मत्वा मा विचित्राः कथाःकृथाः ॥ १८ ॥
 
 **Translation:** "‘Your form and attire are like a king’s, yet you speak brāhmaṇic speech. Who are you by name, whence do you come, and whose son are you? Tell me.’"
 
@@ -288,7 +288,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **Significance:** It elicits his identification.
 
-> ब्रह्मचर्येण वेदो मे कृत्त्रः श्रुतिपथं गतः। राजाहं राजपुत्रश्च ययातिरिति विश्रुतः ॥ २० ॥
+> सर्व एव नरश्रेष्ठ विधानमनुवर्तते। विधानविहितं मत्वा मा विचित्राः कथाःकृथाः ॥ १८ ॥
 
 **Translation:** "Yayāti said: ‘Through brahmacarya the entire Veda has entered my ears. I am a king and a king’s son, famed by the name Yayāti.’"
 

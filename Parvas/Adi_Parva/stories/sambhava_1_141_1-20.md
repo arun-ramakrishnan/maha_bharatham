@@ -22,7 +22,7 @@ Vaiśampāyana said: approaching Drupada, the valiant son of Bharadvāja address
 
 **Word-by-word:** ततो द्वुपदमासाद्य भारद्धाजः प्रतापवान् (Vaiśaṃpāyana said: Approaching Drupada) · अब्रवीत्पार्थिवं राजन्सखायं विन्द्धि मामिह (the valiant son of Bharadvāja addressed the king: “O monarch, know me here as your friend.)
 
-> इत्येवमुक्तः सख्या स प्रीतिपूर्वं जनेश्वरः। भारद्धाजेन पाञ्चाल्यो नामृष्यत वचोऽस्य तत् ॥ २ ॥
+> ततो द्वुपदमासाद्य भारद्धाजः प्रतापवान्। अब्रवीत्पार्थिवं राजन्सखायं विन्द्धि मामिह ॥ १ ॥
 
 **Translation:** Addressed thus in affection by his former friend, the son of Bharadvāja, that lord of men, the Pāñcāla king, could not endure those words of his.
 
@@ -30,7 +30,7 @@ Vaiśampāyana said: approaching Drupada, the valiant son of Bharadvāja address
 
 **Word-by-word:** इत्येवमुक्तः सख्या स प्रीतिपूर्वं जनेश्वरः (Addressed thus in affection by his former friend, the son of Bharadvāja) · भारद्धाजेन पाञ्चाल्यो नामृष्यत वचोऽस्य तत् (that lord of men, the Pāñcāla king, could not endure those words of his.)
 
-> स क्रोधामर्षजिह्यभ्रूः कषायीकृतलोचनः। ऐश्वर्यमदसंपन्नो द्रोणं राजाऽब्रवीदिदम् ॥ ३ ॥
+> ततो द्वुपदमासाद्य भारद्धाजः प्रतापवान्। अब्रवीत्पार्थिवं राजन्सखायं विन्द्धि मामिह ॥ १ ॥
 
 **Translation:** With brows knitted in wrath and indignation, his eyes reddened with anger, and intoxicated by the pride of sovereignty, the king spoke thus to Droṇa:
 
@@ -56,7 +56,7 @@ Drupada said: unformed is this intellect of yours, scarcely proper, that you add
 
 **Word-by-word:** अकृतेयं तव प्रज्ञा ब्रह्मन्नातिसमञ्जसा (Drupada said: “Unformed is this intellect of yours, O Brahmin) · यन्मां ब्रवीषि प्रसभं सखा तेऽहमिति द्विज (and scarcely proper, that you address me so presumptuously, saying ‘I am your friend,’ O twice-born.)
 
-> न हि राज्ञामुदीर्णानामेवंभूतैनरैः क्वचित्। सख्यं भवति मन्दात्मञ्श्रिया हीनैर्धनच्युतैः ॥ ५ ॥
+> अकृतेयं तव प्रज्ञा ब्रह्मन्नातिसमञ्जसा। यन्मां ब्रवीषि प्रसभं सखा तेऽहमिति द्विज ॥ ४ ॥
 
 **Translation:** Never indeed do exalted kings form friendship with men of your sort, O dull-witted one—men bereft of splendor and fallen from wealth.”
 
@@ -64,7 +64,7 @@ Drupada said: unformed is this intellect of yours, scarcely proper, that you add
 
 **Word-by-word:** न हि राज्ञामुदीर्णानामेवंभूतैनरैः क्वचित् (Never indeed do exalted kings form friendship with men of your sort) · सख्यं भवति मन्दात्मञ्श्रिया हीनैर्धनच्युतैः (O dull-witted one—men bereft of splendor and fallen from wealth.)
 
-> सौहदान्यपि जीर्यन्ते कालेन परिजीर्यतः। सौहदं मे त्वया ह्यासीत्पूर्व सामर्थ्यबन्धनम् ॥ ६ ॥
+> अकृतेयं तव प्रज्ञा ब्रह्मन्नातिसमञ्जसा। यन्मां ब्रवीषि प्रसभं सखा तेऽहमिति द्विज ॥ ४ ॥
 
 **Translation:** “Even friendships grow worn out by time for one who wears away; my friendship with you in former days was bound by mutual utility.
 
@@ -72,7 +72,7 @@ Drupada said: unformed is this intellect of yours, scarcely proper, that you add
 
 **Word-by-word:** सौहदान्यपि जीर्यन्ते कालेन परिजीर्यतः (Even friendships grow worn out by time for one who wears away) · सौहदं मे त्वया ह्यासीत्पूर्व सामर्थ्यबन्धनम् (my friendship with you in former days was bound by mutual utility.)
 
-> न सख्यमजरं लोके हदि तिष्ठति कस्यचित्। कामश्चैतन्नाशयति क्रोधो वैनं रहत्युत ॥ ७ ॥
+> अकृतेयं तव प्रज्ञा ब्रह्मन्नातिसमञ्जसा। यन्मां ब्रवीषि प्रसभं सखा तेऽहमिति द्विज ॥ ४ ॥
 
 **Translation:** No ageless friendship abides in anyone’s heart in this world; desire destroys it, or else anger tears it away.
 
@@ -98,7 +98,7 @@ Do not thus cling to a worn-out friendship — cast it aside; my friendship with
 
 **Word-by-word:** मैवं जीर्णमुपास्स्व त्वं सख्यं भवदुपाधिकृत् (Do not thus cling to a worn-out friendship—cast it aside; my friendship with you) · आसीत्सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम् (O best of twice-born, was grounded in purpose.)
 
-> न दरिद्रो वसुमतो नाविद्धान्विदुषः सखा। न शूरस्य सखा क्लीबः सखिपूर्व किमिष्यते ॥ ९ ॥
+> मैवं जीर्णमुपास्स्व त्वं सख्यं भवदुपाधिकृत्। आसीत्सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम् ॥ ८ ॥
 
 **Translation:** A pauper is no friend to a wealthy man, nor an unlearned man to a scholar, nor a coward to a hero; why then do you desire a former friendship?
 
@@ -106,7 +106,7 @@ Do not thus cling to a worn-out friendship — cast it aside; my friendship with
 
 **Word-by-word:** न दरिद्रो वसुमतो नाविद्धान्विदुषः सखा (A pauper is no friend to a wealthy man, nor an unlearned man to a scholar) · न शूरस्य सखा क्लीबः सखिपूर्व किमिष्यते (nor a coward to a hero; why then do you desire a former friendship?)
 
-> ययोरेव समं वित्तं ययोरेव समं श्रुतम्। तयोर्विवाहः सख्यं च न तु पुष्टविपुष्टयोः ॥ १० ॥
+> मैवं जीर्णमुपास्स्व त्वं सख्यं भवदुपाधिकृत्। आसीत्सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम् ॥ ८ ॥
 
 **Translation:** Only between those whose wealth is equal and whose learning is equal can marriage and friendship exist— never between the thriving and the destitute.”
 
@@ -114,7 +114,7 @@ Do not thus cling to a worn-out friendship — cast it aside; my friendship with
 
 **Word-by-word:** ययोरेव समं वित्तं ययोरेव समं श्रुतम् · तयोर्विवाहः सख्यं च न तु पुष्टविपुष्टयोः (Only between those whose wealth is equal and whose learning is equal can marriage and friendship exist— never between the thriving and the destitute.)
 
-> नाश्रोत्रियः श्रोत्रियस्य नारथी रथिनः सखा। नाराजा पार्थिवस्यापि सखिपूर्वं किमिष्यते ॥ ११ ॥
+> मैवं जीर्णमुपास्स्व त्वं सख्यं भवदुपाधिकृत्। आसीत्सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम् ॥ ८ ॥
 
 **Translation:** “One unversed in the Veda is no friend to a Vedic scholar, nor a foot-soldier to a chariot-warrior, nor a non-king to a monarch; why then do you desire a former friendship?”
 
@@ -140,7 +140,7 @@ Vaiśampāyana said: spoken to thus, the valiant Bharadvāja-son reflected for a
 
 **Word-by-word:** मुहूर्त चिन्तयित्वा तु मन्युनाऽभिपरिप्युतः (Vaiśaṃpāyana said: Spoken to thus by Drupada, the valiant son of Bharadvāja reflected for a moment, overwhelmed with righteous indignation.)
 
-> स विनिश्चित्य मनसा पाञ्चाल्यं प्रतिबुद्धिमान्। शिष्यैः परिवृतः श्रीमान्पुत्रेण सहितस्तथा ॥ १३ ॥
+> मुहूर्त चिन्तयित्वा तु मन्युनाऽभिपरिप्युतः ॥ १२ ॥
 
 **Translation:** Having firmly resolved in his mind regarding the Pāñcāla king, that keen-minded, illustrious sage, accompanied by his pupils and his son,
 
@@ -148,7 +148,7 @@ Vaiśampāyana said: spoken to thus, the valiant Bharadvāja-son reflected for a
 
 **Word-by-word:** स विनिश्चित्य मनसा पाञ्चाल्यं प्रतिबुद्धिमान् (Having firmly resolved in his mind regarding the Pāñcāla king, that keen-minded) · शिष्यैः परिवृतः श्रीमान्पुत्रेण सहितस्तथा (illustrious sage, accompanied by his pupils and his son,)
 
-> जगाम कुरुमुख्यानां नागरं नागसाह्लयम्। तां प्रतिज्ञां प्रतिज्ञाय यां कर्ता नचिरादिव ॥ १४ ॥
+> मुहूर्त चिन्तयित्वा तु मन्युनाऽभिपरिप्युतः ॥ १२ ॥
 
 **Translation:** journeyed to the city of the foremost Kurus, named after the elephant (Hastināpura), having sworn that vow which he would fulfill before long.
 
@@ -156,7 +156,7 @@ Vaiśampāyana said: spoken to thus, the valiant Bharadvāja-son reflected for a
 
 **Word-by-word:** जगाम कुरुमुख्यानां नागरं नागसाह्लयम् (journeyed to the city of the foremost Kurus) · तां प्रतिज्ञां प्रतिज्ञाय यां कर्ता नचिरादिव (named after the elephant (Hastināpura), having sworn that vow which he would fulfill before long.)
 
-> स नागपुरमागम्य गौतमस्य निवेशने। भारद्धाजोऽवसत्तत्र प्रच्छन्नं द्विजसत्तमः ॥ १५ ॥
+> मुहूर्त चिन्तयित्वा तु मन्युनाऽभिपरिप्युतः ॥ १२ ॥
 
 **Translation:** Arriving at Nāgapura, the foremost of twice-born, the son of Bharadvāja, dwelt there incognito in the house of Gautama (Kṛpa).
 
@@ -182,7 +182,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **Word-by-word:** ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः (Then his son (Aśvatthāman), the mighty one) · अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः (instructed the Pārthas in weapons right after Kṛpa, and the people did not recognize who he was.)
 
-> एवं स तत्र गूढात्मा कंचित्कालमुवास ह। कुमारास्त्वथ निष्क्रम्य समेता गजसाह्वयात् ॥ १७ ॥
+> ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः। अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः ॥ १६ ॥
 
 **Translation:** Thus he dwelt there for some time with his identity concealed. Meanwhile, the young princes came forth together from Gajasāhvaya (Hastināpura).
 
@@ -190,7 +190,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **Word-by-word:** एवं स तत्र गूढात्मा कंचित्कालमुवास ह (Thus he dwelt there for some time with his identity concealed. Meanwhile) · कुमारास्त्वथ निष्क्रम्य समेता गजसाह्वयात् (the young princes came forth together from Gajasāhvaya (Hastināpura).)
 
-> क्रीडन्तो वीटया तत्र वीराः पर्यचरन्मुदा। तेषां संक्रीडमानानामुदपानेऽङ्गुलीयकम् ॥ १८ ॥
+> ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः। अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः ॥ १६ ॥
 
 **Translation:** Playing joyfully with a wooden ball ( vīṭā ), those heroic youths roamed about there; and as they played together, a signet ring fell into a well—
 
@@ -198,7 +198,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **Word-by-word:** क्रीडन्तो वीटया तत्र वीराः पर्यचरन्मुदा (Playing joyfully with a wooden ball ( vīṭā ), those heroic youths roamed about there) · तेषां संक्रीडमानानामुदपानेऽङ्गुलीयकम् (and as they played together, a signet ring fell into a well—)
 
-> पपात धर्मपुत्रस्य वीटा तत्रैव चापतत्। गर्ताम्बुना प्रतिच्छन्नं तारारूपमिवाम्बरे ॥ १९ ॥
+> ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः। अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः ॥ १६ ॥
 
 **Translation:** the ring of the son of Dharma (Yudhiṣṭhira), and the ball ( vīṭā ) fell into that very same well, concealed by the deep water of the pit like a star’s form in the sky.
 
@@ -206,7 +206,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **Word-by-word:** पपात धर्मपुत्रस्य वीटा तत्रैव चापतत् (the ring of the son of Dharma (Yudhiṣṭhira)) · गर्ताम्बुना प्रतिच्छन्नं तारारूपमिवाम्बरे (and the ball ( vīṭā ) fell into that very same well, concealed by the deep water of the pit like a star’s form in the sky.)
 
-> दृष्ट्रा चैते कुमाराश्च तं यत्नात्पर्यवारयन्। ततस्ते यत्नमातिष्ठन्वीटामुद्धर्तुमादृताः। न च ते प्रत्यपद्यन्त कर्म वीटोपलब्धये ॥ २० ॥
+> ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः। अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः ॥ १६ ॥
 
 **Translation:** Seeing this, those princes crowded eagerly around the well. Then they strove earnestly to retrieve the ball, yet they could devise no means to recover it.
 

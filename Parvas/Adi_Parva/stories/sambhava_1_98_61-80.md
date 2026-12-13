@@ -28,7 +28,7 @@
 
 **Significance:** It grounds the claim in the boy's visible sameness (cf. 1.97.13).
 
-> सरसीवामलेऽऽत्मानं द्वितीयं पश्य ते सुतम्। सरसीवामले सोमं प्रेक्षात्मानं त्वमात्मनि ॥ ६२ ॥
+> एको भूत्वा द्विधा भूत इति वादः प्रवर्तते। त्वदङ्गेभ्यः प्रसूतोऽयं पुरुषात्पुरुषः परः ॥ ६१ ॥
 
 **Translation:** "'As in a crystal-clear lake, behold in thy son a second self; as one sees the moon in a stainless pool, behold thy own self in thyself!'"
 
@@ -42,7 +42,7 @@
 
 **Significance:** It turns resemblance (1.97.13) into philosophy of the second self.
 
-> यथाचाहवनीयोऽग्निगार्हपत्यात्प्रणीयते। एवं त्वत्तः प्रणीतोऽयं त्वमेकः सन्द्धिधा कृतः ॥ ६३ ॥
+> एको भूत्वा द्विधा भूत इति वादः प्रवर्तते। त्वदङ्गेभ्यः प्रसूतोऽयं पुरुषात्पुरुषः परः ॥ ६१ ॥
 
 **Translation:** "'Even as the sacrificial Āhavanīya fire is led forth from the domestic Gārhapatya hearth, so has this child been brought forth from thee — thou thyself, being one, made twofold.'"
 
@@ -56,7 +56,7 @@
 
 **Significance:** It seals the likeness-argument with the Vedic hearth-pair.
 
-> मृगापकृष्टेन हि वै मृगयां परिधावता। अहमासादिता राजन्कुमारी पितुराश्रमे ॥ ६४ ॥
+> एको भूत्वा द्विधा भूत इति वादः प्रवर्तते। त्वदङ्गेभ्यः प्रसूतोऽयं पुरुषात्पुरुषः परः ॥ ६१ ॥
 
 **Translation:** "'Drawn far afield by a deer while coursing in the chase, thou didst come upon me, O king, a maiden in my father's hermitage.'"
 
@@ -86,7 +86,7 @@
 
 **Significance:** It introduces Menakā within the apsaras hierarchy.
 
-> तासां वै मेनका नाम ब्रह्मयोनिर्वराप्सराः। दिवः संप्राप्य जगतीं विश्वामित्रादजीजनत् ॥ ६६ ॥
+> उर्वशी पूर्वचित्ति्च सहजन्या च मेनका। विश्वाची च घृताची च षडेवाप्सरसां वराः ॥ ६५ ॥
 
 **Translation:** "'Among them, the foremost Apsaras named Menakā, sprung from Brahmā, descended from heaven to earth and conceived me from Viśvāmitra.'"
 
@@ -100,7 +100,7 @@
 
 **Significance:** It names her parents and the descent that made her.
 
-> श्रीमानृषिर्धर्मपरो वैश्वानर इवापरः। १ ब्रह्मयोनिः कुशो नाम विश्वामित्रपितामहः ॥ ६७ ॥
+> उर्वशी पूर्वचित्ति्च सहजन्या च मेनका। विश्वाची च घृताची च षडेवाप्सरसां वराः ॥ ६५ ॥
 
 **Translation:** "'A glorious sage devoted to Dharma, like a second Vaiśvānara fire, sprung from Brahmā and named Kuśa, was the grandfather of Viśvāmitra.'"
 
@@ -114,7 +114,7 @@
 
 **Significance:** It anchors Viśvāmitra in the Kuśa line.
 
-> कुशस्य पुत्रो बलवान्कुशनाभश्च धार्मिकः। गाधिस्तस्य सुतो राजन्विश्वामित्रस्तु गाधिजः ॥ ६८ ॥
+> उर्वशी पूर्वचित्ति्च सहजन्या च मेनका। विश्वाची च घृताची च षडेवाप्सरसां वराः ॥ ६५ ॥
 
 **Translation:** "'Kuśa's son was the mighty and righteous Kuśanābha; Gādhi was his son, O king, and Viśvāmitra was born of Gādhi.'"
 
@@ -144,7 +144,7 @@
 
 **Significance:** It fixes the abandonment's site.
 
-> परित्यज्य च मां याता परात्मजमिवासती। पक्षिणः पुण्यवन्तस्ते सहिता धर्मतस्तदा ॥ ७० ॥
+> एवंविधो मम पिता मेनका जननी वरा। सा मां हिमवतः पृष्ठे सुषुवे मेनकाऽप्सराः ॥ ६९ ॥
 
 **Translation:** "'and casting me aside as though I were another's child, the heartless woman departed. Then those meritorious birds, gathering together in righteousness,'"
 
@@ -158,7 +158,7 @@
 
 **Significance:** It introduces the bird-guardianship renamed at v.71.
 
-> पक्षैस्तैरभिगुप्ता च तस्मादस्मि शकुन्तला। ततोऽहमृषिणा दृष्टा काश्यपेन महात्मना ॥ ७१ ॥
+> एवंविधो मम पिता मेनका जननी वरा। सा मां हिमवतः पृष्ठे सुषुवे मेनकाऽप्सराः ॥ ६९ ॥
 
 **Translation:** "'sheltered me beneath their wings, and for that reason am I called Śakuntalā. Then was I beheld by the great-souled sage Kāśyapa.'"
 
@@ -172,7 +172,7 @@
 
 **Significance:** It bridges bird-shelter and sage-adoption.
 
-> जलार्थमग्निहोत्रस्य गतं दृष्टा तु पक्षिणः। न्यासभूतामिव मुनेः प्रददुर्मा दयावतः ॥ ७२ ॥
+> एवंविधो मम पिता मेनका जननी वरा। सा मां हिमवतः पृष्ठे सुषुवे मेनकाऽप्सराः ॥ ६९ ॥
 
 **Translation:** "'Seeing him approach to fetch water for his Agnihotra sacrifice, those birds entrusted me, like a sacred deposit, to the compassionate sage.'"
 
@@ -186,7 +186,7 @@
 
 **Significance:** It restores the custody-chain her claim depends on.
 
-> कण्वस्त्वालोक्य मां प्रीतो हसन्तीति हविर्भुजः। स माऽरणिमिवादाय स्वमाश्रममुपागमत् ॥ ७३ ॥
+> एवंविधो मम पिता मेनका जननी वरा। सा मां हिमवतः पृष्ठे सुषुवे मेनकाऽप्सराः ॥ ६९ ॥
 
 **Translation:** "'Beholding me smiling, Kaṇva was filled with delight; taking me up like the kindling-wood of the sacrificial fire, he returned to his own hermitage.'"
 
@@ -200,7 +200,7 @@
 
 **Significance:** It brings her to the hermitage that will raise her.
 
-> सा वै संभाविता राजनुक्रोशान्महर्षिणा। तेनैव स्वसुतेवाहं राजन्वै वरवर्णिनी ॥ ७४ ॥
+> एवंविधो मम पिता मेनका जननी वरा। सा मां हिमवतः पृष्ठे सुषुवे मेनकाऽप्सराः ॥ ६९ ॥
 
 **Translation:** "'Thus was I honoured and cherished out of compassion by that great seer, O king; and by him was I raised as his own daughter, fair of form, O monarch.'"
 
@@ -230,7 +230,7 @@
 
 **Significance:** It returns the narrative to the meeting (1.92).
 
-> आश्रमे पर्णशालायां कुमारीं विजने तदा। धात्रा प्रचोदितां शून्ये पित्रा विरहितां मिथः ॥ ७६ ॥
+> विश्वामित्रसुता चाहं वर्धिता मुनिना नृप। यौवने वर्तमानां च दृष्टवानसि मां नृप ॥ ७५ ॥
 
 **Translation:** "'in that lonely leaf-hut of the hermitage, a maiden impelled by Destiny, left alone in private without her father — me didst thou find,'"
 
@@ -244,7 +244,7 @@
 
 **Significance:** It restages 1.92.1–3's empty hermitage from her side.
 
-> वाग्भिस्त्वं सूनृताभिर्मामपत्यार्थमचूचुदः। अकार्षीस्त्वाश्रमे वासं धर्मकामार्थनिश्चितम् ॥ ७७ ॥
+> विश्वामित्रसुता चाहं वर्धिता मुनिना नृप। यौवने वर्तमानां च दृष्टवानसि मां नृप ॥ ७५ ॥
 
 **Translation:** "'and with sweet and truthful words didst thou urge me for the sake of offspring, making thy sojourn in the hermitage fixed upon righteousness, love, and purpose.'"
 
@@ -258,7 +258,7 @@
 
 **Significance:** It fixes intent: offspring, dharma-kāma-artha — the trivarga he will deny (1.97.32).
 
-> गान्धर्वेण विवाहेन विधिना पाणिमग्रहीः। साऽहं कुलं च शीलं च सत्यवादित्वमात्मनः ॥ ७८ ॥
+> विश्वामित्रसुता चाहं वर्धिता मुनिना नृप। यौवने वर्तमानां च दृष्टवानसि मां नृप ॥ ७५ ॥
 
 **Translation:** "'By the gāndharva rite of marriage didst thou duly take my hand. Such as I am, holding foremost my lineage, my virtue, my truthfulness,'"
 
@@ -272,7 +272,7 @@
 
 **Significance:** It suspends her self-description into the refuge-plea (vv.79–80).
 
-> स्वधर्मं च पुरस्कृत्य त्वामद्य शरणं गता। तस्मान्नार्हसि संश्रुत्य तथेति वितथं वचः ॥ ७९ ॥
+> विश्वामित्रसुता चाहं वर्धिता मुनिना नृप। यौवने वर्तमानां च दृष्टवानसि मां नृप ॥ ७५ ॥
 
 **Translation:** "'and my own sacred duty, I have come to thee today for refuge. Therefore, having pledged "So be it," thou oughtest not to make thy word false,'"
 
@@ -286,7 +286,7 @@
 
 **Significance:** It cites his assent (*tathā iti*, 1.94.30) against his denial.
 
-> स्वधर्मं पृष्ठतः कृत्वा परित्यक्तुमुपस्थिताम्। त्वन्नाथां लोकनाथस्त्वं नार्हसि त्वमनागसम् ॥ ८० ॥
+> विश्वामित्रसुता चाहं वर्धिता मुनिना नृप। यौवने वर्तमानां च दृष्टवानसि मां नृप ॥ ७५ ॥
 
 **Translation:** "'nor, casting thy own duty behind thy back, abandon her who stands before thee — thou who art the lord of the world oughtest not forsake the blameless woman whose sole lord art thou!'"
 

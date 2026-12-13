@@ -32,7 +32,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It announces the epic's subject in one sentence: the Pāṇḍava–Kaurava conflict.
 
-> गुरवे प्राङ्गमस्कृत्य मनोबुद्द्धिसमाधिभिः। संपूज्य च द्विजान्सर्वांस्तथान्यान्विदुषो जनान्
+> शृणु राजन्यथा वीरा भ्रातरः पञ्च पाण्डवाः। विरोधमन्वगच्छन्त धार्तराष्टर्दुरात्मभिः ॥ १ ॥
 
 **Translation:** "Having first bowed to my preceptor with mind, intellect, and concentrated absorption, and having honored all the twice-born and the other learned men:"
 
@@ -46,9 +46,9 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It frames the recital as a sacred act, not entertainment.
 
-> [Kumbhakonam Vulgate only]
+> शृणु राजन्यथा वीरा भ्रातरः पञ्च पाण्डवाः। विरोधमन्वगच्छन्त धार्तराष्टर्दुरात्मभिः ॥ १ ॥
 >
-> महर्षॅर्विश्रुतस्येह सर्वलोकेषु धीमतः। प्रवक्ष्यामि मतं कृत्त्रं व्यासस्यामिततेजसः
+> शृणु राजन्यथा वीरा भ्रातरः पञ्च पाण्डवाः। विरोधमन्वगच्छन्त धार्तराष्टर्दुरात्मभिः ॥ १ ॥
 
 **Translation:** "I shall proclaim the entire vision of this wise great seer of boundless splendor, renowned throughout all the worlds—Vyāsa."
 
@@ -62,7 +62,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It marks the store note: this verse is "Kumbhakonam Vulgate only", a recension difference.
 
-> श्रोतुं पात्रं च राजंस्वं प्राप्येमां भारतीं कथाम्। गुरोर्वकत्रपरिस्पन्दो मनः प्रोत्साहतीव मे
+> शृणु राजन्यथा वीरा भ्रातरः पञ्च पाण्डवाः। विरोधमन्वगच्छन्त धार्तराष्टर्दुरात्मभिः ॥ १ ॥
 
 **Translation:** "Having found in you, O king, a worthy vessel to hear this Bhārata narrative, the stirring of my preceptor's lips urges my mind onward, as it were."
 
@@ -76,7 +76,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It joins listener and speaker as vessels of the same tradition.
 
-> शृणु राजन्यथा भेदः कुरुपाण्डवयोरभूत्। राज्यारथें द्यूतसंभूतो वनवासस्तथैव च
+> शृणु राजन्यथा वीरा भ्रातरः पञ्च पाण्डवाः। विरोधमन्वगच्छन्त धार्तराष्टर्दुरात्मभिः ॥ १ ॥
 
 **Translation:** "Hear, O king, how the dissension between the Kurus and the Pāṇḍavas arose for the sake of the kingdom, born of the dice game, as well as their exile in the forest."
 
@@ -90,7 +90,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It names the dice game as the pivot of the whole war.
 
-> यथा च युद्धमभवत्पृथिवीक्षयकारकम्। त्तेऽहं कथयिष्यामि पृच्छते भरतर्षभ
+> शृणु राजन्यथा वीरा भ्रातरः पञ्च पाण्डवाः। विरोधमन्वगच्छन्त धार्तराष्टर्दुरात्मभिः ॥ १ ॥
 
 **Translation:** "And how that great war took place, causing the destruction of the earth—all that I shall narrate to you as you ask, O bull among the Bhāratas."
 
@@ -120,7 +120,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It establishes the Pāṇḍavas' excellence, the cause of envy.
 
-> तांस्तथा सत्ववीर्यौजः संपन्नान्यौरसंमतान्। नामृष्यन्कुरवो दृष्ट्या पाण्डवातश्रीयशोभृततः
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "Seeing those Pāṇḍavas thus endowed with fortitude, vigor, and vitality, esteemed by the citizens and bearing fortune and renown, the Kurus could not endure it."
 
@@ -134,7 +134,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It motivates every plot that follows.
 
-> ततो दुर्योधनः क्रूरः कर्णश्च सहसौबलः। तेषां निग्रहनिर्वासान्विविधांस्ते समारभन्
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "Then cruel Duryodhana, together with Karṇa and the son of Subala, began devising various plots for their capture and banishment."
 
@@ -148,7 +148,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It introduces the epic's antagonists as a group.
 
-> । ततो दुर्योधनः क्रूरः कुलिङ्गस्य मते स्थितः। पाण्डवान्विविधोपायै राज्यहेतोरपीडयत्
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "Then cruel Duryodhana, adopting the reckless temper of the kuliṅga bird, tormented the Pāṇḍavas by diverse stratagems for the sake of the kingdom."
 
@@ -162,7 +162,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It restates the motive: the kingdom.
 
-> ददावथ विषं पापो भीमाय धृतराष्ट्रजः। जरयामास तद्वीरः सहान्नेन वृकोदरः
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "Then the wicked son of Dhṛtarāṣṭra gave poison to Bhīma; yet the heroic Vṛkodara digested it together with his food."
 
@@ -176,7 +176,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It establishes Bhīma's near-invulnerability, which will matter in the war.
 
-> प्रमाणकोट्यां संसुप्तं पुनर्बद्धा वृकोदरम्। तोयेषु भीमं गङ्गायाः प्रक्षिप्य पुरमाब्रजत्
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "Again, binding Vṛkodara while he lay fast asleep at Pramāṇakoṭi, he cast Bhīma into the waters of the Gaṅgā and returned to the city."
 
@@ -190,7 +190,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It is the second of the three "indestructibility" episodes.
 
-> यदा विबुद्धः कौन्तेयस्तदा संछिद्य बन्धनम्। उदतिष्ठन्महाबाहुर्भीमसेनो गतव्यथः
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "When the son of Kuntī awoke, he snapped his bonds and rose up, mighty-armed Bhīmasena, free from all pain."
 
@@ -204,7 +204,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It proves destiny's protection, the theme the next verses make explicit.
 
-> आशीविषैः कृष्णसपैः सुप्तं चैनमदंशयत्। सर्वेष्वेवाङ्गदेशेषु न ममार स शत्रुहा
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "He also caused him to be bitten while asleep on every part of his body by venomous black serpents; yet that slayer of foes did not die."
 
@@ -218,7 +218,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It completes the triad of failed murders and sets up the lac house.
 
-> तेषां तु विप्रकारेषु तेषु तेषु महामतिः। मोक्षणे प्रतिकारे च विदुरोऽवहितोऽभवत्
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "And in every one of those hostile machinations against them, the high-minded Vidura remained ever vigilant in delivering them and countering the plots."
 
@@ -232,7 +232,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It establishes Vidura's role: the ethical conscience of the court.
 
-> स्वर्गस्थो जीवलोकस्य यथा शक्रः सुखावहः। पाण्डवानां तथा नित्यं विदुरोऽपि सुखावहः
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "Just as Śakra dwelling in heaven brings happiness to the world of the living, so did Vidura ever bring happiness to the Pāṇḍavas."
 
@@ -246,7 +246,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It exalts Vidura beyond his official low status (son of a servant woman).
 
-> यदा तु विविधोपायैः संवृतैर्विवृतैरपि। नाशकद्धिनिहन्तुं तान्दैवभाव्यर्थरक्षितान्
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "When, despite diverse stratagems both secret and overt, he could not destroy them—protected as they were by destiny for a future purpose:"
 
@@ -260,7 +260,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It explains why the Pāṇḍavas survive: they are meant for something.
 
-> ततः संमन्त्रय सचिवर्वृषदुःशासनादिभिः। धृतराष्ट्रमनुज्ञाप्य जातुषं गृहमादिशत्
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "then, taking counsel with his ministers Vṛṣa, Duḥśāsana, and the rest, and obtaining Dhṛtarāṣṭra's consent, he ordered a house of lac to be built."
 
@@ -274,7 +274,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It begins the Vāraṇāvata episode, the Pāṇḍavas' first escape.
 
-> तत्र तान्वासयामास पाण्डवानमितौजसः। सुतप्रियैषी तात्राजा पाण्डवानम्बिकासुतः। ततो विवासयामास राज्यभोगबुभक्षया
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "There he arranged to lodge the Pāṇḍavas of boundless energy; seeking to please his son, the king, Ambikā's son, then sent the Pāṇḍavas away out of hunger for royal enjoyment."
 
@@ -288,7 +288,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **Significance:** It blames Dhṛtarāṣṭra's desire, not only Duryodhana's malice.
 
-> ते प्रातिष्ठन्त सहिता नगरान्नागसाह्वयात्। प्रस्थाने चाभवन्मन्त्री क्षत्ता तेषां महात्मनाम्
+> मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्। नचिरादेव विद्धांसो वेदे धनुषि चाभवन् ॥ ७ ॥
 
 **Translation:** "They set out together from the city named after the elephant; and at their departure Kṣattṛ served as the counselor of those great-souled princes."
 

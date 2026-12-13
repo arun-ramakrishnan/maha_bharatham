@@ -28,7 +28,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It opens the borrowed millennium with restoration, not theft.
 
-> यथाकामं यथोत्साहं यथाकालं यथासुखम्। धर्माविरु्धं राजेन्द्रो यथा भवति सोऽन्वभूत् ॥ २ ॥
+> पौरवेणाथ वयसा ययातिर्नहुषात्मजः। रूपयौवनसंपन्नः कुमारः समपद्यत। प्रीतियुक्तो नृपश्रेष्ठश्चचार विषयान्प्रियान् ॥ १ ॥
 
 **Translation:** "according to desire, vigor, season, and delight—never opposed to dharma, that foremost of kings experienced them as was fitting."
 
@@ -42,7 +42,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It establishes the thousand years as regulated enjoyment, which makes the coming renunciation a discovery, not a collapse.
 
-> देवानतर्पयद्यजैः श्राद्धैस्तद्धत्पितृनपि। दीनाननुग्रहैरिष्टैः कामैश्च द्विजसत्तमान् ॥ ३ ॥
+> पौरवेणाथ वयसा ययातिर्नहुषात्मजः। रूपयौवनसंपन्नः कुमारः समपद्यत। प्रीतियुक्तो नृपश्रेष्ठश्चचार विषयान्प्रियान् ॥ १ ॥
 
 **Translation:** "He gratified the gods with sacrifices, the ancestors likewise with śrāddha rites, the destitute with welcome favors, and the best of Brāhmaṇas with their desires;"
 
@@ -56,7 +56,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It frames enjoyment as royal distribution, the dharma-obligation discharged in youth's costume.
 
-> अतिथीनन्नपानैश्च विशश्च परिपालनैः। आनृशंस्येन शूद्रांश्च दस्यून्सन्निग्रहेण च ॥ ४ ॥
+> पौरवेणाथ वयसा ययातिर्नहुषात्मजः। रूपयौवनसंपन्नः कुमारः समपद्यत। प्रीतियुक्तो नृपश्रेष्ठश्चचार विषयान्प्रियान् ॥ १ ॥
 
 **Translation:** "guests with food and drink, Vaiśyas with protection, Śūdras with non-cruelty, and robbers with due restraint."
 
@@ -86,7 +86,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It crowns the enjoyment phase: the loan has produced a perfect reign.
 
-> स राजा सिंहविक्रान्तो युवा विषयगोचरः। अविरोधेन धर्मस्य चचार सुखमुत्तमम् ॥ ६ ॥
+> धरमेण च प्रजाः सर्वा यथावदनुरञ्जयन्। ययातिः पालयामास साक्षादिन्द्र इवापरः ॥ ५ ॥
 
 **Translation:** "That lion-striding king, youthful and master of sense-objects, enjoyed supreme happiness without conflict with dharma."
 
@@ -100,7 +100,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It states the idyll at its fullest, just before satiation enters.
 
-> स संप्राप्य शुभान्कामांस्तृप्तः खिन्नश्च पार्थिवः। कालं वर्षसहस्रान्तं सस्मार मनुजाधिपः ॥ ७ ॥
+> धरमेण च प्रजाः सर्वा यथावदनुरञ्जयन्। ययातिः पालयामास साक्षादिन्द्र इवापरः ॥ ५ ॥
 
 **Translation:** "Having attained auspicious pleasures, that lord of men, both satiated and weary, remembered the time marking the end of the thousand years."
 
@@ -130,7 +130,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It makes the term's expiry a matter of calculation, not mood.
 
-> विश्वाच्या सहितो रेमे व्यभ्राजन्नन्दने वने। अलकायां स कालं तु मेरुशूङ्गे तथोत्तरे ॥ ९ ॥
+> परिसंख्याय कालज्ञः कलाः काष्ठाश्च वीर्यवान्। यौवनं प्राप्य राजर्षिः सहस्रपरिवत्सरान् ॥ ८ ॥
 
 **Translation:** "sported with Viśvācī and shone in the Nandana grove, spending his time in Alakā and on the northern summit of Mount Meru."
 
@@ -144,7 +144,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It exhausts place as well as time, preparing the return speech.
 
-> यदा स पश्यते कालं धर्मात्मा तं महीपतिः। पूर्णं मत्वा ततः कालं पूरुं पुत्रमुवाच ह ॥ १० ॥
+> परिसंख्याय कालज्ञः कलाः काष्ठाश्च वीर्यवान्। यौवनं प्राप्य राजर्षिः सहस्रपरिवत्सरान् ॥ ८ ॥
 
 **Translation:** "When that righteous monarch beheld the time fulfilled, knowing the term to be complete, he spoke to his son Pūru:"
 
@@ -174,7 +174,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It closes the loan's ledger before the doctrine that repudiates the borrowing.
 
-> न जातु कामः कामानामुपभोगेन शाम्यति। हविषा कृष्णवत्मेव भूय एवाभिवर्धते ॥ १२ ॥
+> ययातिरुवाच। यथाकामं यथोत्साहं यथाकालमरिन्दम। सेविता विषयाः पुत्र यौवनेन मया तव ॥ ११ ॥
 
 **Translation:** "Never is desire quenched by the enjoyment of desires; like fire with clarified butter, it only blazes up all the more."
 
@@ -188,7 +188,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It supplies the renunciation's central law, from which the return of youth follows.
 
-> यत्पृथिव्यां त्रीहियवं हिरण्यं पशवः स्रियः। एकस्यापि न पर्याप्तं तस्मात्तृष्णां परित्यजेत् ॥ १३ ॥
+> ययातिरुवाच। यथाकामं यथोत्साहं यथाकालमरिन्दम। सेविता विषयाः पुत्र यौवनेन मया तव ॥ ११ ॥
 
 **Translation:** "All the rice and barley on earth, all the gold, cattle, and women—even all this is not enough for a single man; therefore one should abandon craving."
 
@@ -218,7 +218,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It names craving a fatal disease, making renunciation treatment rather than mood.
 
-> पूर्ण वर्षसहस्रं मे विषयासक्तचेतसः। तथाप्यनुदिनं तृष्णा ममैतेष्वभिजायते ॥ १५ ॥
+> या दुस्त्यजा दुर्मतिभिर्या न जीर्यति जीर्यतः। योऽसौ प्राणान्तिको रोगस्तांतृष्णां त्यजतः सुखम् ॥ १४ ॥
 
 **Translation:** "A full thousand years have passed for me with my mind attached to sense-objects, yet day by day my craving for them still springs up anew."
 
@@ -232,7 +232,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It grounds the vow in the borrower's own record, not in abstract doctrine alone.
 
-> तस्मादेनामहं त्यक्त्वा ब्रह्मण्याधाय मानसम्। निर्द्रन्द्रो निर्ममो भूत्वा चरिष्यामि मृगैः सह ॥ १६ ॥
+> या दुस्त्यजा दुर्मतिभिर्या न जीर्यति जीर्यतः। योऽसौ प्राणान्तिको रोगस्तांतृष्णां त्यजतः सुखम् ॥ १४ ॥
 
 **Translation:** "Therefore, casting off this craving and fixing my mind upon Brahman, free from dualities and free from possessiveness, I shall wander in the forest with the deer."
 
@@ -262,7 +262,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It reverses the loan and adds the succession, setting up the objection.
 
-> प्रतिपेदे जरां राजा ययातिर्नाहुषस्तदा। यौवनं प्रतिपेदे च पूरुः स्वं पुनरात्मवान् ॥ १८ ॥
+> पूरो प्रीतोऽस्मि भ्रं ते गृहाणेदं स्वयौवनम्। १ राज्यं चेदं गृहाण त्वं यावदिच्छसि यौवनम्। तावद्दीर्घायुषा भुङ्ग त्वं हि मे प्रियकृत्सुतः ॥ १७ ॥
 
 **Translation:** "Vaiśampāyana said: Then King Yayāti, son of Nahuṣa, took back his old age, and self-possessed Pūru received back his own youth."
 
@@ -276,7 +276,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It closes the loan cleanly and leaves only the kingdom to dispute.
 
-> अभिषेक्तुकामं नृपतिं पूरं पुत्रं कनीयसम्। ब्राह्मणप्रमुखा वर्णा इदं वचनमब्रुवन् ॥ १९ ॥
+> पूरो प्रीतोऽस्मि भ्रं ते गृहाणेदं स्वयौवनम्। १ राज्यं चेदं गृहाण त्वं यावदिच्छसि यौवनम्। तावद्दीर्घायुषा भुङ्ग त्वं हि मे प्रियकृत्सुतः ॥ १७ ॥
 
 **Translation:** "When the king wished to consecrate his youngest son Pūru as monarch, the four orders led by the Brāhmaṇas spoke these words to him:"
 
@@ -290,7 +290,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **Significance:** It stages the succession dispute the rest of the chapter must answer.
 
-> कथं शुक्रस्य नप्तारं देवयान्याः सुतं प्रभो। ज्येष्ठं यदुमतिक्रम्य राज्यं पूरोः प्रयच्छसि ॥ २० ॥
+> पूरो प्रीतोऽस्मि भ्रं ते गृहाणेदं स्वयौवनम्। १ राज्यं चेदं गृहाण त्वं यावदिच्छसि यौवनम्। तावद्दीर्घायुषा भुङ्ग त्वं हि मे प्रियकृत्सुतः ॥ १७ ॥
 
 **Translation:** "How, O lord, can you pass over Yadu—your eldest son, the grandson of Śukra and child of Devayānī—and bestow the kingdom upon Pūru?"
 

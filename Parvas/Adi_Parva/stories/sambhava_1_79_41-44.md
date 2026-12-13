@@ -28,7 +28,7 @@ The settlement is enacted: having bestowed the kingdom on Pūru, the king, conse
 
 **Significance:** It converts the disputed succession of verses 21–40 into accomplished fact — Pūru reigns, Yayāti is a forest-dweller.
 
-> देवयान्या च सहितः शर्मिष्ठया च भारत। अकरोत्स वने राजा सभार्यस्तप उत्तमम् ॥ ४२ ॥
+> दत्वा च पूरवे राज्यं वनवासाय दीक्षितः। पुरात्स निर्ययौं राजा ब्राह्माणैस्तापसैः सह ॥ ४१ ॥
 
 **Translation:** "Accompanied by Devayānī and Śarmiṣṭhā, O Bhārata, the king performed supreme austerity in the forest together with his wives."
 
@@ -58,7 +58,7 @@ The settlement is enacted: having bestowed the kingdom on Pūru, the king, conse
 
 **Significance:** It converts the succession quarrel into sacred geography: the epic's known peoples are assigned their ancestry in five breaths.
 
-> पूरोस्तु पौरवो वंशो यत्र जातोऽसि पार्थिव। इदं वर्षसहस्राणि राज्यं कारयितुं वशी ॥ ४४ ॥
+> यदोस्तु यादवा जातास्तुर्वसोर्यवनाः स्मृताः। द्रुह्मोः सुतास्तु वै भोजा अनोस्तु म्लेच्छजातयः ॥ ४३ ॥
 
 **Translation:** "From Pūru sprang the Paurava lineage, in which you have been born, O lord of earth, self-controlled, to rule this kingdom for a thousand years."
 

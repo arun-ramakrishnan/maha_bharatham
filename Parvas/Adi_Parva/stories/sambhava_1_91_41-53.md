@@ -28,7 +28,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It adds the Atharvan strand (with v.42) to the tri-Vedic soundscape of 1.91.39–40.
 
-> अथर्ववेदप्रवराः पूगयज्ञियसामगाः। संहितामीरयन्ति स्म पदक्रमयुतां तु ते ॥ ४२ ॥
+> भारुण्डसामगीताभिरथर्वशिरसोद्गतैः। यतात्मभिः सुनियतैः शुशुभे स तदाश्रमः ॥ ४१ ॥
 
 **Translation:** "Foremost masters of the Atharvaveda and singers of the Pūgayajñiya Sāmans chanted the Saṃhitā complete with pada and krama recitations."
 
@@ -42,7 +42,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It extends the *pada-krama* discipline from Ṛgveda (1.91.39) to the Atharvan Saṃhitā.
 
-> शब्दसंस्कारसंयुक्तैर्ुवद्धिश्चापरैद्धिजैः। नादितः स बभौ श्रीमान्त्रह्मलोक इवापरः ॥ ४३ ॥
+> भारुण्डसामगीताभिरथर्वशिरसोद्गतैः। यतात्मभिः सुनियतैः शुशुभे स तदाश्रमः ॥ ४१ ॥
 
 **Translation:** "Resounding with other Brahmins speaking with perfected phonetic articulation, that illustrious hermitage shone like a second Brahmā-world,"
 
@@ -72,7 +72,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It introduces nyāya and ātma-knowledge into the hermitage's curriculum.
 
-> नानावाक्यसमाहारसमवायविशारदै। विशेषकार्यविद्धिश्च मोक्षधर्मपरायणैः ॥ ४५ ॥
+> यज्ञसंस्तरविदद्भिश्व क्रमशिक्षाविशारदैः। न्यायतत्त्वात्मविज्ञानसंपन्नैवेदपारगैः ॥ ४४ ॥
 
 **Translation:** "And by masters of the synthesis and integration of diverse scriptural injunctions, knowers of specialized contemplative fruits, and sages devoted to the dharma of liberation."
 
@@ -86,7 +86,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It places *mokṣa* at the curriculum's summit, ahead of the technical sciences that follow.
 
-> स्थापनाक्षेपसिद्धान्तपरमार्थज्ञतां गतैः। शब्दच्छन्दोनिरुक्तज्ञैः कालज्ञानविशारदैः ॥ ४६ ॥
+> यज्ञसंस्तरविदद्भिश्व क्रमशिक्षाविशारदैः। न्यायतत्त्वात्मविज्ञानसंपन्नैवेदपारगैः ॥ ४४ ॥
 
 **Translation:** "By those who had attained supreme mastery of thesis, objection, and conclusion, by masters of grammar, metrics, and etymology, and by experts in astronomy and time-reckoning,"
 
@@ -100,7 +100,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It completes the śāstric sciences — logic's forms, language's disciplines, time's reckoning.
 
-> द्रव्यकर्मगुणजैश्च कार्यकारणवेदिभिः। पक्षिवानररुतज्ैश्च व्यासग्रन्थसमाश्रितैः ॥ ४७ ॥
+> यज्ञसंस्तरविदद्भिश्व क्रमशिक्षाविशारदैः। न्यायतत्त्वात्मविज्ञानसंपन्नैवेदपारगैः ॥ ४४ ॥
 
 **Translation:** "By knowers of substance, action, and quality, discerners of cause and effect, interpreters of the cries of birds and monkeys, and scholars grounded in the treatises of Vyāsa,"
 
@@ -130,7 +130,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It widens the grove's intellectual hospitality to include its critics — a hermitage that houses even *lokāyata*.
 
-> तत्रत्र च विप्रेन्द्रान्नियतान्संशितव्रतान्। जपहोमपरान्विप्रान्ददर्श परवीरहा ॥ ४९ ॥
+> नानाशासख्रेषु मुख्यश्च शुश्राव स्वनमीरितम्। लोकायतिकमुख्यैश्च समन्तादनुनादितम् ॥ ४८ ॥
 
 **Translation:** "Here and there, that slayer of enemy heroes beheld disciplined, vow-sharpened foremost Brahmins devoted to japa and fire-oblations."
 
@@ -144,7 +144,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It turns hearing (v.48) into seeing (v.49): practice now visible, not only audible.
 
-> आसनानि विचित्राणि रुचिराणि महीपतिः। प्रयत्नोपहितानि स्म दष्ट्रा विस्मयमागमत् ॥ ५० ॥
+> नानाशासख्रेषु मुख्यश्च शुश्राव स्वनमीरितम्। लोकायतिकमुख्यैश्च समन्तादनुनादितम् ॥ ४८ ॥
 
 **Translation:** "Beholding the variegated, charming seats carefully arranged there, the lord of the earth was filled with wonder."
 
@@ -158,7 +158,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It shifts wonder from doctrine (vv.41–48) to arrangement — the grove's hospitality made visible.
 
-> देवतायतनानां च प्रेक्ष्य पूजां कृतां द्विजैः। ब्रह्मलोकस्थमात्मानं मेने स नृपसत्तमः ॥ ५१ ॥
+> नानाशासख्रेषु मुख्यश्च शुश्राव स्वनमीरितम्। लोकायतिकमुख्यैश्च समन्तादनुनादितम् ॥ ४८ ॥
 
 **Translation:** "Beholding the worship of the shrines of the gods performed by the Brahmins, that foremost of kings deemed himself to be standing in the realm of Brahmā."
 
@@ -188,7 +188,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **Significance:** It holds the king at the threshold one verse more, gazing before entering (v.53).
 
-> स काश्यपस्यायतनं महान्रतैवृतं समन्तादृषिभिस्तपोधनैः। विवेश सामात्यपुरोहितोऽरिहा विविक्तमत्यर्थमनोहरं शुभम् ॥ ५३ ॥
+> स काश्यपतपोगुप्तमाश्रमप्रवरं शुभम्। नातृप्यत्प्रेक्षमाणो वै तपोवनगुणैर्युतम् ॥ ५२ ॥
 
 **Translation:** "That slayer of foes, accompanied by his minister and royal priest, entered the secluded, exceedingly enchanting, auspicious abode of Kāśyapa, surrounded on all sides by great-vowed sages rich in austerity."
 

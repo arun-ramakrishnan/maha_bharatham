@@ -28,7 +28,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It stages the divine court.
 
-> अथ विज्ञापयामास भूमिस्तं शरणार्थिनी। सन्निधौ लोकपालानां सर्वेषामेव भारत
+> गन्धर्वैरप्सरोभिश्च बन्दिकर्मसु निष्ठितैः। वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 
 **Translation:** "Then Earth, seeking refuge, laid her plea before him in the presence of all the guardians of the worlds, O Bhārata."
 
@@ -42,7 +42,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It sets up Brahmā's answer.
 
-> तत्प्रधानात्मनस्तस्य भूमेः कृत्यं स्वयंभुवः। पूर्वमेवाभवद्राजन्विदितं परमेष्ठिनः
+> गन्धर्वैरप्सरोभिश्च बन्दिकर्मसु निष्ठितैः। वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 
 **Translation:** "Yet that mission of Earth was already known beforehand, O king, to the Self-Born Parameṣṭhin, whose mind is master of primordial nature."
 
@@ -56,7 +56,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It exalts Brahmā's knowledge.
 
-> स्रष्टा हि जगतः कस्मान्न संबुध्येत भारत। ससुरासुरलोकानामशेषेण मनोगतम्
+> गन्धर्वैरप्सरोभिश्च बन्दिकर्मसु निष्ठितैः। वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 
 **Translation:** "For why should the Creator of the universe not know completely, O Bhārata, what lies within the minds of the worlds together with their gods and Asuras?"
 
@@ -70,7 +70,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It frames the coming plan as wise necessity.
 
-> तामुवाच महाराज भूमिं भूमिपतिः प्रभुः। प्रभवः सर्वभूतानामीशः शंभुः प्रजापतिः
+> गन्धर्वैरप्सरोभिश्च बन्दिकर्मसु निष्ठितैः। वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 
 **Translation:** "To her—to Earth—spoke the Lord, the Master of the earth, O great king: the Source of all beings, Īśa, Śambhu, Prajāpati."
 
@@ -84,7 +84,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It prepares the command.
 
-> ब्रह्मोवाच। यदर्थमभिसंप्राप्ता मत्सकाशं वसुन्धरे। तदर्थं सन्नियोक्ष्यामि सर्वानेव दिवौकसः
+> गन्धर्वैरप्सरोभिश्च बन्दिकर्मसु निष्ठितैः। वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 
 **Translation:** "Brahmā said: For whatever purpose you have come into my presence, O Vasundharā, for that purpose I shall commission all the dwellers of heaven."
 
@@ -98,7 +98,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It authorizes the descent.
 
-> उत्तिष्ठ गच्छ वसुधे स्वस्थानमिति साऽगमत्
+> गन्धर्वैरप्सरोभिश्च बन्दिकर्मसु निष्ठितैः। वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 
 **Translation:** "Arise, O Vasudhā, and return to your own place! So addressed, she departed."
 
@@ -112,7 +112,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It clears the scene for the gods.
 
-> वैशंपायन उवाच। इत्युक्त्वा स महीं देवो ब्रह्मा राजन्विसृज्य च। आदिदेश तदा सर्वान्विबुधान्भूतकृत्त्वयम्
+> गन्धर्वैरप्सरोभिश्च बन्दिकर्मसु निष्ठितैः। वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 
 **Translation:** "Vaiśampāyana said: Having thus spoken to Earth and dismissed her, O king, the god Brahmā, the Maker of beings, himself commanded all the gods:"
 
@@ -126,7 +126,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It starts the descent.
 
-> अस्या भूमर्निरसितुं भारं भागैः पृथक्पृथक्। अस्यामेव प्रसूयध्वं तिरोधायेति चाब्रवीत्
+> गन्धर्वैरप्सरोभिश्च बन्दिकर्मसु निष्ठितैः। वन्द्यमानं मुदोपेतैर्ववन्दे चैनमेत्य सा ॥ ४१ ॥
 
 **Translation:** "To cast off the burden of this Earth, be born upon this very Earth each with your respective portions, concealing your own forms! Thus he spoke."
 
@@ -156,7 +156,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It shows the descent is universal.
 
-> ब्रह्मोवाच। स्वैः स्वैरंशैः प्रसूयध्वं यथेष्टं मानुषेषु च
+> स्वैः स्वैरंशैः प्रसूयध्वं यथेष्टं मानुषेषु च ॥ ५१ ॥
 
 **Translation:** "Having summoned the hosts of Gandharvas and Apsarases, the Blessed Lord spoke this purposeful word: 'With your respective portions, be born at your pleasure among human beings.'"
 
@@ -170,7 +170,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It populates the epic's cast.
 
-> वैशंपायन उवाच। अथ शक्रादयः सर्वें श्रुत्वा सुरगुरोर्वचः। तथ्यमर्थ्यं च पथ्यं च तस्य ते जगृहुस्तदा
+> स्वैः स्वैरंशैः प्रसूयध्वं यथेष्टं मानुषेषु च ॥ ५१ ॥
 
 **Translation:** "Vaiśampāyana said: Thereupon Indra and all the gods, having heard that true, purposeful, and salutary word of the Preceptor of the gods, accepted it at once."
 
@@ -184,7 +184,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It shows the gods' assent.
 
-> अथ ते सर्वशोऽंशैः स्वैर्गन्तुं भूमिं कृतक्षणाः। नारायणममित्रघ्रं वैकुण्ठमुपचक्रमुः
+> स्वैः स्वैरंशैः प्रसूयध्वं यथेष्टं मानुषेषु च ॥ ५१ ॥
 
 **Translation:** "Then, resolved and poised to descend to earth with their own portions in every way, they approached Nārāyaṇa, the slayer of foes, in Vaikuṇṭha."
 
@@ -198,7 +198,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It leads to the praise of Viṣṇu.
 
-> यः स चक्रगदापाणिः पीतवासाः शितिप्रभः। पद्मनाभः सुरारिघ्नः पृथुचार्वज्चितेक्षणः
+> स्वैः स्वैरंशैः प्रसूयध्वं यथेष्टं मानुषेषु च ॥ ५१ ॥
 
 **Translation:** "He who bears the discus and mace in hand, clad in yellow raiment, dark-lustrous of hue, lotus-naveled, slayer of the gods' foes, with broad, lovely, gracefully curved eyes;"
 
@@ -212,7 +212,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It establishes Nārāyaṇa's supremacy.
 
-> प्रजापतिपतिर्देवः सुरनाथो महाबलः। श्रीवत्साङ्को हषीकेशः सर्वदैवतपूजितः
+> स्वैः स्वैरंशैः प्रसूयध्वं यथेष्टं मानुषेषु च ॥ ५१ ॥
 
 **Translation:** "the Lord of the Lords of Creatures, the God, Sovereign of the celestials, of mighty strength, marked with the Śrīvatsa, Hṛṣīkeśa, worshiped by all the deities—"
 
@@ -226,7 +226,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It sets up Indra's request.
 
-> तं भुवः शोधनायेन्द्र उवाच पुरुषोत्तमम्। अंशेनावतरेत्येवं तथेत्याह च तं हरिः
+> स्वैः स्वैरंशैः प्रसूयध्वं यथेष्टं मानुषेषु च ॥ ५१ ॥
 
 **Translation:** "to him, the Supreme Person, Indra spoke for the cleansing of the earth: 'Descend by a portion!' And Hari replied to him, 'So be it!'"
 
@@ -240,7 +240,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **Significance:** It launches the avatāras.
 
-> 1 11 समाप्तमंशावतरणपर्व
+> स्वैः स्वैरंशैः प्रसूयध्वं यथेष्टं मानुषेषु च ॥ ५१ ॥
 
 **Translation:** "Thus concludes the Aṃśāvataraṇaparva."
 

@@ -28,7 +28,7 @@
 
 **Significance:** It frames the whole adhyāya as verdict plus coronation-of-lineage.
 
-> अथान्तरिक्षे दुष्यन्तं वागुवाचाशरीरिणी। ऋत्विक्पुरोहिताचार्यर्मन्त्रिभिश्चाभिसंवृतम् ॥ २ ॥
+> आकाशवाणीश्रवणानन्तरं सपुत्रायाः शकुन्तलाया राज्ञाङ्गीकारः॥ भरतेतिनामकरणपूर्वकं पुत्रस्य राज्येऽभिषेकः ॥ १ ॥
 
 **Translation:** "Vaiśampāyana said: 'Then from the mid-sky a bodiless voice addressed Duṣyanta, as he sat surrounded by his sacrificial priests, royal chaplain, preceptors, and ministers:'"
 
@@ -42,7 +42,7 @@
 
 **Significance:** It stages the verdict before the maximum human audience.
 
-> माता भ्राता पितुः पुत्रो यस्माञ्चातः स एव सः। भरस्व पुत्रं दौष्यन्तिं सत्यमाह शकुन्तला ॥ ३ ॥
+> आकाशवाणीश्रवणानन्तरं सपुत्रायाः शकुन्तलाया राज्ञाङ्गीकारः॥ भरतेतिनामकरणपूर्वकं पुत्रस्य राज्येऽभिषेकः ॥ १ ॥
 
 **Translation:** "'The mother is the bellows; the son belongs to the father — he by whom he is begotten is that very self! Cherish your son, the scion of Duṣyanta; Śakuntalā has spoken the truth!'"
 
@@ -72,7 +72,7 @@
 
 **Significance:** It grounds paternity in the body's own testimony.
 
-> आहितं ह्यात्मनाऽऽत्मानं परिरक्ष इमं सुतम्। अनन्यां त्वं प्रतीक्षस्व मावमंस्थाः शकुन्तलाम् ॥ ५ ॥
+> सर्वेभ्यो ह्यङ्गमङ्गेभ्यः साक्षादुत्पद्यते सुतः। आत्मा चैव सुतो नाम तेनैव तव पौरव ॥ ४ ॥
 
 **Translation:** "'Protect this son, your own self engendered by yourself; look with regard upon Śakuntalā who knows no other, and never despise her!'"
 
@@ -86,7 +86,7 @@
 
 **Significance:** It makes protection of son and regard for mother one injunction.
 
-> स्त्रियः पवित्रमतुलमेतद्दुष्यन्त धर्मतः। मासि मासि रजो ह्यासां दुरितान्यपकर्षति ॥ ६ ॥
+> सर्वेभ्यो ह्यङ्गमङ्गेभ्यः साक्षादुत्पद्यते सुतः। आत्मा चैव सुतो नाम तेनैव तव पौरव ॥ ४ ॥
 
 **Translation:** "'Women possess this incomparable purity by dharma, O Duṣyanta: month after month their menses cleanses away every stain.'"
 
@@ -116,7 +116,7 @@
 
 **Significance:** It universalizes the celestial verdict before the gods speak personally.
 
-> आहितस्त्वत्तनोरेष मावमंस्थाः शकुन्तलाम् ॥ ८ ॥
+> ततः सर्वाणि भूतानि व्याजहुस्तं समन्ततः ॥ ७ ॥
 
 **Translation:** "The gods said: 'This child was engendered from your own body; do not dishonour Śakuntalā!'"
 
@@ -130,7 +130,7 @@
 
 **Significance:** It transfers the verdict from voice to gods (v.10's mutual-birth follows).
 
-> रेतोधाः पुत्र उन्नयति नरदेव यमक्षयात्। त्वं चास्य धाता गर्भस्य सत्यमाह शकुन्तला ॥ ९ ॥
+> ततः सर्वाणि भूतानि व्याजहुस्तं समन्ततः ॥ ७ ॥
 
 **Translation:** "'The son who bears his father’s seed lifts him up from the abode of Yama, O lord of men; and you are the begetter of this embryo — Śakuntalā has spoken the truth!'"
 
@@ -144,7 +144,7 @@
 
 **Significance:** It repeats *satyam āha śakuntalā* as the voice's refrain of acquittal.
 
-> पतिर्जायां प्रविशति स तस्यां जायते पुनः। अन्योन्यप्रकृतिर्येषा मावमंस्थाः शकुन्तलाम् ॥ १० ॥
+> ततः सर्वाणि भूतानि व्याजहुस्तं समन्ततः ॥ ७ ॥
 
 **Translation:** "'The husband enters into his wife and is born in her anew; such is their mutual nature — do not dishonour Śakuntalā!'"
 
@@ -174,7 +174,7 @@
 
 **Significance:** It prepares the naming pun of v.13 (slice-gap verse; store cell complete).
 
-> सुभूतिरेषा न त्याज्या जीवितं जीवयात्मजम्। शाकुन्तलं महात्मानं दुष्यन्त भर पौरवम् ॥ १२ ॥
+> जाया जनयते पुत्रमात्मनोऽङ्गाद्विधा कृतम्। तस्माद्भरस्व दुष्यन्त पुत्रं शाकुन्तलं नृप ॥ ११ ॥
 
 **Translation:** "'She is great prosperity, never to be abandoned; nourish your son, who is your very life! Cherish, O Duṣyanta, this high-souled Paurava, the son of Śakuntalā!'"
 
@@ -188,7 +188,7 @@
 
 **Significance:** It inverts the priced dismissal (1.98.96) into ontology.
 
-> भर्तव्योऽयं त्वया यस्मादस्माकं वचनादपि। तस्माद्भवत्वयं नाम्ना भरतो नाम ते सुतः ॥ १३ ॥
+> जाया जनयते पुत्रमात्मनोऽङ्गाद्विधा कृतम्। तस्माद्भरस्व दुष्यन्त पुत्रं शाकुन्तलं नृप ॥ ११ ॥
 
 **Translation:** "'Because this boy is to be cherished by you at our very command, therefore let this son of yours be called by the name Bharata!'"
 
@@ -202,7 +202,7 @@
 
 **Significance:** It founds the Bhārata lineage in a single commanded act (slice-gap verse; store complete).
 
-> भरताद्भारती कीर्तिरयेनेदं भारतं कुलम्। अपरे ये च पूर्वे च भारता इति तेऽभवन् ॥ १४ ॥
+> जाया जनयते पुत्रमात्मनोऽङ्गाद्विधा कृतम्। तस्माद्भरस्व दुष्यन्त पुत्रं शाकुन्तलं नृप ॥ ११ ॥
 
 **Translation:** "'From Bharata arose the Bhārata renown, by whom this became the Bhārata lineage; those who came after him — and even those before — became celebrated as the Bhāratas.'"
 
@@ -232,7 +232,7 @@
 
 **Significance:** It seals the vindication liturgically (repaired cell; see Pipeline).
 
-> तच्छुत्वा पौरवो वाक्यं व्याहतं वै दिवौकसाम्। सिंहासनात्समुत्थाय प्रणम्य च दिवौकसः ॥ १६ ॥
+> एवमुक्त्वा ततो देवा ऋषयश्च तपोधनाः। पतिव्रतेति संहृष्टाः पुष्पवृष्टिं ववर्षिरे ॥ १५ ॥
 
 **Translation:** "'Hearing that utterance spoken by the dwellers of heaven, the Paurava rose from his lion-throne and bowed in reverence to the celestials.'"
 
@@ -246,7 +246,7 @@
 
 **Significance:** It converts verdict into homage before he speaks.
 
-> पुरोहितममात्यांश्च संप्रृष्टोऽब्रवीदिदम्। शृण्वन्त्वेतद्भवन्तोऽपि देवदूतस्य भाषितम् ॥ १७ ॥
+> एवमुक्त्वा ततो देवा ऋषयश्च तपोधनाः। पतिव्रतेति संहृष्टाः पुष्पवृष्टिं ववर्षिरे ॥ १५ ॥
 
 **Translation:** "Overjoyed, he spoke thus to his royal chaplain and ministers: “Hear ye all likewise this proclamation of the heavenly messenger!'"
 
@@ -276,7 +276,7 @@
 
 **Significance:** It aligns royal knowledge with celestial verdict.
 
-> यद्यहं वचनादस्या गृह्लीयामिममात्मजम्। भर्वेन्द्धि शङ्का लोकस्य नैवं शुद्द्धो भवेदयम् ॥ १९ ॥
+> शृण्वन्तु देवतानां च महर्षीणां च भाषितम्। अहमप्येवमेवैनं जानामि सुतमात्मजम् ॥ १८ ॥
 
 **Translation:** "'Yet had I accepted this son solely upon her word, suspicion would have arisen among the people, and he would never have stood stainless in their eyes.'"
 
@@ -290,7 +290,7 @@
 
 **Significance:** It supplies the motive the next file's apology expands (1.100.25–26).
 
-> तां विशोध्य तदा राजा देवैः सह महर्षिभिः। हृष्टः प्रमुदितश्चापि प्रतिजग्राह तं सुतम् ॥ २० ॥
+> शृण्वन्तु देवतानां च महर्षीणां च भाषितम्। अहमप्येवमेवैनं जानामि सुतमात्मजम् ॥ १८ ॥
 
 **Translation:** "Vaiśampāyana said: 'Having thus vindicated her through the testimony of the gods and great sages, the king, overjoyed and radiant, received that son.'"
 

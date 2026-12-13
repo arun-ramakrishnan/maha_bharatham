@@ -28,7 +28,7 @@
 
 **Significance:** It makes hierarchy, not desire, the ground of the claim.
 
-> त्वत्पित्रा मम गुरुणा सह दत्ते उभे शुभे। ततो भर्ता च पूज्यश्च पोष्यां पोषयतीह माम् ॥ ४२ ॥
+> पूज्यासि मम मान्या च ज्येष्ठा च ब्राह्मणी ह्यसि। त्वत्तोपि मे पूज्यतमो राजर्षिः किं न वेत्थ तत् ॥ ४१ ॥
 
 **Translation:** "Both of us were given together by your father, my preceptor, O auspicious one; hence he is my husband and worthy of worship, and he sustains me who am to be sustained here.”"
 
@@ -42,7 +42,7 @@
 
 **Significance:** It founds the second union in the first giver's own act.
 
-> श्रुत्वा तस्यास्ततो वाक्यं देवयान्यब्रवीदिदम्। रमस्वेह यथाकामं देव्या शर्मिष्ठया सह ॥ ४३ ॥
+> पूज्यासि मम मान्या च ज्येष्ठा च ब्राह्मणी ह्यसि। त्वत्तोपि मे पूज्यतमो राजर्षिः किं न वेत्थ तत् ॥ ४१ ॥
 
 **Translation:** "Vaiśampāyana said: Hearing those words of hers, Devayānī spoke thus [to Yayāti]: “Sport here at your pleasure with Queen Śarmiṣṭhā!"
 
@@ -72,7 +72,7 @@
 
 **Significance:** It moves the quarrel from the grove to the father's house — venue as escalation.
 
-> निर्दहन्तीव सत्रीडां शर्मिष्ठां समुदीक्ष्य च। अपविध्य च सर्वाणि भूषणान्यसितेक्षणा ॥ ४५ ॥
+> राजन्नाद्येह वत्स्यामि विप्रियं मे कृतं त्वया। इति जज्चाल कोपेन देवयानी ततो भृशम् ॥ ४४ ॥
 
 **Translation:** "Gazing upon the abashed Śarmiṣṭhā as though burning her to ashes, the dark-eyed lady flung aside all her ornaments."
 
@@ -86,7 +86,7 @@
 
 **Significance:** It makes the body the first place where the marriage is dissolved.
 
-> सहसोत्पतितां श्यामां दृष्ट्या तां साश्रुलोचनाम्। तूर्णं सकाशं काव्यस्य प्रस्थितां व्यथितस्तदा ॥ ४६ ॥
+> राजन्नाद्येह वत्स्यामि विप्रियं मे कृतं त्वया। इति जज्चाल कोपेन देवयानी ततो भृशम् ॥ ४४ ॥
 
 **Translation:** "Seeing that youthful lady leap up suddenly with tear-filled eyes and set out swiftly for Kāvya’s presence, [Yayāti] was distressed."
 
@@ -100,7 +100,7 @@
 
 **Significance:** It relocates judgment from the husband's grove to the preceptor's house.
 
-> अनुवब्राज संभ्रान्तः पृष्ठतः सान्त्वयन्नूपः। न्यवर्तत नचैव स्म क्रोधसंरक्तलोचना ॥ ४७ ॥
+> राजन्नाद्येह वत्स्यामि विप्रियं मे कृतं त्वया। इति जज्चाल कोपेन देवयानी ततो भृशम् ॥ ४४ ॥
 
 **Translation:** "Flustered, the king followed behind her, trying to soothe her; yet she did not turn back, her eyes reddened with wrath."
 
@@ -114,7 +114,7 @@
 
 **Significance:** It reverses pursuit: the judged king now follows judgment.
 
-> अविब्रुवन्ती किंचित्सा राजानं साश्रुलोचना। अचिरादेव संप्राप्ता काव्यस्योशनसोऽन्तिकम् ॥ ४८ ॥
+> राजन्नाद्येह वत्स्यामि विप्रियं मे कृतं त्वया। इति जज्चाल कोपेन देवयानी ततो भृशम् ॥ ४४ ॥
 
 **Translation:** "Speaking not a word to the king, with tear-filled eyes, she swiftly arrived in the presence of Uśanas Kāvya."
 
@@ -144,7 +144,7 @@
 
 **Significance:** It seats both parties before the one authority both acknowledge.
 
-> अधर्मेण जितो धर्मः प्रवृत्तमधरोत्तरम्। शर्मिष्ठयाऽतिवृत्ताऽस्मि दुहित्रा वृषपर्वणः ॥ ५० ॥
+> सा तु दृष्ट्ैव पितरमभिवाद्याग्रतः स्थिता। अनन्तरं ययातिस्तु पूजयामास भार्गवम् ॥ ४९ ॥
 
 **Translation:** "Devayānī said: “Dharma has been conquered by adharma, and high and low have been inverted! I have been overstepped by Śarmiṣṭhā, the daughter of Vṛṣaparvan!"
 
@@ -158,7 +158,7 @@
 
 **Significance:** It frames a household betrayal as a cosmic inversion requiring a father's sentence.
 
-> त्रयोऽस्यां जनिताः पुत्रा राज्ञाऽनेन ययातिना। दुर्भगाया मम द्वौ तु पुत्री तात ब्रवीमि ते ॥ ५१ ॥
+> सा तु दृष्ट्ैव पितरमभिवाद्याग्रतः स्थिता। अनन्तरं ययातिस्तु पूजयामास भार्गवम् ॥ ४९ ॥
 
 **Translation:** "Three sons have been begotten upon her by this King Yayāti, whereas unlucky I have only two sons, O father— this I tell you!"
 
@@ -172,7 +172,7 @@
 
 **Significance:** It converts the grove discovery into the official charge-sheet.
 
-> अन्योन्यमेवमुक्त्वा तु संप्रहस्य च ते मिथः। जगाम भार्गवी वेश्म तथ्यमित्यवजग्मुषी ॥ ५२ ॥
+> सा तु दृष्ट्ैव पितरमभिवाद्याग्रतः स्थिता। अनन्तरं ययातिस्तु पूजयामास भार्गवम् ॥ ४९ ॥
 
 **Translation:** "Though renowned as a knower of dharma, this king, O scion of Bhṛgu, has transgressed the moral boundary, O Kāvya—this I report to you!”"
 
@@ -186,7 +186,7 @@
 
 **Significance:** It marks a recensional seam in this range; both witnesses are quoted, neither harmonised.
 
-> धर्मज्ञः सन्महाराज योऽधर्ममकृथाः प्रियम्। तस्माञ्जरा त्वामचिराद्धर्षयिष्यति दुर्जया ॥ ५३ ॥
+> सा तु दृष्ट्ैव पितरमभिवाद्याग्रतः स्थिता। अनन्तरं ययातिस्तु पूजयामास भार्गवम् ॥ ४९ ॥
 
 **Translation:** "Śukra said: “Since, though knowing dharma, O great king, you have made adharma dear to you, invincible old age shall therefore swiftly assail you!”"
 
@@ -216,7 +216,7 @@
 
 **Significance:** It reframes the union as office performed, not appetite indulged.
 
-> ऋतुं वै याचमानाया न ददाति पुमानृतुम्। भ्रूणहेत्युच्यते ब्रह्मन् स इह ब्रह्मवादिभिः ॥ ५५ ॥
+> ऋतुं वै याचमानाया भगवन्नान्यचेतसा। दुहितुर्दानवेन्द्रस्य धर्म्यमेतत्कृतं मया ॥ ५४ ॥
 
 **Translation:** "A man who does not grant the fertile season to a woman begging for it is called an embryo-slayer by knowers of Brahman here, O Brahmin."
 
@@ -230,7 +230,7 @@
 
 **Significance:** It supplies the doctrinal premise of the whole defence.
 
-> अभिकामां खरियं यश्च गम्यां रहसि याचितः। नोपैति स च धर्मेषु भ्रणहेत्युच्यते बुधैः ॥ ५६ ॥
+> ऋतुं वै याचमानाया भगवन्नान्यचेतसा। दुहितुर्दानवेन्द्रस्य धर्म्यमेतत्कृतं मया ॥ ५४ ॥
 
 **Translation:** "And he who, solicited in private by a longing, permissible woman, does not approach her, is likewise declared an embryo-slayer by the wise in matters of dharma."
 
@@ -244,7 +244,7 @@
 
 **Significance:** It closes the loophole between *ṛtu* begging and private solicitation.
 
-> यद्यद्ध्णोति मां कश्चित्तद्देयमिति व्रतम्। त्वया च सापि दत्ता मे नान्यं नाथमिहेच्छति ॥ ५७ ॥
+> ऋतुं वै याचमानाया भगवन्नान्यचेतसा। दुहितुर्दानवेन्द्रस्य धर्म्यमेतत्कृतं मया ॥ ५४ ॥
 
 **Translation:** "My vow is that whatever anyone asks of me must be given; and she too was given to me by you, and desires no other protector here."
 
@@ -258,7 +258,7 @@
 
 **Significance:** It adds personal vow and the giver's act to the doctrinal premise.
 
-> इत्येतानि समीक्ष्याहं कारणानि भूगृद्धह। अधर्मभयसंविग्रः शर्मिष्ठामुपजम्मिवान्। मत्वैतन्मे धर्म इति कृतं ब्रह्मान्क्षमस्व माम् ॥ ५८ ॥
+> ऋतुं वै याचमानाया भगवन्नान्यचेतसा। दुहितुर्दानवेन्द्रस्य धर्म्यमेतत्कृतं मया ॥ ५४ ॥
 
 **Translation:** "Weighing these reasons, O scion of Bhṛgu, and agitated by fear of adharma, I approached Śarmiṣṭhā. Thinking, ‘This is my dharma,’ I did it—forgive me, O Brahmin!”"
 
@@ -288,7 +288,7 @@
 
 **Significance:** It marks a second recensional seam in this range; both witnesses are quoted, neither harmonised.
 
-> क्रुद्धेनोशनसा शप्तो ययातिर्नाहुषस्तदा। पूर्वं वयः परित्यज्य जरां सद्योऽन्वपद्यत ॥ ६० ॥
+> इत्येवं प्रलपन्तीं तां देवयानीं तु नाहुषः। भर्त्सयामास वचनैरन्हां पापवर्धनीम् ॥ ५९ ॥
 
 **Translation:** "Vaiśampāyana said: Cursed by the enraged Uśanas, Yayāti son of Nahuṣa instantly abandoned his prime of youth and was overtaken by old age."
 

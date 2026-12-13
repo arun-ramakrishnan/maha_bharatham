@@ -22,7 +22,7 @@ Approaching the departed sage as though his own kinsman, the afflicted king with
 
 **Word-by-word:** तं व्यतीतमुपक्रम्य (approaching that departed sage) · राजा स्वमिव बान्धवम् (the king, as though his own kinsman) · सभार्यः शोकदुःखार्तः (with his wives, afflicted by grief and anguish) · पर्यदेवयदातुरः (wept aloud in distress)
 
-> सतामपि कुले जाताः कर्मणा बत दुर्गतिम्। प्राप्रुन्त्यकृतात्मानः कामजालविमोहिताः ॥ २ ॥
+> तं व्यतीतमुपक्रम्य राजा स्वमिव बान्धवम्। सभार्यः शोकदुःखार्तः पर्यदेवयदातुरः ॥ १ ॥
 
 **Translation:** Pāṇḍu said: Alas! Even men born in noble families, if undisciplined in self and deluded by the net of desire, meet with ruin through their own deeds.
 
@@ -48,7 +48,7 @@ We have heard my father, though begotten by a perpetually righteous sire, met li
 
 **Word-by-word:** शश्वद्धर्मात्मना जातो (begotten by a perpetually righteous sire) · बाल एव पिता मम (my father, while still a youth) · जीवितान्तमनुप्राप्तः (met the end of his life) · कामात्मैवेति नः श्रुतम् (solely because enslaved to desire — thus we have heard)
 
-> तस्य कामात्मनः क्षेत्रे राज्ञः संयतवागृषिः। कृष्णद्धैपायनः साक्षाद्धगवान्मामजीजनत् ॥ ४ ॥
+> शश्वद्धर्मात्मना जातो बाल एव पिता मम। जीवितान्तमनुप्राप्तः कामात्मैवेति नः श्रुतम् ॥ ३ ॥
 
 **Translation:** In the field of that desire-ridden king, the illustrious sage Kṛṣṇa Dvaipāyana himself, restrained of speech, begot me.
 
@@ -56,7 +56,7 @@ We have heard my father, though begotten by a perpetually righteous sire, met li
 
 **Word-by-word:** तस्य कामात्मनः क्षेत्रे राज्ञः (in the field of that desire-ridden king) · संयतवागृषिः (the sage, restrained of speech) · कृष्णद्धैपायनः साक्षाद्भगवान्मामजीजनत् (illustrious Kṛṣṇa Dvaipāyana himself begot me)
 
-> तस्याद्य व्यसने बुद्धिः संजातेयं ममाधमा। त्यक्तस्य देवैरनयान्मृगयां परिधावतः ॥ ५ ॥
+> शश्वद्धर्मात्मना जातो बाल एव पिता मम। जीवितान्तमनुप्राप्तः कामात्मैवेति नः श्रुतम् ॥ ३ ॥
 
 **Translation:** Yet today this base inclination toward vice has arisen in me—forsaken by the gods through my own folly while chasing after the hunt.
 
@@ -82,7 +82,7 @@ I shall resolve on liberation alone — bondage is a great calamity — followin
 
 **Word-by-word:** मोक्षमेव व्यवस्यामि (I shall resolve upon liberation alone) · बन्धो हि व्यसनं महत् (for bondage is a great calamity) · सुवृत्तिमनुवर्तिष्ये (I shall follow noble conduct) · तामहं पितुरव्ययाम् (that imperishable conduct of my father)
 
-> अतीव तपसात्मानं योजयिष्याम्यसंशयम्। तस्मादेकाहमेकाहमेकैकस्मिन्वनस्पतौ ॥ ७ ॥
+> मोक्षमेव व्यवस्यामि बन्धो हि व्यसनं महत्। सुवृत्तिमनुवर्तिष्ये तामहं पितुरव्ययाम् ॥ ६ ॥
 
 **Translation:** Undoubtedly I shall yoke myself to intense austerity; therefore, dwelling one day at a time beneath each single tree,
 
@@ -90,7 +90,7 @@ I shall resolve on liberation alone — bondage is a great calamity — followin
 
 **Word-by-word:** अतीव तपसात्मानं (with intense austerity, myself) · योजयिष्याम्यसंशयम् (I shall undoubtedly yoke) · तस्मादेकाहमेकाहम् (therefore one day at a time) · एकैकस्मिन्वनस्पतौ (beneath each single tree)
 
-> चरन्भैक्षं मुनिर्मुण्डश्वरिष्याम्याश्रमानिमान्। पांसुना समवच्छन्नः शून्यागारकृतालयः ॥ ८ ॥
+> मोक्षमेव व्यवस्यामि बन्धो हि व्यसनं महत्। सुवृत्तिमनुवर्तिष्ये तामहं पितुरव्ययाम् ॥ ६ ॥
 
 **Translation:** begging alms as a shaven-headed sage, I shall wander through these hermitages, coated with dust and making empty dwellings my shelter,
 
@@ -116,7 +116,7 @@ Tree-root abode, renouncing pleasant and unpleasant, neither grieving nor exulti
 
 **Word-by-word:** वृक्षमूलनिकेतो वा (or taking a tree-root as abode) · त्यक्तसर्वप्रियाप्रियः (having renounced all pleasant and unpleasant) · न शोचन्न प्रहष्यंश्च (neither grieving nor exulting) · तुल्यनिन्दात्मसंस्तुतिः (equal in blame and self-praise)
 
-> निराशीर्निर्नमस्कारो निर्द्रन्दो निष्परिग्रहः। न चाप्यवहसन्कंचिन्न कुर्व्भ्वुकुटीं क्वचित् ॥ १० ॥
+> वृक्षमूलनिकेतो वा त्यक्तसर्वप्रियाप्रियः। न शोचन्न प्रहष्यंश्च तुल्यनिन्दात्मसंस्तुतिः ॥ ९ ॥
 
 **Translation:** free from expectation, without salutations, beyond dualities, and without possessions—never mocking anyone nor ever knitting my brow in anger.
 
@@ -124,7 +124,7 @@ Tree-root abode, renouncing pleasant and unpleasant, neither grieving nor exulti
 
 **Word-by-word:** निराशीर्निर्नमस्कारो (free from expectation, without salutations) · निर्द्रन्दो निष्परिग्रहः (beyond dualities, without possessions) · न चाप्यवहसन्कंचित् (never mocking anyone) · न कुर्व्भ्वुकुटीं क्वचित् (nor ever knitting my brow in anger; store print kept)
 
-> प्रसन्नवदनो नित्यं सर्वभूतहिते रतः। जङ्गमाजङ्गमं सर्वमविहिंसंशचतुर्विधम् ॥ ११ ॥
+> वृक्षमूलनिकेतो वा त्यक्तसर्वप्रियाप्रियः। न शोचन्न प्रहष्यंश्च तुल्यनिन्दात्मसंस्तुतिः ॥ ९ ॥
 
 **Translation:** Ever serene of countenance and devoted to the welfare of all beings, harming nothing among the fourfold orders of moving and unmoving creatures,
 
@@ -132,7 +132,7 @@ Tree-root abode, renouncing pleasant and unpleasant, neither grieving nor exulti
 
 **Word-by-word:** प्रसन्नवदनो नित्यं (ever serene of countenance) · सर्वभूतहिते रतः (devoted to welfare of all beings) · जङ्गमाजङ्गमं सर्वम् (all moving and unmoving) · अविहिंसंश्चतुर्विधम् (harming nothing, fourfold)
 
-> स्वासु प्रजास्विव सदा समः प्राणभृतः प्रति। एककालं चरन्मैक्षं कुलानि दश पञ्च च ॥ १२ ॥
+> वृक्षमूलनिकेतो वा त्यक्तसर्वप्रियाप्रियः। न शोचन्न प्रहष्यंश्च तुल्यनिन्दात्मसंस्तुतिः ॥ ९ ॥
 
 **Translation:** regarding all living beings equally as his own children, begging alms once a day at fifteen households—
 
@@ -140,7 +140,7 @@ Tree-root abode, renouncing pleasant and unpleasant, neither grieving nor exulti
 
 **Word-by-word:** स्वासु प्रजास्विव सदा (always as toward his own children) · समः प्राणभृतः प्रति (equal toward living beings) · एककालं चरन्मैक्षं (begging alms once a day; store मैक्षं print) · कुलानि दश पञ्च च (at fifteen households)
 
-> असंभवे वा भैक्षस्य चरन्ननशनान्यपि। अल्पमल्पं च भुञ्जानः पूर्वालाभे न जातुचित् ॥ १३ ॥
+> वृक्षमूलनिकेतो वा त्यक्तसर्वप्रियाप्रियः। न शोचन्न प्रहष्यंश्च तुल्यनिन्दात्मसंस्तुतिः ॥ ९ ॥
 
 **Translation:** or, when alms are unavailable, observing fasts as well; eating only a little at a time, never begging again if he failed to obtain alms before,
 
@@ -148,7 +148,7 @@ Tree-root abode, renouncing pleasant and unpleasant, neither grieving nor exulti
 
 **Word-by-word:** असंभवे वा भैक्षस्य (or when alms are unavailable) · चरन्ननशनान्यपि (observing fasts as well) · अल्पमल्पं च भुञ्जानः (eating only a little at a time) · पूर्वालाभे न जातुचित् (never begging again if he failed before)
 
-> अन्यान्यपि चरैल्लोभादलाभे सप्त पूरयन्। अलाभे यदि वा लाभे समदर्शी महातपाः ॥ १४ ॥
+> वृक्षमूलनिकेतो वा त्यक्तसर्वप्रियाप्रियः। न शोचन्न प्रहष्यंश्च तुल्यनिन्दात्मसंस्तुतिः ॥ ९ ॥
 
 **Translation:** nor wandering out of greed to other houses, yet completing seven houses when nothing is obtained—equalsighted in gain or non-gain, great in austerity;
 
@@ -174,7 +174,7 @@ Toward adze-hacker of one arm and sandal-anointer of the other, neither ill-will
 
 **Word-by-word:** वास्यैकं तक्षतो बाहुम् (toward one who hacks at one arm with an adze) · चन्दनेनैकमुक्षतः (another who anoints with sandal-paste) · नाकल्याणं न कल्याणं (neither ill-will nor partiality) · चिन्तयन्नुभयोस्तयोः (harbouring toward either of them)
 
-> न जिजीविषुवत्किंचिन्न मुमूर्षुवदाचरन्। जीवितं मरणं चैव नाभिनन्दन्न च द्विषन् ॥ १६ ॥
+> वास्यैकं तक्षतो बाहुं चन्दनेनैकमुक्षतः। नाकल्याणं न कल्याणं चिन्तयन्नुभयोस्तयोः ॥ १५ ॥
 
 **Translation:** Acting neither like one eager to live nor like one eager to die, neither welcoming nor hating either life or death;
 
@@ -182,7 +182,7 @@ Toward adze-hacker of one arm and sandal-anointer of the other, neither ill-will
 
 **Word-by-word:** न जिजीविषुवत्किंचित् (acting not at all like one eager to live) · न मुमूर्षुवदाचरन् (nor like one eager to die) · जीवितं मरणं चैव (life and death alike) · नाभिनन्दन्न च द्विषन् (neither welcoming nor hating)
 
-> याः काश्चिञ्जीवता शक्याः कर्तुमभ्युदयक्रियाः। ताः सर्वाः समतिक्रम्य निमेषादिव्यवस्थितः ॥ १७ ॥
+> वास्यैकं तक्षतो बाहुं चन्दनेनैकमुक्षतः। नाकल्याणं न कल्याणं चिन्तयन्नुभयोस्तयोः ॥ १५ ॥
 
 **Translation:** having transcended all rites for worldly advancement that a living man can perform, abiding only in involuntary bodily functions such as the blinking of an eye;
 
@@ -190,7 +190,7 @@ Toward adze-hacker of one arm and sandal-anointer of the other, neither ill-will
 
 **Word-by-word:** याः काश्चिञ्जीवता शक्याः (whatever rites a living man can perform) · कर्तुमभ्युदयक्रियाः (for worldly advancement) · ताः सर्वाः समतिक्रम्य (having transcended all those) · निमेषादिव्यवस्थितः (abiding only in blinking and involuntary functions)
 
-> तासु चाप्यनवस्थासु त्यक्तसरवेन्द्रियक्रियः। संपरित्यक्तधर्मार्थः सुनिर्णिक्तात्मकल्मषः ॥ १८ ॥
+> वास्यैकं तक्षतो बाहुं चन्दनेनैकमुक्षतः। नाकल्याणं न कल्याणं चिन्तयन्नुभयोस्तयोः ॥ १५ ॥
 
 **Translation:** having relinquished all sensory activity even in those transient bodily states, having wholly renounced both merit-seeking duty and wealth, with his inner stains thoroughly washed away;
 
@@ -198,7 +198,7 @@ Toward adze-hacker of one arm and sandal-anointer of the other, neither ill-will
 
 **Word-by-word:** तासु चाप्यनवस्थासु (even in those transient bodily states) · त्यक्तसरवेन्द्रियक्रियः (having relinquished all sensory activity; store print kept) · संपरित्यक्तधर्मार्थः (having wholly renounced merit-seeking duty and wealth) · सुनिर्णिक्तात्मकल्मषः (with inner stains thoroughly washed away)
 
-> निर्मुक्तः सर्वपापेभ्यो व्यतीतः सर्ववागुराः। न वशे कस्यचित्तिष्ठन्सधर्मा मातरिश्वनः ॥ १९ ॥
+> वास्यैकं तक्षतो बाहुं चन्दनेनैकमुक्षतः। नाकल्याणं न कल्याणं चिन्तयन्नुभयोस्तयोः ॥ १५ ॥
 
 **Translation:** freed from all sins, having passed beyond all snares, standing under no one’s control, sharing the nature of the wind—
 
@@ -206,7 +206,7 @@ Toward adze-hacker of one arm and sandal-anointer of the other, neither ill-will
 
 **Word-by-word:** निर्मुक्तः सर्वपापेभ्यो (freed from all sins) · व्यतीतः सर्ववागुराः (having passed beyond all snares) · न वशे कस्यचित्तिष्ठन् (standing under no one's control) · सधर्मा मातरिश्वनः (sharing the nature of the wind)
 
-> एतया सततं वृत्ा चरन्नेवंप्रकारया। देहं संस्थापयिष्यामि निर्भयं मार्गमास्थितः ॥ २० ॥
+> वास्यैकं तक्षतो बाहुं चन्दनेनैकमुक्षतः। नाकल्याणं न कल्याणं चिन्तयन्नुभयोस्तयोः ॥ १५ ॥
 
 **Translation:** conducting myself continually by this very mode of life, I shall bring this body to its final rest, established upon the fearless path.
 

@@ -28,7 +28,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It completes the identification.
 
-> समुद्धर गृहीत्वा मां कुलीनस्त्वं हि मे मतः। जानामि हि त्वां संशान्तं वीर्यवन्तं यशस्विनम् ॥ २२ ॥
+> तस्य शुक्रस्य कन्याहं स मां नूनं न बुध्यते। एष मे दक्षिणो राजन्पाणिस्ताम्रनखाङ्गलिः ॥ २१ ॥
 
 **Translation:** "take it and lift me out, for I deem you to be of noble lineage. Indeed I know you to be self-controlled, valiant, and renowned;"
 
@@ -42,7 +42,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It authorizes the rescue.
 
-> तस्मान्मां पतितामस्मात्कूपादुद्धर्तुमर्हसि ॥ २३ ॥
+> तस्य शुक्रस्य कन्याहं स मां नूनं न बुध्यते। एष मे दक्षिणो राजन्पाणिस्ताम्रनखाङ्गलिः ॥ २१ ॥
 
 **Translation:** "therefore you ought to rescue me who have fallen into this well.”"
 
@@ -72,7 +72,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It frames the rescue's legal danger.
 
-> गृहीत्वा दक्षिणे पाणावुज्चहार ततोऽवटात्। उ्द्धत्य चैनां तरसा तस्मात्कूपान्नराधिपः ॥ २५ ॥
+> तामथो ब्राह्मणीं कन्यां विज्ञायनहुषात्मजः ॥ २४ ॥
 
 **Translation:** "— grasped her by her right hand and drew her up from the pit; having lifted her swiftly from that well, the lord of men —"
 
@@ -86,7 +86,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It creates the claim she will press.
 
-> गच्छ भद्रे यथाकामं न भयं विद्यते तव। इत्युच्यमाना नृपतिं देवयानीदमुत्तरम् ॥ २६ ॥
+> तामथो ब्राह्मणीं कन्यां विज्ञायनहुषात्मजः ॥ २४ ॥
 
 **Translation:** "Yayāti said: ‘Go freely as you wish, O blessed lady; no danger remains for you.’ Thus addressed, Devayānī gave this reply to the king:"
 
@@ -100,7 +100,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It sets up her claim.
 
-> उवाच मामुपादाय गच्छ शीघ्रं प्रियो हि मे। गृहीताहं त्वया पाणौ तस्माद्धर्ता भविष्यसि ॥ २७ ॥
+> तामथो ब्राह्मणीं कन्यां विज्ञायनहुषात्मजः ॥ २४ ॥
 
 **Translation:** "‘Take me with you and go swiftly, for you are dear to me; I have been taken by the hand by you, and therefore you shall be my husband!’"
 
@@ -130,7 +130,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It refuses on varṇa grounds.
 
-> सर्वलोकगुरुः काव्यस्त्वं तस्य दुहिता शुभे। तस्मादपि भयं मेऽद्य ततः कल्याणि नार्हसि ॥ २९ ॥
+> इत्येवमुक्तो नृपतिराह क्षत्रकुलोद्भवः। त्वं भद्रे ब्राह्मणी तस्मान्मया नार्हसि सङ्गमम् ॥ २८ ॥
 
 **Translation:** "‘Kāvya is the preceptor of all the worlds, and you are his daughter, O auspicious one; I fear him too today — therefore, O blessed lady, this is not fitting for you.’"
 
@@ -144,7 +144,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It doubles the refusal.
 
-> यदि मद्धचनान्नाद्य मां नेच्छसि नराधिप। त्वामेव वरये पित्रा तस्माल्लप्स्यसि गच्छ हि ॥ ३० ॥
+> इत्येवमुक्तो नृपतिराह क्षत्रकुलोद्भवः। त्वं भद्रे ब्राह्मणी तस्मान्मया नार्हसि सङ्गमम् ॥ २८ ॥
 
 **Translation:** "Devayānī said: ‘If at my own word you do not desire me today, O lord of men, I shall choose you through my father — then you shall obtain me; go now!’"
 
@@ -174,7 +174,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It separates the pair.
 
-> क्वचिद्धत्वा च रुदती वृक्षमाश्रित्य धिष्ठिता। ततश्चिरायमाणायां दुहितर्यथ भार्गवः ॥ ३२ ॥
+> आमन्त्रयित्वा सुश्रोणीं ययातिः स्वपुरं ययौ। गते तु नाहुषे तस्मिन्देवयान्यप्यनिन्दिता ॥ ३१ ॥
 
 **Translation:** "— walking a little way while weeping, sat leaning against a tree. Meanwhile, as his daughter tarried long, Bhārgava,"
 
@@ -188,7 +188,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It holds her in place for the search.
 
-> संस्मृत्योवाच धात्रीं तां दुहितुः स्रेहविक्कुवः। धात्रि त्वमानय क्षिप्रं देवयानीं सुमध्यमाम् ॥ ३३ ॥
+> आमन्त्रयित्वा सुश्रोणीं ययातिः स्वपुरं ययौ। गते तु नाहुषे तस्मिन्देवयान्यप्यनिन्दिता ॥ ३१ ॥
 
 **Translation:** "— remembering her and overwhelmed by paternal affection, said to her nurse: ‘O nurse, bring back the slender-waisted Devayānī quickly!’"
 
@@ -202,7 +202,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It launches the search.
 
-> इत्युक्तमात्रे सा धात्री त्वरिताऽऽनयितुं गता। यत्रयत्र सखीभिः सा गता पदममार्गत ॥ ३४ ॥
+> आमन्त्रयित्वा सुश्रोणीं ययातिः स्वपुरं ययौ। गते तु नाहुषे तस्मिन्देवयान्यप्यनिन्दिता ॥ ३१ ॥
 
 **Translation:** "No sooner was this spoken than the nurse hurried off to fetch her; wherever she had gone with her companions, she tracked her footprints."
 
@@ -216,7 +216,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It finds the trail.
 
-> सा ददर्श तथा दीनां श्रमार्तां रुदतीं स्थिताम्। वृत्तान्तं किमिदं भद्रे शीघ्रं वद पिताह्वयत् ॥ ३५ ॥
+> आमन्त्रयित्वा सुश्रोणीं ययातिः स्वपुरं ययौ। गते तु नाहुषे तस्मिन्देवयान्यप्यनिन्दिता ॥ ३१ ॥
 
 **Translation:** "She beheld her sitting there, wretched, exhausted, and weeping: ‘What has happened, O blessed lady? Tell me quickly — your father has summoned you!’"
 
@@ -230,7 +230,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It opens the report.
 
-> एवमुक्ताह धात्रीं तां शर्मिष्ठावृजिनं कृतम्। उवाच शोकसंतप्ता घूर्णिकामागतां पुरः ॥ ३६ ॥
+> आमन्त्रयित्वा सुश्रोणीं ययातिः स्वपुरं ययौ। गते तु नाहुषे तस्मिन्देवयान्यप्यनिन्दिता ॥ ३१ ॥
 
 **Translation:** "Thus addressed, she told the nurse of the wrong committed by Śarmiṣṭhā, and, consumed with grief, spoke to Ghūrṇikā who stood before her:"
 
@@ -260,7 +260,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It launches the dispatch.
 
-> नेदानीं संप्रवेक्ष्यामि नगरं वृषपर्वणः ॥ ३८ ॥
+> त्वरितं घूर्णिके गच्छ शीघ्रमाचक्ष्व मे पितुः ॥ ३७ ॥
 
 **Translation:** "‘I shall not now enter the city of Vṛṣaparvan!’"
 
@@ -274,7 +274,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It states the demand.
 
-> सा तत्र त्वरितं गत्वा घूर्णिकाऽसुरमन्दिरम् ॥ ३९ ॥
+> त्वरितं घूर्णिके गच्छ शीघ्रमाचक्ष्व मे पितुः ॥ ३७ ॥
 
 **Translation:** "Going swiftly there to the Asura’s residence, Ghūrṇikā,"
 
@@ -288,7 +288,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **Significance:** It delivers the message.
 
-> दृष्ट्रा काव्यमुवाचेदं संभ्रमाविष्टचेतना। आचचक्षे महाप्राज्ञं देवयानीं वने हताम् ॥ ४० ॥
+> त्वरितं घूर्णिके गच्छ शीघ्रमाचक्ष्व मे पितुः ॥ ३७ ॥
 
 **Translation:** "— upon seeing Kāvya, spoke to him with a mind overcome by agitation; she reported to the greatly wise sage that Devayānī had been struck down in the forest."
 

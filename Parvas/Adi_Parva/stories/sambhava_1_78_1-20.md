@@ -28,7 +28,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It opens the youth-exchange sequence on which the chapter turns.
 
-> जरावली च मां तात पलितानि च पर्यगुः। काव्यस्योशनसः शापान्न च तृप्तोऽस्मि यौवने ॥ २ ॥
+> जरां प्राप्य ययातिस्तु स्वपुरं प्राप्य चैव हि। पुत्रं जयेष्ठं वरिष्ठं च यदुमित्यब्रवीद्धचः ॥ १ ॥
 
 **Translation:** "Yayāti said: O dear son, old age, wrinkles, and grey hairs have come upon me through the curse of Kāvya Uśanas, yet I am not satiated with youth."
 
@@ -42,7 +42,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It names the cause (Śukra's curse, 1.77) and the motive (unsated youth) in one verse.
 
-> त्वं यदो प्रतिपद्यस्व पाप्मानं जरया सह। यौवनेन त्वदीयेन चरेयं विषयानहम् ॥ ३ ॥
+> जरां प्राप्य ययातिस्तु स्वपुरं प्राप्य चैव हि। पुत्रं जयेष्ठं वरिष्ठं च यदुमित्यब्रवीद्धचः ॥ १ ॥
 
 **Translation:** "O Yadu, take upon yourself this affliction together with my old age; with your youth I would enjoy the pleasures of the senses."
 
@@ -56,7 +56,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It states the exchange's terms that Yadu's refusal will contest.
 
-> पूर्णे वर्षसहस्रे तु पुनस्ते यौवनं त्वहम्। दत्त्वा स्वं प्रतिपत्स्यामि पाप्मानं जरया सह ॥ ४ ॥
+> जरां प्राप्य ययातिस्तु स्वपुरं प्राप्य चैव हि। पुत्रं जयेष्ठं वरिष्ठं च यदुमित्यब्रवीद्धचः ॥ १ ॥
 
 **Translation:** "When a full thousand years have elapsed, I shall return your youth to you and take back my own affliction along with old age."
 
@@ -86,7 +86,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It begins the three refusals, each cataloguing old age from a different angle.
 
-> सितस्मश्रुर्निरानन्दो जरया शिथिलीकृतः। वलीसङ्गतगात्रस्तु दुर्दरशों दुर्बलः कृशः ॥ ६ ॥
+> जरायां बहवो दोषाः पानभोजनकारिताः। तस्माञ्जरां न ते राजन्ग्रहीष्य इति मे मतिः ॥ ५ ॥
 
 **Translation:** "White-bearded, joyless, loosened in limb by old age, with a body covered in wrinkles, unsightly, feeble, and emaciated,"
 
@@ -100,7 +100,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It paints the visible decay the exchange would transfer.
 
-> अशक्तः कार्यकरणे परिभूतः स यौवतैः। सहोपजीविभिश्चैव तां जरां नाभिकामये ॥ ७ ॥
+> जरायां बहवो दोषाः पानभोजनकारिताः। तस्माञ्जरां न ते राजन्ग्रहीष्य इति मे मतिः ॥ ५ ॥
 
 **Translation:** "incapable of performing actions, slighted by youths and dependents alike — such old age I do not desire."
 
@@ -114,7 +114,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It completes Yadu's case: body, capacity, and honour all forfeit.
 
-> सन्ति ते बहवः पुत्रा मत्तः प्रियतरा नृप। जरां ग्रहीतुं धर्मज्ञ तस्मादन्यं वृणीष्व वै ॥ ८ ॥
+> जरायां बहवो दोषाः पानभोजनकारिताः। तस्माञ्जरां न ते राजन्ग्रहीष्य इति मे मतिः ॥ ५ ॥
 
 **Translation:** "You have many sons, O king, dearer to you than I am; O knower of dharma, choose another among them to accept your old age."
 
@@ -144,7 +144,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It founds the Yādava line's exclusion from kingship, a dynastic sentence carried into later epic memory.
 
-> प्रत्याख्यातस्तु राजा स तुर्वसुं प्रत्युवाच ह। तुर्वसो प्रतिपद्यस्व पाप्मानं जरया सह। यौवनेन चरेयं वै विषयांस्तव पुत्रक ॥ १० ॥
+> यत्त्वं मे हदयाज्जातो वयः स्वं न प्रयच्छसि। तस्मादराज्यभाक्तात प्रजा तव भविष्यति ॥ ९ ॥
 
 **Translation:** "Thus rejected, that king spoke to Turvasu: O Turvasu, take upon yourself this affliction together with my old age; with your youth, O little son, I would enjoy the pleasures of the senses."
 
@@ -158,7 +158,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It restages the offer to the second son, establishing the pattern Turvasu, Druhyu will repeat.
 
-> पूर्णे वर्षसहस्रे तु पुनर्दास्यामि यौवनम्। स्वं चैव प्रतिपत्स्यामि पाप्मानं जरया सह ॥ ११ ॥
+> यत्त्वं मे हदयाज्जातो वयः स्वं न प्रयच्छसि। तस्मादराज्यभाक्तात प्रजा तव भविष्यति ॥ ९ ॥
 
 **Translation:** "When a full thousand years have elapsed, I shall give back your youth and take back my own affliction together with old age."
 
@@ -172,7 +172,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It completes the second offer before Turvasu's refusal (v.12).
 
-> न कामये जरां तात कामभोगप्रणाशिनीम्। बलरूपान्तकरणीं बुद्धिप्राणप्रणाशिनीम् ॥ १२ ॥
+> यत्त्वं मे हदयाज्जातो वयः स्वं न प्रयच्छसि। तस्मादराज्यभाक्तात प्रजा तव भविष्यति ॥ ९ ॥
 
 **Translation:** "Turvasu said: I do not desire old age, O father, which destroys sensual enjoyment, puts an end to strength and beauty, and ruins intellect and vital breath."
 
@@ -202,7 +202,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It pronounces the extinction sentence that verses 14–15 then picture from within.
 
-> संकीर्णाचारधरमेषु प्रतिलोमचरेषु च। पिशिताशिषु चान्त्येषु मूढ राजा भविष्यसि ॥ १४ ॥
+> यत्त्वं मे हदयाञ्चातो वयः स्वं न प्रयच्छसि। तस्मात्प्रजा समुच्छेदं तुर्वसो तव यास्यति ॥ १३ ॥
 
 **Translation:** "O fool, you shall become king over degraded men of mixed conduct and dharma, who live in reverse order and eat flesh;"
 
@@ -216,7 +216,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It pictures the cursed reign from which verse 15 widens to whole peoples.
 
-> गुरुदारप्रसक्तेषु तिर्यग्योनिगतेषु च। पशुधर्मेषु पापेषु म्लेच्छेषु त्वं भविष्यसि ॥ १५ ॥
+> यत्त्वं मे हदयाञ्चातो वयः स्वं न प्रयच्छसि। तस्मात्प्रजा समुच्छेदं तुर्वसो तव यास्यति ॥ १३ ॥
 
 **Translation:** "you shall dwell among sinful Mlecchas who behave like beasts, who consort with their elders' wives and follow the ways of animals."
 
@@ -246,7 +246,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It marks the sequence's turn to the third son, whose mother-link ties 1.78 back to 1.76–77.
 
-> द्रह्यो त्वं प्रतिपद्यस्व वर्णरूपविनाशिनीम्। जरां वर्षसहस्रं मे यौवनं स्वं ददस्व च ॥ १७ ॥
+> एवं स तुर्वसुं शप्त्वा ययातिः सुतमात्मनः। शर्मिष्ठायाः सुतं द्रद्युमिदं वचनमब्रवीत् ॥ १६ ॥
 
 **Translation:** "Yayāti said: O Druhyu, take upon yourself this old age that destroys complexion and beauty for a thousand years, and give me your youth."
 
@@ -260,7 +260,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It completes the third offer before the third refusal.
 
-> पू्ण वर्षसहस्रे तु पुनर्दास्यामि यौवनम्। स्वं चादास्यामि भूयोऽहं पाप्मानं जरया सह ॥ १८ ॥
+> एवं स तुर्वसुं शप्त्वा ययातिः सुतमात्मनः। शर्मिष्ठायाः सुतं द्रद्युमिदं वचनमब्रवीत् ॥ १६ ॥
 
 **Translation:** "When a full thousand years have elapsed, I shall return your youth and take back again my own affliction along with old age."
 
@@ -274,7 +274,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It closes the offer's final iteration before Druhyu speaks.
 
-> न गजं न रथं नाश्वं जीर्णों भुङ्गे न च सखियम्। वाग्भङ्गश्चास्य भवति तां जरां नाभिकामये ॥ १९ ॥
+> एवं स तुर्वसुं शप्त्वा ययातिः सुतमात्मनः। शर्मिष्ठायाः सुतं द्रद्युमिदं वचनमब्रवीत् ॥ १६ ॥
 
 **Translation:** "Druhyu said: An old man cannot enjoy an elephant, a chariot, a horse, or a woman, and his speech breaks down; such old age I do not desire."
 
@@ -288,7 +288,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **Significance:** It gives the third refusal its most pointed form — appetite's objects listed against appetite's age.
 
-> यत्त्वं मे हदयाज्जातो वयः स्वं न प्रयच्छसि। तस्माद्वद्यो प्रियः कामो न ते संपत्स्यते क्वचित् ॥ २० ॥
+> एवं स तुर्वसुं शप्त्वा ययातिः सुतमात्मनः। शर्मिष्ठायाः सुतं द्रद्युमिदं वचनमब्रवीत् ॥ १६ ॥
 
 **Translation:** "Yayāti said: Since you, born from my own heart, will not give me your youth, therefore, O Druhyu, your cherished desire shall never be fulfilled anywhere."
 

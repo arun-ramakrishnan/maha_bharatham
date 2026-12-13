@@ -28,7 +28,7 @@ Vaiśampāyana states the turn: addressed thus by Śarmiṣṭhā, the king reco
 
 **Significance:** It converts Śarmiṣṭhā's argument from verses 21–40 into the king's acknowledged duty.
 
-> स समागम्य शर्मिष्ठां यथा काममवाप्य च। अन्योन्यं चाभिसंपूज्य जग्मतुस्तौ यथागतम् ॥ ४२ ॥
+> वैशंपायन उवाच। एवमुक्तस्तु राजा स तथ्यमित्यभिजज्ञिवान्। पूजयामास शर्मिष्ठां धर्मं च प्रत्यपादयत् ॥ ४१ ॥
 
 **Translation:** "Having united with Śarmiṣṭhā and attained his heart's desire, each honoring the other, the two departed as they had come."
 
@@ -58,7 +58,7 @@ Vaiśampāyana states the turn: addressed thus by Śarmiṣṭhā, the king reco
 
 **Significance:** It makes the secret union generative: a child now binds what the settlement had kept apart.
 
-> प्रयज्ञे च ततः काले राजन्नराजीवलोचना। कुमारं देवगर्भाभं राजीवनिभलोचनम् ॥ ४४ ॥
+> तस्मिन्समागमे सुभ्रूः शर्मिष्ठा चारुहासिनी। लेभे गर्भं प्रथमतस्तस्मान्नृपतिसत्तमात् ॥ ४३ ॥
 
 **Translation:** "And in due time, O king, the lotus-eyed lady gave birth to a son radiant as a child of the gods, with eyes resembling lotuses."
 

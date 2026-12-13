@@ -28,7 +28,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It inverts the chapter title's promise: the anger adhyāya opens in joined stars and rejoicing.
 
-> प्रजानां श्रीरिवाभ्याशे शर्मिष्ठा ह्यभवद्धधूः। पन्नगीवोग्ररूपा वै देवयानी ममाप्यभूत् ॥ २ ॥
+> तस्मिन्नक्षत्रसंयोगे शुक्ने पुण्यक्षगेन्दुना। स राजा मुमुदे सम्राट् तया शर्मिष्ठया सह ॥ १ ॥
 
 **Translation:** "He reflected: 'Like the goddess Śrī close at hand for my subjects has Śarmiṣṭhā become as my bride, whereas Devayānī has become to me like a fierce-visaged serpent.'"
 
@@ -42,7 +42,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It states, before any act, the estrangement the wine scene will make audible (1.77.16–18).
 
-> पर्जन्य इव सस्यानां देवानाममृतं यथा। तद्धन्ममापि संभूता शर्मिष्ठा वार्षपर्वणी। इत्येवं मनसा ज्ञात्वा देवयानीमवर्जयत् ॥ ३ ॥
+> तस्मिन्नक्षत्रसंयोगे शुक्ने पुण्यक्षगेन्दुना। स राजा मुमुदे सम्राट् तया शर्मिष्ठया सह ॥ १ ॥
 
 **Translation:** "'As rain-clouds are to crops and nectar is to the gods, even so has Śarmiṣṭhā, daughter of Vṛṣaparvan, become for me.' Thinking thus in his mind, he kept aloof from Devayānī."
 
@@ -72,7 +72,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It brings the grove's secret into the queen's hearing — the knowledge the fiction of 1.77.7–8 must manage.
 
-> अभिगम्य च शर्मिष्ठां देवयान्यब्रवीदिदम् ॥ ५ ॥
+> श्रुत्वा कुमारं जातं तु देवयानी शुचिस्मिता। चिन्तयामास दुःखार्ता शर्मिष्ठां प्रति भारत ॥ ४ ॥
 
 **Translation:** "Approaching Śarmiṣṭhā, Devayānī spoke these words:"
 
@@ -86,7 +86,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It stages the confrontation the whole settlement was designed to prevent.
 
-> किमिदं वृजिनं सुभ्रु कृतं वै कामलुब्धया ॥ ६ ॥
+> श्रुत्वा कुमारं जातं तु देवयानी शुचिस्मिता। चिन्तयामास दुःखार्ता शर्मिष्ठां प्रति भारत ॥ ४ ॥
 
 **Translation:** "Devayānī said: 'What is this sin, O fair-browed one, that you have committed out of greed for desire?'"
 
@@ -116,7 +116,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It invents the *varada* (boon-giver) whose unnamed anonymity the next verses must protect (1.77.9–10).
 
-> अपत्याथे स तु मया वृतो वै चारुहासिनि। नाहमन्यायतः काममाचरामि शुचिस्मिते। तस्मादृषेर्ममापत्यमिति सत्यं ब्रवीमि ते ॥ ८ ॥
+> ऋषिरभ्यागतः कश्चिद्ध्मात्मा वेदपारगः। स मया वरदः कामं याचितो धर्मसंहितम् ॥ ७ ॥
 
 **Translation:** "For the sake of offspring I chose him, O sweetly smiling one. I do not pursue desire unrighteously, O bright-smiling lady — from that sage is my child; this truth I tell you.'"
 
@@ -146,7 +146,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It tests the fiction at its weakest joint — a boon-giver must have a name — which verse 10 must dissolve.
 
-> तपसा तेजसा चैव दीप्यमानं यथा रविम्। तं दृष्ट्या मम संप्रष्टुं शक्तिर्नासीच्छुचिस्मिते ॥ १० ॥
+> शोभनं भीरु यद्येवमथ स ज्ञायते द्विजः। गोत्रनामाभिजनतो वेत्तुमिच्छामि तं द्विजम् ॥ ९ ॥
 
 **Translation:** "Śarmiṣṭhā said: 'Blazing with austerity and splendor like the sun — seeing him, I had no power to question him, O bright-smiling one.'"
 
@@ -160,7 +160,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It preserves the fiction by making anonymity a property of holiness itself.
 
-> देवयान्युवाच। यद्येतदेवं शर्मिष्ठे न मन्युर्विद्यते मम। अपत्यं यदि ते लब्धं ज्येष्ठाच्ेष्ठाच्च वै द्धिजात् ॥ ११ ॥
+> शोभनं भीरु यद्येवमथ स ज्ञायते द्विजः। गोत्रनामाभिजनतो वेत्तुमिच्छामि तं द्विजम् ॥ ९ ॥
 
 **Translation:** "Devayānī said: 'If this is so, Śarmiṣṭhā, I harbor no anger — if your child was obtained from an elder and foremost twice-born.'"
 
@@ -174,7 +174,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It closes the confrontation with belief purchased by splendour — the secret survives as a sage's boon.
 
-> अन्योन्यमेवमुक्त्वा तु संप्रहस्य च ते मिथः। जगाम भार्गवी वेश्म तथ्यमित्यवजग्मुषी ॥ १२ ॥
+> शोभनं भीरु यद्येवमथ स ज्ञायते द्विजः। गोत्रनामाभिजनतो वेत्तुमिच्छामि तं द्विजम् ॥ ९ ॥
 
 **Translation:** "Vaiśampāyana said: Having spoken thus to one another and laughed together in private, the Bhārgava lady returned to her palace, convinced that it was the truth."
 
@@ -204,7 +204,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It balances the secret son of 1.76.44 with the two public heirs, Yadu and Turvasu, ancestors to come.
 
-> तस्मिन्काले तु राजर्षिर्ययातिः पृथिवीपतिः। माध्वीकरससंयुक्तां मदिरां मदवर्धनीम् ॥ १४ ॥
+> ययातिर्देवयान्यां तु पुत्रावजनयन्नूपः। यदुं च तुर्वसुं चैव शक्रविष्णू इवापरौ ॥ १३ ॥
 
 **Translation:** "At that time, however, the royal sage Yayāti, lord of the earth, intoxicating liquor mixed with mādhvīka wine, heightening revelry,"
 
@@ -218,7 +218,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It opens the wine sequence that will do what argument could not — loosen Devayānī's speech (1.77.16ff.).
 
-> पाययामास शुक्रस्य तनयां रक्तपिङ्गलाम्। पीत्वा पीत्वा च मदिरां देवयानी मुमोह सा ॥ १५ ॥
+> ययातिर्देवयान्यां तु पुत्रावजनयन्नूपः। यदुं च तुर्वसुं चैव शक्रविष्णू इवापरौ ॥ १३ ॥
 
 **Translation:** "and caused Śukra's daughter to drink that reddish-tawny liquor. Drinking the wine again and again, Devayānī lost her senses."
 
@@ -248,7 +248,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It stages the release of everything verses 4–12 contained: grief, suspicion, and warning in music.
 
-> राजवद्रूपवेषौ ते किमर्थं त्वमिहागतः। केन कार्येण संप्राप्तो निर्जनं गहनं वनम् ॥ १७ ॥
+> रुदती गायमाना च नृत्यन्ती च मुहुर्मुहुः। बहु प्रलपती देवी राजानमिदमब्रवीत् ॥ १६ ॥
 
 **Translation:** "'Your form and attire are like a king's — why have you come here? On what errand have you reached this uninhabited, dense forest?'"
 
@@ -262,7 +262,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It converts suspicion into theatrical accusation, performed before the court-party.
 
-> द्विजश्रेष्ठ नृपश्रेष्ठो ययातिश्चोग्रदर्शनः। तस्मादितः पलायस्व हितमिच्छसि चेद्विज ॥ १८ ॥
+> रुदती गायमाना च नृत्यन्ती च मुहुर्मुहुः। बहु प्रलपती देवी राजानमिदमब्रवीत् ॥ १६ ॥
 
 **Translation:** "'O best of Brahmins, Yayāti, foremost of kings, is fierce to behold! Therefore flee from here, O twice-born, if you wish your own welfare!'"
 
@@ -292,7 +292,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **Significance:** It re-seals the secret by discrediting its leak, as laughter did in verse 12.
 
-> ततो वर्षवरान्मूकान्व्यङ्गन्वृद्धांच पङ्गुकान्। रक्षणे देवयान्याः स पोषणे च शशास तान् ॥ २० ॥
+> इत्येवं प्रलपन्तीं तां देवयानीं तु नाहुषः। भर्त्सयामास वचनैरन्हां पापवर्धनीम् ॥ १९ ॥
 
 **Translation:** "Then he instructed eunuch chamberlains, mutes, the maimed, the aged, and the lame to guard and look after Devayānī."
 

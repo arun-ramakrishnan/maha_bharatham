@@ -22,7 +22,7 @@ Janamejaya asks: by what act of Dharma was the curse incurred, and by whose curs
 
 **Word-by-word:** kiṃ kṛtaṃ karma dharmeṇa (what act done by Dharma) · yena śāpam upeyivān (by which he incurred curse) · kasya śāpāc ca brahmarṣeḥ (and by whose curse the Brahmarṣi) · śūdrayonāv ajāyata (was born in Śūdra womb)
 
-> बभूव ब्राह्मणः कश्चिन्माण्डव्य इति विश्रुतः। धृतिमान्सर्वधर्मज्ञः सत्ये तपसि च स्थितः ॥ २ ॥
+> किं कृतं कर्म धर्मेण येन शापमुपेयिवान्। कस्य शापाच्च ब्रह्मरषेः शुद्रयोनावजायत ॥ १ ॥
 
 **Translation:** Vaiśampāyana said: ‘There was a Brāhmaṇa named Māṇḍavya, of great renown—self-controlled, knower of all the principles of dharma, abiding in truth and austerity.’
 
@@ -30,7 +30,7 @@ Janamejaya asks: by what act of Dharma was the curse incurred, and by whose curs
 
 **Word-by-word:** babhūva brāhmaṇaḥ kaścin māṇḍavya iti viśrutaḥ (there was a certain Brāhmaṇa named Māṇḍavya, renowned) · dhṛtimān sarvadharJñaḥ (self-controlled, knower of all dharma-principles) · satye tapasi ca sthitaḥ (abiding in truth and austerity)
 
-> स तीर्थयात्रां विचरन्नाजगाम यदृच्छया। संनिकृष्टानि तीर्थानि ग्रामाणां यानि कानि च। त्राश्रमपदं कृत्वा वसति स्म महामुनिः ॥ ३ ॥
+> किं कृतं कर्म धर्मेण येन शापमुपेयिवान्। कस्य शापाच्च ब्रह्मरषेः शुद्रयोनावजायत ॥ १ ॥
 
 **Translation:** Wandering on a pilgrimage, he came by chance to a place where there were sacred fords in proximity, and whatever villages were there; having made that a hermitage-residence, that great sage lived there.
 
@@ -38,7 +38,7 @@ Janamejaya asks: by what act of Dharma was the curse incurred, and by whose curs
 
 **Word-by-word:** sa tīrthayātrāṃ vicaran (he wandering on pilgrimage) · ājagāma yadṛcchayā (came by chance) · saṃnikṛṣṭāni tīrthāni (sacred fords in proximity) · grāmāṇāṃ yāni kāni ca (whatever villages there were) · āśramapadaṃ kṛtvā (having made a hermitage-residence) · vasati sma mahāmuniḥ (that great sage lived)
 
-> स आश्रमपदद्धारि वृक्षमूले महातपाः। ऊर्ध्वबाहुर्महायोगी तस्थौ मौनव्रतान्वितः ॥ ४ ॥
+> किं कृतं कर्म धर्मेण येन शापमुपेयिवान्। कस्य शापाच्च ब्रह्मरषेः शुद्रयोनावजायत ॥ १ ॥
 
 **Translation:** At the foot of a tree in that hermitage, the great ascetic, a great yogin with arms raised up and observing the vow of silence, stood in a state of ecstasy.
 
@@ -64,7 +64,7 @@ After a very long time of his austerity, goods-stealing robbers come to the herm
 
 **Word-by-word:** tasya kālena mahatā tasmiṃs tapasi vartataḥ (after a very long time, while he was engaged in that austerity) · tam āśramam anuprāptā dasyavo loptrahāriṇaḥ (robbers who steal goods came to that hermitage)
 
-> अनुसार्यमाणा बहुभी रक्षिभिर्भरतर्षभ। तामेव वसतिं जग्मुस्ते ग्रामाल्लोप्रहारिणः ॥ ६ ॥
+> तस्य कालेन महता तस्मिस्तपसि वर्ततः। तमाश्रममनुप्राप्ता दस्यवो लोप्त्रहारिणः ॥ ५ ॥
 
 **Translation:** Pursued by many guards, O bull of the Bharatas, those robbers of goods came to that very residence from the village.
 
@@ -72,7 +72,7 @@ After a very long time of his austerity, goods-stealing robbers come to the herm
 
 **Word-by-word:** anusaryamāṇā bahubhī rakṣibhir bharatarṣabha (pursued by many guards, O bull of the Bharatas) · tām eva vasatiṃ jagmus te (to that very residence those came) · grāmāl loprahāriṇaḥ (from the village, the goods-robbers)
 
-> यस्मिन्नावसथे शेते स मुनिः संशितन्नतः। ते तस्यावसथे लोप्त्रं दस्यवः कुरुसत्तम ॥ ७ ॥
+> तस्य कालेन महता तस्मिस्तपसि वर्ततः। तमाश्रममनुप्राप्ता दस्यवो लोप्त्रहारिणः ॥ ५ ॥
 
 **Translation:** In which abode he lay, that ascetic of steadfast vows; in his abode, O best of the Kurus, the robbers (deposited) their loot.
 
@@ -80,7 +80,7 @@ After a very long time of his austerity, goods-stealing robbers come to the herm
 
 **Word-by-word:** yasminn āvasathe śete sa muniḥ saṃśitavrataḥ (in which abode that steadfast-vowed ascetic lay; store saṃśitannataḥ print kept) · te tasyāvasathe loptraṃ dasyavaḥ kurusattama (in his abode the robbers deposited their loot, O best of the Kurus)
 
-> निधाय च भयाल्लीनास्तत्रैवानागते बले। तेषु लीनेष्वथो शीघ्रं ततस्तद्रक्षिणां बलम् ॥ ८ ॥
+> तस्य कालेन महता तस्मिस्तपसि वर्ततः। तमाश्रममनुप्राप्ता दस्यवो लोप्त्रहारिणः ॥ ५ ॥
 
 **Translation:** And having deposited it, from fear they lay hidden there itself, before the force had arrived. When they were thus hidden, then quickly thereafter the force of those guards
 
@@ -106,7 +106,7 @@ The guards' force arrives, does not see the robbers, and asks the sage what happ
 
 **Word-by-word:** ājagāma tato 'paśyaṃḥ (came there, not seeing them) — store print āpasyamst kept in blockquote; gloss: apaśyan (not seeing) · tam ṛṣiṃ taskarānugāḥ (the guards pursuing thieves asked that sage) · tam apṛcchans tato rājan (him they asked then, O king) · tathāvṛttaṃ tapodhanam (the ascetic concerning what had happened)
 
-> कतरेण पथा याता दस्यवो द्विजसत्तम। तेन गच्छामहे ब्रह्मान्यथा शीघ्रतरं वयम् ॥ १० ॥
+> आजगाम ततोऽपश्यंस्तमृषिं तस्करानुगाः। तमपृच्छंस्ततो राजंस्तथावृत्तं तपोधनम् ॥ ९ ॥
 
 **Translation:** ‘By which path did the robbers go, O best of the twice-born? We shall go by that way, O Brāhmaṇa; otherwise, quickly, we [shall do so].’
 
@@ -114,7 +114,7 @@ The guards' force arrives, does not see the robbers, and asks the sage what happ
 
 **Word-by-word:** katarēṇa pathā yātā dasyavo dvijasattama (by which path did the robbers go, O best of twice-born) · tena gacchāmahe brahman (by that way we shall go, O Brāhmaṇa) · anyathā śīghrataraṃ vayam (otherwise quickly we shall)
 
-> तथा तु रक्षिणां तेषां ब्रुवतां स तपोधनः। न किंचिद्धचनं राजन्नब्रवीत्साध्वसाधु वा ॥ ११ ॥
+> आजगाम ततोऽपश्यंस्तमृषिं तस्करानुगाः। तमपृच्छंस्ततो राजंस्तथावृत्तं तपोधनम् ॥ ९ ॥
 
 **Translation:** When the guards spoke thus, that ascetic said nothing in reply, O king, whether good or bad.
 
@@ -122,7 +122,7 @@ The guards' force arrives, does not see the robbers, and asks the sage what happ
 
 **Word-by-word:** tathā tu rakṣiṇāṃ teṣāṃ bruvatāṃ (when the guards spoke thus) · sa tapodhantaḥ (that ascetic; store print tapodhantaḥ = tapodhanaḥ kept) · na kiṃcid vacanam rājan (nothing in reply, O king) · abravīt sādhu-asādhu vā (said, whether good or bad)
 
-> ततस्ते राजपुरुषा विचिन्वानास्तमाश्रमम्। दद्दशुस्तत्र लीनांस्तांश्चोरांस्तद्रव्यमेव च ॥ १२ ॥
+> आजगाम ततोऽपश्यंस्तमृषिं तस्करानुगाः। तमपृच्छंस्ततो राजंस्तथावृत्तं तपोधनम् ॥ ९ ॥
 
 **Translation:** Then those king’s men, searching that hermitage, saw there the robbers lying hidden, and the goods with them.
 
@@ -148,7 +148,7 @@ Suspicion arises in the guards against the sage; seizing him, they report him to
 
 **Word-by-word:** tataḥ śaṅkā samabhavad rakṣiṇāṃ taṃ muniṃ prati (then suspicion arose in the guards against that sage) · saṃyamya enam (having seized him) · tato rājñe dasyūṃś caiva nyavedayan (reported him to the king along with the robbers)
 
-> तं राजा सह तैश्चोरैरन्वशाद्वध्यतामिति। स रक्षिभिस्तैरज्ञातः शूले प्रोतो महातपाः ॥ १४ ॥
+> ततः शङ्का समभवद्रक्षिणां तं मुनिं प्रति। संयम्यैनं ततो राज्ञे दस्यूं्चैव न्यवेदयन् ॥ १३ ॥
 
 **Translation:** The king sentenced him, together with those robbers, to death. By those guards, not recognized, that great ascetic was impaled on a stake.
 
@@ -156,7 +156,7 @@ Suspicion arises in the guards against the sage; seizing him, they report him to
 
 **Word-by-word:** taṃ rājā saha taiś corair anvaśād vadhyatām iti (the king sentenced him together with those thieves to death) · sa rakṣibhis tair ajñātaḥ (he, by those guards unrecognized) · śūle proto mahātapāḥ (that great ascetic impaled on a stake)
 
-> ततस्ते शूलमारोप्य तं मुनिं रक्षिणस्तदा। प्रतिजग्मुर्महीपालं धनान्यादाय तान्यथ ॥ १५ ॥
+> ततः शङ्का समभवद्रक्षिणां तं मुनिं प्रति। संयम्यैनं ततो राज्ञे दस्यूं्चैव न्यवेदयन् ॥ १३ ॥
 
 **Translation:** Then having raised that sage on the stake, those guards at that time went back to the king, taking those goods with them.
 
@@ -164,7 +164,7 @@ Suspicion arises in the guards against the sage; seizing him, they report him to
 
 **Word-by-word:** tatas te śūlam āropya taṃ muniṃ rakṣiṇas tadā (then having raised that sage on the stake, those guards at that time) · pratijagmur mahīpālaṃ (went back to the king) · dhanāny ādāya tāny atha (then taking those goods)
 
-> शूलस्थः स तु धर्मात्मा कालेन महता ततः। निराहारोऽपि विप्र्षिर्मरणं नाभ्यपद्यत ॥ १६ ॥
+> ततः शङ्का समभवद्रक्षिणां तं मुनिं प्रति। संयम्यैनं ततो राज्ञे दस्यूं्चैव न्यवेदयन् ॥ १३ ॥
 
 **Translation:** Standing on the stake, that righteous-souled sage, after a very long time, though without food, O Brāhmaṇa, did not meet death.
 
@@ -190,7 +190,7 @@ He keeps his vital breaths, bringing in air, roasted on the stake-tip by that au
 
 **Word-by-word:** dhārayāmāsa ca prāṇān (he kept his vital breaths) · ūṣīṃś ca samupānayat (and brought in air) · śūlāgre tapyamānena (while being roasted on the stake-tip) · tapasena mahātmanā (by that austerity, O great soul)
 
-> सन्तापं परमं जग्मुर्मुनयस्तपसाऽन्विताः। ते रात्रौ शकुना भूत्वा सन्निपत्य तु भारत। दर्शयन्तो यथाशक्ति तमपृच्छन्द्रिजोत्तमम् ॥ १८ ॥
+> धारयामास च प्राणानूषींश्च समुपानयत्। शूलाग्रे तप्यमानेन तपस्तेन महात्मना ॥ १७ ॥
 
 **Translation:** The sages endowed with austerity went to extreme distress. Having become birds (śakuna) at night, O Bhārata, having gathered together, displaying themselves according to their power, they asked that best of the twice-born:
 
@@ -198,7 +198,7 @@ He keeps his vital breaths, bringing in air, roasted on the stake-tip by that au
 
 **Word-by-word:** santāpaṃ paramaṃ jagmur munayas tapasānvitāḥ (the austerity-endowed sages went to extreme distress) · te rātrau śakunā bhūtvā sannipatya tu bhārata (having become birds at night, having gathered together, O Bhārata) · darśayanto yathāśakti tam apṛcchand dvijottamam (displaying themselves according to power, they asked that best of the twice-born)
 
-> श्रोतुमिच्छामहे ब्रह्मन्किं पापं कृतवानसि। येनेह समनुप्राप्तं शूले दुःखभयं महत् ॥ १९ ॥
+> धारयामास च प्राणानूषींश्च समुपानयत्। शूलाग्रे तप्यमानेन तपस्तेन महात्मना ॥ १७ ॥
 
 **Translation:** ‘We wish to hear, O Brāhmaṇa: what sin have you committed, by which this great misery and fear of the stake has come upon you here?’
 

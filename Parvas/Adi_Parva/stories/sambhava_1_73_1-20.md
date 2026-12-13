@@ -28,7 +28,7 @@
 
 **Significance:** It states the doctrine's thesis.
 
-> यः समुत्पतितं क्रोधं निगृह्हाति हयं यथा। स यन्तेत्युच्यते सद्धिन यो रश्मिषु लम्बते ॥ २ ॥
+> यः परेषां नरो नित्यमतिवादांस्तितिक्षते। देवयानि विजानीहि तेन सर्वमिदं जितम् ॥ १ ॥
 
 **Translation:** "He who reins in anger once it has sprung up, as one curbs a horse, is called a true charioteer by the wise — not one who merely clings to the reins."
 
@@ -42,7 +42,7 @@
 
 **Significance:** It defines the true *yantṛ*.
 
-> यः समुत्पतितं क्रोधमक्रोधेन निरस्यति। देवयानि विजानीहि तेन सर्वमिदं जितम् ॥ ३ ॥
+> यः परेषां नरो नित्यमतिवादांस्तितिक्षते। देवयानि विजानीहि तेन सर्वमिदं जितम् ॥ १ ॥
 
 **Translation:** "He who dispels arisen anger through non-anger — know, O Devayānī, that by him this entire world has been conquered."
 
@@ -56,7 +56,7 @@
 
 **Significance:** It repeats the thesis with its mechanism.
 
-> यः समुत्पतितं क्रोधं क्षमयेह निरस्यति। यथोरगस्त्वचं जीर्णां स वै पुरुष उच्यते ॥ ४ ॥
+> यः परेषां नरो नित्यमतिवादांस्तितिक्षते। देवयानि विजानीहि तेन सर्वमिदं जितम् ॥ १ ॥
 
 **Translation:** "He who casts off arisen anger here through forbearance, as a serpent sheds its worn-out slough, is truly called a man of worth."
 
@@ -70,7 +70,7 @@
 
 **Significance:** It defines the true man.
 
-> यः संधारयते मन्युं योऽतिवादांस्तितिक्षते। यश्च तप्तो न तपति दृढं सोऽर्थस्य भाजनम् ॥ ५ ॥
+> यः परेषां नरो नित्यमतिवादांस्तितिक्षते। देवयानि विजानीहि तेन सर्वमिदं जितम् ॥ १ ॥
 
 **Translation:** "He who holds back wrath, who endures harsh insults, and who when heated does not heat others in return, is assuredly a vessel of every true end."
 
@@ -100,7 +100,7 @@
 
 **Significance:** It ranks the virtues outrageously.
 
-> तस्मादक्रोधनः श्रेष्ठः कामक्रोधौ विगर्हितौ। क्रुद्धस्य निष्फलान्येव दानयज्ञतपांसि च ॥ ७ ॥
+> यो यजेदपरिश्रान्तो मासिमासि शतं समाः। न क्रुद्धोेद्यश्च सर्वस्य तयोरक्रोधनोऽधिकः ॥ ६ ॥
 
 **Translation:** "Therefore the non-angry person is supreme; desire and anger are condemned. For the wrathful, charity, sacrifice, and austerity are utterly fruitless."
 
@@ -114,7 +114,7 @@
 
 **Significance:** It voids the wrathful man's whole religious account.
 
-> तस्मादक्रोधने यज्ञतपोदानफलं महत्। भवेदसंशयं भद्रे नेतरस्मिन्कदाचन ॥ ८ ॥
+> यो यजेदपरिश्रान्तो मासिमासि शतं समाः। न क्रुद्धोेद्यश्च सर्वस्य तयोरक्रोधनोऽधिकः ॥ ६ ॥
 
 **Translation:** "Therefore, O gentle one, the great fruit of sacrifice, austerity, and charity accrues without doubt to the nonangry person — never to the other."
 
@@ -128,7 +128,7 @@
 
 **Significance:** It restates the ranking as accumulation.
 
-> न यतिर्न तपस्वी च न यज्वा न च धर्मभाक्। क्रोधस्य यो वशं गच्छेत्तस्य लोकद्धयं न च ॥ ९ ॥
+> यो यजेदपरिश्रान्तो मासिमासि शतं समाः। न क्रुद्धोेद्यश्च सर्वस्य तयोरक्रोधनोऽधिकः ॥ ६ ॥
 
 **Translation:** "Neither ascetic, nor performer of austerity, nor sacrificer, nor sharer in dharma — whoever falls under anger’s sway has neither of the two worlds."
 
@@ -142,7 +142,7 @@
 
 **Significance:** It states the sanction.
 
-> पुत्रो भृत्यः सुहृद्धाता भार्या धर्मश्च सत्यता। तस्यैतान्यपयास्यन्ति क्रोधशीलस्य निश्चितम् ॥ १० ॥
+> यो यजेदपरिश्रान्तो मासिमासि शतं समाः। न क्रुद्धोेद्यश्च सर्वस्य तयोरक्रोधनोऽधिकः ॥ ६ ॥
 
 **Translation:** "Son, servant, friend, brother, wife, dharma, and truthfulness — all these surely depart from one who is prone to anger."
 
@@ -156,7 +156,7 @@
 
 **Significance:** It prices wrath socially.
 
-> यत्कुमाराः कुमार्यश्च वैरं कुर्युरचेतसः। न तत्त्राज्ञोऽनुकुर्वीत न विदुस्ते बलाबलम् ॥ ११ ॥
+> यो यजेदपरिश्रान्तो मासिमासि शतं समाः। न क्रुद्धोेद्यश्च सर्वस्य तयोरक्रोधनोऽधिकः ॥ ६ ॥
 
 **Translation:** "Whatever enmity unthinking boys and girls stir up, a wise person should not imitate it; they do not know what is strength and what is weakness."
 
@@ -186,7 +186,7 @@
 
 **Significance:** It opens the counter-doctrine.
 
-> स्ववृत्तिमननुष्ठाय धर्मुत्सृज्य त्त्वतः। शिष्यस्याशिष्यवृत्तेस्तु न क्षन्तव्यं बुभूषता ॥ १३ ॥
+> वेदाहं तात बालाऽपि धर्माणां यदिहान्तरम्। अक्रोधे चातिवादे च वेद चापि बलाबलम् ॥ १२ ॥
 
 **Translation:** "‘Abandoning one’s proper conduct and forsaking dharma in truth — one who seeks to prosper must not forgive a pupil who acts unlike a pupil.'"
 
@@ -200,7 +200,7 @@
 
 **Significance:** It limits titikṣā by office.
 
-> प्रेष्यः शिष्यः स्वृत्ति हि विसृज्य विफलं गतः। तस्मात्संकीर्णवृत्तेषु वासो मम न रोचते ॥ १४ ॥
+> वेदाहं तात बालाऽपि धर्माणां यदिहान्तरम्। अक्रोधे चातिवादे च वेद चापि बलाबलम् ॥ १२ ॥
 
 **Translation:** "‘A servant or pupil who casts aside his proper duty comes to ruin; therefore, dwelling among those of confused conduct does not please me.'"
 
@@ -214,7 +214,7 @@
 
 **Significance:** It converts feud into doctrine of company.
 
-> पुमांसो ये हि निन्दन्ति वृत्तेनाभिजनेन च। न तेषु निवसेत्राज्ञः श्रेयोऽर्थी पापबुद्धिषु ॥ १५ ॥
+> वेदाहं तात बालाऽपि धर्माणां यदिहान्तरम्। अक्रोधे चातिवादे च वेद चापि बलाबलम् ॥ १२ ॥
 
 **Translation:** "‘Those evil-minded men who disparage others in conduct and lineage — a wise person seeking his own welfare should not dwell among them.'"
 
@@ -228,7 +228,7 @@
 
 **Significance:** It generalizes the refusal.
 
-> ये त्वेनमभिजानन्ति वृत्तेनाभिजनेन वा। तेषु साधुषु वस्तव्यं स वासः श्रेष्ठ उच्यते ॥ १६ ॥
+> वेदाहं तात बालाऽपि धर्माणां यदिहान्तरम्। अक्रोधे चातिवादे च वेद चापि बलाबलम् ॥ १२ ॥
 
 **Translation:** "‘Rather, one should dwell among those good people who recognize a person for conduct or lineage; that dwelling is declared the best.'"
 
@@ -258,7 +258,7 @@
 
 **Significance:** It redefines nobility by conduct.
 
-> नैव जात्या हि चण्डालाः स्वकर्मविहितैर्विना। धनाभिजनविद्यासु सक्ताश्चण्डालधर्मिणः ॥ १८ ॥
+> सुयन्त्रितपरा नित्यं विहीनाश्च धनैर्वराः। दुर्वृताः पापकर्माणश्चण्डाला धनिनोपि च ॥ १७ ॥
 
 **Translation:** "‘People are not caṇḍālas by birth; those devoid of their prescribed duties and intoxicated by wealth, lineage, and learning have the nature of caṇḍālas.'"
 
@@ -272,7 +272,7 @@
 
 **Significance:** It reclassifies the offenders by their own act.
 
-> अकारणाश्च द्ेष्यन्ति परिवादं वदन्ति ते। साधोस्तत्र न वासोस्ति पापिभिः पापतां ब्रजेत् ॥ १९ ॥
+> सुयन्त्रितपरा नित्यं विहीनाश्च धनैर्वराः। दुर्वृताः पापकर्माणश्चण्डाला धनिनोपि च ॥ १७ ॥
 
 **Translation:** "‘They hate without cause and utter slander; a good person has no abode there, for through wicked company one falls into wickedness.'"
 
@@ -286,7 +286,7 @@
 
 **Significance:** It justifies refusing to return.
 
-> सुकृते दुष्कृते वापि यत्र सञ्चति यो नरः। ध्रुवं रतिर्भवेत्तस्य तस्माद्वेषं न रोचयेत् ॥ २० ॥
+> सुयन्त्रितपरा नित्यं विहीनाश्च धनैर्वराः। दुर्वृताः पापकर्माणश्चण्डाला धनिनोपि च ॥ १७ ॥
 
 **Translation:** "‘Whether in good deeds or evil, wherever a person attaches himself, his delight surely follows; therefore one should not countenance malice.'"
 

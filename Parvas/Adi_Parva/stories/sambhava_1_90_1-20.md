@@ -28,7 +28,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It sharpens the inquiry of 1.89.1 into its true subject.
 
-> दुष्यन्तेन च वीरेण यथा प्राप्ता शकुन्तला। तं वै पुरुषसिंहस्य भगवन्विस्तरं त्वहम् ॥ २ ॥
+> संभवं भरतस्याहं चरितं च महामतेः। शकुन्तलायाश्चोत्पत्तिं श्रोतुमिच्छामि तत्त्वतः ॥ १ ॥
 
 **Translation:** "And how Śakuntalā was won by the heroic Duṣyanta—that entire detailed account of that lion among men, O blessed one,"
 
@@ -42,7 +42,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It focuses the whole coming narrative on the winning of Śakuntalā.
 
-> १ श्रोतुमिच्छामि तत्त्वज्ञ सर्वं मतिमतां वर ॥ ३ ॥
+> संभवं भरतस्याहं चरितं च महामतेः। शकुन्तलायाश्चोत्पत्तिं श्रोतुमिच्छामि तत्त्वतः ॥ १ ॥
 
 **Translation:** "I desire to hear in full, O knower of truth, O foremost of the wise."
 
@@ -56,7 +56,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It closes the question and commissions the hunt-narrative.
 
-> स कदाचिन्महाबाहु: प्रभूतबलवाहनः ॥ ४ ॥
+> संभवं भरतस्याहं चरितं च महामतेः। शकुन्तलायाश्चोत्पत्तिं श्रोतुमिच्छामि तत्त्वतः ॥ १ ॥
 
 **Translation:** "Vaiśaṃpāyana said: Once, that mighty-armed king, possessed of abundant troops and mounts,"
 
@@ -86,7 +86,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It scales the outing to royal magnitude before the forest reduces it.
 
-> खङ्गशक्तिधरवीरिर्गदामुसलपाणिभिः। प्रासतोमरहस्तैश्च ययौ योधशतैर्वृतः ॥ ६ ॥
+> वनं जगाम गहनं हयनागशतैर्वृतः। बलेन चतुरङ्गेण वृतः परमवल्गुना ॥ ५ ॥
 
 **Translation:** "Surrounded by hundreds of heroic warriors bearing swords and spears, holding maces and clubs, and with lances and javelins in their hands, he marched forth."
 
@@ -100,7 +100,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It saturates the departure with martial pomp the forest will absorb.
 
-> सिंहनादेश्व योधानां शङ्कदुन्दुभिनिःस्वनैः। रथनेमिस्वनैश्चैव सनागवरबृंहितैः ॥ ७ ॥
+> वनं जगाम गहनं हयनागशतैर्वृतः। बलेन चतुरङ्गेण वृतः परमवल्गुना ॥ ५ ॥
 
 **Translation:** "Amid the lion-roars of the warriors, the blasts of conches and war-drums, the rumble of chariot rims, and the trumpeting of noble elephants,"
 
@@ -114,7 +114,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It makes the departure audible across the city, in the register of battle.
 
-> नानायुधधरैश्चापि नानावेषधरैस्तथा। हेषितस्वनमिश्रैश्च क्ष्वेडितास्फोटितस्वनैः ॥ ८ ॥
+> वनं जगाम गहनं हयनागशतैर्वृतः। बलेन चतुरङ्गेण वृतः परमवल्गुना ॥ ५ ॥
 
 **Translation:** "With troops bearing diverse weapons and wearing diverse attires, mingled with the neighing of steeds and the sounds of war-whoops and arm-slapping,"
 
@@ -144,7 +144,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It stations the female gaze that will identify the king as Indra.
 
-> दद्दशुस्तं श्रियस्त्र शूरमात्मयशस्करम्। शक्रोपमममित्रघ्नं परवारणवारणम् ॥ १० ॥
+> आसीत्किलकिलाशब्दस्तस्मिन्गच्छति पार्थिवे। प्रासादवरशूङ्गस्थाः परया नृपशोभया ॥ ९ ॥
 
 **Translation:** "The women there gazed upon that hero, maker of his own renown, equal to Śakra, slayer of foes, a lion-like warder of enemy elephants."
 
@@ -158,7 +158,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It prepares the explicit Indra-identification of the next verse.
 
-> पश्यन्तः स्त्रीगणास्तत्र वज्जपाणिं स्म मेनिरे। अयं स पुरुषव्याघ्रो रणे वसुपराक्रमः ॥ ११ ॥
+> आसीत्किलकिलाशब्दस्तस्मिन्गच्छति पार्थिवे। प्रासादवरशूङ्गस्थाः परया नृपशोभया ॥ ९ ॥
 
 **Translation:** "Beholding him there, the throngs of women took him for Indra, wielder of the thunderbolt: “This is that tiger among men, of Vasu-like prowess in battle,"
 
@@ -172,7 +172,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It sets the expectation of godlikeness the hermitage encounter will invert.
 
-> यस्य बाहुबलं प्राप्य न भवन्त्यसुहृद्रणाः। इति वाचो ब्रुन्त्यस्ताः सख्रियः प्रेम्णा नराधिपं ॥ १२ ॥
+> आसीत्किलकिलाशब्दस्तस्मिन्गच्छति पार्थिवे। प्रासादवरशूङ्गस्थाः परया नृपशोभया ॥ ९ ॥
 
 **Translation:** "Encountering the might of whose arms, hosts of enemies cease to be!” Speaking such words out of affection for the king,"
 
@@ -186,7 +186,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It closes the city's testimony before the Brahmins' praise begins (1.90.13).
 
-> तुष्ट्रुः पुष्पवृष्टीश्च ससृजुस्तस्य मूर्धनि। तत्रतत्र च विप्रेन्द्रैः स्तूयमानः समन्ततः ॥ १३ ॥
+> आसीत्किलकिलाशब्दस्तस्मिन्गच्छति पार्थिवे। प्रासादवरशूङ्गस्थाः परया नृपशोभया ॥ ९ ॥
 
 **Translation:** "Those women extolled him and showered rains of flowers upon his head. Praised on all sides here and there by foremost Brahmins,"
 
@@ -216,7 +216,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It sends the godlike king into the forest where gods do not rule.
 
-> द्विजक्षत्रियविद्लुद्धा निर्यान्तमनुजम्मिरे। ददृशुर्वर्धमानास्ते आशीर्भिश्च जयेन च ॥ १५ ॥
+> निर्ययौ परमप्रीत्या वनं मृगजिघांसया। तं देवराजप्रतिमं मत्तवारणधूर्गतम् ॥ १४ ॥
 
 **Translation:** "Brahmins, Kṣatriyas, Vaiśyas, and Śūdras followed as he departed, beholding him glorified with blessings and cries of victory."
 
@@ -230,7 +230,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It universalises the departure: every order present, every voice raised.
 
-> सुदूरमनुजग्मुस्तं पौरजानपदास्तथा। न्यवर्तन्त ततः पश्चादनुज्ञाता नृपेण ह ॥ १६ ॥
+> निर्ययौ परमप्रीत्या वनं मृगजिघांसया। तं देवराजप्रतिमं मत्तवारणधूर्गतम् ॥ १४ ॥
 
 **Translation:** "The citizens and countryfolk followed him for a long distance, and then turned back only when given leave by the king."
 
@@ -244,7 +244,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It strips the king to his retinue as the forest approaches.
 
-> सुपर्णप्रतिमेनाथ रथेन वसुधाधिपः। महीमापूरयामास घोषेण त्रिदिवं तथा ॥ १७ ॥
+> निर्ययौ परमप्रीत्या वनं मृगजिघांसया। तं देवराजप्रतिमं मत्तवारणधूर्गतम् ॥ १४ ॥
 
 **Translation:** "Then, in a chariot resembling Garuḍa, that lord of the earth filled both the earth and heaven with its thundering roar."
 
@@ -274,7 +274,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It introduces the wilderness in the idiom of paradise, preparing its wildness.
 
-> विषमं पर्वतस्रस्तै रस्मभिश्च समावृतम्। निर्जलं निर्मनुष्यं च बहुयोजनमायतम् ॥ १९ ॥
+> स गच्छन्ददशे धीमान्न्दनप्रतिमं वनम्। बिल्वार्कखदिराकीर्ण कपित्थधवसंकुलम् ॥ १८ ॥
 
 **Translation:** "Rugged and strewn with boulders tumbled from the mountains, waterless and uninhabited, stretching for many yojana s,"
 
@@ -288,7 +288,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **Significance:** It defines the hunting ground as a world without people, where the hermitage will appear as exception.
 
-> मृगसिंहैर्वृतं घोरैरन्यैश्चापि वनेचरैः। तद्धनं मनुजव्याघ्रः सभृत्यबलवाहनः ॥ २० ॥
+> स गच्छन्ददशे धीमान्न्दनप्रतिमं वनम्। बिल्वार्कखदिराकीर्ण कपित्थधवसंकुलम् ॥ १८ ॥
 
 **Translation:** "Filled with deer, lions, and other fierce forest-dwellers. That tiger among men, with his attendants, army, and mounts,"
 

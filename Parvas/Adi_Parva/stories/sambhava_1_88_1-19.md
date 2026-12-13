@@ -28,7 +28,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It frames the adhyāya (whose colophon names Pūru's line down to Bharata) as an answer to a royal request.
 
-> विस्तरेण पुनर्ब्रीहि दौष्यन्तेर्जनमेजयात्। संबभूव यथा राजा भरतो द्विजसत्तम ॥ २ ॥
+> पुत्रं ययातेः प्रब्रूहि पूरं धर्मभूतां वरम्। आनुपूर्व्येण ये चान्ये पूरोर्वंशविवर्धनाः ॥ १ ॥
 
 **Translation:** "Recount once more in full detail, O best of twice-born sages, how King Bharata arose in the line alongside Duṣyanta's son Janamejaya."
 
@@ -58,7 +58,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It founds the line on steadfastness, which each successor will vary or lose in turn.
 
-> प्रवीरेश्वरौद्राश्वाखयः पुत्रा महारथाः। पूरोः पौष्ट्यामजायन्त प्रवीरो वंशकृत्तः ॥ ४ ॥
+> पूर्नुपतिशार्दूलो यथैवास्य पिता नृप। धर्मनित्यः स्थितो राज्ये शक्रतुल्यपराक्रमः ॥ ३ ॥
 
 **Translation:** "To Pūru by Pauṣṭī were born three great chariot-warriors — Pravīra, Īśvara, and Raudrāśva; of them, Pravīra became the perpetuator of the line."
 
@@ -72,7 +72,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It establishes the adhyāya's pattern: brothers named, one line continued.
 
-> मनस्युरभवत्तस्माच्छठरसेनीसुतः प्रभुः। पृथिव्याश्चतुरन्ताया गोप्ता राजीवलोचनः ॥ ५ ॥
+> पूर्नुपतिशार्दूलो यथैवास्य पिता नृप। धर्मनित्यः स्थितो राज्ये शक्रतुल्यपराक्रमः ॥ ३ ॥
 
 **Translation:** "From him was born the mighty lord Manasyu, son of Śūrasenī — lotus-eyed protector of the earth extending to its four ocean bounds."
 
@@ -86,7 +86,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It carries Pūru's steadfastness into universal protection.
 
-> शक्तः संहननो वाग्मी सौवीरीतनयास्रयः। मनस्योरभवन्पुत्राः शूराः सर्वे महारथाः ॥ ६ ॥
+> पूर्नुपतिशार्दूलो यथैवास्य पिता नृप। धर्मनित्यः स्थितो राज्ये शक्रतुल्यपराक्रमः ॥ ३ ॥
 
 **Translation:** "Śakta, Saṃhanana, and Vāgmī — the three sons of Sauvīrī — were born to Manasyu, all of them heroic great chariot-warriors."
 
@@ -116,7 +116,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It introduces the ten-name catalogue that verses 8–10 expand and verse 11 harvests (Anādhṛṣṭi).
 
-> यज्चानो जज्जिरे शूराः प्रजावन्तो बहुश्रुताः। सर्वे सर्वास्त्रविद्धांसः सर्वे धर्मपरायणाः ॥ ८ ॥
+> अन्वग्भानुप्रभृतयो मिश्रकेझ्यां मनस्विनः। रौद्राश्वस्य महेष्वासा दशाप्सरसि सूनवः ॥ ७ ॥
 
 **Translation:** "They were born as sacrificers, heroes, blessed with progeny, deeply learned in sacred lore, all masters of every celestial weapon, and all wholly devoted to Dharma:"
 
@@ -130,7 +130,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It lends the decade a collective excellence from which verse 11 singles its sovereign.
 
-> ऋचेयुरथ कक्षेयुः कृकणेयुश्च वीर्यवान्। स्थण्डिलेयुर्वनेयुश्च जलेयुश्च महायशाः ॥ ९ ॥
+> अन्वग्भानुप्रभृतयो मिश्रकेझ्यां मनस्विनः। रौद्राश्वस्य महेष्वासा दशाप्सरसि सूनवः ॥ ७ ॥
 
 **Translation:** "Ṛceyu and Kakṣeyu, the vigorous Kṛkaṇeyu, Sthaṇḍileyu, Vaneyu, and the greatly renowned Jaleyu,"
 
@@ -144,7 +144,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It furnishes the middle names of the ten whose chief verse 11 will crown.
 
-> तेजेयुर्बलवान्धीमान्सत्येयुश्न्द्रविक्रमः। धर्मेयुः सन्नतेयुश्च दशमो देवविक्रमः ॥ १० ॥
+> अन्वग्भानुप्रभृतयो मिश्रकेझ्यां मनस्विनः। रौद्राश्वस्य महेष्वासा दशाप्सरसि सूनवः ॥ ७ ॥
 
 **Translation:** "mighty and wise Tejeyu, Satyeyu of lunar prowess, Dharmeyu, and the tenth, Sannateyu of godlike valour."
 
@@ -158,7 +158,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It completes the ten, whose collective excellence verse 11 now harvests into kingship.
 
-> अनाधृष्टिरभूत्तेषां विद्धान्भुवि तथैकराट्। ऋचेयुरथ विक्रान्तो देवानामिव वासवः ॥ ११ ॥
+> अन्वग्भानुप्रभृतयो मिश्रकेझ्यां मनस्विनः। रौद्राश्वस्य महेष्वासा दशाप्सरसि सूनवः ॥ ७ ॥
 
 **Translation:** "Among them, Anādhṛṣṭi became a learned sole monarch upon earth, and valiant Ṛceyu shone like Vāsava among the gods."
 
@@ -188,7 +188,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It re-grounds the line in performed royal *dharma* before the conquests resume.
 
-> मतिनारसुता राजंश्चत्वारोऽमितविक्रमाः। तंसुर्महानतिरथो द्रुद्युश्चाप्रतिमद्युतिः ॥ १३ ॥
+> अनाधृष्टिसुतस्त्वासीद्राजसूयाश्वमेधकृत्। मतिनार इति ख्यातो राजा परमधार्मिकः ॥ १२ ॥
 
 **Translation:** "Matināra had four sons of boundless prowess, O king: Taṃsu, Mahān, Atiratha, and Druhyu of matchless splendour."
 
@@ -202,7 +202,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It names the four from whom Taṃsu's line (vv.14–15) will be drawn.
 
-> तेषां तंसुर्महावीर्यः पौरवं वंशमुद्धहन्। आजहार यशो दीप्तं जिगाय च वसुंधराम् ॥ १४ ॥
+> अनाधृष्टिसुतस्त्वासीद्राजसूयाश्वमेधकृत्। मतिनार इति ख्यातो राजा परमधार्मिकः ॥ १२ ॥
 
 **Translation:** "Among them, the mightily heroic Taṃsu, upholding the Paurava dynasty, won blazing renown and conquered the whole earth."
 
@@ -216,7 +216,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It shifts the line's note from steadfast rule to conquest and fame.
 
-> ईलिनं तु सुतं तंसुर्जनयामास वीर्यवान्। सोऽपि कृत्रामिमां भूमिं विजिग्ये जयतां वरः ॥ १५ ॥
+> अनाधृष्टिसुतस्त्वासीद्राजसूयाश्वमेधकृत्। मतिनार इति ख्यातो राजा परमधार्मिकः ॥ १२ ॥
 
 **Translation:** "Valiant Taṃsu begot a son named Īlina; foremost of conquerors, he too subjugated this entire earth."
 
@@ -246,7 +246,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It delivers Duṣyanta, the line's next great name, as first of five.
 
-> दुष्यन्तं शूरभीमौ च प्रवसुं वसुमेव च। तेषां श्रेष्ठोऽभवद्राजा दुष्यन्तो दुर्जयो युधि ॥ १७ ॥
+> रथन्तर्यां सुतान्पञ्च पञ्चभूतोपमांस्ततः। इलिनो जनयामास दुष्यन्तप्रभृतीन्नूपान् ॥ १६ ॥
 
 **Translation:** "Duṣyanta, Śūra and Bhīma, Pravasu, and Vasu as well; foremost among them was King Duṣyanta, invincible in battle."
 
@@ -260,7 +260,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It singles Duṣyanta for the marriages of verse 18.
 
-> दुष्यन्तालक्षणायां तु जज्ञे वै जनमेजयः। शकुन्तलायां भरतो दौष्यन्तिरभवत्सुतः ॥ १८ ॥
+> रथन्तर्यां सुतान्पञ्च पञ्चभूतोपमांस्ततः। इलिनो जनयामास दुष्यन्तप्रभृतीन्नूपान् ॥ १६ ॥
 
 **Translation:** "From Duṣyanta by Lakṣaṇā was born Janamejaya, and by Śakuntalā was born the son Bharata, child of Duṣyanta."
 
@@ -274,7 +274,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **Significance:** It delivers Bharata, the adhyāya's destination (v.2's question), by Śakuntalā.
 
-> तस्माद्भरतवंशस्य विप्रतस्थे महद्यशः ॥ १९ ॥
+> रथन्तर्यां सुतान्पञ्च पञ्चभूतोपमांस्ततः। इलिनो जनयामास दुष्यन्तप्रभृतीन्नूपान् ॥ १६ ॥
 
 **Translation:** "From him spread far and wide the mighty renown of the Bhārata dynasty."
 

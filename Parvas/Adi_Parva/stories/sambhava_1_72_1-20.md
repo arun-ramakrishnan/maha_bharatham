@@ -28,7 +28,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It closes the Kaca mission's purpose.
 
-> सर्व एव समागम्य शतक्रतुमथाब्रुवन्। कालस्ते विक्रमस्याद्य जहि शत्रून्पुरन्दर ॥ २ ॥
+> कृतविद्ये कचे प्राप्ते हृष्टरूपा दिवौकसः। कचादधीत्य तां विद्यां कृतार्था भरतर्षभ ॥ १ ॥
 
 **Translation:** "All of them assembled together and spoke to Śatakratu: ‘Today is the hour for your valor; slay our foes, O Purandara!’"
 
@@ -42,7 +42,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It launches Indra's sortie — and the accident.
 
-> एवमुक्तस्तु सहितैखरिदशैर्मघवांस्तदा। तथेत्युक्त्वा प्रचक्राम सोऽपश्यत वने श्रियः ॥ ३ ॥
+> कृतविद्ये कचे प्राप्ते हृष्टरूपा दिवौकसः। कचादधीत्य तां विद्यां कृतार्था भरतर्षभ ॥ १ ॥
 
 **Translation:** "Thus addressed by the assembled thirty gods, Maghavan said ‘So be it,’ set forth, and beheld maidens in a forest."
 
@@ -72,7 +72,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It creates the confusion.
 
-> ततो जलात्समुत्तीर्य कन्यास्ताः सहितास्तदा। वसख्राणि जगृहुस्तानि यथाऽऽसन्नान्यनेकशः ॥ ५ ॥
+> क्रीडन्तीनां तु कन्यानां वने चैत्ररथोपमे। वायुभूतः स वस्राणि सर्वाण्येव व्यमिश्रयत् ॥ ४ ॥
 
 **Translation:** "Then, emerging together from the water, those maidens picked up the garments one after another just as they lay nearest at hand."
 
@@ -86,7 +86,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It distributes the error.
 
-> तत्र वासो देवयान्याः शर्मिष्ठा जगृहे तदा। व्यतिमिश्रमजानन्ती दुहिता वृषपर्वणः ॥ ६ ॥
+> क्रीडन्तीनां तु कन्यानां वने चैत्ररथोपमे। वायुभूतः स वस्राणि सर्वाण्येव व्यमिश्रयत् ॥ ४ ॥
 
 **Translation:** "There Śarmiṣṭhā, the daughter of Vṛṣaparvan, unknowingly took up Devayānī’s garment amid the confusion."
 
@@ -100,7 +100,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It pairs the wrong garment with the wrong owner.
 
-> ततस्तयोर्मिथस्तत्र विरोधः समजायत। देवयान्याश्च राजेन्द्र शर्मिष्ठायाश्च तत्कृते ॥ ७ ॥
+> क्रीडन्तीनां तु कन्यानां वने चैत्ररथोपमे। वायुभूतः स वस्राणि सर्वाण्येव व्यमिश्रयत् ॥ ४ ॥
 
 **Translation:** "From that cause, O king of kings, a quarrel arose right there between Devayānī and Śarmiṣṭhā."
 
@@ -130,7 +130,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It opens the quarrel on status grounds.
 
-> आसीनं च शयानं च पिता ते पितरं मम। स्तौतिबन्दीव चाभीक्ष्णं नीचैः स्थित्वा विनीतवत् ॥ ९ ॥
+> कस्माट्रह्मासि मे वख्खं शिष्या भूत्वा ममासुरि। समुदाचारहीनाया न ते साधु भविष्यति ॥ ८ ॥
 
 **Translation:** "Śarmiṣṭhā said: ‘Whether my father is seated or reclining, your father constantly praises him like a court-bard, standing humbly below him!'"
 
@@ -144,7 +144,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It shifts the quarrel to house-versus-house.
 
-> याचतस्त्वं हि दुहिता स्तुवतः प्रतिगृह्मतः। सुताहं स्तूयमानस्य ददतोऽप्रतिगृह्तः ॥ १० ॥
+> कस्माट्रह्मासि मे वख्खं शिष्या भूत्वा ममासुरि। समुदाचारहीनाया न ते साधु भविष्यति ॥ ८ ॥
 
 **Translation:** "'For you are the daughter of one who begs, praises, and accepts gifts, whereas I am the daughter of one who is praised, who gives, and who never accepts gifts!'"
 
@@ -158,7 +158,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It states the quarrel's thesis: gift versus tribute.
 
-> आदुन्वस्व विदुन्वस्व द्रुह्य कुप्यस्व याचकि। अनायुधा सायुधाया रिक्ता क्षुभ्यसि भिक्षुकि ॥ ११ ॥
+> कस्माट्रह्मासि मे वख्खं शिष्या भूत्वा ममासुरि। समुदाचारहीनाया न ते साधु भविष्यति ॥ ८ ॥
 
 **Translation:** "'Beat your breast, roll in the dust, nurse malice, and rage, O beggar-girl! Unarmed and destitute, O mendicant, you seethe in vain against one who is armed.'"
 
@@ -172,7 +172,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It escalates words toward hands.
 
-> लप्स्यसे प्रतियोद्द्धारं न हि त्वां गणयाम्यहम्। प्रतिकूलं वदसि चेदितः प्रभृति याचकि ॥ १२ ॥
+> कस्माट्रह्मासि मे वख्खं शिष्या भूत्वा ममासुरि। समुदाचारहीनाया न ते साधु भविष्यति ॥ ८ ॥
 
 **Translation:** "'You shall soon meet with a striker — for I care nothing for you — if from this day forth you speak against me, O beggar-girl!'"
 
@@ -202,7 +202,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It puts Devayānī in the well.
 
-> अनवेक्ष्य ययौ वेश्म क्रोधवेगपरायणा। प्रविश्य स्वगृहं स्वस्था धर्ममासुरमास्थिता। अथ तं देशमभ्यागाद्ययातिर्नहुषात्मजः ॥ १४ ॥
+> समुच्छ्रयं देवयानीं गतां सक्तां च वाससि। शर्मिष्ठा प्राक्षिपत्कूपे ततः स्वपुरमागमत्। हतेयमिति विज्ञाय शर्मिष्ठा पापनिश्चया ॥ १३ ॥
 
 **Translation:** "— went home without looking back, wholly given over to the rush of wrath. Entering her palace at ease, she took her stand in the Asura way of life. Just then Yayāti, the son of Nahuṣa, arrived at that spot,"
 
@@ -216,7 +216,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It brings the rescuer to the scene.
 
-> श्रान्तयुग्यः श्रान्तहयो मृगलिप्सुः पिपासितः। स नाहुषः प्रेक्षमाण उदपानं गतोदकम् ॥ १५ ॥
+> समुच्छ्रयं देवयानीं गतां सक्तां च वाससि। शर्मिष्ठा प्राक्षिपत्कूपे ततः स्वपुरमागमत्। हतेयमिति विज्ञाय शर्मिष्ठा पापनिश्चया ॥ १३ ॥
 
 **Translation:** "— his chariot-steeds weary and his riding-horses spent, eager for game and tormented by thirst; the son of Nahuṣa looked into that well whose water had run dry."
 
@@ -230,7 +230,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It motivates the discovery.
 
-> ददर्श राजा तां तत्र कन्यामग्निशिखामिव। तामपृच्छत्स दृष्ट्रैव कन्याममरवर्णिनीम् ॥ १६ ॥
+> समुच्छ्रयं देवयानीं गतां सक्तां च वाससि। शर्मिष्ठा प्राक्षिपत्कूपे ततः स्वपुरमागमत्। हतेयमिति विज्ञाय शर्मिष्ठा पापनिश्चया ॥ १३ ॥
 
 **Translation:** "There the king beheld that maiden, glowing like a flame of fire; as soon as he saw the maiden of celestial complexion, he questioned her,"
 
@@ -260,7 +260,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It begins the identification.
 
-> दीर्घं ध्यायसि चात्यर्थं कस्माच्छुसिषि चातुरा। कथं च पतिताऽस्यस्मिन्कूपे वीरुत्तृणावृते ॥ १८ ॥
+> सान्त्वयित्वा नृपश्रेष्ठः साम्ना परमवल्गुना। का त्वं ताम्रनखी श्यामा सुमृष्टमणिकुण्डला ॥ १७ ॥
 
 **Translation:** "'Why do you brood so deeply and sigh in distress, and how have you fallen into this well overgrown with creepers and grass?'"
 
@@ -274,7 +274,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It presses for the story.
 
-> दुहिता चैव कस्य त्वं वद सत्यं सुमध्यमे ॥ १९ ॥
+> सान्त्वयित्वा नृपश्रेष्ठः साम्ना परमवल्गुना। का त्वं ताम्रनखी श्यामा सुमृष्टमणिकुण्डला ॥ १७ ॥
 
 **Translation:** "'And whose daughter are you? Tell me the truth, O slender-waisted one.'"
 
@@ -288,7 +288,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **Significance:** It elicits the identification.
 
-> योऽसौ देवैर्हतान्दैत्यानुत्थापयति विद्यया ॥ २० ॥
+> सान्त्वयित्वा नृपश्रेष्ठः साम्ना परमवल्गुना। का त्वं ताम्रनखी श्यामा सुमृष्टमणिकुण्डला ॥ १७ ॥
 
 **Translation:** "Devayānī said: ‘He who by his lore revives the Daityas slain by the gods —'"
 

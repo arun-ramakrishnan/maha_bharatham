@@ -28,7 +28,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It completes the nine.
 
-> अपत्यं तु मृगाः सर्वे मृग्या नरवरोत्तम। ऋक्षाश्च मृगमन्दायाः स्मराश्च परंतप
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "All deer are the offspring of Mṛgī, O best of men; bears and sṛmara antelopes are the offspring of Mṛgamandā, O scorcher of foes."
 
@@ -42,7 +42,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It explains the forest's families.
 
-> ततस्त्वैरावतं नागं जज्ञे भद्रमनाः सुतम्। ऐरावतः सुतस्तस्या देवनागो महागजः
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "Then Bhadramanā bore as her son the elephant Airāvata; Airāvata, the great celestial elephant, was her son."
 
@@ -56,7 +56,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It ties the gods' mount to the wild family.
 
-> हर्याश्च हरयोऽपत्यं वानराश्च तरस्विनः। गोलाङ्ग्लांश्च भद्रं ते हर्याः पुत्रन्प्रचक्षते
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "Harī's offspring are monkeys and swift vānaras, and they declare the golāṅgūlas also to be Harī's sons—blessings upon you!"
 
@@ -70,7 +70,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It explains the monkey families.
 
-> प्रज्ञे त्वथ शार्दूली सिंहान्व्याघ्राननेकशः। द्वीपिनश्च महासत्वान्सर्वानेव न संशयः
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "Śārdūlī then bore lions and tigers in multitude, and mighty panthers as well—all of them without a doubt."
 
@@ -84,7 +84,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It explains the great cats.
 
-> मातङ्जपि च मातङ्गनपत्यानि नराधिप। दिशां गजं तु श्वेताख्यं श्वेताऽजनयदाशुगम्
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "Mātaṅgī too had elephants as her offspring, O lord of men; and Śvetā bore the swift elephant of the quarters named Śveta."
 
@@ -98,7 +98,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It maps animals onto cosmology.
 
-> तथा दुहितरौ राजन्सुरभिर्वै व्यजायत। रोहिणी चैव भद्रं ते गन्धर्वी तु यशस्विनी
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "Likewise, O king, Surabhi bore two daughters: Rohiṇī—blessings upon you—and the renowned Gandharvī;"
 
@@ -112,7 +112,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It explains cattle and horses.
 
-> | विमलामपि भद्रं ते अनलामपि भारत। | रोहिण्यां जज्जिरे गावो गन्धर्व्यां वाजिनः सुताः
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "and Vimalā too—blessings upon you—and Analā, O Bhārata. In Rohiṇī were born cattle, and in Gandharvī, horses as her sons."
 
@@ -126,7 +126,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It grounds domestication in myth.
 
-> । इरायाः कन्यका जातास्तिसः कमललोचनाः। | वनस्पतीनां वृक्षाणां वीरुधां चैव मातरः
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "From Irā were born three lotus-eyed daughters, the mothers of fruiting trees without visible blossoms, flowering trees, and creepers."
 
@@ -140,7 +140,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It explains vegetation.
 
-> । लतारुहे च द्वे प्रोक्ते वीरुधां चैव ताः स्मृताः। । गृह्नन्ति ये विना पुष्यं फलानि तरवः पृथक्
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "Two are named Latā and Ruhā, and they are remembered alongside Vīrudh; those trees that severally bear fruit without blossoms—"
 
@@ -154,7 +154,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It sets up the plant classification.
 
-> । लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। । पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः
+> मातङ्गी त्वथ शार्दूली श्वेता सुरभिरेव च। सर्वलक्षणसंपन्ना सुरसा चैव भामिनी ॥ ६१ ॥
 
 **Translation:** "know them to be the sons of Latā, and those very trees they call vanaspatis; while trees that bear fruit through blossoms are known as the offspring of Ruhā."
 
@@ -184,7 +184,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It closes the plant genealogy.
 
-> | सप्तपिण्डफलान्वृक्षाननलापि व्यजायत
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 
 **Translation:** "And Analā also brought forth the seven cluster-fruited trees."
 
@@ -198,7 +198,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It completes Analā's line.
 
-> अनलायाः शुकी पुत्री कंकस्तु सुरसासुतः। अरुणस्य भार्या स्येनी तु वीर्यवन्तौ महाबलौ
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 
 **Translation:** "Analā's daughter was Śukī, and Kaṅka was the son of Surasā; while Aruṇa's wife Śyenī bore two mighty, vigorous sons:"
 
@@ -212,13 +212,13 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It links the plant and bird lines.
 
-> [Kumbhakonam Vulgate only]
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 >
-> [Kumbhakonam Vulgate only]
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 >
-> [Kumbhakonam Vulgate only]
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 >
-> संपातिं जनयामास वीर्यवन्तं जटायुषम्। सुरसाऽजनयन्नागान्कद्रूः पुत्रांस्तु पन्नगान्
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 
 **Translation:** "she gave birth to Sampāti and the mighty Jaṭāyu; Surasā bore the Nāgas, and Kadrū bore the Pannagas as her sons."
 
@@ -232,7 +232,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It ties the epic's creatures together.
 
-> द्वौ पुत्रौ विनतायास्तु विख्यातौ गरुडारुणौ। इत्येष सर्वभूतानां महतां मनुजाधिप। प्रभवः कीर्तितः सम्यङ्गया मतिमतां वर
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 
 **Translation:** "Vinatā had two famed sons, Garuḍa and Aruṇa. Thus, O lord of men, O foremost of the wise, has the origin of all great beings been duly recounted by me."
 
@@ -246,7 +246,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It concludes the genealogy.
 
-> यं श्रुत्वा पुरुषः सम्यङ्गक्तो भवति पाप्मनः। सर्वज्ञतां च लभते रतिमग्यां च विन्दति
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 
 **Translation:** "Having duly heard this account, a person is freed from sin, attains omniscience, and achieves supreme delight."
 
@@ -260,7 +260,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **Significance:** It marks the chapter as a merit-ritual.
 
-> संभवपर्वणि सप्तषष्टितमोऽध्यायः॥। 67
+> लतासुतास्ते विज्ञेयास्तानेवाहुर्वनस्पतीन्। पुष्पैः फलग्रहान्वृक्षात्रुहायाः प्रसवं विदुः ॥ ७१ ॥
 
 **Translation:** "Such is the sixty-seventh adhyāya in the Sambhavaparva."
 

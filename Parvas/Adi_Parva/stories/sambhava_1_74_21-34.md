@@ -28,7 +28,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It invites the terms.
 
-> दासीं कन्यासहस्रेण शर्मिष्ठामभिकामये। अनु मां तत्र गच्छेत्सा यत्र दद्याच्च मे पिता ॥ २२ ॥
+> स्तुत्यो वन्द्यश्च सततं मया तातश्च ते शुभे। यं काममभिकामाऽसि देवयानि शुचिस्मिते। तत्तेऽहं संप्रदास्यामि यदि वापि हि दुर्लभम् ॥ २१ ॥
 
 **Translation:** "I desire Śarmiṣṭhā as my maidservant together with a thousand maidens; let her follow me wherever my father gives me in marriage."
 
@@ -42,7 +42,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It dictates the settlement.
 
-> उत्तिष्ठ त्वं गच्छ धात्रि शर्मिष्ठां शीघ्रमानय। यं च कामयते कामं देवयानी करोतु तम् ॥ २३ ॥
+> स्तुत्यो वन्द्यश्च सततं मया तातश्च ते शुभे। यं काममभिकामाऽसि देवयानि शुचिस्मिते। तत्तेऽहं संप्रदास्यामि यदि वापि हि दुर्लभम् ॥ २१ ॥
 
 **Translation:** "Arise, go, O nurse, bring Śarmiṣṭhā quickly! Whatever wish Devayānī desires, let her fulfill it."
 
@@ -56,7 +56,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It dispatches the summons.
 
-> त्यजेदेकं कुलस्यार्थे ग्रामार्थे च कुलं त्यजेत्। ग्रामं जनपदस्यारथे आत्मार्थे पृथिवीं त्यजेत् ॥ २४ ॥
+> स्तुत्यो वन्द्यश्च सततं मया तातश्च ते शुभे। यं काममभिकामाऽसि देवयानि शुचिस्मिते। तत्तेऽहं संप्रदास्यामि यदि वापि हि दुर्लभम् ॥ २१ ॥
 
 **Translation:** "One should sacrifice a single person for the sake of a family, a family for a village, a village for a realm, and the whole earth for the sake of the self."
 
@@ -86,7 +86,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It presents the choice.
 
-> त्यजति ब्राह्मणः शिष्यान्देवयान्या प्रचोदितः। सा यं कामयते कामं स कार्योऽद्य त्वयाऽनघे ॥ २६ ॥
+> ततो धात्री तत्र गत्वा शर्मिष्ठां वाक्यमब्रवीत्। उत्तिष्ठ भद्रे शर्मिष्ठे ज्ञातीनां सुखमावह ॥ २५ ॥
 
 **Translation:** "‘The brāhmaṇa, urged on by Devayānī, is abandoning his disciples; whatever wish she desires, you must fulfill today, O blameless one.’"
 
@@ -100,7 +100,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It states the stakes.
 
-> यं सा कामयते कामं करवाण्यहमद्य तम्। यद्येवमाह्वयेच्छुक्रो देवयानीकृते हि माम्। मद्दोषान्मागमच्छुक्रो देवयानी च मत्कृते ॥ २७ ॥
+> ततो धात्री तत्र गत्वा शर्मिष्ठां वाक्यमब्रवीत्। उत्तिष्ठ भद्रे शर्मिष्ठे ज्ञातीनां सुखमावह ॥ २५ ॥
 
 **Translation:** "Śarmiṣṭhā said: ‘Whatever wish she desires, I shall perform it today; if Śukra thus summons me for Devayānī’s sake, let not Śukra depart through my fault, nor Devayānī on my account.’"
 
@@ -114,7 +114,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It consents to the terms.
 
-> ततः कन्यासहस्रेण वृता शिबिकया तदा। पितुर्नियोगात्त्वरिता निश्चक्राम पुरोत्तमात् ॥ २८ ॥
+> ततो धात्री तत्र गत्वा शर्मिष्ठां वाक्यमब्रवीत्। उत्तिष्ठ भद्रे शर्मिष्ठे ज्ञातीनां सुखमावह ॥ २५ ॥
 
 **Translation:** "Then, surrounded by a thousand maidens, riding in a palanquin, hurrying at her father’s command, she came forth from the foremost city."
 
@@ -144,7 +144,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It accepts the terms aloud.
 
-> स्तुवतो दुहिताऽहं ते याचतः प्रतिगृह्नतः। स्तूयमानस्य दुहिता कथं दासी भविष्यसि ॥ ३० ॥
+> अहं दासीसहस्रेण दासी ते परिचारिका। अनु त्वां तत्र यास्यामि यत्र दास्यति ते पिता ॥ २९ ॥
 
 **Translation:** "Devayānī said: ‘I am the daughter of your praiser, beggar, and receiver of gifts — how will you, the daughter of the praised one, become my maidservant?’"
 
@@ -158,7 +158,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It states the irony the settlement embodies.
 
-> येनकेनचिदार्तानां ज्ञातीनां सुखमावहेत्। अतस्त्वामनुयास्यामि तत्र दास्यति ते पिता ॥ ३१ ॥
+> अहं दासीसहस्रेण दासी ते परिचारिका। अनु त्वां तत्र यास्यामि यत्र दास्यति ते पिता ॥ २९ ॥
 
 **Translation:** "Śarmiṣṭhā said: ‘By whatever means one can, one must bring welfare to distressed kinsmen; therefore I shall follow you wherever your father gives you.’"
 
@@ -188,7 +188,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It introduces her assent.
 
-> प्रविशामि पुरं तात तुष्टाऽस्मि द्विजसत्तम। अमोघं तव विज्ञानमस्ति विद्याबलं च ते ॥ ३३ ॥
+> प्रतिश्रुते दासभावे दुहित्रा वृषपर्वणः। देवयानी नृपश्रेष्ठ पितरं वाक्यमब्रवीत् ॥ ३२ ॥
 
 **Translation:** "‘I shall enter the city, father; I am satisfied, O best of the twice-born. Unfailing is your knowledge, and mighty is the power of your lore.’"
 
@@ -202,7 +202,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **Significance:** It declares the grievance settled.
 
-> एवमुक्तो दुहित्रा स द्िजश्रेष्ठो महायशाः। प्रविवेश पुरं हृष्टः पूजितः सर्वदानवैः ॥ ३४ ॥
+> प्रतिश्रुते दासभावे दुहित्रा वृषपर्वणः। देवयानी नृपश्रेष्ठ पितरं वाक्यमब्रवीत् ॥ ३२ ॥
 
 **Translation:** "Thus addressed by his daughter, that foremost of the twice-born of great renown joyfully entered the city, honored by all the Dānavas."
 
