@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.61.1–20 (The Recital Opens: Envy, Poison, Serpents, and the House of Lac)
+> **Chain:** [« 1.60.21–24](astika_1_60_21-24.md) · **1.61.1–20** · [1.61.21–40 »](sambhava_1_61_21-40.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.60.21–24](astika_1_60_21-24.md) · **1.61.1–20** · [next thread »](sambhava_1_61_21-40.md) · thread: Saṃbhavaparva
 

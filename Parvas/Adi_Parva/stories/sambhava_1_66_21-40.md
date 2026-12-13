@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.66.21–40 (The Asura Houses and the Burden's Cause)
+> **Chain:** [« 1.66.1–20](sambhava_1_66_1-20.md) · **1.66.21–40** · [1.66.41–57 »](sambhava_1_66_41-57.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.66.1–20](sambhava_1_66_1-20.md) · **1.66.21–40** · [next »](sambhava_1_66_41-57.md) · thread: Saṃbhavaparva
 

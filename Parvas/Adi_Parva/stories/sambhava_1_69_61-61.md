@@ -1,0 +1,70 @@
+# Saṃbhavaparva 1.69.61 (Yayāti's Death-Fast and Heaven)
+> **Chain:** [« 1.69.41–60](sambhava_1_69_41-60.md) · **1.69.61–61** · [1.70.1–20 »](sambhava_1_70_1-20.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.69.41–60](sambhava_1_69_41-60.md) · **1.69.61** · [next »](sambhava_1_70_1-20.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 69, verse 61.
+> **Sanskrit:** store cell quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 69 ↔ BORI CE ch 62.
+
+## Storyline
+
+One verse closes the adhyāya: after a long time Yayāti met the law of time; having undertaken a fast unto death (anaśana), he attained heaven together with his wives (1.69.61). The emperor who borrowed a thousand years of youth, sang the gāthā on desire's insatiability, restored his son, and practised righteous deeds at Bhṛgutuṅga ends by the most deliberate of exits — a hunger-strike unto death, taken with his wives to heaven. The vaṃśa's first great king closes as he governed: by rule, and of his own choosing.
+
+## 1.69.61 — The Fast Unto Death [Saṃbhavaparva]
+
+> कालेन महता पश्चात्कालधर्ममुपेयिवान्। कारयित्वा त्वनशनं सदारः स्वर्गमाप्तवान् ॥ ६१ ॥
+
+**Translation:** "and after a long time met the law of time; observing a ritual fast unto death, he attained heaven together with his wives."
+
+**What happens:** After long time he met time's law; fasting unto death, he attained heaven with his wives.
+
+**Word-by-word:** *kālena mahatā paścāt kāla-dharmam upeyivān* (after much time, he came to time's law) · *kārayitvā tv anaśanaṃ* (having undertaken a food-fast) · *sa-dāraḥ svargam āptavān* (with wives, attained heaven).
+
+**Imagery, sound & craft:** "Met the law of time" — death phrased as appointment kept, not ambush suffered.
+
+**The human moment:** The borrowed millennium ends by the borrower's own hand, with his wives beside him.
+
+**Significance:** It closes Yayāti and the adhyāya in one verse.
+
+---
+
+## Story Analysis
+
+A single verse carries the whole weight of the close: long time passed at Bhṛgutuṅga (1.69.60), then time's law arrived and Yayāti met it deliberately — an anaśana fast unto death, heaven attained with his wives (1.69.61). The emperor who spent a son's youth (1.69.47–49), learned desire's arithmetic (1.69.53–56), returned the loan (1.69.57–59), and practised at the Bhṛgus' peak (1.69.60) exits by the most controlled of deaths. The vaṃśa's pattern completes: Purūravas fell by curse (1.69.25), Nahuṣa by curse (1.69.33), Yayāti by resolve. Heaven, promised to the gāthā's knower, is here collected with his household.
+
+## The Arc, Scene by Scene
+
+1. **1.69.61** — After long time, time's law met; the death-fast undertaken; heaven attained with his wives.
+
+## Character studies
+
+- **Yayāti** — the emperor who ends by fasting-at-will, wives in attendance (1.69.61).
+- **The two wives** — Devayānī and Śarmiṣṭhā, companions to the last act (1.69.61).
+
+## Themes
+
+- **Death as appointment** — time's law "met", not suffered (1.69.61).
+- **The controlled exit** — anaśana as the final exercise of sovereignty (1.69.61).
+
+## What Comes Next
+
+[1.70.1–20](sambhava_1_70_1-20.md) — Kaca and Devayānī open the next adhyāya.
+
+---
+
+### Recension Note
+
+KM ch 69 ↔ BORI CE ch 62. Store print artifact quoted verbatim (1.69.61 mid-cell *|* stray before *कारयित्वा*). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.69.61–61)
+
+No missing English; no store mismatch; no gloss mismatch; no gaps. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+
+- **1.69.61 ↔ 12.329.44** (later) — the death-fast unto heaven restated in the Śānti discussions of prāya.
+- **1.69.61 ↔ 1.69.57** (same adhyāya) — old age resumed by discernment, surrendered by fast: the year's two voluntary acts bookending the close.

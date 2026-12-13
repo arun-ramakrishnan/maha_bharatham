@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.62.41–56 (The Name Mahābhārata and the Final Blessing)
+> **Chain:** [« 1.62.21–40](sambhava_1_62_21-40.md) · **1.62.41–56** · [1.63.1–20 »](sambhava_1_63_1-20.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.62.21–40](sambhava_1_62_21-40.md) · **1.62.41–56** · [next thread »](sambhava_1_63_1-20.md) · thread: Saṃbhavaparva
 

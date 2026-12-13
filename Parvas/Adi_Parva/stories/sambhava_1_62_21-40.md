@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.62.21–40 (The Merit of the Bhārata, Concluded)
+> **Chain:** [« 1.62.1–20](sambhava_1_62_1-20.md) · **1.62.21–40** · [1.62.41–56 »](sambhava_1_62_41-56.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.62.1–20](sambhava_1_62_1-20.md) · **1.62.21–40** · [next thread »](sambhava_1_63_1-20.md) · thread: Saṃbhavaparva
 

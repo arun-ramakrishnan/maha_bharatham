@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.65.1–20 (The Coming of the Gods: Earth's Golden Age and the Asuras' Burden)
+> **Chain:** [« 1.63.81–89](sambhava_1_63_81-89.md) · **1.65.1–20** · [1.65.21–40 »](sambhava_1_65_21-40.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.64.1–20](sambhava_1_64_1-20.md) · **1.65.1–20** · [next »](sambhava_1_65_21-40.md) · thread: Saṃbhavaparva
 

@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.65.41–57 (The Gods Descend: Aṃśāvataraṇa)
+> **Chain:** [« 1.65.21–40](sambhava_1_65_21-40.md) · **1.65.41–57** · [1.66.1–20 »](sambhava_1_66_1-20.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.65.21–40](sambhava_1_65_21-40.md) · **1.65.41–57** · [next »](sambhava_1_66_1-20.md) · thread: Saṃbhavaparva
 

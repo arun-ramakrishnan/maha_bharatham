@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.63.1–20 (The Pūru Lineage Begins)
+> **Chain:** [« 1.62.41–56](sambhava_1_62_41-56.md) · **1.63.1–20** · [1.63.21–40 »](sambhava_1_63_21-40.md) · thread: Saṃbhavaparva
 
 > **Chain:** **1.63.1–20** · [next »](sambhava_1_63_21-40.md) · thread: Saṃbhavaparva
 

@@ -17,9 +17,10 @@ Usage:
   bulk_judge.py [--parva 1] [--range 1.42.1-43] [--files f1.md f2.md]
                 [--workers 4] [--model <name>] [--dry-run] [--outdir DIR]
 
-The LLM call goes through the harness's `opencode run` CLI when available;
-without it, --dry-run prints the exact prompt for each file so a harness
-agent can batch-dispatch them itself.
+The `opencode run` CLI path is DISABLED by default (one session per file
+floods the session store); --dry-run writes the exact prompt for each file
+so the harness can batch-dispatch them to max-2 subagent reviewers
+(doc/procedures/story_render.md §8.2). BULK_JUDGE_ALLOW_CLI=1 re-enables.
 """
 from __future__ import annotations
 
@@ -108,9 +109,11 @@ def files_from_range(rng: str):
         if not m:
             continue
         a, s, e = int(m.group(1)), int(m.group(2)), int(m.group(3))
-        if a == adh and s <= v1 <= end_v and e >= v1:
-            out.append(f)
-        elif adh < a < end_adh:
+        if not (adh <= a <= end_adh):
+            continue
+        lo = v1 if a == adh else 1
+        hi = end_v if a == end_adh else 10 ** 9
+        if s <= hi and e >= lo:
             out.append(f)
     return out
 
@@ -166,6 +169,17 @@ def build_prompt(path: Path, max_evidence_chars: int = 12000) -> str:
 
 
 def run_llm(prompt: str, model: str | None) -> str:
+    # DISABLED by default (operator ruling 2026-12-13): the `opencode run`
+    # path spawns one session per file and floods the session store.
+    # §8.2 default = max 2 harness subagent reviewers fed prompt batches;
+    # use --dry-run to generate prompts. Re-enable only with
+    # BULK_JUDGE_ALLOW_CLI=1.
+    import os
+    if os.environ.get("BULK_JUDGE_ALLOW_CLI") != "1":
+        raise RuntimeError(
+            "opencode-run judge path disabled; use --dry-run prompts with "
+            "batched harness subagents (doc/procedures/story_render.md §8.2), "
+            "or set BULK_JUDGE_ALLOW_CLI=1 to re-enable")
     exe = shutil.which("opencode")
     if not exe:
         raise RuntimeError("no `opencode` CLI on PATH; use --dry-run and dispatch prompts from the harness")

@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.63.41–60 (From Saṃvaraṇa to the Pāṇḍavas' Parents)
+> **Chain:** [« 1.63.21–40](sambhava_1_63_21-40.md) · **1.63.41–60** · [1.63.61–80 »](sambhava_1_63_61-80.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.63.21–40](sambhava_1_63_21-40.md) · **1.63.41–60** · [next »](sambhava_1_63_61-80.md) · thread: Saṃbhavaparva
 

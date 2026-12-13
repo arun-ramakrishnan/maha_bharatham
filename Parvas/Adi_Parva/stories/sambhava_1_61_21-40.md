@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.61.21–40 (Escape, Hiḍimba, Ekacakrā, Draupadī, and the Founding of Indraprastha)
+> **Chain:** [« 1.61.1–20](sambhava_1_61_1-20.md) · **1.61.21–40** · [1.61.41–58 »](sambhava_1_61_41-58.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.61.1–20](sambhava_1_61_1-20.md) · **1.61.21–40** · [next thread »](sambhava_1_61_41-58.md) · thread: Saṃbhavaparva
 

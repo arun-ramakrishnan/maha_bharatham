@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.63.21–40 (Duṣyanta, Bharata, and Hastin's City)
+> **Chain:** [« 1.63.1–20](sambhava_1_63_1-20.md) · **1.63.21–40** · [1.63.41–60 »](sambhava_1_63_41-60.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.63.1–20](sambhava_1_63_1-20.md) · **1.63.21–40** · [next »](sambhava_1_63_41-60.md) · thread: Saṃbhavaparva
 

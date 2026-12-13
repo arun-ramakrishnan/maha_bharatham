@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.67.21–40 (The Vasus' Sons, Viśvakarmā, and the Thirty-Three Gods)
+> **Chain:** [« 1.67.1–20](sambhava_1_67_1-20.md) · **1.67.21–40** · [1.67.41–60 »](sambhava_1_67_41-60.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.67.1–20](sambhava_1_67_1-20.md) · **1.67.21–40** · [next »](sambhava_1_67_41-60.md) · thread: Saṃbhavaparva
 

@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.62.1–20 (Praise of the Bhārata: Frame and Colophon)
+> **Chain:** [« 1.61.41–58](sambhava_1_61_41-58.md) · **1.62.1–20** · [1.62.21–40 »](sambhava_1_62_21-40.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.61.21–40](sambhava_1_61_21-40.md) · **1.62.1–20** · [next thread »](sambhava_1_62_21-40.md) · thread: Saṃbhavaparva
 

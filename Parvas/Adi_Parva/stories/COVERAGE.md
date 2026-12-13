@@ -1,4 +1,4 @@
-# Adi Parva story-render coverage (1.1.1 → 1.75.49)
+# Adi Parva story-render coverage (1.1.1 → 1.100.42)
 
 Tracking file for the sequential backfill (batches of ≤20 ślokas, locked
 combined format). Status: ✅ done · ⏳ pending · ⚠️ needs OCR/DB fix first.
@@ -436,61 +436,224 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 68 Saṃbhavaparva — AṂŚĀVATARAṆA THE DESCENT OF DEVAS & ASURAS AS EARTHLY HEROES (1–167)
 | Range | Status | File |
 |---|---|---|
-| 1.68.1–20 | ⏳ | sambhava_1_68_1-20.md |
-| 1.68.21–40 | ⏳ | sambhava_1_68_21-40.md |
-| 1.68.41–60 | ⏳ | sambhava_1_68_41-60.md |
-| 1.68.61–80 | ⏳ | sambhava_1_68_61-80.md |
-| 1.68.81–100 | ⏳ | sambhava_1_68_81-100.md |
-| 1.68.101–120 | ⏳ | sambhava_1_68_101-120.md |
-| 1.68.121–140 | ⏳ | sambhava_1_68_121-140.md |
-| 1.68.141–160 | ⏳ | sambhava_1_68_141-160.md |
-| 1.68.161–167 | ⏳ | sambhava_1_68_161-167.md |
+| 1.68.1–20 | ✅ | sambhava_1_68_1-20.md |
+| 1.68.21–40 | ✅ | sambhava_1_68_21-40.md |
+| 1.68.41–60 | ✅ | sambhava_1_68_41-60.md |
+| 1.68.61–80 | ✅ | sambhava_1_68_61-80.md |
+| 1.68.81–100 | ✅ | sambhava_1_68_81-100.md |
+| 1.68.101–120 | ✅ | sambhava_1_68_101-120.md |
+| 1.68.121–140 | ✅ | sambhava_1_68_121-140.md |
+| 1.68.141–160 | ✅ | sambhava_1_68_141-160.md |
+| 1.68.161–167 | ✅ | sambhava_1_68_161-167.md |
 
 ## Adhyay 69 Saṃbhavaparva — ORIGINS OF THE LUNAR DYNASTY & YAYĀTI’S EXCHANGE OF YOUTH WITH PŪRU (1–61)
 | Range | Status | File |
 |---|---|---|
-| 1.69.1–20 | ⏳ | sambhava_1_69_1-20.md |
-| 1.69.21–40 | ⏳ | sambhava_1_69_21-40.md |
-| 1.69.41–60 | ⏳ | sambhava_1_69_41-60.md |
-| 1.69.61–61 | ⏳ | sambhava_1_69_61-61.md |
+| 1.69.1–20 | ✅ | sambhava_1_69_1-20.md |
+| 1.69.21–40 | ✅ | sambhava_1_69_21-40.md |
+| 1.69.41–60 | ✅ | sambhava_1_69_41-60.md |
+| 1.69.61–61 | ✅ | sambhava_1_69_61-61.md |
 
 ## Adhyay 70 Saṃbhavaparva — KACA, ŚUKRĀCĀRYA, DEVAYĀNĪ & THE SAÑJĪVANĪ VIDYĀ (1–81)
 | Range | Status | File |
 |---|---|---|
-| 1.70.1–20 | ⏳ | sambhava_1_70_1-20.md |
-| 1.70.21–40 | ⏳ | sambhava_1_70_21-40.md |
-| 1.70.41–60 | ⏳ | sambhava_1_70_41-60.md |
-| 1.70.61–80 | ⏳ | sambhava_1_70_61-80.md |
-| 1.70.81–81 | ⏳ | sambhava_1_70_81-81.md |
+| 1.70.1–20 | ✅ | sambhava_1_70_1-20.md |
+| 1.70.21–40 | ✅ | sambhava_1_70_21-40.md |
+| 1.70.41–60 | ✅ | sambhava_1_70_41-60.md |
+| 1.70.61–80 | ✅ | sambhava_1_70_61-80.md |
+| 1.70.81–81 | ✅ | sambhava_1_70_81-81.md |
 
 ## Adhyay 71 Saṃbhavaparva — DEVAYĀNĪ’S PROPOSAL, MUTUAL CURSES WITH KACA & KACA’S RETURN TO HEAVEN (1–23)
 | Range | Status | File |
 |---|---|---|
-| 1.71.1–20 | ⏳ | sambhava_1_71_1-20.md |
-| 1.71.21–23 | ⏳ | sambhava_1_71_21-23.md |
+| 1.71.1–20 | ✅ | sambhava_1_71_1-20.md |
+| 1.71.21–23 | ✅ | sambhava_1_71_21-23.md |
 
 ## Adhyay 72 Saṃbhavaparva — THE GARMENT QUARREL WITH ŚARMIṢṬHĀ, YAYĀTI’S RESCUE & ŚUKRA’S CONSOLATION (1–59)
 | Range | Status | File |
 |---|---|---|
-| 1.72.1–20 | ⏳ | sambhava_1_72_1-20.md |
-| 1.72.21–40 | ⏳ | sambhava_1_72_21-40.md |
-| 1.72.41–59 | ⏳ | sambhava_1_72_41-59.md |
+| 1.72.1–20 | ✅ | sambhava_1_72_1-20.md |
+| 1.72.21–40 | ✅ | sambhava_1_72_21-40.md |
+| 1.72.41–59 | ✅ | sambhava_1_72_41-59.md |
 
 ## Adhyay 73 Saṃbhavaparva — ŚUKRA’S COUNSEL ON FORBEARANCE & DEVAYĀNĪ’S REFUSAL (1–26)
 | Range | Status | File |
 |---|---|---|
-| 1.73.1–20 | ⏳ | sambhava_1_73_1-20.md |
-| 1.73.21–26 | ⏳ | sambhava_1_73_21-26.md |
+| 1.73.1–20 | ✅ | sambhava_1_73_1-20.md |
+| 1.73.21–26 | ✅ | sambhava_1_73_21-26.md |
 
 ## Adhyay 74 Saṃbhavaparva — ŚUKRA CONFRONTS VṚṢAPARVAN & ŚARMIṢṬHĀ ACCEPTS SERVITUDE (1–34)
 | Range | Status | File |
 |---|---|---|
-| 1.74.1–20 | ⏳ | sambhava_1_74_1-20.md |
-| 1.74.21–34 | ⏳ | sambhava_1_74_21-34.md |
+| 1.74.1–20 | ✅ | sambhava_1_74_1-20.md |
+| 1.74.21–34 | ✅ | sambhava_1_74_21-34.md |
 
 ## Adhyay 75 Saṃbhavaparva — DEVAYĀNĪ’S WEDDING TO YAYĀTI & ŚUKRA’S CHARGE REGARDING ŚARMIṢṬHĀ (1–49)
 | Range | Status | File |
 |---|---|---|
-| 1.75.1–20 | ⏳ | sambhava_1_75_1-20.md |
-| 1.75.21–40 | ⏳ | sambhava_1_75_21-40.md |
-| 1.75.41–49 | ⏳ | sambhava_1_75_41-49.md |
+| 1.75.1–20 | ✅ | sambhava_1_75_1-20.md |
+| 1.75.21–40 | ✅ | sambhava_1_75_21-40.md |
+| 1.75.41–49 | ✅ | sambhava_1_75_41-49.md |
+
+## Adhyay 76 Saṃbhavaparva — ŚARMIṢṬHĀ'S PRAYER IN THE AŚOKA GROVE & YAYĀTI'S SECRET UNION (1–44)
+| Range | Status | File |
+|---|---|---|
+| 1.76.1–20 | ⏳ | sambhava_1_76_1-20.md |
+| 1.76.21–40 | ⏳ | sambhava_1_76_21-40.md |
+| 1.76.41–44 | ⏳ | sambhava_1_76_41-44.md |
+
+## Adhyay 77 Saṃbhavaparva — DEVAYĀNĪ'S WRATH; ŚUKRA'S CURSE OF OLD AGE ON YAYĀTI (1–65)
+| Range | Status | File |
+|---|---|---|
+| 1.77.1–20 | ⏳ | sambhava_1_77_1-20.md |
+| 1.77.21–40 | ⏳ | sambhava_1_77_21-40.md |
+| 1.77.41–60 | ⏳ | sambhava_1_77_41-60.md |
+| 1.77.61–65 | ⏳ | sambhava_1_77_61-65.md |
+
+## Adhyay 78 Saṃbhavaparva — YAYĀTI ASKS HIS SONS FOR YOUTH; PŪRU'S DEVOTION (1–37)
+| Range | Status | File |
+|---|---|---|
+| 1.78.1–20 | ⏳ | sambhava_1_78_1-20.md |
+| 1.78.21–37 | ⏳ | sambhava_1_78_21-37.md |
+
+## Adhyay 79 Saṃbhavaparva — YAYĀTI'S THOUSAND YEARS OF ENJOYMENT, DISGUST & PŪRU'S CORONATION (1–44)
+| Range | Status | File |
+|---|---|---|
+| 1.79.1–20 | ⏳ | sambhava_1_79_1-20.md |
+| 1.79.21–40 | ⏳ | sambhava_1_79_21-40.md |
+| 1.79.41–44 | ⏳ | sambhava_1_79_41-44.md |
+
+## Adhyay 80 Saṃbhavaparva — THE YAYĀTI EPISODE BEGINS; YAYĀTI ASCENDS TO HEAVEN (1–19)
+| Range | Status | File |
+|---|---|---|
+| 1.80.1–19 | ⏳ | sambhava_1_80_1-19.md |
+
+## Adhyay 81 Saṃbhavaparva — YAYĀTI & ŚAKRA IN HEAVEN; ON FORGIVENESS & SWEET SPEECH (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.81.1–20 | ⏳ | sambhava_1_81_1-20.md |
+| 1.81.21–22 | ⏳ | sambhava_1_81_21-22.md |
+
+## Adhyay 82 Saṃbhavaparva — YAYĀTI'S FALL FROM HEAVEN; AṢṬAKA'S SALUTATION (1–13)
+| Range | Status | File |
+|---|---|---|
+| 1.82.1–13 | ⏳ | sambhava_1_82_1-13.md |
+
+## Adhyay 83 Saṃbhavaparva — THE FALLEN YAYĀTI; AṢṬAKA ON TRUE SENIORITY (1–23)
+| Range | Status | File |
+|---|---|---|
+| 1.83.1–20 | ⏳ | sambhava_1_83_1-20.md |
+| 1.83.21–23 | ⏳ | sambhava_1_83_21-23.md |
+
+## Adhyay 84 Saṃbhavaparva — EMBRYONIC ENTRY OF BEINGS; THE RIPENING OF KARMA (1–27)
+| Range | Status | File |
+|---|---|---|
+| 1.84.1–20 | ⏳ | sambhava_1_84_1-20.md |
+| 1.84.21–27 | ⏳ | sambhava_1_84_21-27.md |
+
+## Adhyay 85 Saṃbhavaparva — THE FOUR ORDERS' DHARMA; THE MARKS OF THE MUNI (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.85.1–20 | ⏳ | sambhava_1_85_1-20.md |
+| 1.85.21–22 | ⏳ | sambhava_1_85_21-22.md |
+
+## Adhyay 86 Saṃbhavaparva — KNOWLEDGE ABOVE TAPAS; YAYĀTI REFUSES GIFTS (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.86.1–20 | ⏳ | sambhava_1_86_1-20.md |
+| 1.86.21–22 | ⏳ | sambhava_1_86_21-22.md |
+
+## Adhyay 87 Saṃbhavaparva — THE GRANDSONS' MERIT GIFTED; YAYĀTI'S RE-ASCENT BY FIVE CHARIOTS (1–51)
+| Range | Status | File |
+|---|---|---|
+| 1.87.1–20 | ⏳ | sambhava_1_87_1-20.md |
+| 1.87.21–40 | ⏳ | sambhava_1_87_21-40.md |
+| 1.87.41–51 | ⏳ | sambhava_1_87_41-51.md |
+
+## Adhyay 88 Saṃbhavaparva — THE PURU LINEAGE RECOUNTED TO DUṢYANTA–BHARATA (1–19)
+| Range | Status | File |
+|---|---|---|
+| 1.88.1–19 | ⏳ | sambhava_1_88_1-19.md |
+
+## Adhyay 89 Saṃbhavaparva — DUṢYANTA RULES THE KINGDOM BY DHARMA (1–14)
+| Range | Status | File |
+|---|---|---|
+| 1.89.1–14 | ⏳ | sambhava_1_89_1-14.md |
+
+## Adhyay 90 Saṃbhavaparva — DUṢYANTA'S GREAT HUNT (1–32)
+| Range | Status | File |
+|---|---|---|
+| 1.90.1–20 | ⏳ | sambhava_1_90_1-20.md |
+| 1.90.21–32 | ⏳ | sambhava_1_90_21-32.md |
+
+## Adhyay 91 Saṃbhavaparva — ENTRY TO KAṆVA'S HERMITAGE ON THE MĀLINĪ BANK (1–53)
+| Range | Status | File |
+|---|---|---|
+| 1.91.1–20 | ⏳ | sambhava_1_91_1-20.md |
+| 1.91.21–40 | ⏳ | sambhava_1_91_21-40.md |
+| 1.91.41–53 | ⏳ | sambhava_1_91_41-53.md |
+
+## Adhyay 92 Saṃbhavaparva — ŚAKUNTALĀ BEHELD; MENAKĀ SENT TO VIŚVĀMITRA (1–57)
+| Range | Status | File |
+|---|---|---|
+| 1.92.1–20 | ⏳ | sambhava_1_92_1-20.md |
+| 1.92.21–40 | ⏳ | sambhava_1_92_21-40.md |
+| 1.92.41–57 | ⏳ | sambhava_1_92_41-57.md |
+
+## Adhyay 93 Saṃbhavaparva — ŚAKRA SENDS MENAKĀ; SHE BEHOLDS VIŚVĀMITRA IN TAPAS (1–29)
+| Range | Status | File |
+|---|---|---|
+| 1.93.1–20 | ⏳ | sambhava_1_93_1-20.md |
+| 1.93.21–29 | ⏳ | sambhava_1_93_21-29.md |
+
+## Adhyay 94 Saṃbhavaparva — THE GĀNDHARVA MARRIAGE OF DUṢYANTA & ŚAKUNTALĀ; KAṆVA'S BLESSING (1–73)
+| Range | Status | File |
+|---|---|---|
+| 1.94.1–20 | ⏳ | sambhava_1_94_1-20.md |
+| 1.94.21–40 | ⏳ | sambhava_1_94_21-40.md |
+| 1.94.41–60 | ⏳ | sambhava_1_94_41-60.md |
+| 1.94.61–73 | ⏳ | sambhava_1_94_61-73.md |
+
+## Adhyay 95 Saṃbhavaparva — THE BIRTH OF SARVADAMANA & HIS CHILDISH SPORTS (1–36)
+| Range | Status | File |
+|---|---|---|
+| 1.95.1–20 | ⏳ | sambhava_1_95_1-20.md |
+| 1.95.21–36 | ⏳ | sambhava_1_95_21-36.md |
+
+## Adhyay 96 Saṃbhavaparva — KAṆVA SENDS ŚAKUNTALĀ WITH HER SON TO DUṢYANTA'S CITY (1–83)
+| Range | Status | File |
+|---|---|---|
+| 1.96.1–20 | ⏳ | sambhava_1_96_1-20.md |
+| 1.96.21–40 | ⏳ | sambhava_1_96_21-40.md |
+| 1.96.41–60 | ⏳ | sambhava_1_96_41-60.md |
+| 1.96.61–80 | ⏳ | sambhava_1_96_61-80.md |
+| 1.96.81–83 | ⏳ | sambhava_1_96_81-83.md |
+
+## Adhyay 97 Saṃbhavaparva — ŚAKUNTALĀ'S ARRIVAL IN DUṢYANTA'S COURT & HER REJECTION (1–32)
+| Range | Status | File |
+|---|---|---|
+| 1.97.1–20 | ⏳ | sambhava_1_97_1-20.md |
+| 1.97.21–32 | ⏳ | sambhava_1_97_21-32.md |
+
+## Adhyay 98 Saṃbhavaparva — ŚAKUNTALĀ'S DHARMA TEACHING (THE INNER SELF AS WITNESS; WIFE & SON) (1–97)
+| Range | Status | File |
+|---|---|---|
+| 1.98.1–20 | ⏳ | sambhava_1_98_1-20.md |
+| 1.98.21–40 | ⏳ | sambhava_1_98_21-40.md |
+| 1.98.41–60 | ⏳ | sambhava_1_98_41-60.md |
+| 1.98.61–80 | ⏳ | sambhava_1_98_61-80.md |
+| 1.98.81–97 | ⏳ | sambhava_1_98_81-97.md |
+
+## Adhyay 99 Saṃbhavaparva — PRAISE OF ŚAKUNTALĀ'S TRUTH; REFUTATION OF THE REJECTION (1–48)
+| Range | Status | File |
+|---|---|---|
+| 1.99.1–20 | ⏳ | sambhava_1_99_1-20.md |
+| 1.99.21–40 | ⏳ | sambhava_1_99_21-40.md |
+| 1.99.41–48 | ⏳ | sambhava_1_99_41-48.md |
+
+## Adhyay 100 Saṃbhavaparva — ŚAKUNTALĀ ACCEPTED BY THE HEAVENLY VOICE; BHARATA CONSECRATED (1–42)
+| Range | Status | File |
+|---|---|---|
+| 1.100.1–20 | ⏳ | sambhava_1_100_1-20.md |
+| 1.100.21–40 | ⏳ | sambhava_1_100_21-40.md |
+| 1.100.41–42 | ⏳ | sambhava_1_100_41-42.md |

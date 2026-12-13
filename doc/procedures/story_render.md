@@ -307,9 +307,20 @@ phase the operator asks for, never a step of a render.
   silent skip.
 - **Mechanical half:** `make story-check PARVA=N` over every render of the
   parva (the script gate is cheap, always run it).
-- **Judgment half:** dispatch one reviewer subagent per file (or per
-  small group) running the §8.1 rubric; collect PASS / findings; apply
-  findings; fix any file that fails, then re-run `story_nav --apply`.
+- **Judgment half (default):** at most **2 concurrent reviewer
+  subagents**, each fed files **in batches** (small groups, not one
+  session per file), running the §8.1 rubric; collect PASS / findings;
+  apply findings; fix any file that fails, then re-run
+  `story_nav --apply`. The `helpers/bulk_judge.py --workers` CLI route
+  is opt-in only (operator asks, or harness subagents unavailable);
+  when used, cap `--workers 2` likewise.
+- **STRICT — reviewer sessions stay alive (operator ruling
+  2026-12-13):** the same (max 2) reviewer subagent sessions are kept
+  alive across ALL batches and fix re-judge rounds — continue them via
+  follow-up (sessionID), never spawn a fresh subagent per batch or per
+  file. A new session re-pays its full context (rubric, orientation,
+  prior findings) in tokens; per-batch spawns are prohibited. A
+  replacement reviewer starts only after a predecessor has ended.
 - **Record:** the batch's findings go into the affected files' Pipeline
   notes (or a single dated `bulk_judge` note per file), so the extra
   pass leaves the same trail as the inline one.

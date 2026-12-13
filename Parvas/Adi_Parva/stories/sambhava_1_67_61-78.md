@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.67.61–78 (The Beasts' Families and the Chapter's Merit)
+> **Chain:** [« 1.67.41–60](sambhava_1_67_41-60.md) · **1.67.61–78** · [1.68.1–20 »](sambhava_1_68_1-20.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.67.41–60](sambhava_1_67_41-60.md) · **1.67.61–78** · [next »](sambhava_1_68_1-20.md) · thread: Saṃbhavaparva
 

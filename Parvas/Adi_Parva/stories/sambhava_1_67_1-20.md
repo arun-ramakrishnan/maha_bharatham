@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.67.1–20 (The Rudras, Sages, Dakṣa's Daughters, and the Vasus)
+> **Chain:** [« 1.66.41–57](sambhava_1_66_41-57.md) · **1.67.1–20** · [1.67.21–40 »](sambhava_1_67_21-40.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.66.41–57](sambhava_1_66_41-57.md) · **1.67.1–20** · [next »](sambhava_1_67_21-40.md) · thread: Saṃbhavaparva
 

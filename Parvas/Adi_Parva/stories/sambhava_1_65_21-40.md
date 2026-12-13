@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.65.21–40 (The Burden on Earth)
+> **Chain:** [« 1.65.1–20](sambhava_1_65_1-20.md) · **1.65.21–40** · [1.65.41–57 »](sambhava_1_65_41-57.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.65.1–20](sambhava_1_65_1-20.md) · **1.65.21–40** · [next »](sambhava_1_65_41-57.md) · thread: Saṃbhavaparva
 

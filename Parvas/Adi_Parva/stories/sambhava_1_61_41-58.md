@@ -1,4 +1,5 @@
 # Sambhavaparva — 1.61.41–58 (The Epitome's End: From Six Suns to Svarga)
+> **Chain:** [« 1.61.21–40](sambhava_1_61_21-40.md) · **1.61.41–58** · [1.62.1–20 »](sambhava_1_62_1-20.md) · thread: Saṃbhavaparva
 
 > **Chain:** **1.61.41–58** · [next thread »](COVERAGE.md) · thread: Sambhavaparva
 

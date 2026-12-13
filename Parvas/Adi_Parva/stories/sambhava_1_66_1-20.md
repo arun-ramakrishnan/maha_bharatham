@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.66.1–20 (The Gods Descend and the First Lineages)
+> **Chain:** [« 1.65.41–57](sambhava_1_65_41-57.md) · **1.66.1–20** · [1.66.21–40 »](sambhava_1_66_21-40.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.65.41–57](sambhava_1_65_41-57.md) · **1.66.1–20** · [next »](sambhava_1_66_21-40.md) · thread: Saṃbhavaparva
 

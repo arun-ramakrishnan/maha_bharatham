@@ -1,4 +1,5 @@
 # Saṃbhavaparva 1.67.41–60 (Bhṛgu's Line and the Mothers of Beasts)
+> **Chain:** [« 1.67.21–40](sambhava_1_67_21-40.md) · **1.67.41–60** · [1.67.61–78 »](sambhava_1_67_61-78.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.67.21–40](sambhava_1_67_21-40.md) · **1.67.41–60** · [next »](sambhava_1_67_61-78.md) · thread: Saṃbhavaparva
 
