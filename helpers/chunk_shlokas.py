@@ -35,7 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parva_io
 
 BATCH = 32
-REQUEST_TIMEOUT = 60
+REQUEST_TIMEOUT = 600  # a client timeout makes llama-server DISCARD in-flight tasks → retry recomputes the batch; generous budget (katha_fresh.py:42-48)
 RETRIES = 5
 CHUNK_MAX_WORDS = 30
 DIMENSIONS = {

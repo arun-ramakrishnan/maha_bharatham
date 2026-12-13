@@ -1,5 +1,5 @@
 # 1.26.1–8 — Indra's Rain, and the Serpents' Arrival [Āstīkaparva]
-> **Chain:** [« 1.25.1–17](astika_1_25_1-17.md) · **1.26.1–8** · thread: Adi Parva
+> **Chain:** [« 1.25.1–17](astika_1_25_1-17.md) · **1.26.1–8** · [1.27.1–16 »](astika_1_27_1-16.md) · thread: Āstīkaparva
 
 > **Source:** Kumbhakonam (Southern) vulgate, Ādiparva — Āstīkaparva, Adhyāya 26 (इन्द्रेण जलवर्षणं सर्पाणां रमणकद्वीपगमनं च — "Indra's raining and the serpents' going to the island of Rāmaṇīyaka"), complete, verses 1.26.1–8 of 8.
 > **Sanskrit source:** OCR pages 582–585.

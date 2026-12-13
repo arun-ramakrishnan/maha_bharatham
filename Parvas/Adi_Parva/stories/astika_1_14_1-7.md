@@ -1,5 +1,5 @@
 # 1.14.1–7 — The wedding of Jaratkāru: a namesake bride from the Nāga king [Āstīkaparva]
-> **Chain:** [« 1.13.21–36](astika_1_13_21-36.md) · **1.14.1–7** · thread: Adi Parva
+> **Chain:** [« 1.13.21–36](astika_1_13_21-36.md) · **1.14.1–7** · [1.15.1–11 »](astika_1_15_1-11.md) · thread: Āstīkaparva
 
 > **Chain:** ← [1.13.21–36](astika_1_13_21-36.md) · [Āstīkaparva thread]
 >

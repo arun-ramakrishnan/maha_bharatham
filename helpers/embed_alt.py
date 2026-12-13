@@ -21,8 +21,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "helpers"))
 import embed_cache as ec
 import parva_io
 
-BATCH = 32
-REQUEST_TIMEOUT = 60
+# Benchmark 2026-12-13 (192-text mixed shloka+katha corpus, :8734): client
+# batch size and concurrency are NOT the bottleneck (32/64/128, 1-2 conns all
+# land in 210-270s; wall variance dominates small flag changes) — bge-m3 Q8
+# on 4 CPU cores is compute-bound at ~0.7-0.9 texts/s.  What DOES matter is
+# not discarding work: a client timeout makes llama-server drop its in-flight
+# tasks, so a retry recomputes the whole batch (katha_fresh.py:42-48 wedge).
+# 128-text batches keep the POST count (and cache checkpoints) low while the
+# 600s budget covers even a 128 x ~800-token section batch on this box.
+BATCH = 128
+REQUEST_TIMEOUT = 600
 RETRIES = 5
 SESSION = requests.Session()
 SESSION.trust_env = False  # localhost servers: never route via env http_proxy

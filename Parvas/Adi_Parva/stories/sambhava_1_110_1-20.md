@@ -1,0 +1,418 @@
+# Saṃbhavaparva 1.110.1–20 (Ambā's Garland; No Refuge Under Bhīṣma's Fear)
+> **Chain:** [« 1.109.101–103](sambhava_1_109_101-103.md) · **1.110.1–20** · [1.110.21–34 »](sambhava_1_110_21-34.md) · thread: Saṃbhavaparva
+Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 110, verses 1–20.
+Sanskrit: store cells quoted verbatim (print artifacts kept).
+English: md-spread full translation via helpers/render_extract.py (2026-12-13); gloss parentheticals stripped.
+BORI CE apparatus: [Kumbhakonam Vulgate only] notes at v20 (no BORI CE mapping numbers in this range; KM ch. 110).
+
+## Storyline
+
+Ambā said: thinking me already claimed by another, the foolish Śālva does not welcome me; thus I am bereft of both dharma and desire, bearing only sorrow (1.110.1). Husbandless, I cry out on every side to all Kṣatriyas: O Kṣatriyas, here is this garland for you — the very garland that shall slay Bhīṣma (1.110.2)! And I shall become the wife of whoever brings about Bhīṣma's death; five full years passed as she wandered thus (1.110.3). Out of fear born of Bhīṣma, not a single Kṣatriya became her refuge; then Ambā went to the illustrious Somaka among the Pāñcālas (1.110.4), true to his vows, a mighty bowman, devoted to truth and dharma; approaching the gate of the assembly hall guarded by the Pāñcālas (1.110.5), the fair-armed maiden cried out to the king of the Pāñcālas, lifting both arms: "I am being destroyed by Bhīṣma, as though sinking in a deep lake!" (1.110.6) "Run to my aid here, O Yajñasena! Grasp my hand and lift me out! By him all my dharma and every joy of love have been utterly (1.110.7) carried away — both worlds and my renown, torn up root and branch with their fruit; lamenting thus, I find no Kṣatriya anywhere as my refuge" (1.110.8). "Has the world become devoid of Kṣatriyas, where one without a protector sinks into ruin? I have addressed the assembled kings, the foremost of monarchs" (1.110.9): "Let all the kings, the best of rulers, hear what I say — both the elders of the Ikṣvākus and the noblest of the Pāñcālas!" (1.110.10) "By your grace, may dharma not suffer defeat in this matter of my marriage! Be gracious here, O Yajñasena; become my refuge, O Somaka!" (1.110.11) Yajñasena said: "I know you and recognize your plight well, O princess; according to my strength and according to dharma, I uphold my power" (1.110.12). "If you had fear from any other earthly king, O daughter of a monarch, I would be fully capable of devising the means to remove it" (1.110.13); "indeed, I am no master over Śāntanu's son, that striker with mighty weapons; for among Kṣatriyas, dharma follows power" (1.110.14). "Therefore depart in peace, O blessed lady, lest Bhīṣma burn me down by force; why none of those other kings accepted you, I truly do not know" (1.110.15); "for in no way am I able to grant you dharma against Bhīṣma" (1.110.16). Vaiśampāyana said: spoken to thus, she hung the garland upon the king's gate and hurried away (1.110.17). Cast off in all the worlds, her vows sharpened by austerity, Drupada followed after her, speaking soothing words again and again (1.110.18): "Take back the garland, O blessed lady! Do not fasten enmity upon us!" (1.110.19) Ambā said: "That you should act in just this very way — so indeed does destiny expect; its course cannot be altered; this is a superhuman decree of fate" (1.110.20).
+
+## 1–3 — The Garland Proclaimed [Saṃbhavaparva]
+
+### 1.110.1
+
+> अन्यपूर्वेति मां साल्वो नाभिनन्दति बालिशः। साहं धर्माच्च कामाच्च विहीना शोकधारिणी ॥ १ ॥
+
+**Translation:** "Ambā said: “Thinking me already claimed by another, the foolish Śālva does not welcome me. Thus I am bereft of both dharma and desire, bearing only sorrow."
+
+**What happens:** Ambā said: "Thinking me already claimed by another, the foolish Śālva does not welcome me; thus I, bereft of dharma and of desire, bear only sorrow…"
+
+**Word-by-word:** *ambā uvāca* (Ambā said) · *anya-pūrva iti māṃ śālvaḥ* (Śālva [thinking] me claimed-by-another) · *na abhinandati bāliśaḥ* (the foolish [one] does not welcome) · *sā ahaṃ dharmāt ca kāmāt ca vihīnā śoka-dhāriṇī* (I, bereft of dharma and desire, bearing sorrow)
+
+**Imagery, sound & craft:** *anya-pūrva* — "preceded by another": her whole ruin sealed in that one compound of being second.
+
+**The human moment:** A spurned bride computes her loss in ledgers — dharma gone, desire gone, only grief remaining as capital.
+
+**Significance:** Refused by Śālva as another's, Ambā bears only sorrow.
+
+### 1.110.2
+
+> अपतिः क्षत्रियान्सर्वानाक्रन्दामि समन्ततः। इयं वः क्षत्रिया माला या भीष्मं निहनिष्यति ॥ २ ॥
+
+**Translation:** "Husbandless, I cry out on every side to all Kṣatriyas: O Kṣatriyas, here is this garland for you—the very garland that shall slay Bhīṣma!"
+
+**What happens:** Husbandless, I cry out on every side to all kṣatriyas: "Here, O kṣatriyas, is this garland, which shall slay Bhīṣma!"
+
+**Word-by-word:** *apatiḥ* (husbandless) · *kṣatriyān sarvān ākrandāmi samantataḥ* (I cry out on every side to all kṣatriyas) · *iyaṃ vaḥ kṣatriyā mālā* (this kṣatriya-garland [is] for you) · *yā bhīṣmaṃ nihaniṣyati* (which shall slay Bhīṣma)
+
+**Imagery, sound & craft:** *ākrandāmi samantataḥ* — the cry in all four directions: a woman's voice doing the work of a herald's drum.
+
+**The human moment:** She turns a wedding garland into a bounty notice, and carries it from court to court like a warrant.
+
+**Significance:** The garland is proclaimed as Bhīṣma's slayer.
+
+### 1.110.3
+
+> अहं च भार्या तस्य स्यां यो भीष्मं घातयिष्यति। तस्याश्चङ्गम्यमाणायाः समाः पञ्च गताः पराः ॥ ३ ॥
+
+**Translation:** "And I shall become the wife of whoever brings about Bhīṣma’s death.” Five full years passed as she wandered thus from place to place."
+
+**What happens:** "And I shall be the wife of whoever brings about Bhīṣma's death." And as she wandered thus, five full years passed.
+
+**Word-by-word:** *ahaṃ ca bhāryā tasya syām* (and I shall be the wife of him) · *yaḥ bhīṣmaṃ ghātayiṣyati* (whoever brings about Bhīṣma's death) · *tasyāḥ ca gaṃyamāṇāyāḥ* (and as she wandered thus) · *samāḥ pañca gatāḥ parāḥ* (five full years passed)
+
+**Imagery, sound & craft:** *samāḥ pañca gatāḥ parāḥ* — five whole years spent carrying a garland: the vow measured in wandering.
+
+**The human moment:** Five years of closed doors are summed in half a verse — refusal becoming, slowly, a life's work.
+
+**Significance:** Her prize announced, five full years wander past.
+
+## 4–6 — To Somaka's Gate [Saṃbhavaparva]
+
+### 1.110.4
+
+> नाभवच्छरणं कश्चि्क्षत्रियो भीष्मजाद्धयात्। १ अगच्छत्सोमकं साऽम्बा पाञ्चालेषु यशस्विनम् ॥ ४ ॥
+
+**Translation:** "Out of fear born of Bhīṣma, not a single Kṣatriya became her refuge. Then Ambā went to the illustrious Somaka among the Pāñcālas—"
+
+**What happens:** No kṣatriya became a refuge, out of fear born of Bhīṣma. Then Ambā went to Somaka the renowned among the Pāñcālas…
+
+**Word-by-word:** *na abhavat śaraṇaṃ kaścit kṣatriyaḥ bhīṣma-jāt bhayāt* (no kṣatriya became a refuge, out of fear born of Bhīṣma) · *agacchat somakaṃ sā ambā* (then Ambā went to Somaka) · *pañcāleṣu yaśasvinam* (the renowned among the Pāñcālas)
+
+**Imagery, sound & craft:** *bhīṣma-jāt bhayāt* — the fear bears Bhīṣma's name as its father: one man's reputation patrolling every court in India.
+
+**The human moment:** Every door in the kṣatriya world closes at the same name; she keeps walking anyway.
+
+**Significance:** No kṣatriya shelters her; Ambā turns to Somaka of the Pāñcālas.
+
+### 1.110.5
+
+> सत्यसन्धं महेष्वासं सत्यधर्मपरायणम्। सा सभाद्धारमागम्य पाञ्चालैरभिरक्षितम् ॥ ५ ॥
+
+**Translation:** "true to his vows, a mighty bowman, devoted to truth and dharma. Approaching the gate of the assembly hall guarded by the Pāñcālas,"
+
+**What happens:** …true to his vows, mighty bowman, devoted to truth-and-dharma; having come to the assembly-hall gate guarded by the Pāñcālas…
+
+**Word-by-word:** *satya-saṃdhaṃ mahā-iṣvāsaṃ satya-dharma-parāyaṇam* (true to his vows, mighty bowman, devoted to truth and dharma) · *sā sabhā-dvāram āgamya* (she, having come to the assembly-hall gate) · *pañcālaiḥ abhirakṣitam* (guarded by the Pāñcālas)
+
+**Imagery, sound & craft:** *satya-saṃdham* thrice echoed in *satya-dharma* — the king is praised in the vocabulary of the appeal she is about to make.
+
+**The human moment:** She chooses the one king whose reputation is truth itself, hoping honour will outweigh fear this once.
+
+**Significance:** Somaka praised; Ambā reaches his guarded gate.
+
+### 1.110.6
+
+> पाञ्चालराजमाक्रन्द्त्रगृह्य सुभुजा भुजौ। भीष्मेण हन्यमानां मां मञ्जन्तीमिव च हृदे ॥ ६ ॥
+
+**Translation:** "the fair-armed maiden cried out to the king of the Pāñcālas, lifting both arms: “I am being destroyed by Bhīṣma, as though sinking in a deep lake!"
+
+**What happens:** The fair-armed [maiden], raising both arms, cried out to the Pāñcāla king: "Me being destroyed by Bhīṣma, as though sinking in a deep lake…!"
+
+**Word-by-word:** *pañcāla-rājam ākrandat* (cried out to the Pāñcāla king) · *gṛhya su-bhujā bhujau* (the fair-armed [maiden] raising her two arms) · *bhīṣmeṇa hanyamānāṃ mām* (me being destroyed by Bhīṣma) · *majjantīm iva ca hṛde* (as though sinking in a deep lake)
+
+**Imagery, sound & craft:** *majjantīm iva hṛde* — sinking in deep water: the suitor's cry becomes a drowning woman's gesture, arms up.
+
+**The human moment:** She performs the drowning before the court — hands raised exactly as a sinking person raises them.
+
+**Significance:** At the gate she cries that Bhīṣma destroys her like a sinking in deep water.
+
+## 7–9 — Worlds Torn Up by the Root [Saṃbhavaparva]
+
+### 1.110.7
+
+> यज्ञसेनाभिधावेह पाणिमालम्ब्य चोद्धर। तेन मे सर्वधर्माश्च रतिभोगाश्च केवलाः ॥ ७ ॥
+
+**Translation:** "Run to my aid here, O Yajñasena! Grasp my hand and lift me out! By him all my dharma and every joy of love have been utterly"
+
+**What happens:** "Yajñasena, run here to my aid; grasp my hand and lift me out! By him all my dharmas and every joy of love…"
+
+**Word-by-word:** *yajñasena abhidhāva iha* (Yajñasena, run to my aid here) · *pāṇim ālambya ca uddhara* (grasp my hand and lift me out) · *tena me sarva-dharmāḥ ca rati-bhogāḥ ca kevalāḥ* (by him all my dharmas and every joy of love [have been…])
+
+**Imagery, sound & craft:** *pāṇim ālambya uddhara* — the rescue imagined in the gesture of marriage itself: a hand grasped, a bride lifted.
+
+**The human moment:** She asks for rescue in the very motion of a wedding — the hand she offers is still asking to be taken.
+
+**Significance:** She begs Yajñasena to grasp her hand and lift her out.
+
+### 1.110.8
+
+> उभौ च लोकौ कीर्तिश्च समूलौ सफलौ हतौ । क्रोशन्त्येवं न विन्दामि राजन्यं शरणं क्वचित् ॥ ८ ॥
+
+**Translation:** "carried away—both worlds and my renown, torn up root and branch with their fruit. Lamenting (krośantī) thus, I find no Kṣatriya anywhere as my refuge."
+
+**What happens:** …carried away: both worlds and my fame destroyed root-and-fruit together. Crying out thus, I find nowhere any kṣatriya as refuge.
+
+**Word-by-word:** *ubhau ca lokau kīrtiḥ ca* (both worlds and my renown) · *sa-mūlau sa-phalau hatau* (destroyed root-and-fruit together) · *krośantī evaṃ na vindāmi rājanyaṃ śaraṇaṃ kvacit* (crying out thus, I find no kṣatriya refuge anywhere)
+
+**Imagery, sound & craft:** *sa-mūlau sa-phalau* — botanical totality: the tree uprooted *with* its fruit, no sapling left to regrow.
+
+**The human moment:** She inventories the wreckage — worlds, fame, love's joys — as one might list a burned house room by room.
+
+**Significance:** Both worlds and renown torn up, root and fruit; no refuge anywhere.
+
+### 1.110.9
+
+> किं नु निःक्षत्रियो लोको यत्रानाथोऽवसीदति। समागम्य तु राजानो मयोक्ता राजसत्तमाः ॥ ९ ॥
+
+**Translation:** "Has the world become devoid of Kṣatriyas, where one without a protector sinks into ruin? I have addressed the assembled kings, the foremost of monarchs:"
+
+**What happens:** "Has the world become kṣatriya-less, where the protectorless sinks to ruin? But, assembled, the kings — the foremost of kings — have been addressed by me…"
+
+**Word-by-word:** *kiṃ nu niḥkṣatriyaḥ lokaḥ* (has the world become devoid of kṣatriyas?) · *yatra anāthaḥ avasīdati* (where one without a protector sinks into ruin) · *samāgamya tu rājānaḥ mayā uktāḥ rāja-sattamāḥ* (but the kings, foremost of monarchs, have been addressed by me, assembled)
+
+**Imagery, sound & craft:** *niḥkṣatriyaḥ lokaḥ* — the world's inventory audited aloud: kingless of protectors, keeperless of its own code.
+
+**The human moment:** She indicts an entire order in one rhetorical question, sitting at a stranger's gate.
+
+**Significance:** Has the world no kṣatriyas left? She has addressed them all.
+
+## 10–11 — Hear, O Kings [Saṃbhavaparva]
+
+### 1.110.10
+
+> शृण्वन्तु सर्वे राजानो मयोक्तं राजसत्तमाः। इक्ष्वाकूणां तु ये वृद्धाः पाञ्चालानां च ये वराः ॥ १० ॥
+
+**Translation:** "‘Let all the kings, the best of rulers, hear what I say—both the elders of the Ikṣvākus and the noblest of the Pāñcālas!’"
+
+**What happens:** "Let all kings hear what I say, O best of rulers — those elders of the Ikṣvākus and those noblest of the Pāñcālas!"
+
+**Word-by-word:** *śṛṇvantu sarve rājānaḥ mayā uktaṃ rāja-sattamāḥ* (let all the kings hear what I say, O best of rulers) · *ikṣvākūṇāṃ tu ye vṛddhāḥ* (those elders of the Ikṣvākus) · *pañcālānāṃ ca ye varāḥ* (and those noblest of the Pāñcālas)
+
+**Imagery, sound & craft:** The address widens verse by verse — gate, king, all kings, two dynasties: her summons outgrows its room.
+
+**The human moment:** A ruined princess conducts herself like a convocation, summoning the order of kings to hear one woman's cause.
+
+**Significance:** All kings are summoned to hear her.
+
+### 1.110.11
+
+> त्वत्प्रसादाद्धिवाहेऽस्मिन्मा धर्मों मा पराजयेत्। प्रसीद यज्ञसेनेह गतिमें भव सोमक ॥ ११ ॥
+
+**Translation:** "By your grace, may dharma not suffer defeat in this matter of my marriage! Be gracious here, O Yajñasena; become my refuge, O Somaka!”"
+
+**What happens:** "By your grace, in this marriage let not dharma be defeated! Be gracious here, Yajñasena; become my refuge, Somaka!"
+
+**Word-by-word:** *tvat-prasādāt vivāhe asmin* (by your grace, in this marriage) · *mā dharmaḥ mā parājayeta* (let not dharma suffer defeat) · *prasīda yajñasena iha* (be gracious here, O Yajñasena) · *gatim me bhava somaka* (become my refuge, O Somaka)
+
+**Imagery, sound & craft:** *mā dharmaḥ mā parājayeta* — the doubled *mā*: the prohibition tolls twice, fear and plea in one syllable.
+
+**The human moment:** The appeal comes down, at last, to one man and one word: be gracious.
+
+**Significance:** May dharma not be defeated; be my refuge, Somaka.
+
+## 12–14 — Yajñasena's Refusal [Saṃbhavaparva]
+
+### 1.110.12
+
+> जानामि त्वां बोधयामि राजपुत्रि विशेषतः। यथाशक्ति यथाधर्मं बलं संधारयाम्यहम् ॥ १२ ॥
+
+**Translation:** "Yajñasena said: “I know you and recognize your plight well, O princess. According to my strength and according to dharma, I uphold my power."
+
+**What happens:** Yajñasena said: "I know you — I recognize [your plight], O princess, especially; according to strength, according to dharma, I uphold my power…"
+
+**Word-by-word:** *yajñasena uvāca* (Yajñasena said) · *jānāmi tvāṃ bodhayāmi rāja-putri viśeṣataḥ* (I know you, I recognize [you], O princess, especially) · *yathā-śakti yathā-dharmaṃ balaṃ saṃdhārayāmi aham* (according to strength, according to dharma, I uphold my power)
+
+**Imagery, sound & craft:** *yathā-śakti yathā-dharmam* — the paired limits stated like a creed: strength and dharma together bound his arm before he speaks of Bhīṣma.
+
+**The human moment:** The answer begins in perfect courtesy — he knows her, he pities her — and the courtesy is the refusal's antechamber.
+
+**Significance:** Yajñasena acknowledges her, upholding power within strength and dharma.
+
+### 1.110.13
+
+> अन्यस्मात्पार्थिवाद्यत्ते भयं स्यात्पार्थिवात्मजे। तस्यापनयने हेतुं संविधातुमहं प्रभुः ॥ १३ ॥
+
+**Translation:** "If you had fear from any other earthly king, O daughter of a monarch, I would be fully capable of devising the means to remove it."
+
+**What happens:** "If from any other earthly king there were fear for you, O daughter of a monarch, to remove it I am fully capable of devising the means…"
+
+**Word-by-word:** *anyasmāt pārthivāt yat te bhayaṃ syāt pārthivātmaje* (if from any other earthly king there were fear for you, O monarch's daughter) · *tasya apanayane hetuṃ saṃvidhātum ahaṃ prabhuḥ* (to remove it, I am capable of devising the means)
+
+**Imagery, sound & craft:** *anyasmāt* — "from any other": the whole world of kings offered in one phrase, then withdrawn in the next verse.
+
+**The human moment:** His generosity is genuine and specifically useless — he would fight any man alive except the one she names.
+
+**Significance:** From any other king, he could remove her fear.
+
+### 1.110.14
+
+> नहि शान्तनवस्याहं महास्तरस्य प्रहारिणः। ईश्वरः क्षत्रियाणां हि बलं धरमोऽनुवर्तते ॥ १४ ॥
+
+**Translation:** "Indeed, I am no master over Śāntanu’s son, that striker with mighty weapons; for among Kṣatriyas, dharma follows power."
+
+**What happens:** "For I am no master over Śāntanu's son, that striker with mighty weapons; among kṣatriyas, dharma follows power…"
+
+**Word-by-word:** *na hi śāntanavasya ahaṃ mahā-astrasya prahāriṇaḥ īśvaraḥ* (for I am no master over Śāntanu's son, striker with mighty weapons) · *kṣatriyāṇāṃ hi balaṃ dharmaḥ anuvartate* (among kṣatriyas, dharma follows power)
+
+**Imagery, sound & craft:** *balaṃ dharmo 'nuvartate* — power first, dharma behind it like a train: the sentence itself walks in that order.
+
+**The human moment:** A truthful king says the quiet part aloud — that protection is only as real as the protector's strength.
+
+**Significance:** No mastery over Bhīṣma; dharma follows power.
+
+## 15–17 — The Garland on the Gate [Saṃbhavaparva]
+
+### 1.110.15
+
+> सा साधु ब्रज कल्याणि न मां भीष्मो दहेद्धलात्। न प्रत्यगृह्नंस्ते सर्वे किमित्येव न वेदश्चहम् ॥ १५ ॥
+
+**Translation:** "Therefore depart in peace, O blessed lady, lest Bhīṣma burn me down by force. Why none of those other kings accepted you, I truly do not know."
+
+**What happens:** "So depart in peace, O blessed lady, lest Bhīṣma burn me down by force. Why they, all those, did not accept — that I truly do not know…"
+
+**Word-by-word:** *sā sādhu vraja kalyāṇi* (so depart in peace, O blessed lady) · *na māṃ bhīṣmaḥ dahet balāt* (lest Bhīṣma burn me down by force) · *na pratyagṛhṇan te sarve kim iti eva na vedaḥ ca aham* (why they all did not accept [you], that I truly do not know)
+
+**Imagery, sound & craft:** *māṃ bhīṣmo dahet balāt* — "burn me by force": the refusal imagines itself as arson avoided.
+
+**The human moment:** The king pleads his own survival in the same breath as his sympathy — and professes not to understand why all the others failed her too.
+
+**Significance:** Depart in peace, lest Bhīṣma burn him; he does not know why all refused.
+
+### 1.110.16
+
+> न हि भीष्मादहं धर्मं शक्तो दातुं कथंचन ॥ १६ ॥
+
+**Translation:** "For in no way am I able to grant you dharma against Bhīṣma.”"
+
+**What happens:** "For in no way am I able to grant you dharma against Bhīṣma."
+
+**Word-by-word:** *na hi bhīṣmāt ahaṃ dharmaṃ śaktaḥ dātuṃ kathaṃcana* (for in no way am I able to grant dharma against Bhīṣma)
+
+**Imagery, sound & craft:** A single-line verse: the refusal stands alone, unadorned — one sentence, one closed gate.
+
+**The human moment:** After all the courtesy, the sentence is bare: I cannot. Ambā hears in it every door she has met.
+
+**Significance:** Yajñasena cannot grant her dharma against Bhīṣma.
+
+### 1.110.17
+
+> इत्युक्ता स्रजमासज्य द्वारि राज्ञो व्यपाद्रवत् ॥ १७ ॥
+
+**Translation:** "Vaiśampāyana said: Spoken to thus, she hung the garland upon the king’s gate and hurried away."
+
+**What happens:** Vaiśampāyana said: spoken to thus, hanging the garland on the king's gate, she hurried away.
+
+**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *iti uktā srajam āsajya* (spoken to thus, having hung the garland) · *dvāri rājñaḥ vyapādravat* (on the king's gate, [she] hurried away)
+
+**Imagery, sound & craft:** *srajam āsajya…vyapādravat* — the garland hung, the woman gone in the same breath: object left, agent fled.
+
+**The human moment:** She leaves her claim nailed to his door like a notice — let the king who will not take her at least keep her garland.
+
+**Significance:** She hangs the garland on the king's gate and hurries away.
+
+## 18–20 — Drupada Follows; Fate Answers [Saṃbhavaparva]
+
+### 1.110.18
+
+> व्युदस्तां सर्वलोकेषु तपसा संशितव्रताम्। तामन्वगच्छद्युपदः सान्त्वं जल्पन्युनः पुनः ॥ १८ ॥
+
+**Translation:** "Drupada followed after her—cast off in all the worlds, her vows sharpened by austerity—speaking soothing words again and again:"
+
+**What happens:** Cast off in all the worlds, her vows sharpened by austerity — Drupada followed her, speaking soothing words again and again…
+
+**Word-by-word:** *vyudastāṃ sarva-lokeṣu* (cast off in all the worlds) · *tapasā saṃśita-vratām* (her vows sharpened by austerity) · *tām anvagacchat drupadaḥ* (Drupada followed her) · *sāntvaṃ jalpan punaḥ punaḥ* (speaking soothing words again and again)
+
+**Imagery, sound & craft:** *saṃśita-vratām* — vows *sharpened* by tapas: her resolve described as a blade being honed.
+
+**The human moment:** The refuser chases the refused woman down the road, coaxing — shame has a longer stride than kingship.
+
+**Significance:** Drupada follows the cast-off Ambā, soothing her again and again.
+
+### 1.110.19
+
+> स्रजं गृहाण कल्याणि न नो वैरं प्रसञ्जय ॥ १९ ॥
+
+**Translation:** "“Take back the garland, O blessed lady! Do not fasten enmity upon us!”"
+
+**What happens:** "Take back the garland, O blessed lady! Do not fasten enmity upon us!"
+
+**Word-by-word:** *srajaṃ gṛhāṇa kalyāṇi* (take back the garland, O blessed lady) · *na naḥ vairaṃ prasañjaya* (do not fasten enmity upon us)
+
+**Imagery, sound & craft:** A one-line plea: *na no vairam* — "not upon us": the king negotiates like a man defusing his own doorstep.
+
+**The human moment:** The offer is pure self-preservation dressed as courtesy — take it back, he begs the garland, not her.
+
+**Significance:** "Take back the garland; fasten no enmity on us."
+
+### 1.110.20
+
+> एवमेव त्वया कार्यमिति स्म प्रतिकाङ्कते। न तु तस्यान्यथा भावो दैवमेतदमानुषम् ॥ २० ॥
+
+**Translation:** "Ambā said: “That you should act in just this very way—so indeed does destiny expect. Its course cannot be altered; this is a superhuman decree of fate."
+
+**What happens:** Ambā said: "Just so must you act — thus indeed [destiny] expects. But its course is not otherwise: this fate is superhuman…"
+
+**Word-by-word:** *ambā uvāca* (Ambā said) · *evam eva tvayā kāryam iti sma pratikāṅkate* (just so must you act — thus indeed [it] expects) · *na tu tasya anyathā bhāvaḥ* (but its course is not otherwise) · *daivam etat amānuṣam* (this fate is superhuman)
+
+**Imagery, sound & craft:** *daivam etad amānuṣam* — the refusal, the chase, the plea all reclassified as destiny's machinery: no one in the scene is free.
+
+**The human moment:** She absolves and condemns him in one sentence — you could not help it, and it will happen anyway.
+
+**Significance:** Destiny expects this; fate's course cannot be altered.
+
+---
+
+## Story Analysis
+
+This range is the epic's study of a reputation as a weapon. Ambā's garland is a brilliant device — a svayaṃvara ornament inverted into a death-warrant with a bride as its prize (vv2–3) — and its failure is the point: five years of wanderings (v3) and a procession of closed gates establish that Bhīṣma's name alone garrisons every court in India. The text is careful to make the refusal structural rather than personal. Yajñasena is praised in the happiest terms available (true to vows, devoted to truth-and-dharma, v5), receives her courteously (v12), offers in good faith any fight but this one (v13), and states the system's law without flinching: among kṣatriyas, dharma follows power (v14). His garland left hanging on the gate (v17) is the range's emblem — a claim no one will take up, displayed where all can see it and none will touch it.
+
+Ambā's response completes the analysis by relocating agency. She does not rage at Drupada; she reads the scene as destiny executing itself (v20: "just so must you act"). The king who refused her now chases her, begging to be unburdened (vv18–19) — the man who had power enough to refuse her has not power enough to escape her claim. Between the garland's proclamation and fate's verdict, the range quietly explains how a private grievance becomes a cosmic engine: every honourable refusal, multiplied across the kṣatriya world, is what will eventually put Śikhaṇḍin in front of Bhīṣma. The next range takes the garland up.
+
+## The Arc, Scene by Scene
+
+The previous range closed Ambā's appeal to Śālva and Bhīṣma's refusal to wed her (1.109.81–103). Here she carries the garland through the kṣatriya world and leaves it on Drupada's gate. Scene by scene:
+
+- **1.110.1** — Śālva, thinking her another's, rejects her; bereft of dharma and desire, she bears sorrow.
+- **1.110.2** — Husbandless, she cries to all kṣatriyas: this garland shall slay Bhīṣma.
+- **1.110.3** — Wife to Bhīṣma's slayer, she vows; five full years pass wandering.
+- **1.110.4** — No kṣatriya shelters her, for fear of Bhīṣma; she goes to Somaka.
+- **1.110.5** — True-vowed, truth-devoted Somaka; she reaches his guarded gate.
+- **1.110.6** — Arms raised like a sinking woman, she cries she is destroyed by Bhīṣma.
+- **1.110.7** — "Run here, Yajñasena; grasp my hand, lift me out!"
+- **1.110.8** — Both worlds and renown torn up root-and-fruit; no refuge anywhere.
+- **1.110.9** — Has the world no kṣatriyas? She has addressed them all.
+- **1.110.10** — Let all kings hear — Ikṣvāku elders and noblest Pāñcālas.
+- **1.110.11** — Let not dharma be defeated in my marriage; be my refuge, Somaka.
+- **1.110.12** — Yajñasena: I know you; by strength and dharma I uphold my power.
+- **1.110.13** — From any other king I could remove your fear.
+- **1.110.14** — No mastery over Śāntanu's son; dharma follows power.
+- **1.110.15** — Depart in peace, lest Bhīṣma burn me; why all refused, I know not.
+- **1.110.16** — In no way can I grant you dharma against Bhīṣma.
+- **1.110.17** — Spoken to thus, she hangs the garland on the gate and hurries away.
+- **1.110.18** — Drupada follows the cast-off, austerity-sharpened Ambā, soothing her.
+- **1.110.19** — "Take back the garland, blessed lady; fasten no enmity on us!"
+- **1.110.20** — "Just so must you act; destiny expects it; fate, superhuman, cannot turn."
+
+## Character studies
+
+**Ambā** — Rejected by Śālva as another's, bereft of dharma and desire bearing sorrow (v1); cries the garland's proclamation to all kṣatriyas (v2) and vows herself to Bhīṣma's slayer (v3); wanders five years refuge-less (vv3–4); at Somaka's gate cries like a sinking woman (v6), begs hand-grasping rescue (v7), inventories her ruin (v8), summons all kings (vv9–10), pleads that dharma not be defeated (v11); hangs the garland on the gate (v17); answers Drupada's plea with destiny's verdict (v20).
+
+**Yajñasena / Somaka (Drupada)** — The renowned Pāñcāla king, true-vowed, mighty bowman, devoted to truth and dharma (vv4–5); addressed as Somaka, refuge the wretched pray for (v11); replies in courtesy: he knows her plight, holds power by strength and dharma (v12), would remove fear from any other king (v13), is no master over Bhīṣma since dharma follows power (v14); bids her depart lest Bhīṣma burn him (v15), confessing he cannot grant dharma against Bhīṣma and does not know why all refused (vv15–16); follows her soothingly, begging back the garland and no enmity (vv18–19). His later name Drupada appears in the narration (vv18); grouped under his two titles as one actor.
+
+**Śālva** — The foolish one who, thinking her claimed by another, does not welcome her (v1). Named only as the rejecting suitor; his fuller story belongs to the previous range.
+
+**The kṣatriya kings (group)** — Addressed in every direction (v2); become her refuge — none, out of Bhīṣma-born fear (v4); assembled and addressed, summoned with Ikṣvāku elders and Pāñcāla noblest (vv9–10); all refuse, for reasons Yajñasena professes not to understand (v15). Grouped because they act as one refusing order; no individual beyond Yajñasena is named acting in this range.
+
+## Themes
+
+- **Fear as governance:** Bhīṣma-born fear closing every door (1.110.4).
+- **The garland inverted:** wedding ornament become death-warrant and bounty (1.110.2).
+- **Dharma following power:** protection only as strong as the protector (1.110.14).
+- **Total ruin inventoried:** both worlds and renown, root and fruit (1.110.8).
+- **The claim left displayed:** the garland hung on the gate, taken by no one (1.110.17).
+- **Destiny executing itself:** refusal and pursuit alike foretold (1.110.20).
+
+## What Comes Next
+
+Ambā finishes the sentence: whoever takes the garland of his own accord shall slay Bhīṣma (1.110.21). Drupada guards it a while, then neglects it; his daughter Śikhaṇḍinī binds it on herself and is cast out; and at Gaṅgādvāra, through a Gandharva exchange of womanhood for manhood, she returns as Śikhaṇḍin — telling her father there is now no fear of Bhīṣma (1.110.21–34).
+
+---
+
+### Recension Note
+
+Store cells quoted verbatim in blockquotes; all cells complete, matching their English, no truncation or duplication. Apparatus: the extract marks [Kumbhakonam Vulgate only] notes at v20 (four placards; no BORI CE numbers in this range). Print artifacts kept, Not corrected: v3 तस्याश्चङ्गम्यमाणायाः, v4 कश्चि्क्षत्रियो with stray १ mid-cell, v6 आक्रन्द्त्रगृह्य, v8 हतौ with trailing space before ।, v11 धर्मों मा / गतिमें, v14 महास्तरस्य / धरमोऽनुवर्तते, v15 न वेदश्चहम्, v17 स्रजमासज्य, v18 जल्पन्युनः पृथक् sandhi, v20 प्रतिकाङ्कते. Extract EN gloss parentheticals (_dharma_, _krośantī_) stripped in Translation per format.
+
+### Pipeline Note
+
+Range 1.110.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)
+
+**bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- 1.110.4 (no kṣatriya became her refuge, for Bhīṣma-born fear) ↔ 1.200.8 (Yajñasena, knowing he had given offence to Bhīṣma and Droṇa, devising a fitting protection — the same fear, institutionalized).
+- 1.110.12–16 (Yajñasena's refusal: dharma follows power) ↔ 1.204.14 (Drupada, seeing kings charging with bows in hand, in alarm sought refuge among the Brāhmaṇas — the refuser become refugee).
+- 1.110.2 (this garland shall slay Bhīṣma) ↔ 1.109.89 (Ambā to Bhīṣma: wed me, who was conquered by you — the garland's claim first spoken face to face).

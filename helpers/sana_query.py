@@ -313,11 +313,15 @@ def cmd_semantic(q, k, rrf=False, aliases=False, chunks=True, wlex=None,
         terms |= name_aliases.extra_terms(q)
     lex_leg = _lexical_leg(rows, terms)[:ncut]
 
+    known = set(keylist)  # embedded-verse keys; chunk rows can exceed it
     legs = [cos_leg, lex_leg]
     if chunks:
         chunk_leg = _chunk_leg(db, vecs, ncut)
         if chunk_leg:
-            legs.append(chunk_leg)
+            # chunk-level hits may carry a verse whose shlokas row has a
+            # NULL embedding (no universe meta) — drop them before fusion
+            # rather than KeyErroring on the meta lookup below
+            legs.append([kx for kx in chunk_leg if kx in known])
     fused = _rrf_topk(legs, topk=k, wlex=wlex)
     meta_by_key = {(r[0], r[1], r[2]): r for r in rows}
     for kx, fscore in fused:

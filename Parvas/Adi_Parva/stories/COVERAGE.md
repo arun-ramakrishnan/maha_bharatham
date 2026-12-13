@@ -661,345 +661,345 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 101 Saṃbhavaparva — BHARATA'S RULE; BHUMANYU ADOPTED AS DATTAKA; THE KURU LINE DOWN TO PRATĪPA (1–63)
 | Range | Status | File |
 |---|---|---|
-| 1.101.1–20 | ⏳ | sambhava_1_101_1-20.md |
-| 1.101.21–40 | ⏳ | sambhava_1_101_21-40.md |
-| 1.101.41–60 | ⏳ | sambhava_1_101_41-60.md |
-| 1.101.61–63 | ⏳ | sambhava_1_101_61-63.md |
+| 1.101.1–20 | ✅ | sambhava_1_101_1-20.md |
+| 1.101.21–40 | ✅ | sambhava_1_101_21-40.md |
+| 1.101.41–60 | ✅ | sambhava_1_101_41-60.md |
+| 1.101.61–63 | ✅ | sambhava_1_101_61-63.md |
 
 ## Adhyay 102 Saṃbhavaparva — THE CURSE OF MAHĀBHIṢAK UPON GAṄGĀ; THE VASUS' PACT WITH GAṄGĀ (1–26)
 | Range | Status | File |
 |---|---|---|
-| 1.102.1–20 | ⏳ | sambhava_1_102_1-20.md |
-| 1.102.21–26 | ⏳ | sambhava_1_102_21-26.md |
+| 1.102.1–20 | ✅ | sambhava_1_102_1-20.md |
+| 1.102.21–26 | ✅ | sambhava_1_102_21-26.md |
 
 ## Adhyay 103 Saṃbhavaparva — PRATĪPA'S VOW; ŚANTANU'S BIRTH; GAṄGĀ BEHELD (1–61)
 | Range | Status | File |
 |---|---|---|
-| 1.103.1–20 | ⏳ | sambhava_1_103_1-20.md |
-| 1.103.21–40 | ⏳ | sambhava_1_103_21-40.md |
-| 1.103.41–60 | ⏳ | sambhava_1_103_41-60.md |
-| 1.103.61–61 | ⏳ | sambhava_1_103_61-61.md |
+| 1.103.1–20 | ✅ | sambhava_1_103_1-20.md |
+| 1.103.21–40 | ✅ | sambhava_1_103_21-40.md |
+| 1.103.41–60 | ✅ | sambhava_1_103_41-60.md |
+| 1.103.61–61 | ✅ | sambhava_1_103_61-61.md |
 
 ## Adhyay 104 Saṃbhavaparva — THE MARRIAGE OF GAṄGĀ AND ŚANTANU, THE PACT MADE FIRST (1–17)
 | Range | Status | File |
 |---|---|---|
-| 1.104.1–17 | ⏳ | sambhava_1_104_1-17.md |
+| 1.104.1–17 | ✅ | sambhava_1_104_1-17.md |
 
 ## Adhyay 105 Saṃbhavaparva — GAṄGĀ CASTS SEVEN SONS INTO THE WATER; THE EIGHTH SPARED (1–18)
 | Range | Status | File |
 |---|---|---|
-| 1.105.1–18 | ⏳ | sambhava_1_105_1-18.md |
+| 1.105.1–18 | ✅ | sambhava_1_105_1-18.md |
 
 ## Adhyay 106 Saṃbhavaparva — VASIṢṬHA CURSES THE VASUS; GAṄGĀ DEPARTS WITH DEVAVRATA (1–52)
 | Range | Status | File |
 |---|---|---|
-| 1.106.1–20 | ⏳ | sambhava_1_106_1-20.md |
-| 1.106.21–40 | ⏳ | sambhava_1_106_21-40.md |
-| 1.106.41–52 | ⏳ | sambhava_1_106_41-52.md |
+| 1.106.1–20 | ✅ | sambhava_1_106_1-20.md |
+| 1.106.21–40 | ✅ | sambhava_1_106_21-40.md |
+| 1.106.41–52 | ✅ | sambhava_1_106_41-52.md |
 
 ## Adhyay 107 Saṃbhavaparva — DEVAVRATA'S RETURN; SATYAVATĪ SOUGHT; BHĪṢMA'S VOW (1–124)
 | Range | Status | File |
 |---|---|---|
-| 1.107.1–20 | ⏳ | sambhava_1_107_1-20.md |
-| 1.107.21–40 | ⏳ | sambhava_1_107_21-40.md |
-| 1.107.41–60 | ⏳ | sambhava_1_107_41-60.md |
-| 1.107.61–80 | ⏳ | sambhava_1_107_61-80.md |
-| 1.107.81–100 | ⏳ | sambhava_1_107_81-100.md |
-| 1.107.101–120 | ⏳ | sambhava_1_107_101-120.md |
-| 1.107.121–124 | ⏳ | sambhava_1_107_121-124.md |
+| 1.107.1–20 | ✅ | sambhava_1_107_1-20.md |
+| 1.107.21–40 | ✅ | sambhava_1_107_21-40.md |
+| 1.107.41–60 | ✅ | sambhava_1_107_41-60.md |
+| 1.107.61–80 | ✅ | sambhava_1_107_61-80.md |
+| 1.107.81–100 | ✅ | sambhava_1_107_81-100.md |
+| 1.107.101–120 | ✅ | sambhava_1_107_101-120.md |
+| 1.107.121–124 | ✅ | sambhava_1_107_121-124.md |
 
 ## Adhyay 108 Saṃbhavaparva — ŚANTANU WEDS SATYAVATĪ; CITRĀṄGADA SLAIN; VICITRAVĪRYA CROWNED (1–18)
 | Range | Status | File |
 |---|---|---|
-| 1.108.1–18 | ⏳ | sambhava_1_108_1-18.md |
+| 1.108.1–18 | ✅ | sambhava_1_108_1-18.md |
 
 ## Adhyay 109 Saṃbhavaparva — THE KĀŚIRĀJA PRINCESSES' SVAYAṂVARA; BHĪṢMA'S ABDUCTION; ŚĀLVA DEFEATED (1–103)
 | Range | Status | File |
 |---|---|---|
-| 1.109.1–20 | ⏳ | sambhava_1_109_1-20.md |
-| 1.109.21–40 | ⏳ | sambhava_1_109_21-40.md |
-| 1.109.41–60 | ⏳ | sambhava_1_109_41-60.md |
-| 1.109.61–80 | ⏳ | sambhava_1_109_61-80.md |
-| 1.109.81–100 | ⏳ | sambhava_1_109_81-100.md |
-| 1.109.101–103 | ⏳ | sambhava_1_109_101-103.md |
+| 1.109.1–20 | ✅ | sambhava_1_109_1-20.md |
+| 1.109.21–40 | ✅ | sambhava_1_109_21-40.md |
+| 1.109.41–60 | ✅ | sambhava_1_109_41-60.md |
+| 1.109.61–80 | ✅ | sambhava_1_109_61-80.md |
+| 1.109.81–100 | ✅ | sambhava_1_109_81-100.md |
+| 1.109.101–103 | ✅ | sambhava_1_109_101-103.md |
 
 ## Adhyay 110 Saṃbhavaparva — AMBĀ'S VOW; THE GARLAND AT DRUPADA'S GATE; ŚIKHAṆḌIN'S EXCHANGE OF SEX (1–34)
 | Range | Status | File |
 |---|---|---|
-| 1.110.1–20 | ⏳ | sambhava_1_110_1-20.md |
-| 1.110.21–34 | ⏳ | sambhava_1_110_21-34.md |
+| 1.110.1–20 | ✅ | sambhava_1_110_1-20.md |
+| 1.110.21–34 | ✅ | sambhava_1_110_21-34.md |
 
 ## Adhyay 111 Saṃbhavaparva — VICITRAVĪRYA WEDS AMBĀ AND AMBĀLIKĀ; HIS DEATH (1–9)
 | Range | Status | File |
 |---|---|---|
-| 1.111.1–9 | ⏳ | sambhava_1_111_1-9.md |
+| 1.111.1–9 | ✅ | sambhava_1_111_1-9.md |
 
 ## Adhyay 112 Saṃbhavaparva — SATYAVATĪ ASKS BHĪṢMA TO RULE; HIS FIRM REFUSAL (1–26)
 | Range | Status | File |
 |---|---|---|
-| 1.112.1–20 | ⏳ | sambhava_1_112_1-20.md |
-| 1.112.21–26 | ⏳ | sambhava_1_112_21-26.md |
+| 1.112.1–20 | ✅ | sambhava_1_112_1-20.md |
+| 1.112.21–26 | ✅ | sambhava_1_112_21-26.md |
 
 ## Adhyay 113 Saṃbhavaparva — THE DIALOGUE OF UTATHYA, BṚHASPATI AND MAMATĀ; THE BIRTH OF DĪRGHA-TAMAS (1–59)
 | Range | Status | File |
 |---|---|---|
-| 1.113.1–20 | ⏳ | sambhava_1_113_1-20.md |
-| 1.113.21–40 | ⏳ | sambhava_1_113_21-40.md |
-| 1.113.41–59 | ⏳ | sambhava_1_113_41-59.md |
+| 1.113.1–20 | ✅ | sambhava_1_113_1-20.md |
+| 1.113.21–40 | ✅ | sambhava_1_113_21-40.md |
+| 1.113.41–59 | ✅ | sambhava_1_113_41-59.md |
 
 ## Adhyay 114 Saṃbhavaparva — BHĪṢMA COUNSELS THE NIYOGA; SATYAVATĪ TELLS OF VYĀSA'S BIRTH; VYĀSA ARRIVES (1–80)
 | Range | Status | File |
 |---|---|---|
-| 1.114.1–20 | ⏳ | sambhava_1_114_1-20.md |
-| 1.114.21–40 | ⏳ | sambhava_1_114_21-40.md |
-| 1.114.41–60 | ⏳ | sambhava_1_114_41-60.md |
-| 1.114.61–80 | ⏳ | sambhava_1_114_61-80.md |
+| 1.114.1–20 | ✅ | sambhava_1_114_1-20.md |
+| 1.114.21–40 | ✅ | sambhava_1_114_21-40.md |
+| 1.114.41–60 | ✅ | sambhava_1_114_41-60.md |
+| 1.114.61–80 | ✅ | sambhava_1_114_61-80.md |
 
 ## Adhyay 115 Saṃbhavaparva — BY VYĀSA'S GRACE THE BIRTHS OF DHṚTARĀṢṬRA, PĀṆḌU AND VIDURA (1–47)
 | Range | Status | File |
 |---|---|---|
-| 1.115.1–20 | ⏳ | sambhava_1_115_1-20.md |
-| 1.115.21–40 | ⏳ | sambhava_1_115_21-40.md |
-| 1.115.41–47 | ⏳ | sambhava_1_115_41-47.md |
+| 1.115.1–20 | ✅ | sambhava_1_115_1-20.md |
+| 1.115.21–40 | ✅ | sambhava_1_115_21-40.md |
+| 1.115.41–47 | ✅ | sambhava_1_115_41-47.md |
 
 ## Adhyay 116 Saṃbhavaparva — THE AṆĪMĀṆḌAVYA TALE; IMPALED, HE CURSES DHARMA (1–19)
 | Range | Status | File |
 |---|---|---|
-| 1.116.1–19 | ⏳ | sambhava_1_116_1-19.md |
+| 1.116.1–19 | ✅ | sambhava_1_116_1-19.md |
 
 ## Adhyay 117 Saṃbhavaparva — DHARMA BECOMES VIDURA; THE LIMIT SET FOR MĀṆḌAVYA (1–20)
 | Range | Status | File |
 |---|---|---|
-| 1.117.1–20 | ⏳ | sambhava_1_117_1-20.md |
+| 1.117.1–20 | ✅ | sambhava_1_117_1-20.md |
 
 ## Adhyay 118 Saṃbhavaparva — KURU-JĀṄGALA FLOURISHES; PĀṆḌU CROWNED KING (1–33)
 | Range | Status | File |
 |---|---|---|
-| 1.118.1–20 | ⏳ | sambhava_1_118_1-20.md |
-| 1.118.21–33 | ⏳ | sambhava_1_118_21-33.md |
+| 1.118.1–20 | ✅ | sambhava_1_118_1-20.md |
+| 1.118.21–33 | ✅ | sambhava_1_118_21-33.md |
 
 ## Adhyay 119 Saṃbhavaparva — BHĪṢMA'S COUNSEL; DHṚTARĀṢṬRA WEDS GĀNDHĀRĪ (1–25)
 | Range | Status | File |
 |---|---|---|
-| 1.119.1–20 | ⏳ | sambhava_1_119_1-20.md |
-| 1.119.21–25 | ⏳ | sambhava_1_119_21-25.md |
+| 1.119.1–20 | ✅ | sambhava_1_119_1-20.md |
+| 1.119.21–25 | ✅ | sambhava_1_119_21-25.md |
 
 ## Adhyay 120 Saṃbhavaparva — DURVĀSAS GIVES THE MANTRA; KARṆA BORN; THE ARMOUR GIFTED (1–55)
 | Range | Status | File |
 |---|---|---|
-| 1.120.1–20 | ⏳ | sambhava_1_120_1-20.md |
-| 1.120.21–40 | ⏳ | sambhava_1_120_21-40.md |
-| 1.120.41–55 | ⏳ | sambhava_1_120_41-55.md |
+| 1.120.1–20 | ✅ | sambhava_1_120_1-20.md |
+| 1.120.21–40 | ✅ | sambhava_1_120_21-40.md |
+| 1.120.41–55 | ✅ | sambhava_1_120_41-55.md |
 
 ## Adhyay 121 Saṃbhavaparva — KUNTĪ'S SVAYAṂVARA; HER MARRIAGE TO PĀṆḌU (1–14)
 | Range | Status | File |
 |---|---|---|
-| 1.121.1–14 | ⏳ | sambhava_1_121_1-14.md |
+| 1.121.1–14 | ✅ | sambhava_1_121_1-14.md |
 
 ## Adhyay 122 Saṃbhavaparva — PĀṆḌU WEDS MĀDRĪ; THE DIGVIJAYA (1–45)
 | Range | Status | File |
 |---|---|---|
-| 1.122.1–20 | ⏳ | sambhava_1_122_1-20.md |
-| 1.122.21–40 | ⏳ | sambhava_1_122_21-40.md |
-| 1.122.41–45 | ⏳ | sambhava_1_122_41-45.md |
+| 1.122.1–20 | ✅ | sambhava_1_122_1-20.md |
+| 1.122.21–40 | ✅ | sambhava_1_122_21-40.md |
+| 1.122.41–45 | ✅ | sambhava_1_122_41-45.md |
 
 ## Adhyay 123 Saṃbhavaparva — IN THE HUNT, THE CURSE OF THE SAGE KINDAMA (1–41)
 | Range | Status | File |
 |---|---|---|
-| 1.123.1–20 | ⏳ | sambhava_1_123_1-20.md |
-| 1.123.21–40 | ⏳ | sambhava_1_123_21-40.md |
-| 1.123.41–41 | ⏳ | sambhava_1_123_41-41.md |
+| 1.123.1–20 | ✅ | sambhava_1_123_1-20.md |
+| 1.123.21–40 | ✅ | sambhava_1_123_21-40.md |
+| 1.123.41–41 | ✅ | sambhava_1_123_41-41.md |
 
 ## Adhyay 124 Saṃbhavaparva — PĀṆḌU'S LAMENT; RENUNCIATION; THE JOURNEY TO ŚATAŚṚṄGA (1–51)
 | Range | Status | File |
 |---|---|---|
-| 1.124.1–20 | ⏳ | sambhava_1_124_1-20.md |
-| 1.124.21–40 | ⏳ | sambhava_1_124_21-40.md |
-| 1.124.41–51 | ⏳ | sambhava_1_124_41-51.md |
+| 1.124.1–20 | ✅ | sambhava_1_124_1-20.md |
+| 1.124.21–40 | ✅ | sambhava_1_124_21-40.md |
+| 1.124.41–51 | ✅ | sambhava_1_124_41-51.md |
 
 ## Adhyay 125 Saṃbhavaparva — AT ŚATAŚṚṄGA THE SAGES TELL PĀṆḌU OF THE OFFSPRING-BOON (1–24)
 | Range | Status | File |
 |---|---|---|
-| 1.125.1–20 | ⏳ | sambhava_1_125_1-20.md |
-| 1.125.21–24 | ⏳ | sambhava_1_125_21-24.md |
+| 1.125.1–20 | ✅ | sambhava_1_125_1-20.md |
+| 1.125.21–24 | ✅ | sambhava_1_125_21-24.md |
 
 ## Adhyay 126 Saṃbhavaparva — VIDURA'S MARRIAGE; GĀNDHĀRĪ'S BOON; PĀṆḌU'S SONS ENUMERATED (1–42)
 | Range | Status | File |
 |---|---|---|
-| 1.126.1–20 | ⏳ | sambhava_1_126_1-20.md |
-| 1.126.21–40 | ⏳ | sambhava_1_126_21-40.md |
-| 1.126.41–42 | ⏳ | sambhava_1_126_41-42.md |
+| 1.126.1–20 | ✅ | sambhava_1_126_1-20.md |
+| 1.126.21–40 | ✅ | sambhava_1_126_21-40.md |
+| 1.126.41–42 | ✅ | sambhava_1_126_41-42.md |
 
 ## Adhyay 127 Saṃbhavaparva — KUNTĪ'S PATIVRATĀ DHARMA; THE TALE OF VYUṢITĀŚVA'S SON (1–37)
 | Range | Status | File |
 |---|---|---|
-| 1.127.1–20 | ⏳ | sambhava_1_127_1-20.md |
-| 1.127.21–37 | ⏳ | sambhava_1_127_21-37.md |
+| 1.127.1–20 | ✅ | sambhava_1_127_1-20.md |
+| 1.127.21–37 | ✅ | sambhava_1_127_21-37.md |
 
 ## Adhyay 128 Saṃbhavaparva — ŚVETAKETU SETS THE BOUNDARY; KUNTĪ TELLS THE MANTRA (1–68)
 | Range | Status | File |
 |---|---|---|
-| 1.128.1–20 | ⏳ | sambhava_1_128_1-20.md |
-| 1.128.21–40 | ⏳ | sambhava_1_128_21-40.md |
-| 1.128.41–60 | ⏳ | sambhava_1_128_41-60.md |
-| 1.128.61–68 | ⏳ | sambhava_1_128_61-68.md |
+| 1.128.1–20 | ✅ | sambhava_1_128_1-20.md |
+| 1.128.21–40 | ✅ | sambhava_1_128_21-40.md |
+| 1.128.41–60 | ✅ | sambhava_1_128_41-60.md |
+| 1.128.61–68 | ✅ | sambhava_1_128_61-68.md |
 
 ## Adhyay 129 Saṃbhavaparva — THE BIRTHS OF YUDHIṢṬHIRA, BHĪMA, DURYODHANA AND THE HUNDRED SONS (1–90)
 | Range | Status | File |
 |---|---|---|
-| 1.129.1–20 | ⏳ | sambhava_1_129_1-20.md |
-| 1.129.21–40 | ⏳ | sambhava_1_129_21-40.md |
-| 1.129.41–60 | ⏳ | sambhava_1_129_41-60.md |
-| 1.129.61–80 | ⏳ | sambhava_1_129_61-80.md |
-| 1.129.81–90 | ⏳ | sambhava_1_129_81-90.md |
+| 1.129.1–20 | ✅ | sambhava_1_129_1-20.md |
+| 1.129.21–40 | ✅ | sambhava_1_129_21-40.md |
+| 1.129.41–60 | ✅ | sambhava_1_129_41-60.md |
+| 1.129.61–80 | ✅ | sambhava_1_129_61-80.md |
+| 1.129.81–90 | ✅ | sambhava_1_129_81-90.md |
 
 ## Adhyay 130 Saṃbhavaparva — THE BIRTH OF DUḤŚALĀ (1–21)
 | Range | Status | File |
 |---|---|---|
-| 1.130.1–20 | ⏳ | sambhava_1_130_1-20.md |
-| 1.130.21–21 | ⏳ | sambhava_1_130_21-21.md |
+| 1.130.1–20 | ✅ | sambhava_1_130_1-20.md |
+| 1.130.21–21 | ✅ | sambhava_1_130_21-21.md |
 
 ## Adhyay 131 Saṃbhavaparva — JANAMEJAYA ASKS FOR DHṚTARĀṢṬRA'S SONS NAMED IN ORDER OF SENIORITY (1–19)
 | Range | Status | File |
 |---|---|---|
-| 1.131.1–19 | ⏳ | sambhava_1_131_1-19.md |
+| 1.131.1–19 | ✅ | sambhava_1_131_1-19.md |
 
 ## Adhyay 132 Saṃbhavaparva — PĀṆḌU WORSHIPS INDRA; ARJUNA BORN (1–66)
 | Range | Status | File |
 |---|---|---|
-| 1.132.1–20 | ⏳ | sambhava_1_132_1-20.md |
-| 1.132.21–40 | ⏳ | sambhava_1_132_21-40.md |
-| 1.132.41–60 | ⏳ | sambhava_1_132_41-60.md |
-| 1.132.61–66 | ⏳ | sambhava_1_132_61-66.md |
+| 1.132.1–20 | ✅ | sambhava_1_132_1-20.md |
+| 1.132.21–40 | ✅ | sambhava_1_132_21-40.md |
+| 1.132.41–60 | ✅ | sambhava_1_132_41-60.md |
+| 1.132.61–66 | ✅ | sambhava_1_132_61-66.md |
 
 ## Adhyay 133 Saṃbhavaparva — THE BIRTHS OF NAKULA AND SAHADEVA; THE PĀṆḌAVAS' SAṂSKĀRAS (1–58)
 | Range | Status | File |
 |---|---|---|
-| 1.133.1–20 | ⏳ | sambhava_1_133_1-20.md |
-| 1.133.21–40 | ⏳ | sambhava_1_133_21-40.md |
-| 1.133.41–58 | ⏳ | sambhava_1_133_41-58.md |
+| 1.133.1–20 | ✅ | sambhava_1_133_1-20.md |
+| 1.133.21–40 | ✅ | sambhava_1_133_21-40.md |
+| 1.133.41–58 | ✅ | sambhava_1_133_41-58.md |
 
 ## Adhyay 134 Saṃbhavaparva — IN SPRING PĀṆḌU DIES; MĀDRĪ FOLLOWS HIM (1–116)
 | Range | Status | File |
 |---|---|---|
-| 1.134.1–20 | ⏳ | sambhava_1_134_1-20.md |
-| 1.134.21–40 | ⏳ | sambhava_1_134_21-40.md |
-| 1.134.41–60 | ⏳ | sambhava_1_134_41-60.md |
-| 1.134.61–80 | ⏳ | sambhava_1_134_61-80.md |
-| 1.134.81–100 | ⏳ | sambhava_1_134_81-100.md |
-| 1.134.101–116 | ⏳ | sambhava_1_134_101-116.md |
+| 1.134.1–20 | ✅ | sambhava_1_134_1-20.md |
+| 1.134.21–40 | ✅ | sambhava_1_134_21-40.md |
+| 1.134.41–60 | ✅ | sambhava_1_134_41-60.md |
+| 1.134.61–80 | ✅ | sambhava_1_134_61-80.md |
+| 1.134.81–100 | ✅ | sambhava_1_134_81-100.md |
+| 1.134.101–116 | ✅ | sambhava_1_134_101-116.md |
 
 ## Adhyay 135 Saṃbhavaparva — DHṚTARĀṢṬRA'S SONS NAMED; DUḤŚALĀ MARRIED (1–47)
 | Range | Status | File |
 |---|---|---|
-| 1.135.1–20 | ⏳ | sambhava_1_135_1-20.md |
-| 1.135.21–40 | ⏳ | sambhava_1_135_21-40.md |
-| 1.135.41–47 | ⏳ | sambhava_1_135_41-47.md |
+| 1.135.1–20 | ✅ | sambhava_1_135_1-20.md |
+| 1.135.21–40 | ✅ | sambhava_1_135_21-40.md |
+| 1.135.41–47 | ✅ | sambhava_1_135_41-47.md |
 
 ## Adhyay 136 Saṃbhavaparva — THE FUNERAL RITES OF PĀṆḌU AND MĀDRĪ (1–35)
 | Range | Status | File |
 |---|---|---|
-| 1.136.1–20 | ⏳ | sambhava_1_136_1-20.md |
-| 1.136.21–35 | ⏳ | sambhava_1_136_21-35.md |
+| 1.136.1–20 | ✅ | sambhava_1_136_1-20.md |
+| 1.136.21–35 | ✅ | sambhava_1_136_21-35.md |
 
 ## Adhyay 137 Saṃbhavaparva — SATYAVATĪ DEPARTS TO THE FOREST; DURYODHANA'S HATRED OF BHĪMA (1–52)
 | Range | Status | File |
 |---|---|---|
-| 1.137.1–20 | ⏳ | sambhava_1_137_1-20.md |
-| 1.137.21–40 | ⏳ | sambhava_1_137_21-40.md |
-| 1.137.41–52 | ⏳ | sambhava_1_137_41-52.md |
+| 1.137.1–20 | ✅ | sambhava_1_137_1-20.md |
+| 1.137.21–40 | ✅ | sambhava_1_137_21-40.md |
+| 1.137.41–52 | ✅ | sambhava_1_137_41-52.md |
 
 ## Adhyay 138 Saṃbhavaparva — AT PRAMĀṆAKOṬI BHĪMA IS POISONED; VĀSUKI GIVES THE ELIXIR (1–42)
 | Range | Status | File |
 |---|---|---|
-| 1.138.1–20 | ⏳ | sambhava_1_138_1-20.md |
-| 1.138.21–40 | ⏳ | sambhava_1_138_21-40.md |
-| 1.138.41–42 | ⏳ | sambhava_1_138_41-42.md |
+| 1.138.1–20 | ✅ | sambhava_1_138_1-20.md |
+| 1.138.21–40 | ✅ | sambhava_1_138_21-40.md |
+| 1.138.41–42 | ✅ | sambhava_1_138_41-42.md |
 
 ## Adhyay 139 Saṃbhavaparva — BHĪMA RETURNS FROM NĀGALOKA; KṚPA TEACHES (1–43)
 | Range | Status | File |
 |---|---|---|
-| 1.139.1–20 | ⏳ | sambhava_1_139_1-20.md |
-| 1.139.21–40 | ⏳ | sambhava_1_139_21-40.md |
-| 1.139.41–43 | ⏳ | sambhava_1_139_41-43.md |
+| 1.139.1–20 | ✅ | sambhava_1_139_1-20.md |
+| 1.139.21–40 | ✅ | sambhava_1_139_21-40.md |
+| 1.139.41–43 | ✅ | sambhava_1_139_41-43.md |
 
 ## Adhyay 140 Saṃbhavaparva — THE BIRTHS OF KṚPA, DROṆA AND AŚVATTHĀMAN; WEAPONS FROM PARAŚURĀMA (1–70)
 | Range | Status | File |
 |---|---|---|
-| 1.140.1–20 | ⏳ | sambhava_1_140_1-20.md |
-| 1.140.21–40 | ⏳ | sambhava_1_140_21-40.md |
-| 1.140.41–60 | ⏳ | sambhava_1_140_41-60.md |
-| 1.140.61–70 | ⏳ | sambhava_1_140_61-70.md |
+| 1.140.1–20 | ✅ | sambhava_1_140_1-20.md |
+| 1.140.21–40 | ✅ | sambhava_1_140_21-40.md |
+| 1.140.41–60 | ✅ | sambhava_1_140_41-60.md |
+| 1.140.61–70 | ✅ | sambhava_1_140_61-70.md |
 
 ## Adhyay 141 Saṃbhavaparva — DRUPADA SCORNS DROṆA; BHĪṢMA CHOOSES DROṆA AS PRECEPTOR (1–85)
 | Range | Status | File |
 |---|---|---|
-| 1.141.1–20 | ⏳ | sambhava_1_141_1-20.md |
-| 1.141.21–40 | ⏳ | sambhava_1_141_21-40.md |
-| 1.141.41–60 | ⏳ | sambhava_1_141_41-60.md |
-| 1.141.61–80 | ⏳ | sambhava_1_141_61-80.md |
-| 1.141.81–85 | ⏳ | sambhava_1_141_81-85.md |
+| 1.141.1–20 | ✅ | sambhava_1_141_1-20.md |
+| 1.141.21–40 | ✅ | sambhava_1_141_21-40.md |
+| 1.141.41–60 | ✅ | sambhava_1_141_41-60.md |
+| 1.141.61–80 | ✅ | sambhava_1_141_61-80.md |
+| 1.141.81–85 | ✅ | sambhava_1_141_81-85.md |
 
 ## Adhyay 142 Saṃbhavaparva — DROṆA TEACHES; EKALAVYA'S GURU-DAKṢIṆĀ (1–90)
 | Range | Status | File |
 |---|---|---|
-| 1.142.1–20 | ⏳ | sambhava_1_142_1-20.md |
-| 1.142.21–40 | ⏳ | sambhava_1_142_21-40.md |
-| 1.142.41–60 | ⏳ | sambhava_1_142_41-60.md |
-| 1.142.61–80 | ⏳ | sambhava_1_142_61-80.md |
-| 1.142.81–90 | ⏳ | sambhava_1_142_81-90.md |
+| 1.142.1–20 | ✅ | sambhava_1_142_1-20.md |
+| 1.142.21–40 | ✅ | sambhava_1_142_21-40.md |
+| 1.142.41–60 | ✅ | sambhava_1_142_41-60.md |
+| 1.142.61–80 | ✅ | sambhava_1_142_61-80.md |
+| 1.142.81–90 | ✅ | sambhava_1_142_81-90.md |
 
 ## Adhyay 143 Saṃbhavaparva — AT THE FISH-TARGET TRIAL ARJUNA GAINS THE BRAHMĀŚIRAS (1–27)
 | Range | Status | File |
 |---|---|---|
-| 1.143.1–20 | ⏳ | sambhava_1_143_1-20.md |
-| 1.143.21–27 | ⏳ | sambhava_1_143_21-27.md |
+| 1.143.1–20 | ✅ | sambhava_1_143_1-20.md |
+| 1.143.21–27 | ✅ | sambhava_1_143_21-27.md |
 
 ## Adhyay 144 Saṃbhavaparva — AT THE RING THE PRINCES DISPLAY THEIR WEAPONS; BHĪMA AND DURYODHANA'S MACE-FIGHT (1–47)
 | Range | Status | File |
 |---|---|---|
-| 1.144.1–20 | ⏳ | sambhava_1_144_1-20.md |
-| 1.144.21–40 | ⏳ | sambhava_1_144_21-40.md |
-| 1.144.41–47 | ⏳ | sambhava_1_144_41-47.md |
+| 1.144.1–20 | ✅ | sambhava_1_144_1-20.md |
+| 1.144.21–40 | ✅ | sambhava_1_144_21-40.md |
+| 1.144.41–47 | ✅ | sambhava_1_144_41-47.md |
 
 ## Adhyay 145 Saṃbhavaparva — ARJUNA DISPLAYS HIS ASTRA-SKILL; KARṆA ARRIVES AT THE RING GATE (1–33)
 | Range | Status | File |
 |---|---|---|
-| 1.145.1–20 | ⏳ | sambhava_1_145_1-20.md |
-| 1.145.21–33 | ⏳ | sambhava_1_145_21-33.md |
+| 1.145.1–20 | ✅ | sambhava_1_145_1-20.md |
+| 1.145.21–33 | ✅ | sambhava_1_145_21-33.md |
 
 ## Adhyay 146 Saṃbhavaparva — KARṆA ARRIVES; ARJUNA CHALLENGED; KARṆA CROWNED KING OF AṄGA (1–46)
 | Range | Status | File |
 |---|---|---|
-| 1.146.1–20 | ⏳ | sambhava_1_146_1-20.md |
-| 1.146.21–40 | ⏳ | sambhava_1_146_21-40.md |
-| 1.146.41–46 | ⏳ | sambhava_1_146_41-46.md |
+| 1.146.1–20 | ✅ | sambhava_1_146_1-20.md |
+| 1.146.21–40 | ✅ | sambhava_1_146_21-40.md |
+| 1.146.41–46 | ✅ | sambhava_1_146_41-46.md |
 
 ## Adhyay 147 Saṃbhavaparva — ADHIRATHA ARRIVES; BHĪMA'S TAUNT; DURYODHANA BACKS KARṆA; THE RING BREAKS UP (1–25)
 | Range | Status | File |
 |---|---|---|
-| 1.147.1–20 | ⏳ | sambhava_1_147_1-20.md |
-| 1.147.21–25 | ⏳ | sambhava_1_147_21-25.md |
+| 1.147.1–20 | ✅ | sambhava_1_147_1-20.md |
+| 1.147.21–25 | ✅ | sambhava_1_147_21-25.md |
 
 ## Adhyay 148 Saṃbhavaparva — FOR DROṆA'S GURU-DAKṢIṆĀ DRUPADA IS CAPTURED; PĀÑCĀLA DIVIDED (1–82)
 | Range | Status | File |
 |---|---|---|
-| 1.148.1–20 | ⏳ | sambhava_1_148_1-20.md |
-| 1.148.21–40 | ⏳ | sambhava_1_148_21-40.md |
-| 1.148.41–60 | ⏳ | sambhava_1_148_41-60.md |
-| 1.148.61–80 | ⏳ | sambhava_1_148_61-80.md |
-| 1.148.81–82 | ⏳ | sambhava_1_148_81-82.md |
+| 1.148.1–20 | ✅ | sambhava_1_148_1-20.md |
+| 1.148.21–40 | ✅ | sambhava_1_148_21-40.md |
+| 1.148.41–60 | ✅ | sambhava_1_148_41-60.md |
+| 1.148.61–80 | ✅ | sambhava_1_148_61-80.md |
+| 1.148.81–82 | ✅ | sambhava_1_148_81-82.md |
 
 ## Adhyay 149 Saṃbhavaparva — DRUPADA'S PUTRAKĀMEṢṬI; DHṚṢṬADYUMNA AND DRAUPADĪ BORN FROM THE FIRE (1–78)
 | Range | Status | File |
 |---|---|---|
-| 1.149.1–20 | ⏳ | sambhava_1_149_1-20.md |
-| 1.149.21–40 | ⏳ | sambhava_1_149_21-40.md |
-| 1.149.41–60 | ⏳ | sambhava_1_149_41-60.md |
-| 1.149.61–78 | ⏳ | sambhava_1_149_61-78.md |
+| 1.149.1–20 | ✅ | sambhava_1_149_1-20.md |
+| 1.149.21–40 | ✅ | sambhava_1_149_21-40.md |
+| 1.149.41–60 | ✅ | sambhava_1_149_41-60.md |
+| 1.149.61–78 | ✅ | sambhava_1_149_61-78.md |
 
 ## Adhyay 150 Saṃbhavaparva — THE BIRTH-STORY OF DRUPADA (1–21)
 | Range | Status | File |
 |---|---|---|
-| 1.150.1–20 | ⏳ | sambhava_1_150_1-20.md |
-| 1.150.21–21 | ⏳ | sambhava_1_150_21-21.md |
+| 1.150.1–20 | ✅ | sambhava_1_150_1-20.md |
+| 1.150.21–21 | ✅ | sambhava_1_150_21-21.md |

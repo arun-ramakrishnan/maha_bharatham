@@ -55,7 +55,7 @@ KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 
 BATCH = 32
 RETRIES = 5
-REQUEST_TIMEOUT = 120
+REQUEST_TIMEOUT = 600  # a client timeout makes llama-server DISCARD in-flight tasks → retry recomputes the batch
 CHECKPOINT_EVERY = 10  # batches
 DIM_GRANITE = 384  # granite-embedding-97M-multilingual-r2
 COLUMN_GRANITE = "embedding_granite"

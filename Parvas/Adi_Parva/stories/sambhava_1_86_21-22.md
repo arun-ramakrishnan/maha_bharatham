@@ -1,5 +1,5 @@
 # Saṃbhavaparva 1.86.21–22 (Dharma First; Vasumanas Speaks)
-> **Chain:** [« 1.86.1–20](sambhava_1_86_1-20.md) · **1.86.21–22** · [next »](sambhava_1_87_1-20.md) · thread: Saṃbhavaparva
+> **Chain:** [« 1.86.1–20](sambhava_1_86_1-20.md) · **1.86.21–22** · [1.87.1–20 »](sambhava_1_87_1-20.md) · thread: Saṃbhavaparva
 
 > **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 86, verses 21–22.
 > **Sanskrit:** store cells quoted verbatim (print artifacts kept).

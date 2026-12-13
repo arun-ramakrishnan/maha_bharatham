@@ -1,0 +1,310 @@
+# Saṃbhavaparva 1.121.1–14 (Pāṇḍu's Marriage to Kuntī)
+> **Chain:** [« 1.120.41–55](sambhava_1_120_41-55.md) · **1.121.1–14** · [1.122.1–20 »](sambhava_1_122_1-20.md) · thread: Saṃbhavaparva
+Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 121, verses 1–14.
+Sanskrit: store cells quoted verbatim (print artifacts kept).
+English: md-spread full translation via helpers/render_extract.py (2026-12-13); gloss parentheticals stripped.
+BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; [BORI CE 1.105.1] at v3 (KM ch. 121 ↔ BORI CE ch. 105 partial).
+
+## Storyline
+
+[Editorial rubric:] The marriage of Pāṇḍu with Kuntī (1.121.1). Vaiśampāyana said: endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja (1.121.2). Certain kings sought the hand of that radiant maiden, graced with beauty and youth and richly endowed with feminine virtues (1.121.3). Then, O best of kings, her father King Kuntibhoja invited the monarchs and offered his daughter in a svayaṃvara (1.121.4). Thereupon that high-minded maiden beheld, standing in the midst of the assembly of those kings, Pāṇḍu, tiger among monarchs and foremost of the Bharatas (1.121.5) — proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun (1.121.6), standing in the royal assembly like a second Purandara. Beholding him, that auspicious, faultless-limbed daughter of Kuntibhoja (1.121.7), gazing upon Pāṇḍu, best of men, in the arena, was stirred in her heart; then, with her limbs suffused by love and her mind swaying at once (1.121.8), the blushing Kuntī placed the garland upon the king's shoulders. Seeing Pāṇḍu thus chosen by Kuntī, all the monarchs (1.121.9) returned as they had come, upon elephants, horses, and chariots. Then, O king, her mighty father celebrated the wedding (1.121.10). That delight of the Kurus, of boundless good fortune, was united with Kuntibhoja's daughter even as Maghavan is united with Paulomī (1.121.11). Having celebrated the marriage of Kuntī and Pāṇḍu, O lord of kings, King Kuntibhoja honored him with manifold riches and sent him back to his own city, O foremost of the Kurus (1.121.12). Then, escorted by a mighty host bearing varied banners and pennants, and praised with blessings by Brāhmaṇas and great sages (1.121.13), King Pāṇḍu, delight of the Kauravas, reached his own capital and installed his wife Kuntī in his palace (1.121.14).
+
+## 1–4 — Pṛthā; the Svayaṃvara Called [Saṃbhavaparva]
+
+### 1.121.1
+
+> पाण्डोः कुन्त्या विवाहः ॥ १ ॥
+
+**Translation:** "[Editorial rubric:] The marriage of Pāṇḍu with Kuntī."
+
+**What happens:** [Editorial rubric:] "Pāṇḍu's marriage with Kuntī."
+
+**Word-by-word:** *pāṇḍoḥ kuntyā vivāhaḥ* (the marriage of Pāṇḍu with Kuntī)
+
+**Imagery, sound & craft:** A rubric, not a verse: the chapter announces itself like a heading over a door.
+
+**The human moment:** The epic pauses to label the wedding before it happens — ceremony first, story after.
+
+**Significance:** The rubric declares Pāṇḍu's marriage with Kuntī.
+
+### 1.121.2
+
+> सत्त्वरूपगुणोपेता धर्मारामा महान्रता। दुहिता कुन्तिभोजस्य पृथा पृथुललोचना ॥ २ ॥
+
+**Translation:** "Vaiśampāyana said: Endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows, was Pṛthā, the broad-eyed daughter of Kuntibhoja."
+
+**What happens:** Vaiśampāyana said: endowed with goodness, beauty, virtue, delighting in dharma, of great vows — Kuntibhoja's daughter Pṛthā, the broad-eyed.
+
+**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *sattva-rūpa-guṇa-upetā dharma-ārāmā mahā-vratā* (endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows) · *duhitā kuntibhojasya pṛthā pṛthula-locanā* (was Pṛthā, the broad-eyed daughter of Kuntibhoja)
+
+**Imagery, sound & craft:** *pṛthā pṛthula-locanā* — Pṛthā of the broad eyes: name and feature echo, the maiden introduced by her gaze.
+
+**The human moment:** Before any suitor, the text gives her character: goodness, virtue, dharma-delight, great vows.
+
+**Significance:** Pṛthā, broad-eyed, goodness-beauty-virtue endowed.
+
+### 1.121.3
+
+> तां तु तेजस्विनीं कन्यां रूपयौवनशालिनीम्। व्यावृण्वन्पार्थिवाः केचिदतीव स्रीगुणैर्युताम् ॥ ३ ॥
+
+**Translation:** "Certain kings sought the hand of that radiant maiden, graced with beauty and youth and richly endowed with feminine virtues."
+
+**What happens:** And certain kings sought that radiant maiden, beauty-and-youth-adorned, exceedingly endowed with womanly virtues.
+
+**Word-by-word:** *tāṃ tu tejasvinīṃ kanyāṃ rūpa-yauvana-śālinīm* (that radiant maiden, graced with beauty and youth) · *vyāvṛṇvan pārthivāḥ kecit atīva strī-guṇaiḥ-yutām* (certain kings sought [her], richly endowed with feminine virtues)
+
+**Imagery, sound & craft:** *tejasvinīm* — radiant: her splendour is first; kings arrive as moths to a flame already catalogued.
+
+**The human moment:** Suitors converge before the father can summon them — reputation has done the inviting.
+
+**Significance:** Kings seek the radiant, beauty-youth-graced maiden.
+
+### 1.121.4
+
+> ततः सा कुन्तिभोजेन राज्ञाहूय नराधिपान्। पित्रा स्वयंवरे दत्ता दुहिता राजसत्तम ॥ ४ ॥
+
+**Translation:** "Then, O best of kings, her father King Kuntibhoja invited the monarchs and offered his daughter in a svayaṃvara."
+
+**What happens:** Then she, by King Kuntibhoja, the monarchs having been invited — [that] daughter was given by [her] father in a svayaṃvara, O best of kings.
+
+**Word-by-word:** *tataḥ sā kuntibhojena rājñā āhūya nara-adhipān* (then her father King Kuntibhoja invited the monarchs) · *pitrā svayaṃvare dattā duhitā rāja-sattama* (offered his daughter in a svayaṃvara, O best of kings)
+
+**Imagery, sound & craft:** *svayaṃvare dattā* — "given in self-choice": the father's gift frames the daughter's choosing power.
+
+**The human moment:** Kuntibhoja summons the field — the choice will be hers, but the arena is his.
+
+**Significance:** Kuntibhoja invites the kings; the daughter is given in svayaṃvara.
+
+## 5–9 — The Garland Falls on Pāṇḍu [Saṃbhavaparva]
+
+### 1.121.5
+
+> ततः सा रङ्गमध्यस्थं तेषां राज्ञां मनस्विनी। ददर्श राजशार्दूलं पाण्डुं भरतसत्तमम् ॥ ५ ॥
+
+**Translation:** "Thereupon that high-minded maiden beheld, standing in the midst of the assembly of those kings, Pāṇḍu, tiger among monarchs and foremost of the Bharatas."
+
+**What happens:** Then she, high-minded, beheld in the midst of those kings Pāṇḍu, tiger among kings, foremost of the Bharatas.
+
+**Word-by-word:** *tataḥ sā raṅga-madhya-sthaṃ teṣāṃ rājñāṃ manasvinī* (thereupon that high-minded maiden beheld, standing in the midst of the assembly of those kings) · *dadarśa rāja-śārdūlaṃ pāṇḍuṃ bharata-sattamam* (Pāṇḍu, tiger among monarchs and foremost of the Bharatas)
+
+**Imagery, sound & craft:** *rāja-śārdūlam* — tiger among kings: her eye finds the apex predator in the hall.
+
+**The human moment:** Among all the assembled kings, her gaze lands unerringly on the one the realm has waited for.
+
+**Significance:** In the assembly's midst she beholds Pāṇḍu, tiger of kings.
+
+### 1.121.6
+
+> सिंहदर्प महोरस्कं वृषभाक्षं महाबलम्। आदित्यमिव सर्वेषां राज्ञां प्रच्छाद्य वै प्रभाः ॥ ६ ॥
+
+**Translation:** "Proud as a lion, broad-chested, bull-eyed, and of mighty strength, eclipsing the splendor of all the kings like the rising Sun,"
+
+**What happens:** Lion-proud, broad-chested, bull-eyed, mighty-strong — as the Sun, indeed covering the splendours of all the kings…
+
+**Word-by-word:** *siṃha-darpaṃ mahā-uraskaṃ vṛṣabha-akṣaṃ mahā-balam* (proud as a lion, broad-chested, bull-eyed, and of mighty strength) · *ādityam iva sarveṣāṃ rājñāṃ pracchādya vai prabhāḥ* (eclipsing the splendor of all the kings like the rising Sun)
+
+**Imagery, sound & craft:** The solar eclipse of kings: one sunrise blots the hall's lesser lights.
+
+**The human moment:** The choice is made by radiance before it is made by heart — Pāṇḍu outshines the field entire.
+
+**Significance:** Lion-proud, broad-chested, bull-eyed; like the sun eclipsing kings.
+
+### 1.121.7
+
+> तिष्ठन्तं राजसमितौ पुरन्दरमिवापरम्। तं दृष्टा साऽनवद्याङ्गी कुन्तिभोजसुता शुभा ॥ ७ ॥
+
+**Translation:** "he stood in the royal assembly like a second Purandara. Beholding him, that auspicious, faultless-limbed daughter of Kuntibhoja,"
+
+**What happens:** …standing in the royal assembly like a second Purandara. Him having seen, she, faultless-limbed, Kuntibhoja's auspicious daughter…
+
+**Word-by-word:** *tiṣṭhantaṃ rāja-samitau purandaram iva aparam* (he stood in the royal assembly like a second Purandara) · *taṃ dṛṣṭvā sā anavadya-aṅgī kuntibhoja-sutā śubhā* (beholding him, that auspicious, faultless-limbed daughter of Kuntibhoja)
+
+**Imagery, sound & craft:** *purandaram iva aparam* — a second Indra: the mortal king measured against the gods' king in assembly.
+
+**The human moment:** She sees him standing like a god among men, and the seeing itself begins the choosing.
+
+**Significance:** Like a second Purandara in assembly; seeing him, the faultless-limbed…
+
+### 1.121.8
+
+> पाण्डुं नरवरं रङ्गे हदयेनाकुलाऽभवत्। ततः कामपरीताङ्गी सकृत्रचलमानसा ॥ ८ ॥
+
+**Translation:** "gazing upon Pāṇḍu, best of men, in the arena, was stirred in her heart; then, with her limbs suffused by love and her mind swaying at once,"
+
+**What happens:** …gazing on Pāṇḍu, best of men, in the arena, became heart-agitated; then love-enveloped in limbs, her mind swaying at once…
+
+**Word-by-word:** *pāṇḍuṃ nara-varaṃ raṅge hṛdayena ākulā abhavat* (gazing upon Pāṇḍu, best of men, in the arena, was stirred in her heart) · *tataḥ kāma-parīta-aṅgī sakṛt cala-mānasā* (then, with her limbs suffused by love and her mind swaying at once)
+
+**Imagery, sound & craft:** *hṛdayena ākulā* — heart-agitated: the aristocratic composure breaks into trembling, limbs suffused, mind swaying.
+
+**The human moment:** The great-vowed, broad-eyed maiden is unstrung in public by a gaze — love arriving as weather.
+
+**Significance:** Heart-stirred in the arena; love-suffused, mind swaying.
+
+### 1.121.9
+
+> ब्रीडमाना स्रजं कुन्ती राज्ञः स्कन्धे समासजत्। तं निशम्य वृतं पाण्डुं कुन्त्या सर्वे नराधिपाः ॥ ९ ॥
+
+**Translation:** "the blushing Kuntī placed the garland upon the king’s shoulders. Seeing Pāṇḍu thus chosen by Kuntī, all the monarchs"
+
+**What happens:** …blushing, Kuntī placed the garland on the king's shoulders. Pāṇḍu thus chosen by Kuntī, all the monarchs having learned…
+
+**Word-by-word:** *vrīḍamānā srajaṃ kuntī rājñaḥ skandhe samāsajat* (the blushing Kuntī placed the garland upon the king's shoulders) · *taṃ niśamya vṛtaṃ pāṇḍuṃ kuntyā sarve nara-adhipāḥ* (seeing Pāṇḍu thus chosen by Kuntī, all the monarchs)
+
+**Imagery, sound & craft:** The garland falls, and blushing does the choosing's feeling: modesty and decision in one gesture.
+
+**The human moment:** She blushes as she chooses — the epic's most consequential bride marking her king with flowers and a flush.
+
+**Significance:** Blushing Kuntī garlands the king; all monarchs see him chosen.
+
+## 10–14 — the Wedding; Home to the Capital [Saṃbhavaparva]
+
+### 1.121.10
+
+> यथागतं समाजम्मुर्गजैरश्वै रथैस्तथा। ततस्तस्याः पिता राजन्विवाहमकरोत्प्रभुः ॥ १० ॥
+
+**Translation:** "returned as they had come, upon elephants, horses, and chariots. Then, O king, her mighty father celebrated the wedding."
+
+**What happens:** …returned as they had come, on elephants, horses, and chariots likewise. Then her father, O king, the lord, celebrated the wedding.
+
+**Word-by-word:** *yathā-gataṃ samājagmuḥ gajaiḥ aśvaiḥ rathaiḥ tathā* (returned as they had come, upon elephants, horses, and chariots) · *tataḥ tasyāḥ pitā rājan vivāham akarot prabhuḥ* (then, O king, her mighty father celebrated the wedding)
+
+**Imagery, sound & craft:** The rejected kings process out on elephants and chariots — defeat with full retinue, dignity intact.
+
+**The human moment:** The hall empties of disappointed royalty, and the father at once turns the choice into a wedding.
+
+**Significance:** The monarchs return as they came; her father celebrates the wedding.
+
+### 1.121.11
+
+> स तया कुन्तिभोजस्य दुहितरा कुरुनन्दनः। युयुजेऽमितसौभाग्यः पौलोम्या मघवानिव ॥ ११ ॥
+
+**Translation:** "That delight of the Kurus, of boundless good fortune, was united with Kuntibhoja’s daughter even as Maghavan is united with Paulomī."
+
+**What happens:** He, that Kuru-delight, with her, Kuntibhoja's daughter, was united — boundlessly fortunate — as Maghavan with Paulomī.
+
+**Word-by-word:** *tayā sa kuntibhojasya duhitrā kuru-nandanaḥ* (that delight of the Kurus, with Kuntibhoja's daughter) · *yuyuje amita-saubhāgyaḥ paulomyā maghavān iva* (was united, of boundless good fortune, even as Maghavan is united with Paulomī)
+
+**Imagery, sound & craft:** Indra and Paulomī: the mortal wedding measured against the gods' own, the groom a second Purandara now wed.
+
+**The human moment:** The svayaṃvara's trembling choice resolves into a heaven-mirroring union — fortune boundless at last.
+
+**Significance:** United with Kuntibhoja's daughter as Maghavan with Paulomī.
+
+### 1.121.12
+
+> कुन्त्याः पाण्डोश्च राजेन्द्र कुन्तिभोजो महीपतिः। कृत्वोद्धाहं तदा तं तु नानावसुभिर्चितम्। स्वपुरं प्रेषयामास स राजा कुरुसत्तम ॥ १२ ॥
+
+**Translation:** "Having celebrated the marriage of Kuntī and Pāṇḍu, O lord of kings, King Kuntibhoja honored him with manifold riches and sent him back to his own city, O foremost of the Kurus."
+
+**What happens:** Of Kuntī and Pāṇḍu, O lord of kings, King Kuntibhoja, having then made the wedding, [having] honoured him with manifold riches — sent [him] to his own city, that king, O foremost of the Kurus.
+
+**Word-by-word:** *kuntyāḥ pāṇḍoḥ ca rājendra kuntibhojaḥ mahīpatiḥ* (having celebrated the marriage of Kuntī and Pāṇḍu, O lord of kings, King Kuntibhoja) · *kṛtvā udvāhaṃ tadā taṃ tu nānā-vasubhir arcitam* (honored him with manifold riches) · *sva-puraṃ preṣayām āsa saḥ rājā kuru-sattama* (sent him back to his own city, O foremost of the Kurus)
+
+**Imagery, sound & craft:** The father-in-law's send-off doubles the wedding: rites performed, riches heaped, the groom dispatched home laden.
+
+**The human moment:** Kuntibhoja plays the generous host to the last — a king's daughter given, a king's fortune honoured.
+
+**Significance:** Wedding made, riches honoured, Pāṇḍu sent to his own city.
+
+### 1.121.13
+
+> ततो बलेन महता नानाध्वजपताकिना। स्तूयमानः स चाशीर्भित्राह्मणैश्च महर्षिभिः ॥ १३ ॥
+
+**Translation:** "Then, escorted by a mighty host bearing varied banners and pennants, and praised with blessings by Brāhmaṇas and great sages,"
+
+**What happens:** Then, by a mighty host with varied banners and pennants, he was praised with blessings by brāhmaṇas and great sages…
+
+**Word-by-word:** *tataḥ balena mahatā nānā-dhvaja-patākinā* (then, escorted by a mighty host bearing varied banners and pennants) · *stūyamānaḥ saḥ ca āśīrbhiḥ brāhmaṇaiḥ ca maharṣibhiḥ* (praised with blessings by Brāhmaṇas and great sages)
+
+**Imagery, sound & craft:** Banners and blessings together: the procession is both military parade and liturgy.
+
+**The human moment:** The chosen king rides home under flowers of speech — priests' blessings over a soldier's escort.
+
+**Significance:** Bannered host escorting; brāhmaṇa and sage blessings praising.
+
+### 1.121.14
+
+> संप्राप्य नगरं राजा पाण्डुः कौरवनन्दनः। न्यवेशयत तां भार्यां कुन्तीं स्वभवने प्रभुः ॥ १४ ॥
+
+**Translation:** "King Pāṇḍu, delight of the Kauravas, reached his own capital and installed his wife Kuntī in his palace."
+
+**What happens:** Having reached [his] city, King Pāṇḍu, delight of the Kauravas, the lord installed that wife, Kuntī, in his own palace.
+
+**Word-by-word:** *samprapya nagaraṃ rājā pāṇḍuḥ kaurava-nandanaḥ* (reached his own capital, King Pāṇḍu, delight of the Kauravas) · *nyaveśayat tāṃ bhāryāṃ kuntīṃ sva-bhavane prabhuḥ* (installed his wife Kuntī in his palace)
+
+**Imagery, sound & craft:** *nyaveśayat* — installed: the bride is settled like a deity in her shrine, the palace receiving its queen.
+
+**The human moment:** The garlanded stranger of the svayaṃvara is now enthroned in her husband's house — wife installed, home begun.
+
+**Significance:** Capital reached; Kuntī installed as wife in his palace.
+
+---
+
+## Story Analysis
+
+This brief adhyāya is the epic's most serene wedding: rubric, praise, choice, garland, wedding, homecoming. Its narrative economy is total — Pṛthā's character is given in one verse (v2), Pāṇḍu's splendour in two (vv6–7), the choice in a trembling heart and a blush (vv8–9), and the union measured against Indra and Paulomī (v11). Nothing resists: the rejected kings simply ride away (v10), the father simply celebrates (v12), the capital simply receives its queen (v14). The serenity is structural — this is the last unshadowed marriage in the arc before Mādrī's, the curse, and the forest.
+
+Beneath the serenity, the range quietly establishes the marriage's future logic. The bride is Pṛthā, Śūra's daughter given to Kuntibhoja (1.68.132) — her very name in v2 predates the Kuntī name she will bear. Her choice is emphatic (garland, blush, stirring heart), hers alone among the epic's brides to this point, and the text insists on her interiority: seeing, stirred, swaying, blushing. When the curse later makes Pāṇḍu unfit for begetting, the woman who chose in her own heart will become the agent who asks — no, commands — the gods for sons. The wedding's agency is the seed of everything that follows.
+
+## The Arc, Scene by Scene
+
+The previous range (1.120) closed the niyoga births and the courses of Dhṛtarāṣṭra, Pāṇḍu, and Vidura. Here Pāṇḍu reaches manhood and marries. Scene by scene:
+
+- **1.121.1** — Rubric: the marriage of Pāṇḍu with Kuntī.
+- **1.121.2** — Pṛthā: goodness, beauty, virtue; dharma-delighting, great-vowed, broad-eyed.
+- **1.121.3** — Kings seek the radiant, beauty-youth-graced, virtue-endowed maiden.
+- **1.121.4** — Kuntibhoja invites the monarchs; the daughter is given in svayaṃvara.
+- **1.121.5** — She beholds Pāṇḍu amid the kings, tiger among monarchs.
+- **1.121.6** — Lion-proud, broad-chested, bull-eyed; like the sun eclipsing kings.
+- **1.121.7** — Like a second Purandara in assembly; seeing him, the faultless-limbed…
+- **1.121.8** — …heart-stirred in the arena; love-suffused, mind swaying.
+- **1.121.9** — Blushing, she garlands the king; all monarchs see him chosen.
+- **1.121.10** — The monarchs return as they came; her father celebrates the wedding.
+- **1.121.11** — United, boundlessly fortunate, as Maghavan with Paulomī.
+- **1.121.12** — Honoured with manifold riches, sent back to his own city.
+- **1.121.13** — Escorted by a bannered host, praised by brāhmaṇa and sage blessings.
+- **1.121.14** — Capital reached; Kuntī installed as wife in his palace.
+
+## Character studies
+
+**Pṛthā (Kuntī)** — Endowed with goodness, beauty, and virtue, delighting in dharma, steadfast in great vows, broad-eyed, Kuntibhoja's daughter (v2); sought by kings for beauty, youth, and feminine virtues (v3); given in svayaṃvara (v4); beholds Pāṇḍu in the assembly's midst (v5); seeing him like a second Purandara, the faultless-limbed auspicious one is heart-stirred, love-suffused, mind swaying (vv7–8); blushing, places the garland on the king's shoulders (v9); united as Paulomī to Maghavan (v11); installed as wife in the palace (v14).
+
+**Pāṇḍu** — Tiger among monarchs, foremost of the Bharatas (v5); lion-proud, broad-chested, bull-eyed, mighty-strong, sun-eclipsing (v6); like a second Purandara in assembly (v7); best of men in the arena (v8); chosen, garlanded (v9); united boundlessly fortunate (v11); honoured with manifold riches and sent to his city (v12); praised by blessings, escorted home (v13); installs Kuntī in his palace (v14).
+
+**Kuntibhoja** — Invites the monarchs and offers his daughter in svayaṃvara (v4); celebrates the wedding as mighty father (v10); honours the groom with manifold riches and sends him to his city (v12).
+
+**The assembled kings** — Seek the maiden (v3); invited (v4); see Pāṇḍu chosen (v9); return as they came on elephants, horses, and chariots (v10). Grouped as the disappointed field.
+
+**Vaiśampāyana (frame)** — Narrates; addresses as best of kings (v4), O king (v10), lord of kings and foremost of the Kurus (v12).
+
+## Themes
+
+- **The bride's choice:** seeing, stirring, garlanding — agency in the blush (1.121.5–9).
+- **Radiance decides:** the sun eclipsing kings (1.121.6).
+- **Divine measure:** second Purandara; Maghavan and Paulomī (1.121.7, 11).
+- **The serene wedding:** no resistance, no shadow (1.121.10–14).
+- **Installation:** the queen settled in the palace (1.121.14).
+
+## What Comes Next
+
+Pāṇḍu, now married to Kuntī, hears of other royal daughters — of Subala of Gāndhāra and of the king of Madras — and takes further wives (1.122.1–20). The golden household of Hastināpura fills, before the hunt and the sage's curse empty the marriage bed forever.
+
+---
+
+### Recension Note
+
+Store cells quoted verbatim from store121.txt in blockquotes; all cells complete, matching their English, no truncation. missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here (store v11 complete: स तया कुन्तिभोजस्य दुहितरा कुरुनन्दनः…). Apparatus: [Kumbhakonam Vulgate only] at v2; [BORI CE 1.105.1] at v3 (KM ch. 121 ↔ BORI CE ch. 105 partial). Print artifacts kept, Not corrected: v3 व्यावृण्वन् / स्रीगुणैः, v8 हदयेनाकुलाऽभवत् / सकृत्रचलमानसा, v9 ब्रीडमाना / स्रजं / समासजत् / निशम्य, v10 समाजम्मुः, v12 कृत्वोद्धाहं / नानावसुभिर्चितम्.
+
+### Pipeline Note
+
+Range 1.121.1–14 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)
+missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here.
+
+**bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- 1.121.9 (blushing Kuntī placed the garland on the king's shoulders) ↔ 1.68.132 (Śūra gave that maiden, being his firstborn, as a daughter to Kuntibhoja — the giving that made her Pṛthā).
+- 1.121.2 (Pṛthā, broad-eyed daughter of Kuntibhoja) ↔ 1.163.32 (Kuntī, daughter of King Kuntibhoja, revered for every auspicious mark — named again in the forest books).
+- 1.121.11 (united as Maghavan with Paulomī) ↔ 1.63.65 (Kuntī begot sons by Dharma, Marut, and Indra — the gods her wedding's Indra-measure foreshadowed).

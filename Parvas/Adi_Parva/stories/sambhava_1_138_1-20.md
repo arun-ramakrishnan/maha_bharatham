@@ -1,0 +1,414 @@
+# Saṃbhavaparva 1.138.1–20 (The Garden at Pramāṇakoṭi; Duryodhana Feeds the Poison)
+> **Chain:** [« 1.137.41–52](sambhava_1_137_41-52.md) · **1.138.1–20** · [1.138.21–40 »](sambhava_1_138_21-40.md) · thread: Saṃbhavaparva
+Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 138, verses 1–20.
+Sanskrit: store cells quoted verbatim (print artifacts kept).
+English: md-spread full translation via helpers/render_extract.py (2026-12-13); gloss parentheticals stripped.
+BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range; no BORI CE verse placards present (KM ch. 138).
+
+## Storyline
+
+"Vaiśampāyana said: Then those led by Duryodhana took counsel together: 'Vṛkodara is full of vigor, valorous, and firmly established in mighty heroism (1.138.1), and he constantly rivals us alone. Therefore, while he lies asleep in the royal pleasure-garden, we shall cast him into the spiked water!' (1.138.2). Then, O Bhārata, for the sake of water-sports, he caused a pleasure-pavilion to be built, having chosen a certain spot on the bank at Pramāṇakoṭi (1.138.3). Foods to be chewed, eaten, drunk, sucked, and licked were prepared there by men skilled in the culinary art (1.138.4). His attendants reported the preparations to Dhṛtarāṣṭra's son; then the wicked-minded Duryodhana addressed the Pāṇḍavas there (1.138.5): 'Let us go forth to the Gaṅgā, adorned with pleasure-gardens and woods; all of us brothers together shall enjoy water-sports (1.138.6).' 'So be it,' replied Yudhiṣṭhira to him. Then they set out in chariots massive as cities and upon the finest native-bred elephants (1.138.7). The heroic Kauravas sallied forth from the city together with the Pāṇḍavas; reaching the garden-grove and dismissing their large retinue (1.138.8), those heroes entered it then like lions entering a mountain cave, all those brothers gazing upon the pleasure-garden (1.138.9), adorned with gleaming audience-halls and sloping-eaved pavilions, latticed windows, trellises, and movable water-fountains (1.138.10). It was freshly plastered by masons and painted by artists, graced with brimming canals and lotus-ponds (1.138.11). The water shone, carpeted with blooming lotuses, and the earth was covered with flowers of every season (1.138.12). Seated there, all the Pāṇḍavas and Kauravas enjoyed the abundant delights laid before them on every side (1.138.13). Then, absorbed in play within that splendid grove, they playfully placed morsels of food into one another's mouths (1.138.14). Thereupon the sinful Duryodhana caused deadly Kālakūṭa poison to be mixed into that food, desiring to slay Bhīmasena (1.138.15). Rising himself — with a heart sharp as a razor, yet speech sweet as nectar, posing like a loving brother and dear friend (1.138.16) — that evildoer himself fed abundant food to Bhīma, and it was eaten by Bhīma, who knew nothing of that taint (1.138.17). Then Duryodhana, the vilest of men, laughing inwardly in his heart, deemed himself to have accomplished his goal (1.138.18). Thereafter all of them together — the Pāṇḍavas and the sons of Dhṛtarāṣṭra — engaged in water-sports with joyful minds (1.138.19). Those heroes chose to stay in the pleasure-pavilions themselves; but mighty Bhīma, having eaten, exerted himself excessively in the water (1.138.20)."
+
+## 1–5 — Council Repeated; Pavilion Built; Foods Prepared [Saṃbhavaparva]
+
+### 1.138.1
+
+> ततस्ते मन्त्रयामासुर्दुयोधनपुरोगमाः। प्राणवान्विक्रमी चापि शौर्ये च महति स्थितः ॥ १ ॥
+
+**Translation:** "Vaiśampāyana said: Then those led by Duryodhana took counsel together: “Vṛkodara is full of vigor, valorous, and firmly established in mighty heroism;"
+
+**What happens:** "Then they counselled, Duryodhana-led; life-full, valorous too, and heroism-in great established…"
+
+**Word-by-word:** *tataḥ te mantrayāmāsuḥ duryodhana-purogamāḥ* (then those led by Duryodhana took counsel together) · *prāṇavān vikramī ca api śaurye ca mahati sthitaḥ* (Vṛkodara is full of vigor, valorous, and firmly established in mighty heroism)
+
+**Imagery, sound & craft:** The council's premise restated as character-sketch: vigor, valor, heroism established — the indictment again by admiration.
+
+**The human moment:** The plotters begin by praising their victim's excellence — admiration doing the work of targeting.
+
+**Significance:** Then they counselled Duryodhana-fronted; vital-full valorous too heroism-in great standing he.
+
+### 1.138.2
+
+> स्पर्धते चापि सततमस्मानेव वृकोदरः। तं तु सुप्तं पुरोद्याने जले शुले क्षिपामहे ॥ २ ॥
+
+**Translation:** "and he constantly rivals us alone. Therefore, while he lies asleep in the royal pleasure-garden, we shall cast him into the spiked water!”"
+
+**What happens:** "Rivals indeed constantly us-alone Vṛkodara; him however sleeping royal-garden-in, waters-in spiked we-shall-cast…"
+
+**Word-by-word:** *spardhate ca api satatam asmān eva vṛkodaraḥ* (and he constantly rivals us alone) · *taṃ tu suptaṃ pura-udyāne jale śūle kṣipāmahe* (therefore, while he lies asleep in the royal pleasure-garden, we shall cast him into the spiked water)
+
+**Imagery, sound & craft:** *jale śūle* — into spiked water: the refinement added here, spikes pre-planted for the sleeping throw.
+
+**The human moment:** The council improves its murder: not just the river, but a river armed.
+
+**Significance:** Rivals indeed constantly us alone Vṛkodara; him sleeping city-garden-in water-in spiked cast we-shall.
+
+### 1.138.3
+
+> ततो जलविहारार्थं कारयामास भारत। प्रमाणकोट्यामुद्देशे स्थलं किंचिदुपेत्य ह ॥ ३ ॥
+
+**Translation:** "Then, O Bhārata, for the sake of water-sports, he caused a pleasure-pavilion to be built, having chosen a certain spot on the bank at Pramāṇakoṭi."
+
+**What happens:** "Then water-sport-for caused-made he, Bharata; Pramāṇakoṭi-at spot-on dry-ground some having-come indeed…"
+
+**Word-by-word:** *tataḥ jala-vihāra-arthaṃ kārayāmāsa bhārata* (then, O Bhārata, for the sake of water-sports, he caused a pleasure-pavilion to be built) · *pramāṇa-koṭyāṃ uddeśe sthalaṃ kiñcit upetya ha* (having chosen a certain spot on the bank at Pramāṇakoṭi)
+
+**Imagery, sound & craft:** *sthalaṃ kiñcit* — some dry ground: the conspirator's site-selection couched as picnic planning.
+
+**The human moment:** A pleasure-pavilion commissioned at the exact bank where the spikes wait: architecture as ambush.
+
+**Significance:** Then water-sport-for caused-made, Bharata; Pramāṇakoṭi-at region-in ground some come-to.
+
+### 1.138.4
+
+> भक्ष्यं भोज्यं च पेयं च चोष्यं लेह्यमथापि च। उपपादितं नरैस्तत्र कुशलैः सूदकर्मणि ॥ ४ ॥
+
+**Translation:** "Foods to be chewed, eaten, drunk, sucked, and licked were prepared there by men skilled in the culinary art."
+
+**What happens:** "Chewable, edible, drinkable, suckable, lickable too; prepared by men there, skilled cooking-work-in…"
+
+**Word-by-word:** *bhakṣyaṃ bhojyaṃ ca peyaṃ ca coṣyaṃ lehyaṃ atha api ca* (foods to be chewed, eaten, drunk, sucked, and licked) · *upapāditaṃ naraiḥ tatra kuśalaiḥ sūda-karmaṇi* (prepared there by men skilled in the culinary art)
+
+**Imagery, sound & craft:** The fivefold food taxonomy — chew, eat, drink, suck, lick: abundance catalogued like a menu of death's banquet.
+
+**The human moment:** Cook-artists prepare five kinds of food for a festival whose guest of honor is to be murdered after eating.
+
+**Significance:** Chewed eaten-and drunk-and sucked licked too; prepared men-by there skilled cook-work-in.
+
+### 1.138.5
+
+> न्यवेदयंस्त्पुरुषा धार्तराष्ट्राय वै तदा। ततो दुर्योधनस्तत्र पाण्डवानाह दुर्मतिः ॥ ५ ॥
+
+**Translation:** "His attendants reported the preparations to Dhṛtarāṣṭra’s son; then the wicked-minded Duryodhana addressed the Pāṇḍavas there."
+
+**What happens:** "Reported attendants that Dhārtarāṣṭra-to then; then Duryodhana there Pāṇḍavas addressed, wicked-minded…"
+
+**Word-by-word:** *nyavedayan tat-puruṣāḥ dhārtarāṣṭrāya vai tadā* (his attendants reported the preparations to Dhṛtarāṣṭra's son) · *tataḥ duryodhanaḥ tatra pāṇḍavān āha durmatiḥ* (then the wicked-minded Duryodhana addressed the Pāṇḍavas there)
+
+**Imagery, sound & craft:** *durmatiḥ* — wicked-minded, stated flatly before the hospitable speech: the narrator's label under the invitation.
+
+**The human moment:** The host reports ready, then turns to invite his victims in the voice of a loving brother.
+
+**Significance:** Reported attendants Dhārtarāṣṭra-to then; then Duryodhana there Pāṇḍavas addressed wicked-minded.
+
+## 6–13 — The Invitation Accepted; the Garden Entered Like Lions [Saṃbhavaparva]
+
+### 1.138.6
+
+> गङ्गां चैवानुयास्याम उद्यानवनशोभिताम्। सहिता भ्रातरः सर्वे जलक्रीडामवाप्रुमः ॥ ६ ॥
+
+**Translation:** "“Let us go forth to the Gaṅgā, adorned with pleasure-gardens and woods; all of us brothers together shall enjoy water-sports.”"
+
+**What happens:** "'Gaṅgā and we-shall-follow, garden-woods-beautiful; together brothers all, water-sport we-shall-attain…'"
+
+**Word-by-word:** *gaṅgāṃ ca eva anuyāsyāmaḥ udyāna-vana-śobhitām* (let us go forth to the Gaṅgā, adorned with pleasure-gardens and woods) · *sahitāḥ bhrātaraḥ sarve jala-krīḍām avāprumaḥ* (all of us brothers together shall enjoy water-sports)
+
+**Imagery, sound & craft:** *sahitāḥ bhrātaraḥ sarve* — all brothers together: the invitation's warmth-word, fraternity performed for the trap.
+
+**The human moment:** "All of us brothers together" — Duryodhana speaks fraternity while the spikes wait in the water.
+
+**Significance:** Gaṅgā and we-shall-go garden-wood-adorned; together brothers all water-sport shall-attain.
+
+### 1.138.7
+
+> एवमस्त्विति तं चापि प्रत्पुवाच युधिष्ठिरः। ते रथैरनगराकारैदेशजैश्च गजोत्तमैः ॥ ७ ॥
+
+**Translation:** "“So be it,” replied Yudhiṣṭhira to him. Then they set out in chariots massive as cities and upon the finest native-bred elephants."
+
+**What happens:** "'So let-it-be' thus him too replied Yudhiṣṭhira; they chariots-with city-shaped, country-born finest-elephants-with…"
+
+**Word-by-word:** *evam astu iti taṃ ca api pratyuvāca yudhiṣṭhiraḥ* ("So be it," replied Yudhiṣṭhira to him) · *te rathaiḥ nagara-ākāraiḥ deśajaiḥ ca gaja-uttamaiḥ* (then they set out in chariots massive as cities and upon the finest native-bred elephants)
+
+**Imagery, sound & craft:** *evam astu* — so be it: the eldest brother's trust-word launching the procession toward the garden.
+
+**The human moment:** Yudhiṣṭhira assents without suspicion: the trap's door is opened by good manners.
+
+**Significance:** "Thus be it" him too replied Yudhiṣṭhira; they chariots city-formed country-born elephants-best-with.
+
+### 1.138.8
+
+> निर्ययुर्नगराच्छराः कौरवाः पाण्डवैः सह। उद्यानवनमासाद्य विसृज्य च महाजनम् ॥ ८ ॥
+
+**Translation:** "The heroic Kauravas sallied forth from the city together with the Pāṇḍavas; reaching the garden-grove and dismissing their large retinue,"
+
+**What happens:** "Sallied city-from heroes Kauravas Pāṇḍavas-with; garden-wood having-reached, great-retinue dismissing…"
+
+**Word-by-word:** *niryayuḥ nagarāt śūrāḥ kauravāḥ pāṇḍavaiḥ saha* (the heroic Kauravas sallied forth from the city together with the Pāṇḍavas) · *udyāna-vanam āsādya visṛjya ca mahā-janam* (reaching the garden-grove and dismissing their large retinue)
+
+**Imagery, sound & craft:** The retinue dismissed at the gate: privacy engineered — no witnesses retained inside the garden's walls.
+
+**The human moment:** The great procession sheds its crowd at the grove's edge: the boys go in alone.
+
+**Significance:** Went-out city-from heroes Kauravas Pāṇḍavas-with; garden-wood reached, great-folk dismissed too.
+
+### 1.138.9
+
+> विशन्ति स्म तदा वीराः सिंहा इव गिरेर्गुहाम्। उद्यानमभिपस्यन्तो भ्रातरः सर्व एव ते ॥ ९ ॥
+
+**Translation:** "those heroes entered it then like lions entering a mountain cave, all those brothers gazing upon the pleasuregarden,"
+
+**What happens:** "Entered then heroes, lions like mountain-cave-into; garden gazing-upon brothers all indeed they…"
+
+**Word-by-word:** *viśanti sma tadā vīrāḥ siṃhāḥ iva gireḥ guhām* (those heroes entered it then like lions entering a mountain cave) · *udyānam abhipaśyantaḥ bhrātaraḥ sarve eva te* (all those brothers gazing upon the pleasure-garden)
+
+**Imagery, sound & craft:** Lions into a cave: the heroes' entrance dangerously apt — the cave is the den that will receive the thrown boy.
+
+**The human moment:** Brothers enter the garden as lions enter a cave, gazing — the splendour approved before the trap is known.
+
+**Significance:** Entered then heroes lions like mountain-cave; garden beholding brothers all indeed they.
+
+### 1.138.10
+
+> उपस्थानगृहैः शुप्रै्वलभीभिश्च शोभितम्। गवाक्षकैस्तथा जालैर्यन्त्रैः सांचारिकैरपि ॥ १० ॥
+
+**Translation:** "adorned with gleaming audience-halls and sloping-eaved pavilions, latticed windows, trellises, and movable water-fountains."
+
+**What happens:** "Audience-halls-by bright, eaved-[pavilions]-by adorned; lattice-windows-by and nets-by, machines-by moving too…"
+
+**Word-by-word:** *upastāna-gṛhaiḥ śuklaiḥ valabhībhiḥ ca śobhitam* (adorned with gleaming audience-halls and sloping-eaved pavilions) · *gavākṣakaiḥ tathā jālaiḥ yantraiḥ sañcārikaiḥ api* (latticed windows, trellises, and movable water-fountains)
+
+**Imagery, sound & craft:** The garden inventory in compounds — halls, lattices, trellises, fountains: splendour clothed piece by piece.
+
+**The human moment:** The brothers gaze on a man-made paradise: every pleasure-device polished for their last afternoon.
+
+**Significance:** Audience-halls bright-by, roofed-[halls]-by adorned; lattice-windows-by nets-by machines moving-too-by.
+
+### 1.138.11
+
+> संमार्जितं सौधकारैश्चित्रकारैश्च चित्रितम्। दीर्थिकाभिश्च पूर्णाभिस्तथा पुष्करिणीषु च ॥ ११ ॥
+
+**Translation:** "It was freshly plastered by masons and painted by artists, graced with brimming canals and lotus-ponds."
+
+**What happens:** "Swept-clean plaster-men-by painter-men-by painted; canals-by brimming-by and lotus-ponds-in too…"
+
+**Word-by-word:** *saṃmārjitaṃ saudha-kāraiḥ citra-kāraiḥ ca citritam* (freshly plastered by masons and painted by artists) · *dīrghikābhiḥ ca pūrṇābhiḥ tathā puṣkariṇīṣu ca* (graced with brimming canals and lotus-ponds)
+
+**Imagery, sound & craft:** Fresh plaster, fresh paint: newness emphasized — the bait built this season, gleaming for its victims.
+
+**The human moment:** Craftsmen's fresh work received by boys who cannot know the paint is barely dry over intent.
+
+**Significance:** Cleaned plaster-makers-by painters-by painted; canals brimming-by lotus-ponds-in too.
+
+### 1.138.12
+
+> जलं तच्छुशुभे च्छन्नं फुल्लर्जलरुहैस्तथा। उपच्छन्ना वसुमती तथा पुष्पर्यशर्तुकैः ॥ १२ ॥
+
+**Translation:** "The water shone, carpeted with blooming lotuses, and the earth was covered with flowers of every season."
+
+**What happens:** "Water that shone covered blooming water-born-by; covered earth too flowers-by seasonal-by…"
+
+**Word-by-word:** *jalaṃ tat śuśubhe channaṃ phullaiḥ jala-ruhaiḥ tathā* (the water shone, carpeted with blooming lotuses) · *upacchannā vasumatī tathā puṣpaiḥ ṛtukaiḥ* (and the earth was covered with flowers of every season)
+
+**Imagery, sound & craft:** Seasonless flowers — every season's blooms at once: time itself suspended in the trap-garden.
+
+**The human moment:** The earth covered with all seasons' flowers for boys who will not see another season together in peace.
+
+**Significance:** Water that shone covered blooming lotuses-by; covered earth too season-flowers-by.
+
+### 1.138.13
+
+> त्रोपविष्टास्ते सरवें पाण्डवाः कौरवाश्च ह। उपच्छन्नान्बहून्कामांस्ते भुञ्जन्ति ततस्ततः ॥ १३ ॥
+
+**Translation:** "Seated there, all the Pāṇḍavas and Kauravas enjoyed the abundant delights laid before them on every side."
+
+**What happens:** "There seated they all, Pāṇḍavas and Kauravas indeed; covered many delights they enjoy here-there…"
+
+**Word-by-word:** *tatra upaviṣṭāḥ te sarve pāṇḍavāḥ kauravāḥ ca ha* (seated there, all the Pāṇḍavas and Kauravas) · *upacchannān bahūn kāmān te bhuñjanti tataḥ tataḥ* (enjoyed the abundant delights laid before them on every side)
+
+**Imagery, sound & craft:** *tataḥ tataḥ* — here and there: delights spread on every side, the feast's plenty staging the poisoning to come.
+
+**The human moment:** Both houses seated together enjoying the spread: the brothers' last unguarded meal together.
+
+**Significance:** There seated they all Pāṇḍavas Kauravas indeed; covered many joys they enjoy here-and-there.
+
+## 14–20 — Morsels Exchanged; Poison Mixed; Fed by His Own Hand [Saṃbhavaparva]
+
+### 1.138.14
+
+> अथोद्यानवरे तस्मिस्तथा क्रीडागताश्चते। परस्परस्य वक्त्रेषु दुर्भक्ष्यास्ततस्ततः ॥ १४ ॥
+
+**Translation:** "Then, absorbed in play within that splendid grove, they playfully placed morsels of food into one another’s mouths."
+
+**What happens:** "Then in-garden-best that, thus sport-gone they; each-other's mouths-in morsels here-there…"
+
+**Word-by-word:** *atha udyāna-vare tasmin tathā krīḍā-gatāḥ ca te* (then, absorbed in play within that splendid grove) · *parasparasya vaktreṣu durbhakṣyāḥ tataḥ tataḥ* (they playfully placed morsels of food into one another's mouths)
+
+**Imagery, sound & craft:** Hand-feeding as intimacy: mouths fed by brothers' hands — the gesture Duryodhana will counterfeit with poison.
+
+**The human moment:** Boys feeding each other in play: trust at its most literal, mouth to hand.
+
+**Significance:** Then garden-best-in that thus sport-gone they; each-other's mouths-in morsels here-there.
+
+### 1.138.15
+
+> ततो दुर्योधनः पापस्तद्धक्ष्ये कालकूटकम्। विषं प्रक्षेपयामास भीमसेनजिघांसया ॥ १५ ॥
+
+**Translation:** "Thereupon the sinful Duryodhana caused deadly Kālakūṭa poison to be mixed into that food, desiring to slay Bhīmasena."
+
+**What happens:** "Then Duryodhana sinful that-food-into kālakūṭa; poison caused-to-put Bhīmasena-slay-desire-with…"
+
+**Word-by-word:** *tataḥ duryodhanaḥ pāpaḥ tat-bhakṣye kālakūṭakam* (thereupon the sinful Duryodhana caused deadly Kālakūṭa poison [to be mixed] into that food) · *viṣaṃ prakṣepayāmāsa bhīmasena-jighāṃsayā* (desiring to slay Bhīmasena)
+
+**Imagery, sound & craft:** *jighāṃsayā* — with desire-to-slay: the infinitive of murder intent attached to a cook's gesture.
+
+**The human moment:** In the middle of brotherly hand-feeding, poison is slipped into one boy's portion.
+
+**Significance:** Then Duryodhana sinful food-that-in kālakūṭa poison put-in Bhīmasena-to-kill-desire-with.
+
+### 1.138.16
+
+> स्वयमुत्थाय चैवाथ हृदयेन क्षुरोपमः। स वाचाऽमृतकल्पश्च भ्रातृवचद्च सुहद्यथा ॥ १६ ॥
+
+**Translation:** "Rising himself—with a heart sharp as a razor, yet speech sweet as nectar, posing like a loving brother and dear friend—"
+
+**What happens:** "Himself rising-and then, heart-by razor-like; he speech-by nectar-like, brother-like and friend as…"
+
+**Word-by-word:** *svayam utthāya ca eva atha hṛdayena kṣura-upamaḥ* (rising himself — with a heart sharp as a razor) · *saḥ vācā amṛta-kalpaḥ ca bhrātṛ-vat ca suhṛt yathā* (yet speech sweet as nectar, posing like a loving brother and dear friend)
+
+**Imagery, sound & craft:** Razor heart, nectar speech: the verse's paired similes anatomize the hypocrite in two images.
+
+**The human moment:** The host rises smiling with nectar words over a razor heart, playing brother to his victim.
+
+**Significance:** Self rising-and then heart-by razor-like; he speech-by nectar-like brother-like friend as.
+
+### 1.138.17
+
+> स्वयं प्रक्षिपते भक्ष्यं बहु भीमस्य पापकृत्। प्रभक्षितं च भीमेन तं वै दोषमजानता ॥ १७ ॥
+
+**Translation:** "that evildoer himself fed abundant food to Bhīma, and it was eaten by Bhīma, who knew nothing of that taint."
+
+**What happens:** "Himself puts-in food much for-Bhīma evildoer; eaten-and by-Bhīma him indeed fault unknowing…"
+
+**Word-by-word:** *svayaṃ prakṣipate bhakṣyaṃ bahu bhīmasya pāpa-kṛt* (that evildoer himself fed abundant food to Bhīma) · *prabhakṣitaṃ ca bhīmena taṃ vai doṣam ajānatā* (and it was eaten by Bhīma, who knew nothing of that taint)
+
+**Imagery, sound & craft:** *svayaṃ* — himself: Duryodhana's own hand doing the feeding, intimacy weaponized point-blank.
+
+**The human moment:** Bhīma eats abundant food from his cousin's hand, unknowing: trust swallowed whole with the poison.
+
+**Significance:** Himself puts food much Bhīma-for evildoer; eaten by-Bhīma him fault unknowing indeed.
+
+### 1.138.18
+
+> ततो दुर्योधनस्त्र हृदयेन हसन्निव। कृतकृत्यमिवात्मानं मन्यते पुरुषाधमः ॥ १८ ॥
+
+**Translation:** "Then Duryodhana, the vilest of men, laughing inwardly in his heart, deemed himself to have accomplished his goal."
+
+**What happens:** "Then Duryodhana however heart-by laughing as-if; task-done-as self considers, vilest-of-men…"
+
+**Word-by-word:** *tataḥ duryodhanaḥ tu hṛdayena hasan iva* (then Duryodhana... laughing inwardly in his heart) · *kṛta-kṛtyam iva ātmānaṃ manyate puruṣa-adhamaḥ* (deemed himself to have accomplished his goal, the vilest of men)
+
+**Imagery, sound & craft:** *hṛdayena hasann iva* — laughing as-if in heart: inward laughter corpse-still outward, the murderer's private festival.
+
+**The human moment:** Duryodhana congratulates himself while his cousin still chews: triumph timed before the poison can work.
+
+**Significance:** Then Duryodhana however heart-with laughing as-if; deed-done-like self thinks, worst-of-men.
+
+### 1.138.19
+
+> ततस्ते सहिताः सर्वे जलक्रीडामकुर्वत। पाण्डवा धार्तराष्ट्राश्च तदा मुदितमानसाः ॥ १९ ॥
+
+**Translation:** "Thereafter all of them together—the Pāṇḍavas and the sons of Dhṛtarāṣṭra—engaged in water-sports with joyful minds."
+
+**What happens:** "Then they together all water-sport made; Pāṇḍavas and Dhārtarāṣṭras then glad-minded…"
+
+**Word-by-word:** *tataḥ te sahitāḥ sarve jala-krīḍām akurvata* (thereafter all of them together engaged in water-sports) · *pāṇḍavāḥ dhārtarāṣṭrāḥ ca tadā mudita-mānasāḥ* (the Pāṇḍavas and the sons of Dhṛtarāṣṭra then with joyful minds)
+
+**Imagery, sound & craft:** *mudita-mānasāḥ* — glad-minded: joy continuing on the surface while poison works below it.
+
+**The human moment:** Poisons eaten an hour before, the boys splash together glad-minded: childhood playing over its own grave.
+
+**Significance:** Then they together all water-sport did; Pāṇḍavas Dhārtarāṣṭras-and then glad-minded.
+
+### 1.138.20
+
+> विहारावसथेष्वेव वीरा वासमरोचयन्। भीमस्तु बलवान्मुक्त्वा व्यायामाभ्यधिकं जले ॥ २० ॥
+
+**Translation:** "Those heroes chose to stay in the pleasure-pavilions themselves; but mighty Bhīma, having eaten, exerted himself excessively in the water."
+
+**What happens:** "Pleasure-lodgings-in indeed heroes lodging liked; Bhīma however mighty, having-eaten, exertion-excessive in-water…"
+
+**Word-by-word:** *vihāra-avasatheṣu eva vīrāḥ vāsam arochayan* (those heroes chose to stay in the pleasure-pavilions themselves) · *bhīmaḥ tu balavān bhuktvā vyāyāma-abhyadhikaṃ jale* (but mighty Bhīma, having eaten, exerted himself excessively in the water)
+
+**Imagery, sound & craft:** Excess exertion after the poisoned meal: the body spending itself as the venom begins — strength again inviting danger.
+
+**The human moment:** Bhīma, full of poisoned food, throws himself into excessive exertion in the water, spent and unsuspecting.
+
+**Significance:** Pleasure-lodgings-in indeed heroes lodging chose; Bhīma however mighty having-eaten exertion-too-much water-in.
+
+---
+
+## Story Analysis
+
+The repeated telling is a construction log, not a repetition. It opens with admiration doing target-selection — Vṛkodara praised for the very vigor and heroism that make him the rival (1.138.1) — then builds the kill-box piece by piece: chosen ground, pleasure-pavilion, prepared foods, reporting attendants. The pivot is linguistic: 'all brothers together shall enjoy water-sports' (1.138.6) converts hospitality into transport, and Yudhiṣṭhira's 'So be it' opens the trap-door. The block's irony is architectural — everything built for joy is built for a throw — and its closing omen, lions entering a cave, reframes the princes' entrance as predators walking into their own den.
+
+## The Arc, Scene by Scene
+
+The previous range (1.137.41–52) saw serpents and poison fail in the first telling and Yuyutsu warn. Here the fuller second telling stages the Pramāṇakoṭi garden in detail. Scene by scene:
+
+- **1.138.1** — Then they counselled Duryodhana-fronted; vital-full valorous too heroism-in great standing he.
+- **1.138.2** — Rivals indeed constantly us alone Vṛkodara; him sleeping city-garden-in water-in spiked cast we-shall.
+- **1.138.3** — Then water-sport-for caused-made, Bharata; Pramāṇakoṭi-at region-in ground some come-to.
+- **1.138.4** — Chewed eaten-and drunk-and sucked licked too; prepared men-by there skilled cook-work-in.
+- **1.138.5** — Reported attendants Dhārtarāṣṭra-to then; then Duryodhana there Pāṇḍavas addressed wicked-minded.
+- **1.138.6** — Gaṅgā and we-shall-go garden-wood-adorned; together brothers all water-sport shall-attain.
+- **1.138.7** — "Thus be it" him too replied Yudhiṣṭhira; they chariots city-formed country-born elephants-best-with.
+- **1.138.8** — Went-out city-from heroes Kauravas Pāṇḍavas-with; garden-wood reached, great-folk dismissed too.
+- **1.138.9** — Entered then heroes lions like mountain-cave; garden beholding brothers all indeed they.
+- **1.138.10** — Audience-halls bright-by, roofed-[halls]-by adorned; lattice-windows-by nets-by machines moving-too-by.
+- **1.138.11** — Cleaned plaster-makers-by painters-by painted; canals brimming-by lotus-ponds-in too.
+- **1.138.12** — Water that shone covered blooming lotuses-by; covered earth too season-flowers-by.
+- **1.138.13** — There seated they all Pāṇḍavas Kauravas indeed; covered many joys they enjoy here-and-there.
+- **1.138.14** — Then garden-best-in that thus sport-gone they; each-other's mouths-in morsels here-there.
+- **1.138.15** — Then Duryodhana sinful food-that-in kālakūṭa poison put-in Bhīmasena-to-kill-desire-with.
+- **1.138.16** — Self rising-and then heart-by razor-like; he speech-by nectar-like brother-like friend as.
+- **1.138.17** — Himself puts food much Bhīma-for evildoer; eaten by-Bhīma him fault unknowing indeed.
+- **1.138.18** — Then Duryodhana however heart-with laughing as-if; deed-done-like self thinks, worst-of-men.
+- **1.138.19** — Then they together all water-sport did; Pāṇḍavas Dhārtarāṣṭras-and then glad-minded.
+- **1.138.20** — Pleasure-lodgings-in indeed heroes lodging chose; Bhīma however mighty having-eaten exertion-too-much water-in.
+
+## Character studies
+
+**Duryodhana (led council)** — Takes counsel with those he leads (v1); resolves spiked-water cast of the sleeper (v2); builds the Pramāṇakoṭi pavilion (v3); wicked-minded addresses the Pāṇḍavas with the Gaṅgā invitation (vv5–6); mixes kālakūṭa desiring Bhīmasena's death (v15); razor-hearted, nectar-speech, feeds Bhīma himself (vv16–17); inwardly laughing deems his goal accomplished (v18).
+
+**Bhīma (Vṛkodara)** — Full of vigor, valorous, heroism-established (v1); rivals them alone constantly (v2); eats the fed food unknowing of taint (v17); having eaten, exerts excessively in the water (v20).
+
+**Yudhiṣṭhira** — Replies "So be it" to the invitation (v7); sallies with Kauravas, enters, seated enjoys (vv7–13).
+
+**The Pāṇḍavas and Kauravas (brothers)** — Set out city-chariots and elephants (v7), dismiss retinue (v8), enter like lions (v9), hand-feed each other in play (v14), glad-minded water-sport together (v19).
+
+**The attendants and cooks** — Report preparations to Dhṛtarāṣṭra's son (v5); cooking-skilled men prepare the five foods (v4).
+
+## Themes
+
+- **Admiration as targeting:** praise preceding the plot (1.138.1).
+- **Spiked water:** the refined murder medium (1.138.2).
+- **Architecture as ambush:** the pavilion built for a throw (1.138.3).
+- **Brothers together:** fraternity as lure-word (1.138.6).
+- **So be it:** trust opening the trap-door (1.138.7).
+- **Lions into a cave:** the entrance's omen (1.138.9).
+- **Seasonless flowers:** suspended time (1.138.12).
+- **Hand to mouth:** intimacy counterfeited (1.138.14).
+- **Razor heart, nectar speech:** hypocrisy's two similes (1.138.16).
+- **Laughing inwardly:** triumph before effect (1.138.18).
+
+## What Comes Next
+
+Bhīma's excessive exertion ends in sleep at Pramāṇakoṭi (1.138.21–22): bound with creeper cords, hurled toward spikes that by providence miss their spot, he sinks to the Nāgas' abode below, where serpent venom neutralizes the kālakūṭa and Vāsuki, recognizing Pṛthā's grandfather's line, embraces him and offers the thousand-elephant elixir (1.138.23–40). Eight cauldrons drained at a breath, he sleeps on a Nāga-gifted couch (1.138.41–42).
+
+---
+
+### Recension Note
+
+Store cells quoted verbatim from store138.txt in blockquotes; all cells complete, matching their English. Census clean. Apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range; no BORI CE verse placards present. Print artifacts kept, Not corrected: v2 (store as stored), v4 leading 1, v5 न्यवेदयंस्त्पुरुषा, v6 ।गङ्गां (missing daṇḍa spacing as stored), v7 प्रत्पुवाच, v10 उपस्थानगृहैः शुप्रैवालभीभिश्च (store शुप्रै्वलभीभिश्च), v11 दीर्थिकाभिश्च, v12 फुल्लर्जलरुहैस्तथा/पुष्पर्यशर्तुकैः, v13 सरवें, v14 दुर्भक्ष्यास्ततस्ततः, v16 भ्रातृवचद्च. Word-by-word at vv7/10/12/14 follow EN sense at corrupt print points; blockquotes are store-verbatim.
+
+### Pipeline Note
+
+Range 1.138.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)
+
+**bulk_judge 2026-12-13 (§8.2):** FAIL on first pass (1 finding(s): Story Analysis synthesis); fixed and re-judged PASS by the paired reviewer (cross re-judge).
+
+**Embedding-confirmed resonances:**
+- 1.138.16–17 (nectar speech; fed by his own hand unknowing) ↔ 1.137.48 (eating even that, digested disorderless — the feeding's failure foretold).
+- 1.138.2 (cast asleep into spiked water) ↔ 1.137.31 (opening-watcher against high-souled Bhīma — the resolve from which this council descends).
+- 1.138.9 (lions entering a mountain cave) ↔ 1.18.16 (Asuras clinging to Vāsuki's front hurled the serpent's head down again and again — serpents and violence at the cave-mouth of myth).

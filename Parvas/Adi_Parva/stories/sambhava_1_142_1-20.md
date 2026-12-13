@@ -1,0 +1,274 @@
+# Saṃbhavaparva 1.142.1–20 (Disciples Offered; the Cherished Purpose Pledged)
+> **Chain:** [« 1.141.81–85](sambhava_1_141_81-85.md) · **1.142.1–20** · [1.142.21–40 »](sambhava_1_142_21-40.md) · thread: Saṃbhavaparva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 142, verses 1–20  
+**Sanskrit:** store cells verbatim (store142.txt, regenerated post-repair 2026-12-13)  
+**English:** via render_extract (2026-12-13); gloss parentheticals stripped  
+**BORI CE:** 1.142.12 = CE 1.122.41; 1.142.13 = CE 1.122.42; vv7, 9 marked [Kumbhakonam Vulgate only].
+
+## Storyline
+
+Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of Pāṇḍu; bringing forward all those grandsons along with various kinds of wealth, he formally offered them to Droṇa, O king, saying these are your disciples (1.142.1–2). Then Droṇa spoke to Bhīṣma, foremost of the wise: Kṛpa already abides here as preceptor, skilled in weapons and esteemed by the wise; if I remain here, that Brāhmaṇa will fall into resentment (1.142.3); therefore, asking some modest wealth from you and accepting it gladly, O king, I shall return to my own hermitage just as I came (1.142.4). When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, addressed Droṇa, chief of preceptors: let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me; accept these boys and make them ever skilled in celestial weapons (1.142.5–6). Vaiśampāyana said: then Droṇa, duly honored, rested in great splendor, revered in the house of the Kurus (1.142.7). When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and offered them as disciples along with manifold riches (1.142.8); and the lord joyfully presented to Bhāradvāja a well-furnished, finely plastered house teeming with wealth and grain (1.142.9). That mighty bowman gladly accepted those Kuru disciples — both the Pāṇḍavas and the sons of Dhṛtarāṣṭra — with a delighted heart (1.142.10); having accepted all of them, Droṇa, gratified at heart and alone in private, spoke these words to those who had performed the rites of discipleship (1.142.11). Droṇa said: a certain cherished purpose revolves within my heart; once you have mastered weapons, you must grant it to me — speak now, O sinless ones (1.142.12). Vaiśampāyana said: hearing that, those Kuru princes remained silent, O lord of the people; Arjuna alone, however, O scorcher of foes, pledged to fulfill it all (1.142.13). Then Droṇa kissed Arjuna's head again and again, embraced him affectionately, and wept tears of joy (1.142.14); summoning Aśvatthāman, Droṇa spoke: know Pārtha to be your companion; given by me, let him be received as such (1.142.15). Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O foremost of Brāhmaṇas, I am wholly at your command by dharma (1.142.16); I am your disciple, and I live by your grace, O best of the twice-born; having spoken thus, Pārtha the Pāṇḍava clasped his teacher's feet (1.142.17). Then the mighty Droṇa instructed the sons of Pāṇḍu in manifold weapons, both celestial and human (1.142.18); other princes too, assembling together, O bull of the Bharatas, approached Droṇa seeking mastery of weapons (1.142.19); Vṛṣṇis and Andhakas, kings from diverse lands, and Rādheya, the charioteer's son, likewise came to preceptor Droṇa at that time (1.142.20).
+
+## 1.142.1–4 — Disciples Offered; Kṛpa's Resentment Feared; Modest Wealth and Return [Saṃbhavaparva]
+
+Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of Pāṇḍu; bringing forward all those grandsons along with various kinds of wealth, he formally offered them to Droṇa, O king, saying these are your disciples (1–2). Then Droṇa spoke to Bhīṣma, foremost of the wise: Kṛpa already abides here as preceptor — skilled in weapons, esteemed by the wise; if I remain here, that Brāhmaṇa will fall into resentment (3); therefore, asking some modest wealth from you and accepting it gladly, O king, I shall return to my own hermitage just as I came (4).
+
+> प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह। पौत्रानादाय तान्सर्वान्वसूनि विविधानि च ॥ १ ॥
+
+**Translation:** Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of Pāṇḍu; bringing forward all those grandsons along with various kinds of wealth,
+
+**What happens:** Vaiśampāyana said: guru that received Bhīṣma, Pāṇḍu sons with together; grandsons those all bringing forward, wealth kinds various with
+
+**Word-by-word:** प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह (Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of Pāṇḍu) · पौत्रानादाय तान्सर्वान्वसूनि विविधानि च (bringing forward all those grandsons along with various kinds of wealth,)
+
+> शिष्य इति ददौ राजन्द्रोणाय विधिपूर्वकम्। तदा द्रोणोऽब्रवीद्धाक्यं भीष्मं बुद्धिमतां वरम् ॥ २ ॥
+
+**Translation:** he formally offered them to Droṇa, O king, saying, “These are your disciples.” Then Droṇa spoke these words to Bhīṣma, foremost of the wise:
+
+**What happens:** disciple your are these saying, Droṇa to offered formally he, king O; then Droṇa words these spoke Bhīṣma to, wise of foremost to
+
+**Word-by-word:** शिष्य इति ददौ राजन्द्रोणाय विधिपूर्वकम् (he formally offered them to Droṇa, O king) · तदा द्रोणोऽब्रवीद्धाक्यं भीष्मं बुद्धिमतां वरम् (saying, “These are your disciples.” Then Droṇa spoke these words to Bhīṣma, foremost of the wise:)
+
+> कृपस्तिष्ठति चाचार्यः शस्तज्ञः प्राज्ञसंमतः। मयि तिष्ठति चेद्धिप्रो वैमनस्यं गमिष्यति ॥ ३ ॥
+
+**Translation:** “Kṛpa already abides here as preceptor—skilled in weapons and esteemed by the wise. If I remain here, that Brāhmaṇa will fall into resentment.
+
+**What happens:** here abides already Kṛpa, preceptor as — weapons in skilled, wise by esteemed; here remain I if, resentment into fall will Brāhmaṇa that
+
+**Word-by-word:** कृपस्तिष्ठति चाचार्यः शस्तज्ञः प्राज्ञसंमतः (Kṛpa already abides here as preceptor—skilled in weapons and esteemed by the wise. If I remain here) · मयि तिष्ठति चेद्धिप्रो वैमनस्यं गमिष्यति (that Brāhmaṇa will fall into resentment.)
+
+> युष्मान्किंचिच्च याचित्वा धनं संगृह्य हर्षितः। स्वमाश्रमपदं राजन्गमिष्यामि यथागतम् ॥ ४ ॥
+
+**Translation:** Therefore, asking some modest wealth from you and accepting it gladly, O king, I shall return to my own hermitage just as I came.”
+
+**What happens:** therefore, wealth modest some asking you from, gladly accepting, hermitage own my to return shall I, came as I just — king O
+
+**Word-by-word:** युष्मान्किंचिच्च याचित्वा धनं संगृह्य हर्षितः (Therefore, asking some modest wealth from you and accepting it gladly) · स्वमाश्रमपदं राजन्गमिष्यामि यथागतम् (O king, I shall return to my own hermitage just as I came.)
+
+**Imagery, sound & craft:** Vidhi-pūrvakam (2, with due form) — offering of boys as legal instrument; yathāgatam (4, as-I-came) — the guest's exit quoted before the guest has stayed: Droṇa negotiates leaving from the threshold.
+
+**The human moment:** The human moment is a teacher declining the throne in its doorway (4) — modest-wealth exit planned against Kṛpa's amour-propre (3).
+
+**Significance:** The negotiation (1–4) shows Droṇa pricing dignity correctly: colleagues' resentment (3) outranks kings' wealth — a lesson Drupada's court never offered.
+
+## 1.142.5–7 — Kṛpa Honored and Sustained; You Be Guru; Rested in Splendor [Saṃbhavaparva]
+
+When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, addressed Droṇa, chief of preceptors and foremost of those learned in weapons: let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me; accept these boys and make them ever skilled in celestial weapons (5–6). Vaiśampāyana said: then Droṇa, foremost of men, duly honored by Bhīṣma, rested in great splendor, revered in the house of the Kurus (7).
+
+> एवमुक्ते तु विप्रेन्रं भीष्मः प्रहरतां वरः। अब्रवीद्रोणमाचार्यमुख्यं शस्त्रविदां वरम् ॥ ५ ॥
+
+**Translation:** When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, addressed Droṇa, chief of preceptors and foremost of those learned in weapons:
+
+**What happens:** thus spoken when foremost Brāhmaṇas' of was, Bhīṣma best strikers of, Droṇa addressed, preceptors chief, weapon-knowers of foremost
+
+**Word-by-word:** एवमुक्ते तु विप्रेन्रं भीष्मः प्रहरतां वरः (When the foremost of Brāhmaṇas had spoken thus, Bhīṣma) · अब्रवीद्रोणमाचार्यमुख्यं शस्त्रविदां वरम् (best of strikers, addressed Droṇa, chief of preceptors and foremost of those learned in weapons:)
+
+> कृपस्तिष्ठतु पूज्यश्च भर्तव्यश्च मया सदा। त्वं गुरुर्भव पौत्राणामाचार्यस्त्वं मतो मम। प्रतिगृह्ीष्व पुत्रांस्त्वमस्तज्ञान्कुरु वै सदा ॥ ६ ॥
+
+**Translation:** “Let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me. Accept these boys and make them ever skilled in celestial weapons.”
+
+**What happens:** here let remain Kṛpa, honored maintained ever by me; grandsons my of guru be you however, preceptor deemed you by me are; boys these accept, weapons celestial in skilled them make ever
+
+**Word-by-word:** कृपस्तिष्ठतु पूज्यश्च भर्तव्यश्च मया सदा · त्वं गुरुर्भव पौत्राणामाचार्यस्त्वं मतो मम · प्रतिगृह्ीष्व पुत्रांस्त्वमस्तज्ञान्कुरु वै सदा (Let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me. Accept these boys and make them ever skilled in celestial weapons.)
+
+> ततः संपूजितो द्रोणो भीष्मेण द्विपदां वरः। विशश्राम महातेजाः पूजितः कुरुवेश्मनि ॥ ७ ॥
+
+**Translation:** Vaiśampāyana said: Then Droṇa, foremost of men, duly honored by Bhīṣma, rested in great splendor, revered in the house of the Kurus.
+
+**What happens:** Vaiśampāyana said: then honored duly Bhīṣma by, Droṇa men foremost of, splendor great in rested, Kurus house in revered
+
+**Word-by-word:** ततः संपूजितो द्रोणो भीष्मेण द्विपदां वरः (Vaiśampāyana said: Then Droṇa, foremost of men) · विशश्राम महातेजाः पूजितः कुरुवेश्मनि (duly honored by Bhīṣma, rested in great splendor, revered in the house of the Kurus.)
+
+**Imagery, sound & craft:** Bhartyas (6, to-be-maintained) — Kṛpa's salary guaranteed eternally: household engineering by stipend; sampūjita viśaśrāma (7, honored he rested) — the guest's first night as settled splendour.
+
+**The human moment:** The human moment is a patriarch solving staff jealousy with salaries (6) — two preceptors kept by separating maintenance from supremacy.
+
+**Significance:** The settlement (5–7) installs the dual-preceptor house: Kṛpa pensioned-honored, Droṇa supreme — the arrangement under which all coming training occurs.
+
+## 1.142.8–11 — Grandsons Offered with Riches; the Furnished House; All Accepted [Saṃbhavaparva]
+
+When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and offered them as disciples along with manifold riches (8); and the lord joyfully presented to Bhāradvāja a well-furnished, finely plastered house teeming with wealth and grain (9). That mighty bowman gladly accepted those Kuru disciples — both the Pāṇḍavas and the sons of Dhṛtarāṣṭra — with a delighted heart (10). Having accepted all of them, Droṇa, gratified at heart and alone in private, spoke these words to those who had performed the rites of discipleship (11).
+
+> विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान्। शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च ॥ ८ ॥
+
+**Translation:** When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and offered them as disciples along with manifold riches.
+
+**What happens:** rested had preceptor that when, grandsons Kuru brought forth Bhīṣma, discipleship as offered them, riches manifold with
+
+**Word-by-word:** विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान् (When that preceptor had rested) · शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च (Bhīṣma brought forth his Kuru grandsons and offered them as disciples along with manifold riches.)
+
+> गृहं च सुपरिच्छन्नं धनधान्यसमाकुलम्। भारद्धाजाय सुप्रीतः प्रत्यपादयत प्रभुः ॥ ९ ॥
+
+**Translation:** And the lord joyfully presented to Bhāradvāja a well-furnished, finely plastered house teeming with wealth and grain.
+
+**What happens:** house furnished well, wealth grain teeming with, presented gladly Bhāradvāja to lord the, joyfully
+
+**Word-by-word:** गृहं च सुपरिच्छन्नं धनधान्यसमाकुलम् (And the lord joyfully presented to Bhāradvāja a well-furnished) · भारद्धाजाय सुप्रीतः प्रत्यपादयत प्रभुः (finely plastered house teeming with wealth and grain.)
+
+> स ताज्शिष्यान्महेष्वासः प्रतिजग्राह कौरवान्। पाण्डवान्धार्तराष्ट्राश्च द्रोणो मुदितमानसः ॥ १० ॥
+
+**Translation:** That mighty bowman gladly accepted those Kuru disciples— both the Pāṇḍavas and the sons of Dhṛtarāṣṭra— with a delighted heart.
+
+**What happens:** disciples Kuru those accepted bowman mighty gladly — both Pāṇḍavas and Dhṛtarāṣṭra sons — heart delighted with Droṇa
+
+**Word-by-word:** स ताज्शिष्यान्महेष्वासः प्रतिजग्राह कौरवान् · पाण्डवान्धार्तराष्ट्राश्च द्रोणो मुदितमानसः (That mighty bowman gladly accepted those Kuru disciples— both the Pāṇḍavas and the sons of Dhṛtarāṣṭra— with a delighted heart.)
+
+> प्रतिगृह्य च तान्सर्वान्द्रोणो वचनमब्रवीत्। रहस्येकः प्रतीतात्मा कृतोपसदनांस्तथा ॥ ११ ॥
+
+**Translation:** Having accepted all of them, Droṇa, gratified at heart and alone in private, spoke these words to those who had performed the rites of discipleship:
+
+**What happens:** all them accepted having, Droṇa gratified heart in, alone private in, words these spoke discipleship rites performed had who those to
+
+**Word-by-word:** प्रतिगृह्य च तान्सर्वान्द्रोणो वचनमब्रवीत् (Having accepted all of them, Droṇa) · रहस्येकः प्रतीतात्मा कृतोपसदनांस्तथा (gratified at heart and alone in private, spoke these words to those who had performed the rites of discipleship:)
+
+**Imagery, sound & craft:** Gṛham suparicchannam (9, well-furnished house) — the flour-water father's address becomes a stocked home; pratijagrāha (10, he accepted) — the verb of reception completing 1.141's welcome.
+
+**The human moment:** The human moment is inventory becoming home: plastered house, wealth, grain (9) accepted by the man who once sought a milk-cow end to end (1.141.58).
+
+**Significance:** The acceptance (8–11) converts patronage into institution: boys, riches, house delivered; discipleship rites done — the teaching contract is now private and sealed.
+
+## 1.142.12–15 — the Cherished Purpose; Only Arjuna Pledges; Head-Kiss and Companion [Saṃbhavaparva]
+
+Droṇa said: a certain cherished purpose revolves within my heart; once you have mastered weapons, you must grant it to me — speak now, O sinless ones (12). Vaiśampāyana said: hearing that, those Kuru princes remained silent, O lord of the people; Arjuna alone, however, O scorcher of foes, pledged to fulfill it all (13). Then Droṇa kissed Arjuna's head again and again, embraced him affectionately, and wept tears of joy (14); summoning Aśvatthāman, Droṇa spoke: know Pārtha to be your companion; given by me, let him be received as such (15).
+
+> कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते। कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः ॥ १२ ॥
+
+**Translation:** Droṇa said: “A certain cherished purpose revolves within my heart. Once you have mastered weapons, you must grant it to me—speak now, O sinless ones.”
+
+**What happens:** Droṇa said: purpose cherished certain a heart my in revolves; weapons mastered once, grant me it you must — now speak, sinless ones O
+
+**Word-by-word:** कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते (Droṇa said: “A certain cherished purpose revolves within my heart. Once you have mastered weapons) · कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः (you must grant it to me—speak now, O sinless ones.)
+
+> तच्छुत्वा कौरवेयास्ते तूष्णीमासन्विशांपते। अर्जुनस्तु ततः सर्वं प्रतिज्ञे परन्तप ॥ १३ ॥
+
+**Translation:** Vaiśampāyana said: Hearing that, those Kuru princes remained silent, O lord of the people; Arjuna alone, however, O scorcher of foes, pledged to fulfill it all.
+
+**What happens:** Vaiśampāyana said: princes Kuru those hearing that, silent remained, people of lord O; Arjuna alone however, all pledged, foes scorcher O, it fulfill to
+
+**Word-by-word:** तच्छुत्वा कौरवेयास्ते तूष्णीमासन्विशांपते (Vaiśampāyana said: Hearing that, those Kuru princes remained silent, O lord of the people) · अर्जुनस्तु ततः सर्वं प्रतिज्ञे परन्तप (Arjuna alone, however, O scorcher of foes, pledged to fulfill it all.)
+
+> ततोऽर्जुनं तदा मूर्धि समाघ्राय पुनः पुनः। प्रीतिपूर्वं परिष्वज्य प्ररुरोद मुदा तदा ॥ १४ ॥
+
+**Translation:** Then Droṇa kissed Arjuna’s head again and again, embraced him affectionately, and wept tears of joy.
+
+**What happens:** then Arjuna head on kissing again again, embracing affectionately him, joy with wept he
+
+**Word-by-word:** ततोऽर्जुनं तदा मूर्धि समाघ्राय पुनः पुनः (Then Droṇa kissed Arjuna’s head again and again) · प्रीतिपूर्वं परिष्वज्य प्ररुरोद मुदा तदा (embraced him affectionately, and wept tears of joy.)
+
+> अश्वत्थामानमाहूय द्रोणो वचनमब्रवीत्। सखायं वि्द्धि ते पार्थं मया दत्तः प्रगृह्मताम् ॥ १५ ॥
+
+**Translation:** Summoning Aśvatthāman, Droṇa spoke these words: “Know Pārtha to be your companion; given by me, let him be received as such.”
+
+**What happens:** Aśvatthāman summoning, words these spoke Droṇa: companion your know Pārtha to be — by me given, received be let such as
+
+**Word-by-word:** अश्वत्थामानमाहूय द्रोणो वचनमब्रवीत् (Summoning Aśvatthāman, Droṇa spoke these words: “Know Pārtha to be your companion) · सखायं वि्द्धि ते पार्थं मया दत्तः प्रगृह्मताम् (given by me, let him be received as such.)
+
+**Imagery, sound & craft:** Kāryam me kāṅkṣitam (12, my desired task) — the vow of 1.141 fulfilled-vow now invoiced as dakṣiṇā-to-come; mūrdhni samāghrāya punar punaḥ (14, smelling/kissing the head again and again) — affection exceeding pedagogy, tears as signature.
+
+**The human moment:** The human moment is a classroom holding its breath (13) until one boy steps forward — and a teacher weeping at being believed (14).
+
+**Significance:** The pledge (12–15) mortgages Arjuna to Drupada's humiliation: the mysterious purpose is the vow's collection clause, accepted blind by the one disciple who will pay it.
+
+## 1.142.16–20 — Wholly at Your Command; Feet Clasped; Manifold Weapons; Kings Assemble [Saṃbhavaparva]
+
+Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O foremost of Brāhmaṇas, I am wholly at your command by dharma (16); I am your disciple, and I live by your grace, O best of the twice-born. Having spoken thus, Pārtha the Pāṇḍava clasped his teacher's feet (17). Then the mighty Droṇa instructed the sons of Pāṇḍu in manifold weapons, both celestial and human (18); other princes too, assembling together, O bull of the Bharatas, approached Droṇa, foremost of Brāhmaṇas, seeking mastery of weapons (19); Vṛṣṇis and Andhakas, kings from diverse lands, and Rādheya, the charioteer's son, likewise came to preceptor Droṇa at that time (20).
+
+> साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
+
+**Translation:** “Excellent, excellent!” exclaimed Pārtha, embracing him, and spoke thus: “From this day onward, O foremost of Brāhmaṇas, I am wholly at your command by dharma.
+
+**What happens:** excellent excellent exclaimed Pārtha, embracing him, thus spoke: from day this onward, Brāhmaṇas foremost O, command your at wholly am I, dharma by
+
+**Word-by-word:** साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत् (Excellent, excellent!” exclaimed Pārtha, embracing him) · अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः (and spoke thus: “From this day onward, O foremost of Brāhmaṇas, I am wholly at your command by dharma.)
+
+> शिष्योऽहं त्वत्प्रसादेन जीवामि द्विजसत्तम। इत्युक्त्वा तु तदा पार्थः पादौ जग्राह पाण्डवः ॥ १७ ॥
+
+**Translation:** I am your disciple, and I live by your grace, O best of the twice-born.” Having spoken thus, Pārtha the Pāṇḍava clasped his teacher’s feet.
+
+**What happens:** disciple your I am, grace your by live I, twice-born best O; thus having spoken, feet teacher's clasped Pārtha then, Pāṇḍava
+
+**Word-by-word:** शिष्योऽहं त्वत्प्रसादेन जीवामि द्विजसत्तम (I am your disciple, and I live by your grace) · इत्युक्त्वा तु तदा पार्थः पादौ जग्राह पाण्डवः (O best of the twice-born.” Having spoken thus, Pārtha the Pāṇḍava clasped his teacher’s feet.)
+
+> ततो द्रोणः पाण्डुपुत्रानस्त्राणि विविधानि च। ग्राहयामास दिव्यानि मानुषाणि च वीर्यवान् ॥ १८ ॥
+
+**Translation:** Then the mighty Droṇa instructed the sons of Pāṇḍu in manifold weapons, both celestial and human.
+
+**What happens:** then Droṇa weapons manifold in instructed Pāṇḍu sons, celestial human both, mighty the
+
+**Word-by-word:** ततो द्रोणः पाण्डुपुत्रानस्त्राणि विविधानि च (Then the mighty Droṇa instructed the sons of Pāṇḍu in manifold weapons) · ग्राहयामास दिव्यानि मानुषाणि च वीर्यवान् (both celestial and human.)
+
+> राजपुत्रास्तथा चान्ये समेत्य भरतर्षभ। अभिजग्मुस्ततो द्रोणमस्रार्थे द्विजसत्तमम् ॥ १९ ॥
+
+**Translation:** Other princes too, assembling together, O bull of the Bharatas, approached Droṇa, the foremost of Brāhmaṇas, seeking mastery of weapons.
+
+**What happens:** princes other too, together assembling, Bharatas bull O, Droṇa approached, twice-born best, weapons mastery seeking for
+
+**Word-by-word:** राजपुत्रास्तथा चान्ये समेत्य भरतर्षभ (Other princes too, assembling together, O bull of the Bharatas) · अभिजग्मुस्ततो द्रोणमस्रार्थे द्विजसत्तमम् (approached Droṇa, the foremost of Brāhmaṇas, seeking mastery of weapons.)
+
+> वृष्णयश्चान्धकाश्चैव नानादेश्याश्च पार्थिवाः। सूतपुत्रश्च राधेयो गुरुं द्रोणमियात्तदा ॥ २० ॥
+
+**Translation:** Vṛṣṇis and Andhakas, kings from diverse lands, and Rādheya, the charioteer’s son, likewise came to the preceptor Droṇa at that time.
+
+**What happens:** Vṛṣṇis Andhakas too, lands diverse from kings, son charioteer's Rādheya and, preceptor Droṇa to came then at that time
+
+**Word-by-word:** वृष्णयश्चान्धकाश्चैव नानादेश्याश्च पार्थिवाः (Vṛṣṇis and Andhakas, kings from diverse lands) · सूतपुत्रश्च राधेयो गुरुं द्रोणमियात्तदा (and Rādheya, the charioteer’s son, likewise came to the preceptor Droṇa at that time.)
+
+**Imagery, sound & craft:** Paravān asmi dharmataḥ (16, wholly at-your-command by dharma) — obedience constitutionalized; pādau jagraha (17, he seized the feet) — śaraṇāgati grammar sealing the pledge.
+
+**The human moment:** The human moment is knees and hands doing what tongues pledged (17): Arjuna's body countersigns his words before the assembly arrives.
+
+**Significance:** The countersignature (16–20) drafts the school: command accepted by dharma, feet clasped, celestial and human weapons taught, rival-house princes queueing — Arjuna's mortgage now has an institution around it.
+
+---
+
+## Story Analysis
+
+The range installs Droṇa by negotiating the one obstacle his welcome created: Kṛpa already holds the preceptor's chair. Bhīṣma's reception is formalized legally — bringing forward 'all those grandsons along with various kinds of wealth,' he 'formally offered them to Droṇa... saying, These are your disciples' (pautrān ādāya tān sarvān vasūni vividhāni ca / śiṣya iti dadau rājan droṇāya vidhipūrvakam, 1–2). The vidhipūrvaka offering, with due form, makes the boys a presented instrument before Droṇa has taught anything. Droṇa's reply is the range's first ethical exhibit: 'Kṛpa already abides here as preceptor — skilled in weapons and esteemed by the wise. If I remain here, that Brāhmaṇa will fall into resentment' (3). Vaimanasyam, resentment (3), of a colleague is priced above royal wealth, and Droṇa proposes the exit himself: modest wealth asked and gladly accepted, then 'return to my own hermitage just as I came' (yathāgatam, 4) — the flour-water father still rehearsing departure.
+Bhīṣma solves the staffing problem with the patriarch's characteristic completeness: 'Let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me. Accept these boys and make them ever skilled in celestial weapons' (5–6). The distinction is surgical — maintenance (bhartavya, 6) for Kṛpa, supremacy (guru, ācārya-mata, 6) for Droṇa — and Droṇa's first night answers it: 'duly honored by Bhīṣma... rested in great splendor, revered in the house of the Kurus' (7). Only after rest does the formal offering repeat with its material completion: grandsons with manifold riches (8), and 'a well-furnished, finely plastered house teeming with wealth and grain' presented joyfully to Bhāradvāja (9). The inventory measures the arc: the man who roamed end to end seeking a milk-cow (1.141.58) now receives grain-stocked housing as institution. 'That mighty bowman gladly accepted those Kuru disciples — both the Pāṇḍavas and the sons of Dhṛtarāṣṭra — with a delighted heart' (10), and, gratified and alone in private, speaks to those who have done discipleship-rites (11) — privacy marking the contract's operative clause.
+The cherished purpose (12) is the vow of 1.141 returning as tuition's hidden price: 'A certain cherished purpose revolves within my heart. Once you have mastered weapons, you must grant it to me — speak now, O sinless ones' (kāryaṃ me kāṅkṣitaṃ kiṃcid hṛdi saṃparivartate / kṛtāstrais tad deyam me tad etad vadatānaghāḥ, 12). The assembly's silence (13) is institutional prudence — all princes, one exception: 'Arjuna alone... pledged to fulfill it all' (13). Droṇa's response exceeds contract: kissing Arjuna's head again and again, embracing affectionately, weeping tears of joy (14) — tears as the teacher's countersignature, and the companion-link: 'Know Pārtha to be your companion; given by me, let him be received as such' (15, repaired cell), binding Aśvatthāman to the pledged pupil by gift-grammar. Arjuna answers in kind — 'Excellent, excellent!' (16), 'from this day onward... I am wholly at your command by dharma' (paravān asmi dharmataḥ, 16), 'I am your disciple, and I live by your grace' (17) — and 'clasped his teacher's feet' (pādau jagrāha, 17), embodying submission before instruction begins. Teaching follows on both registers, 'manifold weapons, both celestial and human' (18), and the school's fame drafts its catchment: other princes seeking mastery (19), Vṛṣṇis, Andhakas, diverse-land kings, and Rādheya the charioteer's son (20). Arjuna's pledge-price remains unspoken in this range by design: the purpose revolves (saṃparivartate, 12) like a planet not yet fallen — Drupada's humiliation held in orbit until 1.142's final verses name its fee.
+
+
+
+## The Arc, Scene by Scene
+
+1. **1.142.1–4** — Grandsons with wealth formally offered; Kṛpa-resentment feared; modest wealth and hermitage-return proposed.
+2. **1.142.5–7** — Kṛpa honored-and-maintained, Droṇa guru deemed; celestial weapons commanded; rested in splendor.
+3. **1.142.8–11** — Grandsons with riches offered; furnished grain-teeming house given; all Kuru disciples gladly accepted; private speech.
+4. **1.142.12–15** — Cherished purpose stated; princes silent, Arjuna alone pledges all; head-kisses, embrace, tears; Aśvatthāman summoned to companion Pārtha.
+5. **1.142.16–20** — Excellent-excellent; wholly at command by dharma; feet clasped; celestial and human weapons taught; princes, Vṛṣṇis, Andhakas, Rādheya assemble.
+
+## Character studies
+
+**Vaiśampāyana (vv1, 7, 13)** — narrator of offering, resting, silence. **Bhīṣma (vv1–9)** — formal offerer, Kṛpa-maintainer, guru-deemer, house-giver. **Droṇa (vv2–18)** — resentment-fearer, exit-proposer, rested guest, purpose-stater, head-kisser, instructor. **Kṛpa (vv3, 6)** — incumbent preceptor, resentment-risk, maintained honoree. **The Kuru princes (vv1–13)** — offered boys, silent assembly. **Arjuna (vv13–17)** — sole pledger, excellent-exclaimer, foot-clasper. **Aśvatthāman (v15)** — companion-designated son. **Other princes, Vṛṣṇis, Andhakas, Rādheya (vv19–20)** — assembling pupils.
+
+## Themes
+
+- **Collegial dignity:** resentment of Kṛpa outranks royal wealth (1.142.3–4).
+- **Dual settlement:** maintenance for Kṛpa, supremacy for Droṇa (1.142.6).
+- **Hidden price:** cherished purpose revolving in the heart (1.142.12).
+- **Sole pledge:** princes silent, Arjuna alone accepts all (1.142.13).
+- **Embodied obedience:** head kissed, feet clasped, tears wept (1.142.14–17).
+
+## What Comes Next
+
+1.142.21–40 follows the school's rivalry: Rādheya vying with Pārtha, Arjuna's night practice in darkness-trained skill, and Ekalavya's approach.
+
+---
+
+### Recension Note
+
+Store cells quoted verbatim in blockquotes; all cells complete, matching their English. Repaired v15 quoted verbatim: 'अश्वत्थामानमाहूय द्रोणो वचनमब्रवीत्। सखायं वि्द्धि ते पार्थं मया दत्तः प्रगृह्मताम् ॥ १५ ॥' — '(1,142,15) whole-cell restored from slice even_2562-2576 via helpers/fix_sanskrit.py READING (was a duplicate of v11; embedding nulled; arc-end re-embed).' Census slice gap missing_sk=[11] verified complete: store142.11 प्रतिगृह्य च तान्सर्वान्द्रोणो वचनमब्रवीत्… matches EN11 — slice-marker gap only. Print artifacts kept as stored (v2 ददौ, v6 प्रतिगृह्ीष्व spellings).
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.142.1–20)
+
+Range 1.142.1–20 (2026-12-13, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=26 fragment=29 multi_marker=0 dup_groups=9)
+missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here.
+
+**bulk_judge 2026-12-13 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- 1.142.12 (a cherished purpose revolves within my heart) ↔ 1.141.79 (having sworn that vow which I shall fulfill before long) — the vow invoiced as tuition's hidden clause.
+- 1.142.3 (if I remain here, that Brāhmaṇa will fall into resentment) ↔ 1.142.6 (let Kṛpa remain here, honored and ever maintained by me) — fear and settlement as paired verses.
+

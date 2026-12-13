@@ -1,5 +1,5 @@
 # Saṃbhavaparva 1.75.41–49 (The Bestowal; the Terms for Śarmiṣṭhā; the Wedding)
-> **Chain:** [« 1.75.21–40](sambhava_1_75_21-40.md) · **1.75.41–49** · thread: Saṃbhavaparva
+> **Chain:** [« 1.75.21–40](sambhava_1_75_21-40.md) · **1.75.41–49** · [1.76.1–20 »](sambhava_1_76_1-20.md) · thread: Saṃbhavaparva
 
 > **Chain:** [« 1.75.21–40](sambhava_1_75_21-40.md) · **1.75.41–49** · [next »](sambhava_1_76_1-20.md) · thread: Saṃbhavaparva
 
