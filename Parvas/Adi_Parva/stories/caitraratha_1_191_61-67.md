@@ -1,0 +1,132 @@
+# Caitrarathaparva 1.191.61–67 (Viśvāmitra's Renunciation and Attainment of Brahminhood)
+> **Chain:** [« 1.191.41–60](caitraratha_1_191_41-60.md) · **1.191.61–67** · [1.192.1–20 »](caitraratha_1_192_1-20.md) · thread: Adi Parva
+
+> **Chain:** [« 1.191.41–60](caitraratha_1_191_41-60.md) · **1.191.61–67** · [1.192.1–20 »](caitraratha_1_192_1-20.md) · thread: Caitrarathaparva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 191, verses 61–67
+**Sanskrit:** store cells verbatim (store191.txt)
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped
+**BORI CE:** divergence placards — none in this slice (Kumbhakonam Vulgate only / unmarked).
+
+## Storyline
+
+Viśvāmitra, vanquished, utters not a word (1.191.61). Beholding that great wonder born of Brahma-splendor, disgusted with Kṣatriya-hood, he speaks: "Fie upon Kṣatriya strength! The strength of Brahma-splendor is true strength!" (1.191.62). Having weighed strength and weakness, he concludes that austerity alone is the supreme strength (1.191.63). Renouncing his prosperous kingdom and blazing royal majesty, casting worldly enjoyments behind him, he fixes his mind solely on austerity (1.191.64–65). Attaining perfection through austerity and pervading the worlds with his radiance, blazing with energy he heats all the worlds, attains Brahminhood, and Kauśika drinks Soma together with Indra (1.191.66). Thus that royal sage of such prowess became a Brahmin-sage (1.191.67).
+
+## 1.191.61–63 — Shame; The Verdict on Strength [Caitrarathaparva]
+
+Viśvāmitra's shame and his verdict (1.191.61–63).
+
+> विश्वामित्रस्तथा चोक्तो वसिष्ठेन नराधिपः। नोवाच किंचिद्भीडाढ्यो विद्रावितमहाबलः ॥ ६१ ॥
+
+**Translation:** "The Gandharva said: Thus addressed by Vasiṣṭha, King Viśvāmitra, overwhelmed with shame and his mighty army routed, uttered not a word."
+
+**What happens:** Addressed by Vasiṣṭha, Viśvāmitra, overwhelmed with shame and his army routed, utters not a word.
+
+**Word-by-word:** विश्वामित्रस्तथा चोक्तो वसिष्ठेन नराधिपः ("Viśvāmitra, thus addressed by Vasiṣṭha, the king") · नोवाच किंचिद्भीडाढ्यो विद्रावितमहाबलः ("uttered not a word, overwhelmed with shame, his mighty army routed").
+
+> विश्वामित्रः क्षत्रभावान्नि्िण्णो वाक्यमब्रवीत्। धिग्बलं क्षत्रियबलं ब्रह्मतेजोबलं बलम् ॥ ६२ ॥
+
+**Translation:** "Beholding that great wonder born of Brahma-splendor, Viśvāmitra, disgusted with Kṣatriya-hood, spoke these words: 'Fie upon Kṣatriya strength! The strength of Brahma-splendor is true strength!'"
+
+**What happens:** Disgusted with Kṣatriya-hood, Viśvāmitra: fie upon Kṣatriya strength; Brahma-splendor strength is true strength.
+
+**Word-by-word:** विश्वामित्रः क्षत्रभावान्नि्िण्णो वाक्यमब्रवीत् ("Viśvāmitra, disgusted with Kṣatriya-hood, spoke words") · धिग्बलं क्षत्रियबलं ब्रह्मतेजोबलं बलम् ("fie upon Kṣatriya strength; Brahma-splendor strength is strength").
+
+**Note:** The store cell for 1.191.62 carries only the second half of the verse's Devanāgarī; the English gloss includes the opening clause ("Beholding that great wonder born of Brahma-splendor..."). Quoted verbatim per store-authoritative rule.
+
+> बलाबले विनिश्चित्य तप एव परं बलम् ॥ ६३ ॥
+
+**Translation:** " 'Having weighed strength and weakness, austerity alone is the supreme strength.' "
+
+**What happens:** Having weighed strength and weakness, austerity alone is supreme strength.
+
+**Word-by-word:** बलाबले विनिश्चित्य तप एव परं बलम् ("having weighed strength and weakness, austerity alone is the supreme strength").
+
+## 1.191.64–67 — Renunciation; Attainment of Brahminhood [Caitrarathaparva]
+
+Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
+
+> स राज्यं स्फीतमुत्सृज्य तां च दीप्तां नृपश्रियम् ॥ ६४ ॥
+
+**Translation:** "The Gandharva said: Renouncing his prosperous kingdom and that blazing royal majesty—"
+
+**What happens:** Renouncing his prosperous kingdom and blazing royal majesty—
+
+**Word-by-word:** स राज्यं स्फीतमुत्सृज्य तां च दीप्तां नृपश्रियम् ("he, renouncing his prosperous kingdom and that blazing royal majesty").
+
+> भोगांश्च पृष्ठतः कृत्वा तपस्येव मनो दधे। स गत्वा तपसा सिद्धिं लोकान्विष्टभ्य तेजसा ॥ ६५ ॥
+
+**Translation:** "—and casting worldly enjoyments behind him, he fixed his mind solely on austerity. Attaining perfection through austerity and pervading the worlds with his radiance,"
+
+**What happens:** Casting worldly enjoyments behind, he fixes his mind on austerity; attaining perfection through austerity, pervading the worlds with his radiance.
+
+**Word-by-word:** भोगांश्च पृष्ठतः कृत्वा तपस्येव मनो दधे ("casting enjoyments behind, he fixed his mind on austerity") · स गत्वा तपसा सिद्धिं लोकान्विष्टभ्य तेजसा ("attaining perfection through austerity, pervading the worlds with his radiance").
+
+> तताप सर्वान्दीप्तौजा ब्राह्मणत्वमवाप्तवान्। अपिबद्च ततः सोममिन्द्रेण सह कौशिकः ॥ ६६ ॥
+
+**Translation:** "blazing with energy, he heated all the worlds and attained Brahminhood; and Kauśika then drank Soma together with Indra."
+
+**What happens:** Blazing with energy, he heated all the worlds, attained Brahminhood, and Kauśika drank Soma with Indra.
+
+**Word-by-word:** तताप सर्वान्दीप्तौजा ब्राह्मणत्वमवाप्तवान् ("he heated all the worlds, blazing with energy, and attained Brahminhood") · अपिबद्च ततः सोममिन्द्रेण सह कौशिकः ("then Kauśika drank Soma together with Indra").
+
+**KM page-boundary contamination:** The store cell for 1.191.66 in store191.txt carries a _†_ marker appending 1.191.67's text. The two verses are quoted separately below; the contamination is disclosed, not corrected.
+
+> एवंवीर्यस्तु राजर्षिर्विप्रषिः संबभूव ह ॥ ६७ ॥
+
+**Translation:** "Thus that royal sage of such prowess became a Brahmin-sage."
+
+**What happens:** Thus that royal sage of such prowess became a Brahmin-sage.
+
+**Word-by-word:** एवंवीर्यस्तु राजर्षिर्विप्रषिः संबभूव ह ("thus, of such prowess, the royal sage became a Brahmin-sage").
+
+**Imagery, sound & craft:** The block's arc is a conversion narrative: shame (61) → verdict (62–63) → renunciation (64–65) → transformation (66–67). The king who called Brahmins weak (1.191.23) becomes one, and drinks Soma with Indra — the ultimate Brahminical privilege.
+
+## Story Analysis
+
+The block is a conversion narrative and the adhyāya's thesis statement. Viśvāmitra's entire arc — from "where is martial prowess in tranquil Brahmins?" (1.191.23) to "fie upon Kṣatriya strength!" (1.191.62) — is a single reversal. The defeat by Nandinī and Vasiṣṭha does not merely humble him; it reclassifies his entire ontology: he concludes that austerity, not arms, is the supreme strength (1.191.63), and acts on it by renouncing everything (1.191.64–65). The transformation is total and rapid: from king to royal sage (rājarṣi) to Brahmin-sage (viprarṣi) to Soma-drinker with Indra (1.191.66–67). The epic's point is that the Brahminical path is not birth but achievement — Viśvāmitra earns what Vasiṣṭha was born to — and that the defeat by a cow and a smiling sage is the catalyst.
+
+The block also closes the Vāsiṣṭha Ākhyāna. The tale began with a question about enmity (1.191.1) and ends with the enmity's resolution: Viśvāmitra is no longer a king who envies a Brahmin's cow but a Brahmin who has joined the gods' table. The antagonism is dissolved not by victory but by conversion — the enemy becomes a peer.
+
+## The Arc, Scene by Scene
+
+1. **1.191.61 — Shame.** Vanquished, he utters not a word.
+2. **1.191.62 — The verdict.** Fie upon Kṣatriya strength; Brahma-splendor is true strength.
+3. **1.191.63 — The conclusion.** Austerity alone is the supreme strength.
+4. **1.191.64–65 — Renunciation.** Kingdom, majesty, enjoyments abandoned; mind fixed on austerity; perfection attained; worlds pervaded.
+5. **1.191.66 — Transformation.** Worlds heated; Brahminhood attained; Soma drunk with Indra.
+6. **1.191.67 — Colophon of the tale.** The royal sage became a Brahmin-sage.
+
+## Character studies
+
+- **Viśvāmitra (1.191.61–67):** the convert — from Kṣatriya king to Brahmin-sage; his shame becomes the doorway to transformation.
+- **Vasiṣṭha (1.191.61):** the victor who does not gloat; he has already spoken (60) and now waits in silence.
+- **Indra (1.191.66):** the divine host — drinking Soma with the newly made Brahmin, sealing the conversion.
+
+## Themes
+
+- **Conversion as achievement:** Brahminhood is earned, not born — Viśvāmitra's transformation validates the path of austerity.
+- **The reversal of values:** Kṣatriya strength → Brahma-splendor strength; arms → austerity.
+- **Enmity dissolved by transformation:** the antagonist becomes a peer.
+- **Shame as catalyst:** silence (61) precedes the verdict (62–63) and the renunciation (64–65).
+
+## What Comes Next
+
+The Vāsiṣṭha Ākhyāna is complete. The Gandharva's tale has served its purpose: Arjuna has heard who Vasiṣṭha is (1.190.5–13) and why the Brahminical path matters (1.190.14–16), and he has witnessed the conversion of a king into a Brahmin-sage (1.191.61–67). The narrative will now move on to the next phase of the Caitrarathaparva — the stories of the kings and sages that follow (1.192 ff.), including the further adventures that lead toward the svayaṃvara of Draupadī.
+
+---
+
+### Recension Note
+
+Devanāgarī quotes are the store cells verbatim (store191.txt), print and OCR artifacts included (e.g. भीडाढ्यो for bhītādhya? at 1.191.61, नि्िण्णो at 1.191.62, विप्रषिः for viprarṣiḥ at 1.191.67). No correction is applied inside quotes. KM page-boundary contamination: store191 cell for 1.191.66 carries a _†_ marker appending 1.191.67's text. Additionally, store191 cell for 1.191.62 carries only the second half of the verse's Devanāgarī, while its English gloss includes the opening clause. Both are disclosed above; verses quoted separately. No BORI divergence placards in this slice (Kumbhakonam Vulgate only / unmarked). No missing_sk in this range (1.191.61–67 all have store cells).
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.191.61–67)
+
+- Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
+- Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[].
+- Gaps: none.
+- Store contamination: 1.191.66 cell appends 1.191.67 (_†_); 1.191.62 cell carries partial Devanāgarī. Disclosed in Recension Note.
+- **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
+  - None found in this range beyond lexical filler; no cross-file verbatim maxim repetition recorded. The conversion formula (Kṣatriya strength → Brahma-splendor strength; austerity as supreme strength) is local to this adhyāya. (The forbearance theme echoes 1.190.8–10 and 1.191.36, but no verbatim repetition.)

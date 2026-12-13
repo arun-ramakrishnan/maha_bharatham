@@ -1,0 +1,295 @@
+# Saṃbhavaparva 1.176.1–20 (Kuntī's Sanction; Yudhiṣṭhira's Objection)
+> **Chain:** [« 1.175.1–20](sambhava_1_175_1-20.md) · **1.176.1–20** · [1.176.21–30 »](sambhava_1_176_21-30.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.175.1–20](sambhava_1_175_1-20.md) · **1.176.1–20** · thread: Saṃbhavaparva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 176, verses 1–20
+**Sanskrit:** store cells verbatim (store176.txt)
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped
+**BORI CE:** divergence placards — 1.176.2 = BORI CE 1.150.1; 1.176.3 = Kumbhakonam Vulgate only; remaining verses of this range unmarked.
+
+## Storyline
+
+Bhīma has sworn to answer Baka, and the morning answers him first. While he strides toward the Rākṣasa's grove, his four brothers come home from their rounds with the alms gathered (1.176.1) — and find him radiant, his face brimming (1.176.2). Yudhiṣṭhira, who misses nothing, turns the cause of that delight over in his mind and reads it correctly: his brother is eager for battle (1.176.3). Reading the same intent in his very bearing, he sits down alone with his mother and asks her plainly (1.176.4): what deed does the fearsome Bhīma intend, and is it done with your consent or of his own accord? (1.176.5). Kuntī's answer is a mother's quiet usurpation: at her bidding he will perform a great deed for the Brāhmaṇa's sake and for the city's deliverance (1.176.6); let Bhīma, son of austerity, openly enjoy for a single day the tribute prepared for Baka (1.176.7).
+
+The heir of dharma objects at once (1.176.8): what harsh, reckless, impossible venture is this — the righteous never praise the abandonment of a son. How can she forsake her own son for another's son's sake, against worldly custom and the Veda alike (1.176.9)? Then the plea turns elegiac, a litany of reliances: relying on whose arms we all sleep in peace and hope to recover the kingdom stolen by the base (1.176.10); brooding on whose prowess Duryodhana lies sleepless with Śakuni (1.176.11); by whose valor we were freed from the House of Lac, passed other wicked perils, and Purocana was slain (1.176.12); relying on whose might we already count this wealth-filled earth as won, once Dhṛtarāṣṭra's sons are slain (1.176.13). On what judgment, he asks, have you resolved to abandon him — has sorrow clouded your mind and stripped it of sense? (1.176.14).
+
+Kuntī will not be counselled out of her resolve (1.176.15): he must feel no distress on Vṛkodara's account, and the resolve is no weakness of intellect — nor has grief clouded her mind (1.176.16). She has weighed it as requital: here in the Brāhmaṇa's house they have dwelt happily, unknown to Dhṛtarāṣṭra's sons, honored, free of anger (1.176.16); and a true person is measured by this alone, that a good deed done to him is never lost (1.176.17). Whatever another does for one must be repaid many times over; in a Brāhmaṇa's cause lies great dharma — thus she knows Vṛkodara (1.176.18). Her confidence rests on evidence, not sentiment: she saw Bhīma's prowess at the House of Lac and in the slaying of Hiḍimba (1.176.19); his arm-strength equals ten thousand elephants — the strength that carried them all out of Vāraṇāvata (1.176.20).
+
+## 1.176.1–3 — The Beaming Return; Yudhiṣṭhira Reads Battle-Hunger [Saṃbhavaparva]
+
+The adhyāya opens on a morning split in two: Bhīma already gone toward the Rākṣasa's grove, his brothers still walking home with the day's alms (1.176.1). What they find on his face — and what Yudhiṣṭhira alone reads there — sets the whole scene in motion (1.176.2–3).
+
+> करिष्य इति भीमेन प्रतिज्ञातेऽथ भारत। आजग्मुस्ते ततः सर्वे भैक्षमादाय पाण्डवाः ॥ १ ॥
+
+**Translation:** Vaiśampāyana said: When Bhīma had thus pledged, "I shall do it," O Bhārata, all the other Pāṇḍavas then arrived, bringing the alms they had gathered.
+
+**What happens:** The narrator snaps the link to Bhīma's vow: the moment it was spoken, his brothers came home from their begging rounds with the alms gathered.
+
+**Word-by-word:** करिष्य इति भीमेन प्रतिज्ञातेऽथ भारत ("'I shall do it' — when thus pledged by Bhīma, O Bhārata") · आजग्मुस्ते ततः सर्वे भैक्षमादाय पाण्डवाः ("then all those Pāṇḍavas arrived, bringing the alms (bhaikṣa)").
+
+> भीमसेनं ततो दृष्ट्रा आपूर्णवदनं तथा। बुबोध धर्मराजस्तु हषितं भीममच्युतम् ॥ २ ॥
+
+**Translation:** Seeing Bhīmasena then with a radiant, beaming countenance, Dharmarāja realized that the unshakable Bhīma was thrilled with joy.
+
+**What happens:** Yudhiṣṭhira's eye catches what a face full to the brim means: a brother visibly thrilled.
+
+**Word-by-word:** भीमसेनं ततो दृष्ट्रा आपूर्णवदनं तथा ("then, seeing Bhīmasena of the brimming face") · बुबोध धर्मराजस्तु हषितं भीममच्युतम् ("Dharmarāja perceived Bhīma the infallible (acyuta) as thrilled (harṣita)").
+
+> तोषस्य कारणं यत्तु मनसाऽचिन्तयद्गुरुः। स समीक्ष्य तदा राजन्योद्धुकामं युधिष्ठिरः ॥ ३ ॥
+
+**Translation:** Pondering in his mind what the cause of that delight might be, the elder brother Yudhiṣṭhira perceived, O king, that he was eager for battle.
+
+**What happens:** The eldest reasons from symptom to cause and lands on the diagnosis: battle-hunger.
+
+**Word-by-word:** तोषस्य कारणं यत्तु मनसाऽचिन्तयद्गुरुः ("what the cause of the delight might be, the elder pondered in his mind") · स समीक्ष्य तदा राजन्योद्धुकामं युधिष्ठिरः ("examining that then, Yudhiṣṭhira perceived him desirous of battle").
+
+**Imagery, sound & craft:** The face as a full vessel (āpūrṇa-vadana) — joy rendered as quantity, readable at a glance; the scene teaches its own method: everything that follows will be read from bearings and faces.
+
+**The human moment:** An eldest brother watching a younger one beam, and feeling both delight and alarm at not knowing why.
+
+**Significance:** The block is framed as an exercise in discernment — motives argued by inference (1.176.3–4), a pattern the whole argument sustains.
+
+## 1.176.4–7 — Private Inquiry; Kuntī Sanctions the Baka Deed [Saṃbhavaparva]
+
+Yudhiṣṭhira does not ask his brother; he asks his mother, apart (1.176.4), and his question splits the world in two: consent or self-will (1.176.5). Kuntī's answer answers both halves at once — the deed is hers by command, and it is piety by design (1.176.6–7).
+
+> आकारेणैव तं ज्ञात्वा पाण्डुपुत्रो युधिष्ठिरः। रहः समुपविझ्यैकस्ततः पप्रच्छ मातरम् ॥ ४ ॥
+
+**Translation:** Recognizing his intent from his very bearing, Pāṇḍu's son Yudhiṣṭhira sat down alone in private and questioned his mother:
+
+**What happens:** He needs no confession; the bearing tells him enough, and he goes straight to the one person who can explain it.
+
+**Word-by-word:** आकारेणैव तं ज्ञात्वा पाण्डुपुत्रो युधिष्ठिरः ("knowing him by his very bearing, Pāṇḍu's son Yudhiṣṭhira") · रहः समुपविझ्यैकः ("sitting down alone in private (rahas)") · ततः पप्रच्छ मातरम् ("then questioned his mother").
+
+> करिष्य इति भीमेन प्रतिज्ञातेऽथ भारत। आजग्मुस्ते ततः सर्वे भैक्षमादाय पाण्डवाः ॥ ५ ॥
+
+**Translation:** "What deed is this fearsomely mighty Bhīma intending to perform? Does he wish to do it with your consent, or of his own accord?"
+
+**What happens:** The question that will govern the whole arc: was this sanctioned by consent, or self-launched?
+
+**Word-by-word:** (store cell repeats 1.176.1's text with renumbered ॥ ५ ॥ — KM page-boundary slice artifact; gloss mirrored from v1) · करिष्य इति भीमेन प्रतिज्ञातेऽथ भारत ("'I shall do it' — pledged by Bhīma, O Bhārata") · आजग्मुस्ते ततः सर्वे भैक्षमादाय पाण्डवाः ("all the Pāṇḍavas arrived bringing alms").
+
+> ममैव वचनादेष करिष्यति परन्तपः। ब्राह्मणार्थे महत्कृत्यं मोक्षाय नगरस्य च ॥ ६ ॥
+
+**Translation:** Kuntī said: At my very bidding this scorcher of foes will perform a great deed for the Brāhmaṇa's sake and for the deliverance of the city.
+
+**What happens:** Kuntī answers the either/or by refusing it: the deed is at her bidding, and it is a great deed — for the brāhmaṇa and for the city.
+
+**Word-by-word:** ममैव वचनादेष करिष्यति परन्तपः ("at my very word he will do it, O scorcher of foes (parantapa)") · ब्राह्मणार्थे महत्कृत्यं मोक्षाय नगरस्य च ("a great deed for the brāhmaṇa's sake and for the city's deliverance (mokṣa)").
+
+> बकाय कल्पितं पुत्र महान्तं बलिमुत्तमम्। भीमो भुनक्तु सुस्पष्टमप्येकाहं तपःसुतः ॥ ७ ॥
+
+**Translation:** Let Bhīma, son of austerity, openly enjoy for a single day the grand, choicest tribute prepared for Baka, O son.
+
+**What happens:** The sanction takes its precise shape: Bhīma shall eat the monster's own tribute, openly, for one day.
+
+**Word-by-word:** बकाय कल्पितं पुत्र महान्तं बलिमुत्तमम् ("the tribute (bali) prepared for Baka, O son, grand and choicest") · भीमो भुनक्तु सुस्पष्टमप्येकाहं तपःसुतः ("let Bhīma, son of austerity (tapaḥsuta), eat it very openly for a single day").
+
+**Imagery, sound & craft:** A question (consent or own accord) answered before it is fully posed — Kuntī's ममैव ("at my very") lands as the emphatic first word of her speech.
+
+**The human moment:** A mother publicly claiming the deed her son has undertaken in secret — pride and ownership braided together.
+
+**Significance:** The sanction re-labels a rash act as requital and piety: the brāhmaṇa's cause plus the city's deliverance (1.176.6), and Baka's tribute as one open day (1.176.7).
+
+## 1.176.8–11 — The Objection: No Son Abandoned; the Arms We Sleep On [Saṃbhavaparva]
+
+Yudhiṣṭhira's protest opens with a taxonomy of rashness and a rule of the righteous (1.176.8), sharpens it into kin-arithmetic against world and Veda (1.176.9), then begins the block's elegiac inventory of what Bhīma is worth — bedding inward, insomnia outward (1.176.10–11).
+
+> किमिदं साहसं तीक्ष्णं भवत्या दुष्करं कृतम्। परित्यागं हि पुत्रस्य न प्रशंसन्ति साधवः ॥ ८ ॥
+
+**Translation:** Yudhiṣṭhira said: What harsh, reckless, and impossible venture have you undertaken? For the righteous never praise the abandonment of a son.
+
+**What happens:** The objection names the deed three ways — harsh, reckless, impossible — and rules it out by maxim.
+
+**Word-by-word:** किमिदं साहसं तीक्ष्णं भवत्या दुष्करं कृतम् ("what sharp, hard-to-do venture (sahas) is this undertaken by you") · परित्यागं हि पुत्रस्य न प्रशंसन्ति साधवः ("the righteous (sādhavaḥ) never praise a son's abandonment (parityāga)").
+
+> कथं परसुतस्यारथे स्वसुतं त्यक्तुमिच्छसि। लोकवेदविरुद्द्धं हि पुत्रत्यागात्कृतं त्वया ॥ ९ ॥
+
+**Translation:** How can you wish to forsake your own son for the sake of another's son? By abandoning your son, you have acted against both worldly custom and the Veda.
+
+**What happens:** The protest turns to kin-arithmetic: her own son traded for another's, against world and Veda.
+
+**Word-by-word:** कथं परसुतस्यारथे स्वसुतं त्यक्तुमिच्छसि ("how do you wish to forsake your own son for another's son's sake") · लोकवेदविरुद्द्धं हि पुत्रत्यागात्कृतं त्वया ("the son-abandonment done by you is contrary to world-custom (loka) and the Veda").
+
+> यस्य बाहू समाश्रित्य सुखं सर्वे शयामहे। राज्यं चापहतं क्षु्ैराजिहीर्षामहे पुनः ॥ १० ॥
+
+**Translation:** Relying upon whose arms we all sleep in peace and hope to win back the kingdom stolen by those base men—
+
+**What happens:** First reliance: Bhīma's arms are the family's bedding — and the route by which the stolen kingdom is hoped for again.
+
+**Word-by-word:** यस्य बाहू समाश्रित्य सुखं सर्वे शयामहे ("relying on whose two arms we all sleep in comfort") · राज्यं चापहतं क्षु्ैराजिहीर्षामहे पुनः ("and the kingdom torn away by the base (kṣudra) — we desire it again").
+
+> यस्य दुर्योधनो वीर्यं चिन्तयन्नमितौजसः। न शेते रजनीः सर्वा दुःखाच्छकुनिना सह ॥ ११ ॥
+
+**Translation:** —brooding upon whose immeasurable prowess Duryodhana lies sleepless through all his nights in anguish along with Śakuni;
+
+**What happens:** Second reliance, inverted: Bhīma is the enemy's insomnia — Duryodhana cannot sleep for brooding on his prowess.
+
+**Word-by-word:** यस्य दुर्योधनो वीर्यं चिन्तयन्नमितौजसः ("brooding on whose prowess, Duryodhana of unmeasured energy (amitaujas)") · न शेते रजनीः सर्वा दुःखाच्छकुनिना सह ("through all nights he lies not sleeping, in anguish, together with Śakuni").
+
+**Imagery, sound & craft:** The यस्य ("whose") litany begins — two reliances turned, first inward (our bedding), then outward (their sleeplessness).
+
+**The human moment:** A son telling his mother, in effect: you are proposing to dismantle the one pillar we all lean on.
+
+**Significance:** Yudhiṣṭhira's casuistry imports the epic's whole political ledger — kingdom, lac-house, Purocana — into a domestic argument: statecraft debated over the morning's alms.
+
+## 1.176.12–14 — Freed from Lac, Earth Counted Won; On What Judgment? [Saṃbhavaparva]
+
+The litany moves backward through their shared perils — the lac-house, Purocana, the lost earth (1.176.12–13) — and then breaks off the inventory to put a direct question about his mother's mind (1.176.14).
+
+> यस्य वीरस्य वीर्येण मुक्ता जतुगृहाद्धयम्। अन्येभ्यश्चैव पापेभ्यो निहतश्च पुरोचनः ॥ १२ ॥
+
+**Translation:** —by which hero's valor we were freed from the House of Lac and from other wicked perils, and Purocana was slain;
+
+**What happens:** Third reliance: their deliverance from the House of Lac and the slaying of Purocana are already his work.
+
+**Word-by-word:** यस्य वीरस्य वीर्येण मुक्ता जतुगृहाद्धयम् ("by whose hero's valor we were freed from the house of lac (jatugṛha)") · अन्येभ्यश्चैव पापेभ्यो निहतश्च पुरोचनः ("and from the other wicked ones, and Purocana was slain").
+
+> यस्य वीर्यं समाश्रित्य वसुपूर्णां वसुन्धराम्। इमां मन्यामहे प्राप्तां निहत्य धृतराष्ट्रजान् ॥ १३ ॥
+
+**Translation:** —relying upon whose might we already count this wealth-filled earth as won after slaying the sons of Dhṛtarāṣṭra—
+
+**What happens:** Fourth reliance: through his might the brothers already treat the earth as regained — once Dhṛtarāṣṭra's sons are slain.
+
+**Word-by-word:** यस्य वीर्यं समाश्रित्य वसुपूर्णां वसुन्धराम् ("relying on whose prowess, the earth (vasundharā) filled with wealth") · इमां मन्यामहे प्राप्तां निहत्य धृतराष्ट्रजान् ("this we count as already attained, once Dhṛtarāṣṭra's sons are slain").
+
+> तस्य व्यवसितस्त्यागो बुद्धिमास्थाय कां त्वया। कचिन्नु दुःखर्बुद्धिस्ते विलुप्ता गतचेतसः ॥ १४ ॥
+
+**Translation:** —relying on what judgment have you resolved to abandon him? Has your mind been clouded by sorrows, depriving you of sense?
+
+**What happens:** The inventory stops; the prosecution turns from policy to competence — what judgment supports this, and is her mind still whole?
+
+**Word-by-word:** तस्य व्यवसितस्त्यागो बुद्धिमास्थाय कां त्वया ("his abandonment is resolved upon — by relying on what judgment, on your part?") · कचिन्नु दुःखर्बुद्धिस्ते विलुप्ता गतचेतसः ("is your mind perhaps sorrow-clouded, vanished, gone from sense (cetas)").
+
+**Imagery, sound & craft:** The यस्य anaphora is held through four verses and then snapped by a direct question — rhetoric turning from inventory to interrogation.
+
+**The human moment:** "Has sorrow taken your mind?" — the most intimate line in the block: a son doubting his mother's judgment, and asking it aloud.
+
+**Significance:** The prosecution peaks at the judge herself, not the policy — which is why Kuntī's reply must first clear her own mind before it defends the plan.
+
+## 1.176.15–18 — Kuntī's Defense: the Requital Never Lost [Saṃbhavaparva]
+
+Kuntī's defense refuses both charges at once — no distress owed, no weakness of intellect (1.176.15–16) — and replaces them with an ethic of requital measured in multiples (1.176.17–18).
+
+> युधिष्ठिर न संतापस्त्वया कार्यो वृकोदरे। न चायं बुद्धिदौर्बल्याद्यवसायः कृतो मया ॥ १५ ॥
+
+**Translation:** Kuntī said: Yudhiṣṭhira, you must feel no distress on Vṛkodara's account; nor have I formed this resolve out of weakness of intellect.
+
+**What happens:** She rejects both premises: no distress is owed to Vṛkodara, and no weak-mindedness produced the resolve.
+
+**Word-by-word:** युधिष्ठिर न संतापस्त्वया कार्यो वृकोदरे ("Yudhiṣṭhira, no distress (santāpa) need be made by you over Vṛkodara") · न चायं बुद्धिदौर्बल्याद्यवसायः कृतो मया ("nor is this resolve (vyavasāya) of mine made from weakness of intellect (buddhi-daurbalya)").
+
+> न च शोकेन बुद्दधिः सा विलुप्ता गतचेतसः। इह विप्रस्य भवने वयं पुत्र सुखोषिताः। अज्ञाता धार्तराष्ट्राणां सत्कृता वीतमन्यवः ॥ १६ ॥
+
+**Translation:** Nor has my intellect been clouded by grief, losing its sense. Here in this Brāhmaṇa's house we have dwelt happily, O son, unknown to the sons of Dhṛtarāṣṭra, honored, and free from anger.
+
+**What happens:** Grief has not clouded her mind; the household's happiness — honored, anonymous, unangered — is the fact she is weighing.
+
+**Word-by-word:** न च शोकेन बुद्दधिः सा विलुप्ता गतचेतसः ("nor has that mind been lost by grief, gone from sense") · इह विप्रस्य भवने वयं पुत्र सुखोषिताः ("here in the brāhmaṇa's house we have dwelt happily, O son") · अज्ञाता धार्तराष्ट्राणां सत्कृता वीतमन्यवः ("unknown to Dhṛtarāṣṭra's sons, honored, with anger departed (vīta-manyavaḥ)").
+
+> तस्य प्रतिक्रिया पार्थ मयेयं प्रसमीक्षिता। एतावानेव पुरुषः कृतं यस्मिन्न नझ्यति ॥ १७ ॥
+
+**Translation:** I have carefully considered this requital for him, O Pārtha: a true person is measured by this alone—that a good deed done to him is never lost.
+
+**What happens:** The defense turns from feeling to ethics: requital has been weighed, and the measure of a person is that a kindness done to him is never lost.
+
+**Word-by-word:** तस्य प्रतिक्रिया पार्थ मयेयं प्रसमीक्षिता ("this requital (pratikriyā) of him has been well-considered by me, O Pārtha") · एतावानेव पुरुषः कृतं यस्मिन्न नझ्यति ("a person is just so much: one in whom a good deed (kṛta) is not lost").
+
+> यावच्च कुर्यादन्योऽस्य कुर्याद्धहुगुणं ततः। ब्राह्मणार्थे महान्धर्मों जानामीत्थं वृकोदरे ॥ १८ ॥
+
+**Translation:** Whatever another may do for one, one should repay many times over. In a Brāhmaṇa's cause lies great dharma—thus I know of Vṛkodara.
+
+**What happens:** The maxim gains its multiplier — repay many times over — and its field: great dharma lives in the brāhmaṇa's cause.
+
+**Word-by-word:** यावच्च कुर्यादन्योऽस्य कुर्याद्धहुगुणं ततः ("whatever another does for him, he should do many times over") · ब्राह्मणार्थे महान्धर्मों जानामीत्थं वृकोदरे ("in the brāhmaṇa's cause is great dharma — thus I know of Vṛkodara").
+
+**Imagery, sound & craft:** Rebuttal in mirror-form: to "sorrow-clouded" she answers "not grief"; to "abandonment" she answers "requital" — the same facts re-keyed to a different virtue.
+
+**The human moment:** Gratitude remembered in domestic detail — happy dwelling, honor, no anger — as the ground on which a son may be spent.
+
+**Significance:** The block's ethical center: a person is measured by never losing a kindness, and repayment runs at many-fold — an epic-scale version of debt-accounting.
+
+## 1.176.19–20 — Hiḍimba-Proved Confidence; Ten-Thousand-Elephant Arms [Saṃbhavaparva]
+
+The defense closes on evidence, not sentiment: two deliverances already witnessed (1.176.19), and one hyperbole that is also a memory of Vāraṇāvata (1.176.20).
+
+> दष्या भीमस्य विक्रान्तं तदा जतुगृहे महत्। हिडिम्बस्य वधाच्चैवं विश्वासो मे वृकोदरे ॥ १९ ॥
+
+**Translation:** Having beheld Bhīma's mighty prowess back at the House of Lac, and through the slaying of Hiḍimba, my confidence in Vṛkodara is complete.
+
+**What happens:** Her faith is itemized: she saw the lac-house deliverance and the slaying of Hiḍimba; hence her complete confidence.
+
+**Word-by-word:** दष्या भीमस्य विक्रान्तं तदा जतुगृहे महत् ("having seen Bhīma's great prowess then at the house of lac") · हिडिम्बस्य वधाच्चैवं विश्वासो मे वृकोदरे ("and from the slaying of Hiḍimba, thus my confidence (viśvāsa) in Vṛkodara").
+
+> बाह्लोर्बलं हि भीमस्य नागायुतसमं महत्। येन यूयं गजप्रख्या निर्व्यूंढा वारणावतात् ॥ २० ॥
+
+**Translation:** For Bhīma's arm-strength is vast, equal to ten thousand elephants—by which you, elephant-like heroes, were carried safely out of Vāraṇāvata.
+
+**What happens:** The final proof is the elephant-scale hyperbole — and the memory it measures: the night he carried them all out of Vāraṇāvata.
+
+**Word-by-word:** बाह्लोर्बलं हि भीमस्य नागायुतसमं महत् ("Bhīma's arm-strength (bāhu-bala) is great, equal to ten thousand elephants (nāgāyuta-sama)") · येन यूयं गजप्रख्या निर्व्यूंढा वारणावतात् ("by which you elephant-renowned ones were carried out of Vāraṇāvata").
+
+**Imagery, sound & craft:** Proof by inventory again — two witnessed deliverances (lac-house, Hiḍimba) and one zoological hyperbole (ten thousand elephants).
+
+**The human moment:** A mother's confidence voiced as memory: she has seen this son save them before, and remembers being carried.
+
+**Significance:** The defense closes the loop to the arc's start: the escape from Vāraṇāvata is the very reason she can wager Bhīma at Ekacakra.
+
+## Story Analysis
+
+The block is a trial held before the crime. Its architecture is judicial from the first line: discovery (a brother's face read like a document), interrogation in private, the charge laid (1.176.5), the sanction disclosed, a formal prosecution (harsh-reckless-impossible, contrary to world and Veda, resolved on what judgment?), a structured defense (no distress owed, no grief in the mind, requital considered), and closing evidence. Yudhiṣṭhira prosecutes in the name of dharma — the righteous never praise a son's abandonment — and loses to a mother who claims the same dharma: great dharma lives in the brāhmaṇa's cause. Neither side is wrong; the scene's power comes from staging a collision between two valid dharmas — the integrity of the family's one indispensable man against the sanctity of the debt owed a host — and letting a mother's evidence settle it.
+
+The pivot is Kuntī's first speech. Yudhiṣṭhira's question is an either/or — done with your consent, or of his own accord? — and her answer, at my very bidding, refuses both horns: the deed is a command, and commands are a third category that neither self-will nor permission covers. That single reframe transfers moral agency from son to mother and turns everything after it into her deliberation; the arc's real wagerer is Kuntī, not Bhīma. It also quietly demotes the vow that opened the adhyāya: Bhīma's oath becomes, retroactively, an execution of his mother's policy.
+
+The central irony runs on a double ledger. The same man is priced twice in Yudhiṣṭhira's litany — as the family's bedding and as the enemy's insomnia — which is to say his strength is already spoken for twice, and the mother now proposes a third lien: one open day of Baka's tribute. Her ethic makes the sacrifice read as investment: a kindness done to a true person is never lost, and repayment is owed at many-fold. The audacity of the block is that this accounting is probably correct — the epic's later history honors her arithmetic — so the reader watches dharma argue with dharma and suspects, uneasily, that the mother has the better lawyer.
+
+## The Arc, Scene by Scene
+
+1. **1.176.1–3 — The beaming return.** Brothers come home with alms to find Bhīma radiant; Yudhiṣṭhira alone diagnoses battle-hunger from his face.
+2. **1.176.4–5 — The private inquiry.** He sits with Kuntī apart and asks the governing question: consent, or his own accord?
+3. **1.176.6–7 — The sanction.** Kuntī answers with ownership: at her bidding, a great deed for the brāhmaṇa and the city — Baka's tribute for one open day.
+4. **1.176.8–11 — The prosecution opens.** Harsh, reckless, impossible; no son abandoned for another's; the litany of reliances begins — our bedding, their insomnia.
+5. **1.176.12–14 — The litany and the question.** Lac-house, Purocana, the earth counted won; then the turn: on what judgment, and is your mind clouded?
+6. **1.176.15–18 — The defense.** No distress owed, no weak intellect, no grief; requital weighed; the maxim of the kindness never lost, repaid many-fold, dharma in the brāhmaṇa's cause.
+7. **1.176.19–20 — The proofs.** Two witnessed deliverances (lac-house, Hiḍimba) and the ten-thousand-elephant arms that carried them from Vāraṇāvata.
+
+## Character studies
+
+- **Yudhiṣṭhira (1.176.2–14):** the reader of faces who becomes the family's counsel for the defense-of-Bhīma; his protest is meticulous dharma-bookkeeping, and its vulnerability is that it mistakes a mother's command for a lapse of judgment.
+- **Kuntī (1.176.6–7, 15–20):** the auditor of gratitude; she answers an either/or with a command, clears her own mind first, and defends the deed with an arithmetic (kindness never lost; repayment many-fold) plus a file of precedents.
+- **Bhīma (1.176.1–3, 19–20):** the absent principal — present only as a brimming face walking out the door and as an inventory of arms; the block measures him in how others rest and how enemies cannot.
+- **Duryodhana and Śakuni (1.176.11):** characterized by a single symptom — sleeplessness over Bhīma's prowess; the enemy enters the scene only as insomniacs in absentia.
+
+## Themes
+
+- **Dharma arguing with dharma:** son-protection (1.176.8–9) against brāhmaṇa-service and requital (1.176.6, 17–18) — both sides cite the same law and neither is mocked.
+- **Requital as arithmetic:** gratitude is codified — a good deed never lost, repayment at many-fold — making moral life legible as debt and credit.
+- **Consent, command, and maternal agency:** the either/or of consent or self-will dissolved by "at my very bidding" — command as a third moral category.
+- **Strength as domestic fact:** Bhīma's prowess appears as bedding, insomnia, and carriage out of Vāraṇāvata — power measured by how others sleep.
+
+## What Comes Next
+
+Kuntī's speech is unfinished: the continuation (1.176.21–30) adds the birth-omen — the infant who slipped from her lap and shattered a mountain crag — denies greed, ignorance, and delusion as motives, promises both ends accomplished (repayment and dharma), and climbs a varṇa ladder of merit from brāhmaṇa-aid through kṣatriya, vaiśya, and śūdra, closing with Vyāsa's own authority for the doctrine. Meanwhile Bhīma is already on the road to the grove where the tribute — and Baka — wait for their single open day.
+
+---
+
+### Recension Note
+
+Devanāgarī quotes are the store cells verbatim (store176.txt), print and OCR artifacts included: दृष्ट्रा (1.176.2, for dṛṣṭvā), जतुगृहाद्धयम् (1.176.12), क्षु्ैर (1.176.10), कचिन्नु दुःखर्बुद्धिस्ते (1.176.14), बुद्दधिः (1.176.16), नझ्यति (1.176.17), कुर्याद्धहुगुणं (1.176.18), दष्या (1.176.19), बाह्लोर्बलं and निर्व्यूंढा (1.176.20). No correction is applied inside quotes. BORI divergence placards in this range: 1.176.2 = BORI CE 1.150.1; 1.176.3 = Kumbhakonam Vulgate only. The formula correspondence नझ्यति (1.176.17) ↔ नश्यति and कुर्याद्धहुगुणं (1.176.18) ↔ कुर्यादभ्यधिकं is attested verbatim at 1.171.29 (see Pipeline Note resonance probe).
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.176.1–20)
+
+- Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8).
+- Census: missing_en=[] missing_sk=[1] mismatch_vs_store=[] gloss_mismatch=[].
+- Gap disclosure: 1.176.1 missing_sk=[1] — KM page-boundary slice-marker gap; store cell verified complete vs EN and quoted verbatim ("missing_sk=[1] KM page-boundary slice-marker gap — store cell verified vs EN and quoted").
+- Store anomaly: 1.176.5 SK cell repeats 1.176.1's text with renumbered ॥ ५ ॥ — the KM page boundary at this verse captured the adhyāya title-block (॥ श्रीमन्महाभारते आदिपर्व – चैत्ररथपर्व ॥ ॥ १७६तमः अध्यायः – युधिष्ठिरचिन्ता कुन्त्या धर्मोपदेशश्च ॥ followed by ## वैशंपायन उवाच।) plus a v1-repeat; the store normalization stripped the title-block and kept the repeated text. Kept verbatim per store-authoritative rule; EN v5 (the consent question) is carried as translated. Census did not flag it (missing_sk=[1] only).
+- Extract EN lines for 1.176.2, 3, 7, 16, 18 carry leading "- " print bullets; stripped as OCR artifacts — translation text otherwise verbatim; gloss parentheticals stripped per header rule.
+- **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:** (sana_query probes on parva 1, topk 5; only genuinely resonant hits recorded):
+  - 1.176.17–18 (a good deed done to him is never lost; repay many times over) ↔ 1.171.29 (एतावान्पुरुषस्तात कृतं यस्मिन्न नश्यति। यावच्च कुर्यादन्योऽस्य कुर्यादभ्यधिकं ततः) — verbatim maxim repetition (KM print drift: नझ्यति/कुर्याद्धहुगुणं here vs नश्यति/कुर्यादभ्यधिकं there).
+  - 1.176.8 (the righteous never praise the abandonment of a son) ↔ 1.29.23 (तस्माद्धिभागं भ्रातृणां न प्रशंसन्ति साधवः, Supratīka's brother-division) — formula echo (sādhavaḥ-censure).
+  - 1.176.15 (you must feel no distress) ↔ 1.54.24 (न सन्तापस्त्वया कार्यः, Āstīka pacifying Vāsuki) — formula echo (santāpa-pacification).
+  - 1.176.20 (arms equal to ten thousand elephants) ↔ 1.115.12 (नागायुतसमप्राणो, Janamejaya birth-prophecy) — hyperbole formula (nāgāyuta-sama).
+  - Remaining top-k in all three probes: non-resonant filler (parvan-list and serpent-name lexical matches); none recorded.

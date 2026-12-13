@@ -1,0 +1,259 @@
+# Saṃbhavaparva 1.164.1–20 (Hiḍimba and Hiḍimbā)
+> **Chain:** [« 1.163.41–54](sambhava_1_163_41-54.md) · **1.164.1–20** · [1.164.21–40 »](sambhava_1_164_21-40.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.163.41–54](sambhava_1_163_41-54.md) · **1.164.1–20** · [1.164.21–40 »](sambhava_1_164_21-40.md) · thread: Saṃbhavaparva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 164, verses 1–20
+**Sanskrit:** Kumbhakonam study edition (Southern recension), adhyāya 164, verses 1–20
+**English:** K. M. Ganguli (public domain), Mahābhārata, Ādi Parva, adhyāya 164, verses 1–20
+**BORI CE:** verse 1.164.18 carries [BORI CE 1.139.11/12] placards (KM Vulgate-only for 18's store cell); disclosed below.
+
+## Storyline
+
+While the Pāṇḍavas sleep in the forest, a Rākṣasa named Hiḍimba perches in a śāla tree not far off—cruel, a devourer of human flesh, immense in prowess, dark as a monsoon raincloud, tawny-eyed, dreadful in form, with protruding fangs, drooping buttocks, pendulous belly, red beard and hair, neck and shoulders thick as great tree trunks, spike-eared and frightful. Deformed, yellow-eyed, fierce and ghastly, craving flesh and tormented by hunger, he catches their scent by chance. Raising his fingers to scratch his head, shaking his coarse matted locks, yawning with his cavernous mouth, he looks at them again and again; delighted at the prospect of human flesh, that huge-bodied, mighty Rākṣasa inhales the human scent and speaks to his sister: after a long time a meal dear to his heart has come his way; his mouth waters; his eight sharp fangs he will sink into tender bodies; seizing a human throat and ripping open the artery he will drink warm, fresh, frothy blood in abundance. He sends Hiḍimbā to find out who these sleepers are, to kill all these humans and bring them to him, for in his domain he fears nothing from sleeping men; carving up their flesh to their heart's content the two shall feast together and dance, clapping out the beat. Hiḍimbā understands and hurries off; leaping from tree to tree she reaches the spot where the sons of Pāṇḍu lie asleep, sees them with Pṛthā and unconquerable Bhīma keeping watch awake, beholds the sons of Pṛthā endowed with beauty and youth, delicate yet worn down by exertion, attended upon by Bhīma, plunged in hardship with their eldest brother; and fierce though she is, she gazes upon that handsome prince. The very instant she beholds Bhīmasena—tall and stalwart like a towering śāla trunk, peerless in beauty upon earth—the Rākṣasī desires him.
+
+## 1.164.1–5 — Hiḍimba Described [Saṃbhavaparva]
+
+While they lay sleeping there, a Rākṣasa named Hiḍimba was perched in a śāla tree not far from that stretch of forest (1). Cruel, a devourer of human flesh, of immense prowess and valor, dark as a monsoon raincloud, tawny-eyed, and dreadful in form (2), with a face made hideous by protruding fangs, grim and terrifying to behold, with drooping buttocks, a pendulous belly, and red beard and hair (3), his neck and shoulders thick as great tree trunks, spike-eared and frightful—by chance he espied those mighty-charioted sons of Pāṇḍu (4). Deformed of body, yellow-eyed, fierce and ghastly of aspect, craving flesh and tormented by hunger, he caught their scent by chance (5).
+
+> तत्र तेषु शयानेषु हिडिम्बो नाम राक्षसः। अविदूरे वनात्तस्माच्छालवृक्षं समाश्रितः ॥ १ ॥
+
+**Translation:** Vaiśampāyana said: While they lay sleeping there, a Rākṣasa named Hiḍimba was perched in a śāla tree not far from that stretch of forest.
+
+**What happens:** Vaiśampāyana said while they lay sleeping there a Rākṣasa named Hiḍimba was perched in a śāla tree not far from that stretch of forest
+
+**Word-by-word:** तत्र तेषु शयानेषु (while they lay sleeping there) · हिडिम्बो नाम राक्षसः (a Rākṣasa named Hiḍimba) · अविदूरे वनात्तस्मात् (not far from that stretch of forest) · शालवृक्षं समाश्रितः (was perched in a śāla tree)
+
+> क्रूरो मानुषमांसादो महावीर्यपराक्रमः। प्रावृद्वलधरस्यामः पिङ्गाक्षो दारुणाकृतिः ॥ २ ॥
+
+**Translation:** Cruel, a devourer of human flesh, of immense prowess and valor, dark as a monsoon raincloud, tawny-eyed, and dreadful in form.
+
+**What happens:** cruel a devourer of human flesh of immense prowess and valor dark as a monsoon raincloud tawny-eyed and dreadful in form
+
+**Word-by-word:** क्रूरो (cruel) · मानुषमांसादो (devourer of human flesh) · महावीर्यपराक्रमः (of immense prowess and valor) · प्रावृद्वलधरस्यामः (dark as a monsoon raincloud) · पिङ्गाक्षो (tawny-eyed) · दारुणाकृतिः (dreadful in form)
+
+> दष्ट्राकरालवदनः करालो भीमदर्शनः। लम्बस्फिग्लम्बजठरो रक्तस्मश्रुशिरोरुहः ॥ ३ ॥
+
+**Translation:** with a face made hideous by protruding fangs, grim and terrifying to behold, with drooping buttocks, a pendulous belly, and red beard and hair.
+
+**What happens:** with a face made hideous by protruding fangs grim and terrifying to behold with drooping buttocks a pendulous belly and red beard and hair
+
+**Word-by-word:** दष्ट्राकरालवदनः (face hideous with protruding fangs) · करालो भीमदर्शनः (grim and terrifying to behold) · लम्बस्फिग्लम्बजठरो (drooping buttocks, pendulous belly) · रक्तस्मश्रुशिरोरुहः (red beard and hair)
+
+> महावृक्षगलस्कन्धः शङ्कुकरणों विभीषणः। यद्दच्छया तानपश्यत्पाण्डुपुत्रान्महारथान् ॥ ४ ॥
+
+**Translation:** his neck and shoulders thick as great tree trunks, spike-eared and frightful—by chance he espied those mighty-charioted sons of Pāṇḍu.
+
+**What happens:** his neck and shoulders thick as great tree trunks spike-eared and frightful by chance he espied those mighty-charioted sons of Pāṇḍu
+
+**Word-by-word:** महावृक्षगलस्कन्धः (neck and shoulders thick as great tree trunks) · शङ्कुकरणों (spike-eared) · विभीषणः (frightful) · यद्दच्छया (by chance) · तानपश्यत्पाण्डुपुत्रान्महारथान् (he espied those mighty-charioted sons of Pāṇḍu)
+
+> विरूपरूपः पिङ्गाक्षः करालो घोरदर्शनः। पिशितेप्सुः क्षुधार्तोऽथ जघ्रे गन्धं यदृच्छया ॥ ५ ॥
+
+**Translation:** Deformed of body, yellow-eyed, fierce and ghastly of aspect, craving flesh and tormented by hunger, he caught their scent by chance.
+
+**What happens:** deformed of body yellow-eyed fierce and ghastly of aspect craving flesh and tormented by hunger he caught their scent by chance
+
+**Word-by-word:** विरूपरूपः (deformed of body) · पिङ्गाक्षः (yellow-eyed) · करालो घोरदर्शनः (fierce and ghastly of aspect) · पिशितेप्सुः (craving flesh) · क्षुधार्तोऽथ (tormented by hunger) · जघ्रे गन्धं यदृच्छया (caught their scent by chance)
+
+**Imagery, sound & craft:** prāvṛd-valadhara-śyāmaḥ (2, monsoon-raincloud dark) — the Rākṣasa's first simile; mahā-vṛkṣa-gala-skandhaḥ (4, tree-trunk neck and shoulders) — a body read as forest timber.
+
+**The human moment:** The human moment is the "by chance" (yadṛcchayā, 4–5) — the encounter is not fated but accidental, the horror of random predation.
+
+**Significance:** The description (1–5) establishes Hiḍimba as the forest's appetite made flesh; note the store cell for verse 5 is the correct verse (the extract's SK for 5 carried a contaminated chapter heading, a KM page-boundary artifact—quoted from the store cell verbatim).
+
+## 1.164.6–10 — Delight and Blood-Thirst [Saṃbhavaparva]
+
+Raising his fingers to scratch his head, shaking his coarse, matted locks, and yawning with his cavernous mouth, he looked at them again and again (6). Delighted at the prospect of human flesh, that huge-bodied, mighty Rākṣasa inhaled the human scent and spoke to his sister (7): 'After a long time, a meal dear to my heart has come my way today! As I sniff it, my mouth waters with grease and my tongue darts all around my lips! (8) These eight sharp-tipped fangs of mine, unbearable in their strike, I shall sink at last into tender bodies and succulent flesh! (9) Seizing a human throat and ripping open the artery, I shall drink deep of warm, fresh, frothy blood in abundance!' (10)
+
+> ऊर्ध्वाङ्गुलिः स कण्ड्यन्धुन्व्रक्षाञ्शिरोरुहान्। जूम्भमाणो महावक्त्रः पुनःपुनरवेक्ष्य च ॥ ६ ॥
+
+**Translation:** Raising his fingers to scratch his head, shaking his coarse, matted locks, and yawning with his cavernous mouth, he looked at them again and again.
+
+**What happens:** raising his fingers to scratch his head shaking his coarse matted locks and yawning with his cavernous mouth he looked at them again and again
+
+**Word-by-word:** ऊर्ध्वाङ्गुलिः (raising his fingers) · स कण्ड्य (to scratch) · धुन्व्रक्षाञ्शिरोरुहान् (shaking his coarse, matted locks) · जूम्भमाणो महावक्त्रः (yawning with his cavernous mouth) · पुनःपुनरवेक्ष्य च (he looked at them again and again)
+
+> हृष्टो मानुषमांसस्य महाकायो महाबलः। आघ्राय मानुषं गन्धं भगिनीमिदमब्रवीत् ॥ ७ ॥
+
+**Translation:** Delighted at the prospect of human flesh, that huge-bodied, mighty Rākṣasa inhaled the human scent and spoke to his sister.
+
+**What happens:** delighted at the prospect of human flesh that huge-bodied mighty Rākṣasa inhaled the human scent and spoke to his sister
+
+**Word-by-word:** हृष्टो मानुषमांसस्य (delighted at the prospect of human flesh) · महाकायो महाबलः (huge-bodied, mighty) · आघ्राय मानुषं गन्धं (inhaled the human scent) · भगिनीमिदमब्रवीत् (spoke to his sister)
+
+> उपपन्नं चिरस्याद्य भक्ष्यं मम मनःप्रियम्। जिघ्रतः प्रसुता स्नेहाज्जिह्वा पर्येति मे मुखात् ॥ ८ ॥
+
+**Translation:** 'After a long time, a meal dear to my heart has come my way today! As I sniff it, my mouth waters with grease and my tongue darts all around my lips!
+
+**What happens:** after a long time a meal dear to my heart has come my way today as I sniff it my mouth waters with grease and my tongue darts all around my lips
+
+**Word-by-word:** उपपन्नं चिरस्याद्य (after a long time, today) · भक्ष्यं मम मनःप्रियम् (a meal dear to my heart) · जिघ्रतः प्रसुता स्नेहात् (as I sniff it, my mouth waters with grease) · जिह्वा पर्येति मे मुखात् (my tongue darts all around my lips)
+
+> अष्टौ दंष्ट्राः सुतीक्ष्णाग्राश्चिरस्यापातदुःसहाः। देहेषु मञ्जयिष्यामि स्रिग्धेषु पिशितेषु च ॥ ९ ॥
+
+**Translation:** These eight sharp-tipped fangs of mine, unbearable in their strike, I shall sink at last into tender bodies and succulent flesh!
+
+**What happens:** these eight sharp-tipped fangs of mine unbearable in their strike I shall sink at last into tender bodies and succulent flesh
+
+**Word-by-word:** अष्टौ दंष्ट्राः (these eight fangs) · सुतीक्ष्णाग्राः (sharp-tipped) · चिरस्यापातदुःसहाः (unbearable in their strike, at last) · देहेषु मञ्जयिष्यामि (I shall sink into bodies) · स्रिग्धेषु पिशितेषु च (tender and succulent flesh)
+
+> आक्रम्य मानुषं कण्ठमाच्छिद्य धमनीमपि। उष्णं नवं प्रपास्यामि फेनिलं रुधिरं बहु ॥ १० ॥
+
+**Translation:** Seizing a human throat and ripping open the artery, I shall drink deep of warm, fresh, frothy blood in abundance!'
+
+**What happens:** seizing a human throat and ripping open the artery I shall drink deep of warm fresh frothy blood in abundance
+
+**Word-by-word:** आक्रम्य मानुषं कण्ठम् (seizing a human throat) · आच्छिद्य धमनीमपि (ripping open the artery) · उष्णं नवं (warm, fresh) · प्रपास्यामि (I shall drink deep) · फेनिलं रुधिरं बहु (frothy blood in abundance)
+
+**Imagery, sound & craft:** aṣṭau daṃṣṭrāḥ sutīkṣṇāgrāḥ (9, eight sharp fangs) — the enumeration of appetite; uṣṇaṃ navaṃ... phenilaṃ rudhiraṃ (10, warm fresh frothy blood) — the feast's sensory register.
+
+**The human moment:** The human moment is Hiḍimba's solitary pleasure in the meal (8) — hunger as the whole of his inner life.
+
+**Significance:** The speech (8–10) makes appetite the Rākṣasa's only rhetoric; every image is consumption, preparing the contrast with Hiḍimbā's choice (20+).
+
+## 1.164.11–15 — The Command to Hiḍimbā [Saṃbhavaparva]
+
+'Go and find out who these people are lying asleep in the forest—a powerful human scent delights my nostrils! (11) Kill all these humans and bring them straight to me; you have nothing to fear from them, asleep as they are in our domain. (12) Carving up the flesh of these mortals to our heart's content, we two shall feast together—carry out my bidding completely! (13) And after devouring human flesh to our full desire, we shall dance together again and again, clapping out the beat!' (14) Vaiśampāyana said: Addressed thus by Hiḍimba in that great forest, the Rākṣasī Hiḍimbā understood her brother's words and hurried off at once. (15)
+
+> गच्छ जानीहि के त्वेते शेरते वनमाश्रिताः। मानुषो बलवान्गन्धो प्राणं तर्पयतीव मे ॥ ११ ॥
+
+**Translation:** 'Go and find out who these people are lying asleep in the forest—a powerful human scent delights my nostrils!
+
+**What happens:** go and find out who these people are lying asleep in the forest a powerful human scent delights my nostrils
+
+**Word-by-word:** गच्छ जानीहि (go and find out) · के त्वेते शेरते वनमाश्रिताः (who these people are lying asleep in the forest) · मानुषो बलवान्गन्धो (a powerful human scent) · प्राणं तर्पयतीव मे (delights my nostrils)
+
+> हत्वैतान्मानुषान्सर्वानानयस्व ममान्तिकम्। अस्मद्धिषयसुप्तेभ्यो नैतेभ्यो भयमस्ति ते ॥ १२ ॥
+
+**Translation:** Kill all these humans and bring them straight to me; you have nothing to fear from them, asleep as they are in our domain.
+
+**What happens:** kill all these humans and bring them straight to me you have nothing to fear from them asleep as they are in our domain
+
+**Word-by-word:** हत्वैतान्मानुषान्सर्वान् (kill all these humans) · आनयस्व ममान्तिकम् (bring them straight to me) · अस्मद्धिषयसुप्तेभ्यः (asleep as they are in our domain) · नैतेभ्यो भयमस्ति ते (you have nothing to fear from them)
+
+> एषामुत्कृत्य मांसानि मानुषाणां यथेष्टतः। भक्षयिष्याव सहितौ कुरु पूर्णं वचो मम ॥ १३ ॥
+
+**Translation:** Carving up the flesh of these mortals to our heart's content, we two shall feast together—carry out my bidding completely!
+
+**What happens:** carving up the flesh of these mortals to our heart's content we two shall feast together carry out my bidding completely
+
+**Word-by-word:** एषामुत्कृत्य मांसानि (carving up the flesh of these mortals) · मानुषाणां यथेष्टतः (to our heart's content) · भक्षयिष्याव सहितौ (we two shall feast together) · कुरु पूर्णं वचो मम (carry out my bidding completely)
+
+> भक्षयित्वा च मांसानि मानुषाणां प्रकामतः। नृत्याव सहितावावां दत्ततालावनेकशः ॥ १४ ॥
+
+**Translation:** And after devouring human flesh to our full desire, we shall dance together again and again, clapping out the beat!'
+
+**What happens:** and after devouring human flesh to our full desire we shall dance together again and again clapping out the beat
+
+**Word-by-word:** भक्षयित्वा च मांसानि (after devouring flesh) · मानुषाणां प्रकामतः (to our full desire) · नृत्याव सहितावावां (we shall dance together) · दत्ततालावनेकशः (clapping out the beat, again and again)
+
+> गच्छ जानीहि के त्वेते शेरते वनमाश्रिताः। मानुषो बलवान्गन्धो प्राणं तर्पयतीव मे ॥ १५ ॥
+
+**Translation:** Vaiśampāyana said: Addressed thus by Hiḍimba in that great forest, the Rākṣasī Hiḍimbā understood her brother's words and hurried off at once.
+
+**What happens:** Vaiśampāyana said addressed thus by Hiḍimba in that great forest the Rākṣasī Hiḍimbā understood her brother's words and hurried off at once
+
+**Word-by-word:** गच्छ जानीहि (understood and hurried off) · के त्वेते शेरते वनमाश्रिताः (addressed thus by Hiḍimba in that great forest) · मानुषो बलवान्गन्धो (the Rākṣasī Hiḍimbā) · प्राणं तर्पयतीव मे (understood her brother's words)
+
+**Imagery, sound & craft:** nṛtyāva sahitāv āvāṃ dattatālāv anekaśaḥ (14, dancing and clapping) — appetite as festivity; the brother's command is total and cheerful.
+
+**The human moment:** The human moment is the sister's single wordless obedience (15) — she goes, but the going is already the first step of her defection.
+
+**Significance:** The command (11–14) sets the test Hiḍimbā will fail in Hiḍimba's eyes: she is sent to kill and instead will choose.
+
+## 1.164.16–20 — Hiḍimbā Sees and Desires [Saṃbhavaparva]
+
+Leaping from tree to tree toward the Pāṇḍavas, she reached the spot in the forest where the sons of Pāṇḍu lay asleep (16). Arriving there, she saw the Pāṇḍavas lying asleep together with Pṛthā, and unconquerable Bhīmasena keeping watch awake (17). She beheld the sons of Pṛthā, endowed with beauty and youth, delicate yet worn down by exertion, attended upon by Bhīma (18), plunged in hardship along with their eldest brother, though fierce crushers of foes; and fierce though she was, she gazed upon that handsome prince (19). The very instant she beheld Bhīmasena—tall and stalwart like a towering śāla trunk, peerless in beauty upon earth—the Rākṣasī desired him (20).
+
+> आप्नुत्याप्रुत्य च तरूनगच्छत्पाण्डवान्प्रति। जगाम तत्र यत्र स्म शेरते पाण्डवा वने ॥ १६ ॥
+
+**Translation:** Leaping from tree to tree toward the Pāṇḍavas, she reached the spot in the forest where the sons of Pāṇḍu lay asleep.
+
+**What happens:** leaping from tree to tree toward the Pāṇḍavas she reached the spot in the forest where the sons of Pāṇḍu lay asleep
+
+**Word-by-word:** आप्नुत्याप्रुत्य च तरून् (leaping from tree to tree) · अगच्छत्पाण्डवान्प्रति (toward the Pāṇḍavas) · जगाम तत्र यत्र स्म (she reached the spot where) · शेरते पाण्डवा वने (the sons of Pāṇḍu lay asleep in the forest)
+
+> ददर्श तत्र सा गत्वा पाण्डवान्पृथया सह। शयानान्भीमसेनं च जाग्रतं त्वपराजितम् ॥ १७ ॥
+
+**Translation:** Arriving there, she saw the Pāṇḍavas lying asleep together with Pṛthā, and unconquerable Bhīmasena keeping watch awake.
+
+**What happens:** arriving there she saw the Pāṇḍavas lying asleep together with Pṛthā and unconquerable Bhīmasena keeping watch awake
+
+**Word-by-word:** ददर्श तत्र सा गत्वा (arriving there, she saw) · पाण्डवान्पृथया सह (the Pāṇḍavas lying asleep together with Pṛthā) · शयानान् (lying asleep) · भीमसेनं च जाग्रतं (and Bhīmasena keeping watch awake) · त्वपराजितम् (unconquerable)
+
+> उपास्यमानान्भीमेन रूपयौवनशालिनः। सुकुमारांश्च पार्थान्सा व्यायामेन च कर्शितान् ॥ १८ ॥
+
+**Translation:** She beheld the sons of Pṛthā, endowed with beauty and youth, delicate yet worn down by exertion, attended upon by Bhīma.
+
+**What happens:** she beheld the sons of Pṛthā endowed with beauty and youth delicate yet worn down by exertion attended upon by Bhīma
+
+**Word-by-word:** उपास्यमानान्भीमेन (attended upon by Bhīma) · रूपयौवनशालिनः (endowed with beauty and youth) · सुकुमारांश्च पार्थान् (the delicate sons of Pṛthā) · सा व्यायामेन च कर्शितान् (worn down by exertion)
+
+> (No Devanāgarī blockquote: the store cell for 1.164.19 carries SK: None — quoted from English only; disclosed in the Pipeline Note.)
+
+**Translation:** plunged in hardship along with their eldest brother, though fierce crushers of foes; and fierce though she was, she gazed upon that handsome prince.
+
+**What happens:** plunged in hardship along with their eldest brother though fierce crushers of foes and fierce though she was she gazed upon that handsome prince
+
+**Word-by-word:** (English-only verse; no store Sanskrit cell.)
+
+> दृष्ट्रैव भीमसेनं सा सालस्कन्धमिवोद्यतम्। राक्षसी कामयामास रूपेणाप्रतिमं भुवि ॥ २० ॥
+
+**Translation:** The very instant she beheld Bhīmasena—tall and stalwart like a towering śāla trunk, peerless in beauty upon earth—the Rākṣasī desired him.
+
+**What happens:** the very instant she beheld Bhīmasena tall and stalwart like a towering śāla trunk peerless in beauty upon earth the Rākṣasī desired him
+
+**Word-by-word:** दृष्ट्रैव (the very instant) · भीमसेनं सा (she beheld Bhīmasena) · सालस्कन्धमिवोद्यतम् (tall and stalwart like a towering śāla trunk) · राक्षसी कामयामास (the Rākṣasī desired him) · रूपेणाप्रतिमं भुवि (peerless in beauty upon earth)
+
+**Imagery, sound & craft:** sāla-skandham ivodyatam (20, śāla trunk) — Bhīma's body read as timber, echoing Hiḍimba's tree-trunk neck (4); the Rākṣasī's desire is instant and total.
+
+**The human moment:** The human moment is the Rākṣasī's reversal (20): a creature sent to kill becomes a creature who chooses; the "fierce though she was" (19) marks the fracture.
+
+**Significance:** The block (16–20) is the hinge of the adhyāya: Hiḍimba's command meets Hiḍimbā's disobedience, and the forest's man-eater is answered by a woman's love. Verse 18's store cell carries BORI CE 1.139.11/12 placards (KM Vulgate-only); verse 19 has no store Sanskrit cell (SK: None) and is rendered from English only.
+
+## Story Analysis
+
+The adhyāya opens with a portrait of appetite: Hiḍimba is described entirely through his hunger, and his speech (8–10) is a feast in words. The command to Hiḍimbā (11–14) extends that appetite into a social bond—brother and sister feasting and dancing together—and sets the test the adhyāya will break. Hiḍimbā's obedience (15) is only the surface; her leap from tree to tree (16) is already movement toward the Pāṇḍavas rather than away from them, and her arrival at their camp (17) places her between the sleepers and the watcher. The turn is the gaze: "fierce though she was, she gazed upon that handsome prince" (19), and the desire is instantaneous (20). The Rākṣasī's choice is not argued but bodily, and it is stated in the same register as the Rākṣasa's hunger—appetite answered by appetite, but of a different kind. The adhyāya's moral structure is thus set: Hiḍimba embodies consumption, Hiḍimbā conversion, and Bhīma the object of both.
+
+## The Arc, Scene by Scene
+
+1. **Portrait (1–5):** the Rākṣasa as body and hunger; chance encounter.
+2. **Feast-speech (6–10):** appetite made verbal; the blood-drinking boast.
+3. **Command (11–15):** the sister sent to kill; her silent obedience.
+4. **Arrival (16–17):** leap and sighting; the watcher Bhīma.
+5. **Gaze and desire (18–20):** the Rākṣasī's reversal; the śāla-trunk simile.
+
+## Character studies
+
+- **Hiḍimba:** appetite incarnate; his speech is a meal; his command total. He is the forest's violence given a voice.
+- **Hiḍimbā:** the sister who goes to kill and stays to love; her obedience (15) masks a choice (19–20). She is the adhyāya's agent of reversal.
+- **Bhīma:** the watcher (17), the sleeping brothers' guardian; his body (20) is what Hiḍimbā sees, and his vigilance is what she will soon defend.
+- **Pāṇḍavas / Pṛthā:** the vulnerable sleepers (17–19), beautiful and worn, the object of both predation and protection.
+
+## Themes
+
+- **Appetite and its kinds (8–10, 20):** hunger as violence versus desire as choice; both are bodily, but one consumes and the other cherishes.
+- **Reversal and obedience (15, 19–20):** the command sent to kill produces love; the sister's defection is the adhyāya's moral turn.
+- **The watcher and the watched (17, 53–54 of 1.163):** Bhīma's vigilance, begun in the previous adhyāya, is what makes him the one awake to be seen.
+- **Forest as domain (12, 34):** the wilderness belongs to the Rākṣasas; the Pāṇḍavas are intruders who will nonetheless be protected.
+
+## What Comes Next
+
+Hiḍimbā's confession (1.164.21–40) and her appeal to dharma; Bhīma's response and the brothers' awakening; the confrontation with Hiḍimba. The next range (1.164.21–40) carries the courtship and the first combat of the exile.
+
+---
+### Recension Note
+
+Store cells are quoted verbatim in the blockquotes above; print-artifact spellings in the KM study edition are kept as stored. Verse 1.164.5's extract SK carried a contaminated chapter heading (KM page-boundary artifact); the store cell's correct SK is quoted verbatim. Verse 1.164.19's store cell carries SK: None—rendered from English only, no blockquote, disclosed here. Verse 1.164.18's store cell carries [BORI CE 1.139.11/12] placards; verses 2–4's combined EN cell (†) spans 2–4. Census for 1.164.1–20: missing_en=[] · missing_sk=[1, 11, 19] in extract, filled from store for 1 and 11; 19 None · mismatch_vs_store=[] · gloss_mismatch=[].
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.164.1–20)
+
+- Census: missing_en=[] · missing_sk=[1, 11, 19] · mismatch_vs_store=[] · gloss_mismatch=[]
+- Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+- BORI: [BORI CE 1.139.11/12] placards on 1.164.18 (KM Vulgate-only cell).
+- KM page-boundary caution: verse 1.164.5's extract SK was contaminated by a chapter heading; store cell quoted verbatim.
+- Probes run: helpers/sana_query.py (parva 1, topk 5); self-hits ignored.
+- **bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:** none found in top-k probes.

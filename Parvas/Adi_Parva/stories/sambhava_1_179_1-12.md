@@ -1,0 +1,213 @@
+# Saṃbhavaparva 1.179.1–12 (The Guest Brāhmaṇa's Tale of Yājñasenī's Svayaṃvara)
+> **Chain:** [« 1.178.21–30](sambhava_1_178_21-30.md) · **1.179.1–12** · [1.180.1–20 »](sambhava_1_180_1-20.md) · thread: Saṃbhavaparva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 179, verses 1–12  
+**Sanskrit:** store cells verbatim (store179.txt)  
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped  
+**BORI CE:** placards in extract — 1.179.2 → BORI CE 1.153.1; 1.179.12 → BORI CE 1.153.9 and 1.153.10.
+
+## Storyline
+
+Janamejaya asks the frame's question: after those tigers among men slew the Rākṣasa (man-eating demon) Baka, what did the Pāṇḍavas do thereafter? (1.179.1). Vaiśampāyana answers: they stayed right there in the Brāhmaṇa's house, studying the supreme Veda (1.179.2). Then, a few days on, a Brāhmaṇa of firm vows arrived at that dwelling seeking shelter (1.179.3), and the bull among twice-born men — ever true to the vow of welcoming all guests (atithi) — duly honored him and gave him lodging (1.179.4). All those bulls among men, the Pāṇḍavas, together with Kuntī, sat in attendance while he told auspicious tales (1.179.5): lands, sacred fords (tīrtha), rivers, kings, diverse marvels, regions, cities (1.179.6). At the end of his tales the Brāhmaṇa told of the wondrously splendid svayaṃvara (maiden's self-choice of husband) of Yājñasenī (Draupadī) in Pañcāla (1.179.7) — of the birth of Dhṛṣṭadyumna, of Śikhaṇḍin, and of the non-uterine origin of Kṛṣṇā at Drupada's great sacrifice (1.179.8). Hearing of that most wondrous event, the bulls among men asked for the story in full detail (1.179.9). The Pāṇḍavas themselves put the questions: how did Drupada's son Dhṛṣṭadyumna wondrously take birth from the fire, and Kṛṣṇā from the midst of the sacrificial altar (1.179.10)? How did he learn all weapons from the great bowman Droṇa — how did Dhṛṣṭadyumna become the bringer of Droṇa's death — and how, for what cause, were those two friends estranged? (1.179.11). Prompted thus, the Brāhmaṇa then recounted the entire story of Draupadī's birth (1.179.12).
+
+## 1.179.1–2 — The Frame Question After Baka [Saṃbhavaparva]
+
+The sūtra of the dialogue resumes: the grandson asks what followed the killing (1.179.1), and the answer is ascetic stillness — study in the same house (1.179.2).
+
+> ते तथा पुरुषव्याघ्रा निहत्य बकराक्षसम्। अत ऊर्ध्वं ततो ब्रह्मन्किमकुर्वत पाण्डवाः ॥ १ ॥
+
+**Translation:** Janamejaya said: After those tigers among men had thus slain the Rākṣasa Baka, what did the Pāṇḍavas do thereafter, O Brāhmaṇa?
+
+**What happens:** The frame-king reopens the tale at its hinge — the morning after the Rākṣasa's death.
+
+**Word-by-word:** ते (they) तथा (thus) पुरुषव्याघ्राः (tigers among men) निहत्य (having slain) बकराक्षसम् (the Rākṣasa Baka) · अतः ऊर्ध्वम् (thereafter) ततः (then) ब्रह्मन् (O brahmin) किम् (what) अकुर्वत (did they do) पाण्डवाः (the Pāṇḍavas)
+
+> तत्रैव न्यवसन्राजन्निहत्य बकराक्षसम्। अधीयानाः परं ब्रह्म ब्राह्मणस्य निवेशने ॥ २ ॥
+
+**Translation:** Vaiśampāyana said: Having slain the Rākṣasa Baka, O king, they continued to dwell right there in the Brāhmaṇa's house, studying the supreme Veda.
+
+**What happens:** The hero-job done, the Pāṇḍavas return to the quiet discipline that hides them — Vedic study (adhyayana) of the supreme brahman.
+
+**Word-by-word:** तत्रैव (right there) न्यवसन् (they dwelt) राजन् (O king) निहत्य (having slain) बकराक्षसम् (the Rākṣasa Baka) · अधीयानाः (studying) परम् ब्रह्म (the supreme Veda) ब्राह्मणस्य निवेशने (in the Brāhmaṇa's dwelling)
+
+**Imagery, sound & craft:** the pair is question-and-lid: the dramatic asks "what next?", the sacred answers with a schoolroom verb (अधीयानाः) — the epic pauses inside a lesson.
+**The human moment:** heroes who cannot be heroes in public take up the only heroism a disguise allows — learning.
+**Significance:** the adhyāya's engine is prepared by stillness: the household that receives a guest is a household at study.
+
+## 1.179.3–4 — The Guest Brāhmaṇa Arrives [Saṃbhavaparva]
+
+A shelter-seeking Brāhmaṇa appears after a few days (1.179.3), and the house that owes its survival to a brāhmaṇa's fiction honors the real one in due form (1.179.4).
+
+> ततः कतिपयाहस्य ब्राह्मणः संशितव्रतः। प्रतिश्रयार्थी तद्धेस्म ब्राह्मणस्याजगाम ह ॥ ३ ॥
+
+**Translation:** Then, after a few days, a Brāhmaṇa of firm vows came to that Brāhmaṇa's dwelling seeking shelter.
+
+**What happens:** A brāhmaṇa traveler of firm vows (saṃśita-vrata) knocks at the door — the first outside contact since the killing.
+
+**Word-by-word:** ततः (then) कतिपयाहस्य (after a few days) ब्राह्मणः (a Brāhmaṇa) संशितव्रतः (of firm vows) · प्रतिश्रयार्थी (seeking shelter) तद्धेस्म (that abode — dheṣman, dwelling) ब्राह्मणस्य (of the Brāhmaṇa) आजगाम ह (came)
+
+> स सम्यव्पूजयित्वा तं विप्रं विप्र्षभस्तदा। ददौ प्रतिश्रयं तस्मै सदा सर्वातिथिव्रतः ॥ ४ ॥
+
+**Translation:** Duly honoring that Brāhmaṇa, that bull among twice-born men—ever devoted to welcoming all guests—gave him lodging.
+
+**What happens:** The host-honoring that houses the family's own secret pays out again: the guest is received with the full atithi-vrata (guest-vow).
+
+**Word-by-word:** सः (he) सम्यक् (duly — as stored सम्यव्) उपूजयित्वा (honoring) तम् विप्रम् (that Brāhmaṇa) विप्रर्षभः (bull among the twice-born — as stored विप्र्षभः) तदा (then) · ददौ (gave) प्रतिश्रयम् (shelter) तस्मै (to him) सदा (ever) सर्वातिथिव्रतः (devoted to the vow toward all guests)
+
+**Imagery, sound & craft:** two verses of pure domestic ritual — arrival, honoring, lodging — the epic's slowest verbs carrying its biggest hinge.
+**The human moment:** a family that owes everything to a borrowed brāhmaṇa identity opens its door to a real one.
+**Significance:** hospitality is the plot-mechanism of the whole arc: the guest's tales will end the Ekacakrā exile.
+
+## 1.179.5–6 — The Pāṇḍavas Attend His Tales [Saṃbhavaparva]
+
+The whole household — the five, with Kuntī — sits in attendance on the storyteller (1.179.5), whose repertory is the road itself: lands, fords, rivers, kings, marvels, cities (1.179.6).
+
+> ते तथा पुरुषव्याघ्रा निहत्य बकराक्षसम्। अत ऊर्ध्वं ततो ब्रह्मन्किमकुर्वत पाण्डवाः ॥ ५ ॥
+
+**Translation:** Then all those bulls among men, the Pāṇḍavas, together with Kuntī, sat in attendance upon the Brāhmaṇa as he related auspicious tales.
+
+**What happens:** The Pāṇḍavas and Kuntī become an audience — sitting in śuśrūṣā (attendant service) at a storyteller's feet.
+
+**Word-by-word:** ते तथा पुरुषव्याघ्राः (those tigers among men) निहत्य बकराक्षसम् (having slain the Rākṣasa Baka) — अतः ऊर्ध्वम् ततः (thereafter) किम् अकुर्वत (what did they do) पाण्डवाः ब्रह्मन् (the Pāṇḍavas, O brahmin) (text identical to v. 1 as stored — KM adhyāya-opening repeat; see Pipeline Note)
+
+> कथयामास देशांश्च तीर्थानि सरितस्तथा। राज्ञश्च विविधाश्चर्यान्देशांश्रैव पुराणि च ॥ ६ ॥
+
+**Translation:** He spoke of various lands, sacred fords, and rivers, and of kings, diverse marvels, regions, and cities.
+
+**What happens:** The guest's road-talk is a geography lesson: tīrthas (sacred fords) and rivers, kings and marvels, regions and cities.
+
+**Word-by-word:** कथयामास (he told) देशान् च (lands) तीर्थानि (sacred fords) सरितः तथा (and rivers likewise) · राज्ञः च (kings) विविधाः आश्चर्याः (diverse marvels) देशान् चैव (and regions) पुराणि च (and cities)
+
+**Imagery, sound & craft:** verse 6 is a pure list-śloka — six nouns, no verbs of action beyond telling — the epic's way of drawing a map with the mouth.
+**The human moment:** exiles drink the world by proxy; the road they cannot walk arrives as talk by the fire.
+**Significance:** the brāhmaṇa network is the epic's news service — this list is how Pañcāla will reach Ekacakrā.
+
+## 1.179.7–9 — The Svayaṃvara Tale and the Wonder [Saṃbhavaparva]
+
+At tale's end the guest saves the marvel for last (1.179.7): the fire-births at Drupada's sacrifice (1.179.8); the listeners, seized by the wonder, demand the whole story (1.179.9).
+
+> स तत्राकथयद्धिप्रः कथान्ते जनमेजय। पञ्चालेष्वद्भुताकारं याज्ञसेन्याः स्वयंवरम् ॥ ७ ॥
+
+**Translation:** At the end of his tales, O Janamejaya, that Brāhmaṇa told of the wondrously splendid svayaṃvara of Yājñasenī in Pañcāla—
+
+**What happens:** The hook is set: Yājñasenī's (Draupadī's) svayaṃvara (self-choice) in Pañcāla, told as the crown of the road-talk.
+
+**Word-by-word:** सः (he) तत्र (there) आकथयद् विप्रः (told — as stored अकथयद्धिप्रः) कथान्ते (at the end of the tales) जनमेजय (O Janamejaya) · पञ्चालेषु (in Pañcāla) अद्भुताकारम् (of wondrous form) याज्ञसेन्याः (of Yājñasenī, Draupadī) स्वयंवरम् (the svayaṃvara, self-choice of husband)
+
+> धृष्ट्युमनस्य चोत्पत्तिमुत्पत्तिं च शिखण्डिनः। अयोनिजत्वं कृष्णाया द्रुपदस्य महामखे ॥ ८ ॥
+
+**Translation:** —of the birth of Dhṛṣṭadyumna, the birth of Śikhaṇḍin, and the non-uterine origin of Kṛṣṇā at Drupada's great sacrifice.
+
+**What happens:** The tale's content is named in advance: Dhṛṣṭadyumna's and Śikhaṇḍin's births, and Kṛṣṇā's ayonija (non-uterine) origin at Drupada's mahāmakha (great sacrifice).
+
+**Word-by-word:** धृष्टद्युम्नस्य च (of Dhṛṣṭadyumna — as stored धृष्ट्युमनस्य) उत्पत्तिम् (the birth) उत्पत्तिम् च (and the birth) शिखण्डिनः (of Śikhaṇḍin) · अयोनिजत्वम् (the non-uterine origin) कृष्णायाः (of Kṛṣṇā) द्रुपदस्य महामखे (at Drupada's great sacrifice)
+
+> तदद्भुततमं श्रुत्वा लोके तस्य महात्मनः। विस्तरेणैव पप्रच्छुः कथां ते पुरुषर्षभाः ॥ ९ ॥
+
+**Translation:** Hearing of that most wondrous event in the world concerning that great-souled king, those bulls among men asked for the story in full detail.
+
+**What happens:** The listeners convert curiosity into demand: the story requested "in full detail" (vistara).
+
+**Word-by-word:** तत् अद्भुततमम् (that most wondrous event) श्रुत्वा (hearing) लोके (in the world) तस्य महात्मनः (of that great-souled king) · विस्तरेण एव (in full detail) पप्रच्छुः (they asked) कथाम् (the story) ते (they) पुरुषर्षभाः (bulls among men)
+
+**Imagery, sound & craft:** the tale arrives as a nested gem — a teller within the tale whose last story is the one we are about to hear; the adhyāya breathes in before speaking.
+**The human moment:** bored schoolboys by a fire lean forward; wonder is the first thing they have felt as a family since Baka died.
+**Significance:** the svayaṃvara news is the axis on which the exile will turn — the listener's demand licenses the long retelling of adhyāyas 180–182.
+
+## 1.179.10–11 — The Questions of the Masked [Saṃbhavaparva]
+
+The Pāṇḍavas themselves voice the questions (1.179.10): how were the fire-born twins born — and how did Droṇa teach weapons to the boy fated to kill him, and why did the friends break? (1.179.11).
+
+> कथं द्रुपदपुत्रस्य धृष्टद्युम्स्य पावकात्। वेदीमध्याद्य कृष्णायाः संभवः कथमद्भुतः ॥ १० ॥
+
+**Translation:** The Pāṇḍavas said: How did the wondrous birth of Drupada's son Dhṛṣṭadyumna from the fire, and of Kṛṣṇā from the midst of the sacrificial altar, come to pass?
+
+**What happens:** The Pāṇḍavas ask how Dhṛṣṭadyumna was born of pāvaka (the fire) and Kṛṣṇā of the vedi (altar's) midst.
+
+**Word-by-word:** कथम् (how) द्रुपदपुत्रस्य (of Drupada's son) धृष्टद्युम्नस्य (of Dhṛṣṭadyumna — as stored धृष्टद्युम्स्य) पावकात् (from the fire) · वेदीमध्यात् (from the midst of the altar — as stored वेदीमध्याद्य) कृष्णायाः (of Kṛṣṇā) संभवः (the birth) कथम् अद्भुतः (how wondrous)
+
+> कथं द्रोणान्महेष्वासात्सर्वाण्यखाण्यशिक्षत। धृष्ट्युम्रो महेष्वासः कथं द्रोणस्य मृत्युदः। कथं विप्र सखायौ तौ भिन्नी कस्य कृतेन वा ॥ ११ ॥
+
+**Translation:** How did he learn all celestial weapons from the great bowman Droṇa—† how was the great bowman Dhṛṣṭadyumna the bringer of Droṇa's death?—and how, O Brāhmaṇa, were those two friends estranged, and for what cause?
+
+**What happens:** The question triples: weapons from Droṇa, Droṇa's death at Dhṛṣṭadyumna's hand, the estrangement of the two friends.
+
+**Word-by-word:** कथम् (how) द्रोणात् (from Droṇa) महेष्वासात् (from the great bowman) सर्वाणि अयनानि (all weapons — as stored यखाण्य) अशिक्षत (did he learn) · धृष्टद्युम्नः महेष्वासः (Dhṛṣṭadyumna the great bowman — as stored धृष्ट्युम्रो) कथम् (how) द्रोणस्य मृत्युदः (bringer of Droṇa's death — as stored मृत्युदः) · कथम् (how) विप्र (O brahmin) सखायौ तौ (those two friends) भिन्नौ (became estranged — as stored भिन्नी) कस्य कृतेन वा (for whose cause)
+
+**Imagery, sound & craft:** anaphora of katham — how? how? how? — three beats of inquiry; the ṛṣabha-listeners have become the epic's questioners.
+**The human moment:** masked men ask, all innocence, about the man who will be their guru and the woman who will be their wife.
+**Significance:** the irony is total — the exiles interrogate their own biography; the questions are safe only because the askers are disguised.
+
+## 1.179.12 — The Door Opens [Saṃbhavaparva]
+
+Prompted by the bulls among men, the Brāhmaṇa begins "the entire story of Draupadī's birth" (1.179.12).
+
+> एवं तैश्चोदितो राजन्स विप्रः पुरुषर्षभैः। कथयामास तत्सर्वं द्रौपदीसंभवं तदा ॥ १२ ॥
+
+**Translation:** Vaiśampāyana said: Prompted thus by those bulls among men, O king, that Brāhmaṇa then recounted the entire story of Draupadī's birth.
+
+**What happens:** The narrator hands the tale to the guest: the draupadī-saṃbhava (birth of Draupadī) telling begins.
+
+**Word-by-word:** एवम् (thus) तैः चोदितः (prompted by them) राजन् (O king) सः विप्रः (that Brāhmaṇa) पुरुषर्षभैः (by the bulls among men) · कथयामास (he told) तत् सर्वम् (all that) द्रौपदीसंभवम् (the birth-story of Draupadī) तदा (then)
+
+**Imagery, sound & craft:** one couplet as a threshold — the verse spends its first half on the prompting and its second on the promise; the adhyāya ends with its mouth open.
+**The human moment:** a traveler agrees to tell a long story to strangers who have fed him — trust exchanged in narrative.
+**Significance:** the word saṃbhava ("birth/coming-to-be") in draupadī-saṃbhavam quietly rhymes with the parva's own name.
+
+## Story Analysis
+
+The adhyāya is a hinge made of frames. The outer dialogue resumes (Janamejaya asks, Vaiśampāyana answers, 1.179.1–2), and within it a second dialogue opens: a guest's tale asked for by masked listeners. Structure is concentric — king asks sage, household hears guest, Pāṇḍavas ask guest — and the middle frame is the machinery: a brāhmaṇa's road-talk (lands, fords, rivers, kings, marvels, cities, 1.179.6) is how the epic's world moves news from Pañcāla to Ekacakrā. The block is bracketed by stillness and speech: it begins with study (adhyayana) and ends with a storyteller clearing his throat.
+
+The central irony is that the Pāṇḍavas ask the questions that concern themselves. They request "the story in full detail" (1.179.9) of a svayaṃvara whose bride will be their shared wife and of a sacrifice whose fire-born boy will kill their future guru (1.179.10–11). The asking is dramatic only because we know what the guest does not: the interested parties are in the room, in disguise. The epic converts exposition into dramatic irony by giving the questions to the people they are about — an economy the Mahābhārata repeats wherever fate must be overheard by its own agents.
+
+The closing formula (1.179.12) — "the entire story of Draupadī's birth" (draupadī-saṃbhavam) — is also a recensional signal: this retelling doubles an earlier telling of the same sacrifice elsewhere in the parva, so the tale the guest tells is one the epic's audience has effectively heard before. The doubling is the point: within the fiction, the Pāṇḍavas have not heard it; the guest's authority is the road, and the fire-born twins enter the poem again through a stranger's mouth. What comes next is therefore not new information but fated information — the world telling the exiles who they are to become.
+
+## The Arc, Scene by Scene
+
+1. **The frame question (1.179.1–2)** — Janamejaya asks what followed Baka's death; the answer is study in the same house.
+2. **The guest arrives (1.179.3–4)** — a shelter-seeking Brāhmaṇa is honored with the full atithi-vrata.
+3. **Tales of the road (1.179.5–6)** — the Pāṇḍavas and Kuntī attend; lands, fords, rivers, kings, marvels, cities.
+4. **The hook (1.179.7–9)** — the svayaṃvara and the fire-births; the listeners demand the story in full detail.
+5. **Questions of the masked (1.179.10–11)** — the Pāṇḍavas ask about Droṇa, the death he will suffer, the friendship he will lose.
+6. **The door opens (1.179.12)** — "the entire story of Draupadī's birth" begins.
+
+## Character studies
+
+- **Janamejaya (1.179.1)** — the frame-king whose appetite for origins keeps the epic moving; his question here is pure hinge.
+- **The guest Brāhmaṇa (1.179.3–8, 1.179.12)** — carrier of the brāhmaṇa news-network; his road-talk ends deliberately at the marvel, and his authority is the road itself.
+- **The Pāṇḍavas (1.179.5, 1.179.9–11)** — audience turned interrogators; masked askers of their own future, hearing their fate as if it were another's tale.
+- **Kuntī (1.179.5)** — present at the hearth where the family's course changes; silent, attendant, listening.
+
+## Themes
+
+- **The brāhmaṇa news-network (1.179.6):** fords, rivers, cities — epic information travels by pilgrim-priest, and Pañcāla reaches Ekacakrā by way of a guest's tongue.
+- **Hospitality as fate (1.179.3–4):** the atithi (guest) received by a household living under a borrowed brāhmaṇa identity becomes the instrument that ends the exile.
+- **Masked self-inquiry (1.179.10–11):** the Pāṇḍavas ask, innocently, about their guru-to-be, his death, and their wife-to-be — irony as engine.
+- **The doubled telling (1.179.12):** the epic retells its own sacrifice-story through a stranger; fate arrives as déjà vu for the audience, novelty for the characters.
+
+## What Comes Next
+
+The Brāhmaṇa begins at Gaṅgādvāra, with the sage Bharadvāja and the Apsaras Ghṛtācī — the seed caught in a wooden droṇa (vessel) that will become the teacher of the very men listening to his story.
+
+---
+
+### Recension Note
+
+Store cells quoted verbatim in blockquotes. Census slice gap missing_sk=[1]: the extract's OCR slice for 1.179.1 was MISSING-IN-OCR; the store cell (verified complete against EN) is quoted. Store cell 1.179.5 duplicates 1.179.1's text under ॥ ५ ॥ (KM adhyāya-opening repeat after the chapter placard) — kept as stored, disclosed in the Pipeline Note. Print artifacts kept as stored: v3 तद्धेस्म (dheṣman, "abode"), v4 सम्यव्पूजयित्वा and विप्र्षभस्तदा, v7 अकथयद्धिप्रः (for आकथयद् विप्रः), v8 धृष्ट्युमनस्य, v10 धृष्टद्युम्स्य and वेदीमध्याद्य, v11 यखाण्य (for अयनाण्य), धृष्ट्युम्रो, मृत्युदः, भिन्नी; v11's English carries an in-text † apparatus marker, kept verbatim. Extract placard in the 1.179.5 slice: ॥ श्रीमन्महाभारते आदिपर्व – चैत्ररथपर्व ॥ ॥ १७९तमः अध्यायः – अतिथिब्राह्मणाद्रौपदीस्वयंवरश्रवणम् ॥ (KM files adhyāyas 179–186 under its Caitrarathaparva division; the arc scheme keeps the Saṃbhavaparva label in headings).
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.179.1–12)
+
+Range 1.179.1–12 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[1] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+Gap disclosure: missing_sk=[1] KM page-boundary slice-marker gap — store cell verified vs EN and quoted. Second disclosure: store cell 1.179.5 duplicates v1's text (KM adhyāya-opening repeat; store cell verbatim as doctrine requires) — flagged here per handoff note 2.
+Probes (2): "कथं द्रुपदपुत्रस्य धृष्टद्युम्स्य पावकात् वेदीमध्यात् कृष्णायाः संभवः कथमद्भुतः"; "पञ्चालेष्वद्भुताकारं याज्ञसेन्याः स्वयंवरम्" — .venv/bin/python3 helpers/sana_query.py … --parva 1 --topk 5.
+**bulk_judge (§8.2):** pending — deferred to judge arc.
+
+**bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- 1.179.10–11 (how born from fire? how Droṇa's death-bringer?) ↔ 1.149.42 (perform the rite whereby a valorous son who is Droṇa's death may be born; I offer an arbuda of cows) — the first telling of the same request (sim 0.815).
+- 1.179.10 ↔ 1.149.75 (thus was that twin pair born in Drupada's great sacrifice; Dhṛṣṭadyumna mastered the far shore of Vedic study) — retelling pair (sim 0.803).
+- 1.179.10 ↔ 1.2.109 Parvasaṅgraha catalogue (the miraculous birth of Kṛṣṇā and Dhṛṣṭadyumna, heard from a Brāhmaṇa, urged on by Vyāsa's words) — the epic's own index attests this guest-told frame (sim 0.802).
+- 1.179.7 ↔ 1.200.10 (Yajñasena's dearest wish: bestowal of his daughter on the diadem-decked Pāṇḍava) and ↔ 1.199.16 (resolved to set out for Pāñcālī's svayaṃvara) — forward echoes of the arc this tale ignites (sim 0.788 / 0.781).
+- 1.179.10 ↔ 1.126.25 (in distress, lesser men desire a son from a superior man) — the son-substitute doctrine behind fire-births (sim 0.816).

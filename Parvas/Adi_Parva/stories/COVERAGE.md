@@ -1,4 +1,4 @@
-# Adi Parva story-render coverage (1.1.1 → 1.150.21)
+# Adi Parva story-render coverage (1.1.1 → 1.260.21)
 
 Tracking file for the sequential backfill (batches of ≤20 ślokas, locked
 combined format). Status: ✅ done · ⏳ pending · ⚠️ needs OCR/DB fix first.
@@ -6,6 +6,30 @@ combined format). Status: ✅ done · ⏳ pending · ⚠️ needs OCR/DB fix fir
 **Format:** each ✅ file must follow the combined template (prose Story Analysis
 + The arc scene-by-scene / Character studies / Themes / What comes next /
 Recension note / Embedding-confirmed resonances).
+
+
+
+
+
+## Overview
+
+**Ādiparva — 10,961 ślokas total (1.1.1–1.260.21).**
+
+|          Upaparva           | Adhyāya |Chapters |Ślokas|
+|-------------------------------|-----------|-----------|--------|
+|Anukramaṇikāparva            |      1–1|        1|   304|
+|Parvasaṅgrahaparva           |      2–2|        1|   396|
+|Pauṣyaparva                  |      3–3|        1|   185|
+|Paulomaparva                 |     4–12|        9|   184|
+|Āstīkaparva                  |    13–60|       48|  1284|
+|Saṃbhavaparva                |   61–186|      126|  5792|
+|Caitrarathaparva             |  187–198|       12|   442|
+|Pañcakaparva                 |  199–200|        2|    78|
+|Svayaṃvaraparva              |  201–217|       17|   567|
+|Vidurāgamanarājyalābhaparva  |  218–233|       16|   638|
+|Arjunavanavāsaparva          |  234–248|       15|   666|
+|Khāṇḍavadāha                 |  249–260|       12|   425|
+
 
 ## Adhyay 1 Anukramaṇikāparva — arrival of Sauti at the sages' assembly (1–304)
 | Range | Status | File |
@@ -1003,3 +1027,820 @@ Recension note / Embedding-confirmed resonances).
 |---|---|---|
 | 1.150.1–20 | ✅ | sambhava_1_150_1-20.md |
 | 1.150.21–21 | ✅ | sambhava_1_150_21-21.md |
+
+## Adhyay 151 Saṃbhavaparva — YUDHIṢṬHIRA TO BE CONSECRATED YUVARĀJA (1–55)
+| Range | Status | File |
+|---|---|---|
+| 1.151.1–20 | ✅ | sambhava_1_151_1-20.md |
+| 1.151.21–40 | ✅ | sambhava_1_151_21-40.md |
+| 1.151.41–55 | ✅ | sambhava_1_151_41-55.md |
+
+
+## Adhyay 152 Saṃbhavaparva — DURYODHANA PLOTS WITH KARṆA AND ŚAKUNI (1–33)
+| Range | Status | File |
+|---|---|---|
+| 1.152.1–20 | ✅ | sambhava_1_152_1-20.md |
+| 1.152.21–33 | ✅ | sambhava_1_152_21-33.md |
+
+
+## Adhyay 153 Saṃbhavaparva — KAṆIKA'S COUNSEL: THE SECRET DOCTRINE OF STATECRAFT (1–115)
+| Range | Status | File |
+|---|---|---|
+| 1.153.1–20 | ✅ | sambhava_1_153_1-20.md |
+| 1.153.21–40 | ✅ | sambhava_1_153_21-40.md |
+| 1.153.41–60 | ✅ | sambhava_1_153_41-60.md |
+| 1.153.61–80 | ✅ | sambhava_1_153_61-80.md |
+| 1.153.81–100 | ✅ | sambhava_1_153_81-100.md |
+| 1.153.101–115 | ✅ | sambhava_1_153_101-115.md |
+
+
+## Adhyay 154 Saṃbhavaparva — THE CONSPIRATORS RESOLVE TO BURN THE PĀṆḍAVAS (1–40)
+| Range | Status | File |
+|---|---|---|
+| 1.154.1–20 | ✅ | sambhava_1_154_1-20.md |
+| 1.154.21–40 | ✅ | sambhava_1_154_21-40.md |
+
+
+## Adhyay 155 Saṃbhavaparva — VĀRAṇĀVATA PRAISED; FAREWELL RITES AT HĀSTINAPURA (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.155.1–20 | ✅ | sambhava_1_155_1-20.md |
+| 1.155.21–22 | ✅ | sambhava_1_155_21-22.md |
+
+
+## Adhyay 156 Saṃbhavaparva — THE LAC MANSION RAISED AT VĀRAṇĀVATA (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.156.1–20 | ✅ | sambhava_1_156_1-20.md |
+| 1.156.21–22 | ✅ | sambhava_1_156_21-22.md |
+
+
+## Adhyay 157 Saṃbhavaparva — FAREWELL BOWS; DEPARTURE IN PHĀLGUNA, UNDER ROHIṇī (1–33)
+| Range | Status | File |
+|---|---|---|
+| 1.157.1–20 | ✅ | sambhava_1_157_1-20.md |
+| 1.157.21–33 | ✅ | sambhava_1_157_21-33.md |
+
+
+## Adhyay 158 Saṃbhavaparva — THE CITIZENS' FAREWELL; THE TUNNEL PLAN (1–49)
+| Range | Status | File |
+|---|---|---|
+| 1.158.1–20 | ✅ | sambhava_1_158_1-20.md |
+| 1.158.21–40 | ✅ | sambhava_1_158_21-40.md |
+| 1.158.41–49 | ✅ | sambhava_1_158_41-49.md |
+
+
+## Adhyay 159 Saṃbhavaparva — VIDURA SENDS THE MINER (1–20)
+| Range | Status | File |
+|---|---|---|
+| 1.159.1–20 | ✅ | sambhava_1_159_1-20.md |
+
+
+## Adhyay 160 Saṃbhavaparva — VIDURA'S CIPHER WARNING; BHĪMA'S GIANT STRIDE (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.160.1–20 | ✅ | sambhava_1_160_1-20.md |
+| 1.160.21–28 | ✅ | sambhava_1_160_21-28.md |
+
+
+## Adhyay 161 Saṃbhavaparva — THE PĀṆḍAVAS ESCAPE BY NIGHT (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.161.1–20 | ✅ | sambhava_1_161_1-20.md |
+| 1.161.21–28 | ✅ | sambhava_1_161_21-28.md |
+
+
+## Adhyay 162 Saṃbhavaparva — THE HOUSE OF LAC BURNED (1–80)
+| Range | Status | File |
+|---|---|---|
+| 1.162.1–20 | ✅ | sambhava_1_162_1-20.md |
+| 1.162.21–40 | ✅ | sambhava_1_162_21-40.md |
+| 1.162.41–60 | ✅ | sambhava_1_162_41-60.md |
+| 1.162.61–80 | ✅ | sambhava_1_162_61-80.md |
+
+
+## Adhyay 163 Saṃbhavaparva — BHĪMA CARRIES KUNTĪ AND HIS BROTHERS THROUGH THE FOREST (1–54)
+| Range | Status | File |
+|---|---|---|
+| 1.163.1–20 | ✅ | sambhava_1_163_1-20.md |
+| 1.163.21–40 | ✅ | sambhava_1_163_21-40.md |
+| 1.163.41–54 | ✅ | sambhava_1_163_41-54.md |
+
+
+## Adhyay 164 Saṃbhavaparva — HIḍIMBA THE RĀKṢASA SCENTS THEM (1–50)
+| Range | Status | File |
+|---|---|---|
+| 1.164.1–20 | ✅ | sambhava_1_164_1-20.md |
+| 1.164.21–40 | ✅ | sambhava_1_164_21-40.md |
+| 1.164.41–50 | ✅ | sambhava_1_164_41-50.md |
+
+
+## Adhyay 165 Saṃbhavaparva — BHĪMA VERSUS HIḍIMBA (1–62)
+| Range | Status | File |
+|---|---|---|
+| 1.165.1–20 | ✅ | sambhava_1_165_1-20.md |
+| 1.165.21–40 | ✅ | sambhava_1_165_21-40.md |
+| 1.165.41–60 | ✅ | sambhava_1_165_41-60.md |
+| 1.165.61–62 | ✅ | sambhava_1_165_61-62.md |
+
+
+## Adhyay 166 Saṃbhavaparva — HIḍIMBĀ PROPOSES; KUNTĪ'S ASSENT (1–45)
+| Range | Status | File |
+|---|---|---|
+| 1.166.1–20 | ✅ | sambhava_1_166_1-20.md |
+| 1.166.21–40 | ✅ | sambhava_1_166_21-40.md |
+| 1.166.41–45 | ✅ | sambhava_1_166_41-45.md |
+
+
+## Adhyay 167 Saṃbhavaparva — HIḍIMBĀ'S COMPACT WITH KUNTĪ (1–44)
+| Range | Status | File |
+|---|---|---|
+| 1.167.1–20 | ✅ | sambhava_1_167_1-20.md |
+| 1.167.21–40 | ✅ | sambhava_1_167_21-40.md |
+| 1.167.41–44 | ✅ | sambhava_1_167_41-44.md |
+
+
+## Adhyay 168 Saṃbhavaparva — ŚĀLIHOTRA LAKE; VYĀSA ARRIVES (1–54)
+| Range | Status | File |
+|---|---|---|
+| 1.168.1–20 | ✅ | sambhava_1_168_1-20.md |
+| 1.168.21–40 | ✅ | sambhava_1_168_21-40.md |
+| 1.168.41–54 | ✅ | sambhava_1_168_41-54.md |
+
+
+## Adhyay 169 Saṃbhavaparva — SIX MONTHS OF EASE; AUSTERITY BEGINS (1–23)
+| Range | Status | File |
+|---|---|---|
+| 1.169.1–20 | ✅ | sambhava_1_169_1-20.md |
+| 1.169.21–23 | ✅ | sambhava_1_169_21-23.md |
+
+
+## Adhyay 170 Saṃbhavaparva — MATTED LOCKS AT THE ŚĀLIHOTRA HERMITAGE; VYĀSA DEPARTS (1–16)
+| Range | Status | File |
+|---|---|---|
+| 1.170.1–16 | ✅ | sambhava_1_170_1-16.md |
+
+
+## Adhyay 171 Saṃbhavaparva — EKACAKRĀ: THE PĀṆḍAVAS LIVE AS BEGGARS (1–66)
+| Range | Status | File |
+|---|---|---|
+| 1.171.1–20 | ✅ | sambhava_1_171_1-20.md |
+| 1.171.21–40 | ✅ | sambhava_1_171_21-40.md |
+| 1.171.41–60 | ✅ | sambhava_1_171_41-60.md |
+| 1.171.61–66 | ✅ | sambhava_1_171_61-66.md |
+
+
+## Adhyay 172 Saṃbhavaparva — THE GRIEVING BRĀHMAṇA CONSOLED (1–50)
+| Range | Status | File |
+|---|---|---|
+| 1.172.1–20 | ✅ | sambhava_1_172_1-20.md |
+| 1.172.21–40 | ✅ | sambhava_1_172_21-40.md |
+| 1.172.41–50 | ✅ | sambhava_1_172_41-50.md |
+
+
+## Adhyay 173 Saṃbhavaparva — THE DAUGHTER'S LAMENT; KUNTĪ REVIVES HER (1–26)
+| Range | Status | File |
+|---|---|---|
+| 1.173.1–20 | ✅ | sambhava_1_173_1-20.md |
+| 1.173.21–26 | ✅ | sambhava_1_173_21-26.md |
+
+
+## Adhyay 174 Saṃbhavaparva — KUNTĪ LEARNS THE ROOT OF SORROW (1–31)
+| Range | Status | File |
+|---|---|---|
+| 1.174.1–20 | ✅ | sambhava_1_174_1-20.md |
+| 1.174.21–31 | ✅ | sambhava_1_174_21-31.md |
+
+
+## Adhyay 175 Saṃbhavaparva — KUNTĪ'S REMEDY: BHĪMA PLEDGED AGAINST BAKA (1–20)
+| Range | Status | File |
+|---|---|---|
+| 1.175.1–20 | ✅ | sambhava_1_175_1-20.md |
+
+
+## Adhyay 176 Saṃbhavaparva — THE PĀṆḍAVAS RETURN WITH ALMS (1–30)
+| Range | Status | File |
+|---|---|---|
+| 1.176.1–20 | ✅ | sambhava_1_176_1-20.md |
+| 1.176.21–30 | ✅ | sambhava_1_176_21-30.md |
+
+
+## Adhyay 177 Saṃbhavaparva — YUDHIṢṬHIRA'S APPROVAL; BHĪMA VERSUS BAKA (1–86)
+| Range | Status | File |
+|---|---|---|
+| 1.177.1–20 | ✅ | sambhava_1_177_1-20.md |
+| 1.177.21–40 | ✅ | sambhava_1_177_21-40.md |
+| 1.177.41–60 | ✅ | sambhava_1_177_41-60.md |
+| 1.177.61–80 | ✅ | sambhava_1_177_61-80.md |
+| 1.177.81–86 | ✅ | sambhava_1_177_81-86.md |
+
+
+## Adhyay 178 Saṃbhavaparva — BAKA SLAIN; THE FAMILY FLEES (1–30)
+| Range | Status | File |
+|---|---|---|
+| 1.178.1–20 | ✅ | sambhava_1_178_1-20.md |
+| 1.178.21–30 | ✅ | sambhava_1_178_21-30.md |
+
+
+## Adhyay 179 Saṃbhavaparva — JANAMEJAYA ASKS; THE BRĀHMAṇA TO RECOUNT DRAUPADĪ'S BIRTH (1–12)
+| Range | Status | File |
+|---|---|---|
+| 1.179.1–12 | ✅ | sambhava_1_179_1-12.md |
+
+
+## Adhyay 180 Saṃbhavaparva — BHARADVĀJA AND GHṚTĀCĪ (1–32)
+| Range | Status | File |
+|---|---|---|
+| 1.180.1–20 | ✅ | sambhava_1_180_1-20.md |
+| 1.180.21–32 | ✅ | sambhava_1_180_21-32.md |
+
+
+## Adhyay 181 Saṃbhavaparva — DRUPADA SEEKS A SON; DROṇA'S RENOWN (1–60)
+| Range | Status | File |
+|---|---|---|
+| 1.181.1–20 | ✅ | sambhava_1_181_1-20.md |
+| 1.181.21–40 | ✅ | sambhava_1_181_21-40.md |
+| 1.181.41–60 | ✅ | sambhava_1_181_41-60.md |
+
+
+## Adhyay 182 Saṃbhavaparva — THE BRĀHMAṇAS WITH STRICT VOWS (1–37)
+| Range | Status | File |
+|---|---|---|
+| 1.182.1–20 | ✅ | sambhava_1_182_1-20.md |
+| 1.182.21–37 | ✅ | sambhava_1_182_21-37.md |
+
+
+## Adhyay 183 Saṃbhavaparva — THE PĀṇḍAVAS SET OUT, THINKING OF DRAUPADĪ (1–12)
+| Range | Status | File |
+|---|---|---|
+| 1.183.1–12 | ✅ | sambhava_1_183_1-12.md |
+
+
+## Adhyay 184 Saṃbhavaparva — VYĀSA VISITS THE PĀṇḍAVAS IN DISGUISE (1–17)
+| Range | Status | File |
+|---|---|---|
+| 1.184.1–17 | ✅ | sambhava_1_184_1-17.md |
+
+
+## Adhyay 185 Saṃbhavaparva — TOWARD THE PAÑCĀLA SVAYAṂVARA (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.185.1–20 | ✅ | sambhava_1_185_1-20.md |
+| 1.185.21–22 | ✅ | sambhava_1_185_21-22.md |
+
+
+## Adhyay 186 Saṃbhavaparva — THE JOURNEY NORTH; CROSSING THE GAṄGĀ (1–84)
+| Range | Status | File |
+|---|---|---|
+| 1.186.1–20 | ✅ | sambhava_1_186_1-20.md |
+| 1.186.21–40 | ✅ | sambhava_1_186_21-40.md |
+| 1.186.41–60 | ✅ | sambhava_1_186_41-60.md |
+| 1.186.61–80 | ✅ | sambhava_1_186_61-80.md |
+| 1.186.81–84 | ✅ | sambhava_1_186_81-84.md |
+
+
+## Adhyay 187 Caitrarathaparva — WHO IS TAPATĪ? (1–44)
+| Range | Status | File |
+|---|---|---|
+| 1.187.1–20 | ✅ | caitraratha_1_187_1-20.md |
+| 1.187.21–40 | ✅ | caitraratha_1_187_21-40.md |
+| 1.187.41–44 | ✅ | caitraratha_1_187_41-44.md |
+
+
+## Adhyay 188 Caitrarathaparva — TAPATĪ SHOWS HERSELF (1–26)
+| Range | Status | File |
+|---|---|---|
+| 1.188.1–20 | ✅ | caitraratha_1_188_1-20.md |
+| 1.188.21–26 | ✅ | caitraratha_1_188_21-26.md |
+
+
+## Adhyay 189 Caitrarathaparva — SAṂVARAṇA WEDS TAPATĪ; KURU BORN (1–57)
+| Range | Status | File |
+|---|---|---|
+| 1.189.1–20 | ✅ | caitraratha_1_189_1-20.md |
+| 1.189.21–40 | ✅ | caitraratha_1_189_21-40.md |
+| 1.189.41–57 | ✅ | caitraratha_1_189_41-57.md |
+
+
+## Adhyay 190 Caitrarathaparva — VASIṢṬHA'S ASCETIC POWER (1–16)
+| Range | Status | File |
+|---|---|---|
+| 1.190.1–16 | ✅ | caitraratha_1_190_1-16.md |
+
+
+## Adhyay 191 Caitrarathaparva — THE VĀSIṢṬHA-ĀKHYĀNA BEGINS (1–67)
+| Range | Status | File |
+|---|---|---|
+| 1.191.1–20 | ✅ | caitraratha_1_191_1-20.md |
+| 1.191.21–40 | ✅ | caitraratha_1_191_21-40.md |
+| 1.191.41–60 | ✅ | caitraratha_1_191_41-60.md |
+| 1.191.61–67 | ✅ | caitraratha_1_191_61-67.md |
+
+
+## Adhyay 192 Caitrarathaparva — VIŚVĀMITRA'S ENMITY (1–56)
+| Range | Status | File |
+|---|---|---|
+| 1.192.1–20 | ✅ | caitraratha_1_192_1-20.md |
+| 1.192.21–40 | ✅ | caitraratha_1_192_21-40.md |
+| 1.192.41–56 | ✅ | caitraratha_1_192_41-56.md |
+
+
+## Adhyay 193 Caitrarathaparva — THE HERMITAGE GRIEVES; AŚMAKA BORN (1–49)
+| Range | Status | File |
+|---|---|---|
+| 1.193.1–20 | ✅ | caitraratha_1_193_1-20.md |
+| 1.193.21–40 | ✅ | caitraratha_1_193_21-40.md |
+| 1.193.41–49 | ✅ | caitraratha_1_193_41-49.md |
+
+
+## Adhyay 194 Caitrarathaparva — ADṚŚYANTĪ BEARS PARĀŚARA (1–30)
+| Range | Status | File |
+|---|---|---|
+| 1.194.1–20 | ✅ | caitraratha_1_194_1-20.md |
+| 1.194.21–30 | ✅ | caitraratha_1_194_21-30.md |
+
+
+## Adhyay 195 Caitrarathaparva — AURVA BORN OF THE THIGH (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.195.1–20 | ✅ | caitraratha_1_195_1-20.md |
+| 1.195.21–22 | ✅ | caitraratha_1_195_21-22.md |
+
+
+## Adhyay 196 Caitrarathaparva — AURVA'S FURY AT THE WORLDS (1–23)
+| Range | Status | File |
+|---|---|---|
+| 1.196.1–20 | ✅ | caitraratha_1_196_1-20.md |
+| 1.196.21–23 | ✅ | caitraratha_1_196_21-23.md |
+
+
+## Adhyay 197 Caitrarathaparva — VASIṢṬHA STAYS PARĀŚARA'S HAND (1–24)
+| Range | Status | File |
+|---|---|---|
+| 1.197.1–20 | ✅ | caitraratha_1_197_1-20.md |
+| 1.197.21–24 | ✅ | caitraratha_1_197_21-24.md |
+
+
+## Adhyay 198 Caitrarathaparva — SKANDA SWALLOWS THE SACRIFICIAL FIRE (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.198.1–20 | ✅ | caitraratha_1_198_1-20.md |
+| 1.198.21–28 | ✅ | caitraratha_1_198_21-28.md |
+
+
+## Adhyay 199 Pañcakaparva — DHAUMYA CHOSEN AS PUROHITA (1–16)
+| Range | Status | File |
+|---|---|---|
+| 1.199.1–16 | ✅ | pancaka_1_199_1-16.md |
+
+
+## Adhyay 200 Pañcakaparva — TOWARD PAÑCĀLA: VYĀSA MEETS THE PĀṇḍAVAS (1–62)
+| Range | Status | File |
+|---|---|---|
+| 1.200.1–20 | ✅ | pancaka_1_200_1-20.md |
+| 1.200.21–40 | ✅ | pancaka_1_200_21-40.md |
+| 1.200.41–60 | ✅ | pancaka_1_200_41-60.md |
+| 1.200.61–62 | ✅ | pancaka_1_200_61-62.md |
+
+## Adhyay 201 Svayaṃvaraparva — Dhṛṣṭadyumna points out Aśvatthāman, Bhoja, the Magadha princes, King Virāṭa with Śaṅkha and Uttara, Suśarman, and other celebrated lords. (1–24)
+| Range | Status | File |
+|---|---|---|
+| 1.201.1–20 | ⏳ | svayamvara_1_201_1-20.md |
+| 1.201.21–24 | ⏳ | svayamvara_1_201_21-24.md |
+
+
+## Adhyay 202 Svayaṃvaraparva — Celestial hosts fill the sky while Kṛṣṇa recognizes the disguised Pāṇḍavas among the Brāhmaṇas and points them out to Balarāma. (1–41)
+| Range | Status | File |
+|---|---|---|
+| 1.202.1–20 | ⏳ | svayamvara_1_202_1-20.md |
+| 1.202.21–40 | ⏳ | svayamvara_1_202_21-40.md |
+| 1.202.41–41 | ⏳ | svayamvara_1_202_41-41.md |
+
+
+## Adhyay 203 Svayaṃvaraparva — While anxious Brāhmaṇas urge that the youth be restrained to avert ridicule, admirers read his majestic bearing as a sure sign of strength. (1–37)
+| Range | Status | File |
+|---|---|---|
+| 1.203.1–20 | ⏳ | svayamvara_1_203_1-20.md |
+| 1.203.21–37 | ⏳ | svayamvara_1_203_21-37.md |
+
+
+## Adhyay 204 Svayaṃvaraparva — Invoking the Kṣatriya right to the svayaṃvara, the kings threaten to burn Draupadī while declaring the Brāhmaṇa inviolable. (1–26)
+| Range | Status | File |
+|---|---|---|
+| 1.204.1–20 | ⏳ | svayamvara_1_204_1-20.md |
+| 1.204.21–26 | ⏳ | svayamvara_1_204_21-26.md |
+
+
+## Adhyay 205 Svayaṃvaraparva — Declaring fighting Brāhmaṇas fair game, Karṇa charges Arjuna, Śalya engages Bhīma, and Duryodhana spars lightly with the Brāhmaṇas. (1–69)
+| Range | Status | File |
+|---|---|---|
+| 1.205.1–20 | ⏳ | svayamvara_1_205_1-20.md |
+| 1.205.21–40 | ⏳ | svayamvara_1_205_21-40.md |
+| 1.205.41–60 | ⏳ | svayamvara_1_205_41-60.md |
+| 1.205.61–69 | ⏳ | svayamvara_1_205_61-69.md |
+
+
+## Adhyay 206 Svayaṃvaraparva — Hearing Arjuna’s devoted words, all five Pāṇḍavas gaze upon Draupadī’s divinely fashioned beauty and feel desire stir within; reading their hearts, Yudhiṣṭhira recalls Vyāsa’s prophecy. (1–29)
+| Range | Status | File |
+|---|---|---|
+| 1.206.1–20 | ⏳ | svayamvara_1_206_1-20.md |
+| 1.206.21–29 | ⏳ | svayamvara_1_206_21-29.md |
+
+
+## Adhyay 207 Svayaṃvaraparva — Kuntī assigns half the meal to the mighty Bhīma; Draupadī joyfully serves all and then lies down without a trace of disdain at the feet of the five brothers on beds of kuśa grass and deerskins. (1–18)
+| Range | Status | File |
+|---|---|---|
+| 1.207.1–18 | ⏳ | svayamvara_1_207_1-18.md |
+
+
+## Adhyay 208 Svayaṃvaraparva — Dhṛṣṭadyumna describes how the second hero uprooted a tree to scatter the kings, led Draupadī to the potter’s hut where their mother sat with three other fiery youths, and how Draupadī served them all. (1–30)
+| Range | Status | File |
+|---|---|---|
+| 1.208.1–20 | ⏳ | svayamvara_1_208_1-20.md |
+| 1.208.21–30 | ⏳ | svayamvara_1_208_21-30.md |
+
+
+## Adhyay 209 Svayaṃvaraparva — Kuntī enters the inner apartments with Draupadī and is honored by the royal women; meanwhile, the five lion-gaited Pāṇḍavas awe Drupada’s court and take their costly seats in order without the slightest hesitation. (1–18)
+| Range | Status | File |
+|---|---|---|
+| 1.209.1–18 | ⏳ | svayamvara_1_209_1-18.md |
+
+
+## Adhyay 210 Svayaṃvaraparva — Adjured by truth and sacrificial merit, Yudhiṣṭhira casts off the brothers’ disguise and reveals that they are the five sons of Pāṇḍu. (1–34)
+| Range | Status | File |
+|---|---|---|
+| 1.210.1–20 | ⏳ | svayamvara_1_210_1-20.md |
+| 1.210.21–34 | ⏳ | svayamvara_1_210_21-34.md |
+
+
+## Adhyay 211 Svayaṃvaraparva — Inviting every view on this perplexing issue, Vyāsa hears Drupada reject polyandry as contrary to Veda and custom, while Dhṛṣṭadyumna raises the elder-brother taboo. (1–24)
+| Range | Status | File |
+|---|---|---|
+| 1.211.1–20 | ⏳ | svayamvara_1_211_1-20.md |
+| 1.211.21–24 | ⏳ | svayamvara_1_211_21-24.md |
+
+
+## Adhyay 212 Svayaṃvaraparva — When Maudgalya’s decaying thumb drops into his meal, Nālāyanī removes it and eats his leavings without hesitation, moving the sage to reveal his true majesty and offer a boon. (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.212.1–20 | ⏳ | svayamvara_1_212_1-20.md |
+| 1.212.21–28 | ⏳ | svayamvara_1_212_21-28.md |
+
+
+## Adhyay 213 Svayaṃvaraparva — When Maudgalya renounces worldly joy for union with Brahman and Nālāyanī pleads that she remains unsated, the sage decrees that she will be reborn as Drupada’s daughter with five husbands. (1–29)
+| Range | Status | File |
+|---|---|---|
+| 1.213.1–20 | ⏳ | svayamvara_1_213_1-20.md |
+| 1.213.21–29 | ⏳ | svayamvara_1_213_21-29.md |
+
+
+## Adhyay 214 Svayaṃvaraparva — Brahmā assures the gods that death will resume once Yama’s rite ends; returning to the Gaṅgā, Indra spots a drifting golden lotus and follows it upstream to a radiant weeping woman. (1–67)
+| Range | Status | File |
+|---|---|---|
+| 1.214.1–20 | ⏳ | svayamvara_1_214_1-20.md |
+| 1.214.21–40 | ⏳ | svayamvara_1_214_21-40.md |
+| 1.214.41–60 | ⏳ | svayamvara_1_214_41-60.md |
+| 1.214.61–67 | ⏳ | svayamvara_1_214_61-67.md |
+
+
+## Adhyay 215 Svayaṃvaraparva — Vyāsa affirms that Manu’s law forbids polyandry for ordinary mortals; rejoining Kuntī and her sons, he announces that today’s Moon enters auspicious Puṣya and directs Yudhiṣṭhira to wed Draupadī first. (1–29)
+| Range | Status | File |
+|---|---|---|
+| 1.215.1–20 | ⏳ | svayamvara_1_215_1-20.md |
+| 1.215.21–29 | ⏳ | svayamvara_1_215_21-29.md |
+
+
+## Adhyay 216 Svayaṃvaraparva — Kuntī blesses Draupadī with devotion to her husbands, heroic sons, royal consecration, and an Aśvamedha sacrifice. (1–19)
+| Range | Status | File |
+|---|---|---|
+| 1.216.1–19 | ⏳ | svayamvara_1_216_1-19.md |
+
+
+## Adhyay 217 Svayaṃvaraparva — Astonished that Kuntī and her sons survived the lac house, the kings cry shame upon Bhīṣma and Dhṛtarāṣṭra. (1–45)
+| Range | Status | File |
+|---|---|---|
+| 1.217.1–20 | ⏳ | svayamvara_1_217_1-20.md |
+| 1.217.21–40 | ⏳ | svayamvara_1_217_21-40.md |
+| 1.217.41–45 | ⏳ | svayamvara_1_217_41-45.md |
+
+
+## Adhyay 218 Vidurāgamanarājyalābhaparva — Karṇa orders the moats drained and flled, announces bounties for enemy kills, and dismisses cowards from the ranks.i (1–76)
+| Range | Status | File |
+|---|---|---|
+| 1.218.1–20 | ⏳ | viduragamanarajyalabha_1_218_1-20.md |
+| 1.218.21–40 | ⏳ | viduragamanarajyalabha_1_218_21-40.md |
+| 1.218.41–60 | ⏳ | viduragamanarajyalabha_1_218_41-60.md |
+| 1.218.61–76 | ⏳ | viduragamanarajyalabha_1_218_61-76.md |
+
+
+## Adhyay 219 Vidurāgamanarājyalābhaparva — In a Kumbhakonam expansion, Duryodhana laments to Śakuni that the Pāṇḍavas outwitted Purocana’s lac house and humiliated the kings. (1–38)
+| Range | Status | File |
+|---|---|---|
+| 1.219.1–20 | ⏳ | viduragamanarajyalabha_1_219_1-20.md |
+| 1.219.21–38 | ⏳ | viduragamanarajyalabha_1_219_21-38.md |
+
+
+## Adhyay 220 Vidurāgamanarājyalābhaparva — Duryodhana suggests bribing Drupada’s court to abandon Yudhiṣṭhira, keeping the Pāṇḍavas in Pañcāla, or alienating Draupadī from her five husbands. (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.220.1–20 | ⏳ | viduragamanarajyalabha_1_220_1-20.md |
+| 1.220.21–22 | ⏳ | viduragamanarajyalabha_1_220_21-22.md |
+
+
+## Adhyay 221 Vidurāgamanarājyalābhaparva — Karṇa refutes every bheda and dāna plot: the Pāṇḍavas are united by one wife, Draupadī cherishes her five husbands, and Drupada and Dhṛṣṭadyumna cannot be bribed. (1–25)
+| Range | Status | File |
+|---|---|---|
+| 1.221.1–20 | ⏳ | viduragamanarajyalabha_1_221_1-20.md |
+| 1.221.21–25 | ⏳ | viduragamanarajyalabha_1_221_21-25.md |
+
+
+## Adhyay 222 Vidurāgamanarājyalābhaparva — Bhīṣma argues that the Pāṇḍavas hold prior title, urges gracious partition, and warns that infamy ruins a king’s life. (1–19)
+| Range | Status | File |
+|---|---|---|
+| 1.222.1–19 | ⏳ | viduragamanarajyalabha_1_222_1-19.md |
+
+
+## Adhyay 223 Vidurāgamanarājyalābhaparva — Droṇa details the gifts for Draupadī, Kuntī, and the Pāñcālas, and proposes sending Duḥśāsana and Vikarṇa as an escort. (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.223.1–20 | ⏳ | viduragamanarajyalabha_1_223_1-20.md |
+| 1.223.21–28 | ⏳ | viduragamanarajyalabha_1_223_21-28.md |
+
+
+## Adhyay 224 Vidurāgamanarājyalābhaparva — Vidura equates Bhīṣma and Droṇa in righteousness to Rāma and Gaya, affirming that they can never give crooked or partisan advice. (1–32)
+| Range | Status | File |
+|---|---|---|
+| 1.224.1–20 | ⏳ | viduragamanarajyalabha_1_224_1-20.md |
+| 1.224.21–32 | ⏳ | viduragamanarajyalabha_1_224_21-32.md |
+
+
+## Adhyay 225 Vidurāgamanarājyalābhaparva — Rejoicing at Purocana’s demise and the lifting of his own infamy, Dhṛtarāṣṭra dispatches Vidura, who travels swiftly to Pañcāla bearing rich gifts. (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.225.1–20 | ⏳ | viduragamanarajyalabha_1_225_1-20.md |
+| 1.225.21–28 | ⏳ | viduragamanarajyalabha_1_225_21-28.md |
+
+
+## Adhyay 226 Vidurāgamanarājyalābhaparva — Kṛṣṇa approves the return to Hāstinapura, Drupada ratifies Kṛṣṇa’s supreme solicitude for the Pāṇḍavas, and Vidura enters Kuntī’s chamber to bow at her feet. (1–45)
+| Range | Status | File |
+|---|---|---|
+| 1.226.1–20 | ⏳ | viduragamanarajyalabha_1_226_1-20.md |
+| 1.226.21–40 | ⏳ | viduragamanarajyalabha_1_226_21-40.md |
+| 1.226.41–45 | ⏳ | viduragamanarajyalabha_1_226_41-45.md |
+
+
+## Adhyay 227 Vidurāgamanarājyalābhaparva — Vidura escorts Kuntī and Draupadī to Pāṇḍu’s palace, while citizens, guilds, and Kuru elders lavish hospitality upon the Pāṇḍavas. (1–110)
+| Range | Status | File |
+|---|---|---|
+| 1.227.1–20 | ⏳ | viduragamanarajyalabha_1_227_1-20.md |
+| 1.227.21–40 | ⏳ | viduragamanarajyalabha_1_227_21-40.md |
+| 1.227.41–60 | ⏳ | viduragamanarajyalabha_1_227_41-60.md |
+| 1.227.61–80 | ⏳ | viduragamanarajyalabha_1_227_61-80.md |
+| 1.227.81–100 | ⏳ | viduragamanarajyalabha_1_227_81-100.md |
+| 1.227.101–110 | ⏳ | viduragamanarajyalabha_1_227_101-110.md |
+
+
+## Adhyay 228 Vidurāgamanarājyalābhaparva — Master of the triple Veda and frequent soma-sacrificer, Nārada appears in dazzling attire—Indra-given garments, blazing golden earrings, and a silver parasol. (1–52)
+| Range | Status | File |
+|---|---|---|
+| 1.228.1–20 | ⏳ | viduragamanarajyalabha_1_228_1-20.md |
+| 1.228.21–40 | ⏳ | viduragamanarajyalabha_1_228_21-40.md |
+| 1.228.41–52 | ⏳ | viduragamanarajyalabha_1_228_41-52.md |
+
+
+## Adhyay 229 Vidurāgamanarājyalābhaparva — Like one being split in two, Sunda and Upasunda vow to conquer the three worlds and perform gruesome austerities on the Vindhya until the mountain itself smokes. (1–33)
+| Range | Status | File |
+|---|---|---|
+| 1.229.1–20 | ⏳ | viduragamanarajyalabha_1_229_1-20.md |
+| 1.229.21–33 | ⏳ | viduragamanarajyalabha_1_229_21-33.md |
+
+
+## Adhyay 230 Vidurāgamanarājyalābhaparva — Declaring total war on all sacrificers, the brothers and their soldiers slaughter priests, drown sacred fires, and shrug off the sages’ curses. (1–27)
+| Range | Status | File |
+|---|---|---|
+| 1.230.1–20 | ⏳ | viduragamanarajyalabha_1_230_1-20.md |
+| 1.230.21–27 | ⏳ | viduragamanarajyalabha_1_230_21-27.md |
+
+
+## Adhyay 231 Vidurāgamanarājyalābhaparva — The distressed sages and gods report every atrocity of Sunda and Upasunda; after brief reflection, Brahmā summons the divine architect Viśvakarman. (1–34)
+| Range | Status | File |
+|---|---|---|
+| 1.231.1–20 | ⏳ | viduragamanarajyalabha_1_231_1-20.md |
+| 1.231.21–34 | ⏳ | viduragamanarajyalabha_1_231_21-34.md |
+
+
+## Adhyay 232 Vidurāgamanarājyalābhaparva — Each claiming Tilottamā as his own wife, the brothers seize terrible maces and strike one another dead simultaneously; their women and Daitya retinue flee in terror. (1–33)
+| Range | Status | File |
+|---|---|---|
+| 1.232.1–20 | ⏳ | viduragamanarajyalabha_1_232_1-20.md |
+| 1.232.21–33 | ⏳ | viduragamanarajyalabha_1_232_21-33.md |
+
+
+## Adhyay 233 Vidurāgamanarājyalābhaparva — Blinded with rage, the robbed brāhmaṇa rushes to Khāṇḍavaprastha and berates the Pāṇḍavas for failing to protect him. (1–36)
+| Range | Status | File |
+|---|---|---|
+| 1.233.1–20 | ⏳ | viduragamanarajyalabha_1_233_1-20.md |
+| 1.233.21–36 | ⏳ | viduragamanarajyalabha_1_233_21-36.md |
+
+
+## Adhyay 234 Arjunavanavāsaparva — Reaching Gaṅgādvāra, Arjuna pitches camp while his brāhmaṇa companions kindle countless sacred fires along the riverbanks. (1–37)
+| Range | Status | File |
+|---|---|---|
+| 1.234.1–20 | ⏳ | arjunavanavasa_1_234_1-20.md |
+| 1.234.21–37 | ⏳ | arjunavanavasa_1_234_21-37.md |
+
+
+## Adhyay 235 Arjunavanavāsaparva — Visiting Naimiṣa, the eastern rivers, Gayā, Aṅga, Vaṅga, and Kaliṅga, Arjuna parts with his brāhmaṇa retinue at the borders of Kaliṅga. (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.235.1–20 | ⏳ | arjunavanavasa_1_235_1-20.md |
+| 1.235.21–28 | ⏳ | arjunavanavasa_1_235_21-28.md |
+
+
+## Adhyay 236 Arjunavanavāsaparva — Told that five crocodiles prey upon ascetics in those waters, the fearless Arjuna plunges into Saubhadra-tīrtha and is seized by the leg. (1–24)
+| Range | Status | File |
+|---|---|---|
+| 1.236.1–20 | ⏳ | arjunavanavasa_1_236_1-20.md |
+| 1.236.21–24 | ⏳ | arjunavanavasa_1_236_21-24.md |
+
+
+## Adhyay 237 Arjunavanavāsaparva — Moved by their surrender, the sage clarifies that his curse is finite and promises restoration whenever a foremost hero hauls them ashore. (1–38)
+| Range | Status | File |
+|---|---|---|
+| 1.237.1–20 | ⏳ | arjunavanavasa_1_237_1-20.md |
+| 1.237.21–38 | ⏳ | arjunavanavasa_1_237_21-38.md |
+
+
+## Adhyay 238 Arjunavanavāsaparva — Taking initiation as a triple-staffed ascetic, Arjuna shelters in a banyan hollow during a downpour and meditates on Kṛṣṇa, who sees all from his palace. (1–42)
+| Range | Status | File |
+|---|---|---|
+| 1.238.1–20 | ⏳ | arjunavanavasa_1_238_1-20.md |
+| 1.238.21–40 | ⏳ | arjunavanavasa_1_238_21-40.md |
+| 1.238.41–42 | ⏳ | arjunavanavasa_1_238_41-42.md |
+
+
+## Adhyay 239 Arjunavanavāsaparva — Throngs of citizens, Balarāma with Revatī, King Ugrasena, Pradyumna, Sāmba, and the Vṛṣṇi nobles revel across the mountain. (1–28)
+| Range | Status | File |
+|---|---|---|
+| 1.239.1–20 | ⏳ | arjunavanavasa_1_239_1-20.md |
+| 1.239.21–28 | ⏳ | arjunavanavasa_1_239_21-28.md |
+
+
+## Adhyay 240 Arjunavanavāsaparva — Lost in thought of Subhadrā, Arjuna sees Balarāma and the Vṛṣṇi chiefs approach; spotting the ascetic, they gather around him with deep reverence. (1–31)
+| Range | Status | File |
+|---|---|---|
+| 1.240.1–20 | ⏳ | arjunavanavasa_1_240_1-20.md |
+| 1.240.21–31 | ⏳ | arjunavanavasa_1_240_21-31.md |
+
+
+## Adhyay 241 Arjunavanavāsaparva — After honoring his secret guest, Kṛṣṇa presents the ascetic to his sister Subhadrā and charges her to lodge and serve him in the maiden quarters. (1–90)
+| Range | Status | File |
+|---|---|---|
+| 1.241.1–20 | ⏳ | arjunavanavasa_1_241_1-20.md |
+| 1.241.21–40 | ⏳ | arjunavanavasa_1_241_21-40.md |
+| 1.241.41–60 | ⏳ | arjunavanavasa_1_241_41-60.md |
+| 1.241.61–80 | ⏳ | arjunavanavasa_1_241_61-80.md |
+| 1.241.81–90 | ⏳ | arjunavanavasa_1_241_81-90.md |
+
+
+## Adhyay 242 Arjunavanavāsaparva — Completing the four fire-witnessed classes, Arjuna contrasts the mantra-free gāndharva union and begins enumerating the auspicious astrological factors of the night. (1–52)
+| Range | Status | File |
+|---|---|---|
+| 1.242.1–20 | ⏳ | arjunavanavasa_1_242_1-20.md |
+| 1.242.21–40 | ⏳ | arjunavanavasa_1_242_21-40.md |
+| 1.242.41–52 | ⏳ | arjunavanavasa_1_242_41-52.md |
+
+
+## Adhyay 243 Arjunavanavāsaparva — Following Arjuna’s command to load the chariot with weapons, Subhadrā goes to the palace and asks the guards for Śārṅgin’s armed chariot to conclude her vow. (1–38)
+| Range | Status | File |
+|---|---|---|
+| 1.243.1–20 | ⏳ | arjunavanavasa_1_243_1-20.md |
+| 1.243.21–38 | ⏳ | arjunavanavasa_1_243_21-38.md |
+
+
+## Adhyay 244 Arjunavanavāsaparva — Delighted by the approaching host, Subhadrā volunteers to drive Arjuna’s chariot into battle, and Arjuna bids her charge Vipṛthu’s ranks. (1–59)
+| Range | Status | File |
+|---|---|---|
+| 1.244.1–20 | ⏳ | arjunavanavasa_1_244_1-20.md |
+| 1.244.21–40 | ⏳ | arjunavanavasa_1_244_21-40.md |
+| 1.244.41–59 | ⏳ | arjunavanavasa_1_244_41-59.md |
+
+
+## Adhyay 245 Arjunavanavāsaparva — Kṛṣṇa justifies Arjuna’s kṣatriya abduction, praises his peerless lineage, and warns that no warrior in the three worlds save Śiva can defeat him. (1–36)
+| Range | Status | File |
+|---|---|---|
+| 1.245.1–20 | ⏳ | arjunavanavasa_1_245_1-20.md |
+| 1.245.21–36 | ⏳ | arjunavanavasa_1_245_21-36.md |
+
+
+## Adhyay 246 Arjunavanavāsaparva — Subhadrā readily agrees; Arjuna summons the young cowherd women of the settlement to escort her and dispatches her in red silk and cowherdess guise. (1–33)
+| Range | Status | File |
+|---|---|---|
+| 1.246.1–20 | ⏳ | arjunavanavasa_1_246_1-20.md |
+| 1.246.21–33 | ⏳ | arjunavanavasa_1_246_21-33.md |
+
+
+## Adhyay 247 Arjunavanavāsaparva — Led by Uddhava, Satyaki, Pradyumna, Samba, and other Vrishni, Bhoja, and Andhaka princes, the Yadavas bring rich bridal gifts to Khandavaprastha. (1–85)
+| Range | Status | File |
+|---|---|---|
+| 1.247.1–20 | ⏳ | arjunavanavasa_1_247_1-20.md |
+| 1.247.21–40 | ⏳ | arjunavanavasa_1_247_21-40.md |
+| 1.247.41–60 | ⏳ | arjunavanavasa_1_247_41-60.md |
+| 1.247.61–80 | ⏳ | arjunavanavasa_1_247_61-80.md |
+| 1.247.81–85 | ⏳ | arjunavanavasa_1_247_81-85.md |
+
+
+## Adhyay 248 Arjunavanavāsaparva — With Yudhiṣṭhira on the throne, fortune and wisdom find their anchor, and the citizens’ eyes and hearts delight in his rule. (1–45)
+| Range | Status | File |
+|---|---|---|
+| 1.248.1–20 | ⏳ | arjunavanavasa_1_248_1-20.md |
+| 1.248.21–40 | ⏳ | arjunavanavasa_1_248_21-40.md |
+| 1.248.41–45 | ⏳ | arjunavanavasa_1_248_41-45.md |
+
+
+## Adhyay 249 Khāṇḍavadāha — Agni explains that Indra guards Khāṇḍava with rainclouds for his friend Takṣaka, and asks Kṛṣṇa and Arjuna to help him burn it. (1–85)
+| Range | Status | File |
+|---|---|---|
+| 1.249.1–20 | ⏳ | khandavadaha_1_249_1-20.md |
+| 1.249.21–40 | ⏳ | khandavadaha_1_249_21-40.md |
+| 1.249.41–60 | ⏳ | khandavadaha_1_249_41-60.md |
+| 1.249.61–80 | ⏳ | khandavadaha_1_249_61-80.md |
+| 1.249.81–85 | ⏳ | khandavadaha_1_249_81-85.md |
+
+
+## Adhyay 250 Khāṇḍavadāha — When the appointed time arrives, Brahmā directs Agni to seek the help of Arjuna and Vāsudeva near Khāṇḍava. (1–21)
+| Range | Status | File |
+|---|---|---|
+| 1.250.1–20 | ⏳ | khandavadaha_1_250_1-20.md |
+| 1.250.21–21 | ⏳ | khandavadaha_1_250_21-21.md |
+
+
+## Adhyay 251 Khāṇḍavadāha — Varuṇa gladly yields the wondrous Gāṇḍīva bow, two inexhaustible quivers, and the monkey-bannered chariot yoked with silver Gandharva steeds. (1–38)
+| Range | Status | File |
+|---|---|---|
+| 1.251.1–20 | ⏳ | khandavadaha_1_251_1-20.md |
+| 1.251.21–38 | ⏳ | khandavadaha_1_251_21-38.md |
+
+
+## Adhyay 252 Khāṇḍavadāha — Animals perish embracing their kin, birds fall back into the flames with scorched wings, and aquatic life dies as the forest ponds boil. (1–22)
+| Range | Status | File |
+|---|---|---|
+| 1.252.1–20 | ⏳ | khandavadaha_1_252_1-20.md |
+| 1.252.21–22 | ⏳ | khandavadaha_1_252_21-22.md |
+
+
+## Adhyay 253 Khāṇḍavadāha — Aśvasena’s mother swallows him to carry him aloft; Arjuna beheads her, but Indra bewilders him with a storm so Aśvasena escapes. (1–52)
+| Range | Status | File |
+|---|---|---|
+| 1.253.1–20 | ⏳ | khandavadaha_1_253_1-20.md |
+| 1.253.21–40 | ⏳ | khandavadaha_1_253_21-40.md |
+| 1.253.41–52 | ⏳ | khandavadaha_1_253_41-52.md |
+
+
+## Adhyay 254 Khāṇḍavadāha — Kṛṣṇa hurls his blazing discus Sudarśana, mowing down Dānavas, Rākṣasas, Piśācas, and Nāgas like Time itself while the weapon returns again and again to his hand. (1–47)
+| Range | Status | File |
+|---|---|---|
+| 1.254.1–20 | ⏳ | khandavadaha_1_254_1-20.md |
+| 1.254.21–40 | ⏳ | khandavadaha_1_254_21-40.md |
+| 1.254.41–47 | ⏳ | khandavadaha_1_254_41-47.md |
+
+
+## Adhyay 255 Khāṇḍavadāha — The gods explain the three innate debts of humanity—repaid by sacrifice, celibate study, and progeny—and urge Mandapāla to beget sons to unlock his worlds. (1–36)
+| Range | Status | File |
+|---|---|---|
+| 1.255.1–20 | ⏳ | khandavadaha_1_255_1-20.md |
+| 1.255.21–36 | ⏳ | khandavadaha_1_255_21-36.md |
+
+
+## Adhyay 256 Khāṇḍavadāha — Torn between rescuing one chick or dying with all four, Jaritā recalls the distinct destinies Mandapāla foretold for each son before deserting her. (1–23)
+| Range | Status | File |
+|---|---|---|
+| 1.256.1–20 | ⏳ | khandavadaha_1_256_1-20.md |
+| 1.256.21–23 | ⏳ | khandavadaha_1_256_21-23.md |
+
+
+## Adhyay 257 Khāṇḍavadāha — Suspecting their mother’s tale is a pious ruse, the chicks gently release her from maternal duty and bid her rejoin her husband while they face Agni. (1–18)
+| Range | Status | File |
+|---|---|---|
+| 1.257.1–18 | ⏳ | khandavadaha_1_257_1-18.md |
+
+
+## Adhyay 258 Khāṇḍavadāha — Sārisṛkva begs Agni to pass them by; Stambamitra hails Agni as the one all-sustaining cosmic whole, and Droṇa praises him as the indwelling digestive fire and supreme ground. (1–25)
+| Range | Status | File |
+|---|---|---|
+| 1.258.1–20 | ⏳ | khandavadaha_1_258_1-20.md |
+| 1.258.21–25 | ⏳ | khandavadaha_1_258_21-25.md |
+
+
+## Adhyay 259 Khāṇḍavadāha — Hearing Mandapāla lament Jaritā and their four sons by name, Lapitā replies with sharp jealousy. (1–37)
+| Range | Status | File |
+|---|---|---|
+| 1.259.1–20 | ⏳ | khandavadaha_1_259_1-20.md |
+| 1.259.21–37 | ⏳ | khandavadaha_1_259_21-37.md |
+
+
+## Adhyay 260 Khāṇḍavadāha — Satiated by the forest’s streams of fat, Agni appears to Arjuna; Indra descends with the Maruts to grant boons and promises Arjuna all celestial weapons once Śiva is pleased. (1–21)
+| Range | Status | File |
+|---|---|---|
+| 1.260.1–20 | ⏳ | khandavadaha_1_260_1-20.md |
+| 1.260.21–21 | ⏳ | khandavadaha_1_260_21-21.md |

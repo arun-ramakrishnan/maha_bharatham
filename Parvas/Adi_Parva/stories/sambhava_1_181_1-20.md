@@ -1,0 +1,275 @@
+# Saṃbhavaparva 1.181.1–20 (Drupada's Quest for a Slayer-Son: Yāja and Upayāja Found)
+> **Chain:** [« 1.180.21–32](sambhava_1_180_21-32.md) · **1.181.1–20** · [1.181.21–40 »](sambhava_1_181_21-40.md) · thread: Saṃbhavaparva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 181, verses 1–20  
+**Sanskrit:** store cells verbatim (store181.txt)  
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped  
+**BORI CE:** placard at 1.181.2 → BORI CE 1.155.1; no other divergence placards in this range.
+
+## Storyline
+
+The guest Brāhmaṇa turns to the wounded king himself: filled with unforgiving wrath (amarṣa), Drupada wandered through many Brāhmaṇa settlements seeking twice-born sages perfected in Vedic rites (1.181.1). Longing for a son's birth, his mind stricken with grief, he slept no more, brooding ever on the enmity with Droṇa and thinking constantly, "I have no supreme offspring" (1.181.2); in despair he denounced his born sons — "Fie upon my kinsmen!" — and gave himself to heavy sighs, burning to retaliate against Droṇa (1.181.3). Reflecting on Droṇa's power, discipline, training, and deeds, he found no way to match him through Kṣatriya strength alone (1.181.4); striving as he might, the best of kings found no path, and wandered the Gaṅgā's bank near the Kalmāṣī (1.181.5). There the lord of earth came upon a sacred Brāhmaṇa settlement where no twice-born man lacked the snātaka's (Vedic graduate's) initiation, and none was devoid of vows (1.181.6); there he saw two illustrious brahmarṣis (brahmin seers) of whetted vows, deep in Vedic study — Yāja and Upayāja, serene and grounded in supreme sacred knowledge (1.181.7), devoted to Saṃhitā-recitation, Kaśyapa by gotra (clan-line), sons of Tārā (the Sun-maiden), of composed form and richest virtue (1.181.8). Untiringly he waited on both with every desirable offering, discerned their spiritual power, and approached the younger in private (1.181.9); courting the steadfast Upayāja with pleasing gifts, devoted to washing his feet, sweet-spoken, granting every wish, Drupada took refuge in him (1.181.10). Honoring him in due form, he asked: by what ritual act may I win a son destined to be Droṇa's death (1.181.11) — and a daughter of choice complexion who shall be Arjuna's wife? When that rite is done, O Upayāja, I bestow on you an arbuda (a hundred million) of cows (1.181.12); or whatever else is dearest to your heart — all I shall give, no doubt of it (1.181.13). The sage replied simply: "I will not" (1.181.14). Drupada served on; and at the year's end Upayāja addressed the king in gentle tones at an opportune moment (1.181.15), telling the parable of his elder brother: wandering the dense forest, Yāja picked up a fruit fallen on ground of unknown ritual purity (1.181.16); following behind, I saw my brother's improper act — he never hesitates in accepting what is tainted (1.181.17); looking at the fruit he did not discern the faults that bind sin to the eater; one who cannot discriminate purity in small matters — how will he elsewhere? (1.181.18); even while dwelling in his teacher's house studying the Saṃhitās, he ate the alms discarded by others (1.181.19); praising the flavors of food again and again without fastidiousness — by the eye of inference (tarka-cakṣus), I judge my brother desirous of rewards (1.181.20).
+
+## 1.181.1–3 — Sleepless Wrath; "Fie upon My Kinsmen" [Saṃbhavaparva]
+
+The fee's recipient begins his counter-campaign in wrath and insomnia (1.181.1–1.181.2), turning even on the sons he has (1.181.3).
+
+> अमर्षी द्रुपदो राजा कर्मसिद्धान्द्धिर्षभान्। अन्विच्छन्परिचक्राम ब्राह्मणावसथान्बहून् ॥ १ ॥
+
+**Translation:** The Brāhmaṇa said: Filled with unforgiving wrath, King Drupada wandered through many Brāhmaṇa settlements in search of foremost twice-born sages perfected in Vedic rites.
+
+**What happens:** Drupada becomes a seeker: wrath (amarṣa) turns the humiliated king into a shopper for brahmin craft.
+
+**Word-by-word:** अमर्षी (filled with unforgiving wrath) द्रुपदः राजा (King Drupada) कर्मसिद्धान् (perfected in rites) द्विर्षभान् (bulls of the twice-born — as stored द्धिर्षभान्) · अन्विच्छन् (seeking) परिचक्राम (he circled) ब्राह्मणावसथान् बहून् (many Brāhmaṇa settlements)
+
+> पुत्रजन्म परीप्सन्वै शोकोपहतचेतनः। द्रोणेन वैरं द्रुपदो न सुष्वाप स्मरन्सदा। नास्ति श्रेष्ठमपत्यं म इति नित्यमचिन्तयत् ॥ २ ॥
+
+**Translation:** Longing for the birth of a son, his mind stricken with grief, Drupada never slept, brooding ever upon his enmity with Droṇa and thinking constantly, 'I have no supreme offspring.'
+
+**What happens:** The wound of v. 32 (previous range) becomes insomnia and a mantra: "I have no supreme offspring."
+
+**Word-by-word:** पुत्रजन्म परीप्सन्वै (longing for a son's birth) शोकोपहतचेतनाः (mind stricken with grief — as stored शोकोपहतचेतनः) · द्रोणेन वैरम् (the enmity with Droṇa) द्रुपदः (Drupada) न सुष्वाप (did not sleep) स्मरन् सदा (remembering ever) · नास्ति श्रेष्ठम् अपत्यम् (there is no supreme offspring) म इति (of me — thus) नित्यम् अचिन्तयत् (he thought constantly)
+
+> जातान्पुत्रान्स निर्वेदान्द्ि्बन्धूनिति चाब्रवीत्। निःश्वासपरमश्चासीद्रोणं प्रतिचिकीर्षया ॥ ३ ॥
+
+**Translation:** In despair he spoke of the sons already born to him, saying, 'Fie upon my kinsmen!'—and he gave himself wholly to heavy sighs, burning to retaliate against Droṇa.
+
+**What happens:** The living sons are discounted aloud — nirveda (despair) as inheritance-audit.
+
+**Word-by-word:** जातान् पुत्रान् (the sons already born) सः (he) निर्वेदात् (out of despair) द्विषन् बन्धून् (denouncing his kinsmen — as stored द्ि्बन्धून्) इति च अब्रवीत् (and so he spoke) · निःश्वासपरमः च आसीत् (he was given over to sighs) द्रोणम् प्रति (against Droṇa) चिकीर्षया (with intent to repay — as stored)
+
+**Imagery, sound & craft:** the tri-line śloka of v. 2 is built on a night-thought — a heartbeat loop of memory (smaran sadā) — while v. 3 lets wrath speak its one obscenity at family.
+**The human moment:** a father counts his sons and finds them insufficient — grief turned arithmetic.
+**Significance:** the poem justifies the coming fire-birth as the only remedy: ordinary sons are, in his ledger, zeros.
+
+## 1.181.4–5 — No Way through Kṣatriya Strength [Saṃbhavaparva]
+
+The audit of Droṇa's powers closes the kṣatra account (1.181.4); the king takes to the riverbank at Kalmāṣī, wandering (1.181.5).
+
+> प्रभावं विनयं शिक्षां द्रोणस्य चरितानि च। क्षात्रेण च बलेनास्य चिन्तयन्नाध्यगच्छत ॥ ४ ॥
+
+**Translation:** Reflecting upon Droṇa's power, discipline, mastery of arms, and deeds, he found no means to match him through Kṣatriya strength alone.
+
+**What happens:** The strategic conclusion: Drupada prices Droṇa's prabhāva (power), vinaya (discipline), śikṣā (training) — and finds kṣātra-bala (warrior strength) insolvent.
+
+**Word-by-word:** प्रभावम् (the power) विनयम् (the discipline) शिक्षाम् (the training) द्रोणस्य (of Droṇa) चरितानि च (and the deeds) · क्षात्रेण च बलेन (by Kṣatriya strength) अस्य (his) चिन्तयन् (reflecting) आध्यगच्छत (he perceived)
+
+> प्रतिकर्तुं नृपश्रेष्ठो यतमानोऽपि भारत। अभितः सोऽथ कल्माषीं गङ्गाकूले परिभ्रमन् ॥ ५ ॥
+
+**Translation:** Even while striving hard to retaliate, that best of kings could find no way, O Bhārata; so he wandered along the bank of the Gaṅgā near Kalmāṣī.
+
+**What happens:** The best of kings walks the bank at Kalmāṣī — named like the "black-spotted" river it is, a man of stained fortune pacing water.
+
+**Word-by-word:** प्रतिकर्तुम् (to retaliate) नृपश्रेष्ठः (the best of kings) यतमानः अपि (striving though he was) भारत (O Bhārata) · अभितः (around) सः अथ (he then) कल्माषीम् (along the Kalmāṣī, the "black-spotted" stream) गङ्गाकूले (on the Gaṅgā's bank) परिभ्रमन् (wandered)
+
+**Imagery, sound & craft:** an inventory verse (four nouns of Droṇa's excellence) answered by a landscape of defeat — the wandering verb paribhraman, circles without destination.
+**The human moment:** the general admits the war cannot be fought with the army he has.
+**Significance:** the conclusion "brahman means only" (kṣātra-bala failing) licenses the whole sacrifice arc — the epic's longest bow drawn from a bookkeeping decision.
+
+## 1.181.6–8 — the Sacred Settlement; Yāja and Upayāja [Saṃbhavaparva]
+
+The wanderer finds a settlement where every twice-born is a snātaka (Vedic graduate) of vows (1.181.6), and within it two brahmarṣis at study, Yāja and Upayāja (1.181.7), Kaśyapa-gotra, sons of Tārā, perfectly composed (1.181.8).
+
+> ब्राह्मणावसथं पुण्यमाससाद महीपतिः। तत्र नास्नातकः कश्चिन्न चासीदव्रती द्विजः ॥ ६ ॥
+
+**Translation:** There the lord of the earth came upon a sacred Brāhmaṇa settlement where not a single twice-born man was uninitiated as a Vedic graduate, nor any devoid of vows.
+
+**What happens:** The credential check: a village audited by snātaka-hood (completed Vedic studentship) and vrata (vows) — pure inventory.
+
+**Word-by-word:** ब्राह्मणावसथम् (a Brāhmaṇa settlement) पुण्यम् (sacred) आससाद (he came upon) महीपतिः (the lord of earth) · तत्र (there) न आसीत् (there was not) अस्नातकः (one without snātaka status, Vedic graduation) कश्चित् (any) न च आसीत् (nor was there) अव्रती (any devoid of vows) द्विजः (a twice-born man)
+
+> अधीयानौ महाभागौ सोऽप्यत्संशितन्रतौ। याजोपयाजौ ब्रह्मर्षी शाम्यन्तौ परमेष्ठिनौ ॥ ७ ॥
+
+**Translation:** There he saw two illustrious Brāhmaṇa sages of strict vows, engaged in Vedic study—Yāja and Upayāja, serene and grounded in supreme sacred knowledge.
+
+**What happens:** The principals enter: Yāja ("Sacrificer") and Upayāja ("Assistant-Sacrificer") — even their names divide the rite between them.
+
+**Word-by-word:** अधीयानौ (two engaged in study) महाभागौ (illustrious) सः अपश्यत् (he saw — as stored सोऽप्यत्) संशितव्रतौ (of whetted vows — as stored संशितन्रतौ) · याजोपयाजौ (Yāja and Upayāja) ब्रह्मर्षी (two brahmarṣis, brahmin seers) शान्तौ (serene — as stored शाम्यन्तौ) परमेष्ठिनौ (grounded in supreme knowledge)
+
+> संहिताध्ययने युक्तौ गोत्रतश्चापि काश्यपौं। तारणेयौ युक्तरूपौ ब्राह्मणावृषिसत्तमौ ॥ ८ ॥
+
+**Translation:** Devoted to the study of the Saṃhitās, belonging to the Kaśyapa gotra, born of a maiden, those two foremost sages were richly endowed with every virtue.
+
+**What happens:** The brothers are credentialed in full: Saṃhitā-reciters, Kaśyapa by gotra (clan-line), tāraṇeya (sons of Tārā, the Sun-maiden), matched in form and virtue.
+
+**Word-by-word:** संहिताध्ययने युक्तौ (joined in Saṃhitā-study) गोत्रतः चापि काश्यपौ (Kaśyapa by clan-line — as stored काश्यपौं) · तारणेयौ (sons of Tārā, the Sun-maiden) युक्तरूपौ (of composed form) ब्राह्मणौ ऋषिसत्तमौ (two Brāhmaṇas, best of sages — as stored ब्राह्मणावृषिसत्तमौ)
+
+**Imagery, sound & craft:** three verses of pure dossier — settlement, pair, credentials; the epic vetting its ritual specialists the way it vetted its warriors.
+**The human moment:** a broken king reads help-wanted signs in a village of finished scholars.
+**Significance:** the names themselves are the plot: Yāja will officiate, Upayāja (yaj, "to sacrifice," with upa-, "assistant") will intend — the younger carries the magic, the elder the appetite.
+
+## 1.181.9–13 — Service and the Request: Slayer-Son, Arjuna's Bride, an Arbuda of Cows [Saṃbhavaparva]
+
+Drupada serves both untiringly, reads their power, and singles out the younger (1.181.9); courting Upayāja with gifts and foot-service (1.181.10), he states his double order — a son to be Droṇa's death (1.181.11) and a daughter of choice complexion for Arjuna's wife — against an arbuda (hundred million) of cows (1.181.12), with an open pledge besides (1.181.13).
+
+> स तावामन्त्रयामास सर्वकामैरतन्द्रितः। बुद्धा बलं तयोस्तत्र कनीयांसमुपह्वरे ॥ ९ ॥
+
+**Translation:** Untiringly he waited upon both of them with every desirable offering; and having discerned their spiritual power, he approached the younger one in private.
+
+**What happens:** The king reads the room: after honoring both, he perceives where the force lies — in the younger brother.
+
+**Word-by-word:** सः (he) ताव् आमन्त्रयामास (he attended upon both) सर्वकामैः (with every desirable offering) अतन्द्रितः (untiringly) · बुद्ध्वा (having discerned — as stored बुद्धा) बलम् (the power) तयोः (of the two) तत्र (there) कनीयांसम् (the younger) उपाह्वरे (he approached in private)
+
+> प्रपेदे च्छन्दयन्कामैरुपयाजं धृतव्रतम्। पादशुश्रूषणे युक्तः प्रियवाक्सर्वकामदः ॥ १० ॥
+
+**Translation:** Courting the steadfast Upayāja with gifts to his liking, Drupada—devoted to washing his feet, sweet-spoken, and granting every wish—took refuge in him.
+
+**What happens:** A king becomes a foot-washer: the courtier's toolkit (gifts, sweet words, every wish granted) aimed at a sage.
+
+**Word-by-word:** प्रपेदे (he took refuge) च्छन्दयन् (courting) कामैः (with pleasing gifts) उपयाजम् (Upayāja) धृतव्रतम् (of steadfast vow) · पादशुश्रूषणे युक्तः (devoted to serving his feet) प्रियवाक् (sweet-spoken) सर्वकामदः (granting every wish)
+
+> अर्चयित्वा यथान्यायमुपयाजमुवाच सः। येन मे कर्मणा ब्रह्मान्यत्रः स्याद्रोणमृत्यवे ॥ ११ ॥
+
+**Translation:** Having honoured Upayāja in due form, he spoke to him: 'O Brāhmaṇa, by what ritual act may I obtain a son destined to be the death of Droṇa—
+
+**What happens:** The order is placed: a rite that yields a son whose destiny is Droṇa's death.
+
+**Word-by-word:** अर्चयित्वा (having honored) यथान्यायम् (in due form) उपयाजम् (Upayāja) उवाच सः (he spoke) · येन (by which) मे कर्मणा (by the rite of mine) ब्रह्मान्यत्रः (through brahman power unyoked — as stored; the sense: secured by brahman means) स्यात् (may there be) द्रोणमृत्यवे (a death for Droṇa)
+
+> अर्जुनस्य भवेद्धार्या भवेद्या वरवर्णिनी। उपयाज कृते तस्मिन् गवां दाताऽस्मि तेऽर्बुदं ॥ १२ ॥
+
+**Translation:** and a fair-complexioned daughter who shall become the wife of Arjuna? Once that rite is performed, O Upayāja, I shall bestow upon you a hundred million cows.
+
+**What happens:** The order doubles — a daughter of varavarṇinī complexion, specified for Arjuna — priced at an arbuda (hundred million) of cows.
+
+**Word-by-word:** अर्जुनस्य भवेद् भार्या (let her become Arjuna's wife) भवेत् या (she who shall be) वरवर्णिनी (of choice complexion) · उपयाज (O Upayāja) कृते तस्मिन् (that rite performed) गवाम् (of cows) दाता अस्मि (I shall be the giver) ते (to you) अर्बुदम् (an arbuda, a hundred million)
+
+> यद्धा तेऽन्यद्विजश्रेष्ठ मनसः सुप्रियं भवेत्। सर्वं त्ते प्रदाताऽहं न हि मेऽत्रास्ति संशयः ॥ १३ ॥
+
+**Translation:** 'Or whatever else, O best of the twice-born, may be exceedingly dear to your heart—all that I shall surely give you; of this let there be no doubt.'
+
+**What happens:** The blank-check clause: whatever the heart desires, pledged without doubt.
+
+**Word-by-word:** यद् वा ते (or what for you) अन्यत् (else) द्विजश्रेष्ठ (O best of the twice-born) मनसः (of the heart) सुप्रियम् (exceedingly dear) भवेत् (may be) · सर्वम् (all) तु ते (that indeed to you) प्रदाता अहम् (I shall give) न हि मे अत्र अस्ति (there is truly for me here) संशयः (no doubt)
+
+**Imagery, sound & craft:** the order is itemized like an invoice — son (for death), daughter (for Arjuna), fee (arbuda), plus open credit; the king has learned that brahman craft, like kṣatra craft, runs on fees.
+**The human moment:** a man specifying his children before they exist — even the complexion, even the husband.
+**Significance:** Drupada names Arjuna here, before knowing him — the humiliation's second life: he orders the family he will one day bind to his own.
+
+## 1.181.14–15 — "I Will Not"; a Year of Service [Saṃbhavaparva]
+
+The sage answers in two words (1.181.14) — and the king serves on until, at the year's end, Upayāja speaks gently and at the right moment (1.181.15).
+
+> इत्युक्तो नाहमित्येवं तमृषिः प्रत्यभाषत। आराधयिष्यन्द्रुपदः स तं पर्यचरत्पुनः ॥ १४ ॥
+
+**Translation:** Thus addressed, the sage replied to him simply, 'I will not.' Yet Drupada, determined to propitiate him, continued to serve him.
+
+**What happens:** The refusal that tests the suitor: nāham iti — "I will not" — and Drupada's answer is persistence.
+
+**Word-by-word:** इति उक्तः (thus addressed) नाहमिति (saying "I will not") एवम् (thus) तम् (to him) ऋषिः (the sage) प्रत्यभाषत (replied) · आराधयिष्यन् (determined to propitiate) द्रुपदः (Drupada) सः (he) तम् (him) पर्यचरत् (served about) पुनः (again)
+
+> ततः संवत्सरस्यान्ते द्रुपदं स द्धिजोत्तमः। उपयाजोऽब्रवीत्काले राजन्मधुरया गिरा ॥ १५ ॥
+
+**Translation:** Then, at the close of a full year, that foremost of Brāhmaṇas, Upayāja, addressed Drupada at an opportune moment in gentle tones.
+
+**What happens:** One year of service; then the sage opens negotiations — kāle, at the ripe moment, in sweet speech.
+
+**Word-by-word:** ततः (then) संवत्सरस्य अन्ते (at the year's end) द्रुपदम् (Drupada) सः द्विजोत्तमः (that best of the twice-born — as stored द्धिजोत्तमः) · उपयाजः अब्रवीत् (Upayāja addressed) काले (at the opportune moment) राजन् (O king) मधुरया गिरा (with gentle speech)
+
+**Imagery, sound & craft:** the scene measures the king's resolve in service-verbs (paryacarat) and a clock (samvatsara-ante); refusal first, sweetness later — the sage negotiates like the epic's best courtiers.
+**The human moment:** a monarch serving a foot-washing apprenticeship for a year — pride's second tuition.
+**Significance:** Upayāja's year of silence prices the king's need exactly; nothing in this adhyāya is free, not even speech.
+
+## 1.181.16–20 — the Fallen-Fruit Parable [Saṃbhavaparva]
+
+Upayāja testifies against his own brother: Yāja picked up a fallen fruit of unknown purity in the deep forest (1.181.16); following behind, Upayāja saw the improper act — the brother never hesitates at the tainted (1.181.17); one blind to small faults cannot be trusted elsewhere (1.181.18); in the guru's house he ate others' discarded alms (1.181.19); praising food's flavors without fastidiousness — by tarka-cakṣus (the eye of inference), Upayāja judges his brother a man of appetites (1.181.20).
+
+> ज्येष्ठो भ्राता ममागृह्माद्विचरन् गहने वने। अपरिज्ञातशौचायां भूमौ निपतितं फलम् ॥ १६ ॥
+
+**Translation:** 'Once, while wandering in the dense forest, my elder brother picked up a fruit that had fallen upon ground whose ritual purity was unknown.
+
+**What happens:** Exhibit one: a fruit, an unknown floor, and a brother's unhesitating hand.
+
+**Word-by-word:** ज्येष्ठः भ्राता (my elder brother) मम (my) आगृह्णन् (picking up) विचरन् (wandering) गहने वने (in the dense forest) · अपरिज्ञातशौचायाम् (of unascertained purity) भूमौ (on the ground) निपतितम् (fallen) फलम् (a fruit)
+
+> तदपश्यमहं भ्रातुरसाम्प्रतमनुव्रजन्। विम्शं संकरादाने नायं कुर्यात्कदाचन ॥ १७ ॥
+
+**Translation:** Following behind him, I witnessed that improper act of my brother: he never hesitates when accepting things tainted by impurity.
+
+**What happens:** Exhibit two: the eye-witness clause — the younger brother has a file on the elder's appetite.
+
+**Word-by-word:** तत् अपश्यम् अहम् (that I saw) भ्रातुः (my brother's) असाम्प्रतम् (impropriety) अनुव्रजन् (following behind) · विम्शम् (the fault — as stored) संकरादाने (in accepting the tainted — saṃkara, impure mixture) नायम् कुर्यात् कदाचन (this one would never [hold back] — per the English sense, "never hesitates")
+
+> दृष्ट्या फलस्य नापश्यद्दोषान्यापानुबन्धकान्। विविनक्ति न शौचं यः सोऽन्यत्रापि कथं भवेत् ॥ १८ ॥
+
+**Translation:** Looking at the fruit, he did not discern the faults that entail sinful consequences; one who does not discriminate purity in small matters—how will he do so elsewhere?
+
+**What happens:** The maxim: small-blindness predicts great-blindness; śauca (purity) is a habit, not an event.
+
+**Word-by-word:** दृष्ट्या (by sight) फलस्य (of the fruit) नापश्यत् (he did not see) दोषान् (the faults) अयापानुबन्धकान् (entailing sinful consequence — as stored यापानुबन्धकान्) · विविनक्ति न शौचम् (does not discriminate purity) यः (who) सः (he) अन्यत्रापि (elsewhere) कथम् (how) भवेत् (would he fare)
+
+> संहिताध्ययनं कुर्वन्वसन्गुरुकुले च यः। भैक्षमुत्सृष्टमन्येषां भुङ्गे स्म च यदा तदा ॥ १९ ॥
+
+**Translation:** Even while dwelling in his teacher's house studying the Saṃhitās, he used to eat the leftover alms discarded by others.
+
+**What happens:** Exhibit three: brahmacārin years spent eating the discarded bhikṣā (alms) of others.
+
+**Word-by-word:** संहिताध्ययनम् कुर्वन् (performing Saṃhitā-study) वसन् (dwelling) गुरुकुले च यः (in the guru's house — who) · भैक्षम् (alms) उत्सृष्टम् (discarded) अन्येषाम् (by others) भुङ्क्ते स्म च यदा तदा (he ate, whenever — as stored भुङ्गे)
+
+> कीर्तयन्गुणमन्नानामघृणी च पुनः पुनः। तं वै फलार्थिनं मन्ये भ्रातरं तर्कचक्षुषा ॥ २० ॥
+
+**Translation:** Praising the flavours of foods again and again without fastidiousness—by the eye of inference, I judge that brother of mine to be desirous of worldly rewards.'
+
+**What happens:** The verdict: tarka-cakṣus (the inference-eye) concludes — Yāja is phalārthin, a man who wants fruit, i.e. payment.
+
+**Word-by-word:** कीर्तयन् (praising) गुणम् (the merits) अन्नानाम् (of foods) अघृणी (without fastidiousness) च पुनः पुनः (again and again) · तम् वै (him indeed) फलार्थिनम् (desirous of fruit, i.e. reward) मन्ये (I judge) भ्रातरम् (my brother) तर्कचक्षुषा (with the eye of inference)
+
+**Imagery, sound & craft:** a five-verse parable assembled like a courtroom — exhibit, witness, maxim, record, verdict — and the detective's instrument is named on the record: tarka-cakṣus, inference as an eye.
+**The human moment:** one brother testifying to another's greed, in the tone of family grievance — accuracy sharpened by resentment.
+**Significance:** the moral defect is the qualification: Yāja's appetite is why he will officiate, for a fee, where purer sages refuse — the rite of vengeance is bought from the right kind of sinner.
+
+## Story Analysis
+
+Structurally the range is a purchase, and the epic insists on showing every step of the transaction: credentialing (1.181.6–8), courtship with gifts and foot-service (1.181.9–10), itemized order (1.181.11–13), refusal (1.181.14), a year of retained silence (1.181.15), and finally the sales-pitch disguised as a parable (1.181.16–20). The symmetry with the previous adhyāya is exact and deliberate: Droṇa paid nothing for his weapons but asked correctly of a renouncer; Drupada pays everything and must still ask correctly of a keeper of vows. Both heroes of this half of the arc are shoppers for other people's power — and both must learn that the shopper's grammar (fees, credit, blank checks) is the only language sages reliably hear.
+
+The parable is the range's masterpiece and its moral pivot. Upayāja does not extol himself; he prosecutes his own brother with a three-exhibit case — unclean fruit accepted (1.181.16), discarded alms eaten (1.181.19), flavors praised again and again (1.181.20) — and reads greed from data by the "eye of inference" (1.181.20). The performance does double duty: it establishes the younger brother's purity by contrast, and it explains why the elder will serve — because he is precisely the kind of brahmin the king's money can move. The epic thereby secures both outcomes at once: the rite will be performed (Yāja's appetite guarantees it) and the purer hand will guide it (Upayāja's distaste disciplines it).
+
+The deepest irony is legible only across ranges: the king who refuses kṣatriya means (1.181.4) and goes shopping for brahman power has learned this method from his enemy — Droṇa's whole career is brahman power weaponized for a private grievance. Drupada's counter-ritual is not an alternative to Droṇa's way; it is Droṇa's way re-run with the fee inverted, guru and patron swapped. And his specification — a daughter "of choice complexion" for Arjuna's wife (1.181.12) — is made, at this moment, of pure ignorance: the Arjuna he orders for his daughter is the boy who bound him in Chatravatī, a fact the tale's listeners know and its purchaser does not.
+
+## The Arc, Scene by Scene
+
+1. **Sleepless wrath (1.181.1–3)** — the humiliated king audits his family and finds them insufficient.
+2. **The strategic admission (1.181.4–5)** — kṣatriya strength declared insolvent; wandering at Kalmāṣī.
+3. **The credential check (1.181.6–8)** — a village of snātakas; Yāja and Upayāja enter the poem.
+4. **The order placed (1.181.9–13)** — service, then the invoice: slayer-son, Arjuna's bride, an arbuda of cows.
+5. **Refusal and persistence (1.181.14–15)** — "I will not"; a year of service; gentle tones at the year's end.
+6. **The fruit-parable (1.181.16–20)** — the brother's appetite proven by exhibits; inference delivers the verdict.
+
+## Character studies
+
+- **Drupada (1.181.1–15)** — wrath converted into method: the impatient king of 1.180.32 has become a patient shopper, willing to wash feet for a year; his specifications (slayer-son, Arjuna's bride) reveal both grief and vanity.
+- **Upayāja (1.181.9–20)** — the ascetic as negotiator: refusal, silence, then the gentle year-end pitch; his parable is pure technique, and its target is his own blood.
+- **Yāja (1.181.16–20, present as testimony)** — the absent protagonist: judged by three exhibits into the role of officiant; the epic's honest recognition that vengeance requires a hungry priest.
+- **Droṇa (1.181.2–4, present as memory)** — the invisible standard: four nouns of excellence (power, discipline, training, deeds) against which every brahmin purchase is measured.
+
+## Themes
+
+- **Wrath as institution (1.181.1–2):** amarṣa organized into insomnia, mantras, and procurement — the emotion that runs the arc's second half.
+- **Brahman means over kṣatriya strength (1.181.4–6):** the strategic retreat that decides the epic's next decade; class-power acknowledged as superior power.
+- **Payment as piety (1.181.11–13):** the arbuda of cows and the blank check; ritual service priced like any other craft.
+- **Inference as moral instrument (1.181.16–20):** tarka-cakṣus reading a soul from a fruit; character analysis as detective method.
+
+## What Comes Next
+
+"Go to him; he will perform the sacrifice for you" — the king takes his invoice to Yāja's hermitage, raises the fee to eighty thousand cows, and hears Droṇa praised as a second Jāmadagnya before the vaitāna rite is taught.
+
+---
+
+### Recension Note
+
+Store cells quoted verbatim in blockquotes; all twenty cells complete, matching their English (census clean). Extract placard at 1.181.2: $$[ BORI CE 1.155.1 ]$$. Extract slice placard at 1.181.1: ॥ श्रीमन्महाभारते आदिपर्व – चैत्ररथपर्व ॥ ॥ १८१तमः अध्यायः – द्रुपदयज्ञे धृष्ट्यम्द्रपद्योरुत्पत्तिः ॥ (KM files this adhyāya under its Caitrarathaparva division; the arc scheme keeps the Saṃbhavaparva label). Print artifacts kept as stored: v1 द्धिर्षभान् (for द्विर्षभान्), v3 द्ि्बन्धूनि (for द्विषन् बन्धून्), v6 परिचक्राम, v7 संशितन्रतौ (for संशितव्रतौ) and शाम्यन्तौ, v8 काश्यपौं, v9 बुद्धा (for बुद्ध्वा), v12 भवेद्धार्या (for भवेद् भार्या), v13 त्ते, v15 द्धिजोत्तमः, v16 ममागृह्मात् (for मम आगृह्णन्), v17 विम्शं (sense per English), v19 भुङ्गे (for भुङ्क्ते), v20 त्ते.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.181.1–20)
+
+Range 1.181.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+No gap disclosures: every store cell quoted verbatim; extract SK slices match store bodies (mismatch_vs_store=[]).
+Probes (2): "तं वै फलार्थिनं मन्ये भ्रातरं तर्कचक्षुषा"; "येन मे कर्मणा ब्रह्मान्यत्रः स्याद्रोणमृत्यवे" — .venv/bin/python3 helpers/sana_query.py … --parva 1 --topk 5 (second probe: none found in top-k probes beyond lexical noise; the strong first-telling pair 1.149.42 is already recorded in the 1.179.1–12 note).
+**bulk_judge (§8.2):** pending — deferred to judge arc.
+
+**bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- 1.181.20 (by the eye of inference, I judge my brother desirous of reward) ↔ 1.149.25 (repeatedly praising the foods' qualities… by the eye of inference I judge him desirous of fruit) — the first telling's own fruit-parable verse (sim 0.781).
+- 1.181.11–12 (a son for Droṇa's death; a daughter for Arjuna) ↔ 1.126.36 (righteous, fruit-bearing offspring may surpass one's own seed — Manu's dictum, Pāṇḍu arc) — the son-substitute doctrine beneath the fire-birth order (sim 0.794).
+- 1.181.4 (no way to match him through Kṣatriya strength) ↔ 1.148.80 (he saw no way to vanquish Droṇa by kṣatriya might alone) — the first telling's identical conclusion, already recorded at 1.178.21–30; doubling confirmed again here.

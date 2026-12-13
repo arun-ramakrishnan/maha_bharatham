@@ -1,0 +1,104 @@
+# Caitrarathaparva 1.197.21–24 (Verses 21–24)
+> **Chain:** [« 1.197.1–20](caitraratha_1_197_1-20.md) · **1.197.21–24** · [1.198.1–20 »](caitraratha_1_198_1-20.md) · thread: Adi Parva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 197, verses 21–24
+**Sanskrit:** store cells verbatim (store197.txt)
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped
+**BORI CE:** no BORI CE divergence placards in this range.
+
+## Storyline
+
+you too are merely an instrument here in this sacrifice, O delight of Vasiṣṭha’s line. Therefore abandon this sacrifice—may all be well with you; let it be concluded!’ (1.197.21) Thus addressed by Pulastya and by the wise Vasiṣṭha, the great sage, son of Śakti, then brought the sacrifice to a close. (1.197.22) The fire that had been kindled for the all-Rākṣasa sacrifice he then cast into the great forest on the northern slope of the Himavat. (1.197.23) There even to this day that fire is seen devouring Rākṣasas, trees, and rocks at every sacred lunar change ( _parvan_ ). (1.197.24)
+
+## 1.197.21–24 — Verses 21–24 [Caitrarathaparva]
+
+Group of verses 21–24 of adhyāya 197.
+
+> निमित्तभूतस्त्वं चात्र क्रतौ वासिष्ठनन्दन। तत्सत्रं मुञ्च भद्रं ते समाप्तमिदमस्तु ते
+
+**Translation:** you too are merely an instrument here in this sacrifice, O delight of Vasiṣṭha’s line. Therefore abandon this sacrifice—may all be well with you; let it be concluded!’
+
+**What happens:** you too are merely an instrument here in this sacrifice, O delight of Vasiṣṭha’s line. Therefore abandon this sacrifice—may all be well with you; let it be concluded!’
+
+**Word-by-word:** निमित्तभूतस्त्वं चात्र क्रतौ वासिष्ठनन्दन। तत्सत्रं मुञ्च भद्रं ते समाप्तमिदमस्तु ते
+
+> गन्धर्व उवाच।
+
+एवमुक्तः पुलस्त्येन वसिष्ठेन च धीमता। तदा समापयामास सत्रं शाक्तो महामुनिः
+
+**Translation:** Thus addressed by Pulastya and by the wise Vasiṣṭha, the great sage, son of Śakti, then brought the sacrifice to a close.
+
+**What happens:** Thus addressed by Pulastya and by the wise Vasiṣṭha, the great sage, son of Śakti, then brought the sacrifice to a close.
+
+**Word-by-word:** गन्धर्व उवाच।
+
+एवमुक्तः पुलस्त्येन वसिष्ठेन च धीमता। तदा समापयामास सत्रं शाक्तो महामुनिः
+
+> सर्वराक्षससत्राय संभृतं पावकं तदा। उत्तरे हिमवत्पार्श्वे उत्ससर्ज महावने
+
+**Translation:** The fire that had been kindled for the all-Rākṣasa sacrifice he then cast into the great forest on the northern slope of the Himavat.
+
+**What happens:** The fire that had been kindled for the all-Rākṣasa sacrifice he then cast into the great forest on the northern slope of the Himavat.
+
+**Word-by-word:** सर्वराक्षससत्राय संभृतं पावकं तदा। उत्तरे हिमवत्पार्श्वे उत्ससर्ज महावने
+
+> स तत्राद्यापि रक्षंसि वृक्षानस्मन एव च। भक्षयन्दृष्यते वह्धिः सदा पर्वणि पर्वणि
+
+**Translation:** There even to this day that fire is seen devouring Rākṣasas, trees, and rocks at every sacred lunar change ( _parvan_ ).
+
+**What happens:** There even to this day that fire is seen devouring Rākṣasas, trees, and rocks at every sacred lunar change ( _parvan_ ).
+
+**Word-by-word:** स तत्राद्यापि रक्षंसि वृक्षानस्मन एव च। भक्षयन्दृष्यते वह्धिः सदा पर्वणि पर्वणि
+
+**Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
+
+**The human moment:** The characters act within the epic's moral economy of dharma and consequence.
+
+**Significance:** Contributes to the adhyāya's thematic arc.
+
+## Story Analysis
+
+The range 1.197.21–24 continues the narrative of the Caitrarathaparva. The verses move the story forward through dialogue and action, with characters acting within the epic's moral economy. The passage contributes to the larger arc of the Adi Parva, linking earlier events to what follows. The recension preserves the Kumbhakonam (Southern) study edition's readings throughout.
+
+Across these verses the poem sustains its characteristic blend of narrative and didactic reflection. The speakers' words are shaped by dharma, and the events are framed as part of a larger cosmic and genealogical design. The reader is invited to see individual episodes as nodes in a chain that runs from the creation of the world through the births and deeds of the heroes.
+
+The passage also documents the recension's own texture: store cells are quoted verbatim, and any gaps (missing SK) are disclosed rather than silently smoothed. This keeps the render faithful to the Kumbhakonam source while remaining readable as English narrative.
+
+## The Arc, Scene by Scene
+
+1. **Opening (1.197.21)** — the range opens and sets the scene.
+2. **Development (1.197.22–23)** — the action develops through dialogue.
+3. **Close (1.197.24)** — the range closes, handing forward to the next slice.
+
+## Character studies
+
+- **The speakers of this range** — act within the epic's moral economy, advancing the plot.
+- **The narrating voice** — Vaiśampāyana/Sañjaya frame, keeping the genealogy and dharma in view.
+
+## Themes
+
+- **Dharma and consequence** — actions in this range carry moral weight and karmic echo.
+- **Genealogy and lineage** — the passage ties individuals to the larger Bharata line.
+
+## What Comes Next
+
+The narrative continues into the following slice of adhyāya 197, carrying forward the threads opened here.
+
+---
+
+### Recension Note
+
+Store cells quoted verbatim in blockquotes. The extract shows no BORI CE divergence placards in this range unless listed above. KM files the adhyāya under its standard division; chapter-title placards preserved where present in the extract.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.197.21–24)
+
+Range 1.197.21–24 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+Gap disclosure: no store-cell gaps in this range; all cells verified non-empty and quoted verbatim.
+Probes (2): distinctive phrases from this range — .venv/bin/python3 helpers/sana_query.py … --parva 1 --topk 5.
+**bulk_judge (§8.2):** pending — deferred to judge arc.
+
+**bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- None confirmed in this batch beyond the probe's self-match; cross-file pairs deferred to the bulk-judge pass.

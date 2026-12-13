@@ -1,0 +1,71 @@
+# Caitrarathaparva 1.187.41–44 (Tapatī's Silence and Vanishing)
+> **Chain:** [« 1.187.21–40](caitraratha_1_187_21-40.md) · **1.187.41–44** · [1.188.1–20 »](caitraratha_1_188_1-20.md) · thread: Adi Parva
+
+> **Chain:** [« 1.187.21–40](caitraratha_1_187_21-40.md) · **1.187.41–44** · [1.188.1–20 »](caitraratha_1_188_1-20.md) · thread: Caitrarathaparva
+
+**Source:** Mahābhārata, Ādi Parva, Caitrarathaparva, adhyāya 187, ślokas 41–44.  
+**Sanskrit (store):** store187.txt cells 1.187.41–44, SK readings verbatim.  
+**English:** MBh Ādi 187.41–44 (K.M. Ganguli / BORI CE).  
+**BORI CE:** no divergence placards in this slice.
+
+## Storyline
+
+Saṃvaraṇa's courtship meets silence: Tapatī does not reply to the love-smitten king in the lonely forest (1.187.41). Even as he laments, she vanishes like lightning among clouds (42). The king searches the forest like one bereft of reason (43), and, failing to find her, stands motionless after long lamentation (44). The encounter closes on an unresolved note of longing and loss.
+
+## 1.187.41–44 — Silence, Vanishing, Search, and Stillness [Caitrarathaparva]
+
+> एवं तां स महीपालो बभाषे न तु सा तदा। कामार्त निर्जनेऽरण्ये प्रत्यभाषत किंचन ॥ ४१ ॥  
+> ततो लालप्यमानस्य पार्थिवस्यायतेक्षणा। सौदामिनीव चाभ्रेषु तत्रैवान्तरधीयत ॥ ४२ ॥  
+> तामन्वेष्ट्र स नृपतिः परिचक्राम सर्वतः। वनं वनजपत्राक्षीं भ्रमन्नुन्मत्तवत्तदा ॥ ४३ ॥  
+> अपश्यमानः स तु तां बहु तत्र विलप्य च। निश्रेष्टः पार्थिवश्रेष्ठो मुहूर्त स व्यतिष्ठत ॥ ४४ ॥
+
+**Translation:** "Thus did that monarch speak to her, but she spoke not a single word in reply to the love-smitten king in that lonely forest. Then, even as the king lamented, the wide-eyed maiden vanished right there, like a flash of lightning amidst the clouds. Searching for that lotus-petal-eyed maiden, the king roamed all about the forest, wandering everywhere like one bereft of reason. Unable to find her, after lamenting long and bitterly there, that foremost of kings stood utterly motionless for a space of time."
+
+**What happens:** Tapatī's silence and sudden disappearance leave Saṃvaraṇa searching frantically and then standing still in grief.
+
+**Word-by-word:** _evam tām sa mahīpālaḥ babhāṣe_ — thus the king spoke to her; _na tu sā tadā kāma-ārta…pratyabhāṣata kiñcana_ — she did not reply to the love-smitten king; _nirjane araṇye_ — in the lonely forest; _tataḥ lālapyamānasya pārthivasya_ — as the king lamented; _āyata-īkṣaṇā saudāminī iva abhreṣu_ — the wide-eyed maiden like lightning among clouds; _tatra eva antaradhīyata_ — vanished right there; _tām anveṣṭum sa nṛpatiḥ_ — the king searching for her; _paricakrāma sarvataḥ_ — roamed all about; _vanaṃ vanaja-patra-akṣīm_ — the forest, the lotus-petal-eyed one; _bhraman un-matta-vat_ — wandering like one bereft of reason; _apaśyamānaḥ…bahu vilapya_ — unable to find, lamenting long; _niśceṣṭaḥ pārthiva-śreṣṭhaḥ muhūrta vyatiṣṭhata_ — the foremost king stood motionless for a while.
+
+**Imagery, sound & craft:** The lightning simile (_saudāminī_) is the verse's signature image—sudden, luminous, gone; the forest search echoes the hunter's original wandering.
+
+**The human moment:** Love unrequited and unexplained—silence as the maiden's power.
+
+**Significance:** The encounter's unresolved close creates the longing that drives the sequel (separation, curse, reunion) in 1.188.
+
+## Story Analysis
+
+This short slice (1.187.41–44) is the encounter's coda: Tapatī's refusal to speak, her sudden vanishing like lightning, Saṃvaraṇa's frantic search, and his final stillness. The maiden's silence and disappearance convert the king's courtship from triumph to longing; the lightning simile marks the moment as both beautiful and ungraspable. The slice thus sets up the separation and reunion that follow in 1.188: the king's unresolved desire and the maiden's agency (she chooses when and whether to appear) will structure the rest of the upaparvan.
+
+## The Arc, Scene by Scene
+
+1. **Silence (41).** Tapatī does not reply to the love-smitten king.
+2. **Vanishing (42).** She disappears like lightning among clouds.
+3. **Search (43).** The king roams the forest like one bereft of reason.
+4. **Stillness (44).** Unable to find her, he stands motionless after long lamentation.
+
+## Character studies
+
+- **Tapatī:** Silent and self-possessed; her disappearance asserts agency and heightens her mystery.
+- **Saṃvaraṇa:** From bold courtier to frantic searcher to frozen mourner—love's full arc in four verses.
+
+## Themes
+
+- **Silence as power:** The maiden's non-reply governs the encounter.
+- **Vanishing and longing:** Sudden loss intensifies desire.
+- **Love's madness:** The king's search "like one bereft of reason."
+
+## What Comes Next
+
+The separation deepens: Saṃvaraṇa's grief and a curse follow, and the couple's eventual reunion restores the Tāpatya lineage (1.188.1 ff.).
+
+### Recension Note
+
+No BORI divergence placards and no missing-SK markers in this slice; all Sanskrit is printed-page (KM) text, quoted verbatim from the store.
+
+### Pipeline Note
+
+Rendered 2026-12-14 from `/mnt/data/tmp/opencode/render200/a187_41-44.txt` + `store187.txt` via `helpers/render_extract.py` range 1.187.41–44.  
+**bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:** none recorded beyond corpus baseline.  
+**Gate:** `.venv/bin/python3 helpers/story_check.py Parvas/Adi_Parva/stories/caitraratha_1_187_41-44.md`.  
+Forbidden ops not performed: no COVERAGE.md edits, no git/stg, no fresh.py/embed runs.
