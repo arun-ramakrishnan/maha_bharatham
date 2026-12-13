@@ -112,16 +112,23 @@ def sectionize(path):
 
 
 def embed_texts(texts, batch_no=None, nbatches=None):
-    """Return np.ndarray of embeddings, one 16-text batch at a time, with
-    retries and flushed progress (same contract as embed_verses.py)."""
+    """Return np.ndarray of embeddings, one TEXT per POST, with retries and
+    flushed progress (same contract as embed_verses.py).
+
+    Per-text calls, not multi-input batches: llama.cpp's multi-input
+    create_embedding accumulates every text into ONE decode, so a batch of
+    heterogeneous section lengths pays near-worst-case compute per text —
+    measured 4.5x slower than per-text on section mixes (findata
+    local_embedder.py, embed_full_reembed S1 2026-09-06). BATCH now only
+    sets the progress-log cadence.
+    """
     outs = []
     label = f" {batch_no}/{nbatches}" if batch_no is not None else ""
-    for i in range(0, len(texts), BATCH):
-        chunk = texts[i : i + BATCH]
+    for i, text in enumerate(texts):
         last_err = None
         for attempt in range(RETRIES):
             try:
-                r = SESSION.post(HTTP_URL, json={"input": chunk}, timeout=REQUEST_TIMEOUT)
+                r = SESSION.post(HTTP_URL, json={"input": [text]}, timeout=REQUEST_TIMEOUT)
                 r.raise_for_status()
                 data = r.json()["data"]
                 break
@@ -133,7 +140,8 @@ def embed_texts(texts, batch_no=None, nbatches=None):
         else:
             raise RuntimeError(f"embed retries exhausted: {last_err}")
         outs.append(np.array([d["embedding"] for d in data]))
-        print(f"  batch{label} done", flush=True)
+        if (i + 1) % BATCH == 0 or i + 1 == len(texts):
+            print(f"  batch{label} done {i + 1}/{len(texts)}", flush=True)
     return np.vstack(outs)
 
 
