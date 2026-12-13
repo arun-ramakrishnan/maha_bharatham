@@ -11,6 +11,7 @@ Usage:
 """
 import argparse
 import sys
+import time
 from pathlib import Path
 
 import duckdb
@@ -44,6 +45,7 @@ def embed_texts(texts, batch_no=None, nbatches=None):
         label = f" {batch_no}/{nbatches}"
     for i in range(0, len(texts), BATCH):
         chunk = texts[i : i + BATCH]
+        t_b = time.time()
         last_err = None
         for attempt in range(RETRIES):
             try:
@@ -64,7 +66,8 @@ def embed_texts(texts, batch_no=None, nbatches=None):
         else:
             raise RuntimeError(f"embed retries exhausted: {last_err}")
         outs.append(np.array([d["embedding"] for d in data]))
-        print(f"  batch{label} done", flush=True)
+        print(f"  [{time.strftime('%H:%M:%S')}] batch{label} done "
+              f"in {time.time() - t_b:.1f}s", flush=True)
     return np.vstack(outs)
 
 
@@ -98,6 +101,9 @@ def main():
     # re-run resumes via `WHERE embedding IS NULL`.
     CP = 10000
     nbatches = (len(rows) + BATCH - 1) // BATCH
+    t_run = time.time()
+    print(f"  [{time.strftime('%H:%M:%S')}] embed start: {len(rows)} rows "
+          f"({nbatches} batches)", flush=True)
     for i in range(0, len(rows), BATCH):
         j = min(i + BATCH, len(rows))
         vecs = embed_texts(texts[i:j], i // BATCH + 1, nbatches)
@@ -106,7 +112,9 @@ def main():
             [(vecs[k].tolist(), rows[i + k][0], rows[i + k][1]) for k in range(len(vecs))],
         )
         if (j // CP) != (i // CP) or j == len(rows):
-            print(f"  checkpoint {j}/{len(rows)}", flush=True)
+            print(f"  [{time.strftime('%H:%M:%S')}] checkpoint {j}/{len(rows)}", flush=True)
+    print(f"  [{time.strftime('%H:%M:%S')}] embed end in {time.time() - t_run:.1f}s",
+          flush=True)
     done = db.execute("SELECT COUNT(*) FROM verses WHERE embedding IS NOT NULL").fetchone()[0]
     print(f"embedded {done}/{len(rows)}")
     db.close()

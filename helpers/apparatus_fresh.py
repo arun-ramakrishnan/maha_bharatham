@@ -400,6 +400,7 @@ def embed_rows(port, batch, timeout, char_budget=16000, concurrency=1,
 
         done, misses = 0, 0
         t0 = time.time()
+        print(f"  [{time.strftime('%H:%M:%S')}] embed start: {todo} rows", flush=True)
         # write-through cache (findata embed_cache doctrine): lookups on the
         # main thread, stores on the main thread only (duckdb con is not
         # thread-safe); the pool never touches the cache
@@ -410,6 +411,7 @@ def embed_rows(port, batch, timeout, char_budget=16000, concurrency=1,
         checkpoint_windows = max(1, CHECKPOINT_EVERY // concurrency)
         with ThreadPoolExecutor(max_workers=concurrency) as pool:
             for start in range(0, len(packs), concurrency):
+                t_w = time.time()
                 window = packs[start:start + concurrency]
                 fetched = [(ids, fetch(ids)) for ids in window]
                 # cache pass (main thread): serve hits from the cache, post
@@ -445,8 +447,11 @@ def embed_rows(port, batch, timeout, char_budget=16000, concurrency=1,
                 if window_no % 5 == 0 or done == todo:
                     rate = done / max(time.time() - t0, 1)
                     eta = (todo - done) / max(rate, 0.01)
-                    print(f"  {done}/{todo} rows embedded "
+                    print(f"  [{time.strftime('%H:%M:%S')}] {done}/{todo} rows embedded, "
+                          f"window in {time.time() - t_w:.1f}s "
                           f"({rate:.1f} rows/s, ETA {int(eta/60)} min)", flush=True)
+        print(f"  [{time.strftime('%H:%M:%S')}] embed end in {time.time() - t0:.1f}s",
+              flush=True)
         leftover = null_count()
         if leftover:
             print(f"embed: INCOMPLETE — {leftover} rows still NULL; sample:",

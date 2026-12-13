@@ -12,6 +12,7 @@ Usage:
 """
 import argparse
 import sys
+import time
 from pathlib import Path
 
 import duckdb
@@ -104,18 +105,25 @@ def main():
           f"{total - sum(1 for s in shas if s not in uniq)} texts cached, "
           f"{len(todo)} to embed ({n_batches} batches)", flush=True)
 
+    t_run = time.time()
+    print(f"  [{time.strftime('%H:%M:%S')}] embed start: {len(todo)} texts "
+          f"({n_batches} batches)", flush=True)
     for i in range(0, len(todo), BATCH):
         chunk = todo[i : i + BATCH]
+        t_b = time.time()
         vecs = embed_batch([t for _s, t in chunk], url)
         fresh = [(chunk[k][0], vecs[k]) for k in range(len(chunk))]
         ec.store(cache, fresh, model,
                  source=f"{'shloka' if tbl == 'shlokas' else 'chunks'}:"
                         f"{args.column.removeprefix('embedding') or 'bge'}")
         have.update(fresh)
-        print(f"  batch {i // BATCH + 1}/{n_batches} done", flush=True)
+        print(f"  [{time.strftime('%H:%M:%S')}] batch {i // BATCH + 1}/{n_batches} "
+              f"done in {time.time() - t_b:.1f}s", flush=True)
         if (i // BATCH + 1) % 10 == 0 or i + BATCH >= len(todo):
             cache.execute("CHECKPOINT")
             print(f"  checkpoint {min(i + BATCH, len(todo))}/{len(todo)}", flush=True)
+    print(f"  [{time.strftime('%H:%M:%S')}] embed end in {time.time() - t_run:.1f}s",
+          flush=True)
 
     if rows:
         con.executemany(

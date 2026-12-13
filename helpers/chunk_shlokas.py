@@ -26,6 +26,7 @@ Usage:
 import argparse
 import re
 import sys
+import time
 from pathlib import Path
 
 import duckdb
@@ -213,13 +214,15 @@ def main():
         nonlocal done_chunks, requests
         if not buf:
             return
+        t_b = time.time()
         out = embed_batch([t for _, _, t in buf], url)
         requests += 1
         for (key, ci, _t), vec in zip(buf, out):
             pending.setdefault(key, {})[ci] = vec
         done_chunks += len(buf)
         buf.clear()
-        print(f"  batch {requests}/{total_batches} done", flush=True)
+        print(f"  [{time.strftime('%H:%M:%S')}] batch {requests}/{total_batches} "
+              f"done in {time.time() - t_b:.1f}s", flush=True)
         for key in list(pending):
             if len(pending[key]) == expected_len[key]:
                 write_verse(key)
@@ -227,12 +230,17 @@ def main():
             con.execute("CHECKPOINT")
             print(f"  checkpoint {done_chunks}/{total_chunks} chunks", flush=True)
 
+    t_run = time.time()
+    print(f"  [{time.strftime('%H:%M:%S')}] embed start: {total_chunks} chunks "
+          f"({total_batches} batches)", flush=True)
     for rparva, adh, v, chunks, _sh in todo:
         for ci, t in enumerate(chunks):
             buf.append(((rparva, adh, v), ci, t))
             if len(buf) >= args.batch:
                 embed_flush()
     embed_flush()
+    print(f"  [{time.strftime('%H:%M:%S')}] embed end in {time.time() - t_run:.1f}s",
+          flush=True)
     for key in list(pending):  # straddlers from the last partial buffer
         write_verse(key)
     con.execute("CHECKPOINT")

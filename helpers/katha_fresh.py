@@ -23,6 +23,7 @@ changing it changes every hash and the cache misses deterministically.
 import argparse
 import os
 import sys
+import time
 from pathlib import Path
 
 import duckdb
@@ -124,6 +125,7 @@ def embed_texts(texts, batch_no=None, nbatches=None):
     """
     outs = []
     label = f" {batch_no}/{nbatches}" if batch_no is not None else ""
+    t0 = time.time()
     for i, text in enumerate(texts):
         last_err = None
         for attempt in range(RETRIES):
@@ -141,7 +143,9 @@ def embed_texts(texts, batch_no=None, nbatches=None):
             raise RuntimeError(f"embed retries exhausted: {last_err}")
         outs.append(np.array([d["embedding"] for d in data]))
         if (i + 1) % BATCH == 0 or i + 1 == len(texts):
-            print(f"  batch{label} done {i + 1}/{len(texts)}", flush=True)
+            print(f"  [{time.strftime('%H:%M:%S')}] batch{label} done "
+                  f"{i + 1}/{len(texts)} in {time.time() - t0:.1f}s", flush=True)
+            t0 = time.time()
     return np.vstack(outs)
 
 
@@ -188,6 +192,8 @@ def _embed_new(shas_texts, cache, model, label, source=None):
     have = ec.lookup(cache, {s for s, _t in shas_texts}, model)
     todo = [(s, t) for s, t in shas_texts if s not in have]
     if todo:
+        print(f"[{label}] embed start: {len(todo)} new texts at "
+              f"{time.strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
         done = ec.timeit("embed")
         nbatches = (len(todo) + BATCH - 1) // BATCH
         for i in range(0, len(todo), BATCH):
@@ -196,8 +202,10 @@ def _embed_new(shas_texts, cache, model, label, source=None):
             fresh = [(chunk[k][0], vecs[k].tolist()) for k in range(len(chunk))]
             ec.store(cache, fresh, model, source=source)
             have.update(fresh)
-            print(f"  [{label}] checkpoint {min(i + BATCH, len(todo))}/{len(todo)}", flush=True)
-        print(f"[{label}] {done()}", flush=True)
+            print(f"  [{time.strftime('%H:%M:%S')}] [{label}] checkpoint "
+                  f"{min(i + BATCH, len(todo))}/{len(todo)}", flush=True)
+        print(f"[{label}] embed end at {time.strftime('%Y-%m-%d %H:%M:%S')} — {done()}",
+              flush=True)
     return have
 
 
