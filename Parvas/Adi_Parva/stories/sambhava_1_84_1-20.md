@@ -1,0 +1,351 @@
+# Saṃbhavaparva 1.84.1–20 (Why Heaven Is Abandoned; Entry into the Womb)
+> **Chain:** [« 1.83.21–23](sambhava_1_83_21-23.md) · **1.84.1–20** · [1.84.21–27 »](sambhava_1_84_21-27.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« prev](sambhava_1_83_21-23.md) · **1.84.1–20** · [next »](sambhava_1_84_21-27.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 84, verses 1–20.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 84 ↔ BORI CE ch 85 (1.84.2 = BORI CE 1.85.1; 1.84.4 = BORI CE 1.85.2 and BORI CE 1.85.3; 1.84.12 = BORI CE 1.85.11; 1.84.14 = BORI CE 1.85.12 and BORI CE 1.85.13).
+
+## Storyline
+
+Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centuries, for what reason did you abandon heaven and descend to earth, O foremost among men of the Kṛta age? (1.84.1). Yayāti answers by earthly analogy: as a kinsman, friend, or relative is forsaken by men once his wealth is exhausted, so there the hosts of gods with their lord at once forsake the mortal whose merit is spent (1.84.2). Aṣṭaka: "How do men become exhausted of merit in that realm? My mind is exceedingly bewildered. Endowed with what qualities, to whose abode do they go? Tell me — I deem you a knower of the field" (1.84.3). Yayāti: they all fall into this earthly hell, O king of men, lamenting bitterly; their merit spent, they wander manifold ways merely to nourish bodies destined as food for hosts of vultures and jackals (1.84.4). "Therefore shun such corrupt, censurable action. All this has been declared to you; speak now, what further shall I tell you?" (1.84.5). Aṣṭaka: "When birds, vultures, peacocks, and winged creatures tear them apart, how do they exist, how are they reborn? I hear of no other earthly hell" (1.84.6). Yayāti: after leaving the body, impelled by awakening karma, they visibly roam again upon earth; falling into this earthly hell, they take no heed of the many multitudes of years slipping away (1.84.7). "For sixty thousand and eighty thousand years they dwell in heaven before they fall; and as they plunge down the precipice, dreadful sharp-fanged earthly demons torment them" (1.84.8). Aṣṭaka: "When those demons torment them as they fall, how do they remain intact, how do they develop faculties, and in what state do they enter the womb?" (1.84.9). Yayāti: the seed, commingled with merit's subtle essence as flower and fruit, emitted by the male, enters the maternal blood; the soul attains the woman's menstrual fluid and, becoming an embryo, dwells therein (1.84.10). They enter trees and healing herbs, waters, wind, earth, mid-air, every quadruped and biped; in this very manner they come to be conceived in the womb (1.84.11). Aṣṭaka: "Does the soul fashion a new body in this human womb, or enter with its own pre-existing body? Explain — I ask out of doubt" (1.84.12). "And by what means does it acquire full growth of frame, eyes and ears, and conscious awareness? Declare this entire truth as asked, O sire, for we all regard you as a knower of the field" (1.84.13). Yayāti: in due season the vital wind draws the seed, imbued with karmic flower and fruit, into the uterine receptacle; exercising formative function through the subtle elements (tanmātras), it gradually nurtures the embryo (1.84.14). Born as soon as it assumes distinct bodily form, presiding over conscious awareness, it becomes a human being: with two ears it perceives sound, with the eye beholds form (1.84.15); with the nose knows scent, tongue flavour, skin touch, mind mental states — all superposed on the great-souled living being's body (1.84.16). Aṣṭaka: "When a dead person is cremated, buried, or dragged away, reduced to non-existence, by what instrument does he perceive himself in the hereafter?" (1.84.17). Yayāti: taking up his vital breaths, groaning like one in sleep, placing good or evil deeds before him, he abandons the gross body and, following the wind's vanguard, enters another womb, O lion among kings (1.84.18). "Doers of merit go to a meritorious womb; doers of evil to a sinful womb; the wicked become worms and insects — I have no desire to dwell on them, noble one" (1.84.19). "Quadrupeds, bipeds, six-footed creatures — in this very manner are they born from wombs. All fully declared; what more do you ask, O lion among kings?" (1.84.20).
+
+## 1.84.1–4 — Why Descend? Forsaken When Spent; the Earthly Hell [Saṃbhavaparva]
+
+> यदाऽवसो नन्दने कामरूपी संवत्सराणामयुतं शतानाम्। किं कारणं कार्तयुगप्रधान हित्वा च त्वं वसुधामन्वपद्यः ॥ १ ॥
+
+**Translation:** "Aṣṭaka said: When you dwelt in the Nandana grove, assuming forms at will for ten thousand centuries, for what reason, O foremost among the men of the Kṛta age, did you abandon heaven and descend to earth?"
+
+**What happens:** Aṣṭaka said: "When you dwelt in Nandana, form-taking at will, for ten thousand hundreds of years — for what reason, O foremost of the Kṛta age, having abandoned [heaven], did you attain the earth?"
+
+**Word-by-word:** *yadā avasaḥ nandane kāma-rūpī saṃvatsarāṇām ayutaṃ śatānām* (when you dwelt in Nandana, form-taking at will, for ten thousand hundreds of years) · *kiṃ kāraṇaṃ kṛta-yuga-pradhāna hitvā ca tvaṃ vasudhām anvapadyaḥ* (for what reason, O foremost of the Kṛta age, having abandoned [heaven], did you attain the earth?).
+
+**Imagery, sound & craft:** *Kṛta-yuga-pradhāna* — foremost of the perfect age: praise yokes the fallen to the first, unfallen time.
+
+**The human moment:** The grandson's question is intimacy as interrogation: the grove years recalled to their ending.
+
+**Significance:** It converts the catalogue of 1.83 into a causal inquiry.
+
+> ज्ञातिः सुहत्स्वजनो वा यथेह क्षीणे वित्ते त्यज्यते मानवैर्हि। तथा तत्र क्षीणपुण्यं मनुष्यं त्यजन्ति सद्यः सेश्वरा देवसङ्काः ॥ २ ॥
+
+**Translation:** "Just as in this world a kinsman, friend, or relative is forsaken by men once his wealth is exhausted, so there in heaven the hosts of gods together with their lord at once forsake the mortal whose merit is spent."
+
+**What happens:** Yayāti said: "As here a kinsman, friend, or own person is forsaken by men when wealth is exhausted, so there the god-hosts with their lord at once forsake the man of spent merit."
+
+**Word-by-word:** *jñātiḥ suḥṛt sva-janaḥ vā yathā iha kṣīṇe vitte tyajyate mānavaiḥ hi* (as here a kinsman, friend, or own person is forsaken by men when wealth is exhausted) · *tathā tatra kṣīṇa-puṇyaṃ manuṣyaṃ tyajanti sadyaḥ sa-īśvarāḥ deva-saṅghāḥ* (so there the god-hosts with their lord at once forsake the man of spent merit).
+
+**Imagery, sound & craft:** *Kṣīṇe vitte / kṣīṇa-puṇyam* — wealth spent, merit spent: heaven re-run on earth's economics.
+
+**The human moment:** The fall is told through abandonment: heaven withdraws company the way a household withdraws a ruined relative.
+
+**Significance:** It demystifies expulsion into a social mechanism the listener already knows.
+
+> तस्मिन्कथं क्षीणपुण्या भवन्ति संमुह्यते मेऽत्र मनोऽतिमात्रम्। किं वा विशिष्टाः कस्य धामोपयान्ति तद्धै ब्रूहि क्षेत्रवित्त्वं मतो मे ॥ ३ ॥
+
+**Translation:** "Aṣṭaka said: How do men become exhausted of merit in that realm? My mind is exceedingly bewildered at this. And endowed with what qualities, to whose abode do they go? Tell me this indeed, for I deem you a knower of the field."
+
+**What happens:** Aṣṭaka said: "In that [realm] how do they become of spent merit? My mind is exceedingly bewildered here. Or endowed with what, to whose abode do they go? That indeed tell [me]; you are deemed by me a Knower of the Field."
+
+**Word-by-word:** *tasmin kathaṃ kṣīṇa-puṇyāḥ bhavanti sammuhyate me atra manaḥ atimātram* (in that realm how do they become of spent merit? My mind is exceedingly bewildered here) · *kiṃ vā viśiṣṭāḥ kasya dhāma upayānti tat hai brūhi kṣetra-vit tvaṃ mataḥ me* (or endowed with what, to whose abode do they go? Tell that indeed; you are deemed by me a Knower of the Field).
+
+**Imagery, sound & craft:** *Atimātram* — exceedingly: bewilderment measured beyond measure, the question's engine.
+
+**The human moment:** Confusion is confessed as credential: only the bewildered ask rightly here.
+
+**Significance:** It presses the analogy of 1.84.2 for its mechanism and destination.
+
+> इमं भौमं नरकं ते पतन्ति लालप्यमाना नरदेव सर्वे। ते कङ्कगोमायुबलाशनार्थे क्षीणे पुण्ये बहुधा प्र्रजन्ति ॥ ४ ॥
+
+**Translation:** "They all fall into this earthly hell, O king of men, lamenting bitterly; their merit spent, they wander about in manifold ways merely to nourish bodies destined to be food for hosts of vultures and jackals."
+
+**What happens:** Yayāti said: "Into this earthly hell they all fall, lamenting, O king of men. With merit spent, for the nourishing of bodies that are food for vulture-and-jackal hosts, they wander manifoldly."
+
+**Word-by-word:** *imaṃ bhaumaṃ narakaṃ te patanti lālapyamānāḥ naradeva sarve* (into this earthly hell they all fall, lamenting, O king of men) · *te kaṅka-gomāyu-bala-aśanārthe kṣīṇe puṇye bahudhā prajanti* (with merit spent, for nourishing bodies that are food for vulture-and-jackal hosts, they wander manifoldly).
+
+**Imagery, sound & craft:** *Bhauma naraka* — earthly hell: the destination is this planet, not an underworld.
+
+**The human moment:** The fallen are described as already on their way to being carrion: dignity's timetable shortened to a body.
+
+**Significance:** It answers "to whose abode" with this world itself, as punishment.
+
+## 1.84.5–8 — Shun Such Action; Torn by Birds; Sixty Thousand Years Falling [Saṃbhavaparva]
+
+> तस्मादेतद्धर्जनीयं नरेन्द्र दुष्टं लोके ग्हणीयं च कर्म। आख्यातं ते पार्थिव सर्वमेव भूयश्चेदानीं वद किं ते वदामि ॥ ५ ॥
+
+**Translation:** "Therefore, O lord of men, one must shun such action—corrupt and censurable in the world. All this has been declared to you, O prince; speak now, what further shall I tell you?"
+
+**What happens:** Yayāti said: "Therefore this is to be shunned, O lord of men — corrupt, and censurable action in the world. All has been declared to you, O prince. Speak now further: what shall I tell you?"
+
+**Word-by-word:** *tasmāt etat varjanīyaṃ narendra duṣṭaṃ loke garhaṇīyaṃ ca karma* (therefore this is to be shunned, O lord of men — corrupt and censurable action in the world) · *ākhyātaṃ te pārthiva sarvam eva bhūyas ca idānīṃ vada kiṃ te vadāmi* (all has been declared to you, O prince; speak now further: what shall I tell you?).
+
+**Imagery, sound & craft:** Doctrine ends in an invitation back: the teacher hands the floor to the taught.
+
+**The human moment:** "What further shall I tell?" — completeness claimed, curiosity invited to test it.
+
+**Significance:** It pivots from moral warning to the mechanics Aṣṭaka will now probe.
+
+> यदा तु तान्वितुदन्ते वयांसि तथा गृध्राः शितिकण्ठाः पतङ्गाः। कथं भवन्ति कथमाभवन्ति न भौममन्यं नरकं शृणोमि ॥ ६ ॥
+
+**Translation:** "When birds, vultures, peacocks, and winged creatures tear them apart, how do they continue to exist, and how do they come to be reborn? For I hear of no other earthly hell."
+
+**What happens:** Aṣṭaka said: "But when birds tear them apart, and vultures, dark-throated [peacocks?], winged ones — how do they exist, how do they come to be? I hear of no other earthly hell."
+
+**Word-by-word:** *yadā tu tān vitudante vayāṃsi tathā gṛdhrāḥ śiti-kaṇṭhāḥ pataṅgāḥ* (but when birds tear them apart, and vultures, dark-throated ones, winged creatures) · *kathaṃ bhavanti katham ābhavanti na bhaumam anyaṃ narakaṃ śṛṇomi* (how do they exist, how do they come to be? I hear of no other earthly hell).
+
+**Imagery, sound & craft:** *Vitudante* — tear apart, pierce: rebirth questioned from inside the carrion-scene.
+
+**The human moment:** The grandson refuses to let horror substitute for explanation: torn apart, yet how existent?
+
+**Significance:** It forces the doctrine from destination (1.84.4) into persistence and return.
+
+> ऊर्ध्वं देहात्कर्मणो जम्भमाणाद्व्यक्तं पृथिव्यामनुसंचरन्ति। इमं भौमं नरकं ते पतन्ति नावेक्षन्ते वर्षपूगाननेकान् ॥ ७ ॥
+
+**Translation:** "After leaving the body, impelled by their awakening karma, they visibly roam again upon the earth; falling into this earthly hell, they take no heed of the many multitudes of years that slip away."
+
+**What happens:** Yayāti said: "Upward from the body, from awakening karma, visibly they roam again upon the earth. Into this earthly hell they fall; they do not heed many multitudes of years."
+
+**Word-by-word:** *ūrdhvaṃ dehāt karmaṇaḥ jambhamāṇāt vyaktaṃ pṛthivyām anusaṃcaranti* (upward from the body, from awakening karma, visibly they roam again upon the earth) · *imaṃ bhaumaṃ narakaṃ te patanti na avekṣante varṣa-pūgān anekān* (into this earthly hell they fall; they do not heed many multitudes of years).
+
+**Imagery, sound & craft:** *Varṣa-pūgān anekān* — many heaps of years: time as harvest slipping uncounted past the fallen.
+
+**The human moment:** Roaming visibly on earth after death — persistence stated as plain observation.
+
+**Significance:** It answers "how do they exist" with karma-propelled re-roaming.
+
+> षष्टिं सहस्राणि पतन्ति व्योम्नि तथा अशीतिं परिवत्सराणि। तान्वै तुदन्ति पततः प्रपातं भीमा भौमा राक्षसास्तीक्ष्णदष्ट्राः ॥ ८ ॥
+
+**Translation:** "For sixty thousand and eighty thousand years they dwell in heaven before they fall; and as they plunge down the precipice, dreadful, sharp-fanged earthly demons torment them."
+
+**What happens:** "Sixty thousand they fall in the sky, and eighty thousand years likewise. Those falling, falling down the precipice — dreadful earthly demons, sharp-fanged, pierce them."
+
+**Word-by-word:** *ṣaṣṭiṃ sahasrāṇi patanti vyomni tathā aśītiṃ parivatsarāṇi* (sixty thousand they fall in the sky, and eighty thousand years likewise) · *tān vai trudanti patataḥ prapātaṃ bhīmāḥ bhaumāḥ rākṣasāḥ tīkṣṇa-daṣṭrāḥ* (those falling, falling down the precipice, dreadful earthly demons, sharp-fanged, pierce them).
+
+**Imagery, sound & craft:** The fall itself takes tens of thousands of years: descent stretched to an epoch.
+
+**The human moment:** Demons with sharp fangs work the falling crowd — torment timed to the plunge.
+
+**Significance:** It supplies the interval and its suffering that the next question will interrogate.
+
+## 1.84.9–12 — How Intact? Seed as Flower and Fruit; New Body or Own? [Saṃbhavaparva]
+
+> यदेनसस्ते पततस्तुदन्ति भीमा भौमा राक्षसास्तीक्षणदंष्ट्राः। कथं भवन्ति कथमाभवन्ति कथंभूता गर्भभूता भवन्ति ॥ ९ ॥
+
+**Translation:** "When, owing to sin, those dreadful, sharp-fanged earthly demons torment them as they fall, how do they remain intact, how do they develop faculties, and in what state do they enter the womb?"
+
+**What happens:** Aṣṭaka said: "When, owing to sin, those dreadful earthly demons, sharp-fanged, pierce them as they fall — how do they exist, how do they come to be, in what state do they become womb-beings?"
+
+**Word-by-word:** *yadā enasaḥ te patataḥ tudanti bhīmāḥ bhaumāḥ rākṣasāḥ tīkṣṇa-daṃṣṭrāḥ* (when owing to sin those dreadful earthly demons, sharp-fanged, pierce them as they fall) · *kathaṃ bhavanti katham ābhavanti kathaṃ-bhūtāḥ garbha-bhūtāḥ bhavanti* (how do they exist, how do they come to be, in what state do they become womb-beings?).
+
+**Imagery, sound & craft:** Three *katham*s stack: existence, becoming, womb-state — one riddle in three gears.
+
+**The human moment:** Torment acknowledged, then bypassed: the question insists on the intact remainder.
+
+**Significance:** It specifies the exact gap — intactness through piercing — the embryology will fill.
+
+> अस्रं रेतः पुष्पफलानुपृक्तमन्वेति तद्धै पुरुषेण सृष्टम्। स वै तस्या रज आपद्यते वै स गर्भभूतः समुपैति तत्र ॥ १० ॥
+
+**Translation:** "Yayāti said: The seed, commingled with the subtle essence of merit as flower and fruit, enters the maternal blood when emitted by the male; thus the soul attains the woman’s menstrual fluid and, becoming an embryo, comes to dwell therein."
+
+**What happens:** Yayāti said: "The blood-seed, commingled with flower-and-fruit, follows that indeed emitted by the man. He indeed attains her fluid; he, become embryo, comes there."
+
+**Word-by-word:** *asraṃ retaḥ puṣpa-phala-anupṛktam anveti tat hai puruṣeṇa sṛṣṭam* (the blood-seed, commingled with flower-and-fruit, follows that indeed emitted by the man) · *saḥ vai tasyāḥ rajaḥ āpadyate vai saḥ garbha-bhūtaḥ samupaiti tatra* (he indeed attains her fluid; he, become embryo, comes there).
+
+**Imagery, sound & craft:** *Puṣpa-phala-anupṛkta* — flower-and-fruit-commingled: deed's blossom and consequence ride the seed.
+
+**The human moment:** Biology and karma share one vehicle: emission as destiny's delivery.
+
+**Significance:** It answers "in what state" with the seed-state, carrying merit's essence.
+
+> वनस्पतीनोषधीश्चाविशन्ति आपो वायुं पृथिवीं चान्तरिक्षम्। चतुष्पदं द्विपदं चापि सर्वमेवंभूता गर्भभूता भवन्ति ॥ ११ ॥
+
+**Translation:** "They enter trees and healing herbs, the waters, wind, earth, and mid-air, and likewise every quadruped and biped; in this very manner do they come to be conceived in the womb."
+
+**What happens:** "They enter trees and herbs, the waters, wind, earth, and mid-air; quadruped and biped likewise — all, thus-become, become womb-beings."
+
+**Word-by-word:** *vanaspatīn oṣadhīḥ ca āviśanti āpaḥ vāyuṃ pṛthivīṃ ca antarikṣam* (they enter trees and herbs, the waters, wind, earth, and mid-air) · *catuṣpadaṃ dvipadaṃ ca api sarvam evambhūtāḥ garbha-bhūtāḥ bhavanti* (quadruped and biped likewise — all, thus-become, become womb-beings).
+
+**Imagery, sound & craft:** The census of entries — plant, water, wind, earth, sky, beast, man: conception as universal immigration.
+
+**The human moment:** Souls are pictured arriving everywhere at once, not only in human wombs.
+
+**Significance:** It widens rebirth from a human morality tale to a cosmic circulation.
+
+> अन्यद्वपुर्विदधातीह गर्भमुताहोस्वित्स्वेन कायेन याति। आपद्यमानो नरयोनिमेतामाचक्ष्व मे संशयात्परब्रवीमि ॥ १२ ॥
+
+**Translation:** "Does the soul entering this human womb fashion a new body here, or does it enter with its own pre-existing body? Explain this to me, for I ask out of doubt."
+
+**What happens:** Aṣṭaka said: "Does it fashion another body here in the womb, or does it go with its own body? Explain to me, attaining this human womb — I ask out of doubt."
+
+**Word-by-word:** *anyat vapuḥ vidadhāti iha garbham uta āho svit svena kāyena yāti* (does it fashion another body here in the womb, or go with its own body?) · *āpadyamānaḥ nara-yonim etām ācakṣva me saṃśayāt parabrāvīmi* (explain to me, attaining this human womb — I ask out of doubt).
+
+**Imagery, sound & craft:** *Saṃśaya* — doubt, named as the motive: enquiry honoured over deference.
+
+**The human moment:** The old either/or — new body or carried body — put cleanly to the teacher.
+
+**Significance:** It sharpens the embryology into the question of continuity itself.
+
+## 1.84.13–16 — Growth of Frame; the Wind Nurtures; Senses Superposed [Saṃbhavaparva]
+
+> शरीरदेहातिसमुच्छ्रयं च चक्षुःश्रोत्रे लभते केन संज्ञाम्। एतत्त्त्वं सर्वमाचक्ष्व पृष्टः क्षेत्रज्ञं त्वां तात मन्याम सर्वे ॥ १३ ॥
+
+**Translation:** "And by what means does it acquire the full growth of its corporeal frame, eyes and ears, and conscious awareness? Declare this entire truth to me as asked, O sire, for we all regard you as a knower of the field."
+
+**What happens:** Aṣṭaka said: "And the full growth of body-frame, eyes and ears — by what means [does it attain] awareness? Declare this entire truth, asked [by me]; we all deem you, father, a Knower of the Field."
+
+**Word-by-word:** *śarīra-deha-ati-samuccrayaṃ ca cakṣuḥ-śrotre labhate kena saṃjñām* (the full growth of body-frame, eyes and ears — by what means awareness?) · *etat tattvaṃ sarvam ācakṣva pṛṣṭaḥ kṣetra-jñaṃ tvāṃ tāta manyāma sarve* (declare this entire truth, asked; we all deem you, father, a Knower of the Field).
+
+**Imagery, sound & craft:** *Tattvaṃ sarvam* — the whole truth: completeness demanded of the embryology, as of the fall.
+
+**The human moment:** Reverence ("knower of the field") is the lever prising out the mechanics.
+
+**Significance:** It completes the questionnaire: body, senses, awareness — by what means each?
+
+> वायुः समुत्कर्षति गर्भयोनिमृतौ रेतः पुष्पफलानुपृक्तम्। स तत्र तन्मात्रकृताधिकारः क्रमेण संवर्धयतीह गर्भम् ॥ १४ ॥
+
+**Translation:** "In due season the vital wind draws the seed, imbued with karmic flower and fruit, into the uterine receptacle; exercising its formative function through the subtle elements (tanmātras), it gradually nurtures the embryo here."
+
+**What happens:** Yayāti said: "The wind draws up into the womb-source, in season, the seed commingled with flower-and-fruit. It, there exercising function through the subtle elements, gradually nurtures the embryo here."
+
+**Word-by-word:** *vāyuḥ samutkarṣati garbha-yonim ṛtau retaḥ puṣpa-phala-anupṛktam* (the wind draws up into the womb-source, in season, the seed commingled with flower-and-fruit) · *saḥ tatra tanmātra-kṛta-adhikāraḥ krameṇa saṃvardhayati iha garbham* (it, there exercising function through the subtle elements, gradually nurtures the embryo here).
+
+**Imagery, sound & craft:** *Ṛtau* — in season: even conception keeps the *ṛtu*-calendar of 1.76 and 1.89.
+
+**The human moment:** The wind becomes midwife-architect: invisible labour building the visible frame.
+
+**Significance:** It answers "by what means" with wind, season, and subtle elements.
+
+> स जायमानो विगृहीतमात्रः संज्ञामधिष्ठाय ततो मनुष्यः। स श्रोत्राभ्यां वेदयतीह शब्दं स वै रूपं पश्यति चक्षुषा च ॥ १५ ॥
+
+**Translation:** "Born as soon as it assumes a distinct bodily form, and presiding over conscious awareness, it then becomes a human being: with its two ears it perceives sound here, and with its eye it beholds form."
+
+**What happens:** Yayāti said: "Born, as soon as formed, presiding over awareness, then a human being. He with his two ears perceives sound here; he indeed beholds form with the eye."
+
+**Word-by-word:** *saḥ jāyamānaḥ vigṛhīta-mātraḥ saṃjñām adhiṣṭhāya tataḥ manuṣyaḥ* (born, as soon as formed, presiding over awareness, then a human being) · *saḥ śrotrābhyāṃ vedayati iha śabdaṃ saḥ vai rūpaṃ paśyati cakṣuṣā ca* (he with his two ears perceives sound here; he indeed beholds form with the eye).
+
+**Imagery, sound & craft:** Sound first, sight second: the senses arrive in a litany's order.
+
+**The human moment:** Personhood is timed to formation: awareness presides the moment shape is complete.
+
+**Significance:** It dates the human being from the body's distinctness, not from breath.
+
+> प्राणेन गन्धं जिह्वयाऽथो रसं च त्वचा स्पर्शं मनसा वेदभावम्। इत्यष्टकेहोपहितं हि विन्द्धि महात्मनः प्राणभृतः शरीरे ॥ १६ ॥
+
+**Translation:** "With the nose it knows scent, with the tongue flavor, with the skin touch, and with the mind mental states; know, O Aṣṭaka, that all this is superposed upon the body of the great-souled living being."
+
+**What happens:** Yayāti said: "With breath scent, with tongue flavour, with skin touch, with mind he knows states. Thus, O Aṣṭaka, know this superposed here in the great-souled living one's body."
+
+**Word-by-word:** *prāṇena gandhaṃ jihvayā atha rasaṃ ca tvacā sparśaṃ manasā veda-bhāvam* (with breath scent, with tongue flavour, with skin touch, with mind he knows states) · *ity aṣṭaka iha upahitaṃ hi viddhi mahātmanaḥ prāṇa-bhṛtaḥ śarīre* (thus, O Aṣṭaka, know this superposed here in the great-souled living one's body).
+
+**Imagery, sound & craft:** *Upahitam* — laid upon: the senses as gifts set on a body already there.
+
+**The human moment:** Six cognitions inventoried like tools laid out on a cloth for inspection.
+
+**Significance:** It completes the physiology: frame by wind, awareness superposed by the soul's presiding.
+
+## 1.84.17–20 — Cremated or Buried; the Groaning Departure; Wombs by Deed [Saṃbhavaparva]
+
+> यः संस्थितः पुरुषो दह्यते वा निखन्यते वापि निकृष्यते वा। अभावभूतः स विनाशमेत्य केनात्मानं चेतयते परस्तात् ॥ १७ ॥
+
+**Translation:** "When a dead person is cremated, buried, or dragged away, reduced to non-existence and having met destruction, by what instrument does he perceive himself in the hereafter?"
+
+**What happens:** Aṣṭaka said: "A man who has died — burned, or buried, or dragged away — become non-being, having come to destruction: by what does he perceive himself afterwards?"
+
+**Word-by-word:** *yaḥ saṃsthitaḥ puruṣaḥ dahyate vā nikhanayate vā api nikṛṣyate vā* (a man who has died — burned, or buried, or dragged away) · *abhāva-bhūtaḥ saḥ vināśam etya kena ātmānaṃ cetayate parastāt* (become non-being, having come to destruction: by what does he perceive himself afterwards?).
+
+**Imagery, sound & craft:** Three disposals — burned, buried, dragged: the corpse's fates listed to strip every instrument.
+
+**The human moment:** The question presses past annihilation: reduced to non-being, yet perceiving — how?
+
+**Significance:** It opens the final movement from conception to departure and re-entry.
+
+> हित्वा सोऽसून्सुप्तवन्निष्टनित्वा पुरोधाय सुकृतं दुष्कृतं वा। अन्यां योनि पवनाग्रानुसारी हित्वा देहं भजते राजसिंह ॥ १८ ॥
+
+**Translation:** "Taking up his vital breaths, groaning like one in sleep, and placing his good or evil deeds before him, he abandons the gross body and, following the vanguard of the wind, enters another womb, O lion among kings."
+
+**What happens:** Yayāti said: "Having abandoned his breaths, groaning like one asleep, having set before him good deed or evil deed, following the wind's forefront into another womb — abandoning the body, he goes, O lion among kings."
+
+**Word-by-word:** *hitvā saḥ asūn suptavat niṣṭanitvā purodhāya sukṛtaṃ duṣkṛtaṃ vā* (having abandoned his breaths, groaning like one asleep, having set before him good deed or evil deed) · *anyāṃ yoniṃ pavana-agra-anusārī hitvā dehaṃ bhajate rāja-siṃha* (following the wind's forefront into another womb, abandoning the body, he goes, O lion among kings).
+
+**Imagery, sound & craft:** *Suptavat* — like one asleep: death's departure imaged as waking's reverse.
+
+**The human moment:** Deeds are carried ahead like luggage placed before the traveller: nothing else survives the body.
+
+**Significance:** It answers the instrument-question: breaths, groaning, deeds before him — the portable self.
+
+> पुण्यां योनिं पुण्यकृतो ब्रजन्ति पापां योनिं पापकृतो ब्रजन्ति। कीटाः पतङ्गाश्च भवन्ति पापा न मे विवक्षास्ति महानुभाव ॥ १९ ॥
+
+**Translation:** "Doers of merit go to a meritorious womb; doers of evil go to a sinful womb; the wicked become worms and insects—I have no desire to dwell upon them, O noble one."
+
+**What happens:** Yayāti said: "Merit-doers go to a meritorious womb; sin-doers go to a sinful womb; sinners become worms and winged ones. I have no desire to dwell on them, O great-hearted one."
+
+**Word-by-word:** *puṇyāṃ yoniṃ puṇya-kṛtaḥ vrajanti pāpāṃ yoniṃ pāpa-kṛtaḥ vrajanti* (merit-doers go to a meritorious womb; sin-doers go to a sinful womb) · *kīṭāḥ pataṅgāḥ ca bhavanti pāpāḥ na me vivakṣā asti mahānubhāva* (worms and winged ones sinners become; I have no desire to dwell on them, O great-hearted one).
+
+**Imagery, sound & craft:** The womb matched to the deed as key to lock: destination as moral rhyme.
+
+**The human moment:** The teacher declines the worm-case: brevity itself a judgement.
+
+**Significance:** It grades rebirth by deed, completing the circulation doctrine.
+
+> चतुष्पदा द्विपदाः षट्ददाश्च तथाभूता गर्भभूता भवन्ति। आख्यातमेतन्निखिलेन सर्वं भूयस्तु किं पृच्छसि राजसिंह ॥ २० ॥
+
+**Translation:** "Quadrupeds, bipeds, and six-footed creatures—in this very manner do they come to be born from wombs. All this has been fully declared; what more do you ask, O lion among kings?"
+
+**What happens:** Yayāti said: "Quadrupeds, bipeds, and six-footed ones — thus-become, they become womb-beings. All this has been declared in full. What more do you ask, O lion among kings?"
+
+**Word-by-word:** *catuṣpadāḥ dvipadāḥ ṣaṭ-padāḥ ca tathābhūtāḥ garbha-bhūtāḥ bhavanti* (quadrupeds, bipeds, and six-footed ones — thus-become, they become womb-beings) · *ākhyātam etat nikhilena sarvaṃ bhūyas tu kiṃ pṛcchasi rāja-siṃha* (all this has been declared in full; what more do you ask, O lion among kings?).
+
+**Imagery, sound & craft:** Foot-counts as census — four, two, six: every gait of creature gathered into one birth-law.
+
+**The human moment:** The refrain returns, altered: "what more?" now seals a complete embryology.
+
+**Significance:** It closes the doctrine of entry before the next question turns to means of ascent.
+
+---
+
+## Story Analysis
+
+Aṣṭaka asks why the Nandana-dweller of ten thousand hundreds of years abandoned heaven for earth (1.84.1). Yayāti answers with the earth's own sociology: as kin and friend are forsaken when wealth is exhausted, so the god-hosts with their lord forsake the man of spent merit, at once (1.84.2). Pressed — how is merit exhausted there, the bewildered mind demanding kind and destination — he answers: they fall into this earthly hell, lamenting, their bodies destined as food for vultures and jackals (1.84.3–4); shun corrupt action; all declared; what further? (1.84.5). Aṣṭaka presses existence through tearing: birds, vultures, dark-throated ones pierce them — how do they exist, how are they reborn, no other earthly hell being heard of (1.84.6). Yayāti: impelled by awakening karma they roam visibly upon earth, heedless of heaped years (1.84.7); they fall in the sky sixty and eighty thousand years, pierced as they plunge by sharp-fanged earthly demons (1.84.8). How then intact, how facultied, in what state womb-entered (1.84.9)? The seed commingled with flower-and-fruit follows the man's emission to her fluid; become embryo, it dwells there (1.84.10). Souls enter trees, herbs, waters, wind, earth, mid-air, quadrupeds and bipeds (1.84.11). New body or own body carried in (1.84.12)? Growth of frame, eyes, ears, awareness — by what means (1.84.13)? In due season the wind draws the flower-fruit seed into the womb-source and, through the subtle elements, gradually nurtures the embryo (1.84.14); formed, presiding over awareness, it is human, hearing sound, beholding form (1.84.15), knowing scent, flavour, touch, states — all superposed on the great-souled living body (1.84.16). Burned, buried, dragged, reduced to non-being, by what does the dead perceive himself hereafter (1.84.17)? Breaths abandoned, groaning as in sleep, deeds set before him, following the wind he leaves the body for another womb (1.84.18): merit-doers to meritorious wombs, sin-doers to sinful, sinners worms and winged ones, undwelt-upon (1.84.19); quadrupeds, bipeds, six-footed alike womb-born — all declared; what more (1.84.20)?
+
+## The Arc, Scene by Scene
+
+1. **1.84.1–2** — The question of descent; kin forsaken when wealth spent; gods forsake the spent.
+2. **1.84.3–4** — How merit exhausts; the earthly hell; bodies as food for vultures and jackals.
+3. **1.84.5–8** — Shun corrupt action; torn yet existent; karma-roaming; sixty/eighty thousand years of falling, demons piercing.
+4. **1.84.9–12** — How intact into the womb? Seed as flower-and-fruit; entry into all elements and creatures; new body or own?
+5. **1.84.13–16** — Growth interrogated; wind in season nurtures through subtle elements; formed awareness; six cognitions superposed.
+6. **1.84.17–20** — Burned/buried/dragged: by what perceiving? Groaning departure with deeds before him; wombs by deed; all footed creatures declared.
+
+## Character studies
+
+- **Yayāti** — anatomist of the fall: abandonment, hell, embryology, and departure expounded as one circulation (1.84.2, 4, 10, 18).
+- **Aṣṭaka** — doubter by office: each answer breeds the next *katham*, from heaven's exit to the womb's interior (1.84.3, 9, 17).
+
+## Themes
+
+- **Heaven on earth's economics** — spent wealth, forsaken kin, spent merit (1.84.2).
+- **The deed rides the seed** — flower-and-fruit commingled in emission (1.84.10, 14).
+- **Nothing travels but breath and deed** — the groaning departure (1.84.18).
+
+## What Comes Next
+
+Embryology complete, Aṣṭaka's next question (1.84.21) turns from how souls descend to how mortals by austerity and learning attain the highest worlds — the ascent-doctrine the fall's teaching still owes.
+
+---
+
+### Recension Note
+
+KM ch 84 ↔ BORI CE ch 85 (1.84.2 = BORI CE 1.85.1; 1.84.4 = BORI CE 1.85.2 and 1.85.3; 1.84.12 = BORI CE 1.85.11; 1.84.14 = BORI CE 1.85.12 and 1.85.13). Store print artifacts quoted verbatim (1.84.4 *प्र्रजन्ति*; 1.84.5 *ग्हणीयं*; 1.84.8 *तुदन्ति* for *तुदन्ति* sandhi, *तीक्ष्णदष्ट्राः*; 1.84.13 *एतत्त्त्वं*; 1.84.20 *षट्ददाश्च*). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.84.1–20)
+
+missing_en=[] missing_sk=[11, 19] mismatch_vs_store=[] gloss_mismatch=[]
+
+missing_sk=[11, 19] is a slice-marker gap only; store cells are complete and are quoted here. Store repair landed before render: (1,84,15) dup of (1,84,11), replaced from slice even_1458-1472:129 via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed). Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.84.10–14 ↔ 1.113.15** — seed released, the one abiding in the womb speaking: the womb-discourse's other great scene (sana_query).
+- **1.84.14 ↔ 1.84.10** (within-file) — flower-and-fruit seed at emission returns as the wind-drawn seed in season: one embryology in two verses.
+- **1.84.2 ↔ 1.84.18** (within-file) — forsaken when merit is spent; departing with breaths and deeds: the fall and its mechanism.

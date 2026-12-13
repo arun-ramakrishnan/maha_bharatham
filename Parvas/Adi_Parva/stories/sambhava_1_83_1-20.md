@@ -1,0 +1,358 @@
+# Saṃbhavaparva 1.83.1–20 (Yayāti Fallen; Destiny the Stronger; the Worlds Lost)
+> **Chain:** [« 1.82.1–13](sambhava_1_82_1-13.md) · **1.83.1–20** · [1.83.21–23 »](sambhava_1_83_21-23.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« prev](sambhava_1_82_1-13.md) · **1.83.1–20** · [next »](sambhava_1_83_21-23.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 83, verses 1–20.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 83 ↔ BORI CE ch 84 (1.83.4 = BORI CE 1.84.1).
+
+## Storyline
+
+Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; through disdain for all beings, cast down and fallen from the worlds of gods, siddhas, and ṛṣis, I plunge downward with depleted merit" (1.83.1). Senior in years, he withholds formal salutation: whoever is elder by learning, austerity, or birth is venerable to the twice-born (1.83.2). Aṣṭaka rebuts: age alone does not make one superior; he matured in learning and austerity alone is truly venerable (1.83.3). Yayāti answers: what runs counter to righteous deeds is called sin; hell-bound vice abides in the unbending mind; the virtuous do not follow the wicked's way, but as they were consonant with righteous acts did the sages of old abide (1.83.4). Vast was his wealth of merit, now gone, irrecoverable though striving; the living soul steadfast in the true good of the self understands (1.83.5). The man rich in wealth offering noble sacrifices, disciplined in all sciences, studying the Vedas and yoking his body with austerity, freed from delusion, ascends to heaven (1.83.6). Manifold states exist in the living world, subject to fate and stripped of independent striving; encountering each, the steadfast sage is not shaken, holding destiny the stronger (1.83.7). Pleasure or pain is obtained under destiny's sway, not by one's own power; deeming destiny mighty, one should neither burn with grief nor exult (1.83.8), neither grieve in sorrows nor exult in pleasures, walking ever in equanimity (1.83.9). "I am never bewildered in peril, O Aṣṭaka, nor does any mental torment afflict me; however the Ordainer shapes my lot, so shall I surely be" (1.83.10). Sweat-born, egg-born, sprout-born creatures, reptiles, worms, fishes, stones, grasses, timber — all, on exhaustion of allotted destiny, return to their primal nature (1.83.11). Having discerned pleasure's and pain's impermanence, why yield to anguish? "What could I do, and by doing what escape grief? Vigilant, I cast aside all torment" (1.83.12). Vaiśampāyana frames Aṣṭaka questioning his maternal grandfather Yayāti, abiding right there in the celestial expanse as was fitting (1.83.13). Aṣṭaka asks for all the foremost worlds enjoyed and the measure of time spent in each, accurately, as a Knower of the Field expounding dharmas (1.83.14). Yayāti recounts: earthly universal sovereignty, then mighty conquered worlds, a full thousand years there, then a still higher world (1.83.15); a full thousand years in Puruhūta's lovely thousand-gated, hundred-yojana city, then higher still (1.83.16); the divine ageless world of Prajāpati, hard to attain, a full thousand years, then higher (1.83.17); sporting at will in the God of gods' abode, honoured by all the Thirty, equal in majesty to the lords (1.83.18); dwelling in Nandana assuming forms at will for a myriad hundreds of years, sporting with Apsarases among fragrant flowering trees (1.83.19) — until, absorbed in celestial delights after vast unmeasured time, a fierce-visaged messenger of the gods cried aloud three times in protracted resounding tone: "Fall!" (1.83.20).
+
+## 1.83.1–3 — Fallen; No Salutation; Learning Alone Venerable [Saṃbhavaparva]
+
+> अहं ययातिर्नहुषस्य पुत्रः पूरोः पिता सर्वभूतावमानात्। प्रभ्रंशितः सुरसिद्धर्षिलोकात्परिच्युतः प्रपताम्यल्पपुण्यः ॥ १ ॥
+
+**Translation:** "Yayāti said: “I am Yayāti, son of Nahuṣa and father of Pūru; through disdain for all beings, cast down and fallen from the worlds of gods, siddhas, and ṛṣis, I plunge downward with depleted merit."
+
+**What happens:** Yayāti said: "I am Yayāti, son of Nahuṣa, father of Pūru; through disdain for all beings, fallen from the worlds of gods, perfected ones, and seers, fallen away, I plunge down, of depleted merit."
+
+**Word-by-word:** *ahaṃ yayātiḥ nāhuṣasya putraḥ pūroḥ pitā sarva-bhūta-avamanāt* (I am Yayāti, son of Nahuṣa, father of Pūru, through disdain for all beings) · *prabhraṃśitaḥ sura-siddha-ṛṣi-lokāt parityutaḥ prapatāmi alpa-puṇyaḥ* (fallen from the worlds of gods, perfected ones, and seers, fallen away, I plunge down, of depleted merit).
+
+**Imagery, sound & craft:** *Alpa-puṇyaḥ* — of little merit: the fall stated as arithmetic.
+
+**The human moment:** A king introduces himself by his ending: name, fatherhood, and depletion in one breath.
+
+**Significance:** It frames the whole discourse as a fallen sovereign teaching from below heaven.
+
+> अहं हि पूर्वों वयसा भवद्भ्यस्तेनाभिवादं भवतां न प्रयुञ्चे। यो विद्यया तपसा जन्मना वा वृद्धः स पूज्यो भवति द्विजानाम् ॥ २ ॥
+
+**Translation:** "“Because I am senior to you in years, I do not offer you formal salutation; for whoever is elder by learning, austerity, or birth is venerable to the twice-born.”"
+
+**What happens:** "For I am senior in years to you; therefore I do not make salutation to you. Who is elder by learning, by austerity, or by birth — he is venerable to the twice-born."
+
+**Word-by-word:** *ahaṃ hi pūrvāḥ vayasā bhavadbhyas tena abhivādaṃ bhavatāṃ na prayuñce* (for I am senior in years to you; therefore I do not offer salutation to you) · *yaḥ vidyayā tapasā janmanā vā vṛddhaḥ saḥ pūjyaḥ bhavati dvijānām* (who is elder by learning, austerity, or birth — he is venerable to the twice-born).
+
+**Imagery, sound & craft:** Three elders named — learning, austerity, birth: seniority disaggregated into its kinds.
+
+**The human moment:** Courtesy is withheld on principle, and the principle is stated as law: age speaks first here.
+
+**Significance:** It sets the terms of precedence the dialogue will contest.
+
+> अवादीस्त्वं वयसा यः प्रवृद्धः स वै राजन्नाभ्यधिकः कथ्यते च। यो विद्यया तपसा संप्रवृद्धः स एव पूज्यो भवति द्विजानाम् ॥ ३ ॥
+
+**Translation:** "Aṣṭaka said: “You declared that one advanced in years is venerable—yet he, O king, is not deemed superior on that account alone; he who is matured in learning and austerity—he alone is truly venerable to the twice-born.”"
+
+**What happens:** Aṣṭaka said: "You spoke: who is advanced in years — he, O king, is not declared superior on that account alone. Who is matured in learning and austerity — he alone is venerable to the twice-born."
+
+**Word-by-word:** *avādīḥ tvaṃ vayasā yaḥ pravṛddhaḥ saḥ vai rājan na abhyadhikaḥ kathyate ca* (you spoke: who is advanced in years, he O king is not declared superior on that account alone) · *yaḥ vidyayā tapasā sampravṛddhaḥ saḥ eva pūjyaḥ bhavati dvijānām* (who is matured in learning and austerity — he alone is venerable to the twice-born).
+
+**Imagery, sound & craft:** *Sampravṛddha* — fully grown: maturity redefined from years to cultivation.
+
+**The human moment:** The grandson corrects the grandfather's law of honour in the grandfather's own terms.
+
+**Significance:** It establishes Aṣṭaka's authority to question the fall's meaning.
+
+## 1.83.4–7 — Sin Counter to Action; Lost Merit; the Heaven-ascender; Many Fates [Saṃbhavaparva]
+
+> प्रतिकूलं कर्मणां पापमाहुस्तद्धर्ततेऽप्रवणे पापलोक्यम्। सन्तोऽसतां नानुवर्तन्ति चैतद्यथा चैषामनुकूलास्तथाऽऽसन् ॥ ४ ॥
+
+**Translation:** "Yayāti said: “They call evil that which runs counter to righteous deeds; that hell-bound vice abides in the unbending mind. The virtuous never follow this way of the wicked, and as they remained consonant with righteous acts, so did the sages of old abide."
+
+**What happens:** Yayāti said: "What is counter to actions they call sin; that hell-world abides in the unbending [mind]. The good do not follow this way of the wicked; and as they were consonant [with the good], so were [the sages]."
+
+**Word-by-word:** *pratikūlaṃ karmaṇāṃ pāpam āhuḥ tat vartate apravaṇe pāpa-lokyam* (what is counter to actions they call sin; that hell-world abides in the unbending mind) · *santaḥ asatāṃ na anuvartanti ca etat yathā ca eṣām anukūlāḥ tathā āsan* (the good do not follow this way of the wicked; and as they were consonant, so were they).
+
+**Imagery, sound & craft:** *Pratikūla/anukūla* — counter/consonant: morality as orientation of a current.
+
+**The human moment:** The fallen king defines sin as direction: a mind bent against the stream.
+
+**Significance:** It grounds his fall in disdain's bent posture rather than in fate alone.
+
+> अभूद्धनं मे विपुलं गतं तद्विचेष्टमानो नाधिगन्ता तदस्मि। एवं प्रधार्यात्महिते निविष्टो यो वर्तते स विजानाति जीवः ॥ ५ ॥
+
+**Translation:** "“Vast was the wealth of merit I once possessed, and now it is gone; though striving, I can no longer recover it. Reflecting upon this, the living soul who abides steadfast in the true good of the self truly understands.”"
+
+**What happens:** "Vast wealth of mine there was; that is gone; striving, I am not one to regain it. Thus discerning, who abides intent on his own good — that living one knows."
+
+**Word-by-word:** *abhūt dhanaṃ me vipulaṃ gataṃ tat viceṣṭamānaḥ na adhigantā tat asmi* (vast wealth of mine there was; that is gone; striving, I am not one to regain it) · *evaṃ pradhārya ātma-hite nivisṭaḥ yaḥ vartate saḥ vijānāti jīvaḥ* (thus discerning, who abides intent on his own good — that living one knows).
+
+**Imagery, sound & craft:** Merit as *dhana*, wealth: the fall narrated as bankruptcy, striving after insolvency.
+
+**The human moment:** Knowledge is what remains when recovery is impossible — understanding as the last asset.
+
+**Significance:** It converts loss into the discourse's premise: teaching from irrecoverable ruin.
+
+> महाधनो यो यजते सुयज्ञैर्यः सर्वविद्यासु विनीतबुद्धिः। वेदानधीत्य तपसा योज्य देहं दिवं स यायात्पुरुषो वीतमोहः ॥ ६ ॥
+
+**Translation:** "“He who, richly endowed, offers noble sacrifices, whose intellect is disciplined in all sciences, who studies the Vedas and yokes his body with austerity—that man, freed from delusion, ascends to heaven."
+
+**What happens:** "Who, greatly wealthy, sacrifices with good sacrifices; who is disciplined in intellect in all sciences; having studied the Vedas, having yoked his body with austerity — that man, delusion gone, goes to heaven."
+
+**Word-by-word:** *mahā-dhanaḥ yaḥ yajate su-yajñaiḥ yaḥ sarva-vidyāsu vinīta-buddhiḥ* (who, greatly wealthy, sacrifices with good sacrifices; who is disciplined in intellect in all sciences) · *vedān adhītya tapasā yojya dehaṃ divaṃ saḥ yāyāt puruṣaḥ vīta-mohaḥ* (having studied the Vedas, having yoked his body with austerity — that man, delusion gone, goes to heaven).
+
+**Imagery, sound & craft:** Three credentials stacked — wealth, study, austerity — the heaven-pageant's admission list.
+
+**The human moment:** The path he took is described in the past tense of another man: even the recipe is elegy.
+
+**Significance:** It recalls the machinery of ascent whose exhaustion 1.83.1 announced.
+
+> नानाभावा बहवो जीवलोके दैवाधीना नष्टचेष्टाधिकाराः। तत्त्राप्य न विहन्येत धीरो दिष्टं बलीय इति मत्वाऽऽत्मबुद्भ्या ॥ ७ ॥
+
+**Translation:** "“Manifold states exist in the world of the living, subject to fate and stripped of independent striving; encountering each in turn, the steadfast sage should not be shaken, holding within his own mind that destiny is the stronger."
+
+**What happens:** "Many manifold states exist in the living world, fate-dependent, with striving's authority destroyed. Having attained each in turn there, the steadfast one should not be struck down, holding by his own insight: 'destiny is stronger.'"
+
+**Word-by-word:** *nānā-bhāvāḥ bahavaḥ jīva-loke daiva-adhīnāḥ naṣṭa-ceṣṭā-adhikārāḥ* (many manifold states exist in the living world, fate-dependent, with striving's authority destroyed) · *tat tat prāpya na vihanyeta dhīraḥ diṣṭaṃ balīyaḥ iti matvā ātma-buddhyā* (having attained each in turn, the steadfast one should not be struck down, holding by his own insight: destiny is stronger).
+
+**Imagery, sound & craft:** *Naṣṭa-ceṣṭā-adhikārāḥ* — striving's jurisdiction annulled: fate as a court that has dissolved the defendant.
+
+**The human moment:** The steadfast are urged to absorb states, not master them — endurance as doctrine.
+
+**Significance:** It states the destiny-creed the next verses will repeat as refrain.
+
+## 1.83.8–10 — Pleasure and Pain by Destiny; Equanimity; No Bewilderment [Saṃbhavaparva]
+
+> सुखं हि जन्तुर्यदि वाऽपि दुःखं दैवाधीनं विन्दते नात्मशक्त्या। तस्मादिष्टं बलवन्मन्यमानो न संज्वरेन्नापि हृष्येत्करथंचित् ॥ ८ ॥
+
+**Translation:** "“Whether a living creature meets with pleasure or pain, he obtains it under the sway of destiny, not by his own power; therefore, deeming destiny mighty, one should neither burn with grief nor exult in any way."
+
+**What happens:** "For a creature, whether pleasure or pain, obtains [it] fate-dependent, not by his own power. Therefore, deeming destiny mighty, one should neither burn with grief nor exult in any way."
+
+**Word-by-word:** *sukhaṃ hi jantuḥ yadi vā api duḥkhaṃ daiva-adhīnaṃ vindate na ātma-śaktyā* (a creature, whether pleasure or pain, obtains fate-dependent, not by his own power) · *tasmāt diṣṭaṃ balavat manyamānaḥ na saṃjvaret na api hṛṣyet kathaṃcit* (therefore, deeming destiny mighty, one should neither burn with grief nor exult in any way).
+
+**Imagery, sound & craft:** *Saṃjvaret* — burn with grief: sorrow as fever, regulated by the destiny-calculus.
+
+**The human moment:** Both joy and grief are treated as symptoms to be lowered, not verdicts to be obeyed.
+
+**Significance:** It makes equanimity a syllogism from destiny's supremacy.
+
+> दुः्खैर्न तप्येन्न सुखैः प्रहष्येत्समेन वर्तेत सदैव धीरः। दिष्टं बलीय इति मन्यमानो न संज्वरेन्नापि हृष्येत्कथंचित् ॥ ९ ॥
+
+**Translation:** "“Let the steadfast sage neither grieve in sorrows nor exult in pleasures, but walk ever in equanimity; deeming destiny the stronger, let him never be fevered nor elated."
+
+**What happens:** "Let [the sage] neither burn in sorrows nor exult in pleasures; let the steadfast ever walk in equanimity. Deeming destiny stronger, let him neither burn nor exult in any way."
+
+**Word-by-word:** *duḥkhaiḥ na tapyet na sukhaiḥ prahṛṣyet samena varteta sadā eva dhīraḥ* (let him neither burn in sorrows nor exult in pleasures; let the steadfast ever walk in equanimity) · *diṣṭaṃ balīyaḥ iti manyamānaḥ na saṃjvaret na api hṛṣyet kathaṃcit* (deeming destiny stronger, let him neither burn nor exult in any way).
+
+**Imagery, sound & craft:** *Samena varteta* — walk in the level: equanimity as gait, a path kept level.
+
+**The human moment:** The refrain returns like a litany the fallen king recites to steady himself.
+
+**Significance:** It crystallises the doctrine into a portable rule of conduct.
+
+> भये न मुह्याम्यष्टकाहं कदाचित्सन्तापो मे मानसो नास्ति कश्चित्। धाता यथा मां विदधीत लोके ध्रुवं तथाऽहं भवितेति मत्वा ॥ १० ॥
+
+**Translation:** "“I am never bewildered in peril, O Aṣṭaka, nor does any mental torment afflict me; for I hold firmly that however the Ordainer shapes my lot in the world, so shall I surely be.”"
+
+**What happens:** "In fear I am never bewildered, O Aṣṭaka; no mental torment of mine exists at all. As the Ordainer would dispose me in the world, so, firmly holding, shall I be."
+
+**Word-by-word:** *bhaye na muhyāmi aṣṭaka ahaṃ kadācit santāpaḥ me mānasaḥ na asti kaścit* (in fear I am never bewildered, O Aṣṭaka; no mental torment of mine exists at all) · *dhātā yathā māṃ vidadhīta loke dhruvaṃ tathā ahaṃ bhavita iti matvā* (as the Ordainer would dispose me in the world, so firmly holding, shall I be).
+
+**Imagery, sound & craft:** *Dhātā* — the Ordainer: fate given a craftsman's hand shaping a lot like clay.
+
+**The human moment:** Calm is confessed from inside the fall: fearlessness claimed the defenceless.
+
+**Significance:** It personalises the destiny-creed as the speaker's own composure.
+
+## 1.83.11–14 — All Return to Nature; Torment Cast Aside; the Question of Worlds [Saṃbhavaparva]
+
+> संस्वेदजा अण्डजाश्चोद्धिदश्च सरीसृपाः कृमयोऽथाप्सु मत्स्याः। तथाश्मनस्तृणकाष्ठं च सवे दिष्टक्षये स्वां प्रकृतिं भजन्ति ॥ ११ ॥
+
+**Translation:** "“Sweat-born, egg-born, and sprout-born creatures, reptiles, worms, and fishes in the waters, likewise stones, grasses, and timber—all, upon the exhaustion of their allotted destiny, return to their own primal nature."
+
+**What happens:** "Sweat-born, egg-born, and sprout-born, reptiles, worms, and fishes in the waters; likewise stones, grasses, and timber — all, on destiny's exhaustion, attain their own nature."
+
+**Word-by-word:** *saṃsveda-jāḥ aṇḍa-jāḥ ca udbhidāḥ ca sarīsṛpāḥ kṛmayaḥ atha apsu matsyāḥ* (sweat-born, egg-born, and sprout-born, reptiles, worms, and fishes in the waters) · *tathā aśmanaḥ tṛṇa-kāṣṭhaṃ ca sarve diṣṭa-kṣaye svāṃ prakṛtiṃ bhajanti* (likewise stones, grasses, and timber — all, on destiny's exhaustion, attain their own nature).
+
+**Imagery, sound & craft:** The birth-catalogue — sweat, egg, sprout — levels king and worm under one expiry.
+
+**The human moment:** Even stones and timber share the fall's law: nothing keeps a borrowed station past its term.
+
+**Significance:** It universalises impermanence from the king's case to all born things.
+
+> अनित्यतां सुखदुःखस्य बुद्धा कस्मात्संतापमष्टकाहं भजेयम्। किं कुर्या वै किं च कृत्वा न तप्ये तस्मात्सन्तापं वर्जयाम्यप्रमत्तः ॥ १२ ॥
+
+**Translation:** "“Having discerned the impermanence of pleasure and pain, why, O Aṣṭaka, should I yield to anguish? What could I do, and by doing what would I escape grief? Therefore, vigilant, I cast aside all torment.”"
+
+**What happens:** "Having understood the impermanence of pleasure and pain, why should I, O Aṣṭaka, resort to anguish? What indeed should I do, and having done what not burn? Therefore, vigilant, I avoid torment."
+
+**Word-by-word:** *anitya-tāṃ sukha-duḥkhasya buddhvā kasmāt santāpam aṣṭaka ahaṃ bhajeyam* (having understood the impermanence of pleasure and pain, why, O Aṣṭaka, should I resort to anguish?) · *kiṃ kuryāṃ vai kiṃ ca kṛtvā na tapye tasmāt santāpaṃ varjayāmi apramattaḥ* (what should I do, and having done what not burn? Therefore, vigilant, I avoid torment).
+
+**Imagery, sound & craft:** *Apramattaḥ* — vigilant, unslack: torment refused by attention, not by numbness.
+
+**The human moment:** Two questions with no answers are themselves the answer: anguish has no task to perform.
+
+**Significance:** It seals the destiny-discourse with a practical refusal.
+
+> एवं ब्रुवाणं नृपति ययातिमथाष्टकः पुनरेवान्वपृच्छत्। मातामहं सर्वगुणोपपन्नं तत्रस्थितं स्वर्गलोके यथावत् ॥ १३ ॥
+
+**Translation:** "Vaiśampāyana said: To King Yayāti speaking thus, Aṣṭaka once more put a question—to his maternal grandfather, endowed with all virtues, abiding right there in the celestial expanse as was fitting."
+
+**What happens:** Vaiśampāyana said: "To King Yayāti speaking thus, Aṣṭaka then questioned again — [his] maternal grandfather, endowed with all virtues, abiding there in the heaven-world as was fitting."
+
+**Word-by-word:** *evaṃ bruvāṇaṃ nṛpatiṃ yayātim atha aṣṭakaḥ punar eva anvapṛcchat* (to King Yayāti speaking thus, Aṣṭaka then questioned again) · *mātāmahaṃ sarva-guṇa-upapannaṃ tatra sthitaṃ svarga-loke yathāvat* (his maternal grandfather, endowed with all virtues, abiding there in the heaven-world as was fitting).
+
+**Imagery, sound & craft:** *Mātāmaha* — mother's father: kinship named inside the philosophy as the question's ground.
+
+**The human moment:** Doctrine pauses for genealogy: the grandson may ask what a stranger may not.
+
+**Significance:** It reintroduces narrative question into the teaching, turning to the worlds catalogue.
+
+> ये ये लोकाः पार्थिवेन्द्रप्रधानास्त्वया भुक्ता यं च कालं यथावत्। तान्मे राजन्ब्रूहि सर्वान्यथावक्षेत्रज्ञवद्भाषसे त्वं हि धर्मान् ॥ १४ ॥
+
+**Translation:** "Aṣṭaka said: “All those foremost worlds you enjoyed, O sovereign, and the measure of time you spent in each— tell me all of them accurately, O king, for you expound the dharmas like a Knower of the Field.”"
+
+**What happens:** Aṣṭaka said: "Whatever worlds, foremost, O lord of kings, were enjoyed by you, and whatever time [in each], accurately — tell me all those, O king, as you should; for you expound dharmas like a Knower of the Field."
+
+**Word-by-word:** *ye ye lokāḥ pārthiva-indra-pradhānāḥ tvayā bhuktāḥ yaṃ ca kālaṃ yathāvat* (whatever foremost worlds were enjoyed by you, and whatever time, accurately) · *tān me rājan brūhi sarvān yathāvat kṣetra-jña-vat bhāṣase tvaṃ hi dharmān* (tell me all those, O king, as you should; for you expound dharmas like a Knower of the Field).
+
+**Imagery, sound & craft:** *Kṣetra-jña-vat* — like a field-knower: the body/field doctrine borrowed as a compliment of exactness.
+
+**The human moment:** Flattery commissions precision: the catalogue must be audited, world by world.
+
+**Significance:** It converts philosophy back into itinerary, the fall's map.
+
+## 1.83.15–17 — Earth Sovereign; Puruhūta's City; Prajāpati's World [Saṃbhavaparva]
+
+> राजाऽहमासमिह सार्वभौमस्ततो लोकान्महतश्चाजयं वै। तत्रावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १५ ॥
+
+**Translation:** "Yayāti said: “Here on earth I was a universal sovereign, and thence I conquered mighty worlds; there I dwelt for a full thousand years, and thence I attained a still higher world.”"
+
+**What happens:** Yayāti said: "Here I was a universal sovereign; thence I conquered mighty worlds. There I dwelt a full thousand years; thence I attained a still higher world."
+
+**Word-by-word:** *rājā aham āsam iha sārvabhaumaḥ tataḥ lokān mahataḥ ca ajayaṃ vai* (here I was a universal sovereign; thence I conquered mighty worlds) · *tatra avasaṃ varṣa-sahasra-mātraṃ tataḥ lokaṃ param asmi abhyupetaḥ* (there I dwelt a full thousand years; thence I attained a still higher world).
+
+**Imagery, sound & craft:** *Varṣa-sahasra-mātraṃ* — a mere thousand years: duration flattened by repetition in the next verses.
+
+**The human moment:** The itinerary is recited like accounts rendered: each ascent itemised, each term the same.
+
+**Significance:** It begins the ladder whose top rung the fall will empty.
+
+> ततः पुरीं पुरुहूतस्य रम्यां सहस्रद्धारां शतयोजनायताम्। अध्यावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १६ ॥
+
+**Translation:** "“Next I dwelt for a full thousand years in the lovely city of Puruhūta, with its thousand gates and hundredyojana span; and thence I attained a still higher world."
+
+**What happens:** "Next, the lovely city of Puruhūta, thousand-doored, a hundred yojanas long — I dwelt there a full thousand years; thence I attained a still higher world."
+
+**Word-by-word:** *tataḥ purīṃ puruhūtasya ramyāṃ sahasra-dvārāṃ śata-yojana-āyatām* (next, the lovely city of Puruhūta, thousand-doored, a hundred yojanas long) · *adhyavasam varṣa-sahasra-mātraṃ tataḥ lokaṃ param asmi abhyupetaḥ* (I dwelt there a full thousand years; thence I attained a still higher world).
+
+**Imagery, sound & craft:** Indra's city measured in gates and yojanas: heaven inventoried like a fortress.
+
+**The human moment:** Even paradise is kept in a ledger of spans and terms.
+
+**Significance:** It advances the ascent one rung, same term, higher rent.
+
+> ततो दिव्यमजरं प्राप्य लोकं प्रजापतेर्लोकपतेर्दुरापम्। तत्रावसं वर्षसहस्रमात्रं ततो लोकं परमस्म्यभ्युपेतः ॥ १७ ॥
+
+**Translation:** "“Next, having reached the divine, ageless world of Prajāpati, lord of worlds—so hard to attain—there too I dwelt for a full thousand years, and thence I attained a still higher world."
+
+**What happens:** "Next, having reached the divine, ageless world of Prajāpati, lord of worlds, hard to attain — there I dwelt a full thousand years; thence I attained a still higher world."
+
+**Word-by-word:** *tataḥ divyam ajaraṃ prāpya lokaṃ prajāpateḥ loka-pateḥ durāpam* (next, having reached the divine, ageless world of Prajāpati, lord of worlds, hard to attain) · *tatra avasaṃ varṣa-sahasra-mātraṃ tataḥ lokaṃ param asmi abhyupetaḥ* (there I dwelt a full thousand years; thence I attained a still higher world).
+
+**Imagery, sound & craft:** *Durāpam* — hard to attain: scarcity named at the creator's own door.
+
+**The human moment:** The refrain "a full thousand years" begins to toll: each summit identical in duration.
+
+**Significance:** It nears the summit where the fall's voice will sound.
+
+## 1.83.18–20 — The God of Gods' Abode; Nandana; "Fall!" [Saṃbhavaparva]
+
+> स देवदेवस्य निवेशने च विहत्य लोकानवसं यथेष्टम्। संपूज्यमानश्रिदशैः समस्तैस्तुल्यप्रभावद्युतिरीश्वराणाम् ॥ १८ ॥
+
+**Translation:** "“And in the abode of the God of gods, sporting through the worlds I dwelt at will, honored by all the Thirty gods, equal in majesty and splendor to the celestial lords."
+
+**What happens:** "And in the God of gods' abode, sporting through the worlds, I dwelt at will — honoured by all the Thirty gods, equal in power and splendour to the lords."
+
+**Word-by-word:** *saḥ deva-devasya niveśane ca vihatya lokān avasaṃ yathā-iṣṭam* (and in the God of gods' abode, sporting through the worlds, I dwelt at will) · *saṃpūjyamānaḥ tridaśaiḥ samastaiḥ tulya-prabhava-dyutiḥ īśvarāṇām* (honoured by all the Thirty gods, equal in power and splendour to the lords).
+
+**Imagery, sound & craft:** *Tulya-prabhava-dyutiḥ* — equal in might and lustre: the mortal seated among the Thirty as peer.
+
+**The human moment:** The height is stated without boast, in the flat tone of a man reading his own epitaph.
+
+**Significance:** It fixes the summit from which the next verse's cry will drop him.
+
+> तथाऽऽवसं नन्दने कामरूपी संवत्सराणामयुतं शतानाम्। सहाप्सरोभिर्विहरन्पुण्यगन्धान्पश्यन्नगान्पुष्पितांश्चारुरूपान् ॥ १९ ॥
+
+**Translation:** "“Likewise I dwelt in the Nandana grove, assuming forms at will, for a myriad hundreds of years, sporting with Apsarases and beholding lovely flowering trees of sacred fragrance."
+
+**What happens:** "Likewise I dwelt in Nandana, form-taking at will, for ten thousand hundreds of years, sporting with Apsarases, beholding fragrant, flowering, lovely-formed trees."
+
+**Word-by-word:** *tathā āvasam nandane kāma-rūpī saṃvatsarāṇām ayutaṃ śatānām* (likewise I dwelt in Nandana, form-taking at will, for ten thousand hundreds of years) · *saha apsaro bhiḥ viharan puṇya-gandhān paśyan nagān puṣpitān cāru-rūpān* (sporting with Apsarases, beholding fragrant flowering lovely-formed trees).
+
+**Imagery, sound & craft:** *Kāma-rūpī* — desire-formed: the dweller shapes himself at will in the grove of the gods.
+
+**The human moment:** Ten thousand hundreds of years of pleasure are summed in one clause — duration as numbness.
+
+**Significance:** It prepares the messenger's cry by exhausting delight's term.
+
+> तत्र स्थितं मां देव सुखेषु सक्तं कालेऽतीते महति ततोऽतिमात्रम्। दूतो देवानामब्रवीदुग्रूपो ध्वंसेत्युद्धत्रिः प्रुतेन स्वरेण ॥ २० ॥
+
+**Translation:** "“While I dwelt there, absorbed in celestial delights, after a vast expanse of time had passed beyond measure, a fierce-visaged messenger of the gods cried out to me aloud three times in a protracted, resounding tone: ‘Fall!’ ”"
+
+**What happens:** "Me abiding there, attached to divine pleasures, vast time having passed, beyond measure henceforth — the gods' messenger, fierce-faced, spoke to me: 'Fall!' — aloud, three times, in a loud tone."
+
+**Word-by-word:** *tatra sthitaṃ māṃ deva-sukheṣu saktaṃ kāle atīte mahati tataḥ atimātram* (me abiding there, attached to divine pleasures, vast time having passed, beyond measure) · *dūtaḥ devānām abravīt ugra-rūpaḥ dhvaṃsa iti uccaiḥ triḥ prute na svaraṇa* (the gods' messenger, fierce-faced, spoke: 'Fall!' — aloud, three times, in a loud tone).
+
+**Imagery, sound & craft:** *Dhvaṃsa* — Fall!: one word, thrice, like a trapdoor's creak announcing itself.
+
+**The human moment:** Pleasure's long sentence is broken by a voice; absorption ends in a single imperative.
+
+**Significance:** It closes the catalogue at the moment of expulsion, handing the narrative to its cause.
+
+---
+
+## Story Analysis
+
+A fallen king sits in the heaven-world explaining himself to his grandson. Yayāti introduces himself by loss — son of Nahuṣa, father of Pūru, fallen from the worlds of gods, siddhas, and ṛṣis through disdain for beings, plunging down with depleted merit (1.83.1) — and asserts precedence by age, to which Aṣṭaka replies that only learning and austerity truly venerable (1.83.2–3). Yayāti then defines sin as what runs counter to righteous action, abiding as a hell-world in the unbending mind, and describes his own merit as vast wealth now gone and irrecoverable though striving (1.83.4–5). From the machinery of ascent — wealth, sacrifice, all sciences, Veda-study, the austerity-yoked body ascending freed from delusion (1.83.6) — he turns to the doctrine that governs the fall: manifold states in the living world are fate-dependent, striving's authority destroyed; the steadfast are not shaken, holding destiny stronger (1.83.7). Pleasure and pain come by destiny's sway, not one's own power; neither burn nor exult; walk ever in equanimity (1.83.8–9). "In fear I am never bewildered, O Aṣṭaka… as the Ordainer would dispose me, so shall I be" (1.83.10). All born things — sweat, egg, sprout-born, reptiles, worms, fishes, stones, grasses, timber — return to their own nature on destiny's exhaustion (1.83.11); discerning impermanence, he casts aside torment, vigilant (1.83.12). Aṣṭaka then asks the itinerary: all worlds enjoyed and the time in each, told accurately as by a Knower of the Field (1.83.13–14). Yayāti renders his accounts: universal sovereignty on earth, mighty worlds conquered, a full thousand years, and higher (1.83.15); Puruhūta's thousand-doored, hundred-yojana city, a thousand years, and higher (1.83.16); Prajāpati's hard-to-attain ageless world, a thousand years, and higher (1.83.17); the God of gods' abode at will, honoured among the Thirty (1.83.18); Nandana for ten thousand hundreds of years among Apsarases and fragrant flowering trees (1.83.19) — until a fierce-faced messenger cries "Fall!" three times aloud (1.83.20).
+
+## The Arc, Scene by Scene
+
+1. **1.83.1–3** — Self-introduction by loss; precedence by age contested by learning/austerity.
+2. **1.83.4–6** — Sin defined as counter-current; merit as lost wealth; the heaven-ascent recipe recalled.
+3. **1.83.7–10** — Destiny-creed: states fate-dependent; neither burn nor exult; no bewilderment in fear.
+4. **1.83.11–12** — All born things return to nature; torment cast aside, vigilant.
+5. **1.83.13–17** — Grandson's question; earth, Puruhūta's city, Prajāpati's world — thousand years each, higher.
+6. **1.83.18–20** — God of gods' abode among the Thirty; Nandana aeons; the thrice-cried "Fall!"
+
+## Character studies
+
+- **Yayāti** — fallen teacher: bankrupt of merit, rich in doctrine; destiny preached from the pit's edge (1.83.1, 5, 10).
+- **Aṣṭaka** — grandson-interrogator: precedence corrected, then the audit of worlds commissioned (1.83.3, 14).
+
+- **The messenger of gods** — cries "Fall!" at v20; acting speaker of the expulsion.
+- **Puruhūta, Prajāpati, and the God of gods with the Thirty (vv16–18)** — named powers of the worlds-catalogue invoked at vv16–18, grouped here rather than entered singly.
+
+## Themes
+
+- **Merit as exhaustible wealth** — spent, stranded, irrecoverable (1.83.1, 5).
+- **Destiny stronger than striving** — the refrain of equanimity (1.83.7–9).
+- **Ascent itemised, term equal** — thousand years at every rung (1.83.15–17).
+
+## What Comes Next
+
+The cry "Fall!" is not the end: verses 21–23 will tell how Yayāti, falling, begged to land among the good, was directed to a sacrificial ground, and took hold of its smoky, scented air — the landing that sets up the next adhyāya's questions.
+
+---
+
+### Recension Note
+
+KM ch 83 ↔ BORI CE ch 84 (1.83.4 = BORI CE 1.84.1). Store print artifacts quoted verbatim (1.83.2 *पूर्वों*, *भवद्भ्यस्तेनाभिवादं* sandhi; 1.83.4 *तद्धर्तते*, *पापलोक्यम्*; 1.83.7 *तत्त्राप्य*, *बलीय*; 1.83.8 *करथंचित्* for *कथंचित्*; 1.83.9 *दुः्खैर्न*, *प्रहष्येत्*; 1.83.20 *उुद्धत्रिः*, *प्रुतेन स्वरेण*). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.83.1–20)
+
+missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]
+
+missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here. Store repair landed before render: (1,83,1) truncated to tail line and (1,83,15) dup of (1,83,11), restored/replaced via helpers/fix_sanskrit.py READING (2026-12-13; embeddings nulled; arc-end re-embed). Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.83.7–9 ↔ 1.223.15** — every creature's sorrow or happiness governed by destiny: the destiny-creed stated in the later epic's own voice (sana_query).
+- **1.83.9 ↔ 1.124.9** — renouncing the pleasant and unpleasant, neither grieving nor exulting: the equanimity rule in the ascetic's portrait (sana_query).
+- **1.83.1 ↔ 1.83.10** (within-file) — plunge with depleted merit answered by unbewildered fearlessness: loss and composure in one speaker.
+
+Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — messenger + catalogue-powers entries added, repairs dated; pending re-verification.

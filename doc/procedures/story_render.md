@@ -314,13 +314,15 @@ phase the operator asks for, never a step of a render.
   `story_nav --apply`. The `helpers/bulk_judge.py --workers` CLI route
   is opt-in only (operator asks, or harness subagents unavailable);
   when used, cap `--workers 2` likewise.
-- **STRICT — reviewer sessions stay alive (operator ruling
-  2026-12-13):** the same (max 2) reviewer subagent sessions are kept
-  alive across ALL batches and fix re-judge rounds — continue them via
-  follow-up (sessionID), never spawn a fresh subagent per batch or per
-  file. A new session re-pays its full context (rubric, orientation,
-  prior findings) in tokens; per-batch spawns are prohibited. A
-  replacement reviewer starts only after a predecessor has ended.
+- **STRICT — sessions stay alive (operator ruling 2026-12-13,
+  generalized same day):** the same (max 2) subagent sessions are kept
+  alive across ALL batches and fix rounds — for reviewer/judge work
+  AND for render delegation alike. Continue them via follow-up
+  (sessionID); never spawn a fresh subagent per batch or per file,
+  and never run more than 2 live delegated sessions at once. A new
+  session re-pays its full context (rubric/format, orientation, prior
+  findings) in tokens; per-batch spawns are prohibited. A replacement
+  session starts only after a predecessor has ended.
 - **Record:** the batch's findings go into the affected files' Pipeline
   notes (or a single dated `bulk_judge` note per file), so the extra
   pass leaves the same trail as the inline one.

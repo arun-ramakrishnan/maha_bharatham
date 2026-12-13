@@ -1,0 +1,84 @@
+# Saṃbhavaparva 1.81.21–22 (The Charm of Gentle Speech; Honour the Worthy)
+> **Chain:** [« 1.81.1–20](sambhava_1_81_1-20.md) · **1.81.21–22** · [1.82.1–13 »](sambhava_1_82_1-13.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.81.1–20](sambhava_1_81_1-20.md) · **1.81.21–22** · [next »](sambhava_1_82_1-13.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 81, verses 21–22.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** no BORI CE divergence placards in this range.
+
+## Storyline
+
+Yayāti concludes his teaching to Śakra in heaven. There is no captivating charm like this in all the three worlds: compassion, amity toward all beings, generosity, and sweet speech (1.81.21). Therefore soothing words must always be spoken and harsh speech never anywhere; one should honour those worthy of reverence, give freely, and never beg (1.81.22).
+
+## 1.81.21–22 — The Positive Rule; Soothing Speech [Saṃbhavaparva]
+
+> नहीदृशं संवननं त्रिषु लोकेषु विद्यते। दया मैत्री च भूतेषु दानं च मधुरा च वाक् ॥ २१ ॥
+
+**Translation:** "No captivating charm like this exists in all the three worlds: compassion, amity toward all beings, generosity, and sweet speech."
+
+**What happens:** For no such charm exists in the three worlds: compassion, and friendliness toward beings, and giving, and sweet speech.
+
+**Word-by-word:** *na hi īdṛśaṃ saṃvananaṃ triṣu lokeṣu vidyate* (no such captivating charm exists in the three worlds) · *dayā maitrī ca bhūteṣu dānaṃ ca madhurā ca vāk* (compassion, amity toward beings, generosity, and sweet speech).
+
+**Imagery, sound & craft:** *Saṃvanana* — the charm that wins over — gathers the four virtues into a single attractive force; *madhurā vāk*, sweet speech, is its audible form.
+
+**The human moment:** After twenty verses of what not to do, the teaching turns affirmative: be winsome.
+
+**Significance:** It names the positive counterpart to the forbidden wounding word.
+
+> तस्मात्सान्त्वं सदा वाच्यं न वाच्यं परुषं क्वचित्। पूज्यान्संपूजयेद्यान्न च याचेत्कदाचन ॥ २२ ॥
+
+**Translation:** "Therefore soothing words must always be spoken, and harsh speech never anywhere; one should honor those worthy of reverence, give freely, and never beg."
+
+**What happens:** Therefore soothing [speech] is always to be spoken; harsh [speech] is nowhere to be spoken. One should honour those to be honoured, give, and never beg.
+
+**Word-by-word:** *tasmāt sāntvaṃ sadā vācyaṃ na vācyaṃ parusaṃ kvacit* (therefore soothing words are always to be spoken; harsh speech never anywhere) · *pūjyān sampūjayet yān na ca yācet kadācana* (one should honour those worthy of reverence, give, and never beg).
+
+**Imagery, sound & craft:** The gerundives *vācyam ... vācyam* hammer the rule in, then the verse opens outward from speech to honour and giving — the tongue's discipline becomes the hand's.
+
+**The human moment:** The counsel ends on generosity without begging: give, and stand in need of no one.
+
+**Significance:** It closes Yayāti's teaching and the chapter's doctrine of speech.
+
+---
+
+## Story Analysis
+
+Two verses complete the long speech-discipline of 1.81.1–20 and reverse its polarity: where the earlier verses prohibited wounding words, thorn-tongues, and arrows (1.81.17–20), these name what no charm in the three worlds surpasses — compassion, amity toward beings, generosity, sweet speech (1.81.21). The conclusion is practical and total: soothing speech always, harsh speech never, honour to the honourable, giving rather than begging (1.81.22). Yayāti, the fallen-soon king, thus leaves heaven's audience having stated the rule he is about to be tested by: his pride in austerity, not any harsh word, will be the fall's cause in the next chapter (1.82.1–5).
+
+## The Arc, Scene by Scene
+
+1. **1.81.21** — The supreme charm named: compassion, friendliness, giving, sweet speech.
+2. **1.81.22** — The rule applied: soothing always, harsh never; honour, give, never beg.
+
+## Character studies
+
+- **Yayāti** — teacher concluding: the forbearing doctrine stated as charm and rule (1.81.21–22).
+- **Śakra (Indra)** — audience of the conclusion; his next question will turn doctrine into examination (1.82.1).
+
+## Themes
+
+- **Gentleness as power** — the charm that wins the three worlds is not force (1.81.21).
+- **Speech as conduct** — soothing words, honour, and giving are one discipline (1.81.22).
+
+## What Comes Next
+
+Indra asks Yayāti to whom he is equal in austerity (1.82.1); Yayāti's proud answer brings the fall from heaven, and Aṣṭaka's welcome among the virtuous (1.82.2–13).
+
+---
+
+### Recension Note
+
+KM ch 81 ↔ BORI CE ch 82: no BORI CE divergence placards in this range. Store print artifacts quoted verbatim. Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.81.21–22)
+
+missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.81.21 ↔ 1.84.22** — compassion for all beings listed among austerity, charity, serenity, self-restraint: virtues that perish through pride-darkness (sana_query).
+- **1.81.22 ↔ 1.248.11** — a wise man's speech ever gracious: no improper, untruthful, or displeasing word ever issues (sana_query).
+- **1.81.21–22 ↔ 1.73.24** (within-doctrine) — sweet speech set against the mouth's harsh words that pierce vital spots (sana_query).

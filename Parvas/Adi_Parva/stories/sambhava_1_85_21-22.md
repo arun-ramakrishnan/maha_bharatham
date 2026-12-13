@@ -1,0 +1,84 @@
+# Saṃbhavaparva 1.85.21–22 (The Measured Morsels; Good and Evil Understood)
+> **Chain:** [« 1.85.1–20](sambhava_1_85_1-20.md) · **1.85.21–22** · [1.86.1–20 »](sambhava_1_86_1-20.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.85.1–20](sambhava_1_85_1-20.md) · **1.85.21–22** · [next »](sambhava_1_86_1-20.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 85, verses 21–22.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 85 ↔ BORI CE ch 86 (1.85.21 Kumbhakonam Vulgate only) — no BORI CE divergence placards in this range beyond the Vulgate-only marking.
+
+## Storyline
+
+Yayāti answers Aṣṭaka's question about eating without sin by prescribing the measures: eight morsels are declared for the wandering ascetic, sixteen for the forest-dweller, thirty-two for the householder, and an unmeasured amount for the celibate student (1.85.21). He then closes the teaching: thus, O Aṣṭaka, by these principles should good and evil be understood (1.85.22).
+
+## 1.85.21–22 — The Measures of Eating; the Close [Saṃbhavaparva]
+
+> अष्टी ग्रासा मुनेः प्रोक्ताः षोडशारण्यवासिनः। द्धात्रिंशत्तु गृहस्थस्य अमितं ब्रह्मचारिणः ॥ २१ ॥
+
+**Translation:** "Eight morsels are prescribed for the wandering ascetic, sixteen for the forest-dweller, thirty-two for the householder, and an unmeasured amount for the celibate student."
+
+**What happens:** The measures are declared: eight morsels for the muni, sixteen for the forest-dweller, thirty-two for the householder, unmeasured for the student.
+
+**Word-by-word:** *aṣṭau* (eight) · *grāsāḥ* (morsels) · *muneḥ* (of the ascetic) · *proktāḥ* (prescribed) · *ṣoḍaśa* (sixteen) · *āraṇyavāsinaḥ* (of the forest-dweller) · *dvātriṃśat tu* (thirty-two, but) · *gṛhasthasya* (of the householder) · *amitaṃ* (unmeasured) · *brahmacāriṇaḥ* (of the celibate student)
+
+**Imagery, sound & craft:** The numbers double — 8, 16, 32 — a clean ascending staircase, then the ladder breaks at the student: *amita*, unmeasured, where a number should be.
+
+**The human moment:** Renunciation is given a ruler; the still-growing student is the one eater exempted from it.
+
+**Significance:** The answer to "how eat without sin?" is measure itself — each order's discipline made countable, the student's appetite left unbounded by design.
+
+> इत्येवं कारणैज्ेयमष्टकैतच्छभाशुभम् ॥ २२ ॥
+
+**Translation:** "Thus, O Aṣṭaka, by these principles should good and evil be understood."
+
+**What happens:** Thus, O Aṣṭaka, by these reasons good and evil are to be understood.
+
+**Word-by-word:** *iti evaṃ* (thus) · *kāraṇaiḥ* (by these principles) · *jñeyam* (should be understood) · *aṣṭaka* (O Aṣṭaka) · *etat* (this) · *śubhāśubham* (good and evil)
+
+**Imagery, sound & craft:** A single line does the closing work of a chapter: *śubhāśubham*, good-and-evil in one compound, handed over by its principles.
+
+**The human moment:** The teacher ends not with a blessing but a method — understand by these reasons.
+
+**Significance:** The four-āśrama teaching closes by converting its rules into a criterion: good and evil are to be read off the reasons given.
+
+---
+
+## Story Analysis
+
+The two verses complete the exchange begun at 1.85.20, where Aṣṭaka asked how student, householder, forest-dweller, and ascetic — all eating daily — might eat without incurring sin. Yayāti's answer is arithmetic: eight morsels for the wandering ascetic, sixteen for the forest-dweller, thirty-two for the householder (1.85.21). The doubling series is the discipline: each lesser order's measure halves as renunciation deepens, until the series stops at the student, whose amount is *amita*, unmeasured — the one life-stage not yet under the ruler, because growth is its dharma. The closing verse gathers the whole chapter's definitions under one criterion: by these principles good and evil are to be understood (1.85.22). What began as a question about eating ends as a way of reading the world: the measures were never only about food.
+
+## The Arc, Scene by Scene
+
+1. **1.85.21** — The prescription: 8 morsels for the ascetic, 16 for the forest-dweller, 32 for the householder, unmeasured for the student.
+2. **1.85.22** — The close: thus, O Aṣṭaka, by these principles good and evil should be understood.
+
+## Character studies
+
+- **Yayāti** — the answering elder: gives the measures, then hands over the criterion rather than a verdict (1.85.21–22).
+- **Aṣṭaka** — the addressee who receives the chapter's last word as a method to carry away (1.85.22).
+
+## Themes
+
+- **Measure as dharma** — sin in eating is answered by number, each order halved as renunciation deepens (1.85.21).
+- **The exempted student** — *amita*, unmeasured, marks growth as the one appetite left unbounded (1.85.21).
+- **Criterion over rule** — good and evil are to be understood by their principles, not memorized (1.85.22).
+
+## What Comes Next
+
+The four-āśrama definitions and their measures are complete; 1.86 begins the next adhyāya's teaching, continuing Aṣṭaka's instruction under Yayāti.
+
+---
+
+### Recension Note
+
+KM ch 85 ↔ BORI CE ch 86 (1.85.21 Kumbhakonam Vulgate only). Store print artifacts quoted verbatim (1.85.21 *द्धात्रिंशत्तु*; 1.85.22 *कारणैज्ेयमष्टकैतच्छभाशुभम्*). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.85.21–22)
+
+missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]; gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.85.21 ↔ 1.85.20** (within-file) — the morsel measures answer Aṣṭaka's question on eating daily without sin (sana_query "eight morsels ascetic sixteen forest householder", 1.85.20, sim 0.712).
+- **1.85.21 ↔ 1.124.36** — forest-dwelling ascetics stand at the far end of the eating scale: "Even toward forest-dwelling ascetics who live in hermitage households I shall never do anything unpleasant— how much less toward village-dwellers!" (sana_query, 1.124.36, sim 0.734).

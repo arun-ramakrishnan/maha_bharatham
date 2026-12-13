@@ -1,0 +1,90 @@
+# Saṃbhavaparva 1.86.21–22 (Dharma First; Vasumanas Speaks)
+> **Chain:** [« 1.86.1–20](sambhava_1_86_1-20.md) · **1.86.21–22** · [next »](sambhava_1_87_1-20.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 86, verses 21–22.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 86 ↔ BORI CE ch 87; verses 21–22 marked [Kumbhakonam Vulgate only] in the extract placards, with no BORI CE counterpart placard in this range.
+
+## Storyline
+
+Yayāti completes the rule he has been expounding to the falling king's would-be rescuers: "First one must perform the duty of dharma; that which does not obstruct wealth and pleasure — that is true dharma" (1.86.21). The criterion is not refusal of artha and kāma but their non-obstruction: dharma leads, and wealth and pleasure rightly ordered follow without collision. Vaiśampāyana then resumes the frame narrative: "To King Yayāti as he spoke thus, Vasumanas, foremost of kings, addressed these words" (1.86.22). The grandson who will offer a blade-of-grass purchase and then a free gift steps forward, and Yayāti's prison of principle meets its next test.
+
+## 1.86.21–22 — Dharma First [Saṃbhavaparva]
+
+> कार्यं तत्र प्रथमं धर्मकार्य यन्नो विरुध्यादर्थकामौ स धर्मः ॥ २१ ॥
+
+**Translation:** "First one must perform the duty of dharma; that which does not obstruct wealth and pleasure — that is true dharma."
+
+**What happens:** "A task there, first, [is] a dharma-task, which does not obstruct wealth-and-pleasure — that [is] dharma."
+
+**Word-by-word:** *kāryaṃ tatra prathamaṃ dharma-kārya* (there a task first — a dharma-task) · *yan no virudhyād artha-kāmau sa dharmaḥ* (which does not obstruct wealth and pleasure — that is dharma).
+
+**Imagery, sound & craft:** A single sparing line does the whole adjudication: *prathamam* sets the order, *na virudhyāt* sets the test.
+
+**The human moment:** Yayāti, mid-fall, is still lecturing — principle as handhold.
+
+**Significance:** It states the rule by which every offer in the next adhyāya will be judged.
+
+> ब्रुवाणमेवं नृपतिं ययातिं नृपोत्तमो वसुमानब्रवीत्तम् ॥ २२ ॥
+
+**Translation:** "To King Yayāti as he spoke thus, Vasumanas, foremost of kings, addressed these words."
+
+**What happens:** "Speaking thus, to King Yayāti, the best of kings Vasumanas spoke to him."
+
+**Word-by-word:** *bruvāṇam evaṃ nṛpatiṃ yayātiṃ* (to King Yayāti speaking thus) · *nṛpottamo vasumān abravīt tam* (Vasumanas, best of kings, spoke to him).
+
+**Imagery, sound & craft:** The frame narrator's *evaṃ bruvāṇam* pivots from doctrine back to dialogue — one hinge-line, no ornament.
+
+**The human moment:** The next grandson cannot wait for the lecture to end.
+
+**Significance:** It hands the scene to Vasumanas.
+
+---
+## Story Analysis
+
+These two verses close Yayāti's long mid-air discourse and reopen the dialogue. Verse 21 is the capstone of the teaching that began with the mendicant in the village and the man who fears sin while living comfortably: when doubt arises about a dharma-matter, and where kāma and artha are rightly sought, dharma comes first and must not obstruct them. It is a surprisingly worldly definition — dharma is not what cancels wealth and pleasure but what orders them without collision — and it explains why Yayāti can neither accept his grandsons' worlds as gift nor as purchase: either transaction would violate the first duty he has just named. Verse 22 then returns us, via Vaiśampāyana's frame voice, to the falling scene: Vasumanas, foremost of kings, speaks to Yayāti "speaking thus." The narrative pattern established with Aṣṭaka and Pratardana — ask, be answered, offer, be refused — is about to repeat, but with Vasumanas, the son of Oṣadaśva, creativity enters: the offer will be dressed first as a sale for a blade of grass, then as an unconditional gift.
+
+## The Arc, Scene by Scene
+
+1. **The rule stated (1.86.21).** Yayāti defines true dharma: first the duty of dharma; what does not obstruct artha and kāma when rightly ordered is dharma.
+2. **The frame resumes (1.86.22).** Vaiśampāyana hands over to Vasumanas, who addresses the still-speaking Yayāti.
+
+## Character studies
+
+- **Yayāti** — Doctrinaire even in free fall: his last teaching before Vasumanas speaks is a definition of dharma capacious enough to include wealth and pleasure, yet strict enough to refuse both sale and gift.
+- **Vasumanas** — Named here only as "best of kings" and speaker-to-come; his forthcoming blade-of-grass purchase will test every clause of verse 21.
+- **Vaiśampāyana** — The frame voice whose single hinge-line (1.86.22) returns the discourse to narrated scene.
+
+## Themes
+
+- Dharma as ordering principle: not the negation of artha and kāma but their non-obstructing precedence (1.86.21).
+- The refusal economy: gift and purchase both fail Yayāti's test, preparing the chariot resolution (1.86.21–22).
+
+## What Comes Next
+
+Vasumanas asks whether worlds of his stand in heaven or mid-air, is told they stretch as far as the sun-lit quarters, and offers them — first for a blade of grass, then freely. Yayāti refuses both. Śibi follows, then Aṣṭaka's collective offer, and only then the five golden chariots; Mādhavī's arrival at the Aśvamedha (1.87.14–20) already appears on the horizon of the next file.
+
+---
+### Recension Note
+
+KM ch 86 ↔ BORI CE ch 87; verses 21–22 marked [Kumbhakonam Vulgate only]. Store print artifacts quoted verbatim (1.86.21 *कार्यं तत्र प्रथमं धर्मकार्य यन्नो विरुध्यादर्थकामौ स धर्मः*). Not corrected.
+
+### Pipeline Note
+
+(2026-12-13, helpers/render_extract.py, range 1.86.21–22)
+
+Extract census (line 2): preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
+
+Preflight: preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
+
+missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+
+gaps: none
+
+**Embedding-confirmed resonances:**
+
+- "that which does not obstruct wealth and pleasure — that is true dharma" (1.86.21) ↔ 1.134.62, the threefold fruit of dharma, wealth, and pleasure whose time has come: sana_query "duty of dharma does not obstruct wealth and pleasure" --parva 1 returned [1.134.62] sim=0.758, "hoping for the threefold fruit of dharma, wealth, and pleasure — the very time for that had now arrived!"
+- "To King Yayāti as he spoke thus, Vasumanas, foremost of kings, addressed these words" (1.86.22) ↔ 1.87.34 avabhṛtha reopening: sana_query "Vasumanas addressed Yayati spoke thus" --parva 1 returned [1.87.34] sim=0.810, "Having spoken thus, the wise Yayāti addressed them once more: 'All of you have completed the avabhṛtha bath — make haste!'"
+
+Bulk judge (2026-12-13, §8.2): FAIL (theme evidence) — verse citations appended to both themes; pending re-verification.

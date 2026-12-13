@@ -1,0 +1,318 @@
+# Saṃbhavaparva 1.78.21–37 (Druhyu's Riverless Land; Anu's Refusal; Pūru Takes the Old Age)
+> **Chain:** [« 1.78.1–20](sambhava_1_78_1-20.md) · **1.78.21–37** · [1.79.1–20 »](sambhava_1_79_1-20.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.78.1–20](sambhava_1_78_1-20.md) · **1.78.21–37** · [next » 1.79.1–20](sambhava_1_79_1-20.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 78, verses 21–37.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 78 ↔ BORI CE ch 79 (1.78.23 = BORI CE 1.79.19, with two [Kumbhakonam Vulgate only] placards in the extract; 1.78.24 = BORI CE 1.79.20; 1.78.25 = BORI CE 1.79.21; 1.78.28 = BORI CE 1.79.23, also marked [Kumbhakonam Vulgate only]; 1.78.36 carries [BORI CE 1.79.28] and [BORI CE 1.79.29]).
+
+## Storyline
+
+The Druhyu curse begun at the close of the previous file is completed in topography: his descendants' land will have no passage for horses, foremost chariots, elephants, palanquins, or asses (1.78.21), nor for goats, cattle, or litters, and crossing there will ever be by rafts and boats (1.78.22). Yayāti then turns to Anu with the same bargain — take the affliction with my old age, and for a single thousand years let me enjoy life with your youth (1.78.23). Anu refuses on ritual grounds: an old man eats out of season like an impure child and does not offer oblations to the sacred fire at the proper time (1.78.24). Yayāti fixes the refused faults on him: you shall yourself suffer the very faults of old age you described (1.78.25), your offspring shall perish on reaching youth, and you yourself shall neglect the sacred fires (1.78.26). Vaiśampāyana narrates the hinge: rejected by the four, having cursed Yadu and the rest, the king approaches Pūru, counting him the son who will never transgress his word (1.78.27). The renewed offer repeats the old complaint — beloved son, foremost of all, old age, wrinkles, and grey hairs have overtaken me (1.78.28) through Kāvya Uśanas's curse, with no satiety in youth — take the affliction, and for some time let me enjoy the senses with your youth (1.78.29), promising return of the youth when a full thousand years have elapsed (1.78.30). Pūru answers straightforwardly that whatever his father says, that word he will carry out (1.78.31), and grounds the vow in doctrine: a guru's command is sacred, heaven-bestowing, and life-giving, as Indra ruled the three worlds by his guru's grace (1.78.32); by a guru's approval all desires are attained, so for as long as you wish I shall bear your old age (1.78.33). He takes the affliction with the old age and bids the king receive his youth and enjoy pleasures as desired (1.78.34), clothed in his father's years and bearing his form, to give youth and act as bidden (1.78.35). Pleased, Yayāti grants the boon that Pūru's subjects in his kingdom shall be enriched with every desire (1.78.36), and, remembering Kāvya, transfers his old age into the great-souled Pūru (1.78.37).
+
+## 1.78.21–22 — The Riverless Land: Druhyu's Curse Completed [Saṃbhavaparva]
+
+> यत्राश्वरथमुख्यानामश्वानां स्याद्गतं न च। हस्तिनां पीठकानां च गर्दभानां तथैव च ॥ २१ ॥
+
+**Translation:** "In a land where there is no passage for horses, foremost chariots, elephants, palanquins, or asses,"
+
+**What happens:** Where of horses, foremost chariots, horses — passage would not be; and of elephants, palanquins, and asses likewise.
+
+**Word-by-word:** *yatra aśva-ratha-mukhyānām aśvānāṃ syād gataṃ na ca* (where there would be no passage for horses, chief chariots, horses) · *hastināṃ pīṭhakānāṃ ca gardabhānāṃ tathaiva ca* (and of elephants, palanquins, and asses likewise).
+
+**Imagery, sound & craft:** The catalogue piles mount upon vehicle upon mount — a land defined by what cannot move in it.
+
+**The human moment:** A king's anger is spent not on a death but on a geography: roads that will never exist.
+
+**Significance:** It finishes the sentence begun against Druhyu by turning refusal into terrain.
+
+> बस्तानां च गवां चैव शिबिकायास्तथैव च। उड्डपप्रुवसंतारो यत्र नित्यं भविष्यति ॥ २२ ॥
+
+**Translation:** "nor for goats, cattle, or litters, where crossing must ever be made by rafts and boats—"
+
+**What happens:** And of goats, and of cattle, and of a litter likewise; where raft-and-boat crossing will always be.
+
+**Word-by-word:** *bastānāṃ ca gavāṃ caiva śibikāyās tathaiva ca* (and of goats, and of cattle, and of a litter likewise) · *uḍupaplava-santāro yatra nityaṃ bhaviṣyati* (where raft-and-float crossing will always be).
+
+**Imagery, sound & craft:** *Nityaṃ* — always — makes the inconvenience permanent, a curse in the aspect of weather.
+
+**The human moment:** The damned land is not hell; it is merely, eternally, hard to get across.
+
+**Significance:** It closes the Druhyu section and clears the stage for Anu.
+
+## 1.78.23–26 — Anu's Refusal; the Fire-Neglect Curse [Saṃbhavaparva]
+
+> अनो त्वं प्रतिपद्यस्व पाप्मानं जरया सह। एकं वर्षसह्स्रं तु चरेयं यौवनेन ते ॥ २३ ॥
+
+**Translation:** "Yayāti said: O Anu, take upon yourself this affliction together with my old age; for a single thousand years I would enjoy life with your youth."
+
+**What happens:** O Anu, you take upon yourself the affliction together with old age; for a single thousand years I would enjoy [life] with your youth.
+
+**Word-by-word:** *ano tvaṃ pratipadyasva pāpmānaṃ jarayā saha* (O Anu, you take upon yourself the affliction together with old age) · *ekaṃ varṣa-sahasraṃ tu carayaṃ yauvanena te* (for a single thousand years I would enjoy [life] with your youth).
+
+**Imagery, sound & craft:** *Ekaṃ* — a single — the bargain is now priced in one millennium, offered afresh like a coin to each son.
+
+**The human moment:** The fourth asking is made in the same words as the first; refusal has not taught the king another language.
+
+**Significance:** It opens the last refusal before the turn to Pūru.
+
+> जीर्णः शिशुवदादत्ते कालेऽन्नमशुचिर्यथा। न जुहोति च कालेऽग्निं तां जरां नाभिकामये ॥ २४ ॥
+
+**Translation:** "Anu said: An old man eats food out of season like an impure child, and does not offer oblations to the sacred fire at the proper time; such old age I do not desire."
+
+**What happens:** An aged man takes food out of season, like an impure child; and does not offer into the fire at the proper time — that old age I do not desire.
+
+**Word-by-word:** *jīrṇaḥ śiśuvad ādatte kāle annam aśucir yathā* (an aged man takes food out of season, like an impure child) · *na juhoti ca kāle agniṃ tāṃ jarāṃ nābhikāmaye* (and does not offer into the fire at the proper time; that old age I do not desire).
+
+**Imagery, sound & craft:** *Kāle* twice — in season, out of season: Anu's objection is calendrical before it is anything else.
+
+**The human moment:** The son imagines his own ritual competence dissolving, person by person, meal by meal.
+
+**Significance:** It gives the refusals their most priestly form: old age as ritual failure.
+
+> यत्त्वं मे हदयाङ्जातो वयः स्वं न प्रयच्छसि। जरादोषस्त्वया प्रोक्तस्तस्मात्त्वं प्रतिलप्स्यसे ॥ २५ ॥
+
+**Translation:** "Yayāti said: Since you, born from my own heart, will not give me your youth, you shall yourself suffer the very faults of old age that you have described."
+
+**What happens:** Since you, born from my heart, do not give your own youth, therefore the old-age fault spoken by you — that you shall obtain.
+
+**Word-by-word:** *yat tvaṃ me hṛdayāj jāto vayaḥ svaṃ na prayacchasi* (since you, born from my heart, do not give your own youth) · *jarā-doṣas tvayā proktas tasmāt tvaṃ pratilapsyase* (therefore you shall obtain the old-age fault spoken by you).
+
+**Imagery, sound & craft:** The curse is a mirror: the described fault is returned to its describer, word for word.
+
+**The human moment:** To name old age accurately is, for this king, to volunteer for it.
+
+**Significance:** It converts Anu's argument into his sentence.
+
+> प्रजाश्च यौवनप्राप्ता विनशिष्यन्त्यनो तव। अग्निप्रस्कन्दनपरस्त्वं चाप्येवं भविष्यसि ॥ २६ ॥
+
+**Translation:** "Your offspring, O Anu, shall perish upon reaching youth, and you yourself shall become one who neglects the sacred fires."
+
+**What happens:** And your offspring, O Anu, having reached youth, will perish; and devoted to neglecting the fires, thus you too will be.
+
+**Word-by-word:** *prajāś ca yauvana-prāptā vinaśiṣyanti ano tava* (and your offspring, O Anu, having reached youth, will perish) · *agni-praskandana-paras tvaṃ cāpy evaṃ bhaviṣyasi* (and, devoted to neglecting the fires, thus you too will be).
+
+**Imagery, sound & craft:** *Yauvana-prāptā vinaśiṣyanti* — they will perish on arrival at youth: the very thing withheld is withheld in turn.
+
+**The human moment:** The punishment is generational; a father's bargain refused is collected from grandsons.
+
+**Significance:** It seals the fourth refusal and spends its curse across two generations.
+
+## 1.78.27–30 — The Turn to Pūru; the Offer Renewed [Saṃbhavaparva]
+
+> प्रत्याख्यातश्चतुर्भिश्च शप्त्वा तान्यदुपूर्वकान्। पूरोः सकाशमगमन्मत्त्वा पूरुमलङ्कनम् ॥ २७ ॥
+
+**Translation:** "Vaiśampāyana said: Having been rejected by the four and having cursed Yadu and the rest, he approached Pūru, considering Pūru to be one who would never transgress his word."
+
+**What happens:** Rejected by four, and having cursed those Yadu-first [sons], [the king] went to Pūru, considering Pūru as never-transgressing.
+
+**Word-by-word:** *pratyākhyātaś caturbhiś ca śaptvā tān yadu-pūrvakān* (rejected by four, and having cursed those headed by Yadu) · *pūroḥ sakāśam agaman mattvā pūrum alaṅkhanam* (went to Pūru, considering Pūru as the non-transgressor).
+
+**Imagery, sound & craft:** *Caturbhiḥ* counts the refusals; the narrative pauses to number its own rejections.
+
+**The human moment:** The youngest is approached last, and approached as a hypothesis about character.
+
+**Significance:** It names the known quantity the transfer requires: a son who will not break the word.
+
+> पूरो त्वं मे प्रियः पुत्रस्त्वं वरीयान्भविष्यसि। जरा वली च मांतात पलितानि च पर्यगुः ॥ २८ ॥
+
+**Translation:** "Yayāti said: O Pūru, you are my beloved son; you shall become the foremost of all. Old age, wrinkles, and grey hairs have overtaken me, O dear one,"
+
+**What happens:** O Pūru, you are my dear son; you shall become the foremost. Old age and wrinkles, O dear one, and grey hairs have come upon me.
+
+**Word-by-word:** *pūro tvaṃ me priyaḥ putras tvaṃ varīyān bhaviṣyasi* (O Pūru, you are my dear son; you shall become the foremost) · *jarā valī ca māṃ tāta palitāni ca paryaguḥ* (old age and wrinkles, O dear one, and grey hairs have come upon me).
+
+**Imagery, sound & craft:** *Varīyān* — the most excellent — the superlative does the wooing before the request begins.
+
+**The human moment:** Flattery and complaint arrive together; love is announced in the same breath as decay.
+
+**Significance:** It reopens the offer with a promise of precedence attached.
+
+> काव्यस्योशनसः शापान्न च तृप्तोऽस्मि यौवने। पूरो त्वं प्रतिपद्यस्व पाप्मानं जरया सह। कंचित्कालं चरेयं वै विषयान्वयसातव ॥ २९ ॥
+
+**Translation:** "through the curse of Kāvya Uśanas, yet I am not satiated with youth. O Pūru, take upon yourself this affliction together with my old age; for some time I would enjoy the pleasures of the senses with your youth."
+
+**What happens:** Through the curse of Kāvya Uśanas, yet I am not satiated in youth. O Pūru, you take upon yourself the affliction together with old age; for some time I would enjoy the sense-objects with your youth.
+
+**Word-by-word:** *kāvya-syośanasaḥ śāpān na ca tṛpto 'smi yauvane* (through the curse of Kāvya Uśanas, and I am not satiated in youth) · *pūro tvaṃ pratipadyasva pāpmānaṃ jarayā saha* (O Pūru, you take upon yourself the affliction together with old age) · *kaṃcit kālaṃ carayaṃ vai viṣayān vayasā tava* (for some time I would enjoy the sense-objects with your youth).
+
+**Imagery, sound & craft:** *Kaṃcit kālam* — some time — the millennium of the earlier offers is softened here to an indefinite while.
+
+**The human moment:** The king minimises to the son he most hopes will accept.
+
+**Significance:** It restates the bargain at its gentlest and names Śukra's curse as its cause.
+
+> पूर्णे वर्षसहस्रे तु पुनर्दास्यामि यौवनम्। स्वं चैव प्रतिपत्स्यामि पाप्मानं जरया सह ॥ ३० ॥
+
+**Translation:** "When a full thousand years have elapsed, I shall return your youth and take back my own affliction along with old age."
+
+**What happens:** When a full thousand years are complete, then I shall give back your youth; and my own affliction together with old age I shall take back.
+
+**Word-by-word:** *pūrṇe varṣa-sahasre tu punar dāsyāmi yauvanaṃ* (when a full thousand years are complete, then I shall give back your youth) · *svaṃ caiva pratipatsyāmi pāpmānaṃ jarayā saha* (and my own affliction together with old age I shall take back).
+
+**Imagery, sound & craft:** *Pūrṇe* — complete, full — the term is a vessel that must be filled before it can be emptied back.
+
+**The human moment:** A loan is promised a return-date a thousand years out; trust is asked to span it.
+
+**Significance:** It supplies the term on which Pūru's acceptance will turn.
+
+## 1.78.31–35 — Pūru's Vow: the Guru-Word Doctrine [Saṃbhavaparva]
+
+> एवमुक्तः प्रत्युवाच पूरुः पितरमञ्चसा। यदात्थ मां महाराज तत्करिष्यामि ते वचः ॥ ३१ ॥
+
+**Translation:** "Vaiśampāyana said: Thus addressed, Pūru replied straightforwardly to his father: O great king, whatever you say to me, that word of yours I shall carry out."
+
+**What happens:** Thus addressed, Pūru replied directly to his father: whatever you say to me, O great king, that word of yours I shall do.
+
+**Word-by-word:** *evam uktaḥ pratyuvāca pūruḥ pitaram añcasā* (thus addressed, Pūru replied directly to his father) · *yad āttha māṃ mahārāja tat kariṣyāmi te vacaḥ* (whatever you say to me, O great king, that word of yours I shall do).
+
+**Imagery, sound & craft:** *Añcasā* — straightly, without deflection — the adverb performs the obedience it describes.
+
+**The human moment:** After three ornate refusals, the answer is one plain sentence.
+
+**Significance:** It gives the transfer its consenting will.
+
+> गुरोवै वचनं पुण्यं स्वर्ग्यमायुष्करं नृणाम्। गुरुप्रसादात्त्रैलोक्यमन्वशासच्छतक्रतुः ॥ ३२ ॥
+
+**Translation:** "The command of a guru is sacred, heaven-bestowing, and life-giving for men; it was through the grace of his guru that Indra of a hundred sacrifices ruled the three worlds."
+
+**What happens:** The guru's word indeed is sacred, heaven-making, life-making for men; through the guru's grace Indra of a hundred sacrifices ruled the triple world.
+
+**Word-by-word:** *guroḥ vai vacanaṃ puṇyaṃ svargyam āyuṣkaraṃ nṛṇām* (the guru's word indeed is sacred, heaven-making, life-making for men) · *guru-prasādāt trailokyam anvaśāsac chatakratuḥ* (through the guru's grace, Indra of a hundred sacrifices ruled the triple world).
+
+**Imagery, sound & craft:** The doctrine climbs from household obedience to Indra's cosmic rule in a single verse.
+
+**The human moment:** A young son steadies a frightening yes with precedent: even heaven's king obeyed first.
+
+**Significance:** It grounds private filial consent in the epic's guru doctrine.
+
+> गुरोरनुमतं प्राप्य सर्वान्कामानवाप्नुयात्। १ यावदिच्छसि तावच्च धारयिष्यामि ते जराम् ॥ ३३ ॥
+
+**Translation:** "By obtaining the approval of one’s guru, one attains all desires; for as long as you wish, I shall bear your old age."
+
+**What happens:** Having obtained the guru's approval, one would obtain all desires; and for as long as you wish, for so long I shall bear your old age.
+
+**Word-by-word:** *guror anumataṃ prāpya sarvān kāmān avāpnuyāt* (having obtained the guru's approval, one would obtain all desires) · *yāvad icchasi tāvac ca dhārayiṣyāmi te jarām* (for as long as you wish, for so long I shall bear your old age).
+
+**Imagery, sound & craft:** *Yāvad icchasi tāvat* — the time is measured by the father's wish, not the son's strength.
+
+**The human moment:** Obligation is phrased as desire fulfilled; the son will gain by giving.
+
+**Significance:** It removes every limit the brothers pleaded, by refusing to set one.
+
+> प्रतिपत्स्यामि ते राजन्पाप्मानं जरया सह। गृहाण यौवनं मत्तश्चर कामान्यथेप्सितान् ॥ ३४ ॥
+
+**Translation:** "I shall take upon myself, O king, your affliction together with your old age; receive my youth from me and enjoy pleasures as you desire."
+
+**What happens:** I shall take upon myself, O king, your affliction together with old age; receive youth from me, and enjoy desires as desired.
+
+**Word-by-word:** *pratipatsyāmi te rājan pāpmānaṃ jarayā saha* (I shall take upon myself, O king, your affliction together with old age) · *gṛhāṇa yauvanaṃ mattaś cara kāmyān yathepsitān* (receive youth from me, and enjoy desired [pleasures] as desired).
+
+**Imagery, sound & craft:** The verb *pratipatsyāmi* answers the father's repeated *pratipadyasva* — the imperative finally met by its indicative.
+
+**The human moment:** The exchange is completed in grammar before it happens in the body.
+
+**Significance:** It enacts the swap in speech, a verse before the rite.
+
+> जरयाहं प्रतिच्छन्नो वयोरूपधरस्तव। यौवनं भवते दत्त्वा चरिष्यामि यथात्थमाम् ॥ ३५ ॥
+
+**Translation:** "Clothed in your old age and bearing the form of your years, I shall give my youth to you and act just as you have bidden me."
+
+**What happens:** Clothed by old age, I, bearing the form of your years, having given youth to you, shall act as you say to me.
+
+**Word-by-word:** *jarayā ahaṃ praticchanno vaya-rūpa-dharas tava* (I, clothed by old age, bearing the form of your years) · *yauvanaṃ bhavate dattvā cariṣyāmi yathā āttha mām* (having given youth to you, I shall act as you say to me).
+
+**Imagery, sound & craft:** *Praticchanna* — covered, clothed — old age is a garment being handed over.
+
+**The human moment:** The son pictures himself inside his father's body and finds the image acceptable.
+
+**Significance:** It states the exchange as mutual clothing: youth given, age worn.
+
+## 1.78.36–37 — The Boon; the Transfer [Saṃbhavaparva]
+
+> पूरो प्रीतोऽस्मि ते वत्स प्रीतश्चेदं ददामि ते। सर्वकामसमृद्धा ते प्रजा राज्ये भविष्यति ॥ ३६ ॥
+
+**Translation:** "Yayāti said: O Pūru, I am pleased with you, my child, and being pleased I grant you this boon: your subjects in your kingdom shall be enriched with every desire."
+
+**What happens:** O Pūru, I am pleased with you, dear child; and pleased, I give you this: your subjects in the kingdom will be enriched with every desire.
+
+**Word-by-word:** *pūro prīto 'smi te vatsa prītaś cedaṃ dadāmi te* (O Pūru, I am pleased with you, dear child; and pleased, I give you this) · *sarva-kāma-samṛddhā te prajā rājye bhaviṣyati* (your subjects in the kingdom will be enriched with every desire).
+
+**Imagery, sound & craft:** *Pleasure doubled* — prīto 'smi, prītaś ca — the boon is spoken twice-pleased, like payment made gladly.
+
+**The human moment:** The king pays not the son but the son's future subjects; gratitude is dynastic.
+
+**Significance:** It prices the consent in the currency the next chapter will contest: the kingdom itself.
+
+> एवमुक्त्वा ययातिस्तु स्मृत्वा काव्यं महातपाः। संक्रामयामास जरां तदा पूरौ महात्मनि ॥ ३७ ॥
+
+**Translation:** "Vaiśampāyana said: Having spoken thus, Yayāti of great austerity called Kāvya to mind and thereupon transferred his old age into the great-souled Pūru."
+
+**What happens:** Having spoken thus, Yayāti of great austerity, having remembered Kāvya, transferred old age then into Pūru, the great-souled.
+
+**Word-by-word:** *evam uktvā yayātis tu smṛtvā kāvyaṃ mahā-tapāḥ* (having spoken thus, Yayāti of great austerity, having remembered Kāvya) · *saṃkrāmayām āsa jarāṃ tadā pūrau mahātmani* (transferred old age then into Pūru, the great-souled).
+
+**Imagery, sound & craft:** *Saṃkrāmayām āsa* — he caused to cross over — the verb of migration for a condition that walks between bodies.
+
+**The human moment:** The curse-bringer is invoked by memory alone; the mechanism obeys recollection.
+
+**Significance:** It closes the chapter with the exchange accomplished, ready for its thousand years.
+
+---
+
+## Story Analysis
+
+The chapter completes a structure of four refusals and one consent, and in doing so sorts the sons by the grounds on which each will not give. Druhyu's refusal is collected here as landscape: a territory without roads for the vehicles of kingship will carry his line, crossing forever by raft and boat (1.78.21–22), so that exclusion from a kingdom promised earlier becomes exclusion from the very means of reaching one. Anu refuses in the idiom of the sacrifice he fears losing — food out of season, oblations missed — and Yayāti, with the terrible literality that governs all these curses, sentences him to his own description: the faults named become the faults lived, in his person and in sons who perish precisely upon reaching the youth they were asked to lend (1.78.24–26). The pattern matters because it is not arbitrary vengeance but mimetic justice: each curse is the refusal turned inside out and worn.
+
+Against these ornate, argumentative noes, Pūru's yes is deliberately plain, and the text marks its plainness twice: he replies *añcasā*, straightly (1.78.31), and he is approached as the son already believed incapable of transgressing a word (1.78.27). His doctrine speech (1.78.32–33) is therefore not ornament but load-bearing: by citing Indra ruling the triple world through a guru's grace, Pūru converts an alarming bodily exchange into an orthodox act of obedience, and by measuring his endurance with *yāvad icchasi tāvat* — as long as you wish — he declines to negotiate duration at all. The boon that answers him (1.78.36) likewise converts private sacrifice into public prosperity, subjects enriched with every desire; and the transfer itself, effected by remembering Kāvya (1.78.37), shows the curse's mechanism to be mnemonic and verbal rather than physical — a boon granted under Śukra's power is recalled, and the recalled word moves age from body to body. The chapter thus ends not with two aged and youthful men but with a settled instrument: youth lent, age borne, a thousand-year term running.
+
+## The Arc, Scene by Scene
+
+1. **The riverless land:** Druhyu's curse is completed as terrain — no passage for horse, chariot, elephant, palanquin, ass, goat, cattle, or litter; crossing forever by raft and boat (1.78.21–22).
+2. **Anu's ritual refusal:** the fourth son begs off on sacrificial grounds — untimely eating, oblations to the fire missed in season (1.78.23–24).
+3. **The mirror curse:** the faults Anu described are fixed on him, his offspring perish at youth, and he becomes a neglecter of the fires (1.78.25–26).
+4. **The turn to the youngest:** rejected by four and having cursed Yadu and the rest, Yayāti approaches Pūru as the son who will not transgress his word (1.78.27).
+5. **The offer renewed:** beloved and foremost, cursed by Kāvya Uśanas yet unsatiated, Yayāti asks Pūru to take the affliction with old age, promising return after a thousand years (1.78.28–30).
+6. **Straightforward consent:** Pūru answers directly, grounds obedience in the guru-word doctrine and Indra's precedent, and accepts without a time-limit (1.78.31–33).
+7. **The exchange spoken:** son takes affliction and old age, father receives youth; age is pictured as a garment handed over (1.78.34–35).
+8. **Boon and transfer:** subjects enriched with every desire are granted, Kāvya is remembered, and old age is made to cross into Pūru (1.78.36–37).
+
+## Character studies
+
+- **Yayāti** — undiminished in appetite, inventive only in asking: he markets the same bargain four times, prices it once at a single thousand years and once at some undefined while, and answers each refusal with a curse tailored to the refuser's own words.
+- **Pūru** — the youngest and the still one: his straight reply (1.78.31), his refusal to set a term (1.78.33), and his picture of himself clothed in his father's age (1.78.35) make consent a character trait rather than a transaction.
+- **Anu** — the ritualist brother: his objection is calendrical, a horror of meals and oblations out of season, and the curse answers him in kind by making fire-neglect hereditary.
+- **Druhyu (in absence)** — present only as the completed curse of verses 21–22, where a denied desire becomes a permanently impassable country for his line.
+
+- **Yadu** — cursed in-range at v27 and central to the succession argument; absent from the scene.
+- **Kāvya** — named at v29 (the guru-word binding Anu) and v37 (boon enabling the transfer); absent curse- and boon-source.
+
+## Themes
+
+- **Refusal comes back as fate** — the described fault is the suffered fault: Anu's untimely eating and missed oblations become fire-neglect in himself and perishing in his sons (1.78.24–26).
+- **Obedience as liberation** — the guru's word, sacred and heaven-making, is the doctrine that lets Pūru surrender youth without loss of self (1.78.32–33).
+- **Youth as alienable substance** — age and youth pass between bodies by speech and recollection, worn like garments and returned on a term (1.78.35–37).
+
+## What Comes Next
+
+The borrowed youth will now be spent: 1.79.1–20 narrates the thousand years of enjoyment, Yayāti's recognition that desire grows by feeding, the return of youth to Pūru, and the first objection — from the four orders — to consecrating the youngest over Yadu.
+
+---
+
+### Recension Note
+
+KM ch 78 ↔ BORI CE ch 79 (1.78.23 = BORI CE 1.79.19, with two [Kumbhakonam Vulgate only] placards in the extract; 1.78.24 = BORI CE 1.79.20; 1.78.25 = BORI CE 1.79.21; 1.78.28 = BORI CE 1.79.23, also marked [Kumbhakonam Vulgate only]; 1.78.36 carries [BORI CE 1.79.28] and [BORI CE 1.79.29]). Store print artifacts quoted verbatim (1.78.27 *पूरुमलङ्कनम्*; 1.78.28 *मांतात* for *मां तात*; 1.78.29 *विषयान्वयसातव* for *विषयान् वयसा तव*; 1.78.33 stray *१* mid-verse). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.78.21–37)
+
+missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.78.31 ↔ 1.79.24** — the two sons weighed: Pūru's "whatever you say to me, that word of yours I shall carry out" against Yadu the eldest, whose command was not obeyed and who, acting contrary to his father, is no son by the wise (sana_query).
+- **1.78.37 ↔ 1.69.48** — the transfer mechanism in the parallel telling: a royal sage, relying on the power of his austerity, transferred his old age into his high-souled son (sana_query).
+- **1.78.31 → 1.78.37** (within-file) — the plain vow and its fulfilment six verses later: straight speech first, then the crossing of age from father to son.
+
+Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Yadu/Kāvya entries added; pending re-verification.

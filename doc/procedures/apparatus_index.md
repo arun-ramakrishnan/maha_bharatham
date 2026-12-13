@@ -8,6 +8,10 @@ answer story-unit queries ("which upaparva has the Sukanyā tale?",
 "cross-reference for the snake-speech") that no verse-derived table can
 carry. This procedure owns that corpus: parse → apply → embed → serve.
 
+> **Delegation:** if this runbook's work is delegated to subagents, the
+> max-2 keep-alive discipline applies (canonical wording:
+> `story_render.md` §8.2).
+
 ## Store shape
 
 Table `apparatus` in `Parvas/database/katha.duckdb` (NOT a new DB — katha_fresh

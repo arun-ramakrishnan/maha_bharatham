@@ -1,0 +1,103 @@
+# Saṃbhavaparva 1.83.21–23 (The Fall from Nandana; the Smoke-Guide to Aṣṭaka's Sacrifice)
+> **Chain:** [« 1.83.1–20](sambhava_1_83_1-20.md) · **1.83.21–23** · [1.84.1–20 »](sambhava_1_84_1-20.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.83.1–20](sambhava_1_83_1-20.md) · **1.83.21–23** · [1.84.1–20 »](sambhava_1_84_1-20.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 83, verses 21–23.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** no BORI CE divergence placards in this range.
+
+## Storyline
+
+Yayāti closes his account of the heights he enjoyed: "Thus much is known to me, O lion among kings: thence I fell from Nandana, my merit spent; and in mid-air I heard the compassionate voices of the gods lamenting for me, O lord of men" (1.83.21). What he heard in the sky was a lament naming him in the third person — "Alas, the pity! With merit exhausted, yonder Yayāti falls — he of righteous deeds and sacred renown!" — and falling, he asked them how he might fall amidst the virtuous (1.83.22). The gods pointed out this sacrificial ground; beholding it, he came swiftly hither, gladdened, having caught the fragrance of the oblation, the edge of its rising smoke serving as guide to the sacred precinct (1.83.23). The fall thus ends not in a pit but on a threshold: the exhausted king arrives at his grandson's altar, steered by smell and smoke.
+
+## 1.83.21–23 — The Fall from Nandana; the Smoke-Guide [Saṃbhavaparva]
+
+> एतावन्मे विदितं राजसिंह ततो भ्रष्टोऽहं नन्दनात्क्नीणपुण्यः। वाचोऽश्रौषं चान्तरिक्षे सुराणां सानुक्रोशाः शोचतां मां नरेन्द्र ॥ २१ ॥
+
+**Translation:** “Thus much is known to me, O lion among kings: thence I fell from Nandana, my merit spent; and in mid-air I heard the compassionate voices of the gods lamenting for me, O lord of men:
+
+**What happens:** So much is known to me, O lion among kings; thence fallen am I from Nandana, my merit spent; and voices I heard in mid-air of the gods, compassionate, lamenting for me, O lord of men.
+
+**Word-by-word:** *etāvat me viditaṃ rāja-siṃha* (thus much is known to me, O lion among kings) · *tato bhraṣṭo 'haṃ nandanāt kṣīṇa-puṇyaḥ* (thence fallen am I from Nandana, merit-spent) · *vāco śrauṣaṃ cāntarīkṣe surāṇāṃ sānukrośāḥ śocatāṃ māṃ narendra* (and I heard the voices in mid-air of the gods, compassionate, lamenting for me, O lord of men).
+
+**Imagery, sound & craft:** *Kṣīṇa-puṇya* — merit worn thin to nothing — turns the fall into an accounting event: heaven's residence was spent, not revoked. The mid-air hearing (*antarīkṣe*) places pity between heaven and earth, exactly where the falling king now is.
+
+**The human moment:** He falls hearing himself lamented: the gods' compassion reaches him before any landing does.
+
+**Significance:** It closes Yayāti's catalogue of worlds with the mechanism of departure — spent merit.
+
+> अहो कष्टं क्षीणपुण्यो ययातिः पतत्यसौ पुण्यकृत्पुण्यकीर्तिः। तानब्रुवं पतमानस्ततोऽहं सतां मध्ये निपतेयं कथं नु ॥ २२ ॥
+
+**Translation:** “ ‘Alas, the pity! With merit exhausted, yonder Yayāti falls—he of righteous deeds and sacred renown!’ Falling, I then asked them: ‘How indeed might I fall amidst the virtuous?’
+
+**What happens:** "Alas, the pity! Merit-exhausted Yayāti falls, yonder, a doer of merit, of sacred renown!" — them I addressed, falling: "How then might I fall in the midst of the virtuous?"
+
+**Word-by-word:** *aho kaṣṭaṃ kṣīṇa-puṇyo yayātiḥ pataty asau* (alas, the pity! merit-exhausted Yayāti falls, yonder) · *puṇya-kṛt puṇya-kīrtiḥ* (a doer of merit, of sacred renown) · *tān abruvaṃ patamānas tato 'haṃ satāṃ madhye nipateyaṃ kathaṃ nu* (falling, I said to them: how indeed might I fall amidst the virtuous?).
+
+**Imagery, sound & craft:** The gods speak of him in the third person — *patati asau yayātiḥ*, "yonder Yayāti falls" — as if watching a name detach from the man. His reply is the fall's one act of will: a question, asked mid-descent.
+
+**The human moment:** Spent and falling, his concern is still placement: not to land where he will be honoured, but among the virtuous.
+
+**Significance:** It converts a tumble into a directed descent and earns the guidance that follows.
+
+> तैराख्याता भवतां यज्ञभूमिः समीक्ष्य चेमां त्वरितमुपागतोऽस्मि। हविर्गन्धं देशिकं यज्ञभूमेधूमापाङ्गं प्रतिगृह्य प्रतीतः ॥ २३ ॥
+
+**Translation:** “By them was pointed out your sacrificial ground; beholding it, I have come swiftly hither, gladdened as I caught the fragrance of the oblation—the edge of its rising smoke serving as guide to your sacred precinct.”
+
+**What happens:** By them pointed out was your sacrificial ground; having beheld it, swiftly I have come hither; the oblation-fragrance, the guide to the sacrificial ground, the edge of its smoke, having taken in, glad.
+
+**Word-by-word:** *tair ākhyātā bhavatāṃ yajña-bhūmiḥ* (by them was pointed out your sacrificial ground) · *samīkṣya caināṃ tvaritam upāgato 'smi* (and having beheld it, swiftly I have come) · *havir-gandhaṃ deśikaṃ yajña-bhūmer dhūmāpāṅgaṃ pratigṛhya pratītaḥ* (having received the oblation-fragrance, the guide to the sacrificial ground, the edge of its rising smoke, glad).
+
+**Imagery, sound & craft:** The fall's navigation is sensory and slight: a smell of clarified butter and the trailing edge — *apāṅga* — of smoke. Guidance arrives as fragrance, not as a hand.
+
+**The human moment:** *Pratītaḥ*, gladdened: the first gladness of the descent is catching a smell that means a virtuous landing.
+
+**Significance:** It lands the fallen king at Aṣṭaka's altar and sets up the questioning of 1.84.
+
+---
+
+## Story Analysis
+
+The three closing verses of adhyāya 83 turn a celestial eviction into a landing with a destination. Yayāti has catalogued the worlds he enjoyed and the thousand-year tenancies that carried him ever higher (1.83.15–19); now the catalogue ends where it must, in the grove of Nandana, with merit spent and the fall begun (1.83.21). The fall is not silent or solitary: in mid-air he hears the gods lamenting him with compassion, naming him in the third person as a doer of merit and a man of sacred renown whose account has nonetheless run out (1.83.22). That lament is the measure of the fall — the heavens grieve for a man they will not, and cannot, keep. Falling, he spends his one remaining agency on a question about where to land: among the virtuous. The answer comes as a pointing-out, and the descent ends at Aṣṭaka's sacrificial ground, reached swiftly, gladly, by following the fragrance of the oblation and the edge of its rising smoke (1.83.23). Merit exhausted him out of heaven; his descendant Aṣṭaka's virtue draws him down to earth at exactly the right spot.
+
+## The Arc, Scene by Scene
+
+1. **1.83.21** — The catalogue closes: fallen from Nandana, merit spent; the lamenting voices of the gods heard in mid-air.
+2. **1.83.22** — The gods' third-person lament ("yonder Yayāti falls"); falling, he asks how to fall amidst the virtuous.
+3. **1.83.23** — The sacrificial ground pointed out; he arrives swiftly, gladdened, guided by oblation-fragrance and the edge of rising smoke.
+
+## Character studies
+
+- **Yayāti** — the spent tenant of heaven: fallen, hearer of his own lament, asker of the one question that redirects his fall (1.83.21–22).
+- **The gods** — compassionate witnesses who grieve in the third person and answer with a pointing, not a rescue (1.83.21–23).
+- **Aṣṭaka** — present only as the unnamed owner of the sacrificial ground whose fragrance guides the landing (1.83.23).
+
+## Themes
+
+- **Merit as tenure** — heaven is held on a balance that runs out; the fall is an expiry, not a disgrace (1.83.21–22).
+- **Pity at a distance** — the gods lament *for* him in mid-air but do not catch him; compassion marks the boundary of what heaven can do (1.83.21).
+- **Guidance by fragrance** — the virtuous landing is found by smell and smoke-edge, the slightest sensible signs of sacrifice (1.83.23).
+
+## What Comes Next
+
+The landed king now faces his host's questions: in 1.84 Aṣṭaka asks why Yayāti abandoned heaven for earth, how merit is exhausted there, and — through a long catechism — what becomes of the falling, torn, and reborn.
+
+---
+
+### Recension Note
+
+No BORI CE divergence placards in this range. Store print artifacts quoted verbatim (1.83.21 *क्नीणपुण्यः*). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.83.21–23)
+
+missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.83.22 ↔ 1.82.4** — "how might I fall amidst the virtuous": bereft of Indra's worlds, Yayāti desires to fall in the midst of the virtuous (sana_query).
+- **1.83.21–22 ↔ 1.86.7** — merit exhausted and cast down: the world-guardians hastening the fall repeat the spent-merit descent (sana_query).
+- **1.83.23 ↔ 1.87.20** — the sacrificial ground witnessed: Yayāti suspended beholds the majesty of the sacrifice he descended to (sana_query).
+
+Bulk judge (2026-12-13, §8.2): PASS with nit — wording aligned to the filed genealogy.

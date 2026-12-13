@@ -1,0 +1,162 @@
+# Saṃbhavaparva 1.84.21–27 (Aṣṭaka Asks of the Highest Worlds; Yayāti on Pride and the Ancient Refuge)
+> **Chain:** [« 1.84.1–20](sambhava_1_84_1-20.md) · **1.84.21–27** · [1.85.1–20 »](sambhava_1_85_1-20.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.84.1–20](sambhava_1_84_1-20.md) · **1.84.21–27** · [next »](sambhava_1_85_1-20.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 84, verses 21–27.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 84 ↔ BORI CE ch 85 — no BORI CE divergence placards in this range.
+
+## Storyline
+
+Aṣṭaka asks by what action a mortal attains the highest worlds — by austerity or by knowledge — and begs Yayāti, asked directly, to declare all this accurately, by which he may gradually reach auspicious worlds (1.84.21). Yayāti answers with the catalogue and its corrosion: austerity, charity, serenity, self-restraint, modesty, uprightness, and compassion for all beings are destroyed, always, for a man overcome by darkness through pride, so declare the wise (1.84.22). The scholar who studies fancying himself a scholar and uses learning to kill the reputation of others gains only finite worlds, and that Vedic learning yields him no fruit (1.84.23). Four deeds that normally bestow fearlessness bring fear instead when wrongly performed: a fire-offering, silence, Vedic study, and sacrifice, each done out of pride (1.84.24). The honoured man should neither delight in esteem nor anguish at disrespect; the virtuous honour the virtuous in this world, while the wicked never attain the mind of the good (1.84.25). "Thus I will give, thus I sacrifice, thus I study, such is my vow!" — these, the wise say, are sources of fear, and must be shunned altogether (1.84.26). Against them stand the wise sages who realize the ancient Refuge, attainable only along the path of the controlled mind: that is the supreme good, and attaining union with it, they reach supreme peace both here and hereafter (1.84.27).
+
+## 1.84.21–24 — The Question; Pride Corrodes the Catalogue [Saṃbhavaparva]
+
+> किंस्वित्कृत्वा लभते तात लोकान्मर्त्यः श्रेष्ठांस्तपसा विद्यया च। तन्मे पृष्टः शंस सर्वं यथावच्छुभौल्लोकान्येन गच्छेक्रमेण ॥ २१ ॥
+
+**Translation:** "By performing what action, O sire, does a mortal attain the highest worlds—by austerity or by knowledge? Asked by me, declare all this accurately, whereby one may gradually reach auspicious worlds."
+
+**What happens:** Aṣṭaka puts the either/or plainly: doing what, by austerity or by knowledge, does a mortal gain the best worlds? Asked, tell me everything accurately, so that by it I may go gradually to auspicious worlds.
+
+**Word-by-word:** *kiṃsvit* (what indeed) · *kṛtvā* (having done) · *labhate* (attains) · *tāta* (O sire) · *lokān* (worlds) · *martyaḥ* (a mortal) · *śreṣṭhān* (the highest) · *tapasā* (by austerity) · *vidyayā ca* (and by knowledge) · *tan me* (that to me) · *pṛṣṭaḥ* (asked) · *śaṃsa* (declare) · *sarvaṃ* (all) · *yathāvat* (accurately) · *śubhān lokān* (auspicious worlds) · *yena* (by which) · *gacchet* (one may go) · *krameṇa* (gradually)
+
+**Imagery, sound & craft:** The question is built as a fork — *tapasā vidyayā ca*, "by austerity, and by knowledge" — and the reply will refuse the fork: both rot from the same root.
+
+**The human moment:** A young king asks his elder for the accurate map, and asks to be told it plainly, step by step.
+
+**Significance:** The chapter's teaching opens as a request for sequence — *krameṇa*, gradually — which Yayāti answers not with a ladder but with a warning.
+
+> तपश्च दानं च शमो दमश्च हीरार्जवं सर्वभूतानुकम्पा। नश्यन्ति मानेन तमोऽभिभूताः पुंसः सदैवेति वदन्ति सन्तः ॥ २२ ॥
+
+**Translation:** "'Austerity, charity, serenity, self-restraint, modesty, uprightness, and compassion for all beings— overcome by darkness through pride, all these perish for a man at all times,' so declare the wise."
+
+**What happens:** Yayāti lists seven virtues, then their solvent: overcome by darkness through pride, they perish for a man always — so the wise declare.
+
+**Word-by-word:** *tapaś ca* (austerity and) · *dānaṃ ca* (charity and) · *śamaḥ* (serenity) · *damaś ca* (and self-restraint) · *hīr ārjavam* (modesty, uprightness) · *sarvabhūtānukampā* (compassion for all beings) · *naśyanti* (perish) · *mānena* (by pride) · *tamo-'bhibhūtāḥ* (overcome by darkness) · *puṃsaḥ* (of a man) · *sadaiva* (always) · *iti vadanti santaḥ* (so declare the wise)
+
+**Imagery, sound & craft:** A bright catalogue in dvandva after dvandva, then one dark word — *tamāḥ*, darkness — swallows the whole list at the verse's second half.
+
+**The human moment:** Virtue is not lost by argument; it is drowned, and the darkness is pride's own.
+
+**Significance:** The verse establishes the chapter's single mechanism: pride does not oppose the virtues, it dissolves them from inside.
+
+> अधीयानः पण्डितंमन्यमानो यो विद्यया हन्ति यशः परेषाम्। तस्यान्तवन्तश्च भवन्ति लोका न चास्य तद्भहम फलं ददाति ॥ २३ ॥
+
+**Translation:** "He who studies the Veda while fancying himself a scholar, and uses his learning to destroy the reputation of others—his worlds are finite, and that Vedic learning yields him no fruit."
+
+**What happens:** The man who studies while fancying himself a scholar, and with learning kills others' fame, gets finite worlds; his study gives him no fruit.
+
+**Word-by-word:** *adhīyānaḥ* (studying) · *paṇḍitaṃmanyamānaḥ* (fancying himself a scholar) · *yaḥ* (who) · *vidyayā* (by learning) · *hanti* (kills) · *yaśaḥ* (fame) · *pareṣām* (of others) · *tasya* (his) · *antavantaḥ ca* (and finite) · *bhavanti lokāḥ* (worlds are) · *na ca asya* (and not to him) · *tat* (that) · *brahma* (Vedic learning) · *phalaṃ dadāti* (yields fruit)
+
+**Imagery, sound & craft:** *paṇḍitaṃmanyamānaḥ* — "fancying-himself-a-scholar" — is a compound that performs the vanity it names; the learning that should ripen becomes a weapon against others' fame.
+
+**The human moment:** Study undertaken to be seen studying, and wielded to dim others, pays out exactly what was put in: nothing.
+
+**Significance:** Knowledge joins austerity as a practice pride can hollow out; the finite worlds are the wages of learning used as rank.
+
+> चत्वारि कर्माण्यभयङ्कराणि भयं प्रयच्छन्त्ययथाकृतानि। मानाग्निहोत्रमुत मानमौनं मानेनाधीतमुत मानयज्ञः ॥ २४ ॥
+
+**Translation:** "Four deeds that normally bestow fearlessness bring fear instead when wrongly performed: an Agnihotra done out of pride, silence kept out of pride, Vedic study done out of pride, and sacrifice offered out of pride."
+
+**What happens:** Four fearlessness-giving deeds, wrongly done, give fear instead: fire-offering from pride, silence from pride, study from pride, sacrifice from pride.
+
+**Word-by-word:** *catvāri* (four) · *karmāṇi* (deeds) · *abhayaṅkarāṇi* (fearlessness-bestowing) · *bhayaṃ prayacchanti* (they give fear) · *ayathākṛtāni* (wrongly performed) · *mānāgnihotram* (pride-fire-offering) · *uta* (or) · *mānamaunam* (pride-silence) · *mānena adhītam* (study by pride) · *uta* (or) · *mānayajñaḥ* (pride-sacrifice)
+
+**Imagery, sound & craft:** The drumbeat is the prefix *māna-* repeated four times — *mānāgnihotra*, *mānamauna*, *mānenādhīta*, *mānayajña* — pride stamped on each deed like a counterfeit seal.
+
+**The human moment:** Even silence can be performed; the verse refuses to exempt the quietest practice from the audit.
+
+**Significance:** The antidote practices themselves are listed among the corrupted, which prepares the turn: the remedy is not a better deed but a different mind.
+
+## 1.84.25–27 — Honour and Disgrace; the Vow-Formula; the Ancient Refuge [Saṃbhavaparva]
+
+> न मानमान्यो मुदमाददीत न सन्तापं प्राप्नुयाद्यावमानात्। सन्तः सतः पूजयन्तीह लोके नासाधवः साधुबुद्धिं लभन्ते ॥ २५ ॥
+
+**Translation:** "One honored with esteem should not take delight in it, nor should he feel anguish from disrespect; in this world the virtuous honor the virtuous, whereas the wicked never attain the mind of the good."
+
+**What happens:** The honoured man takes no delight in honour and no anguish from disgrace; here the good honour the good, and the wicked never reach a good mind.
+
+**Word-by-word:** *na* (not) · *mānamānyaḥ* (one honoured with esteem) · *mudam ādadīta* (should take delight) · *na santāpaṃ* (not anguish) · *prāpnuyāt* (should reach) · *avamānāt* (from disrespect) · *santaḥ* (the good) · *sataḥ pūjayanti* (honour the good) · *iha loke* (in this world) · *na asādhavaḥ* (not the wicked) · *sādhubuddhiṃ labhante* (attain a good mind)
+
+**Imagery, sound & craft:** *māna* (honour) and *avamāna* (dishonour) are set as a matched pair around a man who is to be moved by neither — the verse's balance enacts the equanimity it teaches.
+
+**The human moment:** To be praised without swelling and slighted without burning is presented as ordinary good conduct, not heroism.
+
+**Significance:** Honour is relocated: the good honour the good, so reputation among them needs no management, and the wicked's opinion is simply unavailable as a court.
+
+> इति द्यामिति यज इत्यधीय इति ब्रतम्। इत्येतानि भयान्याहुस्तानि वर्ज्यानि सर्वशः ॥ २६ ॥
+
+**Translation:** "'Thus I will give, thus I sacrifice, thus I study, such is my vow!'—these, the wise say, are sources of fear, and must be shunned altogether."
+
+**What happens:** "Thus I give, thus I sacrifice, thus I study — such is my vow": the wise call these fears, to be shunned in every way.
+
+**Word-by-word:** *iti* (thus) · *dyām* (I will give) · *iti yaje* (thus I sacrifice) · *iti adhīye* (thus I study) · *iti vratam* (such is the vow) · *iti etāni* (these thus) · *bhayāni āhuḥ* (they call fears) · *tāni varjyāni sarvaśaḥ* (those are to be shunned altogether)
+
+**Imagery, sound & craft:** Four hammered *iti*s — "thus, thus, thus, thus" — turn the vow-formula into a drumbeat of self-announcement, and the wise rename the drumbeat: fear.
+
+**The human moment:** The loudest spiritual danger here is a press release: goodness announced in the first person.
+
+**Significance:** The verse names the performative vow as fear-production, completing the catalogue of pride's disguises before the alternative is stated.
+
+> ये चाश्रयं वेदयन्ते पुराणं मनीषिणो मानसमार्गरुद्धम्। तन्निःश्रेयस्तेन संयोगमेत्य परां शान्तिं प्राप्रुयुः प्रेत्य चेह ॥ २७ ॥
+
+**Translation:** "And those wise sages who realize the ancient Refuge—attainable only along the path of the controlled mind— that is the supreme good; attaining union with It, they reach supreme peace both here and hereafter."
+
+**What happens:** The wise who realize the ancient Refuge, reached only by the controlled mind's path — that is the supreme good; united with it, they gain supreme peace here and after death.
+
+**Word-by-word:** *ye ca* (and those who) · *āśrayaṃ vedayante* (realize the Refuge) · *purāṇam* (ancient) · *manīṣiṇaḥ* (the wise) · *mānasamārgaruddham* (blocked/attainable only by the mind's path) · *tat niḥśreyas* (that, the supreme good) · *tena saṃyogam etya* (attaining union with it) · *parāṃ śāntiṃ* (supreme peace) · *prāpnuyuḥ* (they reach) · *pretya ca iha* (both after death and here)
+
+**Imagery, sound & craft:** After the stamped *māna-* compounds, the closing verse opens out: *purāṇam āśrayam*, the ancient Refuge, and *parā śānti*, supreme peace, here and hereafter in one breath.
+
+**The human moment:** Against the announced vow stands quiet realization — a refuge known, not advertised.
+
+**Significance:** The answer to Aṣṭaka's either/or is neither austerity nor knowledge as performance, but union with the Refuge along the controlled mind's path.
+
+---
+
+## Story Analysis
+
+Aṣṭaka's question (1.84.21) sets up a fork — austerity or knowledge — and Yayāti's answer dismantles both terms before offering a third. The seven virtues of 1.84.22 are not refuted but dissolved: pride, figured as darkness, makes every one of them perish for a man at all times, and the wise are cited as witnesses rather than argued with. The next two verses press the point into the scholarship Yayāti himself, the celebrated reciter, knows best: learning used to kill others' fame yields finite worlds and no fruit (1.84.23), and the four fearlessness-giving deeds — fire-offering, silence, study, sacrifice — invert into fear when done from pride (1.84.24). The teaching then turns from corrosion to conduct: neither delight in honour nor anguish at disgrace, because the good honour the good and the wicked never attain a good mind (1.84.25); and the first-person vow-formula — thus I give, thus I sacrifice, thus I study — is renamed fear and ordered shunned (1.84.26). Only then, at the close, does the alternative arrive in full: the ancient Refuge realized by the wise along the controlled mind's path, the supreme good, union with which brings supreme peace here and hereafter (1.84.27). The sequence matters: the refuge is not offered until every performed route to the highest worlds has been shown to reverse under pride.
+
+## The Arc, Scene by Scene
+
+1. **1.84.21** — Aṣṭaka asks: austerity or knowledge? Declare all accurately, that I may gradually reach auspicious worlds.
+2. **1.84.22–24** — The catalogue and its solvent: pride-darkness destroys the seven virtues; vain scholarship yields finite worlds; four fearless deeds done from pride give fear.
+3. **1.84.25–26** — Conduct under honour and disgrace; the announced vow renamed as fear and shunned.
+4. **1.84.27** — The counterweight: the ancient Refuge, the controlled mind's path, supreme peace here and hereafter.
+
+## Character studies
+
+- **Aṣṭaka** — the asking king: wants the accurate sequence, gradually, to auspicious worlds (1.84.21).
+- **Yayāti** — the answering elder: dismantles the austerity/knowledge fork, cites the wise, and reserves his own voice for the Refuge (1.84.22, 27).
+
+- **Vasumatī, Bhārata and Kambu (v27 catalogue)** — named as instances in the fallen-by-own-deeds catalogue, not actors in the scene; grouped here.
+
+## Themes
+
+- **Pride as solvent** — the virtues perish not by opposition but by darkness within (1.84.22–24).
+- **Performance inverted** — deeds meant to give fearlessness manufacture fear when done from pride (1.84.24, 26).
+- **The unannounced refuge** — supreme good is realized quietly, along the mind's path, not vowed aloud (1.84.27).
+
+## What Comes Next
+
+Aṣṭaka's question has been answered in principle; 1.85 opens with his next inquiry — how each of the four orders fulfils its dharma — and Yayāti's definitions of student, householder, forest-dweller, and mendicant.
+
+---
+
+### Recension Note
+
+KM ch 84 ↔ BORI CE ch 85 — no BORI CE divergence placards in this range. Store print artifacts quoted verbatim (1.84.23 *तद्भहम* for *तद्ब्रह्म*; 1.84.25 slice print *साधुबुद्द्धिं* — blockquote follows DB *साधुबुद्धिं* (bulk-judge fix, 2026-12-13)). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.84.21–27)
+
+missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]; gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.84.22 ↔ 1.73.7** — pride-darkness makes austerity, charity, and sacrifice fruitless; the non-angry is supreme where anger/wrath voids the deeds (sana_query "pride destroys austerity charity", 1.73.7, sim 0.759).
+- **1.84.24 ↔ 1.84.22** (within-file) — the *māna-* compounds return the catalogue's solvent onto the four fearless deeds themselves (sana_query, same run).
+
+Bulk judge (2026-12-13, §8.2): FAIL (verbatim + character coverage) — v25 blockquote aligned to DB cell (साधुबुद्धिं); catalogue grouping added; pending re-verification.

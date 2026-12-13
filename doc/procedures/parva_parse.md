@@ -512,6 +512,11 @@ Lessons:
   or stale misses persist). Final: story-check **109/109**, blockquote
   audit 0 drift, `fresh.py --check` sana/apparatus/doc/story/ingest
   fresh.
+  Delegation (operator ruling 2026-12-13; canonical wording
+  `story_render.md` §8.2): any subagent work in this runbook — render
+  fixes, repair audits — is **max 2 concurrent live sessions**, kept
+  alive and fed in batches via follow-up (sessionID); never spawn
+  fresh per batch/file, and never run more than 2 at once.
 
 Changed rows get `embedding=NULL` (vectors are bilingual
 `english [SEP] sanskrit`, §5) — **run this repair BEFORE the §5 embed

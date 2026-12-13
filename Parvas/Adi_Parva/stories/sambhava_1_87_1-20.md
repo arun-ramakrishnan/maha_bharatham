@@ -1,0 +1,398 @@
+# Saṃbhavaparva 1.87.1–20 (Vasumanas and Śibi; the Five Golden Chariots)
+> **Chain:** [« 1.86.21–22](sambhava_1_86_21-22.md) · **1.87.1–20** · [1.87.21–40 »](sambhava_1_87_21-40.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« prev](sambhava_1_86_21-22.md) · **1.87.1–20** · [next »](sambhava_1_87_21-40.md) · thread: Saṃbhavaparva
+
+Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 87, verses 1–20.
+Sanskrit: store cells quoted verbatim (print artifacts kept).
+English: md-spread full translation via helpers/render_extract.py (2026-12-13); gloss parentheticals stripped.
+BORI CE apparatus (KM adhyāya 87 ↔ BORI CE adhyāya 88): 1.87.2 = BORI CE 1.88.10, BORI CE 1.88.11 (also flagged Kumbhakonam Vulgate only); 1.87.4 = BORI CE 1.88.2 (also flagged Kumbhakonam Vulgate only); 1.87.5 = BORI CE 1.88.30, BORI CE 1.88.31; 1.87.7 = BORI CE 1.88.6; 1.87.12 = BORI CE 1.88.11; 1.87.13 = BORI CE 1.88.12 (also flagged Kumbhakonam Vulgate only); 1.87.14 = BORI CE 1.88.13–12 (placard range as printed); 1.87.15 flagged Kumbhakonam Vulgate only.
+
+## Storyline
+
+Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) and is told his worlds are as manifold as all the Sun illumines (1.87.2). He offers them — even for a blade of grass, if a gift is tainted (1.87.3) — but Yayāti recalls no deceitful sale since childhood and will not do the unprecedented (1.87.4); Vasumanas resigns the worlds outright (1.87.5). Śibi asks in turn (1.87.6), is praised for never disdaining supplicants, with infinite lightning-bright worlds ready (1.87.7), offers them irrevocably (1.87.8), and is refused by name (1.87.9). Aṣṭaka proposes they all give together and descend below (1.87.10); Yayāti bids them strive only for what he deserves (1.87.11). Then five golden chariots appear (1.87.12) and will bear them all aloft, blazing like fire-tongues (1.87.13). Vaiśampāyana turns back to the Aśvamedha ordained by the Self-Born (1.87.14–15), whose smoke purified even the most sinful who inhaled it (1.87.16); in that interval Mādhavī in deerskin entered the enclosure among deer (1.87.17–18), inhaled the smoke, found her unconquered sons (1.87.19), and saw her father suspended, not touching the earth (1.87.20).
+
+## 1–5 — Vasumanas's Blade of Grass [Saṃbhavaparva]
+
+### 1.87.1
+
+> पृच्छामि त्वां वसुमानौषदश्विर्यद्यस्ति लोको दिवि मे नरेन्द्र। यद्यन्तरिक्षे प्रथितो महात्मन् क्षेत्रज्ञं त्वां तस्य धर्मस्य मन्ये ॥ १ ॥
+
+**Translation:** "Vasumanas said: I ask you, O lord of men—I am Vasumanas, son of Oṣadaśva—whether I have a world renowned in heaven or in the mid-region, O great-souled one; for I deem you a true knower of the field of that Dharma."
+
+**What happens:** Vasumanas asks whether he has a world renowned in heaven or mid-region, deeming Yayāti a true knower of dharma's field.
+
+**Word-by-word:** *pṛcchāmi tvāṃ* (I ask you) · *vasumān auṣadaśviḥ* (Vasumanas, son of Oṣadaśva) · *yadi asti lokaḥ divi me* (whether a world exists for me in heaven) · *yadi antarikṣe prathitaḥ* (or renowned in the mid-region) · *mahātman* (O great-souled) · *kṣetrajñaṃ tvāṃ tasya dharmasya manye* (knower of that dharma's field, I hold you)
+
+**Imagery, sound & craft:** The formula question arrives with a name and patronymic attached, a lineage presenting itself for audit.
+
+**The human moment:** The fourth grandson steps forward with the same plea; the litany continues.
+
+**Significance:** The question-formula is established as the family's rite of asking.
+
+### 1.87.2
+
+> यदन्तरिक्षं पृथिवी दिशश्च यत्तेजसा तपते भानुमांश्च। लोकास्तावन्तो दिवि संस्थिता वै ते नान्तवन्तः प्रतिपालयन्ति ॥ २ ॥
+
+**Translation:** "Yayāti said: As vast as are the mid-region, the earth, and the quarters, and all that the Sun illuminates with his radiance, so manifold are the worlds established for you in heaven; unending, they await you."
+
+**What happens:** Yayāti answers: as vast as mid-region, earth and quarters, all the Sun illumines, so manifold are Vasumanas's worlds in heaven, unending, awaiting him.
+
+**Word-by-word:** *yad antarikṣaṃ pṛthivī diśaḥ ca* (as the mid-region, earth and quarters) · *yat tejasā tapate bhānumān ca* (all the Sun heats with radiance) · *lokāḥ tāvantaḥ divi saṃsthitāḥ vai* (so many worlds established in heaven) · *te na antavantaḥ pratipālayanti* (they await you, without end)
+
+**Imagery, sound & craft:** Merit is measured against the sunlit cosmos itself — a sky-sized tally.
+
+**The human moment:** The answer outbids every previous count; Vasumanas's worlds fill the whole lit sky.
+
+**Significance:** The cosmos becomes the unit of account.
+
+### 1.87.3
+
+> तांस्ते ददानि मा प्रपत प्रपातं ये मे लोकास्तव ते वै भवन्तु। क्रीणीष्वैतांस्तृणकेनापि राजन्प्रतिग्रहस्ते यदि धीमन्प्रदुष्टः ॥ ३ ॥
+
+**Translation:** "Vasumanas said: Those very worlds I give to you—fall not into the abyss! Let whatever worlds are mine become yours. Purchase them even for a blade of grass, O wise king, if accepting a gift is tainted in your eyes."
+
+**What happens:** Vasumanas gives him those worlds — 'fall not into the abyss' — bids him buy them even for a blade of grass if a gift is tainted in his eyes.
+
+**Word-by-word:** *tān te dadāni* (those I give to you) · *mā prapata prapātaṃ* (fall not into the abyss) · *ye me lokāḥ… te vai bhavantu* (whatever worlds are mine, yours let them be) · *krīṇīṣva etān tṛṇakena api* (purchase them even for a blade of grass) · *rājan* (O king) · *pratigrahaḥ te yadi dhīman pradusṭaḥ* (if accepting a gift is tainted in your eyes, O wise one)
+
+**Imagery, sound & craft:** The blade of grass is held up as the cheapest coin that could turn gift into purchase.
+
+**The human moment:** Vasumanas has heard the refusal and engineers a loophole — a sale instead of a gift.
+
+**Significance:** Ingenuity meets principle: can a token price cure pratigraha?
+
+### 1.87.4
+
+> न मिथ्याऽहं विक्रयं वै स्मरामि वृथा गृहीतं शिशुकाच्छङ्कमानः। कुर्यां न चैवाकृतपूर्वमन्यैर्विधित्समानः किमु तत्र साधुः ॥ ४ ॥
+
+**Translation:** "Yayāti said: I recall no deceitful sale nor anything taken in vain, having feared transgression since childhood; how could I, wishing to uphold what is right, commit a deed never wrought before by other noble kings?"
+
+**What happens:** Yayāti answers he recalls no deceitful sale nor anything taken in vain, having feared transgression since childhood; how could he, wishing the right, do a deed never wrought by noble kings?
+
+**Word-by-word:** *na mithyā ahaṃ vikrayaṃ vai smarāmi* (I recall no deceitful sale) · *vṛthā gṛhītam* (anything taken in vain) · *śiśukāt ca aṅkamānaḥ* (fearing transgression since childhood) · *kuryāṃ na ca eva akṛtapūrvaṃ anyaiḥ* (nor would I do what was never done by others) · *vidhitsamānaḥ kim u tatra sādhuḥ* (wishing the right, what good there?)
+
+**Imagery, sound & craft:** Childhood fear of wrongdoing is pictured as a lifelong guard he carries with him.
+
+**The human moment:** The blade-of-grass loophole is declined with biography, not temper: I have never bought deceitfully.
+
+**Significance:** Memory becomes the refusal's ground: a life without a false sale.
+
+### 1.87.5
+
+> तांस्त्वं लोकान्प्रतिपद्यस्व राजन्मया दत्तान्यदि नेष्टः क्रयस्ते। अहं न तान्वै प्रतिगन्ता नरेन्द्र सर्वे लोकास्तव ते वै भवन्तु ॥ ५ ॥
+
+**Translation:** "Vasumanas said: Then enter upon those worlds bestowed by me, O king, if a purchase does not please you; I shall never claim them back, O lord of men—let all those worlds indeed be yours."
+
+**What happens:** Vasumanas urges him to enter those worlds bestowed, if purchase does not please; he will never reclaim them — let all those worlds be yours.
+
+**Word-by-word:** *tān tvaṃ lokān pratipadyasva* (enter upon those worlds) · *rājan* (O king) · *mayā dattān yadi na iṣṭaḥ krayaḥ te* (bestowed by me, if purchase does not please you) · *ahaṃ na tān vai pratigantā* (I shall never claim them back) · *narendra* (O lord of men) · *sarve lokāḥ… te vai bhavantu* (all worlds let them be yours)
+
+**Imagery, sound & craft:** The offer is restated as irrevocable gift, no recall, no strings.
+
+**The human moment:**  persistence turns to surrender: take them outright, since buying offends.
+
+**Significance:** Even the refined offer cannot pass the guard.
+
+## 6–9 — Śibi, Who Never Disdained Supplicants [Saṃbhavaparva]
+
+### 1.87.6
+
+> पृच्छामि त्वां शिबिरौशीनरोऽहं ममापि लोका यदि सन्तीह तात। यद्यन्तरिक्षे यदि वा दिवि श्रिताः क्षेत्रज्ञं त्वां तस्य धर्मस्य मन्ये ॥ ६ ॥
+
+**Translation:** "Śibi said: I ask you, O father—I am Śibi, son of Uśīnara—whether worlds await me too, resting either in the mid-region or in heaven; for I deem you a true knower of the field of that Dharma."
+
+**What happens:** Śibi asks whether worlds await him too, resting in mid-region or heaven, deeming Yayāti a true knower of dharma's field.
+
+**Word-by-word:** *pṛcchāmi tvāṃ* (I ask you) · *śibiḥ auśīnaraḥ aham* (I, Śibi son of Uśīnara) · *mama api lokāḥ yadi santi iha* (whether worlds await me too) · *tāta* (O father) · *yadi antarikṣe yadi vā divi śritāḥ* (whether in mid-region or resting in heaven) · *kṣetrajñaṃ manye* (knower, I hold you)
+
+**Imagery, sound & craft:** Śibi addresses him 'tāta', father — genealogy spoken aloud in the question.
+
+**The human moment:** The next grandson asks; by now the asking itself is the family's way of holding him up.
+
+**Significance:** The litany reaches its most famous name.
+
+### 1.87.7
+
+> यत्त्वं वाचा हदयेनापि साधून्परीप्समानान्नावमंस्था नरेन्द्र। तेनानन्ता दिवि लोकाः श्रितास्ते विद्युद्रूपाः स्वनवन्तो महान्तः ॥ ७ ॥
+
+**Translation:** "Yayāti said: Because neither in speech nor in heart have you ever disdained noble supplicants, O lord of men, therefore infinite worlds rest ready for you in heaven—lightning-bright, resounding, and vast."
+
+**What happens:** Yayāti answers that because Śibi never disdained noble supplicants in speech or heart, infinite lightning-bright, resounding, vast worlds rest ready for him in heaven.
+
+**Word-by-word:** *yat tvaṃ vācā hṛdayena api* (because in speech and in heart) · *sādhūn parīpsamānān na avamansthāḥ* (you never disdained noble supplicants seeking succour) · *narendra* (O lord of men) · *tena anantāḥ divi lokāḥ śritāḥ te* (therefore infinite worlds rest for you in heaven) · *vidyud-rūpāḥ svanavantaḥ mahāntaḥ* (lightning-formed, resounding, vast)
+
+**Imagery, sound & craft:** Śibi's worlds flash and thunder — merit rendered as weather.
+
+**The human moment:** The reason given is character, not quantity: he never once looked down on a beggar.
+
+**Significance:** Worth is traced to contempt withheld.
+
+### 1.87.8
+
+> तांस्त्वं लोकान्प्रतिपद्यस्व राजन्मया दत्तान्यदि नेष्टः क्रयस्ते। न चाहं तान्प्रतिपत्स्ये ह दत्त्वा यत्र गत्वा नानुशोचन्ति धीराः ॥ ८ ॥
+
+**Translation:** "Śibi said: Then enter upon those worlds bestowed by me, O king, if a purchase does not please you; having given them away, I shall never reclaim those realms to which the steadfast go and grieve no more."
+
+**What happens:** Śibi offers his worlds — enter them, if purchase does not please; having given them, he will never reclaim those realms where the steadfast go and grieve no more.
+
+**Word-by-word:** *tān tvaṃ lokān pratipadyasva* (enter those worlds) · *rājan* (O king) · *mayā dattān yadi na iṣṭaḥ krayaḥ te* (given by me, if purchase displeases) · *na ca ahaṃ tān pratipatsye ha dattvā* (having given, I shall never reclaim them) · *yatra gatvā na anuśocanti dhīrāḥ* (where going, the steadfast grieve no more)
+
+**Imagery, sound & craft:** The gift is sealed with a picture of the grief-free realm it gives away.
+
+**The human moment:** Śibi gives heaven away in the same breath that describes heaven's freedom from grief.
+
+**Significance:** Generosity and the description of its cost coincide.
+
+### 1.87.9
+
+> यथा त्वमिन्द्रप्रतिमप्रभावस्ते चाप्यनन्ता नरदेव लोकाः। तथाऽद्य लोके न रमेऽन्यदत्ते तस्माच्छिबे नाभिनन्दामि दायम् ॥ ९ ॥
+
+**Translation:** "Yayāti said: Just as you possess Indra-like majesty and yours are indeed infinite worlds, O lord of men, even so I take no delight today in a realm given by another; therefore, O Śibi, I do not welcome this gift."
+
+**What happens:** Yayāti answers that though Śibi has Indra-like majesty and infinite worlds, he takes no delight today in a realm given by another, and does not welcome the gift.
+
+**Word-by-word:** *yathā tvam indra-pratima-prabhāvaḥ* (as you have Indra-like majesty) · *te ca api anantāḥ… lokāḥ* (and yours are infinite worlds) · *naradeva* (O lord of men) · *tathā adya loke na rame anyadatte* (I take no delight today in another's given realm) · *tasmāt śibe na abhinandāmi dāyam* (therefore, O Śibi, I do not welcome the gift)
+
+**Imagery, sound & craft:** The refusal is addressed by name — Śibe — the most personal of the refusals.
+
+**The human moment:** Indra-like majesty is praised and still declined; praise does the work of refusal.
+
+**Significance:** The refusal peaks in courtesy: honour, then no.
+
+## 10–13 — Five Golden Chariots [Saṃbhavaparva]
+
+### 1.87.10
+
+> न चेदेकैकशो राजैँल्लोकान्नः प्रतिनन्दसि। सर्वे प्रदाय भवते गन्तारो नरकं वयम् ॥ १० ॥
+
+**Translation:** "Aṣṭaka said: If, O king, you will not welcome our worlds one by one, then all of us together shall bestow them upon your lordship and ourselves descend to the mortal world below."
+
+**What happens:** Aṣṭaka proposes that if Yayāti will not welcome their worlds one by one, all together they shall bestow them and themselves descend to the mortal world below.
+
+**Word-by-word:** *na cet ekaikaśaḥ rājan lokān naḥ pratinandasi* (if you will not welcome our worlds one by one, O king) · *sarve pradāya bhavate* (all giving to your lordship) · *gantāraḥ narakaṃ vayam* (we shall go to the mortal world below)
+
+**Imagery, sound & craft:** The grandsons offer to fall with him — shared descent as the last gift.
+
+**The human moment:** Love escalates to solidarity in ruin: then we fall too.
+
+**Significance:** The offers reach their limit: everything, or nothing.
+
+### 1.87.11
+
+> यदहोऽहं तद्यतध्वं सन्तः सत्याभिनन्दिनः। अहं तन्नाभिजानामि यत्कृतं न मया पुरा ॥ ११ ॥
+
+**Translation:** "Yayāti said: Strive only for what I rightly deserve, O virtuous lovers of Truth! I will never consent to claim that which was not earned by my own deeds of old."
+
+**What happens:** Yayāti bids them strive only for what he rightly deserves, lovers of Truth; he will never consent to claim what was not earned by his own deeds of old.
+
+**Word-by-word:** *yat ahaḥ ahaṃ tat yatadhvaṃ* (strive for what I rightly deserve) · *santaḥ satyābhinandinaḥ* (O virtuous lovers of Truth) · *ahaṃ tat na abhijānāmi* (I do not know/consent to that) · *yat kṛtaṃ na mayā purā* (what was not done by me of old)
+
+**Imagery, sound & craft:** Earned merit is pictured as his own harvest; another's cannot be reaped by him.
+
+**The human moment:** He answers their self-sacrifice with a rule: receive only what is yours.
+
+**Significance:** The chapter's moral arithmetic is stated plainly.
+
+### 1.87.12
+
+> कस्यैते प्रतिदृश्यन्ते रथाः पञ्च हिरण्मयाः। यानारुह्य नरो लोकानभिवाञ्छति शाश्चतान् ॥ १२ ॥
+
+**Translation:** "Aṣṭaka said: Whose are these five golden chariots now shining into view—ascending which a mortal attains the eternal worlds he longs for?"
+
+**What happens:** Aṣṭaka asks whose five golden chariots now shine into view, ascending which a mortal attains the eternal worlds he longs for.
+
+**Word-by-word:** *kasya ete pratidṛśyante* (whose are these now appearing) · *rathāḥ pañca hiraṇmayāḥ* (five golden chariots) · *yān āruhya naraḥ lokān abhivāñchati śāśvatān* (ascending which a man attains the eternal worlds he longs for)
+
+**Imagery, sound & craft:** Five suns of gold appear on the horizon like a rescue party arriving by light.
+
+**The human moment:** The question turns from falling to vehicles — sight replaces speech.
+
+**Significance:** Deliverance enters as radiance.
+
+### 1.87.13
+
+> युष्मानेते वहिष्यन्ति रथाः पञ्च हिरण्मयाः। उच्चैः सन्तः प्रकाशन्ते ज्वलन्तोऽग्निशिखा इव ॥ १३ ॥
+
+**Translation:** "Yayāti said: These five golden chariots will bear you all aloft; poised on high, they blaze forth like tongues of fire."
+
+**What happens:** Yayāti answers the five golden chariots will bear them all aloft; poised on high, they blaze like tongues of fire.
+
+**Word-by-word:** *yuṣmān ete vahiṣyanti* (these will bear you all) · *rathāḥ pañca hiraṇmayāḥ* (five golden chariots) · *uccaiḥ santaḥ prakāśante* (poised on high, shining) · *jvalantaḥ agni-śikhāḥ iva* (blazing like tongues of fire)
+
+**Imagery, sound & craft:** The chariots shine like flame-tongues — fire that lifts instead of burns.
+
+**The human moment:** The falling king becomes the herald of the rescue; he announces the ascent.
+
+**Significance:** Fire imagery converts: the pyre becomes a vehicle.
+
+## 14–17 — The Aśvamedha Smoke [Saṃbhavaparva]
+
+### 1.87.14
+
+> अश्वमेधे महायज्ञे स्वयंभुविहिते पुरा। हयस्य यानि चाङ्गानि संनिकृत्य यथाक्रमम् ॥ १४ ॥
+
+**Translation:** "Vaiśampāyana said: At that great Aśvamedha sacrifice ordained of old by the Self-Born Brahmā, having duly carved the limbs of the sacrificial steed in due order—"
+
+**What happens:** Vaiśampāyana turns to that great Aśvamedha ordained of old by the Self-Born Brahmā, the limbs of the sacrificial steed duly carved in order.
+
+**Word-by-word:** *aśvamedhe mahāyajñe* (at the great Aśvamedha sacrifice) · *svayambhu-vihite purā* (ordained of old by the Self-Born) · *hayasya yāni ca aṅgāni* (the limbs of the steed) · *saṃnikṛtya yathākramam* (having duly carved in due order)
+
+**Imagery, sound & craft:** The store cell (repaired whole-verse) opens the long flashback: the cut limbs laid in order.
+
+**The human moment:** The narrative pivots — the rescue chariots were prepared at a sacrifice long ago.
+
+**Significance:** Origin-story begins: fire, then smoke, then Mādhavī.
+
+### 1.87.15
+
+> होताऽध्वर्युरथोद्गाता ब्रह्मणा सह भारत। अग्नौ प्रास्यन्ति विधिवत्समस्ताः षोडशर्त्विजः ॥ १५ ॥
+
+**Translation:** "the Hotṛ, Adhvaryu, and Udgātṛ, together with the Brahman, O Bhārata—all sixteen officiating priests—cast the oblations into the consecrated fire according to the rite."
+
+**What happens:** The Hotṛ, Adhvaryu, Udgātṛ, and the Brahman with them — all sixteen officiating priests — cast oblations into the consecrated fire according to the rite.
+
+**Word-by-word:** *hotā adhvaryuḥ atha udgātā* (Hotṛ, Adhvaryu, Udgātṛ) · *brahmaṇā saha* (with the Brahman) · *bhārata* (O Bhārata) · *agnau prāsyanti vidhivat* (cast into the fire according to rite) · *samastāḥ ṣoḍaśa ṛtvijaḥ* (all sixteen officiating priests)
+
+**Imagery, sound & craft:** Sixteen priests move as one body feeding one flame.
+
+**The human moment:** The rite is pictured in full order — the machine whose smoke will save.
+
+**Significance:** Ritual order is the precondition of grace here.
+
+### 1.87.16
+
+> धूमगन्धं च पापिष्ठा ये जिघ्रन्ति नरा भुवि। विमुक्तपापाः पूतास्ते त्क्षणेनाभवन्नराः ॥ १६ ॥
+
+**Translation:** "Even the most sinful of mortals on earth who inhaled the fragrance of that sacrificial smoke were freed from sin and purified in that very instant."
+
+**What happens:** Even the most sinful mortals on earth who inhaled the fragrance of that sacrificial smoke were freed from sin and purified in that very instant.
+
+**Word-by-word:** *dhūma-gandhaṃ ca pāpiṣṭhāḥ* (even the most sinful) · *ye jighranti narāḥ bhuvi* (mortals on earth who inhale) · *vimukta-pāpāḥ pūtāḥ te* (freed from sin, purified) · *tat-kṣaṇena abhavan narāḥ* (they became in that very instant)
+
+**Imagery, sound & craft:** Purification travels on fragrance — grace inhaled, not earned.
+
+**The human moment:** The worst sinners are cleansed by smell alone; the smoke is a sacrament for passers-by.
+
+**Significance:** The Aśvamedha's efficacy exceeds its performers.
+
+### 1.87.17
+
+> एतस्मिन्न्तरे चैव माधवी सा तपोधना। मृगचर्मपरीताङ्गी परिधाय मृगत्वचम् ॥ १७ ॥
+
+**Translation:** "In that very interval, Mādhavī, rich in austerity—her limbs draped in deerskin, robed in the hide of the forest deer—"
+
+**What happens:** In that interval Mādhavī, rich in austerity, her limbs draped in deerskin, robed in the hide of the forest deer, appeared at the sacrifice.
+
+**Word-by-word:** *etasmin antare ca eva* (in that very interval) · *mādhavī sā tapodhanā* (Mādhavī, rich in austerity) · *mṛga-carma-parīta-aṅgī* (limbs draped in deerskin) · *paridhāya mṛga-tvacam* (robed in the hide of the forest deer)
+
+**Imagery, sound & craft:** Mādhavī enters in deerskin — ascetic dress against the priests' bright order.
+
+**The human moment:** The daughter arrives dressed as a forest-dweller at her father's rescue-site.
+
+**Significance:** Her austerity-costume signals the coming gift, not a visit.
+
+## 18–20 — Mādhavī Finds Her Father [Saṃbhavaparva]
+
+### 1.87.18
+
+> मृगैः परिचरन्ती सा मृगाहारविचेष्टिता। यज्ञवाटं मृगगणैः प्रविश्य भृशविस्मिता ॥ १८ ॥
+
+**Translation:** "moving in the company of deer and living on the fare of deer, entered the sacrificial enclosure amidst herds of deer, filled with great wonder."
+
+**What happens:** Moving among deer, living on deer fare, she entered the sacrificial enclosure amidst herds of deer, filled with great wonder.
+
+**Word-by-word:** *mṛgaiḥ paricarantī sā* (moving in the company of deer) · *mṛga-āhāra-viceṣṭitā* (living on the fare of deer) · *yajña-vāṭaṃ mṛga-gaṇaiḥ praviśya* (having entered the enclosure with herds of deer) · *bhṛśa-vismitā* (filled with great wonder)
+
+**Imagery, sound & craft:** She crosses into the rite the way deer cross — as one of the herd.
+
+**The human moment:** Wonder, not worship, brings her in; she is a wild thing astonished by fire's order.
+
+**Significance:** The forest enters the sacrifice uninvited and unafraid.
+
+### 1.87.19
+
+> आपघ्रायन्ती धूमगन्धं मृगैरेव चचार सा। यज्ञवाटमटन्ती सा पुत्रांस्तानपराजितान् ॥ १९ ॥
+
+**Translation:** "Inhaling the fragrance of the sacrificial smoke, she wandered with the deer themselves; roaming through the sacrificial ground, she beheld those unconquered sons of hers,"
+
+**What happens:** Inhaling the fragrance of the sacrificial smoke, she wandered with the deer through the sacrificial ground and beheld those unconquered sons of hers.
+
+**Word-by-word:** *āpighrāyantī dhūma-gandhaṃ* (inhaling the smoke's fragrance) · *mṛgaiḥ eva cacāra sā* (she wandered with the deer themselves) · *yajña-vāṭam aṭantī sā* (wandering the sacrificial ground) · *putrān tān aparājitān* (those unconquered sons of hers)
+
+**Imagery, sound & craft:** She breathes the purifying smoke like any sinner in v.16 — and sees her sons.
+
+**The human moment:** The mother finds her sons inside the rite; recognition ripens through the smoke.
+
+**Significance:** Smoke purified her sight before her sons appeared.
+
+### 1.87.20
+
+> प्यन्ती यज्ञमाहात्म्यं मुदं लेभे च माधवी। असंस्पृशन्तं वसुधां ययातिं नाहुषं यदा ॥ २० ॥
+
+**Translation:** "and witnessing the majesty of the sacrifice, Mādhavī was filled with joy—when suddenly she saw Yayāti, son of Nahuṣa, suspended without touching the earth."
+
+**What happens:** Witnessing the sacrifice's majesty, Mādhavī was filled with joy — when suddenly she saw Yayāti, son of Nahuṣa, suspended without touching the earth.
+
+**Word-by-word:** *…pyantī yajña-māhātmyaṃ* (beholding the sacrifice's majesty — print fragment opening) · *mudaṃ lebhe ca mādhavī* (Mādhavī obtained joy) · *yadā* (when) · *asaṃspṛśantaṃ vasudhāṃ* (not touching the earth) · *yayātiṃ nāhuṣam* (Yayāti, son of Nahuṣa)
+
+**Imagery, sound & craft:** Joy, then the sight: her father hanging in air, not touching earth — held, not fallen.
+
+**The human moment:** The floating father is seen by the daughter whose merit will ground the rescue.
+
+**Significance:** The fragment opening is authentic print; the suspended king waits for her gift.
+
+---
+
+## Story Analysis
+
+The offers continue and refine: blade-of-grass purchase (1.87.3) tries to launder pratigraha into sale; Yayāti's childhood-fear answer (1.87.4) closes that door. Śibi's episode (1.87.6–9) is the courtesy peak — praise, then refusal by name. When cash and courtesy both fail, the grandsons offer shared descent (1.87.10), and Yayāti states the rule (1.87.11). Rescue arrives not as gift but as vehicle (1.87.12–13), and the narrative flashes back to its source: the Aśvamedha smoke (1.87.14–16) and Mādhavī's arrival among the deer (1.87.17–20).
+
+## The Arc, Scene by Scene
+
+1.86 ended on refusals of Aṣṭaka's and Pratardana's worlds. 1.87 adds Vasumanas and Śibi, pushes the refusal principle to its limit (purchase, then shared descent), and pivots: five golden chariots (1.87.12–13) lead back to the Aśvamedha (1.87.14–16) and forward to Mādhavī's sight of the suspended Yayāti (1.87.20).
+
+- **1.87.1–5** — Vasumanas: question, answer, blade-of-grass offer, refusal, resignation.
+- **1.87.6–9** — Śibi: question, praise, offer, refusal by name.
+- **1.87.10–13** — Shared descent proposed and refused; five golden chariots appear.
+- **1.87.14–16** — The Aśvamedha; sixteen priests; purifying smoke.
+- **1.87.17–20** — Mādhavī enters among deer; finds her sons; sees Yayāti suspended.
+
+## Character studies
+
+**Vasumanas** — The engineer of loopholes: blade-of-grass purchase to cure pratigraha (1.87.3), then outright surrender of the worlds (1.87.5).
+**Śibi** — Praised for never disdaining supplicants (1.87.7); gives without recall (1.87.8); refused with honour (1.87.9).
+**Mādhavī** — Enters in deerskin, wild among deer, yet purified by the smoke before she sees (1.87.16–20).
+
+**Yayāti** — refuser-in-chief of vv1–13: refuses the blade-of-grass purchase, the surrender, Śibi's offer, and the shared descent — the rule-keeper every offer tests.
+**Brahmā/Svayambhū** — named originator of the Aśvamedha (v14); named, not acting, grouped here.
+
+## Themes
+
+- **The laundered gift refused:** purchase for a blade of grass still fails (1.87.3–4).
+- **Earned merit only:** strive for what I deserve (1.87.11).
+- **Grace by fragrance:** the smoke purifies passers-by (1.87.16).
+- **Rescue as vehicle:** five golden chariots, fire that lifts (1.87.13).
+
+## What Comes Next
+
+Mādhavī will speak (1.87.21–28): her sons' and her own merit will be given, the dauhitra rule pronounced, and all will ascend by the five chariots (1.87.29–40).
+
+---
+
+### Recension Note
+
+Store cells quoted verbatim in blockquotes, including print artifacts: 1.87.10 *rājaiṃl-*, 1.87.12 leading '1' in the slice dropped in the store cell; 1.87.14 store cell is the repaired whole verse (extract SK was truncated to tail lines). 1.87.20 opens mid-word in print (*…pyantī*, 'beholding', its verb-stem lost at the page edge) — an authentic print fragment, kept as it stands, not a store defect. Placard at 1.87.14 reads BORI CE 1.88.13–12, a reversed range as printed.
+
+### Pipeline Note
+
+Range 1.87.1–20 (2026-12-13, helpers/render_extract.py). Store repair landed before render: (1,87,14) truncated to tail line, restored whole-verse via helpers/fix_sanskrit.py READING (embedding nulled; arc-end re-embed).
+Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9)
+
+**Embedding-confirmed resonances:**
+- 1.87.12–13 (five golden chariots, fire-tongues) ↔ 1.202.9: five elephant-forms 'like sacred fires veiled in ashes' — the fivefold fiery apparition recurs as a vision-form.
+- 1.87.12 ↔ 1.247.38: a thousand golden chariots with bell-garlands — the golden chariot as heaven's vehicle class.
+- 1.87.3 (purchase for a blade of grass) ↔ 1.86.12: the pratigraha refusal it tries to circumvent, stated one chapter earlier.
+
+Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — Yayāti/Brahmā entries added; pending re-verification.

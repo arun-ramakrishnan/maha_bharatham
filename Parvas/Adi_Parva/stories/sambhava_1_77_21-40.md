@@ -1,0 +1,350 @@
+# Saṃbhavaparva 1.77.21–40 (Discovery in the Grove; the Hidden Sons)
+> **Chain:** [« 1.77.1–20](sambhava_1_77_1-20.md) · **1.77.21–40** · [1.77.41–60 »](sambhava_1_77_41-60.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« prev](sambhava_1_77_1-20.md) · **1.77.21–40** · [next »](sambhava_1_77_41-60.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 77, verses 21–40.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 77 ↔ BORI CE ch 78 (1.77.28 = BORI CE 1.78.14, flagged Kumbhakonam Vulgate only; 1.77.29 Kumbhakonam Vulgate only; 1.77.38 = BORI CE 1.78.17, flagged Kumbhakonam Vulgate only; 1.77.39 = BORI CE 1.78.18).
+
+## Storyline
+
+The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very long time; from that royal sage she bears three sons — Druhyu, Anu, and Pūru (1.77.21–22). In time Devayānī, sweet-smiling, goes with Yayāti to a secluded forest grove and sees godlike boys playing fearlessly (1.77.23–24). "Whose are these auspicious boys, O King, equal to sons of the gods? They seem to me just like you!" (1.77.25). Having questioned the king, she questions the boys; their nurse bids them name their twice-born father (1.77.26–27). "A ṛṣi, a Brahmin, a twice-born is our father! Śarmiṣṭhā does not speak untruth — forgive us, O Devayānī!" (1.77.28). "Of what name and lineage is your Brahmin father? Tell me truly and quickly — who is he, where does he dwell?" (1.77.29–30). The boys point with their forefingers to Yayāti himself and name Śarmiṣṭhā their mother (1.77.31). They approach the king together; he does not welcome them in Devayānī's presence (1.77.32). Weeping, they run back to Śarmiṣṭhā, who stands wordless, face downcast (1.77.33–34). The king, as if shamed, cannot reply and falls silent; Devayānī, seeing the boys' affection and understanding the truth, confronts Śarmiṣṭhā: "You told me, 'Some sage visits me!' You have been hiding King Yayāti, O proud woman! I told you before — you have committed a sin! Dependent on me, why have you done what is hateful to me? Resorted once again to that very demonic code, do you have no fear of me?" (1.77.35–38). Śarmiṣṭhā answers: "What I said — that he is a sage — is true, sweetly-smiling one! Acting in accordance with justice and dharma, I have no fear of you. When you chose your husband, at that very moment he was chosen by me as well; for by dharma, a friend's husband becomes one's own husband, fair one!" (1.77.39–40).
+
+## 1.77.21–22 — The Long Sport; Three Sons [Saṃbhavaparva]
+
+> ततस्तु नाहुषो राजा शर्मिष्ठां प्राप्य बुद्धिमान्। रेमे च सुचिरं कालं तया शर्मिष्ठया सह ॥ २१ ॥
+
+**Translation:** "Then the wise king, son of Nahuṣa, going to Śarmiṣṭhā, sported for a very long time together with Śarmiṣṭhā."
+
+**What happens:** Then the wise king, son of Nahuṣa, having reached Śarmiṣṭhā, sported for a very long time together with Śarmiṣṭhā.
+
+**Word-by-word:** *tataḥ tu nāhuṣaḥ rājā śarmiṣṭhāṃ prāpya buddhimān* (then the wise king, son of Nahuṣa, having reached Śarmiṣṭhā) · *reme ca su-ciraṃ kālaṃ tayā śarmiṣṭhayā saha* (and sported for a very long time together with Śarmiṣṭhā).
+
+**Imagery, sound & craft:** *Su-ciraṃ kālam* — "for a very long time": the years do the hiding that words once did.
+
+**The human moment:** The secret union acquires duration — a second household inside the first, invisible until the grove betrays it.
+
+**Significance:** It converts the plea of the grove (1.76) into an established, years-long fact.
+
+> तस्मादेव तु राजर्षः शर्मिष्ठा वार्षपर्वणी। द्रु्यं चानुं च पूरुं च त्रीन्कुमारानजीजनत् ॥ २२ ॥
+
+**Translation:** "From that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan, gave birth to three sons—Druhyu, Anu, and Pūru."
+
+**What happens:** From that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan, bore three sons: Druhyu, Anu, and Pūru.
+
+**Word-by-word:** *tasmād eva tu rājarṣeḥ śarmiṣṭhā vārṣaparvaṇī* (from that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan) · *druhyuṃ ca anuṃ ca pūruṃ ca trīn kumārān ajījanat* (bore three sons: Druhyu, Anu, and Pūru).
+
+**Imagery, sound & craft:** The triple *ca … ca … ca* rolls the names out like a genealogy being founded in one breath.
+
+**The human moment:** Three boys enter the world under cover of a "sage's" visits — their names will one day map a lineage.
+
+**Significance:** It stocks the grove with the evidence Devayānī is about to read.
+
+## 1.77.23–26 — The Grove; Godlike Boys; Whose? [Saṃbhavaparva]
+
+> ततः काले तु कस्मिंश्चिद्देवयानी शुचिस्मिता। ययातिसहिता राजञ्चगाम रहितं वनम् ॥ २३ ॥
+
+**Translation:** "Then, after some time, sweet-smiling Devayānī went together with Yayāti to a secluded forest grove, O King."
+
+**What happens:** Then at some time Devayānī, sweet-smiling, together with Yayāti, went to a secluded forest grove, O King.
+
+**Word-by-word:** *tataḥ kāle tu kasmiṃścit devayānī śuci-smitā* (then at some time Devayānī, sweet-smiling) · *yayāti-sahitā rājan jagāma rahitaṃ vanam* (together with Yayāti, O King, went to a secluded forest).
+
+**Imagery, sound & craft:** *Śuci-smitā*, pure-smiling, walks unsuspecting into the scene of her own displacement.
+
+**The human moment:** A queenly outing — the grove outing that will undo the household's fiction.
+
+**Significance:** It restages the Aśoka grove of 1.76 as a court of discovery.
+
+> ददर्श च तदा तत्र कुमारान्देवरूपिणः। क्रीडमानान्सुविश्रब्धान्विस्मिता चेदमब्रवीत् ॥ २४ ॥
+
+**Translation:** "There she beheld boys of godlike form playing fearlessly in complete trust, and filled with wonder she spoke these words:"
+
+**What happens:** And she saw there then god-formed boys playing, utterly fearless; filled with wonder, she spoke these words.
+
+**Word-by-word:** *dadarśa ca tadā tatra kumārān deva-rūpiṇaḥ* (and saw there then boys of godlike form) · *krīḍamānān su-viśrabdhān vismitā ca idam abravīt* (playing fearlessly; filled with wonder, she spoke these words).
+
+**Imagery, sound & craft:** *Deva-rūpiṇaḥ* — god-formed: the boys' beauty is the first accusation, before any word is exchanged.
+
+**The human moment:** Wonder first, suspicion second: she sees her husband's face before she knows it.
+
+**Significance:** It makes the boys' bodies the proof that speech will only confirm.
+
+> कस्यैते दारका राजन्देवपुत्रोपमाः शुभाः। वर्चसा रूपतश्चैव सदृशा मे मतास्तव ॥ २५ ॥
+
+**Translation:** "Devayānī said: “Whose are these auspicious boys, O King, equal to sons of the gods? In luster and in beauty they seem to me just like you!”"
+
+**What happens:** "Whose are these auspicious boys, O King, equal to sons of the gods? In luster and in beauty they seem to me like you!"
+
+**Word-by-word:** *kasya ete dārakāḥ rājan deva-putropamāḥ śubhāḥ* (whose are these auspicious boys, O King, equal to sons of the gods?) · *varcasā rūpataḥ ca eva sadṛśāḥ me mataḥ tava* (in luster and in beauty they seem to me like you).
+
+**Imagery, sound & craft:** *Varcasā rūpataḥ* — luster and form, the two visible signatures of paternity, are named in order.
+
+**The human moment:** She asks the king as if he were a bystander, letting resemblance do the accusing.
+
+**Significance:** It turns a compliment about beauty into a question of ownership.
+
+> एवं पृषट्टा तु राजानं कुमारान्पर्यपृच्छत ॥ २६ ॥
+
+**Translation:** "Vaiśampāyana said: Having thus questioned the king, she proceeded to question the boys."
+
+**What happens:** Having thus questioned the king, she then questioned the boys.
+
+**Word-by-word:** *evaṃ pṛṣṭvā tu rājānaṃ kumārān paryapṛcchata* (having thus questioned the king, she questioned the boys).
+
+**Imagery, sound & craft:** The single half-verse pivots the interrogation from the silent adult to the children.
+
+**The human moment:** The king says nothing; she turns to the boys, who cannot dissemble.
+
+**Significance:** It moves the inquiry from courtly indirection to direct testimony.
+
+## 1.77.27–30 — Nurse's Prompt; Twice-born Father; Name and Lineage? [Saṃbhavaparva]
+
+> तस्मिन्काले तु तच्छुत्वा धात्री तेषां वचोऽब्रवीत्। किं न ब्रूत कुमारा वः पितरं वै द्विजर्षभम् ॥ २७ ॥
+
+**Translation:** "Hearing that at that moment, their nurse spoke these words: “Why do you not name your father, O boys, that foremost of twice-born sages?”"
+
+**What happens:** Hearing that at that moment, their nurse spoke these words: "Why do you not name your father, O boys, that foremost of twice-born?"
+
+**Word-by-word:** *tasmin kāle tu tat śrutvā dhatrī teṣāṃ vacaḥ abravīt* (at that moment, having heard that, their nurse spoke these words) · *kiṃ na brūta kumārāḥ vaḥ pitaraṃ vai dvija-ṛṣabham* (why do you not name your father, O boys, that foremost of twice-born?).
+
+**Imagery, sound & craft:** The nurse's prompt speaks the household's standing cover-story aloud — *dvija-ṛṣabha*, bull of the twice-born.
+
+**The human moment:** A servant supplies the line the children were raised on; the fiction is now spoken where the king must hear it.
+
+**Significance:** It voices the official identity under which the boys have been raised.
+
+> ऋषिश्च ब्राह्मणश्चैव द्विजातिश्चैव नः पिता। शर्मिष्ठा नानृतं ब्रूते देवयानि क्षमस्व नः ॥ २८ ॥
+
+**Translation:** "The boys said: “A ṛṣi, a Brahmin, a twice-born is our father! Śarmiṣṭhā does not speak an untruth—forgive us, O Devayānī!”"
+
+**What happens:** "A ṛṣi and a Brahmin and a twice-born is our father. Śarmiṣṭhā does not speak untruth. Forgive us, O Devayānī!"
+
+**Word-by-word:** *ṛṣiḥ ca brāhmaṇaḥ ca eva dvijātaḥ ca eva naḥ pitā* (a ṛṣi and a Brahmin and a twice-born is our father) · *śarmiṣṭhā na anṛtaṃ brūte devayāni kṣamasva naḥ* (Śarmiṣṭhā does not speak untruth; forgive us, O Devayānī).
+
+**Imagery, sound & craft:** Three synonyms for one man — *ṛṣi, brāhmaṇa, dvijāti* — tripling a title that fits the king only by code.
+
+**The human moment:** Children recite their cover-story faithfully and beg pardon in the same breath: innocence carrying the lie.
+
+**Significance:** It states the "sage" fiction in the boys' own mouths, where it can no longer hold.
+
+> किंनामधेयगोत्रो वः पुत्रका ब्राह्मणः पिता। १ प्रब्रूत तत्त्वतः क्षिप्रं कश्चासौ क्व च वर्तते ॥ २९ ॥
+
+**Translation:** "Devayānī said: “Of what name and lineage is your Brahmin father, my little sons? Tell me truly and quickly— who is he, and where does he dwell?”"
+
+**What happens:** "Of what name and lineage, my little sons, is your Brahmin father? Tell [me] truly and quickly: who is he, and where does he dwell?"
+
+**Word-by-word:** *kiṃ-nāma-dheya-gotraḥ vaḥ putrakāḥ brāhmaṇaḥ pitā* (of what name and lineage, my little sons, is your Brahmin father?) · *prabhrūta tattvataḥ kṣipraṃ kaḥ ca asau kva ca vartate* (tell truly and quickly: who is he, and where does he dwell?).
+
+**Imagery, sound & craft:** *Nāma-dheya-gotra* — name and gotra: she demands the two identifiers a Brahmin father must have and this one cannot produce.
+
+**The human moment:** "Putrakāḥ," little sons — maternal address sharpening an interrogation.
+
+**Significance:** It forces the anonymity of the "sage" to specify itself, and fail.
+
+> प्रब्रुत मे यथा तथ्यं श्रोतुमिच्छामि तं ह्यहम्। एवमुक्ताः कुमारास्ते देवयान्या सुमध्यया ॥ ३० ॥
+
+**Translation:** "“Tell me according to the truth, for I wish to hear of him.” Thus addressed by slender-waisted Devayānī, those boys—"
+
+**What happens:** "Tell me according to the truth, for I wish to hear of him." Thus addressed by slender-waisted Devayānī, those boys —
+
+**Word-by-word:** *prabhrūta me yathā tathyaṃ śrotum icchāmi taṃ hi aham* (tell me according to the truth, for I wish to hear of him) · *evam uktāḥ kumārāḥ te devayānyā su-madhyayā* (thus addressed, those boys by slender-waisted Devayānī).
+
+**Imagery, sound & craft:** The verse breaks mid-sentence — *uktāḥ kumārāḥ te*, "those boys, addressed…" — enjambment as held breath.
+
+**The human moment:** The question is repeated softly; the boys must now act, not speak.
+
+**Significance:** It suspends the sentence at the pointing finger of the next verse.
+
+## 1.77.31–35 — Finger Points; Mother Named; Unwelcomed [Saṃbhavaparva]
+
+> तेऽदर्शयन्प्रदेशिन्या तमेव नृपसत्तमम्। शर्मिष्ठां मातरं चैव तथाऽऽचख्युश्च दारकाः ॥ ३१ ॥
+
+**Translation:** "Those boys pointed with their forefingers to that very best of kings, and named Śarmiṣṭhā as their mother."
+
+**What happens:** They pointed with their forefingers to that very best of kings, and they named Śarmiṣṭhā as mother too.
+
+**Word-by-word:** *te adarśayan pradeśinyā tam eva nṛpa-sattamam* (they pointed with their forefingers to that very best of kings) · *śarmiṣṭhāṃ mātaraṃ ca eva tathā ācakhyuḥ ca dārakāḥ* (and named Śarmiṣṭhā as mother too, the boys).
+
+**Imagery, sound & craft:** *Pradeśinyā* — with the forefingers: the gesture names both father and fact in one motion.
+
+**The human moment:** Children answer a genealogy question with a pointing hand — the clearest testimony in the grove.
+
+**Significance:** It converts resemblance into identification: the king is the father, named.
+
+> इत्युक्त्वा सहितास्ते तु राजानमुपचक्रमुः। नाभ्यनन्दत ता्राजा देवयान्यास्तदान्तिके ॥ ३२ ॥
+
+**Translation:** "Vaiśampāyana said: Having spoken thus, all together they approached the king; but the king did not welcome them there in Devayānī’s presence."
+
+**What happens:** Having spoken thus, all together they approached the king; the king did not welcome them then in Devayānī's presence.
+
+**Word-by-word:** *ity uktvā sahitāḥ te tu rājānam upacakramuḥ* (having spoken thus, all together they approached the king) · *na abhyanandata tān rājā devayānyāḥ tadā antike* (the king did not welcome them then in Devayānī's presence).
+
+**Imagery, sound & craft:** *Na abhyanandata* — he did not welcome: the withheld greeting is the verdict the boys came for.
+
+**The human moment:** Sons run to a father who cannot afford to acknowledge them — the refusal is the confession.
+
+**Significance:** It lets the king's body answer where his tongue will not.
+
+> रुदन्तस्तेऽथ शर्मिष्ठामभ्युर्बालकास्ततः। अविब्रुवन्ती किंचिद्च राजानं चारुलोचना ॥ ३३ ॥
+
+**Translation:** "Weeping, those little boys then ran back to Śarmiṣṭhā. Speaking not a single word to the king, that fair-eyed lady [Śarmiṣṭhā]"
+
+**What happens:** Weeping, those boys then ran back to Śarmiṣṭhā; saying nothing at all to the king, the fair-eyed lady —
+
+**Word-by-word:** *rudantaḥ te atha śarmiṣṭhām abhyuḥ bālakāḥ tataḥ* (weeping, those boys then ran back to Śarmiṣṭhā) · *a-vibruvantī kiṃcit ca rājānaṃ cāru-locanā* (saying nothing at all to the king, the fair-eyed lady).
+
+**Imagery, sound & craft:** Two withholdings mirror each other: the children weep, the mother says nothing.
+
+**The human moment:** Śarmiṣṭhā's silence before the king is dignity and guilt in one posture.
+
+**Significance:** It shifts the scene from the boys' exposure to the women's confrontation.
+
+> नातिदूराच्च राजानं सा चातिष्ठदवाङ्गुखी। श्रुत्वा तेषां तु बालानां सत्रीड इव पार्थिवः ॥ ३४ ॥
+
+**Translation:** "stood not far from the king with her face cast down. Hearing the words of those boys, the king stood as if overcome with shame,"
+
+**What happens:** And she stood not far from the king, her face cast down; having heard the words of those boys, the king, as if overcome with shame —
+
+**Word-by-word:** *na-ati-dūrāt ca rājānaṃ sā ca ātiṣṭhat avāṅ-mukhī* (and she stood not far from the king, face-downcast) · *śrutvā teṣāṃ tu bālānāṃ sa-trīḍaḥ iva pārthivaḥ* (having heard the words of those boys, the king as if overcome with shame).
+
+**Imagery, sound & craft:** *Avāṅ-mukhī* — face cast down: the posture of the caught, held at a measured distance.
+
+**The human moment:** Both adults arrange their bodies for an audience neither can address.
+
+**Significance:** It stages shame as geography — near, but not facing.
+
+> १ प्रतिवक्तुमशक्तोऽभूतूष्णींभूतोऽभवन्नूपः। दष्ट्ा तु तेषां बालानां प्रणयं पार्थिवं प्रति ॥ ३५ ॥
+
+**Translation:** "unable to reply, and became completely silent. Seeing, however, the affection of those boys toward the king—"
+
+**What happens:** Unable to reply, he became silent; but having seen those boys' affection toward the king —
+
+**Word-by-word:** *prativaktum a-śaktaḥ abhūt tūṣṇīṃ-bhūtaḥ abhavat nṛpaḥ* (unable to reply, he became silent, the king) · *dṛṣṭvā tu teṣāṃ bālānāṃ praṇayaṃ pārthivaṃ prati* (but having seen those boys' affection toward the king).
+
+**Imagery, sound & craft:** *Tūṣṇīṃ-bhūtaḥ* — become silent: the king who granted everything has no grant to make here.
+
+**The human moment:** The boys' love for the father who refused them is what finally moves the queen to speak.
+
+**Significance:** It hands the scene's speech-roles over: silence above, truth below.
+
+## 1.77.36–40 — Truth Understood; the Hidden King; the Defence [Saṃbhavaparva]
+
+> बुद्धा तु तत्त्वतो देवी शर्मिष्ठामिदमब्रवीत्। अभ्यागच्छति मां कश्चिदषिरित्येवमब्रवीः ॥ ३६ ॥
+
+**Translation:** "and having understood the truth of the matter, the queen spoke thus to Śarmiṣṭhā: “You told me, ‘Some sage visits me!’"
+
+**What happens:** But having understood the truth, the queen spoke thus to Śarmiṣṭhā: "You spoke thus: 'Some sage comes to me.'"
+
+**Word-by-word:** *buddhvā tu tattvataḥ devī śarmiṣṭhām idam abravīt* (but having understood the truth, the queen spoke thus to Śarmiṣṭhā) · *abhyāgacchati māṃ kaścit ṛṣiḥ ity evam abravīḥ* ("some sage comes to me" — thus you spoke).
+
+**Imagery, sound & craft:** *Tattvataḥ* — in truth: the cover-word *ṛṣi* is now quoted back as evidence.
+
+**The human moment:** Devayānī prosecutes by quotation: rehearsing the lie lets the truth convict itself.
+
+**Significance:** It names the deception in the deceiver's own vocabulary.
+
+> ययातिमेवं राजानं त्वं गोपायसि भामिनि। पूर्वमेव मया प्रोक्तं त्वया तु वृजिनं कृतम् ॥ ३७ ॥
+
+**Translation:** "Thus you have been hiding King Yayāti, O proud woman! Even before, I told you—you have committed a sin!"
+
+**What happens:** "Thus you have been hiding King Yayāti, O radiant one! Even before, it was said by me: by you a sin has been committed."
+
+**Word-by-word:** *yayātim evaṃ rājānaṃ tvaṃ gopāyasi bhāmini* (thus you have been hiding King Yayāti, O radiant one!) · *pūrvam eva mayā proktaṃ tvayā tu vṛjinaṃ kṛtam* (even before it was told by me: by you a sin was committed).
+
+**Imagery, sound & craft:** *Gopāyasi* — you have been hiding, guarding: the verb makes the secret a kept possession.
+
+**The human moment:** The accusation lands on the hiding, not the act — the breach of trust is the charge.
+
+**Significance:** It reframes adultery-with-the-king as concealment from the mistress.
+
+> मदधीना सती कस्मादकार्षीर्विप्रियं मम। तमेवाऽऽसुरधर्मं त्वमास्थिता न बिभेषि मे ॥ ३८ ॥
+
+**Translation:** "Being dependent on me, why have you done what is hateful to me? Resorted once again to that very demonic code, do you have no fear of me?”"
+
+**What happens:** "Being dependent on me, why have you done what is hateful to me? Having resorted to that very demonic code, do you have no fear of me?"
+
+**Word-by-word:** *mad-adhīnā satī kasmāt akārṣīḥ vipriyaṃ mama* (being dependent on me, why have you done what is hateful to me?) · *tam eva āsura-dharmaṃ tvam āsthitā na bibheṣi me* (having resorted to that very demonic code, do you have no fear of me?).
+
+**Imagery, sound & craft:** *Mad-adhīnā* — under-me-dependent: one compound carries the whole settlement's hierarchy.
+
+**The human moment:** Fearlessness is the insult: the dependent has acted as if no mistress existed.
+
+**Significance:** It invokes the 1.75 settlement's terms as the law broken.
+
+> यदुक्तमृषिरित्येव तत्सत्यं चारुहासिनि। न्यायतो धर्मतश्चैव चरन्ती न बिभेमि ते ॥ ३९ ॥
+
+**Translation:** "Śarmiṣṭhā said: “What I said—that he is a sage—is indeed true, O sweetly smiling one! Acting in accordance with justice and dharma, I have no fear of you."
+
+**What happens:** Śarmiṣṭhā said: "What was said — 'a sage' — that is indeed true, O sweet-smiling one! Acting by justice and by dharma, I do not fear you."
+
+**Word-by-word:** *yat uktam ṛṣiḥ ity eva tat satyaṃ cāru-hāsini* (what was said, "a sage" — that is indeed true, O sweetly-smiling one!) · *nyāyataḥ dharmataḥ ca eva carantī na bibhemi te* (acting by justice and by dharma, I do not fear you).
+
+**Imagery, sound & craft:** *Cāru-hāsinī* answers *bhāminī*: courtesy titles exchanged like drawn blades returned to sheaths.
+
+**The human moment:** She does not deny the visit; she reclassifies the visitor — a *rājarṣi*, a royal sage, is true on both readings.
+
+**Significance:** It meets the charge of lying with a plea of literal truth.
+
+> यदा त्वया वृतो भर्ता वृत एव तदा मया। सखीभर्ता हि धर्मेण भर्ता भवति शोभने ॥ ४० ॥
+
+**Translation:** "When you chose your husband, at that very moment he was chosen by me as well; for by dharma, a friend’s husband becomes one’s own husband, O fair one!”"
+
+**What happens:** "When a husband was chosen by you, at that very time he was chosen by me too. For by dharma, a friend's husband becomes one's own husband, O fair one!"
+
+**Word-by-word:** *yadā tvayā vṛtaḥ bhartā vṛtaḥ eva tadā mayā* (when a husband was chosen by you, at that very time [he was] chosen by me too) · *sakhī-bhartā hi dharmeṇa bhartā bhavati śobhane* (for by dharma, a friend's husband becomes one's own husband, O fair one).
+
+**Imagery, sound & craft:** *Sakhī-bhartā* — the friend's-husband compound: kinship arithmetic compressed into one word of claim.
+
+**The human moment:** The maid answers the mistress with the mistress's own precedent — choice is contagious among friends.
+
+**Significance:** It grounds a second marriage in the first one's act, by dharma itself.
+
+---
+
+## Story Analysis
+
+The grove outing exposes what the settlement of 1.75 was built to conceal. For a very long time the wise son of Nahuṣa has sported with Śarmiṣṭhā, and she has borne him three sons — Druhyu, Anu, and Pūru (1.77.21–22). Devayānī, going with the king to a secluded grove, sees godlike boys at play and asks whose they are, remarking that in luster and beauty they seem just like him (1.77.23–25). The king says nothing. The boys, prompted by their nurse, recite the household fiction: a ṛṣi, a Brahmin, a twice-born is their father, and Śarmiṣṭhā does not speak untruth (1.77.27–28). Pressed for name, lineage, identity, and dwelling, the boys point with their forefingers to Yayāti and name Śarmiṣṭhā as mother (1.77.29–31). The king does not welcome them in Devayānī's presence; weeping, they run back to their mother, who stands wordless and face-downcast, while the king stands silent, unable to reply (1.77.32–35). Devayānī, understanding the truth and seeing the boys' affection for the king, prosecutes by quotation — "some sage visits me" — and charges concealment, sin, and fearless dependence (1.77.36–38). Śarmiṣṭhā answers without denial: the sage-statement was true; she acted by justice and dharma; when Devayānī chose her husband, she chose him too, for by dharma a friend's husband becomes one's own (1.77.39–40).
+
+## The Arc, Scene by Scene
+
+1. **1.77.21–22** — Long hidden sport; three sons born: Druhyu, Anu, Pūru.
+2. **1.77.23–26** — Grove visit; godlike boys seen; the king questioned, then the boys.
+3. **1.77.27–30** — Nurse's prompt; "twice-born father"; name-and-gotra demanded.
+4. **1.77.31–35** — Forefinger points to the king; mother named; unwelcoming; weeping return; silence.
+5. **1.77.36–40** — Devayānī's prosecution by quotation; Śarmiṣṭhā's dharma-defence.
+
+## Character studies
+
+- **Yayāti** — wise sporter turned silent defendant: grants everything in private, welcomes nothing in public (1.77.21, 32, 35).
+- **Devayānī** — sweet-smiling wife → investigator → prosecutor: wonder, question, quotation, charge (1.77.23–25, 36–38).
+- **Śarmiṣṭhā** — hidden mother → wordless shame-bearer → jurist of the friend's-husband doctrine (1.77.22, 33–34, 39–40).
+- **The boys** — godlike, fearless, affectionate: their pointing finger is the chapter's verdict (1.77.24, 31).
+
+## Themes
+
+- **Resemblance testifies** — luster and form identify the father before words do (1.77.25, 31).
+- **The cover-word indicts** — "sage" quoted back becomes the evidence (1.77.28, 36).
+- **Choice is contagious among friends** — *sakhī-bhartā* by dharma (1.77.40).
+
+## What Comes Next
+
+Śarmiṣṭhā's defence stands unanswered by the king: verses 41–60 continue her argument — the royal sage is more venerable than Devayānī herself — until Devayānī abandons the grove, casts off her ornaments, and carries the complaint to her father Kāvya.
+
+---
+
+### Recension Note
+
+KM ch 77 ↔ BORI CE ch 78 (1.77.28 = BORI CE 1.78.14; 1.77.38 = BORI CE 1.78.17; 1.77.39 = BORI CE 1.78.18; 1.77.28–29, 38 flagged Kumbhakonam Vulgate only in the extract). Store print artifacts quoted verbatim (1.77.26 *पृषट्टा*; 1.77.29 *१*; 1.77.32 *ता्राजा*; 1.77.33 *अविब्रुवन्ती*, *किंचिद्च*; 1.77.35 *१*, *दष्ट्ा*, *अभूतूष्णींभूतोऽभवन्नूपः*). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.77.21–40)
+
+missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[] — gaps: none. Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.77.40 ↔ 1.76.28** — the friend's-husband doctrine, first argued to the king in the grove, redeployed against the friend herself (sana_query).
+- **1.77.40 ↔ 1.77.39** (within-file) — literal truth ("a sage") collects into the dharma-claim that a friend's husband is one's own.
+- **1.77.25 ↔ 1.77.31** (within-file) — resemblance asked as a question returns as a pointing finger for an answer.

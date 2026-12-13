@@ -1,0 +1,125 @@
+# Saṃbhavaparva 1.79.41–44 (The Kingdom to Pūru; Forest Austerity; the Lineages of the Five Sons)
+> **Chain:** [« 1.79.21–40](sambhava_1_79_21-40.md) · **1.79.41–44** · [1.80.1–19 »](sambhava_1_80_1-19.md) · thread: Saṃbhavaparva
+
+> **Chain:** [« 1.79.21–40](sambhava_1_79_21-40.md) · **1.79.41–44** · [next »](sambhava_1_80_1-19.md) · thread: Saṃbhavaparva
+
+> **Source:** Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 79, verses 41–44.
+> **Sanskrit:** store cells quoted verbatim (print artifacts kept).
+> **English:** md-spread full translation via `helpers/render_extract.py` (2026-12-13); gloss parentheticals stripped.
+> **BORI CE apparatus:** KM ch 79 ↔ BORI CE ch 80; no BORI CE divergence placards in this range.
+
+## Storyline
+
+The settlement is enacted: having bestowed the kingdom on Pūru, the king, consecrated for forest life, departs from the city together with Brāhmaṇas and ascetics (1.79.41). Accompanied by Devayānī and Śarmiṣṭhā, O Bhārata, he performs supreme austerity in the forest together with his wives (1.79.42). The rejected sons become peoples: from Yadu sprang the Yādavas, from Turvasu are reckoned the Yavanas, the sons of Druhyu are the Bhojas, and from Anu came the Mleccha tribes (1.79.43). From Pūru, by contrast, sprang the Paurava lineage, in which you have been born, O lord of earth — self-controlled, to rule this kingdom for a thousand years (1.79.44).
+
+## 1.79.41–42 — The Kingdom Bestowed; the Forest Austerity with Both Wives [Saṃbhavaparva]
+
+> दत्वा च पूरवे राज्यं वनवासाय दीक्षितः। पुरात्स निर्ययौं राजा ब्राह्माणैस्तापसैः सह ॥ ४१ ॥
+
+**Translation:** "Having bestowed the kingdom upon Pūru, that king, consecrated for forest life, departed from the city together with Brāhmaṇas and ascetics."
+
+**What happens:** Having given the kingdom to Pūru, the king — initiated for forest-dwelling — went out from the city with Brāhmaṇas and ascetics.
+
+**Word-by-word:** *dattvā ca pūrave rājyaṃ vana-vāsāya dīkṣitaḥ* (having bestowed the kingdom upon Pūru, consecrated for forest life) · *purāt saḥ niryayau rājā brāhmaṇaiḥ tāpasaiḥ saha* (that king departed from the city together with Brāhmaṇas and ascetics).
+
+**Imagery, sound & craft:** *Vana-vāsāya dīkṣitaḥ* — consecrated as for a rite, but the rite is departure: the forest life is entered with sacrificial formalities reversed.
+
+**The human moment:** He leaves accompanied, not slinking away: Brāhmaṇas and ascetics go out with him, turning abdication into a witnessed religious act.
+
+**Significance:** It converts the disputed succession of verses 21–40 into accomplished fact — Pūru reigns, Yayāti is a forest-dweller.
+
+> देवयान्या च सहितः शर्मिष्ठया च भारत। अकरोत्स वने राजा सभार्यस्तप उत्तमम् ॥ ४२ ॥
+
+**Translation:** "Accompanied by Devayānī and Śarmiṣṭhā, O Bhārata, the king performed supreme austerity in the forest together with his wives."
+
+**What happens:** Accompanied by Devayānī and by Śarmiṣṭhā, O Bhārata, the king in the forest, together with his wives, performed supreme austerity.
+
+**Word-by-word:** *devayānyā ca sahitaḥ śarmiṣṭhayā ca bhārata* (accompanied by Devayānī and by Śarmiṣṭhā, O Bhārata) · *akarot saḥ vane rājā sa-bhāryaḥ tapaḥ uttamam* (that king in the forest, together with his wives, performed supreme austerity).
+
+**Imagery, sound & craft:** *Sa-bhāryaḥ* — "with his wives" — lands as the verse's quiet resolution: the two rival wives of the whole adhyāya-sequence walk the same forest path.
+
+**The human moment:** Both women accompany him into his penance; the household that fought over precedence departs as one household.
+
+**Significance:** It closes the Devayānī–Śarmiṣṭhā rivalry in shared austerity, neither wife dismissed in the other's favour.
+
+## 1.79.43–44 — The Five Lineages; the Paurava Promise [Saṃbhavaparva]
+
+> यदोस्तु यादवा जातास्तुर्वसोर्यवनाः स्मृताः। द्रुह्मोः सुतास्तु वै भोजा अनोस्तु म्लेच्छजातयः ॥ ४३ ॥
+
+**Translation:** "From Yadu sprang the Yādavas; from Turvasu are reckoned the Yavanas; the sons of Druhyu are the Bhojas; and from Anu came the Mleccha tribes."
+
+**What happens:** From Yadu, the Yādavas were born; from Turvasu, the Yavanas are reckoned; Druhyu's sons indeed are the Bhojas; from Anu, the Mleccha tribes.
+
+**Word-by-word:** *yados tu yādavāḥ jātāḥ turvasoḥ yavanāḥ smṛtāḥ* (from Yadu the Yādavas sprang; from Turvasu the Yavanas are reckoned) · *druhmos sutāḥ tu vai bhojāḥ anos tu mleccha-jātayaḥ* (Druhyu's sons indeed the Bhojas; from Anu the Mleccha tribes, as printed).
+
+**Imagery, sound & craft:** The verse is a bare genealogical drumbeat — name, name, name, name — four parallel ablatives mapping merit refused onto peoples henceforth peripheral.
+
+**The human moment:** The sons who would not take the old man's youth are not cursed out of existence; they are placed, given peoples and borders, at the edge of the story.
+
+**Significance:** It converts the succession quarrel into sacred geography: the epic's known peoples are assigned their ancestry in five breaths.
+
+> पूरोस्तु पौरवो वंशो यत्र जातोऽसि पार्थिव। इदं वर्षसहस्राणि राज्यं कारयितुं वशी ॥ ४४ ॥
+
+**Translation:** "From Pūru sprang the Paurava lineage, in which you have been born, O lord of earth, self-controlled, to rule this kingdom for a thousand years."
+
+**What happens:** From Pūru, the Paurava lineage, in which you are born, O lord of earth; self-controlled, to cause this kingdom to be ruled for a thousand years.
+
+**Word-by-word:** *puros tu paura-vo vaṃśaḥ yatra jātaḥ asi pārthiva* (from Pūru the Paurava lineage, in which you have been born, O lord of earth) · *idaṃ varṣa-sahasrāṇi rājyaṃ kārayituṃ vaśī* (self-controlled, to rule this kingdom for a thousand years).
+
+**Imagery, sound & craft:** *Varṣa-sahasrāṇi* — thousands of years — stretches the verse's close from a farewell into a charter: the listener's own kingship is the proof of the tale.
+
+**The human moment:** The narrator turns from the departing king to the listening king — "in which you have been born" — and the old succession story lands in the present court.
+
+**Significance:** It makes the Paurava line the inheriting line by definition, and addresses its thousand-year mandate to Janamejaya himself.
+
+---
+
+## Story Analysis
+
+The last four verses of adhyāya 79 do in miniature what the whole Yayāti cycle has been building toward: order restored by placement. First the kingdom is given — *dattvā ca pūrave rājyam* — and the giving is immediately re-framed as a consecration for its opposite, *vana-vāsāya dīkṣitaḥ*, initiated for forest life; the man who could not stop desiring now departs with sacrificial formality, Brāhmaṇas and ascetics at his side (1.79.41). That both wives go with him, *devayānyā ca sahitaḥ śarmiṣṭhayā ca* and *sa-bhāryaḥ*, is the narrative's quiet verdict on the long quarrel: the settlement of 1.75 held, in the end, as a shared austerity rather than a dismissal, and the phrase "together with his wives" (*sabhāryaḥ*) performs a domestic peace that no curse could produce.
+
+Then the verse turns genealogical, and the turn is the point. The four elder sons, stationed at the borders in the verse before this range, are now named as peoples — Yādavas from Yadu, Yavanas from Turvasu, Bhojas from Druhyu, Mleccha tribes from Anu (1.79.43) — a compressed ethnography that explains the map of the epic's world as the consequence of one refused exchange of youth. Against that centrifugal list stands the single centripetal line: from Pūru the Paurava lineage, "in which you have been born," charged to rule "for a thousand years" (1.79.44). The addressee — lord of earth, self-controlled, the Bhārata of the frame — collapses past and present: Janamejaya's own throne is the thousand-year fruit of the youngest son's obedience, and Yayāti's forest austerity (1.79.42) is what buys the line its time.
+
+## The Arc, Scene by Scene
+
+1. **1.79.41** — The king bestows the kingdom on Pūru, consecrated for forest life, and departs the city with Brāhmaṇas and ascetics.
+2. **1.79.42** — Accompanied by Devayānī and Śarmiṣṭhā alike, he performs supreme austerity in the forest with his wives.
+3. **1.79.43** — From Yadu the Yādavas, from Turvasu the Yavanas, from Druhyu the Bhojas, from Anu the Mleccha tribes.
+4. **1.79.44** — From Pūru the Paurava lineage, in which the listening king was born, to rule a thousand years.
+
+## Character studies
+
+- **Yayāti** — the giver who finally gives away: kingdom bestowed, forest life consecrated, supreme austerity undertaken with both wives (1.79.41–42).
+- **Pūru** — present only as recipient and ancestor: the kingdom is his, and from him the Paurava lineage springs (1.79.41, 44).
+
+- **Devayānī** — accompanies him in austerity at v42, with his wives — the narrative's quiet verdict on the long quarrel.
+- **Śarmiṣṭhā** — likewise accompanies at v42 ("his wives").
+- **Yadu, Turvasu, Druhyu and Anu as peoples** — named progenitors at v43 whose lines carry the placements; grouped here.
+
+## Themes
+
+- **Placement as settlement** — borders for the elder sons, the throne for Pūru, the forest for the father: every figure is put where the quarrel can no longer move him (1.79.41–44).
+- **Genealogy as consequence** — peoples are derived from the refused and accepted exchanges of youth; ancestry carries the moral of the succession (1.79.43–44).
+- **The listener implicated** — "in which you have been born" makes Janamejaya's kingship the living end of Yayāti's renunciation (1.79.44).
+
+## What Comes Next
+
+Adhyāya 80 retells the departure from Vaiśampāyana's side and pushes beyond it: Yayāti, having consecrated Pūru, becomes a forest sage, dwells long on fruits and roots, rises to heaven — and is cast down again by Śakra after no very long time (1.80.1–5). Janamejaya asks how, having reached the gods' abode, he fell, and by what deed, met in assembly with Vasumanas, Aṣṭaka, Pratardana and Śibi, he regained heaven (1.80.5–9); Vaiśampāyana promises the later story, sacred in heaven and on earth, and destroyer of all sins (1.80.12).
+
+---
+
+### Recension Note
+
+KM ch 79 ↔ BORI CE ch 80: no BORI CE divergence placards in this range. Store print artifacts quoted verbatim (1.79.43 *द्रुह्मोः* as printed). Not corrected.
+
+### Pipeline Note (2026-12-13, helpers/render_extract.py, range 1.79.41–44)
+
+missing_sk=[41] is a slice-marker gap only; store cells are complete and are quoted here. missing_en=[] missing_sk=[41] mismatch_vs_store=[] gloss_mismatch=[] Preflight: parva 1 at/under baseline (null=30 fragment=29 multi_marker=0 dup_groups=9).
+
+**Embedding-confirmed resonances:**
+
+- **1.79.43 ↔ 1.63.8** — "from Yadu came the Yādavas, and from Pūru the Pauravas": the same five-son genealogy stated earlier in compact form (sana_query).
+- **1.79.42 ↔ 1.63.6** — "Yayāti had two wives: Devayānī … and Śarmiṣṭhā": the paired wives who depart together here are introduced as a pair there (sana_query).
+- **1.79.44 ↔ 1.1.60** — "from them sprang this lineage of the Kurus … and those of the Yadus and of Bharata": the Paurava line's thousand-year mandate echoes the epic's opening lineage claim (sana_query).
+
+Bulk judge (2026-12-13, §8.2): FAIL (character coverage) — wives + four-sons entries added; pending re-verification.
