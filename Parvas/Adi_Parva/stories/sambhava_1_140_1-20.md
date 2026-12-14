@@ -20,7 +20,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** Janamejaya said: "Of-Kṛpa too to-me, O Brahmin, origin to-tell thou-oughtest; reed-clump-from how was-born, how or weapons obtained?"
 
-**Word-by-word:** *janamejayaḥ uvāca* (Janamejaya said) · *kṛpasya api mama brahman sambhavaṃ vaktum arhasi* (you ought also to tell me, O Brahmin, of Kṛpa's origin) · *śara-stambāt kathaṃ jajñe kathaṃ vā astrāṇy avāptavān* (how he was born from a clump of reeds and how he acquired his divine weapons)
+**Word-by-word:** कृपस्य (gen. sg. m. — of Kṛpa) · अपि (indecl. — also) · मम (gen. sg. — to me) · ब्रह्मन् (voc. sg. m. — O Brahmin) · संभवम् (acc. sg. m. — origin) · वक्तुम् (inf. of √vac — to tell) · अर्हसि (pres. 2 sg. of √arh — you ought) · शरस्तम्बात् (abl. sg. m. — from the clump of reeds) · कथम् (indecl. — how) · जज्ञे (perf. 3 sg. pass. of √jan — was born) · कथम् (indecl. — how) · वा (indecl. — or) · अस्त्राणि (acc. pl. n. — weapons) · अवाप्तवान् (nom. sg. m. perf. ptc. of ava-āp — obtained)
 
 **Imagery, sound & craft:** The double how — born how, armed how — Janamejaya's questions framing origin-plus-acquisition.
 
@@ -36,7 +36,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** Vaiśaṃpāyana said: "Of-great-sage Gautama was Śaradvat-named Gautama, son indeed, O great king, born with-arrows, O lord…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśampāyana said) · *maharṣeḥ agautamasya āsīt śaradvān nāma gautamaḥ* (the great sage Gautama had a son named Śaradvat, a Gautama by lineage) · *putraḥ kila mahārāja jātaḥ saha-śaraiḥ vibho* (O mighty king, who was born together with arrows)
+**Word-by-word:** महर्षेः (gen. sg. m. — of the great sage) · अगौतमस्य (gen. sg. m. — of Agautama? descendant of Gautama) · आसीत् (imperf. 3 sg. of √as — was) · शरद्वान् (nom. sg. m. — Śaradvat; printed शरद्धान्) · नाम (indecl. — named) · गौतमः (nom. sg. m. — Gautama) · पुत्रः (nom. sg. m. — son) · किल (indecl. — indeed) · महाराज (voc. sg. m. — O great king) · जातः (nom. sg. m. — born) · सहशरैः (instr. pl. m. — together with arrows) · विभो (voc. sg. m. — O lord)
 
 **Imagery, sound & craft:** Born with arrows as other infants with horoscopes: the vocation natal, weapons as umbilical accompaniment.
 
@@ -52,7 +52,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Not his in-Veda-study so intellect arose; as his intellect became in-bow-science, O scorcher-of-foes…"
 
-**Word-by-word:** *na tasya veda-adhyayane tathā buddhiḥ ajāyata* (His intellect did not incline so much to Vedic study) · *yathā asya buddhiḥ abhavat dhanurvede parantapa* (as it inclined to the science of archery, O scorcher of foes)
+**Word-by-word:** न (indecl. — not) · तस्य (gen. sg. m. — his) · वेदाध्ययने (loc. sg. n. — in Vedic study: वेद + अध्ययन) · तथा (indecl. — so much) · बुद्धिः (nom. sg. f. — intellect) · अजायत (imperf. 3 sg. pass. of √jan — arose) · यथा (indecl. — as) · अस्य (gen. sg. m. — his) · बुद्धिः (nom. sg. f. — intellect) · अभवत् (imperf. 3 sg. of √bhū — was) · धनुर्वेदे (loc. sg. m. — in archery) · परन्तप (voc. sg. m. — O scorcher of foes)
 
 **Imagery, sound & craft:** The comparative inclination: Veda-study versus bow-science — aptitude voting early.
 
@@ -68,7 +68,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "As-obtain celibate-students Vedas by-austerity; so he austerity-endowed all weapons obtained indeed…"
 
-**Word-by-word:** *adhijagmuḥ yathā vedān tapasā brahmacāriṇaḥ* (just as celibate students acquire the Vedas through austerity) · *tathā saḥ tapasā-upetaḥ sarvāṇi astrāṇy avāpa ha* (so too did he, endowed with austerity, obtain all the divine weapons)
+**Word-by-word:** अधिजग्मुः (perf. 3 pl. of adhi-√gam — acquired) · यथा (indecl. — just as) · वेदान् (acc. pl. m. — the Vedas) · तपसा (instr. sg. n. — by austerity) · ब्रह्मचारिणः (nom. pl. m. — celibate students) · तथा (indecl. — so) · सः (nom. sg. m. — he) · तपसा (instr. sg. n. — with austerity) · उपेतः (nom. sg. m. — endowed) · सर्वाणि (acc. pl. n. — all) · अस्त्राणि (acc. pl. n. — weapons; printed अस्राणि) · अवाप (perf. 3 sg. of ava-āp — obtained) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** Austerity as acquisition-technology: tapas buys astras the way study buys Vedas.
 
@@ -84,7 +84,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Bow-science-devotion-from and austerity-by vast; greatly tormented the god-king that Gautama…"
 
-**Word-by-word:** *dhanurveda-paratvāt ca tapasā vipulena ca* (through his devotion to the science of archery and his vast austerity) · *bhṛśaṃ santāpayām āsa devarājaṃ saḥ gautamaḥ* (that Gautama greatly tormented the king of the gods)
+**Word-by-word:** धनुर्वेदपरत्वात् (abl. sg. n. — from devotion to archery: धनुर्वेद + परत्व) · च (indecl. — and; printed च) · तपसा (instr. sg. n. — by austerity) · विपुलेन (instr. sg. n. — vast) · च (indecl. — and) · भृशम् (indecl. — greatly) · सन्तापयामास (perf. 3 sg. of caus. sam-√tap — tormented) · देवराजम् (acc. sg. m. — king of the gods) · सः (nom. sg. m. — that) · गौतमः (nom. sg. m. — Gautama)
 
 **Imagery, sound & craft:** Tormenting Indra by excellence: the god-king's anxiety as measure of the sage's heat.
 
@@ -102,7 +102,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Then Jālavatī named celestial-maiden, god-lord sent: 'Obstruction of-austerity make his' thus, O Kaurava…"
 
-**Word-by-word:** *tataḥ jālavatīṃ nāma deva-kanyāṃ sureśvaraḥ* (then the lord of the gods dispatched a celestial maiden named Jālavatī) · *prāhiṇot tapasaḥ vighnaṃ kuru tasya iti kaurava* (saying, "Go and create an obstacle to his austerity, O Kaurava")
+**Word-by-word:** ततः (indecl. — then) · जालवतीम् (acc. sg. f. — Jālavatī) · नाम (indecl. — named) · देवकन्याम् (acc. sg. f. — celestial maiden) · सुरेश्वरः (nom. sg. m. — lord of the gods) · प्राहिणोत् (imperf. 3 sg. of pra-√hi — dispatched) · तपसः (gen. sg. n. — of austerity) · विघ्नम् (acc. sg. m. — obstacle) · कुरु (imper. 2 sg. of √kṛ — make) · तस्य (gen. sg. m. — his) · इति (indecl. — thus) · कौरव (voc. sg. m. — O Kaurava)
 
 **Imagery, sound & craft:** Heaven's standard countermeasure: a maiden dispatched as anti-austerity ordnance.
 
@@ -118,7 +118,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "She indeed gone-to hermitage his lovely Śaradvat's; bow-arrow-holding young-maiden enticed Gautama…"
 
-**Word-by-word:** *sā hi gatvā āśramaṃ tasya ramaṇīyaṃ śaradvataḥ* (going to the lovely hermitage of Śaradvat) · *dhanur-bāṇa-dharaṃ bālā lobhayām āsa gautamam* (that young maiden sought to entice Gautama as he stood holding bow and arrows)
+**Word-by-word:** सा (nom. sg. f. — she) · हि (indecl. — indeed) · गत्वा (gerund of √gam — having gone) · आश्रमम् (acc. sg. m. — hermitage) · तस्य (gen. sg. m. — his) · रमणीयम् (acc. sg. m. — lovely) · शरद्वतः (gen. sg. m. — of Śaradvat; printed शरद्धतः) · धनुर्बाणधरम् (acc. sg. m. — holding bow and arrows: धनुस् + बाण + धर) · बाला (nom. sg. f. — young maiden) · लोभयामास (perf. 3 sg. of caus. √lubh — sought to entice) · गौतमम् (acc. sg. m. — Gautama)
 
 **Imagery, sound & craft:** The lovely hermitage invaded: beauty arriving at the archery ascetic's door, bow in his hands.
 
@@ -134,7 +134,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Her single-garmented having-seen Gautama apsaras in-forest, world-in peerless-formed, blossomed-eyed became…"
 
-**Word-by-word:** *tām eka-vasanāṃ dṛṣṭvā gautamaḥ apsarasam vane* (seeing that apsaras clad in a single garment in the forest) · *loke apratima-saṃsthānāṃ protphulla-nayanaḥ abhavat* (of peerless form in the world, Gautama's eyes opened wide in wonder)
+**Word-by-word:** ताम् (acc. sg. f. — her) · एकवसनाम् (acc. sg. f. — clad in a single garment: एक + वसना) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ट्या) · गौतमः (nom. sg. m. — Gautama) · अप्सरसम् (acc. sg. f. — apsaras) · वने (loc. sg. n. — in the forest) · लोके (loc. sg. m. — in the world) · अप्रतिमसंस्थानाम् (acc. sg. f. — of peerless form: अप्रतिम + संस्थान) · प्रोत्फुल्लनयनः (nom. sg. m. — with wide-open eyes: प्रोत्फुल्ल + नयन) · अभवत् (imperf. 3 sg. of √bhū — became)
 
 **Imagery, sound & craft:** Eyes blossoming wide (*protphulla-nayana*): the ascetic's face flowering against his vow.
 
@@ -150,7 +150,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Bow and arrows his from-hands fell to-ground; and tremor his suddenly in-body arose…"
 
-**Word-by-word:** *dhanuḥ ca hi śarāḥ tasya karābhyām apatan bhuvi* (his bow and arrows slipped from his hands to the earth) · *vepathuḥ ca asya sahasā śarīre samajāyata* (and a sudden tremor arose throughout his body)
+**Word-by-word:** धनुः (nom. sg. n. — bow) · च (indecl. — and) · हि (indecl. — indeed) · शराः (nom. pl. m. — arrows) · तस्य (gen. sg. m. — his) · कराभ्याम् (instr. dual m. — from the two hands) · अपतन् (imperf. 3 pl. of √pat — fell) · भुवि (loc. sg. f. — on the earth) · वेपथुः (nom. sg. m. — tremor) · च (indecl. — and) · अस्य (gen. sg. m. — his) · सहसा (indecl. — suddenly) · शरीरे (loc. sg. n. — in the body) · समजायत (imperf. 3 sg. pass. of sam-√jan — arose)
 
 **Imagery, sound & craft:** Weapons dropping to earth, tremor seizing the body: desire disarming the archer from within.
 
@@ -166,7 +166,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "He however knowledge-weight-from austerity's-and supporting-power-from; stood greatly-wise by-fortitude supreme indeed…"
 
-**Word-by-word:** *saḥ tu jñāna-garīyastvāt tapasaḥ ca samarthanāt* (yet through the weight of his knowledge and the sustaining power of his austerity) · *avatasthē mahā-prājñaḥ dhairyeṇa parameṇa ha* (the greatly wise sage stood firm with supreme fortitude)
+**Word-by-word:** सः (nom. sg. m. — he) · तु (indecl. — but) · ज्ञानगरीयस्त्वात् (abl. sg. n. — from the weight of knowledge: ज्ञान + गरीयस्त्व; printed गरीयस्वात्) · तपसः (gen. sg. n. — of austerity) · च (indecl. — and) · समर्थनात् (abl. sg. n. — from the sustaining power) · अवतस्थे (perf. 3 sg. of ava-√sthā — stood firm) · महाप्राज्ञः (nom. sg. m. — greatly wise) · धैर्येण (instr. sg. n. — with fortitude) · परमेण (instr. sg. n. — supreme) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** Weight of knowledge holding the body: gravity as moral ballast against the tremor.
 
@@ -184,7 +184,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Which his sudden, O king, alteration was-seen; by-that flowed seed his, and he it not-noticed…"
 
-**Word-by-word:** *yaḥ tasya sahasā rājan vikāraḥ samadṛśyata* (from that sudden agitation which appeared in him, O king) · *tena susrāva retaḥ asya saḥ ca tat na anvabudhyata* (his seed flowed forth, and he did not even notice it)
+**Word-by-word:** यः (nom. sg. m. — which) · तस्य (gen. sg. m. — his) · सहसा (indecl. — suddenly) · राजन् (voc. sg. m. — O king) · विकारः (nom. sg. m. — agitation) · समदृश्यत (imperf. 3 sg. pass. of sam-√dṛś — appeared; printed समद्ृश्यत) · तेन (instr. sg. n. — by that) · सुस्राव (perf. 3 sg. of √sru — flowed) · रेतः (nom. sg. n. — seed) · अस्य (gen. sg. m. — his) · सः (nom. sg. m. — he) · च (indecl. — and) · तत् (acc. sg. n. — that) · न (indecl. — not) · अन्वबुध्यत (imperf. 3 sg. of anu-√budh — noticed)
 
 **Imagery, sound & craft:** The unnoticed emission: biology outrunning awareness, the event's agent absent from it.
 
@@ -200,7 +200,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Bow and with-arrows having-abandoned, and black-antelope-skins likewise; he leaving hermitage that and that indeed apsaras, sage…"
 
-**Word-by-word:** *dhanuḥ ca sa-śaraṃ tyaktvā tathā kṛṣṇa-ajināni ca* (abandoning his bow with its arrows as well as his black-antelope skins) · *saḥ vihāya āśramaṃ taṃ ca tāṃ ca eva apsarasam muniḥ* (the sage left both that hermitage and the apsaras)
+**Word-by-word:** धनुः (nom. sg. n. — bow) · च (indecl. — and) · सशरम् (acc. sg. n. — with arrows) · त्यक्त्वा (gerund of √tyaj — having abandoned) · तथा (indecl. — likewise) · कृष्णाजिनानि (acc. pl. n. — black-antelope skins: कृष्ण + अजिन) · च (indecl. — and) · सः (nom. sg. m. — he) · विहाय (gerund of vi-√hā — having left) · आश्रमम् (acc. sg. m. — hermitage) · तम् (acc. sg. m. — that) · च (indecl. — and) · ताम् (acc. sg. f. — her) · च (indecl. — and) · एव (indecl. — also) · अप्सरसम् (acc. sg. f. — apsaras) · मुनिः (nom. sg. m. — sage)
 
 **Imagery, sound & craft:** Abandoned bow, skins, hermitage, apsaras in one sweep: the ascetic exits his whole stage-set.
 
@@ -216,7 +216,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Departed; that seed his into-reed-clump fell and; reed-clump-in and fallen, in-two it became, O king…"
 
-**Word-by-word:** *jagāma retaḥ tat tasya śara-stambe papāta ca* (he departed, while that seed of his fell into a clump of reeds) · *śara-stambe ca patitaṃ dvidhā tat abhavat nṛpa* (and having fallen in the reed-clump, it divided in two, O king)
+**Word-by-word:** जगाम (perf. 3 sg. of √gam — went) · रेतः (nom. sg. n. — seed) · तत् (nom. sg. n. — that) · तस्य (gen. sg. m. — his) · शरस्तम्बे (loc. sg. m. — in the reed-clump) · पपात (perf. 3 sg. of √pat — fell) · च (indecl. — and) · शरस्तम्बे (loc. sg. m. — in the reed-clump) · च (indecl. — and) · पतितम् (nom. sg. n. — fallen) · द्विधा (indecl. — in two) · तत् (nom. sg. n. — that) · अभवत् (imperf. 3 sg. of √bhū — became) · नृप (voc. sg. m. — O king; printed नूप)
 
 **Imagery, sound & craft:** The seed dividing in the reeds: conception as germination, the clump a womb of grass.
 
@@ -232,7 +232,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Then twins were-born of-Gautama Śaradvat; near hermitage-of great-sage Gautama this indeed; hunt roaming king Śantanu's by-chance…"
 
-**Word-by-word:** *tasya atha mithunaṃ jajñe gautamasya śaradvataḥ* (from that seed of Gautama Śaradvat, a pair of twins was born) · *maharṣeḥ gautamasya asya hi āśramasya samīpataḥ* (right near the hermitage of the great sage Gautama) · *mṛgayāṃ carataḥ rājñaḥ śāntanoḥ tu yadṛcchayā* (just as King Śantanu chanced to roam there on a hunt)
+**Word-by-word:** तस्य (gen. sg. m. — of him) · अथ (indecl. — then) · मिथुनम् (nom. sg. n. — pair of twins) · जज्ञे (perf. 3 sg. pass. of √jan — was born) · गौतमस्य (gen. sg. m. — of Gautama) · शरद्वतः (gen. sg. m. — of Śaradvat; printed शरद्धतः) · महर्षेः (gen. sg. m. — of the great sage; printed महर्षर्) · गौतमस्य (gen. sg. m. — of Gautama) · अस्य (gen. sg. m. — of this) · हि (indecl. — indeed) · आश्रमस्य (gen. sg. m. — of the hermitage) · समीपतः (indecl. — near) · मृगयाम् (acc. sg. f. — the hunt) · चरतः (gen. sg. m. pres. ptc. of √car — roaming) · राज्ञः (gen. sg. m. — of the king) · शान्तनोः (gen. sg. m. — of Śantanu) · तु (indecl. — and) · यदृच्छया (instr. sg. f. — by chance)
 
 **Imagery, sound & craft:** Twins near the hermitage as the king hunts by: providence staging an adoption scene.
 
@@ -248,7 +248,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Who his suddenly, O king, alteration was-seen; by-that flowed seed his, he-and it not-noticed …"
 
-**Word-by-word:** *kaścit senācaraḥ araṇye mithunaṃ tat apaśyat* (a certain soldier in the forest saw those twins) · *dhanuḥ ca sa-śaraṃ dṛṣṭvā tathā kṛṣṇa-ajināni ca* (and seeing the bow with arrows and the black-antelope skins)
+**Word-by-word:** कश्चित् (nom. sg. m. — a certain) · सेनाचरः (nom. sg. m. — soldier: सेना + चर) · अरण्ये (loc. sg. n. — in the forest) · मिथुनम् (acc. sg. n. — pair of twins) · तत् (acc. sg. n. — that) · अपश्यत् (imperf. 3 sg. of √paś — saw) · धनुः (nom. sg. n. — bow) · च (indecl. — and) · सशरम् (acc. sg. n. — with arrows) · दृष्ट्वा (gerund of √dṛś — having seen; printed दषट्ा) · तथा (indecl. — likewise) · कृष्णाजिनानि (acc. pl. n. — black-antelope skins) · च (indecl. — and)
 
 **Imagery, sound & craft:** The soldier's discovery clause hanging toward v16: seeing twins, inferring parentage from the abandoned gear.
 
@@ -266,7 +266,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Having-known twice-born's offspring bow-science-end-gone indeed; he king-to showed twins with-arrows the bow…"
 
-**Word-by-word:** *jñātvā dvijasya ca apatye dhanur-veda-anta-gasya ha* (realizing that they were the offspring of a Brahmin who had mastered the utmost bounds of archery) · *saḥ rājñe darśayām āsa mithunaṃ sa-śaraṃ dhanuḥ* (he showed the king the twins together with the bow and arrows)
+**Word-by-word:** ज्ञात्वा (gerund of √jñā — having known) · द्विजस्य (gen. sg. m. — of a twice-born) · च (indecl. — and) · अपत्ये (acc. dual n. — offspring) · धनुर्वेदान्तगस्य (gen. sg. m. — one who has reached the end of archery: धनुर्वेद + अन्तग) · ह (indecl. — indeed) · सः (nom. sg. m. — he) · राज्ञे (dat. sg. m. — to the king) · दर्शयामास (perf. 3 sg. of caus. √dṛś — showed) · मिथुनम् (acc. sg. n. — pair of twins) · सशरम् (acc. sg. n. — with arrows) · धनुः (acc. sg. n. — bow)
 
 **Imagery, sound & craft:** The soldier as detective: gear plus infants read as a master's offspring — evidence interpreted correctly.
 
@@ -282,7 +282,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "He that twins having-taken, king and compassion-filled; came home just: 'my sons' thus saying…"
 
-**Word-by-word:** *saḥ tat ādāya mithunaṃ rājā ca kṛpayā anvitaḥ* (taking up those twins, the king, filled with compassion) · *ājagāma gṛhān eva mama putrau iti bruvan* (went straight back to his palace, declaring, "These are my children")
+**Word-by-word:** सः (nom. sg. m. — he) · तत् (acc. sg. n. — that) · आदाय (gerund of ā-√dā — having taken) · मिथुनम् (acc. sg. n. — pair of twins) · राजा (nom. sg. m. — king) · च (indecl. — and) · कृपया (instr. sg. f. — with compassion) · अन्वितः (nom. sg. m. — filled) · आजगाम (perf. 3 sg. of ā-√gam — came) · गृहान् (acc. pl. n. — to his home) · एव (indecl. — indeed) · मम (gen. sg. — my) · पुत्रौ (nom. dual m. — two sons) · इति (indecl. — thus) · ब्रुवन् (nom. sg. m. pres. ptc. of √brū — declaring)
 
 **Imagery, sound & craft:** *kṛpayā anvitaḥ* — compassion-filled: the naming virtue planted before the name it will give.
 
@@ -298,7 +298,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Then reared-up and with-sacraments joined-also; Pratīpa's-son foremost-of-men Gautama's twins those…"
 
-**Word-by-word:** *tataḥ saṃvardhayām āsa saṃskāraiḥ ca api ayojayat* (then reared Gautama's twins and had them invested with all the sacred rites) · *prātīpeyaḥ nara-śreṣṭhaḥ mithunaṃ gautamasya tat* (Pratīpa's son, foremost of men)
+**Word-by-word:** ततः (indecl. — then) · संवर्धयामास (perf. 3 sg. of caus. sam-√vṛdh — reared) · संस्कारैः (instr. pl. m. — with sacraments) · च (indecl. — and) · अपि (indecl. — also) · अयोजयत् (imperf. 3 sg. of caus. √yuj — had invested) · प्रातीपेयः (nom. sg. m. — son of Pratīpa; printed प्रातिपेयो) · नरश्रेष्ठः (nom. sg. m. — foremost of men) · मिथुनम् (acc. sg. n. — pair of twins) · गौतमस्य (gen. sg. m. — of Gautama) · तत् (acc. sg. n. — that)
 
 **Imagery, sound & craft:** Rearing plus sacraments: foundlings converted into royally raised children by ritual investment.
 
@@ -314,7 +314,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "'By-compassion since-by-me children these-two reared' thus; therefore of-them name made just that the monarch; therefore Kṛpa thus renowned, Kṛpī girl and she became…"
 
-**Word-by-word:** *kṛpayā yat mayā bālau imau saṃvardhitau iti* (Thinking, "Because these two children were reared by me out of compassion") · *tasmāt tayoḥ nāma cakre tat eva saḥ mahīpatiḥ* (the monarch gave them names accordingly) · *tasmāt kṛpaḥ iti khyātaḥ kṛpī kanyā ca sā abhavat* (hence the boy became renowned as Kṛpa and the girl as Kṛpī)
+**Word-by-word:** कृपया (instr. sg. f. — with compassion) · यत् (nom. sg. n. — since) · मया (instr. sg. — by me) · बालौ (nom. dual m. — two children) · इमौ (nom. dual m. — these) · संवर्धितौ (nom. dual m. — reared) · इति (indecl. — thus) · तस्मात् (indecl. — therefore) · तयोः (gen. dual m. — to the two) · नाम (acc. sg. n. — name) · चक्रे (perf. 3 sg. of √kṛ — made) · तत् (acc. sg. n. — that) · एव (indecl. — indeed) · सः (nom. sg. m. — he) · महीपतिः (nom. sg. m. — king) · तस्मात् (indecl. — hence) · कृपः (nom. sg. m. — Kṛpa) · इति (indecl. — thus) · ख्यातः (nom. sg. m. — renowned) · कृपी (nom. sg. f. — Kṛpī) · कन्या (nom. sg. f. — girl) · च (indecl. — and) · सा (nom. sg. f. — she) · अभवत् (imperf. 3 sg. of √bhū — became)
 
 **Imagery, sound & craft:** Etymology as memorial: *kṛpayā* → Kṛpa/Kṛpī, the rescue motive fossilized in names.
 
@@ -330,7 +330,7 @@ BORI CE apparatus: KM ch. 140 ↔ BORI CE ch. 120 for vv2–3 (v2 = BORI CE 1.12
 
 **What happens:** "Father too Gautama there by-austerity those-two found; having-come to-him gotra-etc. all related then…"
 
-**Word-by-word:** *pitā api gautamaḥ tatra tapasā tau avindata* (their father Gautama also discovered them there through his austerity) · *āgatya tasmai gotra-ādi sarvam ākhyatavān tadā* (and coming to the king, related their gotra and entire lineage)
+**Word-by-word:** पिता (nom. sg. m. — father) · अपि (indecl. — also; printed पितापि) · गौतमः (nom. sg. m. — Gautama) · तत्र (indecl. — there) · तपसा (instr. sg. n. — by austerity) · तौ (acc. dual m. — the two) · अविन्दत (imperf. 3 sg. of √vid — found) · आगत्य (gerund of ā-√gam — having come) · तस्मै (dat. sg. m. — to him) · गोत्रादि (nom. sg. n. — gotra and the rest: गोत्र + आदि) · सर्वम् (acc. sg. n. — all) · आख्यातवान् (nom. sg. m. perf. ptc. of ā-√khyā — related) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Austerity as search-engine: the father finds by tapas what the eye missed, then reports lineage to the adoptive king.
 

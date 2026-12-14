@@ -20,7 +20,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Aṣṭaka said: "How does the householder, conducting himself aright, attain dharmas? How the mendicant, how the preceptor-server, and the forest-dweller established on the good path? For on this matter teachers nowadays expound many [paths]."
 
-**Word-by-word:** *caran gṛhasthaḥ katham eti dharmān kathaṃ bhikṣuḥ katham ācārya-karmā* (how does the conducting householder attain dharmas? how the mendicant, how the preceptor-server?) · *vānaprasthaḥ sat-pathe sanniviṣṭaḥ bahūni asmin saṃprati vedayanti* (the forest-dweller established on the good path; for on this nowadays [teachers] expound many).
+**Word-by-word:** चरन् (printed चरन्ृहस्थः; pres. ppl. nom. sg. m. of √चर् — conducting) · गृहस्थः (printed ृहस्थः; nom. sg. m. — householder: गृह home + स्थ standing) · कथम् (printed कथमेति; indecl. — how) · एति (pres. 3 sg. of √इ — goes to, attains) · धर्मान् (printed धर्मान्कथं; acc. pl. m. — dharmas) · कथम् (printed कथं; indecl. — how) · भिक्षुः (nom. sg. m. — mendicant) · कथम् (printed कथमाचार्य; indecl. — how) · आचार्यकर्मा (nom. sg. m. — preceptor-server: आचार्य preceptor + कर्मन् work) · वानप्रस्थः (nom. sg. m. — forest-dweller) · सत्पथे (loc. sg. m. — on the good path: सत् good + पथ path) · सन्निविष्टः (printed सन्निविष्टो; nom. sg. m. — established) · बहूनि (acc. pl. n. — many) · अस्मिन् (loc. sg. n. — in this) · संप्रति (indecl. — now) · वेदयन्ति (pres. 3 pl. causative of √विद् — expound)
 
 **Imagery, sound & craft:** Four *katham*s — how, how, how, how: the orders questioned in a single breath's cadence.
 
@@ -34,7 +34,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Summoned to study, unurged in preceptor-service, rising first and retiring last, gentle, self-controlled, steadfast, vigilant, of recitation-character — thus the celibate student succeeds."
 
-**Word-by-word:** *āhūta-adhyāyī guru-karmasu acodyaḥ pūrva-utthāyī caramaṃ ca upaśāyī* (studying when summoned, unurged in preceptor-service, rising first and retiring last) · *mṛduḥ dāntaḥ dhṛtimān apramattaḥ svādhyāya-śīlaḥ sidhyati brahmacārī* (gentle, self-controlled, steadfast, vigilant, of recitation-character — thus the celibate student succeeds).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pūrva-utthāyī caramaṃ ca upaśāyī* — first up, last down: the student's day brackets the master's.
 
@@ -48,7 +48,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Having acquired wealth come by dharma, let him sacrifice, give always, feed guests, and never take what is ungiven by others. That is the householder's ancient secret teaching."
 
-**Word-by-word:** *dharma-āgataṃ prāpya dhanaṃ yajeta dadyāt sadaiva atithīn bhojayec ca* (having acquired wealth come by dharma, let him sacrifice, give always, feed guests) · *anāda-dānaḥ ca paraiḥ adattaṃ sā eṣā gṛhastha-upaniṣat purāṇī* (never taking what is ungiven by others — that is the householder's ancient secret teaching).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Gṛhastha-upaniṣat* — the householder's secret teaching: esoteric vocabulary spent on hospitality.
 
@@ -62,7 +62,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Living by his own strength, turned away from sin, a giver to others, causing pain to none — such a one attains the foremost perfection, dwelling in the forest with regulated food and conduct."
 
-**Word-by-word:** *sva-vīrya-jīvī vṛjināt nivṛttaḥ dātā parebhyaḥ na para-upatāpī* (living by his own strength, turned away from sin, a giver to others, causing pain to none) · *tādṛṅ niḥ siddhim upaiti mukhyāṃ vasan araṇye niyata-āhāra-ceṣṭaḥ* (such a one attains the foremost perfection, dwelling in the forest with regulated food and conduct).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Na para-upatāpī* — no pain to others: the forest-dweller's harmlessness as his first credential.
 
@@ -76,7 +76,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Not living by any craft, ever virtuous, senses conquered, detached from all sides, sleeping homeless wherever [night falls], light, of scant range, wandering countries alone — he is a mendicant."
 
-**Word-by-word:** *a-śilpa-jīvī guṇavān ca eva nityaṃ jita-indriyaḥ sarvataḥ viprayuktaḥ* (not living by any craft, ever virtuous, senses conquered, detached from all sides) · *anoka-śāyī laghuḥ alpa-prasāraḥ caran deśān eka-caraḥ saḥ bhikṣuḥ* (sleeping homeless, light, of scant range, wandering countries alone — he is a mendicant).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Eka-caraḥ* — alone-going: solitude as locomotion, the mendicant defined by gait.
 
@@ -92,7 +92,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "On the night by which worlds are conquered, and desires conquered and pleasures [conquered] — on that very night let the wise, self-controlled one strive to become established in the forest."
 
-**Word-by-word:** *rātryā yayā vā abhijitāḥ ca lokāḥ bhavanti kāma-abhijitāḥ sukhāḥ ca* (on the night by which worlds are conquered, and desires conquered and pleasures) · *tām eva rātriṃ prayateta vidvān araṇya-saṃsthaḥ bhavituṃ yatātmā* (on that very night let the wise self-controlled one strive to become established in the forest).
+**Word-by-word:** रात्र्या (instr. sg. f. — by the night) · यया (instr. sg. f. of यद् — by which) · वा (printed वाऽभिजिताश्च = वा + अभिजिताः + च; indecl. — or) · अभिजिताः (printed अभिजिताश्च; nom. pl. m. — conquered) · च (indecl. — and) · लोकाः (printed लोका; nom. pl. m. — worlds) · भवन्ति (pres. 3 pl. of √भू — become) · कामाभिजिताः (nom. pl. m. — desires conquered: काम desire + अभिजित conquered) · सुखाः (printed सुखाश्च; nom. pl. m. — pleasures) · च (indecl. — and) · ताम् (printed तामेव; acc. sg. f. of तद् — that) · एव (indecl. — very) · रात्रिम् (printed रात्रिं; acc. sg. f. — night) · प्रयतेत (opt. 3 sg. middle of प्र + √यत् — should strive) · विद्वान् (printed विद्वानरण्य; nom. sg. m. — the wise man) · अरण्यसंस्थः (printed अरण्यसंस्थो; nom. sg. m. — established in the forest: अरण्य forest + संस्थ established) · भवितुम् (inf. of √भू — to become) · यतात्मा (nom. sg. m. — self-controlled: यत controlled + आत्मन् self)
 
 **Imagery, sound & craft:** *Tām eva rātrim* — that very night: renunciation timed to a single night's conquest.
 
@@ -106,7 +106,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Ten predecessors indeed, and ten successors, kinsmen, and himself as twenty-first — the forest-dweller establishes [them] in good deed, casting off in the forest the elements of his own body."
 
-**Word-by-word:** *daśa eva pūrvān daśa ca aparān ca jñātīn atha ātmānam atha eka-viṃśam* (ten predecessors indeed, and ten successors, kinsmen, and himself as twenty-first) · *araṇya-vāsī sukṛte dadhāti vimucya araṇye sva-śarīra-dhātūn* (the forest-dweller establishes [them] in good deed, casting off in the forest his own body's elements).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Ten, ten, twenty-first: kinship counted like generations in a genealogy of merit.
 
@@ -120,7 +120,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Aṣṭaka said: "How many indeed are sages, and how many silences also are there? That tell us; we wish to hear."
 
-**Word-by-word:** *kati svit eva munayaḥ kati maunāni ca api uta* (how many indeed are sages, and how many silences also?) · *bhavanti iti tat ācakṣva śrotum icchāmahe vayam* (that tell us; we wish to hear).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kati … kati* — how many, how many: taxonomy requested of the taciturn.
 
@@ -134,7 +134,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Of one dwelling in the forest, whose village is behind his back; or of one dwelling in the village, [whose] forest [is behind] — he would be a sage, O lord of men."
 
-**Word-by-word:** *araṇye vasataḥ yasya grāmaḥ bhavati pṛṣṭhataḥ* (of one dwelling in the forest, whose village is behind his back) · *grāme vā vasataḥ araṇyaṃ saḥ muniḥ syāt janādhipa* (or of one dwelling in the village, [whose] forest [is behind] — he would be a sage, O lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pṛṣṭhataḥ* — behind the back: place defined by what one has turned away from.
 
@@ -150,7 +150,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Aṣṭaka said: "How indeed, dwelling in the forest, is the village behind [one's back]? Or dwelling in the village, how is the forest behind [one's back]?"
 
-**Word-by-word:** *kathaṃ svit vasataḥ araṇye grāmaḥ bhavati pṛṣṭhataḥ* (how indeed, dwelling in the forest, is the village behind one's back?) · *grāme vā vasataḥ araṇyaṃ kathaṃ bhavati pṛṣṭhataḥ* (or dwelling in the village, how is the forest behind one's back?).
+**Word-by-word:** कथम् (printed कर्थं; indecl. — how) · स्वित् (printed स्विद्; indecl. — indeed) · वसतः (printed हसतो; gen. sg. m. pres. ppl. of √वस् — of one dwelling) · अरण्ये (loc. sg. n. — in the forest) · ग्रामः (printed ग्रामो; nom. sg. m. — village) · भवति (pres. 3 sg. of √भू — becomes) · पृष्ठतः (indecl. — behind) · ग्रामे (loc. sg. m. — in the village) · वा (indecl. — or) · वसतः (nom. sg. m. pres. ppl. of √वस् — dwelling) · अरण्यम् (printed अरण्यं; nom. sg. n. — forest) · कथम् (printed कथं; indecl. — how) · भवति (pres. 3 sg. of √भू — becomes) · पृष्ठतः (indecl. — behind)
 
 **Imagery, sound & craft:** The paradox repeated as question: *pṛṣṭhataḥ* tolls twice, demanding its mechanism.
 
@@ -164,7 +164,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "One who would be a forest-sage should use nothing village-made. Thus of him dwelling in the forest the village is behind his back."
 
-**Word-by-word:** *na grāmyam upayuñjīta yaḥ āraṇyaḥ muniḥ bhavet* (one who would be a forest-sage should use nothing village-made) · *tathā asya vasataḥ araṇye grāmaḥ bhavati pṛṣṭhataḥ* (thus of him dwelling in the forest the village is behind his back).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Na grāmyam upayuñjīta* — use nothing of the village: non-use as the mechanism of behindness.
 
@@ -178,7 +178,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Fireless and homeless, and lineage-and-school-less, [is] the sage. As much rag-cloth as covers the loins — so much worn cloth let him desire."
 
-**Word-by-word:** *an-agnir aniketaḥ ca api a-gotra-caraṇaḥ muniḥ* (fireless and homeless, and lineage-and-school-less, is the sage) · *kaupīna-ācchādanaṃ yāvat tāvat icchet ca cīvaram* (as much rag-cloth as covers the loins — so much worn cloth let him desire).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three *a-* privatives — fireless, homeless, lineage-less: identity subtracted piece by piece.
 
@@ -192,7 +192,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "As much as joins the breath's continuance — so much food let him desire. Thus of him dwelling in the village the forest is behind his back."
 
-**Word-by-word:** *yāvat prāṇa-abhisandhānaṃ tāvat icchet ca bhojanam* (as much as joins the breath's continuance, so much food let him desire) · *tathā asya vasataḥ grāme araṇyaṃ bhavati pṛṣṭhataḥ* (thus of him dwelling in the village the forest is behind his back).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Prāṇa-abhisandhāna* — breath-joining: eating redefined as suturing life, not pleasure.
 
@@ -208,7 +208,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Who abandoning desires, action renounced, senses conquered, would abide in sage-silence — he attains perfection in the world."
 
-**Word-by-word:** *yaḥ tu kāmān parityajya tyakta-karmā jita-indriyaḥ* (who abandoning desires, action renounced, senses conquered) · *ātiṣṭhet ca muniḥ maunaṃ saḥ loke siddhim āpruyāt* (would abide in sage-silence — he attains perfection in the world).
+**Word-by-word:** यः (nom. sg. m. of यद् — who) · तु (indecl. — but) · कामान् (printed कामान्परित्यज्य; acc. pl. m. — desires) · परित्यज्य (gerund of परि + त्यज् — having abandoned) · त्यक्तकर्मा (nom. sg. m. — action renounced: त्यक्त abandoned + कर्मन् action) · जितेन्द्रियः (nom. sg. m. — senses conquered: जित conquered + इन्द्रिय senses) · आतिष्ठेत् (printed आतिष्ठेद्; opt. 3 sg. of आ + √स्था — should abide) · च (printed द्च; indecl. — and) · मुनिः (printed मुनि् in मुनि्मौनं; nom. sg. m. — sage) · मौनम् (printed मौनं; acc. sg. n. — silence) · सः (nom. sg. m. of तद् — he) · लोके (loc. sg. m. — in the world) · सिद्धिम् (acc. sg. f. — perfection) · आप्नुयात् (printed आप्रुयात्; opt. 3 sg. of आ + √आप् — would attain)
 
 **Imagery, sound & craft:** *Tyakta-karmā* — action-renounced: the hearth-fire's agent unmade.
 
@@ -222,7 +222,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Teeth washed, nails cut, ever bathed, unadorned — dark [in habit?], pure in action: who would not deem him fit to honour?"
 
-**Word-by-word:** *dhauta-dantaṃ kṛtta-nakhaṃ sadā snātam alaṅgatam* (teeth washed, nails cut, ever bathed, unadorned) · *asitaṃ sita-karmāṇaṃ kaḥ tam arhati na arcitum* (dark, pure in action: who would not deem him fit to honour?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The grooming litany — teeth, nails, bath, unadornment: purity as hygiene of the whole person.
 
@@ -236,7 +236,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Worn thin by austerity, emaciated, flesh, bone, and blood depleted — having conquered this world, he conquers the further world."
 
-**Word-by-word:** *tapasā karśitaḥ kṣāmaḥ kṣīṇa-māṃsa-asthi-śoṇitaḥ* (worn thin by austerity, emaciated, flesh, bone, and blood depleted) · *saḥ ca lokam imaṃ jitvā lokaṃ vijayate param* (having conquered this world, he conquers the further world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kṣīṇa-māṃsa-asthi-śoṇita* — the body subtracted tissue by tissue: austerity as slow unbuilding.
 
@@ -250,7 +250,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "When he becomes pair-free, sage-silence firmly taken up — then, having conquered this world, he conquers the supreme world."
 
-**Word-by-word:** *yadā bhavati nirdvandvaḥ muni-maunaṃ samāsthitaḥ* (when he becomes pair-free, sage-silence firmly taken up) · *atha lokam imaṃ jitvā lokaṃ vijayate param* (then, having conquered this world, he conquers the supreme world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Nirdvandva* — pair-free: the opposites (hot/cold, praise/blame) unyoked at once.
 
@@ -266,7 +266,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "When with his mouth alone the sage seeks food, like a cow — then this whole world is his; he is fit for deathlessness."
 
-**Word-by-word:** *āsyena tu yadā āhāraṃ go-vat mṛgayate muniḥ* (when with his mouth alone the sage seeks food, like a cow) · *atha asya lokaḥ sarvaḥ ayam saḥ amṛtatvāya kalpate* (then this whole world is his; he is fit for deathlessness).
+**Word-by-word:** आस्येन (instr. sg. n. — with the mouth) · तु (indecl. — but) · यदा (printed यदाऽहारं; indecl. — when) · आहारम् (printed आहारं; acc. sg. m. — food) · गोवत् (printed गोवन्; indecl. — like a cow) · मृगयते (pres. 3 sg. middle of √मृगय् — seeks) · मुनिः (nom. sg. m. — sage) · अथ (printed अथास्य; indecl. — then) · अस्य (gen. sg. m. — his) · लोकः (printed लोकः; nom. sg. m. — world) · सर्वः (printed सर्वोऽयं; nom. sg. m. — whole) · अयम् (nom. sg. m. of इदम् — this) · सः (printed सोऽमृतत्वाय; nom. sg. m. of तद् — he) · अमृतत्वाय (dat. sg. n. — for deathlessness) · कल्पते (pres. 3 sg. middle of √कॢप् — is fit)
 
 **Imagery, sound & craft:** *Go-vat* — cow-like: grazing as gathering without grasping, mouth as the only tool.
 
@@ -280,7 +280,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Yayāti said: "Common dharma for all: [freedom from] anger, greed, malice, intolerance. Having cast aside envy, fraud, pride, hypocrisy, and slander — in whom anger, greed, and mine-ness do not exist, he is a knower of dharma."
 
-**Word-by-word:** *sāmānya-dharmaḥ sarveṣāṃ krodhaḥ lobhaḥ druhaḥ akṣamā* (common dharma for all: anger, greed, malice, intolerance [to be shunned]) · *vihāya matsaraṃ śāṭhyaṃ darpaṃ dambhaṃ ca paiśunam* (having cast aside envy, fraud, pride, hypocrisy, and slander) · *krodhaṃ lobhaṃ mamatvaṃ ca yasya na asti saḥ dharma-vit* (in whom anger, greed, and mine-ness do not exist — he is a knower of dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two vice-catalogues — four, then five, then three refused: ethics by inventory.
 
@@ -294,7 +294,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Aṣṭaka said: "The daily-eating celibate student, householder, forest-goer, sage — how might he not attain adharma from eating? Tell [me] here, as [I] ask."
 
-**Word-by-word:** *nitya-aśanaḥ brahmacārī gṛhasthaḥ vana-gaḥ muniḥ* (the daily-eating celibate student, householder, forest-goer, sage) · *na adharmam aśanāt prāpyet kathaṃ brūhi iha pṛcchate* (how might he not attain adharma from eating? Tell here, as I ask).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Nitya-aśanaḥ* — daily-eating: the four orders gathered under one mouth's risk.
 

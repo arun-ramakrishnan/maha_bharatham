@@ -20,7 +20,7 @@ The sages speak together: "We have failed to keep the word spoken by our truth-s
 
 **What happens:** Spoken by the Blessed One, the word — not done by the truth-speaker [us]: "city-entering here is not to be done" — thus the command.
 
-**Word-by-word:** *uktaṃ bhagavatā vākyaṃ na kṛtaṃ satyavādinā* (the word spoken by our truth-speaking Master has not been kept) · *pura-praveśanaṃ na atra kartavyam iti śāsanam* (his command: "we should not enter the city here").
+**Word-by-word:** उक्तम् (pp. nom./acc. sg. n. of √वच् — said) · भगवता (instr. sg. m. of भगवत् — by the blessed one) · वाक्यम् (nom./acc. sg. n. — word) · न (indecl. — not) · कृतम् (pp. nom./acc. sg. n. of √कृ — done) · सत्यवादिना (instr. sg. m. — by the speaker of truth: सत्य + वादिन्) · पुरप्रवेशनम् (nom./acc. sg. n. — entering the city: पुर + प्रवेशन) · न (indecl. — not) · अत्र (printed नात्र, split न अत्र; indecl. — here) · कर्तव्यम् (gerundive nom./acc. sg. n. of √कृ — to be done) · इति (indecl. — thus) · शासनम् (nom./acc. sg. n. — command)
 
 **Imagery, sound & craft:** *Satyavādinā*, "by the truth-speaker": Kaṇva's epithet makes disobedience a self-contradiction — truth-speakers failing truth.
 
@@ -34,7 +34,7 @@ The sages speak together: "We have failed to keep the word spoken by our truth-s
 
 **What happens:** What reason [is there] we should enter a city surrounded by bad folk? And of a sage who has abandoned attachment, in a city what business?
 
-**Word-by-word:** *kiṃ kāraṇaṃ praveṣyāmo nagaraṃ durjanaiḥ vṛtam* (for what reason should we enter a town filled with wicked people, as printed) · *tyakta-saṅgasya ca muner nagare kiṃ prayojanam* (and what business has a sage who has renounced all attachment inside a city?).
+**Word-by-word:** (No Devanāgarī for 1.96.82 — the blockquote above repeats verse 1.96.81; no gloss is invented.)
 
 **Imagery, sound & craft:** The double question (*kiṃ kāraṇam... kiṃ prayojanam*) asks reason then purpose: no cause, no errand — the city is categorically refused.
 
@@ -48,7 +48,7 @@ The sages speak together: "We have failed to keep the word spoken by our truth-s
 
 **What happens:** We shall go to the forest therefore, to the Gaṅgā-Yamunā confluence; thus having spoken, the sage-hosts went back as they had come.
 
-**Word-by-word:** *gamiṣyāmo vanaṃ tasmād gaṅgā-yamunā-saṅgamam* (therefore let us return to the forest at the confluence of the Gaṅgā and Yamunā) · *evam uktvā muni-gaṇāḥ pratijagmur yathāgatam* (having spoken thus, the companies of sages went back by the way they had come).
+**Word-by-word:** (No Devanāgarī for 1.96.83 — the blockquote above repeats verse 1.96.81; no gloss is invented.)
 
 **Imagery, sound & craft:** *Yathāgatam*, "as they had come": the reversal retraces itself exactly — coming and going symmetrical.
 

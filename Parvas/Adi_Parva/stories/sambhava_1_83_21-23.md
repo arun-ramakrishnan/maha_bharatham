@@ -20,7 +20,7 @@ Yayāti closes his account of the heights he enjoyed: "Thus much is known to me,
 
 **What happens:** So much is known to me, O lion among kings; thence fallen am I from Nandana, my merit spent; and voices I heard in mid-air of the gods, compassionate, lamenting for me, O lord of men.
 
-**Word-by-word:** *etāvat me viditaṃ rāja-siṃha* (thus much is known to me, O lion among kings) · *tato bhraṣṭo 'haṃ nandanāt kṣīṇa-puṇyaḥ* (thence fallen am I from Nandana, merit-spent) · *vāco śrauṣaṃ cāntarīkṣe surāṇāṃ sānukrośāḥ śocatāṃ māṃ narendra* (and I heard the voices in mid-air of the gods, compassionate, lamenting for me, O lord of men).
+**Word-by-word:** एतावत् (printed एतावन्मे; nom. sg. n. — so much) · मे (gen. sg. — by me) · विदितम् (nom. sg. n. — known) · राजसिंह (voc. sg. m. — O lion among kings: राज king + सिंह lion) · ततः (indecl. — thence) · भ्रष्टः (printed भ्रष्टोऽहं; nom. sg. m. — fallen) · अहम् (nom. sg. — I) · नन्दनात् (printed नन्दनात्क्नीणपुण्यः; abl. sg. m. — from Nandana) · क्षीणपुण्यः (printed क्नीणपुण्यः; nom. sg. m. — of spent merit: क्षीण exhausted + पुण्य merit) · वाचः (printed वाचोऽश्रौषं; acc. pl. f. — voices) · अश्रौषम् (printed अश्रौषं; aor. 1 sg. of √श्रु — I heard) · च (printed चान्तरिक्षे = च + अन्तरिक्षे; indecl. — and) · अन्तरिक्षे (loc. sg. n. — in mid-air) · सुराणाम् (gen. pl. m. — of the gods) · सानुक्रोशाः (nom. pl. m. — compassionate: स + अनुक्रोश compassion) · शोचताम् (gen. pl. m. pres. ppl. of √शुच् — of those lamenting) · माम् (printed मां; acc. sg. — me) · नरेन्द्र (voc. sg. m. — O lord of men: नर man + इन्द्र lord)
 
 **Imagery, sound & craft:** *Kṣīṇa-puṇya* — merit worn thin to nothing — turns the fall into an accounting event: heaven's residence was spent, not revoked. The mid-air hearing (*antarīkṣe*) places pity between heaven and earth, exactly where the falling king now is.
 
@@ -34,7 +34,7 @@ Yayāti closes his account of the heights he enjoyed: "Thus much is known to me,
 
 **What happens:** "Alas, the pity! Merit-exhausted Yayāti falls, yonder, a doer of merit, of sacred renown!" — them I addressed, falling: "How then might I fall in the midst of the virtuous?"
 
-**Word-by-word:** *aho kaṣṭaṃ kṣīṇa-puṇyo yayātiḥ pataty asau* (alas, the pity! merit-exhausted Yayāti falls, yonder) · *puṇya-kṛt puṇya-kīrtiḥ* (a doer of merit, of sacred renown) · *tān abruvaṃ patamānas tato 'haṃ satāṃ madhye nipateyaṃ kathaṃ nu* (falling, I said to them: how indeed might I fall amidst the virtuous?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The gods speak of him in the third person — *patati asau yayātiḥ*, "yonder Yayāti falls" — as if watching a name detach from the man. His reply is the fall's one act of will: a question, asked mid-descent.
 
@@ -48,7 +48,7 @@ Yayāti closes his account of the heights he enjoyed: "Thus much is known to me,
 
 **What happens:** By them pointed out was your sacrificial ground; having beheld it, swiftly I have come hither; the oblation-fragrance, the guide to the sacrificial ground, the edge of its smoke, having taken in, glad.
 
-**Word-by-word:** *tair ākhyātā bhavatāṃ yajña-bhūmiḥ* (by them was pointed out your sacrificial ground) · *samīkṣya caināṃ tvaritam upāgato 'smi* (and having beheld it, swiftly I have come) · *havir-gandhaṃ deśikaṃ yajña-bhūmer dhūmāpāṅgaṃ pratigṛhya pratītaḥ* (having received the oblation-fragrance, the guide to the sacrificial ground, the edge of its rising smoke, glad).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The fall's navigation is sensory and slight: a smell of clarified butter and the trailing edge — *apāṅga* — of smoke. Guidance arrives as fragrance, not as a hand.
 

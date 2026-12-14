@@ -19,7 +19,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Vaiśampāyana said: then Bhīṣma son of Śaṃtanu, the wise-minded, set his mind for a second marriage for illustrious King Pāṇḍu.
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *tataḥ śāntanavaḥ bhīṣmaḥ rājñaḥ pāṇḍoḥ yaśasvinaḥ* (then the wise Bhīṣma, son of Śaṃtanu, for the illustrious King Pāṇḍu) · *vivāhasya āparasya arthe cakāra mati-mān matim* (set his mind upon arranging a second marriage)
+**Word-by-word:** ततः (indecl. — then) · शान्तनवः (nom. sg. m. — son of Śantanu) · भीष्मः (nom. sg. m. — Bhīṣma) · राज्ञः (gen. sg. m. — of the king) · पाण्डोः (gen. sg. m. — Pāṇḍu) · यशस्विनः (gen. sg. m. — illustrious) · विवाहस्य (gen. sg. m. — of a marriage) · अपरस्य (gen. sg. m. — second) · अर्थे (loc. sg. m. — for the purpose) · चकार (perf. 3 sg. of √kṛ — made) · मतिमान् (nom. sg. m. — wise) · मतिम् (acc. sg. f. — resolve)
 
 **Imagery, sound & craft:** *matimān matim* — "the wise-minded set his mind": the doubled mind-word makes the resolve itself an act of intellect.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** He, with aged ministers, and with brāhmaṇas and great sages, with a fourfold army, went to the Madra lord's city.
 
-**Word-by-word:** *saḥ amātyaiḥ sthaviraiḥ sārdhaṃ brāhmaṇaiḥ ca maharṣibhiḥ* (accompanied by aged counselors, brāhmaṇas, and great sages) · *balena catur-aṅgeṇa yayau madra-pateḥ puram* (he marched with a fourfold army to the capital city of the king of Madra)
+**Word-by-word:** सः (nom. sg. m. — he) · अमात्यैः (instr. pl. m. — with ministers) · स्थविरैः (instr. pl. m. — aged) · सार्धम् (indecl. — together; printed सार्थं) · ब्राह्मणैः (instr. pl. m. — with brāhmaṇas) · च (indecl. — and) · महर्षिभिः (instr. pl. m. — great sages) · बलेन (instr. sg. n. — with an army) · चतुरङ्गेण (instr. sg. n. — fourfold: चतुर् four + अङ्ग limb) · ययौ (perf. 3 sg. of √yā — went) · मद्रपतेः (gen. sg. m. — of the Madra king) · पुरम् (acc. sg. n. — city)
 
 **Imagery, sound & craft:** The embassy marches as an army-with-priests: suitor, counsel, and sword in one column.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Having heard of Bhīṣma's arrival, that bull among the Bāhīkas, having gone forth to meet [him] and honoured [him], the king brought [him] into the city.
 
-**Word-by-word:** *tam āgatam abhiśrutya bhīṣmaṃ vāhīka-puṅgavaḥ* (hearing of Bhīṣma's arrival, that bull among the Bāhīkas) · *pratyudgamya arthayitvā ca puraṃ prāveśayat nṛpaḥ* (went forth to meet him, honored him duly, and escorted him into the city)
+**Word-by-word:** तम् (acc. sg. m. — him) · आगतम् (acc. sg. m. — arrived) · अभिश्रुत्य (gerund of abhi-√śru — having heard of) · भीष्मम् (acc. sg. m. — Bhīṣma) · वाहीकपुङ्गवः (nom. sg. m. — bull among the Bāhīkas) · प्रत्युद्गम्य (gerund of prati-ud-√gam — having gone forth to meet; printed प्रत्युद्रम्य) · अर्थयित्वा (gerund of √arth — having honoured) · च (indecl. — and) · पुरम् (acc. sg. n. — city) · प्रावेशयत् (imperf. 3 sg. of caus. pra-√viś — caused to enter) · नृपः (nom. sg. m. — king; printed नूपः)
 
 **Imagery, sound & craft:** *vāhīka-puṅgavaḥ* — bull among the Bāhīkas: the Madra king receives as a herdsman receives a greater beast of honour.
 
@@ -67,7 +67,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Having given him a gleaming seat, foot-water and arghya likewise, and madhuparka, the lord of Madra asked [him] the purpose of [his] coming.
 
-**Word-by-word:** *dattvā tasya āsanaṃ śubhraṃ pādyaṃ arghyaṃ tathā eva ca* (offering him a gleaming seat, water for his feet, the guest-offering) · *madhuparkaṃ ca madra-īśaḥ papraccha āgamane arthitām* (and honey-mixture; the lord of Madra asked the purpose of his coming)
+**Word-by-word:** दत्त्वा (gerund of √dā — having given) · तस्य (gen. sg. m. — to him) · आसनम् (acc. sg. n. — seat) · शुभ्रम् (acc. sg. n. — gleaming) · पाद्यम् (acc. sg. n. — water for the feet) · अर्घ्यम् (acc. sg. n. — guest-offering) · तथैव (indecl. — likewise) · च (indecl. — and) · मधुपर्कम् (acc. sg. m. — honey-mixture; printed मधुपर्क) · च (indecl. — and) · मद्रेशः (nom. sg. m. — lord of Madra) · पप्रच्छ (perf. 3 sg. of √prach — asked) · आगमने (loc. sg. m. — in the coming) · अर्थिताम् (acc. sg. f. — purpose)
 
 **Imagery, sound & craft:** The full guest-rite itemized — seat, water, arghya, honey-mixture: honour performed in four courses before the question.
 
@@ -85,7 +85,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Bhīṣma, upholder of the Kurus, answered that to the Madra king: "Know me come as a maiden-suitor, O subduer of foes."
 
-**Word-by-word:** *taṃ bhīṣmaḥ pratyuvāca idaṃ madra-rājaṃ kuru-udvahaḥ* (Bhīṣma, upholder of the Kurus, answered the king of Madra) · *āgataṃ māṃ vijānīhi kanyā-arthinam arindama* ("know me, O subduer of foes, to have come as a suitor seeking a maiden")
+**Word-by-word:** तम् (acc. sg. m. — him) · भीष्मः (nom. sg. m. — Bhīṣma) · प्रत्युवाच (perf. 3 sg. of prati-√vac — replied) · इदम् (acc. sg. n. — this) · मद्रराजम् (acc. sg. m. — to the Madra king) · कुरूद्वहः (nom. sg. m. — upholder of the Kurus; printed कुरूद्धहः) · आगतम् (acc. sg. m. — come) · माम् (acc. sg. — me) · विजानीहि (imper. 2 sg. of vi-√jñā — know) · कन्यार्थिनम् (acc. sg. m. — seeking a maiden: कन्या maiden + अर्थिन् seeking) · अरिन्दम (voc. sg. m. — O subduer of foes)
 
 **Imagery, sound & craft:** *kanyā-arthinam* — "maiden-seeking": the terrible suitor announces himself in the humblest of titles.
 
@@ -101,7 +101,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** "It is heard [that] your virtuous, illustrious sister [is] Mādrī; that illustrious [maiden] I shall woo for Pāṇḍu's sake…"
 
-**Word-by-word:** *śrūyate bhavataḥ sādhvī svasā mādrī yaśasvinī* (we hear that you have a virtuous and illustrious sister named Mādrī) · *tām ahaṃ varayiṣyāmi pāṇḍoḥ arthe yaśasvinīm* (I wish to woo that renowned maiden for the sake of Pāṇḍu)
+**Word-by-word:** श्रूयते (pres. pass. 3 sg. of √śru — is heard) · भवतः (gen. sg. m. — of you) · साध्वी (nom. sg. f. — virtuous) · स्वसा (nom. sg. f. — sister) · माद्री (nom. sg. f. — Mādrī) · यशस्विनी (nom. sg. f. — illustrious) · ताम् (acc. sg. f. — her) · अहम् (nom. sg. — I) · वरयिष्यामि (fut. 1 sg. of caus. √vṛ — I shall woo) · पाण्डोः (gen. sg. m. — for Pāṇḍu) · अर्थे (loc. sg. m. — for the sake; printed अथे? printed पाण्डोरथे) · यशस्विनीम् (acc. sg. f. — illustrious)
 
 **Imagery, sound & craft:** *śrūyate* — "it is heard": reputation travels before armies; the bride is wooed by hearsay first.
 
@@ -117,7 +117,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** "For you [are] thoroughly fit for alliance with us, O king, [and] we for you; this considering, O lord of Madra, accept us duly."
 
-**Word-by-word:** *yukta-rūpaḥ hi sambandhe tvaṃ naḥ rājan vayaṃ tava* (you are thoroughly worthy of an alliance with us, O king, and we with you) · *etat saṃcintya madra-īśa gṛhāṇa asmān yathā-vidhi* (considering this, O lord of Madra, accept us in due form)
+**Word-by-word:** युक्तरूपः (nom. sg. m. — thoroughly worthy: युक्त fitting + रूप form) · हि (indecl. — indeed) · संबन्धे (loc. sg. m. — in the alliance) · त्वम् (nom. sg. — you) · नः (gen. pl. — for us) · राजन् (voc. sg. m. — O king) · वयम् (nom. pl. — we) · तव (gen. sg. — for you) · एतत् (acc. sg. n. — this) · संचिन्त्य (gerund of sam-√cint — having considered) · मद्रेश (voc. sg. m. — O lord of Madra) · गृहाण (imper. 2 sg. of √grah — accept) · अस्मान् (acc. pl. — us) · यथाविधि (indecl. — according to rite)
 
 **Imagery, sound & craft:** The mutual fitness formula — you for us, we for you — diplomacy as symmetry.
 
@@ -135,7 +135,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** To Bhīṣma speaking thus, the Madra lord replied: "For there is no other bridegroom better than [the one chosen by] you — thus [is] my mind…"
 
-**Word-by-word:** *tam evaṃ-vādinaṃ bhīṣmaṃ pratyabhāṣata madra-paḥ* (to Bhīṣma speaking thus, the king of Madra replied) · *na hi me anyaḥ varaḥ tvattaḥ śreyān iti matiḥ mama* (in my judgment, there is no better bridegroom for my family than one chosen by you)
+**Word-by-word:** तम् (acc. sg. m. — him) · एवंवादिनम् (acc. sg. m. — speaking thus: एवम् thus + वादिन् speaking) · भीष्मम् (acc. sg. m. — Bhīṣma) · प्रत्यभाषत (imperf. 3 sg. of prati-√bhāṣ — replied) · मद्रपः (nom. sg. m. — king of Madra) · न (indecl. — not) · हि (indecl. — indeed) · मे (gen. sg. — for me) · अन्यः (nom. sg. m. — another) · वरः (nom. sg. m. — bridegroom) · त्वत्तः (abl. sg. — than you) · श्रेयान् (nom. sg. m. — better) · इति (indecl. — thus) · मतिः (nom. sg. f. — opinion) · मम (gen. sg. — my)
 
 **Imagery, sound & craft:** *tvad-vara* by implication — your-chosen: the groom is praised through the chooser, Bhīṣma's name the true bride-price.
 
@@ -151,7 +151,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** "Yet something was set in motion in this family by foremost kings of old; good or not good, that I dare not transgress…"
 
-**Word-by-word:** *pūrvaiḥ pravartitaṃ kiṃcit kule asmin nṛpa-sattamaiḥ* (yet a certain custom was established in this lineage by the foremost kings of old) · *sādhu vā yadi vā asādhu tat na atikrāntum utsahe* (whether good or not good, I dare not transgress it)
+**Word-by-word:** पूर्वैः (instr. pl. m. — by the ancients) · प्रवर्तितम् (nom. sg. n. — established) · किंचित् (nom. sg. n. — a certain) · कुले (loc. sg. n. — in the lineage) · अस्मिन् (loc. sg. n. — this) · नृपसत्तमैः (instr. pl. m. — by the best of kings) · साधु (nom. sg. n. — good) · वा (indecl. — or) · यदि (indecl. — if) · वा (indecl. — or) · असाधु (nom. sg. n. — not good) · तत् (acc. sg. n. — that) · न (indecl. — not) · अतिक्रान्तुम् (inf. of ati-√kram — to transgress) · उत्सहे (pres. 1 sg. of √sah — I dare)
 
 **Imagery, sound & craft:** *sādhu vā asādhu vā* — good or not: the custom's authority survives its own dubiousness, stated with legal candour.
 
@@ -167,7 +167,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** "That [is] clear to you as well, known — here no doubt; nor is it fit to say thus: 'Be pleased to give,' O best of men…"
 
-**Word-by-word:** *vyaktaṃ tat bhavataḥ ca api viditaṃ na atra saṃśayaḥ* (that custom is clearly known to you as well, beyond all doubt) · *na ca yuktaṃ tathā vaktuṃ bhavān dehī iti sattama* (nor is it seemly for me to say outright, "give me wealth," O best of men)
+**Word-by-word:** व्यक्तम् (indecl. — clearly) · तत् (nom. sg. n. — that) · भवतः (gen. sg. m. — to you) · च (indecl. — and) · अपि (indecl. — also) · विदितम् (nom. sg. n. — known) · न (indecl. — not) · अत्र (indecl. — here) · संशयः (nom. sg. m. — doubt) · न (indecl. — not) · च (indecl. — and) · युक्तम् (nom. sg. n. — fitting) · तथा (indecl. — thus) · वक्तुम् (inf. of √vac — to say) · भवान् (nom. sg. m. — you) · देहि (imper. 2 sg. of √dā — give) · इति (indecl. — thus) · सत्तम (voc. sg. m. — O best of men)
 
 **Imagery, sound & craft:** The unspoken price is named by being refused naming: *dehī iti* — "give!" — uttered only to be withheld.
 
@@ -183,7 +183,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** "'That family dharma [is] our highest authority, O hero; therefore I do not tell you that undoubted word, O foe-slayer.'"
 
-**Word-by-word:** *kula-dharmaḥ saḥ naḥ vīra pramāṇaṃ paramaṃ ca tat* (that family custom is our highest authority, O hero) · *tena tvāṃ na bravīmi etat asandigdhaṃ vacaḥ ari-han* (therefore I do not utter that blunt request to you directly, O slayer of foes)
+**Word-by-word:** कुलधर्मः (nom. sg. m. — family custom: कुल family + धर्म dharma) · सः (nom. sg. m. — that) · नः (gen. pl. — our) · वीर (voc. sg. m. — O hero) · प्रमाणम् (nom. sg. n. — authority) · परमम् (nom. sg. n. — highest) · च (indecl. — and) · तत् (nom. sg. n. — that) · तेन (instr. sg. n. — therefore) · त्वाम् (acc. sg. — to you) · न (indecl. — not) · ब्रवीमि (pres. 1 sg. of √brū — I say) · एतत् (acc. sg. n. — this) · असन्दिग्धम् (acc. sg. n. — unambiguous) · वचः (acc. sg. n. — word) · अरिहन् (voc. sg. m. — O slayer of foes)
 
 **Imagery, sound & craft:** *kula-dharmaḥ…paramaṃ pramāṇam* — the house custom as supreme evidence: precedent enthroned over appetite.
 
@@ -201,7 +201,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** To the Madra king Bhīṣma, lord of men, replied this: "This indeed [is] a high dharma, O king, self-spoken by the Self-existent…"
 
-**Word-by-word:** *taṃ bhīṣmaḥ pratyuvāca idaṃ madra-rājaṃ janādhipaḥ* (to the king of Madra, Bhīṣma replied) · *dharma eṣa paraḥ rājan svayam uktaḥ svayaṃbhuvā* (this indeed is a high dharma, O king, declared by the Self-Existent himself)
+**Word-by-word:** तम् (acc. sg. m. — him) · भीष्मः (nom. sg. m. — Bhīṣma) · प्रत्युवाच (perf. 3 sg. of prati-√vac — replied) · इदम् (acc. sg. n. — this) · मद्रराजम् (acc. sg. m. — to the Madra king) · जनाधिपः (nom. sg. m. — lord of men) · धर्मः (nom. sg. m. — dharma) · एषः (nom. sg. m. — this) · परः (nom. sg. m. — supreme) · राजन् (voc. sg. m. — O king) · स्वयम् (indecl. — himself) · उक्तः (nom. sg. m. — declared) · स्वयंभुवा (instr. sg. m. — by the Self-Existent)
 
 **Imagery, sound & craft:** *svayam uktaḥ svayaṃbhuvā* — self-spoken by the Self-born: the bride-price custom sacralized as creation's own word.
 
@@ -217,7 +217,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** "Here [is] no fault at all; this limit was made by the ancients of old; and this boundary, O Śalya, known to you, approved by the good."
 
-**Word-by-word:** *na atra kaścana doṣaḥ asti pūrvaiḥ avadhiḥ ayam kṛtaḥ* (there is no fault whatsoever in it; this rule was instituted by the ancients) · *viditā iyaṃ ca te śalya maryādā sādhu-sammatā* (this boundary-law, O Śalya, is known to you and approved by the virtuous)
+**Word-by-word:** न (indecl. — not) · अत्र (indecl. — herein) · कश्चन (nom. sg. m. — any) · दोषः (nom. sg. m. — fault) · अस्ति (pres. 3 sg. of √as — is) · पूर्वैः (instr. pl. m. — by the ancients) · अवधिः (nom. sg. m. — rule) · अयम् (nom. sg. m. — this) · कृतः (nom. sg. m. — made) · विदिता (nom. sg. f. — known) · इयम् (nom. sg. f. — this) · च (indecl. — and) · ते (gen. sg. — to you) · शल्य (voc. sg. m. — O Śalya) · मर्यादा (nom. sg. f. — boundary-law) · साधुसंमता (nom. sg. f. — approved by the virtuous)
 
 **Imagery, sound & craft:** *avadhi…maryādā* — limit, boundary: the price-custom drawn as a surveyed frontier both men stand within.
 
@@ -233,7 +233,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Having spoken thus, that mighty-splendoured one gave Śalya gold, worked and unworked, and wondrous jewels by the thousands.
 
-**Word-by-word:** *iti uktvā saḥ mahā-tejāḥ śāta-kumbhaṃ kṛta-akṛtam* (having spoken thus, the mighty-splendored Bhīṣma gave Śalya gold, both wrought and unwrought) · *ratnāni ca vicitrāṇi śalyāya adāt sahasraśaḥ* (wondrous jewels by the thousands)
+**Word-by-word:** इति (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · सः (nom. sg. m. — he) · महातेजाः (nom. sg. m. — of great splendour) · शातकुम्भम् (acc. sg. n. — gold) · कृताकृतम् (acc. sg. n. — wrought and unwrought) · रत्नानि (acc. pl. n. — jewels) · च (indecl. — and) · विचित्राणि (acc. pl. n. — wondrous) · शल्याय (dat. sg. m. — to Śalya) · अदात् (imperf. 3 sg. of √dā — gave) · सहस्रशः (indecl. — by thousands)
 
 **Imagery, sound & craft:** *kṛta-akṛtam* — worked and unworked gold: raw and refined wealth poured out indistinguishable in mass.
 
@@ -249,7 +249,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Elephants and horses and chariots indeed, and garments and ornaments, and gems, pearls, and coral — the son of Gaṅgā bestowed, auspicious.
 
-**Word-by-word:** *gajān aśvān rathān ca eva vāsāṃsi ābharaṇāni ca* (elephants, horses, chariots, garments, ornaments) · *maṇi-muktā-pravālaṃ ca gāṅgeyaḥ vyasṛjat śubham* (gems, pearls, and coral did the son of Gaṅgā bestow)
+**Word-by-word:** गजान् (acc. pl. m. — elephants; printed गजान्) · अश्वान् (acc. pl. m. — horses) · रथान् (acc. pl. m. — chariots; printed अत्रथांश्) · च (indecl. — and) · एव (indecl. — also) · वासांसि (acc. pl. n. — garments) · आभरणानि (acc. pl. n. — ornaments) · च (indecl. — and) · मणिमुक्ताप्रवालम् (acc. sg. n. — gems, pearls and coral: मणि gem + मुक्ता pearl + प्रवाल coral) · च (indecl. — and) · गाङ्गेयः (nom. sg. m. — son of Gaṅgā) · व्यसृजत् (imperf. 3 sg. of vi-√sṛj — bestowed) · शुभम् (acc. sg. n. — auspicious)
 
 **Imagery, sound & craft:** The price-catalogue doubles: living wealth (elephants, horses) and dead wealth (gems, coral) in one inventory breath.
 
@@ -265,7 +265,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Having taken all that wealth, Śalya, deeply pleased in mind, having adorned [her], gave that sister to the bull among the Kurus.
 
-**Word-by-word:** *pragṛhya dhanaṃ sarvaṃ śalyaḥ sampṛīta-mānasaḥ* (accepting all that wealth with a deeply gratified heart) · *dadau tāṃ samalaṅkṛtya svasāraṃ kaurava-ṛṣabhe* (Śalya adorned his sister and bestowed her upon that bull among the Kurus)
+**Word-by-word:** प्रगृह्य (gerund of pra-√grah — having accepted; printed त्प्रगृह्य) · धनम् (acc. sg. n. — wealth) · सर्वम् (acc. sg. n. — all) · शल्यः (nom. sg. m. — Śalya) · संप्रीतमानसः (nom. sg. m. — with a gratified mind) · ददौ (perf. 3 sg. of √dā — gave) · ताम् (acc. sg. f. — her) · समलङ्कृत्य (gerund of sam-alam-√kṛ — having adorned; printed समलङ्गत्य) · स्वसारम् (acc. sg. f. — sister) · कौरवर्षभे (loc. sg. m. — to the bull of the Kauravas)
 
 **Imagery, sound & craft:** *sampṛīta-mānasaḥ* — heart fully pleased: the custom satisfied, consent arrives adorned like the bride.
 
@@ -283,7 +283,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** He, that Mādrī having taken, Bhīṣma son of the Ocean-going [river], the wise, came to the city, entered Elephant-named [Hastināpura].
 
-**Word-by-word:** *saḥ tāṃ mādrīm upādāya bhīṣmaḥ sāgara-gā-sutaḥ* (taking Mādrī with him, the wise Bhīṣma, son of the Ocean-going river) · *ājagāma purīṃ dhīmān praviṣṭaḥ gaja-sāhvayam* (returned and entered the city named after the elephant)
+**Word-by-word:** सः (nom. sg. m. — he) · ताम् (acc. sg. f. — her) · माद्रीम् (acc. sg. f. — Mādrī) · उपादाय (gerund of upa-ā-√dā — taking) · भीष्मः (nom. sg. m. — Bhīṣma) · सागरगासुतः (nom. sg. m. — son of the ocean-going river) · आजगाम (perf. 3 sg. of ā-√gam — came) · पुरीम् (acc. sg. f. — city) · धीमान् (nom. sg. m. — wise) · प्रविष्टः (nom. sg. m. — entered) · गजसाह्वयम् (acc. sg. n. — Gajasāhvaya, Hāstinapura)
 
 **Imagery, sound & craft:** *gaja-sāhvayam* — "Elephant-named": Hastināpura entered under its beast-name, the bride fetched home to the city of elephants.
 
@@ -299,7 +299,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Then, a desired day having come, an hour approved by the good, Bhīṣma caused the wedding of high-souled Pāṇḍu; King Pāṇḍu took Mādrī's hand according to rule.
 
-**Word-by-word:** *tataḥ iṣṭe ahani prāpte muhūrte sādhu-sammate* (then, when a favorable day and an auspicious hour approved by the virtuous arrived) · *vivāhaṃ kārayām āsa bhīṣmaḥ pāṇḍoḥ mahātmanaḥ* (Bhīṣma caused the wedding of the high-souled Pāṇḍu to be performed) · *jagrāha vidhivat pāṇiṃ mādryāḥ pāṇḍuḥ narādhipaḥ* (King Pāṇḍu took Mādrī's hand according to the rites)
+**Word-by-word:** ततः (indecl. — then) · इष्टे (loc. sg. m. — auspicious) · अहनि (loc. sg. n. — day; printed इष्टेऽ्हनि) · प्राप्ते (loc. sg. m. — arrived) · मुहूर्ते (loc. sg. m. — hour; printed मुहू्े) · साधुसंमते (loc. sg. m. — approved by the virtuous) · विवाहम् (acc. sg. m. — marriage) · कारयामास (perf. 3 sg. of caus. √kṛ — caused to be performed) · भीष्मः (nom. sg. m. — Bhīṣma) · पाण्डोः (gen. sg. m. — of Pāṇḍu) · महात्मनः (gen. sg. m. — great-souled) · जग्राह (perf. 3 sg. of √grah — took) · विधिवत् (indecl. — according to rite) · पाणिम् (acc. sg. m. — hand) · माद्र्याः (gen. sg. f. — of Mādrī) · पाण्डुः (nom. sg. m. — Pāṇḍu) · नराधिपः (nom. sg. m. — king)
 
 **Imagery, sound & craft:** The triple verse's long fuse: day, hour, rite — Bhīṣma as wedding-officiant, the celibate performing the hand-taking he forswore.
 
@@ -315,7 +315,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** Then, the wedding completed, that king, joy of the Kurus, installed that radiant wife in a splendid palace.
 
-**Word-by-word:** *tataḥ vivāhe nirvṛtte saḥ rājā kuru-nandanaḥ* (when the wedding was completed, that king, joy of the Kurus) · *sthāpayām āsa tāṃ bhāryāṃ śubhe veśmani bhāminīm* (installed his radiant bride in a splendid palace)
+**Word-by-word:** ततः (indecl. — then) · विवाहे (loc. sg. m. — when the marriage) · निर्वृत्ते (loc. sg. m. — completed) · सः (nom. sg. m. — he) · राजा (nom. sg. m. — king) · कुरुनन्दनः (nom. sg. m. — delight of the Kurus) · स्थापयामास (perf. 3 sg. of caus. √sthā — installed) · ताम् (acc. sg. f. — that) · भार्याम् (acc. sg. f. — wife) · शुभे (loc. sg. n. — splendid) · वेश्मनि (loc. sg. n. — palace) · भामिनीम् (acc. sg. f. — radiant woman)
 
 **Imagery, sound & craft:** *śubhe veśmani* — "in a splendid house": the bride installed like Kuntī before her, the palace repeating its welcome.
 
@@ -331,7 +331,7 @@ Vaiśampāyana said: then the wise Bhīṣma, son of Śaṃtanu, set his mind up
 
 **What happens:** He with those two wives sported together, that foremost of kings — with Kuntī and with Mādrī, O lord of kings, as desired, as pleased.
 
-**Word-by-word:** *saḥ tābhyāṃ vyacarat sārdhaṃ bhāryābhyāṃ rāja-sattamaḥ* (that foremost of kings sported joyfully with his two wives) · *kuntyā mādryā ca rāja-indraḥ yathā-kāmaṃ yathā-sukham* (Kuntī and Mādrī, according to his wish and pleasure)
+**Word-by-word:** सः (nom. sg. m. — he) · ताभ्याम् (instr. dual f. — with the two) · व्यचरत् (imperf. 3 sg. of vi-√car — sported) · सार्धम् (indecl. — together) · भार्याभ्याम् (instr. dual f. — with the two wives) · राजसत्तमः (nom. sg. m. — best of kings) · कुन्त्या (instr. sg. f. — with Kuntī) · माद्रया (instr. sg. f. — with Mādrī) · च (indecl. — and) · राजेन्द्रः (nom. sg. m. — lord of kings) · यथाकामम् (indecl. — according to desire) · यथासुखम् (indecl. — according to pleasure)
 
 **Imagery, sound & craft:** *yathā-kāmaṃ yathā-sukham* — as desired, as pleased: the doubled as-so formula of a household at ease, before desire's price arrives.
 

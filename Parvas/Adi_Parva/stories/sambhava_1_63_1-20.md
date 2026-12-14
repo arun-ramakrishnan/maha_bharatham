@@ -20,7 +20,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Vaiśampāyana offers to recite the Pūru line and its names.
 
-**Word-by-word:** *pūroḥ vaṃśam* (the lineage of Pūru) · *dhanyam* (auspicious) · *amitatejasām rājñām* (of kings of immeasurable splendor) · *pitṝṇāṃ te* (of your forefathers) · *nāmāni me śṛṇu* (hear their names from me).
+**Word-by-word:** पूरोः (gen. sg. m. — of Pūru) · वंशम् (acc. sg. m. — lineage) · अहम् (nom. sg. — I) · धन्यम् (acc. sg. m. — blessed) · राज्ञाम् (gen. pl. m. — of kings) · अमिततेजसाम् (gen. pl. m. — of boundless might: अ + मित + तेजस्) · प्रवक्ष्यामि (fut. 1 sg. of pra-√vac — I shall proclaim) · पितॄणाम् (gen. pl. m. — of the ancestors; printed पितृणां) · ते (gen. sg. — your) · तेषाम् (gen. pl. m. — of them) · नामानि (acc. pl. n. — names) · मे (gen. sg. — my) · शृणु (imper. 2 sg. of √śru — hear)
 
 **Imagery, sound & craft:** The listing formula ("hear the names") turns genealogy into recitation.
 
@@ -34,7 +34,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Brahmā from the Unmanifest; Marīci and Dakṣa from him.
 
-**Word-by-word:** *avyaktaprabhavaḥ* (arising from the Unmanifest) · *śāśvataḥ nityaḥ avyayaḥ* (eternal, constant, imperishable) · *prajāpatiḥ* (Lord of Creatures).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A cascade of eternal adjectives before the first birth.
 
@@ -48,7 +48,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Dakṣa from the thumb, Marīci from the eyes; Kaśyapa and Aditi join the lines.
 
-**Word-by-word:** *aṅguṣṭhāt dakṣam asṛjat* (from the thumb he made Dakṣa) · *akṣibhyāṃ ca marīcinam* (and from the eyes Marīci) · *aditiḥ* (Aditi).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Body parts become ancestors: the creator's anatomy is the family tree.
 
@@ -62,7 +62,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Aditi + Kaśyapa → Vivasvān; Vivasvān → Manu; Manu → Ilā.
 
-**Word-by-word:** *adityāṃ kaśyapāt* (in Aditi from Kaśyapa) · *vivasvān* (the Sun) · *menur manuḥ* (Manu) · *manoḥ ilā* (from Manu, Ilā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The chain compresses whole generations into names.
 
@@ -76,7 +76,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Ilā → Purūravas → Āyus → Nahuṣa → Yayāti.
 
-**Word-by-word:** *purūravāḥ* (Purūravas) · *āyuḥ* (Āyus) · *nahuṣaḥ* (Nahuṣa) · *yayātiḥ* (Yayāti).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Short clauses, like a litany of links.
 
@@ -90,7 +90,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Yayāti's two wives are named with their fathers.
 
-**Word-by-word:** *dve bhārye* (two wives) · *devayānī* (Devayānī) · *śarmiṣṭhā* (Śarmiṣṭhā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Naming both mothers prepares the split of the line.
 
@@ -104,7 +104,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Devayānī bears Yadu and Turvasu; Śarmiṣṭhā bears Druhyu, Anu, and Pūru.
 
-**Word-by-word:** *anuvaṃśaḥ* (genealogical verse) · *yaduṃ ca turvasuṃ ca* (Yadu and Turvasu) · *druhyuṃ ca anuṃ ca pūruṃ ca* (Druhyu, Anu, and Pūru).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse-formula marks the clan's foundation moment.
 
@@ -118,7 +118,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Yadu → Yādavas.
 
-**Word-by-word:** *tatra* (among them) · *yadoḥ yādavāḥ* (from Yadu the Yādavas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A bare tribal etymology.
 
@@ -132,7 +132,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Pūru → Pauravas; Kausalyā bears Janamejaya.
 
-**Word-by-word:** *pauroḥ puravāḥ* (from Pūru the Pauravas) · *bhāryā kausalyā* (wife Kausalyā) · *jajñe janamejayaḥ* (Janamejaya was born).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names "Pūru" and "Paurava" ring against each other.
 
@@ -146,7 +146,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Janamejaya does three aśvamedhas; after Viśvajit he retires to the forest.
 
-**Word-by-word:** *trīn hayamedhān ājahāra* (performed three horse-sacrifices) · *viśvajitā iṣṭvā* (having sacrificed with Viśvajit) · *vanam praviveśa* (entered the forest).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The king's arc in one verse: sacrifice, then retreat.
 
@@ -162,7 +162,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Conquering the east to sunrise gives him the name Prācīnvān.
 
-**Word-by-word:** *prācīṃ diśaṃ jigāya* (conquered the eastern quarter) · *yāvat sūryodayāt* (as far as sunrise) · *tatsya prācīnatvam* (his "easternness").
+**Word-by-word:** यः (nom. sg. m. — who) · प्राचीम् (acc. sg. f. — eastern) · दिशम् (acc. sg. f. — direction) · जिगाय (perf. 3 sg. of √ji — conquered) · यावत् (indecl. — as far as) · सूर्योदयात् (abl. sg. m. — from sunrise: सूर्य + उदय) · तत् (nom. sg. n. — that) · तस्य (gen. sg. m. — of him) · प्राचीनत्वम् (nom. sg. n. — being eastern: प्राचीन + त्व)
 
 **Imagery, sound & craft:** Geography becomes a name.
 
@@ -176,7 +176,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Prācīnvān marries Aśmakī of the Yādavas; Śayyāti is born.
 
-**Word-by-word:** *āśmakīm yādavīm* (Aśmakī the Yādava) · *śayyātiḥ* (Śayyāti).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The intermarriage of Pūru and Yadu lines is noted.
 
@@ -190,7 +190,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Śayyāti marries Varāṅgī, Triśaṅku's daughter; Ahaṃyāti is born.
 
-**Word-by-word:** *triśaṅkoḥ duhitaram* (Triśaṅku's daughter) · *varāṅgīm* (Varāṅgī) · *ahaṃyātiḥ* (Ahaṃyāti).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Triśaṅku is a famous mythic king, tying the line to larger tales.
 
@@ -204,7 +204,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Ahaṃyāti marries Bhānumatī, Kṛtavīrya's daughter; Sārvabhauma is born.
 
-**Word-by-word:** *kṛtavīrya-duhitaraṃ* (Kṛtavīrya's daughter) · *bhānumatīm* (Bhūnumatī, "the radiant") · *sārvabhaumaḥ* (Sārvabhauma, "universal sovereign").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Names like "Radiant" and "Universal Sovereign" compress hopes.
 
@@ -218,7 +218,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Sārvabhauma conquers and weds Sundarā of Kekaya; Jayatsena is born.
 
-**Word-by-word:** *jitvā ājahāra* (having conquered, carried off) · *kaikayīm sundarām* (Sundarā of Kekaya) · *jayatsenaḥ* (Jayatsena, "whose army conquers").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Marriage-by-capture is reported without comment.
 
@@ -232,7 +232,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Jayatsena marries Suśravā of Vidarbha; Aparācīna is born.
 
-**Word-by-word:** *vaidarbhīm* (Vidarbha woman) · *suśravām* (Suśravā, "of good fame") · *aparācīnaḥ* (Aparācīna, "western" in contrast to Prācīnvān).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The name "Aparācīna" answers "Prācīnvān": east and west in one family.
 
@@ -246,7 +246,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Aparācīna marries another Vidarbha princess, Maryādā; Ariha is born.
 
-**Word-by-word:** *aparām vaidarbhīm* (another Vidarbha woman) · *maryādām* (Maryādā, "boundary/limit") · *arihaḥ* (Ariha).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Maryādā" is an abstract noun used as a name: boundary.
 
@@ -260,7 +260,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Ariha marries an Aṅga princess; Mahābhauma is born.
 
-**Word-by-word:** *aṅgīm* (Aṅga woman) · *mahābhaumaḥ* (Mahābhauma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The repeated "indeed" (*khalu*) gives a drone to the list.
 
@@ -274,7 +274,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** Mahābhauma marries Suyajñā, Prasenajit's daughter; Ayutānāyī is born.
 
-**Word-by-word:** *prasenajit-duhitaram* (Prasenajit's daughter) · *suyajñām* (Suyajñā, "good sacrifice") · *ayutānāyī* (Ayutānāyī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Suyajñā" prepares the sacrifice-etymology of the next verse.
 
@@ -288,7 +288,7 @@ Vaiśampāyana begins the Pūru lineage, "the auspicious line of your forefather
 
 **What happens:** At the Puruṣamedha he brought ten thousand men: hence his name.
 
-**Word-by-word:** *puruṣamedhe* (at the Puruṣamedha) · *puruṣāṇām ayutam ānayat* (brought ten thousand men) · *ayutānāyitvam* (the state of being "bringer of ten thousand").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The etymology doubles as a grim little image.
 

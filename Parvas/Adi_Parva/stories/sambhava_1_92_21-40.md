@@ -22,7 +22,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Duṣyanta declares his mind never inclines toward anyone but a Kṣatriya maiden — not sages' daughters, nor lower or higher women.
 
-**Word-by-word:** *na me anyatra kṣatriyāyāḥ* (not elsewhere than a Kṣatriya maiden) · *manaḥ jātu pravartate* (my mind ever turns) · *ṛṣi-putrīṣu ca anyāsu* (nor toward other sages' daughters) · *na avarāsu parāsu ca* (not lower, not higher)
+**Word-by-word:** न (indecl. — not) · मे (gen. sg. — my) · अन्यत्र (indecl. — elsewhere) · क्षत्रियायाः (abl. sg. f. — from a Kṣatriya woman) · मनः (nom. sg. n. — mind) · जातु (indecl. — ever) · प्रवर्तते (pres. 3 sg. of pra-√vṛt — turns) · ऋषिपुत्रीषु (loc. pl. f. — among daughters of sages: ऋषि + पुत्री) · च (indecl. — and) · अन्यासु (loc. pl. f. — other) · न (indecl. — not) · अवरासु (loc. pl. f. — inferior) · परासु (loc. pl. f. — other) · च (indecl. — and)
 
 **Imagery, sound & craft:** The exclusive mind drawn as a compass that will point one way only — station by station refused.
 
@@ -38,7 +38,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Therefore know him wholly devoted; since his heart is fixed on her, she must be a Kṣatriya — tell who you are, O sweet-voiced!
 
-**Word-by-word:** *tasmāt praṇihita-ātmānaṃ viddhi mām* (know me wholly devoted) · *kala-bhāṣiṇi* (O sweet-voiced) · *yasyāṃ me tvayi bhāvaḥ asti* (whose heart... mine toward you is) · *kṣatriyā hi asi kā vada* (surely you are a Kṣatriya; who are you? tell)
+**Word-by-word:** तस्मात् (indecl. — therefore) · प्रणिहितात्मानम् (acc. sg. m. — with mind fixed: प्रणिहित + आत्मन्) · विद्धि (imper. 2 sg. of √vid — know; printed विद्दधि) · माम् (acc. sg. — me) · कलभाषिणि (voc. sg. f. — O sweet-voiced one: कल + भाषिणी) · यस्याम् (loc. sg. f. — in whom) · मे (gen. sg. — my) · त्वयि (loc. sg. — in you) · भावः (nom. sg. m. — love) · अस्ति (pres. 3 sg. of √as — is) · क्षत्रिया (nom. sg. f. — Kṣatriya woman) · हि (indecl. — for) · असि (pres. 2 sg. — you are) · का (nom. sg. f. — who) · वद (imper. 2 sg. of √vad — say)
 
 **Imagery, sound & craft:** Devotion proclaimed as addressed letter: ‘know me’ — identity offered for her inspection.
 
@@ -54,7 +54,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Truly his heart does not force toward a Brāhmaṇa woman; he serves her — 'love one devoted to you; enjoy my kingdom, O wide-eyed; think no otherwise!'
 
-**Word-by-word:** *na hi me bhīru viprāyāṃ manaḥ prasahate gatim* (my mind, timid one, does not force its way to a Brāhmaṇa woman) · *bhaje tvām āyata-apāṅge* (I serve you, long-eyed) · *bhaktaṃ bhajitum arhasi* (love one devoted) · *bhuṅkṣva rājyaṃ viśālākṣi* (enjoy the kingdom, wide-eyed) · *buddhiṃ mā tv anyathā kṛthāḥ* (make no other thought)
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for) · मे (gen. sg. — my) · भीरु (voc. sg. f. — O timid one) · विप्रायाम् (loc. sg. f. — in a Brahmin woman) · मनः (nom. sg. n. — mind) · प्रसहते (pres. 3 sg. of pra-√sah — prevails) · गतिम् (acc. sg. f. — course) · भजे (pres. 1 sg. of √bhaj — I resort to) · त्वाम् (acc. sg. — you) · आयतापाङ्गे (voc. sg. f. — O one with long eyes: आयत + अपाङ्ग) · भक्तम् (acc. sg. m. — devoted) · भजितुम् (inf. of √bhaj — to resort to) · अर्हसि (pres. 2 sg. of √arh — you ought) · भुङ्क्ष्व (imper. 2 sg. of √bhuj — enjoy; printed भुङ्ग) · राज्यम् (acc. sg. n. — kingdom) · विशालाक्षि (voc. sg. f. — O wide-eyed one: विशाल + अक्षि) · बुद्धिम् (acc. sg. f. — intelligence) · मा (indecl. — do not) · त्वम् (nom. sg. — you; printed मात्व्) · अन्यथा (indecl. — otherwise) · कृथाः (opt. 2 sg. of √kṛ — make)
 
 **Imagery, sound & craft:** The kingdom itself put up as the suitor's gift: ‘enjoy my kingdom’ — rule as dowry.
 
@@ -70,7 +70,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Thus addressed in the hermitage, the maiden smiled and spoke words of exceedingly sweet syllables.
 
-**Word-by-word:** *evam uktā tu sā kanyā* (thus addressed, that maiden) · *tena rājñā tam āśrame* (by that king in that hermitage) · *uvāca hasatī vākyam* (spoke smiling a speech) · *idaṃ su-madhura-akṣaram* (this of sweet syllables)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ता (nom. sg. f. — addressed) · तु (indecl. — but) · सा (nom. sg. f. — she) · कन्या (nom. sg. f. — maiden) · तेन (instr. sg. m. — by him) · राज्ञा (instr. sg. m. — by the king) · आश्रमे (loc. sg. m. — in the hermitage) · उवाच (perf. 3 sg. — said) · हसती (nom. sg. f. pres. ptc. of √has — smiling) · वाक्यम् (acc. sg. n. — speech) · इदम् (acc. sg. n. — this) · सुमधुराक्षरम् (acc. sg. n. — with very sweet syllables: सु + मधुर + अक्षर)
 
 **Imagery, sound & craft:** Her smile answers prose with sweetness: ‘sweet syllables’ (sumadhura-akṣara) as counter-gift.
 
@@ -88,7 +88,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** She answers: 'I am known, O Duṣyanta, as the blessed Kaṇva's daughter — ascetic, steadfast, righteous, great-souled.'
 
-**Word-by-word:** *kaṇvasya ahaṃ bhagavataḥ* (of blessed Kaṇva, I) · *duṣyanta duhitā matā* (esteemed daughter, O Duṣyanta) · *tapasvinaḥ dhṛtimataḥ* (ascetic, firm-possessed) · *dharma-jñasya mahātmanaḥ* (dharma-knowing, great-souled)
+**Word-by-word:** कण्वस्य (gen. sg. m. — of Kaṇva) · अहम् (nom. sg. — I) · भगवतः (gen. sg. m. — of the blessed) · दुष्यन्त (voc. sg. m. — O Duṣyanta) · दुहिता (nom. sg. f. — daughter) · मता (nom. sg. f. — regarded) · तपस्विनः (gen. sg. m. — of the ascetic) · धृतिमतः (gen. sg. m. — of the steadfast) · धर्मज्ञस्य (gen. sg. m. — of the knower of dharma) · महात्मनः (gen. sg. m. — great-souled)
 
 **Imagery, sound & craft:** Self-introduction by gotra and epithets: ascetic, steadfast, righteous, great-souled.
 
@@ -104,7 +104,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'I am not independent, O best of kings; Kāśyapa is my elder and father; ask him alone for your desire; act not improperly.'
 
-**Word-by-word:** *a-svatantre asmi rājendra* (I am not independent, O king of kings) · *kāśyapaḥ me guruḥ pitā* (Kāśyapa is my elder, father) · *tam eva prārthaya svārtham* (him alone ask for your aim) · *na ayuktaṃ kartum arhasi* (you ought not do the improper)
+**Word-by-word:** अस्वतन्त्रा (nom. sg. f. — not independent: अ + स्वतन्त्र) · अस्मि (pres. 1 sg. of √as — I am) · राजेन्द्र (voc. sg. m. — O lord of kings) · काश्यपः (nom. sg. m. — Kaśyapa) · मे (gen. sg. — my) · गुरुः (nom. sg. m. — teacher) · पिता (nom. sg. m. — father) · तम् (acc. sg. m. — him) · एव (indecl. — just) · प्रार्थय (imper. 2 sg. of √prārth — ask) · स्वार्थम् (acc. sg. m. — your purpose: स्व + अर्थ) · न (indecl. — not) · अयुक्तम् (acc. sg. n. — improper) · कर्तुम् (inf. of √kṛ — to do) · अर्हसि (pres. 2 sg. — you ought)
 
 **Imagery, sound & craft:** Non-independence stated plainly: elder-father Kāśyapa must be asked; impropriety fenced off.
 
@@ -120,7 +120,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Duṣyanta replies: that world-honoured blessed sage is a lifelong celibate; even Dharma might swerve from course, yet the strict-vowed would never swerve.
 
-**Word-by-word:** *ūrdhva-retā mahābhāge* (lifelong-celibate, O illustrious lady) · *bhagavān loka-pūjitaḥ* (the blessed, world-honoured) · *calenat hi vṛttāt dharmaḥ api* (even Dharma might move from its course) · *na calet saṃśita-vrataḥ* (the strict-vowed would not move)
+**Word-by-word:** ऊर्ध्वरेताः (nom. sg. m. — with upward seed) · महाभागे (voc. sg. f. — O blessed one) · भगवान् (nom. sg. m. — blessed one; printed भगवाँल्) · लोकपूजितः (nom. sg. m. — worshipped by the world) · चलेनद्धि (printed; corrupt — ?) · वृत्तात् (abl. sg. n. — from conduct) · धर्मः (nom. sg. m. — dharma; printed हमोपि) · अपि (indecl. — even) · न (indecl. — not) · चलेत् (opt. 3 sg. of √cal — should move) · संशितव्रतः (nom. sg. m. — of firm vow; printed संशितत्रतः)
 
 **Imagery, sound & craft:** The celibate paradox posed as physics: Dharma itself might swerve; the strict-vowed will not.
 
@@ -136,7 +136,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'How then were you born his daughter, O fair-complexioned? Great is my doubt here; dispel it for me.'
 
-**Word-by-word:** *kathaṃ tvaṃ tasya duhitā saṃbhūtā* (how are you born his daughter) · *vara-varṇini* (O fair-complexioned) · *saṃśayaḥ me mahān atra* (my doubt here is great) · *tat me chettum iha arhasi* (that you ought here cut for me)
+**Word-by-word:** कथम् (indecl. — how) · त्वम् (nom. sg. — you) · तस्य (gen. sg. m. — of him) · दुहिता (nom. sg. f. — daughter) · संभूता (nom. sg. f. — born) · वरवर्णिनी (nom. sg. f. — fair-complexioned) · संशयः (nom. sg. m. — doubt) · मे (gen. sg. — my) · महान् (nom. sg. m. — great) · अत्र (indecl. — here) · तत् (acc. sg. n. — that) · मे (gen. sg. — for me) · छेत्तुम् (inf. of √chid — to cut off) · इह (indecl. — here) · अर्हसि (pres. 2 sg. — you ought)
 
 **Imagery, sound & craft:** Doubt (saṃśaya) named and assigned for cutting (chettum) — inquiry as surgery.
 
@@ -154,7 +154,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Śakuntalā begins: 'How this account came to me and how it happened of old — he who in the assembly of the good speaks himself otherwise than he is,'
 
-**Word-by-word:** *yathā ayam āgamaḥ mahyam* (as this account came to me) · *yathā ca idam abhūt purā* (and as this happened of old) · *anyathā santam ātmānam* (himself being otherwise) · *anyathā satsū bhāṣate* (speaks otherwise among the good)
+**Word-by-word:** यथा (indecl. — as) · अयम् (nom. sg. m. — this) · आगमः (nom. sg. m. — scripture) · मह्यम् (dat. sg. — to me) · यथा (indecl. — as) · च (indecl. — and) · इदम् (nom. sg. n. — this) · अभूत् (imperf. 3 sg. of √bhū — was) · पुरा (indecl. — formerly) · अन्यथा (indecl. — otherwise) · सन्तम् (acc. sg. m. — being) · आत्मानम् (acc. sg. m. — self) · अन्यथा (indecl. — otherwise) · सत्सु (loc. pl. m. — among the good) · भाषते (pres. 3 sg. of √bhāṣ — speaks)
 
 **Imagery, sound & craft:** A maxim precedes the tale: misrepresenting oneself among the good brands the self-thief.
 
@@ -170,7 +170,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'that fool, enveloped in sin, is a thief who steals his own self. Hear, O king, the exact truth of how I am the sage's daughter.'
 
-**Word-by-word:** *saḥ pāpena āvṛtaḥ mūrkhaḥ* (that fool enveloped in sin) · *tena ātma-apahārakaḥ* (by that, a self-thief) · *śṛṇu rājan yathā-tattvam* (hear, O king, the truth) · *yathā asmi duhitā muneḥ* (how I am the sage's daughter)
+**Word-by-word:** सः (nom. sg. m. — he) · पापेन (instr. sg. n. — by sin) · आवृतः (nom. sg. m. — covered) · मूर्खः (nom. sg. m. — fool) · तेन (instr. sg. n. — by that) · आत्मापहारकः (nom. sg. m. — self-deceiver: आत्म + अपहारक) · शृणु (imper. 2 sg. of √śru — hear) · राजन् (voc. sg. m. — O king; printed राजन्य्) · यथातत्त्वम् (indecl. — according to truth) · यथा (indecl. — as) · अस्मि (pres. 1 sg. — I am) · दुहिता (nom. sg. f. — daughter) · मुनेः (gen. sg. m. — of the sage)
 
 **Imagery, sound & craft:** Theft metaphor: sin-enveloped self-stealing — identity crime before the confession.
 
@@ -186,7 +186,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Once a certain sage came and inquired of her birth: 'Since you are a lifelong celibate, whence is this Śakuntalā?' (repaired store cell).
 
-**Word-by-word:** *ṛṣiḥ kaścit iha āgamya* (a certain sage having come here) · *mama janma abhyacodayat* (asked about my birth) · *ūrdhva-retā yathā asi tvam* (since you are a lifelong celibate) · *kutaḥ tvam iyaṃ śakuntalā* (whence is this Śakuntalā?)
+**Word-by-word:** ऋषिः (nom. sg. m. — sage) · कश्चित् (nom. sg. m. — some) · इह (indecl. — here) · आगम्य (gerund of ā-√gam — having come) · मम (gen. sg. — my) · जन्म (acc. sg. n. — birth) · अभ्यचोदयत् (imperf. 3 sg. of abhi-√cud — questioned) · ऊर्ध्वरेताः (nom. sg. m. — with upward seed) · यथा (indecl. — as) · असि (pres. 2 sg. — you are) · त्वम् (nom. sg. — you) · कुतः (indecl. — whence) · तु (indecl. — then; printed त्वे?) · इयम् (nom. sg. f. — she) · शकुन्तला (nom. sg. f. — Śakuntalā)
 
 **Imagery, sound & craft:** An unnamed sage's question inside the tale: origin-story framed as interrogation.
 
@@ -202,7 +202,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'How was a daughter born to you? Tell me the truth, O Kāśyapa!' — hear, O king, what the blessed sage told him.
 
-**Word-by-word:** *putrī tvattaḥ kathaṃ jātā* (how born a daughter from you) · *tat tvam me brūhi kāśyapa* (that tell me, O Kāśyapa) · *tasmai provāca bhagavān yathā* (to him the blessed spoke how) · *tat śṛṇu pārthiva* (that hear, O king)
+**Word-by-word:** पुत्री (nom. sg. f. — daughter) · त्वत्तः (abl. sg. — from you) · कथम् (indecl. — how) · जाता (nom. sg. f. — born) · तत् (acc. sg. n. — that; printed त्त्ं) · मे (dat. sg. — to me) · ब्रूहि (imper. 2 sg. of √brū — tell) · काश्यप (voc. sg. m. — O Kaśyapa) · तस्मै (dat. sg. m. — to him) · प्रोवाच (perf. 3 sg. of pra-√vac — said) · भगवान् (nom. sg. m. — blessed one) · यथा (indecl. — as) · तत् (acc. sg. n. — that) · शृणु (imper. 2 sg. — hear; printed छणु) · पार्थिव (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** The questioning nested twice — inquirer to Kaṇva, Kaṇva's answer retold to the king.
 
@@ -220,7 +220,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Kaṇva said: 'Long ago Viśvāmitra, practising mighty austerity, fiercely tormented Śakra, lord of the hosts of gods.'
 
-**Word-by-word:** *tapyamānaḥ kila purā viśvāmitraḥ* (Viśvāmitra practising long ago) · *mahat tapaḥ* (mighty austerity) · *su-bhṛśaṃ tāpayām āsa śakraṃ* (fiercely tormented Śakra) · *sura-gaṇa-īśvaram* (lord of the god-hosts)
+**Word-by-word:** तप्यमानः (nom. sg. m. pres. pass. ptc. of √tap — practicing austerity) · किल (indecl. — indeed) · पुरा (indecl. — formerly) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · महत् (acc. sg. n. — great) · तपः (acc. sg. n. — austerity) · सुभृशम् (indecl. — very greatly) · तापयामास (perf. 3 sg. caus. of √tap — tormented) · शक्रम् (acc. sg. m. — Śakra) · सुरगणेश्वरम् (acc. sg. m. — lord of the hosts of gods: सुर + गण + ईश्वर)
 
 **Imagery, sound & craft:** Austerity as siege-engine: Viśvāmitra torments Śakra the way fire torments a house.
 
@@ -236,7 +236,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Fearing 'blazing with energy through austerity, this sage may cast me from my throne', Purandara spoke thus to Menakā.
 
-**Word-by-word:** *tapasā dīpta-vīryaḥ ayam* (this one, energy blazing by austerity) · *sthānāt māṃ cyāvayet iti* (may cast me from my seat — fearing) · *bhītaḥ purandaraḥ tasmāt* (therefore fearing, Purandara) · *menakām idam abravīt* (spoke this to Menakā)
+**Word-by-word:** तपसा (instr. sg. n. — by austerity) · दीप्तवीर्यः (nom. sg. m. — of blazing power: दीप्त + वीर्य) · अयम् (nom. sg. m. — this one) · स्थानात् (abl. sg. n. — from position) · माम् (acc. sg. — me) · च्यावयेत् (opt. 3 sg. caus. of √cyu — would cause to fall) · इति (indecl. — thus) · भीतः (nom. sg. m. — afraid) · पुरन्दरः (nom. sg. m. — destroyer of cities, Indra) · तस्मात् (indecl. — therefore) · मेनकाम् (acc. sg. f. — Menakā) · इदम् (acc. sg. n. — this) · अब्रवीत् (imperf. 3 sg. of √brū — said)
 
 **Imagery, sound & craft:** Fear quoted in direct speech: ‘may cast me from my throne’ — heaven's panic in quotation marks.
 
@@ -252,7 +252,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'By the divine qualities of the apsarases, O Menakā, you surpass all others; do what is best for me, O auspicious one; hear what I shall tell you' (re-seated store cell).
 
-**Word-by-word:** *guṇaiḥ apsarasaṃ divyaiḥ* (by divine apsarases' qualities) · *menake tvaṃ viśiṣyase* (O Menakā, you surpass) · *śreyaḥ me kuru kalyāṇi* (do the good for me, O auspicious) · *yat tvām vakṣyāmi tat śṛṇu* (what I shall tell you, hear that)
+**Word-by-word:** गुणैः (instr. pl. m. — by qualities) · अप्सरसाम् (gen. pl. f. — of Apsarases) · दिव्यैः (instr. pl. m. — divine) · मेनके (voc. sg. f. — O Menakā) · त्वम् (nom. sg. — you) · विशिष्यसे (pres. pass. 2 sg. of vi-√śiṣ — are distinguished) · श्रेयः (acc. sg. n. — good) · मे (gen. sg. — for me) · कुरु (imper. 2 sg. of √kṛ — do) · कल्याणि (voc. sg. f. — O auspicious one) · यत् (acc. sg. n. — which) · त्वाम् (acc. sg. — you) · वक्ष्यामि (fut. 1 sg. of √vac — I shall tell) · तत् (acc. sg. n. — that) · शृणु (imper. 2 sg. — hear; printed छणु)
 
 **Imagery, sound & craft:** Flattery as procurement: ‘you surpass all apsarases’ — the commission opens with praise.
 
@@ -268,7 +268,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'This Viśvāmitra of mighty austerity, sun-resplendent, practising terrible penance, makes my heart tremble.'
 
-**Word-by-word:** *asau āditya-saṅkāśaḥ viśvāmitraḥ mahā-tapāḥ* (that sun-like Viśvāmitra, mighty-ascetic) · *tapyamānaḥ tapaḥ ghoraṃ* (practising terrible penance) · *mama kampayate manaḥ* (makes my heart tremble)
+**Word-by-word:** असौ (nom. sg. m. — that one) · आदित्यसंकाशः (nom. sg. m. — resembling the sun; printed आदित्यशङ्काशो) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · महातपाः (nom. sg. m. — of great austerity) · तप्यमानः (nom. sg. m. pres. pass. ptc. — practicing austerity) · तपः (acc. sg. n. — austerity) · घोरम् (acc. sg. n. — fearsome) · मम (gen. sg. — my) · कम्पयते (pres. 3 sg. caus. of √kamp — causes to tremble) · मनः (acc. sg. n. — mind)
 
 **Imagery, sound & craft:** Sun-like ascetic, heart-trembling — magnitude measured by a god's pulse.
 
@@ -286,7 +286,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'O Menakā, slender-waisted, this Viśvāmitra is your charge! Rigid in vows, exceedingly hard to assail, he abides in fierce austerity.'
 
-**Word-by-word:** *menake tava bhāraḥ ayam viśvāmitraḥ* (Menakā, this Viśvāmitra is your charge) · *su-madhyame* (O slender-waisted) · *śaṃsita-ātmā su-durdhaṣaḥ* (vow-rigid, exceedingly hard to assail) · *ugre tapasi vartate* (abides in fierce austerity)
+**Word-by-word:** मेनके (voc. sg. f. — O Menakā) · तव (gen. sg. — your) · भारः (nom. sg. m. — responsibility) · अयम् (nom. sg. m. — this) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · सुमध्यमे (voc. sg. f. — O slender-waisted one) · शंसितात्मा (nom. sg. m. — of disciplined self; printed शंसितात्मा, for संशितात्मा) · सुदुर्धर्षः (nom. sg. m. — very hard to assail; printed सुदुर्ध्ष) · उग्रे (loc. sg. n. — in fierce) · तपसि (loc. sg. n. — austerity) · वर्तते (pres. 3 sg. of √vṛt — engages)
 
 **Imagery, sound & craft:** Charge assigned (tava bhāraḥ): ‘your burden is this Viśvāmitra’ — duty transferred by vocative.
 
@@ -302,7 +302,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'Lest he cast me from my seat — go entice him; obstruct his austerity and do me this highest favour!'
 
-**Word-by-word:** *saḥ māṃ na cyāvayet sthānāt* (lest he cast me from my seat) · *taṃ vai gatvā pralobhaya* (go, indeed, entice him) · *cara tasya tapaḥ-vighnam* (work obstruction of his austerity) · *kuru me priyam uttamam* (do my highest favour)
+**Word-by-word:** सः (nom. sg. m. — he) · माम् (acc. sg. — me) · न (indecl. — not) · च्यावयेत् (opt. 3 sg. caus. — would cause to fall) · स्थानात् (abl. sg. n. — from position) · तम् (acc. sg. m. — him) · वै (indecl. — indeed) · गत्वा (gerund of √gam — having gone) · प्रलोभय (imper. 2 sg. of pra-√lubh caus. — entice) · चर (imper. 2 sg. of √car — perform) · तस्य (gen. sg. m. — of him) · तपोविघ्नम् (acc. sg. m. — obstruction of austerity: तपस् + विघ्न) · कुरु (imper. 2 sg. — do) · मे (gen. sg. — for me) · प्रियम् (acc. sg. n. — dear) · उत्तमम् (acc. sg. n. — best)
 
 **Imagery, sound & craft:** Enticement commanded as favour: obstruct penance, ‘do my highest good’.
 
@@ -318,7 +318,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** 'With beauty, youth, sweetness, graceful gestures, smiles and speech, allure him, O fair-hipped, and turn him from his penance.'
 
-**Word-by-word:** *rūpa-yauvana-mādhurya-ceṣṭita-smita-bhāṣaṇaiḥ* (by beauty, youth, sweetness, gestures, smiles, speech) · *lobhayitvā vara-ārohe* (having allured, O fair-hipped) · *tapasaḥ taṃ nivartaya* (turn him from penance)
+**Word-by-word:** रूपयौवनमाधुर्यचेष्टितस्मितभाषणैः (instr. pl. n. — by beauty, youth, sweetness, gestures, smiles and speech: रूप + यौवन + माधुर्य + चेष्टित + स्मित + भाषण) · लोभयित्वा (gerund of caus. √lubh — having enticed) · वरारोहे (voc. sg. f. — O fair-hipped one) · तपसः (abl. sg. n. — from austerity) · तम् (acc. sg. m. — him) · निवर्तय (imper. 2 sg. caus. of ni-√vṛt — turn away)
 
 **Imagery, sound & craft:** A fivefold instrument list — beauty, youth, sweetness, gesture, smile, speech — allure as toolkit.
 
@@ -334,7 +334,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Menakā said: 'That blessed sage is of mighty splendour and likewise mighty austerity; and wrathful too — this even your lordship knows!'
 
-**Word-by-word:** *mahā-tejāḥ saḥ bhagavān* (that blessed one of mighty splendour) · *tathā eva ca mahā-tapāḥ* (and likewise mighty austerity) · *kopanaḥ ca tathā* (and wrathful likewise) · *hi enaṃ jānāti bhagavān api* (this your lordship yourself knows)
+**Word-by-word:** महातेजाः (nom. sg. m. — of great splendour) · सः (nom. sg. m. — he) · भगवान् (nom. sg. m. — blessed one) · तथा (indecl. — likewise) · एव (indecl. — indeed) · च (indecl. — and) · महातपाः (nom. sg. m. — of great austerity) · कोपनः (nom. sg. m. — wrathful) · च (indecl. — and) · तथा (indecl. — so) · हि (indecl. — for) · एनम् (acc. sg. m. — him) · जानाति (pres. 3 sg. of √jñā — knows) · भगवान् (nom. sg. m. — blessed one) · अपि (indecl. — even)
 
 **Imagery, sound & craft:** Menakā's caution opens: splendour, austerity, wrath — ‘your lordship knows’.
 

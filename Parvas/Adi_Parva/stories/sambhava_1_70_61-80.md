@@ -20,7 +20,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "By your grace memory does not abandon me; I remember all that happened and how. Yet may there be no waste of my tapas — therefore I endure this dreadful torment."
 
-**Word-by-word:** *tava prasādān na jahāti māṃ smṛtiḥ* (by your favour memory does not leave me) · *smarāmi sarvaṃ yac ca yathā ca vṛttam* (I remember all, what and how it happened) · *na tv evaṃ syāt tapasaḥ saṃkṣayo me tataḥ kleśam ghoram imaṃ sahāmi* (yet may there be no ruin of my tapas; therefore this dreadful torment I endure).
+**Word-by-word:** तव (gen. sg. — your) · प्रसादात् (abl. sg. m. — by grace; printed प्रसादान्) · न (indecl. — not) · जहाति (pres. 3 sg. of √hā — leaves) · माम् (acc. sg. — me) · स्मृतिः (nom. sg. f. — memory) · स्मरामि (pres. 1 sg. of √smṛ — I remember) · सर्वम् (nom. sg. n. — all) · यत् (nom. sg. n. — whatever) · च (indecl. — and) · यथा (indecl. — as) · च (indecl. — and) · वृत्तम् (nom. sg. n. — happened) · न (indecl. — not) · तु (indecl. — however) · एवम् (indecl. — thus) · स्यात् (opt. 3 sg. of √as — would be) · तपसः (gen. sg. n. — of austerity) · संक्षयः (nom. sg. m. — destruction) · मे (gen. sg. — my) · ततः (indecl. — then) · क्लेशम् (acc. sg. m. — affliction) · घोरम् (acc. sg. m. — dreadful) · इमम् (acc. sg. m. — this) · सहामि (pres. 1 sg. of √sah — I endure)
 
 **Imagery, sound & craft:** Memory is the faculty the lore preserves — the stomach is dark, but recall is intact.
 
@@ -34,7 +34,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "By the asuras in wine to you I was given, having slain, burned, powdered [me], O Kāvya. Brāhmī māyā and āsurī māyā, brāhmaṇa — you standing here, how indeed could [they] overpass [you]?"
 
-**Word-by-word:** *asuraiḥ surāyāṃ bhavato 'smi dattaḥ* (by the asuras in wine to you I was given) · *hatvā dagdhvā cūrṇayitvā ca kāvya* (having slain, burned, and powdered, O Kāvya) · *brāhmīṃ māyāṃ cāsurīṃ vipra māyāṃ tvayi sthite katham evātivartet* (brāhmī māyā and āsurī māyā, brāhmaṇa, you abiding — how indeed could [they] transcend [you]?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Flattery as ballistics: the two māyās proposed and dismissed in one question.
 
@@ -48,7 +48,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "What dear thing shall I do for you today, child? By my death Kaca's life shall be. Elsewhere than by the splitting of my belly, Kaca gone into me cannot be seen, Devayānī!"
 
-**Word-by-word:** *kiṃ te priyaṃ karavāṇy adya vatse* (what pleasing thing shall I do for you today, child?) · *vadhena me jīvitaṃ syāt kacasya* (by my death shall Kaca's life be) · *nānyatra kukṣer mama bhedena dṛśyet kaco madgato devayāni* (not otherwise than by splitting of my belly could Kaca, gone into me, be seen, Devayānī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The father's arithmetic is blunt: one life for the other, by surgery.
 
@@ -62,7 +62,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "Two griefs, fire-like, may burn me: Kaca's ruin and your own injury. At Kaca's ruin peace is not mine; at your injury I am not able to live!"
 
-**Word-by-word:** *dvau māṃ śokāv agnikalpau dahetāṃ* (two griefs, fire-equal, may burn me) · *kacasya nāśas tava caivopaghātaḥ* (Kaca's destruction and your injury too) · *kacasya nāśe mama śarma nāsti tavopaghāte jīvituṃ nāsmi śaktā* (at Kaca's ruin my peace is not; at your injury to live I am not able).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The dilemma stated symmetrically: pupil or father, both fires.
 
@@ -78,7 +78,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "Attained is your aim, Bṛhaspati's son, since devoted Devayānī cherishes you. This life-giving lore obtain, you — if you are not Indra, Kaca-formed, today!"
 
-**Word-by-word:** *saṃsiddha-rūpo 'si bṛhaspateḥ suta* (aim-attained-form you are, Bṛhaspati's son) · *yat tvāṃ bhaktaṃ bhajate devayānī* (since devoted [to her], you Devayānī cherishes) · *vidyām imāṃ prāpruhi jīvanīṃ tvaṃ na ced indraḥ kacarūpī tvam adya* (this lore obtain, the life-giving, you — if not Indra in Kaca-form you today).
+**Word-by-word:** संसिद्धरूपः (nom. sg. m. — of perfected form: संसिद्ध + रूप; printed संसिद्धरूपो) · असि (pres. 2 sg. of √as — you are) · बृहस्पतेः (gen. sg. m. — of Bṛhaspati) · सुत (voc. sg. m. — O son) · यत् (indecl. — since) · त्वाम् (acc. sg. — you) · भक्तम् (acc. sg. m. — devoted) · भजते (pres. 3 sg. of √bhaj — reveres) · देवयानी (nom. sg. f. — Devayānī) · विद्याम् (acc. sg. f. — knowledge) · इमाम् (acc. sg. f. — this) · प्राप्नुहि (imper. 2 sg. of pra-√āp — obtain; printed प्राप्रुहि) · जीवनीम् (acc. sg. f. — life-giving) · त्वम् (nom. sg. — you) · न (indecl. — not) · चेत् (indecl. — if) · इन्द्रः (nom. sg. m. — Indra) · कचरूपी (nom. sg. m. — in Kaca's form: कच + रूपिन्) · त्वम् (nom. sg. — you) · अद्य (indecl. — today)
 
 **Imagery, sound & craft:** The condition is pure suspicion: the whole affair might be Indra in disguise — the father's paranoia survives the miracle.
 
@@ -92,7 +92,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "None other would return alive from my belly, save a brāhmaṇa alone; therefore obtain the lore!"
 
-**Word-by-word:** *na nivarteta punar jīvan kaścid anyo mamodarāt* (none other would turn back alive from my belly) · *brāhmaṇaṃ varjayitvaikaṃ tasmād vidyām avāpruhi* (a brāhmaṇa alone excepted; therefore obtain the lore).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The exit visa is caste: only a brāhmaṇa can leave a brāhmaṇa alive.
 
@@ -106,7 +106,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "Having become [my] son, cherish [me], being cherished; from my body having emerged, father — regard with a dharma-bearing regard; from your guru having obtained the lore, lore-possessed [be]."
 
-**Word-by-word:** *putro bhūtvā bhāvaya bhāvito mām* (having become [my] son, cherish me, [I] being cherished) · *asmad-dehād upaniṣkramya tāta* (from our body having come forth, dear one) · *samīkṣethā dharmavatīm avekṣāṃ* (may you regard with a dharma-possessed regard) · *guroḥ sakāśāt prāpya vidyāṃ savidyaḥ* (from the guru's presence having obtained the lore, lore-endowed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The transaction is sealed as kinship: exit requires adoption; revival requires filial regard.
 
@@ -120,7 +120,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** From his guru having fully obtained the lore, having split the belly, the brāhmaṇa came forth — handsome Kaca from the brāhmaṇa's carving, at the bright [fortnight's] end, as the moon on the full-moon [night].
 
-**Word-by-word:** *guroḥ sakāśāt samavāpya vidyāṃ bhittvā kukṣiṃ nirvicakrāma vipraḥ* (from the guru having obtained the lore, having split the belly, came forth the brāhmaṇa) · *kaco 'bhirūpas takṣaṇād brāhmaṇasya śuklātyaye paurṇamāsyām ive-ndur* — handsome Kaca from the cutting of the brāhmaṇa, as the moon at full moon at the bright half's end (cell prints *तक्षणाद्भाह्मणस्य*, *शुक्लात्यये*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Birth imagery completed: the belly split is a Caesarean, the emergence a moonrise.
 
@@ -134,7 +134,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** Having seen him fallen, a mass of brahma, dead, Kaca too raised him up; that accomplished lore having obtained, having saluted, then Kaca to the guru thus spoke.
 
-**Word-by-word:** *dṛṣṭvā ca taṃ patitaṃ brahma-rāśim utthāpayām āsa mṛtaṃ kaco 'pi* (having seen him fallen, a heap of brahma, dead, Kaca too raised [him] up) · *vidyāṃ siddhāṃ tām avāpyābhivādya tataḥ kacas taṃ gurum ity uvāca* (that accomplished lore having obtained, having saluted, then Kaca to that guru thus spoke — cell prints *दृष्ट्टा*, *सिद्धां*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The debt reverses instantly: the born son revives the father with the father's own lore.
 
@@ -150,7 +150,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "Who into the two ears sprinkles nectar — lore to the unlearned — as you, noble one! Him I regard as father and mother; to him one should not betray [himself], knowing his favour."
 
-**Word-by-word:** *yaḥ śrotrayor amṛtaṃ sannişiñced vidyām avidyasya yathā tvam āryaḥ* (who into the ears pours nectar, lore to the lore-less, as you, noble one) · *taṃ manye 'haṃ pitaraṃ mātaraṃ ca tasmai na drayet kṛtam asya jānan* (him I deem father and mother; to him one must not act treacherously, knowing his kindness — cell prints *द्रह्मेत्*).
+**Word-by-word:** यः (nom. sg. m. — who) · श्रोत्रयोः (loc. dual n. — in the ears) · अमृतम् (acc. sg. n. — nectar) · सन्निषिञ्चेत् (opt. 3 sg. of sam-ni-√sic — would pour) · विद्याम् (acc. sg. f. — knowledge) · अविद्यस्य (gen. sg. m. — of the ignorant) · यथा (indecl. — as) · त्वम् (nom. sg. — you) · आर्यः (nom. sg. m. — noble one) · तम् (acc. sg. m. — him) · मन्ये (pres. 1 sg. of √man — I consider) · अहम् (nom. sg. — I) · पितरम् (acc. sg. m. — father) · मातरम् (acc. sg. f. — mother) · च (indecl. — and) · तस्मै (dat. sg. m. — to him) · न (indecl. — not) · द्रुह्येत् (opt. 3 sg. of √druh — should harm; printed द्रह्मेत्) · कृतम् (acc. sg. n. — done) · अस्य (gen. sg. m. — of him) · जानन् (nom. sg. m. pres. ptc. of √jñā — knowing)
 
 **Imagery, sound & craft:** Teaching as irrigation: *sanniṣiñcet* — sprinkling nectar into ears.
 
@@ -164,7 +164,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "The giver of ṛta supreme, the treasure of treasures too — those having gained lore who do not honour the honourable guru unsupported go to evil worlds."
 
-**Word-by-word:** *ṛtasya dātāram anuttamasya nidhiṃ nidhīnām api labdha-vidyāḥ* (of ṛta the giver, of the unsurpassed, the treasure even of treasures — those lore-gained) · *ye nādriyante gurum arcanīyaṃ pāpāl lokāṃs te vrajanty apratiṣṭhāḥ* (who do not honour the worship-worthy guru, to evil worlds they go, unsupported — cell prints *पारपाल्लोकांस्ते* fused).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The guru as *nidhi* — treasury — echoing Śukra's own title in v.76's introduction.
 
@@ -178,7 +178,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** By wine-drinking deception having obtained, awareness-loss too most dreadful — having seen handsome Kaca too, swallowed then by wine-bewildered [him] —
 
-**Word-by-word:** *surā-pānād dhañcanāṃ prāpya vidvān* (by wine-drinking fraud having obtained, the learned one) · *saṃjñā-nāśaṃ caiva mahātighoram* (and awareness-destruction, most dreadful) · *dṛṣṭvā kacaṃ cāpi tathābhirūpaṃ pītaṃ tadā surayā mohitena* (having seen handsome Kaca too, swallowed then by the wine-deluded — cell prints *दृष्ट्टा*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The curse's author sees his own humiliation whole: deceived, senseless, fed his pupil.
 
@@ -192,7 +192,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** Wrathful, risen, the greatly endowed Uśanas then, brāhmaṇa-welfare wishing to do, against wine-drinking anger-born, Kāvya himself this word spoke.
 
-**Word-by-word:** *samanyur utthāya mahānubhāvas tadā uśanā vipra-hitaṃ cikīrṣuḥ* (wrathful, having risen, the great-natured Uśanas then, wishing brāhmaṇa-welfare) · *surā-pānaṃ prati saṃjāta-manyuḥ kāvyaḥ svayaṃ vākyam idaṃ jagāda* (against wine-drinking anger-arisen, Kāvya himself this speech spoke).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Legislative wrath: the curse presented as public welfare-work.
 
@@ -206,7 +206,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "Whoever brāhmaṇa from today henceforth here, in delusion, wine shall drink, dull-witted — dharma-departed and a brahmin-slayer he shall be; in this world condemned, and in the next."
 
-**Word-by-word:** *yo brāhmaṇo 'dyaprabhṛtīha kaścin mohāt surāṃ pāsyati manda-buddhiḥ* (whoever brāhmaṇa from today onward here, from delusion, wine will drink, dull-minded) · *apeta-dharmā brahmahā caiva sa syāt* (dharma-departed and a brahmin-killer he shall be) · *asmil loke garhitaḥ syāt pare ca* (in this world condemned, and in the next).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The penalty equates surāpāna with brahmahatyā — the very sin Śukra invoked at 1.70.56, now codified.
 
@@ -220,7 +220,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "And by me this brāhmaṇa-dharma's boundary, this limit established in all the world — let good brāhmaṇas hearing their gurus, and gods and worlds, all give ear!"
 
-**Word-by-word:** *mayā caitāṃ vipra-dhamokti-sīmāṃ maryādāṃ vai sthāpitāṃ sarva-loke* (by me this brāhmaṇa-dharma-utterance-boundary, this limit established in every world) · *santo viprāḥ śuśruvāṃso gurūṇāṃ devā lokāś copakalṛṇvantu sarve* — let the good brāhmaṇas, hearers of their gurus, and gods and worlds, all listen (cell prints *विप्रधमोक्तिसीमां*, *शुश्रुवांसो*, *लोकाश्चोपशृण्वन्तु*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Maryādā* — the boundary-line — as the curse's juridical figure.
 
@@ -236,7 +236,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** Thus this having spoken — that greatly-natured one, of tapas-treasures the immeasurable treasure — those Dānavas, fate-bewildered in mind, having summoned, this word addressed.
 
-**Word-by-word:** *itīdam uktvā sa mahānubhāvas tapo-nidhīnāṃ nidhir aprameyaḥ* (thus this having spoken, that great-natured one, of austerity-treasures an immeasurable treasure) · *tān dānavān daiva-vimūḍha-buddhīn idam samāhūya vaco 'bhyuvāca* (those Dānavas, fate-deluded-minded, having summoned, this word addressed).
+**Word-by-word:** इति (indecl. — thus) · इदम् (nom. sg. n. — this) · उक्त्वा (gerund of √vac — having said) · सः (nom. sg. m. — he) · महानुभावः (nom. sg. m. — magnanimous: महा + अनुभाव) · तपोनिधीनाम् (gen. pl. m. — of treasures of austerity: तपस् + निधि) · निधिः (nom. sg. m. — treasure) · अप्रमेयः (nom. sg. m. — immeasurable) · तान् (acc. pl. m. — them) · दानवान् (acc. pl. m. — Dānavas) · दैवविमूढबुद्धीन् (acc. pl. m. — whose minds are bewildered by fate: दैव + विमूढ + बुद्धि) · इदम् (nom. sg. n. — this) · समाहूय (gerund of sam-ā-√hve — having summoned) · वचः (nom. sg. n. — speech) · अभ्युवाच (perf. 3 sg. of abhi-√vac — addressed)
 
 **Imagery, sound & craft:** The *nidhi* title rhymes with Kaca's praise in v.71 — treasury worshipped, treasury legislating.
 
@@ -250,7 +250,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "I tell you, Dānavas — fools you are! Perfected Kaca shall dwell by my side; having obtained the Sañjīvinī lore, the great-souled brāhmaṇa, become-Brahman-equal in power."
 
-**Word-by-word:** *ācakṣe vo dānavā bāliśāḥ stha* (I declare to you, Dānavas: fools you are) · *siddhaḥ kaco vatsyati mat-sakāśe* (perfected Kaca shall dwell near me) · *sañjīvinīṃ prāpya vidyāṃ mahātmā tulya-prabhāvo brāhmaṇo brahma-bhūtaḥ* (having obtained the Sañjīvinī lore, the great-souled brāhmaṇa, in power equal, become Brahman).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verdict's irony is total: the murderers have manufactured their own superior.
 
@@ -264,7 +264,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** "Who did the hard-to-do deed for the gods' sake, Kaca — his fame shall not go to old age; and entitled to sacrifice he shall be."
 
-**Word-by-word:** *yo 'kārṣīd duṣkaraṃ karma devānāṃ kāraṇāt kacaḥ* (who did the hard deed for the gods' cause, Kaca) · *na tat kīrtir jarāṃ gacched yājñīyaś ca bhaviṣyati* (his fame shall not go to old age; and he shall be sacrifice-worthy).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yājñīya* — the promised share of v.13 now officially granted by the enemy priest himself.
 
@@ -278,7 +278,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** Having spoken so much word, Bhārgava ceased; the Dānavas, amazement-pervaded, went to their own dwelling.
 
-**Word-by-word:** *etāvad uktvā vacanaṃ virarāma sa bhārgavaḥ* (so much having spoken, that Bhārgava stopped) · *dānavā vismaya-āviṣṭāḥ prayayuḥ svaṃ niveśanam* (the Dānavas, wonder-entered, departed to their own home).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The court adjourns into astonishment — the plot's loudest silence.
 
@@ -292,7 +292,7 @@ Kaca speaks from the belly: by your grace memory does not forsake me; I remember
 
 **What happens:** Having dwelt near his guru ten hundred years, Kaca, granted leave, desired to go to the thirty-gods' abode.
 
-**Word-by-word:** *guror uṣya sakāśe tu daśa varṣa-śatāni saḥ* (having dwelt by his guru a thousand years, he) · *anujñātaḥ kaco gantum iyeṣa tridaśālayam* (granted leave, Kaca desired to go to the thirty-gods' home).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The thousand years requested at 1.70.20 are now exactly spent — the contract closes on schedule.
 

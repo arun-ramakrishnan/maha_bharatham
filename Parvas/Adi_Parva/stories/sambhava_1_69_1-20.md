@@ -20,7 +20,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** Janamejaya acknowledges the descent-account fully heard.
 
-**Word-by-word:** *janamejaya uvāca* (Janamejaya said) · *tvattaḥ śrutam idaṃ brahman* (heard from you, O Brahmin, this) · *deva-dānava-rakṣasām* (of gods, Dānavas, Rākṣasas) · *aṃśāvataraṇaṃ samyag gandharva-apsarasāṃ tathā* (the portion-descent fully, and of Gandharvas and Apsarasas likewise).
+**Word-by-word:** त्वत्तः (abl. sg. — from you: त्वत् + तस्) · श्रुतम् (nom. sg. n. — heard) · इदम् (nom. sg. n. — this) · ब्रह्मन् (voc. sg. m. — O Brahmā) · देवदानवरक्षसाम् (gen. pl. m. — of gods, Dānavas and Rākṣasas: देव + दानव + रक्षस्) · अंशावतरणम् (nom. sg. n. — descent of portions) · सम्यक् (indecl. — properly; printed सम्यग्) · गन्धर्वाप्सरसाम् (gen. pl. m. — of Gandharvas and Apsarases) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The receipt acknowledged before the next order placed: the frame-listens like a ledger.
 
@@ -34,7 +34,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** Janamejaya asks again: the Kuru lineage from the beginning, told before the seer-assembly.
 
-**Word-by-word:** *imaṃ tu bhūya icchāmi* (this again I wish) · *kurūṇāṃ vaṃśam āditaḥ* (the Kurus' lineage from the start) · *kathyamānaṃ tvayā vipra* (being narrated by you, O twice-born) · *vipreṛṣi-gaṇa-sannidhau* (in the presence of the Brahmin-seer host).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Once again" (bhūya) — the frame's appetite is structural, not curiosity.
 
@@ -48,7 +48,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** Vaiśampāyana undertakes: hear the sacred royals' lineage, endowed with the three aims.
 
-**Word-by-word:** *vaiśaṃpāyana uvāca* (Vaiśampāyana said) · *dharma-artha-kāma-sahitaṃ* (endowed with Dharma, Artha, Kāma) · *rājarṣīṇāṃ prakīrtitam* (celebrated, of the royal sages) · *pavitraṃ kīrtamānaṃ me nibodhedaṃ manīṣiṇām* (hearing this pure [lineage] recited by me, for the wise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The four ends of life minus mokṣa: the genealogy is framed as puruṣārtha-literature.
 
@@ -62,7 +62,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** The scope named: Dakṣa, Manu Vaivasvata, Bharata, Kuru, Pūru, Ajamīḍha.
 
-**Word-by-word:** *prajāpates tu dakṣasya* (of Prajāpati Dakṣa) · *manoḥ vaivasvatasya ca* (and of Manu Vaivasvata) · *bharatasya kuroḥ pūror ajamīḍhasya cānagha* (of Bharata, Kuru, Pūru, Ajamīḍha, O sinless).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Five names span cosmogony to court: from progenitor to the listener's own ancestors.
 
@@ -76,7 +76,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** The whole Yādava, Kaurava, and Bharata dynasty — sacred, mightily auspicious-making.
 
-**Word-by-word:** *yādavānām imaṃ vaṃśaṃ* (this lineage of the Yādavas) · *kauravāṇāṃ ca sarvaśaḥ* (and of the Kauravas entirely) · *tathaiva bharatānāṃ ca* (and likewise of the Bharatas) · *puṇyaṃ svastyayanaṃ mahat* (sacred, a great auspicious rite).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Hearing the lineage is itself a svastyayana (rite of well-being): genealogy as liturgy.
 
@@ -90,7 +90,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** "I shall recount it — wealth-, fame-, life-giving — for all rose resplendent, equal in brilliance to great seers."
 
-**Word-by-word:** *dhanyaṃ yaśasyam āyuṣyaṃ kīrtayiṣyāmi te 'nagha* (wealth-, fame-, life-giving I shall recount to you, O sinless) · *tejobhir uditāḥ sarve* (all risen with splendours) · *maharṣi-sama-tejasaḥ* (of brilliance equal to great seers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The merit-triple repeats 1.68.164's — the house style of the phala-verse.
 
@@ -106,7 +106,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** The ten Pracetasas, virtuous pious sons, burned the mighty trees with mouth-born fire of old.
 
-**Word-by-word:** *daśa prācetasāḥ putrāḥ* (the ten sons of Pracetas) · *santaḥ puṇya-janāḥ smṛtāḥ* (remembered as virtuous, holy-born) · *mukha-jena agninā yais te* (by whom, through mouth-born fire) · *pūrvaṃ dagdhā mahaujasah* (of old were burned, the mighty-vigoured ones).
+**Word-by-word:** दश (nom. pl. m. — ten) · प्राचेतसः (nom. pl. m. — sons of Pracetas) · पुत्राः (nom. pl. m. — sons) · सन्तः (nom. pl. m. — being) · पुण्यजनाः (nom. pl. m. — holy people) · स्मृताः (nom. pl. m. — remembered) · मुखजेन (instr. sg. m. — born from the mouth: मुख + ज) · अग्निना (instr. sg. m. — by fire) · यैः (instr. pl. m. — by whom) · ते (nom. pl. m. — they) · पूर्वम् (indecl. — formerly) · दग्धाः (nom. pl. m. — burned) · महौजसः (nom. pl. m. — of great might: महा + ओजस्)
 
 **Imagery, sound & craft:** A tree-burning aśva-born by the mouth: ascetic heat as forest-clearing.
 
@@ -120,7 +120,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** From them Dakṣa Prācetasa was born; from Dakṣa all these creatures sprang — he is the worlds' grandsire.
 
-**Word-by-word:** *tebhyaḥ prācetaso jajñe dakṣo* (from them was born Dakṣa Prācetasa) · *dakṣād imāḥ prajāḥ sambhūtāḥ* (from Dakṣa sprang these creatures) · *puruṣa-vyāghra* (O tiger among men) · *sa hi loka-pitāmahaḥ* (for he is the grandsire of the worlds).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The vocative tiger-king keeps the cosmic statement intimate.
 
@@ -134,7 +134,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** With Vīriṇī, sage Dakṣa begot a thousand sons equal to himself, vow-sharp.
 
-**Word-by-word:** *vīriṇyā saha saṅgamya* (uniting with Vīriṇī) · *dakṣaḥ prācetaso muniḥ* (sage Dakṣa Prācetasa) · *ātma-tulyān ajanayat sahasraṃ* (begot a thousand equal to himself) · *saṃśita-vratān* (of sharpened vows).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A thousand self-copies: progeny as replication.
 
@@ -148,7 +148,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** Nārada taught the thousand Dakṣa-sons the unsurpassed Sāṅkhya knowledge leading to liberation.
 
-**Word-by-word:** *sahasra-saṅkhān saṃbhūtān dakṣa-putrāṃś ca nāradaḥ* (the thousand-counted born sons of Dakṣa, Nārada) · *mokṣam adhyāpayām āsa* (taught liberation) · *sāṅkhya-jñānam anuttamam* (the unsurpassed Sāṅkhya-knowledge).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell prints *सहस्रसङ्कान्* for सहस्रसंख्यान् — kept.
 
@@ -162,7 +162,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** Directed to explore the directions' ends, to their undoing; then Dakṣa, eager to create, begot fifty daughters as heirs.
 
-**Word-by-word:** *nāśārthaṃ yojayām āsa* (employed them for destruction's sake) · *dig-anta-jñāna-karmasu* (in tasks of knowing the quarters' ends) · *tataḥ pañcāśataṃ kanyāḥ putrikā abhisandadhe* (thereupon set fifty daughters as appointed heirs) · *prajāpatiḥ prajā dakṣaḥ sisṛkṣur janamejaya* (Prajāpati Dakṣa, wishing to emit creatures, O Janamejaya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Liberation-teaching and doom-errand back to back: Nārada's gift undone by the father's redirection.
 
@@ -176,7 +176,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** Ten daughters to Dharma, thirteen to Kaśyapa, twenty-seven time-regulating ones to Soma the Moon.
 
-**Word-by-word:** *dadau daśa sa dharmāya* (he gave ten to Dharma) · *kaśyapāya trayodaśa* (thirteen to Kaśyapa) · *kālasya nayane yuktāḥ* (joined in carrying Time's course) · *saptaviṃśatim indave* (twenty-seven to the Moon).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The calendar as dowry: daughters distributed across duty, creation, and time itself.
 
@@ -190,7 +190,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** On the foremost of the thirteen, Kaśyapa son of Marīci begot the Ādityas.
 
-**Word-by-word:** *trayodaśānāṃ patnīnāṃ yā tu dākṣāyaṇī varā* (the foremost Dākṣāyaṇī among the thirteen wives) · *mārīcaḥ kaśyapas tv asyām* (Kaśyapa son of Marīci on her) · *ādityān samajījanat* (begot the Ādityas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The slice witness for this verse is missing; the store cell carries the witnessed text (see Pipeline Note).
 
@@ -206,7 +206,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** The Ādityas headed by vigorous Indra, and Vivasvat; from Vivasvat was born lord Yama Vaivasvata.
 
-**Word-by-word:** *indrādīn vīrya-saṃpannān vivasvantam athāpi ca* (Indra-headed, endowed with vigour, and Vivasvat also) · *vivasvataḥ suto jajñe yamo vaivasvataḥ prabhuḥ* (from Vivasvat a son was born, lord Yama Vaivasvata).
+**Word-by-word:** इन्द्रादीन् (acc. pl. m. — Indra and others: इन्द्र + आदि) · वीर्यसंपन्नान् (acc. pl. m. — endowed with valor: वीर्य + संपन्न) · विवस्वन्तम् (acc. sg. m. — Vivasvat) · अथ (indecl. — then) · अपि (indecl. — also) · च (indecl. — and) · विवस्वतः (gen. sg. m. — of Vivasvat) · सुतः (nom. sg. m. — son) · जज्ञे (perf. 3 sg. pass. of √jan — was born) · यमः (nom. sg. m. — Yama) · वैवस्वतः (nom. sg. m. — son of Vivasvat) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** Vigour flows downhill: Indra's generation to Yama's.
 
@@ -220,7 +220,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** From Mārtāṇḍa were born daughter Yamī and wise lord Manu his son.
 
-**Word-by-word:** *mārtāṇḍasya yamī cāpi sutā rājan najāyata* (Mārtāṇḍa's daughter Yamī also was born, O king) · *mārtāṇḍasya manur dhīmān ajāyata sutaḥ prabhuḥ* (Mārtāṇḍa's wise lord Manu was born as son).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Twin-figures Yama/Yamī, then Manu: the sun's line splits into death and law.
 
@@ -234,7 +234,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** In righteous wise Manu the lineage stood; thence the race is celebrated as Manu's lineage.
 
-**Word-by-word:** *dharmātmā sa manur dhīmān yatra vaṃśaḥ pratiṣṭhitaḥ* (righteous, wise Manu, in whom the lineage is established) · *manoḥ vaṃśo mānavānāṃ tato 'yaṃ prathito 'bhavat* (thenceforward this [race] of humans became famed as Manu's lineage).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Established in" — the line stands on one man's dharma.
 
@@ -248,7 +248,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** From Manu arose the orders beginning with Brāhmaṇas and Kṣatriyas; Brahmin-hood joined Kṣatriya-hood.
 
-**Word-by-word:** *brahma-kṣatrādayas tasmān manor jātāstu mānavāḥ* (Brahma-Kṣatra-first were born from Manu, the humans — cell compresses *ब्रह्म्षत्रादयस्तस्मान्*) · *tato 'bhavan mahārāja brahma kṣatreṇa saṅgatam* (thence, O great king, Brahma became joined with Kṣatra).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Priesthood and kingship joined at birth: the varṇa theory in one sandhi.
 
@@ -262,7 +262,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** Manu's Brahmins upheld the Veda with its auxiliaries; [his sons:] Vena, Dhṛṣṇu, Nariṣyanta, Nābhāga, Ikṣvāku—
 
-**Word-by-word:** *brāhmaṇā mānavās teṣāṃ sāṅgaṃ vedam adhārayan* (the Brahmins, humans of his, upheld the Veda with its limbs) · *venaṃ dhṛṣṇuṃ nariṣyantaṃ* (Vena, Dhṛṣṇu, Nariṣyanta) · *nābhāge kṣvākum eva ca* (Nābhāga and Ikṣvāku also — cell fuses *नाभागेक्ष्वाकुम्*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The Veda-with-limbs held by farmers of a new order: scripture as household furniture from the start.
 
@@ -276,7 +276,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** Kārūṣa, Śaryāti, Ilā the eighth; Pṛṣadhra the ninth, devoted to Kṣatriya-duty.
 
-**Word-by-word:** *kārūṣam atha śaryātiṃ* (Kārūṣa, then Śaryāti) · *tathā caivāṣṭamīm ilām* (and likewise Ilā the eighth) · *pṛṣadhraṃ navamaṃ prāhuḥ* (Pṛṣadhra they call the ninth) · *kṣatra-dharma-parāyaṇam* (devoted to the warrior-law).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** An eighth child who is a daughter (Ilā) numbered among sons — the list bends without breaking.
 
@@ -290,7 +290,7 @@ Janamejaya turns from the descents to a genealogy: "I have heard fully from you 
 
 **What happens:** With Nābhāgāriṣṭa tenth, these are proclaimed Manu's sons; fifty other sons also arose on earth.
 
-**Word-by-word:** *nābhāgāriṣṭa-daśamānmanoḥ putrān pracakṣate* (with Nābhāgāriṣṭa tenth they proclaim [them] Manu's sons) · *pañcāśat tu manoḥ putrās tathaivānye 'bhavan kṣitau* (fifty other sons of Manu likewise arose on earth — cell garbles *अभवन्श्नितौ*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Ten named, fifty gestured: the genealogy's ratio of precision to multitude.
 

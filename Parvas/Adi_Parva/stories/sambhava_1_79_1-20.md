@@ -20,7 +20,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** Then with Pūru's age, Yayāti, Nahuṣa's son, endowed with beauty and youth, became a young man; joined with delight, the best of kings enjoyed dear sense-objects.
 
-**Word-by-word:** *pauraveṇātha vayasā yayātir nahuṣātmajaḥ* (then, with Pūru's age, Yayāti, son of Nahuṣa) · *rūpa-yauvana-saṃpannaḥ kumāraḥ samapadyata* (endowed with beauty and youth, he became a young man) · *prīti-yukto nṛpa-śreṣṭhaś cācāra viṣayān priyān* (filled with delight, the best of kings enjoyed cherished sense-objects).
+**Word-by-word:** पौरवेण (instr. sg. n. — with the Paurava's) · अथ (indecl. — then) · वयसा (instr. sg. n. — youth) · ययातिः (nom. sg. m. — Yayāti) · नहुषात्मजः (nom. sg. m. — son of Nahuṣa: नहुष + आत्मज) · रूपयौवनसंपन्नः (nom. sg. m. — endowed with beauty and youth: रूप + यौवन + संपन्न) · कुमारः (nom. sg. m. — youth) · समपद्यत (imperf. 3 sg. of sam-√pad — became) · प्रीतियुक्तः (nom. sg. m. — full of joy: प्रीति + युक्त) · नृपश्रेष्ठः (nom. sg. m. — best of kings) · चचार (perf. 3 sg. of √car — enjoyed) · विषयान् (acc. pl. m. — pleasures) · प्रियान् (acc. pl. m. — dear)
 
 **Imagery, sound & craft:** *Kumāraḥ samapadyata* — he became a youth — the loan is pictured as re-birth into the son's prime.
 
@@ -34,7 +34,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** As desired, as with vigour, as in season, as with delight — not opposed to dharma — the lord of kings experienced as it befitted.
 
-**Word-by-word:** *yathā-kāmaṃ yathotsāhaṃ yathākālaṃ yathāsukham* (according to desire, vigour, season, and delight) · *dharmāviruddhaṃ rājendraḥ yathā bhavati so 'nvabhūt* (not opposed to dharma, the lord of kings experienced [them] as befitting).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Four *yathā-* — as, as, as, as — enjoyment is catalogued like a rite, each pleasure timed and weighed.
 
@@ -48,7 +48,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** He satisfied the gods with sacrifices, likewise the ancestors with śrāddha; the destitute with welcome favours, and the best of the twice-born with desires.
 
-**Word-by-word:** *devān atarpayad yajñaiḥ śrāddhais tadhat pitṛn api* (he satisfied the gods with sacrifices, and likewise the ancestors with śrāddha rites) · *dīnān anugrahair iṣṭaiḥ kāmaiś ca dvija-sattamān* (the destitute with welcome favours, and the best of the twice-born with desired things).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Atarpayat* — he gave satisfaction — the borrowed body begins by paying its debts upward and outward.
 
@@ -62,7 +62,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** And guests with food and drink, and the Vaiśyas with protection; and the Śūdras with non-cruelty, and robbers with restraint.
 
-**Word-by-word:** *atithīn anna-pānaiś ca viśaś ca paripālanaiḥ* (guests with food and drink, and the Vaiśyas with protection) · *ānṛśaṃsyena śūdrāṃś ca dasyūn sannigrahēṇa ca* (Śūdras with non-cruelty, and robbers with due restraint).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The list descends the whole social order — guest, commoner, servant, outlaw — each receiving exactly his due.
 
@@ -78,7 +78,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** And gladdening all subjects rightly through dharma, Yayāti protected [the earth], like a second Indra in person.
 
-**Word-by-word:** *dharmeṇa ca prajāḥ sarvā yathāvad anurañjayan* (gladdening all subjects rightly through dharma) · *yayātiḥ pālayām āsa sākṣād indra ivāparaḥ* (Yayāti protected [the earth], like a second Indra in person).
+**Word-by-word:** धर्मेण (instr. sg. m. — by dharma; printed धरमेण) · च (indecl. — and) · प्रजाः (acc. pl. f. — subjects) · सर्वाः (acc. pl. f. — all) · यथावत् (indecl. — duly) · अनुरञ्जयन् (nom. sg. m. of caus. anu-√rañj — pleasing) · ययातिः (nom. sg. m. — Yayāti) · पालयामास (perf. 3 sg. of caus. √pāl — protected) · साक्षात् (indecl. — as if) · इन्द्रः (nom. sg. m. — Indra) · इव (indecl. — like) · अपरः (nom. sg. m. — another)
 
 **Imagery, sound & craft:** *Sākṣād iva aparaḥ* — as if a second Indra present — the borrowed youth makes the king indistinguishable from the god he resembled at homecoming.
 
@@ -92,7 +92,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** That king, of lion-striding, youthful, ranging over sense-objects, without opposition to dharma enjoyed supreme happiness.
 
-**Word-by-word:** *sa rājā siṃha-vikrānto yuvā viṣaya-gocaraḥ* (that king, lion-striding, youthful, ranging over sense-objects) · *avirodhena dharmasya cacāra sukham uttamam* (without opposition to dharma, [he] enjoyed supreme happiness).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Siṃha-vikrānta* — lion-striding — the gait of youth is written into the king's body before his weariness is.
 
@@ -106,7 +106,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** He, having obtained auspicious desires — satiated and weary — the lord of men, remembered the time, the end of a thousand years.
 
-**Word-by-word:** *sa saṃprāpya śubhān kāmāṃs tṛptaḥ khinnaś ca pārthivaḥ* (having attained auspicious desires, satiated and weary, the king) · *kālaṃ varṣa-sahasrāntaṃ sasmāra manujādhipaḥ* (remembered the time marking the end of the thousand years).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Tṛptaḥ khinnaś ca* — satiated and weary — the two participles do the work of the whole renunciation in embryo.
 
@@ -122,7 +122,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** Having reckoned, the knower of time, the vigorous royal sage — having attained youth for a thousand years —
 
-**Word-by-word:** *parisaṃkhyāya kāla-jñaḥ kalāḥ kāṣṭhāś ca vīryavān* (having reckoned the kalās and kāṣṭhās, the vigorous knower of time) · *yauvanaṃ prāpya rājarṣiḥ sahasra-parivatsarān* (the royal sage, having attained youth for a thousand years).
+**Word-by-word:** परिसंख्याय (gerund of pari-sam-√khyā — having reckoned) · कालज्ञः (nom. sg. m. — knower of time: काल + ज्ञ) · कलाः (acc. pl. f. — minutes) · काष्ठाः (acc. pl. f. — hours) · च (indecl. — and) · वीर्यवान् (nom. sg. m. — powerful) · यौवनम् (acc. sg. n. — youth) · प्राप्य (gerund — having obtained) · राजर्षिः (nom. sg. m. — royal sage) · सहस्रपरिवत्सरान् (acc. pl. m. — a thousand years: सहस्र + परिवत्सर)
 
 **Imagery, sound & craft:** *Kalāḥ kāṣṭhāś ca* — the smallest named divisions of time — the millennium is audited in its tiniest coin.
 
@@ -136,7 +136,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** With Viśvācī together he sported, he shone in the Nandana grove; in Alakā that time, and on Meru's northern peak likewise.
 
-**Word-by-word:** *viśvācyā sahito reme vyabhrājan nandane vane* (together with Viśvācī he sported, he shone in the Nandana grove) · *alakāyāṃ sa kālaṃ tu meru-śṛṅge tathottare* (he spent that time in Alakā, and likewise on Meru's northern summit).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The geography is celestial — Nandana, Alakā, Meru — pleasure located where no subject can be gladdened or taxed.
 
@@ -150,7 +150,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** When that righteous one, the king, saw that time, thinking the time complete, then he spoke to his son Pūru.
 
-**Word-by-word:** *yadā sa paśyate kālaṃ dharmātmā taṃ mahīpatiḥ* (when that righteous monarch saw that time) · *pūrṇaṃ matvā tataḥ kālaṃ pūruṃ putram uvāca ha* (thinking the time complete, then he spoke to his son Pūru).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pūrṇaṃ matvā* — thinking it full — the term is a vessel now judged complete, as promised.
 
@@ -166,7 +166,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** Yayāti said: According to desire, according to vigour, according to season, O subduer of foes, sense-objects have been enjoyed by me, O son, with your youth.
 
-**Word-by-word:** *yathākāmaṃ yathotsāhaṃ yathākālam arindama* (according to desire, vigour, and season, O subduer of foes) · *sevitā viṣayāḥ putra yauvanena mayā tava* (O son, sense-objects have been enjoyed by me with your youth).
+**Word-by-word:** ययातिः (nom. sg. m. — Yayāti) · उवाच (perf. 3 sg. of √vac — said) · यथाकामम् (indecl. — according to desire: यथा + काम) · यथोत्साहम् (indecl. — according to effort: यथा + उत्साह) · यथाकालम् (indecl. — according to time: यथा + काल) · अरिन्दम (voc. sg. m. — O subduer of foes) · सेविताः (nom. pl. m. — enjoyed) · विषयाः (nom. pl. m. — pleasures) · पुत्र (voc. sg. m. — O son) · यौवनेन (instr. sg. n. — with youth) · मया (instr. sg. — by me) · तव (gen. sg. — your)
 
 **Imagery, sound & craft:** *Sevitāḥ* — served, attended to — enjoyment is reported as a duty discharged to the loan.
 
@@ -180,7 +180,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** Desire is never calmed by the enjoyment of desires; like fire by an offering of clarified butter, it only grows all the more.
 
-**Word-by-word:** *na jātu kāmaḥ kāmānām upabhogena śāmyati* (desire is never calmed by the enjoyment of desires) · *haviṣā kṛṣṇavartmeva bhūya evābhivardhate* (like fire by a clarified-butter offering, it only grows all the more).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The fire-and-haviṣ simile: the rite's own fuel becomes the image of appetite fed.
 
@@ -194,7 +194,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** Whatever rice and barley on earth, gold, cattle, women — even for a single [man] it is not enough; therefore craving should be abandoned.
 
-**Word-by-word:** *yat pṛthivyāṃ trīhi-yavaṃ hiraṇyaṃ paśavaḥ striyaḥ* (whatever rice and barley on earth, gold, cattle, women) · *ekasyāpi na paryāptaṃ tasmāt tṛṣṇāṃ parityajet* (even for a single man not enough; therefore one should abandon craving).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The inventory that once gratified recipients now measures insufficiency: the whole earth, counted, still short.
 
@@ -210,7 +210,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** Which is hard to abandon for the foolish-minded, which does not grow old while [a man] grows old — that craving, a life-ending disease: for one who abandons it, happiness.
 
-**Word-by-word:** *yā dust_yajā durmatibhir yā na jīryati jīryataḥ* (hard to abandon for the foolish-minded, which does not grow old as [a man] grows old) · *yo 'sau prāṇāntiko rogas tāṃ tṛṣṇāṃ tyajataḥ sukham* (that life-ending disease, craving: for its abandoner, happiness).
+**Word-by-word:** या (nom. sg. f. — which) · दुस्त्यजा (nom. sg. f. — hard to abandon: दुस् + त्यज) · दुर्मतिभिः (instr. pl. m. — by the foolish: दुर् + मति) · या (nom. sg. f. — which) · न (indecl. — not) · जीर्यति (pres. 3 sg. of √jṝ — ages) · जीर्यतः (gen. sg. m. pres. ptc. — of one aging) · यः (nom. sg. m. — which) · असौ (nom. sg. m. — that) · प्राणान्तिकः (nom. sg. m. — ending in death: प्राण + अन्तिक) · रोगः (nom. sg. m. — disease) · ताम् (acc. sg. f. — that) · तृष्णाम् (acc. sg. f. — thirst) · त्यजतः (gen. sg. m. pres. ptc. — of one abandoning) · सुखम् (indecl. — happily)
 
 **Imagery, sound & craft:** *Na jīryati jīryataḥ* — it does not age while he ages — craving is the one part of the borrower that refused the loan's terms.
 
@@ -224,7 +224,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** A full thousand years [have passed] for me, whose mind was attached to sense-objects; nevertheless day by day craving for these is born in me.
 
-**Word-by-word:** *pūrṇa varṣa-sahasraṃ me viṣayāsakta-cetasaḥ* (a full thousand years for me, whose mind was attached to sense-objects) · *tathāpy anudinaṃ tṛṣṇā mama eteṣv abhijāyate* (nevertheless, day by day, craving for these is born in me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anudinaṃ* — day by day — against the thousand-year total: even the millennium is out-dated by a daily recurrence.
 
@@ -238,7 +238,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** Therefore, having abandoned this, having placed my mind upon Brahman — free from dualities, free from possessiveness — I shall wander together with the deer.
 
-**Word-by-word:** *tasmād enām ahaṃ tyaktvā brahmaṇy ādhāya mānasam* (therefore, having abandoned this, having fixed my mind upon Brahman) · *nirdvandvo nirmamo bhūtvā cariṣyāmi mṛgaiḥ saha* (having become free from dualities and possessiveness, I shall wander with the deer).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mṛgaiḥ saha cariṣyāmi* — to wander with the deer — the celestial circuit of Nandana and Meru is exchanged for ground-haunting company.
 
@@ -254,7 +254,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** O Pūru, I am pleased with you — welfare to you! Take this, your own youth; and take this kingdom too. As long as you wish your youth, so long enjoy it with long life; for you are my son who did what was dear.
 
-**Word-by-word:** *pūro prīto 'smi bhadraṃ te gṛhāṇedaṃ sva-yauvanam* (O Pūru, I am pleased with you; welfare to you; take this, your own youth) · *rājyaṃ cedaṃ gṛhāṇa tvaṃ yāvad icchasi yauvanaṃ* (and take this kingdom too; as long as you wish your youth) · *tāvad dīrghāyuṣā bhuṅkṣa tvaṃ hi me priyakṛt sutaḥ* (so long enjoy [it] with long life; for you are my son who did what was dear).
+**Word-by-word:** पूरो (voc. sg. m. — O Pūru) · प्रीतः (nom. sg. m. — pleased) · अस्मि (pres. 1 sg. — I am) · भृशम् (indecl. — greatly; printed भ्रं) · ते (gen. sg. — to you) · गृहाण (imper. 2 sg. of √grah — take) · इदम् (acc. sg. n. — this) · स्वयौवनम् (acc. sg. n. — your own youth: स्व + यौवन) · राज्यम् (acc. sg. n. — kingdom) · च (indecl. — and) · इदम् (acc. sg. n. — this) · गृहाण (imper. 2 sg. — take) · त्वम् (nom. sg. — you) · यावत् (indecl. — as long as) · इच्छसि (pres. 2 sg. of √iṣ — you wish) · यौवनम् (acc. sg. n. — youth) · तावत् (indecl. — so long) · दीर्घायुषा (instr. sg. n. — with long life: दीर्घ + आयुस्) · भुङ्क्ष्व (imper. 2 sg. of √bhuj — enjoy; printed भुङ्ग) · त्वम् (nom. sg. — you) · हि (indecl. — for) · मे (gen. sg. — my) · प्रियकृत् (nom. sg. m. — one who does what is dear: प्रिय + कृत्) · सुतः (nom. sg. m. — son)
 
 **Imagery, sound & craft:** *Yāvad icchasi tāvat* returns from Pūru's vow in the previous chapter, now spoken by the father as a grant of unlimited term.
 
@@ -268,7 +268,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** Then King Yayāti, son of Nahuṣa, took back old age; and Pūru, self-possessed, took back his own youth again.
 
-**Word-by-word:** *pratipede jarāṃ rājā yayātir nāhuṣas tadā* (then King Yayāti, son of Nahuṣa, took back old age) · *yauvanaṃ pratipede ca pūruḥ svaṃ punar ātmavān* (and self-possessed Pūru took back his own youth again).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The doubled *pratipede* — took back, took back — the crossing-over of 1.78.37 walked in reverse.
 
@@ -282,7 +282,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** To the king, wishing to consecrate his youngest son Pūru, the orders headed by Brāhmaṇas spoke this word.
 
-**Word-by-word:** *abhiṣektukāmaṃ nṛpatiṃ pūruṃ putraṃ kanīyasam* (wishing to consecrate his youngest son Pūru, the king) · *brāhmaṇa-pramukhā varṇā idaṃ vacanam abruvan* (the orders led by Brāhmaṇas spoke this word).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kanīyasam* — the youngest — the word that has governed the chapter's sympathy now triggers its protest.
 
@@ -296,7 +296,7 @@ With Pūru's youth Yayāti, son of Nahuṣa, endowed with beauty and prime of li
 
 **What happens:** How, O lord, passing over Yadu, the eldest, Śukra's grandson, Devayānī's son, do you give the kingdom to Pūru?
 
-**Word-by-word:** *kathaṃ śukrasya naptāraṃ devayānyāḥ sutaṃ prabho* (how, O lord, [passing over] Śukra's grandson, Devayānī's son) · *jyeṣṭhaṃ yadum atikramya rājyaṃ pūroḥ prayacchasi* (passing over Yadu the eldest, you give the kingdom to Pūru).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The objection stacks credentials — eldest, Śukra's grandson, Devayānī's child — three titles against one act of gratitude.
 

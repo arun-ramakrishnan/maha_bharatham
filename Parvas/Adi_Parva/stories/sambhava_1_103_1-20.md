@@ -21,7 +21,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** Vaiśaṃpāyana said: "Then Pratīpa king was, all-being-welfare-devoted lord; sat years many Gaṅgādvāra-gone, muttering-prayer…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *tataḥ pratīpaḥ rājā āsīt sarva-bhūta-hitaḥ nṛpaḥ* (thereafter King Pratīpa, ever devoted to the welfare of all beings) ·*niṣasāda samāḥ bahvīḥ gaṅgādvāra-gataḥ japañ* (sat for many years at Gaṅgādvāra, engaged in silent prayer)
+**Word-by-word:** ततः (indecl. — thereafter) · प्रतीपः (nom. sg. m. — Pratīpa) · राजा (nom. sg. m. — king) · आसीत् (imperfect 3 sg. of √अस् — was) · सर्वभूतहितः (nom. sg. m. — devoted to the welfare of all beings: सर्व all + भूत being + हित welfare) · सदा (indecl. — always) · निषसाद (perf. 3 sg. of नि + √सद् — sat) · समाः (acc. pl. f. — years) · बह्वीः (acc. pl. f. — many) · गङ्गाद्वारगतः (nom. sg. m. — gone to Gaṅgādvāra: गङ्गा Gaṅgā + द्वार gate + गत gone) · जपन् (nom. sg. m. pres. ppl. of √जप् — muttering prayer)
 
 **Imagery, sound & craft:** Years at the river-gate muttering: tapas as waiting, the petition before the answer.
 
@@ -38,7 +38,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "His beauty-virtue-endowed Gaṅgā, woman-form-wearing; having-risen from-that water, most-captivating-shaped…"
 
-**Word-by-word:** *tasya rūpa-guṇa-upetā gaṅgā strī-rūpa-dhāriṇī* (endowed with beauty and every virtue, Gaṅgā—having assumed a woman's form) · *uttīrya salilāt tasmāt lobhanīya-tamam ākṛtiḥ* (rose from those waters, her figure most captivating to behold)
+**Word-by-word:** तस्य (gen. sg. m. of तद् — of that) · रूपगुणोपेता (nom. sg. f. — endowed with beauty and virtues: रूप beauty + गुण virtue + उपेता endowed) · गङ्गा (nom. sg. f. — Gaṅgā) · स्त्रीरूपधारिणी (printed स्रीरूपधारिणी; nom. sg. f. — bearing a woman's form: स्त्री woman + रूप form + धारिणी bearing) · उत्तीर्य (gerund of उद् + √तॄ — having risen) · सलिलात् (abl. sg. n. — from the water) · तस्मात् (abl. sg. n. of तद् — from that) · लोभनीयतमा (nom. sg. f. — most captivating) · आकृतिः (nom. sg. f. — figure)
 
 **Imagery, sound & craft:** The river rising in woman-form: element taking person-shape before the king.
 
@@ -55,7 +55,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "While-reciting royal-sage's, divine-formed, high-minded; right śāla-like thigh occupied fair-faced…"
 
-**Word-by-word:** *adhīyānasya rājarṣeḥ divya-rūpā manasvinī* (while the royal sage was engaged in Vedic recitation, that high-minded goddess of celestial beauty) · *dakṣiṇaṃ śāla-saṅkāśam ūruṃ bheje śubha-ānanā* (seated herself upon his right thigh, sturdy as a śāla tree, the fair-faced one)
+**Word-by-word:** अधीयानस्य (gen. sg. m. pres. mid. ppl. of अधि + √इ — of him reciting) · राजर्षेः (gen. sg. m. — of the royal sage: राजन् king + ऋषि sage) · दिव्यरूपा (nom. sg. f. — of celestial form: दिव्य divine + रूप form) · मनस्विनी (nom. sg. f. — high-minded) · दक्षिणम् (acc. sg. m. — right) · शालसङ्काशम् (acc. sg. m. — resembling a śāla tree: शाल śāla + सङ्काश resembling) · ऊरुम् (acc. sg. m. — thigh) · भेजे (perf. 3 sg. mid. of √भज् — took to) · शुभानना (nom. sg. f. — fair-faced: शुभ auspicious + आनना face)
 
 **Imagery, sound & craft:** Śāla-sturdy thigh occupied mid-recitation: the seat chosen before the speech begins.
 
@@ -73,7 +73,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "Pratīpa however earth-lord, her-spoke illustrious; speech speakers'-best, dharma-settlement-truth-knowing: 'what do-I for-thee, auspicious-one, dear which-thine desired…'"
 
-**Word-by-word:** *pratīpaḥ tu mahī-pālaḥ tām uvāca yaśasvinīm* (King Pratīpa spoke to that illustrious lady) · *vākya-vidāṃ śreṣṭhaḥ dharma-niścaya-tattva-vit* (foremost of eloquent speakers and knower of the true essence of settled dharma) · *karomi kiṃ te kalyāṇi priyaṃ yat te abhikāṅkṣitam* (What dear wish of yours, O auspicious one, may I fulfill for you?)
+**Word-by-word:** प्रतीपः (nom. sg. m. — Pratīpa) · तु (indecl. — but) · महीपालः (nom. sg. m. — earth-protector: मही earth + पाल protector) · ताम् (acc. sg. f. of तद् — to her) · उवाच (perf. 3 sg. of √वच् — spoke) · यशस्विनीम् (acc. sg. f. — illustrious) · वाक्यम् (acc. sg. n. — word) · वाक्यविदाम् (gen. pl. m. — of those who know speech: वाक्य speech + विद् knowing) · श्रेष्ठः (nom. sg. m. — foremost) · धर्मनिश्चयतत्त्ववित् (nom. sg. m. — knower of the truth of dharma's certainty: धर्म dharma + निश्चय certainty + तत्त्व truth + विद् knower) · करोमि (pres. 1 sg. of √कृ — I do) · किम् (interrog. — what) · ते (gen. sg. of त्वद् — your) · कल्याणि (voc. sg. f. — O auspicious one) · प्रियम् (nom. sg. n. — dear) · यत् (nom. sg. n. of यद् — which) · ते (gen. sg. of त्वद् — by you) · अभिकाङ्क्षितम् (printed अभिकाङ्भितम्; pp. nom. sg. n. of अभि + √काङ्क्ष् — desired)
 
 **Imagery, sound & craft:** Speech-bests' best, truth-knower of settled dharma: courtesy framed by credential.
 
@@ -90,7 +90,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "She however said: 'I thee desire, O king; devoted-to-thee me love! Afflicted woman having-disregarded blame indeed high-minded…'"
 
-**Word-by-word:** *sā tu abravīt ahaṃ tvāṃ rājan kāmaye kāminī tava* (The woman said: I desire you, O King; love me who am devoted to you!) · *ārtāṃ striyam anādṛtya nindanti hi manasvinaḥ* (For the rejection of women filled with longing is condemned by the virtuous)
+**Word-by-word:** त्वाम् (acc. sg. of त्वद् — you) · अहम् (nom. sg. of अस्मद् — I) · कामये (pres. 1 sg. mid. of √कम् — I desire) · राजन् (voc. sg. m. — O king) · भजमानाम् (acc. sg. f. pres. mid. ppl. of √भज् — devoted) · भजस्व (imper. 2 sg. mid. of √भज् — love) · माम् (acc. sg. of अस्मद् — me) · त्यागः (nom. sg. m. — rejection) · कामवतीनाम् (gen. pl. f. — of women filled with longing: काम longing + वती possessing) · हि (indecl. — for) · स्त्रीणाम् (gen. pl. f. — of women) · सद्भिः (instr. pl. m. — by the virtuous) · विगर्हितः (pp. nom. sg. m. of वि + √गर्ह् — condemned)
 
 **Imagery, sound & craft:** Desire stated, condemnation threatened: her plea arms itself with the virtuous' censure.
 
@@ -109,7 +109,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** Pratīpa said: "'Not-I another's-wife desire-from would-go, O fair-complexioned; not and unlike-class, O auspicious-one: dharmic indeed this my-vow…'"
 
-**Word-by-word:** *pratīpaḥ uvāca* (Pratīpa said) · *na ahaṃ para-striyaṃ kāmāt gaccheyaṃ vara-varṇini* (I never approach another man's wife out of desire, O fair-complexioned one) · *na ca asavarṇāṃ kalyāṇi dharmyam etat hi me vratam* (nor a woman of an incompatible class, O auspicious one—for such is my dharmic vow)
+**Word-by-word:** न (indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · परस्त्रियम् (acc. sg. f. — another man's wife: पर other + स्त्री woman) · कामात् (abl. sg. m. — out of desire) · गच्छेयम् (printed रच्छेयं; opt. 1 sg. of √गम् — I would approach) · वरवर्णिनि (voc. sg. f. — O fair-complexioned one: वर fair + वर्णिनि coloured) · न (indecl. — nor) · च (indecl. — and) · असवर्णाम् (acc. sg. f. — of an incompatible class: अ not + सवर्ण same class) · कल्याणि (voc. sg. f. — O auspicious one) · धर्म्यम् (nom. sg. n. — dharmic) · एतत् (nom. sg. n. of एतत् — this) · हि (indecl. — for) · मे (gen. sg. of अस्मद् — my) · व्रतम् (nom. sg. n. — vow)
 
 **Imagery, sound & craft:** The two refusals in parallel — other's wife, unlike class: vow drafted as twin law.
 
@@ -126,7 +126,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "'Who own-wives having-abandoned another's attends fortune; hell-from never is-released until being-dissolution…'"
 
-**Word-by-word:** *yaḥ sva-dārān parityajya pārakyāṃ sevate śriyam* (He who abandons his own wife and consorts with another man's woman) · *nirayāt na eva mucyate yāvat ābhūta-samplavam* (is never released from hell until the universal dissolution of all beings)
+**Word-by-word:** यः (nom. sg. m. of यद् — he who) · स्वदारान् (acc. pl. m. — his own wife: स्व own + दार wife) · परित्यज्य (gerund of परि + √त्यज् — having abandoned) · पारक्याम् (acc. sg. f. — belonging to another) · सेवते (pres. 3 sg. mid. of √सेव् — consorts with) · श्रियम् (acc. sg. f. — woman) · निरयात् (abl. sg. m. — from hell) · न (indecl. — not) · एव (indecl. — ever) · मुच्यते (pres. 3 sg. pass. of √मुच् — is released) · यावत् (indecl. — until) · आभूतसंप्लवम् (printed आभूतसंप्रुवम्; acc. sg. m. — the dissolution of all beings: आ + भूत being + संप्लव dissolution)
 
 **Imagery, sound & craft:** Hell until dissolution: the penalty scaled to cosmology's end.
 
@@ -143,7 +143,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** The woman said: "'Not unfit Iam, not forbidden, not to-be-spoken-of ever; devoted-to-thee love me, O king, divine maiden best-splendoured…'"
 
-**Word-by-word:** *sā uvāca* (The woman said) · *na aśreyasī asmi na agamyā na vaktavyā ca karhicit* (I am neither unfit nor forbidden, nor ever subject to reproach) · *bhajantīṃ bhaja māṃ rājan divyāṃ kanyāṃ vara-śriyam* (love me who am devoted to you, O King—a celestial maiden, foremost of women)
+**Word-by-word:** न (indecl. — not) · अश्रेयसी (nom. sg. f. — unfit) · अस्मि (pres. 1 sg. of √अस् — I am) · न (indecl. — nor) · अगम्या (nom. sg. f. — forbidden: अ not + गम्या to be approached) · न (indecl. — nor) · वक्तव्या (gerundive nom. sg. f. of √वच् — to be reproached) · च (indecl. — and) · कर्हिंचित् (indecl. — ever) · भजन्तीम् (acc. sg. f. pres. ppl. of √भज् — devoted) · भज (imper. 2 sg. of √भज् — love) · माम् (acc. sg. of अस्मद् — me) · राजन् (voc. sg. m. — O king) · दिव्याम् (acc. sg. f. — celestial) · कन्याम् (acc. sg. f. — maiden) · वरश्रियम् (acc. sg. f. — foremost of women: वर best + श्री beauty)
 
 **Imagery, sound & craft:** Triple negation then claim: neither unfit, forbidden, nor speakable-against — the bars lifted one by one.
 
@@ -160,7 +160,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** Pratīpa said: "'By-thee set-aside this however which me thou-urgeth dear; otherwise accepting me would-destroy dharma-collapse…'"
 
-**Word-by-word:** *pratīpaḥ uvāca* (Pratīpa said) · *tvayā nivṛttam etat tu yat māṃ codayasi priyam* (By your own act this desire which you urge upon me has been set aside) · *anyathā pratipannaṃ māṃ nāśayet dharma-viplavaḥ* (should I act otherwise, a collapse of dharma would destroy me)
+**Word-by-word:** त्वया (instr. sg. of त्वद् — by you) · निवृत्तम् (pp. nom. sg. n. of नि + √वृत् — set aside) · एतत् (nom. sg. n. of एतत् — this) · तु (indecl. — but) · यत् (nom. sg. n. of यद् — which) · माम् (acc. sg. of अस्मद् — me) · चोदयसि (pres. 2 sg. causative of √चुद् — you urge) · प्रियम् (nom. sg. n. — dear) · अन्यथा (indecl. — otherwise) · प्रतिपन्नम् (pp. acc. sg. m. of प्रति + √पद् — having acted) · माम् (acc. sg. of अस्मद् — me) · नाशयेत् (opt. 3 sg. causative of √नश् — would destroy) · धर्मविप्लवः (printed धर्मविप्रुवः; nom. sg. m. — collapse of dharma: धर्म dharma + विप्लव collapse)
 
 **Imagery, sound & craft:** Your act set it aside: the seat's meaning invoked as prior legal act destroying the plea.
 
@@ -177,7 +177,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "'Having-approached right-thigh my, thou clinging, O fair-limbed; children-of and daughters-in-law's-of, O timid-one, know this seat…'"
 
-**Word-by-word:** *prāpya dakṣiṇam ūruṃ me tvam āśliṣṭā vara-aṅgane* (Approaching my right thigh, O lovely-limbed one, you have seated yourself closely upon it) · *apatyānāṃ snuṣāṇāṃ ca bhīru vidya etat āsanam* (know, O timid lady, that this is the seat of children and daughters-in-law)
+**Word-by-word:** प्राप्य (gerund of प्र + √आप् — having approached) · दक्षिणम् (acc. sg. m. — right) · ऊरुम् (acc. sg. m. — thigh) · मे (gen. sg. of अस्मद् — my) · त्वम् (nom. sg. of त्वद् — you) · आश्लिष्टा (printed आश्चिष्टा; pp. nom. sg. f. of आ + √श्लिष् — clung) · वराङ्गने (voc. sg. f. — O lovely-limbed one: वर fair + अङ्गन limb) · अपत्यानाम् (gen. pl. n. — of children) · स्नुषाणाम् (gen. pl. f. — of daughters-in-law) · च (indecl. — and) · भीरु (voc. sg. f. — O timid one) · विद्य (imper. 2 sg. of √विद् — know) · एतत् (nom. sg. n. of एतत् — this) · आसनम् (nom. sg. n. — seat)
 
 **Imagery, sound & craft:** The right thigh glossed: seat of children and daughters-in-law — anatomy as kinship law.
 
@@ -196,7 +196,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "'Left-thigh beloved-enjoyable, by-thee and that shunned; therefore I not-shall-practise in-thee desire, O fair-limbed…'"
 
-**Word-by-word:** *savya-ūruḥ kāminī-bhogyaḥ tvayā saḥ ca vivarjitaḥ* (The left thigh is to be enjoyed by a beloved wife, and that you have shunned) · *tasmāt ahaṃ na ācariṣye tvayi kāmaṃ vara-aṅgane* (therefore, O lovely-limbed one, I shall not indulge desire with you)
+**Word-by-word:** सव्योरुः (nom. sg. m. — left thigh: सव्य left + ऊरु thigh) · कामिनीभोग्यः (nom. sg. m. — to be enjoyed by a beloved woman: कामिनी woman + भोग्य enjoyable) · त्वया (instr. sg. of त्वद् — by you) · सः (nom. sg. m. of तद् — that) · च (indecl. — and) · विवर्जितः (pp. nom. sg. m. of वि + √वृज् — shunned) · तस्मात् (indecl. — therefore) · अहम् (nom. sg. of अस्मद् — I) · न (indecl. — not) · आचरिष्ये (fut. 1 sg. mid. of आ + √चर् — I shall act) · त्वयि (loc. sg. of त्वद् — with you) · कामम् (acc. sg. m. — desire) · वराङ्गने (voc. sg. f. — O lovely-limbed one)
 
 **Imagery, sound & craft:** Left-right antithesis complete: wife's seat shunned, kin's seat taken — conclusion drawn.
 
@@ -213,7 +213,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "'Daughter-in-law my become, fair-hipped! Son-for thee I-choose; daughter-in-law-side indeed, fair-thighed, thou having-come hast-resorted…'"
 
-**Word-by-word:** *snuṣā me bhava suśroṇi putrārthaṃ tvāṃ vṛṇomi aham* (Become my daughter-in-law, O fair-hipped one—I choose you for the sake of my son!) · *snuṣā-pakṣaṃ hi vāma-ūru tvam āgamya samāśritā* (For approaching me, O fair-thighed lady, you have taken your place on the daughter-in-law's side)
+**Word-by-word:** स्नुषा (nom. sg. f. — daughter-in-law) · मे (gen. sg. of अस्मद् — my) · भव (imper. 2 sg. of √भू — become) · सुश्रोणि (voc. sg. f. — O fair-hipped one: सु good + श्रोणि hips) · पुत्रार्थम् (acc. sg. n. — for the sake of a son: पुत्र son + अर्थ sake) · त्वाम् (acc. sg. of त्वद् — you) · वृणोमि (pres. 1 sg. of √वृ — I choose) · अहम् (nom. sg. of अस्मद् — I) · स्नुषापक्षम् (acc. sg. m. — the daughter-in-law's side: स्नुषा daughter-in-law + पक्ष side) · हि (indecl. — for) · वामोरु (voc. sg. f. — O fair-thighed one: वाम fair + ऊरु thigh) · त्वम् (nom. sg. of त्वद् — you) · आगम्य (gerund of आ + √गम् — having come) · समाश्रिता (pp. nom. sg. f. of सम् + आ + √श्रि — taken refuge)
 
 **Imagery, sound & craft:** Daughter-in-law side taken: her sitting converted to betrothal, son named as beneficiary.
 
@@ -230,7 +230,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** The woman said: "'So too be-it, O dharma-knower! I-shall-be-joined with-thy-son; thy-devotion-by however shall-attend renowned Bhārata lineage…'"
 
-**Word-by-word:** *sā uvāca* (The woman said) · *evam api astu dharma-jña saṃyujyeyaṃ sutena te* (So be it, O knower of dharma! I shall be united with your son) · *tvat-bhaktyā tu bhajiṣyāmi prakhyātaṃ bhārataṃ kulam* (out of devotion to you, I shall grace the renowned Bhārata lineage)
+**Word-by-word:** एवम् (indecl. — thus) · अपि (indecl. — even) · अस्तु (imper. 3 sg. of √अस् — let it be) · धर्मज्ञ (voc. sg. m. — O knower of dharma: धर्म + ज्ञ) · संयुज्येयम् (opt. 1 sg. pass. of सम् + √युज् — may I be united) · सुतेन (instr. sg. m. — with the son) · ते (gen. sg. of त्वद् — your) · त्वद्भक्त्या (printed त्वद्धत्त्या; instr. sg. f. — by devotion to you: त्वद् you + भक्ति devotion) · तु (indecl. — but) · भजिष्यामि (fut. 1 sg. of √भज् — I shall grace) · प्रख्यातम् (acc. sg. n. — renowned) · भारतम् (acc. sg. n. — Bhārata) · कुलम् (acc. sg. n. — lineage)
 
 **Imagery, sound & craft:** So-be-it even thus: acceptance conditioned on devotion to the father, lineage graced prospectively.
 
@@ -247,7 +247,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "'Earth-on kings who and, their-of refuge-supreme you; virtues not indeed by-me to-be-said even years-hundred-by…'"
 
-**Word-by-word:** *pṛthivyāṃ pārthivāḥ ye ca teṣāṃ yūyaṃ parāyaṇam* (Among all kings upon the earth, you are their supreme refuge) · *guṇāḥ na hi mayā śakyāḥ vaktuṃ varṣa-śataiḥ api* (indeed, I am unable to recount your virtues even in a hundred years)
+**Word-by-word:** पृथिव्याम् (loc. sg. f. — on the earth) · पार्थिवाः (nom. pl. m. — kings) · ये (nom. pl. m. of यद् — who) · च (indecl. — and) · तेषाम् (gen. pl. m. of तद् — of them) · यूयम् (nom. pl. of युष्मद् — you) · परायणम् (nom. sg. n. — supreme refuge) · गुणाः (nom. pl. m. — virtues) · न (indecl. — not) · हि (indecl. — indeed) · मया (instr. sg. of अस्मद् — by me) · शक्याः (gerundive nom. pl. m. of √शक् — able) · वक्तुम् (inf. of √वच् — to recount) · वर्षशतैः (instr. pl. n. — by hundreds of years: वर्ष year + शत hundred) · अपि (indecl. — even)
 
 **Imagery, sound & craft:** Hundred unrecountable years: praise exceeding the speaker's own chronometry.
 
@@ -264,7 +264,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "'Of-lineage which your celebrated, that-goodness and supreme; by-pact here, O dharma-knower, I-might-do whatever, O lord…'"
 
-**Word-by-word:** *kulasya ye vaḥ prathitāḥ tat sādhutvam atha uttamam* (Whatever noble qualities are celebrated in your lineage, and its highest goodness—all that is unsurpassed) · *samayena iha dharma-jña ācareyaṃ ca yat vibho* (Yet, O knower of dharma, O mighty one, whatever I may do here under a pact—)
+**Word-by-word:** कुलस्य (gen. sg. n. — of the lineage) · ये (nom. pl. m. of यद् — which) · वः (gen. pl. of युष्मद् — your) · प्रथिताः (pp. nom. pl. m. of √प्रथ् — celebrated) · तत् (nom. sg. n. of तद् — that) · साधुत्वम् (nom. sg. n. — goodness: साधु good + त्व state) · अथ (indecl. — and) · उत्तमम् (nom. sg. n. — highest) · समयेन (instr. sg. m. — under a pact) · इह (indecl. — here) · धर्मज्ञ (voc. sg. m. — O knower of dharma) · आचरेयम् (opt. 1 sg. of आ + √चर् — I may do) · च (indecl. — and) · यत् (nom. sg. n. of यद् — whatever) · विभो (printed यद्धिभो; voc. sg. m. — O mighty one)
 
 **Imagery, sound & craft:** The sentence breaking at the pact: condition introduced mid-breath, terms to follow.
 
@@ -283,7 +283,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "'That all indeed thy-son not-shall-investigate ever; thus dwelling thy-son-in, I-shall-increase delight…'"
 
-**Word-by-word:** *tat sarvam eva putraḥ te na mīmāṃseta kvacit* (all of that your son must never scrutinize or question at any time!) · *evaṃ vasantī putre te vardhayiṣyāmi ahaṃ ratim* (Dwelling thus with your son, I shall continually increase his delight)
+**Word-by-word:** तत् (nom. sg. n. of तद् — that) · सर्वम् (nom. sg. n. — all) · एव (indecl. — indeed) · पुत्रः (nom. sg. m. — son) · ते (gen. sg. of त्वद् — your) · न (indecl. — not) · मीमांसेत (opt. 3 sg. of √मीमांस् — should scrutinize) · क्वचित् (printed क्हिचित्; indecl. — at any time) · एवम् (indecl. — thus) · वसन्ती (nom. sg. f. pres. ppl. of √वस् — dwelling) · पुत्रे (loc. sg. m. — with the son) · ते (gen. sg. of त्वद् — your) · वर्धयिष्यामि (fut. 1 sg. causative of √वृध् — I shall increase) · अहम् (nom. sg. of अस्मद् — I) · रतिम् (acc. sg. f. — delight)
 
 **Imagery, sound & craft:** Never-question-ever: the pact's single clause, delight offered against curiosity.
 
@@ -299,7 +299,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "'Sons-by meritorious-by-and beloved-by-and heaven shall-attain thy son…'"
 
-**Word-by-word:** *putraiḥ puṇyaiḥ priyaiḥ ca eva svargaṃ prāpsyati te sutaḥ* (Through meritorious and beloved sons, your son shall surely attain heaven)
+**Word-by-word:** पुत्रैः (instr. pl. m. — through sons) · पुण्यैः (printed पुषण्यैः; instr. pl. m. — meritorious) · प्रियैः (instr. pl. m. — beloved) · च (indecl. — and) · एव (indecl. — surely) · स्वर्गम् (acc. sg. m. — heaven) · प्राप्स्यति (fut. 3 sg. of प्र + √आप् — shall attain) · ते (gen. sg. of त्वद् — your) · सुतः (nom. sg. m. — son)
 
 **Imagery, sound & craft:** Heaven via sons: the pact sweetened with generational promise to the grandfather.
 
@@ -316,7 +316,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** Vaiśaṃpāyana said: "'So!' having-said however she, O king, there-just vanished; invisible of-King-lion while-looking she became then…'"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *tathā iti uktvā tu sā rājan tatra eva antardhīyata* (Saying "So be it," O King, she vanished right there on the spot) · *adṛśyā rāja-siṃhasya paśyataḥ sā abhavat tadā* (even as the lion among kings looked on, she became invisible)
+**Word-by-word:** तथा (indecl. — so) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · तु (indecl. — but) · सा (nom. sg. f. of तद् — she) · राजन् (voc. sg. m. — O king) · तत्र (indecl. — there) · एव (indecl. — right) · अन्तरधीयत (imperfect 3 sg. mid. of अन्तर् + √धा — vanished) · अदृश्या (printed अद्ृश्या; nom. sg. f. — invisible) · राजसिंहस्य (gen. sg. m. — of the lion among kings: राज king + सिंह lion) · पश्यतः (gen. sg. m. pres. ppl. of √पश् — looking on) · सा (nom. sg. f. of तद् — she) · अभवत् (imperfect 3 sg. of √भू — became) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Vanishing while watched: the divine exit performed under the lion-king's gaze.
 
@@ -333,7 +333,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "Son-birth awaiting indeed that king held-that; at-this just time however Pratīpa, Kṣatriya-bull…"
 
-**Word-by-word:** *putra-janma pratīkṣan vai saḥ rājā tat adhārayat* (Awaiting the birth of a son, that king kept her words firmly in mind) · *etasmin eva kāle tu pratīpaḥ kṣatriya-ṛṣabhaḥ* (At that very time, Pratīpa, bull among Kṣatriyas)
+**Word-by-word:** पुत्रजन्म (acc. sg. n. — the birth of a son: पुत्र son + जन्म birth) · प्रतीक्षन् (nom. sg. m. pres. ppl. of प्रति + √ईक्ष् — awaiting) · वै (indecl. — indeed) · सः (nom. sg. m. of तद् — that) · राजा (nom. sg. m. — king) · तत् (acc. sg. n. of तद् — that) · अधारयत् (imperfect 3 sg. causative of धृ — kept) · एतस्मिन् (loc. sg. m. of एतत् — this) · एव (indecl. — very) · काले (loc. sg. m. — time) · तु (indecl. — but) · प्रतीपः (nom. sg. m. — Pratīpa) · क्षत्रियर्षभः (nom. sg. m. — bull among Kṣatriyas: क्षत्रिय Kṣatriya + ऋषभ bull)
 
 **Imagery, sound & craft:** Holding her words while awaiting: memory as the vigil's second discipline.
 
@@ -350,7 +350,7 @@ BORI CE apparatus: v8 = BORI CE 1.92.6, marked [Kumbhakonam Vulgate only]; v9 = 
 
 **What happens:** "Austerity practised son's-for-sake wife-with, O Kuru-delight; Pratīpa's however wife-in glorious embryo grew…"
 
-**Word-by-word:** *tapaḥ tepe sutasya arthe sa-bhāryaḥ kuru-nandana* (performed austerities together with his wife for the sake of a son, O delight of the Kurus) · *pratīpasya tu bhāryāyāṃ garbhaḥ śrīmān avardhata* (and in Pratīpa's queen a glorious embryo began to grow)
+**Word-by-word:** तपः (acc. sg. n. — austerity) · तेपे (perf. 3 sg. mid. of √तप् — performed) · सुतस्य (gen. sg. m. — of a son) · अर्थे (loc. sg. m. — for the sake) · सभार्यः (nom. sg. m. — together with his wife: स with + भार्या wife) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus: कुरु Kuru + नन्दन delight) · प्रतीपस्य (gen. sg. m. — of Pratīpa) · तु (indecl. — and) · भार्यायाम् (loc. sg. f. — in the queen) · गर्भः (nom. sg. m. — embryo) · श्रीमान् (nom. sg. m. — glorious) · अवर्धत (imperfect 3 sg. mid. of √वृध् — grew)
 
 **Imagery, sound & craft:** Joint austerity, growing glory-embryo: conception imaged as ripening light.
 

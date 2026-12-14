@@ -21,7 +21,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** Vaiśaṃpāyana said: "Then slipped-upper-cloth, sweat-with, tremor-with; entered Adhiratha arena, staff-life, as-if calling-out…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *tataḥ srasta-uttara-paṭaḥ sa-prasvedaḥ sa-vepathuḥ* (then, with his upper garment slipping off, perspiring and trembling) · *viveśa adhirathaḥ raṅgaṃ yaṣṭi-prāṇaḥ hvayan iva* (Adhiratha entered the arena, leaning on his staff as his sole support and calling out as it were)
+**Word-by-word:** ततः (indecl. — then) · स्रस्तोत्तरपटः (nom. sg. m. — with upper garment slipping: स्रस्त + उत्तर + पट) · सप्रस्वेदः (nom. sg. m. — perspiring: स + प्रस्वेद) · सवेपथुः (nom. sg. m. — trembling: स + वेपथु) · विवेश (perf. 3 sg. of vi-√viś — entered) · अधिरथः (nom. sg. m. — Adhiratha) · रङ्गम् (acc. sg. m. — arena) · यष्टिप्राणः (nom. sg. m. — with staff as his life-support: यष्टि + प्राण) · ह्वयन् (nom. sg. m. pres. ptc. of √hvā — calling) · इव (indecl. — as if)
 
 **Imagery, sound & craft:** Garment slipped, sweating, trembling, staff-dependent: frailty entering the arena of prowess.
 
@@ -38,7 +38,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "Him having-beheld, bow having-abandoned, father-greatness-controlled; Karṇa consecration-wet-headed, with-head saluted…"
 
-**Word-by-word:** *tam ālokya dhanuḥ tyaktvā pitṛ-gaurava-yantritaḥ* (beholding him, Karṇa laid aside his bow, bound by filial reverence) · *karṇaḥ abhiṣeka-ārdra-śirāḥ śirasā samavandata* (bowed his head—still wet with the waters of consecration—down to his feet)
+**Word-by-word:** तम् (acc. sg. m. — him) · आलोक्य (gerund of ā-√lok — having beheld) · धनुः (acc. sg. n. — bow) · त्यक्त्वा (gerund of √tyaj — having set aside) · पितृगौरवयन्त्रितः (nom. sg. m. — constrained by filial reverence: पितृ + गौरव + यन्त्रित) · कर्णः (nom. sg. m. — Karṇa; printed कर्णों) · अभिषेकार्द्रशिराः (nom. sg. m. — with head wet from consecration: अभिषेक + आर्द्र + शिरस्) · शिरसा (instr. sg. n. — with his head) · समवन्दत (imperf. 3 sg. of sam-√vand — bowed)
 
 **Imagery, sound & craft:** Bow abandoned, wet-crowned head bowed: kingship bowing to staff-and-garment frailty.
 
@@ -55,7 +55,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "Then feet having-covered garment-hem-by, flustered; 'Son!' thus fulfilled-desire spoke chariot-driver…"
 
-**Word-by-word:** *tataḥ pādau avacchādya paṭa-antena sa-saṃbhramaḥ* (then the charioteer, in flustered haste, covered his own feet with the hem of his garment) · *putra iti paripūrṇa-artham abravīt ratha-sārathiḥ* (called out "Son!"—his heart's desire completely fulfilled)
+**Word-by-word:** ततः (indecl. — then) · पादौ (acc. dual m. — the two feet) · अवच्छाद्य (gerund of ava-√chad — having covered) · पटान्तेन (instr. sg. m. — with the hem of his garment: पट + अन्त) · ससंभ्रमः (nom. sg. m. — flustered: स + संभ्रम) · पुत्र इति (indecl. — “Son!”) · परिपूर्णार्थम् (indecl. — with his object completely fulfilled: परिपूर्ण + अर्थ) · अब्रवीत् (imperf. 3 sg. — called out) · रथसारथिः (nom. sg. m. — charioteer: रथ + सारथि)
 
 **Imagery, sound & craft:** Garment-hem covering his own feet, the single word Son!: protocol and prodigality of feeling.
 
@@ -72,7 +72,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "Having-embraced and his then head, affection-trembling; Aṅga-kingdom-consecration-wet tears-by sprinkled again…"
 
-**Word-by-word:** *pariṣvajya ca tasya atha mūrdhānaṃ sneha-viklavaḥ* (embracing him and overwhelmed with tenderness) · *aṅga-rājya-abhiṣeka-ārdram aśrubhiḥ siṣice punaḥ* (he bathed Karṇa's head—already moist from his consecration as King of Aṅga—once again with his tears)
+**Word-by-word:** परिष्वज्य (gerund of pari-√ṣvaj — having embraced) · च (indecl. — and) · तस्य (gen. sg. m. — his) · अथ (indecl. — then) · मूर्धानम् (acc. sg. m. — head) · स्नेहविक्लवः (nom. sg. m. — overwhelmed with tenderness: स्नेह + विक्लव; printed स्रेह) · अङ्गराज्याभिषेकार्द्रम् (acc. sg. m. — wet from the consecration as king of Aṅga: अङ्ग + राज्य + अभिषेक + आर्द्र) · अश्रुभिः (instr. pl. n. — with tears) · सिषिचे (perf. 3 sg. of √sic — bathed) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** Consecration-water answered by tears: two wettings, ritual and paternal, on one head.
 
@@ -89,7 +89,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "Him having-seen 'charioteer's-son this' thus having-concluded Pāṇḍava; Bhīmasena then word spoke laughing as-if…"
 
-**Word-by-word:** *taṃ dṛṣṭvā sūta-putraḥ ayam iti sañcintya pāṇḍavaḥ* (seeing him, Bhīmasena concluded, "This man is a charioteer's son!") · *bhīmasenaḥ tadā vākyam abravīt prahasan iva* (and spoke these words as if laughing in derision)
+**Word-by-word:** तम् (acc. sg. m. — him) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ट्रा) · सूतपुत्रः (nom. sg. m. — son of a charioteer: सूत + पुत्र) · अयम् (nom. sg. m. — this) · इति (indecl. — thus) · संचिन्त्य (gerund of sam-√cint — having concluded) · पाण्डवः (nom. sg. m. — the Pāṇḍava) · भीमसेनः (nom. sg. m. — Bhīmasena) · तदा (indecl. — then) · वाक्यम् (acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. — spoke) · प्रहसन् (nom. sg. m. pres. ptc. of pra-√has — laughing) · इव (indecl. — as if)
 
 **Imagery, sound & craft:** Conclusion from staff-and-garment to birth: class inferred in an instant, derision the preface.
 
@@ -108,7 +108,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Not thou-deservest by-Pārtha charioteer's-son battle-in death; lineage-of fitting quickly goad be-taken-by-thee…'"
 
-**Word-by-word:** *na tvam arhasi pārthena sūta-putra raṇe vadham* (You do not deserve even death in battle at Pārtha's hands, O son of a charioteer!) · *kulasya sadṛśaṃ tūrṇaṃ pratodo gṛhyatāṃ tvayā* (Quickly take up the whip that befits your lineage)
+**Word-by-word:** न (indecl. — not) · त्वम् (nom. sg. — you) · अर्हसि (pres. 2 sg. of √arh — deserve; printed त्वम्हसि) · पार्थेन (instr. sg. m. — at Pārtha's hands) · सूतपुत्र (voc. sg. m. — O son of a charioteer) · रणे (loc. sg. m. — in battle) · वधम् (acc. sg. m. — death) · कुलस्य (gen. sg. n. — of your lineage) · सदृशम् (acc. sg. n. — befitting; printed सद्टशस्) · तूर्णम् (indecl. — quickly; printed तूर्णं) · प्रतोदः (nom. sg. m. — goad, whip) · गृह्यताम् (imper. 3 sg. pass. of √grah — let it be taken) · त्वया (instr. sg. — by you)
 
 **Imagery, sound & craft:** Whip for bow, lineage-fitting goad: the insult prescribing his proper weapon.
 
@@ -125,7 +125,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Aṅga-kingdom and not-deservest thou to-enjoy, O vilest-of-men; dog fire-near-standing cake as-inverse-in…'"
 
-**Word-by-word:** *aṅga-rājyaṃ ca na arhasi tvam upabhoktuṃ nara-adhama* (Nor are you fit to enjoy the kingdom of Aṅga, O vilest of men) · *śvā hutāśa-samīpa-sthaṃ puroḍāśam iva adhvare* (no more than a dog is fit to eat the sacrificial cake placed beside the sacred fire in a rite)
+**Word-by-word:** अङ्गराज्यम् (acc. sg. n. — the kingdom of Aṅga: अङ्ग + राज्य) · च (indecl. — and) · न (indecl. — not) · अर्हसि (pres. 2 sg. — you deserve) · त्वम् (nom. sg. — you) · उपभोक्तुम् (inf. of upa-√bhuj — to enjoy) · नराधम (voc. sg. m. — vilest of men: नर + अधम) · श्वा (nom. sg. m. — dog) · हुताशसमीपस्थम् (acc. sg. m. — placed near the sacred fire: हुताश + समीप + स्थ) · पुरोडाशम् (acc. sg. m. — sacrificial cake) · इव (indecl. — like) · अध्वरे (loc. sg. m. — in the sacrifice)
 
 **Imagery, sound & craft:** Dog and sacrificial cake by the fire: pulurity-imagery denying the coronation's food.
 
@@ -142,7 +142,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** Vaiśaṃpāyana said: "Thus-addressed then Karṇa, slightly quivering-lipped; having-sighed deeply, sky-standing Sun beheld…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *evam uktaḥ tataḥ karṇaḥ kiñcit prasphurita-adharaḥ* (addressed thus, Karṇa, with his lower lip quivering slightly) · *gagana-sthaṃ viniḥśvasya divākaram udaikṣata* (heaved a deep sigh and gazed up at the Sun in the sky)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · ततः (indecl. — then) · कर्णः (nom. sg. m. — Karṇa) · किंचित् (indecl. — slightly) · प्रस्फुरिताधरः (nom. sg. m. — with lower lip quivering: प्रस्फुरित + अधर) · गगनस्थम् (acc. sg. m. — stationed in the sky: गगन + स्थ) · विनिःश्वस्य (gerund of vi-niḥ-√śvas — having sighed) · दिवाकरम् (acc. sg. m. — the sun: दिवा + कर) · उदैक्षत (imperf. 3 sg. of ud-√īkṣ — gazed at)
 
 **Imagery, sound & craft:** Quivering lip, deep sigh, upward gaze to the Sun-father: insult absorbed in silence.
 
@@ -159,7 +159,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "Then Duryodhana anger-from sprang-up great-strong; brother-lotus-grove-from that, ichor-maddened as-if elephant…"
 
-**Word-by-word:** *tataḥ duryodhanaḥ kopāt utpapāta mahā-balaḥ* (then mighty Duryodhana sprang up in anger) · *bhrātṛ-padma-vanāt tasmān mada-utkaṭaḥ iva dvipaḥ* (from that lotus-grove of his brothers, like a rutting elephant maddened with ichor)
+**Word-by-word:** ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · कोपात् (abl. sg. m. — from anger) · उत्पपात (perf. 3 sg. of ut-√pat — sprang up) · महाबलः (nom. sg. m. — mighty) · भ्रातृपद्मवनात् (abl. sg. n. — from the lotus-grove of brothers: भ्रातृ + पद्म + वन) · तस्मात् (abl. sg. n. — from that) · मदोत्कटः (nom. sg. m. — mad with rut: मद + उत्कट) · इव (indecl. — like) · द्विपः (nom. sg. m. — elephant; printed द्धिपः)
 
 **Imagery, sound & craft:** Brothers as lotus-grove, prince as rutting elephant bursting out: defense erupting botanically.
 
@@ -176,7 +176,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "He-spoke terrible-deeded to-Bhīmasena standing-there; 'O Vṛkodara, not fitting thy such speech to-speak…'"
 
-**Word-by-word:** *saḥ abravīt bhīma-karmāṇaṃ bhīmasenam avasthitam* (he spoke to Bhīmasena of terrible deeds, who stood there before him) · *vṛkodara na yuktaṃ te vacanaṃ vaktum īdṛśam* (O Vṛkodara, it is not fitting for you to utter such words)
+**Word-by-word:** सः (nom. sg. m. — he) · अब्रवीत् (imperf. 3 sg. — spoke) · भीमकर्माणम् (acc. sg. m. — of terrible deeds: भीम + कर्मन्; printed भीमकर्माणं) · भीमसेनम् (acc. sg. m. — Bhīmasena) · अवस्थितम् (acc. sg. m. — standing there) · वृकोदर (voc. sg. m. — O Vṛkodara) · न (indecl. — not) · युक्तम् (nom. sg. n. — fitting) · ते (gen. sg. — for you) · वचनम् (acc. sg. n. — word) · वक्तुम् (inf. of √vac — to speak) · ईदृशम् (acc. sg. n. — such)
 
 **Imagery, sound & craft:** Terrible-deeded addressed with propriety-rebuke: the defense opening as decorum lesson.
 
@@ -195,7 +195,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Kṣatriyas'-of strength supreme; to-be-engaged warrior-kin-by; heroes'-of and rivers'-of origins hard-to-trace…'"
 
-**Word-by-word:** *kṣatriyāṇāṃ balaṃ jyeṣṭhaṃ yoktavyaṃ kṣatra-bandhunā* (For Kṣatriyas, strength is supreme, and a nominal warrior should still be engaged in combat) · *śūrāṇāṃ ca nadīnāṃ ca prabhavo durvibhāvanaḥ* (the origins of heroes and of great rivers are indeed hard to trace)
+**Word-by-word:** क्षत्रियाणाम् (gen. pl. m. — of Kṣatriyas) · बलम् (nom. sg. n. — strength) · ज्येष्ठम् (nom. sg. n. — supreme) · योक्तव्यम् (gerundive of √yuj — to be engaged; printed योक्तव्यंक्षत्र) · क्षत्रबन्धुना (instr. sg. m. — by a nominal Kṣatriya: क्षत्र + बन्धु) · शूराणाम् (gen. pl. m. — of heroes) · च (indecl. — and) · नदीनाम् (gen. pl. f. — of rivers) · च (indecl. — and) · प्रभवः (nom. sg. m. — origin) · दुर्विभावनः (nom. sg. m. — hard to discern: दुर् + विभावन)
 
 **Imagery, sound & craft:** Heroes and rivers both untraceable to source: origins dissolving into currents.
 
@@ -212,7 +212,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Water-from arisen Fire, by-whom pervaded moving-unmoving; Dadhīci's-bones-from thunderbolt made Dānava-slayer…'"
 
-**Word-by-word:** *salilāt utthitaḥ vahniḥ yena vyāptaṃ cara-acaram* (From water sprang Fire, by whom all moving and unmoving things are pervaded) · *dadhīcasya asthitaḥ vajraṃ kṛtaṃ dānava-sūdanam* (from the bones of Dadhīca was fashioned the thunderbolt that slays the Dānavas)
+**Word-by-word:** सलिलात् (abl. sg. n. — from water) · उत्थितः (nom. sg. m. — arisen) · वह्निः (nom. sg. m. — fire; printed वहिर्) · येन (instr. sg. m. — by whom) · व्याप्तम् (nom. sg. n. — pervaded) · चराचरम् (nom. sg. n. — moving and unmoving: चर + अचर) · दधीचस्य (gen. sg. m. — of Dadhīca) · अस्थितः (abl. sg. n. — from the bones; printed अस्थितो) · वज्रम् (nom. sg. n. — thunderbolt) · कृतम् (nom. sg. n. — made) · दानवसूदनम् (nom. sg. n. — destroyer of Dānavas: दानव + सूदन)
 
 **Imagery, sound & craft:** Fire from water, bolt from bones: element-crossings and corpse-arsenals proving origin's irrelevance.
 
@@ -229,7 +229,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Agni-born, Kṛttikās'-son, Rudra-offspring, Gaṅgā-son too thus; is-heard blessed god, all-secret-made Guha…'"
 
-**Word-by-word:** *āgneyaḥ kṛttikā-putraḥ raudraḥ gāṅgeyaḥ ity api* (Born of Agni, son of the Kṛttikās, offspring of Rudra, and son of Gaṅgā as well) · *śrūyate bhagavān devaḥ sarva-guhya-mayaḥ guhaḥ* (thus is the blessed Lord Guha heard of, compact of every mystery)
+**Word-by-word:** आग्रेयः (nom. sg. m. — born of Agni) · कृत्तिकापुत्रः (nom. sg. m. — son of the Kṛttikās: कृत्तिका + पुत्र) · रौद्रः (nom. sg. m. — offspring of Rudra) · गाङ्गेयः (nom. sg. m. — son of Gaṅgā) · इति (indecl. — thus) · अपि (indecl. — also) · श्रूयते (pres. pass. 3 sg. of √śru — is heard; printed श्रयते) · भगवान् (nom. sg. m. — blessed) · देवः (nom. sg. m. — god) · सर्वगुह्यमयः (nom. sg. m. — consisting of every mystery: सर्व + गुह्य + मय) · गुहः (nom. sg. m. — Guha)
 
 **Imagery, sound & craft:** Guha with four parentages at once: multiple origins as glory, not shame.
 
@@ -246,7 +246,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'And Kṣatriyas-from who born brahmins, they and they heard; Viśvāmitra-beginning imperishable brahminhood attained…'"
 
-**Word-by-word:** *kṣatriyebhyaḥ ca ye jātāḥ brāhmaṇāḥ te ca te śrutāḥ* (And you have heard of brahmins who sprang from Kṣatriyas) · *viśvāmitra-prabhṛtayaḥ prāptā brahmatvam avyayam* (Viśvāmitra and others—who attained imperishable brahminhood)
+**Word-by-word:** क्षत्रियेभ्यः (abl. pl. m. — from Kṣatriyas) · च (indecl. — and) · ये (nom. pl. m. — who) · जाताः (nom. pl. m. — born) · ब्राह्मणाः (nom. pl. m. — brahmins) · ते (nom. pl. m. — they) · च (indecl. — and) · ते (nom. pl. m. — they) · श्रुताः (nom. pl. m. — heard of) · विश्वामित्रप्रभृतयः (nom. pl. m. — Viśvāmitra and others: विश्वामित्र + प्रभृति) · प्राप्ताः (nom. pl. m. — attained) · ब्रह्मत्वम् (acc. sg. n. — brahminhood) · अव्ययम् (acc. sg. n. — imperishable)
 
 **Imagery, sound & craft:** Kṣatriya-born brahmins attained imperishable: caste-crossing crowned with permanence.
 
@@ -263,7 +263,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Preceptor pot-from born Droṇa, weapon-bearers'-best; Gautama's-lineage-in and reed-clump-from Gautama…'"
 
-**Word-by-word:** *ācāryaḥ kalaśāt jātaḥ droṇaḥ śastra-bhṛtāṃ varaḥ* (The preceptor Droṇa, foremost of weapon-bearers, was born from a water-pot) · *gautamasya anvavāye ca śara-stambāt ca gautamaḥ* (and in Gautama's lineage, Gautama Kṛpa was born from a clump of reeds)
+**Word-by-word:** आचार्यः (nom. sg. m. — the preceptor) · कलशात् (abl. sg. m. — from a water-pot; printed कलशाङ्) · जातः (nom. sg. m. — born) · द्रोणः (nom. sg. m. — Droṇa) · शस्त्रभृताम् (gen. pl. m. — of weapon-bearers: शस्त्र + भृत्) · वरः (nom. sg. m. — foremost) · गौतमस्य (gen. sg. m. — of Gautama) · अन्ववाये (loc. sg. m. — in the lineage; printed अन्ववाये) · च (indecl. — and) · शरस्तम्बात् (abl. sg. m. — from a clump of reeds: शर + स्तम्ब) · च (indecl. — and) · गौतमः (nom. sg. m. — Gautama)
 
 **Imagery, sound & craft:** Droṇa from pot, Kṛpa from reeds: the two teachers themselves quoted as unconventional births.
 
@@ -283,7 +283,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Your-of and as birth, that-too known by-me; earring-with armor-with all-marks-marked, sun-like how doe tiger shall-bear…'"
 
-**Word-by-word:** *bhavatāṃ ca yathā janma tat api āgamitaṃ mayā* (And how your own birth came about—that too is known to me!) · *sa-kuṇḍalaṃ sa-kavacaṃ sarva-lakṣaṇa-lakṣitam* (born with earrings and armor and marked with every auspicious sign) · *katham āditya-sadṛśaṃ mṛgī vyāghraṃ janiṣyati* (How could a doe give birth to this tiger-like hero, gleaming like the sun?)
+**Word-by-word:** भवताम् (gen. pl. m. — of you) · च (indecl. — and) · यथा (indecl. — how) · जन्म (nom. sg. n. — birth) · तत् (nom. sg. n. — that) · अपि (indecl. — also) · आगमितम् (nom. sg. n. — known) · मया (instr. sg. — by me) · सकुण्डलम् (acc. sg. m. — with earrings: स + कुण्डल) · सकवचम् (acc. sg. m. — with armor: स + कवच) · सर्वलक्षणलक्षितम् (acc. sg. m. — marked with every auspicious sign: सर्व + लक्षण + लक्षित) · कथम् (indecl. — how) · आदित्यसदृशम् (acc. sg. m. — like the sun: आदित्य + सदृश) · मृगी (nom. sg. f. — doe) · व्याघ्रम् (acc. sg. m. — tiger) · जनिष्यति (fut. 3 sg. of √jan — will give birth to)
 
 **Imagery, sound & craft:** Doe bearing tiger: parentage argued by zoological impossibility, marks as counter-evidence.
 
@@ -300,7 +300,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Earth-kingdom-deserving this, not Aṅga-kingdom, lord-of-men; by-this arm-valor, by-me and command-following…'"
 
-**Word-by-word:** *pṛthivī-rājyam arhaḥ ayaṃ na aṅga-rājyaṃ nareśvaraḥ* (This lord of men is worthy not merely of the kingdom of Aṅga, but of sovereignty over the entire earth) · *anena bāhu-vīryeṇa mayā ca ājñā-anuvartinā* (by the valor of his arms and by me who follow his command)
+**Word-by-word:** पृथिवीराज्यम् (acc. sg. n. — sovereignty over the earth: पृथिवी + राज्य) · अर्हः (nom. sg. m. — worthy; printed अहों) · अयम् (nom. sg. m. — this) · न (indecl. — not) · अङ्गराज्यम् (acc. sg. n. — the kingdom of Aṅga) · नरेश्वरः (nom. sg. m. — lord of men: नर + ईश्वर) · अनेन (instr. sg. n. — by this) · बाहुवीर्येण (instr. sg. n. — by the valor of his arms: बाहु + वीर्य) · मया (instr. sg. — by me) · च (indecl. — and) · आज्ञानुवर्तिना (instr. sg. m. — following his command: आज्ञा + अनुवर्तिन्)
 
 **Imagery, sound & craft:** Earth-kingdom, not Aṅga: the defense escalating worthiness past the gift just given.
 
@@ -317,7 +317,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "'Whose-or of-man this not endured my-act; chariot having-mounted feet-by let-him bend bow…'"
 
-**Word-by-word:** *yasya vā manujasya idaṃ na kṣāntaṃ mat-viceṣṭitam* (And if there is any man who cannot endure this act of mine) · *ratham āruhya padbhyāṃ saḥ vināmayatu kārmukam* (let him mount his chariot and with his feet bend his bow)
+**Word-by-word:** यस्य (gen. sg. m. — of whom) · वा (indecl. — or) · मनुजस्य (gen. sg. m. — of a man) · इदम् (nom. sg. n. — this) · न (indecl. — not) · क्षान्तम् (nom. sg. n. — endured) · मद्विचेष्टितम् (nom. sg. n. — my act: मद् + विचेष्टित) · रथम् (acc. sg. m. — chariot) · आरुह्य (gerund of ā-√ruh — having mounted) · पद्भ्याम् (instr. dual m. — with both feet) · सः (nom. sg. m. — he) · विनामयतु (imper. 3 sg. of vi-√nam caus. — let him bend) · कार्मुकम् (acc. sg. n. — bow)
 
 **Imagery, sound & craft:** Feet-bending the bow from chariot: the taunt answered with an impossible dare.
 
@@ -334,7 +334,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "Then-instant-in just amazement-roar, 'well-done'-mixed, whole arena-from rose; and setting-to sun went…"
 
-**Word-by-word:** (then a mighty roar of amazement, mingled with cries of "Well done!", rose from the entire arena) · *sūryaḥ ca astat gamanam* (and the sun went down to its setting)
+**Word-by-word:** ततः (indecl. — then) · सर्वस्य (gen. sg. m. — of the whole) · रङ्गस्य (gen. sg. m. — arena) · हाहाकारः (nom. sg. m. — cry of hāhā) · महान् (nom. sg. m. — great) · अभूत् (aor. 3 sg. of √bhū — arose) · साधुवादानुसंबन्धः (nom. sg. m. — connected with cries of “well done”: साधुवाद + अनुसंबन्ध; printed साधुवादानुसंबन्द्धः) · सूर्यः (nom. sg. m. — the sun) · च (indecl. — and) · अस्तम् (acc. sg. m. — setting) · उपागमत् (imperf. 3 sg. of upa-ā-√gam — reached)
 
 **Imagery, sound & craft:** Roar and sunset together: the hall's ovation timed by the sun's exit — day judging the speech.
 
@@ -351,7 +351,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 147).
 
 **What happens:** "Then Duryodhana Karṇa hand-grasping, king; torches-by light-made, that arena-from departed…"
 
-**Word-by-word:** *tataḥ duryodhanaḥ karṇam ālambya agra-kare nṛpaḥ* (then King Duryodhana, taking Karṇa by the hand) · *dīpikābhiḥ kṛta-ālokas tasmāt raṅgāt viniryayau* (departed from that arena, his way illumined by blazing torches)
+**Word-by-word:** ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · कर्णम् (acc. sg. m. — Karṇa) · आलम्ब्य (gerund of ā-√lamb — having taken hold of) · अग्रकरे (loc. sg. m. — by the hand: अग्र + कर) · नृपः (nom. sg. m. — the king) · दीपिकाभिः (instr. pl. f. — with lamps) · कृतालोकः (nom. sg. m. — with light made: कृत + आलोक) · तस्मात् (abl. sg. m. — from that) · रङ्गात् (abl. sg. m. — arena) · विनिर्ययौ (perf. 3 sg. of vi-nir-√yā — departed)
 
 **Imagery, sound & craft:** Hand-held departure by torchlight: the alliance exiting in procession as darkness falls.
 

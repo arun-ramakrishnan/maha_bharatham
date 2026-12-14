@@ -22,7 +22,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Filled at once with joy and sorrow out of affection for both father and son, she wept; seeing her weeping in distress, Duṣyanta's son spoke:
 
-**Word-by-word:** *snehāt pituḥ ca putrasya* (from affection for father and son) · *harṣa-śoka-samanvitā* (joy-and-sorrow-endowed at once) · *niśamya rudatīm ārtām* (having heard her weeping, distressed) · *dauṣyantiḥ vākyam abravīt* (Duṣyanta's son spoke words)
+**Word-by-word:** स्नेहात् (abl. sg. m. — from affection) · पितुः (gen. sg. m. of पितृ — of the father) · च (indecl. — and) · पुत्रस्य (gen. sg. m. — of the son) · हर्षशोकसमन्विता (nom. sg. f. — accompanied by joy and sorrow: हर्ष + शोक + समन्वित) · निशाम्य (gerund of नि + √शम् — having heard) · रुदतीम् (pres. part. acc. sg. f. of √रुद् — weeping) · आर्ताम् (pp. acc. sg. f. of √ऋ — distressed) · दौष्यन्तिः (nom. sg. m. — son of Duṣyanta) · वाक्यम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** Joy and sorrow at once — two affections (father, son) pull opposite tears from one face.
 
@@ -38,7 +38,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** 'Having heard the venerable sage's command, why do you weep, O Śakuntalā? Rise at dawn and depart, if you have affection for your husband!'
 
-**Word-by-word:** *śrutvā bhagavataḥ vākyam* (having heard the blessed one's word) · *kiṃ rodiṣi śakuntale* (why do you weep, O Śakuntalā) · *gantavyaṃ kālya utthāya* (must go, having risen at dawn) · *bhartṛ-prītiḥ tava asti cet* (if affection for husband is yours)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · भगवतः (gen. sg. m. of भगवत् — of the blessed one) · वाक्यम् (acc. sg. n. — word) · किम् (indecl. — why) · रोदिषि (pres. 2 sg. of √रुद् — you weep) · शकुन्तले (voc. sg. f. — O Śakuntalā) · गन्तव्यम् (gerundive nom. sg. n. of √गम् — must go) · काल्य (indecl. — at daybreak) · उत्थाय (gerund of उद् + √स्था — having risen) · भर्तृप्रीतिः (nom. sg. f. — affection for husband: भर्तृ + प्रीति) · तव (gen. sg. of त्वद् — of you) · अस्ति (printed तवास्ति, read तव अस्ति; pres. 3 sg. of √अस् — is) · चेत् (indecl. — if)
 
 **Imagery, sound & craft:** Dawn-departure prescribed like medicine: ‘rise at kalya’ — schedule as consolation.
 
@@ -54,7 +54,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Śakuntalā said: 'One person commits a fault, yet many suffer its consequence! Constantly restrained by me, you never heed my words.'
 
-**Word-by-word:** *ekaḥ tu kurute pāpam* (one commits the fault) · *phalaṃ bhuṅkte mahā-janaḥ* (the fruit a great folk enjoys/suffers) · *mayā nivāritaḥ nityaṃ* (constantly restrained by me) · *na karoṣi vacaḥ mama* (you do not heed my word)
+**Word-by-word:** एकः (nom. sg. m. — one) · तु (indecl. — but) · कुरुते (pres. 3 sg. middle of √कृ — commits) · पापम् (acc. sg. n. — sin) · फलम् (acc. sg. n. — fruit) · भुङ्क्ते (printed भुङ्गे, read भुङ्क्ते; pres. 3 sg. middle of √भुज् — suffers) · महाजनः (nom. sg. m. — great folk: महा + जन) · मया (instr. sg. of अस्मद् — by me) · निवारितः (pp. nom. sg. m. of नि + √वृ causative — restrained) · नित्यम् (indecl. — constantly) · न (indecl. — not) · करोषि (pres. 2 sg. of √कृ — you do) · वचः (acc. sg. n. of वचस् — word) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** The maxim of the one sinner, many sufferers: collective consequence in one line.
 
@@ -70,7 +70,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** 'Forever wrestling roaming elephants with your bare arms, and constantly throwing into turmoil the forest filled with herds of lions and tigers —'
 
-**Word-by-word:** *niḥsṛtān kuñjarān nityaṃ* (roaming elephants ever) · *bāhubhyāṃ saṃpramathya vai* (with both arms having wrestled) · *vanaṃ ca loḍayan nityaṃ* (and the forest constantly tossing) · *siṃha-vyāghra-gaṇaiḥ vṛtam* (filled with lion-and-tiger herds)
+**Word-by-word:** निःसृतान् (pp. acc. pl. m. of निस् + √सृ — roaming out) · कुञ्जरान् (acc. pl. m. — elephants) · नित्यम् (indecl. — ever) · बाहुभ्याम् (instr. du. m. — with both arms) · संप्रमथ्य (gerund of सम् + प्र + √मथ् — having wrestled) · वै (indecl. — indeed) · वनम् (acc. sg. n. — forest) · च (indecl. — and) · लोडयन् (pres. part. nom. sg. m. causative of √लुड् — tossing) · नित्यम् (indecl. — constantly) · सिंहव्याघ्रगणैः (instr. pl. m. — with herds of lions and tigers: सिंह + व्याघ्र + गण) · वृतम् (pp. acc. sg. n. of √वृत् — filled)
 
 **Imagery, sound & craft:** Bare arms against elephants, lion-tossed forest — boyhood catalogue as charge-sheet.
 
@@ -86,7 +86,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** 'because you have done these and other such deeds, O delight of the Purus, our venerable father has grown angry; therefore both of us are being sent away!'
 
-**Word-by-word:** *evaṃ-vidhāni ca anyāni kṛtvā vai puru-nandana* (having done suchlike and others, O delight of Purus) · *ruṣitaḥ bhagavān tāta* (the blessed father is angry) · *tasmāt āvāṃ vivāsitau* (therefore we two are sent away)
+**Word-by-word:** एवंविधानि (acc. pl. n. — suchlike: एवम् + विध) · च (indecl. — and) · अन्यानि (acc. pl. n. of अन्य — other) · कृत्वा (gerund of √कृ — having done) · वै (indecl. — indeed) · पुरुनन्दन (voc. sg. m. — O delight of Puru: पुरु + नन्दन) · रुषितः (pp. nom. sg. m. of √रुष् — angry) · भगवान् (nom. sg. m. of भगवत् — the blessed one) · तात (nom. sg. m. — father) · तस्मात् (indecl. — therefore) · आवाम् (printed आवां, read आवाम्; nom. du. of अस्मद् — we two) · विवासितौ (pp. nom. du. m. of वि + √वस् causative — expelled)
 
 **Imagery, sound & craft:** Anger causally assigned: such deeds done, father enraged, exile follows — logic with a sting.
 
@@ -102,7 +102,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** 'I will not go to Duṣyanta, O son, nor do I seek my own advantage; I shall remain at the soles of the feet of this great sage of purified soul!'
 
-**Word-by-word:** *na ahaṃ gacchāmi duṣyantaṃ* (I do not go to Duṣyanta) · *na asmi putra hita-eṣīṇī* (nor am I, son, advantage-seeking) · *pāda-mūle vasiṣyāmi* (I shall dwell at the foot-root) · *maharṣer bhāvita-ātmanaḥ* (of the great sage of purified soul)
+**Word-by-word:** न (printed नाहं, read न अहम्; indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · गच्छामि (pres. 1 sg. of √गम् — go) · दुष्यन्तम् (acc. sg. m. — to Duṣyanta) · न (printed नास्मि, read न अस्मि; indecl. — not) · अस्मि (pres. 1 sg. of √अस् — am) · पुत्र (voc. sg. m. — O son) · हितैषिणी (nom. sg. f. — advantage-seeking: हित + एषिणी) · पादमूले (loc. sg. n. — at the root of the feet: पाद + मूल) · वसिष्यामि (fut. 1 sg. of √वस् — I shall dwell) · महर्षेः (gen. sg. m. — of the great sage: महा + ऋषि) · भावितात्मनः (gen. sg. m. — of purified soul: भावित + आत्मन्)
 
 **Imagery, sound & craft:** Refusal rooted at the feet: ‘I shall remain’ — verticality of devotion.
 
@@ -120,7 +120,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Having spoken thus, weeping, she fell at the sage's feet; consoling her with reasoned arguments as she lamented, venerable Kaṇva again spoke salutary words out of compassion:
 
-**Word-by-word:** *evam uktvā tu rudatī* (having spoken thus, weeping) · *papāta muni-pādayoḥ* (fell at the sage's feet) · *evaṃ vilapatīṃ kaṇvaḥ ca anunīya ca hetubhiḥ* (Kaṇva consoling her lamenting with reasons) · *punaḥ provāca bhagavān ānṛśaṃsyāt hitaṃ vacaḥ* (again the blessed spoke salutary words from compassion)
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · तु (indecl. — but) · रुदती (pres. part. nom. sg. f. of √रुद् — weeping) · पपात (perf. 3 sg. of √पत् — fell) · मुनिपादयोः (loc. du. m. — at the sage's feet: मुनि + पाद) · एवम् (indecl. — thus) · विलपतीम् (pres. part. acc. sg. f. of वि + √लप् — lamenting) · कण्वः (nom. sg. m. — Kaṇva) · च (printed चानुनीय, read च अनुनीय; indecl. — and) · अनुनीय (gerund of अनु + √नी — consoling) · च (indecl. — and) · हेतुभिः (instr. pl. m. — with reasons) · पुनः (indecl. — again) · प्रोवाच (perf. 3 sg. of प्र + √वच् — spoke) · भगवान् (nom. sg. m. — the blessed one) · आनृशंस्यात् (printed आनृशंस्यान्, read आनृशंस्यात्; abl. sg. n. — from compassion) · हितम् (printed द्धितं in आनृशंस्यान्द्धितं, read हितम्; acc. sg. n. — salutary) · वचः (acc. sg. n. of वचस् — speech)
 
 **Imagery, sound & craft:** Falling weeping, then reasoned consolation: grief met by hetu (reasons), not force.
 
@@ -136,7 +136,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Kaṇva said: 'Listen, O Śakuntalā, lovely one, to these words both beneficial and wholesome: apart from a devoted wife's virtues, nothing is to be achieved.'
 
-**Word-by-word:** *śakuntale śṛṇuṣva idam* (O Śakuntalā, listen to this) · *hitaṃ pathyaṃ ca bhāmini* (beneficial and wholesome, O lovely) · *pati-vṛatā-bhāva-guṇān hitvā* (apart from devoted-wife-being virtues) · *sādhyaṃ na kiṃcana* (nothing is to be accomplished)
+**Word-by-word:** शकुन्तले (voc. sg. f. — O Śakuntalā) · शृणुष्व (printed शृणुष्वेदं, split शृणुष्व; imper. 2 sg. middle of √श्रु — listen) · इदम् (printed इदं, read इदम्; acc. sg. n. of इदम् — this) · हितम् (acc. sg. n. — beneficial) · पथ्यम् (printed पथ्यं, read पथ्यम्; acc. sg. n. — wholesome) · च (indecl. — and) · भामिनि (voc. sg. f. — O lovely lady) · पतिव्रताभावगुणान् (acc. pl. m. — the virtues of the state of a devoted wife: पतिव्रता + भाव + गुण) · हित्वा (gerund of √हा — abandoning) · साध्यम् (nom. sg. n. — to be accomplished) · न (indecl. — not) · किंचन (indecl. — anything)
 
 **Imagery, sound & craft:** Beneficial-and-wholesome (hita-pathya) as diet prescription for the soul.
 
@@ -152,7 +152,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Pleased with devoted wives, the gods — bestowers of every boon — show them grace and deliver them from calamities.
 
-**Word-by-word:** *pati-vṛatānāṃ devāḥ vai tuṣṭāḥ* (the gods pleased with devoted wives) · *sarva-vara-pradāḥ* (bestowers of every boon) · *prasādaṃ ca kariṣyanti* (and they will show grace) · *āpadaḥ mokṣayanti ca* (and release from calamities)
+**Word-by-word:** पतिव्रतानाम् (gen. pl. f. — of devoted wives) · देवाः (nom. pl. m. — gods) · वै (indecl. — indeed) · तुष्टाः (pp. nom. pl. m. of √तुष् — pleased) · सर्ववरप्रदाः (nom. pl. m. — bestowers of every boon: सर्व + वर + प्रद) · प्रसादम् (acc. sg. m. — grace) · च (indecl. — and) · करिष्यन्ति (fut. 3 pl. of √कृ — will show) · आपदः (abl. pl. f. of आपद् — from calamities) · मोक्षयन्ति (causative pres. 3 pl. of √मुच् — release) · च (indecl. — and)
 
 **Imagery, sound & craft:** Boon-bestowing pleased gods: grace-economics of devoted wives.
 
@@ -168,7 +168,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Through her husband's grace a woman attains spiritual merit and never misfortune; therefore go, O fair-smiling, and wait upon the king.
 
-**Word-by-word:** *pati-prasādāt puṇyaṃ ca prāpnuvanti* (through husband-grace merit they obtain) · *na ca aśubham* (and no misfortune) · *tasmāt gatvā tu rājānam ārādhaya śuci-smite* (therefore going, propitiate the king, O radiant-smiled)
+**Word-by-word:** पतिप्रसादात् (abl. sg. m. — through husband's grace: पति + प्रसाद) · पुण्यम् (acc. sg. n. — merit) · च (indecl. — and) · प्राप्नुवन्ति (pres. 3 pl. of प्र + √आप् — obtain) · न (indecl. — not) · च (printed चाशुभं, read च अशुभम्; indecl. — and) · अशुभम् (acc. sg. n. — misfortune: अ + शुभ) · तस्मात् (indecl. — therefore) · गत्वा (printed वत्वा in तस्माद्वत्वा, read गत्वा; gerund of √गम् — going) · तु (indecl. — but) · राजानम् (acc. sg. m. of राजन् — king) · आराधय (imper. 2 sg. causative of आ + √राध् — propitiate) · शुचिस्मिते (voc. sg. f. — O radiant-smiled one: शुचि + स्मित)
 
 **Imagery, sound & craft:** Husband-grace as merit-source: fortune routed through the husband's pleasure.
 
@@ -186,7 +186,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Having spoken thus to Śakuntalā, he next addressed Śakuntalā's son: 'You are my daughter's son, and grandson of great-souled Ilila (store cell complete vs EN).'
 
-**Word-by-word:** *śakuntalāṃ tathā uktvā vai* (Śakuntalā thus having addressed) · *śākuntalam atha abravīt* (then addressed the Śakuntalā-son) · *dauhitraḥ mama pautraḥ tvam* (my grandson-by-daughter, grandson you) · *ililasya mahātmanaḥ* (of great-souled Ilila)
+**Word-by-word:** शकुन्तलाम् (acc. sg. f. — Śakuntalā) · तथा (printed तथोक्त्वा, read तथा उक्त्वा; indecl. — thus) · उक्त्वा (gerund of √वच् — having addressed) · वै (indecl. — indeed) · शाकुन्तलम् (acc. sg. m. — son of Śakuntalā) · अथ (printed अथाब्रवीत्, split अथ; indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — addressed) · दौहित्रः (nom. sg. m. — daughter's son) · मम (gen. sg. of अस्मद् — my) · पौत्रः (nom. sg. m. — grandson) · त्वम् (nom. sg. of त्वद् — you) · इलिलस्य (gen. sg. m. — of Ilila) · महात्मनः (gen. sg. m. — of the great-souled)
 
 **Imagery, sound & craft:** Narration resumes its address: the son's genealogy (dauhitra, Ilila's grandson) restated for the record.
 
@@ -202,7 +202,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** 'Hear the true word I speak to you, O sinless one: in her heart she truly longs for her husband, though with her words she speaks otherwise,'
 
-**Word-by-word:** *śṛṇuṣva vacanaṃ satyaṃ prabravīmi tava anagha* (hear the true word I speak to you, O sinless) · *manasā bhartṛ-kāmā vai* (in mind husband-desiring truly) · *vāgbhiḥ uktvā pṛthak-vidham* (with words speaking otherwise)
+**Word-by-word:** शृणुष्व (imper. 2 sg. middle of √श्रु — hear) · वचनम् (acc. sg. n. — word) · सत्यम् (acc. sg. n. — true) · प्रब्रवीमि (pres. 1 sg. of प्र + √ब्रू — I declare) · तव (gen. sg. of त्वद् — to you) · अनघ (printed तवानघ, read तव अनघ; voc. sg. m. — O sinless one) · मनसा (instr. sg. n. of मनस् — in mind) · भर्तृकामा (nom. sg. f. — husband-desiring: भर्तृ + कामा) · वै (indecl. — truly) · वाग्भिः (instr. pl. f. of वाच् — with words) · उक्त्वा (gerund of √वच् — having spoken) · पृथग्विधम् (indecl. — in another manner: पृथक् + विधम्)
 
 **Imagery, sound & craft:** Mind says husband, words say otherwise: the hypocrisy diagnosed kindly by the grandfather.
 
@@ -218,7 +218,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** 'and the auspicious lady does not wish to admit she wants to go; therefore, O dear boy, take her with you! You are well able to travel in the sages' company, O Paurava.'
 
-**Word-by-word:** *gantuṃ na icchati kalyāṇī* (the auspicious one wishes not to go) · *tasmāt tāta vahasva vai* (therefore, dear, carry her) · *śaktaḥ tvam pratigantuṃ ca munibhiḥ saha paurava* (you are able to go, with sages, O Paurava)
+**Word-by-word:** गन्तुम् (infinitive of √गम् — to go) · न (printed नेच्छति, read न इच्छति; indecl. — not) · इच्छति (pres. 3 sg. of √इष् — wishes) · कल्याणी (nom. sg. f. — auspicious lady) · तस्मात् (indecl. — therefore) · तात (voc. sg. m. — dear one) · वहस्व (imper. 2 sg. middle of √वह् — carry her) · वै (indecl. — indeed) · शक्तः (printed शक्तस्, read शक्तः; nom. sg. m. — able) · त्वम् (printed त्वं, read त्वम्; nom. sg. of त्वद् — you) · प्रतिगन्तुम् (infinitive of प्रति + √गम् — to go back) · च (indecl. — and) · मुनिभिः (instr. pl. m. — with sages) · सह (indecl. — with) · पौरव (voc. sg. m. — O Paurava)
 
 **Imagery, sound & craft:** Admission refused, carrying commanded: the boy becomes vehicle of his mother's unspoken wish.
 
@@ -234,7 +234,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Having spoken thus to Sarvadamana, Kaṇva addressed his disciples: 'Escort this Śakuntalā swiftly, together with her son, from this hermitage'
 
-**Word-by-word:** *iti uktvā sarvā-damanaṃ* (thus having spoken to Sarvadamana) · *kaṇvaḥ śiṣyān atha abravīt* (Kaṇva then addressed disciples) · *śakuntalām imāṃ śīghraṃ sa-putrām āśramāt itaḥ* (this Śakuntalā swiftly with son from this hermitage)
+**Word-by-word:** इति (printed इत्युक्त्वा, read इति उक्त्वा; indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · सर्वदमनम् (acc. sg. m. — Sarvadamana: सर्व + दमन) · कण्वः (nom. sg. m. — Kaṇva) · शिष्यान् (acc. pl. m. — disciples) · अथ (printed अथाब्रवीत्, split अथ; indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — addressed) · शकुन्तलाम् (acc. sg. f. — Śakuntalā) · इमाम् (acc. sg. f. of इदम् — this) · शीघ्रम् (indecl. — swiftly) · सपुत्राम् (acc. sg. f. — with her son: स + पुत्रा) · आश्रमात् (abl. sg. m. — from the hermitage) · इतः (indecl. — from here)
 
 **Imagery, sound & craft:** Sarvadamana named in narration, disciples ordered: the escort bureaucracy stands up.
 
@@ -250,7 +250,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** 'into the presence of her husband — she who is honored with all auspicious marks. For a woman's prolonged stay among her kinsfolk is not seemly;' (repaired store cell).
 
-**Word-by-word:** *bhartuḥ prāpayata abhyāśaṃ* (bring near her husband) · *sarva-lakṣaṇa-pūjitām* (honored with all marks) · *nārīṇāṃ cira-vāsaḥ hi* (for women's long stay) · *bāndhaveṣu na rocata* (among kin is not seemly)
+**Word-by-word:** भर्तुः (gen. sg. m. of भर्तृ — of the husband) · प्रापयत (imper. 2 pl. causative of प्र + √आप् — bring) · अभ्याशम् (printed अभ्याशं, read अभ्याशम्; indecl. — near) · सर्वलक्षणपूजिताम् (acc. sg. f. — honored by all auspicious marks: सर्व + लक्षण + पूजिता) · नारीणाम् (gen. pl. f. — of women) · चिरवासः (nom. sg. m. — long stay: चिर + वास) · हि (indecl. — for) · बान्धवेषु (loc. pl. m. — among kinsmen) · न (indecl. — not) · रोचते (pres. 3 sg. middle of √रुच् — is pleasing)
 
 **Imagery, sound & craft:** All-mark-honored wife delivered to husband's presence; kin-stay condemned as unseemly (repaired cell).
 
@@ -266,7 +266,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** 'it destroys reputation, good conduct, and wifely duty; therefore conduct her without delay.'
 
-**Word-by-word:** *kīrti-cāritra-dharma-ghnaḥ* (reputation-conduct-dharma destroying — as printed) · *tasmāt nayata mā ciram* (therefore conduct her, make no delay)
+**Word-by-word:** कीर्तिचारित्रधर्मघ्नः (printed कीर्तिचारित्रधर्मच्चस्, read कीर्तिचारित्रधर्मघ्नः; nom. sg. m. — destroying fame, conduct, and dharma: कीर्ति + चारित्र + धर्म + घ्न) · तस्मात् (indecl. — therefore) · नयत (imper. 2 pl. of √नी — conduct her) · मा (indecl. — do not) · चिरम् (indecl. — long)
 
 **Imagery, sound & craft:** Three goods destroyed by delay — fame, conduct, wifely duty — haste as virtue.
 
@@ -284,7 +284,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Vaiśampāyana said: hearing her son praised in righteousness by Kāśyapa and receiving Kāśyapa's permission, Śakuntalā rejoiced.
 
-**Word-by-word:** *dharma-abhipūjitaṃ putraṃ kāśyapena niśamya tu* (having heard her son praised in dharma by Kāśyapa) · *kāśyapāt prāpya ca anujñāṃ* (and having obtained permission from Kāśyapa) · *mumude ca śakuntalā* (Śakuntalā rejoiced)
+**Word-by-word:** धर्माभिपूजितम् (pp. acc. sg. m. — honored in dharma: धर्म + अभिपूजित) · पुत्रम् (acc. sg. m. — son) · काश्यपेन (instr. sg. m. — by Kāśyapa) · निशाम्य (printed निशाम्य; gerund of नि + √शम् — having heard) · तु (indecl. — but) · काश्यपात् (abl. sg. m. — from Kāśyapa) · प्राप्य (gerund of प्र + √आप् — having obtained) · च (printed चानुज्ञां, read च अनुज्ञाम्; indecl. — and) · अनुज्ञाम् (acc. sg. f. — permission) · मुमुदे (perf. 3 sg. middle of √मुद् — rejoiced) · च (indecl. — and) · शकुन्तला (nom. sg. f. — Śakuntalā)
 
 **Imagery, sound & craft:** Rejoicing at permission: the son's praise unlocks the mother's joy.
 
@@ -300,7 +300,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Hearing Kaṇva's repeated word 'Go forth,' and answering 'So be it,' the Paurava boy said to his mother: 'Why do you delay, O mother? Let us go to the king's palace!'
 
-**Word-by-word:** *kaṇvasya vacanaṃ śrutvā pratigaccha iti ca asakṛt* (hearing Kaṇva's word again and again 'go forth') · *tathā iti uktvā tu kaṇvaṃ ca* (having said 'so be it' to Kaṇva) · *mātaraṃ pauravaḥ abravīt* (the Paurava spoke to his mother) · *kiṃ cirayasi mātaḥ tvaṃ gamisyāmaḥ nṛpa-ālayam* (why delay, mother? we shall go to the king's abode)
+**Word-by-word:** कण्वस्य (gen. sg. m. — of Kaṇva) · वचनम् (acc. sg. n. — word) · श्रुत्वा (gerund of √श्रु — having heard) · प्रतिगच्छ (imper. 2 sg. of प्रति + √गम् — go forth) · इति (indecl. — thus) · च (indecl. — and) · असकृत् (indecl. — repeatedly) · तथा (printed तथेत्युक्त्वा, read तथा इति उक्त्वा; indecl. — so be it) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · तु (indecl. — but) · कण्वम् (acc. sg. m. — to Kaṇva) · च (indecl. — and) · मातरम् (acc. sg. f. — mother) · पौरवः (printed पौरवो, read पौरवः; nom. sg. m. — the Paurava) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · किम् (printed किं, read किम्; indecl. — why) · चिरायसि (pres. 2 sg. of √चिराय — you delay) · मातः (voc. sg. f. — O mother) · त्वम् (printed त्वं, read त्वम्; nom. sg. of त्वद् — you) · गमिष्यामः (printed गमिष्यामो, read गमिष्यामः; fut. 1 pl. of √गम् — we shall go) · नृपालयम् (acc. sg. m. — king's abode: नृप + आलय)
 
 **Imagery, sound & craft:** ‘Go forth’ repeated, ‘so be it’ answered: command-echo turns the boy into usher.
 
@@ -316,7 +316,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Having spoken thus to that queen of great-souled Duṣyanta and saluting the sage's feet, that Paurava boy made ready to depart.
 
-**Word-by-word:** *evam uktvā tu tāṃ devīṃ duṣyantasya mahātmanaḥ* (having spoken thus to that queen of great-souled Duṣyanta) · *abhivādya muneḥ pādau* (having saluted the sage's feet) · *gantum aicchat saḥ pauravaḥ* (that Paurava desired to go)
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · तु (indecl. — but) · ताम् (acc. sg. f. of तद् — her) · देवीम् (acc. sg. f. — queen/goddess) · दुष्यन्तस्य (gen. sg. m. — of Duṣyanta) · महात्मनः (gen. sg. m. — of the great-souled) · अभिवाद्य (gerund of अभि + √वद् — having saluted) · मुनेः (gen. sg. m. — of the sage) · पादौ (acc. du. m. — feet) · गन्तुम् (infinitive of √गम् — to go) · ऐच्छत् (printed ऐच्छत्स, read ऐच्छत्; imperf. 3 sg. of √इष् — desired) · सः (nom. sg. m. of तद् — he) · पौरवः (nom. sg. m. — the Paurava)
 
 **Imagery, sound & craft:** Queen saluted, sage's feet saluted, departure desired: protocol of leave-taking complete.
 
@@ -332,7 +332,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** And Śakuntalā, bowing to her father with folded palms and circumambulating him, then spoke these words to her father:
 
-**Word-by-word:** *śakuntalā ca pitaram abhivādya kṛta-añjaliḥ* (Śakuntalā, having saluted her father, palms folded) · *pradakṣiṇī-kṛtya tadā pitaram* (having circumambulated then her father) · *vākyam abravīt* (spoke words)
+**Word-by-word:** शकुन्तला (nom. sg. f. — Śakuntalā) · च (indecl. — and) · पितरम् (acc. sg. m. — father) · अभिवाद्य (gerund of अभि + √वद् — having saluted) · कृताञ्चलिः (nom. sg. f. — with folded palms: कृत + अञ्जलि) · प्रदक्षिणीकृत्य (gerund of प्रदक्षिणी + √कृ — having circumambulated) · तदा (indecl. — then) · पितरम् (acc. sg. m. — father) · वाक्यम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** Folded palms and circumambulation: ritual farewell begins — the father's orbit walked by the daughter.
 

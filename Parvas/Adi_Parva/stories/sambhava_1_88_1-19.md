@@ -20,7 +20,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Speak of Yayāti's son Pūru, best of Dharma-upholders, and in due order those others who enlarged Pūru's line.
 
-**Word-by-word:** *putraṃ yayāteḥ prabruhi pūraṃ dharma-bhūtāṃ varam* (tell of Yayāti's son Pūru, best of those who uphold Dharma) · *ānupūrvyeṇa ye cānye puroḥ vaṃśa-vivardhanāḥ* (and in due succession, those others who multiplied Pūru's dynasty).
+**Word-by-word:** पुत्रम् (acc. sg. m. — son) · ययातेः (gen. sg. m. — of Yayāti) · प्रब्रूहि (imper. 2 sg. of pra-√brū — tell) · पूरुम् (acc. sg. m. — Pūru) · धर्मभृताम् (gen. pl. m. — of the upholders of dharma: धर्म + भृत्; printed धर्मभूतां) · वरम् (acc. sg. m. — best) · आनुपूर्व्येण (instr. sg. n. — in order) · ये (nom. pl. m. — who) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · पूरोः (gen. sg. m. — of Pūru) · वंशविवर्धनाः (nom. pl. m. — lineage-increasers: वंश + विवर्धन)
 
 **Imagery, sound & craft:** *Ānupūrvyeṇa*, "in due order," asks for sequence as such: the genealogy is requested as a chain, link by link.
 
@@ -34,7 +34,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Recount again in full, O best of twice-born, how King Bharata came to be, in the line from Duṣyanta's son Janamejaya.
 
-**Word-by-word:** *vistareṇa punar brūhi dauṣyanter janamejayāt* (recount again in full, from Duṣyanta's son Janamejaya) · *sambabhūva yathā rājā bharato dvija-sattama* (how King Bharata arose, O best of twice-born).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Punar*, "again," marks this as a second telling: the frame-listener has heard pieces and now wants the whole cloth.
 
@@ -50,7 +50,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Pūru, tiger among kings, just like his father, O king, Dharma-constant, stood on the throne, equal to Śakra in valour.
 
-**Word-by-word:** *pūrnṛpati-śārdūlo yathaiva asya pitā nṛpa* (Pūru, tiger among kings, just like his father, O king) · *dharma-nityaḥ sthito rājye śakra-tulya-parākramaḥ* (Dharma-constant, stood upon the throne, equal to Śakra in prowess).
+**Word-by-word:** पूरुः (nom. sg. m. — Pūru; printed पूर्) · नृपतिशार्दूलः (nom. sg. m. — tiger among kings: नृपति + शार्दूल) · यथा (indecl. — as) · एव (indecl. — indeed) · अस्य (gen. sg. m. — of him) · पिता (nom. sg. m. — father) · नृप (voc. sg. m. — O king) · धर्मनित्यः (nom. sg. m. — ever devoted to dharma: धर्म + नित्य) · स्थितः (nom. sg. m. — established) · राज्ये (loc. sg. n. — in the kingdom) · शक्रतुल्यपराक्रमः (nom. sg. m. — of valor equal to Śakra: शक्र + तुल्य + पराक्रम)
 
 **Imagery, sound & craft:** *Nṛpati-śārdūla*, "tiger among kings," gives the steadfast throne-sitter a predator's epithet: stability with claws.
 
@@ -64,7 +64,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Pravīra, Īśvara, Raudrāśva by name, great chariot-warriors, were born to Pūru by Pauṣṭī; Pravīra [was] the line-perpetuator.
 
-**Word-by-word:** *pravīra-īśvara-raudrāśvākhyāḥ putrā mahā-rathāḥ* (three great chariot-warriors named Pravīra, Īśvara, Raudrāśva) · *puroḥ pauṣṭyām ajāyanta pravīro vaṃśa-kṛt tataḥ* (were born to Pūru by Pauṣṭī; of them Pravīra [was] the line-perpetuator).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three names are compounded into one breath, then verse 5 follows only the chosen one — genealogy's usual economy of discard.
 
@@ -78,7 +78,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** From him was born mighty lord Manasyu, son of Śūrasenī, protector of the four-bounded earth, lotus-eyed.
 
-**Word-by-word:** *manasyur abhavat tasmāc chūra-senī-sutaḥ prabhuḥ* (from him was born mighty lord Manasyu, son of Śūrasenī) · *pṛthivyāś catur-antāyā gopṭā rājīva-locanaḥ* (protector of the earth extending to its four bounds, lotus-eyed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Catur-antā*, "four-bounded," measures the earth by its oceans: universal rule stated as geography.
 
@@ -92,7 +92,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Śakta, Saṃhanana, Vāgmī — three sons of Sauvīrī — were born to Manasyu; all heroes, all great chariot-warriors.
 
-**Word-by-word:** *śaktaḥ saṃhanano vāgmī sauvīrī-tanayās trayaḥ* (Śakta, Saṃhanana, Vāgmī — three sons of Sauvīrī) · *manasyor abhavan putrāḥ śūrāḥ sarve mahā-rathāḥ* (to Manasyu were born sons, all heroes, all great chariot-warriors).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three name-hooks — Power, Consolidation, Eloquence — then the generic triple praise: heroes, all, great-chariot-warriors.
 
@@ -108,7 +108,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Headed by Anvagbhānu, high-minded, ten mighty bowmen, sons to Raudrāśva by the Apsaras Miśrakeśī.
 
-**Word-by-word:** *anvagbhānu-prabhṛtayo miśrakeśyāṃ manasvinaḥ* (headed by Anvagbhānu, high-minded, by Miśrakeśī) · *raudrāśvasya mahā-iṣvāsā daśa apsarasī sūnavo're* (ten mighty bowmen sons to Raudrāśva by the Apsaras).
+**Word-by-word:** अन्वग्भानुप्रभृतयः (nom. pl. m. — Anvagbhānu and others: अन्वग्भानु + प्रभृति) · मिश्रके (loc. sg. f. — in Miśrakā; printed मिश्रकेझ्यां, corrupt) · मनस्विनः (nom. pl. m. — high-minded) · रौद्राश्वस्य (gen. sg. m. — of Raudrāśva) · महेष्वासाः (nom. pl. m. — great archers: महा + इष्वास) · दश (nom. pl. m. — ten) · अप्सरसि (loc. sg. f. — in the Apsaras) · सूनवः (nom. pl. m. — sons)
 
 **Imagery, sound & craft:** A celestial mother (Apsaras) and a martial number (ten bowmen) make this branch half-heavenly by parentage.
 
@@ -122,7 +122,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Sacrificers were they born, heroes, progeny-blessed, much-learned; all knowers of every weapon, all wholly given to Dharma.
 
-**Word-by-word:** *yajñāno jajñire śūrāḥ prajāvanto bahu-śrutāḥ* (sacrificers were they born, heroes, progeny-blessed, deeply learned) · *sarve sarva-astra-vidvāṃsaḥ sarve dharma-parāyaṇāḥ* (all knowers of every weapon, all wholly devoted to Dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Character precedes names: five qualifications are stacked before a single brother is named in verses 9–10.
 
@@ -136,7 +136,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Ṛceyu, Kakṣeyu, vigorous Kṛkaṇeyu, Sthaṇḍileyu, Vaneyu, and greatly renowned Jaleyu.
 
-**Word-by-word:** *ṛceyur atha kakṣeyuḥ kṛkaṇeyuś ca vīryavān* (Ṛceyu, Kakṣeyu, and vigorous Kṛkaṇeyu) · *sthaṇḍileyur vaneyuś ca jaleyuś ca mahā-yaśāḥ* (Sthaṇḍileyu, Vaneyu, and greatly renowned Jaleyu).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Names ending in *-eyu* toll like a bell-rope: the verse is a recitation-score, rhythm carrying the list.
 
@@ -150,7 +150,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Mighty and wise Tejeyu, Satyeyu of moon-like valour, Dharmeyu, Sannateyu, and the tenth, of godlike valour.
 
-**Word-by-word:** *tejeyur balavān dhīmān satyeyuś candra-vikramaḥ* (mighty and wise Tejeyu, Satyeyu of lunar valour) · *dharmeyuḥ sannateyuś ca daśamo deva-vikramaḥ* (Dharmeyu and Sannateyu, and the tenth, of godlike valour).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The catalogue closes by counting — *daśamaḥ*, "the tenth" — turning a list into a completed set.
 
@@ -164,7 +164,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Anādhṛṣṭi among them became learned, a sole monarch on earth; valiant Ṛceyu, like Vāsava among the gods.
 
-**Word-by-word:** *anādhṛṣṭir abhūt teṣāṃ vidvān bhuvi tathaikarāṭ* (Anādhṛṣṭi became among them learned, and sole-monarch on earth) · *ṛceyur atha vikrānto devānām iva vāsavaḥ* (valiant Ṛceyu, like Vāsava among the gods).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two superlatives are distributed — sole monarch on earth, Indra-equivalent among the brothers: rule and radiance split the crown.
 
@@ -180,7 +180,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Anādhṛṣṭi's son was a Rājasūya- and Aśvamedha-performer, renowned as Matināra, a supremely righteous king.
 
-**Word-by-word:** *anādhṛṣṭi-sutas tv āsīd rājasūya-aśvamedha-kṛt* (Anādhṛṣṭi's son was a performer of Rājasūya and Aśvamedha) · *matināra iti khyāto rājā parama-dhārmikaḥ* (renowned as Matināra, a supremely righteous king).
+**Word-by-word:** अनाधृष्टिसुतः (nom. sg. m. — son of Anādhṛṣṭi: अनाधृष्टि + सुत) · तु (indecl. — but) · आसीत् (imperf. 3 sg. of √as — was) · राजसूयाश्वमेधकृत् (nom. sg. m. — performer of Rājasūya and Aśvamedha: राजसूय + अश्वमेध + कृत्) · मतिनारः (nom. sg. m. — Matināra) · इति (indecl. — thus) · ख्यातः (nom. sg. m. — famed) · राजा (nom. sg. m. — king) · परमधार्मिकः (nom. sg. m. — supremely righteous: परम + धार्मिक)
 
 **Imagery, sound & craft:** Constitution by sacrifice: the two great royal rites name a king whose righteousness is liturgical and political at once.
 
@@ -194,7 +194,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Matināra's sons, O king, four, of boundless valour: Taṃsu, Mahān, Atiratha, and Druhyu of matchless radiance.
 
-**Word-by-word:** *matināra-sutā rājan catvāro 'mita-vikramāḥ* (Matināra's sons, O king, four, of boundless valour) · *taṃsur mahān atiratho druhyuś cāpratima-dyutiḥ* (Taṃsu, Mahān, Atiratha, and Druhyu of matchless splendour).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Four names, two adjectives: boundless valour for the set, matchless splendour reserved for Druhyu at the list's end.
 
@@ -208,7 +208,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Of them Taṃsu, mightily heroic, upholding the Paurava line, brought blazing renown and conquered the earth.
 
-**Word-by-word:** *teṣāṃ taṃsur mahā-vīryaḥ paura-vaṃśam uddahan* (of them Taṃsu, mightily heroic, upholding the Paurava dynasty) · *ājahāra yaśo dīptaṃ jigāya ca vasundharām* (brought blazing renown, and conquered the earth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yaśo dīptam*, "blazing renown," makes fame a carried light: Taṃsu fetches glory like a torch into the line.
 
@@ -222,7 +222,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Valiant Taṃsu begot a son, Īlina; he too, foremost of conquerors, conquered this entire earth.
 
-**Word-by-word:** *īlinaṃ tu sutaṃ taṃsur janayām āsa vīryavān* (valiant Taṃsu begot a son, Īlina) · *so 'pi kṛtsnām imāṃ bhūmiṃ vijigye jayatāṃ varaḥ* (he too, foremost of conquerors, conquered this entire earth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *So 'pi*, "he too," repeats the father's verb in the son: conquest as inheritance, generation by generation.
 
@@ -238,7 +238,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Then on Rathantarī Īlina begot five sons, like the five elements, headed by Duṣyanta, kings.
 
-**Word-by-word:** *rathantaryāṃ sutān pañca pañca-bhūta-upamāṃs tataḥ* (on Rathantarī five sons, like the five elements, then) · *īlino janayām āsa duṣyanta-prabhṛtīn nṛpān* (Īlina begot kings headed by Duṣyanta).
+**Word-by-word:** रथन्तर्याम् (loc. sg. f. — in Rathantarī) · सुतान् (acc. pl. m. — sons) · पञ्च (acc. pl. m. — five) · पञ्चभूतोपमान् (acc. pl. m. — like the five elements: पञ्च + भूत + उपम) · ततः (indecl. — then) · इलिनः (nom. sg. m. — Ilina) · जनयामास (perf. 3 sg. of caus. √jan — begot) · दुष्यन्तप्रभृतीन् (acc. pl. m. — beginning with Duṣyanta: दुष्यन्त + प्रभृति) · नृपान् (acc. pl. m. — kings; printed नूपान्)
 
 **Imagery, sound & craft:** *Pañca-bhūta-upamāḥ* — "like the five elements": the brothers are cosmically scaled, a complete world in one nursery.
 
@@ -252,7 +252,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** Duṣyanta, Śūra and Bhīma, Pravasu and Vasu as well; of them foremost became King Duṣyanta, unassailable in battle.
 
-**Word-by-word:** *duṣyantaṃ śūra-bhīmau ca pravasuṃ vasum eva ca* (Duṣyanta, Śūra and Bhīma, Pravasu and Vasu as well) · *teṣāṃ śreṣṭho 'bhavad rājā duṣyanto durjayo yudhi* (foremost among them became King Duṣyanta, invincible in battle).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The first-named brother is also the crowned one: list-order and rank-order coincide, Duṣyanta heading both.
 
@@ -266,7 +266,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** From Duṣyanta by Lakṣaṇā was born Janamejaya; by Śakuntalā the son Bharata, Duṣyanta's child, came to be.
 
-**Word-by-word:** *duṣyantāl lakṣaṇāyāṃ tu jajñe vai janamejayaḥ* (from Duṣyanta, by Lakṣaṇā, was born indeed Janamejaya) · *śakuntalāyāṃ bharato dauṣyantir abhavat sutaḥ* (by Śakuntalā Bharata, Duṣyanta's son, became [her] child).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two mothers in parallel clauses — Lakṣaṇā, Śakuntalā — carry two sons whose names will title dynasties.
 
@@ -280,7 +280,7 @@ Janamejaya asks: tell me of Yayāti's son Pūru, foremost of upholders of Dharma
 
 **What happens:** From him of the Bharata line spread far the great renown.
 
-**Word-by-word:** *tasmāt bharata-vaṃśasya vipratasthe mahad yaśaḥ* (from him, of the Bharata dynasty, spread far the great renown, as printed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The closing single line lets fame itself complete the verse: *mahad yaśaḥ*, "great renown," is the chapter's last word and largest claim.
 

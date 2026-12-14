@@ -20,7 +20,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** Vaiśaṃpāyana said: "Then Droṇa to-Dhanañjaya smiling spoke: 'By-thee now must-be-struck; this target behold…'"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *tataḥ dhanañjayaṃ droṇaḥ smayamānaḥ abhyabhāṣata* (then Droṇa, smiling, spoke to Dhanañjaya) · *tvayā idānīṃ prahartavyam etat lakṣyaṃ vilokyatām* (Now you must strike; behold this target)
+**Word-by-word:** वैशंपायन (nom. sg. m. — Vaiśaṃpāyana) · उवाच (perf. 3 sg. of √vac — said) · ततः (indecl. — then) · धनञ्चयम् (acc. sg. m. — Dhanañjaya) · द्रोणः (nom. sg. m. — Droṇa) · स्मयमानः (nom. sg. m. pres. ptc. of √smi — smiling) · अभ्यभाषत (imperf. 3 sg. of abhi-√bhāṣ — addressed) · त्वया (instr. sg. — by you) · इदानीम् (indecl. — now) · प्रहर्तव्यम् (gerundive of pra-√hṛ — to be struck) · एतत् (nom. sg. n. — this) · लक्ष्यम् (nom. sg. n. — target) · विलोक्यताम् (imper. 3 sg. pass. of vi-√lok — let it be observed)
 
 **Imagery, sound & craft:** The smiling master sets the test: behold this target — examination opening with a smile.
 
@@ -36,7 +36,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "'With-my-word simultaneous thine to-be-released here should-be arrow; having-drawn bow, son, stand stay-little moment…'"
 
-**Word-by-word:** *mad-vākya-samakālaṃ te moktavyaḥ atra bhavet śaraḥ* (simultaneously with my word, your arrow should be released at it) · *vitatya kārmukaṃ putra tiṣṭha tāvat muhūrtakam* (having drawn your bow, my son, stand steady for a moment)
+**Word-by-word:** मद्वाक्यसमकालम् (acc. sg. n. — simultaneous with my word: मद् my + वाक्य word + समकाल same time) · ते (gen. sg. — your) · मोक्तव्यः (nom. sg. m. gerundive of √muc — to be released) · अत्र (indecl. — at it) · भवेत् (opt. 3 sg. of √bhū — should be) · शरः (nom. sg. m. — arrow) · वितत्य (gerund of vi-√tan — having drawn) · कार्मुकम् (acc. sg. n. — bow) · पुत्र (voc. sg. m. — son) · तिष्ठ (imper. 2 sg. of √sthā — stand) · तावत् (indecl. — for that while) · मुहूर्तकम् (acc. sg. m. — a brief moment)
 
 **Imagery, sound & craft:** Release synchronized to the guru's word: timing as obedience-drill before marksmanship.
 
@@ -52,7 +52,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Thus-addressed, Savyasācin, circle-made-bow, stood vulture aiming-at, guru-word-urged…"
 
-**Word-by-word:** *evam uktaḥ savyasācī maṇḍalī-kṛta-kārmukaḥ* (thus addressed, Savyasācin, drawing his bow into a full circle) · *tasthau bhāsaṃ samuddiśya guru-vākya-pracoditaḥ* (stood aiming at the vulture, urged on by his preceptor's words)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · सव्यसाची (nom. sg. m. — Savyasācin) · मण्डलीकृतकार्मुकः (nom. sg. m. — bow made into a circle: मण्डलीकृत + कार्मुक) · तस्थौ (perf. 3 sg. of √sthā — stood) · भासम् (acc. sg. m. — vulture) · समुद्दिश्य (gerund of sam-ud-√diś — aiming at) · गुरुवाक्यप्रचोदितः (nom. sg. m. — urged by the preceptor's words: गुरु + वाक्य + प्रचोदित)
 
 **Imagery, sound & craft:** Bow drawn into a full circle: the body made geometric around the single mark.
 
@@ -68,7 +68,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "After-a-moment as-it-were him Droṇa so-just addressed: 'Seest thou this perched vulture, tree, and me too, O Arjuna?'"
 
-**Word-by-word:** *muhūrtāt iva taṃ droṇaḥ tathā eva samabhāṣata* (after a moment, Droṇa addressed him in the very same manner) · *paśyasi enaṃ sthitaṃ bhāsaṃ drumaṃ mām api ca arjuna* (Do you see this vulture perched here, the tree, and also me, O Arjuna)
+**Word-by-word:** मुहूर्तात् (abl. sg. m. — after a moment) · इव (indecl. — as if) · तम् (acc. sg. m. — him) · द्रोणः (nom. sg. m. — Droṇa) · तथैव (indecl. — in the very same way) · समभाषत (imperf. 3 sg. of sam-√bhāṣ — addressed) · पर्यस्य (printed; read पश्यसि — do you see) · एनम् (acc. sg. m. — this) · स्थितम् (acc. sg. m. — perched) · भासम् (acc. sg. m. — vulture) · द्रुमम् (acc. sg. m. — tree) · माम् (acc. sg. — me) · अपि (indecl. — also) · च (indecl. — and) · अर्जुन (voc. sg. m. — O Arjuna)
 
 **Imagery, sound & craft:** The triple question — bird, tree, teacher: perception narrowed by degrees of asking.
 
@@ -84,7 +84,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "'I-see one vulture' thus Droṇa-to Pārtha spoke; 'not however tree nor thee see-I' thus and Bharata…"
 
-**Word-by-word:** *paśyāmi ekaṃ gṛdhram iti droṇaṃ pārthaḥ abhyabhāṣata* (I see only the vulture, Pārtha replied to Droṇa) · *na tu vṛkṣaṃ bhavantaṃ vā paśyāmi iti ca bhārata* (but neither the tree nor yourself do I see, O Bhārata)
+**Word-by-word:** पश्यामि (pres. 1 sg. of √paś — I see) · एकम् (acc. sg. m. — one) · गृध्रम् (acc. sg. m. — vulture) · इति (indecl. — thus) · द्रोणम् (acc. sg. m. — Droṇa) · पार्थः (nom. sg. m. — Pārtha) · अभ्यभाषत (imperf. 3 sg. of abhi-√bhāṣ — replied) · न (indecl. — not) · तु (indecl. — however) · वृक्षम् (acc. sg. m. — tree) · भवन्तम् (acc. sg. m. — you) · वा (indecl. — or) · पश्यामि (pres. 1 sg. — I see) · इति (indecl. — thus) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** Only the vulture: the pupil's world contracted to one bird, tree and teacher deleted.
 
@@ -102,7 +102,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Then delighted-minded Droṇa, moment-after as-if him again; addressed irresistible Pāṇḍavas'-great-chariot-warrior…"
 
-**Word-by-word:** *tataḥ prīta-manāḥ droṇaḥ muhūrtāt iva taṃ punaḥ* (then Droṇa, delighted in mind, after a moment again) · *pratyabhāṣata durdharṣaṃ pāṇḍavānāṃ mahāratham* (spoke to that irresistible great chariot-warrior of the Pāṇḍavas)
+**Word-by-word:** ततः (indecl. — then) · प्रीतमनाः (nom. sg. m. — delighted in mind: प्रीत + मनस्) · द्रोणः (nom. sg. m. — Droṇa) · मुहूर्तात् (abl. sg. m. — after a moment) · इव (indecl. — as if) · तम् (acc. sg. m. — him) · पुनः (indecl. — again) · प्रत्यभाषत (imperf. 3 sg. of prati-√bhāṣ — addressed) · दुर्धर्षः (nom. sg. m. — irresistible) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · महारथम् (acc. sg. m. — great chariot-warrior)
 
 **Imagery, sound & craft:** Delighted-minded after a moment: pleasure measured by delay, the teacher savoring.
 
@@ -118,7 +118,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "'Vulture if-see thou this, so speak again-word.' 'Head I-see of-vulture, not body' thus he-said…"
 
-**Word-by-word:** *bhāsaṃ paśyasi yadi enaṃ tathā brūhi punar vacaḥ* (If you see this vulture, then speak your word once more) · *śiraḥ paśyāmi bhāsaस्य na gātram iti saḥ abravīt* (I see the head of the vulture, not its body, he replied)
+**Word-by-word:** भासम् (acc. sg. m. — vulture) · पश्यसि (pres. 2 sg. of √paś — you see) · यदि (indecl. — if) · एनम् (acc. sg. m. — this) · तथा (indecl. — then) · ब्रूहि (imper. 2 sg. of √brū — speak) · पुनः (indecl. — again) · वचः (acc. sg. n. — word) · शिरः (acc. sg. n. — head) · पश्यामि (pres. 1 sg. — I see) · भासस्य (gen. sg. m. — of the vulture; printed भासस्य) · न (indecl. — not) · गात्रम् (acc. sg. n. — body) · इति (indecl. — thus) · सः (nom. sg. m. — he) · अब्रवीत् (imperf. 3 sg. of √brū — said)
 
 **Imagery, sound & craft:** Head, not body: perception narrowed to the strike-point itself, the exact pixel of the shot.
 
@@ -134,7 +134,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "By-Arjuna thus-addressed however Droṇa, delighted-body-hairs; 'Release!' thus said Pārtha-to; he loosed unhesitating…"
 
-**Word-by-word:** *arjunena evam uktaḥ tu droṇaḥ hṛṣṭa-tanūruhaḥ* (thus addressed by Arjuna, Droṇa, with his hair standing on end in joy) · *muñcasva iti abravīt pārthaṃ saḥ mumoca avicārayan* (said to Pārtha, "Release!"—and without hesitating, he let fly)
+**Word-by-word:** अर्जुनेन (instr. sg. m. — by Arjuna) · एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · तु (indecl. — but) · द्रोणः (nom. sg. m. — Droṇa) · हृष्टतनूरुहः (nom. sg. m. — with hair standing on end in joy: हृष्ट + तनूरुह) · मुञ्चस्व (imper. 2 sg. of √muc — release) · इति (indecl. — thus) · अब्रवीत् (imperf. 3 sg. — said) · पार्थम् (acc. sg. m. — Pārtha) · सः (nom. sg. m. — he) · मुमोच (perf. 3 sg. of √muc — released) · अविचारयन् (nom. sg. m. pres. ptc. — not hesitating)
 
 **Imagery, sound & craft:** Hair standing on end in joy: the teacher's body answering before his command.
 
@@ -150,7 +150,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Then of-that tree-standing, razor-edge by sharp and; head having-cut-off swiftly, caused-to-fall Pāṇḍava…"
 
-**Word-by-word:** *tataḥ tasya naga-sthasya kṣureṇa niśitena ca* (then with a razor-sharp arrow, of that tree-perched bird) · *śiraḥ utkṛtya tarasā pātayām āsa pāṇḍavaḥ* (swiftly severed the head and brought it crashing down)
+**Word-by-word:** ततः (indecl. — then) · तस्य (gen. sg. m. — of that) · नगस्थस्य (gen. sg. m. — tree-perched: नग + स्थ) · क्षुरेण (instr. sg. m. — with a razor-edged arrow) · निशितेन (instr. sg. m. — sharpened) · च (indecl. — and) · शिरः (acc. sg. n. — head) · उत्कृत्य (gerund of ut-√kṛ — having cut off) · तरसा (instr. sg. n. — swiftly) · पातयामास (perf. 3 sg. of caus. √pat — caused to fall) · पाण्डवः (nom. sg. m. — the Pāṇḍava)
 
 **Imagery, sound & craft:** Head cut swiftly by razor-arrow, crashing down: the narrowed eye's harvest, exact.
 
@@ -166,7 +166,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "That deed accomplished, embraced Pāṇḍava; and deemed Drupada with-kinsmen defeated battle-in…"
 
-**Word-by-word:** *tasmin karmaṇi saṃsiddhe pary-aṣvajata pāṇḍavam* (when that feat was accomplished, Droṇa embraced the Pāṇḍava) · *mene ca drupadaṃ sahānubandhaṃ parājitam* (and already deemed Drupada, together with his kinsmen and allies, defeated in battle)
+**Word-by-word:** तस्मिन् (loc. sg. n. — in that) · कर्मणि (loc. sg. n. — deed) · संसिद्धे (loc. sg. n. — accomplished; printed संसि्द्धे) · पर्यष्वजत (imperf. 3 sg. of pari-√ṣvaj — embraced) · पाण्डवम् (acc. sg. m. — the Pāṇḍava) · मेने (perf. 3 sg. of √man — deemed) · च (indecl. — and) · द्रुपदम् (acc. sg. m. — Drupada) · सङ्को (printed; read सङ्खे — in battle) · सानुबन्धम् (acc. sg. m. — together with kinsmen and allies: स + अनुबन्ध) · पराजितम् (acc. sg. m. — defeated)
 
 **Imagery, sound & craft:** The embrace converting to prophecy: Drupada already defeated in the master's mind.
 
@@ -184,7 +184,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Of-some however time, with-pupils Āṅgirasas'-best; went Gaṅgā-to around to-bathe, O Bharata-bull…"
 
-**Word-by-word:** *kasya cit tu atha kālasya sa-śiṣyaḥ aṅgirasāṃ varaḥ* (then, after some time had elapsed, that foremost of the Āṅgirasas, accompanied by his pupils) · *jagāma gaṅgām abhitaḥ snātum bharata-ṛṣabha* (went to the Gaṅgā to bathe, O bull of the Bharatas)
+**Word-by-word:** कस्य (gen. sg. m. — of some) · चित् (indecl. — indeed) · तु (indecl. — but) · अथ (indecl. — then) · कालस्य (gen. sg. m. — of time) · सशिष्यः (nom. sg. m. — accompanied by pupils: स + शिष्य) · अङ्गिरसाम् (gen. pl. m. — of the Aṅgirasas) · वरः (nom. sg. m. — best) · जगाम (perf. 3 sg. of √gam — went) · गङ्गाम् (acc. sg. f. — to the Gaṅgā) · अभितः (indecl. — around) · मञ्चितुम् (printed; read स्नातुम् — to bathe) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas)
 
 **Imagery, sound & craft:** Time elapsed, the best of Āṅgirasas to the river with pupils: routine setting the second test.
 
@@ -200,7 +200,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Entered then Droṇa into-water, water-roamer; crocodile seized mighty calf-end-at, Time-impelled…"
 
-**Word-by-word:** *avagāḍham atho droṇaṃ salile salilacaraḥ* (as Droṇa stepped down into the water, a water-dwelling beast) · *grāhaḥ jagrāha balavān jaṅghā-ante kāla-coditaḥ* (a mighty crocodile seized him at the calf of his leg, impelled by Time)
+**Word-by-word:** अवगाढम् (acc. sg. m. — descended) · अथो (indecl. — then) · द्रोणम् (acc. sg. m. — Droṇa) · सलिले (loc. sg. n. — in the water) · सलिलेचरः (nom. sg. m. — water-dwelling: सलिल + चर) · ग्राहः (nom. sg. m. — crocodile) · जग्राह (perf. 3 sg. of √grah — seized) · बलवान् (nom. sg. m. — mighty) · जङ्घान्ते (loc. sg. m. — at the calf's end: जङ्घा + अन्त; printed जङ्गा) · कालचोदितः (nom. sg. m. — impelled by Time: काल + चोदित)
 
 **Imagery, sound & craft:** Calf-end seized by Time-impelled crocodile: fate arriving with teeth at the bathing hour.
 
@@ -216,7 +216,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "He capable though for-release, pupils all urged; 'Crocodile having-slain release me' thus, as-if hastening…"
 
-**Word-by-word:** *saḥ samarthaḥ api mokṣāya śiṣyān sarvān acodayat* (though fully capable of freeing himself, he urged on all his pupils) · *grāhaṃ hatvā tu mokṣyadhvaṃ mām iti tvarayan iva* (saying, "Slay the crocodile and release me!"—as if in haste)
+**Word-by-word:** सः (nom. sg. m. — he) · समर्थः (nom. sg. m. — capable; printed समर्थों) · अपि (indecl. — though) · मोक्षाय (dat. sg. m. — for release) · शिष्यान् (acc. pl. m. — pupils) · सर्वान् (acc. pl. m. — all) · अचोदयत् (imperf. 3 sg. of caus. √cud — urged) · ग्राहम् (acc. sg. m. — crocodile) · हत्वा (gerund of √han — having slain) · तु (indecl. — but) · मोक्ष्यध्वम् (fut. 2 pl. of √muc — you shall release) · माम् (acc. sg. — me) · इति (indecl. — thus) · त्वरयन् (nom. sg. m. caus. ptc. — hastening) · इव (indecl. — as if)
 
 **Imagery, sound & craft:** Capable yet urging, as if hastening: the staged emergency betrayed by its "as if".
 
@@ -232,7 +232,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "That-speech-simultaneous however Bībhatsu sharp arrows-by; irresistible five-by crocodile submerged water-in struck…"
 
-**Word-by-word:** *tat-vākya-samakālaṃ tu bībhatsuḥ niśitaiḥ śaraiḥ* (simultaneously with those words, Bībhatsu struck with razor-sharp arrows) · *avāryaiḥ pañcabhiḥ agrāhaṃ magnam ambhasi atāḍayat* (five irresistible arrows at the crocodile submerged in the water)
+**Word-by-word:** तद्वाक्यसमकालम् (acc. sg. n. — simultaneous with that word: तद् + वाक्य + समकाल) · तु (indecl. — but) · बीभत्सुः (nom. sg. m. — Bībhatsu) · निशितैः (instr. pl. m. — sharpened) · शरैः (instr. pl. m. — arrows) · अवार्यैः (instr. pl. m. — irresistible) · पञ्चभिः (instr. pl. — five) · अग्राहम् (acc. sg. m. — the crocodile; printed अग्राहं) · मग्नम् (acc. sg. m. — submerged; printed मग्रम्) · अम्भसि (loc. sg. n. — in the water; printed अम्भस्य) · अताडयत् (imperf. 3 sg. of caus. √taḍ — struck)
 
 **Imagery, sound & craft:** Simultaneous with the words: the five arrows arriving as the sentence ends.
 
@@ -248,7 +248,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "'Others however then bewildered there-there scattered; him however having-seen action-endowed, esteemed Droṇa Pāṇḍava…'"
 
-**Word-by-word:** *itare tu atha saṃmūḍhāḥ tatra tatra prapedire* (the other pupils, however, stood utterly bewildered, scattering this way and that) · *taṃ tu dṛṣṭvā kriyā-upetaṃ droṇaḥ amanyata pāṇḍavam* (seeing the Pāṇḍava thus prompt in action, Droṇa esteemed him above all)
+**Word-by-word:** इतरे (nom. pl. m. — the others) · तु (indecl. — however) · अथ (indecl. — then) · संमूढाः (nom. pl. m. — bewildered; printed संमूढास्त्र) · तत्र तत्र (indecl. — here and there) · प्रपेदिरे (perf. 3 pl. of pra-√pad — scattered) · तम् (acc. sg. m. — him) · तु (indecl. — but) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ट्या) · क्रियोपेतम् (acc. sg. m. — prompt in action: क्रिया + उपेत) · द्रोणः (nom. sg. m. — Droṇa) · अमन्यत (imperf. 3 sg. of √man — esteemed) · पाण्डवम् (acc. sg. m. — the Pāṇḍava)
 
 **Imagery, sound & craft:** The bewildered scatter versus the prompt actor: the class sorted in one instant.
 
@@ -266,7 +266,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "'Distinguished above-all-pupils, and affection-filled became then; he Pārtha-arrows-by manifold piece-wise fashioned…'"
 
-**Word-by-word:** *viśiṣṭaṃ sarva-śiṣyebhyaḥ prītimān ca abhavat tadā* (Droṇa judged him superior to all his other pupils and was filled with deep affection) · *saḥ pārtha-bāṇaiḥ bahudhā khaṇḍaśaḥ parikalpitaḥ* (hacked to pieces in many places by Pārtha's arrows)
+**Word-by-word:** विशिष्टम् (acc. sg. m. — distinguished) · सर्वशिष्येभ्यः (abl. pl. m. — than all pupils: सर्व + शिष्य) · प्रीतिमान् (nom. sg. m. — affectionate) · च (indecl. — and) · अभवत् (imperf. 3 sg. of √bhū — became) · तदा (indecl. — then) · सः (nom. sg. m. — he) · पार्थबाणैः (instr. pl. m. — by Pārtha's arrows: पार्थ + बाण) · बहुधा (indecl. — in many ways) · खण्डशः (indecl. — piece by piece) · परिकल्पितः (nom. sg. m. — fashioned, hacked)
 
 **Imagery, sound & craft:** Favor declared and the crocodile piece-fashioned in parallel clauses: esteem and slaughter simultaneous.
 
@@ -282,7 +282,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Crocodile fivehood attained, calf having-abandoned great-souled-one's; all-acts'-testing-of-desire, so pupils assembled…"
 
-**Word-by-word:** *grāhaḥ pañcatvam āpede jaṅghāṃ tyaktvā mahā-ātmanaḥ* (the crocodile met its fivefold dissolution, releasing the great-souled teacher's leg) · *sarva-kriya-abhyanu-jñānāt tathā śiṣyān samānayat* (desiring to test all forms of martial skill, Droṇa then assembled his pupils)
+**Word-by-word:** ग्राहः (nom. sg. m. — crocodile) · पञ्चत्वम् (acc. sg. n. — fivefold state, death) · आपेदे (perf. 3 sg. of ā-√pad — attained) · जङ्घाम् (acc. sg. f. — leg; printed ज्गां) · त्यक्त्वा (gerund of √tyaj — having released) · महात्मनः (gen. sg. m. — of the great-souled) · सर्वक्रियाभ्यनुज्ञानात् (abl. sg. n. — from the testing of all acts: सर्व + क्रिया + अभ्यनुज्ञान) · तथा (indecl. — then) · शिष्यान् (acc. pl. m. — pupils) · समानयत् (imperf. 3 sg. of sam-ā-√nī — assembled)
 
 **Imagery, sound & craft:** Fivehood attained — death as the fifth state punned: the crocodile's dissolution counted.
 
@@ -298,7 +298,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Duryodhana Citrasena Duḥśāsana-Viviṃśati; Arjuna and having-assembled indeed Aśvatthāman and-just…"
 
-**Word-by-word:** *duryodhanaṃ citrasenaṃ duḥśāsana-viviṃśati* (bringing together Duryodhana, Citrasena, Duḥśāsana and Viviṃśati) · *arjunaṃ ca samānīya hi aśvatthāmanam eva ca* (as well as Arjuna and Aśvatthāman)
+**Word-by-word:** दुर्योधनम् (acc. sg. m. — Duryodhana) · चित्रसेनम् (acc. sg. m. — Citrasena) · दुःशासनविविंशती (acc. dual m. — Duḥśāsana and Viviṃśati: दुःशासन + विविंशति) · अर्जुनम् (acc. sg. m. — Arjuna) · च (indecl. — and) · समानीय (gerund of sam-ā-√nī — having assembled) · हि (indecl. — indeed) · अश्वत्थामानम् (acc. sg. m. — Aśvatthāman) · एव (indecl. — also) · च (indecl. — and)
 
 **Imagery, sound & craft:** The roster assembled by name: both houses' lessons convened for the blindfold test.
 
@@ -314,7 +314,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Clay porpoise having-made Droṇa Gaṅgā-water-in then; pupils'-of watching and-just cast mighty-armed…"
 
-**Word-by-word:** *śiśukaṃ mṛnmayam kṛtvā droṇaḥ gaṅgā-jale tataḥ* (fashioning a clay porpoise, Droṇa then cast it into the waters of the Gaṅgā) · *śiṣyāṇāṃ paśyatāṃ ca eva kṣipati sma mahā-bhujaḥ* (before the watching pupils, the mighty-armed)
+**Word-by-word:** शिशुकम् (acc. sg. m. — porpoise) · मृन्मयम् (acc. sg. m. — made of clay; printed मृष्मयं) · कृत्वा (gerund of √kṛ — having made) · द्रोणः (nom. sg. m. — Droṇa) · गङ्गाजले (loc. sg. n. — in the Gaṅgā's water: गङ्गा + जल) · ततः (indecl. — then) · शिष्याणाम् (gen. pl. m. — of the pupils) · पश्यताम् (gen. pl. m. pres. ptc. of √paś — watching; printed पस्यतां) · च (indecl. — and) · एव (indecl. — indeed) · क्षिपति स्म (pres. 3 sg. with sma — cast) · महाभुजः (nom. sg. m. — mighty-armed)
 
 **Imagery, sound & craft:** Clay porpoise cast before watchers: a fake target installed in real river-water.
 
@@ -330,7 +330,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 143).
 
 **What happens:** "Eyes cloth-by and binding, gave bow; 'Pierce porpoise this indeed water-standing, blindfolded-eyed…'"
 
-**Word-by-word:** *cakṣuṣī vāmasā ca eva baddhvā prādāt śarāsanam* (binding their eyes with a cloth, he handed them the bow) · *śiśukaṃ vyadhyatemaṃ vai jalasthaṃ baddha-cakṣuṣaḥ* (pierce this submerged clay porpoise while blindfolded)
+**Word-by-word:** चक्षुषी (acc. dual n. — the two eyes) · वाससा (instr. sg. n. — with a cloth) · च (indecl. — and) · एव (indecl. — indeed) · बद्ध्वा (gerund of √bandh — having bound; printed बद्द्धा) · प्रादात् (perf. 3 sg. of pra-√dā — gave) · शरासनम् (acc. sg. n. — bow) · शिशुकम् (acc. sg. m. — porpoise) · विद्यते (printed; read व्यध्यते — let it be pierced) · इमम् (acc. sg. m. — this) · वै (indecl. — indeed) · जलस्थम् (acc. sg. m. — standing in the water: जल + स्थ) · बद्धचक्षुषः (acc. pl. m. — blindfolded ones: बद्ध + चक्षुष्)
 
 **Imagery, sound & craft:** Eyes cloth-bound, bow handed: the instruction creating the handicap it tests.
 

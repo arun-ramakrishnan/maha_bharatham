@@ -22,7 +22,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** Vaiśaṃpāyana said: "At-this very moment however in-that folk-assembly, space-made-by-men wonder-by-blossomed-eyes; entered arena vast Karṇa foe-city-conqueror…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *etasmin eva kāle tu tasmin jana-samāgame* (at that very moment in that great assembly) · *dattē avakāśe puruṣaiḥ vismaya-utphulla-locanaḥ* (as the men made way for him with eyes wide in wonder) · *viveśa raṅgaṃ vistīrṇaṃ karṇaḥ para-purañjayaḥ* (Karṇa, conqueror of hostile cities, entered the vast arena)
+**Word-by-word:** एतस्मिन् (loc. sg. m. — in this) · एव (indecl. — very) · काले (loc. sg. m. — time) · तु (indecl. — but) · तस्मिन् (loc. sg. m. — in that) · जनसमागमे (loc. sg. m. — gathering of people: जन + समागम) · दत्ते (loc. sg. m. — given) · अवकाशे (loc. sg. m. — permission, space) · पुरुषैः (instr. pl. m. — by men) · विस्मयोत्फुल्ललोचनः (nom. sg. m. — with eyes wide with wonder: विस्मय + उत्फुल्ल + लोचन) · विवेश (perf. 3 sg. of vi-√viś — entered) · रङ्गम् (acc. sg. m. — arena) · विस्तीर्णम् (acc. sg. m. — vast) · कर्णः (nom. sg. m. — Karṇa) · परपुरञ्जयः (nom. sg. m. — conqueror of enemy cities: पर + पुर + जय)
 
 **Imagery, sound & craft:** Eyes blossoming wide as the crowd parts: wonder physicalized at the entrance.
 
@@ -39,7 +39,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "Innate armor wearing, earrings-illumined-face; he bow-belted-sword-bearing, foot-going as-if mountain…"
 
-**Word-by-word:** *sahajaṃ kavacaṃ bibhrat kuṇḍala-udbhāsita-ānanaḥ* (wearing his innate coat of mail, his face illumined by his earrings) · *saḥ dhanur-baddha-nistriṃśaḥ pāda-cārī iva parvataḥ* (he carried bow and belted sword, striding like a walking mountain)
+**Word-by-word:** सहजम् (acc. sg. n. — innate) · कवचम् (acc. sg. n. — armor) · बिभ्रत् (nom. sg. m. pres. ptc. of √bhṛ — wearing) · कुण्डलोह्ोतिताननः (nom. sg. m. — with face radiant from earrings; printed कुण्डलोह्ोतिताननः) · सः (nom. sg. m. — he) · धनुः (nom. sg. n. — bow) · बद्धनिस्त्रिंशः (nom. sg. m. — with sword bound on: बद्ध + निस्त्रिंश; printed बद्धनिस्त्रिशः) · पादचारी (nom. sg. m. — walking on foot: पाद + चारिन्) · इव (indecl. — like) · पर्वतः (nom. sg. m. — mountain)
 
 **Imagery, sound & craft:** Walking mountain with bow and belted sword: the stride itself monumental.
 
@@ -56,7 +56,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "Maiden-womb-born, wide-famed, Pṛthā's large-eyed; fierce-rayed Sun's portion Karṇa, foe-host-destroyer…"
 
-**Word-by-word:** *kanyāgarbhaḥ pṛthu-yaśāḥ pṛthāyāḥ pṛthu-locanaḥ* (the maiden-born son of Pṛthā, wide-famed and large-eyed) · *tīkṣṇa-aṃśoḥ bhāskarasya aṃśaḥ karṇaḥ ari-gaṇa-sūdanaḥ* (a portion of the fierce-rayed Sun, Karṇa, destroyer of hostile throngs)
+**Word-by-word:** कन्यागर्भः (nom. sg. m. — born of a virgin: कन्या + गर्भ) · पृथुयशाः (nom. sg. m. — of wide fame: पृथु + यशस्) · पृथायाः (gen. sg. f. — of Pṛthā) · पृथुलोचनः (nom. sg. m. — broad-eyed: पृथु + लोचन) · तीक्ष्णांशोः (gen. sg. m. — of the fierce-rayed one, the sun: तीक्ष्ण + अंशु) · भास्करस्य (gen. sg. m. — of Bhāskara, the sun) · अंशः (nom. sg. m. — portion) · कर्णः (nom. sg. m. — Karṇa) · अरिगणसूदनः (nom. sg. m. — destroyer of hosts of foes: अरि + गण + सूदन)
 
 **Imagery, sound & craft:** Maiden-born named in the entrance verse: the secret parentage narrated over the stranger's body.
 
@@ -73,7 +73,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "Lion-bull-elephant-lords'-of strength-vigor-might possessing; glow-grace-shine-qualities-by sun-moon-fire-equal…"
 
-**Word-by-word:** *siṃha-ṛṣabha-gajendrāṇāṃ bala-vīrya-parākramaḥ* (possessing the strength, vigor, and prowess of a lion, a bull, and a lordly elephant) · *dīpti-kānti-dyuti-guṇaiḥ sūryendu-jvalana-upamaḥ* (he rivaled the sun, the moon, and fire in splendor, grace, and radiance)
+**Word-by-word:** सिंहर्षभगजेन्द्राणाम् (gen. pl. m. — of lions, bulls and lordly elephants: सिंह + ऋषभ + गजेन्द्र) · बलवीर्यपराक्रमः (nom. sg. m. — whose strength, valor and might: बल + वीर्य + पराक्रम) · दीप्तिकान्तिद्युतिगुणैः (instr. pl. m. — with qualities of brilliance, beauty and luster: दीप्ति + कान्ति + द्युति + गुण) · सूर्येन्दुज्वलनोपमः (nom. sg. m. — like the sun, moon and fire: सूर्य + इन्दु + ज्वलन + उपम)
 
 **Imagery, sound & craft:** Triple beast-strength, triple fire-radiance: the comparison-catalogue at maximum.
 
@@ -90,7 +90,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "Tall golden-palm-like-gleaming, lion-compact youthful; countless-virtued resplendent, Sun's own-born…"
 
-**Word-by-word:** *prāṃśuḥ kanaka-tāla-ābhaḥ siṃha-saṃhananaḥ yuvā* (tall, gleaming like a golden palm tree, compact of frame like a lion, youthful) · *asaṅkhyeya-guṇaḥ śrīmān bhāskarasya ātma-sambhavaḥ* (of countless virtues and resplendent—he was the very offspring of the Sun)
+**Word-by-word:** प्रांशुः (nom. sg. m. — tall) · कनकतालाभः (nom. sg. m. — like a golden palmyra: कनक + ताल + आभ) · सिंहसंहननः (nom. sg. m. — lion-built: सिंह + संहनन) · युवा (nom. sg. m. — young) · असङ्ख्येयगुणः (nom. sg. m. — of countless virtues: अ + सङ्ख्येय + गुण; printed असङ्ोेयगुणः) · श्रीमान् (nom. sg. m. — illustrious) · भास्करस्य (gen. sg. m. — of the sun) · आत्मसंभवः (nom. sg. m. — born of himself: आत्म + संभव)
 
 **Imagery, sound & craft:** Golden palm, lion-compact, countless-virtued: the entrance portrait closing on solar sonship.
 
@@ -109,7 +109,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "He having-surveyed mighty-armed every-side arena-circle; salutation to-Droṇa-Kṛpa not-greatly-honoring as-if made…"
 
-**Word-by-word:** *saḥ nirīkṣya mahā-bāhuḥ sarvataḥ raṅga-maṇḍalam* (surveying the entire arena on every side, that mighty-armed hero) · *praṇāmaṃ droṇa-kṛpayoḥ na atyādṛtam iva akarot* (made a salutation to Droṇa and Kṛpa with no great show of deference)
+**Word-by-word:** सः (nom. sg. m. — he) · निरीक्ष्य (gerund of nir-√īkṣ — having surveyed) · महाबाहुः (nom. sg. m. — mighty-armed) · सर्वतः (indecl. — all around) · रङ्गमण्डलम् (acc. sg. n. — arena circle: रङ्ग + मण्डल) · प्रणामम् (acc. sg. m. — bow) · द्रोणकृपयोः (gen. dual m. — to Droṇa and Kṛpa) · न (indecl. — not) · अत्यादृतम् (indecl. — very respectfully; printed नात्यादृतम्) · इव (indecl. — as if) · अकरोत् (imperf. 3 sg. of √kṛ — made)
 
 **Imagery, sound & craft:** The not-greatly-honoring salutation: deference rationed, rank asserted by slight.
 
@@ -126,7 +126,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "That assembly-folk all motionless steady-eyed; 'Who this?' thus agitation-come, curiosity-devoted became…"
 
-**Word-by-word:** *saḥ samāja-janaḥ sarvaḥ niścalaḥ sthira-locanaḥ* (all the assembled spectators stood motionless with fixed gaze) · *kaḥ ayam iti āgata-kṣobhaḥ kautūhala-paraḥ abhavat* (stirred with agitation and consumed by curiosity, asking, "Who is this?")
+**Word-by-word:** सः (nom. sg. m. — that) · समाजजनः (nom. sg. m. — the assembly's people: समाज + जन) · सर्वः (nom. sg. m. — all) · निश्चलः (nom. sg. m. — motionless) · स्थिरलोचनः (nom. sg. m. — with fixed eyes: स्थिर + लोचन) · कः (nom. sg. m. — who) · अयम् (nom. sg. m. — this) · इति (indecl. — thus) · आगतक्षोभः (nom. sg. m. — with excitement arisen: आगत + क्षोभ) · कौतूहलपरः (nom. sg. m. — intent on curiosity: कौतूहल + पर) · अभवत् (imperf. 3 sg. of √bhū — became)
 
 **Imagery, sound & craft:** Motionless, fixed-eyed, agitated, curious: the crowd's four-word weather report.
 
@@ -143,7 +143,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "He spoke with-cloud-deep-voice, speakers' best; brother unrecognized brother-to, Sāvitra's-son Pākaśāsani-to…"
 
-**Word-by-word:** *saḥ abravīt megha-gambhīra-svareṇa vadatāṃ varaḥ* (then that foremost of speakers addressed in a voice deep as thunderclouds) · *bhrātā bhrātaram ajñātaṃ sāvitraḥ pākaśānim* (the Sun's son addressed his unrecognized brother, the son of Indra)
+**Word-by-word:** सः (nom. sg. m. — he) · अब्रवीत् (imperf. 3 sg. of √brū — said) · मेघगम्भीरस्वरेण (instr. sg. m. — with a voice deep as a cloud: मेघ + गम्भीर + स्वर) · वदताम् (gen. pl. m. — of speakers) · वरः (nom. sg. m. — best) · भ्राता (nom. sg. m. — brother) · भ्रातरम् (acc. sg. m. — brother) · अज्ञातम् (acc. sg. m. — unknown) · सावित्रः (nom. sg. m. — son of Savitṛ, Karṇa) · पाकशासनिम् (acc. sg. m. — Pākaśāsani, Arjuna)
 
 **Imagery, sound & craft:** Brother to unrecognized brother, thundercloud-deep: kinship speaking unheard over the hall.
 
@@ -160,7 +160,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "'O Pārtha, what-by-thee deed done, greater-possessing I than-that; shall-do seeing men-these: not at-thyself wonder go…'"
 
-**Word-by-word:** *pārtha yat te kṛtaṃ karma viśeṣavat ahaṃ tataḥ* (O Pārtha, whatever feat you have performed here, I shall perform something even greater) · *kariṣye paśyatāṃ nṛṇāṃ mā ātmanā vismayaṃ gamaḥ* (before the eyes of these men—do not be amazed at yourself)
+**Word-by-word:** पार्थ (voc. sg. m. — O Pārtha) · यत् (acc. sg. n. — whatever) · ते (instr. sg. — by you) · कृतम् (nom. sg. n. — done) · कर्म (nom. sg. n. — deed) · विशेषवत् (indecl. — with distinction) · अहम् (nom. sg. — I) · ततः (indecl. — than that) · करिष्ये (fut. 1 sg. of √kṛ — I shall do) · पश्यताम् (gen. pl. m. — of those watching) · नृणाम् (gen. pl. m. — of men) · मा (indecl. — do not) · आत्मना (instr. sg. m. — by yourself) · विस्मयम् (acc. sg. m. — astonishment) · गमः (aor. 2 sg. of √gam — go)
 
 **Imagery, sound & craft:** Greater than that, before these watching men: the challenge priced in witnesses.
 
@@ -177,7 +177,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "Unfinished then his speech-in, O speakers' best; machine-flung as-if rose-up quickly indeed everywhere folk…"
 
-**Word-by-word:** *asamāpte tataḥ tasya vacane vadatāṃ vara* (before his words had even ended, O best of speakers) · *yantra-ukṣiptaḥ iva uttasthau kṣipraṃ vai sarvataḥ janaḥ* (the people on every side sprang up at once, as if flung upward by a mechanical engine)
+**Word-by-word:** असमाप्ते (loc. sg. n. — unfinished; printed असमाप्े) · ततः (indecl. — then) · तस्य (gen. sg. m. — his) · वचने (loc. sg. n. — word) · वदताम् (gen. pl. m. — of speakers) · वर (voc. sg. m. — best) · यन्त्रोत्क्षिप्तः (nom. sg. m. — raised by a machine: यन्त्र + उत्क्षिप्त; printed यन्त्रोक्क्षिप्त) · इव (indecl. — as if) · उत्तस्थौ (perf. 3 sg. of ut-√sthā — rose) · क्षिप्रम् (indecl. — swiftly) · वै (indecl. — indeed) · सर्वतः (indecl. — from all sides) · जनः (nom. sg. m. — people)
 
 **Imagery, sound & craft:** The crowd as machine-flung: excitement's mechanics imaged as engineering.
 
@@ -196,7 +196,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "Delight and man-tiger Duryodhana entered; shame and anger and Bībhatsu in-instant entered indeed…"
 
-**Word-by-word:** *prītiḥ ca manuja-vyāghra duryodhanam upāviśat* (delight entered Duryodhana, O tiger among men) · *hrīḥ ca krodhaḥ ca bībhatsuṃ kṣaṇena anvāviveśa ha* (while shame and anger simultaneously took possession of Bībhatsu in an instant)
+**Word-by-word:** प्रीतिः (nom. sg. f. — joy) · च (indecl. — and) · मनुजव्याघ्र (voc. sg. m. — O tiger among men) · दुर्योधनम् (acc. sg. m. — Duryodhana) · उपाविशत् (imperf. 3 sg. of upa-ā-√viś — entered) · ह्रीः (nom. sg. f. — shame; printed हीश्च) · च (indecl. — and) · क्रोधः (nom. sg. m. — anger) · च (indecl. — and) · बीभत्सुम् (acc. sg. m. — Bībhatsu) · क्षणेन (instr. sg. m. — in an instant) · अन्वाविवेश (perf. 3 sg. of anu-ā-√viś — entered) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** Paired possessions — delight into one, shame-anger into the other: the hall's two poles named.
 
@@ -213,7 +213,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "Then Droṇa-permitted Karṇa, battle-dear ever; what done there by-Pārtha that did mighty-one…"
 
-**Word-by-word:** *tataḥ droṇa-abhyanujñātaḥ karṇaḥ priya-raṇaḥ sadā* (then, permitted by Droṇa, mighty Karṇa, ever fond of battle) · *yat kṛtaṃ tatra pārthena tat acakāra mahā-balaḥ* (performed everything that Pārtha had performed there)
+**Word-by-word:** ततः (indecl. — then) · द्रोणाभ्यनुज्ञातः (nom. sg. m. — permitted by Droṇa: द्रोण + अभ्यनुज्ञात) · कर्णः (nom. sg. m. — Karṇa) · प्रियरणः (nom. sg. m. — fond of battle: प्रिय + रण) · सदा (indecl. — always) · यत् (acc. sg. n. — whatever) · कृतम् (nom. sg. n. — done) · तत्र (indecl. — there) · पार्थेन (instr. sg. m. — by Pārtha) · तत् (acc. sg. n. — that) · चकार (perf. 3 sg. of √kṛ — did; printed तद्चकार) · महाबलः (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** Permitted, then performed everything: permission sought and feat-for-feat answered.
 
@@ -230,7 +230,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "Then Duryodhana there brothers-with together, O Bharata; Karṇa having-embraced joy-with then speech spoke…"
 
-**Word-by-word:** *atha duryodhanaḥ tatra bhrātṛbhiḥ saha bhārata* (thereupon Duryodhana, accompanied by his brothers, O Bhārata) · *karṇaṃ pariṣvajya mudā tataḥ vacanam abravīt* (embraced Karṇa with joy and spoke these words)
+**Word-by-word:** अथ (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · तत्र (indecl. — there) · भ्रातृभिः (instr. pl. m. — with brothers) · सह (indecl. — together) · भारत (voc. sg. m. — O Bhārata) · कर्णम् (acc. sg. m. — Karṇa) · परिष्वज्य (gerund of pari-√ṣvaj — having embraced) · मुदा (instr. sg. f. — with joy) · ततः (indecl. — then) · वचनम् (acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. — spoke)
 
 **Imagery, sound & craft:** Brothers-accompanied embrace with joy: alliance sealed bodily before offered verbally.
 
@@ -247,7 +247,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** "'Welcome to-thee, O mighty-armed! By-fortune come art-thou, honor-giver! I and Kuru-kingdom and as-desired be-enjoyed…'"
 
-**Word-by-word:** *svāgataṃ te mahā-bāho diṣṭyā prāptaḥ asi mānada* (Welcome to you, O mighty-armed one! By good fortune you have come, O giver of honor!) · *ahaṃ ca kuru-rājyaṃ ca yathā-iṣṭam upabhujyatām* (Enjoy both me and the Kuru kingdom to your heart's content!)
+**Word-by-word:** स्वागतम् (nom. sg. n. — welcome) · ते (gen. sg. — to you) · महाबाहो (voc. sg. m. — O mighty-armed) · दिष्ट्या (instr. sg. f. — by good fortune) · प्राप्तः (nom. sg. m. — arrived) · असि (pres. 2 sg. of √as — you are) · मानद (voc. sg. m. — O giver of honor) · अहम् (nom. sg. — I) · च (indecl. — and) · कुरुराज्यम् (nom. sg. n. — the kingdom of the Kurus: कुरु + राज्य) · च (indecl. — and) · यथेष्टम् (indecl. — as desired) · उपभुज्यताम् (imper. 3 sg. pass. of upa-√bhuj — let it be enjoyed)
 
 **Imagery, sound & craft:** Me and the kingdom, as desired: the total offer, self and sovereignty in one clause.
 
@@ -264,7 +264,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** Karṇa said: "'Done all I deem; and friendship by-thee I-choose; single-combat and with-Pārtha I-desire-to-do, O lord…'"
 
-**Word-by-word:** *karṇaḥ uvāca* (Karṇa said) · *kṛtaṃ sarvam ahaṃ manye sakhitvaṃ ca tvayā vṛṇe* (I consider all that already done; I choose your friendship) · *dvandva-yuddhaṃ ca pārthena kartum icchāmi ahaṃ prabho* (and I desire, O lord, to engage in single combat with Pārtha)
+**Word-by-word:** कृतम् (nom. sg. n. — done) · सर्वम् (nom. sg. n. — all) · अहम् (nom. sg. — I) · मन्ये (pres. 1 sg. of √man — deem) · सखित्वम् (acc. sg. n. — friendship) · च (indecl. — and) · त्वया (instr. sg. — from you) · वृणे (pres. 1 sg. of √vṛ — I choose) · द्वन्द्वयुद्धम् (acc. sg. n. — duel: द्वन्द्व + युद्ध; printed द्रन्द्रयुद्धं) · च (indecl. — and) · पार्थेन (instr. sg. m. — with Pārtha) · कर्तुम् (inf. of √kṛ — to do) · इच्छामि (pres. 1 sg. of √iṣ — I wish) · अहम् (nom. sg. — I) · प्रभो (voc. sg. m. — O lord)
 
 **Imagery, sound & craft:** All deemed done, friendship chosen over kingdom, duel requested: the gift received as relationship.
 
@@ -283,7 +283,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** Vaiśaṃpāyana said: "Thus-addressed however by-Karṇa, O king, Duryodhana then; Karṇa long-curved-armed having-embraced this spoke…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *evam uktaḥ tu karṇena rājan duryodhanaḥ tadā* (addressed thus by Karṇa, O king, Duryodhana) · *karṇaṃ dīrgha-añcita-bhujaṃ pariṣvajya idam abravīt* (embraced Karṇa of long, curved arms and spoke these words)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · तु (indecl. — but) · कर्णेन (instr. sg. m. — by Karṇa) · राजन् (voc. sg. m. — O king) · दुर्योधनः (nom. sg. m. — Duryodhana; printed दुयोधन) · तदा (indecl. — then) · कर्णम् (acc. sg. m. — Karṇa) · दीर्घाञ्चितभुजम् (acc. sg. m. — with long, curved arms: दीर्घ + अञ्चित + भुज) · परिष्वज्य (gerund — having embraced) · इदम् (acc. sg. n. — this) · अब्रवीत् (imperf. 3 sg. — spoke)
 
 **Imagery, sound & craft:** The long-curved arms embraced: the champion's body catalogued even in affection.
 
@@ -300,7 +300,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** Duryodhana said: "'Enjoy enjoyments with-me together; kinsmen's-of benefactor become; ill-wishers'-of all heads-on foot place, O foe-subduer…'"
 
-**Word-by-word:** *duryodhanaḥ uvāca* (Duryodhana said) · *bhuṅkṣva bhogān mayā sārdhaṃ bandhūnāṃ priya-kṛt bhava* (Enjoy royal pleasures together with me, be a benefactor to your friends) · *durdiśāṃ kuru sarveṣāṃ mūrdhi pādam arindama* (place your foot, O subduer of foes, upon the heads of all who bear ill will)
+**Word-by-word:** भुङ्क्ष्व (imper. 2 sg. of √bhuj — enjoy; printed भुङ्ग) · भोगान् (acc. pl. m. — pleasures) · मया (instr. sg. — with me) · सार्धम् (indecl. — together; printed सार्थ) · बन्धूनाम् (gen. pl. m. — of kinsmen) · प्रियकृत् (nom. sg. m. — doing what is dear: प्रिय + कृत्) · भव (imper. 2 sg. of √bhū — be) · दुर्ददाम् (acc. sg. f. — hard to give; printed दुर्ददां) · कुरु (imper. 2 sg. of √kṛ — make) · सर्वेषाम् (gen. pl. m. — of all) · मूर्ध्नि (loc. sg. m. — on the head; printed मूर्धि) · पादम् (acc. sg. m. — foot) · अरिन्दम (voc. sg. m. — O subduer of foes)
 
 **Imagery, sound & craft:** Foot on ill-wishers' heads: the alliance's charter naming its use — shared pleasure, shared enmity.
 
@@ -317,7 +317,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** Vaiśaṃpāyana said: "Then cast-as-if himself deeming, Pārtha spoke-to; 'O Karṇa!' brother-host's middle-in mountain-like standing…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *tataḥ kṣiptam iva ātmānaṃ matvā pārthaḥ abhyabhāṣata* (then Pārtha, deeming himself slighted, spoke) · *karṇa bhrātṛ-samūhasya madhye acalam iva sthitam* (to Karṇa, who stood like an immovable mountain amidst the throng of brothers)
+**Word-by-word:** ततः (indecl. — then) · क्षिप्तम् (acc. sg. m. — thrown) · इव (indecl. — as if) · आत्मानम् (acc. sg. m. — himself) · मत्वा (gerund of √man — having thought) · पार्थः (nom. sg. m. — Pārtha) · अभ्यभाषत (imperf. 3 sg. — spoke) · कर्ण (voc. sg. m. — O Karṇa) · भ्रातृसमूहस्य (gen. sg. m. — of the brother-host: भ्रातृ + समूह) · मध्ये (loc. sg. m. — in the midst) · अचलम् (acc. sg. m. — immovable mountain; printed अ्चलम्) · इव (indecl. — like) · स्थितम् (acc. sg. m. — standing)
 
 **Imagery, sound & craft:** Slighted self, mountain-standing rival: the insult answering the immovability.
 
@@ -334,7 +334,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** Arjuna said: "—the worlds of uninvited and boastful men which are, O man, those worlds thou-shalt-attain, having-been-slain by-me in-battle, O Karṇa' (store cell complete vs EN)…"
 
-**Word-by-word:** *(Arjuna said)* · *anāmantritānāṃ bahunāṃ ca lokāḥ syuḥ ye narāḥ* (the worlds reserved for uninvited intruders and uninvited braggarts) · *tān lokān bhokṣyase karṇa hatvā tvāṃ mayā raṇe* (those worlds, O Karṇa, you shall attain, slain by me in battle)
+**Word-by-word:** अनाहूतोपसृष्टानाम् (gen. pl. m. — of those approached uninvited: अनाहूत + उपसृष्ट) · अनाहूतोपजल्पिनाम् (gen. pl. m. — of those who speak uninvited: अनाहूत + उपजल्पिन्) · ये (nom. pl. m. — which) · लोकाः (nom. pl. m. — worlds) · तान् (acc. pl. m. — those) · हतः (nom. sg. m. — slain) · कर्ण (voc. sg. m. — O Karṇa) · मया (instr. sg. — by me) · त्वम् (nom. sg. — you) · प्रतिपत्स्यसे (fut. 2 sg. of prati-√pad — you shall obtain)
 
 **Imagery, sound & craft:** The intruder-braggart worlds assigned as destination: insult mapping death to a shabby afterlife.
 
@@ -351,7 +351,7 @@ BORI CE apparatus: KM ch. 146; v17 marked [Kumbhakonam Vulgate only]; v18 = BORI
 
 **What happens:** Karṇa said: "'Arena this common-to-all; what here thine, O Phālguna? Valor-foremost and kings; strength dharma follows…'"
 
-**Word-by-word:** *karṇaḥ uvāca* (Karṇa said) · *raṅgaḥ ayaṃ sarva-sāmānyaḥ kim atra tava phālguna* (this arena is common to all—what claim have you here, O Phālguna) · *vīrya-śreṣṭhāḥ ca rājānaḥ balaṃ dharmaḥ anuvartate* (Kings are foremost through valor, and dharma follows strength)
+**Word-by-word:** रङ्गः (nom. sg. m. — arena) · अयम् (nom. sg. m. — this) · सर्वसामान्यः (nom. sg. m. — common to all: सर्व + सामान्य) · किम् (indecl. — what) · अत्र (indecl. — here) · तव (gen. sg. — your) · फाल्गुन (voc. sg. m. — O Phālguna) · वीर्यश्रेष्ठाः (nom. pl. m. — best in valor: वीर्य + श्रेष्ठ) · च (indecl. — and) · राजानः (nom. pl. m. — kings) · बलम् (nom. sg. n. — strength) · धर्मः (nom. sg. m. — dharma) · अनुवर्तते (pres. 3 sg. of anu-√vṛt — follows)
 
 **Imagery, sound & craft:** Common arena, strength-following dharma: the outsider's charter spoken as natural law.
 

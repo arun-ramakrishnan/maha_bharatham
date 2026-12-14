@@ -20,7 +20,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Kaca arrived, lore accomplished; the heaven-dwellers, delighted in form, from Kaca having learned that lore, purpose-done, O bull of the Bharatas.
 
-**Word-by-word:** *kṛta-vidye kace prāpte hṛṣṭa-rūpā divaukasaḥ* (lore-accomplished Kaca arrived; delighted-formed the heaven-dwellers) · *kacād adhītya tāṃ vidyāṃ kṛtārthā bharatarṣabha* (from Kaca having learned that lore, purpose-accomplished, O bull of the Bharatas).
+**Word-by-word:** कृतविद्ये (loc. sg. m. — when the learning is complete: कृत + विद्या) · कचे (loc. sg. m. — Kaca) · प्राप्ते (loc. sg. m. — arrived) · हृष्टरूपाः (nom. pl. m. — joyful in appearance: हृष्ट + रूप) · दिवौकसः (nom. pl. m. — dwellers in heaven) · कचात् (abl. sg. m. — from Kaca) · अधीत्य (gerund of adhi-√i — having learned) · ताम् (acc. sg. f. — that) · विद्याम् (acc. sg. f. — knowledge) · कृतार्थाः (nom. pl. m. — fulfilled) · भरतर्षभ (voc. sg. m. — bull of the Bharatas)
 
 **Imagery, sound & craft:** The mission's payoff is administrative: the lore is *learned* — copied to headquarters.
 
@@ -34,7 +34,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** All indeed assembling spoke to Śatakratu then: "The time for your valour is today; slay the foes, O city-slayer!"
 
-**Word-by-word:** *sarva eva samāgamya śatakratum athābruvan* (all indeed having assembled then spoke to the hundred-sacrificer) · *kālas te vikramasyādya jahi śatrūn purandara* (the time [is] of your valour today; slay the foes, O fort-breaker).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Purandara* — the fort-destroyer — invoked at the moment the fortress of lore has fallen to study.
 
@@ -48,7 +48,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Thus addressed by the thirty gods assembled, Maghavan then, "so be it" having said, set forth; he saw maidens in the forest.
 
-**Word-by-word:** *evam uktas tu sahitais tridaśair maghavāṃs tadā* (thus addressed by the assembled thirty gods, Maghavan then) · *tatheti uktvā pracakrāma so 'paśyat vane śriyaḥ* ("so be it" having said, he set forth; he saw maidens/glories in the forest — cell prints *सहितैखरिदशैः*, *श्रियः*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śriyaḥ* — maidens or glories — the ambiguous object foreshadows the mischief.
 
@@ -64,7 +64,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Of the sporting maidens in a Caitraratha-like forest, wind-become he mingled all the garments together indeed.
 
-**Word-by-word:** *krīḍantīnāṃ tu kanyānāṃ vane caitrathopame* (of the sporting maidens in a Caitraratha-like wood) · *vāyubhūtaḥ sa vastrāṇy sarvāṇy eva vyamiśrayat* (wind-become he mingled all garments together — cell prints *वस्राणि*).
+**Word-by-word:** क्रीडन्तीनाम् (gen. pl. f. pres. ptc. of √krīḍ — of the playing) · तु (indecl. — but) · कन्यानाम् (gen. pl. f. — maidens) · वने (loc. sg. n. — in the forest) · चैत्ररथोपमे (loc. sg. n. — comparable to Caitraratha: चैत्ररथ + उपम) · वायुभूतः (nom. sg. m. — become wind: वायु + भूत) · सः (nom. sg. m. — he) · वस्त्राणि (acc. pl. n. — garments; printed वस्राणि) · सर्वाणि (acc. pl. n. — all) · एव (indecl. — indeed) · व्यमिश्रयत् (imperf. 3 sg. of caus. vi-√miśr — mixed up)
 
 **Imagery, sound & craft:** A god as weather: Indra's prank is meteorological, with catastrophic social fallout.
 
@@ -78,7 +78,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Then from the water having emerged, those maidens together then took those garments as they lay-near, manyfold.
 
-**Word-by-word:** *tato jalāt samuttīrya kanyās tāḥ sahitās tadā* (then water-from having come up, those maidens together then) · *vastrāṇi jagṛhus tāni yathāsannāny anekaśaḥ* (the garments they took, those, as-near-lying, in many ways — cell prints *वसख्राणि*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Innocence by proximity: each takes what is nearest, the shuffle doing the rest.
 
@@ -92,7 +92,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** There Devayānī's garment Śarmiṣṭhā took then — the mingled [thing] not knowing — Vṛṣaparvan's daughter.
 
-**Word-by-word:** *tatra vāso devayānyāḥ śarmiṣṭhā jagṛhe tadā* (there Devayānī's garment Śarmiṣṭhā took then) · *vyatimiśram ajānantī duhitā vṛṣaparvaṇaḥ* (the intermingled not knowing, the daughter of Vṛṣaparvan).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Ajānantī* — not knowing — the text acquits her in advance; the quarrel will ignore the acquittal.
 
@@ -106,7 +106,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Then of the two mutually there a quarrel arose — of Devayānī, O king of kings, and of Śarmiṣṭhā, for that cause.
 
-**Word-by-word:** *tataḥ tayor mithas tatra virodhaḥ samajāyata* (then of the two mutually there a hostility arose) · *devayānyāś ca rājendra śarmiṣṭhāyāś ca tat-kṛte* (of Devayānī and, O king of kings, of Śarmiṣṭhā, for that-made).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Virodha* — contrariety — is the episode's technical term: opposed interests, not mere anger.
 
@@ -122,7 +122,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** "Why do you take my garment, being my disciple, O asura girl? Un-good-conducted [one], for you it will not be well."
 
-**Word-by-word:** *kasmād grahṇāsi me vastraṃ śiṣyā bhūtvā mamāsuri* (why do you seize my garment, being my disciple, O asura girl? — cell prints *कस्माट्रह्मासि*, *वख्खं* for गृह्णासि/वस्त्रं) · *sadācāra-hīnāyā na te sādhu bhaviṣyati* (for you, devoid of good conduct, it will not be well).
+**Word-by-word:** kasmāṭ rahmāsi me vakhkhaṃ (printed कस्माट्रह्मासि मे वख्खं — corrupt: why ...?) · शिष्या (nom. sg. f. — pupil) · भूत्वा (gerund of √bhū — having been) · मम (gen. sg. — my) · असुरि (voc. sg. f. — O Asuri) · समुदाचारहीनायाः (gen. sg. f. — of one lacking proper conduct: सम् + उदाचार + हीन) · न (indecl. — not) · ते (gen. sg. — your) · साधु (indecl. — well) · भविष्यति (fut. 3 sg. of √bhū — will be)
 
 **Imagery, sound & craft:** The charge is rank-insubordination: disciple taking from guru (1.70.26's service inverted).
 
@@ -136,7 +136,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** "Seated and reclining, your father my father praises, like a bard constantly, standing low, like a humble one."
 
-**Word-by-word:** *āsīnaṃ ca śayānaṃ ca pitā te pitaraṃ mama* (whether seated or lying, your father [praises] my father) · *stauti bandīva cābhīkṣṇaṃ nīcaiḥ sthitvā vinītavat* (praises like a bard constantly, standing low, humbly).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bandī* — the court-bard — is the insult's blade: Śukra reclassified as hired flatterer.
 
@@ -150,7 +150,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** "Of a begging one indeed [are] you the daughter — of a praising, accepting-gifts [one]; I [am] the daughter of one praised, giving, not-accepting-gifts."
 
-**Word-by-word:** *yācatas tvaṃ hi duhitā stuvataḥ pratigṛhnataḥ* (of a begging [one] indeed you [are] daughter, of a praising, of a gift-accepting) · *sutāhaṃ stūyamānasya dadato 'pratigṛhnataḥ* (I [am] daughter of one praised, of one giving, of one not accepting — cell prints *अप्रतिगृह्तः*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three participles against three: the whole insult is grammatical parallelism.
 
@@ -164,7 +164,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** "Beat [your breast], toss [yourself], nurse malice, rage, O beggar-girl! Unarmed against an armed one, empty, you seethe, O mendicant!"
 
-**Word-by-word:** *ādunvasva vidunvasva druhya kupyasva yācaki* (beat-thy-breast, toss-thy, hate, rage, O beggar-girl — cell prints *आदुन्वस्व*, *विदुन्वस्व*) · *anāyudhā sāyudhāyā riktā kṣubhyasi bhikṣuki* (unarmed [you] against an armed [one], empty, you churn, O mendicant).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Imperatives piled like blows: the taunt is rhythmic abuse, deliberately unkingly.
 
@@ -178,7 +178,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** "You will obtain a counter-striker; I do not count you at all — if contrary you speak from today henceforth, O beggar-girl!"
 
-**Word-by-word:** *lapsyase pratiyoddhāraṃ na hi tvāṃ gaṇayāmy aham* (you shall gain a counter-fighter; I do not reckon you at all — cell prints *प्रतियोद्द्धारं*) · *pratikūlaṃ vadasi ced itaḥ prabhṛti yācaki* (if contrary you speak from today onward, O beggar-girl).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The threat is prospective and conditional — a striker promised if speech continues.
 
@@ -194,7 +194,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Devayānī gone to swelling, clinging to her garment, Śarmiṣṭhā threw into a well, then to her own city came — "dead is she" thus having known, Śarmiṣṭhā of evil resolve —
 
-**Word-by-word:** *samuccrayaṃ devayānīṃ gatāṃ saktāṃ ca vāsasi* (Devayānī gone to pride-swelling, and clinging to the garment) · *śarmiṣṭhā prākṣipat kūpe tataḥ sva-puram āgamat* (Śarmiṣṭhā hurled [her] into a well; then to her own city came) · *hateyam iti vijñāya śarmiṣṭhā pāpa-niścayā* ("dead is she" thus having ascertained, Śarmiṣṭhā, evil-resolved).
+**Word-by-word:** समुच्छ्रयम् (printed; uncertain — height?) · देवयानीम् (acc. sg. f. — Devayānī) · गताम् (acc. sg. f. — gone) · सक्ताम् (acc. sg. f. — clung) · च (indecl. — and) · वाससि (loc. sg. n. — in the garment) · शर्मिष्ठा (nom. sg. f. — Śarmiṣṭhā) · प्राक्षिपत् (imperf. 3 sg. of pra-√kṣip — threw) · कूपे (loc. sg. m. — into the well) · ततः (indecl. — then) · स्वपुरम् (acc. sg. n. — her own city: स्व + पुर) · आगमत् (imperf. 3 sg. of ā-√gam — came) · हता (nom. sg. f. — killed) · इयम् (nom. sg. f. — this one) · इति (indecl. — thus) · विज्ञाय (gerund of vi-√jñā — having decided) · शर्मिष्ठा (nom. sg. f. — Śarmiṣṭhā) · पापनिश्चया (nom. sg. f. — of evil resolve: पाप + निश्चया)
 
 **Imagery, sound & craft:** A three-line cell: pride, throw, verdict — the summary judgment delivered in narrative shorthand.
 
@@ -208,7 +208,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Without looking back she went home, wrath-rush-devoted; having entered her own house at ease, she stood in the asura way. Then to that place came Yayāti, Nahuṣa's son —
 
-**Word-by-word:** *anavekṣya yayau veśma krodha-vega-parāyaṇā* (not looking back went home, anger's rush devoted to) · *praviśya sva-gṛhaṃ svasthā dharmam āsuram āsthitā* (having entered her own house, self-possessed, she stood in the asura dharma) · *atha taṃ deśam abhyāgād yayātir nahuṣātmajaḥ* (then to that place came Yayāti, Nahuṣa's son).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dharmam āsuram* — the asura way — she resumes her caste's code as if settling into armour.
 
@@ -222,7 +222,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Weary-yoked, weary-horsed, game-desiring, thirst-tormented — that Nāhuṣa, looking about, [came to] the water-gone well.
 
-**Word-by-word:** *śrānta-yugyaḥ śrānta-hayo mṛga-lipsuḥ pipāsitaḥ* (wearied team, wearised horses, deer-desiring, thirst-stricken) · *sa nāhuṣaḥ prekṣamāṇa udapānaṃ gata-udakam* (that son of Nahuṣa, looking round, [to] the drinking-well, water-gone).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The king arrives by accident of thirst — the well is discovered as a water source.
 
@@ -236,7 +236,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** The king saw her there, the maiden like a flame-tip; having seen the immortal-hued maiden, he questioned her.
 
-**Word-by-word:** *dadarsa rājā tāṃ tatra kanyām agni-śikhām iva* (saw the king her there, the maiden like a fire-flame) · *tām apṛcchat sa dṛṣṭvaiva kanyām amara-varṇinīm* (her he asked, that [king], having seen indeed the maiden immortal-hued).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Agniśikhā* — flame-tip in a dry well — brilliance incongruity is the simile's force.
 
@@ -252,7 +252,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** Having soothed [her], best of kings, with a supremely gentle conciliation: "Who [are] you, copper-nailed, dark one, with well-polished jewel-earrings?"
 
-**Word-by-word:** *sāntvayitvā nṛpa-śreṣṭhaḥ sāmnā parama-valgunā* (having conciliated, best of kings, with supremely sweet conciliation) · *kā tvaṃ tāmra-nakhī śyāmā sumṛṣṭa-maṇi-kuṇḍalā* (who [are] you, copper-nailed, dark-complexioned, well-polished-gem-earringed?).
+**Word-by-word:** सान्त्वयित्वा (gerund of caus. √sāntv — having consoled) · नृपश्रेष्ठः (nom. sg. m. — best of kings) · साम्ना (instr. sg. n. — with gentle words) · परमवल्गुना (instr. sg. n. — most pleasing: परम + वल्गु) · का (nom. sg. f. — who) · त्वम् (nom. sg. — you) · ताम्रनखी (nom. sg. f. — copper-nailed: ताम्र + नखी) · श्यामा (nom. sg. f. — dark) · सुमृष्टमणिकुण्डला (nom. sg. f. — with well-polished jewelled earrings: सु + मृष्ट + मणि + कुण्डला)
 
 **Imagery, sound & craft:** The question inventories her beauty part by part — the catalogue is the courtship.
 
@@ -266,7 +266,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** "Long you brood exceedingly, and why do you sigh, distressed? And how have you fallen into this well, creeper-and-grass-covered?"
 
-**Word-by-word:** *dīrghaṃ dhyāyasi cātyarthaṃ kasmāc śvasisi cāturā* (long you ponder exceedingly, and why do you sigh, full of distress? — cell prints *चातुरा* fused) · *kathaṃ ca patitā 'sy asmin kūpe vīrut-tṛṇāvṛte* (and how have you fallen in this well covered with creepers and grass).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Sighing read as symptom: the interrogation proceeds by symptoms, not identity.
 
@@ -280,7 +280,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** "Whose daughter indeed [are] you? Speak the truth, O slender-waisted!"
 
-**Word-by-word:** *duhitā caiva kasya tvaṃ vada satyaṃ sumadhyame* (whose daughter indeed [are] you? speak truth, O slender-waisted).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A hemistich question — the identity demanded in one breath.
 
@@ -294,7 +294,7 @@ Kaca arrived, lore accomplished; the heaven-dwellers, delighted, learned that lo
 
 **What happens:** "He who the Daityas slain by the gods raises up by lore —" (continued in the next range).
 
-**Word-by-word:** *yo 'sau devair hatān daityān utthāpayati vidyayā* (he who the god-slain Daityas raises by lore).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** She identifies her father by his function, not his name — the riddle opens the identification.
 

@@ -19,7 +19,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** Vaiśaṃpāyana said: "Then Vidura and Bhīṣma and Vyāsa and the king with kinsmen gave Pāṇḍu's śrāddha then, svadhā-nectar-made then…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *tataḥ kṣattā ca bhīṣmaḥ ca vyāsaḥ rājā ca bandhubhiḥ* (then Vidura, Bhīṣma, Vyāsa, and King Dhṛtarāṣṭra, together with their kinsmen) · *daduḥ śrāddhaṃ tadā pāṇḍoḥ svadhā-amṛta-mayaṃ tadā* (offered Pāṇḍu's śrāddha filled with nectar-like svadhā oblations)
+**Word-by-word:** ततः (indecl. — then) · क्षत्ता (nom. sg. m. — Vidura) · च (indecl. — and) · भीष्मः (nom. sg. m. — Bhīṣma) · च (indecl. — and) · व्यासः (nom. sg. m. — Vyāsa) · राजा (nom. sg. m. — king) · च (indecl. — and) · बन्धुभिः (instr. pl. m. — with kinsmen) · ददुः (perf. 3 pl. of √dā — gave) · श्राद्धम् (acc. sg. n. — śrāddha rite) · तदा (indecl. — then) · पाण्डोः (gen. sg. m. — of Pāṇḍu) · स्वधामृतमयम् (acc. sg. n. — consisting of nectar-like svadhā oblations: स्वधा svadhā + अमृत nectar + मय consisting) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The four chiefs named in procession — Vidura the twice-born counselor, Bhīṣma the grandsire, Vyāsa the grandfather-seer, the blind king — jointly offering the dead man's rite: the whole regime performing continuity.
 
@@ -35,7 +35,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Priest-helped they in-due-order did; Kurus and brahmin-chiefs having-feasted by-thousands, jewel-heaps twice-born-chiefs-to having-given, choice-villages too…"
 
-**Word-by-word:** *purohita-sahāyāḥ te yathā-nyāyam akurvata* (aided by the domestic priests, they performed it in due order) · *kurūn ca vipra-mukhyān ca bhojayitvā sahasraśaḥ* (having feasted thousands of Kurus and foremost Brāhmaṇas) · *ratna-oghān dvija-mukhyebhyaḥ dattvā grāma-varān tathā* (and bestowed heaps of jewels and choice villages upon the leading twice-born)
+**Word-by-word:** पुरोहितसहायाः (nom. pl. m. — aided by domestic priests: पुरोहित priest + सहाय helper) · ते (nom. pl. m. — they) · यथान्यायम् (indecl. — according to rule) · अकुर्वत (imperf. 3 pl. of √kṛ — performed) · कुरून् (acc. pl. m. — the Kurus) · च (indecl. — and) · विप्रमुख्यान् (acc. pl. m. — foremost brāhmaṇas) · च (indecl. — and) · भोजयित्वा (gerund of caus. √bhuj — having fed) · सहस्रशः (indecl. — by thousands) · रत्नौघान् (acc. pl. m. — heaps of jewels: रत्न jewel + ओघ stream; printed रत्रौघान्) · द्विजमुख्येभ्यः (dat. pl. m. — to the foremost twice-born; printed द्रिजमुख्येभ्यो) · दत्त्वा (gerund of √dā — having given) · ग्रामवरान् (acc. pl. m. — choice villages) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The feast quantified by thousands: grief's arithmetic of merit — feeding the dead man's people back into his kingdom.
 
@@ -51,7 +51,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Purified-made then those Pāṇḍavas, bulls of Bharatas, having-taken entered all the elephant-named city…"
 
-**Word-by-word:** *kṛta-śaucān tataḥ tān tu pāṇḍavān bharata-ṛṣabhān* (taking those purified Pāṇḍavas, bulls among the Bharatas) · *ādāya viviśuḥ sarve puraṃ vāraṇa-sāhvayam* (they all entered the elephant-named city)
+**Word-by-word:** कृतशौचान् (acc. pl. m. — purified: कृत made + शौच purity) · ततः (indecl. — then) · तान् (acc. pl. m. — them) · तु (indecl. — and) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · भरतर्षभान् (acc. pl. m. — bulls of the Bharatas) · आदाय (gerund of ā-√dā — taking) · विविशुः (perf. 3 pl. of √viś — entered) · सर्वे (nom. pl. m. — all) · पुरम् (acc. sg. n. — city) · वारणसाह्वयम् (acc. sg. n. — named after the elephant, Hāstinapura; printed वारणसाह्लयम्)
 
 **Imagery, sound & craft:** The post-mourning purification and entry: the orphaned procession returning into the city as the kingdom's new center.
 
@@ -67,7 +67,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Continually they lamented that Bharata-bull himself; townsfolk and countrymen all, dead as-their-own kinsman…"
 
-**Word-by-word:** *satataṃ sma anuśocantaḥ tam eva bharata-ṛṣabham* (continually mourned that foremost of Bharatas) · *paura-jānapadāḥ sarve mṛtaṃ svam iva bāndhavam* (all the citizens of town and country, as though he were their own deceased kinsman)
+**Word-by-word:** सततम् (indecl. — continually) · स्म (indecl. — indeed) · अनुशोचन्तः (nom. pl. m. pres. ptc. of anu-√śuc — mourning) · तम् (acc. sg. m. — that) · एव (indecl. — very) · भरतर्षभम् (acc. sg. m. — bull of the Bharatas) · पौरजानपदाः (nom. pl. m. — townsfolk and countryfolk) · सर्वे (nom. pl. m. — all) · मृतम् (acc. sg. m. — dead) · स्वम् (acc. sg. m. — their own) · इव (indecl. — as if) · बान्धवम् (acc. sg. m. — kinsman)
 
 **Imagery, sound & craft:** *svam iva bāndhavam* — as their own kinsman: a king mourned like family by a whole citizenry, the polity as one household.
 
@@ -83,7 +83,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "At-śrāddha-close then, sorrowful people those having-seen, bewildered grief-sorrow-afflicted mother-to Vyāsa spoke…"
 
-**Word-by-word:** *śrāddha-avasāne tu tadā dṛṣṭvā taṃ duḥkhitaṃ janam* (at the close of the śrāddha, seeing those sorrowing people) · *saṃmūḍhāṃ duḥkha-śoka-ārtāṃ vyāsaḥ mātaram abravīt* (Vyāsa spoke to his mother, who was bewildered and afflicted with grief and distress)
+**Word-by-word:** श्राद्धावसाने (loc. sg. n. — at the close of the śrāddha; printed श्राद्द्वावसाने) · तु (indecl. — and) · तदा (indecl. — then) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ट्रा) · तम् (acc. sg. m. — that) · दुःखितम् (acc. sg. m. — sorrowing) · जनम् (acc. sg. m. — people) · संमूढाम् (acc. sg. f. — bewildered) · दुःखशोकार्ताम् (acc. sg. f. — afflicted with grief and sorrow: दुःख + शोक + आर्त) · व्यासः (nom. sg. m. — Vyāsa) · मातरम् (acc. sg. f. — mother) · अब्रवीत् (imperf. 3 sg. of √brū — said)
 
 **Imagery, sound & craft:** The pivot from public rite to private prophecy: Vyāsa seeing the sorrowing crowd turns to his mother Satyavatī, bewildered — the seer diagnosing the age before counseling retreat.
 
@@ -101,7 +101,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "'Happiness-passed times; dreadfuls near-stand; tomorrow-tomorrow most-sinful days; earth youth-gone…'"
 
-**Word-by-word:** *atikrānta-sukhāḥ kālāḥ paryupasthita-dāruṇāḥ* (the times of happiness have passed away, and dreadful times stand close at hand) · *śvaḥ-śvaḥ pāpiṣṭha-divasāḥ pṛthivī gata-yauvanā* (each coming tomorrow brings more sinful days, and the earth has lost her youth)
+**Word-by-word:** अतिक्रान्तसुखाः (nom. pl. m. — whose happiness has passed: अतिक्रान्त passed + सुख) · कालाः (nom. pl. m. — times) · पर्युपस्थितदारुणाः (nom. pl. m. — with dreadful things at hand: पर्युपस्थित present + दारुण dreadful) · श्वःश्वः (indecl. — each tomorrow) · पापिष्ठदिवसाः (nom. pl. m. — with most sinful days) · पृथिवी (nom. sg. f. — earth) · गतयौवना (nom. sg. f. — whose youth is gone)
 
 **Imagery, sound & craft:** The earth's lost youth personified: the world aging past womanhood's prime — Vyāsa's age-diagnosis in four beats.
 
@@ -117,7 +117,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "'Much-deceit-filled, manifold-fault-crowded; dharma-rite-conduct-perished, terrible age will-be…'"
 
-**Word-by-word:** *bahu-māyā-samākīrṇaḥ nānā-doṣa-samākulaḥ* (filled with abundant deceit, beset by manifold vices) · *lupta-dharma-kriyā-ācāraḥ ghoraḥ kālaḥ bhaviṣyati* (a terrible age is coming, wherein dharma, sacred rites, and right conduct will perish)
+**Word-by-word:** बहुमायासमाकीर्णः (nom. sg. m. — filled with much deceit: बहु much + माया deceit + समाकीर्ण filled) · नानादोषसमाकुलः (nom. sg. m. — beset by manifold faults: नाना various + दोष fault + समाकुल beset) · लुप्तधर्मक्रियाचारः (nom. sg. m. — with dharma, rites and conduct lost: लुप्त lost + धर्म + क्रिया + आचार) · घोरः (nom. sg. m. — terrible) · कालः (nom. sg. m. — age) · भविष्यति (fut. 3 sg. of √bhū — shall be)
 
 **Imagery, sound & craft:** Deceit-filled, vice-crowded, dharma-rite-conduct lapsed: the age catalogued by its absences — a Kali inventory before Kali.
 
@@ -133,7 +133,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "'Kurus'-folly-by too earth not will-be; go thou yoga resorting, yoked dwell penance-grove-in…'"
 
-**Word-by-word:** *kurūṇām anayāt ca api pṛthivī na bhaviṣyati* (through the folly of the Kurus, the earth itself will be undone) · *gaccha tvaṃ yogaṃ āsthāya yuktā vasa tapo-vane* (go forth, resorting to yoga, and dwell with composed mind in a penance-grove)
+**Word-by-word:** कुरूणाम् (gen. pl. m. — of the Kurus) · अनयात् (abl. sg. m. — from the folly) · च (indecl. — and) · अपि (indecl. — also; printed अनयाच्यापि) · पृथिवी (nom. sg. f. — earth) · न (indecl. — not) · भविष्यति (fut. 3 sg. of √bhū — shall be) · गच्छ (imper. 2 sg. of √gam — go) · त्वम् (nom. sg. — you) · योगम् (acc. sg. m. — yoga) · आस्थाय (gerund of ā-√sthā — having resorted to) · युक्ता (nom. sg. f. — composed) · वस (imper. 2 sg. of √vas — dwell) · तपोवने (loc. sg. n. — in a penance-grove: तपस् penance + वन forest)
 
 **Imagery, sound & craft:** The counsel of withdrawal: against the coming folly, yoga and a penance-grove — the seer's prescription for his mother.
 
@@ -149,7 +149,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "'May-not-see thou of-this-lineage dreadful destruction thine-own'; 'thus' assenting, she having-entered spoke daughter-in-law-to…"
 
-**Word-by-word:** *mā drākṣīḥ tvaṃ kulasya asya ghoraṃ saṃkṣayam ātmanaḥ* (do not witness the terrible destruction of this your own lineage) · *tathā iti samanujñāya sā praviśya abravīt snuṣām* (assenting with "So be it," she entered within and spoke to her daughter-in-law)
+**Word-by-word:** मा (indecl. — do not) · द्राक्षीः (aor. 2 sg. of √dṛś — may you see; printed माद्राक्षीस्त्वं) · त्वम् (nom. sg. — you) · कुलस्य (gen. sg. n. — of the lineage) · अस्य (gen. sg. n. — this) · घोरम् (acc. sg. m. — terrible) · संक्षयम् (acc. sg. m. — destruction) · आत्मनः (gen. sg. n. — of your own) · तथा (indecl. — so) · इति (indecl. — thus) · समनुज्ञाय (gerund of sam-anu-√jñā — having assented) · सा (nom. sg. f. — she) · प्रविश्य (gerund of pra-√viś — having entered) · अब्रवीत् (imperf. 3 sg. of √brū — spoke) · स्नुषाम् (acc. sg. f. — daughter-in-law; printed त्रुषाम्)
 
 **Imagery, sound & craft:** *mā drākṣīḥ* — do not see: the prohibition of witnessing as mercy; Satyavatī's assent and inward turn to Ambikā.
 
@@ -165,7 +165,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "'O Ambikā, thy grandson's misrule-from indeed Bharatas, attendants-with, shall-perish, citizens too — thus to-us heard…'"
 
-**Word-by-word:** *ambike tava pautrasya durnayāt kila bhāratāḥ* (O Ambikā, through the wicked policy of your grandson, the Bharatas) · *sa-anubandhāḥ vinaṅkṣyanti paurāḥ ca eva iti naḥ śrutam* (together with their kinsmen and even the citizens shall perish—so I have heard)
+**Word-by-word:** अम्बिके (voc. sg. f. — O Ambikā) · तव (gen. sg. — your) · पौत्रस्य (gen. sg. m. — grandson's) · दुर्नयात् (abl. sg. m. — from the wicked policy) · किल (indecl. — indeed) · भारताः (nom. pl. m. — the Bharatas) · सानुबन्धाः (nom. pl. m. — with their kinsmen) · विनङ्क्ष्यन्ति (fut. 3 pl. of vi-√naś — shall perish; printed विनड्ुन्ति) · पौराः (nom. pl. m. — citizens) · च (indecl. — and) · एव (indecl. — also) · इति (indecl. — thus) · नः (gen. pl. — by us) · श्रुतम् (nom. sg. n. — heard)
 
 **Imagery, sound & craft:** The prophecy transmitted woman-to-woman: heard (*śrutam*) authority passed from Vyāsa through Satyavatī to Ambikā.
 
@@ -183,7 +183,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "'Then Kausalyā this distressed son-grief-tormented, forest-to having-taken, blessing to-thee, let-us-go if thou deemest…'"
 
-**Word-by-word:** *tat kausalyām imām ārtāṃ putra-śoka-abhipīḍitām* (therefore, taking this distressed Kausalyā, afflicted by grief for her son) · *vanaṃ ādāya bhadraṃ te gacchāvaḥ yadi manyase* (let us go to the forest—blessings upon you—if you deem it right)
+**Word-by-word:** तत् (indecl. — therefore) · कौसल्याम् (acc. sg. f. — Kausalyā) · इमाम् (acc. sg. f. — this) · आर्ताम् (acc. sg. f. — distressed) · पुत्रशोकाभिपीडिताम् (acc. sg. f. — afflicted by grief for her son: पुत्र + शोक + अभिपीडित) · वनम् (acc. sg. n. — forest) · आदाय (gerund of ā-√dā — taking) · भद्रम् (nom. sg. n. — blessing) · ते (gen. sg. — to you) · गच्छावः (imper. 1 dual of √gam — let us go) · यदि (indecl. — if) · मन्यसे (pres. 2 sg. of √man — you think)
 
 **Imagery, sound & craft:** The invitation phrased as option — if you deem it right — doom offered as choice, the forest as the queens' shared refuge.
 
@@ -199,7 +199,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Thus by-Ambikā addressed, Bhīṣma-to-having-taken-leave, well-vowed Satyavatī forest-to went daughters-in-law-two-with, O Bharata…"
 
-**Word-by-word:** *tathā iti uktā tu ambikayā bhīṣmam āmantraya suvratā* (answered "So be it" by Ambikā, the steadfastly vowed Satyavatī took leave of Bhīṣma) · *vanaṃ yayau satyavatī snuṣābhyāṃ saha bhārata* (departed to the forest together with her two daughters-in-law, O Bharata)
+**Word-by-word:** तथा (indecl. — so) · इति (indecl. — thus) · उक्ता (nom. sg. f. — addressed) · तु (indecl. — and) · अम्बिकया (instr. sg. f. — by Ambikā; printed त्वम्बिकया) · भीष्मम् (acc. sg. m. — Bhīṣma) · आमन्त्र्य (gerund of ā-√mantr — having taken leave; printed आमन्त्रय) · सुव्रता (nom. sg. f. — steadfast in vows) · वनम् (acc. sg. n. — forest) · ययौ (perf. 3 sg. of √yā — went) · सत्यवती (nom. sg. f. — Satyavatī) · स्नुषाभ्याम् (instr. dual f. — with the two daughters-in-law; printed ख्ुषाभ्यां) · सह (indecl. — together) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** Leave taken of the grandsire before the forest: the matriarch's formal farewell to the house she governed.
 
@@ -215,7 +215,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "They dreadful austerity having-practised, goddesses, O best-of-Bharatas; body having-cast, O great king, desired goal attained then…"
 
-**Word-by-word:** *tāḥ su-ghoraṃ tapaḥ taptvā devyaḥ bharata-sattama* (practicing most severe austerity, O best of Bharatas, those noble ladies) · *dehaṃ tyaktvā mahā-rāja gatim iṣṭāṃ yayuḥ tadā* (cast off their bodies, O great king, and attained their desired goal)
+**Word-by-word:** ताः (nom. pl. f. — those) · सुघोरम् (acc. sg. n. — very terrible) · तपः (acc. sg. n. — austerity) · तप्त्वा (gerund of √tap — having practised) · देव्यः (nom. pl. f. — noble ladies) · भरतसत्तम (voc. sg. m. — O best of the Bharatas) · देहम् (acc. sg. m. — body) · त्यक्त्वा (gerund of √tyaj — having cast off) · महाराज (voc. sg. m. — O great king) · गतिम् (acc. sg. f. — goal) · इष्टाम् (acc. sg. f. — desired) · ययुः (perf. 3 pl. of √yā — attained) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The queens' forest end told in one breath: austerity, body cast off, desired goal attained — the prophecy's exit completed.
 
@@ -231,7 +231,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** Vaiśaṃpāyana said: "Then having-obtained Veda-spoken sacraments, Pāṇḍavas then; grew-up enjoyments enjoying, father's-house-in…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *atha āptavantaḥ veda-uktān saṃskārān pāṇḍavāḥ tadā* (thereafter the Pāṇḍavas received all the sacraments enjoined by the Vedas) · *saṃvyavardhanta bhogān te bhuñjānāḥ pitṛ-veśmani* (grew up enjoying royal comforts in their father's palace)
+**Word-by-word:** अथ (indecl. — then) · आप्तवन्तः (nom. pl. m. perf. ptc. of āp — having received) · वेदोक्तान् (acc. pl. m. — declared by the Vedas: वेद + उक्त) · संस्कारान् (acc. pl. m. — sacraments) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · तदा (indecl. — then) · संव्यवर्धन्त (imperf. 3 pl. of sam-vi-√vṛdh — grew up) · भोगान् (acc. pl. m. — comforts) · ते (nom. pl. m. — they) · भुञ्जानाः (nom. pl. m. pres. ptc. of √bhuj — enjoying; printed भुञ्चानाः) · पितृवेश्मनि (loc. sg. n. — in their father's palace: पितृ + वेश्मन्)
 
 **Imagery, sound & craft:** Sacraments received, enjoyments enjoyed in the father's house: orphanhood normalized into palace routine.
 
@@ -247,7 +247,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Dhārtarāṣṭras-with together playing happily happily; boys'-games-in all, distinguished brilliance-by became…"
 
-**Word-by-word:** *dhārtarāṣṭraiḥ ca sahitāḥ krīḍantaḥ muditāḥ sukham* (playing happily and joyfully together with the sons of Dhṛtarāṣṭra) · *bāla-krīḍāsu sarvāsu viśiṣṭāḥ tejasā abhavan* (they stood out by their native brilliance in all boyhood games)
+**Word-by-word:** धार्तराष्ट्रैः (instr. pl. m. — with the sons of Dhṛtarāṣṭra; printed धार्तराष्ट्रै्च) · च (indecl. — and) · सहिताः (nom. pl. m. — together) · क्रीडन्तः (nom. pl. m. pres. ptc. of √krīḍ — playing) · मुदिताः (nom. pl. m. — joyful) · सुखम् (indecl. — happily) · बालक्रीडासु (loc. pl. f. — in boyish games) · सर्वासु (loc. pl. f. — all) · विशिष्टाः (nom. pl. m. — distinguished) · तेजसा (instr. sg. n. — by brilliance) · अभवन् (imperf. 3 pl. of √bhū — were)
 
 **Imagery, sound & craft:** Shared play before rivalry: Pāṇḍavas and Kauravas happily together, distinguished by brilliance in every game.
 
@@ -265,7 +265,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Speed-in, mark-snatching-in, eating-in, dust-kicking-in; Dhārtarāṣṭras Bhīmasena all he overwhelms…"
 
-**Word-by-word:** *jave lakṣya-abhiharaṇe bhojye pāṃsu-vikarṣaṇe* (in speed, in snatching the mark, in eating, and in kicking up dust) · *dhārtarāṣṭrān bhīmasenaḥ sarvān saḥ parimardati* (Bhīmasena completely overwhelmed all the sons of Dhṛtarāṣṭra)
+**Word-by-word:** जवे (loc. sg. m. — in speed) · लक्ष्याभिहरणे (loc. sg. n. — in snatching the target: लक्ष्य target + अभिहरण seizing) · भोज्ये (loc. sg. n. — in eating) · पांसुविकर्षणे (loc. sg. n. — in dragging up dust: पांसु dust + विकर्षण dragging) · धार्तराष्ट्रान् (acc. pl. m. — the sons of Dhṛtarāṣṭra) · भीमसेनः (nom. sg. m. — Bhīmasena) · सर्वान् (acc. pl. m. — all) · सः (nom. sg. m. — he) · परिमर्दति (pres. 3 sg. of pari-√mṛd — overwhelmed)
 
 **Imagery, sound & craft:** The fourfold arena — running, target-snatching, eating, dust-kicking: play as measuring-ground where Bhīma's supremacy is already total.
 
@@ -281,7 +281,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "From-joy playing those seizing, O king, hiding-when; heads-in grasping these joined-together Pāṇḍavas-with, boys'-games-in…"
 
-**Word-by-word:** *harṣāt prakrīḍamānān tān gṛhya rājan nilīyate* (in exuberant play, O king, catching them as they hid) · *śiraḥsu vinigṛhya etān yojayāmāsa pāṇḍavaiḥ* (he seized them by their heads and clashed them together in the boys' games)
+**Word-by-word:** हर्षात् (abl. sg. m. — from joy) · प्रक्रीडमानान् (acc. pl. m. pres. ptc. of pra-√krīḍ — playing; printed हर्षात्रक्रीडमानान्) · तान् (acc. pl. m. — them) · गृह्य (gerund of √grah — having seized) · राजन् (voc. sg. m. — O king) · निलीयते (pres. 3 sg. of ni-√lī — hides) · शिरःसु (loc. pl. n. — on the heads) · विनिगृह्य (gerund of vi-ni-√grah — having seized; printed विनिगृह्म) · एतान् (acc. pl. m. — these) · योजयामास (perf. 3 sg. of caus. √yuj — joined) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas)
 
 **Imagery, sound & craft:** Heads clashed like pots: play violence acquiring the era's first bruises, remembered later by the injured.
 
@@ -297,7 +297,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Hundred one-more those princes'-of great-spirited; one alone restrains without-great-trouble Vṛkodara…"
 
-**Word-by-word:** *śatam ekottaraṃ teṣāṃ kumārāṇāṃ mahā-ojasām* (all one hundred and one of those spirited princes) · *ekaḥ eva nigṛhṇāti na ati-kṛcchraḥ vṛkodaraḥ* (single-handedly and without great effort, Vṛkodara overpowered them)
+**Word-by-word:** शतम् (nom. sg. n. — hundred) · एकोत्तरम् (nom. sg. n. — one more: एक + उत्तर) · तेषाम् (gen. pl. m. — of those) · कुमाराणाम् (gen. pl. m. — princes) · महौजसाम् (gen. pl. m. — of great vigour) · एकः (nom. sg. m. — one) · एव (indecl. — alone) · निगृह्णाति (pres. 3 sg. of ni-√grah — overpowers; printed निगृह्माति) · न (indecl. — not) · अतिकृच्छ्रात् (abl. sg. n. — with great difficulty; printed नातिकृच्छ्रद्ध) · वृकोदरः (nom. sg. m. — Vṛkodara)
 
 **Imagery, sound & craft:** One hundred and one against one, effortlessly: the arithmetic of the coming war rehearsed in the nursery.
 
@@ -313,7 +313,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Hairs-by and seizing them down-having-struck force-by strong; dragged screaming-along ground-on back-knee-head-shouldered…"
 
-**Word-by-word:** *kaceṣu ca nigṛhya etān vinihatya balāt balī* (seizing them by the hair and hurling them down by force, the mighty youth) · *cakarṣa krośataḥ bhūmau pṛṣṭha-jānu-śiro-aṃsakān* (dragged them screaming along the ground, scraping their knees, heads, and shoulders)
+**Word-by-word:** कचेषु (loc. pl. m. — in the hair) · च (indecl. — and) · निगृह्य (gerund of ni-√grah — having seized; printed निगृह्ौ) · एतान् (acc. pl. m. — them; printed नान्) · विनिहत्य (gerund of vi-ni-√han — having struck down) · बलात् (abl. sg. n. — by force) · बली (nom. sg. m. — mighty; printed बलाद्धली) · चकर्ष (perf. 3 sg. of √kṛṣ — dragged) · क्रोशतः (acc. pl. m. pres. ptc. of √kruś — screaming) · भूमौ (loc. sg. f. — on the ground) · पृष्ठजानुशिरोंसकान् (acc. pl. m. — with backs, knees, heads and shoulders: पृष्ठ + जानु + शिरस् + अंसक; printed पृष्ठजानुशिरोंसकान्)
 
 **Imagery, sound & craft:** The dragging catalogue — backs, knees, heads, shoulders scraped along ground: play already writing its little war-crimes ledger.
 
@@ -329,7 +329,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "Ten boys water-in sporting arms-two-by having-clasped he; stayed in-water submerged, half-dead having-made released…"
 
-**Word-by-word:** *daśa bālān jale krīḍan bhujābhyāṃ parigṛhya saḥ* (sporting in the water, he would clasp ten boys at once in his two arms) · *āste sma salile magnaḥ mṛta-kalpān vimuñcati* (and stay submerged beneath the water, releasing them only when they were half-dead)
+**Word-by-word:** दश (num. — ten) · बालान् (acc. pl. m. — boys) · जले (loc. sg. n. — in the water; printed बालाञ्चले) · क्रीडन् (nom. sg. m. pres. ptc. of √krīḍ — sporting) · भुजाभ्याम् (instr. dual m. — with two arms) · परिगृह्य (gerund of pari-√grah — having clasped) · सः (nom. sg. m. — he) · आस्ते (pres. 3 sg. of √ās — stays) · स्म (indecl. — indeed) · सलिले (loc. sg. n. — in the water) · मग्नः (nom. sg. m. — submerged; printed मग्नरो) · मृतकल्पान् (acc. pl. m. — almost dead: मृत dead + कल्प almost) · विमुञ्चति (pres. 3 sg. of vi-√muc — releases)
 
 **Imagery, sound & craft:** The underwater hold: ten boys clasped, submerged past struggling, released half-dead — play rehearsing drowning.
 

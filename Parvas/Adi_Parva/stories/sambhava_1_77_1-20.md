@@ -20,7 +20,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Under that star-junction, the waxing moon in a blessed mansion, the sovereign king rejoiced together with Śarmiṣṭhā.
 
-**Word-by-word:** *tasmin nakṣatra-saṃyoge śukne puṇya-kṣaga-indunā* (under that conjunction of stars, the bright [moon], the moon gone to a blessed mansion) · *sa rājā mumude samrāṭ tayā śarmiṣṭhayā saha* (that king, the sovereign, rejoiced together with Śarmiṣṭhā).
+**Word-by-word:** तस्मिन् (loc. sg. m. — in that) · नक्षत्रसंयोगे (loc. sg. m. — in the conjunction of stars: नक्षत्र + संयोग) · शुक्ने (printed; read शुक्ले — bright) · पुण्यक्षगेन्दुना (printed; corrupt — with an auspicious ...?) · सः (nom. sg. m. — he) · राजा (nom. sg. m. — king) · मुमुदे (perf. 3 sg. of √mud — rejoiced) · सम्राट् (nom. sg. m. — emperor) · तया (instr. sg. f. — with her) · शर्मिष्ठया (instr. sg. f. — Śarmiṣṭhā) · सह (indecl. — together)
 
 **Imagery, sound & craft:** *Nakṣatra-saṃyoga* and *puṇya-kṣaga-indu* open with astral blessing: the adhyāya of anger begins under the most auspicious sky the text can cite.
 
@@ -34,7 +34,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** [He reflected:] Śarmiṣṭhā has become my bride like Śrī close at hand for my subjects; Devayānī has become to me like a fierce-formed serpent.
 
-**Word-by-word:** *prajānāṃ śrīr iva abhyāśe śarmiṣṭhā hy abhavad vadhūḥ* (like Śrī close at hand for the subjects, Śarmiṣṭhā indeed became a bride) · *pannagī iva ugra-rūpā vai devayānī mama api abhūt* (like a serpent, fierce-formed indeed, Devayānī also became mine).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śrī* against *pannagī*: fortune-goddess at hand against serpent — the king's inner household re-sorted by image into auspicious and venomous.
 
@@ -48,7 +48,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** As rain-cloud to crops, as nectar to the gods, so Vṛṣaparvan's daughter Śarmiṣṭhā has become for me. Knowing thus in his mind, he avoided Devayānī.
 
-**Word-by-word:** *parjanya iva sasyānāṃ devānām amṛtaṃ yathā* (as rain-cloud for crops, as nectar for the gods) · *tadvad mama api saṃbhūtā śarmiṣṭhā vārṣaparvaṇī* (even so, for me too she has become, Śarmiṣṭhā, Vṛṣaparvan's daughter) · *ity evaṃ manasā jñātvā devayānīm avarjayat* (knowing thus in his mind, he kept away from Devayānī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two similes of nourishment — rain for fields, nectar for gods — make Śarmiṣṭhā sustenance at two altitudes of life.
 
@@ -64,7 +64,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Having heard a son was born, sweet-smiling Devayānī, grief-stricken, brooded concerning Śarmiṣṭhā, O Bhārata.
 
-**Word-by-word:** *śrutvā kumāraṃ jātaṃ tu devayānī śuci-smitā* (having heard a son born, sweet-smiling Devayānī) · *cintayām āsa duḥkha-ārtā śarmiṣṭhāṃ prati bhārata* (grief-stricken, she reflected regarding Śarmiṣṭhā, O Bhārata).
+**Word-by-word:** श्रुत्वा (gerund of √śru — having heard) · कुमारम् (acc. sg. m. — child) · जातम् (acc. sg. m. — born) · तु (indecl. — but) · देवयानी (nom. sg. f. — Devayānī) · शुचिस्मिता (nom. sg. f. — of pure smile) · चिन्तयामास (perf. 3 sg. of √cint — thought) · दुःखार्ता (nom. sg. f. — afflicted by sorrow: दुःख + आर्त) · शर्मिष्ठाम् (acc. sg. f. — Śarmiṣṭhā) · प्रति (indecl. — regarding) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** *Śuci-smitā*, "sweet-smiling," survives into the grief sentence: the epithet and the *duḥkha* collide in one line.
 
@@ -78,7 +78,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** And having approached Śarmiṣṭhā, Devayānī spoke this.
 
-**Word-by-word:** *abhigamya ca śarmiṣṭhāṃ devayāny abravīd idam* (having approached Śarmiṣṭhā, Devayānī spoke this).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A single-line verse of approach: the queen crosses the grove-quarter's threshold to speak.
 
@@ -92,7 +92,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** What is this sin, fair-browed one, committed by you through greed for desire?
 
-**Word-by-word:** *kim idaṃ vṛjinaṃ subhru kṛtaṃ vai kāma-lubdhayā* (what is this sin, O fair-browed one, committed indeed by [you] greedy for desire).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kāma-lubdhayā*, "by [one] greedy for desire," names motive before fact: the charge is lust, the sin merely its evidence.
 
@@ -108,7 +108,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Some righteous sage, Veda-master, came as a guest; that boon-giver I begged for a desire joined with *dharma*.
 
-**Word-by-word:** *ṛṣir abhyāgataḥ kaścid dharmātmā veda-pāragaḥ* (a certain sage, righteous-souled, master of the Vedas, came as a guest) · *saḥ mayā varadaḥ kāmaṃ yācito dharma-saṃhitam* (that boon-giver was begged by me for a desire together with *dharma*).
+**Word-by-word:** ऋषिः (nom. sg. m. — sage) · अभ्यागतः (nom. sg. m. — arrived) · कश्चित् (nom. sg. m. — some) · धर्मात्मा (nom. sg. m. — virtuous soul; printed ध्मात्मा) · वेदपारगः (nom. sg. m. — one who has crossed the Vedas: वेद + पारग) · सः (nom. sg. m. — he) · मया (instr. sg. — by me) · वरदः (nom. sg. m. — boon-giver) · कामम् (acc. sg. m. — desire) · याचितः (nom. sg. m. — asked) · धर्मसंहितम् (acc. sg. m. — consistent with dharma: धर्म + संहित)
 
 **Imagery, sound & craft:** *Abhyāgata*, "come hither as guest," borrows the sanctity of hospitality: the father is re-costumed as a visiting *ṛṣi*.
 
@@ -122,7 +122,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** For offspring's sake he was chosen by me, O sweet-smiling one. I do not practise desire unrighteously, O bright-smiling lady. From that sage is my child — this truth I tell you.
 
-**Word-by-word:** *apatya-arthe saḥ tu mayā vṛto vai cāru-hāsini* (for offspring's sake he was chosen by me indeed, O sweet-smiling one) · *na ahaṃ anyāyataḥ kāmam ācarāmi śuci-smite* (I do not practise desire unrighteously, O bright-smiling lady) · *tasmād ṛṣer mama apatyam iti satyaṃ bravīmi te* (from that sage [comes] my child — thus the truth I tell you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vṛtaḥ*, "chosen," reuses the self-choice verb of 1.76.14: the fiction keeps the true grammar of her act and changes only the chooser's identity.
 
@@ -138,7 +138,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Good, timid one, if it is so. Is that twice-born known [to you]? I wish to know that twice-born by lineage, name, and family.
 
-**Word-by-word:** *śobhanaṃ bhīru yadi evam atha saḥ jñāyate dvijaḥ* (good, O timid one, if it is so — is that twice-born known?) · *gotra-nāma-abhijanato vettum icchāmi taṃ dvijam* (by lineage, name, and family I wish to know that twice-born).
+**Word-by-word:** शोभनम् (indecl. — good) · भीरु (voc. sg. f. — O timid one) · यदि (indecl. — if) · एवम् (indecl. — thus) · अथ (indecl. — then) · सः (nom. sg. m. — he) · ज्ञायते (pres. pass. 3 sg. of √jñā — is known) · द्विजः (nom. sg. m. — twice-born) · गोत्रनामाभिजनतः (abl. — by clan, name and lineage: गोत्र + नाम + अभिजन + तस्) · वेत्तुम् (inf. of √vid — to know) · इच्छामि (pres. 1 sg. of √iṣ — I wish) · तम् (acc. sg. m. — him) · द्विजम् (acc. sg. m. — twice-born)
 
 **Imagery, sound & craft:** *Gotra-nāma-abhijana* — the triple identity-check of the guest-world: clan, name, birth. The lie is asked for paperwork.
 
@@ -152,7 +152,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Blazing with austerity and splendour like the sun — having seen him, I had no power to question him, O bright-smiling lady.
 
-**Word-by-word:** *tapasā tejasā ca eva dīpyamānaṃ yathā ravim* (blazing with austerity and splendour, like the sun) · *taṃ dṛṣṭvā mama sampraṣṭuṃ śaktir nāsīt śuci-smite* (having seen him, for me to question [him] there was no power, O bright-smiling lady).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yathā ravim*, "like the sun": splendour is made an excuse for silence — one does not cross-examine the sun.
 
@@ -166,7 +166,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Devayānī said: if this is so, Śarmiṣṭhā, no anger exists in me — if your child was obtained from an elder and foremost twice-born.
 
-**Word-by-word:** *devayāny uvāca yadi etad evaṃ śarmiṣṭhe na manyur vidyate mama* (Devayānī said: if this is so, Śarmiṣṭhā, no anger is found in me) · *apatyaṃ yadi te labdhaṃ jyeṣṭhāc chreṣṭhāc ca vai dvijāt* (if your child was obtained from an elder and foremost twice-born, indeed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Na manyuḥ* — "no anger": the adhyāya's title-word is withheld, conditionally. The anger is deferred, not discharged.
 
@@ -180,7 +180,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Having thus spoken to each other and laughed together in private, Bhārgavī went to her palace, having understood it as truth.
 
-**Word-by-word:** *anyonyaṃ evam uktvā tu samprahasya ca te mithaḥ* (having thus spoken to each other, and laughed together in private) · *jagāma bhārgavī veśma tathyam ity avajagmuṣī* (Bhārgavī went to [her] palace, having understood [it] as true).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃprahasya mithaḥ* — shared laughter seals the tale: the two women exit the interrogation as conspirators in a story.
 
@@ -196,7 +196,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Yayāti the king begot two sons on Devayānī — Yadu and Turvasu, like a second Śakra and Viṣṇu.
 
-**Word-by-word:** *yayātir devayānyāṃ tu putrau ajanayat nṛpaḥ* (Yayāti the king begot two sons on Devayānī) · *yaduṃ ca turvasuṃ ca eva śakra-viṣṇū iva aparau* (Yadu and Turvasu indeed, like a second Indra and Viṣṇu).
+**Word-by-word:** ययातिः (nom. sg. m. — Yayāti) · देवयान्याम् (loc. sg. f. — in Devayānī) · तु (indecl. — but) · पुत्रौ (acc. dual m. — two sons) · अजनयत् (imperf. 3 sg. of caus. √jan — begot; printed अजनयन्) · नृपः (nom. sg. m. — king; printed नूपः) · यदुम् (acc. sg. m. — Yadu) · च (indecl. — and) · तुर्वसुम् (acc. sg. m. — Turvasu) · च (indecl. — and) · एव (indecl. — indeed) · शक्रविष्णू (nom. dual m. — Śakra and Viṣṇu) · इव (indecl. — like) · अपरौ (nom. dual m. — the other two)
 
 **Imagery, sound & craft:** *Śakra-viṣṇū iva aparau* — a second Indra and a second Viṣṇu: the lawful sons enter with divine doubles, mirroring 1.76.44's god-radiant son.
 
@@ -210,7 +210,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** At that time, however, the royal sage Yayāti, lord of the earth, [prepared] intoxicating liquor joined with *mādhvīka* juice, revelry-heightening…
 
-**Word-by-word:** *tasmin kāle tu rājṛṣir yayātiḥ pṛthivī-patiḥ* (at that time, however, the royal sage Yayāti, lord of the earth) · *mādhvīka-rasa-saṃyuktāṃ madirāṃ mada-vardhanīm* (intoxicating liquor joined with *mādhvīka* juice, heightening intoxication).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sentence suspends across the verse break — *madirāṃ*, "liquor," waits for its verb in verse 15: the syntax itself pours slowly.
 
@@ -224,7 +224,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** He gave Śukra's daughter the reddish-tawny [liquor] to drink; drinking and drinking the liquor, Devayānī lost her senses.
 
-**Word-by-word:** *pāyayām āsa śukrasya tanayāṃ rakta-piṅgalām* (he caused to drink Śukra's daughter, reddish-tawny) · *pītvā pītvā ca madirāṃ devayānī mumoha sā* (drinking and drinking the liquor, Devayānī lost her senses).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pītvā pītvā*, "drinking, drinking," doubles the verb as the cup returns: repetition enacts the redoubling of intoxication.
 
@@ -240,7 +240,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Weeping, singing, and dancing again and again, babbling much, the queen spoke this to the king.
 
-**Word-by-word:** *rudatī gāyamānā ca nṛtyantī ca muhur muhuḥ* (weeping, singing, and dancing again and again) · *bahu pralapatī devī rājānam idam abravīt* (babbling much, the queen spoke this to the king).
+**Word-by-word:** रुदती (nom. sg. f. pres. ptc. of √rud — weeping) · गायमाना (nom. sg. f. pres. ptc. of √gai — singing) · च (indecl. — and) · नृत्यन्ती (nom. sg. f. pres. ptc. of √nṛt — dancing) · च (indecl. — and) · मुहुर्मुहुः (indecl. — again and again) · बहु (indecl. — much) · प्रलपती (nom. sg. f. pres. ptc. of pra-√lap — prattling) · देवी (nom. sg. f. — goddess) · राजानम् (acc. sg. m. — king) · इदम् (nom. sg. n. — this) · अब्रवीत् (imperf. 3 sg. of √brū — said)
 
 **Imagery, sound & craft:** Three present participles — weeping, singing, dancing — spin the queen in a triple motion before a word is quoted: the body speaks first.
 
@@ -254,7 +254,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Your form and dress are king-like — why have you come here? On what business have you reached this uninhabited dense forest?
 
-**Word-by-word:** *rājavad rūpa-veṣau te kimarthaṃ tvam ihāgataḥ* (your form and attire are king-like — why have you come here?) · *kena kāryeṇa samprāpto nirjanaṃ gahanaṃ vanam* (on what errand have you arrived at this uninhabited, dense forest?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The drunken queen re-stages the grove: a king in royal dress, a dense empty forest — she names the tryst-scene in his presence.
 
@@ -268,7 +268,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** O best of twice-born, Yayāti foremost of kings is fierce to behold; therefore flee from here, O twice-born, if you wish your own welfare.
 
-**Word-by-word:** *dvija-śreṣṭha nṛpa-śreṣṭho yayātiś ca ugra-darśanaḥ* (O best of twice-born, Yayāti, foremost of kings, is fierce to behold) · *tasmād itaḥ palāyasva hitam icchasi ced dvija* (therefore flee from here, O twice-born, if you wish your own welfare).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** She casts her husband as the offstage danger and the "twice-born" guest as the fugitive: the sage-fiction is acted out in warning.
 
@@ -284,7 +284,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Devayānī babbling thus, the son of Nahuṣa rebuked her with harsh words as unworthy and evil-promoting.
 
-**Word-by-word:** *ity evaṃ pralapatīṃ tāṃ devayānīṃ tu nāhuṣaḥ* (thus babbling, that Devayānī, however, the son of Nahuṣa) · *bhartsayām āsa vacanair anhāṃ pāpa-vardhanīm* (rebuked with words, [her] unworthy, promoter of evil).
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — so) · प्रलपन्तीम् (acc. sg. f. pres. ptc. of pra-√lap — prattling) · ताम् (acc. sg. f. — her) · देवयानीम् (acc. sg. f. — Devayānī) · तु (indecl. — but) · नाहुषः (nom. sg. m. — son of Nahuṣa) · भर्त्सयामास (perf. 3 sg. of √bharts — rebuked) · वचनैः (instr. pl. n. — with words) · अनर्हाम् (acc. sg. f. — unworthy; printed अन्हां) · पापवर्धनीम् (acc. sg. f. — increaser of sin: पाप + वर्धनी)
 
 **Imagery, sound & craft:** *Pāpa-vardhanīm*, "promoter of evil," answers her warning with moral branding: the king defends the scene by condemning the speaker.
 
@@ -298,7 +298,7 @@ Vaiśampāyana opens the adhyāya — whose heading names Devayānī's anger and
 
 **What happens:** Then eunuch chamberlains, mutes, maimed, aged, and lame — for Devayānī's guarding and keeping he instructed them.
 
-**Word-by-word:** *tato varṣavarān mūkān vyaṅgān vṛddhāṃś ca paṅgukān* (then eunuch chamberlains, mutes, the maimed, the aged, and the lame) · *rakṣaṇe devayānyāḥ saḥ poṣaṇe ca śaśāsa tān* (for Devayānī's guarding and for [her] keeping, he instructed them).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The catalogue of the speechless and impaired — eunuchs, mutes, maimed, aged, lame — is a guard chosen for inability to carry tales.
 

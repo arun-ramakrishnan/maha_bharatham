@@ -20,7 +20,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "The moment it was spoken, having slain me and ground me to paste, the Dānavas, having given [me] to wolves, went happily to their own homes."
 
-**Word-by-word:** *ity uktamātre māṃ hatvā peṣīkṛtvā tu dānavāḥ* ("thus" merely spoken — having slain me, having ground-to-paste, the Dānavas) · *dattvā śālā-vṛkebhyas tu sukhaṃ jagmuḥ svam ālayam* (having given to wolves, happily went to their own abode).
+**Word-by-word:** इति (indecl. — thus) · उक्तमात्रे (loc. sg. n. — as soon as said: उक्त + मात्र) · माम् (acc. sg. — me) · हत्वा (gerund of √han — having killed) · पेषीकृत्वा (gerund — having reduced to paste: पेषी + कृत्वा) · तु (indecl. — but) · दानवाः (nom. pl. m. — Dānavas) · दत्त्वा (gerund of √dā — having given) · शालावृकेभ्यः (dat. pl. m. — to the Śālāvṛkas; printed शालावृकेभ्यस्) · तु (indecl. — but) · सुखम् (indecl. — happily) · जग्मुः (perf. 3 pl. of √gam — went) · स्वमालयम् (acc. sg. m. — their own dwelling: स्व + आलय)
 
 **Imagery, sound & craft:** *Uktamātre* — at the mere speaking: naming himself is the fatal act in his own telling.
 
@@ -34,7 +34,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "Summoned by the lore by great-souled Bhārgava, O blessed one, here to your presence I have come, somehow having regained life."
 
-**Word-by-word:** *āhūto vidyayā bhadre bhārgaveṇa mahātmanā* (summoned by the lore, O blessed one, by great-souled Bhārgava) · *tvatsamīpam ihāyātaḥ kathaṃcit prāpta-jīvitaḥ* (to your presence here come, somehow having attained life).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Kathaṃcit" — somehow — is the whole miracle compressed into an adverb.
 
@@ -48,7 +48,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "I was slain" — thus he told, questioned by the brāhmaṇa maiden. He again, told by Devayānī, "Bring me flowers, O twice-born —"
 
-**Word-by-word:** *hato 'ham iti cācakhyau pṛṣṭo brāhmaṇakanyayā* ("slain [am] I" — thus he declared, asked by the brāhmaṇa maiden) · *sa punar devayānyoktaḥ puṣpāṇy āhara me dvija* (he again, by Devayānī told, "bring flowers for me, O twice-born" — cell prints *द्धिज*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The narrator's voice takes over mid-story — the cover story becomes reportage, and the second errand is set.
 
@@ -62,7 +62,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** The brāhmaṇa Kaca went to the forest, and the Dānavas saw him; again having ground him to paste, they mixed [him] into ocean-water.
 
-**Word-by-word:** *vanaṃ yayau kaco vipro dadṛśur dānavāś ca tam* (to the forest went the brāhmaṇa Kaca, and the Dānavas saw him) · *punas taṃ peṣayitvā tu samudrāmbhasi miśrayan* (again him having ground to paste, into ocean-water mixed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Disposal escalates: wolves failed; the sea is chosen to scatter beyond recalling.
 
@@ -76,7 +76,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** Long gone, again the maiden reported him to her father; summoned again by the lore, the guru-born [Bṛhaspati's son] returned and reported that event as it was.
 
-**Word-by-word:** *ciraṃ gataṃ punaḥ kanyā pitre taṃ saṃnyavedayat* (long delayed again, the maiden reported him to her father) · *vipreṇa punar āhūto vidyayā guru-dehajaḥ* (by the brāhmaṇa again summoned by the lore, the guru-body-born) · *punar āvṛtya tad vṛttaṃ nyavedayat tad yathā* (again having returned, that event he reported as it was).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line cell — the verse itself lengthens to carry two returns in one.
 
@@ -92,7 +92,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** Then a third time having slain him, having burned and made into powder, the asuras gave [him] in wine to the brāhmaṇa himself.
 
-**Word-by-word:** *tataḥ tṛtīyaṃ hatvā taṃ dagdhvā kṛtvā ca cūrṇaśaḥ* (then a third time having slain him, having burned, and having made into powder) · *prāyacchan brāhmaṇāyaiva surāyām asurās tathā* (gave to the brāhmaṇa himself in wine, the asuras thus).
+**Word-by-word:** ततः (indecl. — then) · तृतीयम् (acc. sg. m. — for the third time) · हत्वा (gerund of √han — having killed) · तम् (acc. sg. m. — him) · दग्ध्वा (gerund of √dah — having burned) · कृत्वा (gerund of √kṛ — having made) · च (indecl. — and) · चूर्णशः (indecl. — into powder) · प्रायच्छन् (imperf. 3 pl. of pra-√yam — gave) · ब्राह्मणाय (dat. sg. m. — to the Brahmin; printed राह्मणाय) · एव (indecl. — indeed) · सुरायाम् (loc. sg. f. — in liquor) · असुराः (nom. pl. m. — Asuras) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The escalation completes: paste, sea, ash — and delivery to the victim's own teacher's cup.
 
@@ -106,7 +106,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** Bhṛgu's bull drank Kaca's ash together with wine; at evening-time herderless the kine came together.
 
-**Word-by-word:** *apibat surayā sārdhaṃ kaca-bhasma bhṛgūdvahaḥ* (drank with wine Kaca's ash, the Bhṛgu-bull — cell prints *भूगृद्धहः* for भृगूद्वहः) · *sā sāyantana-velāyām agopā gāḥ samāgatāḥ* (that, at dusk-time, herderless the kine arrived).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sage who revives the dead unknowingly drinks him — the lore's master becomes its vessel.
 
@@ -120,7 +120,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** Devayānī, foreboding, seeing [her] father, spoke: "The flower-bringer, the errand-doer Kaca, father, is not seen!"
 
-**Word-by-word:** *devayānī śaṅkamānā dṛṣṭvā pitaram abravīt* (Devayānī, fearing, having seen her father, spoke) · *puṣpāhāraḥ preṣaṇa-kṛt kacas tāta na dṛśyate* (flower-bringing, errand-doing Kaca, father, is not seen).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** She catalogues him by functions — flower-bringer, errand-doer — the boy reduced to his chores in her alarm.
 
@@ -134,7 +134,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "Clearly slain or dead Kaca must be, father. Without him I shall not live — this truth I tell you."
 
-**Word-by-word:** *vyaktaṃ hato mṛto vāpi kacas tāta bhaviṣyati* (clearly slain or dead Kaca, father, shall be) · *taṃ vinā na ca jīveyaṃ kacaṃ satyaṃ bravīmi te* (without him I shall not live — Kaca — truth I tell you; cell has *कचं* after जीवेयं).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The oath repeats word for word — the second telling is a formula, binding harder for being repeated.
 
@@ -150,7 +150,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** Kāvya, hearing his daughter's words, by mantra summoned Kaca — supposing him outside, not knowing Kaca in his own belly, O king.
 
-**Word-by-word:** *śrutvā putrī-vacaḥ kāvyo mantreṇāhvayavān kacam* (having heard his daughter's word, Kāvya by mantra summoned Kaca) · *jñātvā bahiṣṭham ajñātvā sva-kukṣisthaṃ kacaṃ nṛpa* (supposing [him] outside, not knowing Kaca standing in his own belly, O king).
+**Word-by-word:** श्रुत्वा (gerund of √śru — having heard) · पुत्रीवचः (acc. sg. n. — daughter's words: पुत्री + वचस्) · काव्यः (nom. sg. m. — Kāvya) · मन्त्रेण (instr. sg. m. — with a mantra) · आहूतवान् (nom. sg. m. — summoned) · कचम् (acc. sg. m. — Kaca) · ज्ञात्वा (gerund of √jñā — having known) · बहिष्ठम् (acc. sg. m. — outside) · अज्ञात्वा (gerund of √jñā — not knowing) · स्वकुक्षिस्थम् (acc. sg. m. — situated in his own belly: स्व + कुक्षि + स्थ) · कचम् (acc. sg. m. — Kaca) · नृप (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** The summons presumes exteriority — the lore calls across distance, not inward.
 
@@ -164,7 +164,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "Bṛhaspati's son, daughter, Kaca is gone to the dead's path; by lore revived even thus, he is slain — what shall we do?"
 
-**Word-by-word:** *bṛhaspateḥ sutaḥ putri kacaḥ preta-gatiṃ gataḥ* (Bṛhaspati's son, daughter, Kaca gone to the departed's path) · *vidyayā jīvito 'py evaṃ hanyate karavāma kim* (by lore revived even thus, he is slain — what shall we do?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The great necromancer asks *karavāma kim* — what can we do — the lore's limit confessed.
 
@@ -178,7 +178,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "Grieve not thus, weep not, Devayānī. One like you does not mourn for a mortal — you, before whom the Veda and brāhmaṇas, the gods with Indra, the Vasus and the two Aśvins —"
 
-**Word-by-word:** *māivaṃ śuco mā ruda devayāni* (do not thus grieve, do not weep, Devayānī) · *na tvādṛśī martyam anu praśocate* (not one like you mourns after a mortal) · *yasyās tava brahma ca brāhmaṇāś ca sendrā devā vasavo 'thāśvinau ca* (of you, to whom the Veda and the brāhmaṇas, the gods with Indra, the Vasus and the Aśvins).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The consolation is a prestige-list: the whole sacred order bows in her household.
 
@@ -192,7 +192,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "And the gods' foes and the whole world bow in attendance through [my] power. Impossible [is] this twice-born to keep alive: revived, he is slain again indeed."
 
-**Word-by-word:** *suradviṣaś caiva jagac ca sarvam upasthāne sannamanti prabhāvāt* (and the god-foes and the whole world bow in attendance through power — cell prints *सुरद्धिषश्चैव*) · *aśakyo 'sau jīvayituṃ dvijātiḥ saṃjīvito vadhyate caiva bhūyaḥ* (impossible that twice-born to keep alive; revived, he is slain again indeed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bhūyaḥ* — again and again — the revivals named as a treadmill.
 
@@ -208,7 +208,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "Whose grandfather [is] venerable Aṅgiras, and father too Bṛhaspati, a tapas-treasure — the sage's son him, or grandson — how should I not grieve, how not weep?"
 
-**Word-by-word:** *yasyāṅgirā vṛddhatamaḥ pitāmaḥo* (whose grandfather, the most aged, [is] Aṅgiras) · *bṛhaspatiś cāpi pitā tapo-nidhiḥ* (and Bṛhaspati too [his] father, a treasury of austerity) · *ṛṣeḥ putraṃ tam atho vāpi pautraṃ kathaṃ na śoceyam ahaṃ na rudyām* (that son of the sage, or grandson — how should I not grieve? how not weep?).
+**Word-by-word:** यस्य (gen. sg. m. — whose) · अङ्गिराः (nom. sg. m. — Aṅgiras) · वृद्धतमः (nom. sg. m. — most aged) · पितामहः (nom. sg. m. — grandfather) · बृहस्पतिः (nom. sg. m. — Bṛhaspati) · च (indecl. — and) · अपि (indecl. — also) · पिता (nom. sg. m. — father) · तपोनिधिः (nom. sg. m. — treasure of austerity: तपस् + निधि) · ऋषेः (gen. sg. m. — of the sage) · पुत्रम् (acc. sg. m. — son) · तम् (acc. sg. m. — him) · अथो (indecl. — and now) · वा (indecl. — or) · अपि (indecl. — also) · पौत्रम् (acc. sg. m. — grandson) · कथम् (indecl. — how) · न (indecl. — not) · शोचेयम् (opt. 1 sg. of √śuc — should I mourn) · अहम् (nom. sg. — I) · न (indecl. — not) · रुद्याम् (opt. 1 sg. of √rud — should I weep)
 
 **Imagery, sound & craft:** She answers prestige with pedigree — the same register, reversed polarity.
 
@@ -222,7 +222,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "A brahmacārin he, and tapas-rich, ever risen, skilled in his duties. Kaca's path I shall take; I shall not eat: dear to me, father, is handsome Kaca!"
 
-**Word-by-word:** *sa brahmacārī ca tapo-dhanaś ca* (a brahmacārin he, and austerity-wealthy) · *sadotthitaḥ karmasu caiva dakṣaḥ* (ever risen, and skilled in works) · *kacasya mārgaṃ pratipatsye na bhokṣye* (Kaca's path I shall follow; I shall not eat) · *priyo hi me tāta kaco 'bhirūpaḥ* (dear indeed to me, father, is handsome Kaca).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The threat is a hunger-strike — *na bhokṣye* — the household's strongest weapon.
 
@@ -236,7 +236,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "Undoubtedly the asuras hate me, who slay my blameless disciple; fierce, they wish to make me a non-brāhmaṇa, as now set forth by the Dānavas. May there be an end here to this sin: whom would brahmahatyā not burn, even Indra?"
 
-**Word-by-word:** *asaṃśayaṃ mām asurā dviṣanti ye me śiṣyaṃ nāgasaṃ sūdayanti* (undoubtedly me the asuras hate, who slay my disciple, the sinless) · *abrāhmaṇaṃ kartum icchanti raudrās te māṃ yathā prastutaṃ dānavaiḥ* (to make [me] a non-brāhmaṇa they wish, the fierce ones, me, as now undertaken by the Dānavas) · *apy asya pāpasya bhaved ihāntaḥ kaṃ brahmahatyā na dahed apīndram* (may there be an end here of this sin: whom would brāhmaṇa-murder not burn, even Indra?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A triṣṭubh blaze: the murder reframed as an attack on Śukra's own brāhmaṇahood — the asuras are unmaking him by making him a brahmin-killer.
 
@@ -252,7 +252,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** Urged on by Devayānī, the great sage again called Kaca, Bṛhaspati's son, with indignation indeed.
 
-**Word-by-word:** *saṃcodito devayānyā maharṣiḥ punar āhvayat* (urged by Devayānī, the great seer again called) · *saṃrambheṇaiva kāvyo hi bṛhaspati-sutaṃ kacam* (with vehemence indeed, Kāvya, Bṛhaspati's son Kaca).
+**Word-by-word:** संचोदितः (nom. sg. m. — urged) · देवयान्या (instr. sg. f. — by Devayānī) · महर्षिः (nom. sg. m. — great sage) · पुनः (indecl. — again) · आह्वयत् (imperf. 3 sg. of ā-√hve — summoned) · संरम्भेण (instr. sg. m. — with agitation) · एव (indecl. — indeed) · काव्यः (nom. sg. m. — Kāvya) · हि (indecl. — for) · बृहस्पतिसुतम् (acc. sg. m. — son of Bṛhaspati) · कचम् (acc. sg. m. — Kaca)
 
 **Imagery, sound & craft:** *Saṃrambheṇa* — with wrath — the call is now an assault.
 
@@ -266,7 +266,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** Kaca too, O king, that great-natured one, lore-powered, mind-regained, great-souled, fearful of his guru, by the lore summoned, softly a word in the belly spoke.
 
-**Word-by-word:** *kaco 'pi rājan sa mahānubhāvo vidyā-balāl labdha-matiḥ mahātmā* (Kaca too, O king, that greatly-endowed one, by lore-power having regained mind, great-souled) · *guror hi bhīto vidyayā copahūtaḥ* (of the guru indeed fearful, by the lore summoned) · *śanair vākyajāṭhare vyājahāra* (softly a word in the belly uttered — cell prints *वाक्यं जठरे*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śanaiḥ* — softly — the epic's loudest miracle arrives as a whisper from a stomach.
 
@@ -280,7 +280,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** "Be gracious to me, revered one; Kaca am I, I salute [you]. As a deeply cherished son, so regard me, you."
 
-**Word-by-word:** *prasīda bhagavan mahyaṃ kaco 'ham abhivādaye* (be gracious to me, revered one; Kaca [am] I; I salute) · *yathā bahumataḥ putras tathā manyatu māṃ bhavān* (as a much-honoured son, so regard me, you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The salutation is textbook courtly — spoken from inside the guru.
 
@@ -294,7 +294,7 @@ Kaca completes the cover story: the moment he spoke his name, the Dānavas slew 
 
 **What happens:** To him he spoke: "By what path brought here do you stand in my belly? Speak, brāhmaṇa! This instant indeed, the asuras having destroyed, I go to the gods today, brāhmaṇa!"
 
-**Word-by-word:** *tam abravīt kena pathopanitastvaṃ codare tiṣṭhasi brūhi vipra* (to him he spoke: by what path brought here do you stand in [my] belly? speak, brāhmaṇa) · *asmin muhūrte hy asurān vināśya gacchāmi devān aham adya vipra* (this instant indeed the asuras having destroyed, I go to the gods today, brāhmaṇa).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Śukra's outrage flips instantly to defection-threat: he will change sides over one stomach.
 

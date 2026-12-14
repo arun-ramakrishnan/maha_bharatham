@@ -20,7 +20,7 @@ Janamejaya asks: by what act of Dharma was the curse incurred, and by whose curs
 
 **What happens:** kim (what) · kṛtam (done) · karma (act) · dharmeṇa (by Dharma) · yena (by which) · śāpam (curse) · upeyivān (incurred) · kasya śāpāt (by whose curse) · ca (and) · brahmarṣiḥ (Brahmarṣi) · śūdrayonau (in Śūdra womb) · ajāyata (was born)
 
-**Word-by-word:** kiṃ kṛtaṃ karma dharmeṇa (what act done by Dharma) · yena śāpam upeyivān (by which he incurred curse) · kasya śāpāc ca brahmarṣeḥ (and by whose curse the Brahmarṣi) · śūdrayonāv ajāyata (was born in Śūdra womb)
+**Word-by-word:** किम् (indecl. — what) · कृतम् (nom. sg. n. — done) · कर्म (nom. sg. n. — deed) · धर्मेण (instr. sg. m. — by Dharma) · येन (instr. sg. n. — by which) · शापम् (acc. sg. m. — curse) · उपेयिवान् (nom. sg. m. perf. ptc. of upa-√i — incurred) · कस्य (gen. sg. m. — whose) · शापात् (abl. sg. m. — from the curse) · च (indecl. — and) · ब्रह्मर्षेः (gen. sg. m. — of the brahmarṣi; printed ब्रह्मरषेः) · शूद्रयोनौ (loc. sg. f. — in a śūdra womb) · अजायत (imperf. 3 sg. pass. of √jan — was born)
 
 > किं कृतं कर्म धर्मेण येन शापमुपेयिवान्। कस्य शापाच्च ब्रह्मरषेः शुद्रयोनावजायत ॥ १ ॥
 
@@ -28,7 +28,7 @@ Janamejaya asks: by what act of Dharma was the curse incurred, and by whose curs
 
 **What happens:** babhūva (was) · brāhmaṇaḥ (Brāhmaṇa) · kaścit (a certain) · māṇḍavyaḥ (Māṇḍavya) · iti viśrutaḥ (named, renowned) · dhṛtimān (self-controlled) · sarvadharma-jñaḥ (knower of all dharma-principles) · satye (in truth) · tapasi (in austerity) · ca (and) · sthitaḥ (abiding)
 
-**Word-by-word:** babhūva brāhmaṇaḥ kaścin māṇḍavya iti viśrutaḥ (there was a certain Brāhmaṇa named Māṇḍavya, renowned) · dhṛtimān sarvadharJñaḥ (self-controlled, knower of all dharma-principles) · satye tapasi ca sthitaḥ (abiding in truth and austerity)
+**Word-by-word:** किम् (indecl. — what) · कृतम् (nom. sg. n. — done) · कर्म (nom. sg. n. — deed) · धर्मेण (instr. sg. m. — by Dharma) · येन (instr. sg. n. — by which) · शापम् (acc. sg. m. — curse) · उपेयिवान् (nom. sg. m. perf. ptc. of upa-√i — incurred) · कस्य (gen. sg. m. — whose) · शापात् (abl. sg. m. — from the curse) · च (indecl. — and) · ब्रह्मर्षेः (gen. sg. m. — of the brahmarṣi; printed ब्रह्मरषेः) · शूद्रयोनौ (loc. sg. f. — in a śūdra womb) · अजायत (imperf. 3 sg. pass. of √jan — was born)
 
 > किं कृतं कर्म धर्मेण येन शापमुपेयिवान्। कस्य शापाच्च ब्रह्मरषेः शुद्रयोनावजायत ॥ १ ॥
 
@@ -36,7 +36,7 @@ Janamejaya asks: by what act of Dharma was the curse incurred, and by whose curs
 
 **What happens:** saḥ (he) · tīrthayātrām (pilgrimage) · vicaran (wandering) · ājagāma (came) · yadṛcchayā (by chance) · sannikṛṣṭāni (in proximity) · tīrthāni (sacred fords) · grāmāṇām (of villages) · yāni kāni ca (whatever there were) · āśramapadam (hermitage-residence) · kṛtvā (having made) · vasati sma (lived) · mahāmuniḥ (great sage)
 
-**Word-by-word:** sa tīrthayātrāṃ vicaran (he wandering on pilgrimage) · ājagāma yadṛcchayā (came by chance) · saṃnikṛṣṭāni tīrthāni (sacred fords in proximity) · grāmāṇāṃ yāni kāni ca (whatever villages there were) · āśramapadaṃ kṛtvā (having made a hermitage-residence) · vasati sma mahāmuniḥ (that great sage lived)
+**Word-by-word:** किम् (indecl. — what) · कृतम् (nom. sg. n. — done) · कर्म (nom. sg. n. — deed) · धर्मेण (instr. sg. m. — by Dharma) · येन (instr. sg. n. — by which) · शापम् (acc. sg. m. — curse) · उपेयिवान् (nom. sg. m. perf. ptc. of upa-√i — incurred) · कस्य (gen. sg. m. — whose) · शापात् (abl. sg. m. — from the curse) · च (indecl. — and) · ब्रह्मर्षेः (gen. sg. m. — of the brahmarṣi; printed ब्रह्मरषेः) · शूद्रयोनौ (loc. sg. f. — in a śūdra womb) · अजायत (imperf. 3 sg. pass. of √jan — was born)
 
 > किं कृतं कर्म धर्मेण येन शापमुपेयिवान्। कस्य शापाच्च ब्रह्मरषेः शुद्रयोनावजायत ॥ १ ॥
 
@@ -44,7 +44,7 @@ Janamejaya asks: by what act of Dharma was the curse incurred, and by whose curs
 
 **What happens:** saḥ (he) · āśramapada-dvāri (at hermitage gate; store print) · vṛkṣamūle (at tree-foot) · mahātapāḥ (great ascetic) · ūrdhvabāhuḥ (arms raised) · mahāyogī (great yogin) · tasthau (stood) · maunavrata-anvitaḥ (observing silence-vow)
 
-**Word-by-word:** sa āśramapadadvāri vṛkṣamūle (he at the hermitage gate, at a tree's foot; store āśramapada-dvāri/bleeding print kept) · mahātapāḥ (great ascetic) · ūrdhvabāhur mahāyogī (great yogin, arms raised) · tasthau maunavratānvitaḥ (stood observing silence-vow)
+**Word-by-word:** किम् (indecl. — what) · कृतम् (nom. sg. n. — done) · कर्म (nom. sg. n. — deed) · धर्मेण (instr. sg. m. — by Dharma) · येन (instr. sg. n. — by which) · शापम् (acc. sg. m. — curse) · उपेयिवान् (nom. sg. m. perf. ptc. of upa-√i — incurred) · कस्य (gen. sg. m. — whose) · शापात् (abl. sg. m. — from the curse) · च (indecl. — and) · ब्रह्मर्षेः (gen. sg. m. — of the brahmarṣi; printed ब्रह्मरषेः) · शूद्रयोनौ (loc. sg. f. — in a śūdra womb) · अजायत (imperf. 3 sg. pass. of √jan — was born)
 
 **Imagery, sound & craft:** Yadṛcchayā (3, by chance) — pilgrimage drift against the iron arithmetic of tapas: chance positions the sage; silence (maunavrata, 4) then silences him past speech itself.
 
@@ -62,7 +62,7 @@ After a very long time of his austerity, goods-stealing robbers come to the herm
 
 **What happens:** tasya (of him) · kālena mahatā (after very long time) · tasmin tapasi (in that austerity) · vartataḥ (while engaged) · tam āśramam (that hermitage) · anuprāptāḥ (came to) · dasyavaḥ (robbers) · lophahāriṇaḥ (goods-stealers; store loptrahāriṇaḥ)
 
-**Word-by-word:** tasya kālena mahatā tasmiṃs tapasi vartataḥ (after a very long time, while he was engaged in that austerity) · tam āśramam anuprāptā dasyavo loptrahāriṇaḥ (robbers who steal goods came to that hermitage)
+**Word-by-word:** तस्य (gen. sg. m. — his) · कालेन (instr. sg. m. — with time) · महता (instr. sg. m. — great) · तस्मिन् (loc. sg. n. — in that) · तपसि (loc. sg. n. — austerity) · वर्ततः (gen. sg. m. pres. ptc. of √vṛt — of him abiding) · तम् (acc. sg. m. — that) · आश्रमम् (acc. sg. m. — hermitage) · अनुप्राप्ताः (nom. pl. m. — arrived) · दस्यवः (nom. pl. m. — robbers) · लोप्त्रहारिणः (nom. pl. m. — loot-stealing: लोप्त्र loot + हारिन् taking)
 
 > तस्य कालेन महता तस्मिस्तपसि वर्ततः। तमाश्रममनुप्राप्ता दस्यवो लोप्त्रहारिणः ॥ ५ ॥
 
@@ -70,7 +70,7 @@ After a very long time of his austerity, goods-stealing robbers come to the herm
 
 **What happens:** anusaryamāṇāḥ (pursued) · bahubhiḥ (by many) · rakṣibhiḥ (by guards) · bharatarṣabha (O bull of Bharatas) · tām eva (that very) · vasatim (residence) · jagmuḥ (came) · te (those) · grāmāt (from village) · loprahariṇaḥ (goods-robbers; store loprahāriṇaḥ)
 
-**Word-by-word:** anusaryamāṇā bahubhī rakṣibhir bharatarṣabha (pursued by many guards, O bull of the Bharatas) · tām eva vasatiṃ jagmus te (to that very residence those came) · grāmāl loprahāriṇaḥ (from the village, the goods-robbers)
+**Word-by-word:** तस्य (gen. sg. m. — his) · कालेन (instr. sg. m. — with time) · महता (instr. sg. m. — great) · तस्मिन् (loc. sg. n. — in that) · तपसि (loc. sg. n. — austerity) · वर्ततः (gen. sg. m. pres. ptc. of √vṛt — of him abiding) · तम् (acc. sg. m. — that) · आश्रमम् (acc. sg. m. — hermitage) · अनुप्राप्ताः (nom. pl. m. — arrived) · दस्यवः (nom. pl. m. — robbers) · लोप्त्रहारिणः (nom. pl. m. — loot-stealing: लोप्त्र loot + हारिन् taking)
 
 > तस्य कालेन महता तस्मिस्तपसि वर्ततः। तमाश्रममनुप्राप्ता दस्यवो लोप्त्रहारिणः ॥ ५ ॥
 
@@ -78,7 +78,7 @@ After a very long time of his austerity, goods-stealing robbers come to the herm
 
 **What happens:** yasmin (in which) · āvase the (abode; store āvasathe) · śete (lay) · saḥ (he) · muniḥ (ascetic) · saṃśitavrataḥ (of steadfast vows; store saṃśitannataḥ) · te (they) · tasya āvase the (in his abode) · loft ram (loot; store loptram) · dasyavaḥ (robbers) · kurusattama (O best of Kurus)
 
-**Word-by-word:** yasminn āvasathe śete sa muniḥ saṃśitavrataḥ (in which abode that steadfast-vowed ascetic lay; store saṃśitannataḥ print kept) · te tasyāvasathe loptraṃ dasyavaḥ kurusattama (in his abode the robbers deposited their loot, O best of the Kurus)
+**Word-by-word:** तस्य (gen. sg. m. — his) · कालेन (instr. sg. m. — with time) · महता (instr. sg. m. — great) · तस्मिन् (loc. sg. n. — in that) · तपसि (loc. sg. n. — austerity) · वर्ततः (gen. sg. m. pres. ptc. of √vṛt — of him abiding) · तम् (acc. sg. m. — that) · आश्रमम् (acc. sg. m. — hermitage) · अनुप्राप्ताः (nom. pl. m. — arrived) · दस्यवः (nom. pl. m. — robbers) · लोप्त्रहारिणः (nom. pl. m. — loot-stealing: लोप्त्र loot + हारिन् taking)
 
 > तस्य कालेन महता तस्मिस्तपसि वर्ततः। तमाश्रममनुप्राप्ता दस्यवो लोप्त्रहारिणः ॥ ५ ॥
 
@@ -86,7 +86,7 @@ After a very long time of his austerity, goods-stealing robbers come to the herm
 
 **What happens:** nidhāya (having deposited) · ca (and) · bhayāt (from fear) · līnāḥ (lay hidden) · tatra eva (there itself) · anāgate bale (before force arrived) · teṣu līnēṣu (when they lay hidden) · atho (then) · śīghram (quickly) · tataḥ (thereafter) · tad rakṣiṇām balam (those guards' force)
 
-**Word-by-word:** nidhāya ca bhayāl līnās tatraivānāgate bale (having deposited it, from fear they lay hidden there itself before the force arrived) · teṣu līneṣv atho śīghram (when they were thus hidden, then quickly) · tatas tad rakṣiṇāṃ balam (thereafter the force of those guards)
+**Word-by-word:** तस्य (gen. sg. m. — his) · कालेन (instr. sg. m. — with time) · महता (instr. sg. m. — great) · तस्मिन् (loc. sg. n. — in that) · तपसि (loc. sg. n. — austerity) · वर्ततः (gen. sg. m. pres. ptc. of √vṛt — of him abiding) · तम् (acc. sg. m. — that) · आश्रमम् (acc. sg. m. — hermitage) · अनुप्राप्ताः (nom. pl. m. — arrived) · दस्यवः (nom. pl. m. — robbers) · लोप्त्रहारिणः (nom. pl. m. — loot-stealing: लोप्त्र loot + हारिन् taking)
 
 **Imagery, sound & craft:** Āvase the (7) echoed: the sage's abode becomes the thieves' cache (tasya āvasathe loptram) — sanctity as hiding-place; bhayāt līnāḥ (8, hidden from fear) rhymes the robbers with the silent sage, both motionless at the hermitage.
 
@@ -104,7 +104,7 @@ The guards' force arrives, does not see the robbers, and asks the sage what happ
 
 **What happens:** ājagāma (came) · tataḥ (there) · apaśyan (not seeing) · tam ṛṣim (that sage) · taskarānugāḥ (guards pursuing thieves) · tam apṛcchan (they asked him) · tataḥ (then) · rājan (O king) · tathāvṛttam (concerning what happened) · tapodhanam (ascetic)
 
-**Word-by-word:** ājagāma tato 'paśyaṃḥ (came there, not seeing them) — store print āpasyamst kept in blockquote; gloss: apaśyan (not seeing) · tam ṛṣiṃ taskarānugāḥ (the guards pursuing thieves asked that sage) · tam apṛcchans tato rājan (him they asked then, O king) · tathāvṛttaṃ tapodhanam (the ascetic concerning what had happened)
+**Word-by-word:** आजगाम (perf. 3 sg. of ā-√gam — came) · ततः (indecl. — then) · अपश्यन् (imperf. 3 pl. of √paś — saw; printed अपश्यंस्) · तम् (acc. sg. m. — that) · ऋषिम् (acc. sg. m. — sage) · तस्करानुगाः (nom. pl. m. — thief-followers: तस्कर thief + अनुग follower) · तम् (acc. sg. m. — him) · अपृच्छन् (imperf. 3 pl. of √prach — asked) · ततः (indecl. — then) · राजन् (voc. sg. m. — O king) · तथावृत्तम् (acc. sg. m. — of such conduct) · तपोधनम् (acc. sg. m. — rich in austerity)
 
 > आजगाम ततोऽपश्यंस्तमृषिं तस्करानुगाः। तमपृच्छंस्ततो राजंस्तथावृत्तं तपोधनम् ॥ ९ ॥
 
@@ -112,7 +112,7 @@ The guards' force arrives, does not see the robbers, and asks the sage what happ
 
 **What happens:** katarēṇa pathā (by which path) · yātāḥ (gone) · dasyavaḥ (robbers) · dvijasattama (O best of twice-born) · tena gacchāmahe (by that we shall go) · brahman (O Brāhmaṇa) · anyathā (otherwise) · śīghrataraṃ (quickly) · vayam (we)
 
-**Word-by-word:** katarēṇa pathā yātā dasyavo dvijasattama (by which path did the robbers go, O best of twice-born) · tena gacchāmahe brahman (by that way we shall go, O Brāhmaṇa) · anyathā śīghrataraṃ vayam (otherwise quickly we shall)
+**Word-by-word:** आजगाम (perf. 3 sg. of ā-√gam — came) · ततः (indecl. — then) · अपश्यन् (imperf. 3 pl. of √paś — saw; printed अपश्यंस्) · तम् (acc. sg. m. — that) · ऋषिम् (acc. sg. m. — sage) · तस्करानुगाः (nom. pl. m. — thief-followers: तस्कर thief + अनुग follower) · तम् (acc. sg. m. — him) · अपृच्छन् (imperf. 3 pl. of √prach — asked) · ततः (indecl. — then) · राजन् (voc. sg. m. — O king) · तथावृत्तम् (acc. sg. m. — of such conduct) · तपोधनम् (acc. sg. m. — rich in austerity)
 
 > आजगाम ततोऽपश्यंस्तमृषिं तस्करानुगाः। तमपृच्छंस्ततो राजंस्तथावृत्तं तपोधनम् ॥ ९ ॥
 
@@ -120,7 +120,7 @@ The guards' force arrives, does not see the robbers, and asks the sage what happ
 
 **What happens:** tathā tu (when thus) · rakṣiṇām teṣām (those guards) · bruvatām (speaking) · saḥ tapodhantaḥ (that ascetic; store tapodhantaḥ for tapodhanaḥ) · na kiṃcit (nothing) · vacanam (word) · rājan (O king) · abravīt (said) · sādhu-asādhu vā (whether good or bad)
 
-**Word-by-word:** tathā tu rakṣiṇāṃ teṣāṃ bruvatāṃ (when the guards spoke thus) · sa tapodhantaḥ (that ascetic; store print tapodhantaḥ = tapodhanaḥ kept) · na kiṃcid vacanam rājan (nothing in reply, O king) · abravīt sādhu-asādhu vā (said, whether good or bad)
+**Word-by-word:** आजगाम (perf. 3 sg. of ā-√gam — came) · ततः (indecl. — then) · अपश्यन् (imperf. 3 pl. of √paś — saw; printed अपश्यंस्) · तम् (acc. sg. m. — that) · ऋषिम् (acc. sg. m. — sage) · तस्करानुगाः (nom. pl. m. — thief-followers: तस्कर thief + अनुग follower) · तम् (acc. sg. m. — him) · अपृच्छन् (imperf. 3 pl. of √prach — asked) · ततः (indecl. — then) · राजन् (voc. sg. m. — O king) · तथावृत्तम् (acc. sg. m. — of such conduct) · तपोधनम् (acc. sg. m. — rich in austerity)
 
 > आजगाम ततोऽपश्यंस्तमृषिं तस्करानुगाः। तमपृच्छंस्ततो राजंस्तथावृत्तं तपोधनम् ॥ ९ ॥
 
@@ -128,7 +128,7 @@ The guards' force arrives, does not see the robbers, and asks the sage what happ
 
 **What happens:** tataḥ (then) · te rājapuruṣāḥ (those king's men) · vicinvānāḥ (searching; store vicinvanāḥ) · tam āśramam (that hermitage) · dadṛśuḥ (saw) · tatra (there) · līnān (hidden) · tān corān (those thieves) · tad dravyam eva ca (and the goods with them)
 
-**Word-by-word:** tatas te rājapuruṣā vicinvanās tam āśramam (then those king's men searching that hermitage; store vicinvanāḥ print kept) · dadṛśus tatra līnāṃs tāṃś corāṃs tad dravyam eva ca (saw there the hidden thieves and the goods with them)
+**Word-by-word:** आजगाम (perf. 3 sg. of ā-√gam — came) · ततः (indecl. — then) · अपश्यन् (imperf. 3 pl. of √paś — saw; printed अपश्यंस्) · तम् (acc. sg. m. — that) · ऋषिम् (acc. sg. m. — sage) · तस्करानुगाः (nom. pl. m. — thief-followers: तस्कर thief + अनुग follower) · तम् (acc. sg. m. — him) · अपृच्छन् (imperf. 3 pl. of √prach — asked) · ततः (indecl. — then) · राजन् (voc. sg. m. — O king) · तथावृत्तम् (acc. sg. m. — of such conduct) · तपोधनम् (acc. sg. m. — rich in austerity)
 
 **Imagery, sound & craft:** Na kiṃcid vacanam (11, not any word) — sādhu-asādhu vā (11, good or bad) refuses the binary the guards offer; the vow of silence (4) becomes, under pressure, indistinguishable from complicity.
 
@@ -146,7 +146,7 @@ Suspicion arises in the guards against the sage; seizing him, they report him to
 
 **What happens:** tataḥ (then) · śaṅkā (suspicion) · samabhavat (arose) · rakṣiṇām (in guards) · tam munim prati (against that sage) · saṃyamya enam (having seized him) · tataḥ (then) · rājñe (to king) · dasyūn ca eva (and robbers) · nyavedayan (reported)
 
-**Word-by-word:** tataḥ śaṅkā samabhavad rakṣiṇāṃ taṃ muniṃ prati (then suspicion arose in the guards against that sage) · saṃyamya enam (having seized him) · tato rājñe dasyūṃś caiva nyavedayan (reported him to the king along with the robbers)
+**Word-by-word:** ततः (indecl. — then) · शङ्का (nom. sg. f. — suspicion) · समभवत् (imperf. 3 sg. of sam-√bhū — arose) · रक्षिणाम् (gen. pl. m. — of the guards) · तम् (acc. sg. m. — that) · मुनिम् (acc. sg. m. — sage) · प्रति (indecl. — toward) · संयम्य (gerund of sam-√yam — having restrained) · एनम् (acc. sg. m. — him) · ततः (indecl. — then) · राज्ञे (dat. sg. m. — to the king) · दस्यून् (acc. pl. m. — robbers; printed दस्यूं्च) · च (indecl. — and) · एव (indecl. — also) · न्यवेदयन् (imperf. 3 pl. of caus. ni-√vid — reported)
 
 > ततः शङ्का समभवद्रक्षिणां तं मुनिं प्रति। संयम्यैनं ततो राज्ञे दस्यूं्चैव न्यवेदयन् ॥ १३ ॥
 
@@ -154,7 +154,7 @@ Suspicion arises in the guards against the sage; seizing him, they report him to
 
 **What happens:** tam (him) · rājā (king) · saha taiḥ coraiḥ (together with those thieves) · anvaśāt (sentenced) · vadhyatām iti (to death) · saḥ (he) · rakṣibhiḥ taiḥ (by those guards) · ajñātaḥ (not recognized) · śūle (on stake) · prōtaḥ (impaled) · mahātapāḥ (great ascetic)
 
-**Word-by-word:** taṃ rājā saha taiś corair anvaśād vadhyatām iti (the king sentenced him together with those thieves to death) · sa rakṣibhis tair ajñātaḥ (he, by those guards unrecognized) · śūle proto mahātapāḥ (that great ascetic impaled on a stake)
+**Word-by-word:** ततः (indecl. — then) · शङ्का (nom. sg. f. — suspicion) · समभवत् (imperf. 3 sg. of sam-√bhū — arose) · रक्षिणाम् (gen. pl. m. — of the guards) · तम् (acc. sg. m. — that) · मुनिम् (acc. sg. m. — sage) · प्रति (indecl. — toward) · संयम्य (gerund of sam-√yam — having restrained) · एनम् (acc. sg. m. — him) · ततः (indecl. — then) · राज्ञे (dat. sg. m. — to the king) · दस्यून् (acc. pl. m. — robbers; printed दस्यूं्च) · च (indecl. — and) · एव (indecl. — also) · न्यवेदयन् (imperf. 3 pl. of caus. ni-√vid — reported)
 
 > ततः शङ्का समभवद्रक्षिणां तं मुनिं प्रति। संयम्यैनं ततो राज्ञे दस्यूं्चैव न्यवेदयन् ॥ १३ ॥
 
@@ -162,7 +162,7 @@ Suspicion arises in the guards against the sage; seizing him, they report him to
 
 **What happens:** tataḥ (then) · te rakṣiṇaḥ (those guards) · śūlam āropya (having raised on stake) · tam munim (that sage) · tadā (at that time) · pratijagmuḥ (went back) · mahīpālam (to king) · dhanāny ādāya (taking goods) · tāni atha (those then)
 
-**Word-by-word:** tatas te śūlam āropya taṃ muniṃ rakṣiṇas tadā (then having raised that sage on the stake, those guards at that time) · pratijagmur mahīpālaṃ (went back to the king) · dhanāny ādāya tāny atha (then taking those goods)
+**Word-by-word:** ततः (indecl. — then) · शङ्का (nom. sg. f. — suspicion) · समभवत् (imperf. 3 sg. of sam-√bhū — arose) · रक्षिणाम् (gen. pl. m. — of the guards) · तम् (acc. sg. m. — that) · मुनिम् (acc. sg. m. — sage) · प्रति (indecl. — toward) · संयम्य (gerund of sam-√yam — having restrained) · एनम् (acc. sg. m. — him) · ततः (indecl. — then) · राज्ञे (dat. sg. m. — to the king) · दस्यून् (acc. pl. m. — robbers; printed दस्यूं्च) · च (indecl. — and) · एव (indecl. — also) · न्यवेदयन् (imperf. 3 pl. of caus. ni-√vid — reported)
 
 > ततः शङ्का समभवद्रक्षिणां तं मुनिं प्रति। संयम्यैनं ततो राज्ञे दस्यूं्चैव न्यवेदयन् ॥ १३ ॥
 
@@ -170,7 +170,7 @@ Suspicion arises in the guards against the sage; seizing him, they report him to
 
 **What happens:** śūlasthaḥ (standing on stake) · saḥ tu (he then) · dharmātmā (righteous-souled) · kālena mahatā (after very long time) · tataḥ (thereafter) · nirāhāraḥ api (though without food) · vipraṛṣiḥ (O Brāhmaṇa-sage; store viṛṣiḥ) · maraṇam (death) · na abhyapadyata (did not meet)
 
-**Word-by-word:** śūlasthaḥ sa tu dharmātmā (standing on the stake, that righteous-souled one) · kālena mahatā tataḥ (after a very long time thereafter) · nirāhāro 'pi vipraṛṣiḥ (though without food, O Brāhmaṇa-sage; store viṛṣiḥ print kept) · maraṇaṃ nābhyapadyata (did not meet death)
+**Word-by-word:** ततः (indecl. — then) · शङ्का (nom. sg. f. — suspicion) · समभवत् (imperf. 3 sg. of sam-√bhū — arose) · रक्षिणाम् (gen. pl. m. — of the guards) · तम् (acc. sg. m. — that) · मुनिम् (acc. sg. m. — sage) · प्रति (indecl. — toward) · संयम्य (gerund of sam-√yam — having restrained) · एनम् (acc. sg. m. — him) · ततः (indecl. — then) · राज्ञे (dat. sg. m. — to the king) · दस्यून् (acc. pl. m. — robbers; printed दस्यूं्च) · च (indecl. — and) · एव (indecl. — also) · न्यवेदयन् (imperf. 3 pl. of caus. ni-√vid — reported)
 
 **Imagery, sound & craft:** Śūle prōtaḥ (14, impaled on a stake) — judicial execution without recognition (ajñātaḥ, 14): the king's sentence and the guards' ignorance cooperate; nirāhāraḥ api (16, though foodless) — the body kept by tapas against the stake's sentence.
 
@@ -188,7 +188,7 @@ He keeps his vital breaths, bringing in air, roasted on the stake-tip by that au
 
 **What happens:** dhārayāmāsa (he kept) · ca (and) · prāṇān (vital breaths) · ūṣīn (air) · ca (and) · sam-upānayat (bringing in) · śūlāgre (on stake-tip) · tapyamānena (while being roasted) · tapasā tena (by that austerity) · mahātmanā (O great soul)
 
-**Word-by-word:** dhārayāmāsa ca prāṇān (he kept his vital breaths) · ūṣīṃś ca samupānayat (and brought in air) · śūlāgre tapyamānena (while being roasted on the stake-tip) · tapasena mahātmanā (by that austerity, O great soul)
+**Word-by-word:** धारयामास (perf. 3 sg. of caus. √dhṛ — held) · च (indecl. — and) · प्राणान् (acc. pl. m. — breaths) · ऊषीन् (acc. pl. m. — airs, breaths; printed ऊषींश्) · च (indecl. — and) · समुपानयत् (imperf. 3 sg. of sam-upa-ā-√nī — brought in) · शूलाग्रे (loc. sg. n. — on the stake-tip: शूल stake + अग्र tip) · तप्यमानेन (instr. sg. m. pass. ptc. of √tap — being heated) · तपसा (instr. sg. n. — austerity) · तेन (instr. sg. m. — by that) · महात्मना (instr. sg. m. — great soul)
 
 > धारयामास च प्राणानूषींश्च समुपानयत्। शूलाग्रे तप्यमानेन तपस्तेन महात्मना ॥ १७ ॥
 
@@ -196,7 +196,7 @@ He keeps his vital breaths, bringing in air, roasted on the stake-tip by that au
 
 **What happens:** santāpam paramam (extreme distress) · jagmuḥ (went to) · munayaḥ (sages) · tapasā anvitāḥ (endowed with austerity) · te (they) · rātrāv (at night) · śakunāḥ bhūtvā (having become birds) · sannipatya (having gathered) · tu (then) · bhārata (O Bhārata) · darśayantaḥ (displaying) · yathā-śakti (according to power) · tam apṛcchan (asked him) · dvijottamam (best of twice-born)
 
-**Word-by-word:** santāpaṃ paramaṃ jagmur munayas tapasānvitāḥ (the austerity-endowed sages went to extreme distress) · te rātrau śakunā bhūtvā sannipatya tu bhārata (having become birds at night, having gathered together, O Bhārata) · darśayanto yathāśakti tam apṛcchand dvijottamam (displaying themselves according to power, they asked that best of the twice-born)
+**Word-by-word:** धारयामास (perf. 3 sg. of caus. √dhṛ — held) · च (indecl. — and) · प्राणान् (acc. pl. m. — breaths) · ऊषीन् (acc. pl. m. — airs, breaths; printed ऊषींश्) · च (indecl. — and) · समुपानयत् (imperf. 3 sg. of sam-upa-ā-√nī — brought in) · शूलाग्रे (loc. sg. n. — on the stake-tip: शूल stake + अग्र tip) · तप्यमानेन (instr. sg. m. pass. ptc. of √tap — being heated) · तपसा (instr. sg. n. — austerity) · तेन (instr. sg. m. — by that) · महात्मना (instr. sg. m. — great soul)
 
 > धारयामास च प्राणानूषींश्च समुपानयत्। शूलाग्रे तप्यमानेन तपस्तेन महात्मना ॥ १७ ॥
 
@@ -204,7 +204,7 @@ He keeps his vital breaths, bringing in air, roasted on the stake-tip by that au
 
 **What happens:** śrotum icchāmahe (we wish to hear) · brahman (O Brāhmaṇa) · kim pāpam (what sin) · kṛtavān asi (have you committed) · yena (by which) · iha (here) · samanuprāptam (has come upon) · śūle (on stake) · duḥkhabhayam mahat (great misery and fear)
 
-**Word-by-word:** śrotum icchāmahe brahman (we wish to hear, O Brāhmaṇa) · kiṃ pāpaṃ kṛtavān asi (what sin have you committed) · yeneha samanuprāptaṃ (by which this has come upon you here) · śūle duḥkhabhayaṃ mahat (great misery and fear of the stake)
+**Word-by-word:** धारयामास (perf. 3 sg. of caus. √dhṛ — held) · च (indecl. — and) · प्राणान् (acc. pl. m. — breaths) · ऊषीन् (acc. pl. m. — airs, breaths; printed ऊषींश्) · च (indecl. — and) · समुपानयत् (imperf. 3 sg. of sam-upa-ā-√nī — brought in) · शूलाग्रे (loc. sg. n. — on the stake-tip: शूल stake + अग्र tip) · तप्यमानेन (instr. sg. m. pass. ptc. of √tap — being heated) · तपसा (instr. sg. n. — austerity) · तेन (instr. sg. m. — by that) · महात्मना (instr. sg. m. — great soul)
 
 **Imagery, sound & craft:** Prāṇān dhārayāmāsa (17, he held the breaths) — breath management as defiance of execution; śakunā bhūtvā (18, having become birds) — the distressed sages' night-form, interrogators in feathered shape.
 

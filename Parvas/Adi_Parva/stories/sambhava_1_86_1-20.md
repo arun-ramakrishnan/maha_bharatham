@@ -22,7 +22,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Aṣṭaka asks which of sun and moon first reaches equality with the gods, both racing onward; Yayāti answers in the next verse.
 
-**Word-by-word:** *kataraḥ* (which of the two) · *svanayoḥ* (of these two) · *pūrvam* (first) · *devānām* (of the gods) · *sāmyatām eti* (attains equality) · *ubhayor dhāvatoḥ* (of both racing) · *rājan* (O king) · *sūryācandr...*
+**Word-by-word:** katarasvanayoḥ (printed कतरस्वनयोः — in which of the two?) · पूर्वः (nom. sg. m. — former) · देवानाम् (gen. pl. m. — of the gods) · एति (pres. 3 sg. of √i — goes) · साम्यताम् (acc. sg. f. — equality) · उभयोः (gen. dual m. — of both) · धावतोः (gen. dual m. pres. ptc. of √dhāv — running) · राजन् (voc. sg. m. — O king) · सूर्याचन्द्रमसोः (gen. dual m. — of sun and moon: सूर्य + चन्द्रमस्) · इव (indecl. — like)
 
 **Imagery, sound & craft:** The paired luminaries race like charioteers, and the question is posed as a finish-line. Equal speed makes the verdict turn on rank, not pace.
 
@@ -38,7 +38,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti declares the homeless mendicant dwelling self-restrained in a village among desire-given householders arrives first.
 
-**Word-by-word:** *aniketaḥ* (homeless) · *gṛhasteṣu* (among householders) · *kāmavṛtteṣu* (given to desire) · *saṃyataḥ* (restrained) · *grāma eva* (in the village itself) · *vasan bhikṣuḥ* (dwelling, the mendicant) · *tayoḥ pūrvataraṃ* (of the two, first) · *gataḥ* (gone)
+**Word-by-word:** अनिकेतः (nom. sg. m. — homeless: अ + निकेत) · गृहस्थेषु (loc. pl. m. — among householders) · कामवृत्तेषु (loc. pl. m. — living by desire: काम + वृत्त) · संयतः (nom. sg. m. — restrained) · ग्रामे (loc. sg. m. — in a village; printed ग्राम) · एव (indecl. — indeed) · वसन् (nom. sg. m. pres. ptc. of √vas — dwelling) · भिक्षुः (nom. sg. m. — mendicant) · तयोः (gen. dual m. — of the two) · पूर्वतरम् (indecl. — earlier) · गतः (nom. sg. m. — gone)
 
 **Imagery, sound & craft:** Renunciation is pictured not in the forest but amid village appetite, restrained in the crowd.
 
@@ -54,7 +54,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** One who, without long life, commits an aberration and feels remorse should thereafter perform further austerity.
 
-**Word-by-word:** *aprāpya dīrgham āyuḥ* (not having attained long life) · *yaḥ prāpto vikṛtiṃ caret* (having reached aberration, should act) · *tapyate yadi tat kṛtvā* (if he burns after doing that) · *caret so 'nyat tapas tataḥ* (then let him practise other austerity)
+**Word-by-word:** अप्राप्य (gerund of pra-√āp — not having obtained) · दीर्घम् (acc. sg. n. — long) · आयुः (acc. sg. n. — life) · तु (indecl. — but) · यः (nom. sg. m. — who) · प्राप्तः (nom. sg. m. — obtained) · विकृतिम् (acc. sg. f. — deformity) · चरेत् (opt. 3 sg. of √car — would practice) · तप्यते (pres. pass. 3 sg. of √tap — is tormented) · यदि (indecl. — if) · तत् (acc. sg. n. — that) · कृत्वा (gerund of √kṛ — having done) · चरेत् (opt. 3 sg. — would practice) · सः (nom. sg. m. — he) · अन्यत् (acc. sg. n. — other) · तपः (acc. sg. n. — austerity) · ततः (indecl. — then)
 
 **Imagery, sound & craft:** Remorse is figured as burning, and fresh tapas as the cooling remedy taken after.
 
@@ -70,7 +70,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** The mortal who ever fears sinful deeds, even living comfortably, ever prospers in supreme happiness.
 
-**Word-by-word:** *pāpānāṃ karmaṇāṃ* (of sinful deeds) · *nityaṃ bibhīyāt* (ever fears) · *yastu mānavaḥ* (which mortal) · *sukham apy ācaran nityaṃ* (ever practising comfort too) · *so 'tyantaṃ sukham edhate* (he prospers in utter happiness)
+**Word-by-word:** पापानाम् (gen. pl. n. — of sinful) · कर्मणाम् (gen. pl. n. — deeds) · नित्यम् (indecl. — always) · बिभीयात् (opt. 3 sg. of √bhī — should fear; printed बिभीयाद्) · यः (nom. sg. m. — who) · तु (indecl. — but) · मानवः (nom. sg. m. — man) · सुखम् (acc. sg. n. — happiness) · अपि (indecl. — even) · आचरन् (nom. sg. m. pres. ptc. of ā-√car — practicing) · नित्यम् (indecl. — always) · सः (nom. sg. m. — he) · अत्यन्तम् (indecl. — exceedingly) · सुखम् (acc. sg. n. — happiness) · एधते (pres. 3 sg. of √edh — prospers)
 
 **Imagery, sound & craft:** Fear of sin is drawn as a quiet guard at the door of enjoyment.
 
@@ -86,7 +86,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Cruelty is called untruth; serving dharma without gain, even propertyless and powerless, is uprightness, absorption, and nobility.
 
-**Word-by-word:** *yad enam nṛśaṃsaṃ* (what is cruel) · *tad asatyam āhuḥ* (that they call untruth) · *yaḥ sevate dharmaṃ anarthabuddhiḥ* (who serves dharma without gain-seeking) · *asvaḥ apy anīśaḥ api* (though wealthless, though powerless) · *tad ārjavam* (that is uprightness) · *saḥ samādhiḥ* (that is absorption) · *tad āryam* (that is nobility)
+**Word-by-word:** यत् (nom. sg. n. — which) · हि (indecl. — for) · नृशंसम् (nom. sg. n. — cruelty) · तत् (nom. sg. n. — that) · असत्यम् (nom. sg. n. — untruth) · आहुः (perf. 3 pl. of √ah — they call) · यः (nom. sg. m. — who) · सेवते (pres. 3 sg. of √sev — follows) · धर्मम् (acc. sg. m. — dharma) · अनर्थबुद्धिः (nom. sg. m. — one whose intellect is set on harm: अनर्थ + बुद्धि) · अस्वः (nom. sg. m. — not own: अ + स्व) · अपि (indecl. — also) · अनीशः (nom. sg. m. — powerless: अ + ईश) · च (indecl. — and) · तथा (indecl. — likewise) · एव (indecl. — indeed) · राजन् (voc. sg. m. — O king) · तत् (nom. sg. n. — that) · आर्जवम् (nom. sg. n. — straightforwardness) · सः (nom. sg. m. — that) · समाधिः (nom. sg. m. — concentration) · तत् (nom. sg. n. — that) · आर्यम् (nom. sg. n. — noble)
 
 **Imagery, sound & craft:** Three abstract nouns land like three seals on one act of disinterested service.
 
@@ -104,7 +104,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Aṣṭaka asks by whom Yayāti was summoned and sent, youthful and radiant, whence he came and whither bound, or whether he has an earthly abode.
 
-**Word-by-word:** *kena asi hūtaḥ* (by whom summoned) · *prahitaḥ asi* (sent forth) · *rājan* (O king) · *yuvā sragvī darśanīyaḥ suvarchāḥ* (youthful, garlanded, handsome, radiant) · *kuta āyātaḥ* (whence come) · *katarasyāṃ diśi* (to which quarter) · *pārthivaṃ sthānam asti* (is there an earthly standing-place)
+**Word-by-word:** केन (instr. sg. — by whom) · असि (pres. 2 sg. of √as — you are) · हूतः (nom. sg. m. — called) · प्रहितः (nom. sg. m. — sent) · असि (pres. 2 sg. — you are) · राजन् (voc. sg. m. — O king) · युवा (nom. sg. m. — young) · स्त्री (nom. sg. f. — woman; printed स्ग्वी) · दर्शनीयः (nom. sg. m. — handsome) · सुवर्चाः (nom. sg. m. — of fine lustre) · कुतः (indecl. — whence) · आयातः (nom. sg. m. — come) · कतरस्याम् (loc. sg. f. — in which) · दिशि (loc. sg. f. — direction) · त्वम् (nom. sg. — you) · उत (indecl. — or) · अहोस्वित् (indecl. — or perhaps) · पार्थिवम् (nom. sg. n. — royal) · स्थानम् (nom. sg. n. — place) · अस्ति (pres. 3 sg. of √as — is)
 
 **Imagery, sound & craft:** The fallen king is examined like a messenger whose credentials must be read.
 
@@ -120,7 +120,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti explains he is cast down from heaven with exhausted merit to enter this earthly hell, and will fall once he has spoken, hurried by the Brahmin world-guardians.
 
-**Word-by-word:** *imaṃ bhaumaṃ narakaṃ* (this earthly hell) · *kṣīṇapuṇyaḥ* (with merit exhausted) · *praveṣṭuṃ* (to enter) · *gaganād dhi prakīrṇaḥ* (cast down from the sky) · *uktvā ahaṃ vaḥ prapatiṣyāmi anantaraṃ* (having spoken to you I shall fall at once) · *tvaranti māṃ lokapā brāhmaṇāḥ ye* (the Brahmin world-guardians hasten me)
+**Word-by-word:** इमम् (acc. sg. m. — this) · भौमम् (acc. sg. m. — earthly) · नरकम् (acc. sg. m. — hell) · क्षीणपुण्यः (nom. sg. m. — whose merit is exhausted: क्षीण + पुण्य) · प्रवेष्टुम् (inf. of pra-√viś — to enter; printed प्रवेष्ट्रुर्) · उर्वीम् (acc. sg. f. — earth; printed उर्वी) · गगनात् (abl. sg. n. — from the sky) · अभिप्रकीर्णः (nom. sg. m. — scattered; printed हिप्रकीर्णः) · उक्त्वा (gerund of √vac — having said) · अहम् (nom. sg. — I) · वः (dat. pl. — to you) · प्रपतिष्यामि (fut. 1 sg. of pra-√pat — I shall fall) · अनन्तरम् (indecl. — afterwards) · त्वरन्ति (pres. 3 pl. of √tvar — hasten) · माम् (acc. sg. — me) · लोकपाः (nom. pl. m. — world-guardians) · ब्राह्मणाः (nom. pl. m. — Brahmins) · ये (nom. pl. m. — who)
 
 **Imagery, sound & craft:** Heaven is pictured as a court that has run out of credit and evicts its tenant mid-speech.
 
@@ -136,7 +136,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti chose to fall among the virtuous assembled here, and Śakra granted this boon as he was about to strike the earth.
 
-**Word-by-word:** *satāṃ sakāśe tu vṛtaḥ prapātaḥ* (the fall chosen in the presence of the virtuous) · *te saṅgatā guṇavantaḥ ca sarve* (you all assembled, endowed with excellence) · *śakrāt ca labdhaḥ hi varaḥ mayā eṣaḥ* (this boon obtained from Śakra) · *patiṣyatā bhūmitalaṃ* (as I was about to fall to the earth's surface) · *narendra* (O lord of men)
+**Word-by-word:** सताम् (gen. pl. m. — of the good) · सकाशे (loc. sg. m. — presence) · तु (indecl. — but) · वृतः (nom. sg. m. — chosen) · प्रपातः (nom. sg. m. — fall) · ते (gen. sg. — your) · सङ्गताः (nom. pl. m. — met) · गुणवन्तः (nom. pl. m. — virtuous) · च (indecl. — and) · सर्वे (nom. pl. m. — all; printed सर्वें) · शक्रात् (abl. sg. m. — from Śakra) · च (indecl. — and) · लब्धः (nom. sg. m. — obtained) · हि (indecl. — for) · वरः (nom. sg. m. — boon) · मया (instr. sg. — by me) · एषः (nom. sg. m. — this) · पतिष्यता (instr. sg. m. fut. ptc. of √pat — by me about to fall) · भूमितलम् (acc. sg. n. — surface of the earth: भूमि + तल) · नरेन्द्र (voc. sg. m. — O lord of men)
 
 **Imagery, sound & craft:** The fall is steered like a landing toward the one soft place on the ground: the assembly of the good.
 
@@ -152,7 +152,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Aṣṭaka begs him not to plunge, and asks whether worlds exist for him here, in mid-air or established in heaven, holding him a knower of dharma's field.
 
-**Word-by-word:** *pṛcchāmi tvāṃ* (I ask you) · *mā prapata prapātaṃ* (do not plunge down the precipice) · *yadi lokāḥ … santi me atra* (whether worlds exist for me here) · *yady antarikṣe yadi vā divi sthitāḥ* (whether in mid-air or established in heaven) · *kṣetrajñaṃ tvāṃ tasya dharmasya manye* (I hold you a knower of that dharma's field)
+**Word-by-word:** पृच्छामि (pres. 1 sg. of √prach — I ask) · त्वाम् (acc. sg. — you) · मा (indecl. — do not) · प्रपत (imper. 2 sg. of pra-√pat — fall) · प्रपातम् (acc. sg. m. — fall) · यदि (indecl. — if) · लोकाः (nom. pl. m. — worlds) · पार्थिव (voc. sg. m. — O king) · सन्ति (pres. 3 pl. of √as — are) · मे (gen. sg. — my) · अत्र (indecl. — here) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · यदि (indecl. — if) · वा (indecl. — or) · दिवि (loc. sg. f. — in heaven) · स्थिताः (nom. pl. m. — situated) · क्षेत्रज्ञम् (acc. sg. m. — knower of the field) · त्वाम् (acc. sg. — you) · तस्य (gen. sg. m. — of that) · धर्मस्य (gen. sg. m. — dharma) · मन्ये (pres. 1 sg. of √man — I consider)
 
 **Imagery, sound & craft:** The plea 'do not fall' is repeated like a refrain, a hand held out under a falling man.
 
@@ -168,7 +168,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti answers that as many cattle, horses, wild beasts of forest and mountain as are on earth, so many worlds stand established for him in heaven.
 
-**Word-by-word:** *yāvat pṛthivyāṃ vihitaṃ gavāśvam* (as many cattle and horses as placed on earth) · *saha āraṇyaiḥ paśubhiḥ pārvataiḥ ca* (with forest and mountain beasts) · *tāvat lokāḥ divi te saṃsthitāḥ* (so many worlds established for you in heaven) · *tathā vijānīhi* (know this truly) · *narendrasiṃha* (O lion among kings)
+**Word-by-word:** यावत् (indecl. — as much as) · पृथिव्याम् (loc. sg. f. — on earth) · विहितम् (nom. sg. n. — ordained) · गवाश्वम् (nom. sg. n. — cows and horses: गव + अश्व) · सह (indecl. — with) · अरण्यैः (instr. pl. n. — forests) · पशुभिः (instr. pl. m. — animals) · पार्वतैः (instr. pl. m. — mountains) · च (indecl. — and) · तावत् (indecl. — so many) · लोकाः (nom. pl. m. — worlds) · दिवि (loc. sg. f. — in heaven) · ते (gen. sg. — your) · संस्थिताः (nom. pl. m. — established) · वै (indecl. — indeed) · तथा (indecl. — so) · विजानीहि (imper. 2 sg. of vi-√jñā — know) · नरेन्द्रसिंह (voc. sg. m. — lion among kings: नरेन्द्र + सिंह)
 
 **Imagery, sound & craft:** Worlds are counted off against herds and wild beasts, a census of merit in livestock.
 
@@ -186,7 +186,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Aṣṭaka gives him whatever worlds of his exist in heaven, bidding him not plunge but ascend swiftly, free from delusion, whether resting in mid-air or in heaven.
 
-**Word-by-word:** *tān te dadāmi* (those I give to you) · *mā prapata prapātaṃ* (do not plunge) · *ye me lokāḥ divi … santi* (whatever worlds of mine are in heaven) · *yady antarikṣe yadi vā divi śritāḥ* (whether resting in mid-air or in heaven) · *tān ākrama kṣipraṃ apeta-mohaḥ* (ascend them swiftly, free from delusion)
+**Word-by-word:** तान् (acc. pl. m. — them) · ते (gen. sg. — to you) · ददामि (pres. 1 sg. of √dā — I give) · मा (indecl. — do not) · प्रपत (imper. 2 sg. — fall) · प्रपातम् (acc. sg. m. — fall) · ये (nom. pl. m. — which) · मे (gen. sg. — my) · लोकाः (nom. pl. m. — worlds) · दिवि (loc. sg. f. — in heaven) · राजेन्द्र (voc. sg. m. — lord of kings) · सन्ति (pres. 3 pl. — are) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · यदि (indecl. — if) · वा (indecl. — or) · दिवि (loc. sg. f. — in heaven) · श्रिताः (nom. pl. m. — resorted) · तान् (acc. pl. m. — them) · आक्रम (imper. 2 sg. of ā-√kram — ascend) · क्षिप्रम् (indecl. — swiftly) · अपेतमोहः (nom. sg. m. — whose delusion has departed: अपेत + मोह)
 
 **Imagery, sound & craft:** The gift is flung upward like a rope thrown to a man falling past a cliff edge.
 
@@ -202,7 +202,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti refuses: one like him, a non-Brahmin who knows the Veda, never lives by accepting gifts; he ever gave to the twice-born as one ought.
 
-**Word-by-word:** *na asmad-vidhaḥ abrāhmaṇaḥ brahmavit* (one like me, a non-Brahmin Veda-knower) · *pratigrahe vartate* (lives by accepting gifts) · *rājamukhya* (O foremost of kings) · *yathā pradeyaṃ satataṃ dvijebhyaḥ* (as what is to be given ever to the twice-born) · *tathā dadam pūrvam ahaṃ* (so I gave in former times)
+**Word-by-word:** न (indecl. — not) · अस्मद्विधः (nom. sg. m. — like us; printed अस्मद्धिधो) · अब्राह्मणः (nom. sg. m. — non-Brahmin) · ब्रह्मवित् (nom. sg. m. — knower of Brahman; printed ब्रह्मविच्) · च (indecl. — and) · प्रतिग्रहे (loc. sg. m. — in accepting gifts) · वर्तते (pres. 3 sg. of √vṛt — engages) · राजमुख्य (voc. sg. m. — chief of kings) · यथा (indecl. — as) · प्रदेयम् (nom. sg. n. gerundive of pra-√dā — to be given) · सततम् (indecl. — always) · द्विजेभ्यः (dat. pl. m. — to the twice-born) · तथा (indecl. — so) · अददम् (imperf. 1 sg. of √dā — I gave) · पूर्वम् (indecl. — formerly) · अहम् (nom. sg. — I) · नरेन्द्र (voc. sg. m. — O lord of men)
 
 **Imagery, sound & craft:** Pratigraha is drawn as a trade the giver-king cannot enter, a one-way street.
 
@@ -218,7 +218,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti adds that a non-Brahmin should never live as a wretched beggar, nor his non-Brahmin wife, a hero's consort; how could he do the unprecedented — what good would wishing it do?
 
-**Word-by-word:** *na abrāhmaṇaḥ kṛpaṇaḥ jātu jīvet* (a non-Brahmin should never live a wretched life) · *yā ca apy asya abrāhmaṇī vīrapatnī* (and his non-Brahmin wife, a hero's consort) · *so 'haṃ na eva akṛtapūrvaṃ careyam* (I would never do what was never done before) · *vidhitsamānaḥ kim u tatra sādhuḥ* (even wishing, what good there?)
+**Word-by-word:** न (indecl. — not) · अब्राह्मणः (nom. sg. m. — non-Brahmin) · कृपणः (nom. sg. m. — miserly) · जातु (indecl. — ever) · जीवेत् (opt. 3 sg. of √jīv — should live; printed जीवेद्) · या (nom. sg. f. — who) · च (indecl. — and) · अपि (indecl. — also) · अस्य (gen. sg. m. — of him) · अब्राह्मणी (nom. sg. f. — non-Brahmin woman) · वीरपत्नी (nom. sg. f. — wife of a hero: वीर + पत्नी) · सः (nom. sg. m. — he) · अहम् (nom. sg. — I) · न (indecl. — not) · एव (indecl. — indeed) · अकृतपूर्वम् (acc. sg. n. — not done before: अ + कृत + पूर्व) · चरेयम् (opt. 1 sg. of √car — I should do) · विधित्समानः (nom. sg. m. desid. of √vidh — wishing to arrange) · किम् (indecl. — what) · उ (indecl. — indeed) · तत्र (indecl. — therein) · साधुः (nom. sg. n. — good)
 
 **Imagery, sound & craft:** The unprecedented deed is pictured as a door no ancestor has opened.
 
@@ -236,7 +236,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Pratardana asks whether worlds exist for him, in mid-air or in heaven, holding Yayāti a knower of dharma's field.
 
-**Word-by-word:** *pṛcchāmi tvāṃ* (I ask you) · *spṛhaṇīya-rūpa* (O one of enviable form) · *pratardanaḥ aham* (I, Pratardana) · *yadi me santi lokāḥ* (whether worlds exist for me) · *yady antarikṣe yadi vā divi śritāḥ* (whether in mid-air or resting in heaven) · *kṣetrajñaṃ tvāṃ tasya dharmasya manye* (knower of that dharma's field, I hold you)
+**Word-by-word:** पृच्छामि (pres. 1 sg. — I ask) · त्वाम् (acc. sg. — you) · स्पृहणीयरूप (voc. sg. m. — of desirable form) · प्रतर्दनः (nom. sg. m. — Pratardana) · अहम् (nom. sg. — I) · यदि (indecl. — if) · मे (gen. sg. — my) · सन्ति (pres. 3 pl. — are) · लोकाः (nom. pl. m. — worlds) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · यदि (indecl. — if) · वा (indecl. — or) · दिवि (loc. sg. f. — in heaven) · श्रिताः (nom. pl. m. — resorted) · क्षेत्रज्ञम् (acc. sg. m. — knower of the field) · त्वाम् (acc. sg. — you) · तस्य (gen. sg. m. — of that) · धर्मस्य (gen. sg. m. — dharma) · मन्ये (pres. 1 sg. — I consider)
 
 **Imagery, sound & craft:** The same formula question returns, now from another grandson, like a verse repeated to a student.
 
@@ -252,7 +252,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti answers many worlds exist for him, honey-dripping, ghee-steeped, sorrow-free; even enjoyed seven days each they would never end, and they await him.
 
-**Word-by-word:** *santi lokāḥ bahavaḥ te* (many worlds exist for you) · *narendra* (O lord of men) · *api ekaikaḥ saptasaptāhi* (each single one seven days) · *madhucyutaḥ ghṛtapṛktāḥ viśokāḥ* (dripping with honey, steeped in ghee, free from sorrow) · *te na antavantaḥ pratipālayanti* (they await you, without end)
+**Word-by-word:** सन्ति (pres. 3 pl. — are) · लोकाः (nom. pl. m. — worlds) · बहवः (nom. pl. m. — many) · ते (gen. sg. — your) · नरेन्द्र (voc. sg. m. — O lord of men) · अपि (indecl. — also) · एकैकः (nom. sg. m. — each one) · सप्तसप्त (nom. pl. — seven times seven) · अपि (indecl. — also) · अहानि (acc. pl. n. — days) · मधुच्युतः (nom. pl. m. — dripping honey: मधु + च्युत) · घृतपृक्ताः (nom. pl. m. — mixed with ghee: घृत + पृक्त) · विशोकाः (nom. pl. m. — free from sorrow) · ते (nom. pl. m. — they) · नान्तवन्तः (nom. pl. m. — endless: न + अन्तवत्) · प्रतिपालयन्ति (pres. 3 pl. of prati-√pāl — await)
 
 **Imagery, sound & craft:** Worlds are served like sweetmeats — honey, ghee, no sorrow — counted in weeks.
 
@@ -268,7 +268,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Pratardana gives him his worlds — 'may whatever worlds are mine become yours' — bidding him ascend swiftly, free from delusion.
 
-**Word-by-word:** *tān te dadāni* (let me give them to you) · *mā prapata prapātaṃ* (do not plunge) · *ye me lokāḥ… te vai bhavantu* (whatever worlds are mine, let them be yours) · *yady antarikṣe yadi vā divi śritāḥ* (whether in mid-air or in heaven) · *tān ākrama kṣipraṃ apeta-mohaḥ* (ascend them swiftly, delusion gone)
+**Word-by-word:** तान् (acc. pl. m. — them) · ते (gen. sg. — to you) · ददानि (pres. 1 sg. of √dā — I give) · मा (indecl. — do not) · प्रपत (imper. 2 sg. — fall) · प्रपातम् (acc. sg. m. — fall) · ये (nom. pl. m. — which) · मे (gen. sg. — my) · लोकाः (nom. pl. m. — worlds) · तव (gen. sg. — your) · ते (nom. pl. m. — they) · वै (indecl. — indeed) · भवन्तु (imper. 3 pl. of √bhū — let them be) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · यदि (indecl. — if) · वा (indecl. — or) · दिवि (loc. sg. f. — in heaven) · श्रिताः (nom. pl. m. — resorted) · तान् (acc. pl. m. — them) · आक्रम (imper. 2 sg. — ascend) · क्षिप्रम् (indecl. — swiftly) · अपेतमोहः (nom. sg. m. — whose delusion has departed)
 
 **Imagery, sound & craft:** The same rope is thrown again, upward, from another pair of hands.
 
@@ -286,7 +286,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti warns a radiant king should not covet another's earned merit or security; even meeting calamity by fate, the wise king must never act basely.
 
-**Word-by-word:** *na tulya-tejāḥ sukṛtaṃ kāmayeta* (one of equal radiance should not covet earned merit) · *yogakṣemaṃ* (security) · *pārthivaḥ san* (being a king) · *daivādeśāt āpadaṃ prāpya* (meeting calamity by fate's decree) · *caret nṛśaṃsaṃ na hi jātu rājā* (a wise king never acts cruelly/basely)
+**Word-by-word:** न (indecl. — not) · तुल्यतेजाः (nom. sg. m. — of unequalled might: तुल्य + तेजस्) · सुकृतम् (acc. sg. n. — merit) · कामयेत (opt. 3 sg. of √kam — should desire) · योगक्षेमम् (acc. sg. m. — security: योग + क्षेम) · पार्थिव (voc. sg. m. — O king) · पार्थिवः (nom. sg. m. — king) · सन् (nom. sg. m. pres. ptc. of √as — being) · दैवादेशात् (abl. sg. m. — from the decree of fate: दैव + आदेश) · आपदम् (acc. sg. f. — calamity) · प्राप्य (gerund of pra-√āp — having reached) · विद्धाम् (acc. sg. f. — struck; printed विद्धांश्) · चरेत् (opt. 3 sg. of √car — should act) · नृशंसम् (acc. sg. n. — cruelty) · न (indecl. — not) · हि (indecl. — for) · जातु (indecl. — ever) · राजा (nom. sg. m. — king)
 
 **Imagery, sound & craft:** Another's merit is pictured as another's field — to take it is trespass.
 
@@ -302,7 +302,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Striving on the righteous glorious path, a king acts with eyes fixed on dharma; one like Yayāti, discerning dharma, would never act as abjectly as urged.
 
-**Word-by-word:** *dharmyaṃ mārgaṃ yatamānaḥ yaśasyam* (striving on the righteous, glorious path) · *kuryāt nṛpaḥ dharmaṃ avekṣamāṇaḥ* (a king acts watching dharma) · *na mad-vidhaḥ dharmabuddhiḥ prajānan* (one like me, knowing dharma, discerning) · *kuryāt evaṃ kṛpaṇaṃ* … *yathā āttha* (would not do this abject thing as you urge)
+**Word-by-word:** धर्म्यम् (acc. sg. m. — lawful) · मार्गम् (acc. sg. m. — path) · यतमानः (nom. sg. m. pres. ptc. of √yat — striving) · यशस्यम् (acc. sg. m. — fame-giving) · कुर्यात् (opt. 3 sg. of √kṛ — should make) · नृपः (nom. sg. m. — king; printed नूपो) · धर्मम् (acc. sg. m. — dharma) · अवेक्षमाणः (nom. sg. m. pres. ptc. of ava-√īkṣ — considering) · न (indecl. — not) · मद्विधः (nom. sg. m. — one like me) · धर्मबुद्धि (voc. sg. — O dharma-minded one) · प्रजानन् (nom. sg. m. pres. ptc. of pra-√jñā — knowing) · कुर्यात् (opt. 3 sg. — should make) · एवम् (indecl. — thus) · कृपणम् (acc. sg. m. — miserable) · माम् (acc. sg. — me) · यथा (indecl. — as) · आत्थ (perf. 2 sg. of √ah — you said; printed अत्थ)
 
 **Imagery, sound & craft:** Dharma is a road watched with open eyes, not a rule glanced at in passing.
 
@@ -318,7 +318,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Yayāti repeats that an unprecedented act never done by others brings no good even if wished; the vigilant one, having ascertained dharma and adharma, walks among what ought and ought not to be done.
 
-**Word-by-word:** *kuryāt apūrvaṃ na kṛtaṃ yat anyaiḥ* (should one do the unprecedented, never done by others) · *vidhitsamānaḥ kim u tatra sādhuḥ* (even wishing, what good there) · *dharmādharmau suviniscitya samyak* (having ascertained dharma and adharma rightly) · *kāryākāryeṣu apramattaḥ caret yaḥ* (who walks vigilant amid ought and ought-not)
+**Word-by-word:** कुर्यात् (opt. 3 sg. — should do) · अपूर्वम् (acc. sg. n. — unprecedented) · न (indecl. — not) · कृतम् (acc. sg. n. — done) · यत् (acc. sg. n. — which) · अन्यैः (instr. pl. m. — by others; printed अन्यै्व्) · विधित्समानः (nom. sg. m. — wishing to arrange) · किम् (indecl. — what) · उ (indecl. — indeed) · तत्र (indecl. — therein) · साधु (nom. sg. n. — good) · धर्माधर्मौ (acc. dual m. — dharma and adharma; printed धर्माधर्मौं) · सुविनिश्चित्य (gerund of su-vi-niś-√ci — having well determined) · सम्यक् (indecl. — properly) · कार्याकार्येषु (loc. pl. n. — in what is to be done and not done: कार्य + अकार्य) · अप्रमत्तः (nom. sg. m. — vigilant) · चरेत् (opt. 3 sg. — should act) · यः (nom. sg. m. — who)
 
 **Imagery, sound & craft:** The unprecedented is weighed and found empty, like a coin with no stamp.
 
@@ -334,7 +334,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** That wise, truth-pledged, self-mastered king becomes a world-guardian by his greatness; whenever doubt arises on a matter of dharma — or where men rightly seek pleasure and wealth —
 
-**Word-by-word:** *sa vai dhīmān satyasandhaḥ kṛtātmā* (that wise one, truth-pledged, self-mastered) · *rājā bhavet lokapālaḥ mahimnā* (becomes a world-guardian by greatness) · *yadā bhavet saṃśayo dharmakārye* (whenever doubt arises in a dharma-matter) · *kāmārthau vā yatra vindanti samyak* (or where pleasure and wealth are rightly found)
+**Word-by-word:** सः (nom. sg. m. — he) · वै (indecl. — indeed) · धीमान् (nom. sg. m. — wise) · सत्यसन्धः (nom. sg. m. — true to his promise: सत्य + सन्ध) · कृतात्मा (nom. sg. m. — self-controlled: कृत + आत्मन्) · राजा (nom. sg. m. — king) · भवेत् (opt. 3 sg. of √bhū — would be; printed भवेल्) · लोकपालः (nom. sg. m. — world-guardian) · महिम्ना (instr. sg. m. — by greatness) · यदा (indecl. — when) · भवेत् (opt. 3 sg. — would be) · संशयः (nom. sg. m. — doubt) · धर्मकार्ये (loc. sg. n. — in a matter of dharma: धर्म + कार्य) · कामार्थौ (nom. dual m. — desire and wealth) · वा (indecl. — or) · यत्र (indecl. — where) · विन्दन्ति (pres. 3 pl. of √vid — they find) · सम्यक् (indecl. — properly)
 
 **Imagery, sound & craft:** Greatness is pictured as a guard-post: the discerning king rises to lokapāla rank.
 

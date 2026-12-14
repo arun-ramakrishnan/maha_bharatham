@@ -20,7 +20,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Wise King Śantanu, honoured by gods and royal sages, righteous-souled, renowned in all worlds as a truth-speaker.
 
-**Word-by-word:** *saḥ rājā śantanuḥ dhīmān* (that wise king Śantanu) · *deva-rājarṣi-satkṛtaḥ* (honoured by gods and royal sages) · *dharma-ātmā sarva-lokeṣu* (righteous-souled in all worlds) · *satya-vāk iti viśrutaḥ* (renowned as a speaker of truth)
+**Word-by-word:** सः (nom. sg. m. — that) · राजा (nom. sg. m. — king) · शान्तनुः (nom. sg. m. — Śantanu) · धीमान् (nom. sg. m. — wise) · देवराजर्षिसत्कृतः (nom. sg. m. — honoured by gods and royal sages: देव god + राजर्षि royal sage + सत्कृत honoured) · धर्मात्मा (nom. sg. m. — righteous-souled) · सर्वलोकेषु (loc. pl. m. — in all worlds) · सत्यवाक् (nom. sg. m. — truth-speaking: सत्य truth + वाच् speech) · इति (indecl. — thus) · विश्रुतः (nom. sg. m. — renowned)
 
 **Imagery, sound & craft:** *satya-vāk* crowns the verse: after honours and heaven's company, the fame that sticks is plain truth-speaking.
 
@@ -36,7 +36,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** "I shall recount all Śantanu's virtues: restraint, generosity, forbearance, intelligence, modesty, steadfastness, supreme splendour — ever dwelling in that great-souled bull."
 
-**Word-by-word:** *śantanoḥ kīrtayiṣyāmi sarvān eva guṇān aham* (I shall recount all the virtues of Śantanu) · *damaḥ dānam kṣamā buddhiḥ hrīḥ bhṛtiḥ tejaḥ uttamam* (self-restraint, generosity, forbearance, intelligence, modesty, steadfastness, supreme splendour) · *nityān āsan mahā-sattve śantanau puruṣa-ṛṣabhe* (dwelt perpetually in great-souled Śantanu, bull among men)
+**Word-by-word:** शान्तनोः (gen. sg. m. — of Śantanu) · कीर्तयिष्यामि (fut. 1 sg. of caus. √kīrt — I shall recount) · सर्वान् (acc. pl. m. — all) · एव (indecl. — indeed) · गुणान् (acc. pl. m. — virtues) · अहम् (nom. sg. — I) · दमः (nom. sg. m. — self-restraint) · दानम् (nom. sg. n. — generosity) · क्षमा (nom. sg. f. — forbearance) · बुद्धिः (nom. sg. f. — intelligence) · ह्रीः (nom. sg. f. — modesty; printed हीः) · भृतिः (nom. sg. f. — maintenance, steadfastness) · तेजः (nom. sg. n. — splendour) · उत्तमम् (nom. sg. n. — supreme) · नित्यानि (nom. pl. n. — perpetual) · आसन् (imperf. 3 pl. of √as — were) · महासत्त्वे (loc. sg. m. — in the great-souled) · शान्तनौ (loc. sg. m. — in Śantanu) · पुरुषर्षभे (loc. sg. m. — bull among men)
 
 **Imagery, sound & craft:** Seven nouns in a row — the virtue-catalogue tolls like bells before the verb arrives: character as inventory made music.
 
@@ -52,7 +52,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Thus virtue-endowed and skilled in dharma and statecraft, he becomes protector of the Bharata lineage and of all people.
 
-**Word-by-word:** *evaṃ saḥ guṇa-saṃpannaḥ* (thus he, endowed with virtues) · *dharma-artha-kuśalaḥ nṛpaḥ* (the king skilled in dharma and artha) · *āsīt bharata-vaṃśasya goptā* (became protector of the Bharata lineage) · *sarva-janasya ca* (and of all people)
+**Word-by-word:** एवम् (indecl. — thus) · सः (nom. sg. m. — he) · गुणसंपन्नः (nom. sg. m. — endowed with virtues) · धर्मार्थकुशलः (nom. sg. m. — skilled in dharma and artha: धर्म dharma + अर्थ wealth + कुशल skilled) · नृपः (nom. sg. m. — king) · आसीत् (imperf. 3 sg. of √as — was) · भरतवंशस्य (gen. sg. m. — of the Bharata lineage) · गोप्ता (nom. sg. m. — protector) · सर्वजनस्य (gen. sg. m. — of all people) · च (indecl. — and)
 
 **Imagery, sound & craft:** *goptā* — "protector": the verse's action-word is guardianship; two objects (lineage, all folk) widen the shield's span.
 
@@ -70,7 +70,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Conch-necked, broad-shouldered, rutting-elephant-paced, endowed with all marks of fully realised fortune.
 
-**Word-by-word:** *kambu-grīvaḥ pṛthu-vyaṃsaḥ* (conch-necked, broad-shouldered) · *matta-vāraṇa-vikramaḥ* (with the gait of a rutting elephant) · *anvitaḥ paripūrṇārthaiḥ* (endowed with fully realised aims) · *sarvaiḥ anupati-lakṣaṇaiḥ* (with all lordly marks)
+**Word-by-word:** कम्बुग्रीवः (nom. sg. m. — conch-necked: कम्बु conch + ग्रीवा neck) · पृथुव्यंसः (nom. sg. m. — broad-shouldered; printed पृथुव्यंसो) · मत्तवारणविक्रमः (nom. sg. m. — with the gait and valour of a rutting elephant: मत्त rutting + वारण elephant + विक्रम gait, prowess) · अन्वितः (nom. sg. m. — endowed) · परिपूर्णार्थैः (instr. pl. m. — with fully realised aims: परि fully + पूर्ण fulfilled + अर्थ aim) · सर्वैः (instr. pl. m. — all) · अनुपतिलक्षणैः (instr. pl. n. — with lordly marks; printed अनुपतिलक्षणैः)
 
 **Imagery, sound & craft:** Body-catalogue in three compounds — neck, shoulders, stride: kingship read off the physique like script off a seal.
 
@@ -86,7 +86,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Beholding the illustrious king's conduct constantly, men settle in conviction: dharma alone is above desire and wealth.
 
-**Word-by-word:** *tasya kīrtimataḥ vṛttam avekṣya satataṃ narāḥ* (men, constantly beholding that illustrious one's conduct) · *dharmaḥ eva paraḥ kāmāt arthāt* (dharma alone [is] superior to desire [and] wealth) · *iti vyavasthitaḥ* (thus settled/convinced)
+**Word-by-word:** तस्य (gen. sg. m. — of him) · कीर्तिमतः (gen. sg. m. — of the illustrious) · वृत्तम् (acc. sg. n. — conduct) · अवेक्ष्य (gerund of ava-√īkṣ — having observed) · सततम् (indecl. — constantly) · नराः (nom. pl. m. — men) · धर्मः (nom. sg. m. — dharma) · एव (indecl. — alone) · परः (nom. sg. m. — superior) · कामात् (abl. sg. m. — than desire) · अर्थात् (abl. sg. m. — than wealth) · इति (indecl. — thus) · व्यवस्थितः (nom. sg. m. — settled, convinced)
 
 **Imagery, sound & craft:** Conduct (*vṛttam*) as curriculum: the king teaches by being watched; *vyavasthitaḥ*, "settled," lands like a verdict reached.
 
@@ -102,7 +102,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Such was great-souled Śantanu, O bull of Bharatas; no earth-king was his equal in righteousness.
 
-**Word-by-word:** *evam āsīt mahā-sattvaḥ śantanuḥ bharata-ṛṣabha* (such was great-souled Śantanu, O bull of the Bharatas) · *na ca asya sadṛśaḥ kaścit* (and none was his equal) · *dharmataḥ pārthivaḥ abhavat* (no earthly king in righteousness)
+**Word-by-word:** एवम् (indecl. — thus) · आसीत् (imperf. 3 sg. of √as — was) · महासत्त्वः (nom. sg. m. — great-souled) · शान्तनुः (nom. sg. m. — Śantanu) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas) · न (indecl. — not) · च (indecl. — and) · अस्य (gen. sg. m. — his) · सदृशः (nom. sg. m. — equal) · कश्चित् (nom. sg. m. — anyone) · धर्मतः (abl. sg. m. — in righteousness) · पार्थिवः (nom. sg. m. — king) · अभवत् (imperf. 3 sg. of √bhū — was)
 
 **Imagery, sound & craft:** The negative superlative (*na…kaścit sadṛśaḥ*) closes the portrait's first movement: unmatched, and the standard is *dharmataḥ*, "in righteousness."
 
@@ -120,7 +120,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Steadfast in all duties, foremost of dharma-upholders — other kings consecrate that earth-protector to kings' sovereignty.
 
-**Word-by-word:** *vartamānaṃ hi dharmeṣu* (abiding steadfastly in the duties) · *sarva-dharma-bhṛtāṃ varam* (foremost among all dharma-upholders) · *taṃ mahī-pāḥ mahī-pālaṃ* (that earth-protector [the] earth-kings) · *rāja-rājye abhyaṣecayan* (consecrated to the sovereignty of kings)
+**Word-by-word:** वर्तमानम् (acc. sg. m. — abiding) · हि (indecl. — indeed) · धर्मेषु (loc. pl. m. — in duties) · सर्वधर्मभृताम् (gen. pl. m. — of all upholders of dharma: सर्व all + धर्म dharma + भृत् bearer) · वरम् (acc. sg. m. — foremost) · तम् (acc. sg. m. — him) · महीपाः (nom. pl. m. — earth-kings) · महीपालम् (acc. sg. m. — earth-protector) · राजराज्ये (loc. sg. n. — in the sovereignty of kings) · अभ्यषेचयन् (imperf. 3 pl. of caus. abhi-√ṣic — consecrated)
 
 **Imagery, sound & craft:** *abhyasecayan* — the consecration verb: kings anointing a king of kings; sovereignty conferred upward by peers, not seized.
 
@@ -136,7 +136,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Grief-, fear- and affliction-free, happily sleeping and waking, earth-rulers obtain the Bharatas' protector as lord.
 
-**Word-by-word:** *vīta-śoka-bhaya-bādhāḥ* (freed from grief, fear and affliction) · *sukha-svapna-nibodhanāḥ* (sleeping and waking in happiness) · *patiṃ bhārata-goptāraṃ* (the protector of the Bharatas as lord) · *samapadyanta bhūmipāḥ* (the earth-rulers obtained)
+**Word-by-word:** वीतशोकभयाबाधाः (nom. pl. m. — free from grief, fear and affliction: वीत freed + शोक grief + भय fear + आबाध affliction) · सुखस्वप्ननिबोधनाः (nom. pl. m. — sleeping and waking happily: सुख happily + स्वप्न sleep + निबोधना waking) · पतिम् (acc. sg. m. — lord) · भारतगोप्तारम् (acc. sg. m. — protector of the Bharatas) · समपद्यन्त (imperf. 3 pl. of sam-√pad — obtained, became) · भूमिपाः (nom. pl. m. — earth-rulers)
 
 **Imagery, sound & craft:** Sleep-and-waking happiness: security is measured homeopathically, in nights undisturbed.
 
@@ -152,7 +152,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Instructed by that illustrious Indra-splendoured king, earth-monarchs become devoted to sacrifice-and-gift performances.
 
-**Word-by-word:** *tena kīrtimatā śiṣṭāḥ* (instructed by that illustrious [king]) · *śakra-pratima-tejasā* (of Indra-equal splendour) · *yajña-dāna-kriyā-śīlāḥ* (devoted to sacrifice and gift performances) · *samapadyanta bhūmipāḥ* (the earth-rulers became)
+**Word-by-word:** तेन (instr. sg. m. — by him) · कीर्तिमता (instr. sg. m. — illustrious) · शिष्टाः (nom. pl. m. — instructed) · शक्रप्रतिमतेजसा (instr. sg. m. — of Indra-equal splendour: शक्र Indra + प्रतिम equal + तेजस् splendour) · यज्ञदानक्रियाशीलाः (nom. pl. m. — devoted to sacrifice and gift rites: यज्ञ sacrifice + दान gift + क्रिया rite + शील devoted) · समपद्यन्त (imperf. 3 pl. of sam-√pad — became) · भूमिपाः (nom. pl. m. — earth-rulers)
 
 **Imagery, sound & craft:** *śiṣṭāḥ* — "taught/disciplined": the overlord as schoolmaster; vassal kings take up yajña and dāna as homework.
 
@@ -168,7 +168,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** The world guarded by Śantanu-headed kings: through all orders' disciplined observance, righteousness prevails supreme.
 
-**Word-by-word:** *śantanu-pramukhaiḥ gupte loke nṛpatibhiḥ tadā* (then, the world being guarded by kings headed by Śantanu) · *niyamāt sarva-varṇānām* (through the disciplined observance of all orders) · *dharma-uttaram avartata* (righteousness prevailed supreme)
+**Word-by-word:** शान्तनुप्रमुखैः (instr. pl. m. — headed by Śantanu: शान्तनु Śantanu + प्रमुख headed) · गुप्ते (loc. sg. n. — protected) · लोके (loc. sg. m. — world) · नृपतिभिः (instr. pl. m. — by kings) · तदा (indecl. — then) · नियमात् (abl. sg. m. — by rule, discipline) · सर्ववर्णानाम् (gen. pl. m. — of all classes) · धर्मोत्तरम् (nom. sg. n. — with dharma foremost: धर्म dharma + उत्तर upper) · अवर्तत (imperf. 3 sg. of √vṛt — prevailed)
 
 **Imagery, sound & craft:** *dharma-uttaram* — righteousness "uppermost": the verse ranks it like a canopy over the guarded world.
 
@@ -184,7 +184,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Kṣatriyas serve brāhmaṇas, vaiśyas follow kṣatriyas, śūdras devoted to both serve vaiśyas.
 
-**Word-by-word:** *brāhmaṇam paryacaran kṣatram* (kṣatriyas served the brāhmaṇa) · *viśaḥ kṣatram anuvratāḥ* (vaiśyas, following after kṣatriyas) · *brāhmaṇa-kṣatra-anuraktāḥ ca* (devoted to brāhmaṇas and kṣatriyas alike) · *śūdrāḥ paryacaran viśaḥ* (śūdras served the vaiśyas)
+**Word-by-word:** ब्रह्म (acc. sg. n. — the brahman, Brahmins) · पर्यचरत् (imperf. 3 sg. of pari-√car — served) · क्षत्रम् (nom. sg. n. — the kṣatriya order) · विशः (nom. pl. f. — vaiśyas) · क्षत्रम् (acc. sg. n. — the kṣatriyas) · अनुव्रताः (nom. pl. m. — following) · ब्रह्मक्षत्रानुरक्ताः (nom. pl. m. — devoted to Brahmins and kṣatriyas: ब्रह्म Brahmin + क्षत्र kṣatriya + अनुरक्त devoted) · च (indecl. — and) · शूद्राः (nom. pl. m. — śūdras) · पर्यचरन् (imperf. 3 pl. of pari-√car — served) · विशः (acc. pl. f. — the vaiśyas)
 
 **Imagery, sound & craft:** A service-chain in two balanced lines: each order serves the one above; hierarchy rendered as courtesy's relay.
 
@@ -202,7 +202,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Dwelling in delightful Hāstinapura, metropolis of the Kurus, he governed the whole ocean-bounded earth.
 
-**Word-by-word:** *saḥ hāstina-pure ramye* (he, in delightful Hāstinapura) · *kurūṇāṃ puṭa-bhedane* (the great metropolis of the Kurus) · *vasan sāgara-paryantām* (dwelling, [governing] the ocean-bounded [earth]) · *anvaśāsat vasundharām* (he governed the earth)
+**Word-by-word:** सः (nom. sg. m. — he) · हास्तिनपुरे (loc. sg. n. — in Hāstinapura) · रम्ये (loc. sg. n. — delightful) · कुरूणाम् (gen. pl. m. — of the Kurus) · पुटभेदने (loc. sg. n. — in the metropolis) · वसन् (nom. sg. m. pres. ptc. of √vas — dwelling) · सागरपर्यन्ताम् (acc. sg. f. — ocean-bounded: सागर ocean + पर्यन्त bounded) · अन्वशासत् (imperf. 3 sg. of anu-√śās — governed) · वसुन्धराम् (acc. sg. f. — the earth)
 
 **Imagery, sound & craft:** *sāgara-paryantām* — earth "ocean-terminated": the kingdom's edge is the sea; Hāstinapura named as the Kuru capital in full.
 
@@ -218,7 +218,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** God-king-like, dharma-knowing, truthful, upright — joined with supreme majesty through generosity, righteousness, austerity, discipline.
 
-**Word-by-word:** *saḥ deva-rāja-sadṛśaḥ* (he, like the king of the gods) · *dharma-jñaḥ satya-vāk ṛjuḥ* (dharma-knowing, truth-speaking, upright) · *dāna-dharma-tapa-yogāt* (through generosity, righteousness, austerity, discipline) · *śriyā paramayā yutaḥ* (joined with supreme majesty)
+**Word-by-word:** सः (nom. sg. m. — he) · देवराजसदृशः (nom. sg. m. — like the king of the gods) · धर्मज्ञः (nom. sg. m. — knower of dharma) · सत्यवाक् (nom. sg. m. — truth-speaking) · ऋजुः (nom. sg. m. — upright) · दानधर्मतपोयोगात् (abl. sg. m. — through gift, dharma, austerity and discipline: दान gift + धर्म dharma + तपस् austerity + योग yoga) · श्रिया (instr. sg. f. — with majesty) · परमया (instr. sg. f. — supreme) · युतः (nom. sg. m. — endowed)
 
 **Imagery, sound & craft:** Four means pile into one ablative chain (*dāna-dharma-tapa-yogāt*): majesty *arrived at* by practices, not inherited by accident.
 
@@ -234,7 +234,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Free of attachment and hatred, moon-pleasing to see; sun-like in splendour, wind-like in speed, Death-like in wrath, earth-like in forbearance.
 
-**Word-by-word:** *a-rāga-dveṣa-saṃyuktaḥ* (free from attachment and hatred) · *soma-vat priya-darśanaḥ* (as pleasing to behold as the moon) · *tejasā sūrya-kalpaḥ abhūt* (in splendour he rivalled the sun) · *vāyu-vega-samaḥ jave* (in speed equal to wind-force) · *antaka-pratimaḥ kope* (Death-equal in wrath) · *kṣamayā pṛthivī-samaḥ* (earth-equal in forbearance)
+**Word-by-word:** अरागद्वेषसंयुक्तः (nom. sg. m. — free from attachment and hatred: अ without + राग attachment + द्वेष hatred + संयुक्त joined; printed अरागद्धेषसंयुक्तः) · सोमवत् (indecl. — like the moon) · प्रियदर्शनः (nom. sg. m. — pleasing to behold) · तेजसा (instr. sg. n. — in splendour) · सूर्यकल्पः (nom. sg. m. — sun-like) · अभूत् (imperf. 3 sg. of √bhū — was) · वायुवेगसमः (nom. sg. m. — equal to the wind's speed: वायु wind + वेग speed + सम equal) · जवे (loc. sg. m. — in speed) · अन्तकप्रतिमः (nom. sg. m. — equal to Death) · कोपे (loc. sg. m. — in anger) · क्षमया (instr. sg. f. — in forbearance) · पृथिवीसमः (nom. sg. m. — earth-equal)
 
 **Imagery, sound & craft:** A simile-armoury in one verse — moon, sun, wind, Death, earth: five cosmic standards mustered to measure one king.
 
@@ -250,7 +250,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** While earth-protector Śantanu ruled, slaughter of cattle, boars, deer and birds did not occur, O king.
 
-**Word-by-word:** *vadhaḥ paśu-varāhāṇāṃ* (the slaughter of cattle and boars) · *tathaiva mṛga-pakṣiṇām* (likewise of deer and birds) · *śantanau pṛthivī-pāle* (while Śantanu was earth-protector) · *na avartata tathā nṛpa* (did not occur thus, O king)
+**Word-by-word:** वधः (nom. sg. m. — slaughter) · पशुवराहाणाम् (gen. pl. m. — of cattle and boars: पशु cattle + वराह boar) · तथैव (indecl. — likewise) · मृगपक्षिणाम् (gen. pl. m. — of deer and birds: मृग deer + पक्षिन् bird) · शान्तनौ (loc. sg. m. — while Śantanu) · पृथिवीपाले (loc. sg. m. — earth-protector) · न (indecl. — not) · अवर्तत (imperf. 3 sg. of √vṛt — occurred) · तथा (indecl. — thus) · नृप (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** The peace is itemised by species spared — cattle, boars, deer, birds: non-slaughter enumerated like a census of the living.
 
@@ -266,7 +266,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** In a brahma-dharma-foremost kingdom, disciplined Śantanu, free of lust and passion, ruled all beings impartially.
 
-**Word-by-word:** *brahma-dharma-uttare rājye* (in a kingdom where brahma-dharma stands foremost) · *śantanuḥ vinaya-ātma-vān* (Śantanu, whose self is discipline) · *samaṃ śaśāsa bhūtāni* (ruled all beings equally) · *kāma-rāga-vivarjitaḥ* (free from lust and passion)
+**Word-by-word:** ब्रह्मधर्मोत्तरे (loc. sg. n. — with brahma-dharma foremost) · राज्ये (loc. sg. n. — in the kingdom) · शान्तनुः (nom. sg. m. — Śantanu) · विनयात्मवान् (nom. sg. m. — self-disciplined: विनय discipline + आत्मवत् self-possessed) · समम् (indecl. — equally) · शशास (perf. 3 sg. of √śās — ruled) · भूतानि (acc. pl. n. — beings) · कामरागविवर्जितः (nom. sg. m. — free from lust and passion: काम lust + राग passion + विवर्जित free)
 
 **Imagery, sound & craft:** *samam* — "equally": the verse's pivot-word; impartiality is the grammatical centre around which lustlessness orbits.
 
@@ -282,7 +282,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Cakora-eyed, copper-faced, lion-and-bull gaited, youthful — matchlessly virtuous, profound, sattva-rich, full-moon-faced.
 
-**Word-by-word:** *cakora-netraḥ tāmra-āsyaḥ* (cakora-eyed, copper-faced) · *siṃha-ṛṣabha-gatiḥ yuvā* (lion-and-bull gaited, youthful) · *guṇaiḥ anupamaiḥ yuktaḥ samastaiḥ ābhigāmikaiḥ* (endowed with all matchless endearing virtues) · *gambhīraḥ sattva-saṃpannaḥ pūrṇa-candra-nibha-ānanaḥ* (profound, sattva-rich, full-moon-faced)
+**Word-by-word:** चकोरनेत्रः (nom. sg. m. — cakora-eyed) · ताम्रास्यः (nom. sg. m. — copper-faced: ताम्र copper + आस्य face) · सिंहर्षभगतिः (nom. sg. m. — with the gait of a lion and a bull: सिंह lion + ऋषभ bull + गति gait) · युवा (nom. sg. m. — youthful) · गुणैः (instr. pl. m. — with virtues) · अनुपमैः (instr. pl. m. — matchless) · युक्तः (nom. sg. m. — endowed) · समस्तैः (instr. pl. m. — all) · आभिगामिकैः (instr. pl. m. — endearing, approachable) · गम्भीरः (nom. sg. m. — profound) · सत्त्वसंपन्नः (nom. sg. m. — rich in sattva) · पूर्णचन्द्रनिभाननः (nom. sg. m. — face like the full moon: पूर्ण full + चन्द्र moon + निभ like + आनन face)
 
 **Imagery, sound & craft:** Animal-glances and lunar face: the king's beauty is a bestiary-and-calendar in one portrait — cakora, lion, bull, full moon.
 
@@ -300,7 +300,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Rites then are undertaken solely for god-, sage- and ancestor-sacrifice; no creature is slain unrighteously.
 
-**Word-by-word:** *deva-ṛṣi-pitṛ-yajña-artham* (solely for sacrifice to gods, sages and ancestors) · *ārabhyanta tadā kriyāḥ* (rites were then undertaken) · *na ca adharmeṇa keṣāṃcit* (and not unrighteously, of any) · *prāṇinām abhavat vadhaḥ* (was there slaughter of living creatures)
+**Word-by-word:** देवर्षिपितृयज्ञार्थम् (acc. sg. m. — for sacrifices to gods, sages and ancestors: देव god + ऋषि sage + पितृ ancestor + यज्ञ sacrifice + अर्थ purpose) · आरभ्यन्त (imperf. 3 pl. pass. of ā-√rabh — were undertaken) · तदा (indecl. — then) · क्रियाः (nom. pl. f. — rites) · न (indecl. — not) · च (indecl. — and) · अधर्मेण (instr. sg. m. — unrighteously) · केषांचित् (gen. pl. m. — of any) · प्राणिनाम् (gen. pl. m. — of living beings) · अभवत् (imperf. 3 sg. of √bhū — was) · वधः (nom. sg. m. — slaughter)
 
 **Imagery, sound & craft:** The triple dedication (gods-sages-ancestors) and the negated slaughter seal the reign's ritual purity: offering without bloodshed of the innocent.
 
@@ -316,7 +316,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** To the unhappy, the helpless, even those abiding in animal births — that king himself became father to all creatures.
 
-**Word-by-word:** *a-sukhānām anāthānām* (to the unhappy, the helpless) · *tiryag-yoniṣu vartatām* (to those abiding in animal births) · *saḥ eva rājā* (that king himself) · *sarveṣāṃ bhūtānām abhavat pitā* (became father to all beings)
+**Word-by-word:** असुखानाम् (gen. pl. m. — of the unhappy) · अनाथानाम् (gen. pl. m. — of the helpless) · तिर्यग्योनिषु (loc. pl. f. — in animal births: तिर्यच् animal + योनि womb) · वर्तताम् (gen. pl. m. pres. ptc. of √vṛt — of those abiding) · सः (nom. sg. m. — that) · एव (indecl. — very) · राजा (nom. sg. m. — king) · सर्वेषाम् (gen. pl. n. — of all) · भूतानाम् (gen. pl. n. — beings) · अभवत् (imperf. 3 sg. of √bhū — became) · पिता (nom. sg. m. — father)
 
 **Imagery, sound & craft:** *pitā* — "father": the verse's last word; kingship's tenderness gathers the unhappy, the orphaned (*anātha*), even beasts into one family.
 
@@ -332,7 +332,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** While that foremost Kuru-lord, kings' sovereign, reigns, speech is truth-anchored and mind rests on charity and dharma.
 
-**Word-by-word:** *tasmin kuru-pati-śreṣṭhe rāja-rāja-īśvare sati* (while that foremost lord of the Kurus, sovereign of kings, [reigned]) · *śritā vāk abhavat satyam* (speech was anchored in truth) · *dāna-dharma-āśritaṃ manaḥ* (the mind resting on charity and dharma)
+**Word-by-word:** तस्मिन् (loc. sg. m. — in him) · कुरुपतिश्रेष्ठे (loc. sg. m. — foremost lord of the Kurus) · राजराजेश्वरे (loc. sg. m. — sovereign of kings: राज king + राज king + ईश्वर lord) · सति (loc. sg. m. pres. ptc. of √as — being) · श्रिता (nom. sg. f. — anchored) · वाक् (nom. sg. f. — speech) · अभवत् (imperf. 3 sg. of √bhū — was) · सत्यम् (acc. sg. n. — truth) · दानधर्माश्रितम् (nom. sg. n. — resting on gift and dharma) · मनः (nom. sg. n. — mind)
 
 **Imagery, sound & craft:** *śritā vāk* — speech "resorted to" truth as to a home: the reign's linguistics and ethics in one verb of sheltering.
 

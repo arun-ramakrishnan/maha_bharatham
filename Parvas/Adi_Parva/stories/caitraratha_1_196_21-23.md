@@ -22,7 +22,7 @@ Group of verses 21–23 of adhyāya 196.
 
 **What happens:** Vasiṣṭha said: Thereupon, O child, Aurva cast that fire born of wrath into the abode of Varuṇa; and it continually consumes the waters in the great ocean.
 
-**Word-by-word:** वसिष्ठ उवाच।
+**Word-by-word:** वसिष्ठः (nom. sg. m. — Vasiṣṭha) · उवाच (perf. 3 sg. of √वच् — said) · ततः (indecl. — thereupon) · तम् (acc. sg. m. of तद् — that) · क्रोधजम् (acc. sg. m. — born of wrath: क्रोध wrath + ज born) · तात (voc. sg. m. — O dear one) · और्वः (nom. sg. m. — Aurva) · अग्निम् (acc. sg. m. — fire) · वरुणालये (loc. sg. m. — in the abode of Varuṇa: वरुण Varuṇa + आलय abode) · उत्ससर्ज (perf. 3 sg. of उत् + √सृज् — cast forth) · सः (nom. sg. m. of तद् — it) · च (indecl. — and) · एव (indecl. — indeed) · आपः (acc. pl. f. of अप् — waters) · उपयुङ्के (pres. 3 sg. middle of उप + √युज् — consumes) · महोदधौ (loc. sg. m. — in the great ocean: महा great + उदधि ocean)
 
 ततस्तं क्रोधजं तात और्वोऽग्निं वरुणालये। उत्ससर्ज स चैवाप उपयुङ्के महोदधौ
 
@@ -32,7 +32,7 @@ Group of verses 21–23 of adhyāya 196.
 
 **What happens:** Assuming the form of a vast mare’s head—which the knowers of the Veda recognize—it emits that fire from its mouth and drinks up the waters in the great ocean.
 
-**Word-by-word:** महद्द्रयशिरो भूत्वा यत्तद्वेदविदो विदुः। तमग्निमुद्रिहरद्धक्त्रात्पिबत्यापो महोदधौ
+**Word-by-word:** महद्वडवाशिरः (printed महद्द्रयशिरो; nom. sg. n. — a great mare's head: महत् great + वडवा mare + शिरस् head) · भूत्वा (gerund of √भू — having become) · यत् (acc. sg. n. of यद् — which) · तत् (acc. sg. n. of तद् — that) · वेदविदः (nom. pl. m. — knowers of the Veda: वेद Veda + विद् knowing) · विदुः (perf. 3 pl. of √विद् — know) · तम् (acc. sg. m. of तद् — that) · अग्निम् (acc. sg. m. — fire) · उद्रिहरद्वक्त्रात् (printed उद्रिहरद्धक्त्रात्, read उद्वमद्वक्त्रात् — emitting from its mouth) · पिबति (pres. 3 sg. of √पा — drinks) · आपः (acc. pl. f. of अप् — waters) · महोदधौ (loc. sg. m. — in the great ocean)
 
 > तस्मात्त्वमपि भद्रं ते न लोकान्हन्तुमर्हसि। पराशरं पराौल्लोकाञ्चानञ्ज्ञानवतां वर
 
@@ -40,7 +40,7 @@ Group of verses 21–23 of adhyāya 196.
 
 **What happens:** Therefore you too, O Parāśara—may blessings attend you!—must not destroy the worlds, knowing as you do the higher worlds, O foremost of the wise.
 
-**Word-by-word:** तस्मात्त्वमपि भद्रं ते न लोकान्हन्तुमर्हसि। पराशरं पराौल्लोकाञ्चानञ्ज्ञानवतां वर
+**Word-by-word:** तस्मात् (indecl. — therefore) · त्वम् (nom. sg. of त्वम् — you) · अपि (indecl. — too) · भद्रम् (nom. sg. n. — blessing) · ते (dat. sg. of त्वम् — to you) · न (indecl. — not) · लोकान् (acc. pl. m. — worlds) · हन्तुम् (infinitive of √हन् — to destroy) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · पराशर (voc. sg. m. — O Parāśara) · परान् (printed पराौ, read परान्; acc. pl. m. — higher) · लोकान् (acc. pl. m. — worlds) · जानन् (printed चानञ्, read जानन्; pres. part. nom. sg. m. of √ज्ञा — knowing) · ज्ञानवताम् (gen. pl. m. — of the wise) · वर (voc. sg. m. — foremost)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 

@@ -20,7 +20,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Yayāti says he knows her — virtuous, blameless Daitya maiden — and sees not even a needle-tip of fault in her form.
 
-**Word-by-word:** *vedmi tvāṃ śīla-sampannāṃ daitya-kanyām aninditām* (I know you, endowed with virtue, blameless Daitya maiden) · *rūpaṃ ca te na paśyāmi sūcy-agram api ninditam* (and I see no blemish in your form, not even a needle's tip).
+**Word-by-word:** वेद्मि (pres. 1 sg. of √vid — I know; printed वेद्नि) · त्वाम् (acc. sg. — you) · शीलसंपन्नाम् (acc. sg. f. — endowed with virtue: शील + संपन्न) · दैत्यकन्याम् (acc. sg. f. — daughter of a Daitya: दैत्य + कन्या) · अनिन्दिताम् (acc. sg. f. — blameless) · रूपम् (acc. sg. n. — beauty) · च (indecl. — and) · ते (gen. sg. — your) · न (indecl. — not) · पश्यामि (pres. 1 sg. of √dṛś — I see) · सूच्यग्रम् (acc. sg. n. — the tip of a needle: सूची + अग्र) · अपि (indecl. — even) · निन्दितम् (acc. sg. n. — blameworthy)
 
 **Imagery, sound & craft:** *Sūcy-agra*, a needle's tip, shrinks the standard of fault to the smallest visible point — praise by measurement.
 
@@ -34,7 +34,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Since first seeing her he thinks of her unceasingly; yet Uśanas Kāvya, when he married Devayānī, told him Vṛṣaparvan's daughter must never be called to his bed.
 
-**Word-by-word:** *tadāprabhṛti dṛṣṭvā tvāṃ smarāmy aniśam uttame* (ever since first beholding you, O noble lady, I remember unceasingly) · *abravīt uśanā kāvyo devayānīṃ yadā avaham* (Uśanas Kāvya spoke when I married Devayānī) · *na iyam āhvayitavyā te śayane vārṣaparvaṇī* (this daughter of Vṛṣaparvan is not to be invited by you to your bed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Aniśam*, "unceasingly," rhymes desire against prohibition: the memory never stopped; only the summons was banned.
 
@@ -50,7 +50,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** [Uśanas commanded:] do what pleases Devayānī, and maintain Śarmiṣṭhā as well.
 
-**Word-by-word:** *devayānyāḥ priyaṃ kṛtvā śarmiṣṭhām api poṣaya* (having done what pleases Devayānī, maintain Śarmiṣṭhā too).
+**Word-by-word:** देवयान्याः (gen. sg. f. — of Devayānī) · प्रियम् (acc. sg. n. — pleasing) · कृत्वा (gerund of √kṛ — having done) · शर्मिष्ठाम् (acc. sg. f. — Śarmiṣṭhā) · अपि (indecl. — also) · पोषय (imper. 2 sg. of caus. √puṣ — maintain)
 
 **Imagery, sound & craft:** The whole settlement fits in one line: please the wife, maintain the maid — honour without bed.
 
@@ -64,7 +64,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Jest-untruth does not injure, nor to women, nor at a wedding, nor in mortal peril, nor at seizure of all wealth: five falsehoods are declared sinless by the wise.
 
-**Word-by-word:** *na narma-yuktam anṛtaṃ hinasti na strīṣu rājan na vivāha-kāle* (untruth joined with jest does not injure, nor regarding women, O king, nor at wedding-time) · *prāṇa-atyaye sarva-dhana-apahāre pañca anṛtāny āhur apātakāni* (in mortal peril, in seizure of all wealth — five untruths are said to be sinless).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse is a catalogue in long rolling metre: jest, women, wedding, peril, robbery — five doors through which speech may pass unpunished.
 
@@ -78,7 +78,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** A man questioned as witness who speaks otherwise is said to fall by falsehood; but when unity of purpose is settled, untruth injures the false speaker.
 
-**Word-by-word:** *pṛṣṭaṃ tu sākṣye pravadantam anyathā vadanti mithyā patitaṃ narendra* (one questioned as witness, speaking otherwise, they say fallen by falsehood, O lord of men) · *ekārthatāyāṃ tu samāhitāyāṃ mithyā vadantaṃ hy anṛtaṃ hinasti* (when unity of purpose is established, untruth indeed injures the false speaker).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two clauses balance like scales: the witness's oath against the partners' single aim — the verse distinguishes audiences for truth.
 
@@ -92,7 +92,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Untruth is not untruth regarding women, in jest or weddings, or when one's own life and wealth are struck at; it even attains the highest.
 
-**Word-by-word:** *anṛtaṃ na anṛtaṃ strīṣu parihāsa-vivāhayoḥ* (untruth is no untruth regarding women, in jest and at weddings) · *ātma-prāṇa-artha-ghāte ca tad eva uttamatāṃ vrajet* (and when one's own life and wealth are struck, that itself goes to the highest).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anṛtaṃ na anṛtam* — "untruth is no untruth" — the paradox is the point: in these fields the category itself dissolves.
 
@@ -108,7 +108,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** The king is the measure for all beings; speaking falsely he would perish. Even in dire straits, Yayāti cannot bring himself to act falsely.
 
-**Word-by-word:** *rājā pramāṇaṃ bhūtānāṃ sa naśyet mṛṣā vadan* (the king is the standard of all beings; he would perish speaking falsely) · *artha-kṛcchram api prāpya na mithyā kartum utsahe* (even having reached dire hardship, I cannot venture to act falsely).
+**Word-by-word:** राजा (nom. sg. m. — king) · प्रमाणम् (nom. sg. n. — authority) · भूतानाम् (gen. pl. n. — of beings) · सः (nom. sg. m. — he) · नश्येत (opt. 3 sg. of √naś — would perish) · मृषा (indecl. — falsely) · वदन् (nom. sg. m. pres. ptc. of √vad — speaking) · अर्थकृच्छ्रम् (acc. sg. n. — extreme need: अर्थ + कृच्छ्र) · अपि (indecl. — even) · प्राप्य (gerund of pra-√āp — having reached) · न (indecl. — not) · मिथ्या (indecl. — falsely) · कर्तुम् (inf. of √kṛ — to do) · उत्सहे (pres. 1 sg. of √utsah — I venture)
 
 **Imagery, sound & craft:** *Pramāṇa* — the weighing-standard — makes truth architectural: if the king's word bends, the whole measure of the realm bends.
 
@@ -122,7 +122,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** One's own husband and a friend's husband are deemed equal; marriage is held common. Since her friend chose him, he is her husband too.
 
-**Word-by-word:** *samau etau matau rājan patiḥ sakhyāś ca yaḥ patiḥ* (both these are held equal, O king: [one's own] husband and a friend's husband) · *samaṃ vivāham ity āhuḥ sakhyā me asi vṛtaḥ patiḥ* (marriage is said to be shared in common; by my friend you were chosen — you are [my] husband).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Samaṃ vivāham* — "marriage equally" — compresses a doctrine of shared marital right into two words.
 
@@ -138,7 +138,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** She was given with Devayānī by wise Kāvya, to be honoured and maintained; he must not falsify that word.
 
-**Word-by-word:** *saha dattā asmi kāvyena devayānyā manīṣiṇā* (I was given together with Devayānī by the wise Kāvya) · *pūjyā poṣayitavyā iti na mṛṣā kartum arhasi* ("to be honoured, to be maintained" — thus you ought not make it false).
+**Word-by-word:** सह (indecl. — together) · दत्ता (nom. sg. f. — given) · अस्मि (pres. 1 sg. of √as — I am) · काव्येन (instr. sg. m. — by Kāvya) · देवयान्या (instr. sg. f. — with Devayānī) · मनीषिणा (instr. sg. m. — by the sage) · पूज्या (nom. sg. f. — to be honoured) · पोषयितव्या (nom. sg. f. — to be maintained) · इति (indecl. — thus) · न (indecl. — not) · मृषा (indecl. — falsely) · कर्तुम् (inf. of √kṛ — to do) · अर्हसि (pres. 2 sg. of √arh — you ought)
 
 **Imagery, sound & craft:** *Saha dattā* — "given together" — she was part of the same gift-event as the bride: the settlement itself delivered her.
 
@@ -152,7 +152,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Gold, gems, pearls, garments, ornaments, cattle, land and the like — these you give to beggars.
 
-**Word-by-word:** *suvarṇa-maṇi-muktāni vastrāṇy ābharaṇāni ca* (gold, gems, and pearls, garments and ornaments) · *yācitṝṇāṃ dadāsi tvaṃ go-bhūmy-ādīni yāni ca* (to petitioners you give cattle, land, and the like).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The catalogue piles royal wealth in two long lines to make the coming contrast land: everything external is easy.
 
@@ -166,7 +166,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** That is called external giving, O king, not body-based giving. Hard is the gift of a son, and hard the gift of oneself.
 
-**Word-by-word:** *bahiḥ-sthaṃ dānam ity uktaṃ na śarīra-āśritaṃ nṛpa* (external giving, thus called, O king, not giving resting in the body) · *duṣkaraṃ putra-dānaṃ ca ātma-dānaṃ ca duṣkaram* (hard the gift of a son, and hard the gift of oneself).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bahiḥ-stham* against *śarīra-āśritam*: the verse draws a line through the body — treasure outside it, the self inside it.
 
@@ -180,7 +180,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** By giving the body, all that becomes given, O noble sir — as in his words: to each, according to his desire, I give.
 
-**Word-by-word:** *śarīra-dānāt tat sarvaṃ dattaṃ bhavati māriṣa* (from the gift of the body, all that becomes given, O noble sir) · *yasya yasya yathā kāmas tasya tasya dadāmy aham* (to each and every one, according to desire, I give).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The second line breaks into quotation — his own proclaimed words return as evidence against delay.
 
@@ -194,7 +194,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Having thus spoken, you proclaimed it thrice daily in the city, O king. Was your word false, or the proclamation vain? Make it true, O best of kings, like Vaiśravaṇa.
 
-**Word-by-word:** *ity uktvā nagare rājan tri-kālaṃ ghoṣitaṃ tvayā* (having thus spoken, O king, you proclaimed thrice daily in the city) · *tvayā uktam anṛtaṃ rājan vṛthā ghoṣitam eva vā* (was what you spoke false, O king, or the proclamation vain?) · *tat satyaṃ kuru rājendra yathā vaiśravaṇas tathā* (make that true, O best of kings, just as Vaiśravaṇa [does]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Tri-kālam*, "thrice daily," turns a boast into a public record: the city heard it three times a day.
 
@@ -210,7 +210,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** "One must give to beggars" — such is my vow taken. And you beg me a favour: tell me, what shall I do for you?
 
-**Word-by-word:** *dātavyaṃ yācamānebhya iti me vratam āhitam* ("one must give to petitioners" — such is my vow undertaken) · *tvaṃ ca yācasi māṃ kāmaṃ brūhi kiṃ karavāṇi te* (and you beg me a favour — tell me, what shall I do for you?).
+**Word-by-word:** दातव्यम् (nom. sg. n. gerundive of √dā — to be given) · याचमानेभ्यः (dat. pl. m. pres. ptc. of √yāc — to those asking) · इति (indecl. — thus) · मे (gen. sg. — my) · व्रतम् (nom. sg. n. — vow; printed ब्रतम्) · आहितम् (nom. sg. n. — fixed) · त्वम् (nom. sg. — you) · च (indecl. — and) · याचसि (pres. 2 sg. of √yāc — you ask) · माम् (acc. sg. — me) · कामम् (acc. sg. m. — desire) · ब्रूहि (imper. 2 sg. of √brū — say) · किम् (indecl. — what) · करवाणि (pres. 1 sg. of √kṛ — should I do) · ते (gen. sg. — for you)
 
 **Imagery, sound & craft:** *Vratam āhitam*, "the vow laid upon [me]," is passive fate: the king presents himself as bound before he is persuaded.
 
@@ -224,7 +224,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Wealth, or anything at all, or even a kingdom, O bright-smiling lady?
 
-**Word-by-word:** *dhanaṃ vā yadi vā kiñcid rājyaṃ vā api śuci-smite* (wealth, or if anything, or even a kingdom, O sweet-smiling lady).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The ascending offer — wealth, anything, kingdom — ends in a question she will politely refuse in favour of the one thing unlisted.
 
@@ -238,7 +238,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Save me from unrighteousness, O king, and establish me in *dharma*.
 
-**Word-by-word:** *adharmaāt pāhi māṃ rājan dharmaṃ ca pratipādaya* (from unrighteousness save me, O king; and establish [me] in *dharma*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two imperatives, one verse: rescue and installation. The whole grove argument condenses into a single line.
 
@@ -252,7 +252,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Longing for a son, I choose no other, nor anything higher than a son; having offspring by you, may I practise highest *dharma* in the world.
 
-**Word-by-word:** *na anyaṃ vṛṇe putra-kāmā putrāt para-taraṃ na ca* (I choose no other, longing for a son, nor anything higher than a son) · *tvatto 'patya-vatī loke careyaṃ dharmam uttamam* (having offspring from you in the world, may I practise the highest *dharma*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Putra-kāmā*, "son-longing," names her desire without euphemism: the highest *dharma* she can imagine is motherhood lawfully reached.
 
@@ -266,7 +266,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** Three only are propertyless, O king: wife, slave, and son. What they acquire belongs to the one whose they are.
 
-**Word-by-word:** *traya eva adhanāḥ rājan bhāryā dāsaḥ tathā sutaḥ* (three alone are without property, O king: wife, slave, and son) · *yat te samadhigacchanti yasya ete tasya tad dhanam* (whatever they acquire, of whom they are, theirs is that wealth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The legal triad is recited like a verse of *smṛti*: wife, slave, son — the propertyless through whom an owner gains.
 
@@ -282,7 +282,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** For sons and for sustaining husbands women were created by the Self-born. A maiden either husbandless or childless — their birth is vain in the world, and no path exists for them.
 
-**Word-by-word:** *putrārthaṃ bhartṛ-poṣārthaṃ striyaḥ sṛṣṭāḥ svayambhuvā* (for the sake of sons, for sustaining husbands, women were created by the Self-born) · *apatiḥ vā api yā kanyā anapatyā ca yā bhavet* (or a maiden who is husbandless, or who is childless) · *tāsāṃ janma vṛthā loke gatir tāsāṃ na vidyate* (their birth is vain in the world; no path for them exists).
+**Word-by-word:** पुत्रार्थम् (indecl. — for sons: पुत्र + अर्थ) · भर्तृपोषार्थम् (indecl. — for maintaining a husband: भर्तृ + पोष + अर्थ) · स्त्रियः (nom. pl. f. — women; printed सख्रियः) · सृष्टाः (nom. pl. f. — created) · स्वयंभुवा (instr. sg. m. — by the self-born) · अपतिः (nom. sg. f. — without husband: अ + पति) · वा (indecl. — or) · अपि (indecl. — also) · या (nom. sg. f. — who) · कन्या (nom. sg. f. — maiden) · अनपत्या (nom. sg. f. — without offspring: अन + अपत्य) · च (indecl. — and) · या (nom. sg. f. — who) · भवेत् (opt. 3 sg. of √bhū — would be) · तासाम् (gen. pl. f. — of them) · जन्म (nom. sg. n. — birth) · वृथा (indecl. — in vain) · लोके (loc. sg. m. — in the world) · गतिः (nom. sg. f. — destiny) · तासाम् (gen. pl. f. — of them) · न (indecl. — not) · विद्यते (pres. pass. 3 sg. of √vid — is known)
 
 **Imagery, sound & craft:** Creation itself is cited as warrant: *svayambhū*, the Self-born, made women for sons and husbands — her request is obedience to the original design.
 
@@ -296,7 +296,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** I am Devayānī's maidservant, and Bhārgavī is subject to you. She and I are to be cherished by you, O king: accept me.
 
-**Word-by-word:** *devayānyāḥ bhujiṣyā asmi vaśyā ca tava bhārgavī* (I am Devayānī's maidservant; and Bhārgavī is subject to you) · *sā ca ahaṃ ca tvayā rājan bhajanīye bhajasva mām* (she and I are to be cherished by you, O king — accept me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse folds servitude into invitation: *bhajanīye*, "to be cherished," applied to both women, turns the hierarchy itself into the plea.
 

@@ -20,7 +20,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** By Śarmiṣṭhā, O greatly fortunate, Vṛṣaparvan's daughter — having heard his daughter there by Śarmiṣṭhā struck down, Kāvya —
 
-**Word-by-word:** *śarmiṣṭhayā mahābhāga duhitrā vṛṣaparvaṇaḥ* (by Śarmiṣṭhā, O great-fortuned, by Vṛṣaparvan's daughter) · *śrutvā duhitaraṃ kāvyas tatra śarmiṣṭhayā hatām* (having heard [his] daughter there by Śarmiṣṭhā struck, Kāvya).
+**Word-by-word:** शर्मिष्ठया (instr. sg. f. — by Śarmiṣṭhā) · महाभाग (voc. sg. m. — O blessed one) · दुहित्रा (instr. sg. f. — by the daughter) · वृषपर्वणः (gen. sg. m. — of Vṛṣaparvan) · श्रुत्वा (gerund of √śru — having heard) · दुहितरम् (acc. sg. f. — daughter) · काव्यः (nom. sg. m. — Kāvya) · तत्र (indecl. — there) · शर्मिष्ठया (instr. sg. f. — by Śarmiṣṭhā) · हताम् (acc. sg. f. — killed)
 
 **Imagery, sound & craft:** The report's tail (1.72.40) flows straight into the father's hearing — no interval of disbelief.
 
@@ -34,7 +34,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** With haste he went forth from grief, seeking his daughter in the forest; having seen his daughter, Kāvya, Devayānī then, in the forest —
 
-**Word-by-word:** *tvarayā niryayau duḥkhān mārgamāṇaḥ sutāṃ vane* (with haste went forth out of grief, seeking his daughter in the wood) · *dṛṣṭvā duhitaraṃ kāvyo devayānīṃ tato vane* (having seen his daughter, Kāvya, Devayānī then, in the forest — cell prints *दष्ट्ा*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Duḥkhāt* — out of grief — is given as the engine of the journey.
 
@@ -48,7 +48,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** With both arms having embraced [her], sorrowful, he spoke the word: "By own faults all people bring [upon themselves] both sorrow and joy;"
 
-**Word-by-word:** *bāhubhyāṃ sampariṣvajya duḥkhito vākyam abravīt* (with both arms having embraced, sorrowful, spoke a word) · *ātma-doṣair niyacchanti sarvaṃ (?) duḥkha-sukhe janāḥ* — all people by own-faults obtain sorrow-and-joy (cell prints *नियच्छन्ति सर्वे*, probably for नियमयन्ति/प्राप्नुवन्ति readings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The embrace precedes the doctrine — tenderness first, karma-philosophy second.
 
@@ -62,7 +62,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "I deem some misdeed of yours exists, of which this expiation is made."
 
-**Word-by-word:** *manye duścaritaṃ te 'sti yasyeyaṃ niṣkṛtiḥ kṛtā* (I think a misdeed of yours is, whose this expiation is made).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A single hemistich does theodicy's whole work: the well as payment.
 
@@ -78,7 +78,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "Expiation [may] be for me or not — listen attentively to my [words]!"
 
-**Word-by-word:** *niṣkṛtim me 'stu vā māstu śṛṇuṣvāvahito mama* (expiation for me be or be-not, listen attentively to mine).
+**Word-by-word:** निष्कृतिः (nom. sg. f. — recompense; printed निष्कृतिर्) · मे (gen. sg. — for me; printed में) · अस्तु (imper. 3 sg. of √as — let there be; printed ऽस्तु) · वा (indecl. — or) · मा (indecl. — not) · अस्तु (imper. 3 sg. — let be; printed मास्तु) · शृणुष्व (imper. 2 sg. of √śru — listen) · अवहितः (nom. sg. m. — attentive) · मम (gen. sg. — to me)
 
 **Imagery, sound & craft:** She sets the theodicy aside with a courtesy (*astu vā māstu*) and proceeds to evidence.
 
@@ -92,7 +92,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "What was said to me by Śarmiṣṭhā, Vṛṣaparvan's daughter — 'true indeed is this,' she said, 'of the Daityas you are a singer!'"
 
-**Word-by-word:** *śarmiṣṭhayā yad uktāsmi duhitrā vṛṣaparvaṇaḥ* (what was said to me by Śarmiṣṭhā, Vṛṣaparvan's daughter) · *satyaṃ kilaitat sā prāha daityānām asi gāyanaḥ* ("true indeed is this," she declared — "of the Daityas you are a singer").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Gāyanaḥ* — bard/singer — the caste-slur at the report's head.
 
@@ -106,7 +106,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "Thus indeed tells me Śarmiṣṭhā, Vṛṣaparvan's [daughter]: a word sharp and harsh, wrath-red-eyed exceedingly:"
 
-**Word-by-word:** *evaṃ hi me kathayati śarmiṣṭhā vārṣaparvaṇī* (thus indeed tells me Śarmiṣṭhā, Vārṣaparvaṇī) · *vacanaṃ tīkṣṇa-paruṣaṃ krodha-raktekṣaṇā bhṛśam* (a word sharp-harsh, wrath-red-eyed exceedingly).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The report quotes by atmosphere first (red eyes) and words second.
 
@@ -120,7 +120,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "'Of one praising ever the daughter, of one begging, of one accepting-gifts; I however [am daughter] of one praised, of one giving, of one not-accepting-gifts!'"
 
-**Word-by-word:** *stuvato duhitā nityaṃ yācataḥ pratigṛhnataḥ* (of one praising ever the daughter, of one begging, of one accepting) · *ahaṃ tu stūyamānasya dadato 'pratigṛhnataḥ* (I however, of one praised, of one giving, of one non-accepting).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The insult is requoted verbatim from 1.72.10 — the deposition establishes the record.
 
@@ -134,7 +134,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "This said to me Śarmiṣṭhā, Vṛṣaparvan's daughter — anger-red-eyed, pride-filled — again and again."
 
-**Word-by-word:** *idaṃ mām āha śarmiṣṭhā duhitā vṛṣaparvaṇaḥ* (this said to me Śarmiṣṭhā, Vṛṣaparvan's daughter) · *krodha-saṃrakta-nayanā darpa-pūrṇā punaḥ punaḥ* (wrath-reddened-eyed, pride-filled, again and again).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Punaḥ punaḥ* — repetition as aggravation: the insult was a campaign, not a slip.
 
@@ -148,7 +148,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "'If I, father, [am] of a praising one, of a gift-accepting one the daughter, I shall propitiate Śarmiṣṭhā' — thus told to my companion by me."
 
-**Word-by-word:** *yady ahaṃ stuvatas tāta duhitā pratigṛhnataḥ* (if I, father, of a praising one, of a gift-accepting the daughter [am]) · *prasādayiṣye śarmiṣṭhām ity uktā tu sakhī mayā* ("I shall propitiate Śarmiṣṭhā" — thus said to [my] companion by me; cell prints *प्रतिगृह्गतः*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Her own reported words show the de-escalation she attempted — and its failure.
 
@@ -162,7 +162,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "'Even thus spoken-to, exceedingly me she, having seized, in the lonely forest into a well threw; having thrown, home came!'"
 
-**Word-by-word:** *uktāpy evaṃ bhṛśaṃ māṃ sā nigṛhya vijane vane* (even thus addressed, exceedingly me she having seized, in the lonely wood) · *kūpe prakṣepayām āsa prakṣipya gṛham āgamat* (into a well she threw [me]; having thrown, home came).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Uktāpi* — even after being spoken to — closes the deposition: apology answered by assault.
 
@@ -178,7 +178,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "Of a praising one the daughter not [are] you, of a begging, of a gift-accepting; of a non-praising, of one praised, the daughter, Devayānī, [are] you!"
 
-**Word-by-word:** *stuvato duhitā na tvaṃ yācataḥ pratigṛhnataḥ* (of a praising one the daughter not [are] you, of a begging, of a gift-accepting) · *astotuḥ stūyamānasya duhitā devayāny asi* (of a non-praiser, of one praised, the daughter, Devayānī, you are).
+**Word-by-word:** स्तुवतः (gen. sg. m. pres. ptc. of √stu — of one praising) · दुहिता (nom. sg. f. — daughter) · न (indecl. — not) · त्वम् (nom. sg. — you) · याचतः (gen. sg. m. pres. ptc. of √yāc — of one asking) · प्रतिगृह्मतः (printed; read प्रतिगृह्णतः — of one accepting) · अस्तोतुः (gen. sg. m. — of one not praising: अ + स्तु) · स्तूयमानस्य (gen. sg. m. pres. pass. ptc. of √stu — of one being praised) · दुहिता (nom. sg. f. — daughter) · देवयानी (nom. sg. f. — Devayānī) · असि (pres. 2 sg. of √as — you are)
 
 **Imagery, sound & craft:** The insult's three participles are negated one by one and replaced with their opposites — grammar as rebuttal.
 
@@ -192,7 +192,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "Vṛṣaparvan himself knows that, Śakra and King Nāhuṣa too: inconceivable Brahman, unchanda[s?]... sovereign indeed [is] my power."
 
-**Word-by-word:** *vṛṣaparvaiv tad veda śakro rājā ca nāhuṣaḥ* (Vṛṣaparvan himself knows that, Śakra and King Nāhuṣa too) · *acintyaṃ brahma nirdachanddham aiśvaraṃ hi balaṃ mama* (inconceivable Brahman, ... sovereign indeed [is] my strength — cell prints *निर्दछन्द्धम्* for निर्द्वन्द्वम् readings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Witnesses are named from both worlds: the asura king, Indra, and — pointedly — Yayāti.
 
@@ -206,7 +206,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "I know the life-giving lore, in this world eternal, sure, by which a dead creature revives, O lotus-eyed one!"
 
-**Word-by-word:** *jānāmi jīvinīṃ vidyāṃ lokesmij śāśvatīṃ dhruvam* (I know the life-giving lore, in this world eternal, firm — cell prints *लोकेस्मिज्*, *घ्रुवम्*) · *mṛtaḥ saṃjīvate jantur yayā kamala-locane* (by which a dead being revives, O lotus-eyed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The lore is brandished in the consolation — the secret named to the daughter who already knows its cost.
 
@@ -220,7 +220,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "Boasting of own virtues having made, a good man suffers. Therefore to speak I am unable; you know what my strength [is]."
 
-**Word-by-word:** *katthanam sva-guṇānāṃ ca kṛtvā tapyati sajjanaḥ* (boasting of own qualities having made, suffers a good person) · *tato vaktum aśakto 'smi tvaṃ me jānāsi yad balam* (therefore to speak unable am I; you know what [is] my strength).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Modesty topos: the boast is cut by the decorum that forbids it.
 
@@ -234,7 +234,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "Therefore arise; let us go to our own home, O lineage-delighter. Forbearance having made, O wide-eyed one — forgiveness-essenced indeed [are] the good."
 
-**Word-by-word:** *tasmād uttiṣṭha gacchāmaḥ sva-gṛhaṃ kula-nandini* (therefore arise, let us go to our own home, O lineage-gladdener) · *kṣamāṃ kṛtvā viśālākṣi kṣamā-sārā hi sādhavaḥ* (forbearance having practiced, O wide-eyed — forgiveness-essence indeed [are] the righteous).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kṣamāsārāḥ* — the good whose essence is forgiveness — the vindication's moral conclusion.
 
@@ -248,7 +248,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "And whatever anything pervading, on earth or in heaven, of that I the lord eternally — by the pleased Self-Born declared [am]."
 
-**Word-by-word:** *yac ca kiṃcit sarvagataṃ bhūmau vā yadi vā divi* (and whatever anything all-pervading, on earth or in heaven) · *tasyāham īśvaro nityaṃ tuṣṭenoktaḥ svayaṃbhuvā* (of that I [am] the lord eternally, by the pleased Self-Born declared).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cosmic claim returns after the modesty — structure: credential, decorum, cosmology.
 
@@ -262,7 +262,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** "I release the waters for creatures' welfare-desire; I nourish all the herbs — thus truth I tell you!"
 
-**Word-by-word:** *ahaṃ jalaṃ vimuñcāmi prajānāṃ hita-kāmyayā* (I let loose the waters, for creatures' welfare's sake) · *puṣṇāmy auṣadhayoḥ (?) sarvā iti satyaṃ bravīmi te* (I nourish all the herbs — thus truth I tell you; cell prints *पुष्णाम्यौषधयः*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Rain and herbs: the guru's cosmic functions are agricultural — the world's priest as weather.
 
@@ -276,7 +276,7 @@ Ghūrṇikā reports that Devayānī was struck down in the forest by Śarmiṣ�
 
 **What happens:** Thus dejection-attained, wrath-tormented her father with sweet, smooth words consoled her.
 
-**Word-by-word:** *evaṃ viṣādam āpannāṃ manyunā samprapīḍitām* (thus dejection-reached, by anger much-tormented) · *vacanair madhuraiḥ ślakṣṇaiḥ sāntvayām āsa tāṃ pitā* (with words sweet and smooth consoled her the father).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The narrator seals the speech with its intended effect — consolation — before the next range revokes it.
 

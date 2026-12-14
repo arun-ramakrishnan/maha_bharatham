@@ -20,7 +20,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** Then after long time, Devayānī, O best of kings, to that very forest went forth for play, fair-hued.
 
-**Word-by-word:** *atha dīrghasya kālasya devayānī nṛpottama* (then after long time, Devayānī, O best of kings) · *vanaṃ tad eva niryātā krīḍārtha varavarṇinī* (to that very forest gone forth for play, fair-complexioned).
+**Word-by-word:** अथ (indecl. — now) · दीर्घस्य (gen. sg. m. — of a long) · कालस्य (gen. sg. m. — time) · देवयानी (nom. sg. f. — Devayānī) · नृपोत्तम (voc. sg. m. — best of kings) · वनम् (acc. sg. n. — forest) · तत् (acc. sg. n. — that) · एव (indecl. — indeed) · निर्याता (nom. sg. f. — gone out) · क्रीडार्थम् (indecl. — for play: क्रीडा + अर्थ; printed क्रीडार्थ) · वरवर्णिनी (nom. sg. f. — fair-complexioned woman)
 
 **Imagery, sound & craft:** *Tad eva vanam* — that very forest: the exact stage of the feud, restaged.
 
@@ -34,7 +34,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** With that thousand-maidservant [train], together with Śarmiṣṭhā then, to that very place having arrived, as she wished she wandered.
 
-**Word-by-word:** *tena dāsī-sahasreṇa sārdhaṃ śarmiṣṭhayā tadā* (with that thousand-maidservant [host], together with Śarmiṣṭhā then) · *tam eva deśaṃ sampraprapya yathākāmaṃ cacāra sā* (that very place having reached, as-desired she wandered).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The terms made visible: princess, thousand maids, and the ex-princess among them.
 
@@ -48,7 +48,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** With those companions together, all exceedingly delighted, sporting, intent, all, drinking madhumādhvī [wine] —
 
-**Word-by-word:** *tābhiḥ sakhībhiḥ sahitā sarvābhir muditā bhṛśam* (with those companions together, with all, delighted exceedingly) · *krīḍantyo 'bhiratāḥ sarvāḥ pibantyo madhumādhvīm* (sporting, intent, all, drinking the honey-wine).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Present participles crowd the verse: sporting, drinking, delighting — a frolic suspended mid-motion.
 
@@ -62,7 +62,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** Eating varied foods, biting fruits, and again Nāhuṣa the king, game-desiring, by chance —
 
-**Word-by-word:** *khādantyo vividhān bhakṣyān vidaśantyaḥ phalāni ca* (eating various edibles, biting into fruits) · *punaś ca nāhuṣo rājā mṛga-lipsur yadṛcchayā* (and again Nāhuṣa the king, deer-desiring, by chance).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yadṛcchayā* — by chance — the epic's fate-word, doing the plotting.
 
@@ -76,7 +76,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** That very place having reached, water-seeking, fatigue-worn, he saw Devayānī, Śarmiṣṭhā, and those women.
 
-**Word-by-word:** *tam eva deśaṃ sampraprapyo jalārthī śrama-karśitaḥ* (that very place having reached, water-desiring, toil-thinned) · *dadarśa devayānīṃ sa śarmiṣṭhāṃ tās ca yoṣitaḥ* (he saw Devayānī, Śarmiṣṭhā, and those women).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The second arrival mirrors the first (1.72.15): thirst and fatigue, the accidental king.
 
@@ -92,7 +92,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** Drinking and sporting, adorned with divine ornaments — on an excellent divine seat, decked with all jewels, seated he saw Devayānī, bright-smiling.
 
-**Word-by-word:** *pibantīr lalāmānāś ca divyābharaṇa-bhūṣitāḥ* (drinking and sporting, divine-ornament-adorned — cell prints *ललमानाश्च*) · *āsana-pravare divye sarva-ratna-vibhūṣite* (on an excellent divine seat, all-jewel-decked — cell prints *सर्वरन्नविभूषिते*) · *upaviṣṭāṃ ca dadŗśe devayānīṃ śuci-smitām* (seated he saw Devayānī, bright-smiling — cell prints *दद्दशे*).
+**Word-by-word:** पिबन्तीः (acc. pl. f. pres. ptc. of √pā — drinking; printed पिबन्तीर्) · ललमानाः (acc. pl. f. — delighting; printed ललमानाश्) · च (indecl. — and) · दिव्याभरणभूषिताः (acc. pl. f. — adorned with divine ornaments: दिव्य + आभरण + भूषित) · आसनप्रवरे (loc. sg. n. — on the best seat: आसन + प्रवर) · दिव्ये (loc. sg. n. — divine) · सर्वरत्नविभूषिते (loc. sg. n. — adorned with all jewels: सर्व + रत्न + विभूषित; printed सर्वरन्न) · उपविष्टाम् (acc. sg. f. — seated) · च (indecl. — and) · ददर्श (perf. 3 sg. of √dṛś — saw; printed दद्दशे) · देवयानीम् (acc. sg. f. — Devayānī) · शुचिस्मिताम् (acc. sg. f. — of pure smile)
 
 **Imagery, sound & craft:** A three-line cell enthrones her before the king sees the maid at her feet.
 
@@ -106,7 +106,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** Matchless in form among those women, the excellent-limbed [lady]; from the seat then a little below, gold-adorned —
 
-**Word-by-word:** *rūpeṇāpratimāṃ tāsāṃ strīṇāṃ madhye varāṅganām* (in beauty matchless among those women, the excellent-limbed — cell prints *खीणां* for स्त्रीणां) · *āsanādya tataḥ kiṃcid vihīnāṃ hemabhūṣitām* (from the seat somewhat below, gold-ornamented — cell prints *आसनाद्य*, *विहीनां*-form).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The seating geography is the settlement's diagram: throne, footstool, masseuse.
 
@@ -120,7 +120,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** And the Asura-lord's daughter too, seated, lovely-smiling, he saw massaging the brāhmaṇa maiden's feet, blameless.
 
-**Word-by-word:** *asureindra-sutāṃ cāpi niṣaṇṇāṃ cāruhāsinīm* (and the Asura-lord's daughter too, seated, beautiful-smiling) · *dadarśa pādau viprāyāḥ saṃvahantīm aninditām* (he saw [her] massaging the two feet of the brāhmaṇa maiden, blameless).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃvahantīm* — massaging — the servitude's most intimate visible form.
 
@@ -134,7 +134,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** Singing then, dancing, playing then, O Bhārata — matchless Yayāti having been seen, with modesty bowed they stood.
 
-**Word-by-word:** *gāyantyo 'tha pranṛtyantyo vādayantyo 'tha bhārata* (singing then, dancing forth, playing then, O Bhārata) · *dṛṣṭvā yayātim atulaṃ lajhayāvanatāḥ sthitāḥ* (matchless Yayāti having seen, with shame bowed they stood — cell prints *लञ्चयाऽवनताः*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The music stops into a bow — performance yields to presence.
 
@@ -150,7 +150,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "By two thousands of maidens, two maidens surrounded — gotras and names of you both I ask, O fair ones!"
 
-**Word-by-word:** *dvābhyāṃ kanyā-sahasrābhyāṃ dve kanye parivārite* (by two thousand-maidens [hosts], two maidens surrounded) · *gotre ca nāmanī caiva dvayoḥ pṛcchamy ahaṃ śubhe* (gotras and names of you two I ask, O fair ones).
+**Word-by-word:** द्वाभ्याम् (instr. dual f. — by two) · कन्यासहस्राभ्याम् (instr. dual n. — by thousands of maidens: कन्या + सहस्र) · द्वे (nom. dual f. — two) · कन्ये (nom. dual f. — maidens) · परिवारिते (nom. dual f. — surrounded) · गोत्रे (nom. dual n. — clans) · च (indecl. — and) · नामनी (nom. dual n. — names) · च (indecl. — and) · एव (indecl. — indeed) · द्वयोः (gen. dual f. — of the two) · पृच्छामि (pres. 1 sg. of √prach — I ask; printed पृच्छमि) · अहम् (nom. sg. — I) · शुभे (voc. sg. f. — O auspicious one)
 
 **Imagery, sound & craft:** He counts the retinues first — two thousands — rank read off retinue size.
 
@@ -164,7 +164,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "I shall tell; take my word, O lord of men. Śukra by name [is] the asuras' guru; his daughter know me to be."
 
-**Word-by-word:** *ākhyāsyāmy aham ādatsva vacanaṃ me narādhipa* (I shall relate; receive my word, O lord of men) · *śukro nāmāsura-guruḥ sutāṃ jānīhi tasya mām* (Śukra by name, the asuras' guru; his daughter know me [to be]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Identification by office once more (cf. 1.72.20's verb-riddle, now a noun).
 
@@ -178,7 +178,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "And this [is] my companion [and] maidservant, where I [go] there-going — Vṛṣaparvan's daughter, Śarmiṣṭhā, of the Dānava-lord."
 
-**Word-by-word:** *iyaṃ ca me sakhī dāsī yatrāhaṃ tatra gāminī* (and this [is] my companion, maidservant, where I [am] there-going) · *duhitā dānava-indrasya śarmiṣṭhā vṛṣaparvaṇaḥ* (daughter of the Dānava-lord, Śarmiṣṭhā, of Vṛṣaparvan).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sakhī dāsī* — companion-maid — the settlement's double title in two words.
 
@@ -194,7 +194,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "How indeed [is] she your companion [and] maid, this fair-hued maiden — the Asura-lord's daughter, fair-browed? Supreme curiosity indeed [is] mine!"
 
-**Word-by-word:** *kathaṃ tu te sakhī dāsī kanyeyaṃ varavarṇinī* (how indeed [is] she your companion, maidservant, this fair-complexioned maiden) · *asureindra-sutā subhrūḥ paraṃ kautūhalaṃ hi me* (the Asura-lord's daughter, fair-browed — supreme curiosity indeed [is] mine).
+**Word-by-word:** कथम् (indecl. — how) · तु (indecl. — but) · ते (gen. sg. — your) · सखी (nom. sg. f. — friend) · दासी (nom. sg. f. — slave) · कन्या (nom. sg. f. — maiden) · इयम् (nom. sg. f. — this) · वरवर्णिनी (nom. sg. f. — fair-complexioned) · असुरेन्द्रसुता (nom. sg. f. — daughter of the lord of the Asuras: असुरेन्द्र + सुता) · सुभ्रूः (nom. sg. f. — fair-browed) · परम् (indecl. — extreme) · कौतूहलम् (nom. sg. n. — curiosity) · हि (indecl. — for) · मे (gen. sg. — my)
 
 **Imagery, sound & craft:** *Kautūhala* — curiosity — named outright as the question's motive.
 
@@ -208,7 +208,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "Not a goddess, not a Gandharvī, not a Yakṣī, not a Kinnarī — never such-formed a woman by me seen before on earth!"
 
-**Word-by-word:** *naiva devī na gandharvī na yakṣī na ca kinnarī* (not indeed a goddess, not a Gandharvī, not a Yakṣī, not a Kinnarī) · *naivaṃ-rūpā mayā nārī dṛṣṭapūrvā mahī-tale* (never such-formed a woman by me seen before on earth's surface).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The catalogue of celestial females exhausts itself: she is none of them, and beyond them.
 
@@ -222,7 +222,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "Like Śrī herself, wide-lotus-eyed, by all marks beautiful — the Asura-lord's daughter, the maiden, adorned with every ornament."
 
-**Word-by-word:** *śrīr ivāyatapadmākṣī sarva-lakṣaṇa-śobhanā* (like Śrī herself, wide-lotus-eyed, by every mark lovely) · *asureindra-sutā kanyā sarvālaṅkāra-bhūṣitā* (the Asura-lord's daughter, the maiden, with every ornament adorned).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The Śrī-comparison is the epic's supreme compliment-formula.
 
@@ -236,7 +236,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "By destiny struck [is] this fair-browed [one], or else by tapas too — otherwise this faultless-limbed [would] not here be a maidservant."
 
-**Word-by-word:** *daivenopahatā subhrūr utāho tapasāpi vā* (by destiny struck, fair-browed, or else by austerity too) · *anyathaiṣā '[na]vadyāṅgī dāsī neha bhaviṣyati* (otherwise this faultless-limbed would not here be a maidservant).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two causal candidates — fate or tapas — the epic's twin engines, offered as hypotheses.
 
@@ -250,7 +250,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "By her beauty your beauty would not be at all comparable; by a past misdeed this [one] has become your maidservant, alas!"
 
-**Word-by-word:** *asyā rūpeṇa te rūpaṃ na kiṃcit sadṛśaṃ bhavet* (by her beauty your beauty would not be at all like) · *purā duścaritene yaṃ tava dāsī bhavaty aho* (by a past misdeed this [one] your maidservant becomes, alas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The comparison is quantitative: not less, but *na kiṃcit sadṛśam* — not at all like.
 
@@ -266,7 +266,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "Everyone indeed, O best of men, follows the decree. Fate-ordained having deemed [it], do not make varied tales!"
 
-**Word-by-word:** *sarva eva nara-śreṣṭha vidhānam anuvartate* (everyone indeed, O best of men, follows the ordinance) · *vidhāna-vihitaṃ matvā mā vicitrāḥ kathāḥ kṛthāḥ* (fate-ordained having thought, do not make manifold stories — cell prints *कथाःकृथाः*).
+**Word-by-word:** सर्वः (nom. sg. m. — everyone; printed सर्व) · एव (indecl. — indeed) · नरश्रेष्ठ (voc. sg. m. — best of men) · विधानम् (acc. sg. n. — fate, ordinance) · अनुवर्तते (pres. 3 sg. of anu-√vṛt — follows) · विधानविहितम् (acc. sg. n. — ordained by fate: विधान + विहित) · मत्वा (gerund of √man — having known) · मा (indecl. — do not) · विचित्राः (acc. pl. f. — varied) · कथाः (acc. pl. f. — stories) · कृथाः (imper. 2 sg. of √kṛ — make; printed कृथाः)
 
 **Imagery, sound & craft:** *Mā vicitrāḥ kathāḥ kṛthāḥ* — don't embroider tales: a rebuke to his theorizing.
 
@@ -280,7 +280,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "King-like [are] your form and dress, and brāhmaṇic speech you bear. Who by name [are] you, and whence [are] you, and whose son [are] you? Tell me!"
 
-**Word-by-word:** *rājavad rūpa-veṣau te brāhmīṃ vācaṃ bibharṣi ca* (king-like your form-and-dress [are], and brāhmaṇic speech you bear — cell prints *रूपवेषौं* dual) · *ko nāma tvaṃ kutaś cāsi kasya putraś ca śaṃsa me* (who by name [are] you, and whence, and whose son — tell me!).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** She reads him as he read her: form, dress, speech inventoried.
 
@@ -294,7 +294,7 @@ After a long time, fair-complexioned Devayānī goes forth again to that very fo
 
 **What happens:** "By brahmacarya the whole Veda [has] come to my ear-path. A king [am] I and a king's son, Yayāti thus famed."
 
-**Word-by-word:** *brahmacaryeṇa vedo me kṛtsnaḥ śruti-pathaṃ gataḥ* (by studentship the Veda whole to ear-path gone) · *rājāhaṃ rājaputraś ca yayātir iti viśrutaḥ* (a king I, and a king's son, Yayāti thus renowned).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The whole Veda entering the *ear-path* — hearing as ingestion (cf. 1.70.70's nectar).
 

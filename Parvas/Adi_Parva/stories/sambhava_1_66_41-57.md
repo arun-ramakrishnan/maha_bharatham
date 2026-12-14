@@ -20,7 +20,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Kadrū's serpent sons are named.
 
-**Word-by-word:** *śeṣaḥ anantaḥ vāsukiḥ takṣakaḥ bhujaṅgamaḥ* (Śeṣa, Ananta, Vāsuki, the serpent Takṣaka) · *kūrmaḥ kulikaḥ* (Kūrma, Kulika) · *kādraveyāḥ prakīrtitāḥ* (celebrated as Kadrū's sons).
+**Word-by-word:** शेषः (nom. sg. m. — Śeṣa; printed शेषोऽ) · अनन्तः (nom. sg. m. — Ananta) · वासुकिः (nom. sg. m. — Vāsuki) · च (indecl. — and) · तक्षकः (nom. sg. m. — Takṣaka) · च (indecl. — and) · भुजङ्गमः (nom. sg. m. — serpent) · कूर्मः (nom. sg. m. — Kūrma) · च (indecl. — and) · कुलिकः (nom. sg. m. — Kulika) · च (indecl. — and) · एव (indecl. — indeed) · काद्रवेयाः (nom. pl. m. — sons of Kadrū) · प्रकीर्तिताः (nom. pl. m. — proclaimed)
 
 **Imagery, sound & craft:** The earth-bearers and the sacrificial villain share one mother.
 
@@ -34,7 +34,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Gandharvas are listed, Dhṛtarāṣṭra among them.
 
-**Word-by-word:** *bhīmasenaḥ ugrasenaḥ suparṇaḥ varuṇaḥ* · *gopatiḥ dhṛtarāṣṭraḥ sūryavarcaḥ saptamaḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Some names are shared with the epic's mortals.
 
@@ -48,7 +48,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** More Gandharvas, famed and self-controlled, are named.
 
-**Word-by-word:** *satyavāk arkakarṇaḥ prayutaḥ viśrutaḥ* · *bhīmaḥ citrarathaḥ* · *vikhyātaḥ sarvavit dhaśī* (famed, all-knowing, self-controlled).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "All-knowing" exalts the celestial musicians.
 
@@ -62,7 +62,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** The sixteen Mauneya Devagandharvas end with Nārada.
 
-**Word-by-word:** *śāliśirāḥ parjanyaḥ caturdaśaḥ* · *kaliḥ pañcadaśaḥ* · *nāradaḥ ṣoḍaśaḥ* · *mauneyāḥ parikīrtitāḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Nārada's last place is a quiet joke: the famous last.
 
@@ -76,7 +76,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Prādhā's daughters begin to be listed.
 
-**Word-by-word:** *prabhūtāni anyāni* (other abundant ones) · *anavadyām manum vaṃśām asurām mārgaṇapriyām*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The list shifts from sons to daughters.
 
@@ -90,7 +90,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Prādhā bears daughters; Prādheya Gandharvas are named.
 
-**Word-by-word:** *arūpām subhagām bhāsīm* (Arūpā, Subhagā, Bhāsī) · *prādhā vyajāyata* (Prādhā brought forth) · *siddhaḥ pūrṇaḥ barhiḥ pūrṇāyuḥ mahāyaśāḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Names meaning formless, fortunate, shining.
 
@@ -104,7 +104,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** The ten Prādheya Gandharvas are completed.
 
-**Word-by-word:** *brahmacārī ratiguṇaḥ suparṇaḥ saptamaḥ* · *viśvāvasuḥ bhānuḥ sucandraḥ daśamaḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The count to ten closes the set.
 
@@ -118,7 +118,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** The Prādheyas are closed and the Apsaras line opened.
 
-**Word-by-word:** *prādheyāḥ parikīrtitāḥ* (celebrated as Prādheya) · *apasarasāṃ vaṃśam* (the Apsarases' lineage) · *viditam puṇyalakṣaṇam* (known, marked by merit).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Auspicious-featured" praises the dancers.
 
@@ -132,7 +132,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Ariṣṭā bore Apsarases from Kaśyapa.
 
-**Word-by-word:** *ariṣṭā asūta subhagā devī* (Ariṣṭā the blessed goddess bore) · *devarṣitaḥ purā* (from the divine sage of old) · *alambuṣā miśrakeśī vidyutparṇā tilottamā*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names shimmer: lightning-leaf, sesame-beauty.
 
@@ -146,7 +146,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Eight more Apsarases are named.
 
-**Word-by-word:** *aruṇā rakṣitā rambhā manoramā* · *keśinī subāhuḥ suratā surajā tathā*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Rambhā is famous from other tales.
 
@@ -160,7 +160,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Supriyā and Atibāhu are Apsarases; Hāhā, Hūhū, and Tumburu are foremost Gandharvas.
 
-**Word-by-word:** *supriyā atibāhuḥ* · *hāhā hūhūḥ tumburuḥ* · *catuḥ smṛtā gandharvasattamāḥ* (four remembered as best of Gandharvas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names Hāhā and Hūhū are pure sound, like song.
 
@@ -176,7 +176,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Kapilā's offspring include nectar, Brāhmaṇas, cows, Gandharvas, and Apsarases.
 
-**Word-by-word:** *amṛtam brāhmaṇāḥ gāvaḥ gandharvāpsarasām* (nectar, Brāhmaṇas, cows, Gandharvas and Apsarases) · *kapilāyāḥ apatyaṃ* (Kapilā's offspring) · *purāṇe prakīrtitāḥ* (celebrated in the Purāṇa).
+**Word-by-word:** अमृतम् (nom. sg. n. — nectar) · ब्राह्मणाः (nom. pl. m. — Brahmins) · गावः (nom. pl. f. — cows) · गन्धर्वाप्सरसः (nom. pl. m. — Gandharvas and Apsarases: गन्धर्व + अप्सरस्) · तथा (indecl. — and) · अप्यते (printed; obscure — perhaps आप्यते) · कपिलायाः (gen. sg. f. — of Kapilā; printed कपिलायास्) · तु (indecl. — but) · पुराणे (loc. sg. n. — in the Purāṇa) · परिकीर्तितम् (nom. sg. n. — fully declared)
 
 **Imagery, sound & craft:** The verse itself names the offspring: nectar, Brāhmaṇas, cows, and the celestial artists.
 
@@ -194,7 +194,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** The narrator closes the origin account of all beings.
 
-**Word-by-word:** *evaṃ sarvaprāṇināṃ saṃbhavaḥ* (thus the origin of all beings) · *samyaṅmayā kathitaḥ* (truly told by me) · *gandharvāpsarasām api* (of Gandharvas and Apsarases too).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The store cell at this verse number is the Kadrū verse from the daughters' list, with BORI markers.
 
@@ -208,7 +208,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** The account also covers serpents, birds, Rudras, Maruts, cows, and Brāhmaṇas.
 
-**Word-by-word:** *bhujaṅgānāṃ suparṇānāṃ rudrāṇāṃ marutāṃ tathā* · *gavāṃ ca brāhmaṇānāṃ ca* · *śrīmatāṃ puṇyakarmaṇām*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The final list gathers beasts, gods, and priests.
 
@@ -222,7 +222,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** The genealogy is praised as life-giving and sweet to hear.
 
-**Word-by-word:** *āyuṣyaḥ eva puṇyaḥ ca dhanyaḥ* (giving life, meritorious, auspicious) · *śrutisukhāvahaḥ* (bringing pleasure to the ear) · *śrotavyaḥ śrāvyaḥ ca anasūyatā* (to be heard and recited by the envious-free).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The text praises itself as medicine for the ear.
 
@@ -236,7 +236,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** Reciting the genealogy before gods and Brāhmaṇas brings progeny, wealth, fame, and heaven.
 
-**Word-by-word:** *imam vaṃśam yaḥ paṭhet niyamena* (whoever recites this line with discipline) · *brāhmaṇadevasannidhau* (in the presence of Brāhmaṇas and gods) · *apatyalābham labhate puṣkalam* (obtains abundant progeny) · *śriyaṃ yaśaḥ pretya ca śobhanāṃ gatim* (prosperity, fame, and after death a noble goal).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The promise converts a list into a ritual reward.
 
@@ -252,7 +252,7 @@ Kadrū's sons are Śeṣa, Ananta, Vāsuki, the serpent Takṣaka, Kūrma, and K
 
 **What happens:** The chapter colophon closes.
 
-**Word-by-word:** *saṃbhavaparvaṇi* (in Saṃbhavaparva) · *ṣaṭṣaṣṭitamaḥ adhyāyaḥ* (the sixty-sixth chapter).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The store colophon's print garble *षट्दृष्टितम* is quoted as found.
 

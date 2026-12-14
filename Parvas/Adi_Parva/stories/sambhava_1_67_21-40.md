@@ -20,7 +20,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** The sons of Dhara, Āpa, and Dhruva are named.
 
-**Word-by-word:** *dharasya putraḥ draviṇaḥ hutahavyavahaḥ tathā* · *āpasya putraḥ vaitaṇḍyaḥ śramaḥ śāntaḥ muniḥ* · *dhruvasya putraḥ kālaḥ lokaprakālanaḥ*.
+**Word-by-word:** धरस्य (gen. sg. m. — of Dhara) · पुत्रः (nom. sg. m. — son) · द्रविणः (nom. sg. m. — Draviṇa) · हुतहव्यवहः (nom. sg. m. — bearer of offered oblations: हुत + हव्य + वह) · तथा (indecl. — and) · आपस्य (gen. sg. m. — of Āpa) · पुत्रः (nom. sg. m. — son) · वैतण्ड्यः (nom. sg. m. — Vaitaṇḍya) · श्रमः (nom. sg. m. — Śrama) · शान्तः (nom. sg. m. — Śānta) · मुनिः (nom. sg. m. — sage) · तथा (indecl. — and) · ध्रुवस्य (gen. sg. m. — of Dhruva) · पुत्रः (nom. sg. m. — son) · भगवान् (nom. sg. m. — blessed) · कालः (nom. sg. m. — Kāla) · लोकप्रकालनः (nom. sg. m. — devourer of the worlds: लोक + प्रकालन)
 
 **Imagery, sound & craft:** Kāla, Time, is the pole-star's son.
 
@@ -34,7 +34,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Soma's son is Varcas; Manoharā bears Śiśira, Prāṇa, Ramaṇa.
 
-**Word-by-word:** *somasya tu sutaḥ varcāḥ* (the son of Soma, Varcas) · *varcasvī yena jāyate* (by whom one becomes radiant) · *manoharāyāḥ śiśiraḥ prāṇaḥ ramaṇaḥ tathā*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Varcas (radiance) as the moon's child is natural.
 
@@ -48,7 +48,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Ahas' sons and Agni's son Kumāra are named.
 
-**Word-by-word:** *ahnaḥ sutaḥ tathā jyotiḥ śamaḥ śāntaḥ tathā muniḥ* · *agneḥ putraḥ kumāraḥ śrīmān śaravaṇālayaḥ* (Agni's son Kumāra, glorious, dwelling in the reed-thicket).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The reed-thicket is Kārttikeya's birthplace.
 
@@ -62,7 +62,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Kumāra's brothers are named; he is called Kārttikeya from the Kṛttikās.
 
-**Word-by-word:** *śākhaḥ viśākhaḥ naigameyaḥ pṛṣṭhajaḥ* (Śākha, Viśākha, Naigameya born after) · *kṛttikā abhyupapatteḥ* (from the Kṛttikās' acceptance) · *kārttikeyaḥ iti smṛtaḥ* (remembered as Kārttikeya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The etymology explains the name.
 
@@ -76,7 +76,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Anila's wife and two sons are named.
 
-**Word-by-word:** *anilasya śivā bhāryā* (Anila's wife Śivā) · *tasyāḥ putraḥ manojavaḥ* (her son Manojava) · *avijñātagatiḥ ca eva* (and Avijñātagati) · *dvau putrau anilasya* (two sons of Anila).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The children are wind-speed and unseen-motion.
 
@@ -90,7 +90,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Pratyūṣa's son is Devala; Bṛhaspati's sister is a Brahman-speaker.
 
-**Word-by-word:** *pratyūṣasya viduḥ putram ṛṣim devalam* (they know Pratyūṣa's son, the sage Devala) · *dvau putrau devalasya* (two sons of Devala) · *bṛhaspateḥ bhaginī* (Bṛhaspati's sister) · *brahmavādinī* (expounder of Brahman).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A learned woman takes the stage.
 
@@ -104,7 +104,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** The yogin sister wanders the universe and marries Prabhāsa.
 
-**Word-by-word:** *yogasiddhā* (perfected in yoga) · *jagatkṛtsnam asaktā vicacāra ha* (wandered detached through the whole world) · *prabhāsasya bhāryā sā* (she became Prabhāsa's wife) · *vasūnām aṣṭamasya* (of the eighth Vasu).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The free wanderer becomes a wife: a poignant turn.
 
@@ -118,7 +118,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Viśvakarmā is born, the artisans' lord.
 
-**Word-by-word:** *viśvakarmā mahābhāgaḥ jajñe śilpaprajāpatiḥ* (Viśvakarmā, the blessed lord of crafts, was born) · *kartā śilpasahasrāṇām* (maker of a thousand crafts) · *tridaśānām ca vardhakiḥ* (and builder of the thirty gods).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The universe's engineer is a person's son.
 
@@ -132,7 +132,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Viśvakarmā makes ornaments and the gods' flying palaces.
 
-**Word-by-word:** *bhūṣaṇānām ca sarveṣām kartā* (maker of all ornaments) · *śilpavatām varaḥ* (best of artisans) · *divyāni vimānāni tridaśānām cakāra* (made the gods' celestial chariots).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The vimānas are both machines and palaces.
 
@@ -146,7 +146,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Humans live by his craft and worship him.
 
-**Word-by-word:** *manuṣyāḥ upajīvanti yasya śilpam* (humans live by whose craft) · *pūjayanti ca yam nityam* (and worship whom always) · *viśvakarmāṇam avyayam* (the imperishable Viśvakarmā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The text honors labor itself.
 
@@ -162,7 +162,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Dharma emerges from Brahmā's right breast in human form.
 
-**Word-by-word:** *stanam dakṣiṇam bhittvā brahmaṇaḥ* (splitting Brahmā's right breast) · *naravigrahaḥ* (with a human body) · *niḥsṛtaḥ bhagavān dharmaḥ* (the blessed Dharma came forth) · *sarvalokasukhāvahaḥ* (bringing joy to all worlds).
+**Word-by-word:** स्तनम् (acc. sg. m. — breast) · तु (indecl. — but) · दक्षिणम् (acc. sg. m. — right) · भित्त्वा (gerund of √bhid — having split) · ब्रह्मणः (gen. sg. m. — of Brahmā) · नरविग्रहः (nom. sg. m. — having a human form: नर + विग्रह) · निःसृतः (nom. sg. m. — emerged) · भगवान् (nom. sg. m. — blessed) · धर्मः (nom. sg. m. — Dharma) · सर्वलोकसुखावहः (nom. sg. m. — bringing happiness to all worlds: सर्व + लोक + सुख + आवह)
 
 **Imagery, sound & craft:** Birth from a breast is startling and vivid.
 
@@ -176,7 +176,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Dharma's sons are Śama, Kāma, and Harṣa.
 
-**Word-by-word:** *trayaḥ tasya varāḥ putrāḥ* (three noble sons of his) · *śamaḥ kāmaḥ harṣaḥ ca* (Śama, Kāma, Harṣa) · *tejasā lokadhāriṇaḥ* (sustaining the worlds by splendor).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Peace, desire, and joy as world-supports.
 
@@ -190,7 +190,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** The sons marry Rati, Prāpti, and Nandā.
 
-**Word-by-word:** *kāmasya ratiḥ bhāryā* (Rati is Kāma's wife) · *śamasya prāptiḥ aṅganā* (Prāpti, Śama's consort) · *nandā bhāryā harṣasya* (Nandā, Harṣa's wife) · *yāsu lokāḥ pratiṣṭhitāḥ* (in whom the worlds are established).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Desire marries pleasure; peace marries attainment.
 
@@ -204,7 +204,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Kaśyapa, son of Marīci, fathers gods and Asuras.
 
-**Word-by-word:** *marīceḥ kaśyapaḥ putraḥ* (Kaśyapa the son of Marīci) · *kaśyapasya surāsuraḥ jajñire* (from Kaśyapa gods and Asuras were born) · *lokānām prabhavaḥ tu saḥ* (he is the source of the worlds).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** One father for both sides.
 
@@ -218,7 +218,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Savitṛ's mare-formed wife bears the Aśvins in mid-air.
 
-**Word-by-word:** *tvāṣṭrī savituḥ bhāryā* (Tvaṣṭṛ's daughter, Savitṛ's wife) · *vaḍavārūpadhāriṇī* (taking mare form) · *asūyata sāntarikṣe aśvinau ubhau* (bore both Aśvins in mid-air).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The mare-mother is a strange, powerful image.
 
@@ -232,7 +232,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Aditi's twelve sons are headed by Śakra, with Viṣṇu youngest.
 
-**Word-by-word:** *dvādaśa eva āditeḥ putrāḥ* (twelve indeed are Aditi's sons) · *śakramukhyāḥ* (headed by Śakra) · *teṣām avarajaḥ viṣṇuḥ* (their youngest is Viṣṇu) · *lokeṣu pratiṣṭhitāḥ* (established in the worlds).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The youngest again the greatest (cf. 1.66.16).
 
@@ -246,7 +246,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** The thirty-three gods are named; their lineage follows.
 
-**Word-by-word:** *trayastriṃśat iti ete devāḥ* (these are the thirty-three gods) · *teṣām anvayam* (their lineage) · *pakṣaiḥ kulaśaḥ gaṇān* (divisions and hosts by family).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The count (33) is the Vedic standard.
 
@@ -260,7 +260,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** The Sādhyas and Maruts are Rudras' division; Bhārgavas and Viśvedevas go with the Vasus.
 
-**Word-by-word:** *rudrāṇām aparaḥ pakṣaḥ* (another division of the Rudras) · *sādhyānām marutām tathā* (of the Sādhyas and Maruts) · *vasūnām bhārgavam vidyāt* (know the Bhārgavas as of the Vasus) · *viśvedevān tathaiva ca* (and the Viśvedevas likewise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The gods are organized by faction.
 
@@ -274,7 +274,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** Garuḍa, Aruṇa, and Bṛhaspati are counted among the Ādityas.
 
-**Word-by-word:** *vainateyaḥ garuḍaḥ balavān aruṇaḥ tathā* (Garuḍa son of Vinatā, mighty Aruṇa) · *bṛhaspatiḥ bhagavān* (the blessed Bṛhaspati) · *ādityeṣu eva gaṇyate* (is counted among the Ādityas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Bird and priest folded into the sun-family.
 
@@ -288,7 +288,7 @@ Dhara's sons are Draviṇa and Hutahavyavaha; Āpa's are Vaitaṇḍya, Śrama, 
 
 **What happens:** The Guhyakas, herbs, and cattle belong to the Aśvins; the hosts are concluded.
 
-**Word-by-word:** *aśvinau guhyakān vinddhi* (know the Guhyakas as the Aśvins') · *sarvoṣadhyaḥ tathā paśūn* (all herbs and the cattle) · *ete devagaṇāḥ kīrtitāḥ anupūrvaśaḥ* (these divine hosts recounted in order).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Medicine and animals belong to the divine physicians.
 

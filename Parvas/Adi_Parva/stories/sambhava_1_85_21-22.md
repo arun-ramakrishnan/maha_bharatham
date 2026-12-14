@@ -20,7 +20,7 @@ Yayāti answers Aṣṭaka's question about eating without sin by prescribing th
 
 **What happens:** The measures are declared: eight morsels for the muni, sixteen for the forest-dweller, thirty-two for the householder, unmeasured for the student.
 
-**Word-by-word:** *aṣṭau* (eight) · *grāsāḥ* (morsels) · *muneḥ* (of the ascetic) · *proktāḥ* (prescribed) · *ṣoḍaśa* (sixteen) · *āraṇyavāsinaḥ* (of the forest-dweller) · *dvātriṃśat tu* (thirty-two, but) · *gṛhasthasya* (of the householder) · *amitaṃ* (unmeasured) · *brahmacāriṇaḥ* (of the celibate student)
+**Word-by-word:** अष्टौ (nom. pl. m. — eight; printed अष्टी) · ग्रासाः (nom. pl. m. — morsels) · मुनेः (gen. sg. m. — of the sage) · प्रोक्ताः (nom. pl. m. — prescribed) · षोडश (nom. pl. m. — sixteen) · अरण्यवासिनः (gen. sg. m. — of the forest-dweller: अरण्य + वासिन्) · द्वात्रिंशत् (nom. pl. — thirty-two; printed द्धात्रिंशत्) · तु (indecl. — but) · गृहस्थस्य (gen. sg. m. — of the householder) · अमितम् (nom. sg. n. — unlimited) · ब्रह्मचारिणः (gen. sg. m. — of the celibate)
 
 **Imagery, sound & craft:** The numbers double — 8, 16, 32 — a clean ascending staircase, then the ladder breaks at the student: *amita*, unmeasured, where a number should be.
 
@@ -34,7 +34,7 @@ Yayāti answers Aṣṭaka's question about eating without sin by prescribing th
 
 **What happens:** Thus, O Aṣṭaka, by these reasons good and evil are to be understood.
 
-**Word-by-word:** *iti evaṃ* (thus) · *kāraṇaiḥ* (by these principles) · *jñeyam* (should be understood) · *aṣṭaka* (O Aṣṭaka) · *etat* (this) · *śubhāśubham* (good and evil)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A single line does the closing work of a chapter: *śubhāśubham*, good-and-evil in one compound, handed over by its principles.
 

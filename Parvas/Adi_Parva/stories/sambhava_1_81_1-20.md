@@ -20,7 +20,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** Gone to heaven, that king of kings, dwelling in the gods' house — honoured by the Thirty, by Sādhyas, by Maruts, and by Vasus likewise.
 
-**Word-by-word:** *svargataḥ sa tu rājendraḥ nivasan deva-veśmani* (gone to heaven, that king of kings dwelling in the gods' abode) · *pūjitaḥ tridaśaiḥ sādhyaiḥ marudbhiḥ vasubhis tathā* (honoured by the Thirty, the Sādhyas, the Maruts, and the Vasus).
+**Word-by-word:** स्वर्गतः (nom. sg. m. — gone to heaven) · सः (nom. sg. m. of तद् — he) · तु (indecl. — indeed) · राजेन्द्रः (printed राजेन्द्रो; nom. sg. m. — king of kings) · निवसन् (printed निवसन्देववेश्मनि; pres. ppl. nom. sg. m. of नि + √वस् — dwelling) · देववेश्मनि (loc. sg. n. — in the gods' abode: देव god + वेश्मन् abode) · पूजितः (printed पूजितस्रिदशैः; nom. sg. m. — honoured) · त्रिदशैः (printed स्रिदशैः; instr. pl. m. — by the Thirty gods: त्रि three + दश ten) · साध्यैः (instr. pl. m. — by the Sādhyas) · मरुद्भिः (printed मरुद्धिर्; instr. pl. m. — by the Maruts) · वसुभिः (printed वसुभिस्; instr. pl. m. — by the Vasus) · तथा (indecl. — and likewise)
 
 **Imagery, sound & craft:** The four divine companies roll out in a drumbeat of instrumentals — heaven's honours fall on the king like honours in a hall of the Thirty.
 
@@ -34,7 +34,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** Traversing the gods' world and Brahmā's world, a merit-doer, self-controlled — the earth-protector dwelt there for a long time: so [runs] tradition.
 
-**Word-by-word:** *deva-lokaṃ brahma-lokaṃ sañcaran puṇya-kṛd vaśī* (moving between the gods' world and Brahmā's world, a doer of merit, self-mastered) · *avasat pṛthivī-pālaḥ dīrgha-kālam iti śrutiḥ* (the earth-protector dwelt for a long age — so runs tradition).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Deva-lokaṃ brahma-lokaṃ* — the paired accusatives make the traverse itself the credential, echoed in the quiet authority of *iti śrutiḥ*.
 
@@ -48,7 +48,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** That best of kings, Yayāti, once came to Śakra; at the end of talk there, by Śakra that lord of earth was asked.
 
-**Word-by-word:** *sa kadācinnṛpa-śreṣṭho yayātiḥ śakram āgamat* (once that noblest of monarchs, Yayāti, came to Śakra) · *kathānte tatra śakreṇa sa pṛṣṭaḥ pṛthivīpatiḥ* (at the close of converse there, the lord of earth was questioned by Śakra).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kathānte* — at story's-end — the casual talk drops into interrogation without a scene break.
 
@@ -62,7 +62,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** When that Pūru, in your form, O king, having taken decrepitude, walked on earth — and when you had handed the kingdom to him — what was said by you? Tell [me] the truth here!
 
-**Word-by-word:** *yadā sa pūrus tava rūpeṇa rājañ jarāṃ gṛhītvā pracacāra bhūmau* (when Pūru, in your guise, O king, taking decrepitude, walked the earth) · *tadā ca rājyaṃ sampradāyaiva tasmai tvayā kim uktaḥ kathaya iha satyam* (and when you had conferred sovereignty on him, what did you say? Tell the truth here).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Tava rūpeṇa* — "in your form" — the exchange of old age is compressed into one instrumental phrase, then the demand *kathaya iha satyam* pins it to this moment.
 
@@ -78,7 +78,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** Between Gaṅgā and Yamunā this whole territory is yours; in the midst of the earth you are king, and your brothers are rulers of the outskirts.
 
-**Word-by-word:** *gaṅgā-yamunayor madhye kṛtsnaḥ ayaṃ viṣayas tava* (between Gaṅgā and Yamunā this whole realm is yours) · *madhye pṛthivyās tvaṃ rājā bhrātaro antyādhipās tava* (in the earth's midst you are king; your brothers are borderland rulers).
+**Word-by-word:** गङ्गायमुनयोः (printed गङ्गायमुनयोर्मध्ये; gen. du. f. — of Gaṅgā and Yamunā: गङ्गा Gaṅgā + यमुना Yamunā) · मध्ये (loc. sg. n. — in the midst) · कृत्स्नः (printed कृत्स्रोयं; nom. sg. m. — whole) · अयम् (nom. sg. m. of इदम् — this) · विषयः (printed विषयस्तव; nom. sg. m. — realm) · तव (gen. sg. — your) · मध्ये (loc. sg. n. — in the midst) · पृथिव्याः (printed पृथिव्यास्त्वं; gen. sg. f. — of the earth) · त्वम् (nom. sg. — you) · राजा (nom. sg. m. — king) · भ्रातरः (printed भ्रातरोऽन्त्याधिपास्तव; nom. pl. m. — brothers) · अन्त्याधिपाः (nom. pl. m. — rulers of the borderlands: अन्त्य border + अधिप ruler) · तव (gen. sg. — your)
 
 **Imagery, sound & craft:** *Madhye ... madhye* — the doubled "midst" maps the settlement spatially: centre to Pūru, rim to the rest.
 
@@ -92,7 +92,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** And a man should not practise abjectness, guile, and anger likewise; crookedness, malice, enmity — everywhere this he should not bring about.
 
-**Word-by-word:** *na ca kuryān naro dainyaṃ śāṭhyaṃ krodhaṃ tathaiva ca* (a man should not practise abjectness, guile, and wrath) · *jaihmyam ca matsaraṃ vairaṃ sarvatra idaṃ na kārayet* (crookedness, malice, enmity — nowhere should he bring these about).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The vice-list accumulates accusatives without relief — *dainya, śāṭhya, krodha, jaihmyam, matsaram, vairam* — a roll-call of what the king must never become.
 
@@ -106,7 +106,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** Mother, father, an elder, a learned one and one rich in austerity, and one endowed with forbearance, O lord of kings — the wise man should not disdain [them].
 
-**Word-by-word:** *mātāram pitaram jyeṣṭhaṃ vidvāṃsaṃ ca tapodhanam* (mother, father, elder, the learned and rich in austerity) · *kṣamāvantaṃ ca rājendra na avamanyeta buddhimān* (and the forbearing, O lord of kings — the wise should not disdain).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The kin-and-sage list ascends from the hearth (*mātāram pitaram*) to the austerity-rich — reverence widening outward from the family.
 
@@ -120,7 +120,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** The capable ever forbears; the incapable man rages. The bad man hates the good man; the weak [hates] the stronger.
 
-**Word-by-word:** *śaktas tu kṣamate nityam aśaktaḥ krudhyate naraḥ* (the strong ever forbears; the weak man rages) · *durjanaḥ sujanaṃ dveṣṭi durbalo balavattaram* (the wicked hates the virtuous; the weak [envies] the stronger).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Antithesis in paired halves — *śakta/aśakta, durjana/sujana* — the verse's balance enacts the discrimination it teaches.
 
@@ -136,7 +136,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** The ugly [envies] the handsome, and the wealthless the wealthy; the inactive hates the active, and the undharmic the dharmic.
 
-**Word-by-word:** *rūpavantam arūpī ca dhanavantam ca nirdhanaḥ* (the ill-favoured [envies] the handsome, the destitute the wealthy) · *akarmī karmiṇaṃ dveṣṭi dhārmikaṃ ca nādhārmikaḥ* (the indolent hates the diligent, the unrighteous the righteous).
+**Word-by-word:** रूपवन्तम् (printed रूपवन्तमरूपी; acc. sg. m. — the handsome: रूप + वन्त्) · अरूपी (nom. sg. m. — the ill-favoured) · च (indecl. — and) · धनवन्तम् (acc. sg. m. — the wealthy) · च (indecl. — and) · निर्धनः (nom. sg. m. — the destitute) · अकर्मी (nom. sg. m. — the indolent) · कर्मिणम् (acc. sg. m. — the diligent) · द्वेष्टि (pres. 3 sg. of √द्विष् — hates) · धार्मिकम् (acc. sg. m. — the righteous) · च (indecl. — and) · नधार्मिकः (printed नधार्मिकः; nom. sg. m. — the unrighteous)
 
 **Imagery, sound & craft:** Four more antitheses stack — *rūpavant/arūpī, dhanavant/nirdhana* — envy catalogued as the reflex of lack.
 
@@ -150,7 +150,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** And the virtueless [hates] the virtuous, O son — this is the mark of Kali; and the reverse, O lord of kings, among these [pairs] is the mark of Kṛta.
 
-**Word-by-word:** *nirguṇo guṇavantam ca putra etat kali-lakṣaṇam* (the virtueless [hates] the virtuous, O son — this is the mark of Kali) · *viparītam ca rājendra eteṣu kṛta-lakṣaṇam* (and the reverse among these, O lord of kings, is the mark of Kṛta).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kali-lakṣaṇam / kṛta-lakṣaṇam* — the yuga-names cap the catalogue like labels on a diagnostic table.
 
@@ -164,7 +164,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** A Brahmin or a king, or a Vaishya, or indeed a Shudra — if devoted to praiseworthy [deeds], those of renown are praised.
 
-**Word-by-word:** *brāhmaṇo vātha vā rājā vaiśyo vā śūdra eva vā* (a Brahmin or a king, a Vaishya or a Śūdra) · *praśasteṣu prasaktāś cet praśasyante yaśasvinaḥ* (if devoted to praiseworthy deeds, the renowned are praised).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The varṇa roll-call dissolves into a single criterion — *praśasteṣu prasaktāḥ*, devotion to the praiseworthy — birth-names giving way to deed-names.
 
@@ -178,7 +178,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** Therefore, O lord of kings, a man should be with mind attached to the praiseworthy; unknowing of the world, unpraiseworthy — your brothers, indeed, were without understanding.
 
-**Word-by-word:** *tasmāt praśaste rājendra naraḥ sakta-manā bhavet* (therefore, O lord of kings, a man should have his mind fixed on the praiseworthy) · *alokajñā hy apraśastā bhrātaras te hy abuddhayaḥ* (your brothers were ignorant of the world's ways, uncommendable, lacking wisdom).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Alokajñā ... abuddhayaḥ* — the double privative sums up the brothers in two negations, world-knowledge and understanding both absent.
 
@@ -194,7 +194,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** Rulers of the outskirts all indeed they became, by the father's command.
 
-**Word-by-word:** *antyādhipatayaḥ sarve hi abhavan guru-śāsanāt* (all became rulers of the borderlands by the father's decree).
+**Word-by-word:** अन्त्याधिपतयः (nom. pl. m. — rulers of the borderlands: अन्त्य border + अधिपति ruler) · सर्वे (nom. pl. m. — all) · हि (printed ह्यभवन् = हि + अभवन्; indecl. — indeed) · अभवन् (imperf. 3 pl. of √भू — became) · गुरुशासनात् (abl. sg. n. — by the father's decree: गुरु father + शासन decree)
 
 **Imagery, sound & craft:** The one-line verse lands like a seal: *guru-śāsanāt* — by the father's word — carries the whole settlement in an ablative.
 
@@ -208,7 +208,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** You indeed, O king, a knower of dharma, proclaim the highest dharma; tell me again today the highest course of the world.
 
-**Word-by-word:** *tvaṃ hi dharmavidaḥ rājan katthase dharmam uttamam* (you indeed, O king, foremost among knowers of dharma, proclaim the highest dharma) · *kathayasva punar me adya loka-vṛttāntam uttamam* (tell me again today the noblest rule of worldly conduct).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kathayasva punar me adya* — "tell me again today" — curiosity renews itself on the spot; the audience wants more.
 
@@ -222,7 +222,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** The unangry is superior to the angry; and the forbearing is superior to the unforbearing. Over non-humans, humans are foremost; and likewise the learned is foremost over the unlearned.
 
-**Word-by-word:** *akrodhanaḥ krodhanebhyo viśiṣṭas tathā titikṣuḥ atitikṣoḥ viśiṣṭaḥ* (the unangry is superior to the wrathful; the forbearing superior to the unforbearing) · *amānuṣebhyo mānuṣāś ca pradhānā vidvāṃs tathaiva avidusaḥ pradhānaḥ* (humans are foremost over non-humans; the wise likewise foremost over the ignorant).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The metre lengthens into the stately cadence of a ranking — *viśiṣṭaḥ, viśiṣṭaḥ, pradhānāḥ, pradhānaḥ* — comparisons stepping up the chain of being.
 
@@ -236,7 +236,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** Being reviled, one should not revile back; the wrath itself of the forbearing burns the reviler, and he gains his good deed.
 
-**Word-by-word:** *ākrusyamāno na ākrośet manyuḥ eva titikṣataḥ* (reviled, one should not revile in return; the indignation itself of the forbearing) · *ākroṣṭāraṃ nirdahati sukṛtaṃ cāsya vindati* (burns up the reviler and wins his accumulated merit).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Manyuḥ eva* — the very indignation becomes the weapon: the forbearing man's restraint is figured as fire he does not even light.
 
@@ -252,7 +252,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** One should not be a quick-piercer, nor a cruel-speaker, nor take up another by base [means]; by which speech of his another would be distressed — that scorching, sin-worldly [speech] one should not utter.
 
-**Word-by-word:** *na aruntudaḥ syāt na nṛśaṃsa-vādī na hīnataḥparam abhyādadīta* (let him not be a wound-prober, nor a cruel speaker, nor take up another by base means) · *yayā asya vācā paraḥ udvijeta na tāṃ vadet* (that speech by which another is distressed — let him not utter it).
+**Word-by-word:** न (indecl. — not) · अरुन्तुदः (printed नारुन्तुदः; nom. sg. m. — wound-prober: अरु wound + तुद् prober) · स्यात् (opt. 3 sg. of √अस् — let him be) · न (indecl. — not) · नृशंसवादी (nom. sg. m. — cruel speaker: नृशंस cruel + वादिन् speaker) · न (indecl. — not) · हीनतः (abl. sg. m. — from a base person) · परम् (acc. sg. m. — another) · अभ्याददीत (opt. 3 sg. middle of अभि + आ + √दा — should take) · यया (printed ययाऽस्य; instr. sg. f. of यद् — by which) · अस्य (gen. sg. — of him) · वाचा (instr. sg. f. — speech) · परः (nom. sg. m. — another) · उद्धिजेत (printed उद्धिजेत; opt. 3 sg. of उद् + √विज् — would be distressed) · न (indecl. — not) · ताम् (acc. sg. f. of तद् — that) · वदेत् (printed वदेद्; opt. 3 sg. of √वद् — should speak) · वुशतीम् (printed वुशतीं; acc. sg. f. — harmful) · पापलोक्याम् (printed पापलोक्याम्; acc. sg. f. — of the sinful world: पाप sin + लोक world)
 
 **Imagery, sound & craft:** *Aruntuda* — "one who pierces to the quick" — the wounding-speech metaphor is carried through *vācā*, *udvijeta*, *pāpa-lokyām*: speech that heats, pains, and damns at once.
 
@@ -266,7 +266,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** The wound-probing man, sharp of speech, pricking men with speech-thorns — know [him] the most luckless of people, bearing Nirṛti bound in [his] mouth.
 
-**Word-by-word:** *aruntudaṃ puruṣaṃ tīkṣṇa-vācaṃ vāk-kaṇṭakaiḥ vitudantaṃ manuṣyān* (the wound-probing man, sharp-tongued, goring mortals with thorn-like words) · *vidyāt alakṣmīkatamaṃ janānāṃ mukhe nibaddhāṃ nṛtiṃ vahantam* (know him the most luckless of men, bearing Nirṛti bound upon his mouth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vāk-kaṇṭakaiḥ* — speech-thorns — and Nirṛti, ruin herself, tied to the mouth: the image makes the speaker a walking calamity.
 
@@ -280,7 +280,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** By the good in front let him be honoured; by the good likewise behind let him be guarded. Ever let him endure the abuse of the bad, and, noble-conducted, take up the conduct of the good.
 
-**Word-by-word:** *sadbhih purastāt abhipūjitaḥ syāt sadbhih tathā pṛṣṭhataḥ rakṣitaḥ syāt* (honoured before by the virtuous, and guarded behind by the virtuous) · *sadā asatām ativādān titikṣet satāṃ vṛttaṃ ca ādadīta ārya-vṛttaḥ* (ever endure the wicked's taunts; noble in conduct, adopt the good's ways).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Purastāt ... pṛṣṭhataḥ* — before and behind — the good shepherd the man on both sides; his own task left only endurance and imitation.
 
@@ -294,7 +294,7 @@ Ascended to heaven, Yayāti dwells in the gods' abode honoured by the Thirty, th
 
 **What happens:** Speech-arrows fly out from the mouth — by which, struck, one grieves through nights and days. Those that fall upon another's vital spots — them the wise man should not loose against others.
 
-**Word-by-word:** *vāk-sāyakā vadanān niṣpattanti yair āhataḥ śocati rātry-ahanī* (word-arrows fly from the mouth; pierced by them, a man grieves nights and days) · *parasya ye marmasu sampatanti tān paṇḍito na avasṛjet pareṣu* (those that strike another's vital spots — let the wise not loose them at others).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vāk-sāyakāḥ* — words as arrows — the verse shoots its own metaphor: arrows from the mouth, grief by night and day, the *marman* struck.
 

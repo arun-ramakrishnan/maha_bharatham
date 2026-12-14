@@ -20,7 +20,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** The sage-hosts gone having seen, her son having taken by the hand — as children bereft of mother and father grieve —
 
-**Word-by-word:** *gatān muni-gaṇān dṛṣṭvā putraṃ saṃgṛhya pāṇinā* (seeing the host of sages depart, she took her son by the hand) · *mātā-pitṛbhyāṃ rahitā yathā śocanti dārakāḥ* (just as children grieve when separated from their mother and father).
+**Word-by-word:** गतान् (acc. pl. m. of गत — gone) · मुनिगणान् (acc. pl. m. — hosts of sages: मुनि + गण) · दृष्ट्वा (printed दृष्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · पुत्रम् (acc. sg. m. — son) · संगृह्य (gerund of सम् + √ग्रह् — holding) · पाणिना (instr. sg. m. — with the hand) · मातापितृभ्याम् (abl. du. m. — from mother and father: मातृ + पितृ) · रहिताः (pp. nom. pl. m. of √रह् — deprived) · यथा (indecl. — as) · शोचन्ति (pres. 3 pl. of √शुच् — grieve) · दारकाः (nom. pl. m. — children)
 
 **Imagery, sound & craft:** The simile infantilizes the mother: bereft like the children she holds — grief's grammar reverses generations.
 
@@ -34,7 +34,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Thus sorrow-surrounded-limbed, resolve having taken hold, distressed — those Brahmins gone being, by the royal road, the radiant [lady] —
 
-**Word-by-word:** *tathā śoka-parīta-aṅgī dhṛtim ālambya duḥkhitā* (so too that distressed lady, her limbs overcome with sorrow, steadied herself with resolve) · *gateṣu teṣu vipreṣu rāja-mārgeṇa bhāminī* (once those Brāhmaṇas had gone, [she walked] along the royal highway).
+**Word-by-word:** (No Devanāgarī for 1.97.2 — the blockquote above repeats verse 1.97.1; no gloss is invented.)
 
 **Imagery, sound & craft:** *Dhṛtim ālambya*, "having seized resolve": composure is grasped like her son's hand — both supports held at once.
 
@@ -48,7 +48,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** With her son alone as companion, she went slowly slowly; unseen-before sights beholding indeed, by the royal road, the Paurava —
 
-**Word-by-word:** *putreṇa eva sahāyena sā jagāma śanaiḥ śanaiḥ* (with her son as sole companion she walked slowly, slowly) · *adṛṣṭa-pūrvān paśyan vai rāja-mārgeṇa pauravaḥ* (the Paurava boy gazing along the royal avenue at sights never seen before).
+**Word-by-word:** (No Devanāgarī for 1.97.3 — the blockquote above repeats verse 1.97.1; no gloss is invented.)
 
 **Imagery, sound & craft:** *Śanaiḥ śanaiḥ*, slowly-slowly: the doubled tempo is processional — and hesitant.
 
@@ -62,7 +62,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Mansions and palaces and shrines, and divine painted assembly-halls — curiosity-entered, by sight come to wonder.
 
-**Word-by-word:** *harmya-prāsāda-caityāṃś ca sabhā divyā vicitritāḥ* (mansions, palaces, sanctuaries, and splendid painted assembly halls) · *kautūhala-samāviṣṭo dṛṣṭyā vismayam āgataḥ* (filled with curiosity, overcome with wonder at what he beheld).
+**Word-by-word:** (No Devanāgarī for 1.97.4 — the blockquote above repeats verse 1.97.1; no gloss is invented.)
 
 **Imagery, sound & craft:** The child's wonder-catalogue is architectural: the city announces itself as spectacle to the forest-born boy.
 
@@ -78,7 +78,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** All speak, her having seen: as Śrī lotus-less, and in gait lioness-like, with the cuckoo in voice equal.
 
-**Word-by-word:** *sarve bruvanti tāṃ dṛṣṭvā padma-hīnām iva śriyam* (beholding her, all exclaimed: like Śrī herself without her lotus) · *gatyā ca siṃhī-sadṛśīṃ kokilena svare samām* (in gait like a lioness, equal to the cuckoo in voice).
+**Word-by-word:** सर्वे (nom. pl. m. of सर्व — all) · ब्रुवन्ति (pres. 3 pl. of √ब्रू — say) · ताम् (acc. sg. f. of तद् — her) · दृष्ट्या (instr. sg. f. — by sight, in appearance) · पद्महीनाम् (printed पद्महीनामिव, split पद्महीनाम्; acc. sg. f. — lotus-less: पद्म + हीना) · इव (indecl. — like) · श्रियम् (acc. sg. f. of श्री — splendor) · गत्या (instr. sg. f. — by gait) · च (indecl. — and) · सिंहीसदृशीम् (acc. sg. f. — lioness-like: सिंही + सदृशी) · कोकिलेन (instr. sg. m. — with the cuckoo) · स्वरे (loc. sg. m. — in voice) · समाम् (acc. sg. f. of सम — equal)
 
 **Imagery, sound & craft:** *Padma-hīnā śrī*, Śrī lotus-less: the goddess diminished by absence of her emblem — splendour read through a missing sign.
 
@@ -92,7 +92,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** By face moon-like, by radiance lotus-abode-equal; by smile jasmine-like, lotus-heart-equal-skinned.
 
-**Word-by-word:** *mukhena candra-sadṛśīṃ śriyā padmālayā-samām* (her face like the moon, her radiance like lotus-dwelling [Lakṣmī], as printed) · *smitena kunda-sadṛśīṃ padma-garbha-sama-tvacam* (her smile like jasmine blossoms, her complexion like the inner petals of a lotus).
+**Word-by-word:** (No Devanāgarī for 1.97.6 — the blockquote above repeats verse 1.97.5; no gloss is invented.)
 
 **Imagery, sound & craft:** The similes are organ-by-organ — face, radiance, smile, skin — a inventory of likenesses distributed over her body.
 
@@ -106,7 +106,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Lotus-petal-wide-eyed, heated-river-gold-lustred she — hand-span-waisted, lovely-haired, close-set-breasted.
 
-**Word-by-word:** *padma-patra-viśāla-akṣīṃ tapta-jāmbūnada-prabhām* (her eyes wide as lotus petals, her luster like burnished river-gold) · *kara-anta-mita-madhyā eṣā sukeśī saṃhata-stanī* (her waist spanned by a hand's end; this [one] lovely-haired, firm-breasted).
+**Word-by-word:** (No Devanāgarī for 1.97.7 — the blockquote above repeats verse 1.97.5; no gloss is invented.)
 
 **Imagery, sound & craft:** *Tapta-jāmbūnada*, heated river-gold: lustre as metalwork — the forest maiden appraised in courtly materials.
 
@@ -120,7 +120,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Hips well-broad indeed, thighs elephant-trunk-like both; feet red-raised-soled, on earth well-established.
 
-**Word-by-word:** *jaghanaṃ su-viśālaṃ vai ūrū kari-kara-upamau* (her hips shapely and broad, her thighs like elephant trunks) · *rakta-tuṅga-talau pādau dharaṇyāṃ su-pratiṣṭhitau* (her feet, with rosy arched soles, rest firmly upon the earth).
+**Word-by-word:** (No Devanāgarī for 1.97.8 — the blockquote above repeats verse 1.97.5; no gloss is invented.)
 
 **Imagery, sound & craft:** Elephant-trunk thighs (cf. 1.92.19's *nāga-nāsā-ūru*): royal-beast measure returns, now as civic admiration.
 
@@ -134,7 +134,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Thus beauty-endowed, from heaven-world as if come — thus indeed all thought, in Duṣyanta's city, the people.
 
-**Word-by-word:** *evaṃ rūpa-samāyuktā svarga-lokāt iva āgatā* (endowed with such beauty, as if descended from the heavenly world) · *iti sma sarve amanyanta duṣyanta-nagare janāḥ* (thus did all the citizens in Duṣyanta's city think).
+**Word-by-word:** (No Devanāgarī for 1.97.9 — the blockquote above repeats verse 1.97.5; no gloss is invented.)
 
 **Imagery, sound & craft:** The citizens' verdict reclassifies her: not a forest girl but a heaven-descended being on the royal road.
 
@@ -150,7 +150,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Again and again they spoke of Śakuntalā's son's qualities too: lion-eyed, lion-tusked, lion-shouldered, mighty-armed.
 
-**Word-by-word:** *punaḥ punar avocan te śākuntala-guṇān api* (again and again they extolled Śakuntalā's son's qualities too) · *siṃha-īkṣaṇaḥ siṃha-daṃṣṭraḥ siṃha-skandho mahā-bhujaḥ* (lion-eyed, lion-toothed, lion-shouldered, mighty-armed).
+**Word-by-word:** (No Devanāgarī for 1.97.10 — the blockquote above repeats verse 1.97.5; no gloss is invented.)
 
 **Imagery, sound & craft:** The *siṃha-* compounds drum (v.10) into the next verse: lion as the boy's heraldic animal.
 
@@ -164,7 +164,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Lion-chested, lion-strong, lion-striding-going this [one]; broad-shouldered and wide-chested, and parasol-shaped-headed, great.
 
-**Word-by-word:** *siṃha-uraskaḥ siṃha-balaḥ siṃha-vikrānta-gāmī ayam* (lion-chested, lion-strong, he strides with a lion's prowess) · *pṛthu-aṃsaḥ pṛthu-vakṣāś ca chatra-ākāra-śirā mahān* (broad-shouldered and wide-chested, this great [boy] has a head shaped like a royal parasol, as printed).
+**Word-by-word:** (No Devanāgarī for 1.97.11 — the blockquote above repeats verse 1.97.5; no gloss is invented.)
 
 **Imagery, sound & craft:** *Chatra-ākāra-śirā*, parasol-headed: the kingly umbrella read off a child's skull.
 
@@ -178,7 +178,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Hand-and-foot-soles red, red-faced, kettledrum-voiced; and king-mark-endowed, royal-glory of his is seen.
 
-**Word-by-word:** *pāṇi-pāda-tale rakto raktāsyo dundubhi-svanaḥ* (palms of hands and soles of feet ruddy, face glowing, voice like a kettledrum) · *rāja-lakṣaṇa-yuktaś ca rāja-śrīś cāsya lakṣyate* (he bears the marks of sovereignty, and royal glory shines visibly upon him).
+**Word-by-word:** (No Devanāgarī for 1.97.12 — the blockquote above repeats verse 1.97.5; no gloss is invented.)
 
 **Imagery, sound & craft:** *Rāja-lakṣaṇa*, king-marks, is the catalogue's thesis-word: body as credential, legible in the street.
 
@@ -192,7 +192,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** In form and in beauty, in body and in radiance — equal to Duṣyanta indeed is this [boy]: whose son would he be?
 
-**Word-by-word:** *ākāreṇa ca rūpeṇa śarīreṇa api tejasā* (in build, in beauty, in frame, and in radiance) · *duṣyantena samaḥ hy eṣa kasya putro bhaviṣyati* (he is Duṣyanta's very image; whose son could this boy be?).
+**Word-by-word:** पुनः (indecl. — again) · पुनः (indecl. — repeatedly) · अवोचन् (printed अवोचंस्, read अवोचन्; imperf. 3 pl. of √वच् — spoke) · ते (nom. pl. m. of तद् — they) · शाकुन्तलगुणान् (acc. pl. m. — Guṇas of Śakuntala's son: शाकुन्तल + गुण) · अपि (printed गुणानपि, split अपि; indecl. — also) · सिंहेक्षणः (nom. sg. m. — lion-eyed: सिंह + ईक्षण) · सिंहदुष्ट्रः (printed सिंहदुष्ट्रः; nom. sg. m. — lion-necked: सिंह + दुष्ट्र) · सिंहस्कन्धः (nom. sg. m. — lion-shouldered: सिंह + स्कन्ध) · महाभुजः (printed महाभुजः; nom. sg. m. — great-armed: महा + भुज)
 
 **Imagery, sound & craft:** The rhetorical question answers itself: resemblance is proof presented as puzzle.
 
@@ -206,7 +206,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Thus speaking, all they praised by thousands; discerning words spoke all the living women of the city.
 
-**Word-by-word:** *evaṃ bruvantas te sarve praśaśaṃsuḥ sahasraśaḥ* (speaking thus, all praised them a thousandfold) · *yukti-vādān avocanta sarvāḥ prāṇabhṛtaḥ striyaḥ* (all the women of the city uttered words full of shrewd discernment, as printed).
+**Word-by-word:** (No Devanāgarī for 1.97.14 — the blockquote above repeats verse 1.97.10; no gloss is invented.)
 
 **Imagery, sound & craft:** *Yukti-vāda*, shrewd discourse: the women's street-argument is credited with juridical force.
 
@@ -222,7 +222,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** As kinsmen, affection-full, they followed after Śakuntalā; the citizens' that speech having heard, silent-became Śakuntalā.
 
-**Word-by-word:** *bāndhavā iva sa-snehā anujagmuḥ śakuntalām* (full of affection like her own kinsfolk, they followed behind Śakuntalā) · *paurāṇāṃ tad vacaḥ śrutvā tūṣṇīṁ-bhūtā śakuntalā* (hearing those words of the citizens, Śakuntalā walked on in silence, as printed).
+**Word-by-word:** (No Devanāgarī for 1.97.15 — the blockquote above repeats verse 1.97.10; no gloss is invented.)
 
 **Imagery, sound & craft:** *Tūṣṇīṁ-bhūtā*, become silent: she who must soon speak (1.97.25ff.) walks inside others' speech.
 
@@ -236,7 +236,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** The house-gate having reached, agitated she, the king's daughter; she reflected suddenly, from the errand's gravity-cause.
 
-**Word-by-word:** *veśma-dvāraṃ samāsādya vidhvalā sā nṛpātmajā* (reaching the palace gate, that princess grew agitated) · *cintayāmāsa sahasā kārya-gaurava-kāraṇāt* (and suddenly reflected upon the gravity of her errand).
+**Word-by-word:** (No Devanāgarī for 1.97.16 — the blockquote above repeats verse 1.97.10; no gloss is invented.)
 
 **Imagery, sound & craft:** *Kārya-gaurava* returns (cf. 1.95.2): the matter's weight, now at the threshold itself.
 
@@ -250,7 +250,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** By modesty surrounded-limbed — "before the king, in the king's presence, shameless, what indeed shall I say to Duṣyanta on my own behalf?"
 
-**Word-by-word:** *lajjayā ca parīta-aṅgī rājan rāja-samakṣataḥ* ("overcome with modesty, before the king, in open court") · *aghṛṇā kiṃ nu vakṣyāmi duṣyantaṃ mama kāraṇāt* ("seeming shameless, how shall I address Duṣyanta on my own behalf?").
+**Word-by-word:** (No Devanāgarī for 1.97.17 — the blockquote above repeats verse 1.97.10; no gloss is invented.)
 
 **Imagery, sound & craft:** *Aghṛṇā*, shameless-seeming: she fears the court's reading of her speech more than its content.
 
@@ -264,7 +264,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Thus having spoken, distressed, reflecting, Śakuntalā — the king having approached, announced, she was made to enter —
 
-**Word-by-word:** *evam uktvā tu kṛpaṇā cintayantī śakuntalā* (having spoken thus in distress, reflecting deeply, Śakuntalā) · *abhisṛtya ca rājānaṃ veditā sā praveśitā* (approached the king and, duly announced, was ushered in).
+**Word-by-word:** बान्धवाः (nom. pl. m. — kinsmen) · इव (indecl. — like) · सख्नेहा (printed; OCR-damaged compound, read सखिस्नेहात् — from friendly affection: सखि + स्नेह) · अनुजग्मुः (perf. 3 pl. of अनु + √गम् — followed) · शकुन्तलाम् (acc. sg. f. — Śakuntalā) · पौराणाम् (gen. pl. m. — of the citizens) · तद्वचः (printed तद्धचः, read तद्वचः; acc. sg. n. of तद्वचस् — that speech) · श्रुत्वा (gerund of √श्रु — having heard) · तूष्णींभूता (nom. sg. f. — become silent: तूष्णीम् + भूता) · शकुन्तला (nom. sg. f. — Śakuntalā)
 
 **Imagery, sound & craft:** *Kṛpaṇā*, distressed: the gate-agitation resolves into procedure — announcement, admission.
 
@@ -278,7 +278,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Together with that boy, young-sun-splendoured — the king on the lion-seat, great-Indra-equal in lustre —
 
-**Word-by-word:** *saha tena kumāreṇa taruṇa-āditya-varcasā* (together with that boy shining with the splendour of the young sun) · *siṃha-āsana-sthaṃ rājānaṃ mahendra-sadṛśa-dyutim* (before the king seated on his lion-throne, equal in brilliance to great Indra).
+**Word-by-word:** (No Devanāgarī for 1.97.19 — the blockquote above repeats verse 1.97.15; no gloss is invented.)
 
 **Imagery, sound & craft:** The boy is *taruṇa-āditya-varcas*, young-sun-splendoured, before the Indra-like king: two luminaries meet, unrecognized as father and son.
 
@@ -292,7 +292,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** Śakuntalā, head-bowed, supreme joy having attained, according-to-justice having honoured — spoke to him, Śakuntalā.
 
-**Word-by-word:** *śakuntalā nata-śirāḥ paraṃ harṣam avāpya ca* (bowing her head, attaining supreme joy) · *pūjayitvā yathā-nyāyam abravīt taṃ śakuntalā* (having paid homage according to proper custom, Śakuntalā addressed him).
+**Word-by-word:** (No Devanāgarī for 1.97.20 — the blockquote above repeats verse 1.97.15; no gloss is invented.)
 
 **Imagery, sound & craft:** *Paraṃ harṣam*, supreme joy — the same phrase as the birth-hearing (1.95.16): joy completes its arc at the throne she waited for.
 

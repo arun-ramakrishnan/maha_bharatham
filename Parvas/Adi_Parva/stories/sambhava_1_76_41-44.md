@@ -20,7 +20,7 @@ Vaiśampāyana states the turn: addressed thus by Śarmiṣṭhā, the king reco
 
 **What happens:** Addressed thus, the king knew her words to be true; he honoured Śarmiṣṭhā and established her in *dharma*.
 
-**Word-by-word:** *vaiśaṃpāyana uvāca evam uktas tu rājā saḥ* (Vaiśampāyana said: thus addressed, that king) · *tathyam ity abhijajñivān pūjayāmāsa śarmiṣṭhāṃ dharmaṃ ca pratyapādayat* (knowing it as true, honoured Śarmiṣṭhā, and set-forth her *dharma*).
+**Word-by-word:** वैशंपायनः (nom. sg. m. — Vaiśaṃpāyana) · उवाच (perf. 3 sg. of √vac — said) · एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · तु (indecl. — but) · राजा (nom. sg. m. — king) · सः (nom. sg. m. — he) · तथ्यम् (acc. sg. n. — truth) · इति (indecl. — thus) · अभिजज्ञिवान् (nom. sg. m. perf. ptc. of abhi-√jñā — acknowledged) · पूजयामास (perf. 3 sg. of caus. √pūj — honoured) · शर्मिष्ठाम् (acc. sg. f. — Śarmiṣṭhā) · धर्मम् (acc. sg. m. — dharma) · च (indecl. — and) · प्रत्यपादयत् (imperf. 3 sg. of caus. prati-√pad — established)
 
 **Imagery, sound & craft:** *Tathyam ity abhijajñivān* — the recognition is phrased as a settled knowing, not a surrender: argument, not desire alone, moves him.
 
@@ -34,7 +34,7 @@ Vaiśampāyana states the turn: addressed thus by Śarmiṣṭhā, the king reco
 
 **What happens:** Having united with Śarmiṣṭhā and attained his desire, and having fully honoured each other, the two went as they had come.
 
-**Word-by-word:** *sa samāgamya śarmiṣṭhāṃ yathā kāmam avāpya ca* (having united with Śarmiṣṭhā, and attained his desire) · *anyonyaṃ cābhisampūjya jagmatus tau yathāgatam* (and having fully honoured one another, the two departed as they had come).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yathāgatam* — "as they had come" — closes the grove scene with the symmetry the quarantine demanded: no public trace, no summons answered openly.
 
@@ -50,7 +50,7 @@ Vaiśampāyana states the turn: addressed thus by Śarmiṣṭhā, the king reco
 
 **What happens:** In that union, fair-browed, sweet-smiling Śarmiṣṭhā obtained a first conception from that best of kings.
 
-**Word-by-word:** *tasmin samāgame subhrūḥ śarmiṣṭhā cāruhāsinī* (in that union, fair-browed Śarmiṣṭhā, sweet-smiling) · *lebhe garbhaṃ prathamatas tasmān nṛpati-sattamāt* (obtained a conception, first, from that best of kings).
+**Word-by-word:** तस्मिन् (loc. sg. m. — in that) · समागमे (loc. sg. m. — union) · सुभ्रूः (nom. sg. f. — fair-browed) · शर्मिष्ठा (nom. sg. f. — Śarmiṣṭhā) · चारुहासिनी (nom. sg. f. — sweetly smiling: चारु + हासिनी) · लेभे (perf. 3 sg. of √labh — conceived) · गर्भम् (acc. sg. m. — embryo) · प्रथमतः (indecl. — first) · तस्मात् (abl. sg. m. — from that) · नृपतिसत्तमात् (abl. sg. m. — from the best of kings: नृपति + सत्तम)
 
 **Imagery, sound & craft:** The epithets *subhrū* and *cāruhāsinī* return her to the poem's portrait-language: the claimant of the grove is again the lovely woman.
 
@@ -64,7 +64,7 @@ Vaiśampāyana states the turn: addressed thus by Śarmiṣṭhā, the king reco
 
 **What happens:** And in due time thereafter, O king, the lotus-eyed lady [bore] a son, radiant as a child of the gods, lotus-like-eyed.
 
-**Word-by-word:** *prayajñe ca tataḥ kāle* (and in due time thereafter, as printed) · *rājan arājīva-locanā* (O king, the lotus-eyed lady, as printed) · *kumāraṃ deva-garbhābhaṃ rājīva-nibha-locanam* (a son, radiant as a child of the gods, with lotus-like eyes).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Deva-garbhābha* and *rājīva-nibha-locana* stack radiance on radiance: the child enters the poem already godlike and lotus-marked.
 

@@ -19,7 +19,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented wealth won by his own arms to Bhīṣma and to Satyavatī and to [his] mother.
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *dhṛtarāṣṭra-abhyanujñātaḥ sva-bāhu-vijitaṃ dhanam* (permitted by Dhṛtarāṣṭra, he presented the wealth won by the might of his arms) · *bhīṣmāya satyavatyai ca mātre ca upajahāra saḥ* (to Bhīṣma, to Satyavatī, and to his mother)
+**Word-by-word:** धृतराष्ट्राभ्यनुज्ञातः (nom. sg. m. — permitted by Dhṛtarāṣṭra: धृतराष्ट्र + अभ्यनुज्ञात) · स्वबाहुविजितम् (acc. sg. n. — won by his own arms: स्व own + बाहु arm + विजित conquered) · धनम् (acc. sg. n. — wealth) · भीष्माय (dat. sg. m. — to Bhīṣma) · सत्यवत्यै (dat. sg. f. — to Satyavatī) · च (indecl. — and) · मात्रे (dat. sg. f. — to his mother) · च (indecl. — and) · उपजहार (perf. 3 sg. of upa-√hṛ — presented) · सः (nom. sg. m. — he)
 
 **Imagery, sound & craft:** *sva-bāhu-vijitam* — "own-arm-won": the wealth is titled by its instrument, the arms themselves the deed of ownership.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** And to Vidura indeed Pāṇḍu sent that wealth; and the righteous-souled king gratified friends too with wealth.
 
-**Word-by-word:** *vidurāya ca vai pāṇḍaḥ preṣayām āsa tat dhanam* (Pāṇḍu also dispatched wealth to Vidura) · *suhadaḥ ca api dharma-ātmā dhanena samatarpayat* (the righteous king gratified his friends and allies with riches)
+**Word-by-word:** विदुराय (dat. sg. m. — to Vidura) · च (indecl. — and) · वै (indecl. — indeed) · पाण्डुः (nom. sg. m. — Pāṇḍu; printed पाण्डः) · प्रेषयामास (perf. 3 sg. of caus. pra-√iṣ — sent) · तत् (acc. sg. n. — that) · धनम् (acc. sg. n. — wealth; printed तद्द्धनम्) · सुहृदः (acc. pl. m. — friends; printed सुहदश्) · च (indecl. — and) · अपि (indecl. — also) · धर्मात्मा (nom. sg. m. — righteous-souled) · धनेन (instr. sg. n. — with wealth) · समतर्पयत् (imperf. 3 sg. of caus. sam-√tṛp — gratified)
 
 **Imagery, sound & craft:** The distribution widens downward: Vidura, then friends — the court fed from the campaign in descending circles.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Then Satyavatī, Bhīṣma, and illustrious Kausalyā — with auspicious won treasures Pāṇḍu delighted [them], O Bhārata.
 
-**Word-by-word:** *tataḥ satyavatiṃ bhīṣmaṃ kausalyāṃ ca yaśasvinīm* (thus Pāṇḍu delighted Satyavatī, Bhīṣma, and the illustrious Kausalyā) · *śubhaiḥ pāṇḍuḥ jitaiḥ arthaiḥ toṣayām āsa bhārata* (with the auspicious treasures he had won, O Bhārata)
+**Word-by-word:** ततः (indecl. — then) · सत्यवतीम् (acc. sg. f. — Satyavatī) · भीष्मम् (acc. sg. m. — Bhīṣma) · कौसल्याम् (acc. sg. f. — Kausalyā) · च (indecl. — and) · यशस्विनीम् (acc. sg. f. — illustrious) · शुभैः (instr. pl. n. — auspicious) · पाण्डुः (nom. sg. m. — Pāṇḍu) · जितैः (instr. pl. n. — won) · अर्थैः (instr. pl. n. — treasures; printed र्थैस्) · तोषयामास (perf. 3 sg. of caus. √tuṣ — delighted) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** *jitaiḥ arthaiḥ* — "with won treasures": the gifts name their provenance; conquest is the giver's credential.
 
@@ -67,7 +67,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Mother Kausalyā rejoiced, that peerless-splendoured bull among men having embraced — as Paulomī [rejoices over] Jayanta.
 
-**Word-by-word:** *nananda mātā kausalyā tam apratima-tejasam* (his mother Kausalyā rejoiced as she embraced that bull among men of peerless splendor) · *jayantam iva paulomī pariṣvajya ṛṣabham* (just as Paulomī rejoices over Jayanta)
+**Word-by-word:** ननन्द (perf. 3 sg. of √nand — rejoiced) · माता (nom. sg. f. — mother) · कौसल्या (nom. sg. f. — Kausalyā) · तम् (acc. sg. m. — him) · अप्रतिमतेजसम् (acc. sg. m. — of peerless splendour: अ without + प्रतिम equal + तेजस् splendour) · जयन्तम् (acc. sg. m. — Jayanta) · इव (indecl. — as) · पौलोमी (nom. sg. f. — Paulomī) · परिष्वज्य (gerund of pari-√svaj — having embraced) · ऋषभम् (acc. sg. m. — bull; printed नर्षभम्)
 
 **Imagery, sound & craft:** Paulomī and Jayanta, Indra's wife and son: a mortal mother's embrace measured against heaven's own.
 
@@ -83,7 +83,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Of that hero the valiant [wealth], with hundred-thousand gifts — with hundreds of aśvamedhas, Dhṛtarāṣṭra sacrificed with great rites.
 
-**Word-by-word:** *tasya vīrasya vikrāntaiḥ sahasra-śata-dakṣiṇaiḥ* (with the riches won by that hero's prowess, with hundred-thousand sacrificial gifts) · *aśvamedha-śataiḥ īje dhṛtarāṣṭraḥ mahā-makhaiḥ* (performed great sacrifices equal to a hundred aśvamedhas)
+**Word-by-word:** तस्य (gen. sg. m. — of him) · वीरस्य (gen. sg. m. — hero) · विक्रान्तैः (instr. pl. n. — by prowess-won) · सहस्रशतदक्षिणैः (instr. pl. n. — with gifts of hundreds of thousands: सहस्र thousand + शत hundred + दक्षिणा gift) · अश्वमेधशतैः (instr. pl. m. — with hundreds of aśvamedhas: अश्वमेध horse-sacrifice + शत hundred) · ईजे (perf. 3 sg. of √yaj — performed sacrifice) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · महामखैः (instr. pl. m. — with great sacrifices)
 
 **Imagery, sound & craft:** Conquest converted to rite at industrial scale: hundreds of horse-sacrifices, gifts by the hundred-thousand.
 
@@ -101,7 +101,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** United with Kuntī and with Mādrī indeed, O bull among the Bharatas, lethargy-conquered, then Pāṇḍu became a forest-ranger.
 
-**Word-by-word:** *samprayuktaḥ tu kuntyā ca mādryā ca bharata-ṛṣabha* (then, united with Kuntī and Mādrī, O bull among the Bharatas) · *jita-tandrīḥ tadā pāṇḍuḥ babhūva vana-gocaraḥ* (Pāṇḍu shook off all lethargy and became a dweller in the forests)
+**Word-by-word:** संप्रयुक्तः (nom. sg. m. — united) · तु (indecl. — and) · कुन्त्या (instr. sg. f. — with Kuntī) · च (indecl. — and) · माद्रया (instr. sg. f. — with Mādrī) · च (indecl. — and) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas) · जिततन्द्रीः (nom. sg. m. — having overcome lethargy: जित conquered + तन्द्री lethargy) · तदा (indecl. — then) · पाण्डुः (nom. sg. m. — Pāṇḍu; printed पाण्डर्) · बभूव (perf. 3 sg. of √bhū — became) · वनगोचरः (nom. sg. m. — forest-ranging: वन forest + गोचर range)
 
 **Imagery, sound & craft:** *jita-tandrīḥ* — lethargy conquered: the palace-idler re-armed by the chase, sloth itself defeated.
 
@@ -117,7 +117,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Having abandoned palace-dwelling and splendid beds, forest-constant ever he became, devoted to the chase.
 
-**Word-by-word:** *hitvā prāsāda-nilayaṃ śubhāni śayanāni ca* (abandoning his palace abode and sumptuous beds) · *araṇya-nityaḥ satataṃ babhūva mṛgayā-paraḥ* (dwelt constantly in the woods, wholly devoted to the chase)
+**Word-by-word:** हित्वा (gerund of √hā — having abandoned) · प्रासादनिलयम् (acc. sg. m. — palace abode: प्रासाद palace + निलय abode) · शुभानि (acc. pl. n. — splendid) · शयनानि (acc. pl. n. — beds) · च (indecl. — and) · अरण्यनित्यः (nom. sg. m. — ever in the forest: अरण्य forest + नित्य constant) · सततम् (indecl. — constantly) · बभूव (perf. 3 sg. of √bhū — became) · मृगयापरः (nom. sg. m. — devoted to the chase: मृगया hunt + पर devoted)
 
 **Imagery, sound & craft:** The renunciation-list is domestic: palace, beds — luxury abdicated for the daily hunt.
 
@@ -133,7 +133,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** And he, roaming the lovely southern side of the Himavat mountain, dwelt on the mountain ridges and in great śāla forests.
 
-**Word-by-word:** *saḥ caran dakṣiṇaṃ pārśvaṃ ramyaṃ himavataḥ gireḥ* (roaming the lovely southern flank of the Himavat mountain) · *uvāsa giri-pṛṣṭheṣu mahā-śāla-vaneṣu ca* (resided upon the mountain ridges and in the great śāla forests)
+**Word-by-word:** सः (nom. sg. m. — he) · चरन् (nom. sg. m. pres. ptc. of √car — roaming) · दक्षिणम् (acc. sg. n. — southern) · पार्श्वम् (acc. sg. n. — flank; printed पार्र) · रम्यम् (acc. sg. n. — lovely) · हिमवतः (gen. sg. m. — of Himavat) · गिरेः (gen. sg. m. — mountain) · उवास (perf. 3 sg. of √vas — dwelt) · गिरिपृष्ठेषु (loc. pl. n. — on mountain ridges: गिरि mountain + पृष्ठ back) · महाशालवनेषु (loc. pl. n. — in great śāla forests: महा great + शाल śāla + वन forest) · च (indecl. — and)
 
 **Imagery, sound & craft:** The southern Himalayan flank — lovely, ridge-and-śāla: the idyll's geography drawn with a lover's eye.
 
@@ -149,7 +149,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Shone Pāṇḍu, wandering in the forest with Kuntī and with Mādrī — as between two female elephants [walks] the splendid Indra-elephant.
 
-**Word-by-word:** *rarāja kuntyā mādryā ca pāṇḍuḥ saha vane caran* (wandering through the woods with Kuntī and Mādrī, Pāṇḍu shone) · *kareṇvoḥ iva madhya-sthaḥ śrīmān paurandaraḥ gajaḥ* (like the splendid elephant of Indra walking between two female elephants)
+**Word-by-word:** रराज (perf. 3 sg. of √rāj — shone) · कुन्त्या (instr. sg. f. — with Kuntī) · माद्र्या (instr. sg. f. — with Mādrī) · च (indecl. — and) · पाण्डुः (nom. sg. m. — Pāṇḍu) · सह (indecl. — together) · वने (loc. sg. n. — in the forest) · चरन् (nom. sg. m. pres. ptc. of √car — wandering) · करेण्वोः (gen. dual f. — of two female elephants) · इव (indecl. — like) · मध्यस्थः (nom. sg. m. — standing between) · श्रीमान् (nom. sg. m. — splendid) · पौरन्दरः (nom. sg. m. — belonging to Purandara) · गजः (nom. sg. m. — elephant)
 
 **Imagery, sound & craft:** The royal elephant between his females: the household idyll as majesty in motion through green shade.
 
@@ -165,7 +165,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** The Bhārata with [his] two wives, sword-arrow-bow-bearing, wondrous-armoured hero king, knower of supreme weapons — wandering, the forest-dwellers thought [him] "this [is] a god."
 
-**Word-by-word:** *bhārataṃ saha bhāryābhyāṃ khaṅga-bāṇa-dhanur-dharam* (beholding that heroic Bhārata with his two wives, bearing sword, arrows, and bow) · *vicitra-kavacaṃ vīraṃ parama-astra-vidaṃ nṛpam* (clad in wondrous armor, skilled in supreme weapons) · *devaḥ ayam iti amanyanta carantaṃ vana-vāsinaḥ* (the forest dwellers took him for a god)
+**Word-by-word:** भारतम् (acc. sg. m. — Bhārata, descendant of Bharata) · सह (indecl. — with) · भार्याभ्याम् (instr. dual f. — two wives) · खङ्गबाणधनुर्धरम् (acc. sg. m. — bearing sword, arrows and bow: खङ्ग sword + बाण arrow + धनुस् bow + धर bearing) · विचित्रकवचम् (acc. sg. m. — with wondrous armour: विचित्र wondrous + कवच armour) · वीरम् (acc. sg. m. — heroic) · परमास्त्रविदम् (acc. sg. m. — skilled in supreme weapons: परम supreme + अस्त्र weapon + विद् knowing; printed परमात्रविदं) · नृपम् (acc. sg. m. — king) · देवः (nom. sg. m. — god) · अयम् (nom. sg. m. — this) · इति (indecl. — thus) · अमन्यन्त (imperf. 3 pl. of √man — thought) · चरन्तम् (acc. sg. m. pres. ptc. of √car — moving) · वनवासिनः (nom. pl. m. — forest-dwellers)
 
 **Imagery, sound & craft:** *devaḥ ayam* — "this is a god": the forest folk's verdict arrives before the curse's; divinity glimpsed at the idyll's height.
 
@@ -181,7 +181,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** His desires and enjoyments, men ever untiring brought up, in the forest glades, impelled by Dhṛtarāṣṭra.
 
-**Word-by-word:** *tasya kāmān ca bhogān ca narāḥ nityaṃ atandritāḥ* (vigilant attendants continually brought every desired comfort and enjoyment to him) · *upajahruḥ vana-anteṣu dhṛtarāṣṭreṇa coditāḥ* (in the forest glades, dispatched by Dhṛtarāṣṭra)
+**Word-by-word:** तस्य (gen. sg. m. — for him) · कामान् (acc. pl. m. — desired enjoyments) · च (indecl. — and) · भोगान् (acc. pl. m. — pleasures) · च (indecl. — and) · नराः (nom. pl. m. — men) · नित्यम् (indecl. — continually) · अतन्द्रिताः (nom. pl. m. — vigilant) · उपजह्रुः (perf. 3 pl. of upa-√hṛ — brought; printed उपजद्धुर्) · वनान्तेषु (loc. pl. m. — in forest edges; printed वनान्तेषु) · धृतराष्ट्रेण (instr. sg. m. — by Dhṛtarāṣṭra) · चोदिताः (nom. pl. m. — dispatched)
 
 **Imagery, sound & craft:** The palace follows him into the glades: Dhṛtarāṣṭra's attendants keep the forest court supplied.
 
@@ -199,7 +199,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** That great forest reached, frequented by deer and beasts of prey — there he saw the deer-herd leader standing in mating-time.
 
-**Word-by-word:** *tat āsādya mahā-araṇyaṃ mṛga-vyāla-niraṣevitam* (having reached a great forest haunted by deer and beasts of prey) · *tatra maithuna-kāla-sthaṃ dadarśa mṛga-yūthapam* (there he beheld the leader of a herd of deer engaged in mating)
+**Word-by-word:** तत् (acc. sg. n. — that) · आसाद्य (gerund of ā-√sad — having reached) · महारण्यम् (acc. sg. n. — great forest) · मृगव्यालनिरुपसेवितम् (acc. sg. n. — haunted by deer and beasts of prey: मृग deer + व्याल beast of prey + निरुपसेवित haunted; printed निरषेवितम्) · तत्र (indecl. — there) · मैथुनकालस्थम् (acc. sg. m. — engaged in the season of mating: मैथुन mating + काल time + स्थ standing) · ददर्श (perf. 3 sg. of √dṛś — beheld) · मृगयूथपम् (acc. sg. m. — leader of a herd of deer: मृग deer + यूथ herd + प leader)
 
 **Imagery, sound & craft:** *maithuna-kāla-stham* — "standing in mating-time": the victim is first seen inside his act, bliss before the arrows.
 
@@ -215,7 +215,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Then him and the doe indeed, with gold-feathered, well-plumed arrows — Pāṇḍu pierced [them] with five sharp swift [arrows].
 
-**Word-by-word:** *tataḥ taṃ ca mṛgīṃ ca eva rukma-puṅgaiḥ su-patrībhiḥ* (then both the stag and the doe, with gold-feathered, well-plumed arrows) · *nirbibheda śaraiḥ tīkṣṇaiḥ pāṇḍuḥ pañcabhiḥ āśugaiḥ* (Pāṇḍu pierced [them] with five sharp, swift arrows)
+**Word-by-word:** ततः (indecl. — then) · तम् (acc. sg. m. — that stag) · च (indecl. — and) · मृगीम् (acc. sg. f. — doe) · च (indecl. — and) · एव (indecl. — also) · रुक्मपुङ्खैः (instr. pl. m. — with gold-shafted: रुक्म gold + पुङ्ख shaft; printed रुक्मपुङ्गैः) · सुपत्रिभिः (instr. pl. m. — well-feathered: सु well + पत्रिन् feathered) · निर्बिभेद (perf. 3 sg. of nir-√bhid — pierced) · शरैः (instr. pl. m. — arrows) · तीक्ष्णैः (instr. pl. m. — sharp; printed तीक्षणैः) · पाण्डुः (nom. sg. m. — Pāṇḍu) · पञ्चभिः (instr. pl. m. — five) · आशुगैः (instr. pl. m. — swift-going)
 
 **Imagery, sound & craft:** Five arrows, two bodies: the count makes the act brisk, craftsmanlike — and therefore bald.
 
@@ -231,7 +231,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** And he, O king, mighty-splendoured, a sage's son, austerity-rich, radiant, with [his] wife joined in deer-form…
 
-**Word-by-word:** *saḥ ca rājan mahā-tejāḥ ṛṣi-putraḥ tapo-dhanaḥ* (now that stag, O king, was a mighty-splendored son of a sage, rich in austerity) · *bhāryayā saha tejasvī mṛga-rūpeṇa saṅgataḥ* (in radiant deer-form united with his wife)
+**Word-by-word:** सः (nom. sg. m. — that) · च (indecl. — and) · राजन् (voc. sg. m. — O king) · महातेजाः (nom. sg. m. — of great splendour) · ऋषिपुत्रः (nom. sg. m. — son of a sage) · तपोधनः (nom. sg. m. — rich in austerity) · भार्यया (instr. sg. f. — with his wife) · सह (indecl. — together) · तेजस्वी (nom. sg. m. — radiant) · मृगरूपेण (instr. sg. n. — in deer form) · सङ्गतः (nom. sg. m. — united)
 
 **Imagery, sound & craft:** The revelation withheld to the verse's end: *ṛṣi-putraḥ* — a sage's son — lands after the arrows like a charge sheet corrected.
 
@@ -247,7 +247,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** He, joined with that doe, human speech uttering — in a moment fallen on the ground, lamented, distressed, the deer.
 
-**Word-by-word:** *saḥ saṃyuktaḥ tayā mṛgyā mānuṣīṃ vācam īrayan* (still joined with that doe, uttering human speech) · *kṣaṇena patitaḥ bhūmau vilalāpa āturaḥ mṛgaḥ* (in an instant fallen to earth, the distressed deer lamented)
+**Word-by-word:** सः (nom. sg. m. — he) · संयुक्तः (nom. sg. m. — joined) · तया (instr. sg. f. — with her) · मृग्या (instr. sg. f. — doe) · मानुषीम् (acc. sg. f. — human) · वाचम् (acc. sg. f. — speech) · ईरयन् (nom. sg. m. caus. ptc. of √īr — uttering) · क्षणेन (instr. sg. m. — in an instant) · पतितः (nom. sg. m. — fallen) · भूमौ (loc. sg. f. — on the ground) · विललाप (perf. 3 sg. of vi-√lap — lamented) · आतुरः (nom. sg. m. — distressed) · मृगः (nom. sg. m. — deer)
 
 **Imagery, sound & craft:** Speech from a dying animal: the forest suddenly produces a plaintiff with a human voice.
 
@@ -265,7 +265,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** The deer said: men come under lust's and anger's sway, gone to inner-wit-lessness even — even delighting in sins, shun cruel deeds.
 
-**Word-by-word:** *mṛga uvāca* (the deer said) · *kāma-manyu-vaśaṃ prāptāḥ buddhy-antara-gatāḥ api* (even men in the grip of lust and anger, bereft of right judgment) · *varjayanti nṛśaṃsāni pāpeṣu api ratāḥ narāḥ* (still shun acts of utter cruelty, though addicted to sin)
+**Word-by-word:** काममन्युवशम् (acc. sg. m. — under the sway of lust and anger: काम lust + मन्यु anger + वश sway) · प्राप्ताः (nom. pl. m. — fallen) · बुद्ध्यन्तरगताः (nom. pl. m. — gone within [wrong] understanding: बुद्धि understanding + अन्तर within + गत gone) · अपि (indecl. — even) · वर्जयन्ति (pres. 3 pl. of √vṛj — shun) · नृशंसानि (acc. pl. n. — cruel deeds) · पापेषु (loc. pl. n. — in sins) · अपि (indecl. — even) · रताः (nom. pl. m. — addicted) · नराः (nom. pl. m. — men)
 
 **Imagery, sound & craft:** The moral floor stated from below: even the sin-drunk stop short of cruelty — the deer measuring the king against the worst men.
 
@@ -281,7 +281,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Wisdom does not swallow destiny; destiny indeed swallows wisdom. Matters come-around-by-destiny the wise man perceives.
 
-**Word-by-word:** *na vidhiṃ grasate prajñā prajñāṃ tu grasate vidhiḥ* (wisdom does not swallow destiny; rather, destiny swallows wisdom) · *vidhi-paryāgatān arthān prajñāvān pratipadyate* (a wise man perceives matters as they are brought around by fate)
+**Word-by-word:** न (indecl. — not) · विधिम् (acc. sg. m. — destiny) · ग्रसते (pres. 3 sg. of √gras — swallows) · प्रज्ञा (nom. sg. f. — wisdom) · प्रज्ञाम् (acc. sg. f. — wisdom) · तु (indecl. — but) · ग्रसते (pres. 3 sg. of √gras — swallows) · विधिः (nom. sg. m. — destiny) · विधिपर्यागतान् (acc. pl. m. — brought around by fate: विधि fate + पर्यागत circumscribed) · अर्थान् (acc. pl. m. — matters) · प्रज्ञावान् (nom. sg. m. — wise man) · प्रतिपद्यते (pres. 3 sg. of prati-√pad — perceives)
 
 **Imagery, sound & craft:** The swallow-image: *grasate* twice — destiny eating wisdom is the aphorism's whole engine.
 
@@ -297,7 +297,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Born in the foremost family of the ever-dharma-souled, O Bhārata — overcome by desire and greed, how has your mind slipped?
 
-**Word-by-word:** *śāśvat-dharmātmānāṃ mukhye kule jātasya bhārata* (born in the foremost lineage of men ever devoted to dharma, O Bhārata) · *kāma-lobha-abhibhūtasya kathaṃ te calitā matiḥ* (how has your mind strayed under the sway of desire and greed)
+**Word-by-word:** शाश्वद्धर्मात्मनाम् (gen. pl. m. — of those ever devoted to dharma: शाश्वत् ever + धर्मात्मन् dharma-souled; printed शाश्वन्द्र्मात्मनां) · मुख्ये (loc. sg. n. — foremost) · कुले (loc. sg. n. — lineage) · जातस्य (gen. sg. m. — of one born) · भारत (voc. sg. m. — O Bhārata) · कामलोभाभिभूतस्य (gen. sg. m. — overcome by lust and greed: काम + लोभ + अभिभूत) · कथम् (indecl. — how) · ते (gen. sg. — your) · चलिता (nom. sg. f. — strayed) · मतिः (nom. sg. f. — mind)
 
 **Imagery, sound & craft:** *kathaṃ te calitā matiḥ* — "how has your mind slipped": the question form returns the offence to character, not act.
 
@@ -313,7 +313,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** Pāṇḍu said: "Which rule [holds] in the slaying of enemies — that is remembered in the slaying of deer. O deer, out of delusion you ought not to censure me…"
 
-**Word-by-word:** *pāṇḍu uvāca* (Pāṇḍu said) · *śatrūṇāṃ yā vadhe vṛttiḥ sā mṛgāṇāṃ vadhe smṛtā* (the very rule laid down for slaying enemies is remembered as the rule for slaying deer) · *rājñāṃ mṛga na māṃ mohāt tvaṃ garhayitum arhasi* (O deer, out of delusion you ought not to reproach me)
+**Word-by-word:** शत्रूणाम् (gen. pl. m. — of foes) · या (nom. sg. f. — which) · वधे (loc. sg. m. — in slaying) · वृत्तिः (nom. sg. f. — rule) · सा (nom. sg. f. — that) · मृगाणाम् (gen. pl. m. — of deer) · वधे (loc. sg. m. — in slaying) · स्मृता (nom. sg. f. — remembered) · राज्ञाम् (gen. pl. m. — of kings) · मृग (voc. sg. m. — O deer) · न (indecl. — not) · माम् (acc. sg. — me) · मोहात् (abl. sg. m. — from delusion) · त्वम् (nom. sg. — you) · गर्हयितुम् (inf. of √garh — to reproach) · अर्हसि (pres. 2 sg. of √arh — you ought)
 
 **Imagery, sound & craft:** *vṛttiḥ…smṛtā* — rule remembered as rule: the king answers jurisprudence with jurisprudence.
 
@@ -329,7 +329,7 @@ Vaiśampāyana said: permitted by Dhṛtarāṣṭra, he presented the wealth wo
 
 **What happens:** "Openly and by stratagem the slaying of deer is approved; that indeed [is] the dharma of kings — why then do you censure [it]…?"
 
-**Word-by-word:** *acchadmnā amāyayā ca mṛgāṇāṃ vadhaḥ iṣyate* (both openly and by stratagem the slaying of deer is sanctioned) · *saḥ eva dharmaḥ rājñāṃ tu tat hi tvaṃ kiṃ nu garhase* (that indeed is the dharma of kings — why then do you censure it)
+**Word-by-word:** अच्छद्मना (instr. sg. n. — without deceit; printed अच्छद्ना) · अमायया (instr. sg. f. — without artifice) · च (indecl. — and) · मृगाणाम् (gen. pl. m. — of deer) · वधः (nom. sg. m. — slaying) · इष्यते (pres. pass. 3 sg. of √iṣ — is sanctioned) · सः (nom. sg. m. — that) · एव (indecl. — indeed) · धर्मः (nom. sg. m. — dharma; printed धर्मों) · राज्ञाम् (gen. pl. m. — of kings) · तु (indecl. — but) · तत् (nom. sg. n. — that) · हि (indecl. — indeed; printed तन्द्धि) · त्वम् (nom. sg. — you) · किम् (indecl. — why) · नु (indecl. — then) · गर्हसे (pres. 2 sg. of √garh — you censure; printed गहसे)
 
 **Imagery, sound & craft:** The defence closes with a question that expects no answer: *kiṃ nu garhase* — why censure — the courtly code resting its case.
 

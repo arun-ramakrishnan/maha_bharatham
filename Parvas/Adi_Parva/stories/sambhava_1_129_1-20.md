@@ -19,7 +19,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** Kuntī said: "Offspring-desiring thus she may be: 'May offspring be mine' — or [a god], or a brahmin endowed with qualities, devoted to the welfare of all beings…"
 
-**Word-by-word:** *kuntī uvāca* (Kuntī said) · *apatya-kāma evaṃ syāt mama apatyaṃ bhavet iti* (if one desiring offspring thinks, "Thus may a child be born to me") · *vipraṃ vā guṇa-sampannaṃ sarva-bhūta-hite ratam* ([she may approach a god] or a virtuous brahmin devoted to the welfare of all beings)
+**Word-by-word:** अपत्यकामः (nom. sg. m. — desiring offspring: अपत्य + काम) · एवम् (indecl. — thus) · स्यात् (printed स्यान्; opt. 3 sg. of √अस् — would be) · मम (gen. sg. of अस्मद् — to me) · अपत्यम् (nom. sg. n. — child) · भवेत् (opt. 3 sg. of √भू — may be born) · इति (indecl. — thinking thus) · विप्रम् (acc. sg. m. — brahmin) · वा (indecl. — or) · गुणसंपन्नम् (acc. sg. m. — virtuous: गुण + संपन्न) · सर्वभूतहिते (loc. sg. n. — in the welfare of all beings: सर्व + भूत + हित) · रतम् (acc. sg. m. — devoted)
 
 **Imagery, sound & craft:** The thought-formula *mama apatyaṃ bhavet* — "may child be mine": the desire itself phrased as the rite's first syllable.
 
@@ -35,7 +35,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "Permit [me]; welfare to you! For a woman's deity [is] indeed [her] husband. Whomever you name, O dharma-knower — god or brahmin indeed…"
 
-**Word-by-word:** *anujānīhi bhadraṃ te daivataṃ hi patiḥ striyaḥ* (grant me your permission — may all be well with you — for a husband is indeed a woman's deity) · *yaṃ tvaṃ vakṣyasi dharma-jña devaṃ brāhmaṇam eva ca* (whichever god or brahmin you name, O knower of dharma)
+**Word-by-word:** अनुजानीहि (imper. 2 sg. of अनु + √ज्ञा — grant permission) · भद्रम् (nom. sg. n. — well) · ते (gen. sg. of त्वद् — with you) · दैवतम् (nom. sg. n. — deity) · हि (indecl. — indeed) · पतिः (nom. sg. m. — husband) · स्त्रियः (gen. sg. f. — of a woman) · यम् (acc. sg. m. of यद् — whichever) · त्वम् (nom. sg. of त्वद् — you) · वक्ष्यसि (fut. 2 sg. of √वच् — will name) · धर्मज्ञ (voc. sg. m. — O knower of dharma) · देवम् (acc. sg. m. — god) · ब्राह्मणम् (acc. sg. m. — brahmin) · एव (indecl. — or) · च (indecl. — and)
 
 **Imagery, sound & craft:** *daivataṃ patiḥ* — husband as deity: the petition's theology in two words, the choice of god ceded upward.
 
@@ -51,7 +51,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "As directed by you, O hero, that shall I do, O mighty-armed. From a god the son-fruit [is] immediate; from a brahmin after a lapse of time it comes…"
 
-**Word-by-word:** *yathā-uddiṣṭaṃ tvayā vīra tat kartā asmi mahā-bhuja* (as directed by you, O hero of mighty arms, so shall I do) · *devāt putra-phalaṃ sadyaḥ viprāt kāla-antare bhavet* (from a deity the fruit of a son comes immediately; from a brahmin it comes only after a lapse of time)
+**Word-by-word:** यथोद्दिष्टम् (printed यथोद्दष्टं; indecl. — as directed: यथा + उद्दिष्ट) · त्वया (instr. sg. of त्वद् — by you) · वीर (voc. sg. m. — O hero) · तत् (indecl. — so) · कर्ता (nom. sg. m. — doer) · अस्मि (pres. 1 sg. of √अस् — I am) · महाभुज (voc. sg. m. — O mighty-armed one) · देवात् (abl. sg. m. — from a deity) · पुत्रफलम् (nom. sg. n. — fruit of a son: पुत्र + फल) · सद्यः (indecl. — immediately) · विप्रात् (abl. sg. m. — from a brahmin) · कालान्तरे (loc. sg. n. — after a lapse of time: काल + अन्तर) · भवेत् (opt. 3 sg. of √भू — comes)
 
 **Imagery, sound & craft:** *sadyaḥ / kālāntare* — immediate / after time: the two fathers priced in time itself.
 
@@ -67,7 +67,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "Which god shall I invoke, and when, O bull among the Bharatas? Know me awaiting [your] command from you in this desired undertaking…'"
 
-**Word-by-word:** *āvāhayāmi kaṃ devaṃ kadā vā bharata-ṛṣabha* (which deity shall I invoke, and when, O bull among the Bhāratas) · *tvattaḥ ājñāṃ pratīkṣantīṃ viddhi asmin karmaṇi īpsite* (know me to be awaiting your command in this desired undertaking)
+**Word-by-word:** आवाहयामि (pres. 1 sg. causative of आ + √वह् — shall I invoke) · कम् (acc. sg. m. of किम् — which) · देवम् (acc. sg. m. — deity) · कदा (indecl. — when) · वा (indecl. — or) · भरतर्षभ (voc. sg. m. — O bull among the Bhāratas) · त्वत्तः (abl. sg. of त्वद् — from you) · आज्ञाम् (acc. sg. f. — command) · प्रतीक्षन्तीम् (pres. ppl. acc. sg. f. of प्रति + √ईक्ष् — awaiting) · विद्धि (imper. 2 sg. of √विद् — know) · अस्मिन् (loc. sg. n. of इदम् — in this) · कर्मणि (loc. sg. n. — undertaking) · ईप्सिते (pp. loc. sg. n. of √आप् — desired)
 
 **Imagery, sound & craft:** *kadā vā* — "and when": the petition's last detail is timing, the ritual's hinge named outright.
 
@@ -85,7 +85,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** Pāṇḍu said: "Blessed am I, favored am I; for sustainer of our lineage [are] you indeed. Homage to that great sage by whom given [was] your boon…"
 
-**Word-by-word:** *pāṇḍuḥ uvāca* (Pāṇḍu said) · *dhanyaḥ asmi anugṛhītaḥ asmi tvaṃ naḥ dhātrī kulasya hi* (blessed am I, and favored am I, for you are indeed the sustainer of our lineage) · *namaḥ maharṣaye tasmai yena dattaḥ varaḥ tava* (homage to that great sage by whom this boon was granted to you)
+**Word-by-word:** धन्यः (nom. sg. m. — blessed) · अस्मि (pres. 1 sg. of √अस् — I am) · अनुगृहीतः (pp. nom. sg. m. — favored) · अस्मि (pres. 1 sg. of √अस् — I am) · त्वम् (nom. sg. of त्वद् — you) · नः (gen. pl. of अस्मद् — of us) · धात्री (nom. sg. f. — sustainer) · कुलस्य (gen. sg. n. — of the lineage) · हि (indecl. — indeed) · नमः (indecl. — homage) · महर्षये (dat. sg. m. — to the great sage: महा + ऋषि) · तस्मै (dat. sg. m. of तद् — to that) · येन (instr. sg. m. of यद् — by whom) · दत्तः (pp. nom. sg. m. — granted) · वरः (nom. sg. m. — boon) · तव (gen. sg. of त्वद् — to you)
 
 **Imagery, sound & craft:** *dhātrī kulasya* — lineage-sustainer: the wife re-titled as founder, the curse-turned-king's gratitude inverting rank.
 
@@ -101,7 +101,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "'Not by adharma, O dharma-knowing lady, can subjects be protected; therefore you, for son-attainment and for continuity of mine indeed…'"
 
-**Word-by-word:** *na ca adharmeṇa dharma-jñe śakyāḥ pālayituṃ prajāḥ* (subjects cannot be protected through adharma, O knower of dharma) · *tasmāt tvaṃ putra-lābhāya santānāya mama eva ca* (therefore, for the attainment of a son and the continuity of my lineage)
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · अधर्मेण (printed अधमेण; instr. sg. m. — by adharma) · धर्मज्ञे (voc. sg. m. — O knower of dharma) · शक्याः (nom. pl. f. — possible) · पालयितुम् (inf. causative of √पाल् — to protect) · प्रजाः (nom. pl. f. — subjects) · तस्मात् (indecl. — therefore) · त्वम् (nom. sg. of त्वद् — you) · पुत्रलाभाय (dat. sg. m. — for the attainment of a son: पुत्र + लाभ) · सन्तानाय (dat. sg. m. — for continuity of lineage) · मम (gen. sg. of अस्मद् — my) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** *na adharmeṇa* — not by adharma: the refusal of the brahmin-seed road stated as constitutional law.
 
@@ -117,7 +117,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "Invoke Dharma, foremost of all gods, O gentle lady…'"
 
-**Word-by-word:** *pravaraṃ sarva-devānāṃ dharmaṃ āvāhaya abale* (invoke Dharma, the foremost of all the gods, O gentle lady)
+**Word-by-word:** प्रवरम् (acc. sg. m. — foremost) · सर्वदेवानाम् (gen. pl. m. — of all the gods: सर्व + देव) · धर्मम् (acc. sg. m. — Dharma) · आवाहय (imper. 2 sg. causative of आ + √वह् — invoke) · अबले (printed आवाहयाबले; voc. sg. f. — O gentle lady)
 
 **Imagery, sound & craft:** The half-verse directive: *pravaraṃ sarvadevānām* — one short clause carries the whole choice of father.
 
@@ -135,7 +135,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** Vaiśampāyana said: "Authorized by Pāṇḍu, the illustrious Bhārata, she set [her] mind then, O great king, upon invoking Dharma…"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *pāṇḍunā samanujñātā bhāratena yaśasvinā* (authorized thus by the illustrious Bhārata Pāṇḍu) · *matiṃ cakre mahā-rāja dharmasya āvāhane tadā* (she then set her mind upon invoking Dharma, O great king)
+**Word-by-word:** पाण्डुना (instr. sg. m. — by Pāṇḍu) · समनुज्ञाता (pp. nom. sg. f. of सम् + अनु + √ज्ञा — authorized) · भारतेन (instr. sg. m. — by the Bhārata) · यशस्विना (instr. sg. m. — illustrious) · मतिम् (acc. sg. f. — mind) · चक्रे (perf. 3 sg. mid. of √कृ — set) · महाराज (voc. sg. m. — O great king) · धर्मस्य (gen. sg. m. — of Dharma) · आवाहने (loc. sg. n. — upon invoking) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** *matiṃ cakre* — "made her mind": intention as first ritual act, sealed before any god is called.
 
@@ -151,7 +151,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** Pāṇḍu said: "'This very day you, O fair-hipped, strive according to rule; most dharma-endowed among the Kurus indeed he shall be — no doubt…'"
 
-**Word-by-word:** *pāṇḍuḥ uvāca* (Pāṇḍu said) · *adya eva tvaṃ varārohe prayatasva yathā-vidhi* (this very day, O fair-hipped one, strive according to the prescribed rite) · *dhārmikaḥ ca kurūṇāṃ hi bhaviṣyati na saṃśayaḥ* (for beyond doubt he shall be the most righteous of the Kurus)
+**Word-by-word:** अद्य (indecl. — this day) · एव (indecl. — very) · त्वम् (nom. sg. of त्वद् — you) · वरारोहे (voc. sg. f. — O fair-hipped one) · प्रयतस्व (imper. 2 sg. mid. of प्र + √यत् — strive) · यथाविधि (indecl. — according to the prescribed rite: यथा + विधि) · धार्मिकः (nom. sg. m. — righteous) · च (indecl. — and) · कुरूणाम् (gen. pl. m. — of the Kurus) · हि (indecl. — for) · भविष्यति (fut. 3 sg. of √भू — shall be) · न (indecl. — no) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** *adyaiva* — this very day: Pāṇḍu answers Kuntī's "when?" with immediacy.
 
@@ -167,7 +167,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "Given by Dharma himself, his mind will not delight in adharma — dharma-beginning indeed, O dharma-knowing one, dharma-ending, dharma-middle…'"
 
-**Word-by-word:** *dattasya tasya dharmāṇa na adharme rasyate manaḥ* (given by Dharma himself, his mind will never delight in adharma) · *dharma-ādikaṃ hi dharma-jñe dharma-antaṃ dharma-madhyamam* ([a son] whose beginning, middle, and end are all rooted in dharma, O knower of dharma)
+**Word-by-word:** दत्तस्य (gen. sg. m. — of the one given) · तस्य (gen. sg. m. of तद् — of him) · धर्मेण (instr. sg. m. — by Dharma) · न (indecl. — never) · अधर्मे (loc. sg. m. — in adharma) · रंस्यते (fut./pass. 3 sg. mid. of √रम् — will delight) · मनः (nom. sg. n. — mind) · धर्मादिकम् (acc. sg. n. — beginning with dharma: धर्म + आदिक) · हि (indecl. — indeed) · धर्मज्ञे (voc. sg. m. — O knower of dharma) · धर्मान्तम् (acc. sg. n. — ending in dharma: धर्म + अन्त) · धर्ममध्यमम् (acc. sg. n. — having dharma in the middle: धर्म + मध्यम)
 
 **Imagery, sound & craft:** Beginning/middle/end all dharma: the son's whole arc pre-inscribed, a life with no adharma chapter.
 
@@ -183,7 +183,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "'A son desired in the worlds, fame-and-renown-increasing; therefore Dharma placing foremost, self-restrained [being] you, O sweet-smiling…'"
 
-**Word-by-word:** *apatyam iṣṭaṃ lokeṣu yaśaḥ-kīrti-vivardhanam* ([seek] a son cherished in the worlds, who increases fame and renown) · *tasmāt dharmaṃ puraskṛtya niyatā tvaṃ śuci-smite* (therefore, placing Dharma foremost and keeping strict self-restraint, O sweet-smiling one)
+**Word-by-word:** अपत्यम् (acc. sg. n. — son) · इष्टम् (acc. sg. n. — cherished) · लोकेषु (loc. pl. m. — in the worlds) · यशःकीर्तिविवर्धनम् (acc. sg. n. — increasing fame and renown: यशस् + कीर्ति + विवर्धन) · तस्मात् (indecl. — therefore) · धर्मम् (acc. sg. m. — Dharma) · पुरस्कृत्य (gerund of पुरस् + √कृ — placing foremost) · नियता (nom. sg. f. — self-restrained) · त्वम् (nom. sg. of त्वद् — you) · शुचिस्मिते (voc. sg. f. — O sweet-smiling one: शुचि + स्मिता)
 
 **Imagery, sound & craft:** *puraskṛtya* — placing foremost: Dharma set in front like a standard carried before an army.
 
@@ -199,7 +199,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "Endowed with form and conduct, attend [him], propitiate [him] yourself…'"
 
-**Word-by-word:** *ākāra-ācāra-sampannā bhajasva ārādhaya svayam* (endowed with grace and right conduct, wait upon and propitiate him yourself)
+**Word-by-word:** आकाराचारसंपन्ना (nom. sg. f. — endowed with grace and right conduct: आकार + आचार + संपन्ना) · भजस्व (imper. 2 sg. mid. of √भज् — wait upon) · आराधय (imper. 2 sg. causative of आ + √राध् — propitiate) · स्वयम् (indecl. — yourself)
 
 **Imagery, sound & craft:** The half-verse completes Pāṇḍu's syntax across the verse joint — one sentence, two verses hung on it.
 
@@ -217,7 +217,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** Vaiśampāyana said: "She, thus addressed by [her] husband, 'So be it' having said, [that] fair-limbed one, having saluted, permitted, then made circumambulation…"
 
-**Word-by-word:** *sā tathā uktā tathā iti uktvā tena bhartā varā-aṅganā* (thus addressed by her husband, that noble lady replied "So be it") · *abhivādya abhyanujñātā pradakṣiṇam atha akarot* (bowed to him, received his leave, and then circumambulated him)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तथा (indecl. — thus) · उक्ता (pp. nom. sg. f. — addressed) · तथा (indecl. — so) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · तेन (instr. sg. m. of तद् — by him) · भर्त्रा (printed भर्ता; instr. sg. m. — by her husband) · वराङ्गना (nom. sg. f. — noble lady: वर + अङ्गना) · अभिवाद्य (gerund of अभि + √वाद् — having bowed) · अभ्यनुज्ञाता (pp. nom. sg. f. of अभि + अनु + √ज्ञा — received leave) · प्रदक्षिणम् (acc. sg. n. — circumambulation) · अथ (indecl. — then) · अकरोत् (imperfect 3 sg. of √कृ — did)
 
 **Imagery, sound & craft:** *pradakṣiṇam akarot* — she made the clockwise round: reverence performed with the feet before rite begins.
 
@@ -233,7 +233,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "A year having dwelt [in] pregnancy of Gāndhārī, O Janamejaya, then invoked Kuntī Dharma, imperishable, for conception's sake…"
 
-**Word-by-word:** *saṃvatsara-uṣite garbhe gāndhāryā janamejaya* (when Gāndhārī's pregnancy had lasted a full year, O Janamejaya) · *ājuhāva tataḥ dharmaṃ kuntī garbhārtham acyutam* (Kuntī then invoked the imperishable Dharma for the sake of conception)
+**Word-by-word:** संवत्सरोषिते (loc. sg. n. — when a full year was spent: संवत्सर + उषित) · गर्भे (loc. sg. m. — pregnancy) · गान्धार्याः (gen. sg. f. — of Gāndhārī) · जनमेजय (voc. sg. m. — O Janamejaya) · आजुहाव (perf. 3 sg. of आ + √हु — invoked) · ततः (indecl. — then) · धर्मम् (acc. sg. m. — Dharma) · कुन्ती (nom. sg. f. — Kuntī) · गर्भार्थम् (acc. sg. m. — for the sake of conception: गर्भ + अर्थ) · अच्युतम् (acc. sg. m. — imperishable)
 
 **Imagery, sound & craft:** The year-mark: Gāndhārī's ovum-time and Kuntī's invocation timed against each other — rival pregnancies counted on one calendar.
 
@@ -249,7 +249,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "She, offering swiftly, to Dharma presented oblation indeed; recited according to rule the recitation given by Durvāsas of old…"
 
-**Word-by-word:** *sā baliṃ tvaritā devī dharmāya upajahāra ha* (hastening, that noble lady offered a ritual oblation to Dharma) · *jajepa vidhivat japyaṃ dattaṃ durvāsasā purā* (and duly recited the sacred mantra given to her of old by Durvāsas)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · बलिम् (acc. sg. m. — oblation) · त्वरिता (nom. sg. f. — hastening) · देवी (nom. sg. f. — noble lady) · धर्माय (dat. sg. m. — to Dharma) · उपजहार (perf. 3 sg. of उप + √हृ — offered) · ह (indecl. — indeed) · जजाप (perf. 3 sg. of √जप् — recited) · विधिवत् (indecl. — duly) · जप्यम् (acc. sg. n. — sacred mantra) · दत्तम् (pp. acc. sg. n. — given) · दुर्वाससा (instr. sg. m. — by Durvāsas) · पुरा (indecl. — of old)
 
 **Imagery, sound & craft:** *tvaritā* — hastening: oblation first, mantra second, the old gift's two instruments taken up in order.
 
@@ -265,7 +265,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "Knowing the highest dharma indeed, she brought Dharma under [her] sway; summoned by Kuntī's discipline, revered by all beings…"
 
-**Word-by-word:** *jānantī dharma-gyaṃ vai dharmaṃ vaśam upānayat* (knowing the highest dharma, she brought Dharma under her sway) · *āhūtaḥ niyamāt kuntyā sarva-bhūta-namaskṛtaḥ* (summoned through her disciplined observance, he who is revered by all beings [came])
+**Word-by-word:** जानन्ती (pres. ppl. nom. sg. f. of √ज्ञा — knowing) · धर्मज्ञम् (printed धर्मग्यं; acc. sg. m. — knower of dharma) · वै (indecl. — indeed) · धर्मम् (acc. sg. m. — Dharma) · वशम् (acc. sg. m. — sway) · उपानयत् (imperfect 3 sg. of उप + आ + √नी — brought) · आहूतः (pp. nom. sg. m. — summoned) · नियमात् (abl. sg. m. — through disciplined observance) · कुन्त्या (instr. sg. f. — by Kuntī) · सर्वभूतनमस्कृतः (nom. sg. m. — revered by all beings: सर्व + भूत + नमस्कृत)
 
 **Imagery, sound & craft:** *vaśam upānayat* — brought under sway: the knower of law masters Law itself by knowing it.
 
@@ -281,7 +281,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "Then came to the goddess Dharma, by mantra-power thence, in an aerial chariot sun-radiant, where Kuntī stood in recitation…"
 
-**Word-by-word:** *ājagāma tataḥ devīṃ dharmaḥ mantra-balāt tataḥ* (drawn by the power of the mantra, Dharma then came to that goddess) · *vimāne sūrya-saṅkāśe kuntī yatra japa-sthitā* (in an aerial chariot radiant as the sun, where Kuntī stood absorbed in recitation)
+**Word-by-word:** आजगाम (perf. 3 sg. of आ + √गम् — came) · ततः (indecl. — then) · देवीम् (acc. sg. f. — goddess) · धर्मः (printed ध्मों; nom. sg. m. — Dharma) · मन्त्रबलात् (abl. sg. n. — by the power of the mantra: मन्त्र + बल) · ततः (indecl. — then) · विमाने (loc. sg. n. — in an aerial chariot) · सूर्यसङ्काशे (loc. sg. n. — radiant as the sun: सूर्य + सङ्काश) · कुन्ती (nom. sg. f. — Kuntī) · यत्र (indecl. — where) · जपस्थिता (nom. sg. f. — absorbed in recitation: जप + स्थिता)
 
 **Imagery, sound & craft:** *sūryasaṅkāśe vimāne* — sun-like aerial chariot: the god arrives as visible weather over the reciting wife.
 
@@ -299,7 +299,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "There appeared the blessed Dharma, for progeny for Pāṇḍu; smiling, to her then he spoke: 'Kuntī, what to you shall I give?' She, smiling back at him said this: 'Give me a son…'"
 
-**Word-by-word:** *dadṛśe bhagavān dharmaḥ santānārthāya pāṇḍave* (the blessed Lord Dharma appeared for the sake of progeny for Pāṇḍu) · *vihasya tāṃ tataḥ brūyāt kunti kiṃ te dadāmi aham* (smiling, he spoke to her: "O Kuntī, what shall I give you?") · *sā taṃ vihasyamānā api putraṃ dehi abravīt idam* (smiling back at him, she spoke these words: "Give me a son")
+**Word-by-word:** ददृशे (printed दद्दशे; perf. 3 sg. mid. — appeared) · भगवान् (nom. sg. m. — blessed Lord) · धर्मः (nom. sg. m. — Dharma) · सन्तानार्थाय (dat. sg. m. — for the sake of progeny: सन्तान + अर्थ) · पाण्डवे (loc. sg. m. — for Pāṇḍu) · विहस्य (gerund of वि + √हस् — smiling) · ताम् (acc. sg. f. of तद् — to her) · ततः (indecl. — then) · ब्रूयात् (printed ब्रूयाः; opt. 3 sg. of √ब्रू — spoke) · कुन्ति (voc. sg. f. — O Kuntī) · किम् (interrog. — what) · ते (dat. sg. of त्वद् — to you) · ददामि (pres. 1 sg. of √दा — shall I give) · अहम् (nom. sg. of अस्मद् — I) · सा (nom. sg. f. of तद् — she) · तम् (acc. sg. m. of तद् — him) · विहस्यमाना (pres. ppl. nom. sg. f. of वि + √हस् — smiling back) · अपि (indecl. — also) · पुत्रम् (acc. sg. m. — son) · देहि (imper. 2 sg. of √दा — give) · अब्रवीत् (printed अन्रवीत्; imperfect 3 sg. of √ब्रू — said) · इदम् (acc. sg. n. of इदम् — this)
 
 **Imagery, sound & craft:** Twin smiles: god smiles asking, wife smiles answering — the boon-economy's courtesy performed in two *vihasya*.
 
@@ -315,7 +315,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "In that deer-rich forest, on Śataśṛṅga, best of mountains, for Pāṇḍu's sake the illustrious [one] Kuntī approached Dharma…"
 
-**Word-by-word:** *tasmin bahu-mṛge araṇye śataśṛṅge naga-uttame* (in that forest abounding in deer, upon the peerless mountain Śataśṛṅga) · *pāṇḍoḥ arthe mahā-bhāgā kuntī dharmam upāgamat* (the illustrious Kuntī approached Dharma for Pāṇḍu's sake)
+**Word-by-word:** तस्मिन् (loc. sg. n. of तद् — in that) · बहुमृगे (loc. sg. n. — abounding in deer: बहु + मृग) · अरण्ये (loc. sg. n. — forest) · शतशृङ्गे (loc. sg. m. — Śataśṛṅga: शत + शृङ्ग) · नगोत्तमे (loc. sg. m. — best of mountains: नग + उत्तम) · पाण्डोः (printed पाण्डोः; gen. sg. m. — of Pāṇḍu) · अर्थे (loc. sg. m. — for the sake) · महाभागा (nom. sg. f. — illustrious: महा + भागा) · कुन्ती (nom. sg. f. — Kuntī) · धर्मम् (acc. sg. m. — Dharma) · उपागमत् (imperfect 3 sg. of उप + आ + √गम् — approached)
 
 **Imagery, sound & craft:** *bahu-mṛge araṇye* — deer-abounding forest: the hermitage wilderness as the rite's address.
 
@@ -331,7 +331,7 @@ Kuntī said: "If one desiring offspring thinks, 'Thus may a child be born to me,
 
 **What happens:** "In fertile season pure, bathed, in white garments, glorious, [that] fair-hipped, noble-vowed [lady] took the couch with Dharma…"
 
-**Word-by-word:** *ṛtu-kāle śuciḥ snātā śukla-vastrā yaśasvinī* (pure, bathed during her fertile season, clad in white garments, that glorious [lady]) · *śayyāṃ jagrāha suśroṇī saha dharmāṇa subratā* (that fair-hipped lady of noble vows shared a couch with Dharma)
+**Word-by-word:** ऋतुकाले (loc. sg. m. — at the fertile season: ऋतु + काल) · शुचिः (nom. sg. f. — pure) · स्नाता (printed स्राता; pp. nom. sg. f. of √स्ना — bathed) · शुक्लवस्त्रा (printed शुक्कुवस्रा; nom. sg. f. — clad in white garments: शुक्ल + वस्त्रा) · यशस्विनी (nom. sg. f. — glorious) · शय्याम् (acc. sg. f. — couch) · जग्राह (perf. 3 sg. of √ग्रह् — took) · सुश्रोणी (nom. sg. f. — fair-hipped lady) · सह (indecl. — with) · धर्मेण (instr. sg. m. — Dharma) · सुव्रता (printed सुब्रता; nom. sg. f. — of noble vows: सु + व्रता)
 
 **Imagery, sound & craft:** White garments in season: purity and fertility dressed in one image of the wife's readiness.
 

@@ -20,7 +20,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** Śantanu asks who Āpava is and what the Vasus did to earn a curse driving them all into a human womb.
 
-**Word-by-word:** *āpavaḥ nāma kaḥ nu eṣaḥ* (who indeed is this Āpava?) · *vasūnāṃ kiṃ ca duṣkṛtam* (and what was the Vasus' transgression) · *śaśāpa yasmāt kalyāṇi saḥ vasūn cāru-darśane* (on account of which he cursed them, O auspicious fair-faced one) · *yasya abhiśāpāt te sarve mānuṣīṃ yonim āgatāḥ* (by whose malediction they all entered a human womb)
+**Word-by-word:** आपवः (nom. sg. m. — Āpava) · नाम (indecl. — named) · कः (interrog. — who) · नु (indecl. — indeed) · एषः (nom. sg. m. of एतत् — this) · वसूनाम् (gen. pl. m. — of the Vasus) · किम् (interrog. — what) · च (indecl. — and) · दुष्कृतम् (nom. sg. n. — transgression) · शशाप (perf. 3 sg. of √शप् — cursed) · यस्मात् (indecl. — on account of which) · कल्याणि (voc. sg. f. — O auspicious one) · सः (nom. sg. m. of तद् — he) · वसून् (acc. pl. m. — the Vasus) · चारुदर्शने (voc. sg. f. — O fair-faced one: चारु fair + दर्शना face) · यस्य (gen. sg. m. of यद् — of whom) · अभिशापात् (abl. sg. m. — by the malediction) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. — all) · मानुषीम् (acc. sg. f. — human) · योनिम् (acc. sg. f. — womb) · आगताः (pp. nom. pl. m. of आ + √गम् — entered)
 
 **Imagery, sound & craft:** Three questions in one verse — who, what deed, why the curse — the wronged husband's interrogative drumbeat.
 
@@ -36,7 +36,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** What did this boy you gave me do, that for his deed he must dwell among mortals?
 
-**Word-by-word:** *anena ca kumāreṇa tvayā dattena kiṃ kṛtam* (and what was done by this boy given by you) · *yasya ca eva kṛtena ayam* (and on account of whose deed he) · *mānuṣeṣu nivatsyati* (must dwell among mortals)
+**Word-by-word:** अनेन (instr. sg. m. of इदम् — by this) · च (indecl. — and) · कुमारेण (instr. sg. m. — boy) · त्वया (instr. sg. of त्वद् — by you) · दत्तेन (pp. instr. sg. m. of √दा — given) · किम् (interrog. — what) · कृतम् (pp. nom. sg. n. of √कृ — done) · यस्य (gen. sg. m. of यद् — of whom) · च (indecl. — and) · एव (indecl. — indeed) · कृतेन (pp. instr. sg. n. — by the deed) · अयम् (nom. sg. m. of इदम् — he) · मानुषेषु (loc. pl. m. — among mortals) · निवत्स्यति (fut. 3 sg. of नि + √वस् — shall dwell)
 
 **Imagery, sound & craft:** *kṛtena…kṛtam* — deed and deed-deed echo: the child's own act is presupposed; the question is only what it was.
 
@@ -52,7 +52,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** "Lords of the whole universe — how did the Vasus come to be born among men? Tell me this, O Jāhnavī."
 
-**Word-by-word:** *īśāḥ vai sarva-lokasya vasavaḥ te ca vai katham* (the Vasus are indeed lords of the entire universe — how then) · *mānuṣeṣu udapadyanta* (were they born among men) · *tat mama ācakṣva jāhnavi* (tell me that, O Jāhnavī)
+**Word-by-word:** ईशाः (nom. pl. m. — lords) · वै (indecl. — indeed) · सर्वलोकस्य (gen. sg. m. — of the entire universe: सर्व all + लोक world) · वसवः (nom. pl. m. — the Vasus) · ते (nom. pl. m. of तद् — they) · च (indecl. — and) · वै (indecl. — indeed) · कथम् (indecl. — how) · मानुषेषु (loc. pl. m. — among men) · उदपद्यन्त (imperfect 3 pl. mid. of उद् + √पद् — were born) · तत् (acc. sg. n. of तद् — that) · मम (gen. sg. of अस्मद् — to me) · आचक्ष्व (imper. 2 sg. mid. of आ + √चक्ष् — tell) · जाह्नवि (printed जाहवि; voc. sg. f. — O Jāhnavī)
 
 **Imagery, sound & craft:** *katham* thrown between lordship and low birth — the verse's hinge is a single incredulous "how?"
 
@@ -68,7 +68,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** Thus addressed, goddess Gaṅgā Jāhnavī speaks these words to her husband King Śantanu.
 
-**Word-by-word:** *evam uktā tadā gaṅgā* (thus addressed, then Gaṅgā) · *rājānam idam abravīt* (spoke these [words] to the king) · *bhartāraṃ jāhnavī devī* (the goddess Jāhnavī [to her] husband) · *śantanuṃ puruṣa-ṛṣabha* (Śantanu, O bull among men)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · तदा (indecl. — then) · गङ्गा (nom. sg. f. — Gaṅgā) · राजानम् (acc. sg. m. — king) · इदम् (acc. sg. n. of इदम् — this) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · भर्तारम् (acc. sg. m. — husband) · जाह्नवी (printed जाह्वी; nom. sg. f. — Jāhnavī) · देवी (nom. sg. f. — goddess) · शान्तनुम् (acc. sg. m. — Śantanu) · पुरुषर्षभ (voc. sg. m. — O bull among men: पुरुष man + ऋषभ bull)
 
 **Imagery, sound & craft:** *bhartāram* — "to her husband": the address re-establishes the marriage even as the wife prepares to depart it.
 
@@ -86,7 +86,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** "The son Varuṇa obtained long ago is the sage Vasiṣṭha, renowned also as Āpava."
 
-**Word-by-word:** *yaṃ lebhe varuṇaḥ putraṃ purā* (the son whom Varuṇa obtained in former times) · *bharata-sattama* (O best of the Bharatas) · *vasiṣṭha-nāmā saḥ muniḥ* (that sage named Vasiṣṭha) · *khyātaḥ āpavaḥ iti uta* (renowned also as Āpava)
+**Word-by-word:** यम् (acc. sg. m. of यद् — whom) · लेभे (perf. 3 sg. mid. of √लभ् — obtained) · वरुणः (nom. sg. m. — Varuṇa) · पुत्रम् (acc. sg. m. — son) · पुरा (indecl. — formerly) · भरतसत्तम (voc. sg. m. — O best of the Bhāratas) · वसिष्ठनामा (nom. sg. m. — named Vasiṣṭha: वसिष्ठ Vasiṣṭha + नामन् name) · सः (nom. sg. m. of तद् — that) · मुनिः (nom. sg. m. — sage) · ख्यातः (pp. nom. sg. m. of √ख्या — renowned) · आपवः (nom. sg. m. — Āpava) · इति (indecl. — as) · उत (indecl. — indeed)
 
 **Imagery, sound & craft:** Two names for one sage — Vasiṣṭha the familiar, Āpava the patronymic ("son of Apava/Varuṇa's line"): the curse's author identified by both his public and family names.
 
@@ -102,7 +102,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** His sacred hermitage, deer-and-bird-teeming, lay on Meru's flank, enveloped in every season's blossoms.
 
-**Word-by-word:** *tasya āśrama-padaṃ puṇyaṃ* (his sacred hermitage-place) · *mṛga-pakṣi-samanvitam* (teeming with deer and birds) · *meroḥ pārśve naga-indrasya* (on the flank of Meru, king of mountains) · *sarva-ṛtu-kusuma-āvṛtam* (enveloped in blossoms of every season)
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · आश्रमपदम् (acc. sg. n. — hermitage-place: आश्रम hermitage + पद place) · पुण्यम् (printed पुषण्यं; acc. sg. n. — sacred) · मृगपक्षिसमन्वितम् (acc. sg. n. — teeming with deer and birds: मृग deer + पक्षिन् bird + समन्वित endowed) · मेरोः (gen. sg. m. — of Meru) · पार्श्वे (printed पा्े; loc. sg. m. — on the flank) · नगेन्द्रस्य (gen. sg. m. — of the king of mountains: नग mountain + इन्द्र king) · सर्वर्तुकुसुमावृतम् (printed सर्व्तुकुसुमावृतम्; acc. sg. n. — covered with flowers of every season: सर्व all + ऋतु season + कुसुम flower + आवृत covered)
 
 **Imagery, sound & craft:** *sarva-ṛtu-kusuma* — all seasons flowering at once: the hermitage exists outside seasonal time, which fits a place where fate will be decided.
 
@@ -118,7 +118,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** There the son of Varuṇa, foremost of the virtuous, practises austerity in that sweet-rooted, fruited, watered forest.
 
-**Word-by-word:** *saḥ vāruṇiḥ tapas tepe tasmin* (that son of Varuṇa practised austerity there) · *bharata-sattama* (O best of the Bharatas) · *vane punya-kṛtāṃ śreṣṭhaḥ* (in the forest, foremost of the virtuous) · *svādu-mūla-phala-udake* (in [a forest] of sweet roots, fruits and waters)
+**Word-by-word:** सः (nom. sg. m. of तद् — that) · वारुणिः (nom. sg. m. — son of Varuṇa) · तपः (acc. sg. n. — austerity) · तेपे (perf. 3 sg. mid. of √तप् — practised) · तस्मिन् (loc. sg. n. of तद् — there) · भरतसत्तम (voc. sg. m. — O best of the Bhāratas) · वने (loc. sg. n. — in the forest) · पुण्यकृताम् (gen. pl. m. — of the virtuous: पुण्य merit + कृत् doer) · श्रेष्ठः (nom. sg. m. — foremost) · स्वादुमूलफलोदके (loc. sg. n. — with sweet roots, fruits and water: स्वादु sweet + मूल root + फल fruit + उदक water)
 
 **Imagery, sound & craft:** *vāruṇiḥ* — "the Varuṇa-son": his identity is his father throughout; the coming curse will be a son's wrath, not a stranger's ambush.
 
@@ -134,7 +134,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** Dakṣa's daughter, goddess named Surabhī, brought forth a cow by Kaśyapa.
 
-**Word-by-word:** *dakṣasya duhitā yā tu* (Dakṣa's daughter who) · *surabhī iti abhiśabdītā* (is called by the name Surabhī) · *gāṃ prajātā tu sā devī* (that goddess brought forth a cow) · *kaśyapāt bharata-ṛṣabha* (by Kaśyapa, O bull of the Bharatas)
+**Word-by-word:** दक्षस्य (gen. sg. m. — of Dakṣa) · दुहिता (nom. sg. f. — daughter) · या (nom. sg. f. of यद् — who) · तु (indecl. — but) · सुरभी (nom. sg. f. — Surabhī) · इति (indecl. — thus) · अभिशब्दिता (pp. nom. sg. f. — called) · गाम् (acc. sg. f. — cow) · प्रजाता (pp. nom. sg. f. of प्र + √जन् — brought forth) · तु (indecl. — but) · सा (nom. sg. f. of तद् — that) · देवी (nom. sg. f. — goddess) · कश्यपात् (abl. sg. m. — by Kaśyapa) · भरतर्षभ (voc. sg. m. — O bull of the Bhāratas)
 
 **Imagery, sound & craft:** *surabhī* — "the fragrant one": the cow-mother's name is a scent; the wish-cow's pedigree is perfume and gods.
 
@@ -150,7 +150,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** For the world's welfare, the incomparable all-desire-yielding cow — righteous Varuṇa-son obtains her as sacrificial cow.
 
-**Word-by-word:** *anugrahārthaṃ jagataḥ* (for the welfare of the world) · *sarva-kāma-duhāṃ varām* (incomparable cow yielding every desire) · *tāṃ lebhe gāṃ tu dharma-ātmā* (that cow the righteous-souled [one] obtained) · *homa-dhenuṃ saḥ vāruṇiḥ* (that son of Varuṇa, as sacrificial cow)
+**Word-by-word:** अनुग्रहार्थम् (indecl. — for the welfare: अनुग्रह welfare + अर्थ for) · जगतः (gen. sg. m. — of the world) · सर्वकामदुहाम् (acc. sg. f. — yielding every desire: सर्व all + काम desire + दुह् yielding) · वराम् (acc. sg. f. — excellent) · ताम् (acc. sg. f. of तद् — that) · लेभे (perf. 3 sg. mid. of √लभ् — obtained) · गाम् (acc. sg. f. — cow) · तु (indecl. — but) · धर्मात्मा (nom. sg. m. — righteous-souled: धर्म + आत्मन्) · होमधेनुम् (acc. sg. f. — sacrificial cow: होम sacrifice + धेनु cow) · सः (nom. sg. m. of तद् — that) · वारुणिः (nom. sg. m. — son of Varuṇa)
 
 **Imagery, sound & craft:** *sarva-kāma-duhām* — "yielding every desire": the kāmadhenu epithet turned adjective; the cow is a wish-machine with a goddess for a mother.
 
@@ -166,7 +166,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** Dwelling in that sage-frequented ascetic grove, the cow roamed fearlessly through the pure delightful forest.
 
-**Word-by-word:** *sā tasmin tāpasa-araṇye vasantī* (dwelling in that ascetic grove) · *muni-sevite* (frequented by sages) · *cacāra puṇye ramye ca* (she roamed in the pure and delightful [forest]) · *gauḥ apeta-bhayā tadā* (the cow then fear-free)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तस्मिन् (loc. sg. n. of तद् — in that) · तापसारण्ये (loc. sg. n. — ascetic grove: तापस ascetic + अरण्य grove) · वसन्ती (nom. sg. f. pres. ppl. of √वस् — dwelling) · मुनिसेविते (loc. sg. n. — frequented by sages: मुनि sage + सेवित frequented) · चचार (perf. 3 sg. mid. of √चर् — roamed) · पुण्ये (loc. sg. n. — pure) · रम्ये (loc. sg. n. — delightful) · च (indecl. — and) · गौः (nom. sg. f. — cow) · अपेतभया (nom. sg. f. — free from fear: अपेत gone + भय fear) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** *apeta-bhayā* — "with fear gone": the idyll's trust is absolute, which is exactly what makes its coming violation shocking.
 
@@ -184,7 +184,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** Once, O bull of Bharatas, all the Vasu gods — Pṛthu and the rest — came to that divine-sage-frequented forest.
 
-**Word-by-word:** *atha tat vanam ājagmuḥ kadācit* (then to that forest they came once) · *bharata-ṛṣabha* (O bull of the Bharatas) · *pṛthu-ādyāḥ vasavaḥ sarve devāḥ* (Pṛthu-first, all the Vasu gods) · *deva-ṛṣi-sevitam* (frequented by divine sages)
+**Word-by-word:** अथ (indecl. — then) · तत् (acc. sg. n. of तद् — that) · वनम् (printed तद्धनम्; acc. sg. n. — forest) · आजग्मुः (perf. 3 pl. of आ + √गम् — came) · कदाचित् (indecl. — once) · भरतर्षभ (voc. sg. m. — O bull of the Bhāratas) · पृथ्वाद्याः (nom. pl. m. — Pṛthu and the rest: पृथु Pṛthu + आदि beginning) · वसवः (nom. pl. m. — the Vasus) · सर्वे (nom. pl. m. — all) · देवाः (nom. pl. m. — gods) · देवर्षिसेवितम् (acc. sg. n. — frequented by divine sages: देव divine + ऋषि sage + सेवित frequented)
 
 **Imagery, sound & craft:** *pṛthu-ādyāḥ* — "Pṛthu and the rest": the Vasu-collective enters led by its first name; individuals will surface only as husband and wife.
 
@@ -200,7 +200,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** With their wives they roam that woodland all around, sporting in delightful mountains and groves.
 
-**Word-by-word:** *te sa-dārāḥ vanaṃ tat ca vyacarant samantataḥ* (they, with wives, roamed that forest on every side) · *remire ramaṇīyeṣu* (they sported amid delightful [places]) · *parvateṣu vaneṣu ca* (on mountains and in groves)
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · सदाराः (nom. pl. m. — with wives: स with + दार wife) · वनम् (acc. sg. n. — forest) · तत् (acc. sg. n. of तद् — that) · च (indecl. — and) · व्यचरन्त (imperfect 3 pl. of वि + √चर् — roamed) · समन्ततः (indecl. — on every side) · रेमिरे (perf. 3 pl. mid. of √रम् — sported) · रमणीयेषु (loc. pl. n. — delightful) · पर्वतेषु (loc. pl. m. — mountains) · वनेषु (loc. pl. n. — groves) · च (indecl. — and)
 
 **Imagery, sound & craft:** *sa-dārāḥ* — "with wives": the spree is domestic, a couples' outing; the wives' presence will prove fatal (a wife's wish in v13ff).
 
@@ -216,7 +216,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** The slender-waisted wife of one Vasu, wandering in that forest, beholds the cow…
 
-**Word-by-word:** *tatra ekasya atha bhāryā tu vasoḥ* (there the wife of one of the Vasus) · *vāsava-vikrama* (O [king] of Indra's prowess) · *sañcarantī vane tasmin* (wandering in that forest) · *gāṃ dadarśa su-madhyamā* (the slender-waisted [one] beheld the cow)
+**Word-by-word:** तत्र (indecl. — there) · एकस्य (gen. sg. m. of एक — of one) · अथ (indecl. — then) · भार्या (nom. sg. f. — wife) · तु (indecl. — but) · वसोः (gen. sg. m. — of a Vasu) · वासवविक्रम (voc. sg. m. — O one of Indra's prowess: वासव Indra + विक्रम prowess) · संचरन्ती (nom. sg. f. pres. ppl. of सम् + √चर् — wandering) · वने (loc. sg. n. — forest) · तस्मिन् (loc. sg. n. of तद् — that) · गाम् (acc. sg. f. — cow) · ददर्श (perf. 3 sg. of √दृश् — beheld) · सुमध्यमा (nom. sg. f. — slender-waisted)
 
 **Imagery, sound & craft:** *su-madhyamā* — "fair-waisted": the wife is introduced by beauty-epithet, her eye for the cow's beauty mirroring her own.
 
@@ -232,7 +232,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** Named Nandinī, foremost wish-yielding cow; filled with wonder at her beauty-and-nature wealth…
 
-**Word-by-word:** *nandinīṃ nāma rāja-indra* (named Nandinī, O best of kings) · *sarva-kāma-dhuk uttamām* (foremost of all wish-yielding [kine]) · *sā vismaya-samāviṣṭā* (she, filled with wonder) · *śīla-draviṇa-saṃpadā* (by the wealth of gentle beauty/nature)
+**Word-by-word:** नन्दिनीम् (acc. sg. f. — Nandinī) · नाम (indecl. — named) · राजेन्द्र (voc. sg. m. — O best of kings: राजन् king + इन्द्र lord) · सर्वकामधुगुत्तमाम् (acc. sg. f. — foremost of all wish-yielding kine: सर्व all + काम desire + धुक् yielding + उत्तम foremost) · सा (nom. sg. f. of तद् — she) · विस्मयसमाविष्टा (nom. sg. f. — filled with wonder: विस्मय wonder + समाविष्ट filled) · शीलद्रविणसंपदा (instr. sg. f. — by the wealth of gentle nature: शील character + द्रविण wealth + संपद् fortune)
 
 **Imagery, sound & craft:** The cow receives her name here — Nandinī, "the joyous one": naming as appraisal; wonder (*vismaya*) is the emotion that will do the damage.
 
@@ -248,7 +248,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** She points the cow out to Dyu — full-uddered, good-milking, lovely-tailed-and-hoofed, auspicious.
 
-**Word-by-word:** *dyave vai darśayām āsa tāṃ gām* (she pointed out that cow to Dyu) · *go-vṛṣabha-īkṣaṇa* (O bull-eyed king) · *āpīnāṃ ca su-dogdhrīṃ ca* (and full-uddered and generous of milk) · *su-vāla-khi-khurāṃ śubhām* (with lovely tail and hoof, auspicious)
+**Word-by-word:** द्यवे (dat. sg. m. — to Dyu) · वै (indecl. — indeed) · दर्शयामास (periphrastic perfect causative of √दृश् — showed) · ताम् (acc. sg. f. of तद् — that) · गाम् (acc. sg. f. — cow) · गोवृषभेक्षण (voc. sg. m. — O bull-eyed one: गो cow + वृषभ bull + ईक्षण eye) · आपीनाम् (acc. sg. f. — full-uddered) · च (indecl. — and) · सुदोग्ध्रीम् (acc. sg. f. — generous of milk: सु good + दोग्ध्री milker) · च (indecl. — and) · सुवालधिखुराम् (acc. sg. f. — with lovely tail and hoof: सु lovely + वाल tail + खुर hoof) · शुभाम् (acc. sg. f. — auspicious)
 
 **Imagery, sound & craft:** The catalogue of cow-excellences (udder, milk, tail, hoof) is connoisseurship: she appraises like a buyer, and *showed to Dyu* is a shopper's gesture.
 
@@ -264,7 +264,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** Endowed with all virtues and unsurpassed gentleness — so-qualified, the Vasu's beloved wife…
 
-**Word-by-word:** *upapannāṃ guṇaiḥ sarvaiḥ* (endowed with all virtues) · *śīlena anuttamena ca* (and with unsurpassed gentleness) · *evaṃ-guṇa-samāyuktām* (possessed of such qualities) · *vasave vasu-nandinī* (the Vasu's beloved [wife] to the Vasu)
+**Word-by-word:** उपपन्नाम् (pp. acc. sg. f. of उप + √पद् — endowed) · गुणैः (instr. pl. m. — with virtues) · सर्वैः (instr. pl. m. — all) · शीलेन (instr. sg. n. — with gentleness) · अनुत्तमेन (instr. sg. n. — unsurpassed) · च (indecl. — and) · एवंगुणसमायुक्ताम् (acc. sg. f. — possessed of such qualities: एवम् thus + गुण quality + समायुक्त possessed) · वसवे (dat. sg. m. — to the Vasu) · वसुनन्दिनी (nom. sg. f. — the Vasu's beloved wife: वसु Vasu + नन्दिनी beloved)
 
 **Imagery, sound & craft:** *vasu-nandinī* — "the Vasu's joy/darling": the wife is named by her husband's delight, even as her delight in the cow will ruin him.
 
@@ -280,7 +280,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** [She] showed her to the Vasu long ago, O Paurava-delight. Seeing that cow then, Dyu…
 
-**Word-by-word:** *darśayām āsa rāja-indra purā* (showed [her], O best of kings, in former times) · *paurava-nandana* (O delight of the Pauravas) · *dyauḥ tadā tāṃ tu dṛṣṭvā eva gām* (Dyu then, having seen that cow) · *gajendra-indra-vikrama* (O king of elephant-lord Indra's might)
+**Word-by-word:** दर्शयामास (periphrastic perfect causative of √दृश् — showed) · राजेन्द्र (voc. sg. m. — O best of kings) · पुरा (indecl. — formerly) · पौरवनन्दन (voc. sg. m. — O delight of the Pauravas: पौरव Paurava + नन्दन delight) · द्यौः (nom. sg. m. — Dyu) · तदा (indecl. — then) · ताम् (acc. sg. f. of तद् — that) · तु (indecl. — but) · दृष्ट्वा (printed दृष्ट्रैव; gerund of √दृश् — having seen) · एव (indecl. — merely) · गाम् (acc. sg. f. — cow) · गजेन्द्रेन्द्रविक्रम (printed गजेन्द्रेनद्रविक्रम; voc. sg. m. — O one of the might of Indra, king of elephants: गजेन्द्र elephant-king + इन्द्र Indra + विक्रम might)
 
 **Imagery, sound & craft:** *dṛṣṭvā eva* — "having just seen": seeing and speaking fuse; Dyu's appraisal follows his gaze with no interval for reflection.
 
@@ -298,7 +298,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** He speaks to that goddess, praising her beauty and virtues: "This supreme dark-eyed cow is Varuṇa-son's…"
 
-**Word-by-word:** *uvāca rājan tāṃ devīm* (he spoke, O king, to that goddess) · *tasyāḥ rūpa-guṇān vadan* (praising her beauty and virtues) · *eṣā gauḥ uttamā devī* (this supreme cow, a goddess) · *vāruṇeḥ asita-īkṣaṇā* (dark-eyed, [belonging] to the son of Varuṇa)
+**Word-by-word:** उवाच (perf. 3 sg. of √वच् — spoke) · राजन् (voc. sg. m. — O king) · ताम् (acc. sg. f. of तद् — to that) · देवीम् (acc. sg. f. — goddess) · तस्याः (gen. sg. f. of तद् — her) · रूपगुणान् (acc. pl. m. — beauty and virtues: रूप + गुण) · वदन् (nom. sg. m. pres. ppl. of √वद् — praising) · एषा (nom. sg. f. of एतत् — this) · गौः (nom. sg. f. — cow) · उत्तमा (nom. sg. f. — supreme) · देवी (nom. sg. f. — goddess) · वारुणेः (gen. sg. m. — of the son of Varuṇa) · असितेक्षणा (nom. sg. f. — dark-eyed: असित dark + ईक्षणा eye)
 
 **Imagery, sound & craft:** *uttamā devī* — even in praise he calls her goddess: Dyu knows exactly whose cow this is, and praises it anyway.
 
@@ -314,7 +314,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** "[It is] that sage's whose excellent forest this is, O fair-hipped one. Whatever mortal drinks her sweet milk, O slender-waisted lady…"
 
-**Word-by-word:** *ṛṣeḥ tasya vara-ārohe yasyā idaṃ vanam uttamam* (of that sage, O fair-hipped one, whose this excellent forest [is]) · *asyāḥ kṣīraṃ pibet martyaḥ svādu* (whatever mortal drinks her sweet milk) · *yaḥ vai su-madhyame* (who indeed, O slender-waisted lady)
+**Word-by-word:** ऋषेः (gen. sg. m. — of the sage) · तस्य (gen. sg. m. of तद् — that) · वरारोहे (voc. sg. f. — O fair-hipped one: वर fair + आरोह hip) · यस्य (gen. sg. m. of यद् — whose) · इदम् (nom. sg. n. of इदम् — this) · वनम् (nom. sg. n. — forest) · उत्तमम् (nom. sg. n. — excellent) · अस्याः (gen. sg. f. of इदम् — her) · क्षीरम् (acc. sg. n. — milk) · पिबेत् (opt. 3 sg. of √पा — drinks) · मर्त्यः (nom. sg. m. — mortal) · स्वादु (indecl. — sweet) · यः (nom. sg. m. of यद् — whoever) · वै (indecl. — indeed) · सुमध्यमे (voc. sg. f. — O slender-waisted lady)
 
 **Imagery, sound & craft:** The conditional hangs: "whatever mortal drinks…" — the suspended protasis of v19 completes only in v20; appetite's syntax mirrors its patience.
 
@@ -330,7 +330,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** "…lives ten thousand years with steadfast youth."
 
-**Word-by-word:** *daśa-varṣa-sahasrāṇi* (ten thousand years) · *saḥ jīvet sthira-yauvanaḥ* (he would live with steadfast youth)
+**Word-by-word:** दशवर्षसहस्राणि (printed दशवर्षसहसत्राणि; acc. pl. n. — ten thousand years: दश ten + वर्ष year + सहस्र thousand) · सः (nom. sg. m. of तद् — he) · जीवेत् (opt. 3 sg. of √जीव् — would live) · स्थिरयौवनः (nom. sg. m. — of steadfast youth: स्थिर steadfast + यौवन youth)
 
 **Imagery, sound & craft:** The verse is a single line — the claim stands bare, its brevity the surest sign of value: ten millennia for a draught of milk.
 

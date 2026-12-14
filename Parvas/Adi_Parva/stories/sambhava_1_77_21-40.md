@@ -20,7 +20,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** Then the wise king, son of Nahuṣa, having reached Śarmiṣṭhā, sported for a very long time together with Śarmiṣṭhā.
 
-**Word-by-word:** *tataḥ tu nāhuṣaḥ rājā śarmiṣṭhāṃ prāpya buddhimān* (then the wise king, son of Nahuṣa, having reached Śarmiṣṭhā) · *reme ca su-ciraṃ kālaṃ tayā śarmiṣṭhayā saha* (and sported for a very long time together with Śarmiṣṭhā).
+**Word-by-word:** ततः (indecl. — then) · तु (indecl. — but) · नाहुषः (nom. sg. m. — son of Nahuṣa) · राजा (nom. sg. m. — king) · शर्मिष्ठाम् (acc. sg. f. — Śarmiṣṭhā) · प्राप्य (gerund of pra-√āp — having obtained) · बुद्धिमान् (nom. sg. m. — wise) · रेमे (perf. 3 sg. of √ram — delighted) · च (indecl. — and) · सुचिरम् (acc. sg. m. — very long) · कालम् (acc. sg. m. — time) · तया (instr. sg. f. — with her) · शर्मिष्ठया (instr. sg. f. — Śarmiṣṭhā) · सह (indecl. — together)
 
 **Imagery, sound & craft:** *Su-ciraṃ kālam* — "for a very long time": the years do the hiding that words once did.
 
@@ -34,7 +34,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** From that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan, bore three sons: Druhyu, Anu, and Pūru.
 
-**Word-by-word:** *tasmād eva tu rājarṣeḥ śarmiṣṭhā vārṣaparvaṇī* (from that very royal sage, Śarmiṣṭhā, daughter of Vṛṣaparvan) · *druhyuṃ ca anuṃ ca pūruṃ ca trīn kumārān ajījanat* (bore three sons: Druhyu, Anu, and Pūru).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triple *ca … ca … ca* rolls the names out like a genealogy being founded in one breath.
 
@@ -50,7 +50,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** Then at some time Devayānī, sweet-smiling, together with Yayāti, went to a secluded forest grove, O King.
 
-**Word-by-word:** *tataḥ kāle tu kasmiṃścit devayānī śuci-smitā* (then at some time Devayānī, sweet-smiling) · *yayāti-sahitā rājan jagāma rahitaṃ vanam* (together with Yayāti, O King, went to a secluded forest).
+**Word-by-word:** ततः (indecl. — then) · काले (loc. sg. m. — time) · तु (indecl. — but) · कस्मिंश्चित् (loc. sg. m. — some) · देवयानी (nom. sg. f. — Devayānī) · शुचिस्मिता (nom. sg. f. — of pure smile) · ययातिसहिता (nom. sg. f. — accompanied by Yayāti: ययाति + सहिता) · राजन् (voc. sg. m. — O king; printed राजञ्) · जगाम (perf. 3 sg. of √gam — went; printed चगाम) · रहितम् (acc. sg. n. — solitary) · वनम् (acc. sg. n. — forest)
 
 **Imagery, sound & craft:** *Śuci-smitā*, pure-smiling, walks unsuspecting into the scene of her own displacement.
 
@@ -64,7 +64,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** And she saw there then god-formed boys playing, utterly fearless; filled with wonder, she spoke these words.
 
-**Word-by-word:** *dadarśa ca tadā tatra kumārān deva-rūpiṇaḥ* (and saw there then boys of godlike form) · *krīḍamānān su-viśrabdhān vismitā ca idam abravīt* (playing fearlessly; filled with wonder, she spoke these words).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Deva-rūpiṇaḥ* — god-formed: the boys' beauty is the first accusation, before any word is exchanged.
 
@@ -78,7 +78,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** "Whose are these auspicious boys, O King, equal to sons of the gods? In luster and in beauty they seem to me like you!"
 
-**Word-by-word:** *kasya ete dārakāḥ rājan deva-putropamāḥ śubhāḥ* (whose are these auspicious boys, O King, equal to sons of the gods?) · *varcasā rūpataḥ ca eva sadṛśāḥ me mataḥ tava* (in luster and in beauty they seem to me like you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Varcasā rūpataḥ* — luster and form, the two visible signatures of paternity, are named in order.
 
@@ -92,7 +92,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** Having thus questioned the king, she then questioned the boys.
 
-**Word-by-word:** *evaṃ pṛṣṭvā tu rājānaṃ kumārān paryapṛcchata* (having thus questioned the king, she questioned the boys).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The single half-verse pivots the interrogation from the silent adult to the children.
 
@@ -108,7 +108,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** Hearing that at that moment, their nurse spoke these words: "Why do you not name your father, O boys, that foremost of twice-born?"
 
-**Word-by-word:** *tasmin kāle tu tat śrutvā dhatrī teṣāṃ vacaḥ abravīt* (at that moment, having heard that, their nurse spoke these words) · *kiṃ na brūta kumārāḥ vaḥ pitaraṃ vai dvija-ṛṣabham* (why do you not name your father, O boys, that foremost of twice-born?).
+**Word-by-word:** तस्मिन् (loc. sg. m. — that) · काले (loc. sg. m. — time) · तु (indecl. — but) · तत् (acc. sg. n. — that) · श्रुत्वा (gerund of √śru — having heard) · धात्री (nom. sg. f. — nurse) · तेषाम् (gen. pl. m. — of them) · वचः (acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. of √brū — said) · किम् (indecl. — why) · न (indecl. — not) · ब्रूत (imper. 2 pl. of √brū — tell) · कुमाराः (voc. pl. m. — boys) · वः (gen. pl. — your) · पितरम् (acc. sg. m. — father) · वै (indecl. — indeed) · द्विजर्षभम् (acc. sg. m. — bull among the twice-born: द्विज + ऋषभ)
 
 **Imagery, sound & craft:** The nurse's prompt speaks the household's standing cover-story aloud — *dvija-ṛṣabha*, bull of the twice-born.
 
@@ -122,7 +122,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** "A ṛṣi and a Brahmin and a twice-born is our father. Śarmiṣṭhā does not speak untruth. Forgive us, O Devayānī!"
 
-**Word-by-word:** *ṛṣiḥ ca brāhmaṇaḥ ca eva dvijātaḥ ca eva naḥ pitā* (a ṛṣi and a Brahmin and a twice-born is our father) · *śarmiṣṭhā na anṛtaṃ brūte devayāni kṣamasva naḥ* (Śarmiṣṭhā does not speak untruth; forgive us, O Devayānī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three synonyms for one man — *ṛṣi, brāhmaṇa, dvijāti* — tripling a title that fits the king only by code.
 
@@ -136,7 +136,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** "Of what name and lineage, my little sons, is your Brahmin father? Tell [me] truly and quickly: who is he, and where does he dwell?"
 
-**Word-by-word:** *kiṃ-nāma-dheya-gotraḥ vaḥ putrakāḥ brāhmaṇaḥ pitā* (of what name and lineage, my little sons, is your Brahmin father?) · *prabhrūta tattvataḥ kṣipraṃ kaḥ ca asau kva ca vartate* (tell truly and quickly: who is he, and where does he dwell?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Nāma-dheya-gotra* — name and gotra: she demands the two identifiers a Brahmin father must have and this one cannot produce.
 
@@ -150,7 +150,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** "Tell me according to the truth, for I wish to hear of him." Thus addressed by slender-waisted Devayānī, those boys —
 
-**Word-by-word:** *prabhrūta me yathā tathyaṃ śrotum icchāmi taṃ hi aham* (tell me according to the truth, for I wish to hear of him) · *evam uktāḥ kumārāḥ te devayānyā su-madhyayā* (thus addressed, those boys by slender-waisted Devayānī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse breaks mid-sentence — *uktāḥ kumārāḥ te*, "those boys, addressed…" — enjambment as held breath.
 
@@ -166,7 +166,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** They pointed with their forefingers to that very best of kings, and they named Śarmiṣṭhā as mother too.
 
-**Word-by-word:** *te adarśayan pradeśinyā tam eva nṛpa-sattamam* (they pointed with their forefingers to that very best of kings) · *śarmiṣṭhāṃ mātaraṃ ca eva tathā ācakhyuḥ ca dārakāḥ* (and named Śarmiṣṭhā as mother too, the boys).
+**Word-by-word:** ते (nom. pl. m. — they) · अदर्शयन् (imperf. 3 pl. of caus. √dṛś — showed) · प्रदेशिन्या (instr. sg. f. — with the forefinger) · तम् (acc. sg. m. — him) · एव (indecl. — indeed) · नृपसत्तमम् (acc. sg. m. — best of kings) · शर्मिष्ठाम् (acc. sg. f. — Śarmiṣṭhā) · मातरम् (acc. sg. f. — mother) · च (indecl. — and) · एव (indecl. — indeed) · तथा (indecl. — also) · आचख्युः (perf. 3 pl. of ā-√khyā — told; printed आचख्युश्) · च (indecl. — and) · दारकाः (nom. pl. m. — children)
 
 **Imagery, sound & craft:** *Pradeśinyā* — with the forefingers: the gesture names both father and fact in one motion.
 
@@ -180,7 +180,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** Having spoken thus, all together they approached the king; the king did not welcome them then in Devayānī's presence.
 
-**Word-by-word:** *ity uktvā sahitāḥ te tu rājānam upacakramuḥ* (having spoken thus, all together they approached the king) · *na abhyanandata tān rājā devayānyāḥ tadā antike* (the king did not welcome them then in Devayānī's presence).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Na abhyanandata* — he did not welcome: the withheld greeting is the verdict the boys came for.
 
@@ -194,7 +194,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** Weeping, those boys then ran back to Śarmiṣṭhā; saying nothing at all to the king, the fair-eyed lady —
 
-**Word-by-word:** *rudantaḥ te atha śarmiṣṭhām abhyuḥ bālakāḥ tataḥ* (weeping, those boys then ran back to Śarmiṣṭhā) · *a-vibruvantī kiṃcit ca rājānaṃ cāru-locanā* (saying nothing at all to the king, the fair-eyed lady).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two withholdings mirror each other: the children weep, the mother says nothing.
 
@@ -208,7 +208,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** And she stood not far from the king, her face cast down; having heard the words of those boys, the king, as if overcome with shame —
 
-**Word-by-word:** *na-ati-dūrāt ca rājānaṃ sā ca ātiṣṭhat avāṅ-mukhī* (and she stood not far from the king, face-downcast) · *śrutvā teṣāṃ tu bālānāṃ sa-trīḍaḥ iva pārthivaḥ* (having heard the words of those boys, the king as if overcome with shame).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Avāṅ-mukhī* — face cast down: the posture of the caught, held at a measured distance.
 
@@ -222,7 +222,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** Unable to reply, he became silent; but having seen those boys' affection toward the king —
 
-**Word-by-word:** *prativaktum a-śaktaḥ abhūt tūṣṇīṃ-bhūtaḥ abhavat nṛpaḥ* (unable to reply, he became silent, the king) · *dṛṣṭvā tu teṣāṃ bālānāṃ praṇayaṃ pārthivaṃ prati* (but having seen those boys' affection toward the king).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Tūṣṇīṃ-bhūtaḥ* — become silent: the king who granted everything has no grant to make here.
 
@@ -238,7 +238,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** But having understood the truth, the queen spoke thus to Śarmiṣṭhā: "You spoke thus: 'Some sage comes to me.'"
 
-**Word-by-word:** *buddhvā tu tattvataḥ devī śarmiṣṭhām idam abravīt* (but having understood the truth, the queen spoke thus to Śarmiṣṭhā) · *abhyāgacchati māṃ kaścit ṛṣiḥ ity evam abravīḥ* ("some sage comes to me" — thus you spoke).
+**Word-by-word:** बुद्धा (nom. sg. f. — having understood) · तु (indecl. — but) · तत्त्वतः (indecl. — in truth) · देवी (nom. sg. f. — goddess) · शर्मिष्ठाम् (acc. sg. f. — Śarmiṣṭhā) · इदम् (nom. sg. n. — this) · अब्रवीत् (imperf. 3 sg. of √brū — said) · अभ्यागच्छति (pres. 3 sg. of abhi-ā-√gam — comes) · माम् (acc. sg. — me) · कश्चित् (nom. sg. m. — some) · ऋषिः (nom. sg. m. — sage; printed अषिर्) · इति (indecl. — thus) · एवम् (indecl. — so) · अब्रवीः (imperf. 2 sg. of √brū — you said)
 
 **Imagery, sound & craft:** *Tattvataḥ* — in truth: the cover-word *ṛṣi* is now quoted back as evidence.
 
@@ -252,7 +252,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** "Thus you have been hiding King Yayāti, O radiant one! Even before, it was said by me: by you a sin has been committed."
 
-**Word-by-word:** *yayātim evaṃ rājānaṃ tvaṃ gopāyasi bhāmini* (thus you have been hiding King Yayāti, O radiant one!) · *pūrvam eva mayā proktaṃ tvayā tu vṛjinaṃ kṛtam* (even before it was told by me: by you a sin was committed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Gopāyasi* — you have been hiding, guarding: the verb makes the secret a kept possession.
 
@@ -266,7 +266,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** "Being dependent on me, why have you done what is hateful to me? Having resorted to that very demonic code, do you have no fear of me?"
 
-**Word-by-word:** *mad-adhīnā satī kasmāt akārṣīḥ vipriyaṃ mama* (being dependent on me, why have you done what is hateful to me?) · *tam eva āsura-dharmaṃ tvam āsthitā na bibheṣi me* (having resorted to that very demonic code, do you have no fear of me?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mad-adhīnā* — under-me-dependent: one compound carries the whole settlement's hierarchy.
 
@@ -280,7 +280,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** Śarmiṣṭhā said: "What was said — 'a sage' — that is indeed true, O sweet-smiling one! Acting by justice and by dharma, I do not fear you."
 
-**Word-by-word:** *yat uktam ṛṣiḥ ity eva tat satyaṃ cāru-hāsini* (what was said, "a sage" — that is indeed true, O sweetly-smiling one!) · *nyāyataḥ dharmataḥ ca eva carantī na bibhemi te* (acting by justice and by dharma, I do not fear you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Cāru-hāsinī* answers *bhāminī*: courtesy titles exchanged like drawn blades returned to sheaths.
 
@@ -294,7 +294,7 @@ The wise son of Nahuṣa, reaching Śarmiṣṭhā, sports with her for a very l
 
 **What happens:** "When a husband was chosen by you, at that very time he was chosen by me too. For by dharma, a friend's husband becomes one's own husband, O fair one!"
 
-**Word-by-word:** *yadā tvayā vṛtaḥ bhartā vṛtaḥ eva tadā mayā* (when a husband was chosen by you, at that very time [he was] chosen by me too) · *sakhī-bhartā hi dharmeṇa bhartā bhavati śobhane* (for by dharma, a friend's husband becomes one's own husband, O fair one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sakhī-bhartā* — the friend's-husband compound: kinship arithmetic compressed into one word of claim.
 

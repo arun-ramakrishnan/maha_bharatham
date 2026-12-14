@@ -20,7 +20,7 @@ Yayāti concludes his teaching to Śakra in heaven. There is no captivating char
 
 **What happens:** For no such charm exists in the three worlds: compassion, and friendliness toward beings, and giving, and sweet speech.
 
-**Word-by-word:** *na hi īdṛśaṃ saṃvananaṃ triṣu lokeṣu vidyate* (no such captivating charm exists in the three worlds) · *dayā maitrī ca bhūteṣu dānaṃ ca madhurā ca vāk* (compassion, amity toward beings, generosity, and sweet speech).
+**Word-by-word:** न (indecl. — not) · हि (indecl. — indeed) · ईदृशम् (printed हीदृशं in नहीदृशं; nom. sg. n. of ईदृश — such) · संवननम् (printed संवननं; nom. sg. n. — winning charm) · त्रिषु (loc. pl. m. — in the three) · लोकेषु (loc. pl. m. — worlds) · विद्यते (pres. 3 sg. middle of √विद् — exists) · दया (nom. sg. f. — compassion) · मैत्री (nom. sg. f. — amity) · च (indecl. — and) · भूतेषु (loc. pl. n. — among beings) · दानम् (printed दानं; nom. sg. n. — giving) · च (indecl. — and) · मधुरा (nom. sg. f. — sweet) · च (indecl. — and) · वाक् (nom. sg. f. — speech)
 
 **Imagery, sound & craft:** *Saṃvanana* — the charm that wins over — gathers the four virtues into a single attractive force; *madhurā vāk*, sweet speech, is its audible form.
 
@@ -34,7 +34,7 @@ Yayāti concludes his teaching to Śakra in heaven. There is no captivating char
 
 **What happens:** Therefore soothing [speech] is always to be spoken; harsh [speech] is nowhere to be spoken. One should honour those to be honoured, give, and never beg.
 
-**Word-by-word:** *tasmāt sāntvaṃ sadā vācyaṃ na vācyaṃ parusaṃ kvacit* (therefore soothing words are always to be spoken; harsh speech never anywhere) · *pūjyān sampūjayet yān na ca yācet kadācana* (one should honour those worthy of reverence, give, and never beg).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The gerundives *vācyam ... vācyam* hammer the rule in, then the verse opens outward from speech to honour and giving — the tongue's discipline becomes the hand's.
 

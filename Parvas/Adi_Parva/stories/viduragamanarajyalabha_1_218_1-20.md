@@ -18,7 +18,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The narrative ties Karṇa’s movement to the court’s recognition of royal birth.
 
-**Word-by-word:** **सौमदत्तर्वचः** — speech of Somadatta’s son (OCR compound) · **श्रुत्वा** — having heard · **कर्णों** — Karṇa (secure stem under the printed inflection) · **वैकर्तनो** — Vaikartana/Karṇa · **उवाच** — said; spoke · **वचनं** — speech; words
+**Word-by-word:** सौमदत्तेः (gen. sg. m. — of Somadatta's son; printed सौमदत्तर्व्) · वचः (acc. sg. n. — speech) · श्रुत्वा (gerund of √śru — having heard) · कर्णः (nom. sg. m. — Karṇa; printed कर्णों) · वैकर्तनः (nom. sg. m. — son of Vikartana) · वृषा (nom. sg. m. — bull) · उवाच (perf. 3 sg. of √vac — said) · वचनम् (acc. sg. n. — speech) · काले (loc. sg. m. — at the time) · कालज्ञः (nom. sg. m. — knower of time) · सर्वकर्मणाम् (gen. pl. n. — of all deeds)
 
 **Imagery, sound & craft:** a bull’s strength carries the verse’s pressure, while the listening assembly keeps it public.
 
@@ -34,7 +34,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** Drupada’s court occupies the foreground while the court’s recognition of royal birth supplies the pressure.
 
-**Word-by-word:** **वचनं** — speech; words · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** नीतिपूर्वम् (nom. sg. n. — preceded by policy: नीति + पूर्व) · इदम् (nom. sg. n. — this) · सर्वम् (nom. sg. n. — all) · उक्तम् (nom. sg. n. — spoken) · वचनम् (nom. sg. n. — speech) · अर्थवत् (nom. sg. n. — meaningful) · वचनम् (acc. sg. n. — speech) · न (indecl. — not) · अभ्यसूयामि (pres. 1 sg. of abhi-√asūy — I resent) · श्रूयताम् (imper. pass. 3 sg. of √śru — let it be heard) · यत् (nom. sg. n. — which; printed यद्ध) · वचः (nom. sg. n. — speech) · तु (indecl. — but) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** “All this that has been spoken is grounded” turns faces reading conduct into the verse’s hinge; the listening assembly gives the eye a resting place.
 
@@ -50,7 +50,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The verse’s concrete step is the court’s recognition of royal birth, set in motion by Drupada’s court.
 
-**Word-by-word:** **न** — not/no · **अन्यत्कर्म** — अम् , n. inexhaustibleness (secure stem under the printed inflection) · **सिध्यति** — ‘auspicious’, of the asterism Puṣya (inflected form)
+**Word-by-word:** द्वैधीभावः (nom. sg. m. — twofoldness: द्वैधी + भाव) · न (indecl. — not) · गन्तव्यः (nom. sg. m. gerundive of √gam — to be gone to) · सर्वकर्मसु (loc. pl. n. — in all actions) · मानवैः (instr. pl. m. — by men) · द्विधाभूतेन (instr. sg. n. — become twofold; printed द्िधाभूतेन) · मनसा (instr. sg. n. — with mind) · अन्यत् (nom. sg. n. — another) · कर्म (nom. sg. n. — action) · न (indecl. — not) · सिध्यति (pres. 3 sg. of √sidh — succeeds)
 
 **Imagery, sound & craft:** “Men should never resort to double-mindedness in any” asks the reader to see faces reading conduct before parsing the listening assembly.
 
@@ -66,7 +66,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** Drupada’s court is placed inside the court’s recognition of royal birth: “By mere marching, encamping.”
 
-**Word-by-word:** **तु** — but · **तथैव** — even so; likewise · **च** — and · **पुरं** — city; fortress · **हर्तुमाक्रन्दश्चाप्यशोभनः** — ‘seizer’, death (secure stem under the printed inflection)
+**Word-by-word:** संप्रयाणासनाभ्याम् (instr. dual n. — by marching and halting: संप्रयाण + आसन) · तु (indecl. — but) · कर्शनेन (instr. sg. n. — by weakening) · तथैव (indecl. — likewise) · च (indecl. — and) · न (indecl. — not) · एतत् (nom. sg. n. — this) · शक्यम् (nom. sg. n. — possible) · पुरम् (nom. sg. n. — city) · हर्तुम् (inf. of √hṛ — to take) · आक्रन्दः (nom. sg. m. — lamentation) · च (indecl. — and) · अपि (indecl. — also) · अशोभनः (nom. sg. m. — unseemly)
 
 **Imagery, sound & craft:** The scene is staged with the fortified city and closed by the listening assembly.
 
@@ -82,7 +82,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The action points through the opposing warriors to the practical fact of the collision of the two armies.
 
-**Word-by-word:** **अवमर्दनकालोऽत्र** — mf n. ‘protecting’ See अंस -, अङ्गुलि -, आतप -, कटि -, गिरि -, गो -, तनु -, तल -, त्वक् -, वध (after sandhi split) · **मम** — of me; my · **वृष्णयः** — the Vṛṣṣिस/Yādavas · **न** — not/no · **गृह्मन्ति** — only ‘seizing’ , moving (secure stem under the printed inflection)
+**Word-by-word:** अवमर्दनकालः (nom. sg. m. — time for crushing: अवमर्दन + काल) · अत्र (indecl. — here) · मतः (nom. sg. m. — thought) · चिन्तयतः (gen. sg. m. pres. ptc. of √cint — of one thinking) · मम (gen. sg. — my) · यावत् (indecl. — before) · नः (gen. pl. — our) · वृष्णयः (nom. pl. m. — the Vṛṣṇis) · पार्षिणि (printed; ?) · न (indecl. — not) · गृह्णन्ति (pres. 3 pl. — seize; printed गृह्मन्ति) · रणप्रियाः (nom. pl. m. — fond of battle)
 
 **Imagery, sound & craft:** meeting weapons and dust defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -98,7 +98,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** A visible turn comes when the city’s defenders engages Drupada’s fortified city.
 
-**Word-by-word:** **तथा** — thus; in that way · **हृष्टाः** — delighted; rejoicing · **स्वबाहुबलशालिनः** — strength of o° 's own arm (secure stem under the printed inflection) · **परिघाः** — battlements
+**Word-by-word:** भवन्तः (nom. pl. m. — you) · च (indecl. — and) · तथा (indecl. — so) · हृष्टाः (nom. pl. m. — delighted) · स्वबाहुबलशालिनः (nom. pl. m. — strong in their own arms: स्व + बाहु + बल + शालिन्) · प्राकारम् (acc. sg. m. — rampart) · अवमृद्नन्तु (imper. 3 pl. of ava-√mṛd — let them crush; printed अवमुृद्वन्तु) · परिघाः (acc. pl. m. — iron bars) · पूरयन्तु (imper. 3 pl. caus. of √pṝ — let them fill) · अपि (indecl. — also)
 
 **Imagery, sound & craft:** The image-field is carried by the fortified city; the listening assembly surrounds it with atmosphere.
 
@@ -114,7 +114,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The scene changes by making Drupada’s court answer the court’s recognition of royal birth.
 
-**Word-by-word:** **सलिलं** — water · **क्रियतां** — let it be done; let it be made · **विषमं** — uneven · **खातमस्य** — ditch/moat (secure stem under the printed inflection)
+**Word-by-word:** प्रस्रावयन्तु (imper. 3 pl. caus. of pra-√sru — let them cause to flow) · सलिलम् (acc. sg. n. — water) · क्रियताम् (imper. pass. 3 sg. of √kṛ — let it be made) · विषमम् (nom. sg. n. — uneven) · समम् (nom. sg. n. — even) · तृणकाष्ठेन (instr. sg. n. — with grass and wood: तृण + काष्ठ) · महता (instr. sg. n. — great) · खातम् (nom. sg. n. — moat) · अस्य (gen. sg. n. — of it) · प्रपूर्यताम् (imper. pass. 3 sg. of pra-√pṝ — let it be filled)
 
 **Imagery, sound & craft:** The line’s visual force comes from flowing water against royal feast.
 
@@ -130,7 +130,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The verse keeps the royal gift-giving close to the royal giver’s present situation.
 
-**Word-by-word:** **राजमार्गेषु** — the k° 's highway, a royal or main road, principal street (secure stem under the printed inflection) · **परेषां** — of enemies/others · **यो** — who; whichever · **हनिष्यति** — will slay · **पदातिं** — foot-soldier · **वा** — or · **दानमानं** — gift and honor · **स** — he; that
+**Word-by-word:** घुष्यताम् (imper. pass. 3 sg. of √ghuṣ — let it be proclaimed) · राजमार्गेषु (loc. pl. m. — on royal roads) · परेषाम् (gen. pl. m. — of the enemy) · यः (nom. sg. m. — who) · हनिष्यति (fut. 3 sg. of √han — will strike) · नागम् (acc. sg. m. — elephant) · अश्वं च (acc. sg. m. — and horse; printed अश्वचं) · पदातिम् (acc. sg. m. — foot-soldier) · वा (indecl. — or) · दानमानम् (acc. sg. n. — gift and honour: दान + मान) · सः (nom. sg. m. — he) · लप्स्यति (fut. 3 sg. of √labh — will obtain)
 
 **Imagery, sound & craft:** Sound and sight meet around the palace halls, while an elephant’s mass supplies the background.
 
@@ -146,7 +146,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The range narrows to the collision of the two armies; Kṛṣṇa/Vāsudeva supplies the action.
 
-**Word-by-word:** **पञ्च** — five · **रथे** — on/in a chariot · **वै** — indeed · **द्विगुणं** — twice as much · **दास्यन्ति** — will give · **पार्थिवाः** — kings
+**Word-by-word:** नागे (loc. sg. m. — for an elephant) · दशसहस्राणि (nom. pl. n. — ten thousands) · पञ्च (nom. pl. n. — five) · च (indecl. — and) · अश्वपदातिषु (loc. pl. m. — for horses and foot-soldiers: अश्व + पदाति) · रथे (loc. sg. m. — for a chariot) · वै (indecl. — indeed) · द्विगुणम् (nom. sg. n. — double) · नागात् (abl. sg. m. — than for an elephant) · बहु (indecl. — much; printed हसु) · दास्यन्ति (fut. 3 pl. of √dā — will give) · पार्थिवाः (nom. pl. m. — kings)
 
 **Imagery, sound & craft:** The verse works by contrast, setting golden chariots beside the palace halls.
 
@@ -162,7 +162,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The turn is practical rather than ornamental: the opposing warriors handles the collision of the two armies.
 
-**Word-by-word:** **कामसुखे** — in sensual pleasure · **सक्तो** — attached · **बालश्च** — and childish · **स्थविरश्च** — and old · **ये** — those who; who · **च** — and · **ते** — they; those · **तु** — but
+**Word-by-word:** यः (nom. sg. m. — who) · च (indecl. — and) · कामसुखे (loc. sg. n. — in sensual pleasure: काम + सुख) · सक्तः (nom. sg. m. — attached) · बालः (nom. sg. m. — child) · च (indecl. — and) · स्थविरः (nom. sg. m. — old) · च (indecl. — and) · यः (nom. sg. m. — who) · अयुद्धमनसः (nom. pl. m. — of non-fighting mind: अ + युद्ध + मनस्; printed अयुद्द्धमनसो) · ये (nom. pl. m. — who) · च (indecl. — and) · ते (nom. pl. m. — they) · तु (indecl. — but) · तिष्ठन्तु (imper. 3 pl. of √sthā — let them stay) · भीरवः (nom. pl. m. — cowards)
 
 **Imagery, sound & craft:** The verse lets meeting weapons and dust absorb the action and the listening assembly witness it.
 
@@ -178,7 +178,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** the mother-in-law becomes the instrument through which Kuntī’s blessing to Draupadī advances.
 
-**Word-by-word:** **प्रदरश्च** — and breach/gap · **न** — not/no · **दातव्यो** — must be given/allowed · **यशो** — fame · **भद्रं** — blessing; safety; good fortune · **वो** — to/for you (pl.) · **जेष्यामो** — we shall conquer · **वै** — indeed
+**Word-by-word:** प्रदरः (nom. sg. m. — ? printed प्रदरश्च) · न (indecl. — not) · दातव्यः (nom. sg. m. gerundive of √dā — to be given) · न (indecl. — not) · गन्तव्यम् (nom. sg. n. gerundive of √gam — to be gone) · अचोदितैः (instr. pl. m. — by the unurged) · यशः (acc. sg. n. — fame) · रक्षत (imper. 2 pl. of √rakṣ — protect) · भद्रम् (nom. sg. n. — good) · वः (gen. pl. — your) · जेष्यामः (fut. 1 pl. of √ji — we shall conquer) · वै (indecl. — indeed) · रिपून् (acc. pl. m. — enemies) · वयम् (nom. pl. — we)
 
 **Imagery, sound & craft:** The image moves from the palace halls outward to the listening assembly.
 
@@ -194,7 +194,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The verse follows Drupada’s household into Drupada’s display of goods and weapons, letting “The winds blow favorably behind us” mark the shift.
 
-**Word-by-word:** **अनुलोमाश्च** — a woman of a lower caste than that of the man's with whom she is connected (secure stem under the printed inflection) · **नो** — to/for us; not · **वाताः** — winds · **मृगपक्षिणः** — animals and birds · **विराजन्ते** — shine; appear splendid · **शस्राणि** — weapons? or countless (OCR) · **कवचानि** — armors · **च** — and
+**Word-by-word:** अनुलोमाः (nom. pl. m. — favourable) · च (indecl. — and) · नः (gen. pl. — our) · वाताः (nom. pl. m. — winds) · सततम् (indecl. — always) · मृगपक्षिणः (nom. pl. m. — beasts and birds: मृग + पक्षिन्) · अग्र्याः (nom. pl. m. — foremost; printed अग्रयश्च) · च (indecl. — and) · विराजन्ते (pres. 3 pl. of vi-√rāj — shine) · शस्त्राणि (nom. pl. n. — weapons; printed शस्राणि) · कवचानि (nom. pl. n. — armour) · च (indecl. — and)
 
 **Imagery, sound & craft:** The picture is compact: gleaming weapons, then a blazing altar.
 
@@ -210,7 +210,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** Karṇa moves the scene past general talk and into the collision of the two armies.
 
-**Word-by-word:** **ततः** — then; thereafter · **कर्णवचः** — Karṇa (secure stem under the printed inflection) · **श्रुत्वा** — having heard · **धार्तराष्ट्रपरियैषिणः** — mf n. belonging to Dhṛtarāṣṭra (secure stem under the printed inflection) · **निर्ययुः** — for निस् before vowels and soft consonants (secure stem under the printed inflection) · **पृथिवीपालाश्चालयन्तः** — = -परिपालक (secure stem under the printed inflection)
+**Word-by-word:** ततः (indecl. — then) · कर्णवचः (acc. sg. n. — Karṇa's speech: कर्ण + वचस्) · श्रुत्वा (gerund of √śru — having heard) · धार्तराष्ट्रपरियैषिणः (nom. pl. m. — seeking the good of Dhṛtarāṣṭra's sons; printed धार्तराष्ट्रपरियैषिणः) · निर्ययुः (perf. 3 pl. of nir-√yā — went forth) · पृथिवीपालाः (nom. pl. m. — earth-protectors) · चालयन्तः (nom. pl. m. pres. ptc. caus. of √cal — causing to move) · परान् (acc. pl. m. — enemies) · रणे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** meeting weapons and dust gives the image motion; the listening assembly fixes its scale.
 
@@ -226,7 +226,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** A specific decision or event appears in the collision of the two armies; the opposing warriors embodies it.
 
-**Word-by-word:** **न** — not/no · **हि** — for; indeed · **तेषां** — of them · **मनःसक्तिरिन्द्रियार्थेषु** — in for मनस् (secure stem under the printed inflection) · **यथा** — as; just as · **प्रसभं** — of a variety of the Triṣṭubh metre (secure stem under the printed inflection) · **एव** — indeed; just · **च** — and
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for) · तेषाम् (gen. pl. m. — of them) · मनःसक्तिः (nom. sg. f. — attachment of mind: मनस् + सक्ति) · इन्द्रियार्थेषु (loc. pl. m. — in sense objects) · सर्वशः (indecl. — entirely) · यथा (indecl. — as) · पररिपुजये (dat. sg. m. — for conquering the enemy; printed पररिपुच्चानां, corrupt) · प्रसभम् (indecl. — forcibly) · युद्धे (loc. sg. n. — in battle) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The central image is meeting weapons and dust; the listening assembly frames it for the court.
 
@@ -242,7 +242,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The frame tightens around the court’s recognition of royal birth as Karṇa acts.
 
-**Word-by-word:** **वैकर्तनपुरोव्रातः** — Vaikartana; Karṇa (secure stem under the printed inflection) · **दुःशासनमहामत्स्यो** — Duḥśāsana (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** वैकर्तनपुरोव्रातः (nom. sg. m. — with Karṇa at the front: वैकर्तन + पुरोव्रात) · सैन्धवोर्मिमहास्वनः (nom. sg. m. — with the Sindhu king as a great wave-sound: सैन्धव + ऊर्मि + महास्वन) · दुःशासनमहामत्स्यः (nom. sg. m. — with Duḥśāsana as a great fish: दुःशासन + महामत्स्य) · दुर्योधनमहाग्रहः (nom. sg. m. — with Duryodhana as a great depth: दुर्योधन + महाग्रह)
 
 **Imagery, sound & craft:** royal feast dominates the foreground, and the listening assembly broadens the scene.
 
@@ -258,7 +258,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The scene asks what Drupada’s court will do with the court’s recognition of royal birth; “that terrible ocean of kings” begins the answer.
 
-**Word-by-word:** **स** — he; that · **राजसागरो** — belonging or relating to the quality रजस् , endowed with or influenced by the quality of passion, passionate (secure stem under the printed inflection) · **भीमो** — Bhīma; terrible · **अभिदुद्राव** — rushed toward · **वेगेन** — with speed/force · **पुरं** — city; fortress
+**Word-by-word:** सः (nom. sg. m. — he) · राजसागरः (nom. sg. m. — ocean of kings: राज + सागर) · भीमः (nom. sg. m. — terrible) · भीमघोषप्रदर्शनः (nom. sg. m. — showing a terrible roar: भीम + घोष + प्रदर्शन) · अभिदुद्राव (perf. 3 sg. of abhi-√dru — rushed) · वेगेन (instr. sg. m. — with speed) · पुरम् (acc. sg. n. — city) · तत् (acc. sg. n. — that) · अपसव्यतः (indecl. — from the left)
 
 **Imagery, sound & craft:** the fortified city is the emblem; flowing water is the setting.
 
@@ -274,7 +274,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** Instead of leaving the collision of the two armies abstract, the verse gives it to Drupada.
 
-**Word-by-word:** The OCR cell has no securely separable lexical token; the translation is used, and no positional word-meanings are invented.
+**Word-by-word:** तत् (nom. sg. n. — that) · अनीकम् (nom. sg. n. — army) · अनाधृष्यम् (nom. sg. n. — unassailable) · शस्त्राग्रव्यालदीपितम् (nom. sg. n. — blazing with the flames of weapon-tips? शस्त्र + अग्र + व्याल + दीपित; printed शख्खराग्रव्यालदीपितम्) · समुत्कम्पितम् (nom. sg. n. — shaken) · आज्ञाय (gerund of ā-√jñā — having perceived) · चुक्रुशुः (perf. 3 pl. of √kruś — cried out; printed चुक्रुशर्) · धृतराष्ट्रात्मजाः (nom. pl. m. — sons of Dhṛtarāṣṭra; printed द्धपदात्मजाः)
 
 **Imagery, sound & craft:** gleaming weapons and a blazing altar make the abstraction of the speech physically present.
 
@@ -290,7 +290,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** Kṛṣṇa/Vāsudeva confronts the detail that governs the collision of the two armies.
 
-**Word-by-word:** **ते** — they; those · **मेघसमनिर्घोषैर्बलिनः** — ‘sprinkler’, a cloud, etc. etc (secure stem under the printed inflection) · **स्यन्दनोत्तमैः** — with best chariots
+**Word-by-word:** ते (nom. pl. m. — they) · मेघसमनिर्घोषैः (instr. pl. m. — with sounds like clouds: मेघ + सम + निर्घोष) · बलिनः (nom. pl. m. — strong) · स्यन्दनोत्तमैः (instr. pl. m. — with excellent chariots: स्यन्दन + उत्तम) · निर्युः (perf. 3 pl. of nir-√yā — went forth; printed निर्युर्) · गिरिदुर्गात् (abl. sg. n. — from mountain fort; printed गरद्धारात्) · त्रासयन्तः (nom. pl. m. pres. ptc. caus. of √tras — terrifying) · परान् (acc. pl. m. — enemies) · रणे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** The sensory stress falls on golden chariots; the fortified city extends it into the scene.
 
@@ -306,7 +306,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** The range’s larger problem reaches Dhṛṣṭadyumna as the court’s recognition of royal birth.
 
-**Word-by-word:** **शिखण्डी** — Śikhaṇḍin · **च** — and · **सुमित्रः** — Sumitra · **प्रियदर्शनः** — Priyadarśana · **वीर्यवान्** — manliness, valour, strength, power, energy, etc. etc (inflected form)
+**Word-by-word:** धृष्टद्युम्नः (nom. sg. m. — Dhṛṣṭadyumna; printed धृष्ट्यम्नः) · शिखण्डी (nom. sg. m. — Śikhaṇḍī) · च (indecl. — and) · सुमित्रः (nom. sg. m. — Sumitra) · प्रियदर्शनः (nom. sg. m. — Priyadarśana) · चित्रकेतुः (nom. sg. m. — Citraketu) · सुकेतुः (nom. sg. m. — Suketu) · च (indecl. — and) · ध्वजकेतुः (nom. sg. m. — Dhvajaketu) · च (indecl. — and) · वीर्यवान् (nom. sg. m. — valiant)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting faces reading conduct imply the listening assembly.
 
@@ -322,7 +322,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** Drupada intervenes where the Pāṇḍavas’ military and allied strength matters most.
 
-**Word-by-word:** **पुत्रा** — sons · **जयैषिणः** — desiring victory · **द्रुपदस्य** — of Drupada · **महावीर्यः** — of great prowess
+**Word-by-word:** पुत्राः (nom. pl. m. — sons) · द्रुपदराजस्य (gen. sg. m. — of King Drupada; printed द्ुपदराजस्य) · बलवन्तः (nom. pl. m. — strong) · जयैषिणः (nom. pl. m. — desiring victory: जय + एषिन्) · द्रुपदस्य (gen. sg. m. — of Drupada) · महावीर्यः (nom. sg. m. — of great valor) · पाण्डरोष्णीषकेतनः (nom. sg. m. — bearing a pale-turbaned banner: पाण्डर + उष्णीष + केतन)
 
 **Imagery, sound & craft:** banner-tips gives the verse rhythm; royal feast gives it depth.
 

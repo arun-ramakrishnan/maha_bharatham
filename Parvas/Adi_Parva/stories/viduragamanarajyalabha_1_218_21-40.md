@@ -18,7 +18,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** Instead of leaving the court’s recognition of royal birth abstract, the verse gives it to Drupada’s court.
 
-**Word-by-word:** **पाण्डरव्यजनच्छत्रः** — पाण्डव See under पाण्डु (secure stem under the printed inflection) · **पाण्डरध्वजवाहनः** — पाण्डव See under पाण्डु (secure stem under the printed inflection) · **स** — he; that
+**Word-by-word:** पाण्डरव्यजनच्छत्रः (nom. sg. m. — with pale fans and umbrella: पाण्डर + व्यजन + छत्र) · पाण्डरध्वजवाहनः (nom. sg. m. — with pale banners and vehicles: पाण्डर + ध्वज + वाहन) · सः (nom. sg. m. — he) · पुत्रगणमध्यस्थः (nom. sg. m. — standing amidst the host of sons: पुत्र + गण + मध्यस्थ) · शुशुभे (perf. 3 sg. of √śubh — shone) · राजसत्तमः (nom. sg. m. — best of kings)
 
 **Imagery, sound & craft:** banner-tips marks rank and presence; a white parasol marks atmosphere.
 
@@ -34,7 +34,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The range narrows to the court’s recognition of royal birth; Drupada’s court supplies the action.
 
-**Word-by-word:** The OCR cell has no securely separable lexical token; the translation is used, and no positional word-meanings are invented.
+**Word-by-word:** चन्द्रमाः (nom. sg. m. — moon) · ज्योतिषाम् (gen. pl. n. — of luminaries) · मध्ये (loc. sg. n. — among) · पौर्णमास्याम् (loc. sg. f. — on the full-moon night) · इव (indecl. — like) · उदितः (nom. sg. m. — risen) · अथ (indecl. — then) · उद्धूतपताकाग्रम् (acc. sg. m. — with banners raised at the tips: उद्धूत + पताका + अग्र) · अजिह्मगतिम् (acc. sg. m. — with straight motion: अ + जिह्म + गति) · अव्ययम् (acc. sg. m. — unfailing)
 
 **Imagery, sound & craft:** The picture is compact: banner-tips, then a full moon.
 
@@ -50,7 +50,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The episode’s pressure arrives at Drupada through the collision of the two armies.
 
-**Word-by-word:** **कुरुसैन्यमभिद्रवत्** — Kuru; do! (secure stem under the printed inflection) · **ज्ञे** — for 1. ज्ञु . See ऊर्ध्व (secure stem under the printed inflection) · **तेषां** — of them · **तु** — but
+**Word-by-word:** द्रुपदानीकम् (nom. sg. n. — Drupada's army: द्रुपद + अनीक) · आयान्तम् (nom. sg. n. pres. ptc. of ā-√yā — advancing) · कुरुसैन्यम् (nom. sg. n. — Kuru army) · अभिद्रवत् (imperf. 3 sg. of abhi-√dru — rushed at) · तयोः (gen. dual n. — of the two) · उभयतः (indecl. — on both sides) · जज्ञे (perf. 3 sg. pass. — arose; printed ज्ञे) · तेषाम् (gen. pl. n. — of them) · तु (indecl. — but) · तुमुलः (nom. sg. m. — tumultuous) · स्वनः (nom. sg. m. — sound)
 
 **Imagery, sound & craft:** a river of armies gives the verse rhythm; the listening assembly gives it depth.
 
@@ -66,7 +66,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** Kṛṣṇa/Vāsudeva becomes the instrument through which the royal gift-giving advances.
 
-**Word-by-word:** **स्रोतसोरिव** — = स्रोतस् (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** बलयोः (gen. dual n. — of the two armies) · संप्रसरतोः (gen. dual n. pres. ptc. of sam-pra-√sṛ — spreading) · सरिताम् (gen. pl. f. — of rivers) · स्रोतसोः (gen. dual n. — of two currents) · इव (indecl. — like) · प्रकीर्णरथनागाश्वैः (instr. pl. m. — with scattered chariots, elephants and horses: प्रकीर्ण + रथ + नाग + अश्व) · तानि (nom. pl. n. — those) · अनीकानि (nom. pl. n. — armies) · सर्वशः (indecl. — everywhere)
 
 **Imagery, sound & craft:** The verse lets golden chariots absorb the action and a river of armies witness it.
 
@@ -82,7 +82,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** Drupada’s court is placed inside the court’s recognition of royal birth: “shone forth on every side like scattered constellations.”
 
-**Word-by-word:** **ज्योतींषीव** — in for °तिस् (secure stem under the printed inflection) · **सर्वतः** — from every side; altogether · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** ज्योतींषि इव (nom. pl. n. — like lights) · प्रकीर्णानि (nom. pl. n. — scattered) · सर्वतः (indecl. — everywhere) · प्रचकाशिरे (perf. 3 pl. of pra-√kāś — shone) · उत्कृष्टभेरीनिनदे (loc. sg. m. — when the beaten drum's sound rose: उत्कृष्ट + भेरी + निनद) · संप्रवृत्ते (loc. sg. m. — begun) · महारवे (loc. sg. m. — great noise)
 
 **Imagery, sound & craft:** “shone forth on every side like scattered constellations” asks the reader to see kettle-drums before parsing the listening assembly.
 
@@ -98,7 +98,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** A specific decision or event appears in the royal gift-giving; Kṛṣṇa/Vāsudeva embodies it.
 
-**Word-by-word:** **अमर्षिता** — अमर्ष-वत् (secure stem under the printed inflection) · **पाण्डवा** — Pāṇḍava · **निर्ययुस्ततः** — for निस् before vowels and soft consonants (secure stem under the printed inflection)
+**Word-by-word:** अमर्षिताः (nom. pl. m. — enraged) · महात्मानः (nom. pl. m. — great-souled) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · निर्ययुः (perf. 3 pl. — went forth) · ततः (indecl. — then) · रथान् (acc. pl. m. — chariots) · च (indecl. — and) · मेघनिर्घोषान् (acc. pl. m. — roaring like clouds: मेघ + निर्घोष) · युक्तान् (acc. pl. m. — yoked) · परमवाजिभिः (instr. pl. m. — with excellent horses: परम + वाजिन्)
 
 **Imagery, sound & craft:** “the high-souled Pāṇḍavas, filled with indignation” turns golden chariots into the verse’s hinge; a yoked chariot gives the eye a resting place.
 
@@ -114,7 +114,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The verse keeps the royal gift-giving close to Kṛṣṇa/Vāsudeva’s present situation.
 
-**Word-by-word:** **ततः** — then; thereafter · **पाण्डुसुतान्दृष्टा** — Pāṇḍu (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** धून्वन्तः (nom. pl. m. pres. ptc. of √dhū — shaking) · ध्वजिनः (acc. pl. m. — banners) · शुभ्रान् (acc. pl. m. — white) · आस्थाय (gerund of ā-√sthā — having mounted) · भरतर्षभाः (nom. pl. m. — bulls of the Bharatas) · ततः (indecl. — then) · पाण्डुसुतान् (acc. pl. m. — sons of Pāṇḍu) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्टा) · रथस्थान् (acc. pl. m. — standing in chariots) · आत्तकार्मुकान् (acc. pl. m. — with bows seized: आत्त + कार्मुक)
 
 **Imagery, sound & craft:** golden chariots carries the verse’s pressure, while gleaming weapons keeps it public.
 
@@ -130,7 +130,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The action points through the opposing warriors to the practical fact of the collision of the two armies.
 
-**Word-by-word:** **च** — and · **पार्थेषु** — of Tānva (secure stem under the printed inflection) · **द्रोपदं** — to some in ‘that which is free’, व्र॑ (secure stem under the printed inflection) · **रणे** — in battle
+**Word-by-word:** नृपाणाम् (gen. pl. m. — of kings) · अभवत् (imperf. 3 sg. of √bhū — became) · कम्पः (nom. sg. m. — trembling) · वेपथुः (nom. sg. m. — tremor) · हृदयेषु (loc. pl. n. — in hearts; printed ईदयेषु) · च (indecl. — and) · निर्यातेषु (loc. pl. m. — when gone forth) · अथ (indecl. — then) · पार्थेषु (loc. pl. m. — among the sons of Pṛthā) · द्रुपदम् (acc. sg. m. — Drupada; printed द्रोपदं) · तत् (nom. sg. n. — that) · बलम् (nom. sg. n. — army) · रणे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting fear on kings’ faces imply the listening assembly.
 
@@ -146,7 +146,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The range’s larger problem reaches Drupada as the collision of the two armies.
 
-**Word-by-word:** **जयं** — conquering, winning See ऋतं -, कृतं -, धनं-जय॑ , पुरं -, शल्रुं (secure stem under the printed inflection) · **प्रति** — toward; against; in return · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** आविशत् (imperf. 3 sg. of ā-√viś — entered) · परमः (nom. sg. m. — supreme) · हर्षः (nom. sg. m. — joy) · प्रमोदः (nom. sg. m. — delight) · च (indecl. — and) · जयम् (acc. sg. m. — victory) · प्रति (indecl. — towards) · सुमुहूर्तः (nom. sg. m. — auspicious moment; printed सुमुहूर्त) · व्यतिकरः (nom. sg. m. — mingling) · सैन्यानाम् (gen. pl. n. — of armies) · अभवत् (imperf. 3 sg. — became) · भृशम् (indecl. — greatly; printed भशम्)
 
 **Imagery, sound & craft:** The image moves from a river of armies outward to the listening assembly.
 
@@ -162,7 +162,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The verse’s concrete step is the collision of the two armies, set in motion by the opposing warriors.
 
-**Word-by-word:** **ततो** — then; from that · **द्वन्द्रमयुध्यन्त** — original stem of द्वि two, etc. etc (secure stem under the printed inflection) · **कृत्वा** — having done; having made
+**Word-by-word:** ततः (indecl. — then) · द्वन्द्वम् (acc. sg. n. — single combat; printed द्वन्द्रम्) · अयुध्यन्त (imperf. 3 pl. of √yudh — fought) · मृत्युम् (acc. sg. m. — death) · कृत्वा (gerund of √kṛ — having made) · पुरस्कृतम् (acc. sg. m. — placed in front) · जप्तुः (printed जप्नतुः, corrupt) · समरे (loc. sg. m. — in battle) · तस्मिन् (loc. sg. m. — that) · सुमित्रप्रियदर्शनौ (nom. dual m. — Sumitra and Priyadarśana)
 
 **Imagery, sound & craft:** The line’s visual force comes from royal feast against the listening assembly.
 
@@ -178,7 +178,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The verse follows Arjuna into the collision of the two armies, letting “Jayadratha and Karṇa slew them even as Savyasācin” mark the shift.
 
-**Word-by-word:** **कर्णश्च** — Karṇa (secure stem under the printed inflection) · **सव्यसाचिनः** — Savyasācin; Arjuna (secure stem under the printed inflection) · **अर्जुनः** — Arjuna · **सौमित्रप्रियदर्शनौ** — of Lakṣmaṇa (secure stem under the printed inflection)
+**Word-by-word:** जयद्रथः (nom. sg. m. — Jayadratha) · च (indecl. — and) · कर्णः (nom. sg. m. — Karṇa) · च (indecl. — and) · पश्यतः (gen. sg. m. pres. ptc. of √paś — seeing) · सव्यसाचिनः (gen. sg. m. — of Savyasācin) · अर्जुनः (nom. sg. m. — Arjuna) · प्रेक्ष्य (gerund of pra-√īkṣ — having seen) · निहतौ (acc. dual m. — slain) · सौमित्रप्रियदर्शनौ (acc. dual m. — Sumitra and Priyadarśana? printed सौमित्रप्रियदर्शनौ)
 
 **Imagery, sound & craft:** meeting weapons and dust is the emblem; the listening assembly is the setting.
 
@@ -194,7 +194,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** At this point Arjuna reshapes the collision of the two armies.
 
-**Word-by-word:** **तत्र** — there · **वृषसेनादवरजं** — Vṛṣasena (secure stem under the printed inflection) · **सुदामानं** — Sudāman (secure stem under the printed inflection) · **धनंजयः** — Dhanañjaya; Arjuna (secure stem under the printed inflection)
+**Word-by-word:** जयद्रथसुतम् (acc. sg. m. — son of Jayadratha: जयद्रथ + सुत) · तत्र (indecl. — there) · जघान (perf. 3 sg. of √han — struck) · पितुः (gen. sg. m. — of the father) · अन्तिके (loc. sg. n. — near) · वृषसेनात् (abl. sg. m. — than Vṛṣasena) · अवरजम् (acc. sg. m. — younger brother) · सुदामानम् (acc. sg. m. — Sudāman) · धनञ्जयः (nom. sg. m. — Dhanañjaya; printed धनंजयः)
 
 **Imagery, sound & craft:** The verse works by contrast, setting meeting weapons and dust beside the listening assembly.
 
@@ -210,7 +210,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The narrative ties Karṇa’s movement to the collision of the two armies.
 
-**Word-by-word:** **तौ** — those two · **राजसिंही** — ‘king-lion’, an illustrious king (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** कर्णपुत्रम् (acc. sg. m. — son of Karṇa) · महेष्वासम् (acc. sg. m. — great archer: महा + इष्वास) · रथनीडात् (abl. sg. m. — from the chariot's lair? रथ + नीड) · अपातयत् (imperf. 3 sg. caus. of √pat — felled) · तौ (nom. dual m. — those two) · सुतौ (nom. dual m. — sons) · निहतौ (nom. dual m. — slain) · दृष्ट्वा (gerund of √dṛś — having seen; printed दष्टा) · राजसिंहौ (nom. dual m. — king-lions; printed राजसिंही) · तरस्विनौ (nom. dual m. — swift)
 
 **Imagery, sound & craft:** golden chariots and gleaming weapons make the abstraction of the speech physically present.
 
@@ -226,7 +226,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** A visible turn comes when Arjuna engages the collision of the two armies.
 
-**Word-by-word:** **सद्गजौ** — in for सत् (secure stem under the printed inflection) · **तौ** — those two · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** न (indecl. — not) · अमृष्येताम् (imperf. 3 dual of √mṛṣ — endured) · महाबाहू (nom. dual m. — mighty-armed) · प्रहारम् (acc. sg. m. — blow) · इव (indecl. — like) · सद्गजौ (nom. dual m. — good elephants) · तौ (nom. dual m. — those two) · जग्मतुः (perf. 3 dual of √gam — went) · असंभ्रान्तौ (nom. dual m. — unconfused) · फल्गुनस्य (gen. sg. m. — of Phalguna) · रथं प्रति (indecl. — toward the chariot; printed रथंप्रति)
 
 **Imagery, sound & craft:** The image-field is carried by golden chariots; an elephant’s mass surrounds it with atmosphere.
 
@@ -242,7 +242,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The scene changes by making the opposing warriors answer the collision of the two armies.
 
-**Word-by-word:** **परस्परम्** — one another, each other, with or from one another, one another's, mutually, reciprocally (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** प्रतिमुक्ततलत्राणौ (nom. dual m. — with hand-guards fastened: प्रतिमुक्त + तल + त्राण) · शपमानौ (nom. dual m. pres. mid. ptc. of √śap — cursing) · परस्परम् (indecl. — each other) · सन्निपातः (nom. sg. m. — encounter) · तयोः (gen. dual m. — of them) · आसीत् (imperf. 3 sg. — was) · अतिघोरः (nom. sg. m. — very fierce) · महामृधे (loc. sg. m. — in the great battle: महा + मृध)
 
 **Imagery, sound & craft:** The central image is royal feast; the listening assembly frames it for the court.
 
@@ -258,7 +258,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** Arjuna moves the scene past general talk and into the collision of the two armies.
 
-**Word-by-word:** **वृत्रशम्बरयोः** — or n. ‘coverer, investor, restrainer’, an enemy, foe, hostile host (secure stem under the printed inflection) · **वज्जिणेव** — or 10. वाजयति , to prepare the way, to trim or feather an arrow , . Another √ वज् or उज् , ‘to be hard or strong’, ma… (secure stem under the printed inflection) · **त्रीनश्वाञ्चप्रतुस्तस्य** — mf n. ‘protecting’ See अंस -, अङ्गुलि -, आतप -, कटि -, गिरि -, गो -, तनु -, तल -, त्वक् -, वध (secure stem under the printed inflection)
+**Word-by-word:** वृत्रशम्बरयोः (gen. dual m. — of Vṛtra and Śambara) · सङ्कः (nom. sg. m. — encounter? printed सङ्को) · वज्रिणा इव (instr. sg. m. — as with Indra; printed वज्जिणेव) · महारणे (loc. sg. m. — in the great battle) · त्रीन् (acc. pl. m. — three) · अश्वान् (acc. pl. m. — horses) · च (indecl. — and) · प्रापतुः (printed प्रतुस्तस्य, corrupt) · फल्गुनस्य (gen. sg. m. — of Phalguna) · नृपर्षभौ (nom. dual m. — bulls among kings? printed नर्षभौ)
 
 **Imagery, sound & craft:** The sensory stress falls on a bull’s strength; royal feast extends it into the scene.
 
@@ -274,7 +274,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The action becomes legible through Bhīma and the collision of the two armies.
 
-**Word-by-word:** **ततः** — then; thereafter · **भीमसेनः** — Bhīmasena · **प्रतापवान्** — glowing heat, heat, warmth (inflected form)
+**Word-by-word:** ततः (indecl. — then) · किलिकिलाशब्दः (nom. sg. m. — sound of cheers: किलिकिला + शब्द) · कुरूणाम् (gen. pl. m. — of the Kurus) · अभवत् (imperf. 3 sg. — arose) · तदा (indecl. — then) · तान् (acc. pl. m. — those) · हयान् (acc. pl. m. — horses) · निहतान् (acc. pl. m. — slain) · दृष्ट्वा (gerund — having seen; printed दृष्ठा) · भीमसेनः (nom. sg. m. — Bhīmasena) · प्रतापवान् (nom. sg. m. — powerful)
 
 **Imagery, sound & craft:** The verse’s craft is compression: horse-trampling speed and the listening assembly do the narrative work.
 
@@ -290,7 +290,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The narrator lets Duryodhana carry the collision of the two armies into its next posture.
 
-**Word-by-word:** **निमेषान्तरमात्रेण** — = निमिष्° (secure stem under the printed inflection) · **रथं** — chariot; warrior · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** निमेषान्तरमात्रेण (instr. sg. n. — in the mere space of a wink: निमेष + अन्तर + मात्र) · रथम् (acc. sg. m. — chariot) · अश्वैः (instr. pl. m. — with horses) · अयोजयत् (imperf. 3 sg. caus. of √yuj — yoked) · उपयातम् (acc. sg. m. — approached) · रथम् (acc. sg. m. — chariot) · दृष्ट्वा (gerund — having seen; printed दृष्ट्या) · दुर्योधनपुरःसरौ (nom. dual m. — Duryodhana and his companion? printed दुर्योधनपुरःसरौ)
 
 **Imagery, sound & craft:** golden chariots defines the episode’s scale; a yoked chariot keeps it grounded.
 
@@ -306,7 +306,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** Bhīma confronts the detail that governs the court’s recognition of royal birth.
 
-**Word-by-word:** **सौबलः** — Saubala/Śakuni · **सौमदत्तिश्च** — सोम-दत्त (secure stem under the printed inflection) · **तैः** — by them; with those · **भीमसेनो** — Bhīmasena (secure stem under the printed inflection)
+**Word-by-word:** सौबलः (nom. sg. m. — son of Subala) · सौमदत्तिः (nom. sg. m. — son of Somadatta) · च (indecl. — and) · समेयाताम् (perf. 3 dual? of sam-√i — came together) · परन्तपौ (nom. dual m. — scorchers of foes) · तैः (instr. pl. m. — by them) · पञ्चभिः (instr. pl. m. — five) · अदीनात्मा (nom. sg. m. — of undepressed soul) · भीमसेनः (nom. sg. m. — Bhīmasena) · महाबलः (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** Sound and sight meet around faces reading conduct, while the listening assembly supplies the background.
 
@@ -322,7 +322,7 @@ Drupada’s army advances like a full moon among stars; the hosts meet with drum
 
 **What happens:** The turn is practical rather than ornamental: the opposing warriors handles the collision of the two armies.
 
-**Word-by-word:** **तदा** — then; at that time · **तैर्निरुद्धो** — = तेर्° (secure stem under the printed inflection) · **न** — not/no · **जगाम** — went; came · **समितिंजयः** — ‘victorious in battle’ or ‘eminent in an assembly’ (secure stem under the printed inflection)
+**Word-by-word:** अयुध्यत (imperf. 3 sg. of √yudh — fought) · तदा (indecl. — then) · वीरैः (instr. pl. m. — with heroes) · इन्द्रियार्थैः (instr. pl. m. — with sense objects) · इव (indecl. — like) · ईश्वरः (nom. sg. m. — lord) · तैः (instr. pl. m. — by them) · निरुद्धः (nom. sg. m. — obstructed) · न (indecl. — not) · संत्रासम् (acc. sg. m. — fear) · जगाम (perf. 3 sg. of √gam — went) · समितिंजयः (nom. sg. m. — conqueror in battle)
 
 **Imagery, sound & craft:** fear on kings’ faces and the listening assembly give the verse its visible grain; “fought on like the Lord (of the self)” places them in relation.
 

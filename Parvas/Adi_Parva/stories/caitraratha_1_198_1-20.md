@@ -24,7 +24,7 @@ Group of verses 1–4 of adhyāya 198.
 
 **What happens:** **The** **Gandharva** **said:** _†_ Yet again did Śakti’s son of mighty austerity and great splendour kindle a terrible fire, desiring to slay Viśvāmitra.
 
-**Word-by-word:** ॥ श्रीमन्महाभारते आदिपर्व – वैवाहिकपर्व ॥ ॥ १९८तमः अध्यायः — ब्राह्मण्याः कल्माषपादशापो वसिष्ठनियोगश्च ॥
+**Word-by-word:** श्रीमन्महाभारते (loc. sg. n. — in the blessed Mahābhārata) · आदिपर्व (loc. sg. n. — in the Ādiparva) · वैवाहिकपर्व (loc. sg. n. — in the Vaivāhikaparva) · १९८तमः (nom. sg. m. — the 198th) · अध्यायः (nom. sg. m. — chapter) · ब्राह्मण्याः (gen. sg. f. — of the brahmin woman) · कल्माषपादशापः (nom. sg. m. — the curse of Kalmāṣapāda: कल्माषपाद + शाप) · वसिष्ठनियोगः (nom. sg. m. — the appointment of Vasiṣṭha: वसिष्ठ + नियोग) · च (indecl. — and)
 
 ## गन्धर्व उवाच।
 
@@ -36,7 +36,7 @@ Group of verses 1–4 of adhyāya 198.
 
 **What happens:** That fire kindled by Vasiṣṭha’s grandson was swallowed by the wise Skanda, equal to fire in splendour, who wished well to Viśvāmitra.
 
-**Word-by-word:** । वासिष्ठसंभृतश्चाग्नर्विश्वामित्रहितैषिणा। 1 तेजसा वह्वितुल्येन ग्रस्तः स्कन्देन धीमता
+**Word-by-word:** वासिष्ठसंभृतः (nom. sg. m. — kindled by the son of Vasiṣṭha: वासिष्ठ + संभृत) · च (indecl. — and) · अग्निः (printed चाग्नर्, read अग्निः; nom. sg. m. — fire) · विश्वामित्रहितैषिणा (instr. sg. m. — by one wishing good to Viśvāmitra: विश्वामित्र + हित + एषिन्) · तेजसा (instr. sg. n. — by radiance) · वह्नितुल्येन (printed वह्वितुल्येन, read वह्नितुल्येन; instr. sg. m. — equal to fire: वह्नि + तुल्य) · ग्रस्तः (pp. nom. sg. m. of √ग्रस् — swallowed) · स्कन्देन (instr. sg. m. — by Skanda) · धीमता (instr. sg. m. — wise)
 
 > [Kumbhakonam Vulgate only]
 
@@ -50,7 +50,7 @@ Group of verses 1–4 of adhyāya 198.
 
 **What happens:** **Arjuna** **said:** For what reason did King Kalmāṣapāda appoint his own wife to his guru, the foremost of the knowers of Brahman?
 
-**Word-by-word:** [Kumbhakonam Vulgate only]
+**Word-by-word:** राज्ञा (instr. sg. m. — by the king) · कल्माषपादेन (instr. sg. m. — by Kalmāṣapāda) · गुरौ (loc. sg. m. — to the guru) · ब्रह्मविदाम् (gen. pl. m. — of knowers of Brahman) · वरे (loc. sg. m. — foremost) · कारणम् (acc. sg. n. — reason) · किम् (acc. sg. n. of किम् — what) · पुरस्कृत्य (gerund of पुरस् + √कृ — placing before, on account of) · भार्या (nom. sg. f. — wife) · वै (indecl. — indeed) · सन्नियोजिता (pp. nom. sg. f. of सम् + नि + √युज् — appointed)
 
 [Kumbhakonam Vulgate only]
 
@@ -66,7 +66,7 @@ Group of verses 1–4 of adhyāya 198.
 
 **What happens:** Why did that high-souled great sage Vasiṣṭha, who knew the supreme dharma, _†_ commit intercourse with a forbidden woman?
 
-**Word-by-word:** [BORI CE 1.173.1]
+**Word-by-word:** जानता (pres. part. instr. sg. m. of √ज्ञा — by one knowing) · वै (indecl. — indeed) · परम् (acc. sg. m. — supreme) · धर्मम् (acc. sg. m. — dharma) · वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · महात्मना (instr. sg. m. — great-souled) · अगम्यागमनम् (nom. sg. n. — intercourse with a forbidden woman: अगम्या unapproachable + आगमन approaching) · कस्मात् (indecl. — why) · कृतम् (pp. nom. sg. n. of √कृ — done) · तेन (instr. sg. m. of तद् — by him) · महर्षिणा (instr. sg. m. — by the great sage)
 
 जानता वै परं धर्म वसिष्ठेन महात्मना। अगम्यागमनं कस्मात्कृतं तेन महर्षिणा
 
@@ -86,7 +86,7 @@ Group of verses 5–8 of adhyāya 198.
 
 **What happens:** Why was such a most unrighteous act committed of old by Vasiṣṭha, O friend? You ought to sever this entire doubt of mine as I ask.
 
-**Word-by-word:** अधर्मिष्ठं वसिष्ठेन कृतं चापि पुरा सखे। एतन्मे संशयं सर्व छेत्तुमर्हसि पृच्छतः
+**Word-by-word:** अधर्मिष्ठम् (nom. sg. n. — most unrighteous: अधर्म + इष्ठ) · वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · कृतम् (pp. nom. sg. n. — done) · च (indecl. — and) · अपि (indecl. — also) · पुरा (indecl. — formerly) · सखे (voc. sg. m. — O friend) · एतत् (nom. sg. n. of एतद् — this) · मे (gen. sg. of अस्मद् — my) · संशयम् (acc. sg. m. — doubt) · सर्वम् (acc. sg. n. — entire) · छेत्तुम् (infinitive of √छिद् — to sever) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · पृच्छतः (pres. part. gen. sg. m. of √प्रछ् — of me asking)
 
 > गभ्धर्व उवाच।
 
@@ -96,7 +96,7 @@ Group of verses 5–8 of adhyāya 198.
 
 **What happens:** **The** **Gandharva** **said:** Listen, O Dhanañjaya, to this answer to what you ask me concerning the invincible Vasiṣṭha and King Mitrasaha.
 
-**Word-by-word:** गभ्धर्व उवाच।
+**Word-by-word:** गन्धर्वः (nom. sg. m. — the Gandharva) · उवाच (perf. 3 sg. of √वच् — said) · धनञ्जय (printed धनञ्चय; voc. sg. m. — O Dhanañjaya) · निबोध (imper. 2 sg. of नि + √बुध् — listen) · इदम् (acc. sg. n. of इदम् — this) · यत् (acc. sg. n. of यद् — which) · माम् (acc. sg. of अस्मद् — me) · त्वम् (nom. sg. of त्वम् — you) · परिपृच्छसि (pres. 2 sg. of परि + √प्रछ् — ask) · वसिष्ठम् (acc. sg. m. — Vasiṣṭha) · प्रति (indecl. — concerning) · दुर्धर्ष (voc. sg. m. — O invincible) · तथा (indecl. — and) · मित्रसहम् (acc. sg. m. — Mitrasaha) · नृपम् (acc. sg. m. — king)
 
 धनञ्चय निबोधेदं यन्मां त्वं परिपृच्छसि। वसिष्ठं प्रति दुर्धर्ष तथा मित्रसहं नृपम्
 
@@ -106,7 +106,7 @@ Group of verses 5–8 of adhyāya 198.
 
 **What happens:** I have already related to you all about how that king was cursed by the high-souled Śakti, son of Vasiṣṭha, O best of the Bharatas.
 
-**Word-by-word:** कथितं ते मया सर्वं यथा शप्तः स पार्थिवः। शक्तिना भरतश्रेष्ठ वासिष्ठेन महात्मना
+**Word-by-word:** कथितम् (pp. nom. sg. n. of √कथ् — related) · ते (dat. sg. of त्वम् — to you) · मया (instr. sg. of अस्मद् — by me) · सर्वम् (nom. sg. n. — all) · यथा (indecl. — how) · शप्तः (pp. nom. sg. m. of √शप् — cursed) · सः (nom. sg. m. of तद् — that) · पार्थिवः (nom. sg. m. — king) · शक्तिना (instr. sg. m. — by Śakti) · भरतश्रेष्ठ (voc. sg. m. — O best of the Bharatas: भरत + श्रेष्ठ) · वासिष्ठेन (instr. sg. m. — by the son of Vasiṣṭha) · महात्मना (instr. sg. m. — great-souled)
 
 > स तु शापवशं प्रप्तः क्रोधपर्याकुलेक्षणः। निर्जगाम पुराद्राजा सहदारः परन्तपः
 
@@ -114,7 +114,7 @@ Group of verses 5–8 of adhyāya 198.
 
 **What happens:** Fallen under the sway of that curse, with eyes rolling in wrath, that scorcher of foes departed from his city together with his wife.
 
-**Word-by-word:** स तु शापवशं प्रप्तः क्रोधपर्याकुलेक्षणः। निर्जगाम पुराद्राजा सहदारः परन्तपः
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तु (indecl. — but) · शापवशम् (acc. sg. m. — the sway of the curse: शाप curse + वश sway) · प्रप्तः (pp. nom. sg. m. of प्र + √पद् — fallen) · क्रोधपर्याकुलेक्षणः (nom. sg. m. — with eyes agitated by wrath: क्रोध wrath + पर्याकुल agitated + ईक्षण eye) · निर्जगाम (perf. 3 sg. of निस् + √गम् — departed) · पुरात् (abl. sg. n. — from the city) · राजा (nom. sg. m. — king) · सहदारः (nom. sg. m. — together with his wife: सह with + दार wife) · परन्तपः (nom. sg. m. — scorcher of foes: परम् + तप्)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 
@@ -132,7 +132,7 @@ Group of verses 9–12 of adhyāya 198.
 
 **What happens:** Entering a desolate forest, he wandered about with his wife—a forest filled with herds of various deer and teeming with diverse wild beasts,
 
-**Word-by-word:** अरण्यं निर्जनं गत्वा सदारः परिचक्रमे। नानामृगगणाकीर्णं नानासत्वसमाकुलम्
+**Word-by-word:** अरण्यम् (acc. sg. n. — forest) · निर्जनम् (acc. sg. n. — desolate) · गत्वा (gerund of √गम् — having gone) · सदारः (nom. sg. m. — with his wife) · परिचक्रमे (perf. 3 sg. middle of परि + √क्रम् — wandered) · नानामृगगणाकीर्णम् (acc. sg. n. — filled with various herds of beasts: नाना various + मृग beast + गण herd + आकीर्ण filled) · नानासत्वसमाकुलम् (acc. sg. n. — crowded with various creatures: नाना various + सत्व creature + समाकुल crowded)
 
 > नानागुल्मलताच्छन्नं नानाद्रुमसमावृतम्। अरण्यं घोरसन्नादं शापग्रस्तः परिभ्रमन्
 
@@ -140,7 +140,7 @@ Group of verses 9–12 of adhyāya 198.
 
 **What happens:** overspread with manifold thickets and creepers, covered with trees of every kind—roaming, gripped by the curse, through that forest echoing with dreadful roars.
 
-**Word-by-word:** नानागुल्मलताच्छन्नं नानाद्रुमसमावृतम्। अरण्यं घोरसन्नादं शापग्रस्तः परिभ्रमन्
+**Word-by-word:** नानागुल्मलताच्छन्नम् (acc. sg. n. — covered with various shrubs and creepers: नाना various + गुल्म shrub + लता creeper + आच्छन्न covered) · नानाद्रुमसमावृतम् (acc. sg. n. — surrounded by various trees: नाना various + द्रुम tree + समावृत surrounded) · अरण्यम् (acc. sg. n. — forest) · घोरसन्नादम् (acc. sg. n. — with terrifying sounds: घोर terrifying + सन्नाद sound) · शापग्रस्तः (nom. sg. m. — seized by the curse: शाप curse + ग्रस्त seized) · परिभ्रमन् (pres. part. nom. sg. m. of परि + √भ्रम् — wandering)
 
 > स कदाचित्षुधाविष्टो मृगयन्मक्ष्यमात्मनः। ददर्श सुपरिक्षिष्टः कस्मिश्चिन्निर्जने वने
 
@@ -148,7 +148,7 @@ Group of verses 9–12 of adhyāya 198.
 
 **What happens:** Once, overcome by hunger and searching for food for himself, deeply distressed, he saw in a certain lonely forest
 
-**Word-by-word:** स कदाचित्षुधाविष्टो मृगयन्मक्ष्यमात्मनः। ददर्श सुपरिक्षिष्टः कस्मिश्चिन्निर्जने वने
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · कदाचित् (indecl. — once) · क्षुधाविष्टः (nom. sg. m. — afflicted by hunger: क्षुधा hunger + आविष्ट afflicted) · मृगयन् (pres. part. nom. sg. m. of √मृग् — hunting) · भक्ष्यम् (printed मक्ष्यम्, read भक्ष्यम्; acc. sg. n. — food) · आत्मनः (gen. sg. m. of आत्मन् — for himself) · ददर्श (perf. 3 sg. of √दृश् — saw) · सुपरिक्षिप्तः (printed सुपरिक्षिष्टः, read सुपरिक्षिप्तः; nom. sg. m. — looking carefully: सु well + परिक्षिप्त looking about) · कस्मिचित् (loc. sg. n. of कश्चित् — in some) · निर्जने (loc. sg. n. — desolate) · वने (loc. sg. n. — forest)
 
 > ब्राह्मणं ब्राह्मणीं चैव मिथुनायोपसंगतौ। तौ तं वीक्ष्य सुवित्रस्तावकृतार्थौं प्रधावितौ
 
@@ -156,7 +156,7 @@ Group of verses 9–12 of adhyāya 198.
 
 **What happens:** a Brahmin and a Brahmin woman united together for marital union. Beholding him, the two fled in great terror, their purpose unfulfilled.
 
-**Word-by-word:** ब्राह्मणं ब्राह्मणीं चैव मिथुनायोपसंगतौ। तौ तं वीक्ष्य सुवित्रस्तावकृतार्थौं प्रधावितौ
+**Word-by-word:** ब्राह्मणम् (acc. sg. m. — brahmin) · ब्राह्मणीम् (acc. sg. f. — brahmin woman) · च (indecl. — and) · एव (indecl. — indeed) · मिथुनाय (dat. sg. n. — for union) · उपसंगतौ (pp. nom. du. m. of उप + सम् + √गम् — come together) · तौ (nom. du. m. of तद् — those two) · तम् (acc. sg. m. of तद् — him) · वीक्ष्य (gerund of वि + √ईक्ष् — having seen) · सुवित्रस्तौ (nom. du. m. — very frightened: सु + वित्रस्त) · अकृतार्थौ (nom. du. m. — disappointed: अ + कृतार्थ) · प्रधावितौ (pp. nom. du. m. of प्र + √धाव् — fled)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 
@@ -174,7 +174,7 @@ Group of verses 13–16 of adhyāya 198.
 
 **What happens:** As they ran, the king seized the Brahmin by force. Seeing her husband captured, the Brahmin woman then spoke:
 
-**Word-by-word:** तयोः प्रद्रवतोर्विप्रं जग्राह नृपतिर्बलात्। दृष्ट्टा गृहीतं भर्तारमथ ब्राह्मण्यभाषत
+**Word-by-word:** तयोः (gen. du. of तद् — of the two) · प्रद्रवतोः (pres. part. gen. du. of प्र + √द्रु — fleeing) · विप्रम् (acc. sg. m. — brahmin) · जग्राह (perf. 3 sg. of √ग्रह् — seized) · नृपतिः (nom. sg. m. — king) · बलात् (indecl. — by force) · दृष्ट्वा (printed दृष्ट्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · गृहीतम् (pp. acc. sg. m. of √ग्रह् — seized) · भर्तारम् (acc. sg. m. — husband) · अथ (indecl. — then) · ब्राह्मणी (nom. sg. f. — the brahmin woman) · अभाषत (imperf. 3 sg. middle of √भाष् — spoke)
 
 > शृणु राजन्मम वचो यत्त्वां वक्ष्यामि सुव्रत। आदित्यवंशप्रभवस्त्वं हि लोके परिश्रुतः
 
@@ -182,7 +182,7 @@ Group of verses 13–16 of adhyāya 198.
 
 **What happens:** ‘Hear, O king, the words that I shall speak to you, O observer of good vows! You are renowned throughout the world as born in the Solar Dynasty,
 
-**Word-by-word:** शृणु राजन्मम वचो यत्त्वां वक्ष्यामि सुव्रत। आदित्यवंशप्रभवस्त्वं हि लोके परिश्रुतः
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · राजन् (voc. sg. m. — O king) · मम (gen. sg. of अस्मद् — my) · वचः (acc. sg. n. of वचस् — word) · यत् (acc. sg. n. of यद् — which) · त्वाम् (acc. sg. of त्वम् — to you) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall speak) · सुव्रत (voc. sg. m. — O one of good vows: सु + व्रत) · आदित्यवंशप्रभवः (nom. sg. m. — born of the solar lineage: आदित्य sun + वंश lineage + प्रभव born) · त्वम् (nom. sg. of त्वम् — you) · हि (indecl. — for) · लोके (loc. sg. m. — in the world) · परिश्रुतः (pp. nom. sg. m. of परि + √श्रु — renowned)
 
 > अप्रमत्तः स्थितो धरमें गुरुशुश्रूषणे रतः। शापोपहत दुर्धर्ष न पापं कर्तुमर्हसि
 
@@ -190,7 +190,7 @@ Group of verses 13–16 of adhyāya 198.
 
 **What happens:** vigilant, steadfast in dharma, devoted to the service of elders. Though struck by a curse, O invincible one, you ought not to commit a sin.
 
-**Word-by-word:** अप्रमत्तः स्थितो धरमें गुरुशुश्रूषणे रतः। शापोपहत दुर्धर्ष न पापं कर्तुमर्हसि
+**Word-by-word:** अप्रमत्तः (nom. sg. m. — attentive: अ + प्रमत्त) · स्थितः (pp. nom. sg. m. of √स्था — standing) · धर्मे (printed धरमें, read धर्मे; loc. sg. m. — in dharma) · गुरुशुश्रूषणे (loc. sg. n. — in serving the guru: गुरु guru + शुश्रूषण service) · रतः (pp. nom. sg. m. of √रम् — devoted) · शापोपहत (voc. sg. m. — O one struck by the curse: शाप curse + उपहत struck) · दुर्धर्ष (voc. sg. m. — O invincible) · न (indecl. — not) · पापम् (acc. sg. n. — evil) · कर्तुम् (infinitive of √कृ — to do) · अर्हसि (pres. 2 sg. — you ought)
 
 > ऋतुकाले तु संप्राप्ते भर्तृव्यसनकर्शिता। अकृतार्था ह्यहं भर्र्ा प्रसवार्थं समागता
 
@@ -198,7 +198,7 @@ Group of verses 13–16 of adhyāya 198.
 
 **What happens:** Now that my fertile season has arrived, distressed by separation from my husband’s union, I have come together with my husband for the sake of offspring, yet remain unfulfilled.
 
-**Word-by-word:** ऋतुकाले तु संप्राप्ते भर्तृव्यसनकर्शिता। अकृतार्था ह्यहं भर्र्ा प्रसवार्थं समागता
+**Word-by-word:** ऋतुकाले (loc. sg. m. — at the time of the season: ऋतु season + काल time) · तु (indecl. — but) · संप्राप्ते (pp. loc. sg. m. of सम् + प्र + √आप् — arrived) · भर्तृव्यसनकर्शिता (nom. sg. f. — afflicted by her husband's misfortune: भर्तृ husband + व्यसन misfortune + कर्शिता afflicted) · अकृतार्था (nom. sg. f. — disappointed: अ + कृतार्थ) · हि (indecl. — for) · अहम् (nom. sg. of अस्मद् — I) · भार्या (printed भर्र्ा, read भार्या; nom. sg. f. — wife) · प्रसवार्थम् (acc. sg. n. — for the sake of offspring: प्रसव offspring + अर्थ purpose) · समागता (pp. nom. sg. f. of सम् + आ + √गम् — come)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 
@@ -216,7 +216,7 @@ Group of verses 17–20 of adhyāya 198.
 
 **What happens:** Be gracious, O best of kings—let this husband of mine be released!’ Yet even as she wailed thus, he, like a cruel wretch,
 
-**Word-by-word:** प्रसीद नृपतिश्रेष्ठ भर्ताऽयं मे विसृज्यताम्। एवं विक्रोशमानायास्तस्यास्तु स नृशंसवत्
+**Word-by-word:** प्रसीद (imper. 2 sg. of प्र + √सद् — be gracious) · नृपतिश्रेष्ठ (voc. sg. m. — O best of kings: नृपति king + श्रेष्ठ best) · भर्ता (nom. sg. m. — husband) · अयम् (nom. sg. m. of इदम् — this) · मे (gen. sg. of अस्मद् — my) · विसृज्यताम् (imper. 3 sg. passive of वि + √सृज् — let him be released) · एवम् (indecl. — thus) · विक्रोशमानायाः (pres. part. gen. sg. f. of वि + √क्रुश् — of her wailing) · तस्याः (gen. sg. f. of तद् — of her) · तु (indecl. — but) · सः (nom. sg. m. of तद् — he) · नृशंसवत् (indecl. — like a cruel man)
 
 > भर्तारं भक्षयामास व्याघ्रो मृगमिवेप्सितम्। तस्याः क्रोधाभिभूताया यान्यश्रूण्यपतन्भुवि
 
@@ -224,7 +224,7 @@ Group of verses 17–20 of adhyāya 198.
 
 **What happens:** devoured her husband as a tiger devours its desired prey. The tears that fell upon the earth from her, overcome with wrath,
 
-**Word-by-word:** भर्तारं भक्षयामास व्याघ्रो मृगमिवेप्सितम्। तस्याः क्रोधाभिभूताया यान्यश्रूण्यपतन्भुवि
+**Word-by-word:** भर्तारम् (acc. sg. m. — husband) · भक्षयामास (periphrastic perf. 3 sg. of √भक्ष् — devoured) · व्याघ्रः (nom. sg. m. — tiger) · मृगम् (acc. sg. m. — deer) · इव (indecl. — like) · ईप्सितम् (pp. acc. sg. m. of desiderative √आप् — desired) · तस्याः (gen. sg. f. of तद् — of her) · क्रोधाभिभूतायाः (gen. sg. f. — overcome by anger: क्रोध anger + अभिभूता overcome) · यानि (nom. pl. n. of यद् — which) · अश्रूणि (nom. pl. n. of अश्रु — tears) · अपतन् (imperf. 3 pl. of √पत् — fell) · भुवि (loc. sg. f. — on the ground)
 
 > सोऽग्निः समभवद्दीप्तस्तं च देशं व्यदीपयत्। ततः सा शोकसंतप्ता भर्तृव्यसनकर्शिता
 
@@ -232,7 +232,7 @@ Group of verses 17–20 of adhyāya 198.
 
 **What happens:** became a blazing fire and lit up that entire region. Then, scorched by grief and wasted by the calamity to her husband,
 
-**Word-by-word:** सोऽग्निः समभवद्दीप्तस्तं च देशं व्यदीपयत्। ततः सा शोकसंतप्ता भर्तृव्यसनकर्शिता
+**Word-by-word:** सः (nom. sg. m. of तद् — that) · अग्निः (nom. sg. m. — fire) · समभवत् (imperf. 3 sg. of सम् + √भू — became) · दीप्तः (nom. sg. m. — blazing) · तम् (acc. sg. m. of तद् — that) · च (indecl. — and) · देशम् (acc. sg. m. — country) · व्यदीपयत् (imperf. 3 sg. causative of वि + √दीप् — burned) · ततः (indecl. — then) · सा (nom. sg. f. of तद् — she) · शोकसंतप्ता (nom. sg. f. — scorched by grief: शोक grief + संतप्ता scorched) · भर्तृव्यसनकर्शिता (nom. sg. f. — afflicted by her husband's misfortune: भर्तृ husband + व्यसन misfortune + कर्शिता afflicted)
 
 > कल्माषपादं राजर्षिमशपद्भाह्मणी रुषा। यस्मान्ममाकृतार्थायास्त्वया क्षुद्र नृशंसवत्
 
@@ -240,7 +240,7 @@ Group of verses 17–20 of adhyāya 198.
 
 **What happens:** the Brahmin woman cursed the royal sage Kalmāṣapāda in fury: ‘Because, O base wretch, while I remained unfulfilled, you cruelly—
 
-**Word-by-word:** कल्माषपादं राजर्षिमशपद्भाह्मणी रुषा। यस्मान्ममाकृतार्थायास्त्वया क्षुद्र नृशंसवत्
+**Word-by-word:** कल्माषपादम् (acc. sg. m. — Kalmāṣapāda) · राजर्षिम् (acc. sg. m. — royal sage: राज king + ऋषि sage) · अशपत् (imperf. 3 sg. of √शप् — cursed) · ब्राह्मणी (printed भाह्मणी, read ब्राह्मणी; nom. sg. f. — the brahmin woman) · रुषा (instr. sg. f. — with anger) · यस्मात् (indecl. — because) · मम (gen. sg. of अस्मद् — my) · अकृतार्थायाः (gen. sg. f. — disappointed: अ + कृतार्थ) · त्वया (instr. sg. of त्वम् — by you) · क्षुद्र (voc. sg. m. — O vile one) · नृशंसवत् (indecl. — like a cruel man)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 

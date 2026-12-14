@@ -20,7 +20,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **What happens:** Aṣṭaka puts the either/or plainly: doing what, by austerity or by knowledge, does a mortal gain the best worlds? Asked, tell me everything accurately, so that by it I may go gradually to auspicious worlds.
 
-**Word-by-word:** *kiṃsvit* (what indeed) · *kṛtvā* (having done) · *labhate* (attains) · *tāta* (O sire) · *lokān* (worlds) · *martyaḥ* (a mortal) · *śreṣṭhān* (the highest) · *tapasā* (by austerity) · *vidyayā ca* (and by knowledge) · *tan me* (that to me) · *pṛṣṭaḥ* (asked) · *śaṃsa* (declare) · *sarvaṃ* (all) · *yathāvat* (accurately) · *śubhān lokān* (auspicious worlds) · *yena* (by which) · *gacchet* (one may go) · *krameṇa* (gradually)
+**Word-by-word:** किंस्वित् (printed किंस्वित्कृत्वा; indecl. — what indeed) · कृत्वा (gerund of √कृ — having done) · लभते (pres. 3 sg. middle of √लभ् — attains) · तात (voc. sg. m. — O sire) · लोकान् (printed लोकान्मर्त्यः; acc. pl. m. — worlds) · मर्त्यः (nom. sg. m. — a mortal) · श्रेष्ठान् (printed श्रेष्ठांस्; acc. pl. m. — the highest) · तपसा (instr. sg. n. — by austerity) · विद्यया (instr. sg. f. — by knowledge) · च (indecl. — and) · तत् (printed तन्मे; acc. sg. n. — that) · मे (dat. sg. of अस्मद् — to me) · पृष्टः (nom. sg. m. — asked) · शंस (imper. 2 sg. of √शंस — declare) · सर्वम् (printed सर्वं; acc. sg. n. — all) · यथावत् (printed यथावच्; indecl. — accurately) · शुभान् (printed शुभौल्लोकान्; acc. pl. m. — auspicious) · लोकान् (acc. pl. m. — worlds) · येन (instr. sg. n. of यद् — by which) · गच्छेत् (printed गच्छेक्; opt. 3 sg. of √गम् — one may go) · क्रमेण (printed क्रमेण; instr. sg. m. — gradually)
 
 **Imagery, sound & craft:** The question is built as a fork — *tapasā vidyayā ca*, "by austerity, and by knowledge" — and the reply will refuse the fork: both rot from the same root.
 
@@ -34,7 +34,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **What happens:** Yayāti lists seven virtues, then their solvent: overcome by darkness through pride, they perish for a man always — so the wise declare.
 
-**Word-by-word:** *tapaś ca* (austerity and) · *dānaṃ ca* (charity and) · *śamaḥ* (serenity) · *damaś ca* (and self-restraint) · *hīr ārjavam* (modesty, uprightness) · *sarvabhūtānukampā* (compassion for all beings) · *naśyanti* (perish) · *mānena* (by pride) · *tamo-'bhibhūtāḥ* (overcome by darkness) · *puṃsaḥ* (of a man) · *sadaiva* (always) · *iti vadanti santaḥ* (so declare the wise)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A bright catalogue in dvandva after dvandva, then one dark word — *tamāḥ*, darkness — swallows the whole list at the verse's second half.
 
@@ -48,7 +48,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **What happens:** The man who studies while fancying himself a scholar, and with learning kills others' fame, gets finite worlds; his study gives him no fruit.
 
-**Word-by-word:** *adhīyānaḥ* (studying) · *paṇḍitaṃmanyamānaḥ* (fancying himself a scholar) · *yaḥ* (who) · *vidyayā* (by learning) · *hanti* (kills) · *yaśaḥ* (fame) · *pareṣām* (of others) · *tasya* (his) · *antavantaḥ ca* (and finite) · *bhavanti lokāḥ* (worlds are) · *na ca asya* (and not to him) · *tat* (that) · *brahma* (Vedic learning) · *phalaṃ dadāti* (yields fruit)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *paṇḍitaṃmanyamānaḥ* — "fancying-himself-a-scholar" — is a compound that performs the vanity it names; the learning that should ripen becomes a weapon against others' fame.
 
@@ -62,7 +62,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **What happens:** Four fearlessness-giving deeds, wrongly done, give fear instead: fire-offering from pride, silence from pride, study from pride, sacrifice from pride.
 
-**Word-by-word:** *catvāri* (four) · *karmāṇi* (deeds) · *abhayaṅkarāṇi* (fearlessness-bestowing) · *bhayaṃ prayacchanti* (they give fear) · *ayathākṛtāni* (wrongly performed) · *mānāgnihotram* (pride-fire-offering) · *uta* (or) · *mānamaunam* (pride-silence) · *mānena adhītam* (study by pride) · *uta* (or) · *mānayajñaḥ* (pride-sacrifice)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The drumbeat is the prefix *māna-* repeated four times — *mānāgnihotra*, *mānamauna*, *mānenādhīta*, *mānayajña* — pride stamped on each deed like a counterfeit seal.
 
@@ -78,7 +78,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **What happens:** The honoured man takes no delight in honour and no anguish from disgrace; here the good honour the good, and the wicked never reach a good mind.
 
-**Word-by-word:** *na* (not) · *mānamānyaḥ* (one honoured with esteem) · *mudam ādadīta* (should take delight) · *na santāpaṃ* (not anguish) · *prāpnuyāt* (should reach) · *avamānāt* (from disrespect) · *santaḥ* (the good) · *sataḥ pūjayanti* (honour the good) · *iha loke* (in this world) · *na asādhavaḥ* (not the wicked) · *sādhubuddhiṃ labhante* (attain a good mind)
+**Word-by-word:** न (indecl. — not) · मानमान्यः (printed मानमान्यो; nom. sg. m. — honoured with esteem: मान esteem + मान्य honoured) · मुदम् (acc. sg. f. — joy) · आददीत (opt. 3 sg. middle of आ + √दा — should take) · न (indecl. — not) · सन्तापम् (printed सन्तापं; acc. sg. m. — anguish) · प्राप्नुयात् (printed प्राप्नुयाद्; opt. 3 sg. of प्र + √आप् — should reach) · अवमानात् (printed यावमानात्; abl. sg. m. — from disrespect) · सन्तः (nom. pl. m. — the good) · सतः (acc. pl. m. pres. ppl. of √अस् — the good) · पूजयन्ति (printed पूजयन्तीह = पूजयन्ति + इह; pres. 3 pl. of √पूज् — honour) · इह (indecl. — here) · लोके (loc. sg. m. — in the world) · न (printed नासाधवः = न + असाधवः; indecl. — not) · असाधवः (nom. pl. m. — the wicked) · साधुबुद्धिम् (printed साधुबुद्धिं; acc. sg. f. — good mind: साधु good + बुद्धि mind) · लभन्ते (pres. 3 pl. middle of √लभ् — attain)
 
 **Imagery, sound & craft:** *māna* (honour) and *avamāna* (dishonour) are set as a matched pair around a man who is to be moved by neither — the verse's balance enacts the equanimity it teaches.
 
@@ -92,7 +92,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **What happens:** "Thus I give, thus I sacrifice, thus I study — such is my vow": the wise call these fears, to be shunned in every way.
 
-**Word-by-word:** *iti* (thus) · *dyām* (I will give) · *iti yaje* (thus I sacrifice) · *iti adhīye* (thus I study) · *iti vratam* (such is the vow) · *iti etāni* (these thus) · *bhayāni āhuḥ* (they call fears) · *tāni varjyāni sarvaśaḥ* (those are to be shunned altogether)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Four hammered *iti*s — "thus, thus, thus, thus" — turn the vow-formula into a drumbeat of self-announcement, and the wise rename the drumbeat: fear.
 
@@ -106,7 +106,7 @@ Aṣṭaka asks by what action a mortal attains the highest worlds — by auster
 
 **What happens:** The wise who realize the ancient Refuge, reached only by the controlled mind's path — that is the supreme good; united with it, they gain supreme peace here and after death.
 
-**Word-by-word:** *ye ca* (and those who) · *āśrayaṃ vedayante* (realize the Refuge) · *purāṇam* (ancient) · *manīṣiṇaḥ* (the wise) · *mānasamārgaruddham* (blocked/attainable only by the mind's path) · *tat niḥśreyas* (that, the supreme good) · *tena saṃyogam etya* (attaining union with it) · *parāṃ śāntiṃ* (supreme peace) · *prāpnuyuḥ* (they reach) · *pretya ca iha* (both after death and here)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** After the stamped *māna-* compounds, the closing verse opens out: *purāṇam āśrayam*, the ancient Refuge, and *parā śānti*, supreme peace, here and hereafter in one breath.
 

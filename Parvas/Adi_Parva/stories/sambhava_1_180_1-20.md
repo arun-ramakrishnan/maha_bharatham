@@ -20,7 +20,7 @@ The tale opens at Gaṅgādvāra with the sage's vow (1.180.1), broken in a sing
 
 **What happens:** The setting and the sage: Gaṅgādvāra (the "Gaṅgā-gate," the river's descent) and Bharadvāja of mighty tapas (austerity).
 
-**Word-by-word:** गङ्गाद्वारम् प्रति (toward Gaṅgādvāra, the Gaṅgā's gate) महान् बभूव (there arose, great) ऋषिः महातपाः (the sage of great austerity) · भरद्वाजः (Bharadvāja) महाप्राज्ञः (vastly wise) सततम् (ever) संशितव्रतः (of whetted vows — as stored संशितन्नतः)
+**Word-by-word:** गङ्गाद्वारम् (acc. sg. n. — Gaṅgādvāra) · प्रति (indecl. — toward) · महान् (nom. sg. m. — great) · बभूव (perf. 3 sg. of √भू — lived) · ऋषिः (printed बभूवर्षि; nom. sg. m. — sage) · महातपाः (nom. sg. m. — of mighty austerity: महा + तपस्) · भरद्वाजः (nom. sg. m. — Bharadvāja) · महाप्राज्ञः (nom. sg. m. — vastly wise: महा + प्राज्ञ) · सततम् (indecl. — ever) · संशितव्रतः (printed संशितन्नतः; nom. sg. m. — steadfast in vows: संशित + व्रत)
 
 > सोऽभिषक्तं गतो गङ्गां पूर्वमेवागतां सतीम्। ददर्शाप्सरसं त्र घृताचीमाप्रुतामृषिः ॥ २ ॥
 
@@ -28,7 +28,7 @@ The tale opens at Gaṅgādvāra with the sage's vow (1.180.1), broken in a sing
 
 **What happens:** Ritual bathing meets accident: Ghṛtācī is in the river first, and the sage sees her.
 
-**Word-by-word:** सः (he) अभिषिक्तुम् (to bathe — as stored अभिषक्तं) गतः (gone) गङ्गाम् (to the Gaṅgā) पूर्वम् एव (earlier) आगताम् सतीम् (who had arrived) · ददर्श (he beheld) अप्सरसम् (the Apsaras, celestial nymph) तत्र (there — as stored त्र) घृताचीम् (Ghṛtācī) आप्लुताम् (bathing — as stored आप्रुताम्) ऋषिः (the sage)
+**Word-by-word:** सः (printed सोऽभिषक्तं; nom. sg. m. — he) · अभिषेक्तुम् (printed अभिषक्तं; inf. of अभि + √सिच् — to bathe) · गतः (nom. sg. m. — gone) · गङ्गाम् (acc. sg. f. — to the Gaṅgā) · पूर्वम् (indecl. — earlier) · एव (indecl. — indeed) · आगताम् (acc. sg. f. — arrived) · सतीम् (acc. sg. f. pres. ppl. of √अस् — being) · ददर्श (perf. 3 sg. of √दृश् — beheld) · अप्सरसम् (acc. sg. f. — Apsaras) · तत्र (printed त्र; indecl. — there) · घृताचीम् (acc. sg. f. — Ghṛtācī) · आप्लुताम् (printed आप्रुताम्; acc. sg. f. — bathing) · ऋषिः (nom. sg. m. — the sage)
 
 > तस्या वायुर्नदीतीरे वसनं व्यहरत्तदा। अपकृष्टाम्बरा दृष्ट्टा तामृषिश्चकमे तदा ॥ ३ ॥
 
@@ -36,7 +36,7 @@ The tale opens at Gaṅgādvāra with the sage's vow (1.180.1), broken in a sing
 
 **What happens:** The wind strips the garment; the sight undoes the ascetic — desire (kāma) enters the story.
 
-**Word-by-word:** तस्याः (her) वायुः (the wind) नदीतीरे (on the riverbank) वसनम् (garment) व्यहरत् (swept away) तदा (then) · अपकृष्टाम्बराम् (unclothed — as stored अपकृष्टाम्बरा) दृष्ट्वा (seeing — as stored दृष्ट्टा) ताम् (her) ऋषिः (the sage) चकामे (desired) तदा (then)
+**Word-by-word:** तस्याः (gen. sg. f. of तद् — her) · वायुः (nom. sg. m. — the wind) · नदीतीरे (loc. sg. n. — on the riverbank: नदी + तीर) · वसनम् (acc. sg. n. — garment) · व्यहरत् (imperfect 3 sg. of वि + √हृ — swept away) · तदा (indecl. — then) · अपकृष्टाम्बराम् (printed अपकृष्टाम्बरा; acc. sg. f. — unclothed: अपकृष्ट + अम्बर) · दृष्ट्वा (printed दृष्ट्टा; gerund of √दृश् — seeing) · ताम् (acc. sg. f. of तद् — her) · ऋषिः (nom. sg. m. — the sage) · चकमे (perf. 3 sg. middle — desired) · तदा (indecl. — then)
 
 > तस्यां संसक्तमनसः कौमारब्रह्मचारिणः। चिरस्य रेतश्चस्कन्द तदृषिद्रोण आदधे ॥ ४ ॥
 
@@ -44,7 +44,7 @@ The tale opens at Gaṅgādvāra with the sage's vow (1.180.1), broken in a sing
 
 **What happens:** The kaumāra-brahmacarya (celibacy from boyhood) yields after long restraint; the seed falls and is preserved in a droṇa (wooden vessel) — the name to be.
 
-**Word-by-word:** तस्याम् (toward her) संसक्तमनसः (his mind fastened) कौमारब्रह्मचारिणः (a brahmacārin from boyhood) · चिरस्य (after long restraint — as stored) रेतः (seed) चस्कन्द (fell forth) तम् (it) ऋषिः (the sage) द्रोणे (in a droṇa, wooden vessel) आदधे (placed)
+**Word-by-word:** तस्याम् (loc. sg. f. of तद् — upon her) · संसक्तमनसः (nom. sg. m. — with mind fixed: संसक्त + मनस्) · कौमारब्रह्मचारिणः (gen. sg. m. — of one practicing celibacy from boyhood: कौमार + ब्रह्मचारिन्) · चिरस्य (gen. sg. m. — after a long time) · रेतः (nom. sg. n. — seed) · चस्कन्द (perf. 3 sg. of √स्कन्द् — fell forth) · तत् (acc. sg. n. of तद् — it) · ऋषिः (printed ऋषि; nom. sg. m. — the sage) · द्रोणे (loc. sg. m. — in the wooden vessel) · आदधे (perf. 3 sg. middle of आ + √धा — placed)
 
 **Imagery, sound & craft:** the block's fourth involuntary birth begins not with fire or altar but with wind and water — a vessel of wood against the arc's vessels of metal and flame; the child is named by the container that caught him.
 **The human moment:** a lifetime of discipline undone in one riverside instant, and the sage's solution is not shame but preservation.
@@ -60,7 +60,7 @@ From the vessel came a master of Veda and Vedāṅga (1.180.5); meanwhile Pṛ�
 
 **What happens:** The narrator states Droṇa's birth and education — the stored cell repeats v. 1's text under ॥ ५ ॥ (KM page-boundary artifact; disclosed in the Pipeline Note; the English carries the intended sense).
 
-**Word-by-word:** (cell text as stored — identical to v. 1 with र्म→रम variant; for the verse's English sense: तस्मात् द्रोणात् जातः — from that vessel born; वेदान् सर्वान् वेदाङ्गानि च — the Vedas and all the Vedāṅgas, auxiliary sciences — अधीतवान्, he mastered)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > भरद्वाजस्य तु सखा पृषतो नाम पार्थिवः। तस्यापि द्वुपदो नाम तदा समभवत्सुतः ॥ ६ ॥
 
@@ -68,7 +68,7 @@ From the vessel came a master of Veda and Vedāṅga (1.180.5); meanwhile Pṛ�
 
 **What happens:** The parallel birth: the sage's friend Pṛṣata gets a son, Drupada — "the pillar" born of his father's seed-tread.
 
-**Word-by-word:** भरद्वाजस्य तु (of Bharadvāja indeed) सखा (the friend) पृषतः नाम (named Pṛṣata — as stored पृषतो नाम) पार्थिवः (a king) · तस्यापि (to him too) द्रुपदः नाम (named Drupada — as stored द्वुपदो नाम) तदा (then) समभवत् (was born) सुतः (a son)
+**Word-by-word:** भरद्वाजस्य (gen. sg. m. — of Bharadvāja) · तु (indecl. — now) · सखा (nom. sg. m. — friend) · पृषतः (printed पृषतो; nom. sg. m. — Pṛṣata) · नाम (indecl. — named) · पार्थिवः (nom. sg. m. — king) · तस्य (gen. sg. m. of तद् — of him) · अपि (printed तस्यापि; indecl. — also) · द्रुपदः (printed द्वुपदो; nom. sg. m. — Drupada) · नाम (indecl. — named) · तदा (indecl. — then) · समभवत् (imperfect 3 sg. of सम् + √भू — was born) · सुतः (printed समभवत्सुतः; nom. sg. m. — son)
 
 > स नित्यमाश्रमं गत्वा द्रोणेन सह पार्षतः। चिक्रीडाध्ययनं चैव चकार क्षत्रियर्षभः ॥ ७ ॥
 
@@ -76,7 +76,7 @@ From the vessel came a master of Veda and Vedāṅga (1.180.5); meanwhile Pṛ�
 
 **What happens:** The boyhood idyll: daily visits, play (krīḍā) and study (adhyayana) side by side — the friendship at its warmest.
 
-**Word-by-word:** सः (he) नित्यम् (daily) आश्रमम् गत्वा (going to the hermitage) द्रोणेन सह (with Droṇa) पार्षतः (the Pārṣata, Pṛṣata's son) · चिक्रीड (played) अध्ययनम् चैव (and studied) चकार (engaged in) क्षत्रियर्षभः (as a bull of Kṣatriyas)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · नित्यम् (indecl. — daily) · आश्रमम् (acc. sg. m. — hermitage) · गत्वा (gerund of √गम् — going) · द्रोणेन (instr. sg. m. — with Droṇa) · सह (indecl. — with) · पार्षतः (nom. sg. m. — son of Pṛṣata) · चिक्रीड (perf. 3 sg. of √क्रीड् — played) · अध्ययनम् (acc. sg. n. — study) · च (printed चैव; indecl. — and) · एव (indecl. — also) · चकार (perf. 3 sg. of √कृ — did) · क्षत्रियर्षभः (nom. sg. m. — bull among Kṣatriyas: क्षत्रिय + ऋषभ)
 
 **Imagery, sound & craft:** the pairing is structural — v. 4's vessel-birth answered by v. 6's too-birth (api), prince and pauper children of two friends; play and study braided in one compound (चिक्रीडाध्ययनम्).
 **The human moment:** two boys on a hermitage floor, equal for a few years before the world remembers what each is.
@@ -92,7 +92,7 @@ Pṛṣata dies, Drupada reigns, and Droṇa hears that Rāma (the Jāmadagnya) 
 
 **What happens:** The fathers' generation ends; the friends' paths fork — one to a throne, one toward a renouncer's estate.
 
-**Word-by-word:** ततः तु (then) पृषते अतीते (Pṛṣata having passed away) सः (he) राजा (king) द्रुपदः अभवत् (became — as stored द्वुपदोऽभवत्) · द्रोणोऽपि (and Droṇa) रामम् (Rāma — the Jāmadagnya, son of Jamadagni) शुश्राव (heard) दित्सन्तम् (intending to give) वसु सर्वशः (wealth in every form)
+**Word-by-word:** ततः (indecl. — then) · तु (indecl. — but) · पृषते (loc. sg. m. — when Pṛṣata) · अतीते (printed पृषतेऽतीते; loc. sg. m. — passed away) · सः (nom. sg. m. of तद् — he) · राजा (nom. sg. m. — king) · द्रुपदः (printed द्वुपदोऽभवत्; nom. sg. m. — Drupada) · अभवत् (imperfect 3 sg. of √भू — became) · द्रोणः (printed द्रोणोऽपि; nom. sg. m. — Droṇa) · अपि (indecl. — also) · रामम् (acc. sg. m. — Rāma) · शुश्राव (perf. 3 sg. of √श्रु — heard) · दित्सन्तम् (acc. sg. m. desid. pres. ppl. of √दा — wishing to give) · वसु (acc. sg. n. — wealth) · सर्वशः (indecl. — all)
 
 > वनं तु प्रस्थितं रामं भरद्धाजसुतोऽब्रवीत्। आगतं वित्तकामं मां विद्धि द्रोणं द्विजोत्तम ॥ ९ ॥
 
@@ -100,7 +100,7 @@ Pṛṣata dies, Drupada reigns, and Droṇa hears that Rāma (the Jāmadagnya) 
 
 **What happens:** Droṇa's bluntest self-introduction: he names himself and his motive — vitta-kāma, desire for wealth.
 
-**Word-by-word:** वनम् तु प्रस्थितम् (setting out for the forest) रामम् (Rāma) भरद्वाजसुतः (Bharadvāja's son) अब्रवीत् (addressed) · आगतम् (come) वित्तकामम् (desiring wealth) माम् (me) विद्धि (know) द्रोणम् (as Droṇa) द्विजोत्तम (O best of the twice-born)
+**Word-by-word:** वनम् (acc. sg. n. — forest) · तु (indecl. — but) · प्रस्थितम् (acc. sg. m. — setting out) · रामम् (acc. sg. m. — Rāma) · भरद्वाजसुतः (printed भरद्धाजसुतोऽब्रवीत्; nom. sg. m. — son of Bharadvāja) · अब्रवीत् (imperfect 3 sg. of √ब्रू — addressed) · आगतम् (acc. sg. m. — come) · वित्तकामम् (acc. sg. m. — desiring wealth: वित्त + काम) · माम् (acc. sg. of अस्मद् — me) · विद्धि (imper. 2 sg. of √विद् — know) · द्रोणम् (acc. sg. m. — Droṇa) · द्विजोत्तम (voc. sg. m. — O best of the twice-born: द्विज + उत्तम)
 
 > शरीरमात्रमेवाद्य मया समवशेषितम्। अत्राणि वा शरीरं वा ब्रह्यन्नेकतमं वृणु ॥ १० ॥
 
@@ -108,7 +108,7 @@ Pṛṣata dies, Drupada reigns, and Droṇa hears that Rāma (the Jāmadagnya) 
 
 **What happens:** Rāma's renunciation-cornered offer: the estate is gone; only ātman (the body-self) and the āstras (weapons) remain — choose one.
 
-**Word-by-word:** शरीरम् आत्रम् एव अद्य (only my body remains today — as stored शरीरमात्रमेवाद्य) मया (by me) समवशेषितम् (is left over) · अस्त्राणि वा (the weapons — as stored अत्राणि) शरीरम् वा (or the body) ब्राह्मण (O brahmin) एकतमम् वृणु (choose one of the two)
+**Word-by-word:** शरीरमात्रम् (printed शरीरमात्रमेवाद्य; nom/acc. sg. n. — only body: शरीर + मात्र) · एव (indecl. — only) · अद्य (indecl. — today) · मया (instr. sg. of अस्मद् — by me) · समवशेषितम् (nom/acc. sg. n. — left remaining) · अस्त्राणि (printed अत्राणि; acc. pl. n. — weapons) · वा (indecl. — or) · शरीरम् (nom/acc. sg. n. — body) · वा (indecl. — or) · ब्रह्मन् (printed ब्रह्यन्; voc. sg. m. — O Brahmin) · एकतमम् (printed एकतमं; acc. sg. n. — one of the two: एक + तम) · वृणु (imper. 2 sg. middle of √वृ — choose)
 
 > अस्त्राणि चैव सर्वाणि तेषां संहारमेव च। प्रयोगं चैव सर्वेषां दातुमर्हति मे भवान् ॥ ११ ॥
 
@@ -116,7 +116,7 @@ Pṛṣata dies, Drupada reigns, and Droṇa hears that Rāma (the Jāmadagnya) 
 
 **What happens:** Droṇa's choice is total: all weapons, their saṃhāra (recall/withdrawal) and prayoga (deployment) — mastery, not inventory.
 
-**Word-by-word:** अस्त्राणि च एव सर्वाणि (all the weapons too) तेषाम् (their) संहारम् एव च (and their withdrawal) · प्रयोगम् च एव (and the deployment) सर्वेषाम् (of all of them) दातुम् अर्हति (be pleased to give) मे (to me) भवान् (you, honored sir)
+**Word-by-word:** अस्त्राणि (acc. pl. n. — weapons) · च (indecl. — and) · एव (printed चैव; indecl. — also) · सर्वाणि (acc. pl. n. — all) · तेषाम् (gen. pl. n. of तद् — of them) · संहारम् (acc. sg. m. — withdrawal) · एव (printed संहारमेव; indecl. — indeed) · च (indecl. — and) · प्रयोगम् (acc. sg. m. — deployment) · च (indecl. — and) · एव (printed चैव; indecl. — also) · सर्वेषाम् (gen. pl. n. of सर्व — of all) · दातुम् (inf. of √दा — to give) · अर्हति (pres. 3 sg. of √अर्ह् — ought) · मे (dat. sg. of अस्मद् — to me) · भवान् (nom. sg. m. of भवत् — your honor)
 
 **Imagery, sound & craft:** the request is grammatically greedy — sarvāṇi, sarveṣām, eva stacked three lines long; against it Rāma's offer is binary, body or arms, ātman or astra.
 **The human moment:** a penniless scholar asks the greatest donor alive for the one thing the donor cannot regret giving — knowledge.
@@ -132,7 +132,7 @@ Rāma grants the request (1.180.12); Droṇa, authorized in the Brahmāstra, bec
 
 **What happens:** Rāma consents; the gift completes Droṇa — kṛtakṛtya, one whose task is done.
 
-**Word-by-word:** तथा इति उक्त्वा (saying "so be it") ततः तस्मै (then to him) प्रददौ (gave) भृगुनन्दनः (the delight of Bhṛgu — Rāma) · प्रतिगृह्य (receiving) तदा (then) द्रोणः (Droṇa) कृतकृत्यः (his purpose fulfilled) अभवत् तदा (became)
+**Word-by-word:** तथा (indecl. — so) · इति (printed तथेत्युक्त्वा; indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · ततः (indecl. — then) · तस्मै (dat. sg. m. of तद् — to him) · प्रददौ (perf. 3 sg. of प्र + √दा — bestowed) · भृगुनन्दनः (printed भूगुनन्दनः; nom. sg. m. — delight of Bhṛgu) · प्रतिगृह्य (gerund of प्रति + √ग्रह् — receiving) · तदा (indecl. — then) · द्रोणः (nom. sg. m. — Droṇa) · कृतकृत्यः (nom. sg. m. — whose purpose is fulfilled: कृत + कृत्य) · अभवत् (printed कृतकृत्योऽभवत्तदा; imperfect 3 sg. of √भू — became) · तदा (indecl. — then)
 
 > संप्रृष्टमना द्रोणो रामात्परमसम्मतम्। ब्रह्मास्त्ं समनुज्ञाप्य नरेष्वभ्यधिकोऽभवत् ॥ १३ ॥
 
@@ -140,7 +140,7 @@ Rāma grants the request (1.180.12); Droṇa, authorized in the Brahmāstra, bec
 
 **What happens:** The Brahmāstra (the supreme weapon) with its full authorization (anujñā) makes Droṇa unmatched.
 
-**Word-by-word:** संप्रहृष्टमनाः (heart deeply gladdened — as stored संप्रृष्टमना) द्रोणः (Droṇa) रामात् (from Rāma) परमसम्मतम् (supremely esteemed) · ब्रह्मास्त्रम् (the Brahmāstra) समनुज्ञाप्य (fully authorized in) नरेषु अभ्यधिकः अभवत् (became superior among men)
+**Word-by-word:** संप्रहृष्टमनाः (printed संप्रृष्टमना; nom. sg. m. — with deeply gladdened heart: सम् + प्र + हृष्ट + मनस्) · द्रोणः (nom. sg. m. — Droṇa) · रामात् (abl. sg. m. — from Rāma) · परमसम्मतम् (acc. sg. n. — supremely esteemed: परम + सम्मत) · ब्रह्मास्त्रम् (printed ब्रह्मास्त्ं; acc. sg. n. — Brahmāstra: ब्रह्म + अस्त्र) · समनुज्ञाप्य (gerund of सम् + अनु + √ज्ञा — having fully authorized) · नरेषु (loc. pl. m. — among men) · अभ्यधिकः (printed नरेष्वभ्यधिकोऽभवत्; nom. sg. m. — pre-eminent: अभि + अधिक) · अभवत् (imperfect 3 sg. of √भू — became)
 
 > ततो द्रुपदमासाद्य भारद्धाजः प्रतापवान्। अब्रवीत्पुरुषव्याघ्रः सखायं विन्द्धि मामिति ॥ १४ ॥
 
@@ -148,7 +148,7 @@ Rāma grants the request (1.180.12); Droṇa, authorized in the Brahmāstra, bec
 
 **What happens:** Fresh from empowerment, Droṇa makes his claim: sakhyam vindhi mām — take me as friend.
 
-**Word-by-word:** ततः (then) द्रुपदम् आसाद्य (reaching Drupada) भारद्वाजः (the Bhāradvāja, Droṇa) प्रतापवान् (the mighty) · अब्रवीत् (said) पुरुषव्याघ्रः (tiger among men) सखायम् (as a friend) विन्द्धि (take) माम् इति (me — thus)
+**Word-by-word:** ततः (indecl. — then) · द्रुपदम् (acc. sg. m. — Drupada) · आसाद्य (gerund of आ + √सद् — reaching) · भारद्वाजः (printed भारद्धाजः; nom. sg. m. — Bhāradvāja) · प्रतापवान् (nom. sg. m. — mighty) · अब्रवीत् (imperfect 3 sg. of √ब्रू — said) · पुरुषव्याघ्रः (printed अब्रवीत्पुरुषव्याघ्रः; nom. sg. m. — tiger among men: पुरुष + व्याघ्र) · सखायम् (acc. sg. m. — as a friend) · विन्द्धि (printed विन्द्धि; imper. 2 sg. — know) · माम् (acc. sg. of अस्मद् — me) · इति (printed मामिति; indecl. — thus)
 
 **Imagery, sound & craft:** the sequence is a lever — gift, authorization, demand; the epics' arms-master arrives at the palace gates still smelling of another sage's renunciation.
 **The human moment:** the poor boy of the hermitage floor stands before his playmate's throne and asks for the one thing wealth cannot buy back.
@@ -164,7 +164,7 @@ Drupada answers with class-logic — no friendship between unequal kinds (1.180.
 
 **What happens:** The rebuke that breaks the friendship: the stored cell repeats v. 11's text under ॥ १५ ॥ (KM page-boundary artifact; the true v. 15 Sanskrit is not recovered — English quoted for sense; disclosed in the Pipeline Note).
 
-**Word-by-word:** (cell text as stored = the v. 11 weapons-request; for the verse's English sense: अपाठितः (one unversed in the Vedas) पाठितस्य सखा (no friend to the lettered) — अराजा (a non-king) राज्ञः सखा (no friend to a king) — पूर्वं सख्यम् (a bygone friendship) किम् अनुस्मरसि (why invoke it now))
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > स विनिश्चित्य मनसा पाञ्चाल्यं प्रति बुद्द्धिमान्। जगाम कुरुमुख्यानां नगरं नागसाह्वयम् ॥ १६ ॥
 
@@ -172,7 +172,7 @@ Drupada answers with class-logic — no friendship between unequal kinds (1.180.
 
 **What happens:** One verse of pure turn: resolve (vinicaya) formed against Drupada; Droṇa walks to the Kaurava capital.
 
-**Word-by-word:** सः (he) विनिश्चित्य (having resolved) मनसा (in his mind) पाञ्चाल्यम् प्रति (against the Pāñcāla king) बुद्धिमान् (the wise) · जगाम (he went) कुरुमुख्यानाम् (of the foremost Kurus) नगरम् (to the city) नागसाह्वयम् (named Hāstinapura)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · विनिश्चित्य (gerund of वि + नि + √चि — having resolved) · मनसा (instr. sg. n. — in mind) · पाञ्चाल्यम् (acc. sg. m. — Pāñcāla king) · प्रति (indecl. — against) · बुद्धिमान् (printed बुद्द्धिमान्; nom. sg. m. — wise) · जगाम (perf. 3 sg. of √गम् — went) · कुरुमुख्यानाम् (gen. pl. m. — of the foremost Kurus: कुरु + मुख्य) · नगरम् (acc. sg. n. — to the city) · नागसाह्वयम् (acc. sg. n. — Hāstinapura: नाग + साह्वय)
 
 > तस्मै पौत्रान्समादाय वसूनि विविधानि च। प्राप्ताय प्रददौ भीष्मः शिष्यान्द्रोणाय धीमते ॥ १७ ॥
 
@@ -180,7 +180,7 @@ Drupada answers with class-logic — no friendship between unequal kinds (1.180.
 
 **What happens:** Bhīṣma delivers the Kaurava princes (pautra) and wealth — Droṇa's revenge is funded by his enemies' own house.
 
-**Word-by-word:** तस्मै (to him) पौत्रान् समादाय (taking his grandsons by the hand) वसूनि विविधानि च (and manifold riches) · प्राप्ताय (to the arrived one) प्रददौ (gave) भीष्मः (Bhīṣma) शिष्यान् (as disciples) द्रोणाय धीमते (to the sagacious Droṇa)
+**Word-by-word:** तस्मै (dat. sg. m. of तद् — to him) · पौत्रान् (acc. pl. m. — grandsons) · समादाय (gerund of सम् + आ + √दा — taking) · वसूनि (acc. pl. n. — riches) · विविधानि (acc. pl. n. — manifold) · च (indecl. — and) · प्राप्ताय (dat. sg. m. — to him who had arrived) · प्रददौ (perf. 3 sg. of प्र + √दा — gave) · भीष्मः (nom. sg. m. — Bhīṣma) · शिष्यान् (acc. pl. m. — as disciples) · द्रोणाय (dat. sg. m. — to Droṇa) · धीमते (dat. sg. m. of धीमत् — sagacious)
 
 **Imagery, sound & craft:** geography as sentence-structure — palace refusal in one breath, capital road in the next, Bhīṣma's hand-off in the third; the wound travels toward Hāstinapura at verse-tempo.
 **The human moment:** Droṇa hears his boyhood priced in rank and does not argue — the quiet ones plan.
@@ -196,7 +196,7 @@ Droṇa assembles the Pārthas "for the undoing of Drupada" (1.180.18) and annou
 
 **What happens:** The narrator states the teaching's hidden purpose aloud: droṇa assembles the Pārthas for Drupada's asukha (unhappiness/undoing).
 
-**Word-by-word:** द्रोणः (Droṇa) शिष्यान् ततः (then the disciples) पार्थान् (the Pārthas, sons of Pṛthā) इदम् वचनम् अब्रवीत् (spoke this word) · समानीय तु (having assembled) तान् शिष्यान् (those disciples) द्रुपदस्य असुखाय वै (for Drupada's undoing indeed)
+**Word-by-word:** द्रोणः (nom. sg. m. — Droṇa) · शिष्यान् (printed शिष्यांस्; acc. pl. m. — disciples) · ततः (indecl. — then) · पार्थान् (acc. pl. m. — Pārthas) · इदम् (printed इदं; acc. sg. n. — this) · वचनम् (acc. sg. n. — word) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · समानीय (gerund of सम् + आ + √नी — having assembled) · तु (indecl. — but) · तान् (printed ताञ्; acc. pl. m. of तद् — those) · शिष्यान् (acc. pl. m. — disciples) · द्रुपदस्य (gen. sg. m. — of Drupada) · असुखाय (dat. sg. n. — for unhappiness: अ + सुख) · वै (indecl. — indeed)
 
 > आचार्यवेतनं किंचिन्द्धदि यद्धर्तते मम। कृताख्ैस्त्प्रदेयं स्यात्तदृतं वदतानघाः। सोऽर्जुनप्रमुखैरुक्तस्तथाऽस्त्विति गुरुस्तदा ॥ १९ ॥
 
@@ -204,7 +204,7 @@ Droṇa assembles the Pārthas "for the undoing of Drupada" (1.180.18) and annou
 
 **What happens:** The guru-dakṣiṇā (preceptor's fee) is announced as a secret held in the heart — a debt dated to their mastery, sworn on the spot.
 
-**Word-by-word:** आचार्यवेतनम् किञ्चित् (a certain preceptor's fee) हृदि यद् धार्यते मम (which is held in my heart) · कृतास्त्रैः (once masters of arms — as stored कृताख्ैस्त्) प्रदेयम् स्यात् (it must be given) तद् ऋतम् वदत (speak that truly) अनघाः (O sinless ones) · सः अर्जुनप्रमुखैः उक्तः (thus addressed by the princes headed by Arjuna) तथा अस्त्विति (with "so be it") गुरुः तदा (the preceptor then)
+**Word-by-word:** आचार्यवेतनम् (printed आचार्यवेतनं; nom/acc. sg. n. — preceptor's fee: आचार्य + वेतन) · किञ्चित् (printed किंचिद्; nom/acc. sg. n. — a certain) · हृदि (printed द्धदि; loc. sg. n. — in the heart) · यत् (printed यद्; nom/acc. sg. n. — which) · धार्यते (printed धर्तते; pass. pres. 3 sg. — is held) · मम (gen. sg. of अस्मद् — my) · कृतास्त्रैः (printed कृताख्ैस्त्; instr. pl. m. — by those accomplished in arms: कृत + अस्त्र) · प्रदेयम् (nom/acc. sg. n. — to be given) · स्यात् (opt. 3 sg. of √अस् — should be) · तत् (nom/acc. sg. n. of तद् — that) · ऋतम् (nom/acc. sg. n. — true) · वदत (imper. 2 pl. of √वद् — speak) · अनघाः (printed वदतानघाः; voc. pl. m. — O sinless ones: अन् + अघ) · सः (printed सोऽर्जुनप्रमुखैरुक्तस्तथाऽस्त्विति; nom. sg. m. — he) · अर्जुनप्रमुखैः (instr. pl. m. — by those headed by Arjuna: अर्जुन + प्रमुख) · उक्तः (nom. sg. m. — addressed) · तथा (indecl. — so) · अस्तु (imper. 3 sg. of √अस् — let it be) · इति (indecl. — thus) · गुरुः (nom. sg. m. — preceptor) · तदा (indecl. — then)
 
 > यदा च पाण्डवाः सर्वे कृतास्राः कृतनिश्चयाः। ततो द्रोणोऽब्रवीद्भूयो वेतनार्थमिदं वचः ॥ २० ॥
 
@@ -212,7 +212,7 @@ Droṇa assembles the Pārthas "for the undoing of Drupada" (1.180.18) and annou
 
 **What happens:** Time-jump and re-trigger: mastery achieved, the fee-topic reopens — the cliff on which the range ends.
 
-**Word-by-word:** यदा च (when) पाण्डवाः सर्वे (all the Pāṇḍavas) कृतास्त्राः (accomplished in weapons — as stored कृतास्राः) कृतनिश्चयाः (of firm resolve) · ततः (then) द्रोणः अब्रवीत् (Droṇa spoke) भूयः (again) वेतनार्थम् (for the fee's sake) इदम् वचः (this word)
+**Word-by-word:** यदा (indecl. — when) · च (indecl. — and) · पाण्डवाः (nom. pl. m. — Pāṇḍavas) · सर्वे (nom. pl. m. — all) · कृतास्त्राः (printed कृतास्राः; nom. pl. m. — accomplished in weapons: कृत + अस्त्र) · कृतनिश्चयाः (nom. pl. m. — firm in resolve: कृत + निश्चय) · ततः (indecl. — then) · द्रोणः (printed द्रोणोऽब्रवीद्भूयो; nom. sg. m. — Droṇa) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · भूयः (indecl. — again) · वेतनार्थम् (acc. sg. m. — concerning the fee: वेतन + अर्थ) · इदम् (printed वेतनार्थमिदं; acc. sg. n. — this) · वचः (acc. sg. n. — word)
 
 **Imagery, sound & craft:** the fee is grammar of debt — a thing "held in the heart" (hṛdi dhāryate), payable in the future tense; teaching itself becomes a promissory note.
 **The human moment:** children swear away a future they cannot see, to the one adult in the room with a grudge.

@@ -20,7 +20,7 @@ Vaiśampāyana said: approaching Drupada, the valiant son of Bharadvāja address
 
 **What happens:** Vaiśaṃpāyana said: approaching Drupada, Bharadvāja's valiant son addresses king — know me here as your friend
 
-**Word-by-word:** ततो द्वुपदमासाद्य भारद्धाजः प्रतापवान् (Vaiśaṃpāyana said: Approaching Drupada) · अब्रवीत्पार्थिवं राजन्सखायं विन्द्धि मामिह (the valiant son of Bharadvāja addressed the king: “O monarch, know me here as your friend.)
+**Word-by-word:** ततः (indecl. — then) · द्रुपदम् (printed द्वुपदम्; acc. sg. m. — Drupada) · आसाद्य (gerund of आ + √सद् — approaching) · भारद्वाजः (printed भारद्धाजः; nom. sg. m. — son of Bharadvāja) · प्रतापवान् (nom. sg. m. — valiant) · अब्रवीत् (printed अब्रवीत्; imperfect 3 sg. of √ब्रू — addressed) · पार्थिवम् (acc. sg. m. — king) · राजन् (voc. sg. m. — O monarch) · सखायम् (acc. sg. m. — friend) · विद्धि (printed विन्द्धि; imper. 2 sg. of √विद् — know) · माम् (acc. sg. of अस्मद् — me) · इह (indecl. — here)
 
 > ततो द्वुपदमासाद्य भारद्धाजः प्रतापवान्। अब्रवीत्पार्थिवं राजन्सखायं विन्द्धि मामिह ॥ १ ॥
 
@@ -28,7 +28,7 @@ Vaiśampāyana said: approaching Drupada, the valiant son of Bharadvāja address
 
 **What happens:** addressed thus affectionately by former friend, Pāñcāla king cannot endure his words
 
-**Word-by-word:** इत्येवमुक्तः सख्या स प्रीतिपूर्वं जनेश्वरः (Addressed thus in affection by his former friend, the son of Bharadvāja) · भारद्धाजेन पाञ्चाल्यो नामृष्यत वचोऽस्य तत् (that lord of men, the Pāñcāla king, could not endure those words of his.)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततो द्वुपदमासाद्य भारद्धाजः प्रतापवान्। अब्रवीत्पार्थिवं राजन्सखायं विन्द्धि मामिह ॥ १ ॥
 
@@ -36,7 +36,7 @@ Vaiśampāyana said: approaching Drupada, the valiant son of Bharadvāja address
 
 **What happens:** brows knitted wrath/indignation, eyes reddened anger, sovereignty pride intoxicated — speaks thus to Droṇa
 
-**Word-by-word:** स क्रोधामर्षजिह्यभ्रूः कषायीकृतलोचनः (With brows knitted in wrath and indignation, his eyes reddened with anger) · ऐश्वर्यमदसंपन्नो द्रोणं राजाऽब्रवीदिदम् (and intoxicated by the pride of sovereignty, the king spoke thus to Droṇa:)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Pritipūrvam (2, affection-first) — the address remembered as warmth, instantly unendured by the crowned ear; kroda-amarṣa-jihma-bhrū (3, wrath-indignation-curved brows) — the face itself performing refusal before doctrine begins.
 
@@ -54,7 +54,7 @@ Drupada said: unformed is this intellect of yours, scarcely proper, that you add
 
 **What happens:** Drupada said: unformed intellect yours, Brahmin, scarcely proper — presumptuously address me saying friend I am your, O twice-born
 
-**Word-by-word:** अकृतेयं तव प्रज्ञा ब्रह्मन्नातिसमञ्जसा (Drupada said: “Unformed is this intellect of yours, O Brahmin) · यन्मां ब्रवीषि प्रसभं सखा तेऽहमिति द्विज (and scarcely proper, that you address me so presumptuously, saying ‘I am your friend,’ O twice-born.)
+**Word-by-word:** अकृता (printed अकृतेयं; nom. sg. f. — unformed) · इयम् (nom. sg. f. of इदम् — this) · तव (gen. sg. of त्वद् — your) · प्रज्ञा (nom. sg. f. — intellect) · ब्रह्मन् (voc. sg. m. — O Brahmin) · न (indecl. — not) · अतिसमञ्जसा (nom. sg. f. — very proper: अति + समञ्जसा) · यत् (indecl. — that) · माम् (acc. sg. of अस्मद् — me) · ब्रवीषि (pres. 2 sg. of √ब्रू — you address) · प्रसभम् (indecl. — presumptuously) · सखा (nom. sg. m. — friend) · ते (gen. sg. of त्वद् — your) · अहम् (nom. sg. of अस्मद् — I) · इति (indecl. — saying) · द्विज (voc. sg. m. — O twice-born)
 
 > अकृतेयं तव प्रज्ञा ब्रह्मन्नातिसमञ्जसा। यन्मां ब्रवीषि प्रसभं सखा तेऽहमिति द्विज ॥ ४ ॥
 
@@ -62,7 +62,7 @@ Drupada said: unformed is this intellect of yours, scarcely proper, that you add
 
 **What happens:** never exalted kings form friendship with men of your sort, O dull-witted — splendor bereft, wealth fallen from
 
-**Word-by-word:** न हि राज्ञामुदीर्णानामेवंभूतैनरैः क्वचित् (Never indeed do exalted kings form friendship with men of your sort) · सख्यं भवति मन्दात्मञ्श्रिया हीनैर्धनच्युतैः (O dull-witted one—men bereft of splendor and fallen from wealth.)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > अकृतेयं तव प्रज्ञा ब्रह्मन्नातिसमञ्जसा। यन्मां ब्रवीषि प्रसभं सखा तेऽहमिति द्विज ॥ ४ ॥
 
@@ -70,7 +70,7 @@ Drupada said: unformed is this intellect of yours, scarcely proper, that you add
 
 **What happens:** friendships even worn out by time for time-worn one; mine with you former — mutual utility bound by
 
-**Word-by-word:** सौहदान्यपि जीर्यन्ते कालेन परिजीर्यतः (Even friendships grow worn out by time for one who wears away) · सौहदं मे त्वया ह्यासीत्पूर्व सामर्थ्यबन्धनम् (my friendship with you in former days was bound by mutual utility.)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > अकृतेयं तव प्रज्ञा ब्रह्मन्नातिसमञ्जसा। यन्मां ब्रवीषि प्रसभं सखा तेऽहमिति द्विज ॥ ४ ॥
 
@@ -78,7 +78,7 @@ Drupada said: unformed is this intellect of yours, scarcely proper, that you add
 
 **What happens:** ageless friendship abides in no one's heart in world; desire destroys it, anger tears away else
 
-**Word-by-word:** न सख्यमजरं लोके हदि तिष्ठति कस्यचित् (No ageless friendship abides in anyone’s heart in this world) · कामश्चैतन्नाशयति क्रोधो वैनं रहत्युत (desire destroys it, or else anger tears it away.)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Akṛtā prajñā (4, unmade intellect) — insult as diagnosis of cognition; jīrṇa (6, worn-out) — friendship as cloth ageing on a body (kalena parijīryataḥ, time-worn one).
 
@@ -96,7 +96,7 @@ Do not thus cling to a worn-out friendship — cast it aside; my friendship with
 
 **What happens:** worn-out friendship thus cling not — cast aside; mine with you, best twice-born — purpose-grounded was
 
-**Word-by-word:** मैवं जीर्णमुपास्स्व त्वं सख्यं भवदुपाधिकृत् (Do not thus cling to a worn-out friendship—cast it aside; my friendship with you) · आसीत्सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम् (O best of twice-born, was grounded in purpose.)
+**Word-by-word:** मा (indecl. — do not) · एवम् (indecl. — thus) · जीर्णम् (acc. sg. n. — worn-out) · उपास्स्व (imper. 2 sg. mid. of उप + √आस् — cling to) · त्वम् (nom. sg. of त्वद् — you) · सख्यम् (acc. sg. n. — friendship) · भवदुपाधिकृत् (nom. sg. n. — made with your position as condition: भवद् + उपाधि + कृत्) · आसीत् (imperfect 3 sg. of √अस् — was) · सख्यम् (nom. sg. n. — friendship) · द्विजश्रेष्ठ (voc. sg. m. — O best of twice-born: द्विज + श्रेष्ठ) · त्वया (instr. sg. of त्वद् — with you) · मे (gen. sg. of अस्मद् — my) · अर्थनिबन्धनम् (nom. sg. n. — grounded in purpose: अर्थ + निबन्धन)
 
 > मैवं जीर्णमुपास्स्व त्वं सख्यं भवदुपाधिकृत्। आसीत्सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम् ॥ ८ ॥
 
@@ -104,7 +104,7 @@ Do not thus cling to a worn-out friendship — cast it aside; my friendship with
 
 **What happens:** wealthy man's no friend pauper, scholar's unlearned, hero's coward; former friendship why desire then
 
-**Word-by-word:** न दरिद्रो वसुमतो नाविद्धान्विदुषः सखा (A pauper is no friend to a wealthy man, nor an unlearned man to a scholar) · न शूरस्य सखा क्लीबः सखिपूर्व किमिष्यते (nor a coward to a hero; why then do you desire a former friendship?)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > मैवं जीर्णमुपास्स्व त्वं सख्यं भवदुपाधिकृत्। आसीत्सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम् ॥ ८ ॥
 
@@ -112,7 +112,7 @@ Do not thus cling to a worn-out friendship — cast it aside; my friendship with
 
 **What happens:** only equal-wealth pair, equal-learning pair — marriage and friendship between them; thriving/destitute between never
 
-**Word-by-word:** ययोरेव समं वित्तं ययोरेव समं श्रुतम् · तयोर्विवाहः सख्यं च न तु पुष्टविपुष्टयोः (Only between those whose wealth is equal and whose learning is equal can marriage and friendship exist— never between the thriving and the destitute.)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > मैवं जीर्णमुपास्स्व त्वं सख्यं भवदुपाधिकृत्। आसीत्सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम् ॥ ८ ॥
 
@@ -120,7 +120,7 @@ Do not thus cling to a worn-out friendship — cast it aside; my friendship with
 
 **What happens:** Veda-versed one's no friend unversed, chariot-warrior's foot-soldier, monarch's non-king; former friendship why desire
 
-**Word-by-word:** नाश्रोत्रियः श्रोत्रियस्य नारथी रथिनः सखा (One unversed in the Veda is no friend to a Vedic scholar, nor a foot-soldier to a chariot-warrior) · नाराजा पार्थिवस्यापि सखिपूर्वं किमिष्यते (nor a non-king to a monarch; why then do you desire a former friendship?)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Samam vittam samam śrutam (10, equal wealth, equal learning) — friendship's matter defined as sameness twice stated; sakhya-pūrvam kim iṣyate (9, 11, why is a former friendship desired?) — refrain like a courtroom gate slammed twice.
 
@@ -138,7 +138,7 @@ Vaiśampāyana said: spoken to thus, the valiant Bharadvāja-son reflected for a
 
 **What happens:** Vaiśampāyana said: Drupada thus spoken to, valiant Bharadvāja-son reflects moment, indignation righteous overwhelmed
 
-**Word-by-word:** मुहूर्त चिन्तयित्वा तु मन्युनाऽभिपरिप्युतः (Vaiśaṃpāyana said: Spoken to thus by Drupada, the valiant son of Bharadvāja reflected for a moment, overwhelmed with righteous indignation.)
+**Word-by-word:** मुहूर्तम् (printed मुहूर्त; acc. sg. m. — for a moment) · चिन्तयित्वा (gerund of √चिन्त् — having reflected) · तु (indecl. — indeed) · मन्युना (instr. sg. m. — with indignation) · अभिपरिप्युतः (printed अभिपरिप्युतः; nom. sg. m. — overwhelmed)
 
 > मुहूर्त चिन्तयित्वा तु मन्युनाऽभिपरिप्युतः ॥ १२ ॥
 
@@ -146,7 +146,7 @@ Vaiśampāyana said: spoken to thus, the valiant Bharadvāja-son reflected for a
 
 **What happens:** firmly resolved mind in regarding Pāñcāla king, keen-minded illustrious sage pupils with and son with accompanied
 
-**Word-by-word:** स विनिश्चित्य मनसा पाञ्चाल्यं प्रतिबुद्धिमान् (Having firmly resolved in his mind regarding the Pāñcāla king, that keen-minded) · शिष्यैः परिवृतः श्रीमान्पुत्रेण सहितस्तथा (illustrious sage, accompanied by his pupils and his son,)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > मुहूर्त चिन्तयित्वा तु मन्युनाऽभिपरिप्युतः ॥ १२ ॥
 
@@ -154,7 +154,7 @@ Vaiśampāyana said: spoken to thus, the valiant Bharadvāja-son reflected for a
 
 **What happens:** journeyed elephant-named city Kurus' foremost of, soon fulfill would which vow having sworn
 
-**Word-by-word:** जगाम कुरुमुख्यानां नागरं नागसाह्लयम् (journeyed to the city of the foremost Kurus) · तां प्रतिज्ञां प्रतिज्ञाय यां कर्ता नचिरादिव (named after the elephant (Hastināpura), having sworn that vow which he would fulfill before long.)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > मुहूर्त चिन्तयित्वा तु मन्युनाऽभिपरिप्युतः ॥ १२ ॥
 
@@ -162,7 +162,7 @@ Vaiśampāyana said: spoken to thus, the valiant Bharadvāja-son reflected for a
 
 **What happens:** Nāgapura arriving, twice-born foremost, Bharadvāja son — house Gautama's in — incognito dwelt there
 
-**Word-by-word:** स नागपुरमागम्य गौतमस्य निवेशने (Arriving at Nāgapura, the foremost of twice-born) · भारद्धाजोऽवसत्तत्र प्रच्छन्नं द्विजसत्तमः (the son of Bharadvāja, dwelt there incognito in the house of Gautama (Kṛpa).)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Muhūrtam (12, a moment) — reflection measured as battle pause; pratijñā (14, vow sworn before journey) — rage converted projectile; pracchannam (15, incognito) — the insulted guest hiding in the very city that will employ him.
 
@@ -180,7 +180,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **What happens:** then his son, mighty, Pārthas instructed weapons right after Kṛpa; people did not know him who
 
-**Word-by-word:** ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः (Then his son (Aśvatthāman), the mighty one) · अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः (instructed the Pārthas in weapons right after Kṛpa, and the people did not recognize who he was.)
+**Word-by-word:** ततः (indecl. — then) · अस्य (gen. sg. m. of इदम् — his) · तनुजः (nom. sg. m. — son) · पार्थान् (acc. pl. m. — the Pārthas) · कृपस्य (gen. sg. m. — of Kṛpa) · अनन्तरम् (indecl. — right after) · प्रभुः (nom. sg. m. — mighty one) · अस्त्राणि (acc. pl. n. — weapons) · शिक्षयामास (periphrastic perfect causative of √शिक्ष् — instructed) · न (indecl. — not) · अबुध्यन्त (printed नाबुध्यन्त; imperfect 3 pl. mid. of √बुध् — recognized) · च (indecl. — and) · तम् (acc. sg. m. of तद् — him) · जनाः (nom. pl. m. — people)
 
 > ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः। अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः ॥ १६ ॥
 
@@ -188,7 +188,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **What happens:** thus for some time dwelt identity concealed with; meanwhile princes forth came together Gajasāhvaya from
 
-**Word-by-word:** एवं स तत्र गूढात्मा कंचित्कालमुवास ह (Thus he dwelt there for some time with his identity concealed. Meanwhile) · कुमारास्त्वथ निष्क्रम्य समेता गजसाह्वयात् (the young princes came forth together from Gajasāhvaya (Hastināpura).)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः। अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः ॥ १६ ॥
 
@@ -196,7 +196,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **What happens:** joyfully ball wooden with playing, roamed youths heroic there; together playing as they, well into ring signet fell
 
-**Word-by-word:** क्रीडन्तो वीटया तत्र वीराः पर्यचरन्मुदा (Playing joyfully with a wooden ball ( vīṭā ), those heroic youths roamed about there) · तेषां संक्रीडमानानामुदपानेऽङ्गुलीयकम् (and as they played together, a signet ring fell into a well—)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः। अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः ॥ १६ ॥
 
@@ -204,7 +204,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **What happens:** Dharma-son's ring — same well into ball fell also, pit-water deep by concealed, sky in star-form like
 
-**Word-by-word:** पपात धर्मपुत्रस्य वीटा तत्रैव चापतत् (the ring of the son of Dharma (Yudhiṣṭhira)) · गर्ताम्बुना प्रतिच्छन्नं तारारूपमिवाम्बरे (and the ball ( vīṭā ) fell into that very same well, concealed by the deep water of the pit like a star’s form in the sky.)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततोऽस्य तनुजः पार्थान्कृपस्यानन्तरं प्रभुः। अस्त्राणि शिक्षयामास नाबुध्यन्त च तं जनाः ॥ १६ ॥
 
@@ -212,7 +212,7 @@ Then his son, the mighty one, instructed the Pārthas in weapons right after K�
 
 **What happens:** this seeing, princes well around crowded eagerly; ball retrieve to strove earnestly then, means recover no devised they
 
-**Word-by-word:** दृष्ट्रा चैते कुमाराश्च तं यत्नात्पर्यवारयन् · ततस्ते यत्नमातिष्ठन्वीटामुद्धर्तुमादृताः · न च ते प्रत्यपद्यन्त कर्म वीटोपलब्धये (Seeing this, those princes crowded eagerly around the well. Then they strove earnestly to retrieve the ball, yet they could devise no means to recover it.)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Pracchannam (15, 17) doubled — father incognito, son unrecognized (16): concealment as the household's interim constitution; tārā-rūpam iva ambare (19, star-form as in sky) — the lost ball already mythic, unreachable in deep water.
 

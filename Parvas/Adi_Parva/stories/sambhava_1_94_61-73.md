@@ -22,7 +22,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** Kaṇva acquits her: union with a man is no violation of dharma; no cause for fear — grieve not, what you have done is well done.
 
-**Word-by-word:** *puṃsā saha samāyogaḥ* (union with a man) · *na saḥ dharma-upaghātakaḥ* (that is no dharma-violator) · *na bhayaṃ vidyate bhadre* (no fear exists, O gracious) · *mā śucaḥ su-kṛtaṃ kṛtam* (grieve not; well done is done)
+**Word-by-word:** पुंसा (instr. sg. m. of पुंस् — with a man) · सह (indecl. — together) · समायोगः (nom. sg. m. — union: सम् + आयोग) · न (indecl. — not) · सः (nom. sg. m. of तद् — that) · धर्मोपघातकः (printed धर्मोंपघातकः, read धर्मोपघातकः; nom. sg. m. — violator of dharma: धर्म + उपघातक) · न (indecl. — not) · भयम् (nom. sg. n. — fear) · विद्यते (pres. 3 sg. middle of √विद् — exists) · भद्रे (voc. sg. f. — O gracious one) · मा (indecl. — do not) · शुचः (imper. 2 sg. of √शुच् — grieve) · सुकृतम् (nom. sg. n. — well done: सु + कृत) · कृतम् (pp. nom. sg. n. of √कृ — done)
 
 **Imagery, sound & craft:** Acquittal delivered as blessing: ‘well done is done’ — the father's verdict lands like a relieved breath.
 
@@ -38,7 +38,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** For a Kṣatriya the gāndharva marriage is declared the highest: a desiring woman's union with a desiring man, even mantra-less, is best.
 
-**Word-by-word:** *kṣatriyasya tu gāndharvaḥ vivāhaḥ śreṣṭhaḥ ucyate* (for a Kṣatriya, gāndharva marriage is declared highest) · *sakāmāyāḥ sa-kāmena* (of a desiring woman with a desiring man) · *nir-mantraḥ śreṣṭhaḥ ucyate* (mantra-less is declared best)
+**Word-by-word:** क्षत्रियस्य (gen. sg. m. — of a Kṣatriya) · तु (indecl. — but) · गान्धर्वः (nom. sg. m. — Gāndharva) · विवाहः (nom. sg. m. — marriage) · श्रेष्ठः (nom. sg. m. — highest) · उच्यते (pres. 3 sg. passive of √वच् — is called) · सकामायाः (printed सकामायाः; gen. sg. f. — of a desiring woman: स + काम) · सकामेन (instr. sg. m. — with a desiring man) · निर्मन्त्रः (nom. sg. m. — without mantras: निर् + मन्त्र) · श्रेष्ठः (nom. sg. m. — highest) · उच्यते (pres. 3 sg. passive of √वच् — is declared)
 
 **Imagery, sound & craft:** The gāndharva definition smiles: mutual desire, no mantras needed — love-theology in one couplet.
 
@@ -54,7 +54,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** How much more when ritually performed! You shall obtain noble progeny; righteous-souled and great-souled is Duṣyanta, foremost of men.
 
-**Word-by-word:** *kiṃ punaḥ vidhivat kṛtvā* (how much more when ritually done) · *su-prajastvam avāpsyasi* (you shall obtain noble progeny) · *dharmātmā ca mahātmā ca duṣyantaḥ puruṣa-uttamaḥ* (righteous-souled and great-souled is Duṣyanta, foremost of men)
+**Word-by-word:** किम् (indecl. — what) · पुनः (indecl. — moreover) · विधिवत् (indecl. — according to rite) · कृत्वा (gerund of √कृ — having done) · सुप्रजस्त्वम् (printed सुप्रजस्त्वम्; acc. sg. n. — good progeny: सु + प्रजस् + त्व) · अवाप्स्यसि (fut. 2 sg. of आ + √आप् — you shall obtain) · धर्मात्मा (nom. sg. m. — righteous-souled: धर्म + आत्मन्) · च (indecl. — and) · महात्मा (nom. sg. m. — great-souled: महा + आत्मन्) · च (indecl. — and) · दुष्यन्तः (nom. sg. m. — Duṣyanta) · पुरुषोत्तमः (nom. sg. m. — foremost of men: पुरुष + उत्तम)
 
 **Imagery, sound & craft:** ‘How much more’ — ritual adds weight to inclination; the son-to-come crowns the argument.
 
@@ -72,7 +72,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** That husband came to you, O Śakuntalā, devoted as you are to him; a great-souled son of mighty renown shall be born to you in the world.
 
-**Word-by-word:** *abhyāgacchat patiḥ yaḥ tvāṃ bhajamānāṃ śakuntale* (the husband who came to you devoted) · *mahātmā janitā loke* (a great-souled one shall be born in the world) · *putraḥ tava mahā-yaśāḥ* (your son, mighty-renowned)
+**Word-by-word:** अभ्यागच्छत् (printed अभ्यागच्छत्; imperf. 3 sg. of अभि + आ + √गम् — came to) · पतिः (nom. sg. m. — husband) · यः (printed यस, read यः; nom. sg. m. of यद् — who) · त्वाम् (printed त्वां, read त्वाम्; acc. sg. of त्वद् — you) · भजमानाम् (pres. part. acc. sg. f. middle of √भज् — devoted) · शकुन्तले (voc. sg. f. — O Śakuntalā) · महात्मा (nom. sg. m. — great-souled one) · जनिता (nom. sg. m. of जनितृ — begetter) · लोके (loc. sg. m. — in the world) · पुत्रः (nom. sg. m. — son) · तव (gen. sg. of त्वद् — your) · महायशाः (nom. sg. m. — of great fame: महा + यशस्)
 
 **Imagery, sound & craft:** Devotion mirrored: he came to her devoted; the prophecy's son mirrors both.
 
@@ -88,7 +88,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** And he shall enjoy this entire earth up to the ocean's rim; and when that sovereign marches against his foes, his chariot-wheel
 
-**Word-by-word:** *saḥ ca sarvāṃ samudra-antāṃ kṛtsnāṃ bhokṣyati medinīm* (he shall enjoy the whole ocean-rimmed earth) · *param ca abhiprayātasya cakraṃ tasya mahātmanaḥ* (and of that great-souled one marching forth, the wheel)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · च (indecl. — and) · सर्वाम् (acc. sg. f. — whole) · समुद्रान्ताम् (acc. sg. f. — ocean-rimmed: समुद्र + अन्त) · कृत्स्नाम् (printed कृत्त्रां, read कृत्स्नाम्; acc. sg. f. — entire) · भोक्ष्यति (fut. 3 sg. of √भुज् — will enjoy) · मेदिनीम् (acc. sg. f. — earth) · परम् (indecl. — moreover) · च (indecl. — and) · अभिप्रयातस्य (printed अभिप्रयातस्य; gen. sg. m. — of him marching forth: अभि + प्र + √या) · चक्रम् (nom. sg. n. — wheel) · तस्य (gen. sg. m. of तद् — of him) · महात्मनः (gen. sg. m. — of the great-souled)
 
 **Imagery, sound & craft:** Ocean-rimmed earth as inheritance; the marching wheel begins its verse unfinished, rolling into the next.
 
@@ -104,7 +104,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** shall roll forever unobstructed, for he will be a universal emperor! I am indeed already pleased with him for your sake, O radiant beauty.
 
-**Word-by-word:** *bhaviṣyati apratihataṃ satataṃ cakra-vartinaḥ* (shall be ever unobstructed, of the wheel-roller/emperor) · *prasannaḥ eva tasya ahaṃ tvat-kṛte vara-varṇini* (I am indeed pleased with him for your sake, O fair-complexioned)
+**Word-by-word:** भविष्यति (fut. 3 sg. of √भू — will be) · अप्रतिहतम् (nom. sg. n. — unobstructed: अ + प्रतिहत) · सततम् (indecl. — always) · चक्रवर्तिनः (gen. sg. m. — of the wheel-roller/emperor: चक्र + वर्तिन्) · प्रसन्नः (pp. nom. sg. m. of प्र + √सद् — pleased) · एव (indecl. — indeed) · तस्य (gen. sg. m. of तद् — with him) · अहम् (nom. sg. of अस्मद् — I) · त्वत्कृते (indecl. — for your sake: त्वत् + कृते) · वरवर्णिनि (voc. sg. f. — O fair-complexioned one: वर + वर्णिनी)
 
 **Imagery, sound & craft:** ‘Ever unobstructed’ — the emperor's wheel as fate's straight line; pleasure transferred to the father-in-law-to-be.
 
@@ -122,7 +122,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** Many of your seasons have passed in vain, O radiant-smiled maiden; now this has become fruitful, no sin in you, O sinless — choose a boon from me for his sake, whatever you desire!
 
-**Word-by-word:** *ṛtavaḥ bahavaḥ te vai gatāḥ vyarthāḥ śuci-smite* (many seasons of yours gone vain, O radiant-smiled) · *sārthakaṃ sāprataṃ hi etat* (now this is fruitful) · *na ca pāpmā asti te anaghe* (no sin is yours, O sinless) · *gṛhāṇa ca varaṃ mattaḥ tat-kṛte yat abhīpsitam* (take a boon from me for his sake, what is desired)
+**Word-by-word:** ऋतवः (printed ऋतवो, read ऋतवः; nom. pl. m. — seasons) · बहवः (nom. pl. m. — many) · ते (gen. sg. of त्वद् — of yours) · वै (indecl. — indeed) · गताः (pp. nom. pl. m. of √गम् — gone) · व्यर्थाः (nom. pl. m. — in vain) · शुचिस्मिते (voc. sg. f. — O radiant-smiled one: शुचि + स्मित) · सार्थकम् (nom. sg. n. — fruitful: स + अर्थक) · सांप्रतम् (printed साप्रतं, read सांप्रतम्; indecl. — now) · हि (indecl. — for) · एतत् (nom. sg. n. of एतद् — this) · न (indecl. — not) · च (indecl. — and) · पाप्मा (nom. sg. m. of पाप्मन् — sin) · अस्ति (pres. 3 sg. of √अस् — is) · ते (gen. sg. of त्वद् — of you) · अनघे (voc. sg. f. — O sinless one: अ + अनघ) · गृहाण (imper. 2 sg. of √ग्रह् — take) · च (indecl. — and) · वरम् (acc. sg. m. — boon) · मत्तः (abl. sg. of अस्मद् — from me) · तत्कृते (indecl. — for his sake: तत् + कृते) · यत् (nom. sg. n. of यद् — whatever) · अभीप्सितम् (pp. nom. sg. n. of अभि + √आप् — desired)
 
 **Imagery, sound & craft:** Seasons wasted, now fruitful: time itself redeemed by the marriage; the boon-market opens.
 
@@ -138,7 +138,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** Śakuntalā said: this foremost of men, Duṣyanta, chosen by me as husband and beheld as husband in the gods' presence — show grace to him and his ministers.
 
-**Word-by-word:** *mayā patiḥ vṛtaḥ yaḥ asau duṣyantaḥ puruṣa-uttamaḥ* (chosen by me as husband, that Duṣyanta, foremost of men) · *mama ca eva patiḥ dṛṣṭaḥ devatānāṃ samakṣataḥ* (beheld as my husband in the gods' presence) · *tasmai sa-sacivāya tvaṃ prasādaṃ kartum arhasi* (to him with ministers you ought to show grace)
+**Word-by-word:** मया (instr. sg. of अस्मद् — by me) · पतिः (nom. sg. m. — husband) · वृतः (pp. nom. sg. m. of √वृ — chosen) · यः (nom. sg. m. of यद् — who) · असौ (nom. sg. m. of असौ — that one) · दुष्यन्तः (nom. sg. m. — Duṣyanta) · पुरुषोत्तमः (nom. sg. m. — foremost of men) · मम (gen. sg. of अस्मद् — my) · च (indecl. — and) · एव (indecl. — indeed) · पतिः (nom. sg. m. — husband) · दृष्टः (pp. nom. sg. m. of √दृश् — beheld) · देवतानाम् (gen. pl. f. — of the gods) · समक्षतः (abl. sg. m. — in presence: सम् + अक्ष) · तस्मै (dat. sg. m. of तद् — to him) · ससचिवाय (dat. sg. m. — together with his ministers: स + सचिव) · त्वम् (nom. sg. of त्वद् — you) · प्रसादम् (acc. sg. m. — grace) · कर्तुम् (infinitive of √कृ — to show) · अर्हसि (printed हसि in कर्तुम्हसि, read अर्हसि; pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** Witnessed by the gods — the private union retroactively publicized; grace requested for king and ministry alike.
 
@@ -154,7 +154,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** Vaiśampāyana said: having spoken thus and reflected deeply in her noble mind, she chose steadfastness in dharma and unshakable security in kingship
 
-**Word-by-word:** *iti evam uktvā manasā praṇidhāya manasvinī* (thus having spoken, reflecting in mind, the noble) · *tataḥ dharmiṣṭhatāṃ vavre* (then chose steadfastness-in-dharma) · *rājye ca asphalanaṃ tathā* (and unstumbling in kingship)
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · मनसा (instr. sg. n. of मनस् — in mind) · प्रणिधाय (gerund of प्र + नि + √धा — reflecting) · मनस्विनी (nom. sg. f. — noble lady) · ततः (indecl. — then) · धर्मिष्ठताम् (acc. sg. f. — steadfastness in dharma) · वव्रे (printed वन्ने, read वव्रे; perf. 3 sg. middle of √वृ — chose) · राज्ये (loc. sg. n. — in kingship) · च (indecl. — and) · अस्खलनम् (printed चास्खलनं, read च अस्खलनम्; acc. sg. n. — unstumbling: अ + स्खलन) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** A boon chosen in the mind before the mouth: steadfastness and unstumbling — virtues, not wealth.
 
@@ -170,7 +170,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** for the Pauravas — Śakuntalā, desiring Duṣyanta's welfare. 'So be it!' said Kaṇva, best of dharma-upholders, to her.
 
-**Word-by-word:** *śakuntalā pauravāṇāṃ duṣyanta-hita-kāmyayā* (Śakuntalā desiring the Pauravas', Duṣyanta's welfare) · *evam astu iti tāṃ prāha* ('so be it' — to her he said) · *kaṇvaḥ dharma-bhṛtāṃ varaḥ* (Kaṇva, best of dharma-bearers)
+**Word-by-word:** शकुन्तला (nom. sg. f. — Śakuntalā) · पौरवाणाम् (gen. pl. m. — of the Pauravas) · दुष्यन्तहितकाम्यया (instr. sg. f. — from desire for Duṣyanta's welfare: दुष्यन्त + हित + काम्या) · एवम् (indecl. — thus) · अस्तु (imper. 3 sg. of √अस् — let it be) · इति (indecl. — thus) · ताम् (acc. sg. f. of तद् — to her) · प्राह (perf. 3 sg. of √ब्रू — said) · कण्वः (nom. sg. m. — Kaṇva) · धर्मभृताम् (printed धर्मभूतां, read धर्मभृताम्; gen. pl. m. — of dharma-bearers: धर्म + भृत्) · वरः (nom. sg. m. — best)
 
 **Imagery, sound & craft:** ‘So be it’ (evam astu): the minimal word of blessing, the whole prophecy's seal.
 
@@ -188,7 +188,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** And with both hands he gently touched his daughter, resembling Śrī incarnate.
 
-**Word-by-word:** *pasparśa ca api pāṇibhyāṃ* (and touched with both hands) · *sutāṃ śrīm iva rūpiṇīm* (his daughter, Śrī-resembling-formed)
+**Word-by-word:** पस्पर्श (perf. 3 sg. of √स्पृश् — touched) · च (indecl. — and) · अपि (indecl. — also) · पाणिभ्याम् (instr. du. m. — with both hands) · सुताम् (acc. sg. f. — daughter) · श्रियम् (printed श्रीम्, read श्रियम्; acc. sg. f. — Śrī/fortune) · इव (indecl. — like) · रूपिणीम् (acc. sg. f. — formed)
 
 **Imagery, sound & craft:** Two-handed touch on the Śrī-like daughter: benediction as physical contact.
 
@@ -204,7 +204,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** Kaṇva said: 'From this day onward you are the queen of great-souled Duṣyanta; faithfully uphold the conduct of devoted wives.'
 
-**Word-by-word:** *adya-prabhṛti devī tvaṃ duṣyantasya mahātmanaḥ* (from today queen of great-souled Duṣyanta) · *pati-bṛatānāṃ yā vṛttiḥ tāṃ vṛttim anupālaya* (the conduct that is devoted-wives', that conduct faithfully keep)
+**Word-by-word:** अद्यप्रभृति (indecl. — from today: अद्य + प्रभृति) · देवी (nom. sg. f. — queen/goddess) · त्वम् (nom. sg. of त्वद् — you) · दुष्यन्तस्य (gen. sg. m. — of Duṣyanta) · महात्मनः (gen. sg. m. — of the great-souled) · पतिव्रतानाम् (printed पतिब्रतानां, read पतिव्रतानाम्; gen. pl. f. — of devoted wives: पति + व्रत) · या (nom. sg. f. of यद् — which) · वृत्तिः (nom. sg. f. — conduct) · ताम् (acc. sg. f. of तद् — that) · वृत्तिम् (acc. sg. f. — conduct) · अनुपालय (imper. 2 sg. of अनु + √पाल् — keep faithfully)
 
 **Imagery, sound & craft:** Queenship conferred by speech: ‘from today’ — coronation by formula.
 
@@ -220,7 +220,7 @@ Kaṇva acquits her: union with a man is no violation of dharma; there is no cau
 
 **What happens:** Vaiśampāyana said: having spoken thus, that righteous-souled sage touched her for her purification; at the very touch of her body she attained supreme joy.
 
-**Word-by-word:** *iti evam uktvā dharmātmā tāṃ viśuddhy-artham aspṛśat* (thus having spoken, the righteous touched her for purification) · *spṛṣṭa-mātre śarīre tu* (at the body's mere touch) · *paraṃ harṣam avāpa sā* (she attained supreme joy)
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · धर्मात्मा (nom. sg. m. — righteous-souled: धर्म + आत्मन्) · ताम् (acc. sg. f. of तद् — her) · विशुद्ध्यर्थम् (printed विशु्द्भार्थम, read विशुद्ध्यर्थम्; acc. sg. m. — for purification: विशुद्धि + अर्थ) · अस्पृशत् (imperf. 3 sg. of √स्पृश् — touched) · स्पृष्टमात्रे (loc. sg. n. — at the mere touch: स्पृष्ट + मात्र) · शरीरे (loc. sg. n. — body) · तु (indecl. — but) · परम् (acc. sg. m. — supreme) · हर्षम् (acc. sg. m. — joy) · अवाप (perf. 3 sg. of आ + √आप् — attained) · सा (nom. sg. f. of तद् — she)
 
 **Imagery, sound & craft:** Purifying touch, supreme joy at mere contact: grace transmitted phenomenally.
 

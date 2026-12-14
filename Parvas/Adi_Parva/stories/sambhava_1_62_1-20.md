@@ -22,7 +22,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** Janamejaya acknowledges the brief telling of the Mahābhārata.
 
-**Word-by-word:** *samāsena* (in brief) · *ākhyānam* (narrative) · *kurūṇāṃ caritam mahat* (the great chronicle of the Kurus).
+**Word-by-word:** कथितम् (nom. sg. n. — told) · वै (indecl. — indeed) · समासेन (instr. sg. m. — in brief) · त्वया (instr. sg. — by you) · सर्वम् (nom. sg. n. — all) · द्विजोत्तम (voc. sg. m. — best of the twice-born: द्विज + उत्तम) · महाभारतम् (nom. sg. n. — the Mahābhārata) · आख्यानम् (nom. sg. n. — narrative) · कुरूणाम् (gen. pl. m. — of the Kurus) · चरितम् (nom. sg. n. — history) · महत् (nom. sg. n. — great)
 
 **Imagery, sound & craft:** The frame king is the epic's first listener, and his politeness sets the tone of the whole recitation.
 
@@ -36,7 +36,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** He asks for the story of wondrous import in full detail.
 
-**Word-by-word:** *anagha* (sinless) · *citrārthām* (of wondrous import) · *vistara-śravaṇe* (in hearing at length) · *kautūhalam atīva* (intense eagerness).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Wondrous import" (*citrārtha*) promises meaning, not just events.
 
@@ -62,7 +62,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** He wonders at the great cause: the Pāṇḍavas slew the unslayable and are praised.
 
-**Word-by-word:** *na tat kāraṇam alpam* (that cause was no small thing) · *avadhān sarvataḥ jaghnuḥ* (slew the unslayable on all sides) · *prasasyante ca mānavaiḥ* (and are praised by men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The paradox of heroic killing and praise is the epic's moral engine.
 
@@ -76,7 +76,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** Why did the mighty, blameless tiger-men endure the wicked's torments?
 
-**Word-by-word:** *śaktāḥ santaḥ* (though capable) · *anāgasaḥ* (blameless) · *saṃkleśān akṣāntavantaḥ* (endured the torments) · *durātmanām* (of the wicked).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The tiger-image contrasts with the patience.
 
@@ -90,7 +90,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** How did Bhīma, strong as ten thousand elephants, hold back rage?
 
-**Word-by-word:** *nāgāyuta-prāṇaḥ* (life-force of ten thousand elephants) · *bāhuśālī* (mighty-armed) · *krodham dhṛtavān* (held back anger).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Ten thousand elephants" is the epic's favorite measure of Bhīma.
 
@@ -104,7 +104,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** How did Draupadī, though capable, not burn the Dhārtarāṣṭras with her angry gaze?
 
-**Word-by-word:** *klíśyamānā durātmabhiḥ* (tormented by the wicked) · *śaktā satī* (though capable) · *krodhacakṣuṣā* (with the eye of anger).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The angry gaze that could burn: the epic gives women's power a near-magical image.
 
@@ -118,7 +118,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** How did the four brothers follow the dice-stricken one while harassed?
 
-**Word-by-word:** *vyasaninam dyūte* (afflicted in the dice game) · *anvayuḥ* (followed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Fallen into calamity" frames the dice as a disaster, not a game.
 
@@ -132,7 +132,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** How did Yudhiṣṭhira, the dharma-king, endure the utmost affliction undeservedly?
 
-**Word-by-word:** *dharmabhṛtāṃ śreṣṭhaḥ* (foremost of dharma's upholders) · *anarhaḥ* (undeserving) · *paramaṃ kleśam sāḍhavān* (endured the utmost affliction).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triple "dharma" is deliberate: the just man suffers most.
 
@@ -146,7 +146,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** How did Arjuna, with Kṛṣṇa as charioteer, alone send vast armies to the ancestors' world?
 
-**Word-by-word:** *bahulāḥ senāḥ* (vast armies) · *asyañ chanekaḥ* (shooting arrows all alone) · *pitṛlokaṃ anayat* (sent to the world of the ancestors).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "To the world of the ancestors" is a euphemism for death that keeps the epic's ritual world.
 
@@ -160,7 +160,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** He asks for everything, exactly as it happened, of the great chariot-warriors.
 
-**Word-by-word:** *yathāvṛttam* (as it happened) · *tatra tatra* (in every place) · *mahārathāḥ* (great chariot-warriors).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "As it happened" is the epic's truth-claim.
 
@@ -178,7 +178,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** Vaiśampāyana asks for patience: the sacred narrative is vast.
 
-**Word-by-word:** *kṣaṇaṃ kuru* (wait a moment) · *vipulaḥ ayam anukramaḥ* (vast is this sequence) · *puṇyākhyānasya* (of the sacred narrative) · *kṛṣṇadvaipāyaneritaḥ* (spoken by Kṛṣṇa Dvaipāyana).
+**Word-by-word:** क्षणम् (acc. sg. m. — a moment) · कुरु (imper. 2 sg. of √kṛ — make, wait) · महाराज (voc. sg. m. — O great king) · विपुलः (nom. sg. m. — vast) · अयम् (nom. sg. m. — this) · अनुक्रमः (nom. sg. m. — sequence) · पुण्याख्यानस्य (gen. sg. n. — of the holy narrative: पुण्य + आख्यान) · वक्तव्यः (nom. sg. m. gerundive of √vac — to be told) · कृष्णद्वैपायनेरितः (nom. sg. m. — uttered by Kṛṣṇadvaippāyana: कृष्णद्वैपायन + ईरित)
 
 **Imagery, sound & craft:** "Pause a moment" is a storyteller's wink at the epic's length.
 
@@ -192,7 +192,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** He will proclaim the entire doctrine of Vyāsa, revered in all worlds.
 
-**Word-by-word:** *sarvalokeṣu pūjitasya* (revered in all worlds) · *mataṃ kṛtsnam* (the entire doctrine) · *amitatejasaḥ* (of immeasurable radiance).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The honorifics stack, making the recitation an act of worship.
 
@@ -206,7 +206,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** The hundred-thousand-verse work was expounded by Satyavatī's son.
 
-**Word-by-word:** *śatasahasram ślokānām* (a hundred thousand verses) · *puṇyakarmaṇām* (of meritorious deeds) · *satyavatyātmaja* (son of Satyavatī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The number is itself a monument.
 
@@ -220,7 +220,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** The Bhārata with its sub-stories is to be heard; he will set it forth in order.
 
-**Word-by-word:** *upākhyānaiḥ saha* (with sub-narratives) · *śrāvyam* (to be heard) · *saṃkṣepeṇa* (in brief).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The epic knowingly contains other epics.
 
@@ -234,7 +234,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** The numbers: 2,000 chapters, 100 sub-parvas, 90+10 thousand verses, 18 parvas.
 
-**Word-by-word:** *dve sahasre adhyāyānām* (two thousand chapters) · *śataṃ parvaṇām* (a hundred sub-parvas) · *navatiś ca daśaiva ca ślokānāṃ sahasrāṇi* (ninety and ten thousand verses) · *aṣṭādaśabhiḥ parvaiḥ saṅgṛhītam* (gathered into eighteen parvas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A colophon inside the story: the epic counts itself.
 
@@ -248,7 +248,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** Reciters and listeners attain Brahman's abode and god-equality.
 
-**Word-by-word:** *śrāvayet* (causes to be heard) · *śṛṇuyuḥ* (listen) · *brahmaṇaḥ sthānam* (the abode of Brahman) · *devatulyatām* (equality with the gods).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The reward converts listening into ritual.
 
@@ -262,7 +262,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** Equal to the Vedas, purifying, supreme among things to be heard, praised by seers.
 
-**Word-by-word:** *vedaiḥ samitam* (equal to the Vedas) · *pavitram* (purifying) · *śrāvyāṇāṃ uttamam* (highest of things to be heard) · *pūrāṇam ṛṣisaṃstutam* (ancient chronicle praised by seers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The epic claims Vedic status for itself.
 
@@ -276,7 +276,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** In it are taught all of prosperity and desire, and the intellect poised for liberation.
 
-**Word-by-word:** *arthaś ca kāmaś ca* (prosperity and desire) · *nihilena upadekṣyate* (fully taught) · *buddhiḥ ca parinaiṣṭhikī* (and the intellect fixed on the final goal).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** It quietly adds liberation to the classic pair of aims.
 
@@ -290,7 +290,7 @@ Janamejaya, hearing the brief telling, asks Vaiśampāyana for the full story: n
 
 **What happens:** Reciting the Veda of Kṛṣṇa to noble, generous, truthful, non-skeptical men wins true fulfillment.
 
-**Word-by-word:** *akṣudrān* (not petty) · *dānaśīlān* (generous) · *satyasīlān* (truthful) · *anāstikān* (free of skepticism) · *kārṣṇaṃ vedam imam* (this Veda of Kṛṣṇa) · *arthaṃ aśnute* (attains the goal).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The audience is a moral filter: only the worthy should hear.
 

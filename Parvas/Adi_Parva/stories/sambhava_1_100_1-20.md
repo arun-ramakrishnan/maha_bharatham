@@ -20,7 +20,7 @@
 
 **What happens:** After hearing the sky-voice, by the king acceptance of Śakuntalā with her son; with 'Bharata'-naming [preceded], consecration of the son for kingship.
 
-**Word-by-word:** *ākāśa-vāṇī-śravaṇa-anantaraṃ sa-putrāyāḥ śakuntalāyāḥ rājñā aṅgīkāraḥ* (the king's acceptance of Śakuntalā with her son upon hearing the celestial voice) · *bharata iti nāma-karaṇa-pūrvakaṃ putrasya rājye abhiṣekaḥ* (naming the son Bharata and consecrating him to the kingdom).
+**Word-by-word:** आकाशवाणीश्रवणानन्तरम् (indecl./acc. sg. n. — after hearing the sky-voice: आकाश sky + वाणी voice + श्रवण hearing + अनन्तरम् after) · सपुत्रायाः (gen. sg. f. — of her with her son: स with + पुत्र son) · शकुन्तलायाः (gen. sg. f. — of Śakuntalā) · राज्ञा (instr. sg. m. of राजन् — by the king) · अङ्गीकारः (nom. sg. m. — acceptance) · भरत (nom. sg. m. — Bharata) · इति (indecl. — thus; printed भरतेति) · नामकरणपूर्वकम् (nom./acc. sg. n. — preceded by naming: नामकरण naming + पूर्वक preceded by) · पुत्रस्य (gen. sg. m. — of the son) · राज्ये (loc. sg. n. — in the kingdom) · अभिषेकः (nom. sg. m. — consecration)
 
 **Imagery, sound & craft:** The heading is a table of contents in two numbered beats: acceptance, then naming-and-consecration.
 
@@ -34,7 +34,7 @@
 
 **What happens:** Then in the mid-sky Duṣyanta a bodiless voice addressed, by ṛtvij-priests, chaplain, teachers and ministers encompassed [him].
 
-**Word-by-word:** *atha antarikṣe duṣyantaṃ vāg uvāca aśarīriṇī* (then from the mid-sky a bodiless voice addressed Duṣyanta) · *ṛtvik-purohita-ācārya-mantr ibhiś cābhi-saṃvṛtam* (surrounded by sacrificial priests, royal chaplain, preceptors, and ministers).
+**Word-by-word:** आकाशवाणीश्रवणानन्तरम् (indecl./acc. sg. n. — after hearing the sky-voice: आकाश sky + वाणी voice + श्रवण hearing + अनन्तरम् after) · सपुत्रायाः (gen. sg. f. — of her with her son: स with + पुत्र son) · शकुन्तलायाः (gen. sg. f. — of Śakuntalā) · राज्ञा (instr. sg. m. of राजन् — by the king) · अङ्गीकारः (nom. sg. m. — acceptance) · भरत (nom. sg. m. — Bharata) · इति (indecl. — thus; printed भरतेति) · नामकरणपूर्वकम् (nom./acc. sg. n. — preceded by naming: नामकरण naming + पूर्वक preceded by) · पुत्रस्य (gen. sg. m. — of the son) · राज्ये (loc. sg. n. — in the kingdom) · अभिषेकः (nom. sg. m. — consecration)
 
 **Imagery, sound & craft:** *Aśarīriṇī vāk*, bodiless speech: the witness that abstained (1.99.45) now speaks without a body to impeach.
 
@@ -48,7 +48,7 @@
 
 **What happens:** The mother [is] a brother [store print *bhrātā*, extract *bhakhrā*]; the father's son — from whom born, he himself [is he]; cherish the son, Duṣyanta's line; truth speaks Śakuntalā.
 
-**Word-by-word:** *mātā bhrātā pituḥ putro yasmāñ jātaḥ sa eva saḥ* (the mother is the bellows [store: *bhrātā*]; the son belongs to the father — he by whom begotten is that very self) · *bharasva putraṃ dauṣyantiṃ satyam āha śakuntalā* (cherish thy son, the scion of Duṣyanta; Śakuntalā has spoken the truth).
+**Word-by-word:** आकाशवाणीश्रवणानन्तरम् (indecl./acc. sg. n. — after hearing the sky-voice: आकाश sky + वाणी voice + श्रवण hearing + अनन्तरम् after) · सपुत्रायाः (gen. sg. f. — of her with her son: स with + पुत्र son) · शकुन्तलायाः (gen. sg. f. — of Śakuntalā) · राज्ञा (instr. sg. m. of राजन् — by the king) · अङ्गीकारः (nom. sg. m. — acceptance) · भरत (nom. sg. m. — Bharata) · इति (indecl. — thus; printed भरतेति) · नामकरणपूर्वकम् (nom./acc. sg. n. — preceded by naming: नामकरण naming + पूर्वक preceded by) · पुत्रस्य (gen. sg. m. — of the son) · राज्ये (loc. sg. n. — in the kingdom) · अभिषेकः (nom. sg. m. — consecration)
 
 **Imagery, sound & craft:** *Yasmāñ jātaḥ sa eva saḥ*, from-whom-born is himself: paternity defined as identity, not claim.
 
@@ -64,7 +64,7 @@
 
 **What happens:** From all indeed limbs from limb a son is directly born; self indeed 'son' by name — by that indeed yours, O Paurava.
 
-**Word-by-word:** *sarvebhyo hy aṅgam aṅgebhyaḥ sākṣād utpadyate sutaḥ* (from every limb of the body is a son directly born) · *ātmā caiva suto nāma tenaiva tava paurava* (the self itself is called 'son'; by that very truth is he yours, O Paurava).
+**Word-by-word:** सर्वेभ्यः (abl. pl. n. of सर्व — from all) · हि (indecl. — for) · अङ्गम् (nom./acc. sg. n. — limb) · अङ्गेभ्यः (abl. pl. n. — from the limbs; printed ह्यङ्गमङ्गेभ्यः) · साक्षात् (indecl. — directly) · उत्पद्यते (pres. 3 sg. middle of उत् + √पद् — is born) · सुतः (nom. sg. m. — son) · आत्मा (nom. sg. m. of आत्मन् — self) · च (indecl. — and; printed चैव) · एव (indecl. — indeed) · सुतः (nom. sg. m. — son) · नाम (indecl. — named) · तेन (instr. sg. n. of तद् — by that) · एव (indecl. — indeed) · तव (gen. sg. of त्वद् — thy) · पौरव (voc. sg. m. — O descendant of Pūru)
 
 **Imagery, sound & craft:** *Aṅgād aṅga*, limb from limb: sonship as anatomy — his own members returned to him.
 
@@ -78,7 +78,7 @@
 
 **What happens:** Placed indeed by yourself: [your] self — protect this son; Śakuntalā, knowing-no-other, regard you; do not despise.
 
-**Word-by-word:** *āhitaṃ hy ātmanā ātmānaṃ parirakṣa imaṃ sutam* (protect this son, your own self engendered by yourself) · *ananyāṃ tvaṃ pratīkṣasva mā avamaṃsthāḥ śakuntalām* (look with regard upon Śakuntalā who knows no other; never despise her).
+**Word-by-word:** सर्वेभ्यः (abl. pl. n. of सर्व — from all) · हि (indecl. — for) · अङ्गम् (nom./acc. sg. n. — limb) · अङ्गेभ्यः (abl. pl. n. — from the limbs; printed ह्यङ्गमङ्गेभ्यः) · साक्षात् (indecl. — directly) · उत्पद्यते (pres. 3 sg. middle of उत् + √पद् — is born) · सुतः (nom. sg. m. — son) · आत्मा (nom. sg. m. of आत्मन् — self) · च (indecl. — and; printed चैव) · एव (indecl. — indeed) · सुतः (nom. sg. m. — son) · नाम (indecl. — named) · तेन (instr. sg. n. of तद् — by that) · एव (indecl. — indeed) · तव (gen. sg. of त्वद् — thy) · पौरव (voc. sg. m. — O descendant of Pūru)
 
 **Imagery, sound & craft:** *Mā avamaṃsthāḥ*, do not despise: the refrain of contempt is reversed into prohibition.
 
@@ -92,7 +92,7 @@
 
 **What happens:** Women: purity incomparable this, O Duṣyanta, by dharma; month by month their flow indeed stains drags away.
 
-**Word-by-word:** *striyaḥ pavitram atulam etad duṣyanta dharmataḥ* (women possess this incomparable purity by dharma, O Duṣyanta) · *māsi māsi rajo hy āsāṃ duritāny apakarṣati* (month after month their menses cleanses away every stain).
+**Word-by-word:** सर्वेभ्यः (abl. pl. n. of सर्व — from all) · हि (indecl. — for) · अङ्गम् (nom./acc. sg. n. — limb) · अङ्गेभ्यः (abl. pl. n. — from the limbs; printed ह्यङ्गमङ्गेभ्यः) · साक्षात् (indecl. — directly) · उत्पद्यते (pres. 3 sg. middle of उत् + √पद् — is born) · सुतः (nom. sg. m. — son) · आत्मा (nom. sg. m. of आत्मन् — self) · च (indecl. — and; printed चैव) · एव (indecl. — indeed) · सुतः (nom. sg. m. — son) · नाम (indecl. — named) · तेन (instr. sg. n. of तद् — by that) · एव (indecl. — indeed) · तव (gen. sg. of त्वद् — thy) · पौरव (voc. sg. m. — O descendant of Pūru)
 
 **Imagery, sound & craft:** *Māsi māsi*, month by month: cyclical purification argued as dharma's own mechanism.
 
@@ -108,7 +108,7 @@
 
 **What happens:** Then all beings cried out to him from every side.
 
-**Word-by-word:** *tataḥ sarvāṇi bhūtāni vyājahus taṃ samantataḥ* (then all created beings cried out to him from every quarter).
+**Word-by-word:** ततः (indecl. — then) · सर्वाणि (nom. pl. n. — all) · भूतानि (nom. pl. n. — beings) · व्याजहुः (perfect 3 pl. of वि + आ + √हा/√ह्वे — proclaimed; printed व्याजहुस्) · तम् (acc. sg. m. of तद् — him; printed तं) · समन्ततः (indecl. — all around)
 
 **Imagery, sound & craft:** The half-verse of assent: the cosmos joins the voice — verdict by acclamation.
 
@@ -122,7 +122,7 @@
 
 **What happens:** Placed [is] this from your body; do not despise Śakuntalā.
 
-**Word-by-word:** *āhitas tvat-tanor eṣa mā avamaṃsthāḥ śakuntalām* (this child was engendered from your own body; do not dishonour Śakuntalā).
+**Word-by-word:** ततः (indecl. — then) · सर्वाणि (nom. pl. n. — all) · भूतानि (nom. pl. n. — beings) · व्याजहुः (perfect 3 pl. of वि + आ + √हा/√ह्वे — proclaimed; printed व्याजहुस्) · तम् (acc. sg. m. of तद् — him; printed तं) · समन्ततः (indecl. — all around)
 
 **Imagery, sound & craft:** *Tvat-tanoḥ āhitaḥ*, placed from your body: deposit language — the son as something entrusted from himself.
 
@@ -136,7 +136,7 @@
 
 **What happens:** Seed-bearing son lifts [him] up, O god-of-men, from Yama's abode; and you [are] of this embryo the bearer — truth speaks Śakuntalā.
 
-**Word-by-word:** *reto-dhāḥ putra un-nayati nara-deva yama-kṣayāt* (the seed-bearing son lifts him up from the abode of Yama, O lord of men) · *tvaṃ cāsya dhātā garbhasya satyam āha śakuntalā* (thou art the begetter of this embryo; Śakuntalā has spoken the truth).
+**Word-by-word:** ततः (indecl. — then) · सर्वाणि (nom. pl. n. — all) · भूतानि (nom. pl. n. — beings) · व्याजहुः (perfect 3 pl. of वि + आ + √हा/√ह्वे — proclaimed; printed व्याजहुस्) · तम् (acc. sg. m. of तद् — him; printed तं) · समन्ततः (indecl. — all around)
 
 **Imagery, sound & craft:** *Yama-kṣaya*, Yama's wasting-abode: sonship as rescue from death's house — the debt doctrine (1.100.33) foreshadowed.
 
@@ -150,7 +150,7 @@
 
 **What happens:** Husband into wife enters; he in her is born again; mutual-nature of whom [these] — do not despise Śakuntalā.
 
-**Word-by-word:** *patir jāyāṃ praviśati sa tasyāṃ jāyate punaḥ* (the husband enters into his wife and is born in her anew) · *anyonya-prakṛtir yeṣā mā avamaṃsthāḥ śakuntalām* (such is their mutual nature; do not dishonour Śakuntalā).
+**Word-by-word:** ततः (indecl. — then) · सर्वाणि (nom. pl. n. — all) · भूतानि (nom. pl. n. — beings) · व्याजहुः (perfect 3 pl. of वि + आ + √हा/√ह्वे — proclaimed; printed व्याजहुस्) · तम् (acc. sg. m. of तद् — him; printed तं) · समन्ततः (indecl. — all around)
 
 **Imagery, sound & craft:** *Anyonya-prakṛti*, mutual nature: marriage as reciprocal rebirth, not one-sided claim.
 
@@ -166,7 +166,7 @@
 
 **What happens:** Wife begets a son — his own self, from [his] limb halved made; therefore cherish, O Duṣyanta, the son Śakuntalā's, O king.
 
-**Word-by-word:** *jāyā janayate putram ātmano 'ṅgād vidhā kṛtam* (a wife gives birth to a son, one's own self divided in two from one's limbs) · *tasmād bharasva duṣyanta putraṃ śākuntalaṃ nṛpa* (therefore cherish, O king Duṣyanta, this son of Śakuntalā).
+**Word-by-word:** जाया (nom. sg. f. — wife) · जनयते (pres. 3 sg. middle caus. of √जन् — bears) · पुत्रम् (acc. sg. m. — son; printed पुत्रम्) · आत्मनः (gen. sg. m. of आत्मन् — of oneself; printed आत्मनो) · अङ्गात् (abl. sg. n. — from the limb) · विधा (indecl. — by nature, indeed?) · कृतम् (pp. acc. sg. m. of √कृ — made) · तस्मात् (indecl. — therefore) · भरस्व (impv. 2 sg. middle of √भृ — support) · दुष्यन्त (voc. sg. m. — O Duṣyanta) · पुत्रम् (acc. sg. m. — son; printed पुत्रं) · शाकुन्तलम् (acc. sg. m. — son of Śakuntalā; printed शाकुन्तलं) · नृप (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** *Vidhā kṛtam*, halved-made: the son as the father's self in two — arithmetic of kinship.
 
@@ -180,7 +180,7 @@
 
 **What happens:** Great-prosperity this [is she], not to be cast off; life — nourish [your] son; Śakuntalā's, great-souled, O Duṣyanta, cherish, the Paurava.
 
-**Word-by-word:** *subhūtir eṣā na tyājyā jīvitaṃ jīvaya ātmajam* (she is great prosperity, never to be abandoned; nourish thy son, who is thy very life) · *śākuntalaṃ mahātmānaṃ duṣyanta bhara pauravam* (cherish, O Duṣyanta, this high-souled Paurava, son of Śakuntalā).
+**Word-by-word:** जाया (nom. sg. f. — wife) · जनयते (pres. 3 sg. middle caus. of √जन् — bears) · पुत्रम् (acc. sg. m. — son; printed पुत्रम्) · आत्मनः (gen. sg. m. of आत्मन् — of oneself; printed आत्मनो) · अङ्गात् (abl. sg. n. — from the limb) · विधा (indecl. — by nature, indeed?) · कृतम् (pp. acc. sg. m. of √कृ — made) · तस्मात् (indecl. — therefore) · भरस्व (impv. 2 sg. middle of √भृ — support) · दुष्यन्त (voc. sg. m. — O Duṣyanta) · पुत्रम् (acc. sg. m. — son; printed पुत्रं) · शाकुन्तलम् (acc. sg. m. — son of Śakuntalā; printed शाकुन्तलं) · नृप (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** *Jīvitaṃ jīvaya*, nourish [thy] life: the son addressed as the father's own lifespan.
 
@@ -194,7 +194,7 @@
 
 **What happens:** To-be-cherished this by you, since at our word also; therefore let be this by name Bharata name your son.
 
-**Word-by-word:** *bhartavyo 'yaṃ tvayā yasmād asmākaṃ vacanād api* (this boy is to be cherished by thee at our very command) · *tasmād bhavatv ayaṃ nāmnā bharato nāma te sutaḥ* (therefore let this son of thine be called by the name Bharata).
+**Word-by-word:** जाया (nom. sg. f. — wife) · जनयते (pres. 3 sg. middle caus. of √जन् — bears) · पुत्रम् (acc. sg. m. — son; printed पुत्रम्) · आत्मनः (gen. sg. m. of आत्मन् — of oneself; printed आत्मनो) · अङ्गात् (abl. sg. n. — from the limb) · विधा (indecl. — by nature, indeed?) · कृतम् (pp. acc. sg. m. of √कृ — made) · तस्मात् (indecl. — therefore) · भरस्व (impv. 2 sg. middle of √भृ — support) · दुष्यन्त (voc. sg. m. — O Duṣyanta) · पुत्रम् (acc. sg. m. — son; printed पुत्रं) · शाकुन्तलम् (acc. sg. m. — son of Śakuntalā; printed शाकुन्तलं) · नृप (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** *Bhartavya/Bharata*: the gerundive of bearing becomes the king-to-come's name — duty minted as destiny.
 
@@ -208,7 +208,7 @@
 
 **What happens:** From Bharata Bhārata fame [arose], by whom this Bhārata lineage; others who and former who — 'Bhāratas' thus they became.
 
-**Word-by-word:** *bharatād bhāratī kīrtir ayanena idaṃ bhārataṃ kulam* (from Bharata arose the Bhārata renown, by whom this became the Bhārata lineage — store: *kīrtir ayana*) · *apare ye ca pūrve ca bhāratā iti te 'bhavan* (those after him and even before became celebrated as the Bhāratas).
+**Word-by-word:** जाया (nom. sg. f. — wife) · जनयते (pres. 3 sg. middle caus. of √जन् — bears) · पुत्रम् (acc. sg. m. — son; printed पुत्रम्) · आत्मनः (gen. sg. m. of आत्मन् — of oneself; printed आत्मनो) · अङ्गात् (abl. sg. n. — from the limb) · विधा (indecl. — by nature, indeed?) · कृतम् (pp. acc. sg. m. of √कृ — made) · तस्मात् (indecl. — therefore) · भरस्व (impv. 2 sg. middle of √भृ — support) · दुष्यन्त (voc. sg. m. — O Duṣyanta) · पुत्रम् (acc. sg. m. — son; printed पुत्रं) · शाकुन्तलम् (acc. sg. m. — son of Śakuntalā; printed शाकुन्तलं) · नृप (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** The name runs backward as well as forward: ancestors retroactively Bharata-named.
 
@@ -224,7 +224,7 @@
 
 **What happens:** Having spoken thus, then the gods and seers, austerity-wealthy, 'devoted-wife!' thus, joyful, a flower-shower rained.
 
-**Word-by-word:** *evam uktvā tato devā ṛṣayaś ca tapo-dhanāḥ* (having spoken thus, the gods and sages rich in austerity) · *pativratā iti saṃhṛṣṭāḥ puṣpa-vṛṣṭiṃ vavarṣire* (hailed her as devoted wife, joyously rained showers of flowers).
+**Word-by-word:** एवम् (indecl. — thus; printed एवमुक्त्वा) · उक्त्वा (gerund of √वच् — having said) · ततः (indecl. — then) · देवाः (nom. pl. m. — gods) · ऋषयः (nom. pl. m. — seers) · च (indecl. — and) · तपोधनाः (nom. pl. m. — whose wealth is austerity: तपस् austerity + धन wealth) · पतिव्रता (nom. sg. f. — faithful wife) · इति (indecl. — thus; printed पतिव्रतेति) · संहृष्टाः (pp. nom. pl. m. of सम् + √हृष् — delighted) · पुष्पवृष्टिम् (acc. sg. f. — shower of flowers: पुष्प flower + वृष्टि rain; printed पुष्पवृष्टिं) · ववर्षिरे (perfect 3 pl. middle of √वृष् — rained down)
 
 **Imagery, sound & craft:** *Puṣpa-vṛṣṭi*, flower-rain: acclamation made weather — heaven's applause falls.
 
@@ -238,7 +238,7 @@
 
 **What happens:** That having heard, the Paurava, the utterance uttered indeed of heaven-dwellers, from the lion-seat having risen, and having bowed to heaven-dwellers —
 
-**Word-by-word:** *tac-chrutvā pauravo vākyaṃ vyāhataṃ vai divaukasām* (hearing that utterance spoken by the dwellers of heaven, the Paurava) · *siṃhāsanāt samutthāya praṇamya ca divaukasaḥ* (rose from his lion-throne and bowed in reverence to the celestials).
+**Word-by-word:** एवम् (indecl. — thus; printed एवमुक्त्वा) · उक्त्वा (gerund of √वच् — having said) · ततः (indecl. — then) · देवाः (nom. pl. m. — gods) · ऋषयः (nom. pl. m. — seers) · च (indecl. — and) · तपोधनाः (nom. pl. m. — whose wealth is austerity: तपस् austerity + धन wealth) · पतिव्रता (nom. sg. f. — faithful wife) · इति (indecl. — thus; printed पतिव्रतेति) · संहृष्टाः (pp. nom. pl. m. of सम् + √हृष् — delighted) · पुष्पवृष्टिम् (acc. sg. f. — shower of flowers: पुष्प flower + वृष्टि rain; printed पुष्पवृष्टिं) · ववर्षिरे (perfect 3 pl. middle of √वृष् — rained down)
 
 **Imagery, sound & craft:** *Siṃhāsana*, lion-seat: the throne itself rises to bow — sovereignty deferring upward.
 
@@ -252,7 +252,7 @@
 
 **What happens:** Overjoyed, he (Duṣyanta) spoke this to his chaplain and ministers [store print *saṃpṛṣṭo*]: "Let hear this, you too, the god-messenger's utterance."
 
-**Word-by-word:** *purohitam amātyāṃś ca saṃpṛṣṭo 'bravīd idam* (overjoyed [store print *saṃpṛṣṭo*], he spoke thus to chaplain and ministers) · *śṛṇvantv etad bhavanto 'pi deva-dūtasya bhāṣitam* (hear ye all likewise this proclamation of the heavenly messenger).
+**Word-by-word:** एवम् (indecl. — thus; printed एवमुक्त्वा) · उक्त्वा (gerund of √वच् — having said) · ततः (indecl. — then) · देवाः (nom. pl. m. — gods) · ऋषयः (nom. pl. m. — seers) · च (indecl. — and) · तपोधनाः (nom. pl. m. — whose wealth is austerity: तपस् austerity + धन wealth) · पतिव्रता (nom. sg. f. — faithful wife) · इति (indecl. — thus; printed पतिव्रतेति) · संहृष्टाः (pp. nom. pl. m. of सम् + √हृष् — delighted) · पुष्पवृष्टिम् (acc. sg. f. — shower of flowers: पुष्प flower + वृष्टि rain; printed पुष्पवृष्टिं) · ववर्षिरे (perfect 3 pl. middle of √वृष् — rained down)
 
 **Imagery, sound & craft:** *Bhavanto 'pi*, you too: the court is enrolled as second audience of heaven's verdict.
 
@@ -268,7 +268,7 @@
 
 **What happens:** Let hear of gods and of great seers the utterance; I too in this very way him know — [my] son, own-self-born.
 
-**Word-by-word:** *śṛṇvantu devatānāṃ ca maharṣīṇāṃ ca bhāṣitam* (hear the utterance of the gods and the great sages) · *aham apy evam evainaṃ jānāmi sutam ātmajam* (I myself already knew this boy in this very way to be my own begotten son).
+**Word-by-word:** शृण्वन्तु (impv. 3 pl. of √श्रु — let them hear) · देवतानाम् (gen. pl. f. — of the gods) · च (indecl. — and) · महर्षीणाम् (gen. pl. m. — of the great seers) · च (indecl. — and) · भाषितम् (pp. nom./acc. sg. n. of √भाष् — spoken) · अहम् (nom. sg. — I; printed अहम्) · अपि (indecl. — also; printed अहमप्य्) · एवम् (indecl. — thus) · एव (indecl. — indeed; printed एवमेवैनं) · एनम् (acc. sg. m. of एतद् — him) · जानामि (pres. 1 sg. of √ज्ञा — I know) · सुतम् (acc. sg. m. — son) · आत्मजम् (acc. sg. m. — own-born son: आत्मन् self + ज born)
 
 **Imagery, sound & craft:** *Evam eva*, in this very way: his knowledge claims identity with heaven's — recognition retroactive.
 
@@ -282,7 +282,7 @@
 
 **What happens:** If I, at her word, were to take this son, indeed suspicion of the people [would be]; not thus pure would this become.
 
-**Word-by-word:** *yady ahaṃ vacanād asyā gṛhlīyām imam ātmajam* (had I accepted this son solely upon her word) · *bhaved dhi śaṅkā lokasya naivaṃ śuddho bhaved ayam* (suspicion would have arisen among the people; he would never have stood stainless).
+**Word-by-word:** शृण्वन्तु (impv. 3 pl. of √श्रु — let them hear) · देवतानाम् (gen. pl. f. — of the gods) · च (indecl. — and) · महर्षीणाम् (gen. pl. m. — of the great seers) · च (indecl. — and) · भाषितम् (pp. nom./acc. sg. n. of √भाष् — spoken) · अहम् (nom. sg. — I; printed अहम्) · अपि (indecl. — also; printed अहमप्य्) · एवम् (indecl. — thus) · एव (indecl. — indeed; printed एवमेवैनं) · एनम् (acc. sg. m. of एतद् — him) · जानामि (pres. 1 sg. of √ज्ञा — I know) · सुतम् (acc. sg. m. — son) · आत्मजम् (acc. sg. m. — own-born son: आत्मन् self + ज born)
 
 **Imagery, sound & craft:** *Śaṅkā lokasya*, people's suspicion: public doubt named as the test's true addressee.
 
@@ -296,7 +296,7 @@
 
 **What happens:** Her having vindicated, then the king, with gods together [and] great seers, joyful and delighted too, received that son.
 
-**Word-by-word:** *tāṃ viśodhya tadā rājā devaiḥ saha maharṣibhiḥ* (having vindicated her through the testimony of the gods and great sages) · *hṛṣṭaḥ pramuditaś cāpi pratijagrāha taṃ sutam* (overjoyed and radiant, the king received that son).
+**Word-by-word:** शृण्वन्तु (impv. 3 pl. of √श्रु — let them hear) · देवतानाम् (gen. pl. f. — of the gods) · च (indecl. — and) · महर्षीणाम् (gen. pl. m. — of the great seers) · च (indecl. — and) · भाषितम् (pp. nom./acc. sg. n. of √भाष् — spoken) · अहम् (nom. sg. — I; printed अहम्) · अपि (indecl. — also; printed अहमप्य्) · एवम् (indecl. — thus) · एव (indecl. — indeed; printed एवमेवैनं) · एनम् (acc. sg. m. of एतद् — him) · जानामि (pres. 1 sg. of √ज्ञा — I know) · सुतम् (acc. sg. m. — son) · आत्मजम् (acc. sg. m. — own-born son: आत्मन् self + ज born)
 
 **Imagery, sound & craft:** *Viśodhya*, having purified/vindicated: the rite-word for cleansing applied to reputation.
 

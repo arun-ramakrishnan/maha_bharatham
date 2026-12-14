@@ -20,7 +20,7 @@
 
 **What happens:** "Salute the king, your father of firm vow!" — thus having spoken to her son there, modesty-bowed-faced she stood.
 
-**Word-by-word:** *abhivādaya rājānaṃ pitaraṃ te dṛḍha-vratam* ("pay homage to the king, your father of firm vows") · *evam uktvā sutaṃ tatra lajjā-nata-mukhī sthitā* (having spoken thus to her son there, she stood with face bowed in modesty).
+**Word-by-word:** अभिवादय (imper. 2 sg. of abhi-√vad — greet) · राजानम् (acc. sg. m. — king) · पितरम् (acc. sg. m. — father) · ते (gen. sg. — your) · दृढव्रतम् (acc. sg. m. — of firm vow; printed दृढब्रतम्) · एवम् (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · सुतम् (acc. sg. m. — son) · तत्र (indecl. — there) · लज्जानतमुखी (nom. sg. f. — with face bent in shame: लज्जा + नत + मुखी) · स्थिता (nom. sg. f. — stood)
 
 **Imagery, sound & craft:** *Dṛḍha-vratam*, "firm-vowed": the father's epithet asserts the fidelity the scene will test.
 
@@ -34,7 +34,7 @@
 
 **What happens:** A pillar clinging-to, "Be gracious" thus she said to the king; Śakuntalā's [son] too, the king having saluted, palms-joined.
 
-**Word-by-word:** *stambham āliṅkya rājānaṃ prasīdasva ity uvāca sā* (clinging to a pillar, she said to the king, "Be gracious") · *śākuntalo ’pi rājānam abhivādya kṛtāñjaliḥ* (Śakuntalā's son too bowed to the king with joined palms).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The pillar-cling is the body's plea before words: support sought from architecture in a hall of strangers.
 
@@ -48,7 +48,7 @@
 
 **What happens:** By joy blossomed-eyed, the king he gazed upon; Duṣyanta, with dharma-mind pondering indeed, spoke —
 
-**Word-by-word:** *harṣeṇa utphulla-nayano rājānaṃ ca anvavaikṣata* (with eyes wide open in delight, he gazed intently upon the king) · *duṣyanto dharma-buddhyā tu cintayann eva so ’bravīt* (Duṣyanta, pondering with a dharmic mind, spoke).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dharma-buddhyā*, by dharma-mindedness: the king's pondering is framed as conscience, foreshadowing the denial's rationale.
 
@@ -62,7 +62,7 @@
 
 **What happens:** What [is] your coming's purpose? Say, excellent-complexioned one; I shall do it, no doubt — for one with her son especially.
 
-**Word-by-word:** *kim āgamana-kāryaṃ te brūhi tvaṃ vara-varṇini* ("what is the purpose of your coming? tell me, O fair-complexioned lady") · *kariṣyāmi na saṃdehaḥ sa-putrāyāḥ viśeṣataḥ* ("I shall surely fulfill it without doubt, especially for one accompanied by her son").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The promise is ostentatiously unconditional (*na saṃdehaḥ*) and then qualified by the son's presence — generosity with a tell.
 
@@ -78,7 +78,7 @@
 
 **What happens:** "Be gracious, great king; I shall speak, best of men — this son indeed is yours, O king, scorcher of foes, born from me."
 
-**Word-by-word:** *prasīdasva mahārāja vakṣyāmi puruṣottama* ("be gracious, O great king; I shall speak, O foremost of men") · *eṣa putro hi te rājan mayy utpannaḥ paraṃtapa* ("this boy, O king, scorcher of foes, is indeed your son, born of me").
+**Word-by-word:** प्रसीदस्व (imper. 2 sg. of pra-√sad — be gracious) · महाराज (voc. sg. m. — great king) · वक्ष्यामि (fut. 1 sg. of √vac — I shall tell) · पुरुषोत्तम (voc. sg. m. — best of men) · एषः (nom. sg. m. — this) · पुत्रः (nom. sg. m. — son) · हि (indecl. — for) · ते (gen. sg. — your) · राजन् (voc. sg. m. — O king; printed राजन्म्) · मयि (loc. sg. — in me) · उत्पन्नः (nom. sg. m. — born) · परंतप (voc. sg. m. — scorcher of foes)
 
 **Imagery, sound & craft:** *Mayy utpannaḥ*, "born in me/from me": maternity stated as the claim's ground, plainly.
 
@@ -92,7 +92,7 @@
 
 **What happens:** Therefore let the son by you, O king, in crown-princehood be consecrated; as spoken in that hermitage — act thus, best of men.
 
-**Word-by-word:** *tasmāt putras tvayā rājan yauvarājye ’bhiṣicyatām* (therefore, O king, let this son be consecrated by you in the office of crown prince) · *yathoktam āśrame tasmin vartasva puruṣottama* (act toward him as you promised in that hermitage, O foremost of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yathoktam*, "as spoken": the grove-pledge (1.94.23–24) is cited as precedent law in court.
 
@@ -106,7 +106,7 @@
 
 **What happens:** With me, at the union earlier, that compact made by you — that truth remember, mighty-armed one, toward Kaṇva's hermitage-place.
 
-**Word-by-word:** *mayā samāgame pūrvaṃ kṛtaḥ sa samayas tvayā* (that solemn compact which you made earlier at the time of our union) · *tat tvaṃ smara mahā-bāho kaṇva-āśrama-padaṃ prati* ("recall, O mighty-armed one, that, [made] in the precincts of Kaṇva's hermitage").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Samaya*, compact/condition: her 1.94.22 word (*śṛṇu me samayam*) returns as citation — the term is quoted back.
 
@@ -122,7 +122,7 @@
 
 **What happens:** Of him, enjoyment-absorbed, among other women, O Bhārata — Śakuntalā with her son had disappeared in [his] mind.
 
-**Word-by-word:** *tasya upabhoga-saktasya strīṣu ca anyāsu bhārata* (because he had been absorbed in sensual enjoyment among his other women, O Bhārata) · *śakuntalā sa-putrā ca manasy antardhīyata* (Śakuntalā together with her son had faded from his mind).
+**Word-by-word:** तस्य (gen. sg. m. — of him) · उपभोगसक्तस्य (gen. sg. m. — attached to enjoyment: उपभोग + सक्त) · स्त्रीषु (loc. pl. f. — among women) · च (indecl. — and) · अन्यासु (loc. pl. f. — other) · भारत (voc. sg. m. — O Bhārata) · शकुन्तला (nom. sg. f. — Śakuntalā) · सपुत्रा (nom. sg. f. — with son: स + पुत्रा) · च (indecl. — and) · मनसि (loc. sg. n. — in mind) · अन्तरधीयत (imperf. 3 sg. pass. of antar-√dhā — disappeared)
 
 **Imagery, sound & craft:** *Antardhīyata*, "disappeared within": forgetting is figured as eclipse, her image sinking behind other pleasures.
 
@@ -136,7 +136,7 @@
 
 **What happens:** He, holding in mind her with-son, smiling then — then mental-embracing, long joy he attained.
 
-**Word-by-word:** *sa dhārayan manasi enāṃ sa-putrāṃ sa-smitāṃ tadā* (holding her smiling image with her son in his mind then) · *tadā upagṛhya manasā ciraṃ sukham avāpa saḥ* (embracing her mentally then, he attained deep joy for a long [moment]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Manasā upagṛhya*, mentally embracing: the mind performs the embrace the body will deny.
 
@@ -152,7 +152,7 @@
 
 **What happens:** He then, her that speech having heard, though remembering, the king spoke: "I do not remember, auspicious lady, with you a union."
 
-**Word-by-word:** *so ’tha śrutvā api tad vākyam tasyāḥ rājā smarann api* (having heard those words of hers, the king — even though he remembered) · *abravīt na smarāmi iti tvayā bhadre samāgamam* (replied, "I do not remember any union with you, auspicious lady").
+**Word-by-word:** सः (nom. sg. m. — he) · अथ (indecl. — then) · श्रुत्वा (gerund of √śru — having heard) · अपि (indecl. — even) · तत् (acc. sg. n. — that) · वाक्यम् (acc. sg. n. — speech; printed हाक्यं) · तस्याः (gen. sg. f. — her) · राजा (nom. sg. m. — king) · स्मरन् (nom. sg. m. pres. ptc. of √smṛ — remembering) · अपि (indecl. — even) · अब्रवीत् (imperf. 3 sg. of √brū — said; printed अब्रवीन्) · न (indecl. — not) · स्मरामि (pres. 1 sg. — I remember) · इति (indecl. — thus) · त्वया (instr. sg. — by you) · भद्रे (voc. sg. f. — O good one) · समागमम् (acc. sg. m. — union)
 
 **Imagery, sound & craft:** *Smarann api*, "though remembering," is the verse's dagger: the denial is narrated as knowing falsehood.
 
@@ -166,7 +166,7 @@
 
 **What happens:** And idle intercourse I would not go to — thus my conviction; I do not recognize, blessed one, with you a union.
 
-**Word-by-word:** *maithunaṃ ca vṛthā na ahaṃ gacheyam iti me matiḥ* ("it is my conviction that I would never indulge in idle intercourse") · *nābhijānāmi kalyāṇi tvayā saha samāgamam* ("I do not recognize any union with you, O blessed one").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Matiḥ*, conviction: the denial dresses itself as principle — character cited against recollection.
 
@@ -180,7 +180,7 @@
 
 **What happens:** A dharma-artha-kāma bond with you I do not remember; go or stay as you please, or whatever you wish — do that.
 
-**Word-by-word:** *dharma-artha-kāma-saṃbandhaṃ na smarāmi tvayā saha* ("I recall no bond of dharma, artha, and kāma with you") · *gaccha vā tiṣṭha vā kāmaṃ yad vā api icchasi tat kuru* ("go or stay as you please, or do whatever else you wish").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The trivarga denied wholesale: dharma, artha, kāma — every legitimate bond-form disowned in one line.
 

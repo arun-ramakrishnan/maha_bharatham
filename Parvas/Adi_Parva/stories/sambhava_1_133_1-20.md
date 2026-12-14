@@ -19,7 +19,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** Vaiśampāyana said: "Kuntī's sons being born, and Dhṛtarāṣṭra's offspring too, the Madra-king's daughter to Pāṇḍu in private a word spoke…"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *kuntī-putreṣu jāteṣu dhṛtarāṣṭra-ātmajeṣu ca* (after the sons of Kuntī and the offspring of Dhṛtarāṣṭra had been born) · *madra-rāja-sutā pāṇḍuṃ rahaḥ vacanam abravīt* (the daughter of the Madra king spoke these words to Pāṇḍu in private)
+**Word-by-word:** कुन्तीपुत्रेषु (loc. pl. m. — sons of Kuntī: कुन्ती + पुत्र) · जातेषु (pp. loc. pl. m. of √जन् — born) · धृतराष्ट्रात्मजेषु (loc. pl. m. — offspring of Dhṛtarāṣṭra: धृतराष्ट्र + आत्मज) · च (indecl. — and) · मद्रराजसुता (nom. sg. f. — daughter of the Madra king: मद्रराज + सुता) · पाण्डुम् (acc. sg. m. — Pāṇḍu) · रहः (indecl. — in private) · वचनम् (acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** *rahaḥ* — in private: the co-wife's petition withdrawn from the court's ear, secrecy as the speech's first condition.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "'No resentment in me toward you, though [you are] defective, O foe-scorcher; nor at standing ever in youngership to the worthy, O sinless…'"
 
-**Word-by-word:** *na me asti tvayi santāpaḥ viguṇe api parantapa* (I harbor no resentment toward you, O scorcher of foes, though you are unable to beget children) · *na avaratve varāhāyāḥ sthitvā ca anagha nityadā* (nor, O sinless one, for ever standing in a subordinate rank to her who deserves the highest honors)
+**Word-by-word:** न (indecl. — not) · मे (gen. sg. of अस्मद् — my) · अस्ति (pres. 3 sg. of √अस् — is) · त्वयि (loc. sg. of त्वद् — toward you) · सन्तापः (nom. sg. m. — resentment) · विगुणे (loc. sg. m. — unable) · अपि (indecl. — though) · परन्तप (voc. sg. m. — O scorcher of foes) · न (indecl. — nor) · अवरत्वे (loc. sg. n. — in subordinate rank: अवर + त्व) · वरार्हायाः (printed वराहायाः, read वरार्हायाः; gen. sg. f. — of her who deserves the highest honours: वर + अर्हा) · स्थित्वा (gerund of √स्था — standing) · च (indecl. — and) · अनघ (voc. sg. m. — O sinless one) · नित्यदा (indecl. — for ever)
 
 **Imagery, sound & craft:** The twin negatives — no resentment at the defective husband, none at the junior rank: grievance refused twice before the real grief is named.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "And Gāndhārī's, O king, a hundred sons born thus — hearing, not such sorrow was mine, O delight of the Kurus…"
 
-**Word-by-word:** *gāndhāryāḥ ca eva nṛpate jātaṃ putra-śataṃ tathā* (nor did I feel such sorrow upon hearing that a hundred sons had been born to Gāndhārī) · *śrutvā na me tathā duḥkham abhavat kuru-nandana* (O king, O delight of the Kurus)
+**Word-by-word:** गान्धार्याः (gen. sg. f. — of Gāndhārī) · च (indecl. — and) · एव (indecl. — indeed) · नृपते (voc. sg. m. — O king) · जातम् (pp. nom. sg. n. of √जन् — born) · पुत्रशतम् (nom. sg. n. — a hundred sons: पुत्र + शत) · तथा (indecl. — thus) · श्रुत्वा (gerund of √श्रु — upon hearing) · न (indecl. — not) · मे (gen. sg. of अस्मद् — my) · तथा (indecl. — such) · दुःखम् (nom. sg. n. — sorrow) · अभवत् (imperf. 3 sg. of √भू — arose) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus)
 
 **Imagery, sound & craft:** The hundred sons waved past in a subordinate clause — envy declined in grammar before grief is allowed its main clause.
 
@@ -67,7 +67,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "This however my great sorrow: in equality, sonlessness; by fortune now however my husband's in Kuntī too there is continuance…"
 
-**Word-by-word:** *idaṃ tu me mahat duḥkhaṃ tulya-tāyām aputratā* (this, however, is my great grief: that while we are equal in status, I remain childless) · *diṣṭyā tu idānīṃ bhartuḥ me kuntyām api asti santatiḥ* (though by good fortune my husband now has lineage through Kuntī)
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · तु (indecl. — however) · मे (gen. sg. of अस्मद् — my) · महत् (nom. sg. n. of महत् — great) · दुःखम् (nom. sg. n. — grief) · तुल्यतायाम् (loc. sg. f. — in equality of status: तुल्य + ता) · अपुत्रता (nom. sg. f. — childlessness) · दिष्ट्या (instr. sg. f. — by good fortune) · तु (indecl. — though) · इदानीम् (indecl. — now) · भर्तुः (printed भर्तु, read भर्तुः; gen. sg. m. — of my husband) · मे (gen. sg. of अस्मद् — my) · कुन्त्याम् (loc. sg. f. — through Kuntī) · अपि (indecl. — also) · अस्ति (pres. 3 sg. of √अस् — is) · सन्ततिः (nom. sg. f. — lineage)
 
 **Imagery, sound & craft:** *tulyatāyām aputratā* — sonlessness inside equality: the oxymoron is the wound's exact shape, rank level, womb empty.
 
@@ -83,7 +83,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "If however offspring-continuance, Kunti-king's daughter, upon me would make, grace mine would be, and thine too benefit would be…'"
 
-**Word-by-word:** *yadi tu apatya-santānaṃ kunti-rāja-sutā mayi* (if the daughter of King Kunti were to grant me the continuity of offspring) · *kuryāt anugrahaḥ me syāt tava ca api hitaṃ bhavet* (it would be a great grace to me and would also bring benefit to you)
+**Word-by-word:** यदि (indecl. — if) · तु (indecl. — but) · अपत्यसन्तानम् (acc. sg. n. — continuity of offspring: अपत्य + सन्तान) · कुन्तिराजसुता (nom. sg. f. — daughter of King Kunti: कुन्तिराज + सुता) · मयि (loc. sg. of अस्मद् — upon me) · कुर्यात् (opt. 3 sg. of √कृ — were to grant) · अनुग्रहः (nom. sg. m. — grace) · मे (gen. sg. of अस्मद् — to me) · स्यात् (opt. 3 sg. of √अस् — would be) · तव (gen. sg. of त्वद् — to you) · च (indecl. — and) · अपि (indecl. — also) · हितम् (nom. sg. n. — benefit) · भवेत् (opt. 3 sg. of √भू — would arise)
 
 **Imagery, sound & craft:** The conditional gift: *anugraho me syāt* — grace would be mine: Mādrī asks for a favour from her co-wife, framing beggary as the giver's benefit too.
 
@@ -99,7 +99,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "'For pride, from co-wifehood, to speak to Kuntī's daughter; if however you [are] pleased with me, yourself her urge…'"
 
-**Word-by-word:** *saṃrambhaḥ hi sapatnītvāt vaktuṃ kunti-sutāṃ prati* (because we are co-wives, pride restrains me from speaking directly to Kuntī's daughter) · *yadi tu tvaṃ prasannaḥ me svayam enāṃ pracodaya* (if you are pleased with me, urge her yourself)
+**Word-by-word:** संरम्भः (nom. sg. m. — pride) · हि (indecl. — for) · सपत्नीत्वात् (printed सपत्रीत्वाद्, read सपत्नीत्वात्; abl. sg. n. — because we are co-wives: सपत्नी + त्व) · वक्तुम् (printed धक्तुं, read वक्तुम्; inf. of √वच् — to speak) · कुन्तिसुताम् (acc. sg. f. — Kuntī's daughter: कुन्ति + सुता) · प्रति (indecl. — toward) · यदि (indecl. — if) · तु (indecl. — but) · त्वम् (nom. sg. of त्वद् — you) · प्रसन्नः (pp. nom. sg. m. of प्र + √सद् — pleased) · मे (gen. sg. of अस्मद् — with me) · स्वयम् (indecl. — yourself) · एनाम् (acc. sg. f. of एनद् — her) · प्रचोदय (imper. 2 sg. causative of प्र + √चुद् — urge)
 
 **Imagery, sound & craft:** *sapatnītva* — co-wifehood itself named as the barrier: pride keeps the junior wife from petitioning the senior directly.
 
@@ -117,7 +117,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** Pāṇḍu said: "'Mine too this, always, O Mādrī, in heart matter turns; but to speak to thee I could not bear, [uncertain] by wish-to-say-favourable-or-unfavourable…'"
 
-**Word-by-word:** *pāṇḍuḥ uvāca* (Pāṇḍu said) · *mama api eṣaḥ sadā mādri hṛdya-arthaḥ parivartate* (O Mādrī, this very thought has always turned in my heart) · *na tu tvāṃ prasāhe vaktum iṣṭa-aniṣṭa-vivakṣayā* (yet I could not bring myself to speak to you, uncertain whether you would view it favorably or unfavorably)
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · अपि (indecl. — also) · एषः (nom. sg. m. of एतद् — this) · सदा (indecl. — always) · माद्रि (voc. sg. f. — O Mādrī) · हृद्यर्थः (printed हद्यर्थः, read हृद्यर्थः; nom. sg. m. — thought of the heart: हृद्य + अर्थ) · परिवर्तते (pres. 3 sg. middle of परि + √वृत् — turns) · न (indecl. — not) · तु (indecl. — yet) · त्वाम् (acc. sg. of त्वद् — to you) · प्रसहे (pres. 1 sg. middle of प्र + √सह् — I could bring myself) · वक्तुम् (inf. of √वच् — to speak) · इष्टानिष्टविवक्षया (instr. sg. f. — uncertain whether favourable or unfavourable: इष्ट + अनिष्ट + विवक्षा)
 
 **Imagery, sound & craft:** *parivartate* — it turns, revolves in the heart: the unspoken plan orbiting, never delivered, until her speech licenses his.
 
@@ -133,7 +133,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "Your however this mind having known, I shall strive henceforth; I deem certain — spoken-to by me she my word will accept…'"
 
-**Word-by-word:** *tava tu idaṃ mataṃ matvā prayatiṣyāmi ataḥ param* (now that I know your mind, I shall strive for this henceforth) · *manye dhruvaṃ mayā uktā sā vacanaṃ pratipatsyate* (I am certain that when spoken to by me, she will consent to my words)
+**Word-by-word:** तव (gen. sg. of त्वद् — your) · तु (indecl. — but) · इदम् (acc. sg. n. of इदम् — this) · मतम् (acc. sg. n. — mind) · मत्वा (gerund of √मन् — having known) · प्रयतिष्यामि (fut. 1 sg. middle of प्र + √यत् — I shall strive) · अतः (indecl. — henceforth) · परम् (indecl. — beyond) · मन्ये (pres. 1 sg. middle of √मन् — I think) · ध्रुवम् (indecl. — certainly) · मया (instr. sg. of अस्मद् — by me) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · सा (nom. sg. f. of तद् — she) · वचनम् (acc. sg. n. — words) · प्रतिपत्स्यते (fut. 3 sg. middle of प्रति + √पद् — will consent)
 
 **Imagery, sound & craft:** *manye dhruvam* — I deem it certain: confidence in Kuntī's consent stated as near-knowledge, the husband's trust in his senior wife.
 
@@ -151,7 +151,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** Vaiśampāyana said: "Then Kuntī again Pāṇḍu in private this spoke: 'Grace upon [her], O auspicious one, the Madra-king's daughter too; my lineage's continuance, and the world's, do what is dear…'"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *tataḥ kuntīṃ punaḥ pāṇḍuḥ vivikte idam abravīt* (then Pāṇḍu once more addressed Kuntī in private) · *anugṛhṇīṣva kalyāṇi madra-rāja-sutām api kulasya mama santānaṃ lokasya ca kuru priyam* (O blessed one, bestow your grace upon the daughter of the Madra king as well; secure the continuity of my lineage and do what is dear to the world)
+**Word-by-word:** ततः (indecl. — then) · कुन्तीम् (acc. sg. f. — Kuntī) · पुनः (indecl. — again) · पाण्डुः (nom. sg. m. — Pāṇḍu) · विविक्ते (loc. sg. n. — in private) · इदम् (acc. sg. n. of इदम् — these words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — addressed) · अनुगृह्णीष्व (printed अनुगृह्लीष्व, read अनुगृह्णीष्व; imper. 2 sg. middle of अनु + √ग्रह् — bestow grace) · कल्याणि (voc. sg. f. — O blessed one) · मद्रराजसुताम् (acc. sg. f. — daughter of the Madra king: मद्रराज + सुता) · अपि (indecl. — also) · कुलस्य (gen. sg. n. — of the lineage) · मम (gen. sg. of अस्मद् — my) · सन्तानम् (acc. sg. n. — continuity) · लोकस्य (gen. sg. m. — to the world) · च (indecl. — and) · कुरु (imper. 2 sg. of √कृ — do) · प्रियम् (acc. sg. n. — what is dear)
 
 **Imagery, sound & craft:** *vivikte* — in private again: the plea repeated in seclusion, the previous private speech mirrored — two wives, two closed doors.
 
@@ -167,7 +167,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "And for my piṇḍa-non-loss, and of the great-souled forebears; and for my pleasure's sake, O auspicious one, do this highest good…'"
 
-**Word-by-word:** *mama ca apiṇḍa-nāśāya pūrveṣāṃ ca mahā-ātmanām* (for the preservation of my ancestral piṇḍa offerings and those of my noble forebears) · *mat-priyārthaṃ ca kalyāṇi kuru kalyāṇam uttamam* (and to please me, O auspicious one, perform this highest good)
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · च (indecl. — and) · अपि (indecl. — also) · अपिण्डनाशाय (printed चापिण्डनाशाय, read च अपिण्डनाशाय; dat. sg. m. — for the preservation of the piṇḍa offerings: अ + पिण्ड + नाश) · पूर्वेषाम् (gen. pl. m. — of the forebears) · च (indecl. — and) · महात्मनाम् (gen. pl. m. — noble) · मत्प्रियार्थम् (indecl. — to please me: मत् + प्रिय + अर्थम्) · च (indecl. — and) · कल्याणि (voc. sg. f. — O auspicious one) · कुरु (imper. 2 sg. of √कृ — perform) · कल्याणम् (acc. sg. n. — good) · उत्तमम् (acc. sg. n. — highest)
 
 **Imagery, sound & craft:** *apiṇḍanāśāya* — against piṇḍa-loss: the ancestors' rice-balls made the argument — the unborn twins angled as ritual insurance.
 
@@ -183,7 +183,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "'For renown's sake indeed do this deed most-difficult: sovereignty having attained, by Indra sacrifices offered, fame-seeking…'"
 
-**Word-by-word:** *yaśasaḥ arthāya ca eva tvaṃ kuru karma su-duṣkaram* (for the sake of renown as well, perform this most difficult deed) · *prāpya ādhipatyam indreṇa yajñaiḥ iṣṭam yaśaḥ-arthinā* (even Indra, after attaining sovereignty, offered sacrifices out of desire for fame)
+**Word-by-word:** यशसः (gen. sg. n. of यशस् — of renown) · अर्थाय (dat. sg. m. — for the sake) · च (indecl. — and) · एव (indecl. — indeed) · त्वम् (nom. sg. of त्वद् — you) · कुरु (imper. 2 sg. of √कृ — perform) · कर्म (acc. sg. n. of कर्मन् — deed) · सुदुष्करम् (acc. sg. n. — most difficult: सु + दुष्कर) · प्राप्य (gerund of प्र + √आप् — having attained) · आधिपत्यम् (acc. sg. n. — sovereignty) · इन्द्रेण (instr. sg. m. — even Indra) · यज्ञैः (instr. pl. m. — by sacrifices) · इष्टम् (pp. nom. sg. n. of √यज् — sacrificed) · यशोऽर्थिना (instr. sg. m. — desiring fame: यशस् + अर्थिन्)
 
 **Imagery, sound & craft:** Indra the precedent: sovereignty attained, sacrifices still offered for fame — glory's appetite as dharma's precedent, cited to a wife.
 
@@ -199,7 +199,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "So mantra-knowing brahmins, fierce austerity having practised, to teachers resort for renown's sake, O fair-browed lady…"
 
-**Word-by-word:** *tathā mantra-vidaḥ viprāḥ tapaḥ taptvā su-duṣkaram* (so too, brāhmaṇas versed in the mantras, after practicing fierce austerities) · *gurūn abhyupagacchanti yaśasaḥ ardhāya bhāmini* (wait upon their teachers for the sake of renown, O noble lady)
+**Word-by-word:** तथा (indecl. — so too) · मन्त्रविदः (nom. pl. m. — versed in mantras: मन्त्र + विद्) · विप्राः (nom. pl. m. — brāhmaṇas) · तपः (acc. sg. n. of तपस् — austerity) · तप्त्वा (gerund of √तप् — having practised) · सुदुष्करम् (acc. sg. n. — fierce) · गुरून् (acc. pl. m. — teachers) · अभ्युपगच्छन्ति (pres. 3 pl. of अभि + उप + √गम् — wait upon) · यशसः (gen. sg. n. of यशस् — of renown) · अर्थाय (printed यशसोऽर्धाय, read यशसः अर्थाय; dat. sg. m. — for the sake) · भामिनि (voc. sg. f. — O noble lady)
 
 **Imagery, sound & craft:** The guru-waiting brahmin precedent: hardship endured for fame — Pāṇḍu's rhetoric stacking authorities toward one domestic act.
 
@@ -215,7 +215,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "So royal seers all, and brahmins austerity-wealthy, did exalted deeds for renown's sake, difficult…"
 
-**Word-by-word:** *tathā rāja-ṛṣayaḥ sarve brāhmaṇāḥ ca tapaḥ-dhanāḥ* (likewise all royal seers and brāhmaṇas rich in asceticism) · *cakkuḥ udyāvacaṃ karma yaśasaḥ arthāya duṣkaram* (have performed varied and arduous deeds for the sake of fame)
+**Word-by-word:** तथा (indecl. — likewise) · राजर्षयः (nom. pl. m. — royal seers: राज + ऋषि) · सर्वे (printed सरवे, read सर्वे; nom. pl. m. — all) · ब्राह्मणाः (nom. pl. m. — brāhmaṇas) · च (indecl. — and) · तपोधनाः (nom. pl. m. — rich in asceticism: तपस् + धन) · चक्रुः (printed चक्कुर्, read चक्रुः; perf. 3 pl. of √कृ — performed) · उच्चावचम् (printed उद्यावचं, read उच्चावचम्; acc. sg. n. — varied) · कर्म (acc. sg. n. — deed) · यशसः (gen. sg. n. — of fame) · अर्थाय (dat. sg. m. — for the sake) · दुष्करम् (acc. sg. n. — arduous)
 
 **Imagery, sound & craft:** *udyāvacam* — up-and-down, varied: the fame-seekers' deeds catalogued as miscellaneous ardour, rhetoric at full sail.
 
@@ -231,7 +231,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "Thou therefore Mādrī by raft indeed rescue her, O blameless one; by offspring-provision supreme renown attain…'"
 
-**Word-by-word:** *sā tvaṃ mādrīṃ plavena eva tāraya enām anindite* (therefore, O blameless one, rescue Mādrī as if with a raft) · *apatya-saṃvidhānena parāṃ kīrtim avāpnuhi* (by providing her with offspring, attain supreme renown)
+**Word-by-word:** सा (nom. sg. f. of तद् — you) · त्वम् (nom. sg. of त्वद् — you) · माद्रीम् (acc. sg. f. — Mādrī) · प्लवेन (instr. sg. m. — with a raft) · एव (printed प्रुवेनैव, read प्लवेन एव; indecl. — as if) · तारय (imper. 2 sg. causative of √तॄ — rescue) · एनाम् (acc. sg. f. of एनद् — her) · अनिन्दिते (voc. sg. f. — O blameless one) · अपत्यसंविधानेन (instr. sg. n. — by providing offspring: अपत्य + संविधान) · पराम् (acc. sg. f. — supreme) · कीर्तिम् (acc. sg. f. — renown) · अवाप्नुहि (printed अवाप्रहि, read अवाप्नुहि; imper. 2 sg. of अव + √आप् — attain)
 
 **Imagery, sound & craft:** The raft-plava: Mādrī drowning in childlessness, Kuntī's gift the raft — the plea's governing image arriving at its close.
 
@@ -249,7 +249,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** Kuntī said: "'Dharma indeed, in dharma-treatises declared, as you say so [it is]; therefore grace upon her I make, O delight of the Kurus…'"
 
-**Word-by-word:** *kuntī uvāca* (Kuntī said) · *dharmam vai dharma-śāstra-uktam yathā vadasi tat tathā* (the dharma declared in the treatises of law is indeed just as you say) · *tasmāt anugrahaṃ tasyāḥ karomi kuru-nandana* (therefore, O delight of the Kurus, I shall bestow this grace upon her)
+**Word-by-word:** धर्मम् (printed धर्म, read धर्मम्; acc. sg. m. — dharma) · वै (indecl. — indeed) · धर्मशास्त्रोक्तम् (acc. sg. n. — declared in the treatises of law: धर्मशास्त्र + उक्त) · यथा (indecl. — just as) · वदसि (pres. 2 sg. of √वद् — you say) · तत् (nom. sg. n. of तद् — that) · तथा (indecl. — so) · तस्मात् (abl. sg. m. of तद् — therefore) · अनुग्रहम् (acc. sg. m. — grace) · तस्याः (gen. sg. f. of तद् — upon her) · करोमि (pres. 1 sg. of √कृ — I shall bestow) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus)
 
 **Imagery, sound & craft:** Consent by citation: dharma as declared in the śāstras — Kuntī agrees not as wife-overruled but as jurist persuaded.
 
@@ -265,7 +265,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** Vaiśampāyana said: "Thus addressed, to Mādrī she spoke: 'Once think upon a deity; from that [one] for thee offspring fitting, undoubted, shall be…'"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *evam uktā abravīt mādrīṃ sakṛt cintaya daivatam* (thus addressed, Kuntī said to Mādrī: "Think once upon a deity") · *tasmāt te bhavitā apatyam anurūpam asaṃśayam* (from that god you shall undoubtedly obtain suitable offspring)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · माद्रीम् (acc. sg. f. — to Mādrī) · सकृत् (indecl. — once) · चिन्तय (imper. 2 sg. causative of √चिन्त् — think upon) · दैवतम् (acc. sg. n. — deity) · तस्मात् (abl. sg. m. of तद् — from that) · ते (dat. sg. of त्वद् — for you) · भविता (fut. 3 sg. of √भू — there shall be) · अपत्यम् (nom. sg. n. — offspring) · अनुरूपम् (nom. sg. n. — suitable) · असंशयम् (indecl. — undoubtedly)
 
 **Imagery, sound & craft:** *sakṛc cintaya* — think once: the mantra collapsed to a single act of thought, the gift's whole technology in two words.
 
@@ -281,7 +281,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "Then, that mantra performed by rule-seen rite, then the princess bathed, upon the couch entered indeed…"
 
-**Word-by-word:** *tataḥ mantre kṛte tasmin vidhi-dṛṣṭena karmaṇā* (then, when that mantra had been duly performed according to the prescribed rite) · *tataḥ rāja-sutā snātā śayane saṃviveśa ha* (the princess bathed and lay upon her couch)
+**Word-by-word:** ततः (indecl. — then) · मन्त्रे (loc. sg. m. — mantra) · कृते (pp. loc. sg. m. of √कृ — performed) · तस्मिन् (loc. sg. m. of तद् — that) · विधिदृष्टेन (instr. sg. n. — prescribed: विधि + दृष्ट) · कर्मणा (instr. sg. n. of कर्मन् — rite) · ततः (indecl. — then) · राजसुता (nom. sg. f. — princess) · स्नाता (printed स्राता, read स्नाता; pp. nom. sg. f. of √स्ना — bathed) · शयने (loc. sg. n. — upon the couch) · संविवेश (perf. 3 sg. middle of सम् + √विश् — lay down) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** Rule-seen rite, bath, couch: the procedure's three beats — mantra, purification, rest — in ritual order.
 
@@ -297,7 +297,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "Then Mādrī, reflecting alone, with mind went to the twin Aśvins; they two, having come, upon her twin sons begot — Nakula and Sahadeva, in beauty matchless on earth…"
 
-**Word-by-word:** *tataḥ mādrī vicārya ekā jagāma manasā aśvinau* (thereupon Mādrī, reflecting by herself, turned her mind to the twin Aśvins) · *tau āgamya sutau tasyāṃ janayām āsatuḥ yamau nakulaṃ sahadevaṃ ca rūpeṇa apratimau bhuvi* (coming to her, they begot upon her twin sons, Nakula and Sahadeva, unrivaled in beauty upon the earth)
+**Word-by-word:** ततः (indecl. — thereupon) · माद्री (nom. sg. f. — Mādrī) · विचार्य (gerund of वि + √चर् causative — reflecting) · एका (nom. sg. f. — alone) · जगाम (perf. 3 sg. of √गम् — turned) · मनसा (instr. sg. n. of मनस् — in mind) · अश्विनौ (acc. du. m. — to the twin Aśvins) · तौ (nom. du. m. of तद् — they) · आगम्य (gerund of आ + √गम् — coming) · सुतौ (acc. du. m. — twin sons) · तस्याम् (loc. sg. f. of तद् — upon her) · जनयामासतुः (periphrastic perf. 3 du. causative of √जन् — begot) · यमौ (acc. du. m. — twins) · नकुलम् (acc. sg. m. — Nakula) · सहदेवम् (acc. sg. m. — Sahadeva) · च (indecl. — and) · रूपेण (instr. sg. n. — in beauty) · अप्रतिमौ (nom. du. m. — unrivaled) · भुवि (loc. sg. f. — upon the earth)
 
 **Imagery, sound & craft:** *manasā jagāma* — she went by mind: the journey to the gods made interiorly, reflection as travel.
 
@@ -313,7 +313,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "Just so those two twins also a bodiless voice addressed: 'By dharma and by devotion indeed, and by character, by modesty too…'"
 
-**Word-by-word:** *tathā eva tau api yamau vāk uvāca aśarīriṇī* (for those twins also, an incorporeal voice spoke) · *dharmataḥ bhaktitaḥ ca eva śīlataḥ vinayaiḥ tathā* (in righteousness, in devotion, in character, and in discipline)
+**Word-by-word:** तथा (indecl. — likewise) · एव (printed तथैव — indeed) · तौ (nom. du. m. of तद् — those two) · अपि (indecl. — also) · यमौ (nom. du. m. — twins) · वाक् (nom. sg. f. of वाच् — voice) · उवाच (perf. 3 sg. of √वच् — spoke) · अशरीरिणी (nom. sg. f. — incorporeal: अ + शरीरिणी) · धर्मतः (abl. sg. m. — in righteousness) · भक्तितः (abl. sg. f. — in devotion) · च (indecl. — and) · एव (indecl. — indeed) · शीलतः (abl. sg. n. — in character) · विनयैः (instr. pl. m. — in discipline) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** The voice's ablative litany — by dharma, by devotion, by character, by modesty: excellence itemized as instruments.
 
@@ -329,7 +329,7 @@ Vaiśampāyana said: after the sons of Kuntī and the offspring of Dhṛtarāṣ
 
 **What happens:** "'Goodness-beauty-virtue-endowed, you two surpass the Aśvins even' — they shine exceedingly with splendour, beauty-wealth-endowment by…"
 
-**Word-by-word:** *sattva-rūpa-guṇa-upetau bhavataḥ ati-aśvinau iti* (endowed with goodness, beauty, and virtue, these two surpass even the Aśvins) · *bhāsate tejasā atyarthaṃ rūpa-draviṇa-sampadā* (they shine exceedingly with splendor and the wealth of loveliness)
+**Word-by-word:** सत्त्वरूपगुणोपेतौ (printed सत्वरूपगुणोपेतौ, read सत्त्वरूपगुणोपेतौ; nom. du. m. — endowed with goodness, beauty, and virtue: सत्त्व + रूप + गुण + उपेत) · भवतः (abl. sg. m. — than you) · अति (printed अत्यश्विनौ, read अति अश्विनौ; indecl. — beyond) · अश्विनौ (acc. du. m. — even the Aśvins) · इति (indecl. — thus) · भासते (pres. 3 sg. middle of √भास् — shine) · तेजसा (instr. sg. n. of तेजस् — with splendour) · अत्यर्थम् (printed अत्यर्थ, read अत्यर्थम्; indecl. — exceedingly) · रूपद्रविणसंपदा (instr. sg. f. — with the wealth of loveliness: रूप + द्रविण + संपदा)
 
 **Imagery, sound & craft:** Surpassing the fathers: *atyartham aśvinau* — the sons exceed their begetters, beauty-wealth as declared capital.
 

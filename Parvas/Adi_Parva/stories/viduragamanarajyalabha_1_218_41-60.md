@@ -18,7 +18,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** A specific decision or event appears in the collision of the two armies; the opposing warriors embodies it.
 
-**Word-by-word:** **इव** — like; as · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** पञ्चभिः (instr. pl. m. — five) · धिरदैः (instr. pl. m. — ? printed धिरदैर्मतैः, corrupt) · निरुद्धः (nom. sg. m. — obstructed) · इव (indecl. — like) · केसरी (nom. sg. m. — lion) · तस्य (gen. sg. m. — of him) · एते (nom. pl. m. — these) · युगपत् (indecl. — at once) · पञ्च (nom. pl. m. — five) · पञ्चभिः (instr. pl. m. — five) · निशितैः (instr. pl. m. — sharp) · शरैः (instr. pl. m. — arrows)
 
 **Imagery, sound & craft:** The central image is gleaming weapons; raining arrows frames it for the court.
 
@@ -34,7 +34,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The verse’s concrete step is the collision of the two armies, set in motion by Kṛṣṇa/Vāsudeva.
 
-**Word-by-word:** **वाजिनश्चैव** — belonging to the Vājin s (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** सारथिम् (acc. sg. m. — charioteer) · वाजिनः (acc. pl. m. — horses) · च (indecl. — and) · एव (indecl. — indeed) · निन्युः (perf. 3 pl. of √nī — led) · वैवस्वतक्षयम् (acc. sg. m. — abode of Yama: वैवस्वत + क्षय) · हताश्वात् (abl. sg. m. — whose horses were slain: हत + अश्व) · स्यन्दनश्रेष्ठात् (abl. sg. m. — from the excellent chariot) · अवरुह्य (gerund of ava-√ruh — having descended) · महारथः (nom. sg. m. — great charioteer)
 
 **Imagery, sound & craft:** golden chariots gives the image motion; royal feast fixes its scale.
 
@@ -50,7 +50,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** Kṛṣṇa/Vāsudeva is placed inside the collision of the two armies: “ranged in varied sword-maneuvers.”
 
-**Word-by-word:** **चचार** — performed; did; thought · **पाण्डवः** — a Pāṇḍava · **युगेष्वीषासु** — युग्म , युग्य etc. See p.854 (secure stem under the printed inflection) · **चैव** — and indeed · **हि** — for; indeed
+**Word-by-word:** चचार (perf. 3 sg. of √car — moved) · विविधान् (acc. pl. m. — various) · मार्गान् (acc. pl. m. — paths) · असिम् (acc. sg. m. — sword) · उद्यम्य (gerund of ud-√yam — having raised) · पाण्डवः (nom. sg. m. — the Pāṇḍava) · अश्वस्कन्धेषु (loc. pl. m. — on horses' shoulders) · चक्रेषु (loc. pl. n. — on wheels) · युगेषु (loc. pl. n. — on yokes) · ईषासु (loc. pl. f. — on shafts) · च (indecl. — and) · एव (indecl. — indeed) · हि (indecl. — indeed)
 
 **Imagery, sound & craft:** The image moves from golden chariots outward to gleaming weapons.
 
@@ -66,7 +66,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** Kṛṣṇa/Vāsudeva moves the scene past general talk and into the court’s recognition of royal birth.
 
-**Word-by-word:** **इव** — like; as · **च** — and · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** व्यचरत् (imperf. 3 sg. of vi-√car — moved about) · पातयन् (nom. sg. m. pres. ptc. caus. of √pat — felling; printed पातयज्) · शत्रून् (acc. pl. m. — enemies) · सुपर्णः (nom. sg. m. — Garuḍa) · इव (indecl. — like) · भोगिनः (acc. pl. m. — snakes) · विधनुष्कम् (acc. sg. m. — without bow) · विकवचम् (acc. sg. m. — without armour) · विरथम् (acc. sg. m. — without chariot) · च (indecl. — and) · समीक्ष्य (gerund of sam-√īkṣ — having observed) · तम् (acc. sg. m. — him)
 
 **Imagery, sound & craft:** Sound and sight meet around golden chariots, while gleaming weapons supplies the background.
 
@@ -82,7 +82,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The scene asks what Arjuna will do with the collision of the two armies; “the tigers among men” begins the answer.
 
-**Word-by-word:** **इव** — like; as · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** पञ्चभिः (instr. pl. m. — five) · धिरदैः (instr. pl. m. — ? printed धिरदैर्मतैः, corrupt) · निरुद्धः (nom. sg. m. — obstructed) · इव (indecl. — like) · केसरी (nom. sg. m. — lion) · तस्य (gen. sg. m. — of him) · एते (nom. pl. m. — these) · युगपत् (indecl. — at once) · पञ्च (nom. pl. m. — five) · पञ्चभिः (instr. pl. m. — five) · निशितैः (instr. pl. m. — sharp) · शरैः (instr. pl. m. — arrows)
 
 **Imagery, sound & craft:** golden chariots gives the verse rhythm; the listening assembly gives it depth.
 
@@ -98,7 +98,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The narrative ties Kṛṣṇa/Vāsudeva’s movement to the collision of the two armies.
 
-**Word-by-word:** The OCR cell has no securely separable lexical token; the translation is used, and no positional word-meanings are invented.
+**Word-by-word:** तस्मिन् (loc. sg. n. — that) · महारथे (loc. sg. m. — great chariot) · युद्धे (loc. sg. n. — battle) · प्रवृत्ते (loc. sg. n. — begun) · शरवृष्टिभिः (instr. pl. f. — with showers of arrows: शर + वृष्टि) · रथध्वजपताकाः (nom. pl. f. — chariot banners and flags: रथ + ध्वज + पताका) · च (indecl. — and) · सर्वम् (nom. sg. n. — all) · अन्तरधीयत (imperf. 3 sg. pass. — disappeared)
 
 **Imagery, sound & craft:** golden chariots and gleaming weapons give the verse its visible grain; “When that great chariot-battle raged with showers of” places them in relation.
 
@@ -114,7 +114,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The turn is practical rather than ornamental: Arjuna handles the collision of the two armies.
 
-**Word-by-word:** **त्त्रवृत्तं** — √ 1. and √ 3. दा (secure stem under the printed inflection) · **चिरं** — long; for a long time · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** प्रवृत्तम् (nom. sg. n. — continued; printed त्त्रवृत्तं) · चिरम् (acc. sg. m. — long) · कालम् (acc. sg. m. — time) · युद्धम् (nom. sg. n. — battle) · समम् (nom. sg. n. — equal) · इव (indecl. — as if) · अभवत् (imperf. 3 sg. — became) · रथेन (instr. sg. m. — with chariot) · तान् (acc. pl. m. — them) · महाबाहुः (nom. sg. m. — mighty-armed) · अर्जुनः (nom. sg. m. — Arjuna; printed जुनो) · व्यधमत् (imperf. 3 sg. of vi-√dham — scattered) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** The line’s visual force comes from golden chariots against the listening assembly.
 
@@ -130,7 +130,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The range’s larger problem reaches Karṇa as the collision of the two armies.
 
-**Word-by-word:** **कर्णोऽस्रविदुषां** — Karṇa (secure stem under the printed inflection) · **वारयामास** — the hair of any animal's tail (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** तम् (acc. sg. m. — him) · आपतन्तम् (acc. sg. m. pres. ptc. of ā-√pat — rushing) · रोषेण (instr. sg. m. — with anger; printed रष्ट्रेव) · महाबाहुः (nom. sg. m. — mighty-armed) · धनुर्धरः (nom. sg. m. — bowman) · कर्णः (nom. sg. m. — Karṇa) · अस्त्रविदुषाम् (gen. pl. m. — of those knowing weapons; printed अस्रविदुषां) · श्रेष्ठः (nom. sg. m. — best) · वारयामास (perf. 3 sg. caus. of √vṛ — checked) · सायकैः (instr. pl. m. — with arrows)
 
 **Imagery, sound & craft:** gleaming weapons is the emblem; raining arrows is the setting.
 
@@ -146,7 +146,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The scene changes by making Indra/Śakra answer the collision of the two armies.
 
-**Word-by-word:** **स** — he; that · **पार्थों** — of Tānva (secure stem under the printed inflection) · **वासविर्वज्रसन्निभान्** — ‘ Indra 's son’, of Arjuna (secure stem under the printed inflection) · **त्रीज्शरान्संदधे** — mf n. ‘protecting’ See अंस -, अङ्गुलि -, आतप -, कटि -, गिरि -, गो -, तनु -, तल -, त्वक् -, वध (secure stem under the printed inflection) · **पाण्डवः** — a Pāṇḍava
+**Word-by-word:** सः (nom. sg. m. — he) · तेन (instr. sg. m. — by him) · अभिहतः (nom. sg. m. — struck) · पार्थः (nom. sg. m. — son of Pṛthā; printed पार्थों) · वासविः (nom. sg. m. — son of Vasava) · वज्रसन्निभान् (acc. pl. m. — like thunderbolts: वज्र + सन्निभ) · त्रीन् (acc. pl. m. — three; printed त्रीज्) · शरान् (acc. pl. m. — arrows) · संदधे (perf. 3 sg. of sam-√dhā — fixed) · क्रुद्धः (nom. sg. m. — angry) · वधात् (abl. sg. m. — from killing) · क्रुद्धस्य (gen. sg. m. — of the angry) · पाण्डवः (nom. sg. m. — the Pāṇḍava)
 
 **Imagery, sound & craft:** The scene is staged with gleaming weapons and closed by raining arrows.
 
@@ -162,7 +162,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The range narrows to the collision of the two armies; Karṇa supplies the action.
 
-**Word-by-word:** **तैः** — by them; with those · **कर्णं** — Karṇa · **परपुरंजयम्** — conquering an enemy's city; etc (secure stem under the printed inflection)
+**Word-by-word:** तैः (instr. pl. m. — by those) · शरैः (instr. pl. m. — arrows) · आहतम् (acc. sg. m. — struck) · कर्णम् (acc. sg. m. — Karṇa) · ध्वजयष्टिम् (acc. sg. f. — banner staff: ध्वज + यष्टि) · उपाश्रितम् (acc. sg. m. — clinging) · अपोवाह (perf. 3 sg. of apa-√vah — carried away) · रथात् (abl. sg. m. — from the chariot) · युक्तम् (acc. sg. m. — yoked? printed याशु, corrupt) · सूतः (nom. sg. m. — charioteer) · परपुरञ्जयम् (acc. sg. m. — conqueror of enemy cities; printed परपुरंजयम्)
 
 **Imagery, sound & craft:** golden chariots dominates the foreground, and gleaming weapons broadens the scene.
 
@@ -178,7 +178,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The frame tightens around the court’s recognition of royal birth as Karṇa acts.
 
-**Word-by-word:** **ततः** — then; thereafter · **कर्णे** — Karṇa (secure stem under the printed inflection) · **धार्तराष्ट्रान्महाभयम्** — mf n. belonging to Dhṛtarāṣṭra (secure stem under the printed inflection) · **विवेश** — वयति , °ते , to interweave (secure stem under the printed inflection) · **समुदग्राश्च** — a metre containing 76 syllables (secure stem under the printed inflection) · **पाण्डवान्त्रसमीक्ष्य** — Pāṇḍava (secure stem under the printed inflection) · **तु** — but
+**Word-by-word:** ततः (indecl. — then) · पराजिते (loc. sg. m. — defeated) · कर्णे (loc. sg. m. — Karṇa) · धार्तराष्ट्रान् (acc. pl. m. — the sons of Dhṛtarāṣṭra) · महाभयम् (nom. sg. n. — great fear) · विवेश (perf. 3 sg. of √viś — entered) · समुदग्राः (nom. pl. m. — highly exultant) · च (indecl. — and) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas; printed पाण्डवान्त्र) · समीक्ष्य (gerund — having observed) · तु (indecl. — but)
 
 **Imagery, sound & craft:** “Then, when Karṇa was defeated and they beheld” turns royal feast into the verse’s hinge; the listening assembly gives the eye a resting place.
 
@@ -194,7 +194,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The narrator lets Śakuni/Saubala carry the collision of the two armies into its next posture.
 
-**Word-by-word:** **सौबलो** — Saubala; son of Subala, Śakuni (secure stem under the printed inflection) · **गिरा** — of 1. गि॑र् (secure stem under the printed inflection) · **चापि** — and also
+**Word-by-word:** प्रकम्पितम् (acc. sg. n. — shaken; printed त्प्रकम्पितम्) · अत्यर्थम् (indecl. — greatly) · तत् (acc. sg. n. — that) · दृष्ट्वा (gerund — having seen; printed दृष्ठा) · सौबलः (nom. sg. m. — son of Subala) · बलम् (acc. sg. n. — army) · गिरा (instr. sg. f. — with speech) · मधुरया (instr. sg. f. — sweet) · च (indecl. — and) · अपि (indecl. — also) · समाश्वासयत (imperf. 3 sg. caus. of sam-ā-√śvas — consoled) · असकृत् (indecl. — repeatedly)
 
 **Imagery, sound & craft:** “Seeing that army violently shaken” asks the reader to see a river of armies before parsing the listening assembly.
 
@@ -210,7 +210,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** Duryodhana confronts the detail that governs the collision of the two armies.
 
-**Word-by-word:** **पार्थप्रपीडितम्** — of Tānva (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** धार्तराष्ट्रः (nom. sg. m. — son of Dhṛtarāṣṭra; printed धार्राष्ट्रस्) · ततः (indecl. — then) · सर्वैः (instr. pl. m. — with all) · दुर्योधनपुरःसरैः (instr. pl. m. — with Duryodhana at their head: दुर्योधन + पुरःसर) · धृतम् (nom. sg. n. — held) · तु (indecl. — but; printed त्प्) · पुनः (indecl. — again) · एव (indecl. — indeed) · आसीत् (imperf. 3 sg. — was) · बलम् (nom. sg. n. — army; printed हलं) · पार्थप्रपीडितम् (nom. sg. n. — oppressed by the sons of Pṛthā: पार्थ + प्रपीडित)
 
 **Imagery, sound & craft:** a river of armies marks rank and presence; the listening assembly marks atmosphere.
 
@@ -226,7 +226,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** A visible turn comes when Bhīma engages the court’s recognition of royal birth.
 
-**Word-by-word:** **ततो** — then; from that · **दुर्योधनं** — Duryodhana · **भीमो** — Bhīma; terrible
+**Word-by-word:** ततः (indecl. — then) · दुर्योधनम् (acc. sg. m. — Duryodhana) · दृष्ट्वा (gerund — having seen; printed दरष्ट्या) · भीमः (nom. sg. m. — Bhīma) · भीमपराक्रमः (nom. sg. m. — of terrible valor: भीम + पराक्रम) · अक्रुध्यत् (imperf. 3 sg. of √krudh — became angry) · सः (nom. sg. m. — he) · महाबाहुः (nom. sg. m. — mighty-armed) · अगारम् (acc. sg. n. — house) · जातुषम् (acc. sg. n. — made of lac) · स्मरन् (nom. sg. m. pres. ptc. of √smṛ — remembering)
 
 **Imagery, sound & craft:** The verse works by contrast, setting faces reading conduct beside the listening assembly.
 
@@ -242,7 +242,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** the opposing warriors becomes the instrument through which the collision of the two armies advances.
 
-**Word-by-word:** **ततः** — then; thereafter · **संग्रामशिरसि** — = -मूर्धन् (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** ततः (indecl. — then) · संग्रामशिरसि (loc. sg. n. — at the head of battle: संग्राम + शिरस्) · ददर्श (perf. 3 sg. of √dṛś — saw) · विपुलद्रुमम् (acc. sg. m. — mighty tree: विपुल + द्रुम) · आयामवन्तम् (acc. sg. m. — of great length; printed आयामभूतं) · तिष्ठन्तम् (acc. sg. m. pres. ptc. of √sthā — standing) · स्कन्धपञ्चाशदुन्नतम् (acc. sg. m. — towering fifty? स्कन्ध + पञ्चाशत् + उन्नत)
 
 **Imagery, sound & craft:** The picture is compact: meeting weapons and dust, then the listening assembly.
 
@@ -258,7 +258,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The action becomes legible through Indra/Śakra and the court’s recognition of royal birth.
 
-**Word-by-word:** **महास्कन्धं** — ‘large-shouldered, high- sh° ’, a camel (secure stem under the printed inflection) · **शक्रध्वजमिवोच्छ्रितम्** — I° 's banner (secure stem under the printed inflection) · **च** — and
+**Word-by-word:** महास्कन्धम् (acc. sg. m. — with great trunk: महा + स्कन्ध) · महोत्सेधम् (acc. sg. m. — of great height: महा + उत्सेध) · शक्रध्वजम् (acc. sg. m. — Indra's banner: शक्र + ध्वज) · इव (indecl. — like) · उच्छ्रितम् (acc. sg. m. — raised) · तम् (acc. sg. m. — it) · उत्पाट्य (gerund of ut-√paṭ — having uprooted) · च (indecl. — and) · पाणिभ्याम् (instr. dual m. — with both hands) · उद्यम्य (gerund of ud-√yam — having raised) · चरणौ (acc. dual m. — feet) · अपि (indecl. — also)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting banner-tips imply the listening assembly.
 
@@ -274,7 +274,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** At this point Arjuna reshapes the collision of the two armies.
 
-**Word-by-word:** **वज्रपाणिरिवासुरान्** — ‘thunderbolt-handed’, wielding a th° (secure stem under the printed inflection) · **भीमसेनभयार्तानि** — Bhīmasena (secure stem under the printed inflection) · **च** — and
+**Word-by-word:** अभिपेदे (perf. 3 sg. of abhi-√pad — attacked) · परान् (acc. pl. m. — enemies) · संक्रुद्धः (nom. sg. m. — enraged; printed सङ्को) · वज्रपाणिः (nom. sg. m. — thunderbolt-wielder) · इव (indecl. — like) · असुरान् (acc. pl. m. — demons) · भीमसेनभयार्तानि (nom. pl. n. — afflicted by fear of Bhīmasena: भीमसेन + भय + आर्त) · फल्गुनाभिहतानि (nom. pl. n. — struck by Phalguna: फल्गुन + अभिहत) · च (indecl. — and)
 
 **Imagery, sound & craft:** meeting weapons and dust defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -290,7 +290,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** Instead of leaving the royal gift-giving abstract, the verse gives it to the royal giver.
 
-**Word-by-word:** **न** — not/no · **शेकुस्तान्यनीकानि** — शेकु , शेकु-ष्ठ (secure stem under the printed inflection) · **धार्तराष्ट्राण्युदीक्षितुम्** — mf n. belonging to Dhṛtarāṣṭra (secure stem under the printed inflection) · **तानि** — those (neuter plural) · **च** — and
+**Word-by-word:** न (indecl. — not) · शेकुः (perf. 3 pl. of √śak — were able) · तानि (nom. pl. n. — those) · अनीकानि (nom. pl. n. — armies) · धार्तराष्ट्राणि (nom. pl. n. — of the sons of Dhṛtarāṣṭra) · उदीक्षितुम् (inf. of ud-√īkṣ — to look up at) · तानि (nom. pl. n. — those) · संभ्रान्तयोधानि (nom. pl. n. — with bewildered warriors: संभ्रान्त + योध) · श्रान्तवाजिगजानि (nom. pl. n. — with tired horses and elephants: श्रान्त + वाजिन् + गज) · च (indecl. — and)
 
 **Imagery, sound & craft:** The image-field is carried by an elephant’s mass; horse-trampling speed surrounds it with atmosphere.
 
@@ -306,7 +306,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** Bhīma intervenes where the royal gift-giving matters most.
 
-**Word-by-word:** **प्राकालयद्धीमो** — 2. प्राति , to fill (secure stem under the printed inflection) · **मारुतः** — mf n. or मारुत॑ relating or belonging to the Marut s, proceeding from or consisting of the M° s etc. etc (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** दिशः (acc. pl. f. — directions) · प्राकालयत् (imperf. 3 sg. caus. of pra-√kal — drove) · भीमः (nom. sg. m. — Bhīma; printed द्धीमो) · दिवि इव (indecl. — as in the sky; printed दिवीव) · अभ्राणि (acc. pl. n. — clouds) · मारुतः (nom. sg. m. — wind) · तान् (acc. pl. m. — them) · निवृत्तान् (acc. pl. m. — turned back; printed निवृत्ता्न्) · निरानन्दान् (acc. pl. m. — joyless) · नरवारणवाजिनः (acc. pl. m. — men, elephants and horses: नर + वारण + वाजिन्)
 
 **Imagery, sound & craft:** The verse lets an elephant’s mass absorb the action and the listening assembly witness it.
 
@@ -322,7 +322,7 @@ The five foes destroy Bhīma’s charioteer and horses. He leaps down, fights wi
 
 **What happens:** The verse follows the opposing warriors into the collision of the two armies, letting “they (the Pāṇḍavas) neither pursued nor struck them” mark the shift.
 
-**Word-by-word:** **दारुणम्** — दारुण॑ and दा॑रुण , mf n. hard, harsh (secure stem under the printed inflection) · **स्वमेव** — mf n. own, one's own, my own, thy own, his own, her own, our own, their own etc. , etc. etc (secure stem under the printed inflection) · **क्षत्रियाः** — kṣatriyas; warriors
+**Word-by-word:** न (indecl. — not) · अनुससुः (printed; ?) · न (indecl. — not) · च (indecl. — and) · अजप्नुः (printed; ?) · ऊचुः (perf. 3 pl. of √vac — said) · किंचित् (acc. sg. n. — anything) · च (indecl. — and) · दारुणम् (acc. sg. n. — dreadful) · स्वम् (acc. sg. n. — own) · एव (indecl. — indeed) · शिबिरम् (acc. sg. n. — camp) · जग्मुः (perf. 3 pl. of √gam — went) · क्षत्रियाः (nom. pl. m. — Kṣatriyas) · शरविक्षताः (nom. pl. m. — wounded by arrows: शर + विक्षत)
 
 **Imagery, sound & craft:** The verse’s craft is compression: gleaming weapons and raining arrows do the narrative work.
 

@@ -20,7 +20,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Indra and the gods agree with Nārāyaṇa to descend by portions.
 
-**Word-by-word:** *nārāyaṇena saha saṃvidam cakāra* (made a compact with Nārāyaṇa) · *avartitum mahīm svargāt* (to descend to earth from heaven) · *aṃśataḥ* (by a portion) · *sahitaḥ suraiḥ* (with the gods).
+**Word-by-word:** अथ (indecl. — now) · नारायणेन (instr. sg. m. — with Nārāyaṇa) · इन्द्रः (nom. sg. m. — Indra) · चकार (perf. 3 sg. of √kṛ — made) · सह (indecl. — together) · संविदम् (acc. sg. f. — agreement) · अवतर्तुम् (inf. of √tṝ — to descend) · महीम् (acc. sg. f. — earth) · स्वर्गात् (abl. sg. m. — from heaven) · अंशतः (indecl. — by a portion) · सहितः (nom. sg. m. — accompanied) · सुरैः (instr. pl. m. — by the gods)
 
 **Imagery, sound & craft:** The first verse is an agreement, not an action: the descent is planned before it happens.
 
@@ -36,7 +36,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** After instructing the gods, Śakra leaves Nārāyaṇa's abode.
 
-**Word-by-word:** *ādiśya svayam śakraḥ* (Śakra having himself instructed) · *sarvān divaukasaḥ* (all heaven-dwellers) · *nirjagāma* (departed) · *kṣayān nārāyaṇasya* (from Nārāyaṇa's abode).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The departure from the highest abode marks the fall into the world.
 
@@ -52,7 +52,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** The gods descend for their foes' destruction and the worlds' welfare.
 
-**Word-by-word:** *amarārivināśāya* (for destroying the immortal's foes) · *sarvalokahitāya ca* (and for all worlds' welfare) · *avateruḥ krameṇa eva* (descended in order) · *divaukasaḥ* (heaven-dwellers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two purposes, destruction and welfare, balance the descent.
 
@@ -66,7 +66,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** The celestials are born in sage and royal lineages as they wish.
 
-**Word-by-word:** *brahmarṣivaṃśeṣu* (in the lineages of brahmarṣis) · *pārthivarṣikuleṣu ca* (and in royal sage families) · *jajñire yathākāmam* (were born as desired) · *divaukasaḥ* (the heaven-dwellers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two lineages, priestly and royal, map the epic's cast.
 
@@ -80,7 +80,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** The born gods slay many kinds of beings.
 
-**Word-by-word:** *dānavān rākṣasāṃś ca eva* (Dānavas and Rākṣasas) · *gandharvān pannagān tathā* (Gandharvas and Pannagas) · *puruṣādāni anyāni* (other man-eaters) · *jaghnuḥ anekaśaḥ* (they slew in many ways).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The list of foes mirrors the Asura wombs from chapter 65.
 
@@ -94,7 +94,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** The foes cannot kill the gods' portions even in childhood.
 
-**Word-by-word:** *na tān balasthān bālye api jaghnuḥ* (they could not slay those mighty even in childhood) · *bharatasattama* (O best of the Bharatas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Invulnerable children are the epic's signature.
 
@@ -108,7 +108,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Janamejaya asks about all classes of beings.
 
-**Word-by-word:** *devadānavasaṅgānām* (hosts of Devas and Dānavas) · *gandharvāpsarasām* (of Gandharvas and Apsarases) · *yakṣarakṣasām* (of Yakṣas and Rākṣasas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The listener's catalogue frames the coming catalogue.
 
@@ -122,7 +122,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** He wants the whole origin of all creatures from the start.
 
-**Word-by-word:** *śrotum icchāmi tattvena* (I wish to hear truly) · *saṃbhavam kṛtsnam āditaḥ* (the whole origin from the beginning) · *prāṇinām sarveṣām* (of all living beings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "From the very beginning" sets the cosmological scale.
 
@@ -136,7 +136,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Bowing to Brahmā, he promises the rise and dissolution of worlds from the gods.
 
-**Word-by-word:** *hanta te kathayiṣyāmi* (come now, I will tell you) · *namaskṛtya svayaṃbhuve* (having bowed to the Self-Born) · *prabhavāpyayam* (origination and dissolution).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The bow again consecrates the recital.
 
@@ -150,7 +150,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Brahmā's six mind-born sages are named.
 
-**Word-by-word:** *mānasāḥ putrāḥ* (mind-born sons) · *ṣaṇ maharṣayaḥ* (six great sages) · *marīci atri aṅgirasaḥ pulastyaḥ pulahaḥ kratuḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names are chanted as a foundation.
 
@@ -166,7 +166,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Kaśyapa fathers creatures on Dakṣa's thirteen daughters.
 
-**Word-by-word:** *marīceḥ kaśyapaḥ putraḥ* (Kaśyapa, son of Marīci) · *kaśyapāt imāḥ prajāḥ prajajñire* (from Kaśyapa these creatures were born) · *dakṣakanyā trayodaśa* (thirteen daughters of Dakṣa).
+**Word-by-word:** मरीचेः (gen. sg. m. — of Marīci) · कश्यपः (nom. sg. m. — Kaśyapa) · पुत्रः (nom. sg. m. — son) · कश्यपात् (abl. sg. m. — from Kaśyapa) · तु (indecl. — but) · इमाः (nom. pl. f. — these) · प्रजाः (nom. pl. f. — creatures) · प्रजज्ञिरे (perf. 3 pl. of √jan — were born) · महाभागाः (nom. pl. f. — greatly fortunate) · दक्षकन्याः (nom. pl. f. — daughters of Dakṣa: दक्ष + कन्या) · त्रयोदश (nom. pl. f. — thirteen)
 
 **Imagery, sound & craft:** One father and thirteen mothers generate all life.
 
@@ -180,7 +180,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Twelve daughters are named.
 
-**Word-by-word:** *aditiḥ ditiḥ danuḥ kālā danāyuḥ siṃhikā tathā* · *krodhā prādhā ca viśvā ca vinatā kapilā muniḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Each name carries the fate of its children.
 
@@ -194,7 +194,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Kadrū completes the thirteen; their offspring are countless.
 
-**Word-by-word:** *kadrūḥ ca* (and Kadrū) · *dakṣakanya eva* (indeed Dakṣa's daughters) · *pūtrapautram anantakam* (endless sons and grandsons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Endless" admits the lists are only samples.
 
@@ -208,7 +208,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** The twelve Ādityas, world-lords, are born of Aditi.
 
-**Word-by-word:** *adityām dvādaśa ādityāḥ* (twelve Ādityas in Aditi) · *saṃbhūtāḥ bhuvaneśvarāḥ* (born, lords of worlds) · *nāmataḥ kīrtayiṣyāmi* (I shall name them).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Names as a sacred inventory.
 
@@ -222,7 +222,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Ten Ādityas are named.
 
-**Word-by-word:** *dhātā mitraḥ aryamā śakraḥ varuṇaḥ aṃśaḥ eva ca* · *bhagaḥ vivasvān pūṣā ca savitā daśamaḥ tathā*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names pair cosmic functions: sun, wind, water.
 
@@ -236,7 +236,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Tvaṣṭṛ is eleventh, Viṣṇu twelfth, and yet greatest.
 
-**Word-by-word:** *tvāṣṭā* (Tvaṣṭṛ) · *dvādaśaḥ viṣṇuḥ ucyate* (Viṣṇu is called twelfth) · *jaghanyajaḥ sarveṣām* (born last of all) · *guṇādhikaḥ* (greater in qualities).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Born last, greater than all" is a paradox of divine rank.
 
@@ -250,7 +250,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Diti's one son is Hiraṇyakaśipu, with five famous sons.
 
-**Word-by-word:** *diteḥ eka eva putraḥ* (Diti's single son) · *hiraṇyakaśipuḥ smṛtaḥ* (remembered as Hiraṇyakaśipu) · *pañca putrāḥ mahātmanaḥ* (five sons of the great soul).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The single son with many sons models the tree.
 
@@ -264,7 +264,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** The five sons are named in order.
 
-**Word-by-word:** *prahlādaḥ pūrvajaḥ teṣām* (Prahlāda the eldest) · *saṃhlādaḥ tadanantaram* (Saṃhlāda after) · *anuhlādaḥ tṛtīyaḥ* (Anuhlāda third) · *śibi bāṣkalau* (Śibi and Bāṣkala).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The rhyming names mark a family.
 
@@ -278,7 +278,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Prahlāda's three sons are named.
 
-**Word-by-word:** *prahlādasya trayaḥ putrāḥ* (three sons of Prahlāda) · *khyātāḥ sarvatra* (famed everywhere) · *virocanaḥ kumbhaḥ nikumbhaḥ ca*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The generations descend steadily.
 
@@ -292,7 +292,7 @@ Indra, with the gods, strikes a compact with Nārāyaṇa to descend from heaven
 
 **What happens:** Virocana's son is Bali; Bali's son is Bāṇa.
 
-**Word-by-word:** *virocanasya putraḥ baliḥ ekaḥ pratāpavān* (Virocana's one mighty son Bali) · *baleḥ prathitaḥ putraḥ* (Bali's famed son) · *bāṇaḥ nāma mahāsuraḥ* (the great Asura named Bāṇa).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The line narrows to famous names.
 

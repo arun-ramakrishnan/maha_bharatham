@@ -20,7 +20,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Five more daughters of Krodhavaśā are named.
 
-**Word-by-word:** *mātaṅgī atha śārdūlī śvetā surabhiḥ eva ca* (Mātaṅgī, then Śārdūlī, Śvetā, Surabhi) · *sarvalakṣaṇasaṃpannā* (endowed with all marks) · *surasā ca eva bhāminī* (and the lovely Surasā).
+**Word-by-word:** मातङ्गी (nom. sg. f. — Mātaṅgī) · तु (indecl. — but) · अथ (indecl. — now) · शार्दूली (nom. sg. f. — Śārdūlī) · श्वेता (nom. sg. f. — Śvetā) · सुरभिः (nom. sg. f. — Surabhi) · एव (indecl. — indeed) · च (indecl. — and) · सर्वलक्षणसंपन्ना (nom. sg. f. — endowed with all marks: सर्व + लक्षण + संपन्न) · सुरसा (nom. sg. f. — Surasā) · च (indecl. — and) · एव (indecl. — indeed) · भामिनी (nom. sg. f. — passionate woman)
 
 **Imagery, sound & craft:** Names evoke animals: elephant, tiger, white, fragrance.
 
@@ -34,7 +34,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Mṛgī bears deer; Mṛgamandā bears bears and antelopes.
 
-**Word-by-word:** *apatyam mṛgāḥ sarve mṛgyāḥ* (all deer are Mṛgī's offspring) · *ṛkṣāḥ ca mṛgamandāyāḥ* (and bears of Mṛgamandā) · *sṛmarāḥ ca* (and sṛmaras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The mother-name *mṛgī* literally means doe.
 
@@ -48,7 +48,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Bhadramanā bears Airāvata, Indra's elephant.
 
-**Word-by-word:** *tataḥ airāvatam nāgam jajñe bhadramanāḥ sutam* (then Bhadramanā bore the elephant Airāvata as son) · *airāvataḥ sutaḥ tasyāḥ* (Airāvata was her son) · *devanāgaḥ mahāgajaḥ* (the divine elephant, great elephant).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The white elephant of the gods is born of wrath.
 
@@ -62,7 +62,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Harī bears monkeys, vānaras, and golāṅgūlas.
 
-**Word-by-word:** *haryāḥ harayaḥ apatyam* (Harī's offspring are monkeys) · *vānarāḥ ca tarasvinaḥ* (and swift vānaras) · *golāṅgūlān ca* (and golāṅgūlas) · *bhadram te* (blessings on you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The blessing mid-list is a warm, human aside.
 
@@ -76,7 +76,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Śārdūlī bears lions, tigers, and panthers.
 
-**Word-by-word:** *śārdūlī siṃhān vyāghrān anekaśaḥ* (Śārdūlī lions and tigers many) · *dvīpinaḥ ca mahāsatvān* (and mighty panthers) · *sarvān eva na saṃśayaḥ* (all of them, no doubt).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "No doubt" is a rare note of certainty.
 
@@ -90,7 +90,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Mātaṅgī bears elephants; Śvetā bears the quarter-elephant Śveta.
 
-**Word-by-word:** *mātaṅgī api mātaṅgani apatyāni* (Mātaṅgī too had elephants as offspring) · *diśām gajam śvetākhyam* (the quarter-elephant named Śveta) · *śvetā ajanayat āśugam* (Śvetā bore the swift one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Elephant-mothers named "elephantish" and "white".
 
@@ -104,7 +104,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Surabhi bears Rohiṇī and Gandharvī.
 
-**Word-by-word:** *tathā duhitarau rājan surabhiḥ vyajāyata* (likewise Surabhi bore two daughters) · *rohiṇī ca eva* (and Rohiṇī) · *gandharvī tu yaśasvinī* (and the renowned Gandharvī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The milk-cow Surabhi mothers horses and cattle.
 
@@ -118,7 +118,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Vimalā and Analā are named; cattle come from Rohiṇī, horses from Gandharvī.
 
-**Word-by-word:** *vimalām api* (and Vimalā) · *analām api bhārata* (and Analā, O Bhārata) · *rohiṇyām jajñire gāvaḥ* (in Rohiṇī were born cattle) · *gandharvyām vājinaḥ sutāḥ* (in Gandharvī, horses as sons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Cattle and horses as cousins of the wild.
 
@@ -132,7 +132,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Irā's three daughters mother the plant world.
 
-**Word-by-word:** *irāyāḥ kanyakāḥ jātāḥ tisraḥ kamalalocanāḥ* (three lotus-eyed daughters were born of Irā) · *vanaspatīnām vṛkṣāṇām vīrudhām ca eva mātaraḥ* (mothers of vanaspatis, trees, and creepers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The plant kingdom gets a family tree.
 
@@ -146,7 +146,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Latā, Ruhā, and Vīrudh are named; trees that fruit without blossoms are introduced.
 
-**Word-by-word:** *latā ruhe ca dve prokte* (two are named Latā and Ruhā) · *vīrudhām ca eva tāḥ smṛtāḥ* (they are remembered with Vīrudh) · *gṛhṇanti ye vinā puṣyam phalāni taravaḥ* (trees that bear fruit without blossoms).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Latā (creeper) and Ruhā (growth) are verbs become mothers.
 
@@ -160,7 +160,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Fruit-without-blossom trees are Latā's sons (vanaspatis); blossom-fruiting trees are Ruhā's.
 
-**Word-by-word:** *latāsutāḥ te vijñeyāḥ* (know them as Latā's sons) · *tān eva āhuḥ vanaspatīn* (they call them vanaspatis) · *puṣpaiḥ phalagrahān vṛkṣān ruhāyāḥ prasavam viduḥ* (trees bearing fruit through flowers are known as Ruhā's offspring).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A botanical distinction (fruit without flower vs flower then fruit) in mythic terms.
 
@@ -176,7 +176,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Vīrudh's progeny (vines, grasses, etc.) close her line.
 
-**Word-by-word:** *latāgulmāni vṛkṣāḥ ca tvaksāratṛṇajantavaḥ* (vines, thickets, trees, bamboos, grasses, creatures) · *vīrudhaḥ yāḥ prajāḥ* (the progeny of Vīrudh) · *tatra vaṃśaḥ samāpyate* (there her lineage concludes).
+**Word-by-word:** लतासुताः (nom. pl. m. — sons of creepers: लता + सुत) · ते (nom. pl. m. — they) · विज्ञेयाः (nom. pl. m. — to be known) · तान् (acc. pl. m. — them) · एव (indecl. — indeed) · आहुः (perf. 3 pl. of √ah — call) · वनस्पतीन् (acc. pl. m. — trees) · पुष्पैः (instr. pl. n. — with flowers) · फलग्रहान् (acc. pl. m. — fruit-bearing: फल + ग्रह) · वृक्षात् (abl. sg. m. — from a tree) · रुहायाः (gen. sg. f. — of a shoot; printed रुहायाः) · प्रसवम् (acc. sg. m. — offspring) · विदुः (perf. 3 pl. of √vid — know)
 
 **Imagery, sound & craft:** "Her lineage concludes" is a rare closing formula mid-text.
 
@@ -190,7 +190,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Analā bears seven cluster-fruited trees.
 
-**Word-by-word:** *saptapiṇḍaphalān vṛkṣān* (seven cluster-fruited trees) · *analā api vyajāyata* (Analā too bore).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Seven is a ritual number of completeness.
 
@@ -204,7 +204,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Analā's daughter Śukī, Surasā's son Kaṅka, and Śyenī's two sons are named.
 
-**Word-by-word:** *analāyāḥ śukī putrī* (Analā's daughter Śukī) · *kaṅkaḥ tu surasāsutaḥ* (and Kaṅka, Surasā's son) · *aruṇasya bhāryā śyenī* (Aruṇa's wife Śyenī) · *vīryavantau mahābalau* (two vigorous, mighty).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The families interweave birds and trees.
 
@@ -224,7 +224,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Śyenī bears Sampāti and Jaṭāyu; Surasā bears Nāgas, Kadrū Pannagas.
 
-**Word-by-word:** *sampātim janayām āsa vīryavantam jaṭāyuṣam* (she bore Sampāti and the vigorous Jaṭāyu) · *surasā ajanayat nāgān* (Surasā bore the Nāgas) · *kadrūḥ putrān tu pannagān* (Kadrū the Pannagas as sons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The vultures and serpents share a chapter.
 
@@ -238,7 +238,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Garuḍa and Aruṇa are Vinatā's sons; the origin of all great beings is concluded.
 
-**Word-by-word:** *dvau putrau vinatāyāḥ* (two sons of Vinatā) · *vikhyātau garuḍa aruṇau* (famed Garuḍa and Aruṇa) · *sarveṣām mahatām prabhavaḥ kīrtitaḥ samyak* (the origin of all great beings duly told).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The chapter ends where the great families begin to close.
 
@@ -252,7 +252,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** Hearing the account frees from sin, gives omniscience and delight.
 
-**Word-by-word:** *yam śrutvā puruṣaḥ samyak* (having heard which a person fully) · *śakto bhavati pāpmanaḥ* (becomes free from sin) · *sarvajñatām ca labhate* (and attains omniscience) · *ratim agyāṃ ca vindati* (and obtains supreme delight).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The promise is vast: omniscience for a listener.
 
@@ -266,7 +266,7 @@ The nine daughters of Krodhavaśā are completed: Mātaṅgī, Śārdūlī, Śve
 
 **What happens:** The chapter colophon closes.
 
-**Word-by-word:** *saṃbhavaparvaṇi* (in Saṃbhavaparva) · *saptaṣaṣṭitamaḥ adhyāyaḥ* (the sixty-seventh chapter).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A scribal ending.
 

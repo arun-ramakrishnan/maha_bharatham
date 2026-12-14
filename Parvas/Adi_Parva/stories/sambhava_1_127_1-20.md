@@ -19,7 +19,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu — bull of the Kurus, hero, then lord of the earth, [her] husband…
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *evam uktā mahārāja kuntī pāṇḍum abhāṣata* (thus addressed, O great king, Kuntī spoke to Pāṇḍu) · *kurūṇām ṛṣabhaṃ vīraṃ tadā bhūmipatiṃ patim* (the bull among the Kurus, the hero, the lord of the earth, her husband)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · महाराज (voc. sg. m. — O great king) · कुन्ती (nom. sg. f. — Kuntī) · पाण्डुम् (acc. sg. m. — Pāṇḍu) · अभाषत (imperfect 3 sg. mid. — spoke) · कुरूणाम् (gen. pl. m. — of the Kurus) · ऋषभम् (acc. sg. m. — bull) · वीरम् (acc. sg. m. — hero) · तदा (indecl. — then) · भूमिपतिम् (acc. sg. m. — lord of the earth: भूमि + पति) · पतिम् (acc. sg. m. — husband)
 
 **Imagery, sound & craft:** The triple apposition — bull, hero, earth-lord, husband — heaps rank before the refusal resets the court.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** Kuntī said: "O knower of dharma, you ought not in any way to speak thus to me, your lawful wife wholly devoted to you, lotus-eyed [one]…"
 
-**Word-by-word:** *kuntī uvāca* (Kuntī said) · *na mām arhasi dharma-jña vaktum evaṃ kathaṃcana* (O knower of Dharma, you ought not in any way speak thus to me) · *dharma-patnīm abhiratāṃ tvayi rājīva-locane* (your lawful wife who is wholly devoted to you, the lotus-eyed one)
+**Word-by-word:** न (indecl. — not) · माम् (acc. sg. of अस्मद् — to me) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · धर्मज्ञ (voc. sg. m. — O knower of dharma) · वक्तुम् (inf. of √वच् — to speak) · एवम् (indecl. — thus) · कथंचन (indecl. — in any way) · धर्मपत्नीम् (acc. sg. f. — lawful wife: धर्म + पत्नी) · अभिरताम् (pp. acc. sg. f. of अभि + √रम् — wholly devoted) · त्वयि (loc. sg. of त्वद् — to you) · राजीवलोचने (voc. sg. f. — O lotus-eyed one: राजीव lotus + लोचना eye)
 
 **Imagery, sound & craft:** *kathaṃcana* — "in any way": the refusal's scope absolute, no formulation of the plea admitted.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "You yourself indeed, O mighty-armed Bharata, O hero, upon me shall righteously beget sons endowed with heroic vigour…"
 
-**Word-by-word:** *tvam eva tu mahā-bāho mayi apatyāni bhārata* (you yourself, O mighty-armed Bharata, upon me) · *vīra vīrya-upapannāni dharmataḥ janayiṣyasi* (O hero, shall righteously beget sons endowed with heroic vigor)
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — yourself) · तु (indecl. — but) · महाबाहो (voc. sg. m. — O mighty-armed one) · मयि (loc. sg. of अस्मद् — upon me) · अपत्यानि (acc. pl. n. — offspring) · भारत (voc. sg. m. — O Bhārata) · वीर (voc. sg. m. — O hero) · वीर्योपपन्नानि (acc. pl. n. — endowed with heroic vigor: वीर्य + उपपन्न) · धर्मतः (indecl. — righteously) · जनयिष्यसि (fut. 2 sg. causative of √जन् — shall beget)
 
 **Imagery, sound & craft:** *tvam eva* — "you yourself": the wife reassigns the begetting to the husband the curse has unmanned, in dharma's name.
 
@@ -67,7 +67,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "O tiger among men, to heaven I would go together with you; and for offspring approach me yourself, O delight of the Kurus!…"
 
-**Word-by-word:** *svargaṃ manuṣya-śārdūla gaccheyaṃ sahitā tvayā* (O tiger among men, I would go to heaven only in your company) · *apatyāya ca māṃ gaccha tvam eva kuru-nandana* (do you yourself approach me for offspring, O delight of the Kurus)
+**Word-by-word:** स्वर्गम् (acc. sg. m. — heaven) · मनुजशार्दूल (voc. sg. m. — O tiger among men: मनुज + शार्दूल) · गच्छेयम् (opt. 1 sg. of √गम् — I would go) · सहिता (nom. sg. f. — accompanied) · त्वया (instr. sg. of त्वद् — by you) · अपत्याय (dat. sg. n. — for offspring) · च (indecl. — and) · माम् (acc. sg. of अस्मद् — me) · गच्छ (imper. 2 sg. of √गम् — approach) · त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — yourself) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus)
 
 **Imagery, sound & craft:** Heaven claimed only in his company: the wife's eschatology excludes every substitute savior.
 
@@ -83,7 +83,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "For not even in mind would I approach another man besides you; and who other on earth [is] more distinguished than you?'"
 
-**Word-by-word:** *na hi ahaṃ manasā api anyaṃ gaccheyaṃ tvad-ṛte naram* (for not even in thought would I ever approach another man besides you) · *tvattaḥ prati-viśiṣṭaḥ ca kaḥ anyaḥ asti bhuvi mānavaḥ* (and what other human being on earth is superior to you)
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for) · अहम् (nom. sg. of अस्मद् — I) · मनसा (instr. sg. n. — in thought) · अपि (indecl. — even) · अन्यम् (acc. sg. m. of अन्य — another) · गच्छेयम् (opt. 1 sg. — would approach) · त्वदृते (printed त्वद्टते; indecl. — besides you: त्वद् + ऋते) · नरम् (acc. sg. m. — man) · त्वत्तः (abl. sg. of त्वद् — than you) · प्रतिविशिष्टः (nom. sg. m. — superior: प्रति + विशिष्ट) · च (indecl. — and) · कः (interrog. — who) · अन्यः (nom. sg. m. of अन्य — other) · अस्ति (pres. 3 sg. of √अस् — is) · भुवि (loc. sg. f. — on earth) · मानवः (nom. sg. m. — human being)
 
 **Imagery, sound & craft:** *manasā api* — even mentally: the refusal descends from act to thought, closing the last interior door.
 
@@ -99,7 +99,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "'And this ancient tale hear from me, O righteous-souled, large-eyed [one] — well-heard, which I shall recount…'"
 
-**Word-by-word:** *imāṃ ca tāvat dharma-ātman paurāṇīṃ śṛṇu me kathām* ("hear now from me, O righteous-souled lord, this ancient tale") · *pariśrutāṃ viśāla-akṣa kīrtayiṣyāmi yām aham* ("well known in tradition, which I shall recount, O large-eyed")
+**Word-by-word:** इमाम् (acc. sg. f. of इदम् — this) · च (indecl. — and) · तावत् (indecl. — now) · धर्मात्मन् (voc. sg. m. — O righteous-souled lord) · पौराणीम् (acc. sg. f. — ancient) · शृणु (imper. 2 sg. of √श्रु — hear) · मे (gen. sg. of अस्मद् — from me) · कथाम् (acc. sg. f. — tale) · परिश्रुताम् (pp. acc. sg. f. of परि + √श्रु — well known in tradition) · विशालाक्ष (voc. sg. m. — O large-eyed one: विशाल + अक्षि) · कीर्तयिष्यामि (fut. 1 sg. causative of √कीर्त् — I shall recount) · याम् (acc. sg. f. of यद् — which) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** The pivot from refusal to exemplum: *tāvat* — "now, first" — story offered where argument was declined.
 
@@ -117,7 +117,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "Renowned as Vyuṣitāśva there was indeed a king in old time, supremely dharma-devoted, increaser of Pūru's lineage…"
 
-**Word-by-word:** *vyuṣitāśva iti khyātaḥ babhūva kila pārthivaḥ* (in ancient times there was a renowned king named Vyuṣitāśva) · *purā parama-dharmiṣṭhaḥ pūroḥ vaṃśa-vivardhanaḥ* (supremely devoted to Dharma, who multiplied the lineage of Pūru)
+**Word-by-word:** व्युषिताश्वः (nom. sg. m. — Vyuṣitāśva) · इति (indecl. — named) · ख्यातः (pp. nom. sg. m. of √ख्या — renowned) · बभूव (perf. 3 sg. of √भू — was) · किल (indecl. — indeed) · पार्थिवः (nom. sg. m. — king) · पुरा (indecl. — in ancient times) · परमधर्मिष्ठः (nom. sg. m. — supremely devoted to dharma: परम + धर्मिष्ठ) · पूरोः (gen. sg. m. — of Pūru) · वंशविवर्धनः (nom. sg. m. — multiplier of the lineage: वंश + विवर्धन)
 
 **Imagery, sound & craft:** The tale's king is introduced by renown and lineage-duty — a second Pāṇḍu-figure, dharma-first.
 
@@ -133,7 +133,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "And when that righteous-souled, mighty-armed [king] was sacrificing, thither came the gods headed by Indra together with the divine seers…"
 
-**Word-by-word:** *tasmin ca yajamāne vai dharma-ātmani mahā-bhuje* (when that righteous-souled, mighty-armed king was performing a sacrifice) · *upāgaman tataḥ devāḥ sa-indrāḥ deva-ṛṣibhiḥ saha* (the gods headed by Indra came thither together with the divine sages)
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — when that) · च (indecl. — and) · यजमाने (loc. sg. m. pres. mid. ppl. of √यज् — sacrificing) · वै (indecl. — indeed) · धर्मात्मनि (loc. sg. m. — righteous-souled) · महाभुजे (loc. sg. m. — mighty-armed: महा + भुज) · उपागमन् (printed उपागमंस्; imperfect 3 pl. of उप + आ + √गम् — came) · ततः (indecl. — thither) · देवाः (nom. pl. m. — gods) · सेन्द्राः (nom. pl. m. — headed by Indra: स + इन्द्र) · देवर्षिभिः (instr. pl. m. — with divine sages: देव + ऋषि) · सह (indecl. — together)
 
 **Imagery, sound & craft:** Heaven attends the sacrifice in person: Indra and the seers arriving as guests, not recipients only.
 
@@ -149,7 +149,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "In that sacrifice of great-souled royal sage Vyuṣitāśva, Indra grew exhilarated with Soma, the twice-born with gifts…'"
 
-**Word-by-word:** *amādyat indraḥ somena dakṣiṇābhiḥ dvijatayaḥ* (Indra grew exhilarated with Soma, the twiceborn with lavish sacrificial gifts) · *vyuṣitāśvasya rāja-ṛṣeḥ tataḥ yajñe mahā-ātmanaḥ* (at the sacrifice of that great-souled royal sage Vyuṣitāśva)
+**Word-by-word:** अमाद्यत् (imperfect 3 sg. of √मद् — grew exhilarated) · इन्द्रः (nom. sg. m. — Indra) · सोमेन (instr. sg. m. — with Soma) · दक्षिणाभिः (instr. pl. f. — with sacrificial gifts) · द्विजातयः (printed द्िजातयः; nom. pl. m. — twice-born) · व्युषिताश्वस्य (gen. sg. m. — of Vyuṣitāśva) · राजर्षेः (gen. sg. m. — royal sage) · ततः (indecl. — then) · यज्ञे (loc. sg. m. — at the sacrifice) · महात्मनः (gen. sg. m. — of the great-souled)
 
 **Imagery, sound & craft:** Parallel exhilarations — god drunk on Soma, priests glad with gifts: the sacrifice's joy distributed by estate.
 
@@ -165,7 +165,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "The gods and brahmarṣis themselves indeed performed the rite then; so, O king, Vyuṣitāśva outshone mortals…'"
 
-**Word-by-word:** *devāḥ brahma-ṛṣayaḥ ca eva cakruḥ karma svayaṃ tadā* (the gods and brahmarṣis themselves performed the sacred rites on that occasion) · *vyuṣitāśvaḥ tataḥ rājan ati martyān vyarocata* (and so, O king, Vyuṣitāśva outshone all mortals)
+**Word-by-word:** देवाः (nom. pl. m. — gods) · ब्रह्मर्षयः (nom. pl. m. — brahmarṣis: ब्रह्मन् + ऋषि) · च (indecl. — and) · एव (indecl. — indeed) · चक्रुः (perf. 3 pl. of √कृ — performed) · कर्म (acc. sg. n. — sacred rites) · स्वयम् (indecl. — themselves) · तदा (indecl. — then) · व्युषिताश्वः (nom. sg. m. — Vyuṣitāśva) · ततः (indecl. — and so) · राजन् (voc. sg. m. — O king) · अति (indecl. — beyond) · मर्त्यान् (acc. pl. m. — mortals) · व्यरोचत (imperfect 3 sg. mid. of वि + √रुच् — outshone)
 
 **Imagery, sound & craft:** *svayaṃ* — themselves: gods officiating at a man's sacrifice, roles reversed in awe.
 
@@ -181,7 +181,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "'As the sun over all beings at winter's passing [he shone]. He, best of kings, having conquered and taken kings…'"
 
-**Word-by-word:** *sarva-bhūtān prati yathā tapanaḥ śiśira-atyaye* ("he shone over all beings like the sun at the passing of winter") · *saḥ vijitya gṛhītvā ca nṛpatīn rāja-sattamaḥ* (having conquered and subdued the kings, that best of monarchs)
+**Word-by-word:** सर्वभूतान् (acc. pl. n. — all beings: सर्व + भूत) · प्रति (indecl. — over) · यथा (indecl. — like) · तपनः (nom. sg. m. — the sun) · शिशिरात्यये (loc. sg. m. — at the passing of winter: शिशिर + अत्यय) · सः (nom. sg. m. of तद् — he) · विजित्य (gerund of वि + √जि — having conquered) · गृहीत्वा (gerund of √ग्रह् — having subdued) · च (indecl. — and) · नृपतीन् (printed नृपतीव्रा; acc. pl. m. — kings) · राजसत्तमः (nom. sg. m. — best of monarchs: राजन् + सत्तम)
 
 **Imagery, sound & craft:** The winter-end sun: splendour returning after cold — conquest as spring-light.
 
@@ -199,7 +199,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "…brought under sway the eastern, northern, western, southern [rulers] at the great Aśvamedha sacrifice, mighty Vyuṣitāśva…'"
 
-**Word-by-word:** *prācyān udīcyān pāścātyān dākṣiṇātyān akālayat* (brought under his sway the eastern, northern, western, and southern rulers) · *aśvamedhe mahā-yajñe vyuṣitāśvaḥ pratāpavān* (at his great Aśvamedha sacrifice, mighty Vyuṣitāśva)
+**Word-by-word:** प्राच्यान् (acc. pl. m. — eastern) · उदीच्यान् (printed उदिच्यान्; acc. pl. m. — northern) · पाश्चात्यान् (acc. pl. m. — western) · दाक्षिणात्यान् (acc. pl. m. — southern) · अकालयत् (imperfect 3 sg. causative of √कल् — brought under sway) · अश्वमेधे (loc. sg. m. — at the Aśvamedha) · महायज्ञे (loc. sg. m. — great sacrifice: महा + यज्ञ) · व्युषिताश्वः (nom. sg. m. — Vyuṣitāśva) · प्रतापवान् (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** The four directions in one compound-list: conquest as compass, the horse-sacrifice as its seal.
 
@@ -215,7 +215,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "For that lord of kings was endowed with ten-elephant strength; indeed upon this the lore-knowers sing a gāthā…'"
 
-**Word-by-word:** *babhūva saḥ hi rāja-indraḥ daśa-nāga-bala-anvitaḥ* (that lord of kings possessed the strength of ten elephants) · *api atra gāthāṃ gāyanti ye purāṇa-vidaḥ janāḥ* (indeed those learned in ancient lore still sing a verse about him)
+**Word-by-word:** बभूव (perf. 3 sg. of √भू — was) · सः (nom. sg. m. of तद् — that) · हि (indecl. — for) · राजेन्द्रः (nom. sg. m. — lord of kings: राजन् + इन्द्र) · दशनागबलान्वितः (nom. sg. m. — possessed of the strength of ten elephants: दश ten + नाग elephant + बल strength + अन्वित possessed) · अपि (indecl. — indeed) · अत्र (indecl. — about him) · गाथाम् (acc. sg. f. — verse) · गायन्ति (pres. 3 pl. of √गै — sing) · ये (nom. pl. m. of यद् — who) · पुराणविदः (nom. pl. m. — learned in ancient lore: पुराण + विद्) · जनाः (nom. pl. m. — people)
 
 **Imagery, sound & craft:** *gāthāṃ gāyanti* — they sing a verse: the tale cites its own tradition as witness, lore remembering in meter.
 
@@ -231,7 +231,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "'Concerning renown-grown Vyuṣitāśva, lord of men, O best of the Kurus: "Vyuṣitāśva, this earth up to the ocean having conquered…'"
 
-**Word-by-word:** *vyuṣitāśve yaśas-vṛddhe manuṣya-indre kuru-uttama* (concerning Vyuṣitāśva, the lord of men who grew in renown, O best of the Kurus) · *vyuṣitāśvaḥ samudra-antāṃ vijitya imāṃ vasundharām* ("having conquered this earth up to the ocean's rim, Vyuṣitāśva")
+**Word-by-word:** व्युषिताश्वे (loc. sg. m. — concerning Vyuṣitāśva) · यशोवृद्धे (printed यशोवृ्द्धे; loc. sg. m. — grown in renown: यशस् + वृद्ध) · मनुष्येन्द्रे (loc. sg. m. — lord of men: मनुष्य + इन्द्र) · कुरूत्तम (voc. sg. m. — O best of the Kurus) · व्युषिताश्वः (nom. sg. m. — Vyuṣitāśva) · समुद्रान्ताम् (acc. sg. f. — up to the ocean's rim: समुद्र + अन्त) · विजित्य (gerund of वि + √जि — having conquered) · इमाम् (acc. sg. f. of इदम् — this) · वसुन्धराम् (acc. sg. f. — earth)
 
 **Imagery, sound & craft:** The verse-within-the-tale begins: geography as biography, the ocean-rim as the kingdom's signature.
 
@@ -247,7 +247,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "…protected all the varṇas as a father [protects] natural sons; sacrificing with great rites, to brāhmaṇas he gave wealth."'"
 
-**Word-by-word:** *apālayat sarva-varṇān pitā putrān iva aurasaān* (protected all the four varṇas as a father protects his own natural-born sons) · *yajamānaḥ mahā-yajñaiḥ brāhmaṇebhyaḥ dhanaṃ dadau* (sacrificing with great rites, he bestowed wealth upon the Brāhmaṇas)
+**Word-by-word:** अपालयत् (imperfect 3 sg. causative of √पाल् — protected) · सर्ववर्णान् (printed सर्वर्णान्; acc. pl. m. — all classes: सर्व + वर्ण) · पिता (nom. sg. m. — father) · पुत्रान् (acc. pl. m. — sons) · इव (indecl. — like) · औरसान् (acc. pl. m. — own natural-born) · यजमानः (nom. sg. m. pres. mid. ppl. of √यज् — sacrificing) · महायज्ञैः (printed महायजै्रः; instr. pl. m. — with great sacrifices: महा + यज्ञ) · ब्राह्मणेभ्यः (dat. pl. m. — upon the Brāhmaṇas) · धनम् (acc. sg. n. — wealth) · ददौ (perf. 3 sg. of √दा — bestowed)
 
 **Imagery, sound & craft:** *pitā putrān iva* — father to sons: universal rule imagined as paternity, conquest softened into care.
 
@@ -263,7 +263,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "'Boundless treasures having taken, he performed great rites; and pressed many Somas, and the Soma-forms he extended…'"
 
-**Word-by-word:** *ananta-ratnāni ādāya saḥ jahāra mahā-kratūn* ("gathering boundless treasures, he performed great Vedic sacrifices") · *suṣāva ca bahūn somān soma-saṃsthāḥ tatāna ca* (he pressed abundant Soma and extended the seven Soma-sacrificial forms)
+**Word-by-word:** अनन्तरत्नानि (acc. pl. n. — boundless treasures: अनन्त + रत्न) · आदाय (gerund of आ + √दा — having gathered) · सः (nom. sg. m. of तद् — he) · जहार (perf. 3 sg. of √हृ — performed) · महाक्रतून् (acc. pl. m. — great sacrifices: महा + क्रतु) · सुषाव (perf. 3 sg. of √सु — pressed) · च (indecl. — and) · बहून् (acc. pl. m. — abundant) · सोमान् (acc. pl. m. — Soma) · सोमसंस्थाः (acc. pl. f. — Soma-sacrificial forms: सोम + संस्था) · ततान (perf. 3 sg. of √तन् — extended) · च (indecl. — and)
 
 **Imagery, sound & craft:** Treasure in, rites out: the king as converter of conquest-wealth into liturgy, Soma-pressing as industry.
 
@@ -281,7 +281,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "And his wife, highly esteemed, the Kakṣīvat-daughter, Bhadrā by name, O lord of men — unequalled in beauty on earth…"
 
-**Word-by-word:** *āsīt kākṣīvatī ca asya bhāryā parama-saṃmatā* (he had a highly esteemed wife, the daughter of Kakṣīvat) · *bhadrā nāma manuṣya-indra rūpeṇa asadṛśī bhuvi* (named Bhadrā, O lord of men, matchless in beauty upon the earth)
+**Word-by-word:** आसीत् (imperfect 3 sg. of √अस् — there was) · काक्षीवती (nom. sg. f. — daughter of Kakṣīvat) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — his) · भार्या (nom. sg. f. — wife) · परमसंमता (nom. sg. f. — highly esteemed: परम + संमता) · भद्रा (nom. sg. f. — Bhadrā) · नाम (indecl. — named) · मनुष्येन्द्र (printed मनुष्यन्द्र; voc. sg. m. — O lord of men: मनुष्य + इन्द्र) · रूपेण (instr. sg. n. — in beauty) · असदृशी (nom. sg. f. — matchless) · भुवि (loc. sg. f. — upon the earth)
 
 **Imagery, sound & craft:** *rūpeṇa asadṛśī* — "unequalled in beauty": the wife enters the tale at superlative pitch, her loveliness the coming catastrophe's fuel.
 
@@ -297,7 +297,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "And those two loved each other passionately, thus is it heard; he, passion-endowed toward her, attained consumption…"
 
-**Word-by-word:** *kāmayām āsatuḥ tau ca parasparam iti śrutam* (the two of them loved each other passionately, so it is heard) · *saḥ tasyāṃ kāma-sampannaḥ yakṣmaṇā samapadyata* (overcome by passion for her, he was struck down by consumption)
+**Word-by-word:** कामयामासतुः (printed कामयामासतुस्; periphrastic perfect 3 dual. of √कम् — the two loved) · तौ (nom. dual. m. of तद् — those two) · च (indecl. — and) · परस्परम् (indecl. — each other) · इति (indecl. — thus) · श्रुतम् (pp. nom. sg. n. of √श्रु — heard) · सः (nom. sg. m. of तद् — he) · तस्याम् (loc. sg. f. of तद् — for her) · कामसंपन्नः (nom. sg. m. — overcome by passion: काम + संपन्न) · यक्ष्मणा (instr. sg. m. — by consumption) · समपद्यत (imperfect 3 sg. mid. of सम् + √पद् — was struck down)
 
 **Imagery, sound & craft:** Mutual passion stated flatly, then the disease: *yakṣmaṇā samapadyata* — consumption as passion's wages in the tale's economy.
 
@@ -313,7 +313,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "By that, in no long time, he went to setting like the radiant-sun. That lord of men dead, his wife, deeply grieved…'"
 
-**Word-by-word:** *tena acireṇa kālena jagāma astam iva aṃśumān* (in no long time, through that malady, he went to his setting like the radiant sun) · *tasmin prete manuṣya-indre bhāryā asya bhṛśa-duḥkhitā* (when that lord of men had passed away, his deeply grieved wife)
+**Word-by-word:** तेन (instr. sg. m. of तद् — through that) · अचिरेण (instr. sg. m. — no long) · कालेन (instr. sg. m. — time) · जगाम (perf. 3 sg. of √गम् — went) · अस्तम् (indecl. — to setting) · इव (indecl. — like) · अंशुमान् (nom. sg. m. — radiant sun) · तस्मिन् (printed तस्मन्; loc. sg. m. of तद् — when that) · प्रेते (pp. loc. sg. m. of प्र + √इ — passed away) · मनुष्येन्द्रे (loc. sg. m. — lord of men) · भार्या (nom. sg. f. — wife) · अस्य (gen. sg. m. of इदम् — his) · भृशदुःखिता (nom. sg. f. — deeply grieved: भृश + दुःखिता)
 
 **Imagery, sound & craft:** The sun-setting king: splendour's day ends not by eclipse but by disease — radiance extinguished from within.
 
@@ -329,7 +329,7 @@ Vaiśampāyana said: thus addressed, O great king, Kuntī spoke to Pāṇḍu �
 
 **What happens:** "…childless, O tiger among men, lamented, thus by us is it heard — Bhadrā, supreme-sorrow-afflicted. That hear, O ruler of men!'"
 
-**Word-by-word:** *aputrā puruṣa-vyāghra vilalāpa iti naḥ śrutam* (childless, O tiger among men, lamented aloud, as we have heard) · *bhadrā parama-duḥkha-ārtā tat nibodha janādhipa* (Bhadrā, afflicted with supreme sorrow — hear her lament, O ruler of men)
+**Word-by-word:** अपुत्रा (nom. sg. f. — childless) · पुरुषव्याघ्र (voc. sg. m. — O tiger among men: पुरुष + व्याघ्र) · विललाप (perf. 3 sg. of वि + √लप् — lamented aloud) · इति (indecl. — thus) · नः (gen. pl. of अस्मद् — by us) · श्रुतम् (pp. nom. sg. n. — heard) · भद्रा (nom. sg. f. — Bhadrā) · परमदुःखार्ता (nom. sg. f. — afflicted with supreme sorrow: परम + दुःख + आर्ता) · तत् (acc. sg. n. of तद् — that) · निबोध (imper. 2 sg. of नि + √बुध् — hear) · जनाधिप (voc. sg. m. — O ruler of men: जन + अधिप)
 
 **Imagery, sound & craft:** *aputrā…vilalāpa* — childless, she lamented: one word of deprivation converts the widow's grief into the tale's engine.
 

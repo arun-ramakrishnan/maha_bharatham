@@ -20,7 +20,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Even a terrible man casts off embryo-killing sin by hearing it.
 
-**Word-by-word:** *bhūṇahatyā-kṛtaṃ pāpam* (sin of killing an embryo) · *jahyād asaṃśayam* (casts off without doubt) · *sudāruṇaḥ puruṣaḥ api* (even a very cruel man).
+**Word-by-word:** भ्रूणहत्याकृतम् (acc. sg. n. — produced by feticide: भ्रूणहत्या + कृत) · च (indecl. — and) · अपि (indecl. — also) · पापम् (acc. sg. n. — sin) · जह्यात् (opt. 3 sg. of √hā — would abandon; printed जह्माद्) · असंशयम् (indecl. — without doubt) · इतिहासम् (acc. sg. m. — history) · इमम् (acc. sg. m. — this) · श्रुत्वा (gerund of √śru — having heard) · पुरुषः (nom. sg. m. — man) · अपि (indecl. — even) · सुदारुणः (nom. sg. m. — very fierce: सु + दारुण)
 
 **Imagery, sound & craft:** The promise starts at the extreme: no crime too dark.
 
@@ -34,7 +34,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Freed from all sin like the moon from Rāhu; "Jaya" is for the would-be victor.
 
-**Word-by-word:** *rāhuṇā candramā yathā* (the moon from Rāhu) · *jayo nāma itihāsaḥ* (the history named Victory) · *vijigīṣuṇā* (by one desiring conquest).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The eclipse image frees the listener from a shadow.
 
@@ -48,7 +48,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** A king conquers and defeats foes; it is the best son-rite and a great blessing.
 
-**Word-by-word:** *pumsavanaṃ śreṣṭham* (the best rite for a son) · *svastyayanaṃ mahat* (a great auspicious blessing).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Ritual vocabulary is applied to a story: listening becomes a sacrament.
 
@@ -62,7 +62,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** The chief queen and crown prince should hear it repeatedly: a heroic son or a royal daughter.
 
-**Word-by-word:** *mahiṣī-yuvarājābhyām* (by the chief queen and crown prince) · *vīraṃ putram* (a heroic son) · *kanyāṃ vā rājyabhāginīm* (or a daughter sharing sovereignty).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A rare positive note for daughters.
 
@@ -76,7 +76,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** It is a treatise on dharma, the best on artha, and one on mokṣa, by Vyāsa.
 
-**Word-by-word:** *dharmaśāstram* (treatise on dharma) · *arthaśāstram param* (supreme treatise on artha) · *mokṣaśāstram* (treatise on liberation).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triple classification is a scholar's summary.
 
@@ -90,7 +90,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Whatever is here on the four aims is elsewhere too; what is not here is nowhere.
 
-**Word-by-word:** *dharme ca arthe ca kāme ca mokṣe ca* (in dharma, artha, kāma, mokṣa) · *yat ihāsti tat anyatra* (what is here is elsewhere) · *yat na iha asti na kutracit* (what is not here is nowhere).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The chiasmus ("here → elsewhere; not here → nowhere") is one of the epic's most quoted lines.
 
@@ -104,7 +104,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Brāhmaṇas recite it among brāhmaṇas.
 
-**Word-by-word:** *brāhmaṇaiḥ* (by brāhmaṇas) · *loke ākhyātam* (told in the world) · *brāhmaṇeṣu iha* (among brāhmaṇas here).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The repetition of "brāhmaṇa" stresses the sacerdotal chain.
 
@@ -118,7 +118,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** It is told now and will be heard later; obedient sons and servants stay with the hearer.
 
-**Word-by-word:** *saṃpraty ācakṣate* (they tell it now) · *śroṣyanti apare* (others shall hear) · *putrāḥ śuśrūṣavaḥ* (obedient sons) · *preṣyāḥ priyakāriṇaḥ* (servants doing the pleasing).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Past, present, and future are folded into one line.
 
@@ -134,7 +134,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** For listeners without envy: no fear of disease, much less of the next world.
 
-**Word-by-word:** *bharatānāṃ mahat janma* (the great birth of the Bharatas) · *anastīyātām* (of those without envy) · *vyādhibhayaṃ... na asti* (no fear of disease) · *paralokabhayaṃ kutaḥ* (how much less fear of the next world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The rhetorical "how much less" builds from small fear to great.
 
@@ -150,7 +150,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** The hearer swiftly casts off all sin of body, speech, and mind.
 
-**Word-by-word:** *śarīreṇa kṛtaṃ pāpam* (sin done by body) · *vācā ca manasā eva ca* (and by speech and mind) · *sarvaṃ saṃtyajati kṣipram* (swiftly abandons all).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The threefold sin covers the whole moral person.
 
@@ -164,7 +164,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Wealth, fame, long life, merit, heaven: composed by Vyāsa desiring merit.
 
-**Word-by-word:** *dhanyaṃ yaśasyam āyuṣyaṃ puṇyaṃ svargyam* (wealth-giving, fame-giving, life-giving, meritorious, heaven-giving) · *puṇyacikīrṣuṇā* (desiring to do merit).
+**Word-by-word:** कीर्तिम् (acc. sg. f. — fame) · प्रथयता (instr. sg. m. pres. ptc. of caus. √prath — spreading) · लोके (loc. sg. m. — in the world) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · महात्मनाम् (gen. pl. m. — great-souled) · अन्येषाम् (gen. pl. m. — of other) · क्षत्रियाणाम् (gen. pl. m. — Kṣatriyas) · च (indecl. — and) · भूरिद्रविणतेजसाम् (gen. pl. m. — of abundant wealth and might: भूरि + द्रविण + तेजस्)
 
 **Imagery, sound & craft:** A litany of five -ya adjectives, a mantra of benefits.
 
@@ -180,7 +180,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** He spreads the fame of the Pāṇḍavas and other rich, splendid kṣatriyas.
 
-**Word-by-word:** *kīrtiṃ prathayatā* (spreading fame) · *pāṇḍavānāṃ mahātmanām* (of the great-souled Pāṇḍavas) · *bhūridraviṇatejasām* (of great wealth and splendor).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The epic begins as a praise-poem of a dynasty.
 
@@ -194,7 +194,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** The kṣatriyas were famed in learning and deeds; the man who makes pure brāhmaṇas hear…
 
-**Word-by-word:** *sarvavidyāvadātānām* (purified by all learning) · *prathitakarmaṇām* (of famed deeds) · *puṇyārtham* (for merit).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sentence deliberately crosses a boundary of thought: warriors famed for learning.
 
@@ -208,7 +208,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Making them hear the sacred work wins eternal dharma; reciting the Kuru lineage, pure…
 
-**Word-by-word:** *mahāpuṇyam śrāvayet* (causes to hear the very meritorious) · *dharmaḥ sanātanaḥ* (eternal dharma) · *kurūṇāṃ prathitaṃ vaṃśam* (the renowned Kuru lineage).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The two clauses ("wins dharma" / "recites lineage") echo each other.
 
@@ -222,7 +222,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** He gains vast progeny and becomes most revered; the brāhmaṇa of firm vows who studies…
 
-**Word-by-word:** *vipulaṃ vaṃśam* (vast lineage) · *pūjyatamāḥ* (most revered) · *niyatavrataḥ* (of disciplined vows).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Progeny and reverence: the double reward of the pious.
 
@@ -236,7 +236,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Studying it in the four rainy months frees from all sin; reciting it, he has crossed the Vedas.
 
-**Word-by-word:** *caturaḥ vārṣikān māsān* (the four rainy-season months) · *sarvapāpaiḥ pramucyate* (freed from all sins) · *vedānāṃ pāragaḥ* (one who has crossed the Vedas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The rainy season (cāturmāsya) is the classic study period.
 
@@ -250,7 +250,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Gods, royal seers, brāhmaṇa seers are praised here; and Keśava.
 
-**Word-by-word:** *devāḥ rājarṣayaḥ* (gods, royal seers) · *brāhma ṛṣayaḥ* (brāhmaṇa seers) · *dhūtapāpmānaḥ* (whose sins are shaken off) · *keśavaḥ* (Keśava).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The list makes the epic a pantheon in miniature.
 
@@ -264,7 +264,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** The Lord of gods and the Goddess are praised; Kārttikeya's multiple births.
 
-**Word-by-word:** *bhagavān devaīśaḥ* (the blessed Lord of the gods) · *devī* (the Goddess) · *anekajananaḥ kārttikeyasya saṃbhavaḥ* (the manifold birth of Kārttikeya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Multiple mothers" is the mythic strangeness preserved.
 
@@ -278,7 +278,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** The greatness of brāhmaṇas and cows is praised; this compendium of all Śruti should be heard by the righteous.
 
-**Word-by-word:** *brāhmaṇānāṃ gavāṃ ca* (of brāhmaṇas and cows) · *māhātmyam* (greatness) · *sarvaśrutisamūhaḥ* (compendium of all Śruti) · *dharmabuddhibhiḥ* (by those of righteous mind).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Brāhmaṇa and cow together signal the orthodox audience.
 
@@ -292,7 +292,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** He who recites it on sacred days: sins washed, heaven won, attains eternal Brahman.
 
-**Word-by-word:** *parvasu* (on sacred lunar days) · *dhūtapāpmā* (sin washed away) · *jitasvarṇaḥ* (heaven won) · *brahma gacchati śāśvatam* (attains eternal Brahman).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Brahma" as the goal caps all earlier rewards.
 
@@ -312,7 +312,7 @@ The praise continues as a promise of benefits. Hearing this history frees even a
 
 **What happens:** Even a quarter-verse at a śrāddha makes it imperishable and reaches the ancestors.
 
-**Word-by-word:** *śrāddhe* (at a śrāddha) · *pādam antaḥ* (even a quarter-verse) · *akṣayyaṃ... śrāddham* (imperishable śrāddha) · *upāvarteta pitṝn iha* (reaches the ancestors here).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The smallest unit (a quarter-verse) has maximal ritual power.
 

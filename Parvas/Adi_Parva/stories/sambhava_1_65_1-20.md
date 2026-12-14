@@ -20,7 +20,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Janamejaya asks for the full account of named and unnamed kings.
 
-**Word-by-word:** *ye ete kīrtitāḥ* (those named) · *ye ca anye na anukīrtitāḥ* (and others not enumerated) · *samyak tān śrotum icchāmi* (I wish to hear them fully) · *rājñaḥ ca anyān sahasraśaḥ* (and other kings by thousands).
+**Word-by-word:** य (nom. pl. m. — those who) · एते (nom. pl. m. — these) · कीर्तिताः (nom. pl. m. — mentioned) · ब्रह्मन् (voc. sg. m. — O Brahmā) · ये (nom. pl. m. — who) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · न (indecl. — not) · अनुकीर्तिताः (nom. pl. m. — mentioned) · सम्यक्तान् (acc. pl. m. — them properly: सम्यक् + तान्; printed सम्यक्ताञ्) · श्रोतुम् (inf. of √śru — to hear) · इच्छामि (pres. 1 sg. of √iṣ — I wish) · राज्ञः (acc. pl. m. — kings) · च (indecl. — and) · अन्यान् (acc. pl. m. — others) · सहस्रशः (indecl. — by thousands)
 
 **Imagery, sound & craft:** The question opens the epic's greatest list like a curtain.
 
@@ -34,7 +34,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** He asks why the god-like mahārathas were born on earth.
 
-**Word-by-word:** *devakalpāḥ mahārathāḥ* (god-like great chariot-warriors) · *yadartham iha saṃbhūtāḥ* (for what purpose born here) · *samyak ākhyātum arhasi* (you ought to relate fully).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "God-like" is the question's seed: the warriors are more than men.
 
@@ -50,7 +50,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** The narrator calls it a divine secret and agrees after bowing to Brahmā.
 
-**Word-by-word:** *rahasyaṃ idam* (this is a secret) · *devānām* (of the gods) · *namaskṛtya svayaṃbhuve* (having bowed to the Self-Born).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The bow before speaking marks the story as revelation.
 
@@ -64,7 +64,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Paraśurāma, after twenty-one exterminations of Kṣatriyas, does tapas on Mahendra.
 
-**Word-by-word:** *triḥsaptakṛtvaḥ* (thrice seven times) · *niḥkṣatriyāṃ pṛthivīm* (earth devoid of Kṣatriyas) · *jāmadagnyaḥ* (son of Jamadagni).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Thrice seven" is a ritual number of totality.
 
@@ -78,7 +78,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Kṣatriya women, wanting sons, go to Brāhmaṇas.
 
-**Word-by-word:** *bhārgaveṇa* (by the Bhṛgu descendant) · *sutārthinyaḥ* (desiring sons) · *brāhmaṇān abhicakramuḥ* (approached the Brāhmaṇas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The image is startling: the warrior caste seeks the priest caste for survival.
 
@@ -92,7 +92,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Vowed Brāhmaṇas unite with them only in season.
 
-**Word-by-word:** *samāpetuḥ* (united) · *ṛtau eva* (only in season) · *na kāmāt na anṛtau* (not from lust, not out of season).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The twice-repeated "not from lust, not out of season" enforces purity.
 
@@ -106,7 +106,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Thousands conceive and bear powerful Kṣatriyas.
 
-**Word-by-word:** *lebhire garbham* (conceived) · *sahasraśaḥ* (by thousands) · *vīryavattarān* (of surpassing vigor).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The numbers swell: the earth refills with warriors.
 
@@ -120,7 +120,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Boys and girls are born for the Kṣatriya race's growth.
 
-**Word-by-word:** *kumārān ca kumārīś ca* (boys and girls) · *kṣatrābhivṛddhaye* (for the Kṣatriya's growth) · *tapsvibhiḥ brāhmaṇaiḥ* (by ascetic Brāhmaṇas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The inclusion of girls acknowledges the race needs mothers too.
 
@@ -134,7 +134,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** The new Kṣatriyas grow in dharma, long-lived; all four varṇas flourish.
 
-**Word-by-word:** *jātaṃ vṛddhaṃ ca dharmeṇa* (born and grown in dharma) · *sudīrgheṇāyuṣā anvitam* (with very long life) · *brāhmaṇottarāḥ* (with Brāhmaṇas at their head).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "With Brāhmaṇas at their head" encodes the social order the text assumes.
 
@@ -148,7 +148,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Men and all creatures approach mates only in season.
 
-**Word-by-word:** *ṛtau nārīm* (woman in season) · *tiryagyoni-gatāni api* (even those in animal wombs).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cosmic scope (humans and beasts together) makes the age's virtue total.
 
@@ -164,7 +164,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Subjects grow in dharma, living hundreds and thousands of years.
 
-**Word-by-word:** *dharmeṇa avardhanta* (grew in dharma) · *sahasraśatajīvinaḥ* (living thousands of years).
+**Word-by-word:** ऋतौ (loc. sg. m. — in the season) · दारान् (acc. pl. m. — wives; printed दारांश्) · च (indecl. — and) · गच्छन्ति (pres. 3 pl. of √gam — approach) · तत् (nom. sg. n. — that) · तथा (indecl. — thus) · भरतर्षभ (voc. sg. m. — bull of the Bharatas: भरत + ऋषभ) · ततः (indecl. — then) · अवर्धन्त (imperf. 3 pl. of √vṛdh — increased) · धर्मेण (instr. sg. m. — by dharma; printed धरमेण) · सहस्रशतजीविनः (nom. pl. m. — living a hundred thousand years: सहस्र + शत + जीविन्)
 
 **Imagery, sound & craft:** The age is measured by lifespan: virtue equals longevity.
 
@@ -178,7 +178,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Subjects devoted to dharma are free of anguish and disease.
 
-**Word-by-word:** *dharmavrata-parāyaṇāḥ* (devoted to vows of dharma) · *ādhibhiḥ vyādhibhiś ca* (by mental and bodily ills) · *vimuktāḥ sarvaśaḥ* (wholly freed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The pair "anguish and disease" covers inner and outer suffering.
 
@@ -192,7 +192,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** The Kṣatriyas rule the ocean-bounded earth again.
 
-**Word-by-word:** *sāgaropāntāṃ gām* (ocean-bounded earth) · *saśailavanapattanām* (with mountains, forests, cities) · *adhyatiṣṭhat* (ruled).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The three items (mountains, forests, cities) map the whole world.
 
@@ -206,7 +206,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** With the Kṣatriyas ruling justly, all varṇas rejoice.
 
-**Word-by-word:** *praśāsati kṣatre* (while the Kṣatriyas rule) · *dharmeṇa* (by dharma) · *mudam uttamām* (supreme joy).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Joy of the governed is the epic's test of good rule.
 
@@ -220,7 +220,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Kings cast off desire and anger, wielding the rod justly to protect subjects.
 
-**Word-by-word:** *kāmakrodhodbhavān doṣān nirasya* (casting off faults born of desire and wrath) · *daṇḍaṃ daṇḍeṣu praṇayantaḥ* (applying the rod to the punishable) · *anvapālayan* (protected).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The rod (*daṇḍa*) is the epic's symbol of state power.
 
@@ -234,7 +234,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Indra rains sweetly in place and season.
 
-**Word-by-word:** *sahasrākṣaḥ śatakratuḥ* (thousand-eyed, hundred-sacrificing) · *svādu deśe ca kāle ca vavarṣa* (rained sweetly in place and time).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The king's dharma and the god's rain are linked: morality becomes weather.
 
@@ -248,7 +248,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** No child dies; no woman is known before youth.
 
-**Word-by-word:** *na bāla eva mriyate* (none dies as a child) · *aprāptayauvanām* (before reaching youth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The two negations protect the young in body and honor.
 
@@ -262,7 +262,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** The earth fills with long-lived people.
 
-**Word-by-word:** *āyuṣmatībhiḥ prajābhiḥ* (by long-lived subjects) · *sāgaraparyantā medinī* (earth to the ocean's rim) · *samāpūryata* (was filled).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Abundance has a cost that the next section reveals.
 
@@ -276,7 +276,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** Kṣatriyas sacrifice richly; Brāhmaṇas study the full Veda.
 
-**Word-by-word:** *ījire mahāyajñaiḥ* (sacrificed with great rites) · *bahudakṣiṇaiḥ* (rich in gifts) · *sāṅgopaniṣadān vedān adhīyate* (studied the Vedas with limbs and Upaniṣads).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The two castes perform their ideal roles in parallel.
 
@@ -290,7 +290,7 @@ Janamejaya asks to hear in full of the kings already named and those not yet nam
 
 **What happens:** No Veda-selling; no Veda recitation before Śūdras.
 
-**Word-by-word:** *na vikrīṇate* (they do not sell) · *śūdrasamabhyāśe* (near a Śūdra) · *na uddhārayanti* (they do not recite).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Prohibitions mark purity: what is NOT done defines the age.
 

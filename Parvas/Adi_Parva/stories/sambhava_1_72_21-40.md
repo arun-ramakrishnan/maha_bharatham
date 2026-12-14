@@ -20,7 +20,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "That Śukra's daughter am I; surely he does not know me. Here [is] my right hand, O king, copper-nailed-fingered;"
 
-**Word-by-word:** *tasya śukrasya kanyāhaṃ sa māṃ nūnaṃ na budhyate* (of that Śukra daughter am I; he indeed me does not know) · *eṣa me dakṣiṇo rājan pāṇis tāmra-nakhāṅgaliḥ* (this [is] my right hand, O king, copper-nail-fingered).
+**Word-by-word:** तस्य (gen. sg. m. — of that) · शुक्रस्य (gen. sg. m. — of Śukra) · कन्या (nom. sg. f. — daughter) · अहम् (nom. sg. — I; printed कन्याहं = कन्या + अहम्) · सः (nom. sg. m. — he) · माम् (acc. sg. — me) · नूनम् (indecl. — indeed) · न (indecl. — not) · बुध्यते (pres. pass. 3 sg. of √budh — understands) · एषः (nom. sg. m. — this; printed एष) · मे (gen. sg. — my) · दक्षिणः (nom. sg. m. — right) · राजन् (voc. sg. m. — O king) · पाणिः (nom. sg. m. — hand) · ताम्रनखाङ्गलिः (nom. sg. m. — with copper nails and fingers: ताम्र + नख + अङ्गुलि)
 
 **Imagery, sound & craft:** The hand is presented as evidence — nails and fingers inventoried like the questions of 1.72.17.
 
@@ -34,7 +34,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "Lift me out, having taken [it]; well-born indeed you [are] deemed by me. I know you indeed calm, valiant, renowned;"
 
-**Word-by-word:** *samuddhara gṛhītvā māṃ kulīnas tvaṃ hi me mataḥ* (lift out, having taken [me]; well-born indeed you [are] by me deemed) · *jānāmi hi tvāṃ saṃśāntaṃ vīryavantaṃ yaśasvinam* (I know you indeed self-calmed, valiant, famed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** She certifies the rescuer before he acts — lineage, calm, valour, fame: the king vetted from below.
 
@@ -48,7 +48,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "Therefore me fallen from this well you ought to lift out."
 
-**Word-by-word:** *tasmān māṃ patitām asmāt kūpād uddhartum arhasi* (therefore me fallen from this well to lift out you ought).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A single hemistich seals the request — the ought (*arhasi*) makes rescue a duty-place.
 
@@ -64,7 +64,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** Her then, a brāhmaṇa maiden, having realized, Nahuṣa's son —
 
-**Word-by-word:** *tām atho brāhmaṇīṃ kanyāṃ vijñāya nāhuṣātmajaḥ* (her then, a brāhmaṇa maiden, having known, Nahuṣa's son).
+**Word-by-word:** ताम् (acc. sg. f. — her) · अथो (indecl. — then) · ब्राह्मणीम् (acc. sg. f. — Brahmin woman) · कन्याम् (acc. sg. f. — maiden) · विज्ञाय (gerund of vi-√jñā — having recognized) · नहुषात्मजः (nom. sg. m. — son of Nahuṣa: नहुष + आत्मज)
 
 **Imagery, sound & craft:** Half a verse for the realization — caste recognized before action.
 
@@ -78,7 +78,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** Having taken [her] by the right hand, drew [her] up thence from the pit; having lifted her swiftly from that well, the lord of men —
 
-**Word-by-word:** *gṛhītvā dakṣiṇe pāṇāv ujjahāra tato 'vaṭāt* (having grasped by the right hand, drew up from there the pit — cell prints *उज्चहार*, *अवटात्*) · *uddhṛtya caināṃ tarasā tasmāt kūpān narādhipaḥ* (having lifted her swiftly from that well, the lord of men — cell prints *उ्द्धत्य*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The rescue is by the wedding-hand: *dakṣiṇe pāṇau* — the right hand is the marriage hand.
 
@@ -92,7 +92,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "Go, blessed lady, as you wish; no fear exists for you." Thus being spoken to, to the king Devayānī this answer —
 
-**Word-by-word:** *gaccha bhadre yathākāmaṃ na bhayaṃ vidyate tava* (go, blessed lady, as-desired; no fear is for you) · *ityucyamānā nṛpatiṃ devayānīdam uttaram* (thus spoken-to, to the king Devayānī this answer).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** His dismissal is perfect courtly form — and perfectly misses the hand's meaning.
 
@@ -106,7 +106,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "[She] spoke: 'Me having taken, go swiftly; dear indeed [are] you to me. Taken by you by the hand [am] I; therefore a husband you shall be!'"
 
-**Word-by-word:** *uvāca mām upādāya gaccha śīghraṃ priyo hi me* (she spoke: me having taken up, go swiftly; dear indeed [are] you to me) · *gṛhītāhaṃ tvayā pāṇau tasmād bhartā bhaviṣyasi* (taken by you by the hand am I; therefore a husband you shall become).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pāṇau gṛhītaḥ* — the hand-grasp as marriage-act: she converts rescue into *pāṇigrahaṇa*.
 
@@ -122,7 +122,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** Thus thus addressed, the king spoke, kṣatriya-lineage-born: "You, blessed lady, [are] a brāhmaṇa woman; therefore by me you ought not [to have] union."
 
-**Word-by-word:** *ity evam ukto nṛpatir āha kṣatriya-kulodbhavaḥ* (thus thus addressed, the king spoke, kṣatriya-family-arisen) · *tvaṃ bhadre brāhmaṇī tasmān mayā nārhasi saṅgamam* (you, blessed lady, a brāhmaṇa woman; therefore with me you ought not union).
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — so) · उक्तः (nom. sg. m. — addressed) · नृपतिः (nom. sg. m. — king) · आह (perf. 3 sg. of √ah — said) · क्षत्रकुलोद्भवः (nom. sg. m. — born in a Kṣatriya family: क्षत्र + कुल + उद्भव) · त्वम् (nom. sg. — you) · भद्रे (voc. sg. f. — O good lady) · ब्राह्मणी (nom. sg. f. — Brahmin woman) · तस्मात् (indecl. — therefore) · मया (instr. sg. — by me) · न (indecl. — not) · अर्हसि (pres. 2 sg. of √arh — you deserve) · सङ्गमम् (acc. sg. m. — union)
 
 **Imagery, sound & craft:** The refusal cites lineage first — *kṣatriya-kulodbhava* — his birth as the bar.
 
@@ -136,7 +136,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "Guru of all worlds [is] Kāvya; you his daughter, auspicious one. Therefore fear [is] mine too today; therefore, O welfare-one, you ought not [this]."
 
-**Word-by-word:** *sarva-loka-guruḥ kāvyas tvaṃ tasya duhitā śubhe* (guru of all the worlds [is] Kāvya; you his daughter, O auspicious) · *tasmād api bhayaṃ me 'dya tataḥ kalyāṇi nārhasi* (therefore too fear [is] mine today; therefore, O blessed one, you ought not).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The second ground is prudential: not dharma but fear of the world's guru.
 
@@ -150,7 +150,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "If at my word today me you do not desire, O lord of men, you alone I shall choose through [my] father; therefore you shall obtain [me]; go indeed now!"
 
-**Word-by-word:** *yadi mad-vacanān nādya māṃ necchasi narādhipa* (if at my word today me you do not wish, O lord of men) · *tvām eva varaye pitrā tasmāl lapsyasi gaccha hi* (you alone I shall choose through father; therefore you shall obtain [me]; go indeed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The counter-move routes around his refusal through her father's authority — the *svayaṃvara* by proxy.
 
@@ -166,7 +166,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** Having taken leave of the fair-hipped one, Yayāti to his own city went. Nāhuṣa gone, then, blameless Devayānī too —
 
-**Word-by-word:** *āmantryitvā suśroṇīṃ yayātis sva-puraṃ yayau* (having taken leave of the fair-hipped [maiden], Yayāti to his own city went) · *gate tu nāhuṣe tasmin devayāny apy aninditā* (gone then that Nāhuṣa, Devayānī too, blameless).
+**Word-by-word:** आमन्त्रयित्वा (gerund of ā-√mantr — having taken leave of) · सुश्रोणीम् (acc. sg. f. — fair-hipped: सु + श्रोणि) · ययातिः (nom. sg. m. — Yayāti) · स्वपुरम् (acc. sg. n. — his own city) · ययौ (perf. 3 sg. of √yā — went) · गते (loc. sg. m. — departed) · तु (indecl. — but) · नाहुषे (loc. sg. m. — Nahuṣa's son) · तस्मिन् (loc. sg. m. — that) · देवयानी (nom. sg. f. — Devayānī) · अपि (indecl. — also) · अनिन्दिता (nom. sg. f. — blameless)
 
 **Imagery, sound & craft:** The leave-taking is formal — *āmantrya* — a sabha dismissal, not a lover's parting of ways.
 
@@ -180,7 +180,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** A little having gone, weeping, a tree having resorted to, sat settled. Then, his daughter tarrying long, Bhārgava —
 
-**Word-by-word:** *kvacid dhṛtvā ca rudatī vṛkṣam āśritya dhiṣṭhitā* (a little having gone, weeping, a tree having resorted to, sat — cell prints *धिष्ठिता* for अधिष्ठिता) · *tataś cirāyamāṇāyāṃ duhitary atha bhārgavaḥ* (then, his daughter tarrying long, Bhārgava).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The well-princess now sits by a tree — grief's furniture accumulates outdoors.
 
@@ -194,7 +194,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** Having remembered, spoke to that nurse, daughter-love-overwhelmed: "O nurse, you bring quickly Devayānī, the slender-waisted!"
 
-**Word-by-word:** *samsmṛtyovāca dhātrīṃ tāṃ duhituḥ sneha-vikklavaḥ* (having remembered, spoke to that nurse, by daughter-love-bewildered — cell prints *स्रेहविक्कुवः*) · *dhātri tvam ānaya kṣipraṃ devayānīṃ sumadhyamām* (O nurse, you bring swiftly Devayānī, the slender-waisted).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Paternal love (*sneha*) is named as the search's motive — the household's alarm system again.
 
@@ -208,7 +208,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** At the mere speaking, that nurse, hurried, to fetch went; wherever with companions she had gone, the track she sought.
 
-**Word-by-word:** *ity uktamātre sā dhātrī tvaritānayituṃ gatā* (at the mere saying, that nurse hurried to bring went) · *yatra yatra sakhībhiḥ sā gatā padam amārgaṭ* (wherever with companions she went, the footstep she tracked — cell prints *पदममार्गत*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Uktamātre* again (1.72.41's echo inverted): command and execution in one breath.
 
@@ -222,7 +222,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** She saw her thus wretched, toil-stricken, weeping, standing [sitting]: "What [is] this event, blessed lady? Quickly speak — your father summons!"
 
-**Word-by-word:** *sā dadarśa tathā dīnāṃ śramārtāṃ rudatīṃ sthitām* (she saw her thus wretched, labour-afflicted, weeping, situated) · *vṛttāntaṃ kim idaṃ bhadre śīghraṃ vada pitāhvayat* (what [is] this occurrence, blessed lady? quickly speak — your father calls).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The nurse's question (*vṛttāntaṃ kim*) demands the narrative the next verses will supply.
 
@@ -236,7 +236,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** Thus addressed, to that nurse she told the wrong done by Śarmiṣṭhā; grief-tormented, she spoke to Ghūrṇikā come before [her]:
 
-**Word-by-word:** *evam uktāha dhātrīṃ tāṃ śarmiṣṭhāvṛjinaṃ kṛtam* (thus addressed, to that nurse she told — the wrong done by Śarmiṣṭhā; cell prints *उक्ताह*, *शर्मिष्ठावृजिनं* fused) · *uvāca śoka-santaptā ghūrṇikām āgatāṃ puraḥ* (spoke grief-scorched to Ghūrṇikā come before).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The report is mediated: nurse hears, Ghūrṇikā is addressed — the message is being composed.
 
@@ -252,7 +252,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "Swiftly, Ghūrṇikā, go; quickly report to my father!"
 
-**Word-by-word:** *tvaritaṃ ghūrṇike gaccha śīghram ācakṣva me pituḥ* (swiftly, O Ghūrṇikā, go; quickly declare to my father).
+**Word-by-word:** त्वरितम् (indecl. — quickly) · घूर्णिके (voc. sg. f. — O Ghūrṇikā) · गच्छ (imper. 2 sg. of √gam — go) · शीघ्रम् (indecl. — swiftly) · आचक्ष्व (imper. 2 sg. of ā-√cakṣ — tell) · मे (gen. sg. — my) · पितुः (gen. sg. m. — to father)
 
 **Imagery, sound & craft:** A hemistich command — speed is the message's first word.
 
@@ -266,7 +266,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** "Now I shall not enter the city of Vṛṣaparvan!"
 
-**Word-by-word:** *nedānīṃ sampravekṣyāmi nagaraṃ vṛṣaparvaṇaḥ* (not now shall I enter the city of Vṛṣaparvan).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The refusal to enter is the grievance's formal statement — a daughter's strike of presence.
 
@@ -280,7 +280,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** She there swiftly having gone, Ghūrṇikā, to the asura's house —
 
-**Word-by-word:** *sā tatra tvaritaṃ gatvā ghūrṇikā 'suramandiram* (she there swiftly having gone, Ghūrṇikā, to the asura-dwelling).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Another hemistich of motion — the messenger verses breathe dispatch-speed.
 
@@ -294,7 +294,7 @@ Devayānī completes the identification: "I am the daughter of that Śukra; sure
 
 **What happens:** Having seen Kāvya, spoke this, agitation-entered in mind; she reported to the greatly wise — Devayānī struck down in the forest.
 
-**Word-by-word:** *dṛṣṭvā kāvyam uvācedaṃ sambhramāviṣṭa-cetanā* (having seen Kāvya spoke this, confusion-entered in consciousness) · *ācacakshe mahā-prājñaṃ devayānīṃ vane hatām* (she reported to the greatly-wise: Devayānī in the forest struck-down).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The report exaggerates toward death — "struck down" — the message's urgency outruns the facts.
 

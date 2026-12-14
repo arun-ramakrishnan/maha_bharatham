@@ -20,7 +20,7 @@ At the proper season, when the daughter-in-law has bathed after her monthly cour
 
 **What happens:** Vaiśampāyana said: Then, at the proper season when her daughter-in-law had bathed after her monthly course, Satyavatī, seating her upon the couch, gently spoke these words:
 
-**Word-by-word:** tataḥ (then) · satyavatī (Satyavatī) · kāle (at proper season) · vadhūṃ (daughter-in-law) · snātām (having bathed) · ṛtau (after monthly course) · tadā (then) · saṃveśayantī (seating) · śayane (upon couch) · śanaiḥ (gently) · vacanam (words) · abravīt (spoke)
+**Word-by-word:** ततः (indecl. — then) · सत्यवती (nom. sg. f. — Satyavatī) · काले (loc. sg. m. — at the proper season) · वधूम् (acc. sg. f. — daughter-in-law) · स्नाताम् (printed ्नाताम्; pp. acc. sg. f. of √स्ना — bathed) · ऋतौ (loc. sg. m. — after the monthly course) · तदा (indecl. — then) · संवेशयन्ती (nom. sg. f. pres. ppl. causative of सम् + √विश् — seating) · शयने (loc. sg. n. — upon the couch) · शनैः (indecl. — gently) · वचनम् (acc. sg. n. — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 > ततः सत्यवती काले वधूं ्नातामृतौ तदा। संवेशयन्ती शयने शनैर्वचनमब्रवीत् ॥ १ ॥
 
@@ -28,7 +28,7 @@ At the proper season, when the daughter-in-law has bathed after her monthly cour
 
 **What happens:** ‘O Kausalyā (Ambikā), you have a brother-in-law; he will come unto you tonight. Await him vigilantly, for he will arrive at midnight.’
 
-**Word-by-word:** kausalye (O Kausalyā/Ambikā) · devaraḥ (brother-in-law) · te (your) · asti (you have) · saḥ (he) · adya (tonight) · tvā (unto you) · anupraveksyati (will come) · apramattā (vigilantly) · pratīkṣa (await) · enam (him) · niśīthe (at midnight) · hi (for) · āgamisyati (he will arrive)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततः सत्यवती काले वधूं ्नातामृतौ तदा। संवेशयन्ती शयने शनैर्वचनमब्रवीत् ॥ १ ॥
 
@@ -36,7 +36,7 @@ At the proper season, when the daughter-in-law has bathed after her monthly cour
 
 **What happens:** Hearing those words of her mother-in-law, reclining upon her splendid couch, she thought then of Bhīṣma and the other bulls among the Kurus.
 
-**Word-by-word:** śvaśrūḥ (mother-in-law) · tat (those) · vacanam (words) · śrutvā (having heard) · śayānā (reclining) · śayane (upon couch) · śubhe (splendid) · sā (she) · acintayat (thought) · tadā (then) · bhīṣmam (of Bhīṣma) · anyān (other) · ca (and) · kurupuṅgavān (bulls among Kurus)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततः सत्यवती काले वधूं ्नातामृतौ तदा। संवेशयन्ती शयने शनैर्वचनमब्रवीत् ॥ १ ॥
 
@@ -44,7 +44,7 @@ At the proper season, when the daughter-in-law has bathed after her monthly cour
 
 **What happens:** Then at midnight, when most of the household was asleep, the blessed sage entered the chamber while the lamps were burning brightly.
 
-**Word-by-word:** tataḥ (then) · suptajana-prāye (when most of household asleep) · ardharātre (at midnight) · bhagavān (blessed) · ṛṣiḥ (sage) · dīpyamāneṣu (while burning brightly) · dīpeṣu (lamps) · śaraṇam (chamber) · praviveśa (entered) · ha (indeed)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Snātām ṛtau (1, bathed in her season) — fertility protocol stated as household routine. Apramattā pratīkṣa (2, await vigilantly) gives the bride a watchman's duty. Her thought turns to Bhīṣma (3) — the brother she cannot have — before the appointed substitute arrives.
 
@@ -62,7 +62,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **What happens:** First appointed to Ambikā, the truth-speaking sage, steadfast in vast austerity, approached her couch.
 
-**Word-by-word:** tataḥ (then) · ambikāyāṃ (to Ambikā) · prathamam (first) · niyuktaḥ (appointed) · satyavāk (truth-speaking) · ṛṣiḥ (sage) · jagāma (approached) · tasyāḥ (her) · śayanam (couch) · vipule (vast) · tapasi (austerity) · sthitaḥ (steadfast)
+**Word-by-word:** ततः (indecl. — then) · अम्बिकायाम् (loc. sg. f. — to Ambikā) · प्रथमम् (indecl. — first) · नियुक्तः (pp. nom. sg. m. of नि + √युज् — appointed) · सत्यवाक् (nom. sg. m. — truth-speaking: सत्य + वाक्) · ऋषिः (nom. sg. m. — sage) · जगाम (perf. 3 sg. of √गम् — approached) · तस्याः (gen. sg. f. of तद् — her) · शयनम् (acc. sg. n. — couch) · विपुले (loc. sg. n. — vast) · तपसि (loc. sg. n. — austerity) · स्थितः (pp. nom. sg. m. of √स्था — steadfast)
 
 > ततोऽम्बिकायां प्रथमं नियुक्तः सत्यवागृषिः। जगाम तस्याः शयनं विपुले तपसि स्थितः ॥ ५ ॥
 
@@ -70,7 +70,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **What happens:** Beholding him, difficult to look upon and unaccustomed to such a sight, Kausalyā trembled, thinking ‘He is hideous,’ shrank back, and kept her eyes tightly shut.
 
-**Word-by-word:** taṃ (him) · samīkṣya (beholding) · tu (but) · kausalyā (Kausalyā) · duṣpreksam (difficult to look upon) · atha (and) · aucitaṃ (unaccustomed to such sight; store print) · virūpaḥ (hideous) · iti (thus) · vistrastā (trembled) · saṃkucya (shrank back) · āsīt (was) · nimīlitā (eyes tightly shut)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततोऽम्बिकायां प्रथमं नियुक्तः सत्यवागृषिः। जगाम तस्याः शयनं विपुले तपसि स्थितः ॥ ५ ॥
 
@@ -78,7 +78,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **What happens:** For he was uncomely, bearing matted locks, dark-hued, rough, emaciated, emitting an odor far from fragrant, and altogether terrifying to approach.
 
-**Word-by-word:** virūpaḥ (uncomely) · hi (for) · jaṭī (bearing matted locks) · ca (and) · api (indeed) · durvarṇaḥ (dark-hued) · paruṣaḥ (rough) · kṛśaḥ (emaciated) · sugandhetaragandhaḥ (emitting odor far from fragrant) · ca (and) · sarvathā (altogether) · duṣpradharṣaṇaḥ (terrifying to approach)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततोऽम्बिकायां प्रथमं नियुक्तः सत्यवागृषिः। जगाम तस्याः शयनं विपुले तपसि स्थितः ॥ ५ ॥
 
@@ -86,7 +86,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **What happens:** Seeing the tawny matted hair of that dark-complexioned sage, his two blazing eyes, and his reddish-brown beard, the queen closed her eyes.
 
-**Word-by-word:** tasya (of that) · kṛṣṇasya (dark-complexioned) · kapilāṃ (tawny) · jaṭāṃ (matted hair) · dīpte (blazing) · ca (and) · locane (two eyes) · babhrūṇi (reddish-brown) · ca (and) · eva (indeed) · śmaśrūṇi (beard) · dṛṣṭvā (seeing) · devī (queen) · nyamīlayat (closed her eyes)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततोऽम्बिकायां प्रथमं नियुक्तः सत्यवागृषिः। जगाम तस्याः शयनं विपुले तपसि स्थितः ॥ ५ ॥
 
@@ -94,7 +94,7 @@ First appointed to Ambikā, the truth-speaking sage steadfast in vast austerity 
 
 **What happens:** He united with her out of desire to please his mother; yet out of terror the daughter of Kāśī could not bring herself to look upon him.
 
-**Word-by-word:** saṃbabhūva (he united) · tayā (with her) · sārdham (together) · mātuḥ (of mother) · priyachikīrṣayā (desiring to please) · bhayāt (out of terror) · kāśisutā (daughter of Kāśī) · taṃ (him) · tu (but) · na (not) · aśakrot (could bring herself) · abhivīkṣitum (to look upon)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Virūpa (6–7) iterates: hideous-thought, uncomely-body — the bride's perception and the narrator's catalogue agree. Nimīlita (6, 8, eyes shut twice) is the range's refrain-gesture: closing against the appointed.
 
@@ -112,7 +112,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **What happens:** Then, approaching her son as he came forth, the mother said to him: ‘O son, shall a virtuous royal prince be born unto her?’
 
-**Word-by-word:** tataḥ (then) · niṣkrāntam (coming forth) · āgamya (approaching) · mātā (mother) · putram (son) · uvāca (said) · ha (indeed) · api (shall) · asyāṃ (unto her) · guṇavān (virtuous) · putraḥ (son) · rājaputraḥ (royal prince) · bhaviṣyati (shall be born)
+**Word-by-word:** ततः (indecl. — then) · निष्क्रान्तम् (pp. acc. sg. m. of निस् + √क्रम् — come forth) · आगम्य (gerund of आ + √गम् — having approached) · माता (nom. sg. f. — mother) · पुत्रम् (acc. sg. m. — son) · उवाच (perf. 3 sg. of √वच् — said) · ह (indecl. — indeed) · अपि (indecl. — shall) · अस्याम् (loc. sg. f. of इदम् — unto her) · गुणवान् (nom. sg. m. — virtuous) · पुत्रः (nom. sg. m. — son) · राजपुत्रः (nom. sg. m. — royal prince: राजन् + पुत्र) · भविष्यति (fut. 3 sg. of √भू — shall be born)
 
 > ततो निष्क्रान्तमागम्य माता पुत्रमुवाच ह। अप्यस्यां गुणवान्पुत्र राजपुत्रो भविष्यति ॥ १० ॥
 
@@ -120,7 +120,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **What happens:** Hearing those words of his mother, Vyāsa, son of Satyavatī, whose knowledge transcends the senses, spoke, impelled by destiny:
 
-**Word-by-word:** niśamya (hearing) · tat (those) · vacaḥ (words) · mātuḥ (of his mother) · vyāsaḥ (Vyāsa) · satyavatīsutaḥ (son of Satyavatī) · provāca (spoke) · atīndriyajñānaḥ (whose knowledge transcends senses) · vidhinā (by destiny) · saṃpracoditaḥ (impelled)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततो निष्क्रान्तमागम्य माता पुत्रमुवाच ह। अप्यस्यां गुणवान्पुत्र राजपुत्रो भविष्यति ॥ १० ॥
 
@@ -128,7 +128,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **What happens:** ‘He shall possess the strength of ten thousand elephants, a learned foremost of royal seers, greatly fortunate, mighty in prowess, and of great intellect.’
 
-**Word-by-word:** nāgāyutasamaprāṇaḥ (strength of ten thousand elephants) · vidvān (learned) · rājarṣisattamaḥ (foremost of royal seers) · mahābhāgaḥ (greatly fortunate) · mahāvīryaḥ (mighty in prowess; store print) · mahābuddhiḥ (great intellect) · abhaviṣyati (shall be)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततो निष्क्रान्तमागम्य माता पुत्रमुवाच ह। अप्यस्यां गुणवान्पुत्र राजपुत्रो भविष्यति ॥ १० ॥
 
@@ -136,7 +136,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **What happens:** ‘And that high-souled one shall have a hundred sons; yet through his mother’s fault, he shall surely be born blind.’
 
-**Word-by-word:** tasya (of that) · ca (and) · api (also) · śatam (a hundred) · putrāḥ (sons) · bhaviṣyanti (shall have) · mahātmanaḥ (high-souled one) · kiṃtu (yet) · mātuḥ (mother's) · saḥ (he) · vai (indeed) · guṇyāt (through fault; store print) · andhaḥ (blind) · eva (surely) · bhaviṣyati (shall be born)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ततो निष्क्रान्तमागम्य माता पुत्रमुवाच ह। अप्यस्यां गुणवान्पुत्र राजपुत्रो भविष्यति ॥ १० ॥
 
@@ -144,7 +144,7 @@ Coming forth, the mother approaches her son: 'Shall a virtuous royal prince be b
 
 **What happens:** Hearing those words of his, the mother then said to her son: ‘A blind man is not a fitting king for the Kurus, O wealth of austerity!’
 
-**Word-by-word:** tasya (his) · tat (those) · vacanam (words) · śrutvā (having heard) · mātā (mother) · putram (son) · atha (then) · abravīt (said) · na (not) · andhaḥ (blind) · kurūṇāṃ (for Kurus) · nṛpatiḥ (king) · anurūpaḥ (fitting) · tapodhana (O wealth of austerity)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Nāgāyutasamaprāṇa (12, ten-thousand-elephant breath/strength) grants the blind son maximal power — blindness paired with elephant-strength as the epic's cruel compensation arithmetic. Mātur vai guṇyāt (13, through mother's fault; store print) pins the defect to the shut eyes of vv6–8.
 
@@ -162,7 +162,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **What happens:** ‘A protector of his kinsmen’s lineage, an augmenter of the ancestors’ line—upon another (daughter-in-law) as well, a destroyer of my sorrow—’
 
-**Word-by-word:** jñātivaṃśasya (of kinsmen's lineage) · goptāram (protector) · pitṛṇāṃ (of ancestors) · vaṃśavardhanam (augmenter of line) · aparasyām (upon another) · api (as well) · punaḥ (again) · mama (my) · śokavināśanam (destroyer of sorrow)
+**Word-by-word:** ज्ञातिवंशस्य (gen. sg. m. — of the kinsmen's lineage: ज्ञाति + वंश) · गोप्तारम् (acc. sg. m. — protector) · पितॄणाम् (printed पितृणां; gen. pl. m. — of the ancestors) · वंशवर्धनम् (acc. sg. m. — augmenter of the line: वंश + वर्धन) · अपरस्याम् (loc. sg. f. of अपर — upon another) · अपि (indecl. — as well) · पुनः (indecl. — again) · मम (gen. sg. of अस्मद् — my) · शोकविनाशनम् (acc. sg. m. — destroyer of sorrow: शोक + विनाशन)
 
 > ज्ञातिवंशस्य गोप्तारं पितृणां वंशवर्धनम्। अपरस्यामपि पुनर्मम शोकविनाशनम् ॥ १५ ॥
 
@@ -170,7 +170,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **What happens:** ‘Therefore beget another, younger son to be lord of men; for this younger wife of your brother is endowed with beauty and youth.’
 
-**Word-by-word:** tasmāt (therefore) · avarajam (younger) · putram (son) · janaya (beget) · anyam (another) · narādhipam (lord of men) · bhrātuḥ (of brother) · bhāryā (wife) · avarā (younger) · ca (and) · iyam (this) · rūpayauvanasālinī (endowed with beauty and youth)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ज्ञातिवंशस्य गोप्तारं पितृणां वंशवर्धनम्। अपरस्यामपि पुनर्मम शोकविनाशनम् ॥ १५ ॥
 
@@ -178,7 +178,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **What happens:** ‘At my command, beget upon her an offspring superior in virtues; you ought to bestow a second king upon the Kuru lineage.’
 
-**Word-by-word:** asyām (upon her) · utpādaya (beget) · apatyam (offspring) · manniyogāt (at my command) · guṇādhikam (superior in virtues) · dvitīyam (second) · kuruvaṃśasya (of Kuru lineage) · rājānam (king) · dātum (to bestow) · arhasi (you ought)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ज्ञातिवंशस्य गोप्तारं पितृणां वंशवर्धनम्। अपरस्यामपि पुनर्मम शोकविनाशनम् ॥ १५ ॥
 
@@ -186,7 +186,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **What happens:** Having promised ‘So be it,’ that greatly famous sage departed; and in due time Kausalyā (Ambikā) gave birth to that blind son.
 
-**Word-by-word:** saḥ (he) · tathā (so) · iti (thus) · pratijñāya (having promised) · niścakrāma (departed) · mahāyaśāḥ (greatly famous sage) · sā (she) · api (too) · kālena (in due time) · kausalyā (Kausalyā/Ambikā) · suṣuve (gave birth) · andham (blind) · tam (that) · ātmajam (son)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ज्ञातिवंशस्य गोप्तारं पितृणां वंशवर्धनम्। अपरस्यामपि पुनर्मम शोकविनाशनम् ॥ १५ ॥
 
@@ -194,7 +194,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **What happens:** Once again, having spoken to and instructed her daughter-in-law, that queen Satyā (Satyavatī) invoked the sage just as before, O scorcher of foes.
 
-**Word-by-word:** punar (once again) · eva (indeed) · tu (but) · sā (she) · devī (queen) · paribhāṣya (having spoken/instructed) · snuṣāṃ (daughter-in-law) · tataḥ (then) · ṛṣim (sage) · āvāhayat (invoked) · satyā (Satyā/Satyavatī) · yathāpūrvam (just as before) · arindama (O scorcher of foes)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > ज्ञातिवंशस्य गोप्तारं पितृणां वंशवर्धनम्। अपरस्यामपि पुनर्मम शोकविनाशनम् ॥ १५ ॥
 
@@ -202,7 +202,7 @@ Satyavatī specifies (15): a protector of the kinsmen's lineage, augmenter of th
 
 **What happens:** Summoning Ambālikā, Satyavatī appointed her son (Vyāsa) to her once more for the continuation of the lineage.
 
-**Word-by-word:** ambālikāṃ (Ambālikā) · samāhūya (summoning) · tasyāṃ (to her) · satyavatī (Satyavatī) · sutam (son) · bhūyaḥ (once more) · niyojayāmāsa (appointed) · santānāya (for continuation) · kulasya (of lineage) · vai (indeed)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Avarajam anyam (16, another, younger) — the second attempt framed as junior edition. Guṇādhikam (17, superior in virtues) sets the specification higher than the first failure's: quality-control escalating by order.
 

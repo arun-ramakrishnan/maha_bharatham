@@ -19,7 +19,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** [Editorial rubric:] "Pāṇḍu's marriage with Kuntī."
 
-**Word-by-word:** *pāṇḍoḥ kuntyā vivāhaḥ* (the marriage of Pāṇḍu with Kuntī)
+**Word-by-word:** पाण्डोः (gen. sg. m. — of Pāṇḍu) · कुन्त्या (instr. sg. f. — with Kuntī) · विवाहः (nom. sg. m. — marriage)
 
 **Imagery, sound & craft:** A rubric, not a verse: the chapter announces itself like a heading over a door.
 
@@ -35,7 +35,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** Vaiśampāyana said: endowed with goodness, beauty, virtue, delighting in dharma, of great vows — Kuntibhoja's daughter Pṛthā, the broad-eyed.
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *sattva-rūpa-guṇa-upetā dharma-ārāmā mahā-vratā* (endowed with goodness, beauty, and virtue, delighting in dharma and steadfast in great vows) · *duhitā kuntibhojasya pṛthā pṛthula-locanā* (was Pṛthā, the broad-eyed daughter of Kuntibhoja)
+**Word-by-word:** सत्त्वरूपगुणोपेता (nom. sg. f. — endowed with sattva, beauty and virtue: सत्त्व + रूप + गुण + उपेता) · धर्मारामा (nom. sg. f. — delighting in dharma: धर्म + आराम) · महाव्रता (nom. sg. f. — steadfast in great vows; printed महान्रता) · दुहिता (nom. sg. f. — daughter) · कुन्तिभोजस्य (gen. sg. m. — of Kuntibhoja) · पृथा (nom. sg. f. — Pṛthā) · पृथुललोचना (nom. sg. f. — broad-eyed: पृथु broad + लोचना eyes)
 
 **Imagery, sound & craft:** *pṛthā pṛthula-locanā* — Pṛthā of the broad eyes: name and feature echo, the maiden introduced by her gaze.
 
@@ -51,7 +51,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** And certain kings sought that radiant maiden, beauty-and-youth-adorned, exceedingly endowed with womanly virtues.
 
-**Word-by-word:** *tāṃ tu tejasvinīṃ kanyāṃ rūpa-yauvana-śālinīm* (that radiant maiden, graced with beauty and youth) · *vyāvṛṇvan pārthivāḥ kecit atīva strī-guṇaiḥ-yutām* (certain kings sought [her], richly endowed with feminine virtues)
+**Word-by-word:** ताम् (acc. sg. f. — that) · तु (indecl. — but) · तेजस्विनीम् (acc. sg. f. — radiant) · कन्याम् (acc. sg. f. — maiden) · रूपयौवनशालिनीम् (acc. sg. f. — possessed of beauty and youth: रूप + यौवन + शालिन्) · व्यावृण्वन् (imperf. 3 pl. of vi-ā-√vṛ — chose) · पार्थिवाः (nom. pl. m. — kings) · केचित् (nom. pl. m. — some) · अतीव (indecl. — exceedingly) · स्त्रीगुणैः (instr. pl. m. — with feminine virtues; printed स्रीगुणैः) · युताम् (acc. sg. f. — endowed)
 
 **Imagery, sound & craft:** *tejasvinīm* — radiant: her splendour is first; kings arrive as moths to a flame already catalogued.
 
@@ -67,7 +67,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** Then she, by King Kuntibhoja, the monarchs having been invited — [that] daughter was given by [her] father in a svayaṃvara, O best of kings.
 
-**Word-by-word:** *tataḥ sā kuntibhojena rājñā āhūya nara-adhipān* (then her father King Kuntibhoja invited the monarchs) · *pitrā svayaṃvare dattā duhitā rāja-sattama* (offered his daughter in a svayaṃvara, O best of kings)
+**Word-by-word:** ततः (indecl. — then) · सा (nom. sg. f. — she) · कुन्तिभोजेन (instr. sg. m. — by Kuntibhoja) · राज्ञा (instr. sg. m. — king) · आहूय (gerund of ā-√hū — having summoned) · नराधिपान् (acc. pl. m. — kings) · पित्रा (instr. sg. m. — by her father) · स्वयंवरे (loc. sg. m. — in the self-choice ceremony) · दत्ता (nom. sg. f. — given) · दुहिता (nom. sg. f. — daughter) · राजसत्तम (voc. sg. m. — O best of kings)
 
 **Imagery, sound & craft:** *svayaṃvare dattā* — "given in self-choice": the father's gift frames the daughter's choosing power.
 
@@ -85,7 +85,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** Then she, high-minded, beheld in the midst of those kings Pāṇḍu, tiger among kings, foremost of the Bharatas.
 
-**Word-by-word:** *tataḥ sā raṅga-madhya-sthaṃ teṣāṃ rājñāṃ manasvinī* (thereupon that high-minded maiden beheld, standing in the midst of the assembly of those kings) · *dadarśa rāja-śārdūlaṃ pāṇḍuṃ bharata-sattamam* (Pāṇḍu, tiger among monarchs and foremost of the Bharatas)
+**Word-by-word:** ततः (indecl. — then) · सा (nom. sg. f. — she) · रङ्गमध्यस्थम् (acc. sg. m. — standing in the midst of the arena: रङ्ग arena + मध्य midst + स्थ standing) · तेषाम् (gen. pl. m. — of those) · राज्ञाम् (gen. pl. m. — kings) · मनस्विनी (nom. sg. f. — high-minded) · ददर्श (perf. 3 sg. of √dṛś — beheld) · राजशार्दूलम् (acc. sg. m. — tiger among kings) · पाण्डुम् (acc. sg. m. — Pāṇḍu) · भरतसत्तमम् (acc. sg. m. — best of the Bharatas)
 
 **Imagery, sound & craft:** *rāja-śārdūlam* — tiger among kings: her eye finds the apex predator in the hall.
 
@@ -101,7 +101,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** Lion-proud, broad-chested, bull-eyed, mighty-strong — as the Sun, indeed covering the splendours of all the kings…
 
-**Word-by-word:** *siṃha-darpaṃ mahā-uraskaṃ vṛṣabha-akṣaṃ mahā-balam* (proud as a lion, broad-chested, bull-eyed, and of mighty strength) · *ādityam iva sarveṣāṃ rājñāṃ pracchādya vai prabhāḥ* (eclipsing the splendor of all the kings like the rising Sun)
+**Word-by-word:** सिंहदर्पम् (acc. sg. m. — lion-proud: सिंह lion + दर्प pride; printed सिंहदर्प) · महोरस्कम् (acc. sg. m. — broad-chested: महा great + उरस्क chest) · वृषभाक्षम् (acc. sg. m. — bull-eyed: वृषभ bull + अक्ष eye) · महाबलम् (acc. sg. m. — mighty) · आदित्यम् (acc. sg. m. — the sun) · इव (indecl. — like) · सर्वेषाम् (gen. pl. m. — of all) · राज्ञाम् (gen. pl. m. — kings) · प्रच्छाद्य (gerund of pra-√chad — having eclipsed) · वै (indecl. — indeed) · प्रभाः (acc. pl. f. — splendours)
 
 **Imagery, sound & craft:** The solar eclipse of kings: one sunrise blots the hall's lesser lights.
 
@@ -117,7 +117,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** …standing in the royal assembly like a second Purandara. Him having seen, she, faultless-limbed, Kuntibhoja's auspicious daughter…
 
-**Word-by-word:** *tiṣṭhantaṃ rāja-samitau purandaram iva aparam* (he stood in the royal assembly like a second Purandara) · *taṃ dṛṣṭvā sā anavadya-aṅgī kuntibhoja-sutā śubhā* (beholding him, that auspicious, faultless-limbed daughter of Kuntibhoja)
+**Word-by-word:** तिष्ठन्तम् (acc. sg. m. pres. ptc. of √sthā — standing) · राजसमितौ (loc. sg. f. — in the royal assembly) · पुरन्दरम् (acc. sg. m. — Purandara) · इव (indecl. — like) · अपरम् (acc. sg. m. — another) · तम् (acc. sg. m. — him) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्टा) · सा (nom. sg. f. — she) · अनवद्याङ्गी (nom. sg. f. — faultless-limbed: अनवद्य faultless + अङ्गी limbed) · कुन्तिभोजसुता (nom. sg. f. — daughter of Kuntibhoja) · शुभा (nom. sg. f. — auspicious)
 
 **Imagery, sound & craft:** *purandaram iva aparam* — a second Indra: the mortal king measured against the gods' king in assembly.
 
@@ -133,7 +133,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** …gazing on Pāṇḍu, best of men, in the arena, became heart-agitated; then love-enveloped in limbs, her mind swaying at once…
 
-**Word-by-word:** *pāṇḍuṃ nara-varaṃ raṅge hṛdayena ākulā abhavat* (gazing upon Pāṇḍu, best of men, in the arena, was stirred in her heart) · *tataḥ kāma-parīta-aṅgī sakṛt cala-mānasā* (then, with her limbs suffused by love and her mind swaying at once)
+**Word-by-word:** पाण्डुम् (acc. sg. m. — Pāṇḍu) · नरवरम् (acc. sg. m. — best of men) · रङ्गे (loc. sg. m. — in the arena) · हृदयेन (instr. sg. n. — in heart; printed हदयेन) · आकुला (nom. sg. f. — stirred) · अभवत् (imperf. 3 sg. of √bhū — became) · ततः (indecl. — then) · कामपरीताङ्गी (nom. sg. f. — with limbs overcome by love: काम love + परीत overcome + अङ्गी limbed) · सकृत् (indecl. — at once) · चलमानसा (nom. sg. f. — with wavering mind: चल wavering + मानसा mind)
 
 **Imagery, sound & craft:** *hṛdayena ākulā* — heart-agitated: the aristocratic composure breaks into trembling, limbs suffused, mind swaying.
 
@@ -149,7 +149,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** …blushing, Kuntī placed the garland on the king's shoulders. Pāṇḍu thus chosen by Kuntī, all the monarchs having learned…
 
-**Word-by-word:** *vrīḍamānā srajaṃ kuntī rājñaḥ skandhe samāsajat* (the blushing Kuntī placed the garland upon the king's shoulders) · *taṃ niśamya vṛtaṃ pāṇḍuṃ kuntyā sarve nara-adhipāḥ* (seeing Pāṇḍu thus chosen by Kuntī, all the monarchs)
+**Word-by-word:** ब्रीडमाना (nom. sg. f. pres. ptc. of √brīḍ — blushing; printed ब्रीडमाना) · स्रजम् (acc. sg. f. — garland) · कुन्ती (nom. sg. f. — Kuntī) · राज्ञः (gen. sg. m. — of the king) · स्कन्धे (loc. sg. m. — on the shoulder) · समासजत् (imperf. 3 sg. of sam-ā-√saj — placed) · तम् (acc. sg. m. — him) · निशम्य (gerund of ni-√śam — having heard) · वृतम् (acc. sg. m. — chosen) · पाण्डुम् (acc. sg. m. — Pāṇḍu) · कुन्त्या (instr. sg. f. — by Kuntī) · सर्वे (nom. pl. m. — all) · नराधिपाः (nom. pl. m. — kings)
 
 **Imagery, sound & craft:** The garland falls, and blushing does the choosing's feeling: modesty and decision in one gesture.
 
@@ -167,7 +167,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** …returned as they had come, on elephants, horses, and chariots likewise. Then her father, O king, the lord, celebrated the wedding.
 
-**Word-by-word:** *yathā-gataṃ samājagmuḥ gajaiḥ aśvaiḥ rathaiḥ tathā* (returned as they had come, upon elephants, horses, and chariots) · *tataḥ tasyāḥ pitā rājan vivāham akarot prabhuḥ* (then, O king, her mighty father celebrated the wedding)
+**Word-by-word:** यथागतम् (indecl. — as they had come) · समाजग्मुः (perf. 3 pl. of sam-ā-√gam — returned; printed समाजम्मुर्) · गजैः (instr. pl. m. — with elephants) · अश्वैः (instr. pl. m. — horses) · रथैः (instr. pl. m. — chariots) · तथा (indecl. — likewise) · ततः (indecl. — then) · तस्याः (gen. sg. f. — her) · पिता (nom. sg. m. — father) · राजन् (voc. sg. m. — O king) · विवाहम् (acc. sg. m. — marriage) · अकरोत् (imperf. 3 sg. of √kṛ — made) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** The rejected kings process out on elephants and chariots — defeat with full retinue, dignity intact.
 
@@ -183,7 +183,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** He, that Kuru-delight, with her, Kuntibhoja's daughter, was united — boundlessly fortunate — as Maghavan with Paulomī.
 
-**Word-by-word:** *tayā sa kuntibhojasya duhitrā kuru-nandanaḥ* (that delight of the Kurus, with Kuntibhoja's daughter) · *yuyuje amita-saubhāgyaḥ paulomyā maghavān iva* (was united, of boundless good fortune, even as Maghavan is united with Paulomī)
+**Word-by-word:** सः (nom. sg. m. — he) · तया (instr. sg. f. — with her) · कुन्तिभोजस्य (gen. sg. m. — of Kuntibhoja) · दुहितरा (instr. sg. f. — with the daughter) · कुरुनन्दनः (nom. sg. m. — delight of the Kurus) · युयुजे (perf. 3 sg. pass. of √yuj — was united) · अमितसौभाग्यः (nom. sg. m. — of boundless good fortune: अमित boundless + सौभाग्य fortune) · पौलोम्या (instr. sg. f. — with Paulomī) · मघवान् (nom. sg. m. — Maghavan, Indra) · इव (indecl. — as)
 
 **Imagery, sound & craft:** Indra and Paulomī: the mortal wedding measured against the gods' own, the groom a second Purandara now wed.
 
@@ -199,7 +199,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** Of Kuntī and Pāṇḍu, O lord of kings, King Kuntibhoja, having then made the wedding, [having] honoured him with manifold riches — sent [him] to his own city, that king, O foremost of the Kurus.
 
-**Word-by-word:** *kuntyāḥ pāṇḍoḥ ca rājendra kuntibhojaḥ mahīpatiḥ* (having celebrated the marriage of Kuntī and Pāṇḍu, O lord of kings, King Kuntibhoja) · *kṛtvā udvāhaṃ tadā taṃ tu nānā-vasubhir arcitam* (honored him with manifold riches) · *sva-puraṃ preṣayām āsa saḥ rājā kuru-sattama* (sent him back to his own city, O foremost of the Kurus)
+**Word-by-word:** कुन्त्याः (gen. sg. f. — of Kuntī) · पाण्डोः (gen. sg. m. — of Pāṇḍu) · च (indecl. — and) · राजेन्द्र (voc. sg. m. — O lord of kings) · कुन्तिभोजः (nom. sg. m. — Kuntibhoja) · महीपतिः (nom. sg. m. — lord of the earth) · कृत्वा (gerund of √kṛ — having made) · उद्वाहम् (acc. sg. m. — wedding; printed उद्धाहं) · तदा (indecl. — then) · तम् (acc. sg. m. — him) · तु (indecl. — and) · नानावसुभिः (instr. pl. n. — with various riches: नाना various + वसु wealth) · अर्चितम् (acc. sg. m. — honoured; printed र्चितम्) · स्वपुरम् (acc. sg. n. — to his own city) · प्रेषयामास (perf. 3 sg. of caus. pra-√iṣ — sent) · सः (nom. sg. m. — he) · राजा (nom. sg. m. — king) · कुरुसत्तमः (nom. sg. m. — best of the Kurus)
 
 **Imagery, sound & craft:** The father-in-law's send-off doubles the wedding: rites performed, riches heaped, the groom dispatched home laden.
 
@@ -215,7 +215,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** Then, by a mighty host with varied banners and pennants, he was praised with blessings by brāhmaṇas and great sages…
 
-**Word-by-word:** *tataḥ balena mahatā nānā-dhvaja-patākinā* (then, escorted by a mighty host bearing varied banners and pennants) · *stūyamānaḥ saḥ ca āśīrbhiḥ brāhmaṇaiḥ ca maharṣibhiḥ* (praised with blessings by Brāhmaṇas and great sages)
+**Word-by-word:** ततः (indecl. — then) · बलेन (instr. sg. n. — with a force) · महता (instr. sg. n. — great) · नानाध्वजपताकिना (instr. sg. n. — with various banners and pennants: नाना various + ध्वज banner + पताका pennant) · स्तूयमानः (nom. sg. m. pass. pres. ptc. of √stu — being praised) · सः (nom. sg. m. — he) · च (indecl. — and) · आशीर्भिः (instr. pl. f. — with blessings; printed आशीर्भि) · ब्राह्मणैः (instr. pl. m. — by brāhmaṇas; printed त्राह्मणैः) · च (indecl. — and) · महर्षिभिः (instr. pl. m. — by great sages)
 
 **Imagery, sound & craft:** Banners and blessings together: the procession is both military parade and liturgy.
 
@@ -231,7 +231,7 @@ BORI CE apparatus: placards in this range — [Kumbhakonam Vulgate only] at v2; 
 
 **What happens:** Having reached [his] city, King Pāṇḍu, delight of the Kauravas, the lord installed that wife, Kuntī, in his own palace.
 
-**Word-by-word:** *samprapya nagaraṃ rājā pāṇḍuḥ kaurava-nandanaḥ* (reached his own capital, King Pāṇḍu, delight of the Kauravas) · *nyaveśayat tāṃ bhāryāṃ kuntīṃ sva-bhavane prabhuḥ* (installed his wife Kuntī in his palace)
+**Word-by-word:** संप्राप्य (gerund of sam-pra-āp — having reached) · नगरम् (acc. sg. n. — city) · राजा (nom. sg. m. — king) · पाण्डुः (nom. sg. m. — Pāṇḍu) · कौरवनन्दनः (nom. sg. m. — delight of the Kauravas) · न्यवेशयत (imperf. 3 sg. of caus. ni-√viś — installed) · ताम् (acc. sg. f. — that) · भार्याम् (acc. sg. f. — wife) · कुन्तीम् (acc. sg. f. — Kuntī) · स्वभवने (loc. sg. n. — in his own house) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** *nyaveśayat* — installed: the bride is settled like a deity in her shrine, the palace receiving its queen.
 

@@ -20,7 +20,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** In the lonely lovely forest, [her] surrounded by birds — me on seeing, they approached, fallen at my feet, twice-born ones (birds); the birds, all, spoke, sweet-voiced, in soft notes.
 
-**Word-by-word:** *nirjane vipine ramye śakuntaiḥ parivāritām* (in the lonely, lovely forest, surrounded by birds) · *māṃ dṛṣṭvā abhyapadyanta pādayoḥ patitā dvijāḥ* (on seeing me, they approached, fallen at my feet, the twice-born [birds]) · *abruvan śakunāḥ sarve kalaṃ madhura-bhāṣiṇaḥ* (all the birds spoke, soft-toned, sweet-speaking).
+**Word-by-word:** निर्जने (loc. sg. n. — solitary) · विपिने (loc. sg. n. — forest) · रम्ये (loc. sg. n. — charming) · शकुन्तैः (instr. pl. m. — by birds) · परिवारिताम् (acc. sg. f. — surrounded) · माम् (acc. sg. — me) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्टैवाभ्यपद्यन्त = दृष्ट्वा + अभ्यपद्यन्त) · अभ्यपद्यन्त (imperf. 3 pl. of abhi-√pad — approached) · पादयोः (loc. dual m. — at the feet) · पतिताः (nom. pl. m. — fallen) · द्विजाः (nom. pl. m. — twice-born ones) · अब्रुवन् (imperf. 3 pl. of √brū — said; printed अब्रुवन्शकुनाः) · शकुनाः (nom. pl. m. — birds) · सर्वे (nom. pl. m. — all) · कलम् (indecl. — sweetly) · मधुरभाषिणः (nom. pl. m. — sweetly speaking: मधुर + भाषिन्)
 
 **Imagery, sound & craft:** *Dvija*, "twice-born," the Brahmin-title, is doubled onto the birds: the forest's small twice-born supplicate the twice-born sage.
 
@@ -34,7 +34,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** Viśvāmitra's daughter, become a deposit, O Brahmin, do nourish; not conquering desire and wrath, your friend is gone to the Kauśikī.
 
-**Word-by-word:** *viśvāmitra-sutāṃ brahman nyāsa-bhūtāṃ bharasva vai* (Viśvāmitra's daughter, become a deposit, O Brāhmaṇa, indeed do nourish [her]) · *kāma-krodhāv ajitavān sakhā te kauśikīṃ gataḥ* (your friend, who failed to conquer desire and wrath, has departed for the Kauśikī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Nyāsa-bhūtā*, "become a deposit": the infant is framed in the law's commercial word — a trust placed in custody.
 
@@ -48,7 +48,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** Therefore rear his daughter, compassionate one — thus they said to me. Knower of all beings' cries am I, compassionate toward all creatures.
 
-**Word-by-word:** *tasmāt poṣaya tat-putrīṃ dayāvān iti te abruvan* ("therefore rear his daughter, O compassionate one!" — thus they spoke to me) · *sarva-bhūta-ruta-jño ’haṃ dayāvān sarva-jantuṣu* (I, knowing the cries of all beings, am compassionate toward all creatures).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Ruta-jña*, "knowing cries": comprehension of creature-speech is the sage's credential for receiving the charge.
 
@@ -64,7 +64,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** Having brought her then, I settled her in daughterhood.
 
-**Word-by-word:** *ānayitvā tataś caināṃ duhitṛtve nyaveśayam* (having brought her then, I established her in the status of a daughter).
+**Word-by-word:** आनयित्वा (gerund of caus. ā-√nī — having brought) · ततः (indecl. — then) · च (indecl. — and) · एनाम् (acc. sg. f. — her) · दुहितृत्वे (loc. sg. n. — in daughterhood: दुहितृ + त्व) · न्यवेशयम् (imperf. 1 sg. of ni-√viś caus. — I established)
 
 **Imagery, sound & craft:** A single-line verse: the adoption act in one stroke, the narrative's brevity matching its decisiveness.
 
@@ -78,7 +78,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** Maker of the body, giver of life, and he whose foods one eats — in order these three are declared fathers in Dharma's teaching.
 
-**Word-by-word:** *śarīra-kṛt prāṇa-dātā yasya ca annāni bhuñjate* (the maker of the body, the giver of life, and he whose food one eats) · *krameṇa ete trayo ’py uktāḥ pitaro dharma-śāsane* (in order these three also are declared fathers in the teachings of Dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triad is ranked by intimacy of gift — body, breath, food — a descending scale of fatherhoods.
 
@@ -92,7 +92,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** In the lonely forest, because by birds surrounded — "Śakuntalā" thus her name was made by me then.
 
-**Word-by-word:** *nirjane tu vane yasmāc chakuntaiḥ parivāritā* (because in the lonely forest she was surrounded by birds) · *śakuntaleti nāmāsyāḥ kṛtaṃ cāpi tato mayā* (therefore I gave her the name Śakuntalā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Etymology as biography: *śakunta* (bird) is folded into her name, so the foundling carries her finding forever.
 
@@ -106,7 +106,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** Thus know my daughter Śakuntalā, O Brahmin; and blameless Śakuntalā holds me as father.
 
-**Word-by-word:** *evaṃ duhitaraṃ viddhi mama vipra śakuntalām* (thus know, O Brāhmaṇa, Śakuntalā to be my daughter) · *śakuntalā ca pitaraṃ manyate mām aninditā* (and blameless Śakuntalā regards me as her father).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Mutual recognition closes the account: he names her daughter, she holds him father — *manyate*, "regards," does the work of birth.
 
@@ -122,7 +122,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** This he told, questioned being, my birth to the great seer; Kaṇva's daughter me thus know, lord of men.
 
-**Word-by-word:** *etad ācaṣṭa pṛṣṭaḥ san mama janma maharṣaye* (thus, when questioned, he recounted my birth to the great sage) · *sutāṃ kaṇvasya mām evaṃ viddhi tvaṃ manujādhipa* (know me thus as Kaṇva's daughter, O lord of men).
+**Word-by-word:** एतत् (acc. sg. n. — this) · आचष्ट (perf. 3 sg. of ā-√cakṣ — told) · पृष्टः (nom. sg. m. — asked) · सन् (nom. sg. m. pres. ptc. of √as — being) · मम (gen. sg. — my) · जन्म (acc. sg. n. — birth) · महर्षये (dat. sg. m. — to the great sage) · सुताम् (acc. sg. f. — daughter) · कण्वस्य (gen. sg. m. — of Kaṇva) · माम् (acc. sg. — me) · एवम् (indecl. — thus) · विद्धि (imper. 2 sg. of √vid — know) · त्वम् (nom. sg. — you) · मनुजाधिप (voc. sg. m. — lord of men: मनुज + अधिप)
 
 **Imagery, sound & craft:** She ventriloquizes Kaṇva's telling (*ācaṣṭa*, he told) inside her own speech: testimony nested in testimony.
 
@@ -136,7 +136,7 @@ Kaṇva continues: in the lonely, lovely forest, surrounded by birds, on seeing 
 
 **What happens:** Kaṇva indeed I hold as father, my own father not knowing; thus to you told, O king — as it befell, heard by me.
 
-**Word-by-word:** *kaṇvaṃ hi pitaraṃ manye pitaraṃ svam ajānatī* (I regard Kaṇva indeed as my father, not knowing my own father) · *iti te kathitaṃ rājan yathāvṛttaṃ śrutaṃ mayā* (thus I have told you, O king, the whole truth just as I heard it).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yathāvṛttaṃ śrutam*, "just as heard": her account marks its own mediation — truth at second hand, honestly labelled.
 

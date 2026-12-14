@@ -19,7 +19,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Then they counselled, Duryodhana-led; life-full, valorous too, and heroism-in great established…"
 
-**Word-by-word:** *tataḥ te mantrayāmāsuḥ duryodhana-purogamāḥ* (then those led by Duryodhana took counsel together) · *prāṇavān vikramī ca api śaurye ca mahati sthitaḥ* (Vṛkodara is full of vigor, valorous, and firmly established in mighty heroism)
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. — they) · मन्त्रयामासुः (perf. 3 pl. of caus. √mantr — took counsel) · दुर्योधनपुरोगमाः (nom. pl. m. — led by Duryodhana: दुर्योधन + पुरोगम) · प्राणवान् (nom. sg. m. — full of vitality) · विक्रमी (nom. sg. m. — valorous) · च (indecl. — and) · अपि (indecl. — also) · शौर्ये (loc. sg. n. — in heroism) · च (indecl. — and) · महति (loc. sg. n. — great) · स्थितः (nom. sg. m. — established)
 
 **Imagery, sound & craft:** The council's premise restated as character-sketch: vigor, valor, heroism established — the indictment again by admiration.
 
@@ -35,7 +35,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Rivals indeed constantly us-alone Vṛkodara; him however sleeping royal-garden-in, waters-in spiked we-shall-cast…"
 
-**Word-by-word:** *spardhate ca api satatam asmān eva vṛkodaraḥ* (and he constantly rivals us alone) · *taṃ tu suptaṃ pura-udyāne jale śūle kṣipāmahe* (therefore, while he lies asleep in the royal pleasure-garden, we shall cast him into the spiked water)
+**Word-by-word:** स्पर्धते (pres. 3 sg. of √spṛdh — contends) · च (indecl. — and) · अपि (indecl. — also) · सततम् (indecl. — constantly) · अस्मान् (acc. pl. — us) · एव (indecl. — alone) · वृकोदरः (nom. sg. m. — Vṛkodara) · तम् (acc. sg. m. — him) · तु (indecl. — but) · सुप्तम् (acc. sg. m. — asleep) · पुरोद्याने (loc. sg. n. — in the city pleasure-garden) · जले (loc. sg. n. — in the water) · शूले (loc. sg. n. — in the stakes; printed शुले) · क्षिपामहे (pres. 1 pl. of √kṣip — we shall cast)
 
 **Imagery, sound & craft:** *jale śūle* — into spiked water: the refinement added here, spikes pre-planted for the sleeping throw.
 
@@ -51,7 +51,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Then water-sport-for caused-made he, Bharata; Pramāṇakoṭi-at spot-on dry-ground some having-come indeed…"
 
-**Word-by-word:** *tataḥ jala-vihāra-arthaṃ kārayāmāsa bhārata* (then, O Bhārata, for the sake of water-sports, he caused a pleasure-pavilion to be built) · *pramāṇa-koṭyāṃ uddeśe sthalaṃ kiñcit upetya ha* (having chosen a certain spot on the bank at Pramāṇakoṭi)
+**Word-by-word:** ततः (indecl. — then) · जलविहारार्थम् (acc. sg. n. — for water-sport: जल + विहार + अर्थ) · कारयामास (perf. 3 sg. of caus. √kṛ — caused to be built) · भारत (voc. sg. m. — O Bhārata) · प्रमाणकोट्याम् (loc. sg. f. — at Pramāṇakoṭi) · उद्देशे (loc. sg. m. — at the spot) · स्थलम् (acc. sg. n. — dry ground) · किंचित् (acc. sg. n. — a little) · उपेत्य (gerund of upa-√i — having approached) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** *sthalaṃ kiñcit* — some dry ground: the conspirator's site-selection couched as picnic planning.
 
@@ -67,7 +67,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Chewable, edible, drinkable, suckable, lickable too; prepared by men there, skilled cooking-work-in…"
 
-**Word-by-word:** *bhakṣyaṃ bhojyaṃ ca peyaṃ ca coṣyaṃ lehyaṃ atha api ca* (foods to be chewed, eaten, drunk, sucked, and licked) · *upapāditaṃ naraiḥ tatra kuśalaiḥ sūda-karmaṇi* (prepared there by men skilled in the culinary art)
+**Word-by-word:** भक्ष्यम् (nom. sg. n. — food to be chewed) · भोज्यम् (nom. sg. n. — food to be eaten) · च (indecl. — and) · पेयम् (nom. sg. n. — drink) · च (indecl. — and) · चोष्यम् (nom. sg. n. — food to be sucked) · लेह्यम् (nom. sg. n. — food to be licked) · अथ (indecl. — then) · अपि (indecl. — also) · च (indecl. — and) · उपपादितम् (nom. sg. n. — prepared) · नरैः (instr. pl. m. — by men) · तत्र (indecl. — there) · कुशलैः (instr. pl. m. — skilled) · सूदकर्मणि (loc. sg. n. — in the culinary art: सूद cook + कर्मन् work)
 
 **Imagery, sound & craft:** The fivefold food taxonomy — chew, eat, drink, suck, lick: abundance catalogued like a menu of death's banquet.
 
@@ -83,7 +83,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Reported attendants that Dhārtarāṣṭra-to then; then Duryodhana there Pāṇḍavas addressed, wicked-minded…"
 
-**Word-by-word:** *nyavedayan tat-puruṣāḥ dhārtarāṣṭrāya vai tadā* (his attendants reported the preparations to Dhṛtarāṣṭra's son) · *tataḥ duryodhanaḥ tatra pāṇḍavān āha durmatiḥ* (then the wicked-minded Duryodhana addressed the Pāṇḍavas there)
+**Word-by-word:** न्यवेदयन् (imperf. 3 pl. of caus. ni-√vid — reported; printed न्यवेदयंस्) · तत्पुरुषाः (nom. pl. m. — his attendants: तत् + पुरुष) · धार्तराष्ट्राय (dat. sg. m. — to the son of Dhṛtarāṣṭra) · वै (indecl. — indeed) · तदा (indecl. — then) · ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · तत्र (indecl. — there) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · आह (perf. 3 sg. of √ah — addressed) · दुर्मतिः (nom. sg. m. — wicked-minded)
 
 **Imagery, sound & craft:** *durmatiḥ* — wicked-minded, stated flatly before the hospitable speech: the narrator's label under the invitation.
 
@@ -101,7 +101,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "'Gaṅgā and we-shall-follow, garden-woods-beautiful; together brothers all, water-sport we-shall-attain…'"
 
-**Word-by-word:** *gaṅgāṃ ca eva anuyāsyāmaḥ udyāna-vana-śobhitām* (let us go forth to the Gaṅgā, adorned with pleasure-gardens and woods) · *sahitāḥ bhrātaraḥ sarve jala-krīḍām avāprumaḥ* (all of us brothers together shall enjoy water-sports)
+**Word-by-word:** गङ्गाम् (acc. sg. f. — to the Gaṅgā) · च (indecl. — and) · एव (indecl. — indeed) · अनुयास्यामः (fut. 1 pl. of anu-√yā — we shall go along) · उद्यानवनशोभिताम् (acc. sg. f. — adorned with pleasure-gardens and woods: उद्यान + वन + शोभित) · सहिताः (nom. pl. m. — together) · भ्रातरः (nom. pl. m. — brothers) · सर्वे (nom. pl. m. — all) · जलक्रीडाम् (acc. sg. f. — water-sport) · अवाप्नुमः (pres. 1 pl. of ava-āp — we shall enjoy; printed अवाप्रुमः)
 
 **Imagery, sound & craft:** *sahitāḥ bhrātaraḥ sarve* — all brothers together: the invitation's warmth-word, fraternity performed for the trap.
 
@@ -117,7 +117,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "'So let-it-be' thus him too replied Yudhiṣṭhira; they chariots-with city-shaped, country-born finest-elephants-with…"
 
-**Word-by-word:** *evam astu iti taṃ ca api pratyuvāca yudhiṣṭhiraḥ* ("So be it," replied Yudhiṣṭhira to him) · *te rathaiḥ nagara-ākāraiḥ deśajaiḥ ca gaja-uttamaiḥ* (then they set out in chariots massive as cities and upon the finest native-bred elephants)
+**Word-by-word:** एवम् (indecl. — thus) · अस्तु (imper. 3 sg. of √as — let it be) · इति (indecl. — thus) · तम् (acc. sg. m. — him) · च (indecl. — and) · अपि (indecl. — also) · प्रत्युवाच (perf. 3 sg. of prati-√vac — replied; printed प्रत्पुवाच) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · ते (nom. pl. m. — they) · रथैः (instr. pl. m. — with chariots) · नगराकारैः (instr. pl. m. — city-sized: नगर + आकार) · देशजैः (instr. pl. m. — native-born) · च (indecl. — and) · गजोत्तमैः (instr. pl. m. — finest elephants)
 
 **Imagery, sound & craft:** *evam astu* — so be it: the eldest brother's trust-word launching the procession toward the garden.
 
@@ -133,7 +133,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Sallied city-from heroes Kauravas Pāṇḍavas-with; garden-wood having-reached, great-retinue dismissing…"
 
-**Word-by-word:** *niryayuḥ nagarāt śūrāḥ kauravāḥ pāṇḍavaiḥ saha* (the heroic Kauravas sallied forth from the city together with the Pāṇḍavas) · *udyāna-vanam āsādya visṛjya ca mahā-janam* (reaching the garden-grove and dismissing their large retinue)
+**Word-by-word:** निर्ययुः (perf. 3 pl. of nir-√yā — went forth) · नगरात् (abl. sg. n. — from the city) · शूराः (nom. pl. m. — heroes; printed शराः) · कौरवाः (nom. pl. m. — the Kauravas) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas) · सह (indecl. — together) · उद्यानवनम् (acc. sg. n. — garden-grove) · आसाद्य (gerund of ā-√sad — having reached) · विसृज्य (gerund of vi-√sṛj — having dismissed) · च (indecl. — and) · महाजनम् (acc. sg. m. — the large retinue)
 
 **Imagery, sound & craft:** The retinue dismissed at the gate: privacy engineered — no witnesses retained inside the garden's walls.
 
@@ -149,7 +149,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Entered then heroes, lions like mountain-cave-into; garden gazing-upon brothers all indeed they…"
 
-**Word-by-word:** *viśanti sma tadā vīrāḥ siṃhāḥ iva gireḥ guhām* (those heroes entered it then like lions entering a mountain cave) · *udyānam abhipaśyantaḥ bhrātaraḥ sarve eva te* (all those brothers gazing upon the pleasure-garden)
+**Word-by-word:** विशन्ति (pres. 3 pl. of √viś — enter) · स्म (indecl. — indeed) · तदा (indecl. — then) · वीराः (nom. pl. m. — heroes) · सिंहाः (nom. pl. m. — lions) · इव (indecl. — like) · गिरेः (gen. sg. m. — of the mountain) · गुहाम् (acc. sg. f. — cave) · उद्यानम् (acc. sg. n. — pleasure-garden) · अभिपश्यन्तः (nom. pl. m. pres. ptc. of abhi-√paś — gazing upon; printed अभिपस्यन्तो) · भ्रातरः (nom. pl. m. — brothers) · सर्वे (nom. pl. m. — all) · एव (indecl. — indeed) · ते (nom. pl. m. — they)
 
 **Imagery, sound & craft:** Lions into a cave: the heroes' entrance dangerously apt — the cave is the den that will receive the thrown boy.
 
@@ -165,7 +165,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Audience-halls-by bright, eaved-[pavilions]-by adorned; lattice-windows-by and nets-by, machines-by moving too…"
 
-**Word-by-word:** *upastāna-gṛhaiḥ śuklaiḥ valabhībhiḥ ca śobhitam* (adorned with gleaming audience-halls and sloping-eaved pavilions) · *gavākṣakaiḥ tathā jālaiḥ yantraiḥ sañcārikaiḥ api* (latticed windows, trellises, and movable water-fountains)
+**Word-by-word:** उपस्थानगृहैः (instr. pl. n. — with audience-halls: उपस्थान + गृह) · शुक्लैः (instr. pl. n. — gleaming; printed शुप्रै) · वलभीभिः (instr. pl. f. — with sloping-eaved pavilions; printed वलभीभिश्) · च (indecl. — and) · शोभितम् (nom. sg. n. — adorned) · गवाक्षकैः (instr. pl. n. — with latticed windows) · तथा (indecl. — likewise) · जालैः (instr. pl. n. — with trellises) · यन्त्रैः (instr. pl. n. — with mechanisms) · सांचारिकैः (instr. pl. n. — movable) · अपि (indecl. — also)
 
 **Imagery, sound & craft:** The garden inventory in compounds — halls, lattices, trellises, fountains: splendour clothed piece by piece.
 
@@ -181,7 +181,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Swept-clean plaster-men-by painter-men-by painted; canals-by brimming-by and lotus-ponds-in too…"
 
-**Word-by-word:** *saṃmārjitaṃ saudha-kāraiḥ citra-kāraiḥ ca citritam* (freshly plastered by masons and painted by artists) · *dīrghikābhiḥ ca pūrṇābhiḥ tathā puṣkariṇīṣu ca* (graced with brimming canals and lotus-ponds)
+**Word-by-word:** संमार्जितम् (nom. sg. n. — freshly plastered) · सौधकारैः (instr. pl. m. — by masons: सौध + कार) · चित्रकारैः (instr. pl. m. — by painters) · च (indecl. — and) · चित्रितम् (nom. sg. n. — painted) · दीर्घिकाभिः (instr. pl. f. — with canals; printed दीर्थिकाभिः) · च (indecl. — and) · पूर्णाभिः (instr. pl. f. — brimming) · तथा (indecl. — likewise) · पुष्करिणीषु (loc. pl. f. — in lotus-ponds) · च (indecl. — and)
 
 **Imagery, sound & craft:** Fresh plaster, fresh paint: newness emphasized — the bait built this season, gleaming for its victims.
 
@@ -197,7 +197,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Water that shone covered blooming water-born-by; covered earth too flowers-by seasonal-by…"
 
-**Word-by-word:** *jalaṃ tat śuśubhe channaṃ phullaiḥ jala-ruhaiḥ tathā* (the water shone, carpeted with blooming lotuses) · *upacchannā vasumatī tathā puṣpaiḥ ṛtukaiḥ* (and the earth was covered with flowers of every season)
+**Word-by-word:** जलम् (nom. sg. n. — water) · तत् (nom. sg. n. — that) · शुशुभे (perf. 3 sg. of √śubh — shone) · छन्नम् (nom. sg. n. — covered) · फुल्लैः (instr. pl. n. — blooming; printed फुल्लर्) · जलरुहैः (instr. pl. n. — with water-growing lotuses: जल + रुह) · तथा (indecl. — likewise) · उपच्छन्ना (nom. sg. f. — covered) · वसुमती (nom. sg. f. — earth) · तथा (indecl. — likewise) · पुष्पैः (instr. pl. n. — with flowers; printed पुष्पर्य) · ऋतुकैः (instr. pl. n. — seasonal; printed शर्तुकैः)
 
 **Imagery, sound & craft:** Seasonless flowers — every season's blooms at once: time itself suspended in the trap-garden.
 
@@ -213,7 +213,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "There seated they all, Pāṇḍavas and Kauravas indeed; covered many delights they enjoy here-there…"
 
-**Word-by-word:** *tatra upaviṣṭāḥ te sarve pāṇḍavāḥ kauravāḥ ca ha* (seated there, all the Pāṇḍavas and Kauravas) · *upacchannān bahūn kāmān te bhuñjanti tataḥ tataḥ* (enjoyed the abundant delights laid before them on every side)
+**Word-by-word:** तत्र (indecl. — there) · उपविष्टाः (nom. pl. m. — seated; printed त्रोपविष्टास्) · ते (nom. pl. m. — they) · सर्वे (nom. pl. m. — all; printed सरवें) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · कौरवाः (nom. pl. m. — the Kauravas) · च (indecl. — and) · ह (indecl. — indeed) · उपच्छन्नान् (acc. pl. m. — concealed) · बहून् (acc. pl. m. — many) · कामान् (acc. pl. m. — delights) · ते (nom. pl. m. — they) · भुञ्जन्ति (pres. 3 pl. of √bhuj — enjoyed) · ततः ततः (indecl. — on every side)
 
 **Imagery, sound & craft:** *tataḥ tataḥ* — here and there: delights spread on every side, the feast's plenty staging the poisoning to come.
 
@@ -231,7 +231,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Then in-garden-best that, thus sport-gone they; each-other's mouths-in morsels here-there…"
 
-**Word-by-word:** *atha udyāna-vare tasmin tathā krīḍā-gatāḥ ca te* (then, absorbed in play within that splendid grove) · *parasparasya vaktreṣu durbhakṣyāḥ tataḥ tataḥ* (they playfully placed morsels of food into one another's mouths)
+**Word-by-word:** अथ (indecl. — then) · उद्यानवरे (loc. sg. n. — in the splendid grove) · तस्मिन् (loc. sg. n. — that) · तथा (indecl. — likewise) · क्रीडागताः (nom. pl. m. — absorbed in play: क्रीडा + गत) · च (indecl. — and) · ते (nom. pl. m. — they) · परस्परस्य (gen. sg. m. — of one another) · वक्त्रेषु (loc. pl. n. — in the mouths) · दुर्भक्ष्यान् (acc. pl. m. — hard-to-eat morsels; printed दुर्भक्ष्यास्) · ततः ततः (indecl. — here and there)
 
 **Imagery, sound & craft:** Hand-feeding as intimacy: mouths fed by brothers' hands — the gesture Duryodhana will counterfeit with poison.
 
@@ -247,7 +247,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Then Duryodhana sinful that-food-into kālakūṭa; poison caused-to-put Bhīmasena-slay-desire-with…"
 
-**Word-by-word:** *tataḥ duryodhanaḥ pāpaḥ tat-bhakṣye kālakūṭakam* (thereupon the sinful Duryodhana caused deadly Kālakūṭa poison [to be mixed] into that food) · *viṣaṃ prakṣepayāmāsa bhīmasena-jighāṃsayā* (desiring to slay Bhīmasena)
+**Word-by-word:** ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · पापः (nom. sg. m. — sinful) · तद्भक्ष्ये (loc. sg. n. — into that food; printed तद्धक्ष्ये) · कालकूटकम् (acc. sg. n. — Kālakūṭa) · विषम् (acc. sg. n. — poison) · प्रक्षेपयामास (perf. 3 sg. of caus. pra-√kṣip — caused to be mixed) · भीमसेनजिघांसया (instr. sg. f. — with the desire to slay Bhīmasena: भीमसेन + जिघांसा)
 
 **Imagery, sound & craft:** *jighāṃsayā* — with desire-to-slay: the infinitive of murder intent attached to a cook's gesture.
 
@@ -263,7 +263,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Himself rising-and then, heart-by razor-like; he speech-by nectar-like, brother-like and friend as…"
 
-**Word-by-word:** *svayam utthāya ca eva atha hṛdayena kṣura-upamaḥ* (rising himself — with a heart sharp as a razor) · *saḥ vācā amṛta-kalpaḥ ca bhrātṛ-vat ca suhṛt yathā* (yet speech sweet as nectar, posing like a loving brother and dear friend)
+**Word-by-word:** स्वयम् (indecl. — himself) · उत्थाय (gerund of ud-√sthā — having risen) · च (indecl. — and) · एव (indecl. — indeed) · अथ (indecl. — then) · हृदयेन (instr. sg. n. — in heart) · क्षुरोपमः (nom. sg. m. — razor-like: क्षुर + उपम) · सः (nom. sg. m. — he) · वाचा (instr. sg. f. — in speech) · अमृतकल्पः (nom. sg. m. — nectar-like) · च (indecl. — and) · भ्रातृवत् (indecl. — like a brother; printed भ्रातृवचद्) · च (indecl. — and) · सुहृत् (nom. sg. m. — friend) · यथा (indecl. — as)
 
 **Imagery, sound & craft:** Razor heart, nectar speech: the verse's paired similes anatomize the hypocrite in two images.
 
@@ -279,7 +279,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Himself puts-in food much for-Bhīma evildoer; eaten-and by-Bhīma him indeed fault unknowing…"
 
-**Word-by-word:** *svayaṃ prakṣipate bhakṣyaṃ bahu bhīmasya pāpa-kṛt* (that evildoer himself fed abundant food to Bhīma) · *prabhakṣitaṃ ca bhīmena taṃ vai doṣam ajānatā* (and it was eaten by Bhīma, who knew nothing of that taint)
+**Word-by-word:** स्वयम् (indecl. — himself) · प्रक्षिपति (pres. 3 sg. of pra-√kṣip — places; printed प्रक्षिपते) · भक्ष्यम् (acc. sg. n. — food) · बहु (indecl. — much) · भीमस्य (gen. sg. m. — to Bhīma) · पापकृत् (nom. sg. m. — evildoer) · प्रभक्षितम् (nom. sg. n. — eaten) · च (indecl. — and) · भीमेन (instr. sg. m. — by Bhīma) · तम् (acc. sg. m. — that) · वै (indecl. — indeed) · दोषम् (acc. sg. m. — taint) · अजानता (instr. sg. m. — by one not knowing)
 
 **Imagery, sound & craft:** *svayaṃ* — himself: Duryodhana's own hand doing the feeding, intimacy weaponized point-blank.
 
@@ -295,7 +295,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Then Duryodhana however heart-by laughing as-if; task-done-as self considers, vilest-of-men…"
 
-**Word-by-word:** *tataḥ duryodhanaḥ tu hṛdayena hasan iva* (then Duryodhana... laughing inwardly in his heart) · *kṛta-kṛtyam iva ātmānaṃ manyate puruṣa-adhamaḥ* (deemed himself to have accomplished his goal, the vilest of men)
+**Word-by-word:** ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · तु (indecl. — but; printed दुर्योधनस्त्र) · हृदयेन (instr. sg. n. — in heart) · हसन् (nom. sg. m. pres. ptc. of √has — laughing) · इव (indecl. — as if) · कृतकृत्यम् (acc. sg. m. — having accomplished his aim: कृत + कृत्य) · इव (indecl. — as if) · आत्मानम् (acc. sg. m. — himself) · मन्यते (pres. 3 sg. of √man — deems) · पुरुषाधमः (nom. sg. m. — vilest of men)
 
 **Imagery, sound & craft:** *hṛdayena hasann iva* — laughing as-if in heart: inward laughter corpse-still outward, the murderer's private festival.
 
@@ -311,7 +311,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Then they together all water-sport made; Pāṇḍavas and Dhārtarāṣṭras then glad-minded…"
 
-**Word-by-word:** *tataḥ te sahitāḥ sarve jala-krīḍām akurvata* (thereafter all of them together engaged in water-sports) · *pāṇḍavāḥ dhārtarāṣṭrāḥ ca tadā mudita-mānasāḥ* (the Pāṇḍavas and the sons of Dhṛtarāṣṭra then with joyful minds)
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. — they) · सहिताः (nom. pl. m. — together) · सर्वे (nom. pl. m. — all) · जलक्रीडाम् (acc. sg. f. — water-sport) · अकुर्वत (imperf. 3 pl. of √kṛ — engaged in) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · धार्तराष्ट्राः (nom. pl. m. — sons of Dhṛtarāṣṭra) · च (indecl. — and) · तदा (indecl. — then) · मुदितमानसाः (nom. pl. m. — with joyful minds)
 
 **Imagery, sound & craft:** *mudita-mānasāḥ* — glad-minded: joy continuing on the surface while poison works below it.
 
@@ -327,7 +327,7 @@ BORI CE apparatus: [Kumbhakonam Vulgate only] placards at vv2–3 in this range;
 
 **What happens:** "Pleasure-lodgings-in indeed heroes lodging liked; Bhīma however mighty, having-eaten, exertion-excessive in-water…"
 
-**Word-by-word:** *vihāra-avasatheṣu eva vīrāḥ vāsam arochayan* (those heroes chose to stay in the pleasure-pavilions themselves) · *bhīmaḥ tu balavān bhuktvā vyāyāma-abhyadhikaṃ jale* (but mighty Bhīma, having eaten, exerted himself excessively in the water)
+**Word-by-word:** विहारावसथेषु (loc. pl. m. — in the pleasure-pavilions) · एव (indecl. — indeed) · वीराः (nom. pl. m. — heroes) · वासम् (acc. sg. m. — lodging) · अरोचयन् (imperf. 3 pl. of caus. √ruc — chose) · भीमः (nom. sg. m. — Bhīma) · तु (indecl. — but) · बलवान् (nom. sg. m. — mighty) · भुक्त्वा (gerund of √bhuj — having eaten; printed मुक्त्वा) · व्यायामाभ्यधिकम् (acc. sg. m. — excessive exertion: व्यायाम + अभ्यधिक) · जले (loc. sg. n. — in the water)
 
 **Imagery, sound & craft:** Excess exertion after the poisoned meal: the body spending itself as the venom begins — strength again inviting danger.
 

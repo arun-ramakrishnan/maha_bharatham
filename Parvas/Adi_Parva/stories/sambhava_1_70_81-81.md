@@ -20,7 +20,7 @@ The adhyāya closes with its colophon: thus ends the seventieth adhyāya in the 
 
 **What happens:** Thus ends the seventieth adhyāya in the Saṃbhavaparva of the Ādiparva of the illustrious Mahābhārata.
 
-**Word-by-word:** *iti śrīman-mahābhārata ādi-parvaṇi saṃbhava-parvaṇi saptatitamo 'dhyāyaḥ* (thus, in the illustrious Mahābhārata's Ādi Parva, in the Saṃbhava Parva, the seventieth adhyāya).
+**Word-by-word:** इति (indecl. — thus) · श्रीमन्महाभारते (loc. sg. n. — in the glorious Mahābhārata: श्रीमत् + महाभारत) · आदिपर्वणि (loc. sg. n. — in the Ādi Parva) · संभवपर्वणि (loc. sg. n. — in the Sambhava Parva) · सप्ततितमः (nom. sg. m. — seventieth) · अध्यायः (nom. sg. m. — chapter)
 
 **Imagery, sound & craft:** The nested locatives (Mahābhārata → Ādiparva → Saṃbhavaparva) descend like a colophon's staircase.
 

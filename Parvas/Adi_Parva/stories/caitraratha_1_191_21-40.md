@@ -22,7 +22,7 @@ The refusal and the kingly claim (1.191.21–24).
 
 **What happens:** Vasiṣṭha repeats: Nandinī cannot be given away, even for your kingdom.
 
-**Word-by-word:** अदेया नन्दिनीयं वै राज्येनापि तवानघ ("this Nandinī is not to be given, indeed, even for your kingdom, O sinless one").
+**Word-by-word:** अदेया (gerundive nom. sg. f. of √दा — not to be given: अ + देया) · नन्दिनी (nom. sg. f. — Nandinī; printed नन्दिनीयं) · इयम् (nom. sg. f. of इदम् — this) · वै (indecl. — indeed) · राज्येन (instr. sg. n. — even by kingdom) · अपि (indecl. — even; printed राज्येनापि) · तव (gen. sg. of त्वद् — thy) · अनघ (voc. sg. m. — O sinless one)
 
 > विश्वामित्र उवाच।
 >
@@ -32,7 +32,7 @@ The refusal and the kingly claim (1.191.21–24).
 
 **What happens:** Viśvāmitra: this is a jewel, a king takes jewels; I am Kṣatriya, you a Brahmin of austerity and study.
 
-**Word-by-word:** रत्नं हि भगवन्नेतद्रब्रहारी च पार्थिवः ("this is indeed a jewel, O blessed one, and a king is the taker of jewels") · क्षत्रियोऽहं भवान्विप्रस्तपःस्वाध्यायसाधनः ("I am a Kṣatriya, you a Brahmin, whose means are austerity and Vedic study").
+**Word-by-word:** रत्नम् (nom./acc. sg. n. — jewel; printed रत्नं) · हि (indecl. — for) · भगवन् (voc. sg. m. of भगवत् — O Blessed) · एतत् (nom./acc. sg. n. of एतद् — this; printed एतद्रब्रह्...) · ब्रह्महारी (printed रब्रहारी, read ब्रह्महारी — nom. sg. m. — stealer of Brahman: ब्रह्मन् Brahman + हारिन् stealing) · च (indecl. — and) · पार्थिवः (nom. sg. m. — king) · क्षत्रियः (nom. sg. m. — Kṣatriya) · अहम् (nom. sg. — I; printed क्षत्रियोऽहं) · भवान् (nom. sg. m. of भवत् — Your Honor) · विप्रः (nom. sg. m. — Brāhmaṇa) · तपःस्वाध्यायसाधनः (nom. sg. m. — devoted to austerity and study: तपस् austerity + स्वाध्याय study + साधन accomplishing)
 
 > $$[ B O R I \, C E \ 1 . 1 6 5 . 1 7 ]$$
 >
@@ -44,7 +44,7 @@ The refusal and the kingly claim (1.191.21–24).
 
 **What happens:** Where is martial prowess in tranquil, self-controlled Brahmins? You do not grant my wish even for a hundred million cows.
 
-**Word-by-word:** ब्राह्मणेषु कुतो वीर्यं प्रशान्तेषु धृतात्मसु ("where is martial prowess in tranquil, self-controlled Brahmins") · अर्बुदेन गवां यस्त्वं न ददासि ममेप्सितम् ("since for a hundred million cows you do not give me my desire").
+**Word-by-word:** ब्राह्मणेषु (loc. pl. m. — among Brāhmaṇas) · कुतः (indecl. — whence? how?) · वीर्यम् (nom./acc. sg. n. — valor; printed वीर्यं) · प्रशान्तेषु (loc. pl. m. — among the pacified: प्र + शान्त) · धृतात्मसु (loc. pl. m. — among the self-controlled: धृत held + आत्मन् self) · अर्बुदेन (instr. sg. n. — by a myriad) · गवाम् (gen. pl. f. of गो — of cows) · यः (nom. sg. m. of यद् — who) · त्वम् (nom. sg. of त्वद् — thou) · न (indecl. — not) · ददासि (pres. 2 sg. of √दा — givest) · मम (gen. sg. of अस्मद् — my; printed ममेप्सितम्) · ईप्सितम् (pp. nom./acc. sg. n. of √आप्/√इष् — desired)
 
 > $$[ B O R I \, C E \ 1 . 1 6 5 . 1 8 - 1 9 ]$$
 >
@@ -54,7 +54,7 @@ The refusal and the kingly claim (1.191.21–24).
 
 **What happens:** I will not abandon my dharma; I will carry off the cow by force.
 
-**Word-by-word:** स्वधर्मं न प्रहास्यामि ("I shall not abandon my own dharma") · नेष्यामि च बलेन गाम् ("and I will carry off the cow by force").
+**Word-by-word:** स्वधर्मम् (acc. sg. m. — own dharma: स्व own + धर्म dharma; printed स्वधर्मं) · न (indecl. — not) · प्रहास्यामि (fut. 1 sg. of प्र + √हा — I shall abandon) · नेष्यामि (fut. 1 sg. of √नी — I shall lead away) · च (indecl. — and) · बलेन (instr. sg. n. — by force) · गाम् (acc. sg. f. of गो — the cow)
 
 ## 1.191.25–26 — Vasiṣṭha's Ironic Permission [Caitrarathaparva]
 
@@ -70,7 +70,7 @@ Vasiṣṭha's ironic answer (1.191.25–26).
 
 **What happens:** Vasiṣṭha: you are possessed of army, king, mighty-armed Kṣatriya.
 
-**Word-by-word:** बलस्थश्चासि राजा च बाहुवीर्यश्च क्षत्रियः ("you are possessed of an army, a king, and a Kṣatriya of arm-strength").
+**Word-by-word:** बलस्थः (nom. sg. m. — abiding in strength: बल strength + स्थ standing; printed बलस्थश्चासि) · च (indecl. — and) · असि (pres. 2 sg. of √अस् — thou art) · राजा (nom. sg. m. — king) · च (indecl. — and) · बाहुवीर्यः (nom. sg. m. — of arm-strength: बाहु arm + वीर्य valor) · च (indecl. — and) · क्षत्रियः (nom. sg. m. — Kṣatriya)
 
 > यथेच्छसि तथा क्षिप्रं कुरु मा त्वं विचारय ॥ २६ ॥
 
@@ -78,7 +78,7 @@ Vasiṣṭha's ironic answer (1.191.25–26).
 
 **What happens:** Do quickly as you desire; do not hesitate.
 
-**Word-by-word:** यथेच्छसि तथा क्षिप्रं कुरु मा त्वं विचारय ("as you desire, so quickly do; do not hesitate").
+**Word-by-word:** यथेच्छसि (pres. 2 sg. of यथा + √इष् — as thou wishest) · तथा (indecl. — so) · क्षिप्रम् (indecl. — swiftly; printed क्षिप्रं) · कुरु (impv. 2 sg. of √कृ — do) · मा (indecl. — do not) · त्वम् (nom. sg. of त्वद् — thou) · विचारय (caus. impv. 2 sg. of वि + √चर् — deliberate)
 
 **Imagery, sound & craft:** Vasiṣṭha's permission is ironic forbearance — he will not fight, will not stop, will not be provoked. The sage's strength is precisely this non-resistance.
 
@@ -94,7 +94,7 @@ Nandinī is seized and driven, yet will not leave (1.191.27–30).
 
 **What happens:** Thus addressed, Viśvāmitra, as if by force—
 
-**Word-by-word:** एवमुक्तस्तथा पार्थ विश्वामित्रो बलादिव ("thus addressed, so, O Pārtha, Viśvāmitra, as if by force").
+**Word-by-word:** एवमुक्तः (printed एवमुक्तस्तथा, pp. nom. sg. m. of एवम् + √वच् — thus addressed) · तथा (indecl. — so) · पार्थ (voc. sg. m. — O Pārtha) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · बलात् (indecl./abl. — by force; printed बलादिव) · इव (indecl. — as if)
 
 > हंसचन्द्रप्रतीकाशां नन्दिनीं तां जहार गाम्। सा तदा हियमाना च विश्वामित्रबलै्बलात्। कशादण्डप्रणुदिता काल्यमाना इतस्ततः ॥ २८ ॥
 
@@ -102,7 +102,7 @@ Nandinī is seized and driven, yet will not leave (1.191.27–30).
 
 **What happens:** He seizes Nandinī (swan/moon-bright); she is driven with whips and staves, herded to and fro.
 
-**Word-by-word:** हंसचन्द्रप्रतीकाशां नन्दिनीं तां जहार गाम् ("he seized that cow Nandinī, bright as swan and moon") · सा तदा हियमाना च विश्वामित्रबलै्बलात् ("she, then being carried off by Viśvāmitra's troops by force") · कशादण्डप्रणुदिता काल्यमाना इतस्ततः ("driven with whips and staves, herded to and fro").
+**Word-by-word:** हंसचन्द्रप्रतीकाशाम् (acc. sg. f. — resembling a swan and the moon: हंस swan + चन्द्र moon + प्रतीकाश resembling) · नन्दिनीम् (acc. sg. f. — Nandinī; printed नन्दिनीं) · ताम् (acc. sg. f. of तद् — her) · जहार (perfect 3 sg. of √हृ — carried off) · गाम् (acc. sg. f. of गो — cow) · सा (nom. sg. f. of तद् — she) · तदा (indecl. — then) · हियमाना (passive pres. part. nom. sg. f. of √हि/√हृ — being dragged) · च (indecl. — and) · विश्वामित्रबलात् (abl. sg. n. — from Viśvāmitra’s force: विश्वामित्र + बल; printed विश्वामित्रबलै्बलात्) · बलात् (indecl./abl. — by force) · कशादण्डप्रणुदिता (nom. sg. f. — goaded by whip and staff: कशा whip + दण्ड staff + प्रणुदित driven) · काल्यमाना (passive pres. part. nom. sg. f. of √कल्/√काल् — being driven) · इतस्ततः (indecl. — here and there)
 
 > हंभायमाना कल्याणी वसिष्ठस्याथ नन्दिनी। आगम्याभिमुखी पार्थ तस्थौ भगवदुन्मुखी ॥ २९ ॥
 
@@ -110,7 +110,7 @@ Nandinī is seized and driven, yet will not leave (1.191.27–30).
 
 **What happens:** Lowing, Nandinī comes before Vasiṣṭha and stands facing him.
 
-**Word-by-word:** हंभायमाना कल्याणी वसिष्ठस्याथ नन्दिनी ("lowing, the auspicious Nandinī of Vasiṣṭha") · आगम्याभिमुखी पार्थ तस्थौ भगवदुन्मुखी ("came facing him, O Pārtha, and stood facing the blessed one").
+**Word-by-word:** हंभायमाना (printed हंभायमाना, nom. sg. f. pres. part. middle of हंभा + √या? — bellowing) · कल्याणी (nom. sg. f. — auspicious, lovely) · वसिष्ठस्य (gen. sg. m. — of Vasiṣṭha; printed वसिष्ठस्याथ) · अथ (indecl. — then) · नन्दिनी (nom. sg. f. — Nandinī) · आगम्य (gerund of आ + √गम् — having come) · अभिमुखी (nom. sg. f. — facing toward) · पार्थ (voc. sg. m. — O Pārtha) · तस्थौ (perfect 3 sg. of √स्था — stood) · भगवदुन्मुखी (nom. sg. f. — facing the Blessed One: भगवत् Blessed + उन्मुखी facing)
 
 > भृशं च ताड्यमाना वै न जगामाश्रमात्ततः ॥ ३० ॥
 
@@ -118,7 +118,7 @@ Nandinī is seized and driven, yet will not leave (1.191.27–30).
 
 **What happens:** Even severely beaten, she would not leave the hermitage.
 
-**Word-by-word:** भृशं च ताड्यमाना वै न जगामाश्रमात्ततः ("even though severely beaten, indeed she did not go from the hermitage").
+**Word-by-word:** भृशम् (indecl. — greatly; printed भृशं) · च (indecl. — and) · ताड्यमाना (passive pres. part. nom. sg. f. of √ताड् — being beaten) · वै (indecl. — indeed) · न (indecl. — not) · जगाम (perfect 3 sg. of √गम् — went) · आश्रमात् (abl. sg. m. — from the hermitage; printed आश्रमात्ततः) · ततः (indecl. — thence)
 
 ## 1.191.31–36 — Vasiṣṭha's Forbearance; Nandinī's Protest [Caitrarathaparva]
 
@@ -132,7 +132,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **What happens:** Vasiṣṭha: I hear your cry, O gentle one, as you low again and again.
 
-**Word-by-word:** शृणोमि ते रवं भद्रे विनदन्त्याः पुनः पुनः ("I hear your cry, O gentle one, as you low again and again").
+**Word-by-word:** शृणोमि (pres. 1 sg. of √श्रु — I hear) · ते (gen. sg. of त्वद् — thy) · रवम् (acc. sg. m. — cry; printed रवं) · भद्रे (voc. sg. f. — O good one) · विनदन्त्याः (pres. part. gen. sg. f. of वि + √नद् — of [thee] crying out) · पुनः पुनः (indecl. — again and again)
 
 **KM page-boundary contamination:** The store cell for 1.191.31 in store191.txt carries a _†_ marker appending 1.191.32's text. The two verses are quoted separately below; the contamination is disclosed, not corrected.
 
@@ -144,7 +144,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **What happens:** You are being carried off by force by Viśvāmitra; what can I do? I am a forgiving Brahmin.
 
-**Word-by-word:** हियसे त्वं बलाद्धद्रे विश्वामित्रेण नन्दिनि ("you are being carried off by force, O blessed Nandinī, by Viśvāmitra") · किं कर्तव्यं मया तत्र क्षमावान्त्राह्मणो ह्यहम् ("what is to be done by me there? for I am a forgiving Brahmin").
+**Word-by-word:** हियसे (passive pres. 2 sg. of √हि/√हृ — thou art dragged) · त्वम् (nom. sg. of त्वद् — thou) · बलात् (indecl./abl. — by force; printed बलाद्धद्रे) · भद्रे (printed हद्रे, read भद्रे — voc. sg. f. — O good one) · विश्वामित्रेण (instr. sg. m. — by Viśvāmitra) · नन्दिनि (voc. sg. f. — O Nandinī) · किम् (indecl. — what?) · कर्तव्यम् (gerundive nom./acc. sg. n. of √कृ — to be done; printed कर्तव्यं) · मया (instr. sg. of अस्मद् — by me) · तत्र (indecl. — there, in that matter) · क्षमावान् (nom. sg. m. — forbearing: क्षमा patience + वत् possessed; printed क्षमावान्त्राह्मणो) · ब्राह्मणः (printed त्राह्मणो, read ब्राह्मणः — nom. sg. m. — Brāhmaṇa) · हि (indecl. — for) · अहम् (nom. sg. — I)
 
 > [Kumbhakonam Vulgate only]
 >
@@ -156,7 +156,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **What happens:** Out of fear of the troops, distressed by Viśvāmitra's terror, Nandinī draws near to Vasiṣṭha.
 
-**Word-by-word:** सा भयान्नन्दिनी तेषां बलानां भरतर्षभ ("out of fear of those troops, Nandinī, O bull of the Bharatas") · विश्वामित्रभयोद्धिग्ना वसिष्ठं समुपागमत् ("distressed by terror of Viśvāmitra, she drew near to Vasiṣṭha").
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · भयात् (abl. sg. n. — from fear; printed भयान्नन्दिनी) · नन्दिनी (nom. sg. f. — Nandinī) · तेषाम् (gen. pl. m. of तद् — of those) · बलानाम् (gen. pl. n. — forces) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas) · विश्वामित्रभयोद्विग्ना (printed विश्वामित्रभयोद्धिग्ना, read विश्वामित्रभयोद्विग्ना — nom. sg. f. — alarmed by fear of Viśvāmitra: विश्वामित्र + भय fear + उद्विग्न alarmed) · वसिष्ठम् (acc. sg. m. — Vasiṣṭha; printed वसिष्ठं) · समुपागमत् (imperfect 3 sg. of सम् + उप + आ + √गम् — approached)
 
 > $$[ B O R I \, C E \ 1 . 1 6 5 . 2 5 ]$$
 >
@@ -168,7 +168,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **What happens:** The cow: struck by whips and staves, crying like one without a protector — why do you overlook me?
 
-**Word-by-word:** कशाग्रदण्डाभिहतां क्रोशन्तीं मामनाथवत् ("struck by whip-tips and staves, crying out, me, like one without a protector") · विश्वामित्रबलैघोरैर्भगवन् किमुपेक्षसे ("amid Viśvāmitra's terrible troops, O blessed one, why do you overlook me").
+**Word-by-word:** कशाग्रदण्डाभिहताम् (acc. sg. f. — struck by whip-tip and staff: कशा whip + अग्र tip + दण्ड staff + अभिहत struck; printed कशाग्रदण्डाभिहतां) · क्रोशन्तीम् (pres. part. acc. sg. f. of √क्रुश् — crying out; printed क्रोशन्तीं) · माम् (acc. sg. of अस्मद् — me) · अनाथवत् (indecl. — like one without a protector: अनाथ unprotected + वत् like) · विश्वामित्रबलैः (printed बलैघोरैर्, read बलैः — instr. pl. n. — by Viśvāmitra’s forces) · घोरैः (printed घोरैर्, instr. pl. n. — dreadful) · भगवन् (voc. sg. m. of भगवत् — O Blessed) · किम् (indecl. — why?) · उपेक्षसे (pres. 2 sg. middle of उप + √ईक्ष् — dost overlook)
 
 > $$[ B O R I \, C E \ 1 . 1 6 5 . 2 6 ]$$
 >
@@ -180,7 +180,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **What happens:** Even as she is assaulted, the great sage of steadfast vows is neither agitated nor swerves from fortitude.
 
-**Word-by-word:** एवं तस्यां तदा पार्थ धर्षितायां महामुनिः ("even as she was thus assaulted, O Pārtha, the great sage") · न चुक्षुभे तदा धैर्यान्न चचाल धृतव्रतः ("was not agitated then, from fortitude; did not swerve, steadfast in vows").
+**Word-by-word:** एवम् (indecl. — thus; printed एवं) · तस्याम् (loc. sg. f. of तद् — in her) · तदा (indecl. — then) · पार्थ (voc. sg. m. — O Pārtha) · धर्षितायाम् (loc. sg. f. pp. of √धृष् — insulted) · महामुनिः (nom. sg. m. — great sage: महा great + मुनि sage) · न (indecl. — not) · चुक्षुभे (perfect 3 sg. middle of √क्षुभ् — was agitated) · तदा (indecl. — then) · धैर्यात् (abl. sg. n. — from steadfastness; printed धैर्यान्) · न (indecl. — not) · चचाल (perfect 3 sg. of √चल् — moved) · धृतव्रतः (nom. sg. m. — of firm vow: धृत held + व्रत vow)
 
 > वसिष्ठ उवाच।
 >
@@ -190,7 +190,7 @@ The sage's forbearance and the cow's protest (1.191.31–36).
 
 **What happens:** Kṣatriya strength is fiery might; Brahmin strength is forbearance; since forbearance possesses me, go if it pleases you.
 
-**Word-by-word:** क्षत्रियाणां बलं तेजो ब्राह्मणानां क्षमा बलम् ("the strength of Kṣatriyas is fiery might; the strength of Brahmins is forbearance") · क्षमा मां भजते यस्माद्रम्यतां यदि रोचते ("since forbearance possesses me, go if it pleases you").
+**Word-by-word:** क्षत्रियाणाम् (gen. pl. m. — of Kṣatriyas) · बलम् (nom./acc. sg. n. — strength; printed बलं) · तेजः (nom./acc. sg. n. — fiery energy) · ब्राह्मणानाम् (gen. pl. m. — of Brāhmaṇas; printed ब्राह्मणानां) · क्षमा (nom. sg. f. — forbearance) · बलम् (nom./acc. sg. n. — strength; printed बलम्) · क्षमा (nom. sg. f. — forbearance) · माम् (acc. sg. of अस्मद् — me; printed मां) · भजते (pres. 3 sg. middle of √भज् — resorts to) · यस्मात् (indecl. — since; printed यस्माद्) · रम्यताम् (printed रम्यतां, passive impv. 3 sg. of √रम् — let there be delight) · यदि (indecl. — if) · रोचते (pres. 3 sg. middle of √रुच् — pleases)
 
 **Imagery, sound & craft:** The formula "tejas vs. kṣamā" (1.191.36) is the block's thesis: the sage's strength is not fire but forbearance, and he lets the cow decide.
 
@@ -208,7 +208,7 @@ Nandinī defies abandonment and scatters the army (1.191.37–40).
 
 **What happens:** Nandinī: have I been abandoned, that you speak thus? If not abandoned, I cannot be taken by force.
 
-**Word-by-word:** किं नु त्यक्ताऽस्मि भगवन्यदेवं त्वं प्रभाषसे ("have I then been abandoned, O blessed one, that you speak thus") · अत्यक्ताऽहं त्वया ब्रह्ान्नेतुं शक्या न वै बलात् ("if not abandoned by you, O Brahmin, I cannot be taken by force").
+**Word-by-word:** किम् (indecl. — what?) · नु (indecl. — then, indeed) · त्यक्ता (pp. nom. sg. f. of √त्यज् — abandoned) · अस्मि (pres. 1 sg. of √अस् — I am; printed त्यक्ताऽस्मि) · भगवन् (voc. sg. m. of भगवत् — O Blessed; printed भगवन्यदेवं) · यत् (indecl. — that; relative) · एवम् (indecl. — thus; printed यदेवं) · त्वम् (nom. sg. of त्वद् — thou) · प्रभाषसे (pres. 2 sg. middle of प्र + √भाष् — speakest) · अत्यक्ता (nom. sg. f. — not abandoned: अ + त्यक्ता) · अहम् (nom. sg. — I; printed अत्यक्ताऽहं) · त्वया (instr. sg. of त्वद् — by thee) · ब्रह्मन् (voc. sg. m. of ब्रह्मन् — O Brāhmaṇa; printed ब्रह्ान्) · नेतुम् (infinitive of √नी — to lead) · शक्या (gerundive nom. sg. f. of √शक् — able to be) · न (indecl. — not) · वै (indecl. — indeed) · बलात् (indecl./abl. — by force)
 
 > वसिष्ठ उवाच।
 >
@@ -218,7 +218,7 @@ Nandinī defies abandonment and scatters the army (1.191.37–40).
 
 **What happens:** Vasiṣṭha: I do not abandon you; stay if able; your calf is being dragged away bound with a stout cord.
 
-**Word-by-word:** न त्वां त्यजामि कल्याणि स्थीयतां यदि शक्यते ("I do not abandon you, O auspicious one; stay if it is possible") · दृढेन दाम्ना ब्द्धवैष वत्सस्ते हियते बलात् ("bound with a stout cord, this calf of yours is being dragged away by force").
+**Word-by-word:** न (indecl. — not) · त्वाम् (acc. sg. of त्वद् — thee; printed त्वां) · त्यजामि (pres. 1 sg. of √त्यज् — I abandon) · कल्याणि (voc. sg. f. — O auspicious one) · स्थीयताम् (passive impv. 3 sg. of √स्था — let it stand; printed स्थीयतां) · यदि (indecl. — if) · शक्यते (passive pres. 3 sg. of √शक् — is possible) · दृढेन (instr. sg. n. — firm) · दाम्ना (instr. sg. n. of दामन् — with rope) · बद्धः (printed ब्द्धवैष, read बद्धः — pp. nom. sg. m. of √बन्ध् — tied) · एषः (printed वैष, read एषः — nom. sg. m. of एतद् — this one) · वत्सः (nom. sg. m. — calf) · ते (gen. sg. of त्वद् — thy) · हियते (passive pres. 3 sg. of √हि/√हृ — is dragged) · बलात् (indecl./abl. — by force)
 
 > $$[ B O R I \, C E \ 1 . 1 6 5 . 2 9 ]$$
 >
@@ -230,7 +230,7 @@ Nandinī defies abandonment and scatters the army (1.191.37–40).
 
 **What happens:** Hearing "Stay!", Vasiṣṭha's milch cow raises head and neck aloft and shines terrifying.
 
-**Word-by-word:** स्थीयतामिति तच्छुत्वा वसिष्ठस्य पयस्विनी ("hearing 'stay', Vasiṣṭha's milch cow") · ऊर्ध्वाञ्चितशिरोग्रीवा प्रबभौ रौद्रदर्शना ("with head and neck raised aloft, she shone terrifying to behold").
+**Word-by-word:** स्थीयताम् (passive impv. 3 sg. of √स्था — let it stand) · इति (indecl. — thus; printed स्थीयतामिति) · तत् (nom./acc. sg. n. of तद् — that; printed तच्छुत्वा) · श्रुत्वा (gerund of √श्रु — having heard) · वसिष्ठस्य (gen. sg. m. — of Vasiṣṭha) · पयस्विनी (nom. sg. f. — milk-giving cow) · ऊर्ध्वाञ्चितशिरोग्रीवा (nom. sg. f. — with head and neck raised and curved: ऊर्ध्व upward + अञ्चित curved + शिरस् head + ग्रीवा neck) · प्रबभौ (perfect 3 sg. of प्र + √भा — shone forth) · रौद्रदर्शना (nom. sg. f. — of dreadful appearance: रौद्र dreadful + दर्शना appearance)
 
 > क्रोधरक्तेक्षणा सा गौ्हभारवघनस्वना। विश्वामित्रस्य तत्सैन्यं व्यद्रावयत सर्वशः ॥ ४० ॥
 
@@ -238,7 +238,7 @@ Nandinī defies abandonment and scatters the army (1.191.37–40).
 
 **What happens:** With wrath-reddened eyes and thundercloud lowing, she scatters Viśvāmitra's entire army.
 
-**Word-by-word:** क्रोधरक्तेक्षणा सा गौ्हभारवघनस्वना ("with wrath-reddened eyes, she, with a lowing deep as thunderclouds") · विश्वामित्रस्य तत्सैन्यं व्यद्रावयत सर्वशः ("scattered Viśvāmitra's that army in every direction").
+**Word-by-word:** क्रोधरक्तेक्षणा (nom. sg. f. — with eyes reddened by anger: क्रोध anger + रक्त red + ईक्षण eye) · सा (nom. sg. f. of तद् — she) · गौः (printed गौ्ह, read गौः — nom. sg. f. of गो — cow) · भारवघनस्वना (nom. sg. f. — with deep thundering sound: भारव deep + घन mass + स्वना sound) · विश्वामित्रस्य (gen. sg. m. — of Viśvāmitra) · तत्सैन्यम् (nom./acc. sg. n. — that army: तत् that + सैन्य army; printed तत्सैन्यं) · व्यद्रावयत (caus. imperfect 3 sg. of वि + √द्रु — routed) · सर्वशः (indecl. — wholly)
 
 **Imagery, sound & craft:** The cow's transformation — from wish-granting hostess to thundercloud-eyed destroyer — is the block's pivot: Nandinī does not need Vasiṣṭha's permission to defend herself; she needs only his word "Stay."
 

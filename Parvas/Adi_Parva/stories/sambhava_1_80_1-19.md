@@ -20,7 +20,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Thus that Nāhuṣa king Yayāti, having consecrated his desired son in kingship, joyful, became a forest-dwelling seer.
 
-**Word-by-word:** *evaṃ sa nāhuṣo rājā yayātiḥ putram īpsitam* (thus that king Yayāti, son of Nahuṣa, [seeing] his desired son) · *rājye ’bhiṣicya mudito vānaprastho ’bhavan muniḥ* (having consecrated [him] in kingship, joyful, became a forest-dwelling sage).
+**Word-by-word:** एवम् (printed एवं; indecl. — thus) · सः (nom. sg. m. of तद् — that) · नाहुषः (printed नाहुषो; nom. sg. m. — Nahuṣa's son) · राजा (nom. sg. m. — king) · ययातिः (nom. sg. m. — Yayāti) · पुत्रम् (acc. sg. m. — son) · ईप्सितम् (acc. sg. n. — desired) · राज्ये (loc. sg. n. — in kingship) · अभिषिच्य (gerund of अभि + √सिच् — having consecrated) · मुदितः (nom. sg. m. — joyful) · वानप्रस्थः (printed वानप्रस्थोऽभवन्मुनिः; nom. sg. m. — forest-dwelling hermit) · अभवत् (printed अभवन्; imperf. 3 sg. of √भू — became) · मुनिः (nom. sg. m. — sage)
 
 **Imagery, sound & craft:** Abdication is phrased as joy (*muditaḥ*): the throne given away, not lost — the forest begins as release.
 
@@ -34,7 +34,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** And having dwelt in the forest with Brahmins, vow-firm, fruit-and-root-eating, self-restrained — then he went from here to heaven.
 
-**Word-by-word:** *uṣitvā ca vane vāsaṃ brāhmaṇaiḥ saṃśita-vrataḥ* (having dwelt in the forest with Brahmins, firm in vows) · *phala-mūla-aśano dāntas tataḥ svargam ito gataḥ* (fruit-and-root-eating, self-restrained — then he went from here to heaven).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Diet and dwelling in one breath — *phala-mūla-aśana*, eating fruits and roots — the forest hermit's whole economy in a compound.
 
@@ -48,7 +48,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Having gone to that heaven-abode, dwelling joyful and happy, after no very long time he was again cast down by Śakra.
 
-**Word-by-word:** *sa gataḥ svar-nivāsaṃ taṃ nivasan muditaḥ sukhī* (having gone to that heaven-abode, dwelling joyful and happy) · *kālena na atimahatā punaḥ śakreṇa pātitaḥ* (after no very long time, again cast down by Śakra).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Joy and happiness are spent in one line — *muditaḥ sukhī* — so the fall lands in the next hemistich without warning's interval.
 
@@ -62,7 +62,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Having gained company with the virtuous, he attained heaven again.
 
-**Word-by-word:** *sādhubhiḥ saṅgatiṃ labdhvā punaḥ svargam upeyivān* (having gained company with the virtuous, attained heaven again).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Company (*saṅgati*) as the mechanism of re-ascent: association with the good does what solo austerity could not sustain.
 
@@ -78,7 +78,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Having gone to heaven again, dwelling in the gods' abode, O Brahmin — after no very long time, how cast down by Śakra?
 
-**Word-by-word:** *svargataś ca punar brahman nivasan deva-veśmani* (having gone to heaven again, O Brahmin, dwelling in the gods' abode) · *kālena na atimahatā kathaṃ śakreṇa pātitaḥ* (after no very long time, how was [he] cast down by Śakra?).
+**Word-by-word:** स्वर्गतः (printed स्वर्गतश्च; nom. sg. m. — gone to heaven) · च (indecl. — and) · पुनः (printed पुनर्; indecl. — again) · ब्रह्मन् (printed न्ह्मन्; voc. sg. m. — O Brahmin) · निवसन् (printed न्निवसन्; pres. ppl. nom. sg. m. of नि + √वस् — dwelling) · देववेश्मनि (loc. sg. n. — in the gods' abode: देव god + वेश्मन् abode) · कालेन (instr. sg. m. — by time) · न (indecl. — not) · अतिमहता (printed नातिमहता = न + अतिमहता; instr. sg. m. — very great) · कथम् (indecl. — how) · शक्रेण (instr. sg. m. — by Śakra) · पातितः (nom. sg. m. — cast down)
 
 **Imagery, sound & craft:** The question repeats verse 3's temporal phrase (*kālena na atimahatā*) and adds only *katham*, "how": the fall's brevity is accepted, its manner interrogated.
 
@@ -92,7 +92,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Falling, displaced from heaven, not having reached the earth's surface, he stood in the mid-space at that time — thus have I heard.
 
-**Word-by-word:** *nipatan pracyuto svargād aprāpto medinī-talam* (falling, displaced from heaven, not having reached the earth's surface) · *sthita āsīd antarikṣe sa tadā iti śrutaṃ mayā* (he stood in the mid-space at that time — thus heard by me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The king hangs between two worlds in a verse of negations: not in heaven, not yet on earth — *antarikṣe*, mid-air, as a third place.
 
@@ -106,7 +106,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** From that very [place] again indeed he went to heaven — thus heard; mighty, together with King Vasumanas and with Aṣṭaka…
 
-**Word-by-word:** *tata eva punaś cāpi gataḥ svargam iti śrutam* (from that very place again indeed he went to heaven — thus heard) · *rājñā vasumatā sārtham aṣṭakena ca vīryavān* (together with King Vasumanas and with Aṣṭaka, the mighty one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse ends mid-company, with the sentence spilling into verse 8: companionship itself suspends the syntax.
 
@@ -120,7 +120,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Having met in assembly, it is said, with Pratardana and Śibi — by what deed did that earth-lord regain heaven?
 
-**Word-by-word:** *pratardanena śibinā sametya kila saṃsadi* (having met in assembly, it is said, with Pratardana and Śibi) · *karmaṇā kena sa divaṃ punaḥ prāpto mahīpatiḥ* (by what deed did that monarch regain heaven again?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃsadi*, "in assembly," is the mechanism-word: kings gathered speak a man back into heaven.
 
@@ -134,7 +134,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** All this, without remainder, I wish to hear truly, as narrated by you, O Brahmin, in the presence of the Brahmin-seer assembly.
 
-**Word-by-word:** *sarvam etad aśeṣeṇa śrotum icchāmi tattvataḥ* (all this without remainder I wish to hear in truth) · *kathyamānaṃ tvayā vipra viprarṣi-gaṇa-saṃnidhau* (as narrated by you, O Brahmin, in the presence of the Brahmin-seer assembly).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Aśeṣeṇa tattvataḥ* — "without remainder, truly" — completeness and veracity demanded together, the two virtues of the frame's listening.
 
@@ -150,7 +150,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** King-of-gods-equal indeed was Yayāti, earth-lord, increaser of the Kuru line, of splendour equal to fire.
 
-**Word-by-word:** *deva-rāja-samo hy āsīd yayātiḥ pṛthivī-patiḥ* (equal to the king of the gods indeed was Yayāti, lord of the earth) · *vardhanaḥ kuru-vaṃśasya vibhāvasu-sama-dyutiḥ* (increaser of the Kuru lineage, of splendour like unto fire).
+**Word-by-word:** देवराजसमः (printed देवराजसमो; nom. sg. m. — equal to the king of the gods: देव god + राज king + सम equal) · हि (printed ह्यासीद् = हि + आसीत्; indecl. — indeed) · आसीत् (printed आसीद्; imperf. 3 sg. of √अस् — was) · ययातिः (nom. sg. m. — Yayāti) · पृथिवीपतिः (nom. sg. m. — lord of the earth: पृथिवी earth + पति lord) · वर्धनः (nom. sg. m. — increaser) · कुरुवंशस्य (gen. sg. m. — of the Kuru lineage: कुरु Kuru + वंश lineage) · विभावसुसमद्युतिः (nom. sg. m. — of splendour like fire: विभावसु fire + सम like + द्युति splendour)
 
 **Imagery, sound & craft:** Two equatings close the verse: *sama* to Indra, *sama* to fire — the man is measured upward twice.
 
@@ -164,7 +164,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Of him, wide-renowned, true-famed, great-souled — the conduct I wish to hear, in heaven and here, in full.
 
-**Word-by-word:** *tasya vistīrṇa-yaśasaḥ satya-kīrter mahātmanaḥ* (of him, of wide renown, of true fame, great-souled) · *caritaṃ śrotum icchāmi divi ca iha ca sarvaśaḥ* (the conduct I wish to hear, in heaven and here, in full).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Divi ca iha ca*, "in heaven and here," maps the tale's two theatres before the tale begins.
 
@@ -178,7 +178,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Come, I shall tell you the later story of Yayāti — in heaven and here, of sacred import, destroyer of all sins.
 
-**Word-by-word:** *hanta te kathayiṣyāmi yayāter uttarāṃ kathām* (come, I shall narrate to you the later story of Yayāti) · *divi ca iha ca puṇya-arthāṃ sarva-pāpa-praṇāśinīm* (in heaven and here, of sacred import, destroyer of all sins).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Hanta*, "come then," is the narrator's downbeat: promise, scope, and benefit (sin-destroying hearing) in one line.
 
@@ -194,7 +194,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** King Yayāti, son of Nahuṣa, having consecrated his youngest son Pūru in kingship, joyful, then went forth into the forest.
 
-**Word-by-word:** *yayātir nāhuṣo rājā pūruṃ putraṃ kanīyasam* (king Yayāti, son of Nahuṣa, [having consecrated] his youngest son Pūru) · *rājye ’bhiṣicya muditaḥ prāvabrāja vanaṃ tadā* (having consecrated [him] in kingship, joyful, he went forth into the forest then).
+**Word-by-word:** ययातिः (printed ययातिर्नाहुषो; nom. sg. m. — Yayāti) · नाहुषः (printed नाहुषो; nom. sg. m. — Nahuṣa's son) · राजा (nom. sg. m. — king) · पूरुम् (acc. sg. m. — Pūru) · पुत्रम् (acc. sg. m. — son) · कनीयसम् (acc. sg. m. — youngest) · राज्ये (loc. sg. n. — in kingship) · अभिषिच्य (gerund of अभि + √सिच् — having consecrated) · मुदितः (nom. sg. m. — joyful) · प्रावब्राज (printed प्रावब्राज; perf. 3 sg. of प्र + √व्रज् — went forth) · वनम् (acc. sg. n. — forest) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The youngest is chosen over elders — the curses of 1.78 (Yadu kingless, Turvasu extinct in lineage, Druhyu desire-barren) stand silently behind the consecration.
 
@@ -208,7 +208,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Having placed his sons headed by Yadu in the outlying [borderlands], fruit-and-root-eating, the king dwelt long in the forest.
 
-**Word-by-word:** *antyeṣu sa vinikṣipya putrān yadu-purogamān* (having placed [his] sons headed by Yadu in the outlying borderlands) · *phala-mūla-aśano rājā vane saṃnyavasac ciram* (fruit-and-root-eating, the king dwelt long in the forest).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Antyeṣu*, "in the outlying parts," disposes the refused sons to the edges: the curse-geography of 1.78 becomes settlement.
 
@@ -222,7 +222,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Self-disciplined, anger-conquered, gratifying ancestors and gods, and offering into the fires according to rule, by the forest-dweller's ordinance…
 
-**Word-by-word:** *śaṃsitātmā jita-krodhas tarpayan pitṛ-devatāḥ* (self-disciplined, anger-conquered, gratifying ancestors and gods) · *agnīnś ca vidhivad juhvan vānaprastha-vidhānataḥ* (and offering oblations to the fires according to rule, by the *vānaprastha* ordinance).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse is a chain of present participles — disciplined, conquered, gratifying, offering — the ordinance kept as continuous action.
 
@@ -236,7 +236,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** The mighty one honoured guests with wild forest oblations, having taken up the gleaning livelihood, his food made of remnants.
 
-**Word-by-word:** *atithīn pūjayām āsa vanyena haviṣā vibhuḥ* (the mighty one honoured guests with wild forest offerings) · *śiloñcha-vṛttim āsthāya śeṣānna-kṛta-bhojanaḥ* (having adopted the gleaning livelihood, [his] meal made of remnant-food).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Hospitality persists in poverty: *vanyena haviṣā*, "with wild offerings," keeps the guest-rite with whatever the forest yields.
 
@@ -252,7 +252,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** And a full thousand years thus-conducted was the king; a water-eater for thirty autumns he was, speech-and-mind restrained.
 
-**Word-by-word:** *pūrṇaṃ varṣa-sahasraṃ ca evaṃ-vṛttir abhūn nṛpaḥ* (a full thousand years thus-conducted was the king) · *ab-bhakṣaḥ śaradas triṃśad āsīn niyata-vāṅmanaḥ* (a water-eater for thirty autumns he was, of restrained speech and mind, as printed).
+**Word-by-word:** पूर्णम् (printed पूर्णं; acc. sg. n. — full) · वर्षसहस्रम् (acc. sg. n. — a thousand years: वर्ष year + सहस्र thousand) · च (indecl. — and) · एवंवृत्तिः (printed एवंवृत्तिरभून्नूपः; nom. sg. m. — thus-conducted: एवम् thus + वृत्ति conduct) · अभूत् (printed अभून्; imperf. 3 sg. of √भू — was) · नृपः (printed नूपः; nom. sg. m. — king) · अब्भक्षः (nom. sg. m. — water-eater: अप् water + भक्ष eater) · शरदः (printed शरदस्तिंशदासीन्; acc. pl. f. — autumns) · त्रिंशत् (printed तिंशद्; acc. — thirty) · आसीत् (printed आसीन्; imperf. 3 sg. of √अस् — was) · नियतवाङ्मनाः (printed नियतवाङ्गनाः; nom. sg. m. — of restrained speech and mind: नियत restrained + वाच् speech + मनस् mind)
 
 **Imagery, sound & craft:** Duration does the boasting: a thousand years, then thirty autumns — the calendar itself becomes the austerity's measure.
 
@@ -266,7 +266,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** And thereafter a wind-eater he became for a year, unwearied; and likewise amid the five fires he practised austerity for a year.
 
-**Word-by-word:** *tataś ca vāyu-bhakṣo ’bhūt saṃvatsaram atandritaḥ* (and thereafter he became a wind-eater for a year, without slackening) · *tathā pañcāgni-madhye ca tapas tepe sa vatsaram* (and likewise amid the five fires he performed austerity for a year).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Elemental escalation — water, then wind, then fire-surrounding: diet thins until only heat remains as companion.
 
@@ -280,7 +280,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** Standing on one foot he was for six months, wind-eating; then, of sacred renown, having enveloped heaven-and-earth, he went to heaven.
 
-**Word-by-word:** *eka-pādaḥ sthitaś cāsīt ṣaṇmāsān anilāśanaḥ* (standing on one foot he was for six months, wind-eating) · *puṇya-kīrtis tataḥ svargaṃ jagāmāvṛtya rodasī* (of sacred renown, then, having enveloped heaven-and-earth, he went to heaven).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** One foot, wind-food, six months: the body reduced to a point, and from that point heaven-and-earth are "enveloped" (*āvṛtya rodasī*, cf. 1.87.38).
 

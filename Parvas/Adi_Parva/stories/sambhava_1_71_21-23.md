@@ -20,7 +20,7 @@ Having thus spoken to Devayānī, Kaca, best of the twice-born, goes swiftly to 
 
 **What happens:** Having thus spoken to Devayānī, then Kaca, twice-born-best, swiftly went to the thirty-lord's abode, twice-born-foremost.
 
-**Word-by-word:** *evam uktvā dvija-śreṣṭho devayānīṃ kacas tadā* (thus having spoken to Devayānī, then Kaca, best of the twice-born) · *tridaśeśālayaṃ śīghraṃ jagāma dvija-sattamaḥ* (to the thirty-lord's home swiftly went, best of twice-born).
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · द्विजश्रेष्ठः (nom. sg. m. — best of the twice-born) · देवयानीम् (acc. sg. f. — Devayānī) · कचः (nom. sg. m. — Kaca) · तदा (indecl. — then) · त्रिदशेशालयम् (acc. sg. m. — abode of the lord of the gods: त्रिदशेश + आलय) · शीघ्रम् (indecl. — swiftly) · जगाम (perf. 3 sg. of √gam — went) · द्विजसत्तमः (nom. sg. m. — best of the twice-born)
 
 **Imagery, sound & craft:** The double superlative (*dvija-śreṣṭha*, *dvija-sattama*) frames the departure as promotion.
 
@@ -34,7 +34,7 @@ Having thus spoken to Devayānī, Kaca, best of the twice-born, goes swiftly to 
 
 **What happens:** Him returned having seen, the gods Indra-fronted, Bṛhaspati having honoured, to Kaca this word spoke.
 
-**Word-by-word:** *tam āgatam abhiprekṣya devā indra-purogamāḥ* (him come having beheld, the gods Indra-led) · *bṛhaspatiṃ sabhājyedaṃ kacaṃ vacanam abruvan* (Bṛhaspati having honoured, to Kaca this word spoke — cell prints *सभाज्येदं* fused).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Honour flows to the father first — the son's deed reflects upward.
 
@@ -48,7 +48,7 @@ Having thus spoken to Devayānī, Kaca, best of the twice-born, goes swiftly to 
 
 **What happens:** "Since by you for our welfare the deed was done, supremely wondrous — your fame shall not perish, and a share-sharer you shall be!"
 
-**Word-by-word:** *yat tvayāsmad-dhitaṃ karma kṛtaṃ vai paramādbhutam* (since by you for-our-welfare the deed was done indeed, supremely wondrous — cell prints *अस्मद्द्धितं* for अस्मद्धितं) · *na te yaśaḥ praṇaśitā bhāga-bhāk ca bhaviṣyasi* (your fame shall not perish; and a portion-sharer you shall become).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The two promises of 1.70.13/1.70.78 — imperishable fame, sacrificial share — are now spoken by the gods themselves.
 

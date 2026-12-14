@@ -19,7 +19,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** Janamejaya said: "[Their] seniority and juniority, their names separately, of Dhṛtarāṣṭra's sons in due sequence proclaim…"
 
-**Word-by-word:** *janamejayaḥ uvāca* (Janamejaya said) · *jyeṣṭha-anujyeṣṭhatāṃ teṣāṃ nāmāni ca pṛthak-pṛthak* (proclaim in order of seniority, separately and by name) · *dhṛtarāṣṭrasya putrāṇām ānupūrvyāt prakīrtaya* (the sons of Dhṛtarāṣṭra in exact sequence)
+**Word-by-word:** ज्येष्ठानुज्येष्ठताम् (printed ज्येष्ठाऽनुज्येष्ठतां, read ज्येष्ठानुज्येष्ठताम्; acc. sg. f. — order of senior to junior: ज्येष्ठ + अनुज्येष्ठताम्) · तेषाम् (gen. pl. m. of तद् — of them) · नामानि (acc. pl. n. of नामन् — names) · च (indecl. — and) · पृथक् (indecl. — separately) · पृथक् (indecl. — separately) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · पुत्राणाम् (gen. pl. m. — of the sons) · आनुपूर्व्यात् (abl. sg. f. — in exact sequence) · प्रकीर्तय (printed प्रकीर्तय, read प्रकीर्तय; imper. 2 sg. of प्र + √कीर्त् — proclaim)
 
 **Imagery, sound & craft:** *pṛthak-pṛthak* — separately, separately: the reduplication itself performs the one-by-one calling of names.
 
@@ -35,7 +35,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** Vaiśampāyana said: "Duryodhana and Yuyutsu, O king, and Duḥśāsana; Duḥsaha and Duḥśala indeed, Jalasandha, Sama, Saha…"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *duryodhanaḥ yuyutsuḥ ca rājan duḥśāsanaḥ tathā* (Duryodhana and Yuyutsu, O king, and Duḥśāsana) · *duḥsahaḥ duḥśalaḥ ca eva jalasandhaḥ samaḥ sahaḥ* (Duḥsaha, Duḥśala, Jalasandha, Sama, and Saha)
+**Word-by-word:** दुर्योधनः (nom. sg. m. — Duryodhana) · युयुत्सुः (nom. sg. m. — Yuyutsu) · च (indecl. — and) · राजन् (voc. sg. m. — O king) · दुःशासनः (nom. sg. m. — Duḥśāsana) · तथा (indecl. — and) · दुःसहः (nom. sg. m. — Duḥsaha) · दुःशलः (nom. sg. m. — Duḥśala) · च (indecl. — and) · एव (indecl. — indeed) · जलसन्धः (nom. sg. m. — Jalasandha) · समः (nom. sg. m. — Sama) · सहः (nom. sg. m. — Saha)
 
 **Imagery, sound & craft:** The roll opens with the war's two poles — Duryodhana first-born, Yuyutsu (the Vaiśya's son) named second, before the hundred proper: seniority by the jar-order, not by mothers.
 
@@ -53,7 +53,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Vinda and Anuvinda, Durdharṣa, Subāhu, Duṣpradharṣaṇa; Durmarṣaṇa and Durmukha, Duṣkarṇa and Karṇa indeed…"
 
-**Word-by-word:** *vinda-anuvindau durdharṣaḥ subāhuḥ duṣpradharṣaṇaḥ* (Vinda and Anuvinda, Durdharṣa, Subāhu, Duṣpradharṣaṇa) · *durmarṣaṇaḥ durmukhaḥ ca duṣkarṇaḥ karṇaḥ eva ca* (Durmarṣaṇa, Durmukha, Duṣkarṇa, and Karṇa)
+**Word-by-word:** विन्दानुविन्दौ (nom. du. m. — Vinda and Anuvinda) · दुर्धर्षः (nom. sg. m. — Durdharṣa) · सुबाहुः (nom. sg. m. — Subāhu) · दुष्प्रधर्षणः (printed दुषप्रधर्षणः, read दुष्प्रधर्षणः; nom. sg. m. — Duṣpradharṣaṇa) · दुर्मर्षणः (nom. sg. m. — Durmarṣaṇa) · दुर्मुखः (nom. sg. m. — Durmukha) · च (indecl. — and) · दुष्कर्णः (nom. sg. m. — Duṣkarṇa) · कर्णः (nom. sg. m. — Karṇa) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The *dur-* prefix drums through the line — hard-to-bear, hard-to-endure, hard-to-face: names as a drumbeat of difficulty.
 
@@ -69,7 +69,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Viviṃśati and Vikarṇa, Śala, Satva, Sulocana; Citra and Upacitra, Citrākṣa, Cārucitra, and Śarāsana…"
 
-**Word-by-word:** *viviṃśatiḥ vikarṇaḥ ca śalaḥ satvaḥ sulocanaḥ* (Viviṃśati, Vikarṇa, Śala, Satva, Sulocana) · *citra-upacitrau citrākṣaḥ cārucitraḥ śarāsanaḥ* (Citra and Upacitra, Citrākṣa, Cārucitra, and Śarāsana)
+**Word-by-word:** विविंशतिः (nom. sg. m. — Viviṃśati) · विकर्णः (nom. sg. m. — Vikarṇa) · च (indecl. — and) · शलः (nom. sg. m. — Śala) · सत्वः (nom. sg. m. — Satva) · सुलोचनः (nom. sg. m. — Sulocana) · चित्रोपचित्रौ (nom. du. m. — Citra and Upacitra) · चित्राक्षः (nom. sg. m. — Citrākṣa) · चारुचित्रः (printed चवारुचित्रः, read चारुचित्रः; nom. sg. m. — Cārucitra) · शरासनः (nom. sg. m. — Śarāsana)
 
 **Imagery, sound & craft:** Duals enter (*vinda-anuvindau*, *citra-upacitrau*): grammar halves the roll where twins-in-name stand paired.
 
@@ -85,7 +85,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Durmada and Durvigāha, Vivitsu, Vikaṭānana; Ūrṇanābha and Sunābha, and Nanda and Upanandaka…"
 
-**Word-by-word:** *durmadaḥ durvigāhaḥ ca vivitsuḥ vikaṭānanaḥ* (Durmada, Durvigāha, Vivitsu, Vikaṭānana) · *ūrṇanābhaḥ sunābhaḥ ca tathā nanda-upanandakau* (Ūrṇanābha, Sunābha, and Nanda and Upanandaka)
+**Word-by-word:** दुर्मदः (nom. sg. m. — Durmada) · दुर्विगाहः (nom. sg. m. — Durvigāha) · च (indecl. — and) · विवित्सुः (nom. sg. m. — Vivitsu) · विकटाननः (nom. sg. m. — Vikaṭānana) · ऊर्णनाभः (nom. sg. m. — Ūrṇanābha) · सुनाभः (nom. sg. m. — Sunābha) · च (indecl. — and) · तथा (indecl. — and) · नन्दोपनन्दकौ (nom. du. m. — Nanda and Upanandaka)
 
 **Imagery, sound & craft:** *ūrṇanābha* — wool-navelled, the spider-name: the catalogue lets an arachnid hide among the princes.
 
@@ -101,7 +101,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Citrabāṇa, Citravarmā, Suvarmā, Durvimocana; Ayobāhu, Mahābāhu, Citrāṅga, and Citrakuṇḍala…"
 
-**Word-by-word:** *citrabāṇaḥ citravarmā suvarmā durvimocanaḥ* (Citrabāṇa, Citravarmā, Suvarmā, Durvimocana) · *ayobāhuḥ mahābāhuḥ citrāṅgaḥ citrakuṇḍalaḥ* (Ayobāhu, Mahābāhu, Citrāṅga, and Citrakuṇḍala)
+**Word-by-word:** चित्रबाणः (nom. sg. m. — Citrabāṇa) · चित्रवर्मा (nom. sg. m. — Citravarmā) · सुवर्मा (nom. sg. m. — Suvarmā) · दुर्विमोचनः (nom. sg. m. — Durvimocana) · अयोबाहुः (nom. sg. m. — Ayobāhu: अयस् iron + बाहु arm) · महाबाहुः (nom. sg. m. — Mahābāhu) · चित्राङ्गः (printed चित्राङगश्, read चित्राङ्गः; nom. sg. m. — Citrāṅga) · चित्रकुण्डलः (nom. sg. m. — Citrakuṇḍala)
 
 **Imagery, sound & craft:** The *citra-* cluster — variegated arrow, variegated armour, variegated limb, variegated earring: sons named as ornamented surfaces.
 
@@ -117,7 +117,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Bhīmavega, Bhīmabala, Balākī, Balavardhana; Ugrāyudha and Suṣeṇa, Kuṇḍadhāra, Mahodara…"
 
-**Word-by-word:** *bhīmavegaḥ bhīmabalaḥ balākī balavardhanaḥ* (Bhīmavega, Bhīmabala, Balākī, Balavardhana) · *ugrāyudhaḥ suṣeṇaḥ ca kuṇḍadhāraḥ mahodaraḥ* (Ugrāyudha, Suṣeṇa, Kuṇḍadhāra, and Mahodara)
+**Word-by-word:** भीमवेगः (nom. sg. m. — Bhīmavega) · भीमबलः (nom. sg. m. — Bhīmabala) · बलाकी (nom. sg. m. — Balākī) · बलवर्धनः (nom. sg. m. — Balavardhana) · उग्रायुधः (nom. sg. m. — Ugrāyudha) · सुषेणः (nom. sg. m. — Suṣeṇa) · च (indecl. — and) · कुण्डधारः (nom. sg. m. — Kuṇḍadhāra) · महोदरः (nom. sg. m. — Mahodara)
 
 **Imagery, sound & craft:** Force compounded on force — terrible-speed, terrible-strength, strength-possessor, strength-increaser: the litter described in its own idiom.
 
@@ -133,7 +133,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Citrāyudha and Niṣaṅgī, Pāśī, Vṛndāraka too; Dṛḍhavarmā, Dṛḍhakṣatra, Somakīrti, Anūdara…"
 
-**Word-by-word:** *citrāyudhaḥ niṣaṅgī ca pāśī vṛndārakaḥ tathā* (Citrāyudha, Niṣaṅgī, Pāśī, Vṛndāraka) · *dṛḍhavarmā dṛḍhakṣatraḥ somakīrtiḥ anūdaraḥ* (Dṛḍhavarmā, Dṛḍhakṣatra, Somakīrti, and Anūdara)
+**Word-by-word:** चित्रायुधः (nom. sg. m. — Citrāyudha) · निषङ्गी (nom. sg. m. — Niṣaṅgī) · च (indecl. — and) · पाशी (nom. sg. m. — Pāśī) · वृन्दारकः (nom. sg. m. — Vṛndāraka) · तथा (indecl. — and) · दृढवर्मा (nom. sg. m. — Dṛḍhavarmā) · दृढक्षत्रः (nom. sg. m. — Dṛḍhakṣatra) · सोमकीर्तिः (nom. sg. m. — Somakīrti) · अनूदरः (nom. sg. m. — Anūdara)
 
 **Imagery, sound & craft:** Weapon-names (variegated-weapon, quiver-bearer, noose-bearer) alternate with firmness-names (firm-armour, firm-power): arsenal and character in one breath.
 
@@ -151,7 +151,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Dṛḍhasandha, Jarāsandha, Satyasandha, Sadaḥ, Suvāk; Ugraśravā, Ugrasena, Senānī, Duṣparājaya…"
 
-**Word-by-word:** *dṛḍhasandhaḥ jarāsandhaḥ satyasandhaḥ sadaḥ suvāk* (Dṛḍhasandha, Jarāsandha, Satyasandha, Sadaḥ, Suvāk) · *ugraśravā ugrasenaḥ senānīḥ duṣparājayaḥ* (Ugraśravā, Ugrasena, Senānī, and Duṣparājaya)
+**Word-by-word:** दृढसन्धः (nom. sg. m. — Dṛḍhasandha) · जरासन्धः (nom. sg. m. — Jarāsandha) · सत्यसन्धः (nom. sg. m. — Satyasandha) · सदः (nom. sg. m. — Sadaḥ) · सुवाक् (nom. sg. m. — Suvāk, eloquent) · उग्रश्रवाः (nom. sg. m. — Ugraśravā) · उग्रसेनः (nom. sg. m. — Ugrasena) · सेनानीः (nom. sg. m. — Senānī) · दुष्पराजयः (nom. sg. m. — Duṣparājaya)
 
 **Imagery, sound & craft:** Three *-sandha* names in a row — firm-junctioned, old-age-junctioned, truth-junctioned: the roll tolls in compounds of binding.
 
@@ -167,7 +167,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Aparājita, Kuṇḍaśāyī, Viśālākṣa, Durādhara; Dṛḍhahasta and Suhasta, and Vātavega and Suvarcas…"
 
-**Word-by-word:** *aparājitaḥ kuṇḍaśāyī viśālākṣaḥ durādharaḥ* (Aparājita, Kuṇḍaśāyī, Viśālākṣa, Durādhara) · *dṛḍhahastaḥ suhastaḥ ca vātavega-suvacasau* (Dṛḍhahasta, Suhasta, and Vātavega and Suvarcas)
+**Word-by-word:** अपराजितः (nom. sg. m. — Aparājita) · कुण्डशायी (nom. sg. m. — Kuṇḍaśāyī) · विशालाक्षः (nom. sg. m. — Viśālākṣa) · दुराधरः (nom. sg. m. — Durādhara) · दृढहस्तः (nom. sg. m. — Dṛḍhahasta) · सुहस्तः (nom. sg. m. — Suhasta) · च (indecl. — and) · वातवेगसुवर्चसौ (nom. du. m. — Vātavega and Suvarcas: वातवेग + सुवर्चस्)
 
 **Imagery, sound & craft:** *kuṇḍaśāyī* — jar-lying: the name remembers its bearer lay in a jar; the catalogue carries the birth-tale inside its words.
 
@@ -183,7 +183,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Ādityaketu, Bahvāśin, Nāgadatta, Agrayāyin too; Kavacin, Krathana, Kuṇḍin, Kuṇḍadhāra, Dhanurdhara…"
 
-**Word-by-word:** *ādityaketuḥ bahvāśī nāgadattaḥ agrayāyī api* (Ādityaketu, Bahvāśī, Nāgadatta, Agrayāyī) · *kavacī krathanaḥ kuṇḍī kuṇḍadhāraḥ dhanurdharaḥ* (Kavacī, Krathana, Kuṇḍī, Kuṇḍadhāra, and Dhanurdhara)
+**Word-by-word:** आदित्यकेतुः (nom. sg. m. — Ādityaketu) · बह्वाशी (printed बह्लाशी, read बह्वाशी; nom. sg. m. — Bahvāśī) · नागदत्तः (nom. sg. m. — Nāgadatta) · अग्रयायी (nom. sg. m. — Agrayāyī) · अपि (indecl. — also) · कवची (nom. sg. m. — Kavacī) · क्रथनः (nom. sg. m. — Krathana) · कुण्डी (nom. sg. m. — Kuṇḍī) · कुण्डधारः (nom. sg. m. — Kuṇḍadhāra) · धनुर्धरः (printed धनुर्घरः, read धनुर्धरः; nom. sg. m. — Dhanurdhara: धनुस् bow + धर bearer)
 
 **Imagery, sound & craft:** Kuṇḍadhāra appears twice in the roll (vv7, 11) — a repeated name in the seniority list, the jar-bearer called twice as the poem counts.
 
@@ -199,7 +199,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Ugra and Bhīmaratha, the two heroes; Vīrabāhu, Alolupa; Abhaya and Raudrakarmā, and Dṛḍharathāśraya too…"
 
-**Word-by-word:** *ugra-bhīmarathau vīrau* (the two heroes Ugra and Bhīmaratha) · *vīrabāhuḥ alolupaḥ abhayaḥ raudrakarmā ca tathā dṛḍharathāśrayaḥ* (Vīrabāhu, Alolupa, Abhaya, Raudrakarmā, and Dṛḍharathāśraya)
+**Word-by-word:** उग्रभीमरथौ (nom. du. m. — Ugra and Bhīmaratha: उग्र + भीमरथ) · वीरौ (nom. du. m. — two heroes) · वीरबाहुः (nom. sg. m. — Vīrabāhu) · अलोलुपः (nom. sg. m. — Alolupa) · अभयः (nom. sg. m. — Abhaya) · रौद्रकर्मा (nom. sg. m. — Raudrakarmā) · च (indecl. — and) · तथा (indecl. — and) · दृढरथाश्रयः (nom. sg. m. — Dṛḍharathāśraya)
 
 **Imagery, sound & craft:** The twin-form *ugra-bhīmarathau vīrau* — "the two heroes" in dual: the roll briefly narrates pairing before resuming singles.
 
@@ -215,7 +215,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Anādhṛṣya, Kuṇḍabhedī, Virāvī, Citrakuṇḍala; Pramatha and Pramāthī, and Dīrgharoma the valiant…"
 
-**Word-by-word:** *anādhṛṣyaḥ kuṇḍabhedī virāvī citrakuṇḍalaḥ* (Anādhṛṣya, Kuṇḍabhedī, Virāvī, Citrakuṇḍala) · *pramathaḥ ca pramāthī ca dīrgharomaḥ ca vīryavān* (Pramatha, Pramāthī, and the valiant Dīrgharoma)
+**Word-by-word:** अनाधृष्यः (nom. sg. m. — Anādhṛṣya) · कुण्डभेदी (nom. sg. m. — Kuṇḍabhedī) · विरावी (nom. sg. m. — Virāvī) · चित्रकुण्डलः (nom. sg. m. — Citrakuṇḍala) · प्रमथः (nom. sg. m. — Pramatha) · च (indecl. — and) · प्रमाथी (nom. sg. m. — Pramāthī) · च (indecl. — and) · दीर्घरोमः (printed दीर्घरोमश्, read दीर्घरोमः; nom. sg. m. — Dīrgharoma) · च (indecl. — and) · वीर्यवान् (nom. sg. m. — valiant)
 
 **Imagery, sound & craft:** Citrakuṇḍala, variegated-earringed, sounds again (cf. v6): the roll's repeated names mark the jars' even spacing.
 
@@ -231,7 +231,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Dīrghabāhu, Mahābāhu, Vyūḍha-uras, Kanakadhvaja; Kuṇḍāśin and Virāja indeed, and Duḥśalā beyond the hundred…"
 
-**Word-by-word:** *dīrghabāhuḥ mahābāhuḥ vyūḍha-urāḥ kanakadhvajaḥ* (Dīrghabāhu, Mahābāhu, Vyūḍhorāḥ, Kanakadhvaja) · *kuṇḍāśī virājaḥ ca eva duḥśalā ca śata-adhikā* (Kuṇḍāśī, Virāja, and Duḥśalā beyond the hundred)
+**Word-by-word:** दीर्घबाहुः (nom. sg. m. — Dīrghabāhu) · महाबाहुः (nom. sg. m. — Mahābāhu) · व्यूढोराः (nom. sg. m. — Vyūḍhorāḥ) · कनकध्वजः (nom. sg. m. — Kanakadhvaja) · कुण्डाशी (nom. sg. m. — Kuṇḍāśī) · विरजाः (printed विरजाश्, read विरजाः; nom. sg. m. — Virāja) · च (indecl. — and) · एव (indecl. — indeed) · दुःशला (nom. sg. f. — Duḥśalā) · च (indecl. — and) · शताधिका (nom. sg. f. — beyond the hundred: शत + अधिका)
 
 **Imagery, sound & craft:** The roll ends, as all such rolls must, on the sister: Duḥśalā *śatādhikā*, beyond the hundred — the single female name closing the hundred male names.
 
@@ -249,7 +249,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Thus a hundred sons, O king, and a maiden beyond the hundred too; by the name-sequence know the birth-order, O king…"
 
-**Word-by-word:** *iti putra-śataṃ rājan kanyā ca eva śata-adhikā* (thus, O king, are the hundred sons and the one daughter beyond the hundred) · *nāma-dheya-ānupūryeṇa viddhi janma-kramaṃ nṛpa* (know their order of birth, O monarch, by this very sequence of names)
+**Word-by-word:** इति (indecl. — thus) · पुत्रशतम् (nom. sg. n. — the hundred sons: पुत्र + शत) · राजन् (voc. sg. m. — O king) · कन्या (nom. sg. f. — daughter) · च (indecl. — and) · एव (indecl. — indeed) · शताधिका (nom. sg. f. — beyond the hundred) · नामधेयानुपूर्व्येण (printed नामधेयानुपूर्येण, read नामधेयानुपूर्व्येण; instr. sg. n. — by this very sequence of names: नामधेय + आनुपूर्व्य) · विद्धि (imper. 2 sg. of √विद् — know) · जन्मक्रमम् (acc. sg. m. — order of birth: जन्म + क्रम) · नृप (voc. sg. m. — O monarch)
 
 **Imagery, sound & craft:** *nāma-dheyānupūryeṇa* — by the sequence of names: the list itself declared the birth-certificate; order is the names' order.
 
@@ -265,7 +265,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "All indeed atirathas, heroes; all in warfare expert; all Veda-knowers indeed; all knowing every weapon…"
 
-**Word-by-word:** *sarve tu atirathāḥ śūrāḥ sarve yuddha-viśāradāḥ* (all of them were heroic atirathas, all skilled in warfare) · *sarve veda-vidaḥ ca eva sarve sarva-astra-kovidāḥ* (all knowers of the Vedas, and all masters of every weapon)
+**Word-by-word:** सर्वे (nom. pl. m. — all) · तु (indecl. — but) · अतिरथाः (nom. pl. m. — heroic atirathas: अति + रथ) · शूराः (nom. pl. m. — heroic) · सर्वे (nom. pl. m. — all) · युद्धविशारदाः (nom. pl. m. — skilled in warfare: युद्ध + विशारद) · सर्वे (nom. pl. m. — all) · वेदविदः (nom. pl. m. of वेदविद् — knowers of the Vedas: वेद + विद्) · च (indecl. — and) · एव (indecl. — indeed) · सर्वे (nom. pl. m. — all) · सर्वास्त्रकोविदाः (nom. pl. m. — masters of every weapon: सर्व + अस्त्र + कोविद)
 
 **Imagery, sound & craft:** Four *sarve* hammer-strokes — all, all, all, all: universality as drumbeat, the litter qualified en masse.
 
@@ -281,7 +281,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "For all of them suitable wives were made, O lord of the earth, by Dhṛtarāṣṭra in due time, having examined, according to rule, O king…"
 
-**Word-by-word:** *sarveṣām anurūpāḥ ca kṛtāḥ dārāḥ mahīpate* (for all of them, O lord of the earth, suitable brides) · *dhṛtarāṣṭreṇa samaye parīkṣya vidhivat nṛpa* (Dhṛtarāṣṭra in due time carefully selected, wedded according to proper rite, O king)
+**Word-by-word:** सर्वेषाम् (gen. pl. m. of सर्व — of all) · अनुरूपाः (nom. pl. f. — suitable) · च (indecl. — and) · कृताः (pp. nom. pl. f. of √कृ — made) · दाराः (nom. pl. m. — brides) · महीपते (voc. sg. m. — O lord of the earth) · धृतराष्ट्रेण (instr. sg. m. — by Dhṛtarāṣṭra) · समये (loc. sg. m. — in due time) · परीक्ष्य (gerund of परि + √ईक्ष् — having carefully selected) · विधिवत् (indecl. — according to proper rite) · नृप (printed नूप, read नृप; voc. sg. m. — O king)
 
 **Imagery, sound & craft:** *parīkṣya* — having examined: brides chosen by inspection, the blind king's court conducting its own careful matching.
 
@@ -297,7 +297,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Duḥśalā too in due time Dhṛtarāṣṭra, lord of men, to Jayadratha gave according to ordinance, O bull among the Bharatas…"
 
-**Word-by-word:** *duḥśalāṃ ca api samaye dhṛtarāṣṭraḥ nara-adhipaḥ* (and in due time King Dhṛtarāṣṭra gave Duḥśalā) · *jayadrathāya pradadau vidhinā bharata-ṛṣabha* (in marriage to Jayadratha according to the prescribed ordinance, O bull of the Bharatas)
+**Word-by-word:** दुःशलाम् (acc. sg. f. — Duḥśalā) · च (indecl. — and) · अपि (indecl. — also) · समये (loc. sg. m. — in due time) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · नराधिपः (nom. sg. m. — king: नर + अधिप) · जयद्रथाय (dat. sg. m. — to Jayadratha) · प्रददौ (perf. 3 sg. of प्र + √दा — gave) · विधिना (instr. sg. m. — according to prescribed ordinance) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas)
 
 **Imagery, sound & craft:** The hundred-and-first name receives its own verse of disposal: given to Jayadratha *vidhinā*, by ordinance — regularity masking the girl's future.
 
@@ -313,7 +313,7 @@ Janamejaya said: "Proclaim in order of seniority, separately and by name, the so
 
 **What happens:** "Thus a hundred sons, O king, and Yuyutsu beyond the hundred, and the maiden Duḥśalā indeed — accurately told by me…"
 
-**Word-by-word:** *iti putra-śataṃ rājan yuyutsuḥ ca śata-adhikaḥ* (thus have I accurately recounted to you, O king, the hundred sons, Yuyutsu beyond the hundred) · *kanyakā duḥśalā ca eva yathāvat kīrtitaṃ mayā* (and the maiden Duḥśalā)
+**Word-by-word:** इति (indecl. — thus) · पुत्रशतम् (nom. sg. n. — the hundred sons) · राजन् (voc. sg. m. — O king) · युयुत्सुः (nom. sg. m. — Yuyutsu) · च (indecl. — and) · शताधिकः (nom. sg. m. — beyond the hundred) · कन्यका (nom. sg. f. — maiden) · दुःशला (nom. sg. f. — Duḥśalā) · च (indecl. — and) · एव (indecl. — indeed) · यथावत् (indecl. — accurately) · कीर्तितम् (pp. nom. sg. n. of √कीर्त् — recounted) · मया (instr. sg. of अस्मद् — by me)
 
 **Imagery, sound & craft:** The colophon recounts the recounting: hundred, plus-one, maiden — the narrator's own checksum spoken aloud.
 

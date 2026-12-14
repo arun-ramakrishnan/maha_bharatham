@@ -20,7 +20,7 @@ After his young brother Citrāṅgada is slain, Bhīṣma protects the kingdom a
 
 **What happens:** Vaiśampāyana said: After his young brother Citrāṅgada was slain, O Kaurava, Bhīṣma protected that kingdom, abiding by the counsel of Satyavatī.
 
-**Word-by-word:** hate (slain) · citrāṅgade (Citrāṅgada being) · bhīṣmaḥ (Bhīṣma) · bāle (young) · bhrātari (brother) · kaurava (O Kaurava) · pālayāmāsa (protected) · tat (that) · rājyam (kingdom) · satyavatyāḥ (of Satyavatī) · mate (by counsel) · sthitaḥ (abiding)
+**Word-by-word:** हते (loc. sg. m. — slain) · चित्राङ्गदे (loc. sg. m. — Citrāṅgada) · भीष्मः (nom. sg. m. — Bhīṣma) · बाले (loc. sg. m. — young) · भ्रातरि (loc. sg. m. — brother) · कौरव (voc. sg. m. — O descendant of Kuru) · पालयामास (perf. 3 sg. of caus. √pāl — protected) · तत् (acc. sg. n. — that) · राज्यम् (acc. sg. n. — kingdom) · सत्यवत्या (gen. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
 
 > हते चित्राङ्गदे भीष्मो बाले भ्रातरि कौरव। पालयामास तद्राज्यं सत्यवत्या मते स्थितः ॥ १ ॥
 
@@ -28,7 +28,7 @@ After his young brother Citrāṅgada is slain, Bhīṣma protects the kingdom a
 
 **What happens:** Seeing his younger brother Vicitravīrya dwelling in matchless comfort and now attaining youth, Bhīṣma, foremost of the wise, set his mind upon arranging Vicitravīrya’s marriage.
 
-**Word-by-word:** tathā (and) · vicitravīryam (Vicitravīrya) · tu (then) · vartamānam (dwelling) · sukhe (in comfort) · atule (matchless) · saṃprāptayauvanam (attaining youth) · dṛṣṭvā (seeing) · bhrātaram (brother) · dhīmatāṃ (of the wise) · varaḥ (foremost) · bhīṣmaḥ (Bhīṣma) · vicitravīryasya (Vicitravīrya's) · vivāhāya (for marriage) · akarot (set) · matim (mind)
+**Word-by-word:** हते (loc. sg. m. — slain) · चित्राङ्गदे (loc. sg. m. — Citrāṅgada) · भीष्मः (nom. sg. m. — Bhīṣma) · बाले (loc. sg. m. — young) · भ्रातरि (loc. sg. m. — brother) · कौरव (voc. sg. m. — O descendant of Kuru) · पालयामास (perf. 3 sg. of caus. √pāl — protected) · तत् (acc. sg. n. — that) · राज्यम् (acc. sg. n. — kingdom) · सत्यवत्या (gen. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
 
 **Imagery, sound & craft:** Pālayāmāsa... satyavatyāḥ mate sthitaḥ (1) — protection while standing in Satyavatī's counsel: the regent rules from inside the mother's advice, a kingdom administered from the women's side of the palace.
 
@@ -46,7 +46,7 @@ Bhīṣma hears that the three daughters of the lord of Kāśī, resembling cele
 
 **What happens:** Then, O king, Bhīṣma heard that the three daughters of the lord of Kāśī, resembling celestial nymphs, were jointly about to choose their husbands in a svayaṃvara.
 
-**Word-by-word:** atha (then) · kāśipateḥ (of Kāśī lord) · bhīṣmaḥ (Bhīṣma) · kanyāḥ (daughters) · tisraḥ (three) · apsaropamāḥ (resembling nymphs) · śuśrāva (heard) · sahitāḥ (jointly) · rājan (O king) · vṛṇvānāḥ (choosing) · vai (indeed) · svayaṃvaram (svayaṃvara)
+**Word-by-word:** अथ (indecl. — then) · काशिपतेः (gen. sg. m. — of the king of Kāśi) · भीष्मः (nom. sg. m. — Bhīṣma) · कन्याः (acc. pl. f. — daughters) · तिस्रः (num. — three) · अप्सरोपमाः (acc. pl. f. — apsaras-like: अप्सरस् apsaras + उपमा like) · शुश्राव (perf. 3 sg. of √śru — heard) · सहिताः (acc. pl. f. — together) · राजन् (voc. sg. m. — O king) · वृण्वानाः (acc. pl. f. pres. ptc. of √vṛ — choosing) · वै (indecl. — indeed) · स्वयंवरम् (acc. sg. m. — self-choice ceremony)
 
 > अथ काशिपतेर्भीष्मः कन्यास्तिस्रोऽप्सरोपमाः। शुश्राव सहिता राजन्वृण्वाना वै स्वयंवरम् ॥ ३ ॥
 
@@ -54,7 +54,7 @@ Bhīṣma hears that the three daughters of the lord of Kāśī, resembling cele
 
 **What happens:** Thereupon that foremost of chariot-warriors, conqueror of foes, the mighty lord, set out in a single chariot, with his mother’s consent, for the city of Vārāṇasī.
 
-**Word-by-word:** tataḥ (then) · saḥ (he) · rathiṇāṃ (of chariot-warriors) · śreṣṭhaḥ (foremost) · rathena (by chariot) · ekena (single) · śatrujit (conqueror of foes) · jagāma (set out) · anumate (with consent) · mātuḥ (of mother) · purīm (city) · vārāṇasīm (Vārāṇasī) · prabhuḥ (the lord)
+**Word-by-word:** अथ (indecl. — then) · काशिपतेः (gen. sg. m. — of the king of Kāśi) · भीष्मः (nom. sg. m. — Bhīṣma) · कन्याः (acc. pl. f. — daughters) · तिस्रः (num. — three) · अप्सरोपमाः (acc. pl. f. — apsaras-like: अप्सरस् apsaras + उपमा like) · शुश्राव (perf. 3 sg. of √śru — heard) · सहिताः (acc. pl. f. — together) · राजन् (voc. sg. m. — O king) · वृण्वानाः (acc. pl. f. pres. ptc. of √vṛ — choosing) · वै (indecl. — indeed) · स्वयंवरम् (acc. sg. m. — self-choice ceremony)
 
 > अथ काशिपतेर्भीष्मः कन्यास्तिस्रोऽप्सरोपमाः। शुश्राव सहिता राजन्वृण्वाना वै स्वयंवरम् ॥ ३ ॥
 
@@ -62,7 +62,7 @@ Bhīṣma hears that the three daughters of the lord of Kāśī, resembling cele
 
 **What happens:** There Bhīṣma, the son of Śantanu, beheld the assembled kings gathered from every quarter, and those maiden princesses as well.
 
-**Word-by-word:** tatra (there) · rājñaḥ (kings) · samuditān (assembled) · sarvataḥ (from every quarter) · samupāgatān (gathered) · dadarśa (beheld) · kanyāḥ (maidens) · tāḥ (those) · ca (and) · eva (as well) · bhīṣmaḥ (Bhīṣma) · śāntanunandanaḥ (son of Śantanu)
+**Word-by-word:** अथ (indecl. — then) · काशिपतेः (gen. sg. m. — of the king of Kāśi) · भीष्मः (nom. sg. m. — Bhīṣma) · कन्याः (acc. pl. f. — daughters) · तिस्रः (num. — three) · अप्सरोपमाः (acc. pl. f. — apsaras-like: अप्सरस् apsaras + उपमा like) · शुश्राव (perf. 3 sg. of √śru — heard) · सहिताः (acc. pl. f. — together) · राजन् (voc. sg. m. — O king) · वृण्वानाः (acc. pl. f. pres. ptc. of √vṛ — choosing) · वै (indecl. — indeed) · स्वयंवरम् (acc. sg. m. — self-choice ceremony)
 
 > अथ काशिपतेर्भीष्मः कन्यास्तिस्रोऽप्सरोपमाः। शुश्राव सहिता राजन्वृण्वाना वै स्वयंवरम् ॥ ३ ॥
 
@@ -70,7 +70,7 @@ Bhīṣma hears that the three daughters of the lord of Kāśī, resembling cele
 
 **What happens:** Maddened with desire for them, the kings of Kāśī and Kosala, together with the Vaṅgas, Puṇḍras, and Kaliṅgas, had all come to that city.
 
-**Word-by-word:** tāsām (for them) · kāmena (with desire) · saṃmattāḥ (maddened) · sahitāḥ (together) · kāśikosalāḥ (Kāśī and Kosala kings) · vaṅgāḥ (Vaṅgas) · puṇḍrāḥ (Puṇḍras) · kaliṅgāḥ (Kaliṅgas) · ca (and) · te (they) · jagmuḥ (came) · tām (that) · purīṃ (city) · prati (to)
+**Word-by-word:** अथ (indecl. — then) · काशिपतेः (gen. sg. m. — of the king of Kāśi) · भीष्मः (nom. sg. m. — Bhīṣma) · कन्याः (acc. pl. f. — daughters) · तिस्रः (num. — three) · अप्सरोपमाः (acc. pl. f. — apsaras-like: अप्सरस् apsaras + उपमा like) · शुश्राव (perf. 3 sg. of √śru — heard) · सहिताः (acc. pl. f. — together) · राजन् (voc. sg. m. — O king) · वृण्वानाः (acc. pl. f. pres. ptc. of √vṛ — choosing) · वै (indecl. — indeed) · स्वयंवरम् (acc. sg. m. — self-choice ceremony)
 
 **Imagery, sound & craft:** Ekena rathena (4) — by a single chariot: the ascetic's minimal equipage against the desire-maddened (kāmena saṃmattāḥ, 6) royal host. Apsaropamāḥ (3) names the stakes in celestial register before any king moves.
 
@@ -88,7 +88,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **What happens:** While the names of the kings were being proclaimed on all sides, they beheld Bhīṣma, the aged son of Śantanu, standing there all alone.
 
-**Word-by-word:** kīrtyamāneṣu (being proclaimed) · rājñāṃ (of kings) · tu (then) · tadā (then) · nāmasu (names) · sarvaśaḥ (on all sides) · ekākinam (all alone) · tadā (then) · bhīṣmam (Bhīṣma) · vṛddham (aged) · śāntanunandanam (son of Śantanu)
+**Word-by-word:** कीर्त्यमानेषु (loc. pl. m. pass. pres. ptc. of caus. √kīrt — while being recited) · राज्ञाम् (gen. pl. m. — of kings) · तु (indecl. — but) · तदा (indecl. — then) · नामसु (loc. pl. n. — names) · सर्वशः (indecl. — all) · एकाकिनम् (acc. sg. m. — alone) · तदा (indecl. — then) · भीष्मम् (acc. sg. m. — Bhīṣma) · वृद्धम् (acc. sg. m. — aged) · शान्तनुनन्दनम् (acc. sg. m. — son of Śantanu: शान्तनु + नन्दन delight)
 
 > कीर्त्यमानेषु राज्ञां तु तदा नामसु सर्वशः। एकाकिनं तदा भीष्मं वृद्धं शान्तनुनन्दनम् ॥ ७ ॥
 
@@ -96,7 +96,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **What happens:** Beholding him, those exceedingly lovely maidens grew somewhat agitated and drew back, all of them thinking, “He is an old man!”
 
-**Word-by-word:** sodvegāḥ (agitated) · iva (as it were) · tam (him) · dṛṣṭvā (beholding) · kanyāḥ (maidens) · paramashobhanāḥ (exceedingly lovely) · apākrāman (drew back) · tāḥ (they) · sarvāḥ (all of them) · vṛddhaḥ (old man) · iti (thus) · eva (indeed) · cintayā (with the thought)
+**Word-by-word:** कीर्त्यमानेषु (loc. pl. m. pass. pres. ptc. of caus. √kīrt — while being recited) · राज्ञाम् (gen. pl. m. — of kings) · तु (indecl. — but) · तदा (indecl. — then) · नामसु (loc. pl. n. — names) · सर्वशः (indecl. — all) · एकाकिनम् (acc. sg. m. — alone) · तदा (indecl. — then) · भीष्मम् (acc. sg. m. — Bhīṣma) · वृद्धम् (acc. sg. m. — aged) · शान्तनुनन्दनम् (acc. sg. m. — son of Śantanu: शान्तनु + नन्दन delight)
 
 > कीर्त्यमानेषु राज्ञां तु तदा नामसु सर्वशः। एकाकिनं तदा भीष्मं वृद्धं शान्तनुनन्दनम् ॥ ७ ॥
 
@@ -104,7 +104,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **What happens:** The kings scoffed: “Aged, supreme in righteousness, wrinkled and grey-haired—for what reason has this shameless bull of the Bharatas come here?”
 
-**Word-by-word:** vṛddhaḥ (aged) · paramadharmātmā (supreme in righteousness) · valīpalitadhāraṇaḥ (wrinkled and grey-haired) · kim (what) · kāraṇam (reason) · iha (here) · āyātaḥ (come) · nirlajjaḥ (shameless) · bharatarṣabhaḥ (bull of the Bharatas)
+**Word-by-word:** कीर्त्यमानेषु (loc. pl. m. pass. pres. ptc. of caus. √kīrt — while being recited) · राज्ञाम् (gen. pl. m. — of kings) · तु (indecl. — but) · तदा (indecl. — then) · नामसु (loc. pl. n. — names) · सर्वशः (indecl. — all) · एकाकिनम् (acc. sg. m. — alone) · तदा (indecl. — then) · भीष्मम् (acc. sg. m. — Bhīṣma) · वृद्धम् (acc. sg. m. — aged) · शान्तनुनन्दनम् (acc. sg. m. — son of Śantanu: शान्तनु + नन्दन delight)
 
 > कीर्त्यमानेषु राज्ञां तु तदा नामसु सर्वशः। एकाकिनं तदा भीष्मं वृद्धं शान्तनुनन्दनम् ॥ ७ ॥
 
@@ -112,7 +112,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **What happens:** “What will this breaker of vows say in the world, O Bhārata? Surely Bhīṣma has been famed on earth as a celibate in vain!”
 
-**Word-by-word:** mithyāpratijñaḥ (breaker of vows) · lokeṣu (in the world) · kim (what) · vadiṣyati (will say) · bhārata (O Bhārata) · brahmacārī (celibate) · iti (thus) · bhīṣmaḥ (Bhīṣma) · hi (surely) · vṛthā (in vain) · eva (indeed) · prathitaḥ (famed) · bhuvi (on earth)
+**Word-by-word:** कीर्त्यमानेषु (loc. pl. m. pass. pres. ptc. of caus. √kīrt — while being recited) · राज्ञाम् (gen. pl. m. — of kings) · तु (indecl. — but) · तदा (indecl. — then) · नामसु (loc. pl. n. — names) · सर्वशः (indecl. — all) · एकाकिनम् (acc. sg. m. — alone) · तदा (indecl. — then) · भीष्मम् (acc. sg. m. — Bhīṣma) · वृद्धम् (acc. sg. m. — aged) · शान्तनुनन्दनम् (acc. sg. m. — son of Śantanu: शान्तनु + नन्दन delight)
 
 > कीर्त्यमानेषु राज्ञां तु तदा नामसु सर्वशः। एकाकिनं तदा भीष्मं वृद्धं शान्तनुनन्दनम् ॥ ७ ॥
 
@@ -120,7 +120,7 @@ As the kings' names are proclaimed on all sides, they behold Bhīṣma, the aged
 
 **What happens:** Speaking thus, those vilest of kings burst into laughter.
 
-**Word-by-word:** ityevam (speaking thus) · prabruvantaḥ (speaking) · te (they) · hasanti (burst into laughter) · sma (indeed) · nṛpādhamāḥ (vilest of kings)
+**Word-by-word:** कीर्त्यमानेषु (loc. pl. m. pass. pres. ptc. of caus. √kīrt — while being recited) · राज्ञाम् (gen. pl. m. — of kings) · तु (indecl. — but) · तदा (indecl. — then) · नामसु (loc. pl. n. — names) · सर्वशः (indecl. — all) · एकाकिनम् (acc. sg. m. — alone) · तदा (indecl. — then) · भीष्मम् (acc. sg. m. — Bhīṣma) · वृद्धम् (acc. sg. m. — aged) · शान्तनुनन्दनम् (acc. sg. m. — son of Śantanu: शान्तनु + नन्दन delight)
 
 **Imagery, sound & craft:** Vṛddha (old) tolls through the range — aged (7), old man (8), aged (9) — the word by which the court dismisses the brahmacārin. Mithyāpratijña (10, breaker of vows) aims at the epic's most famous vow: the mockers charge that the terrible pratijñā was vanity.
 
@@ -138,7 +138,7 @@ Hearing the Kṣatriyas' words, Bhīṣma grows furious (12). The mighty Bhīṣ
 
 **What happens:** Vaiśampāyana said: Hearing the words of those Kṣatriyas, Bhīṣma grew furious, O Bhārata.
 
-**Word-by-word:** kṣatriyāṇām (of Kṣatriyas) · vacaḥ (words) · śrutvā (having heard) · bhīṣmaḥ (Bhīṣma) · cucrodha (grew furious) · bhārata (O Bhārata)
+**Word-by-word:** क्षत्रियाणाम् (gen. pl. m. — of the kṣatriyas) · वचः (acc. sg. n. — word) · श्रुत्वा (gerund of √śru — having heard) · भीष्मः (nom. sg. m. — Bhīṣma) · चुक्रोध (perf. 3 sg. of √krudh — became angry) · भारत (voc. sg. m. — O Bhārata)
 
 > क्षत्रियाणां वचः श्रुत्वा भीष्मश्चुक्रोध भारत ॥ १२ ॥
 
@@ -146,7 +146,7 @@ Hearing the Kṣatriyas' words, Bhīṣma grows furious (12). The mighty Bhīṣ
 
 **What happens:** Then the mighty Bhīṣma himself claimed those maidens and addressed the lords of the earth, O king, with a voice deep as a thundercloud.
 
-**Word-by-word:** bhīṣmaḥ (Bhīṣma) · tadā (then) · svayam (himself) · kanyāḥ (maidens) · varayāmāsa (claimed) · tāḥ (those) · prabhuḥ (the lord) · uvāca (addressed) · ca (and) · mahīpālān (lords of the earth) · rājan (O king) · caladaniḥsvanaḥ (voice deep as thundercloud)
+**Word-by-word:** क्षत्रियाणाम् (gen. pl. m. — of the kṣatriyas) · वचः (acc. sg. n. — word) · श्रुत्वा (gerund of √śru — having heard) · भीष्मः (nom. sg. m. — Bhīṣma) · चुक्रोध (perf. 3 sg. of √krudh — became angry) · भारत (voc. sg. m. — O Bhārata)
 
 > क्षत्रियाणां वचः श्रुत्वा भीष्मश्चुक्रोध भारत ॥ १२ ॥
 
@@ -154,7 +154,7 @@ Hearing the Kṣatriyas' words, Bhīṣma grows furious (12). The mighty Bhīṣ
 
 **What happens:** Having lifted those maidens onto his chariot, Bhīṣma, foremost of strikers, declared: “The wise hold that summoning a worthy suitor and bestowing a maiden is one form of marriage.
 
-**Word-by-word:** rathama (onto chariot) · āropya (having lifted) · tāḥ (those) · kanyāḥ (maidens) · bhīṣmaḥ (Bhīṣma) · praharatāṃ (of strikers) · varaḥ (foremost) · āhūya (summoning) · dānam (bestowing) · kanyānām (of maidens) · guṇavadbhyaḥ (to worthy suitors) · smṛtam (is held) · budhaiḥ (by the wise)
+**Word-by-word:** क्षत्रियाणाम् (gen. pl. m. — of the kṣatriyas) · वचः (acc. sg. n. — word) · श्रुत्वा (gerund of √śru — having heard) · भीष्मः (nom. sg. m. — Bhīṣma) · चुक्रोध (perf. 3 sg. of √krudh — became angry) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** Caladaniḥsvana (13) — rolling thunder-voice: the speech that follows is weather, not argument, until its enumeration cools it into law. Ratham āropya (14) — having lifted onto the chariot — the act precedes the justification: deed first, doctrine after.
 
@@ -172,7 +172,7 @@ The enumeration climbs the marriage forms (15–18): decking her according to me
 
 **What happens:** “Decking her according to one’s means and giving wealth as well [is done]; others bestow a maiden in exchange for a pair of cattle.
 
-**Word-by-word:** alaṅkṛtya (decking) · yathāśakti (according to means) · pradāya (giving) · ca (and) · dhanāni (wealth) · api (as well) · prayacchanti (bestow) · apare (others) · kanyām (maiden) · mithunena (for a pair) · gavām (of cattle)
+**Word-by-word:** अलंकृत्य (gerund of alam-√kṛ — having adorned; printed अलङ्गत्य) · यथाशक्ति (indecl. — according to ability) · प्रदाय (gerund of pra-√dā — having given) · च (indecl. — and) · धनानि (acc. pl. n. — wealth) · अपि (indecl. — also) · प्रयच्छन्ति (pres. 3 pl. of pra-√yam — give) · अपरे (nom. pl. m. — others) · कन्याम् (acc. sg. f. — maiden) · मिथुनेन (instr. sg. n. — with a pair) · गवाम् (gen. pl. f. — of cows) · अपि (indecl. — also)
 
 > अलङ्गत्य यथाशक्ति प्रदाय च धनान्यपि। प्रयच्छन्त्यपरे कन्यां मिथुनेन गवामपि ॥ १५ ॥
 
@@ -180,7 +180,7 @@ The enumeration climbs the marriage forms (15–18): decking her according to me
 
 **What happens:** “Some obtain a bride for a stipulated price; others by force; others by mutual consent; some approach a maiden while she is unaware; and others wed a bride who gives herself.
 
-**Word-by-word:** vittena (with wealth) · kathitena (stipulated) · anye (some) · balena (by force) · anye (others) · anumānya (by consent) · ca (and) · pramattām (unaware) · upayanti (approach) · anye (others) · svayam (herself) · anye (others) · ca (and) · vindate (wed a bride who gives herself)
+**Word-by-word:** अलंकृत्य (gerund of alam-√kṛ — having adorned; printed अलङ्गत्य) · यथाशक्ति (indecl. — according to ability) · प्रदाय (gerund of pra-√dā — having given) · च (indecl. — and) · धनानि (acc. pl. n. — wealth) · अपि (indecl. — also) · प्रयच्छन्ति (pres. 3 pl. of pra-√yam — give) · अपरे (nom. pl. m. — others) · कन्याम् (acc. sg. f. — maiden) · मिथुनेन (instr. sg. n. — with a pair) · गवाम् (gen. pl. f. — of cows) · अपि (indecl. — also)
 
 > अलङ्गत्य यथाशक्ति प्रदाय च धनान्यपि। प्रयच्छन्त्यपरे कन्यां मिथुनेन गवामपि ॥ १५ ॥
 
@@ -188,7 +188,7 @@ The enumeration climbs the marriage forms (15–18): decking her according to me
 
 **What happens:** “Still others take a wife by honoring the Vedic sacrificial rite. Know that the eighth form of marriage, esteemed by the wise, is [abduction by valor].
 
-**Word-by-word:** ārṣaṃ (ārṣa rite) · vidhim (rite) · puraskṛtya (honoring) · dārān (wife) · vindanti (take) · ca (and) · apare (others) · aṣṭamaṃ (eighth) · tam (that) · atho (now) · vitta (print; EN: abduction by valor) · vivāham (marriage) · kavibhiḥ (by the wise) · vṛtam (esteemed)
+**Word-by-word:** अलंकृत्य (gerund of alam-√kṛ — having adorned; printed अलङ्गत्य) · यथाशक्ति (indecl. — according to ability) · प्रदाय (gerund of pra-√dā — having given) · च (indecl. — and) · धनानि (acc. pl. n. — wealth) · अपि (indecl. — also) · प्रयच्छन्ति (pres. 3 pl. of pra-√yam — give) · अपरे (nom. pl. m. — others) · कन्याम् (acc. sg. f. — maiden) · मिथुनेन (instr. sg. n. — with a pair) · गवाम् (gen. pl. f. — of cows) · अपि (indecl. — also)
 
 > अलङ्गत्य यथाशक्ति प्रदाय च धनान्यपि। प्रयच्छन्त्यपरे कन्यां मिथुनेन गवामपि ॥ १५ ॥
 
@@ -196,7 +196,7 @@ The enumeration climbs the marriage forms (15–18): decking her according to me
 
 **What happens:** “Kṣatriyas praise and resort to the svayaṃvara; yet expounders of dharma declare that a maiden carried off by overpowering rivals is the highest of all.
 
-**Word-by-word:** svayaṃvaram (svayaṃvara) · tu (yet) · rājanyāḥ (Kṣatriyas) · praśasanti (praise) · upayānti (resort to) · ca (and) · pramathya (carried off by overpowering) · tu (yet) · hatām (carried off) · āhuḥ (declare) · jyāyasīm (highest) · dharmavādinaḥ (expounders of dharma)
+**Word-by-word:** अलंकृत्य (gerund of alam-√kṛ — having adorned; printed अलङ्गत्य) · यथाशक्ति (indecl. — according to ability) · प्रदाय (gerund of pra-√dā — having given) · च (indecl. — and) · धनानि (acc. pl. n. — wealth) · अपि (indecl. — also) · प्रयच्छन्ति (pres. 3 pl. of pra-√yam — give) · अपरे (nom. pl. m. — others) · कन्याम् (acc. sg. f. — maiden) · मिथुनेन (instr. sg. n. — with a pair) · गवाम् (gen. pl. f. — of cows) · अपि (indecl. — also)
 
 **Imagery, sound & craft:** The list's rhythm is accounting: cattle in pairs (15), prices stipulated (16), rites honored (17) — marriage-forms priced like goods until the eighth, which refuses price entirely. Jyāyasī (18, highest) is the superlative the whole enumeration was built to reach.
 
@@ -214,7 +214,7 @@ Therefore (19), O lords of the earth, I seek to carry off these maidens from her
 
 **What happens:** “Therefore, O lords of the earth, I seek to carry off these maidens from here by force. Strive now to the utmost of your strength—for victory or for defeat!
 
-**Word-by-word:** tāḥ (these maidens) · imāḥ (here) · pṛthivīpālāḥ (O lords of the earth) · jihīrṣāmi (I seek to carry off) · balāt (by force) · itaḥ (from here) · te (you) · yatadhvam (strive) · param (utmost) · śaktyā (by strength) · vijayāya (for victory) · itarāya (for defeat) · vā (or)
+**Word-by-word:** ताः (nom. pl. f. — these) · इमाः (nom. pl. f. — these) · पृथिवीपालाः (voc. pl. m. — O earth-guardians) · जिहीर्षामि (desid. 1 sg. of √hṛ — I wish to take) · बलात् (abl. sg. n. — by force) · इतः (indecl. — from here) · ते (nom. pl. m. — they) · यतध्वम् (imper. 2 pl. of √yat — strive) · परम् (indecl. — afterwards) · शक्त्या (instr. sg. f. — with ability) · विजयाय (dat. sg. m. — for victory) · इतराय (dat. sg. m. — for the other) · वा (indecl. — or)
 
 > ता इमाः पृथिवीपाला जिहीर्षामि बलादितः। ते यतध्वं परं शक्त्या विजयायेतराय वा ॥ १९ ॥
 
@@ -222,7 +222,7 @@ Therefore (19), O lords of the earth, I seek to carry off these maidens from her
 
 **What happens:** “Here I stand, O lords of the earth, firmly resolved for battle!”
 
-**Word-by-word:** sthitaḥ (I stand) · aham (I) · pṛthivīpālāḥ (O lords of the earth) · yuddhāya (for battle) · kṛtaniścayaḥ (firmly resolved)
+**Word-by-word:** ताः (acc. pl. f. — these) · इमाः (acc. pl. f. — these) · पृथिवीपालाः (voc. pl. m. — O earth-guardians) · जिहीर्षामि (desid. 1 sg. of √hṛ — I wish to take) · बलात् (abl. sg. n. — by force) · इतः (indecl. — from here) · ते (nom. pl. m. — they) · यतध्वम् (imper. 2 pl. of √yat — strive) · परम् (indecl. — afterwards) · शक्त्या (instr. sg. f. — with ability) · विजयाय (dat. sg. m. — for victory) · इतराय (dat. sg. m. — for the other) · वा (indecl. — or)
 
 **Imagery, sound & craft:** Balāt (by force, 19) and kṛtaniścaya (resolve made, 20) close the doctrine back into posture: the lecture ends as a duel-cartel. Itarāya (the other [outcome], 19) leaves defeat grammatically unnamed — only victory's twin is 'the other,' never 'defeat' itself.
 

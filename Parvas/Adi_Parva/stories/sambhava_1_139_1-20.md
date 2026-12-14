@@ -20,7 +20,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** Vaiśaṃpāyana said: "Duryodhana however, sin-souled, Bhīma into a venomous-serpent pool having-cast, purpose-accomplished himself deems then…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *duryodhanaḥ tu pāpa-ātmā bhīmam āśīviṣa-hṛade* (the sinful-souled Duryodhana, having cast Bhīma into the pool of venomous serpents) · *prakṣipya kṛta-kṛtyaṃ svam ātmānaṃ manyate tadā* (deemed himself to have accomplished his purpose)
+**Word-by-word:** दुर्योधनः (nom. sg. m. — Duryodhana) · तु (indecl. — but) · पापात्मा (nom. sg. m. — sinful-souled) · भीमम् (acc. sg. m. — Bhīma) · आशीविषह्रदे (loc. sg. m. — into the pool of venomous serpents: आशीविष serpent + ह्रद pool; printed आशीविषद्दे) · प्रक्षिप्य (gerund of pra-√kṣip — having cast) · कृतकृत्यम् (acc. sg. m. — having accomplished his aim) · स्वम् (acc. sg. m. — his own) · आत्मानम् (acc. sg. m. — self) · मन्यते (pres. 3 sg. of √man — deems) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** *kṛta-kṛtyam* — purpose accomplished: the murderer checks his work like a craftsman, satisfied.
 
@@ -36,7 +36,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "Night having-dawned and then, he entered the city then, saying: 'Bhīmasena indeed has-gone ahead just of-us…'"
 
-**Word-by-word:** *prabhātāyāṃ rajanyāṃ ca praviveśa puraṃ tataḥ* (when night broke into dawn, he entered the city) · *bruvāṇaḥ bhīmasenaḥ tu yātaḥ hi agrataḥ eva naḥ* (declaring: "Bhīmasena has surely gone on ahead of us!")
+**Word-by-word:** प्रभातायाम् (loc. sg. f. — dawned) · रजन्याम् (loc. sg. f. — night) · च (indecl. — and) · प्रविवेश (perf. 3 sg. of pra-√viś — entered) · पुरम् (acc. sg. n. — city) · ततः (indecl. — then) · ब्रुवाणः (nom. sg. m. pres. ptc. of √brū — declaring) · भीमसेनः (nom. sg. m. — Bhīmasena) · तु (indecl. — indeed) · यातः (nom. sg. m. — gone) · हि (indecl. — indeed) · अग्रतः (indecl. — ahead) · एव (indecl. — indeed) · नः (gen. pl. — of us)
 
 **Imagery, sound & craft:** The false alibi spoken at dawn — gone ahead of us — murderer's cover story delivered to the gate.
 
@@ -52,7 +52,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "Yudhiṣṭhira however, dharma-souled, sin in-himself not-knowing, by-own inference another as good beholds…"
 
-**Word-by-word:** *yudhiṣṭhiraḥ tu dharma-ātmā hi avidat pāpam ātmani* (the righteous-souled Yudhiṣṭhira, knowing no wickedness in himself) · *svena anumānena paraṃ sādhum samanupaśyati* (judged another to be good by the measure of his own nature)
+**Word-by-word:** युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · तु (indecl. — but) · धर्मात्मा (nom. sg. m. — righteous-souled) · हि (indecl. — indeed) · अविदत् (imperf. 3 sg. of √vid — knew; printed ह्मविदन्) · पापम् (acc. sg. n. — evil) · आत्मनि (loc. sg. m. — in himself) · स्वेन (instr. sg. n. — by his own) · अनुमानेन (instr. sg. n. — measure) · परम् (acc. sg. m. — another) · साधुम् (acc. sg. m. — good) · समनुपश्यति (pres. 3 sg. of sam-anu-√paś — judges)
 
 **Imagery, sound & craft:** *svena anumānena* — by his own measure: the innocent mind's projection explained as epistemology.
 
@@ -68,7 +68,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "He having-approached then, Pārtha, mother-to, brother-loving, having-bowed, spoke to-Kuntī: 'Mother, Bhīma here come?'"
 
-**Word-by-word:** *saḥ abhyupetya tadā pārthaḥ mātaraṃ bhrātṛ-vatsalaḥ* (approaching his mother, that brother-loving Pārtha) · *abhivādya abravīt kuntīm amba bhīmaḥ iha āgataḥ* (bowed to Kuntī and asked: "Mother, has Bhīma come here?")
+**Word-by-word:** सः (nom. sg. m. — he) · अभ्युपेत्य (gerund of abhi-upa-√i — having approached) · तदा (indecl. — then) · पार्थः (nom. sg. m. — Pārtha) · मातरम् (acc. sg. f. — mother) · भ्रातृवत्सलः (nom. sg. m. — loving his brothers: भ्रातृ + वत्सल) · अभिवाद्य (gerund of abhi-√vad — having saluted) · अब्रवीत् (imperf. 3 sg. of √brū — said) · कुन्तीम् (acc. sg. f. — to Kuntī) · अम्ब (voc. sg. f. — O mother) · भीमः (nom. sg. m. — Bhīma) · इह (indecl. — here) · आगतः (nom. sg. m. — come)
 
 **Imagery, sound & craft:** Brother-loving (*bhrātṛ-vatsala*) as epithet in the act of asking: affection itself generating the inquiry.
 
@@ -84,7 +84,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'Where gone will-be, Mother? here not I-find him, O auspicious one! Gardens forest and searched on-every-side…'"
 
-**Word-by-word:** *kva gataḥ bhavitā mātar na iha paryāmi taṃ śubhe* (where could he have gone, Mother? I do not see him here, O auspicious one) · *udyānāni vanaṃ ca eva vicitāni samantataḥ* (we have searched the gardens and the forest on every side)
+**Word-by-word:** क्व (indecl. — where) · गतः (nom. sg. m. — gone) · भविता (nom. sg. m. fut. ptc. of √bhū — may be) · मातः (voc. sg. f. — O mother) · न (indecl. — not) · इह (indecl. — here) · पश्यामि (pres. 1 sg. of √paś — I see; printed पर्यामि) · तम् (acc. sg. m. — him) · शुभे (voc. sg. f. — O auspicious one) · उद्यानानि (nom. pl. n. — gardens) · वनम् (nom. sg. n. — forest) · च (indecl. — and) · एव (indecl. — also) · विचितानि (nom. pl. n. — searched; printed विचितानि) · समन्ततः (indecl. — all around)
 
 **Imagery, sound & craft:** The anxious inventory — gardens, forest, every side — search expanding as worry grows.
 
@@ -102,7 +102,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'For-that not and that hero we-saw Vṛkodara; supposing then all: gone before-us just he…'"
 
-**Word-by-word:** *tat-arthaṃ na ca taṃ vīraṃ dṛṣṭavantaḥ vṛkodaram* (searching for him, we did not see that hero Vṛkodara) · *manyamānāḥ tataḥ sarve yātaḥ naḥ pūrvam eva saḥ* (thinking he had gone ahead of us, all of us)
+**Word-by-word:** तदर्थम् (indecl. — for that purpose) · न (indecl. — not) · च (indecl. — and) · तम् (acc. sg. m. — that) · वीरम् (acc. sg. m. — hero) · दृष्टवन्तः (nom. pl. m. — having seen) · वृकोदरम् (acc. sg. m. — Vṛkodara) · मन्यमानाः (nom. pl. m. pres. ptc. of √man — thinking) · ततः (indecl. — then) · सर्वे (nom. pl. m. — all) · यातः (nom. sg. m. — gone) · नः (gen. pl. — of us) · पूर्वम् (indecl. — ahead) · एव (indecl. — indeed) · सः (nom. sg. m. — he)
 
 **Imagery, sound & craft:** The cousins' cover line echoed by the brothers themselves — gone ahead — the lie fitting its channel too well.
 
@@ -118,7 +118,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'Come we-are, O great-fortuned one, troubled by-inner-self; here having-come, where indeed gone? by-thee or sent where indeed?'"
 
-**Word-by-word:** *āgatāḥ sma mahā-bhāge vyākulena antar-ātmanā* (have come back, O noble lady, with deeply troubled hearts) · *iha āgamya kva nu gataḥ tvayā vā preṣitaḥ kva nu* (having come here, where has he gone, or where have you sent him)
+**Word-by-word:** आगताः (nom. pl. m. — returned) · स्म (indecl. — indeed) · महाभागे (voc. sg. f. — O noble lady) · व्याकुलेन (instr. sg. m. — troubled) · अन्तरात्मना (instr. sg. m. — with inner self) · इह (indecl. — here) · आगम्य (gerund of ā-√gam — having come) · क्व (indecl. — where) · नु (indecl. — indeed) · गतः (nom. sg. m. — gone) · त्वया (instr. sg. — by you) · वा (indecl. — or) · प्रेषितः (nom. sg. m. — sent) · क्व (indecl. — where) · नु (indecl. — indeed)
 
 **Imagery, sound & craft:** *vyākulena antar-ātmanā* — heart turned upside-down: the doubled question (where gone? sent where?) mapping a mind in whirls.
 
@@ -134,7 +134,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'Tell mighty-armed Bhīmasena, O glorious one! Not indeed my settles mind that-hero-toward, O fair one…'"
 
-**Word-by-word:** *kathayasva mahā-bāhuṃ bhīmasenaṃ yaśasvini* (tell me of mighty-armed Bhīmasena, O illustrious one) · *na hi me śudhyate bhāvaḥ taṃ vīraṃ prati śobhane* (my heart is not at ease concerning that hero, O fair lady)
+**Word-by-word:** कथयस्व (imper. 2 sg. of caus. √kath — tell) · महाबाहुम् (acc. sg. m. — mighty-armed) · भीमसेनम् (acc. sg. m. — Bhīmasena) · यशस्विनि (voc. sg. f. — O illustrious one) · न (indecl. — not) · हि (indecl. — indeed) · मे (gen. sg. — my) · शुध्यते (pres. pass. 3 sg. of √śudh — is at ease) · भावः (nom. sg. m. — heart) · तम् (acc. sg. m. — that) · वीरम् (acc. sg. m. — hero) · प्रति (indecl. — concerning) · शोभने (voc. sg. f. — O fair lady)
 
 **Imagery, sound & craft:** *na śudhyate bhāvaḥ* — the mind won't clear: anxiety named as unsettledness toward the missing hero.
 
@@ -150,7 +150,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'Since asleep I-deem not Bhīma — slain rather he!' Thus-addressed then Kuntī by-Dharma-king wise…'"
 
-**Word-by-word:** *yataḥ prasuptaṃ manye ahaṃ bhīmam na iti hataḥ tu saḥ* (for I cannot believe Bhīma is merely asleep—rather, he has been slain) · *iti uktā ca tataḥ kuntī dharma-rājena dhīmatā* (thus addressed by the wise King of Dharma, Kuntī)
+**Word-by-word:** यतः (indecl. — for) · प्रसुप्तम् (acc. sg. m. — asleep) · मन्ये (pres. 1 sg. of √man — I think) · अहम् (nom. sg. — I) · भीमम् (acc. sg. m. — Bhīma) · न (indecl. — not) · इति (indecl. — thus) · हतः (nom. sg. m. — slain) · तु (indecl. — but) · सः (nom. sg. m. — he) · इति (indecl. — thus) · उक्ता (nom. sg. f. — addressed) · च (indecl. — and) · ततः (indecl. — then) · कुन्ती (nom. sg. f. — Kuntī) · धर्मराजेन (instr. sg. m. — by the King of Dharma) · धीमता (instr. sg. m. — wise)
 
 **Imagery, sound & craft:** Denial in grammar: not asleep — slain: the blunt *hataḥ* lands like the conclusion resisted longest.
 
@@ -166,7 +166,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'Alas!' thus having-cried, agitated, replied to-Yudhiṣṭhira: 'No son, Bhīma I-see-not; not me approached he…'"
 
-**Word-by-word:** *hā hā iti kṛtvā sambhrāntā pratyuvāca yudhiṣṭhiram* (crying "Alas! Alas!" in great agitation, replied to Yudhiṣṭhira) · *na putra bhīmaṃ paśyāmi na mām abhyetya asau iti* (No, my son, I do not see Bhīma; he has not come to me)
+**Word-by-word:** हाहा (indecl. — alas alas) · इति (indecl. — thus) · कृत्वा (gerund of √kṛ — having made) · संभ्रान्ता (nom. sg. f. — agitated) · प्रत्युवाच (perf. 3 sg. of prati-√vac — replied; printed प्रत्पुवाच) · युधिष्ठिरम् (acc. sg. m. — to Yudhiṣṭhira) · न (indecl. — not) · पुत्र (voc. sg. m. — O son) · भीमम् (acc. sg. m. — Bhīma) · पश्यामि (pres. 1 sg. of √paś — I see; printed पद्यामि) · न (indecl. — not) · माम् (acc. sg. — to me) · अभ्येत्य (gerund of abhi-√i — having come) · असौ (nom. sg. m. — he) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** The cry precedes the answer: *hā hā* — grief outrunning syntax, the mother agitated before she can inform.
 
@@ -184,7 +184,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'Swiftly search-effort make with-his younger-brothers!' Swiftly gone-to city-garden, searched the Pāṇḍavas…'"
 
-**Word-by-word:** *śīghram anveṣaṇe yatnaṃ kuru tasya anujaiḥ saha* (make swift effort to search for him with his younger brothers) · *drutaṃ gatvā purōdyānaṃ vicinvanti sma pāṇḍavāḥ* (hurrying to the royal pleasure-garden, the Pāṇḍavas searched everywhere)
+**Word-by-word:** शीघ्रम् (indecl. — swiftly) · अन्वेषणे (loc. sg. n. — in searching) · यत्नम् (acc. sg. m. — effort) · कुरु (imper. 2 sg. of √kṛ — make) · तस्य (gen. sg. m. — for him) · अनुजैः (instr. pl. m. — with younger brothers) · सह (indecl. — together) · द्रुतम् (indecl. — quickly) · गत्वा (gerund of √gam — having gone) · पुरोद्यानम् (acc. sg. n. — city pleasure-garden) · विचिन्वन्ति (pres. 3 pl. of vi-√ci — search) · स्म (indecl. — indeed) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** The mother's imperative launches the search party: swift effort ordered, the pleasure-garden become crime scene.
 
@@ -200,7 +200,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'Bhīma! Bhīma!' thus with-voice Pāṇḍavas raised; searching then they all not saw brother…"
 
-**Word-by-word:** *bhīma bhīma iti te vācā pāṇḍavāḥ samudairayan* (crying aloud "Bhīma! Bhīma!") · *vicinvantaḥ atha te sarve na sma paśyanti bhrātaram* (searching about, yet nowhere did they behold their brother)
+**Word-by-word:** भीम (voc. sg. m. — O Bhīma) · भीम (voc. sg. m. — O Bhīma) · इति (indecl. — thus) · ते (nom. pl. m. — they) · वाचा (instr. sg. f. — with voice) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · समुदैरयन् (imperf. 3 pl. of sam-ud-√īr — cried out) · विचिन्वन्तः (nom. pl. m. pres. ptc. of vi-√ci — searching) · अथ (indecl. — then) · ते (nom. pl. m. — they) · सर्वे (nom. pl. m. — all) · न (indecl. — not) · स्म (indecl. — indeed) · पश्यन्ति (pres. 3 pl. of √paś — see) · भ्रातरम् (acc. sg. m. — brother)
 
 **Imagery, sound & craft:** The doubled name as shout: *bhīma-bhīma* — searching by voice when eyes fail.
 
@@ -216,7 +216,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "Come-again to-own-home, this spoke to-Pṛthā then: 'Not seen mighty-armed Mother Bhīma forest-in searched…'"
 
-**Word-by-word:** *āgatāḥ sva-gṛhaṃ bhūyaḥ idam ūcuḥ pṛthāṃ tadā* (returning again to their own abode, they spoke thus to Pṛthā) · *na dṛśyate mahā-bāhuḥ amba bhīmaḥ vane citaḥ* (O Mother, mighty-armed Bhīma is not seen though the forest was searched)
+**Word-by-word:** आगताः (nom. pl. m. — returned) · स्वगृहम् (acc. sg. n. — to their own home) · भूयः (indecl. — again) · इदम् (acc. sg. n. — this) · ऊचुः (perf. 3 pl. of √vac — spoke) · पृथाम् (acc. sg. f. — to Pṛthā) · तदा (indecl. — then) · न (indecl. — not) · दृश्यते (pres. pass. 3 sg. of √dṛś — is seen) · महाबाहुः (nom. sg. m. — mighty-armed) · अम्ब (voc. sg. f. — O mother) · भीमः (nom. sg. m. — Bhīma) · वने (loc. sg. n. — in the forest) · विचितः (nom. sg. m. — searched; printed चितः)
 
 **Imagery, sound & craft:** The report sentence beginning with absence: not seen — the search's verdict in its first words.
 
@@ -232,7 +232,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "(continuation) 'And searched all indeed gardens and rivers likewise…'"
 
-**Word-by-word:** *vicitāni ca sarvāṇi hi udyānāni nadīḥ tathā* (and all the pleasure-gardens and rivers have been searched through)
+**Word-by-word:** विचितानि (nom. pl. n. — searched) · च (indecl. — and) · सर्वाणि (nom. pl. n. — all) · हि (indecl. — indeed) · उद्यानानि (nom. pl. n. — gardens) · नदीः (acc. pl. f. — rivers) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The half-verse completing the report: gardens and rivers exhausted — the whole landscape exonerated of hiding him.
 
@@ -248,7 +248,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** Vaiśaṃpāyana said: "Then Vidura having-summoned, Kuntī she, to-own residence…"
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśaṃpāyana said) · *tataḥ viduram ānāyya kuntī sā svaṃ niveśanam* (thereupon Kuntī summoned Vidura to her own residence)
+**Word-by-word:** ततः (indecl. — then) · विदुरम् (acc. sg. m. — Vidura) · आनाय्य (gerund of caus. ā-√nī — having summoned) · कुन्ती (nom. sg. f. — Kuntī) · सा (nom. sg. f. — she) · स्वम् (acc. sg. n. — her own) · निवेशनम् (acc. sg. n. — residence)
 
 **Imagery, sound & craft:** Summoning the counselor into her own house: private dread seeking official wisdom indoors.
 
@@ -266,7 +266,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "(continuation) 'She-said: O Kṣattṛ, mighty-armed Bhīmasena not seen…'"
 
-**Word-by-word:** *uvāca balavān kṣattaḥ bhīmasenaḥ na dṛśyate* (and said: "O Kṣattṛ, mighty Bhīmasena is not to be seen")
+**Word-by-word:** उवाच (perf. 3 sg. of √vac — said) · बलवान् (nom. sg. m. — mighty) · क्षत्तः (voc. sg. m. — O Kṣattṛ) · भीमसेनः (nom. sg. m. — Bhīmasena) · न (indecl. — not) · दृश्यते (pres. pass. 3 sg. of √dṛś — is seen)
 
 **Imagery, sound & craft:** The half-verse launching her speech: the missing name stated to the one man who records such things.
 
@@ -282,7 +282,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'From-garden came-out all brothers brothers-with together; there one however mighty-armed Bhīma not approaches me here…'"
 
-**Word-by-word:** *udyānāt niragatāḥ sarve bhrātaraḥ bhrātṛbhiḥ saha* (all the brothers returned from the pleasure-garden together with their cousins) · *tatra ekaḥ tu mahā-bāhuḥ bhīmaḥ na abhyeti mām iha* (yet mighty-armed Bhīma alone has not come back to me here)
+**Word-by-word:** उद्यानात् (abl. sg. n. — from the garden) · निरगताः (nom. pl. m. — went out) · सर्वे (nom. pl. m. — all) · भ्रातरः (nom. pl. m. — brothers) · भ्रातृभिः (instr. pl. m. — with brothers) · सह (indecl. — together) · तत्र (indecl. — there) · एकः (nom. sg. m. — one) · तु (indecl. — but) · महाबाहुः (nom. sg. m. — mighty-armed) · भीमः (nom. sg. m. — Bhīma) · न (indecl. — not) · अभ्येति (pres. 3 sg. of abhi-√i — comes back) · माम् (acc. sg. — to me) · इह (indecl. — here)
 
 **Imagery, sound & craft:** The survivor's arithmetic: all returned, one missing — *tatraikaḥ* (there, one alone) isolates the absence.
 
@@ -298,7 +298,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'And not pleases eyes ever Duryodhana's he; cruel that wicked-minded petty kingdom-greedy shameless…'"
 
-**Word-by-word:** *na ca prīṇayate cakṣuḥ sadā duryodhanasya saḥ* (never does he please Duryodhana's eyes) · *krūraḥ asau durmatiḥ kṣudraḥ rājya-lubdhaḥ anapatrapaḥ* (that fellow is cruel, wicked-minded, petty, greedy for the kingdom, and shameless)
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · प्रीणयते (pres. 3 sg. of caus. √prī — pleases) · चक्षुः (acc. sg. n. — eye) · सदा (indecl. — ever) · दुर्योधनस्य (gen. sg. m. — of Duryodhana) · सः (nom. sg. m. — he) · क्रूरः (nom. sg. m. — cruel; printed क्ररः) · असौ (nom. sg. m. — that fellow) · दुर्मतिः (nom. sg. m. — wicked-minded) · क्षुद्रः (nom. sg. m. — petty) · राज्यलुब्धः (nom. sg. m. — greedy for the kingdom) · अनपत्रपः (nom. sg. m. — shameless)
 
 **Imagery, sound & craft:** The epithet-stack — cruel, wicked-minded, petty, kingdom-greedy, shameless — Kuntī's indictment cadence.
 
@@ -314,7 +314,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** "'Might-slain even that hero wrath-born Suyodhana; therefore my distraught mind, heart burns as-if…'"
 
-**Word-by-word:** *nihanyāt api taṃ vīraṃ jāta-manyuḥ suyodhanaḥ* (filled with wrath, Suyodhana might even slay that hero) · *tena me vyākulaṃ cittaṃ hṛdayaṃ dahyati iva ca* (therefore my mind is distraught and my heart burns as if on fire)
+**Word-by-word:** निहन्यात् (opt. 3 sg. of ni-√han — might slay) · अपि (indecl. — even) · तम् (acc. sg. m. — that) · वीरम् (acc. sg. m. — hero) · जातमन्युः (nom. sg. m. — filled with wrath: जात + मन्यु) · सुयोधनः (nom. sg. m. — Suyodhana) · तेन (instr. sg. n. — therefore) · मे (gen. sg. — my) · व्याकुलम् (nom. sg. n. — distraught) · चित्तम् (nom. sg. n. — mind) · हृदयम् (nom. sg. n. — heart; printed हदयं) · दह्यति (pres. pass. 3 sg. of √dah — burns) · इव (indecl. — as if) · च (indecl. — and)
 
 **Imagery, sound & craft:** The burning heart (*hṛdayaṃ dahyati iva*) as evidence: maternal dread presenting itself as knowledge.
 
@@ -330,7 +330,7 @@ BORI CE apparatus: KM ch. 139; verses 3 and 15 marked [Kumbhakonam Vulgate only]
 
 **What happens:** Vidura said: "'Not thus speak, O auspicious one; remainder-guarding do! Repelled indeed wicked-soul remainder-on too would-strike thine…'"
 
-**Word-by-word:** *viduraḥ uvāca* (Vidura said) · *mā evaṃ vadasva kalyāṇi śeṣa-saṃrakṣaṇaṃ kuru* (speak not thus, O auspicious one; guard the remaining sons) · *pratyādiṣṭaḥ hi duṣṭa-ātmā śeṣe api praharet tava* (for if confronted, that wicked soul would strike at your remaining children as well)
+**Word-by-word:** मा (indecl. — do not) · एवम् (indecl. — thus; printed मैवं) · वदस्व (imper. 2 sg. of √vad — speak) · कल्याणि (voc. sg. f. — O auspicious one) · शेषसंरक्षणम् (acc. sg. n. — guarding the remainder: शेष + संरक्षण) · कुरु (imper. 2 sg. of √kṛ — make) · प्रत्यादिष्टः (nom. sg. m. — confronted) · हि (indecl. — indeed) · दुष्टात्मा (nom. sg. m. — wicked soul; printed दुष्टा्मा) · शेषे (loc. sg. n. — in the remainder) · अपि (indecl. — even) · प्रहरेत् (opt. 3 sg. of pra-√hṛ — might strike) · तव (gen. sg. — your)
 
 **Imagery, sound & craft:** The counselor's restraint: do not speak thus — accusation itself endangering the surviving sons.
 

@@ -20,7 +20,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** Janamejaya said: "O Blessed One, in full detail here the birth and deeds of the great-souled Bharata, desiring to hear — that deign to narrate to me."
 
-**Word-by-word:** *bhagavan vistareṇa iha bharatasya mahātmanaḥ* (O Blessed One, in full detail here of the great-souled Bharata) · *janma karma ca suśruṣoḥ tat me śaṃsitum arhasi* (birth and deeds, of one desiring to hear — that deign to narrate to me).
+**Word-by-word:** भगवन् (voc. sg. m. — O blessed one) · विस्तरेण (instr. sg. m. — in detail) · इह (indecl. — here) · भरतस्य (gen. sg. m. — of Bharata) · महात्मनः (gen. sg. m. — great-souled) · जन्म (nom. sg. n. — birth) · कर्म (nom. sg. n. — deeds) · च (indecl. — and) · सुश्रूषोः (gen. sg. m. — of the eager listener; printed सुश्रूषोस्) · तत् (acc. sg. n. — that) · मे (gen. sg. — to me) · शंसितुम् (inf. of √śaṃs — to tell) · अर्हसि (pres. 2 sg. of √arh — you ought)
 
 **Imagery, sound & craft:** *Vistareṇa* — in full detail: the request asks for genealogy unabridged, which the following chapters will supply.
 
@@ -34,7 +34,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** Vaiśampāyana said: "A perpetuator of the Paurava lineage, named Duṣyanta, mighty, O best of Bharatas, protector of the earth bounded at its four ends."
 
-**Word-by-word:** *pauravāṇāṃ vaṃśa-karaḥ duṣyantaḥ nāma vīryavān* (a perpetuator of the Paurava lineage, named Duṣyanta, mighty) · *pṛthivyāḥ caturantāyāḥ goptā bharata-sattama* (protector of the earth bounded at its four ends, O best of Bharatas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Caturantāyāḥ* — four-ended earth: sovereignty measured to the oceans' edge.
 
@@ -48,7 +48,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** The lord of men who enjoyed the whole fourfold expanse of the earth, and the sea-bordered lands too — victorious in battle.
 
-**Word-by-word:** *caturbhāgaṃ bhuvaḥ kṛttsnaṃ yaḥ bhuṅkte manujeśvaraḥ* (the lord of men who enjoyed the entire fourfold expanse of the earth) · *samudra-āvaraṇān ca api deśān saḥ samitiṃ-jayaḥ* (and the sea-bordered lands too, that victorious-in-battle [king]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Samudra-āvaraṇān* — sea-encompassed lands: the map is drawn by water, not by roads.
 
@@ -62,7 +62,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** That crusher of foes enjoyed all [lands] extending to the Mleccha frontier, bounded by gem-bearing oceans and thronged by the four orders of people.
 
-**Word-by-word:** *āpṭecchā-avadikān sarvān saḥ bhuṅkte ripu-mardanaḥ* (all extending to the Mleccha frontier that crusher of foes enjoyed) · *ratnākara-samudra-antān ca āturvarṇa-pya-jana-āvṛtān* (bounded by gem-bearing oceans and thronged by people of the four orders).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mleccha* frontier to gem-ocean: the realm is defined by its margins — barbarian march and jewel sea.
 
@@ -78,7 +78,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** No causer of varṇa-admixture, no labourer made to toil at plough and mine, no evildoer at all was there while that king ruled.
 
-**Word-by-word:** *na varṇa-saṅkara-karaḥ na kṛṣya-ākara-kṛñ-janaḥ* (no causer of varṇa-admixture, no person made to toil at plough and mine) · *na pāpa-kṛt kaścit āsīt tasmin rājani śāsati* (no evildoer at all was there while that king ruled).
+**Word-by-word:** न (indecl. — not) · वर्णसङ्करकरः (nom. sg. m. — causing caste mixture: वर्ण + सङ्कर + कर) · न (indecl. — not) · कृष्याकरकृत् (nom. sg. m. — doing agriculture and mining: कृषि + आकर + कृत्; printed कृष्याकरकृञ्) · जनः (nom. sg. m. — person) · न (indecl. — not) · पापकृत् (nom. sg. m. — evildoer) · कश्चित् (nom. sg. m. — any) · आसीत् (imperf. 3 sg. of √as — was) · तस्मिन् (loc. sg. m. — in that) · राजनि (loc. sg. m. — king) · शासति (loc. sg. m. pres. ptc. of √śās — ruling)
 
 **Imagery, sound & craft:** Three *na*s strike three social pathologies at once: disorder, forced labour, wrongdoing.
 
@@ -92,7 +92,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** Devoted to delight in dharma, serving [it], men attained dharma and wealth then, O tiger among men, while that lord of the country ruled.
 
-**Word-by-word:** *dharmeṇa ratiṃ sevamānāḥ dharma-arthau abhipedire* (serving delight in dharma, men attained dharma and wealth) · *tadā narāḥ nara-vyāghra tasmin janapadeśvare* (then, O tiger among men, while that lord of the country ruled).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dharma-arthau* — the twin attainments named as a pair: righteousness and prosperity arrive together or not at all.
 
@@ -106,7 +106,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** There was no fear of thieves, dear one, no fear of hunger even by an atom, nor was there fear of disease either, while that lord of the country ruled.
 
-**Word-by-word:** *na āsīt cora-bhayaṃ tāta na kṣudhā-bhayam aṇu api* (there was no fear of thieves, dear one, no fear of hunger even by an atom) · *na āsīt vyādhi-bhayaṃ ca api tasmin janapadeśvare* (nor was there fear of disease either, while that lord of the country ruled).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Aṇv api* — even by an atom: the smallest possible measure of dread, used to deny it.
 
@@ -120,7 +120,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** The orders delighted in their own dharma, without longing for fate-bound [or other] rites; relying on that protector of the earth, they dwelt free from fear from any quarter.
 
-**Word-by-word:** *sva-dharmeṇa remire varṇāḥ daive karmaṇi niḥ-spṛhāḥ* (the orders delighted in their own dharma, without longing for fate-bound rites) · *tam āśritya mahī-pālam āsan ca eva a-kutaḥ-bhayāḥ* (relying on that protector of the earth, they dwelt free from fear from any quarter).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Akutaḥ-bhayāḥ* — fearless from every side: the compound spatialises safety in all directions.
 
@@ -136,7 +136,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** Parjanya rained in season, and the crops were sap-rich; and the earth, rich in every gem, was likewise full of cattle.
 
-**Word-by-word:** *kāla-varṣī ca parjanyaḥ sasyāni rasa-vanti ca* (Parjanya rained in season, and the crops were sap-rich) · *sarva-ratna-samṛddhā ca mahī paśumatī tathā* (and the earth, rich in every gem, was likewise full of cattle).
+**Word-by-word:** कालवर्षी (nom. sg. m. — raining in season: काल + वर्षिन्) · च (indecl. — and) · पर्जन्यः (nom. sg. m. — rain-cloud) · सस्यानि (nom. pl. n. — crops) · रसवन्ति (nom. pl. n. — juicy) · च (indecl. — and) · सर्वरत्नसमृद्धा (nom. sg. f. — rich in all jewels: सर्व + रत्न + समृद्ध; printed सर्वरत्रसमृद्द्धा) · च (indecl. — and) · मही (nom. sg. f. — earth) · पशुमती (nom. sg. f. — abounding in cattle) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** *Kālavarṣī* — season-raining cloud: timeliness itself personified as weather.
 
@@ -150,7 +150,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** Devoted to their own duties were the Brahmins; no untruth is found among them. And he, of wondrous mighty prowess, a youth with thunderbolt-compact frame —
 
-**Word-by-word:** *sva-karma-niratāḥ viprāḥ na anṛtaṃ teṣu vidyate* (devoted to their own duties were the Brahmins; no untruth is found among them) · *saḥ ca adbhuta-mahā-vīryaḥ vajra-saṃhananaḥ yuvā* (and he, of wondrous mighty prowess, a youth with thunderbolt-compact frame).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vajra-saṃhanana* — thunderbolt-built: the king's body imagined as Indra's weapon made flesh.
 
@@ -164,7 +164,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** Having lifted Mandara with his two arms, he could bear [it] with its groves and forests; in fourfold-path mace-combat and in all weapons —
 
-**Word-by-word:** *udyamya mandaraṃ dorabhyāṃ vahet sa-vana-kānanam* (having lifted Mandara with his two arms, he could bear it with its groves and forests) · *catuṣ-patha-gadā-yuddhe sarva-praharaṇeṣu ca* (in fourfold-path mace-combat and in all weapons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Mandara, the churn-mountain of the gods, carried like a bundle: strength stated as cosmology toyed with.
 
@@ -180,7 +180,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** On elephant-back and on horseback he was thoroughly accomplished; in strength he was equal to Viṣṇu, in splendour like the Sun.
 
-**Word-by-word:** *nāga-pṛṣṭhe aśva-pṛṣṭhe ca babhūva pariniṣṭhitaḥ* (on elephant-back and on horseback he was thoroughly accomplished) · *bale viṣṇu-samaḥ ca āsīt tejasā bhāskara-upamaḥ* (in strength equal to Viṣṇu, in fiery splendour like the Sun).
+**Word-by-word:** नागपृष्ठे (loc. sg. m. — on an elephant's back: नाग + पृष्ठ) · अश्वपृष्ठे (loc. sg. m. — on a horse's back: अश्व + पृष्ठ) · च (indecl. — and) · बभूव (perf. 3 sg. of √bhū — was) · परिनिष्ठितः (nom. sg. m. — fully established) · बले (loc. sg. n. — in strength) · विष्णुसमः (nom. sg. m. — equal to Viṣṇu) · च (indecl. — and) · आसीत् (imperf. 3 sg. — was) · तेजसा (instr. sg. n. — in radiance) · भास्करोपमः (nom. sg. m. — like the sun: भास्कर + उपम)
 
 **Imagery, sound & craft:** Two mounts, two gods: mastery below, divinity above, in parallel measures.
 
@@ -194,7 +194,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** In unshakability, like the ocean; in forbearance, like the earth. Esteemed was that protector of the earth, having contented city and countryside.
 
-**Word-by-word:** *akṣobhyatve arṇava-samaḥ sahiṣṇutve dharā-samaḥ* (in unshakability like the ocean, in forbearance like the earth) · *saṃmataḥ saḥ mahī-pālaḥ prasanna-pura-rāṣṭravān* (esteemed was that protector of the earth, having contented city and countryside).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Ocean for stillness, earth for patience: the two great inert powers lent to a king.
 
@@ -208,7 +208,7 @@ Janamejaya asks Vaiśampāyana to narrate in full detail the birth and deeds of 
 
 **What happens:** Evermore, by dispositions devoted to dharma, he governed the joyous people.
 
-**Word-by-word:** *bhūyaḥ dharma-paraiḥ bhāvaiḥ muditaṃ janam ādiśat* (evermore, by dispositions devoted to dharma, he governed the joyous people).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The single half-line closes the catalogue like a seal: *dharma-paraiḥ bhāvaiḥ*, dispositions intent on dharma.
 

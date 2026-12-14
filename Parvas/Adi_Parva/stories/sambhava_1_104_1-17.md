@@ -20,7 +20,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Chapter synopsis: the marriage of Gaṅgā and Śantanu, preceded by a binding agreement.
 
-**Word-by-word:** *samaya-bandha-pūrvakam* (preceded by a binding agreement) · *gaṅgā-śantanuvoḥ* (of Gaṅgā and Śantanu) · *vivāhaḥ* (the marriage)
+**Word-by-word:** समयबन्धपूर्वकम् (nom. sg. n. — preceded by a binding agreement: समय agreement + बन्ध binding + पूर्वक preceded) · गङ्गाशान्तन्वोः (gen. dual — of Gaṅgā and Śantanu) · विवाहः (nom. sg. m. — marriage)
 
 **Imagery, sound & craft:** The chapter title stands in the verse-slot: a contract heading before any speech — the marriage is negotiated before it is narrated.
 
@@ -36,7 +36,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Hearing the king's smiling, soft, charming words, the illustrious lady draws near for Śantanu's welfare.
 
-**Word-by-word:** *etat śrutvā vacaḥ rājñaḥ* (having heard these words of the king) · *sa-smitaṃ mṛdu valgu ca* (smiling, soft, and charming) · *yaśasvinī ca sā agacchat* (and that illustrious lady drew near) · *śantanoḥ bhūtaye tadā* (then, for Śantanu's welfare)
+**Word-by-word:** एतत् (acc. sg. n. of एतत् — this) · श्रुत्वा (gerund of √श्रु — having heard) · वचः (acc. sg. n. — word) · राज्ञः (gen. sg. m. — of the king) · सस्मितम् (acc. sg. n. — with a smile: स with + स्मित smile) · मृदु (indecl. — soft) · वल्गु (indecl. — charming) · च (indecl. — and) · यशस्विनी (nom. sg. f. — illustrious) · च (indecl. — and) · सा (nom. sg. f. of तद् — she) · अगच्छत् (imperfect 3 sg. of √गम् — drew near) · शन्तनोः (gen. sg. m. — of Śantanu) · भूतये (dat. sg. f. — for welfare) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Three adjectives for one royal utterance — smiling, soft, charming (*sa-smitam mṛdu valgu*) — the king's wooing words arrive as music.
 
@@ -52,7 +52,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Seeing the foremost king wandering on the riverbank, the blameless lady recalls her pact with the Vasus and approaches.
 
-**Word-by-word:** *sā tu dṛṣṭvā nṛpa-śreṣṭham* (she beholding the foremost of kings) · *carantaṃ tīram āśritam* (wandering, resorting to the bank) · *vasūnāṃ samayaṃ smṛtvā* (remembering the pact with the Vasus) · *adhā abhyagacchat aninditā* (then approached, the blameless one)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तु (indecl. — but) · दृष्ट्वा (printed दृष्ट्टा; gerund of √दृश् — having seen) · नृपश्रेष्ठम् (acc. sg. m. — foremost of kings: नृप king + श्रेष्ठ best) · चरन्तम् (acc. sg. m. pres. ppl. of √चर् — wandering) · तीरम् (acc. sg. n. — bank) · आश्रितम् (pp. acc. sg. m. of आ + √श्रि — resorting) · वसूनाम् (gen. pl. m. — of the Vasus) · समयम् (acc. sg. m. — pact) · स्मृत्वा (gerund of √स्मृ — having remembered) · अथ (printed अधा; indecl. — then) · अभ्यगच्छत् (imperfect 3 sg. of अभि + √गम् — approached) · अनिन्दिता (nom. sg. f. — blameless)
 
 **Imagery, sound & craft:** *aninditā*, "blameless," sits like a seal on the act of approaching — the text acquits her before she moves.
 
@@ -68,7 +68,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Desiring progeny, she draws near to Prince Śantanu, recalling Pratīpa's own words.
 
-**Word-by-word:** *prajā-arthinī* (desiring progeny) · *rāja-putraṃ śantanuṃ pṛthivī-patim* (Prince Śantanu, lord of the earth) · *pratīpa-vacanaṃ ca api* (and the words of Pratīpa himself) · *saṃsmṛtya eva svayam nṛpam* (having recalled, [approaching] the king himself)
+**Word-by-word:** प्रजार्थिनी (nom. sg. f. — desiring progeny: प्रजा progeny + अर्थिन् desiring) · राजपुत्रम् (acc. sg. m. — prince: राजन् king + पुत्र son) · शान्तनुम् (acc. sg. m. — Śantanu) · पृथिवीपतिम् (acc. sg. m. — lord of the earth: पृथिवी earth + पति lord) · प्रतीपवचनम् (acc. sg. n. — the words of Pratīpa: प्रतीप + वचन) · च (indecl. — and) · अपि (indecl. — too) · संस्मृत्य (gerund of सम् + √स्मृ — having recalled) · एव (indecl. — indeed) · स्वयम् (indecl. — herself) · नृपम् (acc. sg. m. — king)
 
 **Imagery, sound & craft:** Two memories steer one approach — the Vasus' pact and Pratīpa's word: the dead father's speech still directing the son's bride.
 
@@ -84,7 +84,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Thinking "Now is the appointed time," driven by the Vasus' curse, she addresses the king heart-gladdeningly.
 
-**Word-by-word:** *kālaḥ ayam iti matvā sā* (thinking "this is the time," she) · *vasūnāṃ śāpa-coditā* (impelled by the curse upon the Vasus) · *uvāca ca eva rājñaḥ sā* (and she spoke to the king) · *hlādayantī manaḥ girā* (gladdening [his] mind with speech)
+**Word-by-word:** कालः (nom. sg. m. — time) · अयम् (nom. sg. m. of इदम् — this) · इति (indecl. — thus) · मत्वा (gerund of √मन् — having thought) · सा (nom. sg. f. of तद् — she) · वसूनाम् (gen. pl. m. — of the Vasus) · शापचोदिता (nom. sg. f. — impelled by the curse: शाप curse + चोदित impelled) · उवाच (perf. 3 sg. of √वच् — spoke) · च (indecl. — and) · एव (indecl. — indeed) · राज्ञः (gen. sg. m. — to the king) · सा (nom. sg. f. of तद् — she) · ह्लादयन्ती (printed ह्ादयन्ती; nom. sg. f. pres. ppl. causative of √ह्लाद् — gladdening) · मनः (acc. sg. n. — mind) · गिरा (instr. sg. f. — with speech)
 
 **Imagery, sound & craft:** *śāpa-coditā* — "curse-driven": the goddess moves like a struck bell, her wooing speech set ringing by another's malediction.
 
@@ -102,7 +102,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Gaṅgā: "I shall be your obedient chief queen; but neither you nor any other must ever seek to know who I am."
 
-**Word-by-word:** *bhaviṣyāmi mahī-pāla* (I shall become, O earth-protector) · *mahiṣī te vaśa-anugā* (your obedient chief queen) · *na tu tvaṃ vā dvitīyaḥ vā* (but neither you nor a second) · *jñātum icchet kathaṃcana* (must ever seek to know [me])
+**Word-by-word:** भविष्यामि (fut. 1 sg. of √भू — I shall become) · महीपाल (voc. sg. m. — O earth-protector: मही earth + पाल protector) · महिषी (nom. sg. f. — chief queen) · ते (gen. sg. of त्वद् — your) · वशानुगा (nom. sg. f. — obedient: वश sway + अनुगा following) · न (indecl. — not) · तु (indecl. — but) · त्वम् (nom. sg. of त्वद् — you) · वा (indecl. — or) · द्वितीयः (nom. sg. m. — a second) · वा (indecl. — or) · ज्ञातुम् (inf. of √ज्ञा — to know) · इच्छेत् (opt. 3 sg. of √इष् — should seek) · कथंचन (indecl. — in any way)
 
 **Imagery, sound & craft:** *dvitiīyaḥ vā* — "or any second": the prohibition extends beyond the husband to every witness; secrecy is absolute, not marital.
 
@@ -118,7 +118,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** "Whatever I do, fair or foul, I must never be stopped, nor addressed harshly."
 
-**Word-by-word:** *yat tu kuryām ahaṃ rājan* (whatever I may do, O King) · *śubhaṃ vā yadi vā aśubham* (auspicious or inauspicious) · *na tat dhārayitavyā asmi* (I must not be restrained from it) · *na vaktavyā tathā apriyam* (nor spoken to unpleasantly)
+**Word-by-word:** यत् (acc. sg. n. of यद् — whatever) · तु (indecl. — but) · कुर्याम् (opt. 1 sg. of √कृ — I may do) · अहम् (nom. sg. of अस्मद् — I) · राजन् (printed राजज्; voc. sg. m. — O king) · शुभम् (acc. sg. n. — auspicious) · वा (indecl. — or) · यदि (indecl. — if) · वा (indecl. — or) · अशुभम् (acc. sg. n. — inauspicious) · न (indecl. — not) · तत् (abl. sg. n. of तद् — from that) · धारयितव्या (gerundive nom. sg. f. of √धृ causative — to be restrained) · अस्मि (pres. 1 sg. of √अस् — I am) · न (indecl. — nor) · वक्तव्या (gerundive nom. sg. f. of √वच् — to be spoken to) · तथा (indecl. — so) · अप्रियम् (acc. sg. n. — unpleasantly)
 
 **Imagery, sound & craft:** The double passive prohibition (*na dhārayitavyā… na vaktavyā*) fences her actions and his speech alike — two locks on one gate.
 
@@ -134,7 +134,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** "While you act thus I shall dwell with you; restrained or spoken to unkindly, I shall abandon you without doubt."
 
-**Word-by-word:** *evaṃ hi vartamāne* (so long as [you conduct yourself] thus) · *ahaṃ tvayi vatsyāmi pārthiva* (I shall dwell with you, O lord) · *vāritā vipriyaṃ ca uktā* (restrained and spoken to unkindly) · *tyajeyaṃ tvām asaṃśayam* (I shall abandon you without doubt)
+**Word-by-word:** एवम् (indecl. — thus) · हि (indecl. — indeed) · वर्तमाने (loc. sg. n. pres. mid. ppl. of √वृत् — while [you] conduct yourself) · अहम् (nom. sg. of अस्मद् — I) · त्वयि (loc. sg. of त्वद् — with you) · वत्स्यामि (fut. 1 sg. of √वस् — I shall dwell) · पार्थिव (voc. sg. m. — O lord of the earth) · वारिता (pp. nom. sg. f. of √वृ causative — restrained) · विप्रियम् (acc. sg. n. — unkindly) · च (indecl. — and) · उक्ता (pp. nom. sg. f. of √वच् — spoken to) · त्यजेयम् (opt. 1 sg. of √त्यज् — I should abandon) · त्वाम् (acc. sg. of त्वद् — you) · असंशयम् (indecl. — without doubt)
 
 **Imagery, sound & craft:** *asaṃśayam* — "without doubt": the threat is the verse's last word, sealed like a clause's full stop.
 
@@ -150,7 +150,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** "This is my stipulation, O King; take me as you desire. I was already bespoken by your father — be my husband, lord!"
 
-**Word-by-word:** *eṣa me samayaḥ rājan* (this is my stipulation, O King) · *maja māṃ tvaṃ yathā-īpsitam* (accept me as you desire) · *anunītā asmi te pitrā* (I was bespoken/wooed-on-behalf by your father) · *bhartā me tvaṃ bhava prabho* (be my husband, O lord)
+**Word-by-word:** एषः (nom. sg. m. of एतत् — this) · मे (gen. sg. of अस्मद् — my) · समयः (nom. sg. m. — stipulation) · राजन् (voc. sg. m. — O king) · भज (printed मज; imper. 2 sg. of √भज् — accept) · माम् (acc. sg. of अस्मद् — me) · त्वम् (nom. sg. of त्वद् — you) · यथेप्सितम् (printed यर्थेप्सितम्; indecl. — as desired: यथा as + ईप्सित desired) · अनुनीता (pp. nom. sg. f. of अनु + √नी — bespoken) · अस्मि (pres. 1 sg. of √अस् — I am) · ते (gen. sg. of त्वद् — your) · पित्रा (instr. sg. m. — by the father) · भर्ता (nom. sg. m. — husband) · मे (gen. sg. of अस्मद् — my) · त्वम् (nom. sg. of त्वद् — you) · भव (imper. 2 sg. of √भू — become) · प्रभो (voc. sg. m. — O lord)
 
 **Imagery, sound & craft:** *eṣa me samayaḥ* — "this is my samaya": the legal word lands like a seal-stamp; the dead father's *anunītā* (solicited-for) gives the bride's consent a pedigree.
 
@@ -168,7 +168,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Answered "So be it," she feels matchless joy at obtaining that foremost king.
 
-**Word-by-word:** *tathā iti sā yadā tu uktā* (when she was answered "so be it") · *tadā bharata-sattama* (then, O best of the Bhāratas) · *praharṣam atulaṃ lebhe* (obtained matchless joy) · *prāpya taṃ pārthiva-uttamam* (having obtained that foremost of kings)
+**Word-by-word:** तथा (indecl. — so) · इति (indecl. — thus) · सा (nom. sg. f. of तद् — she) · यदा (indecl. — when) · तु (indecl. — but) · उक्ता (pp. nom. sg. f. of √वच् — answered) · तदा (indecl. — then) · भरतसत्तम (voc. sg. m. — O best of the Bhāratas: भरत Bhārata + सत्तम best) · प्रहर्षम् (acc. sg. m. — joy) · अतुलम् (acc. sg. m. — matchless) · लेभे (perf. 3 sg. mid. of √लभ् — obtained) · प्राप्य (gerund of प्र + √आप् — having obtained) · तम् (acc. sg. m. of तद् — that) · पार्थिवोत्तमम् (acc. sg. m. — foremost of kings: पार्थिव king + उत्तम best)
 
 **Imagery, sound & craft:** *tathā iti* — "so be it": two words of assent release a goddess's joy; the minimalism is the point.
 
@@ -184,7 +184,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Having pledged "So be it" to her condition, the king helps the goddess onto his chariot and departs with her.
 
-**Word-by-word:** *pratijñāya tu tat tasyāḥ tathā iti* (having pledged her condition with "so be it") · *manuja-adhipaḥ* (the lord of men) · *ratham āropya tāṃ devīm* (having helped that goddess ascend the chariot) · *jagāma saḥ tayā saha* (he went with her)
+**Word-by-word:** प्रतिज्ञाय (gerund of प्रति + √ज्ञा — having pledged) · तु (indecl. — but) · तत् (acc. sg. n. of तद् — that) · तस्याः (gen. sg. f. of तद् — her) · तथा (indecl. — so) · इति (indecl. — thus) · मनुजाधिपः (nom. sg. m. — lord of men: मनुज man + अधिप lord) · रथम् (acc. sg. m. — chariot) · आरोप्य (gerund causative of आ + √रुह् — having helped ascend) · ताम् (acc. sg. f. of तद् — her) · देवीम् (acc. sg. f. — goddess) · जगाम (perf. 3 sg. of √गम् — went) · सः (nom. sg. m. of तद् — he) · तया (instr. sg. f. of तद् — with her) · सह (indecl. — together)
 
 **Imagery, sound & craft:** The pledge (*pratijñāya*) is physicalized at once: hand under arm, goddess lifted to the chariot — contract performed as courtesy.
 
@@ -200,7 +200,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** She comes to Śantanu like another Lakṣmī incarnate; having won her, self-controlled Śantanu enjoys her to his heart's content.
 
-**Word-by-word:** *sā ca śantanum abhyāgāt* (and she came to Śantanu) · *sākṣāt lakṣmīḥ iva aparā* (like another Lakṣmī in person) · *āsādya śantanuḥ tāṃ ca* (having obtained her) · *bubhuje kāmataḥ vaśī* (the self-controlled one enjoyed [her] to his desire)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · च (indecl. — and) · शान्तनुम् (acc. sg. m. — Śantanu) · अभ्यागात् (perf. 3 sg. of अभि + आ + √गम् — came) · साक्षात् (indecl. — in person) · लक्ष्मीः (nom. sg. f. — Lakṣmī) · इव (indecl. — like) · अपरा (nom. sg. f. — another) · आसाद्य (gerund of आ + √सद् — having obtained) · शान्तनुः (nom. sg. m. — Śantanu) · ताम् (acc. sg. f. of तद् — her) · च (indecl. — and) · बुभुजे (perf. 3 sg. mid. of √भुज् — enjoyed) · कामतः (indecl. — according to desire) · वशी (nom. sg. m. — self-controlled)
 
 **Imagery, sound & craft:** *sākṣāt lakṣmīḥ iva aparā* — "another Lakṣmī before the eyes": fortune herself arrives as bride; *vaśī* (self-controlled) pointedly keeps the enjoying king master of himself.
 
@@ -216,7 +216,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Remembering she must not be questioned, he asks her nothing; by her conduct, nobility and radiant beauty [he is gratified]…
 
-**Word-by-word:** *na praṣṭavyā iti manvānaḥ* (bearing in mind "she is not to be questioned") · *na saḥ tāṃ kiṃcit ucivān* (he asked her nothing at all) · *saḥ tasyāḥ śīla-vṛttena* ([he] by her virtuous conduct) · *rūpa-audārya-guṇena ca* (and by the virtue of beauty and nobility)
+**Word-by-word:** न (indecl. — not) · प्रष्टव्या (gerundive nom. sg. f. of √प्रच्छ् — to be questioned) · इति (indecl. — thus) · मन्वानः (nom. sg. m. pres. mid. ppl. of √मन् — bearing in mind) · न (indecl. — not) · सः (nom. sg. m. of तद् — he) · ताम् (acc. sg. f. of तद् — her) · किंचित् (indecl. — anything) · ऊचिवान् (perf. ppl. nom. sg. m. of √वच् — asked) · सः (nom. sg. m. of तद् — he) · तस्याः (gen. sg. f. of तद् — her) · शीलवृत्तेन (instr. sg. n. — by virtuous conduct: शील character + वृत्त conduct) · रूपौदार्यगुणेन (instr. sg. m. — by the virtue of beauty and nobility: रूप beauty + औदार्य nobility + गुण virtue) · च (indecl. — and)
 
 **Imagery, sound & craft:** *na praṣṭavyā* turned from command into meditation (*manvānaḥ*): the king internalizes the prohibition until silence feels like devotion.
 
@@ -232,7 +232,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** By her private attentive service the earth-lord is thoroughly gratified — the king deeply pleased, cherished by the foremost of women.
 
-**Word-by-word:** *upacāreṇa ca rahaḥ* (and by attentive service in private) · *tutoṣa jagatī-patiḥ* (the lord of the earth was gratified) · *saḥ rājā parama-prītaḥ* (that king deeply pleased) · *parama-strī-pralālitaḥ* (lovingly cherished by the foremost of women)
+**Word-by-word:** उपचारेण (instr. sg. m. — by attentive service) · च (indecl. — and) · रहः (indecl. — in private) · तुतोष (perf. 3 sg. of √तुष् — was gratified) · जगतीपतिः (nom. sg. m. — lord of the earth: जगती earth + पति lord) · सः (nom. sg. m. of तद् — that) · राजा (nom. sg. m. — king) · परमप्रीतः (nom. sg. m. — deeply pleased: परम + प्रीत) · परमस्त्रीप्रलालितः (printed परमस्रीप्रलालितः; nom. sg. m. — cherished by the foremost woman: परम foremost + स्त्री woman + प्रलालित cherished)
 
 **Imagery, sound & craft:** *rahaḥ*, "in private/secrecy," rhymes with the pact's reserve: everything tender happens offstage, honoured by the telling that conceals it.
 
@@ -250,7 +250,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** For that celestial-formed goddess, Gaṅgā of the three paths, having taken a splendid finest-complexioned human body…
 
-**Word-by-word:** *divya-rūpā hi sā devī* (for that goddess of celestial form) · *gaṅgā tri-patha-gāminī* (Gaṅgā, flowing along the three paths) · *mānuṣaṃ vigrahaṃ kṛtvā* (having made a human body) · *śrīmantam vara-varṇinī* (splendid, of finest complexion)
+**Word-by-word:** दिव्यरूपा (nom. sg. f. — of celestial form: दिव्य divine + रूप form) · हि (indecl. — for) · सा (nom. sg. f. of तद् — that) · देवी (nom. sg. f. — goddess) · गङ्गा (nom. sg. f. — Gaṅgā) · त्रिपथगामिनी (nom. sg. f. — flowing along the three paths: त्रि three + पथ path + गामिनी going) · मानुषम् (acc. sg. m. — human) · विग्रहम् (acc. sg. m. — body) · कृत्वा (gerund of √कृ — having made) · श्रीमन्तम् (acc. sg. m. — splendid) · वरवर्णिनी (nom. sg. f. — of finest complexion: वर finest + वर्णिनी coloured)
 
 **Imagery, sound & craft:** *tri-patha-gāminī* — "she who goes by three paths": heaven, earth and underworld in one epithet; the river's triple course carried into the bride's body.
 
@@ -266,7 +266,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** Had come as wife to lion-king Śantanu, Indra-equal in splendour, whose desires fortune fulfilled.
 
-**Word-by-word:** *bhāgya-upanata-kāmasya* (whose desires were brought near by fortune) · *bhāryā ca upanatā abhavat* (and became the wife come near) · *śantanoḥ nṛpa-siṃhasya* (of Śantanu, lion among kings) · *deva-rāja-sama-dyuteḥ* (of [one] equal in splendour to the king of gods)
+**Word-by-word:** भाग्योपनतकामस्य (gen. sg. m. — whose desires were brought near by fortune: भाग्य fortune + उपनत brought near + काम desire) · भार्या (nom. sg. f. — wife) · च (indecl. — and) · उपनता (pp. nom. sg. f. of उप + √नम् — come near) · अभवत् (imperfect 3 sg. of √भू — became) · शन्तनोः (gen. sg. m. — of Śantanu) · नृपसिंहस्य (gen. sg. m. — of the lion among kings: नृप king + सिंह lion) · देवराजसमद्युतेः (gen. sg. m. — of one equal in splendor to the king of gods: देवराज king of gods + सम equal + द्युति splendor)
 
 **Imagery, sound & craft:** *upanatā* twice — desires brought near, wife brought near: fortune's verb does double duty, as if the bride were herself the fulfilled wish.
 
@@ -282,7 +282,7 @@ The marriage of Gaṅgā and Śantanu is preceded by a binding agreement (1.104.
 
 **What happens:** With amorous skill, captivating graces and gentle dances she delights the king, until the lord is wholly enchanted.
 
-**Word-by-word:** *saṃbhoga-sneha-cāturyaiḥ* (with skills in amorous affection) · *vilāsyaiḥ manoharaiḥ* (with captivating graces) · *rājānaṃ ramayām āsa* (she delighted the king) · *yathā rajyeta saḥ prabhuḥ* (so that the lord was wholly enchanted)
+**Word-by-word:** संभोगस्नेहचातुर्यैः (instr. pl. n. — with skills of amorous affection: संभोग enjoyment + स्नेह affection + चातुर्य skill) · विलासैः (printed शावलास्यैर्; instr. pl. m. — with captivating graces) · मनोहरैः (instr. pl. m. — captivating) · राजानम् (acc. sg. m. — king) · रमयामास (periphrastic perfect causative of √रम् — delighted) · यथा (indecl. — so that) · रज्येत (opt. 3 sg. pass. of √रञ्ज् — was enchanted) · सः (nom. sg. m. of तद् — that) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** *yathā rajyeta* — "so that he was coloured/enchanted": delight imaged as dye soaking in; the king takes her hue.
 

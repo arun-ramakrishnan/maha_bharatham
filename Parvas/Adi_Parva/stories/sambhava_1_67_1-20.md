@@ -20,7 +20,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Six mind-born sages and eleven sons of Sthāṇu are announced.
 
-**Word-by-word:** *mānasāḥ putrāḥ* (mind-born sons) · *ṣaṇ maharṣayaḥ* (six great sages) · *ekādaśa sutāḥ sthāṇoḥ* (eleven sons of Sthāṇu) · *paramatejasaḥ* (of supreme splendor).
+**Word-by-word:** ब्रह्मणः (gen. sg. m. — of Brahmā) · मानसाः (nom. pl. m. — mind-born) · पुत्राः (nom. pl. m. — sons) · विदिताः (nom. pl. m. — known) · षट् (nom. pl. — six; printed षण्) · महर्षयः (nom. pl. m. — great sages) · एकादश (nom. pl. m. — eleven) · सुताः (nom. pl. m. — sons) · स्थाणोः (gen. sg. m. — of Sthāṇu) · ख्याताः (nom. pl. m. — famed) · परमतेजसः (nom. pl. m. — of supreme radiance: परम + तेजस्)
 
 **Imagery, sound & craft:** The verse announces two families at once, sages and storm-gods.
 
@@ -34,7 +34,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Six Rudras are named.
 
-**Word-by-word:** *mṛgavyādhaḥ sarpaḥ nirṛtiḥ mahāyaśāḥ* · *ajaikapāt ahirbudhnyaḥ pinākī parantapaḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names are of hunter, serpent, and storm.
 
@@ -52,7 +52,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Five more Rudras complete the eleven.
 
-**Word-by-word:** *dahanaḥ atha īśvaraḥ ca eva kapālī ca mahādyutiḥ* · *sthāṇuḥ bhagaḥ ca bhagavān* · *rudrāḥ ekādaśa smṛtāḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Fire, lord, skull-bearer: the Rudras are destructive powers.
 
@@ -66,7 +66,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** The six mind-born sages are named.
 
-**Word-by-word:** *marīciḥ aṅgirā atriḥ pulastyaḥ pulahaḥ kratuḥ* · *ṣaṭ ete brahmaṇaḥ putrāḥ vīryavantaḥ maharṣayaḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names repeat from chapter 66, anchoring the cosmos.
 
@@ -80,7 +80,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Aṅgiras has three famous sons.
 
-**Word-by-word:** *trayaḥ aṅgirasaḥ putrāḥ* (three sons of Aṅgiras) · *loke sarvatra viśrutāḥ* (famous everywhere) · *bṛhaspatiḥ utathyaḥ saṃvartaḥ dhṛtavratāḥ* (Bṛhaspati, Utathya, Saṃvarta, firm in vows).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Bṛhaspati is the gods' priest.
 
@@ -94,7 +94,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Atri has many Veda-knowing, serene sons.
 
-**Word-by-word:** *atreḥ tu bahavaḥ putrāḥ śrūyante* (many sons of Atri are heard of) · *sarve vedavidaḥ siddhāḥ* (all knowers of the Veda, perfected) · *śāntātmānaḥ maharṣayaḥ* (serene great sages).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The vague "many" is honest about a vast line.
 
@@ -108,7 +108,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Pulastya fathers Rākṣasas, monkeys, Kinnaras, and Yakṣas.
 
-**Word-by-word:** *rākṣasāḥ ca pulastyasya* (and Rākṣasas of Pulastya) · *vānarāḥ kinnarāḥ tathā* (monkeys and Kinnaras too) · *yakṣāḥ ca* (and Yakṣas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** One sage fathers monsters, monkeys, and spirits.
 
@@ -122,7 +122,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Pulaha's sons are wild beasts and demi-men.
 
-**Word-by-word:** *pulahasya sutāḥ* (the sons of Pulaha) · *śarabhāḥ* (Śarabhas) · *siṃhāḥ kimpuruṣāḥ vyāghrāḥ ṛkṣāḥ īhāmṛgāḥ* (lions, Kimpuruṣas, tigers, bears, wolves).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The animal catalogue is a bestiary of the forest.
 
@@ -136,7 +136,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Kratu's sons, like him, accompany the sun and love truth.
 
-**Word-by-word:** *kratuḥ kratusamāḥ putrāḥ* (sons equal to Kratu) · *pataṅgasahacāriṇaḥ* (companions of the sun/bird) · *viśrutāḥ triṣu lokeṣu* (famous in three worlds) · *satyavrataparāyaṇāḥ* (devoted to vows of truth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sun-companions evoke the Vālakhilyas.
 
@@ -150,7 +150,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Dakṣa is born from Brahmā's right thumb.
 
-**Word-by-word:** *dakṣaḥ ajāyata aṅguṣṭhāt dakṣiṇāt* (Dakṣa was born from the right thumb) · *brahmaṇaḥ* (of Brahmā) · *śāntātmā sumahātapāḥ* (serene, of great austerity).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The body-part birth is vivid and strange.
 
@@ -166,7 +166,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Dakṣa's wife comes from the left thumb; she bears fifty daughters.
 
-**Word-by-word:** *vāmāt ajāyata aṅguṣṭhāt bhāryā* (from the left thumb his wife was born) · *tasya mahātmanaḥ* (of that great soul) · *pañcāśatam kanyāḥ ajanayat muniḥ* (the sage begot fifty daughters).
+**Word-by-word:** vāmād ajāyatāṅgād dhāryā (printed वामादजायताङ्ग्ाद्धार्या — corrupt: “from Vāma was born ... the support”) · तस्य (gen. sg. m. — of him) · महात्मनः (gen. sg. m. — great-souled) · तस्याम् (loc. sg. f. — in her) · पञ्चाशतम् (acc. sg. f. — fifty; printed पञ्चाशतं) · कन्याः (nom. pl. f. — daughters) · सः (nom. sg. m. — he) · एव (indecl. — indeed) · अजनयत् (imperf. 3 sg. of caus. √jan — begot) · मुनिः (nom. sg. m. — sage)
 
 **Imagery, sound & craft:** Both halves of Brahmā's body become a family.
 
@@ -180,7 +180,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Having lost his sons, Dakṣa treats the daughters as sons.
 
-**Word-by-word:** *tāḥ sarvāḥ anavadyāṅgīḥ kanyāḥ kamalalocanāḥ* (all those faultless-limbed, lotus-eyed girls) · *putrikāḥ sthāpayām āsa* (he made them appointed daughters) · *naṣṭaputraḥ prajāpatiḥ* (the lord of creatures having lost his sons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The legal fiction of the *putrikā* shows ancient inheritance law.
 
@@ -194,7 +194,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** Dakṣa gives 10 to Dharma, 27 to the Moon, 13 to Kaśyapa.
 
-**Word-by-word:** *dadau daśa dharmāya* (gave ten to Dharma) · *saptaviṃśatim indave* (twenty-seven to the Moon) · *kasyapāya trayodaśa* (thirteen to Kaśyapa) · *divyena vidhinā* (by divine rite).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The numbers map onto calendar and lineage.
 
@@ -208,7 +208,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** The first seven of Dharma's wives are named.
 
-**Word-by-word:** *nāmataḥ dharmapalyaḥ* (by name the wives of Dharma) · *kīrtiḥ lakṣmīḥ dhṛtiḥ medhā puṣṭiḥ śraddhā kriyā tathā*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Each name is an abstract virtue made wife.
 
@@ -222,7 +222,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** The ten wives are the gateways of dharma.
 
-**Word-by-word:** *buddhiḥ lajjā matiḥ ca eva* (Buddhi, Lajjā, Mati) · *patyaḥ dharmasya tāḥ daśa* (those ten wives of Dharma) · *dvārāṇi etāni dharmasya* (these are the gateways of dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Intelligence, shame, and thought as doors to virtue.
 
@@ -236,7 +236,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** The Moon's 27 wives regulate time.
 
-**Word-by-word:** *saptaviṃśatiḥ somasya pallyaḥ* (twenty-seven wives of Soma) · *kālasya nayane yuktāḥ* (engaged in guiding time) · *śucivratāḥ* (pure in vows).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The 27 = lunar mansions.
 
@@ -250,7 +250,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** The wives order the world; then the eight Vasus are introduced.
 
-**Word-by-word:** *sarvāḥ nakṣatrayoginyaḥ* (all joined to the luminaries) · *lokayātrāvidhānataḥ* (for ordering the world's course) · *tasya aṣṭau vasavaḥ putrāḥ* (his eight sons the Vasus).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Astronomy becomes matrimony.
 
@@ -264,7 +264,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** The eight Vasus are named.
 
-**Word-by-word:** *dharaḥ dhruvaḥ somaḥ ahaḥ anilaḥ analaḥ* · *pratyūṣaḥ prabhāsaḥ* · *vasavaḥ aṣṭau prakīrtitāḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names are elements: earth, pole-star, moon, day, wind, fire.
 
@@ -278,7 +278,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** The mothers of four Vasus are named.
 
-**Word-by-word:** *dhūmrāyāḥ tu dharaḥ putraḥ* (Dhara was Dhūmrā's son) · *brahmavidyaḥ dhruvaḥ tathā* (likewise Dhruva the knower of Brahman) · *candramāḥ manasvinyāḥ* (Candramas of Manasvinī) · *śvāsāyāḥ śvasanaḥ* (Śvasana of Śvāsā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The English's "Dhruva" and the Sanskrit's *bhruvaḥ* show a print slip.
 
@@ -292,7 +292,7 @@ Vaiśampāyana names Brahmā's six mind-born great sages and Sthāṇu's eleven 
 
 **What happens:** The remaining Vasus' mothers are named.
 
-**Word-by-word:** *ratāyāḥ ahaḥ putraḥ* (Ahas son of Ratā) · *śāṇḍilyāḥ hutāśanaḥ* (Hutāśana of Śāṇḍilī) · *pratyūṣaḥ prabhāsaḥ prabhātāyāḥ sutau* (Pratyūṣa and Prabhāsa, sons of Prabhātā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The mothers' names mean pleasure, dawn, and shadow.
 

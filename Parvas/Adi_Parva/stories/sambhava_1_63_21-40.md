@@ -20,7 +20,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Ayutānāyī marries Bhāsā and begets Akrodhana.
 
-**Word-by-word:** *pṛthuśravasaḥ duhitaram* (Pṛthuśravas's daughter) · *bhāsām* (Bhāsā, "light") · *akrodhanaḥ* (Akrodhana, "free of anger").
+**Word-by-word:** अयुतानायी (nom. sg. f. — Ayutānāyī) · तु (indecl. — but) · खलु (indecl. — indeed) · पृथुश्रवसः (gen. sg. m. — of Pṛthuśravas) · दुहितरम् (acc. sg. f. — daughter) · उपयेमे (perf. 3 sg. of upa-√yam — married) · भासाम् (acc. sg. f. — Bhāsā) · नाम (indecl. — named) · तस्याम् (loc. sg. f. — in her) · अस्य (gen. sg. m. — of him) · जज्ञे (perf. 3 sg. pass. of √jan — was born) · अक्रोधनः (nom. sg. m. — Akrodhana)
 
 **Imagery, sound & craft:** "Light" bears "Freedom from anger": names as wishes.
 
@@ -34,7 +34,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Akrodhana marries Kaṇḍū of Kaliṅga and begets Devātithi.
 
-**Word-by-word:** *kāliṅgīm* (Kaliṅga woman) · *kaṇḍūm* (Kaṇḍū, "itch") · *devātithiḥ* (Devātithi, "whose guest is a god").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The names are comic and grand side by side: Itch and God's-Guest.
 
@@ -48,7 +48,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Devātithi marries Maryādā of Vidarbha and begets Ṛca.
 
-**Word-by-word:** *vaidarbhīm* (Vidarbha woman) · *maryādām* (Maryādā, "boundary") · *ṛcaḥ* (Ṛca, "verse").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Boundary bears Verse: an accidental phrase.
 
@@ -62,7 +62,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Ṛca begets Ṛkṣa on Vāmadevī, Aṅga's princess.
 
-**Word-by-word:** *vāmadevyām* (on Vāmadevī) · *aṅgarājakanyāyām* (on the Aṅga king's daughter) · *ṛkṣam* (Ṛkṣa, "bear").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Verse bears Bear.
 
@@ -76,7 +76,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Ṛkṣa marries Jvalantī, Takṣaka's daughter, and begets Antyanāra.
 
-**Word-by-word:** *takṣakaduhitaram* (Takṣaka's daughter) · *jvalantīm* (Jvalantī, "blazing") · *antyanāram* (Antyanāra).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Takṣaka links this family to the Āstīka serpent-tale just told.
 
@@ -90,7 +90,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** After a twelve-year sattra the river Sarasvatī comes and chooses Antyanāra.
 
-**Word-by-word:** *sarasvatyām* (on the Sarasvatī) · *dvādaśavārṣikaṃ satram ājahāra* (performed a twelve-year session) · *udavasāne* (at the conclusion) · *bhartāram varayāmāsa* (chose him as husband).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The river as a woman choosing: one of the epic's loveliest genealogical fictions.
 
@@ -104,7 +104,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Sarasvatī bears Trasnu.
 
-**Word-by-word:** *putraṃ janayāmāsa* (begot a son) · *trasnum nāma* (named Trasnu).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The bare birth-record contrasts with the romance before it.
 
@@ -118,7 +118,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** A genealogical verse follows.
 
-**Word-by-word:** *anuvaṃśaḥ* (genealogical verse).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The formula signals a shift from prose to verse.
 
@@ -132,7 +132,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** The verse repeats Trasnu's birth and adds Ilila, born of Kālindī.
 
-**Word-by-word:** *kālindyām* (on Kālindī) · *trasnoḥ ātmajam* (Trasnu's son).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Verse and prose double the same facts: the list's redundancy.
 
@@ -146,7 +146,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Ilila begets five sons, headed by Duṣyanta, on Rathantarī.
 
-**Word-by-word:** *rathantaryām* (on Rathantarī) · *duṣyantādīn pañca putrān* (five sons headed by Duṣyanta).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Headed by Duṣyanta" flags the one who matters.
 
@@ -160,7 +160,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Duṣyanta marries Lākṣī, daughter of Bhāgīrathī, and begets Janamejaya.
 
-**Word-by-word:** *lākṣīm* (Lākṣī) · *bhāgīrathīm* (daughter of Bhāgīrathī / the Ganges line) · *janamejayaḥ* (Janamejaya).
+**Word-by-word:** सः (nom. sg. m. — he) · एव (indecl. — indeed) · दुष्यन्तः (nom. sg. m. — Duṣyanta) · विश्वामित्रदुहितरम् (acc. sg. f. — daughter of Viśvāmitra: विश्वामित्र + दुहितृ) · शकुन्तलाम् (acc. sg. f. — Śakuntalā) · नाम (indecl. — named) · उपयेमे (perf. 3 sg. — married) · तस्याम् (loc. sg. f. — in her) · अस्य (gen. sg. m. — of him) · जज्ञे (perf. 3 sg. pass. — was born) · भरतः (nom. sg. m. — Bharata)
 
 **Imagery, sound & craft:** A second Janamejaya: names recycle.
 
@@ -176,7 +176,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Duṣyanta marries Śakuntalā, Viśvāmitra's daughter, and she bears Bharata.
 
-**Word-by-word:** *viśvāmitraduhitaraṃ* (Viśvāmitra's daughter) · *śakuntalām* (Śakuntalā) · *bharataḥ* (Bharata).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "That very Duṣyanta" signals a famous story being folded in.
 
@@ -190,7 +190,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Mother is a pouch, son belongs to the father; Duṣyanta is urged to support his son.
 
-**Word-by-word:** *mātā bhastrā* (the mother is a leather bag) · *pituḥ putraḥ* (the son is the father's) · *bharasva putram* (support your son) · *satyam āha śakuntalā* (Śakuntalā speaks the truth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The pouch-image is startlingly physical: the mother as container, the father as source.
 
@@ -204,7 +204,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** A son saves his sire from Yama's realm; Duṣyanta is the father.
 
-**Word-by-word:** *retodhāḥ putraḥ* (the seed-giving son) · *unnayati* (lifts up) · *yamakṣayāt* (from Yama's abode) · *garbhasya dhātā* (the maker of the embryo).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The argument is religious, not sentimental: paternity as salvation.
 
@@ -218,7 +218,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Hence the name Bharata.
 
-**Word-by-word:** *bhāratatvam* (the being Bharata).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Etymology again closes a story.
 
@@ -232,7 +232,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Bharata marries Sunandā of Kāśī and begets Bhumanyu.
 
-**Word-by-word:** *kāśeyīm* (Kāśī woman) · *sārvasenīm* (daughter of Sarvasena) · *bhumanyuḥ* (Bhumanyu).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The chain resumes its drone.
 
@@ -246,7 +246,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Bhumanyu marries Suvarṇā and begets Suhotra.
 
-**Word-by-word:** *dāśārhīm* (Daśārha woman) · *suvarṇām* (Suvarṇā, "golden") · *suhotraḥ* (Suhotra).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Golden wife, good-offering son.
 
@@ -260,7 +260,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Suhotra marries Jayantī of Ikṣvāku; Hastin builds this city.
 
-**Word-by-word:** *aikṣvākīm* (Ikṣvāku woman) · *jayantīm* (Jayantī) · *hastī* (Hastin) · *puraṃ nirmāpayāmāsa* (caused the city to be built).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The genealogy suddenly reaches the ground under the listener's feet.
 
@@ -274,7 +274,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Hence the name Hāstinapura.
 
-**Word-by-word:** *hāstinapuratvam* (being Hāstinapura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Etymology as civic memory.
 
@@ -288,7 +288,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Hastin marries Yaśodā of Trigarta and begets Vikuñjata.
 
-**Word-by-word:** *traigartīm* (Trigarta woman) · *yaśodām* (Yaśodā, "giver of fame") · *vikuñjanaḥ* (Vikuñjana).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Fame-giver bears the next name.
 
@@ -302,7 +302,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Vikuñjana marries Sundarā and begets Ajamīḍha.
 
-**Word-by-word:** *dāśārhīm* (Daśārha woman) · *sundarām* (Sundarā, "beautiful") · *ajamīḍhaḥ* (Ajamīḍha).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A third Sundarā: names cycle like generations.
 
@@ -316,7 +316,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** Ajamīḍha has 2,400 sons from five wives.
 
-**Word-by-word:** *caturviśatiputraśatam* (twenty-four hundred sons) · *kaikeyyām ... ṛkṣāyām iti* (from Kaikeyī ... Ṛkṣā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The absurd number is a genealogical boast.
 
@@ -330,7 +330,7 @@ The line continues: Ayutānāyī marries Bhāsā, daughter of Pṛthuśravas, an
 
 **What happens:** The sons found separate lines; Saṃvaraṇa, born of Ṛkṣā, continues the main one.
 
-**Word-by-word:** *pṛthagvaṃśakartāraḥ* (makers of separate lines) · *saṃvaraṇaḥ* (Saṃvaraṇa) · *vaṃśakaraḥ* (line-continuator).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A tree of dynasties in one sentence.
 

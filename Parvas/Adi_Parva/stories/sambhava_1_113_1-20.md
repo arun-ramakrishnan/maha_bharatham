@@ -20,7 +20,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **What happens:** Bhīṣma said: Formerly, Rāma, the son of Jamadagni, unable to bear the slaying of his father, struck down with his axe the king who was lord of the Haihayas.
 
-**Word-by-word:** jāmadandhyena (by son of Jamadagni; store print jāmadanyena) · rāmeṇa (by Rāma) · pituḥ (of father) · vadham (slaying) · amṛṣyatā (unable to bear) · rājā (king) · paraśunā (with axe) · pūrvam (formerly) · haihayādhipatiḥ (lord of Haihayas) · hataḥ (struck down)
+**Word-by-word:** जामदग्न्येन (printed जामद्येन; instr. sg. m. — by the son of Jamadagni: जमदग्नि Jamadagni + य) · रामेण (instr. sg. m. — by Rāma) · पितुः (gen. sg. m. — of the father) · वधम् (acc. sg. m. — slaying) · अमृष्यता (instr. sg. m. pres. ppl. of अ + √मृष् — unable to bear) · राजा (nom. sg. m. — king) · परशुना (instr. sg. m. — with the axe) · पूर्वम् (indecl. — formerly) · हैहयाधिपतिः (nom. sg. m. — lord of the Haihayas: हैहय Haihaya + अधिपति lord) · हतः (pp. nom. sg. m. of √हन् — struck down)
 
 > जामद्येन रामेण पितुर्वधममृष्यता। राजा परशुना पूर्व हैहयाधिपतिर्हतः ॥ १ ॥
 
@@ -28,7 +28,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **What happens:** The ten hundred arms of Arjuna (Kārtavīrya) were severed; by him (Rāma) was performed a deed of dharma exceedingly difficult to accomplish in the world.
 
-**Word-by-word:** śatāni (ten hundred) · daśabāhūnām (of Arjuna) · nikṛttāni (were severed) · arjunasya (of Arjuna) · vai (indeed) · lokasya (of world) · ācaritaḥ (performed) · dharmaḥ (deed of dharma) · tena (by him) · ati (exceedingly) · kila (indeed) · duścaraḥ (difficult to accomplish)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > जामद्येन रामेण पितुर्वधममृष्यता। राजा परशुना पूर्व हैहयाधिपतिर्हतः ॥ १ ॥
 
@@ -36,7 +36,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **What happens:** Taking up his bow again and discharging mighty celestial weapons, he repeatedly consumed the Kṣatriyas as he conquered the earth from his chariot.
 
-**Word-by-word:** punaḥ (again) · ca (and) · dhanur (bow) · ādāya (taking up) · mahāsatrāṇi (mighty celestial weapons; store print) · promuñcatā (by him discharging) · nirdagdham (consumed) · kṣatram (Kṣatriyas) · asakṛt (repeatedly) · rathena (from chariot) · jayatā (conquering) · mahīm (earth)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > जामद्येन रामेण पितुर्वधममृष्यता। राजा परशुना पूर्व हैहयाधिपतिर्हतः ॥ १ ॥
 
@@ -44,7 +44,7 @@ Bhīṣma expounds (1): Rāma Jāmadagnya, unable to bear his father's slaying, 
 
 **What happens:** Thus, with weapons of every kind, the high-souled Bhārgava twenty-one times rendered the earth devoid of Kṣatriyas in days of old.
 
-**Word-by-word:** evam (thus) · udyāvacais (with weapons of every kind; store print) · astrhaiḥ (by weapons) · bhārgaveṇa (by Bhārgava) · mahātmanā (high-souled) · triḥsaptakṛtvaḥ (twenty-one times) · pṛthivī (earth) · kṛtā (rendered) · niḥkṣatriyā (devoid of Kṣatriyas) · purā (in days of old)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Paraśunā (with axe, 1) — the weapon named in the first verse: extermination as tool-work. Triḥsaptakṛtvaḥ (4, thrice-seven times) arithmetizes vengeance into era-structure: twenty-one purges make a pattern, not an incident.
 
@@ -62,7 +62,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **What happens:** When the world was thus made bereft of Kṣatriyas by that great sage, all the Kṣatriya women from every quarter then gathered together.
 
-**Word-by-word:** evam (thus) · niḥkṣatriye (bereft of Kṣatriyas) · loke (world) · kṛte (made) · tena (by that) · maharṣiṇā (great sage) · tataḥ (then) · saṃbhūya (gathered together) · sarvābhiḥ (by all) · kṣatriyābhiḥ (Kṣatriya women) · samantataḥ (from every quarter)
+**Word-by-word:** एवम् (indecl. — thus) · निःक्षत्रिये (loc. sg. m. — bereft of Kṣatriyas: निः without + क्षत्रिय Kṣatriya) · लोके (loc. sg. m. — world) · कृते (pp. loc. sg. m. of √कृ — made) · तेन (instr. sg. m. of तद् — by that) · महर्षिणा (instr. sg. m. — great sage) · ततः (indecl. — then) · संभूय (gerund of सम् + √भू — having gathered) · सर्वाभिः (instr. pl. f. — by all) · क्षत्रियाभिः (instr. pl. f. — Kṣatriya women) · समन्ततः (indecl. — from every quarter)
 
 > एवं निःक्षत्रिये लोके कृते तेन महर्षिणा। ततः संभूय सर्वाभिः क्षत्रियाभिः समन्ततः ॥ ५ ॥
 
@@ -70,7 +70,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **What happens:** Offspring were begotten by Brāhmaṇas who had mastered the Vedas; ‘the son belongs to the one who took the wife’s hand’—thus is it settled in the Vedas.
 
-**Word-by-word:** utpāditāni (were begotten) · apatyāni (offspring) · brāhmaṇaiḥ (by Brāhmaṇas) · vedapāragaiḥ (who had mastered the Vedas) · pāṇigrāhasya (of one who took wife's hand) · tanayaḥ (son belongs) · iti (thus) · vedeṣu (in Vedas) · niścitam (settled)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > एवं निःक्षत्रिये लोके कृते तेन महर्षिणा। ततः संभूय सर्वाभिः क्षत्रियाभिः समन्ततः ॥ ५ ॥
 
@@ -78,7 +78,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **What happens:** Establishing dharma firmly in their minds, they approached the Brāhmaṇas; thus was the rebirth of the Kṣatriyas seen practiced in the world.
 
-**Word-by-word:** dharmaṃ (dharma) · manasi (in minds) · saṃsthāpya (establishing firmly) · brāhmaṇān (Brāhmaṇas) · tāḥ (they) · samabhyayuḥ (approached) · loke (in world) · api (too) · ācaritaḥ (practiced) · dṛṣṭaḥ (seen) · kṣatriyāṇāṃ (of Kṣatriyas) · punarbhavaḥ (rebirth)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > एवं निःक्षत्रिये लोके कृते तेन महर्षिणा। ततः संभूय सर्वाभिः क्षत्रियाभिः समन्ततः ॥ ५ ॥
 
@@ -86,7 +86,7 @@ With the world thus bereft, all Kṣatriya women from every quarter gathered (5)
 
 **What happens:** Thence once again did a flourishing Kṣatriya order arise at that time; and on this very subject I shall recite to you an ancient chronicle.
 
-**Word-by-word:** tataḥ (thence) · punaḥ (once again) · samuditaṃ (arisen) · kṣatram (Kṣatriya order) · samabhavat (flourished) · tadā (at that time) · imaṃ (this) · ca (and) · eva (indeed) · atra (here) · vakṣye (I shall recite) · aham (I) · itihāsaṃ (chronicle) · purātanam (ancient)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Pāṇigrāhasya tanayaḥ (6) — son-of-the-hand-taker: a legal maxim in four words, settling paternity by ritual grasp rather than blood. Punarbhava (7, rebirth) makes reseeding a regeneration doctrine.
 
@@ -104,7 +104,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **What happens:** Formerly there was a wise sage renowned by the name of Ucathyā; he had a wife named Mamatā, exceedingly esteemed.
 
-**Word-by-word:** atha (formerly) · ucathyāḥ (Ucathyā) · iti (by name) · khyātaḥ (renowned) · āsīt (was) · dhīmān (wise) · ṛṣiḥ (sage) · purā (formerly) · mamatā (Mamatā) · nāma (named) · tasya (his) · āsīt (was) · dhāryā (wife) · paramasaṃmatā (exceedingly esteemed)
+**Word-by-word:** अथ (indecl. — then) · उचथ्यः (nom. sg. m. — Ucathya) · इति (indecl. — thus) · ख्यातः (pp. nom. sg. m. of √ख्या — renowned) · आसीत् (imperfect 3 sg. of √अस् — was) · धीमान् (nom. sg. m. — wise) · ऋषिः (nom. sg. m. — sage) · पुरा (indecl. — formerly) · ममता (nom. sg. f. — Mamatā) · नाम (indecl. — named) · तस्य (gen. sg. m. of तद् — his) · आसीत् (imperfect 3 sg. of √अस् — was) · भार्या (printed धार्या; nom. sg. f. — wife) · परमसंमता (nom. sg. f. — exceedingly esteemed: परम + संमता)
 
 > अथोचथ्य इति ख्यात आसीद्धीमानृषिः पुरा। ममता नाम तस्यासीद्धार्या परमसंमता ॥ ९ ॥
 
@@ -112,7 +112,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **What happens:** Now Ucathyā’s younger brother, the preceptor of the dwellers of heaven, Bṛhaspati of mighty splendor, approached Mamatā (desiring union).
 
-**Word-by-word:** ucathyasya (of Ucathyā) · yavīyān (younger brother) · tu (now) · purodhāḥ (preceptor; store print) · diva-okasām (of dwellers of heaven) · bṛhaspatiḥ (Bṛhaspati) · bṛhattejāḥ (of mighty splendor) · mamatām (Mamatā) · anvapadyata (approached)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > अथोचथ्य इति ख्यात आसीद्धीमानृषिः पुरा। ममता नाम तस्यासीद्धार्या परमसंमता ॥ ९ ॥
 
@@ -120,7 +120,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **What happens:** Mamatā spoke to that brother-in-law, foremost of speakers: ‘I am pregnant by your elder brother; pray desist!’
 
-**Word-by-word:** uvāca (spoke) · mamatā (Mamatā) · tam (to him) · tu (then) · devam (brother-in-law) · vadatāṃ (of speakers) · varaṃ (foremost) · antarvatnī (pregnant) · tvam (I am) · aham (I) · bhrātrā (by elder brother) · jyeṣṭhena (by elder; store print) · uparamatām (pray desist)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > अथोचथ्य इति ख्यात आसीद्धीमानृषिः पुरा। ममता नाम तस्यासीद्धार्या परमसंमता ॥ ९ ॥
 
@@ -128,7 +128,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **What happens:** ‘Moreover, O illustrious Bṛhaspati, this son of Ucathyā even within my womb has already mastered the Veda together with its six auxiliaries.’
 
-**Word-by-word:** ayaṃ (this son) · ca (and) · me (my) · mahābhāga (O illustrious) · kukṣāv (within womb) · eva (even) · bṛhaspate (O Bṛhaspati) · aucathyaḥ (son of Ucathyā) · deva (O god) · atra (here) · api (even) · ṣaḍaṅgam (six auxiliaries with Veda) · pratyadhīyata (has mastered)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > अथोचथ्य इति ख्यात आसीद्धीमानृषिः पुरा। ममता नाम तस्यासीद्धार्या परमसंमता ॥ ९ ॥
 
@@ -136,7 +136,7 @@ Formerly the wise sage Ucathyā was renowned; his wife Mamatā, exceedingly este
 
 **What happens:** ‘And you too are of unfailing seed; there is no room here for two. Therefore, matters standing thus, you ought to desist today.’
 
-**Word-by-word:** amogharetaḥ (of unfailing seed) · tvam (you) · ca (and) · api (too) · dvayoḥ (for two) · nāsti (is not) · atra (here) · saṃbhavaḥ (room) · tasmāt (therefore) · evam (thus) · gate (standing) · tvam (you) · adya (today) · uparametum (to desist) · arhasi (you ought)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Antravatnī (11, pregnant) opens her refusal with bodily fact; ṣaḍaṅgam (12, six-limbed Veda mastered in utero) answers desire with curriculum — the womb as already-occupied study. Amoghareta (13) concedes his potency precisely to make room the argument: two unfailing seeds cannot both have the space.
 
@@ -154,7 +154,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **What happens:** Vaiśampāyana said: Though rightly addressed thus, Bṛhaspati of lofty intellect could not restrain his own passion-ridden mind.
 
-**Word-by-word:** evam (thus) · uktaḥ (addressed) · tadā (then) · samyak (rightly) · bṛhaspatiḥ (Bṛhaspati) · udāradhīḥ (of lofty intellect) · kāmātmānam (passion-ridden mind) · tadātmānaṃ (his own self) · na (not) · śaśāka (could) · niyantrium (restrain; store print)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · तदा (indecl. — then) · सम्यक् (indecl. — rightly) · बृहस्पतिः (nom. sg. m. — Bṛhaspati) · उदारधीः (nom. sg. m. — of lofty intellect: उदार lofty + धी intellect) · कामात्मानम् (acc. sg. m. — passion-ridden mind: काम desire + आत्मन् self) · तदात्मानम् (acc. sg. m. — his own self: तद् + आत्मन्) · न (indecl. — not) · शशाक (perf. 3 sg. of √शक् — could) · नियच्छितुम् (inf. of नि + √यम् — to restrain)
 
 > एवमुक्तस्तदा सम्यक् बृहस्पतिरुदारधीः। कामात्मानं तदात्मानं न शशाक नियच्छितुम् ॥ १४ ॥
 
@@ -162,7 +162,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **What happens:** Full of desire, he then united with her against her will; and as he released his seed, the one abiding in the womb addressed him.
 
-**Word-by-word:** saḥ (he) · babhūva (was) · tataḥ (then) · kāmī (full of desire) · tayā (with her) · sārtham (together) · akāmayā (against her will) · utsṛjantam (releasing) · tu (then) · tam (him) · retaḥ (seed) · saḥ (the one) · garbhasthaḥ (abiding in womb) · abhyabhāṣata (addressed)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > एवमुक्तस्तदा सम्यक् बृहस्पतिरुदारधीः। कामात्मानं तदात्मानं न शशाक नियच्छितुम् ॥ १४ ॥
 
@@ -170,7 +170,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **What happens:** ‘O father (uncle), do not indulge in desire! There is no room here for two; the space is small, O blessed one, and I arrived here first.’
 
-**Word-by-word:** bhoḥ (O) · tāta (father/uncle) · mā (do not) · gamaḥ (indulge in) · kāmam (desire) · dvayoḥ (for two) · nāsti (no) · iha (here) · saṃbhavaḥ (room) · alpāvakāśaḥ (space is small) · bhagavan (O blessed one) · pūrvam (first) · ca (and) · aham (I) · iha (here) · āgataḥ (arrived)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > एवमुक्तस्तदा सम्यक् बृहस्पतिरुदारधीः। कामात्मानं तदात्मानं न शशाक नियच्छितुम् ॥ १४ ॥
 
@@ -178,7 +178,7 @@ Though rightly addressed thus, lofty-intellect Bṛhaspati cannot restrain his p
 
 **What happens:** ‘And you are of unfailing seed; you ought not to cause me distress.’ Yet disregarding the words of the child in the womb, Bṛhaspati—
 
-**Word-by-word:** amogharetaḥ (of unfailing seed) · ca (and) · bhavān (you) · na (not) · pīḍāṃ (distress) · kartum (to cause) · arhasi (you ought) · aśrutvā (disregarding) · eva (indeed) · tu (yet) · tat (that) · vākyam (words) · garbhasthasya (of child in womb) · bṛhaspatiḥ (Bṛhaspati)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Kāmātmānam ātmānam (14, passion-self [for] self) — the mind's self named by its ruling passion. Alpāvakāśa (16, small space) makes the womb a tenement with prior tenant: first-arrival as title-deed.
 
@@ -196,7 +196,7 @@ Approaching lovely-eyed Mamatā solely for union, Bṛhaspati proceeds; perceivi
 
 **What happens:** Approached the lovely-eyed Mamatā solely for union. Then, perceiving the emission of seed, the sage abiding in her womb—
 
-**Word-by-word:** jagāma (approached) · maithunāya (for union) · eva (solely) · mamatāṃ (Mamatā) · cārulocanām (lovely-eyed) · śukrotsargam (emission of seed) · tataḥ (then) · buddhvā (perceiving) · tasyāḥ (her) · garbhagataḥ (abiding in her womb) · muniḥ (sage)
+**Word-by-word:** जगाम (perf. 3 sg. of √गम् — approached) · मैथुनाय (dat. sg. n. — for union) · एव (indecl. — solely) · ममताम् (acc. sg. f. — Mamatā) · चारुलोचनाम् (acc. sg. f. — lovely-eyed: चारु lovely + लोचना eye) · शुक्रोत्सर्गम् (acc. sg. m. — emission of seed: शुक्र seed + उत्सर्ग emission) · ततः (indecl. — then) · बुद्ध्वा (gerund of √बुध् — perceiving) · तस्याः (gen. sg. f. of तद् — her) · गर्भगतः (nom. sg. m. — abiding in her womb: गर्भ womb + गत gone) · मुनिः (nom. sg. m. — sage)
 
 > जगाम मैथुनायैव ममतां चारुलोचनाम्। शुक्रोत्सर्गं ततो बुद्धा तस्या गर्भगतो मुनिः ॥ १८ ॥
 
@@ -204,7 +204,7 @@ Approaching lovely-eyed Mamatā solely for union, Bṛhaspati proceeds; perceivi
 
 **What happens:** Blocked the path of Bṛhaspati’s seed with his feet. Failing to reach its place and thus repelled, that seed—
 
-**Word-by-word:** padbhyām (with feet) · ārodhayat (blocked) · mārgaṃ (path) · śukrasya (of seed) · ca (and) · bṛhaspateḥ (of Bṛhaspati) · sthānam (place) · aprāptam (failing to reach) · atha (then) · tat (that) · śukraṃ (seed) · pratihataṃ (repelled) · tadā (then)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > जगाम मैथुनायैव ममतां चारुलोचनाम्। शुक्रोत्सर्गं ततो बुद्धा तस्या गर्भगतो मुनिः ॥ १८ ॥
 
@@ -212,7 +212,7 @@ Approaching lovely-eyed Mamatā solely for union, Bṛhaspati proceeds; perceivi
 
 **What happens:** Fell suddenly upon the ground. Then, enraged at seeing that fallen seed, Bṛhaspati, filled with wrath, cursed him.
 
-**Word-by-word:** papāta (fell) · sahasā (suddenly) · bhūmau (upon ground) · tataḥ (then) · kruddham (enraged) · bṛhaspatiḥ (Bṛhaspati) · tam (him) · dṛṣṭvā (seeing) · patitam (fallen) · śukraṃ (seed) · śaśāpa (cursed him) · saḥ (he) · ruṣānvitaḥ (filled with wrath)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Padbhyām ārodhayat mārgam (19, blocked the path with feet) — obstetrics as obstruction: the unborn sage uses the only limbs he has to bar the door. Sthānam aprāptam (19, place unattained) states the repulse in locative grief: a seed denied its destination.
 

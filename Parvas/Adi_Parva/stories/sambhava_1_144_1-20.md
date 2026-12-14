@@ -20,7 +20,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **What happens:** Vaiśampāyana said: arms in accomplished fully seeing Pāṇḍu sons and Dhṛtarāṣṭra sons, Bhārata O, addressed Droṇa king Dhṛtarāṣṭra, men lord of
 
-**Word-by-word:** कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत (Vaiśaṃpāyana said: Seeing the sons of Dhṛtarāṣṭra and the sons of Pāṇḍu fully accomplished in arms, O Bhārata) · दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् (Droṇa addressed King Dhṛtarāṣṭra, lord of men,)
+**Word-by-word:** कृतास्त्रान् (acc. pl. m. — accomplished in arms; printed कृतास्रान्) · धार्तराष्ट्रान् (acc. pl. m. — the sons of Dhṛtarāṣṭra) · च (indecl. — and) · पाण्डुपुत्रान् (acc. pl. m. — the sons of Pāṇḍu) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ट्रा) · द्रोणः (nom. sg. m. — Droṇa) · अब्रवीत् (imperf. 3 sg. of √brū — addressed) · राजन् (voc. sg. m. — O king) · धृतराष्ट्रम् (acc. sg. m. — Dhṛtarāṣṭra) · जनेश्वरम् (acc. sg. m. — lord of men)
 
 > कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ १ ॥
 
@@ -28,7 +28,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **What happens:** Kṛpa presence in, Somadatta, wise Vāhlīka, Gaṅgā son Bhīṣma, Vyāsa, Vidura and
 
-**Word-by-word:** कृपस्य सोमदत्तस्य बाह्लीकस्य च धीमतः (in the presence of Kṛpa, Somadatta, the wise Vāhlīka) · गाङ्गेयस्य च सान्निध्ये व्यासस्य विदुरस्य च (Gaṅgā’s son Bhīṣma, Vyāsa, and Vidura:)
+**Word-by-word:** कृपस्य (gen. sg. m. — of Kṛpa) · सोमदत्तस्य (gen. sg. m. — of Somadatta) · बाह्लीकस्य (gen. sg. m. — of Bāhlīka) · च (indecl. — and) · धीमतः (gen. sg. m. — wise) · गाङ्गेयस्य (gen. sg. m. — of Gaṅgā's son, Bhīṣma) · च (indecl. — and) · सान्निध्ये (loc. sg. n. — in the presence) · व्यासस्य (gen. sg. m. — of Vyāsa) · विदुरस्य (gen. sg. m. — of Vidura) · च (indecl. — and)
 
 > कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ १ ॥
 
@@ -36,7 +36,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **What happens:** education completed have princes your, Kurus best O king! skill their display let, permission your with, monarch O
 
-**Word-by-word:** राजन्संप्राप्तविद्यास्ते कुमाराः कुरुसत्तम (‘O King, best of the Kurus, your princes have completed their education) · ते दर्शयेयुः स्वां शिक्षां राजन्ननुमते तव (with your permission, O monarch, let them display their skill.’)
+**Word-by-word:** राजन् (voc. sg. m. — O king) · संप्राप्तविद्याः (nom. pl. m. — having completed their education: सम् + प्राप्त + विद्या) · ते (nom. pl. m. — your) · कुमाराः (nom. pl. m. — princes) · कुरुसत्तम (voc. sg. m. — best of the Kurus) · ते (nom. pl. m. — they) · दर्शयेयुः (opt. 3 pl. of caus. √dṛś — let them display) · स्वाम् (acc. sg. f. — their own) · शिक्षाम् (acc. sg. f. — skill) · राजन् (voc. sg. m. — O king) · अनुमते (loc. sg. n. — with permission) · तव (gen. sg. — your)
 
 > कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ १ ॥
 
@@ -44,7 +44,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **What happens:** then heart delighted deeply with spoke king great the
 
-**Word-by-word:** ततोऽब्रवीन्महाराजः प्रहृष्टेनान्तरात्मना (Then the great king spoke with a deeply delighted heart:)
+**Word-by-word:** ततः (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √brū — spoke) · महाराजः (nom. sg. m. — the great king) · प्रहृष्टेन (instr. sg. m. — delighted) · अन्तरात्मना (instr. sg. m. — in his inner self: अन्तर + आत्मन्)
 
 > कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांश्च भारत। दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् ॥ १ ॥
 
@@ -52,7 +52,7 @@ Vaiśampāyana said: seeing the sons of Dhṛtarāṣṭra and the sons of Pā�
 
 **What happens:** Dhṛtarāṣṭra said: deed great Bhāradvāja O accomplished been has you by, twice-born foremost O!
 
-**Word-by-word:** कृतास्रान्धार्तराष्ट्राश्च पाण्डुपुत्रांशच भारत (Dhṛtarāṣṭra said: ‘O Bhāradvāja) · दृष्ट्रा द्रोणोऽब्रवीद्राजन्धृतराष्ट्रं जनेश्वरम् (foremost of the twice-born, a great deed has been accomplished by you!’)
+**Word-by-word:** कृतास्त्रान् (acc. pl. m. — accomplished in arms; printed cell repeats 1.144.1) · धार्तराष्ट्रान् (acc. pl. m. — the sons of Dhṛtarāṣṭra) · च (indecl. — and) · पाण्डुपुत्रान् (acc. pl. m. — the sons of Pāṇḍu) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ट्रा) · द्रोणः (nom. sg. m. — Droṇa) · अब्रवीत् (imperf. 3 sg. — addressed) · राजन् (voc. sg. m. — O king) · धृतराष्ट्रम् (acc. sg. m. — Dhṛtarāṣṭra) · जनेश्वरम् (acc. sg. m. — lord of men) — note: the printed cell duplicates 1.144.1; this verse's own Sanskrit is absent
 
 **Imagery, sound & craft:** Kṛtasastra (1, weapon-accomplished) as graduation's predicate; anumata (3, permission) requested thrice-deep — guru seeks king's leave before king's sons perform.
 
@@ -70,7 +70,7 @@ Today, out of sorrow, I envy men endowed with sight, who will behold my sons dis
 
 **What happens:** time whatever approve you, place whatever in, manner whatever in — arrangements those making for command me yourself
 
-**Word-by-word:** यदानुमन्यसे कालं यस्मिन्देशे यथायथा (‘Whatever time you approve, in whatever place) · तथातथा विधानाय स्वयमाज्ञापयस्व माम् (and in whatever manner, command me yourself for making those arrangements.’)
+**Word-by-word:** यदा (indecl. — whenever) · अनुमन्यसे (pres. 2 sg. of anu-√man — you approve) · कालम् (acc. sg. m. — time) · यस्मिन् (loc. sg. m. — in which) · देशे (loc. sg. m. — place) · यथायथा (indecl. — in whatever manner) · तथातथा (indecl. — in that very manner) · विधानाय (dat. sg. n. — for arranging) · स्वयम् (indecl. — yourself) · आज्ञापयस्व (imper. 2 sg. of caus. √jñā — command) · माम् (acc. sg. — me)
 
 > यदानुमन्यसे कालं यस्मिन्देशे यथायथा। तथातथा विधानाय स्वयमाज्ञापयस्व माम् ॥ ६ ॥
 
@@ -78,7 +78,7 @@ Today, out of sorrow, I envy men endowed with sight, who will behold my sons dis
 
 **What happens:** today, sorrow out of, men envy I sight endowed with, weapons arms in prowess my sons displaying behold who will
 
-**Word-by-word:** अस्तरहेतोः पराक्रान्तान्ये मे द्रक्ष्यन्ति पुत्रकान् (‘Today, out of sorrow, I envy men endowed with sight, who will behold my sons displaying their prowess in arms.’)
+**Word-by-word:** अस्तरहेतोः (abl. sg. m. — from sorrow; printed अस्तरहेतोः) · पराक्रान्तान् (acc. pl. m. — endowed with prowess; printed पराक्रान्तान्) · ये (nom. pl. m. — who) · मे (gen. sg. — my) · द्रक्ष्यन्ति (fut. 3 pl. of √dṛś — will behold) · पुत्रकान् (acc. pl. m. — dear sons)
 
 > यदानुमन्यसे कालं यस्मिन्देशे यथायथा। तथातथा विधानाय स्वयमाज्ञापयस्व माम् ॥ ६ ॥
 
@@ -86,7 +86,7 @@ Today, out of sorrow, I envy men endowed with sight, who will behold my sons dis
 
 **What happens:** Kṣattṛ O: guru preceptor whatever commands, accordingly carry out that; dearer this than nothing deem I, ever shall happen will, dharma lover O
 
-**Word-by-word:** क्षत्तर्यद्गुरुराचार्यों ब्रवीति कुरु तत्तथा (‘O Kṣattṛ, whatever the preceptor and guru commands) · न हीद्दशं प्रियं मन्ये भविता धर्मवत्सल (carry it out accordingly; for I deem nothing dearer than this will ever come to pass, O lover of dharma.’)
+**Word-by-word:** क्षत्तः (voc. sg. m. — O Kṣattṛ; printed क्षत्तर्) · यत् (acc. sg. n. — whatever) · गुरुः (nom. sg. m. — preceptor) · आचार्यः (nom. sg. m. — teacher; printed आचार्यों) · ब्रवीति (pres. 3 sg. of √brū — says) · कुरु (imper. 2 sg. of √kṛ — do) · तत् (acc. sg. n. — that) · तथा (indecl. — accordingly) · न (indecl. — not) · हि (indecl. — for) · ईदृशम् (acc. sg. n. — such; printed ईद्दशं) · प्रियम् (acc. sg. n. — dear) · मन्ये (pres. 1 sg. of √man — I deem) · भविता (fut. 3 sg. of √bhū — will be) · धर्मवत्सल (voc. sg. m. — O lover of dharma)
 
 > यदानुमन्यसे कालं यस्मिन्देशे यथायथा। तथातथा विधानाय स्वयमाज्ञापयस्व माम् ॥ ६ ॥
 
@@ -94,7 +94,7 @@ Today, out of sorrow, I envy men endowed with sight, who will behold my sons dis
 
 **What happens:** then king leave taking of, wise greatly Bhāradvāja — Vidura approved by — out went and ground measured he
 
-**Word-by-word:** ततो राजानमामन्त्रय विदुरानुमतोपि हि (Then) · भारद्धाजो महाप्राज्ञो मापयामास मेदिनीम् (taking leave of the king, the greatly wise Bhāradvāja—approved by Vidura—went out and measured the ground.)
+**Word-by-word:** ततः (indecl. — then) · राजानम् (acc. sg. m. — the king) · आमन्त्रय (printed; read आमन्त्र्य — having taken leave of) · विदुरानुमतः (nom. sg. m. — approved by Vidura: विदुर + अनुमत; printed विदुरानुमतोपि हि) · अपि (indecl. — also) · हि (indecl. — indeed) · भारद्वाजः (nom. sg. m. — Bhāradvāja; printed भारद्धाजो) · महाप्राज्ञः (nom. sg. m. — greatly wise) · मापयामास (perf. 3 sg. of caus. √mā — had measured) · मेदिनीम् (acc. sg. f. — the ground)
 
 **Imagery, sound & craft:** Spṛhayāmy adya nirvedāt (7, today I envy from sorrow) — the blind king's envy of the sighted as the display's emotional price; vidura-anumata (9, Vidura-approved) — ministerial countersignature before geometry.
 
@@ -112,7 +112,7 @@ Level, treeless, free of thickets, and sloping gently toward the north — on th
 
 **What happens:** treeless level, thicket free of, north toward sloping gently — ground that on oblation ritual offered he, day lunar on, constellations auspicious by blessed
 
-**Word-by-word:** समामवृक्षां निर्गुल्मामुदक्प्रवणसंस्थिताम् (Level, treeless) · तस्यां भूमौ बलिं चक्रे तिथौ नक्षत्रपूजिते (free of thickets, and sloping gently toward the north—on that ground he offered a ritual oblation on a lunar day blessed by auspicious constellations.)
+**Word-by-word:** समाम् (acc. sg. f. — level) · अवृक्षाम् (acc. sg. f. — treeless: अ + वृक्ष) · निर्गुल्माम् (acc. sg. f. — free of thickets: निर् + गुल्म) · उदक्प्रवणसंस्थिताम् (acc. sg. f. — sloping toward the north: उदक् + प्रवण + संस्थित) · तस्याम् (loc. sg. f. — on that) · भूमौ (loc. sg. f. — ground) · बलिम् (acc. sg. m. — oblation) · चक्रे (perf. 3 sg. of √kṛ — offered) · तिथौ (loc. sg. f. — on the lunar day) · नक्षत्रपूजिते (loc. sg. f. — blessed by constellations: नक्षत्र + पूजित)
 
 > समामवृक्षां निर्गुल्मामुदक्प्रवणसंस्थिताम्। तस्यां भूमौ बलिं चक्रे तिथौ नक्षत्रपूजिते ॥ १० ॥
 
@@ -120,7 +120,7 @@ Level, treeless, free of thickets, and sloping gently toward the north — on th
 
 **What happens:** city whole throughout sounded proclamation was, purpose that for, Bharatas bull O; ground arena on, vast laid out scriptures according
 
-**Word-by-word:** अवघुष्टं पुरं चापि तदर्थं भरतर्षभ (A proclamation was sounded throughout the city for that purpose, O bull of the Bharatas) · रङ्गभूमौ सुविपुलं शास्तरदृष्टं यथाविधि (and on the arenaground, vast and laid out according to the scriptures,)
+**Word-by-word:** अवघुष्टम् (nom. sg. n. — proclaimed) · पुरम् (nom. sg. n. — city) · च (indecl. — and) · अपि (indecl. — also) · तदर्थम् (acc. sg. n. — for that purpose: तद् + अर्थ) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas) · रङ्गभूमौ (loc. sg. f. — on the arena ground: रङ्ग + भूमि) · सुविपुलम् (nom. sg. n. — very vast) · शास्त्रदृष्टम् (acc. sg. n. — prescribed by scripture: शास्त्र + दृष्ट; printed शास्तर) · यथाविधि (indecl. — according to rule)
 
 > समामवृक्षां निर्गुल्मामुदक्प्रवणसंस्थिताम्। तस्यां भूमौ बलिं चक्रे तिथौ नक्षत्रपूजिते ॥ १० ॥
 
@@ -128,7 +128,7 @@ Level, treeless, free of thickets, and sloping gently toward the north — on th
 
 **What happens:** pavilion viewing well-ordered constructed king's artisans, weapons all with furnished protection for, ladies royal for set apart as well, men bull among O
 
-**Word-by-word:** प्रेक्षागारं सुविहितं चक्रुस्ते तस्य शिल्पिनः (the king’s artisans constructed a well-ordered viewing pavilion) · रक्षां सर्वायुधोपेतां खीणां चैव नर्षभ (furnished with all weapons for protection and set apart for the royal ladies as well, O bull among men.)
+**Word-by-word:** प्रेक्षागारम् (acc. sg. n. — viewing pavilion) · सुविहितम् (acc. sg. n. — well-ordered) · चक्रुः (perf. 3 pl. of √kṛ — made) · ते (nom. pl. m. — they) · तस्य (gen. sg. m. — his) · शिल्पिनः (nom. pl. m. — artisans) · रक्षाम् (acc. sg. f. — protection) · सर्वायुधोपेताम् (acc. sg. f. — furnished with all weapons: सर्व + आयुध + उपेत) · खीणाम् (printed; read स्त्रीणाम् — of the women) · च (indecl. — and) · एव (indecl. — also) · नर्षभ (printed; read नरर्षभ — O bull among men)
 
 > समामवृक्षां निर्गुल्मामुदक्प्रवणसंस्थिताम्। तस्यां भूमौ बलिं चक्रे तिथौ नक्षत्रपूजिते ॥ १० ॥
 
@@ -136,7 +136,7 @@ Level, treeless, free of thickets, and sloping gently toward the north — on th
 
 **What happens:** there galleries spacious lofty had realm citizens erected also, palanquin costly stands and
 
-**Word-by-word:** मञ्चांश्च कारयामासुर्यत्र जानपदा जनाः (There the citizens of the realm also had lofty) · विपुलानुच्छ्रयोपेताञ्शिबिकाश्च महाधनाः (spacious galleries and costly palanquin-stands erected.)
+**Word-by-word:** मञ्चान् (acc. pl. m. — galleries) · च (indecl. — and) · कारयामासुः (perf. 3 pl. of caus. √kṛ — had made) · यत्र (indecl. — where) · जानपदाः (nom. pl. m. — people of the country) · जनाः (nom. pl. m. — people) · विपुलान् (acc. pl. m. — spacious) · उच्छ्रयोपेतान् (acc. pl. m. — with height: उच्छ्रय + उपेत) · शिबिकाः (acc. pl. f. — palanquin stands) · च (indecl. — and) · महाधनाः (nom. pl. m. — wealthy)
 
 **Imagery, sound & craft:** Samā avṛkṣā nirgulma udakpravaṇa (10, level treeless thicket-free north-sloping) — terrain specified like an altar-bed; śāstra-dṛṣṭa (11, scripture-seen) — arena laid out by textual authority, not convenience.
 
@@ -154,7 +154,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **What happens:** then, day that arrived when, counsellors his with king the — household inner his with together, ministers with, approval Vyāsa's with — Bhīṣma fore placing at, preceptors best Kṛpa and
 
-**Word-by-word:** तस्मिस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा · सान्तःपुरः सहामात्यो व्यासस्यानुमते तदा · भीष्मं प्रमुखतः कृत्वा कृपं चाचार्यसत्तमम् (Then, when that day arrived, the king, accompanied by his counsellors— together with his inner household and ministers, with Vyāsa’s approval—placing Bhīṣma at the fore along with Kṛpa, best of preceptors,)
+**Word-by-word:** तस्मिन् (loc. sg. m. — in that; printed तस्मिस्) · ततः (indecl. — then) · अहनि (loc. sg. n. — day) · प्राप्ते (loc. sg. n. — arrived) · राजा (nom. sg. m. — the king) · ससचिवः (nom. sg. m. — with his counsellors: स + सचिव) · तदा (indecl. — then) · सान्तःपुरः (nom. sg. m. — with his inner household: स + अन्तःपुर) · सहामात्यः (nom. sg. m. — with his ministers: सह + अमात्य) · व्यासस्य (gen. sg. m. — of Vyāsa) · अनुमते (loc. sg. n. — with approval) · तदा (indecl. — then) · भीष्मम् (acc. sg. m. — Bhīṣma) · प्रमुखतः (indecl. — at the front) · कृत्वा (gerund of √kṛ — having placed) · कृपम् (acc. sg. m. — Kṛpa) · च (indecl. — and) · आचार्यसत्तमम् (acc. sg. m. — best of preceptors: आचार्य + सत्तम)
 
 > तस्मिस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा। सान्तःपुरः सहामात्यो व्यासस्यानुमते तदा। भीष्मं प्रमुखतः कृत्वा कृपं चाचार्यसत्तमम् ॥ १४ ॥
 
@@ -162,7 +162,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **What happens:** Bāhlīka taking along, Somadatta Bhūriśravas and, Kurus other ministers and, city outside proceeded
 
-**Word-by-word:** बाह्मीकं सोमदत्तं च भूरिश्रवसमेव च (taking along Bāhlīka, Somadatta) · कुरूनन्यांश्च सचिवानादाय नगराद्धहिः (Bhūriśravas, and the other Kurus and ministers, proceeded outside the city.)
+**Word-by-word:** बाह्लीकम् (acc. sg. m. — Bāhlīka; printed बाह्मीकं) · सोमदत्तम् (acc. sg. m. — Somadatta) · च (indecl. — and) · भूरिश्रवसम् (acc. sg. m. — Bhūriśravas) · एव (indecl. — also) · च (indecl. — and) · कुरून् (acc. pl. m. — the Kurus) · अन्यान् (acc. pl. m. — other) · च (indecl. — and) · सचिवान् (acc. pl. m. — ministers) · आदाय (gerund of ā-√dā — taking) · नगरात् (abl. sg. n. — from the city) · बहिः (indecl. — outside; printed हहिः)
 
 > तस्मिस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा। सान्तःपुरः सहामात्यो व्यासस्यानुमते तदा। भीष्मं प्रमुखतः कृत्वा कृपं चाचार्यसत्तमम् ॥ १४ ॥
 
@@ -170,7 +170,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **What happens:** reaching ground arena, Brāhmaṇas accompanied by, king the
 
-**Word-by-word:** रङ्गभूमिं समासाद्य ब्राह्मणैः सहितो नृपः (Reaching the arena-ground accompanied by Brāhmaṇas, the king)
+**Word-by-word:** रङ्गभूमिम् (acc. sg. f. — arena ground: रङ्ग + भूमि) · समासाद्य (gerund of sam-ā-√sad — having reached) · ब्राह्मणैः (instr. pl. m. — with Brāhmaṇas) · सहितः (nom. sg. m. — accompanied) · नृपः (nom. sg. m. — the king)
 
 > तस्मिस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा। सान्तःपुरः सहामात्यो व्यासस्यानुमते तदा। भीष्मं प्रमुखतः कृत्वा कृपं चाचार्यसत्तमम् ॥ १४ ॥
 
@@ -178,7 +178,7 @@ Then, when that day arrived, the king, accompanied by his counsellors — togeth
 
 **What happens:** pavilion viewing resplendent entered, gold pure of wrought, pearls networks draped with, gems beryl adorned with
 
-**Word-by-word:** मुक्ताजालपरिक्षिप्तं वैदूर्यमणिशोभितम् (entered the resplendent viewing pavilion wrought of pure gold) · शातकुम्भमयं दिव्यं प्रेक्षागारमुपागमत् (draped with networks of pearls, and adorned with beryl gems.)
+**Word-by-word:** मुक्ताजालपरिक्षिप्तम् (acc. sg. n. — draped with pearl nets: मुक्ता + जाल + परिक्षिप्त) · वैदूर्यमणिशोभितम् (acc. sg. n. — adorned with beryl gems: वैदूर्य + मणि + शोभित) · शातकुम्भमयम् (acc. sg. n. — made of pure gold) · दिव्यम् (acc. sg. n. — divine) · प्रेक्षागारम् (acc. sg. n. — viewing pavilion) · उपागमत् (imperf. 3 sg. of upa-ā-√gam — entered)
 
 **Imagery, sound & craft:** Bhīṣmaṃ pramukhataḥ kṛtvā (14, having made Bhīṣma front-placed) — precedence choreographed before the blind king moves; śāta-kumbhamaya (17, gold-wrought) pavilion pearl-netted, beryl-shining — splendour described for a king who will hear it.
 
@@ -196,7 +196,7 @@ The illustrious Gāndhārī and Kuntī, O foremost of victors, along with all th
 
 **What happens:** Gāndhārī illustrious and Kuntī, victors foremost O, womenfolk king's all with along, retinues their and maids attended by
 
-**Word-by-word:** गान्धारी च महाभागा कुन्ती च जयतां वर (The illustrious Gāndhārī and Kuntī, O foremost of victors) · श्रियश्च राज्ञः सर्वास्ताः सप्रेष्याः सपरिच्छदाः (along with all the king’s womenfolk, attended by their maids and retinues,)
+**Word-by-word:** गान्धारी (nom. sg. f. — Gāndhārī) · च (indecl. — and) · महाभागा (nom. sg. f. — illustrious) · कुन्ती (nom. sg. f. — Kuntī) · च (indecl. — and) · जयताम् (gen. pl. m. — of victors) · वर (voc. sg. m. — foremost) · श्रियः (printed; read स्त्रियः — women) · च (indecl. — and) · राज्ञः (gen. sg. m. — of the king) · सर्वाः (nom. pl. f. — all) · ताः (nom. pl. f. — those) · सप्रेष्याः (nom. pl. f. — with maids: स + प्रेष्या) · सपरिच्छदाः (nom. pl. f. — with retinues: स + परिच्छद)
 
 > गान्धारी च महाभागा कुन्ती च जयतां वर। श्रियश्च राज्ञः सर्वास्ताः सप्रेष्याः सपरिच्छदाः ॥ १८ ॥
 
@@ -204,7 +204,7 @@ The illustrious Gāndhārī and Kuntī, O foremost of victors, along with all th
 
 **What happens:** galleries ascended joyfully, women celestial like Mount Meru ascending; orders four — Brāhmaṇas, Kṣatriyas, rest and — city from rushed forth
 
-**Word-by-word:** हर्षादारुरुहुर्मञ्चान्मेरुं देवस्खियो यथा (joyfully ascended the galleries like celestial women ascending Mount Meru. And the four social orders— Brāhmaṇas) · ब्राह्मणक्षत्रियाद्यं च चातुर्वण्यं पुराद्युतम् (Kṣatriyas, and the rest—rushed forth from the city,)
+**Word-by-word:** हर्षात् (abl. sg. m. — from joy) · आरुरुहुः (perf. 3 pl. of ā-√ruh — ascended) · मञ्चान् (acc. pl. m. — galleries) · मेरुम् (acc. sg. m. — Mount Meru) · देवस्त्रियः (nom. pl. f. — celestial women; printed देवस्खियो) · यथा (indecl. — like) · ब्राह्मणक्षत्रियाद्यम् (nom. sg. n. — beginning with Brāhmaṇas and Kṣatriyas: ब्राह्मण + क्षत्रिय + आदि) · च (indecl. — and) · चातुर्वर्ण्यम् (nom. sg. n. — the fourfold order) · पुरात् (abl. sg. n. — from the city) · द्युतम् (printed; read च्युतम् — rushed forth)
 
 > गान्धारी च महाभागा कुन्ती च जयतां वर। श्रियश्च राज्ञः सर्वास्ताः सप्रेष्याः सपरिच्छदाः ॥ १८ ॥
 
@@ -212,7 +212,7 @@ The illustrious Gāndhārī and Kuntī, O foremost of victors, along with all th
 
 **What happens:** mastery arms princes' behold eager to; moment single in, watch eager to, mass dense one into gathered throng that there
 
-**Word-by-word:** दर्शनेप्सुः समभ्यागात्कुमाराणां कृताखताम् (eager to behold the princes’ mastery of arms; in a single moment) · क्षणेनैकस्थतां तत्र दर्शनेप्सुर्जगाम ह (eager to watch, that throng gathered into one dense mass there.)
+**Word-by-word:** दर्शनेप्सुः (nom. sg. m. — desirous of seeing: दर्शन + इप्सु) · समभ्यागात् (imperf. 3 sg. of sam-abhi-ā-√gam — came together) · कुमाराणाम् (gen. pl. m. — of the princes) · कृताखताम् (printed; read कृताख्याताम् — of declared accomplishment) · क्षणेन (instr. sg. m. — in a single moment) · एकस्थताम् (acc. sg. f. — being in one place: एक + स्थता) · तत्र (indecl. — there) · दर्शनेप्सुः (nom. sg. m. — eager to see) · जगाम (perf. 3 sg. of √gam — went) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** Meruṃ deva-striyo yathā (19, as celestial women [ascend] Meru) — gallery-climb mythologized: queens as goddesses taking cosmic seat.
 

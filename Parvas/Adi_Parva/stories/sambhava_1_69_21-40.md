@@ -20,7 +20,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** By mutual dissension all (Manu's fifty) perished, so heard; thereafter wise Purūravas was born of Ilā.
 
-**Word-by-word:** *anyonyabhedāt te sarve vineśur iti naḥ śrutam* (by mutual splitting all perished — so have we heard) · *purūravās tato vidvān ilāyāṃ samapadyata* (thereafter wise Purūravas was born of Ilā).
+**Word-by-word:** अन्योन्यभेदात् (abl. sg. m. — from mutual dissension: अन्योन्य + भेद) · ते (nom. pl. m. — they) · सर्वे (nom. pl. m. — all; printed सर्वें) · विनेशुः (perf. 3 pl. of vi-√naś — perished) · इति (indecl. — thus) · नः (gen. pl. — by us) · श्रुतम् (nom. sg. n. — heard) · पुरूरवाः (nom. sg. m. — Purūravas; printed पुरूरवास्) · ततः (indecl. — then) · विद्वान् (nom. sg. m. — wise; printed विद्धान्) · इलायाम् (loc. sg. f. — with Ilā; printed इलायां) · समपद्यत (imperf. 3 sg. of sam-√pad — united)
 
 **Imagery, sound & craft:** "So have we heard" twice in two verses (21–22): the vaṃśa marks its hearsay like a legal deposition.
 
@@ -34,7 +34,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Ilā became both his mother and father, so heard; Purūravas enjoyed the thirteen ocean-islands.
 
-**Word-by-word:** *sā vai tasyābhavan mātā pitā caiveti naḥ śrutam* (she indeed became his mother and father — so have we heard) · *trayodaśa samudrasya dvīpān aśan purūravāḥ* (enjoying the thirteen islands of the ocean, Purūravas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A parent who is both, and a mortal ruling thirteen isles: the tale's mythic register set in two lines.
 
@@ -48,7 +48,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Amid superhuman beings, a mortal of great renown, drunk on prowess, he made war on the Brahmins.
 
-**Word-by-word:** *amānuṣa-vṛtaḥ sattvaiḥ* (attended by superhuman beings) · *mānuṣaḥ san mahā-yaśāḥ* (being a man, greatly famous) · *vipraiḥ sa vigrahaṃ cakre* (made hostility with the Brahmins) · *vīryo'nmattaḥ purūravāḥ* (Purūravas, maddened with vigour — cell prints *वीर्योॉन्मत्तः*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Maddened with vigour" — power-intoxication named as the defect before the fall.
 
@@ -62,7 +62,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** He seized the crying Brahmins' jewels; then Sanatkumāra came down from Brahmā's world.
 
-**Word-by-word:** *jahāra ca sa viprāṇāṃ ratnān yukrośatām api* (and he took the Brahmins' jewels even while they cried out — cell fuses *रत्नान्यु्क्रोशतामपि*) · *sanatkumāras taṃ rājan brahma-lokād upetya ha* (Sanatkumāra, O king, having approached [him] from Brahmā's world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The eternal youth descends: the highest available counsellor arrives in person.
 
@@ -76,7 +76,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Counsel offered and refused; cursed on the spot by enraged great seers, he perished.
 
-**Word-by-word:** *anudarśaṃ tataś cakre* (then he made an admonition) · *pratyagṛhṇān na cāpy asau* (and he did not accept it) · *tato maharṣibhiḥ kruddhaiḥ sadyaḥ śapto vyanaśyata* (then by enraged great seers, on the spot cursed, he perished).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Refusal and curse in one breath — no interval for repentance is narrated.
 
@@ -90,7 +90,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Greed-filled, power-drunk, judgment-lost, the monarch fell; yet he, radiant with Urvaśī—
 
-**Word-by-word:** *lobha-anvito bala-madāt naṣṭa-saṃjño narādhipaḥ* (greed-endowed, judgment lost through strength-intoxication, the lord of men) · *sa hi gandharva-lokasthān urvaśyā sahito virāṭ* (he indeed, abiding in the Gandharva world, radiant, with Urvaśī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The fall-verse and the glory-verse share a subject: the same man, cursed and luminous.
 
@@ -104,7 +104,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** He brought down the threefold ritual fires from the Gandharva world; six sons were born to Aila: Āyus, Dhīmat, Amāvasu—
 
-**Word-by-word:** *ānināya kriyārthe 'gnīn yathāvad vihitāṃś tridhā* (brought down for ritual use the fires, duly arranged threefold) · *ṣaṭ sutā jajñire cailād āyur dhīmān amāvasuḥ* (six sons were born to Aila: Āyus, wise Dhīmat, Amāvasu — cell prints *चैलाद्*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Fire-theft/down-bringing from heaven's musicians: Purūravas' compensating gift to earth.
 
@@ -120,7 +120,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Dṛḍhāyus, Vanāyus, Śatāyus — Urvaśī's sons; and Nahuṣa, Vṛddhaśarman, Raji, Gaya, Anenas—
 
-**Word-by-word:** *rḍhāyuś ca vanāyuś ca śatāyuś corvaśī-sutāḥ* (Dṛḍhāyus and Vanāyus and Śatāyus, Urvaśī's sons — cell drops the initial द in *रढायुः*) · *nahuṣaṃ vṛddhaśarmāṇaṃ rajiṃ gayam anenasam* (Nahuṣa, Vṛddhaśarman, Raji, Gaya, Anenas).
+**Word-by-word:** रढायुः (nom. sg. m. — Raḍhāyu; printed रढायुश्) · वनायुः (nom. sg. m. — Vanāyu) · च (indecl. — and) · शतायुः (nom. sg. m. — Śatāyu) · च (indecl. — and) · उर्वशीसुताः (nom. pl. m. — sons of Urvaśī: उर्वशी + सुत) · नहुषम् (acc. sg. m. — Nahuṣa) · वृद्धशर्माणम् (acc. sg. m. — Vṛddhaśarman; printed वृदधशर्माणं) · रजिम् (acc. sg. m. — Raji; printed रजिं) · गयम् (acc. sg. m. — Gaya) · अनेनसम् (acc. sg. m. — Anenas)
 
 **Imagery, sound & craft:** A named five follows the six: the Urvaśī-born and the Svarbhānavī-born interleaved.
 
@@ -134,7 +134,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** These five, Svarbhānavī-born, are proclaimed Āyus's sons; Āyus's wise true-valorous son Nahuṣa—
 
-**Word-by-word:** *svarbhānavī sutān etān āyoḥ putrān pracakṣate* (these sons of Svarbhānavī are proclaimed Āyus's sons) · *āyuṣo nahuṣaḥ putro dhīmān satya-parākramaḥ* (Āyus's son Nahuṣa, wise, of true valor).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell prints *आयोः* for आयुषः — kept.
 
@@ -148,7 +148,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** He ruled a vast kingdom righteously, honouring Pitṛs, gods, seers, Brahmins, Gandharvas, serpents, Rākṣasas.
 
-**Word-by-word:** *rājyaṃ śaśāsa su-mahad dhameṇa pṛthivīpate* (ruled a vast kingdom with dharma, O lord of earth — cell truncates *सुमहद्धमेण*) · *pitṛn devān ṛṣīn viprān gandharva-uraga-rākṣasān* (Pitṛs, gods, seers, Brahmins, Gandharvas, serpents, Rākṣasas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The honour-list is the descent-census again: every class served.
 
@@ -162,7 +162,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Nahuṣa protected Brahmins, Kṣatriyas, Vaiśyas; having slain Dasyu hosts, he made even seers pay tribute.
 
-**Word-by-word:** *nahuṣaḥ pālayām āsa brahma-kṣatram atho viśaḥ* (Nahuṣa protected Brahmin-hood, Kṣatriya-hood, and the folk — cell compresses *ब्रह्म्षत्रम्*) · *sa hatvā dasyu-saṅghātān ṛṣīn karam adāpayat* (having slain Dasyu-hosts, made the seers pay tax).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Protector and taxer in adjacent hemistichs: the turn is already audible.
 
@@ -176,7 +176,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Mighty, he made them carry him on their backs like beasts; overpowering heaven-dwellers, he exercised Indra-hood.
 
-**Word-by-word:** *paśuvat cai va tān pṛṣṭhe vāhayām āsa vīryavān* (like cattle indeed he made them carry [him] on their backs, the valiant — cell garbles *पशुवद्चैव*) · *kārayām āsa cendratvam abhibhūya divaukaḥ* (and made Indra-hood [his], having overpowered the heaven-dwellers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Seers as beasts of burden: the descent's fall-narrative in its steepest form.
 
@@ -190,7 +190,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** By splendour, austerity, prowess, vigour [Indra-hood]; stripped and cursed, Nahuṣa instantly became a python. Yati, Yayāti, Saṃyāti, Āyāti, Ayati, Dhruva—
 
-**Word-by-word:** *tejasā tapasā caiva vikrameṇaujasā tathā* (by splendour, austerity, prowess, and vigour) · *vikṣiṣṭo nahuṣaḥ śaptaḥ sadyo hy ajagaro 'bhavat* (stripped, Nahuṣa cursed at once became a python — cell prints *विक्षिष्टो*) · *yatiṃ yayāti saṃyātim āyātim ayatiṃ dhruvam* (Yati, Yayāti, Saṃyāti, Āyāti, Ayati, Dhruva).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line verse: fall and fatherhood in one breath, the python and the six sons.
 
@@ -206,7 +206,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Nahuṣa begot six sweet-spoken sons; Yati, taking to yoga, became a Brahman-united sage.
 
-**Word-by-word:** *nahuṣo janayām āsa ṣaṭ sutān priya-vādinaḥ* (Nahuṣa begot six sweet-spoken sons) · *yatis tu yogam āsthāya brahmībhūto 'bhavan muniḥ* (Yati, resorting to yoga, became a sage become-Brahman).
+**Word-by-word:** नहुषः (nom. sg. m. — Nahuṣa) · जनयामास (perf. 3 sg. of caus. √jan — begot) · षट् (acc. pl. m. — six) · सुतान् (acc. pl. m. — sons) · प्रियवादिनः (acc. pl. m. — speaking pleasantly) · यतिः (nom. sg. m. — Yati) · तु (indecl. — but) · योगम् (acc. sg. m. — yoga) · आस्थाय (gerund of ā-√sthā — having resorted to) · ब्रह्मीभूतः (nom. sg. m. — become Brahman: ब्रह्मी + भूत) · अभवत् (imperf. 3 sg. of √bhū — became) · मुनिः (nom. sg. m. — sage)
 
 **Imagery, sound & craft:** The leading | stray is page-smear, kept verbatim.
 
@@ -220,7 +220,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Yayāti became a true-valorous universal emperor; he protected earth and sacrificed with many rites.
 
-**Word-by-word:** *yayātir nāhuṣaḥ samrāḍ āsīt satya-parākramaḥ* (Yayāti son of Nahuṣa was a universal emperor, truly valiant) · *saḥ pālayām āsa mahīm īje ca bahubhir makhaiḥ* (he protected the earth and sacrificed with many rites).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Samrāṭ ("emperor") is the line's highest title yet.
 
@@ -234,7 +234,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** With supreme devotion worshipping Pitṛs and gods, ever self-restrained, unconquered Yayāti cherished all subjects.
 
-**Word-by-word:** *ati-bhaktyā pitṛn arcad devāṃś ca prayataḥ sadā* (with exceeding devotion worshipping Pitṛs and gods, ever striving — cell compresses *अतिभक्त्ा*, *देवांश्च*) · *anvagṛhṇāt prajāḥ sarvā yayātir aparājitaḥ* (cherished all subjects, unconquered Yayāti — cell prints *अन्वगृह्मात्त्रजाः*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verbs of care pile up: worship, restrain, cherish.
 
@@ -248,7 +248,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** His sons, mighty bowmen endowed with every virtue, were born on Devayānī and Śarmiṣṭhā.
 
-**Word-by-word:** *tasya putrā maheṣvāsāḥ sarvaiḥ samuditā guṇaiḥ* (his sons, great bowmen, endowed with all virtues) · *devayānyāṃ mahārāja śarmiṣṭhāyāṃ ca jajñire* (were born on Devayānī, O great king, and Śarmiṣṭhā — cell prints *जज़िरे*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The two wives named in one line: the quarrel's principals before the quarrel.
 
@@ -262,7 +262,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Of Devayānī: Yadu and Turvasu. Of Śarmiṣṭhā: Druhyu, Anu, and Pūru.
 
-**Word-by-word:** *devayānyām ajāyetāṃ yadus turvasur eva ca* (on Devayānī were born Yadu and Turvasu both) · *druhyuś cānuś ca pūruś ca śarmiṣṭhāyāṃ ca jajire* (Druhyu and Anu and Pūru were born on Śarmiṣṭhā — cell garbles *द्रद्युशानुश्च*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two-and-three: the later lunar lines' founding split stated as maternity.
 
@@ -276,7 +276,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Protecting subjects righteously for countless years, Nahuṣa's son met terrible beauty-destroying old age.
 
-**Word-by-word:** *saḥ śāśvatīḥ samā rājan prajā dharmeṇa pālayan* (he, for countless years, O king, protecting subjects with dharma) · *jarām āracchan mahā-ghorāṃ nāhuṣo rūpa-nāśinīm* (met terrible old age, Nahuṣa[‘s son], beauty-destroying — cell fuses *जरामारच्छन्*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Beauty-destroyer" is old age's epithet before Yayāti's plea exists.
 
@@ -290,7 +290,7 @@ Manu's fifty sons perish through mutual dissension (1.69.21). From Ilā — who,
 
 **What happens:** Overwhelmed by decrepitude, the king spoke to his sons: Yadu, Pūru, Turvasu, Druhyu, Anu.
 
-**Word-by-word:** *jarā-abhibhūtaḥ putrān sa rājā vacanam abravīt* (overwhelmed by old age, that king spoke words to [his] sons) · *yaduṃ pūraṃ turvasuṃ ca druhyaṃ cānuṃ ca bhārata* (Yadu, Pūru, Turvasu, Druhyu, and Anu, O Bhārata).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The address-list randomizes birth order (Pūru second): the speech's audience, not the table of precedence.
 

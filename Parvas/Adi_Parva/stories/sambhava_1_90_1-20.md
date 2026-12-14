@@ -20,7 +20,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Janamejaya said: "The birth of Bharata and the deeds of the great-minded one, and the origin of Śakuntalā, I wish to hear in truth."
 
-**Word-by-word:** *saṃbhavaṃ bharatasya ahaṃ caritaṃ ca mahāmateḥ* (the birth of Bharata and the deeds of the great-minded one) · *śakuntalāyāḥ ca utpattiṃ śrotum icchāmi tattvataḥ* (and the origin of Śakuntalā, I wish to hear in truth).
+**Word-by-word:** संभवम् (acc. sg. m. — origin) · भरतस्य (gen. sg. m. — of Bharata) · अहम् (nom. sg. — I) · चरितम् (acc. sg. n. — conduct) · च (indecl. — and) · महामतेः (gen. sg. m. — of the great-souled) · शकुन्तलायाः (gen. sg. f. — of Śakuntalā) · च (indecl. — and) · उत्पत्तिम् (acc. sg. f. — birth) · श्रोतुम् (inf. of √śru — to hear) · इच्छामि (pres. 1 sg. of √iṣ — I wish) · तत्त्वतः (indecl. — truly)
 
 **Imagery, sound & craft:** *Tattvataḥ* — in truth: the frame-listener insists on fact beneath the romance to come.
 
@@ -34,7 +34,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** "And how Śakuntalā was won by the heroic Duṣyanta — that, indeed, of the man-lion, O Blessed One, in full, I —"
 
-**Word-by-word:** *duṣyantena ca vīreṇa yathā prāptā śakuntalā* (and how Śakuntalā was won by the heroic Duṣyanta) · *taṃ vai puruṣa-siṃhasya bhagavan vistaraṃ tu aham* (that indeed, O Blessed One, in full, of the man-lion, I —).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sentence suspends across the verse boundary — *ham*, "I," left breathing until the next line.
 
@@ -48,7 +48,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** "Desire to hear in full, O knower of truth, O best of the wise."
 
-**Word-by-word:** *śrotum icchāmi tattva-jña sarvaṃ matimatāṃ vara* (I desire to hear it all, O knower of truth, O best of the wise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The half-verse lands the suspended sentence with twin superlative vocatives.
 
@@ -62,7 +62,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Vaiśampāyana said: "Once that mighty-armed [king], with abundant troops and mounts —"
 
-**Word-by-word:** *saḥ kadācit mahā-bāhuḥ prabhūta-bala-vāhanaḥ* (once that mighty-armed one, with abundant troops and mounts).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kadācit* — once: the tale opens in storybook tense, far from the throne-room present.
 
@@ -78,7 +78,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** He went to a dense forest, surrounded by hundreds of horses and elephants, escorted by a most splendid fourfold army.
 
-**Word-by-word:** *vanaṃ jagāma gahanaṃ haya-nāga-śataiḥ vṛtaḥ* (he went to a dense forest, surrounded by hundreds of horses and elephants) · *balena catur-aṅgeṇa vṛtaḥ parama-valgunā* (escorted by a supremely splendid fourfold army).
+**Word-by-word:** वनम् (acc. sg. n. — forest) · जगाम (perf. 3 sg. of √gam — went) · गहनम् (acc. sg. n. — dense) · हयनागशतैः (instr. pl. n. — with hundreds of horses and elephants: हय + नाग + शत) · वृतः (nom. sg. m. — surrounded) · बलेन (instr. sg. n. — with army) · चतुरङ्गेण (instr. sg. n. — fourfold: चतुर् + अङ्ग) · वृतः (nom. sg. m. — surrounded) · परमवल्गुना (instr. sg. n. — most splendid: परम + वल्गु)
 
 **Imagery, sound & craft:** *Caturaṅgeṇa* — four-limbed army: the host moves as one body of elephants, chariots, horse, foot.
 
@@ -92,7 +92,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Surrounded by hundreds of warriors with swords and spears borne, with maces and clubs in hand, and with lances and javelins in hand, he marched forth.
 
-**Word-by-word:** *khaṅga-śakti-dhara-vīraiḥ gadā-musala-pāṇibhiḥ* (surrounded by heroic warriors bearing swords and spears, with maces and clubs in hand) · *prāsa-tomara-hastaiḥ ca yayau yodha-śataiḥ vṛtaḥ* (and with lances and javelins in hand, he marched forth surrounded by hundreds of warriors).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Four weapon-pairs in one line: the escort is an arsenal walking.
 
@@ -106,7 +106,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Amid the warriors' lion-roars, the conch-and-war-drum sounds, the chariot-rim sounds, and with noble elephants' trumpeting —
 
-**Word-by-word:** *siṃha-nādeṣu yodhānāṃ śaṅkha-dundubhi-niḥsvanaiḥ* (amid the warriors' lion-roars, with conch-and-war-drum sounds) · *ratha-nemi-svanaiḥ ca eva sa-nāga-vara-bṛṃhitaiḥ* (and with chariot-rim sounds, together with noble elephants' trumpeting).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Siṃha-nāda* — lion-roar: men borrow the forest's voice before entering it.
 
@@ -120,7 +120,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** With bearers of diverse weapons and bearers of diverse attires likewise, mingled with neighing sounds and war-whoop and arm-slapping sounds —
 
-**Word-by-word:** *nānā-āyudha-dharaiḥ ca api nānā-veṣa-dharaiḥ tathā* (with bearers of diverse weapons and bearers of diverse attires likewise) · *heṣita-svana-miśraiḥ ca kṣveḍita-āsphoṭita-svanaiḥ* (mingled with neighing sounds and with war-whoop and arm-slapping sounds).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kṣveḍita-āsphoṭita* — whooping and arm-slapping: the body's percussion joining beasts and brass.
 
@@ -136,7 +136,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** There was a tumultuous clamor as that king went; standing on the peaks of finest palaces, by the king's supreme splendour —
 
-**Word-by-word:** *āsīt kilakilā-śabdaḥ tasmin gacchati pārthive* (there was a tumultuous clamor as that king departed) · *prāsāda-vara-śṛṅga-sthāḥ parayā nṛpa-śobhayā* (standing on the peaks of finest palaces, by the king's supreme splendour).
+**Word-by-word:** आसीत् (imperf. 3 sg. of √as — was) · किलकिलाशब्दः (nom. sg. m. — sound of rejoicing: किलकिला + शब्द) · तस्मिन् (loc. sg. m. — in that) · गच्छति (loc. sg. m. pres. ptc. of √gam — going) · पार्थिवे (loc. sg. m. — king) · प्रासादवरशृङ्गस्थाः (nom. pl. f. — stationed on the peaks of fine palaces: प्रासाद + वर + शृङ्ग + स्थ; printed शूङ्ग) · परया (instr. sg. f. — with supreme) · नृपशोभया (instr. sg. f. — royal splendour: नृप + शोभा)
 
 **Imagery, sound & craft:** *Kilakilā-śabda* — the gleeful uproar: a city cheering its own departure.
 
@@ -150,7 +150,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** The women there gazed on that hero, maker of his own fame, like Śakra, slayer of foes, warder of enemy elephants.
 
-**Word-by-word:** *dadarśuḥ taṃ striyaḥ tatra śūram ātma-yaśaskaram* (the women there gazed on that hero, maker of his own renown) · *śakra-upamam amitra-ghnaṃ para-vāraṇa-vāraṇam* (equal to Śakra, slayer of foes, a warder of enemy elephants).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Ātma-yaśaskaram* — self-renowned: fame as something the king manufactures and carries.
 
@@ -164,7 +164,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Beholding him there, the throngs of women took him for the thunderbolt-handed [Indra]: "This is that tiger among men, of Vasu-like valour in battle —"
 
-**Word-by-word:** *paśyantaḥ strī-gaṇāḥ tatra vajra-pāṇiṃ sma menire* (beholding him there, the throngs of women took him for the thunderbolt-handed one) · *ayaṃ saḥ puruṣa-vyāghraḥ raṇe vasu-parākramaḥ* (this is that tiger among men, of Vasu-like prowess in battle).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sma menire* — they thought him: mistaken identity as the city's official theology.
 
@@ -178,7 +178,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** "Encountering whose arm-strength, unfriendly hosts cease to be in battle!" — speaking such words, those women, out of affection for the lord of men —
 
-**Word-by-word:** *yasya bāhu-balaṃ prāpya na bhavanti asuhṛd-gaṇāḥ* (encountering whose arm-strength, unfriendly hosts cease to be) · *iti vācaḥ bruvantyaḥ tāḥ sa-striyaḥ premṇā narādhipam* (speaking such words, those women, out of affection for the lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The praise completes the Indra-image with a dissolving-enemies clause: presence as annihilation.
 
@@ -192,7 +192,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** They praised him and loosed flower-showers upon his head; praised on all sides here and there by foremost Brahmins —
 
-**Word-by-word:** *tuṣṭuvuḥ puṣpa-vṛṣṭīḥ ca sasṛjuḥ tasya mūrdhani* (they praised him and loosed flower-showers upon his head) · *tatra tatra ca vipra-indraiḥ stūyamānaḥ samantataḥ* (praised on all sides here and there by foremost Brahmins).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Puṣpa-vṛṣṭīḥ* — flower-rain: the women's tribute falls as weather on the king.
 
@@ -208,7 +208,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** He sallied forth with supreme delight to the forest, desiring to kill deer; him, like the king of the gods, gone upon a rutting elephant's shoulder —
 
-**Word-by-word:** *niryayau parama-prītyā vanaṃ mṛga-jighāṃsayā* (he sallied forth with supreme delight to the forest, desiring to kill deer) · *taṃ deva-rāja-pratimaṃ mattavāraṇa-dhūrgatam* (him, resembling the king of the gods, mounted on a rutting elephant's yoke-shoulder).
+**Word-by-word:** निर्ययौ (perf. 3 sg. of nis-√yā — went forth) · परमप्रीत्या (instr. sg. f. — with great joy: परम + प्रीति) · वनम् (acc. sg. n. — forest) · मृगजिघांसया (instr. sg. f. — with desire to hunt deer: मृग + जिघांसा) · तम् (acc. sg. m. — him) · देवराजप्रतिमम् (acc. sg. m. — like the king of gods: देवराज + प्रतिम) · मत्तवारणधूर्गतम् (acc. sg. m. — mounted on a rutting elephant: मत्त + वारण + धुर् + गत; printed धूर्)
 
 **Imagery, sound & craft:** *Deva-rāja-pratima* — image of the god-king: the Indra-guess of 1.90.11 now narrated as likeness.
 
@@ -222,7 +222,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** The twice-born, Kṣatriyas, and the other orders followed him as he departed; growing [in honour], they beheld him with blessings and with victory-cries.
 
-**Word-by-word:** *dvija-kṣatriya-vaiśya-śūdrāḥ* (twice-born, Kṣatriyas, Vaiśyas, and Śūdras) · *niryāntam anujagmire dadṛśuḥ vardhamānāḥ te āśīrbhiḥ ca jayena ca* (they followed him as he departed; they beheld him glorified with blessings and victory-cries).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The four orders in procession: the whole society walks its king to the gate.
 
@@ -236,7 +236,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Citizens and countryfolk followed him a long way; then they turned back afterwards, having been given leave by the king.
 
-**Word-by-word:** *sūdūram anujagmuḥ taṃ pausa-jānapadāḥ tathā* (citizens and countryfolk followed him a long way) · *nyavartanta tataḥ paścāt anujñātāḥ nṛpeṇa ha* (then they turned back afterwards, having been given leave by the king).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anujñātāḥ* — given leave: even affection retires on royal permission.
 
@@ -250,7 +250,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Then with a Garuḍa-like chariot the lord of the earth filled the earth with [its] roar, and heaven likewise.
 
-**Word-by-word:** *suparṇa-pratimena atha rathena vasudhā-adhipaḥ* (then with a Garuḍa-like chariot, the lord of the earth) · *mahīm āpūrayām āsa ghoṣeṇa tridivaṃ tathā* (filled the earth with [its] roar, and heaven likewise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Suparṇa-pratima* — Garuḍa-like: the vehicle borrows the sun-bird's speed and heaven-filling voice.
 
@@ -266,7 +266,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Going on, the wise [king] beheld a forest like Nandana, strewn with bilva, arka, and khadira, crowded with kapittha and dhava.
 
-**Word-by-word:** *saḥ gacchan dadarśa dhīmān nandana-pratimaṃ vanam* (going on, the wise one beheld a Nandana-like forest) · *bilva-arka-khadira-ākīrṇa kapittha-dhava-saṅkulam* (strewn with bilva, arka, and khadira, crowded with kapittha and dhava).
+**Word-by-word:** सः (nom. sg. m. — he) · गच्छन् (nom. sg. m. pres. ptc. of √gam — going) · ददर्श (perf. 3 sg. of √dṛś — saw; printed ददशे) · धीमान् (nom. sg. m. — wise) · नन्दनप्रतिमम् (acc. sg. n. — like Nandana: नन्दन + प्रतिम; printed न्दन) · वनम् (acc. sg. n. — forest) · बिल्वार्कखदिराकीर्णम् (acc. sg. n. — strewn with bilva, arka and khadira: बिल्व + अर्क + खदिर + आकीर्ण) · कपित्थधवसंकुलम् (acc. sg. n. — crowded with kapittha and dhava: कपित्थ + धव + संकुल)
 
 **Imagery, sound & craft:** Three trees strewn, two trees crowded: botanical density as the forest's first description.
 
@@ -280,7 +280,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Rugged, covered with mountain-tumbled boulders; waterless and manless, and stretched out for many yojanas —
 
-**Word-by-word:** *viṣamaṃ parvata-srastaiḥ raśmabhiḥ ca samāvṛtam* (rugged, covered with mountain-tumbled boulders) · *nirjalaṃ nirmanuṣyaṃ ca bahu-yojanam āyatam* (waterless and manless, and stretched out for many yojanas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Nirjalaṃ nirmanuṣyam* — waterless, manless: the twin negatives empty the paradise of 1.90.18.
 
@@ -294,7 +294,7 @@ Janamejaya asks to hear in truth the birth and deeds of the wise Bharata, the or
 
 **What happens:** Filled with deer, with fierce lions, and with other forest-dwellers too — that forest, [entered by] the tiger among men with attendants, army, and mounts —
 
-**Word-by-word:** *mṛga-siṃhaiḥ vṛtaṃ ghoraiḥ anyaiḥ ca api vane-caraiḥ* (filled with deer, fierce lions, and other forest-dwellers too) · *tat vanaṃ manuja-vyāghraḥ sa-bhṛtya-bala-vāhanaḥ* (that forest, the tiger among men with attendants, army, and mounts).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Manuja-vyāghra* enters the beasts' country: tiger meeting lions on their own census.
 

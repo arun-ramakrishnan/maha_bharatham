@@ -20,7 +20,7 @@ Group of verses 21–22 of adhyāya 195.
 
 **What happens:** Nor is this pleasing to us, dear son, which you now desire to do; restrain your mind from the sin of destroying all the worlds.
 
-**Word-by-word:** न चैतन्नः प्रियं तात यदिदं कर्तुमिच्छसि। नियच्छेदं मनः पापात्सर्वलोकपराभवात्
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · एतत् (nom. sg. n. of एतद् — this) · नः (gen. pl. of अस्मद् — to us) · प्रियम् (nom. sg. n. — dear) · तात (voc. sg. m. — O dear one) · यत् (indecl. — that) · इदम् (nom. sg. n. of इदम् — this) · कर्तुम् (infinitive of √कृ — to do) · इच्छसि (pres. 2 sg. of √इष् — you wish) · नियच्छ (imper. 2 sg. of नि + √यम् — restrain) · इदम् (acc. sg. n. of इदम् — this) · मनः (acc. sg. n. of मनस् — mind) · पापात् (abl. sg. n. — from evil) · सर्वलोकपराभवात् (abl. sg. m. — from the overthrow of all worlds: सर्व all + लोक world + पराभव overthrow)
 
 > मा वधीः क्षत्रियांस्तात न लोकान्सप्त पुत्रक। दूषयन्तं तपस्तेजः क्रोधमुत्पतितं जहि
 
@@ -28,7 +28,7 @@ Group of verses 21–22 of adhyāya 195.
 
 **What happens:** Do not slay the kṣatriyas, O child, nor the seven worlds, my son! Slay instead this arisen anger that taints the radiance of your austerity!’
 
-**Word-by-word:** मा वधीः क्षत्रियांस्तात न लोकान्सप्त पुत्रक। दूषयन्तं तपस्तेजः क्रोधमुत्पतितं जहि
+**Word-by-word:** मा (indecl. — do not) · वधीः (aor. 2 sg. of √हन् — slay) · क्षत्रियान् (acc. pl. m. — kṣatriyas) · तात (voc. sg. m. — O dear one) · न (indecl. — not) · लोकान् (acc. pl. m. — worlds) · सप्त (num. — seven) · पुत्रक (voc. sg. m. — O dear son) · दूषयन्तम् (caus. pres. part. acc. sg. m. of √दूष् — corrupting) · तपस्तेजः (acc. sg. n. — the fire of austerity: तपस् austerity + तेजस् fire) · क्रोधम् (acc. sg. m. — anger) · उत्पतितम् (pp. acc. sg. m. of उत् + √पत् — arisen) · जहि (imper. 2 sg. of √हन् — strike down)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 

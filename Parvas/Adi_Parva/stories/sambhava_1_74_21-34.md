@@ -20,7 +20,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "To be praised and venerated ever by me [is] your father, O fair one. Whatever wish you desire, Devayānī, bright-smiling — that to you I shall grant, even if hard to obtain."
 
-**Word-by-word:** *stutyo vandyaś ca satataṃ mayā tātaś ca te śubhe* (to-be-praised and venerated constantly by me [is] your father, O fair one) · *yaṃ kāmam abhikāmāsi devayāni śuci-smite* (whatever desire you desire, Devayānī, bright-smiled) · *tat te 'haṃ sampadāsyāmi yadi vāpi hi durlabham* (that to you I shall bestow, even if hard-to-get).
+**Word-by-word:** स्तुत्यः (nom. sg. m. — praiseworthy) · वन्द्यः (nom. sg. m. — adorable) · च (indecl. — and) · सततम् (indecl. — always) · मया (instr. sg. — by me) · तातः (nom. sg. m. — father) · च (indecl. — and) · ते (gen. sg. — your) · शुभे (voc. sg. f. — O auspicious one) · यम् (acc. sg. m. — whatever) · कामम् (acc. sg. m. — desire) · अभिकामा (nom. sg. f. — desiring; printed अभिकामाऽसि = अभिकामा + असि) · असि (pres. 2 sg. of √as — you are) · देवयानि (voc. sg. f. — O Devayānī) · शुचिस्मिते (voc. sg. f. — O one of pure smile: शुचि + स्मित) · तत् (acc. sg. n. — that) · ते (gen. sg. — to you; printed तेऽहं = ते + अहम्) · अहम् (nom. sg. — I) · संप्रदास्यामि (fut. 1 sg. of sam-pra-√dā — I shall give) · यदि (indecl. — if) · वा (indecl. — or) · अपि (indecl. — even) · हि (indecl. — for) · दुर्लभम् (nom. sg. n. — hard to obtain)
 
 **Imagery, sound & craft:** A three-line cell: praise, blank cheque, the hard-to-obtain clause underlined.
 
@@ -34,7 +34,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "As maidservant with a thousand maidens, Śarmiṣṭhā I desire. After me there let her go where my father shall give [me]."
 
-**Word-by-word:** *dāsīṃ kanyā-sahasreṇa śarmiṣṭhām abhikāmaye* (as maidservant, with a thousand maidens, Śarmiṣṭhā I desire) · *anu māṃ tatra gacchet sā yatra dadyāc ca me pitā* (after me there let her go, where my father shall give [me in marriage]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The terms are precise: the assailant, a thousand attendants, and follows to the marriage-city.
 
@@ -48,7 +48,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "Arise, go, O nurse; Śarmiṣṭhā quickly bring. And whatever wish Devayānī desires — let her do that!"
 
-**Word-by-word:** *uttiṣṭha tvaṃ gaccha dhātri śarmiṣṭhāṃ śīghram ānaya* (arise, go, O nurse; Śarmiṣṭhā quickly bring) · *yaṃ ca kāmayate kāmaṃ devayānī karotu tam* (and whatever wish Devayānī desires, let her make that).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The command structure cascades: king to nurse to princess — the terms descend the household like an order.
 
@@ -62,7 +62,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "One should abandon one for a family's sake, and for a village's sake a family; a village for a realm's sake, for the self's sake the earth."
 
-**Word-by-word:** *tyajed ekaṃ kulasyaarthe grāmārthe ca kulaṃ tyajet* (one should abandon one for the family's sake, and for the village's a family) · *grāmaṃ janapadasyārthe ātmārthe pṛthivīṃ tyajet* (a village for the realm's sake — cell prints *जनपदस्यारथे* — for the self's sake the earth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The famous sacrifice-ladder: one, family, village, realm, earth — each rung a price.
 
@@ -78,7 +78,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** Then the nurse there having gone spoke a word to Śarmiṣṭhā: "Arise, good [one], Śarmiṣṭhā; to your kinsmen bring welfare!"
 
-**Word-by-word:** *tato dhātrī tatra gatvā śarmiṣṭhāṃ vākyam abravīt* (then the nurse there having gone spoke a word to Śarmiṣṭhā) · *uttiṣṭha bhadre śarmiṣṭhe jñātīnāṃ sukham āvaha* (arise, good one, Śarmiṣṭhā; to kinsmen bring happiness).
+**Word-by-word:** ततः (indecl. — then) · धात्री (nom. sg. f. — nurse) · तत्र (indecl. — there) · गत्वा (gerund of √gam — having gone) · शर्मिष्ठाम् (acc. sg. f. — Śarmiṣṭhā) · वाक्यम् (acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. of √brū — said) · उत्तिष्ठ (imper. 2 sg. of ut-√sthā — rise) · भद्रे (voc. sg. f. — O good lady) · शर्मिष्ठे (voc. sg. f. — O Śarmiṣṭhā) · ज्ञातीनाम् (gen. pl. m. — of relatives) · सुखम् (acc. sg. n. — happiness) · आवह (imper. 2 sg. of ā-√vah — bring)
 
 **Imagery, sound & craft:** The summons is framed as rescue: your kinsmen's welfare rides on your compliance.
 
@@ -92,7 +92,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "The brāhmaṇa is abandoning [his] disciples, urged on by Devayānī. Whatever wish she desires — that is to be done today by you, O blameless one."
 
-**Word-by-word:** *tyajati brāhmaṇaḥ śiṣyān devayānyā pracoditaḥ* (abandons the brāhmaṇa [his] disciples, urged by Devayānī) · *sā yaṃ kāmayate kāmaṃ sa kāryo 'dya tvayānaghe* (whatever wish she desires, that [is] to be done today by you, O sinless).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anaghe* — O blameless one — the nurse acquits her in the address while delivering the sentence.
 
@@ -106,7 +106,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "Whatever wish she desires, I shall do that today. If thus Śukra summons me for Devayānī's sake indeed, through my fault let not Śukra go, nor Devayānī on my account."
 
-**Word-by-word:** *yaṃ sā kāmayate kāmaṃ karavāṇy aham adya tam* (whatever wish she desires, I shall do that today) · *yady evam āhvayec chukro devayānī-kṛte hi mām* (if thus Śukra summons me for Devayānī's sake indeed) · *mad-doṣān māgamac chukro devayānī ca mat-kṛte* (through my fault let not Śukra go — cell prints *मागमच्छुक्रो* — nor Devayānī on my account).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line acceptance: consent, condition, and the refusal to be the cause of two departures.
 
@@ -120,7 +120,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** Then by a thousand maidens surrounded, by palanquin then, at her father's command hurried, she came forth from the foremost city.
 
-**Word-by-word:** *tataḥ kanyā-sahasreṇa vṛtā śibikayā tadā* (then by a thousand maidens surrounded, by litter then) · *pitur niyogāt tvaritā niścakrāma puro-ttamāt* (at her father's behest hurried, she came out from the best city).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The procession is regal in form — palanquin, thousand maids — servitude arriving as state visit.
 
@@ -136,7 +136,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "I, with a thousand maidservants, [am] your maidservant [and] attendant. After you there I shall go, where your father shall give [you]."
 
-**Word-by-word:** *ahaṃ dāsī-sahasreṇa dāsī te paricārikā* (I, with a thousand maidservants, [am] your maidservant, attendant) · *anu tvāṃ tatra yāsyāmi yatra dāsyati te pitā* (after you there I shall go, where your father shall give [you]).
+**Word-by-word:** अहम् (nom. sg. — I) · दासीसहस्रेण (instr. sg. n. — with a thousand female slaves: दासी + सहस्र) · दासी (nom. sg. f. — slave) · ते (gen. sg. — your) · परिचारिका (nom. sg. f. — attendant) · अनु (indecl. — after) · त्वाम् (acc. sg. — you) · तत्र (indecl. — there) · यास्यामि (fut. 1 sg. of √yā — I shall go) · यत्र (indecl. — where) · दास्यति (fut. 3 sg. of √dā — will give) · ते (gen. sg. — your) · पिता (nom. sg. m. — father)
 
 **Imagery, sound & craft:** *Dāsī... paricārikā* — maid, attendant — the titles stacked to leave no ambiguity.
 
@@ -150,7 +150,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "'Of a praising one the daughter [am] I — your [father]; of a begging, of a gift-accepting. Of the praised one the daughter, how will you be a maidservant?'"
 
-**Word-by-word:** *stuvato duhitāhaṃ te yācataḥ pratigṛhnataḥ* (of a praising one the daughter am I — yours; of a begging, of a gift-accepting) · *stūyamānasya duhitā kathaṃ dāsī bhaviṣyasi* (of the praised one the daughter — how will you be a maidservant?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The insult's participles return as a question — the feud's thesis tested against its settlement.
 
@@ -164,7 +164,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "By whatever means, to distressed kinsmen one should bring welfare. Therefore after you I shall follow, where your father shall give [you]."
 
-**Word-by-word:** *yena kenacid ārtānāṃ jñātīnāṃ sukham āvahet* (by whatever means, to distressed kinsmen one should bring happiness) · *atas tvām anuyāsyāmi tatra dāsyati te pitā* (therefore after you I shall follow, there your father shall give [you]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Her acceptance rests on the kinship-welfare maxim — the same ladder her father invoked (1.74.24), now in her own voice.
 
@@ -180,7 +180,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** Servitude-state having been promised by Vṛṣaparvan's daughter, Devayānī, O best of kings, to her father a word spoke.
 
-**Word-by-word:** *pratiśrute dāsa-bhāve duhitrā vṛṣaparvaṇaḥ* (servitude-state promised by Vṛṣaparvan's daughter) · *devayānī nṛpa-śreṣṭha pitaraṃ vākyam abravīt* (Devayānī, O best of kings, to her father a word spoke).
+**Word-by-word:** प्रतिश्रुते (loc. sg. m. — promised) · दासभावे (loc. sg. m. — in servitude: दास + भाव) · दुहित्रा (instr. sg. f. — by the daughter) · वृषपर्वणः (gen. sg. m. — of Vṛṣaparvan) · देवयानी (nom. sg. f. — Devayānī) · नृपश्रेष्ठ (voc. sg. m. — best of kings) · पितरम् (acc. sg. m. — father) · वाक्यम् (acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. of √brū — said)
 
 **Imagery, sound & craft:** *Dāsa-bhāve* — in the state of servanthood — the promise is registered before satisfaction is declared.
 
@@ -194,7 +194,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** "I enter the city, father; satisfied am I, O best of twice-born. Unfailing your knowledge [is], and lore-power [is] yours."
 
-**Word-by-word:** *praviśāmi puraṃ tāta tuṣṭā 'smi dvija-sattama* (I enter the city, father; satisfied am I, O best of twice-born) · *amoghaṃ tava vijñānam asti vidyā-balaṃ ca te* (unfailing your knowledge is; and lore-power is yours).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The boycott ends with a compliment to the father's unfailing *vijñāna* — satisfaction phrased as certification.
 
@@ -208,7 +208,7 @@ Vṛṣaparvan, prostrate, offers: your father is ever to be praised and venerat
 
 **What happens:** Thus addressed by [his] daughter, that twice-born-best, greatly famed, entered the city joyful, honoured by all the Dānavas.
 
-**Word-by-word:** *evam ukto duhitrā sa dvija-śreṣṭho mahā-yaśāḥ* (thus addressed by his daughter, that twice-born-best, great-famed — cell prints *द्िजश्रेष्ठो*) · *praviveśa puraṃ hṛṣṭaḥ pūjitaḥ sarva-dānavaiḥ* (entered the city joyful, honoured by all the Dānavas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The re-entry is triumphal — honoured by the very court that was just deeded.
 

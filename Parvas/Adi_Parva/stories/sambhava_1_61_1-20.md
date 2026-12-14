@@ -24,7 +24,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** Vaiśaṃpāyana announces: hear how the five Pāṇḍavas fell into conflict with the sons of Dhṛtarāṣṭra.
 
-**Word-by-word:** *śṛṇu rājan* (hear, O king) · *yathā* (how) · *vīrāḥ pañca pāṇḍavāḥ* (the five heroic Pāṇḍavas) · *virodham anvagacchanta* (came into conflict) · *dhārtarāṣṭraiḥ durātmabhiḥ* (with the wicked-minded sons of Dhṛtarāṣṭra).
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · राजन् (voc. sg. m. of राजन् — O king) · यथा (indecl. — how) · वीराः (nom. pl. m. — heroes) · भ्रातरः (nom. pl. m. of भ्रातृ — brothers) · पञ्च (nom. pl. m. — five) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · विरोधम् (acc. sg. m. — conflict) · अन्वगच्छन्त (imperf. 3 pl. of अनु + √गम् — entered into) · धार्तराष्ट्रैः (printed धार्तराष्टर्, read धार्तराष्ट्रैः; instr. pl. m. — with the Dhārtarāṣṭras) · दुरात्मभिः (instr. pl. m. — with the wicked-minded: दुर् + आत्मन्)
 
 **Imagery, sound & craft:** The first word is an imperative: the epic begins as an address, not a narrative.
 
@@ -38,7 +38,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** He bows to his teacher with mind, intellect, and absorption, and honors the twice-born and the learned.
 
-**Word-by-word:** *gurave praṅgamaskṛtya* (having bowed to the teacher) · *mano-buddhi-samādhibhiḥ* (with mind, intellect, concentration) · *dvijān sarvān* (all twice-born).
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · राजन् (voc. sg. m. of राजन् — O king) · यथा (indecl. — how) · वीराः (nom. pl. m. — heroes) · भ्रातरः (nom. pl. m. of भ्रातृ — brothers) · पञ्च (nom. pl. m. — five) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · विरोधम् (acc. sg. m. — conflict) · अन्वगच्छन्त (imperf. 3 pl. of अनु + √गम् — entered into) · धार्तराष्ट्रैः (printed धार्तराष्टर्, read धार्तराष्ट्रैः; instr. pl. m. — with the Dhārtarāṣṭras) · दुरात्मभिः (instr. pl. m. — with the wicked-minded: दुर् + आत्मन्)
 
 **Imagery, sound & craft:** The triad mind-intellect-absorption is a yogic offering: the whole mental being is bent in respect.
 
@@ -54,7 +54,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** He promises to proclaim the whole vision of Vyāsa, famous in all worlds and of boundless splendor.
 
-**Word-by-word:** *mahā-ṛṣeḥ viśrutasya* (of the great seer, widely famed) · *sarvallokeṣu* (in all worlds) · *mataṃ kṛtsnam* (the entire vision) · *vyāsasya amitatejasaḥ* (of Vyāsa of boundless splendor).
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · राजन् (voc. sg. m. of राजन् — O king) · यथा (indecl. — how) · वीराः (nom. pl. m. — heroes) · भ्रातरः (nom. pl. m. of भ्रातृ — brothers) · पञ्च (nom. pl. m. — five) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · विरोधम् (acc. sg. m. — conflict) · अन्वगच्छन्त (imperf. 3 pl. of अनु + √गम् — entered into) · धार्तराष्ट्रैः (printed धार्तराष्टर्, read धार्तराष्ट्रैः; instr. pl. m. — with the Dhārtarāṣṭras) · दुरात्मभिः (instr. pl. m. — with the wicked-minded: दुर् + आत्मन्)
 
 **Imagery, sound & craft:** "Entire vision" (*mataṃ kṛtsnam*) is a bold claim of completeness.
 
@@ -68,7 +68,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** Finding the king a worthy vessel, the stirring of his teacher's lips urges his mind on.
 
-**Word-by-word:** *śrotuṃ pātraṃ* (a worthy vessel for hearing) · *bhāratīṃ kathām* (the Bhārata story) · *guroḥ vaktra-parispandaḥ* (the stirring of the teacher's lips).
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · राजन् (voc. sg. m. of राजन् — O king) · यथा (indecl. — how) · वीराः (nom. pl. m. — heroes) · भ्रातरः (nom. pl. m. of भ्रातृ — brothers) · पञ्च (nom. pl. m. — five) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · विरोधम् (acc. sg. m. — conflict) · अन्वगच्छन्त (imperf. 3 pl. of अनु + √गम् — entered into) · धार्तराष्ट्रैः (printed धार्तराष्टर्, read धार्तराष्ट्रैः; instr. pl. m. — with the Dhārtarāṣṭras) · दुरात्मभिः (instr. pl. m. — with the wicked-minded: दुर् + आत्मन्)
 
 **Imagery, sound & craft:** The teacher's lips stirring is a vivid, almost physical image of inspiration.
 
@@ -82,7 +82,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** He previews: the dissension over the kingdom, born of dice, and the forest exile.
 
-**Word-by-word:** *rājyārthe* (for the kingdom's sake) · *dyūta-saṃbhūtaḥ* (arising from the dice) · *vanavāsaḥ* (forest dwelling).
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · राजन् (voc. sg. m. of राजन् — O king) · यथा (indecl. — how) · वीराः (nom. pl. m. — heroes) · भ्रातरः (nom. pl. m. of भ्रातृ — brothers) · पञ्च (nom. pl. m. — five) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · विरोधम् (acc. sg. m. — conflict) · अन्वगच्छन्त (imperf. 3 pl. of अनु + √गम् — entered into) · धार्तराष्ट्रैः (printed धार्तराष्टर्, read धार्तराष्ट्रैः; instr. pl. m. — with the Dhārtarāṣṭras) · दुरात्मभिः (instr. pl. m. — with the wicked-minded: दुर् + आत्मन्)
 
 **Imagery, sound & craft:** The chain dice–kingdom–exile compresses the epic's cause and consequence.
 
@@ -96,7 +96,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** And how the war that destroyed the earth came about: all this I will narrate as you ask.
 
-**Word-by-word:** *pṛthivī-kṣayakārakam* (causing earth's destruction) · *kathayiṣyāmi* (I shall narrate) · *pṛcchate* (to you asking).
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · राजन् (voc. sg. m. of राजन् — O king) · यथा (indecl. — how) · वीराः (nom. pl. m. — heroes) · भ्रातरः (nom. pl. m. of भ्रातृ — brothers) · पञ्च (nom. pl. m. — five) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · विरोधम् (acc. sg. m. — conflict) · अन्वगच्छन्त (imperf. 3 pl. of अनु + √गम् — entered into) · धार्तराष्ट्रैः (printed धार्तराष्टर्, read धार्तराष्ट्रैः; instr. pl. m. — with the Dhārtarāṣṭras) · दुरात्मभिः (instr. pl. m. — with the wicked-minded: दुर् + आत्मन्)
 
 **Imagery, sound & craft:** "Earth-destroying war" is the epic's grandest and grimmest phrase.
 
@@ -112,7 +112,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** After their father's death they return from the forest and quickly master Veda and bow.
 
-**Word-by-word:** *mṛte pitari* (when the father had died) · *vanād etya* (coming from the forest) · *svamandiram* (their own home) · *vede dhanuṣi ca* (in Veda and bow).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The pair "Veda and bow" sums up the Kṣatriya ideal: word and weapon.
 
@@ -126,7 +126,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** The Kurus cannot bear the Pāṇḍavas' strength, popularity, fortune, and fame.
 
-**Word-by-word:** *satva-vīryaujaḥ saṃpannān* (endowed with fortitude, vigor, vitality) · *nyaurasaṃmatān* (approved by the citizens) · *nāmṛṣyan* (could not endure).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The list of virtues is the anatomy of envy.
 
@@ -140,7 +140,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** Duryodhana, Karṇa, and Śakuni begin various plots to seize and banish them.
 
-**Word-by-word:** *krūraḥ* (cruel) · *kṛṣṇaḥ* (sic: Karṇa in the store's garbled line) · *saha saubalaḥ* (with Śakuni, son of Subala) · *nigraha-nirvāsān* (capture and banishment).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The trio is named like a conspiracy's cast list.
 
@@ -154,7 +154,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** Duryodhana, in the kuliṅga's spirit, harasses the Pāṇḍavas by many means for the kingdom.
 
-**Word-by-word:** *kuliṅgasya mate sthitaḥ* (settled in the kuliṅga bird's mind) · *rājya-hetor* (for the kingdom's sake) · *apīḍayat* (tormented).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The kuliṅga bird is a proverbial image of cunning; the epic loves animal-tropes for character.
 
@@ -168,7 +168,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** Duryodhana gives Bhīma poison, but Vṛkodara digests it with his food.
 
-**Word-by-word:** *dadāv atha viṣam* (then gave poison) · *bhīmāya* (to Bhīma) · *jarayām āsa* (digested) · *sahān nena* (together with food).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The joke inside the myth: poison as one more dish for the wolf-belly.
 
@@ -182,7 +182,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** They bind sleeping Bhīma at Pramāṇakoṭi, throw him into the Gaṅgā, and return.
 
-**Word-by-word:** *prāṇakoṭyāṃ susuptam* (deep asleep at Pramāṇakoṭi) · *badhvā* (having bound) · *toyeṣu gaṅgāyāḥ* (in the Gaṅgā's waters).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The river becomes a cradle of survival.
 
@@ -196,7 +196,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** Kuntī's son wakes, breaks his bonds, and rises pain-free.
 
-**Word-by-word:** *vibuddhaḥ* (awakened) · *saṃchidya bandhanam* (having cut the bonds) · *gata-vyathaḥ* (free of pain/anguish).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** Rising from water free of pain echoes a birth-myth.
 
@@ -210,7 +210,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** Sleeping Bhīma is bitten everywhere by black venomous snakes, yet the foeman-slayer does not die.
 
-**Word-by-word:** *āśīviṣaiḥ kṛṣṇasarpaiḥ* (by black venomous snakes) · *sarveṣu aṅgadeśeṣu* (on every limb) · *na mamāra* (he did not die).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The "black serpent" here is sinister; in the frame story serpents were victims: the epic's irony.
 
@@ -224,7 +224,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** In each plot, the great-minded Vidura is vigilant to free them and counter it.
 
-**Word-by-word:** *viprakāreṣu* (in hostile acts) · *mahāmatiḥ* (high-minded) · *mokṣaṇe pratikāre ca* (in delivering and countering) · *avahitaḥ* (vigilant).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** Vidura is the quiet counterweight to the whole Kaurava machine.
 
@@ -238,7 +238,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** As Indra in heaven brings happiness, so Vidura always brings it to the Pāṇḍavas.
 
-**Word-by-word:** *svarggasthaḥ śakraḥ* (Śakra in heaven) · *jīvalokasya sukhāvahaḥ* (bringer of happiness to the living world) · *tathā viduraḥ api* (so Vidura too).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The Indra simile, used earlier for the king, is now turned to the uncle: a quiet echo.
 
@@ -252,7 +252,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** When secret and open schemes fail, since destiny protects them for a future purpose.
 
-**Word-by-word:** *saṃvṛtaiḥ vivṛtaiḥ api* (hidden and open) · *na aśakat hantum* (could not kill) · *daiva-bhāvya-artha-rakṣitān* (guarded by destiny for what is to be).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** "Guarded by destiny for a future purpose" is the epic's theology in one compound.
 
@@ -266,7 +266,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** He counsels with ministers, gets Dhṛtarāṣṭra's consent, and orders a lac house.
 
-**Word-by-word:** *saṃmantrya sacivaiḥ* (having counseled with ministers) · *dhṛtarāṣṭram anujñāpya* (having got Dhṛtarāṣṭra's consent) · *jātuṣaṃ gṛham* (lac house).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The lac house is a brilliant image: a home that is a trap, sweet-smelling and flammable.
 
@@ -280,7 +280,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** The king, Ambikā's son, lodges them there to please his son, then sends them away from hunger for royal pleasure.
 
-**Word-by-word:** *amitaujasaḥ* (of boundless energy) · *sutapriyaiṣī* (seeking his son's good) · *ambikāsutaḥ* (Dhṛtarāṣṭra, son of Ambikā) · *rājyabhogabubhukṣayā* (out of hunger for royal enjoyment).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** "Hunger for royal enjoyment" is the epic's sharp judgment of the blind king.
 
@@ -294,7 +294,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 **What happens:** They leave the elephant-named city together, with Kṣattṛ (Vidura) as counselor.
 
-**Word-by-word:** *nagarāt nāgasāhvayāt* (from the elephant-named city, Hāstinapura) · *prasthāne* (at departure) · *mantrī kṣattā* (the counselor Kṣattṛ/Vidura).
+**Word-by-word:** मृते (loc. sg. m. pp. of √मृ — when dead) · पितरि (loc. sg. m. of पितृ — father) · ते (nom. pl. m. of तद् — those) · वीराः (nom. pl. m. — heroes) · वनात् (abl. sg. n. — from the forest) · एत्य (printed वनादेत्य, read वनात् एत्य; gerund of आ + √इ — coming) · स्वमन्दिरम् (acc. sg. n. — her own home: स्व + मन्दिर) · नचिरात् (indecl. — before long) · एव (printed नचिरादेव, read नचिरात् एव; indecl. — indeed) · विद्वांसः (printed विद्धांसो, read विद्वांसः; nom. pl. m. — learned) · वेदे (loc. sg. m. — in the Veda) · धनुषि (loc. sg. n. — in the bow) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became)
 
 **Imagery, sound & craft:** The city's name ("elephant-named") is a nice etymological flourish.
 

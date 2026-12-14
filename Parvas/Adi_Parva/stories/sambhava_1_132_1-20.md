@@ -19,7 +19,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** Vaiśampāyana said: "The strongest's best being born, Pāṇḍu became thought-absorbed: 'How another son of mine in the world best might be…'"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *jāte balavatāṃ śreṣṭhe pāṇḍuḥ cintā-paraḥ abhavat* (after the foremost of the strong was born, Pāṇḍu became absorbed in thought) · *katham anyaḥ mama sutaḥ loke śreṣṭhaḥ bhavet iti* ("How might another son of mine become the foremost in the world?")
+**Word-by-word:** जाते (loc. sg. m. of जात — when born) · बलवताम् (gen. pl. m. — of the strong) · श्रेष्ठे (loc. sg. m. — foremost) · पाण्डुः (nom. sg. m. — Pāṇḍu) · चिन्तापरः (nom. sg. m. — absorbed in thought: चिन्ता + पर) · अभवत् (imperf. 3 sg. of √भू — became) · कथम् (indecl. — how) · अन्यः (nom. sg. m. — another) · मम (gen. sg. of अस्मद् — my) · सुतः (nom. sg. m. — son) · लोके (loc. sg. m. — in the world) · श्रेष्ठः (nom. sg. m. — foremost) · भवेत् (opt. 3 sg. of √भू — might become) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** *cintāparaḥ* — thought-absorbed: Bhīma's birth (the strongest's best) sets the father thinking, envy converted into theology.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "'On destiny and on human effort this world rests established; therein destiny however by means joined with time is attained…'"
 
-**Word-by-word:** *daive puruṣa-kāre ca lokaḥ ayaṃ sampratiṣṭhitaḥ* (this world rests upon both destiny and human effort) · *tatra daivaṃ tu vidhinā kāla-yuktena labhyate* (and therein destiny is attained through proper means joined with the right time)
+**Word-by-word:** दैवे (loc. sg. n. — in destiny) · पुरुषकारे (loc. sg. m. — in human effort: पुरुष + कार) · च (indecl. — and) · लोकः (nom. sg. m. — world) · अयम् (nom. sg. m. of इदम् — this) · संप्रतिष्ठितः (pp. nom. sg. m. of सम् + प्रति + √स्था — rests upon) · तत्र (indecl. — therein) · दैवम् (nom. sg. n. — destiny) · तु (indecl. — but) · विधिना (instr. sg. m. — through proper means) · कालयुक्तेन (instr. sg. n. — joined with the right time: काल + युक्त) · लभ्यते (pres. 3 sg. passive of √लभ् — is attained)
 
 **Imagery, sound & craft:** The twin pillars — *daiva* and *puruṣakāra*, destiny and effort: the world resting on two legs, Pāṇḍu about to push on both.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Indra indeed, king of the gods, chief — so heard by us; immeasurable-strength-and-energy, valiant, boundless-splendoured…"
 
-**Word-by-word:** *indraḥ hi rājā devānāṃ pradhānaḥ iti naḥ śrutam* (Indra, indeed, we have heard, is the chief king of the gods) · *aprameya-bala-utsāhaḥ vīryavān amita-dyutiḥ* (of immeasurable strength and energy, valiant, and of boundless splendor)
+**Word-by-word:** इन्द्रः (nom. sg. m. — Indra) · हि (indecl. — indeed) · राजा (nom. sg. m. — king) · देवानाम् (gen. pl. m. — of the gods) · प्रधानः (nom. sg. m. — chief) · इति (indecl. — thus) · नः (instr. pl. of अस्मद् — by us) · श्रुतम् (pp. nom. sg. n. of √श्रु — heard) · अप्रमेयबलोत्साहः (nom. sg. m. — of immeasurable strength and energy: अप्रमेय + बल + उत्साह) · वीर्यवान् (nom. sg. m. — valiant) · अमितद्युतिः (nom. sg. m. — of boundless splendour: अमित + द्युति)
 
 **Imagery, sound & craft:** *aprameya* — immeasurable: the father-shopping conducted in superlatives, each epithet a bid.
 
@@ -67,7 +67,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Him having gratified by austerity, a son I shall obtain mighty-strength; whom he will give me son, he preeminent shall be…"
 
-**Word-by-word:** *taṃ toṣayitvā tapasā putraṃ labsye mahā-balam* (having gratified him through austerity, I shall obtain a son of mighty strength) · *yaṃ dāsyati saḥ me putraṃ saḥ varīyān bhaviṣyati* (the son whom he will grant me shall be preeminent)
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · तोषयित्वा (gerund causative of √तुष् — having gratified) · तपसा (instr. sg. n. of तपस् — through austerity) · पुत्रम् (acc. sg. m. — son) · लप्स्ये (fut. 1 sg. middle of √लभ् — I shall obtain) · महाबलम् (acc. sg. m. — of mighty strength: महा + बल) · यम् (acc. sg. m. of यद् — whom) · दास्यति (fut. 3 sg. of √दा — will grant) · सः (nom. sg. m. of तद् — he) · मे (dat. sg. of अस्मद् — me) · पुत्रम् (acc. sg. m. — son) · सः (nom. sg. m. of तद् — he) · वरीयान् (nom. sg. m. comparative of उरु — preeminent) · भविष्यति (fut. 3 sg. of √भू — shall be)
 
 **Imagery, sound & craft:** *varīyān* — the comparative of choice: not best absolutely, but better than the last — brotherly rivalry as the rite's fuel.
 
@@ -83,7 +83,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Non-humans and humans in battle he shall slay; therefore in deed, mind, and speech I shall perform great austerity…'"
 
-**Word-by-word:** *amānuṣān mānuṣāṃś ca saṃgrāme saḥ haniṣyati* (he shall slay both non-human beings and humans in battle) · *karmaṇā manasā vācā tasmāt tapye mahat tapaḥ* (therefore, in deed, mind, and speech, I shall practice severe austerity)
+**Word-by-word:** अमानुषान् (acc. pl. m. — non-human beings: अ + मानुष) · मानुषान् (printed मानुषांश्, read मानुषान्; acc. pl. m. — humans) · च (indecl. — and) · संग्रामे (loc. sg. m. — in battle) · सः (nom. sg. m. of तद् — he) · हनिष्यति (fut. 3 sg. of √हन् — shall slay) · कर्मणा (instr. sg. n. of कर्मन् — in deed) · मनसा (instr. sg. n. of मनस् — in mind) · वाचा (instr. sg. f. of वाच् — in speech) · तस्मात् (abl. sg. m. of तद् — therefore) · तप्ये (pres. 1 sg. middle of √तप् — I shall practise) · महत् (acc. sg. n. of महत् — severe) · तपः (acc. sg. n. of तपस् — austerity)
 
 **Imagery, sound & craft:** The triad *karmaṇā manasā vācā* — by act, mind, speech: total austerity pledged across all three instruments of a person.
 
@@ -101,7 +101,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Then King Pāṇḍu, the Kaurava, having consulted with the great sages, enjoined upon Kuntī the auspicious year-vow…"
 
-**Word-by-word:** *tataḥ pāṇḍuḥ mahā-rājaḥ mantrayitvā mahā-ṛṣibhiḥ* (then King Pāṇḍu, the Kaurava, having consulted with the great sages) · *dideśa kuntyāḥ kauravyaḥ vrataṃ sāṃvatsaraṃ śubham* (enjoined upon Kuntī an auspicious year-long vow)
+**Word-by-word:** ततः (indecl. — then) · पाण्डुः (nom. sg. m. — Pāṇḍu) · महाराजः (nom. sg. m. — great king) · मन्त्रयित्वा (gerund of √मन्त्र् — having consulted) · महर्षिभिः (instr. pl. m. — with the great sages) · दिदेश (perf. 3 sg. of √दिश् — enjoined) · कुन्त्याः (gen. sg. f. — upon Kuntī) · कौरव्यः (nom. sg. m. — the Kaurava) · व्रतम् (acc. sg. n. — vow) · सांवत्सरम् (acc. sg. n. — year-long) · शुभम् (acc. sg. n. — auspicious)
 
 **Imagery, sound & craft:** *mantryitvā* — having taken counsel: the vow imposed first as council-decision, the wife's year assigned by committee of sages.
 
@@ -117,7 +117,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "And himself the mighty-armed stood on one foot, fierce austerity undertaking with supreme concentration…"
 
-**Word-by-word:** *ātmanā ca mahā-bāhuḥ eka-pāda-sthitaḥ abhavat* (and the mighty-armed king himself stood upon one foot) · *ugraṃ saḥ tapaḥ āsthāya parameṇa samādhinā* (undertaking fierce austerity with supreme concentration)
+**Word-by-word:** आत्मना (instr. sg. m. of आत्मन् — himself) · च (indecl. — and) · महाबाहुः (nom. sg. m. — mighty-armed) · एकपादस्थितः (nom. sg. m. — standing on one foot: एक + पाद + स्थित) · अभवत् (imperf. 3 sg. of √भू — became) · उग्रम् (acc. sg. n. — fierce) · सः (nom. sg. m. of तद् — he) · तपः (acc. sg. n. of तपस् — austerity) · आस्थाय (gerund of आ + √स्था — undertaking) · परमेण (instr. sg. n. — supreme) · समाधिना (instr. sg. m. — concentration)
 
 **Imagery, sound & craft:** *ekapādasthitaḥ* — one-foot-standing: the royal body reduced to a single point of support in pursuit of a son.
 
@@ -133,7 +133,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Desiring to propitiate that god, lord of the thirty, the righteous-souled [king] with the sun performed penance, O Bharata…"
 
-**Word-by-word:** *arirādhayiṣuḥ devaṃ tridaśānāṃ tam īśvaram* (desiring to propitiate that lord of the thirty gods) · *sūryeṇa saha dharmātmā paryatapyata bhārata* (the righteous king performed his penance from sunrise to sunset, O Bharata)
+**Word-by-word:** आरिराधयिषुः (nom. sg. m. — desiring to propitiate: desiderative of आ + √राध्) · देवम् (acc. sg. m. — god) · त्रिदशानाम् (gen. pl. m. — of the thirty gods) · तम् (acc. sg. m. of तद् — that) · ईश्वरम् (acc. sg. m. — lord) · सूर्येण (instr. sg. m. — with the sun) · सह (indecl. — together) · धर्मात्मा (nom. sg. m. — righteous soul) · पर्यतप्यत (imperf. 3 sg. middle of परि + √तप् — performed penance) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** *sūryeṇa saha* — with the sun: the penance synchronized to the solar arc, rising and setting with its object of heat.
 
@@ -149,7 +149,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Him however after long time Vāsava approached…"
 
-**Word-by-word:** *taṃ tu kālena mahatā vāsavaḥ pratyapadyata* (after a long time, Vāsava appeared before him)
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · तु (indecl. — but) · कालेन (instr. sg. m. — after a time) · महता (instr. sg. m. — long) · वासवः (nom. sg. m. — Vāsava) · प्रत्यपद्यत (imperf. 3 sg. middle of प्रति + √पद् — appeared before)
 
 **Imagery, sound & craft:** The half-verse of arrival: long time, then approach — duration itself the measure of the god's price.
 
@@ -165,7 +165,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** Śakra said: "'A son I shall give you, in the three worlds renowned…'"
 
-**Word-by-word:** *śakraḥ uvāca* (Śakra said) · *putraṃ tava pradāsyāmi triṣu lokeṣu viśrutam* (I shall grant you a son renowned throughout the three worlds)
+**Word-by-word:** पुत्रम् (acc. sg. m. — son) · तव (gen. sg. of त्वद् — for you) · प्रदास्यामि (fut. 1 sg. of प्र + √दा — I shall grant) · त्रिषु (loc. pl. m. — in three) · लोकेषु (loc. pl. m. — worlds) · विश्रुतम् (pp. acc. sg. m. of वि + √श्रु — renowned)
 
 **Imagery, sound & craft:** The half-verse grant: fame promised before character — the god opens with the son's publicity.
 
@@ -181,7 +181,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Of brahmins and of cows and of friends an accomplisher-of-purposes; of the ill-disposed a grief-producer, delight of all kinsmen…"
 
-**Word-by-word:** *brāhmaṇānāṃ gavāṃ ca eva suhṛdāṃ ca artha-sādhakam* (an accomplisher of the purposes of brahmins, cows, and friends) · *duḥhṛdāṃ śoka-jananaṃ sarva-bāndhava-nandanam* (a cause of grief to the wicked-hearted, and a delight to all his kinsmen)
+**Word-by-word:** ब्राह्मणानाम् (gen. pl. m. — of Brahmins) · गवाम् (gen. pl. f. of गो — of cows) · च (indecl. — and) · एव (indecl. — indeed) · सुहृदाम् (printed सुहदां, read सुहृदाम्; gen. pl. m. of सुहृद् — of friends) · च (indecl. — and) · अर्थसाधकम् (acc. sg. m. — accomplisher of purposes: अर्थ + साधक) · दुर्हृदाम् (printed दुईदां, read दुर्हृदाम्; gen. pl. m. of दुर्हृद् — of the wicked-hearted) · शोकजननम् (acc. sg. m. — cause of grief: शोक + जनन) · सर्वबान्धवनन्दनम् (acc. sg. m. — delight of all kinsmen: सर्व + बान्धव + नन्दन)
 
 **Imagery, sound & craft:** The beneficiaries listed in order — brahmins, cows, friends — then the anti-beneficiaries: the son defined by whom he serves and whom he wounds.
 
@@ -197,7 +197,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "'A son to thee I shall give, destroyer of all foes.' Thus addressed, the Kaurava king by great-souled Vāsava…"
 
-**Word-by-word:** *sutaṃ te aham pradāsyāmi sarva-amitra-vināśanam* (I shall grant you a supreme son, the destroyer of all foes) · *iti uktaḥ kauravaḥ rājā vāsavena mahā-ātmanā* (thus addressed by the great-souled Vāsava, the Kaurava king)
+**Word-by-word:** सुतम् (acc. sg. m. — son) · ते (dat. sg. of त्वद् — for you) · अहम् (printed अ्यं, read अहम्; nom. sg. of अस्मद् — I) · प्रदास्यामि (fut. 1 sg. of प्र + √दा — shall grant) · सर्वामित्रविनाशनम् (acc. sg. m. — destroyer of all foes: सर्व + अमित्र + विनाशन) · इति (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · कौरवः (nom. sg. m. — the Kaurava) · राजा (nom. sg. m. — king) · वासवेन (instr. sg. m. — by Vāsava) · महात्मना (instr. sg. m. — great-souled)
 
 **Imagery, sound & craft:** The promise completes across the verse-joint — grant in the first half, recipient in the second: syntax handing the son over.
 
@@ -215,7 +215,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Spoke to Kuntī the righteous-souled, remembering the god-king's word: 'Your good fortune, O auspicious one — pleased [is] the lord of the god-hosts…'"
 
-**Word-by-word:** *uvāca kuntīṃ dharmātmā deva-rāja-vacaḥ smaran* (spoke to Kuntī, remembering the words of the king of the gods) · *udarkaḥ tava kalyāṇi tuṣṭaḥ deva-gaṇa-īśvaraḥ* ("O auspicious one, your good fortune has arrived — the lord of the hosts of gods is pleased")
+**Word-by-word:** उवाच (perf. 3 sg. of √वच् — spoke) · कुन्तीम् (acc. sg. f. — to Kuntī) · धर्मात्मा (nom. sg. m. — righteous soul) · देवराजवचः (acc. sg. n. — the words of the king of the gods: देवराज + वचस्) · स्मरन् (pres. part. nom. sg. m. of √स्मृ — remembering) · उदर्कः (nom. sg. m. — good fortune) · तव (gen. sg. of त्वद् — your) · कल्याणि (voc. sg. f. — O auspicious one) · तुष्टः (pp. nom. sg. m. of √तुष् — pleased) · देवगणेश्वरः (nom. sg. m. — lord of the hosts of gods: देव + गण + ईश्वर)
 
 **Imagery, sound & craft:** *udarkaḥ* — the good fortune, the outcome: Pāṇḍu announces the god's pleasure as a wife's windfall.
 
@@ -231,7 +231,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "To give to you a son he wishes just as resolved by you: superhuman-deeded, glorious, foe-subduing…"
 
-**Word-by-word:** *dātum icchati te putraṃ yathā saṃkalpitaṃ tvayā* (he desires to grant you a son just as you have resolved) · *ati-mānuṣa-karmāṇaṃ yaśasvinam arindamam* (one of superhuman deeds, illustrious, and a subduer of enemies)
+**Word-by-word:** दातुम् (inf. of √दा — to grant) · इच्छति (pres. 3 sg. of √इष् — desires) · ते (dat. sg. of त्वद् — to you) · पुत्रम् (acc. sg. m. — son) · यथा (indecl. — just as) · संकल्पितम् (pp. acc. sg. m. of सम् + √कल्प् — resolved) · त्वया (instr. sg. of त्वद् — by you) · अतिमानुषकर्माणम् (acc. sg. m. — of superhuman deeds: अति + मानुष + कर्मन्) · यशस्विनम् (acc. sg. m. — illustrious) · अरिन्दमम् (acc. sg. m. — subduer of enemies: अरि + दम)
 
 **Imagery, sound & craft:** *yathā saṃkalpitam* — as you resolved: Indra's grant tailored to the wife's own resolve, the god tailored to her wish.
 
@@ -247,7 +247,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Policy-endowed, great-souled, sun-equal in splendour, hard-to-assail, deed-active, exceedingly wondrous to behold…"
 
-**Word-by-word:** *nīti-mantaṃ mahā-ātmānam āditya-sama-tejasam* (skilled in statecraft, great-souled, equal in splendor to the sun) · *durādharṣaṃ kriyāvantam atīva-adbhuta-darśanam* (hard to assail, active in noble deeds, and wondrous beyond measure to behold)
+**Word-by-word:** नीतिमन्तम् (acc. sg. m. — skilled in statecraft: नीति + मन्त्) · महात्मानम् (acc. sg. m. — great-souled) · आदित्यसमतेजसम् (acc. sg. m. — equal in splendour to the sun: आदित्य + सम + तेजस्) · दुराधर्षम् (printed दुराधर्ष, read दुराधर्षम्; acc. sg. m. — hard to assail) · क्रियावन्तम् (acc. sg. m. — active in noble deeds) · अतीवाद्भुतदर्शनम् (acc. sg. m. — wondrous beyond measure to behold: अतीव + अद्भुत + दर्शन)
 
 **Imagery, sound & craft:** The epithet-catalogue accelerates: policy, greatness, solar splendour, unassailability — a whole curriculum in one verse.
 
@@ -263,7 +263,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "'Bear a son, O fair-hipped one, abode of kṣatriya-splendours! Won [is] the favour of the god-king — invoke him, O sweet-smiled…'"
 
-**Word-by-word:** *putraṃ janaya suśroṇi dhāma kṣatriya-tejasām* (give birth, O fair-hipped one, to a son who is the abode of kṣatriya luster) · *labdhaḥ prasādaḥ devendraḥ tam āhvaya śuci-smite* (the favor of the king of gods has been won — invoke him, O lady of the radiant smile)
+**Word-by-word:** पुत्रम् (acc. sg. m. — son) · जनय (imper. 2 sg. causative of √जन् — give birth to) · सुश्रोणि (voc. sg. f. — O fair-hipped one) · धाम (acc. sg. n. — abode) · क्षत्रियतेजसाम् (gen. pl. n. — of kṣatriya lustre: क्षत्रिय + तेजस्) · लब्धः (pp. nom. sg. m. of √लभ् — won) · प्रसादः (nom. sg. m. — favour) · देवेन्द्रः (printed देवेन्द्रत्त, read देवेन्द्रः; nom. sg. m. — king of the gods: देव + इन्द्र) · तम् (acc. sg. m. of तद् — him) · आह्वय (imper. 2 sg. of आ + √ह्वे — invoke) · शुचिस्मिते (voc. sg. f. — O lady of the radiant smile: शुचि + स्मिता)
 
 **Imagery, sound & craft:** *dhāma kṣatriyatejasām* — abode of warrior-splendours: the son as a house where martial light resides.
 
@@ -279,7 +279,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** Vaiśampāyana said: "Thus addressed, then Śakra the glorious lady invoked; then came the god-king and begot Arjuna…"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *evam uktā tataḥ śakram ājuhāva yaśasvinī* (thus addressed, the illustrious lady invoked Śakra) · *atha ājagāma devendraḥ janayām āsa ca arjunam* (then the king of the gods arrived and begot Arjuna)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · ततः (indecl. — then) · शक्रम् (acc. sg. m. — Śakra) · आजुहाव (perf. 3 sg. of आ + √ह्वे — invoked) · यशस्विनी (nom. sg. f. — illustrious lady) · अथ (indecl. — then) · आजगाम (perf. 3 sg. of आ + √गम् — arrived) · देवेन्द्रः (nom. sg. m. — king of the gods) · जनयामास (periphrastic perf. 3 sg. causative of √जन् — begot) · च (indecl. — and) · अर्जुनम् (acc. sg. m. — Arjuna)
 
 **Imagery, sound & craft:** Two verbs, two arrivals: she invoked, he came — the mantra's economy in two beats.
 
@@ -297,7 +297,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Under the Uttara and Pūrva Phalgunīs then by day, born in the Phālguna month — therefore he is remembered as Phalguna…"
 
-**Word-by-word:** *uttarābhyāṃ tu pūrvābhyāṃ phalgunībhyāṃ tataḥ divā* (born by day under the Uttara and Pūrva Phalgunī asterisms) · *jātaḥ tu phālgune māsi tena asau phalgunaḥ smṛtaḥ* (in the month of Phālguna, for that reason he is remembered as Phalguna)
+**Word-by-word:** उत्तराभ्याम् (instr. du. f. — under the Uttara) · तु (indecl. — but) · पूर्वाभ्याम् (instr. du. f. — and Pūrva) · फल्गुनीभ्याम् (instr. du. f. — Phalgunī asterisms) · ततः (indecl. — then) · दिवा (indecl. — by day) · जातः (pp. nom. sg. m. of √जन् — born) · तु (indecl. — but) · फाल्गुने (loc. sg. m. — in Phālguna) · मासि (loc. sg. m. — month) · तेन (instr. sg. n. of तद् — for that reason) · असौ (nom. sg. m. of अदस् — he) · फल्गुनः (nom. sg. m. — Phalguna) · स्मृतः (pp. nom. sg. m. of √स्मृ — remembered)
 
 **Imagery, sound & craft:** The name from the sky: Phalguna earned by two asterisms and a month — a birth-chart worn as a name for life.
 
@@ -313,7 +313,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "The boy just-born, however, all-beings-delighting, in the birth-chamber abiding her, a bodiless voice addressed — great-deep-roaring, the sky sounding then…"
 
-**Word-by-word:** *jāta-mātre kumāre tu sarva-bhūta-praharṣiṇī* (no sooner was the boy born than [a voice] delighting all beings) · *sūtaka vartamānāṃ tāṃ vāk uvāca aśarīriṇī* (addressed her as she lay in the birth-chamber, a disembodied voice) · *mahā-gambhīra-nirghoṣā nabhaḥ nādayatī tadā* (deep and thunderous, making the sky resound)
+**Word-by-word:** जातमात्रे (loc. sg. m. — no sooner born: जात + मात्र) · कुमारे (loc. sg. m. — boy) · तु (indecl. — but) · सर्वभूतप्रहर्षिणी (nom. sg. f. — delighting all beings: सर्व + भूत + प्रहर्षिणी) · सूतके (loc. sg. n. — in the birth-chamber) · वर्तमानाम् (pres. part. middle acc. sg. f. of √वृत् — lying) · ताम् (acc. sg. f. of तद् — her) · वाक् (nom. sg. f. of वाच् — voice) · उवाच (perf. 3 sg. of √वच् — spoke) · अशरीरिणी (nom. sg. f. — disembodied: अ + शरीरिणी) · महागम्भीरनिर्घोषा (nom. sg. f. — deep and thunderous: महा + गम्भीर + निर्घोषा) · नभः (acc. sg. n. of नभस् — sky) · नादयती (pres. part. nom. sg. f. causative of √नद् — making resound) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** *mahāgambhīranirghoṣā* — great-deep-roaring: the voice described as weather, its depth a physical event in the sky.
 
@@ -329,7 +329,7 @@ Vaiśampāyana said: after the foremost of the strong was born, Pāṇḍu becam
 
 **What happens:** "Of all beings listening, and of those ashram-dwellers, Kuntī having addressed, explicitly spoke this to the sweet-smiled…"
 
-**Word-by-word:** *śṛṇvatāṃ sarva-bhūtānāṃ teṣāṃ ca āśrama-vāsinām* (while all beings and those ashram-dwellers listened) · *kuntīm ābhāṣya vispaṣṭam uvāca idaṃ śuci-smitām* (it explicitly called out to Kuntī of the radiant smile and spoke these words)
+**Word-by-word:** शृण्वताम् (pres. part. gen. pl. m. of √श्रु — while listening) · सर्वभूतानाम् (gen. pl. n. — of all beings: सर्व + भूत) · तेषाम् (gen. pl. m. of तद् — of those) · च (indecl. — and) · आश्रमवासिनाम् (gen. pl. m. — of ashram-dwellers: आश्रम + वासिन्) · कुन्तीम् (acc. sg. f. — Kuntī) · आभाष्य (gerund of आ + √भाष् — having called out to) · विस्पष्टम् (indecl. — explicitly) · उवाच (perf. 3 sg. of √वच् — spoke) · इदम् (acc. sg. n. of इदम् — these words) · शुचिस्मिताम् (acc. sg. f. — of the radiant smile: शुचि + स्मिता)
 
 **Imagery, sound & craft:** *vispaṣṭam* — explicitly: the voice names its addressee; the prophecy that follows is public, overheard by hermits and heavens alike.
 

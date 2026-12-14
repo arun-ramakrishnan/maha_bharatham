@@ -20,7 +20,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Having recognized her father arrived in heaven, she bowed to him then; then Vasumanas questioned his ascetic mother.
 
-**Word-by-word:** *diviṣṭhaṃ prāptam ājñāya vavande pitaraṃ tadā* (having recognized [her] father, arrived and standing in heaven, she bowed then) · *tadā vasumanā apṛcchan mātaraṃ vai tapasvinīm* (then Vasumanas questioned [his] ascetic mother indeed).
+**Word-by-word:** दिविष्ठम् (acc. sg. m. — stationed in heaven: दिवि + स्थ) · प्राप्तम् (acc. sg. m. — arrived) · आज्ञाय (gerund of ā-√jñā — having known) · ववन्दे (perf. 3 sg. of √vand — worshipped) · पितरम् (acc. sg. m. — father) · तदा (indecl. — then) · तदा (indecl. — then) · वसुमान् (nom. sg. m. — Vasumān) · अपृच्छत् (imperf. 3 sg. of √prach — asked; printed अपृच्छन्) · मातरम् (acc. sg. f. — mother) · वै (indecl. — indeed) · तपस्विनीम् (acc. sg. f. — ascetic)
 
 **Imagery, sound & craft:** *Divistham prāptam* — "arrived, heaven-standing" — the father is first recognized by station, then by sight.
 
@@ -34,7 +34,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** To whose feet has your ladyship made this reverence here? Who is this godlike king whom you salute? Tell me.
 
-**Word-by-word:** *bhavatyā yat kṛtam idaṃ vandanaṃ pādayor iha* (which reverence has been made by your ladyship here to [whose] feet?) · *ko 'yaṃ deva-upamo rājā yaṃ abhivandasi me vada* (who is this godlike king whom you salute? tell me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The question is framed by feet and salute: identity is asked through ritual gesture, not appearance.
 
@@ -48,7 +48,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Listen together, sons: this son of Nahuṣa is my father; Yayāti is remembered as maternal grandfather of my sons.
 
-**Word-by-word:** *śṛṇudhvam sahitāḥ putrā nāhuṣo 'yaṃ pitā mama* (listen together, O sons: this son of Nahuṣa is my father) · *yayātir mama putrāṇāṃ mātāmaha iti smṛtaḥ* (Yayāti is remembered as maternal grandfather of my sons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sahitāḥ*, "together," gathers the sons as a single audience: the name is pronounced to the line, not confided to one.
 
@@ -62,7 +62,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Having installed my brother Pūru in kingship, he went to heaven; by what cause then has the greatly renowned one arrived here thus?
 
-**Word-by-word:** *pūruṃ me bhrātaraṃ rājye samāveśya divaṃ gataḥ* (having installed my brother Pūru in kingship, he went to heaven) · *kena vā kāraṇena evam iha prāpto mahā-yaśāḥ* (by what cause then has the greatly renowned one arrived here thus?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The question *kenā kāraṇena*, "by what cause," is forensic: glory (*mahāyaśas*) makes the descent a case to be explained.
 
@@ -78,7 +78,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Having heard her words, he said: "[He is] fallen from heaven." She, having heard her son's words, [was] seized with agitation in mind.
 
-**Word-by-word:** *tasyās tad-vacanaṃ śrutvā svargād dhraṣṭa iti cābravīt* (having heard her word, he said: "fallen from heaven") · *sā putrasya vacaḥ śrutvā saṃbhrama-āviṣṭa-cetanā* (she, having heard her son's word, mind seized with agitation).
+**Word-by-word:** तस्याः (gen. sg. f. — her) · तत् (acc. sg. n. — that) · वचनम् (acc. sg. n. — words; printed हचनं) · श्रुत्वा (gerund of √śru — having heard) · स्वर्गात् (abl. sg. m. — from heaven) · हृष्टः (nom. sg. m. — joyful; printed हष्ट) · इति (indecl. — thus) · च (indecl. — and) · अब्रवीत् (imperf. 3 sg. of √brū — said) · सा (nom. sg. f. — she) · पुत्रस्य (gen. sg. m. — of the son) · वचः (acc. sg. n. — words) · श्रुत्वा (gerund — having heard) · संभ्रमाविष्टचेतना (nom. sg. f. — with mind seized by agitation: संभ्रम + आविष्ट + चेतना)
 
 **Imagery, sound & craft:** The whole fall is delivered in a fragment — "fallen from heaven" — a sentence with its subject dropped, like the king himself.
 
@@ -92,7 +92,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Mādhavī spoke to her father surrounded by daughter's sons: accept the worlds conquered by me through austerity, mine.
 
-**Word-by-word:** *mādhavī pitaraṃ prāha dauhitra-parivāritam* (Mādhavī spoke to her father, surrounded by [his] daughter's sons) · *tapasā nirjitān lokān pratigṛhṇīṣva māmakān* (accept the worlds conquered through austerity, mine).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Parivāritam*, "surrounded," stages the rescue: the father stands encircled by the very descendants who will lift him.
 
@@ -106,7 +106,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** As sons', so grandsons' wealth gained through *dharma* — the *dharma*-reciting seers here declare it one's own very wealth; therefore by our gift and austerity ascend to heaven.
 
-**Word-by-word:** *putrāṇām iva pautrāṇāṃ dharmād adhigataṃ dhanam* (as sons', so grandsons' wealth gained through *dharma*) · *svārtham eva vadanti iha ṛṣayo dharma-pāṭhakāḥ* (the seers versed in *dharma* here declare [it] one's own very wealth) · *tasmād dānena tapasā cāsmākaṃ divam āvraja* (therefore by our gift and austerity ascend to heaven).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The legal maxim — grandchildren's *dharma*-gain counts as one's own — is quoted like statute to authorize a heavens-transfer.
 
@@ -120,7 +120,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** If this *dharma*-fruit will indeed be auspicious for you, then I am truly delivered by daughter and by great-souled daughter's sons.
 
-**Word-by-word:** *yadi dharma-phalaṃ hy etac chobhanaṃ bhavitā tava* (if this fruit of *dharma* will indeed be auspicious for you) · *duhitrā caiva dauhitrais tārito 'haṃ mahātmabhiḥ* (by daughter and by great-souled daughter's sons I am delivered).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The conditional *yadi* keeps Yayāti's caution — the king accepts the rescue as a hypothesis of *dharma*, then claims it in the perfect passive *tāritaḥ*, "delivered."
 
@@ -136,7 +136,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Therefore from today let the daughter's son be sacred in ancestral [rites]: three purifiers at a Śrāddha — daughter's son, *kutapa*, sesame.
 
-**Word-by-word:** *tasmāt pavitraṃ dauhitram adya-prabhṛti paitṛke* (therefore from today let a daughter's son be sacred in ancestral [rites]) · *trīṇi śrāddhe pavitrāṇi dauhitraḥ kutapas tilāḥ* (three purifiers at a Śrāddha: a daughter's son, the *kutapa* hour, sesame seeds).
+**Word-by-word:** तस्मात् (indecl. — therefore) · पवित्रम् (nom. sg. n. — purifying) · दौहित्रम् (nom. sg. n. — daughter's son) · अद्यप्रभृति (indecl. — from today: अद्य + प्रभृति) · पैतृके (loc. sg. n. — in the paternal rite) · त्रीणि (nom. pl. n. — three) · श्राद्धे (loc. sg. n. — in the śrāddha) · पवित्राणि (nom. pl. n. — purifying) · दौहित्रः (nom. sg. m. — daughter's son) · कुतपः (nom. sg. m. — Kuṭapa) · तिलाः (nom. pl. m. — sesamum seeds)
 
 **Imagery, sound & craft:** A genealogy is converted into ritual law on the spot: gratitude legislates — *adya-prabhṛti*, "from today onward," dates the rite's origin in this rescue.
 
@@ -150,7 +150,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** And three here they praise: purity, freedom-from-anger, unhurriedness — partakers, servers, reciters [then] purifiers.
 
-**Word-by-word:** *trīṇi ca atra praśasanti śaucam akrodham atvarām* (and three here they praise: purity, freedom from anger, unhurried calm) · *bhoktāraḥ pariveṣṭāraḥ śrāvitāraḥ pavitrakāḥ* (partakers, servers, reciters [become] purifiers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triads multiply — three purifiers, three qualities, three roles — the verse thinks in threes to match the rite's structure.
 
@@ -164,7 +164,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** In the day's eighth part, when the sun slackens — that time [is] called *kutapa*; what is given to the ancestors [is] imperishable.
 
-**Word-by-word:** *divasasya aṣṭame bhāge mandī-bhavati bhāskare* (in the day's eighth division, when the sun softens) · *sa kālaḥ kutapo nāma pitṛṇāṃ dattam akṣayam* (that time [is] by name *kutapa*; what is given to the ancestors [is] imperishable).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sun's slackening heat marks the hour: *kutapa* is defined by a celestial dimming, not a clock.
 
@@ -178,7 +178,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Sesame guards from Piśācas, *darbha* guards from Rākṣasas; Veda-hearers guard the row; what is eaten by renunciates [is] imperishable.
 
-**Word-by-word:** *tilāḥ piśācād rakṣanti darbha rakṣanti rākṣasāt* (sesame seeds ward off Piśācas, *darbha* grass wards off Rākṣasas) · *rakṣanti śrotriyāḥ paṅktiṃ yatibhir bhuktam akṣayam* (Vedic scholars safeguard the dining row; what is eaten by renunciates [is] imperishable).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three guards in parallel — seed, grass, scholars — each assigned its demon or its row: the rite as a defended perimeter.
 
@@ -192,7 +192,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Having found a worthy vessel, learned, Veda-versed, well-vowed, pure — that [is] the time; a gift in time; no other time is desired.
 
-**Word-by-word:** *labdhvā pātraṃ tu vidvāṃsaṃ śrotriyaṃ suvrataṃ śucim* (having found a worthy recipient — learned, Veda-versed, steadfast in vows, pure) · *sa kālaḥ kālato dattaṃ na anyathā kālaḥ iṣyate* (that [is] the time; given in time; no other time is desired).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The hour-doctrine is trumped by the person-doctrine: a pure recipient makes any moment *kutapa*.
 
@@ -208,7 +208,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Having spoken thus, wise Yayāti spoke again: you all are *avabhṛtha*-bathed — hasten, because of the task's weight.
 
-**Word-by-word:** *evam uktvā yayātis tu punaḥ provāca buddhimān* (having spoken thus, wise Yayāti spoke again) · *sarve hy avabhṛtha-snātāḥ tvaradhvaṃ kārya-gauravāt* (you are all *avabhṛtha*-bathed — make haste, for the task's gravity).
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · ययातिः (nom. sg. m. — Yayāti) · तु (indecl. — but) · पुनः (indecl. — again) · प्रोवाच (perf. 3 sg. of pra-√vac — said) · बुद्धिमान् (nom. sg. m. — wise) · सर्वे (nom. pl. m. — all) · हि (indecl. — for) · अवभृथस्नाताः (nom. pl. m. — bathed at the final rite: अवभृथ + स्नात) · त्वरध्वम् (imper. 2 pl. of √tvar — hasten) · कार्यगौरवात् (abl. sg. n. — from the importance of the matter: कार्य + गौरव)
 
 **Imagery, sound & craft:** Bathing is the trigger for departure: ritual completion converts to motion — *avabhṛtha* (the closing bath) closes the sacrifice and opens the road.
 
@@ -222,7 +222,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Mount your own chariot, O king, stride into the sky; we too shall follow behind when the time comes to be.
 
-**Word-by-word:** *ātiṣṭha sva-rathaṃ rājan vikramasva vihāyasam* (mount your own chariot, O king, stride forth into the sky) · *vayam apy anuyāsyāmo yadā kālo bhaviṣyati* (we too shall follow after, when the time shall be).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sva-ratham*, "your own chariot," restores the king's vehicle and rank: the guest of heaven resumes his conveyance.
 
@@ -236,7 +236,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** By all now it must be gone together — we are heaven-conquerors together; behold, this dustless path of ours is seen, god-near.
 
-**Word-by-word:** *sarvair idānīṃ gantavyaṃ saha svarga-jito vayam* (by all now it must be gone together, we being heaven-conquerors together) · *eṣa no virajāḥ panthā dṛśyate deva-sannaḥ* (behold, this dustless path of ours is seen, near the gods).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Virajāḥ panthāḥ*, "the dustless path," is the road made visible by shared conquest: purity as visibility.
 
@@ -252,7 +252,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Aṣṭaka and Śibi, and Kāśī's Pratardana, Vasumanas the Ikṣvāku — those four earth-kings then; all *avabhṛtha*-bathed, virtuous, gone to heaven together.
 
-**Word-by-word:** *aṣṭakaś ca śibiś caiva kāśeyaś ca pratardanaḥ* (Aṣṭaka and Śibi, and Pratardana of Kāśī) · *aikṣvākovo vasumanāś catvāro bhūmipās tadā* (Vasumanas the Ikṣvāku — those four earth-kings then) · *sarve hy avabhṛtha-snātāḥ svargatāḥ sādhavaḥ saha* (all *avabhṛtha*-bathed, virtuous, departed to heaven together).
+**Word-by-word:** अष्टकः (nom. sg. m. — Aṣṭaka) · च (indecl. — and) · शिविः (nom. sg. m. — Śivi) · च (indecl. — and) · एव (indecl. — indeed) · काशेयः (nom. sg. m. — Kāśeya) · च (indecl. — and) · प्रतर्दनः (nom. sg. m. — Pratardana) · ऐक्ष्वाकवः (nom. pl. m. — descendants of Ikṣvāku) · वसुमान् (nom. sg. m. — Vasumān) · चत्वारः (nom. pl. m. — four) · भूमिपाः (nom. pl. m. — kings) · तदा (indecl. — then) · सर्वे (nom. pl. m. — all; printed सर्वें) · हि (indecl. — for) · अवभृथस्नाताः (nom. pl. m. — bathed at the final rite) · स्वर्गताः (nom. pl. m. — gone to heaven: स्वर्ग + गत) · साधवः (nom. pl. m. — virtuous) · सह (indecl. — together)
 
 **Imagery, sound & craft:** Four names, four kingdoms, one participle-chain: the catalogue gathers separate reigns into a single departure.
 
@@ -266,7 +266,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Those best of kings, having mounted [their] chariots all, went forth; striding into heaven with splendours, having enveloped heaven-and-earth with *dharma*.
 
-**Word-by-word:** *te ’dhiruhya rathān sarve prayātā nṛpa-sattamāḥ* (those best of kings, having mounted all [their] chariots, set forth) · *ākramanto divaṃ bhābhir dhameṇāvṛtya rodasī* (striding into heaven with splendours, having enveloped heaven-and-earth with *dharma*, as printed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Rodasī*, heaven-and-earth as a pair (dyad), is "enveloped" by the kings' *dharma* like a sky covered by light.
 
@@ -280,7 +280,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** I think I alone am to go foremost; and great-souled Indra is in every way my friend. Why thus has this Śibi Auśīnara alone outstripped the horses at full speed?
 
-**Word-by-word:** *ahaṃ manye pūrvam eko ’smi gantā sakhā cendraḥ sarvathā me mahātmā* (I think I alone am to go foremost, and great-souled Indra is in every way my friend) · *kasmād evaṃ śibir auśīnaro ’yam eko ’tyagāt sarva-vegena vāhān* (why thus has this Śibi Auśīnara alone outstripped the horses at full speed?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The question splits expectation from fact: *eko ’smi gantā* ("I alone go foremost") against *eko ’tyagāt* ("he alone outstripped") — two solitudes collide.
 
@@ -294,7 +294,7 @@ Recognizing her heaven-dwelling father who had arrived there, Mādhavī bowed be
 
 **What happens:** Whatever wealth he found, he gave to every supplicant; therefore this son of Uśīnara, Śibi, is indeed foremost among you.
 
-**Word-by-word:** *adadad yācamānāya yāvad vittaṃ avindata* (he gave to every supplicant whatever wealth he acquired) · *uśīnarasya putro ’yaṃ tasmāc chreṣṭho hi vaḥ śibiḥ* (this son of Uśīnara — therefore Śibi is indeed foremost among you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The explanation is a single deed-formula: *yāvad … tad* — totality of gain matched by totality of gift.
 

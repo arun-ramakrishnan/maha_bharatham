@@ -20,7 +20,7 @@ The sūtra of the dialogue resumes: the grandson asks what followed the killing 
 
 **What happens:** The frame-king reopens the tale at its hinge — the morning after the Rākṣasa's death.
 
-**Word-by-word:** ते (they) तथा (thus) पुरुषव्याघ्राः (tigers among men) निहत्य (having slain) बकराक्षसम् (the Rākṣasa Baka) · अतः ऊर्ध्वम् (thereafter) ततः (then) ब्रह्मन् (O brahmin) किम् (what) अकुर्वत (did they do) पाण्डवाः (the Pāṇḍavas)
+**Word-by-word:** ते (nom. pl. m. of तद् — those) · तथा (indecl. — thus) · पुरुषव्याघ्राः (nom. pl. m. — tigers among men: पुरुष + व्याघ्र) · निहत्य (gerund of नि + √हन् — having slain) · बकराक्षसम् (acc. sg. m. — the Rākṣasa Baka: बक + राक्षस) · अतः (indecl. — hence) · ऊर्ध्वम् (indecl. — thereafter) · ततः (indecl. — then) · ब्रह्मन् (voc. sg. m. — O Brahmin) · किम् (interrog. — what) · अकुर्वत (imperfect 3 pl. middle of √कृ — did) · पाण्डवाः (nom. pl. m. — Pāṇḍavas)
 
 > तत्रैव न्यवसन्राजन्निहत्य बकराक्षसम्। अधीयानाः परं ब्रह्म ब्राह्मणस्य निवेशने ॥ २ ॥
 
@@ -28,7 +28,7 @@ The sūtra of the dialogue resumes: the grandson asks what followed the killing 
 
 **What happens:** The hero-job done, the Pāṇḍavas return to the quiet discipline that hides them — Vedic study (adhyayana) of the supreme brahman.
 
-**Word-by-word:** तत्रैव (right there) न्यवसन् (they dwelt) राजन् (O king) निहत्य (having slain) बकराक्षसम् (the Rākṣasa Baka) · अधीयानाः (studying) परम् ब्रह्म (the supreme Veda) ब्राह्मणस्य निवेशने (in the Brāhmaṇa's dwelling)
+**Word-by-word:** तत्र (indecl. — there) · एव (printed तत्रैव; indecl. — indeed) · न्यवसन् (imperfect 3 pl. of नि + √वस् — dwelt) · राजन् (voc. sg. m. — O king) · निहत्य (gerund — having slain) · बकराक्षसम् (acc. sg. m. — the Rākṣasa Baka) · अधीयानाः (nom. pl. m. pres. mid. ppl. of अधि + √इ — studying) · परम् (acc. sg. m. — supreme) · ब्रह्म (acc. sg. n. — Brahman) · ब्राह्मणस्य (gen. sg. m. — of the Brahmin) · निवेशने (loc. sg. n. — in the dwelling)
 
 **Imagery, sound & craft:** the pair is question-and-lid: the dramatic asks "what next?", the sacred answers with a schoolroom verb (अधीयानाः) — the epic pauses inside a lesson.
 **The human moment:** heroes who cannot be heroes in public take up the only heroism a disguise allows — learning.
@@ -44,7 +44,7 @@ A shelter-seeking Brāhmaṇa appears after a few days (1.179.3), and the house 
 
 **What happens:** A brāhmaṇa traveler of firm vows (saṃśita-vrata) knocks at the door — the first outside contact since the killing.
 
-**Word-by-word:** ततः (then) कतिपयाहस्य (after a few days) ब्राह्मणः (a Brāhmaṇa) संशितव्रतः (of firm vows) · प्रतिश्रयार्थी (seeking shelter) तद्धेस्म (that abode — dheṣman, dwelling) ब्राह्मणस्य (of the Brāhmaṇa) आजगाम ह (came)
+**Word-by-word:** ततः (indecl. — then) · कतिपयाहस्य (gen. sg. m. — of a few days: कतिपय + अहन्) · ब्राह्मणः (nom. sg. m. — Brahmin) · संशितव्रतः (nom. sg. m. — of firm vows: संशित + व्रत) · प्रतिश्रयार्थी (nom. sg. m. — seeking shelter: प्रतिश्रय + अर्थिन्) · तद्-धेस्म (printed तद्धेस्म; acc. sg. n. — that dwelling: तत् that + धेस्म dwelling) · ब्राह्मणस्य (gen. sg. m. — of the Brahmin) · आजगाम (perf. 3 sg. of आ + √गम् — came) · ह (indecl. — indeed)
 
 > स सम्यव्पूजयित्वा तं विप्रं विप्र्षभस्तदा। ददौ प्रतिश्रयं तस्मै सदा सर्वातिथिव्रतः ॥ ४ ॥
 
@@ -52,7 +52,7 @@ A shelter-seeking Brāhmaṇa appears after a few days (1.179.3), and the house 
 
 **What happens:** The host-honoring that houses the family's own secret pays out again: the guest is received with the full atithi-vrata (guest-vow).
 
-**Word-by-word:** सः (he) सम्यक् (duly — as stored सम्यव्) उपूजयित्वा (honoring) तम् विप्रम् (that Brāhmaṇa) विप्रर्षभः (bull among the twice-born — as stored विप्र्षभः) तदा (then) · ददौ (gave) प्रतिश्रयम् (shelter) तस्मै (to him) सदा (ever) सर्वातिथिव्रतः (devoted to the vow toward all guests)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · सम्यक् (printed सम्यव्; indecl. — duly) · पूजयित्वा (printed व्पूजयित्वा; gerund causative of √पूज् — honoring) · तम् (acc. sg. m. of तद् — that) · विप्रम् (acc. sg. m. — Brahmin) · विप्रर्षभः (printed विप्र्षभः; nom. sg. m. — bull among the twice-born: विप्र + ऋषभ) · तदा (indecl. — then) · ददौ (perf. 3 sg. of √दा — gave) · प्रतिश्रयम् (acc. sg. m. — shelter) · तस्मै (dat. sg. m. of तद् — to him) · सदा (indecl. — ever) · सर्वातिथिव्रतः (nom. sg. m. — devoted to the vow of hospitality to all guests: सर्व + अतिथि + व्रत)
 
 **Imagery, sound & craft:** two verses of pure domestic ritual — arrival, honoring, lodging — the epic's slowest verbs carrying its biggest hinge.
 **The human moment:** a family that owes everything to a borrowed brāhmaṇa identity opens its door to a real one.
@@ -68,7 +68,7 @@ The whole household — the five, with Kuntī — sits in attendance on the stor
 
 **What happens:** The Pāṇḍavas and Kuntī become an audience — sitting in śuśrūṣā (attendant service) at a storyteller's feet.
 
-**Word-by-word:** ते तथा पुरुषव्याघ्राः (those tigers among men) निहत्य बकराक्षसम् (having slain the Rākṣasa Baka) — अतः ऊर्ध्वम् ततः (thereafter) किम् अकुर्वत (what did they do) पाण्डवाः ब्रह्मन् (the Pāṇḍavas, O brahmin) (text identical to v. 1 as stored — KM adhyāya-opening repeat; see Pipeline Note)
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > कथयामास देशांश्च तीर्थानि सरितस्तथा। राज्ञश्च विविधाश्चर्यान्देशांश्रैव पुराणि च ॥ ६ ॥
 
@@ -76,7 +76,7 @@ The whole household — the five, with Kuntī — sits in attendance on the stor
 
 **What happens:** The guest's road-talk is a geography lesson: tīrthas (sacred fords) and rivers, kings and marvels, regions and cities.
 
-**Word-by-word:** कथयामास (he told) देशान् च (lands) तीर्थानि (sacred fords) सरितः तथा (and rivers likewise) · राज्ञः च (kings) विविधाः आश्चर्याः (diverse marvels) देशान् चैव (and regions) पुराणि च (and cities)
+**Word-by-word:** कथयामास (perf. periphrastic 3 sg. of √कथ् — told) · देशान् (printed देशांश्; acc. pl. m. — lands) · च (indecl. — and) · तीर्थानि (acc. pl. n. — sacred fords) · सरितः (printed सरितस्; acc. pl. f. — rivers) · तथा (indecl. — likewise) · राज्ञः (acc. pl. m. — kings) · च (indecl. — and) · विविधान् (printed विविधाश्; acc. pl. m. — diverse) · आश्चर्यान् (acc. pl. m. — marvels) · देशान् (printed देशांश्; acc. pl. m. — regions) · च (printed चैव? च; indecl. — and) · एव (indecl. — also) · पुराणि (acc. pl. n. — cities) · च (indecl. — and)
 
 **Imagery, sound & craft:** verse 6 is a pure list-śloka — six nouns, no verbs of action beyond telling — the epic's way of drawing a map with the mouth.
 **The human moment:** exiles drink the world by proxy; the road they cannot walk arrives as talk by the fire.
@@ -92,7 +92,7 @@ At tale's end the guest saves the marvel for last (1.179.7): the fire-births at 
 
 **What happens:** The hook is set: Yājñasenī's (Draupadī's) svayaṃvara (self-choice) in Pañcāla, told as the crown of the road-talk.
 
-**Word-by-word:** सः (he) तत्र (there) आकथयद् विप्रः (told — as stored अकथयद्धिप्रः) कथान्ते (at the end of the tales) जनमेजय (O Janamejaya) · पञ्चालेषु (in Pañcāla) अद्भुताकारम् (of wondrous form) याज्ञसेन्याः (of Yājñasenī, Draupadī) स्वयंवरम् (the svayaṃvara, self-choice of husband)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तत्र (indecl. — there) · अकथयत् (printed अकथयद्; imperfect 3 sg. of √कथ् — told) · विप्रः (printed हिप्रः; nom. sg. m. — Brahmin) · कथान्ते (loc. sg. m. — at the end of tales: कथा + अन्त) · जनमेजय (voc. sg. m. — O Janamejaya) · पञ्चालेषु (loc. pl. m. — in Pañcāla) · अद्भुताकारम् (acc. sg. m. — of wondrous form: अद्भुत + आकार) · याज्ञसेन्याः (gen. sg. f. — of Yājñasenī) · स्वयंवरम् (acc. sg. m. — svayaṃvara: स्वयम् + वर)
 
 > धृष्ट्युमनस्य चोत्पत्तिमुत्पत्तिं च शिखण्डिनः। अयोनिजत्वं कृष्णाया द्रुपदस्य महामखे ॥ ८ ॥
 
@@ -100,7 +100,7 @@ At tale's end the guest saves the marvel for last (1.179.7): the fire-births at 
 
 **What happens:** The tale's content is named in advance: Dhṛṣṭadyumna's and Śikhaṇḍin's births, and Kṛṣṇā's ayonija (non-uterine) origin at Drupada's mahāmakha (great sacrifice).
 
-**Word-by-word:** धृष्टद्युम्नस्य च (of Dhṛṣṭadyumna — as stored धृष्ट्युमनस्य) उत्पत्तिम् (the birth) उत्पत्तिम् च (and the birth) शिखण्डिनः (of Śikhaṇḍin) · अयोनिजत्वम् (the non-uterine origin) कृष्णायाः (of Kṛṣṇā) द्रुपदस्य महामखे (at Drupada's great sacrifice)
+**Word-by-word:** धृष्टद्युम्नस्य (printed धृष्ट्युमनस्य; gen. sg. m. — of Dhṛṣṭadyumna) · च (printed चोत्पत्तिम्; indecl. — and) · उत्पत्तिम् (acc. sg. f. — birth) · उत्पत्तिम् (acc. sg. f. — birth) · च (indecl. — and) · शिखण्डिनः (gen. sg. m. — of Śikhaṇḍin) · अयोनिजत्वम् (acc. sg. n. — non-uterine origin: अ + योनि + ज + त्व) · कृष्णायाः (gen. sg. f. — of Kṛṣṇā) · द्रुपदस्य (gen. sg. m. — of Drupada) · महामखे (loc. sg. m. — at the great sacrifice: महा + मख)
 
 > तदद्भुततमं श्रुत्वा लोके तस्य महात्मनः। विस्तरेणैव पप्रच्छुः कथां ते पुरुषर्षभाः ॥ ९ ॥
 
@@ -108,7 +108,7 @@ At tale's end the guest saves the marvel for last (1.179.7): the fire-births at 
 
 **What happens:** The listeners convert curiosity into demand: the story requested "in full detail" (vistara).
 
-**Word-by-word:** तत् अद्भुततमम् (that most wondrous event) श्रुत्वा (hearing) लोके (in the world) तस्य महात्मनः (of that great-souled king) · विस्तरेण एव (in full detail) पप्रच्छुः (they asked) कथाम् (the story) ते (they) पुरुषर्षभाः (bulls among men)
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · अद्भुततमम् (acc. sg. n. — most wondrous: अद्भुत + तम) · श्रुत्वा (gerund of √श्रु — hearing) · लोके (loc. sg. m. — in the world) · तस्य (gen. sg. m. of तद् — of that) · महात्मनः (gen. sg. m. — great-souled) · विस्तरेण (instr. sg. m. — in full detail) · एव (printed विस्तरेणैव; indecl. — indeed) · पप्रच्छुः (perf. 3 pl. of √प्रच्छ् — asked) · कथाम् (acc. sg. f. — story) · ते (nom. pl. m. of तद् — they) · पुरुषर्षभाः (nom. pl. m. — bulls among men: पुरुष + ऋषभ)
 
 **Imagery, sound & craft:** the tale arrives as a nested gem — a teller within the tale whose last story is the one we are about to hear; the adhyāya breathes in before speaking.
 **The human moment:** bored schoolboys by a fire lean forward; wonder is the first thing they have felt as a family since Baka died.
@@ -124,7 +124,7 @@ The Pāṇḍavas themselves voice the questions (1.179.10): how were the fire-b
 
 **What happens:** The Pāṇḍavas ask how Dhṛṣṭadyumna was born of pāvaka (the fire) and Kṛṣṇā of the vedi (altar's) midst.
 
-**Word-by-word:** कथम् (how) द्रुपदपुत्रस्य (of Drupada's son) धृष्टद्युम्नस्य (of Dhṛṣṭadyumna — as stored धृष्टद्युम्स्य) पावकात् (from the fire) · वेदीमध्यात् (from the midst of the altar — as stored वेदीमध्याद्य) कृष्णायाः (of Kṛṣṇā) संभवः (the birth) कथम् अद्भुतः (how wondrous)
+**Word-by-word:** कथम् (indecl. — how) · द्रुपदपुत्रस्य (gen. sg. m. — of Drupada's son) · धृष्टद्युम्नस्य (printed धृष्टद्युम्स्य; gen. sg. m. — of Dhṛṣṭadyumna) · पावकात् (abl. sg. m. — from the fire) · वेदीमध्यात् (printed वेदीमध्याद्य; abl. sg. n. — from the midst of the altar: वेदी + मध्य) · कृष्णायाः (gen. sg. f. — of Kṛṣṇā) · संभवः (nom. sg. m. — birth) · कथम् (indecl. — how) · अद्भुतः (nom. sg. m. — wondrous)
 
 > कथं द्रोणान्महेष्वासात्सर्वाण्यखाण्यशिक्षत। धृष्ट्युम्रो महेष्वासः कथं द्रोणस्य मृत्युदः। कथं विप्र सखायौ तौ भिन्नी कस्य कृतेन वा ॥ ११ ॥
 
@@ -132,7 +132,7 @@ The Pāṇḍavas themselves voice the questions (1.179.10): how were the fire-b
 
 **What happens:** The question triples: weapons from Droṇa, Droṇa's death at Dhṛṣṭadyumna's hand, the estrangement of the two friends.
 
-**Word-by-word:** कथम् (how) द्रोणात् (from Droṇa) महेष्वासात् (from the great bowman) सर्वाणि अयनानि (all weapons — as stored यखाण्य) अशिक्षत (did he learn) · धृष्टद्युम्नः महेष्वासः (Dhṛṣṭadyumna the great bowman — as stored धृष्ट्युम्रो) कथम् (how) द्रोणस्य मृत्युदः (bringer of Droṇa's death — as stored मृत्युदः) · कथम् (how) विप्र (O brahmin) सखायौ तौ (those two friends) भिन्नौ (became estranged — as stored भिन्नी) कस्य कृतेन वा (for whose cause)
+**Word-by-word:** कथम् (indecl. — how) · द्रोणात् (abl. sg. m. — from Droṇa) · महेष्वासात् (abl. sg. m. — from the great bowman: महा + इष्वास) · सर्वाणि (acc. pl. n. — all) · अस्त्राणि (printed अखाण्य्; acc. pl. n. — weapons) · अशिक्षत (imperfect 3 sg. middle of √शिक्ष् — learned) · धृष्टद्युम्नः (printed धृष्ट्युम्रो; nom. sg. m. — Dhṛṣṭadyumna) · महेष्वासः (nom. sg. m. — great bowman) · कथम् (indecl. — how) · द्रोणस्य (gen. sg. m. — of Droṇa) · मृत्युदः (nom. sg. m. — giver of Droṇa's death: मृत्यु + द) · कथम् (indecl. — how) · विप्र (voc. sg. m. — O Brahmin) · सखायौ (nom. dual. m. — two friends) · तौ (nom. dual. m. of तद् — those two) · भिन्नौ (printed भिन्नी; nom. dual. m. — estranged) · कस्य (gen. sg. m. — whose) · कृतेन (instr. sg. n. — by cause) · वा (indecl. — or)
 
 **Imagery, sound & craft:** anaphora of katham — how? how? how? — three beats of inquiry; the ṛṣabha-listeners have become the epic's questioners.
 **The human moment:** masked men ask, all innocence, about the man who will be their guru and the woman who will be their wife.
@@ -148,7 +148,7 @@ Prompted by the bulls among men, the Brāhmaṇa begins "the entire story of Dra
 
 **What happens:** The narrator hands the tale to the guest: the draupadī-saṃbhava (birth of Draupadī) telling begins.
 
-**Word-by-word:** एवम् (thus) तैः चोदितः (prompted by them) राजन् (O king) सः विप्रः (that Brāhmaṇa) पुरुषर्षभैः (by the bulls among men) · कथयामास (he told) तत् सर्वम् (all that) द्रौपदीसंभवम् (the birth-story of Draupadī) तदा (then)
+**Word-by-word:** एवम् (indecl. — thus) · तैः (instr. pl. m. of तद् — by them) · चोदितः (printed चोदितो; nom. sg. m. — prompted) · राजन् (voc. sg. m. — O king) · सः (nom. sg. m. of तद् — he) · विप्रः (nom. sg. m. — Brahmin) · पुरुषर्षभैः (instr. pl. m. — by the bulls among men: पुरुष + ऋषभ) · कथयामास (perf. periphrastic 3 sg. of √कथ् — told) · तत् (acc. sg. n. of तद् — that) · सर्वम् (acc. sg. n. — all) · द्रौपदीसंभवम् (acc. sg. m. — birth-story of Draupadī: द्रौपदी + संभव) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** one couplet as a threshold — the verse spends its first half on the prompting and its second on the promise; the adhyāya ends with its mouth open.
 **The human moment:** a traveler agrees to tell a long story to strangers who have fed him — trust exchanged in narrative.

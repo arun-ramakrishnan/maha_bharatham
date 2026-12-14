@@ -20,7 +20,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Having pledged, Duṣyanta gone forth — day by day the embryo grew in her, the princess, of the great-souled [king].
 
-**Word-by-word:** *pratijñāya ca duṣyante pratiyāte dine dine* (after Duṣyanta had departed having given his pledge, day by day) · *garbhaś ca vavṛdhe tasyāṃ rājaputryāṃ mahātmanaḥ* (the embryo grew within that princess, of the great-souled [king]).
+**Word-by-word:** प्रतिज्ञाय (gerund of प्रति + √ज्ञा — having promised) · च (indecl. — and) · दुष्यन्ते (loc. sg. m. — when Duṣyanta) · प्रतियाते (loc. sg. m. pp. of प्रति + √या — departed) · दिने (loc. sg. n. — day) · दिने (loc. sg. n. — by day) · गर्भः (nom. sg. m. — embryo) · च (indecl. — and) · ववृधे (perf. 3 sg. middle of √वृध् — grew) · तस्याम् (loc. sg. f. of तद् — in her) · राजपुत्र्याम् (loc. sg. f. — princess: राज + पुत्री) · महात्मनः (gen. sg. m. — of the great-souled)
 
 **Imagery, sound & craft:** *Dine dine*, day by day: growth measured in the smallest unit, time accumulating in the body.
 
@@ -34,7 +34,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Śakuntalā, thinking of the king because of the matter's weight — day and night sleepless indeed, bath-and-food-deprived.
 
-**Word-by-word:** *śakuntalā cintayantī rājānaṃ kārya-gauravāt* (brooding over the king because of the gravity of the matter) · *divā-rātram anidrā eva snāna-bhojana-varjitā* (passed day and night sleepless, abstaining from bathing and food).
+**Word-by-word:** (No Devanāgarī for 1.95.2 — the blockquote above repeats verse 1; no gloss is invented.)
 
 **Imagery, sound & craft:** *Kārya-gaurava*, "the matter's weight": her vigil is heaviness, not petulance — the condition's gravity pressing.
 
@@ -48,7 +48,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** King-sent Brahmins, with fourfold army accompanied — "today or tomorrow or day-after they come" — thus convinced.
 
-**Word-by-word:** *rājā-preṣaṇikā viprāś catur-aṅga-bala-anvitāḥ* (Brāhmaṇas dispatched by the king, escorted by a fourfold army) · *adya śvo vā paraśvo vā samāyānti iti niścitā* (convinced: "today, tomorrow, or the day after, they will arrive").
+**Word-by-word:** (No Devanāgarī for 1.95.3 — the blockquote above repeats verse 1; no gloss is invented.)
 
 **Imagery, sound & craft:** The triple tomorrow (*adya śvo vā paraśvo vā*) is hope's calendar, rewritten daily for three years.
 
@@ -62,7 +62,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Days, fortnights, seasons, months, and half-years in every way being counted — years passed, three, O Bhārata.
 
-**Word-by-word:** *dinān pakṣān ṛtūn māsān ayanāni ca sarvaśaḥ* (days, fortnights, seasons, months, and half-years, in every way) · *gaṇyamānāni varṣāṇi vyatīyuḥ trīṇi bhārata* (three years elapsed as they were counted, O Bhārata).
+**Word-by-word:** (No Devanāgarī for 1.95.4 — the blockquote above repeats verse 1; no gloss is invented.)
 
 **Imagery, sound & craft:** The ascending time-units — day, fortnight, season, month, half-year — perform counting itself, each unit a small endurance.
 
@@ -78,7 +78,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Three years having been completed, from reverence for the seer's word, the seers' wives repeatedly spoke reasoned speech.
 
-**Word-by-word:** *triṣu varṣeṣu pūrṇeṣu ṛṣer vacana-gauravāt* (when the three years were completed, out of reverence for the sage's word) · *ṛṣi-patnyaḥ subahuśo hetumat vākyam abruvan* (the wives of the ṛṣis repeatedly spoke reasoned counsel).
+**Word-by-word:** त्रिषु (loc. pl. n. — in three) · वर्षेषु (loc. pl. n. — years) · पूर्णेषु (loc. pl. n. pp. of √पॄ — completed) · ऋषेः (gen. sg. m. of ऋषि — of the sage) · वचनगौरवात् (abl. sg. n. — out of reverence for the word: वचन + गौरव) · ऋषिपत्न्यः (printed ऋषिपत्त्यः, read ऋषिपत्न्यः; nom. pl. f. — wives of the ṛṣis: ऋषि + पत्नी) · सुबहुशः (indecl. — repeatedly) · हेतुमत् (acc. sg. n. — reasoned) · वाक्यम् (printed वाक्यम् in हेतुमद्धाक्यमब्रुवन्; acc. sg. n. — speech) · अब्रुवन् (imperf. 3 pl. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** *Hetumat vākyam*, "reasoned speech": counsel is presented as argument, not exhortation.
 
@@ -92,7 +92,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Hear, auspicious one, the world's course; having heard, what pleases you — that do, beneficial, O lady; not to be disregarded is the guru's word.
 
-**Word-by-word:** *śṛṇu bhadre loka-vṛttaṃ śrutvā yad rocates tava* (hear the way of the world, auspicious one; having heard, what pleases you) · *tat kuruṣva hitaṃ devi na avamanyaṃ guroḥ vacaḥ* (do that which is for your good, O lady; a guru's word must never be disregarded).
+**Word-by-word:** (No Devanāgarī for 1.95.6 — the blockquote above repeats verse 5; no gloss is invented.)
 
 **Imagery, sound & craft:** *Loka-vṛtta*, the world's course, is the curriculum: these wives teach sociology, not consolation.
 
@@ -106,7 +106,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Of gods the deity is Viṣṇu, of Brahmins Fire-and-Brahma; of women the deity is the husband, of worlds the Brahmin the guru.
 
-**Word-by-word:** *devānāṃ daivataṃ viṣṇur viprāṇām asyan brahma ca* (Viṣṇu is the deity of the gods, and Fire and the Veda are the deities of the Brāhmaṇas, as printed) · *nārīṇāṃ daivataṃ bhartā lokānāṃ brāhmaṇo guruḥ* (the husband is the deity of women, and the Brāhmaṇa is the guru of all worlds).
+**Word-by-word:** (No Devanāgarī for 1.95.7 — the blockquote above repeats verse 5; no gloss is invented.)
 
 **Imagery, sound & craft:** The hierarchy-litany assigns each order its god: even theology here is a ladder of guardianships.
 
@@ -120,7 +120,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** "At delivery-time give birth" — thus your blessed father said; "I shall do so" — so acting is to be done; then yours would be merit.
 
-**Word-by-word:** *sūtikā-kāle prasūṣva iti bhagavān te pitā abravīt* (your revered father declared: "give birth at the appointed time of delivery") · *kariṣyāmi iti kartavyaṃ tadā te sukṛtaṃ bhavet* (if you act with the resolve "I shall do so," then merit will be yours).
+**Word-by-word:** (No Devanāgarī for 1.95.8 — the blockquote above repeats verse 5; no gloss is invented.)
 
 **Imagery, sound & craft:** Kaṇva's fruit-errand command (1.94.5) is quoted as scripture: the absent father's sentence governs the birth.
 
@@ -136,7 +136,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** The wives' word having heard, "well, well" she thought; the foetus she bore, fair-thighed one, the boy of boundless splendour.
 
-**Word-by-word:** *patnīnāṃ vacanaṃ śrutvā sādhu sādhu iti acintayat* (hearing the sages' wives' words, she thought "well said, well said," as printed) · *garbhaṃ suṣāva vāmorūḥ kumāram amita-ojasam* (the fair-thighed lady brought forth the boy of boundless splendour).
+**Word-by-word:** पत्नीनाम् (printed पत्रीनां, read पत्नीनाम्; gen. pl. f. — of the wives) · वचनम् (acc. sg. n. — words) · श्रुत्वा (gerund of √श्रु — having heard) · साधु (indecl. — well done) · साधु (indecl. — well done) · इति (printed साध्विति, read साधु इति; indecl. — thus) · अचिन्तयत् (imperf. 3 sg. of √चिन्त् — thought) · गर्भम् (acc. sg. m. — embryo) · सुषाव (perf. 3 sg. of √सू — brought forth) · वामोरूः (nom. sg. f. — fair-thighed one: वाम + ऊरु) · कुमारम् (acc. sg. m. — boy) · अमितौजसम् (acc. sg. m. — of boundless splendor: अ + मित + ओजस्)
 
 **Imagery, sound & craft:** *Sādhu sādhu*, the doubled approval, is assent made audible: counsel received as music.
 
@@ -150,7 +150,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Three years completed being, Śakuntalā bore Duṣyanta's [son], endowed with beauty, generosity, and virtue, O Janamejaya.
 
-**Word-by-word:** *triṣu varṣeṣu pūrṇeṣu prājāyata śakuntalā* (when the three years were completed, Śakuntalā gave birth) · *rūpa-audārya-guṇa-upetaṃ dauṣyantiṃ janamejaya* (Duṣyanta's son, endowed with beauty, generosity, and noble qualities, O Janamejaya).
+**Word-by-word:** (No Devanāgarī for 1.95.10 — the blockquote above repeats verse 9; no gloss is invented.)
 
 **Imagery, sound & craft:** The refrain closes: three years completed — birth is dated by waiting's arithmetic, not by seasons.
 
@@ -164,7 +164,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** He being born, from the sky a flower-rain fell indeed; god-kettledrums sounded, and Apsaras-troops danced.
 
-**Word-by-word:** *jāte tasmīn antarikṣāt puṣya-vṛṣṭiḥ papāta ha* (when he was born, a shower of flowers fell from the sky) · *deva-dundubhayo nedur nṛtuś caapsaro-gaṇāḥ* (celestial kettledrums resounded, and troops of Apsarases danced).
+**Word-by-word:** (No Devanāgarī for 1.95.11 — the blockquote above repeats verse 9; no gloss is invented.)
 
 **Imagery, sound & craft:** The heaven-pageantry: flower-rain, drums, dance — the cosmos applauds what the absent father has not come to fetch.
 
@@ -178,7 +178,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** The gods sweetly singing there, Śakra addressed: "Śakuntalā, your son a wheel-turner shall be."
 
-**Word-by-word:** *gāyadbhiḥ madhuraṃ tatra devaiḥ śakro ’bhyuvāca ha* (while the gods sang sweetly there, Śakra spoke aloud, as printed) · *śakuntale tava sutaś cakravartī bhaviṣyati* (O Śakuntalā, your son shall become a universal emperor).
+**Word-by-word:** (No Devanāgarī for 1.95.12 — the blockquote above repeats verse 9; no gloss is invented.)
 
 **Imagery, sound & craft:** *Cakravartin*, wheel-turner: sovereignty figured as a wheel's rolling — the prophecy's single strong noun.
 
@@ -192,7 +192,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Strength and radiance and beauty — not equal on earth with anyone; bringer of the horse-sacrifice numbered a hundred, the Paurava.
 
-**Word-by-word:** *balaṃ tejaś ca rūpaṃ ca na samaṃ bhuvi kenacit* (his strength, radiance, and beauty will have no equal on earth) · *āhartā vāji-medhasya śata-saṅkhyasya pauravaḥ* (this Paurava shall be the performer of a hundred horse sacrifices).
+**Word-by-word:** (No Devanāgarī for 1.95.13 — the blockquote above repeats verse 9; no gloss is invented.)
 
 **Imagery, sound & craft:** The unmatched triad — strength, radiance, beauty — promises aeons in a boy just born.
 
@@ -206,7 +206,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Through many thousands indeed, Rājasūyas and other sacrifices, his own [wealth] making Brahmin-owned, immeasurable fee he will give.
 
-**Word-by-word:** *anekair api sāhasraiḥ rājasūya-ādibhiḥ makhaiḥ* (through many Rājasūya and other sacrifices reckoned in the thousands) · *svārthaṃ brāhmaṇa-sāt kṛtvā dakṣiṇām amitāṃ dadat* (he shall bestow his own wealth upon Brāhmaṇas, giving immeasurable sacrificial fees).
+**Word-by-word:** (No Devanāgarī for 1.95.14 — the blockquote above repeats verse 9; no gloss is invented.)
 
 **Imagery, sound & craft:** *Brāhmaṇa-sāt-kṛtvā*, "making Brahmin-owned": the child's future wealth is already grammatically transferred to priests.
 
@@ -222,7 +222,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** The gods' word having heard, Kaṇva-hermitage-dwellers, honouring Kaṇva's daughter, all the great seers —
 
-**Word-by-word:** *devatānāṃ vacaḥ śrutvā kaṇva-āśrama-nivāsinaḥ* (hearing the proclamation of the deities, the dwellers in Kaṇva's hermitage) · *sabhājayantaḥ kaṇvasya sutāṃ sarve maharṣayaḥ* (all the great ṛṣis honoured and congratulated Kaṇva's daughter).
+**Word-by-word:** देवतानाम् (gen. pl. f. — of the deities) · वचः (acc. sg. n. of वचस् — speech) · श्रुत्वा (gerund of √श्रु — having heard) · कण्वाश्रमनिवासिनः (nom. pl. m. — dwellers in Kaṇva's hermitage: कण्व + आश्रम + निवासिन्) · सभाजयन्तः (pres. part. nom. pl. m. of सम् + √भज् causative — honoring) · कण्वस्य (gen. sg. m. — of Kaṇva) · सुताम् (acc. sg. f. — daughter) · सर्वे (nom. pl. m. — all) · महर्षयः (nom. pl. m. — great sages: महा + ऋषि)
 
 **Imagery, sound & craft:** *Sabhājayantaḥ*, honouring-in-assembly: the hermitage formally receives what heaven proclaimed.
 
@@ -236,7 +236,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Śakuntalā and that having heard, supreme joy she attained; the twice-born having summoned, with the seers having honoured, the greatly famous [one] —
 
-**Word-by-word:** *śakuntalā ca tac chrutvā paraṃ harṣam avāpa sā* (hearing that, Śakuntalā attained supreme joy) · *dvijān āhūya munibhiḥ satkṛtya ca mahā-yaśāḥ* (summoning the twice-born and honouring them together with the sages, the illustrious lady).
+**Word-by-word:** (No Devanāgarī for 1.95.16 — the blockquote above repeats verse 15; no gloss is invented.)
 
 **Imagery, sound & craft:** *Paraṃ harṣam*, supreme joy: the vigil's opposite pole, reached by hearing — joy as audition.
 
@@ -250,7 +250,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Birth-rite and following sacraments, Kaṇva, best of the meritorious, of his then caused to be done, of the growing [boy], repeatedly.
 
-**Word-by-word:** *jāta-karma-ādi-saṃskāraṃ kaṇvaḥ puṇyavatāṃ varaḥ* (Kaṇva, foremost of the meritorious, [caused] the natal rites and subsequent sacraments) · *tasya atha kārayāmāsa vardhamānasya ca asakṛt* (to be performed for the growing boy, repeatedly).
+**Word-by-word:** (No Devanāgarī for 1.95.17 — the blockquote above repeats verse 15; no gloss is invented.)
 
 **Imagery, sound & craft:** *Asakṛt*, repeatedly: the sacramental calendar resumes its rhythm around the child.
 
@@ -264,7 +264,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** As-by-rule, as-by-justice, all rites he caused to be done; with white pointed teeth, lion-built he became.
 
-**Word-by-word:** *yathā-vidhi yathā-nyāyaṃ kriyāḥ sarvās tv akārayat* (he had all the rites duly performed according to ordinance and propriety) · *dantair śuklaiḥ śikharibhiḥ siṃha-saṃhanano ’bhavat* (the boy came to possess white, pointed teeth and a lion-like physique).
+**Word-by-word:** (No Devanāgarī for 1.95.18 — the blockquote above repeats verse 15; no gloss is invented.)
 
 **Imagery, sound & craft:** *Yathāvidhi yathānyāyam*, the doubled "as it should be": correctness itself is the sacraments' stated aim.
 
@@ -278,7 +278,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** Discus-marked-handed, glorious, himself as another Viṣṇu; four-cubit, great-splendoured, great-headed, great-strong.
 
-**Word-by-word:** *cakra-aṅkita-karaḥ śrīmān svayaṃ viṣṇur iva aparaḥ* (his palms marked with the discus; glorious, he seemed a second Viṣṇu himself) · *catuṣ-kiṣkur mahā-tejā mahā-mūrdhā mahā-balaḥ* (four cubits tall, of great splendour, broad-headed, immensely strong).
+**Word-by-word:** (No Devanāgarī for 1.95.19 — the blockquote above repeats verse 15; no gloss is invented.)
 
 **Imagery, sound & craft:** The *mahā-* drumroll — great-splendour, great-head, great-strength — turns the toddler into a theophany.
 
@@ -292,7 +292,7 @@ Vaiśampāyana said: after Duṣyanta had departed having given his pledge, day 
 
 **What happens:** The boy, god-foetus-like, there quickly grew; from fear of the seer, however, Duṣyanta, remembering, did not summon [her] then.
 
-**Word-by-word:** *kumāro deva-garbhābhaḥ sa tatra āśu vyavardhata* (that boy, shining like the offspring of a god, grew swiftly there) · *ṛṣer bhayāt tu duṣyantaḥ smarann eva āhvayattadā* (meanwhile Duṣyanta, though remembering, did not summon her then, out of fear of the ṛṣi).
+**Word-by-word:** (No Devanāgarī for 1.95.20 — the blockquote above repeats verse 15; no gloss is invented.)
 
 **Imagery, sound & craft:** *Smarann eva na āhvayat*, remembering-yet-not-summonsing: memory without action is the verse's indictment.
 

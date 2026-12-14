@@ -20,7 +20,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Very clear: a king's daughter you are, as you speak, auspicious one — be my wife, fair-hipped one; tell — what may I do for you?
 
-**Word-by-word:** *suvyaktaṃ rājaputrī tvaṃ yathā kalyāṇi bhāṣase* (very clear, O auspicious one, that you are a king's daughter, as you speak) · *bhāryā me bhava suśroṇi brūhi kiṃ karavāṇi te* (be my wife, O fair-hipped one; tell, what may I do for you?).
+**Word-by-word:** सुव्यक्तम् (indecl. — clearly) · राजपुत्री (nom. sg. f. — princess: राज + पुत्री) · त्वम् (nom. sg. — you) · यथा (indecl. — as) · कल्याणि (voc. sg. f. — O auspicious one) · भाषसे (pres. 2 sg. of √bhāṣ — you speak) · भार्या (nom. sg. f. — wife) · मे (gen. sg. — my) · भव (imper. 2 sg. of √bhū — be) · सुश्रोणि (voc. sg. f. — O fair-thighed one: सु + श्रोणि) · ब्रूहि (imper. 2 sg. of √brū — tell) · किम् (acc. sg. n. — what) · करवाणि (subj. 1 sg. of √kṛ — I may do) · ते (gen. sg. — for you)
 
 **Imagery, sound & craft:** *Suvyaktam*, "very clear": her speech itself betrays lineage — breeding audible before biography is known (cf. 1.93).
 
@@ -34,7 +34,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Golden garlands, garments, earrings of pure gold, gems born in many towns, bright, and jewels, O lovely one —
 
-**Word-by-word:** *suvarṇa-mālāṃ vāsāṃsi kuṇḍale parihāṭake* (garlands of gold, fine garments, earrings of pure gold) · *nānā-pattana-je śubhre maṇi-ratne ca śobhane* (bright gems and jewels born in many distant cities, O lovely one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The catalogue is breathless inventory — garland, cloth, ear-ornament, city-born gems — royal wealth itemized as wooing.
 
@@ -48,7 +48,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** I shall bring for you today neck-ornaments and deerskins too; my whole kingdom be yours today — be my wife, lovely one.
 
-**Word-by-word:** *āharāmi tava adya ahaṃ niṣkādīny ajināni ca* (I shall bring for you today neck-ornaments and deerskins as well) · *sarvaṃ rājyaṃ tava adya astu bhāryā me bhava śobhane* (let my entire kingdom be yours today; become my wife, O lovely one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sarvaṃ rājyam*, "the whole kingdom": the offer escalates from ornaments to sovereignty in one line — deerskin beside throne.
 
@@ -62,7 +62,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** By the gāndharva marriage come to me, timid beauty, lovely one; of marriages indeed, plantain-thighed one, the gāndharva is declared highest.
 
-**Word-by-word:** *gāndharveṇa ca māṃ bhīru vivāhena ehi sundari* (come to me through the gāndharva form of marriage, O timid beauty, O lovely one) · *vivāhānāṃ hi rambhoru gāndharvaḥ śreṣṭhaḥ ucyate* (for among all forms of marriage, O plantain-thighed maiden, the gāndharva is declared the highest).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Rambhoru*, plantain-thighed, imports courtly-erotic epithet into the grove: the proposal's language is the palace's.
 
@@ -78,7 +78,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Gone for fruit-food, O king, is my father from this hermitage; wait a moment — he will give me to you.
 
-**Word-by-word:** *phala-āhāro gato rājan pitā me etaḥ āśramāt* (my father has gone from this hermitage to gather fruits, O king) · *muhūrtaṃ sampratīkṣasva sa māṃ tubhyaṃ pradāsyati* (wait but a moment; he will bestow me upon you).
+**Word-by-word:** फलाहारः (nom. sg. m. — fruit-eater: फल + आहार) · गतः (nom. sg. m. — gone) · राजन् (voc. sg. m. — O king) · पिता (nom. sg. m. — father) · मे (gen. sg. — my) · इतः (indecl. — hence) · आश्रमात् (abl. sg. m. — from the hermitage) · मुहूर्तम् (acc. sg. m. — a moment; printed मुहूर्त) · संप्रतीक्षस्व (imper. 2 sg. of sam-prati-√īkṣ — wait) · सः (nom. sg. m. — he) · माम् (acc. sg. — me) · तुभ्यम् (dat. sg. — to you) · प्रदास्यति (fut. 3 sg. of pra-√dā — will give)
 
 **Imagery, sound & craft:** *Muhūrtam* repeats 1.92.14's detention-word: the promised moment is again the gate through which the scene passes.
 
@@ -92,7 +92,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Father indeed is my lord always, my supreme deity; to whom my father will give me, he my husband shall be.
 
-**Word-by-word:** *pitā hi me prabhuḥ nityaṃ daivataṃ paramaṃ mama* (for my father is ever my lord, my supreme deity) · *yasmai māṃ dāsyati pitā sa me bhartā bhaviṣyati* (to whomever my father bestows me, he alone shall become my husband).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Prabhu* and *daivata* stack lordship and divinity on the father: gift-right and godhead in one compound claim.
 
@@ -106,7 +106,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** A father guards in maidenhood, a husband guards in youth, a son in old-age state; a woman does not deserve independence.
 
-**Word-by-word:** *pitā rakṣati kaumāre bhartā rakṣati yauvane* (a father guards in maidenhood, a husband guards in youth) · *putras tu sthāvire bhāve na strī svātantryam arhati* (and a son in old age; a woman does not deserve independence).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The life-stage triad — maidenhood, youth, old age — assigns a guardian to each season: biography as custody-schedule.
 
@@ -120,7 +120,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Disregarding my ascetic father, O king-lord, how, unrighteously, knower-of-dharma, a husband shall we take?
 
-**Word-by-word:** *amanyamānā rājendra pitaraṃ me tapasvinam* (disregarding my ascetic father, O foremost of kings) · *adharmeṇa hi dharmiṣṭha kathaṃ varam upāsmahe* (how could I unrighteously accept a husband, O knower of dharma?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dharmiṣṭha* is turned back on the king: his own title convicts the proposal — you, the righteous, ask unrighteousness?
 
@@ -136,7 +136,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Do not speak thus to me, auspicious one, of that austerity-heap, restraint-selfed.
 
-**Word-by-word:** *mā evaṃ vada kalyāṇi tapo-rāśiṃ dama-ātmakaṃ* (speak not thus to me, O blessed one, regarding that treasury of austerity, self-restraint incarnate).
+**Word-by-word:** माम् (acc. sg. — me) · एवम् (indecl. — thus) · वद (imper. 2 sg. of √vad — speak) · कल्याणि (voc. sg. f. — O auspicious one) · तपोराशिम् (acc. sg. m. — mass of austerity: तपस् + राशि) · दमात्मकम् (acc. sg. m. — whose nature is self-restraint: दम + आत्मक)
 
 **Imagery, sound & craft:** *Tapo-rāśi*, "heap of austerity": the sage as accumulated store — the king invokes the very power he hopes is dormant.
 
@@ -150,7 +150,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Wrath-weaponed are Brahmins; steel-handed are not Brahmins.
 
-**Word-by-word:** *manyu-praharaṇā viprā na viprāḥ śaśtra-pāṇayaḥ* (wrath is the weapon of Brahmins; Brahmins do not carry arms of steel).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The antithesis is proverb-tight: weaponless hands, weaponized temper — renunciation's paradox in one line.
 
@@ -164,7 +164,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** By wrath they slay foes, as Indra [slays] Asuras by thunderbolt; fire burns by its splendours, the sun burns by its rays.
 
-**Word-by-word:** *manyunā ghnanti te śatrūn vajreṇa indra iva asurān* (with their wrath they slay their foes, just as Indra [slays] the Asuras with his thunderbolt) · *agniḥ dahati tejobhiḥ sūryo dahati raśmibhiḥ* (fire burns with its flames, the sun burns with its rays).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The simile-chain ascends: Indra's bolt, fire's flame, sun's ray — each burner by its own radiance, wrath the Brahmin's.
 
@@ -178,7 +178,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** A king burns by the rod; a Brahmin by wrath would burn; angered, by wrath they slay, as the bolt-handed [Indra] Asuras.
 
-**Word-by-word:** *rājā dahati daṇḍena brāhmaṇo manyunā dahet* (a king burns with his rod of punishment, but a Brahmin burns with his wrath) · *krodhitā manyunā ghnanti vajra-pāṇir iva asurān* (when angered they destroy with fury, just as the thunderbolt-wielding [one] destroys the Asuras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Rod and wrath are paired instruments: the king's *daṇḍa* and the Brahmin's *manyu* as matched sceptres of burning.
 
@@ -194,7 +194,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** I know that great seer, gracious one — wrath in him does not exist. I desire you, excellent-hipped, blameless one, devoted; for your sake me standing know — gone to you indeed is my mind.
 
-**Word-by-word:** *jāne bhadre maharṣiṃ taṃ tasya manyuḥ na vidyate* (I know that great sage, O gracious one — there is no wrath in him) · *icchāmi tvāṃ varārohe bhajamānām anindite* (I desire you, O fair-hipped, blameless maiden, who are devoted to me) · *tvad-arthaṃ māṃ sthitaṃ viddhi tvad-gataṃ hi mano mama* (know me standing here for your sake; my mind is indeed wholly fixed upon you).
+**Word-by-word:** जाने (pres. 1 sg. of √jñā — I know) · भद्रे (voc. sg. f. — O good one) · महर्षिम् (acc. sg. m. — great sage) · तम् (acc. sg. m. — him) · तस्य (gen. sg. m. — of him) · मन्युः (nom. sg. m. — anger) · न (indecl. — not) · विद्यते (pres. 3 sg. of √vid — exists) · इच्छामि (pres. 1 sg. of √iṣ — I wish) · त्वाम् (acc. sg. — you) · वरारोहे (voc. sg. f. — O fair-hipped one) · भजमानाम् (acc. sg. f. pres. mid. ptc. of √bhaj — resorting) · अनिन्दिते (voc. sg. f. — O blameless one) · त्वदर्थम् (indecl. — for your sake: त्वत् + अर्थ) · माम् (acc. sg. — me) · स्थितम् (acc. sg. m. — standing) · विन्द्धि (imper. 2 sg. of √vid — know; printed विन्द्धि) · त्वद्गतम् (nom. sg. n. — gone to you: त्वत् + गत) · हि (indecl. — for) · मनः (nom. sg. n. — mind) · मम (gen. sg. — my)
 
 **Imagery, sound & craft:** *Tvadrathaṃ... tvadgatam* — the chiasmus of purpose: body standing for her, mind gone to her.
 
@@ -208,7 +208,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Self of self is kinsman indeed, and self of self is refuge; by self itself, self's gift you ought to make, righteously.
 
-**Word-by-word:** *ātmanaḥ bandhuḥ ātmaiva gatir ātmaiva ca ātmanaḥ* (one's own self is one's own kinsman, and one's own self is one's own refuge) · *ātmanā ātmanaḥ dānaṃ kartum arhasi dharmataḥ* (therefore you may righteously make the gift of yourself by yourself).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The *ātman-* polyptoton — self three times in the first line, thrice again in the second — performs self-possession grammatically.
 
@@ -224,7 +224,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Eight indeed in brief, marriages, according to dharma, remembered: brāhma and daiva likewise, ārṣa, prājāpatya likewise, āsura.
 
-**Word-by-word:** *aṣṭāv eva samāsena vivāhāḥ dharmataḥ smṛtāḥ* (in brief, eight forms of marriage are declared according to dharma) · *brāhmaḥ daivas tathā ārṣaḥ prājāpatyaḥ tathā āsuraḥ* (the brāhma, the daiva, the ārṣa, the prājāpatya, and the āsura).
+**Word-by-word:** अष्टौ (nom. pl. m. — eight) · एव (indecl. — indeed) · समासेन (instr. sg. m. — summarily) · विवाहाः (nom. pl. m. — marriages) · धर्मतः (indecl. — according to dharma) · स्मृताः (nom. pl. m. — remembered) · ब्राह्मः (nom. sg. m. — Brāhma) · दैवः (nom. sg. m. — Daiva; printed दैवस्) · तथा (indecl. — likewise) · एव (indecl. — indeed) · आर्षः (nom. sg. m. — Ārṣa) · प्राजापत्यः (nom. sg. m. — Prājāpatya) · तथा (indecl. — likewise) · आसुरः (nom. sg. m. — Āsura)
 
 **Imagery, sound & craft:** The verse is a bare litany: forms named like beads counted — doctrine as necklace.
 
@@ -238,7 +238,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Gāndharva and rākṣasa indeed, and paiśāca the eighth remembered; of them the righteous in order, Manu the Self-born spoke.
 
-**Word-by-word:** *gāndharvaḥ rākṣasaś caiva paiśācaś cāṣṭamaḥ smṛtaḥ* (the gāndharva, the rākṣasa, and the paiśāca declared as the eighth) · *teṣāṃ dharmyān yathāpūrvaṃ manuḥ svāyaṃbhuvo ’bravīt* (among these, Svāyambhuva Manu proclaimed which are righteous in descending order).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Manu is summoned as witness: the list ends, authority begins — *svāyaṃbhava* seals the citation.
 
@@ -252,7 +252,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** The commended first four — for a Brahmin understand; six in order — for a Kṣatriya know as righteous, blameless one.
 
-**Word-by-word:** *praśastāṃś caturaḥ pūrva āt brāhmaṇasya upadharaya* (understand the first four are commended for a Brahmin) · *ṣaḍ ānupūryā kṣatrasya viddhi dharmyān anindite* (know, O blameless maiden, that six in due order are righteous for a Kṣatriya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Varṇa-scoping clauses (*brāhmaṇasya*, *kṣatrasya*) do the argumentative work: king and maiden both hear their own category.
 
@@ -266,7 +266,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** For kings even the rākṣasa is declared; for Vaiśyas the āsura is remembered. Of the five, three righteous, two unrighteous declared here.
 
-**Word-by-word:** *rājñāṃ tu rākṣaso ’py ukto viduṣveṣu āsuraḥ smṛtaḥ* (for kings even the rākṣasa is sanctioned, while for Vaiśyas the āsura is prescribed) · *pañcānāṃ tu trayo dharmyā adharmyau dvau smṛtau iha* (among the five, three are righteous, two declared unrighteous here).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The counting verse (*pañcānām... trayo... dvau*) turns genealogy of forms into arithmetic of permission.
 
@@ -280,7 +280,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Paiśāca and āsura indeed are never to be done at any time; by this rule it is to be done — this is dharma's course remembered.
 
-**Word-by-word:** *paiśāca āsuraś caiva na kartavyau kadācana* (the paiśāca and the āsura must never be practiced at any time) · *anena vidhinā kāryo dharmasya eṣā gatiḥ smṛtā* (one should act according to this rule — such is the established course of dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Gatiḥ*, "course/path": dharma is a road with prohibited turns; the verse is a signpost, not a sermon.
 
@@ -294,7 +294,7 @@ Duṣyanta said: "It is unmistakable from the way you speak, O blessed one, that
 
 **What happens:** Gāndharva and rākṣasa — for a Kṣatriya, both righteous; do not doubt them; separately or combined they are to be done — here no doubt.
 
-**Word-by-word:** *gāndharva-rākṣasau kṣatre dharmyau tau mā viśaṅkithāḥ* (both the gāndharva and the rākṣasa are righteous for the Kṣatriya order — have no doubt about them) · *pṛthag vā yadi vā miśrau kartavyau na atra saṃśayaḥ* (whether separately or combined they may be practiced — of this there is no doubt).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The double negation (*mā viśaṅkithāḥ*, *na atra saṃśayaḥ*) hammers certainty: doubt is the only forbidden thing left.
 

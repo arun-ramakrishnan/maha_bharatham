@@ -20,7 +20,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Then going, the mighty-armed [king], alone, those ministers having dismissed, did not see that sharp-vowed seer in that hermitage.
 
-**Word-by-word:** *tato gacchan mahā-bāhur eko ’mātyān visṛjya tān* (then going, the mighty-armed [king], alone, those ministers having dismissed) · *nāpaśyad yāśrame tasmin tam ṛṣiṃ saṃśita-vratam* (did not see in that hermitage that sharp-vowed sage).
+**Word-by-word:** ततः (indecl. — then) · गच्छन् (nom. sg. m. pres. ptc. of √gam — going) · महाबाहुः (nom. sg. m. — mighty-armed: महा + बाहु) · एकः (nom. sg. m. — alone) · अमात्यान् (acc. pl. m. — ministers) · विसृज्य (gerund of vi-√sṛj — having dismissed) · तान् (acc. pl. m. — them) · न (indecl. — not) · अपश्यत् (imperf. 3 sg. of √paś — did not see; printed अपश्यद्य्) · आश्रमे (loc. sg. m. — in the hermitage) · तस्मिन् (loc. sg. m. — that) · तम् (acc. sg. m. — him) · ऋषिम् (acc. sg. m. — sage) · संशितव्रतम् (acc. sg. m. — of firm vow: संशित + व्रत; printed संशितत्रतम्)
 
 **Imagery, sound & craft:** *Ekaḥ*, "alone," strips the king to his epithet — mighty-armed (*mahā-bāhu*) — at the moment his might is useless: no seer to be found by strength.
 
@@ -34,7 +34,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** He, not seeing the seer, the hermitage empty having seen, spoke loudly: "Who here?" — as it were making the forest resound.
 
-**Word-by-word:** *so ’paśyamānas tam ṛṣiṃ śūnyaṃ dṛṣṭvā tathā āśramam* (he, not seeing the sage, having seen the hermitage thus empty) · *uvāca ka iha iti uccaiḥ vanaṃ sannādayann iva* (spoke loudly, "Who is here?", as it were making the forest resound).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śūnyam*, empty, is the hermitage's epithet for one verse: fullness of sound (1.91) gives way to a king shouting into vacancy.
 
@@ -48,7 +48,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Having heard that voice of his, a maiden embodying Śrī as it were stepped forth from that hermitage, wearing an ascetic-woman's garb.
 
-**Word-by-word:** *śrutvā atha tasya taṃ śabdaṃ kanyā śrīr iva rūpiṇī* (having heard that voice of his, a maiden embodying Śrī as it were) · *niścakrāma āśramāt tasmāt tāpasī-veṣa-dhāriṇī* (stepped forth from that hermitage, wearing the garb of a female ascetic).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śrī iva rūpiṇī*, "Śrī embodied as it were": prosperity-goddess in bark-dress — splendour wearing renunciation's costume.
 
@@ -64,7 +64,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** She, the dark-eyed [one], as soon as she saw King Duṣyanta — deeply pleased at that lord arrived as guest, venerable.
 
-**Word-by-word:** *sā taṃ dṛṣṭvaiva rājānaṃ duṣyantam asita-īkṣaṇā* (she, the dark-eyed, as soon as she saw King Duṣyanta) · *suprītā ’bhyagataṃ taṃ tu pūjyaṃ prāptam atha īśvaram* (deeply pleased at that venerable lord arrived as guest).
+**Word-by-word:** सा (nom. sg. f. — she) · तम् (acc. sg. m. — him) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ट्रैव) · एव (indecl. — just) · राजानम् (acc. sg. m. — king) · दुष्यन्तम् (acc. sg. m. — Duṣyanta) · असितेक्षणा (nom. sg. f. — dark-eyed: असित + ईक्षणा) · सुप्रीता (nom. sg. f. — greatly pleased) · अभ्यागतम् (acc. sg. m. — arrived) · तम् (acc. sg. m. — him) · तु (indecl. — but) · पूज्यम् (acc. sg. m. — worthy of worship) · प्राप्तम् (acc. sg. m. — arrived) · अथ (indecl. — then) · ईश्वरम् (acc. sg. m. — lord)
 
 **Imagery, sound & craft:** *Asita-īkṣaṇā*, dark-eyed, is her first epithet: sight defines her before speech does — she sees first (v.5) and speaks second (v.6).
 
@@ -78,7 +78,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Endowed with beauty and youth, of character and conduct, auspicious — she [beheld] him, of long lotus-eyes, broad-chested, mighty-armed…
 
-**Word-by-word:** *rūpa-yauvana-sampannā śīla-ācāra-vatī śubhā* (endowed with beauty and youth, possessed of noble conduct and virtue, auspicious) · *sā tam āyata-padmy-ākṣaṃ vyūḍha-uraskaṃ mahā-bhujam* (she [beheld] him of long lotus-eyes, broad chest, mighty arms, as printed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Her credentials are listed in triads — beauty-youth, character-conduct, auspiciousness — then spent on one object: him.
 
@@ -92,7 +92,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Lion-shouldered, long-armed, honoured with all marks — touched by sweet speech, she spoke to him, O Janamejaya.
 
-**Word-by-word:** *siṃha-skandhaṃ dīrgha-bāhuṃ sarva-lakṣaṇa-pūjitam* (lion-shouldered, long-armed, honoured for every auspicious mark) · *spṛṣṭaṃ madhurayā vācā sā abravīt janamejaya* (touched by [her] sweet voice, she spoke, O Janamejaya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Spṛṣṭam*, "touched," usually of hand, is transferred to voice: her speech reaches him like a hand.
 
@@ -108,7 +108,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** "Welcome to you!" swiftly she said, and having honoured [him] — and having worshipped with seat, with foot-water, and with other [guest-rite]…
 
-**Word-by-word:** *svāgataṃ te iti kṣipram uvāca pratipūjya ca* ("Welcome to you!" swiftly she said, and having honoured [him]) · *āsanena arcayitvā ca pādyena anyeṇa caiva hi* (having honoured [him] with a seat, with foot-water, and with other [rite] indeed).
+**Word-by-word:** स्वागतम् (nom. sg. n. — welcome) · ते (gen. sg. — to you) · इति (indecl. — thus) · क्षिप्रम् (indecl. — quickly) · उवाच (perf. 3 sg. of √vac — said) · प्रतिपूज्य (gerund of prati-√pūj — having honoured) · च (indecl. — and) · आसनेन (instr. sg. n. — with a seat) · अर्चयित्वा (gerund of caus. √arc — having worshipped) · च (indecl. — and) · पाद्येन (instr. sg. n. — with water for the feet) · अन्येन (instr. sg. n. — with another; printed आ्येण) · च (indecl. — and) · एव (indecl. — indeed) · हि (indecl. — for)
 
 **Imagery, sound & craft:** The guest-rite triad — seat (*āsana*), foot-water (*pādya*), further offering — compresses the *atithi* liturgy into one verse.
 
@@ -122,7 +122,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** She asked the man-lord's health, O king; then, having honoured according to rule and enquired of his welfare…
 
-**Word-by-word:** *papraccha anāmayaṃ rājan kuśalaṃ ca narādhipam* (she asked the lord of men about [his] freedom-from-illness, O king, and welfare) · *yathāvad arcayitvā atha pṛṣṭvā ca anāmayaṃ tadā* (then, having honoured according to rule and enquired after his welfare).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anāmaya*, "no-illness," is the welfare-question's key word: health asked as a negated disease, wholeness defined by absence.
 
@@ -136,7 +136,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** She said, as if smiling: "What service is to be done?" — in coming to the hermitage, what purpose do you wish to accomplish?
 
-**Word-by-word:** *uvāca smayamānā iva kiṃ kāryaṃ kriyatām iti* (she said, smiling as it were: "What service may be done?") · *āśramasya abhigamane kiṃ tvaṃ kāryaṃ cikīrṣasi* (in coming to this hermitage, what purpose do you desire to accomplish?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Smayamānā iva*, "smiling as it were": the simile-withheld smile is the verse's delicacy — joy qualified even as shown.
 
@@ -150,7 +150,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Who are you, today arrived here at the great seer's auspicious hermitage? — then the king spoke to that sweet-speaking maiden.
 
-**Word-by-word:** *kas tvam adya iha samprāpto maharṣer āśramaṃ śubham* (who are you, arrived today here at the great sage's auspicious hermitage?) · *tām abravīt tato rājā kanyāṃ madhura-bhāṣiṇīm* (then the king spoke to that sweet-spoken maiden).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Madhura-bhāṣiṇīm*, "sweet-speaking," answers her *spṛṣṭam madhurayā vācā* (v.6): voice-tropes traded like courtesies.
 
@@ -166,7 +166,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Faultless in every limb her having seen, duly honoured by her, he said: I am son of that great-souled royal seer Ilina.
 
-**Word-by-word:** *dṛṣṭvā sarva-anavadya-aṅgīm yathāvat pratipūjitaḥ* (having beheld her faultless in every limb, duly honoured) · *rājarṣes tasya putro ’ham ilinasya mahātmanaḥ* (I am the son of that great-souled royal sage Ilina).
+**Word-by-word:** दृष्ट्या (instr. sg. f. — with a glance) · सर्वानवद्याङ्गीम् (acc. sg. f. — of faultless limbs: सर्व + अनवद्य + अङ्गी) · यथावत् (indecl. — duly) · प्रतिपूजितः (nom. sg. m. — honoured) · राजर्षेः (gen. sg. m. — of the royal sage) · तस्य (gen. sg. m. — of him) · पुत्रः (nom. sg. m. — son) · अहम् (nom. sg. — I) · इलिनस्य (gen. sg. m. — of Ilina) · महात्मनः (gen. sg. m. — great-souled)
 
 **Imagery, sound & craft:** *Sarva-anavadya-aṅgī*, "faultless in every limb," catalogues her perfection in the act of honouring: courtesy and appraisal in one clause.
 
@@ -180,7 +180,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** "Duṣyanta" is my name in truth, O lotus-eyed one; I have come to attend upon the illustrious seer Kaṇva.
 
-**Word-by-word:** *duṣyanta iti me nāma satyaṃ puṣkara-locane* ("Duṣyanta" is my name in truth, O lotus-eyed one) · *āgato ’haṃ mahābhāgam ṛṣiṃ kaṇvam upāsitum* (I have come to pay homage to the illustrious sage Kaṇva).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Satyaṃ*, "in truth," vouches the name like a seal — the king insists on accuracy where flattery might inflate.
 
@@ -194,7 +194,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Where has the blessed one gone, auspicious [lady]? Tell me that, fair lady.
 
-**Word-by-word:** *kva gato bhagavān bhadre tan mamācakṣva śobhane* (where has the blessed one gone, O auspicious one? tell me that, O fair lady).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The single-line verse is pure inquiry: address, question, request — courtesy's minimum form.
 
@@ -208,7 +208,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Gone is my blessed father from the hermitage to fetch fruits; wait a moment — you shall see him arrived.
 
-**Word-by-word:** *gataḥ pitā me bhagavān phalāny āhartum āśramāt* (my blessed father has gone from the hermitage to gather fruits) · *muhūrtaṃ sampratīkṣasva draṣṭāsi enam upāgatam* (wait a moment; you shall see him when he returns).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Muhūrtam*, "a moment": the delay is measured at the smallest ritual unit — long enough to detain, short enough to promise.
 
@@ -224,7 +224,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Not seeing the seer, and thus addressed by her, he — that fair-hipped, radiant, sweetly smiling [maiden] having seen…
 
-**Word-by-word:** *apaśyamānas tam ṛṣiṃ tathā ca uktas tayā ca saḥ* (not seeing the sage, and thus addressed by her, he) · *tāṃ dṛṣṭvā ca vara-arohāṃ śrīmatīṃ cāru-hāsinīm* (that fair-hipped, radiant, sweetly smiling [maiden] having seen...).
+**Word-by-word:** अपश्यमानः (nom. sg. m. pres. ptc. of √paś — not seeing) · तम् (acc. sg. m. — him) · ऋषिम् (acc. sg. m. — sage) · तथा (indecl. — thus) · च (indecl. — and) · उक्तः (nom. sg. m. — addressed) · तया (instr. sg. f. — by her) · च (indecl. — and) · सः (nom. sg. m. — he) · ताम् (acc. sg. f. — her) · दृष्ट्वा (gerund of √dṛś — having seen; printed दषट्ा) · च (indecl. — and) · वरारोहाम् (acc. sg. f. — fair-hipped) · श्रीमतीम् (acc. sg. f. — glorious) · चारुहासिनीम् (acc. sg. f. — of lovely smile: चारु + हासिनी)
 
 **Imagery, sound & craft:** The participial pile-up — not seeing, addressed, having seen — compresses waiting into beholding: the pause of 1.92.14 flowers into looking.
 
@@ -238,7 +238,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Shining with body, austerity, and restraint — endowed with beauty and youth — thus spoke the earth-lord to her.
 
-**Word-by-word:** *vibhrājamānāṃ vapuṣā tapasā ca damena ca* (shining with beauty, austerity, and self-restraint) · *rūpa-yauvana-sampannām ity uvāca mahīpatiḥ* (endowed with loveliness and youth — thus spoke the lord of earth to her).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three shines — body, austerity, restraint — yoke erotic and ascetic radiance in one verb (*vibhrājamānā*).
 
@@ -252,7 +252,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Who are you? Whose [daughter] are you, fair-hipped one, and why come to the forest? Endowed with such beauty and virtues, whence are you, lovely lady?
 
-**Word-by-word:** *kā tvaṃ kasya asi suśroṇi kimarthaṃ ca āgatā vanam* (who are you? whose are you, O fair-hipped one, and for what reason come to the forest?) · *evaṃ-rūpa-guṇa-upetā kutas tvam asi śobhane* (possessed of such beauty and virtues, whence are you, O lovely lady?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three questions in one verse — who, whose, whence — identity pressed from person, parentage, and place.
 
@@ -266,7 +266,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** By sight alone indeed, auspicious one, my mind has been stolen by you; I wish to know you — tell me that, fair one.
 
-**Word-by-word:** *darśanād eva hi śubhe tvayā me apahṛtaṃ manaḥ* (by the very sight, O auspicious one, my heart has been stolen away by you) · *icchāmi tvām ahaṃ jñātuṃ tan mamācakṣva śobhane* (I wish to know you — tell me that, O fair one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Apahṛtaṃ manaḥ*, "stolen mind": sight is figured as theft, the beholder robbed by the beheld — reciprocating 1.91's beholding.
 
@@ -280,7 +280,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** I stand, O boundless-fortune lady, and wishing to speak something [am here]; hear my word, O trunk-thighed, O intoxicated-shining one.
 
-**Word-by-word:** *sthito ’smy amita-saubhāgye vivakṣuś cāsmi kiñcana* (I stand here, O lady of boundless fortune, and I wish to speak something) · *śṛṇu me nāga-nāsā-ūru vacanaṃ matta-kāśini* (hear my words, O elephant-trunk-thighed, O radiant-enchanting one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Nāga-nāsā-ūru*, "thighs like an elephant's trunk": royal-beast simile for the ascetic maiden — splendour vocabulary invades the grove's speech.
 
@@ -294,7 +294,7 @@ Vaiśampāyana said: then the mighty-armed king, dismissing those ministers and 
 
 **What happens:** Born in the royal-seer Pūru's line especially, I choose you today, fair-hipped one, fair-complexioned — [I], Duṣyanta.
 
-**Word-by-word:** *rājarṣer anvaye jātaḥ puroḥ asmi viśeṣataḥ* (born in the lineage of the royal sage Pūru in particular, I am) · *vṛṇve tvām adya suśroṇi duṣyanto vara-varṇini* (I, Duṣyanta, choose you today, O fair-hipped, fair-complexioned one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vṛṇve*, "I choose," is the *svayaṃvara*-verb (cf. 1.76.14): self-choice language now spoken by the king to the maiden.
 

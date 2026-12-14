@@ -20,7 +20,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Bāṇa is Rudra's Mahākāla; Danu has forty famous sons.
 
-**Word-by-word:** *rudrasya anucaraḥ* (Rudra's attendant) · *mahākāla iti yam viduḥ* (whom they call Mahākāla) · *catvāriṃśat danoḥ putrāḥ* (forty sons of Danu) · *khyātāḥ sarvatra* (famed everywhere).
+**Word-by-word:** रुद्रस्य (gen. sg. m. — of Rudra) · अनुचरः (nom. sg. m. — companion) · श्रीमान् (nom. sg. m. — glorious) · महाकालः (nom. sg. m. — Mahākāla; printed महाकालेति = महाकाल + इति) · इति (indecl. — thus) · यम् (acc. sg. m. — whom) · विदुः (perf. 3 pl. of √vid — know) · चत्वारिंशत् (nom. pl. — forty) · दनोः (gen. sg. f. — of Danu) · पुत्राः (nom. pl. m. — sons) · ख्याताः (nom. pl. m. — famed) · सर्वत्र (indecl. — everywhere) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** The shift from one famous Asura to forty widens the frame.
 
@@ -34,7 +34,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Vipracitti, Śambara, Namuci, and Puloman are named.
 
-**Word-by-word:** *teṣām prathamajaḥ rājā vipracittiḥ mahāyaśāḥ* (their eldest, King Vipracitti, greatly renowned) · *śambaraḥ namuciḥ ca eva pulomā ca iti viśrutaḥ* (Śambara, Namuci, and the celebrated Puloman).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Eldest" and "king" give the list a hierarchy.
 
@@ -48,7 +48,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Six more Dānavas are named.
 
-**Word-by-word:** *asilomā keśī durjayaḥ dānavaḥ* · *ayaḥśirāḥ aśvaśirāḥ aśvaśaṅkuḥ vīryavān*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Sword-hair, iron-head, horse-head: bodies become names.
 
@@ -62,7 +62,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Nine more are named, including Svarbhānu.
 
-**Word-by-word:** *gaganamūrdhā* (sky-headed) · *vegavān ketumān* (swift, banner-bearing) · *svarbhānuḥ aśvaḥ aśvapatiḥ vṛṣaparva ajakaḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Sky, speed, and banner evoke celestial powers.
 
@@ -76,7 +76,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Eight more are named.
 
-**Word-by-word:** *aśvagrīvaḥ sūkṣmaḥ tuhuṇḍaḥ mahābalaḥ* · *iṣupādaḥ ekacakraḥ virūpākṣaḥ haraḥ aharaḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** One-wheel, misformed eye: deformity as menace.
 
@@ -90,7 +90,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** The list closes with Sūrya and Candramas among the Dānavas.
 
-**Word-by-word:** *nicandraḥ nikumbhaḥ kupaṭaḥ kapaṭaḥ* · *śarabhaḥ śalabhaḥ ca eva sūryācandramasau tathā* · *ete khyātāḥ danoḥ vaṃśe dānavāḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Deceit (Kupaṭa, Kapaṭa) followed by the sun and moon is a jarring turn.
 
@@ -104,7 +104,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** The sun and moon of the gods differ from those of the Dānavas.
 
-**Word-by-word:** *anyau tu khalu devānām* (different indeed of the gods) · *sūryācandramasau smṛtau* (sun and moon remembered) · *anyau dānavamukhyānām* (different of the chief Dānavas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The aside corrects a confusion like a teacher's note.
 
@@ -118,7 +118,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Ten famous Dānava houses derive from Danu's sons.
 
-**Word-by-word:** *ime ca vaṃśāḥ prathitāḥ* (and these famous lines) · *satvavantaḥ mahābalāḥ* (spirited, mighty) · *danuputrāḥ daśa* (ten sons of Danu) · *dānavavaṃśajāḥ* (born of the Dānava line).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The list thickens into a genealogy of dynasties.
 
@@ -132,7 +132,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Seven Dānavas are named.
 
-**Word-by-word:** *ekākṣaḥ mṛtapaḥ vīraḥ* (one-eyed, Mṛtapa the hero) · *pralambaḥ narakaḥ api* (Pralamba and Naraka) · *vātāpiḥ śatrutapanaḥ śaṭhaḥ ca mahāsuraḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Naraka and Vātāpi are familiar epic villains.
 
@@ -146,7 +146,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Three more are named; their descendants are countless.
 
-**Word-by-word:** *gaviṣṭhaḥ vanāyuḥ dīrghajihvaḥ dānavaḥ* · *asaṃkhyeyāḥ smṛtāḥ* (remembered as countless) · *teṣām putrāḥ pautrāḥ ca* (their sons and grandsons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Long-tongued" ends the list with a monster's image.
 
@@ -162,7 +162,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Siṃhikā's sons are Rāhu and the moon-harriers.
 
-**Word-by-word:** *siṃhikā suṣuve putram rāhum* (Siṃhikā bore Rāhu) · *candrārkamardanam* (crusher of moon and sun) · *sucandram candrahartāram candrapramardanam* (Sucandra, Candrahartṛ, Candrapramardana).
+**Word-by-word:** सिंहिका (nom. sg. f. — Siṃhikā) · सुषुवे (perf. 3 sg. of √sū — gave birth to) · पुत्रम् (acc. sg. m. — son) · राहुम् (acc. sg. m. — Rāhu) · चन्द्रारकमर्दनम् (acc. sg. m. — tormentor of the moon's foe? चन्द्र + अरक + मर्दन; printed चन्द्रारक) · सुचन्द्रम् (acc. sg. m. — Sucandra) · चन्द्रहर्तारम् (acc. sg. m. — stealer of the moon: चन्द्र + हर्तृ) · तथा (indecl. — and) · चन्द्रप्रमर्दनम् (acc. sg. m. — oppressor of the moon: चन्द्र + प्रमर्दन)
 
 **Imagery, sound & craft:** The repeated moon-words make an eclipse family.
 
@@ -176,7 +176,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Krodhā's descendants form the Krodhavaśa host.
 
-**Word-by-word:** *krūrasvabhāvam* (cruel-natured) · *krūrāyāḥ putrapautram anantakam* (Krodhā's endless sons and grandsons) · *gaṇaḥ krodhavaśaḥ nāma* (the host called Krodhavaśa) · *krūrakarmā arimardanaḥ* (cruel-deeded, foe-crusher).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Name echoes nature: Anger (Krodhā) bears the Angry Host.
 
@@ -190,7 +190,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Danāyu's four sons are named, including Vṛtra.
 
-**Word-by-word:** *danāyuṣaḥ punaḥ putrāḥ catvāraḥ* (again four sons of Danāyu) · *asurapuṃgavāḥ* (bulls of Asuras) · *vikṣaraḥ balaḥ vīrau ca vṛtraḥ ca mahāsuraḥ*.
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Vṛtra is the classic dragon-enemy of Indra.
 
@@ -204,7 +204,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Kālā's sons are like Time, striking and renowned.
 
-**Word-by-word:** *kālāyāḥ prathitāḥ putrāḥ* (famed sons of Kālā) · *kālakalpāḥ prahāriṇaḥ* (like Kāla, strikers) · *pravikhyātāḥ mahāvīryāḥ parantapāḥ* (renowned, great-prowed, foe-tormentors).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Kālā (Time) bears sons like Time: death's children.
 
@@ -218,7 +218,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** The Kālakeya brothers are named.
 
-**Word-by-word:** *vināśanaḥ krodhaḥ krodhahantā* (Vināśana, Krodha, Krodhahantṛ) · *krodhaśatruḥ tathaiva* (and Krodhaśatru) · *anye kālakeyāḥ iti śrutāḥ* (others known as Kālakeyas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Four names built on anger ring like a chant.
 
@@ -232,7 +232,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Śukra is the Asuras' teacher with four priestly sons.
 
-**Word-by-word:** *asurāṇām upādhyāyaḥ śukraḥ* (Śukra, the Asuras' preceptor) · *ṛṣisutaḥ abhavat* (he was the sage's son) · *uśanasaḥ putrāḥ catvāraḥ asurayājakāḥ* (four sons of Uśanas, sacrificers for the Asuras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The Asuras have their own priesthood, mirroring the gods'.
 
@@ -246,7 +246,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** The four (plus two) are fierce, sun-bright, and devoted to Brahma's world.
 
-**Word-by-word:** *tvāṣṭā dharaḥ atriḥ* (Tvaṣṭṛ, Dhara, Atri) · *dvau anyau raudrakarmiṇau* (two others of fierce deeds) · *tejasā sūryasaṃkāśāḥ* (like the sun in splendor) · *brahmalokaparāyaṇāḥ* (devoted to Brahma's world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Radiance and devotion complicate the Asura priests.
 
@@ -260,7 +260,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** The lineage of Asuras and gods is told from the Purāṇa.
 
-**Word-by-word:** *iti eṣa vaṃśaprabhavaḥ kathitaḥ te* (thus this origin of lineages told to you) · *tarasvinām asurāṇām surāṇām ca* (of the mighty Asuras and gods) · *purāṇe saṃśrutaḥ mayā* (heard by me in the Purāṇa).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The narrator cites his source.
 
@@ -274,7 +274,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Their offspring are endless and uncountable.
 
-**Word-by-word:** *eṣām yat apatyam* (whatever offspring of these) · *na śakyam pra saṃkhyātum* (cannot be counted) · *guṇabhūtam anantakam* (endless in quality).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The list ends by admitting its own infinity.
 
@@ -288,7 +288,7 @@ Bāṇa, the great Asura, is Rudra's attendant Mahākāla, and forty sons of Dan
 
 **What happens:** Vinatā's sons, including Garuḍa, are named.
 
-**Word-by-word:** *tārkṣyaḥ ariṣṭanemiḥ garuḍaḥ aruṇau* · *āruṇiḥ vāruṇiḥ ca* · *vainateyāḥ prakīrtitāḥ* (celebrated as the sons of Vinatā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The eagle and the sun's charioteer appear.
 

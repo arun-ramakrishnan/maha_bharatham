@@ -18,7 +18,7 @@ Vyāsa rises, takes Drupada by the hand and leads him into the royal house (21).
 **Translation:** Then the Blessed Lord Vyāsa Dvaipāyana rose, took the king by the hand, and entered the royal inner chamber.
 
 **What happens:** Vyāsa gets up, takes King Drupada’s hand, and goes with him into the royal house.
-**Word-by-word:** ततः उत्थाय भगवान् व्यासः द्वैपायनः प्रभुः — then the Blessed Lord Vyāsa Dvaipāyana · करे गृहीत्वा राजानं राजवेश्म समाविशत् — took the king by the hand and entered the royal dwelling (सम् + आ + √viś, imperfect 3 sg.)
+**Word-by-word:** ततः (printed तत उत्थाय; indecl. — then) · उत्थाय (gerund of उत् + √स्था — having risen) · भगवान् (nom. sg. m. — Blessed Lord) · व्यासः (nom. sg. m. — Vyāsa) · द्वैपायनः (nom. sg. m. — Dvaipāyana) · प्रभुः (nom. sg. m. — master) · करे (loc. sg. m. — by the hand) · गृहीत्वा (gerund of √ग्रह् — having taken) · राजानम् (printed राजानं; acc. sg. m. — king) · राजवेश्म (acc. sg. n. — royal dwelling: राजन् king + वेश्म house) · समाविशत् (imperf. 3 sg. of सम् + आ + √विश् — entered)
 **Imagery, sound & craft:** The hand-taking is the whole gesture: a sage leading a king like a guest or a child. राजवेश्म, “royal house,” closes the line with the privacy the coming explanation needs.
 **The human moment:** Physical guidance is unusually familiar between a sage and a king, and it signals that what follows is confidential rather than public.
 **Significance:** It moves the narrative from debate to revelation, the very thing Vyāsa promised in the previous verse.
@@ -30,7 +30,7 @@ Vyāsa rises, takes Drupada by the hand and leads him into the royal house (21).
 **Translation:** The Pāṇḍavas too, together with Kuntī and Dhṛṣṭadyumna Pārṣata, entered the adjoining hall and waited there for the two of them.
 
 **What happens:** The Pāṇḍavas, Kuntī and Dhṛṣṭadyumna go into the neighbouring hall and wait for Vyāsa and Drupada.
-**Word-by-word:** पाण्डवाः च अपि कुन्ती च धृष्टद्युम्नः (printed धृष्टद्युम्श्च) च पार्षतः — the Pāṇḍavas, Kuntī and Dhṛṣṭadyumna Pārṣata · विविशुः ते अपि तत्र एव प्रतीक्षन्ते स्म तौ उभौ — they too entered there and waited for the two of them
+**Word-by-word:** पाण्डवाः (printed पाण्डवाश्; nom. pl. m. — Pāṇḍavas) · च (printed चापि; indecl. — and) · अपि (indecl. — also) · कुन्ती (nom. sg. f. — Kuntī) · च (indecl. — and) · धृष्टद्युम्नः (printed धृष्टद्युम्श्; nom. sg. m. — Dhṛṣṭadyumna; OCR) · च (printed च; indecl. — and) · पार्षतः (nom. sg. m. — Pārṣata) · विविशुः (printed विविशुस्; perfect 3 pl. of वि + √विश् — entered) · ते (nom. pl. m. of तद् — they) · अपि (indecl. — too) · तत्र (printed तत्रैव = तत्र + एव; indecl. — there) · एव (indecl. — indeed) · प्रतीक्षन्ते (pres. 3 pl. middle of प्रति + √ईक्ष् — waited) · स्म (indecl. particle — did) · तौ (acc. du. m. of तद् — the two) · उभौ (nom./acc. du. m. — both)
 **Imagery, sound & craft:** The repeated अपि (“too”) keeps the group together, and the imperfect प्रतीक्षन्ते स्म, “they were waiting,” stretches time in a single clause. The verse ends with तौ उभौ, “those two,” the ones who hold the answer.
 **The human moment:** Waiting outside a closed door while others decide your marriage is the family’s position exactly, and the verse lets the reader feel the delay.
 **Significance:** It keeps the Pāṇḍavas and Kuntī physically near the revelation without letting them hear it yet, preserving the tension into the next adhyāya.
@@ -42,7 +42,7 @@ Vyāsa rises, takes Drupada by the hand and leads him into the royal house (21).
 **Translation:** Then Dvaipāyana related to that great-souled monarch how the sharing of one wife by many men was in truth dharma,
 
 **What happens:** Vyāsa explains to the great king how one wife shared by many men is dharma.
-**Word-by-word:** ततः द्वैपायनः तस्मै नरेन्द्राय महात्मने आचख्यौ तत् यथा धर्मः बहूनाम् एकपत्नीता (printed एकप्निता) — then Dvaipāyana told that great-souled king how one-wifehood for many is dharma
+**Word-by-word:** ततः (printed ततो; indecl. — then) · द्वैपायनः (printed द्वैपायनस्; nom. sg. m. — Dvaipāyana) · तस्मै (dat. sg. m. of तद् — to that) · नरेन्द्राय (dat. sg. m. — to the lord of men: नर man + इन्द्र lord) · महात्मने (dat. sg. m. — to the great-souled) · आचख्यौ (perfect 3 sg. of आ + √ख्या — told) · तत् (printed तद्; acc. sg. n. of तद् — that) · यथा (indecl. — how) · धर्मः (printed धरमों; nom. sg. m. — dharma; OCR) · बहूनाम् (gen. pl. m. — of many) · एकपत्नीता (printed एकप्निता; nom. sg. f. — one-wifehood: एक one + पत्नी wife + ता -ness; OCR)
 **Imagery, sound & craft:** एकपत्नीता, “having one wife,” is a rare abstract noun, and the sentence is almost administrative: the sage “tells” and the king receives. The verse is a summary, pointing forward to the stories rather than telling them.
 **The human moment:** A father is being persuaded in private, away from his sons-in-law and his daughter, and the argument is addressed to him alone.
 **Significance:** It marks the exact moment the public objection is answered in private, and it sets up the divine history in the next verse.
@@ -54,7 +54,7 @@ Vyāsa rises, takes Drupada by the hand and leads him into the royal house (21).
 **Translation:** and how formerly the sovereign gods, Dharma and the rest, pleased with the princess’s austerity, had bestowed upon her the boon of having five husbands.
 
 **What happens:** He tells how the gods, headed by Dharma, happy with the princess’s asceticism, once gave her the boon of five husbands.
-**Word-by-word:** यथा च ते ददुः च एव राजपुत्र्याः पुरा वरम् — and how they gave the princess a boon long ago · धर्माद्याः तपसा तुष्टाः पञ्चपतित्वम् ईश्वराः (printed पञ्चपत्रीत्वम्) — the lords granted the state of having five husbands
+**Word-by-word:** यथा (indecl. — as) · च (indecl. — and) · ते (nom. pl. m. of तद् — they) · ददुः (printed ददुश्; perfect 3 pl. of √दा — gave) · च (printed चैव = च + एव; indecl. — and) · एव (indecl. — indeed) · राजपुत्र्याः (printed राजपुत्रयाः; gen. sg. f. — of the princess; OCR) · पुरा (indecl. — long ago) · वरम् (printed वरं; acc. sg. m. — boon) · धर्माद्याः (printed धर्माद्यास्; nom. pl. m. — Dharma and the others) · तपसा (instr. sg. n. — by austerity) · तुष्टाः (nom. pl. m. — pleased) · पञ्चपत्नीत्वम् (printed पञ्चपत्रीत्वम्; acc. sg. n. — the state of being wife to five: पञ्च five + पत्नी wife + त्व -ness; OCR) · ईश्वराः (nom. pl. m. — lords)
 **Imagery, sound & craft:** The verse compresses a whole myth into one line and ends on the abstract noun for five-husbandhood, which is the thing the family has been fighting over. The printed पञ्चपत्रीत्वम् is a scribal slip; the sense is fixed by the EN and by the context.
 **The human moment:** The explanation makes the marriage a long-promised gift rather than a sudden whim, and that is precisely what a worried father needs to hear.
 **Significance:** It is the first statement of the theme that adhyāyas 212–214 will develop at length: Draupadī’s five husbands were ordained by the gods in an earlier life.

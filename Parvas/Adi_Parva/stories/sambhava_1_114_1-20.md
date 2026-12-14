@@ -19,7 +19,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** Bhīṣma said: "Once again, O mother, I shall surely declare a means for the Bharata lineage's continuance-growth; listen to me as I speak…"
 
-**Word-by-word:** *bhīṣma uvāca* (Bhīṣma said) · *punar bharatavaṃśasya hetuṃ santāna-vṛddhaye* (once again, a means for the Bharata lineage's increase of progeny) · *vakṣyāmi niyataṃ mātaḥ* (I shall surely declare [it], O mother) · *tam me nigadataḥ śṛṇu* (listen to me as I speak it)
+**Word-by-word:** पुनः (indecl. — once again) · भरतवंशस्य (gen. sg. m. — of the Bharata lineage: भरत + वंश) · हेतुम् (acc. sg. m. — means) · सन्तानवृद्धये (dat. sg. f. — for the increase of progeny: सन्तान progeny + वृद्धि increase) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall declare) · नियतम् (indecl. — surely) · मातः (voc. sg. f. — O mother) · तत् (acc. sg. n. of तद् — it) · मे (gen. sg. of अस्मद् — from me) · निगदतः (gen. sg. m. pres. ppl. of नि + √गद् — speaking) · शृणु (imper. 2 sg. of √श्रु — listen)
 
 **Imagery, sound & craft:** *punar…vakṣyāmi* — "once again I shall declare": the proposal is framed as a second statement, the son returning to his mother's question with a method.
 
@@ -35,7 +35,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "Let some virtuous Brāhmaṇa be invited with wealth, who may beget offspring upon the wives of Vicitravīrya."
 
-**Word-by-word:** *brāhmaṇaḥ guṇavān kaścit dhanena upanimantrayatām* (let some virtuous Brāhmaṇa be invited with wealth) · *vicitravīrya-kṣetreṣu yaḥ samutpādayet prajāḥ* (who may beget offspring upon the wives of Vicitravīrya)
+**Word-by-word:** ब्राह्मणः (nom. sg. m. — Brāhmaṇa) · गुणवान् (nom. sg. m. — virtuous) · कश्चित् (nom. sg. m. of कश्चित् — some) · धनेन (instr. sg. n. — with wealth) · उपनिमन्त्रयताम् (imper. 3 sg. pass. causative — let be invited) · विचित्रवीर्यक्षेत्रेषु (loc. pl. n. — upon the wives of Vicitravīrya: विचित्रवीर्य Vicitravīrya + क्षेत्र field) · यः (nom. sg. m. of यद् — who) · समुत्पादयेत् (opt. 3 sg. causative of सम् + उत् + √पद् — may beget) · प्रजाः (acc. pl. f. — offspring)
 
 **Imagery, sound & craft:** *dhanena* — "with wealth": the niyoga is proposed as a hiring, the ascetic's cooperation purchased honourably.
 
@@ -51,7 +51,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** Vaiśampāyana said: hearing Bhīṣma's speech, united with dharma and purpose, his mother Satyavatī addressed Bhīṣma once more…
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *bhīṣmasya tu vacaḥ śrutvā dharma-hetu-artha-saṃhitam* (hearing Bhīṣma's speech, united with dharma and practical purpose) · *mātā satyavatī bhīṣmaṃ punar eva abhyabhāṣata* (his mother Satyavatī addressed Bhīṣma once more)
+**Word-by-word:** भीष्मस्य (gen. sg. m. — of Bhīṣma) · तु (indecl. — but) · वचः (acc. sg. n. — speech) · श्रुत्वा (gerund of √श्रु — having heard) · धर्महेत्वर्थसंहितम् (acc. sg. n. — united with dharma and practical purpose: धर्म dharma + हेतु cause + अर्थ purpose + संहित united) · माता (nom. sg. f. — mother) · सत्यवती (nom. sg. f. — Satyavatī) · भीष्मम् (acc. sg. m. — Bhīṣma) · पुनः (indecl. — once more) · एव (indecl. — indeed) · अभ्यभाषत (imperfect 3 sg. mid. of अभि + √भाष् — addressed)
 
 **Imagery, sound & craft:** *dharma-hetu-artha-saṃhitam* — the speech praised as already fused: dharma and artha in one compound, the son's competence certified by the frame.
 
@@ -69,7 +69,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "This that was cited concerning Aucathya and Aṅga — this is an old tradition; therefore do what the time demands…"
 
-**Word-by-word:** *aucathyam adhikṛtya idam aṅgaṃ ca yat udāhṛtam* (this that was cited concerning Aucathya and Aṅga) · *paurāṇī śrutiḥ iti eṣā* (this is an old scriptural precedent) · *prāpta-kālam idaṃ kuru* (now do what the occasion demands)
+**Word-by-word:** औचथ्यम् (acc. sg. m. — Aucathya) · अधिकृत्य (gerund of अधि + √कृ — concerning) · इदम् (nom. sg. n. of इदम् — this) · अङ्गम् (nom. sg. n. — Aṅga) · च (indecl. — and) · यत् (nom. sg. n. of यद् — which) · उदाहृतम् (pp. nom. sg. n. of उद् + आ + √हृ — cited) · पौराणी (nom. sg. f. — ancient) · श्रुतिः (nom. sg. f. — scriptural precedent) · इति (indecl. — thus) · एषा (nom. sg. f. of एतत् — this) · प्राप्तकालम् (nom. sg. n. — what the occasion demands: प्राप्त + काल) · इदम् (nom. sg. n. of इदम् — this) · कुरु (imper. 2 sg. of √कृ — do)
 
 **Imagery, sound & craft:** *prāpta-kālam* — "the time arrived": precedent is converted into timeliness, the old story becoming a present-tense obligation.
 
@@ -85,7 +85,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "For you are the eldest and foremost of this lineage, O Bhārata; and just as your father's word was to be done [by you], so must mine be done, O sinless one…"
 
-**Word-by-word:** *tvaṃ hi pūrvaṃ kulasya asya jyeṣṭhaḥ śreṣṭhaḥ ca bhārata* (for you are the eldest and foremost of this lineage, O Bhārata) · *yathā ca te pituḥ vākyaṃ mama kāryaṃ tathā tava* (and just as your father's word was binding on you, so too must [my word] be done by you) · *anagha* (O sinless one)
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · हि (indecl. — for) · पूर्वम् (indecl. — before) · कुलस्य (gen. sg. n. — of the lineage) · अस्य (gen. sg. n. of इदम् — this) · ज्येष्ठः (nom. sg. m. — eldest) · श्रेष्ठः (nom. sg. m. — foremost) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata) · यथा (indecl. — just as) · च (indecl. — and) · ते (gen. sg. of त्वद् — your) · पितुः (gen. sg. m. — father's) · वाक्यम् (nom. sg. n. — word) · मम (gen. sg. of अस्मद् — my) · कार्यम् (nom. sg. n. — to be done) · तथा (indecl. — so) · तव (gen. sg. of त्वद् — by you)
 
 **Imagery, sound & craft:** *jyeṣṭhaḥ śreṣṭhaḥ* — eldest, best: the superlatives stack the duty's address precisely on Bhīṣma.
 
@@ -101,7 +101,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "My son, your younger brother and very dear to you went to heaven while still a boy, a Bhārata, O bull of the Bharatas…"
 
-**Word-by-word:** *mama putraḥ tava bhrātā yavīyān su-priyaḥ ca te* (my son, your younger brother and very dear to you) · *bāla eva gataḥ svargaṃ bhārataḥ bharata-ṛṣabha* (went to heaven while still a boy, a Bhārata, O bull of the Bharatas)
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · पुत्रः (nom. sg. m. — son) · तव (gen. sg. of त्वद् — your) · भ्राता (nom. sg. m. — brother) · यवीयान् (nom. sg. m. — younger) · सुप्रियः (nom. sg. m. — very dear) · च (indecl. — and) · ते (gen. sg. of त्वद् — to you) · बालः (nom. sg. m. — boy) · एव (indecl. — still) · गतः (pp. nom. sg. m. of √गम् — gone) · स्वर्गम् (acc. sg. m. — heaven) · भारतः (nom. sg. m. — Bhārata) · भरतर्षभ (voc. sg. m. — O bull of the Bhāratas)
 
 **Imagery, sound & craft:** *su-priyaḥ* before *bāla eva* — the dear one, the boy: affection named before death, so the loss is felt inside the argument.
 
@@ -119,7 +119,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "Here are his two queens, both Kāśī-king's daughters, endowed with beauty and youth and eager for sons, O Bhārata…"
 
-**Word-by-word:** *ime mahiṣyau tasya iha kāśi-rāja-sute ubhe* (here are his two queens, both daughters of the king of Kāśī) · *rūpa-yauvana-saṃpanne putra-kāme ca bhārata* (endowed with beauty and youth, and eager for sons, O Bhārata)
+**Word-by-word:** इमे (nom. pl. f. of इदम् — these) · महिष्यौ (nom. dual f. — two queens) · तस्य (gen. sg. m. of तद् — his) · इह (indecl. — here) · काशिराजसुते (nom. dual f. — the two daughters of the king of Kāśī: काशिराज + सुता) · उभे (nom. dual f. — both) · रूपयौवनसंपन्ने (nom. dual f. — endowed with beauty and youth: रूप + यौवन + संपन्न) · पुत्रकामे (nom. dual f. — eager for sons: पुत्र + काम) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** *putra-kāme* — "son-desiring": the queens enter the argument through their own want, not only the dynasty's need.
 
@@ -135,7 +135,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "Knowing this [to be] highest dharma and for the lineage's continuance, by my command with these two you ought to fulfil dharma."
 
-**Word-by-word:** *dharmyam etat paraṃ jñātvā santānāya kulasya ca* (recognizing this to be the highest dharma, and for the lineage's continuance) · *ābhyāṃ mama niyogāt tu dharmaṃ caritum arhasi* (with these two, at my command, you ought to fulfil this dharma)
+**Word-by-word:** धर्म्यम् (nom. sg. n. — dharmic) · एतत् (nom. sg. n. of एतत् — this) · परम् (nom. sg. n. — highest) · ज्ञात्वा (gerund of √ज्ञा — having recognized) · सन्तानाय (dat. sg. m. — for continuance) · कुलस्य (gen. sg. n. — of the lineage) · च (indecl. — and) · आभ्याम् (instr. dual f. of इदम् — with these two) · मम (gen. sg. of अस्मद् — my) · नियोगात् (abl. sg. m. — at command) · तु (indecl. — but) · धर्मम् (acc. sg. m. — dharma) · चरितुम् (inf. of √चर् — to fulfil) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** *mama niyogāt* — "at my command": the niyoga-word itself lands here, Satyavatī appointing in form what Bhīṣma had proposed in substance.
 
@@ -153,7 +153,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** Bhīṣma said: "Undoubtedly, O mother, the highest dharma has been proclaimed by you; yet you also know this solemn vow that abides in me…"
 
-**Word-by-word:** *bhīṣma uvāca* (Bhīṣma said) · *asaṃśayaṃ paraḥ dharmaḥ tvayā mātaḥ prakīrtitaḥ* (undoubtedly, O mother, the highest dharma has been proclaimed by you) · *tvam api etāṃ pratijñāṃ tu vettha yā mayi vartate* (yet you also know this solemn vow that abides in me)
+**Word-by-word:** असंशयम् (indecl. — undoubtedly) · परः (nom. sg. m. — highest) · धर्मः (nom. sg. m. — dharma) · त्वया (instr. sg. of त्वद् — by you) · मातः (voc. sg. f. — O mother) · प्रकीर्तितः (pp. nom. sg. m. of प्र + √कीर्त् — proclaimed) · त्वम् (nom. sg. of त्वद् — you) · अपि (indecl. — also) · एताम् (acc. sg. f. of एतत् — this) · प्रतिज्ञाम् (acc. sg. f. — solemn vow) · तु (indecl. — but) · वेत्थ (perf. 2 sg. of √विद् — you know) · या (nom. sg. f. of यद् — which) · मयि (loc. sg. of अस्मद् — in me) · वर्तते (pres. 3 sg. mid. of √वृत् — abides)
 
 **Imagery, sound & craft:** *asaṃśayam* — "undoubtedly": the concession is total before the refusal, dharma applauded and declined in one verse.
 
@@ -169,7 +169,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "For immortality's sake or for the three worlds' abode, I would give up my very life — but never truth, in any way."
 
-**Word-by-word:** *amaratvasya vā hetoḥ trailokya-sadanasya vā* (for immortality's sake or for the three worlds' abode) · *utsṛjeyaṃ ahaṃ prāṇān na tu satyaṃ kathaṃcana* (I would give up my very life, but never truth in any way whatsoever)
+**Word-by-word:** अमरत्वस्य (gen. sg. n. — of immortality: अमर + त्व) · वा (indecl. — or) · हेतोः (abl. sg. m. — for the sake) · त्रैलोक्यसदनस्य (gen. sg. n. — of the abode of the three worlds: त्रैलोक्य + सदन) · वा (indecl. — or) · उत्सृजेयम् (opt. 1 sg. of उत् + √सृज् — I would give up) · अहम् (nom. sg. of अस्मद् — I) · प्राणान् (acc. pl. m. — life-breaths) · न (indecl. — not) · तु (indecl. — but) · सत्यम् (acc. sg. n. — truth) · कथंचन (indecl. — in any way)
 
 **Imagery, sound & craft:** *prāṇān…na tu satyam* — life offered, truth withheld: the vow's price-list stated in one antithesis.
 
@@ -185,7 +185,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** Satyavatī said: "I know the truth abiding in you, O dharma-knower of truth-prowess; wishing, O subduer of foes, you could create here three other worlds…"
 
-**Word-by-word:** *satyavatī uvāca* (Satyavatī said) · *jānāmi tvayi dharma-jña satyaṃ satya-parākrama* (I know the truth that abides in you, O knower of dharma whose prowess is truth) · *icchan tvam iha lokān trīn sṛjeḥ anyān arindama* (if you wished, O subduer of foes, you could create three other worlds here)
+**Word-by-word:** जानामि (pres. 1 sg. of √ज्ञा — I know) · त्वयि (loc. sg. of त्वद् — in you) · धर्मज्ञ (voc. sg. m. — O knower of dharma) · सत्यम् (acc. sg. n. — truth) · सत्यपराक्रम (voc. sg. m. — O one whose prowess is truth: सत्य + पराक्रम) · इच्छन् (nom. sg. m. pres. ppl. of √इष् — wishing) · त्वम् (nom. sg. of त्वद् — you) · इह (indecl. — here) · लोकान् (acc. pl. m. — worlds) · त्रीन् (printed स्रीन्; acc. pl. m. — three) · सृजेः (printed सृजेर्; opt. 2 sg. of √सृज् — you could create) · अन्यान् (acc. pl. m. of अन्य — other) · अरिन्दम (voc. sg. m. — O subduer of foes: अरि foe + दम subduer)
 
 **Imagery, sound & craft:** *lokān trīn sṛjeḥ anyān* — "three other worlds": her praise of his tapas-power is cosmic in scale, deliberately outbidding the gift she asks.
 
@@ -203,7 +203,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "Act in such a way that neither our lineage nor dharma is defeated, and that [our] well-wishers may be gladdened."
 
-**Word-by-word:** *yathā tu naḥ kulaṃ ca eva dharmaḥ ca na parābhavet* (act so that neither our lineage nor dharma perishes) · *suhṛdaḥ ca prahṛṣṭāḥ syuḥ* (and that [our] well-wishers may be gladdened) · *tathā tvaṃ kartum arhasi* (thus you ought to act)
+**Word-by-word:** यथा (indecl. — so that) · तु (indecl. — but) · नः (gen. pl. of अस्मद् — our) · कुलम् (nom. sg. n. — lineage) · च (indecl. — and) · एव (indecl. — indeed) · धर्मः (nom. sg. m. — dharma) · च (indecl. — and) · न (indecl. — not) · पराभवेत् (opt. 3 sg. of परा + √भू — perishes) · सुहृदः (nom. pl. m. — well-wishers) · च (indecl. — and) · प्रहृष्टाः (nom. pl. m. — gladdened) · स्युः (opt. 3 pl. of √अस् — may be) · तथा (indecl. — thus) · त्वम् (nom. sg. of त्वद् — you) · कर्तुम् (inf. of √कृ — to act) · अर्हसि (pres. 2 sg. of √अर्ह् — ought)
 
 **Imagery, sound & craft:** The double object — *kulaṃ…dharmaḥ* — neither defeat permitted: her ask is redefined as preservation, not transgression.
 
@@ -219,7 +219,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** Bhīṣma said: "You alone are the lineage's elder; supreme reverence [rests] in you; a means for the lineage's continuance you ought to declare to us, the best…"
 
-**Word-by-word:** *bhīṣma uvāca* (Bhīṣma said) · *tvam eva kula-vṛddhā asi* (you alone are the elder of this house) · *gauravaṃ tu paraṃ tvayi* (supreme reverence belongs to you) · *sopaāyaṃ kula-santāne vaktum arhasi naḥ param* (you ought to declare to us the best expedient for the lineage's continuance)
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — alone) · कुलवृद्धा (nom. sg. f. — elder of the house: कुल + वृद्धा) · असि (pres. 2 sg. of √अस् — are) · गौरवम् (nom. sg. n. — reverence) · तु (indecl. — but) · परम् (nom. sg. n. — supreme) · त्वयि (loc. sg. of त्वद् — in you) · सोपायम् (acc. sg. m. — with means: स with + उपाय means) · कुलसन्ताने (loc. sg. m. — for the lineage's continuance: कुल + सन्तान) · वक्तुम् (inf. of √वच् — to declare) · अर्हसि (pres. 2 sg. of √अर्ह् — ought) · नः (gen. pl. of अस्मद् — to us) · परम् (nom. sg. n. — best)
 
 **Imagery, sound & craft:** *sopaāyam…param* — "the means, the best": he hands her authorship of the expedient, formally, in full court grammar.
 
@@ -235,7 +235,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "For women ever bear the deepest secret in a household, and draw men in by various māyās…"
 
-**Word-by-word:** *striyaḥ hi paramaṃ guhyaṃ dhārayanti sadā kule* (for women ever guard the deepest secret within a household) · *puruṣān ca eva māyābhiḥ bahvībhiḥ upagṛhyante* (and [men] are drawn to themselves through manifold subtle means)
+**Word-by-word:** स्त्रियः (printed श्रियो; nom. pl. f. — women) · हि (indecl. — for) · परमम् (acc. sg. n. — deepest) · गुह्यम् (acc. sg. n. — secret) · धारयन्ति (pres. 3 pl. causative? of √धृ — guard) · सदा (indecl. — ever) · कुले (loc. sg. n. — in a household) · पुरुषान् (acc. pl. m. — men) · च (indecl. — and) · एव (indecl. — indeed) · मायाभिः (instr. pl. f. — through subtle means) · बह्वीभिः (printed बद्वीभिः; instr. pl. f. — manifold) · उपगृह्यते (printed उपगृह्मते; pres. 3 pl. pass. of उप + √ग्रह् — are drawn)
 
 **Imagery, sound & craft:** *paramaṃ guhyam* — "the deepest secret": Bhīṣma himself certifies the household's women as its vault — licensing the disclosure to come.
 
@@ -253,7 +253,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "Therefore, Satyavatī, O [one] devoted to truth, discern dharma — how I may not abandon truth, and how our lineage may not sink…"
 
-**Word-by-word:** *sā satyavati sampaśya dharmaṃ satya-parāyaṇe* (therefore, O Satyavatī devoted to truth, discern a righteous way) · *yathā na jahyaṃ satyaṃ ca na sīdet ca kulaṃ hi naḥ* (whereby I neither abandon truth nor let our lineage sink into ruin)
+**Word-by-word:** सा (nom. sg. f. of तद् — therefore) · सत्यवति (voc. sg. f. — O Satyavatī) · संपश्य (imper. 2 sg. of सम् + √पश् — discern) · धर्मम् (acc. sg. m. — righteous way) · सत्यपरायणे (voc. sg. f. — O one devoted to truth: सत्य + परायण) · यथा (indecl. — whereby) · न (indecl. — not) · जह्याम् (printed जह्यां; opt. 1 sg. of √हा — I abandon) · सत्यम् (acc. sg. n. — truth) · च (indecl. — and) · न (indecl. — not) · सीदेत् (opt. 3 sg. of √सद् — sinks) · च (indecl. — and) · कुलम् (nom. sg. n. — lineage) · हि (indecl. — indeed) · नः (gen. pl. of अस्मद् — our)
 
 **Imagery, sound & craft:** *jahyāṃ…na sīdet* — two negated optatives, the whole negotiation in two fears grammatically resolved.
 
@@ -269,7 +269,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** Vaiśampāyana said: then Satyavatī spoke these words to Bhīṣma with faltering voice, as if smiling, with shyness…
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *tataḥ satyavatī bhīṣmaṃ vācā saṃsajjamānayā* (then Satyavatī [spoke] to Bhīṣma with faltering voice) · *vihasantī iva sa-trīḍam idaṃ vacanam abravīt* (smiling as it were, shyly, spoke these words)
+**Word-by-word:** ततः (indecl. — then) · सत्यवती (nom. sg. f. — Satyavatī) · भीष्मम् (acc. sg. m. — Bhīṣma) · वाचा (instr. sg. f. — with voice) · संसञ्जमानया (instr. sg. f. pres. mid. ppl. of सम् + √सञ्ज् — faltering) · विहसन्ती (nom. sg. f. pres. ppl. of वि + √हस् — smiling) · इव (indecl. — as it were) · सत्रीडम् (indecl. — shyly: स with + त्रीडम् shame) · इदम् (acc. sg. n. of इदम् — these) · वचनम् (acc. sg. n. — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** *vihasantī iva sa-trīḍam* — "smiling as though, with shyness": the *iva* hedges the smile; the body negotiates before the words do.
 
@@ -285,7 +285,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "True is this, O mighty-armed Bhārata, as you say; out of trust in you I shall declare [something] for our lineage's continuance…"
 
-**Word-by-word:** *satyam etat mahā-bāho yathā vadasi bhārata* (what you say is true, O mighty-armed Bhārata) · *viśvāsāt te pravakṣyāmi santānāya kulasya naḥ* (out of trust I shall disclose [it] to you for the continuation of our lineage)
+**Word-by-word:** सत्यम् (nom. sg. n. — true) · एतत् (nom. sg. n. of एतत् — this) · महाबाहो (voc. sg. m. — O mighty-armed one: महा + बाहु) · यथा (indecl. — as) · वदसि (pres. 2 sg. of √वद् — you say) · भारत (voc. sg. m. — O Bhārata) · विश्वासात् (abl. sg. m. — out of trust) · ते (gen. sg. of त्वद् — to you) · प्रवक्ष्यामि (fut. 1 sg. of प्र + √वच् — I shall disclose) · सन्तानाय (dat. sg. m. — for the continuation) · कुलस्य (gen. sg. n. — of the lineage) · नः (gen. pl. of अस्मद् — our)
 
 **Imagery, sound & craft:** *viśvāsāt* — "out of trust": the disclosure's motive named before its matter, confidence as the stated ground.
 
@@ -303,7 +303,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "It is not possible for me not to tell you such an emergency-duty; you alone in our house [are] dharma, you [are] truth, you [are] the supreme refuge…"
 
-**Word-by-word:** *na te śakyam anākhyātum āpad-dharmaṃ tathāvidham* (it is impossible for me not to tell you of such an emergency duty) · *tvam eva naḥ kule dharmaḥ tvaṃ satyaṃ tvaṃ parā gatiḥ* (you alone in our house [are] dharma, you truth, you the supreme refuge)
+**Word-by-word:** न (indecl. — not) · ते (gen. sg. of त्वद् — by you) · शक्यम् (gerundive nom. sg. n. of √शक् — possible) · अनाख्यातुम् (inf. of अन् + आ + √ख्या — to not tell) · आपद्धर्मम् (printed आप्धर्म; acc. sg. m. — emergency duty: आपद् emergency + धर्म duty) · तथाविधम् (acc. sg. m. — of such a kind: तथा + विध) · त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — alone) · नः (gen. pl. of अस्मद् — our) · कुले (loc. sg. n. — in the house) · धर्मः (nom. sg. m. — dharma) · त्वम् (nom. sg. of त्वद् — you) · सत्यम् (nom. sg. n. — truth) · त्वम् (nom. sg. of त्वद् — you) · परा (nom. sg. f. — supreme) · गतिः (nom. sg. f. — refuge)
 
 **Imagery, sound & craft:** *tvam eva…tvaṃ…tvaṃ* — the triple anaphora builds Bhīṣma as the house's whole theology in three clauses.
 
@@ -319,7 +319,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "Whatever you shall say — that is to be done by us: such is my conviction. Therefore, having heard my truth, do what follows; listen, Bhīṣma, to my words, dharma-and-purpose-joined, beneficial…"
 
-**Word-by-word:** *yat tvaṃ vakṣyasi tat kāryam asmābhiḥ iti me matiḥ* (whatever you shall advise is what we must do — such is my conviction) · *tasmāt niśamya satyaṃ me kuruṣva yat anantaram* (therefore, having heard my truthful account, do what should follow) · *śṛṇu bhīṣma vacaḥ ayam dharma-artha-sahitaṃ hitam* (listen, O Bhīṣma, to my salutary words united with dharma and practical good)
+**Word-by-word:** यत् (acc. sg. n. of यद् — whatever) · त्वम् (nom. sg. of त्वद् — you) · वक्ष्यसि (fut. 2 sg. of √वच् — you shall advise) · तत् (nom. sg. n. of तद् — that) · कार्यम् (nom. sg. n. — to be done) · अस्माभिः (instr. pl. of अस्मद् — by us) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. — conviction) · तस्मात् (indecl. — therefore) · निशम्य (gerund of नि + √शम् — having heard) · सत्यम् (acc. sg. n. — truthful account) · मे (gen. sg. of अस्मद् — my) · कुरुष्व (imper. 2 sg. mid. of √कृ — do) · यत् (nom. sg. n. of यद् — what) · अनन्तरम् (nom. sg. n. — should follow) · शृणु (imper. 2 sg. of √श्रु — listen) · भीष्म (voc. sg. m. — O Bhīṣma) · वचः (acc. sg. n. — words) · मे (printed म्यं; gen. sg. of अस्मद् — my) · धर्मार्थसहितम् (acc. sg. n. — united with dharma and practical good: धर्म + अर्थ + सहित) · हितम् (acc. sg. n. — salutary)
 
 **Imagery, sound & craft:** The verse performs her submission and her proposal in one motion: your word binds us — therefore hear mine.
 
@@ -335,7 +335,7 @@ Bhīṣma said: "Once again, O mother, I shall declare to you a sure means for i
 
 **What happens:** "And you must not divulge what is told in confidence. 'King Vasu by name' — surely [that] has been heard by you, O bull of the Bharatas…"
 
-**Word-by-word:** *na ca visrambha-kathitaṃ bhavān sūcayitum arhasi* (nor should you divulge what is told in confidence) · *yaḥ tu rājā vasuḥ nāma śrutaḥ te bharata-ṛṣabha* (surely you have heard of the king named Vasu, O bull of the Bharatas)
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · विस्रम्भकथितम् (acc. sg. n. — told in confidence: विस्रम्भ confidence + कथित told) · भवान् (nom. sg. m. — you) · सूचितुम् (inf. of √सूच् — to divulge) · अर्हति (pres. 3 sg. of √अर्ह् — should) · यः (nom. sg. m. of यद् — who) · तु (indecl. — but) · राजा (nom. sg. m. — king) · वसुः (nom. sg. m. — Vasu) · नाम (indecl. — named) · श्रुतः (pp. nom. sg. m. of √श्रु — heard) · ते (gen. sg. of त्वद् — by you) · भरतर्षभ (voc. sg. m. — O bull of the Bhāratas)
 
 **Imagery, sound & craft:** *visrambha-kathitam* — the confident-told: the secret placed under oath before its first syllable, trust formalized.
 

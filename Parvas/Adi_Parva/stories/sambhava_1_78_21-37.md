@@ -20,7 +20,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Where of horses, foremost chariots, horses — passage would not be; and of elephants, palanquins, and asses likewise.
 
-**Word-by-word:** *yatra aśva-ratha-mukhyānām aśvānāṃ syād gataṃ na ca* (where there would be no passage for horses, chief chariots, horses) · *hastināṃ pīṭhakānāṃ ca gardabhānāṃ tathaiva ca* (and of elephants, palanquins, and asses likewise).
+**Word-by-word:** यत्र (indecl. — wherever) · अश्वरथमुख्यानाम् (gen. pl. m. — of the chief horses and chariots: अश्व + रथ + मुख्य) · अश्वानाम् (gen. pl. m. — of horses) · स्यात् (opt. 3 sg. of √as — would be) · गतम् (nom. sg. n. — motion) · न (indecl. — not) · च (indecl. — and) · हस्तिनाम् (gen. pl. m. — of elephants) · पीठकानाम् (gen. pl. m. — of seats, carriers) · च (indecl. — and) · गर्दभानाम् (gen. pl. m. — of donkeys) · तथा (indecl. — likewise) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The catalogue piles mount upon vehicle upon mount — a land defined by what cannot move in it.
 
@@ -34,7 +34,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** And of goats, and of cattle, and of a litter likewise; where raft-and-boat crossing will always be.
 
-**Word-by-word:** *bastānāṃ ca gavāṃ caiva śibikāyās tathaiva ca* (and of goats, and of cattle, and of a litter likewise) · *uḍupaplava-santāro yatra nityaṃ bhaviṣyati* (where raft-and-float crossing will always be).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Nityaṃ* — always — makes the inconvenience permanent, a curse in the aspect of weather.
 
@@ -50,7 +50,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** O Anu, you take upon yourself the affliction together with old age; for a single thousand years I would enjoy [life] with your youth.
 
-**Word-by-word:** *ano tvaṃ pratipadyasva pāpmānaṃ jarayā saha* (O Anu, you take upon yourself the affliction together with old age) · *ekaṃ varṣa-sahasraṃ tu carayaṃ yauvanena te* (for a single thousand years I would enjoy [life] with your youth).
+**Word-by-word:** एनम् (acc. sg. m. — this; printed अनो) · त्वम् (nom. sg. — you) · प्रतिपद्यस्व (imper. 2 sg. of prati-√pad — take on) · पाप्मानम् (acc. sg. m. — evil) · जरया (instr. sg. f. — with old age) · सह (indecl. — together) · एकम् (acc. sg. m. — one) · वर्षसहस्रम् (acc. sg. n. — thousand years: वर्ष + सहस्र; printed वर्षसह्स्रं) · तु (indecl. — but) · चरेयम् (opt. 1 sg. of √car — I would live) · यौवनेन (instr. sg. n. — with youth) · ते (gen. sg. — your)
 
 **Imagery, sound & craft:** *Ekaṃ* — a single — the bargain is now priced in one millennium, offered afresh like a coin to each son.
 
@@ -64,7 +64,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** An aged man takes food out of season, like an impure child; and does not offer into the fire at the proper time — that old age I do not desire.
 
-**Word-by-word:** *jīrṇaḥ śiśuvad ādatte kāle annam aśucir yathā* (an aged man takes food out of season, like an impure child) · *na juhoti ca kāle agniṃ tāṃ jarāṃ nābhikāmaye* (and does not offer into the fire at the proper time; that old age I do not desire).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kāle* twice — in season, out of season: Anu's objection is calendrical before it is anything else.
 
@@ -78,7 +78,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Since you, born from my heart, do not give your own youth, therefore the old-age fault spoken by you — that you shall obtain.
 
-**Word-by-word:** *yat tvaṃ me hṛdayāj jāto vayaḥ svaṃ na prayacchasi* (since you, born from my heart, do not give your own youth) · *jarā-doṣas tvayā proktas tasmāt tvaṃ pratilapsyase* (therefore you shall obtain the old-age fault spoken by you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The curse is a mirror: the described fault is returned to its describer, word for word.
 
@@ -92,7 +92,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** And your offspring, O Anu, having reached youth, will perish; and devoted to neglecting the fires, thus you too will be.
 
-**Word-by-word:** *prajāś ca yauvana-prāptā vinaśiṣyanti ano tava* (and your offspring, O Anu, having reached youth, will perish) · *agni-praskandana-paras tvaṃ cāpy evaṃ bhaviṣyasi* (and, devoted to neglecting the fires, thus you too will be).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yauvana-prāptā vinaśiṣyanti* — they will perish on arrival at youth: the very thing withheld is withheld in turn.
 
@@ -108,7 +108,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Rejected by four, and having cursed those Yadu-first [sons], [the king] went to Pūru, considering Pūru as never-transgressing.
 
-**Word-by-word:** *pratyākhyātaś caturbhiś ca śaptvā tān yadu-pūrvakān* (rejected by four, and having cursed those headed by Yadu) · *pūroḥ sakāśam agaman mattvā pūrum alaṅkhanam* (went to Pūru, considering Pūru as the non-transgressor).
+**Word-by-word:** प्रत्याख्यातः (nom. sg. m. — rejected) · चतुर्भिः (instr. pl. m. — by four) · च (indecl. — and) · शप्त्वा (gerund of √śap — having cursed) · तान् (acc. pl. m. — them) · यदुपूर्वकान् (acc. pl. m. — beginning with Yadu: यदु + पूर्वक) · पूरोः (gen. sg. m. — of Pūru) · सकाशम् (indecl. — near) · अगमन् (imperf. 3 pl. of √gam — went) · मत्वा (gerund of √man — having thought; printed मत्त्वा) · पूरुम् (acc. sg. m. — Pūru) · अलङ्कृतम् (acc. sg. m. — adorned; printed अलङ्कनम्)
 
 **Imagery, sound & craft:** *Caturbhiḥ* counts the refusals; the narrative pauses to number its own rejections.
 
@@ -122,7 +122,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** O Pūru, you are my dear son; you shall become the foremost. Old age and wrinkles, O dear one, and grey hairs have come upon me.
 
-**Word-by-word:** *pūro tvaṃ me priyaḥ putras tvaṃ varīyān bhaviṣyasi* (O Pūru, you are my dear son; you shall become the foremost) · *jarā valī ca māṃ tāta palitāni ca paryaguḥ* (old age and wrinkles, O dear one, and grey hairs have come upon me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Varīyān* — the most excellent — the superlative does the wooing before the request begins.
 
@@ -136,7 +136,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Through the curse of Kāvya Uśanas, yet I am not satiated in youth. O Pūru, you take upon yourself the affliction together with old age; for some time I would enjoy the sense-objects with your youth.
 
-**Word-by-word:** *kāvya-syośanasaḥ śāpān na ca tṛpto 'smi yauvane* (through the curse of Kāvya Uśanas, and I am not satiated in youth) · *pūro tvaṃ pratipadyasva pāpmānaṃ jarayā saha* (O Pūru, you take upon yourself the affliction together with old age) · *kaṃcit kālaṃ carayaṃ vai viṣayān vayasā tava* (for some time I would enjoy the sense-objects with your youth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kaṃcit kālam* — some time — the millennium of the earlier offers is softened here to an indefinite while.
 
@@ -150,7 +150,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** When a full thousand years are complete, then I shall give back your youth; and my own affliction together with old age I shall take back.
 
-**Word-by-word:** *pūrṇe varṣa-sahasre tu punar dāsyāmi yauvanaṃ* (when a full thousand years are complete, then I shall give back your youth) · *svaṃ caiva pratipatsyāmi pāpmānaṃ jarayā saha* (and my own affliction together with old age I shall take back).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pūrṇe* — complete, full — the term is a vessel that must be filled before it can be emptied back.
 
@@ -166,7 +166,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Thus addressed, Pūru replied directly to his father: whatever you say to me, O great king, that word of yours I shall do.
 
-**Word-by-word:** *evam uktaḥ pratyuvāca pūruḥ pitaram añcasā* (thus addressed, Pūru replied directly to his father) · *yad āttha māṃ mahārāja tat kariṣyāmi te vacaḥ* (whatever you say to me, O great king, that word of yours I shall do).
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · प्रत्युवाच (perf. 3 sg. of prati-√vac — replied) · पूरुः (nom. sg. m. — Pūru) · पितरम् (acc. sg. m. — father) · अञ्जसा (instr. sg. n. — with respect; printed अञ्चसा) · यत् (acc. sg. n. — what) · आत्थ (perf. 2 sg. of √ah — you said) · माम् (acc. sg. — me) · महाराज (voc. sg. m. — O great king) · तत् (acc. sg. n. — that) · करिष्यामि (fut. 1 sg. of √kṛ — I shall do) · ते (gen. sg. — your) · वचः (acc. sg. n. — word)
 
 **Imagery, sound & craft:** *Añcasā* — straightly, without deflection — the adverb performs the obedience it describes.
 
@@ -180,7 +180,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** The guru's word indeed is sacred, heaven-making, life-making for men; through the guru's grace Indra of a hundred sacrifices ruled the triple world.
 
-**Word-by-word:** *guroḥ vai vacanaṃ puṇyaṃ svargyam āyuṣkaraṃ nṛṇām* (the guru's word indeed is sacred, heaven-making, life-making for men) · *guru-prasādāt trailokyam anvaśāsac chatakratuḥ* (through the guru's grace, Indra of a hundred sacrifices ruled the triple world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The doctrine climbs from household obedience to Indra's cosmic rule in a single verse.
 
@@ -194,7 +194,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Having obtained the guru's approval, one would obtain all desires; and for as long as you wish, for so long I shall bear your old age.
 
-**Word-by-word:** *guror anumataṃ prāpya sarvān kāmān avāpnuyāt* (having obtained the guru's approval, one would obtain all desires) · *yāvad icchasi tāvac ca dhārayiṣyāmi te jarām* (for as long as you wish, for so long I shall bear your old age).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yāvad icchasi tāvat* — the time is measured by the father's wish, not the son's strength.
 
@@ -208,7 +208,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** I shall take upon myself, O king, your affliction together with old age; receive youth from me, and enjoy desires as desired.
 
-**Word-by-word:** *pratipatsyāmi te rājan pāpmānaṃ jarayā saha* (I shall take upon myself, O king, your affliction together with old age) · *gṛhāṇa yauvanaṃ mattaś cara kāmyān yathepsitān* (receive youth from me, and enjoy desired [pleasures] as desired).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verb *pratipatsyāmi* answers the father's repeated *pratipadyasva* — the imperative finally met by its indicative.
 
@@ -222,7 +222,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Clothed by old age, I, bearing the form of your years, having given youth to you, shall act as you say to me.
 
-**Word-by-word:** *jarayā ahaṃ praticchanno vaya-rūpa-dharas tava* (I, clothed by old age, bearing the form of your years) · *yauvanaṃ bhavate dattvā cariṣyāmi yathā āttha mām* (having given youth to you, I shall act as you say to me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Praticchanna* — covered, clothed — old age is a garment being handed over.
 
@@ -238,7 +238,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** O Pūru, I am pleased with you, dear child; and pleased, I give you this: your subjects in the kingdom will be enriched with every desire.
 
-**Word-by-word:** *pūro prīto 'smi te vatsa prītaś cedaṃ dadāmi te* (O Pūru, I am pleased with you, dear child; and pleased, I give you this) · *sarva-kāma-samṛddhā te prajā rājye bhaviṣyati* (your subjects in the kingdom will be enriched with every desire).
+**Word-by-word:** पूरो (voc. sg. m. — O Pūru) · प्रीतः (nom. sg. m. — pleased) · अस्मि (pres. 1 sg. of √as — I am) · ते (gen. sg. — with you) · वत्स (voc. sg. m. — dear son) · प्रीतः (nom. sg. m. — pleased) · च (indecl. — and) · इदम् (nom. sg. n. — this) · ददामि (pres. 1 sg. of √dā — I give) · ते (gen. sg. — to you) · सर्वकामसमृद्धा (nom. sg. f. — fulfilled in all desires: सर्व + काम + समृद्ध) · ते (gen. sg. — your) · प्रजाः (nom. pl. f. — subjects) · राज्ये (loc. sg. n. — in the kingdom) · भविष्यति (fut. 3 sg. of √bhū — will be)
 
 **Imagery, sound & craft:** *Pleasure doubled* — prīto 'smi, prītaś ca — the boon is spoken twice-pleased, like payment made gladly.
 
@@ -252,7 +252,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Having spoken thus, Yayāti of great austerity, having remembered Kāvya, transferred old age then into Pūru, the great-souled.
 
-**Word-by-word:** *evam uktvā yayātis tu smṛtvā kāvyaṃ mahā-tapāḥ* (having spoken thus, Yayāti of great austerity, having remembered Kāvya) · *saṃkrāmayām āsa jarāṃ tadā pūrau mahātmani* (transferred old age then into Pūru, the great-souled).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃkrāmayām āsa* — he caused to cross over — the verb of migration for a condition that walks between bodies.
 

@@ -20,7 +20,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Saṃvaraṇa marries Tapatī, Vivasvān's daughter, and begets Kuru.
 
-**Word-by-word:** *vaivasvatīm* (daughter of Vivasvān) · *tapatīm* (Tapatī) · *kuruḥ* (Kuru).
+**Word-by-word:** संवरणः (nom. sg. m. — Saṃvaraṇa) · तु (indecl. — but) · वैवस्वतीम् (acc. sg. f. — daughter of Vivasvat) · तपतीम् (acc. sg. f. — Tapatī) · नाम (indecl. — named) · उपयेमे (perf. 3 sg. — married) · तस्याम् (loc. sg. f. — in her) · अस्य (gen. sg. m. — of him) · जज्ञे (perf. 3 sg. pass. — was born) · कुरुः (nom. sg. m. — Kuru)
 
 **Imagery, sound & craft:** The sun's daughter bears the Kuru: the clan is solar.
 
@@ -34,7 +34,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Kuru marries Śubhāṅgī and begets Vidūratha.
 
-**Word-by-word:** *dāśārahīm* (Daśārha woman) · *śubhāṅgīm* (Śubhāṅgī, "fair-limbed") · *vidūrathaḥ* (Vidūratha).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The formula repeats; the names change.
 
@@ -48,7 +48,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Vidūratha marries Saṃpriyā of Magadha and begets Anaśvān.
 
-**Word-by-word:** *māgadhīm* (Magadha woman) · *saṃpriyām* (Saṃpriyā) · *anaśvān* (Anaśvān).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A drone of "indeed."
 
@@ -62,7 +62,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Anaśvān marries Amṛtā of Magadha and begets Parikṣit.
 
-**Word-by-word:** *amṛtām* (Amṛtā, "immortal") · *parikṣit* (Parikṣit).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Immortal" bears Parikṣit, whose name recurs in the epic's frame.
 
@@ -76,7 +76,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Parikṣit marries Suveṣā, daughter of Bāhuka, and begets Bhīmasena.
 
-**Word-by-word:** *bāhukām* (Bāhuka's daughter) · *suveṣām* (Suveṣā) · *bhīmasenaḥ* (Bhīmasena).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Another Bhīmasena: the epic reuses heroic names.
 
@@ -90,7 +90,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Bhīmasena marries Sukumārī of Kekaya and begets Pariśravas.
 
-**Word-by-word:** *kaikayīm* (Kekaya woman) · *sukumārīm* (Sukumārī, "very tender") · *pariśravāḥ* (Pariśravas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Tender" as a warrior's wife.
 
@@ -104,7 +104,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Pariśravas is Pratīpa; he marries Sunandī of the Śibis and begets Devāpi, Śantanu, Bāhlīka.
 
-**Word-by-word:** *śaivyām* (Śibi woman) · *sunandīm* (Sunandī) · *devāpiṃ śantanuṃ bāhlīkaṃ ca* (Devāpi, Śantanu, Bāhlīka).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The alias "whom they call Pratīpa" marks a nickname.
 
@@ -118,7 +118,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Devāpi goes to the forest as a boy; Śantanu becomes king.
 
-**Word-by-word:** *bāla eva* (while a boy) · *araṇyaṃ praviveśa* (entered the forest) · *mahīpālaḥ abhavat* (became earth-protector).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two brothers split between forest and throne.
 
@@ -132,7 +132,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** A verse follows.
 
-**Word-by-word:** *ślokaḥ bhavati* (there is a verse).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The formula marks a shift to poetry.
 
@@ -146,7 +146,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Whatever old man he touches becomes young and happy: hence Śantanu.
 
-**Word-by-word:** *jīrṇaṃ yaṃ yaṃ karābhyāṃ spṛśati* (whomever aged he touches with hands) · *sukham aśnute* (experiences joy) · *punar yuvā ca bhavati* (and becomes young again).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The healing touch is a lovely, childlike magic.
 
@@ -160,7 +160,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Hence Śantanu's name; he marries Gaṅgā and she bears Devavrata, called Bhīṣma.
 
-**Word-by-word:** *gaṅgāṃ bhāgīrathīm* (Gaṅgā, daughter of Bhāgīratha) · *devavratam* (Devavrata) · *bhīṣmaḥ* (Bhīṣma, "the terrible").
+**Word-by-word:** भीष्मः (nom. sg. m. — Bhīṣma) · तु (indecl. — but) · खलु (indecl. — indeed) · पितुः (gen. sg. m. — of his father) · प्रियचिकीर्षया (instr. sg. f. — with the desire to please: प्रिय + चिकीर्षा) · सत्यवतीम् (acc. sg. f. — Satyavatī) · आनयामास (perf. 3 sg. of caus. √nī — caused to be brought) · मातरम् (acc. sg. f. — mother) · याम् (acc. sg. f. — whom) · आहुः (perf. 3 pl. of √ah — they call) · काली इति (indecl. — “Kālī”)
 
 **Imagery, sound & craft:** The river Ganges as wife: another divine marriage.
 
@@ -176,7 +176,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Bhīṣma brings Satyavatī home as his mother, whom they call Kālī.
 
-**Word-by-word:** *pituḥ priyacikīrṣayā* (wishing the father's pleasure) · *satyavatīm ānayāmāsa mātaram* (brought Satyavatī as mother) · *kālīti* (as Kālī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "As his mother" is a startling phrase: a son fetching his own stepmother.
 
@@ -190,7 +190,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Satyavatī earlier bore Dvaipāyana to Parāśara; later she bears Citrāṅgada and Vicitravīrya to Śantanu.
 
-**Word-by-word:** *kanyāgarbhaḥ* (conceived while a maiden) · *parāśarāt* (from Parāśara) · *dvīpāyanaḥ* (Dvaipāyana) · *citrāṅgadaḥ vicitravīryaḥ ca* (Citrāṅgada and Vicitravīrya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** One mother, two fathers, three sons: a compressed scandal.
 
@@ -204,7 +204,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Citrāṅgada, newly king, is killed by a Gandharva; Vicitravīrya rules.
 
-**Word-by-word:** *prāptarājya eva* (just having got the kingdom) · *gandharveṇa nihataḥ* (slain by a Gandharva) · *rājā babhūva* (became king).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A sudden death interrupts the smooth list.
 
@@ -218,7 +218,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Vicitravīrya marries Ambikā and Ambālikā but dies childless.
 
-**Word-by-word:** *kāśirājasya sute* (the Kāśī king's daughters) · *ambikāmbālike* (Ambikā and Ambālikā) · *anūtpannāpatya eva* (with no offspring produced) · *videhatvaṃ prāptaḥ* (attained bodilessness).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Bodilessness" is a delicate euphemism for death.
 
@@ -232,7 +232,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Satyavatī thinks how the rice-ball offering to Śantanu may not be cut off.
 
-**Word-by-word:** *pinda-vicchedaḥ* (the cutting off of the rice-ball offering) · *na syāt iti* (may not be).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The smallest ritual object, the pinda, carries a dynasty's fate.
 
@@ -246,7 +246,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** She thinks of Dvaipāyana; he appears and asks what to do; she asks him to beget offspring for his childless brother.
 
-**Word-by-word:** *agrataḥ sthitaḥ* (stood before her) · *kiṃ karavāṇi iti* (what shall I do) · *anapatya eva svargaḥ* (went to heaven childless) · *apatyam utpādaya iti* (beget offspring).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sudden appearance of the sage is quietly magical.
 
@@ -260,7 +260,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** He agrees and begets Dhṛtarāṣṭra, Pāṇḍu, and Vidura.
 
-**Word-by-word:** *sa param iti uvāca* (he said "so be it") · *dhṛtarāṣṭraṃ pāṇḍuṃ viduraṃ ca* (Dhṛtarāṣṭra, Pāṇḍu, and Vidura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** One sentence creates the three fathers of the whole epic.
 
@@ -274,7 +274,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Dhṛtarāṣṭra has a hundred sons in Gāndhārī by Vyāsa's boon; four are chief.
 
-**Word-by-word:** *putraśataṃ* (a hundred sons) · *varadānāt* (by boon) · *duryodhano duḥśāsano vikarṇaś citrasenaś ca* (Duryodhana, Duḥśāsana, Vikarṇa, Citrasena).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A hundred sons in one breath, then four named.
 
@@ -288,7 +288,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** Pāṇḍu's wives are Kuntī and Mādrī; hunting, he hits a deer-formed sage in union.
 
-**Word-by-word:** *strīratne* (two jewels among women) · *mṛgayāṃ caran* (roaming in hunting) · *maithunagatam ṛṣim mṛgacāriṇam* (a sage in deer-form engaged in union) · *bāṇena jaghāna* (struck with an arrow).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The hunter's error is one of the epic's cruellest ironies.
 
@@ -302,7 +302,7 @@ The main line resumes: Saṃvaraṇa marries Tapatī, daughter of Vivasvān, and
 
 **What happens:** The wounded sage speaks to Pāṇḍu; a verse follows.
 
-**Word-by-word:** *bāṇaviddhaḥ* (arrow-pierced) · *uvāca pāṇḍum* (spoke to Pāṇḍu) · *ślokaḥ bhavati* (there is a verse).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The chapter ends on an open door: the verse is not shown.
 

@@ -20,7 +20,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Having reached old age, Yayāti having reached his own city spoke thus to his eldest, foremost son Yadu — these words.
 
-**Word-by-word:** *jarāṃ prāpya yayātis tu sva-puraṃ prāpya caiva hi* (having attained old age, Yayāti, having attained his own city indeed) · *putraṃ jyeṣṭhaṃ variṣṭhaṃ ca yadum ity abravīd vacaḥ* (spoke these words to [his] eldest and foremost son Yadu, as printed).
+**Word-by-word:** जराम् (acc. sg. f. — old age) · प्राप्य (gerund of pra-√āp — having reached) · ययातिः (nom. sg. m. — Yayāti) · तु (indecl. — but) · स्वपुरम् (acc. sg. n. — his own city) · प्राप्य (gerund — having reached) · च (indecl. — and) · एव (indecl. — indeed) · हि (indecl. — for) · पुत्रम् (acc. sg. m. — son) · ज्येष्ठम् (acc. sg. m. — eldest; printed जयेष्ठं) · वरिष्ठम् (acc. sg. m. — best) · च (indecl. — and) · यदुम् (acc. sg. m. — Yadu) · इति (indecl. — thus) · अब्रवीत् (imperf. 3 sg. of √brū — said; printed अब्रवीद्) · वचः (acc. sg. n. — words; printed हचः)
 
 **Imagery, sound & craft:** The doubled *prāpya* — attained old age, attained his city — lands the cursed king home before he speaks.
 
@@ -34,7 +34,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Dear son, old age and wrinkles and grey hairs have surrounded me through Kāvya Uśanas's curse — and I am not sated in youth.
 
-**Word-by-word:** *jarā-valī ca māṃ tāta palitāni ca paryaguḥ* (old age and wrinkles, dear son, and grey hairs have surrounded me) · *kāvyasya uśanasaḥ śāpān na ca tṛpto ’smi yauvane* (through the curse of Kāvya Uśanas — and I am not satiated in youth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three besiegers — old age, wrinkles, white hairs — surround the king from without while unsatiated desire besieges from within.
 
@@ -48,7 +48,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** O Yadu, take up the affliction together with old age; with your youth I would move among the sense-objects.
 
-**Word-by-word:** *tvaṃ yado pratipadyasva pāpmānaṃ jarayā saha* (O Yadu, take upon yourself the affliction together with old age) · *yauvanena tvadīyena careyaṃ viṣayān aham* (with your youth I would enjoy the pleasures of the senses).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pratipadyasva*, "take up for yourself," frames old age as a portable burden that can change shoulders.
 
@@ -62,7 +62,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** When a full thousand years [have] elapsed, again your youth I, having given, shall take up my own affliction together with old age.
 
-**Word-by-word:** *pūrṇe varṣa-sahasre tu punas te yauvanaṃ tv aham* (when a full thousand years have elapsed, your youth I again) · *dattvā svaṃ pratipatsyāmi pāpmānaṃ jarayā saha* (having given [it back], shall take up my own affliction together with old age).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The absolute locative "a full thousand years elapsed" gives desire a calendar: indulgence is leased, not stolen.
 
@@ -78,7 +78,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** In old age [there are] many faults brought about by drink and food; therefore, O king, I shall not accept your old age — thus is my resolve.
 
-**Word-by-word:** *jarāyāṃ bahavo doṣāḥ pāna-bhojana-kāritāḥ* (in old age, many faults brought about by drinking and eating) · *tasmāj jarāṃ na te rājan grahīṣya iti me matiḥ* (therefore, O king, I shall not accept your old age — thus is my resolve).
+**Word-by-word:** जरायाम् (loc. sg. f. — in old age) · बहवः (nom. pl. m. — many) · दोषाः (nom. pl. m. — faults) · पानभोजनकारिताः (nom. pl. m. — caused by drinking and eating: पान + भोजन + कारित) · तस्मात् (indecl. — therefore; printed तस्माञ्) · जराम् (acc. sg. f. — old age) · न (indecl. — not) · ते (gen. sg. — your) · राजन् (voc. sg. m. — O king) · ग्रहीष्ये (fut. 1 sg. of √grah — I shall take; printed ग्रहीष्य) · इति (indecl. — thus) · मे (gen. sg. — my) · मतिः (nom. sg. f. — opinion)
 
 **Imagery, sound & craft:** The refusal opens clinically — *doṣa*, fault/ill — before it becomes lyric: Yadu argues physiology first, then poetry.
 
@@ -92,7 +92,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** White-bearded, joyless, loosened by old age, body joined with wrinkles, unsightly, weak, emaciated…
 
-**Word-by-word:** *sita-śmaśrur nir-ānando jarayā śithilī-kṛtaḥ* (white-bearded, joyless, loosened by old age) · *valī-saṅgata-gātras tu durdarśo durbalaḥ kṛśaḥ* (with body joined in wrinkles, unsightly, feeble, emaciated, as printed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A string of adjectives without a verb: old age is presented as pure appearance, a portrait no one would hang.
 
@@ -106,7 +106,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Powerless in doing actions, slighted by the young and by one's dependents together — that old age I do not desire.
 
-**Word-by-word:** *aśaktaḥ kārya-karaṇe paribhūtaḥ sa yauvataiḥ* (incapable in performing actions, slighted by youths) · *saha-upajīvibhiś caiva tāṃ jarāṃ na abhikāmaye* (and by dependents together — such old age I do not desire).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The catalogue turns social: incapacity at home, contempt outside — old age as loss of standing, not only of flesh.
 
@@ -120,7 +120,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** You have many sons, O king, dearer than I; O knower of *dharma*, therefore choose another to accept old age.
 
-**Word-by-word:** *santi te bahavaḥ putrā mattaḥ priya-tarā nṛpa* (you have many sons, O king, dearer than I) · *jarāṃ grahītuṃ dharma-jña tasmād anyaṃ vṛṇīṣva vai* (to accept old age, O knower of *dharma* — therefore choose another indeed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The deflection is courteous in form — other sons "dearer" — and absolute in effect: the eldest redirects the burden down the line.
 
@@ -136,7 +136,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Since you, born from my heart, do not give your own youth, therefore, dear son, your offspring shall be without share in kingship.
 
-**Word-by-word:** *yat tvaṃ me hṛdayāj jāto vayaḥ svaṃ na prayacchasi* (since you, born from my heart, do not give your own youth) · *tasmād arājya-bhāk tāta prajā tava bhaviṣyati* (therefore, dear son, your progeny shall have no share in kingship).
+**Word-by-word:** यत् (indecl. — since) · त्वम् (nom. sg. — you) · मे (gen. sg. — my) · हृदयात् (abl. sg. n. — from the heart; printed हदयात्) · जातः (nom. sg. m. — born) · वयः (acc. sg. n. — youth) · स्वम् (acc. sg. n. — own) · न (indecl. — not) · प्रयच्छसि (pres. 2 sg. of pra-√yam — you give) · तस्मात् (indecl. — therefore) · अराज्यभाक् (nom. sg. m. — not sharing the kingdom: अ + राज्य + भाक्) · तात (indecl. — dear) · प्रजाः (nom. pl. f. — subjects) · तव (gen. sg. — your) · भविष्यति (fut. 3 sg. of √bhū — will be)
 
 **Imagery, sound & craft:** The curse mirrors the refusal's logic: as Yadu withholds youth, his line is withheld from rule — share for share.
 
@@ -150,7 +150,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Rejected, that king spoke to Turvasu: Turvasu, take up the affliction together with old age; with your youth, little son, I would enjoy the pleasures indeed.
 
-**Word-by-word:** *pratyākhyātas tu rājā sa turvasuṃ pratyuvāca ha* (rejected, that king spoke to Turvasu) · *turvaso pratipadyasva pāpmānaṃ jarayā saha* (Turvasu, take upon yourself the affliction together with old age) · *yauvanena careyaṃ vai viṣayāṃs tava putraka* (with your youth I would enjoy the pleasures, O little son).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The three-line verse repeats verse 3 almost verbatim — the request as refrain: same words, new son.
 
@@ -164,7 +164,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** When a full thousand years [have] elapsed, again I shall give [back] youth; and my own I shall take up, affliction together with old age.
 
-**Word-by-word:** *pūrṇe varṣa-sahasre tu punar dāsyāmi yauvanam* (when a full thousand years have elapsed, again I shall give youth) · *svaṃ caiva pratipatsyāmi pāpmānaṃ jarayā saha* (and my own I shall take up, the affliction together with old age).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Verse 4's promise returns word-for-word in substance: the lease-terms are boilerplate now, appetite's legal form.
 
@@ -178,7 +178,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** I do not desire old age, father, destroyer of desire-enjoyment, ender of strength and beauty, destroyer of intellect and breath.
 
-**Word-by-word:** *na kāmaye jarāṃ tāta kāma-bhoga-praṇāśinīm* (I do not desire old age, father, destroyer of sensual enjoyment) · *bala-rūpānta-karaṇīṃ buddhi-prāṇa-praṇāśinīm* (maker of an end to strength and beauty, destroyer of intellect and vital breath).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three *-praṇāśinī* compounds hammer one word: old age as triple destroyer — of pleasure, of form, of mind-breath.
 
@@ -194,7 +194,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Since you, born from my heart, do not give your own youth, therefore, Turvasu, your progeny shall go to utter extinction.
 
-**Word-by-word:** *yat tvaṃ me hṛdayāj jāto vayaḥ svaṃ na prayacchasi* (since you, born from my heart, do not give your own youth) · *tasmāt prajā samucchedaṃ turvaso tava yāsyati* (therefore, Turvasu, your progeny shall go to utter extinction).
+**Word-by-word:** यत् (indecl. — since) · त्वम् (nom. sg. — you) · मे (gen. sg. — my) · हृदयात् (abl. sg. n. — from the heart; printed हदयाञ्) · च (indecl. — and) · अतः (indecl. — hence; printed चातो) · वयः (acc. sg. n. — youth) · स्वम् (acc. sg. n. — own) · न (indecl. — not) · प्रयच्छसि (pres. 2 sg. — you give) · तस्मात् (indecl. — therefore) · प्रजाः (nom. pl. f. — subjects) · समुच्छेदम् (acc. sg. m. — destruction: सम् + उच्छेद) · तुर्वसो (voc. sg. m. — O Turvasu) · तव (gen. sg. — your) · यास्यति (fut. 3 sg. of √yā — will go)
 
 **Imagery, sound & craft:** The curse escalates proportionately: Yadu's line loses kingship; Turvasu's loses existence — refusal answered in kind, degree by degree.
 
@@ -208,7 +208,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Among mixed-conduct-and-*dharma* [men], among reverse-order-goers, and among flesh-eating lowest — fool, you shall be king.
 
-**Word-by-word:** *saṅkīrṇa-ācāra-dharmeṣu pratiloma-careṣu ca* (among those of mixed conduct and *dharma*, and among reverse-order-goers) · *piśita-aśiṣu ca antyeṣu mūḍha rājā bhaviṣyasi* (and among flesh-eating lowest ones — fool, you shall be king).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Kingship is retained as insult: Turvasu will rule, but over a court defined by inversion — mixed, reversed, flesh-eating.
 
@@ -222,7 +222,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Among those attached to elders' wives, gone into animal birth, sinful of beast-*dharma* — among Mlecchas you shall be.
 
-**Word-by-word:** *guru-dāra-prasakteṣu tiryag-yoni-gateṣu ca* (among those attached to elders' wives, and among those gone into animal birth) · *paśu-dharmeṣu pāpeṣu mleccheṣu tvaṃ bhaviṣyasi* (among sinful Mlecchas of beast-*dharma*, you shall be).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Sexual transgression, animality, and foreignness stack in apposition: the curse's geography is moral taxonomy.
 
@@ -238,7 +238,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Having thus cursed his own son Turvasu, Yayāti spoke this word to Druhyu, Śarmiṣṭhā's son.
 
-**Word-by-word:** *evaṃ sa turvasuṃ śaptvā yayātiḥ sutam ātmanaḥ* (having thus cursed his own son Turvasu, Yayāti) · *śarmiṣṭhāyāḥ sutaṃ druhyum idaṃ vacanam abravīt* (spoke this word to Druhyu, Śarmiṣṭhā's son).
+**Word-by-word:** एवम् (indecl. — thus) · सः (nom. sg. m. — he) · तुर्वसुम् (acc. sg. m. — Turvasu) · शप्त्वा (gerund of √śap — having cursed) · ययातिः (nom. sg. m. — Yayāti) · सुतम् (acc. sg. m. — son) · आत्मनः (gen. sg. m. — his own) · शर्मिष्ठायाः (gen. sg. f. — of Śarmiṣṭhā) · सुतम् (acc. sg. m. — son) · द्रुह्युम् (acc. sg. m. — Druhyu; printed द्रद्युम्) · इदम् (nom. sg. n. — this) · वचनम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √brū — said)
 
 **Imagery, sound & craft:** The narrator's bridge-verse names the mother: Druhyu enters specified as Śarmiṣṭhā's son, the secret line's child now petitioned openly.
 
@@ -252,7 +252,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** O Druhyu, take up old age, destroyer of complexion and beauty, for a thousand years; and give me your own youth.
 
-**Word-by-word:** *druhyo tvaṃ pratipadyasva varṇa-rūpa-vināśinīm* (O Druhyu, take upon yourself [old age], destroyer of complexion and beauty) · *jarāṃ varṣa-sahasraṃ me yauvanaṃ svaṃ dadasva ca* (old age for a thousand years; and give me your own youth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The refrain returns with Druhyu's epithet folded in: destroyer of *varṇa-rūpa*, colour-and-form — the request now admits what it costs in the asking.
 
@@ -266,7 +266,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** When a full thousand years [have elapsed], again I shall give youth; and my own again I shall take, affliction together with old age.
 
-**Word-by-word:** *pūrṇe varṣa-sahasre tu punar dāsyāmi yauvanam* (when a full thousand years have elapsed, again I shall give youth) · *svaṃ ca ādāsyāmi bhūyo 'haṃ pāpmānaṃ jarayā saha* (and my own again I shall take, I, the affliction together with old age).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bhūyaḥ*, "again," doubles the return-promise: the refrain's third sounding, unaltered by two curses.
 
@@ -280,7 +280,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** An old man does not enjoy elephant, chariot, horse, nor woman; and speech-breakdown is his; that old age I do not desire.
 
-**Word-by-word:** *na gajaṃ na rathaṃ na aśvaṃ jīrṇo bhuṅkte na ca striyam* (an old man enjoys not elephant, not chariot, not horse, nor woman) · *vāg-bhaṅgaś cāsya bhavati tāṃ jarāṃ na abhikāmaye* (and speech-breakdown is his — such old age I do not desire).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A negative catalogue of royal enjoyments — elephant, chariot, horse, woman — each denied in turn, drum-beat *na … na … na*.
 
@@ -294,7 +294,7 @@ Vaiśampāyana said: having been overtaken by old age, Yayāti returned to his o
 
 **What happens:** Since you, born from my heart, do not give your own youth, therefore, O Druhyu, your cherished desire shall never come to pass anywhere.
 
-**Word-by-word:** *yat tvaṃ me hṛdayāj jāto vayaḥ svaṃ na prayacchasi* (since you, born from my heart, do not give your own youth) · *tasmād druhyo priyaḥ kāmo na te sampatsyate kvacit* (therefore, O Druhyu, your cherished desire shall never be fulfilled anywhere).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The curse answers in the refusal's own vocabulary — *kāma*: as Druhyu denied the father's *kāma* (youth-enjoyment), his own *kāma* shall fail everywhere.
 

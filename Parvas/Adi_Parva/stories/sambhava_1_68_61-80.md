@@ -20,7 +20,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Six Krodhavaśa-born kings are named: Kratha, Vicitra, Suratha, Nīla, Cīravāsas, Bhūmipāla.
 
-**Word-by-word:** *kratho vicitraḥ surathaḥ* (Kratha, Vicitra, Suratha) · *śrīmān nīlaś ca bhūmipaḥ* (the illustrious king Nīla) · *cīravāsāś ca kauravya* (and Cīravāsas, O Kuru scion) · *bhūmipālaś ca nāmataḥ* (and Bhūmipāla by name).
+**Word-by-word:** क्रथः (nom. sg. m. — Kratha) · विचित्रः (nom. sg. m. — Vicitra) · सुरथः (nom. sg. m. — Suratha) · श्रीमान् (nom. sg. m. — glorious) · नीलः (nom. sg. m. — Nīla) · च (indecl. — and) · भूमिपः (nom. sg. m. — earth-protector) · चीरवासाः (nom. sg. m. — wearing bark garments: चीर + वासस्) · च (indecl. — and) · कौरव्य (voc. sg. m. — O descendant of Kuru) · भूमिपालः (nom. sg. m. — earth-guardian) · च (indecl. — and) · नामतः (indecl. — by name)
 
 **Imagery, sound & craft:** A bare name-roll — the verses trust the list to sing by itself.
 
@@ -34,7 +34,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Dantavakra, Durjaya, Rukmin, and Janamejaya are named among the host's birth.
 
-**Word-by-word:** *dantavakraś ca nāma āsīt* (named Dantavakra) · *durjayaś caiva dānavaḥ* (and the Dānava Durjaya) · *rukmī ca nṛpa-śārdūlaḥ* (Rukmin, tiger among kings) · *rājā ca janamejayaḥ* (and King Janamejaya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The questioner himself appears inside the answer — Janamejaya's own birth is in the list he commissioned.
 
@@ -48,7 +48,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Seven more names: Āṣāḍha, Vāyuvega, Bhūritejas, Ekalavya, Sumitra, Vāṭadhāna, Gomukha.
 
-**Word-by-word:** *āṣāḍho vāyuvegaś ca* (Āṣāḍha and Vāyuvega — "wind-swift") · *bhūritejas tathaiva ca* (and Bhūritejas — "much-radiant") · *ekalavyaḥ sumitraś ca* (Ekalavya and Sumitra) · *vāṭadhāno 'tha gomukhaḥ* (Vāṭadhāna, then Gomukha).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Ekalavya — the forest archer who will give his thumb to Droṇa — stands here simply as one of the host's kings.
 
@@ -62,7 +62,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** The Kārūṣaka kings, Kṣemadhūrti, Śrutāyus, Udvaha, and Bṛhatsena are named.
 
-**Word-by-word:** *kārūṣakāś ca rājānaḥ* (the Kārūṣaka kings) · *kṣemadhūrtis tathaiva ca* (and Kṣemadhūrti likewise) · *śrutāyur uddahaś caiva* (Śrutāyus and Udvaha) · *bṛhatsenas tathaiva ca* (and Bṛhatsena likewise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Likewise" three times — the roll's rhythm becomes a drumbeat.
 
@@ -76,7 +76,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Kṣemogratīrtha, Kuhara, the Kaliṅga lord, Matimat, and Īśvara close the name-roll.
 
-**Word-by-word:** *kṣemogra-tīrthaḥ kuharaḥ* (Kṣemogratīrtha and Kuhara — "cavern") · *kaliṅgeṣu narādhipaḥ* (the lord of men among the Kaliṅgas) · *matimāṃś ca manuṣyendra* (and Matimat, O lord of men) · *īśvaraś ceti viśrutaḥ* (famed as Īśvara — "the Lord").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A second "Lord"-named king (after Devādhipa) — titles inflate as the list lengthens.
 
@@ -90,7 +90,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** The summary: from the Krodhavaśa host arose this multitude of kings on earth.
 
-**Word-by-word:** *gaṇāt krodhavaśād eṣa* (from the Krodhavaśa host, this) · *rāja-pūgo 'bhavat kṣitau* (multitude of kings arose on earth — cell prints *अभवल्क्नितौ*, artifact kept) · *jātaḥ purā mahābhāgo* (born of old, greatly fortunate) · *mahākīrtir mahābalaḥ* (of great renown and great might).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Born of old" — the host's kings are pre-human in the epic's own chronology.
 
@@ -106,7 +106,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Kālanemi became Kaṃsa, Ugrasena's son.
 
-**Word-by-word:** *kālanemir iti khyāto* (renowned as Kālanemi — "time-rimmed") · *dānavānāṃ mahābalaḥ* (mighty among the Dānavas) · *sa kaṃsa iti vikyāta* (he renowned as Kaṃsa) · *ugrasena-suto balī* (Ugrasena's mighty son).
+**Word-by-word:** कालनेमिः (nom. sg. m. — Kālanemi) · इति (indecl. — thus) · ख्यातः (nom. sg. m. — famed) · दानवानाम् (gen. pl. m. — of the Dānavas) · महाबलः (nom. sg. m. — of great strength) · सः (nom. sg. m. — he) · कंसः (nom. sg. m. — Kaṃsa) · इति (indecl. — thus) · विख्यातः (nom. sg. m. — famed) · उग्रसेनसुतः (nom. sg. m. — son of Ugrasena: उग्रसेन + सुत) · बली (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** The cell opens with a stray "*1*" page numeral — verse 11's ghost — kept verbatim in the Recension note's count.
 
@@ -120,7 +120,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Devaka, god-king-radiant, chief of Gandharvas, was born as an earthly king.
 
-**Word-by-word:** *yas tv āsīd devako nāma* (who was named Devaka) · *devarāja-sama-dyutiḥ* (equal in splendor to the king of gods) · *saḥ gandharva-patir mukhyaḥ* (that chief of Gandharva-lords) · *kṣitau jajñe narādhipaḥ* (was born on earth as a king).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two "god"-names stacked: Devaka, and splendor like Indra's.
 
@@ -136,7 +136,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Droṇa, Bhāradvāja, womb-unborn, sprang from a portion (aṃśa) of Bṛhaspati.
 
-**Word-by-word:** *bṛhaspater vṛhat-kīrtir devaṛṣer vinddhi bhārata* (know, O Bhārata, of Bṛhaspati the vast-renowned divine sage) · *aṃśād droṇaṃ samutpannaṃ* (Droṇa sprung from his portion) · *bhāradvājam ayoni-jam* (Bhāradvāja, womb-unborn).
+**Word-by-word:** बृहस्पतेः (gen. sg. m. — of Bṛhaspati) · बृहत्कीर्तेः (gen. sg. m. — of great fame: बृहत् + कीर्ति; printed बृहत्कीर्तर्) · देवर्षेः (gen. sg. m. — of the divine sage: देव + ऋषि; printed देवर्षर्) · विद्धि (imper. 2 sg. of √vid — know; printed विन्द्धि) · भारत (voc. sg. m. — O Bhārata) · अंशात् (abl. sg. m. — from a portion) · द्रोणम् (acc. sg. m. — Droṇa) · समुत्पन्नम् (acc. sg. m. — born) · भारद्वाजम् (acc. sg. m. — son of Bharadvāja; printed भारद्धाजम्) · अयोनिजम् (acc. sg. m. — not born from a womb: अ + योनि + ज)
 
 **Imagery, sound & craft:** The adhyāya's title-word aṃśa appears in the open: Droṇa is a *portion* — the descent theory stated in one word.
 
@@ -150,7 +150,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Droṇa is praised as supreme in both bow-lore and Veda, increaser of his lineage.
 
-**Word-by-word:** *dhanvināṃ nṛpa-śārdūla* (among bowmen, O tiger-king) · *yaḥ sarvāstra-vid-uttamaḥ* (foremost knower of all weapons) · *dhanurvede ca vede ca* (in the Dhanurveda and in the Veda) · *yaṃ taṃ veda-vido viduḥ* (whom the Veda-knowers know) · *variṣṭhaṃ citra-karmāṇaṃ droṇaṃ sva-kula-vardhanam* (supreme, wondrous-deeded Droṇa, increaser of his own lineage).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell truncates सर्वास्र- for सर्वास्र- (सर्वास्त्रविदुत्तमः) — print kept.
 
@@ -164,7 +164,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** From Mahādeva, Antaka, Kāma, and Krodha in unity was born the heroic foe-scorcher.
 
-**Word-by-word:** *mahādeva-antakābhyāṃ ca* (from Mahādeva and Antaka) · *kāmāt krodhād ya bhārata* (from Kāma and Krodha, who, O Bhārata) · *ekatvam upasampadya* (attaining unity together) · *jajñe śūraḥ parantapaḥ* (was born the hero, scorcher of foes).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Four becoming one — the aṃśa theory at its densest: god, death, desire, wrath in a single womb.
 
@@ -178,7 +178,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** The composite hero is named: Aśvatthāman, lotus-petal-eyed, dweller on earth.
 
-**Word-by-word:** *aśvatthāmā mahāvīryaḥ* (Aśvatthāman of great prowess) · *śatru-pakṣa-bhaya-āvahaḥ* (bringing fear to the enemy host) · *vīraḥ kamala-patra-akṣaḥ* (the hero, lotus-petal-eyed) · *kṣitau āsīn narādhipaḥ* (dwelt on earth as a lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Lotus-petal-eyed" — the gentlest epithet attached to the epic's most terrible son.
 
@@ -194,7 +194,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** The eight Vasus were born as Śantanu's sons by Gaṅgā, by Vasiṣṭha's curse and Vāsava's command.
 
-**Word-by-word:** *jajñire vasavas tv aṣṭau* (were born the eight Vasus) · *gaṅgāyāṃ śantanoḥ sutāḥ* (in Gaṅgā, Śantanu's sons) · *vasiṣṭhasya ca śāpena* (by Vasiṣṭha's curse) · *niyogād dhāsavasya ca* (and by Vāsava's command).
+**Word-by-word:** जज्ञिरे (perf. 3 pl. of √jan — were born; printed जज्िरे) · वसवः (nom. pl. m. — the Vasus) · अष्टौ (nom. pl. m. — eight; printed त्वष्टौ) · गङ्गायाम् (loc. sg. f. — in Gaṅgā) · शन्तनोः (gen. sg. m. — of Śantanu) · सुताः (nom. pl. m. — sons) · वसिष्ठस्य (gen. sg. m. — of Vasiṣṭha) · च (indecl. — and) · शापेन (instr. sg. m. — by the curse) · नियोगात् (abl. sg. m. — by the injunction) · वासवस्य (gen. sg. m. — of Vāsava; printed हासवस्य) · च (indecl. — and)
 
 **Imagery, sound & craft:** The cell starts *जज्िरे* — a broken conjunct for जज्ञिरे, kept verbatim.
 
@@ -208,7 +208,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** The youngest Vasu was Bhīṣma, fearlessness-giver to the Kurus.
 
-**Word-by-word:** *teṣām avarajo bhīṣmaḥ* (their youngest, Bhīṣma) · *kurūṇām abhayaṅkaraḥ* (maker of fearlessness for the Kurus) · *matimān veda-vid dhāmmī* (wise, Veda-knowing, eloquent — cell prints *वेदविद्धाम्मी*) · *śatru-pakṣa-kṣayaṅkaraḥ* (destroyer of enemy hosts).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Fear-making" (abhayaṅkara) against "fearlessness": the name itself is a small paradox.
 
@@ -222,7 +222,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Bhīṣma fought in battle with Bhārgava Rāma, Jamadagni's son.
 
-**Word-by-word:** *jāmadagyena rāmeṇa* (with Rāma, Jamadagni's son) · *sarvāstra-viduṣāṃ varaḥ* (best among knowers of all weapons) · *yo 'yudhyata mahātejā* (who fought, of great radiance) · *bhārgaveṇa mahātmanā* (with the great-souled Bhārgava).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell prints *सर्वास्र-* for सर्वास्र- — kept.
 
@@ -238,7 +238,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Kṛpa, the Brahmin sage of surpassing vigor, sprang from the Rudra host.
 
-**Word-by-word:** *yas tu rājan kṛpo nāma* (who, O king, named Kṛpa) · *brahmaṛṣir abhavat kṣitau* (became a Brahmin sage on earth) · *rudrāṇāṃ tu gaṇād dhiddhi* (from the Rudras' host know) · *saṃbhūtam ati-pauruṣam* (sprung, of surpassing manly vigor).
+**Word-by-word:** यः (nom. sg. m. — who) · तु (indecl. — but) · राजन् (voc. sg. m. — O king) · कृपः (nom. sg. m. — Kṛpa) · नाम (indecl. — named) · ब्रह्मर्षिः (nom. sg. m. — Brahman sage) · अभवत् (imperf. 3 sg. of √bhū — was) · क्षितौ (loc. sg. f. — on earth) · रुद्राणाम् (gen. pl. m. — of the Rudras) · तु (indecl. — but) · गणात् (abl. sg. m. — from the troop) · हि (indecl. — indeed; printed हि्धि) · संभूतम् (acc. sg. m. — born) · अतिपौरुषम् (acc. sg. m. — of great manly strength: अति + पौरुष)
 
 **Imagery, sound & craft:** The cell's *गणाद्धि्धि* doubles the sandhi — print kept.
 
@@ -252,7 +252,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Śakuni is Dvāpara incarnate, crusher of foes.
 
-**Word-by-word:** *śakunir nāma yas tv āsīd* (who was named Śakuni) · *rājā loke mahārathaḥ* (the great chariot-warrior king in the world) · *dvāparaṃ viddhi taṃ rājan* (know him, O king, as Dvāpara) · *saṃbhūtam ari-mardanam* (sprung, crusher of foes).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** An age of the world in one man's skin — the descent theory's boldest stroke yet.
 
@@ -266,7 +266,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Sātyaki was born from the Marut gods' faction.
 
-**Word-by-word:** *sātyakiḥ satya-sandhaś ca* (Sātyaki, true to his vows) · *yo 'sau vṛṣṇi-kula-udvahaḥ* (that upholder of the Vṛṣṇi house) · *pakṣāt saḥ jajñe marutāṃ* (was born from the Maruts' faction) · *devānām ari-mardanaḥ* (of the gods, crusher of foes).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell braids *याऽसौ* as *योऽसौ* — sandhi kept as printed.
 
@@ -280,7 +280,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** Drupada sprang from the same host, foremost of weapon-bearers.
 
-**Word-by-word:** *drupadaś caiva rājarṣis* (and the royal sage Drupada) · *tata evābhavad gaṇāt* (sprung from that very host) · *mānuṣe nṛpa loke 'smin* (in this mortal world, O king) · *sarva-śastra-bhṛtāṃ varaḥ* (best of all weapon-bearers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell prints *सर्वशख-* for सर्वशस्त्र- — kept.
 
@@ -294,7 +294,7 @@ The Krodhavaśa host rolls out by name: Kratha, Vicitra, Suratha, Nīla, Cīrav�
 
 **What happens:** From the same host arose Kṛtavarman, matchless in deeds.
 
-**Word-by-word:** *tataś ca kṛtavarmāṇaṃ* (from that, Kṛtavarman) · *viddhi rājan ca narādhipam* (know, O king, the lord of men) · *tam apratima-karmāṇaṃ* (him of matchless deeds) · *kṣatriya-ṛṣabha-sattamam* (best of bulls among Kṣatriyas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell's *वि्द्धि* and *राजञ्चनाधिपम्* garble विद्धि राजन् नराधिपम् — kept verbatim.
 

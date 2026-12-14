@@ -20,7 +20,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** Sporting with her to his heart's desire, the lord of men does not notice the many years, seasons and months slipping away.
 
-**Word-by-word:** *saṃvatsarān ṛtūn māsān* (years, seasons, months) · *bubudhe na bahūn gatān* (did not notice many gone by) · *ramamāṇaḥ tayā sārtham* (sporting with her together) · *yathā-kāmaṃ nareśvaraḥ* (the lord of men according to desire)
+**Word-by-word:** संवत्सरान् (acc. pl. m. — years) · ऋतून् (acc. pl. m. — seasons) · मासान् (acc. pl. m. — months) · बुबुधे (perf. 3 sg. mid. of √बुध् — noticed) · न (indecl. — not) · बहून् (acc. pl. m. — many) · गतान् (pp. acc. pl. m. of √गम् — gone by) · रममाणः (nom. sg. m. pres. mid. ppl. of √रम् — sporting) · तया (instr. sg. f. of तद् — with her) · सार्थम् (indecl. — together) · यथाकामम् (indecl. — according to desire: यथा according to + काम desire) · नरेश्वरः (nom. sg. m. — lord of men: नर man + ईश्वर lord)
 
 **Imagery, sound & craft:** Time triad (years-seasons-months) outrun by one pleasure-participle (*ramamāṇaḥ*): bliss is measured by calendar-blindness.
 
@@ -36,7 +36,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** The king enjoys celestial and human pleasures; having won the foremost of women, glorious Śantanu rejoices.
 
-**Word-by-word:** *divi-sthān mānusān ca eva bhogān* (pleasures stationed in heaven and among men) · *buṅge saḥ vai nṛpaḥ* (that king enjoyed) · *āsādya śantanuḥ śrīmān* (having won, glorious Śantanu) · *mumude yoṣitāṃ varām* (rejoiced in the foremost of women)
+**Word-by-word:** दिविष्ठान् (acc. pl. m. — stationed in heaven: दिवि in heaven + स्थ standing) · मानुषान् (acc. pl. m. — human) · च (indecl. — and) · एव (indecl. — indeed) · भोगान् (acc. pl. m. — pleasures) · बुबुजे (printed बुङ्गे; perf. 3 sg. mid. of √भुज् — enjoyed) · सः (nom. sg. m. of तद् — that) · वै (indecl. — indeed) · नृपः (nom. sg. m. — king) · आसाद्य (gerund of आ + √सद् — having won) · शान्तनुः (nom. sg. m. — Śantanu) · श्रीमान् (nom. sg. m. — glorious) · मुमुदे (perf. 3 sg. mid. of √मुद् — rejoiced) · योषिताम् (gen. pl. f. — of women) · वराम् (acc. sg. f. — foremost)
 
 **Imagery, sound & craft:** *divi-sthān…mānusān* — pleasures both heavenly and human: a goddess-wife imports heaven's menu to earth.
 
@@ -52,7 +52,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** In due season the goddess conceives a celestial embryo and bears eight immortal-resembling sons.
 
-**Word-by-word:** *ṛtu-kāle tu sā devī* (in due season that goddess) · *divyaṃ garbham adhārayat* (bore/conceived a celestial embryo) · *aṣṭau ajanayat putrān* (brought forth eight sons) · *tasmāt amara-sannibhān* (from him, resembling the immortals)
+**Word-by-word:** ऋतुकाले (loc. sg. m. — in due season: ऋतु season + काल time) · तु (indecl. — but) · सा (nom. sg. f. of तद् — that) · देवी (nom. sg. f. — goddess) · दिव्यम् (acc. sg. m. — celestial) · गर्भम् (acc. sg. m. — embryo) · अधारयत् (imperfect 3 sg. causative of √धृ — conceived) · अष्टौ (acc. pl. m. — eight) · अजनयत् (imperfect 3 sg. causative of √जन् — brought forth) · पुत्रान् (acc. pl. m. — sons) · तस्मात् (abl. sg. m. of तद् — from him) · अमरसन्निभान् (acc. pl. m. — resembling the immortals: अमर immortal + सन्निभ resembling)
 
 **Imagery, sound & craft:** *divyaṃ garbham* — a "celestial embryo": even the pregnancy is divine-grade; the sons are gods in the womb's disguise.
 
@@ -68,7 +68,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** As each son is born she casts him into the waters, throttling him in the birth-chamber and sending him to Yama's abode.
 
-**Word-by-word:** *jātaṃ jātaṃ ca sā putraṃ kṣipati ambhasi bhārata* (as each son was born she casts [him] into the waters, O Bhārata) · *sūtaka e kaṇṭham ākramya* (in the birth-chamber, grasping by the throat) · *tān nināya yama-kṣayam* (she led them to Yama's abode)
+**Word-by-word:** जातम् (pp. acc. sg. m. of √जन् — born) · जातम् (pp. acc. sg. m. — each newborn) · च (indecl. — and) · सा (nom. sg. f. of तद् — she) · पुत्रम् (acc. sg. m. — son) · क्षिपति (pres. 3 sg. of √क्षिप् — casts) · अम्भसि (loc. sg. n. — into the waters) · भारत (voc. sg. m. — O Bhārata) · सूतके (loc. sg. n. — in the birth-chamber) · कण्ठम् (acc. sg. m. — throat) · आक्रम्य (gerund of आ + √क्रम् — having grasped) · तान् (acc. pl. m. of तद् — them) · निनाय (perf. 3 sg. of √नी — led) · यमक्षयम् (acc. sg. m. — Yama's abode: यम Yama + क्षय abode)
 
 **Imagery, sound & craft:** *jātaṃ jātam* — "born-born": the reduplication ticks like a tolling bell for each infant; *kaṇṭham ākramya*, throat-seizing, is the verse's brutal specificity.
 
@@ -84,7 +84,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** Saying "I please you!" she plunges each child into the Gaṅgā's current — deeply displeasing to King Śantanu.
 
-**Word-by-word:** *prīṇāmi ahaṃ tvām iti uktvā* (saying "I please you!") · *gaṅgā-srotasi amañjayat* (she plunged [him] into the Gaṅgā's current) · *tasya tat na priyaṃ rājñaḥ* (that was not pleasing to the king) · *śantanoḥ abhavat tadā* (Śantanu's, at that time)
+**Word-by-word:** प्रीणामि (pres. 1 sg. causative of √प्री — I please) · अहम् (nom. sg. of अस्मद् — I) · त्वाम् (acc. sg. of त्वद् — you) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · गङ्गास्रोतसि (loc. sg. n. — in the Gaṅgā's current: गङ्गा Gaṅgā + स्रोतस् current) · अमञ्जयत् (imperfect 3 sg. causative of √मज्ज् — plunged) · तस्य (gen. sg. m. of तद् — his) · तत् (nom. sg. n. of तद् — that) · न (indecl. — not) · प्रियम् (nom. sg. n. — pleasing) · राज्ञः (gen. sg. m. — of the king) · शान्तनोः (gen. sg. m. — of Śantanu) · अभवत् (imperfect 3 sg. of √भू — was) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** *prīṇāmi tvām* — "I please you!": the drowning is announced as a service, the horror wearing a placating formula.
 
@@ -102,7 +102,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** He says nothing, fearing abandonment, reflecting that a woman's deeds and origins must not be scrutinised…
 
-**Word-by-word:** *na ca tāṃ kiṃcana uvāca* (and he spoke nothing to her) · *tyāgāt bhītaḥ mahī-patiḥ* (the earth-lord, fearful of abandonment) · *amīmāṃsyā karma-yoniḥ āgamaḥ ca iti* (thinking: deeds, birth and coming are not to be scrutinised) · *śantanuḥ* (Śantanu)
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · ताम् (acc. sg. f. of तद् — to her) · किंचन (indecl. — anything) · उवाच (perf. 3 sg. of √वच् — spoke) · त्यागात् (abl. sg. m. — from abandonment) · भीतः (printed हीतो; pp. nom. sg. m. of √भी — fearful) · महीपतिः (nom. sg. m. — earth-lord: मही earth + पति lord) · अमीमांस्या (gerundive nom. sg. f. of √मीमांस् — not to be scrutinized) · कर्मयोनिः (nom. sg. f. — origin of deeds: कर्म deed + योनि origin) · आगमः (nom. sg. m. — coming) · च (indecl. — and) · इति (indecl. — thus) · शान्तनुः (nom. sg. m. — Śantanu)
 
 **Imagery, sound & craft:** The maxim (*amīmāṃsyā*) is the king talking himself down — philosophy as a hand clamped over his own mouth.
 
@@ -118,7 +118,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** Remembering his father's words, he does not question her sons'-crime; thus she slays seven excellent sons, born and born again.
 
-**Word-by-word:** *smaran pitṛ-vacaḥ ca eva* (remembering his father's words too) · *na apṛcchat putra-kilbiṣam* (did not question [her] offence against [his] sons) · *jātān jātān ca vai hanti sā strī* (she, that woman, slays born and born) · *sapta varān sutān* (seven excellent sons)
+**Word-by-word:** स्मरन् (nom. sg. m. pres. ppl. of √स्मृ — remembering) · पितृवचः (acc. sg. n. — father's words: पितृ father + वचस् word) · च (indecl. — and) · एव (indecl. — too) · न (indecl. — not) · अपृच्छत् (imperfect 3 sg. of √प्रच्छ् — questioned) · पुत्रकिल्बिषम् (acc. sg. n. — offence against sons: पुत्र son + किल्बिष offence) · जातान् (pp. acc. pl. m. — born) · जातान् (pp. acc. pl. m. — each born) · च (indecl. — and) · वै (indecl. — indeed) · हन्ति (pres. 3 sg. of √हन् — slays) · सा (nom. sg. f. of तद् — she) · स्त्री (printed त्री; nom. sg. f. — woman) · सप्त (indecl. — seven) · वरान् (acc. pl. m. — excellent) · सुतान् (acc. pl. m. — sons)
 
 **Imagery, sound & craft:** *pitṛ-vacaḥ* — the dead father's remembered word binds the living son's tongue; *strī*, "that woman," strips the goddess of titles at the moment of tally.
 
@@ -134,7 +134,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** Fearing dharma's breach he never questions her; but as she would slay the eighth, his steadfastness shakes.
 
-**Word-by-word:** *śantanuḥ dharma-bhaṅgāt ca* (Śantanu, and for fear of breaking dharma) · *na apṛcchat tāṃ kathaṃcana* (questioned her in no way) · *aṣṭamaṃ tu jighāṃsantyām* (when she was about to slay the eighth) · *cukṣubhe śantanoḥ dhṛtiḥ* (Śantanu's steadfastness was shaken)
+**Word-by-word:** शान्तनुः (nom. sg. m. — Śantanu) · धर्मभङ्गात् (abl. sg. m. — from a breach of dharma: धर्म dharma + भङ्ग breach) · च (indecl. — and) · न (indecl. — not) · अपृच्छत् (imperfect 3 sg. of √प्रच्छ् — questioned) · ताम् (acc. sg. f. of तद् — her) · कथंचन (indecl. — in any way) · अष्टमम् (acc. sg. m. — eighth) · तु (indecl. — but) · जिघांसन्त्याम् (loc. sg. f. pres. desid. ppl. of √हन् — when she was about to slay) · चुक्षुभे (perf. 3 sg. mid. of √क्षुभ् — was shaken) · शान्तनोः (gen. sg. m. — of Śantanu) · धृतिः (printed ृतिः; nom. sg. f. — steadfastness)
 
 **Imagery, sound & craft:** *cukṣubhe dhṛtiḥ* — steadfastness "stirred": the abstract virtue is imaged as water beginning to move; the eighth child is the stone.
 
@@ -152,7 +152,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** At the eighth son's birth, as she seems to smile taking him, the grief-stricken king longing to save his child speaks.
 
-**Word-by-word:** *atha enam aṣṭame putre jāte* (then, the eighth son being born, [he saw] her) · *prahasatīm iva* (as if smiling) · *uvāca rājā duḥkha-ārtaḥ* (the king, stricken with grief, spoke) · *parīpsan putram ātmanaḥ* (longing to save his own son)
+**Word-by-word:** अथ (indecl. — then) · एनाम् (acc. sg. f. of एनद् — her) · अष्टमे (loc. sg. m. — eighth) · पुत्रे (loc. sg. m. — son) · जाते (loc. sg. m. — born) · प्रहसतीम् (acc. sg. f. pres. ppl. of प्र + √हस् — smiling) · इव (indecl. — as if) · उवाच (perf. 3 sg. of √वच् — spoke) · राजा (nom. sg. m. — king) · दुःखार्तः (nom. sg. m. — stricken with grief: दुःख grief + आर्त stricken) · परीप्सन् (nom. sg. m. desid. ppl. of परि + √आप् — longing to save) · पुत्रम् (acc. sg. m. — son) · आत्मनः (gen. sg. m. — his own)
 
 **Imagery, sound & craft:** *prahasatīm iva* — "as if smiling": the "as if" convicts her in his eyes; a smile, real or imagined, is the final provocation.
 
@@ -168,7 +168,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** Seeing her take hold of the child, the Kuru-delight, foremost Bharata, deeply anguished, addresses her…
 
-**Word-by-word:** *ālabhantīṃ tadā dṛṣṭvā tāṃ* (seeing her then taking hold [of the child]) · *saḥ kaurava-nandanaḥ* (that delight of the Kurus) · *abravīt bharata-śreṣṭhaḥ* (spoke, foremost of the Bharatas) · *vākyaṃ parama-duḥkhitaḥ* (words, deeply anguished)
+**Word-by-word:** आलभन्तीम् (printed आलभन्तीं; acc. sg. f. pres. mid. ppl. of आ + √लभ् — taking hold) · तदा (indecl. — then) · दृष्ट्वा (printed दृष्ट्या; gerund of √दृश् — seeing) · ताम् (acc. sg. f. of तद् — her) · सः (nom. sg. m. of तद् — that) · कौरवनन्दनः (nom. sg. m. — delight of the Kurus: कौरव Kaurava + नन्दन delight) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · भरतश्रेष्ठः (printed हरतश्रेष्ठो; nom. sg. m. — foremost of the Bhāratas: भरत Bhārata + श्रेष्ठ best) · वाक्यम् (acc. sg. n. — words) · परमदुःखितः (nom. sg. m. — deeply anguished: परम + दुःखित)
 
 **Imagery, sound & craft:** Titles pile (*kaurava-nandanaḥ, bharata-śreṣṭhaḥ*) while the man is *parama-duḥkhitaḥ* — rank and ruin in one breath.
 
@@ -184,7 +184,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** "Don't kill him! Whose are you, who are you? Why do you slay your sons? O son-slayer, monstrous heinous sin is yours!"
 
-**Word-by-word:** *mā avadhīḥ* (do not kill [him]) · *kasya kā asi iti* (whose are you, who are you) · *kiṃ hinatsi sutān iti* (why do you slay [your] sons) · *putra-ghni* (O slayer of sons) · *su-mahat pāpaṃ saṃprāptaṃ te su-garhitam* (a monstrous, most heinous sin has befallen you)
+**Word-by-word:** मा (indecl. — do not) · अवधीः (aor. 2 sg. of √वध् — kill) · कस्य (gen. sg. m. — whose) · का (interrog. f. — who) · असि (pres. 2 sg. of √अस् — are) · इति (indecl. — thus) · किम् (interrog. — why) · हिनत्सि (pres. 2 sg. of √हिंस् — you slay) · सुतान् (acc. pl. m. — sons) · इति (indecl. — thus) · पुत्रघ्नि (voc. sg. f. — O slayer of sons: पुत्र son + घ्नी slayer) · सुमहत् (nom. sg. n. — monstrous: सु very + महत् great) · पापम् (nom. sg. n. — sin) · संप्रप्तम् (pp. nom. sg. n. of सम् + प्र + √आप् — befallen) · ते (gen. sg. of त्वद् — you) · सुगर्हितम् (nom. sg. n. — most heinous: सु + गर्हित)
 
 **Imagery, sound & craft:** The pact's forbidden speech arrives as three questions and a curse-word: *kasya kā asi* — "whose, who" — identity demanded exactly as the pact forbade asking.
 
@@ -200,7 +200,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** Gaṅgā: "Son-longer, I shall not kill your son; but my dwelling with you is finished, per the pact we made."
 
-**Word-by-word:** *putra-kāma na te hanmi putraṃ* (O son-desirer, I do not kill your son) · *putra-vatāṃ vara* (foremost of fathers) · *jīrṇaḥ tu mama vāsaḥ ayam* (but this dwelling of mine is worn out/ended) · *yathā saḥ samayaḥ kṛtaḥ* (according to that pact made)
+**Word-by-word:** पुत्रकाम (voc. sg. m. — O son-desirer: पुत्र son + काम desirer) · न (indecl. — not) · ते (gen. sg. of त्वद् — your) · हन्मि (pres. 1 sg. of √हन् — I kill) · पुत्रम् (acc. sg. m. — son) · पुत्रवताम् (gen. pl. m. — of fathers: पुत्र + वत्) · वर (voc. sg. m. — O foremost) · जीर्णः (nom. sg. m. — worn out) · तु (indecl. — but) · मम (gen. sg. of अस्मद् — my) · वासः (nom. sg. m. — dwelling) · अयम् (nom. sg. m. of इदम् — this) · यथा (indecl. — according to) · सः (nom. sg. m. of तद् — that) · समयः (nom. sg. m. — pact) · कृतः (pp. nom. sg. m. of √कृ — made)
 
 **Imagery, sound & craft:** *jīrṇaḥ vāsaḥ* — dwelling "worn out" like cloth: the marriage ends not with a slam but with the fabric simply giving way.
 
@@ -218,7 +218,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** "I am Gaṅgā, Jahnu's daughter, served by great-sage hosts; for a gods' purpose I dwelt with you."
 
-**Word-by-word:** *ahaṃ gaṅgā jahnu-sutā* (I [am] Gaṅgā, daughter of Jahnu) · *maharṣi-gaṇa-sevitā* (served by hosts of great sages) · *deva-kārya-artha-siddhy-artham* (for the accomplishment of a gods' purpose) · *uṣitā ahaṃ tvayā saha* (I dwelt together with you)
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · गङ्गा (nom. sg. f. — Gaṅgā) · जह्नुसुता (printed जह्डसुता; nom. sg. f. — daughter of Jahnu: जह्नु Jahnu + सुता daughter) · महर्षिगणसेविता (nom. sg. f. — served by hosts of great sages: महर्षि great sage + गण host + सेविता served) · देवकार्यार्थसिद्ध्यर्थम् (printed देवकार्यार्थसिन्द्धार्थम्; acc. sg. n. — for the accomplishment of a gods' purpose: देव god + कार्य purpose + अर्थ for + सिद्धि accomplishment + अर्थ for) · उषिता (pp. nom. sg. f. of √वस् — dwelt) · अहम् (nom. sg. of अस्मद् — I) · त्वया (instr. sg. of त्वद् — with you) · सह (indecl. — together)
 
 **Imagery, sound & craft:** *ahaṃ gaṅgā* — the revelation is two words long; the river-goddess names herself at last, and the name is the river.
 
@@ -234,7 +234,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** "These eight are the Vasus, mighty illustrious gods, come to mortal existence through Vasiṣṭha-curse's fault."
 
-**Word-by-word:** *ime aṣṭau vasavaḥ devāḥ* (these eight [are] the Vasu gods) · *mahā-bhāgāḥ mahaujasas* (illustrious, mighty) · *vasiṣṭha-śāpa-doṣeṇa* (through the fault of Vasiṣṭha's curse) · *mānuṣatvam upāgatāḥ* (come to mortal existence)
+**Word-by-word:** इमे (nom. pl. m. of इदम् — these) · अष्टौ (nom. pl. m. — eight) · वसवः (nom. pl. m. — Vasus) · देवाः (nom. pl. m. — gods) · महाभागाः (nom. pl. m. — illustrious: महा great + भाग share) · महौजसः (nom. pl. m. — mighty: महा great + ओजस् power) · वसिष्ठशापदोषेण (instr. sg. m. — through the fault of Vasiṣṭha's curse: वसिष्ठ Vasiṣṭha + शाप curse + दोष fault) · मानुषत्वम् (acc. sg. n. — mortal existence: मानुष mortal + त्व state) · उपागताः (pp. nom. pl. m. of उप + आ + √गम् — come to)
 
 **Imagery, sound & craft:** *śāpa-doṣeṇa* — "through the curse's fault": the malediction is indicted as the guilty party; her drownings reframe as rescue.
 
@@ -250,7 +250,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** "No begetter of theirs on earth besides you; no mortal womb like mine to bear them."
 
-**Word-by-word:** *teṣāṃ janayitā na anyaḥ tvat ṛte bhuvi vidyate* (no begetter of them other than you exists on earth) · *mat-vidhā mānuṣī dhātrī* (a mortal nurse/mother like me) · *loke na asti iha kācana* (none exists here in the world)
+**Word-by-word:** तेषाम् (gen. pl. m. of तद् — of them) · जनयिता (nom. sg. m. — begetter) · न (indecl. — not) · अन्यः (nom. sg. m. of अन्य — other) · त्वत् (abl. sg. of त्वद् — than you) · ऋते (indecl. — without) · भुवि (loc. sg. f. — on earth) · विद्यते (pres. 3 sg. pass. of √विद् — exists) · मद्विधा (printed मद्धिधा; nom. sg. f. — like me: मत् me + विधा kind) · मानुषी (nom. sg. f. — mortal) · धात्री (nom. sg. f. — nurse) · लोके (loc. sg. m. — in the world) · न (indecl. — not) · अस्ति (pres. 3 sg. of √अस् — exists) · इह (indecl. — here) · काचन (nom. sg. f. of कश्चन — any)
 
 **Imagery, sound & craft:** The unique pairing (*na anyaḥ…na asti kācana*) makes the marriage a cosmic necessity: only this king, only this goddess could birth the Vasus back into freedom.
 
@@ -266,7 +266,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** "Therefore, to mother them, I took mortal state; begetting the Eight Vasus, you have conquered imperishable worlds."
 
-**Word-by-word:** *tasmāt tat-jananī-hetoḥ* (therefore, for the sake of mothering them) · *mānuṣatvam upāgatā* (I came to mortal state) · *janayitvā vasūn aṣṭa* (having begotten the eight Vasus) · *jitāḥ lokāḥ tvayā akṣayāḥ* (imperishable worlds conquered by you)
+**Word-by-word:** तस्मात् (indecl. — therefore) · तत्जननीहेतोः (printed तञ्जननीहेतोर्; abl. sg. m. — for the sake of mothering them: तत् them + जननी mother + हेतु sake) · मानुषत्वम् (acc. sg. n. — mortal state) · उपागता (pp. nom. sg. f. of उप + आ + √गम् — come to) · जनयित्वा (gerund causative of √जन् — having begotten) · वसून् (acc. pl. m. — Vasus) · अष्टौ (acc. pl. m. — eight) · जिताः (pp. nom. pl. m. of √जि — conquered) · लोकाः (nom. pl. m. — worlds) · त्वया (instr. sg. of त्वद् — by you) · अक्षयाः (nom. pl. m. — imperishable)
 
 **Imagery, sound & craft:** *janani-hetoḥ* — "for motherhood's sake": mortality assumed as a tool of liberation; *akṣayāḥ lokāḥ* against the drowned infants: worlds imperishable bought with lives brief as breaths.
 
@@ -282,7 +282,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** "This pact I promised the Vasu gods: each, as soon as born, I shall liberate from mortal birth."
 
-**Word-by-word:** *devānāṃ samayaḥ tu eṣaḥ vasūnāṃ saṃśrutaḥ mayā* (this pact of the Vasu gods was promised by me) · *jātaṃ jātaṃ mokṣayiṣye* (each born, I shall liberate) · *janmataḥ mānuṣāt iti* (from mortal birth, thus)
+**Word-by-word:** देवानाम् (gen. pl. m. — of the gods) · समयः (nom. sg. m. — pact) · एषः (nom. sg. m. of एतत् — this) · वसूनाम् (gen. pl. m. — of the Vasus) · संश्रुतः (pp. nom. sg. m. of सम् + √श्रु — promised) · मया (instr. sg. of अस्मद् — by me) · जातम् (pp. acc. sg. m. — born) · जातम् (pp. acc. sg. m. — each born) · मोक्षयिष्ये (fut. 1 sg. causative of √मुच् — I shall liberate) · जन्मतः (abl. sg. n. — from birth) · मानुषात् (abl. sg. n. — mortal) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** *samayaḥ* again — the chapter's legal word now applied to her counter-pact with the Vasus: two pacts governed the marriage, and both have now run their course.
 
@@ -298,7 +298,7 @@ Sporting with her according to his heart's desire, the lord of men did not notic
 
 **What happens:** "Thus wholly freed from great-souled Āpava's curse. Farewell! I go now; protect this mighty-vowed son."
 
-**Word-by-word:** *tat te śāpāt vinirmuktāḥ* (thus they are freed from the curse) · *āpavasya mahā-ātmanaḥ* (of great-souled Āpava) · *svasti te astu gamiṣyāmi* (may it be well with you; I shall go) · *putraṃ pāhi mahā-vratam* (protect the son of mighty vows)
+**Word-by-word:** तत् (nom. sg. n. of तद् — that) · ते (gen. sg. of त्वद् — your) · शापात् (abl. sg. m. — from the curse) · विनिर्मुक्ताः (printed विनिर्मु्ता; pp. nom. pl. m. of वि + निर् + √मुच् — freed) · आपवस्य (gen. sg. m. — of Āpava) · महात्मनः (gen. sg. m. — of the great-souled) · स्वस्ति (indecl. — well-being) · ते (gen. sg. of त्वद् — to you) · अस्तु (imper. 3 sg. of √अस् — may it be) · गमिष्यामि (fut. 1 sg. of √गम् — I shall go) · पुत्रम् (acc. sg. m. — son) · पाहि (imper. 2 sg. of √पा — protect) · महाव्रतम् (printed महान्रतम्; acc. sg. m. — of mighty vows: महा great + व्रत vow)
 
 **Imagery, sound & craft:** *mahā-vratam* — "of mighty vows": the spared eighth is titled by his future; the blessing *svasti te astu* is a wife's farewell spoken over a husband she will not see again.
 

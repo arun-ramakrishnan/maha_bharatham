@@ -20,7 +20,7 @@
 
 **What happens:** Boldness and nature-temperament, whorls, hair-rows — whose, when [they] are equal to yours, his son, no doubt.
 
-**Word-by-word:** *dhṛṣṇu-prakṛti-bhāvau ca āvartā roma-rājayaḥ* (his bold nature and temperament, his hair-whorls, and the lines of hair upon his body) · *samā yasya yadā syus te tasya putro na saṃśayaḥ* (he in whom all these match yours is beyond doubt your son).
+**Word-by-word:** धृष्णुप्रकृतिभावौ (nom. dual m. — bold nature and disposition; printed धृष्णुप्रकृतिभावौ) · च (indecl. — and) · आवर्ताः (nom. pl. m. — curls) · रोमराजयः (nom. pl. f. — lines of hair: रोम + राजि) · समाः (nom. pl. f. — even) · यस्य (gen. sg. m. — of whom) · यदा (indecl. — when) · स्युः (opt. 3 pl. of √as — would be) · ते (nom. pl. m. — they) · तस्य (gen. sg. m. — of him) · पुत्रः (nom. sg. m. — son) · न (indecl. — not) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** *Āvarta/roma-rāji*, whorls and hair-rows: the body read as a chart of correspondences.
 
@@ -34,7 +34,7 @@
 
 **What happens:** By likeness drawn-out, an image from your body, O lord of people; [him] 'Tāta!' speaking indeed, do not make vain, O king!
 
-**Word-by-word:** *sādṛśyena uddhṛtaṃ bimbaṃ tava dehād dhiśāṃpate* (a living image drawn forth in exact likeness from your own body, O lord of peoples) · *tāta iti bhāṣamāṇaṃ vai mā sma rājan vṛthā kṛthāḥ* (do not render in vain, O king, his calling you 'Father!').
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bimba*, image/disc: the boy as a minted copy of the king — currency that cannot be refused without devaluing itself.
 
@@ -50,7 +50,7 @@
 
 **What happens:** Without ass's-milk, milk shall drink my son; without even you, O Duṣyanta, mountain-king-crested, four-ocean-bounded this earth my son shall rule.
 
-**Word-by-word:** *ṛte ca gardabhī-kṣīrāt payaḥ pāsyati me sutaḥ* (without needing ass's milk, my son shall drink sweet milk) · *ṛte 'pi tvāṃ ca duṣyanta śailarāja-avatamsikāṃ caturantām imām urvīṃ putro me pālayiṣyati* (even without you, O Duṣyanta, my son shall rule this earth crowned with the king of mountains, bounded by the four oceans).
+**Word-by-word:** ऋते (indecl. — without) · च (indecl. — and) · गर्दभीक्षीरात् (abl. sg. n. — than donkey's milk: गर्दभी + क्षीर) · पयः (acc. sg. n. — milk) · पास्यति (fut. 3 sg. of √pā — will drink) · मे (gen. sg. — my) · सुतः (nom. sg. m. — son) · ऋते (indecl. — without) · अपि (indecl. — even) · त्वाम् (acc. sg. — you) · च (indecl. — and) · दुष्यन्त (voc. sg. m. — O Duṣyanta) · शैलराजावतंसिकाम् (acc. sg. f. — adorned by the king of mountains: शैलराज + अवतंसिका) · चतुरन्ताम् (acc. sg. f. — with four ends) · इमाम् (acc. sg. f. — this) · उर्वीम् (acc. sg. f. — earth) · पुत्रः (nom. sg. m. — son) · मे (gen. sg. — my) · पालयिष्यति (fut. 3 sg. of √pāl — will protect)
 
 **Imagery, sound & craft:** *Śailarāja-avatamsikā*, mountain-king-crested: the earth figured as a crowned queen awaiting the child.
 
@@ -64,7 +64,7 @@
 
 **What happens:** "Śakuntalā, your son a wheel-turner shall be" — thus said by Mahendra; it shall be, and not otherwise.
 
-**Word-by-word:** *śakuntale tava sutaś cakravartī bhaviṣyati* ("O Śakuntalā, your son shall become a universal sovereign") · *evam uktaṃ mahend reṇa bhaviṣyati na cānyathā* (thus proclaimed by Mahendra himself; so shall it come to pass, never otherwise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Cakravartī*, wheel-turner: sovereignty as a wheel that rolls regardless of the father's push.
 
@@ -80,7 +80,7 @@
 
 **What happens:** For witnesshood many indeed by me named — god-messengers and the rest; they do not speak thus truth, or indeed untruth, it seems.
 
-**Word-by-word:** *sākṣitve bahavo hy uktā deva-dūtādayo mayā* (many have I summoned as witnesses — the heavenly messengers and cosmic powers) · *na bruvanti tathā satyam utāho nānṛtaṃ kila* (yet they speak neither the truth nor any falsehood).
+**Word-by-word:** साक्षित्वे (loc. sg. n. — in witnessing) · बहवः (nom. pl. m. — many) · हि (indecl. — for) · उक्ताः (nom. pl. m. — addressed) · देवदूतादयः (nom. pl. m. — gods, messengers and others: देव + दूत + आदि) · मया (instr. sg. — by me) · न (indecl. — not) · ब्रुवन्ति (pres. 3 pl. — say) · तथा (indecl. — so) · सत्यम् (acc. sg. n. — truth) · उत (indecl. — or) · अहो (indecl. — indeed) · न (indecl. — not) · अनृतम् (acc. sg. n. — untruth) · किल (indecl. — indeed)
 
 **Imagery, sound & craft:** *Na satyam... nānṛtam*, neither true nor false: summoned witnesses abstain — silence entered as exhibit.
 
@@ -94,7 +94,7 @@
 
 **What happens:** Witness-less, ill-fated [am I]; I shall go as I came.
 
-**Word-by-word:** *asākṣiṇī manda-bhāgyā gamiṣyāmi yathāgatam* (witnessless and luckless, I shall go back even as I came).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yathāgatam*, as-came: the shortest verse is a closed door — arrival and departure identical.
 
@@ -110,7 +110,7 @@
 
 **What happens:** Having spoken so much, set out Śakuntalā; of her, wrath-risen fire, with smoke, on [her] head was seen.
 
-**Word-by-word:** *etāvad uktvā vacanaṃ prātiṣṭhata śakuntalā* (having spoken these words, Śakuntalā turned to depart) · *tasyāḥ krodha-samuttho 'gniḥ sa-dhūmo mūrdhny adṛśyata* (a smoky fire born of her wrath became visible blazing upon her head).
+**Word-by-word:** एतावत् (indecl. — thus much) · उक्त्वा (gerund of √vac — having said) · वचनम् (acc. sg. n. — speech) · प्रातिष्ठत (imperf. 3 sg. of pra-√sthā — set out) · शकुन्तला (nom. sg. f. — Śakuntalā) · तस्याः (gen. sg. f. — her) · क्रोधसमुत्थः (nom. sg. m. — arisen from anger: क्रोध + समुत्थ) · अग्निः (nom. sg. m. — fire; printed उग्निः) · सधूमः (nom. sg. m. — with smoke) · मूर्ध्नि (loc. sg. m. — on the head; printed मूर्ध्य्) · अदृश्यत (imperf. 3 sg. pass. of √dṛś — was seen)
 
 **Imagery, sound & craft:** *Krodha-samuttha agniḥ sa-dhūmaḥ*, wrath-fire with smoke: tapas-energy made visible at parting.
 
@@ -124,7 +124,7 @@
 
 **What happens:** Having restrained within her own limbs then that wrath-fire sprung from herself, set out indeed the faultless-limbed with her son for the forest.
 
-**Word-by-word:** *saṃniyamya ātmāno 'ṅgeṣu tataḥ krodhāgnim ātmajam* (restraining within her own limbs that fire of wrath sprung from herself) · *prasthitā eva anavadyāṅgī saha putreṇa vai vanam* (the faultless-limbed queen set out with her son for the forest).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃniyamya*, having restrained in: the fire is banked, not spent — power held in the limbs as she walks out.
 

@@ -22,7 +22,7 @@ The king's absence begins as governance delegated and ends as catastrophe (1.189
 
 **What happens:** Governance is delegated to the minister; the king removes himself from rule.
 
-**Word-by-word:** ततः पुरे च राष्ट्रे च वनेषूपवनेषु च ("then, over city and kingdom and forests and pleasure-groves") · आदिदेश महीपालस्तमेव सचिवं तदा ("the monarch placed that very minister in charge then").
+**Word-by-word:** ततः (indecl. — then) · पुरे (loc. sg. n. — in the city) · च (indecl. — and) · राष्ट्रे (loc. sg. m./n. — in the realm) · च (indecl. — and) · वनेषु (loc. pl. n. — in forests; printed वनेषूपवनेषु) · उपवनेषु (loc. pl. n. — in groves: उप near + वन forest) · च (indecl. — and) · आदिदेश (perfect 3 sg. of आ + √दिश् — appointed) · महीपालः (nom. sg. m. — earth-protector, king: मही earth + पाल protector; printed महीपालस्तमेव) · तम् (acc. sg. m. of तद् — him) · एव (indecl. — just) · सचिवम् (acc. sg. m. — minister) · तदा (indecl. — then)
 
 > नृपति त्वभ्यनुज्ञाप्य वसिष्ठोऽथापचक्रमे। सोऽथ राजा गिरौ तस्मिन्विजहारामरो यथा ॥ ४२ ॥
 
@@ -30,7 +30,7 @@ The king's absence begins as governance delegated and ends as catastrophe (1.189
 
 **What happens:** Vasiṣṭha departs; the king sports on the mountain "like an immortal" (amaro yathā).
 
-**Word-by-word:** नृपति त्वभ्यनुज्ञाप्य वसिष्ठोऽथापचक्रमे ("having taken leave of the king, Vasiṣṭha then departed") · सोऽथ राजा गिरौ तस्मिन्विजहारामरो यथा ("that king then sported upon that mountain like an immortal").
+**Word-by-word:** नृपतिम् (printed नृपति त्व्, read नृपतिम् — acc. sg. m. of नृपति — the king) · अभ्यनुज्ञाप्य (gerund of अभि + अनु + √ज्ञा — having taken leave of) · वसिष्ठः (nom. sg. m. — Vasiṣṭha; printed वसिष्ठोऽथापचक्रमे) · अथ (indecl. — then) · अपचक्रमे (perfect 3 sg. middle of अप + √क्रम् — departed) · सः (nom. sg. m. of तद् — he; printed सोऽथ) · अथ (indecl. — then) · राजा (nom. sg. m. — king) · गिरौ (loc. sg. m. — on the mountain) · तस्मिन् (loc. sg. m. of तद् — that; printed तस्मिन्विजहारामरो) · विजहार (perfect 3 sg. of वि + √हृ — sported, enjoyed) · अमरः (printed अमरो, nom. sg. m. — immortal, god) · यथा (indecl. — like)
 
 > ततो द्वादशवर्षाणि काननेषु वनेषु च। रेमे तस्मिन्गिरौ राजा तयैव सह भार्यया ॥ ४३ ॥
 
@@ -38,7 +38,7 @@ The king's absence begins as governance delegated and ends as catastrophe (1.189
 
 **What happens:** Twelve years of revelry (reme) on the mountain with his wife.
 
-**Word-by-word:** ततो द्वादशवर्षाणि काननेषु वनेषु च ("thereafter, for twelve years, in woods and groves") · रेमे तस्मिन्गिरौ राजा तयैव सह भार्यया ("the king reveled upon that mountain with his wife alone").
+**Word-by-word:** ततः (printed ततो, indecl. — then) · द्वादशवर्षाणि (acc. pl. n. — twelve years: द्वादश twelve + वर्ष year) · काननेषु (loc. pl. n. — in forests) · वनेषु (loc. pl. n. — in woods) · च (indecl. — and) · रेमे (perfect 3 sg. middle of √रम् — delighted) · तस्मिन् (loc. sg. m. of तद् — on that; printed तस्मिन्गिरौ) · गिरौ (loc. sg. m. — mountain) · राजा (nom. sg. m. — king) · तया (instr. sg. f. of तद् — with her; printed तयैव) · एव (indecl. — indeed) · सह (indecl. — together) · भार्यया (instr. sg. f. — with the wife)
 
 > तस्य राज्ञः पुरे तस्मिन्समा द्वादश सत्तम। न ववर्ष सहत्त्राक्षो राष्ट्रे चैवास्य भारत ॥ ४४ ॥
 
@@ -46,7 +46,7 @@ The king's absence begins as governance delegated and ends as catastrophe (1.189
 
 **What happens:** The cosmic cost: Indra withholds rain for the twelve years of absence.
 
-**Word-by-word:** तस्य राज्ञः पुरे तस्मिन्समा द्वादश सत्तम ("in that king's city, for twelve years, O best of men") · न ववर्ष सहत्त्राक्षो राष्ट्रे चैवास्य भारत ("the thousand-eyed (Indra) did not rain upon his kingdom, O Bhārata").
+**Word-by-word:** तस्य (gen. sg. m. of तद् — of that) · राज्ञः (gen. sg. m. of राजन् — king) · पुरे (loc. sg. n. — in the city) · तस्मिन् (loc. sg. m. of तद् — in that; printed तस्मिन्समा) · समाः (printed समा, nom. pl. f. — years) · द्वादश (indecl. — twelve) · सत्तम (voc. sg. m. — O best one) · न (indecl. — not) · ववर्ष (perfect 3 sg. of √वृष् — rained) · सहस्राक्षः (printed सहत्त्राक्षो, read सहस्राक्षः — nom. sg. m. — thousand-eyed Indra: सहस्र thousand + अक्ष eye) · राष्ट्रे (loc. sg. m./n. — in the realm) · च (indecl. — and) · एव (indecl. — indeed; printed चैवास्य) · अस्य (gen. sg. m. of इदम् — his) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** The "like an immortal" (1.189.42) is answered by the mortal cost — the king's immortality-fantasy is paid for by his subjects' famine. Twelve years of pleasure (43) equals twelve years of drought (44): the epic's arithmetic of royal absence.
 
@@ -62,7 +62,7 @@ The drought compounds into famine, social breakdown, and a city of ghosts (1.189
 
 **What happens:** All subjects, plants and animals, begin to perish in the drought.
 
-**Word-by-word:** ततस्तस्यामनावृष्ट्यां प्रवृत्तायामरिन्दम ("as that drought continued to rage, O subduer of foes") · प्रजाः क्षयमुपाजग्मुः सर्वाः सस्थाणुजङ्गमाः ("all subjects went to destruction — stationary and moving").
+**Word-by-word:** ततः (printed ततस्तस्याम्, indecl. — then) · तस्याम् (loc. sg. f. of तद् — in that) · अनावृष्ट्याम् (loc. sg. f. — in the drought: अन् not + आवृष्टि rain) · प्रवृत्तायाम् (loc. sg. f. pres. part. of प्र + √वृत् — having set in) · अरिन्दम (voc. sg. m. — O subduer of foes: अरि foe + दम subduer) · प्रजाः (nom. pl. f. — subjects, creatures) · क्षयम् (acc. sg. m. — destruction; printed क्षयमुपाजग्मुः) · उपाजग्मुः (perfect 3 pl. of उप + आ + √गम् — came to, underwent) · सर्वाः (nom. pl. f. — all) · सस्थाणुजङ्गमाः (nom. pl. f. — with the stationary and moving: स with + स्थाणु stationary + जङ्गम moving)
 
 > तस्मिंस्तथाविधे काले वर्तमाने सुदारुणे। नावश्यायः पपातो्व्यं ततः सस्यानि नाऽरुहन् ॥ ४६ ॥
 
@@ -70,7 +70,7 @@ The drought compounds into famine, social breakdown, and a city of ghosts (1.189
 
 **What happens:** Not even dew falls; crops fail.
 
-**Word-by-word:** तस्मिंस्तथाविधे काले वर्तमाने सुदारुणे ("while that dreadful time persisted") · नावश्यायः पपातो्व्यं ततः सस्यानि नाऽरुहन् ("not even dew fell upon the earth; then crops did not grow").
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — in that; printed तस्मिंस्तथाविधे) · तथाविधे (loc. sg. m. — such-like: तथा so + विध kind) · काले (loc. sg. m. — time) · वर्तमाने (loc. sg. m. pres. part. middle of √वृत् — passing) · सुदारुणे (loc. sg. m. — very dreadful: सु very + दारुण dreadful) · न (indecl. — not) · अवश्यायः (nom. sg. m. — dew, mist; printed नावश्यायः) · पपात (perfect 3 sg. of √पत् — fell) · उर्व्याम् (printed उ्व्यं, read उर्व्याम् — loc. sg. f. of उर्वी — on the earth) · ततः (indecl. — then) · सस्यानि (nom./acc. pl. n. — crops) · न (indecl. — not; printed नाऽरुहन्) · अरुहन् (imperfect 3 pl. of √रुह् — grew)
 
 > ततो विभ्रान्तमनसो जनाः क्षुद्भयपीडिताः। गृहाणि संपरित्यज्य बभ्रमुः प्रदिशो दिशः ॥ ४७ ॥
 
@@ -78,7 +78,7 @@ The drought compounds into famine, social breakdown, and a city of ghosts (1.189
 
 **What happens:** The people, bewildered and hunger-terrified, abandon homes and wander.
 
-**Word-by-word:** ततो विभ्रान्तमनसो जनाः क्षुद्भयपीडिताः ("then people bewildered in mind, tormented by hunger and fear") · गृहाणि संपरित्यज्य बभ्रमुः प्रदिशो दिशः ("abandoning homes, wandered in every direction and quarter").
+**Word-by-word:** ततः (printed ततो, indecl. — then) · विभ्रान्तमनसः (nom. pl. m. — bewildered in mind: वि + भ्रान्त bewildered + मनस् mind) · जनाः (nom. pl. m. — people) · क्षुद्भयपीडिताः (nom. pl. m. — afflicted by hunger and fear: क्षुत् hunger + भय fear + पीडित afflicted) · गृहाणि (acc. pl. n. — homes) · संपरित्यज्य (gerund of सम् + परि + √त्यज् — having abandoned) · बभ्रमुः (perfect 3 pl. of √भ्रम् — wandered) · प्रदिशः (acc. pl. f. — the directions) · दिशः (acc. pl. f. — quarters)
 
 > ततस्तस्मिन्पुरे राष्ट्रोत्यक्तदारपरिग्रहाः। परस्परममर्यादाः क्षुधार्ता जञ्चिरे जनाः ॥ ४८ ॥
 
@@ -86,7 +86,7 @@ The drought compounds into famine, social breakdown, and a city of ghosts (1.189
 
 **What happens:** Moral collapse: abandoning wives and possessions, the starving kill one another.
 
-**Word-by-word:** ततस्तस्मिन्पुरे राष्ट्रोत्यक्तदारपरिग्रहाः ("then in that city and kingdom, abandoning wives and possessions") · परस्परममर्यादाः क्षुधार्ता जञ्चिरे जनाः ("the starving people, without moral bounds, slew one another").
+**Word-by-word:** ततः (printed ततस्तस्मिन्, indecl. — then) · तस्मिन् (loc. sg. m. of तद् — in that) · पुरे (loc. sg. n. — city) · राष्ट्रोत्सृष्टदारपरिग्रहाः (printed राष्ट्रोत्यक्त..., read राष्ट्रोत्सृष्टदारपरिग्रहाः — whose wives and possessions were abandoned by the realm: राष्ट्र realm + उत्सृष्ट abandoned + दार wife + परिग्रह possession, nom. pl. m.) · परस्परम् (indecl. — mutually) · अमर्यादाः (nom. pl. m. — without bounds, unrestrained: अ + मर्यादा limit) · क्षुधार्ताः (nom. pl. m. — afflicted by hunger: क्षुध् hunger + आर्त afflicted) · जञ्चिरे (printed; uncertain 3 pl. middle — moved about?) · जनाः (nom. pl. m. — people)
 
 > तत्षुधार्तर्निरानन्दैः शवभूतैस्तथा नरैः। अभवत्प्रेतराजस्य पुरुं प्रेतैरिवावृतम् ॥ ४९ ॥
 
@@ -94,7 +94,7 @@ The drought compounds into famine, social breakdown, and a city of ghosts (1.189
 
 **What happens:** The city becomes a preta-rāja city of walking corpses.
 
-**Word-by-word:** तत्षुधार्तर्निरानन्दैः शवभूतैस्तथा नरैः ("with starving, joyless people become like corpses") · अभवत्प्रेतराजस्य पुरुं प्रेतैरिवावृतम् ("that city became like the city of the Lord of the Dead crowded with ghosts").
+**Word-by-word:** तत् (nom./acc. sg. n. of तद् — that; printed तत्षुधार्तर्) · क्षुधार्तैः (printed क्षुधार्तर्, read क्षुधार्तैः — instr. pl. m. — by those afflicted with hunger: क्षुध् hunger + आर्त afflicted) · निरानन्दैः (instr. pl. m. — joyless: निर् without + आनन्द joy) · शवभूतैः (instr. pl. m. — become like corpses: शव corpse + भूत become) · तथा (indecl. — and likewise) · नरैः (instr. pl. m. — by men) · अभवत् (imperfect 3 sg. of √भू — became; printed अभवत्प्रेतराजस्य) · प्रेतराजस्य (gen. sg. m. — of the king of the dead, Yama: प्रेत dead + राज king) · पुरम् (printed पुरुं, read पुरम् — nom./acc. sg. n. — city) · प्रेतैः (instr. pl. m. — with ghosts) · इव (indecl. — as if; printed प्रेतैरिव) · आवृतम् (pp. nom./acc. sg. n. of आ + √वृ — covered, filled)
 
 **Imagery, sound & craft:** The city-of-the-dead simile (preta-rāja's city) is the moral nadir of the block — the king's absence has literally turned his capital into Yama's realm.
 
@@ -108,7 +108,7 @@ Vasiṣṭha rescues the king and the kingdom in the twelfth year (1.189.50–54
 
 **What happens:** Vasiṣṭha, seeing the calamity, hastens to rescue — the sage as savior.
 
-**Word-by-word:** ततस्तत्तादृशं दृष्ट्या स एव भगवानृषिः ("beholding that dire calamity, that very illustrious sage") · अभ्याद्रवत धर्मात्मा वसिष्ठो मुनिसत्तमः ("the righteous Vasiṣṭha, foremost of sages, hastened").
+**Word-by-word:** ततः (indecl. — then; printed ततस्तत्तादृशं) · तत् (nom./acc. sg. n. of तद् — that) · तादृशम् (nom./acc. sg. n. — such-like; printed तादृशं) · दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा — gerund of √दृश् — having seen) · सः (nom. sg. m. of तद् — he) · एव (indecl. — indeed) · भगवान् (nom. sg. m. of भगवत् — blessed) · ऋषिः (nom. sg. m. — sage) · अभ्याद्रवत (imperfect 3 sg. of अभि + आ + √द्रु — ran toward) · धर्मात्मा (nom. sg. m. — righteous-souled: धर्म dharma + आत्मन् self) · वसिष्ठः (nom. sg. m. — Vasiṣṭha) · मुनिसत्तमः (nom. sg. m. — best of sages: मुनि sage + सत्तम best)
 
 > तं च पार्थिवशार्दूलमानयामास तत्पुरम्। तपत्या सहितं राजन्वर्षें द्वादशमे गते। ततः प्रवृष्टस्त्रासीद्यथापूर्वं सुरारिहा ॥ ५१ ॥
 
@@ -116,7 +116,7 @@ Vasiṣṭha rescues the king and the kingdom in the twelfth year (1.189.50–54
 
 **What happens:** Vasiṣṭha brings the king and Tapatī back in the twelfth year; rain returns as before (surārihā = slayer of Asuras, i.e., Indra).
 
-**Word-by-word:** तं च पार्थिवशार्दूलमानयामास तत्पुरम् ("he brought that tiger among kings to that city") · तपत्या सहितं राजन्वर्षें द्वादशमे गते ("together with Tapatī, O king, when the twelfth year had passed") · ततः प्रवृष्टस्त्रासीद्यथापूर्वं सुरारिहा ("thereupon the slayer of Asuras rained as before").
+**Word-by-word:** तम् (acc. sg. m. of तद् — him; printed तं) · च (indecl. — and) · पार्थिवशार्दूलम् (acc. sg. m. — tiger among kings: पार्थिव king + शार्दूल tiger) · आनयामास (periphrastic perfect 3 sg. caus. of आ + √नी — caused to be brought) · तत्पुरम् (acc. sg. n. — to that city: तत् that + पुर city; printed तत्पुरम्) · तपत्या (instr. sg. f. — with Tapatī) · सहितम् (pp. acc. sg. m. of सह् — accompanied) · राजन् (voc. sg. m. of राजन् — O king; printed राजन्वर्षें) · वर्षे (loc. sg. m. — in the year; printed वर्षें) · द्वादशमे (loc. sg. m. — twelfth) · गते (loc. sg. m. pp. of √गम् — having elapsed) · ततः (indecl. — then) · प्रवृष्टः (pp. nom. sg. m. of प्र + √वृष् — rained; printed प्रवृष्टस्त्रासीद्) · त्रासीत् (printed; uncertain aorist 3 sg. — alarmed? read with प्रवृष्टः) · यथापूर्वम् (indecl. — as before: यथा as + पूर्वम् before; printed यथापूर्वं) · सुरारिहा (instr. sg. m. — by the slayer of the enemies of the gods, Indra: सुर god + अरि foe + हन् slayer)
 
 > तस्मिन्नृपतिशार्दूले प्रविष्टे नगरं पुनः। प्रवर्ष सहस्राक्षः सस्यानि जनयन्प्रभुः ॥ ५२ ॥
 
@@ -124,7 +124,7 @@ Vasiṣṭha rescues the king and the kingdom in the twelfth year (1.189.50–54
 
 **What happens:** The moment the king re-enters, Indra rains and crops grow — royal presence restores cosmic order.
 
-**Word-by-word:** तस्मिन्नृपतिशार्दूले प्रविष्टे नगरं पुनः ("when that tiger among kings re-entered the city again") · प्रवर्ष सहस्राक्षः सस्यानि जनयन्प्रभुः ("the thousand-eyed Lord rained, bringing forth crops, the Lord").
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — when he; printed तस्मिन्नृपतिशार्दूले) · नृपतिशार्दूले (loc. sg. m. — tiger among kings: नृपति king + शार्दूल tiger) · प्रविष्टे (loc. sg. m. pp. of प्र + √विश् — having entered) · नगरम् (acc. sg. n. — city; printed नगरं) · पुनः (indecl. — again) · प्रवर्ष (perfect 3 sg. of प्र + √वृष् — rained) · सहस्राक्षः (nom. sg. m. — thousand-eyed Indra: सहस्र thousand + अक्ष eye) · सस्यानि (acc. pl. n. — crops) · जनयन् (caus. pres. part. nom. sg. m. of √जन् — generating) · प्रभुः (nom. sg. m. — lord)
 
 > ततः सराष्ट्र मुमुदे तत्पुरं परया मुदा। तेन पार्थिवमुख्येन भावितं भावितात्मना ॥ ५३ ॥
 
@@ -132,7 +132,7 @@ Vasiṣṭha rescues the king and the kingdom in the twelfth year (1.189.50–54
 
 **What happens:** City and kingdom rejoice; nourished by the self-perfected king.
 
-**Word-by-word:** ततः सराष्ट्र मुमुदे तत्पुरं परया मुदा ("then that city together with the kingdom rejoiced with supreme joy") · तेन पार्थिवमुख्येन भावितं भावितात्मना ("nourished by that foremost of kings, the self-perfected sovereign").
+**Word-by-word:** ततः (indecl. — then) · सराष्ट्रम् (printed सराष्ट्र, read सराष्ट्रम् — nom./acc. sg. n. — together with the realm: स with + राष्ट्र realm) · मुमुदे (perfect 3 sg. middle of √मुद् — rejoiced) · तत्पुरम् (nom./acc. sg. n. — that city: तत् that + पुर city; printed तत्पुरं) · परया (instr. sg. f. — by supreme) · मुदा (instr. sg. f. — joy) · तेन (instr. sg. m. of तद् — by him) · पार्थिवमुख्येन (instr. sg. m. — by the chief of kings: पार्थिव king + मुख्य chief) · भावितम् (pp. nom./acc. sg. n. of √भू/√भाव् — cherished, fostered; printed भावितं) · भावितात्मना (instr. sg. m. — by the high-souled one: भावित cultivated + आत्मन् soul)
 
 > ततो द्वादश वर्षाणि पुनरीजे नराधिपः। तपत्या सहितः पत्या यथा शच्या मरुत्पतिः ॥ ५४ ॥
 
@@ -140,7 +140,7 @@ Vasiṣṭha rescues the king and the kingdom in the twelfth year (1.189.50–54
 
 **What happens:** Twelve years of sacrifices resume, with Tapatī, likened to Indra with Śacī.
 
-**Word-by-word:** ततो द्वादश वर्षाणि पुनरीजे नराधिपः ("thereafter, for twelve years, the lord of men performed sacrifices again") · तपत्या सहितः पत्या यथा शच्या मरुत्पतिः ("together with his wife Tapatī, as the Lord of the Maruts with Śacī").
+**Word-by-word:** ततः (printed ततो, indecl. — then) · द्वादश (indecl. — twelve) · वर्षाणि (acc. pl. n. — years) · पुनः (indecl. — again) · ईजे (perfect 3 sg. middle of √यज् — sacrificed) · नराधिपः (nom. sg. m. — lord of men, king: नर men + अधिप lord) · तपत्या (instr. sg. f. — with Tapatī) · सहितः (pp. nom. sg. m. of सह् — accompanied) · पत्या (instr. sg. f. of पत्नी — with the wife) · यथा (indecl. — as) · शच्या (instr. sg. f. — with Śacī) · मरुत्पतिः (nom. sg. m. — lord of the Maruts, Indra: मरुत् Marut + पति lord)
 
 **Imagery, sound & craft:** The block's symmetry: twelve years of absence/drought (43–44) answered by twelve years of sacrifices (54); the king's return (51–52) is the hinge on which cosmic order turns.
 
@@ -158,7 +158,7 @@ The Gandharva closes with Tapatī's lineage and the adhyāya's colophon (1.189.5
 
 **What happens:** The Gandharva closes: Tapatī of old, daughter of Vivasvat (Sun), on whose account Arjuna is Tāpatya.
 
-**Word-by-word:** एवमासीन्महाभागा तपती नाम पौर्विकी ("such was the greatly illustrious Tapatī of old") · तव वैवस्वती पार्थ तापत्यस्त्वं यया मतः ("your (ancestor's) daughter of Vivasvat, O Pārtha, on whose account you are called Tāpatya").
+**Word-by-word:** एवम् (indecl. — thus; printed एवमासीन्) · आसीत् (printed आसीन्, read आसीत् — imperfect 3 sg. of √अस् — was) · महाभागा (nom. sg. f. — greatly blessed: महा great + भागा fortunate) · तपती (nom. sg. f. — Tapatī) · नाम (indecl. — by name) · पौर्विकी (nom. sg. f. — of the Pūru lineage) · तव (gen. sg. of त्वद् — thy) · वैवस्वती (nom. sg. f. — daughter of Vivasvat) · पार्थ (voc. sg. m. — O Pārtha) · तापत्यः (nom. sg. m. — son of Tapatī) · त्वम् (nom. sg. of त्वद् — thou) · यया (instr. sg. f. of यद् — by whom) · मतः (pp. nom. sg. m. of √मन् — deemed, known)
 
 > तस्यां संजनयामास कुरुं संवरणो नृपः। तपत्यां तपतां श्रष्ठ तापत्यस्त्वं ततोऽर्जुन ॥ ५६ ॥
 
@@ -166,7 +166,7 @@ The Gandharva closes with Tapatī's lineage and the adhyāya's colophon (1.189.5
 
 **What happens:** Saṃvaraṇa begot Kuru upon Tapatī; hence Arjuna is Tāpatya.
 
-**Word-by-word:** तस्यां संजनयामास कुरुं संवरणो नृपः ("upon her Saṃvaraṇa begot Kuru") · तपत्यां तपतां श्रष्ठ तापत्यस्त्वं ततोऽर्जुन ("upon Tapatī, O foremost of ascetics; hence you are Tāpatya, O Arjuna").
+**Word-by-word:** तस्याम् (loc. sg. f. of तद् — in her) · संजनयामास (periphrastic perfect 3 sg. caus. of सम् + √जन् — begot) · कुरुम् (acc. sg. m. — Kuru; printed कुरुं) · संवरणः (nom. sg. m. — Saṃvaraṇa) · नृपः (nom. sg. m. — king) · तपत्याम् (loc. sg. f. — in Tapatī) · तपताम् (gen. pl. m. of तपत् — of ascetics) · श्रष्ठ (printed श्रष्ठ, read श्रेष्ठ — voc. sg. m. — O best) · तापत्यः (nom. sg. m. — descendant of Tapatī) · त्वम् (nom. sg. of त्वद् — thou) · ततः (indecl. — thence) · अर्जुन (voc. sg. m. — O Arjuna)
 
 > [Colophon:] Thus ends the One Hundred and Eighty-Ninth Adhyāya in the Caitrarathaparva [of the Ādiparva of the illustrious Mahābhārata].
 >
@@ -176,7 +176,7 @@ The Gandharva closes with Tapatī's lineage and the adhyāya's colophon (1.189.5
 
 **What happens:** The adhyāya closes with a colophon; the store cell for 1.189.57 carries the colophon text, while the extract marks missing_sk=[57].
 
-**Word-by-word:** (store cell for 1.189.57 verbatim in store189.txt: "॥ श्रीमन्महाभारते आदिपर्व – चैत्ररथपर्व ॥ ॥ १८९तमः अध्यायः – तपतीसंवरणसंवादः ॥" — colophon, no verse body.)
+**Word-by-word:** तस्याम् (loc. sg. f. of तद् — in her) · संजनयामास (periphrastic perfect 3 sg. caus. of सम् + √जन् — begot) · कुरुम् (acc. sg. m. — Kuru; printed कुरुं) · संवरणः (nom. sg. m. — Saṃvaraṇa) · नृपः (nom. sg. m. — king) · तपत्याम् (loc. sg. f. — in Tapatī) · तपताम् (gen. pl. m. of तपत् — of ascetics) · श्रष्ठ (printed श्रष्ठ, read श्रेष्ठ — voc. sg. m. — O best) · तापत्यः (nom. sg. m. — descendant of Tapatī) · त्वम् (nom. sg. of त्वद् — thou) · ततः (indecl. — thence) · अर्जुन (voc. sg. m. — O Arjuna)
 
 **Imagery, sound & craft:** The genealogy (Tapatī → Kuru → Arjuna/Tāpatya) converts a love story into a lineage claim: Arjuna's solar ancestry is the point of the whole adhyāya.
 

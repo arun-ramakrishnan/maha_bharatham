@@ -20,7 +20,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **What happens:** Cutting down the Bhṛgus even in the womb, they roamed over the entire earth. While the Bhṛgus were thus being exterminated, out of terror
 
-**Word-by-word:** आगर्भादवकृन्तन्तश्चेरुः सर्वां वसुन्धराम्। तत उच्छिद्यमानेषु भूगुष्वेवं भयात्तदा
+**Word-by-word:** आगर्भात् (abl. sg. m. — from the womb) · अवकृन्तन्तः (pres. part. nom. pl. m. of अव + √कृत् — cutting down) · चेरुः (perfect 3 pl. of √चर् — ranged) · सर्वाम् (acc. sg. f. — all) · वसुन्धराम् (acc. sg. f. — the earth; printed वसुन्धरां) · ततः (indecl. — then) · उच्छिद्यमानेषु (loc. pl. m. passive pres. part. of उद् + √छिद् — while [they] were being cut off) · भूगुहासु (printed भूगुषु, read भूगुहासु — loc. pl. f. — in the caves of the earth: भू earth + गुहा cave) · एवम् (indecl. — thus) · भयात् (abl. sg. n. — from fear; printed भयात्तदा) · तदा (indecl. — then)
 
 > भूगुपल्यो गिरि दुर्ग हिमवन्तं प्रपेदिरे। तासामन्यतमा गर्भं भयाद्दघ्े महौजसम्
 
@@ -28,7 +28,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **What happens:** the Bhṛgu women fled to the inaccessible Himavat mountain. One among them, out of fear, concealed an embryo of mighty splendour
 
-**Word-by-word:** भूगुपल्यो गिरि दुर्ग हिमवन्तं प्रपेदिरे। तासामन्यतमा गर्भं भयाद्दघ्े महौजसम्
+**Word-by-word:** भूगुहासु (printed भूगुपल्यो, read भूगुहासु — in the earth-caves) · गिरिदुर्गम् (acc. sg. n. — mountain fort: गिरि mountain + दुर्ग fort; printed गिरि दुर्ग) · हिमवन्तम् (acc. sg. m. of हिमवत् — Himavat) · प्रपेदिरे (perfect 3 pl. middle of प्र + √पद् — took refuge in) · तासाम् (gen. pl. f. of तद् — of them) · अन्यतमा (nom. sg. f. — one among them) · गर्भम् (acc. sg. m. — embryo; printed गर्भं) · भयात् (abl. sg. n. — from fear; printed भयाद्दघ्े) · दध्रे (printed दघ्े, read दध्रे — perfect 3 pl. middle of √धा — held, bore) · महौजसम् (acc. sg. m. — of great might: महा great + ओजस् might)
 
 > ऊरुणैकेन वामोरूर्भर्तुः कुलविवृद्धये। । तं गर्भमुपलभ्याशु ब्राह्मण्येका भयार्दिता
 
@@ -36,7 +36,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **What happens:** within one of her thighs, that lovely-thighed lady, for the continuance of her husband’s line. Discovering that embryo, another brahmin woman, overcome with dread,
 
-**Word-by-word:** ऊरुणैकेन वामोरूर्भर्तुः कुलविवृद्धये। । तं गर्भमुपलभ्याशु ब्राह्मण्येका भयार्दिता
+**Word-by-word:** ऊरुणा (instr. sg. m. — with the thigh) · एकेन (instr. sg. m. — one) · वामोरूः (nom./voc. sg. f. — fair-thighed woman: वाम fair + ऊरु thigh) · भर्तुः (gen. sg. m. — of the husband) · कुलविवृद्धये (dat. sg. f. — for the growth of the family: कुल family + विवृद्धि growth) · तम् (acc. sg. m. of तद् — that; printed तं) · गर्भम् (acc. sg. m. — embryo; printed गर्भमुपलभ्याशु) · उपलभ्य (gerund of उप + √लभ् — having obtained) · आशु (indecl. — swiftly) · ब्राह्मणी (nom. sg. f. — Brāhmaṇa woman; printed ब्राह्मण्येका) · एका (nom. sg. f. — one) · भयार्दिता (printed भयार्दिता, nom. sg. f. — afflicted by fear: भय fear + अर्दित afflicted)
 
 > | गत्वा वै कथयामास क्षत्रियाणामुपह्वरे। । ततस्ते क्षत्रिया जग्मुस्तं गर्भं हन्तुमुद्यताः
 
@@ -44,7 +44,7 @@ Group of verses 21–24 of adhyāya 194.
 
 **What happens:** went swiftly and informed the kṣatriyas in their presence. Thereupon those kṣatriyas set out, intent on slaying that unborn child.
 
-**Word-by-word:** | गत्वा वै कथयामास क्षत्रियाणामुपह्वरे। । ततस्ते क्षत्रिया जग्मुस्तं गर्भं हन्तुमुद्यताः
+**Word-by-word:** गत्वा (gerund of √गम् — having gone; printed गत्वा) · वै (indecl. — indeed) · कथयामास (periphrastic perfect 3 sg. of √कथ् — told) · क्षत्रियाणाम् (gen. pl. m. — of the Kṣatriyas) · उपह्वरे (loc. sg. m./n. — in the presence, near) · ततः (indecl. — then) · ते (nom. pl. m. of तद् — those) · क्षत्रियाः (nom. pl. m. — Kṣatriyas) · जग्मुः (perfect 3 pl. of √गम् — went) · तम् (acc. sg. m. of तद् — that; printed तं) · गर्भम् (acc. sg. m. — embryo; printed गर्भं) · हन्तुम् (infinitive of √हन् — to kill) · उद्यताः (pp. nom. pl. m. of उद् + √यम् — intent, prepared)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 
@@ -62,7 +62,7 @@ Group of verses 25–28 of adhyāya 194.
 
 **What happens:** They beheld the brahmin woman blazing with her own splendour; and just then that embryo split open her thigh and emerged.
 
-**Word-by-word:** ददृशुर्नराह्मणीं तेऽथ दीप्यमानां स्वतेजसा। अथ गर्भः स भित्त्वोरं ब्राह्मण्या निर्जगाम ह
+**Word-by-word:** ददृशुः (perfect 3 pl. of √दृश् — saw; printed ददृशुर्नराह्मणीं) · ब्राह्मणीम् (printed नराह्मणीं, read ब्राह्मणीम् — acc. sg. f. — the Brāhmaṇa woman) · ते (nom. pl. m. of तद् — those) · अथ (indecl. — then; printed तेऽथ) · दीप्यमानाम् (passive pres. part. acc. sg. f. of √दीप् — blazing) · स्वतेजसा (instr. sg. n. — with her own fiery energy: स्व own + तेजस् energy) · अथ (indecl. — then) · गर्भः (nom. sg. m. — embryo) · सः (nom. sg. m. of तद् — that) · भित्त्वा (gerund of √भिद् — having split) · ऊरुम् (acc. sg. m. — thigh; printed ऊरं) · ब्राह्मण्याः (gen. sg. f. — of the Brāhmaṇa woman) · निर्जगाम (perfect 3 sg. of निर् + √गम् — came forth) · ह (indecl. — indeed)
 
 > मुष्णन्दृष्टीः क्षत्रियाणां मध्याह् इव भास्करः। ततश्चक्षुर्विहीनास्ते गिरिदुर्गेषु बभ्रमुः
 
@@ -70,7 +70,7 @@ Group of verses 25–28 of adhyāya 194.
 
 **What happens:** Stealing away the eyesight of the kṣatriyas like the midday sun, he emerged; deprived of vision, they wandered helplessly through the mountain passes.
 
-**Word-by-word:** मुष्णन्दृष्टीः क्षत्रियाणां मध्याह् इव भास्करः। ततश्चक्षुर्विहीनास्ते गिरिदुर्गेषु बभ्रमुः
+**Word-by-word:** मुष्णन् (pres. part. nom. sg. m. of √मुष् — stealing) · दृष्टीः (acc. pl. f. — sights, eyes) · क्षत्रियाणाम् (gen. pl. m. — of the Kṣatriyas) · मध्ये (printed मध्याह्, read मध्ये — indecl. — in the midst) · इव (indecl. — like) · भास्करः (nom. sg. m. — the sun) · ततः (indecl. — then) · चक्षुर्विहीनाः (nom. pl. m. — deprived of sight: चक्षुस् sight + विहीन deprived) · ते (nom. pl. m. of तद् — they) · गिरिदुर्गेषु (loc. pl. n. — in mountain forts: गिरि mountain + दुर्ग fort) · बभ्रमुः (perfect 3 pl. of √भ्रम् — wandered)
 
 > ततस्ते मोघसङ्कल्पा भयार्ताः क्षत्रियाः पुनः। ब्राह्मणीं शरणं जम्मुर्ष्ट्र्थं तामनिन्दिताम्
 
@@ -78,7 +78,7 @@ Group of verses 25–28 of adhyāya 194.
 
 **What happens:** Their purpose foiled and struck with terror, those kṣatriyas then sought refuge with that blameless brahmin woman for the restoration of their sight.
 
-**Word-by-word:** ततस्ते मोघसङ्कल्पा भयार्ताः क्षत्रियाः पुनः। ब्राह्मणीं शरणं जम्मुर्ष्ट्र्थं तामनिन्दिताम्
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. of तद् — those) · मोघसङ्कल्पाः (nom. pl. m. — of foiled purpose: मोघ vain + सङ्कल्प resolve) · भयार्ताः (nom. pl. m. — afflicted by fear: भय fear + आर्त afflicted) · क्षत्रियाः (nom. pl. m. — Kṣatriyas) · पुनः (indecl. — again) · ब्राह्मणीम् (acc. sg. f. — the Brāhmaṇa woman; printed ब्राह्मणीं) · शरणम् (acc. sg. n. — refuge; printed शरणं) · जग्मुः (printed जम्मुर्, read जग्मुः — perfect 3 pl. of √गम् — went) · अर्थम् (printed ष्ट्र्थं, read अर्थम् — acc. sg. m. — for the sake) · ताम् (acc. sg. f. of तद् — to her) · अनिन्दिताम् (acc. sg. f. — blameless)
 
 > ऊचुश्चैनां महाभागां क्षत्रियास्ते विचेतसः। ज्योतिःप्रहीणा दुःखार्ताः शान्तार्चिष इवाग्रयः
 
@@ -86,7 +86,7 @@ Group of verses 25–28 of adhyāya 194.
 
 **What happens:** Bewildered, stripped of light, and racked with anguish, those kṣatriyas—like fires whose flames have died— spoke to that illustrious lady:
 
-**Word-by-word:** ऊचुश्चैनां महाभागां क्षत्रियास्ते विचेतसः। ज्योतिःप्रहीणा दुःखार्ताः शान्तार्चिष इवाग्रयः
+**Word-by-word:** ऊचुः (perfect 3 pl. of √वच् — said; printed ऊचुश्चैनां) · च (indecl. — and) · एनाम् (acc. sg. f. of एतद् — to her) · महाभागाम् (acc. sg. f. — greatly blessed: महा great + भागा fortunate) · क्षत्रियाः (nom. pl. m. — Kṣatriyas) · ते (nom. pl. m. of तद् — those) · विचेतसः (nom. pl. m. — bewildered: वि + चेतस् mind) · ज्योतिःप्रहीणाः (printed ज्योतिःप्रहीणा, nom. pl. m. — deprived of light: ज्योतिस् light + प्रहीण deprived) · दुःखार्ताः (nom. pl. m. — afflicted with sorrow: दुःख sorrow + आर्त afflicted) · शान्तार्चिषः (nom. pl. m. — whose flames are quenched: शान्त quenched + अर्चिस् flame) · इव (indecl. — like) · अग्नयः (printed अग्रयः, read अग्नयः — nom. pl. m. — fires)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 
@@ -104,7 +104,7 @@ Group of verses 29–30 of adhyāya 194.
 
 **What happens:** ‘By your gracious favour, O revered lady, may the kṣatriya order depart in wholeness; desisting from sinful deeds, let us all go forth together.
 
-**Word-by-word:** भगवत्याः प्रसादेन गच्छेत्षत्रमनामयम्। उपारम्य च गच्छेम सहिताः पापकर्मणः
+**Word-by-word:** भगवत्याः (gen. sg. f. of भगवती — of the Blessed Lady) · प्रसादेन (instr. sg. m. — by the grace) · गच्छेत् (opt. 3 sg. of √गम् — may go) · क्षत्रम् (printed षत्रम्, read क्षत्रम् — nom./acc. sg. n. — Kṣatriya order) · अनामयम् (nom./acc. sg. n. — free from disease, safety: अन् not + आमय illness) · उपारम्य (gerund of उप + आ + √रम् — having desisted) · च (indecl. — and) · गच्छेम (opt. 1 pl. of √गम् — may we go) · सहिताः (pp. nom. pl. m. of सह् — together) · पापकर्मणः (nom. pl. m. — evildoers: पाप evil + कर्मन् deed)
 
 > सपुत्रा त्वं प्रसादं नः कर्तुमरहसि शोभने। पुनर्दृष्टिप्रदानेन राज्ञः संत्रातुमर्हसि
 
@@ -112,7 +112,7 @@ Group of verses 29–30 of adhyāya 194.
 
 **What happens:** Together with your son, O fair one, deign to show us grace; by restoring our sight, deign to rescue these kings!’
 
-**Word-by-word:** सपुत्रा त्वं प्रसादं नः कर्तुमरहसि शोभने। पुनर्दृष्टिप्रदानेन राज्ञः संत्रातुमर्हसि
+**Word-by-word:** सपुत्रा (nom. sg. f. — with son: स with + पुत्र son) · त्वम् (nom. sg. of त्वद् — thou) · प्रसादम् (acc. sg. m. — grace; printed प्रसादं) · नः (gen. pl. of अस्मद् — to us) · कर्तुम् (infinitive of √कृ — to do) · अर्हसि (printed अरहसि, read अर्हसि — pres. 2 sg. of √अर्ह् — thou oughtest) · शोभने (voc. sg. f. — O lovely one) · पुनः (indecl. — again) · दृष्टिप्रदानेन (instr. sg. n. — by the gift of sight: दृष्टि sight + प्रदान giving) · राज्ञः (gen. sg. m. of राजन् — of the king) · संत्रातुम् (infinitive of सम् + √त्रै — to save) · अर्हसि (pres. 2 sg. of √अर्ह् — thou oughtest)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 

@@ -20,7 +20,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Iṣumat became Nagnajit; the Asura Ekacakra is introduced.
 
-**Word-by-word:** *nagnajit nāma rājā āsīt* (there was a king named Nagnajit) · *bhau vi* — print artifact (*bhuvi*) · *vikhyāta-vikramaḥ* (of celebrated valor) · *ekacakra iti khyātaḥ* (renowned as Ekacakra) · *āsīd yas tu mahāsuraḥ* (who was the great Asura).
+**Word-by-word:** नग्नजित् (nom. sg. m. — Nagnajit; printed नग्नजिन्) · नाम (indecl. — named) · राजा (nom. sg. m. — king) · आसीत् (imperf. 3 sg. of √as — was) · भुवि (loc. sg. f. — on earth; printed भवि) · विख्यातविक्रमः (nom. sg. m. — of renowned valor: विख्यात + विक्रम) · एकचक्रः (nom. sg. m. — Ekacakra) · इति (indecl. — thus) · ख्यातः (nom. sg. m. — famed) · आसीत् (imperf. 3 sg. — was) · यः (nom. sg. m. — who) · तु (indecl. — but) · महासुरः (nom. sg. m. — great Asura)
 
 **Imagery, sound & craft:** The formula hums on: king named, valor noted, next demon queued.
 
@@ -34,7 +34,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Ekacakra became Prativindhya; Virūpākṣa is introduced.
 
-**Word-by-word:** *prativi^dhya iti khyātaḥ* (renowned as Prativindhya — cell drops न्ध, artifact kept) · *babhūva prathitaḥ kṣitau* (became famed on earth) · *virūpākṣas tu daiteyaḥ* (the Daitya Virūpākṣa) · *citra-yodhī mahāsuraḥ* (the wondrous-combatant great Asura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Of wondrous combat" — a fighter's epithet before any fight.
 
@@ -48,7 +48,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Virūpākṣa became Citradharman; the Dānava Hara is introduced.
 
-**Word-by-word:** *citradharmeti vikhyātaḥ* (renowned as Citradharman) · *kṣitau āsīt saḥ pārthivaḥ* (was that earthly king) · *haras tv ari-haro vīraḥ* (the hero Hara, foe-destroyer) · *āsīd yo dānavottamaḥ* (who was the foremost of Dānavas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Hara is a name of Śiva — a demon wearing a god's title.
 
@@ -62,7 +62,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Hara became Subāhu; the radiant Ahara is introduced.
 
-**Word-by-word:** *subāhur iti vikhyātaḥ* (renowned as Subāhu) · *śrīmān āsīt saḥ pārthivaḥ* (was that illustrious king) · *aharas tu mahātejāḥ* (the greatly radiant Ahara) · *śatru-pakṣa-kṣayam-karaḥ* (destroyer of enemy hosts).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Hara/Ahara — a demon pair one syllable apart, a poet's pun.
 
@@ -76,7 +76,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Ahara became Bāhlika; the moon-faced Nicandra is introduced.
 
-**Word-by-word:** *bāhvikoh* — print for बाह्लिकः — *nāma rājā saḥ* (the king named Bāhlika) · *babhūva prathitaḥ kṣitau* (became famed on earth) · *nicandraḥ candra-vaktras tu* (Nicandra, moon-faced) · *yaḥ āsīd asura-uttamaḥ* (who was the foremost of Asuras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Bāhlika — the aged king who will fight at Kurukṣetra beside his sons.
 
@@ -90,7 +90,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Nicandra became Muñjakeśa; Nikumbha is introduced.
 
-**Word-by-word:** *muñjakeśa iti khyātaḥ* (renowned as Muñjakeśa — "munja-grassed hair") · *śrīmān āsīt saḥ pārthivaḥ* (was that illustrious king) · *nikumbhas tv ajitaḥ saṃkhye* (unconquered Nikumbha in battle) · *mahāmatir ajāyata* (the great-minded was born).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Nikumbha — a Rāvaṇa-kin name — "born in battle" is his whole biography.
 
@@ -104,7 +104,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Nikumbha became Devādhipa ("lord of gods" as a mortal title); Śarabha is introduced.
 
-**Word-by-word:** *bhūmau bhūmi-pati-śreṣṭhaḥ* (on earth, best of land-lords) · *devādhipa iti smṛtaḥ* (remembered as Devādhipa) · *śarabho nāma yas teṣām* (named Śarabha among them) · *daiteyānāṃ mahāsuraḥ* (the great Asura of the Daityas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A mortal king holding a god's title — the roll's irony peaks quietly.
 
@@ -120,7 +120,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Śarabha became the royal sage Paurava; Kupaṭa is introduced.
 
-**Word-by-word:** *pauravo nāma rājarṣiḥ* (the royal sage named Paurava) · *saḥ babhūva narottamaḥ* (became the best of men) · *kupaṭas tu mahāvīryaḥ* (the greatly valiant Kupaṭa) · *śrīmān rājan mahāsuraḥ* (the illustrious great Asura, O king).
+**Word-by-word:** पौरवः (nom. sg. m. — Paurava) · नाम (indecl. — named) · राजर्षिः (nom. sg. m. — royal sage) · सः (nom. sg. m. — he) · बभूव (perf. 3 sg. of √bhū — became) · नरोत्तमः (nom. sg. m. — best of men) · कुपटः (nom. sg. m. — Kupaṭa) · तु (indecl. — but) · महावीर्यः (nom. sg. m. — of great valor) · श्रीमान् (nom. sg. m. — glorious) · राजन् (voc. sg. m. — O king) · महासुरः (nom. sg. m. — great Asura)
 
 **Imagery, sound & craft:** The _†_ is the spread's footnote dagger, kept verbatim.
 
@@ -134,7 +134,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Kupaṭa became Supārśva; Kapaṭa is introduced as a future royal sage.
 
-**Word-by-word:** *supārśva iti vikhyātaḥ* (renowned as Supārśva — "fair-flanked") · *kṣitau jajñe mahīpatiḥ* (was born on earth as a lord of land) · *kapaṭas tu rājan* (and Kapaṭa, O king) · *nājarṣiḥ* — print for नरार्षिः/राजर्षिः — *kṣitau jajñe mahāsuraḥ* (was born on earth, great Asura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Kupaṭa/Kapaṭa — near-twin names one verse apart (kupaṭa "badly masked", kapaṭa "deceit").
 
@@ -148,7 +148,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Kapaṭa became Pārvateya, golden-mountain-like; a second Śalabha is introduced.
 
-**Word-by-word:** *pārvateya iti khyātaḥ* (renowned as Pārvateya — "of the mountain") · *kāñcanācala-sannibhaḥ* (like a mountain of gold) · *dvitīyaḥ śalabhas teṣām* (their second Śalabha) · *asurāṇāṃ babhūva ha* (became among the Asuras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A king as a golden mountain — the only simile in twenty verses of names.
 
@@ -162,7 +162,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** The second Śalabha became the Bāhlīka king Prahlāda; the Asura Candra is introduced.
 
-**Word-by-word:** *prahlādo nāma bāhlīkaḥ* — cell prints *प्रह्मादो* (artifact) — *saḥ babhūva narādhipaḥ* (became a lord of men) · *candras tu diti-ja-śreṣṭhaḥ* (Candra, foremost of Diti's sons) · *loke tārādhipa-upamaḥ* (in the world like the lord of stars).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A Bāhlīka king named Prahlāda — the devotee's name on a demon-descended king.
 
@@ -176,7 +176,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Candra became Candravarman, lord of the Kāmbojas; Arka is introduced.
 
-**Word-by-word:** *candravarmeti vikhyātaḥ* (renowned as Candravarman — "moon-armored") · *kāmbojānāṃ narādhipaḥ* (lord of the Kāmbojas) · *arka iti abhivikhyātaḥ* (widely famed as Arka — "the sun") · *yas tu dānava-puṅgavaḥ* (the bull among Dānavas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Moon becomes Moon-armored; the next demon is named Sun — the sky in the roll.
 
@@ -190,7 +190,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Arka became the royal sage Ṛṣika; Mṛtapā is introduced.
 
-**Word-by-word:** *ṛṣiko nāma rājarṣir* (the royal sage named Ṛṣika) *vabhūva nṛpa-sattamaḥ* (became the best of kings) · *mṛtapā iti vikhyātaḥ* (renowned as Mṛtapā — "drinker of the dead") · *yaḥ āsīd asura-uttamaḥ* (who was the foremost of Asuras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Dead-drinker" is the darkest name in the roll so far.
 
@@ -204,7 +204,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Mṛtapā became Paścimānūpaka, the western border-king; Gaviṣṭha is introduced.
 
-**Word-by-word:** *paścimānūpakam vinddhi* (know him as the western border-king) · *taṃ nṛpaṃ nṛpa-sattama* (that king, O best of kings) · *gaviṣṭhas tu mahātejāḥ* (the greatly radiant Gaviṣṭha) · *yaḥ prakhyāto mahāsuraḥ* (who was the celebrated great Asura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Anūpa = border-waters; the map of the roll stretches west.
 
@@ -220,7 +220,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Gaviṣṭha became Drumasena; Mayūra is introduced.
 
-**Word-by-word:** *drumasena iti khyātaḥ* (renowned as Drumasena — "tree-army") · *pṛthivyāṃ saḥ abhavat nṛpaḥ* (became a king on earth) · *mayūra iti vikhyātaḥ* (renowned as Mayūra — "peacock") · *śrīmān anyas tu mahāsuraḥ* (the other, the illustrious great Asura).
+**Word-by-word:** द्रुमसेनः (nom. sg. m. — Drumasena) · इति (indecl. — thus) · ख्यातः (nom. sg. m. — famed) · पृथिव्याम् (loc. sg. f. — on earth) · सः (nom. sg. m. — he) · अभवत् (imperf. 3 sg. of √bhū — became; printed अभवन्) · नृपः (nom. sg. m. — king; printed नूपः) · मयूरः (nom. sg. m. — Mayūra) · इति (indecl. — thus) · विख्यातः (nom. sg. m. — famed) · श्रीमान् (nom. sg. m. — glorious) · यः (nom. sg. m. — who) · तु (indecl. — but) · महासुरः (nom. sg. m. — great Asura)
 
 **Imagery, sound & craft:** From dead-drinker to tree-army to peacock — the names turn green.
 
@@ -234,7 +234,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Mayūra became Viśva ("all"); his younger brother Suparṇa is introduced.
 
-**Word-by-word:** *saḥ viśva iti vikhyātaḥ* (he renowned as Viśva) · *babhūva pṛthivīpatiḥ* (became lord of the earth) · *suparṇa iti vikhyātas* (renowned as Suparṇa — "fair-winged") · *tasmād avara-jas tu yaḥ* (who was born after him).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "All" as a name — the roll's widest claim; Suparṇa is Garuḍa's own title.
 
@@ -248,7 +248,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Suparṇa became Kālakīrti ("famed in death-time"); Candrahantṛ is introduced.
 
-**Word-by-word:** *kālakīrtir iti khyātaḥ* (renowned as Kālakīrti) · *pṛthivyāṃ saḥ abhavat nṛpaḥ* (became a king on earth) · *candra-hanteti yas teṣām* (the one called Moon-slayer among them) · *kīrtitaḥ pravaraḥ asuraḥ* (proclaimed the foremost Asura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The Moon-slayer follows the moon-named line — a grudge in the ordering.
 
@@ -262,7 +262,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Candrahantṛ became the royal sage Śunaka; the Moon-destroyer is introduced.
 
-**Word-by-word:** *śunako nāma rājarṣiḥ* (the royal sage named Śunaka) · *saḥ babhūva narādhipaḥ* (became a lord of men) · *vināśanas tu candrasya* (the destroyer of the moon) · *yaḥ ākhyāto mahāsuraḥ* (who was called the great Asura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Śunaka ("little dog") — the humblest royal-sage name in the roll.
 
@@ -276,7 +276,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Jānaki became a famed king among men; Dīrghajihva the exalted Daitya is introduced.
 
-**Word-by-word:** *jānakir nāma vikhyātaḥ* (renowned by the name Jānaki) · *saḥ abhavat manuṣādhipaḥ* (became a lord of men) · *dīrgha-jihvas tu kauravya* (long-tongued, O Kuru scion) · *yaḥ ukto dānavarṣabhaḥ* (who was called the bull of Dānavas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A king named Jānaki — Sītā's patronymic on a demon-descended man.
 
@@ -290,7 +290,7 @@ The litany of descents rolls on without pause. Iṣumat became the valorous Nagn
 
 **What happens:** Dīrghajihva became the king of Kāśi; Siṃhikā's planet-demon (Rāhu, the eclipse) became Krātha.
 
-**Word-by-word:** *kāśirājaḥ saḥ vikyātaḥ* (celebrated as the king of Kāśi) · *pṛthivyāṃ pṛthivīpate* (on earth, O lord of earth) · *graham tu suṣuve yaṃ tu* (the planet she bore — whom) · *siṃhikā arka-indu-mardanam* (Siṃhikā [bore], crusher of sun and moon) · *saḥ krātha iti vikyātaḥ* (he, renowned as Krātha) · *babhūva manuṣādhipaḥ* (became a lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The eclipse itself enters the king-list — the only celestial body-birth in the range.
 

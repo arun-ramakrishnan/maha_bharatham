@@ -19,7 +19,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** The narrator foretells the earth burning with the Pāṇḍavas' glory — six suns, one for each of the five brothers and their shared fortune — and immediately places Yudhiṣṭhira at the pivot of a decision.
 
-**Word-by-word:** *ṣaḍ* (six) · *lūr?* — the cell's print garble of *ṣaḍlūryeva*? (read *ṣaḍlūr iva*, "as if six suns") · *pāṇḍavaiḥ satya-vikramaiḥ* (by the Pāṇḍavas of true valor) · *dharma-rājaḥ yudhiṣṭhiraḥ* (the dharma-king Yudhiṣṭhira).
+**Word-by-word:** षड्लुर् (printed; corrupt — six?) · एव (indecl. — indeed) · अभवत् (imperf. 3 sg. of √bhū — became) · पृथ्वी (nom. sg. f. — earth) · पाण्डवैः (instr. pl. m. — by the Pāṇḍavas) · सत्यविक्रमैः (instr. pl. m. — of true valor: सत्य + विक्रम) · ततः (indecl. — then) · निमित्ते (loc. sg. n. — on an occasion) · कस्मिंश्चित् (loc. sg. n. — some; printed कस्मिश्चिद्) · धर्मराजः (nom. sg. m. — Dharmarāja) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira)
 
 **Imagery, sound & craft:** The portent is apocalyptic and courtly at once — *ṣaḍlūr iva* gives a sky of six suns before any action; the verse's long compounds make the omen the sentence's engine, not its decoration.
 
@@ -33,7 +33,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Yudhiṣṭhira sends Arjuna to the forest — an exile of love, before any curse or dice.
 
-**Word-by-word:** *vanam prasthāpayāmāsa* (he dispatched to the forest) · *savyasācinam* (the left-handed archer) · *prāṇebhyo 'pi priyataraṃ* (dearer than life's breaths).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The leading `1 ` and `१ ` are print verse-numerals fused into the store cell — kept verbatim. *Savyasācin* gives Arjuna his technical epithet, the mark of his archery.
 
@@ -49,7 +49,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Arjuna lives a year and a month in the wild — the epitome's exact span, a vow kept with precision.
 
-**Word-by-word:** *puruṣa-vyāghraṃ* (tiger among men) · *sthira-ātmānaṃ* (steadfast-souled) · *saṃvatsaraṃ pūrṇam māsaṃ caikaṃ* (a full year and one month).
+**Word-by-word:** अर्जुनम् (acc. sg. m. — Arjuna) · पुरुषव्याघ्रम् (acc. sg. m. — tiger among men: पुरुष + व्याघ्र; printed पुरुषव्याप्रं) · स्थिरात्मानम् (acc. sg. m. — steadfast-souled: स्थिर + आत्मन्) · गुणैः (instr. pl. m. — with virtues) · युतम् (acc. sg. m. — endowed) · सः (nom. sg. m. — he) · वै (indecl. — indeed) · संवत्सरम् (acc. sg. m. — a year) · पूर्णम् (acc. sg. m. — full) · मासम् (acc. sg. m. — month) · च (indecl. — and) · एकम् (acc. sg. m. — one) · वने (loc. sg. n. — in the forest) · वसन् (nom. sg. m. pres. ptc. of √vas — dwelling)
 
 **Imagery, sound & craft:** The forest-dwelling is measured like a religious observance — *pūrṇam* (full) marks the completion, not the hardship.
 
@@ -63,7 +63,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Pilgrimage to sacred fords yields the nāga maiden; then the Pāṇḍya princess; he lives with both.
 
-**Word-by-word:** *tīrtha-yātrāṃ kṛtavān* (he made a sacred-ford tour) · *nāga-kanyām avāpa* (he won the serpent maiden) · *pāṇḍyasya tanayām* (the Pāṇḍya's daughter).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The two brides arrive in one breath — the verse's parallel clauses make acquisition sound inevitable, almost agricultural.
 
@@ -79,7 +79,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Arjuna visits Kṛṣṇa in Dvāravatī and wins a lotus-eyed wife.
 
-**Word-by-word:** *agacchad dhṛṣīkeśam* (he went to Hṛṣīkeśa) · *dvāravatyām* (in Dvāravatī) · *rājīva-locanām* (lotus-eyed).
+**Word-by-word:** ततः (indecl. — then) · अगच्छत् (imperf. 3 sg. of √gam — went; printed अगच्छ्द्) · हृषीकेशम् (acc. sg. m. — Hṛṣīkeśa; printed द्धषीकेशं) · द्वारवत्याम् (loc. sg. f. — at Dvārakā) · कदाचन (indecl. — once) · लब्धवान् (nom. sg. m. — obtained) · तत्र (indecl. — there) · बीभत्सुः (nom. sg. m. — Bībhatsu) · भार्याम् (acc. sg. f. — wife) · राजीवलोचनाम् (acc. sg. f. — lotus-eyed: राजीव + लोचना)
 
 **Imagery, sound & craft:** *Rājīva-locanā* — the lotus-eyed epithet — returns the verse to the classical idiom of beauty; Kṛṣṇa's city is the stage for romance.
 
@@ -93,7 +93,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Subhadrā — Vāsudeva's younger sister, of auspicious speech — marries Arjuna, compared to Śacī with Indra and Śrī with Kṛṣṇa.
 
-**Word-by-word:** *anujām vāsudevasya* (the younger sister of Vāsudeva) · *subhadrām bhadra-bhāṣiṇīm* (Subhadrā of auspicious speech) · *śacī iva mahendreṇa* (like Śacī with great Indra) · *śrīḥ kṛṣṇena iva* (like Śrī with Kṛṣṇa).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The double simile — Śacī/Indra, Śrī/Kṛṣṇa — lifts a marriage into cosmic pairing; the goddess of fortune is named outright.
 
@@ -107,7 +107,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** After the marriage, Arjuna gratifies Agni in the Khāṇḍava forest — the fire that will consume the forest, the serpent, and curse the dynasty.
 
-**Word-by-word:** *yuyujе prītyā* (was joined with love) · *kauunteyaḥ* (son of Kuntī) · *khāṇḍave havyavāhanam* (in Khāṇḍava, the oblation-bearer).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Havyavāhana* ("bearing oblations") dignifies the flame; the verse pivots from bridal love to sacrificial fire in one clause.
 
@@ -123,7 +123,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Nothing is too heavy for Arjuna with Kṛṣṇa as ally.
 
-**Word-by-word:** *bībhatsuḥ vāsudevena sahitaḥ* (Bībhatsu with Vāsudeva) · *nāti-bhāro hi pārthasya* (for no burden is too great for Pārtha) · *keśavena saha* (with Keśava).
+**Word-by-word:** बीभत्सुः (nom. sg. m. — Bībhatsu) · वासुदेवेन (instr. sg. m. — with Vāsudeva) · सहितः (nom. sg. m. — accompanied) · नृपसत्तम (voc. sg. m. — O best of kings) · न (indecl. — not) · अतिभारः (nom. sg. m. — too great a burden: अति + भार) · हि (indecl. — for) · पार्थस्य (gen. sg. m. — for Pārtha) · केशवेन (instr. sg. m. — with Keśava) · सह (indecl. — together) · अभवत् (imperf. 3 sg. of √bhū — was)
 
 **Imagery, sound & craft:** The paired names — Pārtha/Keśava — rhyme the alliance; the verse's weight falls on *saha* (together).
 
@@ -137,7 +137,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** As Viṣṇu's resolve aids his slayings, so Agni gives Arjuna the supreme bow Gāṇḍīva.
 
-**Word-by-word:** *vyavasāya-sahāyasya viṣṇoḥ* (of Viṣṇu whose ally is resolve) · *pārthāya agnir dadau* (Agni gave to Pārtha) · *gāṇḍīvam dhanuḥ uttamam* (Gāṇḍīva, the supreme bow).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The simile makes resolve a deity's ally; the bow's name — Gāṇḍīva — is the first of the great weapons named in the epitome.
 
@@ -151,7 +151,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Agni adds quivers of inexhaustible arrows and the monkey-emblem chariot; Arjuna spares Maya the asura.
 
-**Word-by-word:** *iṣudhī ca akṣayair bāṇaiḥ* (quivers with inexhaustible arrows) · *rathaṃ ca kapi-lakṣaṇam* (and the chariot marked with the monkey) · *mokṣayāmāsa m ayam* (he released Maya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kapi-lakṣaṇa* — the monkey-sign — quietly plants the Hanumān emblem on the chariot that will carry the war.
 
@@ -167,7 +167,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Maya builds the jewel-filled hall; Duryodhana sees it and is seized by greed.
 
-**Word-by-word:** *sabhāṃ divyāṃ* (a divine hall) · *sarva-ratna-samācitām* (filled with all gems) · *duryodhanaḥ mandaḥ lobhaṃ cakre* (dull Duryodhana made greed).
+**Word-by-word:** सः (nom. sg. m. — he) · चकार (perf. 3 sg. of √kṛ — made) · सभाम् (acc. sg. f. — hall) · दिव्याम् (acc. sg. f. — divine) · सर्वरत्नसमाचिताम् (acc. sg. f. — studded with all jewels: सर्व + रत्न + समाचित; printed सर्वरन्न) · तस्याम् (loc. sg. f. — in it) · दुर्योधनः (nom. sg. m. — Duryodhana) · मन्दः (nom. sg. m. — foolish) · लोभम् (acc. sg. m. — greed) · चक्रे (perf. 3 sg. of √kṛ — conceived) · सुदुर्मतिः (nom. sg. m. — very evil-minded: सु + दुर् + मति)
 
 **Imagery, sound & craft:** The verse's pivot is *tasyām* — "upon seeing it" — the hall as the mirror that reveals the man.
 
@@ -181,7 +181,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Through Subala's son (Śakuni) Duryodhana cheats Yudhiṣṭhira at dice and banishes the Pāṇḍavas for twelve years.
 
-**Word-by-word:** *akṣaiḥ vañcayitvā* (having cheated with dice) · *saubalena* (by Subala's son) · *sapta-varṣāṇi pañca ca* (seven years and five).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The count — seven plus five — is the epitome's arithmetic of exile; *vañcayitvā* (cheating) is the moral verdict in one participle.
 
@@ -195,7 +195,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** The thirteenth year is passed incognito; in the fourteenth the brothers demand their wealth back.
 
-**Word-by-word:** *ajñātam ekam rāṣṭre* (one [year] unrecognized in a realm) · *trayodaśam* (thirteenth) · *caturdaśe varṣe yācamānāḥ svakaṃ vasu* (in the fourteenth year, requesting their own wealth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse is all calendrical precision — the epitome's genius for making law feel like fate.
 
@@ -209,7 +209,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** The wealth is refused; war breaks out; the kṣatriya host is uprooted and Duryodhana slain.
 
-**Word-by-word:** *nālabhanta* (they did not obtain) · *mahārāja* (O great king — again the direct address) · *yuddham avartata* (war turned/arose) · *kṣatram utsādya* (having uprooted the warrior-class).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Utsādya* — uprooting — makes the war a harvest of ruin; the address *mahārāja* pulls the listener into the telling.
 
@@ -225,7 +225,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** The Pāṇḍavas regain a devastated kingdom and perform many sacrifices, including the aśvamedha.
 
-**Word-by-word:** *rājyaṃ vihata-bhūyiṣṭham* (a kingdom mostly ruined) · *pratyapadyanta* (they obtained back) · *aśvamedhādikān bahūn* (the Horse Sacrifice and many others).
+**Word-by-word:** राज्यम् (acc. sg. n. — kingdom) · विहतभूयिष्ठम् (acc. sg. n. — mostly laid waste: विहत + भूयिष्ठ) · प्रत्यपद्यन्त (imperf. 3 pl. of prati-√pad — received) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · इष्टाः (acc. pl. m. — desired; printed इष्टा) · क्रतून् (acc. pl. m. — sacrifices; printed क्रतुंश्) · च (indecl. — and) · विविधान् (acc. pl. m. — various) · अश्वमेधादिकान् (acc. pl. m. — beginning with the Aśvamedha: अश्वमेध + आदि) · बहून् (acc. pl. m. — many)
 
 **Imagery, sound & craft:** *Vihata-bhūyiṣṭham* — "mostly laid waste" — refuses triumphalism; victory is a partial ruin.
 
@@ -239,7 +239,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Dhṛtarāṣṭra reaches heaven, Vidura dissolves into the five elements, and the kings' funerary rites are performed.
 
-**Word-by-word:** *dhṛtarāṣṭre gate svargam* (Dhṛtarāṣṭra gone to heaven) · *vidure pañcatāṃ gate* (Vidura gone to the five-ness) · *kriyāṃ svargyāṃ* (heaven-leading rites).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pañcatā* — the "five-ness" — is the philosophical dissolution; the verse pairs the two elders' endings in parallel clauses.
 
@@ -253,7 +253,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** Vārṣṇeya returns to his supreme abode; the Pāṇḍavas guard Kṛṣṇa's wives, undertake the Great Journey (mahāprasthāna), and reach heaven.
 
-**Word-by-word:** *svam dhāma yāte vārṣṇeye* (Vārṣṇeya having gone to his own abode) · *kṛṣṇa-dārān pālakṣya* (having guarded Kṛṣṇa's wives) · *mahā-prasthānikaṃ kṛtvā* (having made the Great Journey).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mahāprasthānika* — the Great Journey — is the final pilgrimage; the verse's triple movement (abode, guardianship, journey) compresses an entire ending.
 
@@ -267,7 +267,7 @@ The epitome's final movement is a compressed future: the six-sun omen announces 
 
 **What happens:** The narrator closes: thus happened that ancient history — dissension, ruin of kingdom, and victory.
 
-**Word-by-word:** *evam etat purāvṛttaṃ* (thus this occurred of old) · *akliṣṭa-karmaṇām* (of untiring deeds) · *bhedaḥ rājya-vināśaś ca jayaś ca* (dissension, ruin of kingdom, and victory).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Akliṣṭa-karmaṇām* — "untiring-deeded" — is the epitaph: the men are defined by tirelessness, not triumph. The closing *jaya* (victory) is the last word.
 

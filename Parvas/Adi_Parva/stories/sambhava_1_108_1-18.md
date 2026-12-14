@@ -19,7 +19,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** The store cell is the adhyāya heading itself — Śantanu–Satyavatī marriage, Citrāṅgada's death, Vicitravīrya's consecration; the chapter synopsis lists those five movements in order.
 
-**Word-by-word:** *śāntanu-satyavatī-vivāhaḥ ca* (and the Śantanu–Satyavatī marriage) · *citrāṅgada-vadhaḥ* (Citrāṅgada's slaying) · *vicitravīrya-abhiṣekaḥ ca* (and Vicitravīrya's consecration)
+**Word-by-word:** शान्तनुसत्यवतीविवाहः (nom. sg. m. — the marriage of Śantanu and Satyavatī: शान्तनु + सत्यवती + विवाह marriage) · चित्राङ्गदवधः (nom. sg. m. — the slaying of Citrāṅgada: चित्राङ्गद + वध slaying) · विचित्रवीर्याभिषेकः (nom. sg. m. — the consecration of Vicitravīrya: विचित्रवीर्य + अभिषेक consecration) · च (indecl. — and)
 
 **Imagery, sound & craft:** Three compounds in one breath — the whole adhyāya as a table of contents spoken aloud.
 
@@ -35,7 +35,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** Vaiśampāyana said: knowing her the Cedi king's daughter, raised by the fisherman-chief, he had the marriage celebrated with scripture-seen rite.
 
-**Word-by-word:** *cedi-rāja-sutāṃ jñātvā* (knowing [her as] the daughter of the Cedi king) · *dāśa-rājena vardhitām* (raised by the fisherman-chief) · *vivāhaṃ kārayām āsa* (he caused the marriage to be performed) · *śāstra-dṛṣṭena karmaṇā* (with rite enjoined by scripture)
+**Word-by-word:** चेदिराजसुताम् (acc. sg. f. — the daughter of the Cedi king: चेदिराज Cedi king + सुता daughter) · ज्ञात्वा (gerund of √jñā — having known) · दाशराजेन (instr. sg. m. — by the fisherman king) · वर्धिताम् (acc. sg. f. — raised) · विवाहम् (acc. sg. m. — marriage) · कारयामास (perf. 3 sg. of caus. √kṛ — caused to be made) · शास्त्रदृष्टेन (instr. sg. n. — seen in the scriptures; printed शास्तरदृष्टेन) · कर्मणा (instr. sg. n. — by the rite)
 
 **Imagery, sound & craft:** *jñātvā* — only after *knowing* her lineage does the king act: the wedding begins as verification, not desire.
 
@@ -51,7 +51,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** Then, the wedding being completed, King Śantanu installed that beauty-endowed maiden in his own house.
 
-**Word-by-word:** *tataḥ vivāhe nirvṛtte* (then, the wedding completed) · *saḥ rājā śāntanuḥ* (that king Śantanu) · *tāṃ kanyāṃ rūpa-saṃpannām* (that maiden endowed with beauty) · *sva-gṛhe saṃnyaveśayat* (installed in his own household)
+**Word-by-word:** ततः (indecl. — then) · विवाहे (loc. sg. m. — when the marriage) · निर्वृत्ते (loc. sg. m. — completed) · सः (nom. sg. m. — he) · राजा (nom. sg. m. — king) · शान्तनुः (nom. sg. m. — Śantanu) · नृपः (nom. sg. m. — king; printed नूपः) · ताम् (acc. sg. f. — that) · कन्याम् (acc. sg. f. — maiden) · रूपसंपन्नाम् (acc. sg. f. — endowed with beauty: रूप beauty + संपन्न endowed) · स्वगृहे (loc. sg. n. — in his own house) · संन्यवेशयत् (imperf. 3 sg. of caus. sam-ni-√viś — settled)
 
 **Imagery, sound & craft:** *saṃnyaveśayat* — "settled her in": the installed bride is placed like a sovereign establishing a seat.
 
@@ -69,7 +69,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** Thereupon Śantanu's wise heroic son Citrāṅgada by name, valiant lord among men, was born to Satyavatī.
 
-**Word-by-word:** *tataḥ śāntanavaḥ dhīmān satyavatyām ajāyata* (thereupon Śantanu's wise [son] was born to Satyavatī) · *vīraḥ citrāṅgadaḥ nāma* (heroic, Citrāṅgada by name) · *vīryavān puruṣa-īśvaraḥ* (valiant, lord among men)
+**Word-by-word:** ततः (indecl. — then) · शान्तनवः (nom. sg. m. — son of Śantanu) · धीमान् (nom. sg. m. — wise) · सत्यवत्याम् (loc. sg. f. — in Satyavatī) · अजायत (imperf. 3 sg. pass. of √jan — was born) · वीरः (nom. sg. m. — heroic) · चित्राङ्गदः (nom. sg. m. — Citrāṅgada) · नाम (indecl. — by name) · वीर्यवान् (nom. sg. m. — mighty) · पुरुषेश्वरः (nom. sg. m. — lord of men: पुरुष man + ईश्वर lord)
 
 **Imagery, sound & craft:** The son arrives pre-lauded — * vīra*, *vīryavān*, *puruṣeśvara* stacked like titles on a newborn.
 
@@ -85,7 +85,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** And thereafter the valiant lord begot on Satyavatī another mighty-bowed son, King Vicitravīrya.
 
-**Word-by-word:** *atha aparaṃ mahā-iṣvāsaṃ* (and thereafter another mighty bowman) · *satyavatyāṃ sutaṃ prabhuḥ* (the lord [begot] a son upon Satyavatī) · *janayām āsa vīryavān* (the valiant one begot) · *vicitravīryaṃ rājānam* (King Vicitravīrya)
+**Word-by-word:** अथ (indecl. — then) · अपरम् (acc. sg. m. — another) · महेष्वासम् (acc. sg. m. — great bowman: महा great + इष्वास bowman) · सत्यवत्याम् (loc. sg. f. — in Satyavatī) · सुतम् (acc. sg. m. — son) · प्रभुः (nom. sg. m. — lord) · विचित्रवीर्यम् (acc. sg. m. — Vicitravīrya) · राजानम् (acc. sg. m. — king) · जनयामास (perf. 3 sg. of caus. √jan — begot) · वीर्यवान् (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** *aparam* — "another": the second son is introduced as a coda, though the whole succession will turn on him.
 
@@ -101,7 +101,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** But before that bull among men had attained youth, wise King Śantanu yielded to the law of time.
 
-**Word-by-word:** *aprāpta-vati tasmin tu yauvanaṃ puruṣa-ṛṣabhe* (but before that bull among men had attained youth) · *saḥ rājā śāntanuḥ dhīmān* (that wise king Śantanu) · *kāla-dharmam upeyivān* (yielded to the law of time)
+**Word-by-word:** अप्राप्तवति (loc. sg. m. pres. ptc. of pra-āp — not having reached) · तस्मिन् (loc. sg. m. — in him) · तु (indecl. — but) · यौवनम् (acc. sg. n. — youth) · पुरुषर्षभे (loc. sg. m. — bull among men) · सः (nom. sg. m. — that) · राजा (nom. sg. m. — king) · शान्तनुः (nom. sg. m. — Śantanu) · धीमान् (nom. sg. m. — wise) · कालधर्मम् (acc. sg. m. — the law of time, death: काल time + धर्म law) · उपेयिवान् (nom. sg. m. perf. ptc. of upa-√i — had reached)
 
 **Imagery, sound & craft:** *kāla-dharmam upeyivān* — "went to time's law": death phrased as a guest's dutiful visit, almost courteous.
 
@@ -119,7 +119,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** Śantanu gone to heaven, Bhīṣma, abiding in Satyavatī's counsel, established Citrāṅgada, subduer of foes, in the kingdom.
 
-**Word-by-word:** *svargate śāntanau* (Śantanu gone to heaven) · *bhīṣmaḥ* (Bhīṣma) · *citrāṅgadam arindamam* (Citrāṅgada, subduer of foes) · *sthāpayām āsa vai rājye* (established indeed in the kingdom) · *satyavatyāḥ mate sthitaḥ* (abiding by Satyavatī's counsel)
+**Word-by-word:** स्वर्गते (loc. sg. m. — gone to heaven) · शान्तनौ (loc. sg. m. — when Śantanu) · भीष्मः (nom. sg. m. — Bhīṣma) · चित्राङ्गदम् (acc. sg. m. — Citrāṅgada) · अरिन्दमम् (acc. sg. m. — foe-subduing) · स्थापयामास (perf. 3 sg. of caus. √sthā — placed) · वै (indecl. — indeed) · राज्ये (loc. sg. n. — in the kingdom) · सत्यवत्या (gen. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
 
 **Imagery, sound & craft:** *satyavatyāḥ mate sthitaḥ* closes at third position — the sentence bows to the mother before it seats the son.
 
@@ -135,7 +135,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** But that Citrāṅgada, out of prowess, humbled all the kings; he deemed no man his equal.
 
-**Word-by-word:** *saḥ tu citrāṅgadaḥ śauryāt sarvān cikṣepa pārthivān* (but that Citrāṅgada out of valor humbled all the kings) · *manuṣyaṃ na hi mene saḥ* (he did not deem any man) · *kaṃcit sadṛśam ātmanaḥ* (any [man] equal to himself)
+**Word-by-word:** सः (nom. sg. m. — he) · तु (indecl. — but) · चित्राङ्गदः (nom. sg. m. — Citrāṅgada) · शौर्यात् (abl. sg. n. — from valour) · सर्वान् (acc. pl. m. — all) · चिक्षेप (perf. 3 sg. of √kṣip — threw, surpassed) · पार्थिवान् (acc. pl. m. — kings) · मनुष्यम् (acc. sg. m. — man) · न (indecl. — not) · हि (indecl. — indeed) · मेने (perf. 3 sg. of √man — considered) · सः (nom. sg. m. — he) · कंचित् (acc. sg. m. — anyone) · सदृशम् (acc. sg. m. — equal) · आत्मनः (gen. sg. m. — to himself)
 
 **Imagery, sound & craft:** *na mene…sadṛśam ātmanaḥ* — the sentence performs the contempt it reports: no word for any other man at all.
 
@@ -151,7 +151,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** As he thus defied gods, men, and asuras, the mighty Gandharva king of equal name then came against him.
 
-**Word-by-word:** *taṃ kṣipantaṃ surān ca eva manuṣyān asurān tathā* (as he defied gods, men, and asuras) · *gandharva-rājaḥ balavān* (the mighty Gandharva king) · *tulya-nāmā abhyayāt tadā* (of equal name came then)
+**Word-by-word:** तम् (acc. sg. m. — him) · क्षिपन्तम् (acc. sg. m. pres. ptc. of √kṣip — deriding) · सुरान् (acc. pl. m. — gods) · च (indecl. — and) · एव (indecl. — indeed) · मनुष्यान् (acc. pl. m. — men) · असुरान् (acc. pl. m. — asuras) · तथा (indecl. — likewise) · गन्धर्वराजः (nom. sg. m. — king of the gandharvas) · बलवान् (nom. sg. m. — mighty) · तुल्यनामा (nom. sg. m. — of equal name: तुल्य equal + नामन् name) · अभ्ययात् (imperf. 3 sg. of abhi-√yā — approached) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** *tulya-nāmā* — "equal-named": hubris summons its mirror; every world he scorned sends one challenger.
 
@@ -169,7 +169,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** "You indeed share [my] name — give battle, O prince; or take another name if you will not give battle!"
 
-**Word-by-word:** *tvaṃ vai sadṛśa-nāmā asi* ([you] indeed share [my] name) · *yuddhaṃ dehi nṛpa-ātmaja* (give battle, O prince) · *nāma vā anyatra gṛhṇīṣva* (or take another name) · *yadi yuddhaṃ na dāsyasi* (if you will not give battle)
+**Word-by-word:** त्वम् (nom. sg. — you) · वै (indecl. — indeed) · सदृशनाम (nom. sg. m. — of like name; printed सद्दशनामासि) · असि (pres. 2 sg. of √as — you are) · युद्धम् (acc. sg. n. — battle) · देहि (imper. 2 sg. of √dā — give) · नृपात्मज (voc. sg. m. — O prince: नृप king + आत्मज son) · नाम (acc. sg. n. — name) · वा (indecl. — or) · अन्यत् (acc. sg. n. — another) · गृह्लीष्व (imper. 2 sg. of √grah — take; printed गृह्लीष्व) · यदि (indecl. — if) · युद्धम् (acc. sg. n. — battle) · न (indecl. — not) · दास्यसि (fut. 2 sg. of √dā — you will give)
 
 **Imagery, sound & craft:** *yuddhaṃ dehi…nāma anyatra gṛhṇīṣva* — fight me or rename yourself: identity itself put to the choice.
 
@@ -185,7 +185,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** "I desire battle with you; in your presence, on account of name, have I come — having addressed you, let not your name or mine go in vain."
 
-**Word-by-word:** *tvayā ahaṃ yuddham icchāmi* (with you I desire battle) · *tvat-sakāśaṃ tu nāmataḥ āgataḥ asmi* (I have come into your presence on account of name) · *vṛthā ābhāṣya* (having addressed [you] in vain) · *na gacchet nāma te mama* (let not your name or mine go [in vain])
+**Word-by-word:** त्वया (instr. sg. — with you) · अहम् (nom. sg. — I) · युद्धम् (acc. sg. n. — battle) · इच्छामि (pres. 1 sg. of √iṣ — I wish) · त्वत्सकाशम् (acc. sg. n. — to your presence: त्वद् you + सकाश near) · तु (indecl. — but) · नामतः (abl. sg. n. — by name) · आगतः (nom. sg. m. — come) · अस्मि (pres. 1 sg. of √as — I am) · वृथा (indecl. — in vain) · आभाष्य (gerund of ā-√bhāṣ — having addressed) · न (indecl. — not) · गच्छेत् (opt. 3 sg. of √gam — should go) · नाम (nom. sg. n. — name) · ते (gen. sg. — your) · मम (gen. sg. — my)
 
 **Imagery, sound & craft:** *nāma…nāma te mama* twice in two lines — the doubled name tolls like a bell that must be answered.
 
@@ -201,7 +201,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** Having spoken thus, both roaring went to the Hiraṇvatī's bank; thereupon a mighty battle of theirs took place in Kurukṣetra.
 
-**Word-by-word:** *iti uktvā garjamānau tau* (having spoken thus, both roaring) · *hiraṇvatyāḥ taṭaṃ gatau* (went to the Hiraṇvatī's bank) · *tena asya su-mahat yuddhaṃ kurukṣetre babhūva ha* (thereupon their mighty battle took place in Kurukṣetra)
+**Word-by-word:** इति (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · गर्जमानौ (nom. dual m. pres. ptc. of √garj — roaring) · तौ (nom. dual m. — the two) · हिरण्वत्याः (gen. sg. f. — of the Hiraṇvatī) · तटम् (acc. sg. n. — bank) · गतौ (nom. dual m. — gone) · तेन (instr. sg. m. — by him) · अस्य (gen. sg. m. — his) · सुमहत् (nom. sg. n. — very great) · युद्धम् (nom. sg. n. — battle) · कुरुक्षेत्रे (loc. sg. n. — at Kurukṣetra) · बभूव (perf. 3 sg. of √bhū — was) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** *garjamānau* — dual roaring: two voices, one name, thundering in unison before they clash.
 
@@ -219,7 +219,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** There, of those two mighty ones, Gandharva and chief of the Kurus, on the Hiraṇvatī's bank the battle lasted three years.
 
-**Word-by-word:** *tayoḥ balavatoḥ tatra* (of those two mighty ones there) · *gandharva-kuru-mukhyayoḥ* (of the Gandharva and [the] chief of the Kurus) · *nadyāḥ tīre hiraṇvatyāḥ* (on the river Hiraṇvatī's bank) · *samāḥ tisraḥ abhavat raṇaḥ* (the battle became three years)
+**Word-by-word:** तयोः (gen. dual m. — of the two) · बलवतोः (gen. dual m. — mighty) · तत्र (indecl. — there) · गन्धर्वकुरुमुख्ययोः (gen. dual m. — of the gandharva and Kuru chiefs: गन्धर्व + कुरु + मुख्य chief) · नद्याः (gen. sg. f. — of the river) · तीरे (loc. sg. n. — on the bank) · हिरण्वत्याः (gen. sg. f. — of the Hiraṇvatī) · समाः (nom. pl. f. — years) · तिस्रः (num. — three) · अभवत् (imperf. 3 sg. of √bhū — was) · रणः (nom. sg. m. — battle)
 
 **Imagery, sound & craft:** *samās tisraḥ* — three whole years for one syllable of a name: time itself is the duel's price.
 
@@ -235,7 +235,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** In that tumultuous melee, thick with weapon-showers, the Gandharva superior in illusion slew the heroic best of the Kurus.
 
-**Word-by-word:** *tasmin vimarde tumule* (in that tumultuous melee) · *śastra-varṣa-samākule* (thick with weapon-showers) · *māyā-adhikaḥ avadhīt dhīram* (superior in illusion slew the heroic one) · *gandharvaḥ kuru-sattamam* (the Gandharva, [the] best of the Kurus)
+**Word-by-word:** तस्मिन् (loc. sg. m. — in that) · विमर्दे (loc. sg. m. — clash) · तुमुले (loc. sg. m. — tumultuous) · शस्त्रवर्षसमाकुले (loc. sg. m. — filled with a rain of weapons: शस्त्र weapon + वर्ष rain + समाकुल filled; printed शख्खवर्ष) · मायाधिकः (nom. sg. m. — superior in māyā: माया illusion + अधिक superior) · अवधीत् (imperf. 3 sg. of √han — killed) · धीरम् (acc. sg. m. — brave) · गन्धर्वः (nom. sg. m. — gandharva) · कुरुसत्तमम् (acc. sg. m. — best of the Kurus)
 
 **Imagery, sound & craft:** *māyā-adhikaḥ* — decided not by strength (both *balavat*) but by illusion: the tie broken by artifice.
 
@@ -251,7 +251,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** But having slain that best of men, Citrāṅgada foe-subduer, and having made an end, the Gandharva then ascended to heaven.
 
-**Word-by-word:** *saḥ hatvā tu nara-śreṣṭhaṃ* (but having slain that best of men) · *citrāṅgadam arindamam* (Citrāṅgada, subduer of foes) · *antāya kṛtvā* (having made an end) · *gandharvaḥ divam ācakrame tataḥ* (the Gandharva then ascended to heaven)
+**Word-by-word:** सः (nom. sg. m. — he) · हत्वा (gerund of √han — having killed) · तु (indecl. — and) · नरश्रेष्ठम् (acc. sg. m. — best of men; printed नरसश्रेष्ठं) · चित्राङ्गदम् (acc. sg. m. — Citrāṅgada) · अरिन्दमम् (acc. sg. m. — foe-subduing) · अन्ताय (dat. sg. m. — to death) · कृत्वा (gerund of √kṛ — having made) · गन्धर्वः (nom. sg. m. — gandharva) · दिवम् (acc. sg. n. — heaven) · आचक्रमे (perf. 3 sg. of ā-√kram — ascended) · ततः (indecl. — then)
 
 **Imagery, sound & craft:** *divam ācakrame* — the victor simply leaves: heaven reclaims its own as soon as the name is settled.
 
@@ -269,7 +269,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** That tiger among men of great splendour being slain, Bhīṣma son of Śantanu the king had the funeral rites performed.
 
-**Word-by-word:** *tasmin puruṣa-śārdūle nihate bhūri-tejasi* (that tiger among men of great splendour being slain) · *bhīṣmaḥ śāntanavaḥ rājā* (Bhīṣma, son of Śantanu, the king) · *preta-kāryāṇi akārayat* (had the funeral rites performed)
+**Word-by-word:** तस्मिन् (loc. sg. m. — in that) · पुरुषशार्दूले (loc. sg. m. — tiger among men) · निहते (loc. sg. m. — slain) · भूरितेजसि (loc. sg. m. — of abundant splendour: भूरि abundant + तेजस् splendour) · भीष्मः (nom. sg. m. — Bhīṣma) · शान्तनवः (nom. sg. m. — son of Śantanu) · राजा (nom. sg. m. — king) · प्रेतकार्याणि (acc. pl. n. — funeral rites: प्रेत dead + कार्य rite) · अकारयत् (imperf. 3 sg. of caus. √kṛ — caused to be done)
 
 **Imagery, sound & craft:** *preta-kāryāṇi* — "the dead one's duties": ritual in the causative, the regent arranging what grief cannot.
 
@@ -285,7 +285,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** And immediately thereafter the mighty-armed one consecrated Vicitravīrya, then a boy not yet come to youth, to the Kuru kingdom.
 
-**Word-by-word:** *vicitravīryaṃ ca tadā bālam aprāpta-yauvanam* (and Vicitravīrya, then a boy not yet come to youth) · *kuru-rājye mahā-bāhuḥ abhyaṣiñcat anantaram* (immediately thereafter the mighty-armed one consecrated [him] to the Kuru kingdom)
+**Word-by-word:** विचित्रवीर्यम् (acc. sg. m. — Vicitravīrya) · च (indecl. — and) · तदा (indecl. — then) · बालम् (acc. sg. m. — boy) · अप्राप्तयौवनम् (acc. sg. m. — not yet reached youth) · कुरुराज्ये (loc. sg. n. — in the Kuru kingdom) · महाबाहुः (nom. sg. m. — mighty-armed) · अभ्यषिञ्चत् (imperf. 3 sg. of abhi-√ṣic — consecrated) · अनन्तरम् (indecl. — afterwards)
 
 **Imagery, sound & craft:** *anantaram* — "immediately after": consecration follows funeral as the next breath; the throne is never allowed to cool.
 
@@ -301,7 +301,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** That Vicitravīrya then, abiding by Bhīṣma's word, ruled, O great king, the father-and-grandfather realm.
 
-**Word-by-word:** *vicitravīryaḥ saḥ tadā bhīṣmasya vacane sthitaḥ* (that Vicitravīrya then abiding by Bhīṣma's word) · *anvaśāsat mahā-rāja* (ruled, O great king) · *pitṛ-paitāmahaṃ padam* (the realm of father and grandfathers)
+**Word-by-word:** विचित्रवीर्यः (nom. sg. m. — Vicitravīrya) · सः (nom. sg. m. — he) · तदा (indecl. — then) · भीष्मस्य (gen. sg. m. — Bhīṣma's) · वचने (loc. sg. n. — word) · स्थितः (nom. sg. m. — standing) · अन्वशासत् (imperf. 3 sg. of anu-√śās — governed) · महाराज (voc. sg. m. — O great king) · पितृपैतामहम् (acc. sg. n. — inherited from fathers and grandfathers: पितृ father + पैतामह paternal) · पदम् (acc. sg. n. — position)
 
 **Imagery, sound & craft:** *pitṛ-paitāmaham padam* — the realm named by its ancestors: the boy-king's first possession is other men's places.
 

@@ -22,7 +22,7 @@ Viśvāmitra's shame and his verdict (1.191.61–63).
 
 **What happens:** Addressed by Vasiṣṭha, Viśvāmitra, overwhelmed with shame and his army routed, utters not a word.
 
-**Word-by-word:** विश्वामित्रस्तथा चोक्तो वसिष्ठेन नराधिपः ("Viśvāmitra, thus addressed by Vasiṣṭha, the king") · नोवाच किंचिद्भीडाढ्यो विद्रावितमहाबलः ("uttered not a word, overwhelmed with shame, his mighty army routed").
+**Word-by-word:** विश्वामित्रः (nom. sg. m. — Viśvāmitra; printed विश्वामित्रस्तथा) · तथा (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · नराधिपः (nom. sg. m. — lord of men, king) · न (indecl. — not) · उवाच (perfect 3 sg. of √वच् — said) · किञ्चित् (printed किंचित्, acc. sg. n. — anything) · भीडाढ्यः (printed; read भीताढ्यः — very frightened) · विद्रावितमहाबलः (nom. sg. m. — whose great force was routed: विद्रावित routed + महाबल great force)
 
 > विश्वामित्रः क्षत्रभावान्नि्िण्णो वाक्यमब्रवीत्। धिग्बलं क्षत्रियबलं ब्रह्मतेजोबलं बलम् ॥ ६२ ॥
 
@@ -30,7 +30,7 @@ Viśvāmitra's shame and his verdict (1.191.61–63).
 
 **What happens:** Disgusted with Kṣatriya-hood, Viśvāmitra: fie upon Kṣatriya strength; Brahma-splendor strength is true strength.
 
-**Word-by-word:** विश्वामित्रः क्षत्रभावान्नि्िण्णो वाक्यमब्रवीत् ("Viśvāmitra, disgusted with Kṣatriya-hood, spoke words") · धिग्बलं क्षत्रियबलं ब्रह्मतेजोबलं बलम् ("fie upon Kṣatriya strength; Brahma-splendor strength is strength").
+**Word-by-word:** विश्वामित्रः (nom. sg. m. — Viśvāmitra) · क्षत्रभावात् (abl. sg. m. — from the Kṣatriya state: क्षत्र Kṣatriya + भाव state; printed क्षत्रभावान्) · निर्विण्णः (printed नि्िण्णो, read निर्विण्णः — pp. nom. sg. m. of निर् + √विद् — weary, despondent) · वाक्यम् (printed वाक्यमब्रवीत्, acc. sg. n. — speech) · अब्रवीत् (imperfect 3 sg. of √ब्रू — said) · धिक् (indecl. — fie upon!) · बलम् (nom./acc. sg. n. — strength; printed बलं) · क्षत्रियबलम् (nom./acc. sg. n. — Kṣatriya strength: क्षत्रिय Kṣatriya + बल strength; printed क्षत्रियबलं) · ब्रह्मतेजोबलम् (nom./acc. sg. n. — the power of Brahman’s fiery energy: ब्रह्मन् Brahman + तेजस् energy + बल strength) · बलम् (nom./acc. sg. n. — strength)
 
 **Note:** The store cell for 1.191.62 carries only the second half of the verse's Devanāgarī; the English gloss includes the opening clause ("Beholding that great wonder born of Brahma-splendor..."). Quoted verbatim per store-authoritative rule.
 
@@ -40,7 +40,7 @@ Viśvāmitra's shame and his verdict (1.191.61–63).
 
 **What happens:** Having weighed strength and weakness, austerity alone is supreme strength.
 
-**Word-by-word:** बलाबले विनिश्चित्य तप एव परं बलम् ("having weighed strength and weakness, austerity alone is the supreme strength").
+**Word-by-word:** बलाबले (loc./acc. dual n. — strength and weakness) · विनिश्चित्य (gerund of वि + निस् + √चि — having determined) · तपः (nom./acc. sg. n. — austerity) · एव (indecl. — alone) · परम् (nom./acc. sg. n. — supreme) · बलम् (nom./acc. sg. n. — strength)
 
 ## 1.191.64–67 — Renunciation; Attainment of Brahminhood [Caitrarathaparva]
 
@@ -52,7 +52,7 @@ Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
 
 **What happens:** Renouncing his prosperous kingdom and blazing royal majesty—
 
-**Word-by-word:** स राज्यं स्फीतमुत्सृज्य तां च दीप्तां नृपश्रियम् ("he, renouncing his prosperous kingdom and that blazing royal majesty").
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · राज्यम् (acc. sg. n. — kingdom; printed राज्यं) · स्फीतम् (pp. acc. sg. n. of √स्फाय् — prosperous) · उत्सृज्य (gerund of उत् + √सृज् — having abandoned) · ताम् (acc. sg. f. of तद् — that; printed तां) · च (indecl. — and) · दीप्ताम् (pp. acc. sg. f. of √दीप् — blazing) · नृपश्रियम् (acc. sg. f. — royal splendor: नृप king + श्री splendor)
 
 > भोगांश्च पृष्ठतः कृत्वा तपस्येव मनो दधे। स गत्वा तपसा सिद्धिं लोकान्विष्टभ्य तेजसा ॥ ६५ ॥
 
@@ -60,7 +60,7 @@ Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
 
 **What happens:** Casting worldly enjoyments behind, he fixes his mind on austerity; attaining perfection through austerity, pervading the worlds with his radiance.
 
-**Word-by-word:** भोगांश्च पृष्ठतः कृत्वा तपस्येव मनो दधे ("casting enjoyments behind, he fixed his mind on austerity") · स गत्वा तपसा सिद्धिं लोकान्विष्टभ्य तेजसा ("attaining perfection through austerity, pervading the worlds with his radiance").
+**Word-by-word:** भोगान् (acc. pl. m. — enjoyments; printed भोगांश्च) · च (indecl. — and) · पृष्ठतः (indecl. — behind) · कृत्वा (gerund of √कृ — having made) · तपसि (loc. sg. n. — in austerity) · एव (indecl. — indeed) · मनः (acc. sg. n. of मनस् — mind) · दधे (perfect 3 sg. middle of √धा — fixed) · सः (nom. sg. m. of तद् — he) · गत्वा (gerund of √गम् — having gone) · तपसा (instr. sg. n. — by austerity) · सिद्धिम् (acc. sg. f. — perfection) · लोकान् (acc. pl. m. — worlds; printed लोकान्विष्टभ्य) · विष्टभ्य (gerund of वि + √स्तम्भ् — having pervaded) · तेजसा (instr. sg. n. — by fiery energy)
 
 > तताप सर्वान्दीप्तौजा ब्राह्मणत्वमवाप्तवान्। अपिबद्च ततः सोममिन्द्रेण सह कौशिकः ॥ ६६ ॥
 
@@ -68,7 +68,7 @@ Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
 
 **What happens:** Blazing with energy, he heated all the worlds, attained Brahminhood, and Kauśika drank Soma with Indra.
 
-**Word-by-word:** तताप सर्वान्दीप्तौजा ब्राह्मणत्वमवाप्तवान् ("he heated all the worlds, blazing with energy, and attained Brahminhood") · अपिबद्च ततः सोममिन्द्रेण सह कौशिकः ("then Kauśika drank Soma together with Indra").
+**Word-by-word:** तताप (perfect 3 sg. of √तप् — heated, tormented) · सर्वान् (acc. pl. m. — all; printed सर्वान्दीप्तौजा) · दीप्तौजाः (nom. sg. m. — of blazing might: दीप्त blazing + ओजस् might) · ब्राह्मणत्वम् (acc. sg. n. — Brāhmaṇa-hood; printed ब्राह्मणत्वम्) · अवाप्तवान् (perfect active participle nom. sg. m. of अव + √आप् — obtained) · अपिबत् (printed अपिबद्च, imperfect 3 sg. of √पा — drank) · च (indecl. — and) · ततः (indecl. — then) · सोमम् (acc. sg. m. — Soma) · इन्द्रेण (instr. sg. m. — with Indra) · सह (indecl. — together; printed सह) · कौशिकः (nom. sg. m. — Kauśika, descendant of Kuśika)
 
 **KM page-boundary contamination:** The store cell for 1.191.66 in store191.txt carries a _†_ marker appending 1.191.67's text. The two verses are quoted separately below; the contamination is disclosed, not corrected.
 
@@ -78,7 +78,7 @@ Viśvāmitra renounces and attains Brahminhood (1.191.64–67).
 
 **What happens:** Thus that royal sage of such prowess became a Brahmin-sage.
 
-**Word-by-word:** एवंवीर्यस्तु राजर्षिर्विप्रषिः संबभूव ह ("thus, of such prowess, the royal sage became a Brahmin-sage").
+**Word-by-word:** एवंवीर्यः (nom. sg. m. — of such valor: एवम् thus + वीर्य valor) · तु (indecl. — indeed) · राजर्षिः (nom. sg. m. — royal sage: राजन् king + ऋषि sage) · विप्रर्षिः (printed विप्रषिः, read विप्रर्षिः — nom. sg. m. — brahmin sage: विप्र brahmin + ऋषि sage) · संबभूव (perfect 3 sg. of सम् + √भू — became) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The block's arc is a conversion narrative: shame (61) → verdict (62–63) → renunciation (64–65) → transformation (66–67). The king who called Brahmins weak (1.191.23) becomes one, and drinks Soma with Indra — the ultimate Brahminical privilege.
 

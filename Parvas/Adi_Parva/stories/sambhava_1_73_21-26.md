@@ -20,7 +20,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **What happens:** "Harsh-spoken, most dreadful, Vṛṣaparvan's daughter's [speech] churns my heart as a fire-desirer [churns] the kindling-stick."
 
-**Word-by-word:** *vāg-duruktaṃ mahā-ghoraṃ duhitur vuṣaparvaṇaḥ* (harsh-speech, most dreadful, of Vṛṣaparvan's daughter — cell prints *वुषपर्वणः*) · *mama maśnāti hṛdayam agni-kāma ivāraṇim* (my heart churns, as a fire-wanter [churns] the araṇi-stick).
+**Word-by-word:** वाक् (nom. sg. f. — speech) · दुरुक्तम् (nom. sg. n. — harsh speech: दुर् + उक्त) · महाघोरम् (nom. sg. n. — most dreadful: महा + घोर) · दुहितुः (gen. sg. f. — of the daughter) · वृषपर्वणः (gen. sg. m. — of Vṛṣaparvan; printed वुषपर्वणः) · मम (gen. sg. — my) · हृदयम् (acc. sg. n. — heart) · मश्नाति (printed; read माम् अश्नाति — consumes me) · अग्निकामः (nom. sg. m. — desiring fuel: अग्नि + काम) · इव (indecl. — like) · अरणिम् (acc. sg. — fire-stick)
 
 **Imagery, sound & craft:** The insult as friction-fire: her words are struck against Devayānī's heart like drill-wood.
 
@@ -34,7 +34,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **What happens:** "Not than this harder-to-endure do I deem [anything] even in the three worlds — that one diminished in fortune waits upon a rival's blazing splendour."
 
-**Word-by-word:** *na hy ato duṣkara-taraṃ manye lokeṣv api triṣu* (not than this harder-to-bear do I think, even in the three worlds) · *yaḥ sapatna-śriyaṃ dīptāṃ hīna-śrīḥ paryupāsate* (who a rival's blazing fortune waits upon, fortune-diminished).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Duṣkaratara* — harder than hard — superlative of endurance-test.
 
@@ -48,7 +48,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **What happens:** "Death [is] preferable for him — thus the knowers know; humiliation one obtains gradually from base-company."
 
-**Word-by-word:** *maraṇaṃ śobhanaṃ tasya iti viddhañ-janā viduḥ* (death [is] better for him — thus knowing people know; cell prints *विद्धञ्जना*) · *avamānam avāpnoti śanair nīca-samāgamāt* (dishonour one attains gradually, from low-association — cell carries a stray *१*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The wise are cited as witnesses to a death-preference — doctrine again recruited.
 
@@ -64,7 +64,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **What happens:** "Harsh words from the mouth issue forth, by which struck one grieves night and day; on another's vital spots indeed they fall. Therefore a steadfast [man] should never loose [them] at others."
 
-**Word-by-word:** *ativādā vaktrato niḥsaranti yair āhataḥ śocati rātry-ahāni* (excess-words from the mouth go forth, by which struck one grieves nights and days) · *parasya vai marmasu te patanti tasmād dhīro naiva muñcet pareṣu* (on another's vital points indeed they fall; therefore the steady should never loose them at others — cell prints *तस्मान्द्धीरो*, *मुञ्चेत्*).
+**Word-by-word:** अतिवादाः (nom. pl. m. — harsh words) · वक्त्रतः (abl. sg. n. — from the mouth; printed वक्त्रतो) · निःसरन्ति (pres. 3 pl. of nis-√sṛ — come forth) · यैः (instr. pl. m. — by which) · आहतः (nom. sg. m. — struck) · शोचति (pres. 3 sg. of √śuc — grieves) · रात्र्यहानि (indecl. — night and day: रात्रि + अहन्) · परस्य (gen. sg. m. — of another) · वै (indecl. — indeed) · मर्मसु (loc. pl. n. — in the vital spots) · ते (nom. pl. m. — they) · पतन्ति (pres. 3 pl. of √pat — fall) · तस्मात् (indecl. — therefore) · धीरः (nom. sg. m. — wise man; printed द्धीरो) · न (indecl. — not) · एव (indecl. — indeed) · मुञ्चेत् (opt. 3 sg. of √muc — should release) · परेषु (loc. pl. m. — against others)
 
 **Imagery, sound & craft:** Words as missiles with anatomy: they *fall on the marmas* — the body's lethal points.
 
@@ -78,7 +78,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **What happens:** "Would heal what is cut by weapons; would heal what is burned by fire; but a speech-wound would not heal — bodiless while bodies last, for embodied ones."
 
-**Word-by-word:** *nirohed āyudhaiś chinnaṃ saṃrohed dagdham agninā* (would grow over what is cut by weapons; would grow over what is burned by fire) · *vāk-kṣataṃ ca na saṃrohed aśarīraṃ śarīriṇām* (and a speech-wound would not grow over, bodiless, as long as [there are] embodied [beings]; cell prints *आशरीरं* for अशरीरं/आशरीरम्).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The optative *nirohet/saṃrohet* marks the counterfactual healing of everything except speech.
 
@@ -92,7 +92,7 @@ Devayānī continues her rejoinder with the phenomenology of insult: the dreadfu
 
 **What happens:** "Heals what is pierced by arrows, a forest by axe felled; by speech harsh-spoken, loathsome, would not heal, a speech-wound."
 
-**Word-by-word:** *saṃrohati śarair viddhaṃ vanaṃ paraśunā hatam* (grows over what is pierced by arrows, a forest slain by axe) · *vācā duruktaṃ bībhatsaṃ na saṃroheta vāk-kṣatam* (by speech ill-spoken, loathsome, would not grow over, a speech-wound).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The forest regrows; the sentence does not — nature's resilience shames the mouth's.
 

@@ -20,7 +20,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Vaiśyas farm with cattle but never yoke cows, and feed even the weak.
 
-**Word-by-word:** *kṛṣiṃ kārayantaḥ gobhiḥ* (causing ploughing by the cattle) · *na yuñjate dhuri gāḥ* (they do not yoke cows to the shaft) · *kṛśāṅgān api ajīvayan* (they kept alive even the emaciated).
+**Word-by-word:** कारयन्तः (nom. pl. m. pres. ptc. of caus. √kṛ — causing to be ploughed) · कृषिम् (acc. sg. f. — agriculture) · गोभिः (instr. pl. f. — with oxen) · तथा (indecl. — thus) · वैश्याः (nom. pl. m. — Vaiśyas) · क्षितौ (loc. sg. f. — on the earth) · इह (indecl. — here) · युञ्चते (pres. 3 pl. of √yuj — yoke) · धुरि (loc. sg. f. — in the yoke) · नः (gen. pl. — our) · गाः (acc. pl. f. — cows) · च (indecl. — and) · कृशाङ्गान् (acc. pl. m. — lean-bodied: कृश + अङ्ग; printed कृशाङ्गांश्) · च (indecl. — and) · अपि (indecl. — also) · अजीवयन् (imperf. 3 pl. of caus. √jīv — kept alive)
 
 **Imagery, sound & craft:** A small detail of compassion carries the age's gentleness.
 
@@ -34,7 +34,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** No milking while calves drink; no false weights in trade.
 
-**Word-by-word:** *phenapān vatsān* (calves drinking foam) · *na duhanti sma* (they did not milk) · *kūṭamānaiḥ* (with false measures) · *na vikrīṇate* (they did not sell).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two kinds of honesty: toward animals and toward customers.
 
@@ -48,7 +48,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Men act only with dharma in view.
 
-**Word-by-word:** *karmāṇi dharmopetāni* (acts joined with dharma) · *dharmam eva anupaśyantaḥ* (seeing only dharma) · *dharmaparāyaṇāḥ* (wholly devoted to dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triple use of the root *dhṛ* drenches the verse in dharma.
 
@@ -62,7 +62,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Each varṇa keeps its duty; dharma nowhere declines.
 
-**Word-by-word:** *svakarmaniratāḥ* (intent on their own duty) · *sarve varṇāḥ* (all the orders) · *dharmaḥ na hasate kvacit* (dharma does not fail anywhere).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The odd verb *hasate* (from *hā*, to forsake) sounds like "laughs"; the print reading is kept.
 
@@ -76,7 +76,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Cows, women, and trees all bear in season.
 
-**Word-by-word:** *kāle gāvaḥ prasūyante* (cows calve in time) · *nāryaḥ* (women) · *ṛtuṣu vṛkṣāṇām puṣpāṇi ca phalāni ca* (blossoms and fruits of trees in season).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The threefold parallel of fertility is a hymn to order.
 
@@ -90,7 +90,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** The earth overflows with many beings.
 
-**Word-by-word:** *kṛtayuge samyak vartamāne* (the Kṛta age proceeding properly) · *āpūryata mahī* (the earth was filled) · *prāṇibhiḥ bahubhiḥ bhṛśam* (with very many creatures).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Filled to overflowing" is the hinge: abundance becomes pressure.
 
@@ -104,7 +104,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Asuras take birth among royal lineages.
 
-**Word-by-word:** *samudite loke mānuṣe* (the human world risen) · *asurā jajñire* (Asuras were born) · *kṣetre rājñām* (in the field of kings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Field of kings" is the text's word for lineage.
 
@@ -118,7 +118,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Defeated Daityas, fallen from heaven, are born on earth.
 
-**Word-by-word:** *ādityaiḥ bahuśaḥ nirjitāḥ yudhi* (many times defeated in war by the Ādityas) · *aiśvaryāt heśitāḥ svargāt* (cast from heavenly dominion) · *saṃbabhūvuḥ kṣitau* (took birth on earth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Cosmic politics become human war.
 
@@ -132,7 +132,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Wanting godhood among men, Asuras enter many wombs.
 
-**Word-by-word:** *devaratvam icchantaḥ* (wishing godhood) · *mānuṣeṣu* (among men) · *jajñire bhuvī bhūteṣu teṣu teṣu* (born among this and that being).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Among this and that" opens out into a bestiary.
 
@@ -146,7 +146,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** The Asuras' wombs range across the animal world.
 
-**Word-by-word:** *goṣu aśveṣu* (in cows and horses) · *khareṣu uṣṭreṣu mahiṣeṣu* (in asses, camels, buffaloes) · *kravyātsu* (in flesh-eaters) · *gajeṣu mṛgeṣu* (in elephants and deer).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The catalogue is chanted like a litany.
 
@@ -162,7 +162,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Earth can no longer bear herself.
 
-**Word-by-word:** *jātaiḥ jāyamānaiś ca* (by the born and being born) · *na śaśāka dhārayitum* (could not bear) · *ātmānam ātmanā* (herself by herself).
+**Word-by-word:** जातैः (instr. pl. m. — by those born) · इह (indecl. — here) · महीपाल (voc. sg. m. — O earth-protector) · जायमानैः (instr. pl. m. pres. pass. ptc. of √jan — being born) · च (indecl. — and) · तैः (instr. pl. m. — by them) · मही (nom. sg. f. — earth) · न (indecl. — not) · शशाक (perf. 3 sg. of √śak — was able) · आत्मना (instr. sg. m. — by herself) · आत्मानम् (acc. sg. m. — herself) · इयम् (nom. sg. f. — this) · धारयितुम् (inf. of caus. √dhṛ — to hold) · धरा (nom. sg. f. — earth)
 
 **Imagery, sound & craft:** The doubled *ātman* ("herself by herself") makes the earth almost a person.
 
@@ -176,7 +176,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Arrogant kings, sons of Diti and Danu, appear.
 
-**Word-by-word:** *ke cid bahumadānvitāḥ* (some filled with great arrogance) · *diteḥ putrāḥ* (sons of Diti) · *loka iha cyutāḥ* (fallen here from that world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Fallen" ties the kings to the Asuras above.
 
@@ -190,7 +190,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Mighty, haughty Asura-kings overrun the whole earth.
 
-**Word-by-word:** *vīryavantaḥ* (mighty) · *avalipṭāḥ* (haughty) · *nānārūpadharāḥ* (taking many forms) · *parīyuḥ* (went about).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Many forms" echoes their animal births.
 
@@ -204,7 +204,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** All four varṇas and all creatures are oppressed.
 
-**Word-by-word:** *brāhmaṇān kṣatriyān vaiśyān śūdrān ca api apīḍayan* (they oppressed the four orders) · *anyāni satvāni* (other beings) · *pīḍayām āsuḥ ojasā* (they tormented with might).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The full list of castes shows a total tyranny.
 
@@ -218,7 +218,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** They terrify and slay creatures, roaming in hundreds of thousands.
 
-**Word-by-word:** *trāsayantaḥ* (terrifying) · *abhinicnantaḥ* (cutting down) · *śatasahasraśaḥ* (by hundred-thousands).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Numbers turn cruelty into an army.
 
@@ -232,7 +232,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** They harass sages in hermitages, drunk with power.
 
-**Word-by-word:** *āśramasthān maharṣīḥ dhṛṣayantaḥ* (harassing the great sages in hermitages) · *abrahmaṇyāḥ* (hostile to Brāhmaṇas) · *mattāḥ madabalena* (intoxicated by the strength of pride).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Intoxicated" is the epic's word for hubris.
 
@@ -246,7 +246,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Oppressed Earth goes to Brahmā.
 
-**Word-by-word:** *vīryabalotsiktaiḥ* (exalted with strength) · *pīḍyamānā mahī* (the earth being oppressed) · *upacakrame* (approached).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The earth walks: a bold image of the cosmos complaining.
 
@@ -260,7 +260,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Even the elephant hosts and serpents cannot hold the earth.
 
-**Word-by-word:** *bhūtasatvaughāḥ pannagāḥ* (the hosts of beings and the serpents) · *sanagām mahīm* (the earth with mountains) · *ākrāntām dānavaiḥ balāt* (overrun by the Dānavas by force).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The image of serpents bearing the earth is ancient cosmology.
 
@@ -274,7 +274,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Earth, burdened and afraid, takes refuge with Brahmā.
 
-**Word-by-word:** *bhārārtā* (pained by burden) · *bhayapīḍitā* (afflicted by fear) · *śaraṇaṃ jagāma* (went for refuge) · *sarvabhūtapītāmaham* (grandfather of all beings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two pains (burden and fear) make her plea urgent.
 
@@ -288,7 +288,7 @@ The golden-age portrait concludes: Vaiśyas farmed with cattle without yoking co
 
 **What happens:** Earth beholds Brahmā amid gods, brāhmaṇas, and sages.
 
-**Word-by-word:** *saṃvṛtam mahābhāgaiḥ* (surrounded by the greatly blessed) · *devadvijamaharṣibhiḥ* (by gods, twice-born, and great sages) · *lokakartāram avyayam* (the imperishable maker of worlds).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The court of Brahmā is the universe's assembly.
 

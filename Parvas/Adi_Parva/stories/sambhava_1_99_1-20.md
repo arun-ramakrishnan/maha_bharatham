@@ -20,7 +20,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** The dispute of Duṣyanta and Śakuntalā.
 
-**Word-by-word:** *duṣyanta-śakuntalā-vivādaḥ* (the disputation between Duṣyanta and Śakuntalā).
+**Word-by-word:** दुष्यन्तशकुन्तलाविवादः (nom. sg. m. — the dispute of Duṣyanta and Śakuntalā: दुष्यन्त + शकुन्तला + विवाद)
 
 **Imagery, sound & craft:** The heading-cell names the scene a *vivāda*: what was a forest compact is now litigation.
 
@@ -34,7 +34,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** O king, mustard-seed-measure [are] others' faults — you see [them]; your own, bilva-measure, seeing though, you do not see.
 
-**Word-by-word:** *rājan sarṣapa-mātrāṇi para-cchidrāṇi paśyasi* (O king, you espy the faults of others though they be tiny as mustard seeds) · *ātmano bilva-mātrāṇi paśyan api na paśyasi* (yet your own faults, vast as bilva fruits, you see and still refuse to see).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sarṣapa/bilva*, mustard seed against bilva fruit: two measures of fault, one seeing, one not.
 
@@ -48,7 +48,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Menakā indeed among the thirty-three gods, and the gods after Menakā; indeed mine excels in birth, O Duṣyanta, than your birth.
 
-**Word-by-word:** *menakā tridaśeṣv eva tridaśāś cānu menakām* (Menakā is numbered among the thirty-three gods themselves, and the gods follow in Menakā's train) · *mamaiva udricyate janma duṣyanta tava janmataḥ* (therefore my birth, O Duṣyanta, far surpasses yours).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Tridaśa*, the thirty-three: her mother's very address outranks his lineage — heaven as pedigree.
 
@@ -64,7 +64,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** On earth you move, O king; in the mid-sky I move; of us two behold the interval, like Meru's and a mustard-seed's.
 
-**Word-by-word:** *kṣitau carasi rājas tvam antarikṣe carāmy aham* (you tread upon the earth, O king, while I range freely through the mid-sky) · *āvayor antaraṃ paśya meru-sarṣapayor iva* (behold the chasm between us, like that between Mount Meru and a mustard seed).
+**Word-by-word:** क्षितौ (loc. sg. f. — on earth) · चरसि (pres. 2 sg. of √car — you move) · राजन् (voc. sg. m. — O king; printed राजंस्) · त्वम् (nom. sg. — you) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · चरामि (pres. 1 sg. — I move) · अहम् (nom. sg. — I) · आवयोः (gen. dual — of us two) · अन्तरम् (nom. sg. n. — difference) · पश्य (imper. 2 sg. of √paś — see; printed पस्य) · मेरुसर्षपयोः (gen. dual m. — of Meru and a mustard seed: मेरु + सर्षप) · इव (indecl. — like)
 
 **Imagery, sound & craft:** *Meru/sarṣapa*, mountain against seed: vertical geography argued as genealogy.
 
@@ -78,7 +78,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Of Mahendra, Kubera, Yama and Varuṇa the palaces I visit at will; behold my power, O king of men.
 
-**Word-by-word:** *mahendrasya kuberasya yamasya varuṇasya ca* (of Mahendra, Kubera, Yama, and Varuṇa) · *bhavanāni anusaṃyāmi prabhāvaṃ paśya me nṛpa* (at will I visit the palaces; behold my sovereign power, O ruler of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The four lokapālas named in one breath: her itinerary is a map of cosmic sovereignty.
 
@@ -92,7 +92,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Formerly, a best of men, a son, on Urvaśī begotten then — Āyus by name, O great king, your remote grandsire.
 
-**Word-by-word:** *purā nara-varaḥ putra urvaśyāṃ janitas tadā* (in days of old, a foremost of men, a son begotten upon Urvaśī) · *āyur nāma mahārāja tava pūrva-pitāmahaḥ* (Āyus by name, O great king, was your own remote forefather).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** His own ancestor was Apsaras-born: the insulted class produced his line.
 
@@ -106,7 +106,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Great seers many, and Kṣatriyas, foe-scorchers — in Apsarases, of seers; of mothers no fault exists.
 
-**Word-by-word:** *maharṣayaś ca bahavaḥ kṣatriyāś ca parantapāḥ* (many great sages and foe-scorching Kṣatriyas) · *apsaraḥsu ṛṣīṇāṃ ca mātṛ-doṣo na vidyate* (were born of apsarases and seers; no maternal taint attaches to them).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mātṛ-doṣa*, mother-fault: the charge is named and annulled in one compound.
 
@@ -122,7 +122,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** True indeed also this saying — I shall tell [it] to you, O king, for illustration, not from hatred; having heard, you ought to forgive [me].
 
-**Word-by-word:** *satyaś cāpi pravādo 'yaṃ prakṣyāmi ca te nṛpa* (true indeed is this ancient proverb which I shall recite to you, O king) · *nidarśanārthaṃ na dveṣāt śrutvā takṣantum arhasi* (by way of illustration, not out of malice; once you hear it, you ought to forgive me).
+**Word-by-word:** सत्यः (nom. sg. m. — true) · च (indecl. — and) · अपि (indecl. — also) · प्रवादः (nom. sg. m. — saying) · अयम् (nom. sg. m. — this) · प्रक्ष्यामि (fut. 1 sg. of √prach — I shall ask) · च (indecl. — and) · ते (gen. sg. — you) · नृप (voc. sg. m. — O king) · निदर्शनार्थम् (indecl. — for illustration: निदर्शन + अर्थ) · न (indecl. — not) · द्वेषात् (abl. sg. m. — from hatred) · श्रुत्वा (gerund of √śru — having heard) · तक्षन्तुम् (inf. — to chisel? printed तक्षन्तुम्) · अर्हसि (pres. 2 sg. — you ought)
 
 **Imagery, sound & craft:** *Nidarśana*, illustration: the proverb is offered as evidence, with malice expressly disclaimed.
 
@@ -136,7 +136,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** As long as a deformed [man] in a mirror his own face does not see, so long he thinks himself than others more-formed.
 
-**Word-by-word:** *virūpo yāvad ādarśe nātmāno vīkṣate mukham* (so long as a misshapen man does not behold his own face in a mirror) · *manyate tāvad ātmānam anyebhyo rūpavattaram* (so long does he deem himself fairer of form than all other men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Ādarśa*, mirror: self-knowledge deferred; fault-blindness as unmirrored face.
 
@@ -150,7 +150,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** When indeed his form in the mirror, deformed, he beholds, then indeed he would know the difference — not another man.
 
-**Word-by-word:** *yadā tu rūpam ādarśe virūpaṃ so 'bhivīkṣate* (only when he beholds his own disfigured likeness in the glass) · *tadā hīmaṃs tu jānīyād antaraṃ netaraṃ janam* (then does he discern the difference, and cease to judge another man).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Antara*, interval/difference: the mirror teaches measure — Meru against seed, again.
 
@@ -164,7 +164,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Exceedingly beauty-endowed despises no one; exceedingly prating, foul-speaking becomes here causeless [reviler].
 
-**Word-by-word:** *atīva rūpa-saṃpanno na kaṃcid avamanyate* (one truly endowed with surpassing beauty despises no one) · *atīva jalpan durvāco bhavatīha vihetukaḥ* (he who incessantly utters harsh abuse becomes a groundless reviler).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Avevasthita* counterparts: true endowment is silent; counterfeit endowment talks.
 
@@ -180,7 +180,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** By dust-falling delight, elephants, rut-proud; so, speaking ill of another, seen, becomes the evil-minded.
 
-**Word-by-word:** *pāṃsu-pātena hṛṣyanti kuñcarā mada-śālinaḥ* (as rutting elephants delight in showering themselves with dust) · *tathā parivadan anyan dṛṣṭo bhavati durmatiḥ* (so does an evil-minded fool rejoice in slandering others).
+**Word-by-word:** पांसुपातेन (instr. sg. m. — by falling of dust: पांसु + पात) · हृष्यन्ति (pres. 3 pl. of √hṛṣ — bristle with joy) · कुञ्चराः (nom. pl. m. — elephants) · मदशालिनः (nom. pl. m. — proud in rut: मद + शालिन्) · तथा (indecl. — so) · परिवदन् (nom. sg. m. pres. ptc. of pari-√vad — reviling) · अन्यत् (acc. sg. n. — another; printed अन्यन्) · दृष्टः (nom. sg. m. — seen) · भवति (pres. 3 sg. — becomes) · दुर्मतिः (nom. sg. m. — evil-minded)
 
 **Imagery, sound & craft:** *Pāṃsu-pāta*, dust-showering: slander as rutting-beast self-anointing.
 
@@ -194,7 +194,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** From one fallen from truth-and-dharma, exceedingly, as from an angry venomous serpent, even an utter atheist recoils — a man; how much more a believer?
 
-**Word-by-word:** *satya-dharma-cyutāt aty-uṃsaḥ kruddhād āśīviṣād iva* (from a man fallen from truth and dharma, as from an enraged venomous serpent) · *su-nāstiko 'py uddijate janaḥ kiṃ punar āstikaḥ* (even an utter unbeliever recoils in dread; how much more a believer?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Āśīviṣa*, venomous serpent: the truth-fallen man becomes fauna to flee.
 
@@ -208,7 +208,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Himself having begotten a son indeed, likeness-equal, who despises — his fortune the gods destroy; there indeed Kali would enter him.
 
-**Word-by-word:** *svayam utpādya putraṃ vai sadṛśaṃ yo 'vamanyate* (he who begets a son in his own likeness and then disowns him) · *tasya devāḥ śriyaṃ ghranti tatrainaṃ kalir āviśet* (the gods destroy his fortune, and right there Kali enters into him — store print *ghranti* for *ghnanti*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Tatraiva*, right there: the entry-point is the disowning act itself — Kali resident at the deed.
 
@@ -222,7 +222,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** In the wretched, untruthful, impure, faithless, sin-doing, ill-conducted — Kali swiftly [enters]; not Kali in dharma-walkers.
 
-**Word-by-word:** *abhye 'py ante 'śuddhe nāstike pāpa-karmaṇi* (in the wretched, untruthful, impure, faithless, evildoer) · *durācāre kalir yāśu na kalir dharma-cāriṣu* (Kali swiftly possesses the wicked of conduct; never does Kali alight upon those who walk in dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The vice-list rhymes with his epithets for her (1.98): Kali's residence is catalogued where its host is described.
 
@@ -238,7 +238,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** A fool indeed, of talking men having heard fair and foul words, the foul word takes — like a hog, filth.
 
-**Word-by-word:** *mūrkho hi jalpatāṃ puṃsāṃ śrutvā vācaḥ śubhāśubhāḥ* (a fool, listening to men converse in words both fair and foul) · *aśubhaṃ vākyam ādatte purīṣam iva sūkaraḥ* (seizes upon the foul speech alone, even as a hog seizes upon filth).
+**Word-by-word:** मूर्खः (nom. sg. m. — fool) · हि (indecl. — for) · जल्पताम् (gen. pl. m. pres. ptc. of √jalp — of prattling) · पुंसाम् (gen. pl. m. — of men) · श्रुत्वा (gerund of √śru — having heard) · वाचः (acc. pl. f. — words) · शुभाशुभाः (acc. pl. f. — good and evil) · अशुभम् (acc. sg. n. — evil) · वाक्यम् (acc. sg. n. — speech) · आदत्ते (pres. 3 sg. of ā-√dā — takes) · पुरीषम् (acc. sg. n. — dung) · इव (indecl. — like) · सूकरः (nom. sg. m. — pig)
 
 **Imagery, sound & craft:** *Śubhāśubhāḥ/puriṣa*, fair-and-foul/filth: audition as feeding, discernment as diet.
 
@@ -252,7 +252,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** The wise man, though, of talking men having heard fair and foul words, the virtue-full speech takes — like a swan, milk from water.
 
-**Word-by-word:** *prājñas tu jalpatāṃ puṃsāṃ śrutvā vācaḥ śubhāśubhāḥ* (a wise man, listening to men converse in words both fair and foul) · *guṇavad vākyam ādatte haṃsaḥ kṣīram ivāmbhasi* (extracts the speech rich in virtue, even as a swan draws milk from water).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Haṃsa/kṣīram*, swan and milk: extraction as the wise hearer's art.
 
@@ -266,7 +266,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Of himself the evil-naturedness knowing, a base man, mind unbright — of others too knows qualities like his own nature.
 
-**Word-by-word:** *ātmano duṣṭa-bhāvatvaṃ jānann īco 'prasanna-dhīḥ* (conscious of the depravity of his own nature, a base man of clouded mind) · *pareṣām api jānāti svadharma-sadṛśān guṇān* (imagines the qualities of others too to mirror his own character).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sadṛśa*, likeness-equal: projection named — others judged by one's own dharma.
 
@@ -280,7 +280,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Being scorched indeed by fierce [fire] of others' fame, base men, unable to go to that state, therefore blame make.
 
-**Word-by-word:** *dahyamānās tu tīvreṇa nīcāḥ para-yaśo-agninā* (scorched fiercely by the fire of another's renown, base men) · *aśaktās tad-gatiṃ gantuṃ tato nindāṃ prakurvate* (powerless to attain that same stature, resort to calumny).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Para-yaśo-agni*, another's-fame-fire: renown as combustion; calumny as smoke.
 
@@ -294,7 +294,7 @@ The disputation between Duṣyanta and Śakuntalā (1.99.1). Śakuntalā said: "
 
 **What happens:** Others speaking-against, a good man as indeed is pained, so speaking-against others, seen, becomes a wicked man.
 
-**Word-by-word:** *anyān parivadan sādhur yathā hi paritapyate* (just as a righteous soul is pained whenever he speaks ill of others) · *tathā parivadann yān dṛṣṭo bhavati durjanaḥ* (so a wicked man exults in slandering others).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Paritapyate*, is pained/heats: pain and exultation as two readings of one act of speech.
 

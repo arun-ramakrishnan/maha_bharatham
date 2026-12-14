@@ -20,7 +20,7 @@
 
 **What happens:** What evil deed formerly did I do, O earth-lord, that I by kin was forsaken in childhood — and now indeed by you?
 
-**Word-by-word:** *kiṃ nu karma aśubhaṃ pūrvaṃ kṛtavaty asmi pārthiva* (what evil deed did I perform in a former time, O lord of earth) · *yad ahaṃ bāndhavair tyaktā bālye samprati vai tvayā* (that I was forsaken by my kin in childhood, and now indeed by thee).
+**Word-by-word:** किम् (indecl. — what) · नु (indecl. — indeed) · कर्म (nom. sg. n. — deed) · अशुभम् (nom. sg. n. — inauspicious) · पूर्वम् (indecl. — formerly) · कृतवती (nom. sg. f. — having done) · अस्मि (pres. 1 sg. — I am) · पार्थिव (voc. sg. m. — O king) · यत् (indecl. — that) · अहम् (nom. sg. — I) · बान्धवैः (instr. pl. m. — by kinsmen) · त्यक्ता (nom. sg. f. — abandoned) · बाल्ये (loc. sg. n. — in childhood) · संप्रति (indecl. — now) · वै (indecl. — indeed) · त्वया (instr. sg. — by you)
 
 **Imagery, sound & craft:** *Pūrvaṃ*, formerly: past-life karma is invoked to explain a double abandonment — infancy's exposure and the court's rejection as one sentence.
 
@@ -34,7 +34,7 @@
 
 **What happens:** Granted, by you cast off, I shall go to the hermitage; but this child — to abandon [him], your own son, you ought not by yourself.
 
-**Word-by-word:** *kāmaṃ tvayā parityaktā gamiṣyāmi aham āśramam* ("be it so" — cast off by thee, I shall return to my hermitage) · *imaṃ bālaṃ tu saṃtyaktuṃ na arhasi ātmajam ātmanā* (yet this child, thy own son, thou oughtest not to abandon of thy own will).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Ātmajam ātmanā*, own-son by own-self: the reflexive pairing insists the abandonment would be self-amputation.
 
@@ -50,7 +50,7 @@
 
 **What happens:** I do not recognize a son born in you, Śakuntalā; women are untruth-speaking — who will trust your word?
 
-**Word-by-word:** *na putram abhijānāmi tvayi jātaṃ śakuntale* (I know of no son born to me of thee, O Śakuntalā) · *asatya-vacanā nāryaḥ kas te śraddhāsyate vacaḥ* (women are speakers of untruth; who will put faith in thy word?).
+**Word-by-word:** न (indecl. — not) · पुत्रम् (acc. sg. m. — son) · अभिजानामि (pres. 1 sg. of abhi-√jñā — I acknowledge) · त्वयि (loc. sg. — in you) · जातम् (acc. sg. m. — born) · शकुन्तले (voc. sg. f. — O Śakuntalā) · असत्यवचनाः (nom. pl. f. — whose words are untrue: असत्य + वचना) · नार्यः (nom. pl. f. — women) · कः (nom. sg. m. — who) · ते (gen. sg. — your) · श्रद्धास्यते (fut. pass. 3 sg. of √śraddhā — will believe; printed श्रद्द्वास्यते) · वचः (acc. sg. n. — word)
 
 **Imagery, sound & craft:** *Nābhijānāmi* echoes v.30–31's denial-verb (1.97.31 *nābhijānāmi*): non-recognition as refrain.
 
@@ -64,7 +64,7 @@
 
 **What happens:** This unbelief-worthy speech uttering, are you not ashamed — especially in my presence? Go, wicked ascetic-woman!
 
-**Word-by-word:** *aśraddheyam idaṃ vākyaṃ kathayantī na lajjase* (art thou not ashamed to utter so incredible a tale) · *viśeṣato matsakāśe duṣṭa-tāpasi gamyatām* (especially in my very presence — begone, O wicked ascetic woman).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Matsakāśe*, in my presence: court-presence is wielded as aggravation — shamelessness measured by proximity to the throne.
 
@@ -78,7 +78,7 @@
 
 **What happens:** Where the great seer fierce in austerity? Where that Apsaras Menakā? And where you, thus wretched, ascetic-garbed?
 
-**Word-by-word:** *kva maharṣis tapasya ugraḥ kva apsaraḥ sā ca menakā* (where is that great sage fierce in austerity, and where that Apsaras Menakā) · *kva ca tvam evaṃ kṛpaṇā tāpasī-veṣa-dhāriṇī* (and where art thou, so wretched, clad in an ascetic's garb?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triple *kva... kva... kva ca*, where-where-where: disproportion argued by interrogative spacing.
 
@@ -94,7 +94,7 @@
 
 **What happens:** Over-bodied, your son — a child exceeding-mighty is this; how in a brief time, like a śāla-trunk grown up?
 
-**Word-by-word:** *ati-kāyaś ca putras te bālo ati-balavān ayam* (huge of frame is thy son; exceeding mighty is this boy) · *katham alpena kālena śāla-skandha iva udrataḥ* (how has he shot up in so brief a span like the trunk of a śāla tree?).
+**Word-by-word:** अतिकायः (nom. sg. m. — of huge body: अति + काय) · च (indecl. — and) · पुत्रः (nom. sg. m. — son) · ते (gen. sg. — your) · बालः (nom. sg. m. — child) · अतिबलवान् (nom. sg. m. — very strong: अति + बलवान्) · अयम् (nom. sg. m. — this) · कथम् (indecl. — how) · अल्पेन (instr. sg. m. — by a little) · कालेन (instr. sg. m. — time) · सालस्कन्धः (nom. sg. m. — trunk of a śāla tree: साल + स्कन्ध) · इव (indecl. — like) · उद्गतः (nom. sg. m. — grown; printed उद्रतः)
 
 **Imagery, sound & craft:** *Śāla-skandha*, śāla-trunk: the boy's growth is botanical marvel deployed as suspicion — too fast to be natural, therefore false.
 
@@ -108,7 +108,7 @@
 
 **What happens:** Very base your womb, and a wanton you seem to me; by chance-whim and desire-passion indeed you were born of Menakā.
 
-**Word-by-word:** *su-nikṛṣṭā ca yonis te puṃścalī pratibhāsi me* (most base is thy origin, and thou appearest to me a wanton woman) · *yadṛcchayā kāma-rāgāt jātā menakayā hi asi* (for out of lawless whim and sensual passion wast thou born of Menakā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yoni*, womb/origin, is spat as the insult's root-word: birth itself arraigned.
 
@@ -122,7 +122,7 @@
 
 **What happens:** All indeed beyond-my-knowledge is what you say, ascetic-woman; all women in the world perverse, all lust-devoted.
 
-**Word-by-word:** *sarvam eva parokṣaṃ me yat tvaṃ vadasi tāpasi* (all that thou sayest, O ascetic woman, is utterly beyond my knowledge) · *sarvā vāmāḥ striyo loke sarvāḥ kāma-parāyaṇāḥ* (all women in this world are perverse; all given over to lust).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sarvāḥ* hammered thrice: universal quantification as rhetorical bludgeon.
 
@@ -136,7 +136,7 @@
 
 **What happens:** All women unruly, all wrath-agitated; untruth-spoken all women — Kaṇva to name you have no right.
 
-**Word-by-word:** *sarvāḥ striyaḥ paravaśāḥ sarvāḥ krodha-samākulāḥ* (all women are unruly, all ever agitated by wrath) · *asatyoktāḥ striyaḥ sarvā na kaṇvaṃ vaktum arhasi* (all women are declared untruthful; thou hast no right to invoke Kaṇva).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The ban on naming Kaṇva (*na kaṇvaṃ vaktum arhasi*) forbids her chief witness by name.
 
@@ -152,7 +152,7 @@
 
 **What happens:** Menakā merciless, unchaste, your mother — by whom at Himālaya's foot, like a worn garland, cast aside [were you].
 
-**Word-by-word:** *menakā nir-anukrośā bandhakī janani tava* (merciless and unchaste was thy mother Menakā) · *yayā himavataḥ pāde nirmālyavad upekṣitā* (by whom, at the foot of the Himālaya, like a withered garland, thou wast flung aside).
+**Word-by-word:** मेनका (nom. sg. f. — Menakā) · निरनुक्रोशा (nom. sg. f. — without compassion: निर् + अनुक्रोशा) · बन्धकी (nom. sg. f. — harlot) · जननी (nom. sg. f. — mother) · तव (gen. sg. — your) · यया (instr. sg. f. — by whom) · हिमवतः (gen. sg. m. — of Himavat) · पादे (loc. sg. m. — at the foot) · निर्माल्यवत् (indecl. — like an offering: निर्माल्य + वत्) · उपेक्षिता (nom. sg. f. — neglected)
 
 **Imagery, sound & craft:** *Nirmālyavat*, like spent garland-flushed flowers: the discarded infant as temple refuse — exposure imagery weaponized.
 
@@ -166,7 +166,7 @@
 
 **What happens:** And he too merciless, Kṣatriya-wombed, your father Viśvāmitra — for Brahminhood covetous, lust-devoted.
 
-**Word-by-word:** *sa ca api nir-anukrośaḥ kṣatriya-yoniḥ pitā tava* (pitiless too was thy Kṣatriya-born father) · *viśvāmitro brāhmaṇatve lubdhaḥ kāma-parāyaṇaḥ* (Viśvāmitra, covetous of Brahminhood, enslaved to desire).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Brāhmaṇatve lubdhaḥ*, greedy for Brahminhood: the great sage's tapas recast as ambition.
 
@@ -180,7 +180,7 @@
 
 **What happens:** "A god-woman bore me from Viśvāmitra at will!" — ah, I know your birth, despised by men, O wanton.
 
-**Word-by-word:** *suṣāva sura-nārī mām viśvāmitrāt yatheṣṭataḥ* ("a celestial nymph bore me from Viśvāmitra at her pleasure") · *aho jānāmi te janma kutsitaṃ kulate janaiḥ* (ah, well do I know thy birth, despised by all men, O wanton).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** He ventriloquizes her boast in mock-quotation: her words returned in ridicule's voice.
 
@@ -194,7 +194,7 @@
 
 **What happens:** Menakā best of Apsarases, and a great seer your father — of those two the offspring, why do you speak like a wanton?
 
-**Word-by-word:** *menakā apsarasāṃ śreṣṭhā maharṣiś cāpi te pitā* (Menakā is foremost among Apsarases, and thy father a great sage) · *tayor apatyaṃ kasmāt tvaṃ puṃścalīva abhibhāṣase* (how is it that thou, offspring of such parents, speakest like a harlot?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The concession (*even granting*) strengthens the sneer: high parents, low speech — incongruity as guilt.
 
@@ -208,7 +208,7 @@
 
 **What happens:** And birth low is yours, yet "high-born" you prattle; having been begotten, cast off, by a cuckoo — by others reared.
 
-**Word-by-word:** *jātiś cāpi nikṛṣṭā te kulīnā iti vijalpase* (low indeed is thy birth, yet thou prattlest of being high-born) · *janayitvā tvam utsṛṣṭā kokilena paraiḥ bhṛtā* (begotten and cast off — like a cuckoo's brood — thou wast reared by strangers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kokilena... bhṛtā*, fostered by cuckoo-parasitism: her fosterage is likened to brood parasitism, nurture as theft.
 
@@ -224,7 +224,7 @@
 
 **What happens:** As by crows, foolish Kaṇva [was] foster-father; incredible this speech, what you prattle, ascetic-woman —
 
-**Word-by-word:** *ariṣṭair iva durbuddhiḥ kaṇvo vardhayitā pitā* (with foolish Kaṇva as thy foster-father, like unto crows) · *aśraddheyam idaṃ vākyaṃ yat tvaṃ jalpasi tāpasi* (unbelievable is this tale that thou prattlest, O ascetic woman).
+**Word-by-word:** अरिष्टैः (instr. pl. m. — by auspicious signs) · इव (indecl. — as if) · दुर्बुद्धिः (nom. sg. m. — evil-minded) · कण्वः (nom. sg. m. — Kaṇva) · वर्धयिता (nom. sg. m. — fosterer) · पिता (nom. sg. m. — father) · अश्रद्धेयम् (nom. sg. n. — not to be believed: अ + श्रद्धेय) · इदम् (nom. sg. n. — this) · वाक्यम् (nom. sg. n. — speech) · यत् (acc. sg. n. — which) · त्वम् (nom. sg. — you) · जल्पसि (pres. 2 sg. of √jalp — prattle) · तापसि (voc. sg. f. — O ascetic woman)
 
 **Imagery, sound & craft:** *Durbuddhi*, foolish-minded: the foster-father who raised her is dismissed as duped — credulity attributed to the sage.
 
@@ -238,7 +238,7 @@
 
 **What happens:** Speaking thus in the king's presence — go whither you wish! Gold, gems, pearls, fine clothes and ornaments —
 
-**Word-by-word:** *bruvantī rāja-sānnidhye gamyatāṃ yatra ca icchasi* (speaking thus in the presence of the king, depart wherever thou wilt) · *suvarṇa-maṇi-muktāni vastra-ābharaṇāni ca* (gold, jewels, pearls, fine robes, and ornaments).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The treasure-list interrupts the expulsion: dismissal and bribe in adjacent breaths.
 
@@ -252,7 +252,7 @@
 
 **What happens:** What here you desire for enjoyment, ascetic-woman, accept! I do not wish to see you; go from here at pleasure.
 
-**Word-by-word:** *yad iha icchasi bhogārthaṃ tāpasi pratigṛhyatām* (if thou desirest these here for enjoyment, O ascetic woman, accept them) · *na ahaṃ tvāṃ draṣṭram icchāmi yatheṣṭaṃ gamyatām itaḥ* (I have no wish to look upon thee; begone from hence at thy pleasure).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Na draṣṭram icchāmi*, I do not wish to see: the beholder of 1.92 now refuses sight itself — the eye's reversal closes the arc.
 

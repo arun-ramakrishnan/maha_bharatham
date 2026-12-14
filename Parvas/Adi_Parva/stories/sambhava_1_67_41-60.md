@@ -20,7 +20,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **What happens:** Bhṛgu emerges from Brahmā's heart.
 
-**Word-by-word:** *yān kīrtayitvā* (having recited whom) · *manujaḥ sarvapāpaiḥ pramucyate* (a mortal is freed from all sins) · *brahmaṇaḥ hṛdayam bhittvā* (splitting Brahmā's heart) · *niḥsṛtaḥ bhagavān bhṛguḥ* (the blessed Bhṛgu came forth).
+**Word-by-word:** यान् (acc. pl. m. — whom) · कीर्तयित्वा (gerund of caus. √kīrt — having praised) · मनुजः (nom. sg. m. — man) · सर्वपापैः (instr. pl. n. — from all sins: सर्व + पाप) · प्रमुच्यते (pres. pass. 3 sg. of pra-√muc — is released) · ब्रह्मणः (gen. sg. m. — of Brahmā) · हृदयम् (acc. sg. n. — heart) · भित्त्वा (gerund of √bhid — having split) · निःसृतः (nom. sg. m. — emerged) · भगवान् (nom. sg. m. — blessed) · भूगुः (nom. sg. m. — Bhṛgu; printed भूगुः)
 
 **Imagery, sound & craft:** The heart-birth is intimate and violent at once.
 
@@ -34,7 +34,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **What happens:** Śukra, son of Kavi, is appointed to govern rain, drought, fear, and safety.
 
-**Word-by-word:** *bhṛgoḥ putraḥ kaviḥ vidvān* (learned Kavi, Bhṛgu's son) · *śukraḥ kavisutaḥ grahaḥ* (the planet Śukra, Kavi's son) · *trailokyaprāṇayātrārtham* (for the living of the three worlds) · *varṣāvarṣe bhayābhaye* (in rain and drought, fear and fearlessness) · *svayaṃbhuvā niyuktaḥ* (appointed by the Self-Born) · *bhuvanam paridhāvati* (courses the world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A planet as a steward of weather and mood.
 
@@ -48,7 +48,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **What happens:** Śukra, a celibate yogin, teaches both Daityas and gods.
 
-**Word-by-word:** *yogācāryaḥ mahābuddhiḥ* (master of yoga, great-minded) · *daityānām abhavat guruḥ* (became the Daityas' preceptor) · *surāṇām api* (and of the gods too) · *brahmacārī vratataḥ* (celibate by vow).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** One teacher for both camps is a rare symmetry.
 
@@ -62,7 +62,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **What happens:** With Śukra appointed, Bhṛgu fathers another son.
 
-**Word-by-word:** *tasmin niyukte vidhinā* (when he was appointed by ordinance) · *yogakṣemāya bhārgave* (for the Bhārgava's gain and preservation) · *anyam utpādayām āsa putram* (he begot another son) · *bhṛguḥ aninditam* (Bhṛgu the blameless).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The genealogy is told as appointments.
 
@@ -76,7 +76,7 @@ By reciting the previous account a mortal is freed from all sins; splitting open
 
 **What happens:** Āruṣī bears Aurva, who splits her thigh.
 
-**Word-by-word:** *āruṣī tu manoḥ kanyā* (Āruṣī, Manu's daughter) · *tasya patnī manīṣiṇaḥ* (wife of that sage) · *aurvaḥ tasyām samabhavat* (Aurva was born in her) · *ūrum bhittvā mahāyaśāḥ* (the famed one, splitting the thigh).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The thigh-birth is bizarre and memorable.
 
@@ -92,7 +92,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Dhātā and Vidhātā abide with Manu.
 
-**Word-by-word:** *dvau putrau brahmaṇaḥ tu anyau* (two other sons of Brahmā) · *yayoḥ tiṣṭhati lakṣaṇam loke* (in whom rests the world's mark) · *dhātā vidhātā ca* (Dhātā and Vidhātā) · *yau sthitau manunā saha* (who stand with Manu).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The pair names the Ordainer and the Disposer.
 
@@ -106,7 +106,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Lakṣmī's mind-born sons are horses.
 
-**Word-by-word:** *tayoḥ eva svasā devī lakṣmīḥ padmagṛhā śubhā* (their sister the goddess Lakṣmī, lotus-dwelling, auspicious) · *tasyāḥ mānasāḥ putrāḥ* (her mind-born sons) · *turagāḥ vyomacāriṇaḥ* (sky-coursing horses).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Fortune as the mother of flying horses is unexpected.
 
@@ -122,7 +122,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Jyeṣṭhā, born of Śukra, has Bala and Surā.
 
-**Word-by-word:** *varuṇasya bhāryā jyeṣṭhā* (Varuṇa's wife Jyeṣṭhā) · *śukrāt devī vyajāyata* (the goddess was born from Śukra) · *tasyāḥ putram balam viddhi* (know her son Bala) · *surām ca suranandīnīm* (and Surā, gods' delight).
+**Word-by-word:** तयोः (gen. dual m. — of those two) · एव (indecl. — indeed) · स्वसा (nom. sg. f. — sister) · देवी (nom. sg. f. — goddess) · लक्ष्मीः (nom. sg. f. — Lakṣmī) · पद्मगृहा (nom. sg. f. — lotus-dwelling: पद्म + गृहा) · शुभा (nom. sg. f. — auspicious) · तस्याः (gen. sg. f. — of her) · तु (indecl. — but) · मानसाः (nom. pl. m. — mind-born) · पुत्राः (nom. pl. m. — sons) · तुरगाः (nom. pl. m. — horses) · व्योमचारिणः (nom. pl. m. — moving in the sky: व्योम + चारिन्)
 
 **Imagery, sound & craft:** The store cell at this verse number is Lakṣmī's verse (1.67.51); the English is from the md spread.
 
@@ -136,7 +136,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Adharma is born from creatures eating each other.
 
-**Word-by-word:** *prajānām annakāmānām* (of creatures craving food) · *anyonyaparibhakṣaṇāt* (from devouring one another) · *adharmaḥ tatra saṃjātaḥ* (Adharma was born there) · *sarvabhūtavināśakaḥ* (destroyer of all beings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The image is brutal: the food chain as the mother of sin.
 
@@ -150,7 +150,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Adharma's wife Nirṛti gives name to the Nairṛtas and bears three sons.
 
-**Word-by-word:** *tasya api nirṛtiḥ bhāryā* (his wife too was Nirṛti) · *nai rṛtāḥ yena rākṣasāḥ* (from whom the Nairṛta Rākṣasas) · *ghorāḥ tasyāḥ trayaḥ putrāḥ* (her three terrible sons) · *pāpakarmaratāḥ sadā* (ever devoted to sin).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Mischief (Nirṛti) as mother of demons.
 
@@ -164,7 +164,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** The three sons are Fear, Great Fear, and Death, who has no family.
 
-**Word-by-word:** *bhayaḥ mahābhayaḥ ca eva mṛtyuḥ bhūtāntakaḥ tathā* (Bhaya, Mahābhaya, Mṛtyu the being-ender) · *na tasya bhāryā putraḥ vā kaścit asti* (he has no wife or son) · *antakaḥ hi saḥ* (for he is the Ender).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Death alone is a chilling, honest portrait.
 
@@ -178,7 +178,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Tāmrā's five daughters are named.
 
-**Word-by-word:** *kākīm śyenīm bhāsīm dhṛtarāṣṭrīm śukīm* (Kākī, Śyenī, Bhāsī, Dhṛtarāṣṭrī, Śukī) · *tāmrā suṣuve devī* (the goddess Tāmrā bore) · *pañca etāḥ lokaviśrutāḥ* (these five famed in the world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Bird-mothers named from their children.
 
@@ -192,7 +192,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** The bird-mothers bear their species.
 
-**Word-by-word:** *ulūkān suṣuve kākī* (Kākī bore owls) · *śyenī śyenān vyajāyata* (Śyenī bore hawks) · *bhāsī bhāsān ajanayat rughrān* (Bhāsī bore bhāsas and vultures).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Name and child rhyme: Kākī→owls, Śyenī→hawks.
 
@@ -206,7 +206,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Dhṛtarāṣṭrī bears water-birds.
 
-**Word-by-word:** *dhṛtarāṣṭrī haṃsān ca kalahaṃsān ca sarvaśaḥ* (Dhṛtarāṣṭrī swans and kalahaṃsas everywhere) · *cakravākān ca bhadrā* (and cakravākas) · *janayām āsa sā eva* (she herself bore).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The water-birds evoke lakes and pairs.
 
@@ -220,7 +220,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Śukī bears parrots.
 
-**Word-by-word:** *śukī* (Śukī) · *janayām āsa* (bore) · *śukān eva* (parrots alone).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The store cell at this verse number is the Dhūmrā-Vasu verse from earlier (1.67.19); the English is from the md spread.
 
@@ -234,7 +234,7 @@ Now Cyavana (1.67.45): falling from the womb in wrath to free his mother.
 
 **What happens:** Krodhavaśā's nine daughters begin.
 
-**Word-by-word:** *nava nārīḥ* (nine women) · *krodhavaśā prajajñe* (Krodhavaśā brought forth) · *krodhasaṃbhavāḥ* (born of wrath) · *mṛgī mṛgamandā harī bhadramanā api* (Mṛgī, Mṛgamandā, Harī, Bhadramanā too).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Wrath becomes the mother of wild beasts.
 

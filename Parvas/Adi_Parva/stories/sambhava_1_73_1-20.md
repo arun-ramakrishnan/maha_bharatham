@@ -20,7 +20,7 @@
 
 **What happens:** "Who constantly the harsh words of others endures — Devayānī, know: by him all this is conquered."
 
-**Word-by-word:** *yaḥ pareṣāṃ naro nityam ativādān titikṣate* (who of others ever the counter-words endures) · *devayāni vijānīhi tena sarvam idaṃ jitam* (Devayānī, know — by him all this [is] conquered).
+**Word-by-word:** यः (nom. sg. m. — who) · परेषाम् (gen. pl. m. — of others) · नरः (nom. sg. m. — man) · नित्यम् (indecl. — always) · अतिवादान् (acc. pl. m. — harsh words: अति + वाद) · तितिक्षते (pres. 3 sg. of desid. √tij — endures) · देवयानि (voc. sg. f. — O Devayānī) · विजानीहि (imper. 2 sg. of vi-√jñā — know) · तेन (instr. sg. m. — by him) · सर्वम् (nom. sg. n. — all) · इदम् (nom. sg. n. — this) · जितम् (nom. sg. n. — conquered)
 
 **Imagery, sound & craft:** Conquest redefined as endurance — the world's conqueror is the one who does not answer.
 
@@ -34,7 +34,7 @@
 
 **What happens:** "Who arisen anger curbs as a horse — he is called a charioteer by the good, not who hangs on the reins."
 
-**Word-by-word:** *yaḥ samutpatitaṃ krodhaṃ nigṛhṇāti hayaṃ yathā* (who sprung-up anger grips as a horse) · *sa yantetyucyate sadbh iryo raśmiṣu lambate* (he "charioteer" is called by the good, not who dangles on the reins — cell prints *सद्धिन*, *लम्बते*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The chariot metaphor literalizes control: mastery is grip, not posture.
 
@@ -48,7 +48,7 @@
 
 **What happens:** "Who arisen anger by non-anger casts down — Devayānī, know: by him all this conquered."
 
-**Word-by-word:** *yaḥ samutpatitaṃ krodham akrodhena nirasyati* (who arisen anger by non-anger drives out) · *devayāni vijānīhi tena sarvam idaṃ jitam* (Devayānī, know — by him all this conquered).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The refrain of v.1 returns with the instrument named: *akrodhena* — by non-anger itself.
 
@@ -62,7 +62,7 @@
 
 **What happens:** "Who arisen anger here by forbearance casts off, as a serpent [its] worn-out skin — he indeed a man is called."
 
-**Word-by-word:** *yaḥ samutpatitaṃ krodhaṃ kṣamayehā nirasyati* (who arisen anger here by forbearance casts down) · *yathoragas tvacaṃ jīrṇāṃ sa vai puruṣa ucyate* (as a serpent [its] worn skin — he indeed a man is called).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The serpent-slough simile makes anger a shed skin: growth by discarding.
 
@@ -76,7 +76,7 @@
 
 **What happens:** "Who holds wrath, who harsh words endures, and who heated does not heat — firm, he [is] a vessel of the aim."
 
-**Word-by-word:** *yaḥ saṃdhārayate manyuṃ yo 'tivādān titikṣate* (who holds back wrath, who harsh words endures) · *yaś ca tapto na tapati dṛḍhaṃ so 'rthasya bhājanam* (and who heated does not heat — firm, he [is] of the purpose a vessel).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Taptaḥ na tapati* — heated, he does not heat — the metallurgical ethic in one paradox.
 
@@ -92,7 +92,7 @@
 
 **What happens:** "Who might sacrifice unwearied month by month a hundred years, and who is angry at no one at all — of the two, the non-angry [is] superior."
 
-**Word-by-word:** *yo yajed apariśrānto māsi māsi śataṃ samāḥ* (who might sacrifice untired month by month a hundred years) · *na kruddhedyaś ca sarvasya tayor akrodhano 'dhikaḥ* (and is angry at no one at all — of the two the non-angry [is] greater; cell prints *क्रुद्धोेद्यश्च*).
+**Word-by-word:** यः (nom. sg. m. — who) · यजेत् (opt. 3 sg. of √yaj — would sacrifice) · अपरिश्रान्तः (nom. sg. m. — unwearied: अ + परिश्रान्त) · मासिमासि (indecl. — month after month: मासि + मासि) · शतम् (acc. pl. n. — a hundred) · समाः (acc. pl. f. — years) · न (indecl. — not) · क्रुद्धः (nom. sg. m. — angry; printed क्रुद्धो) · यः (nom. sg. m. — who) · च (indecl. — and) · सर्वस्य (gen. sg. m. — with anyone) · तयोः (gen. dual m. — of the two) · अक्रोधनः (nom. sg. m. — non-angry) · अधिकः (nom. sg. m. — greater)
 
 **Imagery, sound & craft:** A century of sacrifice is weighed against a temperament — and loses.
 
@@ -106,7 +106,7 @@
 
 **What happens:** "Therefore the non-angry best; desire and anger condemned. Of the wrathful fruitless indeed [are] gift, sacrifice, and tapas."
 
-**Word-by-word:** *tasmād akrodhanaḥ śreṣṭhaḥ kāma-krodhau vigarhitau* (therefore the non-angry [is] best; desire-and-anger condemned) · *kruddhasya niṣphalāny eva dāna-yajña-tapāṃsi ca* (of the wrathful fruitless indeed [are] giving, sacrifice, and austerities).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kāma* joins *krodha* in condemnation — the pairing reaches back to the Kaca affair's engine.
 
@@ -120,7 +120,7 @@
 
 **What happens:** "Therefore in the non-angry the great fruit of sacrifice, tapas, giving — doubtless, O gentle one, never in the other."
 
-**Word-by-word:** *tasmād akrodhane yajña-tapo-dāna-phalaṃ mahat* (therefore in the non-angry sacrifice-tapas-giving-fruit [is] great) · *bhaved asaṃśayaṃ bhadre netarasmin kadācana* (would be, doubting-not, O blessed one, never in the other).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Fruit migrates to the calm man like water to low ground.
 
@@ -134,7 +134,7 @@
 
 **What happens:** "Not an ascetic, not a tapasvin, not a sacrificer, not a dharma-sharer — who goes under anger's sway; of him neither world [is]."
 
-**Word-by-word:** *na yatir na tapasvī ca na yajvā na ca dharma-bhāk* (not an ascetic, not an austerity-doer, not a sacrificer, not a dharma-sharer) · *krodhasya yo vaśaṃ gacchet tasya lokadvayaṃ na ca* (who goes to anger's power — of him both worlds [are] not).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Four negated titles revoke every religious identity the wrathful might claim.
 
@@ -148,7 +148,7 @@
 
 **What happens:** "Son, servant, friend, brother, wife, and dharma and truthfulness — from him these will depart, of the anger-dispositioned, surely."
 
-**Word-by-word:** *putro bhṛtyaḥ suhṛd bhrātā bhāryā dharmaś ca satyatā* (son, servant, friend, brother, wife, and dharma and truth) · *tasyaitāny apayāsyanti krodha-śīlasya niścitam* (from him these will go away, of the anger-natured, certain).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The household inventory empties: every relation named walks out.
 
@@ -162,7 +162,7 @@
 
 **What happens:** "What enmity unthinking boys and girls might make — that the wise should not imitate; they do not know strength and weakness."
 
-**Word-by-word:** *yat kumārāḥ kumāryaś ca vairaṃ kuryur acetasaḥ* (what enmity boys and girls, mindless, might make) · *na tat prājño 'nukurvīta na vidus te balābalam* (that the wise should not imitate; they do not know strength-and-weakness).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The quarrel is reclassified as children's play — the dismissal by age, not argument.
 
@@ -178,7 +178,7 @@
 
 **What happens:** "I know, father, though young, what distinction of dharmas [is] here, and in non-anger and in harsh-word I know the strength-and-weakness too."
 
-**Word-by-word:** *vedāhaṃ tāta bālāpi dharmāṇāṃ yad ihāntaram* (I know, father, though young, what [is] here the difference of dharmas) · *akrodhe cātivāde ca veda cāpi balābalam* (and in non-anger and harsh-speech I know strength-and-weakness too).
+**Word-by-word:** वेद (perf. 1 sg. of √vid — I know) · अहम् (nom. sg. — I) · तात (indecl. — dear) · बाला (nom. sg. f. — young woman) · अपि (indecl. — even) · धर्माणाम् (gen. pl. m. — of dharmas) · यत् (nom. sg. n. — which) · इह (indecl. — here) · अन्तरम् (nom. sg. n. — difference) · अक्रोधे (loc. sg. m. — in non-anger) · च (indecl. — and) · अतिवादे (loc. sg. m. — in harsh speech) · च (indecl. — and) · वेद (perf. 1 sg. — I know) · च (indecl. — and) · अपि (indecl. — also) · बलाबलम् (acc. sg. n. — strength and weakness: बल + अबल)
 
 **Imagery, sound & craft:** She answers his *balābala* (1.73.11) with her own: the distinction is known to her too.
 
@@ -192,7 +192,7 @@
 
 **What happens:** "Own-conduct not practising, dharma having abandoned in truth — to a pupil of un-pupil-conduct it is not to be forgiven by one desiring to prosper."
 
-**Word-by-word:** *sva-vṛttim ananuṣṭhāya dharmam utsṛjya tattvataḥ* (own-conduct not having followed, dharma abandoned in truth — cell prints *धर्मुत्सृज्य त्त्वतः*) · *śiṣyasyāśiṣya-vṛttes tu na kṣantavyaṃ bubhūṣatā* (to a pupil of un-disciple-conduct not to be forgiven, by one wishing to prosper).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bubhūṣatā* — by one desiring prosperity — forgiveness is priced against flourishing.
 
@@ -206,7 +206,7 @@
 
 **What happens:** "Servant [or] pupil, own-conduct indeed having abandoned, gone to ruin. Therefore among the confused-conducted dwelling to me does not please."
 
-**Word-by-word:** *preṣyaḥ śiṣyaḥsvṛtti hi visṛjya viphalaṃ gataḥ* (servant [or] pupil own-conduct indeed having cast off, gone fruitless — cell prints *स्वृत्ति*) · *tasmāt saṃkīrṇa-vṛtteṣu vāso mama na roc* (therefore among mixed-conduct dwellers dwelling pleases me not).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃkīrṇavṛtteṣu* — among the mixed-conducted — names Śarmiṣṭhā's household without naming it.
 
@@ -220,7 +220,7 @@
 
 **What happens:** "Men who indeed disparage by conduct and by lineage — among them should not dwell the wise, welfare-seeking, among the evil-minded."
 
-**Word-by-word:** *pumāṃso ye hi nindanti vṛttenābhijanena ca* (men who indeed revile by conduct and by lineage) · *na teṣu nivasec chreyo 'rthī pāpa-buddhiṣu* (among them should not dwell the wise, well-being-seeking, the evil-minded).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śreyo 'rthī* — the welfare-seeker — imports the language of policy into the quarrel.
 
@@ -234,7 +234,7 @@
 
 **What happens:** "Those however who him recognize by conduct or by lineage — among those good [people] one should dwell; that dwelling [is] declared best."
 
-**Word-by-word:** *ye tv enam abhijānanti vṛttenābhijanena vā* (those however who him recognize by conduct or by lineage) · *teṣu sādhuṣu vastavyaṃ sa vāsaḥ śreṣṭha ucyate* (among those good one should dwell; that dwelling [is] called best).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Abhijānanti* — they recognize — the good company's defining act is recognition.
 
@@ -250,7 +250,7 @@
 
 **What happens:** "Well-restrained, ever-devoted [though] bereft of wealth [are] the best; of bad conduct, evil-deeded [are] caṇḍālas even wealthy."
 
-**Word-by-word:** *su-yantrita-parā nityaṃ vihīnāś ca dhanair varāḥ* (well-controlled-ever-devoted, and destitute of wealths, the best) · *durvṛtāḥ pāpa-karmāṇaś caṇḍālā dhaninopi ca* (bad-conducted, evil-doers [are] caṇḍālas, even though wealthy).
+**Word-by-word:** सुयन्त्रितपराः (nom. pl. m. — devoted to the well-restrained: सु + यन्त्रित + पर) · नित्यम् (indecl. — always) · विहीनाः (nom. pl. m. — deprived) · च (indecl. — and) · धनैः (instr. pl. n. — of wealth) · वराः (nom. pl. m. — excellent) · दुर्वृताः (nom. pl. m. — of bad conduct: दुर् + वृत्त) · पापकर्माणः (nom. pl. m. — evildoers: पाप + कर्मन्) · चण्डालाः (nom. pl. m. — Caṇḍālas) · धनिनः (nom. pl. m. — rich) · अपि (indecl. — also) · च (indecl. — and)
 
 **Imagery, sound & craft:** Wealth explicitly discounted: restraint outranks riches in the caste calculus.
 
@@ -264,7 +264,7 @@
 
 **What happens:** "Not indeed by birth [are] caṇḍālas; [those] bereft of their own prescribed [duties], attached to wealth, lineage, learning — of caṇḍāla-nature."
 
-**Word-by-word:** *naiva jātyā hi caṇḍālāḥ sva-karma-vihitair vinā* (not indeed by birth caṇḍālas; bereft of own-duty-prescribed [deeds]) · *dhanābhijana-vidyāsu saktāś caṇḍāla-dharmiṇaḥ* (attached to wealth, lineage, learning — caṇḍāla-natured; cell prints *अप्रतिगृह्तः*-free here).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The famous demotion-detachment reversed: caṇḍāla-hood assigned by conduct, to the wealthy and learned, by the insulted daughter.
 
@@ -278,7 +278,7 @@
 
 **What happens:** "Causeless they hate and slander-speak, those. Of a good [person] there no dwelling is; with the wicked one goes to wickedness."
 
-**Word-by-word:** *akāraṇāś ca dveṣyanti parivādaṃ vadanti te* (causeless they hate, and slander they speak, those — cell prints *द्ेष्यन्ति*) · *sādhos tatra na vāso 'sti pāpibhiḥ pāpatāṃ vrajet* (of a good person there no dwelling is; with sinners one would go to sinhood).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Company as contagion: *pāpibhiḥ pāpatāṃ vrajet* — with the wicked, to wickedness.
 
@@ -292,7 +292,7 @@
 
 **What happens:** "In good deed or in evil deed, wherever a man attaches himself, surely delight will be his therein; therefore malice one should not approve."
 
-**Word-by-word:** *sukṛte duṣkṛte vāpi yatra sañcati yo naraḥ* (in good-deed or evil-deed, wherever a man cleaves) · *dhruvaṃ ratir bhavet tasya tasmād dveṣaṃ na rocayet* (surely delight will be his therein; therefore malice one should not countenance — cell prints *रोचयेत्*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Attachment ripens into *rati* — delight follows practice, good or bad: the habit-formation law.
 

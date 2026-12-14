@@ -19,7 +19,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Vaiśampāyana said: then that tiger among sages spoke to those austerity-rich ones: "Whom shall I go to with guilt? For no other has wronged me."
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *tataḥ saḥ muni-śārdūlaḥ tān uvāca tapo-dhanān* (then that tiger among sages spoke to those ascetics rich in austerity) · *doṣataḥ kaṃ gamiṣyāmi na hi me anyaḥ aparādhyati* ("whom shall I charge with guilt? For no one else has wronged me")
+**Word-by-word:** ततः (indecl. — then) · सः (nom. sg. m. — he) · मुनिशार्दूलः (nom. sg. m. — tiger among sages: मुनि sage + शार्दूल tiger) · तान् (acc. pl. m. — them) · उवाच (perf. 3 sg. of √vac — said) · तपोधनान् (acc. pl. m. — ascetics rich in austerity) · दोषतः (abl. sg. m. — by fault) · कम् (acc. sg. m. — whom) · गमिष्यामि (fut. 1 sg. of √gam — I shall charge) · न (indecl. — not) · हि (indecl. — indeed) · मे (gen. sg. — me) · अन्यः (nom. sg. m. — another) · उपराध्यति (pres. 3 sg. of upa-√rādh — wrongs)
 
 **Imagery, sound & craft:** *muni-śārdūlaḥ* — tiger among sages: the impaled man speaks with a predator's title and a judge's question.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Seeing him there thus after many days, the guards reported to the king just as it had occurred, O ruler of men.
 
-**Word-by-word:** *taṃ dṛṣṭvā rakṣiṇaḥ tatra tathā bahu-tithe ahani* (seeing him still alive there after many days had passed) · *nyavedayan tathā rājñe yathā-vṛttaṃ nara-adhipa* (the guards reported everything just as it had occurred to the king, O ruler of men)
+**Word-by-word:** तम् (acc. sg. m. — him) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्टा) · रक्षिणः (nom. pl. m. — guards) · तत्र (indecl. — there) · तथा (indecl. — thus) · बहुतिथे (loc. sg. n. — many) · अहनि (loc. sg. n. — day) · न्यवेदयन् (imperf. 3 pl. of caus. ni-√vid — reported; printed न्यवेदयंस्) · तथा (indecl. — thus) · राज्ञे (dat. sg. m. — to the king) · यथावृत्तम् (acc. sg. n. — as it happened) · नराधिप (voc. sg. m. — O ruler of men)
 
 **Imagery, sound & craft:** *bahu-tithe ahani* — "on a many-th day": the report arrives only when death's failure makes it news.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** And the king, having heard of that sage, having gone forth with his ministers, then sought to propitiate that best of seers fixed on the stake.
 
-**Word-by-word:** *rājā ca tam ṛṣiṃ śrutvā niṣkramya saha mantribhiḥ* (the king, hearing of that sage, went forth together with his ministers) · *prasādayām āsa tadā śūla-stham ṛṣi-sattamam* (sought to propitiate that best of seers still fixed upon the stake)
+**Word-by-word:** राजा (nom. sg. m. — king) · च (indecl. — and) · तम् (acc. sg. m. — that) · ऋषिम् (acc. sg. m. — sage) · श्रुत्वा (gerund of √śru — having heard) · निष्क्रम्य (gerund of nis-√kram — having gone out) · सह (indecl. — with) · मन्त्रिभिः (instr. pl. m. — ministers) · प्रसादयामास (perf. 3 sg. of caus. pra-√sad — sought to propitiate) · तदा (indecl. — then) · शूलस्थम् (acc. sg. m. — standing on the stake) · ऋषिसत्तमम् (acc. sg. m. — best of sages)
 
 **Imagery, sound & craft:** The king walks out with his whole council to a stake: the court processing to a torture-site as to a shrine.
 
@@ -67,7 +67,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** The king said: "Whatever wrong was done by me out of delusion, out of ignorance, O best of sages — for that I beg your grace; you ought not to be angry with me."
 
-**Word-by-word:** *rājā uvāca* (the king said) · *yat mayā apakṛtaṃ mohāt ajñānāt ṛṣi-sattama* (whatever wrong I have committed against you out of delusion and ignorance, O best of sages) · *prasādaye tvāṃ tatra ahaṃ na me tvaṃ krodhitum arhasi* (for that I beg your grace; you ought not to be angry with me)
+**Word-by-word:** यत् (acc. sg. n. — whatever) · मया (instr. sg. — by me) · अपकृतम् (nom. sg. n. — wrong done) · मोहात् (abl. sg. m. — from delusion) · अज्ञानात् (abl. sg. n. — from ignorance) · ऋषिसत्तम (voc. sg. m. — O best of sages) · प्रसादये (pres. 1 sg. of caus. pra-√sad — I propitiate) · त्वाम् (acc. sg. — you) · तत्र (indecl. — therein) · अहम् (nom. sg. — I) · न (indecl. — not) · मे (gen. sg. — me) · त्वम् (nom. sg. — you) · क्रोद्धुम् (inf. of √krudh — to be angry; printed क्रोद्दुम्) · अर्हसि (pres. 2 sg. of √arh — you ought)
 
 **Imagery, sound & craft:** *mohāt ajñānāt* — from delusion, from ignorance: the king pleads his own blindness as the whole of his defence.
 
@@ -85,7 +85,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Vaiśampāyana said: thus addressed by the king, the sage made grace; the king then lowered him, grace obtained.
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *evam uktaḥ tataḥ rājñā prasādam akarot muniḥ* (addressed thus by the king, the sage showed grace) · *kṛta-prasādaṃ rājā taṃ tataḥ samavatārayat* (when the sage had granted his pardon, the king had him lowered from the stake)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · ततः (indecl. — then) · राज्ञा (instr. sg. m. — by the king) · प्रसादम् (acc. sg. m. — grace) · अकरोत् (imperf. 3 sg. of √kṛ — made) · मुनिः (nom. sg. m. — sage) · कृतप्रसादम् (acc. sg. m. — one who had granted grace) · राजा (nom. sg. m. — king) · तम् (acc. sg. m. — him) · ततः (indecl. — then) · समवतारयत् (imperf. 3 sg. of caus. sam-ava-√tṝ — had him lowered)
 
 **Imagery, sound & craft:** Pardon precedes descent: *kṛta-prasādam* — grace made first, then the lowering — mercy as the rope's precondition.
 
@@ -101,7 +101,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Having lowered [him] from the stake-tip, he tried to pull that stake out; and unable to pull [it] out, he cut the stake at the base.
 
-**Word-by-word:** *avatārya ca śūla-agrāt tat śūlaṃ niścakarṣa ha* (having lowered him from the tip of the stake, the king tried to pull that stake out) · *aśakruvan ca niṣk-kraṣṭuṃ śūlaṃ mūle sa cicchide* (and unable to draw it forth, he cut the stake off at its base)
+**Word-by-word:** अवतार्य (gerund of caus. ava-√tṝ — having lowered) · च (indecl. — and) · शूलाग्रात् (abl. sg. n. — from the stake-tip) · तत् (acc. sg. n. — that) · शूलम् (acc. sg. n. — stake) · निश्चकर्ष (perf. 3 sg. of nis-√kṛṣ — pulled out) · ह (indecl. — indeed) · अशक्नुवन् (nom. sg. m. pres. ptc. of √śak — unable; printed अशक्रुवंश्) · च (indecl. — and) · निष्क्रष्टुम् (inf. of nis-√kṛṣ — to draw out) · शूलम् (acc. sg. n. — stake) · मूले (loc. sg. n. — at the base) · सः (nom. sg. m. — he) · चिच्छिदे (perf. 3 sg. of √chid — cut)
 
 **Imagery, sound & craft:** The extraction fails — the stake is part of the man now; surgery becomes amputation of the wood at the flesh.
 
@@ -117,7 +117,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** He thus wandered with the stake lodged within; moving with the barb lodged between neck and flank, the sage conducted himself; "let me be a flower-vessel-bearer" — thus absorbed in thought he became.
 
-**Word-by-word:** *saḥ tathā antargatena eva śūlena vyacarat muniḥ* (thus that sage wandered about with the stake still lodged within his body) · *kaṇṭha-pārśva-antara-sthena śaṅkunā muniḥ ācarat* (moving with the barb remaining inside near his neck and flank, he conducted himself) · *puṣpa-bhājana-dhārī syāt iti cintā-paraḥ abhavat* (he stayed absorbed in the thought that he might still bear a vessel of flowers)
+**Word-by-word:** सः (nom. sg. m. — he) · तथा (indecl. — thus) · अन्तर्गतेन (instr. sg. n. — gone within) · एव (indecl. — still) · शूलेन (instr. sg. n. — stake) · व्यचरत् (imperf. 3 sg. of vi-√car — wandered) · मुनिः (nom. sg. m. — sage) · कण्ठपार्श्वान्तरस्थेन (instr. sg. n. — situated within neck and flank: कण्ठ throat + पार्श्व side + अन्तर inside + स्थ situated; printed कण्ठपार्चान्तर) · शङ्कुना (instr. sg. m. — with the stake-barb; printed शङ्कना) · मुनिः (nom. sg. m. — sage) · आचरत् (imperf. 3 sg. of ā-√car — conducted himself) · पुष्पभाजनधारी (nom. sg. m. — bearing a flower-vessel: पुष्प flower + भाजन vessel + धारिन् bearing) · स्यात् (opt. 3 sg. of √as — might be) · इति (indecl. — thus) · चिन्तापरः (nom. sg. m. — absorbed in thought) · अभवत् (imperf. 3 sg. of √bhū — became)
 
 **Imagery, sound & craft:** *cintā-paraḥ abhavat* — absorbed in the thought: even impaled, the sage's mind turns to flowers, austerity imagining its own gentle object.
 
@@ -133,7 +133,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** And he, by extreme austerity, conquered worlds hard for others to attain.
 
-**Word-by-word:** *saḥ ca ati-tapasā lokān vijigye durlabhān paraiḥ* (and through that extraordinary austerity he conquered worlds hard for others to attain)
+**Word-by-word:** सः (nom. sg. m. — he) · च (indecl. — and) · अतितपसा (instr. sg. n. — extraordinary austerity: अति beyond + तपस् austerity) · लोकान् (acc. pl. m. — worlds) · विजिग्ये (perf. 3 sg. of vi-√ji — conquered) · दुर्लभान् (acc. pl. m. — hard to obtain) · परैः (instr. pl. m. — by others)
 
 **Imagery, sound & craft:** A one-line verse of cosmic yield: *durlabhān paraiḥ* — hard for others: the stake's pain converted directly into worlds.
 
@@ -149,7 +149,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** "Aṇīmāṇḍavya" — thus he is sung in the worlds thenceforth. That brāhmaṇa, knower of the supreme truth, having gone to Dharma's abode…
 
-**Word-by-word:** *aṇīmāṇḍavya iti ca tataḥ lokeṣu gīyate* (thenceforth he has been celebrated throughout the worlds as Aṇīmāṇḍavya) · *saḥ gatvā sadanaṃ vipraḥ dharmasya paramārtha-vit* (that brāhmaṇa, knower of the supreme truth, went to the abode of Dharma)
+**Word-by-word:** अणीमाण्डव्यः (nom. sg. m. — Aṇīmāṇḍavya) · इति (indecl. — thus) · च (indecl. — and) · ततः (indecl. — thenceforth) · लोकेषु (loc. pl. m. — in the worlds) · गीयते (pres. pass. 3 sg. of √gai — is sung) · सः (nom. sg. m. — he) · गत्वा (gerund of √gam — having gone) · सदनम् (acc. sg. n. — abode) · विप्रः (nom. sg. m. — brāhmaṇa) · धर्मस्य (gen. sg. m. — of Dharma) · परमार्थवित् (nom. sg. m. — knower of the supreme truth: परम supreme + अर्थ truth + विद् knower)
 
 **Imagery, sound & craft:** *aṇi-* — "point" prefixed to the name: the stake's tip renames the man; he is sung henceforth by his wound.
 
@@ -167,7 +167,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Then, seeing Dharma seated on his seat, the lord reproached [him]: "What indeed [was] that wicked deed committed by me unknowingly…?"
 
-**Word-by-word:** *āsana-sthaṃ tataḥ dharmaṃ dṛṣṭvā upālabhata prabhum* (seeing Lord Dharma seated upon his throne, he reproached him) · *kiṃ nu tat duṣkṛtaṃ karma mayā kṛtam ajānatā* ("what, pray, was that wicked deed committed by me unknowingly")
+**Word-by-word:** आसनस्थम् (acc. sg. m. — seated on the seat) · ततः (indecl. — then) · धर्मम् (acc. sg. m. — Dharma; printed धर्म) · दृष्ट्या (instr. sg. f. — with a look) · उपालभत (imperf. 3 sg. of upa-ā-√labh — reproached) · प्रभुम् (acc. sg. m. — lord) · किम् (indecl. — what) · नु (indecl. — pray) · तत् (nom. sg. n. — that) · दुष्कृतम् (nom. sg. n. — wicked; printed दष्कृतं) · कर्म (nom. sg. n. — deed) · मया (instr. sg. — by me) · कृतम् (nom. sg. n. — done) · अजानता (instr. sg. m. — by one not knowing)
 
 **Imagery, sound & craft:** *upālabhata* — he reproached: the victorious ascetic arrives at heaven's court as a plaintiff, not a supplicant.
 
@@ -183,7 +183,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** "…of which this fruit-ripening, such, has been met by me? Swiftly tell me the truth — behold my austerity's power!"
 
-**Word-by-word:** *yasya iyaṃ phala-nirvṛttiḥ īdṛśī āsāditā mayā* ("of which this dreadful ripening of fruit has been met by me") · *śīghram ācakṣva me tattvaṃ paśya me tapasaḥ balam* ("tell me the truth swiftly — behold the power of my austerity")
+**Word-by-word:** यस्य (gen. sg. n. — of which) · इयम् (nom. sg. f. — this) · फलनिर्वृत्तिः (nom. sg. f. — fruition: फल fruit + निर्वृत्ति accomplishment) · ईदृशी (nom. sg. f. — such) · आसादिता (nom. sg. f. — met with) · मया (instr. sg. — by me) · शीघ्रम् (indecl. — swiftly) · आचक्ष्व (imper. 2 sg. of ā-√cakṣ — tell) · मे (gen. sg. — to me) · तत्त्वम् (acc. sg. n. — truth) · पश्य (imper. 2 sg. of √paś — behold; printed पव्य) · मे (gen. sg. — my) · तपसः (gen. sg. n. — austerity) · बलम् (acc. sg. n. — power)
 
 **Imagery, sound & craft:** *paśya me tapasaḥ balam* — "behold my austerity's power": the demand carries a threat in its courtesy.
 
@@ -199,7 +199,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Dharma said: "Grass-stalks were thrust by you into the tails of little winged insects; the fruit of that deed of yours has come upon you, O austerity-rich one…"
 
-**Word-by-word:** *dharma uvāca* (Dharma said) · *pataṅgikānāṃ pucchesu tvayā iṣīkā praveśitā* (grass-stalks were thrust by you into the tails of little winged insects) · *karmaṇaḥ tasya te prāptaṃ phalam etat tapo-dhana* (it is the fruit of that very deed that has come to you, O ascetic rich in austerity)
+**Word-by-word:** पतङ्गिकानाम् (gen. pl. f. — of little insects) · पुच्छेषु (loc. pl. m. — in the tails) · त्वया (instr. sg. — by you) · इषीका (nom. sg. f. — grass-stalk) · प्रवेशिता (nom. sg. f. — thrust) · कर्मणः (gen. sg. n. — of the deed) · तस्य (gen. sg. n. — that) · ते (gen. sg. — to you) · प्राप्तम् (nom. sg. n. — obtained) · फलम् (nom. sg. n. — fruit) · एतत् (nom. sg. n. — this) · तपोधन (voc. sg. m. — O austerity-rich one)
 
 **Imagery, sound & craft:** The cosmic ledger opened at a childhood cruelty: grass-stalks in insect-tails, itemized across lifetimes by Justice himself.
 
@@ -215,7 +215,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** "Just as even a tiny thing given in charity becomes manifold in fruit, so too, O brāhmaṇa-seer, does adharma give fruit of abundant suffering."
 
-**Word-by-word:** *svalpam eva yathā dattaṃ dānaṃ bahu-guṇaṃ bhavet* (just as even a tiny gift bestowed in charity yields manifold reward) · *adharma evaṃ vipra-ṛṣe bahu-duḥkha-phala-pradaḥ* (so too, O brāhmaṇa-seer, does adharma yield a fruit of abundant suffering)
+**Word-by-word:** स्वल्पम् (nom. sg. n. — very small) · एव (indecl. — even) · यथा (indecl. — just as) · दत्तम् (nom. sg. n. — given) · दानम् (nom. sg. n. — gift) · बहुगुणम् (nom. sg. n. — manifold) · भवेत् (opt. 3 sg. of √bhū — may be) · अधर्मः (nom. sg. m. — adharma) · एवम् (indecl. — thus) · विप्रर्षे (voc. sg. m. — O brāhmaṇa-seer; printed विप्रषे) · बहुदुःखफलप्रदः (nom. sg. m. — yielding abundant sorrow as fruit: बहु much + दुःख sorrow + फल fruit + प्रद yielding)
 
 **Imagery, sound & craft:** The proportion inverted: tiny gift, manifold return; tiny transgression, abundant suffering — karma as an exchange rate.
 
@@ -233,7 +233,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Aṇīmāṇḍavya said: "At what time was that done by me? Tell [me] truly." By him, by Dharma-rāja, it was said: "In childhood [it was] done by you."
 
-**Word-by-word:** *aṇīmāṇḍavya uvāca* (Aṇīmāṇḍavya said) · *kasmin kāle mayā tat tu kṛtaṃ brūhi yathā-tatham* ("tell me truthfully at what time I did that") · *tena uktaṃ dharma-rājena bāla-bhāve tvayā kṛtam* (he was answered by Dharma-rāja: "it was done by you in childhood")
+**Word-by-word:** कस्मिन् (loc. sg. m. — at what) · काले (loc. sg. m. — time) · मया (instr. sg. — by me) · तत् (nom. sg. n. — that) · तु (indecl. — but) · कृतम् (nom. sg. n. — done) · ब्रूहि (imper. 2 sg. of √brū — tell) · यथातथम् (indecl. — exactly) · तेन (instr. sg. m. — by him) · उक्तम् (nom. sg. n. — said) · धर्मराजेन (instr. sg. m. — by Dharma-rāja) · बालभावे (loc. sg. m. — in childhood) · त्वया (instr. sg. — by you) · कृतम् (nom. sg. n. — done)
 
 **Imagery, sound & craft:** *bāla-bhāve* — "in childhood-state": two words that convert the trial into a plea about infancy.
 
@@ -249,7 +249,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Aṇīmāṇḍavya said: "For a child, whatever he does from birth up to the twelfth year — it shall not be adharma therein, for he does not yet discern the directions…"
 
-**Word-by-word:** *aṇīmāṇḍavya uvāca* (Aṇīmāṇḍavya said) · *bālaḥ hi dvādaśāt varṣāt janmataḥ yat kariṣyati* (whatever a child does up to the twelfth year from birth) · *na bhaviṣyati adharmaḥ atra na prajñāsyati vai diśaḥ* (shall not be adharma therein, for he does not yet discern the directions)
+**Word-by-word:** बालः (nom. sg. m. — child) · हि (indecl. — indeed) · द्वादशात् (abl. — from twelve) · वर्षात् (abl. sg. n. — year) · जन्मतः (abl. sg. n. — from birth) · यत् (acc. sg. n. — whatever) · करिष्यति (fut. 3 sg. of √kṛ — does) · न (indecl. — not) · भविष्यति (fut. 3 sg. of √bhū — shall be) · अधर्मः (nom. sg. m. — sin) · अत्र (indecl. — herein) · न (indecl. — not) · प्रज्ञास्यति (fut. 3 sg. of pra-√jñā — discerns) · वै (indecl. — indeed) · दिशः (acc. pl. f. — directions)
 
 **Imagery, sound & craft:** The repaired verse states the doctrine whole: twelve years, no adharma — infancy as a jurisdiction where karma does not yet sit.
 
@@ -265,7 +265,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** "…for even a slight offense, a great punishment was imposed on me by you; and the slaying of a brāhmaṇa is graver even than the slaying of all beings…"
 
-**Word-by-word:** *alpe aparādhe api mahān mama daṇḍaḥ tvayā dhṛtaḥ* (for a trivial offense you have imposed a massive punishment upon me) · *garīyān brāhmaṇa-vadhaḥ sarva-bhūta-vadhāt api* (harming a brāhmaṇa is graver even than the slaying of all other creatures)
+**Word-by-word:** अल्पे (loc. sg. m. — in a small) · अपराधे (loc. sg. m. — offence) · अपि (indecl. — even) · महान् (nom. sg. m. — great) · मम (gen. sg. — my) · दण्डः (nom. sg. m. — punishment) · त्वया (instr. sg. — by you) · धृतः (nom. sg. m. — imposed) · गरीयान् (nom. sg. m. — graver) · ब्राह्मणवधः (nom. sg. m. — killing a brāhmaṇa; printed त्राह्मणवधः) · सर्वभूतवधात् (abl. sg. m. — than the killing of all beings) · अपि (indecl. — even)
 
 **Imagery, sound & craft:** *alpe…mahān* — slight offense, massive punishment: the disproportion named before it is sentenced.
 
@@ -281,7 +281,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** "Therefore, O Dharma, as a mortal you shall be born in a śūdra womb. Today I establish in the world a boundary regarding the ripening of karmic fruit…"
 
-**Word-by-word:** *śūdra-yonau ataḥ dharma mānuṣaḥ saṃbhaviṣyasi* (therefore, O Dharma, you shall be born as a mortal in a śūdra womb) · *maryādāṃ sthāpayāmi adya loke karma-phala-udayām* (today I establish a boundary in the world regarding the ripening of karmic fruits)
+**Word-by-word:** शूद्रयोनौ (loc. sg. f. — in a śūdra womb) · अतः (indecl. — therefore) · धर्म (voc. sg. m. — O Dharma) · मानुषः (nom. sg. m. — mortal) · संभविष्यसि (fut. 2 sg. of sam-√bhū — you shall be born) · मर्यादाम् (acc. sg. f. — boundary) · स्थापयामि (pres. 1 sg. of caus. √sthā — I establish) · अद्य (indecl. — today) · लोके (loc. sg. m. — in the world) · कर्मफलोदयाम् (acc. sg. f. — concerning the rise of karmic fruit: कर्म deed + फल fruit + उदय rise)
 
 **Imagery, sound & craft:** *maryādāṃ sthāpayāmi adya* — "today I establish a boundary": the curse issues as legislation, a new limit drawn on karma's empire.
 
@@ -299,7 +299,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** "Up to the fourteenth year there shall be no sin; for those who do wrong beyond [that], guilt indeed shall be…"
 
-**Word-by-word:** *ā caturdaśakāt varṣāt na bhaviṣyati pātakam* (up to the fourteenth year there shall be no sin) · *parataḥ kurvatām eva doṣaḥ eva bhaviṣyati* (only for those who commit wrong beyond that age shall there be guilt)
+**Word-by-word:** आ (indecl. — up to) · चतुर्दशकात् (abl. sg. n. — fourteenth) · वर्षात् (abl. sg. n. — year; printed हर्षान्) · न (indecl. — not) · भविष्यति (fut. 3 sg. of √bhū — shall be) · पातकम् (nom. sg. n. — sin) · परतः (indecl. — beyond) · कुर्वताम् (gen. pl. m. pres. ptc. of √kṛ — of those doing) · एव (indecl. — only) · दोषः (nom. sg. m. — fault) · एव (indecl. — indeed) · भविष्यति (fut. 3 sg. of √bhū — shall be)
 
 **Imagery, sound & craft:** The boundary drawn at fourteen: childhood's immunity extended two years past the plea — law made more merciful than its author asked.
 
@@ -315,7 +315,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** Vaiśampāyana said: by this offense, through the curse of that great-souled one, Dharma was born in a śūdra womb in Vidura's form…
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *etena tu aparādhena śāpāt tasya mahātmanaḥ* (because of that offense and through the curse of that great-souled sage) · *dharmaḥ vidura-rūpeṇa śūdra-yonau ajāyata* (Dharma was born in a śūdra womb in the form of Vidura)
+**Word-by-word:** एतेन (instr. sg. m. — by this) · तु (indecl. — and) · अपराधेन (instr. sg. m. — offence) · शापात् (abl. sg. m. — from the curse) · तस्य (gen. sg. m. — of that) · महात्मनः (gen. sg. m. — great-souled) · धर्मः (nom. sg. m. — Dharma; printed धर्मों) · विदुररूपेण (instr. sg. n. — in the form of Vidura) · शूद्रयोनौ (loc. sg. f. — in a śūdra womb) · अजायत (imperf. 3 sg. pass. of √jan — was born)
 
 **Imagery, sound & craft:** The curse cashed as biography: heaven's judge descends into the Kuru household as its wisest servant.
 
@@ -331,7 +331,7 @@ Vaiśampāyana said: then that tiger among sages spoke to those ascetics rich in
 
 **What happens:** …skilled in dharma and in artha, free of greed and anger, far-seeing, devoted to calm, intent on the Kurus' welfare.
 
-**Word-by-word:** *dharme ca arthe ca kuśalaḥ lobha-krodha-vivarjitaḥ* (skilled in both dharma and artha, free from greed and anger) · *dīrgha-darśī śama-paraḥ kurūṇāṃ ca hite rataḥ* (far-sighted, devoted to equanimity, ever intent upon the welfare of the Kurus)
+**Word-by-word:** धर्मे (loc. sg. m. — in dharma; printed धरमें) · च (indecl. — and) · अर्थे (loc. sg. m. — in artha; printed चारथे) · च (indecl. — and) · कुशलः (nom. sg. m. — skilled) · लोभक्रोधविवर्जितः (nom. sg. m. — free from greed and anger) · दीर्घदर्शी (nom. sg. m. — far-sighted) · शमपरः (nom. sg. m. — devoted to peace) · कुरूणाम् (gen. pl. m. — of the Kurus) · च (indecl. — and) · हिते (loc. sg. n. — in welfare) · रतः (nom. sg. m. — devoted)
 
 **Imagery, sound & craft:** The epithet-catalogue of the incarnate god: skilled, free, far-seeing, calm, welfare-intent — Vidura's whole career in one line.
 

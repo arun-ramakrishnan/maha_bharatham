@@ -20,7 +20,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Crowded with diverse trees, well-blazing with fire — that incomparable hermitage the illustrious [king] honoured then.
 
-**Word-by-word:** *nānā-vṛkṣa-samākīrṇaṃ samprajvalita-pāvakam* (crowded with diverse trees, blazing with sacred fires) · *taṃ tadā apratimaṃ śrīmān āśramaṃ pratyapūjayat* (that incomparable hermitage the illustrious [king] honoured then).
+**Word-by-word:** नानावृक्षसमाकीर्णम् (acc. sg. m. — filled with various trees: नाना + वृक्ष + समाकीर्ण) · संप्रज्वलितपावकम् (acc. sg. m. — with well-blazing fire: संप्रज्वलित + पावक; printed संप्रज्लितपावकम्) · तम् (acc. sg. m. — that) · तदा (indecl. — then) · अप्रतिमम् (acc. sg. m. — unequalled) · श्रीमान् (nom. sg. m. — glorious) · आश्रमम् (acc. sg. m. — hermitage) · प्रत्यपूजयत् (imperf. 3 sg. of prati-√pūj — honoured)
 
 **Imagery, sound & craft:** Trees and fires frame the compound pair — green multitude outside, altar flame inside: the hermitage is both forest and temple.
 
@@ -34,7 +34,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Surrounded by ascetics and Vālakhilyas, joined with hosts of *muni*s, with many fire-houses, strewn with flower-beds…
 
-**Word-by-word:** *yatibhir vālakhyaiś ca vṛtaṃ muni-gaṇānvitam* (surrounded by ascetics and Vālakhilya sages, accompanied by hosts of *muni*s) · *agnāgāraiś ca bahubhiḥ puṣpa-saṃstara-saṃstṛtam* (with numerous fire-sanctuaries, strewn with beds of flowers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two -tas participial adjectives pile the scene's occupants: persons first (ascetics, hosts), then architecture (fire-houses, flower-beds).
 
@@ -48,7 +48,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Exceedingly shining with great *kaccha* [groves] and vast [woods], on both sides of the sacred, sweet-watered river Mālinī, O king…
 
-**Word-by-word:** *mahā-kacchair vṛddhair ca vibh_rājitam atīva ca* (exceedingly resplendent with great *kaccha* groves and vast woods) · *mālinīm abhito rājan nadīṃ puṇyāṃ sukha-udakām* (on both sides, O king, of the sacred, sweet-watered river Mālinī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Abhitaḥ*, "on both sides," makes the river the hermitage's axis: landscape organized around water.
 
@@ -62,7 +62,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Thronged with manifold flocks of birds, charming as a penance-grove — beholding there fierce beasts made gentle, he attained delight.
 
-**Word-by-word:** *naika-pakṣi-gaṇa-ākīrṇāṃ tapovana-manoramām* (thronged with flocks of diverse birds, enchanting as a penance-grove) · *tatra vyāla-mṛgān saumyān paśyan prītim avāpa saḥ* (beholding fierce wild beasts rendered gentle there, he felt joy).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vyāla*, fierce serpent/beast, softened to *saumya*, gentle: one adjective undoes the other's savagery — the grove tames by atmosphere.
 
@@ -78,7 +78,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** And that peerless-chariot-warrior, illustrious, approached that hermitage — god-realm-like, wholly charming on every side.
 
-**Word-by-word:** *taṃ cāprati-rathaḥ śrīmān āśramaṃ pratyapadyata* (that illustrious one, peerless in chariot-war, approached the hermitage) · *deva-loka-pratīkāśaṃ sarvataḥ su-manoharam* (resembling the gods' realm, wholly captivating on every side).
+**Word-by-word:** तम् (acc. sg. m. — that) · च (indecl. — and) · अप्रतिरथः (nom. sg. m. — unequalled in battle: अ + प्रतिरथ) · श्रीमान् (nom. sg. m. — glorious) · आश्रमम् (acc. sg. m. — hermitage) · प्रत्यपद्यत (imperf. 3 sg. of prati-√pad — approached) · देवलोकप्रतीकाशम् (acc. sg. m. — resembling the world of gods: देवलोक + प्रतीकाश) · सर्वतः (indecl. — on all sides) · सुमनोहरम् (acc. sg. m. — very charming)
 
 **Imagery, sound & craft:** *Aprati-ratha*, "without rival in chariot," transfers battlefield rank to pilgrimage: the unconquered warrior comes as guest.
 
@@ -92,7 +92,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** And the river, hermitage-clinging, of sacred water, he saw — abiding there as mother, as it were, of all breath-bearers.
 
-**Word-by-word:** *nadīṃ cāśrama-saṃśliṣṭāṃ puṇya-toyāṃ dadarśa saḥ* (he beheld the river, clinging close to the hermitage, of sacred water) · *sarva-prāṇa-bhṛtāṃ tatra jananiṃ iva dhiṣṭhitām* (abiding there like the mother of all living creatures).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Janani iva*, "like a mother": the river is kin first, scenery second — nurture precedes beauty in the description (vv.27–28).
 
@@ -106,7 +106,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** With *cakravāka*-bird sandbanks, flower-and-foam-streaming, with bands of Kinnaras as dwellers, attended by monkeys…
 
-**Word-by-word:** *sa-cakravāka-pulināṃ puṣpa-phena-pravāhinīm* (with *cakravāka*-bird sandbanks, carrying flower-petal and foam streams) · *sa-kinnara-gaṇa-āvāsāṃ vānara-niṣevitām* (inhabited by bands of Kinnaras, frequented by monkeys).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Species succeed each other like verses in a choir — birds, foam, Kinnaras, monkeys — the riverbank as populated commons.
 
@@ -120,7 +120,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Resounding with sacred recitation, adorned with sandbanks, frequented by rutting elephants, tigers, lordly serpents.
 
-**Word-by-word:** *puṇya-svādhyāya-saṃghuṣṭāṃ pulinaiḥ upaśobhitām* (resounding with sacred recitation, graced with sandbanks) · *matta-vāraṇa-śārdūla-bhujagendra-niṣevitām* (frequented by rutting elephants, tigers, and lordly serpents).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Sound crowns the catalogue: after species, *saṃghuṣṭā*, made to resound — the riverbank is audible sanctity.
 
@@ -136,7 +136,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** On its bank [stood] the blessed great-souled Kāśyapa's charming foremost hermitage, served by hosts of great seers.
 
-**Word-by-word:** *tasyās tīre bhagavataḥ kāśyapasya mahātmanaḥ* (upon its bank, of the blessed great-souled Kāśyapa) · *āśrama-pravaraṃ ramyaṃ maharṣi-gaṇa-sevitam* (the charming foremost hermitage, served by hosts of great sages).
+**Word-by-word:** तस्याः (gen. sg. f. — of that river) · तीरे (loc. sg. m. — on the bank) · भगवतः (gen. sg. m. — of the blessed) · काश्यपस्य (gen. sg. m. — of Kaśyapa) · महात्मनः (gen. sg. m. — great-souled) · आश्रमप्रवरम् (acc. sg. m. — excellent hermitage) · रम्यम् (acc. sg. m. — charming) · महर्षिगणसेवितम् (acc. sg. m. — served by hosts of great sages: महर्षि + गण + सेवित)
 
 **Imagery, sound & craft:** *Āśrama-pravara*, "foremost hermitage," is the passage's superlative refrain (vv.25, 29, 52) — rank asserted by repetition.
 
@@ -150,7 +150,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** The river linked with the hermitage, and having seen the hermitage-site thus, he made his mind then for entering.
 
-**Word-by-word:** *nadīm āśrama-sambaddhāṃ dṛṣṭvā āśrama-padaṃ tathā* (the river linked with the hermitage, and the hermitage-precinct, having seen thus) · *cakāra abhipraveśāya matiṃ sa nṛpatis tadā* (the king then made his mind for entering).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Matiṃ cakāra*, "made his mind": resolve is manufactured from sight — seeing becomes deciding.
 
@@ -164,7 +164,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Adorned by the island-possessing Mālinī of lovely banks, like Nara-Nārāyaṇa's station adorned by the Gaṅgā, as it were.
 
-**Word-by-word:** *alaṅgataṃ dvīpavatyā mālinyā ramya-tīrayā* (adorned by the island-studded Mālinī, of lovely banks) · *nara-nārāyaṇa-sthānaṃ gaṅgayā iva upaśobhitam* (like the station of Nara and Nārāyaṇa, graced by the Gaṅgā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The simile doubles the sacred geography: Mālinī is to this hermitage as Gaṅgā is to Badarī — a river's local divinity by analogy.
 
@@ -178,7 +178,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Resounding with rutting peacocks, he entered the great forest; that bull among men, having approached the Caitraratha-resembling [grove]…
 
-**Word-by-word:** *matta-barhiṇa-saṃghuṣṭaṃ praviveśa mahad vanam* (resounding with exultant peacocks, he entered the great forest) · *tat sa caitraratha-prakhyaṃ samupetya nararṣabhaḥ* (that bull among men, having approached the Caitraratha-like [grove]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Peacock-cry opens the forest like a curtain: sound precedes entry, as recitation preceded sight (v.28).
 
@@ -192,7 +192,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Exceedingly virtue-endowed, and indescribable in radiance — to behold the great seer Kāśyapa, Kaṇva the austerity-rich…
 
-**Word-by-word:** *atīva guṇa-sampannam anirdeśyaṃ ca varcasā* (exceedingly endowed with virtues, indescribable in radiance) · *maharṣiṃ kāśyapaṃ draṣṭum atha kaṇvaṃ tapodhanam* (in order to behold the great sage Kāśyapa, Kaṇva, rich in austerity, as printed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anirdeśya*, "not to be pointed out": radiance exceeds designation — the grove defeats its own description at the climax.
 
@@ -208,7 +208,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** The bannered [army], horse-crowded, dense with foot and elephants — having stationed at the forest-door, he spoke this to [the army].
 
-**Word-by-word:** *dhvajinīm aśva-saṃbādhāṃ padāti-gaja-saṅkulām* (the bannered [host], crowded with horses, dense with infantry and elephants) · *avasthāpya vanadvāri senām idam uvāca saḥ* (having stationed [it] at the forest's entrance, he spoke thus to the army).
+**Word-by-word:** ध्वजिनीम् (acc. sg. f. — army) · अश्वसंबाधाम् (acc. sg. f. — crowded with horses: अश्व + संबाध) · पदातिगजसङ्कुलाम् (acc. sg. f. — full of infantry and elephants: पदाति + गज + सङ्कुल) · अवस्थाप्य (gerund of ava-√sthā — having stationed) · वनद्वारि (loc. sg. n. — at the forest gate: वन + द्वार; printed वनद्धारि) · सेनाम् (acc. sg. f. — army) · इदम् (acc. sg. n. — this) · उवाच (perf. 3 sg. of √vac — said) · सः (nom. sg. m. — he)
 
 **Imagery, sound & craft:** War-mass is parked at the threshold: *vanadvāri*, at the forest-door, draws the line between campaign and pilgrimage.
 
@@ -222,7 +222,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** To behold the stainless *muni*, austerity-rich Kāśyapa, I shall go; stay here until my coming.
 
-**Word-by-word:** *muniṃ virajasaṃ draṣṭuṃ gamiṣyāmi tapodhanam* (I shall go to behold the stainless, austerity-rich *muni*) · *kāśyapaṃ sthīyatām atra yāvad āgamanaṃ mama* (Kāśyapa — stay here until my return).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Virajasa*, "stainless/dustless," repeats the path-epithet of 1.87.36 (*virajāḥ panthāḥ*): purity vocabulary travels from road to sage.
 
@@ -236,7 +236,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Having reached that Nandana-resembling forest, the lord of men — the king cast off hunger and thirst, and attained abundant joy.
 
-**Word-by-word:** *tad vanaṃ nandana-prakhyam āsādya manujeśvaraḥ* (having reached that forest resembling Nandana, the lord of men) · *kṣut-pipāse jahau rājā mudaṃ ca avāpa puṣkalām* (the king cast off hunger and thirst, and attained abundant joy).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Bodily appetites drop at the forest's edge like the army did: *kṣut-pipāse jahau*, he abandoned hunger-thirst.
 
@@ -250,7 +250,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** With minister, royal marks having laid aside, the lord of men — and with priest as aid — went to the supreme hermitage…
 
-**Word-by-word:** *sa-amātyo rāja-liṅgāni saṃupahṛtya narādhipaḥ* (with his minister, having laid aside the royal insignia, the lord of men) · *purohita-sahāyaś ca jagāma āśramam uttamam* (and aided by his priest, proceeded to the supreme hermitage).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Rāja-liṅgāni saṃupahṛtya* — insignia actively deposited: kingship is taken off like armour before audience.
 
@@ -266,7 +266,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Eager to see that seer, austerity-mass, imperishable — having looked upon the Brahmā-realm-like hermitage, resounding with bee-humming, filled with diverse Brahmin-hosts…
 
-**Word-by-word:** *didṛkṣus tatra tam ṛṣiṃ tapo-rāśim athāvyayam* (eager to behold that seer there, a mass of austerity, imperishable) · *brahma-loka-pratīkāśam āśramaṃ so ’bhivīkṣya ha* (having looked upon that Brahmā-realm-like hermitage) · *ṣaṭpada-udgīta-saṃghuṣṭaṃ nānā-dvija-gaṇāyutam* (resounding with bee-humming, filled with diverse hosts of Brahmins).
+**Word-by-word:** दिदृक्षुः (nom. sg. m. desid. of √dṛś — wishing to see) · तम (printed त्र) · ऋषिम् (acc. sg. m. — sage) · तपोराशिम् (acc. sg. m. — mass of austerity: तपस् + राशि) · अथ (indecl. — then) · अव्ययम् (acc. sg. m. — imperishable) · ब्रह्मलोकप्रतीकाशम् (acc. sg. m. — resembling the world of Brahman: ब्रह्मलोक + प्रतीकाश) · आश्रमम् (acc. sg. m. — hermitage) · सः (nom. sg. m. — he) · अभिवीक्ष्य (gerund of abhi-vi-√īkṣ — having looked at) · ह (indecl. — indeed) · षड्वदोद्रीतसंघुष्टम् (acc. sg. m. — resounding with raised cries? printed षद्वदोद्रीतसंघुष्टं, corrupt) · नानाद्विजगणायुतम् (acc. sg. m. — filled with groups of various twice-born: नाना + द्विज + गण + आयुत; printed नानाद्धिजगणायुतम्)
 
 **Imagery, sound & craft:** *Tapo-rāśi*, "austerity-mass/heaped austerity": the sage is envisaged as accumulation, a stored quantity of merit awaiting sight.
 
@@ -280,7 +280,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Wide-eyed with wonder, the king became delighted; and the man-tiger heard *ṛcas* urged forth by foremost Ṛgvedic [scholars] with *pada* and *krama* amid the rites spread out here…
 
-**Word-by-word:** *vismaya-utphulla-nayano rājā prīto babhūva* (with eyes wide in wonder, the king became delighted) · *ṛco bahvṛca-mukhyaiś ca preryamāṇāḥ pada-kramaiḥ* (Ṛgvedic hymns urged forth by foremost Ṛgvedic scholars, with *pada* and *krama*) · *śuśrāva manuja-vyāghro vitatesv iha karmasu* (that tiger among men heard, amid the sacrifices spread out here).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Manuja-vyāghra*, man-tiger, hears hymns: the predator-king is stilled into a listener, claws folded by recitation.
 
@@ -294,7 +294,7 @@ Crowded with diverse trees and blazing with sacred fires, that incomparable herm
 
 **What happens:** Graced by knowers of sacrifice-lore's limbs and knowers of Yajurveda, and by vow-disciplined seers with sweet Sāman songs.
 
-**Word-by-word:** *yajña-vidyā-aṅga-vidbhiś ca yajurvidbhiś ca śobhitam* (graced by knowers of the sacrifice-lore's auxiliary branches and by knowers of the Yajurveda) · *madhuraiḥ sāma-gītaiś ca ṛṣibhir niyata-vrataiḥ* (and by vow-disciplined seers with sweet Sāman melodies).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The Veda-triad completes in voice: *ṛc* heard (v.39), *yajus* known, *sāman* sweet — knowledge modulates into melody.
 

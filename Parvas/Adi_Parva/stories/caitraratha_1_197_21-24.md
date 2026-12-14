@@ -20,7 +20,7 @@ Group of verses 21–24 of adhyāya 197.
 
 **What happens:** you too are merely an instrument here in this sacrifice, O delight of Vasiṣṭha’s line. Therefore abandon this sacrifice—may all be well with you; let it be concluded!’
 
-**Word-by-word:** निमित्तभूतस्त्वं चात्र क्रतौ वासिष्ठनन्दन। तत्सत्रं मुञ्च भद्रं ते समाप्तमिदमस्तु ते
+**Word-by-word:** निमित्तभूतः (nom. sg. m. — become an instrument: निमित्त instrument + भूत become) · त्वम् (nom. sg. of त्वम् — you) · च (indecl. — and) · अत्र (indecl. — here) · क्रतौ (loc. sg. m. — in the sacrifice) · वासिष्ठनन्दन (voc. sg. m. — O joy of Vasiṣṭha's line: वासिष्ठ Vasiṣṭha's + नन्दन joy) · तत् (acc. sg. n. of तद् — that) · सत्रम् (acc. sg. n. — sacrifice) · मुञ्च (imper. 2 sg. of √मुच् — release) · भद्रम् (nom. sg. n. — blessing) · ते (dat. sg. of त्वम् — to you) · समाप्तम् (pp. nom. sg. n. of सम् + √आप् — completed) · इदम् (nom. sg. n. of इदम् — this) · अस्तु (imper. 3 sg. of √अस् — let it be) · ते (dat. sg. — for you)
 
 > गन्धर्व उवाच।
 
@@ -30,7 +30,7 @@ Group of verses 21–24 of adhyāya 197.
 
 **What happens:** Thus addressed by Pulastya and by the wise Vasiṣṭha, the great sage, son of Śakti, then brought the sacrifice to a close.
 
-**Word-by-word:** गन्धर्व उवाच।
+**Word-by-word:** गन्धर्वः (nom. sg. m. — the Gandharva) · उवाच (perf. 3 sg. of √वच् — said) · एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · पुलस्त्येन (instr. sg. m. — by Pulastya) · वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · च (indecl. — and) · धीमता (instr. sg. m. — wise) · तदा (indecl. — then) · समापयामास (periphrastic perf. 3 sg. causative of सम् + आ + √पद् — brought to a close) · सत्रम् (acc. sg. n. — sacrifice) · शाक्तः (nom. sg. m. — descendant of Śakti) · महामुनिः (nom. sg. m. — great sage)
 
 एवमुक्तः पुलस्त्येन वसिष्ठेन च धीमता। तदा समापयामास सत्रं शाक्तो महामुनिः
 
@@ -40,7 +40,7 @@ Group of verses 21–24 of adhyāya 197.
 
 **What happens:** The fire that had been kindled for the all-Rākṣasa sacrifice he then cast into the great forest on the northern slope of the Himavat.
 
-**Word-by-word:** सर्वराक्षससत्राय संभृतं पावकं तदा। उत्तरे हिमवत्पार्श्वे उत्ससर्ज महावने
+**Word-by-word:** सर्वराक्षससत्राय (dat. sg. n. — for the sacrifice of all rākṣasas: सर्व all + राक्षस rākṣasa + सत्र sacrifice) · संभृतम् (pp. acc. sg. m. of सम् + √भृ — gathered) · पावकम् (acc. sg. m. — fire) · तदा (indecl. — then) · उत्तरे (loc. sg. m. — in the northern) · हिमवत्पार्श्वे (loc. sg. m. — on the side of Himavat: हिमवत् Himavat + पार्श्व side) · उत्ससर्ज (perf. 3 sg. of उत् + √सृज् — cast forth) · महावने (loc. sg. n. — in the great forest: महा great + वन forest)
 
 > स तत्राद्यापि रक्षंसि वृक्षानस्मन एव च। भक्षयन्दृष्यते वह्धिः सदा पर्वणि पर्वणि
 
@@ -48,7 +48,7 @@ Group of verses 21–24 of adhyāya 197.
 
 **What happens:** There even to this day that fire is seen devouring Rākṣasas, trees, and rocks at every sacred lunar change ( _parvan_ ).
 
-**Word-by-word:** स तत्राद्यापि रक्षंसि वृक्षानस्मन एव च। भक्षयन्दृष्यते वह्धिः सदा पर्वणि पर्वणि
+**Word-by-word:** सः (nom. sg. m. of तद् — that fire) · तत्र (indecl. — there) · अद्यापि (indecl. — even today) · रक्षांसि (acc. pl. n. — rākṣasas) · वृक्षान् (acc. pl. m. — trees) · अश्मनः (printed अस्मन्, read अश्मनः; acc. pl. m. — rocks) · एव (indecl. — also) · च (indecl. — and) · भक्षयन् (pres. part. nom. sg. m. of √भक्ष् — devouring) · दृश्यते (pres. 3 sg. passive of √दृश् — is seen) · वह्निः (printed वह्धिः, read वह्निः; nom. sg. m. — fire) · सदा (indecl. — always) · पर्वणि (loc. sg. n. of पर्वन् — at each parvan) · पर्वणि (loc. sg. n. — at each parvan)
 
 **Imagery, sound & craft:** The verse(s) carry the narrative forward in the Kumbhakonam recension.
 

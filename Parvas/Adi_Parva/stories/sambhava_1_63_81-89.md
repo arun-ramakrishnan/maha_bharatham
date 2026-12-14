@@ -20,7 +20,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** Arjuna begets Babhruvāhana on Citrāṅgadā; the thirteen sons are counted.
 
-**Word-by-word:** *maṇalūrupati-kanyāyām* (on the daughter of the lord of Maṇalūru) · *citrāṅgadāyām* (on Citrāṅgadā) · *babhruvāhanaṃ nāma* (named Babhruvāhana) · *trayodaśa putrāḥ* (thirteen sons).
+**Word-by-word:** ततः (indecl. — then) · मणलूरुपतिकन्यायाम् (loc. sg. f. — in the daughter of the lord of Maṇalūru: मणलूरुपति + कन्या) · चित्राङ्गदायाम् (loc. sg. f. — Citrāṅgadā) · अर्जुनः (nom. sg. m. — Arjuna) · पुत्रम् (acc. sg. m. — son) · उत्पादयामास (perf. 3 sg. of caus. ut-√pad — produced) · बभ्रुवाहनम् (acc. sg. m. — Babhruvāhana; printed बभ्चुवाहनं) · नाम (indecl. — named) · एते (nom. pl. m. — these) · त्रयोदश (nom. pl. m. — thirteen) · पुत्राः (nom. pl. m. — sons) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas)
 
 **Imagery, sound & craft:** A census closes the proliferation.
 
@@ -34,7 +34,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** Abhimanyu marries Uttarā, Virāṭa's daughter, and a lifeless child is born.
 
-**Word-by-word:** *virāṭasya duhitaram* (Virāṭa's daughter) · *uttarām* (Uttarā) · *parāsuḥ garbhaḥ ajāyata* (a lifeless embryo was born).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The bare phrase "lifeless child" is more powerful for its brevity.
 
@@ -48,7 +48,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** Pṛthā takes the child; Vāsudeva vows to revive the six-month fetus by foot-touch.
 
-**Word-by-word:** *utsaṅge pratijagrāha* (received onto her lap) · *niyogāt puruṣottamasya* (at the command of the Supreme Person) · *ṣāṇmāsikam garbham* (a six-month fetus) · *pādasarśāt* (by the touch of the foot).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The grandmother's lap and the god's foot: tenderness and power.
 
@@ -62,7 +62,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** Vāsudeva revives him by foot-touch, invoking Abhimanyu's truth; Subhadrā names him.
 
-**Word-by-word:** *anantavīryam* (of boundless prowess) · *jāta eva ayam ajāyata* (he is born indeed) · *abhimanyoḥ satyena* (by the truth of Abhimanyu) · *pādasarśāt sajīvaḥ* (living from the foot-touch).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The "truth" of the dead father is invoked as a spell.
 
@@ -76,7 +76,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** Born when the line was wasted, he is named Parikṣit.
 
-**Word-by-word:** *parikṣīṇe kule jātaḥ* (born when the family was wasted) · *uttarāyām* (in Uttarā) · *parikṣit abhavat* (became Parikṣit).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The name "Parikṣit" (he who endures/looks about) is glossed as survival.
 
@@ -90,7 +90,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** Parikṣit marries Bhadravatī and begets Janamejaya, "Your Honour."
 
-**Word-by-word:** *bhadravatīm* (Bhadravatī) · *tatra bhavān janamejayaḥ* (Your Honour Janamejaya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The formula turns into direct address: the listener is a character.
 
@@ -104,7 +104,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** Janamejaya and Vapuṣṭamā have Śatānīka and Śaṅkukarṇa.
 
-**Word-by-word:** *vapuṣṭamāyām* (in Vapuṣṭamā) · *śatānīkaḥ śaṅkukarṇaḥ ca* (Śatānīka and Śaṅkukarṇa).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The ongoing dynasty outlasts the epic's telling.
 
@@ -118,7 +118,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** Śatānīka marries a Videha princess and begets Aśvamedhadatta.
 
-**Word-by-word:** *vaidehīm* (Videha woman) · *aśvamedhadattaḥ* (Aśvamedhadatta, "given by the horse-sacrifice").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The name evokes the great sacrifice.
 
@@ -132,7 +132,7 @@ Arjuna begets Babhruvāhana on Citrāṅgadā, daughter of the lord of Maṇalū
 
 **What happens:** The Pūru and Pāṇḍava lineage is proclaimed; hearing it frees from all sins.
 
-**Word-by-word:** *pūroḥ vaṃśaḥ* (Pūru's lineage) · *pāṇḍavānāṃ ca kīrtitaḥ* (and of the Pāṇḍavas, proclaimed) · *sarvapāpaiḥ pramucyate* (released from all sins).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The chapter ends as it began: a recitation with a promise.
 

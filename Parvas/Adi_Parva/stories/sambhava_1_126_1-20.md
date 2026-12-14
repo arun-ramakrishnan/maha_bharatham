@@ -19,7 +19,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** Vaiśampāyana said: "Then of the pāraśava maiden, daughter of King Devaka, endowed with beauty and youth, he, the son of the River [Gaṅgā], heard…"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *atha pāraśavīṃ kanyāṃ devakasya mahīpateḥ* (then [Bhīṣma] heard of King Devaka's maiden daughter born of a Śūdra mother) · *rūpa-yauvana-sampannāṃ saḥ suśrāva āpagā-sutaḥ* (endowed with beauty and youth, the son of the river Gaṅgā)
+**Word-by-word:** अथ (indecl. — then) · पारसवीम् (acc. sg. f. — daughter of a Śūdra mother) · कन्याम् (acc. sg. f. — maiden) · देवकस्य (gen. sg. m. — of Devaka) · महीपतेः (gen. sg. m. — of the king) · रूपयौवनसंपन्नाम् (acc. sg. f. — endowed with beauty and youth: रूप + यौवन + संपन्न) · सः (nom. sg. m. of तद् — he) · शुश्राव (perf. 3 sg. of √श्रु — heard) · आपगासुतः (nom. sg. m. — son of the river): आपगा river + सुत son)
 
 **Imagery, sound & craft:** *āpagāsutaḥ* — son of the River: Bhīṣma named by his mother Gaṅgā at the moment he arranges another's marriage.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "Then, having sought [her] and brought [her home], the bull among the Bharatas arranged the marriage of high-minded Vidura…"
 
-**Word-by-word:** *tataḥ tu varyitvā tāṃ ānīya bharata-ṛṣabhaḥ* (having formally asked for her hand and brought her home, that bull among the Bharatas) · *vivāhaṃ kārayām āsa vidurasya mahā-mateḥ* (arranged the marriage of the high-minded Vidura)
+**Word-by-word:** ततः (indecl. — then) · तु (indecl. — but) · वरयित्वा (gerund causative of √वृ — having formally asked for her hand) · ताम् (acc. sg. f. of तद् — her) · आनीय (gerund of आ + √नी — having brought) · भरतर्षभः (nom. sg. m. — bull among the Bharatas: भरत + ऋषभ) · विवाहम् (acc. sg. m. — marriage) · कारयामास (periphrastic perfect causative of √कृ — arranged) · विदुरस्य (gen. sg. m. — of Vidura) · महामतेः (gen. sg. m. — of the high-minded one: महा + मति)
 
 **Imagery, sound & craft:** Two gerunds — *varyitvā…ānīya*, sought and fetched: the elder's errand done in full ritual order.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "And upon her Vidura begot, O delight of the Kurus, sons endowed with modesty, matching himself in virtues…"
 
-**Word-by-word:** *tasyāṃ ca utpādayām āsa viduraḥ kuru-nandana* (and upon her, O delight of the Kurus, Vidura begot) · *putrān vinaya-sampannān ātmanaḥ sadṛśān guṇaiḥ* (sons endowed with modesty and discipline, matching himself in virtues)
+**Word-by-word:** तस्याम् (loc. sg. f. of तद् — upon her) · च (indecl. — and) · उत्पादयामास (periphrastic perfect causative of उत् + √पद् — begot) · विदुरः (nom. sg. m. — Vidura) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus) · पुत्रान् (acc. pl. m. — sons) · विनयसंपन्नान् (acc. pl. m. — endowed with modesty and discipline: विनय + संपन्न) · आत्मनः (gen. sg. m. — of himself) · सदृशान् (printed सद्टशान्; acc. pl. m. — matching) · गुणैः (instr. pl. m. — in virtues)
 
 **Imagery, sound & craft:** Sons "matching himself in virtues": heredity stated as likeness of character, not merely of face.
 
@@ -67,7 +67,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "Then a hundred sons were born in Gāndhārī, O Janamejaya, for Dhṛtarāṣṭra; and in a Vaiśya woman one also beyond the hundred…"
 
-**Word-by-word:** *tataḥ putra-śataṃ jajñe gāndhāryāṃ janamejaya* (then, O Janamejaya, a hundred sons were born to Dhṛtarāṣṭra from Gāndhārī) · *dhṛtarāṣṭrasya vaiśyāyām ekaḥ ca api śatāt paraḥ* (and one more beyond the hundred from a Vaiśya woman)
+**Word-by-word:** ततः (indecl. — then) · पुत्रशतम् (nom. sg. n. — a hundred sons: पुत्र + शत) · जज्ञे (perf. 3 sg. mid. of √जन् — was born) · गान्धार्याम् (loc. sg. f. — to Gāndhārī) · जनमेजय (voc. sg. m. — O Janamejaya) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · वैश्यायाम् (loc. sg. f. — from a Vaiśya woman) · एकः (nom. sg. m. — one) · च (indecl. — and) · अपि (indecl. — also) · शतात् (abl. sg. n. — beyond the hundred) · परः (nom. sg. m. — more)
 
 **Imagery, sound & craft:** *śatāt paraḥ* — beyond the hundred: the frame's arithmetic of 101 sons stated before its tale is told.
 
@@ -83,7 +83,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "For Pāṇḍu, in Kuntī and in Mādrī, five sons great chariot-warriors were born from the gods, for the lineage's continuation indeed…"
 
-**Word-by-word:** *pāṇḍoḥ kuntyāṃ ca mādryāṃ ca putrāḥ pañca mahā-rathāḥ* (to Pāṇḍu, upon Kuntī and Mādrī, five great chariot-warriors) · *devebhyaḥ samapadyanta santānāya kulasya vai* (were born from the gods for the continuation of the lineage)
+**Word-by-word:** पाण्डोः (gen. sg. m. — of Pāṇḍu) · कुन्त्याम् (loc. sg. f. — upon Kuntī) · च (indecl. — and) · माद्र्याम् (loc. sg. f. — upon Mādrī) · च (indecl. — and) · पुत्राः (nom. pl. m. — sons) · पञ्च (indecl. — five) · महारथाः (nom. pl. m. — great chariot-warriors: महा + रथ) · देवेभ्यः (abl. pl. m. — from the gods) · समपद्यन्त (imperfect 3 pl. mid. of सम् + √पद् — were born) · सन्तानाय (dat. sg. m. — for the continuation) · कुलस्य (gen. sg. n. — of the lineage) · वै (indecl. — indeed)
 
 **Imagery, sound & craft:** *santānāya kulasya* — for the lineage's continuation: the five god-born sons framed as the house's survival mechanism from the start.
 
@@ -101,7 +101,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** Janamejaya said: "How was a hundred sons born in Gāndhārī, O best of the twice-born? And in how much time? And of them, life utmost what?"
 
-**Word-by-word:** *janamejayaḥ uvāca* (Janamejaya said) · *kathaṃ putra-śataṃ jajñe gāndhāryāṃ dvija-sattama* (how were a hundred sons born in Gāndhārī, O foremost of the twice-born) · *kiyatā ca eva kālena teṣām āyuḥ ca kiṃ param* (in how much time, and what was the utmost span of their lives)
+**Word-by-word:** कथम् (indecl. — how) · पुत्रशतम् (nom. sg. n. — a hundred sons) · जज्ञे (perf. 3 sg. mid. of √जन् — was born) · गान्धार्याम् (loc. sg. f. — to Gāndhārī) · द्विजसत्तम (voc. sg. m. — O foremost of the twice-born: द्विज + सत्तम) · कियता (instr. sg. n. — how much) · च (indecl. — and) · एव (indecl. — indeed) · कालेन (instr. sg. m. — time) · तेषाम् (gen. pl. m. of तद् — of them) · आयुः (nom. sg. n. — lifespan) · च (indecl. — and) · किम् (interrog. — what) · परम् (nom. sg. n. — utmost)
 
 **Imagery, sound & craft:** Three questions in one breath — how, how long, how long-lived: the frame-listener's curiosity itemized.
 
@@ -117,7 +117,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "And how that one son of Dhṛtarāṣṭra was in a Vaiśya woman? And how [did he pass over] his fitting wife Gāndhārī, dharma-practicing…"
 
-**Word-by-word:** *kathaṃ ca ekaḥ saḥ vaiśyāyāṃ dhṛtarāṣṭra-sutaḥ abhavat* (how too was that one son of Dhṛtarāṣṭra born in a Vaiśya woman) · *kathaṃ ca sadṛśīṃ bhāryāṃ gāndhārīṃ dharma-cāriṇīm* (and why did Dhṛtarāṣṭra pass over his fitting, righteous wife Gāndhārī)
+**Word-by-word:** कथम् (indecl. — how) · च (indecl. — also) · एकः (nom. sg. m. — one) · सः (nom. sg. m. of तद् — that) · वैश्यायाम् (loc. sg. f. — in a Vaiśya woman) · धृतराष्ट्रसुतः (nom. sg. m. — son of Dhṛtarāṣṭra: धृतराष्ट्र + सुत) · अभवत् (imperfect 3 sg. of √भू — was born) · कथम् (indecl. — why) · च (indecl. — and) · सदृशीम् (acc. sg. f. — fitting) · भार्याम् (acc. sg. f. — wife) · गान्धारीम् (acc. sg. f. — Gāndhārī) · धर्मचारिणीम् (acc. sg. f. — righteous: धर्म + चारिणी)
 
 **Imagery, sound & craft:** The sentence breaks at the verse-joint — *gāndhārīṃ* left hanging for the next verse to complete: syntax enacting the listener's held breath.
 
@@ -133,7 +133,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "…ever in accord [with him] abiding — Dhṛtarāṣṭra passed over? And how, Pāṇḍu being cursed by that great-souled one…"
 
-**Word-by-word:** *ānukūlye vartamānāṃ dhṛtarāṣṭraḥ atyavartata* (who ever acted in accord with his wishes — Dhṛtarāṣṭra pass over) · *kathaṃ ca śaptasya sataḥ pāṇḍoḥ tena mahā-ātmanā* (and how, when Pāṇḍu stood under the curse of that great-souled sage)
+**Word-by-word:** आनुकूल्ये (loc. sg. n. — in accord with his wishes) · वर्तमानाम् (acc. sg. f. pres. mid. ppl. of √वृत् — living) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · अत्यवर्तत (imperfect 3 sg. mid. of अति + √वृत् — passed over) · कथम् (indecl. — how) · च (indecl. — and) · शप्तस्य (pp. gen. sg. m. of √शप् — cursed) · सतः (gen. sg. m. pres. ppl. of √अस् — standing) · पाण्डोः (gen. sg. m. — of Pāṇḍu) · तेन (instr. sg. m. of तद् — by that) · महात्मना (instr. sg. m. — great-souled sage)
 
 **Imagery, sound & craft:** *ānukūlye vartamānām* — ever standing in accord: Gāndhārī's compliance pleaded as the queen's due.
 
@@ -149,7 +149,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "…were born from the gods five sons mahārathas? This tell [me] in due order in full detail, O austerity-wealthy…'"
 
-**Word-by-word:** *samutpannāḥ daivatebhyaḥ putrāḥ pañca mahā-rathāḥ* (were five great chariot-warriors born to him from the gods) · *etat viddhi yathā-nyāyaṃ vistareṇa tapaḥ-dhana* (tell me all of this in due order and in full detail, O learned ascetic rich in austerity)
+**Word-by-word:** समुत्पन्नाः (pp. nom. pl. m. of सम् + उत् + √पद् — born) · दैवतेभ्यः (abl. pl. m. — from the deities) · पुत्राः (nom. pl. m. — sons) · पञ्च (indecl. — five) · महारथाः (nom. pl. m. — great chariot-warriors) · एतत् (acc. sg. n. of एतत् — this) · विद्धि (printed विद्धन्य्; imper. 2 sg. of √विद् — know) · यथान्यायम् (printed न्यथान्यायं; indecl. — in due order: यथा + न्याय) · विस्तरेण (instr. sg. m. — in full detail) · तपोधन (voc. sg. m. — O rich in austerity: तपस् + धन)
 
 **Imagery, sound & craft:** *yathānyāyaṃ vistareṇa* — in due order, in full: the demand for method as well as matter.
 
@@ -165,7 +165,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "Narrate [it]; for me no satiety [comes] while the deeds of my kinsmen are being told…"
 
-**Word-by-word:** *kathayasva na me tṛptiḥ kathyamāneṣu bandhuṣu* (narrate it to me, for I am never satiated while hearing the deeds of my kinsmen)
+**Word-by-word:** कथयस्व (imper. 2 sg. mid. causative of √कथ् — narrate) · न (indecl. — not) · मे (gen. sg. of अस्मद् — my) · तृप्तिः (nom. sg. f. — satiation) · कथ्यमानेषु (loc. pl. m. pres. pass. ppl. causative of √कथ् — while being told) · बन्धुषु (loc. pl. m. — kinsmen)
 
 **Imagery, sound & craft:** The half-verse of insatiability: listening as appetite — the frame's engine stated in one hemistich.
 
@@ -183,7 +183,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** Vaiśampāyana said: "The sage Dvaipāyana, hungry, weary, arrived…"
 
-**Word-by-word:** *vaiśampāyanaḥ uvāca* (Vaiśampāyana said) · *ṛṣiṃ bubhukṣitaṃ śrāntaṃ dvaipāyanam upasthitam* (when the sage Dvaipāyana arrived hungry and weary)
+**Word-by-word:** वैशंपायनः (nom. sg. m. — Vaiśaṃpāyana) · उवाच (perf. 3 sg. of √वच् — said) · ऋषिम् (acc. sg. m. — sage) · बुभुक्षितम् (pp. acc. sg. m. desid. of √भुज् — hungry) · श्रान्तम् (pp. acc. sg. m. of √श्रम् — weary) · द्वैपायनम् (acc. sg. m. — Dvaipāyana) · उपस्थितम् (pp. acc. sg. m. of उप + √स्था — arrived)
 
 **Imagery, sound & craft:** The orphan accusative — *ṛṣiṃ…upasthitam*, "the sage…arrived": the sentence's verb arrives next verse, as the sage himself arrived first.
 
@@ -199,7 +199,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "She gratified [him], Gāndhārī; Vyāsa to her gave a boon. She chose for herself a hundred sons, equal to [her] husband…"
 
-**Word-by-word:** *toṣayām āsa gāndhārī vyāsaḥ tasyai varaṃ dadau* (Gāndhārī gratified him with hospitality, and Vyāsa granted her a boon) · *sā vavre sadṛśaṃ bhartuḥ putrāṇāṃ śatam ātmanaḥ* (she chose for herself a hundred sons equal to her husband)
+**Word-by-word:** तोषयामास (periphrastic perfect causative of √तुष् — gratified) · गान्धारी (nom. sg. f. — Gāndhārī) · व्यासः (nom. sg. m. — Vyāsa) · तस्यै (dat. sg. f. of तद् — to her) · वरम् (acc. sg. m. — boon) · ददौ (perf. 3 sg. of √दा — granted) · सा (nom. sg. f. of तद् — she) · वव्रे (printed वन्ने; perf. 3 sg. mid. of √वृ — chose) · सदृशम् (acc. sg. m. — equal) · भर्तुः (gen. sg. m. — to her husband) · पुत्राणाम् (gen. pl. m. — of sons) · शतम् (acc. sg. n. — a hundred) · आत्मनः (gen. sg. m. — for herself)
 
 **Imagery, sound & craft:** *sadṛśaṃ bhartuḥ* — equal to her husband: the wish specified in likeness, the queen asking for sons of her husband's own measure.
 
@@ -215,7 +215,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "Then in course of time she took a pregnancy from the wisdom-eyed [one]…"
 
-**Word-by-word:** *tataḥ kālena sā garbham agṛhṇāt jñāna-cakṣuṣaḥ* (then in due course she conceived a pregnancy from him whose eye was wisdom [Dhṛtarāṣṭra])
+**Word-by-word:** ततः (indecl. — then) · कालेन (instr. sg. m. — in due course) · सा (nom. sg. f. of तद् — she) · गर्भम् (acc. sg. m. — embryo) · अगृह्णात् (printed अगृह्माज्; imperfect 3 sg. of √ग्रह् — conceived) · ज्ञानचक्षुषः (abl. sg. m. — from him whose eye is wisdom: ज्ञान + चक्षुस्)
 
 **Imagery, sound & craft:** *jñānacakṣuṣaḥ* — from the wisdom-eyed: Dhṛtarāṣṭra titled by knowledge, the blind king's paradoxical epithet.
 
@@ -233,7 +233,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "In Gāndhārī the embryo placed, Pāṇḍu, Ambālikā's son, went to supreme sorrow for offspring's sake, O foe-subduer…"
 
-**Word-by-word:** *gāndhāryām āhite garbhe pāṇḍuḥ ambālikā-sutaḥ* (when the embryo was placed in Gāndhārī, Pāṇḍu the son of Ambālikā) · *agacchat paramaṃ duḥkham apatyārtham arindama* (fell into extreme grief for the sake of offspring, O subduer of foes)
+**Word-by-word:** गान्धार्याम् (loc. sg. f. — in Gāndhārī) · आहिते (pp. loc. sg. m. of आ + √धा — placed) · गर्भे (loc. sg. m. — embryo) · पाण्डुः (nom. sg. m. — Pāṇḍu) · अम्बालिकासुतः (nom. sg. m. — son of Ambālikā: अम्बालिका + सुत) · अगच्छत् (imperfect 3 sg. of √गम् — fell into) · परमम् (acc. sg. n. — extreme) · दुःखम् (acc. sg. n. — grief) · अपत्यार्थम् (indecl. — for the sake of offspring: अपत्य + अर्थ) · अरिन्दम (voc. sg. m. — O subduer of foes)
 
 **Imagery, sound & craft:** *garbhe āhite* — the embryo placed: the rival's conception registered as an event in Pāṇḍu's own body of grief.
 
@@ -249,7 +249,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "Now Gāndhārī pregnant, Pāṇḍu exceedingly sorrowful; from the deer-curse himself lamenting, ceased from activity…"
 
-**Word-by-word:** *garbhiṇyām atha gāndhāryāṃ pāṇḍuḥ parama-duḥkhitaḥ* (now that Gāndhārī was pregnant, Pāṇḍu became exceedingly sorrowful) · *mṛga-abhiśāpāt ātmānaṃ śocan uparata-kriyaḥ* (because of the deer-sage's curse he lamented himself, having ceased from conjugal activity)
+**Word-by-word:** गर्भिण्याम् (loc. sg. f. — pregnant) · अथ (indecl. — now) · गान्धार्याम् (loc. sg. f. — Gāndhārī) · पाण्डुः (nom. sg. m. — Pāṇḍu) · परमदुःखितः (nom. sg. m. — exceedingly sorrowful: परम + दुःखित) · मृगाभिशापात् (abl. sg. m. — because of the deer-sage's curse: मृग + अभिशाप) · आत्मानम् (acc. sg. m. — himself) · शोचन् (nom. sg. m. pres. ppl. of √शुच् — lamenting) · उपरतक्रियः (nom. sg. m. — having ceased from activity: उपरत + क्रिया)
 
 **Imagery, sound & craft:** *uparatakriyaḥ* — activity-ceased: the curse's abstinence named as a condition, ready to be re-read as renunciation.
 
@@ -265,7 +265,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "He, having gone by austerity to perfection on earth like Viśvāmitra, mind set on body-relinquishing, this word spoke…"
 
-**Word-by-word:** *saḥ gatvā tapasā siddhiṃ viśvāmitraḥ yathā bhuvi* (having attained spiritual perfection on earth through austerity like Viśvāmitra) · *deha-nyāse kṛta-manāḥ idaṃ vacanam abravīt* (and having set his mind on relinquishing his body, he spoke these words)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · गत्वा (gerund of √गम् — having attained) · तपसा (instr. sg. n. — through austerity) · सिद्धिम् (acc. sg. f. — perfection) · विश्वामित्रः (nom. sg. m. — Viśvāmitra) · यथा (indecl. — like) · भुवि (loc. sg. f. — on earth) · देहन्यासे (loc. sg. m. — on relinquishing the body: देह + न्यास) · कृतमनाः (nom. sg. m. — having set his mind: कृत + मनस्) · इदम् (acc. sg. n. of इदम् — these) · वचनम् (acc. sg. n. — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** The Viśvāmitra simile: a king-curse converted into a sage's career — perfection through the very abstinence that cursed him.
 
@@ -283,7 +283,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** Pāṇḍu said: "With four debts ever a man is born on earth, O fair-browed lady — to fathers, gods, men, and sages…"
 
-**Word-by-word:** *pāṇḍuḥ uvāca* (Pāṇḍu said) · *caturbhiḥ ṛṇaiḥ nityaṃ jāyate manujaḥ bhuvi* (a human being is born on earth indebted in four ways) · *pitṛ-deva-manuṣyāṇām ṛṣīṇām atha bhāmini* (to the ancestors, the gods, humankind, and the sages, O fair-browed lady)
+**Word-by-word:** चतुर्भिः (instr. pl. m. — four) · ऋणैः (printed णवैः; instr. pl. n. — debts) · नित्यम् (indecl. — always) · जायते (pres. 3 sg. mid. of √जन् — is born) · मनुजः (nom. sg. m. — human being: मनु + ज) · भुवि (loc. sg. f. — on earth) · पितृदेवमनुष्याणाम् (gen. pl. m. — of ancestors, gods and humans: पितृ + देव + मनुष्य) · ऋषीणाम् (gen. pl. m. — of sages) · अथ (indecl. — and) · भामिनि (voc. sg. f. — O fair lady)
 
 **Imagery, sound & craft:** *ṛṇaiḥ jāyate* — born with debts: birth itself as a loan, existence opening in arrears to four creditors.
 
@@ -299,7 +299,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "From these in due time who does not free himself, a dharma-knower — for him there are no worlds, so the knowers of worlds know…"
 
-**Word-by-word:** *etebhyaḥ tu yathā-kālaṃ yaḥ na mucyeta dharma-vit* (whoever, knowing Dharma, does not discharge these debts in due time) · *na tasya lokāḥ santi iti tathā loka-vidaḥ viduḥ* (has no worlds of bliss hereafter — so those who know the worlds declare)
+**Word-by-word:** एतेभ्यः (abl. pl. m. of एतत् — from these) · तु (indecl. — but) · यथाकालम् (indecl. — in due time: यथा + काल) · यः (nom. sg. m. of यद् — whoever) · न (indecl. — not) · मुच्येत (opt. 3 sg. pass. of √मुच् — discharges) · धर्मवित् (nom. sg. m. — knowing dharma: धर्म + विद्) · न (indecl. — not) · तस्य (gen. sg. m. of तद् — for him) · लोकाः (nom. pl. m. — worlds) · सन्ति (pres. 3 pl. of √अस् — exist) · इति (indecl. — thus) · तथा (indecl. — so) · लोकविदः (nom. pl. m. — those who know the worlds: लोक + विद्) · विदुः (perf. 3 pl. of √विद् — declare)
 
 **Imagery, sound & craft:** *na tasya lokāḥ santi* — no worlds for him: the sanction is homelessness in the hereafter, the debt's penalty place-loss itself.
 
@@ -315,7 +315,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "By sacrifice he gratifies the gods, by study [and] austerity the sages, by sons and by śrāddha rites the fathers, by non-cruelty humankind…"
 
-**Word-by-word:** *yajñena devān prīṇāti svādhyāyāt tapasā ṛṣīn* (one gratifies the gods by sacrifice, the sages by Vedic study and austerity) · *putraiḥ śrāddhaiḥ api pitṝn ānṛśaṃsyena mānavān* (the ancestors by sons and śrāddha rites, and humankind by compassion)
+**Word-by-word:** यज्ञेन (instr. sg. m. — by sacrifice) · देवान् (acc. pl. m. — gods) · प्रीणाति (pres. 3 sg. causative of √प्री — gratifies) · स्वाध्यायात् (abl. sg. m. — by Vedic study) · तपसा (instr. sg. n. — by austerity) · ऋषीन् (acc. pl. m. — sages) · पुत्रैः (instr. pl. m. — by sons) · श्राद्धैः (printed श्राद्वैर्; instr. pl. n. — by śrāddha rites) · अपि (indecl. — also) · पितॄन् (acc. pl. m. — ancestors) · आनृशंस्येन (instr. sg. n. — by compassion) · मानवान् (acc. pl. m. — humankind)
 
 **Imagery, sound & craft:** Four instrumentals in parallel: sacrifice, study-austerity, sons-śrāddha, gentleness — a complete liturgy of repayment in one verse.
 
@@ -331,7 +331,7 @@ Vaiśampāyana said: then Bhīṣma, the son of the river Gaṅgā, heard of Kin
 
 **What happens:** "From the debt of sages, gods, and men I am freed according to dharma; but from the fathers' I am not freed — and that surpasses those…"
 
-**Word-by-word:** *ṛṣi-deva-manuṣyāṇām ṛṇāt muktaḥ asmi dharmataḥ* (from the debts to the sages, the gods, and humankind I have been freed in accordance with Dharma) · *pitṝṇāṃ tu na muktaḥ asmi tat ca tebhyo viśiṣyate* (but from the debt to the ancestors I am not freed, and that debt surpasses the others)
+**Word-by-word:** ऋषिदेवमनुष्याणाम् (gen. pl. m. — of sages, gods and humans: ऋषि + देव + मनुष्य) · ऋणात् (abl. sg. n. — from the debt) · मुक्तः (pp. nom. sg. m. of √मुच् — freed) · अस्मि (pres. 1 sg. of √अस् — I am) · धर्मतः (indecl. — in accordance with dharma) · पितॄणाम् (printed पितृणां; gen. pl. m. — of the ancestors) · तु (indecl. — but) · न (indecl. — not) · मुक्तः (pp. nom. sg. m. — freed) · अस्मि (pres. 1 sg. — I am) · तत् (nom. sg. n. of तद् — that) · च (indecl. — and) · तेभ्यः (abl. pl. m. of तद् — than those) · विशिष्यते (pres. 3 sg. pass. of वि + √शिष् — surpasses)
 
 **Imagery, sound & craft:** *tat tebhyo viśiṣyate* — that surpasses those: the unpaid debt ranked heaviest precisely because unpaid.
 

@@ -20,7 +20,7 @@ One verse closes the adhyāya: after a long time Yayāti met the law of time; ha
 
 **What happens:** After long time he met time's law; fasting unto death, he attained heaven with his wives.
 
-**Word-by-word:** *kālena mahatā paścāt kāla-dharmam upeyivān* (after much time, he came to time's law) · *kārayitvā tv anaśanaṃ* (having undertaken a food-fast) · *sa-dāraḥ svargam āptavān* (with wives, attained heaven).
+**Word-by-word:** कालेन (instr. sg. m. — by time) · महता (instr. sg. m. — great) · पश्चात् (indecl. — afterwards) · कालधर्मम् (acc. sg. m. — the law of time, death: काल + धर्म) · उपेयिवान् (nom. sg. m. perf. ptc. of upa-√i — having attained) · कारयित्वा (gerund of caus. √kṛ — having caused) · तु (indecl. — but; printed त्व) · अनशनम् (acc. sg. n. — fast) · सदारः (nom. sg. m. — with his wife: स + दार) · स्वर्गम् (acc. sg. m. — heaven) · आप्तवान् (nom. sg. m. — attained)
 
 **Imagery, sound & craft:** "Met the law of time" — death phrased as appointment kept, not ambush suffered.
 

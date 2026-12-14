@@ -20,7 +20,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** tataḥ (then) te (those) pāṇḍavāḥ (Pāṇḍavas) sarve (all) śālihotrāśrame (at Śālihotra’s hermitage) tadā (then); pūjitāḥ (honoured) tena (by him) vanyena (with forest produce) tam (him) āmantrya (taking leave) mahāmunim (great sage).
 
-**Word-by-word:** ततस्ते पाण्डवाः सर्वे शालिहोत्राश्रमे तदा (Then all those Pāṇḍavas, at Śālihotra’s hermitage, then) · पूजितास्तेन वन्येन तमामन्त्र्य महामुनिम् (having been honoured with forest produce, took leave of him, the great sage.)
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. of तद् — those) · पाण्डवाः (nom. pl. m. — Pāṇḍavas) · सर्वे (nom. pl. m. — all) · शालिहोत्राश्रमे (loc. sg. m. — at Śālihotra's hermitage: शालिहोत्र + आश्रम) · तदा (indecl. — then) · पूजिताः (nom. pl. m. — honored) · तेन (instr. sg. m. of तद् — by him) · वन्येन (instr. sg. n. — with forest produce) · तम् (acc. sg. m. of तद् — him) · आमन्त्र्य (printed तमामन्त्र्य; gerund of आ + √मन्त्र् — having taken leave of) · महामुनिम् (acc. sg. m. — great sage: महा + मुनि)
 
 > जटाः कृत्वाऽऽत्मनः सर्वे वल्कलाजिनवाससः। कुन्त्या सह महात्मानो बिभ्रतस्तापसं वपुः ॥ २ ॥
 
@@ -28,7 +28,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** jaṭāḥ (matted locks) kṛtvā (twisting) ātmanaḥ (their own) sarve (all) valkala-ajina-vāsasaḥ (clad in bark and deerskin); kuntayā (with Kuntī) saha (together) mahātmānaḥ (high-souled) bibhrataḥ (assuming) tāpasam (ascetic) vapuḥ (guise).
 
-**Word-by-word:** जटाः कृत्वाऽऽत्मनः सर्वे वल्कलाजिनवाससः (Twisting their hair into matted locks and clad in bark garments and deer-skins) · कुन्त्या सह महात्मानो बिभ्रतस्तापसं वपुः (all those high-souled heroes, together with Kuntī, assumed the guise of ascetics.)
+**Word-by-word:** जटाः (acc. pl. f. — matted locks) · कृत्वा (printed कृत्वाऽऽत्मनः; gerund of √कृ — having made) · आत्मनः (gen. sg. m. — of themselves) · सर्वे (nom. pl. m. — all) · वल्कलाजिनवाससः (nom. pl. m. — wearing bark and deer-skin: वल्कल + अजिन + वासस्) · कुन्त्या (instr. sg. f. — with Kuntī) · सह (indecl. — with) · महात्मानः (nom. pl. m. — great-souled) · बिभ्रतः (printed बिभ्रतस्तापसं; nom. pl. m. pres. ppl. of √भृ — bearing) · तापसम् (acc. sg. n. — ascetic) · वपुः (acc. sg. n. — form)
 
 **Imagery, sound & craft:** valkala-ajina-vāsasaḥ (2, bark and deerskin) is the costume of disguise; jaṭā (2) marks the ascetic turn.
 
@@ -44,7 +44,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** brāhmam (Brahmanical) vedam (Veda) adhīyānāḥ (reciting) vedāṅgāni (Vedāṅgas) ca (and) sarvaśaḥ (in full); nītiśāstram (statecraft) ca (and) dharmajñāḥ (knowers of Dharma) nyāyajñānam (logic) ca (and) pāṇḍavāḥ (Pāṇḍavas).
 
-**Word-by-word:** ब्राह्मं वेदमधीयाना वेदाङ्गानि च सर्वशः (Reciting the Veda pertaining to Brahman and all the Vedāṅgas in full) · नीतिशास्रं च धर्मज्ञा न्यायज्ञानं च पाण्डवाः (those knowers of Dharma, the Pāṇḍavas, also studied the science of statecraft and the knowledge of logic.)
+**Word-by-word:** ब्राह्मम् (acc. sg. m. — pertaining to Brahman) · वेदम् (printed वेदमधीयाना; acc. sg. m. — Veda) · अधीयानाः (nom. pl. m. pres. mid. ppl. of अधि + √इ — reciting) · वेदाङ्गानि (acc. pl. n. — Vedāṅgas: वेद + अङ्ग) · च (indecl. — and) · सर्वशः (indecl. — fully) · नीतिशास्त्रम् (printed नीतिशास्रं; acc. sg. n. — science of statecraft: नीति + शास्त्र) · च (indecl. — and) · धर्मज्ञाः (nom. pl. m. — knowers of dharma: धर्म + ज्ञ) · न्यायज्ञानम् (acc. sg. n. — knowledge of logic: न्याय + ज्ञान) · च (indecl. — and) · पाण्डवाः (nom. pl. m. — Pāṇḍavas)
 
 > शालिहोत्रप्रसादेन लब्ध्वा प्रीतिमवाप्य च। ते वनेन वनं गत्वा घ्रन्तो मृगगणान्बहून्। अपक्रम्य ययू राजंस्त्वरमाणा महारथाः ॥ ४ ॥
 
@@ -52,7 +52,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** śālihotra-prasādena (through Śālihotra’s grace) labdhvā (having obtained) prītim (delight) avāpya (and gained) ca (and); te (they) vanena (from forest) vanam (to forest) gatvā (going) ghnantaḥ (slaying) mṛgagaṇān (herds of deer) bahūn (numerous); apakramya (departing) yayuḥ (went) rājan (O King) tvaramāṇāḥ (hastily) mahārathāḥ (great chariot-warriors).
 
-**Word-by-word:** शालिहोत्रप्रसादेन लब्ध्वा प्रीतिमवाप्य च (Having obtained delight through the grace of Śālihotra) · ते वनेन वनं गत्वा घ्रन्तो मृगगणान्बहून् (those great chariot-warriors went from forest to forest, slaying numerous herds of deer) · अपक्रम्य ययू राजंस्त्वरमाणा महारथाः (as they departed, O King, hastily.)
+**Word-by-word:** शालिहोत्रप्रसादेन (instr. sg. m. — through the grace of Śālihotra: शालिहोत्र + प्रसाद) · लब्ध्वा (gerund of √लभ् — having obtained) · प्रीतिम् (acc. sg. f. — delight) · अवाप्य (gerund of आ + √आप् — having attained) · च (indecl. — and) · ते (nom. pl. m. of तद् — those) · वनेन (instr. sg. n. — from forest) · वनम् (acc. sg. n. — to forest) · गत्वा (gerund of √गम् — having gone) · घ्नन्तः (printed घ्रन्तो; nom. pl. m. pres. ppl. of √हन् — slaying) · मृगगणान् (acc. pl. m. — herds of deer: मृग + गण) · बहून् (acc. pl. m. — many) · अपक्रम्य (gerund of अप + √क्रम् — having departed) · ययुः (printed ययू; perf. 3 pl. of √या — went) · राजन् (printed राजंस्; voc. sg. m. — O king) · त्वरमाणाः (nom. pl. m. pres. mid. ppl. of √त्वर् — hastening) · महारथाः (nom. pl. m. — great chariot-warriors: महा + रथ)
 
 > मत्स्यांस्त्रिगर्तान्पाञ्चालान्कीचकानन्तरेण च। रमणीयान्वनोद्देशान्प्रक्षमाणाः सरांसि च ॥ ५ ॥
 
@@ -60,7 +60,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** matsyān (Matsyas) trigartān (Trigartas) pāñcālān (Pāñcālas) kīcakān (Kīcakas) antareṇa (passing between) ca (and); ramaṇīyān (enchanting) vanoddeśān (forest tracts) prapaśyantaḥ (beholding) sarāṃsi (lakes) ca (and).
 
-**Word-by-word:** मत्स्यांस्त्रिगर्तान्पाञ्चालान्कीचकानन्तरेण च (Passing between the lands of the Matsyas, Trigartas, Pāñcālas, and Kīcakas) · रमणीयान्वनोद्देशान्प्रक्षमाणाः सरांसि च (they beheld enchanting forest tracts and lakes.)
+**Word-by-word:** मत्स्यान् (printed मत्स्यांस्; acc. pl. m. — Matsyas) · त्रिगर्तान् (acc. pl. m. — Trigartas) · पाञ्चालान् (acc. pl. m. — Pāñcālas) · कीचकान् (acc. pl. m. — Kīcakas) · अन्तरेण (indecl. — between) · च (indecl. — and) · रमणीयान् (acc. pl. m. — enchanting) · वनोद्देशान् (acc. pl. m. — forest tracts: वन + उद्देश) · प्रेक्षमाणाः (printed प्रक्षमाणाः; nom. pl. m. pres. mid. ppl. — beholding) · सरांसि (acc. pl. n. — lakes) · च (indecl. — and)
 
 **Imagery, sound & craft:** vanena vanam (4, “forest to forest”) is the refrain of exile; the four named lands (5) map the journey.
 
@@ -76,7 +76,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** kvacid (sometimes) vahantaḥ (carrying) jananīm (their mother) tvaramāṇāḥ (pressing on swiftly) mahārathāḥ (great chariot-warriors); kvacit (at times) śrāntāḥ (weary) ca (and) kāntāre (in the wilderness) kvacit (at times) tiṣṭhanti (pause) harṣitāḥ (in cheerful spirits).
 
-**Word-by-word:** क्वचिद्धहन्तो जननीं त्वरमाणा महारथाः (Sometimes carrying their mother as they pressed on swiftly, those great chariot-warriors) · क्वचिच्ट्रान्ताश्च कान्तारे क्वचित्तिष्ठन्ति हर्षिताः (would at times grow weary in the wilderness and at times pause in cheerful spirits.)
+**Word-by-word:** क्वचित् (printed क्वचिद्; indecl. — sometimes) · वहन्तः (printed द्धहन्तो; nom. pl. m. pres. ppl. of √वह् — carrying) · जननीम् (acc. sg. f. — mother) · त्वरमाणाः (nom. pl. m. pres. mid. ppl. — hastening) · महारथाः (nom. pl. m. — great chariot-warriors) · क्वचित् (printed क्वचिच्; indecl. — sometimes) · श्रान्ताः (printed ट्रान्ताश्; nom. pl. m. — weary) · च (indecl. — and) · कान्तारे (loc. sg. n. — in the wilderness) · क्वचित् (indecl. — sometimes) · तिष्ठन्ति (pres. 3 pl. of √स्था — pause) · हर्षिताः (nom. pl. m. — cheerful)
 
 > क्वचिच्छन्देन गच्छन्तस्ते जग्मुः प्रसभं पुनः। पथि द्वैपायन सर्वे दशुः स्वपितामहम् ॥ ७ ॥
 
@@ -84,7 +84,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** kvacit (sometimes) chandena (at their own pleasure) gacchantaḥ (journeying) te (they) jagmuḥ (pressed on) prasabham (with vigour) punaḥ (again); pathi (along the road) dvaipāyanam (Dvaipāyana) sarve (all) dadṛśuḥ (beheld) svapitāmaham (their own grandfather).
 
-**Word-by-word:** क्वचिच्छन्देन गच्छन्तस्ते जग्मुः प्रसभं पुनः (Sometimes journeying at their own pleasure, they pressed onward again with vigour) · पथि द्वैपायन सर्वे दशुः स्वपितामहम् (along the road, they all beheld their own grandfather, Dvaipāyana.)
+**Word-by-word:** क्वचित् (printed क्वचिच्; indecl. — sometimes) · छन्देन (instr. sg. m. — at their own pleasure) · गच्छन्तः (printed गच्छन्तस्; nom. pl. m. pres. ppl. of √गम् — going) · ते (nom. pl. m. of तद् — they) · जग्मुः (perf. 3 pl. of √गम् — went) · प्रसभम् (indecl. — vigorously) · पुनः (indecl. — again) · पथि (loc. sg. m. — on the road) · द्वैपायन (acc. sg. m. — Dvaipāyana) · सर्वे (nom. pl. m. — all) · ददृशुः (printed दशुः; perf. 3 pl. of √दृश् — beheld) · स्वपितामहम् (acc. sg. m. — their own grandfather: स्व + पितामह)
 
 > तेऽभिवाद्य महात्मानं कृष्णद्वैपायनं तदा। तस्थुः प्राञ्जलयः सर्वें सह मात्रा परन्तपाः ॥ ८ ॥
 
@@ -92,7 +92,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** te (they) abhivādya (having saluted) mahātmānam (high-souled) kṛṣṇadvaipāyanam (Kṛṣṇa Dvaipāyana) tadā (then); tasthuḥ (stood) prāñjalayaḥ (with joined palms) sarve (all) saha (together with) mātrā (mother) paraṃtapāḥ (scorchers of foes).
 
-**Word-by-word:** तेऽभिवाद्य महात्मानं कृष्णद्वैपायनं तदा (Having saluted the high-souled Kṛṣṇa Dvaipāyana, then) · तस्थुः प्राञ्जलयः सर्वें सह मात्रा परन्तपाः (all those scorchers of foes stood before him with joined palms, together with their mother.)
+**Word-by-word:** ते (printed तेऽभिवाद्य; nom. pl. m. of तद् — they) · अभिवाद्य (gerund of अभि + √वद् — having saluted) · महात्मानम् (acc. sg. m. — high-souled) · कृष्णद्वैपायनम् (acc. sg. m. — Kṛṣṇa Dvaipāyana) · तदा (indecl. — then) · तस्थुः (perf. 3 pl. of √स्था — stood) · प्राञ्जलयः (nom. pl. m. — with joined palms: प्र + अञ्जलि) · सर्वे (printed सर्वें; nom. pl. m. — all) · सह (indecl. — with) · मात्रा (instr. sg. f. — mother) · परन्तपाः (nom. pl. m. — scorchers of foes: पर + तप)
 
 > तदाश्रमान्निर्गमनं मया ज्ञातं नर्षभाः। घटोत्कचस्य चोत्पत्तिं ज्ञात्वा प्रीतिरवर्धत ॥ ९ ॥
 
@@ -100,7 +100,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** tad (that) āśramāt (from the hermitage) nirgamanam (departure) mayā (by me) jñātam (known) narṣabhāḥ (O bulls among men); ghaṭotkacasya (of Ghaṭotkaca) ca (and) utpattim (birth) jñātvā (on learning) prītiḥ (joy) avardhata (has increased).
 
-**Word-by-word:** तदाश्रमान्निर्गमनं मया ज्ञातं नर्षभाः (Your departure from that hermitage is known to me, O bulls among men) · घटोत्कचस्य चोत्पत्तिं ज्ञात्वा प्रीतिरवर्धत (and on learning of the birth of Ghaṭotkaca, my joy has increased.)
+**Word-by-word:** तदाश्रमात् (printed तदाश्रमान्; abl. sg. m. — from that hermitage: तत् + आश्रम) · निर्गमनम् (nom. sg. n. — departure) · मया (instr. sg. of अस्मद् — by me) · ज्ञातम् (nom. sg. n. — known) · नरर्षभाः (printed नर्षभाः; voc. pl. m. — O bulls among men: नर + ऋषभ) · घटोत्कचस्य (gen. sg. m. — of Ghaṭotkaca) · च (printed चोत्पत्तिं; indecl. — and) · उत्पत्तिम् (acc. sg. f. — birth) · ज्ञात्वा (gerund of √ज्ञा — having learned) · प्रीतिः (nom. sg. f. — joy) · अवर्धत (imperfect 3 sg. middle of √वृध् — increased)
 
 **Imagery, sound & craft:** prītir avardhata (9, “joy increased”) ties the exile to the prophecy’s fulfillment.
 
@@ -116,7 +116,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** idam (this) nagaram (town) abhyāśe (nearby) ramaṇīyam (charming) nirāmayam (peaceful); vasata (dwell) iha (here) pratichchannāḥ (in disguise) mama (my) āgamanakāṅkṣiṇaḥ (awaiting return).
 
-**Word-by-word:** इदं नगरमभ्याशे रमणीयं निरामयम् (Nearby lies this charming and peaceful town) · वसतेह प्रतिच्छन्ना ममागमनकाङ्गिणः (dwell here in disguise, awaiting my return.)
+**Word-by-word:** इदम् (printed इदं; nom. sg. n. of इदम् — this) · नगरम् (nom. sg. n. — town) · अभ्याशे (loc. sg. m. — nearby) · रमणीयम् (nom. sg. n. — charming) · निरामयम् (nom. sg. n. — peaceful) · वसत (imper. 2 pl. of √वस् — dwell) · इह (printed वसतेह; indecl. — here) · प्रतिच्छन्नाः (nom. pl. m. — disguised) · मम (gen. sg. of अस्मद् — my) · आगमनकाङ्क्षिणः (printed ममागमनकाङ्गिणः; nom. pl. m. — awaiting return: आगमन + काङ्क्षिन्)
 
 > एवं स तान्समाश्वास्य व्यासः पार्थानरिन्दमान्। एकचक्रामभिगतां कुन्तीमाश्वासयत्त्रभुः ॥ ११ ॥
 
@@ -124,7 +124,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** evam (thus) saḥ (he) tān (them) samāśvāsya (having consoled) vyāsaḥ (Vyāsa) pārthān (Pārthas) arindamān (foe-subduing); ekacakrām (Ekacakrā) abhigatām (having arrived at) kuntīm (Kuntī) āśvāsayat (comforted) taprabhuḥ (the mighty).
 
-**Word-by-word:** एवं स तान्समाश्वास्य व्यासः पार्थानरिन्दमान् (Having thus consoled those foe-subduing Pārthas) · एकचक्रामभिगतां कुन्तीमाश्वासयत्त्रभुः (the mighty Vyāsa comforted Kuntī as she arrived at Ekacakrā.)
+**Word-by-word:** एवम् (indecl. — thus) · सः (nom. sg. m. of तद् — he) · तान् (acc. pl. m. of तद् — those) · समाश्वास्य (gerund of सम् + आ + √श्वस् — having consoled) · व्यासः (nom. sg. m. — Vyāsa) · पार्थान् (acc. pl. m. — Pārthas) · अरिन्दमान् (acc. pl. m. — foe-subduing: अरि + दम) · एकचक्राम् (printed एकचक्रामभिगतां; acc. sg. f. — Ekacakrā) · अभिगताम् (acc. sg. f. — arrived at) · कुन्तीम् (acc. sg. f. — Kuntī) · आश्वासयत् (imperfect 3 sg. causative of आ + √श्वस् — comforted) · प्रभुः (printed त्रभुः; nom. sg. m. — lord)
 
 **Imagery, sound & craft:** nirāmayam (10, “peaceful/healthy”) names the town’s gift to fugitives.
 
@@ -140,7 +140,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** kurvān (performing) na (not) kevalam (solely) dharmam (righteous deeds) duṣkṛtam (unrighteous) ca (and) tathā (likewise) naraḥ (mortal); sukṛtam (good) duṣkṛtam (ill) loke (in the world) na (not) kartā (doer) nāsti (there is not) kaścana (anyone).
 
-**Word-by-word:** कुर्यान्न केवलं धर्मं दुष्कृतं च तथा नरः (No mortal performs solely righteous deeds or solely unrighteous ones) · सुकृतं दुष्कृतं लोके न कर्ता नास्ति कश्चन (there is no one in this world who is not a doer of both good and ill.)
+**Word-by-word:** कुर्यात् (printed कुर्यान्न; opt. 3 sg. of √कृ — would perform) · न (indecl. — not) · केवलम् (indecl. — solely) · धर्मम् (acc. sg. m. — righteous deed) · दुष्कृतम् (acc. sg. n. — evil deed: दुर् + कृत) · च (indecl. — and) · तथा (indecl. — likewise) · नरः (nom. sg. m. — mortal) · सुकृतम् (acc. sg. n. — good deed: सु + कृत) · दुष्कृतम् (acc. sg. n. — evil deed) · लोके (loc. sg. m. — in the world) · न (indecl. — not) · कर्ता (nom. sg. m. — doer) · न (indecl. — not) · अस्ति (printed नास्ति; pres. 3 sg. of √अस् — is) · कश्चन (nom. sg. m. of कश्चन — anyone)
 
 > अवर्यं लभते कर्ता फलं वै पुण्यपापयोः। दुष्कृतस्य फलेनैव प्राप्तं व्यसनमुत्तमम् ॥ १३ ॥
 
@@ -148,7 +148,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** avasyam (inevitably) labhate (reaps) kartā (doer) phalam (fruit) vai (indeed) puṇyapāpayoḥ (of merit and demerit); duṣkṛtasya (of ill-deeds) phalena (through the fruit) eva (alone) prāptam (has befallen) vyasanam (calamity) uttamam (severe).
 
-**Word-by-word:** अवर्यं लभते कर्ता फलं वै पुण्यपापयोः (Inevitably does the doer reap the fruit of both merit and demerit) · दुष्कृतस्य फलेनैव प्राप्तं व्यसनमुत्तमम् (it is through the fruit of past ill-deeds alone that this severe calamity has befallen you.)
+**Word-by-word:** अवार्यम् (printed अवर्यं; acc. sg. n. — inevitably) · लभते (pres. 3 sg. middle of √लभ् — reaps) · कर्ता (nom. sg. m. — doer) · फलम् (acc. sg. n. — fruit) · वै (indecl. — indeed) · पुण्यपापयोः (gen. dual. n. — of merit and demerit: पुण्य + पाप) · दुष्कृतस्य (gen. sg. n. — of evil deed) · फलेन (instr. sg. n. — through the fruit) · एव (printed फलेनैव; indecl. — alone) · प्राप्तम् (nom. sg. n. — obtained) · व्यसनम् (nom. sg. n. — calamity) · उत्तमम् (printed व्यसनमुत्तमम्; nom. sg. n. — severe)
 
 > तस्मान्माधवि मानाहें मा च शोके मनः कृथाः ॥ १४ ॥
 
@@ -156,7 +156,7 @@ Taking leave of Śālihotra, the Pāṇḍavas twist their hair into matted lock
 
 **What happens:** tasmāt (therefore) mādhavi (O worthy Mādhavī) mā (do not) ānaheḥ (grieve) mā (do not) ca (and) śoke (in grief) manaḥ (mind) kṛthāḥ (give).
 
-**Word-by-word:** तस्मान्माधवि मानाहें मा च शोके मनः कृथाः (Therefore, O worthy Mādhavī, do not give your mind over to grief.)
+**Word-by-word:** तस्मात् (printed तस्मान्; abl. sg. n. — therefore) · माधवि (voc. sg. f. — O Mādhavī) · मानाहें (printed मानाहें; voc. — O worthy one) · मा (indecl. — do not) · च (indecl. — and) · शोके (loc. sg. m. — in grief) · मनः (acc. sg. n. — mind) · कृथाः (opt. 2 sg. middle of √कृ — make)
 
 **Imagery, sound & craft:** puṇyapāpayoḥ (13, “merit and demerit”) and duṣkṛtasya phalena (13, “fruit of ill-deeds”) frame exile as karma.
 
@@ -174,7 +174,7 @@ Quoted from the store cell verbatim because the extract marks 1.170.15 missing_s
 
 **What happens:** evam (thus) uktvā (having spoken) niveśya (having settled) enān (them) brāhmaṇasya (of a Brāhmaṇa) niveśane (in the house).
 
-**Word-by-word:** एवमुक्त्वा निवेश्यैनान्त्राह्मणस्य निवेशने (Having spoken thus, and having settled them in the house of a Brāhmaṇa.)
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · निवेश्य (gerund causative of नि + √विश् — having settled) · एनान् (printed निवेश्यैनान्; acc. pl. m. of एतद् — them) · ब्राह्मणस्य (printed त्राह्मणस्य; gen. sg. m. — of a Brahmin) · निवेशने (loc. sg. n. — in the house)
 
 > जगाम भगवान्व्यासो यथाकाममृषिः प्रभुः ॥ १६ ॥
 
@@ -182,7 +182,7 @@ Quoted from the store cell verbatim because the extract marks 1.170.15 missing_s
 
 **What happens:** jagāma (departed) bhagavān (blessed) vyāsaḥ (Vyāsa) yathākāmam (wherever he wished) ṛṣiḥ (sage) prabhuḥ (lord).
 
-**Word-by-word:** जगाम भगवान्व्यासो यथाकाममृषिः प्रभुः (the blessed and mighty sage Vyāsa departed wherever he wished.)
+**Word-by-word:** जगाम (perf. 3 sg. of √गम् — departed) · भगवान् (nom. sg. m. — blessed) · व्यासः (printed भगवान्व्यासो; nom. sg. m. — Vyāsa) · यथाकामम् (indecl. — as he wished: यथा + काम) · ऋषिः (printed यथाकाममृषिः; nom. sg. m. — sage) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** yathākāmam (16, “wherever he wished”) frees Vyāsa from the household he has just arranged.
 

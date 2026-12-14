@@ -20,7 +20,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** How did Yayāti, tenth from Prajāpati, obtain Śukra's exceedingly rare daughter?
 
-**Word-by-word:** *yayātiḥ pūrvajo 'smākaṃ daśamo yaḥ prajāpateḥ* (Yayāti, our ancestor, who is tenth from Prajāpati) · *kathaṃ sa śukra-tanayāṃ lebhe parama-durlabhām* (how did he obtain Śukra's daughter, exceedingly hard to get).
+**Word-by-word:** ययातिः (nom. sg. m. — Yayāti) · पूर्वजः (nom. sg. m. — ancestor) · अस्माकम् (gen. pl. — our) · दशमः (nom. sg. m. — tenth) · यः (nom. sg. m. — who) · प्रजापतेः (gen. sg. m. — of Prajāpati) · कथम् (indecl. — how) · सः (nom. sg. m. — he) · शुक्रतनयाम् (acc. sg. f. — daughter of Śukra: शुक्र + तनया) · लेभे (perf. 3 sg. of √labh — obtained) · परमदुर्लभाम् (acc. sg. f. — extremely hard to obtain: परम + दुर्लभ)
 
 **Imagery, sound & craft:** "Paramadurlabhām" — the princess priced as the rarest object in the world.
 
@@ -34,7 +34,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** I wish to hear this in detail, O tapas-rich one; tell me in order the lineage-founding kings, one by one.
 
-**Word-by-word:** *etad icchamy ahaṃ śrotuṃ vistareṇa tapo-dhana* (I wish to hear this in full, O austerity-rich) · *ānupūryā ca me śaṃsa rājño vaṃśa-karān pṛthak* (and tell me in sequence the kings, the line-makers, severally).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The frame's appetite: not the incident but the whole vaṃśa, in order.
 
@@ -48,7 +48,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Yayāti was a king, Indra-equal in radiance; Śukra and Vṛṣaparvan chose him of old.
 
-**Word-by-word:** *yayātir āsīn nṛpatir deva-rāja-sama-dyutiḥ* (Yayāti was a king, radiance equal to the god-king) · *taṃ śukra-vṛṣaparvāṇau vannāte vai yathā purā* (him Śukra and Vṛṣaparvan chose indeed, as of old — cell prints *वन्नाते*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The answer opens with radiance, not genealogy — Yayāti chosen for his shine.
 
@@ -62,7 +62,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** To you who ask it, Janamejaya, I shall fully narrate Devayānī's union with Nahuṣa's son Yayāti.
 
-**Word-by-word:** *tat te 'haṃ sampravakṣyāmi pṛcchate janamejaya* (that to you I shall fully tell, to you asking, Janamejaya) · *devayānyāś ca saṃyogaṃ yayāter nāhuṣasya ca* (and the union of Devayānī and of Yayāti, Nahuṣa's son).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Vaiśampāyana promises the śayyā-detail the question actually wants: the *saṃyoga*, the joining.
 
@@ -78,7 +78,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Between suras and asuras arose mutual rivalry for sovereignty over the three worlds, moving and unmoving.
 
-**Word-by-word:** *surāṇām asurāṇāṃ ca samajāyata vai mithaḥ* (of gods and anti-gods there arose indeed mutual[ly]) · *aiśvaryaṃ prati saṃgharṣaḥ trailokye sa-carācare* (rivalry for sovereignty in the triple world with moving and unmoving).
+**Word-by-word:** सुराणाम् (gen. pl. m. — of the gods) · असुराणाम् (gen. pl. m. — of the Asuras) · च (indecl. — and) · समजायत (imperf. 3 sg. of sam-√jan — arose) · वै (indecl. — indeed) · मिथः (indecl. — mutually) · ऐश्वर्यम् (acc. sg. n. — sovereignty; printed ऐश्वर्य) · प्रति (indecl. — concerning) · संघर्षः (nom. sg. m. — conflict) · sakhailokye (printed सखैलोक्ये — in the whole world? uncertain) · सचराचरे (loc. sg. n. — with the moving and unmoving: स + चर + अचर)
 
 **Imagery, sound & craft:** "Sacarācare" widens the prize to totality — nothing in the worlds left unclaimed.
 
@@ -92,7 +92,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Desiring victory, the gods chose sage Āṅgirasa for priesthood over their sacrifices; the others, Kāvya Uśanas.
 
-**Word-by-word:** *jigīṣayā tato devā vavrire 'ṅgirasaṃ munim* (desiring victory, then the gods chose the sage Āṅgirasa) · *paurohit yena yājyārthe kāvyaṃ tūśanasaṃ pare* (the others, for priesthood over sacrifices, Kāvya Uśanas — cell prints *पौरोहित्येन* split across line).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Victory is outsourced to ritual personnel: the war will be fought by priests' powers.
 
@@ -106,7 +106,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Those two brāhmaṇas were ever fiercely rivalrous; there the gods slew the met Dānavas in battle.
 
-**Word-by-word:** *brāhmaṇau tāv ubhau nityam anyonya-spardhinau bhṛśam* (those two brāhmaṇas, both ever mutually emulous, fiercely — cell prints *ब्रा्मणौ*) · *tatra devā nijapnur yān dānavān yudhi saṃgatān* (there the gods slew whichever Dānavas met in battle — cell prints *निजप्नुर्यान्*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse ends mid-sentence — the kill awaits its resurrection.
 
@@ -120,7 +120,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Kāvya revived them by lore-power; rising again, they fought the gods once more.
 
-**Word-by-word:** *tān punar jīvayām āsa kāvyo vidyā-balāśrayāt* (them again Kāvya made to live, from resorting to lore-power) · *tataḥ te punar utthāya yodhayāṃ cakrire surān* (then they, rising again, made war on the gods — cell prints *योधयांचक्रिरे*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Necromancy as war-economy: the asura dead are a renewable resource.
 
@@ -134,7 +134,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Whatever suras the asuras slew at battle's head, noble-minded Bṛhaspati could not revive.
 
-**Word-by-word:** *asurās tu nijapnur yān surān samara-mūrdhani* (but the asuras slew whatever suras at the battle-front) · *na tān saṃjīvayām āsa bṛhaspatir udāra-dhīḥ* (them Bṛhaspati, noble-minded, did not revive).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Udāradhīḥ" — the failure is not of character but of curriculum.
 
@@ -148,7 +148,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** He did not know that lore the mighty Kāvya knew — the Sañjīvinī; therefore the gods fell into utter dejection.
 
-**Word-by-word:** *na hi veda sa tāṃ vidyāṃ yāṃ kāvyo vetti vīryavān* (for he did not know that lore which mighty Kāvya knows) · *sañjīvinīṃ tato devā viṣādam agaman param* (the life-restoring [lore]; then the gods went to utter dejection).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The lore gets its name only at the moment of despair — naming as diagnosis.
 
@@ -164,7 +164,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Those gods, fear-stirred by Kāvya Uśanas, approached Bṛhaspati's eldest son Kaca and spoke.
 
-**Word-by-word:** *te tu devā bhayodvigrāḥ kāvyād uśanasas tadā* (then those gods, fear-agitated by Kāvya Uśanas) · *ūcuḥ kacam upāgamya jyeṣṭhaṃ putraṃ bṛhaspateḥ* (having approached Kaca, Bṛhaspati's eldest son, spoke).
+**Word-by-word:** ते (nom. pl. m. — they) · तु (indecl. — but) · देवाः (nom. pl. m. — gods) · भयोद्विग्नाः (nom. pl. m. — alarmed with fear: भय + उद्विग्न; printed भयोद्धिग्राः) · काव्यात् (abl. sg. m. — from Kāvya) · उशनसः (gen. sg. m. — of Uśanas; printed उशनसस्) · तदा (indecl. — then) · ऊचुः (perf. 3 pl. of √vac — said) · कचम् (acc. sg. m. — Kaca) · उपागम्य (gerund of upa-√gam — having approached) · ज्येष्ठम् (acc. sg. m. — eldest) · पुत्रम् (acc. sg. m. — son) · बृहस्पतेः (gen. sg. m. — of Bṛhaspati)
 
 **Imagery, sound & craft:** The gods' fear has a name and a patronymic: the threat is personal, the countermeasure familial.
 
@@ -178,7 +178,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** "Serve us who serve you; render us the highest aid. That lore which dwells in the brāhmaṇa of boundless splendour —"
 
-**Word-by-word:** *bhajamānān bhajasvāsmān kuru naḥ sāhyam uttamam* (cherish us cherishing [you]; make for us the highest aid) · *yā sā vidyā nivasati brāhmaṇe 'mita-tejasi* (that lore which resides in the brāhmaṇa of immeasurable lustre).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The lore "resides" like a tenant — knowledge as inhabitant, not property.
 
@@ -192,7 +192,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** "Bring it swiftly from Śukra; you shall be a portion-sharer. Near Vṛṣaparvan that twice-born one can be seen by you."
 
-**Word-by-word:** *śukre tām āhara kṣipraṃ bhāga-bhāṅgo bhaviṣyasi* (from Śukra bring that swiftly; you shall be a portion-partaker) · *vṛṣaparva-samīpe hi śakyo draṣṭra tvayā d-dvijaḥ* (near Vṛṣaparvan indeed you [are] able to see the twice-born — cell prints *द्रष्ट्र*, *द्धिजः*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Payment is promised in the only currency gods own: a share of sacrifice.
 
@@ -206,7 +206,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** "There he guards the Dānavas, not the non-Dānavas. You, in your prime of youth, can propitiate that sage Kavi."
 
-**Word-by-word:** *rakṣate dānavāṃs tatra na sa rakṣaty adānavān* (there he guards the Dānavas; he does not guard the non-Dānavas) · *tam ārādhayituṃ śakto bhavān pūrva-vayāḥ kavim* (him to propitiate you are able, being in life's first age, [toward] the sage).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Śukra's protection described as sectarian by address — he guards a clientele, not a place.
 
@@ -220,7 +220,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** "And Devayānī, that great one's beloved daughter — you alone can propitiate [her]; no other is found."
 
-**Word-by-word:** *devayānīṃ ca dayitāṃ sutāṃ tasya mahātmanaḥ* (and Devayānī, beloved, daughter of that great-souled one) · *tvam ārādhayituṃ śakto nānyaḥ kaścana vidyate* (you to propitiate [are] able; no other whatsoever is found).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The mission's real door is named: the daughter, not the father.
 
@@ -234,7 +234,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** "By character, courtesy, sweetness, conduct, and restraint — Devayānī once pleased, you shall surely obtain that lore."
 
-**Word-by-word:** *śīla-dākṣiṇya-mādhuryair ācāreṇa damena ca* (by character, courtesy, sweetness, conduct, and self-control) · *devayānyāṃ hi tuṣṭāyāṃ vidyāṃ tāṃ prāpyasi dhruvam* (Devayānī, for, being pleased, that lore you shall obtain surely).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A fivefold curriculum of charm listed like a syllabus.
 
@@ -250,7 +250,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Having said "so be it", Bṛhaspati's son Kaca, then honoured by the gods, set out toward Vṛṣaparvan's vicinity.
 
-**Word-by-word:** *tathety uktvā tataḥ prāyād bṛhaspati-sutaḥ kacaḥ* ("so be it" having said, then set out Bṛhaspati's son Kaca) · *tadābhipūjito devaiḥ samīpe vṛṣaparvaṇaḥ* (then honoured by the gods, near Vṛṣaparvan).
+**Word-by-word:** तथा (indecl. — so) · इति (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · ततः (indecl. — then) · प्रायात् (imperf. 3 sg. of pra-√yā — went; printed प्रायाद्) · बृहस्पतिसुतः (nom. sg. m. — son of Bṛhaspati; printed वहस्पतिसुतः) · कचः (nom. sg. m. — Kaca) · तदा (indecl. — then) · अभिपूजितः (nom. sg. m. — honoured) · देवैः (instr. pl. m. — by the gods) · समीपे (loc. sg. n. — near) · वृषपर्वणः (gen. sg. m. — of Vṛṣaparvan)
 
 **Imagery, sound & craft:** The assent is two words; the honours precede the departure.
 
@@ -264,7 +264,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** Swift-gone, O king, gods-dispatched Kaca, seeing Śukra in the asura-lord's city, spoke the word indeed.
 
-**Word-by-word:** *sa gatvā tvarito rājan devaiḥ sampreṣitaḥ kacaḥ* (he swift-gone, O king, by the gods sent forth, Kaca) · *asureindra-pura śukraṃ dṛṣṭvā vākyam uvāca ha* (Śukra in the asura-lord's city having seen, spoke a word indeed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The enemy capital is entered by open embassy, not infiltration.
 
@@ -278,7 +278,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** "Accept me as disciple, revered one — Aṅgiras's grandson, Bṛhaspati's very son, known by the name Kaca."
 
-**Word-by-word:** *ṛṣer aṅgirasaḥ pautraṃ putraṃ sākṣād bṛhaspateḥ* (the sage Aṅgiras's grandson, son indeed of Bṛhaspati) · *nāmnā kaca iti khyātaṃ śiṣyaṃ gṛhṇātu māṃ bhavān* (by name Kaca thus known — as disciple receive me, you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Full pedigree recited to the enemy of his house: candour as credential.
 
@@ -292,7 +292,7 @@ Janamejaya opens the adhyāya with a direct question: our ancestor Yayāti, tent
 
 **What happens:** "I shall practise brahmacarya in you as supreme guru; permit me, O brāhmaṇa, for a thousand years."
 
-**Word-by-word:** *brahmacaryaṃ cariṣyāmi tvayy ahaṃ paramaṃ gurau* (brahmacarya I shall practise in you, the supreme guru) · *anumanyasva māṃ brahman sahasraṃ parivatsarān* (permit me, O brāhmaṇa, for a thousand years).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The term requested — a millennium — mirrors the war's own timescale.
 

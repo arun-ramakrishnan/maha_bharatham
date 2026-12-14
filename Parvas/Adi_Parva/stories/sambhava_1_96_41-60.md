@@ -22,7 +22,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** She pleads: 'If out of ignorance, thinking "He is my father," I have spoken harshly, untruthfully, improperly, displeasingly — may Your Reverence forgive it.'
 
-**Word-by-word:** *ajñānāt me pitā ca iti* (out of ignorance, "he is my father") · *duruktaṃ vā api ca anṛtam* (harshly spoken or untruth) · *akāryaṃ vā api aniṣṭaṃ vā* (improper or displeasing) · *kṣantum arhasi tat bhavān* (may Your Reverence forgive that)
+**Word-by-word:** अज्ञानात् (printed अज्ञानान्, read अज्ञानात्; abl. sg. n. — from ignorance) · मे (gen. sg. of अस्मद् — my) · पिता (nom. sg. m. — father) · च (indecl. — and) · इति (indecl. — so) · दुरुक्तम् (pp. nom. sg. n. of दुर् + √वच् — ill-spoken) · वा (indecl. — or) · अपि (printed वापि, split वा अपि; indecl. — also) · च (indecl. — and) · अनृतम् (printed चानृतम्, split च अनृतम्; nom. sg. n. — untruth) · अकार्यम् (nom. sg. n. — wrong deed: अ + कार्य) · वा (indecl. — or) · अपि (printed वाप्य्, split वा अपि; indecl. — also) · अनिष्टम् (nom. sg. n. — undesirable: अन + इष्ट) · वा (indecl. — or) · क्षन्तुम् (infinitive of √क्षम् — to forgive) · अर्हति (pres. 3 sg. of √अर्ह् — ought) · तत् (printed तद्धवान्, split तत्; acc. sg. n. of तद् — that) · भवान् (printed धवान् in तद्धवान्, read भवान्; nom. sg. m. of भवत् — your honor)
 
 **Imagery, sound & craft:** The apology catalogues four offences in one breath — ignorance, harshness, untruth, impropriety — forgiveness begged for all.
 
@@ -38,7 +38,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** Addressed thus, the sage hung his head, could not utter a word; out of human affection even ascetic Kaṇva shed tears.
 
-**Word-by-word:** *evam uktaḥ nata-śirāḥ* (thus addressed, head-bowed) · *muniḥ na uvāca kiṃcana* (the sage spoke nothing) · *manuṣya-bhāvāt kaṇvaḥ api* (from human feeling, Kaṇva too) · *muniḥ aśrūṇi avartayat* (the sage let tears fall)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (printed एवमुक्तो, read एवम् उक्तः; pp. nom. sg. m. of √वच् — addressed) · नतशिराः (nom. sg. m. — bowed-headed: नत + शिरस्) · मुनिः (nom. sg. m. — sage) · न (printed नोवाच, split न उवाच; indecl. — not) · उवाच (perf. 3 sg. of √वच् — said) · किंचन (indecl. — anything) · मनुष्यभावात् (printed मनुष्यभावात्कण्वो, split मनुष्यभावात्; abl. sg. m. — from human nature: मनुष्य + भाव) · कण्वः (printed कण्वो, read कण्वः; nom. sg. m. — Kaṇva) · अपि (printed कण्वोऽपि, split अपि; indecl. — even) · मुनिः (nom. sg. m. — sage) · अश्रूणि (acc. pl. n. of अश्रु — tears) · अवर्तयत् (causative imperf. 3 sg. of √वृत् — caused to flow)
 
 **Imagery, sound & craft:** Head hung, speechless: even the ascetic weeps ‘from human feeling’ (manuṣya-bhāvāt) — the sage's humanity confessed by narration.
 
@@ -54,7 +54,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** Then, summoning the sages subsisting on water, air, or fallen leaves — fruit-and-root eaters, self-controlled, emaciated, veins standing out,
 
-**Word-by-word:** *abhakṣān vāyu-bhakṣān ca* (water-eaters and air-eaters) · *śīrṇa-parṇa-aśanān munīn* (fallen-leaf-eating sages) · *phala-mūla-aśinaḥ dāntān* (fruit-root eaters, self-controlled) · *kṛśān dhamani-santatān* (emaciated, vein-strung)
+**Word-by-word:** अभक्षान् (acc. pl. m. — non-food eaters: अ + भक्ष) · वायुभक्षान् (printed वायुभक्षांश्, read वायुभक्षान्; acc. pl. m. — air-eaters: वायु + भक्ष) · च (indecl. — and) · शीर्णपर्णाशनान् (acc. pl. m. — eaters of fallen leaves: शीर्ण + पर्ण + आशन) · मुनीन् (acc. pl. m. — sages) · फलमूलाशिनः (printed फलमूलाशिनो, read फलमूलाशिनः; nom./acc. pl. m. — eaters of fruits and roots: फल + मूल + आशिन्) · दान्तान् (pp. acc. pl. m. of √दम् — self-restrained) · कृशान् (acc. pl. m. of कृश — emaciated) · धमनिसंततान् (printed धमनिसंततान्; acc. pl. m. — with veins stretched: धमनि + संतत)
 
 **Imagery, sound & craft:** The escort described by diet: water-, air-, leaf-eaters; emaciated, vein-strung — austerity as credential.
 
@@ -70,7 +70,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** observant of vows, matted-haired or shaven-headed, clad in bark and deerskins, sage Kaṇva spoke these words out of tender compassion:
 
-**Word-by-word:** *vratinaḥ jaṭilān muṇḍān* (vow-keepers, matted or shaven) · *valkala-ajina-saṃvṛtān* (bark-and-deerskin-clad) · *samāhūya muniḥ kaṇvaḥ* (having summoned, sage Kaṇva) · *kāruṇyāt idam abravīt* (out of compassion spoke this)
+**Word-by-word:** व्रतिनः (printed ब्रतिनो, read व्रतिनः; acc. pl. m. — observers of vows) · जटिलान् (acc. pl. m. — matted-haired) · मुण्डान् (acc. pl. m. — shaven) · वल्कलाजिनसंवृतान् (acc. pl. m. — clad in bark and hides: वल्कल + अजिन + संवृता) · समाहूय (gerund of सम् + आ + √ह्वे — having summoned) · मुनिः (nom. sg. m. — sage) · कण्वः (nom. sg. m. — Kaṇva) · कारुण्यात् (abl. sg. n. — from compassion) · इदम् (printed इदमब्रवीत्, split इदम्; acc. sg. n. — this) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** Matted or shaven, bark or deerskin: the summons gathers every ascetic costume into one company.
 
@@ -86,7 +86,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** 'This illustrious daughter of mine has ever been fondly cherished by me; born and raised in the forest, she knows nothing of the ways of the world.'
 
-**Word-by-word:** *mayā tu lālitā nityaṃ* (by me ever cherished) · *mama putrī yaśasvinī* (my illustrious daughter) · *vane jātā vivṛddhā ca* (born and grown in the forest) · *na ca jānāti kiṃcana* (and knows nothing whatever)
+**Word-by-word:** मया (instr. sg. of अस्मद् — by me) · तु (indecl. — but) · लालिता (pp. nom. sg. f. of √लाल् — cherished) · नित्यम् (indecl. — always) · मम (gen. sg. of अस्मद् — my) · पुत्री (nom. sg. f. — daughter) · यशस्विनी (nom. sg. f. — glorious) · वने (loc. sg. n. — in the forest) · जाता (pp. nom. sg. f. of √जन् — born) · विवृद्धा (pp. nom. sg. f. of वि + √वृध् — grown up) · च (indecl. — and) · न (indecl. — not) · च (indecl. — and) · जानाति (pres. 3 sg. of √ज्ञा — knows) · किंचन (indecl. — anything)
 
 **Imagery, sound & craft:** ‘Born and raised in the forest, knows nothing’ — the father's plea is her biography as excuse.
 
@@ -104,7 +104,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** Let her be conducted by all of you along the path from the hermitage to the Kṣatriya's abode; two yojanas away, O Brahmins, stands Pratiṣṭhāna.'
 
-**Word-by-word:** *āśramāt tu pathā sarvaḥ* (from the hermitage by path, by all) · *nīyatāṃ kṣatriya-ālayam* (let her be conducted to the Kṣatriya's abode) · *dviti-grade yojane viprāḥ* (at the second yojana, O Brahmins) · *pratiṣṭhānaṃ pratiṣṭhitam* (Pratiṣṭhāna stands)
+**Word-by-word:** आश्रमात् (printed आश्रमात्तु, split आश्रमात्; abl. sg. m. — from the hermitage) · तु (indecl. — but) · पथा (instr. sg. m. of पथिन् — by the path) · सर्वैः (instr. pl. m. of सर्व — by all) · नीयताम् (passive imper. 3 sg. of √नी — let her be led) · क्षत्रियालयम् (acc. sg. m. — royal abode: क्षत्रिय + आलय) · द्वितीययोजने (loc. sg. n. — at the second yojana: द्वितीय + योजन) · विप्राः (nom. pl. m. — brahmins) · प्रतिष्ठानम् (acc. sg. n. — Pratiṣṭhāna) · प्रतिष्ठितम् (pp. nom./acc. sg. n. of प्रति + √स्था — situated)
 
 **Imagery, sound & craft:** Two yojanas to Pratiṣṭhāna: distance measured before the journey is authorized.
 
@@ -120,7 +120,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** In Pratiṣṭhāna the royal forefather of Śakuntalā's son dwelt long ago for a long time together with Urvaśī.
 
-**Word-by-word:** *pratiṣṭhāne pure rājā* (in Pratiṣṭhāna city, the king) · *śākuntala-pitāmahaḥ* (Śakuntalā-son's grandfather) · *adhyuvāsa ciraṃ kālam* (dwelt a long time) · *urvaśyā sahitaḥ purā* (with Urvaśī of old)
+**Word-by-word:** प्रतिष्ठाने (loc. sg. n. — at Pratiṣṭhāna) · पुरे (loc. sg. n. — in the city) · राजा (nom. sg. m. — king) · शाकुन्तलपितामहः (nom. sg. m. — Śakuntalā's grandfather: शाकुन्तल + पितामह) · अध्युवास (perf. 3 sg. of अधि + √वस् — dwelt) · चिरम् (indecl. — long) · कालम् (acc. sg. m. — time) · उर्वश्या (instr. sg. f. — with Urvaśī) · सहितः (pp. nom. sg. m. — accompanied) · पुरा (indecl. — formerly)
 
 **Imagery, sound & craft:** Urvaśī remembered in the city's stones: the grandfather's ancient dalliance as address.
 
@@ -136,7 +136,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** Combining marshland and dry uplands, teeming with wealth and grain, that finest of cities stands at the Gaṅgā-Yamunā confluence.
 
-**Word-by-word:** *anūpa-jāṅgala-yutam* (marsh-and-upland-joined) · *dhana-dhānya-samākulam* (wealth-and-grain-thronged) · *pratiṣṭhitaṃ pura-varaṃ* (the established best of cities) · *gaṅgā-yamuna-saṅgame* (at Gaṅgā-Yamunā confluence)
+**Word-by-word:** अनूपजाङ्गलयुतम् (pp. acc. sg. n. — joined with marsh and dry land: अनूप + जाङ्गल + युत) · धनधान्यसमाकुलम् (acc. sg. n. — filled with wealth and grain: धन + धान्य + समाकुल) · प्रतिष्ठितम् (pp. acc. sg. n. — situated) · पुरवरम् (acc. sg. n. — excellent city: पुर + वर) · गङ्गायमुनसङ्गमे (loc. sg. m. — at the confluence of Gaṅgā and Yamunā: गङ्गा + यमुना + सङ्गम)
 
 **Imagery, sound & craft:** Marsh and upland joined at a confluence: the city defined by waters meeting.
 
@@ -152,7 +152,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** Reaching that confluence, O penance-rich ascetics, bathe, offer oblations, partake herbs, roots, fruits, and return — else the road's journey brings fatigue.'
 
-**Word-by-word:** *tatra saṅgamam āsādya* (there, the confluence having reached) · *snātvā huta-hutāśanāḥ* (having bathed, fires offered) · *śāka-mūla-phala-āhārāḥ nivartadhvaṃ tapaḥ-dhanāḥ* (herb-root-fruit-fed, return, O penance-rich) · *anyathā tu bhavet viprāḥ adhvanaḥ gamane śramaḥ* (otherwise, O Brahmins, fatigue from road-going)
+**Word-by-word:** तत्र (indecl. — there) · सङ्गमम् (acc. sg. m. — confluence) · आसाद्य (gerund of आ + √सद् — reaching) · स्नात्वा (printed स्रात्वा, read स्नात्वा; gerund of √स्ना — having bathed) · हुतहुताशनाः (nom. pl. m. — having offered oblations to the fire: हुत + हुताशन) · शाकमूलफलाहाराः (nom. pl. m. — eating greens, roots, and fruits: शाक + मूल + फल + आहार) · निवर्तध्वम् (imper. 2 pl. middle of नि + √वृत् — return) · तपोधनाः (voc. pl. m. — O ascetics: तपस् + धन) · अन्यथा (indecl. — otherwise) · तु (indecl. — indeed) · भवेत् (optative 3 sg. of √भू — would be) · विप्राः (printed हिप्रा in भवेद्धिप्रा, read विप्राः; nom. pl. m. — O brahmins) · अध्वनः (gen. sg. m. of अध्वन् — of the journey) · गमने (loc. sg. n. — in going) · श्रमः (nom. sg. m. — fatigue)
 
 **Imagery, sound & craft:** Bathe, offer, eat herbs-roots-fruits, return: the escort's rite and timetable given in advance.
 
@@ -168,7 +168,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** Saying 'So be it,' all those mighty-energy sages set out, placing Śakuntalā at their head, toward Duṣyanta's city.
 
-**Word-by-word:** *tathā iti uktvā ca te sarve* (saying 'so be it', all those) · *prātiṣṭhanta mahā-ojasāḥ* (set out, mighty-energetic) · *śakuntalāṃ puraskṛtya* (Śakuntalā having put in front) · *duṣyantasya puraṃ prati* (toward Duṣyanta's city)
+**Word-by-word:** तथा (printed तथेत्युक्त्वा, read तथा इति उक्त्वा; indecl. — so be it) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · च (indecl. — and) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. of सर्व — all) · प्रातिष्ठन्त (imperf. 3 pl. middle of प्रति + √स्था — set forth) · महौजसः (nom. pl. m. — of great might: महा + ओजस्) · शकुन्तलाम् (acc. sg. f. — Śakuntalā) · पुरस्कृत्य (gerund of पुरस् + √कृ — placing in front) · दुष्यन्तस्य (gen. sg. m. — of Duṣyanta) · पुरम् (acc. sg. n. — city) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** ‘So be it’ — and Śakuntalā placed at their head (puraskṛtya): the bride leads her own escort.
 
@@ -186,7 +186,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** Taking the lotus-eyed boy, immortal-like, they came from the forest to the delightful city inhabited by Duṣyanta.
 
-**Word-by-word:** *gṛhītvā ca amara-prakhyaṃ* (having taken the immortal-like) · *putraṃ kamala-locanam* (the lotus-eyed son) · *ājagmuḥ ca puraṃ ramyaṃ* (and came to the delightful city) · *duṣyanta-adhyuṣitaṃ vanāt* (Duṣyanta-inhabited, from the forest)
+**Word-by-word:** गृहीत्वा (gerund of ग्रह् — having taken) · चामरप्रख्यम् (acc. sg. m. — resembling a chowry: चामर + प्रख्य) · पुत्रम् (acc. sg. m. — son) · कमललोचनम् (acc. sg. m. — lotus-eyed: कमल + लोचन) · आजग्मुः (printed आजग्मुश्, read आजग्मुः; perf. 3 pl. of आ + √गम् — came) · च (indecl. — and) · पुरम् (acc. sg. n. — city) · रम्यम् (acc. sg. n. — delightful) · दुष्यन्ताध्युषितम् (acc. sg. n. — dwelt in by Duṣyanta: दुष्यन्त + अध्युषित) · वनात् (abl. sg. n. — from the forest)
 
 **Imagery, sound & craft:** Immortal-like, lotus-eyed boy carried toward the city: the child as image entering urban space.
 
@@ -202,7 +202,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** Conducting Śakuntalā, those righteousness-devoted sages passed through forests, rivers, mountains, and mountain streams,
 
-**Word-by-word:** *śakuntalāṃ samādāya* (Śakuntalā having taken along) · *munayaḥ dharma-vatsalāḥ* (the sages, righteousness-loving) · *te vanāni nadīḥ śailān* (they forests, rivers, mountains) · *giri-prasravaṇāni ca* (and mountain-streams)
+**Word-by-word:** शकुन्तलाम् (acc. sg. f. — Śakuntalā) · समादाय (gerund of सम् + आ + √दा — taking along) · मुनयः (nom. pl. m. — sages) · धर्मवत्सलाः (nom. pl. m. — devoted to dharma: धर्म + वत्सल) · ते (nom. pl. m. of तद् — they) · वनानि (acc. pl. n. — forests) · नदीः (acc. pl. f. of नदी — rivers) · शैलान् (acc. pl. m. — mountains) · गिरिप्रस्रवणानि (acc. pl. n. — mountain streams: गिरि + प्रस्रवण) · च (indecl. — and)
 
 **Imagery, sound & craft:** Forests, rivers, mountains, streams in one sweep: terrain passed like a list of stations.
 
@@ -218,7 +218,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** caves and slopes, kingdoms and towns, and sacred hermitages — free from all weariness,
 
-**Word-by-word:** *kandarāṇi nitambāṃś ca* (caves and slopes) · *rāṣṭrāṇi nagarāṇi ca* (kingdoms and towns) · *āśramāṇi ca puṇyāni* (and sacred hermitages) · *gatvā ca eva gata-śramāḥ* (having gone, weariness gone)
+**Word-by-word:** कन्दराणि (acc. pl. n. — caves) · नितम्बान् (printed नितम्बांश्, read नितम्बान्; acc. pl. m. — slopes) · च (indecl. — and) · राष्ट्राणि (acc. pl. n. — realms) · नगराणि (acc. pl. n. — cities) · च (indecl. — and) · आश्रमाणि (acc. pl. n. — hermitages) · च (indecl. — and) · पुण्यानि (acc. pl. n. — holy) · गत्वा (gerund of √गम् — having gone) · च (printed चैव, split च एव; indecl. — and) · एव (indecl. — indeed) · गतश्रमाः (nom. pl. m. — their fatigue gone: गत + श्रम)
 
 **Imagery, sound & craft:** Caves, slopes, kingdoms, towns, hermitages — the whole sacred geography traversed unwearied.
 
@@ -234,7 +234,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** and gently, at midday, they arrived at Pratiṣṭhāna — that city built by Indra for the sake of Aila (Purūravas),
 
-**Word-by-word:** *śanaiḥ madhyāhne-lāyāṃ* (gently at midday hour) · *pratiṣṭhānaṃ samāyayuḥ* (they arrived at Pratiṣṭhāna) · *tāṃ purīṃ puruhūtena* (that city by Puruhūta/Indra) · *ailasya arthe vinirmitām* (for Aila's sake built)
+**Word-by-word:** शनैः (indecl. — slowly) · मध्याह्नवेलायाम् (printed मध्याह्वेलायां, read मध्याह्नवेलायाम्; loc. sg. f. — at midday time: मध्याह्न + वेला) · प्रतिष्ठानम् (acc. sg. n. — Pratiṣṭhāna) · समाययुः (perf. 3 pl. of सम् + आ + √या — came to) · ताम् (acc. sg. f. of तद् — that) · पुरीम् (acc. sg. f. — city) · पुरुहूतेन (instr. sg. m. — by Puruhūta/Indra) · ऐलस्य (gen. sg. m. — of Aila) · अर्थे (loc. sg. m. — for the sake) · विनिर्मिताम् (pp. acc. sg. f. of वि + निर् + √मा — built)
 
 **Imagery, sound & craft:** Midday arrival at Indra-built city ‘for Aila's sake’: Purūravas' gift received by his descendant.
 
@@ -252,7 +252,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** fortified with massive gate-bars and watchtowers, hundreds of auxiliary defenses, and śataghnī engines and wheel-mechanisms, unassailable by foes,
 
-**Word-by-word:** *parigha-aṭṭālakaḥ mukhyaiḥ* (with chief gate-bars and watchtowers) · *upakalpa-śataiḥ api* (with hundreds of auxiliary defenses) · *śataghnī-cakra-yantraiḥ ca* (with hundred-slayer wheel-engines) · *guptām anaiḥ durāsadām* (guarded, unassailable by foes)
+**Word-by-word:** परिघाट्टालकैः (printed परिघाट्टालकैर्, read परिघाट्टालकैः; instr. pl. m. — with iron gate-towers: परिघ + अट्टालक) · मुख्यैः (instr. pl. m. — chief) · उपकल्पशतैः (instr. pl. m. — with hundreds of appliances: उपकल्प + शत) · अपि (printed शतैरपि, split अपि; indecl. — also) · शतघ्नीचक्रयन्त्रैः (printed शतघ्वीचक्रयन्त्रैश्, read शतघ्नीचक्रयन्त्रैः; instr. pl. n. — with hundred-killer wheel devices: शतघ्नी + चक्र + यन्त्र) · च (indecl. — and) · गुप्ताम् (pp. acc. sg. f. of √गुप् — guarded) · अन्यैः (printed अन्वैर्, read अन्यैः; instr. pl. m. — by others) · दुरासदाम् (acc. sg. f. — hard to approach: दुर् + आसद)
 
 **Imagery, sound & craft:** Gate-bars, towers, hundredfold defenses, śataghnī wheels: the city as armored sentence.
 
@@ -268,7 +268,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** thronged with mansions and palaces, adorned with varied markets, and filled with charming pavilions, assembly halls, and watering-stations;
 
-**Word-by-word:** *harmya-prāsāda-saṃbādhām* (mansion-palace-thronged) · *nānā-paṇya-vibhūṣitām* (variety-of-goods-adorned) · *maṇṭapaiḥ sa-sabhaiḥ ramyaiḥ* (with charming pavilions with halls) · *prapābhiḥ ca samāvṛtām* (and water-stations filled)
+**Word-by-word:** हर्म्यप्रासादसंबाधाम् (acc. sg. f. — crowded with mansions and palaces: हर्म्य + प्रासाद + संबाधा) · नानापण्यविभूषिताम् (acc. sg. f. — adorned with various wares: नाना + पण्य + विभूषिता) · मण्टपैः (instr. pl. m. — with pavilions) · ससभैः (instr. pl. m. — with assembly halls: स + सभा) · रम्यैः (instr. pl. m. — delightful) · प्रपाभिः (instr. pl. f. — with water-sheds) · च (indecl. — and) · समावृताम् (pp. acc. sg. f. of सम् + आ + √वृ — surrounded)
 
 **Imagery, sound & craft:** Mansions, markets, pavilions, halls, watering-stations: civic abundance in compound.
 
@@ -284,7 +284,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** graced with a grand, well-ordered royal highway, and embellished with gateways towering like Kailāsa's peaks;
 
-**Word-by-word:** *rāja-mārgeṇa mahatā* (with great royal highway) · *su-vibhāktena śobhitām* (well-divided, adorned) · *kailāsa-śikhara-ākāra-gopuraiḥ* (with Kailāsa-peak-shaped gateways) · *samalaṅkṛtām* (embellished)
+**Word-by-word:** राजमार्गेण (printed राजमारगेण, read राजमार्गेण; instr. sg. m. — by the royal road: राज + मार्ग) · महता (instr. sg. m. of महत् — great) · सुविभक्तेन (instr. sg. m. — well divided) · शोभिताम् (pp. acc. sg. f. of √शुभ् — adorned) · कैलासशिखराकारगोपुरैः (instr. pl. m. — with gateways shaped like Kailāsa peaks: कैलास + शिखर + आकार + गोपुर) · समलङ्कृताम् (printed समलङ्गतां, read समलङ्कृताम्; pp. acc. sg. f. — adorned)
 
 **Imagery, sound & craft:** Royal highway well-ordered; gateways like Kailāsa peaks: Himalaya miniaturized into architecture.
 
@@ -300,7 +300,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** beautified with auspicious portals, arches, and pinnacles, endowed with pleasure-gardens and mango groves, vast, girdled by ramparts;
 
-**Word-by-word:** *dvāra-toraṇa-niryūha-arkraiḥ* (with doors, arches, pinnacles) · *upāśobhitām* (beautified) · *udyāna-āmra-vaṇa-upetāṃ* (pleasure-garden and mango-grove-endowed) · *mahatīṃ sāla-mekhalāṃ* (vast, rampart-girdled)
+**Word-by-word:** द्वारतोरणनिर्यूहर्क्रलैः (printed द्वारतोरणनिर्यूहर्क्रलैर्, OCR-damaged; instr. pl. m. — with rows of gate arches: द्वार + तोरण + निर्यूह, final member damaged) · उपशोभिताम् (pp. acc. sg. f. of उप + √शुभ् — beautified) · उद्यानाम्रवणोपेताम् (acc. sg. f. — furnished with gardens and mango groves: उद्यान + आम्र + वण/वन + उपेता) · महतीम् (acc. sg. f. of महत् — great) · सालमेखलाम् (acc. sg. f. — with a girdle of sal trees: साल + मेखला)
 
 **Imagery, sound & craft:** Portals, arches, pinnacles, mango groves, rampart-belt: girdle (mekhalā) as garment of the vast city.
 
@@ -316,7 +316,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** surrounded by all manner of lotus-ponds and parks, and inhabited by people of all orders and stages abiding in proper duties, absorbed in perpetual festivals,
 
-**Word-by-word:** *sarva-puṣkariṇībhiḥ ca* (with all lotus-ponds) · *udyānaiḥ ca samāvṛtām* (and parks surrounded) · *varṇa-āśramaiḥ sva-dharma-sthaiḥ* (by orders-and-stages, in own duty standing) · *nitya-utsava-samāhitaiḥ* (perpetual-festival-absorbed)
+**Word-by-word:** सर्वपुष्करिणीभिः (instr. pl. f. — with all lotus ponds: सर्व + पुष्करिणी) · च (indecl. — and) · उद्यानैः (instr. pl. n. — with gardens) · च (indecl. — and) · समावृताम् (pp. acc. sg. f. — surrounded) · वर्णाश्रमैः (instr. pl. m. — with classes and orders: वर्ण + आश्रम) · स्वधर्मस्थैः (instr. pl. m. — established in their own dharma: स्व + धर्म + स्थ) · नित्योत्सवसमाहितैः (instr. pl. m. — engaged in constant festivals: नित्य + उत्सव + समाहित)
 
 **Imagery, sound & craft:** Lotus ponds and perpetual festivals: the citizenry in duty and celebration at once.
 
@@ -332,7 +332,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range.
 
 **What happens:** abounding in wealth and grain, contented, honored with gems, performers of sacrifices, learned, ever devoted to the agnihotra fire-rites,
 
-**Word-by-word:** *dhana-dhānya-samṛddhaiḥ ca* (wealth-and-grain-abounding) · *santuṣṭaiḥ ratna-pūjitaiḥ* (contented, gem-honored) · *kṛta-yajñaiḥ ... agnihotra-paraiḥ sadā* (sacrifices performed, ever agnihotra-devoted)
+**Word-by-word:** धनधान्यसमृद्धैः (printed धनधान्यसमृद्द्वैश्, read धनधान्यसमृद्धैः; instr. pl. m. — prosperous in wealth and grain: धन + धान्य + समृद्ध) · च (indecl. — and) · संतुष्टैः (instr. pl. m. — satisfied) · रत्नपूजितैः (instr. pl. m. — honored with jewels: रत्न + पूजित) · कृतयज्ञैः (printed कृतयजैश्, read कृतयज्ञैः; instr. pl. m. — performers of sacrifices: कृत + यज्ञ) · च (printed कृतयजैश्व, split च; indecl. — and) · विद्वद्भिः (printed विद्धद्भिर्, read विद्वद्भिः; instr. pl. m. of विद्वस् — learned) · अग्निहोत्रपरैः (instr. pl. m. — devoted to the sacred fire: अग्निहोत्र + पर) · सदा (indecl. — always)
 
 **Imagery, sound & craft:** Wealth, grain, contentment, gems, sacrifice, agnihotra: civic virtue inventory closing the description.
 

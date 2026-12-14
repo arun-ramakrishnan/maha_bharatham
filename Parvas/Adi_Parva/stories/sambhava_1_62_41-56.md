@@ -20,7 +20,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Sin done by senses or mind, knowingly or not.
 
-**Word-by-word:** *enaḥ* (sin) · *indriyair manasā api vā* (by the senses or the mind) · *jñānāt ajñānato vā* (knowingly or unknowingly).
+**Word-by-word:** अह्वा (printed; read अथ — now) · यत् (nom. sg. n. — whatever) · एनः (nom. sg. n. — sin) · क्रियते (pres. pass. 3 sg. of √kṛ — is committed) · इन्द्रियैः (instr. pl. n. — by the senses) · मनसा (instr. sg. n. — by the mind) · अपि (indecl. — also) · वा (indecl. — or) · ज्ञानात् (abl. sg. n. — from knowledge) · अज्ञानतः (abl. sg. n. — from ignorance: अ + ज्ञान + तस्) · वा (indecl. — or) · अपि (indecl. — also) · प्रकरोति (pres. 3 sg. of pra-√kṛ — commits) · नरः (nom. sg. m. — man) · च (indecl. — and) · यत् (nom. sg. n. — whatever)
 
 **Imagery, sound & craft:** "Knowingly or unknowingly" covers the careless as well as the culpable.
 
@@ -34,7 +34,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** All melts away on hearing it; the name means "the great birth of the Bharatas."
 
-**Word-by-word:** *mahābhāratākhyānam* (the narrative called Mahābhārata) · *śrutvaiva praviliyate* (melts away just on hearing) · *bharatānāṃ mahat janma* (the great birth of the Bharatas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The melting image makes sin a substance, and hearing a fire.
 
@@ -48,7 +48,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Knowing this etymology frees from all sins; the name is repeated.
 
-**Word-by-word:** *niruktam asya yaḥ veda* (who knows its etymology) · *sarvapāpaiḥ pramucyate* (freed from all sins).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The refrained line "bharatānāṃ mahat janma…" acts like a chorus.
 
@@ -62,7 +62,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Recited, it releases from great sin; in three years Vyāsa uttered it.
 
-**Word-by-word:** *mahataḥ enasaḥ martyān mocayet* (frees mortals from great sin) · *anukīrtitaḥ* (when celebrated) · *tribhiḥ varṣaiḥ* (in three years).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Three years" humanizes the colossal text: even a sage labors.
 
@@ -76,7 +76,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** The great sage, ever awake and pure, made it under austerity and vows.
 
-**Word-by-word:** *nityotthitaḥ* (ever arisen/vigilant) · *śuciḥ śaktaḥ* (pure, capable) · *taponiyamam āsthāya* (resorting to austerity and discipline).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The portrait of the sage at work is itself a small story.
 
@@ -90,7 +90,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Brāhmaṇas of vows should hear this sacred Bhārata tale told by Kṛṣṇa (Vyāsa).
 
-**Word-by-word:** *niyamasaṃyuktaiḥ brāhmaṇaiḥ* (by brāhmaṇas joined to vows) · *kṛṣṇaproktām* (proclaimed by Kṛṣṇa) · *bhāratīm uttamām kathām* (the supreme Bhārata tale).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Kṛṣṇa-proclaimed" is an unusual attribution for Vyāsa.
 
@@ -104,7 +104,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Reciters and listeners need never grieve over what they did or didn't do.
 
-**Word-by-word:** *śrāvayiṣyanti* (will cause to be heard) · *śroṣyanti* (will hear) · *sarvathā vartamānāḥ* (faring in every way) · *na te śocyāḥ* (they are not to be mourned).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The promise touches the epic's deepest fear: regret.
 
@@ -118,7 +118,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** A dharma-desiring man should hear all of it and attain perfection.
 
-**Word-by-word:** *dharmakāmena* (desiring dharma) · *sarvaḥ śrotavyaḥ* (should be entirely heard) · *siddhim avāpnuyāt* (attains perfection).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "In full" stresses completeness of listening.
 
@@ -132,7 +132,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Heaven's contentment does not equal hearing this history.
 
-**Word-by-word:** *svargagatim prāpya* (having attained the path to heaven) · *na tāṃ tuṣṭim prāpnoti* (does not attain that contentment) · *mahāpuṇyam itihāsam* (the very meritorious history).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** An audacious claim: story beats paradise.
 
@@ -146,7 +146,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Hearing and reciting it with faith wins the merit of Rājasūya and Aśvamedha.
 
-**Word-by-word:** *śṛṇvan śraddhaḥ* (hearing with faith) · *śrāvayan ca* (and causing to hear) · *phalam avāpnoti rājasūyāśvamedhayoḥ* (obtains the fruit of Rājasūya and Aśvamedha).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The two great royal sacrifices as a yardstick for listening.
 
@@ -162,7 +162,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** As ocean and Meru are jewel-treasuries, so is the Bhārata.
 
-**Word-by-word:** *samudraḥ bhagavān* (the blessed ocean) · *meruḥ mahāgiriḥ* (great mountain Meru) · *ratnanidhī* (jewel-treasuries) · *tathā bhāratam ucyate* (so is the Bhārata called).
+**Word-by-word:** यथा (indecl. — as) · समुद्रः (nom. sg. m. — ocean) · भगवान् (nom. sg. m. — blessed) · यथा (indecl. — as) · मेरुः (nom. sg. m. — Meru) · महागिरिः (nom. sg. m. — great mountain: महा + गिरि) · उभौ (nom. dual m. — both) · ख्यातौ (nom. dual m. — celebrated) · रत्ननिधी (nom. dual m. — treasure-troves of jewels: रत्न + निधि; printed रत्रनिधी) · तथा (indecl. — so) · भारतम् (nom. sg. n. — the Bhārata) · उच्यते (pres. pass. 3 sg. of √vac — is called)
 
 **Imagery, sound & craft:** The cosmic geography (ocean, Meru) becomes a metaphor for literary wealth.
 
@@ -176,7 +176,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Equal to the Vedas, supreme, pleasant, purifying, character-building.
 
-**Word-by-word:** *vedaiḥ samitam* (equal to the Vedas) · *pavitram* (purifying) · *śrutisukham* (pleasant to the ear) · *pāvanaṃ śīlavardhanam* (purifying, character-increasing).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A cluster of adjectives, each a promise.
 
@@ -190,7 +190,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Gifting the Bhārata to a reciter equals gifting the whole earth.
 
-**Word-by-word:** *vācakāya prayacchati* (gives to a reciter) · *sarvā mahī dattā* (all the earth given) · *sāgaramekhalā* (ocean-girdled).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Ocean-girdled earth" is the epic's favorite image for the world.
 
@@ -204,7 +204,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Janamejaya is addressed: hear this divine, joy-giving tale for merit and victory.
 
-**Word-by-word:** *pārikṣita* (O son of Parikṣit) · *divyām* (divine) · *puṇyāya vijayāya ca* (for merit and victory) · *harṣakarīm* (joy-giving).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The vocative pulls the frame back into the present of the telling.
 
@@ -218,7 +218,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** In three years of unremitting effort the sage made this wondrous epic.
 
-**Word-by-word:** *tribhiḥ varṣaiḥ* (three years) · *sadotthāyī* (ever rising to work) · *adbhutam* (wondrous).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The repetition of "three years" (also 1.62.44) stamps the fact.
 
@@ -232,7 +232,7 @@ The praise concludes with the meaning of the name. Whatever sin a man commits by
 
 **What happens:** Hear this ancient history as I tell it.
 
-**Word-by-word:** *kīrtayataḥ* (as I proclaim) · *itihāsam purātanam* (ancient history).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A simple pivot from praise to narration.
 

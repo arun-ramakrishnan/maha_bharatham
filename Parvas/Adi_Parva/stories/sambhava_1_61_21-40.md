@@ -20,7 +20,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** Freed by Vidura, they flee at midnight; they had reached Vāraṇāvata.
 
-**Word-by-word:** *tena muktāḥ* (freed by him [Vidura]) · *jatugṛhāt* (from the lac house) · *niśīthe* (at midnight) · *prādravan vanam* (fled to the forest).
+**Word-by-word:** तेन (instr. sg. m. — by him) · मुक्ताः (nom. pl. m. — freed; printed मुक्ता) · जतुगृहात् (abl. sg. n. — from the lac house: जतु + गृह) · निशीथे (loc. sg. m. — at midnight) · प्राद्रवन् (imperf. 3 pl. of pra-√drav — fled) · वनम् (acc. sg. n. — forest) · ततः (indecl. — then) · संप्राप्य (gerund of sam-√prāp — having reached) · कौन्तेयाः (nom. pl. m. — sons of Kuntī; printed कौन्तेया) · नगरम् (acc. sg. n. — city) · वारणावतम् (acc. sg. n. — Vāraṇāvata)
 
 **Imagery, sound & craft:** Midnight flight is the epic's recurring motif for the Pāṇḍavas' fortunes.
 
@@ -34,7 +34,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** They dwelt there with their mother, commanded by Dhṛtarāṣṭra into the lac house.
 
-**Word-by-word:** *mahātmānaḥ* (great-souled) · *mātrā saha* (with their mother) · *dhṛtarāṣṭreṇa ājñaptāḥ* (commanded by Dhṛtarāṣṭra) · *uṣitāḥ jātuṣe gṛhe* (dwelt in the lac house).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The syntax circles back ("had dwelt") like the trap closing.
 
@@ -48,7 +48,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** For a year they guard against Purocana and dig a tunnel on Vidura's prompting.
 
-**Word-by-word:** *purocanāt rakṣamāṇāḥ* (guarding against Purocana) · *saṃvatsaram atandritāḥ* (vigilant for a year) · *suruṅgām kārayitvā* (having had a tunnel made) · *vidureṇa pracoditāḥ* (prompted by Vidura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The tunnel is the epic's first great image of patient escape.
 
@@ -62,7 +62,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** They fire the lac house and burn Purocana, fleeing alarmed with their mother.
 
-**Word-by-word:** *ādīpya jātuṣaṃ veśma* (having set the lac house alight) · *dagdhvā purocanam* (having burned Purocana) · *bhayasaṃvignāḥ* (alarmed with fear).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Fire turns the trap into a funeral: the hunter becomes the burned.
 
@@ -76,7 +76,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** At a waterfall they see the terrible Hiḍimba; after slaying him, fearful of discovery…
 
-**Word-by-word:** *dāruṇaṃ rakṣaḥ* (terrible rākṣasa) · *vananirjhare* (at a forest waterfall) · *hatvā tam rākṣasendram* (having slain that lord of rākṣasas) · *bhītāḥ samavabodhanāt* (fearful of being discovered).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The waterfall is a classic threshold-setting for a monster encounter.
 
@@ -90,7 +90,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** The Pārthas flee by night; Bhīma wins Hiḍimbā, and Ghaṭotkaca is born.
 
-**Word-by-word:** *niśi saṃprādravan* (fled by night) · *dhārtarāṣṭra-amaya-arditāḥ* (tormented by the Kaurava plague) · *hiḍimbā bhīmena prāptā* (Hiḍimbā won by Bhīma) · *jātaḥ ghaṭotkacaḥ* (Ghaṭotkaca born).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Kaurava plague" (*āmaya*) is a strong, bitter word for the cousins.
 
@@ -104,7 +104,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** At Ekacakrā the Pāṇḍavas of rigid vows become celibate students accomplished in the Veda.
 
-**Word-by-word:** *ekacakrām* (to Ekacakrā) · *saṃśitavratāḥ* (of rigid vows) · *vedādhyayana-saṃpannāḥ* (accomplished in Vedic recitation) · *brahmacāriṇaḥ* (celibate students).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The heroes disguised as students: epic's love of hidden identity.
 
@@ -118,7 +118,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** Restrained bulls among men live some time in a brāhmaṇa's house in Ekacakrā.
 
-**Word-by-word:** *niyatāḥ* (restrained) · *kaṃcit kālam* (for some time) · *brāhmaṇasya niveśane* (in a brāhmaṇa's dwelling).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The domestic setting is deliberately small after the palace.
 
@@ -134,7 +134,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** Bhīma encounters the hungry man-eating demon Baka.
 
-**Word-by-word:** *kṣudhitam puruṣādam* (hungry man-eater) · *vṛkodaraḥ bhīmasenaḥ mahābāhuḥ* (mighty-armed Bhīma) · *bakaṃ nāma mahābalam* (the mighty one named Baka).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Wolf-belly" against "man-eater": two appetites meet.
 
@@ -148,7 +148,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** The tiger-man slays Baka by arm-might and consoles the citizens.
 
-**Word-by-word:** *puruṣavyāghraḥ* (tiger among men) · *bāhu-vīryeṇa* (by arm-might) · *nihayā tarasā* (having swiftly slain) · *nāgarān paryasāntvayat* (consoled the townsfolk).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The animal-titles stack (tiger, bull, wolf-belly): the epic's heroic diction.
 
@@ -164,7 +164,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** They hear of Kṛṣṇā's (Draupadī's) self-choice among the Pañcālas, go, and win her.
 
-**Word-by-word:** *kṛṣṇām* (Kṛṣṇā/Draupadī) · *pañcāleṣu svayaṃvarām* (self-choice among the Pañcālas) · *āl abhanta tām* (won her).
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. — they) · शुश्रुवुः (perf. 3 pl. of √śru — heard) · कृष्णाम् (acc. sg. f. — Kṛṣṇā) · पञ्चालेषु (loc. pl. m. — among the Pañcālas) · स्वयंवराम् (acc. sg. f. — holding a self-choice) · श्रुत्वा (gerund of √śru — having heard) · च (indecl. — and) · एव (indecl. — indeed) · अभ्यगच्छन्त (imperf. 3 pl. of abhi-√gam — went to) · गत्वा (gerund of √gam — having gone) · च (indecl. — and) · एव (indecl. — indeed) · आलभन्त (imperf. 3 pl. of ā-√labh — obtained) · ताम् (acc. sg. f. — her)
 
 **Imagery, sound & craft:** The three-step "heard–went–won" is the epic's telescoping at its most efficient.
 
@@ -178,7 +178,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** Having won Draupadī and dwelt a year, now known, they return to Hāstinapura.
 
-**Word-by-word:** *draupadīṃ labdhvā* (having obtained Draupadī) · *parisaṃvatsaroṣitāḥ* (dwelt a full year) · *viditāḥ* (publicly known) · *pratyājagmuḥ* (returned).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Now publicly known" reverses the disguise period.
 
@@ -192,7 +192,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** Dhṛtarāṣṭra and Bhīṣma (Śāntanu's son) ask how strife with the brothers may be avoided.
 
-**Word-by-word:** *śāntanavena ca* (and by Bhīṣma, son of Śantanu) · *bhrātṛbhiḥ vigrahaḥ* (strife with the brothers) · *kathaṃ na bhavet* (how may it not be).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The question is ironic: strife is the epic's whole substance.
 
@@ -206,7 +206,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** They have decided Khāṇḍavaprastha for them: a region with provinces and good roads.
 
-**Word-by-word:** *khāṇḍavaprasthe* (at Khāṇḍavaprastha) · *yuṣmad-vāsaḥ* (your dwelling) · *anucintitaḥ* (decided) · *suvibhakta-mahāpatham* (well divided with great roads).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The description of roads and provinces hints at the future city's greatness.
 
@@ -220,7 +220,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** Go there free of rivalry: they obey, departing with all friends and kin.
 
-**Word-by-word:** *gata-matsarāḥ* (free from rivalry/envy) · *tayoḥ vacanāt* (at the word of those two) · *saha sarvaiḥ suhṛj-janaiḥ* (with all friends and kin).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Free from rivalry" is a wish, not a fact: the epic knows better.
 
@@ -234,7 +234,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** They take treasures and dwell in Khāṇḍavaprastha for many years.
 
-**Word-by-word:** *ratnāny ādāya sarvaśaḥ* (taking treasures from all sides) · *nyavasan* (dwelt) · *saṃvatsara-gaṇān bahūn* (many groups of years).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The years pass in a clause: the epic's tempo can skip a lifetime.
 
@@ -248,7 +248,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** They subdue other kings by arm-splendor, devoted to dharma and truth.
 
-**Word-by-word:** *vaśe kurvantaḥ anyān mahībhṛtaḥ* (bringing other kings under sway) · *śastrapratāpena* (by weapon-splendor) · *dharmapradhānāḥ* (dharma-foremost) · *satyavrata-parāyaṇāḥ* (devoted to truth-vows).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Power and virtue held together: the epic's ideal Kṣatriya.
 
@@ -262,7 +262,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** Watchful, patient, burning foes, Bhīmasena conquers the east.
 
-**Word-by-word:** *apramatta-utthitāḥ* (awake and energetic) · *kṣāntāḥ* (forbearing) · *pratapantaḥ* (scorching) · *prācīṃ diśam* (the eastern quarter).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The quarter conquest maps cosmic order onto political power (digvijaya).
 
@@ -276,7 +276,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** Arjuna takes the north, Nakula the west, Sahadeva the south.
 
-**Word-by-word:** *udīcīm* (northern) · *pratīcīm* (western) · *dakṣiṇām* (southern) · *paravīrahā* (slayer of enemy heroes).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Four directions, four brothers: a ritual mandala of conquest.
 
@@ -290,7 +290,7 @@ The compression continues at full speed. Saved by Vidura from the lac house, the
 
 **What happens:** All bring the whole earth under sway: five sun-like brothers plus the sun.
 
-**Word-by-word:** *kṛtsnāṃ vasundharām* (the entire earth) · *pañcabhiḥ sūrya-saṅkāśaiḥ* (five sun-like ones) · *sūryeṇa ca virājatā* (with the shining sun).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Five + one sun: six lights, a cosmic exaggeration of the family.
 

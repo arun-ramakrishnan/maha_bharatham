@@ -20,7 +20,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **What happens:** Yayāti said: "Unsated of youth with Devayānī am I, O scion of Bhṛgu. Make grace for me, O Brahmin, that I may move about; may old age not enter me."
 
-**Word-by-word:** *a-tṛptaḥ yauvana sya ahaṃ devayānyāṃ bhṛgu-dṛha* (unsated of youth with Devayānī am I, O scion of Bhṛgu) · *prasādaṃ kuru me brahman careyaṃ na viśet ca mām* (make grace for me, O Brahmin, that I may move about; may [old age] not enter me).
+**Word-by-word:** अतृप्तः (nom. sg. m. — unsatisfied) · यौवनस्य (gen. sg. n. — of youth) · अहम् (nom. sg. — I) · देवयान्याम् (loc. sg. f. — in Devayānī) · भृगूद्वह (voc. sg. m. — O descendant of Bhṛgu; printed भूगृद्धह) · प्रसादम् (acc. sg. m. — favour) · कुरु (imper. 2 sg. of √kṛ — do) · मे (gen. sg. — for me) · ब्रह्मन् (voc. sg. m. — O Brahmin; printed ब्रह्मञ्) · चिरम् (indecl. — long) · न (indecl. — not) · विशेत् (opt. 3 sg. of √viś — should enter; printed विशेच्) · च (indecl. — and) · माम् (acc. sg. — me)
 
 **Imagery, sound & craft:** *A-tṛptaḥ* — unsated: the curse's target named as appetite itself, not years.
 
@@ -34,7 +34,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **What happens:** Śukra said: "I do not speak falsely; you have already attained old age, O lord of the earth. But this old age transfer onto another, if you wish."
 
-**Word-by-word:** *na ahaṃ mṛṣā bravīmi etat jarāṃ prāptaḥ asi bhūmipa* (I do not speak falsely; this old age you have attained, O lord of the earth) · *jarāṃ tv etāṃ tvam anyasmin saṃkrāmayi yadī icchasi* (but this old age transfer onto another, if you wish).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃkrāmayi* — transfer it over: the curse becomes a movable burden mid-sentence.
 
@@ -50,7 +50,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **What happens:** Yayāti said: "May he be a sharer in the kingdom, O Brahmin, a sharer in merit and in fame too, who, a son, gives me youth. To that may your honour consent."
 
-**Word-by-word:** *rājya-bhāk saḥ bhavet brahman puṇya-bhāk kīrti-bhāk tathā* (may he be a sharer in the kingdom, O Brahmin, a sharer in merit and in fame too) · *yaḥ me dadyāt vayaḥ putraḥ tat bhavān anumanyatām* (who, a son, gives me youth — to that may your honour consent).
+**Word-by-word:** राज्यभाक् (nom. sg. m. — sharer of the kingdom: राज्य + भाक्) · सः (nom. sg. m. — he) · भवेत् (opt. 3 sg. of √bhū — would be) · भवान् (nom. sg. m. — you; printed भह्यन्) · पुण्यभाक् (nom. sg. m. — sharer of merit: पुण्य + भाक्) · कीर्तिभाक् (nom. sg. m. — sharer of fame: कीर्ति + भाक्) · तथा (indecl. — likewise) · यः (nom. sg. m. — who) · मे (gen. sg. — to me) · दद्यात् (opt. 3 sg. of √dā — would give) · वयः (nom. sg. n. — youth; printed हयः) · पुत्रः (nom. sg. m. — son) · तत् (acc. sg. n. — that) · भवान् (nom. sg. m. — you) · अनुमन्यताम् (imper. 3 sg. of anu-√man — let him consent)
 
 **Imagery, sound & craft:** The triple *-bhāk* — sharer, sharer, sharer: kingdom, merit, fame paid out in one compound chain.
 
@@ -64,7 +64,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **What happens:** Śukra said: "You shall transfer old age at will, O son of Nahuṣa. Meditating on me with devotion, you shall obtain no sin."
 
-**Word-by-word:** *saṃkrāmayiṣyasi jarāṃ yatheṣṭaṃ nahuṣātmaja* (you shall transfer old age at will, O son of Nahuṣa) · *mām anudhyāya bhāvena na ca pāpam avāpsyasi* (meditating on me with devotion, you shall incur no sin).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anudhyāya bhāvena* — meditating on me with devotion: remembrance of the preceptor launders the transfer.
 
@@ -78,7 +78,7 @@ Aged in an instant, Yayāti pleads with the scion of Bhṛgu: "I am still unsate
 
 **What happens:** "Whichever son will give you youth, he shall become king — long-lived, renowned, and rich in offspring likewise."
 
-**Word-by-word:** *vayaḥ dāsyati te putraḥ yaḥ saḥ rājā bhaviṣyati* (whichever son gives you youth, he shall become king) · *āyuṣmān kīrtimān ca eva bahv-apatyaḥ tathā eva ca* (long-lived and renowned, and rich in offspring likewise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The benediction triples back — life, fame, progeny — answering the triple share proposed.
 

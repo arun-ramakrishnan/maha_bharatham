@@ -20,7 +20,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Bharata duly obtains the kingdom from Duṣyanta; his renowned wheel of sovereign action rolls forth.
 
-**Word-by-word:** *duṣyantāt* (from Duṣyanta) · *bharataḥ* (Bharata) · *rājyaṃ yathā-nyāyam avāpa* (duly obtained the kingdom) · *tasya tat prathitaṃ karma prāvartata mahā-ātmanaḥ* (that renowned wheel of action of the high-souled one rolled forth)
+**Word-by-word:** दुष्यन्तात् (abl. sg. m. — from Duṣyanta; printed दुष्यन्ताद्धरतो) · भरतः (printed हरतो, read भरतः — nom. sg. m. — Bharata) · राज्यम् (printed राज्यं, acc. sg. n. — kingdom) · यथान्यायम् (indecl. — according to justice: यथा as + अन्याय? न्याय justice) · अवाप (perfect 3 sg. of आ + √आप् — obtained) · सः (nom. sg. m. of तद् — he) · तस्य (gen. sg. m. of तद् — of him) · तत् (nom./acc. sg. n. of तद् — that) · प्रथितम् (pp. nom./acc. sg. n. of प्र + √थ् — renowned; printed प्रथितं) · कर्म (nom./acc. sg. n. — deed) · प्रावर्तत (imperfect 3 sg. middle of प्र + √वृत् — rolled forth) · महात्मनः (gen. sg. m. of महात्मन् — of the great-souled)
 
 **Imagery, sound & craft:** *prāvartata* — the action-wheel set rolling: kingship as a chariot-wheel put in motion, not seized.
 
@@ -36,7 +36,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Radiant, divine, unconquered Bharata vanquishes all earth-rulers and brings them under his sway.
 
-**Word-by-word:** *bhāsvaraṃ divyam ajitaṃ loka-saṃnādanaṃ mahat* (radiant, divine, unconquered, mighty, world-resounding) · *saḥ vijitya mahī-pālān* (he, having vanquished the earth-rulers) · *cakāra vaśa-vartinaḥ* (brought them under his sway)
+**Word-by-word:** भास्वरम् (acc. sg. n. — radiant; printed भास्वरं) · दिव्यम् (acc. sg. n. — divine) · अजितम् (acc. sg. n. — unconquered) · लोकसंनादनम् (acc. sg. n. — world-resounding: लोक world + संनादन resounding; printed लोकसंनादनं) · महत् (acc. sg. n. — great) · सः (nom. sg. m. of तद् — he) · विजित्य (gerund of वि + √जि — having conquered) · महीपालान् (acc. pl. m. — earth-rulers: मही earth + पाल protector; printed महीपालांश्चकार) · चकार (perfect 3 sg. of √कृ — made) · वशवर्तिनः (acc. pl. m. — subject to his will: वश will + वर्तिन् being)
 
 **Imagery, sound & craft:** Four adjectives in a row before the verb of conquest — sound before sense, the resounding world (*loka-saṃnādana*) doubled in the verse's own noise.
 
@@ -52,7 +52,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Practicing the virtuous dharma and winning unsurpassed fame, Bharata becomes cakravartin, universal sovereign.
 
-**Word-by-word:** *cacāra ca satāṃ dharmam* (and he practiced the dharma of the virtuous) · *prāpya ca anuttamaṃ yaśaḥ* (attaining unsurpassed fame) · *saḥ rājā cakra-vartī āsīt* (that king became a wheel-turner) · *sārva-bhaumaḥ pratāpavān* (universal sovereign, valorous)
+**Word-by-word:** चचार (perfect 3 sg. of √चर् — practised) · च (indecl. — and) · सताम् (gen. pl. m. pres. part. of √अस् — of the virtuous) · धर्मम् (printed धर्म, acc. sg. m. — dharma) · प्राप्य (gerund of प्र + √आप् — having attained) · च (indecl. — and; printed चानुत्तमं) · अनुत्तमम् (acc. sg. n. — unsurpassed; printed अनुत्तमं) · यशः (acc. sg. n. of यशस् — fame) · सः (nom. sg. m. of तद् — that) · राजा (nom. sg. m. — king) · चक्रवर्ती (nom. sg. m. — wheel-turner, universal sovereign; printed चक्रवर्त्यासीत्) · आसीत् (imperfect 3 sg. of √अस् — became) · सार्वभौमः (nom. sg. m. — universal sovereign) · प्रतापवान् (nom. sg. m. — valorous)
 
 **Imagery, sound & craft:** *cakra-vartī* — the wheel-turner earns his title by *satāṃ dharma*, the conduct first, the crown-word second.
 
@@ -70,7 +70,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Bharata sacrifices with many yajñas like Śakra; Kaṇva officiates, rich in fees, as for Dakṣa.
 
-**Word-by-word:** *īje ca bahubhiḥ yajaiḥ* (he sacrificed with many sacrifices) · *yathā śakraḥ marut-patiḥ* (as Śakra, lord of the Maruts) · *yājayām āsa taṃ kaṇvaḥ* (Kaṇva officiated for him) · *dakṣa-vat bhari-dakṣiṇam* (as though for Dakṣa, rich in sacrificial fees)
+**Word-by-word:** ईजे (perfect 3 sg. middle of √यज् — sacrificed) · च (indecl. — and) · बहुभिः (instr. pl. m. — many) · यजैः (instr. pl. m. — with sacrifices) · यथा (indecl. — as) · शक्रः (nom. sg. m. — Śakra) · मरुत्पतिः (nom. sg. m. — lord of the Maruts: मरुत् Marut + पति lord) · याजयामास (periphrastic perfect 3 sg. caus. of √यज् — caused to sacrifice, officiated) · तम् (acc. sg. m. of तद् — him; printed तं) · कण्वः (nom. sg. m. — Kaṇva) · दक्षवत् (indecl. — like Dakṣa) · भरिदक्षिणम् (acc. sg. m. — rich in sacrificial fees: भरि bearing + दक्षिणा fee)
 
 **Imagery, sound & craft:** The god-simile (*yathā śakraḥ*) is balanced by the priest-simile (*dakṣa-vat*) — king as Indra, fee-flow like Dakṣa's sacrifices of old.
 
@@ -86,7 +86,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Bharata performs the glorious Govitata horse-sacrifice, giving Kaṇva a thousand padmas.
 
-**Word-by-word:** *śrīmat govitataṃ nāma* (glorious, named Govitata) · *vāji-medham avāpa saḥ* (he attained the horse-sacrifice) · *yasmin sahasraṃ padmānāṃ* (in which a thousand padmas) · *kaṇvāya bharataḥ dadau* (Bharata gave to Kaṇva)
+**Word-by-word:** श्रीमत् (nom./acc. sg. n. — glorious; printed श्रीमद्) · गोविततम् (acc. sg. m. — famed as Govitata? गो cow + वितत spread) · नाम (indecl. — named) · वाजिमेधम् (acc. sg. m. — horse-sacrifice: वाजिन् horse + मेध sacrifice; printed वाजिमेधमवाप) · अवाप (perfect 3 sg. of आ + √आप् — attained) · सः (nom. sg. m. of तद् — he) · यस्मिन् (loc. sg. m. of यद् — in which) · सहस्रम् (acc. sg. n. — a thousand; printed सहस्रं) · पद्मानाम् (gen. pl. m. — of padma coins or lotuses) · कण्वाय (dat. sg. m. — to Kaṇva) · भरतः (nom. sg. m. — Bharata) · ददौ (perfect 3 sg. of √दा — gave)
 
 **Imagery, sound & craft:** The aśvamedha verse is a gift-verse: *sahasraṃ padmānām* lands like a count of coins struck one by one.
 
@@ -102,7 +102,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Along the riverbanks Bharata offers a hundred aśvamedhas on the Yamunā, three hundred on the Sarasvatī, four hundred on the Gaṅgā.
 
-**Word-by-word:** *saḥ aśvamedha-śataiḥ īje* (he sacrificed with horse-sacrifices by the hundred) · *yamunām anu tīra-gaḥ* (dwelling along the Yamunā's bank) · *tri-śataiḥ ca sarasvatyām* (three hundred on the Sarasvatī) · *gaṅgām anu catuḥ-śataiḥ* (along the Gaṅgā, four hundred)
+**Word-by-word:** सः (nom. sg. m. of तद् — he; printed सोऽश्वमेध...) · अश्वमेधशतैः (instr. pl. m. — with hundreds of horse-sacrifices: अश्व horse + मेध sacrifice + शत hundred) · ईजे (perfect 3 sg. middle of √यज् — sacrificed) · यमुनाम् (acc. sg. f. — the Yamunā; printed यमुनामनु) · अनु (indecl. — along) · तीरगः (nom. sg. m. — living on the bank: तीर bank + ग going) · त्रिशतैः (instr. pl. m. — with three hundred: त्रि three + शत hundred) · च (indecl. — and) · सरस्वत्याम् (loc. sg. f. — on the Sarasvatī) · गङ्गाम् (acc. sg. f. — the Gaṅgā; printed गङ्गामनु) · अनु (indecl. — along) · चतुःशतैः (instr. pl. m. — with four hundred: चतुर four + शत hundred)
 
 **Imagery, sound & craft:** The numerals climb 100–300–400 down three rivers; sacrifice mapped onto sacred geography like flags along a road.
 
@@ -118,7 +118,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Bharata, son of Duṣyanta and Śakuntalā, sacrifices; from him the Bhārata lineage's great fame spreads.
 
-**Word-by-word:** *dauṣyantiḥ bharataḥ* (Bharata, son of Duṣyanta) · *yajaiḥ īje* (sacrificed with sacrifices) · *śākuntalaḥ nṛpaḥ* (the king, son of Śakuntalā) · *tasmāt bharata-vaṃśasya vipratasthe mahat yaśaḥ* (from him the great fame of the Bhārata lineage spread far and wide)
+**Word-by-word:** दौष्यन्तिः (nom. sg. m. — son of Duṣyanta) · भरतः (nom. sg. m. — Bharata) · यजैः (instr. pl. m. — with sacrifices) · ईजे (perfect 3 sg. middle of √यज् — sacrificed) · शाकुन्तलः (nom. sg. m. — son of Śakuntalā) · नृपः (nom. sg. m. — king) · तस्मात् (indecl. — from him; printed तस्माद्धरतवंशस्य) · भरतवंशस्य (printed हरतवंशस्य, read भरतवंशस्य — gen. sg. m. — of the Bhārata lineage) · विप्रतस्थे (perfect 3 sg. middle of वि + प्र + √स्था — spread far) · महत् (nom./acc. sg. n. — great; printed महद्) · यशः (nom./acc. sg. n. of यशस् — fame)
 
 **Imagery, sound & craft:** Both parents named in one breath (*dauṣyantiḥ…śākuntalaḥ*) — the dual-lineage epithet seals the denied child's legitimacy.
 
@@ -136,7 +136,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Sons are born to Bharata by his noble wives, but he does not rejoice: "They are not like me."
 
-**Word-by-word:** *bharatasya vara-strīṣu* (of Bharata, by noble wives) · *putrāḥ saṃjajñire pṛthak* (sons were born separately) · *na abhyanandat tadā rājā* (the king then did not rejoice) · *na anurūpā mama iti tān* (saying of them: "not conformable to me")
+**Word-by-word:** भरतस्य (gen. sg. m. — of Bharata) · वरस्त्रीषु (loc. pl. f. — among noble wives: वर noble + स्त्री woman) · पुत्राः (nom. pl. m. — sons) · संजज्ञिरे (perfect 3 pl. middle of सम् + √जन् — were born) · पृथक् (indecl. — separately) · न (indecl. — not) · अभ्यनन्दत् (imperfect 3 sg. of अभि + √नन्द् — rejoiced; printed नाभ्यनन्दत्तदा) · तदा (indecl. — then) · राजा (nom. sg. m. — king) · न (indecl. — not) · अनुरूपाः (nom. pl. m. — conformable) · मम (gen. sg. of अस्मद् — of me) · इति (indecl. — thus) · तान् (acc. pl. m. of तद् — them)
 
 **Imagery, sound & craft:** *anurūpāḥ* — "not matching my form": the rejection is a likeness-test, beauty-and-gait judged against the father.
 
@@ -152,7 +152,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** The angry mothers send those sons to Yama's abode; the birth of sons proves fruitless for the king.
 
-**Word-by-word:** *tataḥ tān mātaraḥ kruddhāḥ* (thereupon the enraged mothers) · *putrān ninyaḥ yama-akṣayam* (consigned the sons to Yama's imperishable abode) · *tataḥ tasya narendrasya vitathaṃ putra-janma tat* (thus that son-birth was fruitless for that lord of men)
+**Word-by-word:** ततः (indecl. — then; printed ततस्तान्) · तान् (acc. pl. m. of तद् — them) · मातरः (nom. pl. f. of मातृ — mothers) · क्रुद्धाः (pp. nom. pl. f. of √क्रुध् — enraged) · पुत्रान् (acc. pl. m. — sons; printed पुत्रान्निन्यर्) · निन्युः (perfect 3 pl. of √नी — led) · यमक्षयम् (acc. sg. m. — Yama’s abode: यम Yama + क्षय abode) · ततः (indecl. — then) · तस्य (gen. sg. m. of तद् — of that) · नरेन्द्रस्य (gen. sg. m. — of the lord of men, king) · वितथम् (nom./acc. sg. n. — fruitless; printed वितथं) · पुत्रजन्म (nom./acc. sg. n. — birth of sons: पुत्र son + जन्म birth) · तत् (nom./acc. sg. n. of तद् — that)
 
 **Imagery, sound & craft:** *yama-akṣayam* — Yama's abode is glossed "imperishable": the sons go to the one address that cannot refuse them.
 
@@ -168,7 +168,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Bharata, sacrificing greatly, obtains from Bharadvāja a son named Bhumanyu.
 
-**Word-by-word:** *tataḥ mahadbhīḥ kratubhiḥ ījānaḥ bharataḥ tadā* (then Bharata, sacrificing with great rites) · *lebhe putraṃ* (obtained a son) · *bharad-vājāt* (from Bharadvāja) · *bhumanyuṃ nāma bhārata* (named Bhumanyu, O Bhārata)
+**Word-by-word:** ततः (indecl. — then; printed ततो) · महद्भिः (instr. pl. n. — great) · क्रतुभिः (instr. pl. m. — with rites) · ईजानः (pres. part. nom. sg. m. middle of √यज् — sacrificing) · भरतः (nom. sg. m. — Bharata) · तदा (indecl. — then) · लेभे (perfect 3 sg. middle of √लभ् — obtained) · पुत्रम् (acc. sg. m. — son; printed पुत्रं) · भरद्वाजात् (printed भरदुपाजाद्, read भरद्वाजात् — abl. sg. m. — from Bharadvāja) · धमन्युम् (acc. sg. m. — Bhamanyu? as printed; printed धमन्युं) · नाम (indecl. — named) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** *bharad-vājāt* — "from Bharadvāja," the syllable *bharat* echoing inside the donor's name: the heir comes from a name that rhymes with his father's.
 
@@ -184,7 +184,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Knowing himself a father, Bharata consecrates Bhumanyu crown prince.
 
-**Word-by-word:** *tataḥ putriṇam ātmānaṃ jñātvā* (then, knowing himself possessed of a son) · *paurava-nandanaḥ* (the delight of the Pauravas) · *bhumanyuṃ* (Bhumanyu) · *bharata-śreṣṭha yauvarājye abhyaṣecayat* (O best of Bhāratas, consecrated him in the crown-princeship)
+**Word-by-word:** ततः (indecl. — then) · पुत्रिणम् (acc. sg. m. — possessed of a son: पुत्र son + इनि possessed) · आत्मानम् (acc. sg. m. of आत्मन् — himself; printed आत्मानं) · ज्ञात्वा (gerund of √ज्ञा — having known) · पौरवनन्दनः (nom. sg. m. — delight of the Pauravas: पौरव Paurava + नन्दन delight) · भुमन्युम् (acc. sg. m. — Bhumanyu; printed भुमन्युं) · भरतश्रेष्ठ (voc. sg. m. — O best of Bhāratas) · यौवराज्ये (loc. sg. n. — in crown-princeship) · अभ्यषेचयत् (caus. imperfect 3 sg. of अभि + √सिच् — consecrated)
 
 **Imagery, sound & craft:** The consecration formula repeats Duṣyanta's act for Bharata (1.100.41) — *yauvarājye abhyaṣecayat* as the dynasty's handshake, generation to generation.
 
@@ -202,7 +202,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Bhumanyu's sons: Diviratha, Suhotra, Suhotā, Suhaviḥ, Suyajuḥ.
 
-**Word-by-word:** *tataḥ divirathaḥ nāma* (then one named Diviratha) · *bhumanyoḥ abhavat sutaḥ* (was born to Bhumanyu) · *suhotraḥ ca suhotā ca* (Suhotra and Suhotā) · *suhaviḥ suyajuḥ tathā* (Suhaviḥ and Suyajuḥ likewise)
+**Word-by-word:** ततः (printed ततो, indecl. — then) · दिविरथः (nom. sg. m. — Diviratha) · नाम (indecl. — named) · भुमन्योः (gen. sg. m. — of Bhumanyu; printed भुमन्योरभवत्) · अभवत् (imperfect 3 sg. of √भू — was) · सुतः (nom. sg. m. — son) · सुहोत्रः (nom. sg. m. — Suhotra; printed सुहोत्रश्च) · च (indecl. — and) · सुहोता (nom. sg. m. of सुहोतृ — Suhotā) · च (indecl. — and) · सुहविः (nom. sg. m. — Suhaviḥ) · सुयजुः (nom. sg. m. — Suyajuḥ) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The *su-* names chime in a row — Suhotra/Suhotā/Suhaviḥ/Suyajuḥ, well-offered, well-poured: a litany of good sacrifices.
 
@@ -218,7 +218,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Ṛcīka by Puṣkariṇī too is Bhumanyu's son; eldest Suhotra gets the kingship.
 
-**Word-by-word:** *puṣkariṇyām ṛcīkaḥ ca* (and Ṛcīka by Puṣkariṇī) · *bhumanyoḥ abhavan sutāḥ* (were sons of Bhumanyu) · *teṣāṃ jyeṣṭhaḥ suhotaḥ tu* (of them the eldest, Suhotra) · *rājyam āpa mahī-kṣitām* (obtained sovereignty over kings)
+**Word-by-word:** पुष्करिण्याम् (loc. sg. f. — in Puṣkariṇī) · ऋचीकः (nom. sg. m. — Ṛcīka; printed ऋचीकश्च) · च (indecl. — and) · भुमन्योः (gen. sg. m. — of Bhumanyu; printed भुमन्योरभवन्) · अभवन् (imperfect 3 pl. of √भू — were) · सुताः (nom. pl. m. — sons) · तेषाम् (gen. pl. m. of तद् — of them; printed तेषां) · ज्येष्ठः (nom. sg. m. — eldest) · सुहोत्रः (nom. sg. m. — Suhotra) · तु (indecl. — indeed) · राज्यम् (acc. sg. n. — kingdom; printed राज्यमाप) · आप (perfect 3 sg. of √आप् — obtained) · महीक्षिताम् (gen. pl. m. — of earth-rulers: मही earth + क्षित् ruler; printed महीक्षिताम्)
 
 **Imagery, sound & craft:** *jyeṣṭhaḥ* does the sorting work — six sons named, one verb of rule; seniority quietly picks the king.
 
@@ -234,7 +234,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Suhotra sacrifices with Rājasūya- and Aśvamedha-led rites; he enjoys the whole ocean-girt earth.
 
-**Word-by-word:** *rāja-sūya-aśvamedha-ādyaiḥ* (headed by Rājasūya and Aśvamedha) · *saḥ ayajat bahubhiḥ savaiḥ* (he sacrificed with many Soma-offerings) · *suhotraḥ pṛthivīṃ kṛtsnāṃ* (Suhotra [enjoyed] the entire earth) · *sāgara-ambarām* (girt by the oceans)
+**Word-by-word:** राजसूयाश्वमेधाद्यैः (instr. pl. m. — headed by Rājasūya and Aśvamedha: राजसूय Rājasūya + अश्वमेध Aśvamedha + आदि etc.) · सः (nom. sg. m. of तद् — he) · अयजत् (imperfect 3 sg. of √यज् — sacrificed; printed अयजद्धहुभिः) · बहुभिः (printed हहुभिः, read बहुभिः — instr. pl. m. — many) · सवैः (instr. pl. m. — with Soma-rites) · सुहोत्रः (nom. sg. m. — Suhotra) · पृथिवीम् (acc. sg. f. — the earth) · कृत्स्नाम् (acc. sg. f. — entire; printed कृत्स्रां) · बुभुजे (perfect 3 sg. middle of √भुज् — enjoyed) · सागराम्बराम् (acc. sg. f. — girt by the ocean: सागर ocean + अम्बर garment)
 
 **Imagery, sound & craft:** *sāgara-ambarā* — earth wearing the ocean as sky-cloth/garment: the imperial geography in one compound.
 
@@ -252,7 +252,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** The jewel-teeming earth, full of elephants, cattle and horses, seems to sink under his prosperity's burden.
 
-**Word-by-word:** *pūrṇā hasti-gava-aśvaiḥ ca* (filled with elephants, cattle and horses) · *bahu-ratna-samākulām* (teeming with abundant jewels) · *mamañca iva mahī tasya* (the earth seemed to sink under his) · *bhūri-bhārāva-pīḍitā* (pressed down by the heavy burden)
+**Word-by-word:** पूर्णा (nom. sg. f. — full; printed पूर्णा) · हस्तिगवाश्वैः (instr. pl. m. — with elephants, cattle and horses: हस्तिन् elephant + गो cow + अश्व horse) · च (indecl. — and) · बहुरत्नसमाकुलाम् (acc. sg. f. — teeming with abundant jewels: बहु many + रत्न jewel + समाकुल filled) · ममञ्चेव (printed; uncertain — perhaps “seemed to sink”, legacy mamañca iva) · मही (nom. sg. f. — the earth) · तस्य (gen. sg. m. of तद् — of him) · भूरिभारावपीडिता (nom. sg. f. — pressed down by heavy burden: भूरि heavy + भार burden + अवपीडित pressed down)
 
 **Imagery, sound & craft:** *mamañca iva* — "seemed to sink": prosperity itself becomes a weight the planet groans under; abundance as affliction.
 
@@ -268,7 +268,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Elephant-, horse- and chariot-filled, people-thronged — while Suhotra rules the subjects in dharma.
 
-**Word-by-word:** *hasti-aśva-ratha-saṃpūrṇā* (completely filled with elephants, horses and chariots) · *manuṣya-kalilā bhṛśam* (densely thronged with people) · *suhotre rājani tadā* (while King Suhotra then) · *dharmataḥ śāsati prajāḥ* (rules his subjects in accordance with dharma)
+**Word-by-word:** हस्त्यश्वरथसंपूर्णा (nom. sg. f. — completely filled with elephants, horses and chariots: हस्तिन् + अश्व + रथ + संपूर्ण) · मनुष्यकलिला (nom. sg. f. — densely thronged with people: मनुष्य man + कलिल dense) · भृशम् (indecl. — greatly) · सुहोत्रे (loc. sg. m. — while Suhotra) · राजनि (loc. sg. m. of राजन् — king) · तदा (indecl. — then) · धर्मतः (indecl. — according to dharma) · शासति (loc. sg. m. pres. part. of √शास् — ruling) · प्रजाः (acc. pl. f. — subjects)
 
 **Imagery, sound & craft:** The verse is a locative absolute hanging without a main verb — the whole sentence waits on the king's just rule to complete it.
 
@@ -284,7 +284,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Shrine- and post-marked by hundreds of thousands, ever bright with thriving people and harvests, the earth shines.
 
-**Word-by-word:** *caitya-yūpa-aṅkitā ca āsīt bhūmiḥ* (and the earth was marked with shrines and sacrificial posts) · *śata-sahasraśaḥ* (by the hundreds of thousands) · *pravṛddha-jana-sasyā ca* (with thriving populations and harvests) · *sarvadā eva vyarocata* (ever shone brightly)
+**Word-by-word:** चैत्ययूपाङ्किता (nom. sg. f. — marked with shrines and sacrificial posts: चैत्य shrine + यूप post + अङ्कित marked) · च (indecl. — and; printed चासीत्) · आसीत् (imperfect 3 sg. of √अस् — was) · भूमिः (nom. sg. f. — the earth; printed भूमिः) · शतसहस्रशः (indecl. — by hundreds of thousands: शत hundred + सहस्र thousand) · प्रवृद्धजनसस्या (printed; likely प्रवृद्धजनसस्यया — nom. sg. f. — with thriving people and crops: प्रवृद्ध grown + जन people + सस्या crop) · च (indecl. — and) · सर्वदा (indecl. — always; printed सर्वदैव) · एव (indecl. — indeed) · व्यरोचत (imperfect 3 sg. middle of वि + √रुच् — shone brightly)
 
 **Imagery, sound & craft:** *śata-sahasraśaḥ* — yūpa-posts counted in hundreds of thousands: the landscape itself turned into a sacrifice-field.
 
@@ -302,7 +302,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** The Ikṣvāku princess bears Suhotra Ajamīḍha, Sumīḍha and Purumīḍha.
 
-**Word-by-word:** *aikvākī janayām āsa* (the Ikṣvāku [princess] bore) · *suhotrāt pṛthivī-pateḥ* (to Suhotra, lord of the earth) · *ajamīḍhaṃ sumīḍhaṃ ca purumīḍhaṃ ca bhārata* (Ajamīḍha, Sumīḍha and Purumīḍha, O Bhārata)
+**Word-by-word:** ऐक्ष्वाकी (printed ऐक्वाकी, read ऐक्ष्वाकी — nom. sg. f. — descendant of Ikṣvāku) · जनयामास (periphrastic perfect 3 sg. caus. of √जन् — bore) · सुहोत्रात् (abl. sg. m. — from Suhotra; printed सुहोत्रात्पृथिवीपतेः) · पृथिवीपतेः (gen. sg. m. — of the earth-lord: पृथिवी earth + पति lord) · अजमीढम् (acc. sg. m. — Ajamīḍha; printed अजमीढं) · सुमीढम् (acc. sg. m. — Sumīḍha; printed सुमीढं) · च (indecl. — and) · पुरुमीढम् (acc. sg. m. — Purumīḍha; printed पुरुमीढं) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** The three *-mīḍha* names rhyme like a refrain — Ajamīḍha/Sumīḍha/Purumīḍha, goat-offering, good-offering, much-offering.
 
@@ -318,7 +318,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Ajamīḍha, foremost, establishes the lineage; he begets six sons on three wives.
 
-**Word-by-word:** *ajamīḍhaḥ varaḥ teṣām* (Ajamīḍha was the foremost among them) · *tasmin vaṃśaḥ pratiṣṭhitaḥ* (in him the lineage was established) · *ṣaṭ putrān saḥ api ajanayat* (he too begot six sons) · *tisṛṣu strīṣu bhārata* (upon three wives, O Bhārata)
+**Word-by-word:** अजमीढः (nom. sg. m. — Ajamīḍha) · वरः (nom. sg. m. — foremost) · तेषाम् (gen. pl. m. of तद् — of them; printed तेषां) · तस्मिन् (loc. sg. m. of तद् — in him; printed तस्मिन्वंशः) · वंशः (nom. sg. m. — lineage) · प्रतिष्ठितः (pp. nom. sg. m. of प्रति + √स्था — established) · षट् (indecl. — six) · पुत्रान् (acc. pl. m. — sons; printed पुत्रान्सोप्यजनयत्तिसृषु) · सः (nom. sg. m. of तद् — he) · अपि (indecl. — too) · अजनयत् (caus. imperfect 3 sg. of √जन् — begot) · तिसृषु (loc. pl. f. of त्रि — three; printed तिसृषु) · स्त्रीषु (loc. pl. f. — wives) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** *pratiṣṭhitaḥ* — "planted, standing firm": the vaṃśa is a post set in ground, Ajamīḍha its footing.
 
@@ -334,7 +334,7 @@ That Bharata duly obtained the kingdom from Duṣyanta, and the renowned wheel o
 
 **What happens:** Dhūminī bears Ṛkṣa; Nīlī bears Duṣyanta and Parameṣṭhin; Keśinī bears Jahnu and two noble-formed sons.
 
-**Word-by-word:** *ṛkṣaṃ dhūminī* (Dhūminī [bore] Ṛkṣa) · *atha nīlī* (then Nīlī) · *duṣyanta-parameṣṭhinau* (Duṣyanta and Parameṣṭhin) · *keśinī ajanayat jahnuṃ* (Keśinī bore Jahnu) · *sutau ca jana-rūṣiṇau* (and two sons of noble form)
+**Word-by-word:** ऋक्षम् (acc. sg. m. — Ṛkṣa; printed ऋक्षं) · धूमिनी (nom. sg. f. — Dhūminī; printed धूमिन्यथो) · अथ (indecl. — then; printed अथो) · नीली (nom. sg. f. — Nīlī) · दुष्यन्तपरमेष्ठिनौ (printed दुष्यन्तपरमेष्ठिनौ — acc. dual m. — Duṣyanta and Parameṣṭhin) · केशिनी (nom. sg. f. — Keśinī; printed केशिन्यजनयज्) · अजनयत् (caus. imperfect 3 sg. of √जन् — bore) · जह्नुम् (printed चहुं, read जह्नुम् — acc. sg. m. — Jahnu) · सुतौ (nom./acc. dual m. — two sons) · च (indecl. — and) · जनरूषिणौ (printed जनरूषिणौ, nom./acc. dual m. — the two noble-formed ones: जनरूषिन्)
 
 **Imagery, sound & craft:** Three mothers, three clauses, six sons — the verse ticks like a ledger; names are the only ornament genealogy trusts.
 

@@ -20,7 +20,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** She [being] you, desiring me, who desire [you], excellent-complexioned — by the gāndharva marriage be my wife you ought to be.
 
-**Word-by-word:** *sā tvaṃ mama sa-kāmasya sa-kāmā vara-varṇinī* (you, desiring as I desire you, O radiant beauty) · *gāndharveṇa vivāhena bhāryā bhavitum arhasi* (ought to become my wife through the gāndharva form of marriage).
+**Word-by-word:** सा (nom. sg. f. — she) · त्वम् (nom. sg. — you) · मम (gen. sg. — my) · सकामस्य (gen. sg. m. — desirous) · सकामा (nom. sg. f. — desirous) · वरवर्णिनी (nom. sg. f. — fair-complexioned) · गान्धर्वेण (instr. sg. m. — Gandharva) · विवाहेन (instr. sg. m. — marriage) · भार्या (nom. sg. f. — wife) · भवितुम् (inf. of √bhū — to be) · अर्हसि (pres. 2 sg. of √arh — you ought)
 
 **Imagery, sound & craft:** *Sa-kāma / sa-kāmā*, the mirrored desire-compounds: his wanting and hers grammatically matched before the condition is laid.
 
@@ -34,7 +34,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** If this is dharma's path indeed, and if the self is my lord in giving, O best of Pauravas — hear my condition, lord.
 
-**Word-by-word:** *yadi dharma-pathaḥ sa eṣa yadi ca ātmā prabhuḥ mama* (if this be the path of dharma, and if I myself am my own mistress) · *pradāne paurava-śreṣṭha śṛṇu me samayaṃ prabho* (in bestowing [myself], O foremost of the Pauravas, hear my condition, O lord).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The double *yadi*, "if... if," makes acceptance conditional twice over: on doctrine and on her own competence to give.
 
@@ -48,7 +48,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** Truth to me pledge, as I shall say in private: whoever by me is born a son, he shall be after you.
 
-**Word-by-word:** *satyaṃ me pratijānīhi yathā vakṣyāmi ahaṃ rahaḥ* (pledge me your solemn truth, as I shall state it in private) · *mayi jāyeta yaḥ putraḥ sa bhavet tvad-anantaraḥ* (the son who is born to me shall become your successor).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Rahaḥ*, "in private": the succession-contract is spoken apart, a crown settled in a grove between two speakers.
 
@@ -62,7 +62,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** Crown-prince, O great king — this truth I speak to you; if this be so, Duṣyanta, let my union be with you.
 
-**Word-by-word:** *yuvarājo mahārāja satyam etad bravīmi te* (the crown prince, O great king; this truth I speak to you) · *yadi etad evaṃ duṣyanta astu me saṅgamastvayā* (if it shall be so, Duṣyanta, let my union with you take place).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Satya* is the verse's hinge-word twice: truth pledged, truth spoken — contract-language, not love-language.
 
@@ -78,7 +78,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** Her all, as spoken, having heard, the people-lord Duṣyanta spoke again: whatever you desire — that say.
 
-**Word-by-word:** *tasyāḥ tu sarvaṃ saṃśrutya yathoktaṃ sa viśāmpatiḥ* (hearing all that she had spoken, that lord of the people) · *duṣyantaḥ punar evāha yad yad icchasi tad vad* (Duṣyanta spoke once more: tell me whatever else you desire).
+**Word-by-word:** तस्याः (gen. sg. f. — of her) · तु (indecl. — but) · सर्वम् (acc. sg. n. — all) · संश्रुत्य (gerund of sam-√śru — having heard) · यथोक्तम् (indecl. — as stated) · सः (nom. sg. m. — he) · विशांपतिः (nom. sg. m. — lord of men: विशाम् + पति) · दुष्यन्तः (nom. sg. m. — Duṣyanta) · पुनः (indecl. — again) · एव (indecl. — indeed) · आह (perf. 3 sg. of √ah — said) · यत् यत् (acc. sg. n. — whatever) · इच्छसि (pres. 2 sg. of √iṣ — you wish) · तत् (acc. sg. n. — that) · वद (imper. 2 sg. of √vad — say; printed हद)
 
 **Imagery, sound & craft:** *Yad yad icchasi tad vad*, the open blank-cheque syntax: desire invited to fill itself.
 
@@ -92,7 +92,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** Well-known is this world-saying: marriage, by scripture — the wedding rite the good praise as offspring-benefiting.
 
-**Word-by-word:** *khyāto loka-pravādo 'yaṃ vivāha iti śāstrataḥ* (well known is this saying in the world regarding marriage grounded in scripture) · *vaivāhikīṃ kriyāṃ santaḥ praśasanti prajā-hitām* (the righteous praise the nuptial rite as beneficial to offspring).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Loka-pravāda*, public talk, is named as a force before it is answered (v.27): reputation is the second witness in the grove.
 
@@ -106,7 +106,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** For public-talk's quieting, do the marriage by ordinance; here are sacrifice-vessels, darbha-grasses, flowers, unbroken [grains].
 
-**Word-by-word:** *loka-pravāda-śānty-arthaṃ vivāhaṃ vidhinā kuru* (to silence public reproach, perform our marriage according to ordinance) · *santi atra yajña-pātrāṇi darbhāḥ sumanaso ’kṣatāḥ* (here are sacrificial vessels, darbha grass, flowers, and unbroken grains).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The inventory is hermitage-stock: vessels, grass, flowers, rice already to hand — the grove becomes a ritual hall without fetching.
 
@@ -120,7 +120,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** As duly-joined the marriage would be, so duly-joined the offspring would be; therefore clarified butter, oblation, parched grain, sands, and your Brahmins —
 
-**Word-by-word:** *yathā yukto vivāhaḥ syāt tathā yuktā prajā bhavet* (as the marriage is duly ordered, so shall the offspring be duly endowed) · *tasmād ājyaṃ havir lājāḥ sikatā brāhmaṇās tava* (therefore clarified butter, oblations, parched grain, sacred sands, and your Brahmins).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The *yathā... tathā* proportional syntax binds rite to progeny: correctness flows downstream into the child.
 
@@ -134,7 +134,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** And other wedding-things, all here, O earth-lord; even ill-spoken, O king-lord, pardon me for dharma's sake.
 
-**Word-by-word:** *vaivāhikāni ca anyāni samastāni iha pārthiva* (along with all other nuptial requisites right here, O king) · *duruktam api rājendra kṣantavyaṃ dharma-kāraṇāt* (even if I have spoken amiss, O foremost of monarchs, forgive me for the sake of dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dharma-kāraṇāt*, "for dharma's sake," closes the list with apology: exactitude excused by its own ground.
 
@@ -150,7 +150,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** "So be it" — thus to her the king replied, unhesitating; and further indeed I shall lead you to my own city, pure-smiled one.
 
-**Word-by-word:** *evam astu iti tāṃ rājā pratyuvāca avicārayan* ("so be it" — the king replied to her without hesitation) · *api ca tvāṃ hi neṣyāmi nagaraṃ svaṃ śuci-smite* (moreover, I shall surely escort you to my own city, O maiden of radiant smile).
+**Word-by-word:** एवम् (indecl. — thus) · अस्तु (imper. 3 sg. of √as — let it be) · इति (indecl. — thus) · ताम् (acc. sg. f. — her) · राजा (nom. sg. m. — king) · प्रत्युवाच (perf. 3 sg. of prati-√vac — replied) · अविचारयन् (nom. sg. m. pres. ptc. of a-vi-√car caus. — not deliberating) · अपि (indecl. — also) · च (indecl. — and) · त्वाम् (acc. sg. — you) · हि (indecl. — for) · नेष्यामि (fut. 1 sg. of √nī — I shall take) · नगरम् (acc. sg. n. — city) · स्वम् (acc. sg. n. — own) · शुचिस्मिते (voc. sg. f. — O one of pure smile: शुचि + स्मिता)
 
 **Imagery, sound & craft:** *Avicārayan*, unhesitating: the assent's adverb does the swiftness the narrative elsewhere stretches over years.
 
@@ -164,7 +164,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** As you deserve, fair-hipped one, you deem — that I tell you; thus having spoken to her, the royal seer, of faultless gait —
 
-**Word-by-word:** *yathā tvam arhā suśroṇi manyase tad bravīmi te* (in a manner worthy of you, O fair-hipped one — what you deem fitting, that I promise you) · *evam uktvā sa rājarṣiḥ tām anindita-gāminīm* (having spoken thus, that royal sage, to that maiden of faultless gait).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sentence suspends on her accusative across the verse-break: speech ends, action (the summons) must carry it.
 
@@ -178,7 +178,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** The priest having summoned, fitting speech he spoke: what by the princess was spoken indeed — in vain to make I cannot venture.
 
-**Word-by-word:** *purohitaṃ samāhūya vacanaṃ yuktam abravīt* (having summoned his royal priest, he spoke fitting words) · *rājaputryā yad uktaṃ vai na vṛthā kartum utsahe* (I cannot let what the princess has spoken go in vain).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Na vṛthā kartum utsahe*, "I cannot venture to make vain": her speech binds him as a vow already taken.
 
@@ -192,7 +192,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** Rite-deprived indeed let not be my son of great splendour; so do the scripture-spoken marriage — do not delay.
 
-**Word-by-word:** *kriyā-hīno hi na bhaven mama putro mahā-dyutiḥ* (lest my son of great splendour be deprived of sacred rites) · *tathā kuruṣva śāstra-uktaṃ vivāhaṃ mā ciraṃ kuru* (perform the marriage as enjoined by scripture — do not delay).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The reason given is the child's ritual status (*kriyā-hīna*): hers was the argument, his now the order.
 
@@ -206,7 +206,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** Thus addressed by the king, the twice-born, supremely disciplined — "Excellent, king of kings" — by ordinance performed [it], the twice-born.
 
-**Word-by-word:** *evam ukto nṛpatinā dvijaḥ parama-yantritaḥ* (thus addressed by the monarch, that most disciplined Brahmin) · *śobhanaṃ rājarāja iti vidhinā kṛtavān dvijaḥ* (replied "Excellent, O king of kings!" and performed the rite according to ordinance).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Paramayantrita*, "supremely disciplined": the priest's self-rule mirrors the rite's order.
 
@@ -222,7 +222,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** At the chief Brahmin's direction, auspice-rite made, he grasped her hand according to rule, and dwelt with her.
 
-**Word-by-word:** *śāsanād vipra-mukhyasya kṛta-kautuka-maṅgalaḥ* (at the direction of that foremost Brahmin, having received the auspicious wedding-thread) · *jagrāha vidhivat pāṇau uvāsa ca tayā saha* (took her hand according to rule and dwelt with her).
+**Word-by-word:** शासनात् (abl. sg. n. — by order) · विप्रमुख्यस्य (gen. sg. m. — of the chief Brahmin; printed हिप्रमुख्यस्य) · कृतकौतुकमङ्गलः (nom. sg. m. — for whom auspicious rites were performed: कृत + कौतुक + मङ्गल) · जग्राह (perf. 3 sg. of √grah — took) · विधिवत् (indecl. — duly) · पाणौ (loc. sg. m. — by the hand; printed पाणाव्) · उवास (perf. 3 sg. of √vas — dwelt) · च (indecl. — and) · तया (instr. sg. f. — with her) · सह (indecl. — together)
 
 **Imagery, sound & craft:** *Pāṇau jagrāha*, "he took [her] hand": the manual grasp is the gāndharva union's sacramental centre in the epic's shorthand.
 
@@ -236,7 +236,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** Having reassured her, he went forth and spoke again and again: I shall send for your sake a fourfold army.
 
-**Word-by-word:** *viśvāsya ca enāṃ sa prāyād abravīt ca punaḥ punaḥ* (having reassured her, he set out and said again and again) · *preṣayiṣye tava arthāya vāhinīṃ caturaṅgiṇīm* (I shall dispatch for your sake a fourfold royal escort).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Punaḥ punaḥ*, "again and again": the repetition performs insistence — reassurance by reiteration.
 
@@ -250,7 +250,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** With threefold-Veda elders accompanied, with various royal folk together; with a thousand palanquins accompanied, themselves come the kinsmen.
 
-**Word-by-word:** *traividya-vṛddhaiḥ sahitāṃ nānā-rāja-janaiḥ saha* (accompanied by elders learned in the threefold Veda, together with diverse royal personages) · *śibikā-sahasraiḥ sahitā svayam āyānti bāndhavāḥ* (our kinsmen themselves shall come with a thousand palanquins).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Numbers heap: thousand palanquins, threefold Veda — splendour as arithmetic of honour.
 
@@ -264,7 +264,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** And mutes, and Kirātas, and hunchbacks with dwarfs together; accompanied by best chamberlains — the army — with bards and panegyrists.
 
-**Word-by-word:** *mūkāś caiva kirātāś ca kubjā vāmanakaiḥ saha* (along with mute guards, Kirāta attendants, hunchbacks, and dwarfs) · *sahitāḥ kañcuki-varaiḥ vāhinī sūta-māgadhaiḥ* (accompanied by chief chamberlains, the escort, with bards and panegyrists).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The court-catalogue — mute, Kirāta, hunchback, dwarf, chamberlain, bard — is epic pageantry in list-form.
 
@@ -278,7 +278,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** With conch-and-kettledrum roars it shall approach the forest; thus I shall bring you to my own city, pure-smiled one.
 
-**Word-by-word:** *śaṅkha-dundubhi-nirghoṣaiḥ vanaṃ ca samupaiṣyati* (with the resonant blasts of conches and kettledrums it shall approach this forest) · *tathā tvām ānayisyāmi nagaraṃ svaṃ śuci-smite* (in that manner shall I conduct you to my own city, O maiden of radiant smile).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Sound returns to the forest that heard his cry (1.92.2): now it will resound with welcome-machinery.
 
@@ -292,7 +292,7 @@ Duṣyanta concludes: "Therefore you, who desire me as I desire you, O radiant b
 
 **What happens:** Otherwise I shall not lead you to my own dwelling unhonoured; with all-auspicious honours, fair-browed one, truth I make to you.
 
-**Word-by-word:** *anyathā tvāṃ na neṣyāmi sva-niveśam asatkṛtām* (in no other way shall I bring you to my palace unhonoured) · *sarva-maṅgala-satkāraiḥ subhru satyaṃ karomi te* (with all auspicious rites and honours, O fair-browed one, this truth I pledge to you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Satyaṃ karomi*, "I make truth": the pledge-verb closes the segment by upgrading promise to substance.
 

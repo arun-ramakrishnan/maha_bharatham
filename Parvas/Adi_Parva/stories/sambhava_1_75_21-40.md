@@ -20,7 +20,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "For what purpose, O king, have you come to this place — wishing to take something from the water, or from deer-desire?"
 
-**Word-by-word:** *kenāsyarthena nṛpate imaṃ deśam upāgataḥ* (for what purpose, O king, to this place come?) · *jighṛkṣur vārijaṃ kiṃcid athavā mṛga-lipsayā* (desiring to take some water-born [thing], or by deer-desire — cell prints *जिघृक्षु्वारिजं*).
+**Word-by-word:** केन (instr. sg. n. — for what) · अस्य (gen. sg. m. — of this) · अर्थेन (instr. sg. m. — reason) · नृपते (voc. sg. m. — O king) · इमम् (acc. sg. m. — this) · देशम् (acc. sg. m. — country) · उपागतः (nom. sg. m. — arrived) · जिघृक्षुः (nom. sg. m. desid. of √grah — wishing to seize; printed जिघृक्षु्वा) · आरिजम् (printed; uncertain — something?) · किंचित् (acc. sg. n. — something; printed किंचिद्) · अथवा (indecl. — or) · मृगलिप्सया (instr. sg. f. — with desire for deer: मृग + लिप्सा)
 
 **Imagery, sound & craft:** The question offers two innocent motives — each politely absurd in the tableau's context.
 
@@ -34,7 +34,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "Deer-desiring, blessed lady, I came for water. Much indeed I have been detained; therefore permit [me] you ought!"
 
-**Word-by-word:** *mṛga-lipsur ahaṃ bhadre pānīyārtham upāgataḥ* (deer-desiring I, blessed lady, for water come) · *bahudhāpy anuyukto 'smi tad anujñātum arhasi* (manifoldly even detained am I; therefore to permit [me] you ought).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** He takes the offered excuse and adds urgency: leave, please — flight dressed as punctuality.
 
@@ -48,7 +48,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "With two thousand maidens, with [my] maid Śarmiṣṭhā together, yours to command am I; blessing [be] to you! Friend and husband be [you] to me!"
 
-**Word-by-word:** *dvābhyāṃ kanyā-sahasrābhyāṃ dāsyā śarmiṣṭhayā saha* (with two thousand-maidens, with maid Śarmiṣṭhā together) · *tvad-adhinā 'smi bhadraṃ te sakhā bhartā ca me bhava* (under-your-command am I; welfare to you; friend and husband be to me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The offer bundles the whole settlement — maids included — into the proposal.
 
@@ -64,7 +64,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** The Asura-lord's daughter having seen, with attached mind toward her, "Śarmiṣṭhā [shall be] my chief queen" thus thinking, he spoke the word.
 
-**Word-by-word:** *asureindra-sutām īkṣya tasyāṃ saktena cetasā* (the Asura-lord's daughter having beheld, with clinging heart toward her) · *śarmiṣṭhā mahిషī mahyam iti matvā vaco 'bravīt* ("Śarmiṣṭhā [shall be] my chief-queen" — thus thinking, spoke a word).
+**Word-by-word:** असुरेन्द्रसुताम् (acc. sg. f. — daughter of the lord of the Asuras) · ईक्ष्य (gerund of √īkṣ — having seen) · तस्याम् (loc. sg. f. — in her) · सक्तेन (instr. sg. n. — attached) · चेतसा (instr. sg. n. — by mind) · शर्मिष्ठा (nom. sg. f. — Śarmiṣṭhā) · महिषी (nom. sg. f. — queen) · मह्यम् (dat. sg. — to me) · इति (indecl. — thus) · मत्वा (gerund of √man — thinking) · वचः (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √brū — said)
 
 **Imagery, sound & craft:** The narrator's bridge reveals his private aim — and it is the maid, not the mistress, he covets as queen.
 
@@ -78,7 +78,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "Know, O Uśanas's daughter — welfare to you; not worthy of you [am] I, O passionate one. Unweddable indeed [are] kings from your father's [house], Devayānī!"
 
-**Word-by-word:** *vindhyaujanasī (?) bhadraṃ te na tvām arho 'smi bhāmini* (know, O Uśanas's daughter — welfare to you; of you worthy am I not, O proud one — cell prints *विन्द्ध्यौशनसि*) · *avivāhyā hi rājāno devayāni pitus tava* (unmarriageable indeed kings from your father's [house], Devayānī).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The refusal is couched as incapacity, not unwillingness — *na arhaḥ* — the classic deflection.
 
@@ -92,7 +92,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "Another's wife, [one's] sister, a superior [woman], same-gotra [one], a fallen [one], a daughter-in-law, an inferior, a mendicant, an ailing [one] — unapproachable [are] declared by the wise."
 
-**Word-by-word:** *para-bhāryā svasā śreṣṭhā sa-gotrā patitā khuruṣā* (another's wife, sister, a superior, same-gotra, fallen, a daughter-in-law — cell prints *खुरुषा* for स्नुषा readings) · *avarā bhikṣukā 'svasthā agamyāḥ kīrtitā budhaiḥ* (an inferior, a beggar-woman, an unwell [one] — unapproachable declared by the wise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The forbidden catalogue recites as law: nine bars in two lines.
 
@@ -106,7 +106,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "Blended with brahman [is] kṣatra; with kṣatra brahman joined. Otherness there is not of the two, in utmost oneness abiding. And a sage [are] you, and a sage's son, O Nāhuṣa — come, marry me!"
 
-**Word-by-word:** *saṃsṛṣṭaṃ brahmaṇā kṣatraṃ kṣatreṇa brahma saṃhitam* (blended with brahman [is] kṣatra; with kṣatra brahman joined) · *anyatvam asti na tayor ekāntataram āsthite* (otherness is not of the two, abiding in greatest singleness) · *ṛṣiś cāpy ṛṣi-putraś ca nāhuṣāṅga vahasva mām* (a sage too and a sage's son [are you], O Nāhuṣa — pray, wed me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line cell: metaphysics of the blended orders, then the personal applicatio.
 
@@ -120,7 +120,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "From one body arisen, the four varṇas too, O excellent-limbed. Separate-dharma'd, separate-purified — among them however the brāhmaṇa [is] best."
 
-**Word-by-word:** *eka-dehodbavā varṇāś catvāro 'pi varāṅgane* (one-body-arisen the four varṇas too, O excellent-limbed — cell prints *एकदेहोद्वा* for एकदेहोद्भवाः) · *pṛthag-dharmāḥ pṛthak-śaucās teṣāṃ tu brāhmaṇo varaḥ* (separate-lawed, separate-purity'd — among them however the brāhmaṇa [is] best).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Origin conceded, function denied: one body, four jobs.
 
@@ -136,7 +136,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "This hand-law, O Nāhuṣa, by men was not experienced before. That my [hand] you first took; I choose you therefore!"
 
-**Word-by-word:** *pāṇi-dharmo nāhuṣā 'yaṃ na puṃbhiḥ sevitaḥ purā* (this hand-dharma, O Nāhuṣa, by men was not practised before) · *taṃ me tvam agrahīr agre vṛṇomi tvām ahaṃ tataḥ* (that mine you first grasped; I choose you therefore).
+**Word-by-word:** पाणिः (nom. sg. m. — hand; printed पाणि) · धर्मः (nom. sg. m. — law, duty; printed धर्मों) · नाहुषः (nom. sg. m. — son of Nahuṣa) · अयम् (nom. sg. m. — this) · न (indecl. — not) · पुंभिः (instr. pl. m. — by men) · सेवितः (nom. sg. m. — served) · पुरा (indecl. — before) · तम् (acc. sg. m. — him) · मे (gen. sg. — for me) · त्वम् (nom. sg. — you) · अग्रहीः (imperf. 2 sg. of √grah — you took; printed अग्रहीर्) · अग्रे (loc. sg. n. — first) · वृणोमि (pres. 1 sg. of √vṛ — I choose) · त्वाम् (acc. sg. — you) · अहम् (nom. sg. — I) · ततः (indecl. — then)
 
 **Imagery, sound & craft:** *Pāṇidharma* — the hand's law — the rescue reframed as precedent.
 
@@ -150,7 +150,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "How indeed mine, the proud one's, hand [could] another man touch — grasped by a sage's son, by a sage yourself, by you?"
 
-**Word-by-word:** *kathaṃ nu me manasvinyāḥ pāṇim anyaḥ pumān spṛśet* (how indeed of me the high-minded hand [could] another man touch) · *gṛhītam ṛṣi-putreṇa svayaṃ vāpy ṛṣiṇā tvayā* (grasped by a sage's son, or by a sage himself — by you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The rhetorical question closes the hand-argument: contact by you disqualifies all others.
 
@@ -164,7 +164,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "Than an angry venomous serpent, than an all-face-blazing [fire], harder-to-assail [is] a brāhmaṇa — by a knowing man [he is] to be known."
 
-**Word-by-word:** *kruddhād āśīviṣāt sarpāj jvalanāt sarvato-mukhāt* (than an enraged poison-toothed serpent, than a fire blazing on every side — cell prints *क्ुद्धात्*) · *durādharṣa-taro vipro jñeyaḥ puṃsā vijānatā* (harder-to-attack [is] a brāhmaṇa, by a knowing man to be known).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The comparison escalates the danger-scale: serpent, fire, brāhmaṇa.
 
@@ -178,7 +178,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "How than a venomous serpent, than an all-face fire, harder-to-assail [is] a brāhmaṇa — thus you say, O bull among men?"
 
-**Word-by-word:** *katham āśīviṣāt sarpāj jvalanāt sarvato-mukhāt* (how than a venomous serpent, than a fire blazing every way) · *durādharṣa-taro vipra ity āttha puruṣarṣabha* (harder-to-assail a brāhmaṇa — thus you say, O bull of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** She repeats his ranking back as a question — Socratic pressure.
 
@@ -192,7 +192,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "One a venomous serpent kills, and by a weapon one is slain; kingdoms together with cities indeed kills an angered brāhmaṇa!"
 
-**Word-by-word:** *ekam āśīviṣo hanti śastreṇaikaś ca vadhyate* (one a venom-toothed kills; and by a weapon one is slain — cell prints *श्ख्रेणैकश्च*) · *hanti vipro sa-rāṣṭrāṇi purāṇy api hi kopitaḥ* (kills a brāhmaṇa, with-realm[s], cities too indeed, when angered).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Arithmetic of lethality: one, one, kingdoms — the brāhmaṇa's curse as siege-weapon.
 
@@ -206,7 +206,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "Harder-to-assail than [those], therefore, O timid one, deemed by me [is a brāhmaṇa]. Hence ungiven by [your] father you, O fair one, I shall not wed."
 
-**Word-by-word:** *durādharṣa-taro vipraḥ tasmād dhīru mato mama* (harder-to-assail a brāhmaṇa, therefore, O timid lady, deemed by me) · *ato 'dattāṃ ca pitrā tvāṃ bhadre na vivahāmy aham* (hence ungiven by father you, fair one, I shall not marry).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The refusal converges on procedure: not never — only through the father.
 
@@ -222,7 +222,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "Wed me given by [my] father then, having been chosen by me, O king. For one not soliciting there is no fear, and for one accepting a given [bride]."
 
-**Word-by-word:** *dattāṃ vahasva tan mā tvaṃ pitrā rājan vṛto mayā* (given [by] father then wed me, O king, chosen by me) · *ayācato bhayaṃ nāsti dattāṃ ca pratigṛhnataḥ* (of one not-begging there is no fear, and of one accepting a given [bride]).
+**Word-by-word:** दत्ताम् (acc. sg. f. — given) · वहस्व (imper. 2 sg. of √vah — take) · तत् (indecl. — then) · मा (indecl. — not) · त्वम् (nom. sg. — you) · पित्रा (instr. sg. m. — by father) · राजन् (voc. sg. m. — O king) · वृतः (nom. sg. m. — chosen) · मया (instr. sg. — by me) · अयाचतः (gen. sg. m. — of one not asking) · भयम् (nom. sg. n. — fear) · न (indecl. — not) · अस्ति (pres. 3 sg. of √as — is) · दत्ताम् (acc. sg. f. — given) · च (indecl. — and) · प्रतिगृह्वतः (gen. sg. m. — of one accepting; printed प्रतिगृह्वतः)
 
 **Imagery, sound & craft:** The legal solvent: *adatta* vs *datta* — solicitation is the danger; acceptance of the given is safe.
 
@@ -236,7 +236,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "Stand [here], O king, a moment; I shall send [word] to father. Go you, O little nurse, swiftly; that Brahmā-equal here bring. In [my] self-choice chosen swiftly report, and Nāhuṣa [as chosen]."
 
-**Word-by-word:** *tiṣṭha rājan muhūrtaṃ ca preṣayiṣyāmy ahaṃ pituḥ* (stay, O king, a moment; I shall send to father) · *gaccha tvaṃ dhātrike śīghraṃ brahma-kalpam ihānaya* (go, you, little nurse, swiftly; the Brahmā-like here bring) · *svayaṃvare vṛtaṃ śīghraṃ nivedaya ca nāhuṣam* (in the self-choosing chosen, swiftly report — and Nāhuṣa [as chosen]; cell prints *धात्रिके*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line dispatch order: wait, go, bring, report — the machinery moves.
 
@@ -250,7 +250,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** Swiftly Devayānī's message to her own father — all reported to him by the nurse, as-it-was.
 
-**Word-by-word:** *tvaritaṃ devayāny atha sandiṣṭaṃ pitur ātmanaḥ* (swiftly Devayānī's then message to her own father) · *sarvaṃ nivedayām āsa dhātrī tasmai yathā-tatham* (all she reported to him, just-as-it-was).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yathā-tatham* — as it was — the report's fidelity is certified.
 
@@ -264,7 +264,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** Hearing indeed, he the king showed himself to, Bhārgava. Having seen Śukra come indeed, Yayāti earth-lord saluted the brāhmaṇa Kāvya, palms-joined, bowed-standing.
 
-**Word-by-word:** *śrutvaiva ca sa rājānaṃ darśayām āsa bhārgavaḥ* (having heard indeed he, the king, made [himself] to see — presented himself, Bhārgava) · *dṛṣṭvaiva cāgataṃ śukraṃ yayātiḥ pṛthivī-patiḥ* (having seen Śukra come indeed, Yayāti the earth-lord) · *vavande brāhmaṇaṃ kāvyaṃ prāñjaliḥ praṇataḥ sthitaḥ* (saluted the brāhmaṇa Kāvya, palms-joined, bowed standing).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The king of kings bows standing — protocol's finest point.
 
@@ -278,7 +278,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "This king, Nāhuṣa, father, in peril grasped [my] hand — by no other before grasped mine; by him I have been made fearless. Salutation to you; give me to him! In the world no other husband shall I choose."
 
-**Word-by-word:** *rājāyaṃ nāhuṣas tāta durgame pāṇim agrahīt* (this king Nāhuṣa, father, in distress grasped [my] hand) · *nānyapūrva-gṛhītaṃ me tena aham abhayā kṛtā* (not by-another-before grasped mine; by him I have been made fearless) · *namaste dehi mām asmāi loke nānyaṃ pati vṛṇe* (salutation to you; give me to him; in the world no other husband shall I choose).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line plea: peril, precedent, prohibition of alternatives.
 
@@ -292,7 +292,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "One [thing] dharma, dear [another is] your affection; chosen by you Nāhuṣa [is] husband. From Kaca's curse long ago by you, it cannot otherwise be."
 
-**Word-by-word:** *anyo dharmaḥ priyas tv anyo vṛtas te nāhuṣaḥ patiḥ* (another [is] dharma, dear however another; chosen by you [is] Nāhuṣa [as] husband) · *kaca-śāpāt tvayā pūrvaṃ nānyad bhavitum arhati* (from Kaca's curse long ago by you, it cannot otherwise be — cell prints *नान्यद्वितुमर्हति*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The curse machinery closes on its victim: Kaca's curse upon her (no sage's son shall willingly take her hand, 1.71.19–20) now *compels* this marriage — the curse binds Devayānī, not its author.
 

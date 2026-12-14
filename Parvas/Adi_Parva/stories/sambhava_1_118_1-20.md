@@ -19,7 +19,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** Vaiśampāyana said: when these three great-souled ones — Dhṛtarāṣṭra and Pāṇḍu and Vidura — these three princes were born, Kurujāṅgala, the Kurus, and Kurukṣetra — this triad prospered.
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *dhṛtarāṣṭre ca pāṇḍau ca vidure ca mahātmani* (when these three great-souled princes — Dhṛtarāṣṭra, Pāṇḍu, and Vidura — were born) · *eṣu triṣu kumāreṣu jāteṣu* (the three princes being born) · *kuru-jāṅgalaṃ kuravaḥ atha kuru-kṣetraṃ trayam etat avardhata* (this triad prospered: Kurujāṅgala, the Kurus, and Kurukṣetra)
+**Word-by-word:** धृतराष्ट्रे (loc. sg. m. — when Dhṛtarāṣṭra) · च (indecl. — and) · पाण्डौ (loc. sg. m. — Pāṇḍu) · च (indecl. — and) · विदुरे (loc. sg. m. — Vidura) · च (indecl. — and) · महात्मनि (loc. sg. m. — great-souled) · एषु (loc. pl. m. — these) · त्रिषु (loc. pl. m. — three) · कुमारेषु (loc. pl. m. — princes) · जातेषु (loc. pl. m. — born) · कुरुजाङ्गलम् (nom. sg. n. — Kurujāṅgala) · कुरवः (nom. pl. m. — the Kurus) · अथ (indecl. — then) · कुरुक्षेत्रम् (nom. sg. n. — Kurukṣetra) · त्रयम् (nom. sg. n. — triad) · एतत् (nom. sg. n. — this) · अवर्धत (imperf. 3 sg. of √vṛdh — prospered)
 
 **Imagery, sound & craft:** The double triad — three princes, three prospering things — mirrors births to land, generation as rainfall on named soil.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** The earth became tall-cropped, and the crops fruit-bearing; the rain-cloud was season-raining, the trees abundant in flowers and fruit.
 
-**Word-by-word:** *ūrdhva-sasyā abhavat bhūmiḥ* (the earth grew tall with abundant crops) · *sasyāni phala-vanti ca* (the harvests were rich with grain) · *yathā-ṛtu-varṣī parjanyaḥ* (the rain-clouds poured in due season) · *bahu-puṣpa-phalā drumāḥ* (the trees abounded in flowers and fruit)
+**Word-by-word:** ऊर्ध्वसस्या (nom. sg. f. — with tall crops: ऊर्ध्व tall + सस्या crops) · अभवत् (imperf. 3 sg. of √bhū — became) · भूमिः (nom. sg. f. — earth) · सस्यानि (nom. pl. n. — crops) · फलवन्ति (nom. pl. n. — fruitful) · च (indecl. — and) · यथर्तुवर्षी (nom. sg. m. — raining in due season: यथा according to + ऋतु season + वर्षिन् raining) · पर्जन्यः (nom. sg. m. — rain-cloud) · बहुपुष्पफलाः (nom. pl. m. — many-flowered and fruited) · द्रुमाः (nom. pl. m. — trees)
 
 **Imagery, sound & craft:** Four short clauses tick like stamps: crop, fruit, rain, tree — agricultural plenitude in inventory form.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** The vehicles [were] cheerful, the deer and birds joyful; and the garlands fragrant, and the fruits juicy.
 
-**Word-by-word:** *vāhanāni prahṛṣṭāni* (beasts of burden were brisk and cheerful) · *muditā mṛga-pakṣiṇaḥ* (wild deer and birds were joyful) · *gandhavanti ca mālyāni* (garlands were fragrant) · *rasa-vanti phalāni ca* (fruits were full of sweet juice)
+**Word-by-word:** वाहनानि (nom. pl. n. — vehicles, beasts) · प्रहृष्टानि (nom. pl. n. — cheerful; printed प्रहष्टानि) · मुदिताः (nom. pl. m. — joyful) · मृगपक्षिणः (nom. pl. m. — deer and birds) · गन्धवन्ति (nom. pl. n. — fragrant) · च (indecl. — and) · माल्यानि (nom. pl. n. — garlands) · रसवन्ति (nom. pl. n. — juicy) · फलानि (nom. pl. n. — fruits) · च (indecl. — and)
 
 **Imagery, sound & craft:** The catalogue extends joy even to draught-beasts and wild creatures — prosperity imagined as a mood shared by species.
 
@@ -69,7 +69,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** And the cities were strewn with merchants and artisans; and heroes and the learned and the good became happy.
 
-**Word-by-word:** *vaṇigbhiḥ ca anvakīryanta nagarāṇi atha śilpibhiḥ* (the cities teemed with merchants and artisans) · *śūrāḥ ca kṛta-vidyāḥ ca santaḥ ca sukhināḥ abhavan* (warriors, men of learning, and the virtuous all lived in happiness)
+**Word-by-word:** वणिम्भिः (instr. pl. m. — by merchants; printed वणिम्भिश्) · च (indecl. — and) · अन्वकीर्यन्त (imperf. 3 pl. pass. of anu-√kṝ — were filled) · नगराणि (nom. pl. n. — cities) · अथ (indecl. — then) · शिल्पिभिः (instr. pl. m. — by artisans) · शूराः (nom. pl. m. — heroes) · च (indecl. — and) · कृतविद्याः (nom. pl. m. — trained in learning) · च (indecl. — and) · सन्तः (nom. pl. m. — virtuous) · च (indecl. — and) · सुखिनः (nom. pl. m. — happy) · अभवन् (imperf. 3 pl. of √bhū — became)
 
 **Imagery, sound & craft:** Trade-names first, then the three estates of worth — hero, scholar, saint — happiness distributed by profession.
 
@@ -85,7 +85,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** There were no robbers at all, nor folk of adharma-inclination; even in the provinces of the realms, the Kṛta age prevailed.
 
-**Word-by-word:** *na abhavan dasyavaḥ kecit na adharma-rucayaḥ janāḥ* (there were no robbers anywhere, nor any folk inclined to adharma) · *pradeśeṣu api rāṣṭrāṇāṃ kṛtaṃ yugam avartata* (even in the outlying provinces of the realms, the Kṛta age prevailed)
+**Word-by-word:** न (indecl. — not) · अभवन् (imperf. 3 pl. of √bhū — were) · दस्यवः (nom. pl. m. — robbers) · केचित् (nom. pl. m. — any) · न (indecl. — not) · अधर्मरुचयः (nom. pl. m. — delighting in adharma) · जनाः (nom. pl. m. — people) · प्रदेशेषु (loc. pl. m. — in regions) · अपि (indecl. — even) · राष्ट्राणाम् (gen. pl. n. — of the realms) · कृतम् (nom. sg. n. — Kṛta) · युगम् (nom. sg. n. — age) · अवर्तत (imperf. 3 sg. of √vṛt — prevailed)
 
 **Imagery, sound & craft:** *kṛtaṃ yugam* — the perfect age, named outright and extended to the provinces: the golden age is not a metaphor here but a jurisdiction.
 
@@ -101,7 +101,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** Of dharma-action, of sacrifice-nature, devoted to truth-vows, joined in mutual affection — the subjects then prospered.
 
-**Word-by-word:** *dharma-kriyā yajña-śīlāḥ satya-vrata-parāyaṇāḥ* (performing righteous acts, devoted to sacrifice, steadfast in vows of truth) · *anyonya-prīti-saṃyuktāḥ vyavardhanta prajāḥ tadā* (bound together in mutual affection, the subjects then prospered)
+**Word-by-word:** धर्मक्रियाः (nom. pl. m. — performing dharma rites) · यज्ञशीलाः (nom. pl. m. — devoted to sacrifice) · सत्यव्रतपरायणाः (nom. pl. m. — devoted to truth-vows; printed सत्यन्रत) · अन्योन्यप्रीतिसंयुक्ताः (nom. pl. m. — joined in mutual affection: अन्योन्य mutual + प्रीति affection + संयुक्त joined) · व्यवर्धन्त (imperf. 3 pl. of vi-√vṛdh — prospered) · प्रजाः (nom. pl. f. — subjects) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The compound-piled subjects — dharma-doing, sacrifice-natured, truth-vow-devoted, affection-joined — prosper as a single organism.
 
@@ -117,7 +117,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** And men, free of pride and anger, devoid of greed, delighted in one another — dharma supreme prevailed.
 
-**Word-by-word:** *māna-krodha-vihīnāḥ ca narāḥ lobha-vivarjitāḥ* (free from pride and anger, devoid of greed) · *anyonyaṃ abhyanandanta* (men delighted in one another) · *dharma-uttaraṃ avartata* (dharma reigned supreme)
+**Word-by-word:** मानक्रोधविहीनाः (nom. pl. m. — free from pride and anger: मान pride + क्रोध anger + विहीन free) · च (indecl. — and) · नराः (nom. pl. m. — men) · लोभविवर्जिताः (nom. pl. m. — devoid of greed) · अन्योन्यम् (indecl. — one another) · अभ्यनन्दन्त (imperf. 3 pl. of abhi-√nand — delighted in) · धर्मोत्तरम् (nom. sg. n. — with dharma foremost) · अवर्तत (imperf. 3 sg. of √vṛt — prevailed)
 
 **Imagery, sound & craft:** The vice-triad negated — pride, anger, greed — then *dharma-uttaram*: dharma as the realm's highest, reigning noun.
 
@@ -135,7 +135,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** That city, full as the great ocean, shone indeed — joined with gateways, arches, and projecting turrets like piled clouds…
 
-**Word-by-word:** *tat mahodadhi-vat pūrṇaṃ nagaraṃ vai vyarocata* (that capital shone full as the great ocean) · *dvāra-toraṇa-niryūhaiḥ yuktam abhra-caya-upamaiḥ* (adorned with gateways, arches, and projecting turrets resembling piled-up clouds)
+**Word-by-word:** तत् (nom. sg. n. — that) · महोदधिवत् (indecl. — like the great ocean: महा great + उदधि ocean + वत् like) · पूर्णम् (nom. sg. n. — full) · नगरम् (nom. sg. n. — city) · वै (indecl. — indeed) · व्यरोचत (imperf. 3 sg. of vi-√ruc — shone) · द्वारतोरणनिर्यूहैः (instr. pl. m. — with gates, arches and turrets: द्वार gate + तोरण arch + निर्यूह turret; printed निर्यृहैः) · युक्तम् (nom. sg. n. — endowed) · अभ्रचयोपमैः (instr. pl. m. — like masses of clouds: अभ्र cloud + चय mass + उपम like)
 
 **Imagery, sound & craft:** *mahodadhi-vat pūrṇam* — "ocean-full": the capital measured by the sea's completeness, architecture piled like weather.
 
@@ -151,7 +151,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** Crowded with hundreds of palaces, like great Indra's city; on rivers, in woodland groves, [in] ponds, pools, slopes, and in lovely forests, the joyful people sported.
 
-**Word-by-word:** *prāsāda-śata-saṃbādhaṃ mahendra-pura-sannibham* (crowded with hundreds of palaces, rivaling the city of great Indra) · *nadīṣu vana-khaṇḍeṣu vāpī-palvala-sānuṣu kananeṣu ca ramyeṣu vijahrur uditā janāḥ* (along rivers, woodland groves, ponds, pools, hill-slopes, and lovely forests, the joyful people sported)
+**Word-by-word:** प्रासादशतसंबाधम् (nom. sg. n. — crowded with hundreds of palaces: प्रासाद palace + शत hundred + संबाध crowded) · महेन्द्रपुरसन्निभम् (nom. sg. n. — like the city of Mahendra) · नदीषु (loc. pl. f. — among rivers) · वनखण्डेषु (loc. pl. n. — in forest tracts) · वापीपल्वलसानुषु (loc. pl. n. — in tanks, pools and ridges: वापी tank + पल्वल pool + सानु ridge) · काननेषु (loc. pl. n. — in groves) · च (indecl. — and) · रम्येषु (loc. pl. n. — lovely) · विजह्रुः (perf. 3 pl. of vi-√hṛ — sported; printed विजहूर्) · उदिताः (nom. pl. m. — joyful) · जनाः (nom. pl. m. — people)
 
 **Imagery, sound & craft:** The place-catalogue spills outdoors — rivers, groves, ponds, slopes, forests — the whole countryside become playground.
 
@@ -167,7 +167,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** And the Southern Kurus, together with the Northern Kurus, moving in emulation, wandered — and likewise with divine seers and Cāraṇas.
 
-**Word-by-word:** *uttaraiḥ kurubhiḥ sārdhaṃ dakṣiṇāḥ kuravaḥ tathā* (the Southern Kurus moved about in joyous emulation of the Northern Kurus) · *vispardhamānāḥ vyacaran tatḥā deva-ṛṣi-cāraṇaiḥ* (as well as the divine seers and Cāraṇas)
+**Word-by-word:** उत्तरैः (instr. pl. m. — with the northern) · कुरुभिः (instr. pl. m. — Kurus) · सार्धम् (indecl. — together; printed सार्थं) · दक्षिणाः (nom. pl. m. — southern) · कुरवः (nom. pl. m. — Kurus) · तथा (indecl. — likewise) · विस्पर्धमानाः (nom. pl. m. pres. ptc. of vi-√spṛdh — competing) · व्यचरन् (imperf. 3 pl. of vi-√car — moved) · तथा (indecl. — likewise) · देवर्षिचारणैः (instr. pl. m. — with divine sages and cāraṇas: देव divine + ऋषि sage + चारण cāraṇa)
 
 **Imagery, sound & craft:** *vispardhamānāḥ* — emulation without envy: south vies with north in joy, and even seers and bards join the wandering.
 
@@ -183,7 +183,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** There was no miser at all, nor were there widowed women, in that lovely country made populous by the Kurus.
 
-**Word-by-word:** *na abhavat kṛpaṇaḥ kaścit na abhavan vidhavāḥ striyaḥ* (there was no miser anywhere, nor were there widowed women) · *tasmin janapade ramye kurubhiḥ bahulī-kṛte* (in that lovely country made populous by the Kurus)
+**Word-by-word:** न (indecl. — not) · अभवत् (imperf. 3 sg. of √bhū — was) · कृपणः (nom. sg. m. — miser) · कश्चित् (nom. sg. m. — any) · न (indecl. — not) · अभवन् (imperf. 3 pl. of √bhū — were) · विधवाः (nom. pl. f. — widowed) · स्रियः (nom. pl. f. — women) · तस्मिन् (loc. sg. m. — in that) · जनपदे (loc. sg. m. — country) · रम्ये (loc. sg. m. — lovely) · कुरुभिः (instr. pl. m. — by the Kurus) · बहुलीकृते (loc. sg. m. — made populous)
 
 **Imagery, sound & craft:** The two absences that define the golden age — no miser, no widow: generosity and unbroken marriage as twin measures of the realm.
 
@@ -201,7 +201,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** Wells, pleasure-groves, assembly-halls, stepped tanks, and brāhmaṇa-dwellings likewise — endowed with all prosperity, in that realm with perpetual festivals, existed.
 
-**Word-by-word:** *kūpa-ārāma-sabhā-āpyaḥ brāhmaṇa-avasathāḥ tathā* (wells, pleasure-groves, assembly-halls, stepped tanks, and dwellings for brāhmaṇas) · *babhūvuḥ sarva-ṛddhi-yutāḥ tasmin rāṣṭre sadā-utsavāḥ* (existed everywhere in that kingdom, endowed with all prosperity and perpetual festivals)
+**Word-by-word:** कूपारामसभावाप्यः (nom. pl. f. — wells, groves, halls and tanks: कूप well + आराम grove + सभा hall + वापी tank; printed कूपारामसभावाप्यो) · ब्राह्मणावसथाः (nom. pl. m. — brāhmaṇa dwellings: ब्राह्मण brāhmaṇa + अवसथ dwelling) · तथा (indecl. — likewise) · बभूवुः (perf. 3 pl. of √bhū — existed) · सर्वर्द्धियुताः (nom. pl. f. — endowed with all prosperity: सर्व all + ऋद्धि prosperity + युत endowed; printed सर्वर्द्धि) · तस्मिन् (loc. sg. n. — in that) · राष्ट्रे (loc. sg. n. — kingdom; printed त्राषट्रे) · सदोत्सवाः (nom. pl. f. — with perpetual festivals: सदा always + उत्सव festival)
 
 **Imagery, sound & craft:** The civic inventory — water, shade, hall, tank, priest-house — public works as the prose of paradise.
 
@@ -217,7 +217,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** It [the land] being protected on every side by Bhīṣma according to dharma, O king, became lovely, marked with hundreds of shrines and sacrificial posts.
 
-**Word-by-word:** *bhīṣmeṇa dharmataḥ rājan sarvataḥ parirakṣite* (protected on every side in accordance with dharma by Bhīṣma, O king) · *babhūva ramaṇīyaḥ ca caitya-yūpa-śata-aṅkitaḥ* (the land grew fair, marked with hundreds of shrines and sacrificial posts)
+**Word-by-word:** भीष्मेण (instr. sg. m. — by Bhīṣma) · धर्मतः (abl. sg. m. — according to dharma) · राजन् (voc. sg. m. — O king) · सर्वतः (indecl. — on every side) · परिरक्षिते (loc. sg. n. — protected) · बभूव (perf. 3 sg. of √bhū — became) · रमणीयः (nom. sg. m. — lovely) · च (indecl. — and) · चैत्ययूपशताङ्कितः (nom. sg. m. — marked with hundreds of shrines and sacrificial posts: चैत्य shrine + यूप post + शत hundred + अङ्कित marked)
 
 **Imagery, sound & craft:** Bhīṣma enters the utopia as its engineer: *sarvataḥ parirakṣite* — protected on every side — the land's fairness credited to his guardianship.
 
@@ -233,7 +233,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** That country, having absorbed neighboring realms, expanded further; the wheel of dharma, set in motion by Bhīṣma in the realm, rolled on.
 
-**Word-by-word:** *saḥ deśaḥ para-rāṣṭrāṇi vimṛjya abhipravardhitaḥ* (that country expanded by absorbing neighboring realms) · *bhīṣmeṇa vihitaṃ rāṣṭre dharma-cakram avartata* (the wheel of dharma set in motion by Bhīṣma rolled on throughout the kingdom)
+**Word-by-word:** सः (nom. sg. m. — that) · देशः (nom. sg. m. — country) · परराष्ट्राणि (acc. pl. n. — neighbouring realms; printed पराष्ट्राणि) · विमृज्य (gerund of vi-√mṛj — having absorbed) · अभिप्रवर्धितः (nom. sg. m. — greatly increased) · भीष्मेण (instr. sg. m. — by Bhīṣma) · विहितम् (nom. sg. n. — set in motion) · राष्ट्रे (loc. sg. n. — in the kingdom) · धर्मचक्रम् (nom. sg. n. — wheel of dharma) · अवर्तत (imperf. 3 sg. of √vṛt — rolled)
 
 **Imagery, sound & craft:** *dharma-cakra* — the wheel of dharma, rolled by Bhīṣma's hand: governance imagined as a rolling, gathering momentum.
 
@@ -249,7 +249,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** The sacred rites of the great-souled princes being performed, all the townsfolk and countrymen became supremely eager.
 
-**Word-by-word:** *kriyamāṇeṣu kṛtyeṣu kumārāṇāṃ mahātmānām* (whenever the sacred rites of the great-souled princes were performed) · *paura-jānapadāḥ sarve babhūvuḥ parama-utsukāḥ* (all citizens of town and countryside alike were filled with supreme eagerness)
+**Word-by-word:** क्रियमाणेषु (loc. pl. n. pass. pres. ptc. of √kṛ — being performed) · कृत्येषु (loc. pl. n. — rites) · कुमाराणाम् (gen. pl. m. — of the princes) · महात्मनाम् (gen. pl. m. — great-souled) · पौरजानपदाः (nom. pl. m. — townsfolk and countryfolk: पौर town + जानपद country) · सर्वे (nom. pl. m. — all) · बभूवुः (perf. 3 pl. of √bhū — became) · परमोत्सुकाः (nom. pl. m. — supremely eager)
 
 **Imagery, sound & craft:** *paramotsukāḥ* — supremely eager: the people's feeling at the princes' rites is the realm's loyalty made visible.
 
@@ -265,7 +265,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** In the homes of the Kuru chiefs and of the townsfolk, O ruler of men, the words "Let [it] be given! Let [it] be partaken!" were heard on every side.
 
-**Word-by-word:** *gṛheṣu kuru-mukhyānāṃ paurāṇāṃ ca nara-adhipa* (in the homes of the Kuru chiefs and of the citizens alike, O ruler of men) · *dīyatāṃ bhujyatāṃ ca iti vācaḥ aśrūyanta sarvaśaḥ* (the words "Give!" and "Partake!" were heard on every side)
+**Word-by-word:** गृहेषु (loc. pl. n. — in the homes) · कुरुमुख्यानाम् (gen. pl. m. — of the Kuru chiefs) · पौराणाम् (gen. pl. m. — of the citizens) · च (indecl. — and) · नराधिप (voc. sg. m. — O ruler of men) · दीयताम् (imper. pass. 3 sg. of √dā — let it be given) · भुज्यताम् (imper. pass. 3 sg. of √bhuj — let it be enjoyed) · च (indecl. — and) · इति (indecl. — thus) · वाचः (nom. pl. f. — words) · अश्रूयन्त (imperf. 3 pl. pass. of √śru — were heard) · सर्वशः (indecl. — on every side)
 
 **Imagery, sound & craft:** The utopia's soundscape in two imperatives: *dīyatām, bhujyatām* — give, partake — charity audible from every doorway.
 
@@ -283,7 +283,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** Dhṛtarāṣṭra and Pāṇḍu and the great-minded Vidura were, from birth onward, cherished by Bhīṣma like sons.
 
-**Word-by-word:** *dhṛtarāṣṭraḥ ca pāṇḍuḥ ca viduraḥ ca mahā-matiḥ* (Dhṛtarāṣṭra, Pāṇḍu, and the great-minded Vidura) · *janma-prabhṛti bhīṣmeṇa putra-vat paripālitāḥ* (were cherished from birth by Bhīṣma as though they were his own sons)
+**Word-by-word:** धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · च (indecl. — and) · पाण्डुः (nom. sg. m. — Pāṇḍu) · च (indecl. — and) · विदुरः (nom. sg. m. — Vidura) · च (indecl. — and) · महामतिः (nom. sg. m. — great-minded) · जन्मप्रभृति (indecl. — from birth) · भीष्मेण (instr. sg. m. — by Bhīṣma) · पुत्रवत् (indecl. — like sons) · परिपालिताः (nom. pl. m. — cherished)
 
 **Imagery, sound & craft:** *putra-vat* — "like sons": the celibate regent fathers in the simile, his renunciation flowering as nurture.
 
@@ -299,7 +299,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** They, consecrated with the rites, joined with vows and study, skilled in labour and exercise, attained youth.
 
-**Word-by-word:** *saṃskāraiḥ saṃskṛtāḥ te tu vrata-adhyayana-saṃyutāḥ* (consecrated with all the sacred rites, devoted to vows and Vedic study) · *śrama-vyāyāma-kuśalāḥ samapadyanta yauvanam* (skilled in scholarly discipline and martial exercise, they attained youth)
+**Word-by-word:** संस्कारैः (instr. pl. m. — with rites) · संस्कृताः (nom. pl. m. — consecrated) · ते (nom. pl. m. — they) · तु (indecl. — and) · व्रताध्ययनसंयुताः (nom. pl. m. — devoted to vows and study; printed ब्रत) · श्रमव्यायामकुशलाः (nom. pl. m. — skilled in exertion and exercise: श्रम toil + व्यायाम exercise + कुशल skilled) · समपद्यन्त (imperf. 3 pl. of sam-√pad — attained) · यौवनम् (acc. sg. n. — youth)
 
 **Imagery, sound & craft:** The threefold formation — rites, vows/study, exercise — youth arriving as a curriculum completed.
 
@@ -315,7 +315,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** And in archery-science and in the Veda, in mace-combat, in sword-and-shield, and likewise in elephant-training, in the treatises of polity — masters.
 
-**Word-by-word:** *dhanur-vede ca vede ca gadā-yuddhe asi-carmaṇi* (masters in the science of archery and in the Veda, in mace-combat and sword-and-shield) · *tathā eva gaja-śikṣāyāṃ nīti-śāstreṣu pāragāḥ* (as well as in elephant-lore and the treatises of polity)
+**Word-by-word:** धनुर्वेदे (loc. sg. m. — in archery: धनुस् bow + वेद science) · च (indecl. — and) · वेदे (loc. sg. m. — in the Veda) · च (indecl. — and) · गदायुद्धे (loc. sg. n. — in mace combat) · असिचर्मणि (loc. sg. n. — in sword and shield: असि sword + चर्मन् shield) · तथैव (indecl. — likewise) · गजशिक्षायाम् (loc. sg. f. — in elephant training) · नीतिशास्त्रेषु (loc. pl. n. — in treatises of polity) · पारगाः (nom. pl. m. — masters, gone to the far shore)
 
 **Imagery, sound & craft:** The syllabus as arms-rack: bow, book, mace, sword, elephant, polity — the complete prince itemized like equipment.
 
@@ -331,7 +331,7 @@ Vaiśampāyana said: when these three great-souled princes — Dhṛtarāṣṭr
 
 **What happens:** Instructed in the Itihāsas, Purāṇas, and manifold disciplines, knowers of the true essence of Veda and Vedāṅga, resolute everywhere.
 
-**Word-by-word:** *itihāsa-purāṇeṣu nānā-śikṣāsu bodhitāḥ* (instructed in the Itihāsas, Purāṇas, and manifold disciplines) · *veda-vedāṅga-tattva-jñāḥ sarvatra kṛta-niścayāḥ* (they knew the true essence of the Vedas and Vedāṅgas and were resolute in every branch of learning)
+**Word-by-word:** इतिहासपुराणेषु (loc. pl. n. — in epics and purāṇas) · नानाशिक्षासु (loc. pl. f. — in various disciplines) · बोधिताः (nom. pl. m. — instructed) · वेदवेदाङ्गतत्त्वज्ञाः (nom. pl. m. — knowers of the truth of Vedas and Vedāṅgas) · सर्वत्र (indecl. — everywhere) · कृतनिश्चयाः (nom. pl. m. — resolute)
 
 **Imagery, sound & craft:** *sarvatra kṛta-niścayāḥ* — "settled everywhere": the education closes on certainty, resoluteness as the diploma's seal.
 

@@ -20,7 +20,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** Vikṣara, foremost of Danāyus' four Asura sons, became King Vasumitra.
 
-**Word-by-word:** *danāyusas tu putrāṇāṃ caturṇāṃ* (of Danāyus' four sons) · *pravaraḥ asuraḥ* (the foremost Asura) · *vikṣaro nāma tejasvī* (radiant, named Vikṣara) · *vasumitro nṛpaḥ smṛtaḥ* (remembered as King Vasumitra).
+**Word-by-word:** दनायुषः (gen. sg. m. — of Danāyus) · तु (indecl. — but) · पुत्राणाम् (gen. pl. m. — of sons) · चतुर्णाम् (gen. pl. m. — of four) · प्रवरः (nom. sg. m. — best) · असुरः (nom. sg. m. — Asura) · विक्षरः (nom. sg. m. — Vikṣara) · नाम (indecl. — named) · तेजस्वी (nom. sg. m. — radiant) · वसुमित्रः (nom. sg. m. — Vasumitra) · नृपः (nom. sg. m. — king) · स्मृतः (nom. sg. m. — called)
 
 **Imagery, sound & craft:** "Vikṣara" is a dispersion-name ("scattered") on a king remembered as one.
 
@@ -34,7 +34,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The second of Danāyus' sons became the Pāṇḍya sovereign (unnamed).
 
-**Word-by-word:** *dvitīyo vikṣarād yas tu* (second after Vikṣara, who) · *narādhipa mahāsuraḥ* (O lord of men, the great Asura) · *pāṇḍya-rāṣṭrādhipa iti vikyātaḥ* (renowned as lord of the Pāṇḍya realm) · *saḥ abhavat nṛpaḥ* (became the king).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell's *विक्षराद्यस्तु* welds विक्षराद् + यस्तु into one word — print kept verbatim.
 
@@ -48,7 +48,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The mighty Vīra became Pauṇḍramātsyaka.
 
-**Word-by-word:** *balī vīra iti khyātaḥ* (renowned as the mighty Vīra) · *yas tv āsīd asura-uttamaḥ* (who was the foremost of Asuras) · *pauṇḍramātsyaka ity evaṃ* (thus as Pauṇḍramātsyaka) · *babhūva saḥ narādhipaḥ* (became that lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Pauṇḍra-Matsyaka" — a kingdom named like a fish-tank (matsya) frontier.
 
@@ -62,7 +62,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** Vṛtra, the drought-dragon of myth, became the royal sage Maṇimat.
 
-**Word-by-word:** *vṛtra ity abhivikhyātaḥ* (widely famed as Vṛtra) · *yas tu rājan mahāsuraḥ* (who, O king, was the great Asura) · *maṇimān nāma rājarṣiḥ* (the royal sage named Maṇimat) · *saḥ babhūva narādhipaḥ* (became a lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The ṛtu-drought's name lands on a jewel-bright sage-king ("Maṇi-mat", gem-possessing): the epic's driest joke in one pairing.
 
@@ -76,7 +76,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** Maṇimat's younger brother Krodhahantṛ ("wrath-slayer") became King Daṇḍa ("the Rod").
 
-**Word-by-word:** *krodhahante ti yas tasya* (named Krodhahantṛ, who his) · *babhūva avarajaḥ asuraḥ* (was the younger-born Asura) · *daṇḍa ity abhivikhyātaḥ* (widely famed as Daṇḍa) · *saḥ āsīt nṛpatiḥ kṣitau* (was a ruler on earth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Wrath-slayer → the Rod: the enforcer-king's name is his job description.
 
@@ -90,7 +90,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** Another brother, Krodhavardhana ("wrath-feeder"), became Daṇḍadhāra ("rod-bearer").
 
-**Word-by-word:** *krodhavardhana ity evaṃ* (thus as Krodhavardhana) · *yas tv anyaḥ parikīrtitaḥ* (who was proclaimed another) · *daṇḍadhāra iti khyātaḥ* (renowned as Daṇḍadhāra) · *saḥ abhavat manuṣarṣabhaḥ* (became the bull among men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two rod-kings from two wrath-brothers — the roll's grim diptych.
 
@@ -106,7 +106,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** Eight Kāleya sons were born, tiger-equal in prowess.
 
-**Word-by-word:** *kāleyānāṃ tu ye putrās* (the sons of the Kāleyas) · *teṣām aṣṭau narādhipāḥ* (of them, eight lords of men) · *jajñire rāja-śārdūla* (were born, O tiger-king) · *śārdūla-sama-vikramāḥ* (equal to tigers in might).
+**Word-by-word:** कालेयानाम् (gen. pl. m. — of the Kāleyas) · तु (indecl. — but) · ये (nom. pl. m. — who) · पुत्राः (nom. pl. m. — sons) · तेषाम् (gen. pl. m. — of them) · अष्टौ (nom. pl. m. — eight) · नराधिपाः (nom. pl. m. — lords of men) · जज्ञिरे (perf. 3 pl. of √jan — were born; printed जज्जिरे) · राजशार्दूल (voc. sg. m. — tiger among kings: राज + शार्दूल) · शार्दूलसमविक्रमाः (nom. pl. m. — with valor equal to tigers: शार्दूल + सम + विक्रम)
 
 **Imagery, sound & craft:** The cell's *जज्जिरे* is old print for जज्ञिरे ("were born") — kept verbatim.
 
@@ -120,7 +120,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The foremost of the eight Kāleyas became Jayatsena in Magadha.
 
-**Word-by-word:** *magadheṣu jayatsenas teṣām āsīt saḥ pārthivaḥ* (in Magadha, Jayatsena was their king) · *aṣṭānāṃ pravaras teṣāṃ* (the foremost among the eight) · *kāleyānāṃ mahāsuraḥ* (great Asura of the Kāleyas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Magadha draws its third demon-king (after Jarāsandha and Bṛhadratha).
 
@@ -134,7 +134,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The second Kāleya, Indra-equal, became Aparājita ("Unconquered").
 
-**Word-by-word:** *ddhitīyas tu tatas teṣāṃ* (the second of them thereafter — cell prints द्धि) · *śrīmān hari-haya-upamaḥ* (illustrious, like Indra of the bay steeds) · *aparājita ity evaṃ* (thus as Aparājita) · *saḥ babhūva narādhipaḥ* (became a lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Indra of the tawny horses — a demon measured against the god he fights.
 
@@ -148,7 +148,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The third, the great illusionist, became the Niṣāda lord.
 
-**Word-by-word:** *tṛtīyas tu mahātejāḥ* (the third, of great radiance) · *mahā-māyo mahāsuraḥ* (the great-illusion great Asura) · *niṣāda-adhipatir jajñe* (was born lord of the Niṣādas — cell truncates to *र्ज्ञे*) · *bhuvi bhīma-parākramaḥ* (on earth, of terrible prowess).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Mahāmāya — the illusionist-demon — sent to the forest frontier people.
 
@@ -162,7 +162,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The fourth became the royal sage Śreṇimat ("guild-master").
 
-**Word-by-word:** *teṣām anyatamo yas tu* (one of them who) · *caturthaḥ parikīrtitaḥ* (was proclaimed the fourth) · *śreṇimān iti vikyātaḥ* (renowned as Śreṇimat) · *kṣitau rājarṣi-sattamaḥ* (best of royal sages on earth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Chief of the guild" — a demon brother becomes the corporations' patron-sage.
 
@@ -176,7 +176,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The fifth Kāleya became Mahaujas ("great-vigored"), scorcher of foes.
 
-**Word-by-word:** *pañcamas tv abhavat teṣāṃ* (the fifth among them became) · *pravaro yo mahāsuraḥ* (the foremost great Asura) · *mahaujā iti vikyāto* (renowned as Mahaujas) · *babhūva iha parantapaḥ* (was here, scorcher of foes).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The store cell is the recovered reading; the OCR slice pass had welded this verse's marker to 1.68.12's text (same pp. 1152 phenomena).
 
@@ -190,7 +190,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The wise sixth became the royal sage Abhīru ("Fearless").
 
-**Word-by-word:** *ṣaṣṭhas tu matimān yo vai* (the wise sixth who) · *teṣām āsīn mahāsuraḥ* (was among them, great Asura) · *abhīrus iti vikyātaḥ* (renowned as Abhīru) · *kṣitau rājarṣi-sattamaḥ* (best of royal sages on earth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Fearless" — the octet's wisdom-brother.
 
@@ -204,7 +204,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The seventh arose as Samudrasena, knower of dharma and artha's truth.
 
-**Word-by-word:** *samudrasenas tu nṛpas teṣām eva abhavat gaṇāt* (King Samudrasena arose from their very host) · *viśrutaḥ sāgara-antāyāṃ kṣitau* (famed on the ocean-bounded earth) · *dharma-artha-tattva-vit* (knower of the truth of dharma and artha).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Ocean-armied" — the one brother named for the sea that bounds his fame.
 
@@ -218,7 +218,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The eighth became Bṛhat, the righteous, devoted to all beings' welfare.
 
-**Word-by-word:** *bṛhan nāma aṣṭamas teṣāṃ* (the eighth of them named Bṛhat) · *kāleyānāṃ narādhipa* (of the Kāleyas, O lord of men) · *babhūva rājā dharmātmā* (became a righteous king) · *sarva-bhūta-hite rataḥ* (devoted to all beings' welfare).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The octet ends in near-sainthood: last of eight, wedded to universal welfare.
 
@@ -234,7 +234,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** Kukṣi became Pārvatīya, golden-mountain-like — the name already used at 1.68.30.
 
-**Word-by-word:** *kukṣis tu rājan vikyātaḥ* (celebrated, O king, Kukṣi) · *dānavānāṃ mahābalaḥ* (mighty among the Dānavas) · *pārvatīya iti khyātaḥ* (renowned as Pārvatīya) · *kāñcanācala-sannibhaḥ* (like a mountain of gold).
+**Word-by-word:** कुक्षिः (nom. sg. m. — Kukṣi) · तु (indecl. — but) · राजन् (voc. sg. m. — O king) · विख्यातः (nom. sg. m. — famed) · दानवानाम् (gen. pl. m. — of the Dānavas) · महाबलः (nom. sg. m. — of great strength) · पार्वतीयः (nom. sg. m. — Pārvatīya) · इति (indecl. — thus) · ख्यातः (nom. sg. m. — famed) · काञ्चनाचलसन्निभः (nom. sg. m. — resembling the golden mountain: काञ्चन + अचल + सन्निभ)
 
 **Imagery, sound & craft:** The golden-mountain simile returns verbatim for a second king (cf. 1.68.30): the roll reuses its best image.
 
@@ -248,7 +248,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** King Krathana became Sūryākṣa ("sun-eyed").
 
-**Word-by-word:** *krathanaś ca mahāvīryaḥ* (greatly valiant Krathana) · *śrīmān rājā mahāsuraḥ* (the illustrious king, great Asura) · *sūryākṣa iti vikyātaḥ* (renowned as Sūryākṣa) · *kṣitau jajñe mahīpatiḥ* (was born on earth as a lord of land).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Krathana echoes Krātha (1.68.40) — the roll's name-echoes close a small circuit.
 
@@ -262,7 +262,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The Asura Sūrya became Darada the Bāhlīka, best of earthly kings.
 
-**Word-by-word:** *asurāṇāṃ tu yaḥ sa-kūryaḥ* (who among the Asuras, accompanied by fury — cell reads *सकूर्यः*, store-recovered) · *śrīmāṃś caiva mahāsuraḥ* (and the illustrious great Asura) · *darado nāma bāhlīko* (Darada by name, a Bāhlīka) · *varaḥ sarva-mahīkṣitām* (best of all earthly kings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The Sun himself takes a Bāhlīka throne — the roll's boldest borrowing.
 
@@ -276,7 +276,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** Vaiśampāyana announces the Krodhavaśa host whose sons are born as mortal kings.
 
-**Word-by-word:** *gaṇaḥ krodhavaśo nāma yas te rājan prakīrtitaḥ* (the host named Krodhavaśa declared to you, O king) · *tatas sañjajire vīrāḥ* (from it were born heroes) · *kṣitita iha narādhipāḥ* (here on earth, lords of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "That host declared to you" — the roll now turns to narrate its own source-list.
 
@@ -290,7 +290,7 @@ The roll turns from single descents to brotherhoods. Danāyus' four sons lead: V
 
 **What happens:** The Krodhavaśa sons are named: Madraka, Karṇaveṣṭa, Siddhārtha, Kīṭaka, Suvīra, Subāhu, Bāhlika.
 
-**Word-by-word:** *madrakaḥ karṇaveṣṭaś ca* (Madraka and Karṇaveṣṭa — "ear-ringed") · *siddārthaḥ kīṭakas tathā* (Siddhārtha — cell prints *सिद्द्ार्थः*) *and Kīṭaka ("worm")* · *suvīraś ca subāhuś ca* (Suvīra and Subāhu) · *mahāvīro 'tha bāhlikaḥ* (and the greatly heroic Bāhlika).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Names from ear-rings to worms — the maternal family gets its own bestiary.
 

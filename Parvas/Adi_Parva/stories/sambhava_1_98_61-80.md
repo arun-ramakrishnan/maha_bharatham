@@ -20,7 +20,7 @@
 
 **What happens:** "Having been one, become become twofold" — thus the saying circulates; from your limbs sprung forth is this [boy], from a person a further person.
 
-**Word-by-word:** *eko bhūtvā dvidhā bhūta iti vādaḥ pravartate* ("having been one, he has become twofold" — so runs the ancient saying) · *tvad-aṅgebhyaḥ prasūto ’yaṃ puruṣāt puruṣaḥ paraḥ* (from thy own limbs has this boy sprung, a second person born from a person).
+**Word-by-word:** एकः (nom. sg. m. — one) · भूत्वा (gerund of √bhū — having become) · द्विधा (indecl. — twofold) · भूतः (nom. sg. m. — become) · इति (indecl. — thus) · वादः (nom. sg. m. — saying) · प्रवर्तते (pres. 3 sg. — proceeds) · त्वदङ्गेभ्यः (abl. pl. n. — from your limbs: त्वत् + अङ्ग) · प्रसूतः (nom. sg. m. — born) · अयम् (nom. sg. m. — this) · पुरुषात् (abl. sg. m. — from the person) · पुरुषः (nom. sg. m. — person) · परः (nom. sg. m. — higher)
 
 **Imagery, sound & craft:** *Eko bhūtvā dvidhā bhūtaḥ*, one having-been becoming twofold: procreation as arithmetic of identity, the son as the father's duplicated self.
 
@@ -34,7 +34,7 @@
 
 **What happens:** As in a stainless pool, a second self — see your son; as in a stainless [pool] the moon, look: yourself in yourself.
 
-**Word-by-word:** *sarasīva amale ātmānaṃ dvitīyaṃ paśya te sutam* (as in a crystal-clear lake, behold in thy son a second self) · *sarasīva amale somaṃ prekṣa ātmānaṃ tvam ātmani* (as one sees the moon in a stainless pool, behold thy own self in thyself).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The reflection-pair — lake-self, pool-moon — makes the son a mirror-medium: to see him is to see oneself doubled.
 
@@ -48,7 +48,7 @@
 
 **What happens:** And as the Āhavanīya fire is led forth from the Gārhapatya, so from you led forth is this [child]; you, one being, made twofold.
 
-**Word-by-word:** *yathā ca āhavanīyo ’gniḥ gārhapatyāt praṇīyate* (even as the Āhavanīya fire is led forth from the domestic Gārhapatya hearth) · *evaṃ tvattaḥ praṇīto ’yaṃ tvam ekaḥ sanddhidhā kṛtaḥ* (so has this child been brought forth from thee; thou thyself, being one, made twofold, as printed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The ritual transference simile: son from father as offering-fire from hearth-fire — generation as liturgical derivation.
 
@@ -62,7 +62,7 @@
 
 **What happens:** By a deer drawn-far indeed, coursing in the hunt — I was come-upon, O king, a maiden in my father's hermitage.
 
-**Word-by-word:** *mṛga-apakṛṣṭena hi vai mṛgayāṃ paridhāvatā* (drawn far afield by a deer while coursing in the chase) · *aham āsāditā rājan kumārī pituḥ āśrame* (thou didst come upon me, O king, a maiden in my father's hermitage).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The passive *āsāditā*, "was come upon," makes her the found object of the hunt: the king's chase found more than game.
 
@@ -78,7 +78,7 @@
 
 **What happens:** Urvaśī, Pūrvacitti, and Sahajanyā, and Menakā; and Viśvācī and Ghṛtācī — six indeed, best of the Apsarases.
 
-**Word-by-word:** *urvaśī pūrvacittiḥ ca sahajanyā ca menakā* (Urvaśī, Pūrvacitti, Sahajanyā, and Menakā) · *viśvācī ca ghṛtācī ca ṣaḍ eva apsarasāṃ varāḥ* (Viśvācī and Ghṛtācī — these six are the foremost among the Apsarases).
+**Word-by-word:** उर्वशी (nom. sg. f. — Urvaśī) · पूर्वचित्तिः (nom. sg. f. — Pūrvacitti; printed पूर्वचित्ति्च) · सहजन्या (nom. sg. f. — Sahajanyā) · च (indecl. — and) · मेनका (nom. sg. f. — Menakā) · विश्वाची (nom. sg. f. — Viśvācī) · च (indecl. — and) · घृताची (nom. sg. f. — Ghṛtācī) · च (indecl. — and) · षट् (nom. pl. f. — six) · एव (indecl. — indeed) · अप्सरसाम् (gen. pl. f. — of Apsarases) · वराः (nom. pl. f. — best)
 
 **Imagery, sound & craft:** The named six form a court-roll: heaven's foremost stationed as witnesses to her mother's rank.
 
@@ -92,7 +92,7 @@
 
 **What happens:** Of them indeed Menakā by name, Brahmā-born, best Apsaras — heaven having attained to earth, from Viśvāmitra bore [me].
 
-**Word-by-word:** *tāsāṃ vai menakā nāma brahma-yonir varāpsarāḥ* (among them, Menakā by name, Brahmā-sprung, foremost Apsaras) · *divaḥ samprāpya jagatīṃ viśvāmitrād ajījanat* (having descended from heaven to earth, conceived me from Viśvāmitra).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Brahma-yoni*, Brahmā-born: her mother's origin is creatorship itself, stated before the liaison.
 
@@ -106,7 +106,7 @@
 
 **What happens:** Glorious seer, Dharma-devoted, like another Vaiśvānara fire — Brahmā-born, Kuśa by name, Viśvāmitra's grandfather.
 
-**Word-by-word:** *śrīmān ṛṣir dharma-paro vaiśvānara iva aparaḥ* (a glorious sage devoted to Dharma, like a second Vaiśvānara fire) · *brahma-yoniḥ kuśo nāma viśvāmitra-pitāmahaḥ* (sprung from Brahmā, named Kuśa, grandfather of Viśvāmitra, as printed with stray १).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The fire-simile (*vaiśvānara iva aparaḥ*) ennobles the grandfather: ancestry passes through flame imagery.
 
@@ -120,7 +120,7 @@
 
 **What happens:** Kuśa's son, mighty and righteous, Kuśanābha; Gādhi his son, O king — Viśvāmitra, however, Gādhi-born.
 
-**Word-by-word:** *kuśasya putro balavān kuśanābhaś ca dhārmikaḥ* (Kuśa's son was the mighty and righteous Kuśanābha) · *gādhis tasya suto rājan viśvāmitras tu gādhijaḥ* (Gādhi was his son, O king; Viśvāmitra was born of Gādhi).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The tight patronymic chain — Kuśa, Kuśanābha, Gādhi, Viśvāmitra — is recited like a deed of title.
 
@@ -136,7 +136,7 @@
 
 **What happens:** Of such a kind my father; Menakā, excellent mother — me on Himālaya's back bore the Apsaras Menakā.
 
-**Word-by-word:** *evaṃ-vidho mama pitā menakā janani varā* (such was my father; Menakā my illustrious mother) · *sā māṃ himavataḥ pṛṣṭhe suṣuve menakā apsaraḥ* (that Apsaras Menakā bore me upon the ridge of the Himālaya).
+**Word-by-word:** एवंविधः (nom. sg. m. — such) · मम (gen. sg. — my) · पिता (nom. sg. m. — father) · मेनका (nom. sg. f. — Menakā) · जननी (nom. sg. f. — mother) · वरा (nom. sg. f. — excellent) · सा (nom. sg. f. — she) · माम् (acc. sg. — me) · हिमवतः (gen. sg. m. — of Himavat) · पृष्ठे (loc. sg. n. — on the slope) · सुषुवे (perf. 3 sg. of √sū — gave birth) · मेनकाप्सराः (nom. sg. f. — the Apsaras Menakā: मेनका + अप्सरस्)
 
 **Imagery, sound & craft:** *Himavataḥ pṛṣṭhe*, on Himālaya's back: the birthplace is a mountain's ridge — exposure and elevation in one phrase.
 
@@ -150,7 +150,7 @@
 
 **What happens:** And having cast me aside, she went, as another's child, the untrue [one]; the birds, meritorious, gathered together righteously then —
 
-**Word-by-word:** *parityajya ca māṃ yātā para-ātmajam iti asatī* (casting me aside as though another's child, the heartless woman departed) · *pakṣiṇaḥ puṇyavantas te sahitā dharmatas tadā* (then those meritorious birds, gathering together in righteousness).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Asatī*, "the untrue one": the mother's epithet is moral, set against the birds' *puṇyavantaḥ*, meritorious — abandonment answered by righteousness.
 
@@ -164,7 +164,7 @@
 
 **What happens:** By their wings sheltered — therefore am I Śakuntalā; then by the great-souled seer I was seen, by Kāśyapa.
 
-**Word-by-word:** *pakṣais tair abhiguptā ca tasmād asmi śakuntalā* (sheltered beneath their wings, and for that reason am I called Śakuntalā) · *tato ’ham ṛṣiṇā dṛṣṭā kāśyapena mahātmanā* (then was I beheld by the great-souled sage Kāśyapa).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The etymology is restated (cf. 1.93.26): *śakunta* in her name preserved through retelling — identity by repeated derivation.
 
@@ -178,7 +178,7 @@
 
 **What happens:** For water of the Agnihotra gone, having seen, the birds — deposit-become as it were, to the compassionate seer entrusted me.
 
-**Word-by-word:** *jala-artham agnihotrasya gataṃ dṛṣṭvā tu pakṣiṇaḥ* (seeing him approach to fetch water for his Agnihotra sacrifice, the birds) · *nyāsa-bhūtām iva muneḥ pradaduḥ mā dayāvataḥ* (entrusted me, like a sacred deposit, to the compassionate sage).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Nyāsa-bhūtām iva*, like a deposit become: the trust-metaphor of 1.93.22 returns in her own mouth.
 
@@ -192,7 +192,7 @@
 
 **What happens:** Kaṇva, however, me beholding, delighted — "smiling" thus [she]; me like kindling having taken, he came to his own hermitage.
 
-**Word-by-word:** *kaṇvas tv ālokya māṃ prīto hasantī iti havirbhujaḥ* (beholding me smiling, Kaṇva was filled with delight, as printed) · *sa mā araṇim iva ādāya svam āśramam upāgamat* (taking me up like the kindling-wood of the sacrificial fire, he returned to his own hermitage).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Araṇi iva*, like the fire-stick: the infant is taken up as ritual kindling — potential flame carried home.
 
@@ -206,7 +206,7 @@
 
 **What happens:** She indeed honoured, O king, from compassion by the great seer; by him alone as own daughter I [was raised], excellent-complexioned, O king.
 
-**Word-by-word:** *sā vai saṃbhāvitā rājan anukrośāt maharṣiṇā* (thus was I honoured and cherished out of compassion by that great seer, O king) · *tena eva svasutā eva ahaṃ rājan vai vara-varṇinī* (by him was I raised as his own daughter, fair of form, O monarch).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anukrośa*, compassion, is the stated solvent: honour flows from pity, the foster-law's engine.
 
@@ -222,7 +222,7 @@
 
 **What happens:** Viśvāmitra's daughter, and I, raised by the sage, O king — me in youth abiding you beheld, O king.
 
-**Word-by-word:** *viśvāmitra-sutā ca ahaṃ vardhitā muninā nṛpa* (born Viśvāmitra's daughter and nurtured by that sage, O king) · *yauvane vartamānāṃ ca dṛṣṭavān asi māṃ nṛpa* (it was me, in the full bloom of youth, whom thou didst behold, O ruler of men).
+**Word-by-word:** विश्वामित्रसुता (nom. sg. f. — daughter of Viśvāmitra: विश्वामित्र + सुता) · च (indecl. — and) · अहम् (nom. sg. — I) · वर्धिता (nom. sg. f. — reared) · मुनिना (instr. sg. m. — by the sage) · नृप (voc. sg. m. — O king) · यौवने (loc. sg. n. — in youth) · वर्तमानाम् (acc. sg. f. pres. mid. ptc. of √vṛt — being) · च (indecl. — and) · दृष्टवान् (nom. sg. m. — having seen) · असि (pres. 2 sg. — you are) · माम् (acc. sg. — me) · नृप (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** The double parentage is held in one hemistich: born of Viśvāmitra, raised by the sage (Kaṇva) — both fathers in a breath.
 
@@ -236,7 +236,7 @@
 
 **What happens:** In the hermitage, in a leaf-hut, a maiden in solitude then — by the Ordainer impelled, in emptiness, father-less — me you found.
 
-**Word-by-word:** *āśrame parṇa-śālāyāṃ kumārīṃ vijane tadā* (in that lonely leaf-hut of the hermitage, a maiden in solitude then) · *dhātrā pracoditāṃ śūnye pitrā virahitāṃ mithaḥ* (impelled by Destiny, left alone in private without her father, as printed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dhātrā pracoditām*, impelled by the Ordainer: the meeting's solitude is fated, not contrived — destiny as co-defendant.
 
@@ -250,7 +250,7 @@
 
 **What happens:** With speeches sweet-and-true me, for offspring's sake, you urged; you made a sojourn in the hermitage resolved on dharma, kāma, and artha.
 
-**Word-by-word:** *vāgbhis tvaṃ sūnṛtābhir mām apatyārtham acūcudaḥ* (with sweet and truthful words didst thou urge me for the sake of offspring) · *akārṣīḥ tvam āśrame vāsaṃ dharma-kāma-artha-niścitam* (making thy sojourn in the hermitage fixed upon righteousness, love, and purpose).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sūnṛtābhiḥ vāgbhiḥ*, sweet-true speeches: his wooing vocabulary is quoted back as evidence.
 
@@ -264,7 +264,7 @@
 
 **What happens:** By the gāndharva marriage, by ordinance, my hand you took; she, I — lineage and character and truth-speaking of myself —
 
-**Word-by-word:** *gāndharveṇa vivāhena vidhinā pāṇim agrahīḥ* (by the gāndharva rite of marriage didst thou duly take my hand) · *sā ahaṃ kulaṃ ca śīlaṃ ca satyavāditvam ātmanaḥ* (such as I am — lineage, and virtue, and my own truthfulness —).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The hand-taking (1.94.35) is cited as legal act: *vidhinā*, by ordinance, the adverb does the work.
 
@@ -278,7 +278,7 @@
 
 **What happens:** And own-duty having put foremost, to you today gone for refuge; therefore you ought not, having pledged "so be it," [make] false the word.
 
-**Word-by-word:** *sva-dharmaṃ ca puraskṛtya tvām adya śaraṇaṃ gatā* (holding foremost my own sacred duty, I have come to thee today for refuge) · *tasmān na arhasi saṃśrutya tathā iti vitathaṃ vacaḥ* (therefore, having pledged "so be it," thou oughtest not make thy word false).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śaraṇaṃ gatā*, gone for refuge: the petition's legal posture — suppliant under protection-seeking.
 
@@ -292,7 +292,7 @@
 
 **What happens:** Own-duty behind having put, to abandon [her] standing-upon — you-having-as-lord, world-lord you ought not [forsake] the faultless [me].
 
-**Word-by-word:** *sva-dharmaṃ pṛṣṭhataḥ kṛtvā parityaktum upasthitām* (casting thy own duty behind thy back, [to] abandon her who stands before thee) · *tvannāthāṃ lokanāthas tvaṃ na arhasi tvam anāgasam* (thou who art the lord of the world oughtest not forsake the blameless woman whose sole lord art thou).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Lokanātha... tvannāthā*: world-lord addressed to forsake-not the lord-having-only-you — sovereignty measured by protection.
 

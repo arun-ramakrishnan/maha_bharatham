@@ -20,7 +20,7 @@
 
 **What happens:** "Chosen as husband [are] you, O hero, by this my beloved daughter. In self-taking [is] great fault, from caste-mixture with a brāhmaṇa woman; accept this [one], by me given, as chief-queen, O Nahuṣa's son!"
 
-**Word-by-word:** *vṛto 'nayā patir vīra sutayā tvaṃ meṣṭayā* (chosen as husband by this beloved daughter of mine [are] you, O hero) · *svayaṃ grahe mahān doṣo brāhmaṇyā varṇa-saṅkarāt* (in self-taking a great fault, from caste-blending with a brāhmaṇa woman) · *gṛhāṇemāṃ mayā dattāṃ mahiṣīṃ nahuṣātmaja* (accept her, by me given, as chief-queen, O Nahuṣa's son).
+**Word-by-word:** वृतः (nom. sg. m. — chosen) · अनया (instr. sg. f. — by her) · पतिः (nom. sg. m. — husband) · वीर (voc. sg. m. — O hero) · सुतया (instr. sg. f. — by the daughter) · त्वम् (nom. sg. — you) · इष्टया (instr. sg. f. — by the beloved; printed मेष्टया = मे इष्टया) · स्वयम् (indecl. — oneself) · ग्रहे (loc. sg. m. — in choosing) · महान् (nom. sg. m. — great) · दोषः (nom. sg. m. — fault) · ब्राह्मण्याः (gen. sg. f. — of a Brahmin woman) · वर्णसंकरात् (abl. sg. m. — from mixing of castes: वर्ण + संकर) · गृहाण (imper. 2 sg. of √grah — take) · इमाम् (acc. sg. f. — her) · मया (instr. sg. — by me) · दत्ताम् (acc. sg. f. — given) · महिषीम् (acc. sg. f. — queen) · नहुषात्मज (voc. sg. m. — O son of Nahuṣa)
 
 **Imagery, sound & craft:** A three-line bestowal: choice acknowledged, self-taking faulted, gift commanded.
 
@@ -34,7 +34,7 @@
 
 **What happens:** "Transgression may not touch this great [one] me here, Bhārgava — caste-mixture-born, O brāhmaṇa — thus I ask you!"
 
-**Word-by-word:** *adharmo na spṛśed eṣa mahān mām iha bhārgava* (transgression may not touch me, this great [sin], here, O Bhārgava — cell prints *अधरमों*) · *varṇa-saṅkara-jo brahmann iti tvāṃ pravṛṇomy aham* (caste-mixture-born, O brāhmaṇa — thus I beg of you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The boon-request is precise: not pardon after the fact, but non-contact — *na spṛśet*.
 
@@ -48,7 +48,7 @@
 
 **What happens:** "From transgression I release you; hear you [your] desired boon! In this marriage do not falter; I myself drive away your sin."
 
-**Word-by-word:** *adharmāt tvāṃ vimuñcāmi śṛṇu tvaṃ varam īpsitam* (from unrighteousness I free you; hear you the desired boon) · *asmin vivāhe mā mlāsīr ahaṃ pāpaṃ nudāmi te* (in this marriage do not wither; I drive off your sin — cell prints *मा म्ासीर्* for मा म्लासीः).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vimuñcāmi* and *nudāmi* — release and drive-off verbs: the absolution is active expulsion.
 
@@ -62,7 +62,7 @@
 
 **What happens:** "Wed as wife by dharma slender-waisted Devayānī; with her together matchless delight obtain!"
 
-**Word-by-word:** *vahasva bhāryāṃ dharmēṇa devayānīṃ sumadhyamām* (wed as wife by dharma Devayānī the slender-waisted) · *anayā saha saṃprītim atulāṃ samavāpnuhi* (with her together matchless contentment obtain).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The blessing closes the absolution: *atulām saṃprītim* — incomparable joy as the marriage's wage.
 
@@ -78,7 +78,7 @@
 
 **What happens:** "And this maiden too [is] yours — Śarmiṣṭhā, Vārṣaparvaṇī. To be honoured always, O king; do not invite her to [your] bed!"
 
-**Word-by-word:** *iyaṃ cāpi kumārī te śarmiṣṭhā vārṣaparvaṇī* (and this maiden too [is] yours — Śarmiṣṭhā, Vṛṣaparvan's [daughter]) · *sampūjyā satataṃ rājan mā caināṃ śayane hvayeḥ* (to be honoured always, O king; and do not call her to bed).
+**Word-by-word:** इयम् (nom. sg. f. — this) · च (indecl. — and) · अपि (indecl. — also) · कुमारी (nom. sg. f. — maiden) · ते (gen. sg. — your) · शर्मिष्ठा (nom. sg. f. — Śarmiṣṭhā) · वार्षपर्वणी (nom. sg. f. — daughter of Vṛṣaparvan) · संपूज्या (nom. sg. f. — to be honoured) · सततम् (indecl. — always) · राजन् (voc. sg. m. — O king) · मा (indecl. — not) · च (indecl. — and) · एनाम् (acc. sg. f. — her) · शयने (loc. sg. n. — in bed) · ह्वयेः (opt. 2 sg. of √hve — you should call)
 
 **Imagery, sound & craft:** Honour commanded, bed forbidden in one breath — the settlement's paradox-formula.
 
@@ -92,7 +92,7 @@
 
 **What happens:** "In secret her having summoned, do not speak, and do not touch. Wed [your] wife; welfare to you! As you desire you shall obtain."
 
-**Word-by-word:** *rahasy enāṃ samāhūya na vadar na ca saṃspṛśeḥ* (in secret her having summoned, do not speak, and do not touch — cell prints *वदर्न* for वदेर्) · *vahasva bhāryāṃ bhadraṃ te yathā kāmam avāpsyasi* (wed [your] wife; welfare to you; as-desired you shall obtain).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three prohibitions — summons, speech, touch — seal every private channel.
 
@@ -108,7 +108,7 @@
 
 **What happens:** Thus addressed, Yayāti however, Śukra having made [his] circumambulation, by scripture-spoken rite the king made the auspicious wedding.
 
-**Word-by-word:** *evam ukto yayātis tu śukraṃ kṛtvā pradakṣiṇam* (thus addressed, Yayāti however, Śukra having circumambulated) · *śāstro*kta-vidhina rājā vivāham akaroc chubham* (by scripture-declared rite the king made the auspicious marriage — cell prints *शास्रोक्तविधिना*).
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · ययातिः (nom. sg. m. — Yayāti) · तु (indecl. — but) · शुक्रम् (acc. sg. m. — Śukra) · कृत्वा (gerund of √kṛ — having done) · प्रदक्षिणम् (indecl. — circumambulation) · शास्त्रोक्तविधिना (instr. sg. m. — by the rule stated in scripture: शास्त्र + उक्त + विधि) · राजा (nom. sg. m. — king) · विवाहम् (acc. sg. m. — marriage) · अकरोत् (imperf. 3 sg. of √kṛ — performed; printed अकरोच्) · शुभम् (acc. sg. m. — auspicious)
 
 **Imagery, sound & craft:** The *pradakṣiṇa* around the father seals the self-choice as rite.
 
@@ -122,7 +122,7 @@
 
 **What happens:** Having obtained from Śukra great wealth, noble Devayānī then, with two thousand maidens and with Śarmiṣṭhā likewise —
 
-**Word-by-word:** *labdhvā śukrān mahad dhittaṃ devayānīṃ tadottamām* (having obtained from Śukra great wealth, the excellent Devayānī — cell prints *द्विसहस्रेण* following) · *dvi-sahasreṇa kanyānāṃ tathā śarmiṣṭhayā saha* (with two thousand maidens, and with Śarmiṣṭhā together).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The gift-list is an inventory: wealth, bride, two thousand maids, and the quarantined maid-of-honour.
 
@@ -136,7 +136,7 @@
 
 **What happens:** Honoured by Śukra and by the Daityas, the best of kings went to his own city, joyful, permitted by the great-souled [sage].
 
-**Word-by-word:** *sampūjitaś ca śukreṇa daityaiś ca nṛpa-sattamaḥ* (honoured by Śukra and by the Daityas, best of kings) · *jagāma sva-puraṃ hṛṣṭo 'nujñāto 'tha mahātmanā* (went to his own city, joyful, permitted then by the great-souled).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anujñātaḥ* — permitted — the departure formality that began the whole arc (1.70.80, 1.71.21) closes it.
 

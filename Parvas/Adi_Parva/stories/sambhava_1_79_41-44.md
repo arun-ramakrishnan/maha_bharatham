@@ -20,7 +20,7 @@ The settlement is enacted: having bestowed the kingdom on Pūru, the king, conse
 
 **What happens:** Having given the kingdom to Pūru, the king — initiated for forest-dwelling — went out from the city with Brāhmaṇas and ascetics.
 
-**Word-by-word:** *dattvā ca pūrave rājyaṃ vana-vāsāya dīkṣitaḥ* (having bestowed the kingdom upon Pūru, consecrated for forest life) · *purāt saḥ niryayau rājā brāhmaṇaiḥ tāpasaiḥ saha* (that king departed from the city together with Brāhmaṇas and ascetics).
+**Word-by-word:** दत्वा (printed दत्वा; gerund of √दा — having given) · च (indecl. — and) · पूरवे (dat. sg. m. of पूरु — to Pūru; printed पूरवे) · राज्यम् (acc. sg. n. — kingdom) · वनवासाय (dat. sg. m. — for forest-dwelling: वन forest + वास dwelling) · दीक्षितः (nom. sg. m. — consecrated) · पुरात् (printed पुरात्स; abl. sg. n. — from the city) · सः (nom. sg. m. of तद् — that; printed स in पुरात्स) · निर्ययौं (printed निर्ययौं; perf. 3 sg. of निर् + √या — went out) · राजा (nom. sg. m. — king) · ब्राह्माणैः (printed ब्राह्माणैस्तापसैः; instr. pl. m. — with Brāhmaṇas) · तापसैः (instr. pl. m. — with ascetics) · सह (indecl. — together)
 
 **Imagery, sound & craft:** *Vana-vāsāya dīkṣitaḥ* — consecrated as for a rite, but the rite is departure: the forest life is entered with sacrificial formalities reversed.
 
@@ -34,7 +34,7 @@ The settlement is enacted: having bestowed the kingdom on Pūru, the king, conse
 
 **What happens:** Accompanied by Devayānī and by Śarmiṣṭhā, O Bhārata, the king in the forest, together with his wives, performed supreme austerity.
 
-**Word-by-word:** *devayānyā ca sahitaḥ śarmiṣṭhayā ca bhārata* (accompanied by Devayānī and by Śarmiṣṭhā, O Bhārata) · *akarot saḥ vane rājā sa-bhāryaḥ tapaḥ uttamam* (that king in the forest, together with his wives, performed supreme austerity).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sa-bhāryaḥ* — "with his wives" — lands as the verse's quiet resolution: the two rival wives of the whole adhyāya-sequence walk the same forest path.
 
@@ -50,7 +50,7 @@ The settlement is enacted: having bestowed the kingdom on Pūru, the king, conse
 
 **What happens:** From Yadu, the Yādavas were born; from Turvasu, the Yavanas are reckoned; Druhyu's sons indeed are the Bhojas; from Anu, the Mleccha tribes.
 
-**Word-by-word:** *yados tu yādavāḥ jātāḥ turvasoḥ yavanāḥ smṛtāḥ* (from Yadu the Yādavas sprang; from Turvasu the Yavanas are reckoned) · *druhmos sutāḥ tu vai bhojāḥ anos tu mleccha-jātayaḥ* (Druhyu's sons indeed the Bhojas; from Anu the Mleccha tribes, as printed).
+**Word-by-word:** यदोः (printed यदोस्तु; abl. sg. m. of यदु — from Yadu) · तु (indecl. — but) · यादवाः (nom. pl. m. — the Yādavas) · जाताः (nom. pl. m. — born) · तुर्वसोः (printed तुर्वसोर्यवनाः; abl. sg. m. of तुर्वसु — from Turvasu) · यवनाः (nom. pl. m. — the Yavanas) · स्मृताः (nom. pl. m. — reckoned) · द्रुह्मोः (printed द्रुह्मोः; abl. sg. m. of द्रुह्यु — of Druhyu) · सुताः (nom. pl. m. — sons) · तु (indecl. — indeed) · वै (indecl. — indeed) · भोजाः (nom. pl. m. — the Bhojas) · अनोः (printed अनोस्तु; abl. sg. m. of अनु — from Anu) · तु (indecl. — but) · म्लेच्छजातयः (nom. pl. f. — Mleccha tribes: म्लेच्छ Mleccha + जाति kind)
 
 **Imagery, sound & craft:** The verse is a bare genealogical drumbeat — name, name, name, name — four parallel ablatives mapping merit refused onto peoples henceforth peripheral.
 
@@ -64,7 +64,7 @@ The settlement is enacted: having bestowed the kingdom on Pūru, the king, conse
 
 **What happens:** From Pūru, the Paurava lineage, in which you are born, O lord of earth; self-controlled, to cause this kingdom to be ruled for a thousand years.
 
-**Word-by-word:** *puros tu paura-vo vaṃśaḥ yatra jātaḥ asi pārthiva* (from Pūru the Paurava lineage, in which you have been born, O lord of earth) · *idaṃ varṣa-sahasrāṇi rājyaṃ kārayituṃ vaśī* (self-controlled, to rule this kingdom for a thousand years).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Varṣa-sahasrāṇi* — thousands of years — stretches the verse's close from a farewell into a charter: the listener's own kingship is the proof of the tale.
 

@@ -22,7 +22,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** Recognizing that delight, affection, and righteousness all depend upon her: 'Half of oneself,' declares the Veda; she safeguards wealth and progeny,
 
-**Word-by-word:** *ratiṃ prītiṃ ca dharmaṃ ca* (delight, affection, and dharma) · *tad-āyattam avekṣya ca* (all depending on her, having seen) · *ātmanaḥ ardham iti śrautam* (the Vedic 'half of oneself') · *sā rakṣati dhanaṃ prajāḥ* (she safeguards wealth and progeny)
+**Word-by-word:** रतिम् (acc. sg. f. — pleasure) · प्रीतिम् (acc. sg. f. — love) · च (indecl. — and) · धर्मम् (acc. sg. m. — dharma) · च (indecl. — and) · तदायत्तम् (acc. sg. n. — dependent on her: तत् + आयत्त) · अवेक्ष्य (gerund of ava-√īkṣ — having considered) · च (indecl. — and) · आत्मनः (gen. sg. m. — of herself) · अर्धम् (acc. sg. n. — half) · इति (indecl. — thus) · श्रौतम् (acc. sg. m. — heard from scripture) · सा (nom. sg. f. — she) · रक्षति (pres. 3 sg. of √rakṣ — protects) · धनम् (acc. sg. n. — wealth) · प्रजाः (acc. pl. f. — subjects)
 
 **Imagery, sound & craft:** Delight, affection, dharma all dependent on her — the Vedic 'half of oneself' (śrauta) makes her a textual entity before she is a wife.
 
@@ -38,7 +38,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** the body, the course of worldly life, righteousness, heaven, the seers, and the ancestors. Pure and eternal women are the sacred field of one's own rebirth.
 
-**Word-by-word:** *śarīram loka-yātrāṃ vai* (the body and worldly course) · *dharmaṃ svargaṃ ṛṣīn pitṝn* (dharma, heaven, seers, ancestors) · *ātmanaḥ janmanaḥ kṣetraṃ* (of one's own birth, the field) · *puṇyā rāmāḥ sanātanāḥ* (pure, eternal are women)
+**Word-by-word:** शरीरम् (acc. sg. n. — body) · लोकयात्राम् (acc. sg. f. — worldly course: लोक + यात्रा) · वै (indecl. — indeed) · धर्मम् (acc. sg. m. — dharma; printed धर्म) · स्वर्गम् (acc. sg. m. — heaven) · ऋषीन् (acc. pl. m. — sages) · पितॄन् (acc. pl. m. — ancestors) · आत्मनः (gen. sg. m. — of oneself) · जन्मनः (gen. sg. n. — of birth) · क्षेत्रम् (acc. sg. n. — field) · पुण्याः (nom. pl. f. — holy) · रामाः (nom. pl. f. — women; printed रामाः, for रमाः) · सनातनाः (nom. pl. f. — eternal)
 
 **Imagery, sound & craft:** Body, world-course, virtues, ancestors safeguarded; women as sacred field (kṣetra) of one's rebirth — agriculture of existence.
 
@@ -54,7 +54,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** What power have even the great seers to bring forth offspring without a woman? What power have even the gods to bring about their own origin?
 
-**Word-by-word:** *ṛṣīṇām api kā śaktiḥ* (what power even for seers) · *sṛṣṭuṃ rāmām ṛte prajāḥ* (to create progeny without women — as printed *sṛṣṭṭa*) · *devānām api kā śaktiḥ* (what power even for the gods) · *kartuṃ saṃbhavam ātmanaḥ* (to bring about their own birth)
+**Word-by-word:** ऋषीणाम् (gen. pl. m. — of sages) · अपि (indecl. — even) · का (nom. sg. f. — what) · शक्तिः (nom. sg. f. — power) · स्रष्टुम् (inf. of √sṛj — to create; printed स्ष्ट्ट) · रामाम् (acc. sg. f. — woman; printed रामा) · ऋते (indecl. — without) · प्रजाः (acc. pl. f. — creatures) · देवानाम् (gen. pl. m. — of gods) · अपि (indecl. — even) · का (nom. sg. f. — what) · शक्तिः (nom. sg. f. — power) · कर्तुम् (inf. of √kṛ — to make) · संभवम् (acc. sg. m. — origin) · आत्मनः (gen. sg. m. — of oneself)
 
 **Imagery, sound & craft:** Double rhetorical question: seers and gods alike powerless to originate without women — creation's patent held by her sex.
 
@@ -70,7 +70,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** Even for the wisest sage in all the worlds, creation rests in women; indeed, certain seers were born from seers even through Caṇḍāla women!
 
-**Word-by-word:** *paṇḍitasya api lokeṣu* (even for the learned in the worlds) · *sakṣīṣu* (in women — as printed *sakhriṣu*) · *sṛṣṭiḥ pratiṣṭhitā* (creation stands established) · *ṛṣibhyaḥ hy uṣayaḥ kecit caṇḍālīṣv api jajire* (from seers certain seers even in Caṇḍāla women were born)
+**Word-by-word:** पण्डितस्य (gen. sg. m. — of the wise) · अपि (indecl. — even) · लोकेषु (loc. pl. m. — in worlds) · स्त्रीषु (loc. pl. f. — among women) · सृष्टिः (nom. sg. f. — creation) · प्रतिष्ठिता (nom. sg. f. — established) · ऋषिभ्यः (abl. pl. m. — from sages) · हि (indecl. — for) · ऋषयः (nom. pl. m. — sages; printed उषयः) · केचित् (nom. pl. m. — some) · चण्डालीषु (loc. pl. f. — among Caṇḍāla women) · अपि (indecl. — even) · जजिरे (perf. 3 pl. of √jan — were born)
 
 **Imagery, sound & craft:** Even Caṇḍāla women birth seers from seers: creation's establishment in women argued from the extremity case.
 
@@ -88,7 +88,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** When a little son, running playfully about and coated with the dust of the earth, clasps his father's limbs — what joy in the world can surpass that?
 
-**Word-by-word:** *parisṛtya yathā sūnuḥ* (as a son running about) · *dharaṇī-reṇu-kuṇṭhitaḥ* (dust-of-earth-coated) · *pituḥ ālingate aṅgāni* (clasps his father's limbs) · *kim asti abhyadhikaṃ tataḥ* (what is there beyond that?)
+**Word-by-word:** परिसृत्य (gerund of pari-√sṛ — having rolled about) · यथा (indecl. — as) · सूनुः (nom. sg. m. — son) · धरणीरेणुकुण्ठितः (nom. sg. m. — covered with dust of the earth: धरणी + रेणु + कुण्ठित) · पितुः (gen. sg. m. — of the father) · आलिङ्गते (pres. 3 sg. of ā-√liṅg — embraces) · अङ्गानि (acc. pl. n. — limbs) · किम् (indecl. — what) · अस्ति (pres. 3 sg. — is) · अभ्यधिकम् (nom. sg. n. — more) · ततः (indecl. — than that)
 
 **Imagery, sound & craft:** Dust-coated little son clasping limbs mid-run: spontaneity as the superlative of joy — 'what beyond that?'
 
@@ -104,7 +104,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** How then can you despise this high-spirited son who has come to you full of longing, gazing up with eager sidelong glances?
 
-**Word-by-word:** *sa tvam sūnum anuprāptam* (you, a son having come) · *sa-abhilāṣaṃ manasvinam* (high-spirited, full of longing) · *prekṣamāṇaṃ kaṭākṣeṇa* (gazing with sidelong glance) · *kim-arthaṃ ava-manyase* (why do you despise?)
+**Word-by-word:** सः (nom. sg. m. — he) · त्वम् (nom. sg. — you) · सूनुम् (acc. sg. m. — son) · अनुप्राप्तम् (acc. sg. m. — arrived) · साभिलाषम् (acc. sg. m. — with longing: स + अभिलाष) · मनस्विनम् (acc. sg. m. — high-minded) · प्रेक्षमाणम् (acc. sg. m. pres. mid. ptc. of pra-√īkṣ — looking) · कटाक्षेण (instr. sg. m. — with a sidelong glance) · किमर्थम् (indecl. — why) · अवमन्यसे (pres. 2 sg. — you despise)
 
 **Imagery, sound & craft:** Longing son gazing sidelong (kaṭākṣeṇa) — the child's look mirrors her own scorch-glance of 1.98.2 back at him.
 
@@ -120,7 +120,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** Even ants carry their own eggs and never abandon them; how much less should you fail in every way to acknowledge such a son as this?
 
-**Word-by-word:** *aṇḍāni bibhrati svāni* (their own eggs ants carry) · *na tyajanti pipīlikāḥ* (ants do not abandon) · *kiṃ punaḥ tvaṃ na manyethāḥ* (how much less should you not own) · *sarvathā putram īdṛśam* (in every way such a son)
+**Word-by-word:** अण्डानि (acc. pl. n. — eggs) · बिभ्रति (pres. 3 pl. of √bhṛ — bear) · स्वानि (acc. pl. n. — their own) · न (indecl. — not) · त्यजन्ति (pres. 3 pl. of √tyaj — abandon) · पिपीलिकाः (nom. pl. f. — ants) · किम् (indecl. — what) · पुनः (indecl. — then) · त्वम् (nom. sg. — you) · न (indecl. — not) · मन्येथाः (opt. 2 sg. of √man — would think) · सर्वथा (indecl. — altogether) · पुत्रम् (acc. sg. m. — son) · ईदृशम् (acc. sg. m. — such)
 
 **Imagery, sound & craft:** Ants carrying eggs: natural minimum of parental care shaming the king by entomological measure.
 
@@ -136,7 +136,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** How indeed could you fail to cherish your own son born in me? Even crows foster cuckoo eggs, thinking, 'These are my own eggs!'
 
-**Word-by-word:** *na bharethaḥ kathaṃ nu tvaṃ* (how indeed would you not cherish) · *mayi jātaṃ svam ātmajam* (your own self-born in me) · *mama aṇḍāni iti vardhante* (thinking 'my eggs', they foster) · *kokila-aṇḍāni vāyasāḥ* (cuckoo eggs, the crows)
+**Word-by-word:** न (indecl. — not) · भरेथाः (opt. 2 sg. of √bhṛ — would support) · कथम् (indecl. — how) · नु (indecl. — then) · त्वम् (nom. sg. — you) · मयि (loc. sg. — in me) · जातम् (acc. sg. m. — born) · स्वम् (acc. sg. m. — own) · आत्मजम् (acc. sg. m. — son) · मम (gen. sg. — my) · अण्डानि (acc. pl. n. — eggs) · इति (indecl. — thus) · वर्धन्ते (pres. 3 pl. pass. of √vṛdh — are reared) · कोकिलाण्डानि (acc. pl. n. — cuckoo eggs: कोकिल + अण्ड) · वायसाः (nom. pl. m. — crows)
 
 **Imagery, sound & craft:** Crows fostering cuckoo eggs as 'my own': avian misplaced parenthood outbids royal refusal.
 
@@ -152,7 +152,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** How much less should you, who know all things, refuse to own such a son? Men say that sandalwood grown upon Mount Malaya is exceedingly cool;
 
-**Word-by-word:** *kiṃ punaḥ tvaṃ na manyethāḥ* (how much less should you not own) · *sarva-jñaḥ putram īdṛśam* (all-knowing, such a son) · *malayāt candanaṃ jātam* (Malaya-born sandalwood — as printed *malayācnandanaṃ*) · *ati-śītaṃ vadanti vai* (exceedingly cool, men say)
+**Word-by-word:** किम् (indecl. — what) · पुनः (indecl. — then) · त्वम् (nom. sg. — you) · न (indecl. — not) · मन्येथाः (opt. 2 sg. — would think) · सर्वज्ञः (nom. sg. m. — omniscient) · पुत्रम् (acc. sg. m. — son) · ईदृशम् (acc. sg. m. — such) · मलयाचन्दनम् (nom. sg. n. — sandal from Malaya: मलय + चन्दन; printed मलयाच्न्दनं) · जातम् (nom. sg. n. — born) · अतिशीतम् (nom. sg. n. — very cool) · वदन्ति (pres. 3 pl. of √vad — they say) · वै (indecl. — indeed)
 
 **Imagery, sound & craft:** All-knowing addressed as such, then Malaya sandalwood's famous coolness summoned only to be surpassed.
 
@@ -170,7 +170,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** yet the embrace of a little child is sweeter and cooler than even that sandalwood. Neither the touch of fine garments, nor of lovely women, nor of cool waters is like that —
 
-**Word-by-word:** *śiśoḥ ālinganaṃ tasmāt* (a child's embrace than that) · *candana-adhikaṃ bhavet* (more than sandalwood it is) · *na vāsasāṃ na rāmāṇāṃ* (not of garments, not of women) · *na apāṃ sparśaḥ tathā-vidhaḥ* (touch of waters is such)
+**Word-by-word:** शिशोः (gen. sg. m. — of the child) · आलिङ्गनम् (nom. sg. n. — embrace) · तस्मात् (abl. sg. n. — than that) · चन्दनात् (abl. sg. n. — than sandal; printed च्न्दनाद्) · अधिकम् (nom. sg. n. — more) · भवेत् (opt. 3 sg. — would be) · न (indecl. — not) · वाससाम् (gen. pl. n. — of garments) · न (indecl. — not) · रामाणाम् (gen. pl. f. — of women; printed रामाणां, for रमाणाम्) · न (indecl. — not) · अपाम् (gen. pl. f. — of waters) · स्पर्शः (nom. sg. m. — touch) · तथाविधः (nom. sg. m. — of such a kind)
 
 **Imagery, sound & craft:** Child's embrace cooler than sandalwood; garments, women, waters — three failed comparands in one line.
 
@@ -186,7 +186,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** As sweet is the touch of one held close by an infant son; in all the world, there exists no touch dearer than the touch of a son.
 
-**Word-by-word:** *śiśunā ālingamānasya* (of one being embraced by an infant) · *sparśaḥ sūnoḥ yathā sukhaḥ* (the son's touch, how pleasant) · *putra-sparśāt priya-taraḥ* (dearer than a son's touch) · *sparśo loke na vidyate* (no touch in the world exists)
+**Word-by-word:** शिशुना (instr. sg. m. — with the child) · आलिङ्गमानस्य (gen. sg. m. pres. mid. ptc. of ā-√liṅg — of one being embraced; printed आलिङ्जमानस्य) · स्पर्शः (nom. sg. m. — touch) · सूनोः (gen. sg. m. — of the son) · यथा (indecl. — as) · सुखः (nom. sg. m. — pleasant) · पुत्रस्पर्शात् (abl. sg. m. — than the touch of a son) · प्रियतरः (nom. sg. m. — dearer) · स्पर्शः (nom. sg. m. — touch) · लोके (loc. sg. m. — in the world) · न (indecl. — not) · विद्यते (pres. 3 sg. — exists)
 
 **Imagery, sound & craft:** No touch dearer in the world than a son's: touch-hierarchy crowned.
 
@@ -202,7 +202,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** 'Let this fair-faced son embrace and touch thee now! The Brahmin is foremost among two-footed beings, and the cow is preeminent among four-footed creatures;' (repaired cell).
 
-**Word-by-word:** *spṛśatu tvāṃ samālinga* (let him touch you, having embraced) · *putraḥ ayaṃ priya-darśanaḥ* (this fair-faced son) · *brāhmaṇaḥ dvi-padāṃ śreṣṭhaḥ* (Brahmin, foremost of two-footed) · *gauḥ variṣṭhā catuṣ-padām* (cow, preeminent of four-footed)
+**Word-by-word:** स्पृशतु (imper. 3 sg. of √spṛś — let him touch) · त्वाम् (acc. sg. — you) · समालिङ्ग (gerund of sam-ā-√liṅg — having embraced) · पुत्रः (nom. sg. m. — son) · अयम् (nom. sg. m. — this) · प्रियदर्शनः (nom. sg. m. — pleasant to see: प्रिय + दर्शन) · ब्राह्मणः (nom. sg. m. — Brahmin) · द्विपदाम् (gen. pl. m. — of two-footed beings) · श्रेष्ठः (nom. sg. m. — best) · गौः (nom. sg. f. — cow) · वरिष्ठा (nom. sg. f. — best) · चतुष्पदाम् (gen. pl. m. — of four-footed beings)
 
 **Imagery, sound & craft:** 'Let him touch thee now' — touch commanded as rite; Brahmin/cow rankings set up the son's supremacy (repaired v52).
 
@@ -218,7 +218,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** the preceptor is foremost among the venerable, and a son is supreme among all things of touch. When three full years had elapsed, this tamer of foes was born.
 
-**Word-by-word:** *guruḥ garīyasāṃ śreṣṭhaḥ* (preceptor, foremost of the venerable) · *putraḥ sparśavatāṃ varaḥ* (son, supreme among touch-possessors) · *triṣu varṣeṣu pūrṇeṣu* (when three full years elapsed) · *pra-jātaḥ ayam arindamaḥ* (born was this foe-tamer)
+**Word-by-word:** गुरुः (nom. sg. m. — teacher) · गरीयसाम् (gen. pl. m. — of the greater) · श्रेष्ठः (nom. sg. m. — best) · पुत्रः (nom. sg. m. — son) · स्पर्शवताम् (gen. pl. m. — of those having touch) · वरः (nom. sg. m. — best) · त्रिषु (loc. pl. n. — in three) · वर्षेषु (loc. pl. n. — years) · पूर्णेषु (loc. pl. n. — complete) · प्रजातः (nom. sg. m. — born) · अयम् (nom. sg. m. — this) · अरिन्दमः (nom. sg. m. — subduer of enemies)
 
 **Imagery, sound & craft:** Preceptor supreme among venerables, son supreme among touches — then three full years: age stated as evidence.
 
@@ -234,7 +234,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** 'Today, at my bidding, he awaits thy summons — this prince, O tiger among kings, the dispeller of all thy sorrow.'
 
-**Word-by-word:** *adya ayam mat-niyogāt tu* (today at my bidding this) · *tava āhvānaṃ pratīkṣate* (awaits your summons) · *kumāraḥ rāja-śārdūla* (the prince, O tiger among kings) · *tava śoka-praṇāśanaḥ* (dispeller of your sorrow)
+**Word-by-word:** अद्य (indecl. — today) · अयम् (nom. sg. m. — this) · मन्नियोगात् (abl. sg. m. — by my command: मत् + नियोग) · तु (indecl. — but) · तव (gen. sg. — your) · आह्वानम् (acc. sg. n. — call) · प्रतीक्षते (pres. 3 sg. — awaits) · कुमारः (nom. sg. m. — boy) · राजशार्दूल (voc. sg. m. — tiger among kings) · तव (gen. sg. — your) · शोकप्रणाशनः (nom. sg. m. — destroyer of grief: शोक + प्रणाशन)
 
 **Imagery, sound & craft:** Awaiting summons at her bidding: the prince waits outside the door of his own recognition.
 
@@ -252,7 +252,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** This Paurava shall be the offerer of a hundred horse-sacrifices, as well as Rājasūyas and other solemn rites with boundless priestly gifts.
 
-**Word-by-word:** *āhartā vāji-medhasya* (offerer of the horse-sacrifice) · *śata-saṅkhyasya pauravaḥ* (of a hundred number, the Paurava) · *rāja-sūyādikān anyān* (Rājasūya and other) · *kratūn amita-dakṣiṇān* (rites with boundless gifts)
+**Word-by-word:** आहर्ता (nom. sg. m. — performer) · वाजिमेधस्य (gen. sg. m. — of the horse sacrifice: वाजिन् + मेध) · शतसङ्कस्य (gen. sg. m. — of a hundred? printed शतसङ्कस्य) · पौरवः (nom. sg. m. — descendant of Pūru) · राजसूयादिकान् (acc. pl. m. — beginning with Rājasūya: राजसूय + आदिक) · अन्यान् (acc. pl. m. — other) · क्रतून् (acc. pl. m. — sacrifices) · अमितदक्षिणान् (acc. pl. m. — with unlimited gifts: अमित + दक्षिण)
 
 **Imagery, sound & craft:** Hundred horse-sacrifices and Rājasūyas prophesied: the child's future liturgy listed as present fact.
 
@@ -268,7 +268,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** '"Thus did a voice in the firmament speak to me of old in the birthing chamber." Ah, men who have journeyed to distant lands, lifting their sons upon their laps out of affection,'
 
-**Word-by-word:** *iti gauḥ antarikṣe māṃ* (thus a voice in the sky to me) · *sūtake hy avadat purā* (in the birthing chamber spoke of old) · *hanta svam aṅkam āropya* (ah, having lifted onto their laps) · *snehāt tān antaraṃ gatāḥ* (out of affection, gone to distant lands)
+**Word-by-word:** इति (indecl. — thus) · गौः (nom. sg. f. — cow) · अन्तरिक्षे (loc. sg. n. — in the sky) · माम् (acc. sg. — me) · सूतके (loc. sg. m. — at birth? printed सूतके) · हि (indecl. — indeed) · अवदत् (imperf. 3 sg. of √vad — said) · पुरा (indecl. — formerly) · हन्त (indecl. — alas) · स्वम् (acc. sg. m. — own) · अङ्कम् (acc. sg. m. — lap) · आरोप्य (gerund of ā-√ruh caus. — having placed) · स्नेहात् (abl. sg. m. — from affection; printed स्नेहाट्) · अट्टामान्तरम्? (printed; corrupt) · गताः (nom. pl. m. — gone)
 
 **Imagery, sound & craft:** Heavenly voice in the birthing chamber recalled; distant-travelling fathers lifting sons to laps — custom cited against the exception.
 
@@ -284,7 +284,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** smell the crowns of their heads and rejoice over them. Even in the Vedas, the twice-born recite this sacred body of mantras
 
-**Word-by-word:** *mūrdhi putrān upāghrāya* (sons' heads having smelled) · *prati-nandanti mānavāḥ* (men rejoice over them) · *vedeṣu api vadanti imaṃ* (even in the Vedas they say this) · *mantra-grāmaṃ dvi-jātayaḥ* (the mantra-host, the twice-born)
+**Word-by-word:** मूर्धि (loc. sg. m. — on the head) · पुत्रान् (acc. pl. m. — sons) · उपाघ्राय (gerund of upa-ā-√ghrā — having smelled) · प्रतिनन्दन्ति (pres. 3 pl. of prati-√nand — greet) · मानवाः (nom. pl. m. — men) · वेदेषु (loc. pl. m. — in the Vedas) · अपि (indecl. — also) · वदन्ति (pres. 3 pl. — say) · इमम् (acc. sg. m. — this) · मन्त्रग्रामम् (acc. sg. m. — collection of mantras: मन्त्र + ग्राम) · द्विजातयः (nom. pl. m. — twice-born)
 
 **Imagery, sound & craft:** Smelling crowns' heads (upāghrāya): parental joy performed by nose; the Vedas quoted as witness-hosts.
 
@@ -300,7 +300,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** at the birth-rite of their sons — surely this is known to thee as well: "From limb after limb art thou born; from the heart dost thou spring forth;
 
-**Word-by-word:** *jāta-karmaṇi putrāṇāṃ* (at the birth-rite of sons) · *tava api viditaṃ dhruvam* (known to you surely too) · *aṅgāt aṅgāt saṃbhavasi* (from limb after limb you are born) · *hṛdayāt adhi-jāyase* (from the heart you spring forth)
+**Word-by-word:** जातकर्मणि (loc. sg. n. — in the birth rite) · पुत्राणाम् (gen. pl. m. — of sons) · तव (gen. sg. — your) · अपि (indecl. — also) · विदितम् (nom. sg. n. — known) · ध्रुवम् (indecl. — certainly) · अङ्गात् अङ्गात् (abl. sg. n. — from limb to limb) · संभवसि (pres. 2 sg. of sam-√bhū — you arise) · हृदयात् (abl. sg. n. — from the heart; printed हदयाद्) · अधिजायसे (pres. 2 sg. pass. of adhi-√jan — you are born)
 
 **Imagery, sound & craft:** Birth-rite mantra quoted: limb-from-limb, heart-from-heart — scripture recited in the courtroom.
 
@@ -316,7 +316,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** truly art thou my own Self under the name of 'son' — live thou a hundred autumns!" With this very mantra do fathers kiss the crowns of their children's heads:
 
-**Word-by-word:** *ātmā vai putra-nāmā asi* (my very Self, named 'son', you are) · *sa jīva śaradaḥ śatam* (live a hundred autumns) · *upajighranti pitaro* (fathers smell-kiss) · *mantreṇa anena mūrdhani* (with this mantra upon the head)
+**Word-by-word:** आत्मा (nom. sg. m. — self) · वै (indecl. — indeed) · पुत्रनामा (nom. sg. m. — named son: पुत्र + नामन्) · असि (pres. 2 sg. — you are) · सः (nom. sg. m. — he) · जीव (imper. 2 sg. of √jīv — live) · शरदः (acc. pl. f. — autumns, years) · शतम् (acc. sg. n. — a hundred) · उपजिघ्रन्ति (pres. 3 pl. of upa-√ghrā — smell) · पितरः (nom. pl. m. — fathers) · मन्त्रेण (instr. sg. m. — with mantra) · अनेन (instr. sg. m. — this) · मूर्धनि (loc. sg. m. — on the head)
 
 **Imagery, sound & craft:** 'My own Self named son — live a hundred autumns': the mantra's blessing-formula placed before the judge.
 
@@ -332,7 +332,7 @@ Recognizing that delight, affection, and righteousness depend upon her — the V
 
 **What happens:** "My sustenance rests upon thee, and my imperishable lineage as well; therefore live thou, O my son — live thou in happiness for a hundred autumns!"
 
-**Word-by-word:** *poṣaṇaṃ tvad-adhīnaṃ me* (my sustenance rests upon you) · *santānam api ca akṣayam* (and my lineage imperishable) · *tasmāt tvaṃ jīva me putra* (therefore live, O my son) · *sa sukhī śaradāṃ śatam* (happy, a hundred autumns)
+**Word-by-word:** पोषणम् (nom. sg. n. — nourishment) · त्वदधीनम् (nom. sg. n. — dependent on you: त्वत् + अधीन) · मे (gen. sg. — my) · सन्तानम् (nom. sg. n. — lineage) · अपि (indecl. — also) · च (indecl. — and) · अक्षयम् (nom. sg. n. — imperishable) · तस्मात् (indecl. — therefore) · त्वम् (nom. sg. — you) · जीव (imper. 2 sg. — live) · मे (gen. sg. — my) · पुत्र (voc. sg. m. — O son) · सः (nom. sg. m. — he) · सुखी (nom. sg. m. — happy) · शरदाम् (gen. pl. f. — of years) · शतम् (acc. sg. n. — a hundred)
 
 **Imagery, sound & craft:** Sustenance and imperishable lineage rested upon the son: the hundred autumns benediction as legal tender.
 

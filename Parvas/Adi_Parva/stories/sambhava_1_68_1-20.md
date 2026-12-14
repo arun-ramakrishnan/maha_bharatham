@@ -20,7 +20,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** The cell carries the descent's topical index (Jarāsandha through Kuntī/Mādrī, ten entries — the map of the whole adhyāya) before Janamejaya's question.
 
-**Word-by-word:** *janamejayaḥ uvāca* (Janamejaya said) · *devānāṃ dānavānāṃ ca* (of gods and Dānavas) · *gandharva-uraga-rakṣasām* (of Gandharvas, serpents, and Rākṣasas) · *siṃha-vyāghra-mṛgāṇāṃ ca* (and of lions, tigers, deer) · *pannagānāṃ patattriṇām* (of serpents and winged birds).
+**Word-by-word:** जरासन्धादीनाम् (gen. pl. m. — of Jarāsandha and others: जरासन्ध + आदि) · संभवः (nom. sg. m. — origin) · द्रोणादीनाम् (gen. pl. m. — of Droṇa and others) · संभवः · धृतराष्ट्रादीनाम् (gen. pl. m. — of Dhṛtarāṣṭra and others) · संभवः · दुर्योधनादीनाम् (gen. pl. m. — of Duryodhana and others) · संभवः · युधिष्ठिरादीनाम् (gen. pl. m. — of Yudhiṣṭhira and others) · संभवः · धृष्टद्युम्नादीनाम् (gen. pl. m. — of Dhṛṣṭadyumna and others; printed धृष्टद्युम्र) · संभवः · पृथाचरित्रम् (nom. sg. n. — the story of Pṛthā: पृथा + चरित्र) · कर्णोत्पत्तिः (nom. sg. f. — the birth of Karṇa: कर्ण + उत्पत्ति) · च (indecl. — and) · बलरामादीनाम् (gen. pl. m. — of Balarāma and others) · संभवः · द्रौपदीसंभवः (nom. sg. m. — the origin of Draupadī) · कुन्तीमाद्र्योः (gen. dual f. — of Kuntī and Mādrī: कुन्ती + माद्री) · संभवः · जनमेजयः (nom. sg. m. — Janamejaya) · उवाच (perf. 3 sg. of √vac — said) · देवानाम् (gen. pl. m. — of gods) · दानवानाम् (gen. pl. m. — of Dānavas) · च · गन्धर्वोरगरक्षसाम् (gen. pl. m. — of Gandharvas, serpents and Rākṣasas: गन्धर्व + उरग + रक्षस्) · सिंहव्याघ्रमृगाणाम् (gen. pl. m. — of lions, tigers and beasts: सिंह + व्याघ्र + मृग) · च · पन्नगानाम् (gen. pl. m. — of serpents) · पतत्त्रिणाम् (gen. pl. m. — of birds)
 
 **Imagery, sound & craft:** The question sweeps the whole chain of being — gods, demons, beasts — in one breath.
 
@@ -34,7 +34,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Janamejaya completes his ask: origins, births, and deeds of the great-souled among mortals, in order.
 
-**Word-by-word:** *anyeṣāṃ ca eva bhūtānāṃ* (and of other beings too) · *saṃbhavam bhagavan aham* (the origin, O blessed sir, I) · *śrotum icchāmi tattvena* (desire to hear in truth) · *mānuṣeṣu mahātmanām* (of the great-souled among mortals) · *janma karma ca bhūtānām* (the birth and deeds of beings) · *etāṣām anupūrvaśaḥ* (of these, in due succession).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three demands braided together: origin, birth, deed — not just names but lives.
 
@@ -50,7 +50,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Vaiśampāyana agrees and announces the order: heaven-dwellers first, Dānavas alongside them.
 
-**Word-by-word:** *vaiśaṃpāyanaḥ uvāca* (Vaiśampāyana said) · *mānuṣeṣu manuṣendra* (among mortals, O lord of men) · *saṃbhūtā ye divaukasaḥ* (those dwellers of heaven who took birth) · *prathamaṃ dānavāś ca eva* (first, and the Dānavas as well) · *tān te vakṣyāmi sarvaśaḥ* (them I shall declare to you fully).
+**Word-by-word:** मानुषेषु (loc. pl. m. — among humans) · मनुष्येन्द्र (voc. sg. m. — O lord of men; printed मनुष्ेन्द्र) · संभूताः (nom. pl. m. — born) · ये (nom. pl. m. — who) · दिवौकसः (nom. pl. m. — dwellers in heaven: दिव + ओकस्) · प्रथमम् (indecl. — first) · दानवाः (nom. pl. m. — Dānavas) · च (indecl. — and) · एव (indecl. — indeed) · तान् (acc. pl. m. — them) · ते (gen. sg. — to you) · वक्ष्यामि (fut. 1 sg. of √vac — I shall tell) · सर्वशः (indecl. — fully)
 
 **Imagery, sound & craft:** "Born among mortals" is the adhyāya's keynote — heaven inverted into earth.
 
@@ -66,7 +66,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Vipracitti is born as Jarāsandha, the great Magadhan king.
 
-**Word-by-word:** *vipracittir iti khyātaḥ* (celebrated as Vipracitti) · *yaḥ āsīd dānavarṣabhaḥ* (who was the bull among Dānavas) · *jarāsandha iti khyātaḥ* (renowned as Jarāsandha) · *saḥ āsīn manuṣarṣabhaḥ* (he became the bull among men).
+**Word-by-word:** विप्रचित्तिः (nom. sg. m. — Vipracitti; printed विप्रचित्तिर्) · इति (indecl. — thus) · ख्यातः (nom. sg. m. — famed) · यः (nom. sg. m. — who) · आसीत् (imperf. 3 sg. of √as — was) · दानवर्षभः (nom. sg. m. — bull of the Dānavas: दानव + ऋषभ) · जरासन्धः (nom. sg. m. — Jarāsandha) · इति · ख्यातः · सः (nom. sg. m. — he) · आसीत् · मनुजर्षभः (nom. sg. m. — bull of men: मनुज + ऋषभ)
 
 **Imagery, sound & craft:** The pairing formula is a yoked metaphor: bull to bull, demon to king.
 
@@ -80,7 +80,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Hiraṇyakaśipu is born as Śiśupāla.
 
-**Word-by-word:** *diteḥ putras tu yo rājan* (Diti's son, O king) · *hiraṇyakaśipuḥ smṛtaḥ* (remembered as Hiraṇyakaśipu) · *saḥ jajñe mānuṣe loke* (was born in the mortal world) · *śiśupālo nararṣabhaḥ* (as Śiśupāla, bull among men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The arch-demon of the Viṣṇu myths becomes Kṛṣṇa's cousin and foe.
 
@@ -94,7 +94,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Saṃhlāda, Prahlāda's younger brother, is born as Śalya of Madra.
 
-**Word-by-word:** *saṃhlāda iti vikhyātaḥ* (renowned as Saṃhlāda) · *prahlādasya anujas tu yaḥ* (who was Prahlāda's younger brother) · *saḥ śalya iti vikhyātaḥ* (he, renowned as Śalya) · *jajñe vāhīkapuṅgavaḥ* (was born, the bull of the Vāhīkas).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell's opening conjunct is damaged print (*संह्ाद* for संह्लाद), kept verbatim.
 
@@ -108,7 +108,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Anuhlāda, the youngest of Prahlāda's brothers, is born as Dhṛṣṭaketu.
 
-**Word-by-word:** *anuhlādas tu tejasvī* (the fiery Anuhlāda) · *yo'bhūt khyātaḥ jaghanya-jaḥ* (who was famed as the youngest-born) · *dhṛṣṭaketur iti khyātaḥ* (renowned as Dhṛṣṭaketu) · *saḥ babhūva nareśvaraḥ* (became a lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Birth-order matters here: eldest, middle, youngest mapped to three kings.
 
@@ -122,7 +122,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** The Daitya Śibi is born as Druma.
 
-**Word-by-word:** *yas tu rājā śibi nāma* (the king named Śibi) · *daiteyaḥ parikīrtitaḥ* (celebrated among the Daityas) · *druma iti abhivikhyātaḥ* (widely famed as Druma) · *saḥ āsīd bhuvi pārthivaḥ* (was the ruler on earth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell's *राजज्शिबर्नाम* garbles राजा शिबिर्नाम — print kept verbatim.
 
@@ -136,7 +136,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Bāṣkala is born as Bhagadatta of Prāgjyotiṣa.
 
-**Word-by-word:** *bāṣkalo nāma yas teṣām* (named Bāṣkala among them) · *āsīd asura-sattamaḥ* (was the foremost of Asuras) · *bhagadatta iti khyātaḥ* (renowned as Bhagadatta) · *saḥ jajñe puruṣarṣabhaḥ* (was born, bull among men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Foremost of Asuras" — superlatives stack on the warrior who rides the elephant.
 
@@ -150,7 +150,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Five Asuras are named: Ayaḥśiras, Aśvaśiras, Ayaḥśaṅku, Gaganamūrdhan, Vegavat.
 
-**Word-by-word:** *ayaḥśirāḥ aśvaśirāḥ* (Ayaḥśiras, Aśvaśiras) · *ayaḥśaṅkaś ca vīryavān* (and the valiant Ayaḥśaṅku) · *tathā gaganamūrdhā ca* (and sky-headed Gaganamūrdhan) · *vegavāṃś cātra pañcamaḥ* (and here Vegavat as the fifth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Their names are riddling — iron-head, horse-head, sky-crowned, swift.
 
@@ -164,7 +164,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** The five Asuras were born among the Kekayas; the list moves to Ketumat.
 
-**Word-by-word:** *pañca ete jajñire rājan* (these five were born, O king) · *vīryavanto mahāsurāḥ* (valiant great Asuras) · *kekayeṣu mahātmānaḥ* (great-souled, among the Kekayas) · *pārthivarṣabha-sattamāḥ* (best of bulls among kings) · *ketumān iti vikhyātaḥ* (renowned as Ketumat) · *yas tataḥ anyaḥ pratāpavān* (another mighty one thereafter).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Demons as "great-souled" kings — the adjectives land with quiet irony.
 
@@ -180,7 +180,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Ketumat (he of fierce deeds) became Amitaujas; Svarbhānu is introduced.
 
-**Word-by-word:** *amitaujāḥ iti khyātaḥ* (renowned as Amitaujas) · *saḥ ugra-karmā narādhipaḥ* (he of fierce deeds, a lord of men) · *svarbhānur iti vikhyātaḥ* (renowned as Svarbhānu) · *śrīmān anyas tu mahāsuraḥ* (and the other, the illustrious great Asura).
+**Word-by-word:** अमितौजाः (nom. sg. m. — of immeasurable might: अ + मित + ओजस्; printed अमितौजा) · इति · ख्यातः · सः (nom. sg. m. — he; printed सो) · उग्रकर्मा (nom. sg. m. — fierce in deeds: उग्र + कर्मन्) · नराधिपः (nom. sg. m. — lord of men) · स्वर्भानुः (nom. sg. m. — Svarbhānu; printed स्वर्भानुर्) · इति · विख्यातः (nom. sg. m. — famed) · श्रीमान् (nom. sg. m. — glorious) · यः (nom. sg. m. — who) · तु (indecl. — but) · महासुरः (nom. sg. m. — great Asura)
 
 **Imagery, sound & craft:** The cell preserves the Kumbhakonam arṣa sandhi *सोग्रकर्मा* (BORI reads स उग्रकर्मा).
 
@@ -194,7 +194,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Svarbhānu became Ugrasena; the Asura Aśva is introduced.
 
-**Word-by-word:** *ugrasena iti khyātaḥ ugra-karmā* (renowned as Ugrasena, fierce-deeded) · *narādhipaḥ* (a lord of men) · *yas tv aśva iti vikhyātaḥ* (and he renowned as Aśva) · *śrīmān āsīn mahāsuraḥ* (was the illustrious great Asura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Ugrasena — Krishna's eventual father-in-law's house — born of the Sun-eater.
 
@@ -208,7 +208,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Aśva became Aśoka, the invincible; his younger brother became Aśvapati.
 
-**Word-by-word:** *aśoko nāma rājā abhūt* (became the king named Aśoka) · *mahāvīryaḥ aparājitaḥ* (of great heroism, unconquered) · *tasmād avara-jaḥ yas tu* (and who was born after him) · *rājan aśvapatiḥ smṛtaḥ* (O king, remembered as Aśvapati).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Aśoka" — unconquered and griefless — a demon's posthumous aspiration.
 
@@ -222,7 +222,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Vṛṣaparvan's line: the Daitya became King Hārdikya; Vṛṣaparvan himself is introduced.
 
-**Word-by-word:** *daiteyaḥ saḥ abhavat rājā* (that Daitya became the king) · *hārdikyo manuṣarṣabhaḥ* (Hārdikya, bull among men) · *vṛṣaparvā iti vikhyātaḥ* (renowned as Vṛṣaparvan) · *śrīmān anyas tu mahāsuraḥ* (and the other, the illustrious great Asura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The enjambment trick: every verse hands its second half to the next.
 
@@ -236,7 +236,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Vṛṣaparvan became Dīrghaprajña ("long-wisdom"); his younger brother Ajaka is introduced.
 
-**Word-by-word:** *dīrghaprajña iti khyātaḥ* (renowned as Dīrghaprajña) · *pṛthivyāṃ saḥ abhavat nṛpaḥ* (became a king on earth) · *ajakas tu avaro rājan* (the younger Ajaka, O king) · *āsīd vṛṣaparvaṇaḥ* (was of Vṛṣaparvan).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell's *आसीद्ध्षपर्वणः* drops the वृ of वृषपर्वणः — print kept verbatim.
 
@@ -250,7 +250,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Ajaka became Śālva; the Asura Aśvagrīva is introduced.
 
-**Word-by-word:** *saḥ śālva iti vikhyātaḥ* (he renowned as Śālva) · *pṛthivyām abhavat nṛpaḥ* (became a king on earth) · *aśvagrīva iti khyātaḥ* (renowned as Aśvagrīva) · *sattvavān anyaḥ mahāsuraḥ* (another resolute great Asura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Horse-necked" (Aśvagrīva) — the demon names keep their animal masks.
 
@@ -264,7 +264,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Aśvagrīva became Rocamāna; the subtle and wise Sūkṣma is introduced.
 
-**Word-by-word:** *rocamāna iti khyātaḥ* (renowned as Rocamāna) · *pṛthivyāṃ saḥ abhavat nṛpaḥ* (became a king on earth) · *sūkṣmas tu matimān* (the subtle one, the wise) · *kīrtimān anyaḥ prakīrtitaḥ* (another famed one was proclaimed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell is a recovered reading (*सोऽभवन्न्पः*, *सूक्षमस्तु*); its OCR page-marker had misread १८ as ५८.
 
@@ -278,7 +278,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Sūkṣma became Bṛhadratha of Magadha; the Asura Tuhuṇḍa is introduced.
 
-**Word-by-word:** *bṛhadratha iti khyātaḥ* (renowned as Bṛhadratha) · *kṣitau āsīt saḥ pārthivaḥ* (was that earthly king) · *tuhuṇḍa iti vikhyātaḥ* (renowned as Tuhuṇḍa) · *yaḥ āsīd asura-uttamaḥ* (who was the foremost of Asuras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Magadha draws its second demon-king (Jarāsandha's own house).
 
@@ -292,7 +292,7 @@ Janamejaya opens a new inquiry: not the lineages of sages, but the origins of go
 
 **What happens:** Tuhuṇḍa became Senābindu; the strong Asura Iṣumat is introduced.
 
-**Word-by-word:** *senābindur iti khyātaḥ* (renowned as Senābindu) · *saḥ babhūva narādhipaḥ* (became a lord of men) · *iṣumān nāma yas teṣām* (named Iṣumat among them) · *asurāṇāṃ balādhikaḥ* (exceeding in strength among the Asuras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Army-drop" (Senābindu) — a king named for the muster of armies.
 

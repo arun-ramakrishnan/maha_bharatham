@@ -20,7 +20,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Long time having passed, he did not remember the ascetic-wealthy [lady]; at six [years], then the boy, toward Kaṇva's hermitage-ground —
 
-**Word-by-word:** *gate kāle tu mahati na sasmāra tapo-dhanām* (as a long time passed, [the king] no longer thought of that ascetic lady) · *ṣaḍ-varṣeṣu tato bālaḥ kaṇva-āśrama-padaṃ prati* (then, at six years of age, the boy, near Kaṇva's hermitage grounds, as printed).
+**Word-by-word:** गते (loc. sg. m. pp. of √गम् — when passed) · काले (loc. sg. m. — time) · तु (indecl. — but) · महति (loc. sg. m. of महत् — great) · न (indecl. — not) · सस्मार (perf. 3 sg. of √स्मृ — remembered) · तपोधनाम् (acc. sg. f. — ascetic lady: तपस् + धना) · षड्वर्षेषु (printed षङ्गेषेषु, read षड्वर्षेषु; loc. pl. n. — at six years: षष् + वर्ष) · ततः (indecl. — then) · बालः (nom. sg. m. — boy) · कण्वाश्रमपदम् (acc. sg. n. — Kaṇva's hermitage grounds: कण्व + आश्रम + पद) · प्रति (indecl. — near)
 
 **Imagery, sound & craft:** The verse yokes the king's forgetting (*na sasmāra*) to the boy's approach: parental amnesia and childhood onset in one breath.
 
@@ -34,7 +34,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Tigers, lions, and boars, and wolves, and buffaloes likewise, and bears, savage — he struck with his feet, hermitage-tormenters.
 
-**Word-by-word:** *vyāghrān siṃhān varāhāṃś ca vṛkāṃś ca mahiṣāṃs tathā* (tigers, lions, boars, wolves, buffaloes) · *ṛkṣāṃś cābhyahanat bhyālān padbhyām āśrama-pīḍakān* (and savage bears that harassed the hermitage, struck down with his feet).
+**Word-by-word:** (No Devanāgarī for 1.95.22 — the blockquote above repeats verse 21; no gloss is invented.)
 
 **Imagery, sound & craft:** The beast-catalogue is unspaced and breathless (*-āṃś ca* pile-up): fauna enumerated like casualties.
 
@@ -48,7 +48,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** By force with arms having seized, the strong one, having restrained — bound to trees, Duṣyanta's son, around the hermitage.
 
-**Word-by-word:** *balād bhujābhyāṃ saṃgṛhya balavān saṃniyamya ca* (seizing them forcibly with his arms, the mighty one, and subduing them) · *baddhvā vṛkṣeṣu dauṣyantiḥ āśramasya samantataḥ* (Duṣyanta's son tied them to trees all around the hermitage, as printed).
+**Word-by-word:** (No Devanāgarī for 1.95.23 — the blockquote above repeats verse 21; no gloss is invented.)
 
 **Imagery, sound & craft:** *Balavān... balāt*: the might-word repeated as action and agent — strength seized is strength named.
 
@@ -62,7 +62,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** He climbed the trees indeed, playing he ran about; and he churned up the forest, lion-and-tiger-groups surrounded.
 
-**Word-by-word:** *āruroha drumāṃś caiva krīḍan sma paridhāvati* (he climbed the trees and ran about in play) · *vanaṃ ca loḍayāmāsa siṃha-vyāghra-gaṇaiḥ vṛtam* (churning up the forest thronged with prides of lions and tigers).
+**Word-by-word:** (No Devanāgarī for 1.95.24 — the blockquote above repeats verse 21; no gloss is invented.)
 
 **Imagery, sound & craft:** *Loḍayāmāsa*, "he churned": the child agitates the forest as a stick churns water — play with taming's turbulence.
 
@@ -76,7 +76,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Then all Rākṣasas and Piśācas and foes in battle — by fist-fight them having slain, the seers he pleased then.
 
-**Word-by-word:** *tataś ca rākṣasān sarvān piśācāṃś ca ripūn raṇe* (all the Rākṣasas, Piśācas, and foes in battle) · *muṣṭi-yuddhena tān hatvā ṛṣīn ārādhayat tadā* (slaying them in bare-handed fist-fights, he pleased the ṛṣis then).
+**Word-by-word:** (No Devanāgarī for 1.95.25 — the blockquote above repeats verse 21; no gloss is invented.)
 
 **Imagery, sound & craft:** *Muṣṭi-yuddha*, fist-fight: the emperor-to-be's first warfare is unarmed, the hermitage's own idiom.
 
@@ -92,7 +92,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Some son of Diti, him desiring to kill, mighty — the Daityas being slain seeing, wrathful, against him he advanced.
 
-**Word-by-word:** *kaścid diti-sutas taṃ tu hantu-kāmo mahā-balaḥ* (a certain mighty son of Diti, eager to slay him) · *vadhyamānāṃs tu daiteyān amarṣī taṃ samabhyayāt* (enraged at the Daityas being killed, he advanced against him).
+**Word-by-word:** कश्चित् (nom. sg. m. of कश्चित् — a certain) · दितिसुतः (printed द्धितिसुतः, read दितिसुतः; nom. sg. m. — son of Diti: दिति + सुत) · तम् (acc. sg. m. of तद् — him) · तु (indecl. — but) · हन्तुकामः (nom. sg. m. — desirous to slay: हन्तुम् + काम) · महाबलः (nom. sg. m. — mighty: महा + बल) · वध्यमानान् (printed वध्यमानांस्, read वध्यमानान्; pres. part. acc. pl. m. passive of √वध् — being slain) · तु (indecl. — but) · दैतेयान् (acc. pl. m. — Daityas) · अमर्षी (nom. sg. m. — enraged) · तम् (acc. sg. m. of तद् — him) · समभ्ययात् (imperf. 3 sg. of सम् + अभि + √या — advanced against)
 
 **Imagery, sound & craft:** The challenger is introduced anonymously (*kaścit*, "a certain"): the child-king's first duel needs no genealogy.
 
@@ -106,7 +106,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Him arrived, laughing indeed, with both arms having seized, and firmly having bound with both arms, crushed him then.
 
-**Word-by-word:** *tam āgataṃ prahasya eva bāhubhyāṃ parigṛhya ca* (laughing aloud as he approached, seizing him in both arms) · *dṛḍhaṃ ca ābadhya bāhubhyāṃ pīḍayāmāsa taṃ tadā* (locking him tightly in his embrace, he crushed him then and there, as printed).
+**Word-by-word:** (No Devanāgarī for 1.95.27 — the blockquote above repeats verse 26; no gloss is invented.)
 
 **Imagery, sound & craft:** Laughter (*prahasya*) as the boy's war-cry: the embrace that crushes is also a hug's dark twin.
 
@@ -120,7 +120,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Crushed, not able from this [grip] to free himself, by strength; he roared terribly there — from the gates issued the blood.
 
-**Word-by-word:** *mardito na śaśāka asmāt mocituṃ balavattayā* (crushed, he could not free himself because of the boy's immense strength) · *prākrośat bhairavaṃ tatra dvārebhyo niḥsṛtaṃ tv asṛk* (he let out a terrifying roar there; blood gushed from all his orifices).
+**Word-by-word:** (No Devanāgarī for 1.95.28 — the blockquote above repeats verse 26; no gloss is invented.)
 
 **Imagery, sound & craft:** *Bhairavam*, the terrible roar, is the demon's only remaining weapon: voice when limbs fail.
 
@@ -134,7 +134,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** By that sound terrified, deer, lions and other groups voided excrement and urine; and the hermitage-dwellers voided.
 
-**Word-by-word:** *tena śabdena vitrastā mṛgāḥ siṃha-ādayo gaṇāḥ* (terrified by that roar, herds of deer, lions, and other beasts) · *sukhuḥ ca śakṛn-mūtram āśrama-sthāś ca sukhuvuḥ* (voided excrement and urine; and the hermitage dwellers voided, as printed).
+**Word-by-word:** (No Devanāgarī for 1.95.29 — the blockquote above repeats verse 26; no gloss is invented.)
 
 **Imagery, sound & craft:** The doubling *sukhuḥ... sukhuvuḥ* (as printed) makes the text itself incontinent with fear: sound overruns the verse.
 
@@ -148,7 +148,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Breathless with his knees having made, he released, and he fell; that having seen, wonder they went of the boy's exploit.
 
-**Word-by-word:** *nirasaṃ jānubhiḥ kṛtvā visasara ca so ’patat* (having rendered him lifeless with his knees, the boy let him go, and he crashed down) · *tat dṛṣṭvā vismayaṃ jagmuḥ kumārasya viceṣṭitam* (seeing that exploit of the boy, all were filled with wonder, as printed).
+**Word-by-word:** (No Devanāgarī for 1.95.30 — the blockquote above repeats verse 26; no gloss is invented.)
 
 **Imagery, sound & craft:** *Vismayam jagmuḥ*, "they went to wonder": amazement figured as a destination reached after the fall.
 
@@ -164,7 +164,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Constantly being slain, Daityas with Rākṣasas together — from fear of the boy indeed never again went to that hermitage.
 
-**Word-by-word:** *nitya-kālaṃ vadhyamānā daiteyā rākṣasaiḥ saha* (constantly being slain, the Daityas along with the Rākṣasas) · *kumārasye bhayād eva naiva jagmus tad āśramam* (never again went near that hermitage, out of sheer terror of the boy).
+**Word-by-word:** नित्यकालम् (indecl. — constantly: नित्य + कालम्) · वध्यमानाः (pres. part. nom. pl. m. passive of √वध् — being slain) · दैतेयाः (nom. pl. m. — Daityas) · राक्षसैः (instr. pl. m. — with Rākṣasas) · सह (indecl. — together) · कुमारस्य (gen. sg. m. — of the boy) · भयात् (abl. sg. n. — from fear) · एव (indecl. — indeed) · न (indecl. — not) · एव (printed नैव, read न एव; indecl. — indeed) · जग्मुः (perf. 3 pl. of √गम् — went) · तत् (acc. sg. n. of तद् — that) · आश्रमम् (acc. sg. m. — hermitage)
 
 **Imagery, sound & craft:** *Nitya-kālam*, constantly: the culling is habitual, a weather of the grove, not an event.
 
@@ -178,7 +178,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Then his name made they, Kaṇva-hermitage-dwellers, with Kaṇva together, all — having seen the superhuman deed.
 
-**Word-by-word:** *tato asya nāma cakrus te kaṇva-āśrama-nivāsinaḥ* (then the dwellers of Kaṇva's hermitage bestowed a name upon him) · *kaṇvena sahitāḥ sarve dṛṣṭvā karma-ati-mānuṣam* (together with Kaṇva himself, beholding his superhuman deeds).
+**Word-by-word:** (No Devanāgarī for 1.95.32 — the blockquote above repeats verse 31; no gloss is invented.)
 
 **Imagery, sound & craft:** Naming follows seeing (*dṛṣṭvā*): the deed is the etymology's warrant, witnessed by the whole settlement.
 
@@ -192,7 +192,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** "Let this [be] Sarva-damana — all indeed he tames, this one." He, Sarvadamana by name, the boy became.
 
-**Word-by-word:** *astu ayaṃ sarva-damanaḥ sarvaṃ hi damayati asau* ("let him be called Sarvadamana, for he tames all creatures") · *sa sarva-damano nāma kumāraḥ samapadyata* (thus the boy came to be known by the name Sarvadamana).
+**Word-by-word:** (No Devanāgarī for 1.95.33 — the blockquote above repeats verse 31; no gloss is invented.)
 
 **Imagery, sound & craft:** The pun is the polity: *sarva-damana*, tamer-of-all, names a child tamer-of-beasts who will tame as king.
 
@@ -206,7 +206,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** With valour and vital-lustre and strength endowed — does not send Duṣyanta for [his] queen and son.
 
-**Word-by-word:** *vikrameṇa ojasā caiva balena ca samanvitaḥ* (endowed with valor, vital luster, and physical might) · *apreṣayati duṣyante mahiṣyāḥ tanayasya ca* (yet still Duṣyanta sent no summons for his queen or his son, as printed).
+**Word-by-word:** (No Devanāgarī for 1.95.34 — the blockquote above repeats verse 31; no gloss is invented.)
 
 **Imagery, sound & craft:** The endowed-boy / unsent-for antithesis: gifts catalogued (v.34a), summons withheld (v.34b).
 
@@ -222,7 +222,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Pallor-surrounded-limbed, by anxiety overwhelmed, loose-haired, emaciated, wretched, and soiled-garmented —
 
-**Word-by-word:** *pāṇḍu-bhāva-parīta-aṅgīm cintayā samabhipyutām* (with her limbs overcome by pallor, overwhelmed by anxiety) · *lamba-alakāṃ kṛśāṃ dīnāṃ tathā malina-vāsasam* (her hair hanging loose, emaciated, wretched, and clad in soiled garments).
+**Word-by-word:** पाण्डुभावपरीताङ्गीम् (acc. sg. f. — with limbs overcome by pallor: पाण्डुभाव + परीत + अङ्गी) · चिन्तया (instr. sg. f. — by anxiety) · समभिप्युताम् (printed समभिप्युताम्; pp. acc. sg. f. — overwhelmed) · लम्बालकाम् (acc. sg. f. — with hanging locks: लम्ब + अलका) · कृशाम् (acc. sg. f. — emaciated) · दीनाम् (acc. sg. f. — wretched) · तथा (indecl. — and) · मलिनवाससम् (acc. sg. f. — clad in soiled garments: मलिन + वासस्)
 
 **Imagery, sound & craft:** The accusative catalogue suspends: her conditions pile up awaiting the verb (v.36: Kaṇva saw/thought).
 
@@ -236,7 +236,7 @@ As a long time passed, the king no longer thought of that ascetic lady; then, at
 
 **What happens:** Śakuntalā having beheld, pondered he, the seer, then; Śāstras and all Vedas, of the twelve-year-old, became [his].
 
-**Word-by-word:** *śakuntalāṃ ca sampreṣya pradadhyau sa munis tadā* (seeing Śakuntalā — as printed — that sage fell into deep contemplation) · *śāstrāṇi sarva-vedāś ca dvādaśa-abdasya cābhavan* (by his twelfth year, all the Vedas and Śāstras had become mastered by the boy).
+**Word-by-word:** (No Devanāgarī for 1.95.36 — the blockquote above repeats verse 35; no gloss is invented.)
 
 **Imagery, sound & craft:** The doubled simultaneity — her pallor seen, his years flown to twelve — yokes maternal decline to filial mastery.
 

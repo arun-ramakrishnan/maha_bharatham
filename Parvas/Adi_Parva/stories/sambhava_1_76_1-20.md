@@ -20,7 +20,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** Yayāti, having reached his own city like Indra's great city, having entered the inner apartments, installed Devayānī there.
 
-**Word-by-word:** *yayātis sva-puraṃ prāpya mahendra-pura-saṃnibham* (Yayāti, having reached his own city resembling great Indra's city) · *praviśyāntaḥpuraṃ tatra devayānīṃ nyaveśayat* (having entered the inner apartments, installed Devayānī there).
+**Word-by-word:** ययातिः (nom. sg. m. — Yayāti) · स्वपुरम् (acc. sg. n. — his own city) · प्राप्य (gerund of pra-√āp — having reached) · महेन्द्रपुरसंनिभम् (acc. sg. n. — resembling the city of Mahendra: महेन्द्रपुर + संनिभ) · प्रविश्य (gerund of pra-√viś — having entered) · अन्तःपुरम् (acc. sg. n. — inner palace: अन्तर् + पुर) · तत्र (indecl. — there) · देवयानीम् (acc. sg. f. — Devayānī) · न्यवेशयत् (imperf. 3 sg. of caus. ni-√viś — settled)
 
 **Imagery, sound & craft:** *Mahendra-pura-saṃnibha* — the Indra-like capital frames the king as a god returning to his heaven-city.
 
@@ -34,7 +34,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** With Devayānī's consent, Vṛṣaparvan's daughter — having built a house near the Aśoka grove — he lodged [her].
 
-**Word-by-word:** *devayānyāś cānumate sutāṃ tāṃ vṛṣaparvaṇaḥ* (and with Devayānī's consent, that daughter of Vṛṣaparvan) · *aśoka-vanikābhyāśe gṛhaṃ kṛtvā nyaveśayat* (by the Aśoka grove, having built a house, lodged [her]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anumate* — consent — the queen approves the rival's housing; the grove-nearness plants the sequel's stage.
 
@@ -48,7 +48,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** Surrounded by a thousand maidservants, Śarmiṣṭhā the Vārṣaparvaṇī, well-honoured with garments, food, and drink.
 
-**Word-by-word:** *vṛtāṃ dāsī-sahasreṇa śarmiṣṭhāṃ vārṣaparvaṇīm* (surrounded by a thousand maidservants, Śarmiṣṭhā daughter of Vṛṣaparvan) · *vāsobhir anna-pānaiś ca saṃvibhajya susatkṛtām* (with garments, food, and drink, well-honoured).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The inventory echoes the wedding transfer (1.75.48): a thousand maids, honour in goods.
 
@@ -62,7 +62,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** With Devayānī, however, that king, Nahuṣa's son, endowed with supreme affection, rejoiced for endless years.
 
-**Word-by-word:** *devayānyā tu sahitaḥ sa nṛpo nahuṣātmajaḥ* (with Devayānī however, that king, Nahuṣa's son) · *prītyā paramayā yukto mumude śāśvatīḥ samāḥ* (endowed with supreme affection, rejoiced for endless years).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śāśvatīḥ samāḥ* — endless years — the epic's time-stretch opens; a thousand years will pass in a verse.
 
@@ -78,7 +78,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** In the midst of the Aśoka grove Devayānī arrived; with Śarmiṣṭhā she, having sported in the lovely, delightful [garden] —
 
-**Word-by-word:** *aśoka-vanikā-madhye devayānī samāgatā* (into the midst of the Aśoka grove Devayānī came) · *śarmiṣṭhayā sā krīḍitvā ramaṇīye manorame* (with Śarmiṣṭhā she, having sported in the lovely, mind-delighting [place]).
+**Word-by-word:** अशोकवनिकामध्ये (loc. sg. n. — in the middle of the Aśoka grove: अशोक + वनिका + मध्य) · देवयानी (nom. sg. f. — Devayānī) · समागता (nom. sg. f. — arrived) · शर्मिष्ठया (instr. sg. f. — with Śarmiṣṭhā) · सा (nom. sg. f. — she) · क्रीडित्वा (gerund of √krīḍ — having played) · रमणीये (loc. sg. n. — delightful) · मनोरमे (loc. sg. n. — charming)
 
 **Imagery, sound & craft:** *Ramaṇīye manorame* — the grove is twice-beautified; it will become the prayer-stage.
 
@@ -92,7 +92,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** There itself her, having pointed out, with the king together she went home; thus itself with affection for a long time he rejoiced.
 
-**Word-by-word:** *tatraiva tāṃ tu nirdiśya rājñā saha yayau gṛham* (there itself, having indicated her, with the king she went home) · *evam eva saha prītyā bahu kālaṃ mumoda ca* (thus itself, with affection, for a long time he rejoiced).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The leaving-*tāṃ nirdiśya* — she is left pointed-out, assigned her place: the quarantine still holds, spatially.
 
@@ -106,7 +106,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** He sported for many years, god-like, delighted, happy.
 
-**Word-by-word:** *vijahāra bahūn abdān devavan muditaḥ sukhī* (sported for many years, like a god, delighted, happy).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A one-line verse — the epic elides decades into a breath (*devavat*, godlike).
 
@@ -120,7 +120,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** In fertile season arrived, however, Devayānī the lovely-limbed obtained conception first, and a son she bore.
 
-**Word-by-word:** *ṛtukāle tu saṃprāpte devayānī varāṅganā* (when the fertile season arrived, Devayānī the fair-limbed) · *lebhe garbhaṃ prathamataḥ kumāraṃ ca vyajāyata* (obtained conception first, and bore a son).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Prathamataḥ* — first — priority in the womb mirrors priority in the settlement.
 
@@ -134,7 +134,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** A thousand years gone, Śarmiṣṭhā the Vārṣaparvaṇī, having attained youth, saw [her] season, and reflected.
 
-**Word-by-word:** *gate varṣa-sahasre tu śarmiṣṭhā vārṣaparvaṇī* (a thousand years having passed, Śarmiṣṭhā daughter of Vṛṣaparvan) · *dadarśa yauvanaṃ prāptā ṛtuṃ sā cānvacintayat* (attained youth, saw [her] season, and she reflected).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Gate varṣa-sahasre* — the millennium elided again; her youth arrives precisely when the queen's fruit is done.
 
@@ -150,7 +150,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** Purified, bathed, Śarmiṣṭhā, adorned with all ornaments, a branch of Aśoka leaning-on, surrounded with lovely flower-clusters —
 
-**Word-by-word:** *śuddhā snātā tu śarmiṣṭhā sarvālaṅkāra-śobhitā* (purified, bathed, Śarmiṣṭhā, adorned with every ornament) · *aśoka-śākhām ālambya su-puṣpa-stabakair vṛtām* (leaning on an Aśoka branch, surrounded with lovely flower-clusters).
+**Word-by-word:** शुद्धा (nom. sg. f. — pure) · स्राता (nom. sg. f. — bathed) · तु (indecl. — but) · शर्मिष्ठा (nom. sg. f. — Śarmiṣṭhā) · सर्वालङ्कारशोभिता (nom. sg. f. — adorned with all ornaments: सर्व + अलङ्कार + शोभित) · अशोकशाखाम् (acc. sg. f. — branch of Aśoka: अशोक + शाखा) · आलम्ब्य (gerund of ā-√lamb — having grasped) · सुपुष्पस्तबकैः (instr. pl. n. — with fine flower clusters: सु + पुष्प + स्तबक) · वृताम् (acc. sg. f. — covered)
 
 **Imagery, sound & craft:** Bath, ornaments, leaning-branch: a toilette tableau, the *śṛṅgāra* preparation for a lover who is not coming to her.
 
@@ -164,7 +164,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** In a mirror her face having raised-up, for a husband's sight yearning, grief-and-delusion entered, this word she spoke.
 
-**Word-by-word:** *ādarśe mukham uddhīkṣya bhartur darśana-lālasā* (in a mirror having gazed at [her] face, yearning for a husband's sight) · *śoka-moha-samāviṣṭā vacanaṃ cedam abravīt* (entered by grief and bewilderment, spoke this word).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Mirror-gaze: she consults her own face as the only witness of the season.
 
@@ -178,7 +178,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** O Aśoka, grief-remover for sorrow-stricken-minded [ones], your-name make today by beloved-sight me! Thus having spoken, she Śarmiṣṭhā again spoke.
 
-**Word-by-word:** *aśoka śokāpanuda śokopahata-cetasām* (O Aśoka, dispeller of grief for those of sorrow-stricken heart — *a-śoka*, "sorrowless") · *tvannāmaṃ kuruṣvādya priya-saṃdarśanena mām* (make me to-day true to your name by sight of the beloved).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The pun is the prayer: *aśoka* = sorrowless; let the tree enact its name upon her.
 
@@ -192,7 +192,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** The fertile season has arrived, and no chosen husband is mine. What has befallen? What indeed is to be done? Or having done what would happiness be?
 
-**Word-by-word:** *ṛtukālaś ca saṃprāpto na ca me 'sti vṛtaḥ patiḥ* (the fertile season arrived, and no chosen husband is mine) · *kiṃ prāptaṃ kiṃ nu kartavyaṃ kiṃ vā kṛtvā sukhaṃ bhavet* (what has befallen? what is to be done? or by doing what can happiness come?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three *kim* questions — the grammar of a woman with no permitted moves.
 
@@ -206,7 +206,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** Devayānī has brought forth; in vain I have attained youth. As by her was chosen [as] husband, so indeed I choose him.
 
-**Word-by-word:** *devayānī prajātā 'sau vṛthā 'haṃ prāpta-yauvanā* (Devayānī — she has borne offspring; in vain I, having attained youth) · *yathā tayā vṛto bhartā tathaivāhaṃ vṛṇomi tam* (as by her chosen [as] husband, so indeed I choose him).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yathā … tathaiva* parallelism: Devayānī's self-choice (1.74–75) becomes Śarmiṣṭhā's precedent.
 
@@ -220,7 +220,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** By the king the son-fruit is to-be-given — thus my settled mind. Would even now that righteous-souled [king] come to my sight in secret!
 
-**Word-by-word:** *rājñā putra-phalaṃ deyam iti me niścitā matiḥ* (by the king the fruit of a son is to be given — such is my settled resolve) · *apīdānīṃ sa dharmātmā īyān me darśanaṃ rahaḥ* (would that now that righteous-souled [one] come to my sight in private).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Niścitā matiḥ* — resolve as legal form: the speech becomes a claim (*deyam*, it is owed).
 
@@ -234,7 +234,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** By the hair having bound the king, I beg a fitting husband! This Devayānī would envy, a son beholding again and again, sporting in her inner chamber whenever a moment found.
 
-**Word-by-word:** *keśair banddhā tu rājānaṃ yāce 'haṃ sadṛśaṃ patim* (having bound the king by the hair, I shall beg a fitting husband) · *spṛhed idaṃ devayānī putram īkṣya punaḥ-punaḥ* (Devayānī would envy this, beholding a son again and again).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Keśair banddhā* — hair-bound: the fantasy of seizing the king by the only hold allowed her.
 
@@ -250,7 +250,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** Then, having come out, the king at that time by chance, by the Aśoka grove Śarmiṣṭhā standing he found.
 
-**Word-by-word:** *atha niṣkramya rājā 'sau tasmin kāle yadṛcchayā* (then that king, having come out at that time by chance) · *aśoka-vanikābhyāśe śarmiṣṭhāṃ prāpa tiṣṭhatīm* (by the Aśoka grove found Śarmiṣṭhā standing).
+**Word-by-word:** अथ (indecl. — now) · निष्क्रम्य (gerund of nis-√kram — having gone out) · राजा (nom. sg. m. — king) · असौ (nom. sg. m. — he) · तस्मिन् (loc. sg. m. — at that) · काले (loc. sg. m. — time) · यदृच्छया (instr. sg. f. — by chance; printed यद्दच्छया) · अशोकवनिकाभ्याशे (loc. sg. n. — near the Aśoka grove: अशोकवनिका + अभ्याश) · शर्मिष्ठाम् (acc. sg. f. — Śarmiṣṭhā) · प्राप (perf. 3 sg. of √prāp — reached) · तिष्ठतीम् (acc. sg. f. pres. ptc. of √sthā — standing)
 
 **Imagery, sound & craft:** *Yadṛcchayā* — by chance: the prayer is answered as coincidence, the epic's providence wearing accident's mask.
 
@@ -264,7 +264,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** Him alone in a secluded place having seen, Śarmiṣṭhā sweet-smiling, having stepped forward, palms joined having made, to the king a word spoke.
 
-**Word-by-word:** *tam ekaṃ rahite dṛṣṭvā śarmiṣṭhā cāruhāsinī* (him alone in a secluded place having seen, Śarmiṣṭhā sweet-smiling) · *pratyudgamya añjaliṃ kṛtvā rājānaṃ vākyam abravīt* (having stepped forward, having made salutation, spoke to the king).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Cāruhāsinī* — lovely-smiling — against the grief of the mirror scene: approach replaces lament.
 
@@ -278,7 +278,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** Of Soma, of Indra, of Viṣṇu, of Yama, of Varuṇa, or in your house, O Nāhuṣa — who is worthy to see a woman [unmarried]?
 
-**Word-by-word:** *somasya indrasya viṣṇor vā yamasya varuṇasya vā* (in the house of Soma, Indra, Viṣṇu, Yama, or Varuṇa) · *tava vā nāhuṣa gṛhe kaḥ striyaṃ draṣṭum arhāti* (in your house, O Nāhuṣa, who may look upon a woman?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The god-list raises the stakes to heaven: even gods' houses guard their women from gaze.
 
@@ -292,7 +292,7 @@ Yayāti reaches his own city, resembling great Indra's, enters the inner apartme
 
 **What happens:** By beauty, birth, and character indeed you always know me, O king. Her I beg you, having conciliated — give the fertile season, lord of men!
 
-**Word-by-word:** *rūpābhijana-śīlais tu tvaṃ rājan vettha māṃ sadā* (by beauty, noble birth, and character you always know me, O king) · *sā tvāṃ yāce prasādyāham ṛtuṃ dehi narādhipa* (conciliating you, I beg: give [me my] fertile season, O lord of men).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Triple qualification — *rūpa, abhijana, śīla* — a courtesan's credential-list recited as a queen's.
 

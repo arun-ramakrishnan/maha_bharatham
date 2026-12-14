@@ -20,7 +20,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** The sage curses Pāṇḍu with the same fate: death in desire.
 
-**Word-by-word:** *akṛtārtham* (unfulfilled) · *māṃ grūra* (me, O cruel one) · *bāṇena āmna mṛgavratam* (struck by arrow in deer-vow) · *tvām api etādṛśaḥ bhāvaḥ kṣipram eva āgamiṣyati* (such a state will swiftly come to you too).
+**Word-by-word:** यः (nom. sg. m. — who) · अकृतार्थम् (acc. sg. m. — unfulfilled: अ + कृत + अर्थ) · हि (indecl. — for) · माम् (acc. sg. — me) · गुरुः (nom. sg. m. — preceptor; printed ग्रूर) · बाणेन (instr. sg. m. — by an arrow) · अम्ना (printed; read अमुना — by this) · मृगव्रतम् (acc. sg. n. — deer-vow; printed मृगन्रतम्) · त्वाम् (acc. sg. — you) · अपि (indecl. — also) · एतादृशः (nom. sg. m. — such) · भावः (nom. sg. m. — state) · क्षिप्रम् (indecl. — swiftly) · एव (indecl. — indeed) · आगमिष्यति (fut. 3 sg. of ā-√gam — will come)
 
 **Imagery, sound & craft:** "Unfulfilled" is the key word: the curse is that desire's moment becomes death.
 
@@ -34,7 +34,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Pāṇḍu, dejected, avoids his wives to escape the curse.
 
-**Word-by-word:** *mṛgavratacāriṇā ṛṣiṇā śaptaḥ* (cursed by the deer-vowed sage) · *viṣaṇṇarūpaḥ* (dejected in appearance) · *śāpaṃ pariharan* (warding off the curse) · *na upasarpati bhārye* (does not approach his wives).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Abstinence as fear: the curse turns love into danger.
 
@@ -48,7 +48,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** He says his recklessness brought this; and the childless have no worlds.
 
-**Word-by-word:** *svacāpalyāt* (through my own impulsiveness) · *idaṃ prāptavān aham* (I have got this) · *na anapatyasya lokāḥ santi iti* (the childless have no worlds).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The self-judgment "recklessness" is honest.
 
@@ -62,7 +62,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** He asks Kuntī to beget sons for him.
 
-**Word-by-word:** *tvam* (you) · *madarthe* (for my sake) · *putrān utpādaya iti* (beget sons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The request is startling and calm.
 
@@ -76,7 +76,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Kuntī bears Yudhiṣṭhira, Bhīma, Arjuna from Dharma, Marut, Indra; Pāṇḍu asks for Mādrī too.
 
-**Word-by-word:** *dharmāt yudhiṣṭhiram* (Yudhiṣṭhira from Dharma) · *mārutāt bhīmasenam* (Bhīmasena from Marut) · *indrāt arjunam* (Arjuna from Indra) · *sapatnī* (co-wife) · *anapatyā brīḍitā sādhvī* (childless, bashful, virtuous).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The three great heroes are named in one breath with their divine fathers.
 
@@ -90,7 +90,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Kuntī shares the rite; Mādrī bears the twins from the Aśvins.
 
-**Word-by-word:** *tathā iti* ("so be it") · *vratam ādideśa* (imparted the rite) · *yamau aśvibhyām* (the twins from the Aśvins).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The twins complete the five.
 
@@ -104,7 +104,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Pāṇḍu desires the adorned Mādrī; on embracing her he dies.
 
-**Word-by-word:** *mādrīṃ tu khalu svālaṅkṛtāṃ dṛṣṭvā* (seeing Mādrī well adorned) · *bhāvam cakre* (conceived desire) · *tāṃ prāpya eva* (just on reaching her) · *videhatvaṃ prāptaḥ* (attained bodilessness).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The curse is fulfilled exactly at the moment of desire.
 
@@ -118,7 +118,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Mādrī mounts the pyre and asks Kuntī to watch the twins.
 
-**Word-by-word:** *citām anvāruroha* (ascended the pyre) · *aryayā apramattayā bhavitavyam* (the noble sister must be watchful).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A wife's last request from the flames.
 
@@ -132,7 +132,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Ascetics bring the five brothers and Kuntī to Hāstinapura.
 
-**Word-by-word:** *paṇcapāṇḍavān saha kuntaryā* (the five Pāṇḍavas with Kuntī) · *hāstinapuraṃ nayanti sma* (led to Hāstinapura).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The return is quiet, mournful.
 
@@ -146,7 +146,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** They report Pāṇḍu's death to Bhīṣma, Dhṛtarāṣṭra, and Vidura.
 
-**Word-by-word:** *yāthātathyam* (truthfully) · *pāṇḍoḥ svargagamanaṃ* (Pāṇḍu's going to heaven) · *nivedayanti sma* (they reported).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Departure to heaven" is the polite form for death.
 
@@ -162,7 +162,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Duryodhana wants to burn the Pāṇḍavas with Kuntī in the lac house.
 
-**Word-by-word:** *jatugṛhe dāhayitukāmaḥ* (desirous of burning in the lac house) · *dhṛtarāṣṭrātmajaḥ* (son of Dhṛtarāṣṭra).
+**Word-by-word:** पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · सह (indecl. — with) · कुन्त्या (instr. sg. f. — Kuntī) · जतुगृहे (loc. sg. n. — in the lac house: जतु + गृह) · दाहयितुकामः (nom. sg. m. — desirous of causing to burn: दाहयितुम् + काम) · धृतराष्ट्रात्मजः (nom. sg. m. — son of Dhṛtarāṣṭra: धृतराष्ट्र + आत्मज) · अभूत् (aor. 3 sg. of √bhū — was)
 
 **Imagery, sound & craft:** The lac house recurs from earlier in the epic: a trap of sweetness.
 
@@ -176,7 +176,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Vidura saves them; Bhīma kills Hiḍimba and begets Ghaṭotkaca on Hiḍimbā.
 
-**Word-by-word:** *mokṣayāmāsa* (rescued) · *hiḍimbaṃ hatvā* (having slain Hiḍimba) · *ghaṭotkacaṃ nāma* (named Ghaṭotkaca).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Rescue, monster, birth: a compressed adventure.
 
@@ -190,7 +190,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** They reach Ekacakrā, win Draupadī, get half the kingdom, dwell in Indraprastha, and beget sons on her.
 
-**Word-by-word:** *kuśalinaḥ* (safe and well) · *svayaṃvare draupadīṃ labdhvā* (having won Draupadī at her svayaṃvara) · *ardharājyaṃ prāpya* (having got half the kingdom) · *indrapastha-nivāsinaḥ* (dwelling in Indraprastha).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The whole arc of the epic's early plot is telescoped into one sentence.
 
@@ -204,7 +204,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** The sons' names continue: Śrutasena and Sahadeva.
 
-**Word-by-word:** *śrutasenaṃ saha deva iti* (Śrutasena and Sahadeva).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The line breaks mid-list.
 
@@ -218,7 +218,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Yudhiṣṭhira marries Devakī and begets Yaudheya.
 
-**Word-by-word:** *śaibyasya kanyām* (Śaibya's daughter) · *devakīm* (Devakī) · *yaudheyam* (Yaudheya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The formula resumes after the Draupadī interlude.
 
@@ -232,7 +232,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Bhīma marries Jalandharā at Vārāṇasī and begets Śarvatrāta.
 
-**Word-by-word:** *vārāṇasyām* (in Vārāṇasī) · *kāśirājakanyām* (Kāśī king's daughter) · *svayaṃvarasthām* (at her svayaṃvara) · *śarvatrātaḥ* (Śarvatrāta).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The sacred city as a wedding site.
 
@@ -246,7 +246,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Arjuna goes to Dvāravatī, marries Kṛṣṇa's sister Subhadrā, and begets Abhimanyu.
 
-**Word-by-word:** *bhagavato vāsudevasya bhaginīm* (the Blessed Lord Vāsudeva's sister) · *subhadrām* (Subhadrā) · *abhimanyuṃ nāma putram* (a son named Abhimanyu).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The friendship with Kṛṣṇa becomes kinship.
 
@@ -260,7 +260,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Nakula marries Reṇumatī of Cedi and begets Niramitra.
 
-**Word-by-word:** *caidyām* (Cedi woman) · *reṇumatīm* (Reṇumatī) · *niramitraṃ nāma* (named Niramitra).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Niramitra" means "without enemy": a hopeful name.
 
@@ -274,7 +274,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Sahadeva marries Vijayā of Madra and begets Suhotra.
 
-**Word-by-word:** *mādrīm eva svayaṃvare* (a Madra woman at her svayaṃvara) · *vijayām* (Vijayā, "victory") · *suhotraṃ nāma* (named Suhotra).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Victory as a bride's name.
 
@@ -288,7 +288,7 @@ The deer-sage curses Pāṇḍu: since you struck me unfulfilled in my deer-vow,
 
 **What happens:** Bhīma's earlier son Ghaṭotkaca and Arjuna's son Irāvant by Ulūpī are recalled.
 
-**Word-by-word:** *pūrvam eva* (even earlier) · *rākṣasyām* (upon the rākṣasī) · *nāgakanyāyām ulūpyām* (upon the Nāga maiden Ulūpī) · *irāvantam* (Irāvant).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The monstrous and serpent wives give the list a mythic tail.
 

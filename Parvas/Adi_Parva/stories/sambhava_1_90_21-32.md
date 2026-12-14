@@ -20,7 +20,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** Duṣyanta threw [the forest] into turmoil, slaying diverse kinds of deer there; and many tiger-prides that had come within arrow-range —
 
-**Word-by-word:** *loḍayām āsa duṣyantaḥ sūdayan vividhān mṛgān* (Duṣyanta threw [the forest] into turmoil, slaying diverse kinds of deer) · *bāṇa-gocara-saṃprāptān tatra vyāghra-gaṇān bahūn* (many tiger-prides there that had come within arrow-range).
+**Word-by-word:** लोडयामास (perf. 3 sg. of caus. √luḍ — agitated) · दुष्यन्तः (nom. sg. m. — Duṣyanta) · सूदयन् (nom. sg. m. pres. ptc. of √sūd — slaying) · विविधान् (acc. pl. m. — various) · मृगान् (acc. pl. m. — deer) · बाणगोचरसंप्राप्तान् (acc. pl. m. — come within arrow range: बाण + गोचर + संप्राप्त; printed संप्राप्तास्) · व्याघ्रगणान् (acc. pl. m. — herds of tigers: व्याघ्र + गण; printed व्याप्र) · बहून् (acc. pl. m. — many)
 
 **Imagery, sound & craft:** *Loḍayām āsa* — he churned: the forest treated as a pot being stirred to its bottom.
 
@@ -34,7 +34,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** Duṣyanta felled [beasts] and pierced [them] through with shafts; some distant ones, the lord of men pierced with arrows —
 
-**Word-by-word:** *pātayām āsa duṣyantaḥ nirbibheda ca sāyakaiḥ* (Duṣyanta felled [them] and pierced [them] through with his shafts) · *dūra-sthān sāyakaiḥ kāṃścit abhinat sa narādhipaḥ* (some distant ones the lord of men pierced with arrows).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Far and near collapse into one skill: distance ceases to protect.
 
@@ -48,7 +48,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** Others that had come close he cut down with his sword; certain antelopes he struck down with his spear, best of the mighty.
 
-**Word-by-word:** *abhyāśam āgatān ca anyān khaṅgena nirakṛntata* (others that had come close he cut down with his sword) · *kāṃścit eṇān samājaghne śaktyā śaktimatāṃ varaḥ* (certain antelopes he struck down with his spear, best of the mighty).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Sword for the near, spear for the antelope: weapon matched to encounter like metre to sense.
 
@@ -62,7 +62,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** A knower of mace-circle doctrine, of boundless valour, he ranged about — with javelins and swords, with brandishings of maces and clubs —
 
-**Word-by-word:** *gadā-maṇḍala-tattva-jñaḥ cacāra amita-vikramaḥ* (a knower of mace-circle doctrine, of boundless valour, he ranged about) · *tomaraiḥ asibhiḥ ca api gadā-musala-kampanaiḥ* (with javelins and swords too, with brandishings of maces and clubs).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Maṇḍala-tattva* — circle-doctrine: violence choreographed as a science with essences.
 
@@ -78,7 +78,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** He ranged about slaying the forest wild beasts and birds there — by the king of wondrous prowess, and by battle-loving warriors —
 
-**Word-by-word:** *cacāra saḥ vinidhvan vai vanyān tatra mṛga-dvijān* (he ranged about slaying the forest wild beasts and birds there) · *rājñā ca adbhuta-vīryeṇa yodhaiḥ ca samara-priyaiḥ* (by the king of wondrous prowess, and by battle-loving warriors).
+**Word-by-word:** चचार (perf. 3 sg. of √car — moved) · सः (nom. sg. m. — he) · विनिध्वनन् (nom. sg. m. pres. ptc. of vi-ni-√dhvan — resounding; printed विनिध्वन्वै) · वन्यान् (acc. pl. m. — wild) · मृगद्विजान् (acc. pl. m. — deer and birds: मृग + द्विज; printed मृगद्धिजान्) · राज्ञा (instr. sg. m. — with the king) · च (indecl. — and) · अद्भुतवीर्येण (instr. sg. m. — of wondrous valor: अद्भुत + वीर्य) · योधैः (instr. pl. m. — with warriors) · च (indecl. — and) · समरप्रियैः (instr. pl. m. — fond of battle: समर + प्रिय)
 
 **Imagery, sound & craft:** *Mṛga-dvijān* — beasts and twice-born (birds): the forest's "twice-borns" share the fate of the wild.
 
@@ -92,7 +92,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** The beast-lords then abandoned that great forest as it was being churned; there, with herds fled and herd-lords slain —
 
-**Word-by-word:** *loḍyamānaṃ mahāraṇyaṃ tatyajuḥ sma mṛga-adhipāḥ* (the beast-lords abandoned that great forest as it was being churned) · *tatra vidruta-yūthāni hata-yūtha-pañini ca* (there, with herds fled and herd-lords slain).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mṛgādhipāḥ* — beast-kings: a rival monarchy abdicating its realm at a hunt.
 
@@ -106,7 +106,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** The deer-herds, from agitation, made sound here and there; having gone also to dried-up rivers, worn thin by water-despair —
 
-**Word-by-word:** *mṛga-yūthāni atha autsukyāt śabdaṃ cakruḥ tataḥ tataḥ* (the deer-herds, from agitation, made sound here and there) · *śuṣkāḥ ca api nadīḥ gatvā jala-nairāśya-karśitāḥ* (having gone also to dried-up rivers, worn thin by water-despair).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Jala-nairāśya* — water-despair: thirst given a psychology, hope's failure made a bodily state.
 
@@ -120,7 +120,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** Hearts exhausted by exertion, they fell, senseless; overcome by hunger and thirst, and weary, fallen upon the ground —
 
-**Word-by-word:** *vyāyāma-kkānta-hṛdayāḥ patanti sma vicetasaḥ* (hearts exhausted by exertion, they fell, senseless) · *kṣut-pipāsā-parītāḥ ca śrāntāḥ ca patitāḥ bhuvi* (overcome by hunger and thirst, and weary, fallen upon the ground).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verbs of collapsing pile up — *patanti, patitāḥ* — animals dropping like struck fruit.
 
@@ -136,7 +136,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** Some [beasts] there were eaten by hungry tiger-men; some forest-rangers, having kindled fire then and cooked [them] —
 
-**Word-by-word:** *kecit tatra nara-vyāghraiḥ abhakṣayanta bubhukṣitaiḥ* (some there were eaten by hungry tiger-men) · *kecit agnim atha utpādya saṃsādhya ca vane-carāḥ* (some forest-rangers, having kindled fire then and cooked [them]).
+**Word-by-word:** केचित् (nom. pl. m. — some) · नरव्याघ्रैः (instr. pl. m. — by tiger-like men: नर + व्याघ्र) · अभक्षयन्त (imperf. 3 pl. of √bhakṣ — ate) · बुभुक्षितैः (instr. pl. m. — hungry) · केचित् (nom. pl. m. — some) · अग्निम् (acc. sg. m. — fire) · अथ (indecl. — then) · उत्पाद्य (gerund of ut-√pad — having produced) · संसाध्य (gerund of sam-√sādh — having cooked) · च (indecl. — and) · वनेचराः (nom. pl. m. — forest-dwellers: वने + चर)
 
 **Imagery, sound & craft:** *Nara-vyāghra* — man-tigers: the hunters take the beasts' title as they take their flesh.
 
@@ -150,7 +150,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** Ate the meats, having cut them up duly then. There certain powerful rutting wild [elephants], wounded by weapons —
 
-**Word-by-word:** *bhakṣayanti sma māṃsāni prakṛtya vidhivat tadā* (ate the meats, having cut them up duly then) · *tatra kecit gajāḥ mattāḥ balinaḥ śastra-vikṣatāḥ* (there certain powerful rutting elephants, wounded by weapons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vidhivat* — duly, ritually: even butchery keeps its procedure amid the rout.
 
@@ -164,7 +164,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** Having curled up their trunk-tips, afraid, they fled swiftly; voiding dung and urine, streaming much blood —
 
-**Word-by-word:** *saṃkocya agra-karān bhītāḥ prādravanti sma vegitāḥ* (having curled up their trunk-tips, afraid, they fled swiftly) · *śakṛt-mūtraṃ sṛjantaḥ ca kṣarantaḥ śoṇitaṃ bahu* (voiding dung and urine, streaming much blood).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Trunks curled, bowels voided, blood streaming: terror written on the great bodies without euphemism.
 
@@ -178,7 +178,7 @@ Duṣyanta threw that forest into turmoil, slaying diverse kinds of deer and man
 
 **What happens:** Those foremost wild elephants there trampled many men. That forest, enveloped by the army-cloud with arrow-showers, strewn with deer, with beast-lords slain by the king, shone forth.
 
-**Word-by-word:** *vanyā gaja-varāḥ tatra mṛdnanti manujān bahūn* (those foremost wild elephants there trampled many men) · *tat vanaṃ bala-meghena śara-dhāreṇa saṃvṛtam vyarocata mṛga-ākīrṇa rājñā hata-mṛgādhipam* (that forest, enveloped by the army-cloud with arrow-showers, strewn with deer, with beast-lords slain by the king, shone forth).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bala-megha* — army-cloud raining arrows; and the devastation *vyarocata*, shone: splendour worded as illumination.
 

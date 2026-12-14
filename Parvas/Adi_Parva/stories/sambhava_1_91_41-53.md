@@ -20,7 +20,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** With Bhāruṇḍa-Sāman songs and with Atharvaśiras-risen [recitations], by self-controlled, well-disciplined [ones], that hermitage shone then.
 
-**Word-by-word:** *bhāruṇḍa-sāma-gītābhir atharva-śiraso-dgataih* (with Bhāruṇḍa Sāman melodies and [recitations] risen from the Atharvaśiras) · *yatātmabhiḥ suniyataih śuśubhe sa tadā āśramaḥ* (by self-controlled, well-disciplined [sages] that hermitage shone then).
+**Word-by-word:** भारुण्डसामगीताभिः (instr. pl. f. — with chants of the Bhāruṇḍa Sāman: भारुण्ड + सामन् + गीता) · अथर्वशिरसोद्गतैः (instr. pl. m. — come forth from the Atharvaśiras: अथर्वशिरस् + उद्गत) · यतात्मभिः (instr. pl. m. — with self-controlled ones: यत + आत्मन्) · सुनियतैः (instr. pl. m. — well-disciplined) · शुशुभे (perf. 3 sg. of √śubh — shone) · सः (nom. sg. m. — that) · तदा (indecl. — then) · आश्रमः (nom. sg. m. — hermitage)
 
 **Imagery, sound & craft:** Song-names open the verse — Bhāruṇḍa Sāman, Atharvaśiras — the grove is identified by its repertoire before its residents.
 
@@ -34,7 +34,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** Foremost in the Atharvaveda, singers of the Pūgayajñiya Sāmans — they used to utter the Saṃhitā joined with *pada* and *krama*.
 
-**Word-by-word:** *atharva-veda-pravarāḥ pūga-yajñiya-sāmagāḥ* (foremost masters of the Atharvaveda, singers of the Pūgayajñiya Sāmans) · *saṃhitām īrayanti sma pada-krama-yutāṃ tu te* (they chanted the Saṃhitā complete with *pada* and *krama* recitations).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pada-krama-yutām*, "joined with word-and-step," makes recitation a gait: text walked correctly, syllable by syllable.
 
@@ -48,7 +48,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** Resounding with other twice-born joined with speech-cultivation and utterances — that illustrious [hermitage] shone like another Brahmā-world…
 
-**Word-by-word:** *śabda-saṃskāra-saṃyuktair uktibhiś cāparaiḥ dvijaiḥ* (with other Brahmins joined with perfected phonetic articulation and utterances) · *nāditaḥ sa babhau śrīmān brahma-loka iva aparaḥ* (resounding, that illustrious [one] shone like a second Brahmā-world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Śabda-saṃskāra*, speech-cultivation, is the grove's polish: sound itself refined by discipline.
 
@@ -64,7 +64,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** By knowers of sacrifice-arrangement, and by masters of *krama* and phonetics, endowed with logic-and-truth-and-Self-knowledge, gone-to-the-Veda's-far-shore…
 
-**Word-by-word:** *yajña-saṃstara-vidbhiś ca krama-śikṣā-viśāradaiḥ* (by experts in the arrangement of sacrifices, masters of *krama* recitation and phonetics) · *nyāya-tattva-ātma-vijñāna-sampannair veda-pāragaiḥ* (by [scholars] endowed with logic, truth, and direct knowledge of the Self, gone to the Veda's far shore).
+**Word-by-word:** यज्ञसंस्तरविद्भिः (instr. pl. m. — knowing the arrangements of sacrifice: यज्ञ + संस्तर + विद्; printed विदद्भिश्व) · क्रमशिक्षाविशारदैः (instr. pl. m. — skilled in orderly recitation: क्रम + शिक्षा + विशारद) · न्यायतत्त्वात्मविज्ञानसंपन्नैः (instr. pl. m. — accomplished in knowledge of the self and principles of logic: न्याय + तत्त्व + आत्म + विज्ञान + संपन्न; printed संपन्नैव्) · वेदपारगैः (instr. pl. m. — gone beyond the Vedas: वेद + पारग)
 
 **Imagery, sound & craft:** The compounds climb from ritual arrangement through phonetics to *ātma-vijñāna*: technique ascending to self-knowledge in one instrumental string.
 
@@ -78,7 +78,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** By masters in gathering-and-integration of diverse injunctions, and by knowers of particular workings, given wholly to liberation-*dharma*.
 
-**Word-by-word:** *nānā-vākya-samāhāra-samavāya-viśāradaiḥ* (by masters of the synthesis and integration of diverse scriptural injunctions) · *viśeṣa-kārya-vidbhiś ca mokṣa-dharma-parāyaṇaiḥ* (and by knowers of specialized contemplative fruits, devoted to the *dharma* of liberation).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Hermeneutics stands beside soteriology: joining texts (*samavāya*) next to joining the Self's release (*mokṣa*).
 
@@ -92,7 +92,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** By those gone to knowledge of thesis, objection, conclusion, highest matter — knowers of word, metre, etymology — masters in time-knowledge…
 
-**Word-by-word:** *sthāpanā-ākṣepa-siddhānta-paramārtha-jñatāṃ gataiḥ* (by those who had attained knowledge of thesis, objection, conclusion, and supreme reality) · *śabda-chando-nirukta-jñaiḥ kāla-jñāna-viśāradaiḥ* (by masters of grammar, metrics, and etymology, experts in time-reckoning).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sthāpanā-ākṣepa-siddhānta* — proposition, objection, conclusion — the dialectic triad compressed into one compound's gait.
 
@@ -106,7 +106,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** By knowers of substance, action, quality, and by knowers of effect-and-cause, and by knowers of bird-and-monkey cries, resorting to Vyāsa's books…
 
-**Word-by-word:** *dravya-karma-guṇa-jñaiś ca kārya-kāraṇa-vedibhiḥ* (by knowers of substance, action, and quality, discerners of cause and effect) · *pakṣi-vānara-ruta-jñaiś ca vyāsa-grantha-samāśrataih* (by interpreters of the cries of birds and monkeys, grounded in Vyāsa's treatises).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Ontology (*dravya-karma-guṇa*) descends to omen-lore (*rutas*, bird-cries): the catalogue refuses to sort high from low knowledge — all are heard on this bank.
 
@@ -122,7 +122,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** And he heard the sound uttered by chiefs in diverse *śāstra*s, and echoed all round by foremost Lokāyatikas.
 
-**Word-by-word:** *nānā-śāstra-mukhyeś ca śuśrāva svanam īritam* (and he heard the resounding discourse of foremost masters of diverse *śāstra*s) · *lokāyatika-mukhyaiś ca samantād anunāditam* (echoed on every side by foremost Lokāyatikas).
+**Word-by-word:** नानाशास्त्रेषु (loc. pl. n. — in various scriptures: नाना + शास्त्र; printed नानाशासख्रेषु) · मुख्यः (nom. sg. m. — chief) · च (indecl. — and) · शुश्राव (perf. 3 sg. of √śru — heard) · स्वनम् (acc. sg. m. — sound) · ईरितम् (acc. sg. m. — uttered) · लोकायतिकमुख्यैः (instr. pl. m. — with foremost materialists: लोकायतिक + मुख्य) · च (indecl. — and) · समन्तात् (indecl. — all around) · अनुनादितम् (acc. sg. m. — resounded)
 
 **Imagery, sound & craft:** Even the Lokāyatikas — materialists — resound here: disputation's dissenting school is within earshot of the Veda.
 
@@ -136,7 +136,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** And here and there the slayer of enemy heroes beheld foremost Brahmins, disciplined, sharp-vowed, intent on muttering and offering.
 
-**Word-by-word:** *tatra tatra ca vipreṇdrān niyatān saṃśita-vratān* (here and there foremost Brahmins, disciplined, vow-sharpened) · *japa-homa-parān viprān dadarśa paravīra-hā* (devoted to *japa* and fire-oblations, the slayer of enemy heroes beheld).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃśita-vrata*, "sharpened vows," borrows the warrior's whetstone for the ascetic's resolve — the king watches his own idiom transferred.
 
@@ -150,7 +150,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** Variegated, charming seats — the earth-lord, having seen [them] carefully arranged, came to wonder.
 
-**Word-by-word:** *āsanāni vicitrāṇi rucirāṇi mahīpatiḥ* (the lord of the earth [beheld] variegated, charming seats) · *prayatna-upahitāni sma dṛṣṭvā vismayam āgamat* (having seen [them] carefully arranged, came to wonder).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Furniture becomes the wonder's object: prepared seats, each placed with care (*prayatna-upahitāni*).
 
@@ -164,7 +164,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** And beholding the worship performed by Brahmins at the god-shrines, that best of kings thought himself standing in Brahmā's realm.
 
-**Word-by-word:** *devatā-āyatanānāṃ ca prekṣya pūjāṃ kṛtāṃ dvijaiḥ* (beholding the worship of the god-shrines performed by the Brahmins) · *brahma-loka-stham ātmānaṃ mene sa nṛpa-sattamaḥ* (that foremost of kings deemed himself standing in the realm of Brahmā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mene*, "he deemed/thought": placement in Brahmā's world is an act of judgment, not enchantment — the king reasons himself heavenward.
 
@@ -180,7 +180,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** He — that auspicious foremost hermitage guarded by Kāśyapa's austerity, joined with penance-grove virtues — gazing, was not sated.
 
-**Word-by-word:** *sa kāśyapa-tapo-guptam āśrama-pravaraṃ śubham* (that auspicious foremost hermitage protected by Kāśyapa's austerity) · *na atṛpyat prekṣamāṇo vai tapovana-guṇaiḥ yutam* (gazing, he could not look his fill, [it] endowed with penance-grove virtues).
+**Word-by-word:** सः (nom. sg. m. — he) · काश्यपतपोगुप्तम् (acc. sg. m. — protected by the austerity of Kaśyapa: काश्यप + तपस् + गुप्त) · आश्रमप्रवरम् (acc. sg. m. — excellent hermitage) · शुभम् (acc. sg. m. — auspicious) · न (indecl. — not) · अतृप्यत् (imperf. 3 sg. of √tṛp — was not satisfied) · प्रेक्षमाणः (nom. sg. m. pres. ptc. of pra-√īkṣ — looking) · वै (indecl. — indeed) · तपोवनगुणैः (instr. pl. m. — with virtues of the ascetic grove: तपोवन + गुण) · युतम् (acc. sg. m. — endowed)
 
 **Imagery, sound & craft:** *Na atṛpyat*, "he was not sated": the eye's appetite mirrors the body's earlier unsatedness — but here it is sight, not desire, that hungers.
 
@@ -194,7 +194,7 @@ With the melodies of Bhāruṇḍa Sāman chants and recitations rising from the
 
 **What happens:** He, slayer of foes, with minister and priest, entered Kāśyapa's abode — surrounded all round by great-vowed, austerity-rich seers — secluded, exceedingly charming, auspicious.
 
-**Word-by-word:** *sa kāśyapasya āyatanaṃ mahāvratair vṛtaṃ samantād ṛṣibhis tapodhanaiḥ* (that [slayer of foes] entered Kāśyapa's abode, surrounded on all sides by great-vowed austerity-rich sages) · *viveśa sa-amātya-purohito 'rihā viviktam atyarthamano-haraṃ śubham* (with minister and priest, [that foe-slayer entered the] secluded, exceedingly enchanting, auspicious [abode]).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The long rolling metre of the closing verse lengthens the step itself: entry takes a full breath.
 

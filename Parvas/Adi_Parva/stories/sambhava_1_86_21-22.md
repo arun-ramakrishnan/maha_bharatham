@@ -18,7 +18,7 @@ Yayāti completes the rule he has been expounding to the falling king's would-be
 
 **What happens:** "A task there, first, [is] a dharma-task, which does not obstruct wealth-and-pleasure — that [is] dharma."
 
-**Word-by-word:** *kāryaṃ tatra prathamaṃ dharma-kārya* (there a task first — a dharma-task) · *yan no virudhyād artha-kāmau sa dharmaḥ* (which does not obstruct wealth and pleasure — that is dharma).
+**Word-by-word:** कार्यम् (nom. sg. n. — to be done) · तत्र (indecl. — therein) · प्रथमम् (indecl. — first) · धर्मकार्यम् (nom. sg. n. — dharma-work: धर्म + कार्य) · यत् (nom. sg. n. — which) · नः (acc. pl. — us) · विरुध्यात् (opt. 3 sg. of vi-√rudh — would oppose; printed विरुध्याद्) · अर्थकामौ (nom. dual m. — wealth and desire) · सः (nom. sg. m. — that) · धर्मः (nom. sg. m. — dharma)
 
 **Imagery, sound & craft:** A single sparing line does the whole adjudication: *prathamam* sets the order, *na virudhyāt* sets the test.
 
@@ -32,7 +32,7 @@ Yayāti completes the rule he has been expounding to the falling king's would-be
 
 **What happens:** "Speaking thus, to King Yayāti, the best of kings Vasumanas spoke to him."
 
-**Word-by-word:** *bruvāṇam evaṃ nṛpatiṃ yayātiṃ* (to King Yayāti speaking thus) · *nṛpottamo vasumān abravīt tam* (Vasumanas, best of kings, spoke to him).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The frame narrator's *evaṃ bruvāṇam* pivots from doctrine back to dialogue — one hinge-line, no ornament.
 

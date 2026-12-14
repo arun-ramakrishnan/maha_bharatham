@@ -20,7 +20,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** Yayāti said: "I am Yayāti, son of Nahuṣa, father of Pūru; through disdain for all beings, fallen from the worlds of gods, perfected ones, and seers, fallen away, I plunge down, of depleted merit."
 
-**Word-by-word:** *ahaṃ yayātiḥ nāhuṣasya putraḥ pūroḥ pitā sarva-bhūta-avamanāt* (I am Yayāti, son of Nahuṣa, father of Pūru, through disdain for all beings) · *prabhraṃśitaḥ sura-siddha-ṛṣi-lokāt parityutaḥ prapatāmi alpa-puṇyaḥ* (fallen from the worlds of gods, perfected ones, and seers, fallen away, I plunge down, of depleted merit).
+**Word-by-word:** अहम् (printed अहं; nom. sg. — I) · ययातिः (printed ययातिर्नहुषस्य; nom. sg. m. — Yayāti) · नहुषस्य (gen. sg. m. of नहुष — of Nahuṣa) · पुत्रः (nom. sg. m. — son) · पूरोः (gen. sg. m. of पूरु — of Pūru) · पिता (nom. sg. m. — father) · सर्वभूतावमानात् (abl. sg. m. — through disdain for all beings: सर्व all + भूत beings + अवमान disdain) · प्रभ्रंशितः (nom. sg. m. — fallen) · सुरसिद्धर्षिलोकात् (abl. sg. m. — from the world of gods, perfected ones, and seers: सुर god + सिद्ध perfected + ऋषि seer + लोक world) · परिच्युतः (nom. sg. m. — fallen away) · प्रपतामि (pres. 1 sg. of प्र + √पत् — I plunge down) · अल्पपुण्यः (nom. sg. m. — of small merit: अल्प little + पुण्य merit)
 
 **Imagery, sound & craft:** *Alpa-puṇyaḥ* — of little merit: the fall stated as arithmetic.
 
@@ -34,7 +34,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "For I am senior in years to you; therefore I do not make salutation to you. Who is elder by learning, by austerity, or by birth — he is venerable to the twice-born."
 
-**Word-by-word:** *ahaṃ hi pūrvāḥ vayasā bhavadbhyas tena abhivādaṃ bhavatāṃ na prayuñce* (for I am senior in years to you; therefore I do not offer salutation to you) · *yaḥ vidyayā tapasā janmanā vā vṛddhaḥ saḥ pūjyaḥ bhavati dvijānām* (who is elder by learning, austerity, or birth — he is venerable to the twice-born).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three elders named — learning, austerity, birth: seniority disaggregated into its kinds.
 
@@ -48,7 +48,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** Aṣṭaka said: "You spoke: who is advanced in years — he, O king, is not declared superior on that account alone. Who is matured in learning and austerity — he alone is venerable to the twice-born."
 
-**Word-by-word:** *avādīḥ tvaṃ vayasā yaḥ pravṛddhaḥ saḥ vai rājan na abhyadhikaḥ kathyate ca* (you spoke: who is advanced in years, he O king is not declared superior on that account alone) · *yaḥ vidyayā tapasā sampravṛddhaḥ saḥ eva pūjyaḥ bhavati dvijānām* (who is matured in learning and austerity — he alone is venerable to the twice-born).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sampravṛddha* — fully grown: maturity redefined from years to cultivation.
 
@@ -64,7 +64,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** Yayāti said: "What is counter to actions they call sin; that hell-world abides in the unbending [mind]. The good do not follow this way of the wicked; and as they were consonant [with the good], so were [the sages]."
 
-**Word-by-word:** *pratikūlaṃ karmaṇāṃ pāpam āhuḥ tat vartate apravaṇe pāpa-lokyam* (what is counter to actions they call sin; that hell-world abides in the unbending mind) · *santaḥ asatāṃ na anuvartanti ca etat yathā ca eṣām anukūlāḥ tathā āsan* (the good do not follow this way of the wicked; and as they were consonant, so were they).
+**Word-by-word:** प्रतिकूलम् (printed प्रतिकूलं; acc. sg. n. — contrary) · कर्मणाम् (gen. pl. n. — of actions) · पापम् (acc. sg. n. — sin) · आहुः (printed आहुस्तद्धर्तते; perf. 3 pl. — they call) · तत् (printed तद्धर्तते; nom. sg. n. — that) · वर्तते (printed हर्तते; pres. 3 sg. middle of √वृत् — abides) · अप्रवणे (loc. sg. n. — in the unbending mind) · पापलोक्यम् (nom. sg. n. — the sinful hell-world: पाप sin + लोक world) · सन्तः (printed सन्तोऽसतां; nom. pl. m. — the good) · असताम् (gen. pl. m. — of the wicked) · न (indecl. — not) · अनुवर्तन्ति (printed नानुवर्तन्ति; pres. 3 pl. of अनु + √वृत् — follow) · च (printed चैतत् = च + एतत्; indecl. — and) · एतत् (acc. sg. n. — this) · यथा (indecl. — as) · च (printed चैषाम् = च + एषाम्; indecl. — and) · एषाम् (gen. pl. m. — of them) · अनुकूलाः (printed अनुकूलास्तथा; nom. pl. m. — favourable) · तथा (indecl. — so) · आसन् (printed आसन्; imperf. 3 pl. of √अस् — they were)
 
 **Imagery, sound & craft:** *Pratikūla/anukūla* — counter/consonant: morality as orientation of a current.
 
@@ -78,7 +78,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Vast wealth of mine there was; that is gone; striving, I am not one to regain it. Thus discerning, who abides intent on his own good — that living one knows."
 
-**Word-by-word:** *abhūt dhanaṃ me vipulaṃ gataṃ tat viceṣṭamānaḥ na adhigantā tat asmi* (vast wealth of mine there was; that is gone; striving, I am not one to regain it) · *evaṃ pradhārya ātma-hite nivisṭaḥ yaḥ vartate saḥ vijānāti jīvaḥ* (thus discerning, who abides intent on his own good — that living one knows).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Merit as *dhana*, wealth: the fall narrated as bankruptcy, striving after insolvency.
 
@@ -92,7 +92,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Who, greatly wealthy, sacrifices with good sacrifices; who is disciplined in intellect in all sciences; having studied the Vedas, having yoked his body with austerity — that man, delusion gone, goes to heaven."
 
-**Word-by-word:** *mahā-dhanaḥ yaḥ yajate su-yajñaiḥ yaḥ sarva-vidyāsu vinīta-buddhiḥ* (who, greatly wealthy, sacrifices with good sacrifices; who is disciplined in intellect in all sciences) · *vedān adhītya tapasā yojya dehaṃ divaṃ saḥ yāyāt puruṣaḥ vīta-mohaḥ* (having studied the Vedas, having yoked his body with austerity — that man, delusion gone, goes to heaven).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three credentials stacked — wealth, study, austerity — the heaven-pageant's admission list.
 
@@ -106,7 +106,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Many manifold states exist in the living world, fate-dependent, with striving's authority destroyed. Having attained each in turn there, the steadfast one should not be struck down, holding by his own insight: 'destiny is stronger.'"
 
-**Word-by-word:** *nānā-bhāvāḥ bahavaḥ jīva-loke daiva-adhīnāḥ naṣṭa-ceṣṭā-adhikārāḥ* (many manifold states exist in the living world, fate-dependent, with striving's authority destroyed) · *tat tat prāpya na vihanyeta dhīraḥ diṣṭaṃ balīyaḥ iti matvā ātma-buddhyā* (having attained each in turn, the steadfast one should not be struck down, holding by his own insight: destiny is stronger).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Naṣṭa-ceṣṭā-adhikārāḥ* — striving's jurisdiction annulled: fate as a court that has dissolved the defendant.
 
@@ -122,7 +122,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "For a creature, whether pleasure or pain, obtains [it] fate-dependent, not by his own power. Therefore, deeming destiny mighty, one should neither burn with grief nor exult in any way."
 
-**Word-by-word:** *sukhaṃ hi jantuḥ yadi vā api duḥkhaṃ daiva-adhīnaṃ vindate na ātma-śaktyā* (a creature, whether pleasure or pain, obtains fate-dependent, not by his own power) · *tasmāt diṣṭaṃ balavat manyamānaḥ na saṃjvaret na api hṛṣyet kathaṃcit* (therefore, deeming destiny mighty, one should neither burn with grief nor exult in any way).
+**Word-by-word:** सुखम् (printed सुखं; acc. sg. n. — pleasure) · हि (indecl. — indeed) · जन्तुः (printed जन्तुर्यदि; nom. sg. m. — a creature) · यदि (indecl. — if) · वा (printed वाऽपि = वा + अपि; indecl. — or) · अपि (indecl. — even) · दुःखम् (printed दुःखं; acc. sg. n. — pain) · दैवाधीनम् (printed दैवाधीनं; acc. sg. n. — dependent on fate: दैव fate + अधीन dependent) · विन्दते (pres. 3 sg. middle of √विद् — obtains) · न (indecl. — not) · आत्मशक्त्या (instr. sg. f. — by his own power: आत्मन् self + शक्ति power) · तस्मात् (printed तस्मादिष्टं; abl. sg. n. of तद् — therefore) · दिष्टम् (printed इष्टं; acc. sg. n. — destiny) · बलवत् (printed बलवन्; acc. sg. n. — mighty) · मन्यमानः (printed मन्यमानो; pres. ppl. nom. sg. m. of √मन् — deeming) · न (indecl. — not) · संज्वरेत् (printed संज्वरेन्; opt. 3 sg. of सम् + √ज्वर् — should burn with grief) · न (indecl. — not) · अपि (printed नापि = न + अपि; indecl. — also) · हृष्येत् (opt. 3 sg. of √हृष् — should exult) · कथंचित् (printed करथंचित्; indecl. — in any way)
 
 **Imagery, sound & craft:** *Saṃjvaret* — burn with grief: sorrow as fever, regulated by the destiny-calculus.
 
@@ -136,7 +136,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Let [the sage] neither burn in sorrows nor exult in pleasures; let the steadfast ever walk in equanimity. Deeming destiny stronger, let him neither burn nor exult in any way."
 
-**Word-by-word:** *duḥkhaiḥ na tapyet na sukhaiḥ prahṛṣyet samena varteta sadā eva dhīraḥ* (let him neither burn in sorrows nor exult in pleasures; let the steadfast ever walk in equanimity) · *diṣṭaṃ balīyaḥ iti manyamānaḥ na saṃjvaret na api hṛṣyet kathaṃcit* (deeming destiny stronger, let him neither burn nor exult in any way).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Samena varteta* — walk in the level: equanimity as gait, a path kept level.
 
@@ -150,7 +150,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "In fear I am never bewildered, O Aṣṭaka; no mental torment of mine exists at all. As the Ordainer would dispose me in the world, so, firmly holding, shall I be."
 
-**Word-by-word:** *bhaye na muhyāmi aṣṭaka ahaṃ kadācit santāpaḥ me mānasaḥ na asti kaścit* (in fear I am never bewildered, O Aṣṭaka; no mental torment of mine exists at all) · *dhātā yathā māṃ vidadhīta loke dhruvaṃ tathā ahaṃ bhavita iti matvā* (as the Ordainer would dispose me in the world, so firmly holding, shall I be).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dhātā* — the Ordainer: fate given a craftsman's hand shaping a lot like clay.
 
@@ -166,7 +166,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Sweat-born, egg-born, and sprout-born, reptiles, worms, and fishes in the waters; likewise stones, grasses, and timber — all, on destiny's exhaustion, attain their own nature."
 
-**Word-by-word:** *saṃsveda-jāḥ aṇḍa-jāḥ ca udbhidāḥ ca sarīsṛpāḥ kṛmayaḥ atha apsu matsyāḥ* (sweat-born, egg-born, and sprout-born, reptiles, worms, and fishes in the waters) · *tathā aśmanaḥ tṛṇa-kāṣṭhaṃ ca sarve diṣṭa-kṣaye svāṃ prakṛtiṃ bhajanti* (likewise stones, grasses, and timber — all, on destiny's exhaustion, attain their own nature).
+**Word-by-word:** संस्वेदजाः (printed संस्वेदजा; nom. pl. m. — sweat-born: संस्वेद sweat + ज born) · अण्डजाः (printed अण्डजाश्च; nom. pl. m. — egg-born: अण्ड egg + ज born) · च (indecl. — and) · उद्भिदः (printed उद्धिदः in चोद्धिदश्च; nom. pl. m. — sprout-born) · च (indecl. — and) · सरीसृपाः (nom. pl. m. — reptiles) · कृमयः (printed कृमयोऽथाप्सु; nom. pl. m. — worms) · अथ (indecl. — and then) · अप्सु (loc. pl. f. — in the waters) · मत्स्याः (nom. pl. m. — fishes) · तथा (printed तथाश्मनस्तृण; indecl. — likewise) · अश्मनः (nom. pl. m. — stones) · तृणकाष्ठम् (printed तृणकाष्ठं; nom. sg. n. — grasses and timber: तृण grass + काष्ठ wood) · च (indecl. — and) · सर्वे (printed सवे; nom. pl. m. — all) · दिष्टक्षये (loc. sg. m. — at the exhaustion of destiny: दिष्ट destiny + क्षय exhaustion) · स्वाम् (printed स्वां; acc. sg. f. — their own) · प्रकृतिम् (printed प्रकृतिं; acc. sg. f. — nature) · भजन्ति (pres. 3 pl. of √भज् — attain)
 
 **Imagery, sound & craft:** The birth-catalogue — sweat, egg, sprout — levels king and worm under one expiry.
 
@@ -180,7 +180,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Having understood the impermanence of pleasure and pain, why should I, O Aṣṭaka, resort to anguish? What indeed should I do, and having done what not burn? Therefore, vigilant, I avoid torment."
 
-**Word-by-word:** *anitya-tāṃ sukha-duḥkhasya buddhvā kasmāt santāpam aṣṭaka ahaṃ bhajeyam* (having understood the impermanence of pleasure and pain, why, O Aṣṭaka, should I resort to anguish?) · *kiṃ kuryāṃ vai kiṃ ca kṛtvā na tapye tasmāt santāpaṃ varjayāmi apramattaḥ* (what should I do, and having done what not burn? Therefore, vigilant, I avoid torment).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Apramattaḥ* — vigilant, unslack: torment refused by attention, not by numbness.
 
@@ -194,7 +194,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** Vaiśampāyana said: "To King Yayāti speaking thus, Aṣṭaka then questioned again — [his] maternal grandfather, endowed with all virtues, abiding there in the heaven-world as was fitting."
 
-**Word-by-word:** *evaṃ bruvāṇaṃ nṛpatiṃ yayātim atha aṣṭakaḥ punar eva anvapṛcchat* (to King Yayāti speaking thus, Aṣṭaka then questioned again) · *mātāmahaṃ sarva-guṇa-upapannaṃ tatra sthitaṃ svarga-loke yathāvat* (his maternal grandfather, endowed with all virtues, abiding there in the heaven-world as was fitting).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mātāmaha* — mother's father: kinship named inside the philosophy as the question's ground.
 
@@ -208,7 +208,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** Aṣṭaka said: "Whatever worlds, foremost, O lord of kings, were enjoyed by you, and whatever time [in each], accurately — tell me all those, O king, as you should; for you expound dharmas like a Knower of the Field."
 
-**Word-by-word:** *ye ye lokāḥ pārthiva-indra-pradhānāḥ tvayā bhuktāḥ yaṃ ca kālaṃ yathāvat* (whatever foremost worlds were enjoyed by you, and whatever time, accurately) · *tān me rājan brūhi sarvān yathāvat kṣetra-jña-vat bhāṣase tvaṃ hi dharmān* (tell me all those, O king, as you should; for you expound dharmas like a Knower of the Field).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kṣetra-jña-vat* — like a field-knower: the body/field doctrine borrowed as a compliment of exactness.
 
@@ -224,7 +224,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** Yayāti said: "Here I was a universal sovereign; thence I conquered mighty worlds. There I dwelt a full thousand years; thence I attained a still higher world."
 
-**Word-by-word:** *rājā aham āsam iha sārvabhaumaḥ tataḥ lokān mahataḥ ca ajayaṃ vai* (here I was a universal sovereign; thence I conquered mighty worlds) · *tatra avasaṃ varṣa-sahasra-mātraṃ tataḥ lokaṃ param asmi abhyupetaḥ* (there I dwelt a full thousand years; thence I attained a still higher world).
+**Word-by-word:** राजा (nom. sg. m. — king) · अहम् (printed राजाऽहमासम्; nom. sg. — I) · आसम् (imperf. 1 sg. of √अस् — was) · इह (indecl. — here) · सार्वभौमः (printed सार्वभौमस्ततः; nom. sg. m. — universal sovereign: सर्व all + भूमि earth) · ततः (indecl. — thence) · लोकान् (printed लोकान्महतश्च; acc. pl. m. — worlds) · महतः (acc. pl. m. — mighty) · च (indecl. — and) · अजयम् (printed चाजयं; imperf. 1 sg. of √जि — I conquered) · वै (indecl. — indeed) · तत्र (indecl. — there) · अवसम् (printed अवसं; imperf. 1 sg. of √वस् — I dwelt) · वर्षसहस्रमात्रम् (acc. sg. n. — a full thousand years: वर्ष year + सहस्र thousand + मात्र measure) · ततः (indecl. — thence) · लोकम् (printed लोकं; acc. sg. m. — world) · परम् (printed परमस्म्यभ्युपेतः; acc. sg. m. — higher) · अस्मि (pres. 1 sg. of √अस् — I am) · अभ्युपेतः (nom. sg. m. — gone to, attained)
 
 **Imagery, sound & craft:** *Varṣa-sahasra-mātraṃ* — a mere thousand years: duration flattened by repetition in the next verses.
 
@@ -238,7 +238,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Next, the lovely city of Puruhūta, thousand-doored, a hundred yojanas long — I dwelt there a full thousand years; thence I attained a still higher world."
 
-**Word-by-word:** *tataḥ purīṃ puruhūtasya ramyāṃ sahasra-dvārāṃ śata-yojana-āyatām* (next, the lovely city of Puruhūta, thousand-doored, a hundred yojanas long) · *adhyavasam varṣa-sahasra-mātraṃ tataḥ lokaṃ param asmi abhyupetaḥ* (I dwelt there a full thousand years; thence I attained a still higher world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Indra's city measured in gates and yojanas: heaven inventoried like a fortress.
 
@@ -252,7 +252,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Next, having reached the divine, ageless world of Prajāpati, lord of worlds, hard to attain — there I dwelt a full thousand years; thence I attained a still higher world."
 
-**Word-by-word:** *tataḥ divyam ajaraṃ prāpya lokaṃ prajāpateḥ loka-pateḥ durāpam* (next, having reached the divine, ageless world of Prajāpati, lord of worlds, hard to attain) · *tatra avasaṃ varṣa-sahasra-mātraṃ tataḥ lokaṃ param asmi abhyupetaḥ* (there I dwelt a full thousand years; thence I attained a still higher world).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Durāpam* — hard to attain: scarcity named at the creator's own door.
 
@@ -268,7 +268,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "And in the God of gods' abode, sporting through the worlds, I dwelt at will — honoured by all the Thirty gods, equal in power and splendour to the lords."
 
-**Word-by-word:** *saḥ deva-devasya niveśane ca vihatya lokān avasaṃ yathā-iṣṭam* (and in the God of gods' abode, sporting through the worlds, I dwelt at will) · *saṃpūjyamānaḥ tridaśaiḥ samastaiḥ tulya-prabhava-dyutiḥ īśvarāṇām* (honoured by all the Thirty gods, equal in power and splendour to the lords).
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · देवदेवस्य (gen. sg. m. — of the god of gods: देव god + देव god) · निवेशने (loc. sg. n. — in the abode) · च (indecl. — and) · विहत्य (printed विहत्य; gerund — ranging through; for विहृत्य) · लोकान् (printed लोकानवसं; acc. pl. m. — worlds) · अवसम् (printed अवसं; imperf. 1 sg. of √वस् — I dwelt) · यथेष्टम् (indecl. — at will: यथा accordingly + इष्ट desired) · संपूज्यमानः (printed संपूज्यमानश्रिदशैः; pres. ppl. nom. sg. m. of सम् + √पूज् — being honoured) · त्रिदशैः (printed श्रिदशैः; instr. pl. m. — by the Thirty gods: त्रि three + दश ten) · समस्तैः (printed समस्तैस्; instr. pl. m. — by all) · तुल्यप्रभावद्युतिः (nom. sg. m. — equal in power and splendour: तुल्य equal + प्रभाव power + द्युति splendour) · ईश्वराणाम् (gen. pl. m. — of the lords)
 
 **Imagery, sound & craft:** *Tulya-prabhava-dyutiḥ* — equal in might and lustre: the mortal seated among the Thirty as peer.
 
@@ -282,7 +282,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Likewise I dwelt in Nandana, form-taking at will, for ten thousand hundreds of years, sporting with Apsarases, beholding fragrant, flowering, lovely-formed trees."
 
-**Word-by-word:** *tathā āvasam nandane kāma-rūpī saṃvatsarāṇām ayutaṃ śatānām* (likewise I dwelt in Nandana, form-taking at will, for ten thousand hundreds of years) · *saha apsaro bhiḥ viharan puṇya-gandhān paśyan nagān puṣpitān cāru-rūpān* (sporting with Apsarases, beholding fragrant flowering lovely-formed trees).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kāma-rūpī* — desire-formed: the dweller shapes himself at will in the grove of the gods.
 
@@ -296,7 +296,7 @@ Yayāti declares himself: "I am Yayāti, son of Nahuṣa and father of Pūru; th
 
 **What happens:** "Me abiding there, attached to divine pleasures, vast time having passed, beyond measure henceforth — the gods' messenger, fierce-faced, spoke to me: 'Fall!' — aloud, three times, in a loud tone."
 
-**Word-by-word:** *tatra sthitaṃ māṃ deva-sukheṣu saktaṃ kāle atīte mahati tataḥ atimātram* (me abiding there, attached to divine pleasures, vast time having passed, beyond measure) · *dūtaḥ devānām abravīt ugra-rūpaḥ dhvaṃsa iti uccaiḥ triḥ prute na svaraṇa* (the gods' messenger, fierce-faced, spoke: 'Fall!' — aloud, three times, in a loud tone).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dhvaṃsa* — Fall!: one word, thrice, like a trapdoor's creak announcing itself.
 

@@ -22,7 +22,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** Menakā pleads her terror at the great sage's fiery energy, austerity, and wrath: even Indra trembles — how should she not?
 
-**Word-by-word:** *tejasas tapasas ca eva kopasya ca* (of fiery energy, austerity, and wrath) · *mahātmanaḥ* (of the great-souled) · *tvam api udvijase yasya* (at whom even you tremble) · *na udvijeya aham katham* (how should I not tremble?)
+**Word-by-word:** तेजसः (gen. sg. n. — of splendour) · तपसः (gen. sg. n. — of austerity) · च (indecl. — and) · एव (indecl. — indeed) · कोपस्य (gen. sg. m. — of anger) · च (indecl. — and) · महात्मनः (gen. sg. m. — of the great-souled) · त्वम् (nom. sg. — you) · अपि (indecl. — also) · उद्विजसे (pres. 2 sg. of ud-√vij — you shrink; printed उद्धिजसे) · यस्य (gen. sg. m. — of whom) · न (indecl. — not) · उद्विजेयम् (opt. 1 sg. — I should shrink; printed नोद्धिजेयम्) · अहम् (nom. sg. — I) · कथम् (indecl. — how)
 
 **Imagery, sound & craft:** Reportage turns rhetoric: a catalogue of terrors is itself the argument for protection.
 
@@ -38,7 +38,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** She recalls he bereaved the illustrious Vasiṣṭha of his beloved sons and, born a Kṣatriya of old, became a Brāhmaṇa by sheer force.
 
-**Word-by-word:** *mahābhāgaṃ vasiṣṭhaṃ yaḥ* (who illustrious Vasiṣṭha) · *putraiḥ iṣṭaiḥ avyapojayat* (bereaved of beloved sons) · *kṣatra-jātaḥ ca yaḥ pūrvam* (born a Kṣatriya of old) · *abhavat brāhmaṇaḥ balāt* (became a Brāhmaṇa by force)
+**Word-by-word:** महाभागम् (acc. sg. m. — greatly blessed) · वसिष्ठम् (acc. sg. m. — Vasiṣṭha) · यः (nom. sg. m. — who) · पुत्रैः (instr. pl. m. — with sons) · इष्टैः (instr. pl. m. — dear) · अव्ययोजयत् (imperf. 3 sg. caus. — separated; printed अव्ययोजयत्, perhaps व्ययोजयत्) · क्षत्रजातः (nom. sg. m. — born a Kṣatriya: क्षत्र + जात) · च (indecl. — and) · यः (nom. sg. m. — who) · पूर्वम् (indecl. — formerly) · अभवत् (imperf. 3 sg. — became) · ब्राह्मणः (nom. sg. m. — Brahmin; printed भाह्मणो) · बलात् (abl. sg. n. — by force)
 
 **Imagery, sound & craft:** Bereaved Vasiṣṭha and the forced Brāhmaṇa-to-be: two wounds to the cosmic order charged to one sage.
 
@@ -54,7 +54,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** For ritual purification he created a mighty, hard-to-cross river brimming with waters, known to men as the most sacred Kauśikī in the world.
 
-**Word-by-word:** *śaucārthaṃ yaḥ nadīṃ cakre* (who for purification made a river) · *durgamāṃ bahubhiḥ jalaiḥ* (hard to cross, with many waters) · *yāṃ tāṃ puṇyatamāṃ loke* (which most sacred in the world) · *kauśikīti viduḥ janāḥ* (men know as Kauśikī)
+**Word-by-word:** शौचार्थम् (acc. sg. n. — for purification: शौच + अर्थ) · यः (nom. sg. m. — who) · नदीम् (acc. sg. f. — river) · चक्रे (perf. 3 sg. of √kṛ — made) · दुर्गमाम् (acc. sg. f. — hard to cross) · बहुभिः (instr. pl. n. — with many) · जलैः (instr. pl. n. — waters) · याम् (acc. sg. f. — which) · ताम् (acc. sg. f. — that) · पुण्यतमाम् (acc. sg. f. — most holy) · लोके (loc. sg. m. — in the world) · कौशिकीम् (acc. sg. f. — Kauśikī) · इति (indecl. — thus) · विदुः (perf. 3 pl. of √vid — they know) · जनाः (nom. pl. m. — people)
 
 **Imagery, sound & craft:** A river manufactured for purification — hydrology as karma-work, ‘most sacred in the world’.
 
@@ -70,7 +70,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** On its banks long ago, in dire famine, the righteous royal sage Mataṅga — reduced to a hunter's state — sustained the great sage's wife and family.
 
-**Word-by-word:** *babhāra yatra asya purā kāle durge* (where of old in dire time he sustained) · *mahātmanaḥ dārān* (the great-souled one's wife) · *mataṅgaḥ dharmātmā* (righteous Mataṅga) · *rājarṣiḥ vyādhatāṃ gataḥ* (royal sage gone to hunterhood)
+**Word-by-word:** बभार (perf. 3 sg. of √bhṛ — bore) · यत्र (indecl. — where) · अस्य (gen. sg. m. — of him) · पुरा (indecl. — formerly) · काले (loc. sg. m. — in time) · दुर्गे (loc. sg. n. — in the fort) · महात्मनः (gen. sg. m. — of the great-souled) · दारान् (acc. pl. m. — wife; printed दारान्) · मतङ्गः (nom. sg. m. — Mataṅga) · धर्मात्मा (nom. sg. m. — righteous-souled) · राजर्षिव्याधताम् (acc. sg. f. — state of a royal-sage hunter: राजर्षि + व्याध + ता) · गतः (nom. sg. m. — gone)
 
 **Imagery, sound & craft:** Famine economics: a royal sage reduced to hunter feeding a sage's household — status inverted by hunger.
 
@@ -86,7 +86,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** When the famine passed and he returned to his hermitage, that mighty sage named the river Pārā.
 
-**Word-by-word:** *atīta-kāle durbhikṣe* (the famine past) · *abhyetya punaḥ āśramam* (having come again to the hermitage) · *muniḥ pārā iti* (the sage, 'Pārā') · *nadyaḥ vai nāma cakre tadā prabhuḥ* (made the name of the river then, O lord)
+**Word-by-word:** अतीतकाले (loc. sg. m. — in past time: अतीत + काल) · दुर्भिक्षे (loc. sg. m. — famine) · अभ्येत्य (gerund of abhi-√i — having come) · पुनः (indecl. — again) · आश्रमम् (acc. sg. m. — hermitage) · मुनिः (nom. sg. m. — sage) · पारा (nom. sg. f. — Pārā) · इति (indecl. — thus) · नद्याः (gen. sg. f. — of the river) · वै (indecl. — indeed) · नाम (nom. sg. n. — name) · चक्रे (perf. 3 sg. — made) · तदा (indecl. — then) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** Naming a river ‘Pārā’ (‘far shore’) — geography settled by gratitude.
 
@@ -104,7 +104,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** There, pleased in heart, he himself officiated as priest for Mataṅga; and from fear of him even Indra went to drink the Soma, O lord of gods.
 
-**Word-by-word:** *mataṅgaṃ yājayāṃ cakre* (he officiated for Mataṅga) · *yatra prīta-manāḥ svayam* (where pleased in heart, himself) · *tvaṃ ca somaṃ bhayāt yasya* (and you, Soma from fear of him) · *gataḥ pātuṃ sureśvara* (went to drink, O lord of gods)
+**Word-by-word:** मतङ्गम् (acc. sg. m. — Mataṅga) · याजयाम् (caus. of √yaj — caused to sacrifice; printed याजयाच्) · चक्रे (perf. 3 sg. — made) · यत्र (indecl. — where) · प्रीतमनाः (nom. sg. m. — delighted in mind: प्रीत + मनस्) · स्वयम् (indecl. — himself) · त्वम् (nom. sg. — you) · च (indecl. — and) · सोमम् (acc. sg. m. — Soma) · भयात् (abl. sg. n. — from fear) · यस्य (gen. sg. m. — of whom) · गतः (nom. sg. m. — gone) · पातुम् (inf. of √pā — to drink) · सुरेश्वर (voc. sg. m. — O lord of gods)
 
 **Imagery, sound & craft:** Indra drinking Soma in fear — even heaven's king sneaks to the rite Viśvāmitra guards.
 
@@ -120,7 +120,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** In wrath he created another world rich in constellations, counter-constellations headed by Śravaṇa, and gave refuge even to Triśaṅku smitten by his guru's curse.
 
-**Word-by-word:** *cakāra anyaṃ ca lokaṃ vai kruddhaḥ* (in wrath made another world) · *nakṣatra-saṃpadā* (with wealth of constellations) · *pratiśravaṇa-pūrvāṇi nakṣatrāṇi* (counter-constellations headed by Śravaṇa) · *guru-śāpa-hatasya api triśaṅkoḥ śaraṇaṃ dadau* (gave refuge even to guru-cursed Triśaṅku)
+**Word-by-word:** चकार (perf. 3 sg. of √kṛ — made) · अन्यम् (acc. sg. m. — another) · च (indecl. — and) · लोकम् (acc. sg. m. — world) · वै (indecl. — indeed) · क्रुद्धः (nom. sg. m. — angry) · नक्षत्रसंपदा (instr. sg. f. — with host of stars: नक्षत्र + संपद्) · प्रतिश्रवणपूर्वाणि (acc. pl. n. — preceded by hearing? printed प्रतिश्रवणपूर्वाणि, uncertain) · नक्षत्राणि (acc. pl. n. — constellations) · चकार (perf. 3 sg. — made) · यः (nom. sg. m. — who) · गुरुशापहतस्य (gen. sg. m. — struck by the guru's curse: गुरु + शाप + हत) · अपि (indecl. — even) · त्रिशङ्कोः (gen. sg. m. — of Triśaṅku) · शरणम् (acc. sg. n. — refuge) · ददौ (perf. 3 sg. of √dā — gave; printed ददौं)
 
 **Imagery, sound & craft:** Counter-heaven with counter-constellations: a rival sky built in anger.
 
@@ -136,7 +136,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** Saying 'How shall royal sage Kauśika overturn a Brahmarṣi's curse?', the gods then scornfully destroyed those sacrificial requisites.
 
-**Word-by-word:** *brahmarṣi-śāpaṃ rājarṣiḥ kathaṃ mokṣyati kauśikaḥ* (how shall royal-sage Kauśika release a Brahmarṣi's curse?) · *avamitya tadā devaiḥ* (scornfully then by the gods) · *yajña-aṅgaṃ tat vināśitam* (that sacrificial requisite was destroyed)
+**Word-by-word:** ब्रह्मर्षिशापम् (acc. sg. m. — curse of the Brahmarṣi: ब्रह्मर्षि + शाप) · राजर्षिः (nom. sg. m. — royal sage) · कथम् (indecl. — how) · मोक्ष्यति (fut. 3 sg. of √muc — will release) · कौशिकः (nom. sg. m. — Kauśika) · अवमत्य (gerund of ava-√man — having despised) · तदा (indecl. — then) · देवैः (instr. pl. m. — by the gods) · यज्ञाङ्गम् (nom. sg. n. — part of sacrifice: यज्ञ + अङ्ग) · तत् (nom. sg. n. — that) · विनाशितम् (nom. sg. n. — destroyed; printed हिनाशितम्)
 
 **Imagery, sound & craft:** The gods' sneer — ‘how shall Kauśika overturn…?’ — shrine-demolition as theology.
 
@@ -152,7 +152,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** Yet that mighty-splendoured lord created other sacrificial requisites, and bore Triśaṅku straight to heaven.
 
-**Word-by-word:** *anyāni ca mahā-tejāḥ* (other ones, mighty-splendoured) · *yajña-aṅgāni asṛjat prabhuḥ* (the lord created sacrificial requisites) · *nināya ca tadā svargaṃ triśaṅkuṃ* (and bore Triśaṅku then to heaven) · *saḥ mahā-tapāḥ* (that mighty ascetic)
+**Word-by-word:** अन्यानि (acc. pl. n. — other) · च (indecl. — and) · महातेजाः (nom. sg. m. — of great splendour) · यज्ञाङ्गानि (acc. pl. n. — parts of sacrifice) · असृजत् (imperf. 3 sg. of √sṛj — created; printed असूजत्) · प्रभुः (nom. sg. m. — lord) · निनाय (perf. 3 sg. of √nī — led) · च (indecl. — and) · तदा (indecl. — then) · स्वर्गम् (acc. sg. m. — heaven; printed स्वर्ग) · त्रिशङ्कुम् (acc. sg. m. — Triśaṅku; printed त्रिशाङ्गुं) · सः (nom. sg. m. — he) · महातपाः (nom. sg. m. — of great austerity)
 
 **Imagery, sound & craft:** Rebuilt requisites, borne-up Triśaṅku: persistence rewarded with a stolen heaven.
 
@@ -168,7 +168,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** Of him whose deeds are such, I stand in extreme dread; command me, O lord, so that in wrath he may not burn me.
 
-**Word-by-word:** *etāni yasya karmāṇi* (whose deeds are these) · *tasya ahaṃ bhṛśam udvijey* (of him I greatly tremble) · *yathā asau na dahet kruddhaḥ* (so that wrathful he may not burn) · *tathā ājñāpaya māṃ vibho* (thus command me, O lord)
+**Word-by-word:** एतानि (acc. pl. n. — these) · यस्य (gen. sg. m. — of whom) · कर्माणि (acc. pl. n. — deeds) · तस्य (gen. sg. m. — of him) · अहम् (nom. sg. — I) · भृशम् (indecl. — greatly) · उद्विजे (pres. 1 sg. of ud-√vij — I shrink) · यथा (indecl. — so that) · असौ (nom. sg. m. — he) · न (indecl. — not) · दहेत् (opt. 3 sg. of √dah — would burn; printed दहेल्) · क्रुद्धः (nom. sg. m. — angry) · तथा (indecl. — thus) · आज्ञापय (imper. 2 sg. caus. of √jñā — command) · माम् (acc. sg. — me) · विभो (voc. sg. m. — O lord)
 
 **Imagery, sound & craft:** The catalogue cashes out as a plea: command me safely, lord.
 
@@ -186,7 +186,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** With his fiery energy he could burn up the worlds, make the earth tremble with his foot, crush Mount Mahāmeru, and swiftly roll the directions into one.
 
-**Word-by-word:** *tejasā nirdahen lokān* (with energy he could burn the worlds) · *kampayet dharāṇīṃ padā* (make earth tremble with his foot) · *saṃkṣipen ca mahāmeruṃ* (crush great Meru) · *tūrṇam āvartayet diśaḥ* ( swiftly roll the directions)
+**Word-by-word:** तेजसा (instr. sg. n. — with splendour) · निर्दहेत् (opt. 3 sg. of nir-√dah — could burn up; printed निर्दहेल्) · लोकान् (acc. pl. m. — worlds) · कम्पयेत् (opt. 3 sg. caus. of √kamp — could shake; printed कम्पयेद्) · धरणीम् (acc. sg. f. — earth; printed धरणीं) · पदा (instr. sg. m. — with a foot) · संक्षिपेत् (opt. 3 sg. of sam-√kṣip — could throw together; printed संक्षिपेच्) · च (indecl. — and) · महामेरुम् (acc. sg. m. — great Meru; printed महामेरु) · तूर्णम् (indecl. — swiftly) · आवर्तयेत् (opt. 3 sg. caus. of √vṛt — could whirl; printed आवर्तयेद्) · दिशः (acc. pl. f. — directions)
 
 **Imagery, sound & craft:** Four cosmic verbs — burn, shake, crush, roll — one ascetic's potential energy.
 
@@ -202,7 +202,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** One such, endowed with austerity, blazing like a kindled fire, master of his senses — how could a woman like me even touch him?
 
-**Word-by-word:** *tādṛśaṃ tapasā yuktaṃ* (such a one, joined with austerity) · *pradīptam iva pāvakum* (like a kindled fire) · *katham asmad-vidhā nārī* (how a woman like me) · *jitendriyam abhispṛśet* (could touch the sense-master)
+**Word-by-word:** तादृशम् (acc. sg. m. — such; printed तादृदशं) · तपसा (instr. sg. n. — with austerity) · युक्तम् (acc. sg. m. — endowed) · प्रदीप्तम् (acc. sg. m. — blazing) · इव (indecl. — like) · पावकम् (acc. sg. m. — fire) · कथम् (indecl. — how) · अस्मद्विधा (nom. sg. f. — one like us; printed अस्मद्धिधा) · नारी (nom. sg. f. — woman) · जितेन्द्रियम् (acc. sg. m. — one who has conquered the senses: जित + इन्द्रिय) · अभिस्पृशेत् (opt. 3 sg. of abhi-√spṛś — should touch)
 
 **Imagery, sound & craft:** Fire-simile doubled: kindled fire, sense-mastery; untouchability argued from physics.
 
@@ -218,7 +218,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** Blazing with fire as his mouth, sun and moon as pupils of his eyes, Time as his tongue — how, O best of gods, could one like me touch him?
 
-**Word-by-word:** *hutāśana-mukhaṃ dīptaṃ* (blazing, fire-mouthed) · *sūrya-candra-akṣi-tārakam* (sun and moon as eye-pupils) · *kāla-jihvam* (Time-tongued) · *sura-śreṣṭha katham asmad-vidhā spṛśet* (O best of gods, how could one like me touch him?)
+**Word-by-word:** हुताशनमुखम् (acc. sg. m. — fire-faced: हुताशन + मुख) · दीप्तम् (acc. sg. m. — blazing) · सूर्यचन्द्राक्षितारकम् (acc. sg. m. — with sun and moon as eyes and stars: सूर्य + चन्द्र + अक्षि + तारक) · कालजिङ्लम् (acc. sg. m. — conqueror of time? printed कालजिङ्लं, corrupt) · सुरश्रेष्ठ (voc. sg. m. — O chief of gods) · कथम् (indecl. — how) · अस्मद्विधा (nom. sg. f. — one like us) · स्पृशेत् (opt. 3 sg. of √spṛś — should touch)
 
 **Imagery, sound & craft:** Body-cosmos equation: fire mouth, sun-moon eyes, Time tongue — a walking doomsday.
 
@@ -234,7 +234,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** Yama, Soma, the great sages, the Sādhyas, the Viśvedevas, and all the Vālakhilyas tremble at his power; why then should one like me not tremble?
 
-**Word-by-word:** *yamaḥ ca somaḥ ca maharṣayaḥ ca* (Yama, Soma, great sages) · *sādhyāḥ viśve vālakilyāḥ ca sarve* (Sādhyas, Viśvedevas, all Vālakhilyas) · *ete api yasya udvijante prabhāvāt* (these too tremble at his power) · *tasmāt kasmāt mādṛśī na udvijeta* (why then should such as I not tremble?)
+**Word-by-word:** यमः (nom. sg. m. — Yama) · च (indecl. — and) · सोमः (nom. sg. m. — Soma) · च (indecl. — and) · महर्षयः (nom. pl. m. — great sages) · च (indecl. — and) · साध्याः (nom. pl. m. — Sādhyas) · विश्वे (nom. pl. m. — Viśve) · वालखिल्याः (nom. pl. m. — Vālakhilyas) · च (indecl. — and) · सर्वे (nom. pl. m. — all) · एते (nom. pl. m. — these) · अपि (indecl. — even) · यस्य (gen. sg. m. — of whom) · उद्विजन्ते (pres. 3 pl. of ud-√vij — shrink) · प्रभावात् (abl. sg. m. — from power) · तस्मात् (indecl. — therefore) · कस्मात् (indecl. — why) · मादृशी (nom. sg. f. — one like me; printed मादृदशी) · न (indecl. — not) · उद्विजेत् (opt. 3 sg. — should shrink; printed नोद्धिजेत्)
 
 **Imagery, sound & craft:** A trembling census: Yama, Soma, Sādhyas, Viśvedevas, Vālakhilyas — even they fear.
 
@@ -252,7 +252,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** Yet thus commanded by you, how could I fail to go near the sage, O lord of gods? Devise protection for me, O king of gods, so that protected I may act for your sake.
 
-**Word-by-word:** *tvayā evam uktā ca* (thus told by you) · *kathaṃ samīpam uṣarg(?) gaccheyam ahaṃ sureindra* (how could I not go near, O lord of gods) · *rakṣāṃ ca me cintaya devarāja* (devise protection for me, O king of gods) · *yathā tvad-arthaṃ rakṣitā aham careyam* (so protected I act for your sake)
+**Word-by-word:** त्वया (instr. sg. — by you) · एवम् (indecl. — thus) · उक्ता (nom. sg. f. — addressed) · च (indecl. — and) · कथम् (indecl. — how) · समीपम् (acc. sg. n. — near) · ऋषेः (gen. sg. m. — of the sage; printed ऊषर्) · न (indecl. — not) · गच्छेयम् (opt. 1 sg. of √gam — I would go) · अहम् (nom. sg. — I) · सुरेन्द्र (voc. sg. m. — O lord of gods) · रक्षाम् (acc. sg. f. — protection) · च (indecl. — and) · मे (gen. sg. — my) · चिन्तय (imper. 2 sg. of √cint — think of) · देवराज (voc. sg. m. — O king of gods) · यथा (indecl. — so that) · त्वदर्थम् (indecl. — for your sake: त्वत् + अर्थ) · रक्षिता (nom. sg. f. — protected) · अहम् (nom. sg. — I) · चरेयम् (opt. 1 sg. of √car — may act)
 
 **Imagery, sound & craft:** Obedience reasserted with a condition: protection devised first, then the errand.
 
@@ -268,7 +268,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** Let the Wind-god freely blow aside my garment as I sport there, O lord; and let Manmatha, Love, become my helper in that task, by your grace.
 
-**Word-by-word:** *kāmaṃ tu me mārutaḥ tatra vāsaḥ* (freely let the wind there my garment) · *prakrīḍitāyāḥ vivṛṇotu deva* (of me sporting, uncover, O god) · *bhavet ca me manmathaḥ tatra kārye* (let Manmatha be for me in that task) · *sahāya-bhūtaḥ tu tava prasādāt* (a helper, by your grace)
+**Word-by-word:** कामम् (indecl. — at will) · तु (indecl. — but) · मे (gen. sg. — my) · मारुतः (nom. sg. m. — wind) · तत्र (indecl. — there; printed त्र) · वासः (acc. sg. n. — garment) · प्रक्रीडितायाः (gen. sg. f. pres. pass. ptc. of pra-√krīḍ — of me sporting; printed प्रक्रीडिताया) · विवृणोतु (imper. 3 sg. of vi-√vṛ — let him uncover) · देव (voc. sg. m. — O god) · भवेत् (opt. 3 sg. of √bhū — may be) · च (indecl. — and) · मे (gen. sg. — my) · मन्मथः (nom. sg. m. — god of love) · तत्र (indecl. — there) · कार्ये (loc. sg. n. — in the task) · सहायभूतः (nom. sg. m. — become a helper: सहाय + भूत) · तु (indecl. — but) · तव (gen. sg. — your) · प्रसादात् (abl. sg. m. — from grace)
 
 **Imagery, sound & craft:** Two auxiliaries requested: wind for the garment, Manmatha for the heart-work.
 
@@ -284,7 +284,7 @@ Menakā pleads her terror at Viśvāmitra's energy, austerity, and wrath (1.92.4
 
 **What happens:** And let a fragrant breeze blow from the forest at the very moment I entice that sage! Saying 'So be it' and ordaining all that, Indra sent her forth, and she went to Kauśika's hermitage.
 
-**Word-by-word:** *vanāt ca vāyuḥ surabhiḥ pravāyāt* (from the forest let a fragrant wind blow) · *tasmin kāle tam ṛṣiṃ lobhayantyāḥ* (at that moment, of me enticing that sage) · *tathā iti uktvā vihite ca eva tasmin* (having said 'so be it', all ordained) · *tataḥ yayau sā āśramaṃ kauśikasya* (then she went to Kauśika's hermitage)
+**Word-by-word:** वनात् (abl. sg. n. — from the forest) · च (indecl. — and) · वायुः (nom. sg. m. — wind) · सुरभिः (nom. sg. m. — fragrant) · प्रवायात् (opt. 3 sg. of pra-√vā — let him blow; printed प्रवायात्) · तस्मिन् (loc. sg. m. — that) · काले (loc. sg. m. — time) · तम् (acc. sg. m. — him) · ऋषिम् (acc. sg. m. — sage) · लोभयन्त्याः (gen. sg. f. pres. caus. ptc. of √lubh — of her enticing) · तथा (indecl. — so) · इति (indecl. — thus) · उक्त्वा (gerund of √vac — having said) · विहिते (loc. sg. n. — being arranged) · च (indecl. — and) · एव (indecl. — indeed) · तस्मिन् (loc. sg. m. — that; printed तस्मिस्) · ततः (indecl. — then) · ययौ (perf. 3 sg. of √yā — went) · सा (nom. sg. f. — she) · आश्रमम् (acc. sg. m. — hermitage) · कौशिकस्य (gen. sg. m. — of Kauśika)
 
 **Imagery, sound & craft:** Fragrant forest breeze at the enticing moment; Indra's ‘so be it’ seals the contract.
 

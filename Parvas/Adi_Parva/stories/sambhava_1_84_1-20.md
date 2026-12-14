@@ -20,7 +20,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Aṣṭaka said: "When you dwelt in Nandana, form-taking at will, for ten thousand hundreds of years — for what reason, O foremost of the Kṛta age, having abandoned [heaven], did you attain the earth?"
 
-**Word-by-word:** *yadā avasaḥ nandane kāma-rūpī saṃvatsarāṇām ayutaṃ śatānām* (when you dwelt in Nandana, form-taking at will, for ten thousand hundreds of years) · *kiṃ kāraṇaṃ kṛta-yuga-pradhāna hitvā ca tvaṃ vasudhām anvapadyaḥ* (for what reason, O foremost of the Kṛta age, having abandoned [heaven], did you attain the earth?).
+**Word-by-word:** यदा (printed यदाऽवसो; indecl. — when) · अवसः (printed अवसो; imperf. 2 sg. of √वस् — you dwelt) · नन्दने (loc. sg. n. — in Nandana) · कामरूपी (nom. sg. m. — taking form at will: काम desire + रूपिन् having form) · संवत्सराणाम् (gen. pl. m. — of years) · अयुतम् (printed अयुतं; acc. sg. n. — ten thousand) · शतानाम् (gen. pl. n. — of hundreds) · किम् (printed किं; acc. sg. n. of किम् — what) · कारणम् (printed कारणं; acc. sg. n. — reason) · कार्तयुगप्रधान (printed कार्तयुगप्रधान; voc. sg. m. — O foremost of the Kṛta age: कार्त [for कृत] Kṛta + युग age + प्रधान foremost) · हित्वा (gerund of √हा — having abandoned) · च (indecl. — and) · त्वम् (printed त्वं; nom. sg. — you) · वसुधाम् (printed वसुधामन्वपद्यः; acc. sg. f. — the earth) · अन्वपद्यः (printed अन्वपद्यः; 2 sg. of अनु + √पद् — attained)
 
 **Imagery, sound & craft:** *Kṛta-yuga-pradhāna* — foremost of the perfect age: praise yokes the fallen to the first, unfallen time.
 
@@ -34,7 +34,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "As here a kinsman, friend, or own person is forsaken by men when wealth is exhausted, so there the god-hosts with their lord at once forsake the man of spent merit."
 
-**Word-by-word:** *jñātiḥ suḥṛt sva-janaḥ vā yathā iha kṣīṇe vitte tyajyate mānavaiḥ hi* (as here a kinsman, friend, or own person is forsaken by men when wealth is exhausted) · *tathā tatra kṣīṇa-puṇyaṃ manuṣyaṃ tyajanti sadyaḥ sa-īśvarāḥ deva-saṅghāḥ* (so there the god-hosts with their lord at once forsake the man of spent merit).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kṣīṇe vitte / kṣīṇa-puṇyam* — wealth spent, merit spent: heaven re-run on earth's economics.
 
@@ -48,7 +48,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Aṣṭaka said: "In that [realm] how do they become of spent merit? My mind is exceedingly bewildered here. Or endowed with what, to whose abode do they go? That indeed tell [me]; you are deemed by me a Knower of the Field."
 
-**Word-by-word:** *tasmin kathaṃ kṣīṇa-puṇyāḥ bhavanti sammuhyate me atra manaḥ atimātram* (in that realm how do they become of spent merit? My mind is exceedingly bewildered here) · *kiṃ vā viśiṣṭāḥ kasya dhāma upayānti tat hai brūhi kṣetra-vit tvaṃ mataḥ me* (or endowed with what, to whose abode do they go? Tell that indeed; you are deemed by me a Knower of the Field).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Atimātram* — exceedingly: bewilderment measured beyond measure, the question's engine.
 
@@ -62,7 +62,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "Into this earthly hell they all fall, lamenting, O king of men. With merit spent, for the nourishing of bodies that are food for vulture-and-jackal hosts, they wander manifoldly."
 
-**Word-by-word:** *imaṃ bhaumaṃ narakaṃ te patanti lālapyamānāḥ naradeva sarve* (into this earthly hell they all fall, lamenting, O king of men) · *te kaṅka-gomāyu-bala-aśanārthe kṣīṇe puṇye bahudhā prajanti* (with merit spent, for nourishing bodies that are food for vulture-and-jackal hosts, they wander manifoldly).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bhauma naraka* — earthly hell: the destination is this planet, not an underworld.
 
@@ -78,7 +78,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "Therefore this is to be shunned, O lord of men — corrupt, and censurable action in the world. All has been declared to you, O prince. Speak now further: what shall I tell you?"
 
-**Word-by-word:** *tasmāt etat varjanīyaṃ narendra duṣṭaṃ loke garhaṇīyaṃ ca karma* (therefore this is to be shunned, O lord of men — corrupt and censurable action in the world) · *ākhyātaṃ te pārthiva sarvam eva bhūyas ca idānīṃ vada kiṃ te vadāmi* (all has been declared to you, O prince; speak now further: what shall I tell you?).
+**Word-by-word:** तस्मात् (printed तस्मादेतद्; abl. sg. n. of तद् — therefore) · एतत् (printed एतद्धर्जनीयं; nom. sg. n. — this) · वर्जनीयम् (printed धर्जनीयं; nom. sg. n. — to be shunned) · नरेन्द्र (voc. sg. m. — O lord of men: नर man + इन्द्र lord) · दुष्टम् (printed दुष्टं; nom. sg. n. — corrupt) · लोके (loc. sg. m. — in the world) · गर्हणीयम् (printed ग्हणीयं; nom. sg. n. — censurable) · च (indecl. — and) · कर्म (nom. sg. n. — action) · आख्यातम् (printed आख्यातं; nom. sg. n. — declared) · ते (dat. sg. of त्वद् — to you) · पार्थिव (voc. sg. m. — O prince) · सर्वम् (printed सर्वमेव; nom. sg. n. — all) · एव (indecl. — indeed) · भूयः (printed भूयश्चेदानीं; indecl. — further) · च (indecl. — and) · इदानीम् (printed इदानीं; indecl. — now) · वद (imper. 2 sg. of √वद् — speak) · किम् (printed किं; acc. sg. n. of किम् — what) · ते (dat. sg. of त्वद् — to you) · वदामि (pres. 1 sg. of √वद् — I shall tell)
 
 **Imagery, sound & craft:** Doctrine ends in an invitation back: the teacher hands the floor to the taught.
 
@@ -92,7 +92,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Aṣṭaka said: "But when birds tear them apart, and vultures, dark-throated [peacocks?], winged ones — how do they exist, how do they come to be? I hear of no other earthly hell."
 
-**Word-by-word:** *yadā tu tān vitudante vayāṃsi tathā gṛdhrāḥ śiti-kaṇṭhāḥ pataṅgāḥ* (but when birds tear them apart, and vultures, dark-throated ones, winged creatures) · *kathaṃ bhavanti katham ābhavanti na bhaumam anyaṃ narakaṃ śṛṇomi* (how do they exist, how do they come to be? I hear of no other earthly hell).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Vitudante* — tear apart, pierce: rebirth questioned from inside the carrion-scene.
 
@@ -106,7 +106,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "Upward from the body, from awakening karma, visibly they roam again upon the earth. Into this earthly hell they fall; they do not heed many multitudes of years."
 
-**Word-by-word:** *ūrdhvaṃ dehāt karmaṇaḥ jambhamāṇāt vyaktaṃ pṛthivyām anusaṃcaranti* (upward from the body, from awakening karma, visibly they roam again upon the earth) · *imaṃ bhaumaṃ narakaṃ te patanti na avekṣante varṣa-pūgān anekān* (into this earthly hell they fall; they do not heed many multitudes of years).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Varṣa-pūgān anekān* — many heaps of years: time as harvest slipping uncounted past the fallen.
 
@@ -120,7 +120,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** "Sixty thousand they fall in the sky, and eighty thousand years likewise. Those falling, falling down the precipice — dreadful earthly demons, sharp-fanged, pierce them."
 
-**Word-by-word:** *ṣaṣṭiṃ sahasrāṇi patanti vyomni tathā aśītiṃ parivatsarāṇi* (sixty thousand they fall in the sky, and eighty thousand years likewise) · *tān vai trudanti patataḥ prapātaṃ bhīmāḥ bhaumāḥ rākṣasāḥ tīkṣṇa-daṣṭrāḥ* (those falling, falling down the precipice, dreadful earthly demons, sharp-fanged, pierce them).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The fall itself takes tens of thousands of years: descent stretched to an epoch.
 
@@ -136,7 +136,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Aṣṭaka said: "When, owing to sin, those dreadful earthly demons, sharp-fanged, pierce them as they fall — how do they exist, how do they come to be, in what state do they become womb-beings?"
 
-**Word-by-word:** *yadā enasaḥ te patataḥ tudanti bhīmāḥ bhaumāḥ rākṣasāḥ tīkṣṇa-daṃṣṭrāḥ* (when owing to sin those dreadful earthly demons, sharp-fanged, pierce them as they fall) · *kathaṃ bhavanti katham ābhavanti kathaṃ-bhūtāḥ garbha-bhūtāḥ bhavanti* (how do they exist, how do they come to be, in what state do they become womb-beings?).
+**Word-by-word:** यदा (printed यदेनसस्ते; indecl. — when) · एनसः (printed एनसस्; abl. sg. n. of एनस् — owing to sin) · ते (nom. pl. m. of तद् — those) · पततः (gen. sg. m. pres. ppl. of √पत् — of him falling) · तुदन्ति (pres. 3 pl. of √तुद् — pierce) · भीमाः (printed भीमा; nom. pl. m. — dreadful) · भौमाः (printed भौमा; nom. pl. m. — earthly) · राक्षसाः (printed राक्षसास्तीक्षण; nom. pl. m. — demons) · तीक्ष्णदंष्ट्राः (printed तीक्षणदंष्ट्राः; nom. pl. m. — sharp-fanged: तीक्ष्ण sharp + दंष्ट्र fang; printed तीक्षण) · कथम् (printed कथं; indecl. — how) · भवन्ति (pres. 3 pl. of √भू — exist) · कथम् (printed कथमा; indecl. — how) · आभवन्ति (printed आभवन्ति; pres. 3 pl. of आ + √भू — come to be) · कथंभूताः (nom. pl. m. — in what state: कथम् how + भूत become) · गर्भभूताः (nom. pl. m. — womb-beings: गर्भ womb + भूत become) · भवन्ति (pres. 3 pl. of √भू — become)
 
 **Imagery, sound & craft:** Three *katham*s stack: existence, becoming, womb-state — one riddle in three gears.
 
@@ -150,7 +150,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "The blood-seed, commingled with flower-and-fruit, follows that indeed emitted by the man. He indeed attains her fluid; he, become embryo, comes there."
 
-**Word-by-word:** *asraṃ retaḥ puṣpa-phala-anupṛktam anveti tat hai puruṣeṇa sṛṣṭam* (the blood-seed, commingled with flower-and-fruit, follows that indeed emitted by the man) · *saḥ vai tasyāḥ rajaḥ āpadyate vai saḥ garbha-bhūtaḥ samupaiti tatra* (he indeed attains her fluid; he, become embryo, comes there).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Puṣpa-phala-anupṛkta* — flower-and-fruit-commingled: deed's blossom and consequence ride the seed.
 
@@ -164,7 +164,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** "They enter trees and herbs, the waters, wind, earth, and mid-air; quadruped and biped likewise — all, thus-become, become womb-beings."
 
-**Word-by-word:** *vanaspatīn oṣadhīḥ ca āviśanti āpaḥ vāyuṃ pṛthivīṃ ca antarikṣam* (they enter trees and herbs, the waters, wind, earth, and mid-air) · *catuṣpadaṃ dvipadaṃ ca api sarvam evambhūtāḥ garbha-bhūtāḥ bhavanti* (quadruped and biped likewise — all, thus-become, become womb-beings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The census of entries — plant, water, wind, earth, sky, beast, man: conception as universal immigration.
 
@@ -178,7 +178,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Aṣṭaka said: "Does it fashion another body here in the womb, or does it go with its own body? Explain to me, attaining this human womb — I ask out of doubt."
 
-**Word-by-word:** *anyat vapuḥ vidadhāti iha garbham uta āho svit svena kāyena yāti* (does it fashion another body here in the womb, or go with its own body?) · *āpadyamānaḥ nara-yonim etām ācakṣva me saṃśayāt parabrāvīmi* (explain to me, attaining this human womb — I ask out of doubt).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃśaya* — doubt, named as the motive: enquiry honoured over deference.
 
@@ -194,7 +194,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Aṣṭaka said: "And the full growth of body-frame, eyes and ears — by what means [does it attain] awareness? Declare this entire truth, asked [by me]; we all deem you, father, a Knower of the Field."
 
-**Word-by-word:** *śarīra-deha-ati-samuccrayaṃ ca cakṣuḥ-śrotre labhate kena saṃjñām* (the full growth of body-frame, eyes and ears — by what means awareness?) · *etat tattvaṃ sarvam ācakṣva pṛṣṭaḥ kṣetra-jñaṃ tvāṃ tāta manyāma sarve* (declare this entire truth, asked; we all deem you, father, a Knower of the Field).
+**Word-by-word:** शरीरदेहातिसमुच्छ्रयम् (printed शरीरदेहातिसमुच्छ्रयं; acc. sg. m. — full growth of body-frame: शरीर body + देह body + अति very + समुच्छ्रय growth) · च (indecl. — and) · चक्षुःश्रोत्रे (nom. du. n. — eye and ear: चक्षुस् eye + श्रोत्र ear) · लभते (pres. 3 sg. middle of √लभ् — obtains) · केन (instr. sg. n. of किम् — by what) · संज्ञाम् (printed संज्ञां; acc. sg. f. — awareness) · एतत् (printed एतत्त्त्वं; acc. sg. n. — this) · त्वम् (printed त्वं; nom. sg. — you) · सर्वम् (printed सर्वमाचक्ष्व; acc. sg. n. — all) · आचक्ष्व (printed आचक्ष्व; imper. 2 sg. middle of आ + √चक्ष् — declare) · पृष्टः (nom. sg. m. — asked) · क्षेत्रज्ञम् (acc. sg. m. — knower of the field: क्षेत्र field + ज्ञ knower) · त्वाम् (printed त्वां; acc. sg. — you) · तात (voc. sg. m. — O father) · मन्याम (printed मन्याम; pres. 1 pl. middle of √मन् — we deem) · सर्वे (nom. pl. m. — all)
 
 **Imagery, sound & craft:** *Tattvaṃ sarvam* — the whole truth: completeness demanded of the embryology, as of the fall.
 
@@ -208,7 +208,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "The wind draws up into the womb-source, in season, the seed commingled with flower-and-fruit. It, there exercising function through the subtle elements, gradually nurtures the embryo here."
 
-**Word-by-word:** *vāyuḥ samutkarṣati garbha-yonim ṛtau retaḥ puṣpa-phala-anupṛktam* (the wind draws up into the womb-source, in season, the seed commingled with flower-and-fruit) · *saḥ tatra tanmātra-kṛta-adhikāraḥ krameṇa saṃvardhayati iha garbham* (it, there exercising function through the subtle elements, gradually nurtures the embryo here).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Ṛtau* — in season: even conception keeps the *ṛtu*-calendar of 1.76 and 1.89.
 
@@ -222,7 +222,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "Born, as soon as formed, presiding over awareness, then a human being. He with his two ears perceives sound here; he indeed beholds form with the eye."
 
-**Word-by-word:** *saḥ jāyamānaḥ vigṛhīta-mātraḥ saṃjñām adhiṣṭhāya tataḥ manuṣyaḥ* (born, as soon as formed, presiding over awareness, then a human being) · *saḥ śrotrābhyāṃ vedayati iha śabdaṃ saḥ vai rūpaṃ paśyati cakṣuṣā ca* (he with his two ears perceives sound here; he indeed beholds form with the eye).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Sound first, sight second: the senses arrive in a litany's order.
 
@@ -236,7 +236,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "With breath scent, with tongue flavour, with skin touch, with mind he knows states. Thus, O Aṣṭaka, know this superposed here in the great-souled living one's body."
 
-**Word-by-word:** *prāṇena gandhaṃ jihvayā atha rasaṃ ca tvacā sparśaṃ manasā veda-bhāvam* (with breath scent, with tongue flavour, with skin touch, with mind he knows states) · *ity aṣṭaka iha upahitaṃ hi viddhi mahātmanaḥ prāṇa-bhṛtaḥ śarīre* (thus, O Aṣṭaka, know this superposed here in the great-souled living one's body).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Upahitam* — laid upon: the senses as gifts set on a body already there.
 
@@ -252,7 +252,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Aṣṭaka said: "A man who has died — burned, or buried, or dragged away — become non-being, having come to destruction: by what does he perceive himself afterwards?"
 
-**Word-by-word:** *yaḥ saṃsthitaḥ puruṣaḥ dahyate vā nikhanayate vā api nikṛṣyate vā* (a man who has died — burned, or buried, or dragged away) · *abhāva-bhūtaḥ saḥ vināśam etya kena ātmānaṃ cetayate parastāt* (become non-being, having come to destruction: by what does he perceive himself afterwards?).
+**Word-by-word:** यः (nom. sg. m. of यद् — who) · संस्थितः (nom. sg. m. — dead, ceased) · पुरुषः (printed पुरुषो; nom. sg. m. — man) · दह्यते (pres. 3 sg. passive of √दह् — is burned) · वा (indecl. — or) · निखन्यते (pres. 3 sg. passive of नि + √खन् — is buried) · वा (printed वापि = वा + अपि; indecl. — or) · अपि (indecl. — also) · निकृष्यते (pres. 3 sg. passive of नि + √कृष् — is dragged away) · वा (indecl. — or) · अभावभूतः (nom. sg. m. — become non-being: अभाव non-being + भूत become) · सः (nom. sg. m. of तद् — he) · विनाशम् (printed विनाशमेत्य; acc. sg. m. — destruction) · एत्य (gerund of आ + √इ — having come to) · केन (instr. sg. n. of किम् — by what) · आत्मानम् (printed आत्मानं; acc. sg. m. — himself) · चेतयते (pres. 3 sg. middle of √चित् — perceives) · परस्तात् (indecl. — afterwards)
 
 **Imagery, sound & craft:** Three disposals — burned, buried, dragged: the corpse's fates listed to strip every instrument.
 
@@ -266,7 +266,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "Having abandoned his breaths, groaning like one asleep, having set before him good deed or evil deed, following the wind's forefront into another womb — abandoning the body, he goes, O lion among kings."
 
-**Word-by-word:** *hitvā saḥ asūn suptavat niṣṭanitvā purodhāya sukṛtaṃ duṣkṛtaṃ vā* (having abandoned his breaths, groaning like one asleep, having set before him good deed or evil deed) · *anyāṃ yoniṃ pavana-agra-anusārī hitvā dehaṃ bhajate rāja-siṃha* (following the wind's forefront into another womb, abandoning the body, he goes, O lion among kings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Suptavat* — like one asleep: death's departure imaged as waking's reverse.
 
@@ -280,7 +280,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "Merit-doers go to a meritorious womb; sin-doers go to a sinful womb; sinners become worms and winged ones. I have no desire to dwell on them, O great-hearted one."
 
-**Word-by-word:** *puṇyāṃ yoniṃ puṇya-kṛtaḥ vrajanti pāpāṃ yoniṃ pāpa-kṛtaḥ vrajanti* (merit-doers go to a meritorious womb; sin-doers go to a sinful womb) · *kīṭāḥ pataṅgāḥ ca bhavanti pāpāḥ na me vivakṣā asti mahānubhāva* (worms and winged ones sinners become; I have no desire to dwell on them, O great-hearted one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The womb matched to the deed as key to lock: destination as moral rhyme.
 
@@ -294,7 +294,7 @@ Aṣṭaka asks: dwelling in Nandana form-taking at will for ten thousand centur
 
 **What happens:** Yayāti said: "Quadrupeds, bipeds, and six-footed ones — thus-become, they become womb-beings. All this has been declared in full. What more do you ask, O lion among kings?"
 
-**Word-by-word:** *catuṣpadāḥ dvipadāḥ ṣaṭ-padāḥ ca tathābhūtāḥ garbha-bhūtāḥ bhavanti* (quadrupeds, bipeds, and six-footed ones — thus-become, they become womb-beings) · *ākhyātam etat nikhilena sarvaṃ bhūyas tu kiṃ pṛcchasi rāja-siṃha* (all this has been declared in full; what more do you ask, O lion among kings?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Foot-counts as census — four, two, six: every gait of creature gathered into one birth-law.
 

@@ -22,7 +22,7 @@ The escape is invisible; the town reads only ashes, and names its author aloud.
 
 **What happens:** said Vaiśampāyana; night passed when; townsfolk entire; there hurried eager; Pāṇḍu's sons to see.
 
-**Word-by-word:** अथ रात्र्यां व्यतीतायाम् ("when the night had passed,") · अशेषो नागरो जनः ("the entire body of townsfolk") · तत्राजगाम त्वरितः ("hurried to that spot") · दिदृक्षुः पाण्डुनन्दनान् ("eager to see the sons of Pāṇḍu")
+**Word-by-word:** अथ (indecl. — then) · रात्र्याम् (loc. sg. f. — in the night) · व्यतीतायाम् (loc. sg. f. — when passed) · अशेषः (nom. sg. m. — entire: अ + शेष) · नागरः (nom. sg. m. — townsman) · जनः (nom. sg. m. — people) · तत्र (indecl. — there) · आजगाम (perf. 3 sg. of आ + √गम् — came) · त्वरितः (nom. sg. m. — hurried) · दिदृक्षुः (nom. sg. m. — desirous to see: desid. of √दृश्) · पाण्डुनन्दनान् (acc. pl. m. — sons of Pāṇḍu: पाण्डु + नन्दन)
 
 > निर्वापयन्तो ज्वलनं ते जना दद्दशुस्ततः। जातुषं तद्गृहं दग्धममात्यं च पुरोचनम् ॥ २ ॥
 
@@ -30,7 +30,7 @@ The escape is invisible; the town reads only ashes, and names its author aloud.
 
 **What happens:** extinguishing flames; those people then beheld; house of lac burned; minister Purocana too.
 
-**Word-by-word:** निर्वापयन्तो ज्वलनम् ("extinguishing the flames,") · ते जना दद्दशुस्ततः ("those people then beheld") · जातुषं तद्गृहं दग्धम् ("that house of lac burned to ashes") · अमात्यं च पुरोचनम् ("together with the minister Purocana")
+**Word-by-word:** निर्वापयन्तः (printed निर्वापयन्तो; nom. pl. m. causative pres. ppl. of निर् + √वप् — extinguishing) · ज्वलनम् (acc. sg. m. — flame) · ते (nom. pl. m. of तद् — those) · जनाः (nom. pl. m. — people) · ददृशुः (printed दद्दशुः; perf. 3 pl. of √दृश् — beheld) · ततः (indecl. — then) · जातुषम् (acc. sg. n. — made of lac) · तत् (acc. sg. n. of तद् — that) · गृहम् (acc. sg. n. — house) · दग्धम् (acc. sg. n. — burned) · अमात्यम् (acc. sg. m. — minister) · च (indecl. — and) · पुरोचनम् (acc. sg. m. — Purocana)
 
 > नूनं दुर्योंधनेनेदं विहितं पापकर्मणा। पाण्डवानां विनाशायेत्येवं ते चुक्रुशुर्जनाः ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The escape is invisible; the town reads only ashes, and names its author aloud.
 
 **What happens:** surely Duryodhana by; wicked deed-doer; Pāṇḍavas' destruction for; thus cried the citizens.
 
-**Word-by-word:** नूनं दुर्योधनेनेदम् ("surely by Duryodhana this") · विहितं पापकर्मणा ("contrived by the wicked deed-doer") · पाण्डवानां विनाशाय ("for the destruction of the Pāṇḍavas") · इत्येवं ते चुक्रुशुर्जनाः ("thus those citizens cried aloud")
+**Word-by-word:** नूनम् (printed नूनं; indecl. — surely) · दुर्योधनेन (printed दुर्योंधनेन; instr. sg. m. — by Duryodhana) · इदम् (printed इदं; nom/acc. sg. n. — this) · विहितम् (acc. sg. n. — contrived) · पापकर्मणा (instr. sg. m. — by evil-doer: पाप + कर्मन्) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · विनाशाय (dat. sg. m. — for destruction) · इति (indecl. — thus) · एवम् (printed विनाशायेत्येवं = विनाशाय इति एवम्; indecl. — thus) · ते (nom. pl. m. of तद् — those) · चुक्रुशुः (perf. 3 pl. of √क्रुश् — cried out) · जनाः (nom. pl. m. — people)
 
 > विदिते धृतराष्ट्रस्य धार्तराष्ट्रो न संशयः। दग्धवान्पाण्डुदायादान्न ह्येत्प्रतिषिद्धवान् ॥ ४ ॥
 
@@ -46,7 +46,7 @@ The escape is invisible; the town reads only ashes, and names its author aloud.
 
 **What happens:** known to Dhṛtarāṣṭra; Dhārtarāṣṭra no doubt; burned Pāṇḍu's heirs; never prevented it.
 
-**Word-by-word:** विदिते धृतराष्ट्रस्य ("with Dhṛtarāṣṭra's knowledge,") · धार्तराष्ट्रो न संशयः ("Dhṛtarāṣṭra's son, no doubt") · दग्धवान् पाण्डुदायादान् ("has burned the heirs of Pāṇḍu") · न हि एतत् प्रतिषिद्धवान् ("for he never prevented it")
+**Word-by-word:** विदिते (loc. sg. n. — with knowledge) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · धार्तराष्ट्रः (nom. sg. m. — son of Dhṛtarāṣṭra) · न (indecl. — not) · संशयः (nom. sg. m. — doubt) · दग्धवान् (perf. ppl. nom. sg. m. of √दह् — burned) · पाण्डुदायादान् (acc. pl. m. — heirs of Pāṇḍu: पाण्डु + दायाद) · न (indecl. — not) · हि (indecl. — for) · एतत् (printed ह्येत्; acc. sg. n. of एतद् — this) · प्रतिषिद्धवान् (nom. sg. m. perf. ppl. of प्रति + √सिध् — prevented)
 
 **Imagery, sound & craft:** the citizens' indictment runs in the epic's idiom of public knowledge — vidite dhṛtarāṣṭrasya (with Dhṛtarāṣṭra's knowledge) — the plot's open secret; the house of lac's burning is not a mystery to the street but a verdict, and the minister's death (purocanam, 2) is the only "official" casualty the court will count.
 
@@ -64,7 +64,7 @@ The crowd's anger turns to the city's great men, and then to action.
 
 **What happens:** surely Śāntanava even here; dharma not follows; Droṇa Vidura Kṛpa others Kauravas.
 
-**Word-by-word:** नूनं शान्तनवोऽपि इह ("surely even Bhīṣma, son of Śantanu, here,") · न धर्मम् अनुवर्तते ("no longer follows dharma") · द्रोणश्च विदुरश्चैव ("nor Droṇa, nor Vidura") · कृपश्च अन्ये च कौरवाः ("nor Kṛpa, nor the other Kauravas")
+**Word-by-word:** नूनम् (printed नूनं; indecl. — surely) · शान्तनवः (nom. sg. m. — son of Śantanu) · अपि (indecl. — even) · इह (printed शान्तनवोऽपीह; indecl. — here) · न (indecl. — not) · धर्मम् (acc. sg. m. — dharma) · अनुवर्तते (pres. 3 sg. middle of अनु + √वृत् — follows) · द्रोणः (nom. sg. m. — Droṇa) · च (indecl. — and) · विदुरः (nom. sg. m. — Vidura) · च (indecl. — and) · एव (indecl. — indeed) · कृपः (nom. sg. m. — Kṛpa) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · च (indecl. — and) · कौरवाः (nom. pl. m. — Kauravas)
 
 > । नावेक्षन्ते ह तं धर्मं धर्मात्मानोऽप्यहो विधेः। श्रुतवन्तोऽपि विद्धांसो धनवद्धशगा अहो ॥ ६ ॥
 
@@ -72,7 +72,7 @@ The crowd's anger turns to the city's great men, and then to action.
 
 **What happens:** regard not dharma even righteous; alas fate; learned well-versed even; wealth-sway fallen; alas.
 
-**Word-by-word:** न अवेक्षन्ते ह तं धर्मम् ("do not regard that dharma") · धर्मात्मानोऽपि अहो विधेः ("even the righteous—alas for fate!") · श्रुतवन्तोऽपि विद्धांसः ("even the learned and well-versed") · धनवद्धशगाः अहो ("fallen under the sway of the wealthy—alas!")
+**Word-by-word:** न (indecl. — not) · अवेक्षन्ते (printed नावेक्षन्ते; pres. 3 pl. middle of अव + √ईक्ष् — regard) · ह (indecl. — indeed) · तम् (acc. sg. m. of तद् — that) · धर्मम् (acc. sg. m. — dharma) · धर्मात्मानः (nom. pl. m. — righteous: धर्म + आत्मन्) · अपि (indecl. — even) · अहो (indecl. — alas) · विधेः (gen. sg. m. — of fate) · श्रुतवन्तः (nom. pl. m. perf. ppl. of √श्रु — learned) · अपि (indecl. — even) · विद्वांसः (printed विद्धांसो; nom. pl. m. — wise) · धनवद्-वशगाः (printed धनवद्धशगा; nom. pl. m. — subject to the wealthy: धनवत् wealthy + वशगा subject) · अहो (indecl. — alas)
 
 > । साधूननाथान्धर्मिष्ठान्सत्यव्रतपरायणान्। | नावेक्षन्ते महान्तोऽपि दैवं तेषां परायणम् ॥ ७ ॥
 
@@ -80,7 +80,7 @@ The crowd's anger turns to the city's great men, and then to action.
 
 **What happens:** virtuous protectorless righteous truth-devoted; great even do not look after; destiny their refuge.
 
-**Word-by-word:** साधून् अनाथान् धर्मिष्ठान् ("the virtuous, protectorless, righteous") · सत्यव्रतपरायणान् ("devoted to truth") · न अवेक्षन्ते महान्तोऽपि ("even the great do not look after") · दैवं तेषां परायणम् ("destiny alone is their refuge")
+**Word-by-word:** साधून् (acc. pl. m. — virtuous) · अनाथान् (acc. pl. m. — protectorless) · धर्मिष्ठान् (acc. pl. m. — righteous) · सत्यव्रतपरायणान् (acc. pl. m. — devoted to truth-vow: सत्य + व्रत + परायण) · न (indecl. — not) · अवेक्षन्ते (pres. 3 pl. middle — regard) · महान्तः (nom. pl. m. — great ones) · अपि (indecl. — even) · दैवम् (nom/acc. sg. n. — fate) · तेषाम् (gen. pl. m. of तद् — their) · परायणम् (nom/acc. sg. n. — refuge)
 
 > ते वयं धृतराष्ट्राय प्रेषयामो दुरात्मने। संवृत्तस्ते परः कामः पाण्डवान्दग्धवानसि ॥ ८ ॥
 
@@ -88,7 +88,7 @@ The crowd's anger turns to the city's great men, and then to action.
 
 **What happens:** we to Dhṛtarāṣṭra send; wicked-souled; fulfilled supreme desire; Pāṇḍavas burned you have.
 
-**Word-by-word:** ते वयं धृतराष्ट्राय ("we to Dhṛtarāṣṭra") · प्रेषयामो दुरात्मने ("send word to the wicked-souled") · संवृत्तस्ते परः कामः ("your supreme desire has been fulfilled") · पाण्डवान् दग्धवान् असि ("you have burned the Pāṇḍavas")
+**Word-by-word:** ते (nom. pl. m. of तद् — those) · वयम् (nom. pl. — we) · धृतराष्ट्राय (dat. sg. m. — to Dhṛtarāṣṭra) · प्रेषयामः (printed प्रेषयामो; pres. 1 pl. of प्र + √इष् — send) · दुरात्मने (dat. sg. m. — to the wicked-souled: दुर् + आत्मन्) · संवृत्तः (nom. sg. m. — fulfilled) · ते (gen. sg. m. of त्वद् — your) · परः (nom. sg. m. — supreme) · कामः (nom. sg. m. — desire) · पाण्डवान् (acc. pl. m. — Pāṇḍavas) · दग्धवान् (perf. ppl. nom. sg. m. of √दह् — have burned) · असि (pres. 2 sg. of √अस् — you are)
 
 **Imagery, sound & craft:** the citizens' rhetoric inverts the court's own vocabulary—dharma, destiny, the wealthy—turning the epic's moral lexicon against its silent elders; the message they send (8) is a taunt shaped as a report, the street's only weapon.
 
@@ -106,7 +106,7 @@ The fire's one true victim is mistaken for a queen; the tunnel is hidden in plai
 
 **What happens:** clearing fire for Pāṇḍavas' sake; beheld Niṣāda woman; burned; five sons; innocent.
 
-**Word-by-word:** ततो व्यपोहमानास्ते ("then clearing away") · पाण्डवार्थे हुताशनम् ("the fire in search of the Pāṇḍavas") · निषादीं दद्शुर्दग्धाम् ("beheld the Niṣāda woman burned") · पञ्चपुत्राम् अनागसम् ("together with her five sons, innocent")
+**Word-by-word:** ततः (printed ततो; indecl. — then) · व्यपोहमानाः (nom. pl. m. pres. mid. ppl. of वि + अप + √वह् — clearing away) · ते (nom. pl. m. of तद् — they) · पाण्डवार्थे (loc. sg. m. — for the sake of the Pāṇḍavas: पाण्डव + अर्थ) · हुताशनम् (acc. sg. m. — fire: हुत + अशन) · निषादीम् (acc. sg. f. — Niṣāda woman) · ददृशुः (printed दद्शुः; perf. 3 pl. of √दृश् — saw) · दग्धाम् (acc. sg. f. — burned) · पञ्चपुत्राम् (acc. sg. f. — with five sons: पञ्च + पुत्र) · अनागसम् (acc. sg. f. — innocent)
 
 > १ इतः पश्यत कुन्तीयं दग्धा शेते तपस्विनी। । पुत्रैः सहैव वार्ष्येयी हन्तेत्याहुः स्म नागराः ॥ १० ॥
 
@@ -114,7 +114,7 @@ The fire's one true victim is mistaken for a queen; the tunnel is hidden in plai
 
 **What happens:** look here; Kuntī this burned; lies ascetic; with sons; Vārṣṇeyī; alas; thus said townsfolk.
 
-**Word-by-word:** इतः पश्यत कुन्ती इयम् ("look here! this Kuntī") · दग्धा शेते तपस्विनी ("burned, lies, ascetic") · पुत्रैः सहैव वार्ष्येयी ("together with her sons, daughter of the Vṛṣṇis") · हा इति आहुः स्म नागराः ("alas! thus cried the townsfolk")
+**Word-by-word:** इतः (indecl. — here) · पश्यत (imper. 2 pl. of √दृश् — look) · कुन्ती (nom. sg. f. — Kuntī) · इयम् (printed कुन्तीयं; nom. sg. f. of इदम् — this) · दग्धा (nom. sg. f. — burned) · शेते (pres. 3 sg. middle of √शी — lies) · तपस्विनी (nom. sg. f. — ascetic) · पुत्रैः (instr. pl. m. — with sons) · सह (indecl. — with) · एव (indecl. — indeed) · वार्ष्णेयी (printed वार्ष्येयी; nom. sg. f. — daughter of the Vṛṣṇis) · हन्त (indecl. — alas) · इति (printed हन्तेत्याहुः; indecl. — thus) · आहुः (perf. 3 pl. of √अह् — said) · स्म (indecl. — past particle) · नागराः (nom. pl. m. — townsfolk)
 
 > खनकेन तु तेनैव वेश्म शोधयता बिलम्। पांसुभिः पिहितं तद्च पुरुषैस्तैर्न लक्षितम् ॥ ११ ॥
 
@@ -122,7 +122,7 @@ The fire's one true victim is mistaken for a queen; the tunnel is hidden in plai
 
 **What happens:** miner by; house clearing; tunnel mouth; dust covered; by those men unnoticed.
 
-**Word-by-word:** खनकेन तु तेनैव ("meanwhile, that very miner") · वेश्म शोधयता बिलम् ("while clearing the house, the tunnel mouth") · पांसुभिः पिहितं तत् ("covered it with dust") · च पुरुषैस्तैः न लक्षितम् ("so that by those men it went unnoticed")
+**Word-by-word:** खनकेन (instr. sg. m. — by the miner) · तु (indecl. — but) · तेन (instr. sg. m. of तद् — by that) · एव (indecl. — very) · वेश्म (acc. sg. n. — house) · शोधयता (instr. sg. m. pres. ppl. causative of √शुध् — clearing) · बिलम् (acc. sg. n. — tunnel) · पांसुभिः (instr. pl. m. — with dust) · पिहितम् (acc. sg. n. — covered) · तत् (printed तद्च; acc. sg. n. of तद् — that) · च (indecl. — and) · पुरुषैः (instr. pl. m. — by men) · तैः (instr. pl. m. of तद् — those) · न (indecl. — not) · लक्षितम् (acc. sg. n. — noticed)
 
 > ततस्ते प्रेषयामासुर्धृतराष्ट्राय नागराः। पाण्डवानग्निना दग्धानमात्यं च पुरोचनम् ॥ १२ ॥
 
@@ -130,7 +130,7 @@ The fire's one true victim is mistaken for a queen; the tunnel is hidden in plai
 
 **What happens:** then sent messengers; to Dhṛtarāṣṭra; townsfolk; Pāṇḍavas fire-consumed; minister Purocana too.
 
-**Word-by-word:** ततस्ते प्रेषयामासुर् ("then they sent") · धृतराष्ट्राय नागराः ("messengers to Dhṛtarāṣṭra, the townsfolk") · पाण्डवान् अग्निना दग्धान् ("the Pāṇḍavas consumed by fire") · अमात्यं च पुरोचनम् ("and the minister Purocana")
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. of तद् — they) · प्रेषयामासुः (perf. periphrastic 3 pl. of प्र + √इष् — sent) · धृतराष्ट्राय (dat. sg. m. — to Dhṛtarāṣṭra) · नागराः (nom. pl. m. — townsfolk) · पाण्डवान् (acc. pl. m. — Pāṇḍavas) · अग्निना (instr. sg. m. — by fire) · दग्धान् (acc. pl. m. — burned) · अमात्यम् (acc. sg. m. — minister) · च (indecl. — and) · पुरोचनम् (acc. sg. m. — Purocana)
 
 **Imagery, sound & craft:** the block's cruel irony is double: the crowd's "Kuntī" (10) is a Niṣāda mother (9) whose poverty made her the fire's real victim, and the miner's dust (11) is the escape's last act of concealment performed in full public view; the message rides only after both have happened, so the report is true (Purocana dead) and false (the Pāṇḍavas) at once.
 
@@ -148,7 +148,7 @@ The king performs sorrow over news he engineered.
 
 **What happens:** hearing; Dhṛtarāṣṭra king; very grievous news; Pāṇḍu sons' destruction; lamented deeply sorrowful.
 
-**Word-by-word:** श्रुत्वा तु धृतराष्ट्रः ("hearing, Dhṛtarāṣṭra") · तत् राजा सुमहत् अप्रियम् ("that king, very grievous news") · विनाशं पाण्डुपुत्राणाम् ("the destruction of Pāṇḍu's sons") · विललाप सुदुःखितः ("lamented, deeply sorrowful")
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — hearing) · तु (indecl. — but) · धृतराष्ट्रः (printed धृतराष्ट्रस्; nom. sg. m. — Dhṛtarāṣṭra) · तत् (acc. sg. n. of तद् — that) · राजा (nom. sg. m. — king) · सुमहत् (acc. sg. n. — very great) · अप्रियम् (acc. sg. n. — grievous) · विनाशम् (acc. sg. m. — destruction) · पाण्डुपुत्राणाम् (gen. pl. m. — of the sons of Pāṇḍu) · विललाप (perf. 3 sg. of वि + √लप् — lamented) · सुदुःखितः (nom. sg. m. — deeply grieved)
 
 > । अन्तर्रष्टमनाश्चासौ बहिर्दुःखसमन्वितः। । अन्तःशीतो बहिश्चोष्णो ग्रीष्मेऽगाधह्दो यथा ॥ १४ ॥
 
@@ -156,7 +156,7 @@ The king performs sorrow over news he engineered.
 
 **What happens:** inwardly delighted; outwardly grief-filled; within cool; without hot; summer deep lake like.
 
-**Word-by-word:** अन्तर् रष्टमनाः च असौ ("inwardly delighted, he") · बहिः दुःखसमन्वितः ("outwardly filled with grief") · अन्तः शीतः बहिः च उष्णः ("cool within, hot without") · ग्रीष्मे अगाधह्दः यथा ("like a deep lake in summer")
+**Word-by-word:** अन्तः (printed अन्तर्; indecl. — within) · हृष्टमनाः (printed रष्टमनाः; nom. sg. m. — delighted in mind: हृष्ट + मनस्) · च (indecl. — and) · असौ (nom. sg. m. of असौ — he) · बहिः (indecl. — outwardly) · दुःखसमन्वितः (nom. sg. m. — filled with grief: दुःख + समन्वित) · अन्तः (indecl. — within) · शीतः (nom. sg. m. — cool) · बहिः (indecl. — outwardly) · च (indecl. — and) · उष्णः (printed चोष्णो; nom. sg. m. — hot) · ग्रीष्मे (loc. sg. m. — in summer) · अगाधहृदः (printed अगाधह्दो; nom. sg. m. — like a deep lake: अगाध + ह्रद) · यथा (indecl. — like)
 
 **Imagery, sound & craft:** the lake metaphor (14) is the block's only true picture of Dhṛtarāṣṭra—still surface over summer heat, the grief a display; the epic's physics of deceit rendered as hydrology.
 
@@ -174,7 +174,7 @@ The king turns his performance into orders—funeral honors for the living.
 
 **What happens:** (store cell of 1.162.15 carries the miner/covered-tunnel text — a KM page-boundary contamination; the EN renders the king's speech; see Recension Note.)
 
-**Word-by-word:** store cell quoted verbatim: खनकेन तु तेनैव वेश्म शोधयता बिलम्। पांसुभिः पिहितं तद्च पुरुषैस्तैर्न लक्षितम्
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 > गच्छन्तु पुरुषाः शीघ्रं नगरं वारणावतम्। सत्कारयन्तु तान्वीरान्कुन्तीं राजसुतां च ताम् ॥ १६ ॥
 
@@ -182,7 +182,7 @@ The king turns his performance into orders—funeral honors for the living.
 
 **What happens:** go swiftly men; to Vāraṇāvata city; funeral honors perform; those heroes; Kuntī king's daughter.
 
-**Word-by-word:** गच्छन्तु पुरुषाः शीघ्रम् ("let men go swiftly") · नगरं वारणावतम् ("to the city of Vāraṇāvata") · सत्कारयन्तु तान् वीरान् ("perform funeral honors for those heroes") · कुन्तीं राजसुतां च ताम् ("and for Kuntī, that daughter of a king")
+**Word-by-word:** गच्छन्तु (imper. 3 pl. of √गम् — let go) · पुरुषाः (nom. pl. m. — men) · शीघ्रम् (indecl. — swiftly) · नगरम् (acc. sg. n. — city) · वारणावतम् (acc. sg. n. — Vāraṇāvata) · सत्कारयन्तु (imper. 3 pl. causative of सत् + √कृ — let honor) · तान् (acc. pl. m. of तद् — those) · वीरान् (acc. pl. m. — heroes) · कुन्तीम् (acc. sg. f. — Kuntī) · राजसुताम् (acc. sg. f. — daughter of a king: राज + सुता) · च (indecl. — and) · ताम् (acc. sg. f. of तद् — her)
 
 > ये च तत्र मृतास्तेषां सुहदः सन्ति तानपि। कारयन्तु च कुल्यानि शुभ्राणि च बृहन्ति च ॥ १७ ॥
 
@@ -190,7 +190,7 @@ The king turns his performance into orders—funeral honors for the living.
 
 **What happens:** those who died there; friends if any; for them too; memorial mounds bright great.
 
-**Word-by-word:** ये च तत्र मृताः ("and those who died there") · तेषां सुहदः सन्ति तान् अपि ("their friends, if any, for them too") · कारयन्तु च कुल्यानि ("let them consecrate bones/mounds") · शुभ्राणि च बृहन्ति च ("bright and great")
+**Word-by-word:** ये (nom. pl. m. of यद् — those who) · च (indecl. — and) · तत्र (indecl. — there) · मृताः (nom. pl. m. — died) · तेषाम् (gen. pl. m. of तद् — of them) · सुहृदः (printed सुहदः; nom. pl. m. — friends) · सन्ति (pres. 3 pl. of √अस् — are) · तान् (acc. pl. m. of तद् — them) · अपि (indecl. — also) · कारयन्तु (imper. 3 pl. causative — let have made) · च (indecl. — and) · कुल्यानि (acc. pl. n. — bone-relics) · शुभ्राणि (acc. pl. n. — bright) · च (indecl. — and) · बृहन्ति (acc. pl. n. — great) · च (indecl. — and)
 
 > | मम दग्धा महात्मानः कुलवंशविवर्धनाः ॥ १८ ॥
 
@@ -198,7 +198,7 @@ The king turns his performance into orders—funeral honors for the living.
 
 **What happens:** my burned; great-souled; family-line augmenters.
 
-**Word-by-word:** मम दग्धाः ("burned to death are my") · महात्मानः ("magnanimous youths") · कुलवंशविवर्धनाः ("upholders of our family's line")
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · दग्धाः (nom. pl. m. — burned) · महात्मानः (nom. pl. m. — great-souled) · कुलवंशविवर्धनाः (nom. pl. m. — enhancers of the family line: कुल + वंश + विवर्धन)
 
 > एवं गते मया शक्यं यद्यत्कारयितुं हितम्। पाण्डवानां च कुन्त्याश्च तत्सर्वं क्रियतां धनैः ॥ १९ ॥
 
@@ -206,7 +206,7 @@ The king turns his performance into orders—funeral honors for the living.
 
 **What happens:** in this plight; by me possible; whatever beneficial to do; Pāṇḍavas and Kuntī's; all that with wealth be done.
 
-**Word-by-word:** एवं गते मया शक्यम् ("in this plight, by me possible") · यत् यत् कारयितुं हितम् ("whatever beneficial to have performed") · पाण्डवानां च कुन्त्याश्च ("for the Pāṇḍavas and for Kuntī") · तत् सर्वं क्रियतां धनैः ("let all of that be done with wealth")
+**Word-by-word:** एवम् (indecl. — thus) · गते (loc. sg. n. — in this state) · मया (instr. sg. of अस्मद् — by me) · शक्यम् (nom/acc. sg. n. — possible) · यत् यत् (printed यद्यत्; pron. — whatever) · कारयितुम् (inf. causative of √कृ — to cause to be done) · हितम् (nom/acc. sg. n. — beneficial) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · च (indecl. — and) · कुन्त्याः (gen. sg. f. — of Kuntī) · च (indecl. — and) · तत् (acc. sg. n. of तद् — that) · सर्वम् (acc. sg. n. — all) · क्रियताम् (pass. imper. 3 sg. of √कृ — let be done) · धनैः (instr. pl. n. — with wealth)
 
 **Imagery, sound & craft:** the funeral charge (16–19) is the block's most biting irony—dhana ("wealth") offered for rites over the living, the king paying for a funeral that will never happen; the address to "my illustrious brother" (15) converts fratricide into filial piety.
 
@@ -230,7 +230,7 @@ $$[ B O R I \, C E \ 1 . 1 3 7 . 1 3 ]$$
 
 **What happens:** said Vaiśampāyana; assembled all; with Bhīṣma; Kauravas; Dhṛtarāṣṭra with sons; Gaṅgā-facing went.
 
-**Word-by-word:** वैशंपायन उवाच ("Vaiśampāyana said") · समेताः च ततः सर्वे ("then all assembled") · भीष्मेण सह कौरवाः ("the Kauravas with Bhīṣma") · धृतराष्ट्रः सपुत्रश्च ("and Dhṛtarāṣṭra with his sons") · गङ्गाम् अभिमुखाः ययुः ("went forth facing the Gaṅgā")
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** the procession to the Gaṅgā is the block's last tableau—elders and plotters walking together toward water that will receive ashes of strangers; the BORI placard marks the verse as Kumbhakonam-Vulgate-only, the recension's own admission that this scene exists in one tradition alone.
 

@@ -20,7 +20,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** The aged king begs his sons' aid to sport in youth's vigour once more.
 
-**Word-by-word:** *yauvanena caran kāmān yuvā yuvatibhiḥ saha* (roaming desires in youth, young with young women) · *vihartum aham icchāmi* (I wish to sport) · *sāhyaṃ kuruta putrakāḥ* (render aid, dear sons).
+**Word-by-word:** यौवनेन (instr. sg. n. — with youth) · चरन् (nom. sg. m. pres. ptc. of √car — enjoying) · कामान् (acc. pl. m. — pleasures) · युवा (nom. sg. m. — young) · युवतिभिः (instr. pl. f. — with young women) · सह (indecl. — together) · विहर्तुम् (inf. of vi-√hṛ — to sport) · अहम् (nom. sg. — I) · इच्छामि (pres. 1 sg. of √iṣ — I wish) · साह्यम् (acc. sg. n. — help) · कुरुत (imper. 2 pl. of √kṛ — do) · पुत्रकाः (voc. pl. m. — dear sons)
 
 **Imagery, sound & craft:** The plea opens with the diminutive "putrakāḥ" (dear little sons) — an old man's wheedling register.
 
@@ -34,7 +34,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** The Devayānī-born eldest asks what purpose his youth would serve.
 
-**Word-by-word:** *taṃ putro daivayāneyaḥ pūrvajo vākyam abravīt* (to him the elder son, Devayānī's, spoke the word) · *kiṃ kāryaṃ bhavataḥ kāryam asmākaṃ yauvanena te* (what business of yours is to be done by your — our youth?).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A literal question, almost a legal one: the eldest wants the purpose stated.
 
@@ -48,7 +48,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** Take my old age; with your youth I would roam the sense-objects.
 
-**Word-by-word:** *yayātir abravīt taṃ vai* (Yayāti spoke to him indeed) · *jarā me pratigṛhyatām* (let my old age be taken up) · *yauvanena tvadīyena careyaṃ viṣayān aham* (with your youth may I roam the objects).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The swap is proposed as a simple taking — verbs of carriage and roaming.
 
@@ -62,7 +62,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** Long sessions and Uśanas's curse cut my kāma short; therefore I suffer, sons.
 
-**Word-by-word:** *yajato dīrgha-satrair me* (sacrificing with long sessions, mine) · *śāpāt uśanaso muneḥ* (by sage Uśanas's curse) · *kāmārthaḥ parihīṇo 'yaṃ* (this desire-aim is diminished) · *tapyeyaṃ tena putrakāḥ* (by that I suffer, O dear sons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Two causes, one ritual, one cursed: the emperor itemizes his losses.
 
@@ -76,7 +76,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** Let one govern in my body; I, young in a fresh body, shall attain desire.
 
-**Word-by-word:** *māmakena śarīreṇa rājyam ekaḥ praśāstu vaḥ* (with my body let one of you rule the kingdom) · *ahaṃ tanvābhinavayā yuvā kāmam avāpruyām* (I, with a quite-new body, young, may attain desire).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Abhinavayā* — "quite new" — the body's novelty stressed over mere youth.
 
@@ -92,7 +92,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** Yadu-headed sons refuse; youngest truly-valiant Pūru then speaks.
 
-**Word-by-word:** *vaiśaṃpāyana uvāca* (Vaiśampāyana said) · *te na tasya pratyagṛhvan yadu-prabhṛtayo jarām* (they, Yadu-headed, did not accept his old age) · *tam abravīt tataḥ pūruḥ kanīyān satya-vikramaḥ* (him then spoke Pūru, the youngest, true-valoured).
+**Word-by-word:** ते (nom. pl. m. — they) · न (indecl. — not) · तस्य (gen. sg. m. — of him) · प्रत्यगृह्वन् (imperf. 3 pl. of prati-√grah — accepted) · यदुप्रभृतयः (nom. pl. m. — Yadu and the others: यदु + प्रभृति) · जराम् (acc. sg. f. — old age) · तम् (acc. sg. m. — him) · अब्रवीत् (imperf. 3 sg. of √brū — said) · ततः (indecl. — then) · पूरुः (nom. sg. m. — Pūru) · कनीयान् (nom. sg. m. — youngest) · सत्यविक्रमः (nom. sg. m. — of true valor: सत्य + विक्रम)
 
 **Imagery, sound & craft:** The refusal is collective and silent; the acceptance is individual and named.
 
@@ -106,7 +106,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** "Roam youth-ranging in a fresh body, king; taking your old age I shall stand in the kingdom at your command."
 
-**Word-by-word:** *rājaṃś carābhinavayā tanvā yauvana-gocaraḥ* (O king, roam in youth's range with a fresh body) · *ahaṃ jarāṃ samādāya rājye sthāsyāmi tejñayā* (I, taking old age, shall stand in the kingdom by your command — cell fuses *तेज्ञया*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Command-language from the giver: obedience framed as the gift's form.
 
@@ -120,7 +120,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** Thus addressed, the royal sage by austerity-power transferred old age into his high-souled son.
 
-**Word-by-word:** *evam uktaḥ sa rājarṛṣis tapo-vīrya-samāśrayāt* (thus addressed, that royal seer, from resorting to austerity-power) · *saṃcārayām āsa jarāṃ tadā putre mahātmani* (then caused old age to pass over into [his] high-souled son).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The mechanism is austerity-credit: the exchange runs on tapas already banked.
 
@@ -134,7 +134,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** By Pūru's years the king stood in youth; by Yayāti's years Pūru governed the kingdom.
 
-**Word-by-word:** *pauraveṇātha vayasā rājā yauvanam āsthitaḥ* (then by Pūru's age the king, established in youth) · *yāyātenāpi vayasā rājyaṃ pūruḥ akārayat* (by Yayāti's age too, Pūru governed the kingdom).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The verse's chiasmus swaps the two ages in mirrored halves.
 
@@ -150,7 +150,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** For thousands of years unconquered tiger-of-kings Yayāti stood in youthful vigour.
 
-**Word-by-word:** *tato varṣa-sahasrāṇi yayātir aparājitaḥ* (thereafter for thousand-years, unconquered Yayāti) · *sthitaḥ sa nṛpa-śārdūlaḥ śārdūla-sama-vikramaḥ* (stood, that tiger of kings, tiger-equal in might — cell leads with ।/| strays).
+**Word-by-word:** ततः (indecl. — then) · वर्षसहस्राणि (acc. pl. n. — thousands of years: वर्ष + सहस्र) · ययातिः (nom. sg. m. — Yayāti) · अपराजितः (nom. sg. m. — undefeated) · स्थितः (nom. sg. m. — remained) · सः (nom. sg. m. — he) · नृपशार्दूलः (nom. sg. m. — tiger among kings: नृप + शार्दूल) · शार्दूलसमविक्रमः (nom. sg. m. — with valor equal to a tiger: शार्दूल + सम + विक्रम)
 
 **Imagery, sound & craft:** Double tiger-superlative: the rejuvenated king out-tigers himself.
 
@@ -164,7 +164,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** Yayāti too, long sporting with both wives, delighted again with Viśvācī in the Caitraratha wood.
 
-**Word-by-word:** *yayātir api patnībhyāṃ dīrgha-kālaṃ vihatya ca* (Yayāti also, having long sported with [his] two wives) · *viśvācyā sahito reme punai rathe vane* (delighted with Viśvācī in the Caitraratha grove — cell garbles *पुन्ै्रथे*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A third woman, an apsaras, enters the borrowed youth's itinerary.
 
@@ -178,7 +178,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** The greatly famed found no satiety in desires; realizing this in mind, he sang this gāthā.
 
-**Word-by-word:** *nādhyagacchat tadā tṛptiṃ kāmānāṃ sa mahāyaśāḥ* (then he did not reach satiety of desires, the greatly famed) · *avetya manasā rājan imāṃ gāthāṃ tadā jagau* (having understood in mind, O king, then sang this gāthā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell leads with | strays, kept verbatim.
 
@@ -192,7 +192,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** "Desire is never quenched by enjoying desires; like fire fed with ghee, it blazes up the more."
 
-**Word-by-word:** *na jātu kāmaḥ kāmānām upabhogena śāmyati* (never is desire quieted by enjoyment of desires) · *haviṣā kṛṣṇavam iva bhūya evābhivardhate* (like fire with ghee, it grows the more indeed — cell garbles *कृष्णव्मेव* for कृष्णवर्त्मेव).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The epic's most-quoted psychology in one simile: fuel is not extinguisher.
 
@@ -206,7 +206,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** "All earth's rice and barley, gold, cattle, women — not enough for one [craving] man; knowing this, go to peace."
 
-**Word-by-word:** *yat pṛthivyāṃ brīhi-yavaṃ hiraṇyaṃ paśavaḥ striyaḥ* (whatever rice-and-barley on earth, gold, cattle, women) · *nālam ekasya tat sarvam* (all that suffices not for one) · *iti matvā śamaṃ vrajet* (thus knowing, one should go to peace).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The inventory of the world priced against one man's want — and found short.
 
@@ -220,7 +220,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** "When one does no evil to any being at any time — in deed, mind, speech — then he attains Brahman."
 
-**Word-by-word:** *yadā na kurute pāpaṃ sarva-bhūteṣu karhicit* (when one does no evil toward all beings at any time) · *karmaṇā manasā vācā brahma sampadyate tadā* (by deed, mind, speech, then attains Brahman — cell leads a stray *1*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The threefold instrument (body, mind, speech) closes every loophole of harm.
 
@@ -234,7 +234,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** "When he fears none and none fear him, when he neither wants nor hates, then he attains Brahman."
 
-**Word-by-word:** *na bibheti yadā cāyaṃ yadā cāsmān na bibhyati* (when this [one] fears not, and when they fear not from him) · *yadā necchati na dveṣṭi brahma sampadyate tadā* (when he neither desires nor hates, then attains Brahman — cell prints *द्रेष्टि* for द्वेष्टि).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Fearlessness made mutual: the social condition of liberation, not just the private one.
 
@@ -248,7 +248,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** Thus seeing desires' hollowness, the greatly wise king steadied mind with discernment and took back old age from his son.
 
-**Word-by-word:** *ity avekṣya mahā-prājñaḥ kāmānāṃ phalgutāṃ nṛpa* (thus seeing, the greatly wise king, the desires' hollowness) · *samādhāya mano buddhyā pratyagṛhṇāj jarāṃ sutāt* (having settled mind with discernment, took back old age from his son — cell prints *बुन्द्या*, *प्रत्यगृह्माञ्जरां*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The return is by insight, not by further tapas: discernment reverses the swap.
 
@@ -264,7 +264,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** At a thousand years' end, having given youth back and consecrated Pūru — still unsated in desires — he spoke to Pūru.
 
-**Word-by-word:** *tato varṣa-sahasrānte yayātir aparājitaḥ* (then at the thousand-years' end, unconquered Yayāti) · *dattvā ca yauvanaṃ rājā pūruṃ rājye 'bhiṣicya ca* (and having given youth, the king, and having consecrated Pūru in kingship) · *atṛpta eva kāmānāṃ pūraṃ putram uvāca ha* (still unsated in desires, spoke to son Pūru indeed).
+**Word-by-word:** ततः (indecl. — then) · वर्षसहस्रान्ते (loc. sg. n. — at the end of a thousand years: वर्षसहस्र + अन्त) · ययातिः (nom. sg. m. — Yayāti) · अपराजितः (nom. sg. m. — undefeated) · दत्वा (gerund of √dā — having given) · च (indecl. — and) · यौवनम् (acc. sg. n. — youth) · राजा (nom. sg. m. — king) · पूरुम् (acc. sg. m. — Pūru) · राज्ये (loc. sg. n. — in the kingdom) · अभिषिच्य (gerund of abhi-√sic — having consecrated) · च (indecl. — and) · अतृप्तः (nom. sg. m. — unsatisfied) · एव (indecl. — indeed) · कामानाम् (gen. pl. m. — of desires) · पूरम् (acc. sg. m. — Pūru) · पुत्रम् (acc. sg. m. — son) · उवाच (perf. 3 sg. of √vac — said) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** "Still unsated" is stated of the man who just sang the gāthā — honesty preserved inside the renunciation.
 
@@ -278,7 +278,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** "Through you I am heir-blessed; you are my line-continuing son; your dynasty shall win fame in the world as the Paurava lineage."
 
-**Word-by-word:** *tvayā dāyādavān asmi* (through you I am possessed of an heir) · *tvaṃ me vaṃśa-karaḥ sutaḥ* (you [are] my son, the lineage-maker) · *pauravo vaṃśa iti te khyātiṃ loke gamiṣyati* (your dynasty shall go to fame in the world as "the Paurava lineage").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The epic's central dynastic name (Paurava) is coined in this blessing.
 
@@ -292,7 +292,7 @@ The decrepit king begs: still young in pursuit, roaming with young women in yout
 
 **What happens:** Then, tiger of kings, having consecrated Pūru, that great ascetic did righteous deeds at Bhṛgutuṅga.
 
-**Word-by-word:** *vaiśaṃpāyana uvāca* (Vaiśampāyana said) · *tataḥ sa nṛpa-śārdūla pūruṃ rājye 'bhiṣicya ca* (then that tiger of kings, having consecrated Pūru in the kingdom) · *tataḥ sucaritaṃ kṛtvā bhṛgutuṅge mahā-tapāḥ* (then, the great-ascetic having performed good conduct at Bhṛgutuṅga).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The cell leads its second half with ।/| strays, kept verbatim.
 

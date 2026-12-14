@@ -20,7 +20,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Earth bows to Brahmā as he is praised by celestials.
 
-**Word-by-word:** *gandharvai apsarobhiḥ ca* (by Gandharvas and Apsarases) · *bandikarmasu niṣṭhitaiḥ* (skilled in the bard's art) · *vavande ca enam etaya sā* (she approached and bowed to him).
+**Word-by-word:** गन्धर्वैः (instr. pl. m. — by Gandharvas) · अप्सरोभिः (instr. pl. f. — by Apsarases) · च (indecl. — and) · बन्दिकर्मसु (loc. pl. n. — in bardic performances: बन्दि + कर्मन्) · निष्ठितैः (instr. pl. m. — accomplished) · वन्द्यमानम् (acc. sg. m. pres. pass. ptc. of √vand — being praised) · मुदोपेतैः (instr. pl. m. — joined with joy: मुदा + उपेत) · ववन्दे (perf. 3 sg. of √vand — praised) · च (indecl. — and) · एनम् (acc. sg. m. — him) · एत्य (gerund of ā-√i — having approached) · सा (nom. sg. f. — she)
 
 **Imagery, sound & craft:** The celestial praise frames Brahmā's authority.
 
@@ -34,7 +34,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Earth, seeking refuge, pleads before all the world-guardians.
 
-**Word-by-word:** *vijñāpayām āsa* (made known her plea) · *śaraṇārthinī* (seeking refuge) · *sannidhau lokapālānām* (in the presence of the world-guardians).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Public complaint before the cosmic powers.
 
@@ -48,7 +48,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Brahmā already knows Earth's mission.
 
-**Word-by-word:** *pradhānātmanaḥ* (whose mind is master of pradhāna) · *pūrvam eva viditam* (known beforehand) · *parameṣṭhinaḥ* (of the supreme being, Brahmā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Omniscience makes the plea almost ceremonial.
 
@@ -62,7 +62,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** The maker of worlds must know all minds, gods and Asuras included.
 
-**Word-by-word:** *sraṣṭā jagataḥ* (maker of the world) · *kasmāt na saṃbudhyeta* (why would he not understand) · *sasurāsurálokānām manaḥgatam* (the mind-movement of the worlds with gods and Asuras).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A rhetorical question asserts total knowledge.
 
@@ -76,7 +76,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** The Lord, source of beings, speaks to Earth.
 
-**Word-by-word:** *bhūmipatiḥ prabhuḥ* (the lord, master of the earth) · *prabhavaḥ sarvabhūtānām* (source of all beings) · *īśaḥ śambhuḥ prajāpatiḥ* (Īśa, Śambhu, Prajāpati).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The stacked epithets make Brahmā the whole source.
 
@@ -90,7 +90,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Brahmā promises to set all the gods to the task.
 
-**Word-by-word:** *yadartham abhisaṃprāptā* (for what purpose arrived) · *sanniyokṣyāmi* (I shall commission) · *sarvān eva divaukasaḥ* (all the heaven-dwellers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "For that purpose" repeats to bind request to response.
 
@@ -104,7 +104,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Brahmā tells Earth to rise and go home; she does.
 
-**Word-by-word:** *uttiṣṭha gaccha vasudhe* (arise, go, Vasudhā) · *svasthānam* (to your own place) · *iti sā agamat* (so she went).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The brief line lets the earth exit the stage.
 
@@ -118,7 +118,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** After dismissing Earth, Brahmā commands the gods.
 
-**Word-by-word:** *ity uktvā mahīm* (having thus spoken to Earth) · *visṛjya ca* (and dismissed her) · *ādadeśa sarvān vibudhān* (commanded all the gods) · *bhūtakṛtvayam* (maker of beings).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The narrator re-enters to move the scene.
 
@@ -132,7 +132,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** The gods are told to be born in portions, hiding their forms.
 
-**Word-by-word:** *asyāḥ bhūmeḥ nirasitum bhāram* (to cast off this earth's burden) · *bhāgaiḥ pṛthak pṛthak* (by separate portions) · *prasūyadhvam* (be born) · *tirodhāya* (having concealed).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "Portion" is the key word of avatāra doctrine.
 
@@ -148,7 +148,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Brahmā addresses the Gandharva and Apsaras hosts.
 
-**Word-by-word:** *samānīya* (having gathered) · *gandharvāpsarasāṃ gaṇān* (the hosts of Gandharvas and Apsarases) · *vachanam arthavat* (purposeful word).
+**Word-by-word:** स्वैः (instr. pl. m. — own) · स्वैः (instr. pl. m. — own) · अंशैः (instr. pl. m. — portions) · प्रसूयध्वम् (imper. 2 pl. pass. of √sū — be born) · यथेष्टम् (indecl. — as desired: यथा + इष्ट) · मानुषेषु (loc. pl. m. — among humans) · च (indecl. — and)
 
 **Imagery, sound & craft:** "Meaningful" testifies to the plan's wisdom.
 
@@ -162,7 +162,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** The celestials are told to take human birth by portions.
 
-**Word-by-word:** *svaiḥ svaiḥ aṃśaiḥ* (by your own portions) · *prasūyadhvam* (be born) · *yatheṣṭam* (as you wish) · *mānuṣeṣu* (among humans).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** "As you wish" grants freedom within necessity.
 
@@ -176,7 +176,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Indra and the gods accept the word as true, purposeful, and wholesome.
 
-**Word-by-word:** *śakrādayaḥ sarve* (all beginning with Śakra) · *śrutvā suraguroḥ vacaḥ* (having heard the preceptor's word) · *tathyam arthyam ca pathyam ca* (true, purposeful, and salutary) · *jagṛhuḥ* (accepted).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triad true/meaningful/wholesome is a formula of right speech.
 
@@ -190,7 +190,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Ready to descend, the gods go to Nārāyaṇa in Vaikuṇṭha.
 
-**Word-by-word:** *aṃśaiḥ svaiḥ gantum* (to go by their portions) · *kṛtakṣaṇāḥ* (having made the moment) · *amitrah ghnantam* (slayer of foes) · *vaikuṇṭham upacakramuḥ* (approached Vaikuṇṭha/Nārāyaṇa).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Vaikuṇṭha is both place and god here.
 
@@ -204,7 +204,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Nārāyaṇa is described: discus and mace, yellow robes, dark, lotus-naveled, broad-eyed.
 
-**Word-by-word:** *cakragadāpāṇiḥ* (discus and mace in hand) · *pītavāsāḥ* (yellow-clad) · *śitiprabhaḥ* (dark-hued) · *padmanābhaḥ* (lotus-naveled) · *pṛthu cāru añcita īkṣaṇaḥ* (broad, lovely, curved eyes).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The portrait is the classic iconography of Viṣṇu.
 
@@ -218,7 +218,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Nārāyaṇa is the supreme lord, Śrīvatsa-marked, Hṛṣīkeśa, worshiped by all gods.
 
-**Word-by-word:** *prajāpatipatiḥ* (lord of the lords of creatures) · *suranāthaḥ* (sovereign of the gods) · *śrīvatsāṅkaḥ* (marked with Śrīvatsa) · *hṛṣīkeśaḥ* (Hṛṣīkeśa) · *sarvadaivatapūjitaḥ* (worshiped by all deities).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The epithet-chain builds toward a climax.
 
@@ -232,7 +232,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** Indra asks the Supreme Person to descend by a portion; Hari consents.
 
-**Word-by-word:** *bhuvaḥ śodhanāya* (for the earth's cleansing) · *puruṣottamam* (to the Supreme Person) · *aṃśena avatara* (descend by a portion) · *tathā iti āha* (said "so be it").
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The two-word assent closes the chapter like a door.
 
@@ -246,7 +246,7 @@ Earth, praised by Gandharvas and Apsarases skilled in panegyric, bows to Brahmā
 
 **What happens:** The sub-parva marker closes the section.
 
-**Word-by-word:** *samāptam* (concluded) · *aṃśāvataraṇaparva* (the sub-parva of descending portions).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A ritual colophon.
 

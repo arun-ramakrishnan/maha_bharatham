@@ -20,7 +20,7 @@
 
 **What happens:** "You are worthy of honour and respect to me, and elder, and a Brahmin lady indeed; yet more venerable to me than you is the royal sage — do you not know that?"
 
-**Word-by-word:** *pūjyā asi mama mānyā ca jyeṣṭhā ca brāhmaṇī hi asi* (you are worthy of honour and respect to me, and elder, and indeed a Brahmin lady) · *tvataḥ api me pūjyatamaḥ rājarṣiḥ kiṃ na vettha tat* (yet more venerable to me than you is the royal sage — do you not know that?).
+**Word-by-word:** पूज्या (nom. sg. f. — worthy of worship) · असि (pres. 2 sg. of √as — you are) · मम (gen. sg. — my) · मान्या (nom. sg. f. — worthy of honour) · च (indecl. — and) · ज्येष्ठा (nom. sg. f. — elder) · च (indecl. — and) · ब्राह्मणी (nom. sg. f. — Brahmin woman) · हि (indecl. — for) · असि (pres. 2 sg. — you are) · त्वत्तः (abl. sg. — than you; printed त्वत्तो) · अपि (indecl. — even) · मे (gen. sg. — my) · पूज्यतमः (nom. sg. m. — most worthy of worship) · राजर्षिः (nom. sg. m. — royal sage) · किम् (indecl. — why) · न (indecl. — not) · वेत्थ (pres. 2 sg. of √vid — you know) · तत् (acc. sg. n. — that)
 
 **Imagery, sound & craft:** *Pūjyatamaḥ* — the superlative outranks: seniority itself is appealed against.
 
@@ -34,7 +34,7 @@
 
 **What happens:** "By your father, my preceptor, we two were given together, O auspicious one. Therefore he is husband and worthy of worship, and sustains me, who am to be sustained here."
 
-**Word-by-word:** *tvat-pitrā mama guruṇā saha datte ubhe śubhe* (by your father, my preceptor, we two were given together, O auspicious one) · *tataḥ bhartā ca pūjyaḥ ca poṣyāṃ poṣayati iha mām* (therefore he is husband and worthy of worship, and sustains me here, who am to be sustained).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Poṣyāṃ poṣayati* — he sustains the to-be-sustained: the gerundive makes dependence a duty owed.
 
@@ -48,7 +48,7 @@
 
 **What happens:** Having heard those words of hers, Devayānī spoke this: "Sport here at your pleasure with Queen Śarmiṣṭhā!"
 
-**Word-by-word:** *śrutvā tasyāḥ tataḥ vākyaṃ devayānī abravīt idam* (having heard those words of hers, Devayānī spoke this) · *ramasva iha yathā-kāmaṃ devyā śarmiṣṭhayā saha* (sport here at your pleasure with Queen Śarmiṣṭhā).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Yathā-kāmaṃ* — as you please: permission granted in the tone of dismissal.
 
@@ -64,7 +64,7 @@
 
 **What happens:** "O King, from today I shall not dwell here, for what is hateful to me has been done by you." Thus saying, Devayānī blazed fiercely with wrath.
 
-**Word-by-word:** *rājan na adya iha vatsyāmi vipriyaṃ me kṛtaṃ tvayā* (O King, from today I shall not dwell here, for what is hateful to me has been done by you) · *iti jajvāla kopena devayānī tataḥ bhṛśam* (thus saying, Devayānī blazed fiercely with wrath).
+**Word-by-word:** राजन् (voc. sg. m. — O king) · अद्य (indecl. — today) · इह (indecl. — here) · वत्स्यामि (fut. 1 sg. of √vas — I shall dwell) · विप्रियम् (nom. sg. n. — unpleasant) · मे (gen. sg. — to me) · कृतम् (nom. sg. n. — done) · त्वया (instr. sg. — by you) · इति (indecl. — thus) · जज्वाल (perf. 3 sg. of √jval — blazed; printed जज्चाल) · कोपेन (instr. sg. m. — with anger) · देवयानी (nom. sg. f. — Devayānī) · ततः (indecl. — then) · भृशम् (indecl. — greatly)
 
 **Imagery, sound & craft:** *Jajvāla* — she blazed: anger given a flame-verb, the household catching light.
 
@@ -78,7 +78,7 @@
 
 **What happens:** And having looked at the shamed Śarmiṣṭhā as if burning her down, the dark-eyed lady flung aside all her ornaments.
 
-**Word-by-word:** *nirdahantī iva sa-trīḍāṃ śarmiṣṭhāṃ samudīkṣya ca* (having looked at the abashed Śarmiṣṭhā as if burning her down) · *apavidhya ca sarvāṇi bhūṣaṇāni asita-īkṣaṇā* (and having flung aside all her ornaments, the dark-eyed lady).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The burning gaze literalised, then the ornaments thrown down: queenship unmade by hand.
 
@@ -92,7 +92,7 @@
 
 **What happens:** Seeing that youthful lady suddenly leapt up, tear-eyed, swiftly set out for Kāvya's presence — distressed then —
 
-**Word-by-word:** *sahasā utpatitāṃ śyāmāṃ dṛṣṭvā tāṃ sāśru-locanām* (seeing that youthful lady suddenly leapt up, tear-eyed) · *tūrṇaṃ sakāśaṃ kāvyasya prasthitāṃ vyathitaḥ tadā* (swiftly set out for Kāvya's presence, distressed then).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sahasā utpatitām* — suddenly sprung up: the leap is the sentence breaking.
 
@@ -106,7 +106,7 @@
 
 **What happens:** Flustered, the king followed behind, soothing; she did not turn back, her eyes reddened with wrath.
 
-**Word-by-word:** *anu-vavraja saṃbhrāntaḥ pṛṣṭhataḥ sāntvayat nṛpaḥ* (flustered, the king followed behind, soothing) · *nyavartata na ca eva sma krodha-saṃrakta-locanā* (she did not turn back, her eyes reddened with wrath).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pṛṣṭhataḥ* — from behind: the king trails his own wife like a petitioner.
 
@@ -120,7 +120,7 @@
 
 **What happens:** Speaking nothing at all to the king, tear-eyed, she swiftly arrived then at the presence of Uśanas Kāvya.
 
-**Word-by-word:** *a-vibruvantī kiṃcit sā rājānaṃ sāśru-locanā* (speaking nothing at all to the king, tear-eyed) · *acirāt eva saṃprāptā kāvyasya uśanasaḥ antikam* (she swiftly arrived at the presence of Uśanas Kāvya).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Silence as transport: no word for the king, the whole journey for the father.
 
@@ -136,7 +136,7 @@
 
 **What happens:** But she, having seen her father, saluted him and stood before him; immediately after, Yayāti honoured the Bhārgava.
 
-**Word-by-word:** *sā tu dṛṣṭvā eva pitaram abhivādya agrataḥ sthitā* (but she, having seen her father, saluted him and stood before him) · *anantaraṃ yayātiḥ tu pūjayām āsa bhārgavam* (immediately after, Yayāti honoured the Bhārgava).
+**Word-by-word:** सा (nom. sg. f. — she) · तु (indecl. — but) · दृष्ट्वा (gerund of √dṛś — having seen; printed दृष्ट्ैव = दृष्ट्वा + एव) · एव (indecl. — indeed) · पितरम् (acc. sg. m. — father) · अभिवाद्य (gerund of abhi-√vad — having saluted) · अग्रतः (indecl. — in front) · स्थिता (nom. sg. f. — stood) · अनन्तरम् (indecl. — afterwards) · ययातिः (nom. sg. m. — Yayāti) · तु (indecl. — but) · पूजयामास (perf. 3 sg. of caus. √pūj — honoured) · भार्गवम् (acc. sg. m. — descendant of Bhṛgu)
 
 **Imagery, sound & craft:** Two salutes in sequence — daughter's, then son-in-law's — courtroom order before testimony.
 
@@ -150,7 +150,7 @@
 
 **What happens:** Devayānī said: "By adharma dharma has been conquered, and low-and-high has come about. I have been overstepped by Śarmiṣṭhā, daughter of Vṛṣaparvan!"
 
-**Word-by-word:** *adharmeṇa jitaḥ dharmaḥ pravṛttam adhara-uttaram* (by adharma dharma has been conquered, and low-and-high has come about) · *śarmiṣṭhayā ativṛttā asmi duhitrā vṛṣaparvaṇaḥ* (I have been overstepped by Śarmiṣṭhā, daughter of Vṛṣaparvan).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Adhara-uttaram* — low-and-high reversed: a chiasmus for a world turned upside down.
 
@@ -164,7 +164,7 @@
 
 **What happens:** "Three sons have been begotten on her by this King Yayāti; of me, the unlucky one, two sons, O father — this I tell you!"
 
-**Word-by-word:** *trayaḥ asyāṃ janitāḥ putrāḥ rājñā anena yayātinā* (three sons have been begotten on her by this King Yayāti) · *durbhagāyāḥ mama dvau tu putrau tāta bravīmi te* (of unlucky me, two sons, O father — this I tell you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Arithmetic as grievance: three against two, the count itself an indictment.
 
@@ -178,7 +178,7 @@
 
 **What happens:** [Store cell quoted verbatim; it diverges from the extract English above, which continues Devayānī's report. Store:] "Having spoken thus to one another and laughed together, Bhārgavī, knowing it to be the truth, went to the house."
 
-**Word-by-word:** *anyonyaṃ evam uktvā tu saṃprahasya ca te mithaḥ* (having thus spoken to one another and laughed together) · *jagāma bhārgavī veśma tathyam iti avajagmuṣī* (Bhārgavī, knowing it to be truth, went to the house).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Saṃprahasya* — having laughed together: a bitter coda of mutual recognition, if the cell is taken at face value.
 
@@ -192,7 +192,7 @@
 
 **What happens:** Śukra said: "O great king, being a knower of dharma, you made adharma dear; therefore invincible old age shall soon assail you."
 
-**Word-by-word:** *dharma-jñaḥ san mahārāja yaḥ adharmaṃ akṛthāḥ priyam* (O great king, being a knower of dharma, you who made adharma dear) · *tasmāt jarā tvām acirāt dharṣayiṣyati durjayā* (therefore invincible old age shall soon assail you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Jarā … durjayā* — old age as an invincible assailant arriving ahead of enemies.
 
@@ -208,7 +208,7 @@
 
 **What happens:** Yayāti said: "O Blessed One, with no other intent, this dharmic duty was done by me for the Daitya king's daughter begging her fertile season."
 
-**Word-by-word:** *ṛtuṃ vai yācamānāyāḥ bhagavan na anya-cetasā* (O Blessed One, with no other intent, for her begging the fertile season) · *duhituḥ dānava-indrasya dharmyam etat kṛtaṃ mayā* (for the Daitya king's daughter, this dharmic [act] was done by me).
+**Word-by-word:** ऋतुम् (acc. sg. m. — season) · वै (indecl. — indeed) · याचमानायाः (gen. sg. f. pres. ptc. of √yāc — of her asking; printed याचमानाया) · भगवन् (voc. sg. m. — O blessed one) · अनन्यचेतसा (instr. sg. m. — with mind fixed on none else: अन् + अन्य + चेतस्; printed नान्यचेतसा) · दुहितुः (gen. sg. f. — of the daughter) · दानवेन्द्रस्य (gen. sg. m. — of the lord of the Dānavas) · धर्म्यम् (nom. sg. n. — lawful) · एतत् (nom. sg. n. — this) · कृतम् (nom. sg. n. — done) · मया (instr. sg. — by me)
 
 **Imagery, sound & craft:** *Na anya-cetasā* — with no other mind: the plea opens by clearing motive.
 
@@ -222,7 +222,7 @@
 
 **What happens:** "The season to a woman begging for the season, a man does not give the season — he is called an embryo-slayer here by knowers of Brahman, O Brahmin."
 
-**Word-by-word:** *ṛtuṃ vai yācamānāyāḥ na dadāti pumān ṛtum* (to a woman begging for the season, a man does not give the season) · *bhrūṇa-hā iti ucyate brahman saḥ iha brahma-vādibhiḥ* (he is called an embryo-slayer here by knowers of Brahman, O Brahmin).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bhrūṇa-hā* — embryo-slayer: refusal of fertility named as killing.
 
@@ -236,7 +236,7 @@
 
 **What happens:** "And who, solicited in private by a longing, permissible woman, does not approach her — he too in matters of dharma is called an embryo-slayer by the wise."
 
-**Word-by-word:** *abhi-kāmāṃ kṣatriyāṃ yaḥ ca gamyāṃ rahasi yācitaḥ* (who, solicited in private by a longing, permissible woman) · *na upaiti saḥ ca dharmeṣu bhraṇa-hā iti ucyate budhaiḥ* (does not approach her — he too is called an embryo-slayer by the wise in dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The second limb widens the first: solicitation in private carries the same penalty of refusal.
 
@@ -250,7 +250,7 @@
 
 **What happens:** "Whatever anyone begs of me — that must be given: [such is] my vow. And she too was given by you to me; she desires no other protector here."
 
-**Word-by-word:** *yat yat dadhiṇoti māṃ kaścit tat deyam iti vratam* (whatever anyone begs of me, that must be given — [such is] my vow) · *tvayā ca sā api dattā me na anyaṃ nātham iha icchati* (and she too was given by you to me; she desires no other protector here).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *De yam iti vratam* — "to be given": the vow stated as a standing obligation in impersonal form.
 
@@ -264,7 +264,7 @@
 
 **What happens:** "Having weighed these reasons, O scion of Bhṛgu, agitated by fear of adharma, I approached Śarmiṣṭhā. Thinking 'this is my dharma,' I did [it] — forgive me, O Brahmin!"
 
-**Word-by-word:** *ity etāni samīkṣya ahaṃ kāraṇāni bhṛgu-dṛha* (having weighed these reasons, O scion of Bhṛgu) · *adharma-bhaya-saṃvigraḥ śarmiṣṭhām upajagmivān* (agitated by fear of adharma, I approached Śarmiṣṭhā) · *matvā etat me dharmaḥ iti kṛtaṃ brahman kṣamasva mām* (thinking "this is my dharma," I did it; forgive me, O Brahmin).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Bhaya-saṃvigraḥ* — shaken by fear of adharma: fear argues for the act fear condemns.
 
@@ -280,7 +280,7 @@
 
 **What happens:** [Store cell quoted verbatim; it diverges from the extract English above, which gives Śukra's reproof. Store:] "Thus does the son of Nahuṣa rebuke with words Devayānī, so speaking, the sin-increasing one."
 
-**Word-by-word:** *ity evaṃ pralapanīṃ tāṃ devayānīṃ tu nāhuṣaḥ* (thus, Devayānī so speaking, the son of Nahuṣa) · *bhartsayām āsa vacanaiḥ vṛddhāṃ pāpa-vardhanīm* (rebuked with words the sin-increasing one). [Store reads *अन्हां* for *वृद्धां*? quoted verbatim.]
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — so) · प्रलपन्तीम् (acc. sg. f. pres. ptc. — prattling) · ताम् (acc. sg. f. — her) · देवयानीम् (acc. sg. f. — Devayānī) · तु (indecl. — but) · नाहुषः (nom. sg. m. — son of Nahuṣa) · भर्त्सयामास (perf. 3 sg. of √bharts — rebuked) · वचनैः (instr. pl. n. — with words) · अनर्हाम् (acc. sg. f. — unworthy; printed अन्हां) · पापवर्धनीम् (acc. sg. f. — increaser of sin: पाप + वर्धनी)
 
 **Imagery, sound & craft:** *Pāpa-vardhanīm* — sin-increasing: rebuke-language aimed at the complainant, if the cell is taken at face value.
 
@@ -294,7 +294,7 @@
 
 **What happens:** Vaiśampāyana said: Cursed by the enraged Uśanas, Yayāti son of Nahuṣa then, abandoning his former age, at once entered old age.
 
-**Word-by-word:** *kruddhena uśanasā śaptaḥ yayātiḥ nāhuṣaḥ tadā* (cursed by the enraged Uśanas, Yayāti son of Nahuṣa at that moment) · *pūrvaṃ vayaḥ parityajya jarāṃ sadyaḥ anvapadyata* (abandoning his former age, he at once entered old age).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sadyaḥ* — at once: youth exchanged in a single breath, no gradual approach.
 

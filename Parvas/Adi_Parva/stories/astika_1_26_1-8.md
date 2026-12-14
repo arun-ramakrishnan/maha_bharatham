@@ -17,7 +17,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 **What happens:** Praised by Kadrū, Indra covers the whole sky with dark blue clouds.
 
-**Word-by-word:** _evaṃ stutas tadā kadrvā_ thus praised then by Kadrū; _bhagavān hari-vāhanaḥ_ the blessed one whose vehicle is bay steeds; _nīla-jīmūta-saṃghātaiḥ_ with masses of dark-blue rain-clouds; _sarvam ambaram āvṛṇot_ he covered the whole firmament.
+**Word-by-word:** एवम् (indecl. — thus) · स्तुतः (pp. nom. sg. m. of √स्तु — praised) · तदा (indecl. — then) · कद्र्वा (instr. sg. f. of कद्रू — by Kadrū) · भगवान् (nom. sg. m. of भगवत् — the Blessed One) · हरिवाहनः (nom. sg. m. — whose vehicle is bay steeds: हरि + वाहन) · नीलजीमूतसंघातैः (instr. pl. m. — with masses of dark-blue rainclouds: नील + जीमूत + संघात) · सर्वम् (acc. sg. n. — the whole) · अम्बरम् (acc. sg. n. — firmament) · आवृणोत् (imperfect 3 sg. of आ + √वृ — covered)
 
 **Imagery, sound & craft:** _Evam stutaḥ_ is the hinge: the eleven-verse hymn takes effect in the first half-line after it. _Nīla-jīmūta-saṃghātaiḥ_ is pure color and mass — dark blue, heaped, cloud — and _hari-vāhana_ reminds us that the rain-god arrives in a chariot, as the Sun does.
 
@@ -33,7 +33,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 **What happens:** Indra orders the clouds to rain nectar-like water; lightning-lit clouds let loose abundant water.
 
-**Word-by-word:** _meghān ājñāpayām āsa_ he commanded the clouds; _varṣadhvam amṛtaṃ śubham_ rain auspicious nectar; _te meghā mumucus toyaṃ prabhūtam_ those clouds released abundant water; _vidyud-ujjvalāḥ_ blazing with lightning.
+**Word-by-word:** मेघान् (acc. pl. m. — the clouds) · आज्ञापयामास (periphrastic perfect 3 sg. causative of आ + √ज्ञा — commanded) · वर्षध्वम् (imperative 2 pl. of √वृष् — rain!) · अमृतम् (acc. sg. n. — nectar) · शुभम् (acc. sg. n. — auspicious) · ते (nom. pl. m. of तद् — those) · मेघाः (nom. pl. m. — clouds) · मुमुचुः (perfect 3 pl. of √मुच् — released) · तोयम् (acc. sg. n. — water) · प्रभूतम् (acc. sg. n. — abundant) · विद्युदुज्ज्वलाः (nom. pl. m. — blazing with lightning: विद्युत् + उज्ज्वल)
 
 **Imagery, sound & craft:** _Amṛtam_ is the very drink Rāhu stole in the Sun's tale [1.24.8]: the word crosses from myth into weather. The command is not a request — Indra is the lord of clouds and they obey as the serpents obey their mother.
 
@@ -49,7 +49,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 **What happens:** The clouds roar against each other; the sky looks like it is being rolled up at the end of an age.
 
-**Word-by-word:** _parasparam ivātyarthaṃ garjantaḥ satataṃ divi_ roaring at each other vehemently, continually in the sky; _saṃvartitam ivākāśam_ the sky as though rolled up/dissolved; _jaladaiḥ sumahādbhutaiḥ_ by those very wondrous clouds.
+**Word-by-word:** परस्परम् (indecl. — one another) · इव (indecl. — as if) · अत्यर्थम् (indecl. — vehemently) · गर्जन्तः (pres. part. nom. pl. m. of √गर्ज् — roaring) · सततम् (indecl. — continually) · दिवि (loc. sg. n. — in the sky) · संवर्तितम् (pp. nom. sg. n. of सम् + √वृत् — rolled up) · इव (indecl. — as though) · आकाशम् (nom. sg. n. — the sky) · जलदैः (instr. pl. m. — by clouds) · सुमहाद्भुतैः (instr. pl. m. — very wondrous: सु very + महा great + अद्भुत wondrous)
 
 **Imagery, sound & craft:** _Saṃvartita_ is the technical word for the world's dissolution (_saṃvarta-kalpa_): the storm looks like an apocalypse. The _iva_ ("as though") keeps it a simile — the poets know the difference between a rainstorm and an age-ending, and want the reader to feel it anyway.
 
@@ -65,7 +65,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 **What happens:** The clouds pour incessant water with huge roars; the sky seems to dance with the waves of rain.
 
-**Word-by-word:** _sṛjadbhir atulaṃ toyam ajasram sumahāravyaiḥ_ by those pouring unmatched water without pause, with very great roars; _saṃpranṛttam ivākāśam_ the sky as though dancing outright; _dhārormibhir anekaśaḥ_ by the waves of rain-streams in many ways.
+**Word-by-word:** सृजद्भिः (pres. part. instr. pl. m. of √सृज् — by those pouring) · अतुलम् (acc. sg. n. — unmatched) · तोयम् (acc. sg. n. — water) · अजस्रम् (indecl. — without pause) · सुमहारवैः (instr. pl. m. — with very great roars: सु + महा + रव) · संप्रनृत्तम् (pp. nom. sg. n. of सम् + प्र + √नृत् — dancing outright) · इव (indecl. — as though) · आकाशम् (nom. sg. n. — the sky) · धारोर्मिभिः (instr. pl. f. — by waves of rain-streams: धारा + ऊर्मि) · अनेकशः (indecl. — in many ways)
 
 **Imagery, sound & craft:** _Saṃpranṛttam_ — "dancing" — returns the ocean's dance of 1.22.11 (_nṛtyantam iva cormibhiḥ_), now lifted into the sky: rain-waves become the same dancer the sea was. The compound _dhārormi_ ("wave of a stream") makes every fall of water a tide.
 
@@ -81,7 +81,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 **What happens:** Thunder roars, lightning and wind shake the clouds, and rain falls without stopping day or night.
 
-**Word-by-word:** _megha-stanita-nirghoṣaiḥ_ with the thunderous roar of clouds; _vidyut-pavana-kampitaiḥ_ shaken by lightning and wind; _tair meghaiḥ satatāsāraṃ varṣadbhir aniśaṃ tadā_ by those clouds pouring a continual flood, unceasingly then.
+**Word-by-word:** मेघस्तनितनिर्घोषैः (instr. pl. m. — with the thunderous roars of clouds: मेघ + स्तनित + निर्घोष) · विद्युत्पवनकम्पितैः (instr. pl. m. — shaken by lightning and wind: विद्युत् + पवन + कम्पित) · तैः (instr. pl. m. of तद् — by those) · मेघैः (instr. pl. m. — clouds) · सततासारम् (acc. sg. m. — continual flood: सतत + आसार) · वर्षद्भिः (pres. part. instr. pl. m. of √वृष् — pouring) · अनिशम् (indecl. — unceasingly) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** _Stanita_ is a "thunder-clap" from the same root as a woman's breast (stana) — the cloud's voice in the epic's sound-palette. _Satatāsāram_ — "continuous flow" — piles on _aniśam_ ("without night"): the rain refuses even to stop at dark.
 
@@ -97,7 +97,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 **What happens:** With moon and sun hidden, the Nāgas feel supreme joy while Indra rains.
 
-**Word-by-word:** _naṣṭa-candrārka-kiraṇam ambaraṃ samapadyata_ the sky became one whose moon-and-sun rays were lost; _nāgānām uttamo harṣaḥ_ the highest joy of the Nāgas; _tathā varṣati vāsave_ as Vāsava thus rains.
+**Word-by-word:** नष्टचन्द्रार्ककिरणम् (nom. sg. n. — whose moon-and-sun rays were lost: नष्ट + चन्द्र + अर्क + किरण) · अम्बरम् (nom. sg. n. — sky) · समपद्यत (imperfect 3 sg. middle of सम् + √पद् — became) · नागानाम् (gen. pl. m. — of the Nāgas) · उत्तमः (nom. sg. m. — highest) · हर्षः (nom. sg. m. — joy) · तथा (indecl. — thus) · वर्षति (pres. 3 sg. of √वृष् — rains) · वासवे (loc. sg. m. of वासव — Vāsava, Indra)
 
 **Imagery, sound & craft:** The serpents' joy is measured by the disappearance of light: the sun that cooked them [1.25.6] is now gone. _Vāsava_ — Indra's patronymic — is kept in its locative form here (grammatical "when Vāsava rains"); the print's -e is not a garble.
 
@@ -113,7 +113,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 **What happens:** Earth fills with water everywhere, and the cool pure water descends to Rasātala.
 
-**Word-by-word:** _āpūryata mahī cāpi salilena samantataḥ_ and the earth was filled on all sides with water; _rasātalam anuprāptam_ reached Rasātala; _śītalaṃ vimalaṃ jalam_ cool, stainless water.
+**Word-by-word:** आपूर्यत (imperfect 3 sg. middle of आ + √पॄ — was filled) · मही (nom. sg. f. — the earth) · च (indecl. — and) · अपि (indecl. — also) · सलिलेन (instr. sg. n. — with water) · समन्ततः (indecl. — on all sides) · रसातलम् (acc. sg. n. — Rasātala) · अनुप्राप्तम् (pp. nom. sg. n. of अनु + प्र + आप् — reached) · शीतलम् (nom. sg. n. — cool) · विमलम् (nom. sg. n. — stainless) · जलम् (nom. sg. n. — water)
 
 **Imagery, sound & craft:** The axis of the world is watered from the clouds to _rasātala_, the underworld realm of the Nāgas: the relief reaches precisely their home. _Śītala-vimala_ — cool and stainless — is the opposite of the _saṃtaptā_ ("scorched") that began their trouble.
 
@@ -129,7 +129,7 @@ The hymn works. Kadrū has barely finished speaking when Indra — the god drawn
 
 **What happens:** With the earth hidden under waves, the serpents reach Rāmaṇīyaka island with their mother.
 
-**Word-by-word:** _tadā bhūr abhavac channā jalormibhir anekaśaḥ_ then the earth became covered with countless water-waves; _rāmaṇīyakam āgacchan mātrā saha bhujaṃgamāḥ_ the serpents came to Rāmaṇīyaka with their mother.
+**Word-by-word:** तदा (indecl. — then) · भूः (nom. sg. f. — the earth) · अभवत् (imperfect 3 sg. of √भू — became) · छन्ना (pp. nom. sg. f. of √छद् — covered) · जलोर्मिभिः (instr. pl. m. — with water-waves: जल + ऊर्मि) · अनेकशः (indecl. — countless times) · रामणीयकम् (acc. sg. n. — Rāmaṇīyaka) · आगच्छन् (imperfect 3 pl. of आ + √गम् — came) · मात्रा (instr. sg. f. — with their mother) · सह (indecl. — together) · भुजंगमाः (nom. pl. m. — the serpents)
 
 **Imagery, sound & craft:** The chapter ends on a destination named only in its last word: after seven verses of weather, _rāmaṇīyakam_ lands like an answer. _Bhujaṃgamāḥ_ ("moving on the earth"?) is the epic's word for a serpent — "arth-movers", creatures who glide — and here they are sky-carried instead.
 

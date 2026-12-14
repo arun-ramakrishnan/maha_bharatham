@@ -20,7 +20,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** Him, vow-completed, guru-dismissed — Kaca set out for the thirty-gods' dwelling — Devayānī spoke this.
 
-**Word-by-word:** *samāvṛta-vrataṃ taṃ tu visṛṣṭaṃ guruṇā kacam* (him vow-completed, however, dismissed by the guru, Kaca) · *prasthitaṃ tridaśāvāsaṃ devayāny abravīd idam* (set forth to the thirty-gods' abode, Devayānī spoke this).
+**Word-by-word:** समावृतब्रतम् (acc. sg. m. — whose vow is fulfilled: सम् + आवृत + व्रत) · तम् (acc. sg. m. — him) · तु (indecl. — but) · विसृष्टम् (acc. sg. m. — released) · गुरुणा (instr. sg. m. — by the teacher) · कचम् (acc. sg. m. — Kaca) · प्रस्थितम् (acc. sg. m. — departed) · त्रिदशावासम् (acc. sg. m. — abode of the gods: त्रिदश + आवास) · देवयानी (nom. sg. f. — Devayānī; printed देवयान्य्) · अब्रवीत् (imperf. 3 sg. of √brū — said) · इदम् (nom. sg. n. — this)
 
 **Imagery, sound & craft:** The farewell is staged at the threshold — proposal timed to departure.
 
@@ -34,7 +34,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "O grandson of sage Aṅgiras, by conduct and birth you shine, and by lore, and by tapas, and by restraint."
 
-**Word-by-word:** *ka ṛṣer aṅgirasaḥ pautra* (O grandson of the sage Aṅgiras — cell has stray initial *क*) · *vṛttenābhijanena ca bhrājase vidyayā caiva tapasā ca damena ca* (by conduct and birth you shine, and by lore, by tapas, and by restraint).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Five qualifications in an instrumental litany — the proposal opens as a character reference.
 
@@ -48,7 +48,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "As the sage Aṅgiras, greatly famed, is honourable to my father, so honourable and worshipful beyond that to me is Bṛhaspati."
 
-**Word-by-word:** *ṛṣir yathāṅgirā mānyaḥ pitur mama mahāyaśāḥ* (as the sage Aṅgiras [is] honourable to my father, greatly famed) · *tathā mānyaś ca pūjyaś ca mama bhūyobṛ haspatiḥ* (so honourable and worshipful to me beyond is Bṛhaspati).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** She opens the kinship accounts: your grandfather is honoured in this house; your father more.
 
@@ -62,7 +62,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "Thus knowing, understand what I say, O tapas-rich: how I behaved toward you while you stood in vow and rule."
 
-**Word-by-word:** *evaṃ jñātvā vijānīhi yad bravīmi tapo-dhana* (thus having known, learn what I say, O austerity-wealthy) · *vrata-sthe niyamopete yathā vartāmy ahaṃ tvayi* (you standing in vow, endowed with rule — how I behaved toward you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Duration is entered as evidence by conduct, not number: *yathā vartāmi* — recall how I have lived (the vow's length stands in 1.70.28, outside this range).
 
@@ -76,7 +76,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "You, studies-completed, ought to cherish me devoted. Take my hand according to rite, mantra-accompanied." Kaca said:
 
-**Word-by-word:** *sa samāvṛta-vidyo māṃ bhaktāṃ bhajitum arhasi* (you, lore-completed, ought to cherish me, the devoted) · *gṛhāṇa pāṇiṃ vidhivan mama mantra-puraskṛtam* (take [my] hand according to rite, mine, mantra-preceded).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The hand-taking is specified ritually — *vidhivat*, *mantra-puraskṛtam* — a proper wedding, not a liaison.
 
@@ -92,7 +92,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "As worshipful and honourable, blessed, your father [is] to me, so you, O faultless-limbed, [are] more worshipful to me."
 
-**Word-by-word:** *pūjyo mānyaś ca bhagavān yathā tava pitā mama* (worshipful and honourable, the blessed one, as your father [is] to me) · *tathā tvam anavadyāṅgi pūjanīya-tarā mama* (so you, O faultless-limbed, [are] more to be worshipped by me).
+**Word-by-word:** पूज्यः (nom. sg. m. — worthy of worship) · मान्यः (nom. sg. m. — worthy of honour) · च (indecl. — and) · भगवान् (nom. sg. m. — blessed) · यथा (indecl. — as) · तव (gen. sg. — your) · पिता (nom. sg. m. — father) · मम (gen. sg. — my) · तथा (indecl. — so) · त्वम् (nom. sg. — you) · अनवद्याङ्गि (voc. sg. f. — O one of faultless limbs: अनवद्य + अङ्गि) · पूजनीयतरा (nom. sg. f. — more worthy of worship) · मम (gen. sg. — my)
 
 **Imagery, sound & craft:** The refusal is couched in superlatives of reverence — *pūjanīyatarā* raises her above the father she invokes.
 
@@ -106,7 +106,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "Dearer than lives to great-souled Bhārgava, you, blessed lady, by dharma [are] to be worshipped — guru's daughter, ever, by me."
 
-**Word-by-word:** *prāṇebhyo 'pi priyatarā bhārgavasya mahātmanaḥ* (dearer than lives to great-souled Bhārgava) · *tvaṃ bhadre dharmataḥ pūjyā guru-putrī sadā mama* (you, blessed one, by dharma worshipful, the guru's daughter, ever, to me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dharmataḥ* carries the whole legal weight: the relation is defined by rule, overriding affection.
 
@@ -120,7 +120,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "As my guru ever [is] honourable — Śukra, your father — so likewise you, Devayānī. You ought not thus speak to me."
 
-**Word-by-word:** *yathā mama gur nityaṃ mānyaḥ śukraḥ pitā tava* (as my guru ever honourable [is] Śukra, your father — cell prints *गुर्नित्यं*) · *devayāni tathaiva tvaṃ naivaṃ māṃ vaktum arhasisi* (Devayānī, so likewise you; thus to speak to me you ought not — cell prints *वक्तुम्हसि*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The parallelism father/daughter is exact: honour transmitted is honour undiminished.
 
@@ -136,7 +136,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "The guru's son's son indeed you [are], not my father's son. Therefore worshipful and honourable to me too [are] you, O best of twice-born."
 
-**Word-by-word:** *guru-putrasya putro vai na tvaṃ putraś ca me pituḥ* (the guru's son's son indeed [are] you, not my father's son) · *tasmāt pūjyaś ca mānyaś ca mamāpi tvaṃ dvijottama* (therefore worshipful and honourable to me too [are] you, O best twice-born).
+**Word-by-word:** गुरुपुत्रस्य (gen. sg. m. — of the teacher's son: गुरु + पुत्र) · पुत्रः (nom. sg. m. — son) · वै (indecl. — indeed) · न (indecl. — not) · त्वम् (nom. sg. — you) · पुत्रः (nom. sg. m. — son) · च (indecl. — and) · मे (gen. sg. — my) · पितुः (gen. sg. m. — of father) · तस्मात् (indecl. — therefore) · पूज्यः (nom. sg. m. — worthy of worship) · च (indecl. — and) · मान्यः (nom. sg. m. — worthy of honour) · च (indecl. — and) · मम (gen. sg. — my) · अपि (indecl. — also) · त्वम् (nom. sg. — you) · द्विजोत्तम (voc. sg. m. — best of the twice-born)
 
 **Imagery, sound & craft:** A genealogy move: she demotes him one generation to dissolve the sibling bar — lawyerly and desperate.
 
@@ -150,7 +150,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "And you being slain by asuras again and again, O Kaca — from that time the affection [that was mine]: that today remember, you, of mine."
 
-**Word-by-word:** *asura-hanyamāne ca kaca tvayi punaḥ punaḥ* (and you being slain by asuras again and again, O Kaca) · *tadā-prabhṛti yā prītis tāṃ tvam adya smarasva me* (from then onward what affection [was] — that today remember, you, mine).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The three murders are entered as her credential too: she loved him through his deaths.
 
@@ -164,7 +164,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "In friendship and in love you know my supreme devotion. You ought not, O dharma-knower, abandon me devoted and faultless."
 
-**Word-by-word:** *sauhārde cānurāge ca vettha me bhaktim uttamām* (in friendship and in love you know my devotion supreme) · *na mām arhasi dharmajña tyaktuṃ bhaktām anāgasam* (not me you ought, O dharma-knower, to abandon, devoted, blameless).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sauhārda* and *anurāga* — friendship and passion named separately, claiming both registers.
 
@@ -180,7 +180,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "To an unjoinable [union] to join me, Devayānī, you ought not. Be gracious to me, O fair-browed, you heavier than the guru, O auspicious one!"
 
-**Word-by-word:** *aniyojye niyoktuṃ māṃ devayāni na cārhasi* (to an unjoinable, to join me, Devayānī, you ought not — cell prints *चा्हसि*) · *prasīda subhru tvaṃ mahyaṃ guror gurutarā śubhe* ([be] gracious to me, O fair-browed, you weightier than the guru, O auspicious one — cell prints *सुभ्चु*).
+**Word-by-word:** अनियोज्ये (loc. sg. f. — in what should not be commanded: अ + नियोज्य) · नियोक्तुम् (inf. of ni-√yuj — to command) · माम् (acc. sg. — me) · देवयानि (voc. sg. f. — O Devayānī) · न (indecl. — not) · च (indecl. — and) · अर्हसि (pres. 2 sg. of √arh — you ought; printed चा्हसि) · प्रसीद (imper. 2 sg. of pra-√sad — be pleased) · सुभ्रु (voc. sg. f. — O fair-browed; printed सुभ्चु) · त्वम् (nom. sg. — you) · मह्यम् (dat. sg. — to me) · गुरोः (gen. sg. m. — than the teacher) · गुरुतरा (nom. sg. f. — more venerable) · शुभे (voc. sg. f. — O auspicious one)
 
 **Imagery, sound & craft:** *Gurutarā* — "heavier than the guru" — a pun on *guru*'s literal weight doing doctrinal work.
 
@@ -194,7 +194,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "Where you dwelt, O wide-eyed, moon-faced one, there I dwelt, blessed lady, in Kāvya's belly, O proud one."
 
-**Word-by-word:** *yatroṣitaṃ viśālākṣi tvayā candra-nibhānane* (where dwelt [was] by you, O wide-eyed, moon-like-faced) · *tatrāham uṣito bhadre kukṣau kāvyasya bhāmini* (there I dwelt, blessed one, in the belly of Kāvya, O proud one).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The belly co-residence is deployed as siblinghood — the extraction literalizes the metaphor.
 
@@ -208,7 +208,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "Sister by dharma [are] you to me; speak not thus, O slender-waisted. Happily I have dwelt, blessed lady; no resentment is in me."
 
-**Word-by-word:** *bhaginī dharmato me tvaṃ maivaṃ vocaḥ sumadhyame* (sister by dharma [are] you to me; do not thus speak, O slender-waisted) · *sukham asmy uṣito bhadre na manyur vidyate mama* (happily I have dwelt, blessed lady; no anger exists in me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Na manyur vidyate* — he disclaims the very anger her curse will now supply.
 
@@ -222,7 +222,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "I take leave of you; I shall go. Wish me welfare on the path. Without breach of dharma I am to be remembered in talk. Unnegligent, risen ever, propitiate my guru."
 
-**Word-by-word:** *āpṛcche tvāṃ gamiṣyāmi śivam āśaṃsa me pathi* (I take leave of you; I shall go; wish welfare on [my] path) · *avirodhena dharmasya smartavyo 'smi kathāntare* (without contradiction of dharma, I am to be remembered amid talk) · *apramattotthitā nityam ārādhaya guruṃ mama* (unnegligent, ever-risen, propitiate my guru).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line farewell verse: leave-taking, blessing-request, charge to serve the guru.
 
@@ -238,7 +238,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "If me, for dharma-and-love's sake entreated, you shall reject, then, O Kaca, your lore shall not go to fruition — this [lore]!"
 
-**Word-by-word:** *yadi māṃ dharma-kāmārthe pratyākhyāsyasi yācitaḥ* (if me for dharma-and-desire's sake, entreated, you shall reject) · *tataḥ kaca na te vidyā siddhim eṣā gamiṣyati* (then, Kaca, your lore shall not go to accomplishment — this).
+**Word-by-word:** यदि (indecl. — if) · माम् (acc. sg. — me) · धर्मकामार्थे (loc. sg. m. — in dharma, desire and wealth: धर्म + काम + अर्थ) · प्रत्याख्यास्यसि (fut. 2 sg. of prati-ā-√khyā — you will reject) · याचितः (nom. sg. m. — being requested) · ततः (indecl. — then) · कच (voc. sg. m. — O Kaca) · न (indecl. — not) · ते (gen. sg. — your) · विद्या (nom. sg. f. — knowledge) · सिद्धिम् (acc. sg. f. — perfection) · एषा (nom. sg. f. — this) · गमिष्यति (fut. 3 sg. of √gam — will go)
 
 **Imagery, sound & craft:** The curse targets the mission's fruit, not the man: learning that cannot ripen.
 
@@ -252,7 +252,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "As guru's daughter — thus having made [it the cause] — I refuse, not from fault. And by my guru unpermitted: as you wish, thus curse me!"
 
-**Word-by-word:** *guru-putrīti kṛtvāhaṃ pratyācakṣe na doṣataḥ* (as the guru's daughter having made [her the cause], I refuse — not from defect) · *guruṇā cānanujñātaḥ kāmam evaṃ śapasva mām* (and by the guru unpermitted; at will thus curse me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** He invites the curse — the refusal's calm makes the invitation terrible.
 
@@ -266,7 +266,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "The ṛṣis' dharma speaking, I, Devayānī, as by you — cursed indeed, curse-undeserving, from desire today, not from dharma —"
 
-**Word-by-word:** *ārṣaṃ dharmaṃ bruvāṇo 'haṃ devayāni yathā tvayā* (the seers' dharma speaking, I, Devayānī — as by you) · *śapto hy anahḥ śāpasya kāmato 'dya na dharmataḥ* (cursed indeed, undeserving of a curse, from desire today, not from dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The counter-curse's legal premise: a curse uttered from *kāma* rather than *dharma* has no standing — and rebounds.
 
@@ -280,7 +280,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "Therefore your desire which [is] — it shall not thus be: a sage's son, none ever, shall take your hand!"
 
-**Word-by-word:** *tasmād bhavatyā yaḥ kāmo na tathā sa bhaviṣyati* (therefore your desire which [is] shall not thus be) · *ṛṣi-putro na te kaści j jātu pāṇiṃ grahīṣyati* (a sage's son shall never take your hand, none).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Mirror-curse: hand refused becomes hand never taken — by any ṛṣi-son, ever.
 
@@ -294,7 +294,7 @@ When Kaca has completed his vow, been dismissed by his guru, and is setting out 
 
 **What happens:** "‘Your lore shall not bear fruit’ — what you said to me, that [is] thus. Whom however I shall teach, in him the lore shall bear fruit!"
 
-**Word-by-word:** *phaliṣyati na te vidyā yat tvaṃ mām āttha tat tathā* ("shall not bear fruit your lore" — what you said to me, that [is] so) · *adhyāpayiṣyāmi tu yaṃ tasya vidyā phaliṣyati* (whom I shall teach, however, in him the lore shall bear fruit).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The exception clause — *tu* — carves the loophole through which Śukra's whole revenge-teaching will later pass.
 

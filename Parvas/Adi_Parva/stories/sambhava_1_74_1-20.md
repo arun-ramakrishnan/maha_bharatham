@@ -20,7 +20,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** Then Kāvya, best of the Bhṛgus, wrath-filled, having approached seated Vṛṣaparvan, thus spoke unhesitatingly.
 
-**Word-by-word:** *tataḥ kāvyo bhṛgu-śreṣṭhaḥ samanyur upagamya ha* (then Kāvya, Bhṛgu-best, wrath-possessed, having approached indeed) · *vṛṣaparvāṇam āsīnam ity uvācāvichārayan* (seated Vṛṣaparvan — thus spoke, not-deliberating).
+**Word-by-word:** ततः (indecl. — then) · काव्यः (nom. sg. m. — Kāvya) · भूगुश्रेष्ठः (nom. sg. m. — best of Bhṛgus: भूगु + श्रेष्ठ) · समन्युः (nom. sg. m. — angry: स + मन्यु) · उपगम्य (gerund of upa-√gam — having approached) · ह (indecl. — indeed) · वृषपर्वाणम् (acc. sg. m. — Vṛṣaparvan) · आसीनम् (acc. sg. m. pres. ptc. of √ās — seated) · इति (indecl. — thus) · उवाच (perf. 3 sg. of √vac — said) · अविचारयन् (nom. sg. m. pres. ptc. — not deliberating: अ + विचारयन्)
 
 **Imagery, sound & craft:** *Avichārayan* — without deliberation — the speech is an eruption, not a negotiation.
 
@@ -34,7 +34,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Unrighteousness once done, O king, does not bear fruit at once like a cow; gradually turning back indeed, it cuts the doer's roots."
 
-**Word-by-word:** *nādharmas carito rājan sadyaḥ phalati gaur iva* (not-unrighteousness done, O king, at once bears-fruit like a cow) · *śanair āvartyamāno hi kartur mūlāni kṛntati* (gradually being turned back indeed, of the doer the roots it cuts).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Adharma as a returning boomerang with interest: slow, then root-deep.
 
@@ -48,7 +48,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "In sons or in grandsons, if in oneself it is not seen, it bears fruit indeed surely, sin, like heavy food in the belly."
 
-**Word-by-word:** *putreṣu vā napṛṣu vā na ced ātmani paśyati* (in sons or grandsons, if in oneself [one] does not see [it] — cell prints *नष्तूषु*) · *phalaty eva dhruvaṃ pāpaṃ guru-bhuktam ivodare* (it fruits indeed surely, sin, like heavy-eaten in the stomach).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Digestive sin: what is swallowed unchewed ripens in the gut.
 
@@ -62,7 +62,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Studying, benevolent, O king, forbearing, sense-controlled — that you had slain the brāhmaṇa Kaca, Aṅgiras's [son], then — sinless-natured, dharma-knowing, obedient, devoted in my house —"
 
-**Word-by-word:** *adhīyānaṃ hitaṃ rājan kṣamāvantaṃ jitendriyam* (studying, well-wishing, O king, forbearance-possessing, sense-conquered) · *yad aghātayathā vipraṃ kacam āṅgirasaṃ tadā* (that you caused to be slain, the brāhmaṇa Kaca Āṅgirasa then) · *apāpa-śīlaṃ dharmajñaṃ śuśrūṣuṃ mad-gṛhe ratam* (sinless-natured, dharma-knowing, obedient, delighting in my house).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line charge-sheet: each adjective a witness for the victim.
 
@@ -76,7 +76,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "By Śarmiṣṭhā Devayānī cruelly spoken to, much, O lord; and having insulted in fury, into a well flung, the high-minded [maiden]."
 
-**Word-by-word:** *śarmiṣṭhayā devayānī krūram uktā bahu prabho* (by Śarmiṣṭhā Devayānī cruelly addressed, much, O lord — cell prints *क्ूरमुक्ता*) · *viprakṛtya ca saṃrambhāt kūpe kṣipṭhā manasvinī* (and having wronged, in vehemence, into a well flung, the spirited — cell prints *क्षिप्ठा*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The second crime is entered in one line — speech, then well.
 
@@ -90,7 +90,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "She will not agree to dwell; bereft of her how [could] I dwell here? Therefore, O king, I abandon your realm."
 
-**Word-by-word:** *sā na kalpetvāsāya tayāhaṃ rahitaḥ katham* (she would not agree to dwelling; by her bereft how [could] I) · *vaseyam iha tasmāt te tyajāmi viṣayaṃ nṛpa* (dwell here? therefore your realm I abandon, O king — cell prints *नृूप*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The logic is domestic: daughter's residence determines father's.
 
@@ -104,7 +104,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Because of that undeserving one's slaughter and because of my daughter's slaughter, Vṛṣaparvan, know this: I shall abandon you together with kinsmen. To stand in your realm, O king, I shall not be able together with you."
 
-**Word-by-word:** *vadhād anarhataḥ tasya vadhāc ca duhitur mama* (because of the slaying of that undeserving one, and because of my daughter's slaying) · *vṛṣaparvan nibodhedaṃ tyakṣyāmi tvāṃ sa-bāndhavam* (Vṛṣaparvan, know this: I shall forsake you with-kinsmen) · *sthātuṃ tvad-viṣaye rājan na śakṣyāmi tvayā saha* (to stand in your realm, O king, I shall not be able with you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A three-line ultimatum: both crimes named, the sanction total — king and kin together.
 
@@ -118,7 +118,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Do not grieve, Vṛṣaparvan, do not be angry, lord of peoples. To stand in your realm, O king, I shall not be able without her. Her course [is] my course; dear to her [is] dear to me."
 
-**Word-by-word:** *mā śoca vṛṣaparvas tvaṃ mā krudhyasva viśāṃpate* (do not grieve, Vṛṣaparvan, you; do not be angry, lord of subjects) · *sthātuṃ te viṣaye rājan na śakṣyāmi tayā vinā* (to stand in your realm, O king, I shall not be able without her) · *asyā gatir gatir mahyaṃ priyam asyāḥ priyaṃ mama* (her course [is] my course; what is dear to her is dear to me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triple-line cell ends with the identity-formula: *asyāḥ priyam priyam mama* — her dear is my dear.
 
@@ -134,7 +134,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "If, O brāhmaṇa, I cause [her] to be struck, or if I cause [her] to cry out — Devayānī by Śarmiṣṭhā — by that may I go to a bad destiny!"
 
-**Word-by-word:** *yadi brahman ghātayāmi yadi vā krośayāmy aham* (if, O brāhmaṇa, I cause to be slain, or if I cause to cry out, I) · *śarmiṣṭhayā devayānīṃ tena gacchāmy asad-gatim* (Devayānī by Śarmiṣṭhā — by that may I go to an evil course).
+**Word-by-word:** यदि (indecl. — if) · ब्रह्मन् (voc. sg. m. — O Brahmin) · न (indecl. — not) · यातयामि (pres. 1 sg. of caus. √yam — I inflict) · यदि (indecl. — if) · वा (indecl. — or) · क्रोशयामि (pres. 1 sg. of caus. √kruś — I revile; printed क्रोशयाम्यहम् = क्रोशयामि + अहम्) · अहम् (nom. sg. — I) · शर्मिष्ठया (instr. sg. f. — by Śarmiṣṭhā) · देवयानीम् (acc. sg. f. — Devayānī) · तेन (instr. sg. n. — by that) · गच्छामि (pres. 1 sg. of √gam — I go) · असद्गतिम् (acc. sg. f. — evil state: असत् + गति)
 
 **Imagery, sound & craft:** The oath's structure — *yadi... tena* — the self-curse conditional.
 
@@ -148,7 +148,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Ah! You know me, O Daitya, as a false-babbler — since this fault of yours you do not check, [but] overlook!"
 
-**Word-by-word:** *aho mām abhijānāsi daitya mithyā-pralāpinam* (ah! you regard me, O Daitya, as a false-prattler) · *yathā imam ātmano doṣaṃ na niyacchasy upekṣase* (since this fault of your own you do not restrain, you overlook).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The counter-charge: your silence reads my truth as lying.
 
@@ -162,7 +162,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Neither unrighteousness nor false-speech in you do I know, Bhārgava. In you [are] dharma and truth; therefore be gracious to us, revered one!"
 
-**Word-by-word:** *nādharmaṃ na mṛṣāvādaṃ tvayi jānāmi bhārgava* (no unrighteousness, no false-speech in you do I know, Bhārgava) · *tvayi dharmaś ca satyaṃ ca tat prasīdatu no bhavān* (in you dharma and truth; therefore be gracious to us, your honour).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The compliment is the plea: your truthfulness is why your anger frightens.
 
@@ -176,7 +176,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "If us having abandoned you hence go, Bhārgava, into the ocean I shall first enter together with my kinsmen —"
 
-**Word-by-word:** *yady asmān apahāya tvam ito gacchasi bhārgava* (if us having forsaken hence you go, Bhārgava) · *samudraṃ sampravekṣyāmi pūrvaṃ mad-bāndhavaiḥ saha* (into the ocean I shall enter first, with my kinsmen together — cell prints *मद्धान्धवैः* for मद्बान्धवैः).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The suicide-threat opens with the ocean — drowning as diplomatic instrument.
 
@@ -190,7 +190,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Pātāla or fire; no other refuge exists. If thus to the gods you go, me having forsaken, O lord of planets, then all-renouncing, I enter the fire-oblation[-receiver]."
 
-**Word-by-word:** *pātālam athavā cāgniṃ nānyad asti parāyaṇam* (to the nether-world or to fire; no other refuge is) · *yady eva devān gacches tvaṃ māṃ ca tyaktvā grahādhipa* (if indeed to the gods you go, me having forsaken, O planet-lord) · *sarva-tyāgaṃ tataḥ kṛtvā praviśāmi hutāśanam* (all-renunciation then having made, I enter the fire).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three exits listed like doors: sea, underworld, fire — a king shopping for an ending.
 
@@ -206,7 +206,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Enter the ocean or flee to the quarters, O asuras! My daughter's unpleasant [thing] to endure I am not able; dear indeed [is she] to me."
 
-**Word-by-word:** *samudraṃ praviśadhvaṃ vā diśo vā dravatāsurāḥ* (enter the ocean or flee to the directions, O asuras) · *duhitur nāpriyaṃ soḍhuṃ śakto 'haṃ dayitā hi me* (my daughter's displeasure to bear I am not able; dear indeed [is she] to me).
+**Word-by-word:** समुद्रम् (acc. sg. m. — ocean) · प्रविशध्वम् (imper. 2 pl. of pra-√viś — enter; printed प्रविशध्वं) · वा (indecl. — or) · दिशः (acc. pl. f. — directions) · वा (indecl. — or) · द्रवता (imper. 2 pl. of √drav — flee) · असुराः (voc. pl. m. — O Asuras) · दुहितुः (gen. sg. f. — of the daughter) · न (indecl. — not) · अप्रियम् (acc. sg. n. — unpleasant) · सोढुम् (inf. of √sah — to endure) · शक्तः (nom. sg. m. — able) · अहम् (nom. sg. — I) · दयिता (nom. sg. f. — beloved) · हि (indecl. — for) · मे (gen. sg. — my)
 
 **Imagery, sound & craft:** The threats are waved away with a plural imperative — flee, all of you.
 
@@ -220,7 +220,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Let Devayānī be appeased — in whom my life resides. Your welfare-and-security maker [am] I, as of Indra [is] Bṛhaspati."
 
-**Word-by-word:** *prasādyatāṃ devayānī jīvitaṃ yatra me sthitam* (let Devayānī be appeased, in whom my life stands) · *yoga-kṣema-karas te 'ham indrasyeva bṛhaspatiḥ* (your safety-and-prosperity-maker [am] I, as for Indra Bṛhaspati).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Śukra names himself Vṛṣaparvan's Bṛhaspati — the priest-patron relation offered from the priest's side.
 
@@ -234,7 +234,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Whatever of the asura-lords' wealth exists, Bhārgava — on earth elephant, cattle, horse — of that and of me too you [are] the master."
 
-**Word-by-word:** *yat kiṃcid asurendrāṇāṃ vidyate vasu bhārgava* (whatever of the asura-lords' wealth exists, Bhārgava) · *bhuvi hasti-gavāśvaṃ ca tasya tvaṃ mama ceśvaraḥ* (on earth elephant-cattle-horse — of that and of me you [are] the lord).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The surrender inventories itself: beasts, then the king, then the realm behind them.
 
@@ -248,7 +248,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "Whatever wealth of the Daitya-lords exists, O great asura — if lord of that I am, then this Devayānī let be propitiated!"
 
-**Word-by-word:** *yat kiṃcid asti draviṇaṃ daityendrāṇāṃ mahāsura* (whatever wealth of the Daitya-lords exists, O great asura) · *tasyeśvaro 'smi yady eṣā devayānī prasādyatām* (if lord of that I am, then this Devayānī let be propitiated — cell prints *दैत्यन्द्राणां*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The condition is accepted in the same breath it is converted: mastery acknowledged, propitiation demanded.
 
@@ -264,7 +264,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** Thus addressed, "so be it" said Vṛṣaparvan to the great seer; to Devayānī's vicinity having gone, that matter Bhārgava reported.
 
-**Word-by-word:** *evam uktas tatheti āha vṛṣaparvā mahā-kavim* (thus addressed, "so be it" said Vṛṣaparvan to the great seer) · *devayāny-anticam gatvā tam arthaṃ prāha bhārgavaḥ* (to Devayānī's presence having gone, that matter spoke Bhārgava).
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · तथा (indecl. — so) · इति (indecl. — thus) · आह (perf. 3 sg. of √ah — said) · वृषपर्वा (nom. sg. m. — Vṛṣaparvan) · महाकविम् (acc. sg. m. — great sage: महा + कवि) · देवयान्यन्तिकम् (indecl. — near Devayānī: देवयानी + अन्तिक; printed देवयान्यन्तिकं) · गत्वा (gerund of √gam — having gone) · तम् (acc. sg. m. — that) · अर्थम् (acc. sg. m. — matter) · प्राह (perf. 3 sg. of √ah — told) · भार्गवः (nom. sg. m. — descendant of Bhṛgu)
 
 **Imagery, sound & craft:** *Tathā* — so be it — the two-word treaty.
 
@@ -278,7 +278,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** "If you, father, [are] master of the king's wealth, Bhārgava, I do not know that of you directly; let the king himself speak!"
 
-**Word-by-word:** *yadi tvam īśvaras tāta rājño vittasya bhārgava* (if you, father, [are] master of the king's wealth, Bhārgava) · *nābhijānāmi tat te 'haṃ rājā tu vadatu svayam* (I do not know that of you; let the king himself say).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** She demands the deed be spoken by its grantor — the surrender must be performed, not reported.
 
@@ -292,7 +292,7 @@ Kāvya, foremost of the Bhṛgus, wrath-filled, approaches the seated Vṛṣapa
 
 **What happens:** Śukra's word having heard, Vṛṣaparvan together with kinsmen fell upon the ground at [her] feet: "Be gracious, Devayānī!"
 
-**Word-by-word:** *śukrasya vacanaṃ śrutvā vṛṣaparvā sabāndhavaḥ* (Śukra's word having heard, Vṛṣaparvan with-kinsmen) · *devayāni prasīditi papāta bhuvi pādayoḥ* ("Devayānī, be gracious" — thus — fell on the ground at [her] feet).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** A king prostrate before a girl, with his whole court — the feud's power-relation inverted in one fall.
 

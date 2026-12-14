@@ -19,7 +19,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** Vaiśampāyana said: Ambā having departed, Bhīṣma son of Śāntanu then had the king's wedding rite performed according to law.
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *ambāyāṃ nirgatāyāṃ tu* (Ambā having departed) · *bhīṣmaḥ śāntanavaḥ tadā* (then Bhīṣma, son of Śāntanu) · *nyāyena kārayām āsa rājñaḥ vaivāhikīṃ kriyām* (had the king's wedding rite performed according to law)
+**Word-by-word:** अम्बायाम् (loc. sg. f. — Ambā) · निर्गतायाम् (pp. loc. sg. f. of निस् + √गम् — having departed) · तु (indecl. — but) · भीष्मः (nom. sg. m. — Bhīṣma) · शान्तनवः (nom. sg. m. — son of Śantanu) · तदा (indecl. — then) · न्यायेन (instr. sg. m. — according to law) · कारयामास (periphrastic perf. 3 sg. causative of √कृ — had performed) · राज्ञः (gen. sg. m. — of the king) · वैवाहिकीम् (acc. sg. f. — wedding) · क्रियाम् (acc. sg. f. — rite)
 
 **Imagery, sound & craft:** *ambāyāṃ nirgatāyāṃ* opens the chapter in the locative absolute of departure — the wedding begins with the woman who left it.
 
@@ -35,7 +35,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** Having wedded Ambikā and Ambālikā before the fire and taken their hands, that Kaurava, beauty-proud, the righteous Vicitravīrya, became wholly desire-minded.
 
-**Word-by-word:** *ambikā-ambālike ca eva pariṇīya agni-saṃnidhau* (having wedded Ambikā and Ambālikā in the presence of the sacred fire) · *tayoḥ pāṇī gṛhītvā tu* (and having taken their hands) · *kauravyaḥ rūpa-darpitaḥ* (that scion of the Kurus, proud of his beauty) · *vicitravīryaḥ dharma-ātmā kāma-ātmā sampadyata* (righteous Vicitravīrya became wholly given over to desire)
+**Word-by-word:** अम्बिकाम्बालिके (nom. du. f. — Ambikā and Ambālikā) · च (indecl. — and) · एव (indecl. — indeed) · परिणीय (gerund of परि + √नी — having wedded) · अग्निसंनिधौ (loc. sg. m. — in the presence of the sacred fire: अग्नि + संनिधि) · तयोः (gen. du. f. of तद् — their) · पाणी (acc. du. m. — hands) · गृहीत्वा (gerund of √ग्रह् — having taken) · तु (indecl. — and) · कौरव्यः (nom. sg. m. — scion of the Kurus) · रूपदर्पितः (nom. sg. m. — proud of his beauty: रूप + दर्पित) · विचित्रवीर्यः (printed विचित्रवीरयो, read विचित्रवीर्यः; nom. sg. m. — Vicitravīrya) · धर्मात्मा (nom. sg. m. — righteous soul) · कामात्मा (nom. sg. m. — given over to desire: काम + आत्मन्) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — became)
 
 **Imagery, sound & craft:** *dharma-ātmā…kāma-ātmā* — righteous-souled become desire-souled in one verse: the wedding's fire has two flames.
 
@@ -51,7 +51,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** And those two were tall and dusky, with dark curling locks, endowed with red high nails, full hips and bosoms.
 
-**Word-by-word:** *te ca api bṛhatī-śyāme* (and those two tall and dusky-fair) · *nīla-kuñcita-mūrdhaje* (with dark curling locks) · *rakta-tuṅga-nakha-upete* (graced with reddish elevated nails) · *pīna-śroṇi-payodharae* (with full hips and bosoms)
+**Word-by-word:** ते (nom. du. f. of तद् — those two) · च (indecl. — and) · अपि (indecl. — too) · बृहतीश्यामे (nom. du. f. — tall and dusky-fair: बृहती + श्यामा) · नीलकुञ्चितमूर्धजे (nom. du. f. — with dark curling locks: नील dark + कुञ्चित curling + मूर्धज hair) · रक्ततुङ्गनखोपेते (nom. du. f. — graced with reddish elevated nails: रक्त red + तुङ्ग elevated + नख nail + उपेत graced) · पीनश्रोणिपयोधरे (nom. du. f. — with full hips and bosoms: पीन full + श्रोणि hip + पयोधर breast)
 
 **Imagery, sound & craft:** The catalogue is of surfaces — locks, nails, hips — the bride's body itemized like the trousseau at a wedding.
 
@@ -69,7 +69,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** Being convinced "a husband worthy of ourselves is gained," those two auspicious blessed ones honoured Vicitravīrya [with devotion].
 
-**Word-by-word:** *ātmanaḥ pratirūpaḥ asau labdhaḥ patiḥ iti sthite* (being convinced, "a husband worthy of ourselves is gained") · *vicitravīryaṃ kalyāṇyau pūjayāmāsatuḥ śubhe* (the two auspicious blessed [princesses] honoured Vicitravīrya)
+**Word-by-word:** आत्मनः (gen. sg. m. of आत्मन् — of ourselves) · प्रतिरूपः (nom. sg. m. — worthy) · असौ (nom. sg. m. of अदस् — this one) · लब्धः (pp. nom. sg. m. of √लभ् — gained) · पतिः (nom. sg. m. — husband) · इति (indecl. — thus) · स्थिते (loc. sg. n. of स्थित — being convinced) · विचित्रवीर्यम् (acc. sg. m. — Vicitravīrya) · कल्याण्यौ (nom. du. f. — the two auspicious princesses) · पूजयामासतुः (periphrastic perf. 3 du. causative of √पूज् — honoured) · शुभे (nom. du. f. — blessed)
 
 **Imagery, sound & craft:** *pratirūpaḥ* — "matching in form": the brides' satisfaction phrased as aesthetic fit, beauty recognizing beauty.
 
@@ -85,7 +85,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** Devoted to one another, standing as if of one nature, they [cherished him]; and he, Aśvin-beauty-like, god-equal in prowess, was in secret the mind-churner of all women.
 
-**Word-by-word:** *anyonyaṃ prati sakte ca eka-bhāve iva sthite* (devoted to one another, abiding as though of one mind) · *saḥ ca aśvi-rūpa-sadṛśaḥ deva-tulya-parākramaḥ* (and he, resembling the Aśvins in beauty, equal to the gods in prowess) · *sarvāsām eva nārīṇāṃ citta-pramathanaḥ rahaḥ* (in secret the heart-churner of all women)
+**Word-by-word:** अन्योन्यम् (indecl. — one another) · प्रति (indecl. — toward) · सक्ते (nom. du. f. — devoted) · च (indecl. — and) · एकभावे (loc. sg. m. — as though of one mind: एक + भाव) · इव (indecl. — as it were) · स्थिते (nom. du. f. — abiding) · सः (nom. sg. m. of तद् — he) · च (indecl. — and) · अश्विरूपसदृशः (nom. sg. m. — resembling the Aśvins in beauty: अश्विन् + रूप + सदृश) · देवतुल्यपराक्रमः (nom. sg. m. — equal to the gods in prowess: देव + तुल्य + पराक्रम) · सर्वासाम् (gen. pl. f. — of all) · एव (indecl. — indeed) · नारीणाम् (gen. pl. f. — of women) · चित्तप्रमथनः (nom. sg. m. — heart-churner: चित्त + प्रमथन) · रहः (indecl. — in secret)
 
 **Imagery, sound & craft:** *citta-pramathanaḥ rahaḥ* — the heart-churner *in secret*: the king's beauty works like a hidden agitation on every woman who hears of him.
 
@@ -101,7 +101,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** Sporting with those two for seven years, the youthful earth-lord Vicitravīrya was seized by consumption.
 
-**Word-by-word:** *tābhyāṃ saha samāḥ sapta viharan pṛthivī-patiḥ* (sporting with those two for seven years, the lord of the earth) · *vicitravīryaḥ taruṇaḥ yakṣmaṇā samagṛhyata* (the youthful Vicitravīrya was seized by consumption)
+**Word-by-word:** ताभ्याम् (instr. du. f. of तद् — with those two) · सह (indecl. — together) · समाः (acc. pl. f. — years) · सप्त (indecl. — seven) · विहरन् (pres. part. nom. sg. m. of वि + √हृ — sporting) · पृथिवीपतिः (nom. sg. m. — lord of the earth: पृथिवी + पति) · विचित्रवीर्यः (nom. sg. m. — Vicitravīrya) · तरुणः (nom. sg. m. — youthful) · यक्ष्मणा (instr. sg. m. — by consumption) · समगृह्यत (imperf. 3 sg. passive of सम् + √ग्रह् — was seized)
 
 **Imagery, sound & craft:** *yakṣmaṇā samagṛhyata* — "was seized by consumption": the disease takes him as a seizer takes a fortress, mid-sport.
 
@@ -119,7 +119,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** His friends striving, with trusted physicians, that Kaurava went to Yama's abode like the setting sun.
 
-**Word-by-word:** *suhradāṃ yatamānānām āptaiḥ saha cikitsakaiḥ* (despite the striving of his friends together with trusted physicians) · *jagāma astam iva ādityaḥ* (went like the setting sun) · *kauravyaḥ yama-sādanam* (that scion of the Kurus to the abode of Yama)
+**Word-by-word:** सुहृदाम् (printed सुहदां, read सुहृदाम्; gen. pl. m. of सुहृद् — of friends) · यतमानानाम् (pres. part. middle gen. pl. m. of √यत् — striving) · आप्तैः (instr. pl. m. — with trusted) · सह (indecl. — together) · चिकित्सकैः (instr. pl. m. — physicians) · जगाम (perf. 3 sg. of √गम् — went) · अस्तम् (indecl. — to setting) · इव (indecl. — like) · आदित्यः (nom. sg. m. — sun) · कौरव्यः (nom. sg. m. — scion of the Kurus) · यमसदनम् (acc. sg. n. — to the abode of Yama: यम + सदन)
 
 **Imagery, sound & craft:** *astam ivādityaḥ* — the solar king sets: splendour withdrawn entire, as the sun withdraws without diminishing.
 
@@ -135,7 +135,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** Then the righteous Gaṅgā-son, given over to anxiety and grief, duly had all his funeral rites performed…
 
-**Word-by-word:** *dharma-ātmā saḥ tu gāṅgeyaḥ* (then the righteous son of Gaṅgā) · *cintā-śoka-parāyaṇaḥ* (overcome by grief and anxiety) · *preta-kāryāṇi sarvāṇi tasya samyak akārayat* (duly caused all his funeral rites to be performed)
+**Word-by-word:** धर्मात्मा (nom. sg. m. — righteous soul) · सः (nom. sg. m. of तद् — he) · तु (indecl. — then) · गाङ्गेयः (nom. sg. m. — son of Gaṅgā) · चिन्ताशोकपरायणः (nom. sg. m. — overcome by grief and anxiety: चिन्ता + शोक + परायण) · प्रेतकार्याणि (acc. pl. n. — funeral rites: प्रेत + कार्य) · सर्वाणि (acc. pl. n. — all) · तस्य (gen. sg. m. of तद् — his) · सम्यक् (indecl. — duly) · अकारयत् (imperf. 3 sg. causative of √कृ — caused to be performed)
 
 **Imagery, sound & craft:** *cintā-śoka-parāyaṇaḥ* — anxiety as the regent's element now: the man who arranged everything arranges the obsequies.
 
@@ -151,7 +151,7 @@ Vaiśampāyana said: after Ambā had departed, Bhīṣma, the son of Śāntanu, 
 
 **What happens:** …those of King Vicitravīrya, abiding in Satyavatī's counsel, Bhīṣma, with the officiating priests and all the foremost Kurus.
 
-**Word-by-word:** *rājñaḥ vicitravīryasya* ([rites] of King Vicitravīrya) · *satyavatyāḥ mate sthitaḥ* (abiding by Satyavatī's counsel) · *ṛtvigbhiḥ sahitaḥ bhīṣmaḥ* (Bhīṣma, accompanied by the officiating priests) · *sarvaiḥ ca kuru-puṅgavaiḥ* (and all the foremost Kurus)
+**Word-by-word:** राज्ञः (gen. sg. m. — of the king) · विचित्रवीर्यस्य (gen. sg. m. — of Vicitravīrya) · सत्यवत्याः (gen. sg. f. — of Satyavatī) · मते (loc. sg. n. — in counsel) · स्थितः (pp. nom. sg. m. of √स्था — abiding) · ऋत्विग्भिः (instr. pl. m. of ऋत्विज् — with officiating priests) · सहितः (nom. sg. m. — accompanied) · भीष्मः (nom. sg. m. — Bhīṣma) · सर्वैः (instr. pl. m. — with all) · च (indecl. — and) · कुरुपुङ्गवैः (instr. pl. m. — foremost Kurus: कुरु + पुङ्गव)
 
 **Imagery, sound & craft:** The verse is a guest-list as syntax: priests, chiefs, the mother-counsellor — the whole court assembled around an absence.
 

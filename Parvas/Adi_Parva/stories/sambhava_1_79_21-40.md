@@ -20,7 +20,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** Yadu was born your eldest son, and after him Turvasu; of Śarmiṣṭhā were born Druhyu, then Anu, and Pūru last.
 
-**Word-by-word:** *yaduḥ jyeṣṭhaḥ tava sutaḥ jātaḥ tam anu turvasuḥ* (Yadu was born your eldest son, and after him Turvasu) · *śarmiṣṭhāyāḥ sutaḥ dradhyuḥ tataḥ anuḥ pūruḥ eva ca* (of Śarmiṣṭhā, Druhyu, then Anu, and Pūru last).
+**Word-by-word:** यदुः (nom. sg. m. — Yadu) · ज्येष्ठः (nom. sg. m. — eldest; printed जयेष्ठ) · तव (gen. sg. — your) · सुतः (nom. sg. m. — son) · जातः (nom. sg. m. — born) · तम् (acc. sg. m. — him) · अनु (indecl. — after) · तुर्वसुः (nom. sg. m. — Turvasu) · शर्मिष्ठायाः (gen. sg. f. — of Śarmiṣṭhā) · सुतः (nom. sg. m. — son) · द्रुह्युः (nom. sg. m. — Druhyu; printed द्रद्युः) · ततः (indecl. — then) · अनुः (nom. sg. m. — Anu) · पूरुः (nom. sg. m. — Pūru) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The bare birth-order list runs like a court roll being read back to the king: seniority stated as naked sequence, before any argument touches it.
 
@@ -34,7 +34,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** How, passing over the elders, does the youngest deserve the kingdom? We remind you of this; uphold the dharma.
 
-**Word-by-word:** *kathaṃ jyeṣṭhān atikramya kanīyān rājyam arhati* (how, passing over the elders, does the youngest deserve the kingdom) · *etat saṃbodhayāmaḥ tvāṃ dharmaṃ tvaṃ pratipālaya* (we remind you of this; uphold the dharma).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Atikramya* — stepping over — makes the succession a physical trespass: the youngest would have to walk across his brothers' bodies of right.
 
@@ -48,7 +48,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** Let all the orders, Brāhmaṇa-led, hear my word: why the kingdom is by no means to be given to the eldest by me.
 
-**Word-by-word:** *brāhmaṇa-pramukhā varṇāḥ sarve śṛṇvantu me vachaḥ* (let all the orders, led by the Brāhmaṇas, hear my word) · *jyeṣṭhaṃ prati yathā rājyaṃ na deyaṃ me kathaṃcana* (as to why the kingdom must by no means be given to the eldest by me).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The king summons the whole social order as audience before he argues: judgment by public hearing, not by palace fiat.
 
@@ -62,7 +62,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** My command was not carried out by my eldest, Yadu; and whoever is contrary to his father — he is not deemed a son by the good.
 
-**Word-by-word:** *mama jyeṣṭhena yadunā niyogaḥ na anupālitaḥ* (my command was not obeyed by my eldest, Yadu) · *pratikūlaḥ pituḥ yaḥ ca na saḥ putraḥ satāṃ mataḥ* (and he who is contrary to his father is not deemed a son by the wise).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pratikūlaḥ* — against the current, upstream — pictures disobedience as swimming against the father's stream.
 
@@ -76,7 +76,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** That son who does his mother-and-father's word, who is well-wishing and wholesome, and who conducts himself toward father and mother as a son should — he is a son.
 
-**Word-by-word:** *mātā-pitṛ-vacana-kṛt hitaḥ pathyaḥ ca yaḥ sutaḥ* (that son who carries out his mother-and-father's word, benevolent and salutary) · *saḥ putraḥ putravat yaḥ ca vartate pitṛ-mātṛṣu* (he is a son, who conducts himself as a son should toward father and mother).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pathyaḥ* — wholesome, like wholesome food — makes the true son a regimen: beneficial to take, harmful to refuse.
 
@@ -92,7 +92,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** "Put" is the name of hell, and suffering they know as hell; because of rescue from Put, therefore a son is desired here and hereafter.
 
-**Word-by-word:** *put iti narakasya ākhyā duḥkhaṃ ca narakaṃ viduḥ* ("Put" is the name of hell, and suffering they know as hell) · *put-trāṇāt tataḥ puttram iha icchanti paratra ca* (because of rescue from Put, therefore a son is desired here and hereafter).
+**Word-by-word:** पुत्रः (nom. sg. m. — son; printed पुदि) · इति (indecl. — thus) · नरकस्य (gen. sg. m. — of hell) · आख्या (nom. sg. f. — name) · दुःखम् (acc. sg. n. — suffering) · च (indecl. — and) · नरकम् (acc. sg. m. — hell) · विदुः (perf. 3 pl. of √vid — they know) · पुत्रान् (acc. pl. m. — sons; printed पुत्त्रान्) · ततः (indecl. — then) · पुत्रम् (acc. sg. m. — son) · इह (indecl. — here) · इच्छन्ति (pres. 3 pl. of √iṣ — they desire) · परत्र (indecl. — hereafter) · च (indecl. — and)
 
 **Imagery, sound & craft:** The folk etymology *putra* = rescuer-from-Put turns a nursery word into a soteriology: the syllable itself carries the rescue.
 
@@ -106,7 +106,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** A son like oneself in the worship of ancestors, gods and seers, who is a doer of good to many — that son is called eldest.
 
-**Word-by-word:** *ātmanaḥ sadṛśaḥ putraḥ pitṛ-deva-ṛṣi-pūjane* (a son resembling oneself in honouring ancestors, gods and sages) · *yaḥ bahūnāṃ guṇa-karaḥ saḥ putraḥ jyeṣṭhaḥ ucyate* (who confers benefit upon many — he is called the eldest son).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sadṛśaḥ* — like oneself — makes likeness, not luggage, the test: the eldest is the son in whom the father can recognise his own worship.
 
@@ -120,7 +120,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** The dumb, blind, deaf, leprous one does not perform his own dharma; a son who is a thief, a sinner — though eldest, is not called eldest.
 
-**Word-by-word:** *mūkaḥ andhaḥ badhiraḥ śvitrī sva-dharmaṃ na anutiṣṭhati* (the dumb, blind, deaf, leprous one does not perform his own dharma) · *coraḥ kilbiṣikaḥ putraḥ jyeṣṭhaḥ na jyeṣṭhaḥ ucyate* (a thief, a sinner son, though eldest, is not called eldest).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The catalogue of incapacities and crimes lands in a drumbeat of negations — *na … na … na* — unmaking the birth-title syllable by syllable.
 
@@ -134,7 +134,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** The doer of good here and hereafter takes the eldest's share; the virtuous son is better — he is a son, not the other in vain. Knowers of dharma declare this dharma for ancestors' sake, on account of sons.
 
-**Word-by-word:** *jyeṣṭha-aṃśa-hārī guṇa-kṛt iha loke paratra ca* (the taker of the eldest's share is the doer of good here and hereafter) · *śreyān putraḥ guṇa-upetaḥ saḥ putraḥ na itaraḥ vṛthā* (the virtuous son is superior; he is a son, not the other, in vain) · *vadanti dharmaṃ dharma-jñāḥ pitṛṇāṃ putra-kāraṇāt* (knowers of dharma declare the law for ancestors' sake, on account of sons).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Iha loke paratra ca* — here and hereafter — doubles the jurisdiction: the eldest's share is awarded in both economies at once.
 
@@ -148,7 +148,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** The birth declared in the Veda, sprung from the heart for me — all this was born of him; "the son is one's own self" — so the Śruti.
 
-**Word-by-word:** *veda-uktaṃ saṃbhavaṃ mahyam anena hṛdaya-udbhavam* (that birth declared in the Veda, sprung from the heart for me, was of him) · *tasya jātam idaṃ kṛttsnam ātmā putra iti śrutiḥ* (all this was born of him; "the son is one's own self," so says the Śruti).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Hṛdaya-udbhava* — heart-born — gives sonship an anatomy: the true son issues from the father's heart, as Pūru's obedience did.
 
@@ -164,7 +164,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** I was slighted by Yadu, and likewise by Turvasu; by Druhyu and by Anu too great contempt was shown toward me.
 
-**Word-by-word:** *yadunā aham avajñātaḥ tathā turvasunā api ca* (I was slighted by Yadu, and likewise by Turvasu) · *dradhyunā ca anunā ca eva mayi avajñā kṛtā bhṛśam* (by Druhyu and by Anu too, great contempt was shown toward me).
+**Word-by-word:** यदुना (instr. sg. m. — by Yadu; printed यदुनाऽ) · अहम् (nom. sg. — I) · अवज्ञातः (nom. sg. m. — despised) · तथा (indecl. — likewise) · तुर्वसुना (instr. sg. m. — by Turvasu) · अपि (indecl. — also) · च (indecl. — and) · द्रुह्युना (instr. sg. m. — by Druhyu; printed द्रद्युना) · च (indecl. — and) · अनुना (instr. sg. m. — by Anu) · च (indecl. — and) · एव (indecl. — indeed) · मयि (loc. sg. — in me) · अवज्ञा (nom. sg. f. — contempt) · कृता (nom. sg. f. — made) · भृशम् (indecl. — greatly)
 
 **Imagery, sound & craft:** The four names toll in instrumental case — *yadunā … turvasunā … dradhyunā … anunā* — each son grammatically the agent of the same slight.
 
@@ -178,7 +178,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** By Pūru alone my word was done and specially honoured; the youngest is my heir, by whom my old age was borne.
 
-**Word-by-word:** *pūruṇā tu kṛtaṃ vākyaṃ mānitam ca viśeṣataḥ* (by Pūru alone my word was carried out and specially honoured) · *kanīyān mama dāyādaḥ dhṛtā yena jarā mama* (the youngest is my heir, by whom my old age was borne).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Dhṛtā yena jarā mama* — my old age was borne by him — turns the exchange of youth into porterage: Pūru carried what the others would not touch.
 
@@ -192,7 +192,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** And that desire of mine was done by Pūru, in the form of a friend; and a boon was given by Śukra Kāvya Uśanas himself.
 
-**Word-by-word:** *mama kāmaḥ saḥ ca kṛtaḥ pūruṇā mitra-rūpiṇā* (and that desire of mine was fulfilled by Pūru, in a friend's form) · *śukreṇa ca varaḥ dattaḥ kāvyena uśanasā svayam* (and a boon was granted by Śukra Kāvya Uśanas himself).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Mitra-rūpiṇā* — in the form of a friend — recasts the youngest son as the father's ally, the one relation the other sons failed to be.
 
@@ -206,7 +206,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** "Whichever son follows after you, he shall be king, lord of the earth; whichever of your sons is a follower — that son shall be the heir."
 
-**Word-by-word:** *putraḥ yaḥ tvā anuvarteta saḥ rājā pṛthivī-patiḥ* (whichever son obeys you, he shall be king, lord of the earth) · *yaḥ vā anuvartī putrāṇāṃ saḥ putraḥ dāya-bhāk bhavet* (or whichever of your sons follows your will, that son shall be your heir).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The boon's syntax is a conditional machine — *yaḥ … saḥ* — leaving no room for a rival claimant once the condition is met.
 
@@ -220,7 +220,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** I entreat you all thus: let Pūru be consecrated in the kingdom.
 
-**Word-by-word:** *bhavataḥ anunayāmi evaṃ* (I entreat you all thus) · *pūruḥ rājye abhiṣicyatām* (let Pūru be consecrated in the kingdom).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** After the long legal crescendo the verse shrinks to a single-line entreaty — the king who argued law now simply asks.
 
@@ -236,7 +236,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** The subjects said: that son who is endowed with virtues, ever devoted to his mother-and-father's welfare —
 
-**Word-by-word:** *prakṛtayaḥ ūcuḥ yaḥ putraḥ guṇa-saṃpannaḥ mātā-pitroḥ hitaḥ sadā* (the subjects said: that son who is endowed with virtues, ever devoted to his parents' welfare).
+**Word-by-word:** यः (nom. sg. m. — who) · पुत्रः (nom. sg. m. — son) · गुणसंपन्नः (nom. sg. m. — endowed with virtues: गुण + संपन्न) · मातापित्रोः (gen. dual m. — of mother and father: मातृ + पितृ; printed मातापित्रोर्) · हितः (nom. sg. m. — beneficial) · सदा (indecl. — always)
 
 **Imagery, sound & craft:** The court answers in the king's own criterion — virtue plus parental welfare — handing his definition back as its assent.
 
@@ -250,7 +250,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** He deserves every welfare, even though the youngest, the best of all; so it was told of old by the sages in the Vedas and the dharma-and-polity treatises.
 
-**Word-by-word:** *sarvam arhati kalyāṇaṃ kanīyān api sattamaḥ* (he deserves every blessing, even though the youngest, best of all) · *veda-dharma-artha-śāstreṣu munibhiḥ kathitaṃ purā* (declared of old by sages in the Vedas and the treatises of dharma and polity).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Kanīyān api sattamaḥ* — though youngest, best — compresses the whole reversal into one concessive phrase.
 
@@ -264,7 +264,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** Pūru deserves this kingdom, who is the son who did what was dear to you; by Śukra's boon-giving, no reply can be made.
 
-**Word-by-word:** *arhaḥ pūruḥ idaṃ rājyaṃ yaḥ sutaḥ priya-kṛt tava* (Pūru deserves this kingdom, the son who did what was dear to you) · *vara-dānena śukrasya na śakyaṃ vaktum uttaram* (against Śukra's boon, no objection can be raised).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Na śakyaṃ vaktum uttaram* — no answer can be spoken — ends debate by declaring it unanswerable, a rhetorical door closing.
 
@@ -278,7 +278,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** Vaiśampāyana said: thus addressed by the pleased citizens and countryfolk then, Nahuṣa's son consecrated his own son Pūru in his kingdom.
 
-**Word-by-word:** *paura-jānapadaiḥ tuṣṭaiḥ iti uktaḥ nāhuṣaḥ tadā* (thus addressed by the pleased citizens and countryfolk then, Nahuṣa's son) · *abhyasiñcat tataḥ pūruṃ rājye sve sutam ātmanaḥ* (thereupon consecrated his own son Pūru in his kingdom).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The consecration verb *abhyasiñcat* arrives only after the public address — the sprinkling is shown to follow consent, step by step.
 
@@ -292,7 +292,7 @@ The orders press the objection: Yadu was your eldest son, Turvasu after him, and
 
 **What happens:** And Yadu and Turvasu both, and Druhyu together with his younger brother, having stationed them in the borderlands — Nahuṣa's son settled his own sons there.
 
-**Word-by-word:** *yaduṃ ca turvasuṃ ca ubhā dradhyuṃ ca eva saha-anujam* (Yadu and Turvasu both, and Druhyu together with his younger brother) · *anteṣu saḥ vinikṣipya nāhuṣaḥ sva-ātmajān sutān* (having stationed them in the borderlands, Nahuṣa's son settled his own sons there).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Anteṣu vinikṣipya* — having deposited them at the edges — places the elder sons with a surveyor's calm: the centre reserved, the periphery assigned.
 

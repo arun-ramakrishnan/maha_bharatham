@@ -20,7 +20,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** All duties having completed, O king, the house having abandoned, to the forest you have gone. Therefore I ask you, O son of Nahuṣa: to whom are you equal in austerity, O Yayāti?
 
-**Word-by-word:** *sarvāṇi karmāṇi samāpya rājan gṛhaṃ parityajya vanaṃ gataḥ asi* (having completed all duties, O king, having renounced your home, gone to the forest) · *tattvāṃ pṛcchāmi nahuṣasya putra kena asi tulyaḥ tapasā yayāte* (therefore I ask you, O son of Nahuṣa: to whom are you equal in austerity, O Yayāti?).
+**Word-by-word:** सर्वाणि (acc. pl. n. — all) · कर्माणि (acc. pl. n. — actions) · समाप्य (gerund of सम् + आप् — having completed) · राजन् (voc. sg. m. — O king) · गृहम् (printed गृहं; acc. sg. n. — home) · परित्यज्य (gerund of परि + त्यज् — having abandoned) · वनम् (printed वनं; acc. sg. n. — forest) · गतः (printed गतोऽसि; nom. sg. m. — gone) · असि (pres. 2 sg. of √अस् — you are) · तत् (printed तत्त्वां = तत् त्वाम्; adv. — therefore) · त्वाम् (acc. sg. — you) · पृच्छामि (pres. 1 sg. of √प्रच्छ् — I ask) · नहुषस्य (gen. sg. m. of नहुष — of Nahuṣa) · पुत्र (voc. sg. m. — O son) · केन (instr. sg. n. of किम् — by what) · असि (pres. 2 sg. of √अस् — you are) · तुल्यः (printed तुल्यस्तपसा; nom. sg. m. — equal) · तपसा (instr. sg. n. — in austerity) · ययाते (voc. sg. m. — O Yayāti)
 
 **Imagery, sound & craft:** The absolutives pile up a finished life — *samāpya, parityajya, gataḥ* — before the question lands: *kena asi tulyaḥ tapasā*, equal to whom in austerity?
 
@@ -34,7 +34,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** I do not, among gods and men, among Gandharvas, among great seers, see anyone equal to myself in austerity, O Vāsava!
 
-**Word-by-word:** *na ahaṃ deva-manuṣyeṣu gandharveṣu maharṣiṣu* (not I among gods and mortals, Gandharvas, great ṛṣis) · *ātmanaḥ tapasā tulyaṃ kaṃcit paśyāmi vāsava* (behold anyone equal to myself in austerity, O Vāsava).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The locative roll-call — gods, men, Gandharvas, maharṣis — empties each company in turn; the superlative is left standing alone.
 
@@ -48,7 +48,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** Since you disdained equals, and betters, and lesser ones, unaware of [their] power — therefore these worlds of yours have an end. Your merit being exhausted, you will fall today, O king!
 
-**Word-by-word:** *yadā avamaṃsthāḥ sadṛśāḥ śreyasaḥ ca alpīyasaḥ ca avidita-prabhāvaḥ* (since you disdained equals, betters, and lesser ones, unaware of their power) · *tasmāt lokāḥ tvantavantaḥ tava ime kṣīṇe puṇye patitaḥ asya adya rājan* (therefore your worlds have reached their end; your merit exhausted, you shall fall today, O king).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sadr̥śāḥ, śreyasaḥ, alpīyasaḥ* — equals, betters, lessers — the triad closes every direction of disdain; *kṣīṇe puṇye* answers it with the meter of exhaustion.
 
@@ -64,7 +64,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** Through disdain of gods, seers, Gandharvas, and men, come to exhaustion, if my Śakra-worlds are — I desire, bereft of the gods' world, to fall amidst the virtuous, O king of gods!
 
-**Word-by-word:** *surṣi-gandharva-nara-avamanāt kṣayaṃ gatā me yadi śakra-lokāḥ* (if my Indra-worlds have come to exhaustion through disdain of gods, ṛṣis, Gandharvas, and men) · *icchāmi ahaṃ sura-lokāt vihīnaḥ satāṃ madhye patitum devarāja* (bereft of heaven, I desire to fall amidst the virtuous, O king of gods).
+**Word-by-word:** सुर्षिगन्धर्वनरावमानाक्षयम् (printed सुर्षिगन्धर्वनरावमानाक्षयं; acc. sg. m. — exhaustion through disdain of divine sages, Gandharvas, and men: सुर्षि [printed for सुरर्षि] divine sages + गन्धर्व Gandharvas + नर men + अवमान disdain + क्षय exhaustion) · गताः (printed गता; nom. pl. m. — gone) · मे (gen. sg. — my) · यदि (indecl. — if) · शक्रलोकाः (nom. pl. m. — the worlds of Śakra/Indra: शक्र Śakra + लोक world) · इच्छामि (pres. 1 sg. — I wish) · अहम् (printed अहं; nom. sg. — I) · सुरलोकात् (printed सुरलोकाद्धिहीनः; abl. sg. m. — from heaven: सुर god + लोक world) · विहीनः (printed द्धिहीनः; nom. sg. m. — bereft) · सताम् (gen. pl. m. — of the virtuous) · मध्ये (loc. sg. n. — amidst) · पतितुम् (inf. of √पत् — to fall) · देवराज (voc. sg. m. — O king of the gods: देव god + राज king)
 
 **Imagery, sound & craft:** The long compound of those disdained — *sura-ṛṣi-gandharva-nara-avamanāt* — unrolls once, and the simple *satāṃ madhye patitum*, to fall among the good, answers it.
 
@@ -78,7 +78,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** Indra spoke: Into the presence of the virtuous you shall fall, O king; fallen, a firm standing where you shall gain again. And this having known, again, O Yayāti, you should not disdain equals and betters.
 
-**Word-by-word:** *satāṃ sakāśe patitaḥ asi rājan ścyutaḥ pratiṣṭhām yatra labdhāsi bhūyaḥ* (into the virtuous' presence you shall fall, O king; cast down, where you shall gain firm standing again) · *etad viditvā ca punar yayāte tvaṃ mā avamaṃsthāḥ sadṛśāḥ śreyasaḥ ca* (and knowing this, O Yayāti, never again disdain equals or betters).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pratiṣṭhām* — firm standing — is granted inside the fall itself: the sentence carries its own floor.
 
@@ -92,7 +92,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** Then, having left the holy worlds cherished by the king of immortals, Yayāti falling — having observed, the best of royal seers, Aṣṭaka, guardian of the ordinance of true dharma, addressed him.
 
-**Word-by-word:** *tataḥ prahāya amararāja-juṣṭān puṇyān lokān patamānaṃ yayātim* (then, leaving the sacred worlds cherished by the king of the immortals, Yayāti falling) · *samprekṣya rājarṣi-varo 'ṣṭakas tam uvāca sad-dharma-vidhāna-goptā* (beholding, Aṣṭaka, foremost of royal sages, guardian of true dharma's ordinances, addressed him).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sad-dharma-vidhāna-goptā* — guardian of the true order's ordinance — introduces the welcomer by his office: the fall is caught by the very order Yayāti broke.
 
@@ -108,7 +108,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** Who are you, a youth of Vāsava-equal form, blazing with your own splendour like Fire — you fall from the sky, from surging raincloud-gloom, like the Sun, best of sky-goers?
 
-**Word-by-word:** *kas tvaṃ yuvā vāsava-tulya-rūpaḥ sva-tejasā dīpyamāno yathā agniḥ* (who are you, a youth of Vāsava-like form, blazing with your own radiance like Fire) · *patasi udīrṇa-ambu-dhara-andhakārāt khāt khecarāṇāṃ pravaro yathā arkaḥ* (you fall from the sky, from surging raincloud-gloom, like the Sun, foremost of sky-farers).
+**Word-by-word:** कः (printed कस्त्वं; nom. sg. m. of किम् — who) · त्वम् (nom. sg. — you) · युवा (nom. sg. m. — youth) · वासवतुल्यरूपः (nom. sg. m. — of form like Vāsava: वासव Vāsava + तुल्य like + रूप form) · स्वतेजसा (instr. sg. n. — with your own radiance: स्व own + तेजस् radiance) · दीप्यमानः (printed दीप्यमानो; pres. ppl. nom. sg. m. of √दीप् — blazing) · यथा (printed यथाऽ्निः; indecl. — like) · अग्निः (printed अग्निः in यथाऽ्निः; nom. sg. m. — fire) · पतसि (printed पतस्युदीर्ण; pres. 2 sg. of √पत् — you fall) · उदीर्णाम्बुधरान्धकारात् (abl. sg. m. — from the gloom of surging rainclouds: उदीर्ण surging + अम्बुधर raincloud + अन्धकार gloom) · खात् (printed खात्खेचराणां; abl. sg. n. — from the sky) · खेचराणाम् (gen. pl. m. — of sky-farers: खे sky + चर moving) · प्रवरः (printed प्रवरो; nom. sg. m. — foremost) · यथा (printed यथाऽर्कः; indecl. — like) · अर्कः (nom. sg. m. — the sun)
 
 **Imagery, sound & craft:** Fire and Sun escort the falling man — *yathā agniḥ ... yathā arkaḥ* — his descent lit by the very luminaries he resembles.
 
@@ -122,7 +122,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** And seeing you falling from the sun's path, immeasurable, with Vaiśvānara-and-Sun splendour — "What ever is this that falls?" thus all, reasoning, were bewildered.
 
-**Word-by-word:** *dṛṣṭvā ca tvāṃ sūrya-pathāt patantaṃ vaiśvānara-arka-dyutim aprameyam* (seeing you plunge from the sun's path, immeasurable, gleaming with Vaiśvānara's and Arka's splendour) · *kiṃ nu svid etat patati iti sarve vitarkayantaḥ parimohitāḥ smaḥ* (wondering "what marvel falls?", all were bewildered).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sūrya-pathāt* — off the sun's track — locates the fall cosmically: a body has left its orbit and still shines.
 
@@ -136,7 +136,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** And seeing you established on the gods' path, with majesty comparable to Śakra, the Sun, and Viṣṇu — come forth we all today to you, [to learn] the truth of your falling, desiring [to know].
 
-**Word-by-word:** *dṛṣṭvā ca tvāṃ adhiṣṭhitaṃ deva-mārge śakra-arka-viṣṇu-pratima-prabhāvam* (seeing you poised upon the gods' highway, of majesty equal to Śakra, the Sun, and Viṣṇu) · *abhyudgatās tvāṃ vayam adya sarve tattvaṃ prapāte tava jijñāsamānāḥ* (we have all come forth today to meet you, eager to learn the truth of your descent).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The triad *śakra-arka-viṣṇu* raises the faller to a third of the cosmos's powers — and the assembly answers the spectacle by coming out, *abhyudgatāḥ*, to meet him.
 
@@ -152,7 +152,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** Nor indeed did we dare to ask you at first, nor do you ask us who we are. Therefore I ask you, O enviably-formed one: whose son are you, or for what cause have you come?
 
-**Word-by-word:** *na ca api tvāṃ dhṛṣṇumaḥ praṣṭum agre na ca tvam asmān pṛcchasi ye vayaṃ smaḥ* (we did not presume to question you at first, nor do you ask who we are) · *tattvāṃ pṛcchāmi spṛhaṇīya-rūpa kasya tvaṃ vā kiṃ-nimittaṃ tvam āgāḥ* (therefore I ask you, O enviably beautiful one: whose son are you, and for what cause have you come?).
+**Word-by-word:** न (indecl. — not) · च (printed चापि; indecl. — and) · अपि (indecl. — even) · त्वाम् (printed त्वां; acc. sg. — you) · धृष्णुमः (printed धृष्णुमः; 1 pl. from √धृष् — we presumed) · प्रष्टुम् (printed प्रष्टम् in प्रष्टमग्रे; inf. of √प्रच्छ् — to ask) · अग्रे (indecl. — at first) · न (indecl. — not) · च (indecl. — and) · त्वम् (printed त्वमस्मान्; nom. sg. — you) · अस्मान् (printed अस्मान्पृच्छसि; acc. pl. of अस्मद् — us) · पृच्छसि (pres. 2 sg. of √प्रच्छ् — you ask) · ये (nom. pl. m. of यद् — who) · वयम् (printed वयं; nom. pl. of अस्मद् — we) · स्मः (pres. 1 pl. of √अस् — are) · तत् (printed तत्त्वां = तत् त्वाम्; adv. — therefore) · त्वाम् (acc. sg. — you) · पृच्छामि (pres. 1 sg. of √प्रच्छ् — I ask) · स्पृहणीयरूप (voc. sg. m. — O one of enviable beauty: स्पृहणीय desirable + रूप form) · कस्य (gen. sg. m. of किम् — whose) · त्वम् (nom. sg. — you) · वा (indecl. — or) · किंनिमित्तम् (indecl. — for what cause: किम् what + निमित्त cause) · त्वम् (printed त्वमागाः; nom. sg. — you) · आगाः (printed आगाः; aor. 2 sg. of आ + √गम् — came)
 
 **Imagery, sound & craft:** The mutual reticence — *na dhṛṣṇumaḥ ... na tvam pṛcchasi* — is politely unpicked by the two bare questions: *kasya tvam ... kiṃ-nimittam*.
 
@@ -166,7 +166,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** But let fear depart from you; dejection and bewilderment cast off at once, O you of Indra-equal power! For you abiding in the presence of the virtuous, not even Śakra the Bala-slayer is able to overpower [you].
 
-**Word-by-word:** *bhayaṃ tu te vyetu viṣāda-mohau tyaja āśu caiva indra-sama-prabhāva* (let fear depart from you; cast aside dejection and bewilderment at once, O peer of Indra in power) · *tvāṃ vartamānaṃ hi satāṃ sakāśe na alaṃ prasodhuṃ balahā api śakraḥ* (while you abide among the virtuous, not even Śakra, slayer of Bala, can overpower you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Balāhā api śakraḥ* — not even the Bala-slayer — the strongest god is outbid by mere presence among the good.
 
@@ -180,7 +180,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** The good are a firm standing indeed for the good fallen from happiness, always, O you comparable to the king of immortals. They are assembled, lords of the standing and the moving; established are you among good peers.
 
-**Word-by-word:** *santaḥ pratiṣṭhā hi sukha-cyutānāṃ satāṃ sadaiva amararāja-kalpa* (the virtuous are ever the firm sanctuary of the virtuous fallen from bliss, O peer of the king of immortals) · *te saṅgatāḥ sthāvara-jaṅgama-īśāḥ pratiṣṭhitaḥ tvaṃ sadṛśeṣu satsū* (here assembled are lords of the moving and the unmoving; you stand established among virtuous peers).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Sthāvara-jaṅgama* — all that stands and all that moves — makes the assembly coextensive with the world; *pratiṣṭhitaḥ* re-grounds the fallen man inside it.
 
@@ -194,7 +194,7 @@ Indra asks: having completed all worldly duties, renounced his home and gone to 
 
 **What happens:** Lord is fire in heating; earth is lord in sowing-in; lord is the sun in giving light; and of the good, the guest is lord.
 
-**Word-by-word:** *prabhuḥ agniḥ pratapane bhūmiḥ āvapane prabhuḥ* (fire is lord in giving heat; earth is lord in receiving seed) · *prabhuḥ sūryaḥ prakāśitve satāṃ ca abhyāgataḥ prabhuḥ* (the sun is lord in shedding light; and the guest is lord of the virtuous).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Prabhuḥ* struck four times like a bell — fire, earth, sun, guest — each domain's lord named, and the last, smallest domain, the guest among the good, placed last as the seal.
 

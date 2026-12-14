@@ -22,7 +22,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Vasumanas asks whether he has a world renowned in heaven or mid-region, deeming Yayāti a true knower of dharma's field.
 
-**Word-by-word:** *pṛcchāmi tvāṃ* (I ask you) · *vasumān auṣadaśviḥ* (Vasumanas, son of Oṣadaśva) · *yadi asti lokaḥ divi me* (whether a world exists for me in heaven) · *yadi antarikṣe prathitaḥ* (or renowned in the mid-region) · *mahātman* (O great-souled) · *kṣetrajñaṃ tvāṃ tasya dharmasya manye* (knower of that dharma's field, I hold you)
+**Word-by-word:** पृच्छामि (pres. 1 sg. — I ask) · त्वाम् (acc. sg. — you) · वसुमान् (voc. sg. m. — O Vasumān) · औषदश्विः (voc. sg. m. — O Auṣadāśvi; printed औषदश्विर्) · यदि (indecl. — if) · अस्ति (pres. 3 sg. of √as — is) · लोकः (nom. sg. m. — world) · दिवि (loc. sg. f. — in heaven) · मे (gen. sg. — my) · नरेन्द्र (voc. sg. m. — O lord of men) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · प्रथितः (nom. sg. m. — famed) · महात्मन् (voc. sg. m. — O great soul) · क्षेत्रज्ञम् (acc. sg. m. — knower of the field) · त्वाम् (acc. sg. — you) · तस्य (gen. sg. m. — of that) · धर्मस्य (gen. sg. m. — dharma) · मन्ये (pres. 1 sg. — I consider)
 
 **Imagery, sound & craft:** The formula question arrives with a name and patronymic attached, a lineage presenting itself for audit.
 
@@ -38,7 +38,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Yayāti answers: as vast as mid-region, earth and quarters, all the Sun illumines, so manifold are Vasumanas's worlds in heaven, unending, awaiting him.
 
-**Word-by-word:** *yad antarikṣaṃ pṛthivī diśaḥ ca* (as the mid-region, earth and quarters) · *yat tejasā tapate bhānumān ca* (all the Sun heats with radiance) · *lokāḥ tāvantaḥ divi saṃsthitāḥ vai* (so many worlds established in heaven) · *te na antavantaḥ pratipālayanti* (they await you, without end)
+**Word-by-word:** यत् (nom. sg. n. — which) · अन्तरिक्षम् (nom. sg. n. — atmosphere) · पृथिवी (nom. sg. f. — earth) · दिशः (nom. pl. f. — directions) · च (indecl. — and) · यत् (nom. sg. n. — which) · तेजसा (instr. sg. n. — with radiance) · तपते (pres. 3 sg. of √tap — shines) · भानुमान् (nom. sg. m. — sun; printed भानुमांश्) · च (indecl. — and) · लोकाः (nom. pl. m. — worlds) · तावन्तः (nom. pl. m. — so many) · दिवि (loc. sg. f. — in heaven) · संस्थिताः (nom. pl. m. — established) · वै (indecl. — indeed) · ते (nom. pl. m. — they) · नान्तवन्तः (nom. pl. m. — endless) · प्रतिपालयन्ति (pres. 3 pl. — await)
 
 **Imagery, sound & craft:** Merit is measured against the sunlit cosmos itself — a sky-sized tally.
 
@@ -54,7 +54,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Vasumanas gives him those worlds — 'fall not into the abyss' — bids him buy them even for a blade of grass if a gift is tainted in his eyes.
 
-**Word-by-word:** *tān te dadāni* (those I give to you) · *mā prapata prapātaṃ* (fall not into the abyss) · *ye me lokāḥ… te vai bhavantu* (whatever worlds are mine, yours let them be) · *krīṇīṣva etān tṛṇakena api* (purchase them even for a blade of grass) · *rājan* (O king) · *pratigrahaḥ te yadi dhīman pradusṭaḥ* (if accepting a gift is tainted in your eyes, O wise one)
+**Word-by-word:** तान् (acc. pl. m. — them) · ते (gen. sg. — to you) · ददानि (pres. 1 sg. — I give) · मा (indecl. — do not) · प्रपत (imper. 2 sg. — fall) · प्रपातम् (acc. sg. m. — fall) · ये (nom. pl. m. — which) · मे (gen. sg. — my) · लोकाः (nom. pl. m. — worlds) · तव (gen. sg. — your) · ते (nom. pl. m. — they) · वै (indecl. — indeed) · भवन्तु (imper. 3 pl. of √bhū — let them be) · क्रीणीष्व (imper. 2 sg. of √krī — buy) · एतान् (acc. pl. m. — these) · तृणकेन (instr. sg. n. — with a blade of grass) · अपि (indecl. — even) · राजन् (voc. sg. m. — O king) · प्रतिग्रहः (nom. sg. m. — acceptance of gift) · ते (gen. sg. — your) · यदि (indecl. — if) · धीमन् (voc. sg. m. — O wise one) · प्रदुष्टः (nom. sg. m. — corrupted)
 
 **Imagery, sound & craft:** The blade of grass is held up as the cheapest coin that could turn gift into purchase.
 
@@ -70,7 +70,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Yayāti answers he recalls no deceitful sale nor anything taken in vain, having feared transgression since childhood; how could he, wishing the right, do a deed never wrought by noble kings?
 
-**Word-by-word:** *na mithyā ahaṃ vikrayaṃ vai smarāmi* (I recall no deceitful sale) · *vṛthā gṛhītam* (anything taken in vain) · *śiśukāt ca aṅkamānaḥ* (fearing transgression since childhood) · *kuryāṃ na ca eva akṛtapūrvaṃ anyaiḥ* (nor would I do what was never done by others) · *vidhitsamānaḥ kim u tatra sādhuḥ* (wishing the right, what good there?)
+**Word-by-word:** न (indecl. — not) · मिथ्या (indecl. — falsely) · अहम् (nom. sg. — I) · विक्रयम् (acc. sg. m. — sale) · वै (indecl. — indeed) · स्मरामि (pres. 1 sg. of √smṛ — remember) · वृथा (indecl. — in vain) · गृहीतम् (acc. sg. n. — taken) · शिशुकात् (abl. sg. m. — from a child; printed शिशुकाच्) · शङ्कमानः (nom. sg. m. pres. ptc. of √śaṅk — fearing) · कुर्याम् (opt. 1 sg. of √kṛ — I should do) · न (indecl. — not) · च (indecl. — and) · एव (indecl. — indeed) · अकृतपूर्वम् (acc. sg. n. — not done before) · अन्यैः (instr. pl. m. — by others) · विधित्समानः (nom. sg. m. — wishing to arrange) · किम् (indecl. — what) · उ (indecl. — indeed) · तत्र (indecl. — therein) · साधुः (nom. sg. n. — good)
 
 **Imagery, sound & craft:** Childhood fear of wrongdoing is pictured as a lifelong guard he carries with him.
 
@@ -86,7 +86,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Vasumanas urges him to enter those worlds bestowed, if purchase does not please; he will never reclaim them — let all those worlds be yours.
 
-**Word-by-word:** *tān tvaṃ lokān pratipadyasva* (enter upon those worlds) · *rājan* (O king) · *mayā dattān yadi na iṣṭaḥ krayaḥ te* (bestowed by me, if purchase does not please you) · *ahaṃ na tān vai pratigantā* (I shall never claim them back) · *narendra* (O lord of men) · *sarve lokāḥ… te vai bhavantu* (all worlds let them be yours)
+**Word-by-word:** तान् (acc. pl. m. — them) · त्वम् (nom. sg. — you) · लोकान् (acc. pl. m. — worlds) · प्रतिपद्यस्व (imper. 2 sg. of prati-√pad — accept) · राजन् (voc. sg. m. — O king) · मया (instr. sg. — by me) · दत्तान् (acc. pl. m. — given) · यदि (indecl. — if) · न (indecl. — not) · इष्टः (nom. sg. m. — desired) · क्रयः (nom. sg. m. — purchase) · ते (gen. sg. — your) · अहम् (nom. sg. — I) · न (indecl. — not) · तान् (acc. pl. m. — them) · वै (indecl. — indeed) · प्रतिगन्ता (nom. sg. m. fut. periphrastic of √gam — will go back) · नरेन्द्र (voc. sg. m. — O lord of men) · सर्वे (nom. pl. m. — all) · लोकाः (nom. pl. m. — worlds) · तव (gen. sg. — your) · ते (nom. pl. m. — they) · वै (indecl. — indeed) · भवन्तु (imper. 3 pl. — let them be)
 
 **Imagery, sound & craft:** The offer is restated as irrevocable gift, no recall, no strings.
 
@@ -104,7 +104,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Śibi asks whether worlds await him too, resting in mid-region or heaven, deeming Yayāti a true knower of dharma's field.
 
-**Word-by-word:** *pṛcchāmi tvāṃ* (I ask you) · *śibiḥ auśīnaraḥ aham* (I, Śibi son of Uśīnara) · *mama api lokāḥ yadi santi iha* (whether worlds await me too) · *tāta* (O father) · *yadi antarikṣe yadi vā divi śritāḥ* (whether in mid-region or resting in heaven) · *kṣetrajñaṃ manye* (knower, I hold you)
+**Word-by-word:** पृच्छामि (pres. 1 sg. — I ask) · त्वाम् (acc. sg. — you) · शिबिः (nom. sg. m. — Śibi) · औशीनरः (nom. sg. m. — son of Uśīnara) · अहम् (nom. sg. — I) · मम (gen. sg. — my) · अपि (indecl. — also) · लोकाः (nom. pl. m. — worlds) · यदि (indecl. — if) · सन्ति (pres. 3 pl. — are) · इह (indecl. — here) · तात (indecl. — dear) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · यदि (indecl. — if) · वा (indecl. — or) · दिवि (loc. sg. f. — in heaven) · श्रिताः (nom. pl. m. — resorted) · क्षेत्रज्ञम् (acc. sg. m. — knower of the field) · त्वाम् (acc. sg. — you) · तस्य (gen. sg. m. — of that) · धर्मस्य (gen. sg. m. — dharma) · मन्ये (pres. 1 sg. — I consider)
 
 **Imagery, sound & craft:** Śibi addresses him 'tāta', father — genealogy spoken aloud in the question.
 
@@ -120,7 +120,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Yayāti answers that because Śibi never disdained noble supplicants in speech or heart, infinite lightning-bright, resounding, vast worlds rest ready for him in heaven.
 
-**Word-by-word:** *yat tvaṃ vācā hṛdayena api* (because in speech and in heart) · *sādhūn parīpsamānān na avamansthāḥ* (you never disdained noble supplicants seeking succour) · *narendra* (O lord of men) · *tena anantāḥ divi lokāḥ śritāḥ te* (therefore infinite worlds rest for you in heaven) · *vidyud-rūpāḥ svanavantaḥ mahāntaḥ* (lightning-formed, resounding, vast)
+**Word-by-word:** यत् (indecl. — since) · त्वम् (nom. sg. — you) · वाचा (instr. sg. f. — by speech) · हृदयेन (instr. sg. n. — by heart; printed हदयेन) · अपि (indecl. — also) · साधून् (acc. pl. m. — the good) · परीप्समानान् (acc. pl. m. desid. of pari-√āp — seeking to please) · न (indecl. — not) · अवमंस्थाः (opt. 2 sg. — you should despise; printed नावमंस्था) · नरेन्द्र (voc. sg. m. — O lord of men) · तेन (instr. sg. n. — by that) · अनन्ताः (nom. pl. m. — endless) · दिवि (loc. sg. f. — in heaven) · लोकाः (nom. pl. m. — worlds) · श्रिताः (nom. pl. m. — resorted) · ते (gen. sg. — your) · विद्युद्रूपाः (nom. pl. m. — lightning-formed: विद्युत् + रूप) · स्वनवन्तः (nom. pl. m. — resounding) · महान्तः (nom. pl. m. — great)
 
 **Imagery, sound & craft:** Śibi's worlds flash and thunder — merit rendered as weather.
 
@@ -136,7 +136,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Śibi offers his worlds — enter them, if purchase does not please; having given them, he will never reclaim those realms where the steadfast go and grieve no more.
 
-**Word-by-word:** *tān tvaṃ lokān pratipadyasva* (enter those worlds) · *rājan* (O king) · *mayā dattān yadi na iṣṭaḥ krayaḥ te* (given by me, if purchase displeases) · *na ca ahaṃ tān pratipatsye ha dattvā* (having given, I shall never reclaim them) · *yatra gatvā na anuśocanti dhīrāḥ* (where going, the steadfast grieve no more)
+**Word-by-word:** तान् (acc. pl. m. — them) · त्वम् (nom. sg. — you) · लोकान् (acc. pl. m. — worlds) · प्रतिपद्यस्व (imper. 2 sg. — accept) · राजन् (voc. sg. m. — O king) · मया (instr. sg. — by me) · दत्तान् (acc. pl. m. — given) · यदि (indecl. — if) · न (indecl. — not) · इष्टः (nom. sg. m. — desired) · क्रयः (nom. sg. m. — purchase) · ते (gen. sg. — your) · न (indecl. — not) · च (indecl. — and) · अहम् (nom. sg. — I) · तान् (acc. pl. m. — them) · प्रतिपत्स्ये (fut. 1 sg. of prati-√pad — I shall accept) · ह (indecl. — indeed) · दत्त्वा (gerund of √dā — having given) · यत्र (indecl. — where) · गत्वा (gerund of √gam — having gone) · न (indecl. — not) · अनुशोचन्ति (pres. 3 pl. of anu-√śuc — they grieve) · धीराः (nom. pl. m. — wise)
 
 **Imagery, sound & craft:** The gift is sealed with a picture of the grief-free realm it gives away.
 
@@ -152,7 +152,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Yayāti answers that though Śibi has Indra-like majesty and infinite worlds, he takes no delight today in a realm given by another, and does not welcome the gift.
 
-**Word-by-word:** *yathā tvam indra-pratima-prabhāvaḥ* (as you have Indra-like majesty) · *te ca api anantāḥ… lokāḥ* (and yours are infinite worlds) · *naradeva* (O lord of men) · *tathā adya loke na rame anyadatte* (I take no delight today in another's given realm) · *tasmāt śibe na abhinandāmi dāyam* (therefore, O Śibi, I do not welcome the gift)
+**Word-by-word:** यथा (indecl. — as) · त्वम् (nom. sg. — you) · इन्द्रप्रतिमप्रभावः (nom. sg. m. — of might like Indra: इन्द्र + प्रतिम + प्रभाव) · ते (nom. pl. m. — they) · च (indecl. — and) · अपि (indecl. — also) · अनन्ताः (nom. pl. m. — endless) · नरदेव (voc. sg. m. — O god among men) · लोकाः (nom. pl. m. — worlds) · तथा (indecl. — so) · अद्य (indecl. — today) · लोके (loc. sg. m. — in the world) · न (indecl. — not) · रमे (pres. 1 sg. of √ram — I delight) · अन्यदत्ते (loc. sg. n. — in what is given by another: अन्य + दत्त) · तस्मात् (indecl. — therefore) · शिबे (voc. sg. m. — O Śibi) · न (indecl. — not) · अभिनन्दामि (pres. 1 sg. of abhi-√nand — I approve) · दायम् (acc. sg. m. — gift)
 
 **Imagery, sound & craft:** The refusal is addressed by name — Śibe — the most personal of the refusals.
 
@@ -170,7 +170,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Aṣṭaka proposes that if Yayāti will not welcome their worlds one by one, all together they shall bestow them and themselves descend to the mortal world below.
 
-**Word-by-word:** *na cet ekaikaśaḥ rājan lokān naḥ pratinandasi* (if you will not welcome our worlds one by one, O king) · *sarve pradāya bhavate* (all giving to your lordship) · *gantāraḥ narakaṃ vayam* (we shall go to the mortal world below)
+**Word-by-word:** न (indecl. — not) · चेत् (indecl. — if) · एकैकशः (indecl. — one by one) · राजन् (voc. sg. m. — O king; printed राजैँल्) · लोकान् (acc. pl. m. — worlds) · नः (gen. pl. — our) · प्रतिनन्दसि (pres. 2 sg. of prati-√nand — you accept) · सर्वे (nom. pl. m. — all) · प्रदाय (gerund of pra-√dā — having given) · भवते (dat. sg. — to you) · गन्तारः (nom. pl. m. — goers) · नरकम् (acc. sg. m. — hell) · वयम् (nom. pl. — we)
 
 **Imagery, sound & craft:** The grandsons offer to fall with him — shared descent as the last gift.
 
@@ -186,7 +186,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Yayāti bids them strive only for what he rightly deserves, lovers of Truth; he will never consent to claim what was not earned by his own deeds of old.
 
-**Word-by-word:** *yat ahaḥ ahaṃ tat yatadhvaṃ* (strive for what I rightly deserve) · *santaḥ satyābhinandinaḥ* (O virtuous lovers of Truth) · *ahaṃ tat na abhijānāmi* (I do not know/consent to that) · *yat kṛtaṃ na mayā purā* (what was not done by me of old)
+**Word-by-word:** यत् (nom. sg. n. — which) · अहः (nom. sg. n. — day) · अहम् (nom. sg. — I) · तत् (acc. sg. n. — that) · यतध्वम् (imper. 2 pl. of √yat — strive) · सन्तः (voc. pl. m. — good people) · सत्याभिनन्दिनः (voc. pl. m. — delighting in truth: सत्य + अभिनन्दिन्) · अहम् (nom. sg. — I) · तत् (acc. sg. n. — that) · न (indecl. — not) · अभिजानामि (pres. 1 sg. of abhi-√jñā — I know) · यत् (nom. sg. n. — which) · कृतम् (nom. sg. n. — done) · न (indecl. — not) · मया (instr. sg. — by me) · पुरा (indecl. — before)
 
 **Imagery, sound & craft:** Earned merit is pictured as his own harvest; another's cannot be reaped by him.
 
@@ -202,7 +202,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Aṣṭaka asks whose five golden chariots now shine into view, ascending which a mortal attains the eternal worlds he longs for.
 
-**Word-by-word:** *kasya ete pratidṛśyante* (whose are these now appearing) · *rathāḥ pañca hiraṇmayāḥ* (five golden chariots) · *yān āruhya naraḥ lokān abhivāñchati śāśvatān* (ascending which a man attains the eternal worlds he longs for)
+**Word-by-word:** कस्य (gen. sg. m. — whose) · एते (nom. pl. m. — these) · प्रतिदृश्यन्ते (pres. pass. 3 pl. of prati-√dṛś — are seen) · रथाः (nom. pl. m. — chariots) · पञ्च (nom. pl. m. — five) · हिरण्मयाः (nom. pl. m. — golden) · यान् (acc. pl. m. — which) · आरुह्य (gerund of ā-√ruh — having mounted) · नरः (nom. sg. m. — man) · लोकान् (acc. pl. m. — worlds) · अभिवाञ्छति (pres. 3 sg. of abhi-√vāñch — desires) · शाश्वतान् (acc. pl. m. — eternal; printed शाश्चतान्)
 
 **Imagery, sound & craft:** Five suns of gold appear on the horizon like a rescue party arriving by light.
 
@@ -218,7 +218,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Yayāti answers the five golden chariots will bear them all aloft; poised on high, they blaze like tongues of fire.
 
-**Word-by-word:** *yuṣmān ete vahiṣyanti* (these will bear you all) · *rathāḥ pañca hiraṇmayāḥ* (five golden chariots) · *uccaiḥ santaḥ prakāśante* (poised on high, shining) · *jvalantaḥ agni-śikhāḥ iva* (blazing like tongues of fire)
+**Word-by-word:** युष्मान् (acc. pl. — you) · एते (nom. pl. m. — these) · वहिष्यन्ति (fut. 3 pl. of √vah — will carry) · रथाः (nom. pl. m. — chariots) · पञ्च (nom. pl. m. — five) · हिरण्मयाः (nom. pl. m. — golden) · उच्चैः (indecl. — high) · सन्तः (nom. pl. m. — being) · प्रकाशन्ते (pres. 3 pl. of pra-√kāś — shine) · ज्वलन्तः (nom. pl. m. pres. ptc. of √jval — blazing) · अग्निशिखाः (nom. pl. f. — flames of fire: अग्नि + शिखा) · इव (indecl. — like)
 
 **Imagery, sound & craft:** The chariots shine like flame-tongues — fire that lifts instead of burns.
 
@@ -236,7 +236,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Vaiśampāyana turns to that great Aśvamedha ordained of old by the Self-Born Brahmā, the limbs of the sacrificial steed duly carved in order.
 
-**Word-by-word:** *aśvamedhe mahāyajñe* (at the great Aśvamedha sacrifice) · *svayambhu-vihite purā* (ordained of old by the Self-Born) · *hayasya yāni ca aṅgāni* (the limbs of the steed) · *saṃnikṛtya yathākramam* (having duly carved in due order)
+**Word-by-word:** अश्वमेधे (loc. sg. m. — in the Aśvamedha) · महायज्ञे (loc. sg. m. — great sacrifice: महा + यज्ञ) · स्वयंभुविहिते (loc. sg. m. — established by the self-born: स्वयंभु + हित) · पुरा (indecl. — formerly) · हयस्य (gen. sg. m. — of the horse) · यानि (nom. pl. n. — which) · च (indecl. — and) · अङ्गानि (nom. pl. n. — limbs) · संनिकृत्य (gerund — having cut) · यथाक्रमम् (indecl. — in order)
 
 **Imagery, sound & craft:** The store cell (repaired whole-verse) opens the long flashback: the cut limbs laid in order.
 
@@ -252,7 +252,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** The Hotṛ, Adhvaryu, Udgātṛ, and the Brahman with them — all sixteen officiating priests — cast oblations into the consecrated fire according to the rite.
 
-**Word-by-word:** *hotā adhvaryuḥ atha udgātā* (Hotṛ, Adhvaryu, Udgātṛ) · *brahmaṇā saha* (with the Brahman) · *bhārata* (O Bhārata) · *agnau prāsyanti vidhivat* (cast into the fire according to rite) · *samastāḥ ṣoḍaśa ṛtvijaḥ* (all sixteen officiating priests)
+**Word-by-word:** होता (nom. sg. m. — Hotṛ; printed होताऽ) · अध्वर्युः (nom. sg. m. — Adhvaryu) · अथ (indecl. — then) · उद्गाता (nom. sg. m. — Udgātṛ) · ब्रह्मणा (instr. sg. m. — with the Brahma priest) · सह (indecl. — together) · भारत (voc. sg. m. — O Bhārata) · अग्नौ (loc. sg. m. — into fire) · प्रास्यन्ति (pres. 3 pl. of pra-√as — throw) · विधिवत् (indecl. — according to rule) · समस्ताः (nom. pl. m. — all) · षोडश (nom. pl. m. — sixteen) · ऋत्विजः (nom. pl. m. — officiating priests)
 
 **Imagery, sound & craft:** Sixteen priests move as one body feeding one flame.
 
@@ -268,7 +268,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Even the most sinful mortals on earth who inhaled the fragrance of that sacrificial smoke were freed from sin and purified in that very instant.
 
-**Word-by-word:** *dhūma-gandhaṃ ca pāpiṣṭhāḥ* (even the most sinful) · *ye jighranti narāḥ bhuvi* (mortals on earth who inhale) · *vimukta-pāpāḥ pūtāḥ te* (freed from sin, purified) · *tat-kṣaṇena abhavan narāḥ* (they became in that very instant)
+**Word-by-word:** धूमगन्धम् (acc. sg. m. — smell of smoke: धूम + गन्ध) · च (indecl. — and) · पापिष्ठाः (nom. pl. m. — most sinful) · ये (nom. pl. m. — who) · जिघ्रन्ति (pres. 3 pl. of √ghrā — smell) · नराः (nom. pl. m. — men) · भुवि (loc. sg. f. — on earth) · विमुक्तपापाः (nom. pl. m. — freed from sin: विमुक्त + पाप) · पूताः (nom. pl. m. — purified) · ते (nom. pl. m. — they) · क्षणेन (instr. sg. m. — in a moment; printed त्क्षणेन) · अभवन् (imperf. 3 pl. of √bhū — became) · नराः (nom. pl. m. — men)
 
 **Imagery, sound & craft:** Purification travels on fragrance — grace inhaled, not earned.
 
@@ -284,7 +284,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** In that interval Mādhavī, rich in austerity, her limbs draped in deerskin, robed in the hide of the forest deer, appeared at the sacrifice.
 
-**Word-by-word:** *etasmin antare ca eva* (in that very interval) · *mādhavī sā tapodhanā* (Mādhavī, rich in austerity) · *mṛga-carma-parīta-aṅgī* (limbs draped in deerskin) · *paridhāya mṛga-tvacam* (robed in the hide of the forest deer)
+**Word-by-word:** एतस्मिन् (loc. sg. m. — in this) · अन्तरे (loc. sg. m. — interval; printed एतस्मिन्न्तरे) · च (indecl. — and) · एव (indecl. — indeed) · माधवी (nom. sg. f. — Mādhavī) · सा (nom. sg. f. — she) · तपोधना (nom. sg. f. — rich in austerity: तपस् + धन) · मृगचर्मपरीताङ्गी (nom. sg. f. — whose body is wrapped in deerskin: मृगचर्म + परीत + अङ्गी) · परिधाय (gerund of pari-√dhā — having worn) · मृगत्वचम् (acc. sg. f. — deer skin: मृग + त्वच्)
 
 **Imagery, sound & craft:** Mādhavī enters in deerskin — ascetic dress against the priests' bright order.
 
@@ -302,7 +302,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Moving among deer, living on deer fare, she entered the sacrificial enclosure amidst herds of deer, filled with great wonder.
 
-**Word-by-word:** *mṛgaiḥ paricarantī sā* (moving in the company of deer) · *mṛga-āhāra-viceṣṭitā* (living on the fare of deer) · *yajña-vāṭaṃ mṛga-gaṇaiḥ praviśya* (having entered the enclosure with herds of deer) · *bhṛśa-vismitā* (filled with great wonder)
+**Word-by-word:** मृगैः (instr. pl. m. — with deer) · परिचरन्ती (nom. sg. f. pres. ptc. of pari-√car — moving about) · सा (nom. sg. f. — she) · मृगाहारविचेष्टिता (nom. sg. f. — behaving like deer in food: मृग + आहार + विचेष्टित) · यज्ञवाटम् (acc. sg. m. — sacrificial enclosure: यज्ञ + वाट) · मृगगणैः (instr. pl. m. — with herds of deer: मृग + गण) · प्रविश्य (gerund of pra-√viś — having entered) · भृशविस्मिता (nom. sg. f. — greatly astonished: भृश + विस्मिता)
 
 **Imagery, sound & craft:** She crosses into the rite the way deer cross — as one of the herd.
 
@@ -318,7 +318,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Inhaling the fragrance of the sacrificial smoke, she wandered with the deer through the sacrificial ground and beheld those unconquered sons of hers.
 
-**Word-by-word:** *āpighrāyantī dhūma-gandhaṃ* (inhaling the smoke's fragrance) · *mṛgaiḥ eva cacāra sā* (she wandered with the deer themselves) · *yajña-vāṭam aṭantī sā* (wandering the sacrificial ground) · *putrān tān aparājitān* (those unconquered sons of hers)
+**Word-by-word:** आपघ्रायन्ती (nom. sg. f. pres. ptc. of āpa-√ghrā — smelling) · धूमगन्धम् (acc. sg. m. — smell of smoke) · मृगैः (instr. pl. m. — with deer) · एव (indecl. — indeed) · चचार (perf. 3 sg. of √car — moved) · सा (nom. sg. f. — she) · यज्ञवाटम् (acc. sg. m. — sacrificial enclosure) · अटन्ती (nom. sg. f. pres. ptc. of √aṭ — roaming) · सा (nom. sg. f. — she) · पुत्रान् (acc. pl. m. — sons) · तान् (acc. pl. m. — those) · अपराजितान् (acc. pl. m. — unconquered)
 
 **Imagery, sound & craft:** She breathes the purifying smoke like any sinner in v.16 — and sees her sons.
 
@@ -334,7 +334,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Witnessing the sacrifice's majesty, Mādhavī was filled with joy — when suddenly she saw Yayāti, son of Nahuṣa, suspended without touching the earth.
 
-**Word-by-word:** *…pyantī yajña-māhātmyaṃ* (beholding the sacrifice's majesty — print fragment opening) · *mudaṃ lebhe ca mādhavī* (Mādhavī obtained joy) · *yadā* (when) · *asaṃspṛśantaṃ vasudhāṃ* (not touching the earth) · *yayātiṃ nāhuṣam* (Yayāti, son of Nahuṣa)
+**Word-by-word:** प्यन्ती (printed; fragment — ?) · यज्ञमाहात्म्यम् (acc. sg. n. — greatness of the sacrifice: यज्ञ + माहात्म्य) · मुदम् (acc. sg. f. — joy) · लेभे (perf. 3 sg. of √labh — obtained) · च (indecl. — and) · माधवी (nom. sg. f. — Mādhavī) · असंस्पृशन्तम् (acc. sg. m. — not touching: अ + संस्पृशत्) · वसुधाम् (acc. sg. f. — earth) · ययातिम् (acc. sg. m. — Yayāti) · नाहुषम् (acc. sg. m. — son of Nahuṣa) · यदा (indecl. — when)
 
 **Imagery, sound & craft:** Joy, then the sight: her father hanging in air, not touching earth — held, not fallen.
 

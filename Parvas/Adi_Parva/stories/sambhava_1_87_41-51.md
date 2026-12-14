@@ -20,7 +20,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** Charity, austerity, truth, *dharma*, modesty, splendour, forbearance, gentleness, and cherishing-will — O king, these immeasurable [virtues] abide in the intellect of matchless King Śibi.
 
-**Word-by-word:** *dānaṃ tapaḥ satyam atha api dharmaḥ hīḥ śrīḥ kṣamā saumyam atho vidhitsā* (charity, austerity, truth, and *dharma* too, modesty, splendour, forbearance, gentleness, and the will to cherish) · *rājan etāny aprameyāṇi rājñaḥ śibeḥ sthitāny apratimasya buddhyā* (O king, these immeasurable [virtues] abide in the intellect of matchless King Śibi).
+**Word-by-word:** दानम् (nom. sg. n. — giving) · तपः (nom. sg. n. — austerity) · सत्यम् (nom. sg. n. — truth) · अथ (indecl. — then) · अपि (indecl. — also) · धर्मः (nom. sg. m. — dharma) · ह्रीः (nom. sg. f. — modesty; printed हीः) · श्रीः (nom. sg. f. — prosperity) · क्षमा (nom. sg. f. — patience) · सौम्यम् (nom. sg. n. — gentleness) · अथो (indecl. — and now) · विधित्सा (nom. sg. f. — desire to act) · राजन् (voc. sg. m. — O king) · एतानि (nom. pl. n. — these) · अप्रमेयाणि (nom. pl. n. — immeasurable) · राज्ञः (gen. sg. m. — of the king) · शिबेः (gen. sg. m. — of Śibi) · स्थितानि (nom. pl. n. — established) · अप्रतिमस्य (gen. sg. m. — of the unequalled) · बुद्ध्या (instr. sg. f. — by intelligence; printed बुद्भ्या)
 
 **Imagery, sound & craft:** The long rolling line strings nine abstract nouns like beads — *dāna, tapas, satya, dharma, hrī, śrī, kṣamā, saumya, vidhitsā* — then lands them all in one intellect.
 
@@ -34,7 +34,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** Because he is thus-conducted and devoted to modesty, therefore Śibi indeed outstripped [all] by chariot.
 
-**Word-by-word:** *evaṃ vṛtto hī-niṣevaś ca yasmāt* (because thus-conducted and devoted to modesty) · *tasmāc śibir atyagād vai rathena* (therefore Śibi indeed outstripped [all] with his chariot).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The single-line verse is a verdict-formula: conduct (*vṛtta*) and devotion (*niṣeva*) stated, consequence drawn with *tasmāt*, "therefore."
 
@@ -50,7 +50,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** Then Aṣṭaka again questioned his Indra-like maternal grandfather, out of wonder.
 
-**Word-by-word:** *atha aṣṭakaḥ punar eva anvapṛcchan mātāmahaṃ kautukena indra-kalpam* (then Aṣṭaka again questioned [his] maternal grandfather, Indra-like, out of wonder).
+**Word-by-word:** अथ (indecl. — then) · अष्टकः (nom. sg. m. — Aṣṭaka) · पुनः (indecl. — again) · एव (indecl. — indeed) · अन्वपृच्छत् (imperf. 3 sg. of anu-√prach — asked; printed अन्वपृच्छन्) · मातामहम् (acc. sg. m. — maternal grandfather) · कौतुकेन (instr. sg. n. — with curiosity) · इन्द्रकल्पम् (acc. sg. m. — like Indra)
 
 **Imagery, sound & craft:** *Kautukena*, "out of wonder," names the motive the whole ascent has been building: the race explained, the man still unexplained.
 
@@ -64,7 +64,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** I ask you, lord of men — speak truth: whence are you, who are you, whose son? What was done by you — no other doer of it in the world, Kṣatriya or Brahmin, besides you.
 
-**Word-by-word:** *pṛcchāmi tvāṃ nṛpate brūhi satyaṃ kutaś ca kaś cāsi sutaś ca kasya* (I ask you, lord of men, speak the truth: whence, who are you, and whose son?) · *kṛtaṃ tvayā yad dhi na tasya kartā loke tvad anyaḥ kṣatriyo brāhmaṇo vā* (what was done by you — of that no other doer in the world, Kṣatriya or Brahmin, besides you).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** Three interrogatives in a row — whence, who, whose son — press identity from origin, person, and parentage at once.
 
@@ -78,7 +78,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** I am Yayāti, Nahuṣa's son, Pūru's father; here I was a universal sovereign. A hidden matter I speak to my own people openly: I am your maternal grandfather.
 
-**Word-by-word:** *yayātir asmi nahuṣasya putraḥ puroḥ pitā sārvabhaumas tv ihāsam* (I am Yayāti, son of Nahuṣa, father of Pūru; here I was a universal sovereign) · *guhyaṃ ca arthaṃ māmakebhyo bravīmi mātāmaho 'haṃ bhavatāṃ prakāśam* (and a hidden matter I speak openly to my own: I am your maternal grandfather).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Guhyam … prakāśam* — "hidden … openly" — the verse performs the disclosure it describes, secrecy converted to speech in one line.
 
@@ -94,7 +94,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** Having conquered all this earth, having given [it] to Brahmins, he departed for the forest; a hundred handsome sacrificial steeds — then the gods become sharers in merit.
 
-**Word-by-word:** *sarvām imāṃ pṛthivīṃ nirjigāya dattvā pratasthe vipinaṃ brāhmaṇebhyaḥ* (having conquered all this earth, having given [it] to Brahmins, he departed for the forest) · *medhyān aśvān eka-śatān surūpāṃs tadā devāḥ puṇya-bhājo bhavanti* (a hundred handsome sacrificial steeds — then the gods become sharers in merit, as printed).
+**Word-by-word:** सर्वाम् (acc. sg. f. — all) · इमाम् (acc. sg. f. — this) · पृथिवीम् (acc. sg. f. — earth) · निर्जिगाय (perf. 3 sg. of nis-√ji — conquered) · दत्त्वा (gerund of √dā — having given) · प्रतस्थे (perf. 3 sg. of pra-√sthā — departed) · विपिनम् (acc. sg. n. — forest) · ब्राह्मणेभ्यः (dat. pl. m. — to the Brahmins) · मेध्यान् (acc. pl. m. — fit for sacrifice) · अश्वान् (acc. pl. m. — horses) · एकशतान् (acc. pl. m. — one hundred and one) · सुरूपान् (acc. pl. m. — beautiful; printed सुरूपांश्) · तदा (indecl. — then) · देवाः (nom. pl. m. — gods) · पुण्यभाजः (nom. pl. m. — sharers of merit: पुण्य + भाज्) · भवन्ति (pres. 3 pl. of √bhū — become)
 
 **Imagery, sound & craft:** The absolutives pile up — conquered, given, departed — three participles for one life's arc: empire, gift, forest.
 
@@ -108,7 +108,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** I gave to Brahmins this whole earth complete with conveyances — with cattle, gold, and chief riches; in that age I gave cows by the hundred *arbudas*.
 
-**Word-by-word:** *adām ahaṃ pṛthivīṃ brāhmaṇebhyaḥ pūrṇām imām akhilāṃ vāhanena* (I gave to Brahmins this whole earth, complete with conveyances) · *gobhiḥ suvarṇena dhanaiś ca mukhyais tadā adadaṃ gāḥ śatam arbudāni* (with cattle, gold, and chief riches — in that age I gave cows, a hundred *arbudas*).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Pūrṇām akhilām*, "whole, entire," insists on totality: not parcels but the earth with everything on it, conveyed.
 
@@ -124,7 +124,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** By my truth heaven and earth [stand], and likewise fire blazes among mortals. Never has my word been uttered in vain; the good indeed honour truth.
 
-**Word-by-word:** *satyena me dyauś ca vasundharā ca tathaiva agnir jvalate mānuṣeṣu* (by my truth heaven and earth [stand], and likewise fire blazes among mortals) · *na me vṛthā vyāhatam eva vākyaṃ satyaṃ hi santaḥ pratipūjayanti* (never has my word been uttered in vain; the good indeed honour truth).
+**Word-by-word:** सत्येन (instr. sg. n. — by truth) · मे (gen. sg. — my) · द्यौः (nom. sg. f. — heaven) · च (indecl. — and) · वसुन्धरा (nom. sg. f. — earth) · च (indecl. — and) · तथा (indecl. — likewise) · एव (indecl. — indeed) · अग्निः (nom. sg. m. — fire) · ज्वलते (pres. 3 sg. of √jval — blazes) · मानुषेषु (loc. pl. m. — among men) · न (indecl. — not) · मे (gen. sg. — my) · वृथा (indecl. — in vain) · व्याहतम् (nom. sg. n. — contradicted) · एव (indecl. — indeed) · वाक्यम् (nom. sg. n. — speech) · सत्यम् (nom. sg. n. — truth) · हि (indecl. — for) · सन्तः (nom. pl. m. — the good) · प्रतिपूजयन्ति (pres. 3 pl. of prati-√pūj — honour)
 
 **Imagery, sound & craft:** Cosmos, earth, and hearth-fire are listed as truth's dependents: *satya* is the load-bearing member of the world's furniture.
 
@@ -138,7 +138,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** Whatever truth I declare here, O Aṣṭaka, and likewise to Pratardana and the son of Oṣadaśva — all worlds, sages, and gods are to be honoured through truth: thus [is] my mind's settled [thought].
 
-**Word-by-word:** *yad aṣṭaka prabravīmi iha satyaṃ pratardanaṃ ca auṣadaśviṃ tathaiva* (whatever truth I declare here, O Aṣṭaka, and likewise Pratardana and the son of Oṣadaśva) · *sarve ca lokā munayaś ca devāḥ satyena pūjyā iti me mano-gatam* (and all worlds, sages, and gods are to be honoured through truth — thus is my settled conviction).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** The hearers are named — Aṣṭaka, Pratardana, the Oṣadaśva son — then universalized: worlds, sages, gods. Audience widens even as the verse closes.
 
@@ -154,7 +154,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** Whoever, free from envy, recounts to foremost twice-born [Brahmins] the [tale of] all of us heaven-conquerors as it occurred, he shall obtain shared-abode with us.
 
-**Word-by-word:** *yo naḥ svarga-jitaḥ sarvān yathā-vṛttaṃ nivedayet* (whoever recounts [the tale of] all of us heaven-conquerors as it occurred) · *anasūyur dvija-agrebhyaḥ sa labhen naḥ sa-lokatām* (free from envy, to foremost twice-born — he shall obtain shared abode with us).
+**Word-by-word:** यः (nom. sg. m. — who) · नः (gen. pl. — our) · स्वर्गजितः (acc. pl. m. — who won heaven: स्वर्ग + जित्) · सर्वान् (acc. pl. m. — all) · यथावृत्तम् (indecl. — as it happened) · निवेदयेत् (opt. 3 sg. of ni-√vid — would report) · अनसूयुः (nom. sg. m. — free from envy) · द्विजाग्रेभ्यः (dat. pl. m. — to the chief twice-born: द्विज + अग्र; printed द्रिजाग्रेभ्यः) · सः (nom. sg. m. — he) · लभेत् (opt. 3 sg. of √labh — would obtain; printed लभेन्) · नः (gen. pl. — our) · सलोकताम् (acc. sg. f. — common world: स + लोक + ता)
 
 **Imagery, sound & craft:** *Yathā-vṛttam*, "as it occurred," sets the storyteller's standard: faithful recounting, envy-free, is itself a heaven-winning act.
 
@@ -168,7 +168,7 @@ Yayāti explains Śibi's precedence: charity, austerity, Truth, and Dharma too, 
 
 **What happens:** Vaiśampāyana said: thus that great-souled king, exceedingly, delivered by his own daughter's sons, O crusher of foes — having abandoned the earth, of deeds of utmost munificence — pervading the earth with deeds, went to heaven.
 
-**Word-by-word:** *vaiśaṃpāyana uvāca evaṃ rājā sa mahātmā hy atīva sva-dauhiterais tārito 'mitra-sāha* (Vaiśampāyana said: thus that great-souled king, exceedingly delivered by his own daughter's sons, O crusher of foes) · *tyaktvā mahīṃ parama-udāra-karmā svargaṃ gataḥ karmabhir vyāpya pṛthvīm* (having abandoned the earth, of deeds of utmost munificence, having pervaded the earth with deeds, went to heaven).
+**Word-by-word:** No Sanskrit printed for this verse in the source file; gloss omitted.
 
 **Imagery, sound & craft:** *Karmabhir vyāpya pṛthvīm*, "having pervaded the earth with deeds," answers giving-away with filling: the earth he gave away is the earth his acts pervade.
 

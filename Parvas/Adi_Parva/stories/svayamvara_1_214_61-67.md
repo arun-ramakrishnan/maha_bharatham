@@ -18,7 +18,7 @@
 **Translation:** “Pleased at heart, the God of Gods spoke to her again these auspicious words: ‘Five times have you said to me, “Grant me a husband!”
 
 **What happens:** The pleased god of gods tells the maiden that she has five times asked him for a husband.
-**Word-by-word:** तां देवदेवः प्रीतात्मा पुनः प्राह शुभं वचः पञ्चकृत्वः त्वया उक्तः अहं पतिं देहि इति वै पुनः (printed पञ्चकृत्वस्त्वयोक्तोऽहं) — the god of gods, pleased at heart, said to her again the auspicious word: “I have been addressed by you five times with ‘give me a husband’”
+**Word-by-word:** ताम् (acc. sg. f. — her) · देवदेवः (nom. sg. m. — god of gods) · प्रीतात्मा (nom. sg. m. — pleased in soul: प्रीत + आत्मन्) · पुनः (indecl. — again) · प्राह (perf. 3 sg. of √brū — said) · शुभम् (acc. sg. n. — auspicious) · वचः (acc. sg. n. — speech) · पञ्चकृत्वः (indecl. — five times) · त्वया (instr. sg. — by you) · उक्तः (nom. sg. m. — addressed) · अहम् (nom. sg. — I) · पतिम् (acc. sg. m. — husband) · देहि (imper. 2 sg. of √dā — give) · इति (indecl. — thus) · वै (indecl. — indeed) · पुनः (indecl. — again)
 **Imagery, sound & craft:** पञ्चकृत्वः, “five times,” is the pivot of the whole explanation, and the verse repeats her request as a quotation, so the number is heard rather than argued.
 **The human moment:** Śiva is not mocking her; he is showing her that she got exactly what she kept asking for, which is both fair and a little mischievous.
 **Significance:** It supplies the causal link between her repeated wish and the five-husband destiny, completing the precedent.
@@ -30,7 +30,7 @@
 **Translation:** “‘So shall it come to pass, O gracious one—may all be well with your word! When you have entered another body, all of this shall be fulfilled.’
 
 **What happens:** Śiva confirms it: so it will be, and when she takes another body everything will be fulfilled.
-**Word-by-word:** तत् तथा भविता भद्रे वचः तत् भद्रम् अस्तु ते देहम् अन्यं गतायाः ते सर्वम् एतत् भविष्यति (printed एतद्धविष्यति) — so it shall be, O blessed one; may that word be auspicious for you; when you have gone to another body, all this shall be
+**Word-by-word:** तत् (nom. sg. n. — that) · तथा (indecl. — so) · भविता (fut. 3 sg. of √bhū — will be) · भद्रे (voc. sg. f. — O good one) · वचः (nom. sg. n. — speech) · तत् (nom. sg. n. — that) · भद्रम् (nom. sg. n. — auspicious) · अस्तु (imper. 3 sg. — let it be) · ते (gen. sg. — to you) · देहम् (acc. sg. m. — body) · अन्यम् (acc. sg. m. — another) · गतायाः (gen. sg. f. — gone) · ते (gen. sg. — your) · सर्वम् (nom. sg. n. — all) · एतत् (nom. sg. n. — this) · भविष्यति (fut. 3 sg. of √bhū — will come about; printed हविष्यति)
 **Imagery, sound & craft:** भविता … भविष्यति frame the verse with “shall be,” and भद्रम् अस्तु ते is a blessing inserted between promise and condition. देहम् अन्यं, “another body,” is the technical hinge of rebirth.
 **The human moment:** A girl is told that her wish will be honoured only in a future life, which is both a consolation and a postponement.
 **Significance:** It explains why the five-husband destiny belongs to Draupadī rather than to the maiden herself, and ties the two lives together.
@@ -42,7 +42,7 @@
 **Translation:** “O Drupada, that very maiden has been born as your goddess-like daughter, blameless Kṛṣṇā Pārṣatī, ordained to be the wife of the five.”
 
 **What happens:** Vyāsa identifies the maiden of the story with Drupada’s daughter Kṛṣṇā, the blameless Pārṣatī ordained as wife of the five.
-**Word-by-word:** द्रुपद एषा हि सा जज्ञे सुता वै देवरूपिणी पञ्चानां विहिता पत्नी कृष्णा पार्षती अनिन्दिता (printed द्रुपदैषा) — O Drupada, she indeed was born as this goddess-formed daughter, Kṛṣṇā Pārṣatī, blameless, ordained wife of the five
+**Word-by-word:** द्रुपदस्य (gen. sg. m. — of Drupada; printed द्रुपदैषा combining with एषा) · एषा (nom. sg. f. — this) · हि (indecl. — for) · सा (nom. sg. f. — she) · जज्ञे (perf. 3 sg. pass. of √jan — was born) · सुता (nom. sg. f. — daughter) · वै (indecl. — indeed) · देवरूपिणी (nom. sg. f. — of divine form: देव + रूपिन्) · पञ्चानाम् (gen. pl. m. — of five) · विहिता (nom. sg. f. — ordained) · पत्नी (nom. sg. f. — wife) · कृष्णा (nom. sg. f. — Kṛṣṇā) · पार्षती (nom. sg. f. — daughter of Pṛṣata) · अनिन्दिता (nom. sg. f. — blameless)
 **Imagery, sound & craft:** एषा … सा, “this one … that one,” is the grammar of recognition, and the epithet पार्षती keeps her paternal line in view even while she is being called a goddess.
 **The human moment:** The father is being told that the girl he raised is the heroine of a story he just heard, which is the epic’s standard way of making a family extraordinary.
 **Significance:** It is the final identification of the sage’s daughter with Draupadī, closing the second precedent.
@@ -54,7 +54,7 @@
 **Translation:** “She herself, becoming Nālāyanī of matchless beauty upon earth and taking Maudgalya as her husband, had sought that boon from Śiva.
 
 **What happens:** Vyāsa says she became Nālāyanī, matchless in beauty, took Maudgalya as husband, and sought the boon from Śiva.
-**Word-by-word:** सा एव नालायनी भूत्वा रूपेण अप्रतिमा भुवि मौद्गल्यं पतिम् आस्थाय शिवात् वरम् अभीप्सती (printed मौद्रल्यं … शिवाद्धरमभीप्सती) — she herself, becoming Nālāyanī, matchless in beauty on earth, having taken Maudgalya as husband, desiring a boon from Śiva
+**Word-by-word:** सा (nom. sg. f. — she) · एव (indecl. — indeed) · नालायनी (nom. sg. f. — Nālāyanī) · भूत्वा (gerund of √bhū — having become) · रूपेण (instr. sg. n. — in form) · अप्रतिमा (nom. sg. f. — incomparable) · भुवि (loc. sg. f. — on earth) · मौद्रल्यम् (acc. sg. m. — Moudgalya? printed मौद्रल्यं, corrupt) · पतिम् (acc. sg. m. — husband) · आस्थाय (gerund of ā-√sthā — having taken) · शिवात् (abl. sg. m. — from Śiva) · वरम् (acc. sg. m. — boon; printed हरम्) · अभीप्सती (nom. sg. f. pres. ptc. of abhi-√āp desid. — desiring)
 **Imagery, sound & craft:** सा एव, “she herself,” yokes this tale to the Nālāyanī story of 212–213, and अप्रतिमा, “matchless,” is the beauty epithet that survives rebirth.
 **The human moment:** The verse makes one woman the subject of her own long history, across husbands and bodies, which is both grand and a little lonely.
 **Significance:** It stitches the two great former-life narratives, Maudgalya’s wife and Śiva’s boon, into a single identity behind Draupadī.
@@ -66,7 +66,7 @@
 **Translation:** “This divine secret has been revealed to you, O best of kings; it must never be disclosed to anyone, for this is a hidden mystery of the gods.
 
 **What happens:** Vyāsa tells Drupada that he has heard a divine secret and must not repeat it to anyone.
-**Word-by-word:** एतत् देवरहस्यं ते श्रावितं राजसत्तम न आख्यातव्यं कस्यचित् वै देवगुह्यम् इदं यतः (printed श्रावितं) — this divine secret has been caused to be heard by you, O best of kings; it must not be told to anyone, since this is a god-secret
+**Word-by-word:** एतत् (acc. sg. n. — this) · देवरहस्यम् (nom. sg. n. — divine secret: देव + रहस्य) · ते (gen. sg. — to you) · श्रावितम् (nom. sg. n. — heard) · राजसत्तम (voc. sg. m. — best of kings) · न (indecl. — not) · आख्यातव्यम् (nom. sg. n. gerundive of ā-√khyā — to be told) · कस्यचित् (gen. sg. m. — to anyone) · वै (indecl. — indeed) · देवगुह्यम् (nom. sg. n. — divine mystery: देव + गुह्य) · इदम् (nom. sg. n. — this) · यतः (indecl. — since)
 **Imagery, sound & craft:** श्रावितम् is causative, “made to hear,” and देवगुह्यम् is a strong term for something hidden among the gods. The prohibition न आख्यातव्यम् is absolute.
 **The human moment:** A father is given a truth about his daughter but forbidden to speak it, which is a lonely kind of knowledge.
 **Significance:** It marks the explanation as esoteric within the story itself, which helps account for why the five-husband marriage is so little discussed in the world.
@@ -78,7 +78,7 @@
 **Translation:** “Heavenly Śrī herself has sprung forth in your great sacrifice for the sake of the Pāṇḍavas; having practiced fierce austerities here, she has come to be your daughter.
 
 **What happens:** Vyāsa says heavenly Śrī rose in Drupada’s sacrifice for the Pāṇḍavas’ sake, practised fierce austerity, and became his daughter.
-**Word-by-word:** स्वर्गश्रीः पाण्डवार्थं तु समुत्पन्ना महामखे सा इह तप्त्वा तपः घोरं दुहितृत्वं तव आगता (printed सेह … तवागता) — heavenly Śrī arose in the great sacrifice for the sake of the Pāṇḍavas; having practised fierce austerity here, she came to daughterhood of you
+**Word-by-word:** स्वर्गश्रीः (nom. sg. f. — heavenly fortune: स्वर्ग + श्री) · पाण्डवार्थम् (indecl. — for the Pāṇḍavas' sake: पाण्डव + अर्थ) · तु (indecl. — but) · समुत्पन्ना (nom. sg. f. — arisen) · महामखे (loc. sg. m. — in the great sacrifice: महा + मख) · सा (nom. sg. f. — she) · इह (indecl. — here; printed सेह) · तप्त्वा (gerund of √tap — having performed) · तपः (acc. sg. n. — austerity) · घोरम् (acc. sg. n. — fierce) · दुहितृत्वम् (acc. sg. n. — daughterhood: दुहितृ + त्व) · तव (gen. sg. — your) · आगता (nom. sg. f. — come)
 **Imagery, sound & craft:** स्वर्गश्रीः and महामखे tie her to the ritual fire where Drupada found her, and दुहितृत्वम्, “daughterhood,” is an abstract noun that makes the relationship sound like an office as much as a love.
 **The human moment:** Drupada is told that his daughter was born for someone else’s sake, which is both an honour and a strange dispossession.
 **Significance:** It states that the marriage serves the Pāṇḍavas specifically, so the whole episode is a segment of their destiny rather than of Drupada’s.
@@ -90,7 +90,7 @@
 **Translation:** “That very radiant goddess, cherished by the gods, has been created by the Self-Born Brahmā Himself as a celestial consort to be the one wife of the five through her own former deed. Having heard this, O King Drupada, do as you desire!”
 
 **What happens:** Vyāsa concludes that the radiant goddess, dear to the gods, was made by Brahmā himself as a divine consort and one wife for the five because of her own past deed, and tells Drupada to act as he wishes.
-**Word-by-word:** सा एषा देवी रुचिरा देवजुष्टा पञ्चानाम् एका स्वकृतेन इह कर्मणा (printed सैषा) — this radiant goddess, cherished by the gods, one for the five through her own deed here · सृष्टा स्वयं देवपत्नी स्वयंभुवा श्रुत्वा राजन् द्रुपद इष्टं कुरु (printed कुरुष्च) — created by the Self-born Brahmā himself as a divine consort; having heard, O King Drupada, do what you desire
+**Word-by-word:** सा (nom. sg. f. — she) · एषा (nom. sg. f. — this) · देवी (nom. sg. f. — goddess) · रुचिरा (nom. sg. f. — lovely) · देवजुष्टा (nom. sg. f. — favoured by gods: देव + जुष्ट) · पञ्चानाम् (gen. pl. m. — of five) · एका (nom. sg. f. — one) · स्वकृतेन (instr. sg. n. — by her own) · इह (indecl. — here) · कर्मणा (instr. sg. n. — deed) · सृष्टा (nom. sg. f. — created) · स्वयम् (indecl. — herself) · देवपत्नी (nom. sg. f. — divine wife: देव + पत्नी) · स्वयंभुवा (instr. sg. m. — by the self-born) · श्रुत्वा (gerund of √śru — having heard) · राजन् (voc. sg. m. — O king) · द्रुपदेष्टम् (acc. sg. n. — Drupada's desired object? printed द्रपदेष्टं) · कुरु (imper. 2 sg. of √kṛ — do; printed कुरुष्च)
 **Imagery, sound & craft:** स्वकृतेन कर्मणा, “by her own deed,” gives her agency inside a destiny arranged by others, and देवपत्नी, “consort of the gods,” is the highest title she has yet received. The closing imperative कुरु hands the decision back to the father.
 **The human moment:** After being told what she is and what will happen, Drupada is finally allowed to choose, though his choice is really consent to a plan.
 **Significance:** The range ends granting Drupada freedom exactly where his decision has already been made by destiny, and it transitions to the marriage rites of 1.215.

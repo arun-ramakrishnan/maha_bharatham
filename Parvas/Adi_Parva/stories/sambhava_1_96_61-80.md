@@ -22,7 +22,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Abstaining from improper deeds, generous in charity, full of compassion, fearful of unrighteousness, all aspiring to the heavenly world.
 
-**Word-by-word:** *varjitāḥ kārya-karaṇaiḥ* (abstaining from improper acts) · *dāna-śīlaiḥ dayā-paraiḥ* (charity-natured, compassion-devoted) · *adharma-bhīrubhiḥ sarvaiḥ* (by all unrighteousness-fearing) · *svarga-loka-jigīṣubhiḥ* (heaven-world-desiring-to-win)
+**Word-by-word:** वर्जिता (pp. nom. sg. f. of √वृज् — freed from) · कार्यकरणैः (instr. pl. n. — with tasks and doings: कार्य + करण) · दानशीलैः (instr. pl. m. — generous: दान + शील) · दयापरैः (instr. pl. m. — devoted to compassion: दया + पर) · अधर्मभीरुभिः (instr. pl. m. — afraid of unrighteousness: अधर्म + भीरु) · सर्वैः (instr. pl. m. of सर्व — all) · स्वर्गलोकजिगीषुभिः (instr. pl. m. — desirous of conquering heaven: स्वर्गलोक + जिगीषु)
 
 **Imagery, sound & craft:** Civic virtue completed: charity, compassion, fear of unrighteousness, heaven-aspiration — the city's moral physiognomy.
 
@@ -38,7 +38,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Thronged with such citizens it resembled a second realm of Indra; in the city's very center stood the royal palace,
 
-**Word-by-word:** *evaṃ-vidha-jana-upetam* (such-people-thronged) · *indra-lokam iva aparam* (like a second Indra-world) · *tasmin nagara-madhye tu* (in that city's midst) · *rāja-veśma pratiṣṭhitam* (the royal palace stood established)
+**Word-by-word:** एवंविधजनोपेतम् (acc. sg. m. — furnished with such people: एवम् + विध + जन + उपेत) · इन्द्रलोकम् (printed इन्द्रलोकमिवापरं, split इन्द्रलोकम्; acc. sg. m. — Indra's world) · इव (indecl. — like) · अपरम् (acc. sg. m. — another) · तस्मिन् (loc. sg. n. of तद् — in that) · नगरमध्ये (loc. sg. n. — in the midst of the city: नगर + मध्य) · तु (indecl. — but) · राजवेश्म (nom. sg. n. — king's palace: राज + वेश्म) · प्रतिष्ठितम् (pp. nom. sg. n. — established)
 
 **Imagery, sound & craft:** A second Indra-realm thronged inside walls; the palace at the center as its axis.
 
@@ -54,7 +54,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** resembling Indra's abode, overflowing with stores of wealth; in its midst was a divine assembly hall adorned with manifold gems.
 
-**Word-by-word:** *indra-sadma-pratīkāśaṃ* (Indra-abode-likening) · *sampūrṇa vitta-saṃcayaiḥ* (wealth-stores-filled) · *tasya madhye sabhā divyā* (in its midst a divine hall) · *nānā-ratna-vibhūṣitā* (manifold-gem-adorned)
+**Word-by-word:** इन्द्रसद्मप्रतीकाशम् (acc. sg. n. — resembling Indra's abode: इन्द्र + सद्म + प्रतीकाश) · संपूर्णम् (printed संपूर्ण, read संपूर्णम्; acc. sg. n. — full) · वित्तसंचयैः (instr. pl. m. — with hoards of wealth: वित्त + संचय) · तस्य (gen. sg. n. of तद् — of it) · मध्ये (loc. sg. n. — in the middle) · सभा (nom. sg. f. — assembly hall) · दिव्या (nom. sg. f. — divine) · नानारत्नविभूषिता (nom. sg. f. — adorned with various jewels: नाना + रत्न + विभूषिता)
 
 **Imagery, sound & craft:** Indra-abode likeness overflowing with wealth; the divine hall at the palace's heart.
 
@@ -70,7 +70,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** In that hall sat the royal sage, decked in all ornaments, surrounded by Brahmins, Kṣatriyas, and counselors as well,
 
-**Word-by-word:** *tasyāṃ sabhāyāṃ rājarṣiḥ* (in that hall the royal sage) · *sarva-alaṅkāra-bhūṣitaḥ* (all-ornament-adorned) · *brāhmaṇaiḥ kṣatriyaiś ca api* (by Brahmins and Kṣatriyas) · *mantribhiḥ ca api saṃvṛtaḥ* (and by counselors surrounded)
+**Word-by-word:** तस्याम् (loc. sg. f. of तद् — in that) · सभायाम् (loc. sg. f. — assembly) · राजर्षिः (nom. sg. m. — king-sage: राज + ऋषि) · सर्वालङ्कारभूषितः (nom. sg. m. — adorned with every ornament: सर्व + अलङ्कार + भूषित) · ब्राह्मणैः (printed ब्राह्माणैः; instr. pl. m. — by brahmins) · क्षत्रियैः (instr. pl. m. — by warriors) · च (printed चापि, split च अपि; indecl. — and) · अपि (indecl. — also) · मन्त्रिभिः (instr. pl. m. — with ministers) · च (printed चापि, split च अपि; indecl. — and) · अपि (indecl. — also) · संवृतः (pp. nom. sg. m. of सम् + √वृ — surrounded)
 
 **Imagery, sound & craft:** Ornament-decked royal sage ringed by Brahmins, Kṣatriyas, counselors — court as concentric circles.
 
@@ -86,7 +86,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** lauded by bards, genealogists, and panegyrists; when petitioners who had approached had their business settled and departed, he
 
-**Word-by-word:** *saṃstūyamānaḥ rājendraḥ* (lauded, the king of kings) · *sūta-māgadha-bandibhiḥ* (by bards, genealogists, panegyrists) · *kāryārthiṣu tadā abhyetya* (the business-seekers then having approached) · *kṛtvā kāryaṃ gateṣu saḥ* (business done, gone — he)
+**Word-by-word:** संस्तूयमानः (pres. pass. part. nom. sg. m. of सम् + √स्तु — being praised) · राजेन्द्रः (nom. sg. m. — king of kings: राज + इन्द्र) · सूतमागधबन्दिभिः (instr. pl. m. — by bards, panegyrists, and heralds: सूत + मागध + बन्दिन्) · कार्यार्थिषु (loc. pl. m. — among those seeking business: कार्य + अर्थिन्) · तदा (indecl. — then) · अभ्येत्य (printed तदाऽभ्येत्य, split अभ्येत्य; gerund of अभि + आ + √इ — having approached) · कृत्वा (gerund of √कृ — having done) · कार्यम् (acc. sg. n. — business) · गतेषु (loc. pl. m. of गत — among those gone) · सः (nom. sg. m. of तद् — he)
 
 **Imagery, sound & craft:** Bards laud; petitioners come and go settled; the king's ease is procedural.
 
@@ -102,7 +102,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** remained seated at ease; at that very moment the great sages, omen-skilled, heard the birds' cries and observed them.
 
-**Word-by-word:** *sukha-āsīnaḥ abhavat rājā* (the king remained at ease seated) · *tasmin kāle maharṣayaḥ* (at that moment the great sages) · *śakunānāṃ svanaṃ śrutvā* (having heard the birds' cry) · *nimitta-jñāḥ tu alakṣayan* (omen-knowers observed)
+**Word-by-word:** सुखासीनः (nom. sg. m. — seated at ease: सुख + आसीन) · अभवत् (printed अभवद्, read अभवत्; imperf. 3 sg. of √भू — became) · राजा (nom. sg. m. — king) · तस्मिन् (loc. sg. m. of तद् — in that) · काले (loc. sg. m. — time) · महर्षयः (nom. pl. m. — great sages: महा + ऋषि) · शकुन्तानाम् (printed शकुन्तानां, read शकुन्तानाम्; gen. pl. m. of शकुन्त — of birds) · स्वनम् (acc. sg. m. — sound) · श्रुत्वा (gerund of √श्रु — having heard) · निमित्तज्ञाः (nom. pl. m. — knowers of omens: निमित्त + ज्ञ) · तु (printed त्व्, split तु; indecl. — but) · अलक्षयन् (imperf. 3 pl. of लक्ष् — observed)
 
 **Imagery, sound & craft:** At ease enthroned, he never hears it — the omen-cries reach the sages outside, not the king.
 
@@ -118,7 +118,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** 'O Śakuntalā, auspicious omens appear for us! These proclaim the mission's success: surely you shall become queen, and this very day your son shall become crown prince!'
 
-**Word-by-word:** *śakuntale nimittāni śobhanāni bhavanti naḥ* (O Śakuntalā, auspicious omens are ours) · *kārya-siddhiṃ vadanti ete* (these proclaim work-success) · *dhruvaṃ rājñī bhaviṣyasi* (surely you shall be queen) · *asmin tu divase putraḥ yuvarājaḥ bhaviṣyati* (but on this day your son shall be crown prince)
+**Word-by-word:** शकुन्तले (voc. sg. f. — O Śakuntalā) · निमित्तानि (nom. pl. n. — omens) · शोभनानि (nom. pl. n. — auspicious) · भवन्ति (pres. 3 pl. of √भू — are) · नः (gen. pl. of अस्मद् — for us) · कार्यसिद्धिम् (printed कार्यसिन्द्धिं, read कार्यसिद्धिम्; acc. sg. f. — success of the undertaking: कार्य + सिद्धि) · वदन्ति (pres. 3 pl. of √वद् — say) · एते (printed वदन्त्येते, split एते; nom. pl. m. of एतद् — these) · ध्रुवम् (indecl. — certainly) · राज्ञी (nom. sg. f. — queen) · भविष्यसि (fut. 2 sg. of √भू — you will become) · अस्मिन् (printed अस्मिस्, read अस्मिन्; loc. sg. n. of इदम् — on this) · तु (indecl. — but) · दिवसे (loc. sg. m. — day) · पुत्रः (nom. sg. m. — son) · युवराजः (nom. sg. m. — crown prince: युव + राज) · भविष्यति (fut. 3 sg. of √भू — will become)
 
 **Imagery, sound & craft:** Bird-cries interpreted as prophecy: mission-success, queenship, today's crown-princeship — all in flight-sound.
 
@@ -136,7 +136,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Vaiśampāyana said: placing Śakuntalā at their head, the great sages entered the Vardhamāna city gate, resounding with musical instruments' blast.
 
-**Word-by-word:** *vardhamāna-pura-dvāraṃ* (the Vardhamāna city gate) · *tūrya-ghoṣa-nināditaṃ* (music-blast-resounding) · *śakuntalāṃ puraskṛtya* (Śakuntalā having put in front) · *viviśuḥ te maharṣayaḥ* (those great sages entered)
+**Word-by-word:** वर्धमानपुरद्वारम् (printed वर्धमानपुरद्धारं, read वर्धमानपुरद्वारम्; acc. sg. n. — gate of the growing city: वर्धमान + पुर + द्वार) · तूर्यघोषनिनादितम् (acc. sg. n. — resounded with musical instruments: तूर्य + घोष + निनादित) · शकुन्तलाम् (acc. sg. f. — Śakuntalā) · पुरस्कृत्य (gerund of पुरस् + √कृ — placing in front) · विविशुः (printed विविशुस्, read विविशुः; perf. 3 pl. of वि + √विश् — entered) · ते (nom. pl. m. of तद् — they) · महर्षयः (nom. pl. m. — great sages)
 
 **Imagery, sound & craft:** Trumpet-resounding gate; Śakuntalā placed at the head again — she leads into the city as she led the escort.
 
@@ -152,7 +152,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Onlookers praised the king's son as he entered; and the Paurava boy, as he stepped through the Vardhamāna gate,
 
-**Word-by-word:** *praviśantaṃ nṛpa-sutaṃ praśaśaṃsuḥ ca vīkṣakāḥ* (the onlookers praised the entering king's son) · *vardhamāna-pura-dvāraṃ praviśan eva pauravaḥ* (the Paurava just entering the Vardhamāna gate)
+**Word-by-word:** प्रविशन्तम् (pres. part. acc. sg. m. of प्र + √विश् — entering) · नृपसुतम् (acc. sg. m. — king's son: नृप + सुत) · प्रशशंसुः (printed प्रशशंसुश्, read प्रशशंसुः; perf. 3 pl. of प्र + √शंस् — praised) · च (indecl. — and) · वीक्षकाः (nom. pl. m. — onlookers) · वर्धमानपुरद्वारम् (printed पुरद्धारं, read पुरद्वारम्; acc. sg. n. — gate of the growing city) · प्रविशन् (pres. part. nom. sg. m. of प्र + √विश् — entering) · एव (printed न्नेव, split एव; indecl. — just) · पौरवः (nom. sg. m. — the Paurava)
 
 **Imagery, sound & craft:** Onlookers praise the entering son; the gate-crossing itself is the spectacle.
 
@@ -168,7 +168,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** filled with delight, felt himself standing in the realm of Indra.
 
-**Word-by-word:** *indra-loka-stham ātmānaṃ mene harṣa-samanvitaḥ* (delight-endowed, he held himself standing in Indra's realm)
+**Word-by-word:** इन्द्रलोकस्थम् (acc. sg. m. — abiding in Indra's world: इन्द्र + लोक + स्थ) · आत्मानम् (acc. sg. m. of आत्मन् — himself) · मेने (perf. 3 sg. middle of √मन् — considered) · हर्षसमन्वितः (nom. sg. m. — filled with joy: हर्ष + समन्वित)
 
 **Imagery, sound & craft:** Delight turns location into Indra's realm: subjective heaven at the threshold.
 
@@ -184,7 +184,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Then all the citizens, calling to one another in eagerness to see the king's son, gathered together, O Bhārata.
 
-**Word-by-word:** *tataḥ vai nāgarāḥ sarve* (then all the townsfolk) · *samāhūya parasparam* (having called one another) · *draṣṭra-kāmāḥ nṛpa-sutaṃ* (desiring to see the king's son) · *samapadyanta bhārata* (gathered, O Bhārata)
+**Word-by-word:** ततः (indecl. — then) · वै (indecl. — indeed) · नागराः (nom. pl. m. — citizens) · सर्वे (nom. pl. m. of सर्व — all) · समाहूय (gerund of सम् + आ + √ह्वे — having called together) · परस्परम् (indecl. — each other) · द्रष्टुकामाः (printed द्रष्ट्रकामा, read द्रष्टुकामाः; nom. pl. m. — desirous to see: द्रष्टुम् + काम) · नृपसुतम् (acc. sg. m. — king's son) · समपद्यन्त (imperf. 3 pl. middle of सम् + √पद् — assembled) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** Citizens summoning citizens: curiosity snowballs into a civic gathering.
 
@@ -200,7 +200,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** The citizens said: 'Like a goddess, like Śrī herself arrived in person, she shines before the throng — like Paulomī come down from Indra's heaven together with Jayanta!'
 
-**Word-by-word:** *devateva janasya agre* (like a goddess before the folk) · *bhrājate śrīḥ iva āgatā* (she shines like Śrī arrived) · *jayantena iva paulomī* (like Paulomī with Jayanta) · *indra-lokāt iha āgatā* (come here from Indra's realm)
+**Word-by-word:** देवता (nom. sg. f. — deity) · इव (printed देवतेव, split इव; indecl. — like) · जनस्य (gen. sg. m. — of the people) · अग्रे (printed जनस्याग्रे, split अग्रे; loc. sg. n. — in front) · भ्राजते (pres. 3 sg. middle of √भ्राज् — shines) · श्रीः (nom. sg. f. of श्री — splendor) · इव (printed श्रीरिवागता, split इव; indecl. — like) · आगता (pp. nom. sg. f. of आ + √गम् — come) · जयन्तेन (instr. sg. m. — with Jayanta) · इव (printed जयन्तेनेव, split इव; indecl. — like) · पौलोमी (nom. sg. f. — Paulomī/Śacī) · इन्द्रलोकात् (abl. sg. m. — from Indra's world: इन्द्र + लोक) · इह (indecl. — here) · आगता (printed इन्द्रलोकादिहागता, split आगता; pp. nom. sg. f. — come)
 
 **Imagery, sound & craft:** Goddess, Śrī, Paulomī-with-Jayanta: three divine comparisons crowd one shine.
 
@@ -218,7 +218,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Speaking thus, all addressed the great sages, bowing together before those seers of godlike splendor:
 
-**Word-by-word:** *iti bruvantaḥ te sarve* (speaking thus, all they) · *maharṣīn idam abruvan* (addressed the great sages this) · *abhivādayantaḥ sahitāḥ* (having saluted together) · *maharṣīn deva-varcasaḥ* (the god-splendored great sages)
+**Word-by-word:** इति (indecl. — thus) · ब्रुवन्तः (printed ब्रुन्तस्, read ब्रुवन्तः; pres. part. nom. pl. m. of √ब्रू — saying) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. of सर्व — all) · महर्षीन् (printed महर्षीन्, read महर्षीन्; acc. pl. m. — great sages) · इदम् (printed महर्षीनिदम्, split इदम्; acc. sg. n. — this) · अब्रुवन् (imperf. 3 pl. of √ब्रू — said) · अभिवादयन्तः (pres. part. nom. pl. m. of अभि + √वद् causative — saluting) · सहिताः (nom. pl. m. — together) · महर्षीन् (printed महर्षीन्, read महर्षीन्; acc. pl. m. — great sages) · देववर्चसः (nom. pl. m. — of divine splendor: देव + वर्चस्)
 
 **Imagery, sound & craft:** Bowing citizens address god-splendored seers: courtesy answers wonder.
 
@@ -234,7 +234,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** 'Today our birth has borne fruit, and thereby we have achieved our life's goal, since we behold great sages radiant as the sun!'
 
-**Word-by-word:** *adya naḥ saphalaṃ janma* (today our birth is fruitful) · *kṛtārthāḥ ca tataḥ vayam* (and thereby we are goal-achieved) · *evaṃ ye sma prapaśyāmaḥ* (thus that we behold) · *maharṣīn sūrya-varcasaḥ* (great sages sun-radiant)
+**Word-by-word:** अद्य (indecl. — today) · नः (gen. pl. of अस्मद् — our) · सफलम् (acc. sg. n. — fruitful) · जन्म (nom./acc. sg. n. — birth) · कृतार्थाः (nom. pl. m. — fulfilled: कृत + अर्थ) · च (indecl. — and) · ततः (indecl. — therefore) · वयम् (nom. pl. of अस्मद् — we) · एवम् (indecl. — thus) · ये (nom. pl. m. of यद् — who) · स्म (indecl. — past particle) · प्रपश्यामः (pres. 1 pl. of प्र + √दृश् — we see) · महर्षीन् (acc. pl. m. — great sages) · सूर्यवर्चसः (acc. pl. m. — of sun-like splendor: सूर्य + वर्चस्)
 
 **Imagery, sound & craft:** Birth fruitful today: the citizens' life-goal achieved by beholding — sight as sacrament.
 
@@ -250,7 +250,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Vaiśampāyana said: having spoken thus, some together followed the Paurava boy, the lotus-eyed child like Haimavatī's son (Skanda).
 
-**Word-by-word:** *iti uktvā sahitāḥ kecit* (thus having spoken, some together) · *anvagacchanta pauravam* (followed the Paurava) · *haimavatyāḥ sutam iva* (like Haimavatī's son) · *kumāraṃ puṣkara-īkṣaṇam* (the lotus-eyed boy)
+**Word-by-word:** इति (printed इत्युक्त्वा, split इति; indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · सहिताः (nom. pl. m. — together) · केचित् (nom. pl. m. of किंचित् — some) · अन्वगच्छन्त (imperf. 3 pl. of अनु + √गम् — followed) · पौरवम् (acc. sg. m. — the Paurava) · हैमवत्याः (gen. sg. f. — of the daughter of Himavant) · सुतम् (acc. sg. m. — son) · इव (indecl. — like) · कुमारम् (acc. sg. m. — prince) · पुष्करेक्षणम् (acc. sg. m. — lotus-eyed: पुष्कर + ईक्षण)
 
 **Imagery, sound & craft:** Haimavatī's son likeness: the boy as Skanda, lotus-eyed, followed like a procession.
 
@@ -268,7 +268,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Yet certain foolish men, eager to see Śakuntalā's son, unwilling to look upon those clad in black antelope skins, remarked:
 
-**Word-by-word:** *ye kecit abruvan mūḍhāḥ* (some foolish ones said) · *śākuntala-dirakṣavaḥ* (eager to see Śakuntalā's son) · *kṛṣṇa-ajinena saṃchannān* (those covered with black skin) · *an icchantaḥ hi avekṣitum* (not wishing indeed to look)
+**Word-by-word:** ये (nom. pl. m. of यद् — who) · केचित् (printed केचिद्, read केचित्; indecl. — some) · अब्रुवन् (imperf. 3 pl. of √ब्रू — said) · मूढाः (nom. pl. m. — fools) · शाकुन्तलदिदृक्षवः (printed शाकुन्तलदिरक्षवः, read शाकुन्तलदिदृक्षवः; nom. pl. m. — desirous of seeing Śakuntala's son: शाकुन्तल + दिदृक्षु) · कृष्णाजिनेन (instr. sg. n. — with black antelope hide: कृष्ण + अजिन) · संछन्नान् (pp. acc. pl. m. of सम् + √छद् — covered) · अनिच्छन्तः (printed अनिच्छन्तो, read अनिच्छन्तः; pres. part. nom. pl. m. of √इष् — not wishing) · हि (printed ह्य्, split हि; indecl. — indeed) · अवेक्षितुम् (printed ह्यवेक्षितुम्, split अवेक्षितुम्; infinitive of अव + √ईक्ष् — to look at)
 
 **Imagery, sound & craft:** Foolish counter-voice enters: black-skin-clad ascetics unseen, unwillingly beheld.
 
@@ -284,7 +284,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** 'These deformed creatures look like piśāca ghouls to the townsfolk! Even without twilight fallen, these ghouls enter the finest of cities!'
 
-**Word-by-word:** *piśācāḥ iva dṛśyante* (they look like piśācas) · *nāgarāṇāṃ vi-rūpiṇaḥ* (deformed, to the townsfolk) · *vinā sandhyāṃ piśācāḥ te* (without evening, those piśācas) · *praviśanti pura-uttamam* (enter the best of cities)
+**Word-by-word:** पिशाचाः (nom. pl. m. — piśācas) · इव (indecl. — like) · दृश्यन्ते (pres. pass. 3 pl. of √दृश् — are seen) · नागराणाम् (gen. pl. m. — of the citizens) · विरूपिणः (nom. pl. m. — deformed) · विना (indecl. — without) · सन्ध्याम् (printed सभ्ध्यां, read सन्ध्याम्; acc. sg. f. — twilight) · पिशाचाः (nom. pl. m. — piśācas) · ते (nom. pl. m. of तद् — they) · प्रविशन्ति (pres. 3 pl. of प्र + √विश् — enter) · पुरोत्तमम् (acc. sg. n. — best city: पुर + उत्तम)
 
 **Imagery, sound & craft:** Piśāca ghouls at noon: the mockers date horror by missing twilight.
 
@@ -300,7 +300,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** 'Tormented by hunger and thirst, wretched, dressed in bark and hides, mere skin and bone, fleshless, veins standing out all over —'
 
-**Word-by-word:** *kṣut-pipāsā-arditān dīnān* (hunger-thirst-tormented, wretched) · *valkala-ajina-vāsasaḥ* (bark-and-hide-clad) · *tvag-asthi-bhūtān nir-māṃsān* (skin-bone-become, fleshless) · *dhamani-santatān api* (vein-strung too)
+**Word-by-word:** क्षुत्पिपासार्दितान् (acc. pl. m. — afflicted by hunger and thirst: क्षुत् + पिपासा + अर्दित) · दीनान् (acc. pl. m. — miserable) · वल्कलाजिनवाससः (acc. pl. m. — wearing bark and hides: वल्कल + अजिन + वासस्) · त्वगस्थिभूतान् (acc. pl. m. — become skin and bone: त्वच् + अस्थि + भूत) · निर्मंसान् (acc. pl. m. — fleshless: निर् + मांस) · धमनीसंततान् (acc. pl. m. — with veins stretched: धमनी + संतत) · अपि (printed धमनीसन्ततानपि, split अपि; indecl. — even)
 
 **Imagery, sound & craft:** Skin-bone, fleshless, vein-strung: the ascetic body catalogued as deformity.
 
@@ -316,7 +316,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** 'tawny-eyed, tawny-matted-locked, long-teethed, hollow-bellied, bare-headed, arms raised aloft — beholding them, the townspeople will laugh!'
 
-**Word-by-word:** *piṅgala-akṣān piṅga-jaṭān* (tawny-eyed, tawny-matted) · *dīrgha-dantān nir-udarān* (long-teethed, hollow-bellied) · *viśīrṣakān ūrdhva-hastān* (head-bare, arms-upraised) · *dṛṣṭvā hāsyanti nāgarāḥ* (beholding, townsfolk will laugh)
+**Word-by-word:** पिङ्गलाक्षान् (acc. pl. m. — tawny-eyed: पिङ्गल + अक्ष) · पिङ्गजटान् (acc. pl. m. — tawny-matted: पिङ्ग + जटा) · दीर्घदन्तान् (acc. pl. m. — long-toothed: दीर्घ + दन्त) · निरूदरान् (acc. pl. m. — hollow-bellied: निर् + उदर) · विशीर्षकान् (acc. pl. m. — headless/disturbed-headed: वि + शीर्षक) · ऊर्ध्वहस्तान् (acc. pl. m. — with raised hands: ऊर्ध्व + हस्त) · दृष्ट्वा (printed दृष्ठा, read दृष्ट्वा; gerund of √दृश् — having seen) · हास्यन्ति (fut. 3 pl. of √हस् — will laugh) · नागराः (nom. pl. m. — citizens)
 
 **Imagery, sound & craft:** Tawny eyes, locks, teeth, hollow bellies, raised arms: laughter prophesied at the holy party.
 
@@ -332,7 +332,7 @@ The citizens — abstaining from improper deeds, charitable, compassionate, dhar
 
 **What happens:** Hearing the speech of those who spoke thus, the great sages called one another together and spoke these words:
 
-**Word-by-word:** *evam uktavatāṃ teṣāṃ giraṃ śrutvā* (having heard the speech of those speaking thus) · *maharṣayaḥ* (the great sages) · *anyonyaṃ te samāhūya* (having called one another) · *idaṃ vacanam abruvan* (spoke these words)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तवताम् (printed एवमुक्तवतां, split उक्तवताम्; pres. perf. part. gen. pl. m. of √वच् — of those who had spoken) · तेषाम् (gen. pl. m. of तद् — of them) · गिरम् (acc. sg. f. of गिर् — speech) · श्रुत्वा (gerund of √श्रु — having heard) · महर्षयः (nom. pl. m. — great sages) · अन्योन्यम् (indecl. — one another) · ते (nom. pl. m. of तद् — they) · समाहूय (gerund of सम् + आ + √ह्वे — having called together) · इदम् (indecl. — this) · वचनम् (acc. sg. n. — speech) · अब्रुवन् (printed वचनमब्रुवन्, split अब्रुवन्; imperf. 3 pl. of √ब्रू — said)
 
 **Imagery, sound & craft:** Speech overheard, sages confer: mockery answered by council (next verses).
 

@@ -19,7 +19,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** Ambā said: "Thinking me already claimed by another, the foolish Śālva does not welcome me; thus I, bereft of dharma and of desire, bear only sorrow…"
 
-**Word-by-word:** *ambā uvāca* (Ambā said) · *anya-pūrva iti māṃ śālvaḥ* (Śālva [thinking] me claimed-by-another) · *na abhinandati bāliśaḥ* (the foolish [one] does not welcome) · *sā ahaṃ dharmāt ca kāmāt ca vihīnā śoka-dhāriṇī* (I, bereft of dharma and desire, bearing sorrow)
+**Word-by-word:** अन्यपूर्वा (nom. sg. f. — claimed by another: अन्य + पूर्वा) · इति (indecl. — thus) · माम् (acc. sg. of अस्मद् — me) · साल्वः (nom. sg. m. — Śālva) · न (indecl. — not) · अभिनन्दति (pres. 3 sg. of अभि + √नन्द् — welcomes) · बालिशः (nom. sg. m. — foolish one) · सा (nom. sg. f. of तद् — she) · अहम् (nom. sg. of अस्मद् — I) · धर्मात् (abl. sg. m. — from dharma) · च (indecl. — and) · कामात् (abl. sg. m. — from desire) · च (indecl. — and) · विहीना (nom. sg. f. — bereft) · शोकधारिणी (nom. sg. f. — bearing sorrow: शोक + धारिणी)
 
 **Imagery, sound & craft:** *anya-pūrva* — "preceded by another": her whole ruin sealed in that one compound of being second.
 
@@ -35,7 +35,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** Husbandless, I cry out on every side to all kṣatriyas: "Here, O kṣatriyas, is this garland, which shall slay Bhīṣma!"
 
-**Word-by-word:** *apatiḥ* (husbandless) · *kṣatriyān sarvān ākrandāmi samantataḥ* (I cry out on every side to all kṣatriyas) · *iyaṃ vaḥ kṣatriyā mālā* (this kṣatriya-garland [is] for you) · *yā bhīṣmaṃ nihaniṣyati* (which shall slay Bhīṣma)
+**Word-by-word:** अपतिः (nom. sg. f. — husbandless: अ + पति) · क्षत्रियान् (acc. pl. m. — kṣatriyas) · सर्वान् (acc. pl. m. — all) · आक्रन्दामि (pres. 1 sg. of आ + √क्रन्द् — I cry out) · समन्ततः (indecl. — on every side) · इयम् (nom. sg. f. of इदम् — this) · वः (dat. pl. of युष्मद् — for you) · क्षत्रिया (nom. sg. f. — kṣatriya) · माला (nom. sg. f. — garland) · या (nom. sg. f. of यद् — which) · भीष्मम् (acc. sg. m. — Bhīṣma) · निहनिष्यति (fut. 3 sg. of नि + √हन् — shall slay)
 
 **Imagery, sound & craft:** *ākrandāmi samantataḥ* — the cry in all four directions: a woman's voice doing the work of a herald's drum.
 
@@ -51,7 +51,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "And I shall be the wife of whoever brings about Bhīṣma's death." And as she wandered thus, five full years passed.
 
-**Word-by-word:** *ahaṃ ca bhāryā tasya syām* (and I shall be the wife of him) · *yaḥ bhīṣmaṃ ghātayiṣyati* (whoever brings about Bhīṣma's death) · *tasyāḥ ca gaṃyamāṇāyāḥ* (and as she wandered thus) · *samāḥ pañca gatāḥ parāḥ* (five full years passed)
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · च (indecl. — and) · भार्या (nom. sg. f. — wife) · तस्य (gen. sg. m. of तद् — of him) · स्याम् (opt. 1 sg. of √अस् — I shall be) · यः (nom. sg. m. of यद् — whoever) · भीष्मम् (acc. sg. m. — Bhīṣma) · घातयिष्यति (fut. 3 sg. causative of √हन् — shall cause to be slain) · तस्याः (gen. sg. f. of तद् — of her) · च (indecl. — and) · गम्यमानायाः (printed चङ्गम्यमानायाः, read च गम्यमानायाः; pres. part. middle gen. sg. f. of √गम् — as she wandered) · समाः (acc. pl. f. — years) · पञ्च (indecl. — five) · गताः (pp. nom. pl. f. of √गम् — passed) · पराः (nom. pl. f. — full)
 
 **Imagery, sound & craft:** *samāḥ pañca gatāḥ parāḥ* — five whole years spent carrying a garland: the vow measured in wandering.
 
@@ -69,7 +69,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** No kṣatriya became a refuge, out of fear born of Bhīṣma. Then Ambā went to Somaka the renowned among the Pāñcālas…
 
-**Word-by-word:** *na abhavat śaraṇaṃ kaścit kṣatriyaḥ bhīṣma-jāt bhayāt* (no kṣatriya became a refuge, out of fear born of Bhīṣma) · *agacchat somakaṃ sā ambā* (then Ambā went to Somaka) · *pañcāleṣu yaśasvinam* (the renowned among the Pāñcālas)
+**Word-by-word:** न (indecl. — not) · अभवत् (imperf. 3 sg. of √भू — became) · शरणम् (nom. sg. n. — refuge) · कश्चित् (nom. sg. m. — anyone) · क्षत्रियः (nom. sg. m. — kṣatriya) · भीष्मजात् (printed भीष्मजाद्, read भीष्मजात्; abl. sg. n. — born of Bhīṣma: भीष्म + ज) · भयात् (abl. sg. n. — from fear) · अगच्छत् (imperf. 3 sg. of √गम् — went) · सोमकम् (acc. sg. m. — to Somaka) · सा (nom. sg. f. of तद् — she) · अम्बा (nom. sg. f. — Ambā) · पाञ्चालेषु (loc. pl. m. — among the Pāñcālas) · यशस्विनम् (acc. sg. m. — renowned)
 
 **Imagery, sound & craft:** *bhīṣma-jāt bhayāt* — the fear bears Bhīṣma's name as its father: one man's reputation patrolling every court in India.
 
@@ -85,7 +85,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** …true to his vows, mighty bowman, devoted to truth-and-dharma; having come to the assembly-hall gate guarded by the Pāñcālas…
 
-**Word-by-word:** *satya-saṃdhaṃ mahā-iṣvāsaṃ satya-dharma-parāyaṇam* (true to his vows, mighty bowman, devoted to truth and dharma) · *sā sabhā-dvāram āgamya* (she, having come to the assembly-hall gate) · *pañcālaiḥ abhirakṣitam* (guarded by the Pāñcālas)
+**Word-by-word:** सत्यसन्धम् (acc. sg. m. — true to his vows: सत्य + सन्ध) · महेष्वासम् (acc. sg. m. — mighty bowman: महा + इष्वास) · सत्यधर्मपरायणम् (acc. sg. m. — devoted to truth and dharma: सत्य + धर्म + परायण) · सा (nom. sg. f. of तद् — she) · सभाद्वारम् (printed सभाद्धारम्, read सभाद्वारम्; acc. sg. n. — assembly-hall gate: सभा + द्वार) · आगम्य (gerund of आ + √गम् — having come) · पाञ्चालैः (instr. pl. m. — by the Pāñcālas) · अभिरक्षितम् (pp. acc. sg. n. of अभि + √रक्ष् — guarded)
 
 **Imagery, sound & craft:** *satya-saṃdham* thrice echoed in *satya-dharma* — the king is praised in the vocabulary of the appeal she is about to make.
 
@@ -101,7 +101,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** The fair-armed [maiden], raising both arms, cried out to the Pāñcāla king: "Me being destroyed by Bhīṣma, as though sinking in a deep lake…!"
 
-**Word-by-word:** *pañcāla-rājam ākrandat* (cried out to the Pāñcāla king) · *gṛhya su-bhujā bhujau* (the fair-armed [maiden] raising her two arms) · *bhīṣmeṇa hanyamānāṃ mām* (me being destroyed by Bhīṣma) · *majjantīm iva ca hṛde* (as though sinking in a deep lake)
+**Word-by-word:** पाञ्चालराजम् (acc. sg. m. — to the Pāñcāla king: पाञ्चाल + राज) · आक्रन्दत् (printed आक्रन्द्त्र, read आक्रन्दत्; imperf. 3 sg. of आ + √क्रन्द् — cried out) · गृह्य (gerund of √ग्रह् — having raised) · सुभुजा (nom. sg. f. — fair-armed: सु + भुजा) · भुजौ (acc. du. m. — two arms) · भीष्मेण (instr. sg. m. — by Bhīṣma) · हन्यमानाम् (pres. part. passive acc. sg. f. of √हन् — being destroyed) · माम् (acc. sg. of अस्मद् — me) · मज्जन्तीम् (printed मञ्जन्तीम्, read मज्जन्तीम्; pres. part. acc. sg. f. of √मज्ज् — sinking) · इव (indecl. — as though) · च (indecl. — and) · ह्रदे (printed हृदे, read ह्रदे; loc. sg. m. — in a deep lake)
 
 **Imagery, sound & craft:** *majjantīm iva hṛde* — sinking in deep water: the suitor's cry becomes a drowning woman's gesture, arms up.
 
@@ -119,7 +119,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "Yajñasena, run here to my aid; grasp my hand and lift me out! By him all my dharmas and every joy of love…"
 
-**Word-by-word:** *yajñasena abhidhāva iha* (Yajñasena, run to my aid here) · *pāṇim ālambya ca uddhara* (grasp my hand and lift me out) · *tena me sarva-dharmāḥ ca rati-bhogāḥ ca kevalāḥ* (by him all my dharmas and every joy of love [have been…])
+**Word-by-word:** यज्ञसेन (voc. sg. m. — O Yajñasena) · अभिधाव (imper. 2 sg. of अभि + √धाव् — run to my aid) · इह (indecl. — here) · पाणिम् (acc. sg. m. — hand) · आलम्ब्य (gerund of आ + √लम्ब् — grasping) · च (indecl. — and) · उद्धर (imper. 2 sg. of उद् + √हृ — lift me out) · तेन (instr. sg. m. of तद् — by him) · मे (gen. sg. of अस्मद् — my) · सर्वधर्माः (nom. pl. m. — all dharmas: सर्व + धर्म) · च (indecl. — and) · रतिभोगाः (nom. pl. m. — joys of love: रति + भोग) · च (indecl. — and) · केवलाः (nom. pl. m. — all)
 
 **Imagery, sound & craft:** *pāṇim ālambya uddhara* — the rescue imagined in the gesture of marriage itself: a hand grasped, a bride lifted.
 
@@ -135,7 +135,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** …carried away: both worlds and my fame destroyed root-and-fruit together. Crying out thus, I find nowhere any kṣatriya as refuge.
 
-**Word-by-word:** *ubhau ca lokau kīrtiḥ ca* (both worlds and my renown) · *sa-mūlau sa-phalau hatau* (destroyed root-and-fruit together) · *krośantī evaṃ na vindāmi rājanyaṃ śaraṇaṃ kvacit* (crying out thus, I find no kṣatriya refuge anywhere)
+**Word-by-word:** उभौ (acc. du. m. — both) · च (indecl. — and) · लोकौ (acc. du. m. — worlds) · कीर्तिः (nom. sg. f. — renown) · च (indecl. — and) · समूलौ (acc. du. m. — root and all: स + मूल) · सफलौ (acc. du. m. — with fruit: स + फल) · हतौ (pp. acc. du. m. of √हन् — destroyed) · क्रोशन्ती (pres. part. nom. sg. f. of √क्रुश् — crying out) · एवम् (indecl. — thus) · न (indecl. — not) · विन्दामि (pres. 1 sg. of √विद् — I find) · राजन्यम् (acc. sg. m. — kṣatriya) · शरणम् (acc. sg. n. — refuge) · क्वचित् (indecl. — anywhere)
 
 **Imagery, sound & craft:** *sa-mūlau sa-phalau* — botanical totality: the tree uprooted *with* its fruit, no sapling left to regrow.
 
@@ -151,7 +151,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "Has the world become kṣatriya-less, where the protectorless sinks to ruin? But, assembled, the kings — the foremost of kings — have been addressed by me…"
 
-**Word-by-word:** *kiṃ nu niḥkṣatriyaḥ lokaḥ* (has the world become devoid of kṣatriyas?) · *yatra anāthaḥ avasīdati* (where one without a protector sinks into ruin) · *samāgamya tu rājānaḥ mayā uktāḥ rāja-sattamāḥ* (but the kings, foremost of monarchs, have been addressed by me, assembled)
+**Word-by-word:** किम् (indecl. — has?) · नु (indecl. — indeed) · निःक्षत्रियः (nom. sg. m. — devoid of kṣatriyas: निस् + क्षत्रिय) · लोकः (nom. sg. m. — world) · यत्र (indecl. — where) · अनाथः (nom. sg. m. — without a protector: अन + आथ) · अवसीदति (pres. 3 sg. of अव + √सद् — sinks into ruin) · समागम्य (gerund of सम् + आ + √गम् — having assembled) · तु (indecl. — but) · राजानः (nom. pl. m. — kings) · मया (instr. sg. of अस्मद् — by me) · उक्ताः (pp. nom. pl. m. of √वच् — addressed) · राजसत्तमाः (voc. pl. m. — foremost of monarchs: राज + सत्तम)
 
 **Imagery, sound & craft:** *niḥkṣatriyaḥ lokaḥ* — the world's inventory audited aloud: kingless of protectors, keeperless of its own code.
 
@@ -169,7 +169,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "Let all kings hear what I say, O best of rulers — those elders of the Ikṣvākus and those noblest of the Pāñcālas!"
 
-**Word-by-word:** *śṛṇvantu sarve rājānaḥ mayā uktaṃ rāja-sattamāḥ* (let all the kings hear what I say, O best of rulers) · *ikṣvākūṇāṃ tu ye vṛddhāḥ* (those elders of the Ikṣvākus) · *pañcālānāṃ ca ye varāḥ* (and those noblest of the Pāñcālas)
+**Word-by-word:** शृण्वन्तु (imper. 3 pl. of √श्रु — let them hear) · सर्वे (nom. pl. m. — all) · राजानः (nom. pl. m. — kings) · मया (instr. sg. of अस्मद् — by me) · उक्तम् (pp. acc. sg. n. of √वच् — what is said) · राजसत्तमाः (voc. pl. m. — O best of rulers) · इक्ष्वाकूणाम् (gen. pl. m. — of the Ikṣvākus) · तु (indecl. — but) · ये (nom. pl. m. of यद् — those who) · वृद्धाः (nom. pl. m. — elders) · पाञ्चालानाम् (gen. pl. m. — of the Pāñcālas) · च (indecl. — and) · ये (nom. pl. m. of यद् — those who) · वराः (nom. pl. m. — noblest)
 
 **Imagery, sound & craft:** The address widens verse by verse — gate, king, all kings, two dynasties: her summons outgrows its room.
 
@@ -185,7 +185,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "By your grace, in this marriage let not dharma be defeated! Be gracious here, Yajñasena; become my refuge, Somaka!"
 
-**Word-by-word:** *tvat-prasādāt vivāhe asmin* (by your grace, in this marriage) · *mā dharmaḥ mā parājayeta* (let not dharma suffer defeat) · *prasīda yajñasena iha* (be gracious here, O Yajñasena) · *gatim me bhava somaka* (become my refuge, O Somaka)
+**Word-by-word:** त्वत्प्रसादात् (abl. sg. m. — by your grace: त्वद् + प्रसाद) · विवाहे (printed हिवाहे, read विवाहे; loc. sg. m. — in this marriage) · अस्मिन् (loc. sg. m. of इदम् — this) · मा (indecl. — let not) · धर्मः (printed धर्मों, read धर्मः; nom. sg. m. — dharma) · मा (indecl. — let not) · पराजयेत् (opt. 3 sg. of परा + √जि — be defeated) · प्रसीद (imper. 2 sg. of प्र + √सद् — be gracious) · यज्ञसेन (voc. sg. m. — O Yajñasena) · इह (indecl. — here) · गतिम् (acc. sg. f. — refuge) · मे (gen. sg. of अस्मद् — my) · भव (imper. 2 sg. of √भू — become) · सोमक (voc. sg. m. — O Somaka)
 
 **Imagery, sound & craft:** *mā dharmaḥ mā parājayeta* — the doubled *mā*: the prohibition tolls twice, fear and plea in one syllable.
 
@@ -203,7 +203,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** Yajñasena said: "I know you — I recognize [your plight], O princess, especially; according to strength, according to dharma, I uphold my power…"
 
-**Word-by-word:** *yajñasena uvāca* (Yajñasena said) · *jānāmi tvāṃ bodhayāmi rāja-putri viśeṣataḥ* (I know you, I recognize [you], O princess, especially) · *yathā-śakti yathā-dharmaṃ balaṃ saṃdhārayāmi aham* (according to strength, according to dharma, I uphold my power)
+**Word-by-word:** जानामि (pres. 1 sg. of √ज्ञा — I know) · त्वाम् (acc. sg. of त्वद् — you) · बोधयामि (pres. 1 sg. causative of √बुध् — I recognize) · राजपुत्रि (voc. sg. f. — O princess: राज + पुत्री) · विशेषतः (indecl. — especially) · यथाशक्ति (indecl. — according to strength: यथा + शक्ति) · यथाधर्मम् (indecl. — according to dharma: यथा + धर्मम्) · बलम् (acc. sg. n. — power) · संधारयामि (pres. 1 sg. causative of सम् + √धृ — I uphold) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** *yathā-śakti yathā-dharmam* — the paired limits stated like a creed: strength and dharma together bound his arm before he speaks of Bhīṣma.
 
@@ -219,7 +219,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "If from any other earthly king there were fear for you, O daughter of a monarch, to remove it I am fully capable of devising the means…"
 
-**Word-by-word:** *anyasmāt pārthivāt yat te bhayaṃ syāt pārthivātmaje* (if from any other earthly king there were fear for you, O monarch's daughter) · *tasya apanayane hetuṃ saṃvidhātum ahaṃ prabhuḥ* (to remove it, I am capable of devising the means)
+**Word-by-word:** अन्यस्मात् (abl. sg. m. of अन्य — from another) · पार्थिवात् (abl. sg. m. — from king) · यत् (nom. sg. n. of यद् — whatever) · ते (gen. sg. of त्वद् — for you) · भयम् (nom. sg. n. — fear) · स्यात् (opt. 3 sg. of √अस् — there were) · पार्थिवात्मजे (voc. sg. f. — O monarch's daughter: पार्थिव + आत्मजा) · तस्य (gen. sg. n. of तद् — of it) · अपनयने (loc. sg. n. — in removing) · हेतुम् (acc. sg. m. — means) · संविधातुम् (inf. of सम् + वि + √धा — to devise) · अहम् (nom. sg. of अस्मद् — I) · प्रभुः (nom. sg. m. — capable)
 
 **Imagery, sound & craft:** *anyasmāt* — "from any other": the whole world of kings offered in one phrase, then withdrawn in the next verse.
 
@@ -235,7 +235,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "For I am no master over Śāntanu's son, that striker with mighty weapons; among kṣatriyas, dharma follows power…"
 
-**Word-by-word:** *na hi śāntanavasya ahaṃ mahā-astrasya prahāriṇaḥ īśvaraḥ* (for I am no master over Śāntanu's son, striker with mighty weapons) · *kṣatriyāṇāṃ hi balaṃ dharmaḥ anuvartate* (among kṣatriyas, dharma follows power)
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for) · शान्तनवस्य (gen. sg. m. — of the son of Śantanu) · अहम् (nom. sg. of अस्मद् — I) · महास्त्रस्य (printed महास्तरस्य, read महास्त्रस्य; gen. sg. m. — of the mighty-weaponed: महा + अस्त्र) · प्रहारिणः (gen. sg. m. — of the striker) · ईश्वरः (nom. sg. m. — master) · क्षत्रियाणाम् (gen. pl. m. — among kṣatriyas) · हि (indecl. — indeed) · बलम् (acc. sg. n. — power) · धर्मः (printed धरमः, read धर्मः; nom. sg. m. — dharma) · अनुवर्तते (pres. 3 sg. middle of अनु + √वृत् — follows)
 
 **Imagery, sound & craft:** *balaṃ dharmo 'nuvartate* — power first, dharma behind it like a train: the sentence itself walks in that order.
 
@@ -253,7 +253,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "So depart in peace, O blessed lady, lest Bhīṣma burn me down by force. Why they, all those, did not accept — that I truly do not know…"
 
-**Word-by-word:** *sā sādhu vraja kalyāṇi* (so depart in peace, O blessed lady) · *na māṃ bhīṣmaḥ dahet balāt* (lest Bhīṣma burn me down by force) · *na pratyagṛhṇan te sarve kim iti eva na vedaḥ ca aham* (why they all did not accept [you], that I truly do not know)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · साधु (indecl. — in peace) · ब्रज (imper. 2 sg. of √व्रज् — depart) · कल्याणि (voc. sg. f. — O blessed lady) · न (indecl. — not) · माम् (acc. sg. of अस्मद् — me) · भीष्मः (nom. sg. m. — Bhīṣma) · दहेत् (opt. 3 sg. of √दह् — might burn) · बलात् (printed हलात्, read बलात्; abl. sg. n. — by force) · न (indecl. — not) · प्रत्यगृह्णन् (printed प्रत्यगृह्नंस्, read प्रत्यगृह्णन्; imperf. 3 pl. of प्रति + √ग्रह् — accepted) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. — all) · किम् (indecl. — why) · इति (indecl. — thus) · एव (indecl. — indeed) · न (indecl. — not) · वेद (perf. 3 sg. of √विद् — knows) · च (indecl. — and) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** *māṃ bhīṣmo dahet balāt* — "burn me by force": the refusal imagines itself as arson avoided.
 
@@ -269,7 +269,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "For in no way am I able to grant you dharma against Bhīṣma."
 
-**Word-by-word:** *na hi bhīṣmāt ahaṃ dharmaṃ śaktaḥ dātuṃ kathaṃcana* (for in no way am I able to grant dharma against Bhīṣma)
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for) · भीष्मात् (abl. sg. m. — against Bhīṣma) · अहम् (nom. sg. of अस्मद् — I) · धर्मम् (acc. sg. m. — dharma) · शक्तः (nom. sg. m. — able) · दातुम् (inf. of √दा — to grant) · कथंचन (indecl. — in any way)
 
 **Imagery, sound & craft:** A single-line verse: the refusal stands alone, unadorned — one sentence, one closed gate.
 
@@ -285,7 +285,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** Vaiśampāyana said: spoken to thus, hanging the garland on the king's gate, she hurried away.
 
-**Word-by-word:** *vaiśampāyana uvāca* (Vaiśampāyana said) · *iti uktā srajam āsajya* (spoken to thus, having hung the garland) · *dvāri rājñaḥ vyapādravat* (on the king's gate, [she] hurried away)
+**Word-by-word:** इति (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — spoken to) · स्रजम् (acc. sg. f. — garland) · आसज्य (gerund of आ + √सञ्ज् — having hung) · द्वारि (loc. sg. n. — at the gate) · राज्ञः (gen. sg. m. — of the king) · व्यपाद्रवत् (imperf. 3 sg. of वि + अप + √द्रु — hurried away)
 
 **Imagery, sound & craft:** *srajam āsajya…vyapādravat* — the garland hung, the woman gone in the same breath: object left, agent fled.
 
@@ -303,7 +303,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** Cast off in all the worlds, her vows sharpened by austerity — Drupada followed her, speaking soothing words again and again…
 
-**Word-by-word:** *vyudastāṃ sarva-lokeṣu* (cast off in all the worlds) · *tapasā saṃśita-vratām* (her vows sharpened by austerity) · *tām anvagacchat drupadaḥ* (Drupada followed her) · *sāntvaṃ jalpan punaḥ punaḥ* (speaking soothing words again and again)
+**Word-by-word:** व्युदस्ताम् (pp. acc. sg. f. of वि + उद् + √अस् — cast off) · सर्वलोकेषु (loc. pl. m. — in all the worlds: सर्व + लोक) · तपसा (instr. sg. n. of तपस् — by austerity) · संशितव्रताम् (acc. sg. f. — her vows sharpened: संशित + व्रता) · ताम् (acc. sg. f. of तद् — her) · अन्वगच्छत् (imperf. 3 sg. of अनु + √गम् — followed) · द्रुपदः (printed द्युपदः, read द्रुपदः; nom. sg. m. — Drupada) · सान्त्वम् (acc. sg. n. — soothing words) · जल्पन् (pres. part. nom. sg. m. of √जल्प् — speaking) · पुनः (printed युनः, read पुनः; indecl. — again) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** *saṃśita-vratām* — vows *sharpened* by tapas: her resolve described as a blade being honed.
 
@@ -319,7 +319,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** "Take back the garland, O blessed lady! Do not fasten enmity upon us!"
 
-**Word-by-word:** *srajaṃ gṛhāṇa kalyāṇi* (take back the garland, O blessed lady) · *na naḥ vairaṃ prasañjaya* (do not fasten enmity upon us)
+**Word-by-word:** स्रजम् (acc. sg. f. — garland) · गृहाण (imper. 2 sg. middle of √ग्रह् — take back) · कल्याणि (voc. sg. f. — O blessed lady) · न (indecl. — not) · नः (gen. pl. of अस्मद् — upon us) · वैरम् (acc. sg. n. — enmity) · प्रसञ्जय (imper. 2 sg. causative of प्र + √सञ्ज् — fasten)
 
 **Imagery, sound & craft:** A one-line plea: *na no vairam* — "not upon us": the king negotiates like a man defusing his own doorstep.
 
@@ -335,7 +335,7 @@ Ambā said: thinking me already claimed by another, the foolish Śālva does not
 
 **What happens:** Ambā said: "Just so must you act — thus indeed [destiny] expects. But its course is not otherwise: this fate is superhuman…"
 
-**Word-by-word:** *ambā uvāca* (Ambā said) · *evam eva tvayā kāryam iti sma pratikāṅkate* (just so must you act — thus indeed [it] expects) · *na tu tasya anyathā bhāvaḥ* (but its course is not otherwise) · *daivam etat amānuṣam* (this fate is superhuman)
+**Word-by-word:** एवम् (indecl. — thus) · एव (indecl. — indeed) · त्वया (instr. sg. of त्वद् — by you) · कार्यम् (nom. sg. n. — must be done) · इति (indecl. — thus) · स्म (indecl. — indeed) · प्रतिकाङ्कते (pres. 3 sg. middle of प्रति + √काङ्क् — expects) · न (indecl. — not) · तु (indecl. — but) · तस्य (gen. sg. n. of तद् — of it) · अन्यथा (indecl. — otherwise) · भावः (nom. sg. m. — course) · दैवम् (nom. sg. n. — fate) · एतत् (nom. sg. n. of एतद् — this) · अमानुषम् (nom. sg. n. — superhuman: अ + मानुष)
 
 **Imagery, sound & craft:** *daivam etad amānuṣam* — the refusal, the chase, the plea all reclassified as destiny's machinery: no one in the scene is free.
 
