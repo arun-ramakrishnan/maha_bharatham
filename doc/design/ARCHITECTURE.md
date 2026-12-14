@@ -17,12 +17,12 @@ rendering runbook).
 |---|---|---|
 | vs database | `Parvas/Adi_Parva/adi.duckdb` | single corpus store (duckdb, single-writer) |
 | source base | https://itihasa.io/mahabharata | AI-assisted bilingual Kumbhakonam study edition (PDFs downloaded per parva under `/mnt/scratch/sync/Books/Sanskrit/MahaBharatha/`) |
-| normalize | `Parvas/Adi_Parva/normalize_verses.py` | md → `verses` table (10,961 rows) |
-| sanskrit attach | `Parvas/Adi_Parva/attach_sanskrit.py` | OCR slices → `verses.sanskritkrit` |
-| embed | `Parvas/Adi_Parva/embed_verses.py` | bge-m3 vecs → `verses.embedding` (backend switch) |
-| exact fetch | `Parvas/Adi_Parva/verse_fetch.py` | typed-key exact lookup (pilot-era) |
-| semantic query | `Parvas/Adi_Parva/verse_query.py` | cosine top-k (pilot-era) |
-| golden eval | `Parvas/Adi_Parva/eval_golden.py` | MRR@10 over 14 golden queries |
+| normalize | `helpers/normalize_verses.py` | md → unified `verses` table (shlokas.duckdb) |
+| sanskrit attach | `helpers/attach_sanskrit.py` | OCR slices → `verses.sanskrit` |
+| embed | `helpers/embed_verses.py` | bge-m3 vecs → `verses.embedding` (backend switch) |
+| exact fetch | `helpers/sana_query.py --exact` | typed-key exact lookup (pilot `verse_fetch.py` archived) |
+| semantic query | `helpers/sana_query.py` | cosine top-k (pilot `verse_query.py` archived) |
+| golden eval | `helpers/eval_golden.py` | MRR@10 over per-parva golden queries |
 | server manager | `helpers/llama_servers.sh` | start/stop/restart/status, leg-table driven: bge (:8734) + granite (:8735) |
 | query front door | `helpers/sana_query.py` | unified exact+semantic+status CLI (source verses) |
 | refresh | `helpers/sana_fresh.py` | check/apply drift (search-fresh equivalent) |

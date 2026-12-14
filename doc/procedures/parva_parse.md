@@ -629,7 +629,7 @@ serve a stale vector. After applying, re-embed, then
 ## 6. Evaluate
 
 ```bash
-python3 Parvas/Adi_Parva/eval_golden.py --parva 2 --golden <dir>/golden_queries.json
+python3 helpers/eval_golden.py --parva 2 --golden <dir>/golden_queries.json
 ```
 
 - **Golden queries are per-parva and must be hand-verified anchors** — the

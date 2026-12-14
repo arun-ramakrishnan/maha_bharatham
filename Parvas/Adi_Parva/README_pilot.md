@@ -38,3 +38,20 @@ python3 verse_fetch.py 1.174.4   # exact key lookup
   `../models/bge-m3-q8_0.gguf` (Q8_0, 1024-d) on :8734 (`make bge-server`;
   the A/B granite-embedding-97m-r2 leg is :8735, `make granite-server`) — required for embed/query/eval. ONNX fallback was removed (2026-12-06).
 - The canonical front door is `helpers/sana_query.py` and `helpers/sana_fresh.py` (see `Makefile`).
+
+## Status (2026-12-14): superseded by the unified store
+
+The pilot pipeline above is historical. The canonical tools now live in
+`helpers/` (parva-aware, unified store `Parvas/database/shlokas.duckdb`):
+
+- `normalize_verses.py` / `attach_sanskrit.py` / `ocr_all_even.py` — the
+  per-parva pilot copies moved to `bench_data/adi_pilot/` (gitignored
+  durable scratch); the helpers versions own the unified pipeline.
+- `verse_fetch.py` / `verse_query.py` — parked in `bench_data/adi_pilot/`; use `helpers/sana_query.py`
+  (`--exact` for typed-key lookup) and `make query` / `make exact`.
+- `embed_verses.py` / `eval_golden.py` — moved to `helpers/` (still live;
+  `make eval` now calls `helpers/eval_golden.py`). `golden_queries.json`
+  stays per-parva (eval reads `<parva_dir>/golden_queries.json`).
+
+The pilot `adi.duckdb` remains as an immutable snapshot; the unified store
+is authoritative for all parvas.

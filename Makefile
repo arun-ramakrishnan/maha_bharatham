@@ -85,7 +85,7 @@ exact:
 	$(PY) $(H)/sana_query.py --parva $(PARVA) --exact $(K)
 
 eval:
-	$(PY) Parvas/Adi_Parva/eval_golden.py --parva $(PARVA) --rrf
+	$(PY) $(H)/eval_golden.py --parva $(PARVA) --rrf
 
 sana-check:
 	$(PY) $(H)/sana_fresh.py --check

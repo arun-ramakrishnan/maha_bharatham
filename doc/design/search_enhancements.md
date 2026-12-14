@@ -251,7 +251,7 @@ This pass puts a measurement under it and fixes what the measurement
 exposes. Procedure detail lives in `doc/procedures/apparatus_index.md`;
 this section records the design findings and decisions.
 
-**Eval harness.** `Parvas/Adi_Parva/eval_golden.py --apparatus` scores
+**Eval harness.** `helpers/eval_golden.py --apparatus` scores
 `Parvas/katha.duckdb` → `apparatus` on `embedding_granite` (384-d,
 :8733), reusing the verse eval's top-10/MRR code with `--rrf` /
 `--lex` / `--window` / `--aliases` semantics intact. Golden set:

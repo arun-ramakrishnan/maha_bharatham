@@ -137,7 +137,7 @@ def preflight(parva: int) -> int:
         print(f"preflight: no baseline at {base_path} — skipped", file=sys.stderr)
         return 0
     base = json.loads(base_path.read_text())
-    parvas = sorted(int(p) for p in base) if parva == 0 else [parva]
+    parvas = sorted(int(p) for p in base if str(p).isdigit()) if parva == 0 else [parva]
     con = duckdb.connect(str(parva_io.SHLOKAS_DB), read_only=True)
     rc = 0
     try:

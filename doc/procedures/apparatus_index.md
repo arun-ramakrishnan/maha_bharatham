@@ -103,7 +103,7 @@ only needed to keep the experimental column fresh.
 
 ## Eval
 
-`Parvas/Adi_Parva/eval_golden.py --apparatus` scores this leg against
+`helpers/eval_golden.py --apparatus` scores this leg against
 `Parvas/eval/katha_golden.json` (41 name-free paraphrases; anchors are
 `[parva, kind, adhyaya, verse_lo]`). Cosine-only by default; `--rrf`
 adds the lexical leg at the serving weight (`--wlex 2.0`), `--lex`
