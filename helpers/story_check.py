@@ -13,10 +13,17 @@ locked in doc/procedures/story_render.md section 6:
 Usage:
   story_check.py [--parva N]            # check all renders of the parva
   story_check.py file.md [file.md ...]  # check specific files
-Exit 1 if any file fails (missing blocks listed per file).
+  story_check.py --grammar <file>       # + per-word grammar audit & coverage gate
+Exit 1 if any file fails (missing blocks listed per file). With `--grammar`,
+grammar agreement findings (mismatch/limitation/lacuna/no_parse) are advisory
+but a file whose grammar-tag coverage is below --grammar-min-coverage
+(default 90%) fails unless --grammar-advisory is passed (see doc/procedures/
+story_render.md §8.1; helpers/audit_grammar.py, helpers/audit_triage.py).
 """
 import argparse
 import hashlib
+import os
+import time
 import json
 import re
 import subprocess
@@ -202,6 +209,26 @@ def _cache_path(parva_dir: Path) -> Path:
     return parva_io.SHLOKAS_DB.parent / "story_check_cache.json"
 
 
+GRAMMAR_CACHE_VERSION = "4"  # bump when audit_grammar.py verdict logic changes
+
+
+def _grammar_cache_path(parva_dir: Path) -> Path:
+    # Advisory grammar audit verdicts, keyed by file path + content sha256,
+    # stored beside the structural cache in Parvas/database.
+    return parva_io.SHLOKAS_DB.parent / "grammar_audit_cache.json"
+
+
+def _save_cache_atomic(fp: Path, data: dict, merge: bool = False) -> None:
+    fp.parent.mkdir(parents=True, exist_ok=True)
+    if merge:
+        cur = _load_cache(fp)
+        cur.update(data)
+        data = cur
+    tmp = fp.with_suffix(fp.suffix + ".tmp")
+    tmp.write_text(json.dumps(data, indent=0, ensure_ascii=False))
+    os.replace(tmp, fp)
+
+
 def _load_cache(p: Path):
     try:
         return json.loads(p.read_text())
@@ -266,6 +293,15 @@ def main():
                     help="only files new/modified vs HEAD (incremental)")
     ap.add_argument("--no-cache", action="store_true",
                     help="ignore the per-repo verdict cache")
+    ap.add_argument("--grammar", action="store_true",
+                    help="per-word grammar audit via sanskrit_parser (prints GRAMMAR/"
+                         "COVERAGE verdicts; agreement findings are advisory, low "
+                         "grammar-tag coverage fails unless --grammar-advisory)")
+    ap.add_argument("--grammar-min-coverage", type=float, default=90.0, metavar="PCT",
+                    help="with --grammar: minimum grammar-tagged share per file "
+                         "(default 90%%); files below print LOW-COVERAGE")
+    ap.add_argument("--grammar-advisory", action="store_true",
+                    help="with --grammar: low-coverage files do not change the exit code")
     args = ap.parse_args()
     if args.files:
         paths = [Path(f) for f in args.files]
@@ -283,6 +319,15 @@ def main():
     cache = {} if args.no_cache else _load_cache(cache_fp)
     new_cache, dirty_cache = dict(cache), False
     npass = nfail = ncached = 0
+    ga = None
+    gcache = {}
+    gcache_fp = _grammar_cache_path(parva_dir)
+    if args.grammar:
+        import audit_grammar as _ga
+        ga = (_ga, _ga.LexicalSandhiAnalyzer())
+        gcache = {} if args.no_cache else _load_cache(gcache_fp)
+    gnew, gdirty, gcached = {}, False, 0
+    nlowcov = 0
     for p in paths:
         text = p.read_text(encoding="utf-8", errors="replace")
         k = _key(p, text)
@@ -303,12 +348,50 @@ def main():
         else:
             npass += 1
             print(f"PASS {p.name} verses={nv}")
+        if ga is not None:
+            _ga, analyzer = ga
+            gk = str(p.resolve())
+            ghit = gcache.get(gk)
+            if ghit and ghit.get("sha") == k["sha"] and ghit.get("ver") == GRAMMAR_CACHE_VERSION:
+                rep = ghit["report"]
+                gcached += 1
+            else:
+                rep = _ga.audit_file(p, analyzer)
+                gnew[gk] = {"sha": k["sha"], "ver": GRAMMAR_CACHE_VERSION,
+                            "audited_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
+                            "report": rep}
+                gdirty = True
+            v = rep["verdicts"]
+            cov = rep.get("coverage_pct")
+            if cov is None:
+                seen = rep["scored_tokens"] + v.get("skipped", 0)
+                cov = round(rep["scored_tokens"] / seen * 100, 1) if seen else 0.0
+            print(f"GRAMMAR {p.name} scored={rep['scored_tokens']} agree={v.get('agree', 0)} "
+                  f"limitation={v.get('limitation', 0)} mismatch={v.get('mismatch', 0)} "
+                  f"lacuna={v.get('lacuna', 0)} no_parse={v.get('no_parse', 0)} "
+                  f"coverage={cov}% of-parsed={rep['agree_of_parsed_pct']}%")
+            print(f"COVERAGE {p.name} coverage={cov}% tagged={rep['scored_tokens']} "
+                  f"skipped={v.get('skipped', 0)} min={args.grammar_min_coverage}%")
+            if (rep["scored_tokens"] + v.get("skipped", 0)) and cov < args.grammar_min_coverage:
+                nlowcov += 1
+                print(f"LOW-COVERAGE {p.name} coverage={cov}% < {args.grammar_min_coverage}% "
+                      f"(Word-by-word lines lack parseable grammar tags)")
+            for ex in rep["mismatch_examples"]:
+                print(f"  MISMATCH {ex['token']} | {ex['label']} | {ex['reason']}")
     if dirty_cache and not args.no_cache:
-        cache_fp.parent.mkdir(parents=True, exist_ok=True)
-        cache_fp.write_text(json.dumps(new_cache, indent=0))
+        _save_cache_atomic(cache_fp, new_cache)
+    if ga is not None and gdirty and not args.no_cache:
+        _save_cache_atomic(gcache_fp, gnew, merge=True)
     if ncached:
         print(f"story_check: {ncached} of {len(paths)} files served from cache")
+    if ga is not None and gcached:
+        print(f"story_check: grammar audit {gcached} of {len(paths)} files served from cache ({gcache_fp})")
+    if ga is not None:
+        print(f"story_check: grammar coverage floor {args.grammar_min_coverage}% -> "
+              f"{nlowcov} low-coverage file(s) of {len(paths)}")
     print(f"story_check: pass={npass} fail={nfail} of {len(paths)}")
+    if ga is not None and nlowcov and not args.grammar_advisory:
+        return 1
     return 1 if nfail else 0
 
 

@@ -10,6 +10,9 @@ slices:
   - id: S2
     title: "Devanāgarī phrase + EN hybrid Word-by-word lines (58 files, 292 lines)"
     status: proposed
+  - id: S3
+    title: "Untagged/bare Word-by-word lines found by grammar audit (248 files, 3,902 lines)"
+    status: parked 2026-12-15
 ---
 
 # Corpus-wide per-word Word-by-word rewrite (328 files)
@@ -21,6 +24,20 @@ slices:
 Parked deliberately: more crucial work in flight (Ādiparva close-out, one
 `katha_fresh` pass, Sabha Parva setup). Revisit before Sabha renders reach
 batch scale, or whenever corpus consistency becomes a review criterion.
+
+## Update 2026-12-15 — S1/S2 executed, S3 discovered
+
+S1+S2 were executed as the Word-by-word v2 rewrite (328 files, 5,295 line
+pairs; all PASS `story_check --no-cache`; lives in the `story_fixes`
+stgit patch). The grammar-audit baseline then exposed **S3**: 248 files
+(3,902 Word-by-word lines) that the old pattern audit counted as
+"compliant" because they contain Devanāgarī + `·`, but whose lines are
+bare `word (English sense)` with no grammar tags (170 files score zero)
+or weak-render labels. Distribution: sambhava 110, arjunavanavasa 40,
+viduragamanarajyalabha 36, khandavadaha 28, svayamvara 21, caitraratha
+10, anukramanika 3. They fail the new 90% grammar-tag coverage gate
+(`story_check --grammar`). Parked 2026-12-15 (no token quota) — resume
+with the same 3-lane batch workflow before Sabha renders.
 
 ## Context
 

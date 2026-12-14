@@ -272,6 +272,33 @@ The render is judged twice, inline, before it is marked done:
    count). A FAIL means the render is not done: fix and re-run. Do not flip
    COVERAGE or build a Chain link on a failing file.
 
+   **Grammar audit + coverage gate (2026-12-14, extended 2026-12-15):**
+   add `--grammar` to the same command (`story_check.py --grammar <file>`,
+   or `--parva N --grammar`). It runs `helpers/audit_grammar.py` over the
+   `**Word-by-word:**` lines with `sanskrit_parser` and prints, per file,
+   `GRAMMAR <file> scored=… agree=… limitation=… mismatch=… lacuna=…
+   no_parse=… coverage=…% of-parsed=…%`, a `COVERAGE` line, and one
+   `MISMATCH <token> | <label> | <reason>` line per unexplained conflict.
+   Verdicts: `agree`; `limitation` = recorded parser dictionary/paradigm/
+   analyzer gap (gender variant, numeral inflection, homograph stem), kept
+   in `Parvas/database/grammar_audit_limitations.json` (keyed by
+   token+parsed-label signature) — NOT a label error; `mismatch` = same
+   family parsed but unexplained → label-error candidate (re-check the
+   label against the printed Devanāgarī and parser analysis, fix the label
+   when wrong, or add a verified limitation entry); `lacuna` (parser knows
+   the form only in another POS family) and `no_parse` (dictionary gap,
+   unresolved compound, OCR form) are not defects; `skipped` = token has
+   no parseable grammar tag (bare `word (sense)`, no-Sanskrit note …).
+   **Coverage gate:** `coverage = tagged / (tagged + skipped)`; default
+   floor 90% (`--grammar-min-coverage PCT`). Any file below the floor
+   prints `LOW-COVERAGE` and makes `--grammar` exit 1 (pass
+   `--grammar-advisory` to keep the old advisory-only behaviour). Structural
+   PASS/FAIL is unchanged; agreement findings never change the exit code.
+   Triage record: `helpers/audit_triage.py` writes
+   `Parvas/database/grammar_audit_triage.json` (corpus totals, low-coverage
+   files, limitation summary, legacy weak-render slice, pending label
+   edits). Mandatory review threshold: `of-parsed` agreement < 90%.
+
 2. **Self-review rubric (judgment, blocking on any "no").** The rendering
    agent re-reads its own output against this list and either fixes the
    file or records the reason in the Pipeline note:
@@ -367,7 +394,10 @@ phase the operator asks for, never a step of a render.
   operator wants an independent pass). Never automatic, never a
   silent skip.
 - **Mechanical half:** `make story-check PARVA=N` over every render of the
-  parva (the script gate is cheap, always run it).
+  parva (the script gate is cheap, always run it). Add `--grammar` to run
+  the per-word grammar audit + coverage gate (§8.1) and hand its per-file
+  `GRAMMAR`/`COVERAGE`/`MISMATCH` lines to the reviewer as evidence
+  (`LOW-COVERAGE` files fail this half unless `--grammar-advisory`).
 - **Judgment half (default):** at most **2 concurrent reviewer
   subagents**, each fed files **in batches** (small groups, not one
   session per file), running the §8.1 rubric; collect PASS / findings;
