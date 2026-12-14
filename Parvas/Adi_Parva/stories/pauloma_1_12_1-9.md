@@ -19,7 +19,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** Ruru asks the sage how Janamejaya killed snakes and why it happened.
 
-**Word-by-word:** *kathaṃ hiṃsitavān sarpān* — "how did he harm serpents" — the *hiṃsā* word of 1.11.13–14, now turned into a question; *sa rājā janamejayaḥ* — "that King Janamejaya" — named for the first time in this arc; *sarpā vā hiṃsitās tatra* — "or [why] were serpents harmed there"; *kim-artham* — "for what reason" — the demand for a cause; *dvija-sattama* — "O best of the twice-born," the address that matches the teacher's own *dvijottama* in 1.11.19.
+**Word-by-word:** कथम् (indecl. — how) · हिंसितवान् (nom. sg. m. ppl. of √हिंस् — did harm) · सर्पान् (acc. pl. m. — serpents) · सः (nom. sg. m. of तद् — that) · राजा (nom. sg. m. — king) · जनमेजयः (nom. sg. m. — Janamejaya) · सर्पाः (nom. pl. m. — serpents) · वा (indecl. — or) · हिंसिताः (nom. pl. m. pp. √हिंस् — harmed) · तत्र (indecl. — there) · किमर्थम् (indecl. — for what reason: किम् + अर्थ) · द्विजसत्तम (voc. sg. m. — O best of the twice-born: द्विज + सत्तम)
 
 **Imagery, sound & craft:** The question repeats *hiṃsā* in two forms — active ("he harmed") and passive ("were harmed") — turning the doctrine of the previous chapter into an inquiry. The grammar itself asks who is the agent and who the victim.
 
@@ -37,7 +37,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** He also asks why the wise Āstīka saved the snakes, and asks to hear the whole story.
 
-**Word-by-word:** *kim-arthaṃ mokṣitāś caiva pannagāḥ* — "and for what reason were the pannagas released" — *mokṣita*, the passive of the same root as the ḍuṇḍubha's *śāpa-mokṣa* (1.11.10): release is the chapter's master-word; *tena dhīmatā āstīkena* — "by that wise Āstīka"; *śrotum icchāmy aśeṣataḥ* — "I wish to hear without remainder" — the same *aśeṣataḥ* with which Sauti promised Ruru's whole life in 1.8.4; *dvijaśreṣṭha* — "best of the twice-born."
+**Word-by-word:** किमर्थम् (indecl. — for what reason) · मोक्षिताः (nom. pl. m. pp. causative √मुच् — released) · च (indecl. — and) · एव (indecl. — indeed) · पन्नगाः (nom. pl. m. — serpents) · तेन (instr. sg. m. of तद् — by him) · धीमता (instr. sg. m. — by the wise one) · आस्तीकेन (instr. sg. m. — by Āstīka) · द्विजश्रेष्ठ (voc. sg. m. — O best of the twice-born) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामि (printed इच्छम्य; pres. 1 sg. of √इष् — I wish) · अशेषतः (indecl. — entirely: अ + शेष)
 
 **Imagery, sound & craft:** The verse poses the second half of the puzzle: if killing was the king's act, delivering was the Brahmin's — and the same word *mokṣa* covers the serpent's release from a curse and the snakes' release from a sacrifice. The echo is exact.
 
@@ -55,7 +55,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** The sage says Ruru will hear the full Āstīka story from Brahmins, but he himself must leave in a hurry.
 
-**Word-by-word:** *śroṣyasi tvaṃ ruro* — "you shall hear, O Ruru" — the future of *śru*, the hearing promised; *sarvam āstīka-caritam mahat* — "the whole great story of Āstīka" — the name of the narrative to come; *brāhmaṇānāṃ kathayatām* — "from Brāhmaṇas telling it" — the oral chain; *tvarāvān gamane hy aham* — "for I am eager/hasty to go" — his reason for not telling it himself.
+**Word-by-word:** श्रोष्यसि (fut. 2 sg. of √श्रु — you shall hear) · त्वम् (nom. sg. of युष्मद् — you) · रुरो (voc. sg. m. — O Ruru) · सर्वम् (acc. sg. n. — all) · आस्तीकचरितम् (acc. sg. n. — the deed of Āstīka: आस्तीक + चरित) · महत् (acc. sg. n. — great) · ब्राह्मणानाम् (gen. pl. m. — of the Brāhmaṇas) · कथयताम् (gen. pl. m. of pres. part. √कथ् — who are telling) · त्वरावान् (nom. sg. m. — hastening) · गमने (loc. sg. n. — in going) · हि (indecl. — for) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** The verse opens with a promise and closes with a departure — *śroṣyasi* ... *gamane*. The sage hands the story over to the community of Brāhmaṇas even as he leaves the scene; the teaching is transferred from one mouth to many.
 
@@ -73,7 +73,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** As soon as he says this, the great sage disappears by yoga, and Ruru is filled with wonder.
 
-**Word-by-word:** *ity uktvā* — "having thus spoken" — the vanishing follows the word immediately; *antarhite yogāt* — "vanished through yoga" — the classic *antardhāna*, not death; *ṛṣi-vare prabhau* — "that excellent sage, the powerful one"; *saṃbhramāviṣṭa-hṛdayaḥ* — "with heart possessed of wonder/confusion" — *saṃbhrama* is the same word used of the ḍuṇḍubha's fear in 1.11.6; *mene tad adbhutam* — "he deemed it a marvel."
+**Word-by-word:** इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · अन्तर्हिते (loc. sg. m. pp. अन्तर् + √धा — having vanished) · योगात् (abl. sg. m. — by yoga-power) · तस्मिन् (loc. sg. m. of तद् — that) · ऋषिवरे (loc. sg. m. — best of seers: ऋषि + वर) · प्रभौ (loc. sg. m. — mighty one) · संभ्रमाविष्टहृदयः (printed हदयो; nom. sg. m. — with heart seized by bewilderment: संभ्रम + आविष्ट + हृदय) · रुरुः (nom. sg. m. — Ruru) · मेने (perfect 3 sg. middle of √मन् — deemed) · तत् (acc. sg. n. of तद् — that) · अद्भुतम् (printed तद्भुतम्; acc. sg. n. — wondrous)
 
 **Imagery, sound & craft:** The disappearance is told in a single compound — *antarhite yogāt* — with no spectacle. The marvel is in Ruru's reaction, not in the event, which makes the yogic power seem ordinary to the sage and extraordinary only to the witness.
 
@@ -91,7 +91,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** Ruru searches everywhere for the vanished sage, gets exhausted, and falls to the ground.
 
-**Word-by-word:** *balaṃ paramam āsthāya* — "having resorted to utmost strength" — BORI CE reads *ruruś cāpi vanaṃ sarvam* instead; *paryadhāvat samantataḥ* — "he ran around on all sides"; *tam ṛṣiṃ naṣṭam anvicchan* — "searching for the lost sage" — *naṣṭa* here means vanished, not dead; *saṃśrāntaḥ nyapatad bhuvi* — "wearied, he fell to the ground" — the same *bhuvi* as Pramadvarā's fall in 1.8.20 and the ḍuṇḍubha's resting place in 1.9.27.
+**Word-by-word:** बलम् (acc. sg. n. — strength) · परमम् (acc. sg. n. — utmost) · आस्थाय (gerund of आ + √स्था — having summoned) · पर्यधावत् (imperfect 3 sg. of परि + √धाव् — ran about) · समन्ततः (indecl. — on every side) · तम् (acc. sg. m. of तद् — him) · ऋषिम् (acc. sg. m. — seer) · नष्टम् (acc. sg. m. pp. √नश् — vanished) · अन्विच्छन् (nom. sg. m. of pres. part. अनु + √इष् — seeking) · संश्रान्तः (nom. sg. m. pp. सम् + √श्रम् — wearied) · न्यपतत् (imperfect 3 sg. of नि + √पत् — fell) · भुवि (loc. sg. f. — on the ground)
 
 **Imagery, sound & craft:** The verse is all motion — *āsthāya / paryadhāvat / anvicchan* — until the last word, *bhuvi*, drops him. The fall ends the running with a single locative.
 
@@ -109,7 +109,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** He faints and, half-unconscious, keeps thinking about the sage's true words.
 
-**Word-by-word:** *mohaṃ paramam gatvā* — "having gone to the deepest delusion/swoon" — *moha* is both fainting and spiritual confusion; *naṣṭa-saṃjña ivābhavat* — "he became as if deprived of consciousness" — the *iva* again; *tad ṛṣeḥ vacanaṃ tathyam* — "that true word of the sage" — *tathya* (truth) echoes the ḍuṇḍubha's *satya-vāk* (1.11.3) and the messenger's *na tan mṛṣā* (1.9.13); *cintayānaḥ punaḥ punaḥ* — "thinking again and again."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · मोहम् (acc. sg. m. — swoon) · परमम् (acc. sg. m. — deepest) · गत्वा (gerund of √गम् — having gone) · नष्टसंज्ञः (nom. sg. m. — bereft of consciousness: नष्ट + संज्ञा) · इव (indecl. — as if) · अभवत् (imperfect 3 sg. of √भू — became) · तदृषिवचनम् (printed तदृषर्वचनं; nom. sg. n. — that word of the seer: तत् + ऋषि + वचन) · तथ्यम् (nom. sg. n. — true) · चिन्तयानः (nom. sg. m. of pres. part. √चिन्त् — pondering) · पुनःपुनः (indecl. — again and again)
 
 **Imagery, sound & craft:** The verse's repeated *punaḥ punaḥ* makes the mind loop. The word he ponders is *tathya* — the same quality that made the curse irrevocable and the prophecy reliable — so his confusion is about how truth can bind and free at once.
 
@@ -127,7 +127,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** When he comes to, Ruru goes home and tells his father everything the ḍuṇḍubha said.
 
-**Word-by-word:** *labdha-saṃjño ruruś cāyāt* — "Ruru, regaining consciousness, came" — the reverse of 1.12.6's *naṣṭa-saṃjña*; *tadā cakhyau pituḥ* — "then he told his father" — BORI CE reads *tadyācakhyau*; *sarvam ākhyāya* — "having recounted all" — *aśeṣataḥ* in another form; *ḍuṇḍubhasya vacaḥ arthavat* — "the ḍuṇḍubha's meaningful/weighty word" — *arthavat* is the exact opposite of empty speech: full of *artha*, purpose and meaning.
+**Word-by-word:** लब्धसंज्ञः (nom. sg. m. — having regained consciousness: लब्ध + संज्ञा) · रुरुः (nom. sg. m. — Ruru) · च (indecl. — and) · आयात् (aorist 3 sg. of आ + √या — came) · तदा (indecl. — then) · आचख्यौ (perfect 3 sg. of आ + √ख्या — told) · पितुः (gen. sg. m. — to his father) · तदा (indecl. — then) · पित्रे (dat. sg. m. — to the father) · तु (indecl. — but) · सर्वम् (acc. sg. n. — all) · आख्याय (gerund of आ + √ख्या — having told) · डुण्डुभस्य (gen. sg. m. — of the ḍuṇḍubha) · वचः (acc. sg. n. of वचस् — word) · अर्थवत् (acc. sg. n. — meaningful)
 
 **Imagery, sound & craft:** The verse ends on a suspension — "having recounted all the meaningful word—" — with the next action (asking for the Āstīka tale) withheld until 1.12.8. The report is finished; the inquiry begins.
 
@@ -145,7 +145,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** Ruru asks his father again to tell him the story of Āstīka that the ḍuṇḍubha had referred to.
 
-**Word-by-word:** *apṛcchata pitaraṃ bhūyaḥ* — "he asked his father further" — *bhūyaḥ*, "again," marks a second request; *āstīkasya vacaḥ* — "the word about Āstīka" — the subject already named in 1.11.19; *ākhyāpayat tad ākhyānam* — "he caused [his father] to narrate that narrative" — the causative of *ākhyā*, matching 1.12.7's *ākhyāya*; *ḍuṇḍubhena kīrtitam* — "mentioned/praised by the ḍuṇḍubha" — *kīrt*, to recite or celebrate.
+**Word-by-word:** अपृच्छत् (imperfect 3 sg. of √प्रच्छ् — asked) · पितरम् (acc. sg. m. — father) · भूयः (indecl. — again) · सः (nom. sg. m. of तद् — he) · आस्तीकस्य (gen. sg. m. — of Āstīka) · वचः (acc. sg. n. of वचस् — word) · तदा (indecl. — then) · आख्यापयत् (imperfect 3 sg. causative of आ + √ख्या — caused to be told) · तदा (indecl. — then) · आख्यानम् (nom. sg. n. — tale) · डुण्डुभेन (instr. sg. m. — by the ḍuṇḍubha) · अथ (indecl. — then) · कीर्तितम् (nom. sg. n. pp. √कीर्त् — recounted)
 
 **Imagery, sound & craft:** The verse piles *vacas / ākhyāna / kīrtita* — three words for telling — into one line. The chain of narration is explicit: the ḍuṇḍubha mentioned it, Ruru requests it, the father will tell it.
 
@@ -163,7 +163,7 @@ Ruru asks the two questions the ḍuṇḍubha has planted: how did King Janamej
 
 **What happens:** Ruru says he wants to hear it truthfully from his father, and the father tells him the whole story.
 
-**Word-by-word:** *tat kīrtyamānaṃ bhagavaḥ śrotum icchāmi tattvataḥ* — "that which is being recounted, O venerable one, I wish to hear in truth" — *tattvataḥ* ("in reality, truly") echoes *tathyam* in 1.12.6; *pitā cāsya tad ākhyānaṃ pṛṣṭaḥ sarvaṃ nyavedayat* — "and his father, asked, reported the whole narrative to him" — *ni-√vid*, to make known, the verb of transmission.
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · कीर्त्यमानम् (acc. sg. n. of pres. pass. part. √कीर्त् — being recounted) · भगवन् (printed भगवः; voc. sg. m. — O lord) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामि (pres. 1 sg. of √इष् — I wish) · तत्त्वतः (indecl. — in truth) · पिता (nom. sg. m. — father) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — of this one) · तत् (acc. sg. n. of तद् — that) · आख्यानम् (acc. sg. n. — tale) · पृष्टः (nom. sg. m. pp. √प्रच्छ् — asked) · सर्वम् (acc. sg. n. — all) · न्यवेदयत् (imperfect 3 sg. causative of नि + √विद् — reported)
 
 **Imagery, sound & craft:** The verse fuses Ruru's request and the father's answer into one line — the question and its fulfillment in a single couplet. The *pṛṣṭaḥ* ("being asked") makes the telling a response, not a performance; dharma is passed on when asked for.
 

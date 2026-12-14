@@ -23,7 +23,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Cyavana, the sage of the previous chapter, has a son named Pramati by Sukanyā.
 
-**Word-by-word:** *sa cāpi cyavanaḥ* — "that Cyavana too" — the connective *ca* threads this chapter onto ch. 7; *bhārgavaḥ* — of Bhṛgu's line, the fire-born lineage; *sukanyāyām* — "upon Sukanyā," named as the mother, not silent; *mahātmānam* — high-souled; *pramatiṃ* — Pramati, "the thoughtful one"; *dīpta-tejasam* — "of blazing splendor," the same radiance-word that will describe Ruru and Pramadvarā.
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · च (indecl. — and) · अपि (indecl. — also) · च्यवनः (nom. sg. m. — Cyavana) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · भार्गवः (nom. sg. m. — descendant of Bhṛgu) · अजनयत् (imperfect 3 sg. causative of √जन् — begot) · सुतम् (acc. sg. m. — son) · सुकन्यायाम् (loc. sg. f. — in Sukanyā) · महात्मानम् (acc. sg. m. — great soul) · प्रमतिम् (acc. sg. m. — Pramati) · दीप्ततेजसम् (acc. sg. m. — of blazing splendor: दीप्त + तेजस्)
 
 **Imagery, sound & craft:** A genealogical verse in its purest form: the father's name, the mother's name, the son's name, and an epithet of light. The *dīpta-tejas-* formula is the family signature — Cyavana was "blazing with the splendor of the sun" (1.6.3); here the splendor passes to the next generation.
 
@@ -41,7 +41,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Pramati's son is Ruru (born of the apsaras Ghṛtācī); Ruru's son will be Śunaka — Pramadvarā's child.
 
-**Word-by-word:** *samajījanat* — "he begot," the same verb used of Cyavana in the previous verse, making the succession rhythm explicit; *ghṛtācyām* — "upon Ghṛtācī," an apsaras, so the line again takes a non-human mother; *pramadvarāyāṃ tu śunakam* — "and Śunaka upon Pramadvarā" — the *tu* marks a pivot: this child is not yet born, a flash-forward.
+**Word-by-word:** प्रमतिः (nom. sg. m. — Pramati) · तु (indecl. — but) · रुरुम् (acc. sg. m. — Ruru) · नाम (indecl. — by name) · घृताच्याम् (loc. sg. f. — in Ghṛtācī) · समजीजनत् (imperfect 3 sg. causative of सम् + √जन् — begot) · रुरुः (nom. sg. m. — Ruru) · प्रमद्वरायाम् (printed प्रमद्धरायां; loc. sg. f. — in Pramadvarā) · तु (indecl. — but) · शुनकम् (acc. sg. m. — Śunaka) · समजीजनत् (printed समजीजनम्; imperfect 3 sg. causative — begot)
 
 **Imagery, sound & craft:** Two begettings in one verse, each a mirror of the other — the repeated *-jan-* root (*ajanayat* / *samajījanat* / *samajījanam*) makes the lineage sound like a chain being forged link by link.
 
@@ -59,7 +59,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Śunaka, the child just foretold, grows into a mighty sage devoted to severe austerity and wins lasting fame.
 
-**Word-by-word:** *mahā-sattvaḥ* — "of great being/spirit," a standard epithet of spiritual force; *sarva-bhārgava-nandanaḥ* — "delight of all the Bhārgavas" — the whole clan's joy in one child; *tapasi tīvre sthitaḥ* — "abiding in fierce austerity" (*tapas* is the Bhṛgu family's engine; cf. Cyavana's and Bhṛgu's own austerity); *sthira-yaśāḥ* — "of enduring fame," a pun on *sthira* (firm) and *yaśas* (renown).
+**Word-by-word:** शुनकः (nom. sg. m. — Śunaka) · तु (indecl. — but) · महासत्वः (nom. sg. m. — of great strength: महा + सत्व) · सर्वभार्गवनन्दनः (nom. sg. m. — joy of all Bhṛgus: सर्व + भार्गव + नन्दन) · जातः (nom. sg. m. pp. √जन् — born) · तपसि (loc. sg. n. — in austerity) · तीव्रे (loc. sg. n. — fierce) · च (indecl. — and) · स्थितः (nom. sg. m. pp. √स्था — established) · स्थिरयशाः (nom. sg. m. of स्थिरयशस् — of firm fame: स्थिर + यशस्) · ततः (indecl. — thence)
 
 **Imagery, sound & craft:** The verse stacks four honorifics before it permits a single action — the accumulation itself is the portrait: this child is already a legend. The *-nandana* / *sthira-yaśāḥ* echo makes sound into praise.
 
@@ -77,7 +77,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Sauti tells Śaunaka that he will now narrate Ruru's whole life at length, and asks him to listen completely.
 
-**Word-by-word:** *tasya brahmarṣeḥ* — "of that Brahman-sage" (the OCR reads *brahmatruroḥ*, a scan corruption; the md gloss and context give *brahmarṣeḥ*); *bhūri-tejasas* — "of abundant splendor," the lineage epithet again; *vistareṇa* — "at length, in detail"; *aśeṣataḥ* — "without remainder, completely" — the same *aśeṣa* word that frames other recital-promises in the epic.
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · ब्रह्मर्षेः (printed ब्रह्मत्रुरोः; gen. sg. m. — of the brahmarṣi: ब्रह्म + ऋषि) · रुरोः (gen. sg. m. — of Ruru) · सर्वम् (acc. sg. n. — all) · चरितम् (acc. sg. n. — deed) · भूरितेजसः (gen. sg. m. — of abundant splendor: भूरि + तेजस्) · विस्तरेण (instr. sg. m. — at length) · प्रवक्ष्यामि (fut. 1 sg. of प्र + √वच् — I shall tell) · तत् (acc. sg. n. of तद् — that) · शृणु (imper. 2 sg. of √श्रु — hear) · त्वम् (nom. sg. of युष्मद् — you) · अशेषतः (indecl. — fully)
 
 **Imagery, sound & craft:** A hinge verse, built on the standard "I shall tell — hear" formula. Its function is not information but authorization: the story now has a speaker, a listener, and a promised scope.
 
@@ -95,7 +95,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Sauti introduces Sthūlakeśa, an ancient great sage, learned and austere, who delights in the welfare of all creatures.
 
-**Word-by-word:** *ṛṣir āsīn mahān pūrvam* — "of old there lived a great sage" — the epic's "there was" opening; *tapo-vidyā-samanvitaḥ* — "endowed with austerity (*tapas*) and sacred learning (*vidyā*)"; *sarva-bhūta-hite rataḥ* — "delighting in the welfare of all beings" — his defining trait is benevolence, not power.
+**Word-by-word:** ऋषिः (nom. sg. m. — seer) · आसीत् (imperfect 3 sg. of √अस् — there was) · महान् (nom. sg. m. of महत् — great) · पूर्वम् (indecl. — formerly) · तपोविद्यासमन्वितः (nom. sg. m. — endowed with austerity and learning: तपस् + विद्या + समन्वित) · स्थूलकेशः (nom. sg. m. — Sthūlakeśa) · इति (indecl. — thus) · ख्यातः (nom. sg. m. pp. √ख्या — known) · सर्वभूतहिते (loc. sg. n. — in the good of all beings: सर्व + भूत + हित) · रतः (nom. sg. m. pp. √रम् — delighting)
 
 **Imagery, sound & craft:** The name is glossed inside the verse: *sthūla-keśa* — "coarse-haired" — an unprepossessing name for a great sage. The text deliberately contrasts the humble exterior with the universal compassion inside.
 
@@ -113,7 +113,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Just then, the gandharva king Viśvāvasu fathered a child on the apsaras Menakā.
 
-**Word-by-word:** *etasminn eva kāle tu* — "at that very time" — the narrator synchronizes two stories: the genealogy and the foundling's origin; *gandharva-rājaḥ* — king of the Gandharvas, the celestial musicians; *viprarṣe* — "O Brāhmaṇa-sage," an address to the listener; *prajajñivān* — "begot" (the same *-jan-* root again); *viśvāvasuḥ iti smṛtaḥ* — "known as Viśvāvasu," the name given as a mark of recognition.
+**Word-by-word:** एतस्मिन् (loc. sg. m. of एतद् — in this) · एव (indecl. — very) · काले (loc. sg. m. — time) · तु (indecl. — but) · मेनकायाम् (loc. sg. f. — in Menakā) · प्रजज्ञिवान् (perfect 3 sg. of √जन् — was born) · गन्धर्वराजः (nom. sg. m. — king of the gandharvas: गन्धर्व + राज) · विप्रर्षे (printed विप्रेषे; voc. sg. m. — O Brāhmaṇa-seer: विप्र + ऋषि) · विश्वावसुः (nom. sg. m. — Viśvāvasu) · इति (indecl. — thus) · स्मृतः (nom. sg. m. pp. √स्मृ — remembered)
 
 **Imagery, sound & craft:** The child's parents are named before the child — a deliberate reversal. The gandharva and apsaras belong to the celestial sphere, so the girl who will be found by a human (in human form) has a divine origin hidden in her.
 
@@ -131,7 +131,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Menakā gives birth and abandons the baby near Sthūlakeśa's hermitage.
 
-**Word-by-word:** *yathā-kālam* — "at the due time," i.e. when the pregnancy was complete; *taṃ garbham utsasarja* — "she abandoned that embryo/child" — *utsṛj-* is the epic's standard word for casting out (compare the abandonment of Śakuntalā); *bhṛgu-nandana* — "O delight of Bhṛgu" — the address to Śaunaka again, pulling the frame into the story; *sthūlakeśāśramam prati* — "toward Sthūlakeśa's hermitage" — the destination is precise, not random.
+**Word-by-word:** अप्सरा (nom. sg. f. — the apsaras) · मेनका (nom. sg. f. — Menakā) · तस्य (gen. sg. m. of तद् — of him) · तम् (acc. sg. m. of तद् — that) · गर्भम् (acc. sg. m. — embryo) · भृगुनन्दन (voc. sg. m. — O joy of Bhṛgu) · उत्ससर्ज (perfect 3 sg. of उद् + √सृज् — abandoned) · यथाकालम् (indecl. — at the due time: यथा + काल) · स्थूलकेशाश्रमम् (acc. sg. m. — the hermitage of Sthūlakeśa: स्थूलकेश + आश्रम) · प्रति (indecl. — towards)
 
 **Imagery, sound & craft:** The girl is deposited at the door of the very sage who will raise her — geography as providence. The text gives no motive here; the next verse supplies the moral judgment.
 
@@ -149,7 +149,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Menakā leaves the infant on the riverbank and goes away, called pitiless and shameless by the text.
 
-**Word-by-word:** *nadyās tīre* — "on the river's bank" — the classic exposure-site; *jagāma sā* — "she went away"; *nirdayā* — "pitiless," without *dayā* (compassion); *nirapatrapā* — "shameless," without *apatrapā* (modesty, self-reproach). The KM text adds † *ap sarā menakā brahmann...* — the harsh characterization is vulgate material.
+**Word-by-word:** उत्सृज्य (gerund of उद् + √सृज् — having abandoned) · च (indecl. — and) · एव (indecl. — indeed) · तम् (acc. sg. m. of तद् — that) · गर्भम् (acc. sg. m. — embryo) · नद्याः (gen. sg. f. — of the river) · तीरे (loc. sg. n. — on the bank) · जगाम (perfect 3 sg. of √गम् — went) · सा (nom. sg. f. of तद् — she) · अप्सरा (nom. sg. f. — the apsaras) · मेनका (nom. sg. f. — Menakā) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · निर्दया (nom. sg. f. — pitiless: निः + दया) · निरपत्रपा (nom. sg. f. — shameless: निः + अपत्रपा)
 
 **Imagery, sound & craft:** Two negatives stacked — *nir-dayā*, *nir-apatrapā* — the repeated *nir-* makes the indictment rhythmic. The riverbank is both a place and a symbol: a boundary between the celestial mother and the human world she leaves behind.
 
@@ -167,7 +167,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Sthūlakeśa sees the abandoned baby girl shining with supernatural radiance.
 
-**Word-by-word:** *amara-garbhābhām* — "shining like the child/womb of an immortal" — the Sanskrit *-ābhā* (splendor, likeness) links the girl to the divine; *jvalantīm iva ca śriyā* — "as if blazing with *śrī*" — *śrī* is both radiance and fortune/goddess; *samutṛṣṭām* — "cast away"; *nadi-tīre* — "on the riverbank"; *mahān ṛṣiḥ* — "the great sage."
+**Word-by-word:** कन्याम् (acc. sg. f. — girl) · अमरगर्भाभाम् (acc. sg. f. — resembling a divine embryo: अमर + गर्भ + आभा) · ज्वलन्तीम् (acc. sg. f. of pres. part. √ज्वल् — blazing) · इव (indecl. — as if) · च (indecl. — and) · श्रिया (instr. sg. f. — with beauty) · ताम् (acc. sg. f. of तद् — her) · ददर्श (perfect 3 sg. of √दृश् — saw) · समुत्सृष्टाम् (acc. sg. f. pp. सम् + उद् + √सृज् — abandoned) · नदीतीरे (loc. sg. n. — on the riverbank: नदी + तीर) · महानृषिः (nom. sg. m. — the great seer: महा + ऋषि)
 
 **Imagery, sound & craft:** The verse holds two perceptions at once: the *objectively* abandoned child and the *radiantly* divine child. The simile *iva* — "as it were" — keeps the comparison alive; she is not said to be a goddess, only to look like one. This is the seed of the whole tragedy: her beauty is what makes her lovable and what dooms her.
 
@@ -185,7 +185,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** The sage sees her alone, with no relatives anywhere, and the sentence breaks off mid-thought into the next verse.
 
-**Word-by-word:** *tejasvī* — "lustrous," the sage's own radiance answering hers; *vijane* — "in a lonely place"; *bandhu-varjitām* — "deprived of kinsmen" — the legal as well as emotional condition of a foundling; *mahādvijaḥ* — "the great twice-born," his Vedic status, repeated name and epithet for emphasis.
+**Word-by-word:** स्थूलकेशः (nom. sg. m. — Sthūlakeśa) · सः (nom. sg. m. of तद् — he) · तेजस्वी (nom. sg. m. — resplendent) · विजने (loc. sg. n. — in the lonely place) · बन्धुवर्जिताम् (acc. sg. f. — bereft of kin: बन्धु + वर्जित) · सः (nom. sg. m. of तद् — he) · ताम् (acc. sg. f. of तद् — her) · दृष्ट्वा (gerund of √दृश् — having seen) · तदा (indecl. — then) · कन्याम् (acc. sg. f. — girl) · स्थूलकेशः (nom. sg. m. — Sthūlakeśa) · महाद्विजः (printed महाद्धिजः; nom. sg. m. — great twice-born: महा + द्विज)
 
 **Imagery, sound & craft:** The verse ends on an enjambment — "Sthūlakeśa, the great twice-born—" — with the verb (*jagrāha*, "he took her up") withheld until 1.8.11. The suspended grammar enacts the pause before the rescue: the sage sees, and for one verse the story holds its breath.
 
@@ -203,7 +203,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Sthūlakeśa, moved by compassion, takes the girl and raises her in his hermitage.
 
-**Word-by-word:** *jagrāha ... pupoṣa ca* — "he took ... and nurtured" — the two verbs of adoption; *kṛpāviṣṭaḥ* — "filled with compassion," the motives stated in a single word; *muni-śreṣṭhaḥ* — "foremost of sages"; *varārohā* — "fair-hipped," a standard beauty epithet; *āśrama-pade śubhe* — "in his auspicious hermitage-precinct."
+**Word-by-word:** जग्राह (perfect 3 sg. of √ग्रह् — took) · च (indecl. — and) · मुनिश्रेष्ठः (nom. sg. m. — best of sages: मुनि + श्रेष्ठ) · कृपाविष्टः (nom. sg. m. — filled with pity: कृपा + आविष्ट) · पुपोष (perfect 3 sg. of √पुष् — nourished) · च (indecl. — and) · ववृधे (perfect 3 sg. middle of √वृध् — grew) · सा (nom. sg. f. of तद् — she) · वरारोहा (nom. sg. f. — of fair hips) · तस्य (gen. sg. m. of तद् — his) · आश्रमपदे (loc. sg. n. — in the hermitage: आश्रम + पद) · शुभे (loc. sg. n. — auspicious)
 
 **Imagery, sound & craft:** The verse completes the suspension of 1.8.10 — *jagrāha* finally lands. The *-ca ... ca* pairing ("took and nurtured") gives the action a settled, two-beat completeness, like a ritual performed.
 
@@ -221,7 +221,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** The sage performs the jātaka and all the other Vedic rites for her, correctly and in order.
 
-**Word-by-word:** *jātaka-ādyāḥ kriyāḥ* — "the birth-rite and other ceremonies" — *jātakarman*, the first samskāra; *asyaḥ* — "for her" (the girl, genitive); *vidhi-pūrvam yathā-kramam* — "with rule first, in due sequence" — the formula for a correctly performed ritual; *mahā-bhāgaḥ* — "illustrious, great of fortune"; *sumahān ṛṣiḥ* — "the very great sage."
+**Word-by-word:** जातकाद्याः (nom. pl. f. — the birth-rites and the rest: जातक + आदि) · क्रियाः (nom. pl. f. — rites) · च (indecl. — and) · अस्याः (gen. sg. f. of इदम् — of her) · विधिपूर्वम् (indecl. — according to rule) · यथाक्रमम् (indecl. — in due order: यथा + क्रम) · स्थूलकेशः (nom. sg. m. — Sthūlakeśa) · महाभागः (nom. sg. m. — blessed one) · चकार (perfect 3 sg. of √कृ — performed) · सुमहान् (nom. sg. m. of सुमहत् — very great) · ऋषिः (nom. sg. m. — seer)
 
 **Imagery, sound & craft:** The verse is almost a ritual instruction — *vidhi-pūrvaṃ yathā-kramam* is technical precision. Its dryness is the point: legitimacy is conferred by correct procedure, not by feeling.
 
@@ -239,7 +239,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** The sage names her Pramadvarā because she excels all other fair women in character, beauty, and virtues.
 
-**Word-by-word:** *pramadābhyo varā* — "better than fair women" — the name is an argument: *pramadā* (a fair woman) + *varā* (best); *sattva-rūpa-guṇānvitā* — "endowed with *sattva* (purity of being), *rūpa* (beauty), *guṇa* (virtues)" — the three qualifications; *tataḥ* — "therefore" — the naming follows causally; *nāma cakre* — "he made a name," i.e. he named her.
+**Word-by-word:** प्रमदाभ्यः (abl. pl. f. — than the maidens: प्रमदा) · वरा (nom. sg. f. — better) · सा (nom. sg. f. of तद् — she) · तु (indecl. — but) · सत्त्वरूपगुणान्विता (nom. sg. f. — endowed with goodness, beauty, and virtue: सत्त्व + रूप + गुण + अन्विता) · ततः (indecl. — then) · प्रमद्वरी (printed प्रमद्धरेति; nom. sg. f. — Pramadvarī) · इति (indecl. — thus) · अस्याः (gen. sg. f. of इदम् — of her) · नाम (acc. sg. n. — name) · चक्रे (perfect 3 sg. middle of √कृ — made) · महानृषिः (nom. sg. m. — the great seer)
 
 **Imagery, sound & craft:** The verse performs an etymology: the name is not arbitrary but a condensed judgment. The three abstract nouns — *sattva, rūpa, guṇa* — are packed into one compound, then unfolded into a name.
 
@@ -257,7 +257,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Ruru sees Pramadvarā at the hermitage and falls in love with her.
 
-**Word-by-word:** *āśrama-pade tasya* — "in his hermitage-precinct" — the same location as her upbringing (1.8.11); *dharmātmā* — "righteous-souled" — his defining epithet, in tension with what follows; *kila* — "as it is told" — a narrator's hedge, marking a slight embarrassment at the sage's son falling for a woman; *madanopahataḥ* — "struck by *madana*" — love as a blow, the same verb-root (*upahata*) used for grief elsewhere.
+**Word-by-word:** ताम् (acc. sg. f. of तद् — her) · आश्रमपदे (loc. sg. n. — in the hermitage) · तस्य (gen. sg. m. of तद् — his) · रुरुः (nom. sg. m. — Ruru) · दृष्ट्वा (gerund of √दृश् — having seen) · प्रमद्वराम् (acc. sg. f. — Pramadvarā) · बभूव (perfect 3 sg. of √भू — became) · किल (indecl. — indeed) · धर्मात्मा (nom. sg. m. — righteous soul) · मदनोपहतः (nom. sg. m. pp. मदन + उप + √हन् — smitten by love) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** *Dharmātmā* and *madanopahataḥ* sit in the same line — dharma and desire in one breath. The hedge *kila* is a tiny narrative smile.
 
@@ -275,7 +275,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Ruru tells his father Pramati through friends; Pramati goes to Sthūlakeśa and asks for the girl's hand.
 
-**Word-by-word:** *sakhibhiḥ* — "through companions/friends" — he does not go himself; *śrāvayāmāsabhārgavam* — "made the Bhārgava hear" — the causative of *śru*, to cause to hear; *abhyayācat tām* — "asked for her" — the formal request for a bride; *yaśasvinam* — "the renowned one," Sthūlakeśa's honorific.
+**Word-by-word:** पितरम् (acc. sg. m. — father) · सखिभिः (instr. pl. m. — with friends) · सः (nom. sg. m. of तद् — he) · अथ (indecl. — then) · श्रावयामास (perfect 3 sg. causative of √श्रु — caused to hear) · भार्गवम् (acc. sg. m. — the Bhārgava) · प्रमतिः (nom. sg. m. — Pramati) · च (indecl. — and) · अभ्ययाचत् (imperfect 3 sg. of अभि + √याच् — requested) · ताम् (acc. sg. f. of तद् — her) · स्थूलकेशम् (acc. sg. m. — Sthūlakeśa) · यशस्विनीम् (printed यशस्विनीं; acc. sg. f. — the glorious)
 
 **Imagery, sound & craft:** The courtship is conducted entirely by proxies — son to friends to father to sage. The chain of messengers makes the suit formal, almost diplomatic.
 
@@ -293,7 +293,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Sthūlakeśa gives Pramadvarā to Ruru and sets the wedding for an auspicious star, under Bhaga's constellation.
 
-**Word-by-word:** *prādāt pitā* — "the father gave" — the *pitā* is Sthūlakeśa, the adoptive father; *rurave* — "to Ruru" (dative); *vivāhaṃ sthāpayitvāgre* — "fixing the wedding ahead/in advance" — a date is set; *nakṣatre bhaga-daivate* — "under the constellation whose deity is Bhaga" — Bhaga is the god of portions, shares, and marital fortune.
+**Word-by-word:** ततः (indecl. — then) · प्रादात् (aorist 3 sg. of प्र + √दा — gave) · पिता (nom. sg. m. — father) · कन्याम् (acc. sg. f. — daughter) · रुरवे (dat. sg. m. — to Ruru) · ताम् (acc. sg. f. of तद् — her) · प्रमद्वराम् (acc. sg. f. — Pramadvarā) · विवाहम् (acc. sg. m. — marriage) · स्थापयित्वा (gerund causative of √स्था — having fixed) · अग्रे (indecl. — later) · नक्षत्रे (loc. sg. n. — under the asterism) · भगदैवते (loc. sg. n. — presided by Bhaga: भग + दैवत)
 
 **Imagery, sound & craft:** The detail is precise and ominous in retrospect: Bhaga, the god of the *bhāga* (portion/lot), presides over the moment when Pramadvarā's portion will be cut short. The auspicious hour is scheduled — so is the catastrophe inside it.
 
@@ -311,7 +311,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** A few days later, with the wedding approaching, Pramadvarā is playing with her friends.
 
-**Word-by-word:** *katipayāhasya* — "of a few days" — the time-gap is deliberately vague; *vivāhe samupasthite* — "when the wedding had drawn near" — not yet performed; *sakhībhiḥ krīḍatī sārtham* — "playing with her companions" — *krīḍ* is the verb of carefree play; *vara-varṇinī* — "of excellent color/complexion" — the beauty epithet that will be brutally reversed in 1.8.20 (*vivarṇā*, "drained of color").
+**Word-by-word:** ततः (indecl. — then) · कतिपयाहस्य (gen. sg. m. — of a few days: कतिपय + अह) · विवाहे (loc. sg. m. — at the marriage) · समुपस्थिते (loc. sg. m. pp. सम् + उप + √स्था — arrived) · सखीभिः (instr. pl. f. — with girl-friends) · क्रीडती (nom. sg. f. of pres. part. √क्रीड् — sporting) · सार्धम् (indecl. — together) · सा (nom. sg. f. of तद् — she) · कन्यावरवर्णिनी (nom. sg. f. — the fair-hued maiden: कन्या + वर + वर्णिनी)
 
 **Imagery, sound & craft:** The verse ends on a dash in the translation because the Sanskrit sentence flows into 1.8.18. Play, friends, approaching wedding — the ordinary happiness is described with no foreshadowing adjective. The normality is the horror.
 
@@ -329,7 +329,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Pramadvarā doesn't notice a sleeping snake lying across her path and steps on it, because Time is driving her toward death.
 
-**Word-by-word:** *na āpaśyat* — "she did not see" — the negative is the first words; *saṃprasuptaṃ bhujaṅgam* — "a serpent sound asleep" — *sam-pra-supta* is deep sleep; *tiryag-āyatam* — "stretched crosswise" — a bar lying across her way; *mumūrṣuḥ* — "wanting to die, fated to die" — the desiderative of *mṛ*, with fatalistic force; *kāla-coditā* — "impelled by Time" — *kāla* is named as the driver.
+**Word-by-word:** न (indecl. — not) · अपश्यत् (imperfect 3 sg. of √दृश् — saw) · संप्रसुप्तम् (acc. sg. m. pp. सम् + प्र + √स्वप् — fast asleep) · वै (indecl. — indeed) · भुजंगम् (acc. sg. m. — serpent) · तिर्यगायतम् (acc. sg. m. — lying across: तिर्यक् + आयत) · पदा (instr. sg. n. — with her foot) · च (indecl. — and) · एनम् (acc. sg. m. of एनद् — him) · समाक्रामत् (printed समाक्रामन्; imperfect 3 sg. of सम् + आ + √क्रम् — stepped upon) · मुमूर्षुः (nom. sg. f. of desiderative √मृ — about to die) · कालचोदिता (nom. sg. f. pp. काल + √चुद् — impelled by time)
 
 **Imagery, sound & craft:** Four small nouns carry the whole catastrophe: play, path, sleep, foot. The serpent is not hostile — it is asleep. The girl is not careless by character — she is *kāla-coditā*. The syntax distributes blame nowhere.
 
@@ -347,7 +347,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** The serpent, also driven by Time, bites the unaware girl and injects its venom.
 
-**Word-by-word:** *coditaḥ kāla-dharmaṇā* — "impelled by the law of Time" — the serpent is as much an instrument as the girl; *saṃpramattāyāḥ* — "of the heedless one" — the same root (*pramāda*) that named the serpent's sleep, now applied to her; *viṣa-upaliptān daśanān* — "fangs smeared with poison"; *bhṛśam aṅge nyapātayat* — "he drove [them] deep into her body."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तस्याः (gen. sg. f. of तद् — her) · संप्रमत्तायाः (gen. sg. f. pp. सम् + प्र + √मद् — heedless) · चोदितः (nom. sg. m. pp. √चुद् — impelled) · कालधर्मणा (instr. sg. m. — by the law of time: काल + धर्म) · विषोपलिप्तान् (acc. pl. m. — smeared with poison: विष + उपलिप्त) · दशनान् (acc. pl. m. — fangs) · भृशम् (indecl. — deeply) · अङ्गे (loc. sg. n. — in the limb) · न्यपातयत् (imperfect 3 sg. causative of नि + √पत् — struck down)
 
 **Imagery, sound & craft:** The repetition of *codita* / *kāla* from 1.8.18 makes serpent and victim mirror images — both pushed by the same law. The bite is described technically, almost clinically: fangs, poison, body. No triumph, no hiss.
 
@@ -365,7 +365,7 @@ Then, days before the wedding, Pramadvarā plays with her companions. She does n
 
 **What happens:** Struck by the snake, Pramadvarā collapses at once, losing her color, her glow, her ornaments, and her senses.
 
-**Word-by-word:** *papāta sahasā bhuvi* — "she fell suddenly to the ground" — *sahasā* is the word for abruptness; *vivarṇā* — "colorless," the direct inversion of 1.8.17's *vara-varṇinī*; *vigata-śrīkā* — "deprived of *śrī*" — the radiance of 1.8.9 extinguished; *bhraṣṭābharaṇa-cetanā* — "her ornaments and consciousness dropped away" — a compound yoking the outer decoration to the inner sense.
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · दृष्टा (nom. sg. f. pp. √दृश् — struck; here दष्टा "bitten") · तेन (instr. sg. m. of तद् — by that) · सर्पेण (instr. sg. m. — serpent) · पपात (perfect 3 sg. of √पत् — fell) · सहसा (indecl. — suddenly) · भुवि (loc. sg. f. — on the ground) · विवर्णा (nom. sg. f. — pale) · विगतश्रीका (nom. sg. f. — bereft of beauty: विगत + श्रीका) · भ्रष्टाभरणचेतना (nom. sg. f. — with ornaments and senses fallen away: भ्रष्ट + आभरण + चेतना)
 
 **Imagery, sound & craft:** Four losses in a single line — color, radiance, ornaments, consciousness — each a compound, each stripping one layer of the girl. The chapter that named her "best of fair women" reduces her to a body on the ground. Note the reversal of the *śrī* image: the girl who blazed like a deity (1.8.9) is now *vigata-śrīkā*.
 

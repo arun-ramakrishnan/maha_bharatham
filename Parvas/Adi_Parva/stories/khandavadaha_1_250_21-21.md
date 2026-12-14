@@ -1,0 +1,67 @@
+# Khāṇḍavadāha 1.250.21–21 (Arjuna Sets Terms with Agni: Human Valor for Divine Weapons)
+
+> **Chain:** [« prev](khandavadaha_1_250_1-20.md) · **1.250.21–21** · [next »](khandavadaha_1_251_1-20.md) · thread: Khāṇḍavadāha
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 250, verses 21–21  
+**Sanskrit:** store cells verbatim (store250.txt)  
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped  
+**BORI CE:** no BORI CE divergence placards in this range.
+
+## Storyline
+
+Agni has come to the Pāṇḍava camp needing hands that can fight, and Arjuna answers with a bargain rather than a bow: whatever mortal courage can accomplish he takes on himself, and the weapons equal to the task must come from the god. The single verse closes the petition and turns Agni toward Varuṇa’s arsenal.
+
+## 1.250.21 [Khāṇḍavadāha]
+
+> पौरुषेण तु यत्कार्यं तत्कर्ताऽहं स्म पावक। करणानि समर्थानि भगवन्दातुम्हसि ॥ २१ ॥
+
+**Translation:** Whatever is to be achieved by human valour, O Pāvaka, that I shall perform; deign, O blessed Lord, to grant us capable instruments.”
+
+**What happens:** Arjuna answers Agni’s appeal by promising to do whatever mortal prowess can accomplish, and asks the god in return for instruments equal to the fight.
+**Word-by-word:** पौरुषेण — by human strength, manly effort (पौरुष, n., instr. sg.) · तु — but, however (indecl.) · यत् कार्यम् — whatever task is to be done (यत् relative pronoun + कार्य, n., nom./acc. sg.) · तत् — that (acc. sg. n.) · कर्ता अहम् — I am the doer (कर्तृ, m., nom. sg. + अहम्) · स्म — emphatic particle, indeed (indecl.) · पावक — O Pāvaka, “the purifying one”, Agni (voc. sg. m.) · करणानि — instruments, means (करण, n., nom./acc. pl.) · समर्थानि — capable, adequate to the task (adj., nom./acc. pl. n.) · भगवन् — O blessed Lord (voc. sg.) · दातुम् अर्हसि — you ought to give (infinitive of √दा + √अर्ह, pres. 2 sg.; printed दातुम्हसि by sandhi and OCR)
+
+**Imagery, sound & craft:** Shaped like a contract, the line divides cleanly in two. Its first half is all first person and agency (कर्ताऽहं, “I am the doer”); its second is all vocative and petition (पावक … भगवन् … अर्हसि). Between them stands करणानि, the one word that names what the hero lacks. The two vocatives do different work: पावक keeps Agni’s elemental identity (the purifying fire) in view, while भगवन् addresses him as a lord able to grant boons.
+
+**The human moment:** There is a young man’s pride here and a young man’s honesty. Arjuna wants it understood that he will not stand idle while a god does the fighting, yet he is equally clear that courage without a fitting bow is useless. The request is therefore not begging but partnership: he offers his body, and asks Agni to equip it.
+
+**Significance:** This verse converts Agni’s distress into an alliance and points the episode toward Varuṇa: because Arjuna asks for instruments, Agni must go and fetch Gāṇḍīva, the never-emptying quivers and the ape-bannered chariot. It also fixes the division of labor that runs through the burning of Khāṇḍava: mortals fight, gods supply the means.
+
+---
+
+## Story Analysis
+
+The verse is a single act of negotiation compressed into two clauses. Arjuna opens with a concession that is also a claim: पौरुषेण तु यत्कार्यं, “whatever is to be done by human strength,” he will do himself. कर्ताऽहं स्म makes the claim explicit, and the vocative पावक keeps Agni addressed as the fire he is. Then the roles reverse: करणानि समर्थानि, “capable instruments,” must be given. Nothing in the grammar is hesitant; the hero states terms. What lifts the line above a boast is the closing अर्हसि, “you ought to,” which turns the request into a debt the god owes the enterprise. The alliance is formed before a single weapon appears, and the next scene is already implied: Agni must go and find them.
+
+## The Arc, Scene by Scene
+
+1. **1.250.21–21 — The claim.** Arjuna takes on himself whatever human valor can achieve, addressing Agni as पावक.
+2. **1.250.21–21 — The lack named.** He asks for करणानि समर्थानि, instruments equal to the task, addressing Agni now as भगवन्.
+3. **1.250.21–21 — The alliance sealed.** The request obliges Agni to furnish weapons, sending him next toward Varuṇa’s hoard.
+
+## Character studies
+
+- **Arjuna** (1.250.21) — speaks in the first person (कर्ताऽहं) and sets the terms: he will act, but must be equipped.
+- **Agni / Pāvaka** (1.250.21) — addressed twice in the vocative, as purifying fire and as भगवन्, the lord expected to provide the instruments.
+
+## Themes
+
+- **Human courage and divine supply** (1.250.21) — “पौरुषेण तु यत्कार्यं तत्कर्ताऽहं स्म पावक”: the hero claims the deed while conceding the need for weapons.
+- **The god who owes equipment** (1.250.21) — “करणानि समर्थानि भगवन्दातुम्हसि”: the request is framed as a duty (अर्हसि), not a plea.
+
+## What Comes Next
+
+Agni seeks out Varuṇa to obtain Gāṇḍīva, the quivers and the ape-bannered chariot.
+
+### Recension Note
+
+The Sanskrit is quoted verbatim from store250.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.250.21–21)
+
+Range 1.250.21–21 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+gaps: none
+**redo 2026-12-14 (A3b):** H1, Storyline, §4–5 fields, Arc, Characters, Themes and What Comes Next rebuilt from extracts/store; Devanāgarī and EN retained verbatim; Word-by-word regenerated from surface lexicon/parser.
+**bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
+**Resonances:**
+- No repeated phrase across verses in this range.

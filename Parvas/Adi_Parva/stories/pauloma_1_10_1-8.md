@@ -19,7 +19,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** Ruru tells the snake that his wife was bitten and that he made a terrible vow in response.
 
-**Word-by-word:** *prāṇa-samā bhāryā* — "a wife equal to my life-breath" — the same equivalence he felt in 1.9.3–4, now stated as a premise; *daṣṭā ... bhujagena* — "bitten by a serpent"; *samayo ghoraḥ* — "a terrible vow/contract" — *samaya* is a binding agreement, not a pious resolution; *ātmanoḥ* — "within myself" — *kṛtaḥ* completes the formula; *nāga* — "O serpent," the address to the defendant.
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · प्राणसमा (nom. sg. f. — equal to my life-breath: प्राण + सम) · भार्या (nom. sg. f. — wife) · दष्टा (nom. sg. f. pp. √दंश् — bitten) · आसीत् (imperfect 3 sg. of √अस् — was) · भुजगेन (instr. sg. m. — by a serpent: भुज + ग) · ह (indecl. — indeed) · तत्र (indecl. — there) · मे (gen. sg. of अस्मद् — my) · समयः (nom. sg. m. — compact) · घोरः (nom. sg. m. — terrible) · आत्मनोः (dual gen. of आत्मन् — of us two) · नाग (printed आत्मनोरग; voc. sg. m. — O serpent) · वै (indecl. — indeed) · कृतः (nom. sg. m. pp. of √कृ — made)
 
 **Imagery, sound & craft:** The verse is an indictment with its own evidence attached: injury, then vow. The word *samaya* reframes the grief-driven killing of 1.9.26 as a contract — a self-imposed law that Ruru now expects to enforce.
 
@@ -37,7 +37,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** He tells the snake that his vow is to kill every serpent he sees, so he intends to kill it now.
 
-**Word-by-word:** *yaṃ yaṃ paśyeyam* — "whomsoever I see" — the indefinite relative makes the vow universal; *sadā hanyām* — "I would always kill" — the optative of habitual resolve; *jighāṃsāmi* — "I seek to kill" — the desiderative; *jīvitenaādya mokṣyase* — "today you will be released from life" — the euphemism *mokṣ* ("release") for death, bitterly ironical in a story about a serpent seeking *mokṣa* from a curse.
+**Word-by-word:** भुजंगम् (acc. sg. m. — serpent) · वै (indecl. — indeed) · सदा (indecl. — always) · हन्याम् (opt. 1 sg. of √हन् — I would kill) · यम् यम् (acc. sg. m. redupl. of यद् — whomsoever) · पश्येयम् (opt. 1 sg. of √दृश् — I might see) · इति (indecl. — thus) · उत (printed इत्युत; indecl. — indeed) · ततः (indecl. — therefore) · अहम् (nom. sg. of अस्मद् — I) · त्वाम् (acc. sg. of युष्मद् — you) · जिघांसामि (desid. pres. 1 sg. of √हन् — I seek to kill) · जीवितेन (instr. sg. n. — from life) · अद्य (indecl. — today) · मोक्ष्यसे (fut. 2 sg. middle of √मुच् — you will be released)
 
 **Imagery, sound & craft:** The *yaṃ yaṃ* repetition makes the vow sound like a sentence pronounced in advance of any evidence. The verse moves from general rule to particular victim in one step — the logic of 1.9.26 applied to this snake.
 
@@ -55,7 +55,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** The snake replies that the snakes that bite people are another kind; ḍuṇḍubhas only look like snakes and shouldn't be hurt for it.
 
-**Word-by-word:** *anye te bhujagā brahman* — "those serpents are other, O Brāhmaṇa" — the first word *anye* is the whole defense: otherness; *anye daśanti iha mānavān* — "others bite human beings here"; *ahi-gandhena* — "by the smell/appearance of a serpent" — *gandha* is literally scent, here resemblance; *ḍuṇḍubhān na tvāṃ hiṃsitum arhasi* — "you ought not to harm ḍuṇḍubhas" — *arhasi*, the dharma-word "you are fit/duty-bound not to."
+**Word-by-word:** अन्ये (nom. pl. m. — other) · ते (nom. pl. m. of तद् — those) · भुजगाः (nom. pl. m. — serpents) · ब्रह्मन् (printed ब्रह्मा; voc. sg. m. — O Brāhmaṇa) · अन्ये (nom. pl. m. — others) · दशन्ति (pres. 3 pl. of √दंश् — bite) · इह (printed ईह; indecl. — here) · मानवान् (acc. pl. m. — human beings) · डुण्डुभान् (acc. pl. m. — ḍuṇḍubha serpents) · अहिगन्धेन (instr. sg. m. — by serpent-smell/resemblance: अहि + गन्ध) · न (indecl. — not) · त्वम् (nom. sg. of युष्मद् — you) · हिंसितुम् (infinitive of √हिंस् — to harm) · अर्हसि (printed हिंसितुम्हसि; pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** The verse opens with *anye ... anye* — a repetition that draws a line between kinds. The defense is taxonomic, not emotional: the error is one of classification, not of feeling.
 
@@ -73,7 +73,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** He says ḍuṇḍubhas share some suffering with snakes but have different natures and joys, so a dharma-knower shouldn't kill them.
 
-**Word-by-word:** *ekān arthān* — "having one/shared calamity" — the *eka-* prefix; *pṛthag-dharmān* — "with separate natures/duties" — the *pṛthak-* prefix; *eka-duḥkhān* — "sharing one sorrow"; *pṛthak-sukhān* — "with separate pleasures"; *dharma-vid bhūtvā* — "being one who knows dharma" — an appeal to Ruru's own standing; *na tvāṃ hiṃsitum arhasi* — repeated from 3, the refrain of the defense.
+**Word-by-word:** एकान् (acc. pl. m. — shared) · अर्थान् (acc. pl. m. — calamities) · पृथक् (indecl. — separately) · धर्मान् (acc. pl. m. — natures) · एक (num. — one) · दुःखान् (acc. pl. m. — sorrows) · पृथक् (indecl. — separately) · सुखान् (acc. pl. m. — pleasures) · डुण्डुभान् (acc. pl. m. — ḍuṇḍubhas) · धर्मवित् (nom. sg. m. — knower of dharma: धर्म + विद्) · भूत्वा (printed धर्मविद्धूत्वा; gerund of √भू — having become) · न (indecl. — not) · त्वम् (nom. sg. of युष्मद् — you) · हिंसितुम् (infinitive of √हिंस् — to harm) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** The verse is built on four compounds in two balanced pairs — *eka-/pṛthag-* alternating like a scale. The sound enacts the argument: sameness and difference weighed against each other, with difference winning.
 
@@ -91,7 +91,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** On hearing this, Ruru doesn't kill the snake, because he realizes it is a sage frightened of him.
 
-**Word-by-word:** *iti śrutvā vacas tasya* — "having heard his word" — the argument lands; *na avadhīt* — "he did not kill" — the verb of the strike negated; *bhaya-saṃvigraṃ* — "agitated by fear" — the serpent's terror, which Ruru finally sees; *ṛṣiṃ matvā* — "having deemed him a sage" — the recognition that changes everything; *athā* — "then."
+**Word-by-word:** इति (indecl. — thus) · श्रुत्वा (gerund of √श्रु — having heard) · वचः (acc. sg. n. — word) · तस्य (gen. sg. m. of तद् — his) · डुण्डुभस्य (gen. sg. m. — of the ḍuṇḍubha) · रुरुः (nom. sg. m. — Ruru) · तदा (indecl. — then) · न (indecl. — not) · अवधीत् (imperfect 3 sg. of √हन् — struck down) · भयसंविग्नम् (printed भयसंविग्रम्; acc. sg. m. pp. सम् + वि + √गम् — terrified) · ऋषिम् (acc. sg. m. — the sage) · मत्वा (printed मत्त्वाऽथ; gerund of √मन् — having thought) · अथ (indecl. — then) · डुण्डुभम् (acc. sg. m. — the ḍuṇḍubha)
 
 **Imagery, sound & craft:** The verse is plotted as a reversal from 1.9.28: there, *jighāṃsuḥ kupitaḥ* raised the staff; here, *na avadhīt* lowers it. The cause is a change of *seeing* — *matvā*, "having taken him for" — not a change of rule.
 
@@ -109,7 +109,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** Ruru, calming the snake, asks who it is and what caused its changed form.
 
-**Word-by-word:** *bhagavān ruruḥ* — "the venerable Ruru" — the narrator's epithet shifts after the reprieve; *saṃśamayann iva* — "as if calming him" — *iva* again: the reassurance is tentative, not yet natural; *kena tvam imāṃ vikriyāṃ gataḥ* — "by whom have you undergone this transformation?" — *vikriyā* is the technical word for a change of form (a curse); *ko 'si* — "who are you?" — the first question.
+**Word-by-word:** उवाच (perfect 3 sg. of √वच् — said) · च (indecl. — and) · एनम् (acc. sg. m. of एनद् — to him) · भगवान् (nom. sg. m. of भगवत् — the Blessed) · रुरुः (printed भगवाच्रुरुः; nom. sg. m. — Ruru) · संशमयन् (nom. sg. m. of pres. causative part. सम् + √शम् — calming) · इव (indecl. — as if) · केन (instr. sg. m. of किम् — by whom) · त्वम् (nom. sg. of युष्मद् — you) · भुजग (voc. sg. m. — O serpent) · ब्रूहि (imper. 2 sg. of √ब्रू — tell) · कः (nom. sg. m. of किम् — who) · असि (pres. 2 sg. of √अस् — you are) · इमाम् (acc. sg. f. of इदम् — this) · विक्रियाम् (acc. sg. f. — transformation) · गतः (nom. sg. m. pp. √गम् — gone into)
 
 **Imagery, sound & craft:** The two questions are asked in one line — identity first, then cause. The order is significant: Ruru wants to know *who* before *why*, which is the opposite of a verdict and the beginning of a conversation.
 
@@ -127,7 +127,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** The snake reveals he was once a sage called Sahasrapāt who was cursed by a Brahmin into serpent-form.
 
-**Word-by-word:** *ahaṃ purā ṛṣir āsaṃ sahasrapāt* — "formerly I was a sage, Sahasrapāt" — the name means "thousand-footed," an epithet of a serpent even in his human name; *nāmnā* — "by name"; *śāpena viprasya* — "by the curse of a Brāhmaṇa" — a Brahmin's curse, the weapon of the class Ruru belongs to; *bhujagatvam upāgataḥ* — "I have attained serpenthood" — the *upa-√gam* of a state entered.
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · पुरा (indecl. — formerly) · रुरुः (nom. sg. m. — Ruru) · नाम्ना (instr. sg. n. — by name) · ऋषिः (nom. sg. m. — sage) · आसम् (imperfect 1 sg. of √अस् — I was) · सहस्रपात् (nom. sg. m. — thousand-footed: सहस्र + पाद) · सः (nom. sg. m. of तद् — that) · अहम् (nom. sg. of अस्मद् — I) · शापेन (instr. sg. m. — by the curse) · विप्रस्य (gen. sg. m. — of a Brāhmaṇa) · भुजगत्वम् (acc. sg. n. — serpent-hood: भुजग + त्व) · उपागतः (nom. sg. m. pp. उप + आ + √गम् — attained)
 
 **Imagery, sound & craft:** The verse gives the answer before the story: name, cause, result — a three-part self-identification. The name *Sahasrapāt* ("thousand-footed") is a quiet irony: the sage's name already sounded like a serpent's body.
 
@@ -145,7 +145,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** Ruru asks why the Brahmin cursed him and how long the serpent-body will last.
 
-**Word-by-word:** *kim-arthaṃ śaptavān kuddhaḥ dvijaḥ* — "why did the angry twice-born curse [you]?" — note that Ruru says *dvija*, the word he himself is (the ḍuṇḍubha's own *viprasya* at 1.10.7): the class guilt is audible; *bhujagottama* — "best of serpents," his new respectful address; *kiyantaṃ caiva kālam* — "and for how long a time"; *vapur etad bhaviṣyati* — "this body of yours will be" — the question about the curse's duration.
+**Word-by-word:** किमर्थम् (indecl. — for what reason: किम् + अर्थ) · शप्तवान् (nom. sg. m. pp. √शप् — cursed) · क्रुद्धः (printed कुद्धो; nom. sg. m. pp. √क्रुध् — angry) · द्विजः (nom. sg. m. — twice-born) · त्वाम् (acc. sg. of युष्मद् — you) · भुजगोत्तम (voc. sg. m. — best of serpents: भुजग + उत्तम) · कियन्तम् (acc. sg. m. of कियत् — how long) · च (indecl. — and) · एव (indecl. — indeed) · कालम् (acc. sg. m. — time) · ते (gen. sg. of त्वम् — your) · वपुः (nom. sg. n. — body) · एतत् (nom. sg. n. of एतद् — this) · भविष्यसि (printed हविष्यसि; fut. 2 sg. of √भू — you will be)
 
 **Imagery, sound & craft:** The two questions mirror 1.10.6's *ko 'si / kena* — now *kim-artham / kiyantam*. The alliteration *ki-ki* makes the curiosity insistent.
 

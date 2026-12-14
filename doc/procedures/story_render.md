@@ -295,6 +295,67 @@ The render is judged twice, inline, before it is marked done:
 
 Only after 1 and 2 pass: flip COVERAGE to ✅, then `story_nav.py --apply`.
 
+### 8.1a Quality exemplars and anti-template rules (canon)
+
+The §8.1 rubric is the standard; these files are its concrete floor. Read the
+nearest one BEFORE rendering, and add a file to the list (in the same commit
+that lands it) whenever it clears the bar.
+
+- **Structure exemplar:** `Parvas/Adi_Parva/stories/sambhava_1_150_1-20.md` —
+  the locked block set (H1 + chain, header, Storyline, per-verse sections,
+  combined Story Analysis, `###` Recension/Pipeline notes).
+- **Quality exemplars (2026-12-14, inline trial, story_check PASS):**
+  `svayamvara_1_202_41-41.md`, `khandavadaha_1_250_21-21.md`,
+  `khandavadaha_1_252_21-22.md`, `khandavadaha_1_256_21-23.md`,
+  `arjunavanavasa_1_248_41-45.md`, `arjunavanavasa_1_247_81-85.md`.
+
+Anti-template rules (each one earned by a failed judge round; none optional):
+
+1. **Word-by-word is a lexical gloss, never an alignment.** Gloss each
+   Sanskrit word on its own (dictionary sense + grammatical form), splitting
+   compounds into real parts. Pairing Sanskrit words positionally with the
+   English translation is forbidden. Debris is forbidden ("in comp. for …",
+   "aspirate of …", "mfn", "°", stray homonym senses like a Jain goddess or
+   a cardamom for a battle word).
+2. **Uncertainty policy:** `(uncertain)` is allowed only for genuinely
+   unknown forms; OCR-corrupt forms are reconstructed transparently
+   ("printed X, read Y"). A high uncertain rate is a fail, and so is a gloss
+   that is confidently wrong. **Worst case for OCR damage:** if a form is
+   too damaged to parse into words, gloss the intact phrase as a whole
+   (roman-IAST transliteration + running sense is acceptable there) and
+   mark it — never invent Devanāgarī and never leave the line empty.
+   **Corpus rule (2026-12-14):** the Word-by-word field MUST use the
+   per-word Devanāgarī `·` style — one entry per Sanskrit word, separated
+   by `·`, each with sense + grammatical form. The roman-IAST
+   phrase-segment style (`*token* — "sense"; …`, whole-line paraphrase) is
+   RETIRED: it predates this doctrine and was grandfathered until
+   2026-12-14, when the operator ordered the ~60 legacy files
+   (anukramanika 15, astika 23, pauloma 13, caitraratha 6, sambhava 5,
+   plus the 2 mixed sambhava files) rewritten to the `·` standard. All
+   renders from now on — Ādiparva fixes and Sabha Parva onward — must use
+   the `·` style from file one.
+3. **No repeated sentence frames.** What happens / Imagery / Human moment /
+   Significance are written from each verse's own content; a frame reused
+   across verses or files (e.g. "the weight falls on …", "the speaker's
+   composure is the drama") fails the file.
+4. **Characters are people, and only present ones.** Never entries like
+   "Then", "Having", "Those"; each named figure gets the role/action it has
+   in this block, not "plays a part".
+5. **Themes carry evidence:** a specific title, a verse citation, and the
+   actual quoted evidence (never "gives the evidence", never range-only).
+6. **Arc beats are scenes:** who, where, what changes; at least 2 beats
+   (story_check floor); never 5-verse chunks with truncated opening quotes.
+7. **H1 is a title**, complete, never an opening fragment cut mid-phrase.
+8. **What Comes Next** points only at what these verses actually set up.
+9. **Pipeline notes stay honest:** never write a judge or resonance line that
+   did not happen; the census line and dated stamp are mandatory, the rest
+   only if true.
+10. **Judge provenance:** every judge entry records the file's sha256 at
+    verdict time (`{"file":…,"sha256":…,"verdict":…,"findings":[…]}`). A
+    verdict is trusted only while that hash matches the file on disk; a file
+    rewritten after judging is un-judged. Kill detached renderer processes
+    before judging, so no verdict scores a moving target.
+
 ### 8.2 Bulk rubric pass (out-of-loop, on request only)
 
 Operator ruling (2026-12-12): the bulk judge is expensive at story

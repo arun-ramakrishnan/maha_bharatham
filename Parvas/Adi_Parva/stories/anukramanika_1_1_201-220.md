@@ -27,7 +27,7 @@
 
 **What happens:** When I heard that when Vāsudeva departed, Pṛthā, distressed, stood alone before the chariot, consoled by Keśava — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *vāsudeve prayāte rathasyaikām agratas tiṣṭhamānām* — "while Vāsudeva was departing, standing alone before the chariot"; *ārtāṃ pṛthāṃ sāntvitāṃ keśavena* — "afflicted Pṛthā, consoled by Keśava"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · वासुदेवे (loc. sg. m. — when Vāsudeva) · प्रयाते (loc. sg. m. of pp. प्र + √या — was departing) · रथस्य (gen. sg. m. — of the chariot) · एकाम् (acc. sg. f. — alone) · अग्रतः (indecl. — in front) · तिष्ठमानाम् (acc. sg. f. of pres. part. middle √स्था — standing) · आर्ताम् (pp. acc. sg. f. of √ऋ — afflicted) · पृथाम् (acc. sg. f. — Pṛthā) · सान्त्विताम् (pp. acc. sg. f. causative of √सान्त्व् — consoled) · केशवेन (instr. sg. m. — by Keśava) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle of आ + √शंस् — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The mother's solitary grief is the human cost of the war; even the God consoles. The refrain hears a mother's tears at the threshold of the conflict as the war's first casualty report.
 
@@ -45,7 +45,7 @@
 
 **What happens:** When I heard that Vāsudeva was their counselor, and Bhīṣma son of Śāntanu, and Bhāradvāja uttering blessings for them — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *mantriṇam vāsudevaṃ tathā bhīṣmaṃ śāntanavaṃ ca teṣām* — "Vāsudeva their minister, and Bhīṣma, Śāntanu's son"; *bhāradvājaṃ cāśiṣo 'nubruvāṇaṃ* — "and Bhāradvāja reciting benedictions"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · मन्त्रिणम् (acc. sg. m. — the counselor) · वासुदेवम् (acc. sg. m. — Vāsudeva) · तथा (indecl. — likewise) · भीष्मम् (acc. sg. m. — Bhīṣma) · शान्तनवम् (acc. sg. m. — the son of Śāntanu) · च (indecl. — and) · तेषाम् (gen. pl. m. — of them) · भारद्वाजम् (acc. sg. m. — the son of Bharadvāja, Droṇa) · च (indecl. — and) · आशिषः (acc. pl. f. — blessings) · अनुब्रुवाणम् (printed अनुब्रुवाणं; pres. part. middle acc. sg. m. of अनु + √ब्रू — reciting) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The irony: the Kurus' own pillars bless their opponents. The elders' hearts are with the side they must fight — Bhīṣma and Droṇa pronounce the benedictions that condemn their own army.
 
@@ -63,7 +63,7 @@
 
 **What happens:** When Karṇa spoke this speech to Bhīṣma — "I shall not fight while you are fighting" — and, abandoning the army, withdrew — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *yadā karṇo bhīṣmam uvāca vākyaṃ nāhaṃ yotsye yudhyamāne tvayīti* — "when Karṇa told Bhīṣma: I will not fight while you fight"; *hitvā senām apacakrāma cāpi* — "and leaving the army he retired"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · कर्णः (printed कर्णों; nom. sg. m. — Karṇa) · भीष्मम् (acc. sg. m. — Bhīṣma) · उवाच (perfect 3 sg. of √वच् — said) · वाक्यम् (acc. sg. n. — the word) · न (indecl. — not) · अहम् (nom. sg. — I) · योत्स्ये (fut. 1 sg. middle of √युध् — I shall fight) · युध्यमाने (loc. sg. m. of pres. part. middle √युध् — while you fight) · त्वयि (loc. sg. of त्वद् — in you) · इति (indecl. — thus) · हित्वा (gerund of √हा — having left) · सेनाम् (acc. sg. f. — the army) · अपचक्राम (perfect 3 sg. of अप + √क्रम् — retired) · च (indecl. — and) · अपि (indecl. — too) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The schism within the Kuru host — the two great warriors cannot share the field. Pride fractures the alliance before the battle even begins; the refrain hears the withdrawal as the army's first wound.
 
@@ -81,7 +81,7 @@
 
 **What happens:** When I heard that those two, Vāsudeva and Arjuna, along with the immeasurable bow Gāṇḍīva — three terrible powers — had come together — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *vāsudevārjunau tau tathā dhanur gāṇḍivam aprameyam* — "Vāsudeva and Arjuna, and the boundless bow Gāṇḍīva"; *trīṇy ugra-vīryāṇi samāgatāni* — "three fierce-vigored things united"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · वासुदेवार्जुनौ (nom. du. m. — Vāsudeva and Arjuna: वासुदेव + अर्जुन) · तौ (nom. du. m. of तद् — those two) · तथा (indecl. — likewise) · धनुः (nom. sg. n. — the bow) · गाण्डीवम् (printed गाण्डिवम्; nom. sg. n. — Gāṇḍīva) · अप्रमेयम् (nom. sg. n. — immeasurable) · त्रीणि (nom. pl. n. — three) · उग्रवीर्याणि (nom. pl. n. — of fierce might: उग्र fierce + वीर्य might) · समागतानि (pp. nom. pl. n. of सम् + आ + √गम् — come together) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The arithmetic of doom: the God, the archer, the bow — *trīṇy ugra-vīryāṇi*, three terrible powers, come together. Three forces united cannot be answered; the refrain counts them and despairs.
 
@@ -98,7 +98,7 @@
 
 **What happens:** When I heard that when Arjuna, overcome by dejection, sank upon the chariot-seat, Kṛṣṇa showed the worlds within his body — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *kaśmalenābhipanne rathopasthe sīdamāne 'rjune vai* — "Arjuna seized by fainting, drooping on the chariot-seat"; *kṛṣṇaṃ lokān darśayānaṃ śarīre* — "Kṛṣṇa showing the worlds in his body"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · कश्मलेन (printed कश्नलेन; instr. sg. n. — by faintness) · अभिपन्ने (loc. sg. m. of pp. अभि + √पद् — seized) · रथोपस्थे (loc. sg. m. — on the chariot's seat: रथ + उपस्थ) · सीदमाने (loc. sg. m. of pres. part. middle √सद् — sinking) · अर्जुने (loc. sg. m. — when Arjuna) · वै (indecl. — indeed) · कृष्णम् (acc. sg. m. — Kṛṣṇa) · लोकान् (acc. pl. m. — the worlds) · दर्शयानम् (printed दर्शयानं; causative pres. part. acc. sg. m. of √दृश् — showing) · शरीरे (loc. sg. n. — in his body) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The viśvarūpa — the vision that resolves the archer's grief. The despairing warrior is shown the whole universe in the friend; the refrain hears the revelation as the end of all doubt on the other side.
 
@@ -116,7 +116,7 @@
 
 **What happens:** When I heard that Bhīṣma, tormentor of foes, slaying ten thousand chariot-warriors in battle, none of the renowned among them could be slain by him — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *bhīṣmam amitra-karśanam nighnantaṃ ājau ayutam rathānām* — "Bhīṣma, the foe-tormentor, slaughtering ten thousand chariots in battle"; *naiṣāṃ kaścid vadhyate khyāta-rūpaḥ* — "not one of them, renowned in form, was killable"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · भीष्मम् (acc. sg. m. — Bhīṣma) · अमित्रकर्शनम् (acc. sg. m. — tormentor of foes: अमित्र foe + कर्शन tormenting) · निघ्नन्तम् (printed निन्नन्तम्; pres. part. acc. sg. m. of नि + √हन् — slaughtering) · आजौ (loc. sg. m. — in battle) · अयुतम् (acc. sg. n. — ten thousand) · रथानाम् (gen. pl. m. — of chariots) · न (indecl. — not) · एषाम् (gen. pl. m. — of these) · कश्चित् (printed कशचिद्; nom. sg. m. — any one) · वध्यः (printed वध्यते; nom. sg. m. of gerundive √वध् — to be slain) · ख्यातरूपः (nom. sg. m. — of renowned form: ख्यात + रूप) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The paradox: the grandsire slays ten thousand, yet the great names survive. The slaughter's futility amid the immortals — even Bhīṣma's carnage cannot touch the ones who matter.
 
@@ -134,7 +134,7 @@
 
 **What happens:** When I heard that by the dharmic son of the river, death was himself ordained in battle, and the Pāṇḍaveyas rejoiced at it — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *āpageyena saṅkhye svayaṃ mṛtyuṃ vihitaṃ dhārmikeṇa* — "by the dharmic Āpageya, death self-ordained in battle"; *tad yākārṣuḥ pāṇḍaveyāḥ prahṛṣṭāḥ* — "at which the Pāṇḍaveyas were delighted"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · आपगेयेन (printed चापगेयेन; instr. sg. m. — by Āpageya) · सङ्ख्ये (printed सङ्को; loc. sg. m. — in battle) · स्वयम् (indecl. — himself) · मृत्युम् (acc. sg. m. — death) · विहितम् (pp. acc. sg. m. of वि + √धा — ordained) · धार्मिकेण (instr. sg. m. — by the righteous one) · तत् (acc. sg. n. of तद् — at that) · याकार्षुः (printed so; aorist 3 pl. of √कृ — they exulted, took it up) · पाण्डवेयाः (nom. pl. m. — the Pāṇḍaveyas) · प्रहृष्टाः (pp. nom. pl. m. of प्र + √हृष् — delighted) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The grandsire hands the enemy his own death — the ultimate self-sacrifice. The enemy's joy at the revelation seals the tragedy; the refrain hears even generosity as defeat.
 
@@ -152,7 +152,7 @@
 
 **What happens:** When I heard that the supremely heroic Bhīṣma, unassailable in battles, was slain by Pārtha after placing Śikhaṇḍin in front — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *bhīṣmam atyanta-śūraṃ hataṃ pārthenāhaveṣv apradhṛṣyam* — "Bhīṣma, utterly heroic, unassailable in wars, slain by Pārtha"; *śikhaṇḍinaṃ purataḥ sthāpayitvā* — "having placed Śikhaṇḍin before"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · भीष्मम् (acc. sg. m. — Bhīṣma) · अत्यन्तशूरम् (acc. sg. m. — utterly heroic: अत्यन्त utterly + शूर hero) · हतम् (pp. acc. sg. m. of √हन् — slain) · पार्थेन (instr. sg. m. — by Pārtha) · आहवेषु (loc. pl. m. — in battles) · अप्रधृष्यम् (acc. sg. m. — unassailable: अ + प्रधृष्य) · शिखण्डिनम् (acc. sg. m. — Śikhaṇḍin) · पुरतः (indecl. — in front) · स्थापयित्वा (causative gerund of √स्था — having placed) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The stratagem — the Pāṇḍava weapon downturns the vow by Śikhaṇḍin's screen. The grandsire falls by the one convention he cannot answer; the refrain records the fall of the house's pillar.
 
@@ -169,7 +169,7 @@
 
 **What happens:** When I heard that the aged hero Bhīṣma, lying on a bed of arrows pierced by well-shafted arrows, had made the Somakas few in remnant — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *śara-talpe śayānaṃ vṛddhaṃ vīraṃ sāditaṃ citra-puṅgaiḥ* — "on the arrow-couch lying, the aged hero brought low by painted shafts"; *bhīṣmaṃ kṛtvā somakān alpa-śeṣān* — "Bhīṣma making the Somakas little-remaining"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · शरतल्पे (loc. sg. m. — on the bed of arrows: शर arrow + तल्प couch) · शयानम् (acc. sg. m. of pres. part. middle √शी — lying) · वृद्धम् (acc. sg. m. — aged) · वीरम् (acc. sg. m. — hero) · सादितम् (pp. acc. sg. m. causative of √सद् — brought low) · चित्रपुङ्खैः (printed चित्रपुङ्गैः; instr. pl. m. — by variegated-feathered arrows: चित्र + पुङ्ख) · भीष्मम् (acc. sg. m. — Bhīṣma) · कृत्वा (gerund of √कृ — having made) · सोमकान् (acc. pl. m. — the Somakas) · अल्पशेषान् (acc. pl. m. — with few remaining: अल्प + शेष) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The arrow-bed — the death-couch from which the grandsire remains a presence until the war's end. Even lying pierced, he makes the enemy few; the dying warrior still fights.
 
@@ -187,7 +187,7 @@
 
 **What happens:** When I heard that when Śāntanu's son lay there, urged for water by Arjuna, the earth was split and Bhīṣma there refreshed — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *śāntanave śayāne pānīyārthe coditenārjunena* — "when Śāntanu's son lay and was urged by Arjuna for water"; *bhūmiṃ bhitvā tarpitaṃ tatra bhīṣmaṃ* — "the earth cleft and Bhīṣma refreshed"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · शान्तनवे (loc. sg. m. — when the son of Śāntanu) · शयाने (loc. sg. m. of pres. part. middle √शी — lay) · पानीयार्थे (loc. sg. m. — for the sake of water: पानीय water + अर्थ sake) · चोदितेन (instr. sg. m. of pp. causative √चुद् — urged) · अर्जुनेन (instr. sg. m. — by Arjuna) · भूमिम् (acc. sg. f. — the earth) · भित्त्वा (gerund of √भिद् — having cleft) · तर्पितम् (pp. acc. sg. m. causative of √तृप् — refreshed) · तत्र (indecl. — there) · भीष्मम् (acc. sg. m. — Bhīṣma) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The cleft earth summoning the water-vein — the act of devotion at the death-bed. The enemy serves the dying grandsire; devotion crosses the battle lines.
 
@@ -205,7 +205,7 @@
 
 **What happens:** When I heard that Venus and the Sun, aligned, were favorable to the victory of Kuntī's sons, and the beasts of prey ever terrify us — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *śukra-sūryau ca yuktau kaunteyānām anulomau jayāya* — "Venus and Sun conjoined, propitious to the Kaunteyas' victory"; *nityaṃ cāsmāñ chvāpadā bhīṣayanti* — "and wild beasts frighten us constantly"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · शुक्रसूर्यौ (nom. du. m. — Venus and Sun: शुक्र + सूर्य) · च (indecl. — and) · युक्तौ (pp. nom. du. m. of √युज् — conjoined) · कौन्तेयानाम् (gen. pl. m. — of the Kaunteyas) · अनुलोमौ (nom. du. m. — favorable in direction: अनु + लोम) · जयाय (dat. sg. m. — for victory) · नित्यम् (indecl. — constantly) · च (indecl. — and) · अस्मान् (acc. pl. of अहम् — us) · श्वापदाः (nom. pl. m. — wild beasts) · भीषयन्ति (pres. 3 pl. causative of √भी — frighten) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** Cosmic and animal omens both turn against the Kurus: planets favorable above, beasts frightening below. The world itself seems to shift camps, and the refrain reads the sky as a verdict.
 
@@ -223,7 +223,7 @@
 
 **What happens:** When Droṇa, the variegated warrior, displaying various missile-paths in battle, does not slay the superior Pāṇḍavas — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *yadā droṇo vividhān astramārgān nidarśayan samare citra-yodhī* — "when Droṇa, a citra-yodhī, demonstrating manifold weapon-courses in war"; *na pāṇḍavāñ chreṣṭhatarān nihanti* — "does not kill the most excellent Pāṇḍavas"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · द्रोणः (nom. sg. m. — Droṇa) · विविधान् (acc. pl. m. — manifold) · अस्त्रमार्गान् (printed अखमार्गान्; acc. pl. m. — weapon-courses: अस्त्र weapon + मार्ग course) · निदर्शयन् (causative pres. part. nom. sg. m. of नि + √दृश् — demonstrating) · समरे (loc. sg. m. — in battle) · चित्रयोधी (nom. sg. m. — the wondrous warrior: चित्र wondrous + योधिन् warrior) · न (indecl. — not) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · श्रेष्ठतरान् (acc. pl. m. — the most excellent) · निहन्ति (pres. 3 sg. of नि + √हन् — kills) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The preceptor's restraint — he can, but he will not. The teacher's refusal to strike the beloved pupils is entered in the refrain's ledger as another lost hope.
 
@@ -240,7 +240,7 @@
 
 **What happens:** When I heard that our own great chariot-warriors, the Saṃśaptakas arrayed for Arjuna's destruction, were slain by Arjuna — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *cāsmadīyān mahārathān vyavasthitān arjunasyāntakāya* — "our own mahārathas stationed for Arjuna's end"; *saṃśaptakān nihataān arjunena* — "the Saṃśaptakas killed by Arjuna"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · च (indecl. — and) · अस्मदीयान् (acc. pl. m. — our own) · महारथान् (acc. pl. m. — great chariot-warriors: महा + रथ) · व्यवस्थितान् (pp. acc. pl. m. of वि + अव + √स्था — stationed) · अर्जुनस्य (gen. sg. m. — of Arjuna) · अन्तकाय (dat. sg. m. — for his end: अन्तक) · संशप्तकान् (acc. pl. m. — the Saṃśaptakas) · निहतान् (pp. acc. pl. m. of नि + √हन् — slain) · अर्जुनेन (instr. sg. m. — by Arjuna) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The oath-bound warriors and their annihilation; "Saṃśaptaka" itself means sworn. Oaths meet oaths; the better archer keeps them best — and the refrain counts the sworn dead.
 
@@ -258,7 +258,7 @@
 
 **What happens:** When I heard that the lone hero Saubhadra, having breached the array impenetrable to others and guarded by weapon-wielding Bhāradvāja, entered — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *vyūham abhedyam anyaiḥ bhāradvājenātta-śastreṇa guptam* — "the formation unbreakable by others, guarded by Bhāradvāja with raised weapons"; *bhitvā saubhadraṃ vīram ekam praviṣṭam* — "breached by the single hero Saubhadra, entered"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · व्यूहम् (acc. sg. m. — the formation) · अभेद्यम् (nom. sg. m. — unbreakable: अ + भेद्य) · अन्यैः (instr. pl. m. — by others) · भारद्वाजेन (instr. sg. m. — by the son of Bharadvāja) · आत्तशस्त्रेण (instr. sg. m. — with weapons raised: आत्त + शस्त्र) · गुप्तम् (pp. acc. sg. m. of √गुप् — guarded) · भित्त्वा (printed भित्तवा; gerund of √भिद् — having breached) · सौभद्रम् (acc. sg. m. — the son of Subhadrā, Abhimanyu) · वीरम् (acc. sg. m. — hero) · एकम् (num. — one) · प्रविष्टम् (pp. acc. sg. m. of प्र + √विश् — entered) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The boy's impossible breach — heroism that will cost him his life. The youth proves his mettle in the jaws of the enemy; the refrain hears the entrance as doom, for both sides.
 
@@ -276,7 +276,7 @@
 
 **What happens:** When all our great chariot-warriors, unable to withstand Pārtha, surrounded the boy Abhimanyu, slew him, and became exultant — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *yadā 'bhimanyuṃ parivārya bālaṃ sarve hatvā hṛṣṭa-rūpā babhūvuḥ* — "when all, surrounding the boy Abhimanyu, having killed him, were delighted"; *mahārathāḥ pārtham aśaknuvantaḥ* — "the mahārathas who could not [withstand] Pārtha"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अभिमन्युम् (acc. sg. m. — Abhimanyu) · परिवार्य (gerund of परि + √वृ — having surrounded) · बालम् (acc. sg. m. — the boy) · सर्वे (nom. pl. m. — all) · हत्वा (printed हत्त्वा; gerund of √हन् — having killed) · हृष्टरूपाः (nom. pl. m. — of delighted form: हृष्ट + रूप) · बभूवुः (perfect 3 pl. of √भू — became) · महारथाः (nom. pl. m. — the great chariot-warriors) · पार्थम् (acc. sg. m. — Pārtha) · अशक्नुवन्तः (nom. pl. m. of pres. part. √शक् — being unable) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The bitterest verse: the child slain by those who could not face the father. A boy's death at the hands of many is no victory — the refrain hears exultation as self-indictment.
 
@@ -294,7 +294,7 @@
 
 **What happens:** When I heard that after slaying Abhimanyu the deluded sons of Dhṛtarāṣṭra shouted in exultation, and Arjuna spoke in wrath against Saindhava — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *abhimanyuṃ nihitya harṣān mūḍhān krośato dhārtarāṣṭrān* — "having killed Abhimanyu, the foolish Dhārtarāṣṭras shouting from elation"; *krodhād uktaṃ saindhave cārjunena* — "and spoken by Arjuna in rage to Saindhava"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · अभिमन्युम् (acc. sg. m. — Abhimanyu) · निहत्य (printed निहत्य; gerund of नि + √हन् — having killed) · हर्षात् (abl. sg. m. — from elation) · मूढान् (acc. pl. m. — foolish) · क्रोशतः (acc. pl. m. of pres. part. √क्रुश् — shouting) · धार्तराष्ट्रान् (acc. pl. m. — the Dhārtarāṣṭras) · क्रोधात् (abl. sg. m. — from rage) · उक्तम् (pp. acc. sg. n. of √वच् — spoken) · सैन्धवे (loc. sg. m. — to Saindhava) · च (indecl. — and) · अर्जुनेन (instr. sg. m. — by Arjuna) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The juxtaposition: the shout and the vow. Exultation calls down the avenger; the refrain hears the shouting as the sound of a death sentence being pronounced on the shouters.
 
@@ -311,7 +311,7 @@
 
 **What happens:** When I heard that the vow sworn by Arjuna for Saindhava's sake was fulfilled, true, crossed in the midst of enemies by him — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *saindhavārthe pratijñāṃ pratijñātāṃ dṛḍhām arjunena* — "the vow sworn firm by Arjuna for Saindhava"; *satyāṃ tīrṇāṃ śatru-madhye ca tena* — "true, crossed among enemies, by him"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · सैन्धवार्थे (loc. sg. m. — for Saindhava's sake: सैन्धव + अर्थ) · प्रतिज्ञाम् (acc. sg. f. — the vow) · प्रतिज्ञाताम् (pp. acc. sg. f. of प्रति + √ज्ञा — sworn) · दृढाम् (printed तद्धधाया; acc. sg. f. — firm) · अर्जुनेन (instr. sg. m. — by Arjuna) · सत्याम् (acc. sg. f. — true) · तीर्णाम् (pp. acc. sg. f. of √तॄ — fulfilled) · शत्रुमध्ये (loc. sg. n. — amid the enemies: शत्रु foe + मध्य midst) · च (indecl. — and) · तेन (instr. sg. m. of तद् — by him) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** *Tīrṇāṃ* — crossed — the vow as a river traversed. The vow fulfilled in the enemy's very midst: the refrain hears the crossing as proof that no array can hold the avenger.
 
@@ -329,7 +329,7 @@
 
 **What happens:** When I heard that when Dhanañjaya's horses were weary, he unharnessed the horses, watered them, returned, and re-yoked, and Vāsudeva departed — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *śrānta-haye dhanañjaye muktvā hayān pāyayitvopavṛttān* — "in Dhanañjaya's weary-horsed [chariot], releasing the horses, watering them, returning"; *punar yuktvā vāsudevaṃ prayātaṃ* — "re-yoking, Vāsudeva advanced"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · श्रान्तहये (loc. sg. m. — when the horses were weary: श्रान्त weary + हय horse) · धनंजये (loc. sg. m. — Dhanañjaya) · मुक्त्वा (gerund of √मुच् — having released) · हयान् (acc. pl. m. — the horses) · पाययित्वा (causative gerund of √पा — having given to drink) · उपवृत्तान् (pp. acc. pl. m. of उप + √वृत् — returned) · पुनः (indecl. — again) · युक्त्वा (gerund of √युज् — having yoked) · वासुदेवम् (acc. sg. m. — Vāsudeva) · प्रयातम् (pp. acc. sg. m. of प्र + √या — advanced) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The Lord serves as charioteer's charioteer — the humble divine labor. Even God tends the animals of the war; the refrain hears the watering as the cosmic order of service.
 
@@ -347,7 +347,7 @@
 
 **What happens:** When I heard that with the steeds unfit, the Pāṇḍava, standing on the chariot-seat, warded off all the warriors — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *vāhaneṣv akṣameṣu rathopasthe tiṣṭhatā pāṇḍavena* — "by the Pāṇḍava standing on the chariot-seat while the steeds were incapable"; *sarvān yodhān vāritān arjunena* — "all warriors checked by Arjuna"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (aorist 1 sg. of √श्रु — I heard) · वाहनेषु (loc. pl. n. — when the steeds) · अक्षमेषु (loc. pl. n. — incapable: अ + क्षम) · रथोपस्थे (loc. sg. m. — on the chariot-seat: रथ + उपस्थ) · तिष्ठता (instr. sg. m. of pres. part. √स्था — standing) · पाण्डवेन (instr. sg. m. — by the Pāṇḍava) · सर्वान् (acc. pl. m. — all) · योधान् (acc. pl. m. — warriors) · वारितान् (pp. acc. pl. m. of √वृ — checked) · अर्जुनेन (instr. sg. m. — by Arjuna) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The stationary chariot as a fortress: footless, one man holds the field. With horses spent and the seat become a rampart, Arjuna alone checks the host.
 
@@ -365,7 +365,7 @@
 
 **What happens:** When I heard that Yuyudhāna, scion of the Vṛṣṇis, having shattered Droṇa's elephant-strong host, so hard to endure, went where Kṛṣṇa and Pārtha were — then I did not hope for victory, Sañjaya.
 
-**Word-by-word:** *nāga-balaiḥ suduḥsahaṃ droṇānīkaṃ yuyudhānaṃ pramathya* — "Yuyudhāna crushing Droṇa's array, terrible with elephant-forces"; *yātaṃ vārṣṇeyaṃ yatra tau kṛṣṇapārthau* — "the Vārṣṇeya gone where Kṛṣṇa and Pārtha were"; *tadā na āśaṃse vijayāya sañjaya*.
+**Word-by-word:** यदा (indecl. — when) · अश्रौषम् (printed अश्रीषं; aorist 1 sg. of √श्रु — I heard) · नागबलैः (instr. pl. m. — with elephant-forces: नाग elephant + बल force) · सुदुःसहम् (acc. sg. n. — very hard to endure: सु very + दुःसह intolerable) · द्रोणानीकम् (acc. sg. n. — Droṇa's army: द्रोण + अनीक) · युयुधानम् (acc. sg. m. — Yuyudhāna) · प्रमथ्य (gerund of प्र + √मथ् — having crushed) · यातम् (pp. acc. sg. m. of √या — gone) · वार्ष्णेयम् (printed वारष्णेयं; acc. sg. m. — the Vārṣṇeya) · यत्र (indecl. — where) · तौ (nom. du. m. of तद् — those two) · कृष्णपार्थौ (nom. du. m. — Kṛṣṇa and Pārtha: कृष्ण + पार्थ) · तदा (indecl. — then) · न (indecl. — not) · आशंसे (pres. 1 sg. middle — I hoped) · विजयाय (dat. sg. m. — for victory) · संजय (voc. sg. m. — O Sañjaya)
 
 **Imagery, sound & craft:** The lone path through the elephant-host to the divine pair: the devotee cleaves to the two. The refrain hears even the journey to safety as another proof of the pair's gravity.
 

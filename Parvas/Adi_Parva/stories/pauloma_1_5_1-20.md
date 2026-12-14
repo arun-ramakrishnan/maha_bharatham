@@ -21,7 +21,7 @@
 
 **What happens:** Śaunaka asks Sauti whether he has mastered the whole body of lore his father learned from Vyāsa.
 
-**Word-by-word:** *purāṇam akhilam* — "the entire Purāṇa"; *tāta* — "dear one," an affectionate address; *bhāratādhyayanaṃ sarvam* — "the whole study of the Bhārata"; *kṛṣṇa-dvaipāyanāt* — "from Kṛṣṇa Dvaipāyana," Vyāsa's patronymic; * adhīṣe* — "do you study/recite?"; *rauharṣaṇe* — "O son of Romaharṣaṇa" (BORI CE reads *lomaharṣaṇe*).
+**Word-by-word:** पुराणम् (acc. sg. n. — the Purāṇa) · अखिलम् (acc. sg. n. — whole) · तात (voc. — O dear one) · पिता (nom. sg. m. — father) · ते (gen. sg. of त्वम् — your) · अधीतवान् (nom. sg. m. ppl. of अधि + √इ — studied) · पुरा (indecl. — formerly) · भारताध्ययनम् (nom. sg. n. — study of the Bhārata: भारत + अध्ययन) · सर्वम् (nom. sg. n. — all) · कृष्णद्वैपायनात् (abl. sg. m. — from Kṛṣṇa Dvaipāyana) · तदा (indecl. — then) · कच्चित् (indecl. — whether) · त्वम् (nom. sg. of युष्मद् — you) · अपि (indecl. — too) · तत् (acc. sg. n. of तद् — that) · सर्वम् (acc. sg. n. — all) · अधीषे (pres. 2 sg. middle of अधि + √इ — you study) · रौमहर्षणे (voc. sg. m. — O son of Romaharṣaṇa)
 
 **Imagery, sound & craft:** A six-quarter śloka in the KM vulgate (the middle line about the Bhārata is † Kumbhakonam-only); BORI CE's four-quarter version drops it. The verse is an *authenticating question* — it asks not for information but for credentials. The chain Vyāsa → Romaharṣaṇa → Sauti → Śaunaka is laid down in one breath.
 
@@ -39,7 +39,7 @@
 
 **What happens:** Śaunaka names the contents of the Purāṇa: divine tales and ancient lineages heard from Sauti's father.
 
-**Word-by-word:** *kathā divyāḥ* — "divine narratives"; *ādi-vaṃśāḥ ca dhīmatām* — "and primeval lineages of the wise"; *kathyante* — "are recounted"; *pūrvam* — "formerly"; *pituḥ tava* — "from your father."
+**Word-by-word:** पुराणे (loc. sg. n. — in the Purāṇa) · हि (indecl. — for) · कथाः (nom. pl. f. — tales) · दिव्याः (nom. pl. f. — divine) · आदिवंशाः (nom. pl. m. — primeval lineages: आदि + वंश) · च (indecl. — and) · धीमताम् (gen. pl. m. of धीमत् — of the wise) · कथ्यन्ते (pres. 3 pl. pass. √कथ् — are told) · ये (nom. pl. m. of यद् — which) · पुरा (indecl. — formerly) · अस्माभिः (instr. pl. of अस्मद् — by us) · श्रुतपूर्वाः (nom. pl. m. — heard before: श्रुत + पूर्व) · पितुः (gen. sg. m. — of the father) · तव (gen. sg. of त्वम् — your)
 
 **Imagery, sound & craft:** The two genres named — *kathā* (narrative) and *vaṃśa* (lineage) — are exactly what the next 300 verses will supply. The verse is generic in form but programmatic in function: it defines the requested genre.
 
@@ -57,7 +57,7 @@
 
 **What happens:** Śaunaka asks specifically for the Bhārgava lineage first.
 
-**Word-by-word:** *tatra* — "among them"; *vaṃśam ... bhārgavam* — "the Bhārgava lineage"; *pūrvam* — "first"; *śrotum icchāmi* — "I wish to hear"; *kathayasva* — "tell, recount"; *kalyāḥ smaḥ śravaṇe tava* — "we are ready (*kalyāḥ*) to hear you."
+**Word-by-word:** तत्र (indecl. — there) · वंशम् (acc. sg. m. — lineage) · अहम् (nom. sg. of अस्मद् — I) · पूर्वम् (indecl. — first) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामि (pres. 1 sg. of √इष् — I wish) · भार्गवम् (acc. sg. m. — of Bhṛgu) · कथयस्व (imper. 2 sg. middle of √कथ् — tell) · कथाम् (acc. sg. f. — tale) · एताम् (acc. sg. f. of एतद् — this) · कल्याः (nom. pl. m. — ready) · स्मः (pres. 1 pl. of √अस् — we are) · श्रवणे (loc. sg. n. — in hearing) · तव (gen. sg. of त्वम् — your)
 
 **Imagery, sound & craft:** The request is courteous and insistently formal — *kalyāḥ smaḥ* is the audience's declaration of readiness, a ritual formula of consent.
 
@@ -75,7 +75,7 @@
 
 **What happens:** Sauti begins his reply by naming the earlier teachers from whom the text was received.
 
-**Word-by-word:** *yad adhītam purā samyak* — "what was well studied of old"; *dvija-śreṣṭhaiḥ mahātmabhiḥ* — "by the foremost twice-born, great-souled ones"; *vaiśaṃpāyana-viprāgraiḥ* — "headed by Vaiśampāyana the Brāhmaṇa"; *yathā kathitam* — "just as it was recited."
+**Word-by-word:** यत् (nom. sg. n. of यद् — which) · अधीतम् (nom. sg. n. pp. अधि + √इ — studied) · पुरा (indecl. — formerly) · सम्यक् (indecl. — fully) · द्विजश्रेष्ठैः (instr. pl. m. — by the best of the twice-born) · महात्मभिः (instr. pl. m. — by great souls) · वैशंपायनविप्राग्र्यैः (printed वैशांपायनविप्राग्यैः; instr. pl. m. — by the chief Brāhmaṇas of Vaiśaṃpāyana: वैशंपायन + विप्राग्र्य) · तैः (instr. pl. m. of तद् — by them) · च (indecl. — and) · अपि (indecl. — also) · कथितम् (nom. sg. n. pp. √कथ् — told) · यथा (indecl. — as)
 
 **Imagery, sound & craft:** The sentence is deliberately suspended — it will not complete until verse 5 names Sauti's father and himself. The relay has two streams: Vaiśampāyana's assembly at Janamejaya's sacrifice, and the sūta lineage of Romaharṣaṇa.
 
@@ -93,7 +93,7 @@
 
 **What happens:** Sauti completes the chain — father to son — and turns to the lineage itself.
 
-**Word-by-word:** *pitrā me* — "by my father"; *tato mayā* — "then by me"; *tāvat śṛṇuṣva* — "now hear"; *devaiḥ sendraiḥ* — "by the gods with Indra"; *sad ṛṣi-marud-gaṇaiḥ* — "with the hosts of sages and Maruts."
+**Word-by-word:** यत् (nom. sg. n. of यद् — which) · अधीतम् (nom. sg. n. pp. — studied) · च (indecl. — and) · पित्रा (instr. sg. m. — by the father) · मे (gen. sg. of अस्मद् — my) · सम्यक् (indecl. — fully) · च (indecl. — and) · एव (indecl. — indeed) · ततः (indecl. — thence) · मया (instr. sg. of अस्मद् — by me) · तावत् (indecl. — meanwhile) · शृणुष्व (imper. 2 sg. middle of √श्रु — listen) · यः (nom. sg. m. of यद् — which) · देवैः (instr. pl. m. — by the gods) · सेंद्रैः (instr. pl. m. — with Indra: स + इन्द्र) · सर्षिमरुद्गणैः (instr. pl. m. — with the hosts of seers and Maruts: स + ऋषि + मरुत् + गण)
 
 **Imagery, sound & craft:** Another enjambment — the relative *yaḥ* ("which") carries across into verse 6 before its predicate (*pūjitaḥ*, "is revered") arrives. The grammar enacts the relay: the sentence, like the lore, is passed hand to hand.
 
@@ -111,7 +111,7 @@
 
 **What happens:** Sauti names the Bhārgava lineage as revered and promises to tell it first.
 
-**Word-by-word:** *pūjitaḥ* — "revered, honored"; *pravaraḥ vaṃśaḥ* — "foremost/excellent lineage" (*pravara* is also the ritual term for the ancestral line invoked at sacrifices); *bhārgavaḥ* — "of Bhṛgu"; *bhṛgu-nandana* — "O delight of Bhṛgu," an address to Śaunaka; *mahāmune* — "O great sage."
+**Word-by-word:** पूजितः (nom. sg. m. pp. √पूज् — honored) · प्रवरः (nom. sg. m. — chief) · वंशः (nom. sg. m. — lineage) · भार्गवः (nom. sg. m. — of Bhṛgu) · भृगुनन्दन (printed भूगुनन्दन; voc. sg. m. — O joy of Bhṛgu: भृगु + नन्दन) · इमम् (acc. sg. m. of इदम् — this) · वंशम् (acc. sg. m. — lineage) · अहम् (nom. sg. of अस्मद् — I) · पूर्वम् (indecl. — first) · भार्गवम् (acc. sg. m. — of Bhṛgu) · ते (gen. sg. of त्वम् — to you) · महामुने (voc. sg. m. — O great sage)
 
 **Imagery, sound & craft:** The suspended sentence of 1.5.5 finally lands on *pūjitaḥ*. The word *pravara* quietly introduces the ritual vocabulary that will define the line: Bhṛgu's descendants are the priests *par excellence*.
 
@@ -129,7 +129,7 @@
 
 **What happens:** Sauti promises a proper recital and begins Bhṛgu's origin: born from Brahmā.
 
-**Word-by-word:** *nigadāmi* — "I proclaim/recite"; *yathā-yuktam* — "as is fitting, appropriately"; *purāṇa-āśraya-saṃyutam* — "joined to the support/foundation of the Purāṇas"; *bhṛguḥ maharṣiḥ bhagavān* — "Bhṛgu, the great sage, the blessed one"; *brahmaṇā vai svayambhuvā* — "by Brahmā, the Self-Existent" (instrumental).
+**Word-by-word:** निगदामि (pres. 1 sg. of नि + √गद् — I recite) · यथायुक्तम् (indecl. — as fitting: यथा + युक्त) · पुराणाश्रयसंयुतम् (acc. sg. m. — joined with the Purāṇa basis: पुराण + आश्रय + संयुत) · भृगुः (printed भूगुः; nom. sg. m. — Bhṛgu) · महर्षिः (nom. sg. m. — great seer) · भगवान् (nom. sg. m. — the venerable) · ब्रह्मणा (printed भगवान्त्रह्मणा; instr. sg. m. — by Brahmā) · वै (indecl. — indeed) · स्वयंभुवा (instr. sg. m. — self-born: स्वयम् + भू)
 
 **Imagery, sound & craft:** The verse breaks mid-sentence again — Bhṛgu's birth is completed only in verse 8. The threefold stacking *maharṣiḥ bhagavān* raises him above ordinary sages before the birth is even described.
 
@@ -147,7 +147,7 @@
 
 **What happens:** Bhṛgu is born from the sacrificial fire of Varuṇa; his son is Cyavana.
 
-**Word-by-word:** *varuṇasya kratau* — "at Varuṇa's sacrifice/rite"; *jātaḥ pāvakāt* — "born from the fire (*pāvaka*, the purifier)"; *iti naḥ śrutam* — "thus have we heard" — the epic's formula for received tradition; *su-dayitaḥ putraḥ* — "a dearly beloved son"; *cyavanaḥ nāma* — "named Cyavana."
+**Word-by-word:** वरुणस्य (gen. sg. m. — of Varuṇa) · क्रतौ (loc. sg. m. — in the sacrifice) · जातः (nom. sg. m. pp. √जन् — born) · पावकात् (abl. sg. m. — from the purifying fire) · इति (indecl. — thus) · नः (gen. pl. of अस्मद् — by us) · श्रुतम् (nom. sg. n. pp. √श्रु — heard) · भृगोः (printed भूगोः; gen. sg. m. — of Bhṛgu) · सुदयितः (nom. sg. m. — very dear) · पुत्रः (nom. sg. m. — son) · च्यवनः (printed पुत्रश्ष्यवनो; nom. sg. m. — Cyavana) · नाम (indecl. — by name) · भार्गवः (nom. sg. m. — descendant of Bhṛgu)
 
 **Imagery, sound & craft:** The whole verse is a mythic charter in two half-lines: fire + sacrifice + birth. The phrase *iti naḥ śrutam* marks it as inherited lore, not invented story. **This entire verse is Kumbhakonam-vulgate-only (†)** — BORI CE omits it, so the critical edition's Bhārgava line lacks this explicit fire-origin.
 
@@ -165,7 +165,7 @@
 
 **What happens:** Cyavana's son is Pramati; Pramati's son by the apsaras Ghṛtācī is Ruru.
 
-**Word-by-word:** *dāyādaḥ* — "heir, son" (the legal word of inheritance); *pramatiḥ nāma dhārmikaḥ* — "Pramati by name, the righteous one"; *abhūt putraḥ* — "there was a son"; *ghṛtācyām* — "from Ghṛtācī," an apsaras; *ruruḥ iti uta* — "Ruru, indeed." BORI CE omits KM 8 († vulgate-only) and carries KM 9 as its 1.5.7.
+**Word-by-word:** च्यवनस्य (gen. sg. m. — of Cyavana) · च (indecl. — and) · दायादः (nom. sg. m. — heir) · प्रमतिः (nom. sg. m. — Pramati) · नाम (indecl. — by name) · धार्मिकः (nom. sg. m. — righteous) · प्रमतेः (gen. sg. m. — of Pramati) · अपि (indecl. — also) · अभूत् (aorist 3 sg. of √भू — was) · पुत्रः (nom. sg. m. — son) · घृताच्याम् (loc. sg. f. — in Ghṛtācī) · रुरुः (nom. sg. m. — Ruru) · इति (indecl. — thus) · उत (printed रुरुरित्युत; indecl. — indeed)
 
 **Imagery, sound & craft:** The genealogy accelerates: one verse, two generations, each with a named mother. The celestial mothers (Ghṛtācī here, Pramadvarā next) keep the line semi-divine.
 
@@ -183,7 +183,7 @@
 
 **What happens:** Ruru and Pramadvarā's son is Śunaka, master of the Vedas — Śaunaka's own ancestor.
 
-**Word-by-word:** *sutaḥ jajñe* — "a son was born"; *śunakaḥ veda-pāragaḥ* — "Śunaka, gone to the far shore (*pāra*) of the Vedas"; *dharmātmā* — "righteous-souled"; *pramadvarāyām* — "from Pramadvarā"; *tava pūrva-pitāmahaḥ* — "your ancient grandfather/forebear" — addressed to Śaunaka.
+**Word-by-word:** रुरोः (gen. sg. m. — of Ruru) · अपि (indecl. — also) · सुतः (nom. sg. m. — son) · जज्ञे (perfect 3 sg. middle of √जन् — was born) · शुनकः (nom. sg. m. — Śunaka) · वेदपारगः (nom. sg. m. — gone to the far shore of the Veda: वेद + पारग) · प्रमद्वरायाम् (printed प्रमद्धरायां; loc. sg. f. — in Pramadvarā) · धर्मात्मा (nom. sg. m. — righteous soul: धर्म + आत्मन्) · तव (gen. sg. of त्वम् — your) · पूर्वपितामहः (nom. sg. m. — forefather: पूर्व + पितामह)
 
 **Imagery, sound & craft:** The genealogy ends where the audience sits. *Veda-pāraga* is a figure of crossing — the sage has forded the whole Veda. The address *tava* folds the frame into the story.
 
@@ -201,7 +201,7 @@
 
 **What happens:** The genealogy pauses to describe the qualities of the ideal Brāhmaṇa in a chain of epithets.
 
-**Word-by-word:** *tapasvī* — "ascetic, one who burns with *tapas*"; *yaśasvī* — "renowned"; *śrutavān* — "learned in what has been heard (the Vedas)"; *brahma-vittamaḥ* — "foremost of Brahman-knowers"; *dhārmikaḥ* — "righteous"; *satya-vādī* — "truth-speaking"; *niyataḥ* — "self-restrained"; *niyatāśanaḥ* — "regulated in food."
+**Word-by-word:** तपस्वी (nom. sg. m. — ascetic) · च (indecl. — and) · यशस्वी (nom. sg. m. — famous) · च (indecl. — and) · श्रुतवान् (nom. sg. m. ppl. of √श्रु — learned) · ब्रह्मवित्तमः (printed श्रुतवान्त्रह्मवित्तमः; nom. sg. m. — best knower of Brahman: ब्रह्म + वित्तम) · धार्मिकः (nom. sg. m. — righteous) · सत्यवादी (nom. sg. m. — truthful) · च (indecl. — and) · नियतः (nom. sg. m. pp. नि + √यम् — restrained) · नियताशनः (nom. sg. m. — of measured food: नियत + अशन)
 
 **Imagery, sound & craft:** Eight epithets, no verb — a formal portrait like an inscription. The last two share the root *ni-yam* ("hold back"), so sound echoes sense: restraint repeating restraint.
 
@@ -219,7 +219,7 @@
 
 **What happens:** Śaunaka asks why Cyavana is called Cyavana — the question that launches the actual narrative.
 
-**Word-by-word:** *sūta-putra* — "son of the Sūta," Sauti's patronymic; *cyavanatvam* — "the state of being Cyavana" — the name itself made into a puzzle; *parikhyātam* — "celebrated, well known"; *ācakṣva* — "tell me"; *pṛcchataḥ* — "to me who ask."
+**Word-by-word:** सूतपुत्र (voc. sg. m. — O son of the Sūta) · यथा (indecl. — how) · तस्य (gen. sg. m. of तद् — of that) · भार्गवस्य (gen. sg. m. — of Bhṛgu's race) · महात्मनः (gen. sg. m. — great soul) · च्यवनत्वम् (nom. sg. n. — the Cyavana-hood: च्यवन + त्व) · परिख्यातम् (nom. sg. n. pp. परि + √ख्या — famed) · तत् (acc. sg. n. of तद् — that) · मम (gen. sg. of अस्मद् — to me) · आचक्ष्व (imper. 2 sg. middle of आ + √चक्ष् — tell) · पृच्छतः (gen. sg. m. of pres. part. √प्रच्छ् — who asks)
 
 **Imagery, sound & craft:** The verse is framed as oral performance — "tell me, the one asking." The name *cyavana* ("fallen one") is planted as the riddle whose answer is the coming story of the fall from the womb.
 
@@ -237,7 +237,7 @@
 
 **What happens:** Bhṛgu's wife Pulomā becomes pregnant with his child.
 
-**Word-by-word:** *su-dayitā bhāryā* — "dearly beloved wife"; *pulomā iti abhiviśrutā* — "renowned as Pulomā"; *samabhavat garbhaḥ* — "an embryo came to be"; *bhṛgu-vīrya-samudbhavaḥ* — "originating from Bhṛgu's *vīrya* (vital seed/energy)."
+**Word-by-word:** भृगोः (printed भूगोः; gen. sg. m. — of Bhṛgu) · सुदयिता (nom. sg. f. — very dear) · भार्या (nom. sg. f. — wife) · पुलोमा (nom. sg. f. — Pulomā) · इति (indecl. — thus) · अभिविश्रुता (nom. sg. f. pp. अभि + वि + √श्रु — widely famed) · तस्याम् (loc. sg. f. of तद् — in her) · समभवत् (imperfect 3 sg. of सम् + √भू — arose) · गर्भः (printed रभो; nom. sg. m. — embryo) · भृगुवीर्यसमुद्भवः (printed भूगुवीर्यसमुद्भवः; nom. sg. m. — sprung from Bhṛgu's seed: भृगु + वीर्य + समुद्भव)
 
 **Imagery, sound & craft:** Two characters introduced in one verse, each defined by relation to Bhṛgu (wife, seed). The name Pulomā stands first in its line — resonant with *Puloman*, the demon not yet named, so the audience may already sense the connection.
 
@@ -255,7 +255,7 @@
 
 **What happens:** As the pregnancy advances, the verse holds on the address to the listener — *bhṛgūdvaha*, "O you who carry Bhṛgu's line" — before its main clause arrives; Bhṛgu's own departure for his ablution belongs to verse 15.
 
-**Word-by-word:** *tasmin garbhe saṃbhūte* — "when that embryo had come into being"; *pulomāyām* — "in Pulomā"; *bhṛgu-udvaha* — "O you who carry/bear Bhṛgu (his line)" — an address to Sauti or Śaunaka; *samaye* — "at the due time"; *sama-śīlinyām* — "of even/fair disposition"; *dharma-patnyām* — "in his righteous wife"; *yaśasvinaḥ* — "of the illustrious one" (Bhṛgu).
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — in that) · गर्भे (loc. sg. m. — embryo) · अथ (indecl. — then) · संभूते (loc. sg. m. pp. सम् + √भू — formed) · पुलोमायाम् (loc. sg. f. — in Pulomā) · भृगूद्वह (printed भूगृद्धह; voc. sg. m. — O bearer of Bhṛgu's line: भृगु + उद्वह) · समये (loc. sg. m. — in the season) · समशीलिन्याम् (loc. sg. f. — of even temper) · धर्मपत्न्याम् (printed धर्मपत्यां; loc. sg. f. — lawful wife: धर्म + पत्नी) · यशस्विनः (gen. sg. m. — of the famous one)
 
 **Imagery, sound & craft:** The verse is a hinge built on a locative absolute ("the embryo having been formed") and breaks off before the main event. The address *bhṛgu-udvaha* keeps the lineage theme alive even in a domestic scene.
 
@@ -273,7 +273,7 @@
 
 **What happens:** While Bhṛgu is away performing his ablutions, the demon Puloman comes to the hermitage.
 
-**Word-by-word:** *abhiṣekāya niṣkrānte* — "having gone out for the consecrating bath"; *bhṛgau dharma-bhṛtāṃ vare* — "Bhṛgu, best of dharma's upholders"; *āśramam tasya* — "to his hermitage"; *rakṣaḥ pulomā* — "the Rākṣasa Puloman"; *abhyājagāma ha* — "came near, indeed."
+**Word-by-word:** अभिषेकाय (dat. sg. m. — for consecration) · निष्क्रान्ते (loc. sg. m. pp. निः + √क्रम् — gone out) · भृगौ (loc. sg. m. — Bhṛgu) · धर्मभृताम् (printed धर्मभूृतां; gen. pl. m. — of those who uphold dharma: धर्म + भृत्) · वरे (loc. sg. m. — best) · आश्रमम् (acc. sg. m. — hermitage) · तस्य (gen. sg. m. of तद् — his) · रक्षः (nom. sg. n. of रक्षस् — demon) · अथ (indecl. — then) · पुलोमा (nom. sg. f. — Pulomā) · अभ्याजगाम (perfect 3 sg. of अभि + आ + √गम् — approached) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The intrusion is stated in one clean line — Bhṛgu out, demon in. The near-identical names *Pulomā* / *Puloman* now stand in adjacent verses; the echo is deliberate.
 
@@ -291,7 +291,7 @@
 
 **What happens:** Puloman sees Pulomā and is overwhelmed by desire, losing his senses.
 
-**Word-by-word:** *praviśya āśramam* — "entering the hermitage"; *dṛṣṭvā* — "having seen"; *bhṛgoḥ bhāryām aninditām* — "Bhṛgu's blameless wife"; *hṛc-chayena samāviṣṭaḥ* — "possessed by heart-born (*hṛcchaya*) desire"; *vicetāḥ samapadyata* — "he became one who has lost (*vi-*) consciousness (*cetāḥ*)."
+**Word-by-word:** तम् (acc. sg. m. of तद् — that) · प्रविश्य (gerund of प्र + √विश् — having entered) · आश्रमम् (acc. sg. m. — hermitage) · दृष्ट्वा (printed दष्ट्ा; gerund of √दृश् — having seen) · भृगोः (gen. sg. m. — of Bhṛgu) · भार्याम् (acc. sg. f. — wife) · अनिन्दिताम् (acc. sg. f. — blameless) · हृच्छयेन (printed हच्छयेन; instr. sg. m. — with heart-born passion: हृत् + शय) · समाविष्टः (nom. sg. m. pp. सम् + आ + √विश् — possessed) · विचेताः (nom. sg. m. of विचेतस् — senseless) · समपद्यत (imperfect 3 sg. middle of सम् + √पद् — became)
 
 **Imagery, sound & craft:** Desire is qualified as *hṛcchaya* — "heart-born" — an illness rising from within rather than a choice. The verbs *āviṣṭa* (possessed) and *vicetāḥ* (unconscious) frame the demon as a man overtaken, not calculating.
 
@@ -309,7 +309,7 @@
 
 **What happens:** Pulomā receives the demon courteously as a guest, offering him fruit and roots.
 
-**Word-by-word:** *abhyāgatam* — "arrived, come as a guest"; *rakṣaḥ* — "the Rākṣasa"; *cāru-darśanā* — "lovely to look upon"; *nyamantrayata* — "she invited/welcomed"; *vanyena phala-mūlādinā* — "with forest produce — fruits, roots, and so on."
+**Word-by-word:** अभ्यागतम् (acc. sg. m. pp. अभि + आ + √गम् — arrived) · तु (indecl. — but) · तत् (nom. sg. n. of तद् — that) · रक्षः (nom. sg. n. of रक्षस् — demon) · पुलोमा (nom. sg. f. — Pulomā) · चारुदर्शना (nom. sg. f. — fair to see: चारु + दर्शना) · न्यमन्त्रयत (imperfect 3 sg. causative of नि + √मन्त्र् — invited) · वन्येन (instr. sg. n. — with forest fare) · फलमूलादिना (instr. sg. n. — with fruits, roots, and the like: फल + मूल + आदि) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The courtesy is exact: *abhyāgata* is the ritual word for a guest, and *vanya* food is the hermitage's proper hospitality. The verse's politeness is the trap — the guest will repay it with abduction.
 
@@ -327,7 +327,7 @@
 
 **What happens:** The demon, burning with desire, is delighted at the sight of her and resolves to abduct her.
 
-**Word-by-word:** *hṛc-chayena abhipīḍitam* — "oppressed by heart-born desire"; *dṛṣṭvā hṛṣṭam abhūt* — "seeing her, he rejoiced"; *rājan* — "O king" (address to Śaunaka); *jihīrṣuḥ* — "desiring to carry off" (desiderative of *hṛ*); *tām aninditām* — "that blameless woman."
+**Word-by-word:** ताम् (acc. sg. f. of तद् — her) · तु (indecl. — but) · रक्षः (nom. sg. n. of रक्षस् — the demon) · तदा (indecl. — then) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · हृच्छयेन (instr. sg. m. — with passion) · अभिपीडितम् (acc. sg. m. pp. अभि + √पीड् — oppressed) · दृष्ट्वा (printed दृष्ट्या; gerund of √दृश् — having seen) · हृष्टम् (acc. sg. m. pp. √हृष् — delighted) · अभूत् (aorist 3 sg. of √भू — became) · राजन् (voc. sg. m. — O king) · चिहीर्षुः (nom. sg. m. desiderative of √हृ — wishing to take) · ताम् (acc. sg. f. of तद् — her) · अनिन्दिताम् (acc. sg. f. — blameless)
 
 **Imagery, sound & craft:** The *hṛcchaya* of verse 16 returns as *abhipīḍita* — the inner sickness has become an outer compulsion. The desiderative *jihīrṣuḥ* makes abduction an active wanting, not yet a deed.
 
@@ -345,7 +345,7 @@
 
 **What happens:** The demon rejoices that his chance has come: Pulomā had once been chosen by him.
 
-**Word-by-word:** *jātam iti abravīt kāryam* — "he said 'the task is born/accomplished'"; *jihīrṣuḥ* — "wanting to carry her off"; *amuditaḥ* — "delighted"; *śubhām* — "the fair one"; *sā hi pūrvam vṛtā tena* — "she was indeed formerly chosen by him"; *pulomnā* — "by that very Puloman"; *śuci-smitā* — "sweetly smiling," the narrator's epithet for Pulomā, the maiden he claims to have chosen.
+**Word-by-word:** जातम् (nom. sg. n. pp. √जन् — born) · इति (indecl. — thus) · अब्रवीत् (imperfect 3 sg. of √ब्रू — said) · कार्यम् (acc. sg. n. — the matter) · जिहीर्षुः (printed जिहीर्षुरमुदितः; nom. sg. m. desiderative of √हृ — wishing to seize) · अमुदितः (nom. sg. m. pp. आ + √मुद् — rejoicing? cf. आमोदित) · शुभाम् (acc. sg. f. — lovely) · सा (nom. sg. f. of तद् — she) · हि (indecl. — for) · पूर्वम् (indecl. — first) · वृता (nom. sg. f. pp. √वृ — chosen) · तेन (instr. sg. m. of तद् — by him) · पुलोम्ना (instr. sg. m. — by Puloma) · तु (indecl. — but) · शुचिस्मिता (nom. sg. f. — of pure smile: शुचि + स्मिता)
 
 **Imagery, sound & craft:** **KM-only †** — omitted in BORI CE. The verse gives the demon a *case*: prior choice. The phrase *śuci-smītā* (sweetly smiling) — the narrator's tender epithet for Pulomā — sits strangely against what the demon intends for her.
 
@@ -363,7 +363,7 @@
 
 **What happens:** The demon's old resentment at losing Pulomā has never left him.
 
-**Word-by-word:** *tasya tat kilbiṣam* — "that sin/fault/grievance of his"; *nityam* — "always"; *hṛdi vartati* — "abides in his heart"; *bhārgava* — "O Bhārgava" (the address to the listener).
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · तत् (nom. sg. n. of तद् — that) · किल्बिषम् (nom. sg. n. — guilt) · नित्यम् (indecl. — always) · हृदि (loc. sg. n. — in the heart) · वर्तति (pres. 3 sg. of √वृत् — remains) · भार्गव (voc. sg. m. — O descendant of Bhṛgu)
 
 **Imagery, sound & craft:** A single hemistich, **also KM-only †**. The word *kilbiṣa* means both sin and grudge — the demon's claim is already morally ambiguous in the very word used for it.
 

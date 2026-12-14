@@ -29,7 +29,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The epic opens by prescribing its own first act: bow three times — to Nārāyaṇa, to Nara, to Sarasvatī — and only then utter the word *jaya*, victory.
 
-**Word-by-word:** *namaskṛtya* — "having bowed"; *nārāyaṇam* — Nārāyaṇa, the supreme refuge; *naraṃ caiva narottamam* — "and Nara, the noblest of men," the eternal twin of Nārāyaṇa and the epic's own divine pair; *devīṃ sarasvatīṃ caiva* — "and the Goddess Sarasvatī," speech and learning personified; *tato jayam udīrayet* — "then let one utter victory" — *udīrayet* is optative, a prescription, not a description.
+**Word-by-word:** नारायणम् (acc. sg. m. — Nārāyaṇa) · नमस्कृत्य (gerund of नमस् + √कृ — having bowed) · नरम् (acc. sg. m. — Nara) · च (indecl. — and) · एव (indecl. — indeed) · नरोत्तमम् (acc. sg. m. — best of men) · देवीम् (acc. sg. f. — goddess) · सरस्वतीम् (acc. sg. f. — Sarasvatī) · च (indecl. — and) · एव (indecl. — indeed) · ततः (indecl. — then) · जयम् (acc. sg. m. — victory) · उदीरयेत् (optative 3 sg. of उत् + √ईर् — let one utter)
 
 **Imagery, sound & craft:** The verse is the classical maṅgala compressed to a formula: three bows, then the imperative. Its sound is ceremonial — the long ā-vowels of *nārāyaṇam*, *narottamam*, *sarasvatīm* toll like bell-strokes before the short cry *jaya* lands. The word *jaya* is performative: the text does not report a victory, it commands its own victorious utterance into being. That Nara–Nārāyaṇa anticipates the epic's central pair (Arjuna–Kṛṣṇa) is the frame's quiet prophecy, and Sarasvatī — speech itself — sanctifies the telling before a word of story is spoken.
 
@@ -47,7 +47,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The bow of verse 1 swells into a hymn: a chain of epithets heaped on Nārāyaṇa, ending in the speaker's own first-person *vande*, "I bow."
 
-**Word-by-word:** *sura-gurum* — "preceptor of the gods"; *jagad-eka-nātham* — "sole sovereign of the universe"; *bhakta-priyam* — "beloved of devotees"; *sakala-loka-namaskṛtam* — "saluted by all the worlds"; *traiguṇya-varjitam* — "free of the three guṇas" (sattva, rajas, tamas); *ajam vibhum ādyam īśam* — "unborn, all-pervading, primeval, lord"; *bhava-ghnam* — "destroyer of the fear of becoming" (*bhava* = saṃsāra, the round of existence); *amara-asura-siddha-vandyam* — "to be praised by gods, asuras, and siddhas."
+**Word-by-word:** नारायणम् (acc. sg. m. — Nārāyaṇa) · सुरगुरुम् (acc. sg. m. — preceptor of the gods) · जगदेकनाथम् (acc. sg. m. — sole lord of the world) · भक्तप्रियम् (acc. sg. m. — dear to devotees) · सकललोकनमस्कृतम् (acc. sg. m. — saluted by all worlds) · च (indecl. — and) · त्रैगुण्यवर्जितम् (acc. sg. m. — free of the three guṇas) · अजम् (acc. sg. m. — unborn) · विभुम् (acc. sg. m. — all-pervading) · आद्यम् (acc. sg. m. — primeval) · ईशम् (acc. sg. m. — lord) · वन्दे (present 1 sg. middle — I praise, I bow) · भवघ्नम् (acc. sg. m. — destroyer of saṃsāra) · अमरासुरसिद्धवन्द्यम् (acc. sg. m. — praised by gods, asuras and siddhas)
 
 **Imagery, sound & craft:** Where verse 1 was a terse formula, this is the ornate long-meter stanza the edition ties to Vādirāja's Lakṣālankāra — a liturgical catena in which each epithet is a separate theological claim: sovereignty, grace, transcendence, omnipresence. The compounds pile up without verbs until *vande* finally detonates at the center: the grammar itself performs the accumulation of majesty before the bow. The meter slows the voice to hymn-tempo; this is sung, not spoken.
 
@@ -65,7 +65,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** After Nārāyaṇa, the homage widens — to Dharma itself and to Kṛṣṇa as Ordainer — salutes the brāhmaṇas present, and lands on the speaker's promise: "I shall declare the eternal dharmas."
 
-**Word-by-word:** *namo dharmāya mahate* — "homage to mighty Dharma," the cosmic order personified; *namaḥ kṛṣṇāya vedhase* — "homage to Kṛṣṇa the Ordainer" (*vedhas* = arranger, disposer, the faculty that orders the worlds); *brāhmaṇebhyo namaskṛtya* — "having saluted the brāhmaṇas"; *dharmān vakṣyāmi śāśvatān* — "I shall declare the eternal dharmas."
+**Word-by-word:** नमः (indecl. — homage) · धर्माय (dat. sg. m. — to Dharma) · महते (dat. sg. m. — to the great) · नमः (indecl. — homage) · कृष्णाय (dat. sg. m. — to Kṛṣṇa) · वेधसे (dat. sg. m. — to the creator) · ब्राह्मणेभ्यः (dat. pl. m. — to the Brahmins) · नमस्कृत्य (gerund — having bowed) · धर्मान् (acc. pl. m. — dharmas) · वक्ष्यामि (future 1 sg. — I will speak) · शाश्वतान् (acc. pl. m. — eternal)
 
 **Imagery, sound & craft:** The verse moves from homage to declaration in a single breath: the speaker's entire authority is made to rest on having bowed first. *Vedhas* is a brahmanical epithet of the creator's arranging power, here claimed directly for Kṛṣṇa — a theological transfer performed inside a greeting. The future *vakṣyāmi* ("I shall declare") is the text's contract with its audience, signed in the opening lines.
 
@@ -83,7 +83,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** A fivefold litany of Oṃ-salutations rolls through Vāsudeva, Brahmā, the Prajāpatis, Vyāsa himself, and the obstacle-removers — blessing the text's god, its author, and its own hearing.
 
-**Word-by-word:** *oṃ namaḥ* — "Oṃ, salutation," the primal syllable heading each clause; *bhagavate vāsudevāya* — "to the Blessed Lord Vāsudeva"; *pitāmahāya* — "to the Grandsire," Brahmā; *prajāpatibhyaḥ* — "to the Prajāpatis," the progenitors of creatures; *kṛṣṇa-dvaipāyanāya* — "to Kṛṣṇa Dvaipāyana," Vyāsa himself, woven into his own opening; *sarva-vighna-vināyakebhyaḥ* — "to all the removers of obstacles," Ganeśa and his company.
+**Word-by-word:** ॐ (sacred syllable) · नमः (indecl. — homage) · भगवते (dat. sg. m. — to the Blessed One) · वासुदेवाय (dat. sg. m. — to Vāsudeva) · ॐ (sacred syllable) · नमः (indecl. — homage) · पितामहाय (dat. sg. m. — to the Grandfather, Brahmā) · ॐ (sacred syllable) · नमः (indecl. — homage) · प्रजापतिभ्यः (dat. pl. m. — to the lords of creatures) · ॐ (sacred syllable) · नमः (indecl. — homage) · कृष्णद्वैपायनाय (dat. sg. m. — to Kṛṣṇa Dvaipāyana Vyāsa) · ॐ (sacred syllable) · नमः (indecl. — homage) · सर्वविघ्नविनायकेभ्यः (dat. pl. m. — to the removers of all obstacles)
 
 **Imagery, sound & craft:** The verse is prose — a ritual formula rather than a śloka — and its drumbeat repetitions of *oṃ namaḥ* are pure liturgy. The list is a hierarchy performed aloud: god, creator, progenitors, author, obstacle-removers. Including Vyāsa inside his own maṅgala makes the hymn frame-specific: the text blesses its authorship and its transmission before either begins.
 
@@ -101,7 +101,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** With the bows done, the narrative begins mid-sentence: a sweeping noun-phrase places the storyteller — his lineage, his craft, his place, his patron's rite — and holds its breath for a main verb.
 
-**Word-by-word:** *romaharṣaṇa-putraḥ* — "son of Romaharṣaṇa"; *ugraśravāḥ* — "Ugraśravas," of dread or mighty renown; *sautiḥ* — "the Sauti," son of the Sūta, the bard-charioteer caste; *paurāṇikaḥ* — "versed in the Purāṇas," a professional of sacred narrative; *naimiṣāraṇye* — "in the Naimiṣa forest"; *śaunakasya kulapateḥ dvādaśa-vārṣike satre* — "at the twelve-year sacrificial session of Śaunaka the Kulapati," lord of the clan.
+**Word-by-word:** रोमहर्षणपुत्रः (nom. sg. m. — son of Roma-harṣaṇa) · उग्रश्रवाः (nom. sg. m. — Ugraśravas, “of fierce hearing”) · सौतिः (nom. sg. m. — the Sūta’s son, bard) · पौराणिकः (nom. sg. m. — reciter of the Purāṇas) · नैमिशारण्ये (loc. sg. n. — in the Naimiṣa forest) · शौनकस्य (gen. sg. m. — of Śaunaka) · कुलपतेः (gen. sg. m. — of the family head) · द्वादशवार्षिके (loc. sg. n. — in the twelve-year) · सत्रे (loc. sg. n. — sacrificial session)
 
 **Imagery, sound & craft:** The verse is one suspended locative construction — no finite verb yet, the sentence literally waiting. The grammar enacts the frame: arrival held in suspension between the salutations and the first act of speech. The patronymic *Sauti* and the professional epithet *paurāṇika* ground the speaker in lineage and genre at once; the twelve-year *sattra* gives the telling its enormous canvas of time — a dozen years of sessions is room enough for a hundred thousand verses.
 
@@ -119,7 +119,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The suspended sentence of verse 5 finds its verb: the storyteller comes forward, bowed in humility, toward the seers seated at ease.
 
-**Word-by-word:** *sukhāsīnān* — "seated in ease" (*sukha* + *āsīna*); *abhyagacchat* — "approached, went up to"; *brahmarṣīn saṃśita-vratān* — "the Brahmarṣis of sharpened vows," *saṃśita* carrying the image of a whetted blade; *vinayāvanato bhūtvā* — "having become bowed with humility"; *kadācit sūta-nandanaḥ* — "once, the son of the Sūta, the bard's delight."
+**Word-by-word:** सुखासीनान् (acc. pl. m. — seated at ease) · अभ्यगच्छत् (imperfect 3 sg. of अभि + √गम् — approached) · महर्षीन् (printed भहार्षीन्; acc. pl. m. — the great sages) · संशितव्रतान् (acc. pl. m. — of firm vows) · विनयावनतः (nom. sg. m. — bowed with humility) · भूत्वा (gerund of √भू — having become) · कदाचित् (indecl. — at some time) · सूतनन्दनः (nom. sg. m. — the son of the Sūta)
 
 **Imagery, sound & craft:** The verse sets the frame's emotional temperature in two balanced gestures: the sages at rest, the visitor in reverence. *Saṃśita-vratān* — vows whetted like blades — marks the assembly as austere and purified, while *vinayāvanataḥ* bends the storyteller's body into the same courtesy. The syntax finally resolves the suspense of verse 5: arrival becomes approach, approach becomes deference.
 
@@ -134,7 +134,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The first speech of the inner frame is a greeting, not a tale: having reached the hermitage, the Sauti addresses the whole assembly — blessed am I today by the sight of you.
 
-**Word-by-word:** *tam āśramam anuprāpya* — "having reached that hermitage"; *naimiṣāraṇya-vāsinaḥ* — "the dwellers in the Naimiṣa forest"; *uvāca tān ṛṣīn sarvān* — "he addressed all those sages"; *dhanyo vo 'smy adya darśanāt* — "'blessed am I today by the sight [of you]' — *darśana* is both seeing and being seen: the sages' presence is the grace."
+**Word-by-word:** तम् आश्रमम् (acc. sg. m. — that hermitage) · अनुप्राप्य (gerund of अनु + प्र + √आप् — having reached) · नैमिशारण्यवासिनः (acc. pl. m. — those dwelling in the Naimiṣa forest) · उवाच (perfect 3 sg. of √वच् — said) · तान् ऋषीन् सर्वान् (acc. pl. m. — all those sages) · धन्यः (nom. sg. m. — blessed) · वः (gen. pl. — of you) · अस्मि (present 1 sg. of √अस् — I am) · अद्य (indecl. — today) · दर्शनात् (abl. sg. n. — from the sight)
 
 **Imagery, sound & craft:** *Dhanyaḥ* — "blessed" — opens the epic's first dialogue. The word is a complete theology in miniature: to see the sages is itself the blessing; no tale has been told yet, and the telling is already framed as gratitude. *Adya*, "today," pins the grace to this morning, this arrival. The frame's temperature is set in the first spoken word: reverence before narrative.
 
@@ -152,7 +152,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The offer itself: I know every Vyāsa-composed tale, joined with dharma and artha — I will tell them to you; listen today, wealth-of-austerity ones.
 
-**Word-by-word:** *veda* — "I know" (first person: the teller claims personal mastery); *vaiyāsikīḥ sarvāḥ kathāḥ* — "all the narratives of Vyāsa"; *dharma-artha-saṃhitāḥ* — "joined together with dharma and artha" — the two aims bound into the tales; *vakṣyāmi vaḥ* — "I shall recount to you"; *dvija-śreṣṭhāḥ* — "O best of the twice-born"; *śṛṇvantu adya tapodhanāḥ* — "listen today, O ones whose wealth is austerity."
+**Word-by-word:** वेद (perfect 3 sg. of √विद् — knows) · वैयासिकीः (acc. pl. f. — made by Vyāsa) · सर्वाः (acc. pl. f. — all) · कथाः (acc. pl. f. — tales) · धर्मार्थसंहिताः (acc. pl. f. — joined with dharma and artha) · वक्ष्यामि (future 1 sg. — I will tell) · वः (dat. pl. — to you) · द्विजश्रेष्ठाः (voc. pl. m. — O best of the twice-born) · शृण्वन्तु (imperative 3 pl. of √श्रु — let them hear) · अद्य (indecl. — today) · तपोधनाः (voc. pl. m. — O rich in austerity)
 
 **Imagery, sound & craft:** The verse is a perfect triple move: knowledge (*veda*), promise (*vakṣyāmi*), command (*śṛṇvantu*) — I know, I will tell, listen. The whole epic is contained in that cadence. *Tapodhana* — "austerity-wealth" — makes the sages' riches ascetic: they are addressed as the wealthy, but their treasury is tapas. And *adya*, "today," repeats 1.1.7's word: everything in this frame happens *today*, now, in the hearing.
 
@@ -170,7 +170,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** At the offer, the whole forest of ascetics gathers around him to hear the wondrous tales.
 
-**Word-by-word:** *tasya tad vacanaṃ śrutvā* — "having heard those words of his"; *naimiṣāraṇya-vāsinaḥ* — "the Naimiṣa-forest dwellers"; *citrāḥ kathāḥ śrotuṃ* — "to hear the wondrous (*citra* = variegated, marvelous) tales"; *tatra parivavruḥ tapasvinaḥ* — "there the ascetics gathered around (*pari-vṛ* = to encircle, surround)."
+**Word-by-word:** तस्य तत् वचनम् (acc. sg. n. — that speech of his) · श्रुत्वा (gerund of √श्रु — having heard) · नैमिशारण्यवासिनः (nom. pl. m. — the dwellers in the Naimiṣa forest) · चित्राः कथाः (acc. pl. f. — wonderful tales) · श्रोतुम् (infinitive of √श्रु — to hear) · तत्र (indecl. — there) · परिवव्नुः (uncertain; maybe परिवव्रुः, perfect 3 pl. of परि + √वृ — they gathered round) · तपस्विनः (nom. pl. m. — the ascetics)
 
 **Imagery, sound & craft:** The verb *parivavruḥ* — perfect of *pari-vṛ*, "they encircled" — physically rings the teller: the audience becomes a bracelet of sages. *Citrāḥ*, "variegated/wondrous," is the magnet-word: the tales are wanted for their *wonder*, their many colors. The frame's engine is declared — the epic is told because it is wanted, and wanted for its marvels.
 
@@ -188,7 +188,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** Palms joined, he salutes them all; honored in return by the righteous, he asks after the flourishing of their austerities.
 
-**Word-by-word:** *abhivādya* — "having saluted"; *munīn tāṃs tu sarvān eva kṛtāñjaliḥ* — "all those sages, with palms joined (*kṛta-añjali* = the hollowed-hand gesture)"; *apṛcchat sa tapo-vṛddhim* — "he inquired after the increase (*vṛddhi*) of their austerities"; *sadbhiś caivābhipūjitaḥ* — "and honored in return by the good/righteous."
+**Word-by-word:** अभिवाद्य (gerund of अभि + √वद् — having saluted) · मुनीन् तान् तु सर्वान् एव (acc. pl. m. — all those sages indeed) · कृताञ्जलिः (nom. sg. m. — with folded hands) · अपृच्छत् सः (imperfect 3 sg. of √प्रच्छ् — he asked) · तपोवृद्धिम् (acc. sg. f. — increase of austerity) · सद्भिः च एव (instr. pl. m. — by the good) · अभिपूजितः (nom. sg. m. — honoured)
 
 **Imagery, sound & craft:** A complete choreography of respect in two lines: salutation, joined palms, inquiry, reciprocal honor. *Tapo-vṛddhi* — "the flourishing of austerities" — is the proper health-question of sage to sage: not "how are you" but "is your fire growing?" The verse's rhythm is courtly and unhurried; nothing in the frame is wasted, no gesture unperformed.
 
@@ -206,7 +206,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** When every ascetic is seated, the son of Romaharṣaṇa takes the seat that has been pointed out to him — in humility.
 
-**Word-by-word:** *atha teṣūpaviṣṭeṣu sarveṣv eva tapasviṣu* — "then, when all those ascetics had seated themselves" (locative absolute: the stage must be set before he moves); *nirdiṣṭam āsanaṃ bheje* — "he occupied the indicated seat"; *vinayāt raumaharṣaṇiḥ* — "the son of Romaharṣaṇa, out of humility (*vinaya*)."
+**Word-by-word:** अथ (indecl. — then) · तेषु उपविष्टेषु (loc. pl. m. — when they were seated) · सर्वेषु एव (loc. pl. m. — all indeed) · तपस्विषु (loc. pl. m. — ascetics) · निर्दिष्टम् आसनम् (acc. sg. n. — the seat indicated) · भेजे (perfect 3 sg. middle of √भज् — he took) · विनयात् (abl. sg. m. — out of modesty) · रोमहर्षणिः (nom. sg. m. — son of Romaharṣaṇa)
 
 **Imagery, sound & craft:** The verse is a held breath: *atha* — "then" — and the assembly seats itself before the teller is allowed to move. He does not choose his seat; it is *nirdiṣṭa*, pointed out. The humility is lexicalized in *vinayāt*, an ablative of motive: he sits *because* he is humble. The frame's spatial liturgy completes itself — guests placed, teller placed, speech now legally possible.
 
@@ -221,7 +221,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** Only when he is seated comfortably and refreshed does the asking begin: a certain sage, opening a tale-conversation, puts the question.
 
-**Word-by-word:** *sukhāsīnaṃ tataḥ* — "him, seated at ease, then"; *viśrāntam upalakṣya ca* — "and having noticed [him] rested"; *atha apṛcchat ṛṣis tatra kaścit* — "then a certain sage there asked"; *prastāvayan kathāḥ* — "broaching tales (*prastāva* = introduction, proposal of a topic)."
+**Word-by-word:** सुखासीनम् (acc. sg. m. — seated comfortably) · ततः तम् तु विश्रान्तम् (acc. sg. m. — him then, rested) · उपलक्ष्य च (gerund of उप + √लक्ष् — having observed) · अथ अपृच्छत् ऋषिः तत्र कश्चित् (imperfect 3 sg. of √प्रच्छ् — some sage there asked) · प्रस्तावयन् कथाः (pres. part. nom. sg. m. of प्र + √स्तु? causal of √स्तु “setting forth” + acc. pl. f. tales)
 
 **Imagery, sound & craft:** The verse is pure stage direction turned liturgy: *sukhāsīnam*, "seated at ease," *viśrāntam*, "rested" — the teller's bodily comfort is a precondition of sacred speech. *Prastāvayan kathāḥ*, "broaching tales," makes the question itself a narrative act: the first question is already a tale-opening. The frame breathes here — no rush, the guest settled before the asking.
 
@@ -239,7 +239,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The question itself — the hinge of the whole frame: whence do you come, Sauti, and where have you been passing your time? Tell me, who asks.
 
-**Word-by-word:** *kuta āgamyate saute* — "whence do you arrive, O Sauti?"; *kva cāyaṃ vihṛtas tvayā kālaḥ* — "and where has this time been passed by you?"; *kamala-patrākṣa* — "O lotus-petal-eyed one" (the affectionate epithet); *śaṃsa etat pṛcchato mama* — "tell this unto me who asks."
+**Word-by-word:** कुतः (indecl. — from where) · आगम्यते (passive 3 sg. of आ + √गम् — is it come) · सौते (voc. sg. m. — O Sauti) · क्व (indecl. — where) · च अयं विहृतः त्वया कालः (nom. sg. m. + pres. part of विहरति: this time passed by you) · कमलपत्राक्ष (voc. sg. m. — O lotus-petal-eyed) · शंस (imperative 2 sg. of √शंस् — tell) · एतत् (acc. sg. n. — this) · पृच्छतः मम (gen. sg. m. of pres. part. of √प्रच्छ् — of me asking)
 
 **Imagery, sound & craft:** A double question — *kutaḥ*, "whence?", and *kva*, "where?" — origin and sojourn, asked in one breath. Against the interrogative pressure stands the tender epithet *kamala-patrākṣa*, "lotus-petal-eyed": the sage addresses the bard as a beloved guest. The curiosity is framed as affection, and the epic's entire narrative engine — Sauti's answer — is wound up in this one verse.
 
@@ -257,7 +257,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** Thus asked, Romaharṣaṇa's son answers: properly, accurately, a master of speech whose words rest on deeds.
 
-**Word-by-word:** *evaṃ pṛṣṭo 'bravīt samyag yathāvat* — "thus questioned, he replied properly and accurately"; *raumaharṣaṇiḥ* — "the son of Romaharṣaṇa"; *vācaṃ vacana-sampannaḥ* — "speech endowed with mastery" (he who possesses speech fully); *teṣāṃ ca caritāśrayam* — "and [words] resting upon their deeds (*carita* = what was done)." The Vulgate line is scribally compressed, but the sense is credentialing.
+**Word-by-word:** एवम् पृष्टः (nom. sg. m. of pp. of √प्रच्छ् — asked thus) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · सम्यक् यथावत् (indecl. — properly, as it was) · रोमहर्षणिः (nom. sg. m. — son of Romaharṣaṇa) · वाचम् (acc. sg. f. — speech) · [वचनसंपन्नेषांचचिरताश्रयम्: too damaged to split; translit. vacanasaṃpannāṃś ciratāśrayam, running sense “full of words, resting on what was long done”] (uncertain)
 
 **Imagery, sound & craft:** The verse is a narrator's credential, folded into the reply's first gesture: *vacana-sampannaḥ*, "endowed with mastery of speech," and *caritāśrayam*, "resting on deeds" — the account will be grounded in what was done, not invented. The epic vouches for its narrator before the narration proper begins; accuracy (*yathāvat*) is claimed in the same breath as eloquence.
 
@@ -275,7 +275,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** A fragment of a sentence, suspended in air: in that vast assembly of purified sages… (the sentence runs on into 1.1.16).
 
-**Word-by-word:** *tasmin sadasi vistīrṇe* — "in that vast assembly (*sadas* = assembly hall, gathering)"; *munīnāṃ bhāvitātmanām* — "of sages whose inner selves were purified by contemplation (*bhāvita-ātman* = with the self refined/realized)."
+**Word-by-word:** तस्मिन् सदसि (loc. sg. n. — in that assembly) · विस्तीर्णे (loc. sg. n. — vast) · मुनीनाम् (gen. pl. m. — of the sages) · भावितात्मनाम् (gen. pl. m. — of purified souls)
 
 **Imagery, sound & craft:** A single suspended image — the verse is a fragment, a locative absolute waiting for its verb three verses hence. The assembly is *vistīrṇa*, "vast, spread out," and the sages *bhāvitātmānaḥ*, their selves refined by cultivation: the setting is worthy of the tale. The suspension itself is craft — the answer begins by painting the room where the words were heard.
 
@@ -293,7 +293,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The suspended sentence lands on its place: at the snake-sacrifice (*sarpa-sattra*) of the great-souled royal sage Janamejaya.
 
-**Word-by-word:** *janamejayasya rājarṣeḥ* — "of Janamejaya the royal sage (*rājarṣi* = king-seer, a sovereign who is also a sage)"; *sarpa-satre mahātmanaḥ* — "at the snake-sacrifice of the high-souled one."
+**Word-by-word:** जनमेजयस्य राजर्षेः (gen. sg. m. — of Janamejaya the king-seer) · सर्पसत्रे (loc. sg. n. — at the snake-sacrifice) · महात्मनः (gen. sg. m. — of the great-souled)
 
 **Imagery, sound & craft:** Again a fragment — the sentence still suspended, now pinned to its occasion. *Rājarṣi*, "king-sage," is the perfect epithet for Janamejaya at his sattra: temporal power in ritual dress. *Sarpa-sattra*, "snake-sacrifice," announces the epic's own frame in two words: the tale was first told there, to a king sacrificing serpents for his father's death.
 
@@ -308,7 +308,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The sentence reaches its object at last: in the presence of Janamejaya, Parīkṣit's son, lord of kings — the manifold, most holy narratives proclaimed by Kṛṣṇa Dvaipāyana.
 
-**Word-by-word:** *samīpe* — "in the presence"; *pārthivendrasya pārikṣitasya ca* — "of the lord of kings, the son of Parīkṣit"; *kṛṣṇadvaipāyana-proktāḥ* — "proclaimed by Kṛṣṇa Dvaipāyana" (Vyāsa, named by his island-birth); *supuṇyā vividhāḥ kathāḥ* — "the manifold, most holy narratives."
+**Word-by-word:** समीपे (loc. sg. n. — in the presence of) · पार्थिवेन्द्रस्य (gen. sg. m. — of the king of kings) · सम्यक् पारिक्षितस्य (gen. sg. m. — of the rightly-named Pārikṣit, Janamejaya) · च (indecl. — and) · कृष्णद्वैपायनप्रोक्ताः (nom. pl. f. — spoken by Kṛṣṇa Dvaipāyana) · सुपुण्याः (nom. pl. f. — very holy) · विविधाः कथाः (nom. pl. f. — various tales)
 
 **Imagery, sound & craft:** Three verses of suspension resolve here into a full transmission scene: the presiding king (*pārthivendra*, *pārikṣita* — the patronymic fixes Janamejaya's lineage), the composing sage (Vyāsa under his dark island name), and the *kathāḥ* themselves, *supuṇyāḥ*, "most holy," and *vividhāḥ*, "manifold." Composition, patronage, and text are named in a single breath — the epic gives itself a genealogy of production.
 
@@ -326,7 +326,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** And duly recited, in proper order, by Vaiśampāyana — having heard those tales of wondrous meaning, resting in the Mahābhārata, I… (the sentence runs on).
 
-**Word-by-word:** *kathitāś cāpi vidhivat* — "and duly recited in proper order (*vidhivat* = according to rule)"; *vaiśampāyanena vai* — "by Vaiśampāyana indeed"; *śrutvāhaṃ tāḥ* — "I, having heard them"; *vicitrārthāḥ* — "of wondrous meaning"; *mahābhārata-saṃśritāḥ* — "resting in / belonging to the Mahābhārata."
+**Word-by-word:** कथिताः च अपि विधिवत् याः (nom. pl. f. of pp. + rel. pron.) · वैशंपायनेन वै (instr. sg. m. — by Vaiśampāyana indeed) · श्रुत्वा अहम् ताः (gerund + nom. sg. + acc. pl. f. — having heard them) · विचित्रार्थाः (nom. pl. f. — of varied meaning) · महाभारतसंश्रिताः (nom. pl. f. — belonging to the Mahābhārata)
 
 **Imagery, sound & craft:** The transmission chain completes itself: Vyāsa composed (17), Vaiśampāyana recited *vidhivat*, "by rule," and Sauti heard. And here the text names itself for the first time: *mahābhārata-saṃśritāḥ*, "resting in the Mahābhārata" — the epic utters its own name as a place where tales rest. *Vicitrārthāḥ*, "wondrous-meaninged," promises depth: these are not mere events but meanings.
 
@@ -344,7 +344,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The suspended sentence resumes its journey: having wandered many tīrthas and holy places, he came to the holy Samantapañcaka, frequented by the twice-born.
 
-**Word-by-word:** *bahūni samparikramya* — "having wandered round many"; *tīrthāny āyatanāni ca* — "bathing-places (*tīrtha* = ford, sacred crossing-place) and sanctuaries"; *samantapañcakaṃ nāma* — "the region named Samantapañcaka ('the five-possessing,' the Kurukṣetra region)"; *puṇyaṃ dvija-niṣevitam* — "holy, frequented by the twice-born."
+**Word-by-word:** बहूनि (acc. pl. n. — many) · संपरिक्रम्य (gerund of सम् + परि + √क्रम् — having wandered through) · तीर्थानि (acc. pl. n. — sacred fords) · आयतनानि (acc. pl. n. — sanctuaries) · च (indecl. — and) · समन्तपञ्चकम् नाम (acc. sg. n. — named Samantapañcaka) · पुण्यम् (acc. sg. n. — holy) · द्विजनिषेवितम् (acc. sg. n. — served by the twice-born)
 
 **Imagery, sound & craft:** The answer becomes a pilgrimage map: *tīrthāni*, the fords where worlds touch, *āyatanāni*, the shrines and seats — the teller's wanderings are themselves a ritual preparation. Then the map narrows to one name: Samantapañcaka, the five-lake region of Kurukṣetra, *puṇyam*, "holy," and lived-in by the twice-born. Geography is destiny: the tale will be told from the very ground where its deeds were done.
 
@@ -362,7 +362,7 @@ The great epic opens not with a battle but with a bow — a chain of maṅgala (
 
 **What happens:** The answer lands: I went to that very land where long ago the battle happened — of the Kurus and the Pāṇḍavas and all the rulers of the earth.
 
-**Word-by-word:** *gatavān asmi taṃ deśam* — "I went to that region"; *yuddhaṃ yatrābhavat purā* — "where in former days was the battle"; *kurūṇāṃ pāṇḍavānāṃ ca* — "of the Kurus and the Pāṇḍavas"; *sarveṣāṃ ca mahīkṣitām* — "and of all the rulers of the earth (*mahīkṣit* = earth-rulers, kings)."
+**Word-by-word:** गतवान् अस्मि (perfect periphrastic 1 sg. of √गम् — I have gone) · तम् देशम् (acc. sg. m. — to that land) · युद्धम् यत्र अभवत् पुरा (nom. sg. n. — where the battle was of old) · कुरूणाम् पाण्डवानाम् च (gen. pl. m. — of the Kurus and the Pāṇḍavas) · सर्वेषाम् च महीक्षिताम् (gen. pl. m. — and of all the kings)
 
 **Imagery, sound & craft:** The frame's first movement closes with the teller standing on the battlefield. The verse's list — Kurus, Pāṇḍavas, *all* rulers of the earth — is the epic's own cast list in miniature: a family war that draws in the whole world. *Purā*, "of old," sets the temporal distance: the war is memory now, and the teller has come to stand inside it.
 

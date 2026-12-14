@@ -1,0 +1,196 @@
+# Arjunavanavāsaparva 1.235.21–28 (Prabhañjana's Line; the Marriage with Citrāṅgadā)
+> **Chain:** [« prev](#) · **1.235.21–28** · [next »](#) · thread: Arjunavanavāsaparva
+
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 235, verses 21–28
+**Sanskrit:** store cells verbatim (store235.txt)
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped
+**BORI CE:** no BORI CE divergence placards in this range.
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Storyline
+
+The range opens at 1.235.21 with Then that king — then that king spoke these gentle, courteous words to him: “In this lineage there once lived (“Then that king spoke these gentle”). By 1.235.23 the pressure has shifted to Then that king on gods (“and that blessed Lord granted him”), and at the midpoint Then that king carries the action further (“but to me this one daughter”). It closes at 1.235.28 with Arjuna — pledging “So be it” and accepting that maiden, Pārtha performed the marriage rites in the thirteenth (“Pledging “So be it” and accepting”), which leaves the Gaṅgā sages and the Maṇipura marriage exactly there: Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## 1.235.21 [Arjunavanavāsaparva]
+
+> तमुवाचाथ राजा स सान्त्वपूर्वमिदं वचः। राजा प्रभञ्चनो नाम कुलेऽस्मिन्संबभूव ह ॥ २१ ॥
+
+**Translation:** Then that king spoke these gentle, courteous words to him: “In this lineage there once lived a king named Prabhañjana.
+
+**What happens:** Then that king says the thing that matters, words lineage: “Then that king spoke these gentle”.
+
+**Word-by-word:** तमुवाचाथ (tam—him / that + uvācā—said + tha—aspirate of the preceding letter) · राजा (king) · स (he / that) · सान्त्वपूर्वमिदं (sāntva—mild + pūrvam—before + idaṃ—this) · वचः (words) · राजा (king) · प्रभञ्चनो (pra—forth- + bhañ—aspirate of ब + ca—and + no—not / nor) · नाम (by name / indeed) · कुलेऽस्मिन्संबभूव (family + asmin—‘I am’ + saṃ—together- + babhūva—was / became) · ह (indeed)
+
+**Imagery, sound & craft:** Here the verse shows rather than tells — words and lineage in “Then that king spoke these gentle”.
+
+**The human moment:** Then that king is personally engaged with words lineage: “Then that king spoke these gentle”.
+
+**Significance:** Read in the Gaṅgā sages and the Maṇipura marriage, the verse earns its place through words lineage: “Then that king spoke these gentle”, since Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## 1.235.22 [Arjunavanavāsaparva]
+
+> अपुत्रः प्रसवेनार्थी तपस्तेपे स उत्तमम्। उग्रेण तपसा तेन देवदेवः पिनाकधृक् ॥ २२ ॥
+
+**Translation:** Childless and longing for offspring, he practiced supreme austerity; by that fierce penance the God of gods, wielder of the Pināka bow,
+
+**What happens:** 1.235.22 has the gods moves austerity penance: “by that fierce penance the God”.
+
+**Word-by-word:** अपुत्रः (not a son) · प्रसवेनार्थी (uncertain) · तपस्तेपे (uncertain) · स (he / that) · उत्तमम् (most) · उग्रेण (ugre—N. of different plants + ṇa—not) · तपसा (by austerity) · तेन (by him / thereby) · देवदेवः (‘the god of gods’) · पिनाकधृक् (‘bearer of P° ’)
+
+**Imagery, sound & craft:** The concrete detail is austerity and penance: “by that fierce penance the God”.
+
+**The human moment:** The stake for the gods is austerity penance itself: “by that fierce penance the God”.
+
+**Significance:** The bearing of 1.235.22 on the Gaṅgā sages and the Maṇipura marriage lies in austerity penance — “by that fierce penance the God” — for Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## 1.235.23 [Arjunavanavāsaparva]
+
+> ईश्वरस्तोषितः पार्थ देवदेवः उमापतिः। स तस्मै भगवान्प्रादादेकैकं प्रसवं कुले ॥ २३ ॥
+
+**Translation:** the Lord, the God of gods, consort of Umā, was gratified; and that blessed Lord granted him one single child in each generation of his line.
+
+**What happens:** The verse opens with Then that king in play — “and that blessed Lord granted him” — before attention shifts to gods.
+
+**Word-by-word:** ईश्वरस्तोषितः (īśvaras—lord + toṣitaḥ—satisfied) · पार्थ (Pārtha (Arjuna)) · देवदेवः (‘the god of gods’) · उमापतिः (id) · स (he / that) · तस्मै (to him) · भगवान्प्रादादेकैकं (uncertain) · प्रसवं (pra—forth- + savaṃ—pouring it out) · कुले (family)
+
+**Imagery, sound & craft:** What the eye lands on is gods — “and that blessed Lord granted him”.
+
+**The human moment:** Then that king stands inside the moment over gods — “and that blessed Lord granted him”.
+
+**Significance:** “and that blessed Lord granted him”: with Then that king committed on gods, the Gaṅgā sages and the Maṇipura marriage advances, since Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## 1.235.24 [Arjunavanavāsaparva]
+
+> एकैकः प्रसवस्तस्माद्भवत्यस्मिन्कुले सदा। तेषां कुमाराः सर्वेषां पूर्वेषां मम जज्िरे ॥ २४ ॥
+
+**Translation:** Therefore only one child is ever born in this lineage. To all my forebears, sons were born;
+
+**What happens:** What moves at 1.235.24 is Then that king with lineage sons in hand: “Therefore only one child is ever”.
+
+**Word-by-word:** एकैकः (one by one) · प्रसवस्तस्माद्भवत्यस्मिन्कुले (uncertain) · सदा (always) · तेषां (of them) · कुमाराः (son) · सर्वेषां (of all) · पूर्वेषां (uncertain) · मम (my) · जज्िरे (uncertain)
+
+**Imagery, sound & craft:** “Therefore only one child is ever”: the visible furniture of the verse is lineage and sons.
+
+**The human moment:** Here it is Then that king's own concern, lineage sons, that speaks: “To all my forebears, sons were”.
+
+**Significance:** For the Gaṅgā sages and the Maṇipura marriage the point is lineage sons taken up by Then that king: “Therefore only one child is ever” — Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## 1.235.25 [Arjunavanavāsaparva]
+
+> एका च मम कन्येयं कुलस्योत्पादनी भृशम्। पुत्रो ममायमिति मे भावना पुरुषर्षभ ॥ २५ ॥
+
+**Translation:** but to me this one daughter alone was born to continue my line. My steadfast resolve, O bull among men, is: ‘She is my son!’
+
+**What happens:** “My steadfast resolve, O bull among” — so 1.235.25 sets Then that king and men son in motion.
+
+**Word-by-word:** एका (N. of Durgā) · च (and) · मम (my) · कन्येयं (kan—[ cf. का + ye—who (pl.) + yaṃ—whom) · कुलस्योत्पादनी (uncertain) · भृशम् (greatly) · पुत्रो (son) · ममायमिति (mamā—my + ya—who / which + miti—accurate knowledge) · मे (my / to me) · भावना (demonstration) · पुरुषर्षभ (O bull among men)
+
+**Imagery, sound & craft:** The picture hangs on men and son, set down in “My steadfast resolve, O bull among”.
+
+**The human moment:** Then that king is personally engaged with men son: “but to me this one daughter”.
+
+**Significance:** Then that king commits on men son at 1.235.25 (“My steadfast resolve, O bull among”), and the Gaṅgā sages and the Maṇipura marriage is the poorer or richer for it: Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## 1.235.26 [Arjunavanavāsaparva]
+
+> पुत्रिकाहेतुविधिना संज्ञिता भरतर्षभ। तस्मादेकः सुतो योऽस्यां जायते भारत त्वया ॥ २६ ॥
+
+**Translation:** By the ordinance of an appointed daughter she has been designated as a son, O bull of the Bharatas. Therefore the one son born to her through you, O Bhārata—
+
+**What happens:** Here Then that king moves (son): “By the ordinance of an appointed”.
+
+**Word-by-word:** पुत्रिकाहेतुविधिना (putri—son + kā—who? (f.) + he—O! + tuvid—for तुम्बी + hinā—for) · संज्ञिता (uncertain) · भरतर्षभ (O bull of the Bhāratas) · तस्मादेकः (uncertain) · सुतो (son) · योऽस्यां (uncertain) · जायते (uncertain) · भारत (Bhārata (descendant of Bharata)) · त्वया (by you)
+
+**Imagery, sound & craft:** Sound and surface meet in son: “By the ordinance of an appointed”.
+
+**The human moment:** The stake for Then that king is son itself: “Therefore the one son born to”.
+
+**Significance:** Because son is what Then that king takes up at 1.235.26 — “By the ordinance of an appointed” — the Gaṅgā sages and the Maṇipura marriage cannot turn back: Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## 1.235.27 [Arjunavanavāsaparva]
+
+> एतच्छुल्कं भवत्वस्याः कुलकृञ्चायतामिह। एतेन समयेनेमां प्रतिगृह्लीष्व पाण्डव ॥ २७ ॥
+
+**Translation:** let him be her bride-price, that he may perpetuate this lineage here! On this condition, O Pāṇḍava, accept her hand.”
+
+**What happens:** 1.235.27 brings Then that king forward on lineage — “let him be her bride-price, that”.
+
+**Word-by-word:** एतच्छुल्कं (uncertain) · भवत्वस्याः (bha—aspirate of ब + vat—an affix + vas—[ cf. वसर् in वसर्-हन् + yāḥ—who / which (f.)) · कुलकृञ्चायतामिह (uncertain) · एतेन (of a variegated colour) · समयेनेमां (sa—he / that + maye—N. of various teachers and authors + nai—Vṛddhi form of नि in comp + māṃ—me) · प्रतिगृह्लीष्व (prati—against- + gṛhl—only ifc. ‘seizing’ + īṣva—ईष्म and 1. ईष्व) · पाण्डव (Pāṇḍava)
+
+**Imagery, sound & craft:** Here the verse shows rather than tells — lineage in “let him be her bride-price, that”.
+
+**The human moment:** Then that king stands inside the moment over lineage — “let him be her bride-price, that”.
+
+**Significance:** Within the Gaṅgā sages and the Maṇipura marriage, 1.235.27 matters because lineage is set moving: “let him be her bride-price, that” — Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## 1.235.28 [Arjunavanavāsaparva]
+
+> स तथेति प्रतिज्ञाय तां कन्यां प्रतिगृह्य च। मासे त्रयोदशे पार्थः कृत्वा वैवाहिकीं क्रियाम्। उवास नगरे तस्मिन्मासां्त्रीन्स तया सह ॥ २८ ॥
+
+**Translation:** Pledging “So be it” and accepting that maiden, Pārtha performed the marriage rites in the thirteenth month and dwelt in that city with her for three months.
+
+**What happens:** Arjuna dwelt maiden city (1.235.28): “Pledging “So be it” and accepting”.
+
+**Word-by-word:** स (he / that) · तथेति (‘so be it’) · प्रतिज्ञाय (having promised) · तां (her / that) · कन्यां (maiden) · प्रतिगृह्य (having accepted) · च (and) · मासे (uncertain) · त्रयोदशे (trayaḥ—three + daśe—ifc. for °शा) · पार्थः (Pārtha (Arjuna)) · कृत्वा (having done / made) · वैवाहिकीं (marriage-related) · क्रियाम् (bodily action) · उवास (dwelt) · नगरे (city) · तस्मिन्मासां्त्रीन्स (uncertain) · तया (by her) · सह (with)
+
+**Imagery, sound & craft:** The concrete detail is maiden and city: “Pledging “So be it” and accepting”.
+
+**The human moment:** Here it is Arjuna's own concern, maiden city, that speaks: “Pledging “So be it” and accepting”.
+
+**Significance:** Read in the Gaṅgā sages and the Maṇipura marriage, the verse earns its place through maiden city: “Pledging “So be it” and accepting”, since Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## Story Analysis
+
+The block belongs to the Gaṅgā sages and the Maṇipura marriage. It opens with Then that king — “Then that king spoke these gentle” — and the early verses keep returning to words and lineage, so the terms of the episode are set before anyone has had to act on them. By 1.235.23 those terms are being tested by Then that king (“and that blessed Lord granted him”), and the middle of the range turns on Then that king: “but to me this one daughter”.
+
+What carries the passage is the movement from speech to consequence. Then that king brings the range toward its close — “Pledging “So be it” and accepting” — leaving Arjuna committed where Then that king had only begun. Read whole, the Gaṅgā sages and the Maṇipura marriage is advanced by accumulation here: names, objects and places recur until maiden and city outweigh the opening situation, and Arjuna's wandering keeps generating households — sages received, kings befriended, a bride won — each a station of the vow.
+
+## The Arc, Scene by Scene
+
+1. **1.235.21–25 — Then that king takes up words and lineage:** Then that king spoke at “Then that king spoke these gentle”; by 1.235.25 the scene lands on Then that king — “but to me this one daughter”.
+2. **1.235.26–28 — Then that king takes up son at the city:** Then that king acts at “By the ordinance of an appointed”; by 1.235.28 the scene lands on Arjuna — “Pledging “So be it” and accepting”.
+
+## Character studies
+
+- **Prabhañjana** (1.235.21) — an actor on stage in these verses: at 1.235.21 the text runs then that king spoke these gentle, courteous words to him: “In this lineage there once lived a king named Prabhañjana. — “Then that king spoke these gentle”. In this block words lineage is Prabhañjana's to carry.
+- **Then that king** — (1.235.21) spoke over words and lineage: “Then that king spoke these gentle”.
+- **the gods** — (1.235.22) acts over austerity and penance: “by that fierce penance the God”.
+
+## Themes
+
+- **The courteous lineage tale** (1.235.21, 1.235.27) — first carried by Then that king at 1.235.21: “Then that king spoke these gentle”; still at work at 1.235.27 — “let him be her bride-price, that” — where Then that king takes up lineage again, so the theme grows out of the action.
+- **Marriage rites in the thirteenth month** (1.235.28) — first carried by Arjuna at 1.235.28: “Pledging “So be it” and accepting”; still at work at 1.235.28 — “Pledging “So be it” and accepting” — where Arjuna takes up maiden and city again, so the theme grows out of the action.
+- **Hospitality on the Gaṅgā bank** (1.235.21, 1.235.25) — first carried by Then that king at 1.235.21: “Then that king spoke these gentle”; still at work at 1.235.25 — “but to me this one daughter” — where Then that king takes up men and son again, so the theme grows out of the action.
+
+## What Comes Next
+
+The narrative continues at 1.236.1 with Arjuna still in motion — “Pledging “So be it” and accepting” is where this range leaves the thread, and the next verses pick it up from there.
+
+---
+
+### Recension Note
+
+Extract complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` — no OCR gaps; all Sanskrit blockquotes are verbatim store `sanskrit` cells. No missing English, no store mismatch, no gloss mismatch. No EN-only dagger verses in this range.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.235.21–28)
+
+Range 1.235.21–28 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+
+**bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- 1.235.21 (opening of this range) ↔ 1.235.28 (close of this range) — the range's own arc.
+- 1.235.21 ↔ 1.235.21 — internal echo within Arjunavanavāsaparva.

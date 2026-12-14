@@ -19,7 +19,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** The snake begins his tale: he once had a Brahmin friend called Khagama, whose speech was sharp and whose austerity was powerful.
 
-**Word-by-word:** *sakhā babhūva me pūrvam* — "formerly there was a friend of mine" — the story is framed as friendship, not enmity; *khagamo nāma vai dvijaḥ* — "a twice-born named Khagama" — *khaga* means bird, a name that will echo the grass-serpent jest; *bhṛśaṃ saṃśita-vāk* — "sharpened of speech" — *saṃśita* means both "sharpened" and "vowed"; *tapo-bala-samanvitaḥ* — "possessed of the power of austerity" — the source of the curse's efficacy; *tāta* — "dear one," addressing Ruru.
+**Word-by-word:** सखा (nom. sg. m. — friend) · बभूव (perfect 3 sg. of √भू — was) · मे (gen. sg. of अस्मद् — my) · पूर्वम् (indecl. — formerly) · खगमः (nom. sg. m. — Khagama: ख + गम) · नाम (indecl. — by name) · वै (indecl. — indeed) · द्विजः (nom. sg. m. — twice-born) · भृशम् (indecl. — exceedingly) · संशितवाक् (printed संशितवाक्तात; nom. sg. m. — of sharpened speech: सम् + शित + वाच्) · तात (voc. — O dear one) · तपोबलसमन्वितः (nom. sg. m. — endowed with the power of austerity: तपस् + बल + समन्वित)
 
 **Imagery, sound & craft:** The two epithets — *saṃśita-vāk* and *tapo-bala* — are the instruments of the whole tale: a sharpened word backed by ascetic power. The verse introduces the weapon before the story that uses it.
 
@@ -37,7 +37,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** As a boy he made a snake out of grass to scare his friend, who was performing his fire-ritual; the friend fainted from fright.
 
-**Word-by-word:** *krīḍatā bālye* — "while I played in childhood" — the age is exculpatory; *tārṇaṃ bhujaṅgamam* — "a serpent of grass" — *tṛṇa* (grass); *agni-hotre prasaktas tu* — "but he was intent on the fire-offering" — the *tu* sets the sanctity of the moment against the boy's prank; *bhīṣitaḥ* — "frightened"; *pramumoha vai* — "he fainted indeed."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · मया (instr. sg. of अस्मद् — by me) · क्रीडता (instr. sg. m. of pres. part. √क्रीड् — playing) · बाल्ये (loc. sg. n. — in childhood) · कृत्वा (gerund of √कृ — having made) · तार्णम् (acc. sg. m. — of grass: तृण + अण्) · भुजंगमम् (acc. sg. m. — serpent) · अग्निहोत्रे (loc. sg. n. — at the fire-offering: अग्नि + होत्र) · प्रसक्तः (nom. sg. m. pp. प्र + √सञ्ज् — intent) · तु (indecl. — but) · भीषितः (nom. sg. m. pp. causative √भी — frightened) · प्रमुमोह (perfect 3 sg. of प्र + √मुह् — swooned) · वै (indecl. — indeed)
 
 **Imagery, sound & craft:** The grass serpent is a miniature of the real serpent the boy will become — a child's toy that the curse turns into a body. The *agnihotra* fire is the other pivot: a ritual interrupted, which in the epic's economy is no small offense.
 
@@ -55,7 +55,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** When the friend came to, he was furious and spoke a curse, though he was a truthful man of vows.
 
-**Word-by-word:** *labdhvā punaḥ saṃjñām* — "having regained consciousness" — the swoon is over, the judgment begins; *tapodhanaḥ* — "rich in austerity" — the source of the curse's force; *nirdahann iva kopena* — "as if burning me with wrath" — *iva* again: the heat is metaphorical but felt; *satya-vāk* — "true of speech" — the guarantee that the curse will hold; *saṃśita-vrataḥ* — "of sharpened vows."
+**Word-by-word:** लब्ध्वा (gerund of √लभ् — having regained) · सः (nom. sg. m. of तद् — he) · च (indecl. — and) · पुनः (indecl. — again) · संज्ञाम् (acc. sg. f. — consciousness) · माम् (acc. sg. of अस्मद् — me) · उवाच (perfect 3 sg. of √वच् — said) · तपोधनः (nom. sg. m. — rich in austerity: तपस् + धन) · निर्दहन् (nom. sg. m. of pres. part. निर् + √दह् — burning up) · इव (indecl. — as if) · कोपेन (instr. sg. m. — with wrath) · सत्यवाक् (nom. sg. m. — of true speech: सत्य + वाच्) · संशितव्रतः (nom. sg. m. — of sharpened vows: सम् + शित + व्रत)
 
 **Imagery, sound & craft:** The verse stacks four qualifiers around one act of speaking — austerity, wrath, truth, vows — making the upcoming curse feel like the convergence of a whole character. The *nirdahann iva* ("burning as it were") will be literalized in the serpent's venom.
 
@@ -73,7 +73,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** Khagama curses him: as strong as the grass-snake he made was, so strong a serpent he will become.
 
-**Word-by-word:** *yathā-vīryas tvayā sarpaḥ kṛto 'yam* — "whatever the strength of this serpent made by you"; *mad-bibhīṣayā* — "to frighten me"; *tathā-vīryo bhujaṅgas tvam* — "of that same strength, a serpent, you"; *mama śāpād bhaviṣyasi* — "you shall become through my curse."
+**Word-by-word:** यथावीर्यः (nom. sg. m. — of whatever strength: यथा + वीर्य) · त्वया (instr. sg. of युष्मद् — by you) · सर्पः (nom. sg. m. — serpent) · कृतः (nom. sg. m. pp. √कृ — made) · अयम् (nom. sg. m. of इदम् — this) · मद्विभीषया (printed मद्धिभीषया; instr. sg. f. — with the wish to frighten me: मत् + विभीषा) · तथावीर्यः (nom. sg. m. — of that same strength: तथा + वीर्य) · भुजंगः (nom. sg. m. — serpent) · त्वम् (nom. sg. of युष्मद् — you) · मम (gen. sg. of अस्मद् — my) · शापात् (abl. sg. m. — by the curse) · भविष्यसि (fut. 2 sg. of √भू — you shall become)
 
 **Imagery, sound & craft:** The verse is built on the *yathā ... tathā* correspondence — a magical symmetry that makes the punishment an exact echo of the prank. The grass-snake's "strength" was only in the fear it caused; the curse measures the penalty by that fear, not by any real harm.
 
@@ -91,7 +91,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** Sahasrapāt, terrified because he knew how powerful his friend's austerity was, began to plead.
 
-**Word-by-word:** *tasya tapaso vīryaṃ jānann āsam* — "I knew the strength of his austerity" — knowledge of the mechanism, not denial of it; *tapodhana* — "O rich in austerity" — he addresses the friend by that same qualifying epithet; *bhṛśam udvigna-hṛdayaḥ* — "with a greatly agitated heart"; *tam avocam ahaṃ tadā* — "then I spoke to him."
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · अहम् (nom. sg. of अस्मद् — I) · तपसः (gen. sg. n. — of the austerity) · वीर्यम् (acc. sg. n. — power) · जानन् (nom. sg. m. of pres. part. √ज्ञा — knowing) · आसम् (imperfect 1 sg. of √अस् — I was) · तपोधन (voc. sg. m. — O rich in austerity) · भृशम् (indecl. — greatly) · उद्विग्नहृदयः (printed उद्धिग्रहदयः; nom. sg. m. — with agitated heart: उद्विग्न + हृदय) · तम् (acc. sg. m. of तद् — to him) · अवोचम् (aorist 1 sg. of √वच् — I said) · अहम् (nom. sg. of अस्मद् — I) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The verse is a hinge of terror: it knows the curse will work and cannot stop it. The *jānann āsam* ("I knew") is the difference between a victim who is surprised and one who watches the mechanism descend.
 
@@ -109,7 +109,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He bows with joined palms and says he only did it as a joke between friends.
 
-**Word-by-word:** *praṇataḥ saṃbhramād caiva* — "bowed down, and from agitation" — the body's posture; *prāñjaliḥ purataḥ sthitaḥ* — "standing before him with joined palms" — the formal gesture of supplication; *sakheti hasatā* — "as a friend, with laughter" — *iti* quotes his own former attitude; *narmārthaṃ vai kṛtaṃ mayā* — "done by me for the sake of a joke" — *narma* is jest, mirth.
+**Word-by-word:** प्रणतः (nom. sg. m. pp. प्र + √नम् — bowed) · संभ्रमात् (abl. sg. m. — from agitation) · च (indecl. — and) · एव (printed संभ्रमादचैव; indecl. — indeed) · प्राञ्जलिः (nom. sg. m. — with joined palms) · पुरतः (indecl. — before him) · स्थितः (nom. sg. m. pp. √स्था — standing) · सखा इति (indecl. — "a friend", thus) · हसता (instr. sg. m. of pres. part. √हस् — laughing) · इदम् (nom. sg. n. of इदम् — this) · ते (gen. sg. of त्वम् — by you) · नर्मार्थम् (nom. sg. n. — for jest: नर्म + अर्थ) · वै (indecl. — indeed) · कृतम् (nom. sg. n. pp. √कृ — done) · मया (instr. sg. of अस्मद् — by me)
 
 **Imagery, sound & craft:** The verse gives us the physical scene before the words: bowed, trembling, palms joined. The quote *sakheti hasatā* reaches back to the friendship of 1.11.1, making the plea an appeal to the relationship the curse has broken.
 
@@ -127,7 +127,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He asks the Brahmin to forgive him and take back the curse; seeing how upset he is, the friend begins to answer.
 
-**Word-by-word:** *kṣantum arhasi me* — "you are fit to forgive me" — *kṣamā* (forbearance), one of the three virtues in 1.11.15; *brahman* — the address by class; *śāpo 'yaṃ vinivartyatām* — "let this curse be turned back" — the imperative of withdrawal; *dṛṣṭvā bhṛśam udvigna-cetasam* — "having seen me with mind greatly agitated" — the spectator's emotion that will move the curser; *bravīt* — "he spoke."
+**Word-by-word:** क्षन्तुम् (infinitive of √क्षम् — to forgive) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · मे (gen. sg. of अस्मद् — me) · ब्रह्मन् (printed ब्रह्मऽ्; voc. sg. m. — O Brāhmaṇa) · शापः (nom. sg. m. — curse) · अयम् (nom. sg. m. of इदम् — this) · विनिवर्त्यताम् (imper. 3 sg. causative pass. वि + नि + √वृत् — let it be turned back) · सः (nom. sg. m. of तद् — he) · अथ (indecl. — then) · माम् (acc. sg. of अस्मद् — me) · अब्रवत् (imperfect 3 sg. of √ब्रू — said) · दृष्ट्वा (printed दृष्ठा; gerund of √दृश् — having seen) · भृशम् (indecl. — greatly) · उद्विग्नचेतसम् (nom. sg. m. — of agitated mind: उद्विग्न + चेतस्)
 
 **Imagery, sound & craft:** The verse suspends the answer at the end — "he spoke—" — exactly as 1.10.8 suspended the tale. The.withheld word creates the space in which the sermon of 8–10 will land.
 
@@ -145,7 +145,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** The friend, sighing with emotion, tells him that a true ascetic's word can never be untrue.
 
-**Word-by-word:** *muhur uṣṇaṃ viniḥśvasya* — "sighing a hot sigh repeatedly" — *uṣṇa* (hot) marks the emotion physically; *susaṃbhrāntas tapodhanaḥ* — "the ascetic greatly agitated" — the curser suffers too; *na anṛtaṃ vai mayā proktam* — "not false, indeed, is what I spoke"; *bhavit edaṃ kathañcana* — "this shall in no way happen" — i.e. the word cannot be made false.
+**Word-by-word:** मुहुः (indecl. — repeatedly) · उष्णम् (indecl. — hot) · विनिःश्वस्य (gerund of वि + निः + √श्वस् — having sighed) · सुसंभ्रान्तः (nom. sg. m. pp. सु + सम् + √भ्रम् — greatly bewildered) · तपोधनः (nom. sg. m. — the ascetic) · न (indecl. — not) · अनृतम् (nom. sg. n. — untruth) · वै (indecl. — indeed) · मया (instr. sg. of अस्मद् — by me) · प्रोक्तम् (nom. sg. n. pp. प्र + √वच् — spoken) · भविता (fut. 3 sg. of √भू — will be) · इदम् (nom. sg. n. of इदम् — this) · कथंचन (indecl. — in any way)
 
 **Imagery, sound & craft:** The hot sigh is the only physical detail in the verse, and it does the emotional work: the ascetic is not cold. The double negative *na anṛtaṃ ... kathañcana* builds a wall — the truth of the word is unassailable.
 
@@ -163,7 +163,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He says that although the curse stands, there is a new word to hear — one to keep in the heart.
 
-**Word-by-word:** *yat tu vakṣyāmi te vākyam* — "but the word I shall speak to you" — the *tu* is the pivot: the curse cannot be withdrawn, *but* something can be added; *śṛṇu* — "hear"; *tapodhana* — again the address by austerity; *hṛdi te vākyam idam astu sadā* — "let this word be ever in your heart" — internalization, not just hearing; *anagha* — "O sinless one."
+**Word-by-word:** यत् (nom. sg. n. of यद् — which) · तु (indecl. — but) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall say) · ते (gen. sg. of त्वम् — to you) · वाक्यम् (acc. sg. n. — word) · शृणु (imper. 2 sg. of √श्रु — hear) · तत् (acc. sg. n. of तद् — that) · मे (gen. sg. of अस्मद् — my) · तपोधन (voc. sg. m. — O rich in austerity) · श्रुत्वा (gerund of √श्रु — having heard) · च (indecl. — and) · हृदि (printed हदि; loc. sg. n. — in the heart) · ते (gen. sg. of त्वम् — your) · वाक्यम् (nom. sg. n. — word) · इदम् (nom. sg. n. of इदम् — this) · अस्तु (imper. 3 sg. of √अस् — let be) · सदा (indecl. — always) · अनघ (voc. sg. m. — O sinless)
 
 **Imagery, sound & craft:** The word *vākyaṃ* is repeated three times in two lines — spoken word, heard word, retained word. The repetition makes language the vehicle of both bondage and release: the first word cursed, this one saves.
 
@@ -181,7 +181,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** Khagama prophesies that Pramati's son Ruru will free him; hearing this, he accepts his serpent-form.
 
-**Word-by-word:** *utpatsyati rurur nāma pramater ātmajaḥ śuciḥ* — "shall be born Ruru by name, the pure son of Pramati" — the prophecy names the child before he exists, exactly as 1.8.2 named Śunaka before his birth; *taṃ dṛṣṭvā* — "having seen him" — sight as the instrument of release; *śāpa-mokṣas te bhavitā nacirād iva* — "release from the curse shall be yours before long"; *evam uktaḥ tu tena aham uragatvam avāptavān* — "thus addressed by him, I attained serpenthood" — the third hemistich (KM-only †) closes the transition into the present tale.
+**Word-by-word:** उत्पत्स्यति (fut. 3 sg. of उद् + √पत् — shall be born) · रुरुः (nom. sg. m. — Ruru) · नाम (indecl. — by name) · प्रमतेः (gen. sg. m. of प्रमति — of Pramati) · आत्मजः (nom. sg. m. — son: आत्म + ज) · शुचिः (nom. sg. m. — pure) · तम् (acc. sg. m. of तद् — him) · दृष्ट्वा (printed दृष्ट्या; gerund of √दृश् — having seen) · शापमोक्षः (nom. sg. m. — release from the curse: शाप + मोक्ष) · ते (gen. sg. of त्वम् — your) · भविता (fut. 3 sg. of √भू — will be) · नचिरात् (indecl. — soon: न + चिर) · इव (indecl. — as it were) · एवम् (indecl. — thus) · उक्तः (nom. sg. m. pp. √वच् — addressed) · तु (indecl. — but) · तेन (instr. sg. m. of तद् — by him) · अहम् (nom. sg. of अस्मद् — I) · उरगत्वम् (acc. sg. n. — serpent-hood: उरग + त्व) · अवाप्तवान् (nom. sg. m. ppl. of अव + √आप् — obtained)
 
 **Imagery, sound & craft:** The prophecy is a bridge thrown across the whole gap between the two stories: a child not yet born in 1.8.2 becomes the liberator here. The *dṛṣṭvā* — "on seeing him" — makes Ruru's gaze the instrument, which is exactly what 1.10.5 dramatized: recognition changed everything.
 
@@ -199,7 +199,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** The snake recognizes Ruru as the prophesied son of Pramati and says he will resume his real form and give him a teaching.
 
-**Word-by-word:** *sa tvaṃ rurur iti khyātaḥ* — "you are that Ruru, so renowned" — the *sa* points back to the prophecy; *pramater ātmajo 'pi ca* — "and the son of Pramati besides"; *svarūpaṃ pratipadyāham* — "I, regaining my own form" — the reverse of the curse's *bhujagatvam upāgataḥ* (1.10.7); *vakṣyāmi te hitam* — "I shall speak what is beneficial to you" — the same *hitaṃ vacaḥ* formula as the messenger in 1.9.10.
+**Word-by-word:** सः (nom. sg. m. of तद् — that) · त्वम् (nom. sg. of युष्मद् — you) · रुरुः इति (indecl. — "Ruru", thus) · ख्यातः (nom. sg. m. pp. √ख्या — renowned) · प्रमतेः (gen. sg. m. of प्रमति — of Pramati) · आत्मजः (nom. sg. m. — son) · अपि च (indecl. — and besides) · स्वरूपम् (acc. sg. n. — own form: स्व + रूप) · प्रतिपद्य (gerund of प्रति + √पद् — having regained) · अहम् (nom. sg. of अस्मद् — I) · अद्य (indecl. — today) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall tell) · ते (gen. sg. of त्वम् — your) · हितम् (acc. sg. n. — good)
 
 **Imagery, sound & craft:** The recognition is a simple demonstrative — *sa tvaṃ*, "you are that one" — and the whole tale snaps into place. The structure mirrors the messenger's arrival in 1.9.11: a being appears and says "I have a word for your welfare."
 
@@ -217,7 +217,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** The sage sheds the serpent-body and appears again in his own shining form.
 
-**Word-by-word:** *ḍauṇḍubhaṃ rūpam parityajya* — "having abandoned the ḍuṇḍubha form" — the body is a garment put off; *viprāyaṣabhaḥ* — "bull among Brāhmaṇas" — his recovered status; *svarūpaṃ bhāsvaram* — "his own radiant form" — *bhāsvara*: shining, which recalls Pramadvarā's *amara-garbhābhā* (1.8.9) and Ruru's *bhāriṇī*; *bhūyaḥ pratipede* — "he again attained"; *mahāyaśāḥ* — "of great renown."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · डौण्डुभम् (acc. sg. m. — of the ḍuṇḍubha kind) · परित्यज्य (gerund of परि + √त्यज् — having abandoned) · रूपम् (acc. sg. n. — form) · विप्रर्षभः (printed विप्र्षभः; nom. sg. m. — bull among Brāhmaṇas: विप्र + ऋषभ) · तदा (indecl. — then) · स्वरूपम् (acc. sg. n. — own form) · भास्वरम् (acc. sg. n. — radiant) · भूयः (indecl. — again) · प्रतिपेदे (perfect 3 sg. middle of प्रति + √पद् — recovered) · महायशाः (nom. sg. m. of महायशस् — of great fame)
 
 **Imagery, sound & craft:** The transformation is told in one line, with no struggle — a simple *parityajya* / *pratipede* pair, like changing clothes. The radiance (*bhāsvara*) signals that the curse was a covering, not a change of being.
 
@@ -235,7 +235,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** The restored sage teaches Ruru the Mahābhārata's foundational maxim: non-injury is the highest dharma.
 
-**Word-by-word:** *rurum apratimaujasam* — "Ruru of unmatched vigor" — the addressee, still the fierce young man of 1.9.26; *ahiṃsā paramo dharmaḥ* — the four-word maxim; *sarva-prāṇa-bhṛtām vara* — "O best of all creatures that hold life" — a vocative that lifts the hearer by addressing his highest nature.
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · च (indecl. — and) · उवाच (perfect 3 sg. of √वच् — said) · वचनम् (acc. sg. n. — word) · रुरुम् (acc. sg. m. — to Ruru) · अप्रतिमौजसम् (acc. sg. m. — of unmatched vigor: अ + प्रतिम + ओजस्) · अहिंसा (nom. sg. f. — non-violence: अ + हिंसा) · परमः (nom. sg. m. — supreme) · धर्मः (nom. sg. m. — dharma) · सर्वप्राणभृताम् (gen. pl. m. — of all living beings: सर्व + प्राण + भृत्) · वर (voc. sg. m. — O best)
 
 **Imagery, sound & craft:** The maxim is placed at the exact center of the chapter (13 of 19) and delivered in four words — the compression itself is authority. The vocative *vara* ("best") flatters Ruru into the shape of the doctrine: he is addressed as what he should become.
 
@@ -253,7 +253,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He explains that therefore a Brahmin must not hurt any living being, because the Veda says a Brahmin is by nature gentle.
 
-**Word-by-word:** *tasmāt* — "therefore" — from the supreme dharma just stated; *prāṇa-bhṛtaḥ sarvān* — "all beings that hold life" — the scope is everything, without exception; *na hiṃsyād brāhmaṇaḥ kvacit* — "let a Brahmin never harm anywhere" — *kvacit* closes every loophole; *brāhmaṇaḥ saumya eva iha bhavati* — "a Brāhmaṇa is gentle indeed in this world" — *saumya* (gentle, lunar, mild); *parā śrutiḥ* — "the supreme revelation" — the Veda's own word.
+**Word-by-word:** तस्मात् (indecl. — therefore) · प्राणभृतः (acc. pl. m. — beings that hold life: प्राण + भृत्) · सर्वान् (acc. pl. m. — all) · न (indecl. — not) · हिंस्यात् (opt. 3 sg. of √हिंस् — should harm) · ब्राह्मणः (printed भाह्मणः; nom. sg. m. — Brāhmaṇa) · क्वचित् (indecl. — ever) · ब्राह्मणः (nom. sg. m. — the Brāhmaṇa) · सौम्यः (nom. sg. m. — gentle) · एव (indecl. — indeed) · इह (indecl. — here) · भवति (pres. 3 sg. of √भू — is) · इति (indecl. — thus) · परा (nom. sg. f. — highest) · श्रुतिः (nom. sg. f. — scripture)
 
 **Imagery, sound & craft:** The verse moves from prohibition to identity: not only "do not harm" but "you *are* gentle." The phrase *saumya eva* uses *eva* to make gentleness essential, not aspirational.
 
@@ -271,7 +271,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** A Veda-knower gives fearlessness to all creatures; non-injury, truth and patience are settled as the rule.
 
-**Word-by-word:** *veda-vedāṅga-vin nāma* — "known as one versed in the Vedas and their ancillaries" — the scholarly ideal; *sarva-bhūta-abhaya-pradaḥ* — "giver of fearlessness to all beings" — *abhaya*, the opposite of the fear Ruru inspired in 1.10.5; *ahiṃsā satya-vacanaṃ kṣamā ca* — the three virtues: non-injury, truth, forbearance; *iti viniścitam* — "thus firmly determined."
+**Word-by-word:** वेदवेदाङ्गवित् (nom. sg. m. — knower of the Vedas and Vedāṅgas: वेद + वेदाङ्ग + विद्) · नाम (indecl. — by name) · सर्वभूताभयप्रदः (nom. sg. m. — giver of fearlessness to all beings: सर्व + भूत + अभय + प्रद) · अहिंसा (nom. sg. f. — non-violence) · सत्यवचनम् (nom. sg. n. — truthful speech: सत्य + वचन) · क्षमा (nom. sg. f. — forbearance) · च (indecl. — and) · इति (indecl. — thus) · विनिश्चितम् (nom. sg. n. pp. वि + नि + √चि — determined)
 
 **Imagery, sound & craft:** The verse balances a positive (*abhaya-pradaḥ*, giving fearlessness) against a triad of negatives-to-be-practiced. The sequence *ahiṃsā / satya / kṣamā* is a mini-creed, and *viniścitam* stamps it as settled doctrine.
 
@@ -289,7 +289,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He says a Brahmin's duty is to preserve the Vedas, and a warrior's dharma does not apply to Ruru.
 
-**Word-by-word:** *brāhmaṇasya paro dharmaḥ* — "the supreme dharma of a Brāhmaṇa"; *vedānāṃ dhāraṇāpi ca* — "and the holding/upholding of the Vedas" — *dhāraṇā* means both remembering and sustaining; *kṣatriyasya hi yo dharmaḥ* — "whatever dharma is the Kṣatriya's"; *sa na iha iṣyeta vai tava* — "that is not approved for you here" — the *iṣ* of sanction, negated.
+**Word-by-word:** ब्राह्मणस्य (gen. sg. m. — of a Brāhmaṇa) · परः (nom. sg. m. — supreme) · धर्मः (printed धर्मों; nom. sg. m. — dharma) · वेदानाम् (gen. pl. m. — of the Vedas) · धारणा (nom. sg. f. — upholding) · अपि (indecl. — also) · च (indecl. — and) · क्षत्रियस्य (gen. sg. m. — of a Kṣatriya) · हि (indecl. — indeed) · यः (nom. sg. m. of यद् — whatever) · धर्मः (nom. sg. m. — dharma) · सः (nom. sg. m. of तद् — that) · न (indecl. — not) · इह (indecl. — here) · इष्येत (printed नेहेष्येत; opt. 3 sg. pass. of √इष् — ought to be sought) · वै (indecl. — indeed) · तव (gen. sg. of त्वम् — by you)
 
 **Imagery, sound & craft:** The verse draws a class-line — *brāhmaṇasya / kṣatriyasya* — in parallel positions. The point is not that the Kṣatriya's dharma is bad (17 will honor it) but that it is *not Ruru's*.
 
@@ -307,7 +307,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He says that carrying the rod, being fierce, and protecting people are the proper work of a warrior.
 
-**Word-by-word:** *daṇḍa-dhāraṇam* — "bearing the rod" — the exact phrase for Ruru's staff in 1.9.28; *ugratvam* — "fierceness" — the quality of his *tīvra-kopa* (1.9.26); *prajānāṃ paripālanam* — "protection of subjects" — the constructive side of the rod; *kṣatriyasya idaṃ karma* — "this is the Kṣatriya's action" — *karma* as the ordained sphere; *śṛṇu me ruro* — "hear me, O Ruru."
+**Word-by-word:** दण्डधारणम् (nom. sg. n. — bearing the rod: दण्ड + धारण) · उग्रत्वम् (nom. sg. n. — fierceness: उग्र + त्व) · प्रजानाम् (gen. pl. f. — of subjects) · परिपालनम् (nom. sg. n. — protection: परि + √पाल्) · तत् (nom. sg. n. of तद् — that) · इदम् (nom. sg. n. of इदम् — this) · क्षत्रियस्य (gen. sg. m. — of the Kṣatriya) · आसीत् (imperfect 3 sg. of √अस् — was) · कर्म (nom. sg. n. — duty) · वै (indecl. — indeed) · शृणु (imper. 2 sg. of √श्रु — hear) · मे (gen. sg. of अस्मद् — from me) · रुरो (voc. sg. m. — O Ruru)
 
 **Imagery, sound & craft:** The three Kṣatriya items are the exact three things Ruru has been practicing — rod, fierceness, and (in his own way) protection of a wife — which makes the list an uncomfortably accurate self-portrait. The verse hands him back his own image and says it belongs to another role.
 
@@ -325,7 +325,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He recalls that at Janamejaya's snake-sacrifice serpents were killed, but a Brahmin also saved frightened serpents.
 
-**Word-by-word:** *janamejayasya yajñe 'smin purā* — "of old, in this sacrifice of Janamejaya" — the *asmin* ("this") collapses past and present; *sarpāṇāṃ hiṃsanam* — "the killing of serpents" — the *hiṃsā* word again, now institutional; *paritrāṇaṃ ca bhītānāṃ sarpāṇāṃ brāhmaṇād api* — "and the rescue of terrified serpents even by a Brāhmaṇa" — *api* stresses the surprise: the rescuer is from the same class as the curser in 1.10.7.
+**Word-by-word:** जनमेजयस्य (gen. sg. m. — of Janamejaya) · यज्ञे (loc. sg. m. — in the sacrifice) · अस्मिन् (loc. sg. m. of इदम् — this) · सर्पाणाम् (gen. pl. m. — of serpents) · हिंसनम् (nom. sg. n. — killing: √हिंस्) · पुरा (indecl. — of old) · परित्राणम् (nom. sg. n. — protection: परि + √त्रै) · च (indecl. — and) · भीतानाम् (gen. pl. m. pp. √भी — of the frightened) · सर्पाणाम् (gen. pl. m. — of serpents) · ब्राह्मणात् (abl. sg. m. — from the Brāhmaṇa) · अपि (indecl. — even)
 
 **Imagery, sound & craft:** The verse sets two nouns in opposition — *hiṃsanam* and *paritrāṇam* — the same sacrifice producing both. The ā- sounds of *paritrāṇa* open the line after the harsh *hiṃsana*, and the sound enacts the turn from killing to saving.
 
@@ -343,7 +343,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He names Āstīka as the Brahmin who rescued the serpents — a great sage, master of the Vedas, at the snake-sacrifice.
 
-**Word-by-word:** *tapas-vīrya-bala-upetāt* — "endowed with austerity, heroism, and strength" — the three qualifications; *veda-vedāṅga-pāragāt* — "who has gone to the far shore of the Vedas and their ancillaries" — *pāra-gata*, mastery; *āstīkād dvija-mukhyād vai* — "from Āstīka, the chief of the twice-born"; *sarpa-satre* — "at the snake-sacrifice"; *dvijottama* — "O best of the twice-born," the closing vocative to Ruru.
+**Word-by-word:** तपोवीर्यबलोपेतात् (abl. sg. m. — endowed with austerity, valor, and strength: तपस् + वीर्य + बल + उपेत) · वेदवेदाङ्गपारगात् (abl. sg. m. — gone to the far shore of the Vedas and Vedāṅgas: वेद + वेदाङ्ग + पारग) · आस्तीकात् (abl. sg. m. — from Āstīka) · द्विजमुख्यात् (abl. sg. m. — from the chief of the twice-born: द्विज + मुख्य) · वै (indecl. — indeed) · सर्पसत्रे (loc. sg. n. — in the serpent-sacrifice: सर्प + सत्र) · द्विजोत्तम (voc. sg. m. — O best of the twice-born: द्विज + उत्तम)
 
 **Imagery, sound & craft:** The verse is a sixth-pada extension in KM (the *ṣaṭpāda* form noted in the apparatus) — the name and attributes of Āstīka spill beyond the standard four quarters, as if the subject is too great to fit. The final vocative *dvijottama* answers 1.11.13's *sarva-prāṇa-bhṛtām vara*: the student is addressed by his best self.
 

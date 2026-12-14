@@ -29,7 +29,7 @@
 
 **What happens:** Some said "These are not his!", others "They are indeed his!", and still others asked, since Pāṇḍu died long ago, how can they be his?
 
-**Word-by-word:** *āhuḥ kecit na tasya ete tasya ete iti ca apare* — "some said 'these are not his,' others 'these are his'"; *yadā ciramṛtaḥ pāṇḍuḥ kathaṃ tasya iti ca apare* — "and others [said] 'since Pāṇḍu died long ago, how [are they] his?'"
+**Word-by-word:** आहुः (perfect 3 pl. of √अह् — said) · केचित् (nom. pl. m. — some) · न (indecl. — not) · तस्य (gen. sg. m. — his) · एते (nom. pl. m. of एतत् — these) · तस्य (gen. sg. m. — his) · एते (nom. pl. m. — these) · इति (indecl. — thus) · च (indecl. — and) · अपरे (nom. pl. m. — others) · यदा (indecl. — since) · चिरमृतः (nom. sg. m. — long dead: चिरम् long + मृत dead) · पाण्डुः (nom. sg. m. — Pāṇḍu) · कथम् (indecl. — how) · तस्य (gen. sg. m. — his) · इति (indecl. — thus) · च (indecl. — and) · अपरे (nom. pl. m. — others)
 
 **Imagery, sound & craft:** The crowd's wonder is dramatized in reported speech, three voices arguing over paternity: denial, affirmation, objection. Paternity is the public's first question — the mantra-birth mystery stated as street debate, and the epic's own answer to it will be told slowly, over the whole work.
 
@@ -47,7 +47,7 @@
 
 **What happens:** "Welcome in every way! By good fortune we behold Pāṇḍu's offspring" — the words "let welcome be spoken" were heard on all sides.
 
-**Word-by-word:** *svāgataṃ sarvathā diṣṭyā pāṇḍoḥ paśyāma santatim* — "welcome indeed; by fortune we see Pāṇḍu's line"; *ucyatāṃ svāgatam iti vācaḥ aśrūyanta sarvaśaḥ* — "the words 'let welcome be spoken' were heard everywhere."
+**Word-by-word:** स्वागतम् (nom. sg. n. — welcome: सु well + आगत come) · सर्वथा (indecl. — in every way) · दिष्ट्या (instr. sg. f. of दिष्टि — by fortune) · पाण्डोः (gen. sg. m. — of Pāṇḍu) · पश्याम (pres. 1 pl. of √दृश् — we see) · सन्ततिम् (acc. sg. f. — the lineage) · उच्यताम् (imper. pass. 3 sg. of √वच् — let it be said) · स्वागतम् (nom. sg. n. — welcome) · इति (indecl. — thus) · वाचः (nom. pl. f. — words) · अश्रूयन्त (imperfect pass. 3 pl. of √श्रु — were heard) · सर्वशः (indecl. — on every side)
 
 **Imagery, sound & craft:** The welcome is choral: the whole city speaks the single word *svāgatam*. After the dispute of 141, the line confirms the adoption — the public accepts the boys as Pāṇḍu's progeny, and the acceptance sounds like a single voice from every street.
 
@@ -65,7 +65,7 @@
 
 **What happens:** When that clamor subsided — leaving all the quarters resounding — the roar of the invisible beings became mighty.
 
-**Word-by-word:** *tasmin uparate śabde* — "when that sound ceased"; *diśaḥ sarvāḥ ninādayan* — "making all the directions resound"; *antardhitānāṃ bhūtānāṃ niḥsvanaḥ tumulaḥ abhavat* — "the roar of the hidden beings became loud."
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — when that) · उपरते (loc. sg. m. of pp. उप + √रम् — had ceased) · शब्दे (loc. sg. m. — sound) · दिशः (acc. pl. f. — the directions) · सर्वाः (acc. pl. f. — all) · निनादयन् (pres. part. nom. sg. m. causative of नि + √नद् — causing to resound) · अन्तर्हितानाम् (gen. pl. n. of pp. of अन्तर् + √धा — of the hidden) · भूतानाम् (gen. pl. n. — of beings) · निःस्वनः (nom. sg. m. — the roar: निः out + स्वन sound) · तुमुलः (printed तुमुली; nom. sg. m. — tumultuous) · अभवत् (imperfect 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** The scene's soundscape has two layers: the human shout, then the invisible beings' roar answering it. The world itself acclaims the Pāṇḍavas' arrival; sound becomes the medium in which the epic announces that something momentous has entered the city.
 
@@ -83,7 +83,7 @@
 
 **What happens:** A shower of blossoms, auspicious fragrances, and the resonant peals of conches and drums at the Pārthas' entry — it was as if a wonder.
 
-**Word-by-word:** *puṣpa-vṛṣṭiḥ śubhā gandhāḥ* — "a shower of flowers, auspicious scents"; *śaṅkha-dundubhi-niḥsvanāḥ* — "conch-and-drum sounds"; *āsan praveśe pārthānām tat bhūtam iva abhavat* — "there were, at the Pārthas' entry; it was like a wonder."
+**Word-by-word:** पुष्पवृष्टिः (printed पुष्यवृष्टिः; nom. sg. f. — a rain of flowers: पुष्प flower + वृष्टि rain) · शुभाः (printed शुभा; nom. pl. m. — auspicious) · गन्धाः (nom. pl. m. — scents) · शङ्खदुन्दुभिनिःस्वनाः (printed शङ्कदुन्दुभि; nom. pl. m. — sounds of conch and drum: शङ्ख conch + दुन्दुभि drum + निःस्वन sound) · आसन् (imperfect 3 pl. of √अस् — there were) · प्रवेशे (loc. sg. m. — at the entry) · पार्थानाम् (gen. pl. m. — of the Pārthas) · तत् (nom. sg. n. of तद् — that) · भूतम् (nom. sg. n. of pp. √भू — happened) · इव (indecl. — as if) · अभवत् (imperfect 3 sg. of √भू — it was)
 
 **Imagery, sound & craft:** The entry is a miniature festival: blossoms, scents, conches. The simile *tat bhūtam iva* — "as if supernatural" — marks the numinous quality of the moment; the city greets the princes with the full sensorium of auspiciousness.
 
@@ -100,7 +100,7 @@
 
 **What happens:** Out of affection for them, a mighty uproar born of all the citizens' joy arose, touching the sky and augmenting their fame.
 
-**Word-by-word:** *tat-prītyā caiva sarveṣāṃ paurāṇāṃ harṣa-saṃbhavaḥ* — "from love of them, born of the citizens' joy"; *śabdaḥ āsīt mahān tra divas-pṛk kīrti-vardhanaḥ* — "there was a great sound touching heaven, increasing fame."
+**Word-by-word:** तत्प्रीत्या (instr. sg. f. — out of love for them: तत् that + प्रीति love) · च (indecl. — and) · एव (indecl. — indeed) · सर्वेषाम् (gen. pl. m. — of all) · पौराणाम् (gen. pl. m. — of the citizens) · हर्षसंभवः (nom. sg. m. — born of joy: हर्ष joy + संभव origin) · शब्दः (nom. sg. m. — sound) · आसीत् (imperfect 3 sg. of √अस् — arose) · महान् (nom. sg. m. — great) · दिवस्पृक् (nom. sg. m. — touching heaven: दिवस् heaven + स्पृश् touching) · कीर्तिवर्धनः (nom. sg. m. — increasing fame: कीर्ति fame + वर्धन increasing)
 
 **Imagery, sound & craft:** The human shout returns, now specified: it touches the sky and augments fame. The citizens' joy is the epic's first public verdict on the Pāṇḍavas — and it is made of sound rising until it reaches the heavens.
 
@@ -118,7 +118,7 @@
 
 **What happens:** Having studied all the Vedas and diverse treatises, the Pāṇḍavas dwelt there, honored and free from fear.
 
-**Word-by-word:** *te adhītya nikhilān vedān śāstrāṇi vividhāni ca* — "having studied all the Vedas and various śāstras"; *nyavasan pāṇḍavāḥ tatra pūjitāḥ akutobhayāḥ* — "the Pāṇḍavas dwelt there, honored, fearless."
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · अधीत्य (gerund of अधि + √इ — having studied) · निखिलान् (acc. pl. m. — all, entire) · वेदान् (printed वेदाऽ; acc. pl. m. — the Vedas) · शास्त्राणि (acc. pl. n. — the treatises) · विविधानि (acc. pl. n. — various) · च (indecl. — and) · न्यवसन् (imperfect 3 pl. of नि + √वस् — dwelt) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · तत्र (indecl. — there) · पूजिताः (pp. nom. pl. m. of √पूज् — honored) · अकुतोभयाः (nom. pl. m. — fearing from nowhere: अ not + कुतः whence + भय fear)
 
 **Imagery, sound & craft:** The boys' education is stated in one verse: complete Vedas and treatises; their condition — honored and fearless, *pūjitā akutobhayāḥ*. The court's education of the forest's children is complete: learning and safety together make the prince.
 
@@ -136,7 +136,7 @@
 
 **What happens:** The subjects were delighted by Yudhiṣṭhira's purity, by Bhīma's fortitude, and by Arjuna's prowess.
 
-**Word-by-word:** *yudhiṣṭhirasya śaucena prītāḥ prakṛtayaḥ abhavan* — "the subjects were pleased by Yudhiṣṭhira's purity"; *dhṛtyā ca bhīmasenasya vikrameṇa arjunasya ca* — "by Bhīma's constancy and Arjuna's valor."
+**Word-by-word:** युधिष्ठिरस्य (gen. sg. m. — of Yudhiṣṭhira) · शौचेन (instr. sg. n. — by purity) · प्रीताः (pp. nom. pl. f. of √प्री — pleased) · प्रकृतयः (nom. pl. f. — the subjects) · अभवन् (imperfect 3 pl. of √भू — became) · धृत्या (instr. sg. f. of धृति — by steadfastness) · च (indecl. — and) · भीमसेनस्य (gen. sg. m. — of Bhīmasena) · विक्रमेण (instr. sg. m. — by valor) · अर्जुनस्य (gen. sg. m. — of Arjuna) · च (indecl. — and)
 
 **Imagery, sound & craft:** The virtues are distributed in parallel — purity (*śauca*), fortitude (*dhṛti*), valor (*vikrama*) — the three eldest's defining qualities, each named in its own ablative. The people's love is reasoned, not mere enthusiasm: each prince is loved for a distinct excellence.
 
@@ -154,7 +154,7 @@
 
 **What happens:** By Kuntī's dutiful service to elders, by the twins' humility, and by their valor and virtue, the whole world was pleased.
 
-**Word-by-word:** *guru-śuśrūṣayā kuntyāḥ* — "by Kuntī's service to elders"; *yamayoḥ vinayena ca* — "by the twins' humility"; *tutoṣa lokaḥ sakalaḥ teṣāṃ śaurya-guṇena ca* — "the whole world was pleased by their valor and good qualities."
+**Word-by-word:** गुरुशुश्रूषया (printed गुरुशुश्रषया; instr. sg. f. — by service to elders: गुरु elder + शुश्रूषा service) · कुन्त्याः (gen. sg. f. — of Kuntī) · यमयोः (gen. du. m. — of the twin Yamau) · विनयेन (instr. sg. m. — by modesty) · च (indecl. — and) · तुतोष (perfect 3 sg. of √तुष् — was satisfied) · लोकः (nom. sg. m. — the world) · सकलः (nom. sg. m. — entire) · तेषाम् (gen. pl. m. — of them) · शौर्यगुणेन (instr. sg. m. — by the quality of heroism: शौर्य heroism + गुण quality) · च (indecl. — and)
 
 **Imagery, sound & craft:** The virtues complete the family portrait: the mother's service (*guru-śuśrūṣā*) and the twins' humility (*vinaya*) join the three elders' qualities. The whole world (*sakalaḥ lokaḥ*) is the judge — virtue here is a public good, pleasing everyone who beholds it.
 
@@ -171,7 +171,7 @@
 
 **What happens:** Then, in the assembly of kings, having performed an exceedingly difficult feat, Arjuna won Kṛṣṇā, the maiden given to a husband by svayamvara.
 
-**Word-by-word:** *samavāye tato rājñām* — "then, in the assembly of kings"; *kanyāṃ bhartṛ-svayaṃvarām* — "the maiden at the husband-choosing svayamvara"; *prāptavān arjunaḥ kṛṣṇāṃ kṛtvā karma su-duṣkaram* — "Arjuna obtained Kṛṣṇā, having done an extremely difficult deed."
+**Word-by-word:** समवाये (loc. sg. m. — in the gathering) · ततः (indecl. — then) · राज्ञाम् (gen. pl. m. — of kings) · कन्याम् (acc. sg. f. — the maiden) · भर्तृस्वयंवराम् (acc. sg. f. — whose self-choice is of a husband: भर्तृ husband + स्वयंवर self-choice) · प्राप्तवान् (periphrastic perfect nom. sg. m. of प्र + √आप — obtained) · अर्जुनः (nom. sg. m. — Arjuna) · कृष्णाम् (acc. sg. f. — Kṛṣṇā, Draupadī) · कृत्वा (gerund of √कृ — having done) · कर्म (nom. sg. n. — the deed) · सुदुष्करम् (acc. sg. n. — very hard to do: सु very + दुष्कर difficult)
 
 **Imagery, sound & craft:** The svayamvara is summarized in one verse: the difficult deed (the fish-eye bow feat) and the winning of Draupadī. The verse is the epic's first move toward the marriage that will shape everything — an entire parva folded into a single feat.
 
@@ -189,7 +189,7 @@
 
 **What happens:** From that time onward he became revered among all bowmen, and hard to gaze upon in battle, like the sun.
 
-**Word-by-word:** *tataḥ prabhṛti loke asmin pūjyaḥ sarva-dhanuṣmatām* — "from then on, in this world, honored among all bowmen"; *ādityaḥ iva duṣpekṣyaḥ samareṣu api ca abhavat* — "and became hard to look at in battles, like the sun."
+**Word-by-word:** ततः (indecl. — then) · प्रभृति (indecl. — from, onward) · लोके (loc. sg. m. — in the world) · अस्मिन् (loc. sg. m. of इदम् — this) · पूज्यः (printed यूज्यः; nom. sg. m. of √पूज् gerundive — to be honored) · सर्वधनुष्मताम् (gen. pl. m. — of all bowmen: सर्व all + धनुष्मत् bearing a bow) · आदित्यः (nom. sg. m. — the sun) · इव (indecl. — like) · दुष्प्रेक्ष्यः (printed दुष्पेक्ष्यः; nom. sg. m. — hard to gaze upon: दुस् hard + प्रेक्ष्य to be looked at) · समरेषु (loc. pl. m. — in battles) · अपि (indecl. — even) · च (indecl. — and) · अभवत् (imperfect 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** The comparison is precise: *pūjyaḥ* among all bowmen, *duṣprekṣyaḥ* in battle — like the blazing sun, hard to look at directly. The verse seals his reputation at the moment of the svayamvara — greatness so bright it cannot be looked at directly.
 
@@ -207,7 +207,7 @@
 
 **What happens:** Having conquered all the kings of the earth and all the mighty confederate republics, Arjuna brought the great Rājasūya sacrifice for the king.
 
-**Word-by-word:** *sa sarvān pārthivān jitvā sarvāś ca mahataḥ gaṇān* — "he, having conquered all kings and all great republics"; *ājahāra arjunaḥ rājñaḥ rājasūyam mahākratum* — "Arjuna brought the Rājasūya, the great rite, for the king."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · सर्वान् (acc. pl. m. — all) · पार्थिवान् (acc. pl. m. — kings) · जित्वा (printed चित्वा; gerund of √जि — having conquered) · सर्वाः (acc. pl. f. — all) · च (indecl. — and) · महतः (acc. pl. m. — the great) · गणान् (acc. pl. m. — hosts, republics) · आजहार (perfect 3 sg. of आ + √हृ — brought) · अर्जुनः (nom. sg. m. — Arjuna) · राज्ञः (gen. sg. m. — for the king) · राजसूयम् (acc. sg. m. — the Rājasūya) · महाक्रतुम् (acc. sg. m. — the great sacrifice: महा great + क्रतु rite)
 
 **Imagery, sound & craft:** The Rājasūya — the imperial consecration — requires universal conquest; Arjuna supplies it. The verse is the epic's compressed account of the Pāṇḍavas' rise to empire: conquest in service of sacrifice, power serving the ritual order.
 
@@ -225,7 +225,7 @@
 
 **What happens:** Thus was the grand Rājasūya sacrifice attained by Yudhiṣṭhira.
 
-**Word-by-word:** *yudhiṣṭhireṇa saṃprāptaḥ rājasūyaḥ mahākratuḥ* — "by Yudhiṣṭhira was attained the Rājasūya, the great rite."
+**Word-by-word:** युधिष्ठिरेण (instr. sg. m. — by Yudhiṣṭhira) · संप्राप्तः (pp. nom. sg. m. of सम् + प्र + √आप — attained) · राजसूयः (nom. sg. m. — the Rājasūya) · महाक्रतुः (nom. sg. m. — the great sacrifice)
 
 **Imagery, sound & craft:** A single-line verse: the sovereign's achievement stated flatly. The emperor's sacrifice is the summit of the Pāṇḍavas' early glory, and the flatness of the statement is itself the splendor — some attainments need no ornament.
 
@@ -242,7 +242,7 @@
 
 **What happens:** Through Vāsudeva's wise policy and the might of Bhīma and Arjuna, Jarāsandha and the arrogant Cedi king were caused to be slain.
 
-**Word-by-word:** *sunayāt vāsudevasya* — "by Vāsudeva's good counsel"; *bhīmārjuna-balena ca* — "and by the strength of Bhīma and Arjuna"; *ghātayitvā jarāsandham caidyam ca bala-garvitam* — "having caused Jarāsandha and the proud Cedi king to be killed."
+**Word-by-word:** सुनयात् (abl. sg. m. — from good counsel: सु good + नय leading) · वासुदेवस्य (printed धासुदेवस्य; gen. sg. m. — of Vāsudeva) · भीमार्जुनबलेन (instr. sg. n. — by the strength of Bhīma and Arjuna: भीम + अर्जुन + बल) · च (indecl. — and) · घातयित्वा (causative gerund of √हन् — having caused to be killed) · जरासन्धम् (acc. sg. m. — Jarāsandha) · चैद्यम् (acc. sg. m. — the Cedi king, Śiśupāla) · च (indecl. — and) · बलगर्वितम् (acc. sg. m. — proud in strength: बल strength + गर्वित proud)
 
 **Imagery, sound & craft:** The two great obstacles to the Rājasūya are named: Jarāsandha (the Magadha emperor) and the Cedi king (Śiśupāla). The means — Kṛṣṇa's counsel (*sunaya*), Bhīma's might — are the epic's formula for the rise: policy and strength together build an empire.
 
@@ -260,7 +260,7 @@
 
 **What happens:** Unto Duryodhana came honorific tributes from every quarter — jewels, gold, gems, and wealth of cows, elephants, and horses.
 
-**Word-by-word:** *duryodhanaṃ samāgacchan arhaṇāni tatas tataḥ* — "honors came to Duryodhana from here and there"; *maṇi-kāñcana-ratnāni go-hasti-aśva-dhanāni ca* — "gems, gold, jewels, and wealth in cows, elephants, horses."
+**Word-by-word:** दुर्योधनम् (acc. sg. m. — to Duryodhana) · समागच्छन् (imperfect 3 pl. of सम् + आ + √गम् — came) · अर्हणानि (printed न्णानि; nom. pl. n. — honors, offerings) · ततः ततः (indecl. — from here and there) · मणिकाञ्चनरत्नानि (nom. pl. n. — gems, gold and jewels: मणि gem + काञ्चन gold + रत्न jewel) · गोहस्त्यश्वधनानि (nom. pl. n. — wealth in cows, elephants and horses: गो cow + हस्ति elephant + अश्व horse + धन wealth) · च (indecl. — and)
 
 **Imagery, sound & craft:** The tributes of empire flow to the Kaurava prince — the tax of sovereignty. The verse marks Duryodhana's share of the imperial wealth and plants the seed of envy: the same prosperity that fills his storehouses will starve his peace.
 
@@ -278,7 +278,7 @@
 
 **What happens:** And variegated garments, mantles and wraps, blankets, skins, jewels, and rugs of deer-wool came to him.
 
-**Word-by-word:** *vicitrāṇi ca vāsāṃsi prāvārāvaraṇāni ca* — "variegated clothes, upper garments, and coverings"; *kambalājina-ratnāni rāṅkava-āstaraṇāni ca* — "blankets, skins, jewels, and rāṅkava spreads."
+**Word-by-word:** विचित्राणि (nom. pl. n. — variegated) · च (indecl. — and) · वासांसि (nom. pl. n. — garments) · प्रावारावरणानि (nom. pl. n. — cloaks and coverings: प्रावार cloak + आवरण covering) · च (indecl. — and) · कम्बलाजिनरत्नानि (nom. pl. n. — blankets, hides and jewels: कम्बल blanket + अजिन hide + रत्न jewel) · राङ्कवास्तरणानि (nom. pl. n. — Rāṅkava deer-hide spreads: राङ्कव + आस्तरण covering) · च (indecl. — and)
 
 **Imagery, sound & craft:** The catalogue of luxury completes the tribute scene: textiles, skins, rugs. The abundance is the setting for the envy that follows — possession of luxury does not cure envy; it feeds it.
 
@@ -296,7 +296,7 @@
 
 **What happens:** Beholding the Pāṇḍavas' flourishing majesty, a very great wrath born of envy arose in him.
 
-**Word-by-word:** *samṛddhāṃ tāṃ tathā dṛṣṭvā pāṇḍavānāṃ tadā śriyam* — "beholding the flourishing splendor of the Pāṇḍavas"; *īrṣyā-samutthaḥ sumahān tasya manyuḥ ajāyata* — "a great anger born of envy arose in him."
+**Word-by-word:** समृद्धाम् (acc. sg. f. of pp. सम् + √ऋध् — flourishing) · ताम् (acc. sg. f. of तद् — that) · तथा (indecl. — thus) · दृष्ट्वा (printed दरष्ट्रा; gerund of √दृश् — having seen) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · तदा (indecl. — then) · श्रियम् (acc. sg. f. — the splendor) · ईर्ष्यासमुत्थः (nom. sg. m. — arisen from envy: ईर्ष्या envy + समुत्थ arisen) · सुमहान् (nom. sg. m. — very great) · तस्य (gen. sg. m. — of him) · मन्युः (nom. sg. m. — wrath) · अजायत (imperfect 3 sg. middle of √जन् — arose)
 
 **Imagery, sound & craft:** The pivot: prosperity generates envy; envy generates wrath. The verse is the psychological origin of the dice game and the war — the moment *īmṛṣyā* (envy) is named as the womb of *manyu* (wrath).
 
@@ -313,7 +313,7 @@
 
 **What happens:** Seeing there the celestial-car-like Assembly Hall, wondrously fashioned by Maya and belonging to the Pāṇḍavas, he was tormented.
 
-**Word-by-word:** *vimāna-pratimāṃ tatra mayena su-kṛtāṃ sabhām* — "the hall resembling a celestial car, well made by Maya, there"; *pāṇḍavānām upahṛtāṃ sa dṛṣṭvā par yatapyata* — "seeing it offered to the Pāṇḍavas, he burned."
+**Word-by-word:** विमानप्रतिमाम् (acc. sg. f. — resembling a celestial car: विमान car + प्रतिमा likeness) · तत्र (indecl. — there) · मयेन (instr. sg. m. — by Maya) · सुकृताम् (acc. sg. f. of pp. सु + √कृ — well made) · सभाम् (acc. sg. f. — the hall) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · उपहृताम् (pp. acc. sg. f. of उप + √हृ — offered) · सः (nom. sg. m. of तद् — he) · दृष्ट्वा (printed दृष्टा; gerund of √दृश् — having seen) · पर्यतप्यत (imperfect 3 sg. middle of परि + √तप् — burned with grief)
 
 **Imagery, sound & craft:** The Sabha is the second cause of Duryodhana's torment: the asura-architect Maya's crystal hall, *vimāna-pratimā*, like a celestial car. The detail prepares the famous scene of the hall's illusory floor — architecture as an instrument of envy.
 
@@ -331,7 +331,7 @@
 
 **What happens:** There too he was mocked as he stumbled about in bewilderment — before Vāsudeva's eyes, by Bhīma, as if he were of low birth.
 
-**Word-by-word:** *tatra avahasitaḥ ca āsīt praskandann iva saṃbhramāt* — "there he was laughed at, stumbling as if in confusion"; *pratyakṣam vāsudevasya bhīmena anabhijāta-vat* — "in Vāsudeva's very presence, by Bhīma, as if he were low-born."
+**Word-by-word:** तत्र (indecl. — there) · अवहसितः (pp. nom. sg. m. of अव + √हस् — laughed at) · च (indecl. — and) · आसीत् (imperfect 3 sg. of √अस् — he was) · प्रस्कन्दन् (printed त्रस्कन्दन्; pres. part. nom. sg. m. of प्र + √स्कन्द् — stumbling) · इव (indecl. — as if) · संभ्रमात् (abl. sg. m. — from confusion) · प्रत्यक्षम् (indecl. — before the eyes) · वासुदेवस्य (gen. sg. m. — of Vāsudeva) · भीमेन (instr. sg. m. — by Bhīma) · अनभिजातवत् (indecl. — like one not well-born: अन् not + अभिजात well-born + वत् like)
 
 **Imagery, sound & craft:** The humiliation is public and specific: Bhīma mocks Duryodhana's stumble on the illusory floor before Kṛṣṇa. The insult — *anabhijāta-vat*, "as if low-born" — is the emotional fuel for the war; ridicule in front of equals is remembered longer than injury.
 
@@ -349,7 +349,7 @@
 
 **What happens:** Even while enjoying varied luxuries and diverse jewels, he was reported to Dhṛtarāṣṭra as pale, yellow, and thin.
 
-**Word-by-word:** *sa bhogān vividhān bhuñjan ratnāni vividhāni ca* — "enjoying various enjoyments and various jewels"; *kathitaḥ dhṛtarāṣṭrasya vivarṇaḥ hariṇaḥ kṛśaḥ* — "he was told of to Dhṛtarāṣṭra as pale, yellow, and thin."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · भोगान् (acc. pl. m. — enjoyments) · विविधान् (acc. pl. m. — various) · भुञ्जन् (printed मुञ्जन्; pres. part. nom. sg. m. of √भुज् — enjoying) · रत्नानि (nom. pl. n. — jewels) · विविधानि (nom. pl. n. — various) · च (indecl. — and) · कथितः (pp. nom. sg. m. of √कथ् — reported) · धृतराष्ट्रस्य (gen. sg. m. — to Dhṛtarāṣṭra) · विवर्णः (printed विवर्णों; nom. sg. m. — pale) · हरिणः (nom. sg. m. — yellowish) · कृशः (nom. sg. m. — thin)
 
 **Imagery, sound & craft:** The paradox is clinical: surrounded by luxury, Duryodhana wastes away. His body reports what his mouth cannot — *vivarṇaḥ hariṇaḥ kṛśaḥ*, discolored, tawny, emaciated — the envy that consumes him made visible in flesh.
 
@@ -367,7 +367,7 @@
 
 **What happens:** Thereupon Dhṛtarāṣṭra, doting on his son, gave consent to the dice game; hearing that, a great wrath arose in Vāsudeva.
 
-**Word-by-word:** *anvajānāt tataḥ dyūtam dhṛtarāṣṭraḥ suta-priyaḥ* — "then Dhṛtarāṣṭra, fond of his son, assented to the dice"; *tat śrutvā vāsudevasya kopaḥ samabhavat mahān* — "hearing that, Vāsudeva's great anger arose."
+**Word-by-word:** अन्वजानात् (imperfect 3 sg. of अनु + √ज्ञा — assented to) · ततः (indecl. — then) · द्यूतम् (acc. sg. n. — the dice-game) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · सुतप्रियः (nom. sg. m. — fond of his son: सुत son + प्रिय fond) · तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · वासुदेवस्य (gen. sg. m. — of Vāsudeva) · कोपः (nom. sg. m. — anger) · समभवत् (imperfect 3 sg. of सम् + √भू — arose) · महान् (nom. sg. m. — great)
 
 **Imagery, sound & craft:** The block ends at the threshold of the disaster: the father's doting consent, *suta-priyaḥ*, is the door through which the dice enter. Vāsudeva's wrath is the divine counterpoint — the gods already know what the dice will bring.
 

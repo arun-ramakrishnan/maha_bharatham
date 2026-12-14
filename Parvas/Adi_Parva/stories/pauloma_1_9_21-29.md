@@ -19,7 +19,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** Yama agrees: if the messenger wants it, Pramadvarā can rise with half of Ruru's lifespan.
 
-**Word-by-word:** *devadūta yadīcchasi* — "O messenger, if you desire [it]" — the judge's condition is on the petitioner's wish, not on new argument; *uttiṣṭhatu* — "let her rise" (the same verb as Ruru's pleas in 7, 18, 20); *āyuṣo 'rdhena ruroḥeva samanvitā* — " endowed with half of Ruru's very own lifespan" — the *eva* stresses that the span is his, not a new allotment.
+**Word-by-word:** प्रमद्वरा (printed प्रमद्धरा; nom. sg. f. — Pramadvarā) · रुरोः (gen. sg. m. — of Ruru) · भार्या (nom. sg. f. — wife) · देवदूत (voc. sg. m. — O divine messenger: देव + दूत) · यदि (indecl. — if) · इच्छसि (pres. 2 sg. of √इष् — you wish) · उत्तिष्ठतु (imper. 3 sg. of उद् + √स्था — let her rise) · आयुषः (gen. sg. n. of आयुस् — of life) · अर्धेन (instr. sg. n. — with a half) · रुरोः (gen. sg. m. — of Ruru) · एव (indecl. — indeed) · समन्विता (nom. sg. f. pp. सम् + अनु + √इ — endowed)
 
 **Imagery, sound & craft:** The grant is one sentence — no lecture, no conditions beyond *yadīcchasi*. This laconic Yama contrasts sharply with the Sāvitrī episode, where Death is drawn into a long dialogue and outbid by devotion. Here the arithmetic was already settled before the bench was approached.
 
@@ -37,7 +37,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** As soon as Yama says this, Pramadvarā gets up, looking as if she had only been asleep.
 
-**Word-by-word:** *evamukte tataḥ* — "when thus spoken, then" — the grant takes effect immediately; *sā 'datiṣṭhat pramadvarā* — "that Pramadvarā rose up"; *supteva* — "as if asleep" — *supta*, the same word used of the serpent in 1.8.18 and of her in 1.8.22; *varavarṇinī* — "of exquisite complexion," the exact epithet of 1.8.17 that 1.8.20 inverted into *vivarṇā*.
+**Word-by-word:** एवम् (indecl. — thus) · उक्ते (loc. sg. n. pp. √वच् — when it was said) · ततः (indecl. — then) · कन्या (nom. sg. f. — maiden) · सा (nom. sg. f. of तद् — she) · उदतिष्ठत् (printed सोदतिष्ठत्रमद्धरा; imperfect 3 sg. of उद् + √स्था — rose) · प्रमद्वरा (printed रमद्धरा; nom. sg. f. — Pramadvarā) · रुरोः (gen. sg. m. — of Ruru) · तस्य (gen. sg. m. of तद् — his) · आयुषः (gen. sg. n. of आयुस् — of life) · अर्धेन (instr. sg. n. — with half) · सुप्ता (nom. sg. f. pp. √स्वप् — asleep) · इव (indecl. — as if) · वरवर्णिनी (nom. sg. f. — fair-hued maiden)
 
 **Imagery, sound & craft:** The death-sleep circuit closes: she looked asleep in death (1.8.22), and now waking is described as if death had been sleep. The *iva* preserved the ambiguity then and resolves it now — what seemed sleep was sleep, with a wake-time scheduled all along.
 
@@ -55,7 +55,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** The narrator reveals that this was always going to happen — half of Ruru's very long life was destined to be cut short for his wife.
 
-**Word-by-word:** *etad dṛṣṭaṃ bhaviṣye hi* — "this was seen in the future, indeed" — the *hi* insists; *ruror uttamatejasaḥ* — "of Ruru of supreme splendor"; *āyuṣo 'tipravṛddhasya* — "of a lifespan greatly increased" — he had a long life coming; *bhāryārthe 'rdham alupyata* — "half was cut off for the sake of his wife" — *alup* is the verb of curtailment.
+**Word-by-word:** आयुषः (gen. sg. n. of आयुस् — of life) · अतिप्रवृद्धस्य (gen. sg. m. pp. अति + प्र + √वृध् — greatly increased) · भार्यार्थे (loc. sg. — for the sake of a wife: भार्या + अर्थ) · अर्धम् (nom. sg. n. — half) · अलुप्यत (imperfect 3 sg. pass. of √लुप् — was cut away)
 
 **Imagery, sound & craft:** The verse speaks in the passive voice — *alupyata*, "was cut off" — with no agent named. The cutting was done by fate, or by the gods, or by the structure of the story; the grammar declines to say.
 
@@ -73,7 +73,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** The two fathers perform the wedding on a good day, and the couple live happily, each devoted to the other's good.
 
-**Word-by-word:** *iṣṭe 'hani* — "on an auspicious day" — the counterpart to Bhaga's constellation in 1.8.16; *tayoḥ pitarau* — "their two fathers" — Sthūlakeśa and Pramati; *cakratur mudā* — "they performed it with joy" — the dual verb; *remeāte* — "the two delighted" — the dual again; *paraspara-hitaiṣiṇau* — "each desiring the other's welfare" — the epic's rarest marriage description.
+**Word-by-word:** ततः (indecl. — then) · इष्टे (loc. sg. n. pp. √इष् — auspicious) · अहनि (loc. sg. n. — on the day) · तयोः (gen. du. m. of तद् — of the two) · पितरौ (nom. du. m. — the two fathers) · चक्रतुः (perfect 3 du. of √कृ — performed) · मुदा (instr. sg. f. — with joy) · विवाहम् (acc. sg. m. — marriage) · तौ (nom. du. m. of तद् — the two) · च (indecl. — and) · रेमाते (perfect 3 du. middle of √रम् — delighted) · परस्परहितैषिणौ (nom. du. m. — seeking each other's good: परस्पर + हित + एषिन्)
 
 **Imagery, sound & craft:** The whole wedding is one verse. The dual endings — *-tur*, *-āte*, *-iṇau* — make the couple a grammatical pair: two people, one conjugation. The phrase *paraspara-hita-* is the moral center — not desire, not duty, but mutual benefit.
 
@@ -91,7 +91,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** Now that he has her back, Ruru vows to destroy all snakes that move crookedly.
 
-**Word-by-word:** *labdhvā durlabhāṃ bhāryām* — "having obtained the hard-won wife" — *durlabha* names the price paid; *padma-kiñjalka-suprabhām* — "shining like the filaments of a lotus" — the beauty clause of 1.9.18 recalled in a new image; *vrataṃ cakre* — "he made a vow" — the same root as *dhṛtavrataḥ* in 1.9.7, now turned to violence; *jihmagānāṃ vināśāya* — "for the destruction of the crooked-moving ones" — the epithet condemns by gait; *dhṛtavrataḥ* — "firm in his vow."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · लब्ध्वा (printed लब्वा; gerund of √लभ् — having obtained) · दुर्लभाम् (acc. sg. f. — hard to obtain: दुस् + लभ) · भार्याम् (acc. sg. f. — wife) · पद्मकिञ्चल्कसुप्रभाम् (acc. sg. f. — brightly shining like lotus filaments: पद्म + किञ्चल्क + सुप्रभा) · व्रतम् (printed ब्रतं; acc. sg. n. — vow) · चक्रे (perfect 3 sg. middle of √कृ — made) · विनाशाय (dat. sg. m. — for the destruction) · जिह्मगानाम् (gen. pl. m. — of the crooked-goers, serpents: जिह्म + ग) · धृतव्रतः (printed धृतत्रतः; nom. sg. m. — of firm vow: धृत + व्रत)
 
 **Imagery, sound & craft:** The verse's first line is all lotus-light; the second is all destruction. The turn is the point: having won beauty, he vows annihilation. The *jihma* ("crooked") word classifies serpents by movement, not by act — grief needs a category to hate.
 
@@ -109,7 +109,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** Whenever Ruru sees a snake, he flies into a rage and beats it with whatever he can grab.
 
-**Word-by-word:** *dṛṣṭvā jihmagān sarvān* — "having seen any crooked-moving ones at all" — no discrimination among them; *tīvra-kopa-samanvitaḥ* — "possessed of fierce anger"; *abhihanti yathā-sattvam* — "he strikes according to his might"; *gṛhya praharaṇaṃ sadā* — "always seizing a weapon" — the staff, a stick, a stone: wrath improvises.
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · दृष्ट्वा (printed दृष्ट्टा; gerund of √दृश् — having seen) · जिह्मगान् (acc. pl. m. — the crooked-goers) · सर्वान् (acc. pl. m. — all) · तीव्रकोपसमन्वितः (nom. sg. m. — possessed of fierce wrath: तीव्र + कोप + समन्वित) · अभिहन्ति (pres. 3 sg. of अभि + √हन् — strikes) · यथासत्त्वम् (indecl. — according to his might: यथा + सत्त्व) · गृह्य (gerund of √ग्रह् — having seized) · प्रहरणम् (acc. sg. n. — weapon) · सदा (indecl. — always)
 
 **Imagery, sound & craft:** The present tense *abhihanti* makes the killing a habit, not an event. The repeated *sa dṛṣṭvā ... sa ...* from 1.9.25 keeps the subject locked on his vow. The verse has no object of compassion — only the reflex of the strike.
 
@@ -127,7 +127,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** One day Ruru goes into a big forest and sees an old ḍuṇḍubha snake lying there.
 
-**Word-by-word:** *kadācid vanaṃ mahat* — "one day, a great forest" — the epic's "once upon a time" opening; *vipro ruruḥ* — "the Brāhmaṇa Ruru" — his status is named at the moment he is about to violate it; *śayānaṃ* — "lying down"; *ḍuṇḍubhaṃ vayasānvitam* — "a ḍuṇḍubha possessed of age" — the adjective *vayasā* (by age) is the first signal that this serpent is not an ordinary target.
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · कदाचित् (indecl. — once) · वनम् (printed धनं; acc. sg. n. — forest) · विप्रः (nom. sg. m. — Brāhmaṇa) · रुरुः (nom. sg. m. — Ruru) · अभ्यागमत् (printed अभ्यागमन्; imperfect 3 sg. of अभि + आ + √गम् — came to) · महत् (acc. sg. n. of महत् — great) · शयानम् (acc. sg. m. of pres. middle part. √शी — lying) · तत्र (indecl. — there) · च (indecl. — and) · अपश्यत् (imperfect 3 sg. of √दृश् — saw) · डुण्डुभम् (printed गुण्डुभं; acc. sg. m. — ḍuṇḍubha serpent) · वयसान्वितम् (acc. sg. m. — possessed of age: वयस् + अन्वित)
 
 **Imagery, sound & craft:** The scene deliberately reverses 1.8.18: there, a maiden stepped on a serpent that was asleep; here, a sage stands over a serpent that is resting, staff already implied. The word *śayānam* is the same root as the *śete* of 1.9.3 — the sleeping body again, but this time the observer is armed.
 
@@ -145,7 +145,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** Ruru lifts his staff, which looks like Death's own rod, intending to kill — and then the snake speaks.
 
-**Word-by-word:** *udyamya daṇḍam* — "having raised his staff" — the brahma-daṇḍa, the ascetic's rod; *kāla-daṇḍopamam* — "like the rod of Kāla/Death" — the simile is the indictment; *jighāṃsuḥ kupitaḥ* — "desiring to kill, enraged"; *viprastam uvācātha ḍuṇḍubhaḥ* — "then the ḍuṇḍubha said to that Brāhmaṇa" — the *atha* marks the exact instant of intervention.
+**Word-by-word:** ततः (indecl. — then) · उद्यम्य (gerund of उद् + √यम् — having raised) · दण्डम् (acc. sg. m. — staff) · सः (nom. sg. m. of तद् — he) · कालदण्डोपमम् (acc. sg. m. — like the rod of Death: काल + दण्ड + उपम) · तदा (indecl. — then) · जिघांसुः (nom. sg. m. of desiderative √हन् — wishing to slay) · कुपितः (nom. sg. m. pp. √कुप् — enraged) · विप्रः (nom. sg. m. — Brāhmaṇa) · तम् (acc. sg. m. of तद् — him) · उवाच (perfect 3 sg. of √वच् — said) · अथ (indecl. — then) · डुण्डुभः (nom. sg. m. — the ḍuṇḍubha)
 
 **Imagery, sound & craft:** The staff of the *tapodhana* is supposed to be an emblem of restraint; here it is "the rod of Death." The simile indicts Ruru with the very agent he is imitating: he has become *kāla* by choice, whereas in ch. 8 *kāla* acted through him unknowingly.
 
@@ -163,7 +163,7 @@ Dharmarāja grants it in a single sentence: let Pramadvarā rise with half of Ru
 
 **What happens:** The snake says it has done him no harm today and asks why Ruru is angrily attacking it.
 
-**Word-by-word:** *na aparádhyāmi te kiṃcid aham adya* — "I do no wrong to you at all today" — the *adya* is doing legal work: individual deed, not collective guilt; *tapodhana* — "O rich in austerity" — the snake addresses the Brahmin by his own dharma; *saṃrambhāt* — "from impetuous rage"; *ruṣānvitaḥ* — "possessed of fury"; *kimarthaṃ mām abhihaṃsi* — "why do you strike me?"
+**Word-by-word:** न (indecl. — not) · अपराध्यामि (pres. 1 sg. of अप + √राध् — I offend) · ते (gen. sg. of त्वम् — against you) · किञ्चित् (indecl. — at all) · अहम् (nom. sg. of अस्मद् — I) · अद्य (indecl. — today) · तपोधन (voc. sg. m. — O rich in austerity) · संरम्भात् (abl. sg. m. — from fury) · च (indecl. — and) · किमर्थम् (indecl. — for what reason: किम् + अर्थ) · माम् (acc. sg. of अस्मद् — me) · अभिहंसि (pres. 2 sg. of अभि + √हिंस् — you would slay) · रुषान्वितः (nom. sg. m. — possessed of anger: रुषा + अन्वित)
 
 **Imagery, sound & craft:** The protest is a single question, but it contains the whole moral case: innocence (*na aparádhyāmi*), timeframe (*adya*), the Brahmin's duty (*tapodhana*), and the diagnosis of his state (*saṃrambha*, *ruṣā*). The snake is the one arguing dharma; the sage is the one acting on rage.
 

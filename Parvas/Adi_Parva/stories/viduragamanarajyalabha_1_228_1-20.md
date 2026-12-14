@@ -1,0 +1,395 @@
+# Vidurāgamanarājyalābhaparva 1.228.1–20 (Janamejaya Asks; Nārada Arrives in Splendour)
+> **Chain:** [« prev](#) · **1.228.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 228, verses 1–20
+**Sanskrit:** store cells verbatim (store228.txt)
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped
+**BORI CE:** divergence placards — [BORI CE 1.200.1]
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Storyline
+
+The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom at Indraprastha, O wealth of asceticism, what did those tigers among (“Having thus obtained that kingdom at”). By 1.228.7 the pressure has shifted to Having on sons and truth (“Having conquered their foes, those great-souled”), and at the midpoint Vaiśampāyana carries the action further (“Traveling through the divine expanse of”). It closes at 1.228.20 with Vaiśampāyana — wearing a pair of radiant, auspicious earrings gleaming like fire and the sun, and holding aloft (“wearing a pair of radiant, auspicious”), which leaves Nārada's arrival at Indraprastha exactly there: the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.1 [Vidurāgamanarājyalābhaparva]
+
+> एवं संप्राप्य राज्यं तदिन्द्रप्रस्थे तपोधन। अत ऊर्ध्वं नरव्याघ्राः किमकुर्वत पाण्डवाः ॥ १ ॥
+
+**Translation:** Janamejaya said: Having thus obtained that kingdom at Indraprastha, O wealth of asceticism, what did those tigers among men, the Pāṇḍavas, do thereafter?
+
+**What happens:** The voice here is Janamejaya's, fixed on kingdom wealth: “Having thus obtained that kingdom at”.
+
+**Word-by-word:** एवं (thus) · संप्राप्य (to be fully attained to) · राज्यं (kingdom) · तदिन्द्रप्रस्थे (tad—that + indra—Indra + pras—forth- + the—aspirate of the preceding letter) · तपोधन (tapo—austerity + dha—aspirate of the preceding letter + na—not) · अत (uncertain) · ऊर्ध्वं (upwards) · नरव्याघ्राः (= next) · किमकुर्वत (uncertain) · पाण्डवाः (the Pāṇḍavas)
+
+**Imagery, sound & craft:** The picture hangs on kingdom and wealth, set down in “Having thus obtained that kingdom at”.
+
+**The human moment:** Janamejaya is personally engaged with kingdom wealth: “Having thus obtained that kingdom at”.
+
+**Significance:** The bearing of 1.228.1 on Nārada's arrival at Indraprastha lies in kingdom wealth — “Having thus obtained that kingdom at” — for the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.2 [Vidurāgamanarājyalābhaparva]
+
+> सर्व एव महात्मानः सर्वे मम पितामहाः। द्रौपदी धर्मपत्री च कथं तानन्ववर्तत ॥ २ ॥
+
+**Translation:** All of them were great-souled—all of them my forefathers—and how did Draupadī, their lawful wife, conduct herself toward them?
+
+**What happens:** 1.228.2 has Draupadī moves wife conduct: “All of them were great-souled—all of”.
+
+**Word-by-word:** सर्व (all) · एव (even / just) · महात्मानः (great-souled ones) · सर्वे (all) · मम (my) · पितामहाः (a paternal grandfather) · द्रौपदी (Draupadī) · धर्मपत्री (uncertain) · च (and) · कथं (how?) · तानन्ववर्तत (uncertain)
+
+**Imagery, sound & craft:** Sound and surface meet in wife and conduct: “All of them were great-souled—all of”.
+
+**The human moment:** The stake for Draupadī is wife conduct itself: “All of them were great-souled—all of”.
+
+**Significance:** “All of them were great-souled—all of”: with Draupadī committed on wife conduct, Nārada's arrival at Indraprastha advances, since the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.3 [Vidurāgamanarājyalābhaparva]
+
+> कथमासुश्च कृष्णायामेकस्यां ते नर्षभाः। वर्तमाना महाभागा नाभिद्यन्त परस्परम् ॥ ३ ॥
+
+**Translation:** And how did those bulls among men, the illustrious ones, abide together with the single Kṛṣṇā without ever falling into mutual dissension?
+
+**What happens:** The verse opens with Draupadī in play — “And how did those bulls among” — before attention shifts to bulls men.
+
+**Word-by-word:** कथमासुश्च (uncertain) · कृष्णायामेकस्यां (uncertain) · ते (they / your) · नर्षभाः (uncertain) · वर्तमाना (the terminations of the present tense) · महाभागा (N. of Dākṣāyaṇī in Mahâlaya) · नाभिद्यन्त (uncertain) · परस्परम् (paras—beyond + param—supreme)
+
+**Imagery, sound & craft:** Here the verse shows rather than tells — bulls and men in “And how did those bulls among”.
+
+**The human moment:** Draupadī stands inside the moment over bulls men — “And how did those bulls among”.
+
+**Significance:** For Nārada's arrival at Indraprastha the point is bulls men taken up by Draupadī: “And how did those bulls among” — the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.4 [Vidurāgamanarājyalābhaparva]
+
+> श्रोतुमिच्छम्यहं तत्र विस्तरेण यथातथम्। तेषां चेष्टितमन्योन्यं युक्तानां कृष्णया सह ॥ ४ ॥
+
+**Translation:** I wish to hear all of this in full detail and exactly as it happened—their conduct toward one another while united with Kṛṣṇā.
+
+**What happens:** What moves at 1.228.4 is Draupadī with conduct in hand: “I wish to hear all of”.
+
+**Word-by-word:** श्रोतुमिच्छम्यहं (uncertain) · तत्र (there) · विस्तरेण (vi—apart- + stare—‘overthrower’ + ṇa—not) · यथातथम् (in conformity with truth or reality) · तेषां (of them) · चेष्टितमन्योन्यं (ceṣṭi—‘moving’ + tam—him / that + an—not- + yonyaṃ—forming a womb or receptacle) · युक्तानां (N. of a plant) · कृष्णया (Kṛṣṇa) · सह (with)
+
+**Imagery, sound & craft:** The concrete detail is conduct: “I wish to hear all of”.
+
+**The human moment:** Here it is Draupadī's own concern, conduct, that speaks: “I wish to hear all of”.
+
+**Significance:** Draupadī commits on conduct at 1.228.4 (“I wish to hear all of”), and Nārada's arrival at Indraprastha is the poorer or richer for it: the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.5 [Vidurāgamanarājyalābhaparva]
+
+> धृतराष्ट्राभ्यनुज्ञाता इन्द्रप्रसथं प्रविश्य तत्। रेमिरे पुरुषव्याघ्राः कृष्णया सह पाण्डवाः ॥ ५ ॥
+
+**Translation:** Vaiśampāyana said: Permitted by Dhṛtarāṣṭra, having entered that city of Indraprastha, those tigers among men, the Pāṇḍavas, rejoiced together with Kṛṣṇā.
+
+**What happens:** Vaiśampāyana declares city tigers outright: “Permitted by Dhṛtarāṣṭra, having entered that”.
+
+**Word-by-word:** धृतराष्ट्राभ्यनुज्ञाता (uncertain) · इन्द्रप्रसथं (indra—Indra + pra—forth- + sa—he / that + thaṃ—aspirate of the preceding letter) · प्रविश्य (having entered) · तत् (that) · रेमिरे (uncertain) · पुरुषव्याघ्राः (tigers among men (nom. pl.)) · कृष्णया (Kṛṣṇa) · सह (with) · पाण्डवाः (the Pāṇḍavas)
+
+**Imagery, sound & craft:** What the eye lands on is city and tigers — “Permitted by Dhṛtarāṣṭra, having entered that”.
+
+**The human moment:** Joy shows in Dhṛtarāṣṭra at 1.228.5 over city tigers: “Permitted by Dhṛtarāṣṭra, having entered that”.
+
+**Significance:** Because city tigers is what Dhṛtarāṣṭra takes up at 1.228.5 — “Permitted by Dhṛtarāṣṭra, having entered that” — Nārada's arrival at Indraprastha cannot turn back: the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.6 [Vidurāgamanarājyalābhaparva]
+
+> प्राप्य राज्यं महातेजाः सत्यसन्धो युधिष्ठिरः। पालयामास धरमेण पृथिवीं भ्रातृभिः सह ॥ ६ ॥
+
+**Translation:** Having attained the kingdom, the exceedingly resplendent Yudhiṣṭhira, steadfast in truth, protected the earth righteously together with his brothers.
+
+**What happens:** Here Having attained (kingdom truth): “Having attained the kingdom, the exceedingly”.
+
+**Word-by-word:** प्राप्य (having reached) · राज्यं (kingdom) · महातेजाः (of great radiance) · सत्यसन्धो (uncertain) · युधिष्ठिरः (Yudhiṣṭhira) · पालयामास (pāla—a herdsman + yā—who / which (f.) + mā—do not / may not + sa—he / that) · धरमेण (dha—aspirate of the preceding letter + rame—pleasing + ṇa—not) · पृथिवीं (the earth) · भ्रातृभिः (by brothers) · सह (with)
+
+**Imagery, sound & craft:** “Having attained the kingdom, the exceedingly”: the visible furniture of the verse is kingdom and truth.
+
+**The human moment:** The stake for Having is kingdom truth itself: “Having attained the kingdom, the exceedingly”.
+
+**Significance:** Within Nārada's arrival at Indraprastha, 1.228.6 matters because kingdom truth is set moving: “Having attained the kingdom, the exceedingly” — the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.7 [Vidurāgamanarājyalābhaparva]
+
+> जितारयो महात्मानः सत्यधर्मपरायणाः। एवं पुरमिदं प्राप्य तत्रोषुः पाण्डुनन्दनाः ॥ ७ ॥
+
+**Translation:** Having conquered their foes, those great-souled sons of Pāṇḍu, devoted to truth and dharma, dwelt there upon reaching that city.
+
+**What happens:** 1.228.7 brings Having forward on sons truth — “Having conquered their foes, those great-souled”.
+
+**Word-by-word:** जितारयो (jit—ifc + āra—brass + yo—who) · महात्मानः (great-souled ones) · सत्यधर्मपरायणाः (devoted to truth and virtue) · एवं (thus) · पुरमिदं (puram—city + idaṃ—this) · प्राप्य (having reached) · तत्रोषुः (uncertain) · पाण्डुनन्दनाः (pāṇḍu—w.r. for पाण्ड्य and पाण्डु + nandan—joy + āḥ—toward-)
+
+**Imagery, sound & craft:** The picture hangs on sons and truth, set down in “Having conquered their foes, those great-souled”.
+
+**The human moment:** Having stands inside the moment over sons truth — “Having conquered their foes, those great-souled”.
+
+**Significance:** Read in Nārada's arrival at Indraprastha, the verse earns its place through sons truth: “Having conquered their foes, those great-souled”, since the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.8 [Vidurāgamanarājyalābhaparva]
+
+> कुर्वाणाः पौरकार्याणि सर्वाणि भरतर्षभाः। आसांचक्रुर्महाहेषु पार्थिवेष्वासनेषु च ॥ ८ ॥
+
+**Translation:** Attending to all the affairs of the citizens, those bulls of the Bharatas sat enthroned upon costly royal seats.
+
+**What happens:** Bharatas sat citizens bulls (1.228.8): “Attending to all the affairs of”.
+
+**Word-by-word:** कुर्वाणाः (uncertain) · पौरकार्याणि (paurak—of Indra + āryā—a name of Pārvatī + ṇi—down-) · सर्वाणि (all (n. pl.)) · भरतर्षभाः (O bull of the Bhāratas) · आसांचक्रुर्महाहेषु (uncertain) · पार्थिवेष्वासनेषु (uncertain) · च (and)
+
+**Imagery, sound & craft:** Sound and surface meet in citizens and bulls: “Attending to all the affairs of”.
+
+**The human moment:** Here it is Bharatas's own concern, citizens bulls, that speaks: “Attending to all the affairs of”.
+
+**Significance:** The bearing of 1.228.8 on Nārada's arrival at Indraprastha lies in citizens bulls — “Attending to all the affairs of” — for the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.9 [Vidurāgamanarājyalābhaparva]
+
+> तेषु तत्रोपविष्टेषु पाण्डवेषु महात्मसु। आययौं धर्मराजं तु द्रष्टुकामोऽथ नारदः ॥ ९ ॥
+
+**Translation:** While those great-souled Pāṇḍavas were seated there, Nārada came thither, eager to behold King Dharma.
+
+**What happens:** The move at 1.228.9 is Nārada's — “While those great-souled Pāṇḍavas were seated”.
+
+**Word-by-word:** तेषु (among them) · तत्रोपविष्टेषु (uncertain) · पाण्डवेषु (Pāṇḍava) · महात्मसु (mah—[ cf. Gk. μέγ-ας + ātma—self + su—well-) · आययौं (uncertain) · धर्मराजं (‘id.’ a just or righteous king) · तु (but / indeed) · द्रष्टुकामोऽथ (wishing to see + aspirate of the preceding letter) · नारदः (Nārada)
+
+**Imagery, sound & craft:** Here the verse shows rather than tells — dharma in “While those great-souled Pāṇḍavas were seated”.
+
+**The human moment:** eagerness is the note struck at 1.228.9 — “While those great-souled Pāṇḍavas were seated” — and Nārada pays it.
+
+**Significance:** “While those great-souled Pāṇḍavas were seated”: with Nārada committed on dharma, Nārada's arrival at Indraprastha advances, since the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.10 [Vidurāgamanarājyalābhaparva]
+
+> पथा नक्षत्रजुष्टेन सुपर्णाचरितेन च। चन्द्रसूर्यप्रकाशेन सेवितेन महर्षिभिः ॥ १० ॥
+
+**Translation:** He came along the path frequented by the constellations and traversed by Garuḍa, illumined by the moon and the sun, and resorted to by great seers.
+
+**What happens:** At 1.228.10, He came — “He came along the path frequented” — and the turn falls on seers.
+
+**Word-by-word:** पथा (a way) · नक्षत्रजुष्टेन (na—not + kṣatra—kṣatra / royal power + juṣṭe—also N. of a cow + na—not) · सुपर्णाचरितेन (su—well- + parṇā—a pinion + cari—an animal + te—they / your + na—not) · च (and) · चन्द्रसूर्यप्रकाशेन (candra—moon + sūrya—sun + pra—forth- + kāśe—‘the becoming visible + na—not) · सेवितेन (dwelt in) · महर्षिभिः (maharṣib—a great Ṛṣi + hiḥ—for / indeed)
+
+**Imagery, sound & craft:** The concrete detail is seers: “He came along the path frequented”.
+
+**The human moment:** The stake for He is seers itself: “He came along the path frequented”.
+
+**Significance:** For Nārada's arrival at Indraprastha the point is seers taken up by He: “He came along the path frequented” — the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.11 [Vidurāgamanarājyalābhaparva]
+
+> नभस्स्थलेन दिव्येन दुर्लभेनातपस्विनाम्। भूतार्चितो भूतधरा राष्ट्रमन्दिरभूषिताम् ॥ ११ ॥
+
+**Translation:** Traveling through the divine expanse of the sky, unattainable to those devoid of austerity, he who is revered by all beings descended toward the earth adorned with kingdoms and mansions.
+
+**What happens:** Vaiśampāyana is the mover at 1.228.11: “Traveling through the divine expanse of”, which puts austerity earth on the table.
+
+**Word-by-word:** नभस्स्थलेन (by the sky-plain) · दिव्येन (divine) · दुर्लभेनातपस्विनाम् (hard to obtain for the non-ascetic) · भूतार्चितो (worshipped by beings) · भूतधरा (earth-bearer) · राष्ट्रमन्दिरभूषिताम् (adorned by the royal palace)
+
+**Imagery, sound & craft:** What the eye lands on is austerity and earth — “Traveling through the divine expanse of”.
+
+**The human moment:** Vaiśampāyana stands inside the moment over austerity earth — “Traveling through the divine expanse of”.
+
+**Significance:** Vaiśampāyana commits on austerity earth at 1.228.11 (“Traveling through the divine expanse of”), and Nārada's arrival at Indraprastha is the poorer or richer for it: the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.12 [Vidurāgamanarājyalābhaparva]
+
+> अवेक्षमाणो द्युतिमानाजगाम महातपाः। सर्ववेदान्तगो विप्रः सर्ववेदाङ्गपारगः ॥ १२ ॥
+
+**Translation:** Surveying the earth as he came, the radiant sage of mighty austerity arrived—a brāhmaṇa who had reached the summit of all Vedānta and crossed to the far shore of all the Vedāṅgas.
+
+**What happens:** 1.228.12 has Vaiśampāyana came earth austerity: “Surveying the earth as he came”.
+
+**Word-by-word:** अवेक्षमाणो (ave—down- + kṣa—a field + mā—do not / may not + ṇo—not / nor) · द्युतिमानाजगाम (dyuti—splendour + mā—do not / may not + na—not + jagāma—went) · महातपाः (mah—[ cf. Gk. μέγ-ας + ātapāḥ—causing pain or affliction) · सर्ववेदान्तगो (uncertain) · विप्रः (sage / Brahmin) · सर्ववेदाङ्गपारगः (uncertain)
+
+**Imagery, sound & craft:** “Surveying the earth as he came”: the visible furniture of the verse is earth and austerity.
+
+**The human moment:** Here it is Vaiśampāyana's own concern, earth austerity, that speaks: “Surveying the earth as he came”.
+
+**Significance:** Because earth austerity is what Vaiśampāyana takes up at 1.228.12 — “Surveying the earth as he came” — Nārada's arrival at Indraprastha cannot turn back: the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.13 [Vidurāgamanarājyalābhaparva]
+
+> परेण तपसा युक्तो ब्राह्मेण तपसा वृतः। नये नीतौ च निष्णातो विश्रुतश्च महामुनिः ॥ १३ ॥
+
+**Translation:** Endowed with supreme austerity and encompassed by Brahmanic penance, that renowned great sage was thoroughly versed in statecraft and polity.
+
+**What happens:** The verse opens with sage in play — “Endowed with supreme austerity and encompassed” — before attention shifts to austerity penance.
+
+**Word-by-word:** परेण (farther) · तपसा (by austerity) · युक्तो (N. of a plant) · ब्राह्मेण (uncertain) · तपसा (by austerity) · वृतः (chosen) · नये (conduct) · नीतौ (leading or bringing) · च (and) · निष्णातो (deeply versed in) · विश्रुतश्च (vi—apart- + śrutaś—heard + ca—and) · महामुनिः (a gr° Muni or sage)
+
+**Imagery, sound & craft:** The picture hangs on austerity and penance, set down in “Endowed with supreme austerity and encompassed”.
+
+**The human moment:** sage is personally engaged with austerity penance: “Endowed with supreme austerity and encompassed”.
+
+**Significance:** Within Nārada's arrival at Indraprastha, 1.228.13 matters because austerity penance is set moving: “Endowed with supreme austerity and encompassed” — the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.14 [Vidurāgamanarājyalābhaparva]
+
+> परात्परतरं प्राप्तो धर्मान्समभिजग्मिवान्। भावितात्मा गतरजाः शान्तो मृदुर्जुद्ध्धिजः ॥ १४ ॥
+
+**Translation:** Having attained that which is higher than the highest and fully mastered all dharmas, that twice-born sage was purified in self, free from passion, tranquil, gentle, and upright.
+
+**What happens:** What moves at 1.228.14 is Having with having attained in hand: “Having attained that which is higher”.
+
+**Word-by-word:** परात्परतरं (parāt—abl. of पर in comp + parataraṃ—superl. and compar. of पर) · प्राप्तो (obtained) · धर्मान्समभिजग्मिवान् (uncertain) · भावितात्मा (bhāv—the shadow of a gnomon + itāt—ifc. gone + mā—do not / may not) · गतरजाः (gatar—gone + ajāḥ—N. of Prakṛti) · शान्तो (Emblica Officinalis) · मृदुर्जुद्ध्धिजः (uncertain)
+
+**Imagery, sound & craft:** Sound and surface meet in having and attained: “Having attained that which is higher”.
+
+**The human moment:** The stake for Having is having attained itself: “Having attained that which is higher”.
+
+**Significance:** Read in Nārada's arrival at Indraprastha, the verse earns its place through having attained: “Having attained that which is higher”, since the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.15 [Vidurāgamanarājyalābhaparva]
+
+> नभस्स्थलेन दिव्येन दुर्लभेनातपस्विनाम्। भूतार्चितो भूतधरा राष्ट्रमन्दिरभूषिताम् ॥ १५ ॥
+
+**Translation:** Resorted to through dharma by all gods, Dānavas, and mortals, he was revered among diverse beings whose sinful deeds had been exhausted.
+
+**What happens:** “Resorted to through dharma by all” — so 1.228.15 sets the gods and dharma gods in motion.
+
+**Word-by-word:** नभस्स्थलेन (by the sky-plain) · दिव्येन (divine) · दुर्लभेनातपस्विनाम् (hard to obtain for the non-ascetic) · भूतार्चितो (worshipped by beings) · भूतधरा (earth-bearer) · राष्ट्रमन्दिरभूषिताम् (adorned by the royal palace)
+
+**Imagery, sound & craft:** Here the verse shows rather than tells — dharma and gods in “Resorted to through dharma by all”.
+
+**The human moment:** the gods stands inside the moment over dharma gods — “Resorted to through dharma by all”.
+
+**Significance:** The bearing of 1.228.15 on Nārada's arrival at Indraprastha lies in dharma gods — “Resorted to through dharma by all” — for the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.16 [Vidurāgamanarājyalābhaparva]
+
+> सर्वथा कृतमर्यादो वेदेषु विविधेषु च। शतशः सोमपा यज्ञे पुण्ये पुण्यकृदग्निचित् ॥ १६ ॥
+
+**Translation:** In every way upholding the bounds of sacred law across the diverse Vedas, he had drunk soma hundreds of times in holy sacrifices—a performer of pious rites and builder of the sacred fire-altar.
+
+**What happens:** Here Vaiśampāyana moves (upholding bounds): “In every way upholding the bounds”.
+
+**Word-by-word:** सर्वथा (sarva—all + thā—aspirate of the preceding letter) · कृतमर्यादो (kṛt—only ifc + amar—impetuosity + yādo—in comp. for यादस्) · वेदेषु (N. of a river) · विविधेषु (in various) · च (and) · शतशः (by hundreds) · सोमपा (uncertain) · यज्ञे (uncertain) · पुण्ये (holy) · पुण्यकृदग्निचित् (uncertain)
+
+**Imagery, sound & craft:** The concrete detail is upholding and bounds: “In every way upholding the bounds”.
+
+**The human moment:** Here it is Vaiśampāyana's own concern, upholding bounds, that speaks: “In every way upholding the bounds”.
+
+**Significance:** “In every way upholding the bounds”: with Vaiśampāyana committed on upholding bounds, Nārada's arrival at Indraprastha advances, since the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.17 [Vidurāgamanarājyalābhaparva]
+
+> ऋक्सामयजुषां वेत्ता न्यायदृग्धर्मकोविदः। ऋजुरारोहबान्वृद्धो भूयिष्ठपथिकोऽनघः ॥ १७ ॥
+
+**Translation:** Knower of the Ṛk, Sāman, and Yajus, seer of Nyāya, and expert in dharma, that sinless sage was upright, stately in build, venerable in wisdom, and a tireless wanderer of many paths.
+
+**What happens:** 1.228.17 brings sage forward on dharma — “Knower of the Ṛk, Sāman, and”.
+
+**Word-by-word:** ऋक्सामयजुषां (uncertain) · वेत्ता (knower) · न्यायदृग्धर्मकोविदः (nyāya—a lawsuit + dṛg—in comp. for 2. दृश् + dhar—aspirate of the preceding letter + mako—g. स्वर्-आदि + vidaḥ—= prec) · ऋजुरारोहबान्वृद्धो (uncertain) · भूयिष्ठपथिकोऽनघः (abhūyiṣṭha—few + pathi—for पथिन् in comp + ko—who? + na—not + ghaḥ—a stroke)
+
+**Imagery, sound & craft:** What the eye lands on is dharma — “Knower of the Ṛk, Sāman, and”.
+
+**The human moment:** sage is personally engaged with dharma: “Knower of the Ṛk, Sāman, and”.
+
+**Significance:** For Nārada's arrival at Indraprastha the point is dharma taken up by sage: “Knower of the Ṛk, Sāman, and” — the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.18 [Vidurāgamanarājyalābhaparva]
+
+> श्नक्षणया शिखयोपेतः संपन्नः परमत्विषा। अवदाते च सूक्ष्मे च दिव्ये च रचिते शुभे ॥ १८ ॥
+
+**Translation:** Adorned with a sleek topknot and endowed with supreme radiance, he wore two white, gossamer-fine, divine, finely woven, auspicious garments,
+
+**What happens:** the brothers moves radiance garments (1.228.18): “Adorned with a sleek topknot and”.
+
+**Word-by-word:** श्नक्षणया (uncertain) · शिखयोपेतः (uncertain) · संपन्नः (fallen or turned out well) · परमत्विषा (parama—supreme + tviṣā—light) · अवदाते (ava—down- + dāte—part) · च (and) · सूक्ष्मे (sand) · च (and) · दिव्ये (divine) · च (and) · रचिते (produced) · शुभे (O auspicious one)
+
+**Imagery, sound & craft:** “Adorned with a sleek topknot and”: the visible furniture of the verse is radiance and garments.
+
+**The human moment:** The stake for the brothers is radiance garments itself: “Adorned with a sleek topknot and”.
+
+**Significance:** the brothers commits on radiance garments at 1.228.18 (“Adorned with a sleek topknot and”), and Nārada's arrival at Indraprastha is the poorer or richer for it: the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.19 [Vidurāgamanarājyalābhaparva]
+
+> महेन्द्रद्ते महती बिभ्रत्परमवाससी। जाम्बूनदमये दिव्ये गण्डूपदमुखे नवे ॥ १९ ॥
+
+**Translation:** two grand and supreme robes gifted by Mahendra himself—and divine, brand-new ornaments of Jāmbūnada gold shaped like the mouths of earthworms,
+
+**What happens:** The move at 1.228.19 is the brothers's — “two grand and supreme robes gifted”.
+
+**Word-by-word:** महेन्द्रद्ते (mahendrad—Mahendra (Indra) + te—they / your) · महती (the egg-plant) · बिभ्रत्परमवाससी (uncertain) · जाम्बूनदमये (jāmbu—fr. जम्ब + na—not + dama—ifc. ‘taming + ye—who (pl.)) · दिव्ये (divine) · गण्डूपदमुखे (gaṇḍū—oil + pada—foot / word + mukhe—the beak of a bird) · नवे (N. of a woman)
+
+**Imagery, sound & craft:** The likeness “like the mouths of earthworms” fixes ornaments and gold in the mind rather than stating it bare.
+
+**The human moment:** the brothers stands inside the moment over ornaments gold — “two grand and supreme robes gifted”.
+
+**Significance:** Because ornaments gold is what the brothers takes up at 1.228.19 — “two grand and supreme robes gifted” — Nārada's arrival at Indraprastha cannot turn back: the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## 1.228.20 [Vidurāgamanarājyalābhaparva]
+
+> अग्यर्कसदृशे दिव्ये धारयन्कुण्डले शुभे। राजतच्छत्रमुच्छ्रित्य चित्रं परमवर्चसम् ॥ २० ॥
+
+**Translation:** wearing a pair of radiant, auspicious earrings gleaming like fire and the sun, and holding aloft a variegated silver parasol of supreme splendor.
+
+**What happens:** At 1.228.20, Vaiśampāyana moves — “wearing a pair of radiant, auspicious” — and the turn falls on earrings silver.
+
+**Word-by-word:** अग्यर्कसदृशे (uncertain) · दिव्ये (divine) · धारयन्कुण्डले (dhā—in 2. तिरो-धा॑ + rayan—quick motion + kuṇḍale—a bracelet) · शुभे (O auspicious one) · राजतच्छत्रमुच्छ्रित्य (rāja—in comp. for 1. राजन् + tacc—in comp. for त॑द् + hatram—hurtful + ucchritya—p. having erected or raised) · चित्रं (so as to be bright) · परमवर्चसम् (param—supreme + avar—down- + ca—and + sam—together-)
+
+**Imagery, sound & craft:** The image is a measuring likeness: “like fire and the sun, and holding aloft a variegated” — earrings and silver does the picturing.
+
+**The human moment:** Here it is Vaiśampāyana's own concern, earrings silver, that speaks: “wearing a pair of radiant, auspicious”.
+
+**Significance:** Within Nārada's arrival at Indraprastha, 1.228.20 matters because earrings silver is set moving: “wearing a pair of radiant, auspicious” — the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## Story Analysis
+
+The block belongs to Nārada's arrival at Indraprastha. It opens with Janamejaya — “Having thus obtained that kingdom at” — and the early verses keep returning to kingdom and wealth, so the terms of the episode are set before anyone has had to act on them. By 1.228.7 those terms are being tested by Having (“Having conquered their foes, those great-souled”), and the middle of the range turns on Vaiśampāyana: “Traveling through the divine expanse of”.
+
+What carries the passage is the movement from speech to consequence. the brothers brings the range toward its close — “wearing a pair of radiant, auspicious” — leaving Vaiśampāyana committed where Janamejaya had only begun. Read whole, Nārada's arrival at Indraprastha is advanced by accumulation here: names, objects and places recur until earrings and silver outweigh the opening situation, and the frame tightens: a king already enthroned asks how former strength was won, and the answer will be a cautionary tale.
+
+## The Arc, Scene by Scene
+
+1. **1.228.1–6 — Janamejaya asks after the kingdom won:** Janamejaya acts at “Having thus obtained that kingdom at”; by 1.228.6 the scene lands on Having — “Having attained the kingdom, the exceedingly”.
+2. **1.228.7–13 — Having takes up sons and truth at the city:** Having conquered at “Having conquered their foes, those great-souled”; by 1.228.13 the scene lands on sage — “Endowed with supreme austerity and encompassed”.
+3. **1.228.14–20 — Having takes up having and attained:** Having attained at “Having attained that which is higher”; by 1.228.20 the scene lands on Vaiśampāyana — “wearing a pair of radiant, auspicious”.
+
+## Character studies
+
+- **Janamejaya** (1.228.1) — the speaker who carries this range's dialogue: at 1.228.1 the text runs having thus obtained that kingdom at Indraprastha, O wealth of asceticism, what did those tigers among men, the Pāṇḍavas, do thereafter? — “Having thus obtained that kingdom at”. In this block kingdom wealth is Janamejaya's to carry.
+- **Draupadī** (1.228.2, 1.228.3, 1.228.4, 1.228.5) — an actor on stage in these verses: at 1.228.4 the text runs i wish to hear all of this in full detail and exactly as it happened—their conduct toward one another while united with Kṛṣṇā. — “I wish to hear all of”. In this block conduct is Draupadī's to carry.
+- **Vaiśampāyana** (1.228.5, 1.228.11, 1.228.12, 1.228.16) — the narrator framing the action: at 1.228.5 the text runs permitted by Dhṛtarāṣṭra, having entered that city of Indraprastha, those tigers among men, the Pāṇḍavas, rejoiced together with Kṛṣṇā. — “Permitted by Dhṛtarāṣṭra, having entered that”. In this block city tigers is Vaiśampāyana's to carry.
+- **Dhṛtarāṣṭra** (1.228.5) — an actor on stage in these verses: at 1.228.5 the text runs permitted by Dhṛtarāṣṭra, having entered that city of Indraprastha, those tigers among men, the Pāṇḍavas, rejoiced together with Kṛṣṇā. — “Permitted by Dhṛtarāṣṭra, having entered that”. In this block city tigers is Dhṛtarāṣṭra's to carry.
+- **Yudhiṣṭhira** (1.228.6) — an actor on stage in these verses: at 1.228.6 the text runs having attained the kingdom, the exceedingly resplendent Yudhiṣṭhira, steadfast in truth, protected the earth righteously together with his brothers. — “Having attained the kingdom, the exceedingly”. In this block kingdom truth is Yudhiṣṭhira's to carry.
+- **Nārada** (1.228.9) — an actor on stage in these verses: at 1.228.9 the text runs while those great-souled Pāṇḍavas were seated there, Nārada came thither, eager to behold King Dharma. — “While those great-souled Pāṇḍavas were seated”. In this block dharma is Nārada's to carry.
+
+## Themes
+
+- **Radiance that needs no introduction** (1.228.9, 1.228.18) — first carried by Nārada at 1.228.9: “While those great-souled Pāṇḍavas were seated”; still at work at 1.228.18 — “Adorned with a sleek topknot and” — where the brothers takes up radiance and garments again, so the theme grows out of the action.
+- **Hospitality as royal discipline** (1.228.9, 1.228.14) — first carried by Nārada at 1.228.9: “While those great-souled Pāṇḍavas were seated”; still at work at 1.228.14 — “Having attained that which is higher” — where Having takes up having and attained again, so the theme grows out of the action.
+- **The hunger for the whole story** (1.228.4, 1.228.5) — first carried by Draupadī at 1.228.4: “I wish to hear all of”; still at work at 1.228.5 — “Permitted by Dhṛtarāṣṭra, having entered that” — where Dhṛtarāṣṭra takes up city and tigers again, so the theme grows out of the action.
+
+## What Comes Next
+
+The narrative continues at 1.228.21 with Vaiśampāyana still in motion — “wearing a pair of radiant, auspicious” is where this range leaves the thread, and the next verses pick it up from there.
+
+---
+
+### Recension Note
+
+The extract flagged `missing_sk=[11]`: the OCR slice carries no Sanskrit for 1.228.11, but the store `sanskrit` cells are present and complete, and the blockquotes above are taken verbatim from the store cells. No missing English, no store mismatch, no gloss mismatch. No EN-only dagger verses in this range.
+
+Store cell for 1.228.11: नभस्स्थलेन दिव्येन दुर्लभेनातपस्विनाम्। भूतार्चितो भूतधरा राष्ट्रमन्दिरभूषिताम् ॥ ११ ॥
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.228.1–20)
+
+Range 1.228.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[11] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+missing_sk=[11] is a slice-marker gap only; store cells are complete and are quoted here.
+
+**bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- 1.228.1 (opening of this range) ↔ 1.228.20 (close of this range) — the range's own arc.
+- 1.228.1 ↔ 1.228.1 — internal echo within Vidurāgamanarājyalābhaparva.

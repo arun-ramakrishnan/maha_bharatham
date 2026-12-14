@@ -1,0 +1,314 @@
+# Khāṇḍavadāha 1.255.21–36 (Mandapāla Finds Jaritā and Agni Promises to Spare Her Children)
+
+> **Chain:** « prev · **1.255.21–36** · next » · thread: Khāṇḍavadāha
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 255, verses 21–36  
+**Sanskrit:** store cells verbatim (store255.txt)  
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped  
+**BORI CE:** BORI CE offset markers at 1.255.25, 1.255.35, 1.255.36 are recorded in the Recension Note.
+
+## Storyline
+
+The range opens at 1.255.21, where Mandapāla are placed before us in “beheld Agni approaching to burn down Khāṇḍava”. At 1.255.22 the movement begins with Agni: “Discerning Agni’s resolve and mindful of his own infant sons”. The first step, at 1.255.23, is the narration — “fearful before the mighty guardian of the world”. The turn comes at 1.255.28 with Agni: “they call you the rain-clouds hanging in the sky with flashes of lightning”. Midway, at 1.255.29, the pressure shifts: Agni — “flames issuing forth from you consume all creatures. O Jātavedas of great splendor”. By 1.255.30 the story has moved to the narration: “is ordained by your own action. By you the waters were created of old”. The final pressure, at 1.255.35, rests on Mandapāla: “Mandapāla said to the Bearer of Oblations: “As you burn down the Khāṇḍava forest”. The final pressure, at 1.255.36, rests on the narration: “he did not blaze up with any desire to burn them”.
+
+## 1.255.21 [Khāṇḍavadāha]
+
+> ततोऽग्निं खाण्डवं दग्धुमायान्तं दृष्टवानृषिः। मन्दपालश्चरंस्तस्मिन्वने लपितया सह ॥ २१ ॥
+
+**Translation:** Then the sage Mandapāla, wandering through that forest with Lapitā, beheld Agni approaching to burn down Khāṇḍava.
+
+**What happens:** Narration carries 1.255.21: Mandapāla — “Then the sage Mandapāla, wandering through that forest with” — with the circumstance “Then the sage Mandapāla, wandering through that forest with Lapitā, beheld Agni approaching to burn …” setting the stage.
+
+**Word-by-word:** ततोऽग्निं (uncertain) · खाण्डवं (the Khāṇḍava forest) · दग्धुमायान्तं (to burn (f. nom. / instr. sg.) + they go (acc. sg.)) · दृष्टवानृषिः (seen + or (acc. sg. (sandhi)) + the seer) · मन्दपालश्चरंस्तस्मिन्वने (uncertain) · लपितया (Lapitā (by (instr. f.))) · सह (with)
+
+**Imagery, sound & craft:** Imagery at 1.255.21 gathers around “through that forest with Lapitā, beheld Agni approaching”: the lay of the land is what the eye is asked to rest on.
+
+**The human moment:** The moment at 1.255.21 belongs to Mandapāla: “Then the sage Mandapāla, wandering through that forest with” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** 1.255.21 is not self-contained: its “Then the sage Mandapāla, wandering through that forest with” is answered and developed at 1.255.22 in “Discerning Agni’s resolve and mindful of his own”.
+
+## 1.255.22 [Khāṇḍavadāha]
+
+> तं संकल्पं विदित्वाग्र्ात्वा पुत्रांश्च बालकान्। सोऽभितुष्टाव विप्र्षित्राह्मणो जातवेदसम् ॥ २२ ॥
+
+**Translation:** Discerning Agni’s resolve and mindful of his own infant sons, that Brāhmaṇa seer among sages praised Jātavedas,
+
+**What happens:** The verse (1.255.22) shows Agni in action — “Discerning Agni’s resolve and mindful of his own infant” — in the circumstance “Discerning Agni’s resolve and mindful of his own infant sons, that Brāhmaṇa seer among sages …”.
+
+**Word-by-word:** तं (him / that) · संकल्पं (uncertain) · विदित्वाग्र्ात्वा (uncertain) · पुत्रांश्च (uncertain) · बालकान् (child + who? (f.) (acc. sg. (sandhi))) · सोऽभितुष्टाव (uncertain) · विप्र्षित्राह्मणो (uncertain) · जातवेदसम् (Jātavedas (Agni) (acc. sg.))
+
+**Imagery, sound & craft:** The verse's picture at 1.255.22 rests on the concrete phrase “Discerning Agni’s resolve and mindful of his own”, held against “Discerning Agni’s resolve and mindful of his own infant sons”.
+
+**The human moment:** The moment at 1.255.22 belongs to Agni: “Discerning Agni’s resolve and mindful of his own infant” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** After 1.255.22 — “Discerning Agni’s resolve and mindful of his own infant” — the next verse (1.255.23) takes up “speaking on behalf of his sons, fearful before”, so this verse earns its place as preparation.
+
+## 1.255.23 [Khāṇḍavadāha]
+
+> पुत्रान्प्रतिवदन्भीतो लोकपालं महौजसम् ॥ २३ ॥
+
+**Translation:** speaking on behalf of his sons, fearful before the mighty guardian of the world.
+
+**What happens:** 1.255.23 proceeds by report: “speaking on behalf of his sons, fearful before the mighty guardian of the world”, crystallised in “speaking on behalf of his sons, fearful before the”.
+
+**Word-by-word:** पुत्रान्प्रतिवदन्भीतो (sons (acc.) + back / toward + say! (acc. sg. (sandhi)) + f. fear (voc. / m. nom. sg.)) · लोकपालं (world-guardian (acc.)) · महौजसम् (n. great might or power (acc. sg.))
+
+**Imagery, sound & craft:** 1.255.23 works mainly through speech and report: “speaking on behalf of his sons, fearful before” is a spoken picture, and its force is in the saying rather than in simile.
+
+**The human moment:** The human moment at 1.255.23: the narration before the reader — “speaking on behalf of his sons, fearful before the” — where the fear is stated outright, so the stakes behind the words are unmistakable.
+
+**Significance:** After 1.255.23 — “speaking on behalf of his sons, fearful before the” — the next verse (1.255.24) takes up “O Agni, you are the mouth of all”, so this verse earns its place as preparation.
+
+## 1.255.24 [Khāṇḍavadāha]
+
+> त्वमग्ने सर्वलोकानां मुखं त्वमसि हव्यवाट् ॥ २४ ॥
+
+**Translation:** Mandapāla said: “O Agni, you are the mouth of all the worlds; you are the bearer of oblations!
+
+**What happens:** In 1.255.24, Mandapāla said to Agni, and the line that matters is “O Agni, you are the mouth of all the”.
+
+**Word-by-word:** त्वमग्ने (you + O Agni) · सर्वलोकानां (m. the whole world (gen. pl.)) · मुखं (face) · त्वमसि (you + f. N. of a river) · हव्यवाट् (the oblation-carrier (Agni))
+
+**Imagery, sound & craft:** The image-field of 1.255.24 is verbal: “O Agni, you are the mouth of all” summons the scene by statement, not by figure.
+
+**The human moment:** At 1.255.24 the exchange is concrete: Mandapāla's “O Agni, you are the mouth of all the” to Agni carries a request, assurance, or claim that the other must meet.
+
+**Significance:** 1.255.24 matters because “O Agni, you are the mouth of all the” sets up 1.255.25, where the narrative enter(s) with “Hidden within all living beings you move, O”: the episode's next step is already implied here.
+
+## 1.255.25 [Khāṇḍavadāha]
+
+> त्वमन्तः सर्वभूतानां गूढश्वरसि पावक। त्वामेकमाहुः कवयस्त्वामाहुस्तिविधं पुनः ॥ २५ ॥
+
+**Translation:** Hidden within all living beings you move, O Purifier. The seers call you One, and again they call you Threefold;
+
+**What happens:** Narration carries 1.255.25: the narration — “move, O Purifier. The seers call you One, and” — with the circumstance “Hidden within all living beings you move, O Purifier. The seers call you One, and …” setting the stage.
+
+**Word-by-word:** त्वमन्तः (you + m. the pin of an axle tree (than / from (abl.))) · सर्वभूतानां (of all beings) · गूढश्वरसि (uncertain) · पावक (fire (Pāvaka)) · त्वामेकमाहुः (uncertain) · कवयस्त्वामाहुस्तिविधं (uncertain) · पुनः (again)
+
+**Imagery, sound & craft:** The image-field of 1.255.25 is verbal: “Hidden within all living beings you move, O” summons the scene by statement, not by figure.
+
+**The human moment:** The moment at 1.255.25 belongs to the figures of the verse: “move, O Purifier. The seers call you One, and” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** After 1.255.25 — “move, O Purifier. The seers call you One, and” — the next verse (1.255.26) takes up “having divided you eightfold, the sages appointed you”, so this verse earns its place as preparation.
+
+## 1.255.26 [Khāṇḍavadāha]
+
+> त्वामष्टधा कल्पयित्वा यज्ञवाहमकल्पयन्। त्वया विश्वमिदं सृष्टं वदन्ति परमर्षयः ॥ २६ ॥
+
+**Translation:** having divided you eightfold, the sages appointed you the carrier of sacrifice. The supreme seers declare that this entire universe was created by you;
+
+**What happens:** At 1.255.26 the telling itself moves: “having divided you eightfold, the sages appointed you the”; what has happened is “having divided you eightfold, the sages appointed you the carrier of sacrifice. The supreme seers …”.
+
+**Word-by-word:** त्वामष्टधा (uncertain) · कल्पयित्वा (uncertain) · यज्ञवाहमकल्पयन् (uncertain) · त्वया (by you) · विश्वमिदं (f. the earth (acc. sg.) + this) · सृष्टं (f. a kind of medicinal plant (acc. sg.)) · वदन्ति (they say) · परमर्षयः (the great seers)
+
+**Imagery, sound & craft:** 1.255.26 offers no elaborate figure; “having divided you eightfold, the sages appointed you” is plainly pictured, and the plainness is the effect.
+
+**The human moment:** The moment at 1.255.26 belongs to the figures of the verse: “having divided you eightfold, the sages appointed you the” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** After 1.255.26 — “having divided you eightfold, the sages appointed you the” — the next verse (1.255.27) takes up “without you, O Offerer-eater, the whole world would”, so this verse earns its place as preparation.
+
+## 1.255.27 [Khāṇḍavadāha]
+
+> त्वद्ते हि जगत्कृत्त्रं सद्यो नश्येन्द्धुताशन। तुभ्यं कृत्वा नमो विप्राः स्वकर्मविजितां गतिम् ॥ २७ ॥
+
+**Translation:** without you, O Offerer-eater, the whole world would perish in an instant. Bowing in homage to you, Brāhmaṇas attain the eternal goal won by their own deeds,
+
+**What happens:** The verse (1.255.27) shows the narration in action — “you, O Offerer-eater, the whole world would perish in” — in the circumstance “without you, O Offerer-eater, the whole world would perish in an instant. Bowing in homage …”.
+
+**Word-by-word:** त्वद्ते (uncertain) · हि (for / indeed) · जगत्कृत्त्रं (uncertain) · सद्यो (uncertain) · नश्येन्द्धुताशन (uncertain) · तुभ्यं (uncertain) · कृत्वा (having done) · नमो (m. pasture-ground (voc. / m. nom. sg.)) · विप्राः (sages) · स्वकर्मविजितां (own + not / un- + deed + apart / very + conquered (acc. sg.)) · गतिम् (uncertain)
+
+**Imagery, sound & craft:** The image-field of 1.255.27 is verbal: “without you, O Offerer-eater, the whole world would” summons the scene by statement, not by figure.
+
+**The human moment:** The moment at 1.255.27 belongs to the figures of the verse: “you, O Offerer-eater, the whole world would perish in” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** The verse (1.255.27) plants what 1.255.28 harvests: “you, O Offerer-eater, the whole world would perish in” gives way to “together with their wives and sons as well”, and the cause and effect are visible.
+
+## 1.255.28 [Khāṇḍavadāha]
+
+> गच्छन्ति सह पत्नीभिः सुतैरपि च शाश्वतीम्। त्वामग्ने जलदानाहुः खेविषक्तान्सविद्युतः ॥ २८ ॥
+
+**Translation:** together with their wives and sons as well. O Agni, they call you the rain-clouds hanging in the sky with flashes of lightning;
+
+**What happens:** At 1.255.28 the telling itself moves: “well. O Agni, they call you the rain-clouds hanging”; what has happened is “together with their wives and sons as well. O Agni, they call you the rain-clouds …”.
+
+**Word-by-word:** गच्छन्ति (they go) · सह (with) · पत्नीभिः (wife (instr. pl.)) · सुतैरपि (uncertain) · च (and) · शाश्वतीम् (eternal (acc. f.)) · त्वामग्ने (you (acc.) + O Agni) · जलदानाहुः (uncertain) · खेविषक्तान्सविद्युतः (uncertain)
+
+**Imagery, sound & craft:** Sound and sight meet in 1.255.28 at “you the rain-clouds hanging in the sky with”: the water set against the flames carries the verse's sensory weight.
+
+**The human moment:** 1.255.28 has no speaker to lean on: the pathos is in Agni and the words “well. O Agni, they call you the rain-clouds hanging”.
+
+**Significance:** After 1.255.28 — “well. O Agni, they call you the rain-clouds hanging” — the next verse (1.255.29) takes up “flames issuing forth from you consume all creatures”, so this verse earns its place as preparation.
+
+## 1.255.29 [Khāṇḍavadāha]
+
+> दहन्ति सर्वभूतानि त्वत्तो निष्क्रम्य हेतयः। जातवेदस्त्वयैवेदं विश्वं सृष्टं महाद्युते ॥ २९ ॥
+
+**Translation:** flames issuing forth from you consume all creatures. O Jātavedas of great splendor, by you alone was this universe brought forth;
+
+**What happens:** At 1.255.29 the telling itself moves: “creatures. O Jātavedas of great splendor, by you alone”; what has happened is “flames issuing forth from you consume all creatures. O Jātavedas of great splendor, by you …”.
+
+**Word-by-word:** दहन्ति (uncertain) · सर्वभूतानि (all + beings) · त्वत्तो (uncertain) · निष्क्रम्य (uncertain) · हेतयः (weapons (acc.)) · जातवेदस्त्वयैवेदं (uncertain) · विश्वं (f. the earth (acc. sg.)) · सृष्टं (f. a kind of medicinal plant (acc. sg.)) · महाद्युते (great + f. splendour (loc. sg.))
+
+**Imagery, sound & craft:** The verse's picture at 1.255.29 rests on the concrete phrase “flames issuing forth from you consume all creatures”, held against “by you alone was this universe brought forth”.
+
+**The human moment:** At 1.255.29 Agni stands at the centre of “creatures. O Jātavedas of great splendor, by you alone”; the feeling of the verse comes from the circumstance “flames issuing forth from you consume all creatures. O Jātavedas of great splendor, by you …”.
+
+**Significance:** The significance of 1.255.29 is its forward pull: from “creatures. O Jātavedas of great splendor, by you alone” the parva moves directly to 1.255.30 (“every creature, moving and unmoving, is ordained by”).
+
+## 1.255.30 [Khāṇḍavadāha]
+
+> तवैव कर्मविहितं भूतं सर्वं चराचरम्। त्वयापो विहिताः पूर्वं त्वयि सर्वमिदं जगत् ॥ ३० ॥
+
+**Translation:** every creature, moving and unmoving, is ordained by your own action. By you the waters were created of old, and in you abides this entire universe.
+
+**What happens:** 1.255.30 is narrated action rather than speech: “every creature, moving and unmoving, is ordained by your”, unfolding as “every creature, moving and unmoving, is ordained by your own action. By you the waters …”.
+
+**Word-by-word:** तवैव (your + like) · कर्मविहितं (deed + f. procedure (acc. sg.)) · भूतं (a being / what has been) · सर्वं (all / everything) · चराचरम् (and + not / un- + m. the sun (f. nom. / instr. sg.) + and + not / un- + m. the sun (acc. sg.)) · त्वयापो (uncertain) · विहिताः (f. procedure (pl.)) · पूर्वं (before) · त्वयि (in you) · सर्वमिदं (all (acc. sg.) + this) · जगत् (world)
+
+**Imagery, sound & craft:** Sound and sight meet in 1.255.30 at “you the waters were created of old, and”: the water set against the flames carries the verse's sensory weight.
+
+**The human moment:** At 1.255.30 the figures of the verse stands at the centre of “every creature, moving and unmoving, is ordained by your”; the feeling of the verse comes from the circumstance “every creature, moving and unmoving, is ordained by your own action. By you the waters …”.
+
+**Significance:** The verse (1.255.30) plants what 1.255.31 harvests: “every creature, moving and unmoving, is ordained by your” gives way to “In you offerings to the gods and to”, and the cause and effect are visible.
+
+## 1.255.31 [Khāṇḍavadāha]
+
+> त्वयि हव्यं च कव्यं च यथावत्संप्रतिष्ठितम्। त्वमेव दहनो देव त्वं धाता त्वं बृहस्पतिः ॥ ३१ ॥
+
+**Translation:** In you offerings to the gods and to the ancestors are duly established. You alone, O god, are the Burner; you are Dhātṛ, you are Bṛhaspati;
+
+**What happens:** What happens at 1.255.31: “In you offerings to the gods and to the” — the narration presents the narration amid “In you offerings to the gods and to the ancestors are duly established. You alone, …”.
+
+**Word-by-word:** त्वयि (in you) · हव्यं (oblation (acc.)) · च (and) · कव्यं (uncertain) · च (and) · यथावत्संप्रतिष्ठितम् (as + a son (acc. sg.) + established (acc.)) · त्वमेव (you indeed) · दहनो (f. N. of part of the moon's course (voc. / m. nom. sg.)) · देव (god) · त्वं (you) · धाता (m. layer (f. nom. / instr. sg.)) · त्वं (you) · बृहस्पतिः (uncertain)
+
+**Imagery, sound & craft:** At 1.255.31 the craft lies in arrangement — “In you offerings to the gods and to” set against “you are Bṛhaspati” gives the verse its contour.
+
+**The human moment:** 1.255.31 has no speaker to lean on: the pathos is in the figures of the verse and the words “In you offerings to the gods and to the”.
+
+**Significance:** The significance of 1.255.31 is its forward pull: from “In you offerings to the gods and to the” the parva moves directly to 1.255.32 (“you are the twin Aśvins, Yama, Mitra, Soma”).
+
+## 1.255.32 [Khāṇḍavadāha]
+
+> त्वमश्विनौ यमौ मित्रः सोमस्त्वमसि चानिलः ॥ ३२ ॥
+
+**Translation:** you are the twin Aśvins, Yama, Mitra, Soma, and you are Anila the Wind.”
+
+**What happens:** At 1.255.32 the telling itself moves: “you are the twin Aśvins, Yama, Mitra, Soma, and”; what has happened is “you are the twin Aśvins, Yama, Mitra, Soma, and you are Anila the Wind”.
+
+**Word-by-word:** त्वमश्विनौ (you + horse (loc. sg.) + not (loc. sg.)) · यमौ (whom (du. (nom./acc.))) · मित्रः (N. of an Āditya (m. nom. sg.)) · सोमस्त्वमसि (uncertain) · चानिलः (and + not / un- + m. ‘a descendant of Anila ’ (m. nom. sg.))
+
+**Imagery, sound & craft:** At 1.255.32 the craft lies in arrangement — “you are the twin Aśvins, Yama, Mitra, Soma” set against “and you are Anila the Wind” gives the verse its contour.
+
+**The human moment:** The human moment at 1.255.32 is carried by the figures of the verse: “you are the twin Aśvins, Yama, Mitra, Soma, and” — the verse lets the situation speak through what is done and undergone.
+
+**Significance:** 1.255.32 matters because “you are the twin Aśvins, Yama, Mitra, Soma, and” sets up 1.255.33, where Mandapāla enter(s) with “Thus praised by Mandapāla on that occasion, the”: the episode's next step is already implied here.
+
+## 1.255.33 [Khāṇḍavadāha]
+
+> एवं स्तुतस्तदा तेन मन्दपालेन पावकः ॥ ३३ ॥
+
+**Translation:** Vaiśampāyana said: Thus praised by Mandapāla on that occasion, the Fire-god
+
+**What happens:** The verse (1.255.33) shows Mandapāla in action — “Thus praised by Mandapāla on that occasion, the Fire-god” — in the circumstance “Thus praised by Mandapāla on that occasion, the Fire-god”.
+
+**Word-by-word:** एवं (thus) · स्तुतस्तदा (uncertain) · तेन (by him / thereby) · मन्दपालेन (Mandapāla (the sage) (by (instr.))) · पावकः (Pāvaka (Agni))
+
+**Imagery, sound & craft:** Imagery at 1.255.33 gathers around “occasion, the Fire-god”: the burning itself is what the eye is asked to rest on.
+
+**The human moment:** The human moment at 1.255.33 is carried by Mandapāla: “Thus praised by Mandapāla on that occasion, the Fire-god” — the verse lets the situation speak through what is done and undergone.
+
+**Significance:** The verse (1.255.33) plants what 1.255.34 harvests: “Thus praised by Mandapāla on that occasion, the Fire-god” gives way to “was well pleased with that sage of boundless”, and the cause and effect are visible.
+
+## 1.255.34 [Khāṇḍavadāha]
+
+> तुतोष तस्य नृपते मुनेरमिततेजसः। उवाच चैनं प्रीतात्मा किमिष्टं करवाणि ते ॥ ३४ ॥
+
+**Translation:** was well pleased with that sage of boundless radiance, O king, and spoke to him with a gratified heart: “What wish shall I fulfill for you?”
+
+**What happens:** The verse (1.255.34) shows the narration in action — “was well pleased with that sage of boundless radiance” — in the circumstance “was well pleased with that sage of boundless radiance, O king, and spoke to him …”.
+
+**Word-by-word:** तुतोष (he was pleased) · तस्य (of him / its) · नृपते (m. ‘lord of men’ (loc. sg.)) · मुनेरमिततेजसः (uncertain) · उवाच (said) · चैनं (and him (acc.)) · प्रीतात्मा (uncertain) · किमिष्टं (what? / why? + f. N. of a plant (acc. sg.)) · करवाणि (what shall I do? (1sg opt.)) · ते (they / your)
+
+**Imagery, sound & craft:** At 1.255.34 the craft lies in arrangement — “was well pleased with that sage of boundless” set against “was well pleased with that sage of boundless radiance” gives the verse its contour.
+
+**The human moment:** At 1.255.34 one person's joy is laid bare: “was well pleased with that sage of boundless radiance” (narration speaking).
+
+**Significance:** 1.255.34 matters because “was well pleased with that sage of boundless radiance” sets up 1.255.35, where Mandapāla enter(s) with “With palms joined in reverence, Mandapāla said to”: the episode's next step is already implied here.
+
+## 1.255.35 [Khāṇḍavadāha]
+
+> प्रदहन्खाण्डवं दावं मम पुत्रान्विसर्जय ॥ ३५ ॥
+
+**Translation:** With palms joined in reverence, Mandapāla said to the Bearer of Oblations: “As you burn down the Khāṇḍava forest, spare my sons!”
+
+**What happens:** Narration carries 1.255.35: Mandapāla — “With palms joined in reverence, Mandapāla said to the” — with the circumstance “With palms joined in reverence, Mandapāla said to the Bearer of Oblations: “As you burn …” setting the stage.
+
+**Word-by-word:** प्रदहन्खाण्डवं (uncertain) · दावं (forest-fire) · मम (my) · पुत्रान्विसर्जय (sons (acc.) + apart / very + m. one who emits or lets go + who / which)
+
+**Imagery, sound & craft:** 1.255.35 paints with “the Khāṇḍava forest, spare my sons!”; the forest there is the verse's visual anchor.
+
+**The human moment:** At 1.255.35 Mandapāla stands at the centre of “With palms joined in reverence, Mandapāla said to the”; the feeling of the verse comes from the circumstance “With palms joined in reverence, Mandapāla said to the Bearer of Oblations: “As you burn …”.
+
+**Significance:** Read 1.255.35 as the hinge before 1.255.36: “With palms joined in reverence, Mandapāla said to the” leaves the story pointed at “and for that reason, when the time came”, and the pressure carries over.
+
+## 1.255.36 [Khāṇḍavadāha]
+
+> तथेति तत्प्रतिश्रुत्य भगवान्हव्यवाहनः। खाण्डवे तेन काले न प्रजज्वाल दिधक्षया ॥ ३६ ॥
+
+**Translation:** “So be it,” promised the blessed Bearer of Oblations; and for that reason, when the time came in Khāṇḍava, he did not blaze up with any desire to burn them.
+
+**What happens:** What happens at 1.255.36: “and for that reason, when the time came in” — the narration presents the narration amid “So be it,” promised the blessed Bearer of Oblations; and for that reason, when the …”.
+
+**Word-by-word:** तथेति (‘so be it’) · तत्प्रतिश्रुत्य (that + f. an echo + who / which) · भगवान्हव्यवाहनः (uncertain) · खाण्डवे (in Khāṇḍava (loc.)) · तेन (by him / thereby) · काले (at the time) · न (not) · प्रजज्वाल (uncertain) · दिधक्षया (f. desire to burn (by (instr. f.)))
+
+**Imagery, sound & craft:** 1.255.36 paints with “did not blaze up with any desire to”; the blaze there is the verse's visual anchor.
+
+**The human moment:** The moment at 1.255.36 belongs to the figures of the verse: “and for that reason, when the time came in” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** 1.255.36 matters as a terminus: “and for that reason, when the time came in” completes the thread taken up at the range's opening.
+
+---
+
+## Story Analysis
+
+The movement of 1.255.21–36 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “beheld Agni approaching to burn down Khāṇḍava”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘son’ (1.255.22, 1.255.23, 1.255.28, 1.255.35…); ‘burn’ (1.255.21, 1.255.31, 1.255.35, 1.255.36); ‘forest’ (1.255.21, 1.255.35). They are not decorative repeats — each recurrence changes the stakes, from “by you alone was this universe brought forth” at the midpoint to “he did not blaze up with any desire to burn them” at the close. Structurally the range does one thing: it moves from “beheld Agni approaching to burn down Khāṇḍava” to “he did not blaze up with any desire to burn them”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “those Śārṅgaka chicks were plunged into deep distress”.
+
+## The Arc, Scene by Scene
+
+1. **Mandapāla and Lapitā (1.255.21–1.255.25)** — Mandapāla and Lapitā in the Khāṇḍava: the movement runs to “Hidden within all living beings you move” — what changes is the position from which the next step is taken.
+2. **Agni (1.255.26–1.255.30)** — Scene: Agni in the sacrifice; the decisive words are “is ordained by your own action. By you the waters were created of old”.
+3. **the figures of this movement (1.255.31–1.255.32)** — the figures of this movement: the movement runs to “and you are Anila the Wind” — what changes is the position from which the next step is taken.
+4. **Mandapāla (1.255.33–1.255.36)** — Scene: Mandapāla in the hall; the decisive words are “he did not blaze up with any desire to burn them”.
+
+## Character studies
+
+- **Agni** (1.255.21, 1.255.22, 1.255.24, 1.255.28, 1.255.29) — present at the range's turning points; at 1.255.29 the decisive span is “flames issuing forth from you consume all creatures. O Jātavedas of great splendor”.
+- **Mandapāla** (1.255.21, 1.255.24, 1.255.33, 1.255.35) — acts and is acted on across these verses; 1.255.35 shows the role plainly: “Mandapāla said to the Bearer of Oblations: “As you burn down the Khāṇḍava forest”.
+- **Lapitā** (1.255.21) — named where the action bites; the closing instance (1.255.21) reads “beheld Agni approaching to burn down Khāṇḍava”.
+
+## Themes
+
+- **Feeding a god's hunger** (1.255.24, 1.255.26, 1.255.27, 1.255.29 …) — evidence at 1.255.29: “flames issuing forth from you consume all creatures. O Jātavedas of great splendor”; fire must be fed, and feeding it has consequences that outlast the rite.
+- **Birth and lineage** (1.255.22, 1.255.23, 1.255.28, 1.255.35 …) — evidence at 1.255.28: “they call you the rain-clouds hanging in the sky with flashes of lightning”; the verses register who is born and to whom — lineage is the range's quiet accounting.
+- **Sacrifice and its cost** (1.255.24, 1.255.26, 1.255.31, 1.255.35 …) — evidence at 1.255.31: “you are Bṛhaspati”; the rite is shown with its priests, gifts, and duration — and its price.
+- **Parents shielding children** (1.255.22, 1.255.23, 1.255.28, 1.255.35) — evidence at 1.255.28: “they call you the rain-clouds hanging in the sky with flashes of lightning”; the young are sheltered at personal risk; protection is the range's moral centre.
+- **The forest surveyed and entered** (1.255.21, 1.255.35) — evidence at 1.255.35: “With palms joined in reverence”; the wild tract is sized up before it is used; description precedes possession.
+
+## What Comes Next
+
+The parva continues into “those Śārṅgaka chicks were plunged into deep distress” — the thread left by 1.255.36 (“he did not blaze up with any desire to burn them”) is picked up there, with the consequences of this range still in force.
+
+---
+
+### Recension Note
+
+The Sanskrit is quoted verbatim from store255.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.255.25 (1.220.20), 1.255.35 (1.220.28), 1.255.36 (1.220.29); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.255.21–36)
+
+Range 1.255.21–36 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+gaps: none
+**bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
+**Resonances:**
+- 1.255.24 ↔ 1.255.32 — shared phrase “you are the”.

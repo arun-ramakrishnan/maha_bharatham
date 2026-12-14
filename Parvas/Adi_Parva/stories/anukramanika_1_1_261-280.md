@@ -30,7 +30,7 @@
 
 **What happens:** Sañjaya completes his list: Devāhvaya, Supratima, Supratīka, Bṛhadratha; Mahotsāha, Vinītātman, Sukratu, and Nala of Niṣadha.
 
-**Word-by-word:** *devāhvayaḥ* — "he whose invocation is divine" (also a name for Yayāti's line); *sukratuḥ* — "of good rite/intention"; *naiṣadho nalaḥ* — Nala the Niṣadha king (famous from the Nala tale).
+**Word-by-word:** देवाह्वयः (nom. sg. m. — whose invocation is divine: देव + आह्वय) · सुप्रतिमः (nom. sg. m. — Supratima) · सुप्रतीकः (printed सुप्रतीको; nom. sg. m. — Supratīka) · बृहद्रथः (nom. sg. m. — Bṛhadratha) · महोत्साहः (nom. sg. m. — Mahotsāha) · विनीतात्मा (nom. sg. m. — of disciplined self: विनीत + आत्मन्) · सुक्रतुः (nom. sg. m. — of good rite or intention: सु + क्रतु) · नैषधः (nom. sg. m. — the king of Niṣadha) · नलः (nom. sg. m. — Nala)
 
 **Imagery, sound & craft:** A litany of proper names in śloka cadence — the grammar is minimal, the effect cumulative: each name is a small monument in sound. These are not just names; they are entire destinies compressed into two pādas each, and the listener who knows the epic hears in each a whole story.
 
@@ -48,7 +48,7 @@
 
 **What happens:** Satyavrata, Śāntabhaya, Sumitra, mighty Subala; Jānujaṅgha, Anaraṇya, Arka, Priyabhṛtya, Śucivrata.
 
-**Word-by-word:** *śāntabhayaḥ* — "he whose fear is pacified"; *priyabhṛtyaḥ* — "dear to his servants".
+**Word-by-word:** सत्यव्रतः (nom. sg. m. — Satyavrata) · शान्तभयः (nom. sg. m. — whose fear is pacified: शान्त + भय) · सुमित्रः (nom. sg. m. — Sumitra) · सुबलः (nom. sg. m. — Subala) · प्रभुः (nom. sg. m. — the lord) · जानुजङ्गः (printed जानुजङ्गो; nom. sg. m. — Jānujaṅga) · अनरण्यः (printed अनरण्यो; nom. sg. m. — Anaraṇya) · अर्कः (nom. sg. m. — Arka) · प्रियभृत्यः (nom. sg. m. — dear to his servants: प्रिय + भृत्य) · शुचिनतः (printed शुचिन्नतः; nom. sg. m. — of pure humility: शुचि + नत)
 
 **Imagery, sound & craft:** The names themselves are virtues: *satya-vrata* (truth-vow), *śānta-bhaya* (tranquil-dread). The catalog is also a moral taxonomy — and each epithet-name asks: were these qualities enough? The answer is coming.
 
@@ -66,7 +66,7 @@
 
 **What happens:** Balabandhu, Nirāmarda, Ketuśṛṅga, Bṛhadbala; Dhṛṣṭaketu, Bṛhatketu, Dīptaketu, Nirāmaya.
 
-**Word-by-word:** *nirāmardaḥ* — "crushing enemies"; *dīptaketuḥ* — "of blazing banner".
+**Word-by-word:** बलबन्धुः (nom. sg. m. — Balabandhu) · निरामर्दः (nom. sg. m. — crushing enemies; Nirāmarda) · केतुशृङ्गः (printed केतुशृङ्गो; nom. sg. m. — Ketuśṛṅga) · बृहद्धलः (nom. sg. m. — Bṛhaddhala) · धृष्टकेतुः (nom. sg. m. — Dhṛṣṭaketu) · बृहत्केतुः (nom. sg. m. — Bṛhatketu) · दीप्तकेतुः (nom. sg. m. — of blazing banner: दीप्त + केतु) · निरामयः (nom. sg. m. — free of disease: निर् + आमय)
 
 **Imagery, sound & craft:** Sound-play: *-ketu* appears three times (Bṛhatketu, Dīptaketu, Ketuśṛṅga), an almost musical family rhyme. Three ketu-kings — banners blazing, banners great, banners as horns — then the quiet cessation of the list.
 
@@ -84,7 +84,7 @@
 
 **What happens:** Avikṣit, Capala, Dhūrta, Kṛtabandhu, Dṛḍheṣudhi; Mahāpurāṇasaṃbhāvya, Pratyaṅga, Parahan, Śruti.
 
-**Word-by-word:** *dṛḍheṣudhiḥ* — "of firm arrow-case"; *mahāpurāṇasaṃbhāvyaḥ* — "worthy of the great Purāṇas" (BORI CE separates this into two kings: Mahāpurāṇa and Saṃbhāvya).
+**Word-by-word:** अविक्षिद्रपलः (printed अविक्षिद्यपलो; nom. sg. m. — Avikṣidrapala) · धूर्तः (nom. sg. m. — Dhūrta) · कृतबन्धुः (nom. sg. m. — Kṛtabandhu) · दृढेषुधिः (nom. sg. m. — of firm arrow-case: दृढ + इषुधि) · महापुराणसंभाव्यः (nom. sg. m. — worthy of the great Purāṇas: महापुराण + संभाव्य; BORI CE splits into two kings Mahāpurāṇa and Saṃbhāvya) · प्रत्यङ्गः (printed प्रत्यङ्गो; nom. sg. m. — Pratyaṅga) · परहा (nom. sg. m. — foe-slaying: पर + हन्) · श्रुतिः (nom. sg. f./m. — Śruti)
 
 **Imagery, sound & craft:** The name *prady-aṅgaḥ* is almost an architectural term. The piling up hints at a tradition that cannot be fully enumerated: the poet himself flags that he is rounding off; then comes the famous couplet of the *padmas*.
 
@@ -101,7 +101,7 @@
 
 **What happens:** "These and other kings besides, by hundreds and by thousands, are heard of in tradition — by hundreds more, and are reckoned even by padmas."
 
-**Word-by-word:** *śataśo 'tha sahasraśaḥ* — "by hundreds and by thousands"; *saṅkhyātāś caiva padmaśaḥ* — "considered by the count of *padmas*" (a *padma* = a thousand crores, i.e., ten billion).
+**Word-by-word:** एते (nom. pl. m. of एतद् — these) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · च (indecl. — and) · राजानः (nom. pl. m. — kings) · शतशः (indecl. — by hundreds) · अथ (indecl. — then) · सहस्रशः (indecl. — by thousands) · श्रूयन्ते (pass. pres. 3 pl. of √श्रु — are heard) · शतशः (indecl. — by hundreds) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · सङ्ख्याताः (pp. nom. pl. m. of सम् + √ख्या — counted) · च (indecl. — and) · एव (indecl. — indeed) · पद्मशः (indecl. — by padmas, a padma being ten billion)
 
 **Imagery, sound & craft:** The number escalates: hundreds → thousands → *padmas*. The catalog dissolves into the innumerable — this is the threshold where the poet lets go of names and opens onto the ocean of the forgotten.
 
@@ -119,7 +119,7 @@
 
 **What happens:** "Abandoning vast enjoyments, those wise and mighty monarchs — far greater than your sons — went to their destruction."
 
-**Word-by-word:** *hitvā suvipulān bhogān* — "having abandoned very vast enjoyments"; *buddhimanto mahābalāḥ* — "wise, of great strength"; *nidhanaṃ prāptāḥ* — "attained final destruction".
+**Word-by-word:** हित्वा (gerund of √हा — having abandoned) · सुविपुलान् (acc. pl. m. — very vast) · भोगान् (acc. pl. m. — enjoyments) · बुद्धिमन्तः (printed बुद्धिमन्तो; nom. pl. m. — wise) · महाबलाः (nom. pl. m. — of great strength) · राजानः (nom. pl. m. — kings) · निधनम् (acc. sg. n. — destruction) · प्राप्ताः (pp. nom. pl. m. of प्र + √आप — attained) · तव (gen. sg. — your) · पुत्रैः (instr. pl. m. — by sons) · अमहत्तरैः (printed अमहत्तरः; instr. pl. m. — not the mightiest)
 
 **Imagery, sound & craft:** The verb *nidhana* (final destruction) lands with the force of a verdict, not a fact. The roll-call of names suddenly becomes a roll-call of corpses — the list was never a list, it was an obituary.
 
@@ -137,7 +137,7 @@
 
 **What happens:** "Those whose wondrous deeds, valor, and generosity, whose nobility, faith in the moral order, truth, purity, compassion, uprightness — [are recounted]."
 
-**Word-by-word:** *tyāgaḥ* — generosity, renunciation; *āstikyam* — faith in the moral order (that the world is not meaningless); *ārjavam* — uprightness, straightness.
+**Word-by-word:** येषाम् (gen. pl. m. of यद् — of whom) · दिव्यानि (nom. pl. n. — divine) · कर्माणि (nom. pl. n. — deeds) · विक्रमः (nom. sg. m. — valor) · त्यागः (nom. sg. m. — generosity, renunciation) · एव (indecl. — indeed) · च (indecl. — and) · माहात्म्यम् (nom. sg. n. — greatness of soul) · अपि (indecl. — also) · च (indecl. — and) · आस्तिक्यम् (nom. sg. n. — faith in the moral order) · सत्यम् (nom. sg. n. — truth) · शौचम् (nom. sg. n. — purity) · दया (nom. sg. f. — compassion) · आर्जवम् (nom. sg. n. — uprightness)
 
 **Imagery, sound & craft:** The abstract nouns accumulate without a finite verb across pādas; the śloka hangs, suspended, over the silenced kings. Every virtue named is one that Dhṛtarāṣṭra's sons *lack* — the implicit contrast is devastating.
 
@@ -155,7 +155,7 @@
 
 **What happens:** "Are recounted in the world by learned men, the foremost ancient sage-poets — even those, completely possessed of every virtue, went to destruction."
 
-**Word-by-word:** *purāṇaiḥ kavi-sattamaiḥ* — "by the most excellent poet-seers of old"; *sarvāṇi guṇa-saṃpannāḥ* — "endowed with all virtues".
+**Word-by-word:** विद्वद्भिः (printed विद्धद्धिः; instr. pl. m. of विद्वस् — by the learned) · कथ्यते (pass. pres. 3 sg. of √कथ् — is told) · लोके (loc. sg. m. — in the world) · पुराणैः (instr. pl. m. — by the ancient seers) · कविसत्तमैः (instr. pl. m. — by the most excellent poet-seers: कवि + सत्तम) · सर्वाधिगुणसंपन्नाः (printed सर्वा्धिगुणसंपन्नास्; nom. pl. m. — endowed with all surpassing virtues: सर्व + अधिगुण + संपन्न) · ते (nom. pl. m. — they) · च (indecl. — and) · अपि (indecl. — too) · निधनम् (acc. sg. n. — destruction) · गताः (pp. nom. pl. m. of √गम् — gone)
 
 **Imagery, sound & craft:** *Sarvāṇi guṇāḥ* is the superlative of virtue; what follows is the same verb *nidhanaṃ gatāḥ*. Even "possessed of every virtue" is not exempt from Time. No quality is an exit.
 
@@ -172,7 +172,7 @@
 
 **What happens:** "Your sons were evil-minded, scorched by vindictive wrath, greedy, and mostly of evil conduct — you ought not to lament over them."
 
-**Word-by-word:** *durātmānaḥ* — "of evil self"; *prataptāś caiva manyunā* — "scorched by wrath"; *lubdhāḥ* — "greedy"; *durvṛtta-bhūyiṣṭhāḥ* — "predominantly ill-conducted".
+**Word-by-word:** तव (gen. sg. — your) · पुत्राः (nom. pl. m. — sons) · दुरात्मानः (nom. pl. m. — of evil self: दुर् + आत्मन्) · प्रतप्ताः (pp. nom. pl. m. of प्र + √तप् — scorched) · च (indecl. — and) · एव (indecl. — indeed) · मन्युना (instr. sg. m. — by wrath) · लुब्धाः (nom. pl. m. — greedy) · दुर्वृत्तभूयिष्ठाः (printed दुर्वृतभूयिष्ठा; nom. pl. m. — predominantly ill-conducted: दुर्वृत्त + भूयिष्ठ) · न (indecl. — not) · तान् (acc. pl. m. of तद् — them) · शोचितुम् (inf. of √शुच् — to lament) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** An alliterative staccato of faults, each word a hammer-shot, ending in the gentle *na tāñ chocitum arhasi* — "you should not lament them." Sañjaya names the sons' fault to the father's face — precisely because he loves the father.
 
@@ -190,7 +190,7 @@
 
 **What happens:** "You are learned in scripture, retentive, discerning, and esteemed by the wise; those whose minds follow scripture do not get deluded, O Bhārata."
 
-**Word-by-word:** *śrutavān asi* — "you are one who has heard"; *medhāvī* — "retentive"; *buddhimān* — "discerning"; *prājñasaṃmataḥ* — "esteemed by the wise".
+**Word-by-word:** श्रुतवान् (nom. sg. m. — one who has heard) · असि (pres. 2 sg. of √अस् — you are) · मेधावी (nom. sg. m. — retentive) · बुद्धिमान् (printed बुद्धिमन्; nom. sg. m. — discerning) · प्राज्ञसंमतः (nom. sg. m. — esteemed by the wise: प्राज्ञ + संमत) · येषाम् (gen. pl. m. of यद् — of whom) · शास्त्रानुगा (nom. sg. f. — following the treatises: शास्त्र + अनुग) · बुद्धिः (printed बुद्धिन्; nom. sg. f. — understanding) · न (indecl. — not) · ते (nom. pl. m. of तद् — they) · मुह्यन्ति (pres. 3 pl. of √मुह् — are deluded) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** The verse turns from indictment to invitation: the king is judged able to bear the truth. The name "Bhārata" (descendant of Bharata) at verse-end is the greatest honorific — used exactly when the speaker asks the listener to be worthy of it.
 
@@ -208,7 +208,7 @@
 
 **What happens:** "Both restraint and indulgence, O lord of men, are well known to you; you should not follow either to the extreme, guarding your sons."
 
-**Word-by-word:** *nigrahānugrahau* — "restraint and favour/indulgence"; *nātyantam evānuvṛttiḥ* — "not extreme compliance"; *kāryā te putra-rakṣaṇe* — "should be done in guarding your sons".
+**Word-by-word:** निग्रहानुग्रहौ (nom. du. m. — restraint and favor: निग्रह + अनुग्रह) · च (indecl. — and) · अपि (indecl. — also) · विदितौ (pp. nom. du. m. of √विद् — known) · ते (instr. sg. of त्वम् — by you) · नराधिप (voc. sg. m. — O lord of men: नर + अधिप) · न (indecl. — not) · अत्यन्तम् (indecl. — extremely) · एव (indecl. — indeed) · अनुवृत्तिः (nom. sg. f. — compliance) · कार्या (gerundive nom. sg. f. of √कृ — to be made) · ते (instr. sg. of त्वम् — by you) · पुत्ररक्षणे (loc. sg. n. — in the guarding of sons: पुत्र + रक्षण)
 
 **Imagery, sound & craft:** A śloka of balance — two opposites weighed, then the negative counsel of the middle path. The doctrine is not abstract: it is about *these* sons, *this* king, *this* court.
 
@@ -226,7 +226,7 @@
 
 **What happens:** "And that was bound to be just so — you ought not to lament after the fact; who can turn back destiny by human effort?"
 
-**Word-by-word:** *bhavitavyaṃ tathā tac ca* — "and that was bound to be so"; *nānuśocitum arhasi* — "you should not lament afterwards"; *daivaṃ puruṣakāreṇa ko nivartitum arhati* — "who can turn back fate by human effort?".
+**Word-by-word:** भवितव्यम् (gerundive nom. sg. n. of √भू — what was bound to be) · तथा (indecl. — so) · तत् (nom. sg. n. of तद् — that) · च (indecl. — and) · न (indecl. — not) · अनुशोचितुम् (inf. of अनु + √शुच् — to lament) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · दैवम् (acc. sg. n. — fate) · पुरुषकारेण (instr. sg. m. — by human effort: पुरुष + कार) · कः (nom. sg. m. of किम् — who) · निवर्तितुम् (causative inf. of नि + √वृत् — to turn back) · अर्हति (pres. 3 sg. of √अर्ह् — can)
 
 **Imagery, sound & craft:** The rhetorical question is unanswerable, and the verse lets it stand. This is the grief-counsel's pivot: from blame to acceptance.
 
@@ -243,7 +243,7 @@
 
 **What happens:** "No one ever oversteps the path ordained by the Disposer; all this has Time as its root — being and non-being, happiness and unhappiness."
 
-**Word-by-word:** *vidhātṛ-vihitaṃ mārgam* — "the path laid down by the Disposer"; *kālamūlam idaṃ sarvaṃ* — "all this has Time as root"; *bhāvābhāvau sukha-duḥkhe* — "being and non-being, joy and sorrow".
+**Word-by-word:** विधातृविहितम् (acc. sg. m. — laid down by the Disposer: विधातृ + विहित) · मार्गम् (printed मार्ग; acc. sg. m. — path) · न (indecl. — not) · कश्चित् (nom. sg. m. of किम् — anyone) · अतिवर्तते (pres. 3 sg. middle of अति + √वृत् — oversteps) · कालमूलम् (nom. sg. n. — having Time as root: काल + मूल) · इदम् (nom. sg. n. — this) · सर्वम् (nom. sg. n. — all) · भावाभावौ (nom. du. m. — being and non-being: भाव + अभाव) · सुखासुखे (nom. du. n. — joy and sorrow: सुख + असुख)
 
 **Imagery, sound & craft:** The noun *kāla-mūla* (Time-root) is the philosophical key; the universe is presented as a tree whose root is Time. Sorrow itself is listed among the Time-rooted things — grief is inside the doctrine, not outside it.
 
@@ -261,7 +261,7 @@
 
 **What happens:** "Time creates beings, and Time withdraws creatures; Time, withdrawing the creatures, Time calms again."
 
-**Word-by-word:** *kālaḥ sṛjati bhūtāni* — "Time creates beings"; *kālaḥ saṃharate prajāḥ* — "Time withdraws creatures"; *kālaḥ śamayate punaḥ* — "Time calms again".
+**Word-by-word:** कालः (nom. sg. m. — Time) · सृजति (pres. 3 sg. of √सृज् — creates) · भूतानि (acc. pl. n. — beings) · कालः (nom. sg. m. — Time) · संहरते (pres. 3 sg. middle of सम् + √हृ — withdraws) · प्रजाः (acc. pl. f. — creatures) · संहरन्तम् (acc. sg. m. of pres. part. -√हृ — drawing in) · प्रजाः (acc. pl. f. — creatures) · कालम् (acc. sg. m. — Time) · कालः (nom. sg. m. — Time) · शमयते (causative pres. 3 sg. middle of √शम् — calms) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** Verbal chiasmus: create / withdraw; withdrawing / calm. The sentence itself is a cycle — creation and destruction are not two acts but one rhythm, even of grief.
 
@@ -279,7 +279,7 @@
 
 **What happens:** "Time transforms all states in the world, both auspicious and inauspicious; Time gathers all creatures and sends them forth again."
 
-**Word-by-word:** *kālo vikurute bhāvān* — "Time transforms states"; *śubhāśubhān* — "auspicious and inauspicious"; *saṃkṣipate* / *visṛjate* — "gathers / emits".
+**Word-by-word:** कालः (nom. sg. m. — Time) · विकुरुते (pres. 3 sg. middle of वि + √कृ — transforms) · भावान् (acc. pl. m. — states) · सर्वान् (printed सर्वाल्; acc. pl. m. — all) · लोके (loc. sg. m. — in the world) · शुभाशुभान् (acc. pl. m. — auspicious and inauspicious) · कालः (nom. sg. m. — Time) · संक्षिपते (pres. 3 sg. middle of सम् + √क्षिप् — gathers) · सर्वाः (acc. pl. f. — all) · प्रजाः (acc. pl. f. — creatures) · विसृजते (pres. 3 sg. middle of वि + √सृज् — emits) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** The verse is the thesis of the Kālavāda: *vikurute* — Time *modifies*, makes other, changes. Even "auspicious states" are subject to transformation — no state is a fortress.
 
@@ -297,7 +297,7 @@
 
 **What happens:** "Time keeps vigil among the sleeping, for Time is impossible to overstep; unrestrained and impartial, Time moves within all beings."
 
-**Word-by-word:** *kālaḥ supteṣu jāgarti* — "Time keeps vigil among the sleeping"; *duratikramaḥ* — "impossible to overstep"; *avidhṛtaḥ samaḥ* — "unrestrained and impartial".
+**Word-by-word:** कालः (nom. sg. m. — Time) · सुप्तेषु (loc. pl. m. — among the sleeping) · जागर्ति (pres. 3 sg. of √जागृ — keeps vigil) · कालः (nom. sg. m. — Time) · हि (indecl. — for) · दुरतिक्रमः (nom. sg. m. — impossible to overstep: दुर् + अतिक्रम) · कालः (nom. sg. m. — Time) · सर्वेषु (loc. pl. n. — among all) · भूतेषु (loc. pl. n. — beings) · चरति (pres. 3 sg. of √चर् — moves) · अविधृतः (nom. sg. m. — unrestrained: अ + विधृत) · समः (nom. sg. m. — impartial)
 
 **Imagery, sound & craft:** An image of sleeplessness: while all sleep, Time watches. Impartiality is its essence. The king who cannot sleep in grief meets a Time that never sleeps — there is solidarity in that.
 
@@ -314,7 +314,7 @@
 
 **What happens:** "Knowing that all things past, future, and those occurring in the present are fashioned by Time, you ought not to abandon your presence of mind."
 
-**Word-by-word:** *ye ca vartanti sāmpratam* — "and those occurring now"; *kāla-nirmitān* — "fashioned by Time"; *saṃjñām* — "presence of mind, consciousness".
+**Word-by-word:** अतीतानागताः (nom. pl. m. — past and future: अतीत + अनागत) · भावाः (nom. pl. m. — states) · ये (nom. pl. m. of यद् — which) · च (indecl. — and) · वर्तन्ति (pres. 3 pl. middle of √वृत् — occur) · सांप्रतम् (indecl. — now) · तान् (acc. pl. m. of तद् — them) · कालनिर्मितान् (acc. pl. m. — fashioned by Time: काल + निर्मित) · बुद्ध्वा (printed बुद्धा; gerund of √बुध् — having understood) · न (indecl. — not) · संज्ञाम् (acc. sg. f. — presence of mind) · हातुम् (inf. of √हा — to abandon) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** The three tenses are enumerated — past, future, present — and Time is the single fashioner of all three. This is the consolation's core: grief is a failure of *saṃjñā* — presence of mind — not a failure of destiny.
 
@@ -332,7 +332,7 @@
 
 **What happens:** "Sauti said: Thus reassuring the lord of men Dhṛtarāṣṭra, who was afflicted by grief for his sons, the Sūta, son of Gavalgaṇa, then restored him to self-composure."
 
-**Word-by-word:** *dhṛtarāṣṭraṃ janeśvaram* — "Dhṛtarāṣṭra, lord of men"; *āśvāsya svastham akarot* — "having reassured, made him self-composed"; *sūto gāvalgaṇiḥ* — "the Sūta, son of Gavalgaṇa" (Sañjaya).
+**Word-by-word:** इति एवम् (indecl. — thus) · पुत्रशोकार्तम् (printed पुत्रशोकार्त; acc. sg. m. — afflicted by grief for his sons: पुत्र + शोक + आर्त) · धृतराष्ट्रम् (acc. sg. m. — Dhṛtarāṣṭra) · जनेश्वरम् (acc. sg. m. — lord of men: जन + ईश्वर) · आश्वास्य (causative gerund of आ + √श्वस् — having reassured) · स्वस्थम् (acc. sg. m. — self-composed) · अकरोत् (imperfect 3 sg. of √कृ — made) · सूतः (nom. sg. m. — the Sūta) · गावल्गणिः (nom. sg. m. — Gāvalgaṇi, son of Gavalgaṇa) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The speaker is named at the moment of his greatest act: consolation. A counselor's art: not argument, but *āśvāsa* — breathing-life-into.
 
@@ -350,7 +350,7 @@
 
 **What happens:** "Hearing those words, Dhṛtarāṣṭra too, foremost of the wise, took refuge in fortitude alone, reflecting, 'By destiny has this come to pass.'"
 
-**Word-by-word:** *dhṛtim eva samāśrayat* — "took refuge in fortitude alone"; *diṣṭyedam āgatam* — "by destiny has this come to pass"; *prājñasattamaḥ* — "foremost of the wise".
+**Word-by-word:** धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · अपि (indecl. — also) · तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · धृतिम् (acc. sg. f. — fortitude) · एव (indecl. — alone) · समाश्रयत् (imperfect 3 sg. middle of सम् + आ + √श्रि — took refuge in) · दिष्ट्या (instr. sg. f. of दिष्टि — by destiny) · इदम् (nom. sg. n. — this) · आगतम् (pp. nom. sg. n. of आ + √गम् — has come) · इति (indecl. — thus) · मत्त्वा (gerund of √मन् — having thought) · सः (nom. sg. m. of तद् — he) · प्राज्ञसत्तमः (nom. sg. m. — foremost of the wise: प्राज्ञ + सत्तम)
 
 **Imagery, sound & craft:** The king's own inner speech is given in 6 syllables — a whole philosophy of assent. The grief-stricken father becomes "foremost of the wise" the moment he accepts destiny; the epithet is earned by the reflex, not by the lament.
 
@@ -368,7 +368,7 @@
 
 **What happens:** "And for the welfare of the worlds, out of compassion, the foremost of sages Kṛṣṇa Dvaipāyana proclaimed herein this sacred Upaniṣad."
 
-**Word-by-word:** *kāruṇyāt* — "out of compassion"; *munisattamaḥ* — "foremost of sages"; *atropaniṣadaṃ puṇyām* — "this sacred Upaniṣad here" (the Kālavāda itself).
+**Word-by-word:** लोकानाम् (gen. pl. m. — of the worlds) · च (indecl. — and) · हितार्थाय (dat. sg. m. — for the welfare: हित + अर्थ) · कारुण्यात् (abl. sg. n. — out of compassion) · मुनिसत्तमः (nom. sg. m. — foremost of sages: मुनि + सत्तम) · अत्र (indecl. — here) · उपनिषदम् (acc. sg. f. — the Upaniṣad) · पुण्याम् (acc. sg. f. — sacred) · कृष्णद्वैपायनः (nom. sg. m. — Kṛṣṇadvaipāyana) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** The Kālavāda is called an *Upaniṣad* — a secret teaching — because it is what the epic keeps *within* its story. The whole discourse is framed as compassion: the doctrine exists because the world suffers.
 

@@ -31,7 +31,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** A private scene in one verse: the work made, the lord Dvaipāyana reflects within himself — "How shall I teach these disciples here?"
 
-**Word-by-word:** *tasya ākhyāna-variṣṭhasya kṛtvā* — "having made [this] of that foremost of narratives"; *dvaipāyanaḥ prabhuḥ* — "Lord Dvaipāyana"; *katham adhyāpayāni iha śiṣyān iti anvacintayat* — "reflected within himself: how shall I cause [them] to study here?" (*anu-ā-√cint*, pondered after).
+**Word-by-word:** तस्य आख्यानवरिष्ठस्य (gen. sg. n. — of that best of narratives) · कृत्वा (gerund of √कृ — having made) · द्वैपायनः प्रभुः (nom. sg. m. — the lord Dvaipāyana) · कथम् अध्यापयानि (pres. 1 sg. causative of अधि + √इ, in deliberative sense — how shall I teach) · इह (indecl. — here) · शिष्यान् (acc. pl. m. — the pupils) · इति (indecl. — thus) · अन्वचिन्तयत् (imperfect 3 sg. of अनु + √चिन्त् — thought over)
 
 **Imagery, sound & craft:** A one-verse private scene: the poet's question. The verb *adhyāpayāni* (causative of *adhi-√i*, "cause to study") is the seed of the whole transmission frame — teaching, recitation, and the ensuing divine visit. The interiority is marked by *anvacintayat*, "he reflected after/within": the composition is complete, but its *pedagogy* is a problem — the epic frames itself as a problem of transmission before it is a story.
 
@@ -49,7 +49,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The thought is known: and there, in person, the Blessed Lord Brahmā, preceptor of the worlds, arrives.
 
-**Word-by-word:** *tasya tat cintitaṃ jñātvā* — "having known that thought of his"; *ṛṣer vai(pā)yanasya* — "of the sage Dvaipāyana (Vyāsa; the transmitted *vaipāyanasya* — not the reciter Vaiśampāyana)"; *tatra ājagāma bhagavān brahmā* — "there arrived the Blessed Lord Brahmā"; *loka-guruḥ svayam* — "the preceptor of the worlds, himself/in person."
+**Word-by-word:** तस्य (gen. sg. m. — of him) · तत् चिन्तितम् (acc. sg. n. pp. of √चिन्त् — that thought) · ज्ञात्वा (gerund of √ज्ञा — having known) · ऋषेः वैपायनस्य च (gen. sg. m. — of the seer Vaipāyana) · तत्र अजगाम (imperfect 3 sg. of आ + √गम् — came there) · भगवान् ब्रह्मा (nom. sg. m. — the blessed Brahmā) · लोकगुरुः (nom. sg. m. — teacher of the world) · स्वयम् (indecl. — himself)
 
 **Imagery, sound & craft:** The divine visit is motivated by thought-reading: *jñātvā cintitam*. Brahmā is *loka-guruḥ* — the world-teacher arrives because a teaching question arose. *Svayam*, "in person," is the emphasis: not a messenger, not a dream — the preceptor of worlds in his own body, on the errand of a puddle-sized worry. The theology is tender: omniscience attends to pedagogy.
 
@@ -67,7 +67,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** Two motives are named for the descent — the sage's delight and the worlds' welfare — and the sage, beholding him, stands amazed, palms joined, bowed.
 
-**Word-by-word:** *prīty-arthaṃ tasya caiva ṛṣeḥ* — "for the sake of that sage's delight"; *lokānāṃ hita-kāmyayā* — "out of desire for the welfare of the worlds"; *taṃ dṛṣṭvā vismito bhūtvā* — "beholding him, having become amazed"; *prāñjaliḥ praṇataḥ sthitaḥ* — "stood with joined palms, bowed down."
+**Word-by-word:** प्रीत्यर्थम् (acc. sg. n. — for the sake of pleasure) · तस्य च एव (gen. sg. m. + indecl. — of him indeed) · ऋषेः (gen. sg. m. — of the seer) · लोकानाम् हितकाम्यया (instr. sg. f. of the desiderative of √कम्? काम्यया “desiring” + gen. pl. m. लोकानाम् + acc. sg. n. हितम्: desiring the good of the worlds) · तम् दृष्ट्वा (gerund of √दृश् + acc. sg. m. — having seen him) · विस्मितः भूत्वा (pp. + gerund of √भू — having become amazed) · प्राञ्जलिः (nom. sg. m. — with folded hands) · प्रणतः (pp. nom. sg. m. of प्र + √नम् — bowed) · स्थितः (pp. nom. sg. m. of √स्था — stood)
 
 **Imagery, sound & craft:** Two motives for the descent: delight of the sage, welfare of the worlds. The *prāñjali* posture — the gesture of the whole epic's listeners — is enacted by the epic's own author before Brahmā. The double purpose balances the private and the cosmic: the god comes to please one man *and* to benefit all worlds, and the verse refuses to rank the two. *Vismitaḥ*, "amazed," is the human note inside the ritual: even Vyāsa is startled by his guest.
 
@@ -85,7 +85,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** A single hemistich: surrounded by all the hosts of sages, he prepares a seat.
 
-**Word-by-word:** *āsanaṃ kalpayām āsa* — "he prepared, arranged a seat"; *sarvaiḥ muni-gaṇaiḥ vṛtaḥ* — "surrounded/accompanied by all the hosts of sages."
+**Word-by-word:** आसनम् (acc. sg. n. — a seat) · कल्पयामास (periphrastic perfect causative of √कॢप् — arranged) · सर्वैः मुनिगणैः वृतः (instr. pl. m. + pp. nom. sg. m. of √वृ — surrounded by all the hosts of sages)
 
 **Imagery, sound & craft:** A single hemistich verse: the hospitality of the seat. The sages' assembly frames it — the epic's first audience is already present in the scene. The brevity is itself ceremonial: furnishing a throne for the world-teacher needs no elaboration, only the verb *kalpayām āsa*, "he made-ready," and the circle of witnessing sages.
 
@@ -103,7 +103,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** Hiraṇyagarbha seated on the supreme seat, Vāsaveya circumambulates and stands close beside the seat.
 
-**Word-by-word:** *hiraṇyagarbham āsīnam* — "with Hiraṇyagarbha seated"; *tasmin tu paramāsane* — "upon that supreme seat"; *parivṛtya āsanābhyāśe* — "having circumambulated, near the seat"; *vāsaveyaḥ sthitaḥ abhavat* — "Vāsaveya [Vyāsa, descendant of Vasu] stood [there]."
+**Word-by-word:** हिरण्यगर्भम् (printed हिरण्यमर्भम्; acc. sg. m. — the Golden Womb, Brahmā) · आसीनम् (acc. sg. m. pres. part. of √आस् — seated) · तस्मिन् तु परमासने (loc. sg. n. — on that supreme seat) · परिवृत्य (gerund of परि + √वृ — having surrounded) · आसनाभ्याशे (loc. sg. m. — near the seat) · वासवेयः (uncertain; nom. sg. m. proper name, “descendant of Vasu”) · स्थितः अभवत् (pp. + imperfect 3 sg. of √भू — stood)
 
 **Imagery, sound & craft:** *Parivṛtya* — *pradakṣiṇā*, the clockwise circumambulation of homage. The verse completes the reception with the full ritual greeting; the epithet *vāsaveya* binds Vyāsa to the Vasu lineage, a subtle genealogical touch. The choreography is exact: guest ascends to the seat, host circles the seat, host stands *near* — never level with — the divine. Hierarchy is performed by feet.
 
@@ -121,7 +121,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** Granted leave by Brahmā Parameṣṭhin, Kṛṣṇa sits near the seat — delighted, wearing a radiant smile.
 
-**Word-by-word:** *anujñātaḥ atha kṛṣṇaḥ tu* — "then Kṛṣṇa [Vyāsa], permitted"; *brahmaṇā parameṣṭhinā* — "by Brahmā Parameṣṭhin"; *niṣasāda āsanābhyāśe* — "sat down near the seat"; *prīyamāṇaḥ śuci-smitaḥ* — "delighted, radiant-smiling."
+**Word-by-word:** अनुज्ञातः (pp. nom. sg. m. of अनु + √ज्ञा — permitted) · अथ (indecl. — then) · कृष्णः तु (nom. sg. m. — but Kṛṣṇa, Vyāsa) · ब्रह्मणा परमेष्ठिना (instr. sg. m. — by Brahmā the supreme) · निषसाद (perfect 3 sg. of नि + √सद् — sat down) · आसनाभ्याशे (loc. sg. m. — near the seat) · प्रीयमाणः (pres. part. middle nom. sg. m. of √प्री — being pleased) · शुचिस्मितः (nom. sg. m. — with a pure smile)
 
 **Imagery, sound & craft:** *Anujñātaḥ* — the permission is sought and granted; the student's seat is beside the teacher's. *Śuci-smitaḥ* — the smile of one about to offer his life's work. The courtesies accumulate like strata: circumambulation, standing, leave, seating — the scene is a liturgy of approach, and the smile breaks through it with sheer human pleasure: the god *came*.
 
@@ -139,7 +139,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The mighty-splendored sage speaks: "O Blessed Lord — this supremely revered poem has been composed by me."
 
-**Word-by-word:** *uvāca sa mahātejāḥ* — "that one of mighty splendor spoke"; *brahmāṇaṃ parameṣṭhinam* — "to Brahmā Parameṣṭhin"; *kṛtaṃ mayā idaṃ bhagavan kāvyaṃ parama-pūjitam* — "O Blessed Lord, this supremely revered poem has been composed by me."
+**Word-by-word:** उवाच (perfect 3 sg. of √वच् — said) · सः महातेजाः (nom. sg. m. — he of great splendor) · ब्रह्माणम् परमेष्ठिनम् (acc. sg. m. — to Brahmā the supreme) · कृतम् (pp. nom. sg. n. of √कृ — made) · मया (instr. sg. — by me) · इदम् (nom. sg. n. — this) · भगवन् (voc. sg. m. — O blessed one) · काव्यम् (nom. sg. n. — poem) · परमपूजितम् (nom. sg. n. — most revered)
 
 **Imagery, sound & craft:** The poem is named a *kāvya* before the god; the announcement is a poetic claim. The whole epic here calls itself a *kāvya* — a work of art, not merely a chronicle. The passive construction — "composed *by me*" (*mayā*) — presents the work almost as an offering laid down, not a boast raised up: humility and pride in the same grammar.
 
@@ -157,7 +157,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The inventory opens with its first item: the Veda's secret mystery, whatever else Vyāsa has established, and the full elaboration of the Vedas with limbs and Upaniṣads.
 
-**Word-by-word:** *brahman veda-rahasyaṃ ca* — "O Brahmā, the secret mystery of the Veda"; *yat ca anyat sthāpitam mayā* — "and whatever else has been established by me"; *sāṅgopaniṣadāṃ caiva vedānāṃ vistara-kriyā* — "the full elaboration (*vistara*) of the Vedas with their limbs (*aṅga*) and Upaniṣads."
+**Word-by-word:** ब्रह्मन् (voc. sg. m. — O Brahmā) · वेदरहस्यम् च (nom. sg. n. — the secret of the Vedas) · यत् च अन्यत् (nom. sg. n. — whatever else) · स्थापितम् मया (pp. nom. sg. n. + instr. sg. — established by me) · साङ्गोपनिषदाम् च एव (gen. pl. f. — with limbs and Upaniṣads) · वेदानाम् (gen. pl. m. — of the Vedas) · विस्तरक्रिया (nom. sg. f. — the expansion)
 
 **Imagery, sound & craft:** The announcement's first term is *veda-rahasya* — the esoteric core. The *vistara-kriyā* is the expansive work itself: the epic as the Veda's unfolding. Note the claim's audacity: to *elaborate* the Vedas — the very texts Vyāsa divided (1.1.39, 69) — is presented as one item among many in the epic's contents. The divider returns as expander of his own divisions.
 
@@ -175,7 +175,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The inventory continues: the unfolding and closing of the Itihāsas and Purāṇas, and that which is designated threefold Time — past, present, future.
 
-**Word-by-word:** *itihāsa-purāṇānām unmeṣaṃ nimiṣaṃ ca yat* — "the opening/unfolding and the closing/blinking of the Itihāsas and Purāṇas"; *bhūtaṃ bhavyam bhaviṣyat ca* — "what was been, what is/becomes, and what shall be"; *trividhaṃ kāla-saṃjñitam* — "designated as threefold time (*kāla*)."
+**Word-by-word:** इतिहासपुराणानाम् (printed पुरापानाम्; gen. pl. m. — of the histories and Purāṇas) · उन्मेषम् निमिषम् च (acc. sg. m. — the opening and closing of the eyes, the pulse) · यत् (nom. sg. n. — what) · भूतम् भव्यम् भविष्यत् (nom. sg. n. — past, present, future) · यत् त्रिविधम् (nom. sg. n. — the threefold) · कालसंज्ञितम् (nom. sg. n. — named time)
 
 **Imagery, sound & craft:** The *unmeṣa-nimiṣa* — the blink — of the mythic corpus: the epic is the opening of the eye of tradition. Threefold time is the epic's true subject. *Unmeṣa* (eye-opening, blooming) and *nimiṣa* (eye-closing, blinking) pair the corpus' whole career into one eyelid's movement: traditions open and shut like eyes, and this poem is the moment of opening. Past, present, future — *bhūta*, *bhavya*, *bhaviṣyat* — are given as a substance the work contains.
 
@@ -193,7 +193,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The inventory turns to suffering and order: the decisive determination of the arising and cessation of old age, death, fear, and disease — and the defining marks of manifold dharma and of the life-stages.
 
-**Word-by-word:** *jarā-mṛtyu-bhaya-vyādhi-bhāva-abhāva-viniścayaḥ* — "the decisive determination of the arising-and-ceasing of old age, death, fear, and disease"; *vividhasya ca dharmasya hi* — "and indeed of manifold dharma"; *āśramāṇāṃ ca lakṣaṇam* — "and the defining characteristic of the āśramas."
+**Word-by-word:** जरामृत्युभयव्याधि (nom. sg. n. in compound — old age, death, fear and disease) · भावाभावविनिश्चयः (nom. sg. m. — the determination of being and non-being) · विविधस्य च धर्मस्य (gen. sg. m. — of various dharma) · हि (indecl. — for) · आश्रमाणाम् च लक्षणम् (nom. sg. n. — and the marks of the āśramas)
 
 **Imagery, sound & craft:** The inventory turns from cosmos to suffering: *jarā-mṛtyu-bhaya-vyādhi* — the four terrors — and their cessation (*bhāvābhāva*) are the epic's soteriological content. Dharma and the āśramas then define the human order. The compound *bhāvābhāva-viniścayaḥ* — "ascertainment of being-and-nonbeing" — borrows the language of metaphysical adjudication for medicine and grief alike: the poem promises not stories about suffering but a *decision* about it.
 
@@ -211,7 +211,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The ordinance entire: the four varṇas, the Purāṇas in full — and the measure of austerity, celibacy, earth, moon, and sun.
 
-**Word-by-word:** *cāturvarṇya-vidhānaṃ ca* — "and the ordinance (*vidhāna*) of the four-varṇa order"; *purāṇānāṃ ca kṛtsnaśaḥ* — "and of the Purāṇas in their entirety"; *tapasaḥ brahmacaryasya* — "of austerity and of celibacy"; *pṛthivyāḥ candra-sūryayoḥ* — "of the earth, of the moon and the sun" (genitives whose measure the next verse supplies).
+**Word-by-word:** चातुर्वर्ण्यविधानम् च (nom. sg. n. — the ordering of the four classes) · पुराणानाम् च कृत्स्नशः (printed कृत्त्रशः; gen. pl. n. + indecl. — of the Purāṇas entirely) · तपसः ब्रह्मचर्यस्य (gen. sg. n. — of austerity and chastity) · पृथिव्याः चन्द्रसूर्ययोः (printed पृथिव्याश्न्द्रसूर्ययोः; gen. sg. f. / dual m. — of earth, moon and sun)
 
 **Imagery, sound & craft:** The inventory spans society (varṇas) and cosmos (earth, moon, sun). *Pṛthivyāḥ candra-sūryayoḥ* is a genitive series whose measure is the *pramāṇam* of the next verse. The syntax suspends across the verse-boundary — social order, scripture, discipline, then planet and luminaries, all awaiting their verb of measure. The list's very breathlessness enacts totality: society and sky in one suspended breath.
 
@@ -229,7 +229,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The suspended genitives resolve: the measure of planets, nakṣatras, and stars, together with the yugas — the Ṛk, Yajus, and Sāman hymns, and likewise the Veda's spiritual metaphysics.
 
-**Word-by-word:** *graha-nakṣatra-tārāṇāṃ pramāṇaṃ ca* — "and the measure of the planets, lunar mansions, and stars"; *yugaiḥ saha* — "together with the ages"; *ṛcaḥ yajūṃṣi sāmāni* — "the Ṛcs, the Yajuses, the Sāmas" (the three Vedas named); *vedādhyātmam tathaiva ca* — "and likewise the Veda's doctrine of the self."
+**Word-by-word:** ग्रहनक्षत्रताराणाम् (gen. pl. n. — of planets, lunar mansions and stars) · प्रमाणम् च (nom. sg. n. — and the measure) · युगैः सह (instr. pl. n. — with the ages) · ऋचः (acc. pl. f. — the Ṛc verses) · यजूंषि (acc. pl. n. — the Yajus formulas) · सामानि (acc. pl. n. — the Sāman chants) · वेदाध्यात्मम् (acc. sg. n. — the spiritual meaning of the Veda) · तथा एव च (indecl. — and likewise)
 
 **Imagery, sound & craft:** Astronomy (*pramāṇam*) and revelation (*vedādhyātmam*) are listed as parallel sciences. The three Vedas are named, then the esoteric reading of Veda itself. The verse pairs the two great *pramāṇa* systems — measurement of the heavens and hearing of revelation — without ranking them: star-tables and hymns share one catalogue line.
 
@@ -247,7 +247,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The practical sciences: logic, phonetics, medicine, gifting, and the Pāśupata doctrine — thus the manifoldly-grounded births termed divine and human.
 
-**Word-by-word:** *nyāya-śikṣā-cikitsā ca* — "logic, phonetics (śikṣā = the science of utterance), and medicine"; *dānaṃ pāśupataṃ tathā* — "gifting, and likewise the Pāśupata [doctrine]"; *iti naikāśrayam janma* — "thus birth resting on manifold supports/causes"; *divya-mānuṣa-saṃjñitam* — "termed divine and human."
+**Word-by-word:** न्यायशिक्षा (nom. sg. f. — logic and phonetics) · चिकित्सा च (nom. sg. f. — and medicine) · दानम् (nom. sg. n. — gift) · पाशुपतम् तथा (nom. sg. n. — and the Pāśupata doctrine) · इति (indecl. — thus) · नैकाश्रयम् (nom. sg. n. — resting on many things) · जन्म (nom. sg. n. — birth) · दिव्यमानुषसंज्ञितम् (nom. sg. n. — called divine and human)
 
 **Imagery, sound & craft:** The inventory reaches the sciences of thought and body — *nyāya* (logic), *śikṣā* (phonetics), *cikitsā* (medicine) — and the *pāśupata* path. *Naikāśrayam janma* — manifold causality — is the epic's doctrine of birth. Four -a abstracts crowd one pāda: reasoning, correct speech, healing, giving — the learned person's complete toolkit, listed before the theology of birth that governs them all.
 
@@ -265,7 +265,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The sacred geography: the celebration of holy fords and regions, of rivers, mountains, forests, and the ocean.
 
-**Word-by-word:** *tīrthānāṃ caiva puṇyānāṃ* — "of the sacred fords (*tīrtha*) and the holy [places]"; *deśānāṃ caiva kīrtanam* — "and the celebration (kīrtana = recitation, naming) of regions"; *nadīnāṃ parvatānāṃ ca vanānāṃ sāgarasya ca* — "of rivers, of mountains, of forests, and of the ocean."
+**Word-by-word:** तीर्थानाम् च एव (gen. pl. n. — of the sacred fords) · पुण्यानाम् (gen. pl. n. — holy) · देशानाम् च एव (gen. pl. m. — and of the lands) · कीर्तनम् (nom. sg. n. — the recounting) · नदीनाम् (gen. pl. f. — of rivers) · पर्वतानाम् च (gen. pl. m. — and of mountains) · वनानाम् (gen. pl. n. — of forests) · सागरस्य च (gen. sg. m. — and of the ocean)
 
 **Imagery, sound & craft:** The inventory maps the sacred geography of the subcontinent — tīrthas, rivers, mountains, forests, ocean. The epic will itself be a pilgrimage text. The genitive cascade — fords, regions, rivers, mountains, forests, ocean — zooms from shrine to sea, performing a pilgrim's gaze across the land. *Kīrtanam*, "celebration-by-naming," insists the geography is *sung*: places enter the poem by being named aloud.
 
@@ -283,7 +283,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The inventory closes with war and words: martial skill, the distinctive classes of discourse, and the ordering of worldly conduct.
 
-**Word-by-word:** *purāṇāṃ caiva divyānāṃ kalpānāṃ yuddha-kauśalam* — "the war-skill of ancient [cities], of celestial [strongholds], of the ordinances (*kalpa*)"; *vākya-jāti-viśeṣāḥ ca* — "and the distinctions of sentence-classes," rhetoric; *loka-yātrā-kramaḥ ca yaḥ* — "and whatever is the order of the world's going-on (*loka-yātrā*)."
+**Word-by-word:** पुराणाम् च एव (gen. pl. f.? of the cities / old tales) · दिव्यानाम् कल्पानाम् (gen. pl. m. — of divine ages) · युद्धकौशलम् (nom. sg. n. — skill in war) · वाक्यजातिविशेषाः च (nom. pl. m. — and the particularities of sentence and kind) · लोकयात्राक्रमः च यः (nom. sg. m. — and the course of the world’s conduct)
 
 **Imagery, sound & craft:** The inventory closes with *yuddha-kauśalam* (military science) and *vākya-jāti-viśeṣāḥ* (the grammar of speech) — war and words, the epic's two arts. *Loka-yātrā-kramaḥ* is the ordering of the world's going-on, the phrase from 1.1.63 returning at the inventory's end like a refrain. The pairing is programmatic: this poem will teach both how to fight and how to speak, and how the world proceeds between the two.
 
@@ -301,7 +301,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The inventory breaks into lament: although all-pervading reality has been expounded — yet no scribe for this work is found upon the earth.
 
-**Word-by-word:** *yady api sarvagam vastu* — "although the all-pervading reality"; *tat caiva pratipāditam* — "that indeed has been expounded/set forth"; *param na lekhakaḥ kaścit etasya bhuvi vidyate* — "yet no scribe whatever for this is found on the earth (*bhuvi*)."
+**Word-by-word:** यद्यपि (indecl. — although) · सर्वगम् वस्तु (nom. sg. n. — all-pervading thing) · तत् च एव प्रतिपादितम् (pp. nom. sg. n. of प्रति + √पद् causative — that indeed is expounded) · परम् (indecl. — but) · न लेखकः कश्चित् (nom. sg. m. — no writer) · एतस्य (gen. sg. n. — of this) · भुवि (loc. sg. f. — on earth) · विद्यते (present 3 sg. middle of √विद् — exists)
 
 **Imagery, sound & craft:** The verse turns the inventory into a lament: the content is complete, but the vehicle lacks a writer. The word *lekhakaḥ* — scribe — plants the seed of the Ganeśa episode. *Sarvagam vastu*, "the all-going thing," is reality itself in transit; *pratipāditam*, "expounded," is done — and then the adversative *param*, "yet," drops the trapdoor: total content, zero scribes. All that encyclopedic confidence (88–95) shatters on one missing hand.
 
@@ -319,7 +319,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** Brahmā's first word is a ranking: even above Vasiṣṭha, bull-among-sages, preeminent in austerity — "I deem you the most exalted, for realizing the knowledge of the secret."
 
-**Word-by-word:** *tapasā viśiṣṭāt api vai vasiṣṭhāt muni-puṃgavāt* — "even above Vasiṣṭha, distinguished by austerity, bull among sages"; *manye śreṣṭhatamaṃ tvāṃ vai* — "I deem you indeed the most exalted"; *rahasya-jñāna-vedanāt* — "because of the realization of secret wisdom," *vedana* = knowing, experiencing.
+**Word-by-word:** तपोविशिष्टात् अपि (abl. sg. m. — even from the distinguished in austerity) · वै (indecl. — indeed) · वसिष्ठात् (abl. sg. m. — from Vasiṣṭha) · मुनिपुंगवात् (abl. sg. m. — from the bull among sages) · मन्ये (present 1 sg. middle of √मन् — I think) · श्रेष्ठतमम् त्वाम् (acc. sg. m. — you the best) · वै (indecl. — indeed) · रहस्यज्ञानवेदनात् (abl. sg. n. — from knowing secret knowledge)
 
 **Imagery, sound & craft:** The god's first word is comparison: Vasiṣṭha, the archetypal brahmarṣi, is the measure. The superiority is not ascetic but epistemic — *rahasya-jñāna-vedanāt*: knowledge of the mystery. The ablative of reason (*-vedanāt*, "because of realizing") grounds the ranking in *knowing*, not in tapas-points: the seer outranks the ascetic because he *saw* the secret.
 
@@ -337,7 +337,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The ratification, performative: "From birth I know your speech true, Veda-going, Brahma-speaking; and since by you it has been called a poem — therefore a poem it shall become."
 
-**Word-by-word:** *janma-prabhṛti satyāṃ te* — "from birth, [I know] your truth[-speaking]"; *veda-gāṃ gāṃ brahma-vādinīm* — "speech that goes to the Veda, speaking Brahma (*brahma-vādinī*)"; *tvayā ca kāvyam iti uktam* — "and since [it was] called 'a poem' by you"; *tasmāt kāvyam bhaviṣyati* — "therefore a poem it shall become."
+**Word-by-word:** जन्मप्रभृति (indecl. — from birth) · सत्याम् (acc. sg. f. of pres. part. of √अस् — being true) · ते (gen. sg. — of you) · वेदग्नि गाम् (uncertain; printed वेदग्नि गां; acc. sg. f. — perhaps the cow of Vedic fire) · ब्रह्मवादिनीम् (acc. sg. f. — speaking Brahman) · त्वया च (instr. sg. — and by you) · काव्यम् इति उक्तम् (pp. nom. sg. n. + indecl. — it was said “poetry”) · तस्मात् (abl. sg. n. — therefore) · काव्यम् भविष्यति (future 3 sg. of √भू — it will be poetry)
 
 **Imagery, sound & craft:** The ratification is performative: Vyāsa's call *kāvyam* makes it so. *Brahma-vādinīm* — speech that speaks the Absolute — is the poet's charter. The logic is a circle of blessing: the god certifies the speech (true from birth), the poet's own naming (*kāvyam*) is then honored as creative — the author becomes a namer whose names come true. *Bhaviṣyati*, future tense, makes the poem's status a prophecy the tradition will spend millennia fulfilling.
 
@@ -355,7 +355,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The unsurpassability verse: no poets shall be capable of surpassing this poem — as the remaining three āśramas cannot surpass the householder.
 
-**Word-by-word:** *asya kāvyasya kavayaḥ na samarthāḥ viśeṣaṇe* — "of this poem, poets [are] not capable in surpassing"; *viśeṣaṇe gṛhasthasya* — "in surpassing the householder"; *śeṣāḥ trayaḥ iva āśramāḥ* — "like the remaining three stages of life [cannot]."
+**Word-by-word:** अस्य काव्यस्य (gen. sg. n. — of this poem) · कवयः (nom. pl. m. — the poets) · न समर्थाः (nom. pl. m. — not able) · विशेषणे (loc. sg. n. — in describing) · विशेषणे (loc. sg. n. — in describing) · गृहस्थस्य (gen. sg. m. — of the householder) · शेषाः त्रयः इव आश्रमाः (nom. pl. m. — like the remaining three āśramas)
 
 **Imagery, sound & craft:** The simile is the verse's heart: as the three other āśramas (brahmacarya, vānaprastha, saṃnyāsa) do not surpass the householder's stage, so no poet surpasses this kāvya. The householder — the middle, the embodied, the responsible — is the epic's own ethic. The comparison is daringly domestic: the unsurpassable poem is ranked like a householder among renouncers — the embodied middle outranks the exits. The epic, a householder's book about householders' catastrophes, finds its rank in the very hierarchy it will spend a hundred thousand verses examining.
 
@@ -373,7 +373,7 @@ The epic's frame reaches its pivot. Vyāsa, having composed the great narrative,
 
 **What happens:** The closing image: dull, blind, deaf, deranged, darkness-sunk would the world have become — had it not been illumined by you with the fire of knowledge.
 
-**Word-by-word:** *jaḍa-andha-badhira-unmattam* — "dull, blind, deaf, deranged" (four privations in one compound); *tamo-bhūtaṃ jagat bhavet* — "the world would have become sunk in darkness"; *yadi jñāna-hutāśena tvayā na ujjvalitaṃ bhavet* — "if [it] had not been illumined by you with the fire of knowledge (*jñāna-hutāśa*)."
+**Word-by-word:** जडान्धबधिरोन्मत्तम् (nom. sg. n. — stunned, blind, deaf and mad) · तमोभूतम् (nom. sg. n. — become darkness) · जगत् भवेत् (optative 3 sg. of √भू — the world would be) · यदि (indecl. — if) · ज्ञानहुताशेन (instr. sg. m. — by the fire of knowledge) · त्वया न उज्वलितम् भवेत् (pp. + optative 3 sg. — it were not illuminated by you)
 
 **Imagery, sound & craft:** The final image is the *jñāna-hutāśa* — the fire of knowledge, the sacrificial fire of the mind. The epic is that fire; without it, the world is a blind, deaf darkness. The four privations — *jaḍa* (inert), *andha* (blind), *badhira* (deaf), *unmatta* (mad) — dismantle the senses one by one: a world without this poem cannot think, see, hear, or be sane. Knowledge as *hutāśa*, oblation-fire, makes reading a sacrifice: to hear the poem is to feed the flame.
 

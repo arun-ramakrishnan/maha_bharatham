@@ -29,7 +29,7 @@
 
 **What happens:** Brahmā's praise opens with ophthalmology: for a world blind in darkness, wrapped in its own deeds, knowledge-salve has made a festival of the eye of intellect.
 
-**Word-by-word:** *tamasāndhasya lokasya* — "of the world blinded by darkness"; *veṣṭitasya sva-karmabhiḥ* — "enwrapped by its own deeds"; *jñānāñjana-śalākābhiḥ* — "with the salve-sticks of knowledge (*āñjana* = collyrium, eye-salve)"; *buddhi-netra-utsavaḥ kṛtaḥ* — "a festival of the intellect's eye has been made."
+**Word-by-word:** तमसा अन्धस्य (gen. sg. m. — of the world blinded by darkness) · लोकस्य (gen. sg. m. — of the world) · वेष्टितस्य (pp. gen. sg. m. of √वेष्ट् — enwrapped) · स्वकर्मभिः (instr. pl. n. — by its own deeds) · ज्ञानाञ्जनशलाकाभिः (instr. pl. f. — with the collyrium-sticks of knowledge) · बुद्धिनेत्रोत्सवः (nom. sg. m. — the festival of the eye of intellect) · कृतः (pp. nom. sg. m. of √कृ — made)
 
 **Imagery, sound & craft:** The metaphor is medical and festive at once: the world is *andha*, blind, and knowledge is the collyrium-stick that opens the eye — but the cure is called an *utsava*, a festival. Illumination here is not grim doctrine but celebration: the epic does not lecture the blind world, it gives it a holiday of sight. *Veṣṭitasya sva-karmabhiḥ* adds the cause: the wrapping is self-made, deeds wound around the seer.
 
@@ -47,7 +47,7 @@
 
 **What happens:** A single-line verse continuing the praise: by you, Sun of the Bhārata, the darkness of humankind is struck down.
 
-**Word-by-word:** *tvayā bhārata-sūryeṇa* — "by you, the Sun of the Bhārata"; *nṛṇāṃ vinihataṃ tamaḥ* — "the darkness of men has been struck down."
+**Word-by-word:** त्वया (instr. sg. — by you) · भारतसूर्येण (instr. sg. m. — the sun of the Bhārata) · नृणाम् (gen. pl. m. — of men) · विनिहतम् (pp. nom. sg. n. of वि + नि + √हन् — struck down) · तमः (nom. sg. n. — darkness)
 
 **Imagery, sound & craft:** The ardha-śloka is a blaze in miniature: *bhārata-sūrya*, the Sun of the Bhārata, is the epic's own name turned solar. Where 101 used salve, 102 uses sunrise — dispelling (*vinihata*, struck down, destroyed) replaces healing. The sun needs no instrument; its presence is the cure.
 
@@ -65,7 +65,7 @@
 
 **What happens:** The moon-image follows the sun: by the full moon of the Purāṇas, shining with Śruti's moonlight, the intellects of night-lotus-gentle humankind are gladdened.
 
-**Word-by-word:** *purāṇa-pūrṇa-candreṇa* — "by the full moon of the Purāṇas"; *śruti-jyotsnā-prakāśinā* — "radiating the moonlight of the Śruti (*jyotsnā* = moonlight)"; *nṛṇāṃ kumuda-saumyānāṃ* — "of men gentle as *kumuda* night-lotuses"; *kṛtaṃ buddhi-prasādanam* — "a clarifying/gladdening of the intellect has been made."
+**Word-by-word:** पुराणपूर्णचन्द्रेण (instr. sg. m. — by the full moon of the Purāṇas) · श्रुतिज्योत्स्नाप्रकाशिना (printed ज्योत्रा; instr. sg. m. — radiating the moonlight of Śruti) · नृणाम् (gen. pl. m. — of men) · कुमुदसौम्यानाम् (gen. pl. m. — gentle as night-lotuses) · कृतम् (pp. nom. sg. n. of √कृ — made) · बुद्धिप्रसादनम् (printed प्रसनादम्; nom. sg. n. — the gladdening, clarifying of the intellect)
 
 **Imagery, sound & craft:** Sun by day, moon by night: the praise completes a full sky. The Purāṇas are the *pūrṇa-candra*, the full moon — round, complete, unwaning — and Śruti is its *jyotsnā*, the moonlight it radiates: revelation is not the moon itself but its light. Humanity are *kumuda*, night-lotuses, which open only at moonrise: minds bloom in this light, quietly, in the dark hours.
 
@@ -83,7 +83,7 @@
 
 **What happens:** The third light follows: by the lamp of Itihāsa, destroyer of delusion's veil, the whole inner chamber (*garbha-gṛha*) of the world is lit exactly as it is.
 
-**Word-by-word:** *itihāsa-pradīpena* — "by the lamp of Itihāsa"; *moha-āvaraṇa-ghātinā* — "that destroys the covering of delusion"; *loka-garbha-gṛhaṃ kṛtsnam* — "the whole womb-chamber of the world"; *yathāvat saṃprakāśitam* — "illumined as it truly is."
+**Word-by-word:** इतिहासप्रदीपेन (instr. sg. m. — by the lamp of Itihāsa) · मोहावरणघातिना (instr. sg. m. — destroying the covering of delusion) · लोकगर्भगृहम् (nom. sg. n. — the womb-chamber of the world) · कृत्स्नम् (nom. sg. n. — entire) · यथावत् (indecl. — as it is) · संप्रकाशितम् (pp. nom. sg. n. of सम् + प्र + √काश् — fully illumined)
 
 **Imagery, sound & craft:** Sun, moon, lamp: the trio descends from sky to house. The lamp burns *inside* the *garbha-gṛha*, the womb-chamber — the world's hidden interior — and what it shows is *yathāvat*, "as it is." That adverb is the epic's truth-claim in one word: not beautification, not invention — illumination of what is actually there, once the veil (*āvaraṇa*) of delusion is struck away.
 
@@ -98,7 +98,7 @@
 
 **What happens:** The great tree metaphor begins: the epic as a tree whose seed is the Saṃgrahādhyāya — the very table of contents we are reading — roots in Pauloma and Āstīka, trunk in Sambhava, shoots in the Sabhāparva.
 
-**Word-by-word:** *saṃgrahādhyāya-bījaḥ vai* — "with the Saṃgrahādhyāya (the book of contents) as seed"; *paulomāstīka-mūlavān* — "rooted in Pauloma and Āstīka"; *saṃbhava-skandha-vistāraḥ* — "with Sambhava as the spreading trunk (*skandha* = trunk, shoulder)"; *sabhā-parva-viṭaṅkavān* — "with the Sabhāparva as its shoots (*viṭaṅka* = sprout, shoot)."
+**Word-by-word:** संग्रहाध्यायबीजः (nom. sg. m. — with the Saṃgrahādhyāya as seed) · वै (indecl. — indeed) · पौलोमास्तीकमूलवान् (nom. sg. m. — rooted in Pauloma and Āstīka) · संभवस्कन्धविस्तारः (nom. sg. m. — with Sambhava as the spreading trunk) · सभापर्वविटङ्कवान् (nom. sg. m. — with Sabhāparva as its shoots)
 
 **Imagery, sound & craft:** The tree-image begins with botany as bibliography: seed, roots, trunk, shoots — four parvas mapped to four organs. The irony is structural and deliberate: we are standing inside the Saṃgrahādhyāya, the seed of the very tree being described. A contents-list becomes a germ; the epic generates itself from its own summary.
 
@@ -116,7 +116,7 @@
 
 **What happens:** The tree grows upward: form from the Āraṇyaparva, heartwood from Virāṭa and Udyoga, great branches from the Bhīṣmaparva, foliage from the Droṇaparva.
 
-**Word-by-word:** *āraṇya-parva-rūpāḍhyaḥ* — "rich in form through the Āraṇya parva"; *virāṭodyoga-sāravān* — "with Virāṭa and Udyoga as heartwood (*sāra* = essence, pith, heartwood)"; *bhīṣma-parva-mahāśākhaḥ* — "Bhīṣmaparva as the great branches"; *droṇa-parva-palāśavān* — "Droṇaparva as its leaves (*palāśa* = foliage)."
+**Word-by-word:** आरण्यपर्वरूपाढ्यः (nom. sg. m. — rich in form through Āraṇyaparva) · विराटोद्योगसारवान् (nom. sg. m. — with Virāṭa and Udyoga as heartwood) · भीष्मपर्वमहाशाखः (nom. sg. m. — with Bhīṣmaparva as great branches) · द्रोणपर्वपलाशवान् (nom. sg. m. — with Droṇaparva as foliage)
 
 **Imagery, sound & craft:** The anatomy proceeds by a shrewd literary judgment disguised as botany: the forest and court parvas (Āraṇyaka, Virāṭa, Udyoga) are form and heartwood — the durable interior — while the great war-books (Bhīṣma, Droṇa) are branches and leaves: vast, visible, seasonal. The war is the tree's crown, not its core.
 
@@ -134,7 +134,7 @@
 
 **What happens:** The tree comes into flower and fruit: white blossoms of Karṇa, fragrance of Śalya, cooling shade in the Strīparva and Aiṣīka, and the great fruit — Śānti.
 
-**Word-by-word:** *karṇa-parva-sitaiḥ puṣpaiḥ* — "with the Karṇaparva as white blossoms (*sita* = white)"; *śalya-parva-su-gandhibhiḥ* — "with the Śalyaparva as fragrant (sweet-scented)"; *strī-parvaiṣīka-viśrāmaḥ* — "with the Strīparva and Aiṣīka as its resting place (*viśrāma* = rest, repose; *aiṣīka* = the Aiṣīka upa-parva)"; *śānti-parva-mahāphalaḥ* — "with Śāntiparva as the great fruit."
+**Word-by-word:** कर्णपर्वसितैः पुष्पैः (instr. pl. n. — with Karṇaparva as white flowers) · शल्यपर्वसुगन्धिभिः (instr. pl. n. — with Śalyaparva as fragrance) · स्त्रीपर्वैषीकविश्रामः (printed स्री; nom. sg. m. — with Strīparva and Aiṣīka as resting place) · शान्तिपर्वमहाफलः (nom. sg. m. — with Śāntiparva as great fruit)
 
 **Imagery, sound & craft:** The season turns with a moral botany: Karṇa — the tragic radiant hero — is white blossom; Śalya, the last commander, is fragrance, the scent that lingers after. The Strīparva and Aiṣīka, the women's lament over the fallen and its close, are the tree's shade: the one cool, grieving rest after the heat of battle. And the great fruit of the whole war-tree is Śānti — peace. The metaphor delivers the epic's thesis in an image: war blossoms, but peace is what it is *for*.
 
@@ -152,7 +152,7 @@
 
 **What happens:** The tree's crown completes: nectar-juice of the Aśvamedha, resting-platform of the Āśramavāsika, condensing Mausala and Śruti, served by the learned and the twice-born.
 
-**Word-by-word:** *aśvamedhāmṛta-rasaḥ* — "with the Aśvamedha as nectar-juice (*amṛta-rasa* = the sap of immortality)"; *āśrama-sthāna-saṃśrayaḥ* — "resting on the Āśramavāsika (*sthāna* = place, abode)"; *mausala-śruti-saṃkṣepaḥ* — "comprising the Mausala and Śruti in brief (*saṃkṣepa* = condensation)"; *śiṣṭa-dvija-niṣevitaḥ* — "served by the learned (*śiṣṭa*) and the twice-born."
+**Word-by-word:** अश्वमेधामृतरसः (nom. sg. m. — with the Aśvamedha as nectar-sap) · तु (indecl. — but) · आश्रमस्थानसंश्रयः (nom. sg. m. — resting on the Āśramavāsika) · मौसलश्रुतिसंक्षेपः (nom. sg. m. — condensing Mausala and Śruti) · शिष्टद्विजनिषेवितः (nom. sg. m. — served by the learned twice-born)
 
 **Imagery, sound & craft:** After fruit comes nectar and rest: the Aśvamedha is *amṛta-rasa*, the immortal sap distilled after the war; the Āśramavāsika is a *sthāna-saṃśraya*, a place of resort — the retired hermitage where the survivors rest. The tree ends as the wise end: served, honored, tended (*niṣevita*), not cut down. Even the epic's end is sacred.
 
@@ -167,7 +167,7 @@
 
 **What happens:** The tree metaphor culminates: this imperishable Bhārata-tree will be the livelihood of all chief poets, as the rain-cloud is for all creatures.
 
-**Word-by-word:** *sarveṣāṃ kavi-mukhyānām upajīvyaḥ bhaviṣyati* — "shall be the livelihood of all chief poets (*upajīvya* = that on which one lives, subsistence)"; *parjanyaḥ iva bhūtānām* — "even as Parjanya the rain-cloud for creatures"; *akṣayaḥ bhārata-drumaḥ* — "the imperishable Bhārata-tree."
+**Word-by-word:** सर्वेषाम् कविमुख्यानाम् (gen. pl. m. — of all chief poets) · उपजीव्यः (nom. sg. m. — livelihood, subsistence) · भविष्यति (future 3 sg. of √भू — will be) · पर्जन्यः इव (nom. sg. m. + indecl. — like the rain-cloud) · भूतानाम् (gen. pl. n. — of creatures) · अक्षयः (nom. sg. m. — imperishable) · भारतद्रुमः (nom. sg. m. — the Bhārata tree)
 
 **Imagery, sound & craft:** The culminating image joins tree to rain-cloud: as Parjanya feeds every creature without diminution, so the epic feeds every poet after Vyāsa. *Akṣayaḥ*, "imperishable," is the tree's final epithet — the one quality no season can take. The verse is a charter: the Mahābhārata declares itself the commons of all future poets.
 
@@ -185,7 +185,7 @@
 
 **What happens:** Brahmā pivots the whole frame with one line: for the writing of this poem, O sage, let Gaṇeśa be remembered.
 
-**Word-by-word:** *kāvyasya lekhanārthāya* — "for the purpose of writing this poem"; *gaṇeśaḥ smaryatāṃ mune* — "let Gaṇeśa be remembered, O sage" (passive imperative: "be called to mind").
+**Word-by-word:** काव्यस्य (gen. sg. n. — of the poem) · लेखनार्थाय (dat. sg. n. — for the purpose of writing) · गणेशः (nom. sg. m. — Gaṇeśa) · स्मर्यताम् (passive imperative 3 sg. of √स्मृ — let him be remembered) · मुने (voc. sg. m. — O sage)
 
 **Imagery, sound & craft:** A single-line verse that turns the entire narrative: the scribe-lament of v.96 is answered by naming the god who will write. The verb *smaryatām* — "let him be remembered" — makes memory itself the summoning technology: Gaṇeśa is invoked not by sacrifice but by recollection. Brahmā's praise-machine pivots from tree to stylus.
 
@@ -203,7 +203,7 @@
 
 **What happens:** The divine visit closes: having thus spoken, Brahmā, Bhagavān the world-creator, departs to his own dwelling with the hosts of sages and gods.
 
-**Word-by-word:** *evam ābhāṣya taṃ brahmā* — "having thus addressed him, Brahmā"; *jagāma svaṃ niveśanam* — "went to his own dwelling"; *bhagavān sa jagat-sraṣṭā* — "that Blessed creator of the universe"; *ṛṣi-deva-gaṇaiḥ saha* — "with the hosts of sages and gods."
+**Word-by-word:** एवम् (indecl. — thus) · आभाष्य (gerund of आ + √भाष् — having addressed) · तम् (acc. sg. m. — him) · ब्रह्मा (nom. sg. m. — Brahmā) · जगाम (perfect 3 sg. of √गम् — went) · स्वम् निवेशनम् (acc. sg. n. — to his own dwelling) · भगवान् सः (nom. sg. m. — that blessed one) · जगत्स्रष्टा (nom. sg. m. — creator of the world) · ऋषिदेवगणैः सह (instr. pl. m. + indecl. — with the hosts of sages and gods)
 
 **Imagery, sound & craft:** The visit closes as it opened — in procession. The creator who came to bless now withdraws with his entire retinue, *ṛṣi-deva-gaṇa*, sages and gods together: the heavens empty out, and the work is left to its maker. The frame's divine ratification is complete; what follows is human (and one god) at a desk.
 
@@ -221,7 +221,7 @@
 
 **What happens:** Then Vyāsa, Satyavatī's son, remembered Heramba — and the remembering is the summoning.
 
-**Word-by-word:** *tataḥ sasmāra herambam* — "then he remembered Heramba"; *vyāsaḥ satyavatī-sutaḥ* — "Vyāsa, son of Satyavatī."
+**Word-by-word:** ततः (indecl. — then) · सस्मार (perfect 3 sg. of √स्मृ — remembered) · हेरम्बम् (acc. sg. m. — Heramba) · व्यासः (nom. sg. m. — Vyāsa) · सत्यवतीसुतः (nom. sg. m. — the son of Satyavatī)
 
 **Imagery, sound & craft:** A one-line verse, and the perfect of *smṛ* — *sasmāra*, "he remembered" — answers Brahmā's imperative *smaryatām* (110) exactly: the god said "let him be remembered," and the sage remembers. Heramba is Gaṇeśa's name — "the one of the hero's gait" — invoked here in his most intimate form. As Brahmā was summoned by a thought at the frame's opening, so now Gaṇeśa.
 
@@ -236,7 +236,7 @@
 
 **What happens:** Merely remembered, Gaṇeśāna — fulfiller of his devotees' thoughts — arrives exactly where Veda-Vyāsa stands.
 
-**Word-by-word:** *smṛta-mātraḥ gaṇeśānaḥ* — "Gaṇeśāna, merely remembered (*mātra* = merely, no sooner)"; *bhakta-cintita-pūrakaḥ* — "the fulfiller of devotees' contemplations"; *tatra ājagāma viśleṣaḥ* — "arrived there, the remover of obstacles (*viśleṣa* = obstacle-breaker; transmitted *viplēśaḥ*)"; *veda-vyāsaḥ yataḥ sthitaḥ* — "where Veda-Vyāsa stood."
+**Word-by-word:** स्मृतमात्रः (nom. sg. m. — merely remembered) · गणेशानः (nom. sg. m. — Gaṇeśāna) · भक्तचिन्तितपूरकः (nom. sg. m. — fulfiller of devotees’ thoughts) · तत्र अजगाम (imperfect 3 sg. of आ + √गम् — came there) · विप्लेशः (printed; probably विघ्नेशः, nom. sg. m. — the obstacle-lord) · वेदव्यासः (nom. sg. m. — Veda-Vyāsa) · यतः स्थितः (pp. nom. sg. m. of √स्था — where he stood)
 
 **Imagery, sound & craft:** The divine physics is instantaneous: *smṛta-mātra*, "merely remembered," and arrival are simultaneous events — memory and presence collapse into one moment. His epithets do double duty: *bhakta-cintita-pūrakaḥ*, who completes a devotee's thought before it finishes forming, and *viśleṣa*, obstacle-remover, whose first obstacle removed is the poet's missing scribe.
 
@@ -254,7 +254,7 @@
 
 **What happens:** Worshipped and seated, Gaṇeśa is addressed by Vyāsa: be the scribe of this Bhārata, O gaṇa-leader, of the poem recited by me and conceived in my mind.
 
-**Word-by-word:** *pūjitaś ca upaviṣṭaś ca* — "worshipped and seated"; *vyāsena uktaḥ tadā anagha* — "then addressed by Vyāsa, O sinless one"; *lekhakaḥ bhāratasya asya bhava tvam gaṇa-nāyaka* — "be the scribe of this Bhārata, O lord of the gaṇas"; *mayā eva procyamānasya manasā kalpitasya ca* — "of it as being recited by me and conceived by mind."
+**Word-by-word:** पूजितः च उपविष्टः च (pp. nom. sg. m. — worshipped and seated) · व्यासेन उक्तः (pp. nom. sg. m. of √वच् — addressed by Vyāsa) · तदा (indecl. — then) · अनघ (voc. sg. m. — O sinless one) · लेखकः (nom. sg. m. — scribe) · भारतस्य अस्य (gen. sg. m. — of this Bhārata) · भव त्वम् (imperative 2 sg. of √भू + nom. sg. — be you) · गणनायक (voc. sg. m. — O lord of the gaṇas) · मया एव (instr. sg. + indecl. — by me indeed) · प्रोच्यमानस्य (passive pres. part. gen. sg. m. of प्र + √वच् — being recited) · मनसा कल्पितस्य च (gen. sg. m. pp. of √कॢप् — and conceived by the mind)
 
 **Imagery, sound & craft:** The office is named in one word: *lekhakaḥ*, scribe. The two conditions of the text are laid out like filings: it is *procyamāna*, being duly recited aloud, and *manasā kalpita*, conceived in the mind — speech and conception both exist; only writing is missing. Gaṇeśa is asked to become the third term: the hand. The poem's mode of existence is defined in the request itself.
 
@@ -272,7 +272,7 @@
 
 **What happens:** Hearing this, the obstacle-lord replies: if my stylus does not stop for even a moment while I write, then indeed I shall be the scribe.
 
-**Word-by-word:** *śrutvā etat prāha viśleṣaḥ* — "hearing this, the obstacle-remover said (transmitted *viḥleṣaḥ*)"; *yadi me lekhanī kṣaṇam* — "if my stylus, for a moment"; *likhataḥ na avatiṣṭheta* — "of me while writing, does not stop (genitive participle *likhataḥ*)"; *tadā syām lekhakaḥ hi aham* — "then indeed I shall be the scribe."
+**Word-by-word:** श्रुत्वा एतत् (gerund of √श्रु + nom./acc. sg. n. — having heard this) · प्राह (perfect 3 sg. of √ब्रू — said) · विघ्नेशः (printed विघ्लेशो; nom. sg. m. — the obstacle-lord) · यदि (indecl. — if) · मे लेखनी (nom. sg. f. — my stylus) · क्षणम् (acc. sg. m. — for a moment) · लिखतः (gen. sg. m. pres. part. of √लिख् — of me writing) · न अवतिष्ठेत (optative 3 sg. of अव + √स्था — does not stop) · तदा (indecl. — then) · स्याम् (optative 1 sg. of √अस् — I would be) · लेखकः हि अहम् (nom. sg. m. + indecl. + nom. sg. — for I am the scribe)
 
 **Imagery, sound & craft:** The condition is the pact's hinge: unbroken writing. Gaṇeśa does not ask for payment or praise — he asks for continuity, and places the burden of that continuity on the dictator's flow. The genitive present participle *likhataḥ*, "of me while writing," is grammatically exact: while-writing is the state the stylus must never leave.
 
@@ -290,7 +290,7 @@
 
 **What happens:** Vyāsa counters: do not write anywhere without having understood. Gaṇeśa says "Om" — and becomes the scribe.
 
-**Word-by-word:** *vyāsaḥ api uvāca taṃ devam* — "Vyāsa also said to that god"; *abuddhvā mā likha kvacit* — "do not write anywhere without comprehending (*abuddhvā* = not having understood)"; *om iti uktvā gaṇeśaḥ api babhūva kila lekhakaḥ* — "having said 'Om', Gaṇeśa indeed became the scribe."
+**Word-by-word:** व्यासः अपि (nom. sg. m. + indecl. — Vyāsa too) · उवाच (perfect 3 sg. of √वच् — said) · तम् देवम् (acc. sg. m. — to that god) · अबुद्ध्वा (gerund of अ + √बुध् — without having understood) · मा लिख (imperative 2 sg. of √लिख् with मा — do not write) · क्वचित् (indecl. — anywhere) · ॐ इति उक्त्वा (indecl. + gerund of √वच् — having said “Om”) · गणेशः अपि (nom. sg. m. — Gaṇeśa too) · बभूव (perfect 3 sg. of √भू — became) · किल (indecl. — indeed) · लेखकः (nom. sg. m. — scribe)
 
 **Imagery, sound & craft:** The counter-condition makes the god a participant in meaning: he must understand what he writes — comprehension is made the price of transcription. The exchange is sealed by the smallest possible liturgy: *om uktvā*, having said "Om." The scribe is not a machine but a knower; the pact binds hand to understanding in a one-syllable assent.
 
@@ -305,7 +305,7 @@
 
 **What happens:** Then the sage, out of playfulness, fashioned a hidden knot in the text — the knot about which Dvaipāyana (Vyāsa) would declare with a solemn pledge.
 
-**Word-by-word:** *grantha-granthim tadā cakre muniḥ gūḍham kutūhalāt* — "the sage then made a hidden knot of the text, out of curiosity/playfulness"; *yasmin pratijñayā prāha muniḥ vai(pā)yanaḥ tv idam* — "about which the sage Dvaipāyana [Vyāsa; transmitted *vaipāyanaḥ*] declared by pledge: this [is it]."
+**Word-by-word:** ग्रन्थग्रन्थिम् (acc. sg. m. — the knot of the text) · तदा (indecl. — then) · चक्रे (perfect 3 sg. middle of √कृ — made) · मुनिः (nom. sg. m. — the sage) · गूढम् (acc. sg. m. — hidden) · कुतूहलात् (abl. sg. n. — out of playfulness) · यस्मिन् (loc. sg. m. — about which) · प्रतिज्ञया (instr. sg. f. — by pledge) · प्राह (perfect 3 sg. of √ब्रू — declared) · मुनिः (nom. sg. m. — the sage) · वैपायनः (nom. sg. m. — Vaipāyana) · तु (indecl. — indeed) · इदम् (nom./acc. sg. n. — this)
 
 **Imagery, sound & craft:** The *grantha-granthi*, textual knot, is a deliberately created difficulty: a passage whose meaning is hidden, engineered to force the scribe's pause. *Kutūhalāt* — out of playfulness, out of the poet's delight in riddling — is the motive: Vyāsa outwits his own condition by tying a knot whose untying the god must wait for. Composition as craft becomes composition as game.
 
@@ -323,7 +323,7 @@
 
 **What happens:** Eight thousand verses and eight hundred: I know them, Śuka knows them, and Sañjaya knows them — or does not know them.
 
-**Word-by-word:** *aṣṭau śloka-sahasrāṇi aṣṭau śloka-śatāni ca* — "eight thousand ślokas and eight hundred ślokas (transmitted *aṣṭī*, *śyoka*)"; *aham vedmi śukaḥ vetti saṃjayaḥ vetti vā na vā* — "I know; Śuka knows; Sañjaya knows or does not know."
+**Word-by-word:** अष्टौ श्लोकसहस्राणि (nom. pl. n. — eight thousand verses) · अष्टौ श्लोकशतानि च (nom. pl. n. — and eight hundred verses) · अहम् वेद्मि (present 1 sg. of √विद् — I know; printed वेद्धि) · शुकः वेत्ति (present 3 sg. — Śuka knows) · संजयः वेत्ति (present 3 sg. — Sañjaya knows) · वा न वा (indecl. — or not)
 
 **Imagery, sound & craft:** The famous verse of the hidden ślokas: the count — 8,800 — is a secret shared by the poet, his son Śuka, and Sañjaya, and even Sañjaya's knowledge is left in doubt by the trailing *vā na vā*, "or not." The verse is the epic's signature riddle, placed at its very origin: the text begins by announcing the part of itself that no reader will ever fully hold.
 
@@ -341,7 +341,7 @@
 
 **What happens:** Even today, O sage, that tightly-woven cluster of verses cannot be broken, for the hiddenness and profundity of its meaning.
 
-**Word-by-word:** *tat śloka-kūṭam adyāpi grathitam sudṛḍham mune* — "that śloka-cluster, even now, tightly woven, very firm, O sage (transmitted *tacchr-.ka*)"; *bhettum na śakyate arthasya gūḍhatvāt praśritasya ca* — "cannot be broken, because of the hiddenness and the profundity of its meaning."
+**Word-by-word:** तत् श्लोककूटम् (nom. sg. n. — that cluster of verses) · अद्य अपि (indecl. — even today) · ग्रथितम् (pp. nom. sg. n. of √ग्रथ् — woven) · सुदृढम् (nom. sg. n. — very firm) · मुने (voc. sg. m. — O sage) · भेत्तुम् (infinitive of √भिद् — to break) · न शक्यते (passive 3 sg. of √शक् — cannot) · अर्थस्य (gen. sg. m. — of its meaning) · गूढत्वात् (abl. sg. n. — from hiddenness) · प्रश्रितस्य च (gen. sg. m. of pp. प्र + √श्रि — and of its profundity)
 
 **Imagery, sound & craft:** The knot persists across millennia: *adyāpi*, "even now," telescopes the verse's present into ours — the cluster is still unbroken as we read. *Kūṭa* is a peak, a summit, a riddle-cluster: the image is of a woven peak of verses, *grathitam sudṛḍham*, firmly interwoven, whose meaning (*artha*) is *gūḍha*, hidden, and *praśrita*, profound. Some things in a text are meant to remain hidden.
 
@@ -359,7 +359,7 @@
 
 **What happens:** For the moment even omniscient Gaṇeśa sat pondering, in that very time Vyāsa composed many other verses.
 
-**Word-by-word:** *sarvajñaḥ api gaṇeśaḥ yat kṣaṇam āste vicārayan* — "even omniscient Gaṇeśa, the moment he sat pondering (*vicārayan* = contemplating)"; *tāvat kṛte vyāsaḥ api ślokān anyān bahūn api* — "in that time, Vyāsa made many other ślokas too (transmitted *tāvadyakāra* for *tāvat kṛte* sense)."
+**Word-by-word:** सर्वज्ञः अपि (nom. sg. m. + indecl. — even omniscient) · गणेशः (nom. sg. m. — Gaṇeśa) · यत् क्षणम् (acc. sg. m. — the moment) · आस्ते विचारयन् (present 3 sg. middle of √आस् + pres. part. causative of वि + √चर्? √चिन्त्-like विचारयन् “pondering” — sits pondering) · तावत् कृते (loc. sg. n. of pp. of √कृ + indecl. तावत् — in that time) · व्यासः अपि (nom. sg. m. — Vyāsa too) · श्लोकान् अन्यान् बहून् अपि (acc. pl. m. — many other verses too)
 
 **Imagery, sound & craft:** The pact works exactly as designed: whenever the knot forces the god to pause, the poet composes ahead in the pause. The race between divine contemplation and human invention is the epic's primal scene of composition — writing as a duet of pause and flow, staged at the origin of the text itself.
 

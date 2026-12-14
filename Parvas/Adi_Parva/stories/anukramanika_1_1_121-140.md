@@ -29,7 +29,7 @@
 
 **What happens:** Now Sauti turns from the tree itself to its blossoming: the branches, flowers, and fruits — the parvas — endowed with sweet, pure juice, and not to be cut down even by enemies.
 
-**Word-by-word:** *tasya vṛkṣasya vakṣyāmi* — "of that tree, I shall tell"; *śākhā-puṣpa-phala-udayam* — "the arising of branches, flowers, and fruits"; *svādu-medhya-rasopetam* — "endowed with sweet and pure juice"; *acchedyam araiḥ api* — "uncuttable even by enemies."
+**Word-by-word:** तस्य (gen. sg. m. of तद् — of that) · वृक्षस्य (gen. sg. m. — of the tree) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall tell) · शाखापुष्पफलोदयम् (acc. sg. n. — the arising of branches, flowers and fruits: शाखा branch + पुष्प flower + फल fruit + उदय rising) · स्वादुमेध्यरसोपेतम् (acc. sg. n. — endowed with sweet and pure juice: स्वादु sweet + मेध्य pure + रस juice + उपेत endowed) · अच्छेद्यम् (gerundive nom. sg. n. of अ + √छिद् — not to be cut) · अरैः (instr. pl. m. of अरि — by enemies) · अपि (indecl. — even)
 
 **Imagery, sound & craft:** The tree-image resumed: the epic promises to describe the tree's blooming — the parvas as its branches, flowers, fruits. *Acchedyam araiḥ*, "not to be cut even by foes," is the work's defiance: a text too sweet at the root to fell. The savoring language — *svādu-medhya-rasa*, sweet, pure juice — makes reading a tasting: the parvas are fruits to be eaten, not merely branches to be counted.
 
@@ -47,7 +47,7 @@
 
 **What happens:** The verse names the very chapter we are in and gives its first student: Dvaipāyana taught this Anukramaṇikā — the summary of all the parvas' events — first to his son Śuka.
 
-**Word-by-word:** *anukramaṇikādhyāyaṃ vṛttāntaṃ sarva-parvaṇām* — "the Anukramaṇikā chapter, the summary of all parvas"; *idam dvaipāyanaḥ pūrvam putram adhyāpayat śukam* — "this Dvaipāyana first caused his son Śuka to study."
+**Word-by-word:** अनुक्रमणिकाध्यायम् (acc. sg. m. — the Anukramaṇikā chapter: अनुक्रमणिका index + अध्याय chapter) · वृत्तान्तम् (acc. sg. m. — the account) · सर्वपर्वणाम् (gen. pl. n. — of all the parvans) · इदम् (nom. sg. n. — this) · द्वैपायनः (nom. sg. m. — Dvaipāyana, Vyāsa) · पूर्वम् (indecl. — first) · पुत्रम् (acc. sg. m. — son) · अध्यापयत् (imperfect 3 sg. causative of अधि + √इ — caused to study) · शुकम् (acc. sg. m. — Śuka)
 
 **Imagery, sound & craft:** The text names itself in mid-flow: the chapter we are reading announces itself as the *vṛttānta*, the digest, of all the parvas — and its first reader is the poet's son. The epic's first teaching is the table of contents itself: the map is learned before the journey, the summary before the story.
 
@@ -65,7 +65,7 @@
 
 **What happens:** Then the Lord gave it to other suitable disciples, and made another Saṃhitā of sixty lakhs; and thirty lakhs were established in the world of the gods.
 
-**Word-by-word:** *tataḥ anyebhyaḥ anurūpebhyaḥ śiṣyebhyaḥ pradadau prabhuḥ* — "then the Lord gave it to other suitable disciples"; *ṣaṣṭim śata-sahasrāṇi cakāra anyām sa saṃhitām* — "he made another Saṃhitā of sixty lakhs"; *triṃśat śata-sahasram ca deva-loke pratiṣṭhitam* — "and thirty lakhs established in the world of gods."
+**Word-by-word:** ततः (indecl. — then) · अन्येभ्यः (dat. pl. m. — to other) · अनुरूपेभ्यः (dat. pl. m. — to suitable) · शिष्येभ्यः (dat. pl. m. — to disciples) · प्रददौ (perfect 3 sg. of प्र + √दा — gave) · प्रभुः (nom. sg. m. — the lord) · षष्टिम् (acc. sg. f. — sixty) · शतसहस्राणि (acc. pl. n. — hundreds of thousands, lakhs: शत hundred + सहस्र thousand) · चकार (perfect 3 sg. of √कृ — made) · अन्याम् (acc. sg. f. — another) · सः (nom. sg. m. — he) · संहिताम् (acc. sg. f. — Saṃhitā, collection) · त्रिंशत् (num. — thirty) · शतसहस्रम् (nom. sg. n. — a hundred thousand) · च (indecl. — and) · देवलोके (loc. sg. m. — in the world of the gods: देव god + लोक world) · प्रतिष्ठितम् (pp. nom. sg. n. of प्रति + √स्था — established)
 
 **Imagery, sound & craft:** The counts begin — sixty and thirty hundred-thousand (lakhs) recensions in the divine register. The verse sets the cosmic scale of the text: the epic is not one book but a family of recensions sized to their worlds, the largest held by the gods.
 
@@ -83,7 +83,7 @@
 
 **What happens:** Fifteen hundred-thousand in the world of the Pitṛs, fourteen in the Rākṣasa-Yakṣa world, and one hundred-thousand established among men — the cosmic distribution is complete.
 
-**Word-by-word:** *pitrye pañcadaśa proktam* — "fifteen [hundred-thousand] proclaimed in the Pitṛ-world"; *rakṣo-yakṣe caturdaśa* — "fourteen in the Rākṣasa-Yakṣa [world]"; *ekam śata-sahasram tu mānuṣeṣu pratiṣṭhitam* — "and one hundred-thousand established among men."
+**Word-by-word:** पित्र्ये (loc. sg. n. — in the Pitṛ-world; printed पित्र्े) · पञ्चदश (num. — fifteen) · प्रोक्तम् (pp. nom. sg. n. of प्र + √वच् — proclaimed) · रक्षोयक्षे (loc. sg. n. — in the Rākṣasa-and-Yakṣa world: रक्षस् Rākṣasa + यक्ष Yakṣa) · चतुर्दश (num. — fourteen) · एकम् (num. — one) · शतसहस्रम् (nom. sg. n. — a hundred thousand) · तु (indecl. — but) · मानुषेषु (loc. pl. m. — among men) · प्रतिष्ठितम् (pp. nom. sg. n. of प्रति + √स्था — established)
 
 **Imagery, sound & craft:** The tally descends the worlds: Pitṛs, Rākṣasas and Yakṣas, men — each realm holding its own sized recension. The human hundred-thousand is the one we hear; the verse quietly tells us the book in our hands is the men's edition of a cosmic text.
 
@@ -100,7 +100,7 @@
 
 **What happens:** Nārada recited it to the gods, Asita Devala to the Pitṛs, and Śuka caused the Gandharvas, Yakṣas, and Rākṣasas to hear it.
 
-**Word-by-word:** *nāradaḥ aśrāvayat devān* — "Nārada caused the gods to hear"; *asitaḥ devalaḥ pitṝn* — "Asita Devala, the Pitṛs"; *gandharva-yakṣa-rākṣāṃsi śrāvayāmāsa vai śukaḥ* — "Śuka caused the Gandharvas, Yakṣas, Rākṣasas to hear."
+**Word-by-word:** नारदः (nom. sg. m. — Nārada) · अश्रावयत् (imperfect 3 sg. causative of √श्रु — caused to hear) · देवान् (acc. pl. m. — the gods) · असितः (nom. sg. m. — Asita) · देवलः (nom. sg. m. — Devala) · पितृन् (acc. pl. m. — the Pitṛs) · गन्धर्वयक्षरक्षांसि (acc. pl. n. — Gandharvas, Yakṣas and Rākṣasas: गन्धर्व + यक्ष + रक्षांसि) · श्रावयामास (periphrastic perfect causative of √श्रु — caused to hear) · वै (indecl. — indeed) · शुकः (nom. sg. m. — Śuka)
 
 **Imagery, sound & craft:** The transmission spreads across the hierarchies — gods, ancestors, semi-divine orders — each realm getting its reciter. Nārada is the heavenly bard; Śuka, the poet's son, carries the text to the liminal worlds. The causative *śrāvayāmāsa*, "caused to hear," sounds like a chain of listenings rippling outward from the source: the epic exists to be heard.
 
@@ -118,7 +118,7 @@
 
 **What happens:** The brahmarṣi Vaiśampāyana caused the great-souled king, son of Parīkṣit, named Janamejaya, to hear it.
 
-**Word-by-word:** *vaiśampāyana-viprarṣiḥ* — "the brahmarṣi Vaiśampāyana"; *śrāvayāmāsa pārthivam* — "caused the king to hear"; *pārikṣitam mahātmānam nāmnā tu janamejayam* — "the great-souled son of Parīkṣit, by name Janamejaya."
+**Word-by-word:** वैशंपायनविप्रर्षिः (printed विप्र्षिः; nom. sg. m. — the brahmarṣi Vaiśampāyana: वैशंपायन Vaiśampāyana + विप्रर्षि brahmarṣi) · श्रावयामास (periphrastic perfect causative of √श्रु — caused to hear) · पार्थिवम् (acc. sg. m. — the king) · पारिक्षितम् (acc. sg. m. — the son of Parīkṣit) · महात्मानम् (acc. sg. m. — the great-souled: महा great + आत्मन् self) · नाम्ना (instr. sg. n. — by name) · तु (indecl. — indeed) · जनमेजयम् (acc. sg. m. — Janamejaya)
 
 **Imagery, sound & craft:** The frame's inner audience is named: Janamejaya, the sacrificer at whose snake-sacrifice the epic will be recited. Vaiśampāyana is the first human reciter, and the patronymic *pārikṣitam* — "son of Parīkṣit" — roots the hearing in the very lineage whose extinction the epic mourns.
 
@@ -136,7 +136,7 @@
 
 **What happens:** In this mortal world Vaiśampāyana proclaimed it — the righteous disciple of Vyāsa, foremost among all knowers of the Vedas.
 
-**Word-by-word:** *asmiṃs tu mānuṣe loke* — "in this human world"; *vaiśampāyanaḥ uktavān* — "Vaiśampāyana proclaimed"; *śiṣyaḥ vyāsasya dharmātmā* — "the righteous disciple of Vyāsa"; *sarva-veda-vidāṃ varaḥ* — "best of all Veda-knowers."
+**Word-by-word:** अस्मिन् (loc. sg. n. of इदम् — in this) · तु (indecl. — but) · मानुषे (loc. sg. m. — human) · लोके (loc. sg. m. — world) · वैशंपायनः (nom. sg. m. — Vaiśampāyana) · उक्तवान् (periphrastic perfect nom. sg. m. of √वच् — proclaimed) · शिष्यः (nom. sg. m. — disciple) · व्यासस्य (gen. sg. m. — of Vyāsa) · धर्मात्मा (nom. sg. m. — the righteous-souled: धर्म dharma + आत्मन् self) · सर्ववेदविदाम् (gen. pl. m. — of all knowers of the Veda: सर्व all + वेद Veda + विद् knower) · वरः (nom. sg. m. — best)
 
 **Imagery, sound & craft:** The human transmission is sealed with full credentials: righteous, supreme among Veda-knowers. The verse is a pedigree in sound — *dharmātmā*, *veda-vidāṃ varaḥ* — the chain of custody rendered as titles, so that the human recension arrives with its authority stamped.
 
@@ -154,7 +154,7 @@
 
 **What happens:** Sauti names the recension he himself is reciting: the one hundred-thousand-verse recension, the human one.
 
-**Word-by-word:** *ekam śata-sahasram tu mayā uktam vai nibodhata* — "the one hundred-thousand[-verse recension] spoken by me, hear it."
+**Word-by-word:** एकम् (num. — one) · शतसहस्रम् (nom. sg. n. — a hundred thousand) · तु (indecl. — but) · मया (instr. sg. of अहम् — by me) · उक्तम् (pp. nom. sg. n. of √वच् — spoken) · वै (indecl. — indeed) · निबोधत (imper. 2 pl. of नि + √बुध् — hear, take heed)
 
 **Imagery, sound & craft:** A closing ardha-śloka — a half-verse, a single line — yet it carries the frame's whole claim: *mayoktam*, "spoken by me." The teller binds himself to the count; we are hearing the one hundred-thousand, on the teller's own authority.
 
@@ -171,7 +171,7 @@
 
 **What happens:** Duryodhana is a great tree made of wrath: Karṇa its trunk, Śakuni its branches, Duḥśāsana its flourishing flowers and fruit, and its root the unwise King Dhṛtarāṣṭra.
 
-**Word-by-word:** *duryodhanaḥ manyu-mayaḥ mahā-drumaḥ* — "Duryodhana, a great tree made of wrath"; *karṇaḥ skandhaḥ śakuniḥ tasya śākhāḥ* — "Karṇa the trunk; Śakuni its branches"; *duḥśāsanaḥ puṣpa-phale samṛddhe* — "Duḥśāsana its flourishing flower-fruit"; *mūlam rājā dhṛtarāṣṭraḥ amanīṣi* — "the root: King Dhṛtarāṣṭra, unwise."
+**Word-by-word:** दुर्योधनः (nom. sg. m. — Duryodhana) · मन्युमयः (nom. sg. m. — made of wrath: मन्यु wrath + मय made of) · महाद्रुमः (nom. sg. m. — the great tree: महा great + द्रुम tree) · कर्णः (nom. sg. m. — Karṇa) · स्कन्धः (nom. sg. m. — trunk) · शकुनिः (nom. sg. m. — Śakuni) · तस्य (gen. sg. m. — its) · शाखाः (nom. pl. f. — branches) · दुश्शासनः (nom. sg. m. — Duḥśāsana) · पुष्पफले (nom. du. n. — flower and fruit: पुष्प flower + फल fruit) · समृद्धे (printed समृद्द्धे; nom. du. n. — flourishing) · मूलम् (nom. sg. n. — the root) · राजा (nom. sg. m. — the king) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · अमनीषी (printed अमनीषि; nom. sg. m. of अ + मनीषिन् — unwise)
 
 **Imagery, sound & craft:** The famous tree of wrath: the anatomy of the Kaurava side mapped onto a tree — wrath as substance, Karṇa as trunk, Śakuni's cunning dice as branches, Duḥśāsana as blossoms and fruit, and the unwise father as root. The allegory condemns the whole lineage in one image: a dynasty diagnosed as a tree growing from blindness, flowering in cruelty.
 
@@ -189,7 +189,7 @@
 
 **What happens:** Yudhiṣṭhira is a great tree made of dharma: Arjuna the trunk, Bhīmasena the branches, the two sons of Mādrī the flourishing flowers and fruit, and the root Kṛṣṇa, Brahmā, and the Brāhmaṇas.
 
-**Word-by-word:** *yudhiṣṭhiraḥ dharma-mayaḥ mahā-drumaḥ* — "Yudhiṣṭhira, a great tree made of dharma"; *skandhaḥ arjunaḥ bhīmasenaḥ asya śākhāḥ* — "Arjuna the trunk; Bhīmasena its branches"; *mādrī-sutau puṣpa-phale samṛddhe* — "the two sons of Mādrī its flourishing flower-fruit"; *mūlam kṛṣṇaḥ brahma ca brāhmaṇāś ca* — "the root: Kṛṣṇa, Brahmā, and the Brāhmaṇas."
+**Word-by-word:** युधिष्ठिरे (loc. sg. m. — in Yudhiṣṭhira) · धर्ममयः (nom. sg. m. — made of dharma: धर्म + मय) · महाद्रुमः (nom. sg. m. — the great tree) · स्कन्धः (nom. sg. m. — trunk) · अर्जुनः (nom. sg. m. — Arjuna) · भीमसेनः (nom. sg. m. — Bhīmasena) · अस्य (gen. sg. m. — its) · शाखाः (nom. pl. f. — branches) · माद्रीसुतौ (nom. du. m. — the two sons of Mādrī: माद्री Mādrī + सुत son) · पुष्पफले (nom. du. n. — flower and fruit) · समृद्धे (nom. du. n. — flourishing) · मूलम् (nom. sg. n. — the root) · कृष्णः (nom. sg. m. — Kṛṣṇa) · ब्रह्म (nom. sg. n. — Brahma, the Brahman) · च (indecl. — and) · ब्राह्मणाः (nom. pl. m. — the Brāhmaṇas) · च (indecl. — and)
 
 **Imagery, sound & craft:** The perfect mirror of 129: same tree-form, opposite substance. The Pāṇḍava side is a tree made of dharma, with Arjuna as trunk, Bhīmasena as branches, the twins as blossoms, and the divine root — Kṛṣṇa, Brahmā, the Brāhmaṇas. The two trees stand as the epic's moral geometry: everything depends on what a tree is rooted in.
 
@@ -207,7 +207,7 @@
 
 **What happens:** Having conquered many realms by war and valor, King Pāṇḍu, devoted to the chase, dwelt in the forest together with his people.
 
-**Word-by-word:** *pāṇḍuḥ jitvā bahūn deśān yudhā vikramaṇena ca* — "Pāṇḍu, having conquered many regions by war and valor"; *araṇye mṛgayā-śīlaḥ nyavasat sa-janaḥ tathā* — "dwelt in the forest, fond of hunting, with his people."
+**Word-by-word:** पाण्डुः (nom. sg. m. — Pāṇḍu) · जित्वा (gerund of √जि — having conquered) · बहून् (acc. pl. m. — many) · देशान् (acc. pl. m. — regions) · युधा (instr. sg. f. of युध् — by war) · विक्रमणेन (instr. sg. n. — by valorous advance) · च (indecl. — and) · अरण्ये (loc. sg. n. — in the forest) · मृगयाशीलः (nom. sg. m. — devoted to hunting: मृगया hunting + शील disposed) · न्यवसत् (imperfect 3 sg. of नि + √वस् — dwelt) · सजनः (nom. sg. m. — together with his people: स with + जन people) · तथा (indecl. — so, likewise)
 
 **Imagery, sound & craft:** The Pāṇḍava origin story begins with the father's double life: conqueror and hunter. His taste for the chase — *mṛgayā-śīlaḥ* — is set up in the verse itself as the cause of the coming calamity: the king who conquered regions will be conquered by a deer.
 
@@ -225,7 +225,7 @@
 
 **What happens:** Through the slaying of a deer in the act of mating, he met a dire calamity — and from birth, the conduct and destiny of the Pārthas began there, in the forest.
 
-**Word-by-word:** *mṛga-vyavāya-nidhanāt* — "from the killing of a deer in intercourse"; *kṛcchrām prāpa sa āpadam* — "he reached a severe misfortune"; *janma-prabhṛti pārthānām tatra ācāra-vidhi-kramaḥ* — "from birth, the course of the Pārthas' conduct [begins] there."
+**Word-by-word:** मृगव्यवायनिधनात् (abl. sg. n. — from the death met in the deer's coupling: मृग deer + व्यवाय intercourse + निधन death) · कृच्छ्राम् (acc. sg. f. — severe) · प्राप (perfect 3 sg. of प्र + √आप — reached) · सः (nom. sg. m. — he) · आपदम् (acc. sg. f. — misfortune) · जन्मप्रभृति (indecl. — from birth onward: जन्म birth + प्रभृति beginning with) · पार्थानाम् (gen. pl. m. — of the Pārthas) · तत्र (indecl. — there) · आचारविधिक्रमः (nom. sg. m. — the ordered course of conduct and rule: आचार conduct + विधि rule + क्रम order)
 
 **Imagery, sound & craft:** The curse of the mating deer: Pāṇḍu's arrow kills a deer — a ṛṣi in animal form — in union, earning the curse "you shall die in the act of love." The verse marks the pivot of the origin story: out of one transgression in the forest, the whole destiny of the Pārthas unfolds; their *ācāra-vidhi-krama*, the course of their conduct, begins in exile from the court.
 
@@ -242,7 +242,7 @@
 
 **What happens:** The two mothers assented to the secret ordinance of dharma; and Kuntī, desiring sons, invoked Dharma, Vāyu, and Indra with those mantras.
 
-**Word-by-word:** *mātroḥ abhyupapattiś ca dharmopaniṣadam prati* — "the assent of the two mothers regarding the secret dharma-ordinance"; *dharma-anila-indraṃ tābhiḥ sā ājuhāva suta-vāñchayā* — "she invoked Dharma, Wind, and Indra with them, desiring a son."
+**Word-by-word:** मात्रोः (printed मात्रोर्; gen. du. f. — of the two mothers) · अभ्युपपत्तिः (nom. sg. f. — assent, compliance) · च (indecl. — and) · धर्मोपनिषदम् (acc. sg. f. — the secret teaching of dharma: धर्म + उपनिषद्) · प्रति (indecl. — regarding) · धर्मानिलेन्द्रान् (printed धर्मानिलेन्द्रंस्; acc. pl. m. — Dharma, Anila and Indra: धर्म + अनिल + इन्द्र) · ताभिः (instr. pl. f. — with them, the mantras) · सा (nom. sg. f. — she) · आजुहाव (perfect 3 sg. of आ + √ह्वा — invoked) · सुतवाञ्छया (instr. sg. f. — out of the wish for a son: सुत son + वाञ्छा wish)
 
 **Imagery, sound & craft:** The niyoga is framed as a *dharmopaniṣad* — a secret teaching of dharma — assented to by both mothers. *Abhyupapatti*, assent, is the hinge-word: the births that follow are not accidents or appetites but a sanctioned ordinance, entered by consent. Kuntī's invocations follow the dharmic order: Dharma first.
 
@@ -260,7 +260,7 @@
 
 **What happens:** Then Pṛthā, beloved of her husband, having received that secret ordinance of dharma, invoked Dharma, Vāyu, and Indra with those mantras, desiring sons.
 
-**Word-by-word:** *tataḥ dharmopaniṣadam bhūtvā bhartuḥ priyā pṛthā* — "then Pṛthā, beloved of her husband, having become [party to] the secret dharma-teaching"; *dharma-anila-indraṃ tābhiḥ sā ājuhāva suta-vāñchayā* — "invoked Dharma, Vāyu, Indra with those [mantras], desiring sons."
+**Word-by-word:** ततः (indecl. — then) · धर्मोपनिषदम् (acc. sg. f. — the secret teaching of dharma) · भूत्वा (gerund of √भू — having become) · भर्तुः (gen. sg. m. — of her husband) · प्रिया (nom. sg. f. — the beloved) · पृथा (nom. sg. f. — Pṛthā, i.e. Kuntī) · धर्मानिलेन्द्रान् (acc. pl. m. — Dharma, Anila and Indra) · ताभिः (instr. pl. f. — with them, the mantras) · सा (nom. sg. f. — she) · आजुहाव (perfect 3 sg. of आ + √ह्वा — invoked) · सुतवाञ्छया (instr. sg. f. — out of the wish for sons)
 
 **Imagery, sound & craft:** Kuntī's agency is explicit: she invokes, she desires. The children of Dharma, Vāyu, and Indra are born of her invocation — Yudhiṣṭhira, Bhīma, Arjuna. The verse gives the mother the active verb: the gods do not impose themselves; they are called.
 
@@ -278,7 +278,7 @@
 
 **What happens:** Mādrī, having received the secret teaching from her, invoked the twin Aśvins; then all the Pārthas were born of Kuntī and Mādrī by mantra, and grew up among the ascetics, protected by their mothers.
 
-**Word-by-word:** *tat-datta-upaniṣat mādrī ca aśvinau ājuhāva ca* — "and Mādrī, having received the secret teaching, invoked the Aśvins"; *jātāḥ pārthāḥ tataḥ sarve kuntyāḥ mādryāś ca mantrataḥ* — "then all Pārthas were born from Kuntī and Mādrī by mantra"; *tāpasaiḥ saha saṃvṛddhāḥ mātṛbhyām parirakṣitāḥ* — "grew with the ascetics, protected by the mothers."
+**Word-by-word:** तद्दत्तोपनिषत् (nom. sg. f. — she to whom the secret teaching was given: तत् that + दत्त given + उपनिषद् secret doctrine) · माद्री (nom. sg. f. — Mādrī) · च (indecl. — and) · अश्विनौ (acc. du. m. — the two Aśvins) · आजुहाव (perfect 3 sg. of आ + √ह्वा — invoked) · च (indecl. — and) · जाताः (pp. nom. pl. m. of √जन् — born) · पार्थाः (nom. pl. m. — the Pārthas) · ततः (indecl. — then) · सर्वे (nom. pl. m. — all) · कुन्त्याः (gen. sg. f. — of Kuntī) · माद्र्याः (gen. sg. f. — of Mādrī) · च (indecl. — and) · मन्त्रतः (abl. sg. m. — by force of mantra) · तापसैः (instr. pl. m. — with the ascetics) · सह (indecl. — together) · संवृद्धाः (pp. nom. pl. m. of सम् + √वृध् — grown up) · मातृभ्याम् (instr. du. f. — by the two mothers) · परिरक्षिताः (pp. nom. pl. m. of परि + √रक्ष् — guarded)
 
 **Imagery, sound & craft:** The twin births complete the five: Kuntī's three (Dharma, Vāyu, Indra) and Mādrī's two (the Aśvins). The mode is mantra — divine invocation — and the mothers are protectors. The boys grow up *tāpasaiḥ saha*, with monks, in the forest: the future kings' nursery is a hermitage, their first company ascetics.
 
@@ -296,7 +296,7 @@
 
 **What happens:** In pure, holy forests and in the hermitages of great sages — after all those great-souled Pāṇḍavas were born there.
 
-**Word-by-word:** *medhya-araṇyeṣu puṇyeṣu mahatām āśrameṣu ca* — "in pure, holy forests and hermitages of the great"; *teṣu jāteṣu sarveṣu pāṇḍaveṣu mahātmasu* — "when the great-souled Pāṇḍavas were all born."
+**Word-by-word:** मेध्यारण्येषु (loc. pl. n. — in the pure forests: मेध्य pure + अरण्य forest) · पुण्येषु (loc. pl. n. — holy) · महताम् (gen. pl. m. — of the great ones) · आश्रमेषु (loc. pl. m. — in the hermitages) · च (indecl. — and) · तेषु (loc. pl. m. — when they) · जातेषु (loc. pl. m. of pp. √जन् — were born) · सर्वेषु (loc. pl. m. — all) · पाण्डवेषु (loc. pl. m. — the Pāṇḍavas) · महात्मसु (loc. pl. m. — the great-souled)
 
 **Imagery, sound & craft:** The verse continues the setting: the boys are born and raised among the ascetics. The forest is not exile but origin — the Pāṇḍavas are children of the hermitage, and the locative absolute *teṣu jāteṣu*, "when they were born," leaves the sentence hanging toward the delivery that comes at 138: the syntax itself waits in the forest.
 
@@ -313,7 +313,7 @@
 
 **What happens:** Having united with Mādrī, through the power of the sage's curse, Pāṇḍu died on the great, highly holy mountain Śataśṛṅga.
 
-**Word-by-word:** *mādryā tu saha saṃgamya* — "having united with Mādrī"; *ṛṣi-śāpa-prabhāvataḥ* — "by the power of the sage's curse"; *mṛtaḥ pāṇḍuḥ mahā-puṇye śataśṛṅge mahā-girau* — "Pāṇḍu died on the very holy great mountain Śataśṛṅga."
+**Word-by-word:** माद्र्या (instr. sg. f. — with Mādrī) · तु (indecl. — and) · सह (indecl. — together) · संगम्य (gerund of सम् + √गम् — having united) · ऋषिशापप्रभावतः (abl. sg. m. — from the power of the sage's curse: ऋषि sage + शाप curse + प्रभाव power) · मृतः (pp. nom. sg. m. of √मृ — died) · पाण्डुः (nom. sg. m. — Pāṇḍu) · महापुण्ये (loc. sg. n. — very holy) · शतशृङ्गे (printed शतमशृङ्गे; loc. sg. m. — on Śataśṛṅga, "Hundred-Peak": शत hundred + शृङ्ग peak) · महागिरौ (loc. sg. m. — on the great mountain: महा great + गिरि mountain)
 
 **Imagery, sound & craft:** The curse enacted: the deer-sage's words come true — *ṛṣi-śāpa-prabhāvataḥ*, "by the power of the sage's curse." The verse is the hinge of the origin story: the father's death in union leaves the sons to the world, and the mountain Śataśṛṅga — the hundred-peaked — becomes the family's birthplace and tomb at once.
 
@@ -331,7 +331,7 @@
 
 **What happens:** The sages themselves brought the children — handsome, matted-haired, celibate students — to the household of Dhṛtarāṣṭra.
 
-**Word-by-word:** *ṛṣibhiś ca samānītāḥ dhārtarāṣṭrān prati svayam* — "brought by the sages themselves to the Dhārtarāṣṭras"; *śiśavaḥ ca abhirūpāḥ ca jaṭilāḥ brahmacāriṇaḥ* — "children, handsome, matted-haired, brahmacārins."
+**Word-by-word:** ऋषिभिः (instr. pl. m. — by the sages) · च (indecl. — and) · समानीताः (pp. nom. pl. m. of सम् + आ + √नी — brought) · धार्तराष्ट्रान् (printed धार्तराष्ट्रान्रति; acc. pl. m. — to the Dhārtarāṣṭras) · प्रति (indecl. — towards) · स्वयम् (indecl. — themselves) · शिशवः (nom. pl. m. — children) · च (indecl. — and) · अभिरूपाः (nom. pl. m. — handsome) · च (indecl. — and) · जटिलाः (nom. pl. m. — matted-haired) · ब्रह्मचारिणः (nom. pl. m. — brahmacārins, students)
 
 **Imagery, sound & craft:** The sages deliver the boys to the Kaurava household: the young princes appear as ascetic students — matted locks, celibate — a striking image of future kings. The forest walks into the palace wearing its hermitage on its head.
 
@@ -349,7 +349,7 @@
 
 **What happens:** "These are your sons and brothers, your disciples and your friends — these are the Pāṇḍavas." Having said this, the sages vanished.
 
-**Word-by-word:** *putrāś ca bhrātaraś ceme śiṣyāś ca suhṛdaś ca vaḥ* — "these are your sons, brothers, disciples, and friends"; *pāṇḍavā etā iti uktvā munayaḥ antardhitāḥ tataḥ* — "having said 'these are the Pāṇḍavas,' the sages disappeared."
+**Word-by-word:** पुत्राः (nom. pl. m. — sons) · च (indecl. — and) · भ्रातरः (nom. pl. m. — brothers) · च (indecl. — and) · इमे (nom. pl. m. of इदम् — these) · शिष्याः (nom. pl. m. — disciples) · च (indecl. — and) · सुहृदः (printed सुहद; nom. pl. m. — friends) · च (indecl. — and) · वः (gen. pl. of युष्मद् — your) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · एते (nom. pl. m. of एतत् — these) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · मुनयः (nom. pl. m. — the sages) · अन्तर्हिताः (pp. nom. pl. m. of अन्तर् + √धा — vanished) · ततः (indecl. — then)
 
 **Imagery, sound & craft:** The formal presentation: the sages assign the boys to the Kaurava house — sons, brothers, disciples, friends — then vanish. The fourfold kinship claim (*putrāḥ, bhrātaraḥ, śiṣyāḥ, suhṛdaḥ*) is a legal handing-over in verse, and the vanishing *antardhitāḥ* closes the forest chapter: the messengers of the boys' past dissolve back into it.
 
@@ -367,7 +367,7 @@
 
 **What happens:** Beholding those Pāṇḍavas presented by them, the Kauravas then, and the cultured citizens of all varṇas, cried out loudly in joy.
 
-**Word-by-word:** *tāṃs tair niveditān dṛṣṭvā pāṇḍavān kauravāḥ tadā* — "beholding the Pāṇḍavas presented by them, the Kauravas then"; *śiṣṭāś ca varṇāḥ paurāḥ ye te harṣāt vyakruśuḥ bhṛśam* — "and the cultured citizens of the varṇas shouted aloud from joy."
+**Word-by-word:** तान् (acc. pl. m. of तद् — them) · तैः (instr. pl. m. of तद् — by them) · निवेदितान् (pp. acc. pl. m. of नि + √विद् causative — presented) · दृष्ट्वा (printed दृष्टा; gerund of √दृश् — having seen) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · कौरवाः (nom. pl. m. — the Kauravas) · तदा (indecl. — then) · शिष्टाः (pp. nom. pl. m. of √शास् — disciplined, cultured) · च (indecl. — and) · वर्णाः (nom. pl. m. — the classes, varṇas) · पौराः (nom. pl. m. — the citizens) · ये (nom. pl. m. of यद् — who) · ते (nom. pl. m. of तद् — they) · हर्षात् (abl. sg. m. — from joy) · अव्यक्रुशुः (printed च्यक्रुशुर्; imperfect 3 pl. of वि + √क्रुश् — cried out) · भृशम् (indecl. — greatly)
 
 **Imagery, sound & craft:** The arrival is public: Kauravas and citizens, all varṇas, cry out in joy. The reception is the first glimpse of the Pāṇḍavas' place in the public heart — the city adopts the forest princes with a shout, and the story of their life among the Kurus begins.
 

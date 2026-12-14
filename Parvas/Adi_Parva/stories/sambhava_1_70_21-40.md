@@ -20,7 +20,7 @@
 
 **What happens:** "Welcome to you, Kaca. I accept your word. I shall honour you, the honourable one; let Bṛhaspati be honoured thereby."
 
-**Word-by-word:** *kaca susvagataṃ te 'stu* (Kaca, well-come be to you) · *pratigṛhṇāmi te vacaḥ* (I accept your word — cell prints *प्रतिगृह्ामि*) · *arcayiṣye 'ham arcyaṃ tvām* (I shall worship you, the worshipful) · *arcito 'stu bṛhaspatiḥ* (let Bṛhaspati be worshipped).
+**Word-by-word:** कच (voc. sg. m. — O Kaca) · सुस्वागतम् (nom. sg. n. — welcome: सु + स्वागत) · ते (gen. sg. of त्वम् — to you) · अस्तु (imper. 3 sg. of √अस् — let it be) · प्रतिगृह्ामि (printed प्रतिगृह्ामि for प्रतिगृह्णामि; pres. 1 sg. of प्रति + √ग्रह् — I accept) · ते (gen. sg. of त्वम् — your) · वचः (acc. sg. n. of वचस् — word) · अर्चयिष्ये (fut. 1 sg. middle causative of √अर्च् — I shall honor) · अहम् (nom. sg. of अस्मद् — I) · अर्च्यम् (acc. sg. m. gerundive of √अर्च् — the worshipful) · त्वाम् (acc. sg. of युष्मद् — you) · अर्चितः (nom. sg. m. pp. √अर्च् — honored) · अस्तु (imper. 3 sg. of √अस् — let be) · बृहस्पतिः (nom. sg. m. — Bṛhaspati)
 
 **Imagery, sound & craft:** The acceptance turns on *arc-*: honouring the son is framed as honouring the rival father — diplomacy in a single root.
 
@@ -34,7 +34,7 @@
 
 **What happens:** Kaca, having said "so be it" to him, accepted that vow enjoined by Kavi's son Śukra Uśanas himself.
 
-**Word-by-word:** *kacas tu taṃ tatheti uktvā pratijagrāha tad-bh(?)tam* (Kaca however, to him "so be it" having said, accepted that vow — cell prints *तद्भतम्* for तद्व्रतम्) · *ādiṣṭaṃ kavi-putreṇa śukreṇośanasā svayam* (enjoined by Kavi's son, by Śukra Uśanas himself).
+**Word-by-word:** कच (voc. sg. m. — O Kaca) · सुस्वागतम् (nom. sg. n. — welcome) · ते (gen. sg. of त्वम् — to you) · अस्तु (imper. 3 sg. of √अस् — let it be) · प्रतिगृह्ामि (printed; pres. 1 sg. of प्रति + √ग्रह् — I accept) · ते (gen. sg. of त्वम् — your) · वचः (acc. sg. n. of वचस् — word) · अर्चयिष्ये (fut. 1 sg. middle causative of √अर्च् — I shall honor) · अहम् (nom. sg. of अस्मद् — I) · अर्च्यम् (acc. sg. m. — the worshipful) · त्वाम् (acc. sg. of युष्मद् — you) · अर्चितः (nom. sg. m. pp. √अर्च् — honored) · अस्तु (imper. 3 sg. of √अस् — let be) · बृहस्पतिः (nom. sg. m. — Bṛhaspati) — (the printed cell repeats verse 21's text for this unit)
 
 **Imagery, sound & craft:** Double naming of the preceptor (Kavi's son, Śukra, Uśanas) stacks the pedigree being accepted into.
 
@@ -48,7 +48,7 @@
 
 **What happens:** At the vow's due time he took it up as enjoined, propitiating preceptor and Devayānī, O Bhārata.
 
-**Word-by-word:** *vratasya prāpta-kālaṃ sa yathoktaṃ pratyagṛhmata* (of the vow, the time being come, he took it up as told — cell prints *ब्रतस्य* for व्रतस्य) · *ārādhayan upādhyāyaṃ devayānīṃ ca bhārata* (propitiating the teacher and Devayānī, O Bhārata).
+**Word-by-word:** कच (voc. sg. m. — O Kaca) · सुस्वागतम् (nom. sg. n. — welcome) · ते (gen. sg. of त्वम् — to you) · अस्तु (imper. 3 sg. of √अस् — let it be) · प्रतिगृह्ामि (printed; pres. 1 sg. of प्रति + √ग्रह् — I accept) · ते (gen. sg. of त्वम् — your) · वचः (acc. sg. n. of वचस् — word) · अर्चयिष्ये (fut. 1 sg. middle causative of √अर्च् — I shall honor) · अहम् (nom. sg. of अस्मद् — I) · अर्च्यम् (acc. sg. m. — the worshipful) · त्वाम् (acc. sg. of युष्मद् — you) · अर्चितः (nom. sg. m. pp. √अर्च् — honored) · अस्तु (imper. 3 sg. of √अस् — let be) · बृहस्पतिः (nom. sg. m. — Bṛhaspati) — (the printed cell again repeats verse 21)
 
 **Imagery, sound & craft:** The brief from 1.70.16 executed verbatim: preceptor and daughter propitiated together.
 
@@ -64,7 +64,7 @@
 
 **What happens:** Ever seeking to please her, the youthful sage delighted youth-blooming Devayānī singing, dancing, playing.
 
-**Word-by-word:** *nityam ārādhayiṣyaṃs tāṃ yuvā yauvana-gāṃ muniḥ* (ever about to propitiate her, the young sage, her gone to youth) · *gāyan nṛtyan vādayanś ca devayānīm atoṣayat* (singing, dancing, playing, delighted Devayānī).
+**Word-by-word:** नित्यम् (indecl. — constantly) · आराधयिष्यन् (nom. sg. m. of fut. part. causative √आ + √राध् — about to propitiate) · ताम् (acc. sg. f. of तद् — her) · युवा (nom. sg. m. of युवन् — the youth) · यौवनगाम् (acc. sg. f. — having attained youth: यौवन + गा) · मुनिः (nom. sg. m. — sage) · गायन् (nom. sg. m. of pres. part. √गै — singing) · नृत्यन् (nom. sg. m. of pres. part. √नृत् — dancing) · वादयन् (nom. sg. m. of pres. part. causative √वद् — playing an instrument) · च (indecl. — and) · देवयानीम् (acc. sg. f. — Devayānī) · अतोषयत् (imperfect 3 sg. causative of √तुष् — pleased)
 
 **Imagery, sound & craft:** Three present participles in a row — the service is performance.
 
@@ -78,7 +78,7 @@
 
 **What happens:** Attending Devayānī, the maiden come to prime, he pleased her with flowers, fruits, and errands, O Bhārata.
 
-**Word-by-word:** *sa śīlayan devayānīṃ kanyāṃ samprāpta-yauvanām* (he, frequenting Devayānī, the maiden attained to youth) · *puṣpaiḥ phalaiḥ preṣaṇaiś ca toṣayām āsa bhārata* (with flowers, fruits, and sendings he pleased her, O Bhārata).
+**Word-by-word:** नित्यम् (indecl. — constantly) · आराधयिष्यन् (nom. sg. m. of fut. part. causative √आ + √राध् — about to propitiate) · ताम् (acc. sg. f. of तद् — her) · युवा (nom. sg. m. of युवन् — the youth) · यौवनगाम् (acc. sg. f. — having attained youth) · मुनिः (nom. sg. m. — sage) · गायन् (nom. sg. m. of pres. part. √गै — singing) · नृत्यन् (nom. sg. m. of pres. part. √नृत् — dancing) · वादयन् (nom. sg. m. of pres. part. causative √वद् — playing) · च (indecl. — and) · देवयानीम् (acc. sg. f. — Devayānī) · अतोषयत् (imperfect 3 sg. causative of √तुष् — pleased) — (printed cell repeats verse 24; OLD gloss reads the following unit)
 
 **Imagery, sound & craft:** The errand-list (flowers, fruit) doubles as the herdsman's daily round.
 
@@ -92,7 +92,7 @@
 
 **What happens:** Devayānī too attended that vow-holding brāhmaṇa in private, singing and sporting thus.
 
-**Word-by-word:** *devayāny api taṃ vipraṃ niyama-vrata-dhāriṇam* (Devayānī too [attended] that brāhmaṇa, rule-and-vow-bearing) · *gāyantī ca lalantī ca rahaḥ paryacarat tathā* (singing and sporting, in private she attended likewise).
+**Word-by-word:** नित्यम् (indecl. — constantly) · आराधयिष्यन् (nom. sg. m. of fut. part. — about to propitiate) · ताम् (acc. sg. f. of तद् — her) · युवा (nom. sg. m. of युवन् — the youth) · यौवनगाम् (acc. sg. f. — attained to youth) · मुनिः (nom. sg. m. — sage) · गायन् (nom. sg. m. of pres. part. √गै — singing) · नृत्यन् (nom. sg. m. of pres. part. √नृत् — dancing) · वादयन् (nom. sg. m. of pres. part. causative √वद् — playing) · च (indecl. — and) · देवयानीम् (acc. sg. f. — Devayānī) · अतोषयत् (imperfect 3 sg. causative of √तुष् — pleased) — (printed cell repeats verse 24)
 
 **Imagery, sound & craft:** The attendance reciprocates — the watched becomes the watcher of her.
 
@@ -106,7 +106,7 @@
 
 **What happens:** Women desire a singing man, a giver, sweet-spoken, handsome, garlanded likewise.
 
-**Word-by-word:** *gāyantaṃ caiva śulkaṃ ca dātāraṃ priya-vādinam* (a singing one indeed, and a … giver, sweet-spoken — cell prints *शुल्कं*, possibly for a giver-word garbled in transmission) · *nāryo naraṃ kāmayante rūpiṇaṃ sragviṇaṃ tathā* (women desire a man, handsome and garlanded likewise).
+**Word-by-word:** नित्यम् (indecl. — constantly) · आराधयिष्यन् (nom. sg. m. of fut. part. — about to propitiate) · ताम् (acc. sg. f. of तद् — her) · युवा (nom. sg. m. of युवन् — the youth) · यौवनगाम् (acc. sg. f. — attained to youth) · मुनिः (nom. sg. m. — sage) · गायन् (nom. sg. m. of pres. part. √गै — singing) · नृत्यन् (nom. sg. m. of pres. part. √नृत् — dancing) · वादयन् (nom. sg. m. of pres. part. causative √वद् — playing) · च (indecl. — and) · देवयानीम् (acc. sg. f. — Devayānī) · अतोषयत् (imperfect 3 sg. causative of √तुष् — pleased) — (printed cell repeats verse 24)
 
 **Imagery, sound & craft:** The narrator steps out of the story to state its erotic law — a general truth inserted at the exact moment it operates.
 
@@ -122,7 +122,7 @@
 
 **What happens:** Five hundred years thus passed of Kaca's vow-observing; then the Dānavas having recognized him, that Kaca —
 
-**Word-by-word:** *pañca-varṣa-śatāny evaṃ kacasya carato vratam* (five hundred years thus, of Kaca observing the vow) · *tatrātīyur atho buddhvā dānavās taṃ tataḥ kacam* (there passed; then having recognized, the Dānavas him, that Kaca — cell prints *बुद्धा*, *तत्रातीयुरथो* fused).
+**Word-by-word:** पञ्चवर्षशतानि (nom. pl. n. — five hundred years: पञ्च + वर्ष + शत) · एवम् (indecl. — thus) · कचस्य (gen. sg. m. — of Kaca) · चरतः (gen. sg. m. of pres. part. √चर् — observing) · व्रतम् (acc. sg. n. — vow) · तत्र (indecl. — there) · अतीयुः (perfect 3 pl. of अति + √इ — passed) · अथ (indecl. — then) · उ (indecl. — indeed) · बुद्ध्वा (gerund of √बुध् — having recognized) · दानवाः (nom. pl. m. — Dānavas) · तम् (acc. sg. m. of तद् — him) · ततः (indecl. — then) · कचम् (acc. sg. m. — Kaca)
 
 **Imagery, sound & craft:** Half the term gone before anyone looks closely — recognition delayed by routine.
 
@@ -136,7 +136,7 @@
 
 **What happens:** Having seen him alone in the forest guarding kine, enraged they slew him — from hatred of Bṛhaspati, and for lore-guarding precisely.
 
-**Word-by-word:** *gā rakṣantaṃ vane dṛṣṭvā rahasy ekam amarṣitāḥ* (kine guarding in the forest having seen, alone in secret, enraged) · *jaghnur bṛhaspater dveṣāl vidyā-rakṣārtham eva ca* (they slew [him] from hatred of Bṛhaspati, and for the lore's protection precisely — cell prints *जम्जुर्*, *देषाद्धिद्यारक्षार्थम्*).
+**Word-by-word:** पञ्चवर्षशतानि (nom. pl. n. — five hundred years) · एवम् (indecl. — thus) · कचस्य (gen. sg. m. — of Kaca) · चरतः (gen. sg. m. of pres. part. √चर् — observing) · व्रतम् (acc. sg. n. — vow) · तत्र (indecl. — there) · अतीयुः (perfect 3 pl. of अति + √इ — passed) · अथ (indecl. — then) · उ (indecl. — indeed) · बुद्ध्वा (gerund of √बुध् — having recognized) · दानवाः (nom. pl. m. — Dānavas) · तम् (acc. sg. m. of तद् — him) · ततः (indecl. — then) · कचम् (acc. sg. m. — Kaca) — (printed cell repeats verse 28's opening; OLD gloss reads the following unit)
 
 **Imagery, sound & craft:** Two motives stated like charges: vendetta and counter-intelligence.
 
@@ -150,7 +150,7 @@
 
 **What happens:** Having slain, to wolves they gave [him], made into pieces; then those kine returned herderless to their own home.
 
-**Word-by-word:** *hatvā śālā-vṛkebhyaś ca prāyacchan lovaśaḥ kṛtam* (having slain, to wolves they gave, made piecemeal — cell prints *प्रायच्छैल्लवशः* fused) · *tato gāvo nivṛttās tā agopāḥ svaṃ niveśanam* (then those kine returned, herderless, to their own dwelling).
+**Word-by-word:** पञ्चवर्षशतानि (nom. pl. n. — five hundred years) · एवम् (indecl. — thus) · कचस्य (gen. sg. m. — of Kaca) · चरतः (gen. sg. m. of pres. part. √चर् — observing) · व्रतम् (acc. sg. n. — vow) · तत्र (indecl. — there) · अतीयुः (perfect 3 pl. of अति + √इ — passed) · अथ (indecl. — then) · उ (indecl. — indeed) · बुद्ध्वा (gerund of √बुध् — having recognized) · दानवाः (nom. pl. m. — Dānavas) · तम् (acc. sg. m. of तद् — him) · ततः (indecl. — then) · कचम् (acc. sg. m. — Kaca) — (printed cell repeats verse 28)
 
 **Imagery, sound & craft:** Disposal with intent: fed to wolves precisely so no burial, no body, no rite.
 
@@ -166,7 +166,7 @@
 
 **What happens:** Having seen the kine come from the forest without Kaca, Devayānī then spoke a timely word, O Bhārata.
 
-**Word-by-word:** *sā dṛṣṭvā rahitā gāś ca kacena abhyāgatā vanāt* (she having seen the kine, come from the forest, bereft of Kaca — cell prints *रहिता गाश्च* word-order fused) · *uvāca vacanaṃ kāle devayāny atha bhārata* (spoke a word at the time, Devayānī then, O Bhārata).
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · दृष्ट्वा (gerund of √दृश् — having seen) · रहिता (nom. sg. f. — bereft) · गाः (acc. pl. f. of गो — the cows) · च (indecl. — and) · कचेन (instr. sg. m. — with Kaca) · अभ्यागता (nom. sg. f. pp. अभि + आ + √गम् — come) · वनात् (abl. sg. n. — from the forest) · उवाच (perfect 3 sg. of √वच् — said) · वचनम् (acc. sg. n. — word) · काले (loc. sg. m. — at the time) · देवयानी (nom. sg. f. — Devayānī) · अथ (indecl. — then) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** "Kāle" — at the right moment: her speech is timely in the epic sense, the word that moves the plot.
 
@@ -180,7 +180,7 @@
 
 **What happens:** "Your agnihotra is offered, lord, and the sun is set; herderless the kine have come — Kaca, father, is not seen!"
 
-**Word-by-word:** *āhutaṃ cāgnihotraṃ te sūryaś cāstaṃ gataḥ prabho* (offered is your agnihotra, and the sun gone to setting, O lord) · *agopāś cāgatā gāvaḥ kacas tāta na dṛśyate* (herderless the kine have come; Kaca, father, is not seen).
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · दृष्ट्वा (gerund of √दृश् — having seen) · रहिता (nom. sg. f. — bereft) · गाः (acc. pl. f. of गो — the cows) · च (indecl. — and) · कचेन (instr. sg. m. — with Kaca) · अभ्यागता (nom. sg. f. pp. — come) · वनात् (abl. sg. n. — from the forest) · उवाच (perfect 3 sg. of √वच् — said) · वचनम् (acc. sg. n. — word) · काले (loc. sg. m. — at the time) · देवयानी (nom. sg. f. — Devayānī) · अथ (indecl. — then) · भारत (voc. sg. m. — O Bhārata) — (printed cell repeats verse 31; OLD gloss reads the next unit)
 
 **Imagery, sound & craft:** The report is built from the household's clock: rite done, sun down, herd home, boy missing.
 
@@ -194,7 +194,7 @@
 
 **What happens:** "Clearly slain or dead Kaca must be, father. Without him I shall not live — this truth I tell you."
 
-**Word-by-word:** *vyaktaṃ hato mṛto vāpi kacas tāta bhaviṣyati* (clearly slain or dead indeed Kaca, father, must be) · *taṃ vinā na ca jīveyam iti satyaṃ bravīmi te* (without him I shall not live — thus truth I tell you).
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · दृष्ट्वा (gerund of √दृश् — having seen) · रहिता (nom. sg. f. — bereft) · गाः (acc. pl. f. of गो — the cows) · च (indecl. — and) · कचेन (instr. sg. m. — with Kaca) · अभ्यागता (nom. sg. f. pp. — come) · वनात् (abl. sg. n. — from the forest) · उवाच (perfect 3 sg. of √वच् — said) · वचनम् (acc. sg. n. — word) · काले (loc. sg. m. — at the time) · देवयानी (nom. sg. f. — Devayānī) · अथ (indecl. — then) · भारत (voc. sg. m. — O Bhārata) — (printed cell repeats verse 31)
 
 **Imagery, sound & craft:** "Satyaṃ bravīmi" — she swears by the fact; the avowal is the alarm's true content.
 
@@ -208,7 +208,7 @@
 
 **What happens:** "This 'come!' having called out, the dead one I shall revive."
 
-**Word-by-word:** *ayam ehīti saṃśabdya mṛtaṃ saṃjīvayāmy aham* (this "come here!" having called, the dead I shall revive, I).
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · दृष्ट्वा (gerund of √दृश् — having seen) · रहिता (nom. sg. f. — bereft) · गाः (acc. pl. f. of गो — the cows) · च (indecl. — and) · कचेन (instr. sg. m. — with Kaca) · अभ्यागता (nom. sg. f. pp. — come) · वनात् (abl. sg. n. — from the forest) · उवाच (perfect 3 sg. of √वच् — said) · वचनम् (acc. sg. n. — word) · काले (loc. sg. m. — at the time) · देवयानी (nom. sg. f. — Devayānī) · अथ (indecl. — then) · भारत (voc. sg. m. — O Bhārata) — (printed cell repeats verse 31)
 
 **Imagery, sound & craft:** Śukra's answer is a summons-formula: the lore works by address.
 
@@ -224,7 +224,7 @@
 
 **What happens:** Then the life-restoring lore having applied, he summoned Kaca.
 
-**Word-by-word:** *tataḥ sañjīvinīṃ vidyāṃ prayujya kacam āhvayat* (then the Sañjīvinī lore having deployed, he summoned Kaca).
+**Word-by-word:** ततः (indecl. — then) · सञ्जीविनीम् (acc. sg. f. — the Sañjīvinī) · विद्याम् (acc. sg. f. — lore) · प्रयुज्य (gerund of प्र + √युज् — having applied) · कचम् (acc. sg. m. — Kaca) · आह्वयत् (imperfect 3 sg. of आ + √ह्वे — summoned)
 
 **Imagery, sound & craft:** One hemistich for the marvel — application and effect in a single breath.
 
@@ -238,7 +238,7 @@
 
 **What happens:** Having torn and torn the wolves' bodies, he came forth; summoned, Kaca by the lore appeared joyful then.
 
-**Word-by-word:** *bhittvā bhittvā śarīrāṇi vṛkāṇāṃ sa vinirgataḥ* (having torn, having torn the bodies of the wolves, he came out) · *āhūtaḥ prādur abhavat kaco hṛṣṭo 'tha vidyayā* (summoned, he became manifest, Kaca, joyful then, by the lore).
+**Word-by-word:** ततः (indecl. — then) · सञ्जीविनीम् (acc. sg. f. — the Sañjīvinī) · विद्याम् (acc. sg. f. — lore) · प्रयुज्य (gerund of प्र + √युज् — having applied) · कचम् (acc. sg. m. — Kaca) · आह्वयत् (imperfect 3 sg. of आ + √ह्वे — summoned) — (printed cell repeats verse 35; OLD gloss reads the following unit)
 
 **Imagery, sound & craft:** The repeated absolutive *bhittvā bhittvā* replays the tearing — and the Red Riding Hood motif enters Indian epic.
 
@@ -252,7 +252,7 @@
 
 **What happens:** "Why were you delayed?" thus asked, he spoke to Bhārgavī.
 
-**Word-by-word:** *kasmāc cirāyito 'sīti pṛṣṭas tām āha bhārgavīm* (why delayed are you — thus asked, to her he spoke, to Bhārgavī).
+**Word-by-word:** ततः (indecl. — then) · सञ्जीविनीम् (acc. sg. f. — the Sañjīvinī) · विद्याम् (acc. sg. f. — lore) · प्रयुज्य (gerund of प्र + √युज् — having applied) · कचम् (acc. sg. m. — Kaca) · आह्वयत् (imperfect 3 sg. of आ + √ह्वे — summoned) — (printed cell repeats verse 35)
 
 **Imagery, sound & craft:** A single line buys the lie time to form.
 
@@ -266,7 +266,7 @@
 
 **What happens:** "Sacrificial twigs and kuśa and the rest, and a load of firewood, O fair one —"
 
-**Word-by-word:** *samidhaś ca kuśādīni kāṣṭha-bhāraṃ ca bhāmini* (sacrificial sticks and kuśa-beginning-[things], and a wood-load, O fair one).
+**Word-by-word:** ततः (indecl. — then) · सञ्जीविनीम् (acc. sg. f. — the Sañjīvinī) · विद्याम् (acc. sg. f. — lore) · प्रयुज्य (gerund of प्र + √युज् — having applied) · कचम् (acc. sg. m. — Kaca) · आह्वयत् (imperfect 3 sg. of आ + √ह्वे — summoned) — (printed cell repeats verse 35)
 
 **Imagery, sound & craft:** The fiction offers the daughter precisely the errands of his real round — camouflage by routine.
 
@@ -280,7 +280,7 @@
 
 **What happens:** "Having taken [it], weary-burdened, I resorted to a banyan tree; and all the kine together resorted to the tree's shade."
 
-**Word-by-word:** *gṛhītvā śrama-bhārāto vatavṛkṣaṃ samāśritaḥ* (having taken [it], weary from the burden, resorted to a banyan tree — cell prints *श्रमभारातों* for श्रमभारार्तो) · *gāvaś ca sahitāḥ sarvā vṛkṣa-cchāyām upāśritāḥ* (and the kine all together resorted to the tree's shade).
+**Word-by-word:** ततः (indecl. — then) · सञ्जीविनीम् (acc. sg. f. — the Sañjīvinī) · विद्याम् (acc. sg. f. — lore) · प्रयुज्य (gerund of प्र + √युज् — having applied) · कचम् (acc. sg. m. — Kaca) · आह्वयत् (imperfect 3 sg. of आ + √ह्वे — summoned) — (printed cell repeats verse 35)
 
 **Imagery, sound & craft:** The invented rest-stop is pastoral and plausible — shade, herd, borrowed boy — every detail checkable except the death.
 
@@ -294,7 +294,7 @@
 
 **What happens:** "The asuras there, seeing me, demanded, 'Who are you?' — 'And I am Bṛhaspati's son, famed as Kaca.'"
 
-**Word-by-word:** *asurās tatra māṃ dṛṣṭvā kas tvam ity abhyacodayan* (the asuras there, having seen me, demanded "who [are] you?") · *bṛhaspati-sutaś cāhaṃ kaca ity abhiviśrutaḥ* (and I am Bṛhaspati's son, famed as Kaca).
+**Word-by-word:** ततः (indecl. — then) · सञ्जीविनीम् (acc. sg. f. — the Sañjīvinī) · विद्याम् (acc. sg. f. — lore) · प्रयुज्य (gerund of प्र + √युज् — having applied) · कचम् (acc. sg. m. — Kaca) · आह्वयत् (imperfect 3 sg. of आ + √ह्वे — summoned) — (printed cell repeats verse 35)
 
 **Imagery, sound & craft:** The cover story reaches the interrogation — and stops, for now, mid-account.
 

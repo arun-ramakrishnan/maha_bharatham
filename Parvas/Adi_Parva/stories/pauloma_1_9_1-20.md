@@ -19,7 +19,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** Ruru leaves the assembled sages, goes into the thick forest, and cries out in grief.
 
-**Word-by-word:** *teṣu tatropaviṣṭeṣu brāhmaṇeṣu mahātmasu* — "while those high-souled Brāhmaṇas remained seated there" — the locative absolute sets the scene from 1.8.27; *gahanaṃ vanam* — "the dense forest," the epic's default site of trial and revelation; *cukrośa* — "he cried aloud" (an intensive perfect of *kruś*); *ati-duḥkhitaḥ* — "exceedingly afflicted."
+**Word-by-word:** तेषु (loc. pl. m. of तद् — while they) · तत्र (indecl. — there) · उपविष्टेषु (loc. pl. m. pp. उप + √विश् — were seated) · ब्राह्मणेषु (loc. pl. m. — Brāhmaṇas) · महात्मसु (loc. pl. m. — great souls) · रुरुः (nom. sg. m. — Ruru) · चुक्रोश (perfect 3 sg. of √क्रुश् — cried out) · गहनम् (acc. sg. n. — dense) · वनम् (acc. sg. n. — forest) · गत्वा (gerund of √गम् — having gone) · अतिदुःखितः (nom. sg. m. — exceedingly grieved: अति + दुःखित)
 
 **Imagery, sound & craft:** The verse is a hinge: the seated assembly keeps its place (1.8.27's *tatraiva*) while the one man who cannot sit goes *gahanaṃ vanam*. Sound reinforces the break — the sibilant-heavy first line gives way to the hard *k* of *cukrośa*.
 
@@ -37,7 +37,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** Overcome by sorrow, Ruru wails and begins to speak, remembering Pramadvarā.
 
-**Word-by-word:** *śokenābhihatas* — "struck by grief" — *abhi-hata* is the verb of a blow; grief is an assault, like *madanopahata* in 1.8.14; *vilapan karuṇaṃ bahu* — "lamenting pitifully at length"; *śocan* — "mourning"; *smṛtvā priyāṃ pramadvarām* — "having remembered his beloved Pramadvarā" — the name is the last word.
+**Word-by-word:** शोकेन (instr. sg. m. — with grief) · अभिहतः (nom. sg. m. pp. अभि + √हन् — struck) · सः (nom. sg. m. of तद् — he) · अथ (indecl. — then) · विलपन् (nom. sg. m. of pres. part. वि + √लप् — wailing) · करुणम् (indecl. — piteously) · बहु (indecl. — much) · अब्रवीत् (imperfect 3 sg. of √ब्रू — said) · वचनम् (acc. sg. n. — speech) · शोचन् (nom. sg. m. of pres. part. √शुच् — grieving) · प्रियाम् (acc. sg. f. — dear one) · स्मृत्वा (gerund of √स्मृ — having recalled) · प्रमद्वराम् (acc. sg. f. — Pramadvarā)
 
 **Imagery, sound & craft:** Three participles — *abhihatas*, *vilapan*, *śocan* — pile up before the speech begins; the grammar itself delays what he says. The verse ends on her name, so the lament that follows is literally about her.
 
@@ -55,7 +55,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** Ruru says she lies on the ground, slim and beautiful, her face like the full moon, and it feels as though she is taking his breath away.
 
-**Word-by-word:** *śete sā bhuvi* — "she lies on the ground" — the same *bhuvi* as 1.8.20–22; *tanvaṅgī* — "slender-limbed"; *mama śokavivardhinī* — "increasing my grief"; *prāṇān apaharantīva* — "as if stealing my life-breaths" — the *iva* keeps the metaphor from becoming a claim; *pūrṇa-candra-nibhānanā* — "whose face is like the full moon."
+**Word-by-word:** शेते (pres. 3 sg. middle of √शी — lies) · सा (nom. sg. f. of तद् — she) · भुवि (loc. sg. f. — on the ground) · तन्वङ्गी (nom. sg. f. — slender-limbed: तनु + अङ्गी) · मम (gen. sg. of अस्मद् — my) · शोकविवर्धिनी (nom. sg. f. — increasing grief: शोक + विवर्धिनी) · प्राणान् (acc. pl. m. — breaths) · अपहरन्ती (nom. sg. f. of pres. part. अप + √हृ — taking away) · इव (indecl. — as if) · पूर्णचन्द्रनिभानना (nom. sg. f. — with face like the full moon: पूर्ण + चन्द्र + निभानना)
 
 **Imagery, sound & craft:** The full-moon face is a standard epic beauty-image, but here it is attached to a body on the ground — the moon has fallen. The *iva* ("as it were") is crucial: he does not say she is really taking his breath, only that grief feels like suffocation.
 
@@ -73,7 +73,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** He says that even as she died she seemed to carry his own life away with her.
 
-**Word-by-word:** *pīnāyata-śroṇī* — "full and broad-hipped"; *padma-patra-nibhekṣaṇā* — "eyes like lotus petals"; *mumūrṣur api* — "even about to die" — the desiderative from 1.8.18 applied now to her; *me prāṇān ādāyāśu gamiṣyati* — "she will quickly go, taking my life-breaths."
+**Word-by-word:** यदि (indecl. — if) · पीनायतश्रोणी (nom. sg. f. — of full and broad hips: पीन + आयत + श्रोणी) · पद्मपत्रनिभेक्षणा (nom. sg. f. — with eyes like lotus petals: पद्म + पत्र + निभ + ईक्षणा) · मुमूर्षुः (nom. sg. f. of desiderative √मृ — about to die) · अपि (indecl. — even) · मे (gen. sg. of अस्मद् — my) · प्राणान् (acc. pl. m. — breaths) · आदाय (gerund of आ + √दा — having taken) · आशु (indecl. — swiftly) · गमिष्यति (fut. 3 sg. of √गम् — will go)
 
 **Imagery, sound & craft:** The verse is a conditional — *yadi* — left unresolved until verse 6's *yadi dattaṃ...*. The syntax makes his love a logical premise: if she takes my life, then let my merit recall it. Emotion builds an argument.
 
@@ -91,7 +91,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** He says the worst part is that the ritual offerings for his ancestors will now lapse, and asks what greater sorrow there could be.
 
-**Word-by-word:** *lupta-piṇḍasya* — "of one whose *piṇḍa* (rice-ball offering to the dead) has been cut off" — in the Vedic economy, a son's duty to continue the offerings; *tasya me* — "of me, such as I am"; *pitṛ-mātṛ-sakhīnām* — "of fathers, mothers, and friends"; *bāndhavānām ca sarveṣām* — "and of all kinsfolk"; *kiṃ nu duḥkham ataḥ param* — "what sorrow is beyond this?"
+**Word-by-word:** पितृमातृसखीनाम् (gen. pl. m. — of father, mother, and friends: पितृ + मातृ + सखी) · च (indecl. — and) · लुप्तपिण्डस्य (gen. sg. m. — of one whose offerings have ceased: लुप्त + पिण्ड) · तस्य (gen. sg. m. of तद् — of that) · मे (gen. sg. of अस्मद् — of me) · बान्धवानाम् (gen. pl. m. — of kinsmen) · च (indecl. — and) · सर्वेषाम् (gen. pl. m. — of all) · किम् (indecl. — what) · नु (indecl. — indeed) · दुःखम् (nom. sg. n. — sorrow) · अतः (indecl. — than this) · परम् (nom. sg. n. — greater)
 
 **Imagery, sound & craft:** The verse turns from the bodily (breath, face, hips) to the ritual (*piṇḍa*). Grief is measured in religious obligation: he has lost the ability to perform his duty to the dead, and so has lost his place in the continuity of the family.
 
@@ -109,7 +109,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** He offers the merit of his good deeds — gifts, austerity, service to his teachers — as the price for bringing her back.
 
-**Word-by-word:** *yadi dattam* — "if anything was given" — *dāna*, charity; *tapas taptam* — "austerity practiced" — the Bhārgava family's discipline (1.8.3, 5); *guravo vā mayā yadi samyag ārādhitāḥ* — "or if preceptors were rightly honored by me"; *tena* — "by that" — the merit as a instrument; *saṃjīvatu mama priyā* — "let my beloved come alive again" — the *sam-jīv* root of revival.
+**Word-by-word:** यदि (indecl. — if) · दत्तम् (nom. sg. n. pp. √दा — given) · तपः (nom. sg. n. of तपस् — austerity) · तप्तम् (nom. sg. n. pp. √तप् — practiced) · गुरवः (nom. pl. m. — elders) · वा (indecl. — or) · मया (instr. sg. of अस्मद् — by me) · यदि (indecl. — if) · सम्यक् (indecl. — fully) · आराधिताः (nom. pl. m. pp. आ + √राध् — propitiated) · तेन (instr. sg. n. of तद् — by that) · संजीवतु (imper. 3 sg. of सम् + √जीव् — let her live) · मम (gen. sg. of अस्मद् — my) · प्रिया (nom. sg. f. — beloved)
 
 **Imagery, sound & craft:** Three *yadi* clauses stack into a ledger, then *tena* cashes it in. The grammar is the theology: merit is a quantifiable store that can be spent.
 
@@ -127,7 +127,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** He calls on his lifelong self-control and vows as a truth that should make her rise.
 
-**Word-by-word:** *janma-prabhṛti* — "from birth onward"; *yatātmā* — "self-controlled" — the discipline of 1.8.3; *dhṛta-vrataḥ* — "of firm vows" — the same root as the terrible vow he will make in 1.9.25; *tathā* — "therefore, by that"; *samuttiṣṭhatu* — "let her rise up" — the verb Yama will repeat in 1.9.21; *bhāminī* — "the radiant/spirited woman."
+**Word-by-word:** यथा (indecl. — as) · च (indecl. — and) · जन्मप्रभृति (indecl. — from birth: जन्म + प्रभृति) · यतात्मा (nom. sg. m. — of restrained self: यत + आत्मन्) · अहम् (nom. sg. of अस्मद् — I) · धृतव्रतः (nom. sg. m. — of firm vows) · प्रमद्वरा (nom. sg. f. — Pramadvarā) · तथा (indecl. — so) · अद्य (indecl. — today) · एषा (nom. sg. f. of एतद् — this one) · समुत्तिष्ठतु (imper. 3 sg. of सम् + उद् + √स्था — let her arise) · भामिनी (nom. sg. f. — fair lady)
 
 **Imagery, sound & craft:** The verse mirrors the previous one (*yathā ... tathā*) but changes the basis from merit to truthfulness. The double appeal shows a mind trying every lever.
 
@@ -145,7 +145,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** While Ruru is still weeping, a divine messenger comes to him in the forest and begins to speak.
 
-**Word-by-word:** *evaṃ lālapyatas tasya* — "while he was thus lamenting" — the bracketed stage direction links back to verses 1–7; *bhāryārthe duḥkhitasya ca* — "grieving for his wife"; *devadūtas tadā 'bhyetya* — "then a god's messenger approaching"; *vākyam āha ruruṃ vane* — "spoke a word to Ruru in the forest."
+**Word-by-word:** एवम् (indecl. — thus) · लालप्यतः (gen. sg. m. of pres. part. लालप् — of one wailing) · तस्य (gen. sg. m. of तद् — his) · भार्यार्थे (loc. sg. — for his wife: भार्या + अर्थ) · दुःखितस्य (gen. sg. m. — grieved) · च (indecl. — and) · देवदूतः (nom. sg. m. — divine messenger: देव + दूत) · तदा (indecl. — then) · अभ्येत्य (gerund of अभि + आ + √इ — having approached) · वाक्यम् (acc. sg. n. — speech) · आह (perfect 3 sg. of √अह् — spoke) · रुरुम् (acc. sg. m. — Ruru) · वने (loc. sg. n. — in the forest)
 
 **Imagery, sound & craft:** The brackets are the edition's way of marking a narrative bridge rather than a spoken verse — the text signals its own seam. The phrase *vane* repeats 1.9.1: the forest is the same room throughout.
 
@@ -163,7 +163,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** He adds one more appeal — his unwavering devotion to Kṛṣṇa/Viṣṇu — and asks that his beloved live.
 
-**Word-by-word:** *kṛṣṇe viṣṇau hṛṣīkeśe* — the three names in one line — Kṛṣṇa ("the dark one"), Viṣṇu ("the all-pervading"), Hṛṣīkeśa ("lord of the senses"); *lokeśe* — "lord of the worlds"; *asura-vidviṣi* — "foe of the Asuras"; *niścalā bhaktiḥ* — "unmoving devotion" — the *bhakti* vocabulary; *jīvatu* — "let her live" — the same verb as *saṃjīvatu* in 6, now simpler.
+**Word-by-word:** कृष्णे (loc. sg. m. — in Kṛṣṇa) · विष्णौ (loc. sg. m. — in Viṣṇu) · हृषीकेशे (printed हषीकेशे; loc. sg. m. — in Hṛṣīkeśa: हृषीक + ईश) · लोकेशे (loc. sg. m. — in the lord of worlds: लोक + ईश) · असुरविद्विषि (printed असुरविद्धिषि; loc. sg. m. — in the foe of the asuras: असुर + विद्विष्) · यदि (indecl. — if) · मे (gen. sg. of अस्मद् — my) · निश्चला (nom. sg. f. — unwavering: निः + चला) · भक्तिः (nom. sg. f. — devotion) · मम (gen. sg. of अस्मद् — my) · जीवतु (imper. 3 sg. of √जीव् — let her live) · सा (nom. sg. f. of तद् — she) · प्रिया (nom. sg. f. — beloved)
 
 **Imagery, sound & craft:** The three names pile up without conjunctions — a litany, not a description. The rapid-fire epithets make the appeal feel like a last lever pulled.
 
@@ -181,7 +181,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** Moved by pity, all the gods send a messenger with a helpful message for Ruru.
 
-**Word-by-word:** *vilapyamāne tu rurau* — "but while Ruru was lamenting" — the *tu* pivots from his speech to the divine response; *sarve devāḥ kṛpānvitāḥ* — "all the gods, possessed of compassion" — the same *kṛpā* that characterized Sthūlakeśa (1.8.11) and the assembled sages (1.8.24); *prasthāpayāmāsaḥ* — "they sent forth"; *saṃdiśyāsya hitaṃ vacaḥ* — "instructing him with words beneficial to him."
+**Word-by-word:** विलप्यमाने (loc. sg. m. of pres. pass. part. वि + √लप् — while wailing) · तु (indecl. — but) · रुरौ (loc. sg. m. — Ruru) · सर्वे (nom. pl. m. — all) · देवाः (nom. pl. m. — gods) · कृपान्विताः (nom. pl. m. — moved by pity) · दूतम् (acc. sg. m. — messenger) · प्रस्थापयामासुः (perfect 3 pl. causative of प्र + √स्था — dispatched) · संदिश्य (gerund of सम् + √दिश् — having instructed) · अस्य (gen. sg. m. of इदम् — for him) · हितम् (acc. sg. n. — beneficial) · वचः (acc. sg. n. of वचस् — word)
 
 **Imagery, sound & craft:** The verse balances human lament and divine pity in one line — *vilapyamāne* against *kṛpānvitāḥ*. The gods act because they are moved, not because they are petitioned by sacrifice.
 
@@ -199,7 +199,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** The messenger hurries to Ruru, speaks to him, and gives the gods' message.
 
-**Word-by-word:** *tvarito 'bhyetya* — "approaching quickly" — urgency; *devānāṃ priya-kṛc chuciḥ* — "pure, doing what is dear to the gods" — his two qualifications; *devavacanam* — "the gods' word"; *ābhāṣya duḥkhitam* — "addressing the afflicted one."
+**Word-by-word:** सः (nom. sg. m. of तद् — that) · दूतः (nom. sg. m. — messenger) · त्वरितः (nom. sg. m. pp. √त्वर् — hastened) · अभ्येत्य (gerund of अभि + आ + √इ — having approached) · देवानाम् (gen. pl. m. — of the gods) · प्रियकृत् (printed प्रियकृच्छचिः; nom. sg. m. — doer of what is dear: प्रिय + कृत्) · शुचिः (nom. sg. m. — pure) · उवाच (perfect 3 sg. of √वच् — said) · देववचनम् (acc. sg. n. — the gods' word: देव + वचन) · रुरुम् (acc. sg. m. — Ruru) · आभाष्य (gerund of आ + √भाष् — having addressed) · दुःखितम् (acc. sg. m. — grieved)
 
 **Imagery, sound & craft:** The messenger is defined entirely by function — pure, swift, beloved of the gods. He has no name and no personality; he is a delivery mechanism, like *kāla* itself.
 
@@ -217,7 +217,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** The messenger says all the gods sent him and asks Ruru to hear their beneficial words.
 
-**Word-by-word:** *devaiḥ sarvair ahaṃ preṣito 'smi tavāntikam* — "I have been sent by all the gods into your presence"; *tvad-hitair uktam* — "spoken by those wishing you well" — the OCR's *tvanddhitaiḥ* is a scan corruption; *śṛṇu vākyaṃ dvijottama* — "hear the word, O best of the twice-born" — the standard formula of authorization.
+**Word-by-word:** देवैः (instr. pl. m. — by the gods) · सर्वैः (instr. pl. m. — all) · अहम् (nom. sg. of अस्मद् — I) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · प्रेषितः (nom. sg. m. pp. प्र + √इष् — sent) · अस्मि (pres. 1 sg. of √अस् — am) · तव (gen. sg. of त्वम् — to you) · अन्तिकम् (indecl. — near) · त्वत् (printed त्वन्द्धितं; abl./indecl. — from you) · हितम् (nom. sg. n. — good) · त्वत् (printed त्वन्द्धितैरुक्तं; indecl. — by your well-wishers) · हितैः (instr. pl. m. — by friends) · उक्तम् (nom. sg. n. pp. √वच् — spoken) · शृणु (imper. 2 sg. of √श्रु — hear) · वाक्यम् (acc. sg. n. — speech) · द्विजोत्तम (voc. sg. m. — O best of the twice-born)
 
 **Imagery, sound & craft:** The messenger credentials himself in one verse — sender, motive, listener. The repeated *tvad-hita-* ("your welfare") makes the message sound like a gift before its contents are known.
 
@@ -235,7 +235,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** The messenger says Ruru's words are not false, but a mortal whose life-span is over cannot simply be given more life.
 
-**Word-by-word:** *abhidhatse ha yad vācā* — "whatever you declare in speech"; *duḥkhān na tan mṛṣā* — "that is not false, though [said] in grief"; *na tu martyasya* — "but not for a mortal"; *dharmātman* — "O righteous-souled one" — the address that 1.8.14 gave Ruru; *nāyur asti gatāyuṣaḥ* — "there is no lifespan for one whose span has gone" — the ruling in six words.
+**Word-by-word:** अभिधत्से (pres. 2 sg. middle of अभि + √धा — you speak) · ह (indecl. — indeed) · यत् (nom. sg. n. of यद् — what) · वाचा (instr. sg. f. — with speech) · रुरो (voc. sg. m. — O Ruru) · दुःखात् (abl. sg. n. — from grief) · न (indecl. — not) · तत् (nom. sg. n. of तद् — that) · मृषा (nom. sg. n. — false) · न (indecl. — not) · तु (indecl. — but) · मर्त्यस्य (gen. sg. m. — of a mortal) · धर्मात्मन् (voc. sg. m. — O righteous soul) · आयुः (nom. sg. n. of आयुस् — life) · अस्ति (pres. 3 sg. of √अस् — is) · गतायुषः (gen. sg. m. — of one whose life has gone: गत + आयुस्)
 
 **Imagery, sound & craft:** The verse is a legal opinion compressed to a couplet: concession (*na mṛṣā*), then limitation (*na tu*), then the maxim *gatāyuṣaḥ*. The *tu* is the whole theology — what is true is not therefore possible.
 
@@ -253,7 +253,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** He tells Ruru the girl's life is over — she being the daughter of a Gandharva and an apsaras — and advises him not to grieve.
 
-**Word-by-word:** *gatāyur eṣā kṛpaṇā* — "she is pitiable, her span spent"; *gandharpāpsarasoḥ sutā* — "daughter of a Gandharva and an Apsaras" — a direct callback to 1.8.6 (Viśvāvasu and Menakā); *tasmāt* — "therefore"; *śoke manas tāta mā kṛthāḥ kathañcana* — "do not, dear one, set your mind on grief in any way" — *tāta* is an affectionate address.
+**Word-by-word:** गतायुः (nom. sg. f. of गतायुस् — whose life is gone) · एषा (nom. sg. f. of एतद् — this one) · कृपणा (nom. sg. f. — wretched) · गन्धर्वाप्सरसोः (gen. du. m. — of the gandharva and apsaras: गन्धर्व + अप्सरस्) · सुता (nom. sg. f. — daughter) · तस्मात् (indecl. — therefore) · शोके (loc. sg. m. — in grief) · मनः (acc. sg. n. — mind) · तात (voc. — O dear one) · मा (indecl. — not) · कृथाः (opt. 2 sg. middle of √कृ — make) · त्वम् (nom. sg. of युष्मद् — you) · कथंचन (indecl. — at all)
 
 **Imagery, sound & craft:** The verse does an odd thing: it consoles by naming her parentage. The cosmic origin that made her radiant (1.8.9) is now cited to explain why she cannot be recalled — the same fact, read from the other side.
 
@@ -271,7 +271,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** He reveals that the gods had already arranged a way: if Ruru agrees to do it, he will get Pramadvarā back.
 
-**Word-by-word:** *upāyaś cātra vihitaḥ pūrvaṃ* — "and a means was ordained here beforehand" — *pūrvam* answers the determinism of 1.9.23: the cure was pre-arranged; *devair mahātmaibhiḥ* — "by the high-souled gods"; *taṃ yadīcchasi kartum tvam* — "if you wish to do it" — consent is required; *prāpsyasīha pramadvarām* — "you shall obtain Pramadvarā here" — *iha*, right here in this forest.
+**Word-by-word:** उपायः (nom. sg. m. — means) · च (indecl. — and) · अत्र (indecl. — here) · विहितः (nom. sg. m. pp. वि + √धा — ordained) · पूर्वम् (indecl. — before) · देवैः (instr. pl. m. — by the gods) · महात्मभिः (instr. pl. m. — great souls) · तम् (acc. sg. m. of तद् — that) · यदि (indecl. — if) · इच्छसि (pres. 2 sg. of √इष् — you wish) · कर्तुम् (infinitive of √कृ — to do) · त्वम् (nom. sg. of युष्मद् — you) · प्राप्स्यसि (fut. 2 sg. of प्र + √आप् — you shall obtain) · इह (indecl. — here) · प्रमद्वराम् (acc. sg. f. — Pramadvarā)
 
 **Imagery, sound & craft:** The *ca* at the start is the pivot: "and" — there is another clause to the ruling. The verse turns from closure to possibility in one conjunction.
 
@@ -289,7 +289,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** Ruru asks what the remedy is, promises to do it, and asks the messenger to save him.
 
-**Word-by-word:** *ka upāyaḥ kṛto devaiḥ* — "what means have the gods made?"; *brūhi tattvena khecara* — "tell me in truth, O sky-goer" — *khecara* is the messenger's designation, a being who moves through the sky; *kariṣye 'haṃ tathā śrutvā* — "having heard it I shall do it" — consent before knowing the price; *trātum arhati māṃ bhavān* — "you ought to save me."
+**Word-by-word:** कः (nom. sg. m. of किम् — what) · उपायः (nom. sg. m. — means) · कृतः (nom. sg. m. pp. √कृ — made) · देवैः (instr. pl. m. — by the gods) · ब्रूहि (printed त्त्वेन; imper. 2 sg. of √ब्रू — tell) · त्वम् (nom. sg. of युष्मद् — you) · खेचर (voc. sg. m. — O sky-goer: खे + चर) · करिष्ये (fut. 1 sg. middle of √कृ — I shall do) · अहम् (nom. sg. of अस्मद् — I) · तथा (indecl. — so) · श्रुत्वा (gerund of √श्रु — having heard) · त्रातुम् (infinitive of √त्रै — to save) · अर्हति (pres. 3 sg. of √अर्ह् — is fit) · माम् (acc. sg. of अस्मद् — me) · भवान् (nom. sg. m. of भवत् — your honor)
 
 **Imagery, sound & craft:** The verse is entirely dialogue, with no narration — the agreement is immediate. That he consents *before* hearing the cost is the measure of his love, and the measure of his vulnerability.
 
@@ -307,7 +307,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** The messenger reveals the remedy: give half his life to the girl, and she will rise.
 
-**Word-by-word:** *āyuṣo 'rdhaṃ prayaccha tvam* — "you must give half of your lifespan" — the verb *pra-yacch* is the formal "bestow"; *kanyāyai* — "to the maiden"; *bhṛgu-nandana* — "O delight of Bhṛgu" — the address used of Śaunaka in 1.8.7, here of Ruru; *evam utthāsyati* — "thus she shall rise" — the same root *ut-sthā* used in the petition (20) and the grant (21); *tava bhāryā pramadvarā* — "your wife Pramadvarā" — the name at the end, as in 1.9.2.
+**Word-by-word:** आयुषः (gen. sg. n. of आयुस् — of life) · अर्धम् (acc. sg. n. — half) · प्रयच्छ (imper. 2 sg. of प्र + √यम् — give) · त्वम् (nom. sg. of युष्मद् — you) · कन्यायै (dat. sg. f. — to the maiden) · भृगुनन्दन (voc. sg. m. — O joy of Bhṛgu) · एवम् (indecl. — thus) · उत्थास्यति (fut. 3 sg. of उद् + √स्था — shall arise) · रुरो (voc. sg. m. — O Ruru) · तव (gen. sg. of त्वम् — your) · भार्या (nom. sg. f. — wife) · प्रमद्वरा (nom. sg. f. — Pramadvarā)
 
 **Imagery, sound & craft:** The remedy is stated in one line: give half, she rises. The arithmetic is stark and the syntax symmetrical — the transfer is a transaction with two entries.
 
@@ -325,7 +325,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** Ruru formally gives half his life, and adds a condition: she should rise beautiful.
 
-**Word-by-word:** *prayacchāmi* — "I bestow" — the same verb as the messenger's *prayaccha*, now in the first person; *khecara-uttama* — "best of sky-farers"; *śṛṅgāra-rūpābharaṇā* — "adorned with the ornament of beauty" — the clause: *śṛṅgāra* (beauty, charm) as an *ābharaṇa* (ornament); *samuttiṣṭhatu me priyā* — "let my beloved rise up."
+**Word-by-word:** आयुषः (gen. sg. n. of आयुस् — of life) · अर्धम् (acc. sg. n. — half) · प्रयच्छामि (pres. 1 sg. of प्र + √यम् — I give) · कन्यायै (dat. sg. f. — to the maiden) · खेचरोत्तम (voc. sg. m. — O best of sky-goers) · शृङ्गाररूपाभरणा (nom. sg. f. — with adornment of love and beauty: शृङ्गार + रूप + आभरणा) · समुत्तिष्ठतु (imper. 3 sg. of सम् + उद् + √स्था — let her arise) · मे (gen. sg. of अस्मद् — my) · प्रिया (nom. sg. f. — beloved)
 
 **Imagery, sound & craft:** The first line repeats 1.9.17 almost verbatim — the offer accepted in the exact terms given. The second line adds what was not asked: the beauty clause. The repetition makes the consent legal; the addition makes it human.
 
@@ -343,7 +343,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** Viśvāvasu, her celestial father, and the messenger go together to Yama and make the petition.
 
-**Word-by-word:** *gandharva-rājaś ca devadūtaś ca* — "both the Gandharva king and the divine messenger" — the *ca...ca* pairs the two; *sattamau* — "the two good/excellent beings"; *dharmarājam upetya* — "having approached the King of Dharma" — Yama, the judge; *idaṃ vacanaṃ pratyabhāṣatām* — "they spoke this word in reply/to him" — the dual verb for two speakers.
+**Word-by-word:** धर्मराजम् (acc. sg. m. — Dharmarāja: धर्म + राज) · उपेत्य (gerund of उप + √इ — having approached) · इदम् (acc. sg. n. of इदम् — this) · वचनम् (acc. sg. n. — speech) · प्रत्यभाषताम् (imper. 3 du. middle? of प्रति + √भाष् — let them speak in reply)
 
 **Imagery, sound & craft:** The verse is a formal introduction of the bench: the two applicants named, the judge named, the petition announced but not yet quoted. The quiet ceremony prepares for Yama's one-line ruling.
 
@@ -361,7 +361,7 @@ The sages are still seated where 1.8.27 left them when Ruru walks out into the d
 
 **What happens:** The two ask Yama to let Pramadvarā rise with half of Ruru's life, if he approves.
 
-**Word-by-word:** *dharmarāja* — vocative, "O King of Dharma"; *āyuṣo 'rdhena ruror bhāryā* — "Ruru's wife, by means of half his lifespan" — the instrument is named first; *samuttiṣṭhatu kalyāṇī* — "let the auspicious one rise up" — *kalyāṇī* is the appeal: she is auspicious, worthy of return; *mṛtaivaṃ* — "though dead thus" — the obstacle conceded; *yadi manyase* — "if you deem it right" — the petition defers entirely to the judge.
+**Word-by-word:** धर्मराज (voc. sg. m. — O Dharmarāja) · आयुषः (gen. sg. n. of आयुस् — of life) · अर्धेन (instr. sg. n. — with half) · रुरोः (gen. sg. m. — of Ruru) · भार्या (nom. sg. f. — wife) · प्रमद्वरा (nom. sg. f. — Pramadvarā) · समुत्तिष्ठतु (imper. 3 sg. of सम् + उद् + √स्था — let her arise) · कल्याणी (nom. sg. f. — auspicious one) · मृता (nom. sg. f. pp. √मृ — dead) · एवम् (indecl. — thus) · यदि (indecl. — if) · मन्यसे (pres. 2 sg. middle of √मन् — you think)
 
 **Imagery, sound & craft:** The verse compresses the whole case into one line: judge, instrument, beneficiary, obstacle, and deference. The conditional *yadi manyase* is the legal hinge on which the grant turns.
 

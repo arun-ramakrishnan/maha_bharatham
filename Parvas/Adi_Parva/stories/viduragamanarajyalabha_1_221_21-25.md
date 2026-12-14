@@ -1,0 +1,137 @@
+# Vidurāgamanarājyalābhaparva 1.221.21–25 (Dhṛtarāṣṭra summons the elders)
+> **Chain:** [« prev](#) · **1.221.21–25** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 221, verses 21–25
+**Sanskrit:** store cells verbatim (store221.txt)
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped
+**BORI CE:** no BORI CE divergence placards in this range.
+
+## Storyline
+
+Karṇa concludes that the Pāṇḍavas should be enjoyed only after conquest by valor (21). Dhṛtarāṣṭra praises the speech but asks Bhīṣma, Droṇa, Vidura, and Karṇa and Duryodhana together to form a judgment (22–23). He then summons the counselors to advise a course that will secure a happy outcome for the kingdom and its threatened royal order (24–25).
+
+## 1.221.21 [Vidurāgamanarājyalābhaparva]
+
+> तान्विक्रमेण जित्वेमामखिलां भुङ्ग मेदिनीम्। अतो नान्यं प्रपश्यामि कार्योपायं जनाधिप ॥ २१ ॥
+
+**Translation:** Conquering them by valor, enjoy this entire earth; I see no other means of action, O lord of men!”
+
+**What happens:** The range narrows to Karṇa’s rejection of stratagem; Karṇa supplies the action.
+
+**Word-by-word:** **जित्वेमामखिलां** — winning, acquiring गो - and स्वर्-जित् , स्वर्ग - etc (secure stem under the printed inflection) · **भुङ्ग** — a syllable inserted in Sāman s (secure stem under the printed inflection) · **अतो** — a prefix said to imply ‘surprise’, probably a contraction of अति , meaning ‘extraordinary’ (secure stem under the printed inflection) · **जनाधिप** — = °ननाथ (secure stem under the printed inflection)
+
+**Imagery, sound & craft:** The verse works by contrast, setting a hand raised against deceit beside the listening assembly.
+
+**The human moment:** Karṇa acts visibly toward the assembly; the gesture is not left as mere policy.
+
+**Significance:** The verse supplies the causal link inside “Karṇa’s speech closes with conquest by valor.” at 1.221.21.
+
+## 1.221.22 [Vidurāgamanarājyalābhaparva]
+
+> श्रुत्वा तु राधेयवचो धृतराष्ट्रःप्रतापवान्। अभिपूज्य ततः पश्चादिदं वचनमब्रवीत् ॥ २२ ॥
+
+**Translation:** Vaiśampāyana said: Hearing Rādheya’s words, the mighty Dhṛtarāṣṭra honored him and then spoke these words:
+
+**What happens:** The action becomes legible through Karṇa and the royal reception and feast.
+
+**Word-by-word:** **श्रुत्वा** — having heard · **तु** — but · **राधेयवचो** — Rādheya; son of Rādhā, Karṇa (secure stem under the printed inflection) · **धृतराष्ट्रःप्रतापवान्** — Dhṛtarाष्ट्र (secure stem under the printed inflection) · **ततः** — then; thereafter
+
+**Imagery, sound & craft:** The verse’s craft lies in letting vessels of royal food imply the listening assembly.
+
+**The human moment:** Karṇa and Dhṛtarāṣṭra turn argument into presence in Drupada’s palace.
+
+**Significance:** The range needs this beat—“Karṇa’s speech closes with conquest by valor.”—and 1.221.22 is where the verse turns it into action.
+
+## 1.221.23 [Vidurāgamanarājyalābhaparva]
+
+> उपपन्नं महाप्रज्ञे कृतास्त्रे सूतनन्दने। त्वयि विक्रमसंपन्नमिदं वचनमीदृशम् ॥ २३ ॥
+
+**Translation:** “Fitting indeed in you, O greatly wise son of the sūta, accomplished in weapons, is such a speech endowed with valor!
+
+**What happens:** The action points through Drupada’s household to the practical fact of Drupada’s display of goods and weapons.
+
+**Word-by-word:** **सूतनन्दने** — ‘son of Sūta ’, of Ugra-śravas (secure stem under the printed inflection) · **त्वयि** — in you · **विक्रमसंपन्नमिदं** — the absence of the Krama-pāṭha (secure stem under the printed inflection)
+
+**Imagery, sound & craft:** gleaming weapons defines the episode’s scale; royal feast keeps it grounded.
+
+**The human moment:** The human detail is physical: Drupada’s household stands in the Hāstinapura council while the assembly must read what follows.
+
+**Significance:** The verse’s significance lies in changing “Dhṛtarāṣṭra praises him and summons the senior counselors.” from claim into event (1.221.23).
+
+## 1.221.24 [Vidurāgamanarājyalābhaparva]
+
+> भूय एव तु भीष्मश्च द्रोणो विदुर एव च। युवां च कुरुतं बुद्धिं भवेद्या नः सुखोदया ॥ २४ ॥
+
+**Translation:** Yet once more let Bhīṣma, Droṇa, Vidura, and you two together form a judgment that may bring us a happy outcome.”
+
+**What happens:** The verse follows Bhīṣma into the mythic or royal precedent, letting “Yet once more let Bhīṣma” mark the shift.
+
+**Word-by-word:** **एव** — indeed; just · **तु** — but · **भीष्मश्च** — Bhīṣma (secure stem under the printed inflection) · **द्रोणो** — Droṇa (secure stem under the printed inflection) · **विदुर** — Vidura · **च** — and · **युवां** — in for 1. युव (secure stem under the printed inflection) · **कुरुतं** — ? हस्त्य्-आदि (secure stem under the printed inflection)
+
+**Imagery, sound & craft:** The diction makes an old tale entering the hall tactile and the listening assembly audible.
+
+**The human moment:** Bhīṣma’s step toward Droṇa changes the temperature of the Hāstinapura council.
+
+**Significance:** The verse is a step in “Dhṛtarāṣṭra praises him and summons the senior counselors.”, not a detached maxim (1.221.24).
+
+## 1.221.25 [Vidurāgamanarājyalābhaparva]
+
+> तत आनाय्य तान्सर्वान्मन्त्रिणः सुमहायशाः। धृतराष्ट्रो महाराज मन्त्रयामास वै तदा ॥ २५ ॥
+
+**Translation:** Then the greatly renowned King Dhṛtarāṣṭra summoned all those counselors and took counsel with them.
+
+**What happens:** Dhṛtarāṣṭra occupies the foreground while the widening of the royal council supplies the pressure.
+
+**Word-by-word:** **धृतराष्ट्रो** — Dhṛtarाष्ट्र (secure stem under the printed inflection) · **महाराज** — O great king · **मन्त्रयामास** — ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise (secure stem under the printed inflection) · **वै** — indeed · **तदा** — then; at that time
+
+**Imagery, sound & craft:** The central image is royal feast; the listening assembly frames it for the court.
+
+**The human moment:** The verse turns rank into bodily presence: Dhṛtarāṣṭra before the assembly.
+
+**Significance:** This beat—“Dhṛtarāṣṭra praises him and summons the senior counselors.”—takes shape through the action at 1.221.25.
+
+---
+
+## Story Analysis
+
+The range institutionalizes disagreement. Dhṛtarāṣṭra does not reject Karṇa’s aggressive conclusion; he praises its valor and widens the council. This delay creates the decisive confrontation between Karṇa’s force doctrine and Bhīṣma, Droṇa, and Vidura’s kinship and dharma doctrine. Summoning all counselors also exposes the king’s habit of seeking legitimacy after factional proposals have already been framed. The verses stage consensus-building as demand: praise first, then an instruction that no single counselor may decide. Dhṛtarāṣṭra's phrasing keeps the goal ('happy outcome') fixed while the method stays open, and the summons closes the scene with the council compounding rather than resolving.
+
+## The Arc, Scene by Scene
+
+1. **1.221.21–22** — Karṇa’s speech closes with conquest by valor.
+2. **1.221.23–25** — Dhṛtarāṣṭra praises him and summons the senior counselors.
+
+## Character studies
+
+- **Karṇa** — ends by telling Duryodhana to conquer by valor and enjoy the earth.
+- **Dhṛtarāṣṭra** — praises Karṇa’s speech and summons Bhīṣma, Droṇa, Vidura, and the two princes.
+- **Bhīṣma** — is summoned to form the judgment.
+- **Droṇa** — is summoned to form the judgment.
+- **Vidura** — is summoned to form the judgment.
+- **Duryodhana** — is included with Karṇa in the advisory pair.
+
+## Themes
+
+- **Valor as Karṇa’s final word** — he sees no other means than conquest by valor (1.221.21).
+- **Council over faction** — Dhṛtarāṣṭra asks Bhīṣma, Droṇa, Vidura, and the two princes to judge together (1.221.23).
+- **Royal delay** — the king summons all counselors rather than deciding immediately (1.221.24–25).
+
+## What Comes Next
+
+The range closes with dhṛtarāṣṭra summons the elders; the narrative continues into Bhīṣma asks for half the kingdom (1.Vidurāgamanarājyalābhaparva).
+---
+
+### Recension Note
+
+Extract complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]` — no OCR gaps; all Sanskrit blockquotes are verbatim store `sanskrit` cells. No missing English, no store mismatch, no gloss mismatch. No EN-only dagger verses in this range.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.221.21–25)
+
+Range 1.221.21–25 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+
+**bulk_judge 2026-12-14 (§8.2):** PASS on first pass (batched keep-alive subagent reviewers, max 2 concurrent).
+
+**Embedding-confirmed resonances:**
+- 1.221.21 (opening of this range) ↔ 1.221.25 (close of this range) — the range's own arc.
+- 1.221.21 ↔ 1.221.21 — internal echo within Vidurāgamanarājyalābhaparva.

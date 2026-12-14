@@ -19,7 +19,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Brahmā, the imperishable creator, addresses Agni gently and reminds him that he is both maker and destroyer of worlds.
 
-**Word-by-word:** *uvāca vacanaṃ ślakṣṇam* — "he spoke a gentle (*ślakṣṇa*) word"; *bhūta-bhāvanam avyayam* — "to the creator of beings, the imperishable one" — Brahmā; *lokānām iha sarveṣām* — "of all these worlds here"; *tvam kartā cānta eva ca* — "you are the maker and also the end/destroyer."
+**Word-by-word:** उवाच (perfect 3 sg. of √वच् — said) · वचनम् (acc. sg. n. — speech) · श्लक्ष्णम् (printed श्क्ष्णं; acc. sg. n. — gentle) · भूतभावनम् (acc. sg. n. — cherishing beings: भूत + भावन) · अव्ययम् (acc. sg. n. — imperishable) · लोकानाम् (gen. pl. m. — of worlds) · इह (indecl. — here) · सर्वेषाम् (gen. pl. m. — of all) · त्वम् (nom. sg. of युष्मद् — you) · कर्ता (nom. sg. m. — maker) · च (indecl. — and) · अन्तः (nom. sg. m. — end) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The address *ślakṣṇa* ("gentle") is the chapter's heading word (*sāntvana*, conciliation) in action — Brahmā soothes before he rules. The paradox *kartā cānta eva ca* ("maker and end") states the fire's dual cosmic role in one line.
 
@@ -37,7 +37,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Brahmā tells Agni that as upholder of the worlds and starter of rites, he must act so the rites continue.
 
-**Word-by-word:** *tvam dhārayasi lokāṃs trīn* — "you bear/support the three worlds"; *kriyāṇāṃ ca pravartakaḥ* — "and the initiator of rites"; *sa tathā kuru* — "so act in that way"; *lokeśa* — "O lord of the worlds"; *nocchidyeran yathā kriyāḥ* — "so that rites are not severed" (*ud-chid* — cut off).
+**Word-by-word:** त्वम् (nom. sg. of युष्मद् — you) · धारयसि (pres. 2 sg. of √धृ — uphold) · लोकान् (printed लोकांस्रीन्; acc. pl. m. — worlds) · त्रीन् (acc. pl. m. — three) · क्रियाणाम् (gen. pl. f. — of rites) · च (indecl. — and) · प्रवर्तकः (nom. sg. m. — promoter) · सः (nom. sg. m. of तद् — so) · तथा (indecl. — thus) · कुरु (imper. 2 sg. of √कृ — do) · लोकेश (voc. sg. m. — O lord of worlds: लोक + ईश) · न (indecl. — not) · उच्छिद्येरन् (opt. 3 pl. pass. उद् + √छिद् — should be cut off) · यथा (indecl. — so that) · क्रियाः (nom. pl. f. — rites)
 
 **Imagery, sound & craft:** The three epithets stack — bearer, initiator, lord — before the injunction. *Ucchidyeran* ("be cut off") is the exact opposite of Agni's *saṃhāra* (1.7.13): the withdrawal must be undone.
 
@@ -55,7 +55,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Brahmā asks why the fire is confused when he is the lord, the purifier and the refuge of all creatures.
 
-**Word-by-word:** *kasmād evaṃ vimūḍhas tvam* — "why are you so deluded/bewildered?"; *īśvaraḥ san hutāśana* — "being the lord, O eater of oblations" (*hutāśana*, "he who eats the offering"); *tvam pavitraṃ sadā loke* — "you are always purity in the world"; *sarva-bhūta-gatiś ca ha* — "and the refuge (*gati*) of all beings."
+**Word-by-word:** कस्मात् (abl. sg. n. of किम् — from what) · एवम् (indecl. — thus) · विमूढः (nom. sg. m. pp. वि + √मुह् — bewildered) · त्वम् (nom. sg. of युष्मद् — you) · ईश्वरः (nom. sg. m. — lord) · सन् (nom. sg. m. of pres. part. √अस् — being) · हुताशन (voc. sg. m. — O eater of oblations: हुत + अशन) · त्वम् (nom. sg. of युष्मद् — you) · पवित्रम् (nom. sg. n. — pure) · सदा (indecl. — ever) · लोके (loc. sg. m. — in the world) · सर्वभूतगतिः (nom. sg. f. — the course of all beings: सर्व + भूत + गति) · च (indecl. — and) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The three titles — *īśvara*, *pavitra*, *sarva-bhūta-gati* — are the antidote to Agni's self-doubt. *Vimūḍha* ("bewildered") is the only criticism Brahmā makes, and it is answered by a reminder of identity.
 
@@ -73,7 +73,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Brahmā limits the curse: Agni will not be all-eating in his whole being, only his downward flames will consume everything.
 
-**Word-by-word:** *na tvam sarva-śarīreṇa sarva-bhakṣatvam eṣyasi* — "you will not attain all-eating-ness with your whole body"; *apāne hi arciṣo yās te* — "the flames that are in your *apāna*"; *sarvaṃ bhakṣyanti tāḥ* — "they shall eat all"; *śikhin* — "O Crested One" (a name of Agni as the flame-tipped one).
+**Word-by-word:** न (indecl. — not) · त्वम् (nom. sg. of युष्मद् — you) · सर्वशरीरेण (instr. sg. n. — with the whole body: सर्व + शरीर) · सर्वभक्षत्वम् (acc. sg. n. — all-devouring state: सर्व + भक्ष + त्व) · एष्यसि (fut. 2 sg. of √इ — you shall come to) · अपाने (loc. sg. m. — in the downward breath) · हि (indecl. — for) · अर्चिषः (nom. pl. f. — flames) · याः (nom. pl. f. of यद् — which) · ते (gen. sg. of त्वम् — your) · सर्वम् (acc. sg. n. — all) · भक्ष्यन्ति (fut. 3 pl. of √भक्ष् — shall devour) · ताः (nom. pl. f. of तद् — those) · शिखिन् (voc. sg. m. — O flame-crested)
 
 **Imagery, sound & craft:** The verse is a surgical distinction: the *whole body* is preserved, a specific *part* is assigned the curse. The phrase *apāne... arciṣaḥ* is technical — the downward vital breath, the fire that consumes food and waste in the body. The vocative *śikhin* is affectionate.
 
@@ -91,7 +91,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Brahmā assigns the flesh-eating form of Agni to consume all, and introduces the simile of the sun's purifying rays.
 
-**Word-by-word:** *kravyādā ca tanur yā te* — "the flesh-eating (*kravyāda*) body/form that is yours" — feminine, personified; *sā sarvaṃ bhakṣayiṣyati* — "she shall eat all"; *yathā sūryāṃśubhiḥ spṛṣṭam* — "as whatever is touched by the sun's rays"; *sarvaṃ śuci vibhāvyate* — "is reckoned completely pure."
+**Word-by-word:** क्रव्यादा (nom. sg. f. — flesh-eating) · च (indecl. — and) · तनुः (nom. sg. f. — body) · या (nom. sg. f. of यद् — which) · ते (gen. sg. of त्वम् — your) · सा (nom. sg. f. of तद् — that) · सर्वम् (acc. sg. n. — all) · भक्षयिष्यति (fut. 3 sg. causative of √भक्ष् — shall devour) · यथा (indecl. — as) · सूर्यांशुभिः (instr. pl. m. — by the sun's rays: सूर्य + अंशु) · स्पृष्टम् (nom. sg. n. pp. √स्पृश् — touched) · सर्वम् (nom. sg. n. — all) · शुचि (nom. sg. n. — pure) · विभाव्यते (pres. 3 sg. pass. वि + √भू causative — is made)
 
 **Imagery, sound & craft:** The *kravyādā tanuḥ* is a striking feminine personification — the carnivorous aspect of fire as a separate being. The simile pivots the verse from destruction to purification: the same touch that consumes also sanctifies.
 
@@ -109,7 +109,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Brahmā completes the simile: all that Agni's flames burn becomes pure, and the curse came from his own power.
 
-**Word-by-word:** *tathā tvad-arcir-nirdagdham* — "so whatever is burned up by your flames" (*nir-dagdha*, thoroughly burnt); *sarvaṃ śuci bhaviṣyati* — "shall be wholly pure"; *tvam agne paramaṃ tejaḥ* — "you, O Agni, are supreme splendor"; *sva-prabhāvād hi nirgatam* — "it came forth from your own power, indeed."
+**Word-by-word:** तथा (indecl. — likewise) · त्वदर्चिर्निर्दग्धम् (nom. sg. n. — burnt by your flame: त्वत् + अर्चिस् + निर्दग्ध) · सर्वम् (nom. sg. n. — all) · शुचि (nom. sg. n. — pure) · भविष्यति (fut. 3 sg. of √भू — will become) · त्वम् (nom. sg. of युष्मद् — you) · अग्ने (voc. sg. m. — O Agni) · परमम् (nom. sg. n. — supreme) · तेजः (nom. sg. n. of तेजस् — radiance) · स्वप्रभावात् (abl. sg. m. — from your own power: स्व + प्रभाव) · वि (printed स्वप्रभावाद्धिनिर्गतम्; prefix वि — out) · निर्गतम् (nom. sg. n. pp. निः + √गम् — issued)
 
 **Imagery, sound & craft:** The passive *nirdagdhaṃ* ("burnt up") becomes the subject of *śuci bhaviṣyati* — destruction converted to purification in one grammatical turn. *Sva-prabhāva* ("own power") is the theological clincher: the curse is not an alien injury; it is Agni's own nature expressing itself.
 
@@ -127,7 +127,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Brahmā tells Agni to honor the curse through his own splendor and still take his share of the offering in his mouth.
 
-**Word-by-word:** *sva-tejasā eva* — "by your very own splendor"; *taṃ śāpaṃ kuru satyam ṛṣeḥ* — "make that curse of the ṛṣi true" — Bhṛgu's word is kept; *vibho* — "O pervading one"; *devānāṃ cātmano bhāgam* — "the share of the gods and of yourself"; *gṛhāṇa tvaṃ mukhe hutam* — "take, in your mouth, what has been offered."
+**Word-by-word:** स्वतेजसा (instr. sg. n. — by your own splendor: स्व + तेजस्) · एव (indecl. — indeed) · तम् (acc. sg. m. of तद् — that) · शापम् (acc. sg. m. — curse) · कुरु (imper. 2 sg. of √कृ — make) · सत्यम् (acc. sg. n. — true) · उरु (voc. sg. m. — O great one) · विभो (voc. sg. m. — O lord; printed सत्यमूषर्विभो) · देवानाम् (gen. pl. m. — of the gods) · च (indecl. — and) · आत्मनः (gen. sg. m. — of yourself) · भागम् (acc. sg. m. — share) · गृहाण (imper. 2 sg. middle of √ग्रह् — take) · त्वम् (nom. sg. of युष्मद् — you) · मुखे (loc. sg. n. — in the mouth) · हुतम् (acc. sg. n. pp. √हु — offered)
 
 **Imagery, sound & craft:** The two commands are deliberately joined: *kuru satyam* ("make true") and *gṛhāṇa* ("take"). The curse is preserved and the mouth is restored in a single verse — the whole resolution in one line. *Vibho* ("all-pervading") expands Agni beyond the contradiction.
 
@@ -145,7 +145,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Agni accepts Brahmā's ruling and departs to carry it out.
 
-**Word-by-word:** *evam astu iti* — "thus let it be" — the formula of assent; *vahniḥ pratyuvāca pitāmaham* — "Fire replied to the Grandsire"; *jagāma śāsanaṃ kartum* — "he went to do the command"; *devasya parameṣṭhinaḥ* — "of the supreme Lord" (*parameṣṭhin*, the highest one).
+**Word-by-word:** एवम् (indecl. — thus) · अस्तु (imper. 3 sg. of √अस् — let it be) · इति (indecl. — thus) · तम् (acc. sg. m. of तद् — to him) · वह्निः (printed वह्धिः; nom. sg. m. — fire) · प्रत्युवाच (perfect 3 sg. of प्रति + √वच् — replied) · पितामहम् (acc. sg. m. — grandsire) · जगाम (perfect 3 sg. of √गम् — went) · शासनम् (acc. sg. n. — command) · कर्तुम् (infinitive of √कृ — to do) · देवस्य (gen. sg. m. — of the god) · परमेष्ठिनः (gen. sg. m. of परमेष्ठिन् — of the supreme)
 
 **Imagery, sound & craft:** The two-word assent *evam astu* is the epic's classic acceptance formula — the same phrase Agni uses in the Khaṇḍava colloquy (1.250.5). No argument, no conditions: the ruling is received as dharma.
 
@@ -163,7 +163,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** The divine sages go home gladly, and the earthly sages start performing all the rites again.
 
-**Word-by-word:** *devarṣayaś ca muditāḥ* — "the celestial sages, delighted"; *tataḥ jagmur yathāgatam* — "then went as they had come" — back the way they came; *ṛṣayaś ca yathā pūrvam* — "and the sages, as before"; *kriyāḥ sarvāḥ pracakrire* — "they performed all rites."
+**Word-by-word:** देवर्षयः (nom. pl. m. — divine seers: देव + ऋषि) · च (indecl. — and) · मुदिताः (nom. pl. m. pp. √मुद् — gladdened) · ततः (indecl. — then) · जग्मुः (perfect 3 pl. of √गम् — went) · यथागतम् (indecl. — as they came: यथा + आगत) · ऋषयः (nom. pl. m. — seers) · च (indecl. — and) · यथा (indecl. — as) · पूर्वम् (indecl. — before) · क्रियाः (acc. pl. f. — rites) · सर्वाः (acc. pl. f. — all) · प्रचक्रिरे (perfect 3 pl. middle of प्र + √कृ — performed)
 
 **Imagery, sound & craft:** The pair *yathāgatam* / *yathā pūrvam* — "as they came" / "as before" — marks a return to the prior order. The *saṃhāra* (withdrawal) of 1.7.13 is undone in the same vocabulary of reversal.
 
@@ -181,7 +181,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Gods and earthly creatures rejoice; Agni himself is cleansed of fault and supremely glad.
 
-**Word-by-word:** *divi devā mumudire* — "the gods in heaven rejoiced"; *bhūta-saṅghāś ca laukikāḥ* — "and the hosts of worldly beings"; *agniś ca paramāṃ prītim avāpa* — "and Agni attained supreme delight"; *hata-kalmaṣaḥ* — "with blemish destroyed" — *kalmaṣa* = fault, stain.
+**Word-by-word:** दिवि (loc. sg. f. — in heaven) · देवाः (nom. pl. m. — gods) · मुमुदिरे (perfect 3 pl. middle of √मुद् — rejoiced) · भूतसङ्घाः (nom. pl. m. — hosts of beings: भूत + सङ्घ) · च (indecl. — and) · लौकिकाः (nom. pl. m. — worldly) · अग्निः (nom. sg. m. — Agni) · च (indecl. — and) · परमाम् (acc. sg. f. — highest) · प्रीतिम् (acc. sg. f. — joy) · अवाप (perfect 3 sg. of अव + √आप् — obtained) · हतकल्मषः (nom. sg. m. — whose stain is destroyed: हत + कल्मष)
 
 **Imagery, sound & craft:** The verse moves heaven → earth → the fire himself. The last phrase *hata-kalmaṣaḥ* is the answer to 1.7.18–19: the "blemish" that the curse seemed to inflict is gone, not because the curse was lifted but because it was understood.
 
@@ -199,7 +199,7 @@ Brahmā answers Agni gently, not by lifting the curse but by re-describing it. H
 
 **What happens:** Sauti closes the episode: this ancient story arose from Agni's curse, together with Puloman's death and Cyavana's birth.
 
-**Word-by-word:** *evaṃ sa bhagavān śāpaṃ lebhe 'gnir bhṛgutaḥ purā* — "thus the Blessed Lord Agni got the curse from Bhṛgu long ago"; *evam eṣa purā-vṛtta itihāsaḥ* — "thus this ancient-occurred *itihāsa*"; *agni-śāpajaḥ* — "born of Agni's curse"; *pulomanas ca vināśaḥ ayam* — "and this destruction of Puloman"; *cyavanasy ca saṃbhavaḥ* — "and the birth of Cyavana."
+**Word-by-word:** एवम् (indecl. — thus) · सः (nom. sg. m. of तद् — he) · भगवान् (nom. sg. m. — the venerable) · शापम् (acc. sg. m. — curse) · लेभे (perfect 3 sg. middle of √लभ् — received) · अग्निः (printed लेभेऽग्नि्भूगुतः; nom. sg. m. — Agni) · भृगुतः (printed भूगुतः; abl. sg. m. — from Bhṛgu) · पुरा (indecl. — of old) · एवम् (indecl. — thus) · एषः (nom. sg. m. of एतद् — this) · पुरा (indecl. — of old) · वृत्तः (nom. sg. m. pp. √वृत् — occurred) · इतिहासः (nom. sg. m. — tale) · अग्निशापजः (nom. sg. m. — born of Agni's curse: अग्नि + शाप + ज) · पुलोम्नः (printed पुलोम्रश्च; gen. sg. m. — of Puloman) · च (indecl. — and) · विनाशः (nom. sg. m. — destruction) · अयम् (nom. sg. m. of इदम् — this) · च्यवनस्य (gen. sg. m. — of Cyavana) · च (indecl. — and) · संभवः (nom. sg. m. — birth)
 
 **Imagery, sound & craft:** The closing verse is a colophon, naming three things in one breath: the curse, the demon's death, the sage's birth. *Itihāsa* ("thus indeed happened") is the epic's own word for its genre — the tale is certified as ancient history.
 

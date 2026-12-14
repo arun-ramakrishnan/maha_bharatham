@@ -1,0 +1,303 @@
+# Svayaṃvaraparva 1.210.1–20 (Drupada Questions the Brāhmaṇa Guests)
+
+> **Chain:** [« prev](#) · **1.210.1–20** · [next »](#) · thread: Svayaṃvaraparva
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 210, verses 1–20
+**Sanskrit:** store cells verbatim (store210.txt)
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped
+**BORI CE:** divergence placards — [BORI CE 1.187.1], [BORI CE 1.187.6], [BORI CE 1.187.7]
+
+## Storyline
+
+Drupada receives Yudhiṣṭhira as a Brāhmaṇa guest and then asks the question the whole episode has been postponing: are they Kṣatriyas, Brāhmaṇas, Vaiśyas, Śūdras, disguised Siddhas, or gods who have come for Kṛṣṇā’s sake (1–4)? He begs them to speak truth, since truth becomes a king, and promises to arrange the marriage (5–7). Yudhiṣṭhira reassures him and declares that they are Kṣatriyas, the sons of Pāṇḍu: himself the eldest, with Bhīma and Arjuna beside him, the twins and Kuntī keeping Kṛṣṇā company (8–12). Drupada’s eyes fill with joy; mastering himself, he asks how they fled the city, hears the whole account, censures Dhṛtarāṣṭra, comforts Yudhiṣṭhira and promises to restore their kingdom (13–17). The family settles into the palace, honoured by Yajñasena, and Drupada proposes that Arjuna wed Kṛṣṇā at once (18–20).
+
+## 1.210.1 [Svayaṃvaraparva]
+
+> तत आहूय पाञ्चाल्यो राजपुत्रं युधिष्ठिरम्। परिग्रहेण ब्राह्लेण परिगृह्य महाद्युतिः ॥ १ ॥
+
+**Translation:** Then the Pāñcāla king of great splendour summoned Prince Yudhiṣṭhira and received him with hospitality befitting a Brāhmaṇa.
+
+**What happens:** The Pañcāla king calls Yudhiṣṭhira to him and welcomes him with the honours due to a Brāhmaṇa.
+**Word-by-word:** ततः आहूय पाञ्चाल्यः राजपुत्रं युधिष्ठिरम् — then the Pañcāla king, having summoned Prince Yudhiṣṭhira (gerund) · परिग्रहेण ब्राह्मणेन (printed ब्राह्लेण) परिगृह्य महाद्युतिः — having received him with Brāhmaṇa-honour, the very splendid (one)
+**Imagery, sound & craft:** One root, √ग्रह्, governs both halves: he “receives” after “summoning,” and the repeated परिग्रह/परिगृह्य makes the act deliberate. महाद्युतिः pushes the splendour onto the king rather than the guest.
+**The human moment:** The welcome is calibrated: Drupada thinks he has Brāhmaṇas before him, and his courtesy is exactly that of a host who does not yet know whom he is honouring.
+**Significance:** The mistaken, generous reception sets up the whole adhyāya: every question that follows grows out of this polite first guess.
+
+## 1.210.2 [Svayaṃvaraparva]
+
+> पर्यपृच्छददीनात्मा कुन्तीपुत्रं सुवर्चसम्। कथं जानीम भवतः क्षत्रियान्त्राह्मणानुत ॥ २ ॥
+
+**Translation:** High-spirited, he questioned the radiant son of Kuntī: “How are we to know you—are you Kṣatriyas or Brāhmaṇas?
+
+**What happens:** The confident Drupada asks the radiant son of Kuntī how the court is supposed to classify them: Kṣatriyas, or Brāhmaṇas?
+**Word-by-word:** पर्यपृच्छत् अदीनात्मा कुन्तीपुत्रं सुवर्चसम् — the high-spirited one questioned the radiant son of Kuntī · कथं जानीम भवतः — how are we to know you (pl.)? · क्षत्रियान् ब्राह्मणान् उत (printed क्षत्रियान्त्राह्मणानुत) — Kṣatriyas or Brāhmaṇas?
+**Imagery, sound & craft:** सुवर्चसम्, “radiant,” justifies the question: the guest looks too fine for an ordinary priest. The double alternative क्षत्रियान् … ब्राह्मणान् already hints that Drupada suspects more than one category is in play.
+**The human moment:** Asking someone’s caste is blunt, and the verse keeps it polite by asking “how are we to know,” as if the fault were the court’s ignorance rather than the guest’s concealment.
+**Significance:** The first explicit question of identity; the following verses widen the list before Yudhiṣṭhira narrows it in verse 9.
+
+## 1.210.3 [Svayaṃvaraparva]
+
+> वैश्यान्वा गुणसंपन्नानथ वा शुद्रयोनिजान्। मायामास्थाय वा सिन्द्धांश्चरतः सर्वतोदिशम् ॥ ३ ॥
+
+**Translation:** “Or are you Vaiśyas endowed with noble qualities, or born of a Śūdra womb—or Siddhas roaming every quarter by assuming illusive guise?
+
+**What happens:** Drupada extends the possibilities: Vaiśyas of good qualities, Śūdra-born, or Siddhas wandering everywhere in disguise.
+**Word-by-word:** वैश्यान् वा गुणसंपन्नान् अथ वा शूद्रयोनिजान् (printed शुद्रयोनिजान्) — or well-qualified Vaiśyas, or Śūdra-born · मायाम् आस्थाय वा सिद्धान् (printed सिन्द्धान्) चरतः सर्वतोदिशम् — or Siddhas roaming in every direction having assumed an illusion
+**Imagery, sound & craft:** The list escalates from social classes to supernatural ones, and मायाम्, “illusion,” opens the door to the idea that appearance may not equal birth. सर्वतोदिशम् gives the imagined wanderers the whole horizon.
+**The human moment:** The more Drupada considers them, the less ordinary they seem; his politeness is beginning to strain toward wonder.
+**Significance:** By naming disguised Siddhas he lets the Pāṇḍavas’ concealment be thinkable, preparing the reader for a revelation that will still be less than the truth.
+
+## 1.210.4 [Svayaṃvaraparva]
+
+> कृष्णाहेतोरनुप्राप्ता देवाः संदर्शनार्थिनः। ब्रवीतु नो भवान्सत्यं सन्देहो ह्यत्र नो महान् ॥ ४ ॥
+
+**Translation:** “Or gods come hither on Kṛṣṇā’s account, wishing to behold the scene? Tell us the truth, noble sir, for our doubt in this matter is great.
+
+**What happens:** He adds the possibility that they are gods come to look at Kṛṣṇā, and asks straightforwardly for the truth because his doubt is large.
+**Word-by-word:** कृष्णाहेतोः अनुप्राप्ताः देवाः संदर्शनार्थिनः — gods arrived for Kṛṣṇā’s sake, wishing to see · ब्रवीतु नः भवान् सत्यम् — let Your Honour tell us the truth · सन्देहः हि अत्र नः महान् — for our doubt here is great
+**Imagery, sound & craft:** The sentence finally names Kṛṣṇā as the magnet that might draw gods, and सन्देहः … महान् admits the king’s confusion without shame.
+**The human moment:** After circling every possibility, Drupada simply asks; his frankness is more dignified than the earlier circumlocutions.
+**Significance:** Kṛṣṇā is set at the centre of the uncertainty, and the truth-request opens the way for Yudhiṣṭhira’s answer.
+
+## 1.210.5 [Svayaṃvaraparva]
+
+> अपि नः संशयस्यान्ते मनः संतुष्टिमावहेत्। अपि नो भागधेयानि शुभानि स्युः परन्तप ॥ ५ ॥
+
+**Translation:** “At the dispelling of our doubt, may our mind attain contentment! May our fortunes prove auspicious, O scorcher of foes!”
+
+**What happens:** Drupada hopes that once the doubt is resolved his mind may be content, and that their fortunes may prove auspicious.
+**Word-by-word:** अपि नः संशयस्य अन्ते मनः संतुष्टिम् आवहेत् — may our mind at the end of doubt attain contentment (imperative, √वह्) · अपि नः भागधेयानि शुभानि स्युः परन्तप — may our fortunes be auspicious, O scorcher of foes
+**Imagery, sound & craft:** Two अपि clauses, both wishes, give the verse a soft optative rhythm; the repetition makes anxiety sound like prayer.
+**The human moment:** The king of a great house admits that another man’s answer can decide his peace of mind; भागधेयानि, “shares of fortune,” makes the outcome feel allotted rather than controlled.
+**Significance:** It marks the emotional stake of the interrogation and flatters the guests as परन्तप, scorchers of foes, a title they have not yet earned in Drupada’s eyes.
+
+## 1.210.6 [Svayaṃvaraparva]
+
+> इच्छया ब्रूहि तत्सत्यं सत्यं राजसु शोभते। इष्टापर्तेन च तथा वक्तव्यमनृतं न तु ॥ ६ ॥
+
+**Translation:** “Speak that truth freely, for truth adorns kings; by the sanctity of your sacrifices and charitable deeds, let no falsehood be spoken.
+
+**What happens:** He urges them to speak willingly and truthfully: truth is a king’s ornament, and by their sacrifices and good works they must not lie.
+**Word-by-word:** इच्छया ब्रूहि तत् सत्यम् — speak that truth freely · सत्यं राजसु शोभते — truth is becoming in kings · इष्टापूर्तेन (printed इष्टापर्तेन) च तथा वक्तव्यम् अनृतं न तु — and it should be spoken in accordance with sacrifice and charitable works; falsehood is not to be spoken
+**Imagery, sound & craft:** सत्यम् is repeated twice in one line, first as object, then as subject, so the word itself performs the emphasis. The prohibition is saved for the end: अनृतं न तु.
+**The human moment:** Drupada appeals to their religion, not their rank; the mention of इष्टापूर्त, sacrifice and charity, asks them to answer as men who fear the consequences of lying.
+**Significance:** It places the coming declaration under a moral summons, which makes Yudhiṣṭhira’s disclosure in verse 9 feel like a truth owed rather than a confidence spilled.
+
+## 1.210.7 [Svayaṃvaraparva]
+
+> श्रुत्वा ह्यमरसङ्काश तव वाक्यमरिंदम। ध्रुवं विवाहकरणमास्थास्यामि विधानतः ॥ ७ ॥
+
+**Translation:** “Upon hearing your word, O foe-subduer resembling an immortal, I shall assuredly undertake the marriage rites according to sacred ordinance.”
+
+**What happens:** Drupada promises that once he hears their answer he will surely celebrate the marriage according to the rite.
+**Word-by-word:** श्रुत्वा हि अमरसङ्काश तव वाक्यम् अरिंदम — having heard your word, O immortal-like foe-subduer · ध्रुवं विवाहकरणम् आस्थास्यामि विधानतः — I shall surely undertake the marriage rite according to ordinance (आ + √स्था, future)
+**Imagery, sound & craft:** The vocatives अमरसङ्काश and अरिंदम keep flattering while the verb आस्थास्यामि is a firm promise; the verse turns the interrogation into a contract.
+**The human moment:** Drupada is committing himself before he knows the answer, which is both generous and a little impulsive.
+**Significance:** The marriage is now officially on the table, so Yudhiṣṭhira’s remaining hesitation in this range becomes a matter of dharma rather than of yes or no.
+
+## 1.210.8 [Svayaṃvaraparva]
+
+> मा राजन्विमना भूस्त्वं पाञ्चाल्य प्रीतिरस्तु ते। ईप्सितस्ते ध्रुवः कामः संवृत्तोऽयमसंशयम् ॥ ८ ॥
+
+**Translation:** “Do not be troubled in heart, O Pāñcāla king; let joy be yours! This cherished desire of yours has surely come to pass, beyond all doubt.
+
+**What happens:** Yudhiṣṭhira tells Drupada to be glad rather than anxious: his wish has certainly been fulfilled.
+**Word-by-word:** मा राजन् विमनाः भूः त्वम् — do not be downcast in mind, O king · पाञ्चाल्य प्रीतिः अस्तु ते — let there be joy for you, O Pañcāla · ईप्सितः ते ध्रुवः कामः संवृत्तः अयम् असंशयम् — this desire of yours, so eagerly sought, has surely been fulfilled
+**Imagery, sound & craft:** The imperative मा … भूः and the wish अस्तु are followed by the declarative संवृत्तः, so the verse moves from calming to assuring. असंशयम् answers the king’s earlier सन्देहः … महान्.
+**The human moment:** Yudhiṣṭhira understands the father’s nerves and soothes them before explaining himself; the courtesy is that of a guest who sees his host’s worry.
+**Significance:** It reverses the roles of questioner and questioned: the guest now comforts the king, and the answer in the next verse arrives as a gift.
+
+## 1.210.9 [Svayaṃvaraparva]
+
+> वयं हि क्षत्रिया राजन्पाण्डोः पुत्रा महात्मनः। ज्येष्ठं मां विद्द्धि कौन्तेयं भीमसेनार्जुनाविमौ ॥ ९ ॥
+
+**Translation:** “We are indeed Kṣatriyas, O king, sons of the great-souled Pāṇḍu; know me as the eldest son of Kuntī, and these two as Bhīmasena and Arjuna.
+
+**What happens:** Yudhiṣṭhira declares they are Kṣatriyas and sons of Pāṇḍu, introduces himself as the eldest son of Kuntī, and names Bhīma and Arjuna.
+**Word-by-word:** वयं हि क्षत्रियाः राजन् पाण्डोः पुत्राः महात्मनः — we are indeed Kṣatriyas, O king, sons of the great-souled Pāṇḍu · ज्येष्ठं मां विद्धि कौन्तेयम् (printed विद्द्धि) — know me as the eldest, Kaunteya · भीमसेनार्जुनौ इमौ — these two are Bhīmasena and Arjuna
+**Imagery, sound & craft:** The plainest sentence in the chapter, and the most consequential: वयं हि क्षत्रियाः. Names are then laid out in rank order, so identity and hierarchy arrive together.
+**The human moment:** After all the courtly indirection, the disclosure is direct and almost relieved; Yudhiṣṭhira speaks for all of them and hands over their names one by one.
+**Significance:** This is the hinge of the adhyāya and of the Mahendra episode: the disguised guests are formally known, and every later arrangement of marriage and alliance depends on this statement.
+
+## 1.210.10 [Svayaṃvaraparva]
+
+> आभ्यां तव सुता राजन्निर्जिता राजसंसदि। यमौ च तत्र कुन्ती च यत्र कृष्णा व्यवस्थिता ॥ १० ॥
+
+**Translation:** “By these two was your daughter won in the assembly of kings, O monarch; and the twins and Kuntī are there where Kṛṣṇā abides.
+
+**What happens:** He explains that Bhīma and Arjuna won Drupada’s daughter in the royal assembly, and that the twins and Kuntī are staying where Kṛṣṇā is.
+**Word-by-word:** आभ्यां तव सुता राजन् निर्जिता राजसंसदि — by these two your daughter was won, O king, in the royal assembly · यमौ च तत्र कुन्ती च यत्र कृष्णा व्यवस्थिता — the twins and Kuntī are there where Kṛṣṇā is established
+**Imagery, sound & craft:** निर्जिता, “won by conquest,” is the word that makes the svayaṃvara an archery victory; the second half is almost a map, coordinates given by Kṛṣṇā’s location.
+**The human moment:** The family is described as grouped around Kṛṣṇā, which quietly says what the later marriage-negotiation will confirm: she is already the centre of the household arrangement.
+**Significance:** It accounts for the other three brothers, whose absence would otherwise make Yudhiṣṭhira’s group look incomplete, and ties the winning of the bride to the two who actually shot.
+
+## 1.210.11 [Svayaṃvaraparva]
+
+> व्येतु ते मानसं दुःखं क्षत्रियाः स्मो नर्षभ। पद्मिनीव सुतेयं ते हृदादन्यहदं गता ॥ ११ ॥
+
+**Translation:** “Let all mental sorrow depart from you—we are Kṣatriyas, O bull among men! Like a lotus plant, this daughter of yours has passed from one lake to another.
+
+**What happens:** Yudhiṣṭhira tells Drupada to let his sorrow go, repeats that they are Kṣatriyas, and compares Kṛṣṇā to a lotus plant moved from one lake to another.
+**Word-by-word:** व्येतु ते मानसम् दुःखम् — let your mental grief go (√इ, imper. 3 sg.) · क्षत्रियाः स्मः नृषभ — we are Kṣatriyas, O bull among men · पद्मिनी इव सुता इयं ते हृदात् अन्यत् ह्रदं गता (printed हृदादन्यहदं) — like a lotus plant, this daughter of yours has gone from one lake to another
+**Imagery, sound & craft:** The lotus comparison is the chapter’s one real image: a bride is a plant uprooted from one pool and set in another, and the transfer is no loss, since the flower is the same. स्मः, the enclitic “we are,” makes the caste claim casual and firm at once.
+**The human moment:** A father is being told that his daughter’s marriage to these men is a transplant, not a theft; the image is meant to console and does.
+**Significance:** It reframes the svayaṃvara’s outcome as natural relocation, softening Drupada’s grief at losing a daughter and asserting the Pāṇḍavas’ Kṣatriya status in the same breath.
+
+## 1.210.12 [Svayaṃvaraparva]
+
+> इति तथ्यं महाराज सर्वमेतद्भवीमि ते। भवान्हि गुरुरस्माकं परमं च परायणम् ॥ १२ ॥
+
+**Translation:** “All this that I tell you, O great king, is the exact truth; for you are our elder and our highest refuge.”
+
+**What happens:** Yudhiṣṭhira insists that everything he has said is true and calls Drupada their elder and supreme refuge.
+**Word-by-word:** इति तथ्यं महाराज सर्वम् एतत् भवीमि (printed; read वच्मि) ते — all this is truth, O great king, I tell you · भवान् हि गुरुः अस्माकं परमं च परायणम् — for you are our elder and our highest refuge
+**Imagery, sound & craft:** तथ्यम्, “truth,” answers Drupada’s earlier सत्यम् appeal point for point, and परमं परायणम् gives the sentence a devotional close.
+**The human moment:** A homeless prince addresses the king as guru and refuge: the politeness is real, but it is also the speech of people who have nowhere else to go.
+**Significance:** It converts a declaration of identity into a request for protection, and explains why Drupada’s next reaction matters so much.
+
+## 1.210.13 [Svayaṃvaraparva]
+
+> ततः स द्रुपदो राजा हर्षव्याकुललोचनः। प्रतिवक्तं मुदा युक्तो नाशकत्तं युधिष्टठिरम् ॥ १३ ॥
+
+**Translation:** Then King Drupada, his eyes brimming with tears of joy and overcome with delight, could not immediately reply to Yudhiṣṭhira.
+
+**What happens:** Drupada, his eyes overwhelmed with joy, is too moved to answer Yudhiṣṭhira at once.
+**Word-by-word:** ततः स द्रुपदो राजा हर्षव्याकुललोचनः — then that King Drupada, with eyes agitated by joy · प्रतिवक्तुम् मुदा युक्तः न अशकत् तं युधिष्ठिरम् (printed युधिष्टठिरम्) — though joined with delight he could not reply to that Yudhiṣṭhira
+**Imagery, sound & craft:** हर्षव्याकुललोचनः puts the emotion in the eyes, and the contradiction between मुदा युक्तः (“possessed by joy”) and न अशकत् (“he could not”) is the verse’s whole point: feeling overcomes speech.
+**The human moment:** The king is speechless, and in an epic of talk that is the strongest reaction available; his tears are not sorrow but relief.
+**Significance:** It registers the weight of the revelation for Drupada, and makes his eventual answer in the next verse an act of self-mastery.
+
+## 1.210.14 [Svayaṃvaraparva]
+
+> यत्नेन तु स तं हर्षं सन्निगृह्य परंतपः। अनुरूपं तदा वाचा प्रत्युवाच युधिष्ठिरम् ॥ १४ ॥
+
+**Translation:** With great effort restraining that surge of joy, the scorcher of foes then answered Yudhiṣṭhira in fitting words.
+
+**What happens:** Drupada masters his joy by force of will and gives Yudhiṣṭhira a fitting reply.
+**Word-by-word:** यत्नेन तु स तं हर्षं सन्निगृह्य परंतपः अनुरूपं तदा वाचा प्रत्युवाच युधिष्ठिरम् — but he, the scorcher of foes, having restrained that joy with effort, then answered Yudhiṣṭhira with fitting speech
+**Imagery, sound & craft:** सन्निगृह्य, “having held back,” reverses the previous verse’s helplessness; the same joy that silenced him is now controlled. अनुरूपम्, “fitting,” quietly praises the answer.
+**The human moment:** The effort is visible: a man with tears in his eyes makes himself speak like a king.
+**Significance:** His composure allows the practical questions that follow, turning emotion into diplomacy.
+
+## 1.210.15 [Svayaṃvaraparva]
+
+> पप्रच्छ चैनं धर्मात्मा यथा ते प्रद्गुताः पुरात्। स तस्मै सर्वमाचख्यावानुपूर्वयेण पाण्डवः ॥ १५ ॥
+
+**Translation:** And the righteous king asked him how they had escaped from the city; and the Pāṇḍava recounted everything to him in due order.
+
+**What happens:** The righteous Drupada asks how they got out of the city, and Yudhiṣṭhira tells the story in order.
+**Word-by-word:** पप्रच्छ च एनं धर्मात्मा यथा ते प्रद्रुताः (printed प्रद्गुताः) पुरात् — and the righteous one asked him how they fled from the city · स तस्मै सर्वम् आचख्यौ आनुपूर्व्येण पाण्डवः (printed अनुपूर्वयेण) — the Pāṇḍava told him everything in due order
+**Imagery, sound & craft:** The verse is a summary, not a scene: question and answer are reported, and आनुपूर्व्येण, “in order,” stands in for the whole narrative we have already heard elsewhere. प्रद्रुताः, “fled,” keeps the danger in view.
+**The human moment:** Telling your disaster to someone who finally knows who you are is its own kind of relief, and the orderly retelling is a sign of trust.
+**Significance:** It links the Mahendra episode back to the lac-house escape, so Drupada’s next reaction is to the whole story of the Pāṇḍavas’ persecution, not just to their caste.
+
+## 1.210.16 [Svayaṃvaraparva]
+
+> तच्छुत्वा द्रुपदो राजा कुन्तीपुत्रस्य भाषितम्। विगर्ह्यामास तदा धृतराष्ट्रं नरेश्वरम् ॥ १६ ॥
+
+**Translation:** Hearing that account from the son of Kuntī, King Drupada severely censured Dhṛtarāṣṭra, the lord of men.
+
+**What happens:** After hearing Yudhiṣṭhira out, Drupada blames Dhṛtarāṣṭra, the king of men, for what was done.
+**Word-by-word:** तत् श्रुत्वा द्रुपदो राजा कुन्तीपुत्रस्य भाषितम् — having heard that speech of Kuntī’s son · विगर्ह्यामास तदा धृतराष्ट्रं नरेश्वरम् — he then censured Dhṛtarāṣṭra, lord of men
+**Imagery, sound & craft:** विगर्ह्यामास is a heavy, formal verb of blame, and placing धृतराष्ट्रं नरेश्वरम् at the end gives the accused his full title before condemning him.
+**The human moment:** Drupada’s anger is on behalf of guests he has just recognized; indignation is part of his hospitality.
+**Significance:** It aligns Drupada emotionally with the Pāṇḍavas against the Kuru throne, which is the beginning of the alliance that later shapes the epic.
+
+## 1.210.17 [Svayaṃvaraparva]
+
+> आश्वासयामास च तं कुन्तीपुत्रं युधिष्ठिरम्। प्रतिजज्ञे च राज्याय द्ुपदो वदतां वरः ॥ १७ ॥
+
+**Translation:** And Drupada, foremost of speakers, comforted Yudhiṣṭhira, son of Kuntī, and solemnly pledged himself to restore his kingdom.
+
+**What happens:** Drupada comforts Yudhiṣṭhira and promises to work for the recovery of their kingdom.
+**Word-by-word:** आश्वासयामास च तं कुन्तीपुत्रं युधिष्ठिरम् — and he comforted that Yudhiṣṭhira, son of Kuntī · प्रतिजज्ञे च राज्याय द्रुपदो वदतां वरः (printed द्ुपदो) — and Drupada, best of speakers, promised for the sake of the kingdom
+**Imagery, sound & craft:** Comfort and promise are two verbs side by side, आश्वासयामास and प्रतिजज्ञे; the verse is all action and no description, which suits a political commitment.
+**The human moment:** The father of the bride offers not just a wedding but a future: his promise answers the homeless Pāṇḍavas’ deepest need.
+**Significance:** It turns a marriage negotiation into an alliance with a stated military-political aim, and sets up the rest of the Ādiparva’s Pāṇḍava-Pañcāla partnership.
+
+## 1.210.18 [Svayaṃvaraparva]
+
+> ततः कुन्ती च कृष्णा च भीमसेनार्जुनावपि। यमौ च राज्ञा संदिष्टं विविशुर्भवनं महत् ॥ १८ ॥
+
+**Translation:** Then Kuntī and Kṛṣṇā, together with Bhīmasena, Arjuna, and the twins, entered the grand palace assigned to them by the king.
+
+**What happens:** Kuntī, Kṛṣṇā, Bhīma, Arjuna and the twins move into the great palace Drupada has assigned them.
+**Word-by-word:** ततः कुन्ती च कृष्णा च भीमसेनार्जुनौ अपि यमौ च राज्ञा संदिष्टं भवनं महत् विविशुः — then Kuntī, Kṛṣṇā, Bhīmasena, Arjuna and the twins entered the great palace assigned by the king
+**Imagery, sound & craft:** The list gathers the whole family except Yudhiṣṭhira, who is still with Drupada; the closing महत्, “great,” makes the palace a promise of the restored kingdom in miniature.
+**The human moment:** After hiding and travel, a household is given rooms; the verse is the quiet domestic payoff of the revelation.
+**Significance:** It completes the reception and leaves the family settled, so the remaining verses can return to the marriage question.
+
+## 1.210.19 [Svayaṃvaraparva]
+
+> तत्र ते न्यवसन्राजन्यज्ञसेनेन पूजिताः। प्रत्याश्वस्तस्ततो राजा सह पुत्रैरवाच तम् ॥ १९ ॥
+
+**Translation:** Honoured by Yajñasena, they dwelt there, O king; then the monarch, reassured in mind, spoke to Yudhiṣṭhira in the presence of his sons:
+
+**What happens:** The family lives there honoured by Yajñasena; the reassured Drupada, with his sons, then addresses Yudhiṣṭhira.
+**Word-by-word:** तत्र ते न्यवसन् राजन् यज्ञसेनेन पूजिताः — there they dwelt, O king, honoured by Yajñasena (√वस्, imperfect 3 pl.) · प्रत्याश्वस्तः ततः राजा सह पुत्रैः अवाच तम् — then the king, reassured, with his sons, spoke to him
+**Imagery, sound & craft:** The verse is a hinge: the household settles (न्यवसन्) and the king recovers his calm (प्रत्याश्वस्तः) before he speaks. The two halves are almost a stage direction for the nuptial proposal that follows.
+**The human moment:** Drupada speaks in front of his sons, which makes the marriage an affair of two families rather than a private bargain.
+**Significance:** It returns the narrative from shelter to the question of the wedding and prepares the proposal in verse 20.
+
+## 1.210.20 [Svayaṃvaraparva]
+
+> गृह्ातु विधिवत्पाणिमद्यायं कुरुनन्दनः। पुण्येऽहनि महाबाहुर्जुनः कुरुतां क्षणम् ॥ २० ॥
+
+**Translation:** “Today let this scion of the Kurus, the mighty-armed Arjuna, take her hand according to sacred rite; on this auspicious day let him celebrate the nuptial festival!”
+
+**What happens:** Drupada proposes that Arjuna, the mighty-armed scion of the Kurus, take Kṛṣṇā’s hand in due form that very day, on an auspicious day.
+**Word-by-word:** गृह्णातु विधिवत् पाणिम् अद्य अयं कुरुनन्दनः (printed गृह्ातु) — let this delight of the Kurus take her hand duly today · पुण्ये अहनि महाबाहुः अर्जुनः (printed जुनः) कुरुतां क्षणम् — on an auspicious day let mighty-armed Arjuna celebrate the ceremony
+**Imagery, sound & craft:** The verse is an imperative pair, गृह्णातु … कुरुतां, and the gestures of hand-taking and celebration are named before any discussion of which brother. अद्य, “today,” gives it urgency.
+**The human moment:** Drupada has picked the brother who won her, and his eagerness is that of a host who wants the wedding settled while the auspicious moment lasts.
+**Significance:** It states the proposal that Yudhiṣṭhira must now complicate: the bride was won by Arjuna, but the eldest brother has not yet married.
+
+---
+
+## Story Analysis
+
+The adhyāya turns a reconnaissance into a negotiation. Drupada begins as a host who has guessed wrong, offering Brāhmaṇa honours (1.210.1) and then running through an entire taxonomy of possible guests (1.210.2–4). The vocabulary of doubt is heavy: जानीम, संदेहः, संशयस्य. Yudhiṣṭhira answers by doing two things at once: he soothes the king (1.210.8) and he states the plain fact वयं हि क्षत्रियाः (1.210.9). Once the fact is out, the adhyāya changes gear: Drupada is too moved to speak (1.210.13), recovers with effort (1.210.14), hears the lac-house story (1.210.15), blames Dhṛtarāṣṭra (1.210.16) and promises a kingdom (1.210.17). The final movement is domestic and ceremonial: the family is housed (1.210.18–19) and the wedding is proposed (1.210.20). What holds it together is a shift of authority: the man who asked all the questions ends by making promises, and the man who was disguised ends by being the one whose answer matters.
+
+## The Arc, Scene by Scene
+
+1. **1.210.1–4 — The guest and the guess.** Drupada receives Yudhiṣṭhira as a Brāhmaṇa and asks whether they are Kṣatriyas, Brāhmaṇas, Vaiśyas, Śūdras, disguised Siddhas, or gods.
+2. **1.210.5–7 — The appeal for truth.** He asks them not to lie by their sacrifices and promises to arrange the marriage once he knows.
+3. **1.210.8–12 — The disclosure.** Yudhiṣṭhira comforts him, declares “we are Kṣatriyas,” names himself, Bhīma, Arjuna and the absent twins, and calls Drupada guru and refuge.
+4. **1.210.13–17 — The royal response.** Drupada is joyfully speechless, restrains himself, hears of the lac-house flight, censures Dhṛtarāṣṭra and pledges to restore the kingdom.
+5. **1.210.18–20 — The household settled and the wedding proposed.** The family enters its palace; Drupada proposes that Arjuna marry Kṛṣṇā at once.
+
+## Character studies
+
+- **Drupada / Yajñasena** (1.210.1–7, 1.210.13–20) — the host and king: curious, courteous, overwhelmed by the disclosure, then political, promising a kingdom and proposing the wedding.
+- **Yudhiṣṭhira** (1.210.8–12, 1.210.15) — the eldest son: reveals the family’s identity, ranks the brothers, calls Drupada their guru, and retells the escape in order.
+- **Kuntī** (1.210.10, 1.210.18) — named as staying with Kṛṣṇā and the twins, then lodged in the palace.
+- **Kṛṣṇā / Draupadī** (1.210.4, 1.210.10, 1.210.18) — the bride whose presence draws the gods-rumour, anchors the family’s location, and enters the palace.
+- **Bhīma and Arjuna** (1.210.9–10) — named as the two who won Kṛṣṇā in the assembly; Arjuna is the proposed groom of verse 20.
+- **The twins (Nakula and Sahadeva)** (1.210.10, 1.210.18) — present with Kuntī and Kṛṣṇā, otherwise silent.
+- **Dhṛtarāṣṭra** (1.210.16) — absent, but censured by Drupada as lord of men responsible for the Pāṇḍavas’ plight.
+
+## Themes
+
+- **Disputed identity** (1.210.2–4) — “क्षत्रियान्त्राह्मणानुत … मायामास्थाय वा सिन्द्धान्”: the guests are a puzzle in every social and cosmic category.
+- **Truth as royal ornament** (1.210.6) — “सत्यं राजसु शोभते”: Drupada asks for candour as the proper conduct of kings.
+- **Hospitality turned alliance** (1.210.17) — “प्रतिजज्ञे च राज्याय द्ुपदो”: the host promises to restore the guest’s kingdom.
+- **The elder’s precedence** (1.210.20) — “अद्यायं कुरुनन्दनः”: the youngest victor is proposed as groom, but the order of brothers will have to be respected.
+
+## What Comes Next
+
+Yudhiṣṭhira raises the problem of precedence: he and Bhīma are still unmarried, and the family’s vow to share what is won must be honoured before Arjuna can take Kṛṣṇā’s hand.
+
+---
+
+### Recension Note
+
+The extract is complete for this range: `missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]`. The Sanskrit blockquotes are the verbatim store `sanskrit` cells; OCR spellings (ब्राह्लेण, सिन्द्धान्, विद्द्धि and the like) are kept as stored rather than silently normalized. The BORI CE placards mark the verses with recension divergences ([BORI CE 1.187.1], [1.187.6], [1.187.7]). No EN-only dagger verses in this range.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.210.1–20)
+
+Range 1.210.1–20 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+gaps: none
+
+**bulk_judge 2026-12-14 (§8.2):** not run in this render pass; no judge verdict is claimed.
+
+**Resonances:** not consulted in this pass (embedding service not queried); no resonance claims are made.

@@ -21,7 +21,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** On hearing Agni's answer, the demon takes Pulomā away in the form of a wild boar.
 
-**Word-by-word:** *agner atha vacaḥ śrutvā* — "hearing Agni's word"; *tad rakṣaḥ prajahāra tām* — "that Rākṣasa seized and carried her off"; *varāha-rūpeṇa* — "in the form of a boar"; *mano-māruta-raṃhasā* — "with the speed of mind and wind" — a compound of two emblems of swiftness.
+**Word-by-word:** अग्नेः (gen. sg. m. — of Agni) · अथ (indecl. — then) · वचः (acc. sg. n. of वचस् — word) · श्रुत्वा (gerund of √श्रु — having heard) · तत् (nom. sg. n. of तद् — that) · रक्षः (nom. sg. n. of रक्षस् — demon) · प्रजहार (perfect 3 sg. of प्र + √हृ — carried off) · ताम् (acc. sg. f. of तद् — her) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · वराहरूपेण (instr. sg. n. — in boar form: वराह + रूप) · मनोमारुतरंहसा (instr. sg. n. — with the speed of mind and wind: मनस् + मारुत + रंहस्)
 
 **Imagery, sound & craft:** The boar form is no accident: a wild beast for a lustful abduction. The speed compound *mano-māruta* is a standard epic hyperbole, but here it makes the crime instantaneous — the answer is barely spoken before the woman is gone.
 
@@ -39,7 +39,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** The shock of the abduction makes the unborn child fall from Pulomā's womb; because he fell (*cyuta*), he is named Cyavana.
 
-**Word-by-word:** *sa garbhaḥ nivasan kukṣau* — "the embryo dwelling in the womb"; *bhṛgu-kulodvaha* — "O bearer of Bhṛgu's line"; *roṣāt mātuḥ cyutaḥ kukṣeḥ* — "fallen from his mother's belly through wrath" — the anger is the unborn child's; *cyavanaḥ tena so 'bhavat* — "by that he became Cyavana" — the etymology stated in the verse.
+**Word-by-word:** ततः (indecl. — then) · सः (nom. sg. m. of तद् — that) · गर्भः (nom. sg. m. — embryo) · निवसन् (nom. sg. m. of pres. part. नि + √वस् — dwelling) · कुक्षौ (loc. sg. f. — in the womb) · भृगुकुलोद्वहः (printed भूगुकुलोद्धह; nom. sg. m. — upholder of Bhṛgu's line: भृगु + कुल + उद्वह) · रोषात् (abl. sg. m. — from anger) · मातुः (gen. sg. f. — of the mother) · च्युतः (nom. sg. m. pp. √च्यु — fallen) · कुक्षेः (abl. sg. f. — from the womb) · च्यवनः (nom. sg. m. — Cyavana) · तेन (instr. sg. n. of तद् — by that) · सः (nom. sg. m. of तद् — he) · अभवत् (imperfect 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** The verse answers Śaunaka's question from 1.5.12 directly: this is how the name arose. The verb *cyu* ("fall, slip") is repeated in the name — the epic's favorite etymological device, the story compressed into a word.
 
@@ -57,7 +57,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** The demon sees the newborn shining like the sun; he turns to ashes, falls, and lets Pulomā go.
 
-**Word-by-word:** *mātur udarāt cyutam* — "fallen from his mother's womb"; *āditya-varcasam* — "having the splendor (*varcas*) of the sun"; *bhasmasād-bhūtam* — "become ashes" (*bhasmasāt*, the sibilant suffix of transformation); *papāta parimucya tām* — "he fell, releasing her."
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · दृष्ट्वा (gerund of √दृश् — having seen) · मातुः (gen. sg. f. — of the mother) · उदरात् (abl. sg. n. — from the womb) · च्युतम् (acc. sg. m. pp. √च्यु — fallen) · आदित्यवर्चसम् (acc. sg. m. — of sun-like splendor: आदित्य + वर्चस्) · तत् (nom. sg. n. of तद् — that) · रक्षः (nom. sg. n. of रक्षस् — demon) · भस्मसात् (indecl. — to ashes) · भूतम् (nom. sg. n. pp. √भू — become) · पपात (perfect 3 sg. of √पत् — fell) · परिमुच्य (gerund of परि + √मुच् — having released) · ताम् (acc. sg. f. of तद् — her)
 
 **Imagery, sound & craft:** The child is *āditya-varcasam* — literally sun-colored — and his mere sight destroys. The verb *bhasmasād-bhū* is the epic's standard for total annihilation by fire; the fire that judged the demon in ch. 5 now burns him through the fire-born grandson.
 
@@ -75,7 +75,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Pulomā picks up the baby and runs, dazed with grief.
 
-**Word-by-word:** *tam ādāya* — "taking him up"; *su-śroṇī* — "fair-hipped"; *sasāra* — "she hurried/fled"; *bhṛgu-nandanam* — "the delight of Bhṛgu"; *cyavanaṃ bhārgavaṃ putram* — "Cyavana, the Bhārgava son"; *duḥkha-mūrcchitā* — "made unconscious/faint with sorrow."
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तम् (acc. sg. m. of तद् — him) · आदाय (gerund of आ + √दा — having taken) · सुश्रोणी (nom. sg. f. — of fair hips: सु + श्रोणी) · ससार (perfect 3 sg. of √सृ — went) · भृगुनन्दनम् (acc. sg. m. — joy of Bhṛgu: भृगु + नन्दन) · च्यवनम् (acc. sg. m. — Cyavana) · भार्गवम् (acc. sg. m. — descendant of Bhṛgu) · पुत्रम् (acc. sg. m. — son) · पुलोमा (nom. sg. f. — Pulomā) · दुःखमूर्च्छिता (nom. sg. f. — swooned with grief: दुःख + मूर्च्छिता)
 
 **Imagery, sound & craft:** The verse repeats the child's names three times (*bhṛgu-nandana*, *cyavana*, *bhārgava putra*) — the mother's grasp on him is verbal as well as physical. The compound *duḥkha-mūrcchitā* makes grief a physical fainting.
 
@@ -93,7 +93,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Brahmā, the creator, sees Pulomā crying, her eyes full of tears.
 
-**Word-by-word:** *svayam brahmā* — "Brahmā himself"; *sarva-loka-pitāmahaḥ* — "Grandsire of all worlds"; *rudatīm bāṣpa-pūrṇākṣīm* — "weeping, her eyes filled with tears"; *bhṛgoḥ bhāryām aninditām* — "Bhṛgu's blameless wife" — the same epithet used in 1.5.16 and 1.5.18.
+**Word-by-word:** ताम् (acc. sg. f. of तद् — her) · ददर्श (perfect 3 sg. of √दृश् — saw) · स्वयम् (indecl. — himself) · ब्रह्मा (nom. sg. m. — Brahmā) · सर्वलोकपितामहः (nom. sg. m. — grandsire of all worlds: सर्व + लोक + पितामह) · रुदतीम् (acc. sg. f. of pres. part. √रुद् — weeping) · बाष्पपूर्णाक्षीम् (acc. sg. f. — with eyes full of tears: बाष्प + पूर्ण + अक्षि) · भृगोः (printed भूगोः; gen. sg. m. — of Bhṛgu) · भार्याम् (acc. sg. f. — wife) · अनिन्दिताम् (acc. sg. f. — blameless)
 
 **Imagery, sound & craft:** The highest god looks down on the humblest scene in the story — a woman crying. The repeated *aninditā* insists on her blamelessness, so the consolation to come is earned.
 
@@ -111,7 +111,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Brahmā comforts Pulomā; from her teardrops a great river springs up.
 
-**Word-by-word:** *sāntvayām āsa* — "he consoled" (the periphrastic perfect, slow and gentle); *vadhūm* — "his daughter-in-law" (she is Bhṛgu's wife, Brahmā's symbolic kin); *aśru-bindūdbhavā* — "arising from the drops of her tears"; *prāvartata mahā-nadī* — "a great river began to flow."
+**Word-by-word:** सान्त्वयामास (perfect 3 sg. of सान्त्वय, denom. — consoled) · भगवान् (nom. sg. m. — the venerable) · वधूम् (acc. sg. f. — bride) · ब्रह्मा (nom. sg. m. — Brahmā) · पितामहः (nom. sg. m. — grandsire) · अश्रुबिन्दोः (printed अश्रुबिन्द्धवा; abl. sg. n. — from her tear-drops: अश्रु + बिन्दु) · तस्याः (gen. sg. f. of तद् — her) · प्रावर्तत (imperfect 3 sg. middle of प्र + √वृत् — arose) · महानदी (nom. sg. f. — great river: महा + नदी)
 
 **Imagery, sound & craft:** The epic's characteristic etiological move: an emotion becomes a geographical feature. The tears are not merely wiped away; they are converted into something that will last. The motif recurs in the tale of the teardrop turned to gold or a lotus (1.214.11).
 
@@ -129,7 +129,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** The river runs after Pulomā, tracing the way she went.
 
-**Word-by-word:** *āvartantī sṛtiṃ tasyāḥ* — "circling/following her course" (*ā-vṛt* with *sṛti*, "path"); *bhṛgoḥ patnyāḥ tapasvinaḥ* — "of Bhṛgu's wife, the ascetic"; *mārgam sṛtavatīm* — "following her track"; *dṛṣṭvā tu saritam tadā* — "but seeing the river then" — the sentence carries into verse 8.
+**Word-by-word:** आवर्तन्ती (nom. sg. f. of pres. part. आ + √वृत् — turning) · सृति (nom. sg. f. — course) · तस्याः (gen. sg. f. of तद् — her) · भृगोः (printed भूगोः; gen. sg. m. — of Bhṛgu) · पल्याः (printed पल्यास्; gen. sg. f. — of the wife) · तपस्विनः (gen. sg. m. — of the ascetic) · तस्याः (gen. sg. f. of तद् — of her) · मार्गम् (acc. sg. m. — path) · सृतवतीम् (acc. sg. f. of ppl. √सृ — having flowed) · दृष्टा (printed दृष्टा; nom. sg. m. for दृष्ट्वा — having seen) · तु (indecl. — but) · सरितम् (acc. sg. f. — the stream) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The river is personified as a follower — it *courses after* her, like a dog or a child. The repetition of *sṛti / mārgam / sṛtavatīm* makes the "following" motif audible three times in one verse.
 
@@ -147,7 +147,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Brahmā names the river Vadhūsarā and directs it toward Cyavana's hermitage.
 
-**Word-by-word:** *nāma cakre* — "he made a name / named"; *nadyāḥ tasyāḥ* — "of that river"; *loka-pitāmahaḥ* — "the Grandsire of the worlds"; *vadhū-sarā iti* — "Vadhūsarā" — *vadhū* (bride/daughter-in-law) + *sarā* (flowing); *cyavanasyāśramam prati* — "toward Cyavana's hermitage."
+**Word-by-word:** नाम (nom. sg. n. — name) · तस्याः (gen. sg. f. of तद् — her) · तदा (indecl. — then) · नद्याः (gen. sg. f. — of the river) · चक्रे (perfect 3 sg. middle of √कृ — made) · लोकपितामहः (nom. sg. m. — grandsire of the world) · वधूसरा (nom. sg. f. — "Bride's Stream": वधू + सरा) · इति (indecl. — thus) · भगवान् (nom. sg. m. — the venerable) · च्यवनस्य (gen. sg. m. — of Cyavana) · आश्रमम् (acc. sg. m. — hermitage) · प्रति (indecl. — towards)
 
 **Imagery, sound & craft:** The name is an epitome: *vadhū* is exactly the word Brahmā used for her in 1.6.6, so the river's name repeats the consolation. The direction *prati* points toward the child born in the flight — the river leads back to Cyavana.
 
@@ -165,7 +165,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Bhṛgu comes back, sees the child and Pulomā, and angrily asks her what happened.
 
-**Word-by-word:** *sa evaṃ cyavano jajñe* — "thus Cyavana was born" — the name-story ends here; *pratāpavān* — "possessed of majesty/power"; *dadarśa pita* — "the father saw"; *bhāminīm* — "the radiant/lustrous woman"; *papraccha kupito bhṛguḥ* — "Bhṛgu asked, enraged."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · एवम् (indecl. — thus) · च्यवनः (nom. sg. m. — Cyavana) · जज्ञे (perfect 3 sg. middle of √जन् — was born) · भृगोः (printed भूगोः; gen. sg. m. — of Bhṛgu) · पुत्रः (nom. sg. m. — son) · प्रतापवान् (nom. sg. m. of प्रतापवत् — mighty) · तम् (acc. sg. m. of तद् — him) · ददर्श (perfect 3 sg. of √दृश् — saw) · पिता (nom. sg. m. — father) · तत्र (indecl. — there) · च्यवनम् (acc. sg. m. — Cyavana) · ताम् (acc. sg. f. of तद् — her) · च (indecl. — and) · भामिनीम् (acc. sg. f. — fair lady) · सः (nom. sg. m. of तद् — he) · पुलोमाम् (acc. sg. f. — Pulomā) · ततः (indecl. — then) · भार्याम् (acc. sg. f. — wife) · पप्रच्छ (perfect 3 sg. of √प्रच्छ् — asked) · कुपितः (nom. sg. m. pp. √कुप् — angered) · भृगुः (nom. sg. m. — Bhṛgu)
 
 **Imagery, sound & craft:** A three-line verse (the OCR/KM text runs the clauses together) — the birth summary, the sight, and the question arrive in rapid succession. The word *kupita* ("enraged") is placed at the end, so the verse turns on anger.
 
@@ -183,7 +183,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Bhṛgu asks who told the demon where she was, noting the demon could not have known she was his wife.
 
-**Word-by-word:** *kenāsi ... kathitā* — "by whom were you told/revealed?"; *rakṣase tasmai jihīrṣave* — "to that Rākṣasa desiring to carry you off"; *na hi tvāṃ veda tad rakṣaḥ* — "that Rākṣasa did not know you"; *mad-bhāryām* — "as my wife"; *cāru-hāsinīm* — "O sweet-smiling one" — the tender address inside the rage.
+**Word-by-word:** केन (instr. sg. n. of किम् — by whom) · असि (pres. 2 sg. of √अस् — you are) · रक्षसे (dat. sg. m. of रक्षस् — to the demon) · तस्मै (dat. sg. m. of तद् — to that one) · कथिता (nom. sg. f. pp. √कथ् — told) · त्वम् (nom. sg. of युष्मद् — you) · जिहीर्षवे (dat. sg. m. of desiderative √हृ — to one wishing to seize) · न (indecl. — not) · हि (indecl. — for) · त्वाम् (acc. sg. of युष्मद् — you) · वेद (perfect 3 sg. of √विद् — knew) · तत् (nom. sg. n. of तद् — that) · रक्षः (nom. sg. n. of रक्षस् — demon) · मद्भार्याम् (acc. sg. f. — my wife: मत् + भार्या) · चारुहासिनीम् (acc. sg. f. — of charming smile: चारु + हासिनी)
 
 **Imagery, sound & craft:** The logic is precise: the demon knew *where* she was, which means someone told him. The epithet *cāru-hāsinīm* is unexpected — Bhṛgu's anger is aimed at the betrayer, not at his wife.
 
@@ -201,7 +201,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Bhṛgu demands the truth at once, saying he wants to curse the culprit and asking who does not fear his curse.
 
-**Word-by-word:** *tattvam ākhyāhi* — "declare the *tattva* (the real state of things)"; *adya* — "today"; *śaptum icchāmi ahaṃ ruṣā* — "I wish to curse in wrath" — the infinitive of desire, already aimed; *bibheti ko na śāpān me* — "who does not fear my curses?"; *kasya cāyaṃ vyatikramaḥ* — "whose is this transgression?"
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · त्वम् (nom. sg. of युष्मद् — you) · आख्याहि (imper. 2 sg. of आ + √ख्या — declare) · तम् (acc. sg. m. of तद् — him) · हि (indecl. — for) · अद्य (indecl. — today) · शप्तुम् (infinitive of √शप् — to curse) · इच्छामि (pres. 1 sg. of √इष् — I wish) · अहम् (nom. sg. of अस्मद् — I) · रुषा (instr. sg. f. — with fury) · बिभेति (pres. 3 sg. of √भी — fears) · कः (nom. sg. m. of किम् — who) · न (indecl. — not) · शापात् (abl. sg. m. — from a curse) · मे (gen. sg. of अस्मद् — my) · कस्य (gen. sg. m. of किम् — of whom) · च (indecl. — and) · अयम् (nom. sg. m. of इदम् — this) · व्यतिक्रमः (nom. sg. m. — transgression: वि + अति + क्रम)
 
 **Imagery, sound & craft:** The couplet is a legal summons: truth first, then judgment. The rhetorical question about his curses is not boasting but a statement of cosmic fact — a brāhmaṇa's curse is the dreaded weapon of this world.
 
@@ -219,7 +219,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Pulomā answers: Agni told the demon; then the demon carried her off while she cried like an osprey.
 
-**Word-by-word:** *agninā ... ahaṃ niveditā* — "I was made known by Agni" — the instrumental names the agent; *bhagavān* — "O Blessed Lord" (Bhṛgu); *tato mām anayat rakṣaḥ* — "then the Rākṣasa led me away"; *krośantīṃ kurarīm iva* — "crying like an osprey (*kurarī*), a bird of plaintive cry."
+**Word-by-word:** अग्निना (instr. sg. m. — by Agni) · भगवन् (voc. sg. m. — O lord) · तस्मै (dat. sg. m. of तद् — to that) · रक्षसे (dat. sg. m. of रक्षस् — demon) · अहम् (nom. sg. of अस्मद् — I) · निवेदिता (nom. sg. f. pp. नि + √विद् — reported) · ततः (indecl. — then) · माम् (acc. sg. of अस्मद् — me) · अनयत् (imperfect 3 sg. of √नी — led) · रक्षः (nom. sg. n. of रक्षस् — the demon) · क्रोशन्तीम् (acc. sg. f. of pres. part. √क्रुश् — crying out) · कुररीम् (acc. sg. f. — a female osprey) · इव (indecl. — like)
 
 **Imagery, sound & craft:** The testimony is quiet and factual — no denunciation, only the instrumental case. The simile of the osprey is the sole emotional outlet: the cry of a bird whose nest has been taken.
 
@@ -237,7 +237,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Pulomā says her son's fiery energy freed her, and the demon burned to ashes and fell.
 
-**Word-by-word:** *sā ahaṃ ... parimokṣitā* — "I was fully released"; *tava sutasya asya tejasā* — "by the *tejas* of this your son"; *bhasmī-bhūtam* — "turned to ashes"; *mām utsṛjya papāta* — "releasing me, he fell" — the demon's death is mentioned almost incidentally, after her own deliverance.
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · अहम् (nom. sg. of अस्मद् — I) · तव (gen. sg. of त्वम् — your) · सुतस्य (gen. sg. m. — of the son) · अस्य (gen. sg. m. of इदम् — of this one) · तेजसा (instr. sg. n. — by the splendor) · परिमोक्षिता (nom. sg. f. pp. causative परि + √मुच् — released) · भस्मीभूतम् (nom. sg. n. — reduced to ashes: भस्मी + भूत) · च (indecl. — and) · तत् (nom. sg. n. of तद् — that) · रक्षः (nom. sg. n. of रक्षस् — demon) · माम् (acc. sg. of अस्मद् — me) · उत्सृज्य (gerund of उत् + √सृज् — having released) · पपात (perfect 3 sg. of √पत् — fell) · वै (indecl. — indeed)
 
 **Imagery, sound & craft:** The focus is not on the killing but on the rescue — *parimokṣitā* is the first word of her report. The son's *tejas* is the same word used of Agni and of the sun (1.6.3): fire saves what fire endangered.
 
@@ -255,7 +255,7 @@ Bhṛgu returns and sees Cyavana and the radiant Pulomā. Enraged, he asks who d
 
 **What happens:** Bhṛgu, furious, curses Agni to become the eater of everything.
 
-**Word-by-word:** *iti śrutvā pulomāyāḥ* — "hearing this from Pulomā"; *parama-manyumān* — "possessed of supreme *manyu* (wrath)"; *atikruddhaḥ* — "exceedingly angry"; *śaśāpa agnim* — "he cursed Agni" (perfect of *śap*); *sarva-bhakṣaḥ bhaviṣyasi* — "you shall become an eater of all."
+**Word-by-word:** इति (indecl. — thus) · श्रुत्वा (gerund of √श्रु — having heard) · पुलोमायाः (gen. sg. f. — from Pulomā) · भृगुः (nom. sg. m. — Bhṛgu) · परममन्युमान् (nom. sg. m. of परममन्युमत् — of utmost wrath: परम + मन्यु) · शशाप (perfect 3 sg. of √शप् — cursed) · अग्निम् (acc. sg. m. — Agni) · अतिक्रुद्धः (printed अतिक्रुद्धरः; nom. sg. m. pp. अति + √क्रुध् — exceedingly angry) · सर्वभक्षः (nom. sg. m. — all-devouring: सर्व + भक्ष) · भविष्यसि (fut. 2 sg. of √भू — you shall become)
 
 **Imagery, sound & craft:** The curse is a transformation, not a destruction: the fire's nature changes. The verb *śaśāpa* lands with legal finality after the testimony — verdict and sentence in one line.
 

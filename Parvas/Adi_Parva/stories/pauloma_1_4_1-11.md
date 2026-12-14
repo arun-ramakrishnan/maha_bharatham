@@ -19,7 +19,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** Sauti concludes the Uttaṅka story and invites the assembled sages to choose the next narrative.
 
-**Word-by-word:** *paurāṇikaḥ* — "the Paurāṇika" — a professional reciter of the Purāṇa; *purāṇe kṛta-śramaḥ* — "who has performed labor in the Purāṇa," deeply trained; *kṛtāñjaliḥ* — "with joined palms," in respectful supplication; *uttankasya caritam aśeṣam uktam* — "Uttaṅka's deeds have been told in full"; *sārpa-satre nimittāntaram idam api* — "this too is an additional cause of the snake-sacrifice"; *kim ahaṃ bravāṇi* — "what shall I say?"
+**Word-by-word:** पौराणिकः (nom. sg. m. — the reciter of the Purāṇa) · पुराणे (loc. sg. n. — in the Purāṇa) · कृतश्रमः (nom. sg. m. — having labored: कृत + श्रम) · सः (nom. sg. m. of तद् — he) · कृताञ्जलिः (nom. sg. m. — with joined palms: कृत + अञ्जलि) · तान् (acc. pl. m. of तद् — to them) · उवाच (perfect 3 sg. of √वच् — said) · मया (instr. sg. of अस्मद् — by me) · उत्तङ्कस्य (gen. sg. m. — of Uttaṅka) · चरितम् (nom. sg. n. — deed) · अशेषम् (nom. sg. n. — entire: अ + शेष) · उक्तम् (nom. sg. n. pp. √वच् — told) · जनमेजयस्य (gen. sg. m. — of Janamejaya) · सार्पसत्रे (loc. sg. n. — in the serpent-sacrifice: सर्प + सत्र) · निमित्तान्तरम् (nom. sg. n. — another occasion: निमित्त + अन्तर) · इदम् (nom. sg. n. of इदम् — this) · अपि (indecl. — also) · किम् (indecl. — what) · भवन्तः (nom. pl. m. — you) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छन्ति (pres. 3 pl. of √इष् — wish) · किम् (indecl. — what) · अहम् (nom. sg. of अस्मद् — I) · ब्रवाणि (pres. subj. 1 sg. of √ब्रू — should say) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** The tripartite verse moves from credentials (*paurāṇikaḥ... kṛta-śramaḥ*) to posture (*kṛtāñjaliḥ*) to invitation. The Bard's *kim... kim* double question is a formal offer of the floor to the audience — the storytelling is a dialogue, not a monologue. The line about Uttaṅka being a *nimittāntara* ("another cause") stitches the previous chapter into the frame of Janamejaya's satra.
 
@@ -37,7 +37,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** The sages accept Sauti's offer and say they will question him; he will answer as they wish to hear his tales.
 
-**Word-by-word:** *param* — "excellent, best" — an approving interjection; *rauharṣaṇe* — "O son of Romaharṣaṇa"; *pravakṣyāmas tvām* — "we shall question you"; *prativakṣyasi vacaḥ* — "you will reply to the word"; *śuśrūṣatām* — "of those desiring to hear"; *kathā-yogam* — "the joining/context of the tale" — a technical word for narrative session; *kathā-yoge* — "in the course of the narrative."
+**Word-by-word:** परम् (indecl. — further) · रौमहर्षणे (voc. sg. m. — O son of Romaharṣaṇa) · प्रवक्ष्यामः (fut. 1 pl. of प्र + √वच् — we shall tell) · त्वाम् (acc. sg. of युष्मद् — you) · नः (gen. pl. of अस्मद् — our) · प्रतिवक्ष्यसि (fut. 2 sg. of प्रति + √वच् — you will reply) · वचः (acc. sg. n. of वचस् — word) · शुश्रूषताम् (imper. 3 pl. of desiderative √श्रु — let them listen) · कथायोगम् (acc. sg. m. — the joining of the tale: कथा + योग) · नः (gen. pl. of अस्मद् — our) · कथायोगे (loc. sg. m. — in the tale's linkage)
 
 **Imagery, sound & craft:** The repeated *kathā-yogam / kathā-yoge* binds the verse: the "joining" of the story is both what the sages want and where the answers must be given. The address *rauharṣaṇe* is the same as Śaunaka's in 1.5.1 — the lineage is invoked at every turn.
 
@@ -55,7 +55,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** The sages point to Śaunaka, seated in the fire-sanctuary, and note that the long sacrifice leaves time for all the tales.
 
-**Word-by-word:** *tatra* — "there"; *bhagavān kulapatiḥ śaunakaḥ* — "the blessed Śaunaka, the Kulapati (lord of the family/line)"; *agni-śaraṇam adhyāste* — "he dwells in/occupies the fire-sanctuary"; *dīrgha-satratvāt* — "because of the long sacrificial session (*dīrgha-satra*)"; *sarvāḥ kathāḥ śrotuṃ kālaḥ asti* — "there is time to hear all tales."
+**Word-by-word:** तत्र (indecl. — there) · भगवान् (nom. sg. m. — the venerable) · कुलपतिः (nom. sg. m. — head of the family: कुल + पति) · तु (indecl. — but) · शौनकः (nom. sg. m. — Śaunaka) · अग्निशरणम् (acc. sg. n. — fire-sanctuary: अग्नि + शरण) · अध्यास्ते (pres. 3 sg. middle of अधि + √आस् — sits) · दीर्घसत्रत्वात् (abl. sg. n. — because of the long sacrifice: दीर्घ + सत्र + त्व) · सर्वाः (acc. pl. f. — all) · कथाः (acc. pl. f. — tales) · श्रोतुम् (infinitive of √श्रु — to hear) · कालः (nom. sg. m. — time) · अस्ति (pres. 3 sg. of √अस् — there is)
 
 **Imagery, sound & craft:** The deictic *tatra* ("yonder") turns the audience's eyes toward the preceptor — a stage direction embedded in the verse. *Agni-śaraṇam* is the same sanctuary-word used for the fire enclosure in Puloman's interrogation (1.5.21); the frame and the story share a physical vocabulary.
 
@@ -73,7 +73,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** The sages describe Śaunaka's mastery of every class of story — divine, human, serpent and Gandharva.
 
-**Word-by-word:** *yaḥ asau* — "he, that one"; *divyāḥ kathāḥ veda* — "he knows the divine tales"; *devatāsura-saṃśritāḥ* — "resting on/devoted to gods and Asuras"; *manuṣya-uraga-gandharva-kathāḥ veda ca sarvaśaḥ* — "and knows the tales of humans, serpents and Gandharvas entirely" — *uraga* ("breast-creeper") is a serpent.
+**Word-by-word:** यः (nom. sg. m. of यद् — who) · असौ (nom. sg. m. of अदस् — that one) · दिव्याः (acc. pl. f. — divine) · कथाः (acc. pl. f. — tales) · वेद (perfect 3 sg. of √विद् — knows) · देवतासुरसंश्रिताः (acc. pl. f. — concerning gods and demons: देवता + असुर + संश्रित) · मनुष्योरगगन्धर्वकथाः (acc. pl. f. — tales of men, serpents, and gandharvas: मनुष्य + उरग + गन्धर्व + कथा) · वेद (perfect 3 sg. of √विद् — knows) · च (indecl. — and) · सर्वशः (indecl. — in full)
 
 **Imagery, sound & craft:** The catalog is exhaustive by design: gods, Asuras, humans, serpents, Gandharvas — the whole inhabited cosmos. The compound *manuṣyoraga-gandharva* is a mouthful that enacts the comprehensiveness it claims.
 
@@ -91,7 +91,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** The sages identify Śaunaka as their preceptor in the sacrifice, skilled, vow-steadfast and learned in śāstra and Āraṇyaka.
 
-**Word-by-word:** *sa ca api asmin makhe* — "and he also, in this sacrifice"; *sūte* — "O Sauti"; *vidvān kulapatiḥ dvijaḥ* — "the learned Kulapati, the twice-born"; *dakṣaḥ* — "capable, skillful"; *dhṛta-vrataḥ* — "whose vows are held fast"; *dhīmān* — "wise"; *śāstre ca āraṇyake guruḥ* — "a teacher in the śāstra and the Āraṇyaka" — the Vedic prose treatises.
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · च (indecl. — and) · अपि (indecl. — also) · अस्मिन् (loc. sg. m. of इदम् — in this) · मखे (loc. sg. m. — sacrifice) · सौते (voc. sg. m. — O son of Sūta) · विद्वान् (nom. sg. m. of विद्वस् — learned) · कुलपतिः (nom. sg. m. — head of the family) · द्विजः (nom. sg. m. — twice-born) · दक्षः (nom. sg. m. — skillful) · धृतव्रतः (nom. sg. m. — of firm vows: धृत + व्रत) · धीमान् (nom. sg. m. of धीमत् — wise) · शास्त्रे (loc. sg. n. — in the scripture) · च (indecl. — and) · आरण्यके (loc. sg. n. — in the Āraṇyaka) · गुरुः (nom. sg. m. — master)
 
 **Imagery, sound & craft:** The epithets accumulate — *vidvān, dakṣa, dhṛta-vrata, dhīmān, guru* — a formal encomium. The pairing *śāstre cāraṇyake* names the two great branches of Vedic learning, so the praise is technical, not generic.
 
@@ -109,7 +109,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** The sages praise Śaunaka's virtues and ask that he be waited for before the storytelling begins.
 
-**Word-by-word:** *satya-vādī* — "truth-speaker"; *śama-paraḥ* — "devoted to *śama*, inner quiet"; *tapasvī* — "ascetic"; *niyata-vrataḥ* — "of regulated vows"; *sarveṣām eva no mānyaḥ* — "revered by all of us indeed"; *sa tāvat pratipālyatām* — "let him be waited for a while" (*prati-pāl* — to wait upon/attend).
+**Word-by-word:** सत्यवादी (nom. sg. m. — truthful in speech: सत्य + वादिन्) · शमपरः (nom. sg. m. — devoted to tranquility: शम + पर) · तपस्वी (nom. sg. m. — ascetic) · नियतव्रतः (nom. sg. m. — of fixed vows: नियत + व्रत) · सर्वेषाम् (gen. pl. m. — of all) · एव (indecl. — indeed) · नः (gen. pl. of अस्मद् — our) · मान्यः (nom. sg. m. — to be honored) · सः (nom. sg. m. of तद् — he) · तावत् (indecl. — meanwhile) · प्रतिपाल्यताम् (printed त्रतिपाल्यताम्; imper. 3 sg. causative pass. प्रति + √पाल् — let him be awaited)
 
 **Imagery, sound & craft:** The four virtues of 1.5.11's ideal sage are foreshadowed here — *satya-vādī*, *śama*, *tapas*, *niyata* — so the lineage portrait later in the Adi Parva is already the frame's standard. The verse closes on a polite imperative of delay.
 
@@ -127,7 +127,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** The sages instruct Sauti that once Śaunaka is seated, he should tell whatever stories Śaunaka requests.
 
-**Word-by-word:** *tasmin adhyāsati gurāv āsanam paramārcitam* — "when the preceptor sits down on the most honored seat"; *tataḥ vakṣyasi* — "then you shall say"; *yat tvām sa prakṣyati* — "whatever he will ask you"; *dvija-sattamaḥ* — "that best of twice-born."
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — in him) · अध्यासति (loc. sg. m. of pres. part. अधि + √आस् — sitting) · गुरौ (loc. sg. m. — master) · आसनम् (acc. sg. n. — seat) · परमार्चितम् (acc. sg. n. — most honored: परम + अर्चित) · ततः (indecl. — then) · वक्ष्यसि (fut. 2 sg. of √वच् — you shall speak) · यत् (acc. sg. n. of यद् — what) · त्वाम् (acc. sg. of युष्मद् — you) · सः (nom. sg. m. of तद् — he) · प्रक्ष्यति (fut. 3 sg. of √प्रच्छ् — will ask) · द्विजसत्तमः (nom. sg. m. — best of the twice-born: द्विज + सत्तम)
 
 **Imagery, sound & craft:** The condition (*tasmin adhyāsati...*) is a locative absolute — the story begins only *when* the teacher sits. *Āsanam paramārcitam* ("supremely honored throne") gives the seat ritual weight; the throne is as much a character as the man.
 
@@ -145,7 +145,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** Sauti agrees: when Śaunaka is seated, he will recite sacred tales on whatever topics are asked.
 
-**Word-by-word:** *evam astu* — "so be it" — the formula of assent (Agni uses it to Brahmā at 1.7.28); *gurau tasmin upaviṣṭe mahātmani* — "when that great-souled guru is seated"; *tena pṛṣṭaḥ* — "questioned by him"; *kathāḥ puṇyāḥ vakṣyāmi* — "I shall recite sacred tales"; *vividha-āśrayāḥ* — "resting on diverse supports/themes."
+**Word-by-word:** एवम् (indecl. — thus) · अस्तु (imper. 3 sg. of √अस् — let it be) · गुरौ (loc. sg. m. — master) · तस्मिन् (loc. sg. m. of तद् — that) · उपविष्टे (loc. sg. m. pp. उप + √विश् — seated) · महात्मनि (loc. sg. m. — great soul) · तेन (instr. sg. m. of तद् — by him) · पृष्टः (nom. sg. m. pp. √प्रच्छ् — asked) · कथाः (acc. pl. f. — tales) · पुण्याः (acc. pl. f. — holy) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall tell) · विविधाश्रयाः (acc. pl. f. — of various bases: विविध + आश्रय)
 
 **Imagery, sound & craft:** The verse echoes the sages' wording (*kathā-yoge*, 1.4.2) with *vividha-āśrayāḥ* — the tales will have many "supports," i.e. many subjects. The assent is brief and unargued; the bard accepts the hierarchy.
 
@@ -163,7 +163,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** Śaunaka finishes his ritual duties, honors gods with sacred speech and ancestors with water, and comes to the assembly.
 
-**Word-by-word:** *vipra-ṛṣabhaḥ* — "bull of Brāhmaṇas," an honorific; *sarvaṃ kāryaṃ kṛtvā yathāvidhi* — "having done all the work according to rule"; *devān vāgbhiḥ tarpayitvā* — "having satisfied the gods with speeches" (Vedic recitations); *pitṛn adbhiḥ* — "the ancestors with waters" (libations); *ājagāma ha* — "he came indeed."
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · अथ (indecl. — then) · विप्रर्षभः (printed विप्र्षभः; nom. sg. m. — bull among Brāhmaṇas: विप्र + ऋषभ) · सर्वम् (acc. sg. n. — all) · कृत्वा (gerund of √कृ — having done) · कार्यम् (acc. sg. n. — duty) · यथाविधि (indecl. — according to rule: यथा + विधि) · देवान् (acc. pl. m. — the gods) · वाग्भिः (instr. pl. f. — with words) · पितॄन् (acc. pl. m. — the ancestors) · अद्भिः (printed पितृनद्धिस्तर्पयित्वा; instr. pl. f. — with waters) · तर्पयित्वा (gerund causative of √तृप् — having satisfied) · आजगाम (perfect 3 sg. of आ + √गम् — came) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The pair *vāgbhiḥ / adbhiḥ* — words and water — is the exact ritual means of gratifying gods and Pitṛs, the same two constituencies Agni serves in 1.7.7–11. The frame's ritual vocabulary anticipates the theological argument to come.
 
@@ -181,7 +181,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** Śaunaka comes to the sacrificial pavilion where the perfected sages sit, with Sauti placed before them.
 
-**Word-by-word:** *yatra brahmarṣayaḥ siddhāḥ* — "where the perfected Brahmarṣis are"; *sukhāsīnāḥ* — "sitting comfortably/at ease"; *dhṛta-vratāḥ* — "steadfast in vows"; *yajñāyatanam āśritya* — "resorting to the sacrificial ground/pavilion"; *sūta-putra-puraḥsarāḥ* — "with the Sūta's son (Sauti) at their head/front."
+**Word-by-word:** यत्र (indecl. — where) · ब्रह्मर्षयः (nom. pl. m. — brahmarṣis: ब्रह्म + ऋषि) · सिद्धाः (printed सिन्द्धाः; nom. pl. m. pp. √सिध् — accomplished) · सुखासीनाः (nom. pl. m. — seated at ease: सुख + आसीन) · धृतव्रताः (nom. pl. m. — of firm vows) · यज्ञायतनम् (acc. sg. n. — sacrificial hall: यज्ञ + आयतन) · आश्रित्य (gerund of आ + √श्रि — having resorted to) · सूतपुत्रपुरःसराः (nom. pl. m. — with the son of the Sūta at their head: सूत + पुत्र + पुरःसर)
 
 **Imagery, sound & craft:** The verse is a stage-setting: *yatra* ("where") fixes the location; *sukhāsīnāḥ* gives the audience's relaxed posture; *puraḥsarāḥ* places Sauti literally in front of them. The scene is arranged like a relay — the bard faces the sages, who face the preceptor.
 
@@ -199,7 +199,7 @@ Sauti, the Paurāṇika bard, stands with joined palms and announces that he has
 
 **What happens:** With the priests and assembly seated, Śaunaka the householder sits and begins to speak.
 
-**Word-by-word:** *ṛtvikṣu atha sadasyeṣu* — "among the officiating priests and the assembly members"; *sa vai gṛha-patiḥ tadā* — "he, indeed, the master of the household (sacrifice)"; *upaviṣṭeṣu upaviṣṭaḥ* — "seated among the seated" — the verb repeated in two voices; *śaunakaḥ atha abravīt idam* — "Śaunaka then spoke this."
+**Word-by-word:** ऋत्विक्षु (printed ऋत्वक्ष्वथ; loc. pl. m. — among the officiating priests) · अथ (indecl. — then) · सदस्येषु (loc. pl. m. — among the assessors) · सः (nom. sg. m. of तद् — he) · वै (indecl. — indeed) · गृहपतिः (nom. sg. m. — householder-priest: गृह + पति) · तदा (indecl. — then) · उपविष्टेषु (loc. pl. m. pp. उप + √विश् — seated) · उपविष्टः (nom. sg. m. pp. उप + √विश् — seated) · शौनकः (nom. sg. m. — Śaunaka) · अथ (indecl. — then) · अब्रवीत् (imperfect 3 sg. of √ब्रू — said) · इदम् (acc. sg. n. of इदम् — this)
 
 **Imagery, sound & craft:** The repetition *upaviṣṭeṣūpaviṣṭaḥ* ritualizes the moment — the geometry of the assembly is completed by one more sitting. The chain of participants (*ṛtvik*, *sadasiya*, *gṛha-pati*) names the three orders of the sacrifice, and then speech begins.
 

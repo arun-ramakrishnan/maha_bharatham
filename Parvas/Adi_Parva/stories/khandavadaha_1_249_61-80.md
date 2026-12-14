@@ -1,0 +1,377 @@
+# Khāṇḍavadāha 1.249.61–80 (The Sacrificial Session Proceeds and Agni Departs Swiftly)
+
+> **Chain:** « prev · **1.249.61–80** · next » · thread: Khāṇḍavadāha
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 249, verses 61–80  
+**Sanskrit:** store cells verbatim (store249.txt)  
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped  
+**BORI CE:** no BORI CE divergence placards in this range.
+
+## Storyline
+
+The range opens at 1.249.61, where the narration are placed before us in “Then the sacrificial session of that high-souled king took place in due order”. The first step, at 1.249.62, is the narration — “When that high-souled monarch’s session was brought to completion”. At 1.249.63 the movement begins with the narration: “along with all the consecrated participants and the mighty assessors. And that illustrious king too”. The turn comes at 1.249.70 with Brahmā: “the consumer of oblations repaired to the holy abode of Brahmā”. Midway, at 1.249.71, the pressure shifts: Brahmā — “supreme gratification was rendered to me by Śvetakī”. Midway, at 1.249.72, the pressure shifts: the narration — “which I am unable to dispel. I am bereft of my splendor and my strength”. It closes at 1.249.79 with the narration: “Go swiftly to burn it down”. The final pressure, at 1.249.80, rests on the narration: “reaching the Khāṇḍava forest and summoning his highest vigor”.
+
+## 1.249.61 [Khāṇḍavadāha]
+
+> ततः सत्रं समभवत्तस्य राज्ञो महात्मनः। यथाविधि यथाकालं यथोक्तं बहुदक्षिणम् ॥ ६१ ॥
+
+**Translation:** “Then the sacrificial session of that high-souled king took place in due order, at the proper time, according to scriptural rule, and with abundant gifts.
+
+**What happens:** What happens at 1.249.61: “Then the sacrificial session of that high-souled king took” — the narration presents the narration amid “Then the sacrificial session of that high-souled king took place in due order, at the …”.
+
+**Word-by-word:** ततः (then) · सत्रं (sacrificial session (acc.)) · समभवत्तस्य (like + be! / become + f. ‘gift’ (of (gen. sg.))) · राज्ञो (by the king (voc. / m. nom. sg.)) · महात्मनः (of the great-souled one) · यथाविधि (according to rule) · यथाकालं (m. the proper time (acc. sg.)) · यथोक्तं (as said) · बहुदक्षिणम् (uncertain)
+
+**Imagery, sound & craft:** At 1.249.61 the craft lies in arrangement — “Then the sacrificial session of that high-souled king” set against “according to scriptural rule” gives the verse its contour.
+
+**The human moment:** The human moment at 1.249.61 is carried by the figures of the verse: “Then the sacrificial session of that high-souled king took” — the verse lets the situation speak through what is done and undergone.
+
+**Significance:** 1.249.61 is not self-contained: its “Then the sacrificial session of that high-souled king took” is answered and developed at 1.249.62 in “When that high-souled monarch’s session was brought to”.
+
+## 1.249.62 [Khāṇḍavadāha]
+
+> तस्मिन्परिसमाप्ते तु राज्ञः सत्रे महात्मनः। दुर्वाससाऽभ्यनुज्ञाता विप्रतस्थुः स्म याजकाः ॥ ६२ ॥
+
+**Translation:** When that high-souled monarch’s session was brought to completion, the officiating priests departed with the permission of Durvāsas,
+
+**What happens:** At 1.249.62 the telling itself moves: “When that high-souled monarch’s session was brought to completion”; what has happened is “When that high-souled monarch’s session was brought to completion, the officiating priests departed with the …”.
+
+**Word-by-word:** तस्मिन्परिसमाप्ते (uncertain) · तु (but / indeed) · राज्ञः (of the king) · सत्रे (at the sacrificial session (loc.)) · महात्मनः (of the great-souled one) · दुर्वाससाऽभ्यनुज्ञाता (uncertain) · विप्रतस्थुः (uncertain) · स्म (indeed (past marker)) · याजकाः (a royal elephant (pl.))
+
+**Imagery, sound & craft:** The verse's picture at 1.249.62 rests on the concrete phrase “When that high-souled monarch’s session was brought to”, held against “When that high-souled monarch’s session was brought to completion”.
+
+**The human moment:** The human moment at 1.249.62 is carried by the figures of the verse: “When that high-souled monarch’s session was brought to completion” — the verse lets the situation speak through what is done and undergone.
+
+**Significance:** The verse (1.249.62) plants what 1.249.63 harvests: “When that high-souled monarch’s session was brought to completion” gives way to “along with all the consecrated participants and the”, and the cause and effect are visible.
+
+## 1.249.63 [Khāṇḍavadāha]
+
+> ये तत्र दीक्षिताः सर्वे सदस्याश्च महौजसः। सोऽपि राजन्महाभागः स्वपुरं प्राविशत्तदा ॥ ६३ ॥
+
+**Translation:** along with all the consecrated participants and the mighty assessors. And that illustrious king too then entered his own city,
+
+**What happens:** 1.249.63 proceeds by report: “along with all the consecrated participants and the mighty assessors. And that illustrious king too …”, crystallised in “along with all the consecrated participants and the mighty”.
+
+**Word-by-word:** ये (who (pl.)) · तत्र (there) · दीक्षिताः (f. preparation or consecration for a religious ceremony (loc. sg.) + they (f.)) · सर्वे (all) · सदस्याश्च (uncertain) · महौजसः (n. great might or power (m. nom. sg.)) · सोऽपि (uncertain) · राजन्महाभागः (king + f. N. of Dākṣāyaṇī in Mahâlaya (m. nom. sg.)) · स्वपुरं (own + not / un- + city) · प्राविशत्तदा (entered + then)
+
+**Imagery, sound & craft:** The verse's picture at 1.249.63 rests on the concrete phrase “along with all the consecrated participants and the”, held against “along with all the consecrated participants and the mighty assessors.”.
+
+**The human moment:** The human moment at 1.249.63 is carried by the figures of the verse: “along with all the consecrated participants and the mighty” — the verse lets the situation speak through what is done and undergone.
+
+**Significance:** Read 1.249.63 as the hinge before 1.249.64: “along with all the consecrated participants and the mighty” leaves the story pointed at “honored by illustrious Brāhmaṇas who had mastered the”, and the pressure carries over.
+
+## 1.249.64 [Khāṇḍavadāha]
+
+> पूज्यमानो महाभाग्राह्माणैवेदपारगैः। बन्दिभिः स्तूयमानश्च नागरैश्चाभिनन्दितः ॥ ६४ ॥
+
+**Translation:** honored by illustrious Brāhmaṇas who had mastered the Vedas, praised by bards, and acclaimed by the citizens.
+
+**What happens:** At 1.249.64 the telling itself moves: “honored by illustrious Brāhmaṇas who had mastered the Vedas”; what has happened is “honored by illustrious Brāhmaṇas who had mastered the Vedas, praised by bards, and acclaimed by …”.
+
+**Word-by-word:** पूज्यमानो (uncertain) · महाभाग्राह्माणैवेदपारगैः (uncertain) · बन्दिभिः (uncertain) · स्तूयमानश्च (uncertain) · नागरैश्चाभिनन्दितः (uncertain)
+
+**Imagery, sound & craft:** At 1.249.64 the craft lies in arrangement — “honored by illustrious Brāhmaṇas who had mastered the” set against “honored by illustrious Brāhmaṇas who had mastered the Vedas” gives the verse its contour.
+
+**The human moment:** 1.249.64 has no speaker to lean on: the pathos is in the figures of the verse and the words “honored by illustrious Brāhmaṇas who had mastered the Vedas”.
+
+**Significance:** After 1.249.64 — “honored by illustrious Brāhmaṇas who had mastered the Vedas” — the next verse (1.249.65) takes up “Of such noble conduct was that royal sage”, so this verse earns its place as preparation.
+
+## 1.249.65 [Khāṇḍavadāha]
+
+> एवंवृत्तः स राजर्षिः श्वेतकिर्नूपसत्तमः। कालेन महता चापि ययौ स्वर्गमभिष्टतः ॥ ६५ ॥
+
+**Translation:** Of such noble conduct was that royal sage Śvetakī, best of kings; and after a long time, extolled by all, he ascended to heaven.”
+
+**What happens:** The verse (1.249.65) shows Śvetakī in action — “Of such noble conduct was that royal sage Śvetakī” — in the circumstance “Of such noble conduct was that royal sage Śvetakī, best of kings; and after a …”.
+
+**Word-by-word:** एवंवृत्तः (thus + a troop of followers or soldiers (than / from (abl.))) · स (he / that) · राजर्षिः (a royal sage) · श्वेतकिर्नूपसत्तमः (uncertain) · कालेन (in due time) · महता (f. greatness) · चापि (and also) · ययौ (he went) · स्वर्गमभिष्टतः (uncertain)
+
+**Imagery, sound & craft:** Imagery at 1.249.65 gathers around “ascended to heaven”: the light of the scene is what the eye is asked to rest on.
+
+**The human moment:** 1.249.65 has no speaker to lean on: the pathos is in Śvetakī and the words “Of such noble conduct was that royal sage Śvetakī”.
+
+**Significance:** 1.249.65 matters because “Of such noble conduct was that royal sage Śvetakī” sets up 1.249.66, where the narrative enter(s) with “At that session of his, attended by all”: the episode's next step is already implied here.
+
+## 1.249.66 [Khāṇḍavadāha]
+
+> ऋत्विग्भिः सहितः सर्वैः सदस्यैश्च समन्वितः। तस्य सत्रे पपौ वहिर्हवर्धादशवत्सरान् ॥ ६६ ॥
+
+**Translation:** “At that session of his, attended by all the officiating priests and assessors, Fire drank oblations for twelve full years.
+
+**What happens:** Narration carries 1.249.66: the narration — “At that session of his, attended by all the” — with the circumstance “At that session of his, attended by all the officiating priests and assessors, Fire drank …” setting the stage.
+
+**Word-by-word:** ऋत्विग्भिः (by the officiating priests) · सहितः (accompanied) · सर्वैः (by all) · सदस्यैश्च (uncertain) · समन्वितः (accompanied) · तस्य (of him / its) · सत्रे (at the sacrificial session (loc.)) · पपौ (f. a nurse (du. (nom./acc.))) · वहिर्हवर्धादशवत्सरान् (uncertain)
+
+**Imagery, sound & craft:** 1.249.66 paints with “and assessors, Fire drank oblations for twelve full”; the fire there is the verse's visual anchor.
+
+**The human moment:** At 1.249.66 the figures of the verse stands at the centre of “At that session of his, attended by all the”; the feeling of the verse comes from the circumstance “At that session of his, attended by all the officiating priests and assessors, Fire drank …”.
+
+**Significance:** 1.249.66 matters because “At that session of his, attended by all the” sets up 1.249.67, where the narrative enter(s) with “Through the uninterrupted streams of clarified butter poured”: the episode's next step is already implied here.
+
+## 1.249.67 [Khāṇḍavadāha]
+
+> सततं चाज्यधाराभिरैकात्ये तत्र कर्मणि। हविषा च ततो वह्धिः परां तृप्तिमगच्छत ॥ ६७ ॥
+
+**Translation:** Through the uninterrupted streams of clarified butter poured in that single-minded rite, Fire became utterly surfeited with oblations.
+
+**What happens:** Narration carries 1.249.67: the narration — “Through the uninterrupted streams of clarified butter poured in” — with the circumstance “Through the uninterrupted streams of clarified butter poured in that single-minded rite, Fire became utterly …” setting the stage.
+
+**Word-by-word:** सततं (always) · चाज्यधाराभिरैकात्ये (uncertain) · तत्र (there) · कर्मणि (by the act (loc. sg.)) · हविषा (oblation (instr.)? (f. nom. / instr. sg.)) · च (and) · ततो (then) · वह्धिः (uncertain) · परां (supreme / other (acc. sg. f.)) · तृप्तिमगच्छत (uncertain)
+
+**Imagery, sound & craft:** Imagery at 1.249.67 gathers around “single-minded rite, Fire became utterly surfeited with oblations”: the burning itself is what the eye is asked to rest on.
+
+**The human moment:** The moment at 1.249.67 belongs to the figures of the verse: “Through the uninterrupted streams of clarified butter poured in” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** 1.249.67 matters because “Through the uninterrupted streams of clarified butter poured in” sets up 1.249.68, where the narrative enter(s) with “No longer did he desire to accept offerings”: the episode's next step is already implied here.
+
+## 1.249.68 [Khāṇḍavadāha]
+
+> न चैच्छत्पुनरादातुं हविरन्यस्य कस्यचित्। पाण्डुवर्णों विवर्णश्च न यथावत्प्रकाशते ॥ ६८ ॥
+
+**Translation:** No longer did he desire to accept offerings from anyone else; pale and discolored, he did not shine as he ought.
+
+**What happens:** At 1.249.68 the telling itself moves: “No longer did he desire to accept offerings from”; what has happened is “No longer did he desire to accept offerings from anyone else; pale and discolored, he …”.
+
+**Word-by-word:** न (not) · चैच्छत्पुनरादातुं (uncertain) · हविरन्यस्य (uncertain) · कस्यचित् (uncertain) · पाण्डुवर्णों (uncertain) · विवर्णश्च (uncertain) · न (not) · यथावत्प्रकाशते (as + an affix + f. brightness (loc. sg.))
+
+**Imagery, sound & craft:** 1.249.68 offers no elaborate figure; “No longer did he desire to accept offerings” is plainly pictured, and the plainness is the effect.
+
+**The human moment:** 1.249.68 has no speaker to lean on: the pathos is in the figures of the verse and the words “No longer did he desire to accept offerings from”.
+
+**Significance:** The significance of 1.249.68 is its forward pull: from “No longer did he desire to accept offerings from” the parva moves directly to 1.249.69 (“stripped of his radiance, a heavy languor took”).
+
+## 1.249.69 [Khāṇḍavadāha]
+
+> ततो भगवतो वहेर्विकारः समजायत। तेजसा विप्रहीणश्च ग्लानिश्चैनं समाविशत् ॥ ६९ ॥
+
+**Translation:** Then a distemper arose in the illustrious Fire-god: stripped of his radiance, a heavy languor took hold of him.
+
+**What happens:** What happens at 1.249.69: “stripped of his radiance, a heavy languor took hold” — the narration presents the narration amid “Then a distemper arose in the illustrious Fire-god: stripped of his radiance, a heavy languor …”.
+
+**Word-by-word:** ततो (then) · भगवतो (uncertain) · वहेर्विकारः (uncertain) · समजायत (arose) · तेजसा (by radiance / power) · विप्रहीणश्च (uncertain) · ग्लानिश्चैनं (uncertain) · समाविशत् (uncertain)
+
+**Imagery, sound & craft:** Imagery at 1.249.69 gathers around “the illustrious Fire-god: stripped of his radiance, a”: the burning itself is what the eye is asked to rest on.
+
+**The human moment:** 1.249.69 has no speaker to lean on: the pathos is in the figures of the verse and the words “stripped of his radiance, a heavy languor took hold”.
+
+**Significance:** The verse (1.249.69) plants what 1.249.70 harvests: “stripped of his radiance, a heavy languor took hold” gives way to “Perceiving himself deprived of splendor, the consumer of”, and the cause and effect are visible.
+
+## 1.249.70 [Khāṇḍavadāha]
+
+> स लक्षयित्वा चात्मानं तेजोहीनं हुताशनः। जगाम सदनं पुण्यं ब्रह्मणो लोकपूजितम् ॥ ७० ॥
+
+**Translation:** Perceiving himself deprived of splendor, the consumer of oblations repaired to the holy abode of Brahmā, revered by all the worlds.”
+
+**What happens:** The verse (1.249.70) shows Brahmā in action — “Perceiving himself deprived of splendor, the consumer of oblations” — in the circumstance “Perceiving himself deprived of splendor, the consumer of oblations repaired to the holy abode of …”.
+
+**Word-by-word:** स (he / that) · लक्षयित्वा (uncertain) · चात्मानं (and + not / un- + himself) · तेजोहीनं (m. N. of a man (voc. / m. nom. sg.) + f. a female mouse (acc. sg.)) · हुताशनः (Hutāśana (Agni, oblation-eater)) · जगाम (went) · सदनं (m. or f. water (acc. sg.)) · पुण्यं (sacred / meritorious (acc. sg.)) · ब्रह्मणो (uncertain) · लोकपूजितम् (world + f. honour (loc. sg.) + him / that)
+
+**Imagery, sound & craft:** At 1.249.70 the craft lies in arrangement — “Perceiving himself deprived of splendor, the consumer of” set against “Perceiving himself deprived of splendor” gives the verse its contour.
+
+**The human moment:** At 1.249.70 Brahmā stands at the centre of “Perceiving himself deprived of splendor, the consumer of oblations”; the feeling of the verse comes from the circumstance “Perceiving himself deprived of splendor, the consumer of oblations repaired to the holy abode of …”.
+
+**Significance:** Read 1.249.70 as the hinge before 1.249.71: “Perceiving himself deprived of splendor, the consumer of oblations” leaves the story pointed at “There, addressing Brahmā who was seated within, he”, and the pressure carries over.
+
+## 1.249.71 [Khāṇḍavadāha]
+
+> तत्र ब्रह्माणमासीनमिदं वचनमब्रवीत्। भगवन्परमा प्रीतिः कृता श्वेतकिना मम ॥ ७१ ॥
+
+**Translation:** “There, addressing Brahmā who was seated within, he spoke these words: ‘O Lord, supreme gratification was rendered to me by Śvetakī;
+
+**What happens:** 1.249.71 is narrated action rather than speech: “words: ‘O Lord, supreme gratification was rendered to me”, unfolding as “There, addressing Brahmā who was seated within, he spoke these words: ‘O Lord, supreme gratification …”.
+
+**Word-by-word:** तत्र (there) · ब्रह्माणमासीनमिदं (uncertain) · वचनमब्रवीत् (words (acc. sg.) + said) · भगवन्परमा (uncertain) · प्रीतिः (joy / affection (nom. sg.)) · कृता (f. an abyss) · श्वेतकिना (m. N. of an ancient king + f. the navel) · मम (my)
+
+**Imagery, sound & craft:** The verse's picture at 1.249.71 rests on the concrete phrase “There, addressing Brahmā who was seated within, he”, held against “supreme gratification was rendered to me by Śvetakī”.
+
+**The human moment:** At 1.249.71 Brahmā stands at the centre of “words: ‘O Lord, supreme gratification was rendered to me”; the feeling of the verse comes from the circumstance “There, addressing Brahmā who was seated within, he spoke these words: ‘O Lord, supreme gratification …”.
+
+**Significance:** 1.249.71 is not self-contained: its “words: ‘O Lord, supreme gratification was rendered to me” is answered and developed at 1.249.72 in “yet a severe distaste for food has come”.
+
+## 1.249.72 [Khāṇḍavadāha]
+
+> अरुचिश्चाभवत्तीव्रा तां न शक्नोम्यपोहितुम्। तेजसा विप्रहीणोऽस्मि बलेन च जगत्पते ॥ ७२ ॥
+
+**Translation:** yet a severe distaste for food has come upon me, which I am unable to dispel. I am bereft of my splendor and my strength, O Lord of the universe.
+
+**What happens:** 1.249.72 is narrated action rather than speech: “strength, O Lord of the universe”, unfolding as “yet a severe distaste for food has come upon me, which I am unable to …”.
+
+**Word-by-word:** अरुचिश्चाभवत्तीव्रा (uncertain) · तां (her / that) · न (not) · शक्नोम्यपोहितुम् (uncertain) · तेजसा (by radiance / power) · विप्रहीणोऽस्मि (uncertain) · बलेन (with strength) · च (and) · जगत्पते (m. the lord of the world (loc. sg.))
+
+**Imagery, sound & craft:** At 1.249.72 the craft lies in arrangement — “yet a severe distaste for food has come” set against “yet a severe distaste for food has come upon me” gives the verse its contour.
+
+**The human moment:** The moment at 1.249.72 belongs to the figures of the verse: “strength, O Lord of the universe” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** After 1.249.72 — “strength, O Lord of the universe” — the next verse (1.249.73) takes up “By your grace I wish to regain my”, so this verse earns its place as preparation.
+
+## 1.249.73 [Khāṇḍavadāha]
+
+> इच्छेयं त्वत्प्रसादेन स्वात्मनः प्रकृतिं स्थिराम्। एतच्छुत्वा हुतवहाद्धगवान्सर्वलोककृत् ॥ ७३ ॥
+
+**Translation:** By your grace I wish to regain my own steady natural state.’ Hearing this from the bearer of oblations, the illustrious Creator of all worlds
+
+**What happens:** Narration carries 1.249.73: the narration — “By your grace I wish to regain my own” — with the circumstance “By your grace I wish to regain my own steady natural state.’ Hearing this from …” setting the stage.
+
+**Word-by-word:** इच्छेयं (f. wish (loc. sg.) + who / which (-ṃ)) · त्वत्प्रसादेन (uncertain) · स्वात्मनः (own + self (m. nom. sg.)) · प्रकृतिं (forth / very + f. the act of doing (-ṃ)) · स्थिराम् (f. a strong-minded woman (acc. sg. f.)) · एतच्छुत्वा (having heard this) · हुतवहाद्धगवान्सर्वलोककृत् (uncertain)
+
+**Imagery, sound & craft:** 1.249.73 works mainly through speech and report: “By your grace I wish to regain my” is a spoken picture, and its force is in the saying rather than in simile.
+
+**The human moment:** The moment at 1.249.73 belongs to the figures of the verse: “By your grace I wish to regain my own” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** 1.249.73 is not self-contained: its “By your grace I wish to regain my own” is answered and developed at 1.249.74 in “‘For twelve years, O mighty one, oblations poured”.
+
+## 1.249.74 [Khāṇḍavadāha]
+
+> हव्यवाहमिदं वाक्यमुवाच प्रहसन्निव। त्वया द्वादश वर्षाणि वसोर्धाराहुतं हविः ॥ ७४ ॥
+
+**Translation:** addressed the Fire-god as though smiling: ‘For twelve years, O mighty one, oblations poured through the vasordhārā ladle
+
+**What happens:** Narration carries 1.249.74: the narration — “‘For twelve years, O mighty one, oblations poured through” — with the circumstance “addressed the Fire-god as though smiling: ‘For twelve years, O mighty one, oblations poured through …” setting the stage.
+
+**Word-by-word:** हव्यवाहमिदं (oblation-bearer (Agni) (acc. sg.) + this) · वाक्यमुवाच (speech + whom (nom. sg.) + or + and) · प्रहसन्निव (as if laughing) · त्वया (by you) · द्वादश (twelve) · वर्षाणि (uncertain) · वसोर्धाराहुतं (uncertain) · हविः (oblation)
+
+**Imagery, sound & craft:** Imagery at 1.249.74 gathers around “addressed the Fire-god as though smiling: ‘For twelve”: the burning itself is what the eye is asked to rest on.
+
+**The human moment:** 1.249.74 has no speaker to lean on: the pathos is in the figures of the verse and the words “‘For twelve years, O mighty one, oblations poured through”.
+
+**Significance:** 1.249.74 matters because “‘For twelve years, O mighty one, oblations poured through” sets up 1.249.75, where the narrative enter(s) with “from that, O bearer of oblations, this languor”: the episode's next step is already implied here.
+
+## 1.249.75 [Khāṇḍavadāha]
+
+> उपयुक्तं महाभाग तेन त्वां ग्लानिराविशत्। तेजसा विप्रहीणत्वात्सहसा हव्यवाहन ॥ ७५ ॥
+
+**Translation:** were consumed by you; from that, O bearer of oblations, this languor suddenly entered you through the loss of your fiery vigor.’ ”
+
+**What happens:** 1.249.75 proceeds by report: “were consumed by you; from that, O bearer of oblations, this languor suddenly entered you …”, crystallised in “from that, O bearer of oblations, this languor suddenly”.
+
+**Word-by-word:** उपयुक्तं (near / toward + fitting) · महाभाग (great + a part) · तेन (by him / thereby) · त्वां (you (acc.)) · ग्लानिराविशत् (uncertain) · तेजसा (by radiance / power) · विप्रहीणत्वात्सहसा (uncertain) · हव्यवाहन (oblation-bearer (Agni) + not)
+
+**Imagery, sound & craft:** 1.249.75 offers no elaborate figure; “from that, O bearer of oblations, this languor” is plainly pictured, and the plainness is the effect.
+
+**The human moment:** At 1.249.75 the figures of the verse stands at the centre of “from that, O bearer of oblations, this languor suddenly”; the feeling of the verse comes from the circumstance “were consumed by you; from that, O bearer of oblations, this languor suddenly entered you …”.
+
+**Significance:** After 1.249.75 — “from that, O bearer of oblations, this languor suddenly” — the next verse (1.249.76) takes up “I shall dispel your distaste for food once”, so this verse earns its place as preparation.
+
+## 1.249.76 [Khāṇḍavadāha]
+
+> मागमस्त्वं व्यथां वहे प्रकृतिस्थो भविष्यसि। अरुचिं नाशयिष्येऽहं समयं प्रतिपद्य ते ॥ ७६ ॥
+
+**Translation:** “ ‘Do not grieve, O Fire—you shall be restored to your natural state; I shall dispel your distaste for food once you accept the remedy I appoint.
+
+**What happens:** 1.249.76 is narrated action rather than speech: “grieve, O Fire—you shall be restored to your natural”, unfolding as “‘Do not grieve, O Fire—you shall be restored to your natural state; I shall dispel …”.
+
+**Word-by-word:** मागमस्त्वं (uncertain) · व्यथां (agitation / pain (acc.)) · वहे (f. a river (loc. sg.)) · प्रकृतिस्थो (restored to composure) · भविष्यसि (you will be) · अरुचिं (f. want of appetite (-ṃ)) · नाशयिष्येऽहं (uncertain) · समयं (time / agreement) · प्रतिपद्य (uncertain) · ते (they / your)
+
+**Imagery, sound & craft:** Sound and sight meet in 1.249.76 at “grieve, O Fire—you shall be restored to your”: the burning itself carries the verse's sensory weight.
+
+**The human moment:** The moment at 1.249.76 belongs to the figures of the verse: “grieve, O Fire—you shall be restored to your natural” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** The significance of 1.249.76 is its forward pull: from “grieve, O Fire—you shall be restored to your natural” the parva moves directly to 1.249.77 (“That terrible Khāṇḍava forest, abode of the enemies”).
+
+## 1.249.77 [Khāṇḍavadāha]
+
+> पुरा देवनियोगेन यत्त्वया भस्मसात्कृतम्। आलयं देवशत्रूणां सुघोरं खाण्डवं वनम् ॥ ७७ ॥
+
+**Translation:** That terrible Khāṇḍava forest, abode of the enemies of the gods, which you once reduced to ashes at the command of the deities—
+
+**What happens:** What happens at 1.249.77: “That terrible Khāṇḍava forest, abode of the enemies of” — the narration presents the narration amid “That terrible Khāṇḍava forest, abode of the enemies of the gods, which you once reduced …”.
+
+**Word-by-word:** पुरा (formerly) · देवनियोगेन (god + m. tying or fastening to (by (instr.))) · यत्त्वया (which / that + by you) · भस्मसात्कृतम् (uncertain) · आलयं (abode (acc.)) · देवशत्रूणां (uncertain) · सुघोरं (good / well + dreadful (acc. sg.)) · खाण्डवं (the Khāṇḍava forest) · वनम् (forest (acc.))
+
+**Imagery, sound & craft:** 1.249.77 paints with “terrible Khāṇḍava forest, abode of the enemies of”; the forest there is the verse's visual anchor.
+
+**The human moment:** At 1.249.77 the figures of the verse stands at the centre of “That terrible Khāṇḍava forest, abode of the enemies of”; the feeling of the verse comes from the circumstance “That terrible Khāṇḍava forest, abode of the enemies of the gods, which you once reduced …”.
+
+**Significance:** Read 1.249.77 as the hinge before 1.249.78: “That terrible Khāṇḍava forest, abode of the enemies of” leaves the story pointed at “satiated with their fat, you shall return to”, and the pressure carries over.
+
+## 1.249.78 [Khāṇḍavadāha]
+
+> तत्र सर्वाणि सत्वानि निवसन्ति विभावसो। तेषां त्वं मेदसा तृप्तः प्रकृतिस्थो भविष्यसि ॥ ७८ ॥
+
+**Translation:** all manner of creatures dwell there now, O Vibhāvasu; satiated with their fat, you shall return to your natural state.
+
+**What happens:** What happens at 1.249.78: “now, O Vibhāvasu; satiated with their fat, you shall” — the narration presents the narration amid “all manner of creatures dwell there now, O Vibhāvasu; satiated with their fat, you shall …”.
+
+**Word-by-word:** तत्र (there) · सर्वाणि (all (n. pl.)) · सत्वानि (beings (acc.)) · निवसन्ति (down / in + a partic. metre (loc. sg.)) · विभावसो (O luminous one (Agni, voc.)) · तेषां (of them) · त्वं (you) · मेदसा (n. fat (f. nom. / instr. sg.)) · तृप्तः (f. N. of a plant (than / from (abl.))) · प्रकृतिस्थो (restored to composure) · भविष्यसि (you will be)
+
+**Imagery, sound & craft:** The image-field of 1.249.78 is verbal: “satiated with their fat, you shall return to” summons the scene by statement, not by figure.
+
+**The human moment:** The moment at 1.249.78 belongs to the figures of the verse: “now, O Vibhāvasu; satiated with their fat, you shall” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** The significance of 1.249.78 is its forward pull: from “now, O Vibhāvasu; satiated with their fat, you shall” the parva moves directly to 1.249.79 (“Go swiftly to burn it down, and thereby”).
+
+## 1.249.79 [Khāṇḍavadāha]
+
+> गच्छ शीघ्रं प्रदग्धुं त्वं ततो मोक्ष्यसि किल्विषात्। एतच्छुत्वा तु वचनं परमेष्ठिमुखाच्युतम् ॥ ७९ ॥
+
+**Translation:** Go swiftly to burn it down, and thereby you shall be freed from this affliction.’ Hearing those words falling from the mouth of Parameṣṭhin,
+
+**What happens:** 1.249.79 is narrated action rather than speech: “Go swiftly to burn it down, and thereby you”, unfolding as “Go swiftly to burn it down, and thereby you shall be freed from this affliction.’ …”.
+
+**Word-by-word:** गच्छ (go!) · शीघ्रं (quickly) · प्रदग्धुं (forth / very + to burn) · त्वं (you) · ततो (then) · मोक्ष्यसि (uncertain) · किल्विषात् (uncertain) · एतच्छुत्वा (having heard this) · तु (but / indeed) · वचनं (words (acc.)) · परमेष्ठिमुखाच्युतम् (uncertain)
+
+**Imagery, sound & craft:** The verse's picture at 1.249.79 rests on the concrete phrase “Go swiftly to burn it down, and thereby”, held against “Go swiftly to burn it down”.
+
+**The human moment:** The moment at 1.249.79 belongs to the figures of the verse: “Go swiftly to burn it down, and thereby you” shows them placed, threatened, honoured, or bereft as the case may be.
+
+**Significance:** 1.249.79 matters because “Go swiftly to burn it down, and thereby you” sets up 1.249.80, where the narrative enter(s) with “reaching the Khāṇḍava forest and summoning his highest”: the episode's next step is already implied here.
+
+## 1.249.80 [Khāṇḍavadāha]
+
+> उत्तमं जवमास्थाय प्रदुद्राव हुताशनः। आगम्य खाण्डवं दावमुत्तमं वीर्यमास्थितः। सहसा प्राज्वलद्याग्निः क्रुद्धो वायुसमीरितः ॥ ८० ॥
+
+**Translation:** the consumer of oblations sped away with utmost velocity; reaching the Khāṇḍava forest and summoning his highest vigor, Fire blazed up all at once in wrath, fanned by the wind.”
+
+**What happens:** What happens at 1.249.80: “reaching the Khāṇḍava forest and summoning his highest vigor” — the narration presents the narration amid “the consumer of oblations sped away with utmost velocity; reaching the Khāṇḍava forest and summoning …”.
+
+**Word-by-word:** उत्तमं (the best) · जवमास्थाय (uncertain) · प्रदुद्राव (m. a gift (loc. sg.) + fusing) · हुताशनः (Hutāśana (Agni, oblation-eater)) · आगम्य (uncertain) · खाण्डवं (the Khāṇḍava forest) · दावमुत्तमं (forest-fire (acc. sg.) + the best) · वीर्यमास्थितः (valour (acc.) (f. nom. / instr. sg.) + standing) · सहसा (with + she / that) · प्राज्वलद्याग्निः (uncertain) · क्रुद्धो (enraged) · वायुसमीरितः (uncertain)
+
+**Imagery, sound & craft:** 1.249.80 paints with “highest vigor, Fire blazed up all at once”; the fire there is the verse's visual anchor.
+
+**The human moment:** At 1.249.80 one person's anger is laid bare: “reaching the Khāṇḍava forest and summoning his highest vigor” (narration speaking).
+
+**Significance:** 1.249.80 closes this range on “reaching the Khāṇḍava forest and summoning his highest vigor”: the movement gathered here is handed onward unresolved, which is its significance for what follows.
+
+---
+
+## Story Analysis
+
+The movement of 1.249.61–80 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “according to scriptural rule”, sets the scene by report rather than by dialogue.  Three recurrent pressures shape the telling: ‘fire’ (1.249.66, 1.249.67, 1.249.69, 1.249.74…); ‘king’ (1.249.61, 1.249.63, 1.249.65); ‘forest’ (1.249.77, 1.249.80). They are not decorative repeats — each recurrence changes the stakes, from “supreme gratification was rendered to me by Śvetakī” at the midpoint to “reaching the Khāṇḍava forest and summoning his highest vigor” at the close. Structurally the range does one thing: it moves from “according to scriptural rule” to “reaching the Khāṇḍava forest and summoning his highest vigor”. That displacement — place, speaker, or resolve changed — is what the next range inherits in “Seeing Khāṇḍava ablaze”.
+
+## The Arc, Scene by Scene
+
+1. **Śvetakī (1.249.61–1.249.65)** — Scene: Śvetakī in the sacrificial session; the decisive words are “Of such noble conduct was that royal sage Śvetakī”.
+2. **Brahmā (1.249.66–1.249.70)** — With Brahmā, the scene turns on “the consumer of oblations repaired to the holy abode of Brahmā”.
+3. **Brahmā and Śvetakī (1.249.71–1.249.75)** — Brahmā and Śvetakī — “this languor suddenly entered you through the loss of your fiery vigor.’”: the beat closes the previous pressure and opens the next.
+4. **the figures of this movement (1.249.76–1.249.80)** — With the figures of this movement in the hall, the scene turns on “reaching the Khāṇḍava forest and summoning his highest vigor”.
+
+## Character studies
+
+- **Śvetakī** (1.249.65, 1.249.71) — acts and is acted on across these verses; 1.249.71 shows the role plainly: “supreme gratification was rendered to me by Śvetakī”.
+- **Brahmā** (1.249.70, 1.249.71) — present at the range's turning points; at 1.249.71 the decisive span is “supreme gratification was rendered to me by Śvetakī”.
+
+## Themes
+
+- **Feeding a god's hunger** (1.249.61, 1.249.66, 1.249.67, 1.249.70 …) — evidence at 1.249.73: “the illustrious Creator of all worlds”; fire must be fed, and feeding it has consequences that outlast the rite.
+- **Sacrifice and its cost** (1.249.61, 1.249.62, 1.249.66, 1.249.67 …) — evidence at 1.249.70: “the consumer of oblations repaired to the holy abode of Brahmā”; the rite is shown with its priests, gifts, and duration — and its price.
+- **Kingship and command** (1.249.61, 1.249.62, 1.249.63, 1.249.65 …) — evidence at 1.249.63: “along with all the consecrated participants and the mighty assessors. And that illustrious”; authority is exercised and obeyed; the range tracks who may command whom.
+- **The forest surveyed and entered** (1.249.63, 1.249.75, 1.249.77, 1.249.80) — evidence at 1.249.77: “which you once reduced to ashes at the command of the deities”; the wild tract is sized up before it is used; description precedes possession.
+- **Gifts that bind** (1.249.61) — evidence at 1.249.61: “Then the sacrificial session of that high-souled king took place in due order”; giving creates obligation; what is handed over in this range is not decoration but relationship made material.
+
+## What Comes Next
+
+The parva continues into “all the creatures who dwelt there exerted their utmost effort to extinguish the Fire” — the thread left by 1.249.80 (“reaching the Khāṇḍava forest and summoning his highest vigor”) is picked up there, with the consequences of this range still in force.
+
+---
+
+### Recension Note
+
+The Sanskrit is quoted verbatim from store249.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.249.61–80)
+
+Range 1.249.61–80 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+gaps: none
+**bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
+**Resonances:**
+- 1.249.62 ↔ 1.249.66 — shared phrase “the officiating priests”.

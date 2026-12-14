@@ -21,7 +21,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni, angry at the curse, demands to know what he did to deserve it.
 
-**Word-by-word:** *śaptaḥ tu bhṛguṇā vahniḥ* — "the Fire, cursed by Bhṛgu"; *kruddhaḥ* — "angry"; *vākyam abravīt* — "he spoke a word"; *kim idaṃ sāhasam* — "what is this rash/violent deed?"; *kṛtavān asi māṃ prati* — "you have done [it] against me."
+**Word-by-word:** शप्तः (nom. sg. m. pp. √शप् — cursed) · तु (indecl. — but) · भृगुणा (instr. sg. m. — by Bhṛgu) · वह्निः (nom. sg. m. — fire) · क्रुद्धः (nom. sg. m. pp. √क्रुध् — angry) · वाक्यम् (acc. sg. n. — speech) · अथ (indecl. — then) · अब्रवीत् (imperfect 3 sg. of √ब्रू — said) · किम् (indecl. — what) · इदम् (nom. sg. n. of इदम् — this) · साहसम् (nom. sg. n. — rash deed) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · कृतवान् (nom. sg. m. ppl. of √कृ — having done) · असि (pres. 2 sg. of √अस् — you are) · माम् (acc. sg. of अस्मद् — against me) · प्रति (indecl. — towards)
 
 **Imagery, sound & craft:** The question *kim idaṃ sāhasam* rebukes the curse as an excess — the fire does not deny the act, he contests its justice. The address *brahman* keeps the theological hierarchy intact even in anger.
 
@@ -39,7 +39,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni states his defense: he was trying to do right and told the truth when asked; where is the fault?
 
-**Word-by-word:** *dharme prayatamānasya* — "of one striving/restrained in dharma"; *satyaṃ ca vadataḥ samam* — "and speaking truth evenly/impartially" (*samam* — without bias); *pṛṣṭo yad abravaṃ satyam* — "what truth I spoke when questioned"; *vyabhicāro 'tra ko mama* — "what deviation of mine is here?"
+**Word-by-word:** धर्मे (loc. sg. m. — in dharma) · प्रयतमानस्य (gen. sg. m. of pres. part. प्र + √यत् — of one striving) · सत्यम् (acc. sg. n. — truth) · च (indecl. — and) · वदतः (gen. sg. m. of pres. part. √वद् — of one speaking) · समम् (indecl. — rightly) · पृष्टः (nom. sg. m. pp. √प्रच्छ् — asked) · यत् (acc. sg. n. of यद् — what) · अब्रवम् (imperfect 1 sg. of √ब्रू — I said) · सत्यम् (acc. sg. n. — truth) · व्यभिचारः (nom. sg. m. — transgression) · अत्र (indecl. — here) · कः (nom. sg. m. of किम् — what) · मम (gen. sg. of अस्मद् — of mine)
 
 **Imagery, sound & craft:** The defense is built from the same words as the indictment: *satya*, *pṛṣṭa*, *dharma*. Agni re-describes his act with the vocabulary of virtue. The question *ko mama* ("what of mine?") is the voice of a defendant confident in the record.
 
@@ -57,7 +57,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni cites the law: a witness who lies under interrogation destroys seven generations on either side.
 
-**Word-by-word:** *pṛṣṭo hi sākṣī yaḥ sākṣyam* — "a witness who, being questioned about testimony"; *jānāno 'py anyathā vadet* — "speaks otherwise even though he knows"; *sa pūrvān ātmanaḥ sapta kule hanyāt* — "he kills seven of his own forebears in the line"; *tathā aparān* — "and seven later ones."
+**Word-by-word:** पृष्टः (nom. sg. m. pp. √प्रच्छ् — questioned) · हि (indecl. — for) · साक्षी (nom. sg. m. — witness) · यः (nom. sg. m. of यद् — who) · साक्ष्यम् (acc. sg. n. — testimony) · जानानः (nom. sg. m. of pres. part. √ज्ञा — knowing) · अपि (indecl. — even) · अन्यथा (indecl. — otherwise) · वदेत् (opt. 3 sg. of √वद् — should speak) · सः (nom. sg. m. of तद् — he) · पूर्वान् (acc. pl. m. — former) · आत्मनः (gen. sg. m. — of himself) · सप्त (num. — seven) · कुले (loc. sg. n. — in the family) · हन्यात् (opt. 3 sg. of √हन् — would destroy) · तथा (indecl. — likewise) · अपरान् (acc. pl. m. — the others)
 
 **Imagery, sound & craft:** The rule is stated with legal exactness — condition (*yaḥ... vadet*), consequence (*hanyāt*), scope (*sapta... sapta*). The symmetry of seven-and-seven makes the moral arithmetic memorable. The same rule is restated in the Āstīka frame at 1.76.25.
 
@@ -75,7 +75,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni adds that even silence, when one knows the truth, brings the same guilt.
 
-**Word-by-word:** *yaś ca kāryārtha-tattvajñaḥ* — "who knows the *tattva* of the matter at issue"; *jānāno 'pi na bhāṣate* — "does not speak even though he knows"; *so 'pi tenaiva pāpena lipyate* — "he too is smeared by that very sin"; *nātra saṃśayaḥ* — "there is no doubt here."
+**Word-by-word:** यः (nom. sg. m. of यद् — who) · च (indecl. — and) · कार्यार्थतत्त्वज्ञः (nom. sg. m. — knower of the essence of the matter at hand: कार्य + अर्थ + तत्त्व + ज्ञ) · जानानः (nom. sg. m. of pres. part. √ज्ञा — knowing) · अपि (indecl. — even) · न (indecl. — not) · भाषते (pres. 3 sg. middle of √भाष् — speaks) · सः (nom. sg. m. of तद् — he) · अपि (indecl. — also) · तेन (instr. sg. n. of तद् — by that) · एव (indecl. — very) · पापेन (instr. sg. n. — sin) · लिप्यते (pres. 3 sg. pass. √लिप् — is smeared) · न (indecl. — not) · अत्र (indecl. — here) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** The parallelism with verse 3 is exact: *jānāno 'pi* in both, and the same conclusion by a different route. *Lipyate* ("is smeared") gives the sin a physical texture — soot on the witness.
 
@@ -93,7 +93,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni says he could retaliate with a curse but refrains out of reverence for Brahmins, choosing instead to explain himself.
 
-**Word-by-word:** *śakto 'ham api śaptuṃ tvām* — "I am able also to curse you"; *mānyās tu brāhmaṇā mama* — "but Brāhmaṇas are honorable/venerable to me"; *jānato 'pi ca te* — "and though you know this"; *kathayiṣye* — "I shall tell"; *nibodha tat* — "understand it!"
+**Word-by-word:** शक्तः (nom. sg. m. pp. √शक् — able) · अहम् (nom. sg. of अस्मद् — I) · अपि (indecl. — too) · शप्तुम् (infinitive of √शप् — to curse) · त्वाम् (acc. sg. of युष्मद् — you) · मान्याः (nom. pl. m. — to be honored) · तु (indecl. — but) · ब्राह्मणाः (nom. pl. m. — Brāhmaṇas) · मम (gen. sg. of अस्मद् — by me) · जानतः (gen. sg. m. of pres. part. √ज्ञा — of one who knows) · अपि (indecl. — even) · च (indecl. — and) · ते (gen. sg. of त्वम् — to you) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · कथयिष्ये (fut. 1 sg. middle of √कथ् — I shall tell) · निबोध (imper. 2 sg. of नि + √बुध् — understand) · तत् (acc. sg. n. of तद् — that)
 
 **Imagery, sound & craft:** The verse is a studied act of restraint — the power is named (*śakta*) and then voluntarily held back by *tu* ("but"). The address *nibodha* ("learn/attend") shifts from defendant to teacher.
 
@@ -111,7 +111,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni explains that he is present in many ritual forms through his yogic power.
 
-**Word-by-word:** *yogena bahudhātmānaṃ kṛtvā* — "making himself manyfold by *yoga*"; *tiṣṭhāmi mūrtiṣu* — "I stand/dwell in forms"; *agni-hotreṣu* — "in the Agnihotra (daily fire-offering)"; *satreṣu* — "in sessions (long sacrifices)"; *kriyāsu* — "in [domestic] rites"; *makheṣu ca* — "and in great sacrifices."
+**Word-by-word:** योगेन (instr. sg. m. — by yoga) · बहुधा (indecl. — manifoldly) · आत्मानम् (acc. sg. m. — myself) · कृत्वा (gerund of √कृ — having made) · तिष्ठामि (pres. 1 sg. of √स्था — I stand) · मूर्तिषु (loc. pl. f. — in forms) · अग्निहोत्रेषु (loc. pl. n. — in the fire-offerings) · सत्रेषु (loc. pl. n. — in the sacrificial sessions) · क्रियासु (loc. pl. f. — in rites) · च (indecl. — and) · मखेषु (loc. pl. m. — in sacrifices) · च (indecl. — and)
 
 **Imagery, sound & craft:** The fourfold list is a liturgical catalog, moving from daily domestic fire to the grand public *makha*. The verb *tiṣṭhāmi* ("I abide") makes Agni immanent in every mode of worship.
 
@@ -129,7 +129,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni says that offerings made to him properly satisfy both gods and ancestors.
 
-**Word-by-word:** *vedoktena vidhānena* — "by the ordinance stated in the Veda"; *mayi yad dhūyate haviḥ* — "whatever oblation is poured into me" (*dhū* — to offer into fire); *devatāḥ pitaraś caiva* — "gods and Pitṛs both"; *tena tṛptā bhavanti vai* — "by that they become satisfied, indeed."
+**Word-by-word:** वेदोक्तेन (instr. sg. n. — declared by the Veda: वेद + उक्त) · विधानेन (instr. sg. n. — by ordinance) · मयि (loc. sg. of अस्मद् — in me) · यत् (nom. sg. n. of यद् — which) · हूयते (pres. 3 sg. pass. √हु — is offered) · हविः (nom. sg. n. of हविस् — oblation) · देवताः (nom. pl. f. — the gods) · पितरः (nom. pl. m. — the ancestors) · च (indecl. — and) · एव (indecl. — indeed) · तेन (instr. sg. n. of तद् — by that) · तृप्ताः (nom. pl. m. pp. √तृप् — satisfied) · भवन्ति (pres. 3 pl. of √भू — become) · वै (indecl. — indeed)
 
 **Imagery, sound & craft:** The verse is an offering formula in the passive: the oblation is poured, the gods are satisfied. The agent (the worshipper) is absent — the fire's mouth is the only channel that matters.
 
@@ -147,7 +147,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni identifies gods and ancestors with the waters, and the lunar rites as their joint possession.
 
-**Word-by-word:** *āpo deva-gaṇāḥ sarve* — "all hosts of gods are the waters" (*āpas*, water, often plural); *āpaḥ pitṛ-gaṇās tathā* — "and hosts of Pitṛs are waters"; *darśaś ca paurṇamāsaś ca* — "the new-moon and full-moon sacrifices"; *devānāṃ pitṛbhiḥ saha* — "of the gods together with the ancestors."
+**Word-by-word:** आपः (nom. pl. f. — the waters) · देवगणाः (nom. pl. m. — the hosts of gods: देव + गण) · सर्वे (nom. pl. m. — all) · आपः (nom. pl. f. — the waters) · पितृगणाः (nom. pl. m. — the hosts of ancestors: पितृ + गण) · तथा (indecl. — likewise) · दर्शः (nom. sg. m. — the new-moon rite) · च (indecl. — and) · पौर्णमासः (nom. sg. m. — the full-moon rite) · च (indecl. — and) · देवानाम् (gen. pl. m. — of the gods) · पितृभिः (instr. pl. m. — with the ancestors) · सह (indecl. — together)
 
 **Imagery, sound & craft:** The identification Śaunaka's ritual audience would know: *āpas* is a Vedic name for the divine/ancestral sphere. The parallel syntax (*āpo deva-gaṇāḥ* / *āpaḥ pitṛ-gaṇāḥ*) makes the two classes identical in substance.
 
@@ -165,7 +165,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni declares gods and ancestors interchangeable in essence, appearing unified or separate at the *parvan* (lunar conjunction).
 
-**Word-by-word:** *devatāḥ pitaraḥ tasmāt* — "therefore the gods are the Pitṛs"; *pitaraś cāpi devatāḥ* — "and the Pitṛs are gods"; *ekībhūtāś ca dṛśyante* — "they are seen as become-one" (*ekī-bhū*); *pṛthaktvena ca parvasu* — "and as separate at the *parvas* (new/full moon junctions)."
+**Word-by-word:** देवताः (nom. pl. f. — the gods) · पितरः (nom. pl. m. — ancestors) · तस्मात् (indecl. — therefore) · पितरः (nom. pl. m. — ancestors) · च (indecl. — and) · अपि (indecl. — too) · देवताः (nom. pl. f. — gods) · एकीभूताः (nom. pl. f. — become one: एकी + भूत) · च (indecl. — and) · दृश्यन्ते (pres. 3 pl. pass. √दृश् — are seen) · पृथक्त्वेन (instr. sg. n. — separately: पृथक् + त्व) · च (indecl. — and) · पर्वसु (loc. pl. n. — on the festival days)
 
 **Imagery, sound & craft:** The chiasmus *devatāḥ pitaraḥ / pitaraś cāpi devatāḥ* is a deliberate verbal loop — the two terms exchange places. The pair *ekībhūtāḥ / pṛthaktvena* then states the paradox of identity-in-distinction.
 
@@ -183,7 +183,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni says all offerings in him are consumed by gods and ancestors, and that he is known as their mouth.
 
-**Word-by-word:** *bhuñjate mayi yad dhutam* — "they eat whatever is poured into me"; *devatānāṃ pitṝṇāṃ ca* — "of gods and of Pitṛs"; *mukham etad ahaṃ smṛtam* — "I am remembered as this mouth" — *smṛtam* invoking remembered tradition.
+**Word-by-word:** देवताः (nom. pl. f. — the gods) · पितरः (nom. pl. m. — ancestors) · च (indecl. — and) · एव (indecl. — indeed) · भुञ्जते (pres. 3 pl. middle of √भुज् — eat) · मयि (loc. sg. of अस्मद् — in me) · यत् (nom. sg. n. of यद् — what) · हुतम् (nom. sg. n. pp. √हु — offered) · देवतानाम् (gen. pl. f. — of the gods) · पितॄणाम् (gen. pl. m. — of the ancestors) · च (indecl. — and) · मुखम् (nom. sg. n. — mouth) · एतत् (nom. sg. n. of एतद् — this) · अहम् (nom. sg. of अस्मद् — I) · स्मृतम् (nom. sg. m. pp. √स्मृ — remembered)
 
 **Imagery, sound & craft:** The compounds tighten: the fire is not a messenger who carries; he is the *mouth* — the organ by which they eat. The passive *smṛtam* ("it is remembered") makes the identity a settled tradition, not a new claim.
 
@@ -201,7 +201,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni specifies the timing: ancestors are worshipped at the new moon, gods at the full moon — both through his mouth.
 
-**Word-by-word:** *amāvāsyāṃ hi pitaraḥ* — "at the new moon, the Pitṛs"; *paurṇamāsyāṃ hi devatāḥ* — "at the full moon, the gods"; *man-mukhenaiva hūyante* — "they are offered through my mouth alone" (*eva* — only); *bhuñjate ca hutam haviḥ* — "and they eat the offered oblation."
+**Word-by-word:** अमावास्याम् (loc. sg. f. — on the new-moon day) · हि (indecl. — for) · पितरः (nom. pl. m. — the ancestors) · पौर्णमास्याम् (loc. sg. f. — on the full-moon day) · हि (indecl. — for) · देवताः (nom. pl. f. — the gods) · मन्मुखेन (instr. sg. n. — through my mouth: मत् + मुख) · एव (indecl. — indeed) · हूयन्ते (pres. 3 pl. pass. √हु — are offered) · भुञ्जते (pres. 3 pl. middle of √भुज् — eat) · च (indecl. — and) · हुतम् (acc. sg. n. pp. √हु — offered) · हविः (acc. sg. n. of हविस् — oblation)
 
 **Imagery, sound & craft:** The two halves are perfectly balanced (*amāvāsyāṃ... / paurṇamāsyāṃ...*), and *eva* ("alone") makes the fire exclusive. The ritual calendar is mapped onto one divine organ.
 
@@ -219,7 +219,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni asks the decisive question: an all-devouring fire cannot be the pure mouth of gods and ancestors.
 
-**Word-by-word:** *sarva-bhakṣaḥ* — "eater of all" — Bhṛgu's exact curse-word (1.6.14); *kathaṃ tv eṣām* — "how then [shall I be] for these?"; *bhaviṣyāmi mukhaṃ tv aham* — "shall I become a mouth, I?"
+**Word-by-word:** सर्वभक्षः (nom. sg. m. — all-devouring: सर्व + भक्ष) · कथम् (indecl. — how) · तु (indecl. — but) · एषाम् (gen. pl. m. of इदम् — of these) · भविष्यामि (fut. 1 sg. of √भू — I shall become) · मुखम् (nom. sg. n. — mouth) · तु (indecl. — but) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** A single-line verse, the shortest in the chapter, set against the long theological catalogues around it. The brevity is the point — the whole argument contracts into one impossible question: eater and mouth cannot coexist.
 
@@ -237,7 +237,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Agni thinks it over and withdraws himself from the world's rites.
 
-**Word-by-word:** *cintayitvā* — "having reflected"; *vahniḥ* — "the Fire-god"; *cakre saṃhāram ātmanaḥ* — "he made a withdrawal (*saṃhāra*) of himself" — the technical word for dissolution/withdrawal.
+**Word-by-word:** चिन्तयित्वा (gerund causative of √चिन्त् — having considered) · ततः (indecl. — then) · वह्निः (nom. sg. m. — fire) · चक्रे (perfect 3 sg. middle of √कृ — made) · संहारम् (acc. sg. m. — withdrawal) · आत्मनः (gen. sg. m. — of himself)
 
 **Imagery, sound & craft:** The verb *cakre* (he made) is deliberate: this is an act of self-limitation, not a punishment inflicted from outside. The chapter's heading (*krodhenāgner ātmopasaṃhāraḥ*) names it precisely.
 
@@ -255,7 +255,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** All fire-rites lose their sacred formulas — Oṃ, Vaṣaṭ, Svadhā and Svāhā — because Agni has withdrawn.
 
-**Word-by-word:** *dvijānām agni-hotreṣu* — "in the Agnihotras of the twice-born"; *yajña-satra-kriyāsu ca* — "and in sacrifices, sessions, and rituals"; *niroṃkāra-vaṣaṭkārāḥ* — "deprived of *oṃkāra* and *vaṣaṭkāra*"; *svadhā-svāhā-vivarjitāḥ* — "devoid of *svadhā* (ancestral) and *svāhā* (divine)."
+**Word-by-word:** द्विजानाम् (gen. pl. m. — of the twice-born) · अग्निहोत्रेषु (loc. pl. n. — in the fire-offerings) · यज्ञसत्रक्रियासु (loc. pl. f. — in the rites of sacrifices and sessions: यज्ञ + सत्र + क्रिया) · च (indecl. — and) · निरोंकारवषट्काराः (nom. pl. f. — void of om and the vaṣaṭ-call: निः + ओंकार + वषट्कार) · स्वधास्वाहाविवर्जिताः (nom. pl. f. — deprived of svadhā and svāhā: स्वधा + स्वाहा + विवर्जित)
 
 **Imagery, sound & craft:** The four sacred utterances are named by their ritual functions — the formulas that make an offering effective. Their absence is described as a stripping: *nir-* and *vivarjita-* are both words of removal.
 
@@ -273,7 +273,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** With fire gone, all beings suffer; the sages go to the gods for help.
 
-**Word-by-word:** *vināgninā prajāḥ sarvāḥ* — "all creatures without Agni"; *tataḥ āsan su-duḥkhitāḥ* — "then they were very sorrowful"; *atha ṛṣayaḥ samudvignāḥ* — "then the sages, distressed"; *devān gatvā abruvan vacaḥ* — "going to the gods, they spoke a word."
+**Word-by-word:** विना (indecl. — without) · अग्निना (instr. sg. m. — fire) · प्रजाः (nom. pl. f. — creatures) · सर्वाः (nom. pl. f. — all) · ततः (indecl. — thence) · आसन् (imperfect 3 pl. of √अस् — were) · सुदुःखिताः (nom. pl. f. — greatly grieved) · अथ (indecl. — then) · ऋषयः (nom. pl. m. — the seers) · समुद्विग्राः (nom. pl. m. — sorely distressed: सम् + उद्विग्न) · देवान् (acc. pl. m. — the gods) · गत्वा (gerund of √गम् — having gone) · अब्रुवन् (imperfect 3 pl. of √ब्रू — said) · वचः (acc. sg. n. of वचस् — word)
 
 **Imagery, sound & craft:** The move from cosmic theology to everyday misery is abrupt: the ritual failure is immediately a humanitarian catastrophe. *Su-duḥkhitāḥ* is strong — not inconvenience but suffering.
 
@@ -291,7 +291,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** The sages tell the gods the three worlds are reeling and urge immediate action before time runs out.
 
-**Word-by-word:** *agni-nāśāt* — "from the destruction/disappearance of Agni"; *kriyā-bhraṃśāt* — "from the failure of rites"; *bhrāntāḥ lokāḥ trayaḥ* — "the three worlds are confused/wandering"; *anaghāḥ* — "O sinless ones" (the gods); *vidadhvam atra yat kāryam* — "ordain what is to be done here"; *na syāt kālātyayaḥ yathā* — "so that there be no exceeding of the time" — *kālātyaya*, the fatal lapse.
+**Word-by-word:** अग्निनाशात् (abl. sg. m. — from the loss of fire: अग्नि + नाश) · क्रियाभ्रंशात् (printed क्रियाभ्रंशाभ्रान्ता; abl. sg. m. — from the ruin of rites: क्रिया + भ्रंश) · भ्रान्ताः (nom. pl. m. pp. √भ्रम् — bewildered) · लोकाः (nom. pl. m. — worlds) · त्रयः (nom. pl. m. — three) · अनघाः (voc. pl. m. — O sinless ones) · विदध्वम् (imper. 2 pl. of वि + √धा — ordain) · अत्र (indecl. — here) · यत् (nom. sg. n. of यद् — what) · कार्यम् (nom. sg. n. — to be done) · न (indecl. — not) · स्यात् (opt. 3 sg. of √अस् — should be) · कालात्ययः (nom. sg. m. — lapse of time: काल + अत्यय) · यथा (indecl. — so that)
 
 **Imagery, sound & craft:** The compound *agni-nāśāt kriyā-bhraṃśāt* gives a clean causal chain: no fire → no rites → no order. *Kālātyaya* is a technical alarm — the moment when the ritual window closes and the damage becomes irreversible.
 
@@ -309,7 +309,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Sages and gods together go to Brahmā and tell him about the curse and the halted rites.
 
-**Word-by-word:** *atha ṛṣayaś ca devāś ca* — "then sages and gods"; *brahmāṇam upagamya* — "approaching Brahmā"; *agner āvedayac chāpam* — "they announced Agni's curse"; *kriyā-saṃhāram eva ca* — "and the withdrawal of rites as well" — the same *saṃhāra* word as 1.7.13.
+**Word-by-word:** अथ (indecl. — then) · ऋषयः (nom. pl. m. — seers) · च (indecl. — and) · देवाः (nom. pl. m. — gods) · च (indecl. — and) · ब्रह्माणम् (acc. sg. m. — Brahmā) · उपगम्य (gerund of उप + √गम् — having approached) · तु (indecl. — but) · अग्नेः (printed अग्नेरावेदयज्शापं; gen. sg. m. — of Agni) · आवेदयन् (imperfect 3 pl. causative of आ + √विद् — reported) · शापम् (acc. sg. m. — the curse) · क्रियासंहारम् (acc. sg. m. — the withdrawal of rites: क्रिया + संहार) · एव (indecl. — also) · च (indecl. — and)
 
 **Imagery, sound & craft:** The compound *kriyā-saṃhāra* intentionally echoes *ātmasaṃhāra* (1.7.13): Agni withdrew himself, and the rites withdrew too. The two levels of the disaster are named in one word.
 
@@ -327,7 +327,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** The delegation explains that Bhṛgu cursed Agni for some reason; the fire, once the gods' mouth and first eater of the sacrifice, now faces a contradiction.
 
-**Word-by-word:** *bhṛguṇā vai mahābhāga śapto 'gniḥ* — "Agni was cursed by Bhṛgu, O illustrious one" (*mahā-bhāga*, an honorific); *kāraṇāntare* — "on some account/occasion" — the reason is deliberately left vague; *deva-mukho bhūtvā* — "having been the gods' mouth"; *yajña-bhāgāgra-bhuk tathā* — "and the first eater of the sacrificial share."
+**Word-by-word:** भृगुणा (instr. sg. m. — by Bhṛgu) · वै (indecl. — indeed) · महाभाग (voc. sg. m. — O blessed one: महा + भाग) · शप्तः (nom. sg. m. pp. √शप् — cursed) · अग्निः (nom. sg. m. — Agni) · कारणान्तरे (loc. sg. n. — in another cause: कारण + अन्तर) · कथम् (indecl. — how) · देवमुखः (nom. sg. m. — mouth of the gods: देव + मुख) · भूत्वा (gerund of √भू — having become) · यज्ञभागाग्रभुक् (nom. sg. m. — eater of the first share of sacrifice: यज्ञ + भाग + अग्र + भुज्) · तथा (indecl. — thus)
 
 **Imagery, sound & craft:** The *kāraṇāntare* is tactful — the gods do not dwell on Pulomā's story. Their interest is the office, not the scandal. *Agra-bhuk* ("first-eater") is a technical term for Agni's priority at the sacrifice.
 
@@ -345,7 +345,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** The gods put the contradiction bluntly: the eater of offerings is now to eat everything.
 
-**Word-by-word:** *huta-bhuk* — "eater of the oblation" — Agni's epithet as the consumer of *huta*; *sarva-lokeṣu* — "in all worlds"; *sarva-bhakṣatvam eṣyati* — "he will attain the state of eating all" —Bhṛgu's *sarva-bhakṣa* turned into an abstract noun.
+**Word-by-word:** हुतभुक् (nom. sg. m. — eater of oblations: हुत + भुज्) · सर्वलोकेषु (loc. pl. m. — in all worlds: सर्व + लोक) · सर्वभक्षत्वम् (acc. sg. n. — all-devouring state: सर्व + भक्ष + त्व) · एष्यति (fut. 3 sg. of √इ — will come to)
 
 **Imagery, sound & craft:** The single line opposes two compounds: *huta-bhuk* (the eater of the offering) and *sarva-bhakṣatvam* (all-eating-ness). The whole crisis is the gap between them.
 
@@ -363,7 +363,7 @@ The world stops: without fire, all creatures are in distress (1.7.15). The sages
 
 **What happens:** Brahmā hears the complaint and calls Agni to appear.
 
-**Word-by-word:** *śrutvā tu tad vacas teṣām* — "hearing their word"; *agnim āhūya* — "having summoned Agni"; *viśva-kṛt* — "the Maker of the Universe," a title of Brahmā (*viśva* = all, *kṛt* = maker).
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — but) · तत् (acc. sg. n. of तद् — that) · वचः (acc. sg. n. of वचस् — word) · तेषाम् (gen. pl. m. of तद् — of them) · अग्निम् (acc. sg. m. — Agni) · आहूय (gerund of आ + √ह्वे — having summoned) · विश्वकृत् (nom. sg. m. — maker of all: विश्व + कृत्)
 
 **Imagery, sound & craft:** The verse is a hinge — a single line of summons after the long complaint. *Viśva-kṛt* is placed at the end, so the verse closes on the Creator's authority.
 

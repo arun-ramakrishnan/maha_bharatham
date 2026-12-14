@@ -1,0 +1,69 @@
+# Khāṇḍavadāha 1.260.21–21 (Arjuna, Kṛṣṇa, and Maya Sit Down Together in the Hall)
+
+> **Chain:** « prev · **1.260.21–21** · next » · thread: Khāṇḍavadāha
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 260, verses 21–21  
+**Sanskrit:** store cells verbatim (store260.txt)  
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped  
+**BORI CE:** no BORI CE divergence placards in this range.
+
+## Storyline
+
+The range opens at 1.260.21, where the narration are placed before us in “wandered about for a while and then sat down together upon a lovely riverbank”. The final pressure, at 1.260.21, rests on the narration: “wandered about for a while and then sat down together upon a lovely riverbank”.
+
+## 1.260.21 [Khāṇḍavadāha]
+
+> परिक्रम्य ततः सर्वे त्रयोऽपि भरतर्षभ। रमणीये नदीकूले सहिताः समुपाविशन् ॥ २१ ॥
+
+**Translation:** —all three of them, O bull of the Bharatas, wandered about for a while and then sat down together upon a lovely riverbank.
+
+**What happens:** 1.260.21 proceeds by report: “—all three of them, O bull of the Bharatas, wandered about for a while and …”, crystallised in “all three of them, O bull of the Bharatas”.
+
+**Word-by-word:** परिक्रम्य (uncertain) · ततः (then) · सर्वे (all) · त्रयोऽपि (uncertain) · भरतर्षभ (O bull of the Bhāratas) · रमणीये (in a delightful place) · नदीकूले (river + n. a declivity (loc. sg.)) · सहिताः (accompanied) · समुपाविशन् (settled down)
+
+**Imagery, sound & craft:** 1.260.21 paints with “a lovely riverbank”; the riverbank there is the verse's visual anchor.
+
+**The human moment:** 1.260.21 has no speaker to lean on: the pathos is in the figures of the verse and the words “all three of them, O bull of the Bharatas”.
+
+**Significance:** As the last verse of the range, 1.260.21 (“all three of them, O bull of the Bharatas”) gathers the preceding action into a resting point before the parva moves on.
+
+---
+
+## Story Analysis
+
+The movement of 1.260.21–21 can be followed in its speakers. The narration carries this range without a dominant speaker; the opening, “O bull of the Bharatas”, sets the scene by report rather than by dialogue.  The midpoint (“O bull of the Bharatas”) and the close (“O bull of the Bharatas”) define this range's span. Structurally the range does one thing: it moves from “O bull of the Bharatas” to “O bull of the Bharatas”. That displacement — place, speaker, or resolve changed — is what the next range inherits.
+
+## The Arc, Scene by Scene
+
+1. **the figures of the verse (1.260.21)** — phase 1 within the verse: “all three of them, O bull of the Bharatas, wandered about for a while and then sat down to”; personnel and pressure are set here before the verse completes its turn.
+1. **the figures of the verse (1.260.21)** — the closing clause completes the verse's single movement; no further scene intervenes in this range.
+
+## Character studies
+
+- **Arjuna** (1.260.21) — one of “all three of them” who “wandered about for a while and then sat down together upon a lovely riverbank” — the trio is named in the preceding verse (260.20) and carried into this closing verse.
+- **Maya** (1.260.21) — the Dānava architect, third of “all three of them”, now seated with Arjuna and Kṛṣṇa on the riverbank after leave of Agni.
+- **Kṛṣṇa** (1.260.21) — Vāsudeva, the second of the trio who sit down together on the riverbank in this closing verse of the Khāṇḍavadāha.
+
+## Themes
+
+- **Companions at rest** (1.260.21) — evidence: “O bull of the Bharatas”; the closing image of figures seated together measures what the preceding action has won.
+- **A journey resumed** (1.260.21) — evidence: “O bull of the Bharatas”; movement through place carries the personae from one station to the next.
+
+## What Comes Next
+
+The parva continues beyond 1.260.21 from “O bull of the Bharatas”.
+
+---
+
+### Recension Note
+
+The Sanskrit is quoted verbatim from store260.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. No recension or OCR gaps in this range. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.260.21–21)
+
+Range 1.260.21–21 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+gaps: none
+**bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
+**Resonances:**
+- No repeated phrase across verses in this range.

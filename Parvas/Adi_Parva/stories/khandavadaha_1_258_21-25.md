@@ -1,0 +1,128 @@
+# Khāṇḍavadāha 1.258.21–25 (Agni Honors Droṇa and Burns the Wild Cats)
+
+> **Chain:** [« prev](khandavadaha_1_258_1-20.md) · **1.258.21–25** · [next »](khandavadaha_1_259_1-20.md) · thread: Khāṇḍavadāha
+
+**Source:** Kumbhakonam (Southern) study edition, adhyāya 258, verses 21–25  
+**Sanskrit:** store cells verbatim (store258.txt)  
+**English:** via render_extract (2026-12-14); gloss parentheticals stripped  
+**BORI CE:** BORI CE offset markers at 1.258.24, 1.258.25 are recorded in the Recension Note.
+
+## Storyline
+
+Agni tells Droṇa that his utterance is Brahman itself, grants his desire, and recalls Mandapāla’s old command to spare the sons (21–22). He says Mandapāla’s word and Droṇa’s hymn both carry utmost weight, asks what he shall do, and blesses the best of Brahmins (23). Droṇa asks him to burn to ashes the wild cats that constantly terrify them, together with their kin (24). Agni does as requested, takes leave of the chicks, and continues burning Khāṇḍava (25).
+
+## 1.258.21 [Khāṇḍavadāha]
+
+> ऋषिद्रोणस्त्वमसि वै ब्रह्मतद्भ्याहतं त्वया। ईप्सितं ते करिष्यामि न च ते विद्यते भयम् ॥ २१ ॥
+
+**Translation:** Agni said: You are indeed a true sage, O Droṇa—what you have uttered is Brahman itself! I shall fulfill your desire, and you have nothing to fear!
+
+**What happens:** Agni is put into motion: “You are indeed a true sage, O Droṇa—what you have uttered is Brahman itself! I shall….”
+**Word-by-word:** ऋषिद्रोणस्त्वमसि — of a place (nom., sg., m.) + one, several (voc., sg., n.) + the stalk of the Nyctanthes Arbor Tristis (voc., sg., f.) · वै — indeed · ब्रह्मतद्भ्याहतं — Brahmā/Brahman; O Brahmin (voc., sg., n.) + he f. she n. it, that, this , etc (indecl.) + to fear, be afraid of , etc. etc (instr., sg., f.) + unhurt, uninjured (nom., sg., n.) · त्वया। — by you · ईप्सितं — wished, desired (acc., nominal derivative, participle) · ते — they; those · करिष्यामि — to do, make, perform, accomplish, cause, effect, prepare, undertake, etc (sg., active) · न — not · च — and · विद्यते — exists; is present · भयम् — fear
+
+**Imagery, sound & craft:** Concrete detail carries it: “You are indeed a true sage, O Droṇa—what you have uttered is Brahman itself! I shall…” — the fire is tactile—appetite, tongue and furnace at once.
+
+**The human moment:** The pressure is fear: Agni is caught in “You are indeed a true sage, O Droṇa—what you have uttered is Brahman itself! I shall…” — exposure outruns strength.
+
+**Significance:** It is a hinge: Agni’s recognition changes from possibility to fact.
+
+## 1.258.22 [Khāṇḍavadāha]
+
+> मन्दपालेन वै यूयं मम पूर्व निवेदिताः। वर्जयेः पुत्रकान्मह्यं दहन्दावमिति स्म ह ॥ २२ ॥
+
+**Translation:** Long ago Mandapāla commended you all to me, saying: “Spare my little sons while burning the forest!”
+
+**What happens:** The point is not abstract—Mandapāla acts here: “Spare my little sons while burning the forest!.”
+**Word-by-word:** मन्दपालेन — by Mandapāla · वै — indeed · यूयं — soup, pease-soup, broth (acc., nominal derivative, sg.) · मम — my; of me · पूर्व — former · निवेदिताः। — made known, announced, told, represented, entrusted, presented, given (nom., pl., m.) · वर्जयेः — to bend, turn (bened., sg., active) · पुत्रकान्मह्यं — little son (sg., m.) + highly honoured (acc., nominal derivative, sg.) · स्म — past-tense marker; did/repeatedly · ह — indeed (particle)
+
+**Imagery, sound & craft:** The sense-field is sharply physical: “Spare my little sons while burning the forest!” — the fire is tactile—appetite, tongue and furnace at once.
+
+**The human moment:** The emotional note is relief: Mandapāla’s words, “Spare my little sons while burning the forest!”, make it audible — the body verifies what the mind feared.
+
+**Significance:** Within Agni’s recognition, this is the move that makes the next step possible.
+
+## 1.258.23 [Khāṇḍavadāha]
+
+> तस्य तद्धचनं द्रोण त्वया यच्चेह भाषितम्। उभयं मे गरीयस्तु ब्रूहि किं करवाणि ते। भृशं प्रीतोऽस्मि भद्रं ते ब्रह्मंस्तोत्रेण सत्तम ॥ २३ ॥
+
+**Translation:** Both that word of his, O Droṇa, and what you have spoken here carry the utmost weight with me. Speak— what shall I do for you? I am deeply pleased with your hymn, O best of Brāhmaṇas; may blessings be upon you!
+
+**What happens:** The line makes Agni concrete: “Both that word of his, O Droṇa, and what you have spoken here carry the utmost….”
+**Word-by-word:** तस्य — of him; its · तद्धचनं — he f. she n. it, that, this , etc (indecl.) + indeed (particle) (indecl.) + and (indecl.) + not (nom., sg., n.) · द्रोण — a wooden vessel, bucket, trough etc (voc., sg., n.) · त्वया — by you · यच्चेह — going, moving, etc. etc (acc., nominal derivative, sg.) + and (indecl.) + in this place, here (indecl.) · भाषितम्। — spoken, uttered, said (acc., nominal derivative, participle) · मे — of/to me · गरीयस्तु — heavier (voc., sg., n.) + but (indecl.) · ब्रूहि — to speak, say, tell , etc. etc (imperf., sg., active) · किं — what? why? · करवाणि — I shall do · ते। — they; those
+
+**Imagery, sound & craft:** The line works through touch and scale: “Both that word of his, O Droṇa, and what you have spoken here carry the utmost…”; wheels and speed organize the field of action.
+
+**The human moment:** Here joy becomes personal for Agni: “Both that word of his, O Droṇa, and what you have spoken here carry the utmost…” — recognition becomes touch and speech.
+
+**Significance:** The range needs this link in Agni’s recognition; without it, the sequence stalls.
+
+## 1.258.24 [Khāṇḍavadāha]
+
+> इमे मार्जारकाः शुक्र नित्यमुद्रेजयन्ति नः। एतान्कुरुष्व दग्धांस्तवं हुताशन सबान्धवान् ॥ २४ ॥
+
+**Translation:** Droṇa said: These wild cats, O Bright One, constantly terrify us; burn them to ashes, O Oblation-eater, together with all their kin!
+
+**What happens:** The range turns on this move by Droṇa: “These wild cats, O Bright One, constantly terrify us.”
+**Word-by-word:** इमे — these · मार्जारकाः — a cat (nom., pl., m.) · शुक्र — bright; Śukra · नः। — of/to us · एतान्कुरुष्व — this, this here, here (acc., pl., m.) + to do, make, perform, accomplish, cause, effect, prepare, undertake, etc (imperf., sg., middle) · दग्धांस्तवं — burnt; burned (acc., nominal derivative, participle) + hymn; praise (acc., sg., m.) · हुताशन — receiver of oblations; fire/Agni (voc., sg., m.) · सबान्धवान् — having kindred or relations (acc., pl., m.)
+
+**Imagery, sound & craft:** Sound and motion dominate: “These wild cats, O Bright One, constantly terrify us” — the fire is tactile—appetite, tongue and furnace at once.
+
+**The human moment:** The human register is fear: Droṇa faces it in “These wild cats, O Bright One, constantly terrify us” — exposure outruns strength.
+
+**Significance:** Here Cats burned acquires its concrete form.
+
+## 1.258.25 [Khāṇḍavadāha]
+
+> तथा तत्कृतवानग्रिरभ्यनुज्ञाय शार्ज्कान्। ददाह खाण्डवं दावं समिद्द्धो जनमेजय ॥ २५ ॥
+
+**Translation:** Vaiśampāyana said: Doing just as requested and taking leave of the Śārṅgaka chicks, the blazing Fire-god went on burning the Khāṇḍava forest, O Janamejaya.
+
+**What happens:** What changes belongs to Vaiśampāyana: “Doing just as requested and taking leave of the Śārṅgaka chicks, the blazing Fire-god went on….”
+**Word-by-word:** तथा — thus · ददाह — burned · खाण्डवं — Khāṇḍava forest · दावं — forest; woodland · जनमेजय — Janamejaya (voc., sg., m.)
+
+**Imagery, sound & craft:** The image is material rather than ornamental: “Doing just as requested and taking leave of the Śārṅgaka chicks, the blazing Fire-god went on…”; the fire is tactile—appetite, tongue and furnace at once.
+
+**The human moment:** What registers is request: Vaiśampāyana stands inside “Doing just as requested and taking leave of the Śārṅgaka chicks, the blazing Fire-god went on…” — dependence is made explicit.
+
+**Significance:** This verse gives Cats burned its local mechanism.
+
+---
+
+## Story Analysis
+
+Recognition is explicit: Droṇa’s hymn is not merely flattering speech but “Brahman itself” (21). This theological judgment activates the earlier promise, and the chicks gain agency by naming their predators.
+The request narrows the cosmic fire into local justice: cats who stalk the burrow become the first targeted incineration. Agni’s leave-taking then lets the chicks remain within a promise while the forest-wide burning resumes.
+
+## The Arc, Scene by Scene
+
+1. **1.258.21–23 — Agni’s recognition.** Droṇa’s speech is honored as Brahman; Mandapāla’s pledge is remembered.
+2. **1.258.24–25 — Cats burned.** Droṇa asks destruction of their predators; Agni grants it and moves on.
+
+## Character studies
+
+- Agni (vv21–25) — honors Droṇa, recalls the pledge, and burns the cats.
+- Droṇa (vv21, 24) — true sage who requests destruction of the wild cats.
+- Mandapāla (v22) — his prior commendation is cited.
+
+## Themes
+
+- **Speech as sacred power:** “what you have uttered is Brahman itself” (21).
+- **Predators as obstacle:** safety requires not escaping fire but redirecting it (24).
+
+## What Comes Next
+
+Mandapāla, still anxious, quarrels with Lapitā and returns to his first family.
+
+### Recension Note
+
+The Sanskrit is quoted verbatim from store258.txt; where the extract's OCR slice drops a verse the store cell is used and noted below. The extract carries BORI CE offset markers at 1.258.24 (1.223.21), 1.258.25 (1.223.22); the Kumbhakonam numbering is retained here. Print artifacts and OCR spellings are kept as stored rather than silently normalized.
+
+### Pipeline Note (2026-12-14, helpers/render_extract.py, range 1.258.21–25)
+
+Range 1.258.21–25 (2026-12-14, helpers/render_extract.py). Census: missing_en=[] missing_sk=[] mismatch_vs_store=[] gloss_mismatch=[]
+Preflight: parva 1 at/under baseline (null=22 fragment=29 multi_marker=0 dup_groups=8)
+gaps: none
+**redo 2026-12-14 (A3b):** H1, Storyline, §4–5 fields, Arc, Characters, Themes and What Comes Next rebuilt from extracts/store; Devanāgarī and EN retained verbatim; Word-by-word regenerated from surface lexicon/parser.
+**bulk_judge 2026-12-14 (§8.2):** not run in this render pass.
+**Resonances:**
+- No repeated phrase across verses in this range.

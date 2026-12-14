@@ -19,7 +19,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon decides the moment has come and goes to the fire enclosure, where Agni is blazing.
 
-**Word-by-word:** *idam antaram iti* — "this is the interval/opportunity"; *hartum cakre manaḥ* — "he made his mind to carry [her] off"; *atha* — "then"; *agni-śaraṇe* — "in the fire-sanctuary/protection"; *jvalantam jātavedasam* — "the blazing Jātavedas," Agni's epithet as "knower of all that is born."
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · अन्तरम् (nom. sg. n. — opportunity) · इति (indecl. — "here is", thus) · एवम् (indecl. — thus) · हर्तुम् (infinitive of √हृ — to take) · चक्रे (perfect 3 sg. middle of √कृ — made) · मनः (acc. sg. n. — mind) · तदा (indecl. — then) · अथ (indecl. — then) · अग्निशरणे (loc. sg. n. — in the fire-sanctuary) · अपश्यत् (imperfect 3 sg. of √दृश् — saw) · ज्वलन्तम् (acc. sg. m. of pres. part. √ज्वल् — blazing) · जातवेदसम् (acc. sg. m. — Jātavedas)
 
 **Imagery, sound & craft:** The verse turns on a single word, *antaram* — an interval, a gap, the opening in Bhṛgu's absence. That gap is immediately filled by the presence of fire. The abduction plot becomes a trial scene because the demon walks into a sanctuary to recruit a witness.
 
@@ -37,7 +37,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon asks Agni to say whose wife Pulomā is, and frames the question as an appeal to truth.
 
-**Word-by-word:** *apṛcchattat rakṣaḥ* — "the Rākṣasa asked"; *pāvakam jvalitam* — "the blazing Purifier"; *śaṃsa me* — "tell me, declare"; *kasyā bhāryā iyam* — "whose wife is this?"; *pṛcche ṛtena vai* — "I ask by *ṛta*, indeed" — the cosmic order, truth as a binding principle.
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · अपृच्छत् (imperfect 3 sg. of √प्रच्छ् — asked) · ततः (indecl. — then) · रक्षः (nom. sg. n. of रक्षस् — the demon) · पावकम् (acc. sg. m. — the fire) · ज्वलितम् (acc. sg. m. pp. √ज्वल् — blazing) · तदा (indecl. — then) · शंस (imper. 2 sg. of √शंस् — declare) · मे (gen. sg. of अस्मद् — to me) · कस्य (gen. sg. m. of किम् — whose) · भार्या (nom. sg. f. — wife) · इयम् (nom. sg. f. of इदम् — this one) · अग्ने (voc. sg. m. — O Agni) · पृच्छे (pres. 1 sg. middle of √प्रच्छ् — I ask) · ऋतेन (instr. sg. n. — by truth) · वै (indecl. — indeed)
 
 **Imagery, sound & craft:** The question is short and loaded: *ṛtena* is not mere emphasis but an invocation of truth as a witness in itself. The demon uses the sacred vocabulary to constrain the answer — he has trapped Agni before the god has spoken.
 
@@ -55,7 +55,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon flatters Agni as the gods' spokesperson and repeats his claim that he chose Pulomā first.
 
-**Word-by-word:** *mukhaṃ tvam asi devānām* — "you are the mouth of the gods" — Agni conveys offerings; *vada pāvaka pṛcchate* — "speak, O Purifier, to the asker"; *mayā hi iyam vṛtā pūrvam* — "by me indeed she was chosen first"; *bhāryārthe* — "for the purpose of a wife"; *vara-varṇinī* — "of lovely complexion."
+**Word-by-word:** मुखम् (nom. sg. n. — mouth) · त्वम् (nom. sg. of युष्मद् — you) · असि (pres. 2 sg. of √अस् — are) · देवानाम् (gen. pl. m. — of the gods) · वद (imper. 2 sg. of √वद् — speak) · पावक (voc. sg. m. — O fire) · पृच्छते (dat. sg. m. of pres. part. √प्रच्छ् — to the one asking) · मया (instr. sg. of अस्मद् — by me) · हि (indecl. — for) · इयम् (nom. sg. f. of इदम् — this one) · वृता (nom. sg. f. pp. √वृ — chosen) · पूर्वम् (indecl. — first) · भार्याथे (printed भार्याथे; nom. sg. f. — wife; read मे for थे) · वरवर्णिनी (nom. sg. f. — of fair hue: वर + वर्णिनी)
 
 **Imagery, sound & craft:** The flattery is technical: *mukha* (mouth) is Agni's ritual function, the channel through which gods receive oblations. The demon uses the god's own theology to press him — a sophisticated form of coercion.
 
@@ -73,7 +73,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon accuses Pulomā's father of falsely giving her to Bhṛgu, and asks Agni to confirm or deny that she is Bhṛgu's wife.
 
-**Word-by-word:** *paścāt* — "afterward"; *imām pitā prādāt* — "her father gave her"; *bhṛgave* — "to Bhṛgu"; *anṛta-kārakaḥ* — "doing a false deed" — the accusation names fraud; *varārohā* — "fair-hipped"; *raho-gatā* — "in a secret place/in the retreat"; the sentence breaks off, awaiting the answer.
+**Word-by-word:** पश्चात् (indecl. — afterwards) · इमाम् (acc. sg. f. of इदम् — her) · पिता (nom. sg. m. — father) · प्रादात् (aorist 3 sg. of प्र + √दा — gave) · भृगवे (printed भगवे; dat. sg. m. — to Bhṛgu) · अनृतकारकः (nom. sg. m. — speaker of untruth: अनृत + कारक) · सा (nom. sg. f. of तद् — she) · इयम् (nom. sg. f. of इदम् — this one) · यदि (indecl. — if) · वरारोहा (nom. sg. f. — of fair hips: वर + आरोहा) · भृगोः (gen. sg. m. — of Bhṛgu) · भार्या (nom. sg. f. — wife) · रहोगता (nom. sg. f. — gone to secrecy: रहस् + गता)
 
 **Imagery, sound & craft:** The grammar imitates legal cross-examination: a conditional (*yadi*, "if") hung before its consequence. The demon has turned a marriage into an allegation of *anṛta*.
 
@@ -91,7 +91,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon demands a truthful answer and announces his intention to take her, confessing that anger is burning in him.
 
-**Word-by-word:** *tathā satyaṃ samākhyāhi* — "so declare the truth"; *jihīrṣāmi* — "I wish to carry off"; *āśramād imām* — "her from the hermitage"; *sa manyuḥ* — "that wrath"; *hṛdayaṃ pradahann iva tiṣṭhati* — "it stands as if burning the heart" (*iva* keeps the metaphor alive).
+**Word-by-word:** तथा (indecl. — so) · सत्यम् (acc. sg. n. — truth) · समाख्याहि (imper. 2 sg. of सम् + आ + √ख्या — declare) · जिहीर्षामि (pres. 1 sg. desiderative of √हृ — I wish to seize) · आश्रमात् (abl. sg. m. — from the hermitage) · इमाम् (acc. sg. f. of इदम् — her) · सः (nom. sg. m. of तद् — that) · मन्युः (nom. sg. m. — wrath) · तत्र (indecl. — there) · हृदयम् (acc. sg. n. — heart) · प्रदहन् (nom. sg. m. of pres. part. प्र + √दह् — burning) · इव (indecl. — as if) · तिष्ठति (pres. 3 sg. of √स्था — stands)
 
 **Imagery, sound & craft:** The demon names his own *manyu* — the same wrath that will consume Bhṛgu in the next chapter and Agni in ch. 7. The epic's chain of rage is explicit: each wronged party will speak in the same vocabulary.
 
@@ -109,7 +109,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon states his grievance in full — Bhṛgu has his former wife — and repeats his intention to abduct her.
 
-**Word-by-word:** *mat-pūrva-bhāryām* — "my former wife"; *yad imām bhṛgur āpa* — "that Bhṛgu obtained her"; *su-madhyamām* — "lovely-waisted"; *asaṃmatam idaṃ me adya* — "this is not assented to by me today"; *hariṣyāmi* — "I shall carry off" (the future, the resolve made public).
+**Word-by-word:** मत्पूर्वभार्याम् (acc. sg. f. — my former wife: मत् + पूर्व + भार्या) · यत् (indecl. — that) · इमाम् (acc. sg. f. of इदम् — her) · भृगुः (nom. sg. m. — Bhṛgu) · आप (perfect 3 sg. of √आप् — obtained) · सुमध्यमाम् (acc. sg. f. — of fine waist: सु + मध्यमा) · असंमतम् (nom. sg. n. — unapproved: अ + संमत) · इदम् (nom. sg. n. of इदम् — this) · मे (gen. sg. of अस्मद् — by me) · अद्य (printed मेऽ्द्य; indecl. — today) · हरिष्यामि (fut. 1 sg. of √हृ — I shall take) · आश्रमात् (abl. sg. m. — from the hermitage) · इमाम् (acc. sg. f. of इदम् — her)
 
 **Imagery, sound & craft:** The verse ends on the same verb as 1.5.25 (*jihīrṣāmi* → *hariṣyāmi*), moving from desire to declaration. The word *adya* ("today") makes the grievance immediate — whatever happened years ago, the decision is now.
 
@@ -127,7 +127,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon keeps pressing Agni, who is visibly hesitating, for an answer about Bhṛgu's wife.
 
-**Word-by-word:** *evam āmantrya* — "having thus addressed"; *jvalitam jātavedasam* — "blazing Jātavedas"; *śaṅkamānam* — "doubting, hesitating"; *bhṛgoḥ bhāryām* — "Bhṛgu's wife"; *punaḥ punaḥ apṛcchata* — "he asked again and again."
+**Word-by-word:** एवम् (indecl. — thus) · रक्षः (nom. sg. n. of रक्षस् — the demon) · तम् (acc. sg. m. of तद् — him) · आमन्त्रय (gerund of आ + √मन्त्र् — having addressed) · ज्वलितम् (acc. sg. m. pp. √ज्वल् — blazing) · जातवेदसम् (acc. sg. m. — Jātavedas) · शङ्कमानम् (acc. sg. m. of pres. part. √शङ्क् — hesitating) · भृगोः (gen. sg. m. — of Bhṛgu) · भार्याम् (acc. sg. f. — wife) · पुनःपुनः (indecl. — again and again) · अपृच्छत् (imperfect 3 sg. of √प्रच्छ् — asked)
 
 **Imagery, sound & craft:** The demon's *punaḥ punaḥ* is pressure; Agni's *śaṅkamāna* is the first sign that the fire is trapped. The blazing god is described as uncertain — a striking image of power paralyzed by dharma.
 
@@ -145,7 +145,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon presses Agni again: you dwell inside all creatures and see their good and evil, so tell the truth.
 
-**Word-by-word:** *sarva-bhūtānām antaś carasi nityadā* — "you move within all beings always"; *sākṣivat* — "like a witness"; *puṇya-pāpeṣu* — "in merits and sins"; *satyaṃ brūhi* — "speak the truth"; *kave* — "O seer/knower" (*kavi* is a Vedic epithet of Agni); *vacaḥ* — "word."
+**Word-by-word:** त्वम् (nom. sg. of युष्मद् — you) · अग्ने (voc. sg. m. — O Agni) · सर्वभूतानाम् (gen. pl. n. — of all beings: सर्व + भूत) · अन्तः (indecl. — within) · चरसि (pres. 2 sg. of √चर् — you move) · नित्यदा (indecl. — always) · साक्षिवत् (indecl. — as a witness: साक्षिन् + वत्) · पुण्यपापेषु (loc. pl. n. — in merit and sin: पुण्य + पाप) · सत्यम् (acc. sg. n. — truth) · ब्रूहि (imper. 2 sg. of √ब्रू — speak) · कवे (voc. sg. m. — O sage) · वचः (acc. sg. n. of वचस् — word)
 
 **Imagery, sound & craft:** The theological claim is exact Vedic Agni-lore: fire is the inner witness (*sākṣin*) of every creature's actions. The demon uses the god's own omnipresence as a lever.
 
@@ -163,7 +163,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon repeats that Bhṛgu wrongfully took his former wife and insists Agni must confirm it.
 
-**Word-by-word:** *mat-pūrvabhāryā* — "my former wife"; *apahatā* — "carried off, taken away"; *bhṛguṇā anṛta-kāriṇā* — "by Bhṛgu, the doer of falsehood"; *seyam yadi tathā* — "if she is indeed such"; *satyam ākhyātum arhasi* — "you are fit/ought to declare the truth."
+**Word-by-word:** मत्पूर्वभार्या (nom. sg. f. — my former wife) · अपहृता (nom. sg. f. pp. अप + √हृ — carried off) · भृगुणा (printed भूगुणा; instr. sg. m. — by Bhṛgu) · अनृतकारिणा (instr. sg. m. — by the speaker of untruth: अनृत + कारिन्) · सा (nom. sg. f. of तद् — she) · इयम् (nom. sg. f. of इदम् — this one) · यदि (indecl. — if) · तथा (indecl. — so) · मे (gen. sg. of अस्मद् — to me) · त्वम् (nom. sg. of युष्मद् — you) · सत्यम् (acc. sg. n. — truth) · आख्यातुम् (printed आख्यातुम्हसि; infinitive of आ + √ख्या — to declare) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** The demon repeats *anṛta-kārin* from verse 24 — the accusation is hammered in. The verb *arhasi* ("you ought") turns theological status into obligation.
 
@@ -181,7 +181,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** The demon says he will act on Agni's answer and demands the truth with the god watching.
 
-**Word-by-word:** *śrutvā tvatto* — "having heard from you"; *hariṣyāmi* — "I shall carry off"; *jātavedaḥ paśyatas te* — "while you, Jātavedas, are looking on"; *vada satyāṃ giram* — "speak a true speech"; *mama* — "to me."
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · त्वत्तः (abl. sg. of युष्मद् — from you) · भृगोः (printed भूगोः; gen. sg. m. — of Bhṛgu) · भार्याम् (printed भायां; acc. sg. f. — wife) · हरिष्यामि (fut. 1 sg. of √हृ — I shall take) · आश्रमात् (abl. sg. m. — from the hermitage) · इमाम् (acc. sg. f. of इदम् — her) · जातवेदः (voc. sg. m. of जातवेदस् — O Jātavedas) · पश्यतः (gen. sg. m. of pres. part. √दृश् — while looking) · ते (gen. sg. of त्वम् — you) · वद (imper. 2 sg. of √वद् — say) · सत्याम् (acc. sg. f. — true) · गिरम् (acc. sg. f. — speech) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** *Paśyatas te* — "with you looking on" — is the most disturbing phrase in the interrogation. The demon wants the witness to be present at the crime he is about to license.
 
@@ -199,7 +199,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** Agni hears the demand and is plunged into distress: truth would bring Bhṛgu's curse.
 
-**Word-by-word:** *tasya etad vacanaṃ śrutvā* — "hearing this word of his"; *saptārciḥ* — "the Seven-Flamed" — Agni's epithet, the seven tongues of fire; *duḥkhito 'bhavat* — "he became sorrowful"; *satyaṃ vadāmi yadi* — "if I speak truth"; *śāpaḥ syāt* — "there would be a curse"; *brahma-vittamāt* — "from the foremost knower of Brahman" (Bhṛgu).
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · एतत् (acc. sg. n. of एतद् — this) · वचनम् (printed हचनं; acc. sg. n. — speech) · श्रुत्वा (gerund of √श्रु — having heard) · सप्तर्चिः (nom. sg. m. — of seven flames: सप्त + अर्चिस्) · दुःखितः (nom. sg. m. — grieved) · अभवत् (imperfect 3 sg. of √भू — became) · सत्यम् (acc. sg. n. — truth) · वदामि (pres. 1 sg. of √वद् — I speak) · यदि (indecl. — if) · मे (gen. sg. of अस्मद् — for me) · शापः (nom. sg. m. — curse) · स्यात् (opt. 3 sg. of √अस् — should be) · ब्रह्मवित्तमात् (printed भह्मवित्तमात्; abl. sg. m. — from the best knower of Brahman: ब्रह्म + वित्तम)
 
 **Imagery, sound & craft:** The verse's second half is Agni's own voiced thought, a rare interior monologue for a Vedic god. *Saptārciḥ* — the seven-flamed one — now stands frozen, fire unable to move.
 
@@ -217,7 +217,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** Agni weighs the second horn — lying means hell — and, afraid of both, begins to answer slowly.
 
-**Word-by-word:** *asatyaṃ ced ahaṃ brūyām* — "if I should speak falsehood"; *patiṣye narakān dhruvam* — "I would fall into hells, surely" (*dhruvam*, fixed/certain); *bhīto 'nṛtāc ca śāpāc ca bhṛgoḥ* — "afraid of untruth and of Bhṛgu's curse"; *ity abravīt śanaiḥ* — "thus he spoke slowly."
+**Word-by-word:** असत्यम् (acc. sg. n. — untruth) · चेत् (indecl. — if) · अहम् (nom. sg. of अस्मद् — I) · ब्रूयाम् (opt. 1 sg. of √ब्रू — should speak) · पतिष्ये (fut. 1 sg. middle of √पत् — I shall fall) · नरकान् (acc. pl. m. — into hells) · ध्रुवम् (indecl. — surely) · भीतः (nom. sg. m. pp. √भी — afraid) · अनृतात् (abl. sg. n. — from untruth) · च (indecl. — and) · शापात् (abl. sg. m. — from the curse) · यः (nom. sg. m. of यद् — which) · भृगोः (printed भूगोः; gen. sg. m. — of Bhṛgu) · इति (indecl. — thus) · अब्रवीत् (imperfect 3 sg. of √ब्रू — said) · शनैः (indecl. — softly)
 
 **Imagery, sound & craft:** The adverb *śanaiḥ* ("slowly") is the whole emotional content of the verse — the fire's hesitation made audible. The two horns are balanced in exact parallel: *satyaṃ vadāmi* / *asatyaṃ brūyām*, curse / hell.
 
@@ -235,7 +235,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** Agni tells the truth but adds the decisive qualification: the demon's choice was not made with Vedic rites.
 
-**Word-by-word:** *tvayā vṛtā pulomā iyam pūrvam* — "she was chosen by you first"; *dānava-nandana* — "O delight of the Dānavas" (a courteous address to the demon); *kiṃ tu* — "but"; *iyam vidhinā pūrvaṃ mantra-vat na vṛtā tvayā* — "she was not chosen by you with *vidhi* and mantras" — the ritual distinction.
+**Word-by-word:** त्वया (instr. sg. of युष्मद् — by you) · वृता (nom. sg. f. pp. √वृ — chosen) · पुलोमा (nom. sg. f. — Pulomā) · इयम् (nom. sg. f. of इदम् — this one) · पूर्वम् (indecl. — first) · दानवनन्दन (voc. sg. m. — O joy of the Dānavas: दानव + नन्दन) · किम् (indecl. — what) · तु (indecl. — but) · इयम् (nom. sg. f. of इदम् — this one) · विधिना (instr. sg. m. — by rite) · पूर्वम् (indecl. — first) · मन्त्रवत् (indecl. — with mantras) · न (indecl. — not) · वृता (nom. sg. f. pp. √वृ — chosen) · त्वया (instr. sg. of युष्मद् — by you)
 
 **Imagery, sound & craft:** The verse turns on *kiṃ tu* — "but." Agni does not deny the demon's claim; he re-describes it. Truth is preserved, and the conclusion is reversed, by a single contrastive particle.
 
@@ -253,7 +253,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** Agni explains that Pulomā's father gave her to Bhṛgu because he wanted a better husband — so there was no deception.
 
-**Word-by-word:** *pitrā tu bhṛgave dattā* — "given by her father to Bhṛgu"; *pulomā iyam yaśasvinī* — "this illustrious Pulomā"; *na pita dadāti tubhyam* — "the father did not give her to you"; *vara-lobhāt* — "from desire for a *vara*" — a better bridegroom, or the boon-like match; *mahā-yaśāḥ* — "of great renown."
+**Word-by-word:** पित्रा (instr. sg. m. — by the father) · तु (indecl. — but) · भार्गवे (loc. sg. m. — to Bhṛgu's descendant) · दत्ता (nom. sg. f. pp. √दा — given) · पुलोमा (nom. sg. f. — Pulomā) · इयम् (nom. sg. f. of इदम् — this one) · यशस्विनी (nom. sg. f. — glorious) · ददाति (pres. 3 sg. of √दा — gives) · न (indecl. — not) · पिता (nom. sg. m. — father) · तुभ्यम् (dat. sg. of युष्मद् — to you) · वरलोभात् (abl. sg. m. — out of greed for a boon: वर + लोभ) · महायशाः (nom. sg. m. of महायशस् — of great fame)
 
 **Imagery, sound & craft:** The *tu* again — "rather" — continues the re-framing. *Vara-lobha* is a quietly human motive: the father wanted a better match. This explains the demon's grievance without endorsing it.
 
@@ -271,7 +271,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** Agni states that Bhṛgu married Pulomā with Vedic rites and made Agni the witness.
 
-**Word-by-word:** *veda-dṛṣṭena karmaṇā* — "by a rite seen/ordained in the Veda"; *vidhi-pūrvakam* — "with the rule first, in due order"; *māṃ puraskṛtya* — "placing me in front" — Agni as the presiding witness; *dānava* — "O Dānava."
+**Word-by-word:** अथ (indecl. — but) · इमाम् (acc. sg. f. of इदम् — her) · वेददृष्टेन (printed वेदृष्टेन; instr. sg. n. — seen in the Veda: वेद + दृष्ट) · कर्मणा (instr. sg. n. — by rite) · विधिपूर्वकम् (indecl. — according to rule: विधि + पूर्वकम्) · भार्याम् (acc. sg. f. — wife) · ऋषिः (nom. sg. m. — seer) · भृगुः (nom. sg. m. — Bhṛgu) · प्राप (perfect 3 sg. of प्र + √आप् — obtained) · माम् (acc. sg. of अस्मद् — me) · पुरस्कृत्य (gerund of पुरस् + √कृ — having put first) · दानव (voc. sg. m. — O Dānava)
 
 **Imagery, sound & craft:** The witness testifies to his own presence — *māṃ puraskṛtya* is the moment Agni's role boomerangs: by naming himself as witness, he seals both the truth and his later liability. The SK block in the OCR extract carries the previous verse's tail; the shloka proper is *tasya... bhṛgur avāpa... māṃ puraskṛtya*.
 
@@ -289,7 +289,7 @@ Puloman sees his chance and heads for the fire-sanctuary, where Jātavedas is bl
 
 **What happens:** Agni identifies Pulomā as Bhṛgu's wife and closes with a maxim: falsehood is never honored.
 
-**Word-by-word:** *seyam iti avagacchāmi* — "I understand her to be this very one"; *na anṛtaṃ vaktum utsahe* — "I am not able to speak falsehood" (*utsah* with the infinitive); *na anṛtaṃ hi sadā loke pūjyate* — "for untruth is never honored in the world"; *dānava-uttama* — "O best of Dānavas."
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · इयम् (nom. sg. f. of इदम् — this one) · इति (indecl. — thus) · अवगच्छामि (pres. 1 sg. of अव + √गम् — I understand) · न (indecl. — not) · अनृतम् (acc. sg. n. — untruth) · वक्तुम् (infinitive of √वच् — to speak) · उत्सहे (pres. 1 sg. middle of √सह् — I venture) · न (indecl. — not) · अनृतम् (nom. sg. n. — untruth) · हि (indecl. — for) · सदा (indecl. — ever) · लोके (loc. sg. m. — in the world) · पूज्यते (pres. 3 sg. pass. √पूज् — is honored) · दानवोत्तम (voc. sg. m. — O best of Dānavas: दानव + उत्तम)
 
 **Imagery, sound & craft:** The closing maxim is deliberately general — Agni does not say "I fear Bhṛgu's curse"; he says "falsehood is never honored." He keeps his dignity by citing a universal value rather than his private fear.
 
