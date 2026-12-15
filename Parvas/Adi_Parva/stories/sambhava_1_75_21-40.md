@@ -136,7 +136,7 @@ Devayānī asks the occasion: for what purpose, O king, have you come to this sp
 
 **What happens:** "This hand-law, O Nāhuṣa, by men was not experienced before. That my [hand] you first took; I choose you therefore!"
 
-**Word-by-word:** पाणिः (nom. sg. m. — hand; printed पाणि) · धर्मः (nom. sg. m. — law, duty; printed धर्मों) · नाहुषः (nom. sg. m. — son of Nahuṣa) · अयम् (nom. sg. m. — this) · न (indecl. — not) · पुंभिः (instr. pl. m. — by men) · सेवितः (nom. sg. m. — served) · पुरा (indecl. — before) · तम् (acc. sg. m. — him) · मे (gen. sg. — for me) · त्वम् (nom. sg. — you) · अग्रहीः (imperf. 2 sg. of √grah — you took; printed अग्रहीर्) · अग्रे (loc. sg. n. — first) · वृणोमि (pres. 1 sg. of √vṛ — I choose) · त्वाम् (acc. sg. — you) · अहम् (nom. sg. — I) · ततः (indecl. — then)
+**Word-by-word:** पाणिः (nom. sg. m. — hand; printed पाणि) · धर्मः (nom. sg. m. — law, duty; printed धर्मों) · नाहुषः (nom. sg. m. — son of Nahuṣa) · अयम् (nom. sg. m. — this) · न (indecl. — not) · पुंभिः (instr. pl. m. — by men) · सेवितः (nom. sg. m. — served) · पुरा (indecl. — before) · तम् (acc. sg. m. — him) · मे (gen. sg. — for me) · त्वम् (nom. sg. — you) · अग्रहीः (aor. 2 sg. of √grah — you took; printed अग्रहीर्) · अग्रे (loc. sg. n. — first) · वृणोमि (pres. 1 sg. of √vṛ — I choose) · त्वाम् (acc. sg. — you) · अहम् (nom. sg. — I) · ततः (indecl. — then)
 
 **Imagery, sound & craft:** *Pāṇidharma* — the hand's law — the rescue reframed as precedent.
 

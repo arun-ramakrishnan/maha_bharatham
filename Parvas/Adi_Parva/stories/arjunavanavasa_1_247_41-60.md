@@ -18,7 +18,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Likewise he gave ten hundred well-trained mules, swift as the wind, white-coated with collyrium-black manes;
 
 **What happens:** Kṛṣṇa/Janārdana is put into motion: “Likewise he gave ten hundred well-trained mules, swift as the wind, white-coated with collyrium-black manes.”
-**Word-by-word:** च — and · दान्तानां — tamed, broken in, restrained, subdued (gen., nominal derivative, participle) · वातरंहसाम्। — fleet as w° (gen., pl., f.) · शतान्यञ्जनकेशीनां — a hundred (voc., pl., n.) + of a vegetable perfume (gen., pl., f.) · श्रेतानां — one who has recourse to (nom., sg., m.) + face (acc., sg., f.)
+**Word-by-word:** तथैव (indecl. — Likewise) · अश्वतरीणां (gen. pl. f. of अश्वतरी — mules) · च (indecl. — and) · दान्तानां (gen. pl. f. of दान्त — well-trained) · वातरंहसाम् (gen. pl. f. of वातरंहस् — swift as the wind) · शतानि (acc. pl. n. of शत — ten hundred) · अञ्जनकेशीनां (gen. pl. f. of अञ्जनकेशी — with collyrium-black manes) · श्वेतानां (printed श्रेतानां, read श्वेतानां; gen. pl. f. of श्वेत — white-coated) · पञ्च (indecl. — five) · पञ्च (indecl. — five) · च (indecl. — and)
 
 **Imagery, sound & craft:** Concrete detail carries it: “Likewise he gave ten hundred well-trained mules, swift as the wind, white-coated with collyrium-black manes” — wheels and speed organize the field of action.
 
@@ -33,7 +33,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** and a thousand fair-complexioned young women, well-attired and radiant, trained for bathing and festive attendance,
 
 **What happens:** The point is not abstract—Kṛṣṇa/Janārdana acts here: “and a thousand fair-complexioned young women, well-attired and radiant, trained for bathing and festive attendance.”
-**Word-by-word:** चैव — and indeed · प्रयुक्तं — yoked, harnessed (nom., sg., n.) · वयसान्वितम्। — = व॑यस् 2, a bird (voc., sg., m.) + gone along with (nom., sg., n.) · त्रीणां — of three · सहस्रं — thousand · सुवेषाणां — a fine dress or garment (gen., pl., f.) · सुवर्चसाम् — full of life or vigour, fiery, splendid, glorious, etc. etc (gen., pl., f.)
+**Word-by-word:** स्नानपानोत्सवे (loc. sg. m. of स्नानपानोत्सव — for bathing and festive attendance) · च (indecl. — and) · एव (indecl. — indeed) · प्रयुक्तं (pp. acc. sg. n. of प्र + √युज् — trained) · वयसा (instr. sg. n. of वयस् — with youth) · अन्वितम् (pp. acc. sg. n. of अनु + √इ — endowed) · त्रीणां (gen. pl. f. of त्रि — of three) · सहस्रं (acc. sg. n. of सहस्र — a thousand) · गौरीणां (gen. pl. f. of गौरी — fair-complexioned women) · सुवेषाणां (gen. pl. f. of सुवेष — well-attired) · सुवर्चसाम् (gen. pl. f. of सुवर्चस् — radiant)
 
 **Imagery, sound & craft:** The sense-field is sharply physical: “and a thousand fair-complexioned young women, well-attired and radiant, trained for bathing and festive attendance” — the exchange itself is the action.
 
@@ -48,7 +48,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** wearing a hundred golden necklaces, smooth-skinned, richly adorned, and skilled in personal service, did the lotus-eyed Lord bestow.
 
 **What happens:** The line makes Kṛṣṇa/Janārdana concrete: “wearing a hundred golden necklaces, smooth-skinned, richly adorned, and skilled in personal service, did the lotus-eyed….”
-**Word-by-word:** सुवर्णशतकण्ठीनामरोमाणां — gold (voc., sg., n.) + a hundred (voc., sg., n.) + neck, throat (gen., pl., f.) + mf n. hairless (gen., pl., f.) · परिचर्यासु — circumambulation, wandering about or through (loc., pl., f.) · पुष्करेक्षणः — lotus-eyed (nom., sg., m.)
+**Word-by-word:** सुवर्णशतकण्ठीनां (gen. pl. f. of सुवर्णशतकण्ठी — wearing a hundred golden necklaces) · अरोमाणां (gen. pl. f. of अरोम — smooth-skinned) · स्वलङ्कृताम् (printed स्वलङ्कगताम्, read स्वलङ्कृताम्; acc. sg. f. of स्वलङ्कृत — richly adorned) · परिचर्यासु (loc. pl. f. of परिचर्या — in personal service) · दक्षाणां (gen. pl. f. of दक्ष — skilled) · प्रददौ (perf. 3 sg. of प्र + √दा — did … bestow) · पुष्करेक्षणः (nom. sg. m. of पुष्करेक्षण — the lotus-eyed Lord)
 
 **Imagery, sound & craft:** The line works through touch and scale: “wearing a hundred golden necklaces, smooth-skinned, richly adorned, and skilled in personal service, did the lotus-eyed…”; objects are counted before feelings are named.
 
@@ -63,7 +63,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** And of Bāhlīka riding-horses, Janārdana gave a hundred thousand—an unsurpassed bridal gift.
 
 **What happens:** The range turns on this move by Kṛṣṇa: “And of Bāhlīka riding-horses, Janārdana gave a hundred thousand—an unsurpassed bridal gift..”
-**Word-by-word:** पृष्ट्यानामपि — a side-horse (gen., pl., f.) + also; even (indecl.) · चाश्वानां — and (indecl.) + mf n. , belonging to a horse, equestrian (gen., pl., f.) · बाह्लिकानां — of a people (gen., pl., f.) · जनार्दनः। — Janārdana; Kṛṣṇa · ददौं — gave (OCR anusvāra) · शतसहस्राख्यं — a hundred (voc., sg., n.) + ‘having a th° names’, of a mountain (nom., sg., n.) · कन्याधनमनुत्तमम् — a girl's property, portion, dowry (nom., sg., n.) + mf n. unsurpassed, incomparably the best or chief, excellent (nom., sg., n.)
+**Word-by-word:** पृष्ट्यानां (gen. pl. m. of पृष्ट्य — of riding-horses) · अपि (indecl. — also) · च (indecl. — And) · अश्वानां (gen. pl. m. of अश्व — horses) · बाह्लिकानां (gen. pl. m. of बाह्लिक — of Bāhlīka) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana) · ददौ (printed ददौं, read ददौ; perf. 3 sg. of √दा — gave) · शतसहस्राख्यं (acc. sg. n. of शतसहस्राख्य — a hundred thousand) · कन्याधनम् (acc. sg. n. of कन्याधन — bridal gift) · अनुत्तमम् (acc. sg. n. of अनुत्तम — unsurpassed)
 
 **Imagery, sound & craft:** Sound and motion dominate: “And of Bāhlīka riding-horses, Janārdana gave a hundred thousand—an unsurpassed bridal gift.” — wheels and speed organize the field of action.
 
@@ -78,7 +78,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** And of the finest worked and unworked gold, gleaming like fire, the Dāśārha Janārdana bestowed ten manloads.
 
 **What happens:** What changes belongs to Kṛṣṇa: “And of the finest worked and unworked gold, gleaming like fire, the Dāśārha Janārdana bestowed ten….”
-**Word-by-word:** कृताकृतस्य — done and not done, done in part but not completed (gen., sg., m.) · कनकस्याग्निवर्चसः। — gold (gen., sg., m.) + of a teacher of the Purāṇa s (voc., pl., m.) · ददौ — gave · दश — ten · जनार्दनः — Janārdana; Kṛṣṇa
+**Word-by-word:** कृताकृतस्य (gen. sg. n. of कृताकृत — worked and unworked) · मुख्यस्य (gen. sg. n. of मुख्य — finest) · कनकस्य (gen. sg. n. of कनक — gold) · अग्निवर्चसः (gen. sg. n. of अग्निवर्चस् — gleaming like fire) · मनुष्यभारान् (acc. pl. m. of मनुष्यभार — manloads) · दाशार्हः (printed दाशाहों, read दाशार्हः; nom. sg. m. of दाशार्ह — the Dāśārha) · ददौ (perf. 3 sg. of √दा — bestowed) · दश (indecl. — ten) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana)
 
 **Imagery, sound & craft:** The image is material rather than ornamental: “And of the finest worked and unworked gold, gleaming like fire, the Dāśārha Janārdana bestowed ten…”; the fire is tactile—appetite, tongue and furnace at once.
 
@@ -93,7 +93,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** And of war-elephants in full musth, oozing ichor in three streams, resembling mountain peaks and never turning back in battle,
 
 **What happens:** Here the narrator narrows to the forest: “And of war-elephants in full musth, oozing ichor in three streams, resembling mountain peaks and never….”
-**Word-by-word:** गजानां — an elephant (gen., pl., f.) · तु — but (indecl.) · प्रभिन्नानां — split asunder, cleft, broken, pierced, opened (gen., pl., f.) · त्रिधा — in three ways · प्रसखवतां — before (indecl.) + a friend, companion (voc., sg., m.) + an affix added to words to imply likeness or resemblance, and generally translatable by… (acc., nominal derivative, participle) · मदम्। — hilarity, rapture, excitement, inspiration, intoxication, etc. etc (nom., sg., n.) · गिरिकूटनिकाशानां — the summit of a mountain (voc., sg., n.) + horizon, range of sight, proximity (gen., pl., f.) · समरेष्वनिवर्तिनाम् — battle (loc., pl., m.) + not turning back, brave, not returning (gen., pl., f.)
+**Word-by-word:** गजानां (gen. pl. m. of गज — of war-elephants) · तु (indecl. — And) · प्रभिन्नानां (gen. pl. m. of प्रभिन्न — in full musth) · त्रिधा (indecl. — in three streams) · प्रस्रवतां (printed प्रसखवतां, read प्रस्रवतां; pres. part. gen. pl. m. of प्र + √स्रु — oozing) · मदम् (acc. sg. m. of मद — ichor) · गिरिकूटनिकाशानां (gen. pl. m. of गिरिकूटनिकाश — resembling mountain peaks) · समरेषु (loc. pl. m. of समर — in battle) · अनिवर्तिनाम् (gen. pl. m. of अनिवर्तिन् — never turning back)
 
 **Imagery, sound & craft:** The visible field is organized by contrast: “And of war-elephants in full musth, oozing ichor in three streams, resembling mountain peaks and never…” — the forest is presented as living inventory, not backdrop.
 
@@ -108,7 +108,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** caparisoned, hung with resonant bells, handsome, decked with gold garlands, and mounted by skilled mahouts—a thousand did he give, fond of bold deeds:
 
 **What happens:** The action begins with Kṛṣṇa/Janārdana: “caparisoned, hung with resonant bells, handsome, decked with gold garlands, and mounted by skilled mahouts—a thousand….”
-**Word-by-word:** पट्टघण्टानां — a slab, tablet (voc., participle, sg.) + a bell (gen., pl., f.) · हेममालिनाम्। — garlanded or adorned with g° (gen., pl., f.) · हस्त्यारोहैरुपेतानां — an el° -rider, el° -driver (instr., pl., m.) + one who has come near or approached, one who has betaken himself to, approached , arrived… (gen., pl., f.) · सहस्रं — thousand · साहसप्रियः — over-hasty, precipitate, rash, inconsiderate, foolhardy (voc., sg., n.) + प्रियाल See under √ 1. प्री below (nom., sg., m.)
+**Word-by-word:** कृप्तानां (printed क्ुप्तानां, read कृप्तानां; gen. pl. m. of कृप्त — caparisoned) · पट्टघण्टानां (gen. pl. m. of पट्टघण्ट — hung with resonant bells) · चारूणां (gen. pl. m. of चारु — handsome) · हेममालिनाम् (gen. pl. m. of हेममालिन् — decked with gold garlands) · हस्त्यारोहैः (instr. pl. m. of हस्त्यारोह — by skilled mahouts) · उपेतानां (gen. pl. m. of उपेत — mounted) · सहस्रं (acc. sg. n. of सहस्र — a thousand) · साहसप्रियः (nom. sg. m. of साहसप्रिय — fond of bold deeds)
 
 **Imagery, sound & craft:** The verse measures the scene bodily: “caparisoned, hung with resonant bells, handsome, decked with gold garlands, and mounted by skilled mahouts—a thousand…” — objects are counted before feelings are named.
 
@@ -123,7 +123,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Rāma, the plow-wielder, delighted and honoring the new alliance, gave these to Pārtha as his wedding-hand gift.
 
 **What happens:** The field of choices tightens around Balarāma: “Rāma, the plow-wielder, delighted and honoring the new alliance, gave these to Pārtha as his wedding-hand….”
-**Word-by-word:** पाणिग्रहणिकं — relating to marriage, nuptial (nom., sg., n.) · ददौं — gave (OCR anusvāra) · पार्थाय — Pārtha; son of Pṛthā, Arjuna (dat., sg., m.) · लाङ्गली। — ploughman; Balarāma (nom., sg., f.) · प्रीयमाणो — being pleased · हलधरः — plough-holder; Balarāma (nom., sg., m.) · संबन्धं — binding or joining together, close connection or union or association, conjunction… (nom., sg., n.) · प्रति — toward
+**Word-by-word:** रामः (nom. sg. m. of राम — Rāma) · पाणिग्रहणिकं (acc. sg. n. of पाणिग्रहणिक — wedding-hand gift) · ददौ (printed ददौं, read ददौ; perf. 3 sg. of √दा — gave) · पार्थाय (dat. sg. m. of पार्थ — to Pārtha) · लाङ्गली (nom. sg. m. of लाङ्गलिन् — the plow-wielder) · प्रीयमाणः (pres. part. middle nom. sg. m. of √प्री — delighted) · हलधरः (nom. sg. m. of हलधर — the plow-holder) · संबन्धं (acc. sg. m. of संबन्ध — the new alliance) · प्रति (indecl. — toward) · मानयन् (pres. part. caus. nom. sg. m. of √मान् — honoring)
 
 **Imagery, sound & craft:** The image turns quantity into pressure: “Rāma, the plow-wielder, delighted and honoring the new alliance, gave these to Pārtha as his wedding-hand…”; objects are counted before feelings are named.
 
@@ -138,7 +138,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** That mighty flood of wealth and gems—with garments and blankets for its foam, great elephants for its crocodiles, and banners for its swirling water-weeds—
 
 **What happens:** The verse tracks the forest through consequence: “That mighty flood of wealth and gems—with garments and blankets for its foam, great elephants for….”
-**Word-by-word:** स — he · महाधनरत्नौघो — great spoil or booty (voc., sg., n.) + gem; treasure (voc., sg., n.) + flood, stream, rapid flow of water (nom., sg., m.) · वखकम्बलफेनवान्। — the 3rd semivowel (indecl.) + the second consonant of the alphabet (voc., sg., n.) + mn. , a woollen blanket or cloth or upper garment (voc., sg., n.) + frothy, foaming (nom., sg., m.) · महागजमहाग्राहः — a gr° elephant (voc., sg., m.) + a gr° shark (nom., sg., m.)
+**Word-by-word:** स (nom. sg. m. of तद् — That) · महाधनरत्नौघः (nom. sg. m. of महाधनरत्नौघ — mighty flood of wealth and gems) · वस्त्रकम्बलफेनवान् (printed वखकम्बलफेनवान्, read वस्त्रकम्बलफेनवान्; nom. sg. m. of वस्त्रकम्बलफेनवत् — with garments and blankets for its foam) · महागजमहाग्राहः (nom. sg. m. of महागजमहाग्राह — with great elephants for its crocodiles) · पताकाशैवलाकुलः (printed पताकारैवलाकुलः, read पताकाशैवलाकुलः; nom. sg. m. of पताकाशैवलाकुल — with banners for its swirling water-weeds)
 
 **Imagery, sound & craft:** Here the physical detail is diagnostic: “That mighty flood of wealth and gems—with garments and blankets for its foam, great elephants for…” — the forest is presented as living inventory, not backdrop.
 
@@ -153,7 +153,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** brimming over and immense in value, poured into the ocean of the Pāṇḍavas, filling what was already full and bringing grief to their foes.
 
 **What happens:** A small but decisive motion belongs to Kṛṣṇa/Janārdana: “brimming over and immense in value, poured into the ocean of the Pāṇḍavas, filling what was….”
-**Word-by-word:** पाण्डुसागरमाविद्धः — yellowish white, white, pale (nom., sg., n.) + the ocean (nom., sg., n.) + to address, invite (nom., sg., m.) · प्रविवेश — before (indecl.) + 1. बेशति , to go (pres., sg., active) · महाधनः। — great spoil or booty (nom., sg., m.)
+**Word-by-word:** पाण्डुसागरम् (acc. sg. m. of पाण्डुसागर — the ocean of the Pāṇḍavas) · आविद्धः (pp. nom. sg. m. of आ + √व्यध् — poured) · प्रविवेश (perf. 3 sg. of प्र + √विश् — entered) · महाधनः (nom. sg. m. of महाधन — immense in value) · पूर्णम् (acc. sg. n. of पूर्ण — what was already full) · आपूरयन् (pres. part. caus. nom. sg. m. of आ + √पृ — filling) · तेषां (gen. pl. m. of तद् — their) · द्विषच्छोकावहः (nom. sg. m. of द्विषच्छोकावह — bringing grief to their foes) · अभवत् (imperf. 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** The surface detail carries the stakes: “brimming over and immense in value, poured into the ocean of the Pāṇḍavas, filling what was…” — the human voice carries what weapons cannot.
 
@@ -168,7 +168,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Dharma-king Yudhiṣṭhira accepted all of that wealth and honored those great chariot-warriors of the Vṛṣṇis and Andhakas.
 
 **What happens:** The scene advances as Yudhiṣṭhira speaks or acts: “Dharma-king Yudhiṣṭhira accepted all of that wealth and honored those great chariot-warriors of the Vṛṣṇis and….”
-**Word-by-word:** प्रतिजग्राह — accepted · तत्सर्वं — he f. she n. it, that, this , etc (indecl.) + completely (indecl.) · धर्मराजो — ‘king of justice’, of Yama (voc., pl., m.) · युधिष्ठिरः। — Yudhiṣṭhira · पूजयामास — honored · तांश्चैव — he f. she n. it, that, this , etc (acc., pl., m.) + and (nom., sg., f.) + indeed (indecl.) · वृष्ण्यन्धकमहारथान् — manly, vigorous, powerful, strong, mighty, great (loc., sg., n.) + blind (voc., sg., n.) + a gr° chariot (acc., pl., m.)
+**Word-by-word:** प्रतिजग्राह (perf. 3 sg. of प्रति + √ग्रह् — accepted) · तत् (acc. sg. n. of तद् — all) · सर्वं (acc. sg. n. of सर्व — of that wealth) · धर्मराजः (nom. sg. m. of धर्मराज — Dharma-king) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · पूजयामास (perf. 3 sg. of √पूज् (caus.) — honored) · तान् (acc. pl. m. of तद् — those) · च (indecl. — and) · एव (indecl. — also) · वृष्ण्यन्धकमहारथान् (acc. pl. m. of वृष्ण्यन्धकमहारथ — great chariot-warriors of the Vṛṣṇis and Andhakas)
 
 **Imagery, sound & craft:** Motion gives the picture its force: “Dharma-king Yudhiṣṭhira accepted all of that wealth and honored those great chariot-warriors of the Vṛṣṇis and…”; wheels and speed organize the field of action.
 
@@ -183,7 +183,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** United together, those noble foremost Kurus, Vṛṣṇis, and Andhakas sported like virtuous souls in the abode of the immortals.
 
 **What happens:** The register shifts through Kṛṣṇa/Janārdana: “United together, those noble foremost Kurus, Vṛṣṇis, and Andhakas sported like virtuous souls in the abode….”
-**Word-by-word:** ते — they; those · समेता — come together, assembled, joined, united (nom., sg., f.) · महात्मानः — high-souled ones · कुरुवृष्ण्यन्धकोत्तमाः। — of a people of India and of their country (m.) + वृष्णि॑ or वृ॑ष्णि , mfn. manly, strong, powerful, mighty (acc., du., m.) + blind (nom., sg., f.) + uppermost, highest, chief (voc., pl., m.) · नराः — a man, a male, a person , etc. etc (nom., pl., m.) · सुकृतिनो — well-doing, good or correct conduct (gen., sg., n.) · यथा — as; how
+**Word-by-word:** ते (nom. pl. m. of तद् — those) · समेताः (printed समेता, read समेताः; nom. pl. m. of समेत — United) · महात्मानः (nom. pl. m. of महात्मन् — noble) · कुरुवृष्ण्यन्धकोत्तमाः (nom. pl. m. of कुरुवृष्ण्यन्धकोत्तम — foremost Kurus, Vṛṣṇis, and Andhakas) · विजहुर (perf. 3 pl. of वि + √हा — sported) · अमरावासे (loc. sg. m. of अमरावास — in the abode of the immortals) · नराः (nom. pl. m. of नर — souls) · सुकृतिनः (nom. pl. m. of सुकृतिन् — virtuous) · यथा (indecl. — like)
 
 **Imagery, sound & craft:** The scene is built from countable things: “United together, those noble foremost Kurus, Vṛṣṇis, and Andhakas sported like virtuous souls in the abode…” — the exchange itself is the action.
 
@@ -198,7 +198,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Here and there, amid loud cheers and the lively sounds of music and clapping, the Kurus and Vṛṣṇis reveled as befitted each and as affection prompted.
 
 **What happens:** The argument is carried by Kṛṣṇa/Janārdana: “Here and there, amid loud cheers and the lively sounds of music and clapping, the Kurus….”
-**Word-by-word:** तत्रतत्र — there (indecl.) + there (indecl.) · महानादैरुत्कृष्टतलनादितैः। — a loud sound, l° cry, roaring, bellowing (instr., pl., n.) + drawn up or out (voc., sg., n.) + surface, level, flat roof , etc (voc., sg., n.) + made to resound (instr., nominal derivative, participle) · यथायोगं — as is fit, acc° to circumstances, acc° to requirements (indecl.) · यथाप्रीति — according to affection · कुरुवृष्णयः — of a people of India and of their country (m.) + वृष्णि॑ or वृ॑ष्णि , mfn. manly, strong, powerful, mighty (nom., pl., m.)
+**Word-by-word:** तत्रतत्र (indecl. — Here and there) · महानादैः (instr. pl. m. of महानाद — amid loud cheers) · उत्कृष्टतलनादितैः (instr. pl. m. of उत्कृष्टतलनादित — with the lively sounds of music and clapping) · यथायोगं (indecl. — as befitted each) · यथाप्रीति (indecl. — as affection prompted) · विजह्हः (perf. 3 pl. of वि + √हा — reveled) · कुरुवृष्णयः (nom. pl. m. of कुरुवृष्णि — the Kurus and Vṛṣṇis)
 
 **Imagery, sound & craft:** The verse gives the object a history: “Here and there, amid loud cheers and the lively sounds of music and clapping, the Kurus…” — the exchange itself is the action.
 
@@ -213,7 +213,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Having thus enjoyed themselves for many days, those heroes of supreme valor, honored by the Kurus, set out again toward Dvāravatī.
 
 **What happens:** The scene does not pause; Kṛṣṇa/Janārdana moves: “Having thus enjoyed themselves for many days, those heroes of supreme valor, honored by the Kurus….”
-**Word-by-word:** एवमुत्तमवीर्यास्ते — thus, in this way, in such a manner, such (indecl.) + a particle of doubt or deliberation (nom., nominal derivative, participle) + unmanly, weak (nom., sg., f.) + Ah! Oh! etc (sg., middle) · दिवसान्बहून्। — heaven (acc., pl., m.) + mf n. much, many, frequent, abundant, numerous, great or considerable in quantity , , etc. etc (acc., pl., m.) · पूजिताः — honored · कुरुभिर्जम्मुः — of a people of India and of their country (instr., pl., m.) + the 3rd palatal letter (nom., sg., n.) + a bond (nom., sg., m.) · पुनर्द्धारवतीं — back, home, in an opposite direction, etc. etc (indecl.) + mf n. holding, supporting, containing (voc., sg., n.) + an affix added to words to imply likeness or resemblance, and generally translatable by… (acc., sg., f.) · प्रति — toward
+**Word-by-word:** एवम् (indecl. — Having thus) · उत्तमवीर्याः (nom. pl. m. of उत्तमवीर्य — heroes of supreme valor) · ते (nom. pl. m. of तद् — those) · विहत्य (gerund of वि + √हा — spent) · दिवसान् (acc. pl. m. of दिवस — days) · बहून् (acc. pl. m. of बहु — many) · पूजिताः (pp. nom. pl. m. of √पूज् — honored) · कुरुभिः (instr. pl. m. of कुरु — by the Kurus) · जग्मुः (printed जम्मुः, read जग्मुः; perf. 3 pl. of √गम् — set out) · पुनः (indecl. — again) · द्वारवतीं (printed द्धारवतीं, read द्वारवतीं; acc. sg. f. of द्वारवती — toward Dvāravatī) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** The image keeps its cost in sight: “Having thus enjoyed themselves for many days, those heroes of supreme valor, honored by the Kurus…”; affection is staged in touch and recognition.
 
@@ -228,7 +228,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Placing Rāma at their head, the great chariot-warriors of the Vṛṣṇis and Andhakas departed, taking with them radiant jewels gifted by the foremost Kurus.
 
 **What happens:** The record fixes Balarāma at this point: “Placing Rāma at their head, the great chariot-warriors of the Vṛṣṇis and Andhakas departed, taking with….”
-**Word-by-word:** पुरस्कृत्य — honoring; placing in front · युर्वृष्ण्यन्धकमहारथाः। — to separate, keep or drive away, ward off , exclude or protect from (nom., sg., f.) + वृष्णि॑ or वृ॑ष्णि , mfn. manly, strong, powerful, mighty (acc., du., m.) + blind (voc., sg., n.) + a gr° chariot (voc., pl., m.) · रत्नान्यादाय — gem; treasure (nom., pl., m.) + eating, feeding (dat., sg., m.) · दत्तानि — protected (nom., nominal derivative, participle)
+**Word-by-word:** रामं (acc. sg. m. of राम — Rāma) · पुरस्कृत्य (gerund of पुरस् + √कृ — Placing at their head) · ययुः (printed युर्, read ययुः; perf. 3 pl. of √या — departed) · वृष्ण्यन्धकमहारथाः (nom. pl. m. of वृष्ण्यन्धकमहारथ — the great chariot-warriors of the Vṛṣṇis and Andhakas) · रत्नानि (acc. pl. n. of रत्न — jewels) · आदाय (gerund of आ + √दा — taking with them) · शुभ्राणि (acc. pl. n. of शुभ्र — radiant) · दत्तानि (pp. acc. pl. n. of √दा — gifted) · कुरुसत्तमैः (instr. pl. m. of कुरुसत्तम — by the foremost Kurus)
 
 **Imagery, sound & craft:** The detail is chosen for position as much as beauty: “Placing Rāma at their head, the great chariot-warriors of the Vṛṣṇis and Andhakas departed, taking with…” — wheels and speed organize the field of action.
 
@@ -243,7 +243,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Then mighty Rāma honored and embraced his sister Subhadrā, and speaking to Draupadī, entrusted her as a sacred charge into her care.
 
 **What happens:** The step belongs to Balarāma, not to fate alone: “Then mighty Rāma honored and embraced his sister Subhadrā, and speaking to Draupadī, entrusted her as….”
-**Word-by-word:** संपूज्य — honoring · परिष्वज्य — embracing · स्वसां — = स्वसृ (acc., sg., f.) · तदा। — then · न्यासेति — putting down or in, placing, fixing, inserting, applying, impressing, drawing, painting… (voc., sg., m.) + इत्यै॑ See √ इ above (indecl.) · द्रौपदीमुक्त्वा — Draupadī (acc., sg., f.) + to speak, say, tell, utter, announce, declare, mention, proclaim, recite, describe , etc. etc · परिधाय — train, retinue (voc., sg., m.) · महाबलः — greatly strong
+**Word-by-word:** रामः (nom. sg. m. of राम — Rāma) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · संपूज्य (gerund of सम् + √पूज् — honored) · परिष्वज्य (gerund of परि + √स्वज् — embraced) · स्वसां (acc. sg. f. of स्वसृ — his sister) · तदा (indecl. — Then) · न्यास (acc. sg. m. of न्यास — as a sacred charge) · इति (indecl. — thus) · द्रौपदीम् (acc. sg. f. of द्रौपदी — to Draupadī) · उक्त्वा (gerund of √वच् — speaking) · परिधाय (gerund of परि + √धा — entrusted into her care) · महाबलः (nom. sg. m. of महाबल — mighty)
 
 **Imagery, sound & craft:** The verse makes a body or element speak: “Then mighty Rāma honored and embraced his sister Subhadrā, and speaking to Draupadī, entrusted her as…” — wheels and speed organize the field of action.
 
@@ -258,7 +258,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Bowing to the feet of his paternal aunt, he then departed; and at that time delighted Pṛthā duly honored him in return.
 
 **What happens:** A relation is redrawn by Kuntī: “Bowing to the feet of his paternal aunt, he then departed.”
-**Word-by-word:** पितृष्वसायाश्चवरणावभिवाद्य — father; ancestor (loc., pl., m.) + to be, live, exist, be present (imperf., sg., middle) + Ah! Oh! etc (indecl.) + and (indecl.) + a rampart, mound (acc., du., m.) + to be respectfully saluted (voc., sg., n.) · ययौ — went · तदा। — then · तस्मिन्काले — he f. she n. it, that, this , etc (loc., sg., n.) + in time, seasonably (indecl.) · पृथा — Pṛthā; Kuntī · प्रीता — pleased, delighted, satisfied, joyful, glad (nom., nominal derivative, participle) · पूजयामास — honored · तं — him; it · तथा — thus
+**Word-by-word:** पितृष्वसायाः (gen. sg. f. of पितृष्वसृ — of his paternal aunt) · चरणौ (acc. du. m. of चरण — feet) · अभिवाद्य (gerund of अभि + √वद् — Bowing to) · ययौ (perf. 3 sg. of √या — departed) · तदा (indecl. — then) · तस्मिन् (loc. sg. m. of तद् — that) · काले (loc. sg. m. of काल — time) · पृथा (nom. sg. f. of पृथा — Pṛthā) · प्रीता (pp. nom. sg. f. of √प्री — delighted) · पूजयामास (perf. 3 sg. of √पूज् (caus.) — honored) · तं (acc. sg. m. of तद् — him) · तथा (indecl. — duly in return)
 
 **Imagery, sound & craft:** The sensory frame is directional: “Bowing to the feet of his paternal aunt, he then departed” — arrows make architecture as readily as wounds.
 
@@ -273,7 +273,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Supremely revered by the Pārthas and the citizens, that Vṛṣṇi hero Rāma journeyed to Dvāravatī accompanied by the Vṛṣṇis.
 
 **What happens:** The pressure becomes visible through Balarāma: “Supremely revered by the Pārthas and the citizens, that Vṛṣṇi hero Rāma journeyed to Dvāravatī accompanied….”
-**Word-by-word:** स — he · वृष्णिवीरः — manly, vigorous, powerful, strong, mighty, great (loc., sg., n.) + a man, a brave or eminent man, hero, chief , etc. etc (nom., sg., m.) · पार्थैश्च — Pārtha; son of Pṛthā, Arjuna (instr., pl., n.) + and (indecl.) · पौरैश्च — and citizens · ययौ — went · द्वारवतीं — ‘many-gated’ (acc., sg., f.) · वृष्णिभिः — वृष्णि॑ or वृ॑ष्णि , mfn. manly, strong, powerful, mighty (instr., pl., n.) · सह — with
+**Word-by-word:** स (nom. sg. m. of तद् — that) · वृष्णिवीरः (nom. sg. m. of वृष्णिवीर — Vṛṣṇi hero) · पार्थैः (instr. pl. m. of पार्थ — by the Pārthas) · च (indecl. — and) · पौरैः (instr. pl. m. of पौर — by the citizens) · च (indecl. — and) · परमार्चितः (printed परमार्थितः, read परमार्चितः; pp. nom. sg. m. of परमार्चित — Supremely revered) · ययौ (perf. 3 sg. of √या — journeyed) · द्वारवतीं (acc. sg. f. of द्वारवती — to Dvāravatī) · रामः (nom. sg. m. of राम — Rāma) · वृष्णिभिः (instr. pl. m. of वृष्णि — by the Vṛṣṇis) · सह (indecl. — accompanied) · संयुतः (pp. nom. sg. m. of सम् + √युज् — accompanied)
 
 **Imagery, sound & craft:** The picture depends on adjacency: “Supremely revered by the Pārthas and the citizens, that Vṛṣṇi hero Rāma journeyed to Dvāravatī accompanied…” — the city is choreographed as a ritual surface.
 
@@ -288,7 +288,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** Vāsudeva, however, remained right there in the lovely city of Śakraprastha with the high-souled Pārtha, O Bhārata—delighting for thirty-four days and nights, the mighty Lord.
 
 **What happens:** The episode’s logic requires this from Kṛṣṇa: “Vāsudeva, however, remained right there in the lovely city of Śakraprastha with the high-souled Pārtha, O….”
-**Word-by-word:** वासुदेवस्तु — Vāsudeva; Kṛṣṇa (nom., sg., m.) + but (indecl.) · पार्थेन — by Pārtha · तत्रैव — there itself · सह — with · भारत। — O Bhārata · महाबलः। — greatly strong · उवास — of 2nd (pres., sg., active) · नगरे — city/town (acc., du., f.) · शक्रप्रस्थे — of ancient Delhi (voc., du., n.) · महात्मना — by the high-souled one
+**Word-by-word:** वासुदेवः (nom. sg. m. of वासुदेव — Vāsudeva) · तु (indecl. — however) · पार्थेन (instr. sg. m. of पार्थ — with Pārtha) · तत्र (indecl. — there) · एव (indecl. — right) · सह (indecl. — with) · भारत (voc. sg. m. of भारत — O Bhārata) · चतुस्त्रिंशदहोरात्रं (printed चतुख्खरिंशदहोरात्रं, read चतुस्त्रिंशदहोरात्रं; acc. sg. n. of चतुस्त्रिंशदहोरात्र — for thirty-four days and nights) · रममाणः (pres. part. middle nom. sg. m. of √रम् — delighting) · महाबलः (nom. sg. m. of महाबल — the mighty Lord) · उवास (perf. 3 sg. of √वस् — remained) · नगरे (loc. sg. n. of नगर — city) · रम्ये (loc. sg. n. of रम्य — lovely) · शक्रप्रस्थे (loc. sg. n. of शक्रप्रस्थ — Śakraprastha) · महात्मना (instr. sg. m. of महात्मन् — with the high-souled)
 
 **Imagery, sound & craft:** The image is both instrument and threat: “Vāsudeva, however, remained right there in the lovely city of Śakraprastha with the high-souled Pārtha, O…” — the city is choreographed as a ritual surface.
 
@@ -303,7 +303,7 @@ Kṛṣṇa adds mules, trained attendants, a hundred thousand Bāhlīka horses,
 **Translation:** That far-famed hero roamed the banks of the Yamunā on the hunt, piercing deer and boars as he sported together with the diadem-decked Arjuna.
 
 **What happens:** A boundary is crossed by Arjuna: “That far-famed hero roamed the banks of the Yamunā on the hunt, piercing deer and boars….”
-**Word-by-word:** व्यचरद्यमुनातीरे — to go, approach (nom., sg., f.) + or अ॑-चरत् mfn. immovable (voc., sg., m.) + Yamunā (nom., sg., f.) + bank; shore (nom., du., n.) · मृगयां — of a demon conquered by Indra (acc., sg., f.) · स — he · महायशाः। — of great fame · रेमे — rejoiced/dwelt · किरीटिना — by the crowned one
+**Word-by-word:** व्यचरत् (imperf. 3 sg. of वि + √चर् — roamed) · यमुनातीरे (loc. sg. m. of यमुनातीर — the banks of the Yamunā) · मृगयां (acc. sg. f. of मृगया — on the hunt) · स (nom. sg. m. of तद् — That) · महायशाः (nom. sg. m. of महायशस् — far-famed hero) · मृगान् (acc. pl. m. of मृग — deer) · विध्यन् (pres. part. nom. sg. m. of √व्यध् — piercing) · वराहान् (acc. pl. m. of वराह — boars) · च (indecl. — and) · रेमे (perf. 3 sg. middle of √रम् — sported) · सार्धं (indecl. — together) · किरीटिना (instr. sg. m. of किरीटिन् — with the diadem-decked Arjuna)
 
 **Imagery, sound & craft:** The verse holds an object long enough to interpret it: “That far-famed hero roamed the banks of the Yamunā on the hunt, piercing deer and boars…” — the forest is presented as living inventory, not backdrop.
 

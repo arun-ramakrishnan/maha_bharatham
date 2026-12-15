@@ -19,7 +19,7 @@ The first step, at 1.249.81, is the narration — “all the creatures who dwelt
 
 **What happens:** The verse (1.249.81) shows the narration in action — “Seeing Khāṇḍava ablaze, all the creatures who dwelt there” — in the circumstance “Seeing Khāṇḍava ablaze, all the creatures who dwelt there exerted their utmost effort to extinguish …”.
 
-**Word-by-word:** प्रदीप्तं (f. light (acc. sg.)) · खाण्डवं (the Khāṇḍava forest) · दृष्ट्रा (having seen) · ये (who (pl.)) · स्युस्तत्र (they would be there) · निवासिनः (down / in + or (nom. sg.) + our / us) · परमं (supreme (acc. sg.)) · यत्नमातिष्ठन्पावकस्य (they took pains + of Pāvaka (Agni)) · प्रशान्तये (for calming (dat.))
+**Word-by-word:** प्रदीप्तम् (pp. acc. sg. n. of प्र + √दीप् — ablaze) · खाण्डवम् (acc. sg. n. — the Khāṇḍava forest) · दृष्ट्वा (printed दृष्ट्रा; gerund of √दृश् — having seen) · ये (nom. pl. m. of यद् — who) · स्युः (printed स्युस्तत्र; opt. 3 pl. of √अस् — would be) · तत्र (indecl. — there) · निवासिनः (nom. pl. m. of निवासिन् — inhabitants) · परमम् (acc. sg. m. of परम — utmost) · यत्नम् (acc. sg. m. — effort) · आतिष्ठन् (printed यत्नमातिष्ठन्; imperfect 3 pl. of आ + √स्था — exerted) · पावकस्य (gen. sg. m. of पावक — of the Fire) · प्रशान्तये (dat. sg. f. of प्रशान्ति — for extinguishing)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.249.81 at “extinguish the Fire”: the burning itself carries the verse's sensory weight.
 
@@ -35,7 +35,7 @@ The first step, at 1.249.81, is the narration — “all the creatures who dwelt
 
 **What happens:** Narration carries 1.249.82: the narration — “Enraged elephants in hundreds and thousands swiftly drew up” — with the circumstance “Enraged elephants in hundreds and thousands swiftly drew up water in their trunks and sprayed …” setting the stage.
 
-**Word-by-word:** करैस्तु (uncertain) · करिणः (elephants (nom. pl.)) · शीघ्रं (quickly) · जलमादाय (f. N. of a river (acc. sg.) + having taken) · सत्वराः (swift (pl.)) · सिषिचुः (they sprinkled) · पावकं (Pāvaka (Agni)) · क्रुद्धाः (enraged (nom. pl.)) · शतशोऽथ (then by hundreds) · सहस्रशः (by thousands)
+**Word-by-word:** करैः (printed करैस्तु; instr. pl. m. of कर — with trunks) · तु (indecl. — but) · करिणः (nom. pl. m. of करिन् — elephants) · शीघ्रम् (indecl. — quickly) · जलम् (acc. sg. n. — water) · आदाय (gerund of आ + √दा — having taken) · सत्वराः (nom. pl. m. — swift) · सिषिचुः (perfect 3 pl. of √सिच् — sprinkled) · पावकम् (acc. sg. m. — Pāvaka, Agni) · क्रुद्धाः (pp. nom. pl. m. of √क्रुध् — enraged) · शतशः (indecl. — by hundreds) · अथ (indecl. — then) · सहस्रशः (indecl. — by thousands)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.249.82 at “upon the Fire”: the burning itself carries the verse's sensory weight.
 
@@ -51,7 +51,7 @@ The first step, at 1.249.81, is the narration — “all the creatures who dwelt
 
 **What happens:** 1.249.83 is narrated action rather than speech: “Then multi-headed Nāgas, blinded with fury, hastily poured continuous”, unfolding as “Then multi-headed Nāgas, blinded with fury, hastily poured continuous torrents of water from their hoods …”.
 
-**Word-by-word:** बहुशीर्षास्ततो (uncertain) · नागाः (the serpents) · शिरोभिर्जलसन्ततिम् (uncertain) · मुमुचुः (uncertain) · पावकाभ्याशे (near the fire (loc.)) · सत्वराः (swift (pl.)) · क्रोधमूर्च्छडताः (uncertain)
+**Word-by-word:** बहुशीर्षाः (printed बहुशीर्षास्ततो; nom. pl. m. of बहुशीर्ष — many-headed) · ततः (indecl. — then) · नागाः (nom. pl. m. — serpents) · शिरोभिः (instr. pl. n. of शिरस् — with heads) · जलसन्ततिम् (acc. sg. f. of जलसन्तति — continuous stream of water) · मुमुचुः (perfect 3 pl. of √मुच् — released) · पावकाभ्याशे (loc. sg. m. — near the fire) · सत्वराः (nom. pl. m. — hastily) · क्रोधमूर्च्छिताः (printed क्रोधमूर्च्छडताः; pp. nom. pl. m. — blinded with fury)
 
 **Imagery, sound & craft:** 1.249.83 paints with “torrents of water from their hoods near the”; the water there is the verse's visual anchor.
 
@@ -67,7 +67,7 @@ The first step, at 1.249.81, is the narration — “all the creatures who dwelt
 
 **What happens:** Narration carries 1.249.84: the narration — “In the same way, other creatures with diverse weapons” — with the circumstance “In the same way, other creatures with diverse weapons and exertions swiftly brought the Fire …” setting the stage.
 
-**Word-by-word:** तथैवान्यानि (that + indeed + like (acc. pl.) + which (n. pl.)) · सत्वानि (beings (acc.)) · नानाप्रहरणोद्यमैः (with raised efforts of various weapons (instr. pl.)) · विलयं (destruction / dissolution (acc.)) · पावकं (Pāvaka (Agni)) · शीघ्रमनयन्भरतर्षभ (uncertain)
+**Word-by-word:** तथा (indecl. — so) · एव (indecl. — indeed) · अन्यानि (nom./acc. pl. n. of अन्य — other) · सत्वानि (acc. pl. n. of सत्त्व — beings) · नानाप्रहरणोद्यमैः (instr. pl. m. of नानाप्रहरणोद्यम — with various weapons and exertions) · विलयम् (acc. sg. m. of विलय — destruction) · पावकम् (acc. sg. m. — Pāvaka, Agni) · शीघ्रम् (indecl. — swiftly) · अनयन् (printed शीघ्रमनयन्भरतर्षभ; imperfect 3 pl. of √नी — brought) · भरतर्षभ (voc. sg. m. — O bull of the Bhāratas)
 
 **Imagery, sound & craft:** 1.249.84 paints with “brought the Fire to extinction, O bull of”; the fire there is the verse's visual anchor.
 
@@ -83,7 +83,7 @@ The first step, at 1.249.81, is the narration — “all the creatures who dwelt
 
 **What happens:** Narration carries 1.249.85: the narration — “In this manner, though blazing up again and again” — with the circumstance “In this manner, though blazing up again and again, the bearer of oblations was extinguished …” setting the stage.
 
-**Word-by-word:** अनेन (by this) · तु (but / indeed) · प्रकारेण (forth / very + binding (loc. sg.) + the cerebral nasal) · भूयोभूयश्च (and again and again) · प्रज्वलन् (blazing) · सप्तकृत्वः (m. N. of a being reckoned among the Viśve Devāḥ you (pl.)) · प्रशमितः (forth / very + n. labour (than / from (abl.))) · खाण्डवे (in Khāṇḍava (loc.)) · हव्यवाहनः (the oblation-carrier (Agni))
+**Word-by-word:** अनेन (instr. sg. n. of इदम् — by this) · तु (indecl. — but) · प्रकारेण (instr. sg. m. of प्रकार — in this manner) · भूयः (indecl. — again) · भूयः (indecl. — and again) · च (indecl. — and) · प्रज्वलन् (pres. part. nom. sg. m. of प्र + √ज्वल् — blazing) · सप्तकृत्वः (indecl. — seven times) · प्रशमितः (pp. nom. sg. m. of प्र + √शम् — extinguished) · खाण्डवे (loc. sg. n. of खाण्डव — in Khāṇḍava) · हव्यवाहनः (nom. sg. m. — bearer of oblations, Agni)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.249.85 at “manner, though blazing up again and again, the”: the burning itself carries the verse's sensory weight.
 

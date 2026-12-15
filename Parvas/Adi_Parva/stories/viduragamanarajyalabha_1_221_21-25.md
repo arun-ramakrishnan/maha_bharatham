@@ -18,7 +18,7 @@ Karṇa concludes that the Pāṇḍavas should be enjoyed only after conquest b
 
 **What happens:** The range narrows to Karṇa’s rejection of stratagem; Karṇa supplies the action.
 
-**Word-by-word:** **जित्वेमामखिलां** — winning, acquiring गो - and स्वर्-जित् , स्वर्ग - etc (secure stem under the printed inflection) · **भुङ्ग** — a syllable inserted in Sāman s (secure stem under the printed inflection) · **अतो** — a prefix said to imply ‘surprise’, probably a contraction of अति , meaning ‘extraordinary’ (secure stem under the printed inflection) · **जनाधिप** — = °ननाथ (secure stem under the printed inflection)
+**Word-by-word:** तान् (acc. pl. m. of तद् — them) · विक्रमेण (instr. sg. m. — by valor) · जित्वा (gerund of √जि — having conquered) · इमाम् (acc. sg. f. of इदम् — this) · अखिलाम् (acc. sg. f. — entire) · भुङ्क्ष्व (imper. 2 sg. of √भुज् — enjoy; printed भुङ्ग) · मेदिनीम् (acc. sg. f. — earth) · अतः (indecl. — hence) · न (indecl. — not) · अन्यम् (acc. sg. m. of अन्य — other) · प्रपश्यामि (pres. 1 sg. of प्र-√दृश् — I see) · कार्योपायम् (acc. sg. m. — means of action: कार्य + उपाय) · जनाधिप (voc. sg. m. — O lord of men: जन + अधिप)
 
 **Imagery, sound & craft:** The verse works by contrast, setting a hand raised against deceit beside the listening assembly.
 
@@ -34,7 +34,7 @@ Karṇa concludes that the Pāṇḍavas should be enjoyed only after conquest b
 
 **What happens:** The action becomes legible through Karṇa and the royal reception and feast.
 
-**Word-by-word:** **श्रुत्वा** — having heard · **तु** — but · **राधेयवचो** — Rādheya; son of Rādhā, Karṇa (secure stem under the printed inflection) · **धृतराष्ट्रःप्रतापवान्** — Dhṛtarाष्ट्र (secure stem under the printed inflection) · **ततः** — then; thereafter
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — but) · राधेयवचः (acc. sg. n. of राधेयवचस् — Rādheya's words: राधेय + वचस्) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · प्रतापवान् (nom. sg. m. — mighty) · अभिपूज्य (gerund of अभि-√पूज् — having honoured) · ततः (indecl. — then) · पश्चात् (indecl. — afterward) · इदम् (acc. sg. n. of इदम् — this) · वचनम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting vessels of royal food imply the listening assembly.
 
@@ -50,7 +50,7 @@ Karṇa concludes that the Pāṇḍavas should be enjoyed only after conquest b
 
 **What happens:** The action points through Drupada’s household to the practical fact of Drupada’s display of goods and weapons.
 
-**Word-by-word:** **सूतनन्दने** — ‘son of Sūta ’, of Ugra-śravas (secure stem under the printed inflection) · **त्वयि** — in you · **विक्रमसंपन्नमिदं** — the absence of the Krama-pāṭha (secure stem under the printed inflection)
+**Word-by-word:** उपपन्नम् (nom. sg. n. pp. of upa-√पद् — fitting) · महाप्रज्ञे (voc. sg. m. of महाप्रज्ञ — O greatly wise one) · कृतास्त्रे (loc. sg. m. — accomplished in weapons: कृत + अस्त्र) · सूतनन्दने (voc. sg. m. — O son of the sūta: सूत + नन्दन) · त्वयि (loc. sg. of युष्मद् — in you) · विक्रमसंपन्नम् (nom. sg. n. — endowed with valor: विक्रम + संपन्न) · इदम् (nom. sg. n. of इदम् — this) · वचनम् (nom. sg. n. — speech) · ईदृशम् (nom. sg. n. — such)
 
 **Imagery, sound & craft:** gleaming weapons defines the episode’s scale; royal feast keeps it grounded.
 
@@ -66,7 +66,7 @@ Karṇa concludes that the Pāṇḍavas should be enjoyed only after conquest b
 
 **What happens:** The verse follows Bhīṣma into the mythic or royal precedent, letting “Yet once more let Bhīṣma” mark the shift.
 
-**Word-by-word:** **एव** — indeed; just · **तु** — but · **भीष्मश्च** — Bhīṣma (secure stem under the printed inflection) · **द्रोणो** — Droṇa (secure stem under the printed inflection) · **विदुर** — Vidura · **च** — and · **युवां** — in for 1. युव (secure stem under the printed inflection) · **कुरुतं** — ? हस्त्य्-आदि (secure stem under the printed inflection)
+**Word-by-word:** भूयः (indecl. — again) · एव (indecl. — indeed) · तु (indecl. — but) · भीष्मः (nom. sg. m. — Bhīṣma) · च (indecl. — and) · द्रोणः (nom. sg. m. — Droṇa) · विदुरः (nom. sg. m. — Vidura) · एव (indecl. — also) · च (indecl. — and) · युवाम् (nom. du. of युष्मद् — you two) · च (indecl. — and) · कुरुतम् (imper. 2 du. of √कृ — form) · बुद्धिम् (acc. sg. f. — judgment) · भवेत् (opt. 3 sg. of √भू — may be) · या (nom. sg. f. of यद् — which) · नः (gen. pl. of अस्मद् — for us) · सुखोदया (nom. sg. f. — bringing happiness: सुख + उदय)
 
 **Imagery, sound & craft:** The diction makes an old tale entering the hall tactile and the listening assembly audible.
 
@@ -82,7 +82,7 @@ Karṇa concludes that the Pāṇḍavas should be enjoyed only after conquest b
 
 **What happens:** Dhṛtarāṣṭra occupies the foreground while the widening of the royal council supplies the pressure.
 
-**Word-by-word:** **धृतराष्ट्रो** — Dhṛtarाष्ट्र (secure stem under the printed inflection) · **महाराज** — O great king · **मन्त्रयामास** — ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise (secure stem under the printed inflection) · **वै** — indeed · **तदा** — then; at that time
+**Word-by-word:** ततः (indecl. — then) · आनाय्य (gerund of आ-√नी — having summoned) · तान् (acc. pl. m. of तद् — them) · सर्वान् (acc. pl. m. — all) · मन्त्रिणः (acc. pl. m. of मन्त्रिन् — counselors) · सुमहायशाः (nom. sg. m. — of very great renown: सु + महा + यशस्) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · महाराज (voc. sg. m. of महाराजन् — O great king) · मन्त्रयामास (perf. 3 sg. of √मन्त्रय — took counsel) · वै (indecl. — indeed) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The central image is royal feast; the listening assembly frames it for the court.
 

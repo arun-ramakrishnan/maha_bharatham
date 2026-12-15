@@ -31,7 +31,7 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 **What happens:** Then that king says the thing that matters, words lineage: “Then that king spoke these gentle”.
 
-**Word-by-word:** तमुवाचाथ (tam—him / that + uvācā—said + tha—aspirate of the preceding letter) · राजा (king) · स (he / that) · सान्त्वपूर्वमिदं (sāntva—mild + pūrvam—before + idaṃ—this) · वचः (words) · राजा (king) · प्रभञ्चनो (pra—forth- + bhañ—aspirate of ब + ca—and + no—not / nor) · नाम (by name / indeed) · कुलेऽस्मिन्संबभूव (family + asmin—‘I am’ + saṃ—together- + babhūva—was / became) · ह (indeed)
+**Word-by-word:** तम् (acc. sg. m. of तद् — to him) · उवाच (perf. 3 sg. of √वच् — spoke) · अथ (indecl. — then) · राजा (nom. sg. m. of राजन् — the king) · स (nom. sg. m. of तद् — he) · सान्त्वपूर्वम् (acc. sg. n. of सान्त्वपूर्व — preceded by conciliation) · इदं (acc. sg. n. of इदम् — this) · वचः (acc. sg. n. of वचस् — word) · राजा (nom. sg. m. of राजन् — a king) · प्रभञ्चनः (nom. sg. m. of प्रभञ्चन — Prabhañjana) · नाम (indecl. — by name) · कुले (loc. sg. n. of कुल — in the lineage) · अस्मिन् (loc. sg. n. of इदम् — this) · संबभूव (perf. 3 sg. of सम् + √भू — there lived) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — words and lineage in “Then that king spoke these gentle”.
 
@@ -47,7 +47,7 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 **What happens:** 1.235.22 has the gods moves austerity penance: “by that fierce penance the God”.
 
-**Word-by-word:** अपुत्रः (not a son) · प्रसवेनार्थी (uncertain) · तपस्तेपे (uncertain) · स (he / that) · उत्तमम् (most) · उग्रेण (ugre—N. of different plants + ṇa—not) · तपसा (by austerity) · तेन (by him / thereby) · देवदेवः (‘the god of gods’) · पिनाकधृक् (‘bearer of P° ’)
+**Word-by-word:** अपुत्रः (nom. sg. m. of अपुत्र — childless) · प्रसवेन (instr. sg. m. of प्रसव — for offspring) · अर्थी (nom. sg. m. of अर्थिन् — longing) · तपः (acc. sg. n. of तपस् — austerity) · तेपे (perf. 3 sg. middle of √तप् — practiced) · स (nom. sg. m. of तद् — he) · उत्तमम् (acc. sg. n. of उत्तम — supreme) · उग्रेण (instr. sg. n. of उग्र — fierce) · तपसा (instr. sg. n. of तपस् — by penance) · तेन (instr. sg. n. of तद् — by that) · देवदेवः (nom. sg. m. of देवदेव — God of gods) · पिनाकधृक् (nom. sg. m. of पिनाकधृक् — wielder of the Pināka bow)
 
 **Imagery, sound & craft:** The concrete detail is austerity and penance: “by that fierce penance the God”.
 
@@ -63,7 +63,7 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 **What happens:** The verse opens with Then that king in play — “and that blessed Lord granted him” — before attention shifts to gods.
 
-**Word-by-word:** ईश्वरस्तोषितः (īśvaras—lord + toṣitaḥ—satisfied) · पार्थ (Pārtha (Arjuna)) · देवदेवः (‘the god of gods’) · उमापतिः (id) · स (he / that) · तस्मै (to him) · भगवान्प्रादादेकैकं (uncertain) · प्रसवं (pra—forth- + savaṃ—pouring it out) · कुले (family)
+**Word-by-word:** ईश्वरः (nom. sg. m. of ईश्वर — the Lord) · तोषितः (pp. nom. sg. m. of √तुष् — gratified) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · देवदेवः (nom. sg. m. of देवदेव — God of gods) · उमापतिः (nom. sg. m. of उमापति — consort of Umā) · स (nom. sg. m. of तद् — he) · तस्मै (dat. sg. m. of तद् — to him) · भगवान् (nom. sg. m. of भगवत् — the blessed Lord) · प्रादात् (imperf. 3 sg. of प्र + √दा — granted) · एकैकं (acc. sg. m. of एकैक — one single) · प्रसवं (acc. sg. m. of प्रसव — child) · कुले (loc. sg. n. of कुल — in the line)
 
 **Imagery, sound & craft:** What the eye lands on is gods — “and that blessed Lord granted him”.
 
@@ -79,7 +79,7 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 **What happens:** What moves at 1.235.24 is Then that king with lineage sons in hand: “Therefore only one child is ever”.
 
-**Word-by-word:** एकैकः (one by one) · प्रसवस्तस्माद्भवत्यस्मिन्कुले (uncertain) · सदा (always) · तेषां (of them) · कुमाराः (son) · सर्वेषां (of all) · पूर्वेषां (uncertain) · मम (my) · जज्िरे (uncertain)
+**Word-by-word:** एकैकः (nom. sg. m. of एकैक — one only) · प्रसवः (nom. sg. m. of प्रसव — child) · तस्मात् (indecl. — therefore) · भवति (pres. 3 sg. of √भू — is) · अस्मिन् (loc. sg. n. of इदम् — in this) · कुले (loc. sg. n. of कुल — line) · सदा (indecl. — always) · तेषां (gen. pl. m. of तद् — of them) · कुमाराः (nom. pl. m. of कुमार — sons) · सर्वेषां (gen. pl. m. of सर्व — of all) · पूर्वेषां (gen. pl. m. of पूर्व — of the earlier ones) · मम (gen. sg. of अस्मद् — my) · जज्ञिरे (printed जज्िरे, read जज्ञिरे; perf. 3 pl. middle of √जन् — were born)
 
 **Imagery, sound & craft:** “Therefore only one child is ever”: the visible furniture of the verse is lineage and sons.
 
@@ -95,7 +95,7 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 **What happens:** “My steadfast resolve, O bull among” — so 1.235.25 sets Then that king and men son in motion.
 
-**Word-by-word:** एका (N. of Durgā) · च (and) · मम (my) · कन्येयं (kan—[ cf. का + ye—who (pl.) + yaṃ—whom) · कुलस्योत्पादनी (uncertain) · भृशम् (greatly) · पुत्रो (son) · ममायमिति (mamā—my + ya—who / which + miti—accurate knowledge) · मे (my / to me) · भावना (demonstration) · पुरुषर्षभ (O bull among men)
+**Word-by-word:** एका (nom. sg. f. of एक — one) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · कन्या (nom. sg. f. of कन्या — daughter) · इयं (nom. sg. f. of इदम् — this) · कुलस्य (gen. sg. n. of कुल — of the line) · उत्पादनी (nom. sg. f. of उत्पादनी — continuer) · भृशम् (indecl. — greatly) · पुत्रः (nom. sg. m. of पुत्र — son) · मम (gen. sg. of अस्मद् — my) · अयं (nom. sg. m. of इदम् — this) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · भावना (nom. sg. f. of भावना — resolve) · पुरुषर्षभ (voc. sg. m. of पुरुषर्षभ — O bull among men)
 
 **Imagery, sound & craft:** The picture hangs on men and son, set down in “My steadfast resolve, O bull among”.
 
@@ -111,7 +111,7 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 **What happens:** Here Then that king moves (son): “By the ordinance of an appointed”.
 
-**Word-by-word:** पुत्रिकाहेतुविधिना (putri—son + kā—who? (f.) + he—O! + tuvid—for तुम्बी + hinā—for) · संज्ञिता (uncertain) · भरतर्षभ (O bull of the Bhāratas) · तस्मादेकः (uncertain) · सुतो (son) · योऽस्यां (uncertain) · जायते (uncertain) · भारत (Bhārata (descendant of Bharata)) · त्वया (by you)
+**Word-by-word:** पुत्रिकाहेतुविधिना (instr. sg. m. of पुत्रिकाहेतुविधि — by the ordinance of an appointed daughter) · संज्ञिता (pp. nom. sg. f. of सम् + √ज्ञा — designated) · भरतर्षभ (voc. sg. m. of भरतर्षभ — O bull of the Bharatas) · तस्मात् (indecl. — therefore) · एकः (nom. sg. m. of एक — one) · सुतः (nom. sg. m. of सुत — son) · यः (nom. sg. m. of यद् — who) · अस्यां (loc. sg. f. of इदम् — to her) · जायते (pres. 3 sg. middle of √जन् — is born) · भारत (voc. sg. m. of भारत — O Bhārata) · त्वया (instr. sg. of त्वद् — through you)
 
 **Imagery, sound & craft:** Sound and surface meet in son: “By the ordinance of an appointed”.
 
@@ -127,7 +127,7 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 **What happens:** 1.235.27 brings Then that king forward on lineage — “let him be her bride-price, that”.
 
-**Word-by-word:** एतच्छुल्कं (uncertain) · भवत्वस्याः (bha—aspirate of ब + vat—an affix + vas—[ cf. वसर् in वसर्-हन् + yāḥ—who / which (f.)) · कुलकृञ्चायतामिह (uncertain) · एतेन (of a variegated colour) · समयेनेमां (sa—he / that + maye—N. of various teachers and authors + nai—Vṛddhi form of नि in comp + māṃ—me) · प्रतिगृह्लीष्व (prati—against- + gṛhl—only ifc. ‘seizing’ + īṣva—ईष्म and 1. ईष्व) · पाण्डव (Pāṇḍava)
+**Word-by-word:** एतत् (nom. sg. n. of एतद् — this) · शुल्कं (nom. sg. n. of शुल्क — bride-price) · भवतु (imper. 3 sg. of √भू — let it be) · अस्याः (gen. sg. f. of इदम् — of her) · कुलकृत् (nom. sg. m. of कुलकृत् — perpetuator of the line) · च (indecl. — and) · आयताम् (imper. 3 sg. middle of आ + √या — let him come) · इह (indecl. — here) · एतेन (instr. sg. m. of एतद् — by this) · समयेन (instr. sg. m. of समय — condition) · इमां (acc. sg. f. of इदम् — her) · प्रतिगृह्णीष्व (printed प्रतिगृह्लीष्व, read प्रतिगृह्णीष्व; imper. 2 sg. middle of प्रति + √ग्रह् — accept) · पाण्डव (voc. sg. m. of पाण्डव — O Pāṇḍava)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — lineage in “let him be her bride-price, that”.
 
@@ -143,7 +143,7 @@ The range opens at 1.235.21 with Then that king — then that king spoke these g
 
 **What happens:** Arjuna dwelt maiden city (1.235.28): “Pledging “So be it” and accepting”.
 
-**Word-by-word:** स (he / that) · तथेति (‘so be it’) · प्रतिज्ञाय (having promised) · तां (her / that) · कन्यां (maiden) · प्रतिगृह्य (having accepted) · च (and) · मासे (uncertain) · त्रयोदशे (trayaḥ—three + daśe—ifc. for °शा) · पार्थः (Pārtha (Arjuna)) · कृत्वा (having done / made) · वैवाहिकीं (marriage-related) · क्रियाम् (bodily action) · उवास (dwelt) · नगरे (city) · तस्मिन्मासां्त्रीन्स (uncertain) · तया (by her) · सह (with)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · तथेति (indecl. — “so be it”) · प्रतिज्ञाय (gerund of प्रति + √ज्ञा — having pledged) · तां (acc. sg. f. of तद् — that) · कन्यां (acc. sg. f. of कन्या — maiden) · प्रतिगृह्य (gerund of प्रति + √ग्रह् — having accepted) · च (indecl. — and) · मासे (loc. sg. m. of मास — in the month) · त्रयोदशे (loc. sg. m. of त्रयोदश — thirteenth) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · कृत्वा (gerund of √कृ — having performed) · वैवाहिकीं (acc. sg. f. of वैवाहिकी — marriage) · क्रियां (acc. sg. f. of क्रिया — rite) · उवास (perf. 3 sg. of √वस् — dwelt) · नगरे (loc. sg. n. of नगर — in the city) · तस्मिन् (loc. sg. n. of तद् — that) · मासान् (acc. pl. m. of मास — months) · त्रीन् (acc. pl. m. of त्रि — three) · सः (nom. sg. m. of तद् — he) · तया (instr. sg. f. of तद् — with her) · सह (indecl. — with)
 
 **Imagery, sound & craft:** The concrete detail is maiden and city: “Pledging “So be it” and accepting”.
 

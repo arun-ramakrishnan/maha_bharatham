@@ -20,7 +20,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **What happens:** accomplished arms-science in fully Pāṇḍavas and Dhṛtarāṣṭra sons seeing; arrived proper time fee teacher's for considered guru the
 
-**Word-by-word:** पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः (Vaiśampāyana said: Seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra fully accomplished in the science of arms) · गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः (the preceptor considered that the proper time had arrived for his teacher’s fee.)
+**Word-by-word:** पाण्डवान् (acc. pl. m. of पाण्डव — the Pāṇḍavas) · धार्तराष्ट्रान् (acc. pl. m. of धार्तराष्ट्र — and the sons of Dhṛtarāṣṭra) · च (indecl. — and) · कृतास्त्रान् (acc. pl. m. of कृतास्त्र — accomplished in the science of arms) · प्रसमीक्ष्य (printed अप्रसमीक्ष्य, read प्रसमीक्ष्य; gerund of √ईक्ष् — having beheld) · सः (nom. sg. m. of तद् — he) · गुरुः (nom. sg. m. of गुरु — the preceptor) · गुर्वर्थम् (acc. sg. m. of गुर्वर्थ — for the teacher's fee) · दक्षिणाम् (acc. sg. f. of दक्षिणा — fee) · काले (loc. sg. m. of काल — at the time) · प्राप्ते (pp. loc. sg. m. of √आप् — had arrived) · अमन्यत (imperfect 3 sg. of √मन — considered) · वै (indecl. — indeed)
 
 > पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः। गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः ॥ १ ॥
 
@@ -28,7 +28,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **What happens:** thereupon Bhāradvāja addressed; arena gate at assembled; weapons discipline instructed in princes those all
 
-**Word-by-word:** अख्शिक्षामनुज्ञातात्रङ्गद्धारमुपागतान् · भारद्धाजस्ततस्तांस्तु सर्वानेवाभ्यभाषत (Thereupon Bhāradvāja addressed all those princes who had been instructed in the discipline of weapons and had assembled at the gate of the arena.)
+**Word-by-word:** अस्त्रशिक्षाम् (printed अखेशिक्षामनुज्ञातात्रङ्गद्धारमुपागतान्, read अस्त्रशिक्षाम्; acc. sg. f. of अस्त्रशिक्षा — training in weapons) · अनुज्ञातान् (printed अखेशिक्षामनुज्ञातात्रङ्गद्धारमुपागतान्, read अनुज्ञातान्; pp. acc. pl. m. of √ज्ञा — instructed) · अङ्ग (indecl. — O) · द्वारम् (acc. sg. n. of द्वार — at the gate) · उपागतान् (pp. acc. pl. m. of √गम् — assembled) · भारद्वाजः (printed भारद्धाजस्ततस्तांस्तु, read भारद्वाजः; nom. sg. m. of भारद्वाज — Bhāradvāja) · ततः (indecl. — thereupon) · तान् (acc. pl. m. of तद् — all those) · तु (indecl. — but) · सर्वान् (acc. pl. m. of सर्व — all) · एव (indecl. — indeed) · अभ्यभाषत (imperfect 3 sg. of √भाष् — addressed)
 
 > पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः। गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः ॥ १ ॥
 
@@ -36,7 +36,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **What happens:** fee supreme me grant together you desire I. master revered O, give shall we what? command us let, guru our
 
-**Word-by-word:** इच्छामि दत्तां सहितां मह्यं परमदक्षिणाम् · एवमुक्तास्ततः सर्वे शिष्या द्रोणमथाब्रुवन् · भगवन्किं प्रयच्छाम आज्ञापयतु नो गुरुः (I desire that you together grant me my supreme fee.” Thus addressed, all the pupils spoke to Droṇa: “O revered master, what shall we give? Let our preceptor command us!)
+**Word-by-word:** इच्छामि (pres. 1 sg. of √इष् — I desire) · दत्ताम् (pp. acc. sg. f. of √दा — granted) · सहिताम् (acc. sg. f. of सहिता — together) · मह्यम् (dat. sg. of अस्मद् — to me) · परमदक्षिणाम् (acc. sg. f. of परमदक्षिणा — my supreme fee) · एवम् (indecl. — thus) · उक्ताः (pp. nom. pl. m. of √वच् — addressed) · ततः (indecl. — then) · सर्वे (nom. pl. m. of सर्व — all) · शिष्याः (nom. pl. m. of शिष्य — pupils) · द्रोणम् (acc. sg. m. of द्रोण — to Droṇa) · अथ (indecl. — then) · अब्रुवन् (imperfect 3 pl. of √ब्रू — spoke) · भगवन् (voc. sg. m. of भगवत् — O revered master) · किम् (nom. sg. n. of किम् — what) · प्रयच्छामः (pres. 1 pl. of √यम् — shall we give) · आज्ञापयतु (imperative 3 sg. of √ज्ञा — let command) · नः (gen. pl. of अस्मद् — us) · गुरुः (nom. sg. m. of गुरु — our preceptor)
 
 > पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः। गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः ॥ १ ॥
 
@@ -44,7 +44,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **What happens:** without exception all disciples having summoned then; fee teacher's sake for urged them Droṇa preceptor; earth lord O
 
-**Word-by-word:** ततः शिष्यान्समाहूय आचार्योंऽर्थमचोदयत् (Then, O lord of the earth) · द्रोणः सर्वानशेषेण दक्षिणार्थं महीपते (having summoned all his disciples without exception, the preceptor Droṇa urged them for the sake of his teacher’s fee.)
+**Word-by-word:** ततः (indecl. — then) · शिष्यान् (acc. pl. m. of शिष्य — his disciples) · समाहूय (gerund of √व्हे — having summoned) · आचार्यः (nom. sg. m. of आचार्य — the preceptor) · अर्थम् (acc. sg. m. of अर्थ — for the sake) · अचोदयत् (imperfect 3 sg. of √चुद् — urged them) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · सर्वान् (acc. pl. m. of सर्व — all) · अशेषेण (instr. sg. m. of अशेष — without exception) · दक्षिणार्थम् (acc. sg. m. of दक्षिणार्थ — for his teacher's fee) · महीपते (voc. sg. m. of महीपति — O lord of the earth)
 
 > पाण्डवान्धार्तराष्ट्रांश्च कृतास्त्रानप्रसमीक्ष्य सः। गुर्वर्थं दक्षिणां काले प्राप्तेऽमन्यत वै गुरुः ॥ १ ॥
 
@@ -52,7 +52,7 @@ Vaiśampāyana said: seeing the Pāṇḍavas and the sons of Dhṛtarāṣṭra
 
 **What happens:** battle forefront in seizing Drupada Pañcālas king having; here me to bring him; upon you blessings! gurudakṣiṇā supreme my that be shall
 
-**Word-by-word:** पञ्चालराजं द्रुपदं गृहीत्वा रणमूर्धनि (Having seized Drupada, the king of the Pañcālas) · पर्यानयत भद्रं वः सा स्यात्परमदक्षिणा (in the forefront of battle, bring him here to me—blessings upon you! That shall be my supreme gurudakṣiṇā.)
+**Word-by-word:** पञ्चालराजम् (acc. sg. m. of पञ्चालराज — Drupada, king of the Pañcālas) · द्रुपदम् (acc. sg. m. of द्रुपद — Drupada) · गृहीत्वा (gerund of √ग्रह् — having seized him) · रणमूर्धनि (loc. sg. m. of रणमूर्धन् — in the forefront of battle) · पर्यानयत (imperative 2 pl. of √नी — bring him here to me) · भद्रम् (nom. sg. n. of भद्र — blessings) · वः (gen. pl. of युष्मद् — upon you) · सा (nom. sg. f. of तद् — that) · स्यात् (optative 3 sg. of √अस् — shall be) · परमदक्षिणा (nom. sg. f. of परमदक्षिणा — my supreme gurudakṣiṇā)
 
 **Imagery, sound & craft:** Sahitāṃ paramadakṣiṇām (3, jointly-granted supreme fee) — fee collectivized before its content is named; gṛhītvā raṇamūrdhani ānaya (5) — capture-and-deliver as the fee's literal shape.
 
@@ -70,7 +70,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **What happens:** be it so saying; strikers swift those all; chariots their in out set; Droṇa with together; fee preceptor's bestow eager to
 
-**Word-by-word:** तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः (Saying “So be it,” all those swift strikers set out in their chariots together with Droṇa) · आचार्यधनदानार्थं द्रोणेन सहिता ययुः (eager to bestow the preceptor’s fee.)
+**Word-by-word:** तथा (indecl. — so be it) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · तु (indecl. — but) · ते (nom. pl. m. of तद् — all those) · सर्वे (nom. pl. m. of सर्व — all) · रथैः (instr. pl. m. of रथ — in their chariots) · तूर्णम् (indecl. — swiftly) · प्रहारिणः (nom. pl. m. of प्रहारिन् — swift strikers) · आचार्यधनदानार्थम् (acc. sg. m. of आचार्यधनदानार्थ — eager to bestow the preceptor's fee) · द्रोणेन (instr. sg. m. of द्रोण — together with Droṇa) · सहिताः (pp. nom. pl. m. of √सह् — accompanied) · ययुः (perfect 3 pl. of √या — set out)
 
 > तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः। आचार्यधनदानार्थं द्रोणेन सहिता ययुः ॥ ६ ॥
 
@@ -78,7 +78,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **What happens:** then men among bulls those; Pañcālas against marched; down striking them; Drupada mighty of city capital crush began to
 
-**Word-by-word:** ततोऽभिजम्मुः पञ्चालान्निघ्न्तस्ते नर्षभाः (Then those bulls among men marched against the Pañcālas) · ममृदुस्तस्य नगरं द्ुपदस्य महौजसः (striking them down, and began to crush the capital city of the mighty Drupada.)
+**Word-by-word:** ततः (indecl. — then) · अभिजग्मुः (printed अभिजम्मुः, read अभिजग्मुः; perfect 3 pl. of √गम् — marched against) · पञ्चालान् (acc. pl. m. of पञ्चाल — the Pañcālas) · निघ्नन्तः (pres. part. nom. pl. m. of √हन् — striking them down) · ते (nom. pl. m. of तद् — those) · नर्षभाः (nom. pl. m. of नर्षभ — bulls among men) · ममृदुः (perfect 3 pl. of √मृद् — began to crush) · तस्य (gen. sg. m. of तद् — his) · नगरम् (acc. sg. n. of नगर — the capital city) · द्रुपदस्य (printed द्ुपदस्य, read द्रुपदस्य; gen. sg. m. of द्रुपद — of the mighty Drupada) · महौजसः (gen. sg. m. of महौजस् — mighty)
 
 > तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः। आचार्यधनदानार्थं द्रोणेन सहिता ययुः ॥ ६ ॥
 
@@ -86,7 +86,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **What happens:** Sulocana Jalasandha Vikarṇa Duḥśāsana; mighty Yuyutsu Karṇa Duryodhana and
 
-**Word-by-word:** दुर्योधनश्च कर्णश्च युयुत्सुश्च महाबलः (Duryodhana and Karṇa, the mighty Yuyutsu, Duḥśāsana) · दुःशासनो विकर्णश्च जलसन्धः सुलोचनः (Vikarṇa, Jalasandha, and Sulocana—)
+**Word-by-word:** दुर्योधनः (nom. sg. m. of दुर्योधन — Duryodhana) · च (indecl. — and) · कर्णः (nom. sg. m. of कर्ण — Karṇa) · च (indecl. — and) · युयुत्सुः (nom. sg. m. of युयुत्सु — the mighty Yuyutsu) · च (indecl. — and) · महाबलः (nom. sg. m. of महाबल — mighty) · दुःशासनः (nom. sg. m. of दुःशासन — Duḥśāsana) · विकर्णः (nom. sg. m. of विकर्ण — Vikarṇa) · च (indecl. — and) · जलसन्धः (nom. sg. m. of जलसन्ध — Jalasandha) · सुलोचनः (nom. sg. m. of सुलोचन — Sulocana)
 
 > तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः। आचार्यधनदानार्थं द्रोणेन सहिता ययुः ॥ ६ ॥
 
@@ -94,7 +94,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **What happens:** valor great of princes other many and these; forward raced crying I first I first; kṣatriyas among bulls
 
-**Word-by-word:** एते चान्ये च बहवः कुमारा बहुविक्रमाः (these and many other princes of great valor, bulls among kṣatriyas) · अहं पूर्वमहं पूर्वमित्येवं क्षत्रियर्षभाः (raced forward crying, “I first! I first!)
+**Word-by-word:** एते (nom. pl. m. of एतद् — these) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — many other) · च (indecl. — and) · बहवः (nom. pl. m. of बहु — many) · कुमाराः (nom. pl. m. of कुमार — princes) · बहुविक्रमाः (nom. pl. m. of बहुविक्रम — of great valour) · अहम् (nom. sg. of अस्मद् — I) · पूर्वम् (indecl. — first) · अहम् (nom. sg. of अस्मद् — I) · पूर्वम् (indecl. — first) · इति (indecl. — thus) · एवम् (indecl. — thus) · क्षत्रियर्षभाः (nom. pl. m. of क्षत्रियर्षभ — bulls among kṣatriyas raced forward)
 
 > तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्ण प्रहारिणः। आचार्यधनदानार्थं द्रोणेन सहिता ययुः ॥ ६ ॥
 
@@ -102,7 +102,7 @@ Saying so be it, all those swift strikers set out in their chariots together wit
 
 **What happens:** then princes those; chariots splendid mounted upon; horsemen with accompanied; city entered; highway royal along advanced
 
-**Word-by-word:** ततो वररथारूढाः कुमाराः सादिभिः सह (Then those princes) · प्रविश्य नगरं सर्वे राजमार्गमुपाययुः (mounted upon splendid chariots and accompanied by horsemen, entered the city and advanced along the royal highway.)
+**Word-by-word:** ततः (indecl. — then) · वररथारूढाः (nom. pl. m. of वररथारूढ — mounted upon splendid chariots) · कुमाराः (nom. pl. m. of कुमार — those princes) · सादिभिः (instr. pl. m. of सादिन् — accompanied by horsemen) · सह (indecl. — with) · प्रविश्य (gerund of √विश् — having entered) · नगरम् (acc. sg. n. of नगर — the city) · सर्वे (nom. pl. m. of सर्व — all) · राजमार्गम् (acc. sg. m. of राजमार्ग — the royal highway) · उपाययुः (perfect 3 pl. of √या — advanced along)
 
 **Imagery, sound & craft:** Tathā iti uktvā (6, saying 'so be it') — acceptance as ignition-word; ahaṃ pūrvam ahaṃ pūrvam (9, I first! I first!) — precedence-chorus, heroism as queue-jumping.
 
@@ -120,7 +120,7 @@ At that moment, king O, hearing of and beholding that mighty host, the Pañcāla
 
 **What happens:** moment that at, king O; host mighty that hearing and beholding; palace from haste in sallied; brothers his with together monarch Pañcāla
 
-**Word-by-word:** तस्मिन्काले तु पाञ्चालः श्रुत्वा दष्ट्या महद्धलम् (At that moment, O king) · १ भ्रातृभिः सहितो राजंस्त्वरया निर्ययौ गृहात् (hearing of and beholding that mighty host, the Pañcāla monarch sallied forth in haste from his palace together with his brothers.)
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — at that) · काले (loc. sg. m. of काल — moment) · तु (indecl. — but) · पाञ्चालः (nom. sg. m. of पाञ्चाल — the Pañcāla monarch) · श्रुत्वा (gerund of √श्रु — hearing of) · दृष्ट्वा (printed दष्ट्या, read दृष्ट्वा; gerund of √दृश् — and beholding) · महत् (acc. sg. n. of महत् — that mighty) · बलम् (acc. sg. n. of बल — host) · भ्रातृभिः (instr. pl. m. of भ्रातृ — together with his brothers) · सहितः (pp. nom. sg. m. of √सह् — accompanied) · राजन् (voc. sg. m. of राजन् — O king) · त्वरया (instr. sg. f. of त्वरा — in haste) · निर्ययौ (perfect 3 sg. of √या — sallied forth) · गृहात् (abl. sg. n. of गृह — from his palace)
 
 > तस्मिन्काले तु पाञ्चालः श्रुत्वा दष्ट्या महद्धलम्। १ भ्रातृभिः सहितो राजंस्त्वरया निर्ययौ गृहात् ॥ ११ ॥
 
@@ -128,7 +128,7 @@ At that moment, king O, hearing of and beholding that mighty host, the Pañcāla
 
 **What happens:** then brothers Yajñasena's; armor clad in; arrows of showers discharging; war-cry mighty raised all they
 
-**Word-by-word:** ततस्तु कृतसन्नाहा यज्ञसेनसहोदराः (Then Yajñasena’s brothers) · शरवर्षाणि मुञ्चन्तः प्रणेदुः सर्व एव ते (clad in armor and discharging showers of arrows, all raised a mighty war-cry.)
+**Word-by-word:** ततः (indecl. — then) · तु (indecl. — but) · कृतसन्नाहाः (nom. pl. m. of कृतसन्नाह — clad in armor) · यज्ञसेनसहोदराः (nom. pl. m. of यज्ञसेनसहोदर — Yajñasena's brothers) · शरवर्षाणि (acc. pl. n. of शरवर्ष — showers of arrows) · मुञ्चन्तः (pres. part. nom. pl. m. of √मुच् — discharging) · प्रणेदुः (perfect 3 pl. of √नद् — all raised a mighty war-cry) · सर्वे (nom. pl. m. of सर्व — all) · एव (indecl. — indeed) · ते (nom. pl. m. of तद् — they)
 
 > तस्मिन्काले तु पाञ्चालः श्रुत्वा दष्ट्या महद्धलम्। १ भ्रातृभिः सहितो राजंस्त्वरया निर्ययौ गृहात् ॥ ११ ॥
 
@@ -136,7 +136,7 @@ At that moment, king O, hearing of and beholding that mighty host, the Pañcāla
 
 **What happens:** then Yajñasena; battle in invincible; Kauravas approaching upon chariot white gleaming; upon them arrows terrible rained
 
-**Word-by-word:** ततो रथेन शुभ्रेण समासाद्य तु कौरवान् (Then Yajñasena, invincible in battle) · यज्ञसेनः शरान्घोरान्वर्ष युधि दुर्जयः (approaching the Kauravas upon his gleaming white chariot, rained terrible arrows upon them.)
+**Word-by-word:** ततः (indecl. — then) · रथेन (instr. sg. m. of रथ — upon his chariot) · शुभ्रेण (instr. sg. m. of शुभ्र — gleaming white) · समासाद्य (gerund of √सद् — approaching) · तु (indecl. — but) · कौरवान् (acc. pl. m. of कौरव — the Kauravas) · यज्ञसेनः (nom. sg. m. of यज्ञसेन — Yajñasena) · शरान् (acc. pl. m. of शर — arrows) · घोरान् (acc. pl. m. of घोर — terrible) · ववर्ष (printed वर्ष, read ववर्ष; perfect 3 sg. of √वृष् — rained down) · युधि (loc. sg. n. of युध् — in battle) · दुर्जयः (nom. sg. m. of दुर्जय — invincible in battle)
 
 **Imagery, sound & craft:** Śrutvā dṛṣṭvā (11, having heard and seen) — the host's fame preceding its sightline; śaravarṣāṇi muñcantaḥ (12, releasing arrow-showers) — volleys as weather-units.
 
@@ -154,7 +154,7 @@ Now beforehand, having taken counsel, Pārtha had spoken to his preceptor Droṇ
 
 **What happens:** beforehand having taken counsel now; princes those of pride overweening account on; preceptor his Droṇa to spoke had Pārtha; twice-born men of foremost
 
-**Word-by-word:** पूर्वमेव तु संमन्त्य पार्थों द्रोणमथाऽब्रवीत् (Now beforehand, having taken counsel) · दर्पोंद्रेकात्कुमाराणामाचार्यं द्विजसत्तमम् (Pārtha had spoken to his preceptor Droṇa, the foremost of twiceborn men, on account of the overweening pride of those princes:)
+**Word-by-word:** पूर्वम् (indecl. — beforehand) · एव (indecl. — indeed) · तु (indecl. — but) · संमन्त्य (gerund of √मन्त्र् — having taken counsel) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · द्रोणम् (acc. sg. m. of द्रोण — to his preceptor Droṇa) · अथ (indecl. — then) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · दर्पोद्रेकात् (abl. sg. m. of दर्पोद्रेक — on account of the overweening pride) · कुमाराणाम् (gen. pl. m. of कुमार — of those princes) · आचार्यम् (acc. sg. m. of आचार्य — preceptor) · द्विजसत्तमम् (acc. sg. m. of द्विजसत्तम — foremost of twice-born men)
 
 > पूर्वमेव तु संमन्त्य पार्थों द्रोणमथाऽब्रवीत्। दर्पोंद्रेकात्कुमाराणामाचार्यं द्विजसत्तमम् ॥ १४ ॥
 
@@ -162,7 +162,7 @@ Now beforehand, having taken counsel, Pārtha had spoken to his preceptor Droṇ
 
 **What happens:** course run has display their prowess after; feat daring undertake shall we; battle forefront in captured be cannot king Pañcāla men these by
 
-**Word-by-word:** एषां पराक्रमस्यान्ते वयं कुर्याम साहसम् (After their display of prowess has run its course) · एतैरशक्यः पाञ्चालो ग्रहीतुं रणमूर्धनि (we shall undertake the daring feat; by these men the Pañcāla king cannot be captured in the forefront of battle.)
+**Word-by-word:** एषाम् (gen. pl. m. of एतद् — of these) · पराक्रमस्य (gen. sg. m. of पराक्रम — display of prowess) · अन्ते (loc. sg. m. of अन्त — after their course has run its) · वयम् (nom. pl. of अस्मद् — we) · कुर्याम (optative 1 pl. of √कृ — shall undertake) · साहसम् (acc. sg. n. of साहस — the daring feat) · एतैः (instr. pl. m. of एतद् — by these men) · अशक्यः (nom. sg. m. of अशक्य — cannot be) · पाञ्चालः (nom. sg. m. of पाञ्चाल — the Pañcāla king) · ग्रहीतुम् (infinitive of √ग्रह् — to be captured) · रणमूर्धनि (loc. sg. m. of रणमूर्धन् — in the forefront of battle)
 
 > पूर्वमेव तु संमन्त्य पार्थों द्रोणमथाऽब्रवीत्। दर्पोंद्रेकात्कुमाराणामाचार्यं द्विजसत्तमम् ॥ १४ ॥
 
@@ -170,7 +170,7 @@ Now beforehand, having taken counsel, Pārtha had spoken to his preceptor Droṇ
 
 **What happens:** thus spoken having; brothers his with accompanied sinless one; city the from distance krośa half at outside stationed remained; Kuntī son
 
-**Word-by-word:** एवमुक्त्वा तु कौन्तेयो भ्रातृभिः सहितोऽनघः (Having spoken thus, the sinless son of Kuntī) · अर्धक्रोशे तु नगरादतिष्ठद्धहिरेव सः (accompanied by his brothers, remained stationed outside the city at a distance of half a krośa.)
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · तु (indecl. — but) · कौन्तेयः (nom. sg. m. of कौन्तेय — the son of Kuntī) · भ्रातृभिः (instr. pl. m. of भ्रातृ — accompanied by his brothers) · सहितः (pp. nom. sg. m. of √सह् — accompanied) · अनघः (nom. sg. m. of अनघ — sinless) · अर्धक्रोशे (loc. sg. m. of अर्धक्रोश — at half a krośa) · तु (indecl. — but) · नगरात् (abl. sg. n. of नगर — from the city) · अतिष्ठत् (imperfect 3 sg. of √स्था — remained stationed) · बहिः (indecl. — outside) · एव (indecl. — indeed) · सः (nom. sg. m. of तद् — he)
 
 **Imagery, sound & craft:** Darpodreka (14, pride-overflowing) as diagnostic term — Arjuna reading the first-criers (9) as spent force; ardhakrośam bahiḥ (16, half a krośa outside) — reserve measured in road-distance.
 
@@ -188,7 +188,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **What happens:** Kauravas beholding; side every on charged Drupada; army Kuru bewildering; arrows of net dense with
 
-**Word-by-word:** द्रुपदः कौरवान्दृष्ठा प्राधावत समन्ततः (Beholding the Kauravas) · शरजालेन महता मोहयन्कौरवीं चमूम् (Drupada charged on every side, bewildering the Kuru army with a dense net of arrows.)
+**Word-by-word:** द्रुपदः (nom. sg. m. of द्रुपद — Drupada) · कौरवान् (acc. pl. m. of कौरव — the Kauravas) · दृष्ट्वा (printed दृष्ठा, read दृष्ट्वा; gerund of √दृश् — beholding) · प्राधावत (imperfect 3 sg. of √धाव् — charged) · समन्ततः (indecl. — on every side) · शरजालेन (instr. sg. n. of शरजाल — with a net of arrows) · महता (instr. sg. m. of महत् — great) · मोहयन् (pres. part. nom. sg. m. of √मुह् — bewildering) · कौरवीम् (acc. sg. f. of कौरवी — the Kuru) · चमूम् (acc. sg. f. of चमू — army)
 
 > द्रुपदः कौरवान्दृष्ठा प्राधावत समन्ततः। शरजालेन महता मोहयन्कौरवीं चमूम् ॥ १७ ॥
 
@@ -196,7 +196,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **What happens:** though chariot single a upon fought he; battle in swift hand his so; many to be him fancied terrified Kauravas
 
-**Word-by-word:** तमुद्यतं रथेनैकमाशुकारिणमाहवे (Though he fought upon a single chariot) · अनेकमिव सन्त्रासान्मेनिरे तत्र कौरवाः (so swift was his hand in battle that the terrified Kauravas fancied him to be many.)
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · उद्यतम् (pp. acc. sg. m. of √यम् — though he fought raised) · रथेन (instr. sg. m. of रथ — upon a chariot) · एकम् (acc. sg. m. of एक — alone) · आशुकारिणम् (acc. sg. m. of आशुकारिन् — so swift was his hand) · आहवे (loc. sg. n. of आहव — in battle) · अनेकम् (acc. sg. m. of अनेक — to be many) · इव (indecl. — as if) · सन्त्रासात् (abl. sg. m. of सन्त्रास — terrified) · मेनिरे (perfect 3 pl. of √मन — fancied him) · तत्र (indecl. — there) · कौरवाः (nom. pl. m. of कौरव — the Kauravas)
 
 > द्रुपदः कौरवान्दृष्ठा प्राधावत समन्ततः। शरजालेन महता मोहयन्कौरवीं चमूम् ॥ १७ ॥
 
@@ -204,7 +204,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **What happens:** quarter every across ranged shafts dreadful Drupada's; then tabors kettle-drums conches thousands of
 
-**Word-by-word:** द्वुपदस्य शरा घोरा विचेरुः सर्वतोदिशम् (Drupada’s dreadful shafts ranged across every quarter; then thousands of conches) · ततः शङ्काश्च भेर्यश्च मृदङ्गाश्च सहस्रशः (kettle-drums, and tabors)
+**Word-by-word:** द्रुपदस्य (printed द्वुपदस्य, read द्रुपदस्य; gen. sg. m. of द्रुपद — Drupada's) · शराः (nom. pl. m. of शर — dreadful shafts) · घोराः (nom. pl. m. of घोर — dreadful) · विचेरुः (perfect 3 pl. of √चर् — ranged) · सर्वतोदिशम् (indecl. — across every quarter) · ततः (indecl. — then) · शङ्खाः (nom. pl. m. of शङ्ख — thousands of conches) · च (indecl. — and) · भेर्यः (nom. pl. f. of भेरी — kettle-drums) · च (indecl. — and) · मृदङ्गाः (nom. pl. m. of मृदङ्ग — tabors) · च (indecl. — and) · सहस्रशः (indecl. — by thousands)
 
 > द्रुपदः कौरवान्दृष्ठा प्राधावत समन्ततः। शरजालेन महता मोहयन्कौरवीं चमूम् ॥ १७ ॥
 
@@ -212,7 +212,7 @@ Beholding the Kauravas, Drupada charged on every side, bewildering the Kuru army
 
 **What happens:** citadel Pañcāla within sounded forth; king great O; lion-roar mighty arose; Pañcālas high-souled of
 
-**Word-by-word:** प्रावाद्यन्त महाराज पञ्चालानां निवेशने (sounded forth, O great king) · सिंहनादश्च संजज्ञे पञ्चालानां महात्मनाम् (within the Pañcāla citadel, and a mighty lion-roar arose from the high-souled Pañcālas.)
+**Word-by-word:** प्रावाद्यन्त (imperfect 3 pl. of √वाद् — sounded forth) · महाराज (voc. sg. m. of महाराज — O great king) · पञ्चालानाम् (gen. pl. m. of पञ्चाल — within the Pañcāla) · निवेशने (loc. sg. n. of निवेशन — citadel) · सिंहनादः (nom. sg. m. of सिंहनाद — a mighty lion-roar) · च (indecl. — and) · संजज्ञे (perfect 3 sg. of √जन् — arose) · पञ्चालानाम् (gen. pl. m. of पञ्चाल — from the Pañcālas) · महात्मनाम् (gen. pl. m. of महात्मन् — high-souled)
 
 **Imagery, sound & craft:** Rathenaikam āśukāriṇam (18, single-chariot swift-worker) fancied anekam iva (18, as if many) — speed read as number by terrified eyes; śarajālena mohayan (17, bewildering with arrow-net) — net as cognition-destroyer.
 

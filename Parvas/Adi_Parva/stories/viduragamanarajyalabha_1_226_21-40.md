@@ -31,7 +31,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** Drupada is the mover at 1.226.21: “[Drupada bestowed elephants] adorned with golden”, which puts city elephants on the table.
 
-**Word-by-word:** सविहारं (sa—he / that + vi—apart- + hāraṃ—seizing) · सुखं (happiness) · जग्मुर्नगरं (they went to the city) · नागसाह्वयम् (Hastināpura) · सुवर्णकक्ष्याग्रैवेयान्सुवर्णाङ्कुशभूषितान् (golden-girthed and neck-chained, adorned with golden goads (acc. pl.))
+**Word-by-word:** सविहारम् (indecl. — leisurely: स + विहार) · सुखम् (indecl. — happily) · जग्मुः (perf. 3 pl. of √गम् — went) · नगरम् (acc. sg. n. — toward the city) · नागसाह्वयम् (acc. sg. n. — named after the elephant: नाग + साह्वय; printed जग्मुर्नगरं) · सुवर्णकक्ष्याग्रैवेयान् (acc. pl. m. — with golden girths and neck-chains: सुवर्ण + कक्ष्या + अग्रैवेय) · सुवर्णाङ्कुशभूषितान् (acc. pl. m. — adorned with golden goads: सुवर्ण + अङ्कुश + भूषित)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — city and elephants in “[Drupada bestowed elephants] adorned with golden”.
 
@@ -47,7 +47,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** 1.226.22 has the verse moves gold: “ornamented with Jāmbūnada gold, with rutting”.
 
-**Word-by-word:** जाम्बूनदपरिष्कारान्प्रभिन्नकरटामुखान् (adorned with gold, their temples streaming (acc. pl.)) · अधिष्ठितान्महामात्रैः (adhiṣṭhitān—settled + mahā—great + mātraiḥ—by the mother) · सर्वशसत्रसमन्वितान् (sarva—all + śas—reciting + atra—here + sa—he / that + manv—in comp. for मनु + itān—ifc. gone)
+**Word-by-word:** जाम्बूनदपरिष्कारान् (acc. pl. m. — ornamented with Jāmbūnada gold: जाम्बूनद + परिष्कार) · प्रभिन्नकरटामुखान् (acc. pl. m. — with rutting temples flowing: प्रभिन्न + करट + मुख) · अधिष्ठितान् (acc. pl. m. pp. of अधि-√स्था — mounted) · महामात्रैः (instr. pl. m. — by mahouts) · सर्वशस्त्रसमन्वितान् (acc. pl. m. — equipped with every kind of weapon: सर्व + शस्त्र + समन्वित; printed सर्वशसत्रसमन्वितान्)
 
 **Imagery, sound & craft:** The concrete detail is gold: “ornamented with Jāmbūnada gold, with rutting”.
 
@@ -63,7 +63,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** The verse opens with king in play — “a thousand such finely armored elephants” — before attention shifts to elephants gold.
 
-**Word-by-word:** सहस्रं (thousand) · प्रददौ (gave) · राजा (king) · गजानां (of elephants) · वरवर्मिणाम् (of the finest-armoured) · रथानां (of the chariots) · च (and) · सहसत्रं (sa—he / that + ha—indeed + satraṃ—g. स्वर्-आदि) · वै (indeed) · सुवर्णमणिचित्रितम् (su—well- + varṇa—a cover + maṇi—a magnet + citri—Spica virginis + tam—him / that)
+**Word-by-word:** सहस्रम् (acc. sg. n. — a thousand) · प्रददौ (perf. 3 sg. of प्र-√दा — gave) · राजा (nom. sg. m. of राजन् — the king) · गजानाम् (gen. pl. m. — of elephants) · वरवर्मिणाम् (gen. pl. m. — finely armoured: वर + वर्मिन्) · रथानाम् (gen. pl. m. — of chariots) · च (indecl. — and) · सहस्रम् (acc. sg. n. — a thousand; printed सहसत्रं) · वै (indecl. — indeed) · सुवर्णमणिचित्रितम् (acc. sg. n. — inlaid with gold and gems: सुवर्ण + मणि + चित्रित)
 
 **Imagery, sound & craft:** What the eye lands on is elephants and gold — “a thousand such finely armored elephants”.
 
@@ -79,7 +79,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** What moves at 1.226.24 is the brothers with brothers in hand: “four-horsed and radiant, he gave to”.
 
-**Word-by-word:** चतुर्युजां (four-yoked (acc. pl.)) · भानुमच्च (bhā—the shadow of a gnomon + nu—now / indeed + mac—in comp. for 1. मद् + ca—and) · पञ्चानां (of the five) · प्रददौं (gave) · तदा (then) · सुवर्णपरिबर्हाणां (of the golden trappings) · वरचामरमालिनाम् (of those bearing fine yak-tail whisks and garlands)
+**Word-by-word:** चतुर्युजाम् (gen. pl. m. of चतुर्युज् — four-horsed) · भानुमत् (gen. pl. m. — radiant; printed भानुमच्च) · च (indecl. — and) · पञ्चानाम् (gen. pl. m. — of the five) · प्रददौ (perf. 3 sg. of प्र-√दा — gave) · तदा (indecl. — then) · सुवर्णपरिबर्हाणाम् (gen. pl. m. — with golden trappings: सुवर्ण + परिबर्ह) · वरचामरमालिनाम् (gen. pl. m. — garlanded with fine chowries: वर + चामर + मालिन्)
 
 **Imagery, sound & craft:** “four-horsed and radiant, he gave to”: the visible furniture of the verse is brothers.
 
@@ -95,7 +95,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** “fifty thousand thoroughbred horses the king” — so 1.226.25 sets king and horses in motion.
 
-**Word-by-word:** जात्यश्वानां (a horse of good breed) · च (and) · पञ्चाशत्सहस्रं (fifty thousand) · प्रददौ (gave) · नृपः (king) · दासीनामयुतं (dāsī—a female servant or slave + na—not + mayu—an antelope + taṃ—him / that) · राजा (king) · प्रददौं (gave) · वरभूषणम् (vara—stopping + bhu—aspirate of ब + ṣaṇ—in comp. for षष् + am—not-) · ततः (then / from that) · सहस्रं (thousand) · दासानां (of the servants) · प्रददौ (gave) · वरधन्वनाम् (vara—stopping + dhanvan—a bow + ām—toward-)
+**Word-by-word:** जात्यश्वानाम् (gen. pl. m. — of thoroughbred horses: जात्य + अश्व) · च (indecl. — and) · पञ्चाशत् (indecl. — fifty) · सहस्रम् (acc. sg. n. — thousand) · प्रददौ (perf. 3 sg. of प्र-√दा — gave) · नृपः (nom. sg. m. — the king) · दासीनाम् (gen. pl. f. — of maidservants) · अयुतम् (acc. sg. n. — ten thousand) · राजा (nom. sg. m. of राजन् — the king) · प्रददौ (perf. 3 sg. of प्र-√दा — gave) · वरभूषणम् (acc. sg. n. — richly adorned) · ततः (indecl. — then) · सहस्रम् (acc. sg. n. — a thousand) · दासानाम् (gen. pl. m. — of male attendants) · प्रददौ (perf. 3 sg. of प्र-√दा — gave) · वरधन्वनाम् (gen. pl. m. — skilled with fine bows: वर + धन्वन्)
 
 **Imagery, sound & craft:** The picture hangs on horses, set down in “fifty thousand thoroughbred horses the king”.
 
@@ -111,7 +111,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** Here the verse moves (seats cattle): “Golden beds, seats, and vessels, other”.
 
-**Word-by-word:** पाञ्चालराजः (pāñcāla—Pāñcāla + rājaḥ—in comp. for 1. राजन्) · परमप्रहृष्टः (parama—supreme + pra—forth- + hṛṣṭaḥ—delighted)
+**Word-by-word:** पाञ्चालराजः (nom. sg. m. — the Pañcāla king: पाञ्चाल + राजन्) · परमप्रहृष्टः (nom. sg. m. pp. of प्र-√हृष् — supremely delighted)
 
 **Imagery, sound & craft:** Sound and surface meet in seats and cattle: “Golden beds, seats, and vessels, other”.
 
@@ -127,7 +127,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** 1.226.27 brings the verse forward on along full — “along with a full hundred palanquins”.
 
-**Word-by-word:** शिबिकानां (of the litters) · शतं (hundred) · पूर्ण (filled) · वाहान्पञ्चशतं (vāhān—carrying + pañca—five + śataṃ—hundred) · नरान् (man)
+**Word-by-word:** शिबिकानाम् (gen. pl. f. — of palanquins) · शतम् (acc. sg. n. — a hundred) · पूर्णम् (acc. sg. n. — full; printed पूर्ण) · वाहान् (acc. pl. m. — bearers) · पञ्चशतम् (acc. sg. n. — five hundred) · नरान् (acc. pl. m. — men)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — along and full in “along with a full hundred palanquins”.
 
@@ -143,7 +143,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** the verse moves wealth kinsmen (1.226.28): “Thus the Pañcāla king, Somaka, bestowed”.
 
-**Word-by-word:** एवमेतानि (eva—even / just + me—my / to me + tāni—those (n.)) · पाञ्चालो (Pāñcāla) · जन्यार्थे (janyār—the female friend of a mother + the—aspirate of the preceding letter) · प्रददौ (gave) · धनम् (or) · हरणं (seizure/abduction) · चापि (and also) · पाञ्चाल्या (by the Pañcāla princess) · ज्ञातिदेयं (to be given to kin) · च (and) · सोमकः (N. of a Ṛṣi)
+**Word-by-word:** एवम् (indecl. — thus) · एतानि (acc. pl. n. of एतद् — these) · पाञ्चालः (nom. sg. m. — the Pañcāla king) · जन्यार्थे (loc. sg. m. — for the wedding party: जन्य + अर्थ) · प्रददौ (perf. 3 sg. of प्र-√दा — bestowed) · धनम् (acc. sg. n. — wealth) · हरणम् (acc. sg. n. — bridal portion; printed हरणं) · च (indecl. — and) · अपि (indecl. — also) · पाञ्चाल्याः (gen. sg. f. — of Pāñcālī) · ज्ञातिदेयम् (acc. sg. n. — kinsmen's gift: ज्ञाति + देय) · च (indecl. — and) · सोमकः (nom. sg. m. — Somaka)
 
 **Imagery, sound & craft:** The concrete detail is wealth and kinsmen: “Thus the Pañcāla king, Somaka, bestowed”.
 
@@ -159,7 +159,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** The move at 1.226.29 is Dhṛṣṭadyumna's — “Dhṛṣṭadyumna went along escorting his sister”.
 
-**Word-by-word:** धृष्ट्युम्रो (uncertain) · ययौ (went) · तत्र (there) · भगिनीं (sister) · गृह्य (having grasped) · भारत (Bhārata (descendant of Bharata)) · नानद्यमानो (nānad—N. of a man + ya—who / which + mā—do not / may not + no—not / nor) · बहुशस्तूर्यघोषैः (with many trumpet-blasts) · सहस्रशः (by thousands)
+**Word-by-word:** धृष्टद्युम्नः (nom. sg. m. — Dhṛṣṭadyumna; printed धृष्ट्युम्रो) · ययौ (perf. 3 sg. of √या — went) · तत्र (indecl. — there) · भगिनीम् (acc. sg. f. — sister) · गृह्य (gerund of √ग्रह् — escorting) · भारत (voc. sg. m. — O Bhārata) · नानद्यमानः (nom. sg. m. pres. part. pass. of √नद् — resounding; printed नानद्यमानो) · बहुशः (indecl. — greatly) · तूर्यघोषैः (instr. pl. m. — with blasts of musical instruments: तूर्य + घोष) · सहस्रशः (indecl. — by thousands)
 
 **Imagery, sound & craft:** What the eye lands on is sister — “Dhṛṣṭadyumna went along escorting his sister”.
 
@@ -175,7 +175,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** At 1.226.30, Dhṛtarāṣṭra moves — “Hearing that the heroes had arrived” — and the turn falls on son welcome.
 
-**Word-by-word:** श्रुत्वा (having heard) · चोपस्थितान्वीरान्धृतराष्ट्रोऽम्बिकासुतः (and the heroes being present, Dhṛtarāṣṭra son of Ambikā) · प्रतिग्रहाय (receiving) · पाण्डूनां (of the Pāṇḍavas) · प्रेषयामास (sent) · कौरवान् (Kaurava)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · च (indecl. — and) · उपस्थितान् (acc. pl. m. pp. of उप-√स्था — arrived; printed चोपस्थितान्) · वीरान् (acc. pl. m. — heroes) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · अम्बिकासुतः (nom. sg. m. — the son of Ambikā: अम्बिका + सुत) · प्रतिग्रहाय (dat. sg. m. — to welcome) · पाण्डूनाम् (gen. pl. m. of पाण्डु — the Pāṇḍavas) · प्रेषयामास (perf. 3 sg. of प्र-√इष् — sent) · कौरवान् (acc. pl. m. — the Kauravas)
 
 **Imagery, sound & craft:** “Hearing that the heroes had arrived”: the visible furniture of the verse is son and welcome.
 
@@ -191,7 +191,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** the verse is the mover at 1.226.31: “Vikarṇa of great bow, Citrasena, O”, which puts bow on the table.
 
-**Word-by-word:** विकर्ण (vikar—N. of a man + ṇa—not) · च (and) · महेष्वासं (a gr° archer) · चित्रसेनं (Citrasena (acc.)) · च (and) · भारत (Bhārata (descendant of Bharata)) · द्रोणं (mn. a measure of capacity) · च (and) · परमेष्वासं (an excellent archer) · गौतमं (Gautama (acc.)) · कृपमेव (kṛpam—N. of a man + eva—even / just) · च (and)
+**Word-by-word:** विकर्णम् (acc. sg. m. — Vikarṇa; printed विकर्ण) · च (indecl. — and) · महेष्वासम् (acc. sg. m. — of great bow: महा + इष्वास) · चित्रसेनम् (acc. sg. m. — Citrasena) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata) · द्रोणम् (acc. sg. m. — Droṇa) · च (indecl. — and) · परमेष्वासम् (acc. sg. m. — supreme archer: परम + इष्वास) · गौतमम् (acc. sg. m. — Gautama) · कृपम् (acc. sg. m. — Kṛpa) · एव (indecl. — also) · च (indecl. — and)
 
 **Imagery, sound & craft:** The picture hangs on bow, set down in “Vikarṇa of great bow, Citrasena, O”.
 
@@ -207,7 +207,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** 1.226.32 has the verse entered city: “Surrounded by those heroes, the resplendent”.
 
-**Word-by-word:** तैस्तैः (by those several) · परिवृताः (surrounded) · शूरैः (by heroes) · शोभमाना (shining) · महारथाः (great chariot-warriors) · नगरं (to the city) · हास्तिनपुरं (hāsti—formed with the hands + na—not + puraṃ—city) · शनैः (N. of Śiva) · प्रविविशुस्तदा (they entered then)
+**Word-by-word:** तैः (instr. pl. m. of तद् — by those) · तैः (instr. pl. m. of तद् — by those) · परिवृताः (nom. pl. m. pp. of परि-√वृ — surrounded) · शूरैः (instr. pl. m. — heroes) · शोभमानाः (nom. pl. m. pres. part. mid. of √शुभ् — resplendent) · महारथाः (nom. pl. m. — great chariot-warriors) · नगरम् (acc. sg. n. — city) · हास्तिनपुरम् (acc. sg. n. — Hāstinapura) · शनैः (indecl. — slowly) · प्रविविशुः (perf. 3 pl. of प्र-√विश् — entered) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Sound and surface meet in city: “Surrounded by those heroes, the resplendent”.
 
@@ -223,7 +223,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** The verse opens with the citizens in play — “Hearing that the Pāṇḍavas had arrived” — before attention shifts to citizens city.
 
-**Word-by-word:** पाण्डवानागताञ्छुत्वा (having heard the Pāṇḍavas had come) · नागरास्तु (na—not + garās—swallowing + tu—but / indeed) · कुतूहलात् (inclination) · मण्डयाञ्चक्रिरे (they adorned) · तत्र (there) · नगरं (to the city) · नागसाह्वयम् (Hastināpura)
+**Word-by-word:** पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · आगतान् (acc. pl. m. pp. of आ-√गम् — arrived; printed आगताञ्छुत्वा) · श्रुत्वा (gerund of √श्रु — having heard) · नागराः (nom. pl. m. — the citizens) · तु (indecl. — but) · कुतूहलात् (abl. sg. n. — from eager curiosity) · मण्डयाञ्चक्रिरे (perf. 3 pl. caus. of √मण्ड् — adorned) · तत्र (indecl. — there) · नगरम् (acc. sg. n. — city) · नागसाह्वयम् (acc. sg. n. — named after the elephant: नाग + साह्वय)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — citizens and city in “Hearing that the Pāṇḍavas had arrived”.
 
@@ -239,7 +239,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** What moves at 1.226.34 is the verse with strewn loose in hand: “Strewn with loose blossoms, sprinkled with”.
 
-**Word-by-word:** मुक्तपुष्पावकीर्णं (strewn with loosened flowers) · तु (but / indeed) · जलसिक्तं (water-sprinkled) · तु (but / indeed) · सर्वतः (from all sides) · धूपितं (incensed) · दिव्यधूपेन (divya—divine + dhūpe—ig. pl + na—not) · मङ्गलैश्चाभिसंवृतम् (and surrounded by auspicious things)
+**Word-by-word:** मुक्तपुष्पावकीर्णम् (nom. sg. n. pp. of आ-√कॄ — strewn with loose blossoms: मुक्त + पुष्प + अवकीर्ण) · तु (indecl. — but) · जलसिक्तम् (nom. sg. n. pp. of √सिच् — sprinkled with water: जल + सिक्त) · तु (indecl. — and) · सर्वतः (indecl. — on every side) · धूपितम् (nom. sg. n. pp. of √धूप् — scented) · दिव्यधूपेन (instr. sg. m. — with heavenly incense: दिव्य + धूप) · मङ्गलैः (instr. pl. n. — auspicious emblems) · च (indecl. — and) · अभिसंवृतम् (nom. sg. n. pp. of अभि-सम्-√वृ — filled; printed चाभिसंवृतम्)
 
 **Imagery, sound & craft:** The concrete detail is strewn and loose: “Strewn with loose blossoms, sprinkled with”.
 
@@ -255,7 +255,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** “hung with raised banners and garlands” — so 1.226.35 sets the verse and banners city in motion.
 
-**Word-by-word:** पताकोच्छ्रितमाल्यं (with banners raised and garlands) · च (and) · पुरमप्रतिमं (purama—city + prat—forth- + imaṃ—this (m. acc.)) · बभौ (shone) · शङ्कभेरीनिनादैश्च (and with conch, kettle-drum sounds) · नानावादित्रनिस्वनैः (na—not + na—not + vādit—speaking + rani—or रण् + svanaiḥ—a partic. Agni)
+**Word-by-word:** पताकोच्छ्रितमाल्यम् (nom. sg. n. — hung with raised banners and garlands: पताका + उच्छ्रित + माल्य) · च (indecl. — and) · पुरम् (nom. sg. n. — the city) · अप्रतिमम् (nom. sg. n. — peerless) · बभौ (perf. 3 sg. of √भा — shone) · शङ्खभेरीनिनादैः (instr. pl. m. — with blasts of conchs and kettledrums: शङ्ख + भेरी + निनाद; printed शङ्कभेरीनिनादैः) · च (indecl. — and) · नानावादित्रनिस्वनैः (instr. pl. m. — with sounds of varied instruments: नाना + वादित्र + निस्वन)
 
 **Imagery, sound & craft:** What the eye lands on is banners and city — “hung with raised banners and garlands”.
 
@@ -271,7 +271,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** Here the verse moves (city tigers): “The city seemed filled to overflowing”.
 
-**Word-by-word:** कौतूहलेन (anything causing curiosity) · नगरं (to the city) · पूर्यमाणमिवाभवत् (it became as if being filled) · यत्र (where) · ते (they / your) · पुरुषव्याघ्राः (tigers among men (nom. pl.)) · शोकदुःखसमन्विताः (affected by s° and pain)
+**Word-by-word:** कौतूहलेन (instr. sg. n. — with eager excitement) · नगरम् (nom. sg. n. — city) · पूर्यमाणम् (nom. sg. n. pres. part. pass. of √पॄ — being filled) · इव (indecl. — as if) · अभवत् (imperf. 3 sg. of √भू — became; printed इवाभवत्) · यत्र (indecl. — where) · ते (nom. pl. m. of तद् — those) · पुरुषव्याघ्राः (nom. pl. m. — tigers among men) · शोकदुःखसमन्विताः (nom. pl. m. — filled with grief and sorrow: शोक + दुःख + समन्वित)
 
 **Imagery, sound & craft:** “The city seemed filled to overflowing”: the visible furniture of the verse is city and tigers.
 
@@ -287,7 +287,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** 1.226.37 brings Dhṛtarāṣṭra forward on city mother — “and who had earlier departed the”.
 
-**Word-by-word:** पुनर्निवृत्ता (punar—again + ni—down- + vṛttā—N. of various plants) · दिष्ट्या (by good fortune) · वै (indeed) · सह (with) · मात्रा (by the mother) · परन्तपाः (paran—supreme / other + tapāḥ—burning hot)
+**Word-by-word:** पुनर्निवृत्ताः (nom. pl. m. pp. of पुनर्-नि-√वृत् — returned) · दिष्ट्या (instr. sg. f. — by good fortune) · वै (indecl. — indeed) · सह (indecl. — with) · मात्रा (instr. sg. f. of मातृ — mother) · परन्तपाः (nom. pl. m. — scorchers of foes: पर + तप)
 
 **Imagery, sound & craft:** The picture hangs on city and mother, set down in “and who had earlier departed the”.
 
@@ -303,7 +303,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** the verse moves words people (1.226.38): “Such were the words uttered by”, and then then varied, affectionate acclamations arose on every side, O Bhārata.
 
-**Word-by-word:** इत्येवमीरिता (ityevam—thus + īritā—sent) · वाचो (in comp. for 2. वाचस्) · जनैः (people) · प्रियचिकीर्षुभिः (priyacikīrṣub—wishing to do a k° to + hiḥ—for / indeed) · तत (then) · उद्यावचा (ud—up- + yā—who / which (f.) + vacā—a kind of talking bird) · वाचः (a species of plant) · प्रियाः (dear (f.)) · सर्वत्र (everywhere) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — so) · ईरिताः (nom. pl. f. pp. of √ईर् — uttered) · वाचः (nom. pl. f. of वाच् — words) · जनैः (instr. pl. m. — by people) · प्रियचिकीर्षुभिः (instr. pl. m. — wishing well: प्रिय + चिकीर्षु) · ततः (indecl. — then) · उच्चावचाः (nom. pl. f. — varied; printed उद्यावचा) · वाचः (nom. pl. f. of वाच् — acclamations) · प्रियाः (nom. pl. f. — affectionate) · सर्वत्र (indecl. — on every side) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** Sound and surface meet in words and people: “Such were the words uttered by”.
 
@@ -319,7 +319,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** The move at 1.226.39 is Pāṇḍavas's — “uttered aloud and heart-warming, which the”.
 
-**Word-by-word:** उदीरितास्तदाऽशृण्वन्पाण्डवा (then the Pāṇḍavas heard those uttered) · हृदयंगमाः (hṛd—[ cf. Gk. καρδία + ayaṃg—this one + am—not- + āḥ—toward-)
+**Word-by-word:** उदीरिताः (nom. pl. f. pp. of उद्-√ईर् — uttered aloud) · तदा (indecl. — then) · अशृण्वन् (imperf. 3 pl. of √श्रु — heard; printed तदाऽशृण्वन्) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · हृदयंगमाः (nom. pl. f. — heart-warming: हृदयम् + गम)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — uttered and aloud in “uttered aloud and heart-warming, which the”.
 
@@ -335,7 +335,7 @@ The range opens at 1.226.21 with Drupada — journeyed happily and leisurely tow
 
 **What happens:** At 1.226.40, the citizens moves — “The citizens cried: “Here returns that” — and the turn falls on citizens men.
 
-**Word-by-word:** अयं (this one) · स (he / that) · पुरुषव्याघ्रः (tiger among men) · पुनरायाति (punar—again + āyāti—coming near) · धर्मवित् (knower of dharma)
+**Word-by-word:** अयम् (nom. sg. m. of इदम् — this) · सः (nom. sg. m. of तद् — that) · पुरुषव्याघ्रः (nom. sg. m. — tiger among men) · पुनरायाति (pres. 3 sg. of पुनर्-आ-√या — returns) · धर्मवित् (nom. sg. m. — knower of dharma: धर्म + विद्)
 
 **Imagery, sound & craft:** The concrete detail is citizens and men: “The citizens cried: “Here returns that”.
 

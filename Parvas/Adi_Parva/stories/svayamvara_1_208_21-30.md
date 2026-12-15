@@ -19,7 +19,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** Here (1.208.21) The narrator continues: “’”That indeed would be my good fortune fulfilled—fame …”
 
-**Word-by-word:** कृतं (done) · हि (for / indeed) · तत्स्यात्सुकृतं (… + done (partial compound)) · ममेदं (this of mine) · यशश्च (uncertain) · पुण्यं (uncertain) · च (and) · हितं (for / indeed + him / that) · तदेतत् (that (loc. sg.) + that) · अथोक्तवाक्यं (uncertain) · हि (for / indeed) · पुरोहितं (priest) · स्थितं (uncertain) · ततो (then) · विनीतं (uncertain) · समुदीक्ष्य (uncertain) · राजा (king)
+**Word-by-word:** कृतं (pp. nom. sg. n. of √कृ — fulfilled) · हि (indecl. — for / indeed) · तत् (nom. sg. n. — that) · स्यात् (opt. 3 sg. of √भू — would be) · सुकृतं (nom./acc. sg. n. — good fortune) · मम (gen. sg. — my) · इदम् (printed इदं, read इदम्; nom./acc. sg. n. — this) · यशः (nom. sg. n. — fame) · च (indecl. — and) · पुण्यं (nom./acc. sg. n. — merit) · च (indecl. — and) · हितं (nom./acc. sg. n. — welfare) · तत् (nom. sg. n. — that) · एतत् (nom. sg. n. — this) · अथ (indecl. — then) · उक्तवाक्यं (acc. sg. m. — having spoken these words) · हि (indecl. — for / indeed) · पुरोहितं (acc. sg. m. — priest) · स्थितं (pp. acc. sg. m. of √स्था — standing) · ततो (indecl. — then) · विनीतं (pp. acc. sg. m. of √नी — humble) · समुदीक्ष्य (gerund of √ईक्ष् — having beheld) · राजा (nom. sg. m. — king)
 
 **Imagery, sound & craft:** The line “’”That indeed would be my good fortune fulfilled—fame” gives 1.208.21 its picture — the weight falls on ‘indeed’
 
@@ -35,7 +35,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** What happens at 1.208.22 is The narrative's move: “instructed Bhīma at his side: ’Let water for …”
 
-**Word-by-word:** समीपतो (uncertain) · भीममिदं (Bhīma (acc. sg.) + this) · शशास (ruled) · प्रदीयतां (uncertain) · पाद्यमर्च्यं (uncertain) · तथाऽस्मै (so / thus + indeed (past marker) (loc. sg.)) · मान्यः (uncertain) · पुरोधा (priest) · द्रुपदस्य (Drupada (gen. sg.)) · राज्ञस्तस्मै (… + to him (partial compound)) · प्रयोज्याऽभ्यधिका (uncertain) · हि (for / indeed) · पूजा (uncertain)
+**Word-by-word:** समीपतो (printed समीपतो, read समीपतः; indecl. — at his side) · भीमम् (acc. sg. m. — Bhīma) · इदम् (printed इदं, read इदम्; acc. sg. n. — this) · शशास (perfect 3 sg. of √शास् — instructed) · प्रदीयतां (imper. 3 sg. of √दा — let be presented) · पाद्यम् (nom./acc. sg. n. — water for washing the feet) · अर्घ्यम् (printed अर्च्यं, read अर्घ्यम्; nom./acc. sg. n. — guest-offering) · तथा (indecl. — as well) · अस्मै (dat. sg. m. — to him) · मान्यः (nom. sg. m. — worthy of honor) · पुरोधा (nom. sg. m. — priest) · द्रुपदस्य (gen. sg. m. — of Drupada) · राज्ञः (gen. sg. m. — of the king) · तस्मै (dat. sg. m. — to him) · प्रयोज्या (nom. sg. f. — to be paid) · अभ्यधिका (nom. sg. f. — special) · हि (indecl. — for / indeed) · पूजा (nom. sg. f. — reverence)
 
 **Imagery, sound & craft:** The picture at 1.208.22 is built from “instructed Bhīma at his side: ’Let water for” — the weight falls on ‘instructed’
 
@@ -51,7 +51,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** The action at 1.208.23: Vaiśaṃpāyana says in the assembly, saying “Bhīma then carried this out, O lord of …”
 
-**Word-by-word:** भीमस्ततस्तत्कृतवान्नरेन्द्र (… + done (partial compound) + … + O king (partial compound)) · तां (her / that) · चैव (and indeed) · पूजां (worship) · प्रतिगृह्य (having accepted) · र्षात् (uncertain) · सुखोपविष्टं (uncertain) · तु (but / indeed) · पुरोहितं (priest) · तदा (then) · युधिष्ठिरो (uncertain) · ब्राह्मणमित्युवाच (Brahmin (acc.) + … (partial compound) + and)
+**Word-by-word:** भीमः (nom. sg. m. — Bhīma) · ततः (indecl. — then) · तत् (acc. sg. n. — that) · कृतवान् (pp. nom. sg. m. of √कृ — carried out) · नरेन्द्र (voc. sg. m. — O lord of men) · तां (acc. sg. f. — that) · च (indecl. — and) · एव (indecl. — indeed) · पूजां (acc. sg. f. — homage) · प्रतिगृह्य (gerund of √ग्रह् — having accepted) · र्षात् (printed र्षात्, read हर्षात्; abl. sg. m. — gladly) · सुखोपविष्टं (pp. acc. sg. m. of √विश् — comfortably seated) · तु (indecl. — but / indeed) · पुरोहितं (acc. sg. m. — priest) · तदा (indecl. — then) · युधिष्ठिरो (printed युधिष्ठिरो, read युधिष्ठिरः; nom. sg. m. — Yudhiṣṭhira) · ब्राह्मणम् (acc. sg. m. — the Brahmin) · इति (indecl. — thus) · उवाच (perfect 3 sg. of √वच् — spoke)
 
 **Imagery, sound & craft:** Sound and sight meet in “Bhīma then carried this out, O lord of” (1.208.23): the weight falls on ‘carried’
 
@@ -67,7 +67,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** At 1.208.24 the scene moves when The narrative continues in the assembly: “’The Pañcāla king bestowed his daughter in accordance …”
 
-**Word-by-word:** पाञ्चालराजेन (Pāñcāla + … (partial compound) + not) · सुता (daughter) · निसृष्टा (uncertain) · स्वधर्मदृष्टेन (own + not / un- + dharma / duty + seen (instr. sg.)) · यथा (as) · न (not) · कामात् (desire / love (abl. sg.)) · प्रदिष्टशुल्का (uncertain) · द्रुपदेन (Drupada) · राज्ञा (by the king) · सा (she / that) · तेन (by him / thereby) · वीरेण (with the hero) · तथाऽनुवृत्ता (so / thus + … (partial compound))
+**Word-by-word:** पाञ्चालराजेन (instr. sg. m. — by the Pañcāla king) · सुता (nom. sg. f. — daughter) · निसृष्टा (pp. nom. sg. f. of √सृज् — bestowed) · स्वधर्मदृष्टेन (instr. sg. m. — according to his own dharma) · यथा (indecl. — as) · न (indecl. — not) · कामात् (abl. sg. m. — out of caprice) · प्रदिष्टशुल्का (pp. nom. sg. f. of √दिश् — with brideprice stipulated) · द्रुपदेन (instr. sg. m. — by Drupada) · राज्ञा (instr. sg. m. — by the king) · सा (nom. sg. f. — she / that) · तेन (instr. sg. m. — by him) · वीरेण (instr. sg. m. — by this hero) · तथा (indecl. — thus) · अनुवृत्ता (pp. nom. sg. f. of √वृत् — won)
 
 **Imagery, sound & craft:** 1.208.24 turns on the figure “’The Pañcāla king bestowed his daughter in accordance”; the weight falls on ‘bestowed’
 
@@ -83,7 +83,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** 1.208.25 records The narrative continues in the assembly — “’No stipulation was made there regarding _varṇa_, nor …”
 
-**Word-by-word:** न (not) · तत्र (there) · वर्णेषु (uncertain) · कृता (done (nom. sg. f. / instr.)) · विवक्षा (uncertain) · न (not) · चापि (and also) · शीले (uncertain) · न (not) · कुले (family (loc. sg.)) · न (not) · गोत्रे (uncertain) · कृतेन (done (instr. sg.)) · सज्येन (… + by which / whereby (partial compound)) · हि (for / indeed) · कार्मुकेण (uncertain) · विद्वेन (apart / very + two + not) · लक्ष्येण (uncertain) · हि (for / indeed) · सा (she / that) · विसृष्टा (uncertain)
+**Word-by-word:** न (indecl. — not) · तत्र (indecl. — there) · वर्णेषु (loc. pl. m. — regarding varṇa) · कृता (pp. nom. sg. f. of √कृ — made) · विवक्षा (nom. sg. f. — stipulation) · न (indecl. — not) · च (indecl. — and) · अपि (indecl. — also) · शीले (loc. sg. n. — conduct) · न (indecl. — not) · कुले (loc. sg. n. — family) · न (indecl. — not) · गोत्रे (loc. sg. n. — gotra) · कृतेन (pp. instr. sg. n. of √कृ — strung) · सज्येन (instr. sg. n. — strung) · हि (indecl. — for / indeed) · कार्मुकेण (instr. sg. n. — bow) · विद्वेन (printed विद्वेन, read विद्धेन; pp. instr. sg. n. of √व्यध् — pierced) · लक्ष्येण (instr. sg. n. — target) · हि (indecl. — for / indeed) · सा (nom. sg. f. — she / that) · विसृष्टा (pp. nom. sg. f. of √सृज् — bestowed)
 
 **Imagery, sound & craft:** 1.208.25 makes “’No stipulation was made there regarding _varṇa_, nor” the visual centre, the weight falls on ‘stipulation’
 
@@ -99,7 +99,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** At 1.208.26 the scene moves when The narrative continues in the assembly: “’Thus has this Kṛṣṇā been won by this …”
 
-**Word-by-word:** सेयं (uncertain) · तथाऽनेन (so / thus + … (partial compound) + not) · महात्मनेह (great soul (loc. sg.) + indeed) · कृष्णा (Kṛṣṇā (Draupadī)) · जिता (conquered) · पार्थिवसङ्गमध्ये (earth-lord / king + … (partial compound) + who (pl.)) · नैवं (not + like (acc. sg.)) · गते (gone (loc. sg.)) · सौमकिरद्य (he / that (nom. sg.) + … + today (partial compound)) · राजा (king) · सन्तापमर्हत्यसुखाय (uncertain) · कर्तुम् (to do)
+**Word-by-word:** सा (nom. sg. f. — she) · इयं (nom. sg. f. — this) · तथा (indecl. — thus) · अनेन (instr. sg. m. — by this) · महात्मना (instr. sg. m. — by the great-souled one) · इह (indecl. — here) · कृष्णा (nom. sg. f. — Kṛṣṇā (Draupadī)) · जिता (pp. nom. sg. f. of √जि — won) · पार्थिवसङ्गमध्ये (loc. sg. m. — amid the assembly of kings) · न (indecl. — not) · एवम् (printed एवं, read एवम्; indecl. — thus) · गते (pp. loc. sg. n. of √गम् — being so) · सौमकिः (nom. sg. m. — the Somaka king) · अद्य (indecl. — today) · राजा (nom. sg. m. — king) · सन्तापम् (acc. sg. m. — grief) · अर्हति (pres. 3 sg. of √अर्ह् — ought) · असुखाय (dat. sg. n. — to his own distress) · कर्तुम् (infinitive of √कृ — to do) · कर्तुम् (infinitive of √कृ — to do)
 
 **Imagery, sound & craft:** 1.208.26 makes “’Thus has this Kṛṣṇā been won by this” the visual centre, the weight falls on ‘souled’
 
@@ -115,7 +115,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** 1.208.27 turns on The narrative's words: “’And that wish which King Drupada cherishes shall …” addressing Brahmin
 
-**Word-by-word:** कामश्च (desire / love + … (partial compound)) · योऽसौ (who + he / that (nom. sg.)) · द्रुपदस्य (Drupada (gen. sg.)) · राज्ञः (of the king) · स (he / that) · चापि (and also) · संपत्स्यति (uncertain) · पार्थिवस्य (earth-lord / king (gen. sg.)) · संप्राप्यरूपां (together + having reached + form (acc. sg. f.)) · हि (for / indeed) · नरेन्द्रकन्यामिमामहं (O king + … (partial compound)) · ब्रा्मण (uncertain) · साधु (well done) · मन्ये (I think)
+**Word-by-word:** कामः (nom. sg. m. — wish) · च (indecl. — and) · यः (nom. sg. m. — which) · असौ (nom. sg. m. — that) · द्रुपदस्य (gen. sg. m. — Drupada (gen. sg.)) · राज्ञः (gen. sg. m. — of the king) · स (nom. sg. m. — he / that) · च (indecl. — and) · अपि (indecl. — also) · संपत्स्यति (fut. 3 sg. of √पद् — will be fulfilled) · पार्थिवस्य (gen. sg. m. — of the monarch) · संप्राप्यरूपां (acc. sg. f. — worthy of being won) · हि (indecl. — for / indeed) · नरेन्द्रकन्याम् (acc. sg. f. — the king’s daughter) · इमाम् (acc. sg. f. — this) · अहम् (nom. sg. — I) · ब्रा्मण (printed ब्रा्मण, read ब्राह्मण; voc. sg. m. — O Brahmin) · साधु (indecl. — well) · मन्ये (pres. 1 sg. of √मन् — I think)
 
 **Imagery, sound & craft:** Imagery in 1.208.27: “’And that wish which King Drupada cherishes shall” — the weight falls on ‘drupada’
 
@@ -131,7 +131,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** The narrative takes the scene at 1.208.28: “’For that bow could never be fitted with …”
 
-**Word-by-word:** न (not) · तद्धनुर्मन्दबलेन (that + … + with strength (partial compound)) · शक्यं (possible) · मौर्व्या (uncertain) · समायोजयितुं (uncertain) · तथाहि (so / thus + for / indeed) · न (not) · चाकृतास्त्रेण (uncertain) · न (not) · हीनजेन (with a low-born man) · लक्ष्यं (target) · तथा (so / thus) · पातयितुं (to fell) · हि (for / indeed) · शक्यम् (uncertain)
+**Word-by-word:** न (indecl. — not) · तत् (nom./acc. sg. n. — that) · धनुः (nom./acc. sg. n. — bow) · मन्दबलेन (instr. sg. m. — by one of feeble strength) · शक्यं (nom. sg. n. — possible) · मौर्व्या (instr. sg. f. — with its bowstring) · समायोजयितुं (infinitive of √युज् — to fit) · तथा (indecl. — thus) · हि (indecl. — for) · न (indecl. — not) · च (indecl. — and) · अकृतास्त्रेण (instr. sg. m. — by one untrained in weapons) · न (indecl. — not) · हीनजेन (instr. sg. m. — by one of low birth) · लक्ष्यं (nom./acc. sg. n. — target) · तथा (indecl. — so / thus) · पातयितुं (infinitive of √पत् — to bring down) · हि (indecl. — for / indeed) · शक्यम् (nom. sg. n. — possible)
 
 **Imagery, sound & craft:** The verse paints “’For that bow could never be fitted with” (1.208.28) — the weight falls on ‘fitted’
 
@@ -147,7 +147,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** The narrative takes the scene at 1.208.29: “’Therefore the Pañcāla king ought not to feel …”
 
-**Word-by-word:** तस्मान्न (uncertain) · तापं (uncertain) · दुहितुर्निमित्तं (uncertain) · पाञ्चालराजोऽ्हति (Pāñcāla + … (partial compound)) · कर्तुमद्य (to do + … (partial compound) + who / which) · न (not) · चापि (and also) · तत्पातनमन्यथेह (uncertain) · कर्तु (to do) · हि (for / indeed) · शक्यं (possible) · भुवि (on the earth) · मानवेन (uncertain)
+**Word-by-word:** तस्मात् (abl. sg. n. — therefore) · न (indecl. — not) · तापं (acc. sg. m. — distress) · दुहितुः (gen. sg. f. — of the daughter) · निमित्तं (acc. sg. n. — on account of) · पाञ्चालराजः (nom. sg. m. — the Pañcāla king) · अर्हति (printed ऽ्हति, read अर्हति; pres. 3 sg. of √अर्ह् — ought) · कर्तुम् (infinitive of √कृ — to make) · अद्य (indecl. — today) · न (indecl. — not) · च (indecl. — and) · अपि (indecl. — also) · तत् (acc. sg. n. — that) · पातनम् (acc. sg. n. — bringing down) · अन्यथा (indecl. — otherwise) · इह (indecl. — here) · कर्तु (infinitive of √कृ — to do) · हि (indecl. — for / indeed) · शक्यं (nom. sg. n. — possible) · भुवि (loc. sg. f. — on the earth) · मानवेन (instr. sg. m. — by a man)
 
 **Imagery, sound & craft:** Sound and sight meet in “’Therefore the Pañcāla king ought not to feel” (1.208.29): the weight falls on ‘distress’
 
@@ -163,7 +163,7 @@ Opening at 1.208.21 with “’”That indeed would be my good”, the range run
 
 **What happens:** What happens at 1.208.30 is The narrative's move: “Even as Yudhiṣṭhira was speaking thus, another man—a …”
 
-**Word-by-word:** एवं (thus) · ब्रुवत्येव (uncertain) · युधिष्ठिरे (Yudhiṣṭhira (loc. sg.)) · तु (but / indeed) · पाञ्चालराजस्य (Pāñcāla + … (partial compound) + who / which) · समीपतोऽन्यः (uncertain) · तत्राजगामाशु (uncertain) · नरो (uncertain) · द्वितीयो (uncertain) · निवेदयिष्यन्निह (uncertain) · सिन्द्धमन्नम् (uncertain)
+**Word-by-word:** एवं (indecl. — thus) · ब्रुवति (pres. part. loc. sg. m. of √ब्रू — while speaking) · एव (indecl. — even) · युधिष्ठिरे (loc. sg. m. — Yudhiṣṭhira) · तु (indecl. — but / indeed) · पाञ्चालराजस्य (gen. sg. m. — of the Pañcāla king) · समीपतः (indecl. — from the presence) · अन्यः (nom. sg. m. — another) · तत्र (indecl. — there) · अजगाम (aorist 3 sg. of √गम् — arrived) · आशु (indecl. — swiftly) · नरो (printed नरो, read नरः; nom. sg. m. — a man) · द्वितीयो (printed द्वितीयो, read द्वितीयः; nom. sg. m. — second) · निवेदयिष्यन् (fut. part. nom. sg. m. of √विद् — intending to announce) · इह (indecl. — here) · सिन्द्धमन्नम् (printed सिन्द्धमन्नम्, read सिद्धमन्नम्; nom./acc. sg. n. — ready feast)
 
 **Imagery, sound & craft:** The line “Even as Yudhiṣṭhira was speaking thus, another man—a” gives 1.208.30 its picture — the weight falls on ‘yudhiṣṭhira’
 

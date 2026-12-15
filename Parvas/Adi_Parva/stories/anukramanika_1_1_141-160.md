@@ -47,7 +47,7 @@
 
 **What happens:** "Welcome in every way! By good fortune we behold Pāṇḍu's offspring" — the words "let welcome be spoken" were heard on all sides.
 
-**Word-by-word:** स्वागतम् (nom. sg. n. — welcome: सु well + आगत come) · सर्वथा (indecl. — in every way) · दिष्ट्या (instr. sg. f. of दिष्टि — by fortune) · पाण्डोः (gen. sg. m. — of Pāṇḍu) · पश्याम (pres. 1 pl. of √दृश् — we see) · सन्ततिम् (acc. sg. f. — the lineage) · उच्यताम् (imper. pass. 3 sg. of √वच् — let it be said) · स्वागतम् (nom. sg. n. — welcome) · इति (indecl. — thus) · वाचः (nom. pl. f. — words) · अश्रूयन्त (imperfect pass. 3 pl. of √श्रु — were heard) · सर्वशः (indecl. — on every side)
+**Word-by-word:** स्वागतम् (nom. sg. n. — welcome: सु well + आगत come) · सर्वथा (indecl. — in every way) · दिष्ट्या (instr. sg. f. of दिष्टि — by fortune) · पाण्डोः (gen. sg. m. — of Pāṇḍu) · पश्याम (imper. 1 pl. of √दृश् — we see) · सन्ततिम् (acc. sg. f. — the lineage) · उच्यताम् (imper. pass. 3 sg. of √वच् — let it be said) · स्वागतम् (nom. sg. n. — welcome) · इति (indecl. — thus) · वाचः (nom. pl. f. — words) · अश्रूयन्त (imperfect pass. 3 pl. of √श्रु — were heard) · सर्वशः (indecl. — on every side)
 
 **Imagery, sound & craft:** The welcome is choral: the whole city speaks the single word *svāgatam*. After the dispute of 141, the line confirms the adoption — the public accepts the boys as Pāṇḍu's progeny, and the acceptance sounds like a single voice from every street.
 

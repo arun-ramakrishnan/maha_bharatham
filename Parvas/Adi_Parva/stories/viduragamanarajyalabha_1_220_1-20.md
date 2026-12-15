@@ -18,7 +18,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The range’s larger problem reaches Karṇa as the court’s recognition of royal birth.
 
-**Word-by-word:** **कर्णेन** — by Karṇa · **च** — and · **विशांपते** — O lord of subjects; O people-lord · **पुत्रं** — son · **धृतराष्ट्रोऽब्रवीदिदम्** — Dhṛtarाष्ट्र (secure stem under the printed inflection)
+**Word-by-word:** दुर्योधनेन (instr. sg. m. — by Duryodhana) · एवम् (indecl. — thus) · उक्तः (nom. sg. m. pp. of √वच् — addressed) · कर्णेन (instr. sg. m. — by Karṇa) · च (indecl. — and) · विशांपते (voc. sg. m. of विशांपति — O lord of the people) · पुत्रम् (acc. sg. m. — to his son) · च (indecl. — and) · सूतपुत्रम् (acc. sg. m. — to the sūta's son: सूत + पुत्र) · च (indecl. — and) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · इदम् (acc. sg. n. of इदम् — this)
 
 **Imagery, sound & craft:** royal garments is the emblem; the listening assembly is the setting.
 
@@ -34,7 +34,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The action becomes legible through Vidura and the court’s recognition of royal birth.
 
-**Word-by-word:** **यथा** — as; just as · **युवाम्** — in for 1. युव (secure stem under the printed inflection) · **विदुरं** — Vidura · **प्रति** — toward; against; in return
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · अपि (indecl. — too) · एवम् (indecl. — thus) · एव (indecl. — just) · एतत् (acc. sg. n. of एतद् — this) · चिकीर्षामि (pres. 1 sg. of desid. √कृ — I desire to do) · यथा (indecl. — as) · युवाम् (nom. du. of युष्मद् — you two) · विवेक्तुम् (infinitive of वि-√विच् — to betray; printed विवेक्तुं) · न (indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · इच्छामि (pres. 1 sg. of √इष् — wish) · आकारम् (acc. sg. m. — demeanour; printed त्वाकारं) · विदुरम् (acc. sg. m. — to Vidura) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting faces reading conduct imply the listening assembly.
 
@@ -50,7 +50,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** Vidura confronts the detail that governs the court’s recognition of royal birth.
 
-**Word-by-word:** **विशेषतः** — especially; particularly · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** ततः (indecl. — therefore) · तेषाम् (gen. pl. m. of तद् — of them) · गुणान् (acc. pl. m. — virtues) · एव (indecl. — indeed) · कीर्तयामि (pres. 1 sg. caus. of √कीर्त् — I praise) · विशेषतः (indecl. — especially) · न (indecl. — not) · अवबुध्येत (opt. 3 sg. of अव-√बुध् — might discern) · विदुरः (nom. sg. m. — Vidura) · मम (gen. sg. of अस्मद् — my) · अभिप्रायम् (acc. sg. m. — intention) · इङ्गितैः (instr. pl. n. — from outward cues)
 
 **Imagery, sound & craft:** faces reading conduct gives the image motion; the listening assembly fixes its scale.
 
@@ -66,7 +66,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The range narrows to the court’s recognition of royal birth; Karṇa supplies the action.
 
-**Word-by-word:** **यच्च** — and what · **त्वं** — you · **मन्यसे** — you think; you consider · **तद्भवीहि** — = तज्ज (secure stem under the printed inflection) · **सुयोधन** — ‘fighting well’, euphemistic of Dur-yodhana (secure stem under the printed inflection) · **राधेय** — Rādheya; son of Rādhā, Karṇa · **मे** — of/to me; my
+**Word-by-word:** यत् (acc. sg. n. of यद् — what) · च (indecl. — and) · त्वम् (nom. sg. of युष्मद् — you) · मन्यसे (pres. 2 sg. of √मन् — deem) · प्राप्तम् (acc. sg. n. pp. of आ-√आप् — timely) · तत् (acc. sg. n. of तद् — that) · ब्रूहि (imper. 2 sg. of √ब्रू — tell; printed भवीहि) · सुयोधन (voc. sg. m. — O Suyodhana) · राधेय (voc. sg. m. — O Rādheya) · मन्यसे (pres. 2 sg. of √मन् — you deem) · यत् (acc. sg. n. of यद् — what) · च (indecl. — and) · प्राप्तकालम् (acc. sg. n. — timely) · वद (imper. 2 sg. of √वद् — tell) · आशु (indecl. — swiftly) · मे (gen. sg. of अस्मद् — to me)
 
 **Imagery, sound & craft:** The central image is faces reading conduct; the listening assembly frames it for the court.
 
@@ -82,7 +82,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** Kuntī/Pṛthā moves the scene past general talk and into the conspiracy against the Pāṇḍavas.
 
-**Word-by-word:** **कुन्तीपुत्रान्भेदयामो** — Kuntी (secure stem under the printed inflection) · **च** — and · **पाण्डवौ** — a son or descendant of Pāṇḍu or a partisan of the Pāṇḍava s (secure stem under the printed inflection)
+**Word-by-word:** अद्य (indecl. — today) · तान् (acc. pl. m. of तद् — them) · कुशलैः (instr. pl. m. — skilled) · विप्रैः (instr. pl. m. — by brahmins) · सुगुप्तैः (instr. pl. m. — discreet) · आप्तकारिभिः (instr. pl. m. — trustworthy agents: आप्त + कारिन्) · कुन्तीपुत्रान् (acc. pl. m. — the sons of Kuntī: कुन्ती + पुत्र) · भेदयामः (pres. 1 pl. caus. of √भिद् — let us sow dissension) · माद्रीपुत्रौ (acc. du. m. — the two sons of Mādrī; printed माद्रीपुत्री) · च (indecl. — and) · पाण्डवौ (acc. du. m. — the two Pāṇḍavas)
 
 **Imagery, sound & craft:** The verse lets whispered plans absorb the action and the listening assembly witness it.
 
@@ -98,7 +98,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** At this point Drupada reshapes the royal gift-giving.
 
-**Word-by-word:** **अथवा** — or else; alternatively · **द्रुपदो** — Drupada · **राजा** — king · **महद्धि्वित्तसंचयैः** — in for महत् (secure stem under the printed inflection)
+**Word-by-word:** अथवा (indecl. — or else) · द्रुपदः (nom. sg. m. — Drupada) · राजा (nom. sg. m. of राजन् — king) · महद्भिः (instr. pl. m. — vast; printed महद्धि्वित्त) · वित्तसंचयैः (instr. pl. m. — with hoards of wealth: वित्त + संचय) · पुत्राः (nom. pl. m. — sons) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — his) · प्रलोभ्यन्ताम् (imper. pass. 3 pl. caus. of √लुभ् — let them be enticed) · अमात्याः (nom. pl. m. — ministers) · च (indecl. — and) · एव (indecl. — indeed) · सर्वशः (indecl. — all)
 
 **Imagery, sound & craft:** The sensory stress falls on piled royal wealth; the listening assembly extends it into the scene.
 
@@ -114,7 +114,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The narrator lets Yudhiṣṭhira carry the court’s recognition of royal birth into its next posture.
 
-**Word-by-word:** **राजा** — king · **कुन्तीपुत्रं** — son of Kuntī · **युधिष्ठिरम्** — Yudhiṣṭhira · **अथ** — now; then · **वा** — or · **तेषां** — of them · **ते** — they; those
+**Word-by-word:** परित्यजेत् (opt. 3 sg. of परि-√त्यज् — might abandon) · यथा (indecl. — so that) · राजा (nom. sg. m. of राजन् — king) · कुन्तीपुत्रम् (acc. sg. m. — Kuntī's son) · युधिष्ठिरम् (acc. sg. m. — Yudhiṣṭhira) · अथ (indecl. — or else) · तत्र (indecl. — there) · एव (indecl. — just) · वा (indecl. — or) · तेषाम् (gen. pl. m. of तद् — to them) · निवासम् (acc. sg. m. — residence) · रोचयन्तु (imper. 3 pl. caus. of √रुच् — let them make attractive) · ते (nom. pl. m. of तद् — they)
 
 **Imagery, sound & craft:** Sound and sight meet around faces reading conduct, while the listening assembly supplies the background.
 
@@ -130,7 +130,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The turn is practical rather than ornamental: Drupada’s court handles the court’s recognition of royal birth.
 
-**Word-by-word:** **ते** — they; those · **मनः** — in for मनस् (secure stem under the printed inflection) · **कुर्वन्तु** — 6. कुरति , to utter a sound (secure stem under the printed inflection) · **पाण्डवाः** — Pāṇḍavas
+**Word-by-word:** इह (indecl. — here) · एषाम् (gen. pl. m. of इदम् — of them) · दोषवत् (acc. sg. m. — fraught with faults; printed दोषवद्धासं) · वासम् (acc. sg. m. — dwelling) · वर्णयन्तु (imper. 3 pl. caus. of √वर्ण् — let them depict) · पृथक् (indecl. — severally) · पृथक् (indecl. — severally) · ते (nom. pl. m. of तद् — those) · भिद्यमानाः (nom. pl. m. pres. part. pass. of √भिद् — being estranged) · तत्र (indecl. — there) · एव (indecl. — indeed) · मनः (acc. sg. n. of मनस् — mind) · कुर्वन्तु (imper. 3 pl. of √कृ — let them set) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** faces reading conduct and the listening assembly give the verse its visible grain; “Let them severally depict living here as fraught” places them in relation.
 
@@ -146,7 +146,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** A visible turn comes when Duryodhana’s faction engages the conspiracy against the Pāṇḍavas.
 
-**Word-by-word:** **अथवा** — or else; alternatively · **कुशलाः** — of a woman बाह्व्-आदि (secure stem under the printed inflection) · **पार्थान्भेदयन्त्वनुरागतः** — Pārthas; sons of Pṛthā (secure stem under the printed inflection)
+**Word-by-word:** अथवा (indecl. — or else) · कुशलाः (nom. pl. m. — clever) · केचित् (nom. pl. m. — certain) · उपायनिपुणाः (nom. pl. m. — adept in stratagem: उपाय + निपुण) · नराः (nom. pl. m. — men) · इतरेतरतः (indecl. — from one another) · पार्थान् (acc. pl. m. — the Pārthas) · भेदयन्तु (imper. 3 pl. caus. of √भिद् — let them estrange) · अनुरागतः (indecl. — from affection)
 
 **Imagery, sound & craft:** The line’s visual force comes from golden ornaments against the listening assembly.
 
@@ -162,7 +162,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The action points through Draupadī/Kṛṣṇā to the practical fact of the court’s recognition of royal birth.
 
-**Word-by-word:** **व्युत्थापयन्तु** — to turn away from , give up, abandon; to swerve from duty, forget one's self (secure stem under the printed inflection) · **वा** — or · **कृष्णां** — Kṛṣṇā/Draupadī · **हि** — for; indeed · **तत्** — that; because · **अथवा** — or else; alternatively · **पाण्डवांस्तस्यां** — Pāṇḍava (secure stem under the printed inflection) · **ताम्** — Lakṣmī (secure stem under the printed inflection)
+**Word-by-word:** व्युत्थापयन्तु (imper. 3 pl. caus. of वि-उद्-√स्था — let them turn away) · वा (indecl. — or) · कृष्णाम् (acc. sg. f. — Kṛṣṇā) · बहुत्वात् (abl. sg. n. — owing to plurality) · सुकरम् (nom. sg. n. — easy) · हि (indecl. — for) · तत् (nom. sg. n. of तद् — that) · अथवा (indecl. — or else) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · तस्याम् (loc. sg. f. of तद् — against her) · भेदयन्तु (imper. 3 pl. caus. of √भिद् — let them estrange) · ततः (indecl. — then) · च (indecl. — and) · ताम् (acc. sg. f. of तद् — her)
 
 **Imagery, sound & craft:** faces reading conduct defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -178,7 +178,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The verse keeps the conspiracy against the Pāṇḍavas close to Bhīma’s present situation.
 
-**Word-by-word:** **भीमसेनस्य** — Bhīmasena (secure stem under the printed inflection) · **वा** — or · **मृत्यर्विधीयतां** — मृत्-कण etc. See below (secure stem under the printed inflection) · **स** — he; that · **हि** — for; indeed · **तेषां** — of them
+**Word-by-word:** भीमसेनस्य (gen. sg. m. — of Bhīmasena) · वा (indecl. — or) · राजन् (voc. sg. m. of राजन् — O king) · उपायकुशलैः (instr. pl. m. — skilled in stratagem: उपाय + कुशल) · नरैः (instr. pl. m. — by men) · मृत्युः (nom. sg. m. — death; printed मृत्यर्) · विधीयताम् (imper. pass. 3 sg. of वि-√धा — let it be contrived) · छन्नैः (instr. pl. m. — covert) · सः (nom. sg. m. of तद् — he) · हि (indecl. — for) · तेषाम् (gen. pl. m. of तद् — of them) · बलाधिकः (nom. sg. m. — strongest: बल + अधिक)
 
 **Imagery, sound & craft:** golden ornaments marks rank and presence; royal feast marks atmosphere.
 
@@ -194,7 +194,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** A specific decision or event appears in the mythic or royal precedent; Yudhiṣṭhira embodies it.
 
-**Word-by-word:** **हि** — for; indeed · **कौन्तेयः** — Kuntī , of Yudhiṣṭhira , Bhīma-sena , and Arjuna (secure stem under the printed inflection) · **पुरा** — formerly; long ago · **चास्मान्न** — wrong spelling for चाष (secure stem under the printed inflection) · **मन्यते** — thinking one's self to be, passing for, appearing as (secure stem under the printed inflection) · **तेषां** — of them · **चैव** — and indeed · **परायणम्** — supreme refuge; highest goal
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · आश्रित्य (gerund of आ-√श्रि — relying on) · हि (indecl. — for) · कौन्तेयः (nom. sg. m. — the son of Kuntī) · पुरा (indecl. — from of old) · च (indecl. — and) · अस्मान् (acc. pl. of अस्मद् — us) · न (indecl. — not) · मन्यते (pres. 3 sg. of √मन् — regards) · सः (nom. sg. m. of तद् — he) · हि (indecl. — for) · तीक्ष्णः (nom. sg. m. — fierce) · च (indecl. — and) · शूरः (nom. sg. m. — heroic) · च (indecl. — and) · तेषाम् (gen. pl. m. of तद् — of them) · च (indecl. — and) · एव (indecl. — indeed) · परायणम् (nom. sg. n. — mainstay)
 
 **Imagery, sound & craft:** “Relying on him, Kuntī’s son has from of” asks the reader to see an old tale entering the hall before parsing the listening assembly.
 
@@ -210,7 +210,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The episode’s pressure arrives at the opposing warriors through the collision of the two armies.
 
-**Word-by-word:** **न** — not/no · **राज्याय** — for kingdom/sovereignty · **स** — he; that · **हि** — for; indeed · **तेषां** — of them
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — when he; printed तस्मिस्त्वभिहते) · तु (indecl. — but) · अभिहते (loc. sg. m. pp. of अभि-√हन् — struck down) · राजन् (voc. sg. m. of राजन् — O king) · हतोत्साहाः (nom. pl. m. — stripped of spirit: हत + उत्साह) · हतौजसः (nom. pl. m. — stripped of might: हत + ओजस्) · यतिष्यन्ते (fut. 3 pl. of √यत् — will strive) · न (indecl. — not) · राज्याय (dat. sg. n. — for the kingdom) · सः (nom. sg. m. of तद् — he) · हि (indecl. — for) · तेषाम् (gen. pl. m. of तद् — of them) · व्यपाश्रयः (nom. sg. m. — refuge)
 
 **Imagery, sound & craft:** meeting weapons and dust dominates the foreground, and the listening assembly broadens the scene.
 
@@ -226,7 +226,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** Arjuna becomes the instrument through which the collision of the two armies advances.
 
-**Word-by-word:** **वृकोदरे** — ‘wolf-bellied’, of Bhīma (secure stem under the printed inflection) · **फाल्गुनो** — mf n. relating to the Nakṣatra Phalgunī (secure stem under the printed inflection) · **राधेयस्य** — Rādheya; son of Rādhā, Karṇa (secure stem under the printed inflection) · **न** — not/no
+**Word-by-word:** अजेयः (nom. sg. m. — invincible) · हि (indecl. — indeed) · अर्जुनः (nom. sg. m. — Arjuna; printed हार्जुनः) · सङ्खे (loc. sg. m. — in battle; printed सङ्को) · पृष्ठगोपे (loc. sg. m. — when guarding the rear: पृष्ठ + गोप) · वृकोदरे (loc. sg. m. — Vṛkodara) · तम् (acc. sg. m. of तद् — him) · ऋते (indecl. — without) · फाल्गुनः (nom. sg. m. — Phālguna) · युद्धे (loc. sg. n. — in combat) · राधेयस्य (gen. sg. m. — of Rādheya) · न (indecl. — not) · पादभाक् (nom. sg. m. — one who holds a quarter: पाद + भाक्)
 
 **Imagery, sound & craft:** meeting weapons and dust and the listening assembly make the abstraction of the speech physically present.
 
@@ -242,7 +242,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The narrative ties Bhīma’s movement to the court’s recognition of royal birth.
 
-**Word-by-word:** **ते** — they; those · **जानानास्तु** — √ ज्ञा (secure stem under the printed inflection) · **भीमसेनमृते** — Bhīmasena (secure stem under the printed inflection) · **अस्मान्बलवतो** — a base from which some forms of इद॑म् are formed (secure stem under the printed inflection) · **ज्ञात्वा** — known, ascertained, comprehended, perceived, understood (inflected form) · **न** — not/no
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · जानानाः (nom. pl. m. pres. part. of √ज्ञा — knowing) · तु (indecl. — but) · दौर्बल्यम् (acc. sg. n. — weakness) · भीमसेनम् (acc. sg. m. — Bhīmasena) · ऋते (indecl. — without) · महत् (acc. sg. n. — great) · अस्मान् (acc. pl. of अस्मद् — us) · बलवतः (acc. pl. m. — strong) · ज्ञात्वा (gerund of √ज्ञा — having known) · न (indecl. — not) · यतिष्यन्ति (fut. 3 pl. of √यत् — will strive) · दुर्बलाः (nom. pl. m. — weak)
 
 **Imagery, sound & craft:** The image moves from royal feast outward to the listening assembly.
 
@@ -258,7 +258,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** Instead of leaving Somadatti’s policy analysis abstract, the verse gives it to Somadatti.
 
-**Word-by-word:** **वा** — or · **तेषु** — among them; in those · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** इह (indecl. — here) · आगतेषु (loc. pl. m. pp. of आ-√गम् — having come; printed इहागतेषु) · वा (indecl. — or) · तेषु (loc. pl. m. of तद् — when they) · निदेशवशवर्तिषु (loc. pl. m. — subject to our command: निदेश + वश + वर्तिन्) · प्रवर्तिष्यामहे (fut. 1 pl. of प्र-√वृत् — we shall carry out) · राजन् (voc. sg. m. of राजन् — O king) · यथाशास्त्रम् (indecl. — according to the treatises; printed यथाशास्तरं) · निबर्हणम् (acc. sg. n. — destruction)
 
 **Imagery, sound & craft:** the palace halls carries the verse’s pressure, while royal feast keeps it public.
 
@@ -274,7 +274,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The verse’s concrete step is the court’s recognition of royal birth, set in motion by Drupada.
 
-**Word-by-word:** **वा** — or · **वदतां** — of those speaking; among speakers · **तेषां** — of them · **ततः** — then; thereafter
+**Word-by-word:** दर्पम् (acc. sg. m. — arrogance; printed दर्प) · वा (indecl. — or) · वदताम् (imper. 3 sg. of √वद् — let him speak; printed वदतां) · तेषाम् (gen. pl. m. of तद् — of them) · केचित् (nom. pl. m. — certain) · अत्र (indecl. — here; printed केचिदत्र) · मनस्विनः (nom. pl. m. — spirited) · द्रुपदस्य (gen. sg. m. — of Drupada; printed द्ुपदस्य) · आत्मजाः (nom. pl. m. — sons) · राजन् (voc. sg. m. of राजन् — O king) · प्रभिद्यन्ते (imper. pass. 3 pl. of प्र-√भिद् — become estranged) · ततः (indecl. — then) · परैः (instr. pl. m. — with others)
 
 **Imagery, sound & craft:** The diction makes faces reading conduct tactile and the listening assembly audible.
 
@@ -290,7 +290,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The frame tightens around the court’s recognition of royal birth as Kuntī/Pṛthā acts.
 
-**Word-by-word:** **अथवा** — or else; alternatively · **दर्शनीयाभिः** — of °य (secure stem under the printed inflection) · **कौन्तेयस्ततः** — Kuntī , of Yudhiṣṭhira , Bhīma-sena , and Arjuna (secure stem under the printed inflection) · **कृष्णा** — Kṛṣṇā/Draupadī; also dark one
+**Word-by-word:** अथवा (indecl. — or else) · दर्शनीयाभिः (instr. pl. f. — lovely) · प्रमदाभिः (instr. pl. f. — by women) · विलोभ्यताम् (imper. pass. 3 sg. caus. of वि-√लुभ् — let each be enticed) · एकैकः (nom. sg. m. — each one) · तत्र (indecl. — there) · कौन्तेयः (nom. sg. m. — the son of Kuntī) · ततः (indecl. — then) · कृष्णा (nom. sg. f. — Kṛṣṇā) · विरज्यताम् (imper. pass. 3 sg. of वि-√रञ्ज् — let her become disaffected)
 
 **Imagery, sound & craft:** The verse works by contrast, setting faces reading conduct beside the listening assembly.
 
@@ -306,7 +306,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** The verse follows Karṇa into the collision of the two armies, letting “let Rādheya be sent to bring them here” mark the shift.
 
-**Word-by-word:** **चैव** — and indeed · **राधेयस्तेषामागमनाय** — Rādheya; son of Rādhā, Karṇa (secure stem under the printed inflection) · **वै** — indeed
+**Word-by-word:** प्रेष्यताम् (imper. pass. 3 sg. of प्र-√इष् — let be sent) · च (indecl. — and) · एव (indecl. — indeed) · राधेयः (nom. sg. m. — Rādheya) · तेषाम् (gen. pl. m. of तद् — of them) · आगमनाय (dat. sg. n. — for the coming) · वै (indecl. — indeed) · तैः (instr. pl. m. of तद् — by those) · तैः (instr. pl. m. of तद् — by those) · प्रकारैः (instr. pl. m. — by means) · सन्नीय (gerund of सम्-√नी — having drawn together) · पात्यन्ताम् (imper. pass. 3 pl. caus. of √पत् — let them be struck down) · आप्तकारिभिः (instr. pl. m. — by trusted agents: आप्त + कारिन्)
 
 **Imagery, sound & craft:** “let Rādheya be sent to bring them here” turns meeting weapons and dust into the verse’s hinge; the listening assembly gives the eye a resting place.
 
@@ -322,7 +322,7 @@ Dhṛtarāṣṭra admits he shared Duryodhana’s desire but concealed it from 
 
 **What happens:** the disputants is placed inside the dispute over one wife and five husbands: “Whichever of these stratagems you deem faultless.”
 
-**Word-by-word:** **तस्य** — of him; his · **पुरा** — formerly; long ago · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** एतेषाम् (gen. pl. m. of एतद् — of these) · अपि (indecl. — also) · उपायानाम् (gen. pl. m. — stratagems) · यः (nom. sg. m. of यद् — whichever) · ते (gen. sg. of युष्मद् — by you) · निर्दोषवान् (nom. sg. m. — faultless) · मतः (nom. sg. m. pp. of √मन् — deemed) · तस्य (gen. sg. m. of तद् — of it) · प्रयोगम् (acc. sg. m. — practice) · आतिष्ठ (imper. 2 sg. of आ-√स्था — put into practice) · पुरा (indecl. — before) · कालः (nom. sg. m. — the time) · अतिवर्तते (pres. 3 sg. of अति-√वृत् — passes)
 
 **Imagery, sound & craft:** The verse’s craft is compression: golden ornaments and the listening assembly do the narrative work.
 

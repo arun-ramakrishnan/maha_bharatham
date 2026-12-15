@@ -98,7 +98,7 @@ Karṇa rejects cautious policy as divided thinking and demands an immediate cru
 
 **What happens:** A visible turn comes when the city’s defenders engages Drupada’s fortified city.
 
-**Word-by-word:** भवन्तः (nom. pl. m. — you) · च (indecl. — and) · तथा (indecl. — so) · हृष्टाः (nom. pl. m. — delighted) · स्वबाहुबलशालिनः (nom. pl. m. — strong in their own arms: स्व + बाहु + बल + शालिन्) · प्राकारम् (acc. sg. m. — rampart) · अवमृद्नन्तु (imper. 3 pl. of ava-√mṛd — let them crush; printed अवमुृद्वन्तु) · परिघाः (acc. pl. m. — iron bars) · पूरयन्तु (imper. 3 pl. caus. of √pṝ — let them fill) · अपि (indecl. — also)
+**Word-by-word:** भवन्तः (nom. pl. m. — you) · च (indecl. — and) · तथा (indecl. — so) · हृष्टाः (nom. pl. m. — delighted) · स्वबाहुबलशालिनः (nom. pl. m. — strong in their own arms: स्व + बाहु + बल + शालिन्) · प्राकारम् (acc. sg. m. — rampart) · अवमृद्नन्तु (imper. 3 pl. of ava-√mṛd — let them crush; printed अवमुृद्वन्तु) · परिघाः (nom. pl. m. — iron bars) · पूरयन्तु (imper. 3 pl. caus. of √pṝ — let them fill) · अपि (indecl. — also)
 
 **Imagery, sound & craft:** The image-field is carried by the fortified city; the listening assembly surrounds it with atmosphere.
 

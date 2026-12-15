@@ -20,7 +20,7 @@ Janamejaya said: O Brahmin sage, I wish to hear of the origin of Drupada as well
 
 **What happens:** said Janamejaya; sage Brahmin O; weapons acquired how and born how also Drupada of origin hear to wish I
 
-**Word-by-word:** द्रुपदस्यापि विप्रषे श्रोतुमिच्छामि संभवम् (Janamejaya said: “O Brahmin sage) · कथं चापि समुत्पन्नः कथमस्त्राण्यवाप्तवान् (I wish to hear of the origin of Drupada as well—how he was born and how he acquired his weapons.)
+**Word-by-word:** द्रुपदस्य (gen. sg. m. of द्रुपद — of Drupada) · अपि (indecl. — as well) · विप्रर्षे (voc. sg. m. of विप्रर्षि — O Brahmin sage) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामि (pres. 1 sg. of √इष् — I wish) · संभवम् (acc. sg. m. of संभव — of the origin) · कथम् (indecl. — how) · च (indecl. — and) · अपि (indecl. — also) · समुत्पन्नः (pp. nom. sg. m. of √पद् — he was born) · कथम् (indecl. — how) · अस्त्राणि (acc. pl. n. of अस्त्र — his weapons) · अवाप्तवान् (pp. nom. sg. m. of √आप् — he acquired)
 
 > द्रुपदस्यापि विप्रषे श्रोतुमिच्छामि संभवम्। कथं चापि समुत्पन्नः कथमस्त्राण्यवाप्तवान् ॥ १ ॥
 
@@ -28,7 +28,7 @@ Janamejaya said: O Brahmin sage, I wish to hear of the origin of Drupada as well
 
 **What happens:** blessed O; you from hear to desire this I; sages twice-born of foremost O; again and again recounted births in curiosity great
 
-**Word-by-word:** एतदिच्छामि भगवंस्वत्तः श्रोतुं द्विजोत्तम (This I desire to hear from you, O blessed one) · कौतूहलं जन्मसु मे कीर्त्यमानेष्वनेकशः (O foremost of twice-born sages; great is my curiosity as these wondrous births are recounted again and again.)
+**Word-by-word:** एतत् (acc. sg. n. of एतद् — this) · इच्छामि (pres. 1 sg. of √इष् — I desire to hear) · भगवन् (voc. sg. m. of भगवत् — O blessed one) · त्वत्तः (abl. sg. of युष्मद् — from you) · श्रोतुम् (infinitive of √श्रु — to hear) · द्विजोत्तम (voc. sg. m. of द्विजोत्तम — O foremost of twice-born) · कौतूहलम् (nom. sg. n. of कौतूहल — great is my curiosity) · जन्मसु (loc. pl. n. of जन्मन् — as these births) · मे (gen. sg. of अस्मद् — my) · कीर्त्यमानेषु (pres. part. loc. pl. n. of √कॄत् — are recounted) · अनेकशः (indecl. — again and again)
 
 **Imagery, sound & craft:** Katham utpannaḥ, katham astrāṇy avāptavān (1, how born, how weapons attained) — the double question as adhyāya program; kauṭūhalam janmasu... anekaśaḥ (2, curiosity at births recounted many-times) — the frame's appetite-note.
 
@@ -46,7 +46,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **What happens:** said Vaiśampāyana; Pāñcālas of king a was there; offspring for sake son a desiring; forest to went; austerity severe exceedingly performed
 
-**Word-by-word:** राजा बभूव पाञ्चालः पुत्रार्थी पुत्रकारणात् (Vaiśampāyana said: “There was a king of the Pāñcālas who) · वनं गतो महाराजस्तपस्तेपे सुदारुणम् (desiring a son, went to the forest for the sake of offspring and performed exceedingly severe austerity.)
+**Word-by-word:** राजा (nom. sg. m. of राजन् — there was a king) · बभूव (perfect 3 sg. of √भू — was) · पाञ्चालः (nom. sg. m. of पाञ्चाल — of the Pāñcālas) · पुत्रार्थी (nom. sg. m. of पुत्रार्थिन् — desiring a son) · पुत्रकारणात् (abl. sg. n. of पुत्रकारण — for the sake of offspring) · वनम् (acc. sg. n. of वन — to the forest) · गतः (pp. nom. sg. m. of √गम् — went) · महाराज (voc. sg. m. of महाराज — O great king) · तपः (acc. sg. n. of तपस् — austerity) · तेपे (perfect 3 sg. of √तप् — performed) · सुदारुणम् (acc. sg. n. of सुदारुण — exceedingly severe)
 
 > राजा बभूव पाञ्चालः पुत्रार्थी पुत्रकारणात्। वनं गतो महाराजस्तपस्तेपे सुदारुणम् ॥ ३ ॥
 
@@ -54,7 +54,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **What happens:** vows sharpened of seers great propitiating diligently; deer of herds filled forest in mortification practiced king that while
 
-**Word-by-word:** आराधयन्त्रयत्नेन महर्षीन्संशितव्रतान् (Diligently propitiating the great seers of sharpened vows) · तस्य संतप्यमानस्य वने मृगगणायुते (while that king practiced mortification in the forest filled with herds of deer,)
+**Word-by-word:** आराधयन् (pres. part. nom. sg. m. of √राध् — diligently propitiating) · यत्नेन (instr. sg. m. of यत्न — with diligence) · महर्षीन् (acc. pl. m. of महर्षि — the great seers) · संशितव्रतान् (acc. pl. m. of संशितव्रत — of sharpened vows) · तस्य (gen. sg. m. of तद् — his) · संतप्यमानस्य (pres. part. gen. sg. m. of √तप् — mortification) · वने (loc. sg. n. of वन — in the forest) · मृगगणायुते (loc. sg. n. of मृगगणायुत — thronged with herds of deer)
 
 > राजा बभूव पाञ्चालः पुत्रार्थी पुत्रकारणात्। वनं गतो महाराजस्तपस्तेपे सुदारुणम् ॥ ३ ॥
 
@@ -62,7 +62,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **What happens:** king O; son a for quest in passed time long very a; penance fiercer still undertook splendor great of monarch that yet
 
-**Word-by-word:** कालस्तु सुमहान्राजन्नत्ययात्सुतकारणात् (a very long time passed, O king) · स तु राजा महातेजास्तपस्तीव्रं समाददे (in his quest for a son; yet that monarch of great splendor undertook still fiercer penance.)
+**Word-by-word:** कालः (nom. sg. m. of काल — a very long time) · तु (indecl. — but) · सुमहान् (nom. sg. m. of सुमहत् — very great) · राजन् (voc. sg. m. of राजन् — O king) · अत्ययात् (imperfect 3 sg. of √इ — passed) · सुतकारणात् (abl. sg. n. of सुतकारण — in his quest for a son) · सः (nom. sg. m. of तद् — yet that) · तु (indecl. — but) · राजा (nom. sg. m. of राजन् — monarch) · महातेजाः (nom. sg. m. of महातेजस् — of great splendour) · तपः (acc. sg. n. of तपस् — penance) · तीव्रम् (acc. sg. n. of तीव्र — fiercer) · समाददे (perfect 3 sg. of √दा — undertook)
 
 > राजा बभूव पाञ्चालः पुत्रार्थी पुत्रकारणात्। वनं गतो महाराजस्तपस्तेपे सुदारुणम् ॥ ३ ॥
 
@@ -70,7 +70,7 @@ Vaiśampāyana said: there was a king of the Pāñcālas who, desiring a son, we
 
 **What happens:** Bhārata O; thus continued monarch mighty-armed that as; food without entirely went likewise and; air upon solely subsisted time a for
 
-**Word-by-word:** कंचित्कालं वायुभक्षो निराहारस्तथैव च (For a time he subsisted solely upon air, and likewise went entirely without food) · तथैव तु महाबाहोर्वरतमानस्य भारत (as that mighty-armed monarch continued thus, O Bhārata,)
+**Word-by-word:** कञ्चित् (acc. sg. m. of किम् — for some) · कालम् (acc. sg. m. of काल — time) · वायुभक्षः (nom. sg. m. of वायुभक्ष — subsisting solely upon air) · निराहारः (nom. sg. m. of निराहार — foodless) · तथा (indecl. — and likewise) · एव (indecl. — entirely) · च (indecl. — and) · तथैव (indecl. — thus) · तु (indecl. — but) · महाबाहोः (gen. sg. m. of महाबाहु — of that mighty-armed monarch) · वर्तमानस्य (printed वरतमानस्य, read वर्तमानस्य; pres. part. gen. sg. m. of √वृत् — continuing thus) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** Putrārthī putrakāraṇāt (3, son-desiring for son's sake) — tautology as desperation; vāyubhakṣaḥ nirāhāraḥ (6, air-eating, foodless) — diet escalating with failure.
 
@@ -88,7 +88,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **What happens:** kings of foremost O; him for passed time of stretch long a; thereafter long not then; desire kindles that spring season in
 
-**Word-by-word:** कालस्तस्य महाराज यातो वै नृपसत्तम (a long stretch of time passed by for him, O foremost of kings. Then) · ततो नातिचिरात्काले वसन्ते कामदीपने (not long thereafter, in the season of spring that kindles desire,)
+**Word-by-word:** कालः (nom. sg. m. of काल — a long stretch of time) · तस्य (gen. sg. m. of तद् — for him) · महाराज (voc. sg. m. of महाराज — O foremost of kings) · यातः (pp. nom. sg. m. of √या — passed by) · वै (indecl. — then) · नृपसत्तम (voc. sg. m. of नृपसत्तम — O foremost of kings) · ततः (indecl. — then) · नातिचिरात् (indecl. — not long thereafter) · काले (loc. sg. m. of काल — in the season) · वसन्ते (loc. sg. m. of वसन्त — of spring) · कामदीपने (loc. sg. n. of कामदीपन — that kindles desire)
 
 > कालस्तस्य महाराज यातो वै नृपसत्तम। ततो नातिचिरात्काले वसन्ते कामदीपने ॥ ७ ॥
 
@@ -96,7 +96,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **What happens:** Gaṅgā river of bank to went king lotus-eyed; beings living all to enchanting grove Aśoka blossoming a in
 
-**Word-by-word:** फुल्लाशोकवने चैव प्राणिनां सुमनोहरे (in a blossoming Aśoka grove enchanting to all living beings) · नद्यास्तीरं ततो गत्वा गङ्गायाः पद्मलोचनः (the lotus-eyed king went to the bank of the river Gaṅgā.)
+**Word-by-word:** फुल्लाशोकवने (loc. sg. n. of फुल्लाशोकवन — in a blossoming Aśoka grove) · च (indecl. — and) · एव (indecl. — indeed) · प्राणिनाम् (gen. pl. m. of प्राणिन् — enchanting to all living beings) · सुमनोहरे (loc. sg. n. of सुमनोहर — enchanting) · नद्याः (gen. sg. f. of नदी — to the river) · तीरे (loc. sg. n. of तीर — bank) · ततः (indecl. — then) · गत्वा (gerund of √गम् — having gone) · गङ्गायाः (gen. sg. f. of गङ्गा — of the Gaṅgā) · पद्मलोचनः (nom. sg. m. of पद्मलोचन — the lotus-eyed king)
 
 > कालस्तस्य महाराज यातो वै नृपसत्तम। ततो नातिचिरात्काले वसन्ते कामदीपने ॥ ७ ॥
 
@@ -104,7 +104,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **What happens:** men of lord O; Bharatas of best O; vows in steadfast remained king the there; afterward long not then; forest very that into
 
-**Word-by-word:** नियमस्थश्च राजासीत्तदा भरतसत्तम (There the king remained steadfast in his vows, O best of the Bharatas. Then) · ततो नातिचिरात्काले वनं तन्मनुजेश्वर (not long afterward, into that very forest, O lord of men,)
+**Word-by-word:** नियमस्थः (nom. sg. m. of नियमस्थ — steadfast in his vows) · च (indecl. — and) · राजा (nom. sg. m. of राजन् — the king remained) · आसीत् (imperfect 3 sg. of √अस् — was) · तदा (indecl. — there) · भरतसत्तम (voc. sg. m. of भरतसत्तम — O best of the Bharatas) · ततः (indecl. — then) · नातिचिरात् (indecl. — not long afterward) · काले (loc. sg. m. of काल — at that time) · वनम् (acc. sg. n. of वन — into that very forest) · तत् (acc. sg. n. of तद् — that) · मनुजेश्वर (voc. sg. m. of मनुजेश्वर — O lord of men)
 
 > कालस्तस्य महाराज यातो वै नृपसत्तम। ततो नातिचिरात्काले वसन्ते कामदीपने ॥ ७ ॥
 
@@ -112,7 +112,7 @@ A long stretch of time passed by for him, O foremost of kings. Then, not long th
 
 **What happens:** sight king's within came she; trees flowering among herself decking; Menakā named Apsaras renowned
 
-**Word-by-word:** संप्राप्ता ह्यप्सरा राजन्मेनकेत्यभिविश्रुता (there came the renowned Apsaras named Menakā) · पुष्पद्रुमान्सञ्चमाना राज्ञो दर्शनमागमत् (decking herself among the flowering trees, she came within the king’s sight.)
+**Word-by-word:** संप्राप्ता (pp. nom. sg. f. of √आप् — there came) · हि (indecl. — indeed) · अप्सरा (nom. sg. f. of अप्सर — the Apsaras) · राजन् (voc. sg. m. of राजन् — O king) · मेनका (nom. sg. f. of मेनका — named Menakā) · इति (indecl. — thus) · अभिविश्रुता (pp. nom. sg. f. of √श्रु — renowned) · पुष्पद्रुमान् (acc. pl. m. of पुष्पद्रुम — among the flowering trees) · सञ्चमाना (pres. part. nom. sg. f. of √चम् — adorning herself) · राज्ञः (gen. sg. m. of राजन् — within the king's) · दर्शनम् (acc. sg. n. of दर्शन — sight) · आगमत् (imperfect 3 sg. of √गम् — she came)
 
 **Imagery, sound & craft:** Vasante kāmadīpane (7, in spring, desire-kindling) — season named by its erotic function; phullāśokavane... Gaṅgāyāḥ nadī-tīre (8, flowering-aśoka grove, Gaṅgā's riverbank) — the erotic geography in two locatives.
 
@@ -130,7 +130,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **What happens:** monarch O; spot that in standing king the saw not she; ground to fell seed king's Apsaras that beholding upon yet
 
-**Word-by-word:** न ददर्श तु सा राजंस्त्र स्थानगतं नृपम् (She did not see the king standing there in that spot, O monarch) · दृष्ट्रा चाप्सरसं तां तु शुक्रं राज्ञोऽपतद्भुवि (yet upon beholding that Apsaras, the king’s seed fell to the ground.)
+**Word-by-word:** न (indecl. — not) · ददर्श (perfect 3 sg. of √दृश् — saw) · तु (indecl. — but) · सा (nom. sg. f. of तद् — she) · राजन् (voc. sg. m. of राजन् — O monarch) · तत्र (indecl. — there) · स्थानगतम् (acc. sg. m. of स्थानगत — standing there) · नृपम् (acc. sg. m. of नृप — the king) · दृष्ट्वा (printed दृष्ट्रा, read दृष्ट्वा; gerund of √दृश् — yet upon beholding) · च (indecl. — and) · अप्सरसम् (acc. sg. f. of अप्सर — that Apsaras) · ताम् (acc. sg. f. of तद् — her) · तु (indecl. — but) · शुक्रं (nom. sg. n. of शुक्र — the king's seed) · राज्ञः (gen. sg. m. of राजन् — of the king) · अपतत् (imperfect 3 sg. of √पत् — fell) · भुवि (loc. sg. f. of भू — to the ground)
 
 > न ददर्श तु सा राजंस्त्र स्थानगतं नृपम्। दृष्ट्रा चाप्सरसं तां तु शुक्रं राज्ञोऽपतद्भुवि ॥ ११ ॥
 
@@ -138,7 +138,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **What happens:** one long-lived O; feet his with upon stepped himself it; bashfulness with overcome kings of king that then; being into came Drupada that from and
 
-**Word-by-word:** ततः स राजा राजेन्द्र लञ्चया नृपतिः स्वयम् (Then that king of kings, overcome with bashfulness) · पद्भ्यामाक्रमतायुष्मंस्ततस्तु द्वुपदोऽभवत् (himself stepped upon it with his feet, O long-lived one—and from that, Drupada came into being.)
+**Word-by-word:** ततः (indecl. — then) · सः (nom. sg. m. of तद् — that) · राजा (nom. sg. m. of राजन् — king) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O king of kings) · लज्जया (instr. sg. f. of लज्जा — overcome with bashfulness) · नृपतिः (nom. sg. m. of नृपति — that king) · स्वयम् (indecl. — himself) · पादाभ्याम् (instr. du. m. of पाद — with his feet) · आक्रमत (imperfect 3 sg. of √क्रम् — stepped upon it) · आयुष्मन् (printed आयुष्मंस्ततस्तु, read आयुष्मन्; voc. sg. m. of आयुष्मत् — O long-lived one) · ततः (indecl. — then) · तु (indecl. — but) · द्रुपदः (printed द्वुपदो, read द्रुपदः; nom. sg. m. of द्रुपद — Drupada) · अभवत् (imperfect 3 sg. of √भू — came into being)
 
 > न ददर्श तु सा राजंस्त्र स्थानगतं नृपम्। दृष्ट्रा चाप्सरसं तां तु शुक्रं राज्ञोऽपतद्भुवि ॥ ११ ॥
 
@@ -146,7 +146,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **What happens:** feet of tread from right forth sprang swiftly son a; sage royal perfected-self that austerity of power by for
 
-**Word-by-word:** ततस्तु तपसा तस्य राजर्षेर्भावितात्मनः (For by the power of the austerity of that self-perfected royal sage) · (पुत्रः समभवच्छीघ्रं पदोस्तस्य क्रमेण तु (a son swiftly sprang forth right from the tread of his feet.)
+**Word-by-word:** ततः (indecl. — then) · तु (indecl. — but) · तपसा (instr. sg. n. of तपस् — by the power of the austerity) · तस्य (gen. sg. m. of तद् — of that) · राजर्षेः (gen. sg. m. of राजर्षि — self-perfected royal sage) · भावितात्मनः (gen. sg. m. of भावितात्मन् — self-perfected) · पुत्रः (nom. sg. m. of पुत्र — a son) · समभवत् (imperfect 3 sg. of √भू — sprang forth) · शीघ्रम् (indecl. — swiftly) · पादयोः (gen. du. m. of पाद — right from the tread of his feet) · तस्य (gen. sg. m. of तद् — his) · क्रमेण (instr. sg. m. of क्रम — in that tread) · तु (indecl. — but)
 
 > न ददर्श तु सा राजंस्त्र स्थानगतं नृपम्। दृष्ट्रा चाप्सरसं तां तु शुक्रं राज्ञोऽपतद्भुवि ॥ ११ ॥
 
@@ -154,7 +154,7 @@ She did not see the king standing there in that spot, O monarch; yet upon behold
 
 **What happens:** Bhārata O; Drupada called be him let name the him upon bestowed assembled austerity in rich learned sages all therefore
 
-**Word-by-word:** तेनास्य ऋषयः सर्वे समागम्य तपोधनाः · नाम चक्कुर्हि विद्धांसो द्रुपदोऽस्त्विति भारत (Therefore all the learned sages rich in austerity assembled and bestowed upon him the name: ‘Let him be called Drupada!’ O Bhārata.)
+**Word-by-word:** तेन (indecl. — therefore) · अस्य (gen. sg. m. of इदम् — upon him) · ऋषयः (nom. pl. m. of ऋषि — all the sages) · सर्वे (nom. pl. m. of सर्व — all) · समागम्य (gerund of √गम् — assembled) · तपोधनाः (nom. pl. m. of तपोधन — rich in austerity) · नाम (indecl. — the name) · चक्रुः (perfect 3 pl. of √कृ — bestowed upon him) · हि (indecl. — indeed) · विद्वांसः (nom. pl. m. of विद्वत् — the learned) · द्रुपदः (nom. sg. m. of द्रुपद — Drupada) · अस्तु (imperative 3 sg. of √अस् — let him be called) · इति (indecl. — thus) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** Śukram apatat bhūvi (11, seed fell on ground) — the fall as birth-act; lajjayā... pādābhyām ākramat... tasmād drupado 'bhavat (12, bashfully stepped with feet... from that became Drupada) — foot as midwife; pādākramaṇāt... sadyas sambabhūva (13, from foot-treading quickly became) — tread credited as womb.
 
@@ -172,7 +172,7 @@ And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily
 
 **What happens:** monarchs of best O; Bhārata O; king O; Bharadvāja of hermitage very the in and; comforts every with blessed; happily grew up there he
 
-**Word-by-word:** स तस्यैवाश्रमे राजन्भरद्वाजस्य भारत (And in the very hermitage of Bharadvāja, O king, O Bhārata) · ववृधे सुमुखं तत्र कामैः सर्वर्नुपोत्तम (he grew up happily there, blessed with every comfort, O best of monarchs.)
+**Word-by-word:** सः (nom. sg. m. of तद् — and he) · तस्य (gen. sg. m. of तद् — he) · एव (indecl. — very) · आश्रमे (loc. sg. m. of आश्रम — in the hermitage) · राजन् (voc. sg. m. of राजन् — O king) · भरद्वाजस्य (gen. sg. m. of भरद्वाज — of Bharadvāja) · भारत (voc. sg. m. of भारत — O Bhārata) · ववृधे (perfect 3 sg. of √वृध् — grew up) · सुमुखम् (indecl. — happily) · तत्र (indecl. — there) · कामैः (instr. pl. m. of काम — blessed with every comfort) · सर्वैः (instr. pl. m. of सर्व — all) · नृपोत्तम (voc. sg. m. of नृपोत्तम — O best of monarchs)
 
 > स तस्यैवाश्रमे राजन्भरद्वाजस्य भारत। ववृधे सुमुखं तत्र कामैः सर्वर्नुपोत्तम ॥ १५ ॥
 
@@ -180,7 +180,7 @@ And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily
 
 **What happens:** kings of kings O; kingdom own his to returned also lord Pāñcāla the; education for Bharadvāja greatsouled to son his entrusted having
 
-**Word-by-word:** पाञ्चालोऽपि हि राजेन्द्र स्वराज्यं गतवान्प्रभुः (The Pāñcāla lord also returned to his own kingdom) · भरद्धाजस्य विद्यार्थं सुतं दत्वा महात्मनः (O king of kings, having entrusted his son to the greatsouled Bharadvāja for education.)
+**Word-by-word:** पाञ्चालः (nom. sg. m. of पाञ्चाल — the Pāñcāla lord) · अपि (indecl. — also) · हि (indecl. — indeed) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O king of kings) · स्वराज्यम् (acc. sg. n. of स्वराज्य — returned to his own kingdom) · गतवान् (pp. nom. sg. m. of √गम् — returned) · प्रभुः (nom. sg. m. of प्रभु — the lord) · भरद्वाजस्य (gen. sg. m. of भरद्वाज — to the great-souled Bharadvāja) · विद्यार्थं (dat. sg. m. of विद्यार्थ — for education) · सुतम् (acc. sg. m. of सुत — his son) · दत्त्वा (gerund of √दा — having entrusted) · महात्मनः (gen. sg. m. of महात्मन् — great-souled)
 
 > स तस्यैवाश्रमे राजन्भरद्वाजस्य भारत। ववृधे सुमुखं तत्र कामैः सर्वर्नुपोत्तम ॥ १५ ॥
 
@@ -188,7 +188,7 @@ And in the very hermitage of Bharadvāja, O king, O Bhārata, he grew up happily
 
 **What happens:** Bhārata O; king O; forest the in Droṇa with together boy that then; archery of science the as well Vedas the limbs auxiliary their with studied
 
-**Word-by-word:** स कुमारस्ततो राजन्द्रोणेन सहितो वने (Then that boy, together with Droṇa in the forest) · वेदांश्चाधिजगे साङ्गान्धनुर्वेदांश्च भारत (O king, studied the Vedas with their auxiliary limbs and the science of archery as well, O Bhārata.)
+**Word-by-word:** सः (nom. sg. m. of तद् — then that) · कुमारः (nom. sg. m. of कुमार — boy) · ततः (indecl. — then) · राजन् (voc. sg. m. of राजन् — O king) · द्रोणेन (instr. sg. m. of द्रोण — together with Droṇa) · सहितः (pp. nom. sg. m. of √सह् — accompanied) · वने (loc. sg. n. of वन — in the forest) · वेदान् (acc. pl. m. of वेद — the Vedas) · च (indecl. — and) · अधिजगे (perfect 3 sg. of √इ — studied) · साङ्गान् (acc. pl. m. of साङ्ग — with their auxiliary limbs) · धनुर्वेदान् (acc. pl. m. of धनुर्वेद — and the science of archery as well) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** Tasyāivāśrame... vavṛdhe sumukhaṃ... sarvakāmaiḥ (15, in that very hermitage grew pleasantly-faced with all desires) — childhood as hermitage-comfort; samarpayitvā... śikṣaṇāya (16, having entrusted for education) — father outsourcing the miracle.
 
@@ -206,7 +206,7 @@ Filled with supreme joy, he roamed happily in the forest; and while he was livin
 
 **What happens:** forest-dwellers the with together woods the in thus living was while he and; forest the in happily roamed joy supreme with filled
 
-**Word-by-word:** परया स मुदा युक्तो विचचार वने सुखम् (Filled with supreme joy) · तस्यैवं वर्तमानस्य वने वनचरैः सह (he roamed happily in the forest; and while he was living thus in the woods together with the forest-dwellers,)
+**Word-by-word:** परया (instr. sg. f. of परा — filled with supreme) · सः (nom. sg. m. of तद् — he) · मुदा (instr. sg. f. of मुद् — joy) · युक्तः (pp. nom. sg. m. of √युज् — filled) · विचचार (perfect 3 sg. of √चर् — roamed happily) · वने (loc. sg. n. of वन — in the forest) · सुखम् (indecl. — happily) · तस्य (gen. sg. m. of तद् — and while he was living thus) · एवम् (indecl. — thus) · वर्तमानस्य (pres. part. gen. sg. m. of √वृत् — living thus) · वने (loc. sg. n. of वन — in the woods) · वनचरैः (instr. pl. m. of वनचर — together with the forest-dwellers) · सह (indecl. — with)
 
 > परया स मुदा युक्तो विचचार वने सुखम्। तस्यैवं वर्तमानस्य वने वनचरैः सह ॥ १८ ॥
 
@@ -214,7 +214,7 @@ Filled with supreme joy, he roamed happily in the forest; and while he was livin
 
 **What happens:** king O; time long a after; heaven to ascended father his; realm Pāñcāla the over king consecrated was Pāñcālas the with meeting then
 
-**Word-by-word:** कालेनातिचिराद्राजन्पिता स्वर्गमुपेयिवान् (after a long time, O king, his father ascended to heaven) · स समागम्य पाञ्चालैः पाञ्चालेष्वभिषेचितः (then, meeting with the Pāñcālas, he was consecrated king over the Pāñcāla realm.)
+**Word-by-word:** कालेन (instr. sg. m. of काल — after a long time) · अतिचिरात् (indecl. — after a long time) · राजन् (voc. sg. m. of राजन् — O king) · पिता (nom. sg. m. of पितृ — his father) · स्वर्गम् (acc. sg. m. of स्वर्ग — to heaven) · उपेयिवान् (perfect 3 sg. of √इ — ascended) · सः (nom. sg. m. of तद् — then he) · समागम्य (gerund of √गम् — meeting) · पाञ्चालैः (instr. pl. m. of पाञ्चाल — with the Pāñcālas) · पाञ्चालेषु (loc. pl. m. of पाञ्चाल — king over the Pāñcāla realm) · अभिषेचितः (pp. nom. sg. m. of √सिच् — was consecrated)
 
 > परया स मुदा युक्तो विचचार वने सुखम्। तस्यैवं वर्तमानस्य वने वनचरैः सह ॥ १८ ॥
 
@@ -222,7 +222,7 @@ Filled with supreme joy, he roamed happily in the forest; and while he was livin
 
 **What happens:** heaven Indra guards as just; dharma with accordance in realm the protected; delight friends' enhancer that kings of king O; kingdom the attained having
 
-**Word-by-word:** प्राप्तश्च राज्यं राजेन्द्र सुहदां प्रीतिवर्धनः (Having attained the kingdom, O king of kings) · राज्यं ररक्ष धर्मेण यथा चेन्द्रस्खिविष्टपम् (that enhancer of his friends’ delight protected the realm in accordance with dharma, just as Indra guards heaven.)
+**Word-by-word:** प्राप्तः (pp. nom. sg. m. of √आप् — having attained) · च (indecl. — and) · राज्यम् (acc. sg. n. of राज्य — the kingdom) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O king of kings) · सुहदाम् (gen. pl. m. of सुहृद् — of his friends) · प्रीतिवर्धनः (nom. sg. m. of प्रीतिवर्धन — enhancer of their delight) · राज्यम् (acc. sg. n. of राज्य — the realm) · ररक्ष (perfect 3 sg. of √रक्ष् — protected) · धर्मेण (instr. sg. m. of धर्म — in accordance with dharma) · यथा (indecl. — just as) · च (indecl. — and) · इन्द्रः (nom. sg. m. of इन्द्र — Indra) · त्रिविष्टपम् (acc. sg. n. of त्रिविष्टप — heaven)
 
 **Imagery, sound & craft:** Suhṛdāṃ prītivardhanaḥ (20, friends' delight-enhancer) — kingship as joy-multiplier; dharmeṇa... yathā ca indras triviṣṭapam (20, by dharma as Indra heaven) — the simile as constitutional claim.
 

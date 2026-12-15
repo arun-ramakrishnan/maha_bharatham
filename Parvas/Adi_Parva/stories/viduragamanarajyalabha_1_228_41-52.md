@@ -31,7 +31,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** Draupadī is the mover at 1.228.41: “hearing this, Draupadī too purified herself”, which puts mind on the table.
 
-**Word-by-word:** प्रेषयामास (sent) · कृष्णायै (Kṛṣṇa) · भगवन्तमुपस्थितम् (bha—aspirate of ब + gav—in Ved. comp. for गो॑ + an—not- + tam—him / that + upa—near- + sthitam—standing) · श्रुत्वैतद्वीपदी (uncertain) · चापि (and also) · शुचिर्भूत्वा (uncertain) · समाहिता (put or held together)
+**Word-by-word:** प्रेषयामास (perf. 3 sg. caus. of प्र-√इष् — sent word) · कृष्णायै (dat. sg. f. — to Kṛṣṇā) · भगवन्तम् (acc. sg. m. of भगवत् — the venerable sage) · उपस्थितम् (acc. sg. m. pp. of उप-√स्था — arrived) · श्रुत्वा (gerund of √श्रु — hearing) · एतत् (acc. sg. n. of एतद् — this; printed श्रुत्वैतद्वीपदी) · द्रौपदी (nom. sg. f. — Draupadī; printed वीपदी) · च (indecl. — too) · अपि (indecl. — also) · शुचिः (nom. sg. f. — purified) · भूत्वा (gerund of √भू — having become) · समाहिता (nom. sg. f. pp. of सम्-आ-√धा — composed in mind)
 
 **Imagery, sound & craft:** What the eye lands on is mind — “hearing this, Draupadī too purified herself”.
 
@@ -47,7 +47,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** 1.228.42 has Nārada went went bowing: “Bowing at the feet of that”.
 
-**Word-by-word:** जगाम (went) · तत्र (there) · यत्रास्ते (yatr—which / that + ās—toward- + te—they / your) · नारदः (Nārada) · पाण्डवैः (Pāṇḍava) · सह (with) · तस्याभिवाद्य (uncertain) · चरणौ (mn) · देवर्षर्धर्मचारिणी (uncertain)
+**Word-by-word:** जगाम (perf. 3 sg. of √गम् — went) · तत्र (indecl. — thither) · यत्र (indecl. — where) · आस्ते (pres. 3 sg. mid. of √आस् — was seated) · नारदः (nom. sg. m. — Nārada) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas) · सह (indecl. — together) · तस्य (gen. sg. m. of तद् — of him) · अभिवाद्य (gerund of अभि-√वद् — bowing) · चरणौ (acc. du. m. — feet) · देवर्षिः (nom. sg. m. — celestial sage: देव + ऋषि; printed देवर्षर्धर्मचारिणी) · धर्मचारिणी (nom. sg. f. — righteous lady: धर्म + चारिणी)
 
 **Imagery, sound & craft:** “Bowing at the feet of that”: the visible furniture of the verse is went and bowing.
 
@@ -63,7 +63,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** The verse opens with Drupada in play — “And to her, that righteous, truth-speaking” — before attention shifts to sages.
 
-**Word-by-word:** कृताञ्चलिः (kṛtāñ—an abyss + caliḥ—a cover) · सुसंवीता (well covered or clothed or dressed) · स्थिताऽथ (standing + aspirate of the preceding letter) · द्वुपदात्मजा (uncertain) · तस्याश्चापि (uncertain) · स (he / that) · धर्मात्मा (the dharma-souled one) · सत्यवागृषिसत्तमः (uncertain)
+**Word-by-word:** कृताञ्जलिः (nom. sg. f. — palms joined in reverence: कृत + अञ्जलि) · सुसंवीता (nom. sg. f. pp. of सम्-√वे — modestly draped) · स्थिता (nom. sg. f. pp. of √स्था — standing) · अथ (indecl. — thereupon) · द्रुपदात्मजा (nom. sg. f. — Drupada's daughter: द्रुपद + आत्मजा; printed द्वुपदात्मजा) · तस्याः (gen. sg. f. of तद् — to her) · च (indecl. — and) · अपि (indecl. — also) · सः (nom. sg. m. of तद् — he) · धर्मात्मा (nom. sg. m. — righteous: धर्म + आत्मन्) · सत्यवाक् (nom. sg. m. — truth-speaking: सत्य + वच्) · ऋषिसत्तमः (nom. sg. m. — best of sages: ऋषि + सत्तम)
 
 **Imagery, sound & craft:** The picture hangs on sages, set down in “And to her, that righteous, truth-speaking”.
 
@@ -79,7 +79,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** What moves at 1.228.44 is Nārada with pronounced manifold in hand: “Nārada, pronounced manifold blessings upon the”.
 
-**Word-by-word:** आशिषो (blessings) · विविधाः (vi—apart- + vi—apart- + dhāḥ—in 2. तिरो-धा॑) · प्रोच्य (uncertain) · राजपुत्यास्तु (rāja—in comp. for 1. राजन् + put—or पुद् + yās—who / which (f.) + tu—but / indeed) · नारदः (Nārada) · गम्यतामिति (gamya—to be gone or gone to + tām—her / that + iti—thus) · होवाच (hau—and होहौ ind. vocative particles + vā—or + ca—and) · भगवांस्तामनिन्दिताम् (uncertain)
+**Word-by-word:** आशिषः (acc. pl. f. of आशिस् — blessings) · विविधाः (acc. pl. f. — manifold) · प्रोच्य (gerund of प्र-√वच् — pronouncing) · राजपुत्र्याः? (gen./dat. sg. f. — upon the princess: राज + पुत्री; printed राजपुत्यास्तु) · तु (indecl. — but) · नारदः (nom. sg. m. — Nārada) · गम्यताम् (imper. pass. 3 sg. of √गम् — you may depart) · इति (indecl. — thus) · होवाच? (perf. 3 sg. of √वच्? — said; printed होवाच) · भगवान् (nom. sg. m. of भगवत् — the venerable one) · ताम् (acc. sg. f. of तद् — to her) · अनिन्दिताम् (acc. sg. f. pp. — blameless)
 
 **Imagery, sound & craft:** Sound and surface meet in pronounced and manifold: “Nārada, pronounced manifold blessings upon the”.
 
@@ -95,7 +95,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** “When Kṛṣṇā had withdrawn, the venerable” — so 1.228.45 sets sage and withdrawn venerable in motion.
 
-**Word-by-word:** गतायामथ (gatā—gone + yā—who / which (f.) + matha—= माथ g. ज्वला दि) · कृष्णायां (uncertain) · युधिष्ठिरपुरोगमान् (yudhiṣṭhira—Yudhiṣṭhira + purog—in comp. for पुरस् + amān—impetuosity) · विविक्ते (discrimination) · पाण्डवान्सर्वानुवाच (pāṇḍavān—Pāṇḍava + sarvā—all (f.) + nu—now / indeed + vā—or + ca—and) · भगवानृषिः (bha—aspirate of ब + gavān—in Ved. comp. for गो॑ + ṛṣiḥ—seer)
+**Word-by-word:** गतायाम् (loc. sg. f. pp. of √गम् — when she had withdrawn) · अथ (indecl. — then) · कृष्णायाम् (loc. sg. f. — Kṛṣṇā) · युधिष्ठिरपुरोगमान् (acc. pl. m. — headed by Yudhiṣṭhira: युधिष्ठिर + पुरोगम) · विविक्ते (loc. sg. n. — in private) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · सर्वान् (acc. pl. m. — all) · उवाच (perf. 3 sg. of √वच् — addressed) · भगवान् (nom. sg. m. of भगवत् — the venerable) · ऋषिः (nom. sg. m. — sage)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — withdrawn and venerable in “When Kṛṣṇā had withdrawn, the venerable”.
 
@@ -111,7 +111,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** It is Nārada who carries 1.228.46, on wife: “let such a policy be established”.
 
-**Word-by-word:** पाञ्चाली (the Pañcāla princess (Draupadī)) · भवतामेका (bha—aspirate of ब + vat—an affix + ām—toward- + ekā—N. of Durgā) · धर्मपत्नी (a lawful wife) · यशस्विनी (the illustrious woman) · यथा (as) · वो (your / you (pl.)) · नात्र (not here) · भेदः (division) · स्यात्तथा (syāt—pron. base of 3rd person + tat—that + hā—alas) · नीतिर्विधीयतां (nītir—leading or bringing + vi—apart- + dhi—aspirate of the preceding letter + ya—who / which + tāṃ—her / that)
+**Word-by-word:** पाञ्चाली (nom. sg. f. — Pāñcālī) · भवताम् (gen. pl. m. of भवत् — of you) · एका (nom. sg. f. of एक — sole) · धर्मपत्नी (nom. sg. f. — lawful wife: धर्म + पत्नी) · यशस्विनी (nom. sg. f. — illustrious) · यथा (indecl. — so that) · वः (gen. pl. of युष्मद् — among you) · न (indecl. — not) · अत्र (indecl. — in this matter) · भेदः (nom. sg. m. — dissension) · स्यात् (opt. 3 sg. of √अस् — might arise) · तथा (indecl. — thus) · नीतिः (nom. sg. f. — policy) · विधीयताम् (imper. pass. 3 sg. of वि-√धा — let be established)
 
 **Imagery, sound & craft:** The concrete detail is wife: “let such a policy be established”.
 
@@ -127,7 +127,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** 1.228.47 brings Sunda forward on brothers worlds — “In ancient times there were two”.
 
-**Word-by-word:** सुन्दोपसुन्दौ (Sunda and Upasunda) · हि (for / indeed) · पुरा (formerly) · भ्रातरौ (the two brothers) · सहितावुभौ (sa—he / that + hitāv—a causeway + ubhau—both) · आस्तामवध्यावन्येषां (uncertain) · त्रिषु (among the three) · लोकेषु (in the worlds) · विश्रुतौ (oozing)
+**Word-by-word:** सुन्दोपसुन्दौ (nom. du. m. — Sunda and Upasunda: सुन्द + उपसुन्द) · हि (indecl. — indeed) · पुरा (indecl. — in ancient times) · भ्रातरौ (nom. du. m. — two brothers) · सहितौ (nom. du. m. pp. of सह् — united) · उभौ (nom. du. m. — both) · आस्ताम् (imperf. 3 du. of √आस् — were) · अवध्यौ (nom. du. m. — unslayable) · अन्येषाम् (gen. pl. m. — by others) · त्रिषु (loc. pl. n. — in three) · लोकेषु (loc. pl. m. — worlds) · विश्रुतौ (nom. du. m. pp. of वि-√श्रु — renowned)
 
 **Imagery, sound & craft:** What the eye lands on is brothers and worlds — “In ancient times there were two”.
 
@@ -143,7 +143,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** Tilottamā slew kingdom house (1.228.48): “Sharing one kingdom, one house, one”.
 
-**Word-by-word:** एकराज्यावेकगृहावेकशय्यासनाशनौ (uncertain) · तिलोत्तमायास्तौ (tilottamā—Tilottamā + yās—who / which (f.) + tau—the two / they) · हेतोरन्योन्यमभिजच्नतुः (uncertain)
+**Word-by-word:** एकराज्यौ (nom. du. m. — sharing one kingdom: एक + राज्य) · एकगृहौ (nom. du. m. — one house: एक + गृह) · एकशय्यासनाशनौ (nom. du. m. — one bed, seat and table: एक + शय्या + आसन + अशन) · तिलोत्तमायाः (gen. sg. f. — of Tilottamā) · तौ (nom. du. m. of तद् — those two) · हेतोः (gen. sg. m. of हेतु — on account of) · अन्योन्यम् (indecl. — one another) · अभिजघ्नतुः (perf. 3 du. of अभि-√हन् — slew)
 
 **Imagery, sound & craft:** “Sharing one kingdom, one house, one”: the visible furniture of the verse is kingdom and house.
 
@@ -159,7 +159,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** The move at 1.228.49 is Yudhiṣṭhira's — “do whatever is needed, O Yudhiṣṭhira”; what follows in the same breath is do whatever is needed, O Yudhiṣṭhira, so that no division may arise among you here.
 
-**Word-by-word:** रक्ष्यतां (uncertain) · सौहदं (uncertain) · तस्मादन्योन्यप्रीतिभावकम् (uncertain) · यथा (as) · वो (your / you (pl.)) · नात्र (not here) · भेदः (division) · स्यात्तत्कुरुष्व (syāt—pron. base of 3rd person + tat—that + kuruṣva—do!) · युधिष्ठिर (Yudhiṣṭhira)
+**Word-by-word:** रक्ष्यताम् (imper. pass. 3 sg. of √रक्ष् — let be guarded) · सौहार्दम्? (nom/acc sg n — fraternal affection; printed सौहदं) · तस्मात् (abl. sg. m. of तद् — therefore) · अन्योन्यप्रीतिभावकम् (nom/acc sg n — fostering mutual love: अन्योन्य + प्रीति + भावक) · यथा (indecl. — so that) · वः (gen. pl. of युष्मद् — among you) · न (indecl. — not) · अत्र (indecl. — here) · भेदः (nom. sg. m. — division) · स्यात् (opt. 3 sg. of √अस् — may arise) · तत् (acc. sg. n. of तद् — that) · कुरुष्व (imper. 2 sg. mid. of √कृ — do) · युधिष्ठिर (voc. sg. m. — O Yudhiṣṭhira)
 
 **Imagery, sound & craft:** The picture hangs on love, set down in “do whatever is needed, O Yudhiṣṭhira”.
 
@@ -175,7 +175,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** Yudhiṣṭhira takes the floor at 1.228.50 over sons — “Whose sons were those two Asuras”.
 
-**Word-by-word:** सुन्दोपसुन्दावसुरौ (uncertain) · कस्य (whose?) · पुत्रौ (son) · महामुने (a gr° Muni or sage) · उत्पन्नश्च (risen + ca—and) · कथं (how?) · भेदः (division) · कथं (how?) · चान्योन्यमन्नताम् (uncertain)
+**Word-by-word:** सुन्दोपसुन्दौ (nom. du. m. — Sunda and Upasunda: सुन्द + उपसुन्द) · असुरौ (nom. du. m. — two Asuras) · कस्य (gen. sg. m. of किम् — whose) · पुत्रौ (nom. du. m. — sons) · महामुने (voc. sg. m. of महामुनि — O great sage) · उत्पन्नः (nom. sg. m. pp. of उत्-√पद् — arose) · च (indecl. — and) · कथम् (indecl. — how) · भेदः (nom. sg. m. — dissension) · कथम् (indecl. — how) · च (indecl. — and) · अन्योन्यम् (indecl. — one another; printed अन्योन्यमन्नताम्) · अघ्नताम्? (perf. 3 du. of √हन् — they slew; printed अन्नताम्)
 
 **Imagery, sound & craft:** Sound and surface meet in sons: “Whose sons were those two Asuras”.
 
@@ -191,7 +191,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** Tilottamā is the mover at 1.228.51: “And who was this Tilottamā—was she”, which puts desire on the table.
 
-**Word-by-word:** अप्सरा (uncertain) · देवकन्या (id) · वै (indeed) · कस्य (whose?) · चैषा (and this) · तिलोत्तमा (Tilottamā) · यस्याः (to be endeavoured &c) · कामेन (out of affection or love for) · संमत्तौ (in the great frenzy) · जप्नतुस्तौ (uncertain) · परस्परम् (paras—beyond + param—supreme)
+**Word-by-word:** अप्सराः (nom. sg. f. — celestial nymph) · देवकन्या (nom. sg. f. — daughter of a deity: देव + कन्या) · वै (indecl. — indeed) · कस्य (gen. sg. m. of किम् — of whom) · च (indecl. — and) · एषा (nom. sg. f. of एतद् — this) · तिलोत्तमा (nom. sg. f. — Tilottamā) · यस्याः (gen. sg. f. of यद् — for whom) · कामेन (instr. sg. m. — by desire) · संमत्तौ (nom. du. m. pp. of सम्-√मद् — maddened) · जघ्नतुः? (perf. 3 du. of √हन् — killed; printed जप्नतुस्तौ) · तौ (nom. du. m. of तद् — those two) · परस्परम् (indecl. — each other)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — desire in “And who was this Tilottamā—was she”.
 
@@ -207,7 +207,7 @@ The range opens at 1.228.41 with Draupadī — he sent word to Kṛṣṇā that
 
 **What happens:** 1.228.52 has Yudhiṣṭhira moves wealth: “All of this, exactly as it”.
 
-**Word-by-word:** श्रोतुमिच्छामहे (śro—or श्रै + tum—but / indeed + icchā—wish + mahe—[ cf. Gk. μέγ-ας) · ब्रह्मन्परं (brahman—the sacred word + paraṃ—supreme) · कौतूहलं (anything causing curiosity) · हि (for / indeed) · मे (my / to me)
+**Word-by-word:** श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामहे (pres. 1 pl. mid. of √इष् — we wish) · ब्रह्मन् (voc. sg. m. of ब्रह्मन् — O brāhmaṇa) · परम् (acc. sg. n. — supreme; printed परं) · कौतूहलम् (acc. sg. n. — curiosity) · हि (indecl. — for) · मे (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** The concrete detail is wealth: “All of this, exactly as it”.
 

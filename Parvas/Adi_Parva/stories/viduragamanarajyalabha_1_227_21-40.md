@@ -31,7 +31,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** the verse is the mover at 1.227.21: “‘Let Brahmins, foremost merchants, guild-leaders from”, which puts brahmins kinsmen on the table.
 
-**Word-by-word:** ब्राह्मणा (Brahmin) · नैगमसश्रेष्ठाः (naig—Vṛddhi form of नि in comp + am—not- + as—not- + aśreṣṭhāḥ—not the best) · श्रेणीमुख्याश्च (śre—or श्रै + ṇi—down- + mukhyāś—N. of the residence of Varuṇa + ca—and) · सर्वतः (from all sides) · आहूयन्तां (āhu—said + yan—in comp. for यद् + tāṃ—her / that) · प्रकृतयो (pra—forth- + kṛt—only ifc + ayo—going) · बान्धवाश्च (uncertain) · विशेषतः (especially)
+**Word-by-word:** ब्राह्मणाः (nom. pl. m. — Brahmins) · नैगमश्रेष्ठाः (nom. pl. m. — foremost merchants: नैगम + श्रेष्ठ; printed नैगमसश्रेष्ठाः) · श्रेणीमुख्याः (nom. pl. m. — guild-leaders: श्रेणी + मुख्य) · च (indecl. — and) · सर्वतः (indecl. — from every quarter) · आहूयन्ताम् (imper. pass. 3 pl. of आ-√हू — let be summoned) · प्रकृतयः (nom. pl. f. — state ministers) · बान्धवाः (nom. pl. m. — kinsmen) · च (indecl. — and) · विशेषतः (indecl. — especially)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — brahmins and kinsmen in “‘Let Brahmins, foremost merchants, guild-leaders from”.
 
@@ -47,7 +47,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** 1.227.22 has the verse moves brother cows: “Let auspicious benedictions be proclaimed, dear”.
 
-**Word-by-word:** पुण्याहं (a happy or auspicious day) · वाच्यतां (vāc—a word + ya—who / which + tāṃ—her / that) · तात (dear one) · गोसह्स्रं (uncertain) · प्रदीयताम् (pradi—a gift + ya—who / which + tām—her / that) · ग्राममुख्याश्च (grāma—an inhabited place + mukhyāś—N. of the residence of Varuṇa + ca—and) · विप्रेभ्यो (uncertain) · दीयन्तां (uncertain) · बहुदक्षिणाः (marked by many fees or donations)
+**Word-by-word:** पुण्याहम् (acc. sg. n. — auspicious benediction: पुण्य + अहन्; printed पुण्याहं) · वाच्यताम् (imper. pass. caus. 3 sg. of √वच् — let be proclaimed) · तात (voc. sg. m. — O dear brother) · गोसहस्रम् (acc. sg. n. — a thousand cows: गो + सहस्र) · प्रदीयताम् (imper. pass. 3 sg. of प्र-√दा — let be gifted) · ग्राममुख्याः (nom. pl. m. — premier villages: ग्राम + मुख्य) · च (indecl. — and) · विप्रेभ्यः (dat. pl. m. — to the Brahmins) · दीयन्ताम् (imper. pass. 3 pl. of √दा — let be bestowed) · बहुदक्षिणाः (nom. pl. m. — with abundant stipends: बहु + दक्षिण)
 
 **Imagery, sound & craft:** The concrete detail is brother and cows: “Let auspicious benedictions be proclaimed, dear”.
 
@@ -63,7 +63,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** The verse opens with the verse in play — “O Kṣattṛ, bring armlets, a diadem” — before attention shifts to diadem gold.
 
-**Word-by-word:** अङ्गदे (uncertain) · मकुटं (a crest) · क्षत्त्हस्ताभरणमानय (uncertain) · मुक्तावलीश्च (N. of various works + ca—and) · हारं (seizing) · च (and) · निष्काणि (niṣ—for निस् + kā—who? (f.) + ṇi—down-) · कटकानि (kaṭa—the hip + kā—who? (f.) + ni—down-) · च (and)
+**Word-by-word:** अङ्गदे (acc. du. m. — armlets) · मकुटम् (acc. sg. n. — diadem) · क्षत्तः (voc. sg. m. of क्षत्तृ — O Kṣattṛ; printed क्षत्त्हस्ताभरणमानय) · हस्ताभरणम् (acc. sg. n. — bracelets: हस्त + आभरण) · आनय (imper. 2 sg. of आ-√नी — bring) · मुक्तावलीः (acc. pl. f. — pearl necklaces; printed मुक्तावलीश्च) · च (indecl. — and) · हारम् (acc. sg. m. — garland) · च (indecl. — and) · निष्काणि (acc. pl. n. — gold medallions) · कटकानि (acc. pl. n. — bangles) · च (indecl. — and)
 
 **Imagery, sound & craft:** What the eye lands on is diadem and gold — “O Kṣattṛ, bring armlets, a diadem”.
 
@@ -79,7 +79,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** What moves at 1.227.24 is the verse with elephants brahmins in hand: “a waistband, sacred cord, and jeweled”.
 
-**Word-by-word:** कटिबन्धश्च (a zone + ca—and) · सूत्रं (a measuring line) · च (and) · तथोदरनिबन्धनम् (tat—that + hau—and होहौ ind. vocative particles + darani—surf + bandha—binding + nam—not) · अष्टोत्तरसहस्रं (aṣṭottara—more than 8 + sahasraṃ—thousand) · तु (but / indeed) · ब्राह्मणाधिष्ठिता (brāhmaṇā—Brahmin + dhiṣṭhitā—substituted for अधिष्ठित) · गजाः (elephants)
+**Word-by-word:** कटिबन्धः (nom. sg. m. — waistband: कटि + बन्ध) · च (indecl. — and) · सूत्रम् (nom. sg. n. — sacred cord) · च (indecl. — and) · तथा (indecl. — and) · उदरनिबन्धनम् (nom. sg. n. — jeweled belt: उदर + निबन्धन; printed तथोदरनिबन्धनं) · अष्टोत्तरसहस्रम् (nom. sg. n. — one thousand and eight: अष्ट + उत्तर + सहस्र) · तु (indecl. — and) · ब्राह्मणाधिष्ठिताः (nom. pl. m. pp. of अधि-√स्था — mounted by Brahmins: ब्राह्मण + अधिष्ठित) · गजाः (nom. pl. m. — elephants)
 
 **Imagery, sound & craft:** “a waistband, sacred cord, and jeweled”: the visible furniture of the verse is elephants and brahmins.
 
@@ -95,7 +95,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** “Let the royal priests swiftly fetch” — so 1.227.25 sets the verse and priests waters in motion.
 
-**Word-by-word:** जाह्वीसलिलं (uncertain) · शीघ्रमानीयन्तां (śīghram—quickly + āni—mouth + yan—in comp. for यद् + tāṃ—her / that) · पुरोहितैः (priestly ministration) · अभिषेकोदकक्किन्नं (uncertain) · सर्वाभरणभूषितम् (adorned with all ornaments)
+**Word-by-word:** जाह्नवीसलिलम् (acc. sg. n. — waters of the Jāhnavī: जाह्नवी + सलिल) · शीघ्रम् (indecl. — swiftly) · आनीयन्ताम् (imper. pass. 3 sg. of आ-√नी — let be fetched) · पुरोहितैः (instr. pl. m. — by royal priests) · अभिषेकोदकक्लिन्नम् (acc. sg. n. pp. of √क्लिद् — moistened with consecration waters: अभिषेक + उदक + क्लिन्न; printed अभिषेकोदकक्किन्नं) · सर्वाभरणभूषितम् (acc. sg. n. — decked in every ornament: सर्व + आभरण + भूषित)
 
 **Imagery, sound & craft:** The picture hangs on priests and waters, set down in “Let the royal priests swiftly fetch”.
 
@@ -111,7 +111,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** Here the verse moves (parasol gold): “seated upon a royal elephant, fanned”.
 
-**Word-by-word:** औपवाह्योपरिगतं (uncertain) · दिव्यचामरवीजितम् (divya—divine + cāmara—coming from the Yak + vi—apart- + jit—ifc + am—not-) · सुवर्णमणिचित्रेण (su—well- + varṇa—a cover + maṇi—a magnet + citre—Spica virginis + ṇa—not) · श्वेतच्छत्रेण (with a white umbrella) · शोभितम् (adorned)
+**Word-by-word:** औपवाह्योपरिगतम् (acc. sg. n. — seated upon a royal elephant: औपवाह्य + उपरिगत) · दिव्यचामरवीजितम् (acc. sg. n. — fanned with divine yak-tail whisks: दिव्य + चामर + वीजित) · सुवर्णमणिचित्रेण (instr. sg. n. — inlaid with gold and gems: सुवर्ण + मणि + चित्र) · श्वेतच्छत्रेण (instr. sg. n. — with a white parasol: श्वेत + छत्र) · शोभितम् (acc. sg. n. pp. of √शुभ् — graced)
 
 **Imagery, sound & craft:** Sound and surface meet in parasol and gold: “seated upon a royal elephant, fanned”.
 
@@ -127,7 +127,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** 1.227.27 brings Kuntī forward on brahmins son — “and praised with cries of “Victory!”.
 
-**Word-by-word:** जयेति (‘victory!’) · द्धिजवाक्येनु (uncertain) · स्तूयमानं (uncertain) · नृपैस्तथा (uncertain) · दृष्ट्टा (seen (OCR variant)) · कुन्तीसुतं (son of Kuntī) · ज्येष्ठमाजमीढं (jyeṣṭham—most + ājamīḍhaṃ—a descendant of Aja-mīḍha) · युधिष्ठिरम् (Yudhiṣṭhira)
+**Word-by-word:** जय (nom. sg. m. — victory) · इति (indecl. — thus; printed जयेति) · द्विजवाक्येन (instr. sg. n. — with cries of Brahmins: द्विज + वाक्य; printed द्धिजवाक्येनु) · स्तूयमानम् (acc. sg. m. pres. part. pass. of √स्तु — being praised) · नृपैः (instr. pl. m. — by kings) · तथा (indecl. — also) · दृष्ट्वा (gerund of √दृश् — beholding; printed दृष्ट्टा) · कुन्तीसुतम् (acc. sg. m. — the son of Kuntī: कुन्ती + सुत) · ज्येष्ठम् (acc. sg. m. — eldest) · आजमीढम् (acc. sg. m. — scion of Ajamīḍha) · युधिष्ठिरम् (acc. sg. m. — Yudhiṣṭhira)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — brahmins and son in “and praised with cries of “Victory!”.
 
@@ -143,7 +143,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** the verse moves kingdom son (1.227.28): “let even outsiders rejoice with gladdened”.
 
-**Word-by-word:** प्रीताः (pleased) · प्रीतेन (pleased) · मनसा (with the mind) · प्रशंसन्तु (pra—forth- + śaṃ—in comp. for 2. शम् + san—in comp. for सत् + tu—but / indeed) · परे (later) · जनाः (people) · पाण्डोः (w.r. for पाण्ड्य and पाण्डु) · कृतोपकारस्य (kṛto—only ifc + pakāra—the letter or sound प + sya—pron. base of 3rd person) · राज्यं (kingdom) · दत्वा (having given) · ममैव (mama—my + iva—like) · च (and)
+**Word-by-word:** प्रीताः (nom. pl. m. pp. of √प्री — gladdened) · प्रीतेन (instr. sg. n. — glad) · मनसा (instr. sg. n. of मनस् — with mind) · प्रशंसन्तु (imper. 3 pl. of प्र-√शंस् — let them applaud) · परे (nom. pl. m. — outsiders) · जनाः (nom. pl. m. — people) · पाण्डोः (gen. sg. m. of पाण्डु — of Pāṇḍu) · कृतोपकारस्य (gen. sg. m. — who conferred benefit: कृत + उपकार) · राज्यम् (acc. sg. n. — kingdom) · दत्त्वा (gerund of √दा — bestowing) · मम (gen. sg. of अस्मद् — to me; printed ममैव) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The concrete detail is kingdom and son: “let even outsiders rejoice with gladdened”.
 
@@ -159,7 +159,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** Well declares fitting requital outright: “a fitting requital will surely be”.
 
-**Word-by-word:** प्रतिक्रिया (requital) · कृतमिदं (kṛt—only ifc + am—not- + idaṃ—this) · भविष्यति (will be) · न (not) · संशयः (doubt) · भीष्मो (Bhīṣma) · द्रोणः (Droṇa) · कृपः (Kṛpa) · क्षत्ता (the charioteer / Vidura) · साधुसाध्वित्यथाब्रुवन् (sā—she / that + dhu—= 1. धू q.v + sādhv—in comp. for साधु + itya—to be gone to or towards + thā—aspirate of the preceding letter + bruvan—saying)
+**Word-by-word:** प्रतिक्रिया (nom. sg. f. — requital: प्रति + क्रिया) · कृतम् (nom. sg. n. pp. of √कृ — done) · इदम् (nom. sg. n. of इदम् — this) · भविष्यति (fut. 3 sg. of √भू — will be) · न (indecl. — not) · संशयः (nom. sg. m. — doubt) · भीष्मः (nom. sg. m. — Bhīṣma) · द्रोणः (nom. sg. m. — Droṇa) · कृपः (nom. sg. m. — Kṛpa) · क्षत्ता (nom. sg. m. — Vidura) · साधु (indecl. — well) · साधु (indecl. — well) · इति (indecl. — thus; printed साधुसाध्वित्यथाब्रुवन्) · अथ (indecl. — then) · अब्रुवन् (imperf. 3 pl. of √ब्रू — exclaimed)
 
 **Imagery, sound & craft:** What the eye lands on is fitting and requital — “a fitting requital will surely be”.
 
@@ -175,7 +175,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** Kṛṣṇa speaks, and fame is the burden: “You ought to carry out your”.
 
-**Word-by-word:** युक्तमेतन्महाभाग (yuk—or युत् + tam—him / that + etan—of a variegated colour + mahā—great + bhāga—a part) · कौरवाणां (of the Kauravas) · यशस्करम् (bringing fame) · शीघ्रमद्यैव (śīghram—quickly + adya—today + iva—like) · राजेन्द्र (a lord of k°) · त्वयोक्तं (spoken by you) · कर्तुम्हसि (kartum—to do + hasi—indeed)
+**Word-by-word:** युक्तम् (nom. sg. n. — proper) · एतत् (nom. sg. n. of एतत् — this) · महाभाग (voc. sg. m. — O illustrious one) · कौरवाणाम् (gen. pl. m. — of the Kauravas) · यशस्करम् (nom. sg. n. — bringing fame: यशस् + कर) · शीघ्रम् (indecl. — swiftly) · अद्य (indecl. — today) · एव (indecl. — indeed; printed अद्यैव) · राजेन्द्र (voc. sg. m. — O best of kings) · त्वया (instr. sg. of युष्मद् — by you) · उक्तम् (nom. sg. n. pp. of √वच् — spoken) · कर्तुम् (infinitive of √कृ — to carry out) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought; printed कर्तुम्हसि)
 
 **Imagery, sound & craft:** “You ought to carry out your”: the visible furniture of the verse is fame.
 
@@ -191,7 +191,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** The voice here is Thus's, fixed on addressed scion: “Thus addressed, the scion of Vṛṣṇi”.
 
-**Word-by-word:** इत्येवमुक्तो (ityevam—thus + ukto—sentence) · वार्ष्णेयस्त्वरयामास (vārṣṇe—or वार्ष्ण॑ m + yas—who / which + tvara—only + yā—who / which (f.) + mā—do not / may not + sa—he / that) · तत्तदा (tat—that + tadā—then) · तथोक्तं (uncertain) · धृतराष्ट्रेण (by Dhṛtarāṣṭra) · कारयामास (caused to be made) · केशवः (Keśava (Kṛṣṇa))
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — so; printed इत्येवमुक्तो) · उक्तः (nom. sg. m. pp. of √वच् — addressed) · वार्ष्णेयः (nom. sg. m. — the scion of Vṛṣṇi) · त्वरयामास (perf. 3 sg. caus. of √त्वर् — hastened) · तत् (acc. sg. n. of तद् — that) · तदा (indecl. — then) · तथा (indecl. — as; printed तथोक्तं) · उक्तम् (nom. sg. n. pp. of √वच् — commanded) · धृतराष्ट्रेण (instr. sg. m. — by Dhṛtarāṣṭra) · कारयामास (perf. 3 sg. caus. of √कृ — carried out) · केशवः (nom. sg. m. — Keśava)
 
 **Imagery, sound & craft:** The picture hangs on addressed and scion, set down in “Thus addressed, the scion of Vṛṣṇi”.
 
@@ -207,7 +207,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** 1.227.32 has Dvaipāyana was kinsmen: “At that very moment, O great”.
 
-**Word-by-word:** तस्मिन्क्षणे (tasmin—in him/that + kṣaṇe—moment) · महाराज (O great king) · कृष्णद्ैपायनस्तदा (uncertain) · आगत्य (having come) · कुरुभिः (kurub—Kuru + hiḥ—for / indeed) · सर्वैः (by all) · पूजितः (honoured) · ससुहृद्धरणैः (sa—he / that + su—well- + hṛd—[ cf. Gk. καρδία + dha—aspirate of the preceding letter + raṇaiḥ—or रन्)
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — at that) · क्षणे (loc. sg. m. — moment) · महाराज (voc. sg. m. of महाराजन् — O great king) · कृष्णद्वैपायनः (nom. sg. m. — Kṛṣṇa Dvaipāyana; printed कृष्णद्ैपायनस्तदा) · तदा (indecl. — then) · आगत्य (gerund of आ-√गम् — having arrived) · कुरुभिः (instr. pl. m. — by the Kurus) · सर्वैः (instr. pl. m. — all) · पूजितः (nom. sg. m. pp. of √पूज् — honoured) · ससुहृद्गणैः (instr. pl. m. — together with assembled kinsmen: स + सुहृत् + गण; printed ससुहृद्धरणैः)
 
 **Imagery, sound & craft:** Sound and surface meet in kinsmen: “At that very moment, O great”.
 
@@ -223,7 +223,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** The verse opens with Kṛṣṇa in play — “Accompanied by anointed kings and Brahmins” — before attention shifts to brahmins counsel.
 
-**Word-by-word:** मर्धाभिषिक्तैः (uncertain) · सहितो (accompanied) · ब्राह्मणैवेदपारगैः (uncertain) · कारयामास (caused to be made) · विधिवत्केशवानुमते (vidhi—a grammatical rule or precept + vat—an affix + ke—who? (pl.) + śavā—mn + nu—now / indeed + mate—thought) · तदा (then)
+**Word-by-word:** मूर्धाभिषिक्तैः (instr. pl. m. pp. of अभि-√सिच् — anointed kings: मूर्धन् + अभिषिक्त; printed मर्धाभिषिक्तैः) · सहितः (nom. sg. m. pp. of सह् — accompanied) · ब्राह्मणैः (instr. pl. m. — by Brahmins) · वेदपारगैः (instr. pl. m. — learned in the Vedas: वेद + पारग; printed ब्राह्मणैवेदपारगैः) · कारयामास (perf. 3 sg. caus. of √कृ — had performed) · विधिवत् (indecl. — duly) · केशवानुमते (loc. sg. n. — in accordance with Keśava's counsel: केशव + अनुमत) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — brahmins and counsel in “Accompanied by anointed kings and Brahmins”.
 
@@ -239,7 +239,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** What moves at 1.227.34 is Kṛṣṇa with kṛpa droṇa in hand: “Kṛpa, Droṇa, Bhīṣma, Dhaumya, Vyāsa and”.
 
-**Word-by-word:** कृपो (N. of a man) · द्रोणश्च (mn. a measure of capacity + ca—and) · भीष्मश्च (terrible + ca—and) · धौम्यश्च (dha—aspirate of the preceding letter + umyaś—a flax-field + ca—and) · व्यासकेशवौ (vyāsa—severing + ke—who? (pl.) + śavau—mn) · बाह्लीकः (Bāhlīka) · सोमदत्तश्च (N. of various kings + ca—and) · चातुर्वद्यपुरस्कृताः (ca—and + tur—running a race + vadya—to be spoken &c + pura—city + skṛt—= कृत् in कोस-स्कृत् q.v + āḥ—toward-)
+**Word-by-word:** कृपः (nom. sg. m. — Kṛpa) · द्रोणः (nom. sg. m. — Droṇa) · च (indecl. — and) · भीष्मः (nom. sg. m. — Bhīṣma) · च (indecl. — and) · धौम्यः (nom. sg. m. — Dhaumya) · च (indecl. — and) · व्यासकेशवौ (nom. du. m. — Vyāsa and Keśava) · बाह्लीकः (nom. sg. m. — Bāhlīka) · सोमदत्तः (nom. sg. m. — Somadatta) · च (indecl. — and) · चातुर्वेद्यपुरस्कृताः (nom. pl. m. — led by masters of the four Vedas: चातुर्वेद्य + पुरस्कृत; printed चातुर्वद्यपुरस्कृताः)
 
 **Imagery, sound & craft:** The concrete detail is kṛpa and droṇa: “Kṛpa, Droṇa, Bhīṣma, Dhaumya, Vyāsa and”.
 
@@ -255,7 +255,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** “performed the solemn consecration upon an” — so 1.227.35 sets Thus and seat in motion.
 
-**Word-by-word:** अभिषेकं (consecration) · तदा (then) · चक्र्भद्रपीठे (uncertain) · सुसंस्कृतम् (su—well- + saṃ—together- + skṛt—= कृत् in कोस-स्कृत् q.v + am—not-)
+**Word-by-word:** अभिषेकम् (acc. sg. m. — consecration) · तदा (indecl. — then) · चक्रुः (perf. 3 pl. of √कृ — performed; printed चक्र्भद्रपीठे) · भद्रपीठे (loc. sg. m. — upon an auspicious seat: भद्र + पीठ) · सुसंस्कृतम् (acc. sg. m. pp. of सम्-√स्कृ — solemn)
 
 **Imagery, sound & craft:** What the eye lands on is seat — “performed the solemn consecration upon an”.
 
@@ -271,7 +271,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** Vyāsa speaks, and earth sway is the burden: “‘Having conquered the entire earth and”.
 
-**Word-by-word:** जित्वा (having conquered) · तु (but / indeed) · पृथिवीं (the earth) · कृत्त्रां (uncertain) · वशे (under control) · कृत्वा (having done / made) · नृपान्भवान् (nṛpān—king + bhavān—you (honorific)) · राजसूयादिभिर्यज्ैः (uncertain) · क्रतुभिर्वरदक्षिणैः (uncertain)
+**Word-by-word:** जित्वा (gerund of √जि — having conquered) · तु (indecl. — but) · पृथिवीम् (acc. sg. f. — the earth) · कृत्स्नाम् (acc. sg. f. — entire; printed कृत्त्रां) · वशे (loc. sg. m. — under sway) · कृत्वा (gerund of √कृ — having brought) · नृपान् (acc. pl. m. — kings) · भवान् (nom. sg. m. of भवत् — Your Majesty) · राजसूयादिभिः (instr. pl. m. — with the Rājasūya and others: राजसूय + आदि) · यज्ञैः (instr. pl. m. — sacrifices; printed यज्ैः) · क्रतुभिः (instr. pl. m. — rites) · वरदक्षिणैः (instr. pl. m. — with munificent fees: वर + दक्षिणा)
 
 **Imagery, sound & craft:** “‘Having conquered the entire earth and”: the visible furniture of the verse is earth and sway.
 
@@ -287,7 +287,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** 1.227.37 brings Vyāsa forward on kinsmen — “and having taken the final purificatory”.
 
-**Word-by-word:** स्रात्वा (having bathed) · ह्यवभृथस्नानं (uncertain) · मोदतां (moda—fragrance + tāṃ—her / that) · बान्धवैः (by kinsmen) · सह (with) · एवमुक्त्वा (having said this) · तु (but / indeed) · ते (they / your) · सर्वे (all) · आशीर्भिरभिपूजयन् (uncertain)
+**Word-by-word:** स्नात्वा (gerund of √स्ना — having bathed; printed स्रात्वा) · हि (indecl. — indeed) · अवभृथस्नानम् (acc. sg. n. — the final bath: अवभृथ + स्नान; printed ह्यवभृथस्नानं) · मोदताम् (imper. 3 sg. of √मुद् — may rejoice) · बान्धवैः (instr. pl. m. — with kinsmen) · सह (indecl. — together) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · तु (indecl. — but) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. — all) · आशीर्भिः (instr. pl. f. of आशिस् — with blessings) · अभिपूजयन् (imperf. 3 pl. caus. of अभि-√पूज् — honoured)
 
 **Imagery, sound & craft:** The picture hangs on kinsmen, set down in “and having taken the final purificatory”.
 
@@ -303,7 +303,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** Vyāsa moves head ornaments (1.227.38): “Anointed upon the head and adorned”.
 
-**Word-by-word:** मूर्धाभिषिक्तः (having the head sprinkled) · कौरव्यः (O descendant of Kuru) · सर्वाभरणभूषितः (adorned with all ornaments) · जयेति (‘victory!’) · संस्तुतो (praised or hymned together) · राजा (king) · प्रददौ (gave) · धनमक्षयम् (dha—aspirate of the preceding letter + na—not + makṣ—or f. a fly + ayam—this one)
+**Word-by-word:** मूर्धाभिषिक्तः (nom. sg. m. — anointed upon the head: मूर्धन् + अभिषिक्त) · कौरव्यः (nom. sg. m. — the Kuru king) · सर्वाभरणभूषितः (nom. sg. m. — adorned with all ornaments: सर्व + आभरण + भूषित) · जय (nom. sg. m. — victory) · इति (indecl. — thus; printed जयेति) · संस्तुतः (nom. sg. m. pp. of सम्-√स्तु — acclaimed) · राजा (nom. sg. m. of राजन् — the king) · प्रददौ (perf. 3 sg. of प्र-√दा — distributed) · धनम् (acc. sg. n. — wealth) · अक्षयम् (acc. sg. n. — inexhaustible)
 
 **Imagery, sound & craft:** Sound and surface meet in head and ornaments: “Anointed upon the head and adorned”.
 
@@ -319,7 +319,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** The move at 1.227.39 is Vyāsa's — “Honored by all the crowned kings”.
 
-**Word-by-word:** सर्वमूर्धाभिषिक्तैश्च (uncertain) · पूजितः (honoured) · कुरुनन्दनः (a descendant of Kuru) · औपवाह्यमथारुह्य (uncertain) · श्वेतच्छत्रेण (with a white umbrella) · शोभितः (uncertain)
+**Word-by-word:** सर्वमूर्धाभिषिक्तैः (instr. pl. m. — by all the crowned kings: सर्व + मूर्धाभिषिक्त) · च (indecl. — and) · पूजितः (nom. sg. m. pp. of √पूज् — honoured) · कुरुनन्दनः (nom. sg. m. — the delight of the Kurus: कुरु + नन्दन) · औपवाह्यम् (acc. sg. m. — royal elephant) · अथ (indecl. — then) · आरुह्य (gerund of आ-√रुह् — having mounted) · श्वेतच्छत्रेण (instr. sg. n. — with a white parasol: श्वेत + छत्र) · शोभितः (nom. sg. m. pp. of √शुभ् — resplendent)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — delight and parasol in “Honored by all the crowned kings”.
 
@@ -335,7 +335,7 @@ The range opens at 1.227.21 with the verse — ‘Let Brahmins, foremost merchan
 
 **What happens:** At 1.227.40, king shone — “Beloved of all, the king shone” — and the turn falls on gods city.
 
-**Word-by-word:** रराज (uncertain) · राजाभिमतो (rājā—king + bhi—aspirate of ब + mato—thought) · महेन्द्र (Mahendra (Indra)) · इव (like) · दैवतैः (uncertain) · ततः (then / from that) · प्रदक्षिणीकृत्य (pra—forth- + dakṣi—pl. N. of a family + ṇi—down- + kṛt—only ifc + ya—who / which) · नगरं (to the city) · नागसाह्वयम् (Hastināpura)
+**Word-by-word:** रराज (perf. 3 sg. of √राज् — shone) · राजाभिमतः (nom. sg. m. — beloved of kings: राजन् + अभिमत) · महेन्द्रः (nom. sg. m. — great Indra) · इव (indecl. — like) · दैवतैः (instr. pl. n. — amid the gods) · ततः (indecl. — then) · प्रदक्षिणीकृत्य (gerund of प्रदक्षिणी-√कृ — having circumambulated) · नगरम् (acc. sg. n. — city) · नागसाह्वयम् (acc. sg. n. — named after the elephant: नाग + साह्वय)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like great Indra amid the gods” — gods and city does the picturing.
 

@@ -19,7 +19,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** Narration carries 1.256.1: the Śārṅgaka chicks — “Then, as the fire blazed up fiercely, those Śārṅgaka” — with the circumstance “Then, as the fire blazed up fiercely, those Śārṅgaka chicks were plunged into deep distress; …” setting the stage.
 
-**Word-by-word:** ततः (then) · प्रज्वलिते (when blazing (loc. sg.)) · वह्मी (uncertain) · शार्ग्रकास्ते (uncertain) · सुदुःखिताः (deeply distressed (nom. pl.)) · व्यथिताः (agitated (pl.)) · परमोद्धिग्रा (uncertain) · नाधिजग्मुः (they did not find (refuge)) · परायणम् (refuge (acc.))
+**Word-by-word:** ततः (indecl. — then) · प्रज्वलिते (pres. part. loc. sg. m. of pra + √ज्वल् — blazing) · वह्निः (printed वह्मी, read वह्निः; nom. sg. m. — Agni) · शार्ङ्गकाः (printed शार्ग्रकाः, read शार्ङ्गकाः; nom. pl. m. — Śārṅgaka chicks) · ते (nom. pl. m. of तद् — those) · सुदुःखिताः (nom. pl. m. — greatly distressed) · व्यथिताः (pp. nom. pl. m. of √व्यथ् — tormented) · परमोद्विग्नाः (printed परमोद्धिग्रा, read परमोद्विग्नाः; nom. pl. m. — overwhelmed with supreme terror) · न (indecl. — not) · अधिजग्मुः (perfect 3 pl. of adhi + √गम् — found) · परायणम् (acc. sg. n. — refuge)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.256.1 at “as the fire blazed up fiercely, those Śārṅgaka”: the burning itself carries the verse's sensory weight.
 
@@ -35,7 +35,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** At 1.256.2 the telling itself moves: “Seeing her infant sons in peril, their wretched, austere”; what has happened is “Seeing her infant sons in peril, their wretched, austere mother Jaritā, stricken with grief and …”.
 
-**Word-by-word:** निशाम्य (f. night (acc. sg. f.) + who / which) · पुत्रकान्बालान्माता (son + who? (f.) (acc. sg. (sandhi)) + f. a female child (acc. sg. (sandhi)) + mother) · तेषां (of them) · तपस्विनी (f. a female devotee) · जरिता (Jaritā (the Śārṅgaka mother-bird)) · शोकदुःखार्ता (uncertain) · विललाप (uncertain) · सुदुःखिता (good / well + distressed (f. nom. / instr. sg.))
+**Word-by-word:** निशाम्य (gerund of ni + √शम् — having observed) · पुत्रकान् (acc. pl. m. — little sons) · बालान् (acc. pl. m. — infants) · माता (nom. sg. f. — mother) · तेषाम् (gen. pl. m. of तद् — of them) · तपस्विनी (nom. sg. f. — austere) · जरिता (nom. sg. f. — Jaritā) · शोकदुःखार्ता (nom. sg. f. — stricken with grief and anguish) · विललाप (perfect 3 sg. of √लप् — lamented) · सुदुःखिता (nom. sg. f. — deeply distressed)
 
 **Imagery, sound & craft:** At 1.256.2 the craft lies in arrangement — “Seeing her infant sons in peril, their wretched” set against “Seeing her infant sons in peril” gives the verse its contour.
 
@@ -51,7 +51,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** Jaritā holds 1.256.3: “Here comes this terrifying fire, consuming the dry brushwood”. Around those words the verse arranges “Here comes this terrifying fire, consuming the dry brushwood, setting the whole world ablaze— dreadful, …”.
 
-**Word-by-word:** अयमग्नि्दहन्कक्षमित (uncertain) · आयाति (he comes) · भीषणः (terrifying (m. nom. sg.)) · जगत्संदीपयन्भीमो (world + he / that (-ṃ) + m. a light + who / which (acc. sg. (sandhi)) + Bhīma (voc. / m. nom. sg.)) · मम (my) · दुःखविवर्धनः (sorrow + apart / very + n. the act of cutting or cutting off (m. nom. sg.))
+**Word-by-word:** अयम् (nom. sg. m. of इदम् — this) · अग्निः (nom. sg. m. — fire) · दहन् (pres. part. nom. sg. m. of √दह् — burning) · कक्षम् (acc. sg. m. — dry brushwood) · इतः (printed इत, read इतः; indecl. — here) · आयाति (pres. 3 sg. of ā + √या — comes) · भीषणः (nom. sg. m. — terrifying) · जगत् (acc. sg. n. — world) · संदीपयन् (caus. pres. part. nom. sg. m. of sam + √दीप् — setting ablaze) · भीमः (nom. sg. m. — dreadful) · मम (gen. sg. of अस्मद् — my) · दुःखविवर्धनः (nom. sg. m. — multiplying sorrow)
 
 **Imagery, sound & craft:** Imagery at 1.256.3 gathers around “this terrifying fire, consuming the dry brushwood, setting”: the burning itself is what the eye is asked to rest on.
 
@@ -67,7 +67,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** What happens at 1.256.4: “And these little ones of tender mind wring my” — the narration presents the narration amid “And these little ones of tender mind wring my heart—featherless and unable to walk, yet …”.
 
-**Word-by-word:** इमे (these) · च (and) · मां (me (acc.)) · कर्षयन्ति (uncertain) · शिशवो (uncertain) · मन्दचेतसः (uncertain) · अबर्हाश्चवरणैर्हीनाः (uncertain) · पूर्वेषां (former / earlier (gen. pl.)) · नः (our / us) · परायणाः (refuge (pl.))
+**Word-by-word:** इमे (nom. pl. m. of इदम् — these) · च (indecl. — and) · माम् (acc. sg. of अस्मद् — me) · कर्षयन्ति (caus. pres. 3 pl. of √कृष् — torment) · शिशवः (nom. pl. m. of शिशु — little ones) · मन्दचेतसः (nom. pl. m. — of tender mind) · अबर्हाः (printed अबर्हाश्, read अबर्हाः; nom. pl. m. — featherless) · चरणैः (instr. pl. m. — with feet) · हीनाः (pp. nom. pl. m. of √हा — devoid) · पूर्वेषाम् (gen. pl. m. of पूर्व — of forebears) · नः (gen. pl. of अस्मद् — our) · परायणाः (nom. pl. m. — sole refuge)
 
 **Imagery, sound & craft:** The image-field of 1.256.4 is verbal: “And these little ones of tender mind wring” summons the scene by statement, not by figure.
 
@@ -83,7 +83,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** 1.256.5 is narrated action rather than speech: “Spreading terror and licking up the trees with his”, unfolding as “Spreading terror and licking up the trees with his tongues of flame, he draws near, …”.
 
-**Word-by-word:** त्रासयंश्चायमायाति (uncertain) · लेलिहानो (f. a partic. Mudra or position of the fingers (voc. / m. nom. sg.)) · महीरुहान् (trees (acc. pl.)) · अजातपक्षाश्च (uncertain) · सुता (son / daughter) · न (not) · शक्ताः (power (pl.)) · सरणे (f. a sort of convolvulus (loc. sg.)) · मम (my)
+**Word-by-word:** त्रासयन् (caus. pres. part. nom. sg. m. of √त्रस् — terrifying) · च (indecl. — and) · अयम् (nom. sg. m. of इदम् — this) · आयाति (pres. 3 sg. of ā + √या — draws near) · लेलिहानः (pres. part. nom. sg. m. of √लिह् — licking) · महीरुहान् (acc. pl. m. — trees) · अजातपक्षाः (nom. pl. m. — with wings still unformed) · च (indecl. — and) · सुताः (nom. pl. m. — sons) · न (indecl. — not) · शक्ताः (pp. nom. pl. m. of √शक् — able) · सरणे (loc. sg. n. — to flee) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** 1.256.5 paints with “tongues of flame, he draws near, while my”; the flame there is the verse's visual anchor.
 
@@ -99,7 +99,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** The verse (1.256.6) shows the narration in action — “I have not the strength to carry my sons” — in the circumstance “I have not the strength to carry my sons and cross to safety by myself, …”.
 
-**Word-by-word:** आदाय (having taken) · च (and) · न (not) · शक्नोमि (I can) · पुत्रांस्तरितुमात्मना (uncertain) · न (not) · च (and) · त्यक्तुमहं (to abandon / leave + I) · शक्ता (power (f. nom. / instr. sg.)) · हदयं (uncertain) · दूयतीव (uncertain) · मे (my / to me)
+**Word-by-word:** आदाय (gerund of ā + √दा — taking) · च (indecl. — and) · न (indecl. — not) · शक्नोमि (pres. 1 sg. of √शक् — I am able) · पुत्रान् (acc. pl. m. — sons) · तरितुम् (infinitive of √तॄ — to cross) · आत्मना (instr. sg. of आत्मन् — by myself) · न (indecl. — nor) · च (indecl. — and) · त्यक्तुम् (infinitive of √त्यज् — to abandon) · अहम् (nom. sg. of अस्मद् — I) · शक्ता (nom. sg. f. — able) · हृदयम् (printed हदयम्, read हृदयम्; nom. sg. n. — heart) · दूयति (pres. 3 sg. of √दु — is pained) · इव (indecl. — as if) · मे (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** Fire is not decoration here: the burning named in “it is burning!” is the eating, burning force the whole episode is organised around. (1.256.6)
 
@@ -115,7 +115,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** 1.256.7 proceeds by report: “Which son could I forsake, and which one could I take and flee with? What …”, crystallised in “Which son could I forsake, and which one could”.
 
-**Word-by-word:** कं (uncertain) · तु (but / indeed) · जह्यामहं (uncertain) · पुत्रं (son) · कमादाय (uncertain) · ब्रजाम्यहम् (uncertain) · किंनु (what? / why? + now / indeed) · मे (my / to me) · स्यात्कृतं (uncertain) · कृत्वा (having done) · मन्यध्वं (uncertain) · पुत्रकाः (m. a little son (pl.)) · कथम् (how?)
+**Word-by-word:** कम् (acc. sg. m. of किम् — which) · तु (indecl. — but) · जह्याम् (opt. 1 sg. of √हा — could I forsake) · अहम् (nom. sg. of अस्मद् — I) · पुत्रम् (acc. sg. m. — son) · कम् (acc. sg. m. of किम् — which) · आदाय (gerund of ā + √दा — taking) · व्रजामि (printed ब्रजामि, read व्रजामि; pres. 1 sg. of √व्रज् — may I go) · अहम् (nom. sg. of अस्मद् — I) · किम् (indecl. — what) · नु (indecl. — now) · मे (gen. sg. of अस्मद् — by me) · स्यात् (opt. 3 sg. of √अस् — would be) · कृतम् (pp. nom. sg. n. of √कृ — done) · कृत्वा (gerund of √कृ — having done) · मन्यध्वम् (imper. 2 pl. of √मन् — think) · पुत्रकाः (voc. pl. m. — little sons) · कथम् (indecl. — how)
 
 **Imagery, sound & craft:** The image-field of 1.256.7 is verbal: “Which son could I forsake, and which one” summons the scene by statement, not by figure.
 
@@ -131,7 +131,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** 1.256.8 proceeds by report: “Pondering your deliverance, I find no way out at all; I shall cover you with …”, crystallised in “I shall cover you with my own body and”.
 
-**Word-by-word:** चिन्तयाना (consideration (by (instr. f.)) + f. the navel) · विमोक्षं (m. the being loosened or undone (acc. sg.)) · वो (your / you (pl.)) · नाधिगच्छामि (uncertain) · किंचन (what? / why? + and + not) · छादयिष्यामि (uncertain) · वो (your / you (pl.)) · गात्रैः (uncertain) · करिष्ये (uncertain) · मरणं (n. the act of dying (acc. sg.)) · सह (with)
+**Word-by-word:** चिन्तयाना (pres. part. nom. sg. f. of √चिन्त् — pondering) · विमोक्षम् (acc. sg. m. — deliverance) · वः (gen. pl. of युष्मद् — your) · न (indecl. — not) · अधिगच्छामि (pres. 1 sg. of adhi + √गम् — I find) · किंचन (acc. sg. n. — anything) · छादयिष्यामि (caus. fut. 1 sg. of √छद् — I shall cover) · वः (acc. pl. of युष्मद् — you) · गात्रैः (instr. pl. n. — with my body) · करिष्ये (fut. 1 sg. mid. of √कृ — I shall make) · मरणम् (acc. sg. n. — death) · सह (indecl. — together)
 
 **Imagery, sound & craft:** 1.256.8 works mainly through speech and report: “I shall cover you with my own body” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -147,7 +147,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** What happens at 1.256.9: “Sārisṛkka shall beget offspring, extending the line of the” — the narration presents Jaritāri amid “In Jaritāri this lineage stands established by primogeniture; Sārisṛkka shall beget offspring, extending the line …”.
 
-**Word-by-word:** जरितारौ (Jaritāri (son of Jaritā) (du. (nom./acc.))) · कुलं (family) · ह्येतज्येष्ठत्वेन (uncertain) · प्रतिष्ठितम् (established (acc.)) · सारिस्क्कः (uncertain) · प्रजायेत (uncertain) · पितृणां (of the fathers / ancestors) · कुलवर्धनः (family + n. the act of cutting or cutting off (m. nom. sg.))
+**Word-by-word:** जरितारौ (loc. sg. m. — in Jaritāri) · कुलम् (nom. sg. n. — lineage) · हि (indecl. — for) · एतत् (nom. sg. n. of एतद् — this) · ज्येष्ठत्वेन (instr. sg. n. — by primogeniture) · प्रतिष्ठितम् (pp. nom. sg. n. of prati + √स्था — established) · सारिसृक्कः (printed सारिस्क्कः, read सारिसृक्कः; nom. sg. m. — Sārisṛkka) · प्रजायेत (opt. 3 sg. of √जन् — shall beget offspring) · पितॄणाम् (gen. pl. m. of पितृ — of ancestors) · कुलवर्धनः (nom. sg. m. — extending the line)
 
 **Imagery, sound & craft:** 1.256.9 offers no elaborate figure; “Sārisṛkka shall beget offspring, extending the line of” is plainly pictured, and the plainness is the effect.
 
@@ -163,7 +163,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** 1.256.10 is narrated action rather than speech: “Stambamitra shall practice asceticism, and Droṇa shall be foremost”, unfolding as “Stambamitra shall practice asceticism, and Droṇa shall be foremost among knowers of Brahman”—speaking thus long …”.
 
-**Word-by-word:** स्तम्बमित्रस्तपः (uncertain) · कुर्या्रोणो (uncertain) · ब्रह्मविदां (uncertain) · वरः (boon / best) · इत्येवमुक्त्वा (uncertain) · प्रययौ (set out) · पिता (father) · वो (your / you (pl.)) · निर्घृणः (without + m. heat (m. nom. sg.)) · पुरा (formerly)
+**Word-by-word:** स्तम्बमित्रः (nom. sg. m. — Stambamitra) · तपः (acc. sg. n. — asceticism) · कुर्यात् (opt. 3 sg. of √कृ — shall practice) · द्रोणः (printed रोणो, read द्रोणः; nom. sg. m. — Droṇa) · ब्रह्मविदाम् (gen. pl. m. of ब्रह्मविद् — of knowers of Brahman) · वरः (nom. sg. m. — foremost) · इति (indecl. — thus) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · प्रययौ (perfect 3 sg. of pra + √या — departed) · पिता (nom. sg. m. — father) · वः (gen. pl. of युष्मद् — your) · निर्घृणः (nom. sg. m. — pitiless) · पुरा (indecl. — long ago)
 
 **Imagery, sound & craft:** 1.256.10 offers no elaborate figure; “Stambamitra shall practice asceticism, and Droṇa shall be” is plainly pictured, and the plainness is the effect.
 
@@ -179,7 +179,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** What happens at 1.256.11: “Which one could I take and be able to” — the narration presents the narration amid “Which one could I take and be able to flee? This is the gravest, most …”.
 
-**Word-by-word:** कमुपादाय (having taken up which? (acc.)) · शक्येयं (it would be possible (f. nom.)) · गन्तुं (See (-ṃ)) · कष्टाऽऽपदुत्तमा (hardest calamity, supreme (f.)) · किं (what? / why?) · नु (now / indeed) · कृत्वा (having done) · कृतं (done) · कार्यं (task (acc.)) · भवेदिति ('it would be' — thus) · च (and) · विद्वला (distraught (f.)) · नापश्यत्स्वधिया (uncertain) · मोक्षं (release / rescue (acc. sg.)) · स्वसुतानां (own + not / un- + son (gen. pl.)) · तदानलात् (from that fire)
+**Word-by-word:** कम् (acc. sg. m. of किम् — which) · उपादाय (gerund of upa + ā + √दा — taking) · शक्या (nom. sg. f. — able) · इयम् (nom. sg. f. of इदम् — this) · गन्तुम् (infinitive of √गम् — to go) · कष्टा (nom. sg. f. — grievous) · आपदुत्तमा (printed अपदुत्तमा, read आपदुत्तमा; nom. sg. f. — supreme calamity) · किम् (indecl. — what) · नु (indecl. — now) · कृत्वा (gerund of √कृ — having done) · कृतम् (pp. nom. sg. n. of √कृ — done) · कार्यम् (nom. sg. n. — task to be achieved) · भवेत् (opt. 3 sg. of √भू — would be) · इति (indecl. — thus) · च (indecl. — and) · विह्वला (printed विद्वला, read विह्वला; nom. sg. f. — bewildered) · न (indecl. — not) · अपश्यत् (imperf. 3 sg. of √दृश् — saw) · स्वधिया (instr. sg. f. — by her own wit) · मोक्षम् (acc. sg. m. — rescue) · स्वसुतानाम् (gen. pl. m. — of her sons) · तदा (indecl. — then) · अनलात् (abl. sg. m. — from the fire)
 
 **Imagery, sound & craft:** The picture in 1.256.11 is “from the fire” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -195,7 +195,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** 1.256.12 proceeds by report: “To their mother speaking thus, those Śārṅgaka chicks replied: “Cast aside your affection, O mother, …”, crystallised in “Cast aside your affection, O mother, and fly away”.
 
-**Word-by-word:** एवं (thus) · ब्रुवाणां (uncertain) · शार्गास्ते (uncertain) · प्रत्यूचुरथ (uncertain) · मातरम् (mother) · स्नेहमुत्सृज्य (uncertain) · मातस्त्वं (do not / may not (from (abl.)) + you) · पत (m. flying) · यत्र (where) · न (not) · हव्यवाट् (the oblation-carrier (Agni))
+**Word-by-word:** एवम् (indecl. — thus) · ब्रुवाणाम् (pres. part. gen. pl. f. of √ब्रू — speaking) · शार्ङ्गकाः (printed शार्गास्, read शार्ङ्गकाः; nom. pl. m. — Śārṅgaka chicks) · ते (nom. pl. m. of तद् — those) · प्रत्यूचुः (perfect 3 pl. of prati + √वच् — replied) · अथ (indecl. — then) · मातरम् (acc. sg. f. — mother) · स्नेहम् (acc. sg. m. — affection) · उत्सृज्य (gerund of ud + √सृज् — abandoning) · मातः (voc. sg. f. — O mother) · त्वम् (nom. sg. of त्वद् — you) · पत (imper. 2 sg. of √पत् — fly) · यत्र (indecl. — where) · न (indecl. — not) · हव्यवाट् (nom. sg. m. of हव्यवह् — bearer of oblations)
 
 **Imagery, sound & craft:** 1.256.12 paints with “where the Fire-god does not reach!”; the fire there is the verse's visual anchor.
 
@@ -211,7 +211,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** At 1.256.13 the telling itself moves: “but if you perish, O mother, there will be”; what has happened is “If we perish here, other sons may yet be born to you; but if you …”.
 
-**Word-by-word:** अस्मास्विह (uncertain) · विनष्टेषु (apart / very + f. loss (loc. pl.)) · भवितारः (be! / become (loc. sg.) + the pupil of the eye (m. nom. sg.)) · सुतास्तव (son / daughter + m. or n. a partic. substance) · त्वयि (in you) · मातर्विनष्टायां (uncertain) · न (not) · नः (our / us) · स्यात्कुलसन्ततिः (uncertain)
+**Word-by-word:** अस्मासु (loc. pl. of अस्मद् — when we) · इह (indecl. — here) · विनष्टेषु (pp. loc. pl. m. of vi + √नश् — have perished) · भवितारः (nom. pl. m. — future sons) · सुताः (nom. pl. m. — sons) · तव (gen. sg. of त्वद् — your) · त्वयि (loc. sg. f. of त्वद् — in you) · मातः (printed मातर्, read मातः; voc. sg. f. — O mother) · विनष्टायाम् (pp. loc. sg. f. of vi + √नश् — perished) · न (indecl. — not) · नः (gen. pl. of अस्मद् — our) · स्यात् (opt. 3 sg. of √अस् — would be) · कुलसन्ततिः (nom. sg. f. — continuity of lineage)
 
 **Imagery, sound & craft:** The verse's picture at 1.256.13 rests on the concrete phrase “but if you perish, O mother, there will”, held against “there will be no continuity at all for our lineage”.
 
@@ -227,7 +227,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** What happens at 1.256.14: “Weighing both alternatives, whatever secures the welfare of our” — the narration presents the narration amid “Weighing both alternatives, whatever secures the welfare of our family—now is the supreme moment for …”.
 
-**Word-by-word:** अन्वेक्ष्यैतदुभयं (uncertain) · क्षेमं (f. a kind of perfume (acc. sg.)) · स्याद्यत्कुलस्य (uncertain) · नः (our / us) · तद्धै (that + aspirate of the preceding letter (loc. sg.)) · कर्तु (to do) · परः (supreme / other (m. nom. sg.)) · कालो (time (voc. / m. nom. sg.)) · मातरेष (uncertain) · भवेत्तव (may be + your)
+**Word-by-word:** अन्वेक्ष्य (gerund of anu + √ईक्ष् — weighing) · एतत् (acc. sg. n. of एतद् — this) · उभयम् (acc. sg. n. — both) · क्षेमम् (nom. sg. n. — welfare) · स्यात् (opt. 3 sg. of √अस् — would be) · यत् (nom. sg. n. of यद् — whatever) · कुलस्य (gen. sg. n. — of the family) · नः (gen. pl. of अस्मद् — our) · तत् (acc. sg. n. of तद् — that) · हि (indecl. — for) · कर्तुम् (infinitive of √कृ — to do) · परः (nom. sg. m. — supreme) · कालः (nom. sg. m. — moment) · मातः (printed मातर्, read मातः; voc. sg. f. — O mother) · एषः (nom. sg. m. of एतद् — this) · भवेत् (opt. 3 sg. of √भू — would be) · तव (gen. sg. of त्वद् — for you)
 
 **Imagery, sound & craft:** 1.256.14 offers no elaborate figure; “Weighing both alternatives, whatever secures the welfare of” is plainly pictured, and the plainness is the effect.
 
@@ -243,7 +243,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** Narration carries 1.256.15: the narration — “let not this effort of our father, who longed” — with the circumstance “Do not indulge affection for us your sons to the utter ruin of all; let …” setting the stage.
 
-**Word-by-word:** कमुपादाय (having taken up which? (acc.)) · शक्येयं (it would be possible (f. nom.)) · गन्तुं (See (-ṃ)) · कष्टाऽऽपदुत्तमा (hardest calamity, supreme (f.)) · किं (what? / why?) · नु (now / indeed) · कृत्वा (having done) · कृतं (done) · कार्यं (task (acc.)) · भवेदिति ('it would be' — thus) · च (and) · विद्वला (distraught (f.)) · नापश्यत्स्वधिया (uncertain) · मोक्षं (release / rescue (acc. sg.)) · स्वसुतानां (own + not / un- + son (gen. pl.)) · तदानलात् (from that fire)
+**Word-by-word:** कम् (acc. sg. m. of किम् — which) · उपादाय (gerund of upa + ā + √दा — taking) · शक्या (nom. sg. f. — able) · इयम् (nom. sg. f. of इदम् — this) · गन्तुम् (infinitive of √गम् — to go) · कष्टा (nom. sg. f. — grievous) · आपदुत्तमा (printed अपदुत्तमा, read आपदुत्तमा; nom. sg. f. — supreme calamity) · किम् (indecl. — what) · नु (indecl. — now) · कृत्वा (gerund of √कृ — having done) · कृतम् (pp. nom. sg. n. of √कृ — done) · कार्यम् (nom. sg. n. — task to be achieved) · भवेत् (opt. 3 sg. of √भू — would be) · इति (indecl. — thus) · च (indecl. — and) · विह्वला (printed विद्वला, read विह्वला; nom. sg. f. — bewildered) · न (indecl. — not) · अपश्यत् (imperf. 3 sg. of √दृश् — saw) · स्वधिया (instr. sg. f. — by her own wit) · मोक्षम् (acc. sg. m. — rescue) · स्वसुतानाम् (gen. pl. m. — of her sons) · तदा (indecl. — then) · अनलात् (abl. sg. m. — from the fire)
 
 **Imagery, sound & craft:** 1.256.15 offers no elaborate figure; “let not this effort of our father, who” is plainly pictured, and the plainness is the effect.
 
@@ -259,7 +259,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** 1.256.16 records Jaritā said — “enter it quickly—there you will have nothing to fear” — advancing the matter stated as “Here in the ground near this tree is a mouse’s burrow; enter it quickly—there you …”.
 
-**Word-by-word:** इदमाखोर्बिलं (uncertain) · भूमौ (on the ground) · वृक्षस्यास्य (uncertain) · समीपतः (from nearby) · तदाविशध्वं (uncertain) · त्वरिता (hurried) · वह्वेत्र (uncertain) · न (not) · वो (your / you (pl.)) · भयम् (fear (acc.))
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · आखोः (printed आखोर्, read आखोः; gen. sg. m. of आखु — mouse) · बिलम् (nom. sg. n. — burrow) · भूमौ (loc. sg. f. — in the ground) · वृक्षस्य (gen. sg. m. — of the tree) · अस्य (gen. sg. m. of इदम् — this) · समीपतः (indecl. — near) · तत् (acc. sg. n. of तद् — that) · आविशध्वम् (imper. 2 pl. mid. of ā + √विश् — enter) · त्वरिताः (pp. nom. pl. m. — quickly) · वह्नेः (printed वह्वे, read वह्नेः; abl. sg. m. of वह्नि — from the fire) · अत्र (printed त्र, read अत्र; indecl. — here) · न (indecl. — not) · वः (gen. pl. of युष्मद् — your) · भयम् (nom. sg. n. — fear)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.256.16 at “from the fire!”: the burning itself carries the verse's sensory weight.
 
@@ -275,7 +275,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** The verse (1.256.17) shows the narration in action — “in this way I think we can counter the” — in the circumstance “Then I shall seal the opening with dust, my little ones; in this way I …”.
 
-**Word-by-word:** ततोऽहं (then + indeed (-ṃ)) · पांसुना (m. crumbling soil + f. the navel) · छिद्रमपिधास्यामि (uncertain) · पुत्रकाः (m. a little son (pl.)) · एवं (thus) · प्रतिकृतं (f. resistance (acc. sg.)) · मन्ये (I think) · ज्वलतः (uncertain) · कृष्णवर्त्मनः (m. ‘whose way is black’ (m. nom. sg.))
+**Word-by-word:** ततः (indecl. — then) · अहम् (nom. sg. of अस्मद् — I) · पांसुना (instr. sg. m. — with dust) · छिद्रम् (acc. sg. n. — hole) · अपि (indecl. — also) · धास्यामि (fut. 1 sg. of √धा — cover) · पुत्रकाः (voc. pl. m. — O sons) · एवम् (indecl. — in this manner) · प्रतिकृतम् (pp. nom. sg. n. of prati + √कृ — counter-measure) · मन्ये (pres. 1 sg. mid. of √मन् — I think) · ज्वलतः (pres. part. gen. sg. m. of √ज्वल् — blazing) · कृष्णवर्त्मनः (gen. sg. m. of कृष्णवर्त्मन् — of the black-pathed fire)
 
 **Imagery, sound & craft:** Fire is not decoration here: the fire named in “blazing Blackpathed Fire” is the eating, burning force the whole episode is organised around. (1.256.17)
 
@@ -291,7 +291,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** 1.256.18 is narrated action rather than speech: “Afterward, when the fire has passed, I shall return”, unfolding as “Afterward, when the fire has passed, I shall return to clear away the heap of …”.
 
-**Word-by-word:** तत (then) · एष्याम्यतीतेऽग्रौ (uncertain) · विहन्तुं (apart / very + to kill) · पांसुसंचयम् (m. a heap of sand (acc. sg.)) · रोचतामेष (uncertain) · वो (your / you (pl.)) · वादो (speech / doctrine (voc. / m. nom. sg.)) · मोक्षार्थं (for release (acc.)) · च (and) · हुताशनात् (from Hutāśana (Agni))
+**Word-by-word:** ततः (printed तत, read ततः; indecl. — then) · एष्यामि (fut. 1 sg. of ā + √इ — I shall come) · अतीते (pp. loc. sg. m. of ati + √इ — passed away) · अग्नौ (printed अग्रौ, read अग्नौ; loc. sg. m. of अग्नि — when the fire) · विहन्तुम् (infinitive of vi + √हन् — to scatter) · पांसुसंचयम् (acc. sg. m. — heap of dust) · रोचताम् (imper. 3 sg. mid. of √रुच् — let it please) · एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · वः (gen. pl. of युष्मद् — your) · वादः (printed वादो, read वादः; nom. sg. m. — proposal) · मोक्षार्थम् (acc. sg. n. — for rescue) · च (indecl. — and) · हुताशनात् (abl. sg. m. of हुताशन — from the Fire)
 
 **Imagery, sound & craft:** Fire is not decoration here: the fire named in “when the fire has passed, I shall return” is the eating, burning force the whole episode is organised around. (1.256.18)
 
@@ -307,7 +307,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** Narration carries 1.256.19: the narration — “Unfledged and mere morsels of flesh as we are” — with the circumstance “The Śārṅgakas said: Unfledged and mere morsels of flesh as we are, the carnivorous mouse …” setting the stage.
 
-**Word-by-word:** अबर्हान्मांसभूतान्नः (uncertain) · क्रव्यादाखुर्विनाशयेत् (uncertain) · पश्यमाना (see! (acc. sg.) + mouth (f. nom. / instr. sg.)) · भयमिदं (fear (acc.) + this) · प्रवेष्टं (the fore-arm or wrist (acc. sg.)) · नात्र (not here) · शक्रमः (uncertain)
+**Word-by-word:** अबर्हान् (acc. pl. m. — unfledged) · मांसभूतान् (acc. pl. m. — mere morsels of flesh) · नः (acc. pl. of अस्मद् — us) · क्रव्यादः (nom. sg. m. — carnivorous) · आखुः (nom. sg. m. — mouse) · विनाशयेत् (caus. opt. 3 sg. of √नश् — would destroy) · पश्यमानाः (printed पश्यमाना, read पश्यमानाः; pres. part. nom. pl. m. of √दृश् — seeing) · भयम् (acc. sg. n. — peril) · इदम् (acc. sg. n. of इदम् — this) · प्रवेष्टुम् (infinitive of pra + √विश् — to enter) · न (indecl. — not) · अत्र (indecl. — there) · शक्नुमः (printed शक्रमः, read शक्नुमः; pres. 1 pl. of √शक् — we are able)
 
 **Imagery, sound & craft:** The creature named in “the carnivorous mouse would destroy us! Seeing this” belongs to the living landscape being described or threatened. (1.256.19)
 
@@ -323,7 +323,7 @@ At 1.256.1 the movement begins with the Śārṅgaka chicks: “those Śārṅga
 
 **What happens:** What happens at 1.256.20: “How might the fire not burn us, how might” — the narration presents the narration amid “How might the fire not burn us, how might the mouse not destroy us, how …”.
 
-**Word-by-word:** कथमग्नि्न (how? + fire + not) · नो (not / nor) · धक्ष्येत्कथमाखुर्न (uncertain) · नाशयेत् (uncertain) · कथं (how?) · न (not) · स्यात्पिता (uncertain) · मोघः (f. Bignonia Suaveolens (m. nom. sg.)) · कथं (how?) · माता (mother) · ध्रियेत (uncertain) · नः (our / us)
+**Word-by-word:** कथम् (indecl. — how) · अग्निः (nom. sg. m. — fire) · न (indecl. — not) · नः (acc. pl. of अस्मद् — us) · धक्ष्येत् (opt. 3 sg. of √दह् — would burn) · कथम् (indecl. — how) · आखुः (nom. sg. m. — mouse) · न (indecl. — not) · नाशयेत् (caus. opt. 3 sg. of √नश् — would destroy) · कथम् (indecl. — how) · न (indecl. — not) · स्यात् (opt. 3 sg. of √अस् — would be) · पिता (nom. sg. m. — father) · मोघः (nom. sg. m. — fruitless) · कथम् (indecl. — how) · माता (nom. sg. f. — mother) · ध्रियेत (opt. pass. 3 sg. of √धृ — would survive) · नः (gen. pl. of अस्मद् — our)
 
 **Imagery, sound & craft:** Fire is not decoration here: the fire named in “might the fire not burn us, how might” is the eating, burning force the whole episode is organised around. (1.256.20)
 

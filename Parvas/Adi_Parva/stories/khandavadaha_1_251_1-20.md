@@ -19,7 +19,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** What happens at 1.251.1: “Thus addressed, the blessed, smoke-bannered fire-god thought of Varuṇa” — the narration presents Varuṇa amid “Thus addressed, the blessed, smoke-bannered fire-god thought of Varuṇa, guardian of the world, wishing to …”.
 
-**Word-by-word:** एवमुक्तः (thus addressed) · स (he / that) · भगवान्धूमकेतुर्हुताशनः (uncertain) · चिन्तयामास (thought) · वरुणं (Varuṇa (acc. sg.)) · लोकपालं (world-guardian (acc.)) · दिदृक्षया (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · सः (nom. sg. m. of तद् — he) · भगवान् (nom. sg. m. of भगवत् — Blessed Lord) · धूमकेतुः (nom. sg. m. of धूमकेतु — smoke-bannered Fire) · हुताशनः (nom. sg. m. — Fire) · चिन्तयामास (perfect 3 sg. of √चिन्त् — thought) · वरुणम् (acc. sg. m. — Varuṇa) · लोकपालम् (acc. sg. m. — world-guardian) · दिदृक्षया (instr. sg. f. — from desire to see)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.1 at “blessed, smoke-bannered fire-god thought of Varuṇa, guardian of”: the burning itself carries the verse's sensory weight.
 
@@ -35,7 +35,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.2 is narrated action rather than speech: “himself to Pāvaka”, unfolding as “the Āditya, lord of the waters, who dwells within the waters. Perceiving his thought, Varuṇa …”.
 
-**Word-by-word:** आदित्यमुदके (uncertain) · देवं (god) · निवसन्तं (down / in + a partic. metre (acc. sg.)) · जलेश्वरम् (lord of waters (Varuṇa, acc.)) · स (he / that) · च (and) · तच्चिन्तितं (uncertain) · ज्ञात्वा (having known) · दर्शयामास (he showed) · पावकम् (fire (Pāvaka) (acc. sg.))
+**Word-by-word:** आदित्यम् (acc. sg. m. — Āditya) · उदके (loc. sg. n. — in the water) · देवम् (acc. sg. m. — god) · निवसन्तम् (pres. part. acc. sg. m. of ni + √वस् — dwelling) · जलेश्वरम् (acc. sg. m. — lord of waters) · सः (nom. sg. m. of तद् — he) · च (indecl. — and) · तत् (acc. sg. n. of तद् — that) · चिन्तितम् (pp. acc. sg. n. of √चिन्त् — thought) · ज्ञात्वा (gerund of √ज्ञा — having known) · दर्शयामास (caus. perfect 3 sg. of √दृश् — showed) · पावकम् (acc. sg. m. — Fire)
 
 **Imagery, sound & craft:** 1.251.2 paints with “of the waters, who dwells within the waters”; the waters there is the verse's visual anchor.
 
@@ -51,7 +51,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** What happens at 1.251.3: “Duly receiving and honoring the lord of waters, the” — the narration presents the narration amid “Duly receiving and honoring the lord of waters, the fourth of the world-guardians, eternal god …”.
 
-**Word-by-word:** तमब्रवीद्ध्रूमकेतुः (uncertain) · प्रतिगृह्य (having accepted) · जलेश्वरम् (lord of waters (Varuṇa, acc.)) · चतुर्थं (uncertain) · लोकपालानां (world-guardian (gen. pl.)) · देवदेवं (m. ‘the god of gods’ (acc. sg.)) · सनातनम् (presenting (f. nom. / instr. sg.) + n. offspring (acc. sg.))
+**Word-by-word:** तम् (acc. sg. m. of तद् — to him) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · धूमकेतुः (printed ध्रूमकेतुः, read धूमकेतुः; nom. sg. m. — smoke-bannered Fire) · प्रतिगृह्य (gerund of prati + √ग्रह् — having received) · जलेश्वरम् (acc. sg. m. — lord of waters) · चतुर्थम् (acc. sg. m. — fourth) · लोकपालानाम् (gen. pl. m. — of the world-guardians) · देवदेवम् (acc. sg. m. — God of gods) · सनातनम् (acc. sg. m. — eternal)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.3 at “the smoke-bannered Fire spoke to him”: the burning itself carries the verse's sensory weight.
 
@@ -67,7 +67,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.4 proceeds by report: “That bow and those two quivers which King Soma entrusted to you—give both of them …”, crystallised in “That bow and those two quivers which King Soma”.
 
-**Word-by-word:** सोमेन (the moon or moon-god (by (instr.))) · राज्ञा (by the king) · यद्दत्तं (uncertain) · धनुश्चैवेषुधी (uncertain) · च (and) · ते (they / your) · तत्प्रयच्छोभयं (uncertain) · शीघ्रं (quickly) · रथं (chariot) · च (and) · कपिलक्षणम् (uncertain)
+**Word-by-word:** सोमेन (instr. sg. m. — by Soma) · राज्ञा (instr. sg. m. of राजन् — by the king) · यत् (acc. sg. n. of यद् — which) · दत्तम् (pp. acc. sg. n. of √दा — given) · धनुः (printed धनुश्, read धनुः; nom. sg. n. — bow) · च (indecl. — and) · एव (indecl. — indeed) · इषुधी (nom. du. f. — two quivers) · च (indecl. — and) · ते (gen. sg. of त्वद् — to you) · तत् (acc. sg. n. of तद् — that) · प्रयच्छ (imper. 2 sg. of pra + √यम् — hand over) · उभयम् (acc. sg. n. — both) · शीघ्रम् (indecl. — quickly) · रथम् (acc. sg. m. — chariot) · च (indecl. — and) · कपिलक्षणम् (acc. sg. m. — marked with a monkey)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.4 at “That bow and those two quivers which King”: the weapon in hand carries the verse's sensory weight.
 
@@ -83,7 +83,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.5 proceeds by report: “Pārtha is about to accomplish a mighty deed with Gāṇḍīva, and Vāsudeva with the discus; …”, crystallised in “Pārtha is about to accomplish a mighty deed with”.
 
-**Word-by-word:** कार्यं (task (acc.)) · च (and) · सुमहत्पार्थों (good / well + great + Pārtha (Arjuna) (-ṃ)) · गाण्डीवेन (with the Gāṇḍīva) · करिष्यति (will do) · चक्रेण (with the discus) · वासुदेवश्च (Vāsudeva (Kṛṣṇa) + and) · तन्ममाद्य (uncertain) · प्रदीयताम् (uncertain)
+**Word-by-word:** कार्यम् (nom. sg. n. — task) · च (indecl. — and) · सुमहत् (acc. sg. n. — mighty) · पार्थः (printed पार्थो, read पार्थः; nom. sg. m. — Pārtha) · गाण्डीवेन (instr. sg. n. — with Gāṇḍīva) · करिष्यति (fut. 3 sg. of √कृ — will accomplish) · चक्रेण (instr. sg. n. of चक्र — with discus) · वासुदेवः (nom. sg. m. — Vāsudeva) · च (indecl. — and) · तत् (acc. sg. n. of तद् — that) · मम (gen. sg. of अस्मद् — to me) · अद्य (indecl. — today) · प्रदीयताम् (pres. pass. imper. 3 sg. of pra + √दा — let it be given)
 
 **Imagery, sound & craft:** The named weapon — “with the discus; let them be given to” — is practical, not ornamental: it is what will be raised, strung, or hurled next. (1.251.5)
 
@@ -99,7 +99,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.6 proceeds by report: “I give them,” Varuṇa replied to Pāvaka; and he bestowed that wondrous, mighty bow, enhancer …”, crystallised in “replied to Pāvaka; and he bestowed that wondrous, mighty”.
 
-**Word-by-word:** ददानीत्येव (uncertain) · वरुणः (Varuṇa) · पावकं (Pāvaka (Agni)) · प्रत्यभाषत (answered) · तद्धुतं (uncertain) · महावीर्यं (great + valour (acc.)) · यशःकीर्तिविवर्धनम् (fame + good report + apart / very + n. the act of cutting or cutting off (acc. sg.))
+**Word-by-word:** ददानि (imper. 1 sg. of √दा — let me give) · इति (indecl. — thus) · एव (indecl. — indeed) · वरुणः (nom. sg. m. — Varuṇa) · पावकम् (acc. sg. m. — Fire) · प्रत्यभाषत (imperf. 3 sg. of prati + √भाष् — replied) · तत् (acc. sg. n. of तद् — that) · हुतम् (pp. acc. sg. n. of √हु — offered) · महावीर्यम् (acc. sg. n. — of great might) · यशःकीर्तिविवर्धनम् (acc. sg. n. — increasing fame and glory)
 
 **Imagery, sound & craft:** 1.251.6 paints with “wondrous, mighty bow, enhancer of glory and renown”; the bow there is the verse's visual anchor.
 
@@ -115,7 +115,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** The verse (1.251.7) shows the narration in action — “unassailable by all weapons and crusher of all weapons” — in the circumstance “unassailable by all weapons and crusher of all weapons, foremost chief among all arms, destroyer …”.
 
-**Word-by-word:** सर्वशास्त्रैरनाधृष्यं (uncertain) · सर्वशस्तप्रमाथि (uncertain) · च (and) · सर्वायुधमहामात्रं (uncertain) · परसैन्यप्रधर्षणम् (uncertain)
+**Word-by-word:** शस्त्रैः (printed शास्त्रैः, read शस्त्रैः; instr. pl. n. — weapons) · अनाधृष्यम् (nom. sg. n. — unassailable) · सर्वशस्त्रप्रमाथि (printed सर्वशस्तप्रमाथि, read सर्वशस्त्रप्रमाथि; nom. sg. n. — defeating all weapons) · च (indecl. — and) · सर्वायुधमहामात्रम् (nom. sg. n. — surmounting all weapons) · परसैन्यप्रधर्षणम् (nom. sg. n. — crushing enemy armies)
 
 **Imagery, sound & craft:** The verse's picture at 1.251.7 rests on the concrete phrase “unassailable by all weapons and crusher of all”, held against “unassailable by all weapons and crusher of all weapons”.
 
@@ -131,7 +131,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** What happens at 1.251.8: “one single bow equal to a hundred thousand, increaser” — the narration presents the narration amid “one single bow equal to a hundred thousand, increaser of kingdoms, adorned with variegated hues, …”.
 
-**Word-by-word:** एकं (one (acc. sg.)) · शतसहस्रेण (uncertain) · संमितं (f. equalization (acc. sg.)) · राष्ट्रवर्धनम् (kingdom + n. the act of cutting or cutting off (acc. sg.)) · चित्रमुद्यावचैर्वरणैः (uncertain) · शोभितं (adorned) · श्रक्ष्णमत्रणम् (uncertain)
+**Word-by-word:** एकम् (nom. sg. n. — one) · शतसहस्रेण (instr. sg. n. — with a hundred thousand) · संमितम् (pp. nom. sg. n. of sam + √मा — equal) · राष्ट्रवर्धनम् (nom. sg. n. — increasing the realm) · चित्रम् (acc. sg. n. — wondrously variegated) · उद्यावचैः (instr. pl. n. — variegated) · वरणैः (instr. pl. n. — hues) · शोभितम् (pp. nom. sg. n. of √शुभ् — adorned) · श्लक्ष्णमण्डनम् (printed श्रक्ष्णमत्रणम्, read श्लक्ष्णमण्डनम्; nom. sg. n. — with fine ornaments)
 
 **Imagery, sound & craft:** Imagery at 1.251.8 gathers around “one single bow equal to a hundred thousand”: the weapon in hand is what the eye is asked to rest on.
 
@@ -147,7 +147,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** At 1.251.9 the telling itself moves: “worshipped for eternal years by gods, Dānavas, and Gandharvas—that”; what has happened is “worshipped for eternal years by gods, Dānavas, and Gandharvas—that jewel of bows he gave, together …”.
 
-**Word-by-word:** देवदानवगन्धवैः (god + Dānava + scent / fragrance + indeed (nom. sg.)) · पूजितं (f. honour (loc. sg.) + him / that) · शाश्वतीः (uncertain) · समाः (like (pl.)) · प्रादाच्चैव (uncertain) · धनूरत्नमक्षय्यौ (uncertain) · च (and) · महेषुधी (the great chariot-warrior / great archer)
+**Word-by-word:** देवदानवगन्धर्वैः (printed देवदानवगन्धवैः, read देवदानवगन्धर्वैः; instr. pl. m. — by gods, Dānavas and Gandharvas) · पूजितम् (pp. nom. sg. n. of √पूज् — worshipped) · शाश्वतीः (acc. pl. f. — eternal) · समाः (acc. pl. f. — years) · प्रादात् (perfect 3 sg. of √दा — gave) · च (indecl. — and) · एव (indecl. — indeed) · धनुः (acc. sg. n. — bow) · रत्नम् (nom. sg. n. — jewel) · अक्षय्यौ (nom. du. f. — inexhaustible) · च (indecl. — and) · महेषुधी (nom. du. f. of महेषुधि — two great quivers)
 
 **Imagery, sound & craft:** Imagery at 1.251.9 gathers around “and Gandharvas—that jewel of bows he gave, together”: the finery on display is what the eye is asked to rest on.
 
@@ -163,7 +163,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.10 is narrated action rather than speech: “and a chariot yoked with divine steeds and bearing”, unfolding as “and a chariot yoked with divine steeds and bearing the foremost of monkeys on its …”.
 
-**Word-by-word:** रथं (chariot) · च (and) · दिव्याश्वयुजं (uncertain) · कपिप्रवरकेतनम् (monkey + forth / very + m. a cloak (loc. sg.) + n. offspring (acc. sg.)) · उपेतं (f. approach (acc. sg.)) · राजतैरश्वैर्गान्धर्वैहेममालिभिः (uncertain)
+**Word-by-word:** रथम् (acc. sg. m. — chariot) · च (indecl. — and) · दिव्याश्वयुजम् (acc. sg. m. — yoked with divine horses) · कपिप्रवरकेतनम् (acc. sg. m. — bearing foremost monkey on standard) · उपेतम् (pp. acc. sg. m. of upa + √इ — furnished) · राजतैः (instr. pl. m. — silver-white) · अश्वैः (instr. pl. m. — by horses) · गान्धर्वैः (instr. pl. m. — Gandharva) · हेममालिभिः (instr. pl. m. — with golden garlands)
 
 **Imagery, sound & craft:** 1.251.10 paints with “silver-white Gandharva horses wearing golden garlands”; the horses there is the verse's visual anchor.
 
@@ -179,7 +179,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.11 proceeds by report: “resembling white clouds and equal to mind and wind in speed; equipped with every implement …”, crystallised in “equipped with every implement and unconquerable by gods or”.
 
-**Word-by-word:** पाण्डुराभ्प्रतीकारैर्मनोवायुसमैर्जवे (uncertain) · सर्वोपकरणैर्यक्तमजय्यं (uncertain) · देवदानवैः (god + by the Dānavas)
+**Word-by-word:** पाण्डुराभ्रप्रतीकाशैः (printed पाण्डुराभ्प्रतीकारैः, read पाण्डुराभ्रप्रतीकाशैः; instr. pl. m. — resembling white clouds) · मनोवायुसमैः (instr. pl. m. — equal to mind and wind) · जवे (loc. sg. m. — in speed) · सर्वोपकरणैः (instr. pl. n. — with all equipments) · युक्तम् (pp. acc. sg. m. of √युज् — yoked) · अजय्यम् (acc. sg. m. — invincible) · देवदानवैः (instr. pl. m. — by gods and Dānavas)
 
 **Imagery, sound & craft:** At 1.251.11 the craft lies in arrangement — “equipped with every implement and unconquerable by gods” set against “equipped with every implement and unconquerable by gods or Dānavas” gives the verse its contour.
 
@@ -195,7 +195,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.12 is narrated action rather than speech: “radiant, thunderous in sound, and enchanting with every jewel—which”, unfolding as “radiant, thunderous in sound, and enchanting with every jewel—which Viśvakarman (Bhaumana), lord of the worlds, …”.
 
-**Word-by-word:** भानुमन्तं (m. appearance + m. an adviser (acc. sg.)) · महाघोषं (f. Boswellia Thurifera (acc. sg.)) · सर्वरत्रमनोरमम् (uncertain) · ससर्ज (uncertain) · यं (whom) · सुतपसा (good / well + by austerity) · भौमनो (m. N. of Viśva-karman (voc. / m. nom. sg.)) · भुवनप्रभुः (world + lord)
+**Word-by-word:** भानुमन्तम् (acc. sg. m. — radiant) · महाघोषम् (acc. sg. m. — loud-sounding) · सर्वरत्नमनोरमम् (printed सर्वरत्रमनोरमम्, read सर्वरत्नमनोरमम्; acc. sg. m. — charming with all jewels) · ससर्ज (perfect 3 sg. of √सृज् — created) · यम् (acc. sg. m. of यद् — which) · सुतपसा (instr. sg. n. of सुतपस् — through great austerity) · भौमनः (printed भौमनो, read भौमनः; nom. sg. m. — Bhaumana) · भुवनप्रभुः (nom. sg. m. — lord of the worlds)
 
 **Imagery, sound & craft:** The picture in 1.251.12 is “with every jewel—which Viśvakarman (Bhaumana), lord of the” — the finery on display, concretely named rather than figuratively inflated.
 
@@ -211,7 +211,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** At 1.251.13 the telling itself moves: “the Prajāpati whose form is indescribable like that of”; what has happened is “the Prajāpati whose form is indescribable like that of the sun, and mounting which Lord …”.
 
-**Word-by-word:** प्रजापतिरनिर्देश्यं (uncertain) · यस्य (who / which (nom. sg.) + who / which) · रूपं (form (acc. sg.)) · रवेरिव (uncertain) · यं (whom) · स्म (indeed (past marker)) · सोमः (the moon or moon-god (m. nom. sg.)) · समारुह्य (like (f. nom. / instr. sg.) + f. rising + who / which) · दानवानजयत्त्रभुः (uncertain)
+**Word-by-word:** प्रजापतिः (nom. sg. m. — Prajāpati) · अनिर्देश्यम् (nom. sg. n. — indescribable) · यस्य (gen. sg. m. of यद् — whose) · रूपम् (nom. sg. n. — form) · रवेः (gen. sg. m. — of the sun) · इव (indecl. — like) · यम् (acc. sg. m. of यद् — which) · स्म (indecl. — particle) · सोमः (nom. sg. m. — Soma) · समारुह्य (gerund of sam + ā + √रुह् — having mounted) · दानवान् (acc. pl. m. — Dānavas) · अजयत् (imperf. 3 sg. of √जि — vanquished) · प्रभुः (printed त्रभुः, read प्रभुः; nom. sg. m. — lord)
 
 **Imagery, sound & craft:** 1.251.13 paints with “of the sun, and mounting which Lord Soma”; the sun there is the verse's visual anchor.
 
@@ -227,7 +227,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.14 is narrated action rather than speech: “Resembling a fresh rain-cloud and blazing as it were”, unfolding as “Resembling a fresh rain-cloud and blazing as it were with splendor—upon that supreme chariot stood …”.
 
-**Word-by-word:** नवमेघप्रतीकाशं (m. a new cloud or one just appearing + m. reflexion (acc. sg.)) · ज्वलन्तमिव (uncertain) · च (and) · श्रिया (with fortune) · आश्रितौ (uncertain) · तं (him / that) · रथश्रेष्ठं (chariot + best (acc. sg.)) · शक्रायुधसमावुभौ (uncertain)
+**Word-by-word:** नवमेघप्रतीकाशम् (acc. sg. m. — like a fresh cloud) · ज्वलन्तम् (printed ज्वलन्, read ज्वलन्तम्; pres. part. acc. sg. m. of √ज्वल् — blazing) · इव (indecl. — like) · च (indecl. — and) · श्रिया (instr. sg. f. — with splendour) · आश्रितौ (pp. nom. du. m. of ā + √श्रि — stationed) · तम् (acc. sg. m. of तद् — that) · रथश्रेष्ठम् (acc. sg. m. — best of chariots) · शक्रायुधसमौ (nom. du. m. — equal to the rainbow of Indra) · उभौ (nom. du. m. — both)
 
 **Imagery, sound & craft:** 1.251.14 paints with “rain-cloud and blazing as it were with splendor—upon”; the blazing there is the verse's visual anchor.
 
@@ -243,7 +243,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** At 1.251.15 the telling itself moves: “And upon it was an unsurpassed, radiant golden flagstaff”; what has happened is “And upon it was an unsurpassed, radiant golden flagstaff, and perched thereon a divine monkey …”.
 
-**Word-by-word:** तापनीया (f. N. of several Upaniṣad s + who / which (f.)) · सुरुचिरा (good / well + f. a. kind of pigment) · ध्वजयष्टिरनुत्तमा (uncertain) · तस्यां (in her / in that (loc. f.)) · तु (but / indeed) · वानरो (monkey (voc. / m. nom. sg.)) · दिव्यः (divine (m. nom. sg.)) · सिंहशार्दूलकेतनः (uncertain)
+**Word-by-word:** तापनीया (nom. sg. f. — golden) · सुरुचिरा (nom. sg. f. — very radiant) · ध्वजयष्टिः (nom. sg. f. — flagstaff) · अनुत्तमा (nom. sg. f. — unsurpassed) · तस्याम् (loc. sg. f. of तद् — on it) · तु (indecl. — and) · वानरः (printed वानरो, read वानरः; nom. sg. m. — monkey) · दिव्यः (nom. sg. m. — divine) · सिंहशार्दूलकेतनः (nom. sg. m. — with lion and tiger as emblem)
 
 **Imagery, sound & craft:** 1.251.15 paints with “a divine monkey fierce as a lion or”; the monkey there is the verse's visual anchor.
 
@@ -259,7 +259,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** Narration carries 1.251.16: the narration — “The radiant, mighty Hanūmān, able to assume any form” — with the circumstance “The radiant, mighty Hanūmān, able to assume any form at will, shone upon its pinnacle …” setting the stage.
 
-**Word-by-word:** हनूमान्नाम (uncertain) · तेजस्वी (radiant one) · कामरूपी (desire / love + form (nom. sg. f.)) · महाबलः (mighty) · दिधक्षन्निव (uncertain) · तत्र (there) · स्म (indeed (past marker)) · संस्थितो (together + f. standing upright or firmly (voc. / m. nom. sg.)) · मूर्ध्यशोभत (uncertain) · ध्वजे (a flag-staff (loc. sg.)) · भूतानि (beings) · तत्रासन्विविधानि (there (f. nom. / instr. sg.) + he / that (acc. sg. (sandhi)) + various) · महान्ति (uncertain) · च (and)
+**Word-by-word:** हनूमान् (nom. sg. m. — Hanūmān) · नाम (indecl. — named) · तेजस्वी (nom. sg. m. — radiant) · कामरूपी (nom. sg. m. — shapeshifting) · महाबलः (nom. sg. m. — mighty) · दिधक्षन् (pres. part. nom. sg. m. of √दह् — wishing to burn) · इव (indecl. — as if) · तत्र (indecl. — there) · स्म (indecl. — particle) · संस्थितः (printed संस्थितो, read संस्थितः; pp. nom. sg. m. of sam + √स्था — stationed) · मूर्धि (loc. sg. m. — on the pinnacle) · अशोभत (imperf. 3 sg. of √शुभ् — shone) · ध्वजे (loc. sg. m. — on the banner) · भूतानि (nom. pl. n. — beings) · तत्र (indecl. — there) · आसन् (imperf. 3 pl. of √अस् — were) · विविधानि (nom. pl. n. — diverse) · महान्ति (nom. pl. n. — great) · च (indecl. — and)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.16 at “all in flame; and upon the banner dwelt”: the burning itself carries the verse's sensory weight.
 
@@ -275,7 +275,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** Narration carries 1.251.17: the narration — “at whose roar the consciousness of hostile armies perishes” — with the circumstance “at whose roar the consciousness of hostile armies perishes. Circumambulating that best of chariots adorned …” setting the stage.
 
-**Word-by-word:** नादेन (sound / roar (by (instr.))) · रिपुसैन्यानां (f. injury (loc. sg.) + he / that (acc. sg. (sandhi)) + vehicle (acc. sg. f.)) · येषां (uncertain) · संज्ञा (uncertain) · प्रणझ्यति (uncertain) · स (he / that) · तं (him / that) · नानापताकाभिः (uncertain) · शोभितं (adorned) · रथसत्तमम् (uncertain)
+**Word-by-word:** नादेन (instr. sg. m. — by the roar) · रिपुसैन्यानाम् (gen. pl. n. — of hostile armies) · येषाम् (gen. pl. n. of यद् — of which) · संज्ञा (nom. sg. f. — consciousness) · प्रणश्यति (printed प्रणझ्यति, read प्रणश्यति; pres. 3 sg. of pra + √नश् — perishes) · सः (nom. sg. m. of तद् — he) · तम् (acc. sg. m. of तद् — that) · नानापताकाभिः (instr. pl. f. — with manifold flags) · शोभितम् (pp. acc. sg. m. of √शुभ् — adorned) · रथसत्तमम् (acc. sg. m. — best of chariots)
 
 **Imagery, sound & craft:** At 1.251.17 the craft lies in arrangement — “at whose roar the consciousness of hostile armies” set against “at whose roar the consciousness of hostile armies perishes. Circumambulating” gives the verse its contour.
 
@@ -291,7 +291,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** At 1.251.18 the telling itself moves: “and bowing to the gods, Pārtha—clad in armor, girt”; what has happened is “and bowing to the gods, Pārtha—clad in armor, girt with a sword, and wearing leather …”.
 
-**Word-by-word:** प्रदक्षिणमुपावृत्य (circumambulation + f. return + who / which) · दैवतेभ्यः (uncertain) · प्रणम्य (having bowed) · च (and) · सन्नाद्रः (f. depression of the mind (f. nom. / instr. sg.) + accord. to some in AV. xi (m. nom. sg.)) · कवची (uncertain) · खङ्गी (uncertain) · ब्द्धरगोधाङ्गलित्रकः (uncertain)
+**Word-by-word:** प्रदक्षिणम् (acc. sg. n. — circumambulation) · उपावृत्य (gerund of upa + ā + √वृत् — having circled) · दैवतेभ्यः (dat. pl. n. — to the deities) · प्रणम्य (gerund of pra + √नम् — having bowed) · च (indecl. — and) · सन्नद्धः (printed सन्नाद्रः, read सन्नद्धः; pp. nom. sg. m. of sam + √नह् — armored) · कवची (nom. sg. m. — clad in armour) · खङ्गी (nom. sg. m. — girt with sword) · बद्धगोधाङ्गुलित्रकः (printed ब्द्धरगोधाङ्गलित्रकः, read बद्धगोधाङ्गुलित्रकः; nom. sg. m. — wearing leather finger-guards)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.18 at “with a sword, and wearing leather finger-guards”: the weapon in hand carries the verse's sensory weight.
 
@@ -307,7 +307,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** At 1.251.19 the telling itself moves: “ascended it then, like a meritorious soul ascending a”; what has happened is “ascended it then, like a meritorious soul ascending a celestial car ( _vimāna_ ). Taking …”.
 
-**Word-by-word:** आरुरोह (uncertain) · तदा (then) · पार्थों (Pārtha (Arjuna) (-ṃ)) · विमानं (apart / very + do not / may not + not (acc. sg.)) · सुकृती (good / well + done (nom. sg. f.)) · यथा (as) · तच्च (and that) · दिव्यं (divine (acc.)) · धनुः (bow) · श्रष्ठं (uncertain) · ब्रह्मणा (uncertain) · निर्मितं (made (acc. sg.)) · पुरा (formerly)
+**Word-by-word:** आरुरोह (perfect 3 sg. of √रुह् — ascended) · तदा (indecl. — then) · पार्थः (printed पार्थोम्, read पार्थः; nom. sg. m. — Pārtha) · विमानम् (acc. sg. n. — celestial chariot) · सुकृती (nom. sg. m. — meritorious) · यथा (indecl. — like) · तत् (acc. sg. n. of तद् — that) · च (indecl. — and) · दिव्यम् (acc. sg. n. — divine) · धनुः (acc. sg. n. — bow) · श्रेष्ठम् (printed श्रष्ठम्, read श्रेष्ठम्; acc. sg. n. — supreme) · ब्रह्मणा (instr. sg. m. of ब्रह्मन् — by Brahmā) · निर्मितम् (pp. acc. sg. n. of nir + √मा — fashioned) · पुरा (indecl. — long ago)
 
 **Imagery, sound & craft:** The named weapon — “supreme divine bow fashioned of old by Brahmā” — is practical, not ornamental: it is what will be raised, strung, or hurled next. (1.251.19)
 
@@ -323,7 +323,7 @@ The range opens at 1.251.1, where Varuṇa are placed before us in “smoke-bann
 
 **What happens:** 1.251.20 is narrated action rather than speech: “then, placing the fire-god in front (honoring him), the”, unfolding as “Gāṇḍīva, Arjuna was filled with joy; then, placing the fire-god in front (honoring him), the …”.
 
-**Word-by-word:** गाण्डीवमुपसंगृह्य (uncertain) · बभूव (became / was) · मुदितोऽर्जुनः (uncertain) · हुताशनं (f. N. of a Yoginī (acc. sg.)) · पुरस्कृत्य (having placed before) · ततस्तदपि (then + that + also) · वीर्यवान् (possessed of valour)
+**Word-by-word:** गाण्डीवम् (acc. sg. n. — Gāṇḍīva) · उपसंगृह्य (gerund of upa + sam + √ग्रह् — having taken up) · बभूव (perfect 3 sg. of √भू — became) · मुदितः (pp. nom. sg. m. of √मुद् — delighted) · अर्जुनः (nom. sg. m. — Arjuna) · हुताशनम् (acc. sg. m. — Fire) · पुरस्कृत्य (gerund of puras + √कृ — having placed in front) · ततः (indecl. — then) · तत् (acc. sg. n. of तद् — that) · अपि (indecl. — also) · वीर्यवान् (nom. sg. m. — heroic)
 
 **Imagery, sound & craft:** The picture in 1.251.20 is “placing the fire-god in front (honoring him), the” — the burning itself, concretely named rather than figuratively inflated.
 

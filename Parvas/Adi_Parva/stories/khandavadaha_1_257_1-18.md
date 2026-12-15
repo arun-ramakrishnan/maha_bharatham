@@ -19,7 +19,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** In 1.257.1, Jaritā said, and the line that matters is “When that wretched mouse came darting out of this”.
 
-**Word-by-word:** अस्माद्धिलान्निष्पतितमाखुं (uncertain) · श्येनो (m. a hawk (voc. / m. nom. sg.)) · जहार (uncertain) · तम् (him / that) · क्षद्रं (m. a field + accord. to some in AV. xi (acc. sg.)) · पद्भयां (uncertain) · गृहीत्वा (having seized) · च (and) · यातो (let him go (voc. / m. nom. sg.)) · नात्र (not here) · भयं (fear (acc.)) · हि (for / indeed) · वः (your)
+**Word-by-word:** अस्मात् (abl. sg. n. of इदम् — from this) · बिलात् (printed हिलान्, read बिलात्; abl. sg. n. — from the burrow) · निष्पतितम् (pp. acc. sg. m. of nis + √पत् — fallen out) · आखुम् (acc. sg. m. of आखु — mouse) · श्येनः (printed श्येनो, read श्येनः; nom. sg. m. — hawk) · जहार (perfect 3 sg. of √हृ — carried off) · तम् (acc. sg. m. of तद् — him) · क्षुद्रम् (printed क्षद्रम्, read क्षुद्रम्; acc. sg. m. — wretched) · पद्भ्याम् (instr. du. of पद् — with talons) · गृहीत्वा (gerund of √ग्रह् — having seized) · च (indecl. — and) · यातः (printed यातो, read यातः; pp. nom. sg. m. of √या — gone) · न (indecl. — not) · अत्र (indecl. — here) · भयम् (nom. sg. n. — fear) · हि (indecl. — for) · वः (gen. pl. of युष्मद् — for you)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.257.1 at “burrow, a hawk seized it in its talons”: the creatures present carries the verse's sensory weight.
 
@@ -35,7 +35,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** 1.257.2 is narrated action rather than speech: “and there may be other mice in there as”, unfolding as “The Śārṅgakas said: We have no certainty at all that the mouse was carried off …”.
 
-**Word-by-word:** न (not) · हतं (slain (acc.)) · तं (him / that) · वयं (we) · विद्यः (n. finding (m. nom. sg.)) · स्येनेनाखुं (by the hawk — a mouse (acc.)) · कथंचन (how? + and + not) · अन्येऽपि (uncertain) · भवितारोऽत्र (uncertain) · तेभ्योऽपि (uncertain) · भयमेव (fear (acc.) + indeed) · नः (our / us)
+**Word-by-word:** न (indecl. — not) · हतम् (pp. acc. sg. m. of √हन् — slain) · तम् (acc. sg. m. of तद् — him) · वयम् (nom. pl. of अस्मद् — we) · विद्मः (printed विद्यः, read विद्मः; pres. 1 pl. of √विद् — we know) · श्येनेन (instr. sg. m. — by the hawk) · आखुम् (acc. sg. m. — mouse) · कथंचन (indecl. — by any means) · अन्ये (nom. pl. m. — others) · अपि (indecl. — also) · भवितारः (nom. pl. m. — future) · अत्र (indecl. — here) · तेभ्यः (abl. pl. m. of तद् — from them) · अपि (indecl. — also) · भयम् (nom. sg. n. — fear) · एव (indecl. — indeed) · नः (gen. pl. of अस्मद् — our)
 
 **Imagery, sound & craft:** Imagery at 1.257.2 gathers around “by a hawk; and there may be other”: the creatures present is what the eye is asked to rest on.
 
@@ -51,7 +51,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** The verse (1.257.3) shows the narration in action — “It is uncertain whether the fire will even reach” — in the circumstance “It is uncertain whether the fire will even reach us, for the wind has been …”.
 
-**Word-by-word:** संशयो (together + f. a place of rest or repose (voc. / m. nom. sg.)) · वह्विरागच्छद्दृष्टं (uncertain) · वायोर्निवर्तनम् (uncertain) · मृत्युनों (death + not / nor (-ṃ)) · बिलवासिभ्यो (uncertain) · बिले (the hollow (loc. sg.)) · स्यान्नात्र (uncertain) · संशयः (doubt)
+**Word-by-word:** संशयः (printed संशयो, read संशयः; nom. sg. m. — doubt) · वह्निः (printed वह्विर्, read वह्निः; nom. sg. m. — Fire) · आगच्छेत् (opt. 3 sg. of ā + √गम् — may come) · दृष्टम् (pp. nom. sg. n. of √दृश् — seen) · वायोः (gen. sg. m. of वायु — of the wind) · निवर्तनम् (nom. sg. n. — turning back) · मृत्युः (printed मृत्युनोम्, read मृत्युः; nom. sg. m. — death) · नः (gen. pl. of अस्मद् — our) · बिलवासिभ्यः (abl. pl. m. — from burrow-dwellers) · बिले (loc. sg. n. — in the hole) · स्यात् (opt. 3 sg. of √अस् — would be) · न (indecl. — not) · अत्र (indecl. — here) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** Imagery at 1.257.3 gathers around “whether the fire will even reach us, for”: the burning itself is what the eye is asked to rest on.
 
@@ -67,7 +67,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** 1.257.4 is narrated action rather than speech: “An uncertain death is far preferable to a certain”, unfolding as “An uncertain death is far preferable to a certain one, O mother! Roam the sky …”.
 
-**Word-by-word:** निःसंशयात्संशयितो (uncertain) · मृत्ुर्मातर्विशिष्यते (uncertain) · चर (uncertain) · खे (sky / ether (loc. sg.)) · त्वं (you) · यथान्यायं (according to justice) · पुत्रानाप्स्यसि (you will obtain sons) · शोभनान् (f. a beautiful woman (acc. sg. (sandhi)))
+**Word-by-word:** निःसंशयात् (abl. sg. m. — from certain death) · संशयितः (printed संशयितो, read संशयितः; nom. sg. m. — uncertain) · मृत्युः (nom. sg. m. — death) · मातः (printed मातर्, read मातः; voc. sg. f. — O mother) · विशिष्यते (pres. pass. 3 sg. of vi + √शिष् — is preferable) · चर (imper. 2 sg. of √चर् — go) · खे (loc. sg. n. — in the sky) · त्वम् (nom. sg. of त्वद् — you) · यथान्यायम् (indecl. — as is right) · पुत्रान् (acc. pl. m. — sons) · आप्स्यसि (fut. 2 sg. of √आप् — you shall obtain) · शोभनान् (acc. pl. m. — noble)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.257.4 at “Roam the sky as is right and proper”: the light of the scene carries the verse's sensory weight.
 
@@ -83,7 +83,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** In 1.257.5, Jaritā said, and the line that matters is “With my own eyes I saw that mighty hawk”.
 
-**Word-by-word:** अहं (I) · वेगेन (a stream (by (instr.))) · तं (him / that) · यान्तमद्राक्षं (who / which (f.) (acc. sg. (sandhi)) + him / that + a stone for pounding Soma with or grinding it on (f. nom. / instr. sg.) + m. a field (acc. sg.)) · पततां (he flies (acc. sg. f.)) · वरम् (stopping (acc. sg.)) · बिलादाखुं (uncertain) · समादाय (together + having taken) · श्येनं (m. a hawk (acc. sg.)) · पुत्रा (son (f. nom. / instr. sg.)) · महाबलम् (mighty power (acc.))
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · वेगेन (instr. sg. m. — swiftly) · तम् (acc. sg. m. of तद् — him) · यान्तम् (pres. part. acc. sg. m. of √या — going) · अद्राक्षम् (aorist 1 sg. of √दृश् — I saw) · पतताम् (pres. part. gen. pl. m. of √पत् — of flying ones) · वरम् (acc. sg. m. — foremost) · बिलात् (abl. sg. n. — from the burrow) · आखुम् (acc. sg. m. — mouse) · समादाय (gerund of sam + ā + √दा — taking) · श्येनम् (acc. sg. m. — hawk) · पुत्राः (printed पुत्रा, read पुत्राः; voc. pl. m. — O sons) · महाबलम् (acc. sg. m. — mighty)
 
 **Imagery, sound & craft:** The creature named in “foremost of birds, flying swiftly away after snatching” belongs to the living landscape being described or threatened. (1.257.5)
 
@@ -99,7 +99,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** At 1.257.6 the telling itself moves: “Swiftly, with great speed, I followed behind him as”; what has happened is “Swiftly, with great speed, I followed behind him as he flew, pronouncing blessings upon him …”.
 
-**Word-by-word:** तं (him / that) · पतन्तं (they fly (acc. sg.)) · महावेगा (f. N. of one of the Mātṛ s attending on Skanda) · त्वरिता (hurried) · पृष्ठतोऽन्वगाम् (uncertain) · आशिषोऽस्य (uncertain) · प्रयुञ्चाना (uncertain) · हरतो (uncertain) · मूषिकं (m. a rat (acc. sg.)) · बिलात् (uncertain)
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · पतन्तम् (pres. part. acc. sg. m. of √पत् — flying) · महावेगा (nom. sg. f. — of great speed) · त्वरिता (nom. sg. f. — swift) · पृष्ठतः (indecl. — behind) · अनु (indecl. — after) · अगाम् (aorist 1 sg. of √गम् — I went) · आशिषः (acc. pl. f. of आशिस् — blessings) · अस्य (gen. sg. m. of इदम् — on him) · प्रयुञ्जाना (pres. part. nom. sg. f. of pra + √युज् — uttering) · हरतः (pres. part. gen. sg. m. of √हृ — as he carried) · मूषिकम् (acc. sg. m. — mouse) · बिलात् (abl. sg. n. — from the burrow)
 
 **Imagery, sound & craft:** The creature named in “bore the mouse away from the burrow” belongs to the living landscape being described or threatened. (1.257.6)
 
@@ -115,7 +115,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** The verse (1.257.7) shows the narration in action — “O king of hawks, since you speed away carrying” — in the circumstance “O king of hawks, since you speed away carrying off our enemy, may you dwell …”.
 
-**Word-by-word:** यो (who) · नो (not / nor) · द्वेष्टारमादाय (uncertain) · स्येनराज (uncertain) · प्रधावसि (forth / very + m. Grislea Tomentosa or Anogeissus Latifolia (2sg)) · भव (be! / become) · त्वं (you) · दिवमास्थाय (sky / day (base) + do not / may not (nom. sg.) + aspirate of the preceding letter (to (dat.))) · निरमित्रो (without + not / un- + N. of an Āditya (voc. / m. nom. sg.)) · हिरण्मयः (uncertain)
+**Word-by-word:** यः (printed यो, read यः; nom. sg. m. of यद् — who) · नः (gen. pl. of अस्मद् — our) · द्वेष्टारम् (acc. sg. m. — enemy) · आदाय (gerund of ā + √दा — taking) · श्येनराज (voc. sg. m. — O king of hawks) · प्रधावसि (pres. 2 sg. of pra + √धाव् — you speed away) · भव (imper. 2 sg. of √भू — become) · त्वम् (nom. sg. of त्वद् — you) · दिवम् (acc. sg. n. — heaven) · आस्थाय (gerund of ā + √स्था — having reached) · निरमित्रः (printed निरमित्रो, read निरमित्रः; nom. sg. m. — free of foes) · हिरण्मयः (nom. sg. m. — golden)
 
 **Imagery, sound & craft:** The picture in 1.257.7 is “foes and golden-bodied!” — the finery on display, concretely named rather than figuratively inflated.
 
@@ -131,7 +131,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** 1.257.8 proceeds by report: “Only when that mouse had been devoured by that winged hawk did I take leave …”, crystallised in “Only when that mouse had been devoured by that”.
 
-**Word-by-word:** स (he / that) · यदा (when) · भक्षितस्तेन (uncertain) · स्येनेनाखुः (uncertain) · पतत्रिणा (uncertain) · तदाहं (that + said (acc. sg.)) · तमनुज्ञाप्य (uncertain) · प्रत्युपायां (uncertain) · पुनर्गृहम् (again + house)
+**Word-by-word:** सः (printed स, read सः; nom. sg. m. of तद् — he) · यदा (indecl. — when) · भक्षितः (pp. nom. sg. m. of √भक्ष् — devoured) · तेन (instr. sg. m. of तद् — by him) · श्येनेन (instr. sg. m. — by the hawk) · आखुः (nom. sg. m. — mouse) · पतत्रिणा (instr. sg. m. of पतत्रिन् — winged) · तदा (indecl. — then) · अहम् (nom. sg. of अस्मद् — I) · तम् (acc. sg. m. of तद् — him) · अनुज्ञाप्य (gerund of anu + √ज्ञा — having taken leave) · प्रत्युपायाम् (aorist 1 sg. of prati + upa + √या — I returned) · पुनः (indecl. — again) · गृहम् (acc. sg. n. — home)
 
 **Imagery, sound & craft:** Imagery at 1.257.8 gathers around “that winged hawk did I take leave of”: the creatures present is what the eye is asked to rest on.
 
@@ -147,7 +147,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** The verse (1.257.9) shows the narration in action — “Enter the burrow, my sons, with full confidence—there is” — in the circumstance “Enter the burrow, my sons, with full confidence—there is no danger for you! Right before …”.
 
-**Word-by-word:** प्रविशध्वं (uncertain) · बिलं (the hollow (acc. sg.)) · पुत्रा (son (f. nom. / instr. sg.)) · विश्रथ्धा (uncertain) · नास्ति (is not) · वो (your / you (pl.)) · भयम् (fear (acc.)) · स्येनेन (uncertain) · मम (my) · पश्यन्त्या (uncertain) · हत (indeed (imper.)) · आखुर्महात्मना (uncertain)
+**Word-by-word:** प्रविशध्वम् (imper. 2 pl. mid. of pra + √विश् — enter) · बिलम् (acc. sg. n. — burrow) · पुत्राः (voc. pl. m. — O sons) · विश्रब्धाः (printed विश्रथ्धा, read विश्रब्धाः; pp. nom. pl. m. of vi + √श्रम्भ् — confident) · न (indecl. — not) · अस्ति (pres. 3 sg. of √अस् — is) · वः (gen. pl. of युष्मद् — your) · भयम् (nom. sg. n. — fear) · श्येनेन (instr. sg. m. — from the hawk) · मम (gen. sg. of अस्मद् — from me) · पश्यन्त्याः (printed पश्यन्त्या, read पश्यन्त्याः; pres. part. gen. sg. f. of √दृश् — while I look on) · हृतः (printed हत, read हृतः; pp. nom. sg. m. of √हृ — carried off) · आखुः (nom. sg. m. — mouse) · महात्मना (instr. sg. m. of महात्मन् — by the great-souled one)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.257.9 at “that noble hawk carried the mouse away”: the creatures present carries the verse's sensory weight.
 
@@ -163,7 +163,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** The verse (1.257.10) shows the narration in action — “We do not know for certain, O mother, that” — in the circumstance “The Śārṅgakas said: We do not know for certain, O mother, that the mouse was …”.
 
-**Word-by-word:** न (not) · विद्महे (uncertain) · हतं (slain (acc.)) · मातः (do not / may not (than / from (abl.))) · स्येनेनाखुं (by the hawk — a mouse (acc.)) · कथंचन (how? + and + not) · अविज्ञाय (uncertain) · न (not) · शक्यामः (uncertain) · प्रेष्ट्टं (uncertain) · विवरं (apart / very + stopping (acc. sg.)) · भुवः (on the earth (m. nom. sg.))
+**Word-by-word:** न (indecl. — not) · विद्महे (pres. 1 pl. mid. of √विद् — we know) · हृतम् (printed हतम्, read हृतम्; pp. acc. sg. m. of √हृ — carried off) · मातः (printed मातर्, read मातः; voc. sg. f. — O mother) · श्येनेन (instr. sg. m. — by the hawk) · आखुम् (acc. sg. m. — mouse) · कथंचन (indecl. — by any means) · अविज्ञाय (gerund of a + vi + √ज्ञा — without knowing) · न (indecl. — not) · शक्नुमः (printed शक्यामः, read शक्नुमः; pres. 1 pl. of √शक् — we are able) · प्रवेष्टुम् (printed प्रेष्ट्टम्, read प्रवेष्टुम्; infinitive of pra + √विश् — to enter) · विवरम् (acc. sg. n. — hole) · भुवः (gen. sg. f. of भू — of the earth)
 
 **Imagery, sound & craft:** 1.257.10 paints with “by a hawk; without knowing it ourselves, we”; the hawk there is the verse's visual anchor.
 
@@ -179,7 +179,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** Here Jaritā takes charge: “I know for a fact that the mouse was”.
 
-**Word-by-word:** जरितोवाच (Jaritā (the Śārṅgaka mother-bird) (voc. / m. nom. sg.) + a species of plant) · अहं (I) · तमभिजानामि (him / that + I recognize) · हतं (slain (acc.)) · झ्येनेन (uncertain) · मूषिकम् (m. a rat (acc. sg.)) · नास्ति (is not) · वोऽत्र (your here (vaḥ + atra)) · भयं (fear (acc.)) · पुत्राः (sons) · क्रियतां (let it be done) · वचनं (words (acc.)) · मम (my)
+**Word-by-word:** जरिता (nom. sg. f. — Jaritā) · उवाच (perfect 3 sg. of √वच् — said) · अहम् (nom. sg. of अस्मद् — I) · तम् (acc. sg. m. of तद् — him) · अभिजानामि (pres. 1 sg. of abhi + √ज्ञा — acknowledge) · हृतम् (printed हतम्, read हृतम्; pp. acc. sg. m. of √हृ — carried off) · श्येनेन (instr. sg. m. — by the hawk) · मूषिकम् (acc. sg. m. — mouse) · न (indecl. — not) · अस्ति (pres. 3 sg. of √अस् — is) · वः (gen. pl. of युष्मद् — your) · अत्र (indecl. — here) · भयम् (nom. sg. n. — fear) · पुत्राः (voc. pl. m. — O sons) · क्रियताम् (imper. 3 sg. of √कृ — let it be done) · वचनम् (acc. sg. n. — word) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.257.11 at “by the hawk! There is no danger for”: the creatures present carries the verse's sensory weight.
 
@@ -195,7 +195,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** At 1.257.12 the telling itself moves: “Surely you would not try to deliver us from”; what has happened is “The Śārṅgakas said: Surely you would not try to deliver us from fear by a …”.
 
-**Word-by-word:** न (not) · त्वं (you) · मिथ्योपचारेण (m. a feigned or pretended service or kindness (loc. sg.) + the cerebral nasal) · मोक्षयेथा (release / rescue + who (pl.) + aspirate of the preceding letter (f. nom. / instr. sg.)) · भयान्द्धि (uncertain) · नः (our / us) · समाकुलेषु (like (f. nom. / instr. sg.) + family (loc. pl.)) · ज्ञानेषु (knowledge (loc. pl.)) · न (not) · बुद्धिकृतमेव (intellect + done + indeed) · तत् (that)
+**Word-by-word:** न (indecl. — not) · त्वम् (nom. sg. of त्वद् — you) · मिथ्योपचारेण (instr. sg. m. — by false pretext) · मोक्षयेथाः (printed मोक्षयेथा, read मोक्षयेथाः; opt. 2 sg. of √मुच् — should deliver) · भयात् (printed भयान्, read भयात्; abl. sg. n. — from fear) · नः (gen. pl. of अस्मद् — us) · समाकुलेषु (loc. pl. n. — doubtful) · ज्ञानेषु (loc. pl. n. — knowledge) · न (indecl. — not) · बुद्धिकृतम् (nom. sg. n. — act of intelligence) · एव (indecl. — indeed) · तत् (nom. sg. n. of तद् — that)
 
 **Imagery, sound & craft:** 1.257.12 works mainly through speech and report: “Surely you would not try to deliver us” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -211,7 +211,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** What happens at 1.257.13: “why do you wear yourself out sustaining us? Who” — the narration presents the narration amid “We have done you no service, nor do you even know who we truly are; …”.
 
-**Word-by-word:** न (not) · चोपकृतमस्माभिर्न (uncertain) · चास्मान्वेत्थ (uncertain) · ये (who (pl.)) · वयम् (we) · पीड्यमाना (uncertain) · बिभर्ष्यस्मान्का (uncertain) · सती (virtuous (f.) / being (f.)) · के (who? (pl.)) · वयं (we) · तव (your)
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · उपकृतम् (nom. sg. n. — service) · अस्माभिः (instr. pl. of अस्मद् — by us) · न (indecl. — nor) · च (indecl. — and) · अस्मान् (acc. pl. of अस्मद् — us) · वेत्थ (perfect 2 sg. of √विद् — you know) · ये (nom. pl. m. of यद् — who) · वयम् (nom. pl. of अस्मद् — we) · पीड्यमानाः (printed पीड्यमाना, read पीड्यमानाः; pres. pass. part. nom. pl. m. of √पीड् — afflicted) · बिभर्षि (pres. 2 sg. of √भृ — you sustain) · अस्मान् (acc. pl. of अस्मद् — us) · का (nom. sg. f. of किम् — who) · सती (pres. part. nom. sg. f. of √अस् — being) · के (nom. pl. m. of किम् — who) · वयम् (nom. pl. of अस्मद् — we) · तव (gen. sg. of त्वद् — to you)
 
 **Imagery, sound & craft:** The verse's picture at 1.257.13 rests on the concrete phrase “why do you wear yourself out sustaining us?”, held against “nor do you even know who we truly are”.
 
@@ -227,7 +227,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** What happens at 1.257.14: “You are young and fair to behold, well able” — the narration presents the narration amid “You are young and fair to behold, well able to seek out your husband; follow …”.
 
-**Word-by-word:** अनुगच्छ (not / un- + now / indeed + go!) · पतिं (husband) · मातुः (do not / may not + but / indeed (nom. sg.)) · पुत्रानाप्स्यसि (you will obtain sons) · शोभनान् (f. a beautiful woman (acc. sg. (sandhi)))
+**Word-by-word:** अनुगच्छ (imper. 2 sg. of anu + √गम् — follow) · पतिम् (acc. sg. m. — lord) · मातः (printed मातुः, read मातः; voc. sg. f. — O mother) · पुत्रान् (acc. pl. m. — sons) · आप्स्यसि (fut. 2 sg. of √आप् — you shall obtain) · शोभनान् (acc. pl. m. — noble)
 
 **Imagery, sound & craft:** 1.257.14 works mainly through speech and report: “You are young and fair to behold, well” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -243,7 +243,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** 1.257.15 is narrated action rather than speech: “and if the fire should spare us, you may”, unfolding as “Entering the fire, we shall attain auspicious worlds; and if the fire should spare us, …”.
 
-**Word-by-word:** अहं (I) · तमभिजानामि (him / that + I recognize) · हतं (slain (acc.)) · झ्येनेन (uncertain) · मूषिकम् (m. a rat (acc. sg.)) · नास्ति (is not) · वोऽत्र (your here (vaḥ + atra)) · भयं (fear (acc.)) · पुत्राः (sons) · क्रियतां (let it be done) · वचनं (words (acc.)) · मम (my)
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · तम् (acc. sg. m. of तद् — him) · अभिजानामि (pres. 1 sg. of abhi + √ज्ञा — acknowledge) · हृतम् (printed हतम्, read हृतम्; pp. acc. sg. m. of √हृ — carried off) · श्येनेन (instr. sg. m. — by the hawk) · मूषिकम् (acc. sg. m. — mouse) · न (indecl. — not) · अस्ति (pres. 3 sg. of √अस् — is) · वः (gen. pl. of युष्मद् — your) · अत्र (indecl. — here) · भयम् (nom. sg. n. — fear) · पुत्राः (voc. pl. m. — O sons) · क्रियताम् (imper. 3 sg. of √कृ — let it be done) · वचनम् (acc. sg. n. — word) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** Imagery at 1.257.15 gathers around “Entering the fire, we shall attain auspicious worlds”: the burning itself is what the eye is asked to rest on.
 
@@ -259,7 +259,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** The verse (1.257.16) shows the narration in action — “Addressed thus, the Śārṅgī bird left her sons behind” — in the circumstance “Addressed thus, the Śārṅgī bird left her sons behind in the Khāṇḍava forest and flew …”.
 
-**Word-by-word:** एवमुक्ता (thus addressed) · ततः (then) · शार्गी (uncertain) · पुत्रानुत्सृज्य (sons (acc.) + up + producing + who / which) · खाण्डवे (in Khāṇḍava (loc.)) · जगाम (went) · त्वरिता (hurried) · देशं (country) · क्षेममग्नेरनामयम् (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · ततः (indecl. — then) · शार्ङ्गी (printed शार्गी, read शार्ङ्गी; nom. sg. f. — Śārṅgī) · पुत्रान् (acc. pl. m. — sons) · उत्सृज्य (gerund of ud + √सृज् — having left) · खाण्डवे (loc. sg. n. — in Khāṇḍava) · जगाम (perfect 3 sg. of √गम् — went) · त्वरिता (nom. sg. f. — swift) · देशम् (acc. sg. m. — place) · क्षेमम् (acc. sg. m. — safe) · अग्नेः (abl. sg. m. of अग्नि — from fire) · अनामयम् (acc. sg. m. — free from harm)
 
 **Imagery, sound & craft:** The picture in 1.257.16 is “of the fire” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -275,7 +275,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** What happens at 1.257.17: “Then the sharp-flamed Oblation-bearer rushed swiftly toward the spot” — the narration presents the Śārṅgaka chicks amid “Then the sharp-flamed Oblation-bearer rushed swiftly toward the spot where those Śārṅgaka chicks, the little …”.
 
-**Word-by-word:** ततस्तीक्ष्णार्चिरभ्यागात्त्वरितो (uncertain) · हव्यवाहनः (the oblation-carrier (Agni)) · यत्र (where) · शार्गग (uncertain) · बभूवुस्ते (uncertain) · मन्दपालस्य (Mandapāla (the sage) (of (gen. sg.))) · पुत्रकाः (m. a little son (pl.))
+**Word-by-word:** ततः (indecl. — then) · तीक्ष्णार्चिः (nom. sg. m. — of sharp flames) · अभ्यागात् (aorist 3 sg. of abhi + ā + √गम् — approached) · त्वरितः (pp. nom. sg. m. of √त्वर् — swift) · हव्यवाहनः (nom. sg. m. — Fire) · यत्र (indecl. — where) · शार्ङ्गकाः (printed शार्गग, read शार्ङ्गकाः; nom. pl. m. — Śārṅgakas) · बभूवुः (perfect 3 pl. of √भू — were) · ते (nom. pl. m. of तद् — they) · मन्दपालस्य (gen. sg. m. — of Mandapāla) · पुत्रकाः (nom. pl. m. — little sons)
 
 **Imagery, sound & craft:** The verse's picture at 1.257.17 rests on the concrete phrase “Then the sharp-flamed Oblation-bearer rushed swiftly toward the”, held against “the little sons of Mandapāla”.
 
@@ -291,7 +291,7 @@ At 1.257.1 the movement begins with Jaritā: “When that wretched mouse came da
 
 **What happens:** Narration carries 1.257.18: Jaritāri — “Seeing that blazing fire close upon them, those little” — with the circumstance “Seeing that blazing fire close upon them, those little birds, sorely distressed, uttered piteous words …” setting the stage.
 
-**Word-by-word:** ततस्तं (then + him / that) · ज्वलितं (uncertain) · दृष्टा (seen) · ज्वलनं (the blazing one (Agni) (acc. sg.)) · ते (they / your) · विहङ्गमाः (uncertain) · व्यथिताः (agitated (pl.)) · करुणा (f. pity) · वाचः (a word (m. nom. sg.)) · श्रावयामासुरन्तिकात् (uncertain) · जरितारिस्ततो (uncertain) · वाक्यं (sentence / words (acc.)) · शरावयामास (arrow (f. nom. / instr. sg.) + f. a branch (acc. sg. f.) + he sat / was) · पावकम् (fire (Pāvaka) (acc. sg.))
+**Word-by-word:** ततः (indecl. — then) · तम् (acc. sg. m. of तद् — that) · ज्वलितम् (pp. acc. sg. m. of √ज्वल् — blazing) · दृष्ट्वा (printed दृष्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · ज्वलनम् (acc. sg. m. — Fire) · ते (nom. pl. m. of तद् — those) · विहङ्गमाः (nom. pl. m. — birds) · व्यथिताः (pp. nom. pl. m. of √व्यथ् — distressed) · करुणाः (printed करुणा, read करुणाः; acc. pl. f. — piteous) · वाचः (acc. pl. f. — words) · श्रावयामासुः (caus. perfect 3 pl. of √श्रु — uttered) · अन्तिकात् (abl. sg. n. — from nearby) · जरिता (printed जरितारिस्, read जरिता; nom. sg. f. — Jaritā) · ततः (indecl. — then) · वाक्यम् (acc. sg. n. — speech) · श्रावयामास (printed शरावयामास, read श्रावयामास; caus. perfect 3 sg. of √श्रु — uttered) · पावकम् (acc. sg. m. — Fire)
 
 **Imagery, sound & craft:** 1.257.18 paints with “that blazing fire close upon them, those little”; the fire there is the verse's visual anchor.
 

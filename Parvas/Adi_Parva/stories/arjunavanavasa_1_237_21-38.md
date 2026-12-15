@@ -31,7 +31,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** Vaiśampāyana says the thing that matters, people crocodiles: “Then that foremost of the Pāṇḍavas”.
 
-**Word-by-word:** ततस्ताः (tat—that + as—not- + tāḥ—they (f.)) · पाण्डवश्रेष्ठः (pāṇḍav—w.r. for पाण्ड्य and पाण्डु + aśreṣṭhaḥ—not the best) · सर्वा (all (f.)) · एव (even / just) · विशांपते (O lord of the people) · अवगाह्य (having plunging) · च (and) · तत्तीर्थं (tat—that + tīrthaṃ—ford / shrine) · गृहीतो (‘seizing) · ग्राहिभिस्तदा (grāhib—a female spirit seizing men + his—for / indeed + tadā—then)
+**Word-by-word:** ततः (indecl. — then) · ताः (acc. pl. f. of तद् — them) · पाण्डवश्रेष्ठः (nom. sg. m. of पाण्डवश्रेष्ठ — foremost of the Pāṇḍavas) · सर्वाः (acc. pl. f. of सर्व — all) · एव (indecl. — indeed) · विशांपते (voc. sg. m. of विशांपति — O lord of the people) · अवगाह्य (gerund of अव + √गाह् — plunging into) · च (indecl. — and) · तत् (acc. sg. n. of तद् — that) · तीर्थं (acc. sg. n. of तीर्थ — tīrtha) · गृहीतः (pp. nom. sg. m. of √ग्रह् — was seized) · ग्राहिभिः (instr. pl. f. of ग्राही — by the female crocodiles) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — people and crocodiles in “Then that foremost of the Pāṇḍavas”.
 
@@ -47,7 +47,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** 1.237.22 has Vaiśampāyana became emerging crocodile: “and swiftly emerging with each crocodile”.
 
-**Word-by-word:** ग्राहीभिश्चोत्तताराशु (uncertain) · तारयामास (tārayā—the pupil of the eye + mā—do not / may not + sa—he / that) · तक्क्षणात् (uncertain) · सा (she / that) · चाप्सरा (uncertain) · बभूवाशु (uncertain) · सर्वाभरणभूषिता (adorned with all ornaments)
+**Word-by-word:** ग्राहीभिः (instr. pl. f. of ग्राही — with each crocodile) · च (indecl. — and) · उत्ततार (imperf. 3 sg. of उद् + √तॄ — emerged) · आशु (indecl. — swiftly) · तारयामास (perf. 3 sg. of √तॄ (caus.) — delivered) · तत्क्षणात् (printed तक्क्षणात्, read तत्क्षणात्; abl. sg. m. of तत्क्षण — on the very instant) · सा (nom. sg. f. of तद् — she) · च (indecl. — and) · अप्सरा (nom. sg. f. of अप्सरस् — an apsaras) · बभूव (perf. 3 sg. of √भू — became) · आशु (indecl. — swiftly) · सर्वाभरणभूषिता (nom. sg. f. of सर्वाभरणभूषिता — adorned with every ornament)
 
 **Imagery, sound & craft:** The concrete detail is emerging and crocodile: “and swiftly emerging with each crocodile”.
 
@@ -63,7 +63,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** The verse opens with Vaiśampāyana in play — “Thus in due order that valorous” — before attention shifts to order valorous.
 
-**Word-by-word:** एवं (thus) · क्रमेण (in order) · ताः (they (f.)) · सर्वा (all (f.)) · मोक्षयामास (mokṣa—release from worldly existence or transmigration + yā—who / which (f.) + mā—do not / may not + sa—he / that) · वीर्यवान् (uncertain)
+**Word-by-word:** एवं (indecl. — thus) · क्रमेण (instr. sg. m. of क्रम — in due order) · ताः (acc. pl. f. of तद् — them) · सर्वाः (acc. pl. f. of सर्व — all) · मोक्षयामास (perf. 3 sg. of √मुच् (caus.) — liberated) · वीर्यवान् (nom. sg. m. of वीर्यवत् — the valorous hero)
 
 **Imagery, sound & craft:** What the eye lands on is order and valorous — “Thus in due order that valorous”.
 
@@ -79,7 +79,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** What moves at 1.237.24 is Vaiśampāyana with waters in hand: “Rising from those waters and regaining”.
 
-**Word-by-word:** उत्थाय (having risen) · च (and) · जलात्तस्माप्रतिलभ्य (uncertain) · वपुः (form) · स्वकम् (uncertain) · तास्तदाऽप्सरसो (uncertain) · राजन्नदृश्यन्त (rājan—O king + na—not + dṛśy—[ cf. Gk. δέρκομαι + anta—end) · यथा (as) · पुरा (formerly)
+**Word-by-word:** उत्थाय (gerund of उद् + √स्था — having risen) · च (indecl. — and) · जलात् (abl. sg. n. of जल — from the water) · तस्मात् (abl. sg. n. of तद् — from that) · प्रतिलभ्य (gerund of प्रति + √लभ् — having regained) · वपुः (acc. sg. n. of वपुस् — form) · स्वकम् (acc. sg. n. of स्वक — their own) · ताः (nom. pl. f. of तद् — those) · तदा (indecl. — then) · अप्सरसः (nom. pl. f. of अप्सरस् — apsarases) · अदृश्यन्त (imperf. 3 pl. pass. of √दृश् — appeared) · यथा (indecl. — as) · पुरा (indecl. — before)
 
 **Imagery, sound & craft:** “Rising from those waters and regaining”: the visible furniture of the verse is waters.
 
@@ -95,7 +95,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** “Having purified those tīrthas and given” — so 1.237.25 sets Citrāṅgadā and having purified in motion.
 
-**Word-by-word:** तीर्थानि (shrines) · शोधयित्वा (uncertain) · तु (but / indeed) · तथानुज्ञाय (uncertain) · ताः (they (f.)) · प्रभुः (lord) · चित्राङ्गदां (Citrāṅgadā) · पुनर्द्ट्री (uncertain) · मणलूरं (uncertain) · पुनर्ययौ (punar—again + ya—who / which + yau—who / which)
+**Word-by-word:** तीर्थानि (acc. pl. n. of तीर्थ — tīrthas) · शोधयित्वा (caus. gerund of √शुध् — having purified) · तु (indecl. — then) · तथा (indecl. — so) · अनुज्ञाय (gerund of अनु + √ज्ञा — having given leave) · ताः (acc. pl. f. of तद् — them) · प्रभुः (nom. sg. m. of प्रभु — the mighty lord) · चित्राङ्गदां (acc. sg. f. of चित्राङ्गदा — Citrāṅgadā) · पुनः (indecl. — again) · द्रष्टुं (printed द्ट्री, read द्रष्टुं; infinitive of √दृश् — to see) · मणलूरं (acc. sg. n. of मणलूर — to Maṇalūra) · पुनः (indecl. — once more) · ययौ (perf. 3 sg. of √या — went)
 
 **Imagery, sound & craft:** The picture hangs on having and purified, set down in “Having purified those tīrthas and given”.
 
@@ -111,7 +111,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** Here Vaiśampāyana moves (son): “On her he had begotten a”.
 
-**Word-by-word:** तस्यामजनयत्पुत्रं (tasyām—in her + aja—a drove + na—not + yat—which / that + putraṃ—son) · राजानं (king (acc.)) · बभ्रुवाहनम् (Babhruvāhana) · तं (him / that) · दृष्ट्या (by sight / at the sight) · पाण्डवो (Pāṇḍava) · राजंश्चित्रवाहनमब्रवीत् (uncertain)
+**Word-by-word:** तस्यां (loc. sg. f. of तद् — on her) · अजनयत् (imperf. 3 sg. of √जन् (caus.) — begot) · पुत्रं (acc. sg. m. of पुत्र — son) · राजानं (acc. sg. m. of राजन् — royal) · बभ्रुवाहनम् (acc. sg. m. of बभ्रुवाहन — Babhruvāhana) · तं (acc. sg. m. of तद् — him) · दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — beholding) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava) · राजन् (voc. sg. m. of राजन् — O monarch) · चित्रवाहनम् (acc. sg. m. of चित्रवाहन — Citravāhana) · अब्रवीत् (imperf. 3 sg. of √ब्रू — addressed)
 
 **Imagery, sound & craft:** Sound and surface meet in son: “On her he had begotten a”.
 
@@ -127,7 +127,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** 1.237.27 brings Citrāṅgadā forward on men — “by this, O ruler of men”.
 
-**Word-by-word:** चित्राङ्गदायाः (Citrāṅgadā) · शुल्कं (mn) · त्वं (you) · गृहाण (gṛh—only ifc. ‘seizing’ + āṇa—mouth) · बभ्रुवाहनम् (Babhruvāhana) · अनेन (by this) · च (and) · भविष्यामि (I will be) · ऋणान्मुक्तो (ṛṇān—going + mukto—a pearl) · नराधिप (O lord of men)
+**Word-by-word:** चित्राङ्गदायाः (gen. sg. f. of चित्राङ्गदा — for Citrāṅgadā) · शुल्कं (acc. sg. n. of शुल्क — bride-price) · त्वं (nom. sg. of त्वद् — you) · गृहाण (imper. 2 sg. of √ग्रह् — accept) · बभ्रुवाहनम् (acc. sg. m. of बभ्रुवाहन — Babhruvāhana) · अनेन (instr. sg. n. of इदम् — by this) · च (indecl. — and) · भविष्यामि (fut. 1 sg. of √भू — I shall become) · ऋणात् (abl. sg. n. of ऋण — from debt) · मुक्तः (pp. nom. sg. m. of √मुच् — freed) · नराधिप (voc. sg. m. of नराधिप — O ruler of men)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — men in “by this, O ruler of men”.
 
@@ -143,7 +143,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** It is Then the delight of the Pāṇḍus who carries 1.237.28, on delight: “Then the delight of the Pāṇḍus”.
 
-**Word-by-word:** चित्राङ्गदां (Citrāṅgadā) · पुनर्वाक्यमब्रवीत्पाण्डुन्दनः (uncertain) · इहैव (uncertain) · भव (be! / become) · भद्रं (good / auspicious) · ते (they / your) · वर्धेथा (vardhe—lead + thā—aspirate of the preceding letter) · बभ्रुवाहनम् (Babhruvāhana)
+**Word-by-word:** चित्राङ्गदां (acc. sg. f. of चित्राङ्गदा — Citrāṅgadā) · पुनः (indecl. — again) · वाक्यम् (acc. sg. n. of वाक्य — words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · पाण्डुनन्दनः (printed पाण्डुन्दनः, read पाण्डुनन्दनः; nom. sg. m. of पाण्डुनन्दन — delight of the Pāṇḍus) · इह (indecl. — here) · एव (indecl. — right) · भव (imper. 2 sg. of √भू — remain) · भद्रं (nom. sg. n. of भद्र — good fortune) · ते (gen. sg. of त्वद् — to you) · वर्धेथाः (printed वर्धेथा, read वर्धेथाः; opt. 2 sg. middle of √वृध् (caus.) — may you rear) · बभ्रुवाहनम् (acc. sg. m. of बभ्रुवाहन — Babhruvāhana)
 
 **Imagery, sound & craft:** The concrete detail is delight: “Then the delight of the Pāṇḍus”.
 
@@ -159,7 +159,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** The move at 1.237.29 is Kuntī's — “you shall see Kuntī, Yudhiṣṭhira, Bhīma”; what follows in the same breath is you shall see Kuntī, Yudhiṣṭhira, Bhīma, and my two younger brothers.
 
-**Word-by-word:** इन्द्रप्रस्थनिवासं (indra—Indra + pras—forth- + tha—aspirate of the preceding letter + ni—down- + vā—or + saṃ—together-) · मे (my / to me) · त्वं (you) · तत्रागत्य (tat—that + rāgat—colour + ya—who / which) · रंस्यसि (uncertain) · कुन्तीं (Kuntī) · युधिष्ठिरं (Yudhiṣṭhira) · भीमं (Bhīma) · भ्रातरौ (the two brothers) · मे (my / to me) · कनीयसौ (younger)
+**Word-by-word:** इन्द्रप्रस्थनिवासं (acc. sg. m. of इन्द्रप्रस्थनिवास — residence at Indraprastha) · मे (gen. sg. of अस्मद् — my) · त्वं (nom. sg. of त्वद् — you) · तत्र (indecl. — there) · आगत्य (gerund of आ + √गम् — coming) · रंस्यसि (fut. 2 sg. of √रम् — you shall rejoice) · कुन्तीं (acc. sg. f. of कुन्ती — Kuntī) · युधिष्ठिरं (acc. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · भीमं (acc. sg. m. of भीम — Bhīma) · भ्रातरौ (acc. dual m. of भ्रातृ — two brothers) · मे (gen. sg. of अस्मद् — my) · कनीयसौ (acc. dual m. of कनीयस् — younger)
 
 **Imagery, sound & craft:** What the eye lands on is brothers — “you shall see Kuntī, Yudhiṣṭhira, Bhīma”.
 
@@ -175,7 +175,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** At 1.237.30, Then the delight of the Pāṇḍus moves — “United with all your relatives, O” — and the turn falls on kinsmen joy.
 
-**Word-by-word:** आगत्य (having come) · तत्र (there) · पस्येथा (uncertain) · अन्यानपि (anyān—other + api—also / even) · च (and) · बान्धवान् (a brother) · बान्धवैः (by kinsmen) · सहिताः (accompanied) · सर्वर्नन्दसे (uncertain) · त्वमनिन्दिते (tvam—you + an—not- + indi—a bright drop + te—they / your)
+**Word-by-word:** आगत्य (gerund of आ + √गम् — coming) · तत्र (indecl. — there) · पश्येथाः (printed पस्येथा, read पश्येथाः; opt. 2 sg. of √दृश् — you shall behold) · अन्यान् (acc. pl. m. of अन्य — others) · अपि (indecl. — also) · च (indecl. — and) · बान्धवान् (acc. pl. m. of बान्धव — kinsmen) · बान्धवैः (instr. pl. m. of बान्धव — with relatives) · सहिताः (nom. pl. f. of सहिता — united) · सर्वैः (instr. pl. m. of सर्व — all) · नन्दसे (pres. 2 sg. middle of √नन्द् — you shall be filled with joy) · त्वम् (nom. sg. of त्वद् — you) · अनिन्दिते (voc. sg. f. of अनिन्दिता — O blameless lady)
 
 **Imagery, sound & craft:** “United with all your relatives, O”: the visible furniture of the verse is kinsmen and joy.
 
@@ -191,7 +191,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** Then the delight of the Pāṇḍus is the mover at 1.237.31: “‘Steadfast in dharma and firm in”, which puts dharma truth on the table.
 
-**Word-by-word:** धर्में (uncertain) · स्थितः (stood / situated) · सत्यधृतिः (sa—he / that + tyad—nom. स्य॑ + hṛtiḥ—taking away) · कौन्तेयोऽथ (the son of Kuntī + aspirate of the preceding letter) · युधिष्ठिरः (Yudhiṣṭhira) · जित्वा (having conquered) · तु (but / indeed) · पृथिवीं (the earth) · सर्वां (all (f.)) · राजसूयं (rāja—in comp. for 1. राजन् + su—well- + yaṃ—whom) · करिष्यति (will do)
+**Word-by-word:** धर्मे (printed धर्में, read धर्मे; loc. sg. m. of धर्म — in dharma) · स्थितः (pp. nom. sg. m. of √स्था — steadfast) · सत्यधृतिः (nom. sg. m. of सत्यधृति — firm in truth) · कौन्तेयः (nom. sg. m. of कौन्तेय — Kuntī’s son) · अथ (indecl. — then) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · जित्वा (gerund of √जि — having conquered) · तु (indecl. — then) · पृथिवीं (acc. sg. f. of पृथिवी — the earth) · सर्वां (acc. sg. f. of सर्व — entire) · राजसूयं (acc. sg. m. of राजसूय — the Rājasūya sacrifice) · करिष्यति (fut. 3 sg. of √कृ — will perform)
 
 **Imagery, sound & craft:** The picture hangs on dharma and truth, set down in “‘Steadfast in dharma and firm in”.
 
@@ -207,7 +207,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** 1.237.32 has Then the delight of the Pāṇḍus moves earth father: “All those on earth who bear”.
 
-**Word-by-word:** तत्रागच्छन्ति (tatrā—there + gacchanti—let them go) · राजानः (kings) · पृथिव्यां (on the earth) · नृपसंज्ञिताः (uncertain) · बहूनि (uncertain) · रत्नान्यादाय (ratnān—a jewel + yādā—in comp. for यादस् + ya—who / which) · आगमिष्यति (uncertain) · ते (they / your) · पिता (father)
+**Word-by-word:** तत्र (indecl. — there) · आगच्छन्ति (pres. 3 pl. of आ + √गम् — will assemble) · राजानः (nom. pl. m. of राजन् — kings) · पृथिव्यां (loc. sg. f. of पृथिवी — on earth) · नृपसंज्ञिताः (nom. pl. m. of नृपसंज्ञित — bearing the title of king) · बहूनि (acc. pl. n. of बहु — abundant) · रत्नानि (acc. pl. n. of रत्न — gems) · आदाय (gerund of आ + √दा — bringing) · आगमिष्यति (fut. 3 sg. of आ + √गम् — will come) · ते (gen. sg. of त्वद् — your) · पिता (nom. sg. m. of पितृ — father)
 
 **Imagery, sound & craft:** Sound and surface meet in earth and father: “All those on earth who bear”.
 
@@ -223,7 +223,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** The verse opens with Then the delight of the Pāṇḍus in play — “I shall see you at the” — before attention shifts to attendance son.
 
-**Word-by-word:** एकसार्थं (eka—one + sārthaṃ—together with) · प्रयातासि (pray—forth- + ātāsi—the frame of a door) · चित्रवाहनसेवया (citravāhana—‘having decorated vehicles’ + sai—he / that + vayā—a branch) · द्रक्ष्यामि (uncertain) · राजसूये (rāja—in comp. for 1. राजन् + su—well- + ye—who (pl.)) · त्वां (you (acc.)) · पुत्रं (son) · पालय (protect!) · मा (do not / may not) · शुचः (grief. sorrow)
+**Word-by-word:** एकसार्थं (indecl. — in the same caravan) · प्रयाता (pp. nom. sg. f. of प्र + √या — set out) · असि (pres. 2 sg. of √अस् — you are) · चित्रवाहनसेवया (instr. sg. f. of चित्रवाहनसेवा — in attendance upon Citravāhana) · द्रक्ष्यामि (fut. 1 sg. of √दृश् — I shall see) · राजसूये (loc. sg. m. of राजसूय — at the Rājasūya) · त्वां (acc. sg. of त्वद् — you) · पुत्रं (acc. sg. m. of पुत्र — son) · पालय (imper. 2 sg. of √पाल् — cherish) · मा (indecl. — not) · शुचः (imper. 2 sg. of √शुच् — grieve)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — attendance and son in “I shall see you at the”.
 
@@ -239,7 +239,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** What moves at 1.237.34 is Then the delight of the Pāṇḍus with name body in hand: “Under the name of Babhruvāhana, my”.
 
-**Word-by-word:** बभ्रुवाहननाम्ना (babhru—bearing + vā—or + ha—indeed + na—not + nāmnā—by name) · तु (but / indeed) · मम (my) · प्राणो (or प्रा न्) · बहिश्वरः (bahiś—in comp. for बहिस् + varaḥ—boon / best) · तस्माद्धरस्व (uncertain) · पुत्रं (son) · वै (indeed) · पुरुषं (a person) · वंशवर्धनम् (vaṃśa—lineage + vardha—lead + nam—not)
+**Word-by-word:** बभ्रुवाहननाम्ना (instr. sg. n. of बभ्रुवाहननामन् — under the name Babhruvāhana) · तु (indecl. — indeed) · मम (gen. sg. of अस्मद् — my) · प्राणः (nom. sg. m. of प्राण — life-breath) · बहिः (indecl. बहिस्, printed बहिश् — outside) · चरः (printed वरः, read चरः; nom. sg. m. of चर — moving) · तस्मात् (indecl. — therefore) · धारयस्व (printed हरस्व, read धारयस्व; imper. 2 sg. middle of √धृ (caus.) — rear) · पुत्रं (acc. sg. m. of पुत्र — boy) · वै (indecl. — indeed) · पुरुषं (acc. sg. m. of पुरुष — man) · वंशवर्धनम् (acc. sg. m. of वंशवर्धन — perpetuator of the lineage)
 
 **Imagery, sound & craft:** The concrete detail is name and body: “Under the name of Babhruvāhana, my”.
 
@@ -255,7 +255,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** “He is Citravāhana’s heir and, by” — so 1.237.35 sets Then the delight of the Pāṇḍus and dharma son in motion.
 
-**Word-by-word:** चित्रवाहनदायादं (citravāhana—‘having decorated vehicles’ + dāyādaṃ—id) · धर्मात्पौरवनन्दनम् (dharmāt—dharma / duty + paura—of Indra + vanan—forest + danam—N. of a daughter of Dakṣa) · पाण्डवानां (of the Pāṇḍavas) · प्रियं (dear) · पुत्रं (son) · तस्मात्पालय (uncertain) · सर्वदा (uncertain)
+**Word-by-word:** चित्रवाहनदायादं (acc. sg. m. of चित्रवाहनदायाद — heir of Citravāhana) · धर्मात् (abl. sg. m. of धर्म — by dharma) · पौरवनन्दनम् (acc. sg. m. of पौरवनन्दन — scion of the Pauravas) · पाण्डवानां (gen. pl. m. of पाण्डव — of the Pāṇḍavas) · प्रियं (acc. sg. m. of प्रिय — beloved) · पुत्रं (acc. sg. m. of पुत्र — son) · तस्मात् (indecl. — therefore) · पालय (imper. 2 sg. of √पाल् — guard) · सर्वदा (indecl. — always)
 
 **Imagery, sound & craft:** What the eye lands on is dharma and son — “He is Citravāhana’s heir and, by”.
 
@@ -271,7 +271,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** Here Then the delight of the Pāṇḍus took (ocean shore): “‘Do not yield to torment from”.
 
-**Word-by-word:** विप्रयोगेण (vi—apart- + pra—forth- + yoge—N. of a Śakti + ṇa—not) · संतापं (affliction) · मा (do not / may not) · कृथास्त्वमनिन्दिते (kṛt—only ifc + hās—alas + tvam—you + an—not- + indi—a bright drop + te—they / your) · चित्राङ्गदामेवमुक्त्वा (citrāṅ—Spica virginis + gadām—a series of sentences + evam—thus + uktvā—p. having spoken or said) · सागरानूपमाश्रितः (sā—she / that + garān—swallowing + ūpam—a kind of Nidhana + āśritaḥ—attaching one's self to)
+**Word-by-word:** विप्रयोगेण (instr. sg. m. of विप्रयोग — from separation) · संतापं (acc. sg. m. of संताप — torment) · मा (indecl. — not) · कृथाः (opt. 2 sg. middle of √कृ — yield to) · त्वम् (nom. sg. of त्वद् — you) · अनिन्दिते (voc. sg. f. of अनिन्दिता — O blameless lady) · चित्राङ्गदां (acc. sg. f. of चित्राङ्गदा — Citrāṅgadā) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · सागरानूपम् (acc. sg. m. of सागरानूप — the ocean shore) · आश्रितः (pp. nom. sg. m. of आ + √श्रि — took to)
 
 **Imagery, sound & craft:** “‘Do not yield to torment from”: the visible furniture of the verse is ocean and shore.
 
@@ -287,7 +287,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** 1.237.37 brings Then the delight of the Pāṇḍus forward on wealth — “Covering a great distance and bestowing”.
 
-**Word-by-word:** स्थानं (place) · दूरं (far) · समाप्नुत्य (uncertain) · दत्त्वा (having given) · बहुधनं (possessing much wealth) · तदा (then) · केरलान्समतिक्रम्य (ke—who? (pl.) + ralān—a species of bird + sa—he / that + mati—thought + kramya—to be treated or attended medically) · गोकर्णमभितोऽगमत् (uncertain)
+**Word-by-word:** स्थानं (acc. sg. n. of स्थान — distance) · दूरं (acc. sg. n. of दूर — far) · समाप्नुत्य (gerund of सम् + √आप्, printed form uncertain — having covered) · दत्त्वा (gerund of √दा — having given) · बहुधनं (acc. sg. n. of बहुधन — abundant wealth) · तदा (indecl. — then) · केरलान् (acc. pl. m. of केरल — the Keralas) · अतिक्रम्य (gerund of अति + √क्रम् — having crossed) · गोकर्णम् (acc. sg. m. of गोकर्ण — Gokarṇa) · अभितः (indecl. — near) · अगमत् (aor. 3 sg. of √गम् — went)
 
 **Imagery, sound & craft:** The picture hangs on wealth, set down in “Covering a great distance and bestowing”.
 
@@ -303,7 +303,7 @@ The range opens at 1.237.21 with Vaiśampāyana — then that foremost of the P�
 
 **What happens:** Then the delight of the Pāṇḍus moves seat (1.237.38): “the primordial seat of Paśupati, which”.
 
-**Word-by-word:** आद्यं (uncertain) · पशुपतेः (paś—only Pres. Ā. P. प॑श्यति + upa—near- + teḥ—they / your) · स्थानं (place) · दर्शनादेव (from the very sight) · मुक्तिदम् (muktid—setting or becoming free + am—not-) · यत्र (where) · पापोऽपि (uncertain) · मनुजः (‘ Manu -born’) · प्राप्नोत्यभयदं (uncertain) · पदम् (foot / word)
+**Word-by-word:** आद्यं (acc. sg. n. of आद्य — primordial) · पशुपतेः (gen. sg. m. of पशुपति — of Paśupati) · स्थानं (acc. sg. n. of स्थान — seat) · दर्शनात् (abl. sg. n. of दर्शन — by sight) · एव (indecl. — very) · मुक्तिदम् (acc. sg. n. of मुक्तिद — granting liberation) · यत्र (indecl. — where) · पापः (nom. sg. m. of पाप — sinful) · अपि (indecl. — even) · मनुजः (nom. sg. m. of मनुज — mortal) · प्राप्नोति (pres. 3 sg. of प्र + √आप् — attains) · अभयदं (acc. sg. n. of अभयद — bestowing fearlessness) · पदम् (acc. sg. n. of पद — abode)
 
 **Imagery, sound & craft:** Sound and surface meet in seat: “the primordial seat of Paśupati, which”.
 

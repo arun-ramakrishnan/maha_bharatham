@@ -19,7 +19,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** At 1.254.1 the telling itself moves: “Terrified by that falling mountain crag, the dwellers of”; what has happened is “Terrified by that falling mountain crag, the dwellers of Khāṇḍava—Dānavas, Rākṣasas, Nāgas, hyenas, bears, and …”.
 
-**Word-by-word:** वैशांपायन (Vaiśampāyana (OCR)) · उवाच (said) · तथा (so / thus) · शैलनिपातेन (rock / mountain + m. falling down (by (instr.))) · भीषिताः (f. the act of frightening (loc. sg.) + they (f.)) · खाण्डवालयाः (the dwellers of Khāṇḍava) · दानवा (O Dānava) · राक्षसा (O Rākṣasas) · नागास्तरक्ष्ृक्षवनौकसः (uncertain)
+**Word-by-word:** वैशांपायनः (nom. sg. m. — Vaiśampāyana) · उवाच (perfect 3 sg. of √वच् — said) · तथा (indecl. — thus) · शैलनिपातेन (instr. sg. m. of शैलनिपात — by the falling mountain crag) · भीषिताः (pp. nom. pl. m. of √भीष् — terrified) · खाण्डवालयाः (nom. pl. m. — dwellers of Khāṇḍava) · दानवाः (nom. pl. m. — Dānavas) · राक्षसाः (nom. pl. m. — Rākṣasas) · नागाः (nom. pl. m. — serpents) · तरक्ष्वृक्षवनौकसः (printed तरक्ष्ृक्षवनौकसः, read तरक्ष्वृक्षवनौकसः; nom. pl. m. — hyenas, bears and forest-roaming creatures)
 
 **Imagery, sound & craft:** The ground itself is pictured: “bears, and forest-roaming creatures” fixes where the action stands, forest, bank, or hillside. (1.254.1)
 
@@ -35,7 +35,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** The verse (1.254.2) shows the narration in action — “rutting elephants, tigers, young maned lions, deer, buffaloes, and” — in the circumstance “rutting elephants, tigers, young maned lions, deer, buffaloes, and hundreds of birds”.
 
-**Word-by-word:** द्िपाः (uncertain) · प्रभिन्नाः (forth / very + f. Sanseviera Roxburghiana (pl.)) · शार्दूलाः (a lion (pl.)) · सिंहाः (the zodiacal sign Leo or its Lagna (pl.)) · केसरिणस्तथा (and lions likewise) · मृगाश्च (and wild beasts) · महिषाश्चैव (and buffaloes too) · शतशः (by hundreds) · पक्षिणस्तथा (and birds likewise)
+**Word-by-word:** द्विपाः (printed द्िपाः, read द्विपाः; nom. pl. m. — elephants) · प्रभिन्नाः (pp. nom. pl. m. of pra + √भिद् — rutting) · शार्दूलाः (nom. pl. m. — tigers) · सिंहाः (nom. pl. m. — lions) · केसरिणः (printed केसरिणस्, read केसरिणः; nom. pl. m. of केसरिन् — maned lions) · तथा (indecl. — and) · मृगाः (nom. pl. m. — deer) · च (indecl. — and) · महिषाः (printed महिषास्, read महिषाः; nom. pl. m. — buffaloes) · च (indecl. — and) · एव (indecl. — also) · शतशः (indecl. — by hundreds) · पक्षिणः (printed पक्षिणस्, read पक्षिणः; nom. pl. m. of पक्षिन् — birds) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** The creature named in “rutting elephants, tigers, young maned lions, deer, buffaloes” belongs to the living landscape being described or threatened. (1.254.2)
 
@@ -51,7 +51,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** 1.254.3 proceeds by report: “fled in panic, along with all other classes of living beings, gazing in dread upon …”, crystallised in “fled in panic, along with all other classes of”.
 
-**Word-by-word:** समुद्धिग्रा (uncertain) · विसस्पुस्तथान्या (uncertain) · भूतजातयः (classes of beings) · तं (him / that) · दावं (forest-fire) · समुदैक्षन्त (they beheld together) · कृष्णौ (m. du. Kṛṣṇa and Arjuna) · चाभ्युद्यतायुधौं (uncertain)
+**Word-by-word:** समुद्विग्नाः (printed समुद्धिग्रा, read समुद्विग्नाः; pp. nom. pl. m. — panic-stricken) · विसस्पुः (perfect 3 pl. of वि + √स्पन्द् — fled) · तथा (indecl. — and) · अन्याः (nom. pl. f. of अन्य — other) · भूतजातयः (nom. pl. f. — classes of beings) · तम् (acc. sg. m. of तद् — that) · दावम् (acc. sg. m. — forest) · समुदैक्षन्त (imperf. 3 pl. mid. of सम् + उत् + √ईक्ष् — gazed upon) · कृष्णौ (acc. du. m. — the two Kṛṣṇas) · च (indecl. — and) · अभ्युद्यतायुधौ (printed अभ्युद्यतायुधौं, read अभ्युद्यतायुधौ; acc. du. m. — with weapons raised)
 
 **Imagery, sound & craft:** Fire is not decoration here: the blazing named in “upon that blazing forest and upon the two” is the eating, burning force the whole episode is organised around. (1.254.3)
 
@@ -67,7 +67,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** What happens at 1.254.4: “As if struck with terror by the thunderous roar” — the narration presents the narration amid “As if struck with terror by the thunderous roar of portents, beholding the forest burning …”.
 
-**Word-by-word:** उत्पातनादशब्देन (by the sound of the mighty roar) · त्रासिता (terrified (nom. pl. f.)) · इव (like) · चाभवन् (and they became/were) · ते (they / your) · वनं (forest (acc.)) · प्रसमीक्ष्याथ (forth / very + having observed (f. nom. / instr. sg.) + aspirate of the preceding letter) · दह्यमानमनेकधा (burning + mind (loc. sg.) + m. the ocean (f. nom. / instr. sg.))
+**Word-by-word:** उत्पातनादशब्देन (instr. sg. m. of उत्पातनादशब्द — by the sound of the portentous roar) · त्रासिताः (pp. nom. pl. m. of √त्रस् — terrified) · इव (indecl. — as if) · च (indecl. — and) · अभवन् (imperf. 3 pl. of √भू — became) · ते (nom. pl. m. of तद् — they) · वनम् (acc. sg. n. — forest) · प्रसमीक्ष्य (gerund of pra + सम् + √ईक्ष् — having beheld) · अथ (indecl. — then) · दह्यमानम् (pres. pass. part. acc. sg. n. of √दह् — burning) · अनेकधा (indecl. — in many ways)
 
 **Imagery, sound & craft:** Imagery at 1.254.4 gathers around “the forest burning on every side”: the burning itself is what the eye is asked to rest on.
 
@@ -83,7 +83,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** The verse (1.254.5) shows Kṛṣṇa in action — “and Kṛṣṇa standing with his weapon upraised, they let” — in the circumstance “and Kṛṣṇa standing with his weapon upraised, they let loose a fierce outcry; with that …”.
 
-**Word-by-word:** कृष्णमभ्युद्यतास्तरं (uncertain) · च (and) · नादं (sound / roar (acc.)) · मुमुचुरुल्बणम् (uncertain) · तेन (by him / thereby) · नादेन (sound / roar (by (instr.))) · रौद्रेण (fierce (of Rudra) (loc. sg.) + the cerebral nasal) · नादेन (sound / roar (by (instr.))) · च (and) · विभावसोः (the luminous one (Agni) (gen./loc. du.))
+**Word-by-word:** कृष्णम् (acc. sg. m. — Kṛṣṇa) · अभ्युद्यतास्त्रम् (acc. sg. m. of अभ्युद्यतास्त्र — with weapon raised) · च (indecl. — and) · नादम् (acc. sg. m. — roar) · मुमुचुः (printed मुमुचुर्, read मुमुचुः; perfect 3 pl. of √मुच् — let loose) · उल्बणम् (acc. sg. m. — fierce) · तेन (instr. sg. m. of तद् — by that) · नादेन (instr. sg. m. — roar) · रौद्रेण (instr. sg. m. — dreadful) · नादेन (instr. sg. m. — roar) · च (indecl. — and) · विभावसोः (gen. sg. m. of विभावसु — of the Fire-god)
 
 **Imagery, sound & craft:** Imagery at 1.254.5 gathers around “of the Fire-god”: the burning itself is what the eye is asked to rest on.
 
@@ -99,7 +99,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** The verse (1.254.6) shows Kṛṣṇa in action — “the entire sky resounded as though with storm-clouds of” — in the circumstance “the entire sky resounded as though with storm-clouds of doom. Then mighty-armed Kṛṣṇa—radiant with his …”.
 
-**Word-by-word:** ररास (he roared) · गगनं (n. the atmosphere (acc. sg.)) · कृत्त्रमुत्पातजलदैरिव (uncertain) · ततः (then) · कृष्णो (Kṛṣṇa) · महाबाहुः (mighty-armed one) · स्वतेजोभास्वरं (radiant with own splendour (acc.)) · महत् (great)
+**Word-by-word:** ररास (perfect 3 sg. of √रस् — resounded) · गगनम् (nom. sg. n. — sky) · कृत्स्नम् (printed कृत्त्रम्, read कृत्स्नम्; nom. sg. n. — entire) · उत्पातजलदैः (instr. pl. m. — with portent storm-clouds) · इव (indecl. — as though) · ततः (indecl. — then) · कृष्णः (printed कृष्णो, read कृष्णः; nom. sg. m. — Kṛṣṇa) · महाबाहुः (nom. sg. m. — mighty-armed) · स्वतेजोभास्वरम् (acc. sg. n. — radiant with his own splendor) · महत् (acc. sg. n. — great)
 
 **Imagery, sound & craft:** The picture in 1.254.6 is “Then mighty-armed Kṛṣṇa—radiant with his own splendor” — the light of the scene, concretely named rather than figuratively inflated.
 
@@ -115,7 +115,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** 1.254.7 is narrated action rather than speech: “hurled his great and exceedingly terrible discus for their”, unfolding as “hurled his great and exceedingly terrible discus for their destruction. Struck down by it, lesser …”.
 
-**Word-by-word:** चक्रं (a potter's wheel (acc. sg.)) · व्यसृजदत्युग्रं (he poured forth exceedingly fierce (acc.)) · तेषां (of them) · नाशाय (flight (to (dat.))) · केशवः (Keśava (Kṛṣṇa)) · तेनार्ता (they / your (acc. sg. (sandhi)) + f. painful occurrence (f. nom. / instr. sg.)) · जातयः (born + who / which) · क्षुद्राः (a fly (pl.)) · सदानवनिशाचराः (always (acc. sg. (sandhi)) + down + f. night + and + not / un- + m. the sun (pl.))
+**Word-by-word:** चक्रम् (acc. sg. n. — discus) · व्यसृजत् (imperf. 3 sg. of वि + √सृज् — hurled) · अत्युग्रम् (acc. sg. n. — exceedingly terrible) · तेषाम् (gen. pl. m. of तद् — for them) · नाशाय (dat. sg. m. — for destruction) · केशवः (nom. sg. m. — Keśava) · तेन (instr. sg. n. of तद् — by it) · आर्ताः (printed आर्ता, read आर्ताः; pp. nom. pl. f. of √ऋ — stricken) · जातयः (nom. pl. f. — species) · क्षुद्राः (nom. pl. f. — lesser) · सदानवनिशाचराः (nom. pl. m. — together with Dānavas and night-roaming Rākṣasas)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.254.7 at “exceedingly terrible discus for their destruction. Struck down”: the weapon in hand carries the verse's sensory weight.
 
@@ -131,7 +131,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** The verse (1.254.8) shows Kṛṣṇa in action — “sliced into pieces by the hundreds, fell instantly into” — in the circumstance “sliced into pieces by the hundreds, fell instantly into the fire. There the Daityas were …”.
 
-**Word-by-word:** निकृत्ताः (down / in + f. skin (pl.)) · शतशः (by hundreds) · सर्वा (all (f.)) · निपेतुरनलं (uncertain) · क्षणात् (in an instant) · तत्रादृश्यन्त (uncertain) · ते (they / your) · दैत्याः (m. a son of Diti (pl.)) · कृष्णचक्रविदारिताः (torn asunder by Kṛṣṇa's discus (nom. pl.))
+**Word-by-word:** निकृत्ताः (pp. nom. pl. m. of नि + √कृत् — cut down) · शतशः (indecl. — by hundreds) · सर्वाः (printed सर्वा, read सर्वाः; nom. pl. f. of सर्व — all) · निपेतुः (perfect 3 pl. of नि + √पत् — fell) · अनलम् (acc. sg. m. of अनल — into the fire) · क्षणात् (abl. sg. m. — in an instant) · तत्र (indecl. — there) · अदृश्यन्त (imperf. 3 pl. mid. of √दृश् — were seen) · ते (nom. pl. m. of तद् — they) · दैत्याः (nom. pl. m. — Daityas) · कृष्णचक्रविदारिताः (pp. nom. pl. m. — torn apart by Kṛṣṇa's discus)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.254.8 at “into the fire. There the Daityas were seen”: the burning itself carries the verse's sensory weight.
 
@@ -147,7 +147,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** Narration carries 1.254.9: the narration — “drenched in fat and blood like clouds flushed red” — with the circumstance “drenched in fat and blood like clouds flushed red at twilight. Piśācas, birds, serpents, and …” setting the stage.
 
-**Word-by-word:** वसारुधिरसंपृक्ताः (smeared with fat and blood (nom. pl.)) · सन्ध्यायामिव (as at twilight) · तोयदाः (m. ‘water-giver’ (pl.)) · पिशाचान्पक्षिणो (uncertain) · नागान्पशांश्चैव (uncertain) · सहस्रशः (by thousands)
+**Word-by-word:** वसारुधिरसंपृक्ताः (pp. nom. pl. m. of वसा + रुधिर + सम् + √पिच् — drenched in fat and blood) · सन्ध्यायाम् (loc. sg. f. of सन्ध्या — at twilight) · इव (indecl. — like) · तोयदाः (nom. pl. m. — rain-clouds) · पिशाचान् (acc. pl. m. — Piśācas) · पक्षिणः (printed पक्षिणो, read पक्षिणः; acc. pl. m. of पक्षिन् — birds) · नागान् (acc. pl. m. — serpents) · पशून् (printed पशांस्, read पशून्; acc. pl. m. of पशु — beasts) · च (indecl. — and) · एव (indecl. — also) · सहस्रशः (indecl. — by thousands)
 
 **Imagery, sound & craft:** The picture in 1.254.9 is “Piśācas, birds, serpents, and beasts by the thousands” — the creatures present, concretely named rather than figuratively inflated.
 
@@ -163,7 +163,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** What happens at 1.254.10: “slaying, O Bhārata, like Time incarnate. Hurled again and” — the narration presents Kṛṣṇa amid “did the Vārṣṇeya roam about slaying, O Bhārata, like Time incarnate. Hurled again and again, …”.
 
-**Word-by-word:** निघ्नंश्वरति (uncertain) · वाष्णेयः (uncertain) · कालवत्त्र (uncertain) · भारत (Bhārata (descendant of Bharata)) · क्षिप्तं (thrown (acc.)) · क्षिप्तं (thrown (acc.)) · पुनश्चक्रं (uncertain) · कृष्णस्यामित्रघातिनः (uncertain)
+**Word-by-word:** निघ्नन् (printed निघ्नंश्, read निघ्नन्; pres. part. nom. sg. m. of नि + √हन् — slaying) · चरति (printed श्वरति, read चरति; pres. 3 sg. of √चर् — roams) · वार्ष्णेयः (printed वाष्णेयः, read वार्ष्णेयः; nom. sg. m. — Vārṣṇeya) · कालवत् (printed कालवत्त्र, read कालवत्; indecl. — like Time) · भारत (voc. sg. m. — O Bhārata) · क्षिप्तम् (pp. acc. sg. n. of √क्षिप् — hurled) · क्षिप्तम् (pp. acc. sg. n. — hurled) · पुनः (indecl. — again and again) · चक्रम् (acc. sg. n. — discus) · कृष्णस्य (gen. sg. m. of कृष्ण — of Kṛṣṇa) · अमित्रघातिनः (gen. sg. m. of अमित्रघातिन् — of the foe-slayer)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.254.10 at “that foe-slaying discus of Kṛṣṇa”: the weapon in hand carries the verse's sensory weight.
 
@@ -179,7 +179,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** Narration carries 1.254.11: the narration — “cut down countless beings and returned again and again” — with the circumstance “cut down countless beings and returned again and again to his hand. As he thus …” setting the stage.
 
-**Word-by-word:** छि्त्वानेकानि (uncertain) · सत्वानि (beings (acc.)) · पाणिमेति (uncertain) · पुनः (again) · पुनः (again) · तथा (so / thus) · तु (but / indeed) · निम्नतस्तस्य (uncertain) · पिशाचोरगराक्षसान् (uncertain)
+**Word-by-word:** छित्वा (printed छि्त्वा, read छित्वा; gerund of √छिद् — having cut) · अनेकानि (acc. pl. n. — countless) · सत्त्वानि (acc. pl. n. — beings) · पाणिम् (acc. sg. m. — to his hand) · एति (pres. 3 sg. of √इ — returns) · पुनः (indecl. — again) · पुनः (indecl. — again) · तथा (indecl. — thus) · तु (indecl. — but) · निघ्नतः (printed निम्नतस्, read निघ्नतः; pres. part. gen. sg. m. of नि + √हन् — while slaying) · तस्य (gen. sg. m. of तद् — of him) · पिशाचोरगराक्षसान् (acc. pl. m. — Piśācas, serpents and Rākṣasas)
 
 **Imagery, sound & craft:** Imagery at 1.254.11 gathers around “slew Piśācas, serpents, and Rākṣasas”: the creatures present is what the eye is asked to rest on.
 
@@ -195,7 +195,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** At 1.254.12 the telling itself moves: “the form of the Soul of all beings became”; what has happened is “the form of the Soul of all beings became exceedingly awesome. Among all the assembled …”.
 
-**Word-by-word:** बभूव (became / was) · रूपमत्युग्रं (form (acc. sg.) + exceedingly fierce (acc. sg.)) · सर्वभूतात्मनस्तदा (all + again (imper.) + mind (nom. sg.) + then) · समेतानां (together + of a variegated colour (gen. pl.)) · च (and) · सर्वेषां (of all) · दानवानां (Dānava (gen. pl.)) · च (and) · सर्वशः (in every way / from all sides)
+**Word-by-word:** बभूव (perfect 3 sg. of √भू — became) · रूपम् (nom. sg. n. — form) · अत्युग्रम् (nom. sg. n. — exceedingly awesome) · सर्वभूतात्मनः (printed सर्वभूतात्मनस्, read सर्वभूतात्मनः; gen. sg. m. of सर्वभूतात्मन् — of the Soul of all beings) · तदा (indecl. — then) · समेतानाम् (pp. gen. pl. m. of सम् + √इ — assembled) · च (indecl. — and) · सर्वेषाम् (gen. pl. m. of सर्व — all) · दानवानाम् (gen. pl. m. — Dānavas) · च (indecl. — and) · सर्वशः (indecl. — all together)
 
 **Imagery, sound & craft:** 1.254.12 offers no elaborate figure; “the form of the Soul of all beings” is plainly pictured, and the plainness is the effect.
 
@@ -211,7 +211,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** 1.254.13 is narrated action rather than speech: “not one proved capable of conquering Kṛṣṇa and Pāṇḍava”, unfolding as “not one proved capable of conquering Kṛṣṇa and Pāṇḍava in battle. When the gods could …”.
 
-**Word-by-word:** विजेता (uncertain) · नाभवत्कश्चित्कृष्णपाण्डवयोर्मधे (uncertain) · तयोर्बलात्परित्रातुं (uncertain) · तं (him / that) · च (and) · दावं (forest-fire) · यदा (when) · सुराः (the gods)
+**Word-by-word:** विजेता (nom. sg. m. — vanquisher) · न (indecl. — not) · अभवत् (imperf. 3 sg. of √भू — became) · कश्चित् (nom. sg. m. of कश्चिद् — anyone) · कृष्णपाण्डवयोः (gen. du. m. of कृष्णपाण्डव — of Kṛṣṇa and Pāṇḍava) · मध्ये (loc. sg. n. — in the midst) · तयोः (gen. du. m. of तद् — of them two) · बलात् (abl. sg. n. of बल — from their might) · परित्रातुम् (infinitive of pari + √त्रै — to rescue) · तम् (acc. sg. m. of तद् — that) · च (indecl. — and) · दावम् (acc. sg. m. — forest) · यदा (indecl. — when) · सुराः (nom. pl. m. — gods)
 
 **Imagery, sound & craft:** 1.254.13 paints with “rescue that forest from their might”; the forest there is the verse's visual anchor.
 
@@ -227,7 +227,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** 1.254.14 proceeds by report: “nor extinguish the conflagration, they turned their faces away in retreat. Seeing the immortals thus …”, crystallised in “nor extinguish the conflagration, they turned their faces away”.
 
-**Word-by-word:** नाशक्रवञ्शमयितुं (uncertain) · तदाऽभूवन्पराङ्गखाः (uncertain) · शतक्रतुस्तु (Indra (nom. sg.) + but) · संप्रेष्य (uncertain) · विमुखानमरांस्तथा (uncertain)
+**Word-by-word:** न (indecl. — not) · अशक्रवन् (imperf. 3 pl. of √शक् — were unable) · शमयितुम् (infinitive of caus. √शम् — to extinguish) · तदा (indecl. — then) · अभूवन् (aorist 3 pl. of √भू — became) · पराङ्मुखाः (printed पराङ्गखाः, read पराङ्मुखाः; nom. pl. m. — turned away) · शतक्रतुः (nom. sg. m. — Śatakratu) · तु (indecl. — but) · संप्रेक्ष्य (printed संप्रेष्य, read संप्रेक्ष्य; gerund of सम् + pra + √ईक्ष् — having observed) · विमुखान् (acc. pl. m. — turned-away) · अमरान् (acc. pl. m. — immortals) · तथा (indecl. — thus)
 
 **Imagery, sound & craft:** The verse's picture at 1.254.14 rests on the concrete phrase “nor extinguish the conflagration, they turned their faces”, held against “nor extinguish the conflagration”.
 
@@ -243,7 +243,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** The verse (1.254.15) shows Kṛṣṇa in action — “grew joyful, O king, silently praising Keśava and Arjuna” — in the circumstance “grew joyful, O king, silently praising Keśava and Arjuna. Then, as the gods withdrew, a …”.
 
-**Word-by-word:** बभूव (became / was) · मुदितो (gladdened (voc. / m. nom. sg.)) · राजन्प्रशंसन्केशवार्जुनौ (uncertain) · निवृत्तेष्वथ (uncertain) · देवेषु (m. divine arrow) · वागुवाचाशरीरिणी (uncertain)
+**Word-by-word:** बभूव (perfect 3 sg. of √भू — became) · मुदितः (printed मुदितो, read मुदितः; pp. nom. sg. m. of √मुद् — joyful) · राजन् (voc. sg. m. — O king) · प्रशंसन् (pres. part. nom. sg. m. of pra + √शंस् — praising) · केशवार्जुनौ (acc. du. m. — Keśava and Arjuna) · निवृत्तेषु (pp. loc. pl. m. of नि + √वृत् — withdrawn) · अथ (indecl. — then) · देवेषु (loc. pl. m. — among the gods) · वाक् (nom. sg. f. — voice) · उवाच (perfect 3 sg. of √वच् — spoke) · अशरीरिणी (nom. sg. f. — bodiless)
 
 **Imagery, sound & craft:** 1.254.15 works mainly through speech and report: “grew joyful, O king, silently praising Keśava and” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -259,7 +259,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** At 1.254.16 the telling itself moves: “Your friend Takṣaka, best of serpents, is not present”; what has happened is “addressing Śatakratu with a deep and resonant tone: “Your friend Takṣaka, best of serpents, is …”.
 
-**Word-by-word:** शतक्रतुं (Indra (-ṃ)) · समाभाष्य (like (f. nom. / instr. sg.) + n. speaking) · महागम्भीरनिःस्वना (uncertain) · न (not) · ते (they / your) · सखा (a friend) · सन्निहितस्तक्षको (he / that (acc. sg. (sandhi)) + down / in + for / indeed (from (abl.)) + Takṣaka (voc. / m. nom. sg.)) · भुजगोत्तमः (uncertain)
+**Word-by-word:** शतक्रतुम् (acc. sg. m. — Śatakratu) · समाभाष्य (gerund of सम् + आ + √भाष् — having addressed) · महागम्भीरनिःस्वना (nom. sg. f. — deep and resounding) · न (indecl. — not) · ते (gen. sg. of त्वद् — your) · सखा (nom. sg. m. of सखि — friend) · सन्निहितः (pp. nom. sg. m. of सम् + नि + √धा — present) · तक्षकः (printed तक्षको, read तक्षकः; nom. sg. m. — Takṣaka) · भुजगोत्तमः (nom. sg. m. — best of serpents)
 
 **Imagery, sound & craft:** Imagery at 1.254.16 gathers around “best of serpents, is not present here”: the creatures present is what the eye is asked to rest on.
 
@@ -275,7 +275,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** Narration carries 1.254.17: Indra — “means, O Vāsava” — with the circumstance “at the time of Khāṇḍava’s burning he has gone away to Kurukṣetra. Nor can these …” setting the stage.
 
-**Word-by-word:** दाहकाले (place of cremation + at the time) · खाण्डवस्य (of Khāṇḍava) · कुरुक्षेत्रं (n. ‘the field of the Kuru s’ (acc. sg.)) · गतो (gone) · ह्यसौ (uncertain) · न (not) · च (and) · शक्यौं (uncertain) · युधा (in battle (f. nom. / instr. sg.)) · जेतुं (uncertain) · कर्थचिदपि (uncertain) · वासव (Vāsava (Indra))
+**Word-by-word:** दाहकाले (loc. sg. m. of दाहकाल — at the time of burning) · खाण्डवस्य (gen. sg. n. — of Khāṇḍava) · कुरुक्षेत्रम् (acc. sg. n. — Kurukṣetra) · गतः (printed गतो, read गतः; pp. nom. sg. m. of √गम् — gone) · हि (indecl. — for) · असौ (nom. sg. m. of असौ — he) · न (indecl. — nor) · च (indecl. — and) · शक्यौ (printed शक्यौं, read शक्यौ; pp. nom. du. m. of √शक् — able to be conquered) · युधा (instr. sg. f. of युध् — in battle) · जेतुम् (infinitive of √जि — to conquer) · कथंचिदपि (printed कर्थचिदपि, read कथंचिदपि; indecl. — by any means) · वासव (voc. sg. m. — O Vāsava)
 
 **Imagery, sound & craft:** Fire is not decoration here: the burning named in “of Khāṇḍava’s burning he has gone away to” is the eating, burning force the whole episode is organised around. (1.254.17)
 
@@ -291,7 +291,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** At 1.254.18 the telling itself moves: “they are Nara and Nārāyaṇa, the primordial deities famed”; what has happened is “learn from my words who Vāsudeva and Arjuna truly are: they are Nara and Nārāyaṇa, …”.
 
-**Word-by-word:** वासुदेवार्जुनावेतौ (uncertain) · निबोध (down / in + understanding) · वचनान्मम (words (acc. pl.) + my) · नरनारायणावेतौ (uncertain) · पूर्वदेवौ (m. a primaeval deity (du. (nom./acc.))) · दिवि (m. the blue jay) · श्रुतौ (heard (du. (nom./acc.)))
+**Word-by-word:** वासुदेवार्जुनौ (nom. du. m. — Vāsudeva and Arjuna) · एतौ (nom. du. m. of एतद् — these two) · निबोध (imper. 2 sg. of नि + √बुध् — learn) · वचनात् (abl. sg. n. — from the words) · मम (gen. sg. of अस्मद् — my) · नरनारायणौ (nom. du. m. — Nara and Nārāyaṇa) · एतौ (nom. du. m. of एतद् — these two) · पूर्वदेवौ (nom. du. m. — primordial gods) · दिवि (loc. sg. f. of दिव् — in heaven) · श्रुतौ (pp. nom. du. m. of √श्रु — famed)
 
 **Imagery, sound & craft:** The light-word 'heaven' in "famed in heaven" gives the verse its brightness, the sky against which the scene is held. (1.254.18)
 
@@ -307,7 +307,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** The verse (1.254.19) shows the narration in action — “invincible and unassailable, they can never be defeated in” — in the circumstance “You yourself know well their valor and their prowess; invincible and unassailable, they can never …”.
 
-**Word-by-word:** भवानप्यभिजानाति (uncertain) · यद्धीयौ (uncertain) · यत्पराक्रमौ (which / that + going out or away (du. (nom./acc.))) · नैतौ (not (loc. sg.) + the two / they) · शक्यौ (uncertain) · दुराधर्षौं (m. N. of a mountain (f. nom. / instr. sg.) + impatience (-ṃ)) · विजेतुमजितौ (uncertain) · युधि (in battle)
+**Word-by-word:** भवान् (nom. sg. m. of भवत् — your honor) · अपि (indecl. — also) · अभिजानाति (pres. 3 sg. of अभि + √ज्ञा — knows well) · यद्धीयौ (nom. du. m. — what their courage is) · यत्पराक्रमौ (nom. du. m. — what their prowess is) · न (indecl. — not) · एतौ (nom. du. m. of एतद् — these two) · शक्यौ (pp. nom. du. m. of √शक् — able to be conquered) · दुराधर्षौ (printed दुराधर्षौं, read दुराधर्षौ; nom. du. m. — unassailable) · विजेतुम् (infinitive of वि + √जि — to conquer) · अजितौ (pp. nom. du. m. of √जि — unconquered) · युधि (loc. sg. n. of युध् — in battle)
 
 **Imagery, sound & craft:** The image-field of 1.254.19 is verbal: “invincible and unassailable, they can never be defeated” summons the scene by statement, not by figure.
 
@@ -323,7 +323,7 @@ At 1.254.1 the movement begins with the narration: “Terrified by that falling 
 
 **What happens:** 1.254.20 is narrated action rather than speech: “In all the worlds they are the ancient and”, unfolding as “In all the worlds they are the ancient and foremost among sages, most worthy of …”.
 
-**Word-by-word:** अपि (also / even) · सर्वेषु (all (loc. pl.)) · लोकेषु (in the worlds) · पुराणावृषिसत्तमौ (uncertain) · पूजनीयतमावेतावपि (uncertain) · सर्वैः (by all) · सुरासुरैः (by gods and asuras)
+**Word-by-word:** अपि (indecl. — even) · सर्वेषु (loc. pl. m. of सर्व — all) · लोकेषु (loc. pl. m. — worlds) · पुराणौ (nom. du. m. — ancient) · ऋषिसत्तमौ (nom. du. m. — foremost among sages) · पूजनीयतमौ (nom. du. m. — most worthy of veneration) · एतौ (nom. du. m. of एतद् — these two) · अपि (indecl. — even) · सर्वैः (instr. pl. m. of सर्व — by all) · सुरासुरैः (instr. pl. m. — gods and Asuras)
 
 **Imagery, sound & craft:** 1.254.20 works mainly through speech and report: “In all the worlds they are the ancient” is a spoken picture, and its force is in the saying rather than in simile.
 

@@ -20,7 +20,7 @@ The fee's recipient begins his counter-campaign in wrath and insomnia (1.181.1�
 
 **What happens:** Drupada becomes a seeker: wrath (amarṣa) turns the humiliated king into a shopper for brahmin craft.
 
-**Word-by-word:** अमर्षी (filled with unforgiving wrath) द्रुपदः राजा (King Drupada) कर्मसिद्धान् (perfected in rites) द्विर्षभान् (bulls of the twice-born — as stored द्धिर्षभान्) · अन्विच्छन् (seeking) परिचक्राम (he circled) ब्राह्मणावसथान् बहून् (many Brāhmaṇa settlements)
+**Word-by-word:** अमर्षी (nom. sg. m. of अमर्षी — unforgiving) · द्रुपदः (nom. sg. m. of द्रुपद — Drupada) · राजा (nom. sg. m. of राजन् — king) · कर्मसिद्धान् (acc. pl. m. of कर्मसिद्ध — perfected in rites) · द्धिर्षभान् (printed द्धिर्षभान्, read द्विर्षभान्; acc. pl. m. of द्विर्षभ — bulls of the twice-born) · अन्विच्छन् (pres. part. nom. sg. m. of अनु + √इष् — seeking) · परिचक्राम (perfect 3 sg. of परि + √क्रम् — he wandered) · ब्राह्मणावसथान् (acc. pl. m. of ब्राह्मणावसथ — Brāhmaṇa settlements) · बहून् (acc. pl. m. of बहु — many)
 
 > पुत्रजन्म परीप्सन्वै शोकोपहतचेतनः। द्रोणेन वैरं द्रुपदो न सुष्वाप स्मरन्सदा। नास्ति श्रेष्ठमपत्यं म इति नित्यमचिन्तयत् ॥ २ ॥
 
@@ -28,7 +28,7 @@ The fee's recipient begins his counter-campaign in wrath and insomnia (1.181.1�
 
 **What happens:** The wound of v. 32 (previous range) becomes insomnia and a mantra: "I have no supreme offspring."
 
-**Word-by-word:** पुत्रजन्म परीप्सन्वै (longing for a son's birth) शोकोपहतचेतनाः (mind stricken with grief — as stored शोकोपहतचेतनः) · द्रोणेन वैरम् (the enmity with Droṇa) द्रुपदः (Drupada) न सुष्वाप (did not sleep) स्मरन् सदा (remembering ever) · नास्ति श्रेष्ठम् अपत्यम् (there is no supreme offspring) म इति (of me — thus) नित्यम् अचिन्तयत् (he thought constantly)
+**Word-by-word:** पुत्रजन्म (acc. sg. n. of पुत्रजन्मन् — a son's birth) · परीप्सन् (desiderative part. nom. sg. m. of परि + √आप् — desiring) · वै (indecl. — indeed) · शोकोपहतचेतनः (nom. sg. m. of शोकोपहतचेतन — mind stricken with grief) · द्रोणेन (instr. sg. m. of द्रोण — with Droṇa) · वैरम् (acc. sg. n. of वैर — enmity) · द्रुपदः (nom. sg. m. of द्रुपद — Drupada) · न (indecl. — not) · सुष्वाप (perfect 3 sg. of √स्वप् — he slept) · स्मरन् (pres. part. nom. sg. m. of √स्मृ — remembering) · सदा (indecl. — always) · नास्ति (न अस्ति; indecl. + pres. 3 sg. of √अस् — there is not) · श्रेष्ठम् (nom. sg. n. of श्रेष्ठ — supreme) · अपत्यम् (nom. sg. n. of अपत्य — offspring) · मे (gen. sg. of अस्मद् — my) · इति (indecl. — thus) · नित्यम् (indecl. — constantly) · अचिन्तयत् (imperfect 3 sg. caus. of √चित् — he pondered)
 
 > जातान्पुत्रान्स निर्वेदान्द्ि्बन्धूनिति चाब्रवीत्। निःश्वासपरमश्चासीद्रोणं प्रतिचिकीर्षया ॥ ३ ॥
 
@@ -36,7 +36,7 @@ The fee's recipient begins his counter-campaign in wrath and insomnia (1.181.1�
 
 **What happens:** The living sons are discounted aloud — nirveda (despair) as inheritance-audit.
 
-**Word-by-word:** जातान् पुत्रान् (the sons already born) सः (he) निर्वेदात् (out of despair) द्विषन् बन्धून् (denouncing his kinsmen — as stored द्ि्बन्धून्) इति च अब्रवीत् (and so he spoke) · निःश्वासपरमः च आसीत् (he was given over to sighs) द्रोणम् प्रति (against Droṇa) चिकीर्षया (with intent to repay — as stored)
+**Word-by-word:** जातान् (pp. acc. pl. m. of √जन् — born) · पुत्रान् (acc. pl. m. of पुत्र — sons) · स (nom. sg. m. of तद् — he) · निर्वेदात् (abl. sg. m. of निर्वेद — out of despair) · द्ि्बन्धून् (printed द्ि्बन्धून्, read द्विषन् बन्धून्; pres. part. nom. sg. m. of √द्विष् + acc. pl. m. of बन्धु — hating kinsmen) · इति (indecl. — thus) · च (indecl. — and) · अब्रवीत् (imperfect 3 sg. of √ब्रू — he said) · निःश्वासपरमः (nom. sg. m. of निःश्वासपरम — given over to sighs) · च (indecl. — and) · आसीत् (imperfect 3 sg. of √अस् — he was) · द्रोणम् (acc. sg. m. of द्रोण — Droṇa) · प्रति (indecl. — against) · चिकीर्षया (instr. sg. f. of चिकीर्षा — with intent to repay)
 
 **Imagery, sound & craft:** the tri-line śloka of v. 2 is built on a night-thought — a heartbeat loop of memory (smaran sadā) — while v. 3 lets wrath speak its one obscenity at family.
 **The human moment:** a father counts his sons and finds them insufficient — grief turned arithmetic.
@@ -52,7 +52,7 @@ The audit of Droṇa's powers closes the kṣatra account (1.181.4); the king ta
 
 **What happens:** The strategic conclusion: Drupada prices Droṇa's prabhāva (power), vinaya (discipline), śikṣā (training) — and finds kṣātra-bala (warrior strength) insolvent.
 
-**Word-by-word:** प्रभावम् (the power) विनयम् (the discipline) शिक्षाम् (the training) द्रोणस्य (of Droṇa) चरितानि च (and the deeds) · क्षात्रेण च बलेन (by Kṣatriya strength) अस्य (his) चिन्तयन् (reflecting) आध्यगच्छत (he perceived)
+**Word-by-word:** प्रभावम् (acc. sg. m. of प्रभाव — power) · विनयम् (acc. sg. m. of विनय — discipline) · शिक्षाम् (acc. sg. f. of शिक्षा — training) · द्रोणस्य (gen. sg. m. of द्रोण — of Droṇa) · चरितानि (acc. pl. n. of चरित — deeds) · च (indecl. — and) · क्षात्रेण (instr. sg. n. of क्षात्र — Kṣatriya) · च (indecl. — and) · बलेन (instr. sg. n. of बल — strength) · अस्य (gen. sg. m. of इदम् — his) · चिन्तयन् (pres. part. nom. sg. m. of √चित् — reflecting) · नाध्यगच्छत (न अध्यगच्छत्; indecl. + imperfect 3 sg. of अधि + √गम् — he did not attain)
 
 > प्रतिकर्तुं नृपश्रेष्ठो यतमानोऽपि भारत। अभितः सोऽथ कल्माषीं गङ्गाकूले परिभ्रमन् ॥ ५ ॥
 
@@ -60,7 +60,7 @@ The audit of Droṇa's powers closes the kṣatra account (1.181.4); the king ta
 
 **What happens:** The best of kings walks the bank at Kalmāṣī — named like the "black-spotted" river it is, a man of stained fortune pacing water.
 
-**Word-by-word:** प्रतिकर्तुम् (to retaliate) नृपश्रेष्ठः (the best of kings) यतमानः अपि (striving though he was) भारत (O Bhārata) · अभितः (around) सः अथ (he then) कल्माषीम् (along the Kalmāṣī, the "black-spotted" stream) गङ्गाकूले (on the Gaṅgā's bank) परिभ्रमन् (wandered)
+**Word-by-word:** प्रतिकर्तुम् (infinitive of प्रति + √कृ — to retaliate) · नृपश्रेष्ठः (nom. sg. m. of नृपश्रेष्ठ — best of kings) · यतमानः (pres. part. nom. sg. m. mid. of √यत् — striving) · अपि (indecl. — though) · भारत (voc. sg. m. of भारत — O Bhārata) · अभितः (indecl. — around) · स (nom. sg. m. of तद् — he) · अथ (indecl. — then) · कल्माषीम् (acc. sg. f. of कल्माषी — the Kalmāṣī) · गङ्गाकूले (loc. sg. n. of गङ्गाकूल — on the Gaṅgā's bank) · परिभ्रमन् (pres. part. nom. sg. m. of परि + √भ्रम् — wandering)
 
 **Imagery, sound & craft:** an inventory verse (four nouns of Droṇa's excellence) answered by a landscape of defeat — the wandering verb paribhraman, circles without destination.
 **The human moment:** the general admits the war cannot be fought with the army he has.
@@ -76,7 +76,7 @@ The wanderer finds a settlement where every twice-born is a snātaka (Vedic grad
 
 **What happens:** The credential check: a village audited by snātaka-hood (completed Vedic studentship) and vrata (vows) — pure inventory.
 
-**Word-by-word:** ब्राह्मणावसथम् (a Brāhmaṇa settlement) पुण्यम् (sacred) आससाद (he came upon) महीपतिः (the lord of earth) · तत्र (there) न आसीत् (there was not) अस्नातकः (one without snātaka status, Vedic graduation) कश्चित् (any) न च आसीत् (nor was there) अव्रती (any devoid of vows) द्विजः (a twice-born man)
+**Word-by-word:** ब्राह्मणावसथम् (acc. sg. m. of ब्राह्मणावसथ — a Brāhmaṇa settlement) · पुण्यम् (acc. sg. n. of पुण्य — sacred) · आससाद (perfect 3 sg. of आ + √सद् — he came upon) · महीपतिः (nom. sg. m. of महीपति — lord of earth) · तत्र (indecl. — there) · नास्नातकः (न अस्नातकः; indecl. + nom. sg. m. of अस्नातक — no uninitiate) · कश्चित् (nom. sg. m. of कश्चित् — anyone) · न (indecl. — nor) · च (indecl. — and) · आसीत् (imperfect 3 sg. of √अस् — was) · अव्रती (nom. sg. m. of अव्रत — vowless) · द्विजः (nom. sg. m. of द्विज — twice-born)
 
 > अधीयानौ महाभागौ सोऽप्यत्संशितन्रतौ। याजोपयाजौ ब्रह्मर्षी शाम्यन्तौ परमेष्ठिनौ ॥ ७ ॥
 
@@ -84,7 +84,7 @@ The wanderer finds a settlement where every twice-born is a snātaka (Vedic grad
 
 **What happens:** The principals enter: Yāja ("Sacrificer") and Upayāja ("Assistant-Sacrificer") — even their names divide the rite between them.
 
-**Word-by-word:** अधीयानौ (two engaged in study) महाभागौ (illustrious) सः अपश्यत् (he saw — as stored सोऽप्यत्) संशितव्रतौ (of whetted vows — as stored संशितन्रतौ) · याजोपयाजौ (Yāja and Upayāja) ब्रह्मर्षी (two brahmarṣis, brahmin seers) शान्तौ (serene — as stored शाम्यन्तौ) परमेष्ठिनौ (grounded in supreme knowledge)
+**Word-by-word:** अधीयानौ (nom. du. m. pres. part. mid. of अधि + √इ — studying) · महाभागौ (nom. du. m. of महाभाग — illustrious) · सोऽप्यत् (सः अप्यत्; printed सोऽप्यत्, read सः अपश्यत्; nom. sg. m. + imperfect 3 sg. of √दृश् — he saw) · संशितन्रतौ (printed संशितन्रतौ, read संशितव्रतौ; nom. du. m. — of whetted vows) · याजोपयाजौ (nom. du. m. — Yāja and Upayāja) · ब्रह्मर्षी (nom. du. m. of ब्रह्मर्षि — two brahmarṣis) · शाम्यन्तौ (pres. part. nom. du. m. of √शम् — calming) · परमेष्ठिनौ (nom. du. m. of परमेष्ठिन् — grounded in supreme knowledge)
 
 > संहिताध्ययने युक्तौ गोत्रतश्चापि काश्यपौं। तारणेयौ युक्तरूपौ ब्राह्मणावृषिसत्तमौ ॥ ८ ॥
 
@@ -92,7 +92,7 @@ The wanderer finds a settlement where every twice-born is a snātaka (Vedic grad
 
 **What happens:** The brothers are credentialed in full: Saṃhitā-reciters, Kaśyapa by gotra (clan-line), tāraṇeya (sons of Tārā, the Sun-maiden), matched in form and virtue.
 
-**Word-by-word:** संहिताध्ययने युक्तौ (joined in Saṃhitā-study) गोत्रतः चापि काश्यपौ (Kaśyapa by clan-line — as stored काश्यपौं) · तारणेयौ (sons of Tārā, the Sun-maiden) युक्तरूपौ (of composed form) ब्राह्मणौ ऋषिसत्तमौ (two Brāhmaṇas, best of sages — as stored ब्राह्मणावृषिसत्तमौ)
+**Word-by-word:** संहिताध्ययने (loc. sg. n. of संहिताध्ययन — in Saṃhitā-study) · युक्तौ (nom. du. m. pp. of √युज् — joined) · गोत्रतः (indecl. — by clan) · च (indecl. — and) · अपि (indecl. — also) · काश्यपौं (printed काश्यपौं, read काश्यपौ; nom. du. m. of काश्यप — Kaśyapas) · तारणेयौ (nom. du. m. of तारणेय — sons of Tāraṇa) · युक्तरूपौ (nom. du. m. of युक्तरूप — of composed form) · ब्राह्मणावृषिसत्तमौ (printed ब्राह्मणावृषिसत्तमौ, read ब्राह्मणौ ऋषिसत्तमौ; nom. du. m. — Brāhmaṇas, best of sages)
 
 **Imagery, sound & craft:** three verses of pure dossier — settlement, pair, credentials; the epic vetting its ritual specialists the way it vetted its warriors.
 **The human moment:** a broken king reads help-wanted signs in a village of finished scholars.
@@ -108,7 +108,7 @@ Drupada serves both untiringly, reads their power, and singles out the younger (
 
 **What happens:** The king reads the room: after honoring both, he perceives where the force lies — in the younger brother.
 
-**Word-by-word:** सः (he) ताव् आमन्त्रयामास (he attended upon both) सर्वकामैः (with every desirable offering) अतन्द्रितः (untiringly) · बुद्ध्वा (having discerned — as stored बुद्धा) बलम् (the power) तयोः (of the two) तत्र (there) कनीयांसम् (the younger) उपाह्वरे (he approached in private)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · ताव् (acc. du. m. of तद् — the two) · आमन्त्रयामास (perfect 3 sg. caus. of आ + √मन्त्र् — he invited) · सर्वकामैः (instr. pl. m. of सर्वकाम — with all desirable things) · अतन्द्रितः (nom. sg. m. of अतन्द्रित — untiring) · बुद्धा (printed बुद्धा, read बुद्ध्वा; gerund of √बुध् — having discerned) · बलम् (acc. sg. n. of बल — strength) · तयोः (gen. du. m. of तद् — of the two) · तत्र (indecl. — there) · कनीयांसम् (acc. sg. m. of कनीयस् — the younger) · उपह्वरे (loc. sg. m. of उपह्वर — in private)
 
 > प्रपेदे च्छन्दयन्कामैरुपयाजं धृतव्रतम्। पादशुश्रूषणे युक्तः प्रियवाक्सर्वकामदः ॥ १० ॥
 
@@ -116,7 +116,7 @@ Drupada serves both untiringly, reads their power, and singles out the younger (
 
 **What happens:** A king becomes a foot-washer: the courtier's toolkit (gifts, sweet words, every wish granted) aimed at a sage.
 
-**Word-by-word:** प्रपेदे (he took refuge) च्छन्दयन् (courting) कामैः (with pleasing gifts) उपयाजम् (Upayāja) धृतव्रतम् (of steadfast vow) · पादशुश्रूषणे युक्तः (devoted to serving his feet) प्रियवाक् (sweet-spoken) सर्वकामदः (granting every wish)
+**Word-by-word:** प्रपेदे (perfect 3 sg. mid. of प्र + √पद् — he approached) · छन्दयन् (pres. part. nom. sg. m. caus. of √छन्द् — courting) · कामैः (instr. pl. m. of काम — with gifts) · उपयाजम् (acc. sg. m. of उपयाज — Upayāja) · धृतव्रतम् (acc. sg. m. of धृतव्रत — of firm vow) · पादशुश्रूषणे (loc. sg. n. of पादशुश्रूषण — in serving his feet) · युक्तः (pp. nom. sg. m. of √युज् — devoted) · प्रियवाक् (nom. sg. m. of प्रियवाक् — sweet-spoken) · सर्वकामदः (nom. sg. m. of सर्वकामद — granting every wish)
 
 > अर्चयित्वा यथान्यायमुपयाजमुवाच सः। येन मे कर्मणा ब्रह्मान्यत्रः स्याद्रोणमृत्यवे ॥ ११ ॥
 
@@ -124,7 +124,7 @@ Drupada serves both untiringly, reads their power, and singles out the younger (
 
 **What happens:** The order is placed: a rite that yields a son whose destiny is Droṇa's death.
 
-**Word-by-word:** अर्चयित्वा (having honored) यथान्यायम् (in due form) उपयाजम् (Upayāja) उवाच सः (he spoke) · येन (by which) मे कर्मणा (by the rite of mine) ब्रह्मान्यत्रः (through brahman power unyoked — as stored; the sense: secured by brahman means) स्यात् (may there be) द्रोणमृत्यवे (a death for Droṇa)
+**Word-by-word:** अर्चयित्वा (gerund of √अर्च् — having honored) · यथान्यायम् (indecl. — in due form) · उपयाजम् (acc. sg. m. of उपयाज — Upayāja) · उवाच (perfect 3 sg. of √वच् — he said) · स (nom. sg. m. of तद् — he) · येन (instr. sg. n. of यद् — by which) · मे (gen. sg. of अस्मद् — my) · कर्मणा (instr. sg. n. of कर्मन् — rite) · ब्रह्मान्यत्रः (printed ब्रह्मान्यत्रः; nom. sg. m. — secured by brahman means) · स्यात् (optative 3 sg. of √अस् — may there be) · द्रोणमृत्यवे (dat. sg. m. of द्रोणमृत्यु — for Droṇa's death)
 
 > अर्जुनस्य भवेद्धार्या भवेद्या वरवर्णिनी। उपयाज कृते तस्मिन् गवां दाताऽस्मि तेऽर्बुदं ॥ १२ ॥
 
@@ -132,7 +132,7 @@ Drupada serves both untiringly, reads their power, and singles out the younger (
 
 **What happens:** The order doubles — a daughter of varavarṇinī complexion, specified for Arjuna — priced at an arbuda (hundred million) of cows.
 
-**Word-by-word:** अर्जुनस्य भवेद् भार्या (let her become Arjuna's wife) भवेत् या (she who shall be) वरवर्णिनी (of choice complexion) · उपयाज (O Upayāja) कृते तस्मिन् (that rite performed) गवाम् (of cows) दाता अस्मि (I shall be the giver) ते (to you) अर्बुदम् (an arbuda, a hundred million)
+**Word-by-word:** अर्जुनस्य (gen. sg. m. of अर्जुन — of Arjuna) · भवेद् (optative 3 sg. of √भू — may become) · धार्या (nom. sg. f. gerundive of √धृ — to be held as wife) · भवेत् (optative 3 sg. of √भू — may be) · या (nom. sg. f. of यद् — she who) · वरवर्णिनी (nom. sg. f. of वरवर्णिनी — of lovely complexion) · उपयाज (voc. sg. m. of उपयाज — O Upayāja) · कृते (loc. sg. n. pp. of √कृ — performed) · तस्मिन् (loc. sg. n. of तद् — that) · गवाम् (gen. pl. f. of गो — of cows) · दाता (nom. sg. m. of दातृ — giver) · अस्मि (pres. 1 sg. of √अस् — I am) · ते (gen. sg. of युष्मद् — to you) · अर्बुदम् (acc. sg. n. of अर्बुद — an arbuda)
 
 > यद्धा तेऽन्यद्विजश्रेष्ठ मनसः सुप्रियं भवेत्। सर्वं त्ते प्रदाताऽहं न हि मेऽत्रास्ति संशयः ॥ १३ ॥
 
@@ -140,7 +140,7 @@ Drupada serves both untiringly, reads their power, and singles out the younger (
 
 **What happens:** The blank-check clause: whatever the heart desires, pledged without doubt.
 
-**Word-by-word:** यद् वा ते (or what for you) अन्यत् (else) द्विजश्रेष्ठ (O best of the twice-born) मनसः (of the heart) सुप्रियम् (exceedingly dear) भवेत् (may be) · सर्वम् (all) तु ते (that indeed to you) प्रदाता अहम् (I shall give) न हि मे अत्र अस्ति (there is truly for me here) संशयः (no doubt)
+**Word-by-word:** यद्वा (यत् वा; nom. sg. n. of यद् + indecl. — or what) · ते (gen. sg. of युष्मद् — for you) · अन्यत् (nom. sg. n. of अन्य — else) · द्विजश्रेष्ठ (voc. sg. m. of द्विजश्रेष्ठ — O best of twice-born) · मनसः (gen. sg. n. of मनस् — of the heart) · सुप्रियम् (nom. sg. n. of सुप्रिय — very dear) · भवेत् (optative 3 sg. of √भू — may be) · सर्वम् (nom. sg. n. of सर्व — all) · त्ते (printed त्ते, read ते; gen. sg. of युष्मद् — to you) · प्रदाता (nom. sg. m. of प्रदातृ — giver) · अहम् (nom. sg. of अस्मद् — I) · न (indecl. — not) · हि (indecl. — indeed) · मे (gen. sg. of अस्मद् — for me) · अत्र (indecl. — here) · अस्ति (pres. 3 sg. of √अस् — is) · संशयः (nom. sg. m. of संशय — doubt)
 
 **Imagery, sound & craft:** the order is itemized like an invoice — son (for death), daughter (for Arjuna), fee (arbuda), plus open credit; the king has learned that brahman craft, like kṣatra craft, runs on fees.
 **The human moment:** a man specifying his children before they exist — even the complexion, even the husband.
@@ -156,7 +156,7 @@ The sage answers in two words (1.181.14) — and the king serves on until, at th
 
 **What happens:** The refusal that tests the suitor: nāham iti — "I will not" — and Drupada's answer is persistence.
 
-**Word-by-word:** इति उक्तः (thus addressed) नाहमिति (saying "I will not") एवम् (thus) तम् (to him) ऋषिः (the sage) प्रत्यभाषत (replied) · आराधयिष्यन् (determined to propitiate) द्रुपदः (Drupada) सः (he) तम् (him) पर्यचरत् (served about) पुनः (again)
+**Word-by-word:** इत्युक्तः (इति उक्तः; pp. nom. sg. m. of √वच् — thus addressed) · नाहमिति (न अहम् इति; indecl. + nom. sg. of अस्मद् + indecl. — "I will not," thus) · एवम् (indecl. — thus) · तम् (acc. sg. m. of तद् — to him) · ऋषिः (nom. sg. m. of ऋषि — the sage) · प्रत्यभाषत (imperfect 3 sg. of प्रति + √भाष् — replied) · आराधयिष्यन् (future part. nom. sg. m. caus. of आ + √राध् — intending to propitiate) · द्रुपदः (nom. sg. m. of द्रुपद — Drupada) · स (nom. sg. m. of तद् — he) · तम् (acc. sg. m. of तद् — him) · पर्यचरत् (imperfect 3 sg. of परि + √चर् — served) · पुनः (indecl. — again)
 
 > ततः संवत्सरस्यान्ते द्रुपदं स द्धिजोत्तमः। उपयाजोऽब्रवीत्काले राजन्मधुरया गिरा ॥ १५ ॥
 
@@ -164,7 +164,7 @@ The sage answers in two words (1.181.14) — and the king serves on until, at th
 
 **What happens:** One year of service; then the sage opens negotiations — kāle, at the ripe moment, in sweet speech.
 
-**Word-by-word:** ततः (then) संवत्सरस्य अन्ते (at the year's end) द्रुपदम् (Drupada) सः द्विजोत्तमः (that best of the twice-born — as stored द्धिजोत्तमः) · उपयाजः अब्रवीत् (Upayāja addressed) काले (at the opportune moment) राजन् (O king) मधुरया गिरा (with gentle speech)
+**Word-by-word:** ततः (indecl. — then) · संवत्सरस्यान्ते (संवत्सरस्य अन्ते; gen. sg. m. + loc. sg. m. — at the year's end) · द्रुपदम् (acc. sg. m. of द्रुपद — Drupada) · स (nom. sg. m. of तद् — he) · द्धिजोत्तमः (printed द्धिजोत्तमः, read द्विजोत्तमः; nom. sg. m. of द्विजोत्तम — best of twice-born) · उपयाजः (nom. sg. m. of उपयाज — Upayāja) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · काले (loc. sg. m. of काल — at the moment) · राजन् (voc. sg. m. of राजन् — O king) · मधुरया (instr. sg. f. of मधुरा — with gentle) · गिरा (instr. sg. f. of गिर् — speech)
 
 **Imagery, sound & craft:** the scene measures the king's resolve in service-verbs (paryacarat) and a clock (samvatsara-ante); refusal first, sweetness later — the sage negotiates like the epic's best courtiers.
 **The human moment:** a monarch serving a foot-washing apprenticeship for a year — pride's second tuition.
@@ -180,7 +180,7 @@ Upayāja testifies against his own brother: Yāja picked up a fallen fruit of un
 
 **What happens:** Exhibit one: a fruit, an unknown floor, and a brother's unhesitating hand.
 
-**Word-by-word:** ज्येष्ठः भ्राता (my elder brother) मम (my) आगृह्णन् (picking up) विचरन् (wandering) गहने वने (in the dense forest) · अपरिज्ञातशौचायाम् (of unascertained purity) भूमौ (on the ground) निपतितम् (fallen) फलम् (a fruit)
+**Word-by-word:** ज्येष्ठः (nom. sg. m. of ज्येष्ठ — eldest) · भ्राता (nom. sg. m. of भ्रातृ — brother) · मम (gen. sg. of अस्मद् — my) · आगृह्णात् (printed आगृह्मात्, read आगृह्णात्; imperfect 3 sg. of आ + √ग्रह् — picked up) · विचरन् (pres. part. nom. sg. m. of वि + √चर् — wandering) · गहने (loc. sg. n. of गहन — dense) · वने (loc. sg. n. of वन — forest) · अपरिज्ञातशौचायाम् (loc. sg. f. of अपरिज्ञातशौचा — of unascertained purity) · भूमौ (loc. sg. f. of भूमि — on the ground) · निपतितम् (pp. acc. sg. n. of नि + √पत् — fallen) · फलम् (acc. sg. n. of फल — fruit)
 
 > तदपश्यमहं भ्रातुरसाम्प्रतमनुव्रजन्। विम्शं संकरादाने नायं कुर्यात्कदाचन ॥ १७ ॥
 
@@ -188,7 +188,7 @@ Upayāja testifies against his own brother: Yāja picked up a fallen fruit of un
 
 **What happens:** Exhibit two: the eye-witness clause — the younger brother has a file on the elder's appetite.
 
-**Word-by-word:** तत् अपश्यम् अहम् (that I saw) भ्रातुः (my brother's) असाम्प्रतम् (impropriety) अनुव्रजन् (following behind) · विम्शम् (the fault — as stored) संकरादाने (in accepting the tainted — saṃkara, impure mixture) नायम् कुर्यात् कदाचन (this one would never [hold back] — per the English sense, "never hesitates")
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · अपश्यम् (imperfect 1 sg. of √दृश् — I saw) · अहम् (nom. sg. of अस्मद् — I) · भ्रातुः (gen. sg. m. of भ्रातृ — of my brother) · असाम्प्रतम् (acc. sg. n. of असाम्प्रत — impropriety) · अनुव्रजन् (pres. part. nom. sg. m. of अनु + √व्रज् — following behind) · विम्शम् (printed विम्शम्, read विमर्शम्; acc. sg. m. of विमर्श — the fault) · संकरादाने (loc. sg. n. of संकरादान — accepting the tainted) · न (indecl. — not) · अयम् (nom. sg. m. of इदम् — this) · कुर्यात् (optative 3 sg. of √कृ — should do) · कदाचन (indecl. — ever)
 
 > दृष्ट्या फलस्य नापश्यद्दोषान्यापानुबन्धकान्। विविनक्ति न शौचं यः सोऽन्यत्रापि कथं भवेत् ॥ १८ ॥
 
@@ -196,7 +196,7 @@ Upayāja testifies against his own brother: Yāja picked up a fallen fruit of un
 
 **What happens:** The maxim: small-blindness predicts great-blindness; śauca (purity) is a habit, not an event.
 
-**Word-by-word:** दृष्ट्या (by sight) फलस्य (of the fruit) नापश्यत् (he did not see) दोषान् (the faults) अयापानुबन्धकान् (entailing sinful consequence — as stored यापानुबन्धकान्) · विविनक्ति न शौचम् (does not discriminate purity) यः (who) सः (he) अन्यत्रापि (elsewhere) कथम् (how) भवेत् (would he fare)
+**Word-by-word:** दृष्ट्या (instr. sg. f. of दृष्टि — by sight) · फलस्य (gen. sg. n. of फल — of the fruit) · नापश्यत् (न अपश्यत्; indecl. + imperfect 3 sg. of √दृश् — he did not see) · दोषान् (acc. pl. m. of दोष — faults) · यापानुबन्धकान् (printed यापानुबन्धकान्, read अयापानुबन्धकान्; acc. pl. m. — entailing sinful consequence) · विविनक्ति (pres. 3 sg. of वि + √विच् — discriminates) · न (indecl. — not) · शौचम् (acc. sg. n. of शौच — purity) · यः (nom. sg. m. of यद् — who) · स (nom. sg. m. of तद् — he) · अन्यत्रापि (अन्यत्र अपि; indecl. — elsewhere too) · कथम् (indecl. — how) · भवेत् (optative 3 sg. of √भू — would be)
 
 > संहिताध्ययनं कुर्वन्वसन्गुरुकुले च यः। भैक्षमुत्सृष्टमन्येषां भुङ्गे स्म च यदा तदा ॥ १९ ॥
 
@@ -204,7 +204,7 @@ Upayāja testifies against his own brother: Yāja picked up a fallen fruit of un
 
 **What happens:** Exhibit three: brahmacārin years spent eating the discarded bhikṣā (alms) of others.
 
-**Word-by-word:** संहिताध्ययनम् कुर्वन् (performing Saṃhitā-study) वसन् (dwelling) गुरुकुले च यः (in the guru's house — who) · भैक्षम् (alms) उत्सृष्टम् (discarded) अन्येषाम् (by others) भुङ्क्ते स्म च यदा तदा (he ate, whenever — as stored भुङ्गे)
+**Word-by-word:** संहिताध्ययनम् (acc. sg. n. of संहिताध्ययन — Saṃhitā-study) · कुर्वन् (pres. part. nom. sg. m. of √कृ — performing) · वसन् (pres. part. nom. sg. m. of √वस् — dwelling) · गुरुकुले (loc. sg. n. of गुरुकुल — in the guru's house) · च (indecl. — and) · यः (nom. sg. m. of यद् — who) · भैक्षम् (acc. sg. n. of भैक्ष — alms) · उत्सृष्टम् (pp. acc. sg. n. of उद् + √सृज् — discarded) · अन्येषाम् (gen. pl. m. of अन्य — by others) · भुङ्गे (printed भुङ्गे, read भुङ्क्ते; pres. 3 sg. mid. of √भुज् — he eats) · स्म (indecl. — indeed) · च (indecl. — and) · यदा (indecl. — when) · तदा (indecl. — then)
 
 > कीर्तयन्गुणमन्नानामघृणी च पुनः पुनः। तं वै फलार्थिनं मन्ये भ्रातरं तर्कचक्षुषा ॥ २० ॥
 
@@ -212,7 +212,7 @@ Upayāja testifies against his own brother: Yāja picked up a fallen fruit of un
 
 **What happens:** The verdict: tarka-cakṣus (the inference-eye) concludes — Yāja is phalārthin, a man who wants fruit, i.e. payment.
 
-**Word-by-word:** कीर्तयन् (praising) गुणम् (the merits) अन्नानाम् (of foods) अघृणी (without fastidiousness) च पुनः पुनः (again and again) · तम् वै (him indeed) फलार्थिनम् (desirous of fruit, i.e. reward) मन्ये (I judge) भ्रातरम् (my brother) तर्कचक्षुषा (with the eye of inference)
+**Word-by-word:** कीर्तयन् (pres. part. nom. sg. m. of √कीर्त् — praising) · गुणम् (acc. sg. m. of गुण — merit) · अन्नानाम् (gen. pl. n. of अन्न — of foods) · अघृणी (nom. sg. m. of अघृणिन् — without fastidiousness) · च (indecl. — and) · पुनःपुनः (indecl. — again and again) · तम् (acc. sg. m. of तद् — him) · वै (indecl. — indeed) · फलार्थिनम् (acc. sg. m. of फलार्थिन् — desiring reward) · मन्ये (pres. 1 sg. mid. of √मन् — I judge) · भ्रातरम् (acc. sg. m. of भ्रातृ — brother) · तर्कचक्षुषा (instr. sg. n. of तर्कचक्षुस् — with the eye of inference)
 
 **Imagery, sound & craft:** a five-verse parable assembled like a courtroom — exhibit, witness, maxim, record, verdict — and the detective's instrument is named on the record: tarka-cakṣus, inference as an eye.
 **The human moment:** one brother testifying to another's greed, in the tone of family grievance — accuracy sharpened by resentment.

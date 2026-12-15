@@ -19,7 +19,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** What happens at 1.203.1 is Vaiśampāyana's move: “When the kings had desisted from the task …”
 
-**Word-by-word:** यदा (when) · निवृत्ता (uncertain) · राजानो (king + not / nor) · धनुषः (uncertain) · सज्यकर्मणः (uncertain) · अथोदतिष्ठद्धिप्राणां (uncertain) · मध्याञ्चिष्णुरुदारधीः (uncertain)
+**Word-by-word:** यदा (indecl. — when) · निवृत्ता (read निवृत्ताः; pp. nom. pl. m. of √निवृत् — desisted) · राजानो (read राजानः; nom. pl. m. — kings) · धनुषः (gen. sg. n. — of the bow) · सज्यकर्मणः (abl. sg. n. — from the task of stringing) · अथ (indecl. — then) · उदतिष्ठत् (imperf. 3 sg. of √स्था — rose up) · विप्राणाम् (printed धिप्राणां, read विप्राणाम्; gen. pl. m. — of the Brāhmaṇas) · मध्यात् (abl. sg. n. — from the midst) · जिष्णुः (nom. sg. m. — Jiṣṇu) · उदारधीः (nom. sg. m. — noble-minded)
 
 **Imagery, sound & craft:** 1.203.1 turns on the figure “When the kings had desisted from the task”; the weight falls on ‘desisted’
 
@@ -35,7 +35,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** At 1.203.2 the scene moves when The narrative continues in the assembly: “The chief Brāhmaṇas raised a great clamour and …”
 
-**Word-by-word:** उदक्रोशन्विप्रमुख्या (uncertain) · विधुन्वन्तोऽजिनानि (uncertain) · च (and) · दषट्ा (uncertain) · संप्रस्थितं (uncertain) · पार्थमिन्द्रेकेतुसमप्रभम् (uncertain)
+**Word-by-word:** उदक्रोशन् (imperf. 3 pl. of √क्रुश् — raised a clamour) · विप्रमुख्याः (printed विप्रमुख्या, read विप्रमुख्याः; nom. pl. m. — chief Brāhmaṇas) · विधुन्वन्तः (pres. part. nom. pl. m. of √धु — waving) · अजिनानि (acc. pl. n. — deerskins) · च (indecl. — and) · दषट्ा (printed दषट्ा, read दृष्ट्वा; gerund of √दृश् — having seen) · संप्रस्थितं (pp. acc. sg. m. of √स्था — set forth) · पार्थम् (acc. sg. m. — Pārtha) · इन्द्रेकेतुसमप्रभम् (acc. sg. m. — radiant as Indra’s banner)
 
 **Imagery, sound & craft:** The line “The chief Brāhmaṇas raised a great clamour and” gives 1.203.2 its picture — the weight falls on ‘brāhmaṇas’
 
@@ -51,7 +51,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** At 1.203.3 the scene moves when The narrative continues in the assembly: “Some grew dejected and others were filled with …”
 
-**Word-by-word:** केचिदासन्विमनसः (… + mind (partial compound) + he / that (nom. sg.)) · केचिदासन्मुदान्विताः (uncertain) · आहुः (uncertain) · परस्परं (supreme / other (nom. sg.) + supreme) · केचिन्निपुणा (uncertain) · बुद्धिजीविनः (intellect + … (partial compound) + our / us)
+**Word-by-word:** केचित् (nom. pl. m. — some) · आसन् (imperf. 3 pl. of √अस् — were) · विमनसः (nom. pl. m. — dejected) · केचित् (nom. pl. m. — some) · आसन् (imperf. 3 pl. of √अस् — were) · मुदान्विताः (nom. pl. m. — filled with joy) · आहुः (perfect 3 pl. of √अह् — said) · परस्परं (indecl. — mutually) · केचित् (nom. pl. m. — some) · निपुणाः (printed निपुणा, read निपुणाः; nom. pl. m. — shrewd) · बुद्धिजीविनः (nom. pl. m. — living by their wits)
 
 **Imagery, sound & craft:** 1.203.3 turns on the figure “Some grew dejected and others were filled with”; the weight falls on ‘dejected’
 
@@ -67,7 +67,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** The narrative takes the scene at 1.203.4: “What could not be bent by mighty, world-renowned …”
 
-**Word-by-word:** यत्कर्णशल्यप्रमुखैः (uncertain) · क्षत्रियैलोकविश्रुतैः (kṣatriya + … (partial compound) + heard (instr. pl.)) · नानतं (uncertain) · बलवद्धि्हि (strength + … (partial compound) + for / indeed) · धनुर्वेदपरायणैः (uncertain)
+**Word-by-word:** यत् (nom./acc. sg. n. — which) · कर्णशल्यप्रमुखैः (instr. pl. m. — headed by Karṇa and Śalya) · क्षत्रियैः (instr. pl. m. — Kṣatriyas) · लोकविश्रुतैः (instr. pl. m. — world-renowned) · नानतं (pp. nom./acc. sg. n. of √नम् — not bent) · बलवद्भिः (printed बलवद्धि्, read बलवद्भिः; instr. pl. m. — mighty) · हि (indecl. — for) · धनुर्वेदपरायणैः (instr. pl. m. — devoted to the science of archery)
 
 **Imagery, sound & craft:** At 1.203.4 the image is “What could not be bent by mighty, world-renowned” — the weight falls on ‘mighty’
 
@@ -83,7 +83,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** At 1.203.5 the narrative presses on The narrative: “how indeed, O twice-born ones, could that bow …”
 
-**Word-by-word:** तत्कथं (that + how?) · त्वकृतास्त्रेण (uncertain) · प्राणतो (breath / life + … (partial compound)) · दुर्बलीयसा (bad / hard + strength (nom. sg. f.) + who / which + she / that) · बटुमात्रेण (uncertain) · शक्यं (possible) · हि (for / indeed) · सज्यं (strung (bow)) · कर्तु (to do) · धनुर्ध्धिजाः (uncertain)
+**Word-by-word:** तत् (nom./acc. sg. n. — that) · कथम् (indecl. — how) · त्वकृतास्त्रेण (instr. sg. m. — untrained in weapons) · प्राणतो (abl. sg. m. — in bodily strength) · दुर्बलीयसा (instr. sg. m. — weaker) · बटुमात्रेण (instr. sg. m. — by a mere lad) · शक्यं (nom. sg. n. — possible) · हि (indecl. — for / indeed) · सज्यं (acc. sg. n. — strung) · कर्तु (printed कर्तु, read कर्तुं; infinitive of √कृ — to string) · धनुर्ध्धिजाः (voc. pl. m. — O twice-born ones)
 
 **Imagery, sound & craft:** 1.203.5 turns on the figure “how indeed, O twice-born ones, could that bow”; the weight falls on ‘indeed’
 
@@ -99,7 +99,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** In 1.203.6 The narrative continues, and the line runs “Brāhmaṇas will become a laughingstock before all the …”
 
-**Word-by-word:** अवहास्या (down + alas (nom. sg.) + who / which (f.)) · भविष्यन्ति (they will be) · ब्राह्मणाः (Brahmins) · सर्वराजसु (all + … (partial compound)) · कर्मण्यस्मिन्नसंसिन्द्धे (deed + … (partial compound)) · चापलादपरीक्षिते (uncertain)
+**Word-by-word:** अवहास्या (read अवहास्याः; nom. pl. m. — objects of ridicule) · भविष्यन्ति (fut. 3 pl. of √भू — they will be) · ब्राह्मणाः (nom. pl. m. — Brahmins) · सर्वराजसु (loc. pl. m. — before all kings) · कर्मणि (loc. sg. n. — deed) · अस्मिन् (loc. sg. n. — this) · असंसिद्धे (printed असंसिन्द्धे, read असंसिद्धे; loc. sg. n. — failing) · चापलात् (abl. sg. n. — from rashness) · अपरीक्षिते (loc. sg. n. — untested)
 
 **Imagery, sound & craft:** The line “Brāhmaṇas will become a laughingstock before all the” gives 1.203.6 its picture — the weight falls on ‘brāhmaṇas’
 
@@ -115,7 +115,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** 1.203.7 records The narrative continues in the assembly — “Whether he has set out to bend the …”
 
-**Word-by-word:** यद्येष (uncertain) · दर्पाद्धर्षाद्धाप्यथ (… + now / then (partial compound)) · ब्राह्मणचापलात् (Brahmin + … (partial compound)) · प्रस्थितो (uncertain) · धनुरायन्तुं (uncertain) · वार्यतां (uncertain) · साधु (well done) · मा (do not / may not) · गमत् (uncertain)
+**Word-by-word:** यदि (indecl. — if) · एषः (nom. sg. m. — this one) · दर्पात् (abl. sg. m. — from pride) · हर्षात् (abl. sg. m. — from excitement) · वा (indecl. — or) · अपि (indecl. — also) · अथ (indecl. — or else) · ब्राह्मणचापलात् (abl. sg. n. — from Brāhmaṇical impetuosity) · प्रस्थितो (pp. nom. sg. m. of √स्था — set out) · धनुः (acc. sg. n. — bow) · आयन्तुं (printed आयन्तुं, read आयन्तुम्; infinitive of √यम् — to bend) · वार्यतां (imper. 3 sg. of √वृ — let him be restrained) · साधु (indecl. — gently) · मा (indecl. — do not) · गमत् (aorist 3 sg. of √गम् — go)
 
 **Imagery, sound & craft:** The picture at 1.203.7 is built from “Whether he has set out to bend the” — the weight falls on ‘whether’
 
@@ -131,7 +131,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** 1.203.8 records The narrative continues in the assembly — “Then we shall neither become objects of ridicule …”
 
-**Word-by-word:** नावहास्या (uncertain) · भविष्यामो (uncertain) · न (not) · च (and) · लाघवमास्थिताः (… + standing (partial compound)) · न (not) · च (and) · विद्विष्टतां (uncertain) · लोके (in the world) · गमिष्यामो (uncertain) · महीक्षिताम् (of earth-rulers)
+**Word-by-word:** न (indecl. — not) · अवहास्याः (printed नावहास्या, read अवहास्याः; nom. pl. m. — objects of ridicule) · भविष्यामो (printed भविष्यामो, read भविष्यामः; fut. 1 pl. of √भू — we will become) · न (indecl. — not) · च (indecl. — and) · लाघवम् (acc. sg. n. — humiliation) · आस्थिताः (pp. nom. pl. m. of √स्था — incurring) · न (indecl. — not) · च (indecl. — and) · विद्विष्टतां (acc. sg. f. — hostility) · लोके (loc. sg. m. — in the world) · गमिष्यामो (printed गमिष्यामो, read गमिष्यामः; fut. 1 pl. of √गम् — we will go) · महीक्षिताम् (gen. pl. m. — of earth-rulers)
 
 **Imagery, sound & craft:** 1.203.8 turns on the figure “Then we shall neither become objects of ridicule”; the weight falls on ‘neither’
 
@@ -147,7 +147,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** Others takes the scene at 1.203.9: “This glorious youth has thighs and arms like …”
 
-**Word-by-word:** केचिदाुर्युवा (who? (pl.) + … + youth (partial compound)) · श्रीमान्नागराजकरोपमः (uncertain) · पीनस्कन्धोरुबाहुश्च (uncertain) · धै्येण (uncertain) · हिमवानिव (uncertain)
+**Word-by-word:** केचित् (nom. pl. m. — some) · आहुः (perfect 3 pl. of √अह् — said) · युवा (nom. sg. m. — youth) · श्रीमान् (nom. sg. m. — glorious) · नागराजकरोपमः (nom. sg. m. — like an elephant-king’s trunk) · पीनस्कन्धोरुबाहुः (nom. sg. m. — broad-shouldered, with massive thighs and arms) · च (indecl. — and) · धै्येण (printed धै्येण, read धैर्येण; instr. sg. n. — with steadfastness) · हिमवान् (nom. sg. m. — Himavān) · इव (indecl. — like)
 
 **Imagery, sound & craft:** The line “This glorious youth has thighs and arms like” gives 1.203.9 its picture — the weight falls on ‘glorious’
 
@@ -163,7 +163,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** At 1.203.10 the narrative presses on The narrative: “with the playful gait of a lion and …”
 
-**Word-by-word:** सिंहखेलगतिः (uncertain) · श्रीमान्मत्तनागेन्द्रविक्रमः (uncertain) · संभाव्यमस्मिन्कर्मेदमुत्साहाच्यानुमीयते (uncertain)
+**Word-by-word:** सिंहखेलगतिः (nom. sg. m. — with the playful gait of a lion) · श्रीमान् (nom. sg. m. — glorious) · मत्तनागेन्द्रविक्रमः (nom. sg. m. — with the stride of a rutting elephant-king) · संभाव्यम् (nom./acc. sg. n. — feasible) · अस्मिन् (loc. sg. m. — in him) · कर्म (nom. sg. n. — feat) · इदम् (nom. sg. n. — this) · उत्साहात् (abl. sg. m. — from zeal) · च (indecl. — and) · अनुमीयते (pres. pass. 3 sg. of √मन् — is inferred)
 
 **Imagery, sound & craft:** 1.203.10 turns on the figure “with the playful gait of a lion and”; the weight falls on ‘playful’
 
@@ -179,7 +179,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** What happens at 1.203.11 is The narrative's move: “His power matches his great zeal—no incapable man …”
 
-**Word-by-word:** शक्तिरस्य (power + … (partial compound) + who / which) · महोत्साहा (uncertain) · न (not) · ह्यशक्तः (… + able (partial compound)) · स्वयं (himself) · ब्रजेत् (uncertain) · न (not) · च (and) · तद्धिद्यते (uncertain) · किंचित्कर्म (… + deed (partial compound)) · लोकेषु (in the worlds) · यद्भवेत् (… + may be (partial compound))
+**Word-by-word:** शक्तिः (nom. sg. f. — power) · अस्य (gen. sg. m. — his) · महोत्साहा (nom. sg. f. — of great zeal) · न (indecl. — not) · हि (indecl. — for) · अशक्तः (nom. sg. m. — incapable) · स्वयं (indecl. — of his own accord) · ब्रजेत् (opt. 3 sg. of √व्रज् — would step forth) · न (indecl. — not) · च (indecl. — and) · तत् (nom./acc. sg. n. — that) · विद्यते (printed हिद्यते, read विद्यते; pres. pass. 3 sg. of √विद् — exists) · किंचित् (nom./acc. sg. n. — any) · कर्म (nom. sg. n. — deed) · लोकेषु (loc. pl. m. — in the worlds) · यत् (nom. sg. n. — which) · भवेत् (opt. 3 sg. of √भू — would be)
 
 **Imagery, sound & craft:** The line “His power matches his great zeal—no incapable man” gives 1.203.11 its picture — the weight falls on ‘matches’
 
@@ -195,7 +195,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** The verse (1.203.12) gives The narrative the floor: “impossible for Brāhmaṇas among beings moving in any …”
 
-**Word-by-word:** ब्राह्मणानामसाध्यं (Brahmin (nom. sg. f. / instr.) + by name / indeed + … (partial compound)) · च (and) · नृषु (uncertain) · संस्थानचारिषु (uncertain) · अब्भक्षा (uncertain) · वायुभक्षाश्च (wind + … (partial compound) + and) · फलाहारा (uncertain) · दृढत्रताः (… + here (partial compound) + they (f.))
+**Word-by-word:** ब्राह्मणानाम् (gen. pl. m. — for Brāhmaṇas) · असाध्यम् (nom./acc. sg. n. — impossible) · च (indecl. — and) · नृषु (loc. pl. m. — among men) · संस्थानचारिषु (loc. pl. m. — moving in a realm) · अब्भक्षा (printed अब्भक्षा, read अब्भक्षाः; nom. pl. m. — subsisting on water) · वायुभक्षाः (nom. pl. m. — subsisting on air) · च (indecl. — and) · फलाहारा (read फलाहाराः; nom. pl. m. — subsisting on fruit) · दृढत्रताः (printed दृढत्रताः, read दृढव्रताः; nom. pl. m. — steadfast in their vows)
 
 **Imagery, sound & craft:** At 1.203.12 the image is “impossible for Brāhmaṇas among beings moving in any” — the weight falls on ‘impossible’
 
@@ -211,7 +211,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** The narrative takes the scene at 1.203.13: “even frail Brāhmaṇas are mighty through their own …”
 
-**Word-by-word:** दुर्बला (bad / hard + strength (nom. sg. f. / instr.)) · अपि (also / even) · विप्रा (sage / Brahmin (nom. sg. f. / instr.)) · हि (for / indeed) · बलीयांसः (strength (nom. sg. f.) + who / which (f.) (acc. sg.) + he / that (nom. sg.)) · स्वतेजसा (own + not / un- + radiance / power (nom. sg. f. / instr.)) · ब्राह्मणो (the Brahmin) · नावमन्तव्यः (uncertain) · सदसद्धा (uncertain) · समाचरन् (uncertain)
+**Word-by-word:** दुर्बला (read दुर्बलाः; nom. pl. m. — frail) · अपि (indecl. — also / even) · विप्रा (read विप्राः; nom. pl. m. — Brāhmaṇas) · हि (indecl. — for / indeed) · बलीयांसः (nom. pl. m. — mightier) · स्वतेजसा (instr. sg. n. — through their own spiritual luster) · ब्राह्मणो (printed ब्राह्मणो, read ब्राह्मणः; nom. sg. m. — a Brāhmaṇa) · न (indecl. — not) · अवमन्तव्यः (printed नावमन्तव्यः, read अवमन्तव्यः; nom. sg. m. — to be despised) · सदसद्धा (indecl. — whether good or bad) · समाचरन् (pres. part. nom. sg. m. of √चर् — performing)
 
 **Imagery, sound & craft:** At 1.203.13 the image is “even frail Brāhmaṇas are mighty through their own” — the weight falls on ‘brāhmaṇas’
 
@@ -227,7 +227,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** Here (1.203.14) The narrative continues: “pleasant or painful, great or small, that presents …”
 
-**Word-by-word:** सुखं (happiness (acc. sg.)) · दुःखं (sorrow) · महद्धस्वं (… + his own (partial compound)) · कर्म (deed) · यत्समुपागतम् (uncertain) · जामदग्येन (… + by which / whereby (partial compound)) · रामेण (by Rāma) · निर्जिताः (without + conquered (nom. sg.)) · क्षत्रिया (kṣatriya (nom. sg. f. / instr.)) · युधि (uncertain)
+**Word-by-word:** सुखं (acc. sg. n. — pleasant) · दुःखं (acc. sg. n. — painful) · महत् (nom./acc. sg. n. — great) · ह्रस्वम् (printed हस्वं, read ह्रस्वम्; acc. sg. n. — small) · कर्म (acc. sg. n. — deed) · यत् (nom./acc. sg. n. — which) · समुपागतम् (pp. nom./acc. sg. n. of √गम् — presented itself) · जामदग्येन (printed जामदग्येन, read जामदग्न्येन; instr. sg. m. — by the son of Jamadagni) · रामेण (instr. sg. m. — by Rāma) · निर्जिताः (pp. nom. pl. m. of √जि — conquered) · क्षत्रिया (read क्षत्रियाः; nom. pl. m. — Kṣatriyas) · युधि (loc. sg. f. — in battle)
 
 **Imagery, sound & craft:** Sound and sight meet in “pleasant or painful, great or small, that presents” (1.203.14): the weight falls on ‘pleasant’
 
@@ -243,7 +243,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** At 1.203.15 the narrative presses on The narrative: “by Agastya the unfathomable ocean was drunk up …”
 
-**Word-by-word:** पीतः (uncertain) · समुद्रोऽगस्त्येन (together + … + by which / whereby (partial compound)) · अगाधो (uncertain) · ब्रह्मतेजसा (uncertain) · तस्माद्भुवन्तु (uncertain) · सर्वेऽत्र (all + … (partial compound)) · वटुरेष (uncertain) · धनुर्महान् (… + great (partial compound))
+**Word-by-word:** पीतः (pp. nom. sg. m. of √पा — drunk) · समुद्रः (nom. sg. m. — ocean) · अगस्त्येन (instr. sg. m. — by Agastya) · अगाधो (printed अगाधो, read अगाधः; nom. sg. m. — unfathomable) · ब्रह्मतेजसा (instr. sg. n. — through Brāhmaṇical power) · तस्मात् (abl. sg. m. — therefore) · भुवन्तु (imper. 3 pl. of √भू — let them be) · सर्वे (nom. pl. m. — all) · अत्र (indecl. — here) · वटुः (nom. sg. m. — lad) · एषः (printed एष, read एषः; nom. sg. m. — this) · धनुः (nom./acc. sg. n. — bow) · महान् (nom. sg. m. — great)
 
 **Imagery, sound & craft:** Sound and sight meet in “by Agastya the unfathomable ocean was drunk up” (1.203.15): the weight falls on ‘agastya’
 
@@ -259,7 +259,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** What happens at 1.203.16 is The narrative's move: “Let him string it swiftly!” “So be it! …”
 
-**Word-by-word:** आरोपयतु (uncertain) · शीघ्रं (quickly) · वै (indeed) · तथेत्यूचुर्द्धिजर्षभाः (uncertain)
+**Word-by-word:** आरोपयतु (imper. 3 sg. of √रुह् — let him string) · शीघ्रं (indecl. — quickly) · वै (indecl. — indeed) · तथा (indecl. — so) · इति (indecl. — thus) · ऊचुः (perfect 3 pl. of √वच् — said) · द्विजर्षभाः (printed द्धिजर्षभाः, read द्विजर्षभाः; nom. pl. m. — foremost of the twice-born)
 
 **Imagery, sound & craft:** The picture at 1.203.16 is built from “Let him string it swiftly!” “So be it!” — the weight falls on ‘string’
 
@@ -275,7 +275,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** In 1.203.17 Vaiśampāyana says, and the line runs “While those Brāhmaṇas were uttering these varied words …”
 
-**Word-by-word:** एवं (thus) · तेषां (of them) · विलपतां (uncertain) · विप्राणां (apart / very + breath / life (acc. sg. f.)) · विविधा (uncertain) · गिरः (uncertain)
+**Word-by-word:** एवं (indecl. — thus) · तेषां (gen. pl. m. — of them) · विलपतां (pres. part. gen. pl. m. of √लप् — while they were speaking) · विप्राणां (gen. pl. m. — of the Brāhmaṇas) · विविधा (read विविधाः; nom. pl. f. — varied) · गिरः (acc. pl. f. — words)
 
 **Imagery, sound & craft:** The line “While those Brāhmaṇas were uttering these varied words” gives 1.203.17 its picture — the weight falls on ‘brāhmaṇas’
 
@@ -291,7 +291,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** At 1.203.18 the narrative presses on The narrative: “Arjuna stood beside the bow, immovable as a …”
 
-**Word-by-word:** अर्जुनः (Arjuna) · पाण्डवश्रेष्ठो (Pāṇḍava + … (partial compound)) · धृष्ट्यप्रमथाब्रवीत् (uncertain)
+**Word-by-word:** अर्जुनः (nom. sg. m. — Arjuna) · पाण्डवश्रेष्ठो (nom. sg. m. — foremost of the Pāṇḍavas) · धृष्टद्युम्नम् (printed धृष्ट्यप्र, read धृष्टद्युम्नम्; acc. sg. m. — Dhṛṣṭadyumna) · अथ (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — addressed)
 
 **Imagery, sound & craft:** 1.203.18 turns on the figure “Arjuna stood beside the bow, immovable as a”; the weight falls on ‘arjuna’
 
@@ -307,7 +307,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** Here (1.203.19) The narrative continues: “Is it indeed permitted for Brāhmaṇas to string …”
 
-**Word-by-word:** एतद्दधनुब्राह्मणानां (this + … (partial compound)) · सज्यं (strung (bow)) · कर्तुमलं (to do + enough) · तु (but / indeed) · किम् (what? / why?)
+**Word-by-word:** एतत् (nom./acc. sg. n. — this) · धनुः (nom./acc. sg. n. — bow) · ब्राह्मणानाम् (gen. pl. m. — for the Brāhmaṇas) · सज्यं (acc. sg. n. — strung) · कर्तुम् (infinitive of √कृ — to string) · अलम् (indecl. — permitted) · तु (indecl. — but / indeed) · किम् (acc. sg. n. — what?)
 
 **Imagery, sound & craft:** At 1.203.19 the image is “Is it indeed permitted for Brāhmaṇas to string” — the weight falls on ‘indeed’
 
@@ -323,7 +323,7 @@ Opening at 1.203.1 with “When the kings had desisted from”, the range runs t
 
 **What happens:** The verse (1.203.20) gives Vaiśampāyana the floor: “Hearing those words of his, Dhṛṣṭadyumna replied …”
 
-**Word-by-word:** तस्य (of him / its) · तद्धचनं (uncertain) · श्रुत्वा (having heard) · धृष्ट्यम्रोऽब्रवीद्धचः (uncertain)
+**Word-by-word:** तस्य (gen. sg. m. — of him / its) · तत् (nom./acc. sg. n. — that) · वचनम् (printed हचनं, read वचनम्; acc. sg. n. — speech) · श्रुत्वा (gerund of √श्रु — having heard) · धृष्टद्युम्नः (printed धृष्ट्यम्रः, read धृष्टद्युम्नः; nom. sg. m. — Dhṛṣṭadyumna) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · वचः (printed हचः, read वचः; nom./acc. sg. n. — words)
 
 **Imagery, sound & craft:** 1.203.20 turns on the figure “Hearing those words of his, Dhṛṣṭadyumna replied”; the weight falls on ‘hearing’
 

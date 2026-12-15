@@ -31,7 +31,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** the citizens is the mover at 1.246.21: “Multitudes of citizens beheld the stately”, which puts citizens city on the table.
 
-**Word-by-word:** गोभिराष्ट्टैः (uncertain) · सदश्वैश्च (sadaś—= prec + vaiś—indeed + ca—and) · युक्तानि (yuk—or युत् + tāni—those (n.)) · बहुला (a cow) · जनाः (people) · दद्दशुर्यानमुख्यानि (uncertain) · दाशार्हपुरवासिनाम् (dāśārha—Dāśārha + pura—city + vāsin—fragrant + ām—toward-)
+**Word-by-word:** गोभिः (instr. pl. f. of गो — by oxen) · उष्ट्रैः (printed अष्ट्टैः, read उष्ट्रैः; instr. pl. m. of उष्ट्र — camels) · सदश्वैः (instr. pl. m. of सदश्व — noble steeds) · च (indecl. — and) · युक्तानि (pp. nom. pl. n. of √युज् — drawn) · बहुलाः (printed बहुला, read बहुलाः; nom. pl. m. of बहुल — Multitudes) · जनाः (nom. pl. m. of जन — of citizens) · ददृशुः (printed दद्दशुर्, read ददृशुः; perf. 3 pl. of √दृश् — beheld) · यानमुख्यानि (acc. pl. n. of यानमुख्य — the stately vehicles) · दाशार्हपुरवासिनाम् (gen. pl. m. of दाशार्हपुरवासिन् — of the residents of the Daśārha city)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — citizens and city in “Multitudes of citizens beheld the stately”.
 
@@ -47,7 +47,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** 1.246.22 has Arjuna heard city men: “Then throughout the great city, joyful”.
 
-**Word-by-word:** ततः (then / from that) · पुरवरे (‘chief town’) · यूनां (uncertain) · पुंसां (uncertain) · वाच (a species of plant) · उदीरिताः (excited) · अर्जुने (Arjuna) · प्रतियाति (prati—against- + yāti—gone) · स्म (indeed (past marker)) · अश्रूयन्त (uncertain) · समन्ततः (N. of a grammar)
+**Word-by-word:** ततः (indecl. — Then) · पुरवरे (loc. sg. n. of पुरवर — throughout the great city) · यूनां (gen. pl. m. of युवन् — of young men) · पुंसां (gen. pl. m. of पुमंस् — men) · वाचः (nom. pl. f. of वाच् — joyful cries) · उदीरिताः (pp. nom. pl. f. of उद् + √ईर् (caus.) — raised) · स्म (indecl. — (past marker)) · अश्रूयन्त (imperf. 3 pl. passive of √श्रु — were heard) · समन्ततः (indecl. — on every side) · अर्जुने (loc. sg. m. of अर्जुन — as Arjuna) · प्रतियाति (pres. 3 sg. of प्रति + √या — as he returned)
 
 **Imagery, sound & craft:** The concrete detail is city and men: “Then throughout the great city, joyful”.
 
@@ -63,7 +63,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** The verse opens with Arjuna in play — “Beholding Pārtha returned from his long” — before attention shifts to men.
 
-**Word-by-word:** प्रवासादागतं (pra—forth- + vā—or + sādā—sitting + gataṃ—gone) · पार्थ (Pārtha (Arjuna)) · दृष्ट्या (by sight / at the sight) · स्वमिव (svam—his own + iva—like) · बान्धवम् (a brother) · सोऽभिगम्य (N. of a river + bhi—aspirate of ब + gamya—to be gone or gone to) · नरश्रेष्ठो (the best of men) · दाशार्हशतसंवृतः (dāśārha—Dāśārha + śata—any very large number + saṃ—together- + vṛt—a troop of followers or soldiers + aḥ—not-)
+**Word-by-word:** प्रवासात् (abl. sg. m. of प्रवास — from his long sojourn) · आगतं (pp. acc. sg. m. of आ + √गम् — returned) · पार्थं (printed पार्थ, read पार्थं; acc. sg. m. of पार्थ — Pārtha) · दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — Beholding) · स्वम् (acc. sg. m. of स्व — their very own) · इव (indecl. — like) · बान्धवम् (acc. sg. m. of बान्धव — kinsman) · सः (nom. sg. m. of तद् — that) · अभिगम्य (gerund of अभि + √गम् — reaching) · नरश्रेष्ठः (nom. sg. m. of नरश्रेष्ठ — foremost of men) · दाशार्हशतसंवृतः (nom. sg. m. of दाशार्हशतसंवृत — surrounded by hundreds of Daśārhas)
 
 **Imagery, sound & craft:** The likeness “like their very own kinsman, that foremost of men, surrounded” fixes men in the mind rather than stating it bare.
 
@@ -79,7 +79,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** What moves at 1.246.24 is the citizens with citizens gate in hand: “and reaching the gate of the”.
 
-**Word-by-word:** पौरैः (of Indra) · पुरवरं (‘chief town’) · प्रीत्या (with affection) · परया (supreme / other) · चाभिनन्दितः (ca—and + bhi—aspirate of ब + nandit—‘the happy one’ + aḥ—not-) · प्राप्य (having reached) · चान्तःपुरद्धारमवरुह्य (uncertain) · नर्षभः (bull among men)
+**Word-by-word:** पौरैः (instr. pl. m. of पौर — by the citizens) · पुरवरं (acc. sg. n. of पुरवर — the noble capital) · प्रीत्या (instr. sg. f. of प्रीति — with affection) · परया (instr. sg. f. of परा — supreme) · च (indecl. — and) · अभिनन्दितः (pp. nom. sg. m. of अभि + √नन्द् — welcomed) · प्राप्य (gerund of प्र + √आप् — reaching) · च (indecl. — and) · अन्तःपुरद्वारम् (printed चान्तःपुरद्धारम्, read अन्तःपुरद्वारम्; acc. sg. n. of अन्तःपुरद्वार — the gate of the inner palace) · अवरुह्य (gerund of अव + √रुह् — dismounted) · नर्षभः (nom. sg. m. of नृषभ — that bull among men)
 
 **Imagery, sound & craft:** “and reaching the gate of the”: the visible furniture of the verse is citizens and gate.
 
@@ -95,7 +95,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** “and Dhanañjaya likewise touched the feet” — so 1.246.25 sets Yudhiṣṭhira and family mother in motion.
 
-**Word-by-word:** ववन्दे (saluted) · धौम्यमासाद्य (dha—aspirate of the preceding letter + umyam—a flax-field + āsādya—= आ-सादयितव्य above) · मातरं (mother) · च (and) · धनञ्चयः (Dhanañjaya (Arjuna)) · स्पृष्ठा (uncertain) · च (and) · चरणौ (mn) · राज्ञो (by the king) · भीमस्य (Bhīma) · च (and) · धनञ्जयः (Dhanañjaya (Arjuna))
+**Word-by-word:** ववन्दे (perf. 3 sg. middle of √वन्द् — bowed low) · धौम्यम् (acc. sg. m. of धौम्य — the family priest Dhaumya) · आसाद्य (gerund of आ + √सद् — Approaching) · मातरं (acc. sg. f. of मातृ — his mother) · च (indecl. — and) · धनञ्चयः (nom. sg. m. of धनञ्जय — Dhanañjaya) · स्पृष्ट्वा (printed स्पृष्ठा, read स्पृष्ट्वा; gerund of √स्पृश् — touched) · च (indecl. — likewise) · चरणौ (acc. du. m. of चरण — the feet) · राज्ञः (gen. sg. m. of राजन् — of the King) · भीमस्य (gen. sg. m. of भीम — of Bhīma) · च (indecl. — and) · धनञ्जयः (nom. sg. m. of धनञ्जय — Dhanañjaya)
 
 **Imagery, sound & craft:** The picture hangs on family and mother, set down in “and Dhanañjaya likewise touched the feet”.
 
@@ -111,7 +111,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** Here Sahadeva] rejoiced (brothers): “Greeted with reverence by the twins”.
 
-**Word-by-word:** यमाभ्यां (uncertain) · वन्दितो (praised) · हृष्टः (delighted) · सस्वजे (sa—he / that + svaje—or स्वञ्ज्) · तौ (the two / they) · ननन्द (rejoiced) · च (and) · ब्राह्मणप्रमुखान्सर्वान्भ्रातृभिः (brāhmaṇa—Brahmin + pra—forth- + mukhān—the beak of a bird + sarvān—all + bhrā—in comp. for भ्रू + tṛbhiḥ—a ray) · सह (with) · सङ्गतः (uncertain)
+**Word-by-word:** यमाभ्यां (instr. du. m. of यम — by the twins) · वन्दितः (pp. nom. sg. m. of √वन्द् — Greeted with reverence) · हृष्टः (pp. nom. sg. m. of √हृष् — the delighted hero) · सस्वजे (perf. 3 sg. middle of √स्वज् — embraced) · तौ (acc. du. m. of तद् — them) · ननन्द (perf. 3 sg. of √नन्द् — rejoiced) · च (indecl. — and) · ब्राह्मणप्रमुखान् (acc. pl. m. of ब्राह्मणप्रमुख — all the foremost brāhmaṇas) · सर्वान् (acc. pl. m. of सर्व — all) · भ्रातृभिः (instr. pl. m. of भ्रातृ — with his brothers) · सह (indecl. — united once more) · सङ्गतः (pp. nom. sg. m. of सङ्गत — united)
 
 **Imagery, sound & craft:** Sound and surface meet in brothers: “Greeted with reverence by the twins”.
 
@@ -127,7 +127,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** 1.246.27 brings the citizens forward on citizens — “All the sacred fords and sanctuaries”.
 
-**Word-by-word:** यथाह (ya—who / which + thā—aspirate of the preceding letter + ha—indeed) · मानयामास (mā—do not / may not + na—not + yā—who / which (f.) + mā—do not / may not + sa—he / that) · पौरजानपदानपि (paura—of Indra + jāna—birth + padān—foot / word + api—also / even) · तत्रस्थान्यनुयातानि (tatra—there + sthāny—in comp. for स्थानिन् + anu—after- + yā—who / which (f.) + tāni—those (n.)) · तीर्थान्यायतनानि (shrines and temples) · च (and)
+**Word-by-word:** यथाह (indecl. (यथा + आह) — as befitted each) · मानयामास (perf. 3 sg. of √मन् (caus.) — honoured) · पौरजानपदान् (acc. pl. m. of पौरजानपद — the citizens and country-folk) · अपि (indecl. — also) · तत्र (indecl. — there) · स्थानि (printed स्थान्य्, read स्थानि; nom. pl. n. of तत्रस्थ — situated there) · अनुयातानि (pp. nom. pl. n. of अनु + √या — visited) · तीर्थानि (acc. pl. n. of तीर्थ — sacred fords) · आयतनानि (acc. pl. n. of आयतन — sanctuaries) · च (indecl. — and)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — citizens in “All the sacred fords and sanctuaries”.
 
@@ -143,7 +143,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** the brothers moves brothers (1.246.28): “and everything he had duly accomplished”.
 
-**Word-by-word:** निवेदयामास (ni—down- + vai—indeed + dayā—compassion + mā—do not / may not + sa—he / that) · तदा (then) · राज्ञे (to the king) · सर्वं (all / everything) · स्वनुष्ठितम् (well observed) · भ्रातृभ्यश्चैव (uncertain) · सर्वेभ्यः (all) · कथयामास (told) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** निवेदयामास (perf. 3 sg. of √विद् (caus.) — reported) · तदा (indecl. — then) · राज्ञे (dat. sg. m. of राजन् — to the King) · सर्वं (acc. sg. n. of सर्व — everything) · स्वनुष्ठितं (pp. acc. sg. n. of स्व + अनु + √स्था — duly accomplished) · भ्रातृभ्यः (dat. pl. m. of भ्रातृ — to his brothers) · च (indecl. — and) · एव (indecl. — also) · सर्वेभ्यः (dat. pl. m. of सर्व — all) · कथयामास (perf. 3 sg. of √कथ् (caus.) — recounted) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** The concrete detail is brothers: “and everything he had duly accomplished”.
 
@@ -159,7 +159,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** The move at 1.246.29 is Yudhiṣṭhira's — “Hearing all of it, the great-souled”.
 
-**Word-by-word:** श्रुत्वा (having heard) · सर्वं (all / everything) · महाप्रज्ञो (uncertain) · धर्मराजो (‘king of justice’) · युधिष्ठिरः (Yudhiṣṭhira) · पुरस्तादेव (purastād—in comp. for °तात् + eva—even / just) · तेषां (of them) · तु (but / indeed) · पूजयामास (honoured) · चार्जुनम् (uncertain)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — Hearing) · सर्वं (acc. sg. n. of सर्व — all of it) · महाप्रज्ञः (nom. sg. m. of महाप्रज्ञ — the great-souled) · धर्मराजः (nom. sg. m. of धर्मराज — Dharma-King) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · पुरस्तात् (indecl. — in the presence) · एव (indecl. — of all) · तेषां (gen. pl. m. of तद् — those assembled) · तु (indecl. — indeed) · पूजयामास (perf. 3 sg. of √पूज् (caus.) — paid honour) · च (indecl. — and) · अर्जुनम् (acc. sg. m. of अर्जुन — to Arjuna)
 
 **Imagery, sound & craft:** What the eye lands on is dharma- and honour — “Hearing all of it, the great-souled”.
 
@@ -175,7 +175,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** At 1.246.30, Duly honoured — “Duly honoured by the Pāṇḍava king—himself” — and the turn falls on honour seat.
 
-**Word-by-word:** पाण्डवेन (Pāṇḍava) · यथाहं (yath—which / that + āhaṃ—said) · तु (but / indeed) · पूजाहेण (pūjā—honour + he—O! + ṇa—not) · सुपूजितः (highly honoured) · न्यविशच्याभ्यनुज्ञातो (uncertain) · राज्ञा (by the king) · तुष्टो (satisfied) · यशस्विना (beautiful)
+**Word-by-word:** पाण्डवेन (instr. sg. m. of पाण्डव — by the Pāṇḍava king) · यथार्हं (printed यथाहं, read यथार्हं; indecl. — as befits) · तु (indecl. — but) · पूजार्हेण (printed पूजाहेण, read पूजार्हेण; instr. sg. m. of पूजार्ह — worthy of all honour) · सुपूजितः (pp. nom. sg. m. of सु + √पूज् — duly honoured) · न्यविशत् (printed न्यविशच्य, read न्यविशत्; imperf. 3 sg. of नि + √विश् — took his seat) · अभ्यनुज्ञातः (printed ...ाभ्यनुज्ञातो, read अभ्यनुज्ञातः; pp. nom. sg. m. of अभि + अनु + √ज्ञा — with permission) · राज्ञा (instr. sg. m. of राजन् — of the King) · तुष्टः (pp. nom. sg. m. of √तुष् — gratified) · यशस्विना (instr. sg. m. of यशस्विन् — the illustrious)
 
 **Imagery, sound & craft:** “Duly honoured by the Pāṇḍava king—himself”: the visible furniture of the verse is honour and seat.
 
@@ -191,7 +191,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** Kṛṣṇa is the mover at 1.246.31: “That serene, ever-honourable Subhadrā, enhancer of”, which puts joy sister on the table.
 
-**Word-by-word:** तामदीनां (uncertain) · सुपूजाहां (supūj—clarifying well + āhāṃ—said) · सुभद्रां (Subhadrā) · प्रीतिवर्धिनीम् (prīti—joy / affection + vardhinīm—augmenting) · साक्षाच्छ्रियममन्यन्त (uncertain) · पार्थाः (Pārtha (Arjuna)) · कृष्णसहोदराम् (uncertain)
+**Word-by-word:** तां (acc. sg. f. of तद् — That) · अदीनां (acc. sg. f. of अदीना — serene) · सुपूजार्हां (printed सुपूजाहां, read सुपूजार्हां; acc. sg. f. of सुपूजार्ह — ever-honourable) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · प्रीतिवर्धिनीम् (acc. sg. f. of प्रीतिवर्धिनी — enhancer of joy) · साक्षात् (indecl. — in visible form) · श्रियम् (acc. sg. f. of श्री — the goddess Śrī) · अमन्यन्त (imperf. 3 pl. middle of √मन् — regarded) · पार्थाः (nom. pl. m. of पार्थ — the Pāṇḍavas) · कृष्णसहोदराम् (acc. sg. f. of कृष्णसहोदरा — sister of Kṛṣṇa)
 
 **Imagery, sound & craft:** The picture hangs on joy and sister, set down in “That serene, ever-honourable Subhadrā, enhancer of”.
 
@@ -207,7 +207,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** 1.246.32 has Subhadrā became conduct: “Through her own gracious conduct, Subhadrā”.
 
-**Word-by-word:** गुरूणां (uncertain) · श्वशुराणां (uncertain) · च (and) · देवराणां (uncertain) · तथैव (just so) · च (and) · सुभद्रा (Subhadrā) · स्वेन (a woman of one's own caste) · वृत्तेन (turned) · बभूव (was / became) · परमप्रिया (param—supreme + apriyā—a sort of skeat fish)
+**Word-by-word:** गुरूणां (gen. pl. m. of गुरु — her elders) · श्वशुराणां (gen. pl. m. of श्वशुर — her parents-in-law) · च (indecl. — and) · देवराणां (gen. pl. m. of देवर — her brothers-in-law) · तथैव (indecl. — alike) · च (indecl. — and) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · स्वेन (instr. sg. n. of स्व — her own) · वृत्तेन (instr. sg. n. of वृत्त — conduct) · बभूव (perf. 3 sg. of √भू — became) · परमप्रिया (nom. sg. f. of परमप्रिया — supremely dear)
 
 **Imagery, sound & craft:** Sound and surface meet in conduct: “Through her own gracious conduct, Subhadrā”.
 
@@ -223,7 +223,7 @@ The range opens at 1.246.21 with the citizens — multitudes of citizens beheld 
 
 **What happens:** The verse opens with Pāṇḍu in play — “Thereupon those great chariot-warriors, the sons” — before attention shifts to sons heart.
 
-**Word-by-word:** ततस्ते (tat—that + as—not- + te—they / your) · दृष्टमनसः (dṛṣṭa—seen + man—in comp. for 1. मद् + as—not- + aḥ—not-) · पाण्डवेया (id) · महारथाः (great chariot-warriors) · कुन्ती (Kuntī) · च (and) · परमप्रीता (exceedingly pleased) · कृष्णा (Kṛṣṇā) · च (and) · सततं (always) · तथा (so / thus)
+**Word-by-word:** ततः (indecl. — Thereupon) · ते (nom. pl. m. of तद् — those) · दृष्टमनसः (nom. pl. m. of दृष्टमनस् — glad of heart) · पाण्डवेयाः (nom. pl. m. of पाण्डवेय — the sons of Pāṇḍu) · महारथाः (nom. pl. m. of महारथ — great chariot-warriors) · कुन्ती (nom. sg. f. of कुन्ती — Kuntī) · च (indecl. — and) · परमप्रीता (nom. sg. f. of परमप्रीता — filled with supreme delight) · कृष्णा (nom. sg. f. of कृष्णा — Kṛṣṇā) · च (indecl. — too) · सततं (indecl. — constant) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — sons and heart in “Thereupon those great chariot-warriors, the sons”.
 

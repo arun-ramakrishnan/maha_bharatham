@@ -31,7 +31,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** Vaiśampāyana says the thing that matters, mind: “Thus addressed by his beloved Bhadrā”.
 
-**Word-by-word:** एवमुक्तस्ततः (uncertain) · पार्थः (Pārtha (Arjuna)) · प्रियया (dear) · भद्रया (with Subhadrā) · तदा (then) · गमनाय (for departure) · मतिं (thought) · चक्रे (made / did) · पार्थः (Pārtha (Arjuna)) · सत्यपराक्रमः (truly brave or mighty)
+**Word-by-word:** एवम् (indecl. — Thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · ततः (indecl. — then) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · प्रियया (instr. sg. f. of प्रिया — by his beloved) · भद्रया (instr. sg. f. of भद्रा — Bhadrā) · तदा (indecl. — then) · गमनाय (dat. sg. n. of गमन — to proceed) · मतिं (acc. sg. f. of मति — mind) · चक्रे (perf. 3 sg. middle of √कृ — made up) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · सत्यपराक्रमः (nom. sg. m. of सत्यपराक्रम — of unfailing prowess)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — mind in “Thus addressed by his beloved Bhadrā”.
 
@@ -47,7 +47,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** It is Arjuna who carries 1.245.22, on addressing smile: “Addressing his beloved with a smile”.
 
-**Word-by-word:** स्मितपूर्वं (‘preceded by a smile’) · तदाऽऽभाष्य (then + speaking) · परिष्वज्य (having embraced) · प्रियां (dear (f.)) · तदा (then) · उत्थाप्य (to be raised) · च (and) · पुनः (again) · पार्थो (Pārtha (nom.)) · याहि (go!) · याहीति (uncertain) · चाब्रवीत् (and said)
+**Word-by-word:** स्मितपूर्वं (indecl. (स्मितपूर्वम्) — with a smile) · तदा (indecl. — then) · आभाष्य (gerund of आ + √भाष् — addressing) · परिष्वज्य (gerund of परि + √स्वज् — embracing) · प्रियां (acc. sg. f. of प्रिया — his beloved) · तदा (indecl. — then) · उत्थाप्य (gerund (caus.) of उत् + √स्था — raising her up) · च (indecl. — and) · पुनः (indecl. — once more) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · याहि (imper. 2 sg. of √या — Drive on) · याहि (imper. 2 sg. of √या — drive on) · इति (indecl. — thus) · च (indecl. — and) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said)
 
 **Imagery, sound & craft:** The concrete detail is addressing and smile: “Addressing his beloved with a smile”.
 
@@ -63,7 +63,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** The verse opens with Subhadrā in play — “Thereupon Subhadrā, making haste, gathered the” — before attention shifts to thereupon making.
 
-**Word-by-word:** ततः (then / from that) · सुभद्रा (Subhadrā) · त्वरिता (hurried) · रस्मीन्संगृह्य (uncertain) · पाणिना (with the hand) · चोदयामास (cau—and + dayā—compassion + mā—do not / may not + sa—he / that) · जवनाऽ्शीघ्रमश्वान्कृतत्वरा (aja—a drove + vanā—forest + śīghram—quickly + aśvān—horses + kṛt—only ifc + atvarā—freedom from haste)
+**Word-by-word:** ततः (indecl. — Thereupon) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · त्वरिता (pp. nom. sg. f. of √त्वर् — making haste) · रस्मीन् (acc. pl. m. of रश्मि — the reins) · संगृह्य (gerund of सम् + √ग्रह् — gathered) · पाणिना (instr. sg. m. of पाणि — in her hand) · चोदयामास (perf. 3 sg. of √चुद् (caus.) — urged) · जवनान् (printed जवनाऽ, read जवनान्; acc. pl. m. of जवन — fleet) · शीघ्रम् (indecl. — swiftly) · अश्वान् (acc. pl. m. of अश्व — steeds) · कृतत्वरा (nom. sg. f. of कृतत्वरा — in urgent speed)
 
 **Imagery, sound & craft:** What the eye lands on is thereupon and making — “Thereupon Subhadrā, making haste, gathered the”.
 
@@ -79,7 +79,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** What moves at 1.245.24 is Arjuna with armour mind in hand: “Meanwhile, the Vṛṣṇi heroes, clad in”.
 
-**Word-by-word:** ततस्तु (then) · कृतसन्नाहा (kṛt—only ifc + as—not- + an—not- + na—not + hā—alas) · वृष्णिवीराः (vṛṣṇi—Vṛṣṇi + vīrāḥ—N. of the wife of Bharad-vāja) · समाहिताः (put or held together) · प्रत्यानयार्थं (uncertain) · पार्थस्य (of Pārtha) · जवनैस्तुरगोत्तमैः (uncertain)
+**Word-by-word:** ततः (indecl. — Meanwhile) · तु (indecl. — but) · कृतसन्नाहाः (nom. pl. m. of कृतसन्नाह — clad in armour) · वृष्णिवीराः (nom. pl. m. of वृष्णिवीर — the Vṛṣṇi heroes) · समाहिताः (pp. nom. pl. m. of सम् + आ + √धा — composed of mind) · प्रत्यानयार्थं (acc. sg. m. of प्रत्यानयार्थ — to bring back) · पार्थस्य (gen. sg. m. of पार्थ — Pārtha) · जवनैः (instr. pl. m. of जवन — swift) · तुरगोत्तमैः (instr. pl. m. of तुरगोत्तम — noble chargers)
 
 **Imagery, sound & craft:** “Meanwhile, the Vṛṣṇi heroes, clad in”: the visible furniture of the verse is armour and mind.
 
@@ -95,7 +95,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** “Reaching the royal highway, they beheld” — so 1.245.25 sets Arjuna and palace banners in motion.
 
-**Word-by-word:** राजमार्गमनुप्राप्ता (rāja—in comp. for 1. राजन् + mārga—a walk + manu—thinking + prāptā—reached) · दष्ट्ा (bitten) · पार्थस्य (of Pārtha) · विक्रमम् (going) · प्रासादपङ्गकिस्तम्भेषु (uncertain) · वेदिकासु (a seat) · ध्वजेषु (on the banners) · च (and)
+**Word-by-word:** राजमार्गम् (acc. sg. m. of राजमार्ग — the royal highway) · अनुप्राप्ताः (nom. pl. m. of अनु + प्र + √आप् — reaching) · दृष्ट्वा (printed दष्ट्ा, read दृष्ट्वा; gerund of √दृश् — beheld) · पार्थस्य (gen. sg. m. of पार्थ — Pārtha’s) · विक्रमम् (acc. sg. m. of विक्रम — prowess) · प्रासादपङ्क्तिस्तम्भेषु (printed प्रासादपङ्गकिस्तम्भेषु, read प्रासादपङ्क्तिस्तम्भेषु; loc. pl. m. of प्रासादपङ्क्तिस्तम्भ — upon the rows of palace pillars) · वेदिकासु (loc. pl. f. of वेदिका — upon the raised pavilions) · ध्वजेषु (loc. pl. m. of ध्वज — banners) · च (indecl. — and)
 
 **Imagery, sound & craft:** The picture hangs on palace and banners, set down in “Reaching the royal highway, they beheld”.
 
@@ -111,7 +111,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** Here Arjuna moves (arrows truth): “Beholding Arjuna’s arrows, the Yādavas were”.
 
-**Word-by-word:** अर्जुनस्य (Arjuna) · शरान्दृष्या (śarānd—arrows + ṛṣyā—ऋश्य or) · विस्मयं (wonder) · परमं (yes) · गताः (gone) · केशवस्य (Keśava (Kṛṣṇa)) · वचस्तथ्यं (vacas—word + tath—that + yaṃ—whom) · मन्यमानास्तु (man—in comp. for 1. मद् + yamān—whom + ās—toward- + tu—but / indeed) · यादवाः (the Yādavas)
+**Word-by-word:** अर्जुनस्य (gen. sg. m. of अर्जुन — Arjuna’s) · शरान् (acc. pl. m. of शर — arrows) · दृष्ट्वा (printed दृष्या, read दृष्ट्वा; gerund of √दृश् — beholding) · विस्मयं (acc. sg. m. of विस्मय — amazement) · परमं (acc. sg. m. of परम — utmost) · गताः (pp. nom. pl. m. of √गम् — were filled) · केशवस्य (gen. sg. m. of केशव — Keśava’s) · वचः (acc. sg. n. of वचस् — words) · तथ्यं (nom. sg. n. of तथ्य — truth) · मन्यमानाः (pres. part. middle nom. pl. m. of √मन् — recognizing) · तु (indecl. — but) · यादवाः (nom. pl. m. of यादव — the Yādavas)
 
 **Imagery, sound & craft:** Sound and surface meet in arrows and truth: “Beholding Arjuna’s arrows, the Yādavas were”.
 
@@ -127,7 +127,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** 1.245.27 brings Arjuna forward on passing beyond — “Passing beyond Mount Raivataka and hearing”.
 
-**Word-by-word:** अतीत्य (having passed) · तं (him / that) · रैवतकं (Mount Raivata) · श्रुत्वा (having heard) · तु (but / indeed) · विपृथोर्वचः (uncertain) · अर्जुनेन (Arjuna) · कृतं (done) · श्रुत्वा (having heard) · गन्तुकामास्तु (uncertain) · वृष्णयः (the Vṛṣṇis)
+**Word-by-word:** अतीत्य (gerund of अति + √इ — Passing beyond) · तं (acc. sg. m. of तद् — that) · रैवतकं (acc. sg. m. of रैवतक — Mount Raivataka) · श्रुत्वा (gerund of √श्रु — hearing) · तु (indecl. — and) · विपृथोः (gen. sg. m. of विपृथु — Vipṛthu’s) · वचः (acc. sg. n. of वचस् — account) · अर्जुनेन (instr. sg. m. of अर्जुन — by Arjuna) · कृतं (pp. acc. sg. n. of √कृ — accomplished) · श्रुत्वा (gerund of √श्रु — hearing) · गन्तुकामाः (nom. pl. m. of गन्तुकाम — eager to follow) · तु (indecl. — still) · वृष्णयः (nom. pl. m. of वृष्णि — the Vṛṣṇis)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — passing and beyond in “Passing beyond Mount Raivataka and hearing”.
 
@@ -143,7 +143,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** Arjuna turned learning travelled (1.245.28): “yet upon learning that Pārtha had”, and then meanwhile, passing beyond the city-parks and the broad Girivraja.
 
-**Word-by-word:** श्रुत्वा (having heard) · दीर्घं (long) · गतं (gone) · पार्थ (Pārtha (Arjuna)) · न्यवर्तन्त (uncertain) · महारथाः (great chariot-warriors) · पुरोद्यानमतिक्रम्य (purod—in comp. for पुरस् + yā—who / which (f.) + na—not + mati—thought + kramya—to be treated or attended medically) · विशालं (uncertain) · च (and) · गिरिन्रजम् (uncertain)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — learning) · दीर्घं (acc. sg. n. of दीर्घ — far away) · गतं (pp. acc. sg. m. of √गम् — travelled) · पार्थं (printed पार्थ, read पार्थं; acc. sg. m. of पार्थ — Pārtha) · न्यवर्तन्त (imperf. 3 pl. middle of नि + √वृत् — turned back) · महारथाः (nom. pl. m. of महारथ — great chariot-warriors) · पुरोद्यानम् (acc. sg. n. of पुरोद्यान — city-parks) · अतिक्रम्य (gerund of अति + √क्रम् — passing beyond) · विशालं (acc. sg. n. of विशाल — broad) · च (indecl. — and) · गिरिव्रजम् (printed गिरिन्रजम्, read गिरिव्रजम्; acc. sg. n. of गिरिव्रज — Girivraja)
 
 **Imagery, sound & craft:** The concrete detail is learning and travelled: “yet upon learning that Pārtha had”.
 
@@ -159,7 +159,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** The move at 1.245.29 is Arjuna's — “the slopes and Ujjayinī, as well”.
 
-**Word-by-word:** सानुमुद्धयिनीं (uncertain) · चैव (and indeed) · वनान्युपवनानि (vanāny—forests + upa—near- + vanā—forest + ni—down-) · च (and) · पुण्येष्वानर्तराष्ट्रेषु (uncertain) · वापीपद्मसरांसि (uncertain) · च (and)
+**Word-by-word:** सानुम् (acc. sg. m. of सानु — the slopes) · उज्जयिनीं (printed उद्धयिनीं, read उज्जयिनीं; acc. sg. f. of उज्जयिनी — Ujjayinī) · च (indecl. — and) · एव (indecl. — indeed) · वनानि (acc. pl. n. of वन — groves) · उपवनानि (acc. pl. n. of उपवन — pleasure-gardens) · च (indecl. — and) · पुण्येषु (loc. pl. n. of पुण्य — sacred) · आनर्तराष्ट्रेषु (loc. pl. n. of आनर्तराष्ट्र — realms of Ānarta) · वापीः (acc. pl. f. of वापी — step-wells) · पद्मसरांसि (acc. pl. n. of पद्मसरस् — lotus-ponds) · च (indecl. — and)
 
 **Imagery, sound & craft:** What the eye lands on is slopes and ujjayinī — “the slopes and Ujjayinī, as well”.
 
@@ -175,7 +175,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** At 1.245.30, Arjuna moves — “he reached the sacred ford of” — and the turn falls on mountain.
 
-**Word-by-word:** प्राप्य (having reached) · धेनुमतीतीर्थमश्वरोधसरः (dhenu—milch + mati—thought + tīrtham—ford / shrine + aśva—horse + rodhas—a bank + araḥ—v.l. for अरिन् below) · प्रति (against-) · प्रेक्षावर्तं (pre—forth- + kṣā—a field + vartaṃ—the urethra) · ततः (then / from that) · शैलम्बुदं (uncertain) · च (and) · नगोत्तमम् (uncertain)
+**Word-by-word:** प्राप्य (gerund of प्र + √आप् — he reached) · धेनुमतीतीर्थम् (acc. sg. n. of धेनुमतीतीर्थ — the sacred ford of Dhenumatī) · अश्वरोधसरः (acc. sg. n. of अश्वरोधसरस् — Lake Aśvarodha) · प्रति (indecl. — toward) · प्रेक्षावर्तं (acc. sg. m. of प्रेक्षावर्त — Mount Prekṣāvarta) · ततः (indecl. — and thence) · शैलाम्बुदम् (printed शैलम्बुदं, read शैलाम्बुदम्; acc. sg. m. of शैलाम्बुद — Mount Ambuda) · च (indecl. — and) · नगोत्तमम् (acc. sg. m. of नगोत्तम — the noble mountain)
 
 **Imagery, sound & craft:** “he reached the sacred ford of”: the visible furniture of the verse is mountain.
 
@@ -191,7 +191,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** Arjuna is the mover at 1.245.31: “Approaching the peak of Ārācchṛṅga, he”, which puts river on the table.
 
-**Word-by-word:** आराच्छङ्गमथासाद्य (uncertain) · तीर्णः (one who has crossed) · करवतीं (uncertain) · नदीम् (a roarer) · प्राप्य (having reached) · साल्वेयराष्ट्राणि (uncertain) · निषधानप्यतीत्य (uncertain) · च (and)
+**Word-by-word:** आराच्छृङ्गम् (printed आराच्छङ्गम्, read आराच्छृङ्गम्; acc. sg. m. of आराच्छृङ्ग — the peak of Ārācchṛṅga) · अथ (indecl. — then) · आसाद्य (gerund of आ + √सद् — Approaching) · तीर्णः (pp. nom. sg. m. of √तॄ — having crossed) · करवतीं (acc. sg. f. of करवती — the river Karavatī) · नदीम् (acc. sg. f. of नदी — river) · प्राप्य (gerund of प्र + √आप् — reached) · साल्वेयराष्ट्राणि (acc. pl. n. of साल्वेयराष्ट्र — the Sālveya territories) · निषधान् (acc. pl. m. of निषध — the Niṣadha lands) · अपि (indecl. — also) · अतीत्य (gerund of अति + √इ — passed beyond) · च (indecl. — and)
 
 **Imagery, sound & craft:** The picture hangs on river, set down in “Approaching the peak of Ārācchṛṅga, he”.
 
@@ -207,7 +207,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** 1.245.32 has Arjuna moves beholding devāpṛthupura: “Beholding Devāpṛthupura with composed vigilance on”.
 
-**Word-by-word:** देवापृथुपुरं (devā—Hibiscus Mutabilis or Marsilia Quadrifolia + pṛthu—Pṛthā + puraṃ—city) · पश्यन् (behold!) · सर्वतः (from all sides) · सुसमाहितः (composed) · तमतीत्य (tam—him / that + atītya—having passed) · महाबाहुर्देवारण्यमपश्यत (mahā—great + bāhur—arm + devā—Hibiscus Mutabilis or Marsilia Quadrifolia + raṇ—or रन् + yam—whom + apaśyata—saw)
+**Word-by-word:** देवापृथुपुरं (acc. sg. n. of देवापृथुपुर — Devāpṛthupura) · पश्यन् (pres. part. nom. sg. m. of √दृश् (पश्य) — Beholding) · सर्वतः (indecl. — on every side) · सुसमाहितः (pp. nom. sg. m. of सु + सम् + आ + √धा — with composed vigilance) · तम् (acc. sg. m. of तद् — it) · अतीत्य (gerund of अति + √इ — passing beyond) · महाबाहुः (nom. sg. m. of महाबाहु — the mighty-armed hero) · देवारण्यम् (acc. sg. n. of देवारण्य — Devāraṇya) · अपश्यत (imperf. 3 sg. of √दृश् (पश्य) — beheld)
 
 **Imagery, sound & craft:** Sound and surface meet in beholding and devāpṛthupura: “Beholding Devāpṛthupura with composed vigilance on”.
 
@@ -223,7 +223,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** The verse opens with the sages in play — “Then, crossing forests, rivers, mountains, and” — before attention shifts to sages honour.
 
-**Word-by-word:** पूजयामासुरायान्तं (uncertain) · देवारण्ये (divine grove) · महर्षयः (great seers) · स (he / that) · वनानि (forests) · नदीः (river) · शैलान् (N. of a nun) · गिरिप्रस्रवणानि (giri—loc. of 1. गि॑र् + pra—forth- + sravaṇā—streaming + ni—down-) · च (and)
+**Word-by-word:** पूजयामासुः (perf. 3 pl. of √पूज् (caus.) — paid honour) · आयान्तं (pres. part. acc. sg. m. of आ + √या — as he arrived) · देवारण्ये (loc. sg. n. of देवारण्य — in Devāraṇya) · महर्षयः (nom. pl. m. of महर्षि — the great sages) · स (nom. sg. m. of तद् — he) · वनानि (acc. pl. n. of वन — forests) · नदीः (acc. pl. f. of नदी — rivers) · शैलान् (acc. pl. m. of शैल — mountains) · गिरिप्रस्रवणानि (acc. pl. n. of गिरिप्रस्रवण — mountain-streams) · च (indecl. — and)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — sages and honour in “Then, crossing forests, rivers, mountains, and”.
 
@@ -239,7 +239,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** What moves at 1.245.34 is Kuru with country sorrow in hand: “Pārtha, with Subhadrā as his charioteer”.
 
-**Word-by-word:** अतीत्य (having passed) · च (and) · तदा (then) · पार्थः (Pārtha (Arjuna)) · सुभद्रासारथिस्तदा (su—well- + bha—aspirate of ब + drā—accord. to some in AV. xi + sārat—stretching out + his—for / indeed + tadā—then) · कौरवं (Kaurava) · विषयं (scope) · प्राप्य (having reached) · विशोकः (cessation of sorrow) · समपद्यत (happened / became)
+**Word-by-word:** अतीत्य (gerund of अति + √इ — crossing) · च (indecl. — and) · तदा (indecl. — then) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · सुभद्रासारथिः (nom. sg. m. of सुभद्रासारथि — with Subhadrā as his charioteer) · तदा (indecl. — then) · कौरवं (acc. sg. m. of कौरव — the Kuru) · विषयं (acc. sg. m. of विषय — country) · प्राप्य (gerund of प्र + √आप् — reached) · विशोकः (nom. sg. m. of विशोक — free from all sorrow) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — became)
 
 **Imagery, sound & craft:** The concrete detail is country and sorrow: “Pārtha, with Subhadrā as his charioteer”.
 
@@ -255,7 +255,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** “From afar, the mighty-armed Jiṣṇu—delighted with” — so 1.245.35 sets Arjuna and brothers waters in motion.
 
-**Word-by-word:** सोदर्याणां (of the brothers) · महाबाहुः (long-armed) · सिंहाशयमिवाशयम् (siṃ—g. चा दि + hā—alas + śayam—a place of rest or repose + ivā—like + śayam—a place of rest or repose) · दूरादुपवनोपेतं (uncertain) · समन्तात्सलिलावृतम् (uncertain)
+**Word-by-word:** सोदर्याणां (gen. pl. m. of सोदर्य — of his brothers) · महाबाहुः (nom. sg. m. of महाबाहु — the mighty-armed) · सिंहाशयम् (acc. sg. m. of सिंहाशय — a lion’s lair) · इव (indecl. — like) · आशयम् (acc. sg. m. of आशय — the abode) · दूरात् (indecl. (abl. of दूर) — From afar) · उपवनोपेतं (acc. sg. m. of उपवनोपेत — ringed with pleasure-groves) · समन्तात् (indecl. — on all sides) · सलिलावृतम् (acc. sg. m. of सलिलावृत — encircled by waters)
 
 **Imagery, sound & craft:** The likeness “like a lion’s lair, ringed with pleasure-groves and encircled on” fixes brothers and waters in the mind rather than stating it bare.
 
@@ -271,7 +271,7 @@ The range opens at 1.245.21 with Subhadrā — thus addressed by his beloved Bha
 
 **What happens:** Here Arjuna moves (city): “even that city free from all”.
 
-**Word-by-word:** भद्रया (with Subhadrā) · मुदितो (delighted) · जिष्णुर्दर्श (uncertain) · वृजिनं (crooked / evil) · पुरम् (city)
+**Word-by-word:** भद्रया (instr. sg. f. of भद्रा — with Bhadrā) · मुदितः (pp. nom. sg. m. of √मुद् — delighted) · जिष्णुः (nom. sg. m. of जिष्णु — Jiṣṇu) · ददर्श (printed दर्श, read ददर्श; perf. 3 sg. of √दृश् — saw) · वृजिनं (acc. sg. n. of वृजिन — free from all blemish) · पुरम् (acc. sg. n. of पुर — city)
 
 **Imagery, sound & craft:** “even that city free from all”: the visible furniture of the verse is city.
 

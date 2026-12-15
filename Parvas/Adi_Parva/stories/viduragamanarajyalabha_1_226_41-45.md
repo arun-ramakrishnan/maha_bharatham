@@ -31,7 +31,7 @@ The range opens at 1.226.41 with the verse — who protects us righteously like 
 
 **What happens:** the verse is the mover at 1.226.41: “who protects us righteously like his”, which puts kinsmen forest on the table.
 
-**Word-by-word:** यो (who) · नः (our / us) · स्वानिव (svā—a woman of one's own caste + niva—g. ब्राह्मणा दि) · दायादान्धमेण (dāyādān—id + dha—aspirate of the preceding letter + me—my / to me + ṇa—not) · परिरक्षति (parir—around- + akṣati—not crushed) · अद्य (today) · पाण्डुर्महाराजो (King Pāṇḍu) · वनादिव (vanā—forest + diva—heaven) · मनःप्रियम् (man—in comp. for 1. मद् + aḥ—not- + pri—forth- + yam—whom)
+**Word-by-word:** यः (nom. sg. m. of यद् — who) · नः (acc. pl. of अस्मद् — us) · स्वान् (acc. pl. m. of स्व — his own) · इव (indecl. — like) · दायादान् (acc. pl. m. — kinsmen) · धर्मेण (instr. sg. m. — righteously; printed धमेण) · परिरक्षति (pres. 3 sg. of परि-√रक्ष् — protects) · अद्य (indecl. — today) · पाण्डुः (nom. sg. m. — King Pāṇḍu) · महाराजः (nom. sg. m. — the great king) · वनात् (abl. sg. n. — from the forest) · इव (indecl. — as though; printed वनादिव) · मनःप्रियम् (acc. sg. n. — heart's desire: मनस् + प्रिय)
 
 **Imagery, sound & craft:** Pictured as “like his own kinsmen! Today King Pāṇḍu himself, as though”, the verse lets kinsmen and forest stand in for what is actually meant.
 
@@ -47,7 +47,7 @@ The range opens at 1.226.41 with the verse — who protects us righteously like 
 
 **What happens:** 1.226.42 has the verse moves joy: “having arrived eager to do us”.
 
-**Word-by-word:** आगतश्चैवमस्माकं (uncertain) · चिकीर्षन्नात्र (uncertain) · संशयः (doubt) · किं (what? / why?) · न्वद्य (uncertain) · सुकृतं (a good or righteous deed) · कर्म (deed) · सर्वेषां (of all) · नः (our / us) · प्रियं (dear) · परम् (supreme)
+**Word-by-word:** आगतः (nom. sg. m. pp. of आ-√गम् — having arrived; printed आगतश्चैवमस्माकं) · च (indecl. — and) · एवम् (indecl. — thus) · अस्माकम् (gen. pl. of अस्मद् — for us) · चिकीर्षन् (nom. sg. m. pres. part. desid. of √कृ — wishing to do) · न (indecl. — not) · अत्र (indecl. — here) · संशयः (nom. sg. m. — doubt) · किम् (nom. sg. n. of किम् — what) · नु (indecl. — indeed) · अद्य (indecl. — today) · सुकृतम् (nom. sg. n. — meritorious) · कर्म (nom. sg. n. of कर्मन् — deed) · सर्वेषाम् (gen. pl. m. — of all) · नः (gen. pl. of अस्मद् — of us) · प्रियम् (nom. sg. n. — dear) · परम् (nom. sg. n. — supreme)
 
 **Imagery, sound & craft:** “having arrived eager to do us”: the visible furniture of the verse is joy.
 
@@ -63,7 +63,7 @@ The range opens at 1.226.41 with the verse — who protects us righteously like 
 
 **What happens:** The verse opens with Kuntī in play — “that our heroic protectors, the sons” — before attention shifts to sons austerity.
 
-**Word-by-word:** यन्नः (yan—in comp. for यद् + naḥ—our / us) · कुन्तीसुता (son of Kuntī) · वीरा (N. of the wife of Bharad-vāja) · भर्तारः (bhar—aspirate of ब + tāraḥ—the pupil of the eye) · पुनरागताः (come back ag°) · यदि (if) · दत्तं (dat—often ifc + taṃ—him / that) · यदि (if) · हुतं (offered in fire) · यदि (if) · वाप्यस्ति (uncertain) · नस्तपः (nas—not + tapaḥ—austerity) · तेन (by him / thereby) · तिष्ठन्तु (standing) · नगरे (city) · पाण्डवाः (the Pāṇḍavas) · शरदां (autumn) · शतम् (hundred)
+**Word-by-word:** यत् (indecl. — since) · नः (gen. pl. of अस्मद् — our) · कुन्तीसुताः (nom. pl. m. — the sons of Kuntī) · वीराः (nom. pl. m. — heroic) · भर्तारः (nom. pl. m. of भर्तृ — protectors) · पुनरागताः (nom. pl. m. pp. of पुनर्-आ-√गम् — returned) · यदि (indecl. — if) · दत्तम् (nom. sg. n. pp. of √दा — given) · यदि (indecl. — if) · हुतम् (nom. sg. n. pp. of √हु — offered in sacrifice) · यदि (indecl. — if) · वा (indecl. — or) · अपि (indecl. — also; printed वाप्यस्ति) · अस्ति (pres. 3 sg. of √अस् — there is) · नः (gen. pl. of अस्मद् — our) · तपः (nom. sg. n. of तपस् — austerity) · तेन (instr. sg. n. of तद् — by that) · तिष्ठन्तु (imper. 3 pl. of √स्था — let them dwell) · नगरे (loc. sg. n. — in the city) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · शरदाम् (gen. pl. f. of शरद् — of autumns) · शतम् (acc. sg. n. — a hundred)
 
 **Imagery, sound & craft:** The picture hangs on sons and austerity, set down in “that our heroic protectors, the sons”.
 
@@ -79,7 +79,7 @@ The range opens at 1.226.41 with the verse — who protects us righteously like 
 
 **What happens:** What moves at 1.226.44 is Dhṛtarāṣṭra with bowed feet in hand: “Then they bowed at the feet”.
 
-**Word-by-word:** ततस्ते (tat—that + as—not- + te—they / your) · धृतराष्ट्रस्य (of Dhṛtarāṣṭra) · भीष्मस्य (terrible) · च (and) · महात्मनः (of the great soul) · अन्येषां (uncertain) · च (and) · तदर्हाणां (uncertain) · चक्रुः (= °क्र॑ ‘a wheel’) · पादाभिवन्दनम् (pād—also ifc + ābhi—empty + vanda—praising + nam—not)
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. of तद् — they) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · भीष्मस्य (gen. sg. m. — of Bhīṣma) · च (indecl. — and) · महात्मनः (gen. sg. m. — great-souled) · अन्येषाम् (gen. pl. m. — of others) · च (indecl. — and) · तदर्हाणाम् (gen. pl. m. — of those worthy of reverence: तद् + अर्ह) · चक्रुः (perf. 3 pl. of √कृ — did) · पादाभिवन्दनम् (acc. sg. n. — bowing at the feet: पाद + अभिवन्दन)
 
 **Imagery, sound & craft:** Sound and surface meet in bowed and feet: “Then they bowed at the feet”.
 
@@ -95,7 +95,7 @@ The range opens at 1.226.41 with the verse — who protects us righteously like 
 
 **What happens:** “Asked after their welfare by the” — so 1.226.45 sets Dhṛtarāṣṭra and city in motion.
 
-**Word-by-word:** पृष्टास्तु (uncertain) · कुशलप्रश्नं (uncertain) · सर्वेण (sarve—all + ṇa—not) · नगरेण (na—not + gare—swallowing + ṇa—not) · ते (they / your) · समाविशन्त (uncertain) · वेश्मानि (veśmā—in comp. for वेश्मन् + ni—down-) · धृतराष्ट्रस्य (of Dhṛtarāṣṭra) · शासनात् (by the order)
+**Word-by-word:** पृष्टाः (nom. pl. m. pp. of √प्रच्छ् — asked) · तु (indecl. — but) · कुशलप्रश्नम् (acc. sg. m. — the inquiry of welfare: कुशल + प्रश्न) · सर्वेण (instr. sg. n. — by the entire) · नगरेण (instr. sg. n. — city) · ते (nom. pl. m. of तद् — they) · समाविशन्त (pres. 3 pl. of सम्-आ-√विश् — entered) · वेश्मानि (acc. pl. n. — mansions) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · शासनात् (abl. sg. n. — at the command)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — city in “Asked after their welfare by the”.
 

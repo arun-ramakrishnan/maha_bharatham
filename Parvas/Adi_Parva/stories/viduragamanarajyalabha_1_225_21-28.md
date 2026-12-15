@@ -18,7 +18,7 @@ Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dh�
 
 **What happens:** The verse follows Droṇa into the court’s recognition of royal birth, letting “the greatly wise Droṇa” mark the shift.
 
-**Word-by-word:** **द्रोणः** — Droṇa · **प्रियसखस्तव** — loving one's friends (secure stem under the printed inflection) · **त्वां** — you (accusative) · **कुशलं** — welfare; well-being; skill
+**Word-by-word:** भारद्वाजः (nom. sg. m. — the son of Bharadvāja; printed भारद्धाजो) · महाप्राज्ञः (nom. sg. m. — the greatly wise one) · द्रोणः (nom. sg. m. — Droṇa) · प्रियसखः (nom. sg. m. — dear friend) · तव (gen. sg. of युष्मद् — your) · समाश्लेषम् (acc. sg. m. — an embrace) · उपेत्य (gerund of upa-√i — having approached) · त्वाम् (acc. sg. of युष्मद् — you) · कुशलम् (acc. sg. n. — welfare) · परिपृच्छति (pres. 3 sg. of परि-√प्रच्छ् — asks after)
 
 **Imagery, sound & craft:** royal feast is the emblem; the listening assembly is the setting.
 
@@ -34,7 +34,7 @@ Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dh�
 
 **What happens:** The range narrows to the court’s recognition of royal birth; Dhṛtarāṣṭra supplies the action.
 
-**Word-by-word:** **धृतराष्ट्र्च** — Dhṛtarाष्ट्र (secure stem under the printed inflection) · **पाञ्चाल्य** — O Pāñcālī · **त्वया** — by you · **मन्यतेत्मानं** — thinking one's self to be, passing for, appearing as (secure stem under the printed inflection) · **तथा** — thus; in that way · **सर्वेऽपि** — all (after sandhi split)
+**Word-by-word:** धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra; printed धृतराष्ट्र्च) · च (indecl. — and) · पाञ्चाल्य (voc. sg. m. — O Pañcālya) · त्वया (instr. sg. of युष्मद् — with you) · संबन्धम् (acc. sg. m. — alliance) · ईयिवान् (perf. part. nom. sg. m. of √इ — having entered; printed एयिवान्) · कृतार्थम् (acc. sg. m. — as fulfilled in his aim: कृत + अर्थ) · मन्यते (pres. 3 sg. mid. of √मन् — deems) · आत्मानम् (acc. sg. m. of आत्मन् — himself; printed मन्यतेत्मानं) · तथा (indecl. — likewise) · सर्वे (nom. pl. m. — all) · अपि (indecl. — also; printed सर्वेऽपि) · कौरवाः (nom. pl. m. — the Kauravas)
 
 **Imagery, sound & craft:** The central image is faces reading conduct; the listening assembly frames it for the court.
 
@@ -50,7 +50,7 @@ Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dh�
 
 **What happens:** Drupada occupies the foreground while the court’s recognition of royal birth supplies the pressure.
 
-**Word-by-word:** **न** — not/no · **तथा** — thus; in that way · **मता** — मतं-ग etc. See under √ मन् , p. 783, col. 1 (secure stem under the printed inflection) · **यथा** — as; just as · **संबन्धकं** — = स-बन्ध above (secure stem under the printed inflection) · **त्वया** — by you · **सह** — with
+**Word-by-word:** न (indecl. — not) · तथा (indecl. — so) · राज्यसंप्राप्तिः (nom. sg. f. — attainment of a kingdom: राज्य + संप्राप्ति) · तेषाम् (gen. pl. m. of तद् — to them) · प्रीतिकरी (nom. sg. f. — pleasing: प्रीति + करी) · मता (nom. sg. f. pp. of √मन् — deemed) · यथा (indecl. — as) · संबन्धकम् (acc. sg. m. — alliance; printed संबन्धकं) · प्राप्य (gerund of प्र-√आप् — gaining) · यज्ञसेन (voc. sg. m. — O Yajñasena) · त्वया (instr. sg. of युष्मद् — with you) · सह (indecl. — with)
 
 **Imagery, sound & craft:** The image-field is carried by faces reading conduct; the listening assembly surrounds it with atmosphere.
 
@@ -66,7 +66,7 @@ Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dh�
 
 **What happens:** The range’s larger problem reaches Drupada’s court as the court’s recognition of royal birth.
 
-**Word-by-word:** **तु** — but · **भवान्प्रस्थापयतु** — in before द् for भवत् (secure stem under the printed inflection) · **पाण्डवान्** — a son or descendant of Pāṇḍu or a partisan of the Pāṇḍava s (secure stem under the printed inflection) · **द्रष्टं** — to some in ‘that which is free’, व्र॑ (secure stem under the printed inflection) · **हि** — for; indeed · **पाण्डुपुत्रांश्च** — a son of Pāṇḍu , any one of the Pāṇḍava princes (secure stem under the printed inflection) · **त्वरन्ति** — only ind. hastily (inflected form) · **कुरवो** — O Kurus; Kurus
+**Word-by-word:** एतत् (acc. sg. n. of एतत् — this) · हि (indecl. — for; printed एतद्धि) · विदित्वा (gerund of √विद् — knowing; printed हिदित्वा) · तु (indecl. — but) · भवान् (nom. sg. m. of भवत् — Your Majesty) · प्रस्थापयतु (imper. caus. 3 sg. of प्र-√स्था — let send forth) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · द्रष्टुम् (infinitive of √दृश् — to behold; printed द्रष्टं) · हि (indecl. — for) · पाण्डुपुत्रान् (acc. pl. m. — the sons of Pāṇḍu; printed पाण्डुपुत्रांश्च) · च (indecl. — and) · त्वरन्ति (pres. 3 pl. of √त्वर् — are eager) · कुरवः (nom. pl. m. — the Kurus) · भृशम् (indecl. — exceedingly)
 
 **Imagery, sound & craft:** The verse lets faces reading conduct absorb the action and the listening assembly witness it.
 
@@ -82,7 +82,7 @@ Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dh�
 
 **What happens:** The verse’s concrete step is the court’s recognition of royal birth, set in motion by Kuntī/Pṛthā.
 
-**Word-by-word:** **चापि** — and also · **द्रष्ट्रं** — to some in ‘that which is free’, व्र॑ (secure stem under the printed inflection) · **भविष्यन्ति** — they will be · **तथा** — thus; in that way · **पृथा** — Pṛthā/Kuntī
+**Word-by-word:** विप्रोषिताः (nom. pl. m. pp. of वि-प्र-√वस् — having dwelt abroad) · दीर्घकालम् (acc. sg. m. — for a long time: दीर्घ + काल) · एते (nom. pl. m. of एतद् — these) · च (indecl. — and) · अपि (indecl. — also) · नरर्षभाः (nom. pl. m. — bulls among men: नर + ऋषभ; printed नर्षभाः) · उत्सुकाः (nom. pl. m. — eager) · नगरम् (acc. sg. n. — city) · द्रष्टुम् (infinitive of √दृश् — to see; printed द्रष्ट्रं) · भविष्यन्ति (fut. 3 pl. of √भू — will be) · तथा (indecl. — likewise) · पृथा (nom. sg. f. — Pṛthā)
 
 **Imagery, sound & craft:** the fortified city dominates the foreground, and a bull’s strength broadens the scene.
 
@@ -98,7 +98,7 @@ Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dh�
 
 **What happens:** The scene changes by making Draupadī/Kṛṣṇā answer the court’s recognition of royal birth.
 
-**Word-by-word:** **कृष्णामपि** — Kṛṣṇā/Draupadī; also dark one (secure stem under the printed inflection) · **च** — and · **पाञ्चालीं** — Pāñcālī; Draupadī · **कुरुवरस्त्रियः** — Kuru; do! (secure stem under the printed inflection) · **द्रष्टरकामाः** — to some in ‘that which is free’, व्र॑ (secure stem under the printed inflection) · **पुरं** — city; fortress · **नः** — to/for us; our
+**Word-by-word:** कृष्णाम् (acc. sg. f. — Kṛṣṇā) · अपि (indecl. — too) · च (indecl. — and) · पाञ्चालीम् (acc. sg. f. — the Pāñcālī) · सर्वाः (nom. pl. f. — all) · कुरुवरस्त्रियः (nom. pl. f. — noble ladies of the Kurus: कुरु + वर + स्त्री) · द्रष्टुकामाः (nom. pl. f. — desiring to see: द्रष्टुम् + काम; printed द्रष्टरकामाः) · प्रतीक्षन्ते (pres. 3 pl. mid. of प्रति-√ईक्ष् — wait) · पुरम् (nom. sg. n. — the city) · च (indecl. — and) · विषयाः (nom. pl. m. — realms) · च (indecl. — and) · नः (gen. pl. of अस्मद् — our)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting the fortified city imply the listening assembly.
 
@@ -114,7 +114,7 @@ Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dh�
 
 **What happens:** The frame tightens around the aftermath of defeat and withdrawal as the returning parties acts.
 
-**Word-by-word:** **स** — he; that · **भवान्पाण्डुपुत्राणामाज्ञापयतु** — in before द् for भवत् (secure stem under the printed inflection) · **मा** — do not · **मतं** — opinion; thought; approved · **मम** — of me; my
+**Word-by-word:** सः (nom. sg. m. of तद् — therefore he) · भवान् (nom. sg. m. of भवत् — Your Majesty) · पाण्डुपुत्राणाम् (gen. pl. m. — of the sons of Pāṇḍu) · आज्ञापयतु (imper. 3 sg. caus. of आ-√ज्ञा — let grant leave) · मा (indecl. — not) · चिरम् (indecl. — delay) · गमनम् (acc. sg. n. — for departure) · सहदाराणाम् (gen. pl. m. — with their wife: सह + दार) · एतत् (nom. sg. n. of एतत् — this) · अत्र (indecl. — herein) · मतम् (nom. sg. n. pp. of √मन् — counsel) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** roads back from the field carries the verse’s pressure, while the listening assembly keeps it public.
 
@@ -130,7 +130,7 @@ Vidura reports that Droṣa also asks after Drupada’s well-being. He says Dh�
 
 **What happens:** Kuntī/Pṛthā becomes the instrument through which the mythic or royal precedent advances.
 
-**Word-by-word:** **त्वया** — by you · **महात्मसु** — ‘high-souled’, magnanimous, having a gr° or noble nature, high-minded, noble (secure stem under the printed inflection) · **ततोऽहं** — then I · **धृतराष्ट्रस्य** — of Dhṛtarाष्ट्र · **कौन्तेयाः** — Kuntī , of Yudhiṣṭhira , Bhīma-sena , and Arjuna (secure stem under the printed inflection) · **कुन्ती** — Kuntी · **च** — and · **सह** — with
+**Word-by-word:** निसृष्टेषु (loc. pl. m. pp. of निस्-√सृज् — given leave) · त्वया (instr. sg. of युष्मद् — by you) · राजन् (voc. sg. m. of राजन् — O king) · पाण्डवेषु (loc. pl. m. — when the Pāṇḍavas) · महात्मसु (loc. pl. m. — great-souled) · ततः (indecl. — then) · अहम् (nom. sg. of अस्मद् — I) · प्रेषयिष्यामि (fut. 1 sg. caus. of प्र-√इष् — shall send) · धृतराष्ट्रस्य (gen. sg. m. — to Dhṛtarāṣṭra) · शीघ्रगान् (acc. pl. m. — swift messengers: शीघ्र + ग) · आगमिष्यन्ति (fut. 3 pl. of आ-√गम् — will come) · कौन्तेयाः (nom. pl. m. — the Kaunteyas) · कुन्ती (nom. sg. f. — Kuntī) · च (indecl. — and) · सह (indecl. — with) · कृष्णया (instr. sg. f. — with Kṛṣṇā)
 
 **Imagery, sound & craft:** the palace halls and royal feast give the verse its visible grain; “Once the great-souled Pāṇḍavas have been given leave” places them in relation.
 

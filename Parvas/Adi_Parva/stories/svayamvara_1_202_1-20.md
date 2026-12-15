@@ -19,7 +19,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** 1.202.1 turns on Vaiśampāyana's words: “Those youthful kings, decked with ornaments and earrings …” in the assembly
 
-**Word-by-word:** तेऽलङ्गताः (… + limb / body (partial compound) + they (f.)) · कुण्डलिनो (with earrings) · युवानः (youth + our / us) · परस्परं (supreme / other (nom. sg.) + supreme) · स्पर्धमाना (competing) · नरेन्द्राः (the kings) · अस्त्रं (weapon (acc. sg.)) · बलं (strength) · चात्मनि (and in himself) · मन्यमानाः (thinking) · सर्वे (all) · समुत्पेतुरुदायुधास्ते (uncertain)
+**Word-by-word:** ते (nom. pl. m. — they) · अलङ्गताः (printed अलङ्गताः, read अलंकृताः; pp. nom. pl. m. of √अलंकृ — adorned) · कुण्डलिनो (nom. pl. m. — with earrings) · युवानः (nom. pl. m. — youthful) · परस्परं (indecl. — mutually) · स्पर्धमाना (read स्पर्धमानाः; pres. part. nom. pl. m. of √स्पर्ध — vying) · नरेन्द्राः (nom. pl. m. — the kings) · अस्त्रं (acc. sg. n. — weapon) · बलं (acc. sg. n. — strength) · च (indecl. — and) · आत्मनि (loc. sg. m. — in himself) · मन्यमानाः (pres. part. nom. pl. m. of √मन् — considering) · सर्वे (nom. pl. m. — all) · समुत्पेतुः (perfect 3 pl. of √पत् — sprang up) · उदायुधाः (nom. pl. m. — with weapons raised) · ते (nom. pl. m. — they)
 
 **Imagery, sound & craft:** The line “Those youthful kings, decked with ornaments and earrings” gives 1.202.1 its picture — the weight falls on ‘youthful’
 
@@ -35,7 +35,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** In 1.202.2 The narrative continues, and the line runs “Flushed with pride in their beauty, valour, lineage …”
 
-**Word-by-word:** रूपेण (by form) · वीरयेण (hero + … (partial compound)) · कुलेन (family (instr. sg.)) · चैव (and indeed) · शीलेन (by virtue) · वित्तेन (… + by him / thereby (partial compound)) · च (and) · यौवनेन (who / which (nom. sg.) + in the forest + not) · समिद्धदर्पा (with blazing pride) · मदवेगभिन्ना (excited by the rush of passion) · मत्ता (intoxicated) · यथा (as) · हैमवता (of the Himālaya) · गजेन्द्राः (elephant-bulls)
+**Word-by-word:** रूपेण (instr. sg. n. — by beauty) · वीरयेण (printed वीरयेण, read वीर्येण; instr. sg. n. — by valour) · कुलेन (instr. sg. n. — by lineage) · च (indecl. — and) · एव (indecl. — also) · शीलेन (instr. sg. n. — by character) · वित्तेन (instr. sg. n. — by wealth) · च (indecl. — and) · यौवनेन (instr. sg. n. — by youth) · समिद्धदर्पा (read समिद्धदर्पाः; nom. pl. m. — with blazing pride) · मदवेगभिन्ना (read मदवेगभिन्नाः; nom. pl. m. — excited by the surge of passion) · मत्ता (read मत्ताः; nom. pl. m. — intoxicated) · यथा (indecl. — like) · हैमवता (printed हैमवता, read हैमवताः; nom. pl. m. — Himālayan) · गजेन्द्राः (nom. pl. m. — elephant-bulls)
 
 **Imagery, sound & craft:** The picture at 1.202.2 is built from “Flushed with pride in their beauty, valour, lineage” — the weight falls on ‘flushed’
 
@@ -51,7 +51,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** 1.202.3 records The narrative continues in the assembly — “Glancing at one another in rivalry, their limbs …”
 
-**Word-by-word:** परस्परं (supreme / other (nom. sg.) + supreme) · स्पर्थया (with rivalry) · प्रेक्षमाणाः (looking on) · सङ्कल्पजेनाभिपरिप्युताङ्गाः (limbs overcome by desire-born longing) · कृष्णा (Kṛṣṇā (Draupadī)) · ममैवेत्यभिभाषमाणा (my + … (partial compound)) · नृपाः (king (nom./acc. pl.)) · समुत्पेतुरथासनेभ्यः (they sprang up from their seats)
+**Word-by-word:** परस्परं (indecl. — mutually) · स्पर्थया (printed स्पर्थया, read स्पर्धया; instr. sg. f. — with rivalry) · प्रेक्षमाणाः (pres. part. nom. pl. m. of √ईक्ष् — looking on) · सङ्कल्पजेनाभिपरिप्युताङ्गाः (nom. pl. m. — with limbs overwhelmed by mind-born desire) · कृष्णा (nom. sg. f. — Kṛṣṇā (Draupadī)) · मम (gen. sg. — mine) · एव (indecl. — alone) · इति (indecl. — thus) · अभिभाषमाणा (read अभिभाषमाणाः; pres. part. nom. pl. m. of √भाष् — declaring) · नृपाः (nom. pl. m. — kings) · समुत्पेतुः (perfect 3 pl. of √पत् — sprang up) · अथ (indecl. — then) · आसनेभ्यः (abl. pl. n. — from their seats)
 
 **Imagery, sound & craft:** Sound and sight meet in “Glancing at one another in rivalry, their limbs” (1.202.3): the weight falls on ‘glancing’
 
@@ -67,7 +67,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** The narrative takes the scene at 1.202.4: “Assembled in the arena and eager to win …”
 
-**Word-by-word:** ते (they / your) · क्षत्रिया (kṣatriya (nom. sg. f. / instr.)) · रङ्गगताः (gone to the arena) · समेता (assembled) · जिगीषमाणा (desiring victory) · द्रुपदात्मजां (Drupada's daughter) · ताम् (her / that) · चकाशिरे (they shone) · पर्वतराजकन्यामुमां (… + maiden (partial compound) + me) · यथा (as) · देवगणाः (god + … (partial compound)) · समेताः (assembled (nom. sg.))
+**Word-by-word:** ते (nom. pl. m. — those) · क्षत्रिया (read क्षत्रियाः; nom. pl. m. — Kṣatriyas) · रङ्गगताः (nom. pl. m. — gone to the arena) · समेता (read समेताः; nom. pl. m. — assembled) · जिगीषमाणा (read जिगीषमाणाः; pres. part. nom. pl. m. of √जि — desiring victory) · द्रुपदात्मजां (acc. sg. f. — Drupada’s daughter) · ताम् (acc. sg. f. — her) · चकाशिरे (perfect 3 pl. of √काश् — shone) · पर्वतराजकन्याम् (acc. sg. f. — daughter of the mountain-king) · उमाम् (acc. sg. f. — Umā) · यथा (indecl. — like) · देवगणाः (nom. pl. m. — hosts of gods) · समेताः (nom. pl. m. — assembled)
 
 **Imagery, sound & craft:** Imagery in 1.202.4: “Assembled in the arena and eager to win” — the weight falls on ‘assembled’
 
@@ -83,7 +83,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** At 1.202.5 the scene moves when The narrative continues in the assembly: “Their bodies pierced by the arrows of Kandarpa …”
 
-**Word-by-word:** कन्दर्पबाणाभिनिपीडिताङ्गां (limbs tormented by Kāma's arrows) · कृष्णागतैस्ते (Kṛṣṇā (Draupadī) + gone + … (partial compound)) · हृदयैरनरेन्द्राः (heart + … (partial compound) + the kings) · रङ्गावतीर्णा (descended into the arena) · द्रुपदात्मजार्थं (for Drupada's daughter) · द्वेषं (hatred) · प्रचक्रुः (they conceived) · सुहृदोऽपि (even friends) · तत्र (there)
+**Word-by-word:** कन्दर्पबाणाभिनिपीडिताङ्गां (printed कन्दर्पबाणाभिनिपीडिताङ्गां, read कन्दर्पबाणाभिनिपीडिताङ्गाः; nom. pl. m. — with limbs tormented by Kāma’s arrows) · कृष्णागतैः (instr. pl. n. — fixed on Kṛṣṇā) · ते (nom. pl. m. — those) · हृदयैः (instr. pl. n. — with hearts) · अनरेन्द्राः (nom. pl. m. — the kings) · रङ्गावतीर्णा (read रङ्गावतीर्णाः; nom. pl. m. — descended into the arena) · द्रुपदात्मजार्थं (indecl. — for Drupada’s daughter) · द्वेषं (acc. sg. m. — hatred) · प्रचक्रुः (perfect 3 pl. of √कृ — conceived) · सुहृदः (acc. pl. m. — friends) · अपि (indecl. — even) · तत्र (indecl. — there)
 
 **Imagery, sound & craft:** Sound and sight meet in “Their bodies pierced by the arrows of Kandarpa” (1.202.5): the weight falls on ‘bodies’
 
@@ -99,7 +99,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** Here (1.202.6) The narrative continues: “Then hosts of gods arrived in aerial chariots—Rudras …”
 
-**Word-by-word:** अथाययुर्देवगणा (then the hosts of gods came) · विमानै (apart / very + do not / may not + not (loc. sg.)) · रुद्रादित्या (Rudras and Ādityas) · वसवोऽथाश्विनौ (the Vasus and the Aśvins) · च (and) · साध्याश्च (and the Sādhyas) · सर्वे (all) · मरुतस्तथैव (… + now / then (partial compound) + like) · यमं (whom (acc. sg.)) · पुरस्कृत्य (city + … (partial compound) + who / which) · धनेश्वरं (in wealth + … (partial compound)) · च (and)
+**Word-by-word:** अथ (indecl. — then) · आययुः (perfect 3 pl. of √या — arrived) · देवगणाः (nom. pl. m. — hosts of gods) · विमानै (read विमानैः; instr. pl. n. — in aerial chariots) · रुद्रादित्या (read रुद्रादित्याः; nom. pl. m. — Rudras and Ādityas) · वसवः (nom. pl. m. — Vasus) · अथ (indecl. — and) · अश्विनौ (nom. du. m. — the Aśvins) · च (indecl. — and) · साध्याः (nom. pl. m. — Sādhyas) · च (indecl. — and) · सर्वे (nom. pl. m. — all) · मरुतः (nom. pl. m. — Maruts) · तथैव (indecl. — as well) · यमं (acc. sg. m. — Yama) · पुरस्कृत्य (gerund of √कृ — having put in front) · धनेश्वरं (acc. sg. m. — the Lord of Wealth) · च (indecl. — and)
 
 **Imagery, sound & craft:** The line “Then hosts of gods arrived in aerial chariots—Rudras” gives 1.202.6 its picture — the weight falls on ‘arrived’
 
@@ -115,7 +115,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** Here (1.202.7) The narrative continues: “Daityas, Suparṇas, and great Nāgas, divine sages, Guhyakas …”
 
-**Word-by-word:** दैत्याः (the Daityas) · सुपर्णाश्च (and the Suparṇas) · महोरगाश्च (and the great serpents) · देवर्षयो (god + … (partial compound) + who) · गुह्यकाश्चारणाश्च (the Guhyakas and Cāraṇas) · विश्वावसुर्नारदपर्वतौ (Viśvāvasu, Nārada and Parvata) · च (and) · गन्धर्वमुख्याः (the chief Gandharvas) · सहाप्सरोभिः (with the Apsarases)
+**Word-by-word:** दैत्याः (nom. pl. m. — the Daityas) · सुपर्णाः (nom. pl. m. — Suparṇas) · च (indecl. — and) · महोरगाः (nom. pl. m. — great serpents) · च (indecl. — and) · देवर्षयो (read देवर्षयः; nom. pl. m. — divine sages) · गुह्यकाः (nom. pl. m. — Guhyakas) · चारणाः (nom. pl. m. — Cāraṇas) · च (indecl. — and) · विश्वावसुः (nom. sg. m. — Viśvāvasu) · नारदपर्वतौ (nom. du. m. — Nārada and Parvata) · च (indecl. — and) · गन्धर्वमुख्याः (nom. pl. m. — the chief Gandharvas) · सह (indecl. — with) · अप्सरोभिः (instr. pl. f. — the Apsarases)
 
 **Imagery, sound & craft:** 1.202.7 turns on the figure “Daityas, Suparṇas, and great Nāgas, divine sages, Guhyakas”; the weight falls on ‘daityas’
 
@@ -131,7 +131,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** At 1.202.8 the narrative presses on The narrative: “There Halāyudha, Janārdana, and the Vṛṣṇis and Andhakas …”
 
-**Word-by-word:** हलायुधस्तत्र (… + weapon (partial compound) + … + here (partial compound)) · जनार्दनश्च (and Janārdana) · वृष्ण्यन्धकाश्चैव (… + and indeed (partial compound)) · यथाप्रधानम् (as + … (partial compound)) · प्रेक्षां (uncertain) · स्म (indeed (past marker)) · चक्र्यदुपुङ्गवास्ते (uncertain) · स्थिताश्च (uncertain) · कृष्णस्य (Kṛṣṇa (gen. sg.)) · मते (uncertain) · महान्तः (great + … (partial compound))
+**Word-by-word:** हलायुधः (nom. sg. m. — Halāyudha) · तत्र (indecl. — there) · जनार्दनः (nom. sg. m. — Janārdana) · च (indecl. — and) · वृष्ण्यन्धकाः (nom. pl. m. — the Vṛṣṇis and Andhakas) · च (indecl. — and) · एव (indecl. — also) · यथाप्रधानम् (indecl. — in order of rank) · प्रेक्षां (acc. sg. f. — spectacle) · स्म (indecl. — past particle) · चक्र्यदुपुङ्गवाः (nom. pl. m. — Yadu bulls) · ते (nom. pl. m. — those) · स्थिताः (pp. nom. pl. m. of √स्था — abiding) · च (indecl. — and) · कृष्णस्य (gen. sg. m. — of Kṛṣṇa) · मते (loc. sg. n. — in the counsel) · महान्तः (nom. pl. m. — the great)
 
 **Imagery, sound & craft:** The verse paints “There Halāyudha, Janārdana, and the Vṛṣṇis and Andhakas” (1.202.8) — the weight falls on ‘halāyudha’
 
@@ -147,7 +147,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** At 1.202.9 the narrative presses on The narrative: “Beholding those five who had the form of …”
 
-**Word-by-word:** दरष्टा (uncertain) · तु (but / indeed) · तान्मत्तगजेन्द्रूपान्पञ्चाभिपद्मानिव (uncertain) · वारणेन्द्रान् (or + in battle + … (partial compound)) · भस्मावृताङ्गानिव (uncertain) · हव्यवाहान् (uncertain) · कृष्णः (Kṛṣṇa) · प्रदध्यौ (uncertain) · यदुवीरमुख्यः (uncertain)
+**Word-by-word:** दरष्टा (printed दरष्टा, read द्रष्टा; nom. sg. m. — beholding) · तु (indecl. — but) · तान् (acc. pl. m. — those) · मत्तगजेन्द्ररूपान् (printed मत्तगजेन्द्रूपान्, read मत्तगजेन्द्ररूपान्; acc. pl. m. — having the form of rutting lordly elephants) · पञ्च (indecl. — five) · अभिपद्मान् (acc. pl. m. — auspicious tuskers) · इव (indecl. — like) · वारणेन्द्रान् (acc. pl. m. — elephant lords) · भस्मावृताङ्गान् (acc. pl. m. — with bodies covered in ashes) · इव (indecl. — like) · हव्यवाहान् (acc. pl. m. — sacred fires) · कृष्णः (nom. sg. m. — Kṛṣṇa) · प्रदध्यौ (perfect 3 sg. of √ध्यै — reflected deeply) · यदुवीरमुख्यः (nom. sg. m. — foremost of Yadu heroes)
 
 **Imagery, sound & craft:** Imagery in 1.202.9: “Beholding those five who had the form of” — the weight falls on ‘rutting’
 
@@ -163,7 +163,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** At 1.202.10 the narrative presses on The narrative: “He pointed out Yudhiṣṭhira, Bhīma, Jiṣṇu, and the …”
 
-**Word-by-word:** शशंस (uncertain) · रामाय (uncertain) · युधिष्ठिरं (Yudhiṣṭhira (acc. sg.)) · स (he / that) · भीमं (Bhīma (acc. sg.)) · सजिष्णुं (uncertain) · च (and) · यमौ (whom (nom./acc. du.)) · च (and) · वीरौ (hero (nom./acc. du.)) · शनैःशनैस्तान्प्रसमीक्ष्य (… + having observed (partial compound)) · रामो (Rāma) · जनार्दनं (Janārdana (acc. sg.)) · प्रीतमना (uncertain) · ददर्श (saw) · ह (indeed)
+**Word-by-word:** शशंस (perfect 3 sg. of √शंस् — pointed out) · रामाय (dat. sg. m. — to Rāma (Balarāma)) · युधिष्ठिरं (acc. sg. m. — Yudhiṣṭhira) · स (nom. sg. m. — he) · भीमं (acc. sg. m. — Bhīma) · सजिष्णुं (acc. sg. m. — Jiṣṇu (Arjuna)) · च (indecl. — and) · यमौ (acc. du. m. — the two twins) · च (indecl. — and) · वीरौ (acc. du. m. — the two heroic ones) · शनैःशनैः (indecl. — slowly) · तान् (acc. pl. m. — them) · प्रसमीक्ष्य (gerund of √ईक्ष् — having surveyed) · रामो (nom. sg. m. — Rāma) · जनार्दनं (acc. sg. m. — Janārdana) · प्रीतमना (read प्रीतमनाः; nom. sg. m. — with a delighted heart) · ददर्श (perfect 3 sg. of √दृश् — saw) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** At 1.202.10 the image is “He pointed out Yudhiṣṭhira, Bhīma, Jiṣṇu, and the” — the weight falls on ‘pointed’
 
@@ -179,7 +179,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** 1.202.11 records The narrative continues in the assembly — “Other heroic sons and grandsons of kings, their …”
 
-**Word-by-word:** अन्ये (other (loc. sg.)) · तु (but / indeed) · वीरा (hero (nom. sg. f. / instr.)) · नृपपुत्रपौत्राः (king + son + … (partial compound)) · कृष्णागतैनेत्रमनःस्वभावैः (by Kṛṣṇā's coming, their eyes and minds) · व्यायच्छमाना (struggling) · दद्दशुर्न (uncertain) · तान्वै (them + indeed) · सन्दष्टदन्तच्छदताम्रनेत्राः (uncertain)
+**Word-by-word:** अन्ये (nom. pl. m. — others) · तु (indecl. — but) · वीरा (read वीराः; nom. pl. m. — heroic) · नृपपुत्रपौत्राः (nom. pl. m. — sons and grandsons of kings) · कृष्णागतैनेत्रमनःस्वभावैः (instr. pl. m. — with eyes, minds, and natures fixed on Kṛṣṇā) · व्यायच्छमाना (read व्यायच्छमानाः; pres. part. nom. pl. m. of √व्यायच्छ् — straining) · दद्दशुः (printed दद्दशुः, read ददृशुः; perfect 3 pl. of √दृश् — saw) · न (indecl. — not) · तान् (acc. pl. m. — them) · वै (indecl. — indeed) · सन्दष्टदन्तच्छदताम्रनेत्राः (nom. pl. m. — with bitten lips and copper-red eyes)
 
 **Imagery, sound & craft:** Imagery in 1.202.11: “Other heroic sons and grandsons of kings, their” — the weight falls on ‘heroic’
 
@@ -195,7 +195,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** The action at 1.202.12: The narrative continues in the assembly, saying “Likewise those broad-armed Pārthas and the two noble-minded …”
 
-**Word-by-word:** तथैव (just so) · पार्थाः (the Pārthas) · पृथुबाहवस्ते (broad-armed + they / your) · वीरौ (hero (nom./acc. du.)) · यमौ (whom (nom./acc. du.)) · चैव (and indeed) · महानुभावौ (great + now / indeed + state / feeling (nom./acc. du.)) · तां (her / that) · द्रौपदीं (Draupadī (acc. sg.)) · प्रक्ष्य (uncertain) · तदा (then) · स्म (indeed (past marker)) · सर्वे (all) · कन्दर्पबाणाभिहता (uncertain) · बभूवुः (uncertain)
+**Word-by-word:** तथैव (indecl. — just so) · पार्थाः (nom. pl. m. — the Pārthas) · पृथुबाहवः (nom. pl. m. — broad-armed) · ते (nom. pl. m. — those) · वीरौ (nom. du. m. — the two heroic ones) · यमौ (nom. du. m. — the twins) · च (indecl. — and) · एव (indecl. — also) · महानुभावौ (nom. du. m. — the two noble-minded ones) · तां (acc. sg. f. — her) · द्रौपदीं (acc. sg. f. — Draupadī) · प्रक्ष्य (printed प्रक्ष्य, read प्रेक्ष्य; gerund of √ईक्ष् — having beheld) · तदा (indecl. — then) · स्म (indecl. — past particle) · सर्वे (nom. pl. m. — all) · कन्दर्पबाणाभिहता (read कन्दर्पबाणाभिहताः; pp. nom. pl. m. of √हन् — struck by Kandarpa’s arrows) · बभूवुः (perfect 3 pl. of √भू — were)
 
 **Imagery, sound & craft:** Sound and sight meet in “Likewise those broad-armed Pārthas and the two noble-minded” (1.202.12): the weight falls on ‘likewise’
 
@@ -211,7 +211,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** The narrative takes the scene at 1.202.13: “That arena was thronged with divine sages and …”
 
-**Word-by-word:** देवर्षिगन्धर्वसमाकुलं (god + … (partial compound)) · तत्सुपर्णनागासुरसिद्धजुष्टम् (uncertain) · दिव्येन (divine (instr. sg.)) · गन्धेन (uncertain) · समाकुलं (he / that + do not / may not + family) · च (and) · दिव्यैश्च (divine + … (partial compound) + and) · पुष्पैरवकीर्यमाणम् (uncertain)
+**Word-by-word:** देवर्षिगन्धर्वसमाकुलं (nom. sg. n. — crowded with divine sages and Gandharvas) · तत् (nom. sg. n. — that) · सुपर्णनागासुरसिद्धजुष्टम् (nom. sg. n. — frequented by Suparṇas, Nāgas, Asuras, and Siddhas) · दिव्येन (instr. sg. m. — with celestial) · गन्धेन (instr. sg. m. — fragrance) · समाकुलं (nom. sg. n. — filled) · च (indecl. — and) · दिव्यैः (instr. pl. n. — celestial) · च (indecl. — and) · पुष्पैः (instr. pl. n. — with flowers) · अवकीर्यमाणम् (pres. part. nom. sg. n. of √कॄ — being strewn)
 
 **Imagery, sound & craft:** 1.202.13 makes “That arena was thronged with divine sages and” the visual centre, the weight falls on ‘thronged’
 
@@ -227,7 +227,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** The verse (1.202.14) gives The narrative the floor: “The firmament grew tumultuous with the loud booming …”
 
-**Word-by-word:** महास्वनैर्दुन्दुभिनादितैश्च (great + … (partial compound) + and) · बभूव (became / was) · तत्सङ्कुलमन्तरिक्षम् (uncertain) · विमानसंबाधमभूत्समन्तात्सवेणुवीणापणवानुनादम् (uncertain)
+**Word-by-word:** महास्वनैः (instr. pl. m. — with loud sounds) · दुन्दुभिनादितैः (instr. pl. m. — resounded by kettledrums) · च (indecl. — and) · बभूव (perfect 3 sg. of √भू — became) · तत् (nom. sg. n. — that) · सङ्कुलम् (nom. sg. n. — tumultuous) · अन्तरिक्षम् (nom. sg. n. — firmament) · विमानसंबाधम् (nom. sg. n. — crowded with aerial chariots) · अभूत् (aorist 3 sg. of √भू — became) · समन्तात् (abl. sg. m. — all around) · सवेणुवीणापणवानुनादम् (nom. sg. n. — resounding with flutes, lutes, and paṇava drums)
 
 **Imagery, sound & craft:** The line “The firmament grew tumultuous with the loud booming” gives 1.202.14 its picture — the weight falls on ‘firmament’
 
@@ -243,7 +243,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** 1.202.15 records The narrative continues in the assembly — “With clouds rumbling all around above the assembly-enclosure …”
 
-**Word-by-word:** अन्ये (other (loc. sg.)) · तु (but / indeed) · वीरा (hero (nom. sg. f. / instr.)) · नृपपुत्रपौत्राः (king + son + … (partial compound)) · कृष्णागतैनेत्रमनःस्वभावैः (by Kṛṣṇā's coming, their eyes and minds) · व्यायच्छमाना (struggling) · दद्दशुर्न (uncertain) · तान्वै (them + indeed) · सन्दष्टदन्तच्छदताम्रनेत्राः (uncertain)
+**Word-by-word:** अन्ये (nom. pl. m. — others) · तु (indecl. — but) · वीरा (read वीराः; nom. pl. m. — heroic) · नृपपुत्रपौत्राः (nom. pl. m. — sons and grandsons of kings) · कृष्णागतैनेत्रमनःस्वभावैः (instr. pl. m. — with eyes, minds, and natures fixed on Kṛṣṇā) · व्यायच्छमाना (read व्यायच्छमानाः; pres. part. nom. pl. m. of √व्यायच्छ् — straining) · दद्दशुः (printed दद्दशुः, read ददृशुः; perfect 3 pl. of √दृश् — saw) · न (indecl. — not) · तान् (acc. pl. m. — them) · वै (indecl. — indeed) · सन्दष्टदन्तच्छदताम्रनेत्राः (nom. pl. m. — with bitten lips and copper-red eyes)
 
 **Imagery, sound & craft:** At 1.202.15 the image is “With clouds rumbling all around above the assembly-enclosure” — the weight falls on ‘clouds’
 
@@ -259,7 +259,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** At 1.202.16 the scene moves when The narrative continues in the assembly: “The lords of Kaliṅga and Vaṅga, the Pāṇḍyas …”
 
-**Word-by-word:** कलिङ्गवङ्गाधिपपाण्ड्यपौण्ड्रा (uncertain) · विदेहराजो (apart / very + body + … (partial compound)) · यवनाधिपश्च (uncertain) · अन्ये (other (loc. sg.)) · च (and) · नानानृपपुत्रपौत्रा (… + king (partial compound) + son + … (partial compound)) · राष्ट्राधिपाः (uncertain) · पङ्कजपत्रनेत्राः (… + here (partial compound) + eye (nom./acc. pl.))
+**Word-by-word:** कलिङ्गवङ्गाधिपपाण्ड्यपौण्ड्रा (read कलिङ्गवङ्गाधिपपाण्ड्यपौण्ड्राः; nom. pl. m. — lords of Kaliṅga and Vaṅga, Pāṇḍyas and Pauṇḍras) · विदेहराजो (nom. sg. m. — king of Videha) · यवनाधिपः (nom. sg. m. — lord of the Yavanas) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · च (indecl. — and) · नानानृपपुत्रपौत्रा (read नानानृपपुत्रपौत्राः; nom. pl. m. — sons and grandsons of many kings) · राष्ट्राधिपाः (nom. pl. m. — sovereigns of realms) · पङ्कजपत्रनेत्राः (nom. pl. m. — lotus-petal-eyed)
 
 **Imagery, sound & craft:** 1.202.16 turns on the figure “The lords of Kaliṅga and Vaṅga, the Pāṇḍyas”; the weight falls on ‘pāṇḍyas’
 
@@ -275,7 +275,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** The narrative takes the scene at 1.202.17: “their broad-armed bodies adorned with diadems, necklaces, and …”
 
-**Word-by-word:** किरीटहाराङ्गदचक्रवालै्विभूषिताङ्गाः (uncertain) · पृथुबाहवस्ते (broad-armed + they / your) · अनुक्रमं (uncertain) · विक्रमसत्वयुक्ता (uncertain) · बलेन (with strength) · वीर्येण (uncertain) · च (and) · नर्दमानाः (uncertain)
+**Word-by-word:** किरीटहाराङ्गदचक्रवालैः (printed किरीटहाराङ्गदचक्रवालै्, read किरीटहाराङ्गदचक्रवालैः; instr. pl. m. — with diadems, necklaces, armlets, and arrays) · विभूषिताङ्गाः (nom. pl. m. — whose bodies are adorned) · पृथुबाहवः (nom. pl. m. — broad-armed) · ते (nom. pl. m. — those) · अनुक्रमं (acc. sg. m. — in order) · विक्रमसत्वयुक्ता (read विक्रमसत्त्वयुक्ताः; nom. pl. m. — endowed with valour and spirit) · बलेन (instr. sg. n. — with strength) · वीर्येण (instr. sg. n. — with valour) · च (indecl. — and) · नर्दमानाः (pres. part. nom. pl. m. of √नर्द् — roaring)
 
 **Imagery, sound & craft:** Sound and sight meet in “their broad-armed bodies adorned with diadems, necklaces, and” (1.202.17): the weight falls on ‘bodies’
 
@@ -291,7 +291,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** Here (1.202.18) The narrative continues: “Yet they could not string that compact, unyielding …”
 
-**Word-by-word:** तत्कार्मुकं (uncertain) · संहननोपपन्नं (uncertain) · सज्यं (strung (bow)) · न (not) · शेकुर्मनसाऽपि (uncertain) · कर्तुम् (to do) · ते (they / your) · विक्रमन्तः (uncertain) · स्फुरता (uncertain) · दृढेन (with a firm (hand)) · विक्षिप्यमाणा (uncertain) · धनुषा (with the bow) · नरेन्द्राः (the kings)
+**Word-by-word:** तत् (acc. sg. n. — that) · कार्मुकम् (acc. sg. n. — bow) · संहननोपपन्नं (acc. sg. n. — compact and unyielding) · सज्यं (acc. sg. n. — strung) · न (indecl. — not) · शेकुः (perfect 3 pl. of √शक् — were able) · मनसा (instr. sg. n. — in thought) · अपि (indecl. — even) · कर्तुम् (infinitive of √कृ — to string) · ते (nom. pl. m. — they) · विक्रमन्तः (pres. part. nom. pl. m. of √क्रम् — straining) · स्फुरता (pres. part. instr. sg. n. of √स्फुर् — quivering) · दृढेन (instr. sg. n. — rigid) · विक्षिप्यमाणा (read विक्षिप्यमाणाः; pres. part. nom. pl. m. of √क्षिप् — being hurled back) · धनुषा (instr. sg. n. — with the bow) · नरेन्द्राः (nom. pl. m. — the kings)
 
 **Imagery, sound & craft:** 1.202.18 makes “Yet they could not string that compact, unyielding” the visual centre, the weight falls on ‘string’
 
@@ -307,7 +307,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** At 1.202.19 the narrative presses on The narrative: “Writhing upon the ground despite their strength and …”
 
-**Word-by-word:** विचेष्टमाना (uncertain) · धरणीतलस्था (uncertain) · यथाबलं (as + strength) · शैक्ष्यगुणक्रमाश्च (uncertain) · गतौजसः (gone + … (partial compound) + he / that (nom. sg.)) · स्रस्तकिरीटहारा (uncertain) · विनिःश्वसन्तः (uncertain) · शमयांबभूवुः (uncertain)
+**Word-by-word:** विचेष्टमाना (read विचेष्टमानाः; pres. part. nom. pl. m. of √चेष्ट् — writhing) · धरणीतलस्था (read धरणीतलस्थाः; nom. pl. m. — lying on the ground) · यथाबलं (indecl. — according to their strength) · शैक्ष्यगुणक्रमाः (nom. pl. m. — with graded mastery of arms) · च (indecl. — and) · गतौजसः (nom. pl. m. — drained of vigour) · स्रस्तकिरीटहारा (read स्रस्तकिरीटहाराः; nom. pl. m. — with diadems and necklaces slipping loose) · विनिःश्वसन्तः (pres. part. nom. pl. m. of √श्वस् — sighing deeply) · शमयांबभूवुः (perfect 3 pl. of √शम् — gave up)
 
 **Imagery, sound & craft:** The picture at 1.202.19 is built from “Writhing upon the ground despite their strength and” — the weight falls on ‘writhing’
 
@@ -323,7 +323,7 @@ Opening at 1.202.1 with “Those youthful kings, decked with ornaments”, the r
 
 **What happens:** The narrative takes the scene at 1.202.20: “Crying out in dismay under that stiff bow …”
 
-**Word-by-word:** हाहाकृतं (… + done (partial compound)) · तर्द्धनुषा (… + with the bow (partial compound)) · दृढेन (with a firm (hand)) · विस्रस्तहाराङ्गदचक्रवालम् (uncertain) · कृष्णानिमित्तं (uncertain) · विनिवृत्तकामं (apart / very + … + desire (partial compound)) · राज्ञां (by the king (acc. sg.)) · तदा (then) · मण्डलमार्तमासीत् (… + enough (partial compound) + … + there was (partial compound))
+**Word-by-word:** हाहाकृतं (nom. sg. n. — crying out in dismay) · तर्द्धनुषा (printed तर्द्धनुषा, read तद्धनुषा; instr. sg. n. — by that bow) · दृढेन (instr. sg. n. — rigid) · विस्रस्तहाराङ्गदचक्रवालम् (nom. sg. n. — with necklaces and armlets slipped loose) · कृष्णानिमित्तं (nom. sg. n. — on account of Kṛṣṇā) · विनिवृत्तकामं (nom. sg. n. — with longing abandoned) · राज्ञां (gen. pl. m. — of kings) · तदा (indecl. — then) · मण्डलम् (nom. sg. n. — the circle) · आर्तम् (nom. sg. n. — distressed) · आसीत् (imperf. 3 sg. of √अस् — was)
 
 **Imagery, sound & craft:** 1.202.20 turns on the figure “Crying out in dismay under that stiff bow”; the weight falls on ‘crying’
 

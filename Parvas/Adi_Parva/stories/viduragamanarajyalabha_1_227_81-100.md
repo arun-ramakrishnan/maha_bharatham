@@ -31,7 +31,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** the verse is the mover at 1.227.81: “ever inhabited by noble people, filled”, which puts people men on the table.
 
-**Word-by-word:** नित्यमार्यजनोपेतं (uncertain) · नरनारीगणैर्युतम् (na—not + ran—or रण् + āri—brass + gaṇa—a flock + iryu—active + tam—him / that) · वाजिवारणसंपूर्णं (vāji—a contest + vā—or + raṇ—or रन् + asaṃpūrṇaṃ—incomplete) · गोभिरुष्ट्रीः (uncertain) · खरैरजैः (uncertain)
+**Word-by-word:** नित्यम् (indecl. — ever) · आर्यजनोपेतम् (nom. sg. n. — inhabited by noble people: आर्य + जन + उपेत) · नरनारीगणैः (instr. pl. m. — with throngs of men and women: नर + नारी + गण) · युतम् (nom. sg. n. pp. of √यु — filled) · वाजिवारणसंपूर्णम् (nom. sg. n. — stocked with horses and elephants: वाजिन् + वारण + संपूर्ण) · गोभिः (instr. pl. f. of गो — with cattle) · उष्ट्रैः (instr. pl. m. — with camels; printed उष्ट्रीः) · खरैः (instr. pl. m. — with donkeys) · अजैः (instr. pl. m. — with goats; printed खरैरजैः)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — people and men in “ever inhabited by noble people, filled”.
 
@@ -47,7 +47,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** 1.227.82 has Triviṣṭapa fashioned heaven city: “thus did Indraprastha shine like Triviṣṭapa”.
 
-**Word-by-word:** तत्त्रिविष्टपसङ्काशमिन्द्रप्रस्थं (uncertain) · व्यरोचत (shone) · पुरीं (the city) · सर्वगुणोपेतां (uncertain) · निर्मितां (made) · विश्वकर्मणा (by Viśvakarman)
+**Word-by-word:** तत् (nom. sg. n. of तद् — that) · त्रिविष्टपसंकाशम् (nom. sg. n. — like Triviṣṭapa: त्रिविष्टप + संकाश) · इन्द्रप्रस्थम् (nom. sg. n. — Indraprastha) · व्यरोचत (imperf. 3 sg. mid. of वि-√रुच् — shone) · पुरीम् (acc. sg. f. — city) · सर्वगुणोपेताम् (acc. sg. f. — endowed with every excellence: सर्व + गुण + उपेत) · निर्मिताम् (acc. sg. f. pp. of निर्-√मा — fashioned) · विश्वकर्मणा (instr. sg. m. of विश्वकर्मन् — by Viśvakarman)
 
 **Imagery, sound & craft:** “like Triviṣṭapa (heaven), a city endowed with every excellence a”: the comparison carries the sense, heaven and city supplying its weight.
 
@@ -63,7 +63,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** The verse opens with Kuntī in play — “Then Yudhiṣṭhira, son of Kuntī and” — before attention shifts to son brahmins.
 
-**Word-by-word:** पौरवाणामधिपतिः (paura—of Indra + vā—or + ṇāma—by name / indeed + dhi—aspirate of the preceding letter + patiḥ—lord / husband) · कुन्तीपुत्रो (son of Kuntī) · युधिष्ठिरः (Yudhiṣṭhira) · कृतमङ्गलसत्कारैब्राह्माणैवेदपारगैः (uncertain)
+**Word-by-word:** पौरवाणाम् (gen. pl. m. — of the Pauravas) · अधिपतिः (nom. sg. m. — sovereign) · कुन्तीपुत्रः (nom. sg. m. — the son of Kuntī) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · कृतमङ्गलसत्कारैः (instr. pl. m. — with auspicious welcome rites performed: कृत + मङ्गल + सत्कार; printed कृतमङ्गलसत्कारैब्राह्माणैवेदपारगैः) · ब्राह्मणैः (instr. pl. m. — by Brahmins) · वेदपारगैः (instr. pl. m. — learned in the Vedas: वेद + पारग; printed ब्राह्माणैवेदपारगैः)
 
 **Imagery, sound & craft:** What the eye lands on is son and brahmins — “Then Yudhiṣṭhira, son of Kuntī and”.
 
@@ -79,7 +79,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** What moves at 1.227.84 is the brothers with head counsel in hand: “placing Dvaipāyana at the head and”.
 
-**Word-by-word:** द्वैपायनं (Dvaipāyana (Vyāsa)) · पुरस्कृत्य (having placed in front &c) · धौम्यस्याभिमते (dha—aspirate of the preceding letter + umya—a flax-field + syā—pron. base of 3rd person + bhi—aspirate of ब + mate—thought) · स्थितः (stood / situated) · भ्रातृभिः (by brothers) · सहितो (accompanied) · राजा (king) · राजमार्गमतीत्य (having passed the royal road) · च (and)
+**Word-by-word:** द्वैपायनम् (acc. sg. m. — Dvaipāyana) · पुरस्कृत्य (gerund of पुरस्-√कृ — placing at the head) · धौम्यस्य (gen. sg. m. — of Dhaumya) · अभिमते (loc. sg. n. pp. of अभि-√मन् — counsel) · स्थितः (nom. sg. m. pp. of √स्था — abiding) · भ्रातृभिः (instr. pl. m. — with brothers) · सहितः (nom. sg. m. pp. of सह् — accompanied) · राजा (nom. sg. m. of राजन् — the king) · राजमार्गम् (acc. sg. m. — royal highway: राज + मार्ग) · अतीत्य (gerund of अति-√इ — having traversed) · च (indecl. — and)
 
 **Imagery, sound & craft:** “placing Dvaipāyana at the head and”: the visible furniture of the verse is head and counsel.
 
@@ -95,7 +95,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** “Mounted upon a state elephant alongside” — so 1.227.85 sets Kṛṣṇa and city in motion.
 
-**Word-by-word:** औपवाह्यगतो (mounted on the conveyance) · राजा (king) · केशवेन (Keśava (Kṛṣṇa)) · सहाभिभूः (uncertain) · तोरणद्धारसुमुखं (tau—the two / they + raṇad—battle + dhā—in 2. तिरो-धा॑ + rasu—water + mukhaṃ—face) · द्वात्रिंशद्वारसंयुतम् (uncertain)
+**Word-by-word:** औपवाह्यगतः (nom. sg. m. — mounted upon a state elephant: औपवाह्य + गत) · राजा (nom. sg. m. of राजन् — the king) · केशवेन (instr. sg. m. — with Keśava) · सह (indecl. — alongside; printed सहाभिभूः) · अभिभूः (nom. sg. m. — unconquerable) · तोरणद्वारसुमुखम् (acc. sg. n. — with splendid arched gateway: तोरण + द्वार + सुमुख; printed तोरणद्धारसुमुखं) · द्वात्रिंशद्वारसंयुतम् (acc. sg. n. — with thirty-two portals: द्वात्रिंशत् + द्वार + संयुत)
 
 **Imagery, sound & craft:** The picture hangs on city, set down in “Mounted upon a state elephant alongside”.
 
@@ -111,7 +111,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** Here the verse entered (vardhamāna city-gate): “Through the Vardhamāna city-gate the resplendent”.
 
-**Word-by-word:** वर्धमानपुरद्धारात्प्रविवेश (vardhamāna—increasing + purad—city + dhārāt—stream or current of water + pra—forth- + vi—apart- + veśa—entrance) · महाद्युतिः (of gr° splendour) · शङ्कदुन्दुभिनिर्घोषाः (uncertain) · श्रूयन्ते (are heard) · बहवो (many) · भृशम् (greatly)
+**Word-by-word:** वर्धमानपुरद्वारात् (abl. sg. n. — through the Vardhamāna city-gate: वर्धमान + पुर + द्वार; printed वर्धमानपुरद्धारात्) · प्रविवेश (perf. 3 sg. of प्र-√विश् — entered) · महाद्युतिः (nom. sg. m. — the resplendent one) · शङ्खदुन्दुभिनिर्घोषाः (nom. pl. m. — blasts of conchs and kettledrums: शङ्ख + दुन्दुभि + निर्घोष; printed शङ्कदुन्दुभिनिर्घोषाः) · श्रूयन्ते (pres. pass. 3 pl. of √श्रु — are heard) · बहवः (nom. pl. m. — countless) · भृशम् (indecl. — aloud)
 
 **Imagery, sound & craft:** Sound and surface meet in vardhamāna and city-gate: “Through the Vardhamāna city-gate the resplendent”.
 
@@ -127,7 +127,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** 1.227.87 brings the sages forward on sages — “Thousands of Brahmin voices resounded with”.
 
-**Word-by-word:** जयेति (‘victory!’) · ब्राह्मणगिरः (brāhmaṇa—Brahmin + giraḥ—ifc. = गि॑र् 1) · श्रूयन्ते (are heard) · च (and) · सहस्रशः (by thousands) · संस्तूयमानो (saṃs—together- + tu—but / indeed + ya—who / which + mā—do not / may not + no—not / nor) · मुनिभिः (munib—sage + hiḥ—for / indeed) · सूतमागधबन्दिभिः (su—well- + tam—him / that + āga—= आगस् in अ॑न्-आग q.v + dha—aspirate of the preceding letter + bandib—in comp. for °दिन् + hiḥ—for / indeed)
+**Word-by-word:** जय (nom. sg. m. — victory) · इति (indecl. — thus; printed जयेति) · ब्राह्मणगिरः (nom. pl. f. of ब्राह्मणगिर् — Brahmin voices: ब्राह्मण + गिर्) · श्रूयन्ते (pres. pass. 3 pl. of √श्रु — resound) · च (indecl. — and) · सहस्रशः (indecl. — by thousands) · संस्तूयमानः (nom. sg. m. pres. part. pass. of सम्-√स्तु — being extolled) · मुनिभिः (instr. pl. m. — by sages) · सूतमागधबन्दिभिः (instr. pl. m. — by bards, panegyrists and heralds: सूत + मागध + बन्दिन्)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — sages in “Thousands of Brahmin voices resounded with”.
 
@@ -143,7 +143,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** Mounted entered palace welcome (1.227.88): “Mounted on the royal elephant, the”.
 
-**Word-by-word:** औपवाह्यगतो (mounted on the conveyance) · राजा (king) · राजमार्गमतीत्य (having passed the royal road) · च (and) · कृतमङ्गलसत्कारं (kṛt—only ifc + am—not- + aṅgal—limb / body + asatkāraṃ—doing injury) · प्रविवेश (entered) · गृहोत्तमम् (gṛho—only ifc. ‘seizing’ + ttam—‘gift’ + am—not-)
+**Word-by-word:** औपवाह्यगतः (nom. sg. m. — mounted on the royal elephant: औपवाह्य + गत) · राजा (nom. sg. m. of राजन् — the king) · राजमार्गम् (acc. sg. m. — grand avenue: राज + मार्ग) · अतीत्य (gerund of अति-√इ — having traversed) · च (indecl. — and) · कृतमङ्गलसत्कारम् (acc. sg. n. — where auspicious welcome rites were performed: कृत + मङ्गल + सत्कार) · प्रविवेश (perf. 3 sg. of प्र-√विश् — entered) · गृहोत्तमम् (acc. sg. n. — magnificent palace: गृह + उत्तम)
 
 **Imagery, sound & craft:** The concrete detail is palace and welcome: “Mounted on the royal elephant, the”.
 
@@ -159,7 +159,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** The move at 1.227.89 is Having's — “Having entered his mansion, the king”.
 
-**Word-by-word:** प्रविश्य (having entered) · भवनं (horoscope) · राजा (king) · नागरैरभिसंवृतः (uncertain) · प्रहष्टमुदितैरासीत्सत्कारैरभिपूजितः (uncertain)
+**Word-by-word:** प्रविश्य (gerund of प्र-√विश् — having entered) · भवनम् (acc. sg. n. — mansion) · राजा (nom. sg. m. of राजन् — the king) · नागरैः (instr. pl. m. — by the townsfolk) · अभिसंवृतः (nom. sg. m. pp. of अभि-सम्-√वृ — surrounded) · प्रहृष्टमुदितैः (instr. pl. m. pp. of प्र-√हृष् — joyous and delighted; printed प्रहष्टमुदितैरासीत्सत्कारैरभिपूजितः) · आसीत् (imperf. 3 sg. of √अस् — stood) · सत्कारैः (instr. pl. m. — with hospitality) · अभिपूजितः (nom. sg. m. pp. of अभि-√पूज् — honoured)
 
 **Imagery, sound & craft:** What the eye lands on is hospitality — “Having entered his mansion, the king”.
 
@@ -175,7 +175,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** At 1.227.90, Kṛṣṇa moves — “and thereupon that kingdom and city” — and the turn falls on brahmins kingdom.
 
-**Word-by-word:** पूजयामास (honoured) · विप्रन्द्रान्केशवेन (vi—apart- + pran—forth- + drān—accord. to some in AV. xi + ke—who? (pl.) + śave—mn + na—not) · महात्मना (great soul) · ततस्तु (then) · राष्ट्र (kingdom) · नगरं (to the city) · नरनारीगणायुतम् (na—not + ran—or रण् + āri—brass + gaṇā—a flock + yutam—uniting)
+**Word-by-word:** पूजयामास (perf. 3 sg. caus. of √पूज् — worshipped) · विप्रेन्द्रान् (acc. pl. m. — foremost Brahmins: विप्र + इन्द्र) · केशवेन (instr. sg. m. — together with Keśava) · महात्मना (instr. sg. m. — great-souled) · ततः (indecl. — thereupon) · तु (indecl. — but) · राष्ट्रम् (nom. sg. n. — kingdom) · नगरम् (nom. sg. n. — city) · नरनारीगणायुतम् (nom. sg. n. — filled with throngs of men and women: नर + नारी + गण + आयुत)
 
 **Imagery, sound & craft:** “and thereupon that kingdom and city”: the visible furniture of the verse is brahmins and kingdom.
 
@@ -191,7 +191,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** the verse is the mover at 1.227.91: “teeming with herds of cattle and”, which puts cattle on the table.
 
-**Word-by-word:** गोधनैश्च (godha—pl. N. of a people + naiś—Vṛddhi form of निश् + ca—and) · समाकीर्णं (strewn over) · सस्यैवृद्धिं (sa—he / that + syai—pron. base of 3rd person + vṛddhiṃ—cutting off) · तदागमत् (tadāg—then + amat—impetuosity)
+**Word-by-word:** गोधनैः (instr. pl. n. — with herds of cattle: गो + धन) · च (indecl. — and) · समाकीर्णम् (nom. sg. n. pp. of सम्-आ-√कॄ — teeming) · सस्यैः (instr. pl. n. — with crops; printed सस्यैवृद्धिं) · वृद्धिम् (acc. sg. f. — prosperity) · तत् (nom. sg. n. of तद् — that) · आगमत् (aor. 3 sg. of आ-√गम् — attained; printed तदागमत्)
 
 **Imagery, sound & craft:** The picture hangs on cattle, set down in “teeming with herds of cattle and”.
 
@@ -207,7 +207,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** 1.227.92 has the verse moves realm joy: “As they settled in that great”.
 
-**Word-by-word:** तेषां (of them) · पुण्यजनोपेतं (uncertain) · राष्ट्रमाविशतां (rāṣṭra—kingdom + mā—do not / may not + vi—apart- + śatāṃ—in comp. for शत) · महत् (great) · पाण्डवानां (of the Pāṇḍavas) · महाराज (O great king) · शश्वतप्रीतिरवर्धत (uncertain)
+**Word-by-word:** तेषाम् (gen. pl. m. of तद् — of those) · पुण्यजनोपेतम् (acc. sg. n. — peopled with righteous folk: पुण्य + जन + उपेत) · राष्ट्रम् (acc. sg. n. — realm) · आविशताम् (gen. pl. m. pres. part. of आ-√विश् — as they settled in; printed आविशतां) · महत् (acc. sg. n. — great) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · महाराज (voc. sg. m. of महाराजन् — O great king) · शश्वत् (indecl. — ever) · प्रीतिः (nom. sg. f. — joy) · अवर्धत (imperf. 3 sg. mid. of √वृध् — increased)
 
 **Imagery, sound & craft:** Sound and surface meet in realm and joy: “As they settled in that great”.
 
@@ -223,7 +223,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** The verse opens with Kṛpa in play — “Even as Śakuni, Karṇa, Dhṛtarāṣṭra’s sons” — before attention shifts to sons dharma.
 
-**Word-by-word:** सौबलेन (sau—he / that + bal—only Intens. बल्बलीति + ena—a pronom. base) · च (and) · कर्णेन (a kind of arrow) · धार्तराष्ट्रैः (N. of a serpent-demon) · कृपेण (kṛpe—N. of a man + ṇa—not) · च (and) · तथा (so / thus) · भीष्मेण (bhīṣme—terrible + ṇa—not) · राज्ञा (by the king) · च (and) · धर्मप्रणयिना (dharma—dharma / duty + praṇ—forth- + ayinā—only ifc. e.g. अत्य्-अयिन्) · सदा (always)
+**Word-by-word:** सौबलेन (instr. sg. m. — with Sauvala) · च (indecl. — and) · कर्णेन (instr. sg. m. — with Karṇa) · धार्तराष्ट्रैः (instr. pl. m. — with the sons of Dhṛtarāṣṭra) · कृपेण (instr. sg. m. — with Kṛpa) · च (indecl. — and) · तथा (indecl. — likewise) · भीष्मेण (instr. sg. m. — with Bhīṣma) · राज्ञा (instr. sg. m. of राजन् — with the king) · च (indecl. — and) · धर्मप्रणयिना (instr. sg. m. — ever upholding dharma: धर्म + प्रणयिन्) · सदा (indecl. — ever)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — sons and dharma in “Even as Śakuni, Karṇa, Dhṛtarāṣṭra’s sons”.
 
@@ -239,7 +239,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** What moves at 1.227.94 is Pāṇḍavas with became settled in hand: “the Pāṇḍavas became settled residents of”.
 
-**Word-by-word:** पाण्डवाः (the Pāṇḍavas) · समपद्यन्त (sam—together- + apady—or अ॑-पद् + anta—end) · खाण्डवप्रस्थवासिनः (khāṇḍava—mn. sugar-candy + pras—forth- + tha—aspirate of the preceding letter + vās—or + inaḥ—N. of a Gandharva) · पञ्चभिस्तैर्महेष्वासैरिन्द्रकल्पैः (uncertain) · समावृतम् (covered all over)
+**Word-by-word:** पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · समपद्यन्त (imperf. 3 pl. mid. of सम्-√पद् — became) · खाण्डवप्रस्थवासिनः (nom. pl. m. — residents of Khāṇḍavaprastha: खाण्डवप्रस्थ + वासिन्) · पञ्चभिः (instr. pl. m. — by five) · तैः (instr. pl. m. of तद् — those) · महेष्वासैः (instr. pl. m. — great bowmen: महा + इष्वास) · इन्द्रकल्पैः (instr. pl. m. — Indra-like: इन्द्र + कल्प) · समावृतम् (nom. sg. n. pp. of सम्-आ-√वृ — guarded)
 
 **Imagery, sound & craft:** “like great bowmen”: the comparison carries the sense, became and settled supplying its weight.
 
@@ -255,7 +255,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** “Then, having honored and dismissed Viśvakarman” — so 1.227.95 sets the verse and cities shone in motion.
 
-**Word-by-word:** शुशुभे (shone) · तत्पुर्श्रेष्ठ (uncertain) · नागैरभोगवती (uncertain) · यथा (as) · ततस्तु (then) · विश्वकर्माणं (Viśvakarman) · पूजयित्वा (having honoured) · विसृज्य (having dismissed) · च (and)
+**Word-by-word:** शुशुभे (perf. 3 sg. mid. of √शुभ् — shone) · तत् (nom. sg. n. of तद् — that) · पुरश्रेष्ठम् (nom. sg. n. — foremost of cities: पुर + श्रेष्ठ; printed पुर्श्रेष्ठ) · नागैः (instr. pl. m. — by the Nāgas) · भोगवती (nom. sg. f. — Bhogavatī; printed नागैरभोगवती) · यथा (indecl. — like) · ततः (indecl. — then) · तु (indecl. — but) · विश्वकर्माणम् (acc. sg. m. of विश्वकर्मन् — Viśvakarman) · पूजयित्वा (gerund caus. of √पूज् — having honoured) · विसृज्य (gerund of वि-√सृज् — having dismissed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The likeness “like Bhogavatī protected by the Nāgas” fixes cities and shone in the mind rather than stating it bare.
 
@@ -271,7 +271,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** Here the verse honored (having likewise): “and having likewise honored and bid”.
 
-**Word-by-word:** द्वैपायनं (Dvaipāyana (Vyāsa)) · च (and) · संपूज्य (having honoured) · विसृज्य (having dismissed) · च (and) · नराधिपः (O lord of men) · वार्गेयमब्रवीद्राजा (uncertain) · गन्तुकामं (wishing to go) · कृतक्षणम् (kṛt—only ifc + akṣa—an axle + ṇam—not)
+**Word-by-word:** द्वैपायनम् (acc. sg. m. — Dvaipāyana) · च (indecl. — and) · संपूज्य (gerund of सम्-√पूज् — having honoured) · विसृज्य (gerund of वि-√सृज् — having bid farewell) · च (indecl. — and) · नराधिपः (nom. sg. m. — the monarch: नर + अधिप) · वार्ष्णेयम् (acc. sg. m. — the scion of Vṛṣṇi; printed वार्गेयमब्रवीद्राजा) · अब्रवीत् (imperf. 3 sg. of √ब्रू — addressed) · राजा (nom. sg. m. of राजन् — the king) · गन्तुकामम् (acc. sg. m. — eager to depart: गन्तुम् + काम) · कृतक्षणम् (acc. sg. m. — ready: कृत + क्षण)
 
 **Imagery, sound & craft:** “and having likewise honored and bid”: the visible furniture of the verse is having and likewise.
 
@@ -287,7 +287,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** 1.227.97 brings I forward on grace kingdom — “by your grace alone, O hero”.
 
-**Word-by-word:** तव (your) · प्रसादाद्धाष्णेय (uncertain) · राज्यं (kingdom) · प्राप्तं (reached) · मयाऽनघ (by me + O sinless one) · प्रसादादेव (pra—forth- + sādā—sitting + deva—god) · ते (they / your) · वीर (hero) · शून्यं (uncertain) · राष्ट्रं (kingdom) · सुदुर्गमम् (su—well- + durg—hard- + am—not- + am—not-)
+**Word-by-word:** तव (gen. sg. of युष्मद् — your) · प्रसादात् (abl. sg. m. — by grace) · वार्ष्णेय (voc. sg. m. — O Vārṣṇeya; printed द्धाष्णेय) · राज्यम् (nom. sg. n. — kingdom) · प्राप्तम् (nom. sg. n. pp. of प्र-√आप् — attained) · मया (instr. sg. of अस्मद् — by me) · अनघ (voc. sg. m. — O sinless one) · प्रसादात् (abl. sg. m. — by grace) · एव (indecl. — alone) · ते (gen. sg. of युष्मद् — by you) · वीर (voc. sg. m. — O hero) · शून्यम् (nom. sg. n. — desolate) · राष्ट्रम् (nom. sg. n. — realm) · सुदुर्गमम् (nom. sg. n. — trackless: सु + दुर्गम)
 
 **Imagery, sound & craft:** The picture hangs on grace and kingdom, set down in “by your grace alone, O hero”.
 
@@ -303,7 +303,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** the verse moves sovereignty refuge (1.227.98): “Solely through your favor are we”.
 
-**Word-by-word:** तवैव (tava—your + iva—like) · तु (but / indeed) · प्रसादेन (clearness of style) · राज्यस्थाश्च (uncertain) · भवामहे (bha—aspirate of ब + vā—or + mahe—[ cf. Gk. μέγ-ας) · गतिस्त्वमापत्कालेऽपि (gatis—going + tvam—you + āpat—obtaining + kāle—at the time + also / even) · पाण्डवानां (of the Pāṇḍavas) · च (and) · माधव (mā—do not / may not + dhava—Grislea Tomentosa or Anogeissus Latifolia)
+**Word-by-word:** तव (gen. sg. of युष्मद् — your) · एव (indecl. — alone; printed तवैव) · तु (indecl. — but) · प्रसादेन (instr. sg. m. — by favour) · राज्यस्थाः (nom. pl. m. — established in sovereignty: राज्य + स्थ) · च (indecl. — and) · भवामहे (pres. 1 pl. mid. of √भू — we are) · गतिः (nom. sg. f. — refuge) · त्वम् (nom. sg. of युष्मद् — you) · आपत्काले (loc. sg. m. — in time of calamity: आपद् + काल; printed आपत्कालेऽपि) · अपि (indecl. — even) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · च (indecl. — and) · माधव (voc. sg. m. — O Mādhava)
 
 **Imagery, sound & craft:** Sound and surface meet in sovereignty and refuge: “Solely through your favor are we”.
 
@@ -319,7 +319,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** The move at 1.227.99 is the verse's — “whatever is dear to the Pāṇḍavas”; what follows in the same breath is whatever is dear to the Pāṇḍavas must be sanctioned by you, O sinless one.’.
 
-**Word-by-word:** ज्ञात्वा (having known) · तु (but / indeed) · कृत्यं (anybody) · कर्तव्यं (to be done) · कारयस्व (kā—who? (f.) + rayasva—quick motion) · भवान्हि (you (honorific)) · नः (our / us) · यदिष्टमनुमन्तव्यं (ya—who / which + diṣṭa—shown + man—in comp. for 1. मद् + uman—a city + tavyaṃ—strong) · पाण्डवानां (of the Pāṇḍavas) · त्वयाऽनघ (by you + O sinless one)
+**Word-by-word:** ज्ञात्वा (gerund of √ज्ञा — knowing) · तु (indecl. — but) · कृत्यम् (acc. sg. n. — what ought to be done) · कर्तव्यम् (acc. sg. n. — duty) · कारयस्व (imper. 2 sg. caus. of √कृ — direct) · भवान् (nom. sg. m. of भवत् — Your Majesty) · हि (indecl. — indeed) · नः (gen. pl. of अस्मद् — for us) · यत् (nom. sg. n. of यद् — what) · इष्टम् (nom. sg. n. pp. of √इष् — dear) · अनुमन्तव्यम् (nom. sg. n. — to be sanctioned) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · त्वया (instr. sg. of युष्मद् — by you) · अनघ (voc. sg. m. — O sinless one; printed त्वयाऽनघ)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — ought and done in “whatever is dear to the Pāṇḍavas”.
 
@@ -335,7 +335,7 @@ The range opens at 1.227.81 with the verse — ever inhabited by noble people, f
 
 **What happens:** It is Kṛṣṇa who carries 1.227.100, on majesty dharma: “‘Through your own majesty and by”.
 
-**Word-by-word:** त्वप्रभावान्महाराज्यं (uncertain) · संप्राप्तं (well reached or attained) · हि (for / indeed) · स्वधर्मतः (o° 's own rights) · पितृपैतामहं (pitṛ—du + paitā—Vṛddhi form of पिता in comp + mahaṃ—great) · राज्यं (kingdom) · कथं (how?) · न (not) · स्यात्तव (syāt—pron. base of 3rd person + tava—your) · प्रभो (O lord)
+**Word-by-word:** त्वत् (abl. sg. of युष्मद् — through your; printed त्वप्रभावान्) · प्रभावात् (abl. sg. m. — majesty) · महाराज्यम् (nom. sg. n. — great kingdom: महा + राज्य) · संप्राप्तम् (nom. sg. n. pp. of सम्-प्र-√आप् — attained) · हि (indecl. — for) · स्वधर्मतः (indecl. — by your own dharma: स्व + धर्म) · पितृपैतामहम् (nom. sg. n. — ancestral: पितृ + पैतामह) · राज्यम् (nom. sg. n. — realm) · कथम् (indecl. — how) · न (indecl. — not) · स्यात् (opt. 3 sg. of √अस् — could belong) · तव (gen. sg. of युष्मद् — to you) · प्रभो (voc. sg. m. of प्रभु — O lord)
 
 **Imagery, sound & craft:** The concrete detail is majesty and dharma: “‘Through your own majesty and by”.
 

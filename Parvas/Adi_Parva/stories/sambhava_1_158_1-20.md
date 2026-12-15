@@ -22,7 +22,7 @@ The murder-exile is staged as a festival: the city comes out to greet the family
 
 **What happens:** The reception opens liturgically: sarvāḥ prakṛtayaḥ (all the officials and townsfolk) come out sarva-maṅgala-saṃyuktāḥ (bearing every auspicious article), yathā-śāstram (per the sacred rule), atandritāḥ (untiring) — the murder-town performs perfect correctness.
 
-**Word-by-word:** ततः सर्वाः प्रकृतयो ("then all the officials and townsfolk,") · नगराद्धारणावतात् ("from the city of Vāraṇāvata,") · सर्वमङ्गलसंयुक्ताः ("joined with every auspicious article,") · यथाशास्त्रमतन्द्रिताः ("per the sacred rule, untiring")
+**Word-by-word:** ततः (indecl. — then) · सर्वाः (nom. pl. f. of सर्व — all) · प्रकृतयः (nom. pl. f. of प्रकृति — the officials and townsfolk) · नगरात् (abl. sg. n. of नगर — from the city) · वारणावतात् (abl. sg. n. of वारणावत — of Vāraṇāvata) · सर्वमङ्गलसंयुक्ताः (nom. pl. f. of सर्वमङ्गलसंयुक्ता — joined with every auspicious article) · यथाशास्त्रम् (indecl. — per the sacred rule) · अतन्द्रिताः (nom. pl. f. of अतन्द्रिता — untiring)
 
 > श्रुत्वागतान्पाण्डुपुत्रान्नानायानैः सहस्रशः। अभिजग्मुर्नरश्रेष्ठाञश्रुत्वैव परया मुदा ॥ २ ॥
 
@@ -30,7 +30,7 @@ The murder-exile is staged as a festival: the city comes out to greet the family
 
 **What happens:** The scale: hearing the Pāṇḍu-putrān (sons of Pāṇḍu) arrived, they come sahasraśaḥ (by thousands) on nānā-yānaiḥ (various vehicles), parayā mudā (with supreme joy) at the very news — the city's joy is real, and is the murder's cover.
 
-**Word-by-word:** श्रुत्वागतान्पाण्डुपुत्रान् ("hearing the sons of Pāṇḍu had come,") · नानायानैः सहस्रशः ("by thousands on various vehicles,") · अभिजग्मुर्नरश्रेष्ठान् ("they went forth to the best of men,") · अश्रुत्वैव परया मुदा ("at the very news, with supreme joy")
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — hearing) · आगतान् (pp. acc. pl. m. of आगत — the sons of Pāṇḍu had come) · पाण्डुपुत्रान् (acc. pl. m. of पाण्डुपुत्र — sons of Pāṇḍu) · नानायानैः (instr. pl. n. of नानायान — by thousands on various vehicles) · सहस्रशः (indecl. — by thousands) · अभिजग्मुः (aorist 3 pl. of √गम् — they went forth) · नरश्रेष्ठान् (acc. pl. m. of नरश्रेष्ठ — to the best of men) · श्रुत्वैव (printed अश्रुत्वैव, read श्रुत्वैव; gerund of √श्रु — at the very news) · एव (indecl. — very) · परया (instr. sg. f. of परा — with supreme) · मुदा (instr. sg. f. of मुद् — joy)
 
 > ते समासाद्य कौन्तेयान्वारणावतका जनाः। कृत्वा जयाशिषः सर्वे परिवार्योपतस्थिरे ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The murder-exile is staged as a festival: the city comes out to greet the family
 
 **What happens:** The crowd's ritual: approaching the Kaunteyān (sons of Kuntī), the Vāraṇāvata-folk make jayāśīṣaḥ (blessings of victory) and stand parivārya (surrounding) in reverence — the victims encircled by the ambush's audience.
 
-**Word-by-word:** ते समासाद्य कौन्तेयान् ("approaching the sons of Kuntī,") · वारणावतका जनाः ("the people of Vāraṇāvata,") · कृत्वा जयाशिषः सर्वे ("all uttering victory-blessings,") · परिवार्योपतस्थिरे ("surrounding, they stood reverent")
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · समासाद्य (gerund of √सद् — approaching) · कौन्तेयान् (acc. pl. m. of कौन्तेय — the sons of Kuntī) · वारणावतकाः (nom. pl. m. of वारणावतक — the people of Vāraṇāvata) · जनाः (nom. pl. m. of जन — people) · कृत्वा (gerund of √कृ — all uttering) · जयाशिषः (acc. pl. f. of जयाशिस् — victory-blessings) · सर्वे (nom. pl. m. of सर्व — all) · परिवार्य (gerund of √वृ — surrounding) · उपतस्थिरे (perfect 3 pl. of √स्था — they stood reverent)
 
 > तैर्वृतः पुरुषव्याघ्रो धर्मराजो युधिष्ठिरः। विबभौ देवसङ्काशो वज्जपाणिरिवामरैः ॥ ४ ॥
 
@@ -46,7 +46,7 @@ The murder-exile is staged as a festival: the city comes out to greet the family
 
 **What happens:** The simile that seals it: veiled by them, the dharma-rāja shines deva-saṅkāśaḥ (god-like) — vajra-pāṇir iva (like the thunderbolt-handed Indra) amid the amaraiḥ (immortals): the intended corpse is rendered as the king of heaven.
 
-**Word-by-word:** तैर्वृतः पुरुषव्याघ्रो ("tiger among men, encircled by them,") · धर्मराजो युधिष्ठिरः ("the Dharma-king Yudhiṣṭhira,") · विबभौ देवसङ्काशः ("shone like a god,") · वज्रपाणिरिवामरैः ("like the thunderbolt-handed [Indra] among the immortals")
+**Word-by-word:** तैः (instr. pl. m. of तद् — by them) · वृतः (pp. nom. sg. m. of √वृ — encircled) · पुरुषव्याघ्रः (nom. sg. m. of पुरुषव्याघ्र — tiger among men) · धर्मराजः (nom. sg. m. of धर्मराज — the Dharma-king) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · विबभौ (perfect 3 sg. of √भा — shone) · देवसङ्काशः (nom. sg. m. of देवसङ्काश — like a god) · वज्रपाणिः (nom. sg. m. of वज्रपाणि — like the thunderbolt-handed) · इव (indecl. — like) · अमरैः (instr. pl. m. of अमर — among the immortals)
 
 > ततः सर्वाः प्रकृतयो नगराद्वारणावतात्। सर्वमङ्गलसंयुक्ता यथाशास्त्रमतन्द्रिताः ॥ ५ ॥
 
@@ -54,7 +54,7 @@ The murder-exile is staged as a festival: the city comes out to greet the family
 
 **What happens:** The entry: honored by the townsfolk and honoring them in return, the brothers enter the adorned, thronged city. *Note:* the store cell at this verse slot repeats the text of 1.158.1 verbatim (KM page-boundary print repeat — see Recension Note); the cell is quoted as stored.
 
-**Word-by-word:** ततः सर्वाः प्रकृतयो ("then all the officials and townsfolk,") · नगराद्वारणावतात् ("from the city of Vāraṇāvata,") · सर्वमङ्गलसंयुक्ताः ("bearing every auspicious article,") · यथाशास्त्रमतन्द्रिताः ("per the sacred rule, untiring") *(store cell at the v5 slot = verbatim repeat of the v1 line; EN v5 covers the city-entry)*
+**Word-by-word:** ततः (indecl. — then) · सर्वाः (nom. pl. f. of सर्व — all) · प्रकृतयः (nom. pl. f. of प्रकृति — the officials and townsfolk) · नगरात् (abl. sg. n. of नगर — from the city) · वारणावतात् (abl. sg. n. of वारणावत — of Vāraṇāvata) · सर्वमङ्गलसंयुक्ताः (nom. pl. f. of सर्वमङ्गलसंयुक्ता — bearing every auspicious article) · यथाशास्त्रम् (indecl. — per the sacred rule) · अतन्द्रिताः (nom. pl. f. of अतन्द्रिता — untiring)
 
 **Imagery, sound & craft:** the reception is festival-iconography aimed at the doomed: auspicious articles, victory-cries, the Indra-simile; the craft's cruelty is that every image is true — the joy is genuine, the reverence is genuine, and both are the mechanism of the murder; hospitality here is a weapon's polish.
 
@@ -72,7 +72,7 @@ The brothers tour the town as guests of honor — Brahmins, officials, commoners
 
 **What happens:** The circuit begins: entering the purī (city), the vīrāḥ (heroes) swiftly go to the gṛhān (homes) of the brāhmaṇānām — ratānām sveṣu karmasu (devoted to their own duties): dharma is visited before power.
 
-**Word-by-word:** ते प्रविश्य पुरीं वीराः ("heroes, having entered the city,") · तूर्णं जग्मुरथो गृहान् ("then swiftly went to the homes,") · ब्राह्मणानां महीपाल ("of Brahmins — O protector of the earth,") · रतानां स्वेषु कर्मसु ("devoted to their own duties")
+**Word-by-word:** ते (nom. pl. m. of तद् — heroes) · प्रविश्य (gerund of √विश् — having entered) · पुरीम् (acc. sg. f. of पुरी — the city) · वीराः (nom. pl. m. of वीर — heroes) · तूर्णम् (indecl. — swiftly) · जग्मुः (perfect 3 pl. of √गम् — then went) · अथो (indecl. — then) · गृहान् (acc. pl. m. of गृह — to the homes) · ब्राह्मणानाम् (gen. pl. m. of ब्राह्मण — of Brahmins) · महीपाल (voc. sg. m. of महीपाल — O protector of the earth) · रतानाम् (gen. pl. m. of रत — devoted) · स्वेषु (loc. pl. n. of स्व — to their own) · कर्मसु (loc. pl. n. of कर्मन् — duties)
 
 > नगराधिकृतानां च गृहाणि रथिनां वराः। उपतस्थुर्न श्रेष्ठा वैश्यशुद्रगृहाण्यपि ॥ ७ ॥
 
@@ -80,7 +80,7 @@ The brothers tour the town as guests of honor — Brahmins, officials, commoners
 
 **What happens:** The circuit descends the varṇa-ladder: the homes of the nagara-adhikṛtānām (city officials), then even the vaiśya-śūdra-gṛhāṇi (Vaiśya and Śūdra dwellings) — no household in the conspiracy-town is left unblessed.
 
-**Word-by-word:** नगराधिकृतानां च गृहाणि ("the homes of the city officials,") · रथिनां वराः ("the best of chariot-warriors,") · उपतस्थुर्न श्रेष्ठा ("attended upon — the store reads न श्रेष्ठा with a word-boundary; the extract EN's 'foremost of men' follows the fused नरश्रेष्ठा reading,") · वैश्यशूद्रगृहाण्यपि ("the Vaiśya and Śūdra homes too")
+**Word-by-word:** नगराधिकृतानाम् (gen. pl. m. of नगराधिकृत — of the city officials) · च (indecl. — and) · गृहाणि (acc. pl. n. of गृह — the homes) · रथिनाम् (gen. pl. m. of रथिन् — of the chariot-warriors) · वराः (nom. pl. m. of वर — the best) · उपतस्थुः (perfect 3 pl. of √स्था — attended upon) · न (indecl. — ) · श्रेष्ठाः (nom. pl. m. of श्रेष्ठ — foremost of men) · वैश्यशूद्रगृहाण्यपि (acc. pl. n. of वैश्यशूद्रगृह — the Vaiśya and Śūdra homes too) · अपि (indecl. — too)
 
 > अर्चिताश्च नरैः पौरैः पाण्डवा भरतर्षभ। जग्मुरावसथं पश्चात्पुरोचनपुरःसराः ॥ ८ ॥
 
@@ -88,7 +88,7 @@ The brothers tour the town as guests of honor — Brahmins, officials, commoners
 
 **What happens:** The handoff: arcitaḥ (worshiped) by the pauraiḥ (townsmen), the Pāṇḍavas go to their āvāsatham (lodging) — purocana-puraḥsarāḥ (with Purocana leading): the plot's officer takes point.
 
-**Word-by-word:** अर्चिताश्च नरैः पौरैः ("honored by the townsmen,") · पाण्डवाः भरतर्षभ ("the Pāṇḍavas — bull of the Bharatas,") · जग्मुरावासथं पश्चात् ("then went to the lodging,") · पुरोचनपुरःसराः ("with Purocana at the front")
+**Word-by-word:** अर्चिताः (pp. nom. pl. m. of √अर्च् — honored) · च (indecl. — and) · नरैः (instr. pl. m. of नर — by the men) · पौरैः (instr. pl. m. of पौर — by the townsmen) · पाण्डवाः (nom. pl. m. of पाण्डव — the Pāṇḍavas) · भरतर्षभ (voc. sg. m. of भरतर्षभ — bull of the Bharatas) · जग्मुः (perfect 3 pl. of √गम् — then went) · आवासम् (acc. sg. m. of आवास — to the lodging) · पश्चात् (indecl. — then) · पुरोचनपुरःसराः (nom. pl. m. of पुरोचनपुरःसर — with Purocana at the front)
 
 > तेभ्यो भक्ष्याणि पानानि शयनानि शुभानि च। आसनानि च मुख्यानि प्रददौं स पुरोचनः ॥ ९ ॥
 
@@ -96,7 +96,7 @@ The brothers tour the town as guests of honor — Brahmins, officials, commoners
 
 **What happens:** The host's liturgy: Purocana supplies bhakṣyāni (foods), pānāni (drinks), śayanāni śubhāni (auspicious beds), āsanāni mukhyāni (foremost seats) — the full guest-honor grammar, performed by the arsonist.
 
-**Word-by-word:** तेभ्यो भक्ष्याणि पानानि ("to them foods and drinks,") · शयनानि शुभानि च ("and auspicious beds,") · आसनानि च मुख्यानि ("and foremost seats,") · प्रददौ स पुरोचनः ("presented — that Purocana")
+**Word-by-word:** तेभ्यः (dat. pl. m. of तद् — to them) · भक्ष्याणि (acc. pl. n. of भक्ष्य — foods) · पानानि (acc. pl. n. of पान — and drinks) · शयनानि (acc. pl. n. of शयन — beds) · शुभानि (acc. pl. n. of शुभ — auspicious) · च (indecl. — and) · आसनानि (acc. pl. n. of आसन — seats) · च (indecl. — and) · मुख्यानि (acc. pl. n. of मुख्य — foremost) · प्रददौ (aorist 3 sg. of √दा — presented) · सः (nom. sg. m. of तद् — that) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana)
 
 > तत्र ते सत्कृतास्तेन सुमहार्हपरिच्छदाः। उपास्यमानाः पुरुषैरूषुः पुरनिवासिभिः ॥ १० ॥
 
@@ -104,7 +104,7 @@ The brothers tour the town as guests of honor — Brahmins, officials, commoners
 
 **What happens:** The installation: satkṛtāḥ (honored), sumahārha-paricchadāḥ (with most costly furnishings), attended by the pura-nivāsibhiḥ (city's residents) — they dwell, ūṣuḥ, inside the machine, serviced by its citizens.
 
-**Word-by-word:** तत्र ते सत्कृतास्तेन ("there honored by him,") · सुमहार्हपरिच्छदाः ("with most costly furnishings,") · उपास्यमानाः पुरुषैः ("being attended by men,") · ऊषुः पुरनिवासिभिः ("they dwelt — the city's inhabitants")
+**Word-by-word:** तत्र (indecl. — there) · ते (nom. pl. m. of तद् — they) · सत्कृताः (pp. nom. pl. m. of सत्कृत — honored) · तेन (instr. sg. m. of तद् — by him) · सुमहार्हपरिच्छदाः (nom. pl. m. of सुमहार्हपरिच्छद — with most costly furnishings) · उपास्यमानाः (pres. part. nom. pl. m. of √आस् — being attended) · पुरुषैः (instr. pl. m. of पुरुष — by men) · ऊषुः (perfect 3 pl. of √वस् — they dwelt) · पुरनिवासिभिः (instr. pl. m. of पुरनिवासिन् — the city's inhabitants)
 
 **Imagery, sound & craft:** the circuit (6–10) is a map of the town drawn as a route of duty — Brahmin homes first, then officials, then commoners — the guest-rites inverted into reconnaissance: by blessing every hearth, the victims learn every door; and the camera follows Purocana's back, the plot's officer now permanently in front of them.
 
@@ -122,7 +122,7 @@ After ten nights of the city's joy, the host announces the house — and gives i
 
 **What happens:** The reveal by announcement: after daśa-rātra (ten nights), Purocana nivedayāmāsa (announces) the gṛham śivākhyam (house named Śiva) — aśivam (inauspicious) in truth: the verse speaks both languages of the name at once.
 
-**Word-by-word:** दशरात्रोषितानां तु ("when they had dwelt ten nights,") · तत्र तेषां पुरोचनः ("there — to them — Purocana,") · निवेदयामास गृहम् ("announced the house,") · शिवाख्यमशिवं तदा ("named 'Śiva' — in truth inauspicious — then")
+**Word-by-word:** दशरात्रोषितानाम् (pp. gen. pl. m. of दशरात्रोषित — when they had dwelt ten nights) · तु (indecl. — when) · तत्र (indecl. — there) · तेषाम् (gen. pl. m. of तद् — to them) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana) · निवेदयामास (perfect 3 sg. of √विद् — announced) · गृहम् (acc. sg. n. of गृह — the house) · शिवाख्यम् (acc. sg. n. of शिवाख्य — named Śiva) · अशिवम् (acc. sg. n. of अशिव — inauspicious) · तदा (indecl. — then)
 
 > तत्र ते पुरुषव्याघ्रा विविशुः सपरिच्छदाः। पुरोचनस्य वचनात्कैलासमिव गुह्यकाः ॥ १२ ॥
 
@@ -130,7 +130,7 @@ After ten nights of the city's joy, the host announces the house — and gives i
 
 **What happens:** The entry-simile: the puruṣa-vyāghrāḥ (tigers among men) enter saparicchadāḥ (with their belongings) — kailāsam iva guhyakāḥ (like the Guhyakas [entering] Kailāsa): demons' treasures-in-keepers walking into the god's mountain that is actually a pyre.
 
-**Word-by-word:** तत्र ते पुरुषव्याघ्राः ("tigers among men, there,") · विविशुः सपरिच्छदाः ("entered with their belongings,") · पुरोचनस्य वचनात् ("at Purocana's word,") · कैलासमिव गुह्यकाः ("like the Guhyakas [entering] Kailāsa")
+**Word-by-word:** तत्र (indecl. — there) · ते (nom. pl. m. of तद् — they) · पुरुषव्याघ्राः (nom. pl. m. of पुरुषव्याघ्र — tigers among men) · विविशुः (perfect 3 pl. of √विश् — entered) · सपरिच्छदाः (nom. pl. m. of सपरिच्छद — with their belongings) · पुरोचनस्य (gen. sg. m. of पुरोचन — at Purocana's) · वचनात् (abl. sg. n. of वचन — word) · कैलासम् (acc. sg. m. of कैलास — [entering] Kailāsa) · इव (indecl. — like) · गुह्यकाः (nom. pl. m. of गुह्यक — the Guhyakas)
 
 **Imagery, sound & craft:** the block's sharpest pun is the house's name: śiva, auspicious — and the verse refuses to let the irony rest, appending aśivam ("in truth most inauspicious"); the Kailāsa-simile completes the inversion — Kailāsa is Śiva's own mountain, so the named house, the god, and the refuge-collapse into one image: the safe-house that is Śiva's name over a fire.
 
@@ -148,7 +148,7 @@ Yudhiṣṭhira inspects the walls Vidura told him to inspect — and the riddle
 
 **What happens:** The inspection: abhiprekṣya (closely regarding) the yāgāram (mansion), the best of Dharma-upholders names it — āgneyam iti (fire-born, made of fire) — to Bhīmasena: Vidura's coded "fire" (1.157.22, 31) is decoded at first sight.
 
-**Word-by-word:** तद्यागारमभिप्रेक्य ("closely examining that mansion,") · सर्वधर्मभृतां वरः ("best of all Dharma-upholders,") · उवाचाग्नेयमित्येवम् ("spoke thus: 'it is fire-made,'") · भीमसेनं युधिष्ठिरः ("to Bhīmasena — Yudhiṣṭhira")
+**Word-by-word:** तद्यागारम् (printed तद्यागारम्, read तद् गृहम्; acc. sg. n. of गृह — that mansion) · अभिप्रेक्ष्य (gerund of √ईक्ष् — closely examining) · सर्वधर्मभृताम् (gen. pl. m. of सर्वधर्मभृत् — best of all Dharma-upholders) · वरः (nom. sg. m. of वर — best) · उवाच (perfect 3 sg. of √वच् — spoke) · आग्नेयम् (nom. sg. n. of आग्नेय — it is fire-made) · इति (indecl. — thus) · एवम् (indecl. — thus) · भीमसेनम् (acc. sg. m. of भीमसेन — to Bhīmasena) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira)
 
 > जिघ्राणोऽस्य वसागन्धं सर्पिर्जतुविमिश्रितम्। कृतं हि व्यक्तमाग्रेयमिदं वेश्म परन्तप ॥ १४ ॥
 
@@ -156,7 +156,7 @@ Yudhiṣṭhira inspects the walls Vidura told him to inspect — and the riddle
 
 **What happens:** The evidence is olfactory: jighrāṇaḥ (smelling) the vasā-gandham (odor of animal fat) mixed sarpiḥ-jatu-vimiśritam (with ghee and lac), he pronounces: kṛtam hi vyaktam āgneyam (manifestly made fire-born) — the walls confess through the nose.
 
-**Word-by-word:** जिघ्राणोऽस्य वसागन्धम् ("smelling here the fat-odor,") · सर्पिर्जतुविमिश्रितम् ("mixed with ghee and lac,") · कृतं हि व्यक्तमाग्नेयम् ("for it is manifestly fire-made,") · इदं वेश्म परन्तप ("this dwelling — O scorcher of foes")
+**Word-by-word:** जिघ्रन् (pres. part. nom. sg. m. of √घ्रा — smelling) · अस्य (gen. sg. n. of इदम् — here) · वसागन्धम् (acc. sg. m. of वसागन्ध — the fat-odor) · सर्पिर्जतुविमिश्रितम् (acc. sg. n. of सर्पिर्जतुविमिश्रित — mixed with ghee and lac) · कृतम् (pp. nom. sg. n. of √कृ — made) · हि (indecl. — for) · व्यक्तम् (nom. sg. n. of व्यक्त — manifestly) · आग्नेयम् (nom. sg. n. of आग्नेय — fire-made) · इदम् (nom. sg. n. of इदम् — this) · वेश्म (nom. sg. n. of वेश्मन् — dwelling) · परन्तप (voc. sg. m. of परन्तप — O scorcher of foes)
 
 > शणसर्जरसं व्यक्तमानीय गृहकर्मणि। मुञ्चबल्वजवंशादिद्रव्यं सर्वं घृतोक्षितम् ॥ १५ ॥
 
@@ -164,7 +164,7 @@ Yudhiṣṭhira inspects the walls Vidura told him to inspect — and the riddle
 
 **What happens:** The inventory: śaṇa-sarja-rasa (hemp and resin-sap) plainly ānītam (brought) into the gṛha-karmaṇi (building-work); muñja (muñja-grass), balvaja (balvaja-reed), vaṃśa (bamboo) — all dravyam (materials) gṛta-okṣitam (sprinkled with ghee).
 
-**Word-by-word:** शणसर्जरसं व्यक्तम् ("hemp and resin-sap, plainly,") · आनीय गृहकर्मणि ("brought into the building-work,") · मुञ्चबल्वजवंशादि ("muñja, balvaja, bamboo and the rest,") · द्रव्यं सर्वं घृतोक्षितम् ("all the material ghee-sprinkled")
+**Word-by-word:** शणसर्जरसम् (acc. sg. n. of शणसर्जरस — hemp and resin-sap) · व्यक्तम् (acc. sg. n. of व्यक्त — plainly) · आनीय (gerund of √नी — brought) · गृहकर्मणि (loc. sg. n. of गृहकर्मन् — into the building-work) · मुञ्जबल्वजवंशादि (acc. sg. n. of मुञ्जबल्वजवंशादि — muñja, balvaja, bamboo and the rest) · द्रव्यम् (acc. sg. n. of द्रव्य — material) · सर्वम् (acc. sg. n. of सर्व — all the material) · घृतोक्षितम् (pp. acc. sg. n. of घृतोक्षित — ghee-sprinkled)
 
 > तृणबल्वजकार्पासवंशदारुकटान्यपि। आग्रेयान्यत्र क्षिप्तानि परितो वेश्मनस्तथा ॥ १६ ॥
 
@@ -172,7 +172,7 @@ Yudhiṣṭhira inspects the walls Vidura told him to inspect — and the riddle
 
 **What happens:** The perimeter: tṛṇa (straw), balvaja (reed), kārpāsa (cotton), vaṃśa (bamboo), dāru (timber), kaṭā (mats) — āgneyāni (fiery materials) — kṣiptāni (strewn) paritaḥ (all around) the veśmana (dwelling): the house's outside is kindling too.
 
-**Word-by-word:** तृणबल्वजकार्पासवंशदारुकटान्यपि ("straw, reed, cotton, bamboo, timber, mats too,") · आग्नेयान्यत्र क्षिप्तानि ("fiery — strewn about,") · परितो वेश्मनस्तथा ("around the dwelling — likewise")
+**Word-by-word:** तृणबल्वजकार्पासवंशदारुकटानि (acc. pl. n. of तृणबल्वजकार्पासवंशदारुकट — straw, reed, cotton, bamboo, timber, mats too) · अपि (indecl. — too) · आग्नेयानि (nom. pl. n. of आग्नेय — fiery) · अत्र (indecl. — here) · क्षिप्तानि (pp. nom. pl. n. of √क्षिप् — strewn about) · परितः (indecl. — around) · वेश्मनः (gen. sg. n. of वेश्मन् — the dwelling) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** the decode is forensic and quiet: no accusation, no alarm — a nose, a list of materials, the word āgneyam; the epic turns detection into taxonomy (fat, ghee, lac, hemp, resin, grass, reed, cotton, bamboo, wood, mats), the bureaucratic register of the poison-manual (1.153) now used by its intended victims.
 
@@ -190,7 +190,7 @@ The inspection ends in gratitude: the murder's method, its fool, and the uncle w
 
 **What happens:** The method named: the house is sukṛtam (well-made) by śilpibhiḥ (artisans) āpta-nivṛttaiḥ (trusted, skilled) in veśma-karmaṇi (house-work); its purpose: viśvastam mām (me, made trusting) — dagdhu-kāmaḥ (desiring to burn) — this pāpaḥ (wicked) Purocana: trust is the murder's detonator.
 
-**Word-by-word:** शिल्पिभिः सुकृतं हि ("well-made indeed by artisans,") · आप्तनिवृत्तैर्वेश्मकर्मणि ("trusted, skilled in house-work,") · विश्वस्तं मामयं पापः ("me, made trusting — this wicked one,") · दग्धुकामः पुरोचनः ("desiring to burn — Purocana")
+**Word-by-word:** शिल्पिभिः (instr. pl. m. of शिल्पिन् — by artisans) · सुकृतम् (pp. nom. sg. n. of सुकृत — well-made) · हि (indecl. — indeed) · आप्तनिवृत्तैः (instr. pl. m. of आप्तनिवृत्त — trusted, skilled) · वेश्मकर्मणि (loc. sg. n. of वेश्मकर्मन् — in house-work) · विश्वस्तम् (pp. acc. sg. n. of विश्वस्त — made trusting) · माम् (acc. sg. of अस्मद् — me) · अयम् (nom. sg. m. of इदम् — this wicked one) · पापः (nom. sg. m. of पाप — wicked) · दग्धुकामः (nom. sg. m. of दग्धुकाम — desiring to burn) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana)
 
 > तथा हि वर्तते मन्दः सुयोधनवशे स्थितः। इमां तु तां महाबुद्द्धिविदुरो दष्टवांस्तथा ॥ १८ ॥
 
@@ -198,7 +198,7 @@ The inspection ends in gratitude: the murder's method, its fool, and the uncle w
 
 **What happens:** The chain of command: this mandaḥ (dullard) stands suyodhana-vaśe (under Suyodhana's sway) — but imām tām āpadam (this very calamity) the mahābuddhiḥ (great-minded) Vidura dṛṣṭavān (foresaw): the fool executes, the mind behind him named.
 
-**Word-by-word:** तथा हि वर्तते मन्दः ("for so behaves this dullard,") · सुयोधनवशे स्थितः ("standing under Suyodhana's sway,") · इमां तु तां महाबुद्धिः ("and this calamity — the great-minded,") · विदुरो दृष्टवांस्तथा ("Vidura foresaw — likewise")
+**Word-by-word:** तथा (indecl. — for so) · हि (indecl. — indeed) · वर्तते (pres. 3 sg. of √वृत् — behaves) · मन्दः (nom. sg. m. of मन्द — this dullard) · सुयोधनवशे (loc. sg. m. of सुयोधनवश — under Suyodhana's sway) · स्थितः (pp. nom. sg. m. of √स्था — standing) · इमाम् (acc. sg. f. of इदम् — this calamity) · तु (indecl. — and) · ताम् (acc. sg. f. of तद् — that) · महाबुद्धिः (nom. sg. m. of महाबुद्धि — the great-minded) · विदुरः (nom. sg. m. of विदुर — Vidura) · दृष्टवान् (perfect 3 sg. of √दृश् — foresaw) · तथा (indecl. — likewise)
 
 > आपदं तेन मां पार्थ स संबोधितवान्पुरा। ते वयं बोधितास्तेन नित्यमस्मन्द्धितैषिणा ॥ १९ ॥
 
@@ -206,7 +206,7 @@ The inspection ends in gratitude: the murder's method, its fool, and the uncle w
 
 **What happens:** The debt: of the āpadam (calamity) he saṃbodhitavān (forewarned) me purā (of old) — te vayam bodhitās tena (thus we were awakened by him), nityam asman-hitaiṣiṇā (ever desiring our welfare): Vidura's riddle recalled as gift.
 
-**Word-by-word:** आपदं तेन मां पार्थ ("of the calamity, O Pārtha, me,") · स संबोधितवान्पुरा ("he forewarned of old,") · ते वयं बोधितास्तेन ("we — awakened by him,") · नित्यमस्मन्हितैषिणा ("ever — us — well-wishing")
+**Word-by-word:** आपदम् (acc. sg. f. of आपद् — of the calamity) · तेन (instr. sg. m. of तद् — by him) · माम् (acc. sg. of अस्मद् — me) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · सः (nom. sg. m. of तद् — he) · सम्बोधितवान् (perfect 3 sg. of √बुध् — forewarned) · पुरा (indecl. — of old) · ते (nom. pl. of अस्मद् — we) · वयम् (nom. pl. of अस्मद् — we) · बोधिताः (pp. nom. pl. m. of √बुध् — awakened) · तेन (instr. sg. m. of तद् — by him) · नित्यम् (indecl. — ever) · अस्मान् (acc. pl. of अस्मद् — us) · हितैषिणा (instr. sg. m. of हितैषिन् — well-wishing)
 
 > पित्रा कनीयसा स्नेहाद्वुद्धिमन्तोऽशिवं गृहम्। अनार्यैः सुकृतं गृहदैर्दुयोधनवशानुगैः ॥ २० ॥
 
@@ -214,7 +214,7 @@ The inspection ends in gratitude: the murder's method, its fool, and the uncle w
 
 **What happens:** The naming: pitrā kanīyasā (by the younger father — Vidura) snehāt (out of affection) we were told of the aśivam gṛham (inauspicious house), sukṛtam (wrought) by anāryaiḥ (ignoble men) duryodhana-vaśānugaiḥ (following Duryodhana's sway): the warning, the agent, the crime, in one breath.
 
-**Word-by-word:** पित्रा कनीयसा स्नेहात् ("by our younger father, from affection,") · बुद्धिमन्तोऽशिवं गृहम् ("O discerning ones — the inauspicious house —") · अनार्यैः सुकृतम् ("wrought by the ignoble,") · दुयोधनवशानुगैः ("by those following Duryodhana's sway")
+**Word-by-word:** पित्रा (instr. sg. m. of पितृ — by our father) · कनीयसा (instr. sg. m. of कनीयस् — younger) · स्नेहात् (abl. sg. m. of स्नेह — from affection) · बुद्धिमन्तः (voc. pl. m. of बुद्धिमत् — O discerning ones) · अशिवम् (acc. sg. n. of अशिव — the inauspicious) · गृहम् (acc. sg. n. of गृह — house) · अनार्यैः (instr. pl. m. of अनार्य — by the ignoble) · सुकृतम् (pp. acc. sg. n. of सुकृत — wrought) · दुर्योधनवशानुगैः (instr. pl. m. of दुर्योधनवशानुग — by those following Duryodhana's sway)
 
 **Imagery, sound & craft:** the closing group is an act of filial bookkeeping: the arsonist reduced to mandaḥ ("dullard"), the king reduced to a vaśa ("sway"), and Vidura raised — pitṛ, kanīyasā, the "younger father" — over both; the block that opened with a city's roars ends in a whispered audit of who loves whom.
 

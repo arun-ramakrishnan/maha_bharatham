@@ -127,7 +127,7 @@ The ḍuṇḍubha tells the story behind his form. He once had a friend, the Br
 
 **What happens:** He asks the Brahmin to forgive him and take back the curse; seeing how upset he is, the friend begins to answer.
 
-**Word-by-word:** क्षन्तुम् (infinitive of √क्षम् — to forgive) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · मे (gen. sg. of अस्मद् — me) · ब्रह्मन् (printed ब्रह्मऽ्; voc. sg. m. — O Brāhmaṇa) · शापः (nom. sg. m. — curse) · अयम् (nom. sg. m. of इदम् — this) · विनिवर्त्यताम् (imper. 3 sg. causative pass. वि + नि + √वृत् — let it be turned back) · सः (nom. sg. m. of तद् — he) · अथ (indecl. — then) · माम् (acc. sg. of अस्मद् — me) · अब्रवत् (imperfect 3 sg. of √ब्रू — said) · दृष्ट्वा (printed दृष्ठा; gerund of √दृश् — having seen) · भृशम् (indecl. — greatly) · उद्विग्नचेतसम् (nom. sg. m. — of agitated mind: उद्विग्न + चेतस्)
+**Word-by-word:** क्षन्तुम् (infinitive of √क्षम् — to forgive) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · मे (gen. sg. of अस्मद् — me) · ब्रह्मन् (printed ब्रह्मऽ्; voc. sg. m. — O Brāhmaṇa) · शापः (nom. sg. m. — curse) · अयम् (nom. sg. m. of इदम् — this) · विनिवर्त्यताम् (imper. 3 sg. causative pass. वि + नि + √वृत् — let it be turned back) · सः (nom. sg. m. of तद् — he) · अथ (indecl. — then) · माम् (acc. sg. of अस्मद् — me) · अब्रवत् (imperfect 3 sg. of √ब्रू — said) · दृष्ट्वा (printed दृष्ठा; gerund of √दृश् — having seen) · भृशम् (indecl. — greatly) · उद्विग्नचेतसम् (acc. sg. m. — of agitated mind: उद्विग्न + चेतस्)
 
 **Imagery, sound & craft:** The verse suspends the answer at the end — "he spoke—" — exactly as 1.10.8 suspended the tale. The.withheld word creates the space in which the sermon of 8–10 will land.
 

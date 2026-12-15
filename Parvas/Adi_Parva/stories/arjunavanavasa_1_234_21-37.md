@@ -31,7 +31,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** Arjuna says the thing that matters, vow: “I am not master of myself”.
 
-**Word-by-word:** ब्रह्मचर्यमिदं (brahma—a priest + caryam—going about + idaṃ—this) · भद्रे (O gracious one) · मम (my) · द्वादशमासिकम् (twelve-month) · धर्मराजेन (‘king of justice’) · चादिष्टं (ca—and + diṣṭaṃ—shown) · नाहमस्मि (na—not + ha—indeed + masmi—N. of two princesses) · स्वयं (himself) · वशः (will)
+**Word-by-word:** ब्रह्मचर्यम् (nom. sg. n. of ब्रह्मचर्य — vow of celibacy) · इदं (nom. sg. n. of इदम् — this) · भद्रे (voc. sg. f. of भद्रा — O auspicious one) · मम (gen. sg. of अस्मद् — for me) · द्वादशमासिकम् (nom. sg. n. of द्वादशमासिक — lasting twelve months) · धर्मराजेन (instr. sg. m. of धर्मराज — by King Yudhiṣṭhira) · च (indecl. — and) · आदिष्टम् (pp. nom. sg. n. of आ + √दिश् — enjoined) · न (indecl. — not) · अहं (nom. sg. of अस्मद् — I) · अस्मि (pres. 1 sg. of √अस् — am) · स्वयं (indecl. — myself) · वशः (nom. sg. m. of वश — master)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — vow in “I am not master of myself”.
 
@@ -47,7 +47,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** 1.234.22 has Arjuna moves desire: “Yet I desire to do what”.
 
-**Word-by-word:** तव (your) · चापि (and also) · प्रियं (dear) · कर्तुमिच्छामि (kartum—to do + icchāmi—wish) · जलचारिणि (living in or near water) · अनृतं (falsehood) · नोक्तपूर्वं (uncertain) · च (and) · मया (by me) · किंचन (kiṃ—what? / why? + ca—and + na—not) · कर्हिंचित् (uncertain)
+**Word-by-word:** तव (gen. sg. of त्वद् — your) · च (indecl. — and) · अपि (indecl. — also) · प्रियं (acc. sg. n. of प्रिय — what is pleasing) · कर्तुम् (infinitive of √कृ — to do) · इच्छामि (pres. 1 sg. of √इष् — I wish) · जलचारिणि (voc. sg. f. of जलचारिणी — O water-dweller) · अनृतं (nom. sg. n. of अनृत — untruth) · न (indecl. — not) · उक्तपूर्वं (nom. sg. n. of उक्तपूर्व — spoken before) · च (indecl. — and) · मया (instr. sg. of अस्मद् — by me) · किंचन (indecl. — anything) · कर्हिंचित् (indecl. — ever)
 
 **Imagery, sound & craft:** The concrete detail is desire: “Yet I desire to do what”.
 
@@ -63,7 +63,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** The verse opens with Arjuna in play — “How may I avoid falsehood, do” — before attention shifts to falsehood dharma.
 
-**Word-by-word:** कथं (how?) · च (and) · नानृतं (uncertain) · मे (my / to me) · स्यात्तव (syāt—pron. base of 3rd person + tava—your) · चापि (and also) · प्रियं (dear) · भवेत् (may be) · न (not) · च (and) · पीड्येत (uncertain) · मे (my / to me) · धर्मस्तथा (dhar—aspirate of the preceding letter + mas—= मास् in चन्द्र॑-मस् + tat—that + hā—alas) · कुर्या (uncertain) · भुजङ्गमे (uncertain)
+**Word-by-word:** कथं (indecl. — how) · च (indecl. — and) · न (indecl. — not) · अनृतं (nom. sg. n. of अनृत — untruth) · मे (gen. sg. of अस्मद् — for me) · स्यात् (opt. 3 sg. of √अस् — may be) · तव (gen. sg. of त्वद् — to you) · च (indecl. — and) · अपि (indecl. — also) · प्रियं (nom. sg. n. of प्रिय — pleasing) · भवेत् (opt. 3 sg. of √भू — may be) · न (indecl. — not) · च (indecl. — and) · पीड्येत (opt. pass. 3 sg. of √पीड् — may be injured) · मे (gen. sg. of अस्मद् — my) · धर्मः (nom. sg. m. of धर्म — dharma) · तथा (indecl. — thus) · कुर्याः (opt. 2 sg. of √कृ — you should do) · भुजङ्गमे (printed भुजङ्गमे, read भुजङ्गम; voc. sg. m. of भुजङ्गम — O serpent)
 
 **Imagery, sound & craft:** What the eye lands on is falsehood and dharma — “How may I avoid falsehood, do”.
 
@@ -79,7 +79,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** Ulūpī speaks, and son earth is the burden: “I know well, O son of”.
 
-**Word-by-word:** जानाम्यहं (uncertain) · पाण्डवेय (id) · यथा (as) · चरसि (ca—and + rasi—water) · मेदिनीम् (having Medas) · यथा (as) · च (and) · ते (they / your) · ब्रह्मचर्यमिदमादिष्टवान्गुरुः (uncertain)
+**Word-by-word:** जानामि (pres. 1 sg. of √ज्ञा — I know) · अहं (nom. sg. of अस्मद् — I) · पाण्डवेय (voc. sg. m. of पाण्डवेय — O son of Pāṇḍu) · यथा (indecl. — why) · चरसि (pres. 2 sg. of √चर् — you wander) · मेदिनीम् (acc. sg. f. of मेदिनी — the earth) · यथा (indecl. — how) · च (indecl. — and) · ते (gen. sg. of त्वद् — your) · ब्रह्मचर्यम् (nom. sg. n. of ब्रह्मचर्य — vow of celibacy) · इदं (nom. sg. n. of इदम् — this) · आदिष्टवान् (pp. nom. sg. m. of आ + √दिश् — enjoined) · गुरुः (nom. sg. m. of गुरु — elder)
 
 **Imagery, sound & craft:** “I know well, O son of”: the visible furniture of the verse is son and earth.
 
@@ -95,7 +95,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** “‘Whichever of us, through folly, intrudes” — so 1.234.25 sets Ulūpī and whichever intrudes in motion.
 
-**Word-by-word:** परस्परं (paras—beyond + paraṃ—supreme) · वर्तमानान्द्रुपदस्यात्मजां (uncertain) · प्रति (against-) · यो (who) · नोऽनुप्रविशेन्मोहात्स (uncertain) · वै (indeed) · द्वादशमासिकम् (twelve-month)
+**Word-by-word:** परस्परं (indecl. — mutually) · वर्तमानान् (pres. part. acc. pl. m. of √वृत् — living) · द्रुपदस्य (gen. sg. m. of द्रुपद — of Drupada) · आत्मजां (acc. sg. f. of आत्मजा — daughter) · प्रति (indecl. — towards) · यः (nom. sg. m. of यद् — whoever) · नः (gen. pl. of अस्मद् — among us) · अनुप्रविशेत् (opt. 3 sg. of अनु + प्र + √विश् — intrudes) · मोहात् (abl. sg. m. of मोह — through folly) · सः (nom. sg. m. of तद् — he) · वै (indecl. — indeed) · द्वादशमासिकम् (acc. sg. n. of द्वादशमासिक, sc. ब्रह्मचर्यम् — for twelve months)
 
 **Imagery, sound & craft:** The picture hangs on whichever and intrudes, set down in “‘Whichever of us, through folly, intrudes”.
 
@@ -111,7 +111,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** Here Ulūpī made (forest): “Thus this exile of one another”.
 
-**Word-by-word:** वने (in the forest) · चरेद्वह्मचर्यमिति (care—an animal + dvah—original stem of द्वि q.v + mac—in comp. for 1. मद् + aryam—a woman of the third caste + iti—thus) · वः (your) · समयः (through) · कृतः (done) · तदिदं (tad—that + idaṃ—this) · दौपदीहेतोरन्योन्यस्य (uncertain) · प्रवासनम् (killing)
+**Word-by-word:** वने (loc. sg. n. of वन — in the forest) · चरेत् (opt. 3 sg. of √चर् — should observe) · ब्रह्मचर्यम् (nom. sg. n. of ब्रह्मचर्य — celibacy) · इति (indecl. — thus) · वः (gen. pl. of त्वद् — your) · समयः (nom. sg. m. of समय — compact) · कृतः (pp. nom. sg. m. of √कृ — made) · तत् (nom. sg. n. of तद् — that) · इदं (nom. sg. n. of इदम् — this) · दौपदीहेतोः (abl. sg. m. of दौपदीहेतु — on account of Draupadī) · अन्योन्यस्य (gen. sg. n. of अन्योन्य — of one another) · प्रवासनम् (nom. sg. n. of प्रवासन — exile)
 
 **Imagery, sound & craft:** Sound and surface meet in forest: “Thus this exile of one another”.
 
@@ -127,7 +127,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** 1.234.27 brings Ulūpī forward on dharma duty — “You undertook it there for the”.
 
-**Word-by-word:** कृतवांस्त्र (uncertain) · धर्मार्थमत्र (dharmārtham—for religious purposes + atra—here) · धरमों (dharma (OCR variant)) · न (not) · दुष्यति (duṣ—in comp. for दुस् + yati—‘a striver’) · परित्राणं (protection) · च (and) · कर्तव्यमार्तानां (kartav—separation + yam—whom + ārtānāṃ—painful occurrence) · पृथुलोचन (pṛthu—Pṛthā + loca—sight + na—not)
+**Word-by-word:** कृतवान् (pp. nom. sg. m. of √कृ — undertook) · तत् (printed त्र, read तत्; acc. sg. n. of तद् — that) · धर्मार्थम् (indecl. — for the sake of dharma) · अत्र (indecl. — here) · धर्मः (printed धरमों, read धर्मः; nom. sg. m. of धर्म — dharma) · न (indecl. — not) · दुष्यति (pres. 3 sg. of √दुष् — is violated) · परित्राणं (nom. sg. n. of परित्राण — rescue) · च (indecl. — and) · कर्तव्यम् (nom. sg. n. of कृत्य — to be done) · आर्तानां (gen. pl. m. of आर्त — of the distressed) · पृथुलोचन (voc. sg. m. of पृथुलोचन — O wide-eyed one)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — dharma and duty in “You undertook it there for the”.
 
@@ -143,7 +143,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** Ulūpī moves dharma vow (1.234.28): “and even if there were some”, and then and even if there were some subtle transgression of that vow.
 
-**Word-by-word:** कृत्वा (having done / made) · मम (my) · परित्राणं (protection) · तव (your) · धरमों (dharma (OCR variant)) · न (not) · लुप्यते (uncertain) · यदि (if) · वाप्यस्य (uncertain) · धर्मस्य (of dharma) · सूक्ष्मोऽपि (sand + also / even) · स्याद्ध्यतिक्रमः (uncertain)
+**Word-by-word:** कृत्वा (gerund of √कृ — having done) · मम (gen. sg. of अस्मद् — of me) · परित्राणं (acc. sg. n. of परित्राण — rescue) · तव (gen. sg. of त्वद् — your) · धर्मः (printed धरमों, read धर्मः; nom. sg. m. of धर्म — dharma) · न (indecl. — not) · लुप्यते (pres. 3 sg. pass. of √लुप् — is broken) · यदि (indecl. — if) · वा (indecl. — or) · अपि (indecl. — even) · अस्य (gen. sg. n. of इदम् — of this) · धर्मस्य (gen. sg. m. of धर्म — vow) · सूक्ष्मः (nom. sg. m. of सूक्ष्म — subtle) · अपि (indecl. — even) · स्यात् (opt. 3 sg. of √अस् — there were) · हि (indecl. — indeed) · अतिक्रमः (nom. sg. m. of अतिक्रम — transgression)
 
 **Imagery, sound & craft:** The concrete detail is dharma and vow: “and even if there were some”.
 
@@ -159,7 +159,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** The move at 1.234.29 is Ulūpī's — “even that would become dharma for”.
 
-**Word-by-word:** स (he / that) · च (and) · ते (they / your) · धर्म (dharma / duty) · एव (even / just) · स्याद्दत्वा (syād—in comp. for स्यात् + dat—often ifc + vā—or) · प्राणान्ममार्जुन (uncertain) · भक्तां (bhak—aspirate of ब + tāṃ—her / that) · च (and) · भज (uncertain) · मां (me) · पार्थ (Pārtha (Arjuna)) · सतामेतन्मतं (uncertain) · प्रभो (O lord)
+**Word-by-word:** स (nom. sg. m. of तद् — that) · च (indecl. — and) · ते (gen. sg. of त्वद् — for you) · धर्मः (nom. sg. m. of धर्म — dharma) · एव (indecl. — itself) · स्यात् (opt. 3 sg. of √अस् — would become) · दत्त्वा (gerund of √दा — by giving) · प्राणान् (acc. pl. m. of प्राण — life) · मम (gen. sg. of अस्मद् — my) · अर्जुन (voc. sg. m. of अर्जुन — O Arjuna) · भक्तां (acc. sg. f. of भक्ता — devoted) · च (indecl. — and) · भज (imper. 2 sg. of √भज् — cherish) · मां (acc. sg. of अस्मद् — me) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · सतां (gen. pl. m. of सत् — of the virtuous) · एतत् (nom. sg. n. of एतद् — this) · मतं (nom. sg. n. of मत — judgment) · प्रभो (voc. sg. m. of प्रभु — O lord)
 
 **Imagery, sound & craft:** What the eye lands on is dharma and life — “even that would become dharma for”.
 
@@ -175,7 +175,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** At 1.234.30, Ulūpī moves — “If you do not do this” — and the turn falls on life dharma.
 
-**Word-by-word:** न (not) · करिष्यसि (to be done) · चेदेवं (cai—and + devaṃ—god) · मृतां (uncertain) · मामुपधारय (mām—me + upa—near- + dhā—in 2. तिरो-धा॑ + raya—quick motion) · प्राणदानान्महाबाहो (prā—forth- + ṇa—not + dānān—the act of giving + mahā—great + bāho—the arm = 1. बाहु) · चर (uncertain) · धर्ममनुत्तमम् (dhar—aspirate of the preceding letter + mama—my + nu—now / indeed + ttam—‘gift’ + am—not-)
+**Word-by-word:** न (indecl. — not) · करिष्यसि (fut. 2 sg. of √कृ — you will do) · चेत् (indecl. — if) · एवं (indecl. — thus) · मृतां (acc. sg. f. of मृत — dead) · मां (acc. sg. of अस्मद् — me) · उपधारय (imper. 2 sg. of उप + √धृ — consider) · प्राणदानात् (abl. sg. n. of प्राणदान — by the gift of life) · महाबाहो (voc. sg. m. of महाबाहु — O mighty-armed one) · चर (imper. 2 sg. of √चर् — practice) · धर्मम् (acc. sg. m. of धर्म — dharma) · अनुत्तमम् (acc. sg. m. of अनुत्तम — supreme)
 
 **Imagery, sound & craft:** “If you do not do this”: the visible furniture of the verse is life and dharma.
 
@@ -191,7 +191,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** Ulūpī is the mover at 1.234.31: “for you ever protect the helpless”, which puts refuge men on the table.
 
-**Word-by-word:** शरणं (refuge) · च (and) · प्रपन्नास्मि (pra—forth- + pannā—fallen + smi—indeed (past marker)) · त्वामद्य (tvām—you (acc.) + adya—today) · पुरुषोत्तम (uncertain) · दीनाननाथान्कौन्तेय (uncertain) · परिरक्षसि (pari—around- + rakṣasi—guarding) · नित्यशः (uncertain)
+**Word-by-word:** शरणं (acc. sg. n. of शरण — refuge) · च (indecl. — and) · प्रपन्नास्मि (perf. 1 sg. of प्र + √पद् — I have sought) · त्वां (acc. sg. of त्वद् — you) · अद्य (indecl. — today) · पुरुषोत्तम (voc. sg. m. of पुरुषोत्तम — O best of men) · दीनान् (acc. pl. m. of दीन — the helpless) · अनाथान् (acc. pl. m. of अनाथ — the forlorn) · कौन्तेय (voc. sg. m. of कौन्तेय — O son of Kuntī) · परिरक्षसि (pres. 2 sg. of परि + √रक्ष् — you protect) · नित्यशः (indecl. — always)
 
 **Imagery, sound & craft:** The picture hangs on refuge and men, set down in “for you ever protect the helpless”.
 
@@ -207,7 +207,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** 1.234.32 has Ulūpī moves refuge desire: “filled with longing, I beg you—therefore”.
 
-**Word-by-word:** साऽहं (she / that + I) · शरणमभ्येमि (uncertain) · रोरवीमि (uncertain) · च (and) · दुःखिता (pained) · याचे (a petition) · त्वां (you (acc.)) · चाभिकामाहं (ca—and + bhi—aspirate of ब + kām—who? (f.) + āhaṃ—said) · तस्मात्कुरु (uncertain) · मम (my) · प्रियम् (agreeably) · स (he / that) · त्वमात्मप्रदानेन (tvam—you + ātma—self + pra—forth- + dāne—in giving + na—not) · सकामां (sa—he / that + kā—who? (f.) + māṃ—me) · कर्तुमर्हसि (kart—v.l. for कर्त्र् q.v + umar—a city + hasi—indeed)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · अहं (nom. sg. of अस्मद् — I) · शरणं (acc. sg. n. of शरण — refuge) · अभ्येमि (pres. 1 sg. of अभि + √इ — I come) · रोरवीमि (intens. pres. 1 sg. of √रु — I weep) · च (indecl. — and) · दुःखिता (nom. sg. f. of दुःखिता — in distress) · याचे (pres. 1 sg. middle of √याच् — I beg) · त्वां (acc. sg. of त्वद् — you) · च (indecl. — and) · अभिकामा (nom. sg. f. of अभिकामा — filled with longing) · अहं (nom. sg. of अस्मद् — I) · तस्मात् (indecl. — therefore) · कुरु (imper. 2 sg. of √कृ — do) · मम (gen. sg. of अस्मद् — my) · प्रियम् (acc. sg. n. of प्रिय — what is dear) · स (nom. sg. m. of तद् — he) · त्वम् (nom. sg. of त्वद् — you) · आत्मप्रदानेन (instr. sg. n. of आत्मप्रदान — by the gift of yourself) · सकामां (acc. sg. f. of सकामा — fulfilled in desire) · कर्तुम् (infinitive of √कृ — to make) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** Sound and surface meet in refuge and desire: “filled with longing, I beg you—therefore”.
 
@@ -223,7 +223,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** Vaiśampāyana says the thing that matters, son dharma: “Addressed thus by the daughter of”.
 
-**Word-by-word:** एवमुक्तस्तु (uncertain) · कौन्तेयः (Kaunteya) · पन्नगेश्वरकन्यया (pannage—Cerasus Puddum + śva—in comp. for 1. श्वन् + rakan—the sun gem + ya—who / which + yā—who / which (f.)) · कृतवांस्त्तथा (uncertain) · सर्वं (all / everything) · धर्मुद्देश्य (uncertain) · कारणम् (cause)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · तु (indecl. — then) · कौन्तेयः (nom. sg. m. of कौन्तेय — the son of Kuntī) · पन्नगेश्वरकन्यया (instr. sg. f. of पन्नगेश्वरकन्या — by the daughter of the serpent lord) · कृतवान् (pp. nom. sg. m. of √कृ — did) · तथा (indecl. — so) · सर्वं (acc. sg. n. of सर्व — everything) · धर्मम् (acc. sg. m. of धर्म — dharma) · उद्देश्य (gerund of उद् + √दिश् — having in view) · कारणम् (acc. sg. n. of कारण — as motive)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — son and dharma in “Addressed thus by the daughter of”.
 
@@ -239,7 +239,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** What moves at 1.234.34 is Vaiśampāyana with palace son in hand: “Having passed that night in the”.
 
-**Word-by-word:** स (he / that) · नागभवने (nāga—N. of the numbers 7 + bha—aspirate of ब + vane—in the forest) · रात्रि (uncertain) · तामुषित्वा (uncertain) · प्रतापवान् (valiant) · पुत्रमुत्पादयामास (putr—or पुद् + amut—a pronom. base + pād—also ifc + ayā—going + mā—do not / may not + sa—he / that) · स (he / that) · तस्यां (in her) · सुमनोहरम् (su—well- + man—in comp. for 1. मद् + ohar—bringing near + am—not-)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · नागभवने (loc. sg. n. of नागभवन — in the nāga palace) · रात्रिं (printed रात्रि, read रात्रिं; acc. sg. f. of रात्रि — the night) · तां (acc. sg. f. of तद् — that) · उषित्वा (gerund of √वस् — having passed) · प्रतापवान् (nom. sg. m. of प्रतापवत् — the mighty hero) · पुत्रम् (acc. sg. m. of पुत्र — son) · उत्पादयामास (perf. 3 sg. of उत् + √पद् (caus.) — begot) · स (nom. sg. m. of तद् — he) · तस्यां (loc. sg. f. of तद् — upon her) · सुमनोहरम् (acc. sg. m. of सुमनोहर — most handsome)
 
 **Imagery, sound & craft:** The concrete detail is palace and son: “Having passed that night in the”.
 
@@ -255,7 +255,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** “When the sun rose, he departed” — so 1.234.35 sets Vaiśampāyana and strength in motion.
 
-**Word-by-word:** इरावानं (irā—a draught + vānaṃ—an arrow) · महाभागं (mahā—great + bhāgaṃ—a part) · महाबलपराक्रमम् (of great power and strength) · उदितेऽरुणतः (ascending or rising + the plants Betula) · सूर्यं (sun) · कौरव्यस्य (O descendant of Kuru) · निवेशनात् (ni—down- + vai—indeed + śanāt—N. of Śiva)
+**Word-by-word:** इरावन्तं (printed इरावानं, read इरावन्तं; acc. sg. m. of इरावत् — Irāvān) · महाभागं (acc. sg. m. of महाभाग — illustrious) · महाबलपराक्रमम् (acc. sg. m. of महाबलपराक्रम — of great strength and prowess) · उदिते (loc. sg. m. of उदित — risen) · अभ्युत्थितः (printed अरुणतः, read अभ्युत्थितः; pp. nom. sg. m. of अभि + उत् + √स्था — having risen up) · सूर्ये (printed सूर्यं, read सूर्ये; loc. sg. m. of सूर्य — the sun) · कौरव्यस्य (gen. sg. m. of कौरव्य — of Kauravya) · निवेशनात् (abl. sg. n. of निवेशन — from the abode)
 
 **Imagery, sound & craft:** What the eye lands on is strength — “When the sun rose, he departed”.
 
@@ -271,7 +271,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** Here Ulūpī took (having come): “Having come back again to Gaṅgādvāra”.
 
-**Word-by-word:** आगतस्तु (come + tu—but/indeed) · पुनस्त्र (uncertain) · गङ्गाद्वारं (gaṅgā—Gaṅgā + dvāraṃ—door) · तया (by her) · सह (with) · परित्यज्य (having left or abandoned &c) · गता (gone) · साध्वी (a chaste or virtuous woman) · उलूपी (Ulūpī) · निजमन्दिरं (uncertain)
+**Word-by-word:** आगतः (pp. nom. sg. m. of आ + √गम् — having come) · तु (indecl. — but) · पुनः (indecl. — again) · तत्र (printed ...स्त्र, read तत्र; indecl. — there) · गङ्गाद्वारं (acc. sg. n. of गङ्गाद्वार — to Gaṅgādvāra) · तया (instr. sg. f. of तद् — with her) · सह (indecl. — together) · परित्यज्य (gerund of परि + √त्यज् — having taken leave) · गता (pp. nom. sg. f. of √गम् — gone) · साध्वी (nom. sg. f. of साध्वी — the virtuous woman) · उलूपी (nom. sg. f. of उलूपी — Ulūpī) · निजमन्दिरं (acc. sg. n. of निजमन्दिर — to her own dwelling)
 
 **Imagery, sound & craft:** “Having come back again to Gaṅgādvāra”: the visible furniture of the verse is having and come.
 
@@ -287,7 +287,7 @@ The range opens at 1.234.21 with Arjuna — this vow of celibacy for twelve mont
 
 **What happens:** 1.234.37 brings Vaiśampāyana forward on boon — “after granting him the boon of”.
 
-**Word-by-word:** दत्त्वा (having given) · वरमजेयत्वं (varam—boon / excellent + aje—a drove + ya—who / which + tvaṃ—you) · जले (in water) · सर्वत्र (everywhere) · भारत (Bhārata (descendant of Bharata)) · साध्या (uncertain) · जलचराः (‘water-goer’) · सर्वे (all) · भविष्यन्ति (they will be) · न (not) · संशयः (doubt)
+**Word-by-word:** दत्त्वा (gerund of √दा — having given) · वरम् (acc. sg. m. of वर — boon) · अजेयत्वं (acc. sg. n. of अजेयत्व — invincibility) · जले (loc. sg. n. of जल — in water) · सर्वत्र (indecl. — everywhere) · भारत (voc. sg. m. of भारत — O Bhārata) · साध्याः (printed साध्या, read साध्याः; nom. pl. m. of साध्य — subject to your will) · जलचराः (nom. pl. m. of जलचर — water-dwelling creatures) · सर्वे (nom. pl. m. of सर्व — all) · भविष्यन्ति (fut. 3 pl. of √भू — shall be) · न (indecl. — not) · संशयः (nom. sg. m. of संशय — doubt)
 
 **Imagery, sound & craft:** The picture hangs on boon, set down in “after granting him the boon of”.
 

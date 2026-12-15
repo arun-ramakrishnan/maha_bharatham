@@ -31,7 +31,7 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 **What happens:** Kṛṣṇa is the mover at 1.239.21: “I shall undertake anything at all”, which puts tell means on the table.
 
-**Word-by-word:** प्राप्तौ (reached) · तु (but / indeed) · क (uncertain) · उपायः (approaching) · स्यात्तं (syāt—pron. base of 3rd person + taṃ—him / that) · ब्रवीहि (uncertain) · जनार्दन (Janārdana (Kṛṣṇa)) · आस्थास्यामि (uncertain) · तदा (then) · सर्वं (all / everything) · यदि (if) · शक्यं (possible) · नरेण (nare—man + ṇa—not) · तत् (that)
+**Word-by-word:** प्राप्तौ (loc. sg. f. of प्राप्ति — for obtaining) · तु (indecl. — then) · कः (nom. sg. m. of किम् — what) · उपायः (nom. sg. m. of उपाय — means) · स्यात् (opt. 3 sg. of √अस् — may be) · तं (acc. sg. m. of तद् — that) · ब्रवीहि (imper. 2 sg. of √ब्रू — tell) · जनार्दन (voc. sg. m. of जनार्दन — O Janārdana) · आस्थास्यामि (fut. 1 sg. of आ + √स्था — I shall undertake) · तदा (indecl. — then) · सर्वं (acc. sg. n. of सर्व — anything) · यदि (indecl. — if) · शक्यं (nom. sg. n. of शक्य — possible) · नरेण (instr. sg. m. of नर — for a mortal) · तत् (nom. sg. n. of तद् — that)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — tell and means in “I shall undertake anything at all”.
 
@@ -47,7 +47,7 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 **What happens:** It is Kṛṣṇa who carries 1.239.22, on men nature: “Self-choice ( _svayaṃvara_ ) is the”.
 
-**Word-by-word:** स्वयं (himself) · वरः (boon / best) · क्षत्रियाणां (of the kṣatriyas) · विवाहः (leading away) · पुरुषर्षभ (O bull among men) · स (he / that) · च (and) · संशयितः (irresolute) · पार्थ (Pārtha (Arjuna)) · स्वभावस्यानिमित्ततः (svabhāva—own condition or state of being + syā—pron. base of 3rd person + ni—down- + mit—anything set up or erected + tat—that + aḥ—not-)
+**Word-by-word:** स्वयंवरः (nom. sg. m. of स्वयंवर — self-choice) · क्षत्रियाणां (gen. pl. m. of क्षत्रिय — for Kṣatriyas) · विवाहः (nom. sg. m. of विवाह — marriage) · पुरुषर्षभ (voc. sg. m. of पुरुषर्षभ — O bull among men) · स (nom. sg. m. of तद् — that) · च (indecl. — yet) · संशयितः (nom. sg. m. of संशयित — uncertain) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · स्वभावस्य (gen. sg. m. of स्वभाव — of nature) · अनिमित्ततः (abl. sg. n. of अनिमित्त used adverbially — unpredictably)
 
 **Imagery, sound & craft:** The concrete detail is men and nature: “Self-choice ( _svayaṃvara_ ) is the”.
 
@@ -63,7 +63,7 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 **What happens:** The verse opens with Kṛṣṇa in play — “those who know dharma recognize it” — before attention shifts to dharma form.
 
-**Word-by-word:** प्रसह्य (by force) · हरणं (seizure/abduction) · चापि (and also) · क्षत्रियाणां (of the kṣatriyas) · प्रशस्यते (excellence) · विवाहहेतुः (vi—apart- + vā—or + ha—indeed + he—O! + tuḥ—but / indeed) · शूराणामिति (uncertain) · धर्मविदो (knowing the l° or duty) · विदुः (intelligent)
+**Word-by-word:** प्रसह्य (gerund of प्र + √सह् — by force) · हरणं (nom. sg. n. of हरण — abduction) · च (indecl. — and) · अपि (indecl. — too) · क्षत्रियाणां (gen. pl. m. of क्षत्रिय — for Kṣatriyas) · प्रशस्यते (pres. 3 sg. pass. of प्र + √शंस् — is praised) · विवाहहेतुः (nom. sg. m. of विवाहहेतु — a valid cause of marriage) · शूराणाम् (gen. pl. m. of शूर — for heroes) · इति (indecl. — thus) · धर्मविदः (nom. pl. m. of धर्मविद् — those who know dharma) · विदुः (perf. 3 pl. of √विद् — recognize)
 
 **Imagery, sound & craft:** What the eye lands on is dharma and form — “those who know dharma recognize it”.
 
@@ -79,7 +79,7 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 **What happens:** What moves at 1.239.24 is Kṛṣṇa with sister might in hand: “Therefore, O Arjuna, carry off my”.
 
-**Word-by-word:** स (he / that) · त्वमर्जुन (tvam—you + arjuna—Arjuna) · कल्याणीं (auspicious lady) · प्रसह्य (by force) · भगिनीं (sister) · मम (my) · यतिरूपधरस्तं (yati—‘a striver’ + rūpa—form + dhar—aspirate of the preceding letter + as—not- + taṃ—him / that) · तु (but / indeed) · यथा (as) · कालविपाकता (kāla—time + vipā—speech + katā—Strychnos Potatorum) · हर (uncertain) · स्वयंवरे (svayaṃ—himself + vare—stopping) · ह्यस्याः (uncertain) · को (who?) · वै (indeed) · वेद (uncertain) · चिकीर्षितम् (what was intended)
+**Word-by-word:** सः (nom. sg. m. of तद् — therefore) · त्वम् (nom. sg. of त्वद् — you) · अर्जुन (voc. sg. m. of अर्जुन — O Arjuna) · कल्याणीं (acc. sg. f. of कल्याणी — auspicious) · प्रसह्य (gerund of प्र + √सह् — by force) · भगिनीं (acc. sg. f. of भगिनी — sister) · मम (gen. sg. of अस्मद् — my) · यतिरूपधरः (nom. sg. m. of यतिरूपधर — wearing the guise of an ascetic) · तं (acc. sg. m. of तद् — that) · तु (indecl. — indeed) · यथा (indecl. — as) · कालविपाकता (nom. sg. f. of कालविपाकता — the ripeness of time) · हर (imper. 2 sg. of √हृ — carry off) · स्वयंवरे (loc. sg. m. of स्वयंवर — in a svayaṃvara) · हि (indecl. — for) · अस्याः (gen. sg. f. of इदम् — of her) · कः (nom. sg. m. of किम् — who) · वै (indecl. — indeed) · वेद (perf. 3 sg. of √विद् — can know) · चिकीर्षितम् (acc. sg. n. of चिकीर्षित — what she intends)
 
 **Imagery, sound & craft:** “Therefore, O Arjuna, carry off my”: the visible furniture of the verse is sister and might.
 
@@ -95,7 +95,7 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on having settled: “Having thus settled what was to”.
 
-**Word-by-word:** ततोऽर्जुनश्च (then + Arjuna + ca—and) · कृष्णश्च (and Kṛṣṇa) · विनिश्चित्येतिकृत्यताम् (uncertain) · शीघ्रगान्पुरुषानन्प्रेषयामासतुस्तदा (uncertain)
+**Word-by-word:** ततः (indecl. — then) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · च (indecl. — and) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · च (indecl. — and) · विनिश्चित्य (gerund of वि + नि + √चि — having settled) · इतिकृत्यतां (acc. sg. f. of इतिकृत्यता — what was to be done) · शीघ्रगान् (acc. pl. m. of शीघ्रग — swift-footed) · पुरुषान् (acc. pl. m. of पुरुष — messengers) · प्रेषयामासतुः (perf. 3 du. of प्र + √इष् (caus.) — dispatched) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The picture hangs on having and settled, set down in “Having thus settled what was to”.
 
@@ -111,7 +111,7 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 **What happens:** Here Yudhiṣṭhira moves (dharma mother): “and immediately upon hearing it, the”.
 
-**Word-by-word:** धर्मराजाय (‘king of justice’) · तत्सर्वमिन्द्रप्रस्थगताय (tat—that + sarvam—all / everything + indra—Indra + pra—forth- + sthaga—cunning + tāya—g. वृषा दि) · वै (indeed) · श्रुत्वैव (having just heard) · च (and) · महाबाहुरनुजज्ञे (uncertain) · समातृकः (together with a mother)
+**Word-by-word:** धर्मराजाय (dat. sg. m. of धर्मराज — to King Dharma) · तत् (acc. sg. n. of तद् — that) · सर्वम् (acc. sg. n. of सर्व — all) · इन्द्रप्रस्थगताय (dat. sg. m. of इन्द्रप्रस्थगत — staying at Indraprastha) · वै (indecl. — indeed) · श्रुत्वा (gerund of √श्रु — having heard) · एव (indecl. — immediately) · च (indecl. — and) · महाबाहुः (nom. sg. m. of महाबाहु — the mighty-armed) · अनुजज्ञे (perf. 3 sg. middle of अनु + √ज्ञा — gave his consent) · समातृकः (nom. sg. m. of समातृक — together with his mother)
 
 **Imagery, sound & craft:** Sound and surface meet in dharma and mother: “and immediately upon hearing it, the”.
 
@@ -127,7 +127,7 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 **What happens:** 1.239.27 brings Bhīma forward on news — “When the wise Kṛṣṇa heard this”.
 
-**Word-by-word:** भीमसेनस्तु (Bhīmasena + tu—but/indeed) · तच्छुत्वा (having heard that) · कृतकृत्यं (kṛt—only ifc + akṛtyaṃ—not to be done) · स्म (indeed (past marker)) · मन्यते (thinks) · इत्येवं (thus) · मनुजैरुक्तं (uncertain) · कृष्णः (Kṛṣṇa) · श्रुत्वा (having heard) · महामतिः (great-minded)
+**Word-by-word:** भीमसेनः (nom. sg. m. of भीमसेन — Bhīmasena) · तु (indecl. — indeed) · तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · कृतकृत्यं (nom. sg. n. of कृतकृत्य — the goal accomplished) · स्म (indecl. — past marker) · मन्यते (pres. 3 sg. middle of √मन् — considered) · इति (indecl. — thus) · एवं (indecl. — so) · मनुजैः (instr. pl. m. of मनुज — by the messengers) · उक्तं (pp. acc. sg. n. of √वच् — reported) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · श्रुत्वा (gerund of √श्रु — having heard) · महामतिः (nom. sg. m. of महामति — the wise)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — news in “When the wise Kṛṣṇa heard this”.
 
@@ -143,7 +143,7 @@ The range opens at 1.239.21 with Kṛṣṇa — tell me, O Janārdana, what mea
 
 **What happens:** Arjuna took heart (1.239.28): “he took leave of Pārtha, keeping”.
 
-**Word-by-word:** अनुज्ञाप्य (uncertain) · तदा (then) · पार्थं (Pārtha (Arjuna)) · हदि (in the heart) · स्थाप्य (having placed) · चिकीर्षितम् (what was intended) · इत्येवं (thus) · मनुजैः (‘ Manu -born’) · सार्थं (together with) · द्वारकां (Dvārakā) · समुपेयिवान् (uncertain)
+**Word-by-word:** अनुज्ञाप्य (gerund of अनु + √ज्ञा — having taken leave) · तदा (indecl. — then) · पार्थं (acc. sg. m. of पार्थ — Pārtha) · हृदि (loc. sg. n. of हृद् — within his heart) · स्थाप्य (gerund of √स्था (caus.) — keeping) · चिकीर्षितम् (acc. sg. n. of चिकीर्षित — the intended design) · इति (indecl. — thus) · एवं (indecl. — so) · मनुजैः (instr. pl. m. of मनुज — with his attendants) · सार्थं (indecl. — together) · द्वारकां (acc. sg. f. of द्वारका — to Dvārakā) · समुपेयिवान् (perf. 3 sg. of सम् + उप + √इ — returned)
 
 **Imagery, sound & craft:** The concrete detail is heart: “he took leave of Pārtha, keeping”.
 

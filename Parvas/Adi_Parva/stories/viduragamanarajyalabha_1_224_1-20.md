@@ -18,7 +18,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The verse follows Vidura into the court’s recognition of royal birth, letting “O King, without doubt your kinsmen must tell” mark the shift.
 
-**Word-by-word:** **श्रेयो** — in for श्रेयस् (secure stem under the printed inflection) · **न** — not/no · **वै** — indeed · **वाक्यं** — speech; sentence
+**Word-by-word:** राजन् (voc. sg. m. of राजन् — O king) · निःसंशयम् (indecl. — without doubt) · श्रेयः (nom. sg. n. of श्रेयस् — highest good) · वाच्यः (nom. sg. m. — to be told) · त्वम् (nom. sg. of युष्मद् — you) · असि (pres. 2 sg. of √अस् — are) · बान्धवैः (instr. pl. m. — by kinsmen) · न (indecl. — not) · तु (indecl. — but) · अशुश्रूषमाणे (loc. sg. m. pres. part. desid. of √श्रु — in one refusing to listen) · वै (indecl. — indeed) · वाक्यम् (nom. sg. n. — speech) · संप्रति (indecl. — at present) · तिष्ठति (pres. 3 sg. of √स्था — abides)
 
 **Imagery, sound & craft:** faces reading conduct and the listening assembly give the verse its visible grain; “O King, without doubt your kinsmen must tell” places them in relation.
 
@@ -34,7 +34,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The turn is practical rather than ornamental: Bhīṣma handles the court’s recognition of royal birth.
 
-**Word-by-word:** **प्रियं** — प्रियाल See under √ 1. प्री below (secure stem under the printed inflection) · **हितं** — benefit; welfare; dear · **च** — and · **भीष्मः** — Bhīṣma · **शान्तनवो** — = शानित (secure stem under the printed inflection) · **तन्न** — in for त॑द् (secure stem under the printed inflection)
+**Word-by-word:** प्रियम् (acc. sg. n. — pleasant) · हितम् (acc. sg. n. — salutary) · च (indecl. — and) · तत् (acc. sg. n. of तद् — that) · वाक्यम् (acc. sg. n. — speech) · उक्तवान् (perf. part. nom. sg. m. of √वच् — has spoken) · कुरुसत्तमः (nom. sg. m. — foremost of the Kurus: कुरु + सत्तम) · भीष्मः (nom. sg. m. — Bhīṣma) · शान्तनवः (nom. sg. m. — the son of Śāntanu) · राजन् (voc. sg. m. of राजन् — O king) · प्रतिगृह्लासि (pres. 2 sg. of प्रति-√ग्रह् — you accept) · तत् (acc. sg. n. of तद् — that) · न (indecl. — not) · च (indecl. — and)
 
 **Imagery, sound & craft:** faces reading conduct is the emblem; the listening assembly is the setting.
 
@@ -50,7 +50,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** Karṇa is placed inside the court’s recognition of royal birth: “Likewise, Droṇa has in many ways spoken the.”
 
-**Word-by-word:** **तथा** — thus; in that way · **द्रोणेन** — by Droṇa · **तच्च** — in for त॑द् (secure stem under the printed inflection) · **राधासुतः** — = -तनय (secure stem under the printed inflection) · **कर्णों** — Karṇa (secure stem under the printed inflection) · **मन्यते** — thinking one's self to be, passing for, appearing as (secure stem under the printed inflection) · **न** — not/no · **हितं** — benefit; welfare; dear
+**Word-by-word:** तथा (indecl. — likewise) · द्रोणेन (instr. sg. m. — by Droṇa) · बहुधा (indecl. — in many ways) · भाषितम् (nom. sg. n. pp. of √भाष् — spoken) · हितम् (nom. sg. n. — good) · उत्तमम् (nom. sg. n. — highest) · तत् (acc. sg. n. of तद् — that) · च (indecl. — and) · राधासुतः (nom. sg. m. — the son of Rādhā: राधा + सुत) · कर्णः (nom. sg. m. — Karṇa; printed कर्णों) · मन्यते (pres. 3 sg. of √मन् — considers) · न (indecl. — not) · हितम् (nom. sg. n. — good) · तव (gen. sg. of युष्मद् — for you)
 
 **Imagery, sound & craft:** The diction makes faces reading conduct tactile and the listening assembly audible.
 
@@ -66,7 +66,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** A specific decision or event appears in the court’s recognition of royal birth; Drupada’s court embodies it.
 
-**Word-by-word:** **चिन्तयंश्च** — in for चित् (secure stem under the printed inflection) · **न** — not/no · **राजंस्तव** — = राजन् 1 , a king, sovereign, chief or best of its kind (secure stem under the printed inflection) · **आभ्यां** — by/with those two · **पुरुषसिंहाभ्यां** — ‘man-lion’, an eminent man or hero (secure stem under the printed inflection) · **यो** — who; whichever · **वा** — or
+**Word-by-word:** चिन्तयन् (nom. sg. m. pres. part. of √चिन्त् — reflecting) · च (indecl. — and) · न (indecl. — not) · पश्यामि (pres. 1 sg. of √दृश् — I see) · राजन् (voc. sg. m. of राजन् — O king) · तव (gen. sg. of युष्मद् — of you) · सुहृत्तमम् (acc. sg. m. — best well-wisher: सुहृत् + तम; printed सुहत्तमम्) · आभ्याम् (abl. du. m. of इदम् — than these two) · पुरुषसिंहाभ्याम् (abl. du. m. — than the two lions among men: पुरुष + सिंह) · यः (nom. sg. m. of यद् — who) · वा (indecl. — or) · स्यात् (opt. 3 sg. of √अस् — might be) · प्रज्ञया (instr. sg. f. — in wisdom; printed प्ज्ञयाधिकः) · अधिकः (nom. sg. m. — superior)
 
 **Imagery, sound & craft:** a lion’s stride marks rank and presence; the listening assembly marks atmosphere.
 
@@ -82,7 +82,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The verse keeps the court’s recognition of royal birth close to Drupada’s court’s present situation.
 
-**Word-by-word:** **इमौ** — the base of some cases of the demonstrative pronoun इद॑म् (secure stem under the printed inflection) · **हि** — for; indeed · **वयसा** — = व॑यस् 2, a bird (secure stem under the printed inflection) · **प्रज्ञया** — = प्र-ज्ञु (secure stem under the printed inflection) · **च** — and · **त्वयि** — in you · **राजेन्द्र** — O king of kings · **तथा** — thus; in that way
+**Word-by-word:** इमौ (nom. du. m. of इदम् — these two) · हि (indecl. — for) · वृद्धौ (nom. du. m. — venerable; printed वृद्धौी) · वयसा (instr. sg. n. of वयस् — in age) · प्रज्ञया (instr. sg. f. — in wisdom) · च (indecl. — and) · श्रुतेन (instr. sg. n. — in sacred learning) · च (indecl. — and) · समौ (nom. du. m. — impartial) · च (indecl. — and) · त्वयि (loc. sg. of युष्मद् — toward you) · राजेन्द्र (voc. sg. m. — O lord of kings) · तथा (indecl. — likewise) · पाण्डुसुतेषु (loc. pl. m. — toward the sons of Pāṇḍu: पाण्डु + सुत) · च (indecl. — and)
 
 **Imagery, sound & craft:** The verse’s craft is compression: faces reading conduct and the listening assembly do the narrative work.
 
@@ -98,7 +98,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The action becomes legible through Drupada’s court and the court’s recognition of royal birth.
 
-**Word-by-word:** **च** — and · **भारत** — O Bhārata · **गयाच्चैव** — the city Gayā (secure stem under the printed inflection) · **न** — not/no · **संशयः** — doubt; uncertainty
+**Word-by-word:** धर्मे (loc. sg. m. — in righteousness; printed धरमे) · च (indecl. — and) · अनवरौ (nom. du. m. — not inferior) · राजन् (voc. sg. m. of राजन् — O king) · सत्यतायाम् (loc. sg. f. — in truthfulness; printed सत्यतायां) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata) · रामात् (abl. sg. m. — than Rāma) · दाशरथेः (abl. sg. m. of दाशरथि — than the son of Daśaratha) · च (indecl. — and) · एव (indecl. — even) · गयात् (abl. sg. m. — than Gaya) · च (indecl. — and) · एव (indecl. — even) · न (indecl. — not) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** faces reading conduct gives the verse rhythm; the listening assembly gives it depth.
 
@@ -114,7 +114,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The narrator lets Drupada’s court carry the court’s recognition of royal birth into its next posture.
 
-**Word-by-word:** **न** — not/no · **त्वयि** — in you · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · उक्तवन्तौ (nom. du. m. perf. part. of √वच् — have spoken) · अश्रेयः (acc. sg. n. of अश्रेयस् — harmful) · पुरस्तात् (indecl. — before) · अपि (indecl. — even) · किंचन (acc. sg. n. of किंचन — anything) · न (indecl. — not) · च (indecl. — and) · अपि (indecl. — also) · अपकृतम् (nom. sg. n. pp. of अप-√कृ — injury done) · किंचित् (nom. sg. n. — any) · अनयोः (gen. du. m. of इदम् — of these two) · लक्ष्यते (pres. pass. 3 sg. of √लक्ष् — is observed) · त्वयि (loc. sg. of युष्मद् — by you)
 
 **Imagery, sound & craft:** “Never before have they spoken anything harmful to” turns faces reading conduct into the verse’s hinge; the listening assembly gives the eye a resting place.
 
@@ -130,7 +130,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** Drupada’s court intervenes where the court’s recognition of royal birth matters most.
 
-**Word-by-word:** **त्वयि** — in you · **न** — not/no · **मन्त्रयेतां** — ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise (secure stem under the printed inflection) · **त्वच्छ्रेयः** — 6. °चति , to cover (secure stem under the printed inflection)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · उभौ (nom. du. m. — both) · पुरुषव्याघ्रौ (nom. du. m. — tigers among men: पुरुष + व्याघ्र) · अनागसि (loc. sg. m. — blameless) · नृपे (loc. sg. m. of नृप — when the king) · त्वयि (loc. sg. of युष्मद् — you) · न (indecl. — not) · मन्त्रयेताम् (opt. 3 du. of √मन्त्रय — the two should counsel) · त्वत् (abl. sg. of युष्मद् — your; printed त्वच्छ्रेयः) · श्रेयः (acc. sg. n. of श्रेयस् — welfare) · कथम् (indecl. — how; printed कर्थं) · सत्यपराक्रमौ (nom. du. m. — of unfailing prowess: सत्य + पराक्रम)
 
 **Imagery, sound & craft:** The sensory stress falls on faces reading conduct; the listening assembly extends it into the scene.
 
@@ -146,7 +146,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The frame tightens around the court’s recognition of royal birth as Drupada’s court acts.
 
-**Word-by-word:** **प्रज्ञावन्तौ** — to find out, discover, perceive, learn; etc.: -ज्ञा पयति , to show or point out (secure stem under the printed inflection) · **नराधिप** — = next; etc (secure stem under the printed inflection) · **त्वन्निमित्तमतो** — = त्वत् (secure stem under the printed inflection)
+**Word-by-word:** प्रज्ञावन्तौ (nom. du. m. — wisest) · नरश्रेष्ठौ (nom. du. m. — foremost of men: नर + श्रेष्ठ) · अस्मिन् (loc. sg. m. of इदम् — in this) · लोके (loc. sg. m. — world) · नराधिप (voc. sg. m. — O ruler of men: नर + अधिप) · त्वत् (abl. sg. of युष्मद् — on your) · निमित्तम् (indecl. — account) · अतः (indecl. — therefore) · न (indecl. — not) · इमौ (nom. du. m. of इदम् — these two) · किंचित् (indecl. — anything) · जिह्मम् (nom. sg. n. — crooked) · वदिष्यतः (fut. 3 du. of √वद् — will speak)
 
 **Imagery, sound & craft:** The image-field is carried by faces reading conduct; the listening assembly surrounds it with atmosphere.
 
@@ -162,7 +162,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** At this point the royal giver reshapes the royal gift-giving.
 
-**Word-by-word:** **इति** — thus; so (closing a quotation) · **मे** — of/to me; my · **कुरुनन्दन** — O delight of the Kurus · **न** — not/no · **चार्थहेतोर्ध्मज्ञौ** — = चर , a spy (secure stem under the printed inflection) · **वक्ष्यतः** — to grow, increase, be strong or powerful; to be angry, : वक्षयति , to make grow, cause to be strong (secure stem under the printed inflection)
+**Word-by-word:** इति (indecl. — such) · मे (gen. sg. of अस्मद् — my) · नैष्ठिकी (nom. sg. f. — settled) · बुद्धिः (nom. sg. f. — conviction) · वर्तते (pres. 3 sg. mid. of √वृत् — stands; printed इवर्तते) · न (indecl. — nor) · च (indecl. — and) · अर्थहेतोः (abl. sg. m. — for the sake of wealth: अर्थ + हेतु) · धर्मज्ञौ (nom. du. m. — knowers of righteousness: धर्म + ज्ञ; printed ध्मज्ञौ) · वक्ष्यतः (fut. 3 du. of √वच् — will speak) · पक्षसंश्रितम् (acc. sg. n. — partisan: पक्ष + संश्रित)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting piled royal wealth imply the listening assembly.
 
@@ -178,7 +178,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** Instead of leaving the court’s recognition of royal birth abstract, the verse gives it to Duryodhana.
 
-**Word-by-word:** **एतद्द्धि** — for this indeed (OCR-corrupt sandhi) · **परमं** — supreme; highest · **श्रेयो** — in for श्रेयस् (secure stem under the printed inflection) · **मन्येऽहं** — I think; I suppose (after sandhi split) · **तव** — of you; your · **भारत** — O Bhārata · **पुत्रा** — sons
+**Word-by-word:** एतत् (nom. sg. n. of एतत् — this) · हि (indecl. — for) · परमम् (nom. sg. n. — supreme) · श्रेयः (nom. sg. n. of श्रेयस् — welfare) · मन्ये (pres. 1 sg. of √मन् — I consider) · अहम् (nom. sg. of अस्मद् — I) · तव (gen. sg. of युष्मद् — your) · भारत (voc. sg. m. — O Bharata) · दुर्योधनप्रभृतयः (nom. pl. m. — headed by Duryodhana: दुर्योधन + प्रभृति) · पुत्राः (nom. pl. m. — sons) · राजन् (voc. sg. m. of राजन् — O king) · यथा (indecl. — as) · तव (gen. sg. of युष्मद् — your)
 
 **Imagery, sound & craft:** Sound and sight meet around faces reading conduct, while the listening assembly supplies the background.
 
@@ -194,7 +194,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** the summoned elders occupies the foreground while the widening of the royal council supplies the pressure.
 
-**Word-by-word:** **तथैव** — even so; likewise · **पुत्रा** — sons · **संशयः** — doubt; uncertainty · **तेषु** — among them; in those
+**Word-by-word:** तथैव (indecl. — likewise) · पाण्डवेयाः (nom. pl. m. — the Pāṇḍavas) · ते (nom. pl. m. of तद् — they) · पुत्राः (nom. pl. m. — sons) · राजन् (voc. sg. m. of राजन् — O king) · न (indecl. — not) · संशयः (nom. sg. m. — doubt) · तेषु (loc. pl. m. — toward them) · चेत् (indecl. — if) · अहितम् (acc. sg. n. — harmful) · किंचित् (acc. sg. n. — anything) · मन्त्रयेयुः (opt. 3 pl. of √मन्त्रय — would advise) · अतद्विदः (nom. pl. m. — not knowing that: अ + तद् + विद्; printed अतद्धिदः)
 
 **Imagery, sound & craft:** elders summoned to judgment gives the image motion; the listening assembly fixes its scale.
 
@@ -210,7 +210,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The range’s larger problem reaches Drupada’s court as the court’s recognition of royal birth.
 
-**Word-by-word:** **मन्त्रिणस्ते** — = मन्त्रिन् , a king's counsellor, minister (secure stem under the printed inflection) · **न** — not/no · **च** — and · **श्रेयः** — supreme good; better welfare · **विशेषतः** — especially; particularly · **अथ** — now; then · **ते** — they; those · **स्वेषु** — mf n. own, one's own, my own, thy own, his own, her own, our own, their own etc. , etc. etc (secure stem under the printed inflection)
+**Word-by-word:** मन्त्रिणः (nom. pl. m. of मन्त्रिन् — ministers) · ते (gen. sg. of युष्मद् — your) · न (indecl. — not) · च (indecl. — and) · श्रेयः (acc. sg. n. of श्रेयस् — highest good) · प्रपश्यन्ति (pres. 3 pl. of प्र-√दृश् — see) · विशेषतः (indecl. — especially) · अथ (indecl. — and if) · ते (gen. sg. of युष्मद् — your) · हृदये (loc. sg. n. — in heart) · राजन् (voc. sg. m. of राजन् — O king) · विशेषः (nom. sg. m. — partiality) · स्वेषु (loc. pl. m. of स्व — toward your own) · वर्तते (pres. 3 sg. of √वृत् — dwells) · अन्तरस्थम् (acc. sg. n. — what lies within: अन्तर + स्थ) · विवृण्वानाः (nom. pl. m. pres. part. of वि-√वृ — laying bare) · श्रेयः (acc. sg. n. of श्रेयस् — welfare) · कुर्युः (opt. 3 pl. of √कृ — would bring about) · न (indecl. — not; printed कुर्युरन) · ते (gen. sg. of युष्मद् — your) · ध्रुवम् (indecl. — surely)
 
 **Imagery, sound & craft:** The central image is faces reading conduct; the listening assembly frames it for the court.
 
@@ -226,7 +226,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** Drupada’s court moves the scene past general talk and into the court’s recognition of royal birth.
 
-**Word-by-word:** **तव** — of you; your · **निश्वयः** — for निस् before च् , छ् (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** एतत् (indecl. — for this) · अर्थम् (acc. sg. m. — reason) · इमौ (nom. du. m. of इदम् — these two) · राजन् (voc. sg. m. of राजन् — O king) · महात्मानौ (nom. du. m. — high-souled) · महाद्युती (nom. du. m. — greatly radiant) · न (indecl. — not) · ऊचतुः (perf. 3 du. of √वच् — the two spoke; printed नोचतुः) · विवृतम् (acc. sg. n. pp. of वि-√वृ — openly; printed विवृतं) · किंचित् (acc. sg. n. — anything) · न (indecl. — not) · हि (indecl. — for) · एषः (nom. sg. m. of एतद् — this) · तव (gen. sg. of युष्मद् — your) · निश्चयः (nom. sg. m. — resolve)
 
 **Imagery, sound & craft:** royal feast dominates the foreground, and the listening assembly broadens the scene.
 
@@ -242,7 +242,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** Drupada’s court confronts the detail that governs the court’s recognition of royal birth.
 
-**Word-by-word:** **पुरुषर्षभौ** — = -पुंगव (secure stem under the printed inflection) · **पुरुषव्याघ्र** — tiger among men · **तव** — of you; your · **ते** — they; those
+**Word-by-word:** यत् (indecl. — what) · च (indecl. — and) · अपि (indecl. — also) · अशक्यताम् (acc. sg. f. — invincibility) · तेषाम् (gen. pl. m. of तद् — of them) · आहतुः (perf. 3 du. of √अह् — the two said) · पुरुषर्षभौ (nom. du. m. — bulls among men: पुरुष + ऋषभ) · तत् (nom. sg. n. of तद् — that) · तथा (indecl. — so) · पुरुषव्याघ्र (voc. sg. m. — O tiger among men) · तव (gen. sg. of युष्मद् — to you) · तत् (nom. sg. n. of तद् — that) · भद्रम् (nom. sg. n. — good fortune; printed तद्धद्रमस्तु) · अस्तु (imper. 3 sg. of √अस् — let be) · ते (gen. sg. of युष्मद् — to you)
 
 **Imagery, sound & craft:** The image moves from a bull’s strength outward to the listening assembly.
 
@@ -258,7 +258,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The scene asks what Arjuna will do with the collision of the two armies; “How indeed could the glorious Pāṇḍava Dhanañjaya” begins the answer.
 
-**Word-by-word:** **कथं** — how; why · **हि** — for; indeed · **पाण्डवः** — a Pāṇḍava · **श्रीमान्सव्यसाची** — Śrī; prosperity/goddess (secure stem under the printed inflection)
+**Word-by-word:** कथम् (indecl. — how) · हि (indecl. — indeed) · पाण्डवः (nom. sg. m. — the Pāṇḍava) · श्रीमान् (nom. sg. m. — glorious) · सव्यसाची (nom. sg. m. — ambidextrous archer) · धनञ्जयः (nom. sg. m. — Dhanañjaya) · शक्यः (nom. sg. m. — able to be) · विजेतुम् (infinitive of वि-√जि — conquered) · संग्रामे (loc. sg. m. — in battle) · राजन् (voc. sg. m. of राजन् — O king) · मघवता (instr. sg. m. of मघवन् — by Indra) · अपि (indecl. — even) · हि (indecl. — indeed)
 
 **Imagery, sound & craft:** “How indeed could the glorious Pāṇḍava Dhanañjaya” asks the reader to see meeting weapons and dust before parsing the listening assembly.
 
@@ -274,7 +274,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The narrative ties Bhīma’s movement to the royal gift-giving.
 
-**Word-by-word:** **भीमसेनो** — Bhīmasena (secure stem under the printed inflection) · **राक्षसानां** — mf n. belonging to or like a Rakṣas , demoniacal, infested by demons, etc. etc (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** भीमसेनः (nom. sg. m. — Bhīmasena) · महाबाहुः (nom. sg. m. — mighty-armed) · नागायुतबलः (nom. sg. m. — of the strength of ten thousand elephants: नाग + अयुत + बल) · महान् (nom. sg. m. — great) · राक्षसानाम् (gen. pl. m. — of the rākṣasas) · भयकरः (nom. sg. m. — causing terror: भय + कर) · बाहुशाली (nom. sg. m. — mighty-armed) · महाबलः (nom. sg. m. — of great strength)
 
 **Imagery, sound & craft:** The verse lets royal feast absorb the action and an elephant’s mass witness it.
 
@@ -290,7 +290,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The range narrows to the collision of the two armies; the opposing warriors supplies the action.
 
-**Word-by-word:** **हिडिम्बो** — of a gigantic Rākṣasa slain by Bhīma (secure stem under the printed inflection) · **येन** — by which; through whom · **बाहुयुद्धेन** — ‘ a° -fight’, a close fight (secure stem under the printed inflection) · **भारत** — O Bhārata · **यो** — who; whichever · **तथा** — thus; in that way · **च** — and
+**Word-by-word:** हिडिम्बः (nom. sg. m. — Hiḍimba) · निहतः (nom. sg. m. pp. of नि-√हन् — slain) · येन (instr. sg. m. of यद् — by whom) · बाहुयुद्धेन (instr. sg. n. — in wrestling combat: बाहु + युद्ध) · भारत (voc. sg. m. — O Bhārata) · यः (nom. sg. m. of यद् — who) · रावणसमः (nom. sg. m. — equal to Rāvaṇa: रावण + सम) · युद्धे (loc. sg. n. — in battle; printed यु्द्धे) · तथा (indecl. — likewise) · च (indecl. — and) · बकराक्षसः (nom. sg. m. — the rākṣasa Baka: बक + राक्षस)
 
 **Imagery, sound & craft:** The verse works by contrast, setting meeting weapons and dust beside the listening assembly.
 
@@ -306,7 +306,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The scene changes by making Bhīma answer the collision of the two armies.
 
-**Word-by-word:** **स** — he; that · **राजेन्द्र** — O king of kings · **भीमो** — Bhīma; terrible · **कथं** — how; why · **स्म** — स्मा , a particle perhaps originally equivalent to ‘ever’, ‘always’ (secure stem under the printed inflection) · **शक्येत** — could be possible
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · युध्यमानः (nom. sg. m. pres. part. mid. of √युध् — fighting) · राजेन्द्र (voc. sg. m. — O lord of kings) · भीमः (nom. sg. m. — Bhīma) · भीमपराक्रमः (nom. sg. m. — of terrible prowess: भीम + पराक्रम) · कथम् (indecl. — how) · स्म (indecl. — indeed) · युधि (loc. sg. m. of युध् — in combat) · शक्येत (opt. pass. 3 sg. of √शक् — could be) · विजेतुम् (infinitive of वि-√जि — conquered) · अमरैः (instr. pl. m. — by the immortals) · अपि (indecl. — even)
 
 **Imagery, sound & craft:** meeting weapons and dust carries the verse’s pressure, while the listening assembly keeps it public.
 
@@ -322,7 +322,7 @@ Vidura says kinsmen must speak the highest good, yet good speech does not stay w
 
 **What happens:** The verse’s concrete step is the collision of the two armies, set in motion by the twins.
 
-**Word-by-word:** **तथैव** — even so; likewise · **युद्द्धे** — in for 2. युध् (secure stem under the printed inflection) · **यमौ** — the pair Yama; the twins · **कथं** — how; why · **तौ** — those two · **रणे** — in battle
+**Word-by-word:** तथैव (indecl. — likewise) · कृतिनौ (nom. du. m. — skilled) · युद्धे (loc. sg. n. — in warfare) · यमौ (nom. du. m. — the twins) · यमसुतौ (nom. du. m. — the sons of Yama: यम + सुत) · इव (indecl. — like) · कथम् (indecl. — how) · विजेतुम् (infinitive of वि-√जि — conquered) · शक्यौ (nom. du. m. — able to be; printed शक्यौं) · तौ (nom. du. m. of तद् — those two) · रणे (loc. sg. m. — in battle) · जीवितुम् (infinitive of √जीव् — to live) · इच्छता (instr. sg. m. pres. part. of √इष् — by one wishing)
 
 **Imagery, sound & craft:** The picture is compact: meeting weapons and dust, then the listening assembly.
 

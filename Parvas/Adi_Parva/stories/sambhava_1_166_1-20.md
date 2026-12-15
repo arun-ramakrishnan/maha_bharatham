@@ -22,7 +22,7 @@ The Pāṇḍavas and Pṛthā, awakened, behold Hiḍimbā's superhuman beauty 
 
 **What happens:** awakened they; Hiḍimbā's form superhuman beheld; wonder-filled tiger-like men; with Pṛthā
 
-**Word-by-word:** प्रबुद्धाः (awakened) · ते (they) · हिडिम्बायाः (of Hiḍimbā) · रूपम् (form) · दृष्ट्वा (having beheld) · अतिमानुषम् (superhuman) · विस्मिताः (wonder-filled) · पुरुषव्याघ्राः (tiger-like men) · बभूवुः (became) · पृथया सह (with Pṛthā)
+**Word-by-word:** प्रबुद्धाः (pp. nom. pl. m. of प्र + √बुध् — awakened) · ते (nom. pl. m. of तद् — those) · हिडिम्बायाः (gen. sg. f. — of Hiḍimbā) · रूपम् (acc. sg. n. of रूप — form) · दृष्ट्वा (gerund of √दृश् — having beheld) · अतिमानुषम् (acc. sg. n. — superhuman) · विस्मिताः (pp. nom. pl. m. of वि + √स्मि — wonder-filled) · पुरुषव्याघ्राः (nom. pl. m. — tiger-like men) · बभूवुः (perf. 3 pl. of √भू — became) · पृथया (instr. sg. f. — with Pṛthā) · सह (indecl. — together)
 
 > ततः कुन्ती समीक्ष्यैनां विस्मिता रूपसंपदा। उवाच मधुरं वाक्यं सान्त्वपूर्वमिदं शनैः ॥ २ ॥
 
@@ -30,7 +30,7 @@ The Pāṇḍavas and Pṛthā, awakened, behold Hiḍimbā's superhuman beauty 
 
 **What happens:** then Kuntī; beholding her; amazed by beauty of form; spoke sweet words soothing; gently
 
-**Word-by-word:** ततः (then) · कुन्ती (Kuntī) · समीक्ष्य (having gazed) · एनाम् (at her) · विस्मिता (amazed) · रूपसंपदा (by splendour of form) · उवाच (spoke) · मधुरम् (sweet) · वाक्यम् (words) · सान्त्वपूर्वम् (soothing) · इदम् (these) · शनैः (gently)
+**Word-by-word:** ततः (indecl. — then) · कुन्ती (nom. sg. f. — Kuntī) · समीक्ष्य (gerund of सम् + √ईक्ष् — gazing upon) · एनाम् (acc. sg. f. of इदम् — her) · विस्मिता (pp. nom. sg. f. of वि + √स्मि — amazed) · रूपसंपदा (instr. sg. f. — by the splendour of her form) · उवाच (perf. 3 sg. of √वच् — spoke) · मधुरम् (acc. sg. n. — sweet) · वाक्यम् (acc. sg. n. of वाक्य — words) · सान्त्वपूर्वम् (acc. sg. n. — soothing) · इदम् (acc. sg. n. of इदम् — these) · शनैः (indecl. — gently)
 
 > कस्य त्वं सुरगर्भाभे कावाऽसि वरवर्णिनि। केन कार्येण संप्राप्ता कुतश्चागमनं तव ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The Pāṇḍavas and Pṛthā, awakened, behold Hiḍimbā's superhuman beauty 
 
 **What happens:** whose are you; goddess-garbed fair one; who are you; by what purpose arrived; whence your coming
 
-**Word-by-word:** कस्य (whose) · त्वम् (you) · सुरगर्भाभे (radiant as a child of the gods) · का (who) · वा (or) · असि (are) · वरवर्णिनि (fair one) · केन (by what) · कार्येण (purpose) · संप्राप्ता (arrived) · कुतः (whence) · च (and) · आगमनम् (coming) · तव (your)
+**Word-by-word:** कस्य (gen. sg. m. of किम् — whose) · त्वम् (nom. sg. of त्वद् — are you) · सुरगर्भाभे (voc. sg. f. — O radiant as a child of the gods) · का (nom. sg. f. of किम् — who) · वा (indecl. — or) · असि (pres. 2 sg. of √अस् — are) · वरवर्णिनि (voc. sg. f. — O fair one) · केन (instr. sg. n. of किम् — by what) · कार्येण (instr. sg. n. of कार्य — purpose) · संप्राप्ता (pp. nom. sg. f. of सम् + प्र + √आप् — have you come) · कुतः (indecl. — whence) · च (indecl. — and) · आगमनम् (nom. sg. n. of आगमन — coming) · तव (gen. sg. of त्वद् — your)
 
 > यदि वाऽस्य वनस्य त्वं देवता यदि वाऽप्सराः। आचक्ष्व मम तत्सर्वं किमर्थं चेह तिष्ठसि ॥ ४ ॥
 
@@ -46,7 +46,7 @@ The Pāṇḍavas and Pṛthā, awakened, behold Hiḍimbā's superhuman beauty 
 
 **What happens:** if goddess of this forest or Apsaras; tell me all; for what purpose here you stand
 
-**Word-by-word:** यदि (if) · वा (or) · अस्य वनस्य (of this forest) · त्वम् (you) · देवता (goddess) · यदि (if) · वा (or) · अप्सराः (Apsaras) · आचक्ष्व (tell) · मम (to me) · तत् सर्वम् (all that) · किमर्थम् (for what purpose) · च (and) · इह (here) · तिष्ठसि (you stand)
+**Word-by-word:** यदि (indecl. — whether) · वा (indecl. — or) · अस्य (gen. sg. n. of इदम् — of this) · वनस्य (gen. sg. n. of वन — forest) · त्वम् (nom. sg. of त्वद् — you) · देवता (nom. sg. f. — a goddess) · यदि (indecl. — if) · वा (indecl. — or) · अप्सराः (nom. sg. f. — an Apsaras) · आचक्ष्व (imper. 2 sg. ātmanepada of आ + √चक्ष् — tell) · मम (gen. sg. of अस्मद् — to me) · तत् (acc. sg. n. of तद् — that) · सर्वम् (acc. sg. n. of सर्व — all) · किमर्थम् (indecl. — for what purpose) · च (indecl. — and) · इह (indecl. — here) · तिष्ठसि (pres. 2 sg. of √स्था — do you stand)
 
 **Imagery, sound & craft:** suragarbhābhe / varavarṇini (3–4) — the rākṣasī read first as divine; Kuntī's gentleness (sāntvapūrvam, 2) frames the whole encounter.
 
@@ -64,7 +64,7 @@ Hiḍimbā reveals her identity and her brother's murderous errand, and her sudd
 
 **What happens:** this great forest dark as rain-cloud behold; dwelling of Rākṣasa Hiḍimba and mine
 
-**Word-by-word:** यत् एतत् (this which) · पश्यसि (you behold) · वनम् (forest) · नीलमेघनिभम् (dark as a rain-cloud) · महत् (great) · निवासः (dwelling) · राक्षसस्य (of the Rākṣasa) · एषः (this) · हिडिम्बस्य (of Hiḍimba) · मम एव च (and mine)
+**Word-by-word:** यद् (nom. sg. n. of यद् — which) · एतत् (nom. sg. n. of एतद् — this) · पश्यसि (pres. 2 sg. of √दृश् — you behold) · वनम् (acc. sg. n. of वन — forest) · नीलमेघनिभम् (acc. sg. n. — dark as a rain-cloud) · महत् (acc. sg. n. of महत् — great) · निवासः (nom. sg. m. — the dwelling) · राक्षसस्य (gen. sg. m. of राक्षस — of the Rākṣasa) · एषः (nom. sg. m. of एतद् — this) · हिडिम्बस्य (gen. sg. m. — of Hiḍimba) · मम (gen. sg. of अस्मद् — and of myself) · एव (indecl. — indeed) · च (indecl. — and)
 
 > तस्य मां राक्षसेन्द्रस्य भगिनीं विन्दधि भामिनि। भ्रात्रा संप्रेषितामार्ये त्वां सपुत्रां जिघांसता ॥ ६ ॥
 
@@ -72,7 +72,7 @@ Hiḍimbā reveals her identity and her brother's murderous errand, and her sudd
 
 **What happens:** of that Rākṣasa chief sister me know; noble lady; by brother sent; you with sons to slay desiring
 
-**Word-by-word:** तस्य (of that) · माम् (me) · राक्षसेन्द्रस्य (of the Rākṣasa chief) · भगिनीम् (sister) · विन्दधि (know) · भामिनि (O noble lady) · भ्रात्रा (by brother) · संप्रेषिताम् (sent forth) · आर्ये (O noble) · त्वाम् (you) · सपुत्राम् (with sons) · जिघांसता (desiring to slay)
+**Word-by-word:** तस्य (gen. sg. m. of तद् — of that) · माम् (acc. sg. of अस्मद् — me) · राक्षसेन्द्रस्य (gen. sg. m. — of the Rākṣasa chief) · भगिनीम् (acc. sg. f. of भगिनी — sister) · विन्दधि (imper. 2 sg. of √विद् — know me to be) · भामिनि (voc. sg. f. — O noble lady) · भ्रात्रा (instr. sg. m. of भ्रातृ — by my brother) · संप्रेषिताम् (pp. acc. sg. f. causative of सम् + प्र + √इष् — sent forth) · आर्ये (voc. sg. f. of आर्या — O noble lady) · त्वाम् (acc. sg. of त्वद् — you) · सपुत्राम् (acc. sg. f. — together with your sons) · जिघांसता (pres. part. instr. sg. m. desiderative of √हन् — desiring to slay)
 
 > क्रूरबुद्धेरहं तस्य वचनादागता त्विह। अद्राक्षं नवहेमाभं तव पुत्रं महाबलम् ॥ ७ ॥
 
@@ -80,7 +80,7 @@ Hiḍimbā reveals her identity and her brother's murderous errand, and her sudd
 
 **What happens:** cruel-minded of that; by his command I came here; beheld your mighty son radiant as new gold
 
-**Word-by-word:** क्रूरबुद्धेः (of cruel mind) · अहम् (I) · तस्य (of that) · वचनात् (by command) · आगता (came) · त्विह (here) · अद्राक्षम् (beheld) · नवहेमाभम् (radiant as new gold) · तव (your) · पुत्रम् (son) · महाबलम् (mighty)
+**Word-by-word:** क्रूरबुद्धेः (gen. sg. m. — of that cruel-minded one) · तस्य (gen. sg. m. of तद् — his) · अहम् (nom. sg. of अस्मद् — I) · वचनात् (abl. sg. n. of वचन — by the command) · आगता (pp. nom. sg. f. of आ + √गम् — came) · तु (indecl. — indeed) · इह (indecl. — here) · अद्राक्षम् (aor. 1 sg. of √दृश् — I beheld) · नवहेमाभम् (acc. sg. m. — radiant as newly burnished gold) · तव (gen. sg. of त्वद् — your) · पुत्रम् (acc. sg. m. of पुत्र — son) · महाबलम् (acc. sg. m. — mighty)
 
 > ततोऽहं सर्वभूतानां भावे विचरता शुभे। चोदिता तव पुत्रार्थं मन्मथेन वशानुगा ॥ ८ ॥
 
@@ -88,7 +88,7 @@ Hiḍimbā reveals her identity and her brother's murderous errand, and her sudd
 
 **What happens:** then I; in hearts of all beings moving; auspicious; impelled; for your son's sake; by Manmatha; under his sway
 
-**Word-by-word:** ततः (then) · अहम् (I) · सर्वभूतानाम् (of all beings) · भावे (in hearts) · विचरता (moving) · शुभे (O auspicious) · चोदिता (impelled) · तव (your) · पुत्रार्थम् (for son's sake) · मन्मथेन (by Manmatha) · वशानुगा (under his sway)
+**Word-by-word:** ततः (indecl. — then) · अहम् (nom. sg. of अस्मद् — I) · सर्वभूतानाम् (gen. pl. m. — of all beings) · भावे (loc. sg. m. of भाव — in the hearts) · विचरता (pres. part. instr. sg. m. of वि + √चर् — moving) · शुभे (voc. sg. f. — O auspicious one) · चोदिता (pp. nom. sg. f. causative of √चुद् — impelled) · तव (gen. sg. of त्वद् — your) · पुत्रार्थम् (acc. sg. m. — for the sake of your son) · मन्मथेन (instr. sg. m. — by Manmatha) · वशानुगा (pp. nom. sg. f. of वश + अनु + √गम् — under his sway)
 
 > ततो वृतो मया भर्ता तव पुत्रो महाबलः। अपनेतुं च यतितो न चैव शकितो मया ॥ ९ ॥
 
@@ -96,7 +96,7 @@ Hiḍimbā reveals her identity and her brother's murderous errand, and her sudd
 
 **What happens:** therefore chosen by me husband; your mighty son; to carry away strove; could not prevail
 
-**Word-by-word:** ततः (therefore) · वृतः (chosen) · मया (by me) · भर्ता (husband) · तव (your) · पुत्रः (son) · महाबलः (mighty) · अपनेतुम् (to carry away) · च (and) · यतितः (strove) · न (not) · च एव (indeed) · शकितः (could) · मया (by me)
+**Word-by-word:** ततः (indecl. — therefore) · वृतः (pp. nom. sg. m. of √वृ — chosen) · मया (instr. sg. of अस्मद् — by me) · भर्ता (nom. sg. m. of भर्तृ — husband) · तव (gen. sg. of त्वद् — your) · पुत्रः (nom. sg. m. of पुत्र — son) · महाबलः (nom. sg. m. — mighty) · अपनेतुम् (infinitive of अप + √नी — to carry away) · च (indecl. — and) · यतितः (printed यतितो, read यतितः; pp. nom. sg. m. causative of √यत् — I strove) · न (indecl. — not) · च (indecl. — and) · एव (indecl. — indeed) · शकितः (pp. nom. sg. m. of √शक् — I could prevail) · मया (instr. sg. of अस्मद् — by me)
 
 **Imagery, sound & craft:** nīlameghanibham mahat vanam (5, forest dark as rain-cloud) — the rākṣasa world's colour; navahemābham (7, radiant as newly burnished gold) — Bhīma's epiphany to the rākṣasī; Manmatha vāśānugā (8) — love as compulsion.
 
@@ -114,7 +114,7 @@ Hiḍimbā reports that her brother has come to slay them; Bhīma has crushed hi
 
 **What happens:** realising I tarrying; that man-eater himself came; to slay all these your sons
 
-**Word-by-word:** चिरायमाणाम् (tarrying) · माम् (me) · ज्ञात्वा (realising) · ततः (then) · सः (that) · पुरुषादकः (man-eater) · स्वयम् एव (himself) · आगतः (came) · हन्तुम् (to slay) · इमान् (these) · सर्वान् (all) · तव (your) · आत्मजान् (sons)
+**Word-by-word:** चिरायमाणाम् (pres. part. acc. sg. f. ātmanepada of √चिर् — tarrying, delaying) · माम् (acc. sg. of अस्मद् — me) · ज्ञात्वा (gerund of √ज्ञा — realising) · ततः (indecl. — then) · सः (nom. sg. m. of तद् — that) · पुरुषादकः (nom. sg. m. — man-eater) · स्वयम् (indecl. — himself) · एव (indecl. — indeed) · आगतः (pp. nom. sg. m. of आ + √गम् — came) · हन्तुम् (infinitive of √हन् — to slay) · इमान् (acc. pl. m. of इदम् — these) · सर्वान् (acc. pl. m. of सर्व — all) · तव (gen. sg. of त्वद् — your) · आत्मजान् (acc. pl. m. — sons)
 
 > स तेन मम कान्तेन तव पुत्रेण धीमता। बलादितो विनिष्पिष्य व्यपनीतो महात्मना ॥ ११ ॥
 
@@ -122,7 +122,7 @@ Hiḍimbā reports that her brother has come to slay them; Bhīma has crushed hi
 
 **What happens:** he by that my beloved your wise son; by force crushed; dragged away by great-souled
 
-**Word-by-word:** सः (he) · तेन (by that) · मम (my) · कान्तेन (beloved) · तव (your) · पुत्रेण (son) · धीमता (wise) · बलात् (by force) · इतः (from here) · विनिष्पिष्य (crushing) · व्यपनीतः (dragged away) · महात्मना (by great-souled)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तेन (instr. sg. m. of तद् — by that) · मम (gen. sg. of अस्मद् — my) · कान्तेन (instr. sg. m. ppl. of √कम् — beloved) · तव (gen. sg. of त्वद् — your) · पुत्रेण (instr. sg. m. of पुत्र — son) · धीमता (instr. sg. m. — wise) · बलात् (abl. sg. n. of बल — by force) · इतः (indecl. — from here) · विनिष्पिष्य (gerund of वि + निर् + √पिष् — crushing) · व्यपनीतः (pp. nom. sg. m. of वि + अप + √नी — dragged away) · महात्मना (instr. sg. m. — great-souled)
 
 > विकर्षन्तौ महावेगौ गर्जमानौ परस्परम्। पश्यैवं युधि विक्रान्तावेतौ च नरराक्षसौ ॥ १२ ॥
 
@@ -130,7 +130,7 @@ Hiḍimbā reports that her brother has come to slay them; Bhīma has crushed hi
 
 **What happens:** dragging one another mighty-impetus; roaring; look thus in battle; these two man and rākṣasa
 
-**Word-by-word:** विकर्षन्तौ (dragging one another) · महावेगौ (mighty impetus) · गर्जमानौ (roaring) · परस्परम् (one another) · पश्य (look) · एवम् (thus) · युधि (in battle) · विक्रान्तौ (prowess) · एतौ (these two) · च (and) · नरराक्षसौ (man and rākṣasa)
+**Word-by-word:** विकर्षन्तौ (pres. part. nom. du. m. of वि + √कृष् — dragging one another) · महावेगौ (nom. du. m. — of mighty impetus) · गर्जमानौ (pres. part. nom. du. m. ātmanepada of √गर्ज् — roaring) · परस्परम् (acc. sg. n. adv. — one another) · पश्य (imper. 2 sg. of √दृश् — look) · एवम् (indecl. — thus) · युधि (loc. sg. n. of युध् — in battle) · विक्रान्तौ (pp. nom. du. m. of वि + √क्रम् — valiant, filled with prowess) · एतौ (nom. du. m. of एतद् — these two) · च (indecl. — and) · नरराक्षसौ (nom. du. m. — man and Rākṣasa)
 
 **Imagery, sound & craft:** nara-rākṣasau (12) — the paired combatants named by species; mahāvegau garjamānau (12, mighty impetus, roaring) — the spectacle's sound.
 
@@ -148,7 +148,7 @@ Yudhiṣṭhira, Arjuna, Nakula and Sahadeva spring up and watch the two fight l
 
 **What happens:** hearing her words; immediately Yudhiṣṭhira sprang up; Arjuna and Nakula and mighty Sahadeva
 
-**Word-by-word:** तस्याः (her) · श्रुत्वा एव (having heard) · वचनम् (words) · उत्पपात (sprang up) · युधिष्ठिरः (Yudhiṣṭhira) · अर्जुनः (Arjuna) · नकुलः च एव (and Nakula) · सहदेवः च (and Sahadeva) · वीर्यवान् (mighty)
+**Word-by-word:** तस्याः (gen. sg. f. of तद् — her) · श्रुत्वा (gerund of √श्रु — having heard) · एव (indecl. — immediately) · वचनम् (acc. sg. n. of वचन — words) · उत्पपात (perf. 3 sg. of उत् + √पत् — sprang up) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · अर्जुनः (nom. sg. m. — Arjuna) · नकुलः (nom. sg. m. — Nakula) · च (indecl. — and) · एव (indecl. — indeed) · सहदेवः (nom. sg. m. — Sahadeva) · च (indecl. — and) · वीर्यवान् (nom. sg. m. — mighty)
 
 > तौ ते दद्दशुरासक्तौ विकर्षन्तौ परस्परम्। काङ्कमाणौ जयं चैव सिंहाविव बलोत्कटौ ॥ १४ ॥
 
@@ -156,7 +156,7 @@ Yudhiṣṭhira, Arjuna, Nakula and Sahadeva spring up and watch the two fight l
 
 **What happens:** they beheld two; locked in combat; tugging one another; desiring victory; like lions strength-overflowing
 
-**Word-by-word:** तौ (the two) · ते (they) · ददृशुः (beheld) · आसक्तौ (locked) · विकर्षन्तौ (tugging) · परस्परम् (one another) · काङ्क्षमाणौ (desiring) · जयम् (victory) · च एव (indeed) · सिंहौ इव (like lions) · बलोत्कटौ (strength-overflowing)
+**Word-by-word:** तौ (nom. du. m. of तद् — the two) · ते (nom. pl. m. of तद् — they) · ददृशुः (perf. 3 pl. of √दृश् — beheld) · आसक्तौ (pp. nom. du. m. of आ + √सञ्ज् — locked in combat) · विकर्षन्तौ (pres. part. nom. du. m. of वि + √कृष् — tugging at) · परस्परम् (acc. sg. n. adv. — one another) · काङ्क्षमाणौ (pres. part. nom. du. m. ātmanepada of √काङ्क्ष् — eager for) · जयम् (acc. sg. m. of जय — victory) · च (indecl. — and) · एव (indecl. — indeed) · सिंहौ (nom. du. m. of सिंह — two lions) · इव (indecl. — like) · बलोत्कटौ (nom. du. m. — overflowing with strength)
 
 > अथास्यन्ये समाहृत्य विकर्षन्तो पुनः पुनः। दावाग्निमिव सहसा चक्रतुः पार्थिवं रजः ॥ १५ ॥
 
@@ -164,7 +164,7 @@ Yudhiṣṭhira, Arjuna, Nakula and Sahadeva spring up and watch the two fight l
 
 **What happens:** grappling again and again; dragging; like forest-fire smoke; suddenly made earthly dust
 
-**Word-by-word:** अथ (then) · अस्य (his) · अन्ये (others) · समाहृत्य (grappling) · विकर्षन्तः (dragging) · पुनः पुनः (again and again) · दावाग्निम् इव (like forest fire) · सहसा (suddenly) · चक्रतुः (raised) · पार्थिवम् (earthly) · रजः (dust)
+**Word-by-word:** अथ (indecl. — then) · अस्यन्ये (printed अस्यन्ये in अथास्यन्ये; corrupt — grappling together) · समाहृत्य (gerund of सम् + आ + √हृ — grappling) · विकर्षन्तः (pres. part. nom. du. m. of वि + √कृष् — dragging) · पुनः (indecl. — again) · पुनः (indecl. — and again) · दावाग्निम् (acc. sg. m. — a forest fire) · इव (indecl. — like) · सहसा (indecl. — suddenly) · चक्रतुः (perf. 3 du. of √कृ — raised) · पार्थिवम् (acc. sg. n. — earthly) · रजः (acc. sg. n. of रजस् — dust)
 
 > वसुधारेणुसंवीतौ वसुधाधरसन्निभौ। बभ्राजतुर्यथा शैलौ नीहारेणाभिसंवृतौ ॥ १६ ॥
 
@@ -172,7 +172,7 @@ Yudhiṣṭhira, Arjuna, Nakula and Sahadeva spring up and watch the two fight l
 
 **What happens:** earth-dust enveloped; mountain-like; shone like peaks; mist-enveloped
 
-**Word-by-word:** वसुधारेणु (earth-dust) · संवीतौ (enveloped) · वसुधाधर (mountain) · सन्निभौ (like) · बभ्राजतुः (shone) · यथा (like) · शैलौ (peaks) · नीहारेण (by mist) · अभिसंवृतौ (enveloped)
+**Word-by-word:** वसुधारेणुसंवीतौ (nom. du. m. causative of सम् + वि + √व्यै — enveloped in earth-dust) · वसुधाधरसन्निभौ (nom. du. m. — mountain-like) · बभ्राजतुः (perf. 3 du. of √भ्राज् — shone) · यथा (indecl. — like) · शैलौ (nom. du. m. of शैल — twin peaks) · नीहारेण (instr. sg. m. of नीहार — by mist) · अभिसंवृतौ (pp. nom. du. m. of अभि + सम् + √वृ — enveloped)
 
 **Imagery, sound & craft:** siṃhāv iva balotkaṭau (14, like lions overflowing with strength) — simile of bestial parity; dāvāgnim iva... pārthivaṃ rajaḥ (15, dust like forest fire) — the combat's meteorology; nīhāreṇābhisamvṛtau (16, mist-enveloped peaks) — the fighters as landscape.
 
@@ -190,7 +190,7 @@ Arjuna, seeing Bhīma hard-pressed, offers to slay the rākṣasa; Bhīma bids h
 
 **What happens:** by Rākṣasa Bhīma hard-pressed seeing; Pārtha spoke words; smiling gently
 
-**Word-by-word:** राक्षसेन (by the Rākṣasa) · तदा (then) · भीमम् (Bhīma) · क्लिष्यमानम् (hard-pressed) · निरीक्ष्य (seeing) · च (and) · उवाच (spoke) · इदम् (these) · वचः (words) · पार्थः (Pārtha) · प्रहसन् (smiling) · शनकैः इव (gently)
+**Word-by-word:** राक्षसेन (instr. sg. m. of राक्षस — by the Rākṣasa) · तदा (indecl. — then) · भीमम् (acc. sg. m. — Bhīma) · क्लिष्यमानम् (pres. part. acc. sg. m. pass. of √क्लिश् — hard-pressed) · निरीक्ष्य (gerund of निर् + √ईक्ष् — seeing) · च (indecl. — and) · उवाच (perf. 3 sg. of √वच् — spoke) · इदम् (acc. sg. n. of इदम् — these) · वचः (acc. sg. n. of वचस् — words) · पार्थः (nom. sg. m. — Pārtha) · प्रहसन् (pres. part. nom. sg. m. of प्र + √हस् — smiling) · शनकैः (indecl. — gently) · इव (indecl. — as it were)
 
 > भीम माभैर्महाबाहो न त्वां बुध्यामहे वयम्। समेतं भीमरूपेण रक्षसा श्रमकर्शिताः ॥ १८ ॥
 
@@ -198,7 +198,7 @@ Arjuna, seeing Bhīma hard-pressed, offers to slay the rākṣasa; Bhīma bids h
 
 **What happens:** Bhīma do not fear mighty-armed; we did not notice you; by fatigue exhausted; engaged with fearsome-formed rākṣasa
 
-**Word-by-word:** भीम (Bhīma) · मा भैः (do not fear) · महाबाहो (mighty-armed) · न (not) · त्वाम् (you) · बुध्यामहे (we noticed) · वयम् (we) · समेतम् (engaged) · भीमरूपेण (fearsome-formed) · रक्षसा (with rākṣasa) · श्रमकर्शिताः (exhausted by fatigue)
+**Word-by-word:** भीम (voc. sg. m. — O Bhīma) · मा (indecl. — do not) · भैः (aor. 2 sg. of √भी — fear) · महाबाहो (voc. sg. m. — O mighty-armed one) · न (indecl. — not) · त्वाम् (acc. sg. of त्वद् — you) · बुध्यामहे (pres. 1 pl. ātmanepada of √बुध् — we noticed) · वयम् (nom. pl. of अस्मद् — we) · समेतम् (pp. acc. sg. m. of सम् + √इ — engaged) · भीमरूपेण (instr. sg. m. — fearsome-formed) · रक्षसा (instr. sg. n. of रक्षस् — with the Rākṣasa) · श्रमकर्शिताः (pp. nom. pl. m. of श्रम + √कृश् — exhausted by fatigue)
 
 > साहाय्येऽस्मि स्थितः पार्थ पातयिष्यामि राक्षसम्। नकुलः सहदेवश्च मातरं गोपयिष्यतः ॥ १९ ॥
 
@@ -206,7 +206,7 @@ Arjuna, seeing Bhīma hard-pressed, offers to slay the rākṣasa; Bhīma bids h
 
 **What happens:** in assistance I stand Pārtha; I shall bring down rākṣasa; Nakula and Sahadeva guard mother
 
-**Word-by-word:** साहाय्ये (in assistance) · अस्मि (I am) · स्थितः (stood) · पार्थ (Pārtha) · पातयिष्यामि (I shall bring down) · राक्षसम् (rākṣasa) · नकुलः (Nakula) · सहदेवः च (and Sahadeva) · मातरम् (mother) · गोपयिष्यतः (will guard)
+**Word-by-word:** साहाय्ये (loc. sg. n. of साहाय्य — in assistance) · अस्मि (pres. 1 sg. of √अस् — I am) · स्थितः (pp. nom. sg. m. of √स्था — standing ready) · पार्थ (voc. sg. m. — O Pārtha) · पातयिष्यामि (fut. 1 sg. causative of √पत् — I shall bring down) · राक्षसम् (acc. sg. m. of राक्षस — the Rākṣasa) · नकुलः (nom. sg. m. — Nakula) · सहदेवः (nom. sg. m. — Sahadeva) · च (indecl. — and) · मातरम् (acc. sg. f. of मातृ — our mother) · गोपयिष्यतः (fut. 3 du. of √गुप् — will guard)
 
 > भीम उवाच।
 
@@ -216,7 +216,7 @@ Arjuna, seeing Bhīma hard-pressed, offers to slay the rākṣasa; Bhīma bids h
 
 **What happens:** Bhīma said; as bystander watch; no haste for you; never again live; come between my arms
 
-**Word-by-word:** भीमः उवाच (Bhīma said) · उदासीनः (bystander) · निरीक्षस्व (watch) · न (not) · कार्यः (needed) · संभ्रमः (haste) · त्वया (by you) · न (not) · जातु (ever) · अयम् (this one) · पुनः (again) · जीवेत् (shall live) · मत् (my) · बाह्वन्तरम् (between arms) · आगतः (come)
+**Word-by-word:** भीमः (nom. sg. m. — Bhīma) · उवाच (perf. 3 sg. of √वच् — said) · उदासीनः (nom. sg. m. — a bystander) · निरीक्षस्व (imper. 2 sg. ātmanepada of निर् + √ईक्ष् — watch on) · न (indecl. — no) · कार्यः (gerundive nom. sg. m. of √कृ — needed) · संभ्रमः (nom. sg. m. — haste) · त्वया (instr. sg. of त्वद् — by you) · न (indecl. — never) · जातु (indecl. — ever) · अयम् (nom. sg. m. of इदम् — this one) · पुनः (indecl. — again) · जीवेत् (opt. 3 sg. of √जीव् — shall live) · मद्बाह्वन्तरम् (printed मत् बाह्वन्तरम् in मद्धाह्वन्तरम्, read मद्बाह्वन्तरम्; acc. sg. n. — between my arms) · आगतः (pp. nom. sg. m. of आ + √गम् — come)
 
 **Imagery, sound & craft:** udāsīno nirīkṣasva (20, watch as bystander) — Bhīma's heroic self-sufficiency; na jātv ayaṃ punar jīven (20, never again shall he live) — the vow of single combat.
 

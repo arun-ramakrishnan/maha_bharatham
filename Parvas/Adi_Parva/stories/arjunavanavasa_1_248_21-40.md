@@ -18,7 +18,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** It was haunted by troops of monkeys, frequented by elephants and leopards, and resounded with parrots, peacocks, gallinules, swans, and cranes.
 
 **What happens:** the forest is put into motion: “It was haunted by troops of monkeys, frequented by elephants and leopards, and resounded with parrots….”
-**Word-by-word:** शाखामृगगणैर्जुष्टं — ‘branch-animal’, a monkey (voc., sg., m.) + a flock, troop, multitude, number, tribe, series, class , body of followers or attendants (instr., pl., n.) + pleased, propitious (nom., nominal derivative, participle) · शुक्बर्हिणदात्यूहहंससारसनादितम् — to shine, flame, gleam, glow, burn (voc., sg., m.) + adorned with peacock's feathers (voc., sg., n.) + a gallinule (voc., sg., m.) + a goose, gander, swan, flamingo , etc. etc (voc., sg., m.) + mf n. relating or belonging to or coming from a pond or lake (voc., sg., n.) + made to resound (acc., nominal derivative, participle)
+**Word-by-word:** शाखामृगगणैः (instr. pl. m. of शाखामृगगण — by troops of monkeys) · जुष्टं (pp. nom. sg. n. of √जुष् — haunted) · गजद्वीपिभिः (printed गजद्धीपि, read गजद्वीपि; instr. pl. m. of गजद्वीपिन् — by elephants and leopards) · निषेवितम् (pp. nom. sg. n. of नि + √सेव् — frequented) · शुकबर्हिणदात्यूहहंससारसनादितम् (pp. nom. sg. n. of शुकबर्हिणदात्यूहहंससारसनादित — resounded with parrots, peacocks, gallinules, swans, and cranes)
 
 **Imagery, sound & craft:** Concrete detail carries it: “It was haunted by troops of monkeys, frequented by elephants and leopards, and resounded with parrots…” — the forest is presented as living inventory, not backdrop.
 
@@ -33,7 +33,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Filled with thousands of diverse deer and birds, it was esteemed by all the gods, Dānavas, and Rākṣasas.
 
 **What happens:** The point is not abstract—the forest acts here: “Filled with thousands of diverse deer and birds, it was esteemed by all the gods, Dānavas….”
-**Word-by-word:** नानामृगसहस्रैश्च — coin (indecl.) + deer/animal (voc., sg., m.) + thousand (instr., pl., n.) + and (indecl.) · पक्षिभिश्च — bird (instr., pl., n.) + and (indecl.) · समावृतम्। — covered all over, concealed, enveloped, wrapt in, surrounded or beset with (nom., sg., n.) · मानाह — 1. 10. मानति , मानयति , to honour, respect (nom., nominal derivative, participle) + surely, certainly (indecl.) · तच्च — in for त॑द् (indecl.) · सर्वेषां — of all · देवदानवरक्षसाम् — of gods, Dānavas and Rākṣasas
+**Word-by-word:** नानामृगसहस्रैः (instr. pl. m. of नानामृगसहस्र — thousands of diverse deer) · च (indecl. — and) · पक्षिभिः (instr. pl. m. of पक्षिन् — birds) · च (indecl. — and) · समावृतम् (pp. nom. sg. n. of सम् + आ + √वृ — filled) · मानाह (printed मानाह; nom. sg. n. — corrupt OCR, esteemed) · तत् (nom. sg. n. of तद् — it) · च (indecl. — and) · सर्वेषां (gen. pl. m. of सर्व — of all) · देवदानवरक्षसाम् (gen. pl. m. of देवदानवरक्षस् — the gods, Dānavas, and Rākṣasas)
 
 **Imagery, sound & craft:** The sense-field is sharply physical: “Filled with thousands of diverse deer and birds, it was esteemed by all the gods, Dānavas…” — the forest is presented as living inventory, not backdrop.
 
@@ -48,7 +48,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** It was the dwelling of the high-souled serpent-king Takṣaka, adorned with bamboo, silk-cotton, bilva, atimukta, rose-apple, mango, and campaka trees,
 
 **What happens:** The line makes Takṣaka concrete: “It was the dwelling of the high-souled serpent-king Takṣaka, adorned with bamboo, silk-cotton, bilva, atimukta, rose-apple….”
-**Word-by-word:** आलयं — abode; sanctuary · पन्नगेन्द्रस्य — ‘ s° king’ (gen., sg., m.) · तक्षकस्य — of Takṣaka · महात्मनः। — high-souled
+**Word-by-word:** आलयं (nom. sg. n. of आलय — dwelling) · पन्नगेन्द्रस्य (gen. sg. m. of पन्नगेन्द्र — serpent-king) · तक्षकस्य (gen. sg. m. of तक्षक — of Takṣaka) · महात्मनः (gen. sg. m. of महात्मन् — high-souled) · वेणुशाल्मलिबिल्वातिमुक्तजम्ब्वाम्रचम्पकैः (instr. pl. m. of वेणुशाल्मलिबिल्वातिमुक्तजम्ब्वाम्रचम्पक — with bamboo, silk-cotton, bilva, atimukta, rose-apple, mango, and campaka trees)
 
 **Imagery, sound & craft:** The line works through touch and scale: “It was the dwelling of the high-souled serpent-king Takṣaka, adorned with bamboo, silk-cotton, bilva, atimukta, rose-apple…”; the forest is presented as living inventory, not backdrop.
 
@@ -63,7 +63,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** with aṅkola, jackfruit, aśvattha, palmyra, citron, and vañjula trees, with single-lotus-like palmyras and hundreds of rohiṇa trees.
 
 **What happens:** The range turns on this move by the forest: “with aṅkola, jackfruit, aśvattha, palmyra, citron, and vañjula trees, with single-lotus-like palmyras and hundreds of rohiṇa….”
-**Word-by-word:** एकपद्मकतालैश्च — having only one foot, limping, lame + mn. अर्धर्चा दि (voc., sg., n.) + the palmyra tree or fan-palm (instr., pl., n.) + and (indecl.) · शतशश्चैव — by or in h° , a h° times (indecl.) + and (nom., sg., f.) + indeed (indecl.)
+**Word-by-word:** अङ्कोलपनसाश्वत्थतालजम्बीरवञ्जुलैः (instr. pl. m. of अङ्कोलपनसाश्वत्थतालजम्बीरवञ्जुल — with aṅkola, jackfruit, aśvattha, palmyra, citron, and vañjula trees) · एकपद्मकतालैः (instr. pl. m. of एकपद्मकताल — with single-lotus-like palmyras) · च (indecl. — and) · शतशः (indecl. — hundreds) · च (indecl. — and) · एव (indecl. — too) · रौहिणैः (instr. pl. m. of रौहिण — of rohiṇa trees)
 
 **Imagery, sound & craft:** Sound and motion dominate: “with aṅkola, jackfruit, aśvattha, palmyra, citron, and vañjula trees, with single-lotus-like palmyras and hundreds of rohiṇa…” — the forest is presented as living inventory, not backdrop.
 
@@ -78,7 +78,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Abounding in varied trees and overgrown with diverse thickets, it was dense with cane and whistling bamboo and haunted by venomous serpents.
 
 **What happens:** What changes belongs to the forest: “Abounding in varied trees and overgrown with diverse thickets, it was dense with cane and whistling….”
-**Word-by-word:** नानावृक्षैः — coin (voc., pl., f.) + a tree, any tree bearing visible flowers and fruit , etc. etc (instr., pl., m.) · समायुक्तं — joined, prepared, ready (nom., sg., n.) · नानागुल्मसमावृतम्। — coin (indecl.) + lump; spleen (voc., sg., m.) + covered all over, concealed, enveloped, wrapt in, surrounded or beset with (nom., sg., n.)
+**Word-by-word:** नानावृक्षैः (instr. pl. m. of नानावृक्ष — varied trees) · समायुक्तं (pp. nom. sg. n. of सम् + आ + √युज् — Abounding) · नानागुल्मसमावृतम् (pp. nom. sg. n. of नानागुल्मसमावृत — overgrown with diverse thickets) · वेत्रकीचकसंयुक्तम् (pp. nom. sg. n. of वेत्रकीचकसंयुक्त — dense with cane and whistling bamboo) · आशीविषनिषेवितम् (pp. nom. sg. n. of आशीविषनिषेवित — haunted by venomous serpents)
 
 **Imagery, sound & craft:** The image is material rather than ornamental: “Abounding in varied trees and overgrown with diverse thickets, it was dense with cane and whistling…”; the forest is presented as living inventory, not backdrop.
 
@@ -93,7 +93,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Shut off from the sun, choked with towering, wide-spreading trees, swarming with fierce fanged beasts, and shunned by all mortals,
 
 **What happens:** Here the narrator narrows to the forest: “Shut off from the sun, choked with towering, wide-spreading trees, swarming with fierce fanged beasts, and….”
-**Word-by-word:** विगतार्क — the flight of birds (voc., sg., n.) + belonging or relating to the sun (voc., sg., n.) · वर्जितं — excluded, abandoned, avoided (acc., nominal derivative, participle) · सर्वमानुषैः — minute, thin, fine (nom., sg., n.) + mf n. not human, anything but a man (instr., pl., n.)
+**Word-by-word:** विगतार्क (nom. sg. n. of विगतार्क — Shut off from the sun) · महाभोगविततद्रुमसङ्कटम् (nom. sg. n. of महाभोगविततद्रुमसङ्कट — choked with towering, wide-spreading trees) · व्यालदंष्ट्रिगणाकीर्णं (pp. nom. sg. n. of व्यालदंष्ट्रिगणाकीर्ण — swarming with fierce fanged beasts) · वर्जितं (pp. nom. sg. n. of √वृज् — shunned) · सर्वमानुषैः (instr. pl. m. of सर्वमानुष — by all mortals)
 
 **Imagery, sound & craft:** The visible field is organized by contrast: “Shut off from the sun, choked with towering, wide-spreading trees, swarming with fierce fanged beasts, and…” — the forest is presented as living inventory, not backdrop.
 
@@ -108,7 +108,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** that great stronghold of Rākṣasas, serpent-lords, and birds—Khāṇḍava—was beheld by the supremely wise knower of all cosmic divisions.
 
 **What happens:** The action begins with the forest: “that great stronghold of Rākṣasas, serpent-lords, and birds—Khāṇḍava—was beheld by the supremely wise knower of all….”
-**Word-by-word:** रक्षसां — Rakṣas; demon (gen., pl., f.) · भुजगेन्द्राणां — serpent-lord (gen., pl., m.) · पक्षिणां — bird (gen., pl., n.) · च — and · महालयम्। — a great dwelling (nom., sg., n.) · खाण्डवं — Khāṇḍava forest · सुमहाप्राज्ञः — very great, huge, vast, abundant + mf n. intellectual (nom., sg., m.) · सर्वलोकविभागवित् — knower of all world-divisions
+**Word-by-word:** रक्षसां (gen. pl. m. of रक्षस् — of Rākṣasas) · भुजगेन्द्राणां (gen. pl. m. of भुजगेन्द्र — serpent-lords) · पक्षिणां (gen. pl. m. of पक्षिन् — birds) · च (indecl. — and) · महालयम् (nom. sg. n. of महालय — that great stronghold) · खाण्डवं (nom. sg. n. of खाण्डव — Khāṇḍava) · सुमहाप्राज्ञः (nom. sg. m. of सुमहाप्राज्ञ — supremely wise) · सर्वलोकविभागवित् (nom. sg. m. of सर्वलोकविभागवित् — knower of all cosmic divisions)
 
 **Imagery, sound & craft:** The verse measures the scene bodily: “that great stronghold of Rākṣasas, serpent-lords, and birds—Khāṇḍava—was beheld by the supremely wise knower of all…” — the forest is presented as living inventory, not backdrop.
 
@@ -123,7 +123,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** The yellow-robed Lord of all worlds, accompanied by Arjuna, beheld that forest as he wandered through it in many directions.
 
 **What happens:** The field of choices tightens around Arjuna: “The yellow-robed Lord of all worlds, accompanied by Arjuna, beheld that forest as he wandered through….”
-**Word-by-word:** दृष्टवान्सर्वलोकेश — having seen or beheld (nom., nominal derivative, sg.) + ‘lord of the whole world’, of Kṛṣṇa (voc., sg., m.) · अर्जुनेन — by Arjuna · समन्वितः। — endowed with · पीताम्बरधरो — dressed in y° clothes (voc., sg., n.) + mf n. bearing, supporting (nom., sg., m.) · बहुधा — in many ways
+**Word-by-word:** दृष्टवान् (pp. nom. sg. m. of √दृश् — beheld) · सर्वलोकेश (nom. sg. m. of सर्वलोकेश — Lord of all worlds) · अर्जुनेन (instr. sg. m. of अर्जुन — by Arjuna) · समन्वितः (pp. nom. sg. m. of सम् + अनु + √इत? समन्वित — accompanied) · पीताम्बरधरः (nom. sg. m. of पीताम्बरधर — yellow-robed) · देवः (nom. sg. m. of देव — Lord) · तद् (acc. sg. n. of तद् — that) · वनं (acc. sg. n. of वन — forest) · बहुधा (indecl. — in many directions) · चरन् (pres. part. nom. sg. m. of √चर् — wandered)
 
 **Imagery, sound & craft:** The image turns quantity into pressure: “The yellow-robed Lord of all worlds, accompanied by Arjuna, beheld that forest as he wandered through…”; the forest is presented as living inventory, not backdrop.
 
@@ -138,7 +138,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Madhusūdana foresaw the destruction of that Khāṇḍava forest, together with its trees, Yakṣas, hosts of spirits, and birds.
 
 **What happens:** The verse tracks Kṛṣṇa through consequence: “Madhusūdana foresaw the destruction of that Khāṇḍava forest, together with its trees, Yakṣas, hosts of spirits….”
-**Word-by-word:** सद्रुमस्य — sitting (acc., sg., m.) + this one. See इद॑म् (gen., sg., m.) · सयक्षस्य — he f. she n. it, that, this , etc (nom., sg., m.) + a living supernatural being, spiritual apparition, ghost, spirit (gen., sg., m.) · सभूतगणपक्षिणः। — attended by demons (voc., sg., n.) + a flock, troop, multitude, number, tribe, series, class , body of followers or attendants (voc., sg., m.) + bird (voc., pl., m.) · खाण्डवस्य — of Khāṇḍava · विनाशं — utter loss, annihilation, perdition, destruction, decay, death, removal (acc., sg., m.) · तं — him; it · ददर्श — saw · मधुसूदनः — Madhusūdana; Kṛṣṇa
+**Word-by-word:** सद्रुमस्य (gen. sg. n. of सद्रुम — together with its trees) · सयक्षस्य (gen. sg. n. of सयक्ष — Yakṣas) · सभूतगणपक्षिणः (gen. sg. n. of सभूतगणपक्षिन् — hosts of spirits, and birds) · खाण्डवस्य (gen. sg. n. of खाण्डव — of that Khāṇḍava) · विनाशं (acc. sg. m. of विनाश — destruction) · तं (acc. sg. m. of तद् — that) · ददर्श (perf. 3 sg. of √दृश् — foresaw) · मधुसूदनः (nom. sg. m. of मधुसूदन — Madhusūdana)
 
 **Imagery, sound & craft:** Here the physical detail is diagnostic: “Madhusūdana foresaw the destruction of that Khāṇḍava forest, together with its trees, Yakṣas, hosts of spirits…” — the forest is presented as living inventory, not backdrop.
 
@@ -153,7 +153,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Reaching the unsurpassed pleasure-grounds filled with varied trees and adorned with mansions high and low, rivaling the city of Indra,
 
 **What happens:** A small but decisive motion belongs to Indra: “Reaching the unsurpassed pleasure-grounds filled with varied trees and adorned with mansions high and low, rivaling….”
-**Word-by-word:** विहारदेशं — a place of recreation, pleasure-ground (acc., sg., m.) · संप्राप्य — to be fully attained to, attainable, obtainable (voc., sg., n.) · नानाद्रुममनुत्तमम्। — coin (voc., pl., f.) + a tree (acc., sg., m.) + mf n. unsurpassed, incomparably the best or chief, excellent (nom., sg., n.) · गृहैरुद्यावरचर्युक्तं — an assistant, servant (instr., pl., n.) + to weep, cry, howl, roar, lament, wail, etc. etc (bened., du., active) + the 2nd semivowel (voc., sg., n.) + moving, locomotive (voc., sg., f.) + uttered, said, spoken (nom., nominal derivative, participle)
+**Word-by-word:** विहारदेशं (acc. sg. m. of विहारदेश — pleasure-grounds) · संप्राप्य (gerund of सम् + प्र + √आप् — Reaching) · नानाद्रुमम् (acc. sg. m. of नानाद्रुम — filled with varied trees) · अनुत्तमम् (acc. sg. m. of अनुत्तम — unsurpassed) · गृहैः (instr. pl. n. of गृह — with mansions) · उच्चावचैः (printed उद्यावचैः, read उच्चावचैः; instr. pl. m. of उच्चावच — high and low) · युक्तं (pp. nom. sg. n. of √युज् — adorned) · पुरन्दरपुरोपमम् (acc. sg. n. of पुरन्दरपुरोपम — rivaling the city of Indra)
 
 **Imagery, sound & craft:** The surface detail carries the stakes: “Reaching the unsurpassed pleasure-grounds filled with varied trees and adorned with mansions high and low, rivaling…” — the forest is presented as living inventory, not backdrop.
 
@@ -168,7 +168,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** stocked with costly, flavorful foods to chew, eat, and drink, and with diverse garlands and perfumes—the scions of Vṛṣṇi and Pāṇḍu
 
 **What happens:** The scene advances as Kṛṣṇa/Madhusūdana speaks or acts: “stocked with costly, flavorful foods to chew, eat, and drink, and with diverse garlands and perfumes—the….”
-**Word-by-word:** भक्ष्यै — to eat or drink, devour, partake of , etc. etc (imperf., sg., passive) · भोज्यैश्च — in अ-भोग्-घ॑न् (instr., nominal derivative, pl.) + and (indecl.) · पेयैश्च — drink (instr., nominal derivative, pl.) + and (indecl.) · रसवद्धर्महाधनैः। — full of juice or sap, juicy, succulent, strong, etc. etc (voc., sg., m.) + to strike, beat , pound, hammer , strike etc. upon , etc. etc (nom., sg., n.) + great spoil or booty (instr., pl., n.) · माल्यैश्च — a wreath, garland, chaplet (instr., pl., n.) + and (indecl.)
+**Word-by-word:** भक्ष्यैः (instr. pl. n. of भक्ष्य — foods to chew) · भोज्यैः (instr. pl. n. of भोज्य — eat) · च (indecl. — and) · पेयैः (instr. pl. n. of पेय — drink) · च (indecl. — and) · रसवद्भिः (printed रसवद्धर्, read रसवद्भिर्; instr. pl. n. of रसवत् — flavorful) · महाधनैः (instr. pl. n. of महाधन — costly) · माल्यैः (instr. pl. n. of माल्य — garlands) · च (indecl. — and) · विविधैः (instr. pl. n. of विविध — diverse) · गन्धैः (instr. pl. n. of गन्ध — perfumes) · तथा (indecl. — and) · वार्ष्णेयपाण्डवौ (printed वाष्प्गेयपाण्डवौ, read वार्ष्णेयपाण्डवौ; nom. du. m. of वार्ष्णेयपाण्डव — the scions of Vṛṣṇi and Pāṇḍu)
 
 **Imagery, sound & craft:** Motion gives the picture its force: “stocked with costly, flavorful foods to chew, eat, and drink, and with diverse garlands and perfumes—the…”; hunger makes cosmology bodily.
 
@@ -183,7 +183,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** then entered that retreat filled with fine jewels of every sort; and the whole company sported according to their pleasure, O Bhārata.
 
 **What happens:** The register shifts through Kṛṣṇa/Madhusūdana: “then entered that retreat filled with fine jewels of every sort.”
-**Word-by-word:** तदा — then · विविशतुः — 1. बेशति , to go (pres., du., active) · पूर्ण — full · रत्नैरुद्यावचैः — gem; treasure (instr., pl., n.) + to be spoken (nom., nominal derivative, pl.) + speaking, talking (instr., pl., n.) · यथोपजोषं — acc° to inclination or pleasure (indecl.) · जनश्चिक्रीड — race, class of beings , = जन-लोक (nom., sg., n.) + to play, sport, amuse one's self, frolic, gambol, dally (pres., sg., active) · भारत — O Bhārata
+**Word-by-word:** तदा (indecl. — then) · विविशतुः (perf. 3 du. of √विश् — entered) · पूर्णं (acc. sg. n. of पूर्ण — filled) · रत्नैः (instr. pl. n. of रत्न — with jewels) · उच्चावचैः (printed उद्यावचैः, read उच्चावचैः; instr. pl. n. of उच्चावच — of every sort) · शुभैः (instr. pl. n. of शुभ — fine) · यथोपजोषं (indecl. — according to their pleasure) · सर्वः (nom. sg. m. of सर्व — the whole) · च (indecl. — and) · जनः (nom. sg. m. of जन — company) · चिक्रीड (perf. 3 sg. of √क्रीड् — sported) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** The scene is built from countable things: “then entered that retreat filled with fine jewels of every sort” — objects are counted before feelings are named.
 
@@ -198,7 +198,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Fair-eyed women with ample hips and lovely full bosoms, their steps faltering with wine, joined in the merrymaking.
 
 **What happens:** The argument is carried by Kṛṣṇa/Madhusūdana: “Fair-eyed women with ample hips and lovely full bosoms, their steps faltering with wine, joined in….”
-**Word-by-word:** Surface-level glosses unavailable for this OCR cell.
+**Word-by-word:** स्रियः (nom. pl. f. of स्त्री — women) · च (indecl. — and) · विपुलश्रोण्यः (nom. pl. f. of विपुलश्रोणि — with ample hips) · चारुपीनपयोधराः (nom. pl. f. of चारुपीनपयोधर — with lovely full bosoms) · मदस्खलितगामिन्यः (nom. pl. f. of मदस्खलितगामिनी — their steps faltering with wine) · चिक्रीडुः (perf. 3 pl. of √क्रीड् — joined in the merrymaking) · वामलोचनाः (nom. pl. f. of वामलोचना — Fair-eyed)
 
 **Imagery, sound & craft:** The verse gives the object a history: “Fair-eyed women with ample hips and lovely full bosoms, their steps faltering with wine, joined in…” — affection is staged in touch and recognition.
 
@@ -213,7 +213,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Some women sported in the groves, some in the waters, and some within the pavilions, each according to the place and to the delight of Pārtha and Kṛṣṇa.
 
 **What happens:** The scene does not pause; Arjuna moves: “Some women sported in the groves, some in the waters, and some within the pavilions, each….”
-**Word-by-word:** वने — in the forest · काश्चिज्जले — what? how? whence? wherefore? why? (nom., pl., f.) + in for चित् (indecl.) + water (acc., du., f.) · काश्चित्काश्चिद्धेश्मसु — what? how? whence? wherefore? why? (nom., pl., f.) + in for चित् (indecl.) + what? how? whence? wherefore? why? (nom., pl., f.) + in for चित् (indecl.) + a vocative particle (indecl.) + the body (loc., pl., n.) · यथादेशं — acc° to places (indecl.) · यथाप्रीति — according to affection · चिक्रीडुः — to play, sport, amuse one's self, frolic, gambol, dally (pres., pl., active) · पार्थकृष्णयोः — Pārtha; son of Pṛthā, Arjuna (voc., sg., n.) + Kṛṣṇa (gen., du., n.)
+**Word-by-word:** वने (loc. sg. n. of वन — in the groves) · काश्चित् (nom. pl. f. of कश्चित् — Some) · जले (loc. sg. n. of जल — in the waters) · काश्चित् (nom. pl. f. of कश्चित् — some) · काश्चित् (nom. pl. f. of कश्चित् — some) · हर्म्येषु (printed हेश्मसु, read हर्म्येषु; loc. pl. n. of हर्म्य — within the pavilions) · च (indecl. — and) · अङ्गनाः (nom. pl. f. of अङ्गना — women) · यथादेशं (indecl. — each according to the place) · यथाप्रीति (indecl. — and to the delight) · चिक्रीडुः (perf. 3 pl. of √क्रीड् — sported) · पार्थकृष्णयोः (gen. du. m. of पार्थकृष्ण — of Pārtha and Kṛṣṇa)
 
 **Imagery, sound & craft:** The image keeps its cost in sight: “Some women sported in the groves, some in the waters, and some within the pavilions, each…”; the forest is presented as living inventory, not backdrop.
 
@@ -228,7 +228,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** And the radiant Satyabhāmā, ever beloved of Vāsudeva, together with Draupadī and Subhadrā—flushed with joyous exhilaration, O great king—bestowed garments and ornaments upon the women.
 
 **What happens:** The record fixes Kṛṣṇa at this point: “And the radiant Satyabhāmā, ever beloved of Vāsudeva, together with Draupadī and Subhadrā—flushed with joyous exhilaration….”
-**Word-by-word:** वासुदेवप्रिया — or (loc., pl., f.) + ‘dear to the gods’ (nom., sg., f.) · नित्यं — always, constantly, regularly, by all means, etc. etc (indecl.) · सत्यभामा — ‘having true lustre’, of a daughter of Satrā-jit and one of the eight wives of Kṛṣṇa (nom., sg., f.) · च — and · भामिनी। — shining, radiant, splendid, beautiful, etc. etc (nom., du., n.) · द्रौपदी — Draupadī (nom., sg., f.) · सुभद्रा — Subhadrā · वासांस्याभरणानि — cloth, clothes, dress, a garment , etc. etc (voc., pl., n.) + decorating (voc., pl., n.) · च। — and · महाराज — a great king, reigning prince, supreme sovereign, etc. etc (voc., sg., m.) · स्त्रीणां — woman (gen., pl., f.) · ताः — he f. she n. it, that, this , etc (nom., pl., f.)
+**Word-by-word:** वासुदेवप्रिया (nom. sg. f. of वासुदेवप्रिया — beloved of Vāsudeva) · नित्यं (indecl. — ever) · सत्यभामा (nom. sg. f. of सत्यभामा — Satyabhāmā) · च (indecl. — and) · भामिनी (nom. sg. f. of भामिनी — the radiant) · द्रौपदी (nom. sg. f. of द्रौपदी — Draupadī) · च (indecl. — and) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · च (indecl. — and) · वासांसि (acc. pl. n. of वासस् — garments) · आभरणानि (acc. pl. n. of आभरण — ornaments) · च (indecl. — and) · प्रायच्छन्त (imperf. 3 pl. of प्र + √यम्? प्र + √छद्? प्रच्छ् -- bestowed) · महाराज (voc. sg. m. of महाराज — O great king) · स्त्रीणां (gen. pl. f. of स्त्री — upon the women) · ताः (nom. pl. f. of तद् — they) · स्म (indecl. — indeed) · मदोत्कटाः (nom. pl. f. of मदोत्कटा — flushed with joyous exhilaration)
 
 **Imagery, sound & craft:** The detail is chosen for position as much as beauty: “And the radiant Satyabhāmā, ever beloved of Vāsudeva, together with Draupadī and Subhadrā—flushed with joyous exhilaration…” — objects are counted before feelings are named.
 
@@ -243,7 +243,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Some women danced in high delight, others cried out joyfully, others laughed aloud, and still others drank choice wine.
 
 **What happens:** The step belongs to Kṛṣṇa/Madhusūdana, not to fate alone: “Some women danced in high delight, others cried out joyfully, others laughed aloud, and still others….”
-**Word-by-word:** तथा — thus · पपुश्चान्या — a protector (nom., sg., f.) + and (nom., sg., f.) + for निस् before r (instr., sg., m.) · वरासवम् — boon; choice (nom., sg., f.) + distilling, distillation (acc., sg., m.)
+**Word-by-word:** काश्चित् (nom. pl. f. of कश्चित् — Some women) · तुष्टाः (printed त्रृष्टा, read तुष्टाः; nom. pl. f. of तुष्ट — in high delight) · ननृतुः (printed नन्तुः, read ननृतुः; perf. 3 pl. of √नृत् — danced) · च (indecl. — and) · चुक्रुशुः (perf. 3 pl. of √क्रुश् — cried out joyfully) · च (indecl. — and) · तथा (indecl. — thus) · पराः (nom. pl. f. of परा — others) · जहसुः (perf. 3 pl. of √हस् — laughed aloud) · च (indecl. — and) · पराः (nom. pl. f. of परा — others) · नार्यः (nom. pl. f. of नारी — women) · पपुः (perf. 3 pl. of √पा — drank) · च (indecl. — and) · अन्याः (nom. pl. f. of अन्या — still others) · वरासवम् (acc. sg. m. of वरासव — choice wine)
 
 **Imagery, sound & craft:** The verse makes a body or element speak: “Some women danced in high delight, others cried out joyfully, others laughed aloud, and still others…” — affection is staged in touch and recognition.
 
@@ -258,7 +258,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Some playfully blocked one another’s way and struck each other in sport, while others whispered secrets among themselves.
 
 **What happens:** A relation is redrawn by Kṛṣṇa/Madhusūdana: “Some playfully blocked one another’s way and struck each other in sport, while others whispered secrets….”
-**Word-by-word:** प्रजम्नुश्च — before (nom., sg., n.) + indeed; now (nom., sg., m.) + and (indecl.) · परस्परम्। — one another, each other, with or from one another, one another's, mutually, reciprocally (indecl.) · मन्त्रयामासुरन्याश्च — sacred formula (imperf., pl., active) + of Lakṣmi or Gaurī (perf., pl., active) + अम् , n. inexhaustibleness (nom., pl., f.) + and (indecl.) · रहस्यानि — secret, private, clandestine, concealed, mysterious (voc., pl., n.) · परस्परम् — one another, each other, with or from one another, one another's, mutually, reciprocally (indecl.)
+**Word-by-word:** रुरुधुः (perf. 3 pl. of √रुध् — blocked) · च (indecl. — and) · अपराः (nom. pl. f. of अपरा — some) · तत्र (indecl. — there) · प्रजघ्नुः (printed प्रजम्नुश्, read प्रजघ्नुः; perf. 3 pl. of प्र + √हन् — struck) · च (indecl. — and) · परस्परम् (indecl. — one another) · मन्त्रयामासुः (perf. 3 pl. of √मन्त्र् (caus.) — whispered) · अन्याः (nom. pl. f. of अन्या — others) · च (indecl. — and) · रहस्यानि (acc. pl. n. of रहस्य — secrets) · परस्परम् (indecl. — among themselves)
 
 **Imagery, sound & craft:** The sensory frame is directional: “Some playfully blocked one another’s way and struck each other in sport, while others whispered secrets…” — the exchange itself is the action.
 
@@ -273,7 +273,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** With the charming music of flutes, vīṇās, and mṛdaṅga drums on every side, that mansion and that most opulent grove were filled with sound.
 
 **What happens:** The pressure becomes visible through Kṛṣṇa/Madhusūdana: “With the charming music of flutes, vīṇās, and mṛdaṅga drums on every side, that mansion and….”
-**Word-by-word:** वेणुवीणामृदङ्गानां — bamboo (m.) + the Vīṇā or Indian lute (voc., pl., f.) + drum (gen., pl., m.) · मनोज्ञानां — the senna plant (gen., pl., f.) · च — and · सर्वशः। — in every way · शब्देन — by sound · पूर्यते — to fill (sg., passive, middle) · हर्म्यं — a large house, palace, mansion, any house or large building or residence of a wealthy… (nom., sg., n.) · तद्धनं — that forest · सुमहर्द्ध्िमत् — 1. सवति , °ते , to go, move (indecl.) + possessing or conferring great pr° etc (nom., sg., m.)
+**Word-by-word:** वेणुवीणामृदङ्गानां (gen. pl. m. of वेणुवीणामृदङ्ग — of flutes, vīṇās, and mṛdaṅga drums) · मनोज्ञानां (gen. pl. m. of मनोज्ञ — charming) · च (indecl. — and) · सर्वशः (indecl. — on every side) · शब्देन (instr. sg. m. of शब्द — with sound) · पूर्यते (pres. 3 sg. passive of √पूर्? पॄ -- were filled) · हर्म्यं (nom. sg. n. of हर्म्य — that mansion) · तद् (nom. sg. n. of तद् — that) · वनं (nom. sg. n. of वन — grove) · सुमहर्द्धिमत् (printed सुमहर्द्ध्िमत्, read सुमहर्द्धिमत्; nom. sg. n. of सुमहर्द्धिमत् — most opulent)
 
 **Imagery, sound & craft:** The picture depends on adjacency: “With the charming music of flutes, vīṇās, and mṛdaṅga drums on every side, that mansion and…” — the exchange itself is the action.
 
@@ -288,7 +288,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** While all this was going on, the two scions of Kuru and Daśārha walked over to a certain charming spot nearby.
 
 **What happens:** The episode’s logic requires this from Kṛṣṇa/Madhusūdana: “While all this was going on, the two scions of Kuru and Daśārha walked over to….”
-**Word-by-word:** तस्मिंस्तदा — he f. she n. it, that, this , etc (loc., sg., n.) + at that time, then, in that case (indecl.) · वर्तमाने — turning, moving, existing, living, abiding etc (acc., nominal derivative, du.) · कुरुदाशार्हन्दनौ। — of a people of India and of their country (m.) + mf n. containing the word Daśârha , treating of it (nom., sg., n.) + of a daughter of Dakṣa (loc., sg., m.) · समीपं — near , contiguous, proximate, adjacent, close by, at hand, approaching, imminent (nom., sg., n.) · जग्मतुः — went (two) · कंचिदुद्देशं — well (indecl.) + in for चित् (indecl.) + the act of pointing to or at, direction (acc., sg., m.)
+**Word-by-word:** तस्मिन् (loc. sg. n. of तद् — this) · तदा (indecl. — while) · वर्तमाने (loc. sg. n. of वर्तमान — was going on) · कुरुदाशार्हनन्दनौ (printed कुरुदाशार्हन्दनौ, read कुरुदाशार्हनन्दनौ; nom. du. m. of कुरुदाशार्हनन्दन — the two scions of Kuru and Daśārha) · समीपं (acc. sg. n. of समीप — nearby) · जग्मतुः (perf. 3 du. of √गम् — walked over) · कंचित् (acc. sg. m. of कश्चित् — a certain) · उद्देशं (acc. sg. m. of उद्देश — spot) · सुमनोहरम् (acc. sg. m. of सुमनोहर — charming)
 
 **Imagery, sound & craft:** The image is both instrument and threat: “While all this was going on, the two scions of Kuru and Daśārha walked over to…” — the exchange itself is the action.
 
@@ -303,7 +303,7 @@ Khāṇḍava teems with monkeys, elephants, leopards, peacocks, swans and count
 **Translation:** Going there, those two high-souled Kṛṣṇas, conquerors of hostile cities, sat down together upon two costly seats, O king.
 
 **What happens:** A boundary is crossed by Kṛṣṇa/Madhusūdana: “Going there, those two high-souled Kṛṣṇas, conquerors of hostile cities, sat down together upon two costly….”
-**Word-by-word:** तत्र — there · गत्वा — having gone · महात्मानौ — ‘high-souled’, magnanimous, having a gr° or noble nature, high-minded, noble (acc., du., m.) · कृष्णौ — the two Kṛṣṇas · महार्हासनयो — very worthy or deserving, very valuable or precious, splendid (nom., sg., f.) + and असनिक mfn. ? (voc., pl., m.)
+**Word-by-word:** तत्र (indecl. — there) · गत्वा (gerund of √गम् — Going) · महात्मानौ (nom. du. m. of महात्मन् — those two high-souled) · कृष्णौ (nom. du. m. of कृष्ण — Kṛṣṇas) · परपुरञ्जयौ (nom. du. m. of परपुरञ्जय — conquerors of hostile cities) · महार्हासनयोः (printed महार्हासनयो, read महार्हासनयोः; loc. du. n. of महार्हासन — upon two costly seats) · राजन् (printed राजंस्, read राजन्; voc. sg. m. of राजन् — O king) · ततः (indecl. — together) · तौ (nom. du. m. of तद् — those two) · सन्निषीदतुः (perf. 3 du. of सम् + नि + √सद् — sat down)
 
 **Imagery, sound & craft:** The verse holds an object long enough to interpret it: “Going there, those two high-souled Kṛṣṇas, conquerors of hostile cities, sat down together upon two costly…” — hunger makes cosmology bodily.
 

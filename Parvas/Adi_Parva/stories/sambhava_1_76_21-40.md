@@ -210,7 +210,7 @@ Yayāti answers first: he knows her well, a blameless Daitya princess endowed wi
 
 **What happens:** "One must give to beggars" — such is my vow taken. And you beg me a favour: tell me, what shall I do for you?
 
-**Word-by-word:** दातव्यम् (nom. sg. n. gerundive of √dā — to be given) · याचमानेभ्यः (dat. pl. m. pres. ptc. of √yāc — to those asking) · इति (indecl. — thus) · मे (gen. sg. — my) · व्रतम् (nom. sg. n. — vow; printed ब्रतम्) · आहितम् (nom. sg. n. — fixed) · त्वम् (nom. sg. — you) · च (indecl. — and) · याचसि (pres. 2 sg. of √yāc — you ask) · माम् (acc. sg. — me) · कामम् (acc. sg. m. — desire) · ब्रूहि (imper. 2 sg. of √brū — say) · किम् (indecl. — what) · करवाणि (pres. 1 sg. of √kṛ — should I do) · ते (gen. sg. — for you)
+**Word-by-word:** दातव्यम् (nom. sg. n. gerundive of √dā — to be given) · याचमानेभ्यः (dat. pl. m. pres. ptc. of √yāc — to those asking) · इति (indecl. — thus) · मे (gen. sg. — my) · व्रतम् (nom. sg. n. — vow; printed ब्रतम्) · आहितम् (nom. sg. n. — fixed) · त्वम् (nom. sg. — you) · च (indecl. — and) · याचसि (pres. 2 sg. of √yāc — you ask) · माम् (acc. sg. — me) · कामम् (acc. sg. m. — desire) · ब्रूहि (imper. 2 sg. of √brū — say) · किम् (indecl. — what) · करवाणि (imper. 1 sg. of √kṛ — should I do) · ते (gen. sg. — for you)
 
 **Imagery, sound & craft:** *Vratam āhitam*, "the vow laid upon [me]," is passive fate: the king presents himself as bound before he is persuaded.
 

@@ -31,7 +31,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on son: “Having recounted all that had happened”.
 
-**Word-by-word:** कथयित्वा (uncertain) · च (and) · तत्सर्वं (tat—that + sarvaṃ—all / everything) · ब्राह्मणेभ्यः (to the Brahmins) · स (he / that) · भारत (Bhārata (descendant of Bharata)) · प्रययौ (set out) · हिमवत्पार्श्वं (him—an exclamation + avat—down- + pārśvaṃ—the side = nearness) · ततो (then) · वज्जधरात्मजः (uncertain)
+**Word-by-word:** कथयित्वा (gerund of √कथ् — having recounted) · च (indecl. — and) · तत् (acc. sg. n. of तद् — that) · सर्वं (acc. sg. n. of सर्व — all) · ब्राह्मणेभ्यः (dat. pl. m. of ब्राह्मण — to the brāhmaṇas) · सः (nom. sg. m. of तद् — he) · भारत (voc. sg. m. of भारत — O Bhārata) · प्रययौ (perf. 3 sg. of प्र + √या — proceeded) · हिमवत्पार्श्वं (acc. sg. n. of हिमवत्पार्श्व — to the slopes of Himavat) · ततः (indecl. — then) · वज्रधरात्मजः (printed वज्जधरात्मजः, read वज्रधरात्मजः; nom. sg. m. of वज्रधरात्मज — son of the thunderbolt-wielder)
 
 **Imagery, sound & craft:** The picture hangs on son, set down in “Having recounted all that had happened”.
 
@@ -47,7 +47,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** 1.235.2 has Kuntī moves mountain son: “Reaching Agastyavaṭa and the mountain of”.
 
-**Word-by-word:** अगस्त्यवटमासाद्य (agastya—N. of Śiva + vaṭam—a sort of bird + āsādya—= आ-सादयितव्य above) · वसिष्ठस्य (vasiṣ—or f + ṭha—the aspirate of the preceding consonant + sya—pron. base of 3rd person) · च (and) · पर्वतम् (a rock) · भूगुतुङ्गे (uncertain) · च (and) · कौन्तेयः (Kaunteya) · कृतवाऽ्शौचमात्मनः (kṛt—only ifc + avā—down- + śauca—cleanness + mā—do not / may not + tman—one's own person + aḥ—not-)
+**Word-by-word:** अगस्त्यवटम् (acc. sg. m. of अगस्त्यवट — Agastyavaṭa) · आसाद्य (gerund of आ + √सद् — having reached) · वसिष्ठस्य (gen. sg. m. of वसिष्ठ — of Vasiṣṭha) · च (indecl. — and) · पर्वतम् (acc. sg. m. of पर्वत — mountain) · भृगुतुङ्गे (printed भूगुतुङ्गे, read भृगुतुङ्गे; loc. sg. m. of भृगुतुङ्ग — at Bhṛgutuṅga) · च (indecl. — and) · कौन्तेयः (nom. sg. m. of कौन्तेय — the son of Kuntī) · कृतवान् (pp. nom. sg. m. of √कृ — performed) · शौचम् (acc. sg. n. of शौच — purification) · आत्मनः (gen. sg. m. of आत्मन् — of himself)
 
 **Imagery, sound & craft:** Sound and surface meet in mountain and son: “Reaching Agastyavaṭa and the mountain of”.
 
@@ -63,7 +63,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** The verse opens with Kurus in play — “That best of the Kurus gave” — before attention shifts to cattle.
 
-**Word-by-word:** प्रददौ (gave) · गोसहस्राणि (gosa—myrrh + ha—indeed + srā—[ cf. Gk. ρ῾έω + ṇi—down-) · सुबहूनि (very many) · च (and) · भारत (Bhārata (descendant of Bharata)) · निवेशांश्च (uncertain) · द्विजातिभ्यः (to the twice-born) · सोऽददत्कुरुसत्तमः (N. of a river + ada—chiefly ifc + dat—often ifc + kuru—Kuru + sa—he / that + ttam—‘gift’ + aḥ—not-)
+**Word-by-word:** प्रददौ (perf. 3 sg. of प्र + √दा — gave) · गोसहस्राणि (acc. pl. n. of गोसहस्र — thousands of cattle) · सुबहूनि (acc. pl. n. of सुबहु — very many) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata) · निवेशान् (acc. pl. m. of निवेश — dwellings) · च (indecl. — and) · द्विजातिभ्यः (dat. pl. m. of द्विजाति — to the twice-born) · सः (nom. sg. m. of तद् — he) · अददत् (imperf. 3 sg. of √दा — gave) · कुरुसत्तमः (nom. sg. m. of कुरुसत्तम — best of the Kurus)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — cattle in “That best of the Kurus gave”.
 
@@ -79,7 +79,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** What moves at 1.235.4 is Vaiśampāyana with men in hand: “Having bathed at the sacred ford”.
 
-**Word-by-word:** हिरण्यबिन्दोस्तीथें (uncertain) · च (and) · स्रात्वा (having bathed) · पुरुषसत्तमः (best of men) · दृष्टवान्पाण्डवसश्रेष्ठः (uncertain) · पुण्यान्यायतनानि (holy shrines) · च (and)
+**Word-by-word:** हिरण्यबिन्दोः (gen. sg. m. of हिरण्यबिन्दु — of Hiraṇyabindu) · तीर्थे (printed तीथें, read तीर्थे; loc. sg. n. of तीर्थ — at the sacred ford) · च (indecl. — and) · स्नात्वा (printed स्रात्वा, read स्नात्वा; gerund of √स्ना — having bathed) · पुरुषसत्तमः (nom. sg. m. of पुरुषसत्तम — foremost of men) · दृष्टवान् (pp. nom. sg. m. of √दृश् — beheld) · पाण्डवश्रेष्ठः (printed पाण्डवसश्रेष्ठः, read पाण्डवश्रेष्ठः; nom. sg. m. of पाण्डवश्रेष्ठ — best of the Pāṇḍavas) · पुण्यानि (acc. pl. n. of पुण्य — holy) · आयतनानि (acc. pl. n. of आयतन — shrines) · च (indecl. — and)
 
 **Imagery, sound & craft:** The concrete detail is men: “Having bathed at the sacred ford”.
 
@@ -95,7 +95,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** “Descending from the mountain together with” — so 1.235.5 sets Bharatas and mountain men in motion.
 
-**Word-by-word:** अवतीर्य (avat—down- + īrya—to be excited) · नरसश्रेष्ठो (na—not + rasa—water + śreṣṭho—an excellent woman) · ब्राह्मणैः (Brahmin) · सह (with) · भारत (Bhārata (descendant of Bharata)) · प्राचीं (uncertain) · दिशमभिप्रेप्सुर्जगाम (diśam—= दिश् 2 ifc + abhi—toward- + prepsur—wishing to attain + jagāma—went) · भरतर्षभः (bull of the Bhāratas)
+**Word-by-word:** अवतीर्य (gerund of अव + √तॄ — having descended) · नरश्रेष्ठः (printed नरसश्रेष्ठो, read नरश्रेष्ठः; nom. sg. m. of नरश्रेष्ठ — best of men) · ब्राह्मणैः (instr. pl. m. of ब्राह्मण — with the brāhmaṇas) · सह (indecl. — together) · भारत (voc. sg. m. of भारत — O Bhārata) · प्राचीं (acc. sg. f. of प्राची — eastern) · दिशम् (acc. sg. f. of दिश् — quarter) · अभिप्रेप्सुः (desid. nom. sg. m. of अभि + प्र + √आप् — desiring to reach) · जगाम (perf. 3 sg. of √गम् — went) · भरतर्षभः (nom. sg. m. of भरतर्षभ — bull of the Bharatas)
 
 **Imagery, sound & craft:** What the eye lands on is mountain and men — “Descending from the mountain together with”.
 
@@ -111,7 +111,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** Here Vaiśampāyana moves (river forest): “In due order that best of”.
 
-**Word-by-word:** आनुपूर्व्येण (ānupūrvye—order + ṇa—not) · तीर्थानि (shrines) · दृष्टवान्कुरुसत्तमः (uncertain) · नदीं (river) · चोत्पलिनीं (uncertain) · रम्यामरण्यं (ramyām—night + araṇyaṃ—a wilderness) · नैमिषं (nai—Vṛddhi form of नि in comp + miṣaṃ—rivalry) · प्रति (against-)
+**Word-by-word:** आनुपूर्व्येण (instr. sg. n. of आनुपूर्व्य — in due order) · तीर्थानि (acc. pl. n. of तीर्थ — sacred fords) · दृष्टवान् (pp. nom. sg. m. of √दृश् — visited) · कुरुसत्तमः (nom. sg. m. of कुरुसत्तम — best of the Kurus) · नदीं (acc. sg. f. of नदी — river) · च (indecl. — and) · उत्पलिनीं (acc. sg. f. of उत्पलिनी — Utpalinī) · रम्यां (acc. sg. f. of रम्या — lovely) · अरण्यं (acc. sg. n. of अरण्य — forest) · नैमिषं (acc. sg. n. of नैमिष — Naimiṣa) · प्रति (indecl. — towards)
 
 **Imagery, sound & craft:** “In due order that best of”: the visible furniture of the verse is river and forest.
 
@@ -127,7 +127,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** 1.235.7 brings Vaiśampāyana forward on nandā aparanandā — “the Nandā and Aparanandā, the renowned”.
 
-**Word-by-word:** नन्दामपरनन्दां (nandām—Delight + apara—having nothing beyond or after + nandāṃ—Delight) · च (and) · कौशिकीं (uncertain) · च (and) · यशस्विनीम् (the illustrious one (f.)) · महानदीं (a river) · गयां (N. of a river) · चैव (and indeed) · गङ्गामपि (gaṅgām—Gaṅgā + api—also / even) · च (and) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** नन्दां (acc. sg. f. of नन्दा — the Nandā) · अपरनन्दां (acc. sg. f. of अपरनन्दा — the Aparanandā) · च (indecl. — and) · कौशिकीं (acc. sg. f. of कौशिकी — the Kauśikī) · च (indecl. — and) · यशस्विनीम् (acc. sg. f. of यशस्विनी — renowned) · महानदीं (acc. sg. f. of महानदी — the Mahānadī) · गयां (acc. sg. f. of गया — Gayā) · च (indecl. — and) · एव (indecl. — also) · गङ्गां (acc. sg. f. of गङ्गा — the Gaṅgā) · अपि (indecl. — as well) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** The picture hangs on nandā and aparanandā, set down in “the Nandā and Aparanandā, the renowned”.
 
@@ -143,7 +143,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** Vaiśampāyana moves cattle (1.235.8): “Thus beholding all the sacred fords”.
 
-**Word-by-word:** एवं (thus) · तीर्थानि (shrines) · सर्वाणि (all (n. pl.)) · पश्यमानस्तथाश्रमान् (paśy—only Pres. Ā. P. प॑श्यति + am—not- + ānas—mouth + tat—that + hā—alas + śramān—exertion) · आत्मनः (self) · पावनं (uncertain) · कुर्वन्त्राह्मणेभ्यो (uncertain) · ददौ (gave) · च (and) · गाः (uncertain)
+**Word-by-word:** एवं (indecl. — thus) · तीर्थानि (acc. pl. n. of तीर्थ — sacred fords) · सर्वाणि (acc. pl. n. of सर्व — all) · पश्यमानः (pres. part. middle nom. sg. m. of √दृश् — beholding) · तथा (indecl. — and likewise) · आश्रमान् (acc. pl. m. of आश्रम — hermitages) · आत्मनः (gen. sg. m. of आत्मन् — of himself) · पावनं (acc. sg. n. of पावन — purification) · कुर्वन् (pres. part. nom. sg. m. of √कृ — making) · ब्राह्मणेभ्यः (dat. pl. m. of ब्राह्मण — to the brāhmaṇas) · ददौ (perf. 3 sg. of √दा — gave) · च (indecl. — and) · गाः (acc. pl. f. of गो — cattle)
 
 **Imagery, sound & craft:** Sound and surface meet in cattle: “Thus beholding all the sacred fords”.
 
@@ -159,7 +159,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** The move at 1.235.9 is Vaiśampāyana's — “he visited whatever holy fords and”.
 
-**Word-by-word:** अङ्गवङ्गकलिङ्गेषु (aṅgav—limb / body + aṅga—limb / body + kaliṅ—symbolical expression for the number 1 + geṣu—N. of a Nāga) · यानि (which (n. pl.)) · तीर्थानि (shrines) · कानिचित् (kā—who? (f.) + nicit—to pile up) · जगाम (went) · तानि (those (n.)) · सर्वाणि (all (n. pl.)) · पुण्यान्यायतनानि (holy shrines) · च (and)
+**Word-by-word:** अङ्गवङ्गकलिङ्गेषु (loc. pl. m. of अङ्गवङ्गकलिङ्ग — in Aṅga, Vaṅga and Kaliṅga) · यानि (acc. pl. n. of यद् — whatever) · तीर्थानि (acc. pl. n. of तीर्थ — sacred fords) · कानिचित् (acc. pl. n. of किम् — some) · जगाम (perf. 3 sg. of √गम् — visited) · तानि (acc. pl. n. of तद् — those) · सर्वाणि (acc. pl. n. of सर्व — all) · पुण्यानि (acc. pl. n. of पुण्य — sacred) · आयतनानि (acc. pl. n. of आयतन — shrines) · च (indecl. — and)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — visited and fords in “he visited whatever holy fords and”.
 
@@ -175,7 +175,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** At 1.235.10, Arjuna followed — “Having beheld them according to ordinance” — and the turn falls on wealth son.
 
-**Word-by-word:** दृष्ट्टा (seen (OCR variant)) · च (and) · विधिवत्तानि (vi—apart- + dhi—aspirate of the preceding letter + vat—an affix + tāni—those (n.)) · धनं (uncertain) · चापि (and also) · ददौं (gave) · ततः (then / from that) · कलिङ्गाष्ट्र्धारेषु (uncertain) · ब्राह्मणाः (Brahmins) · पाण्डवानुगाः (uncertain) · अभ्यनुज्ञाय (having permitted) · कौन्तेयमुपावर्तन्त (uncertain) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** दृष्ट्वा (printed दृष्ट्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · च (indecl. — and) · विधिवत् (indecl. — according to ordinance) · तानि (acc. pl. n. of तद् — them) · धनं (acc. sg. n. of धन — wealth) · च (indecl. — and) · अपि (indecl. — also) · ददौ (printed ददौं, read ददौ; perf. 3 sg. of √दा — bestowed) · ततः (indecl. — thereupon) · कलिङ्गद्वारेषु (printed कलिङ्गाष्ट्र्धारेषु, read कलिङ्गद्वारेषु; loc. pl. m. of कलिङ्गद्वार — at the passes of Kaliṅga) · ब्राह्मणाः (nom. pl. m. of ब्राह्मण — the brāhmaṇas) · पाण्डवानुगाः (nom. pl. m. of पाण्डवानुग — followers of the Pāṇḍava) · अभ्यनुज्ञाय (gerund of अभि + अनु + √ज्ञा — having taken leave) · कौन्तेयम् (acc. sg. m. of कौन्तेय — the son of Kuntī) · उपावर्तन्त (imperf. 3 pl. middle of उप + आ + √वृत् — turned back) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** The concrete detail is wealth and son: “Having beheld them according to ordinance”.
 
@@ -191,7 +191,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** Kuntī is the mover at 1.235.11: “Taking leave of them, the heroic”, which puts son ocean on the table.
 
-**Word-by-word:** स (he / that) · तु (but / indeed) · तैरभ्यनुज्ञातः (uncertain) · कुन्तीपुत्रो (son of Kuntī) · धनञ्चयः (Dhanañjaya (Arjuna)) · सहायैरल्पकैः (uncertain) · शूरः (hero) · प्रययौ (set out) · यत्र (where) · सागरः (an ocean)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तु (indecl. — but) · तैः (instr. pl. m. of तद् — by them) · अभ्यनुज्ञातः (pp. nom. sg. m. of अभि + अनु + √ज्ञा — permitted) · कुन्तीपुत्रः (nom. sg. m. of कुन्तीपुत्र — son of Kuntī) · धनञ्जयः (printed धनञ्चयः, read धनञ्जयः; nom. sg. m. of धनञ्जय — Dhanañjaya) · सहायैः (instr. pl. m. of सहाय — companions) · अल्पकैः (instr. pl. m. of अल्पक — few) · शूरः (nom. sg. m. of शूर — heroic) · प्रययौ (perf. 3 sg. of प्र + √या — proceeded) · यत्र (indecl. — where) · सागरः (nom. sg. m. of सागर — the ocean)
 
 **Imagery, sound & craft:** What the eye lands on is son and ocean — “Taking leave of them, the heroic”.
 
@@ -207,7 +207,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** 1.235.12 has Vaiśampāyana journeyed passing beyond: “Passing beyond Kaliṅga, the mighty lord”.
 
-**Word-by-word:** स (he / that) · कलिङ्गानतिक्रम्य (uncertain) · देशानायतनानि (deśā—province + na—not + ya—who / which + tan—in comp. for त॑द् + āni—mouth) · च (and) · हर्म्याणि (harmyā—a stronghold + ṇi—down-) · रमणीयानि (rama—pleasing + ṇi—down- + yā—who / which (f.) + ni—down-) · प्रेक्षमाणो (looking on) · ययौ (went) · प्रभुः (lord)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · कलिङ्गान् (acc. pl. m. of कलिङ्ग — Kaliṅga) · अतिक्रम्य (gerund of अति + √क्रम् — having passed beyond) · देशान् (acc. pl. m. of देश — countries) · आयतनानि (acc. pl. n. of आयतन — shrines) · च (indecl. — and) · हर्म्याणि (acc. pl. n. of हर्म्य — mansions) · रमणीयानि (acc. pl. n. of रमणीय — charming) · प्रेक्षमाणः (pres. part. middle nom. sg. m. of प्र + √ईक्ष् — beholding) · ययौ (perf. 3 sg. of √या — journeyed) · प्रभुः (nom. sg. m. of प्रभु — the mighty lord)
 
 **Imagery, sound & craft:** “Passing beyond Kaliṅga, the mighty lord”: the visible furniture of the verse is passing and beyond.
 
@@ -223,7 +223,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** The verse opens with Vaiśampāyana in play — “Seeing Mount Mahendra graced by ascetics” — before attention shifts to ascetics.
 
-**Word-by-word:** महेन्द्रपर्वतं (mahendra—Mahendra (Indra) + parva—in comp. for °वन् + taṃ—him / that) · दषट्टा (bitten (OCR variant)) · तापसैरुपशोभितम् (tāpa—heating + sa—he / that + iru—a draught + paśo—only Pres. Ā. P. प॑श्यति + bhi—aspirate of ब + tam—him / that) · गोदावर्यां (godā—the river commonly called गो-दावरी + varyāṃ—a girl who chooses her husband) · ततः (then / from that) · स्नात्वा (having bathed) · तामतीत्य (tām—her / that + atītya—having passed) · महाबलः (mighty)
+**Word-by-word:** महेन्द्रपर्वतं (acc. sg. m. of महेन्द्रपर्वत — Mount Mahendra) · दृष्ट्वा (printed दषट्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · तापसैः (instr. pl. m. of तापस — by ascetics) · उपशोभितम् (pp. acc. sg. m. of उप + √शुभ् — graced) · गोदावर्यां (loc. sg. f. of गोदावरी — in the Godāvarī) · ततः (indecl. — then) · स्नात्वा (gerund of √स्ना — having bathed) · तां (acc. sg. f. of तद् — her) · अतीत्य (gerund of अति + √इ — having crossed) · महाबलः (nom. sg. m. of महाबल — the mighty hero)
 
 **Imagery, sound & craft:** The picture hangs on ascetics, set down in “Seeing Mount Mahendra graced by ascetics”.
 
@@ -239,7 +239,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** What moves at 1.235.14 is the gods with ocean gods in hand: “reaching the Kāverī at its confluence”.
 
-**Word-by-word:** कावेरीं (turmeric) · तां (her / that) · समासाद्य (having approached) · सङ्गमे (uncertain) · सागरस्य (an ocean) · च (and) · स्नात्वा (having bathed) · संपूज्य (having honoured) · देवांश्च (uncertain) · पितृश्च (du + ca—and) · मुनिभिः (munib—sage + hiḥ—for / indeed) · सह (with)
+**Word-by-word:** कावेरीं (acc. sg. f. of कावेरी — the Kāverī) · तां (acc. sg. f. of तद् — that) · समासाद्य (gerund of सम् + आ + √सद् — having reached) · सङ्गमे (loc. sg. m. of सङ्गम — at the confluence) · सागरस्य (gen. sg. m. of सागर — of the ocean) · च (indecl. — and) · स्नात्वा (gerund of √स्ना — having bathed) · संपूज्य (gerund of सम् + √पूज् — having worshipped) · देवान् (acc. pl. m. of देव — gods) · च (indecl. — and) · पितॄन् (printed पितृश्, read पितॄन्; acc. pl. m. of पितृ — ancestors) · च (indecl. — and) · मुनिभिः (instr. pl. m. of मुनि — with the sages) · सह (indecl. — together)
 
 **Imagery, sound & craft:** Sound and surface meet in ocean and gods: “reaching the Kāverī at its confluence”.
 
@@ -255,7 +255,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** “Proceeding slowly along the seashore, he” — so 1.235.15 sets Vaiśampāyana and proceeding along in motion.
 
-**Word-by-word:** समुद्रतीरेण (sa—he / that + mudra—joyous + tīre—tin + ṇa—not) · शनैर्मणलूरं (uncertain) · जगाम (went) · ह (indeed)
+**Word-by-word:** समुद्रतीरेण (instr. sg. n. of समुद्रतीर — along the seashore) · शनैः (indecl. — slowly) · मणलूरं (acc. sg. n. of मणलूर — Maṇalūra) · जगाम (perf. 3 sg. of √गम् — went) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — proceeding and along in “Proceeding slowly along the seashore, he”.
 
@@ -271,7 +271,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** Here Vaiśampāyana moves (land): “Having visited all the sacred fords”.
 
-**Word-by-word:** तत्र (there) · सर्वाणि (all (n. pl.)) · तीर्थानि (shrines) · पुण्यान्यायतनानि (holy shrines) · च (and) · अभिगम्य (having approached) · महाबाहुरभ्यगच्छन्महीपतिम् (mahābāhu—long-armed + rabh—or रम्भ् + ya—who / which + gacchan—go! + mahī—[ cf. Gk. μέγ-ας + patim—husband)
+**Word-by-word:** तत्र (indecl. — there) · सर्वाणि (acc. pl. n. of सर्व — all) · तीर्थानि (acc. pl. n. of तीर्थ — sacred fords) · पुण्यानि (acc. pl. n. of पुण्य — holy) · आयतनानि (acc. pl. n. of आयतन — shrines) · च (indecl. — and) · अभिगम्य (gerund of अभि + √गम् — having visited) · महाबाहुः (nom. sg. m. of महाबाहु — the mighty-armed) · अभ्यगच्छत् (imperf. 3 sg. of अभि + √गम् — approached) · महीपतिम् (acc. sg. m. of महीपति — the king)
 
 **Imagery, sound & craft:** The concrete detail is land: “Having visited all the sacred fords”.
 
@@ -287,7 +287,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** 1.235.17 brings Citrāṅgadā forward on righteous citravāhana — “the righteous Citravāhana, lord of Maṇalūra”.
 
-**Word-by-word:** मणलूरेश्वरं (uncertain) · राजन्धर्मज्ञं (uncertain) · चित्रवाहनम् (‘having decorated vehicles’) · तस्य (of him / its) · चित्राङ्गदा (Citrāṅgadā) · नाम (by name / indeed) · दुहिता (daughter) · चारुदर्शना (fair to look on)
+**Word-by-word:** मणलूरेश्वरं (acc. sg. m. of मणलूरेश्वर — lord of Maṇalūra) · राजन् (voc. sg. m. of राजन् — O king) · धर्मज्ञं (acc. sg. m. of धर्मज्ञ — righteous) · चित्रवाहनम् (acc. sg. m. of चित्रवाहन — Citravāhana) · तस्य (gen. sg. m. of तद् — his) · चित्राङ्गदा (nom. sg. f. of चित्राङ्गदा — Citrāṅgadā) · नाम (indecl. — by name) · दुहिता (nom. sg. f. of दुहितृ — daughter) · चारुदर्शना (nom. sg. f. of चारुदर्शना — lovely to look at)
 
 **Imagery, sound & craft:** What the eye lands on is righteous and citravāhana — “the righteous Citravāhana, lord of Maṇalūra”.
 
@@ -303,7 +303,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** Vaiśampāyana moves city love (1.235.18): “and seeing that fair-hipped daughter of”, and then and seeing that fair-hipped daughter of Citravāhana, he fell in love with her.
 
-**Word-by-word:** तां (her / that) · ददर्श (saw) · पुरे (in the city) · तस्मिन्विचरन्तीं (uncertain) · यद्ृच्छया (by chance) · दृष्टा (having seen) · च (and) · तां (her / that) · वरारोहां (the fair-hipped lady) · चकमे (desired) · चैत्रवाहनीम् (patr. of Citrâṅgadā)
+**Word-by-word:** तां (acc. sg. f. of तद् — her) · ददर्श (perf. 3 sg. of √दृश् — beheld) · पुरे (loc. sg. n. of पुर — in the city) · तस्मिन् (loc. sg. n. of तद् — that) · विचरन्तीं (pres. part. acc. sg. f. of वि + √चर् — wandering) · यदृच्छया (printed यद्ृच्छया, read यदृच्छया; instr. sg. f. of यदृच्छा — at will) · दृष्ट्वा (printed दृष्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · च (indecl. — and) · तां (acc. sg. f. of तद् — her) · वरारोहां (acc. sg. f. of वरारोहा — fair-hipped) · चकमे (perf. 3 sg. middle of √कम् — desired) · चैत्रवाहनीम् (acc. sg. f. of चैत्रवाहनी — daughter of Citravāhana)
 
 **Imagery, sound & craft:** “and seeing that fair-hipped daughter of”: the visible furniture of the verse is city and love.
 
@@ -319,7 +319,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** The move at 1.235.19 is Vaiśampāyana's — “Approaching the king, he declared his” — “Approaching the king, he declared his”.
 
-**Word-by-word:** अभिगम्य (having approached) · च (and) · राजानमवदत्सवं (rājā—king + nam—not + ava—down- + dat—often ifc + savaṃ—pouring it out) · प्रयोजनम् (pra—forth- + yo—who + janam—people) · देहि (body) · मे (my / to me) · खल्विमां (khal—the second consonant of the alphabet + vi—apart- + māṃ—me) · राजन्क्षत्रियाय (rājan—O king + kṣa—a field + triy—for त्र्य् + āya—income) · महात्मने (great soul)
+**Word-by-word:** अभिगम्य (gerund of अभि + √गम् — having approached) · च (indecl. — and) · राजानम् (acc. sg. m. of राजन् — the king) · अवदत् (imperf. 3 sg. of √वद् — declared) · स्वं (printed सवं, read स्वं; acc. sg. n. of स्व — his own) · प्रयोजनम् (acc. sg. n. of प्रयोजन — purpose) · देहि (imper. 2 sg. of √दा — bestow) · मे (gen. sg. of अस्मद् — to me) · खलु (indecl. — indeed) · इमां (acc. sg. f. of इदम् — this maiden) · राजन् (voc. sg. m. of राजन् — O king) · क्षत्रियाय (dat. sg. m. of क्षत्रिय — to a kṣatriya) · महात्मने (dat. sg. m. of महात्मन् — high-souled)
 
 **Imagery, sound & craft:** The picture hangs on maiden, set down in “Approaching the king, he declared his”.
 
@@ -335,7 +335,7 @@ The range opens at 1.235.1 with Vaiśampāyana — having recounted all that had
 
 **What happens:** He takes the floor at 1.235.20 over son name — “Hearing that, the king asked, “Whose”.
 
-**Word-by-word:** तच्छुत्वा (having heard that) · त्वब्रवीद्राजा (uncertain) · कस्य (whose?) · पुत्रोऽसि (son + N. of a river) · नाम (by name / indeed) · किम् (what? / why?) · उवाच (said) · तं (him / that) · पाण्डवोऽहं (Pāṇḍava + I) · कुन्तीपुत्रो (son of Kuntī) · धनञ्जयः (Dhanañjaya (Arjuna))
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · राजा (nom. sg. m. of राजन् — the king) · कस्य (gen. sg. m. of किम् — whose) · पुत्रः (nom. sg. m. of पुत्र — son) · असि (pres. 2 sg. of √अस् — are) · नाम (indecl. — name) · किम् (nom. sg. n. of किम् — what) · उवाच (perf. 3 sg. of √वच् — replied) · तं (acc. sg. m. of तद् — to him) · पाण्डवः (nom. sg. m. of पाण्डव — a Pāṇḍava) · अहं (nom. sg. of अस्मद् — I) · कुन्तीपुत्रः (nom. sg. m. of कुन्तीपुत्र — son of Kuntī) · धनञ्जयः (nom. sg. m. of धनञ्जय — Dhanañjaya)
 
 **Imagery, sound & craft:** Sound and surface meet in son and name: “Hearing that, the king asked, “Whose”.
 

@@ -26,7 +26,7 @@ The conspiracy re-forms under Kaṇika's teaching: Duryodhana with Karṇa, Śak
 
 **What happens:** Kaṇika's counsel ends, and its four students—Duryodhana, Karṇa, Śakuni, Duḥśāsana—immediately convene their own council.
 
-**Word-by-word:** कणिकस्य मतम् (Kaṇika's counsel-opinion) · श्रुत्वा (having heard) · कात्लन्येन (O bull of the Bharatas — store's garbled form of bhārarṣabha) · दुर्योधनश्च कर्णश्च (Duryodhana and Karṇa) · शकुनिश्चापि सौबलः (and Śakuni son of Subala) · दुःशासनचतुर्थाः (Duḥśāsana as the fourth) · ते (they) · मन्त्रयामासुरेकदा (once took counsel)
+**Word-by-word:** कणिकस्य (gen. sg. m. of कणिक — of Kaṇika) · मतम् (acc. sg. n. of मत — counsel) · श्रुत्वा (gerund of √श्रु — having heard) · कात्लन्येन (printed कात्लन्येन, read भरतर्षभ; voc. sg. m. — O bull of the Bharatas) · दुर्योधनः (nom. sg. m. — Duryodhana) · च (indecl. — and) · कर्णः (nom. sg. m. — Karṇa) · च (indecl. — and) · शकुनिः (nom. sg. m. — Śakuni) · च (indecl. — and) · अपि (indecl. — also) · सौबलः (nom. sg. m. — son of Subala) · दुःशासनचतुर्थाः (nom. pl. m. — with Duḥśāsana as fourth) · ते (nom. pl. m. of तद् — they) · मन्त्रयामासुः (perf. 3 pl. of √मन्त्र् — they took counsel) · एकदा (indecl. — once)
 
 **Imagery, sound & craft:** A four-name roster closing with *caturthāḥ*, "the fourth"—the conspiracy introduced as a completed set, like a witness list (1.154.1).
 
@@ -40,7 +40,7 @@ The conspiracy re-forms under Kaṇika's teaching: Duryodhana with Karṇa, Śak
 
 **What happens:** The four obtain Dhṛtarāṣṭra's consent and fix their minds on burning Kuntī with her sons.
 
-**Word-by-word:** ते (they) · कौरव्यम् (the Kauravya — store's form, sc. Dhṛtarāṣṭra) · अनुज्ञाप्य (having caused to consent) · धृतराष्ट्रम् नराधिपम् (the king Dhṛtarāṣṭra) · दहने तु (upon the burning) · सपुत्रायाः (of her who has sons) · कुन्त्याः (Kuntī) · बुद्धिम् (the mind, design) · अकारयन् (they set)
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · कौरव्यम् (acc. sg. m. of कौरव्य — Kauravya, sc. Dhṛtarāṣṭra) · अनुज्ञाप्य (gerund causative of अनु + √ज्ञा — having obtained consent) · धृतराष्ट्रम् (acc. sg. m. — Dhṛtarāṣṭra) · नराधिपम् (acc. sg. m. — lord of men, king) · दहने (loc. sg. n. of दहन — on burning) · तु (indecl. — but) · सपुत्रायाः (gen. sg. f. — of her with her sons) · कुन्त्याः (gen. sg. f. — of Kuntī) · बुद्धिम् (acc. sg. f. of बुद्धि — mind, design) · अकारयन् (imperfect 3 pl. causative of √कृ — they set, made)
 
 **Imagery, sound & craft:** *Anujñāpya*, "having caused to consent"—the grammar already tells who decides and who is decided for (1.154.2).
 
@@ -54,7 +54,7 @@ The conspiracy re-forms under Kaṇika's teaching: Duryodhana with Karṇa, Śak
 
 **What happens:** Vidura—knower of minds from gestures, seer of truth—reads the whole secret plot off their faces.
 
-**Word-by-word:** तेषाम् (their) · इङ्गितभावज्ञः (knower of feeling from iṅgita, subtle gesture) · विदुः (Vidura) · सत्यदर्शिवान् (seer of truth — store's form) · आकारेण च (by outward bearing too) · तम् मन्त्रम् (that secret counsel) · बुबुधे (discerned) · दुष्टचेतसाम् (of the wicked-minded)
+**Word-by-word:** तेषाम् (gen. pl. m. of तद् — of them) · इङ्गितभावज्ञः (nom. sg. m. — knower of inner feelings from subtle gestures) · विदुरः (printed विदुरस्त्त्वदर्शिवान्, read विदुरः; nom. sg. m. — Vidura) · तत्त्वदर्शिवान् (printed विदुरस्त्त्वदर्शिवान्, read तत्त्वदर्शिवान्; nom. sg. m. — seer of truth) · आकारेण (instr. sg. m. of आकार — by outward bearing) · च (indecl. — and) · तम् (acc. sg. m. of तद् — that) · मन्त्रम् (acc. sg. m. of मन्त्र — secret counsel, plot) · बुबुधे (perf. 3 sg. of √बुध् — discerned) · दुष्टचेतसाम् (gen. pl. m. — of the wicked-minded)
 
 **Imagery, sound & craft:** *Iṅgita-bhāva-jña*—the science of gestures Kaṇika taught as espionage, here wielded by the Pāṇḍavas' guardian (1.154.3).
 
@@ -68,7 +68,7 @@ The conspiracy re-forms under Kaṇika's teaching: Duryodhana with Karṇa, Śak
 
 **What happens:** Vidura, the sinless knower devoted to the Pāṇḍavas' good, sets his mind on their escape with Kuntī.
 
-**Word-by-word:** ततः (then) · विदितवेद्यात्मा (whose self knows what should be known — store's compound) · पाण्डवानां हिते रतः (delighted in the Pāṇḍavas' welfare) · पलायने (in flight, escape) · मतिम् चक्रे (devised a thought-plan) · कुन्त्याः पुत्रैः सह (together with Kuntī's sons) · अनघः (the sinless one)
+**Word-by-word:** ततः (indecl. — then) · विदितवेद्यात्मा (nom. sg. m. — whose self knows what is to be known) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · हिते (loc. sg. n. of हित — in welfare) · रतः (pp. nom. sg. m. of √रम् — devoted, delighted) · पलायने (loc. sg. n. of पलायन — in escape) · मतिम् (acc. sg. f. of मति — thought, plan) · चक्रे (perf. 3 sg. of √कृ — he made, devised) · कुन्त्याः (gen. sg. f. — of Kuntī) · पुत्रैः (instr. pl. m. of पुत्र — with her sons) · सह (indecl. — together with) · अनघः (nom. sg. m. — the sinless one)
 
 **Imagery, sound & craft:** *Palāyane matim cakre*—escape as an act of the mind before it is an act of feet; salvation begins as strategy (1.154.4).
 
@@ -86,7 +86,7 @@ The rescue takes form: a sturdy, contrivance-fitted, banner-bearing boat that ca
 
 **What happens:** Vidura builds the escape vessel: wind-enduring, wave-enduring, contrivance-fitted, bannered—then speaks to Kuntī.
 
-**Word-by-word:** ततः (then) · वातसहाम् (wind-enduring) · नावम् (the boat) · यन्त्रयुक्ताम् (fitted with yantra, mechanical devices) · पताकिनीम् (bearing a banner, patākā) · ऊर्मिक्षमाम् (wave-enduring — store's form of ūrmikṣamām) · दढाम् (sturdy — store's form of dṛḍhām) · कृत्वा (having made ready) · कुन्तीमिदमुवाच ह (spoke thus to Kuntī)
+**Word-by-word:** ततः (indecl. — then) · वातसहाम् (acc. sg. f. — able to withstand wind) · नावम् (acc. sg. f. of नौ — boat) · यन्त्रयुक्ताम् (acc. sg. f. — fitted with mechanical contrivances) · पताकिनीम् (acc. sg. f. — bearing a banner) · ऊर्मिक्षमाम् (printed ऊर्मिक्षमां, read ऊर्मिक्षमाम्; acc. sg. f. — wave-enduring) · दृढाम् (printed दढाम्, read दृढाम्; acc. sg. f. — sturdy) · कृत्वा (gerund of √कृ — having made, fashioned) · कुन्तीम् (acc. sg. f. — Kuntī) · इदम् (acc. sg. n. of इदम् — thus) · उवाच (perf. 3 sg. of √वच् — he spoke) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** An engineering inventory—wind, contrivances, banner, waves, sturdiness—salvation specified like a shipwright's order (1.154.5).
 
@@ -100,7 +100,7 @@ The rescue takes form: a sturdy, contrivance-fitted, banner-bearing boat that ca
 
 **What happens:** Vidura's verdict on the king: born the destroyer of his lineage's fame and line, besotted in mind, abandoning eternal dharma.
 
-**Word-by-word:** एषः जातः (this one is born) · कुलस्य अस्य (of this lineage) · कीर्तिवंशप्रणाशनः (destroyer of fame and family-line) · धृतराष्ट्रः (Dhṛtarāṣṭra) · परीतात्मा (his self overwhelmed — by infatuation) · धर्मम् (dharma) · त्यजति (he abandons) · शाश्वतम् (eternal)
+**Word-by-word:** एषः (nom. sg. m. of एतद् — this one) · जातः (pp. nom. sg. m. of √जन् — born) · कुलस्य (gen. sg. n. of कुल — of the lineage) · अस्य (gen. sg. n. of इदम् — of this) · कीर्तिवंशप्रणाशनः (nom. sg. m. — destroyer of fame and lineage) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · परीतात्मा (nom. sg. m. — whose mind is overwhelmed) · धर्मम् (acc. sg. m. of धर्म — dharma) · त्यजति (pres. 3 sg. of √त्यज् — he abandons) · शाश्वतम् (acc. sg. m. — eternal)
 
 **Imagery, sound & craft:** Birth turned into indictment—*jātaḥ … pranāśanaḥ*, born to destroy—the obituary of a man still living (1.154.6).
 
@@ -114,7 +114,7 @@ The rescue takes form: a sturdy, contrivance-fitted, banner-bearing boat that ca
 
 **What happens:** The offer: the readied boat on the waterway, equal to waves and wind, will free Kuntī and her sons from death's noose.
 
-**Word-by-word:** इयम् (this one) · वारिपथे (on the water-path) · युक्ता (readied) · तरङ्गपवनक्षमा (equal to waves and wind) · नीर्यया (by it — store's form) · मृत्युपाशात् (from the pāśa, noose of death) · त्वम् (you) · सपुत्रा (with your sons) · मोक्ष्यसे (shall be released) · शुभे (O auspicious one)
+**Word-by-word:** इयम् (nom. sg. f. of इदम् — this, the boat) · वारिपथे (loc. sg. m. of वारिपथ — on the waterway) · युक्ता (pp. nom. sg. f. of √युज् — readied, placed) · तरङ्गपवनक्षमा (nom. sg. f. — able to endure waves and wind) · नीर्यया (printed नीर्यया, read अनया; instr. sg. f. of इदम् — by this boat) · मृत्युपाशात् (abl. sg. m. of मृत्युपाश — from the noose of death) · त्वम् (nom. sg. of त्वद् — you) · सपुत्रा (nom. sg. f. — together with your sons) · मोक्ष्यसे (fut. 2 sg. pass. of √मुच् — you shall be freed) · शुभे (voc. sg. f. of शुभा — O auspicious lady)
 
 **Imagery, sound & craft:** *Mṛtyu-pāśa*, death's noose, answered by a boat's rope—a knot cut by another knot (1.154.7).
 
@@ -128,7 +128,7 @@ The rescue takes form: a sturdy, contrivance-fitted, banner-bearing boat that ca
 
 **What happens:** Kuntī, distressed but illustrious, boards the boat on the Gaṅgā with her sons and departs.
 
-**Word-by-word:** तच्छुत्वा (hearing that) · व्यथिता (distressed, anguished) · कुन्ती (Kuntī) · पुत्रैः सह (with her sons) · यशस्विनी (illustrious) · नावमारुह्य (having ascended the boat) · गङ्गायाम् (on the Gaṅgā) · प्रययौ (set forth) · भरतर्षभ (O bull of the Bharatas)
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · व्यथिता (pp. nom. sg. f. of √व्यथ् — distressed) · कुन्ती (nom. sg. f. — Kuntī) · पुत्रैः (instr. pl. m. of पुत्र — with her sons) · सह (indecl. — together with) · यशस्विनी (nom. sg. f. — illustrious) · नावम् (acc. sg. f. of नौ — boat) · आरुह्य (gerund of आ + √रुह् — having boarded) · गङ्गायाम् (loc. sg. f. — on the Gaṅgā) · प्रययौ (perf. 3 sg. of प्र + √या — she set forth) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas)
 
 **Imagery, sound & craft:** The pair of epithets—*vyathitā* (anguished) and *yaśasvinī* (illustrious)—distress and dignity in one woman, one line (1.154.8).
 
@@ -146,7 +146,7 @@ The forest is reached by a paradox: the Pāṇḍavas *abandon* the boat, take t
 
 **What happens:** On Vidura's instruction the Pāṇḍavas discard the boat, collect the wealth given by them, and enter the forest unharmed.
 
-**Word-by-word:** ततः (then) · विदुरवाक्येन (by Vidura's word) · नावम् विक्षिप्य (abandoning, tossing off the boat) · पाण्डवाः (the Pāṇḍavas) · धनम् च आदाय (and taking the wealth) · तैर्दत्तम् (given by them) · अरिष्टम् (unharmed, free of ill-omen) · प्राविशन् वनम् (they entered the forest)
+**Word-by-word:** ततः (indecl. — then) · विदुरवाक्येन (instr. sg. n. of विदुरवाक्य — by Vidura's word) · नावम् (acc. sg. f. of नौ — boat) · विक्षिप्य (gerund of वि + √क्षिप् — having cast off) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · धनम् (acc. sg. n. of धन — wealth) · च (indecl. — and) · आदाय (gerund of आ + √दा — having taken) · तैः (instr. pl. m. of तद् — by them, the givers) · दत्तम् (pp. acc. sg. n. of √दा — given) · अरिष्टम् (acc. sg. n. — unharmed) · प्राविशन् (imperfect 3 pl. of प्र + √विश् — they entered) · वनम् (acc. sg. n. of वन — forest)
 
 **Imagery, sound & craft:** *Vikṣipya*—throwing the boat off—escape by abandonment; the deliverance must leave no trail of its own vehicle (1.154.9).
 
@@ -160,7 +160,7 @@ The forest is reached by a paradox: the Pāṇḍavas *abandon* the boat, take t
 
 **What happens:** A Niṣāda woman with five sons, at the lac house by chance, is burned there with her blameless sons.
 
-**Word-by-word:** निषादी (a Niṣāda woman, of the fisher-folk) · पञ्चपुत्रा (having five sons) · तु (indeed) · जातुषे (in the jātu, lac) · तत्र वेश्मनि (in that house) · कारणाभ्यागता (come on some errand) · दग्धा (burned) · सह पुत्रैः (with her sons) · अनागसा (faultless, innocent)
+**Word-by-word:** निषादी (nom. sg. f. — a Niṣāda woman) · पञ्चपुत्रा (nom. sg. f. — having five sons) · तु (indecl. — indeed) · जातुषे (loc. sg. n. of जातुष — in the lac) · तत्र (indecl. — there) · वेश्मनि (loc. sg. n. of वेश्मन् — in the house) · कारणाभ्यागता (pp. nom. sg. f. of अभि + आ + √गम् — come by chance, on an errand) · दग्धा (pp. nom. sg. f. of √दह् — burned) · सह (indecl. — together with) · पुत्रैः (instr. pl. m. of पुत्र — with her sons) · अनागसा (printed अनागसा, read अनागसैः; instr. pl. m. — innocent)
 
 **Imagery, sound & craft:** Six lives reduced to a chance errand—*kāraṇābhāgatā*—the verse's terrible randomness against the plot's meticulous planning (1.154.10).
 
@@ -174,7 +174,7 @@ The forest is reached by a paradox: the Pāṇḍavas *abandon* the boat, take t
 
 **What happens:** Purocana, the wicked wretch, burns in his own trap, and the scheming Dhārtarāṣṭras with their followers are wholly deceived.
 
-**Word-by-word:** सः च (and he) · सम्वेच्छाधमः (the vilest — store's garbled form, EN: vilest of mlecchas) · पापः (the wicked one) · दग्धः (burned — store's दग्धस्त्र) · पुरोचनः (Purocana) · वञ्चिताः च (and deceived) · दुरात्मानो (the evil-minded) · धार्तराष्ट्राः (the sons of Dhṛtarāṣṭra) · सहानुगाः (with their followers)
+**Word-by-word:** सः (nom. sg. m. of तद् — that one) · च (indecl. — and) · सम्वेच्छाधमः (printed सम्वेच्छाधमः, read म्लेच्छाधमः; nom. sg. m. — vilest of mlecchas) · पापः (nom. sg. m. — the wicked wretch) · दग्धः (printed दग्धस्त्र, read दग्धः; pp. nom. sg. m. of √दह् — burned) · तत्र (indecl. — there) · पुरोचनः (nom. sg. m. — Purocana) · वञ्चिताः (pp. nom. pl. m. of √वञ्च् — deceived) · च (indecl. — and) · दुरात्मानः (nom. pl. m. — the evil-minded) · धार्तराष्ट्राः (nom. pl. m. — the sons of Dhṛtarāṣṭra) · सहानुगाः (nom. pl. m. — together with their followers)
 
 **Imagery, sound & craft:** The trapper burned in his own fire—Purocana keeper of the house becomes its first victim; the garbled store-Sanskrit mirrors the verse's grim comedy (1.154.11).
 
@@ -188,7 +188,7 @@ The forest is reached by a paradox: the Pāṇḍavas *abandon* the boat, take t
 
 **What happens:** Unrecognized and wholly unscathed, the great-souled sons of Kuntī escape with their mother, freed by Vidura's counsel.
 
-**Word-by-word:** अविज्ञाताः (unrecognized) · महात्मनो (the great-souled) · जनानाम् (by the people) · अक्षताः (unwounded, unscathed) · तथा (and thus) · जनन्या सह (with the mother) · कौन्तेयाः (the sons of Kuntī) · मुक्ताः (released, freed) · विदुरमन्त्रिताः (counseled by Vidura)
+**Word-by-word:** अविज्ञाताः (pp. nom. pl. m. — unrecognized) · महात्मानः (printed महात्मनो, read महात्मानः; nom. pl. m. — the great-souled) · जनानाम् (gen. pl. m. of जन — of the people) · अक्षताः (pp. nom. pl. m. — unscathed) · तथा (indecl. — thus) · जनन्या (instr. sg. f. of जननी — with their mother) · सह (indecl. — together with) · कौन्तेयाः (nom. pl. m. — the sons of Kuntī) · मुक्ताः (pp. nom. pl. m. of √मुच् — freed) · विदुरमन्त्रिताः (nom. pl. m. — counselled by Vidura)
 
 **Imagery, sound & craft:** *Avijñātāḥ … akṣatāḥ*—unseen and unwounded, the pair of protections stealth provides; freedom credited wholly to Vidura's mantra (1.154.12).
 
@@ -206,7 +206,7 @@ Vāraṇāvata weeps over the ashes (1.154.13); the messengers reach the king wi
 
 **What happens:** The people of Vāraṇāvata, seeing the lac house burned, grieve and lament.
 
-**Word-by-word:** ततः (then) · तस्मिन् पुरे लोकाः (the people in that town) · नगरे वारणावते (in the city Vāraṇāvata) · दृष्ट्या (beholding with their eyes) · जतुगृहम् (the lac house) · दग्धम् (burned) · अन्वशोचन्त (lamented after) · दुःखिताः (grieved)
+**Word-by-word:** ततः (indecl. — then) · तस्मिन् (loc. sg. m. of तद् — in that) · पुरे (loc. sg. n. of पुर — in the town) · लोकाः (nom. pl. m. — the people) · नगरे (loc. sg. n. of नगर — in the city) · वारणावते (loc. sg. n. — in Vāraṇāvata) · दृष्ट्या (instr. sg. f. of दृष्टि — with their eyes, beholding) · जतुगृहम् (acc. sg. n. — the lac house) · दग्धम् (pp. acc. sg. n. of √दह् — burned) · अन्वशोचन्त (imperfect 3 pl. of अनु + √शुच् — they lamented) · दुःखिताः (pp. nom. pl. m. — grieved, sorrowful)
 
 **Imagery, sound & craft:** *Dṛṣṭyā*—the city sees the ashes its king will only hear of; sight and report divided between them (1.154.13).
 
@@ -220,7 +220,7 @@ Vāraṇāvata weeps over the ashes (1.154.13); the messengers reach the king wi
 
 **What happens:** Messengers are sent to the king to report events as they happened: "Your great desire is fulfilled—you have burned the Pāṇḍavas!"
 
-**Word-by-word:** प्रेषयामासुः (they sent off — store's form) · राजानम् (to the king) · यथावृत्तम् (as it had occurred) · निवेदितुम् (to report) · संवृतः ते (fulfilled is your) · महान् कामः (great desire) · पाण्डवान् दग्धवानसि (you have burned the Pāṇḍavas)
+**Word-by-word:** प्रेषयामासुः (printed प्रेषयामासू, read प्रेषयामासुः; perf. 3 pl. causative of प्र + √इष् — they sent off) · राजानम् (acc. sg. m. of राजन् — to the king) · यथावृत्तम् (acc. sg. n. — as it had happened) · निवेदितुम् (infinitive causative of नि + √विद् — to report) · संवृतः (pp. nom. sg. m. of सम् + √वृ — fulfilled) · ते (gen. sg. of त्वद् — your) · महान् (nom. sg. m. — great) · कामः (nom. sg. m. of काम — desire) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · दग्धवान् (nom. sg. m. ktavatu of √दह् — having burned) · असि (pres. 2 sg. of √अस् — you are)
 
 **Imagery, sound & craft:** A report of fact that reads as congratulation—*samvṛtaḥ te mahān kāmaḥ*—the kingdom's news system speaking the palace's wish aloud (1.154.14).
 
@@ -234,7 +234,7 @@ Vāraṇāvata weeps over the ashes (1.154.13); the messengers reach the king wi
 
 **What happens:** The congratulations complete—"be gratified, enjoy the kingdom with your sons"—and Dhṛtarāṣṭra, with his son, begins the performance of grief.
 
-**Word-by-word:** सकामो भव (be gratified) · कौरव्य (O Kauravya) · भुङ्ध (enjoy — store's form) · राज्यम् (the kingdom) · सपुत्रकः (with your little sons) · तच्छुत्वा (hearing that) · धृतराष्ट्रस्तु (Dhṛtarāṣṭra indeed) · सहपुत्रेण (along with his son) · शोचयन् (causing grief to be seen — feigning sorrow)
+**Word-by-word:** सकामः (nom. sg. m. — gratified, your desire fulfilled) · भव (imper. 2 sg. of √भू — be) · कौरव्य (voc. sg. m. — O Kauravya) · भुङ्क्ष्व (printed भुङ्ध, read भुङ्क्ष्व; imper. 2 sg. of √भुज् — enjoy) · राज्यम् (acc. sg. n. of राज्य — the kingdom) · सपुत्रकः (nom. sg. m. — together with your sons) · तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · तु (indecl. — indeed) · सहपुत्रेण (instr. sg. m. — along with his son) · शोचयन् (pres. part. nom. sg. m. causative of √शुच् — feigning sorrow, causing grief to be seen)
 
 **Imagery, sound & craft:** *Śocayan*—the causative theatrical: grief caused, not felt; the kingdom's two heirs rehearsing mourning for an audience of messengers (1.154.15).
 
@@ -248,7 +248,7 @@ Vāraṇāvata weeps over the ashes (1.154.13); the messengers reach the king wi
 
 **What happens:** The funeral rites for the Pāṇḍavas are performed by the king with his kinsmen—and, in the same rites, by Vidura and Bhīṣma.
 
-**Word-by-word:** प्रेतकार्याणि च तथा (and the preta-rites, funeral works, thus) · चकार (he performed) · सह बान्धवैः (with his kinsmen) · पाण्डवानाम् (for the Pāṇḍavas) · तथा क्षत्ता (and so the kṣattā, Vidura) · भीष्मश्च कुरुसत्तमः (and Bhīṣma, best of the Kurus)
+**Word-by-word:** प्रेतकार्याणि (acc. pl. n. — funeral rites) · च (indecl. — and) · तथा (indecl. — thus, likewise) · चकार (perf. 3 sg. of √कृ — he performed) · सह (indecl. — together with) · बान्धवैः (instr. pl. m. of बान्धव — with his kinsmen) · पाण्डवानाम् (gen. pl. m. — for the Pāṇḍavas) · तथा (indecl. — likewise) · क्षत्ता (nom. sg. m. — Kṣattā, Vidura) · भीष्मः (nom. sg. m. — Bhīṣma) · च (indecl. — and) · कुरुसत्तमः (nom. sg. m. — best of the Kurus)
 
 **Imagery, sound & craft:** One funeral, divided knowledge: the king mourns bodies he believes burned; Vidura, who knows the truth, performs the rites anyway (1.154.16).
 
@@ -266,7 +266,7 @@ The frame listener interrupts: Janamejaya wants the whole burning and deliveranc
 
 **What happens:** Janamejaya asks to hear, again and in full detail, the lac house's burning and the Pāṇḍavas' deliverance.
 
-**Word-by-word:** पुनः (again) · विस्तरशः (in detail, expanded) · श्रोतुमिच्छामि (I wish to hear) · द्विजसत्तम (O best of the twice-born) · दाहम् (the burning) · जतुगृहस्यैव (of the lac house itself) · पाण्डवानां च मोक्षणम् (and the release of the Pāṇḍavas)
+**Word-by-word:** पुनः (indecl. — again) · विस्तरशः (indecl. — in full detail) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामि (pres. 1 sg. of √इष् — I wish) · द्विजसत्तम (voc. sg. m. — O best of the twice-born) · दाहम् (acc. sg. m. of दाह — the burning) · जतुगृहस्य (gen. sg. n. — of the lac house) · एव (indecl. — itself) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · च (indecl. — and) · मोक्षणम् (acc. sg. n. of मोक्षण — the deliverance)
 
 **Imagery, sound & craft:** *Punaḥ … vistaraśaḥ*—the epic's engine stated plainly: once is not enough; truth wants its second telling (1.154.17).
 
@@ -280,7 +280,7 @@ The frame listener interrupts: Janamejaya wants the whole burning and deliveranc
 
 **What happens:** Janamejaya condemns and craves in one breath: most cruel a deed, woven with savage malice—recount it exactly; my curiosity is immense.
 
-**Word-by-word:** सुनृशंसम् (most cruel) · इदम् कर्म (this deed) · तेषाम् (of them) · क्ररोपसंहितम् (bound with savagery — store's form) · कीर्तयस्व (recount) · यथावृत्तम् (as it truly happened) · परम् कौतूहलम् मम (my curiosity is extreme)
+**Word-by-word:** सुनृशंसम् (acc. sg. n. — most cruel) · इदम् (nom. sg. n. of इदम् — this) · कर्म (nom. sg. n. of कर्मन् — deed) · तेषाम् (gen. pl. m. of तद् — of them) · क्रूरोपसंहितम् (printed क्ररोपसंहितम्, read क्रूरोपसंहितम्; nom. sg. n. — devised with savage malice) · कीर्तयस्व (imper. 2 sg. causative of √कृत् — recount) · यथावृत्तम् (indecl. — as it truly happened) · परम् (acc. sg. n. — extreme, immense) · कौतूहलम् (acc. sg. n. of कौतूहल — curiosity) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** Moral judgment and appetite in the same stanza—the listener legislates *yathāvṛttam*, "as it happened," before he will listen (1.154.18).
 
@@ -294,7 +294,7 @@ The frame listener interrupts: Janamejaya wants the whole burning and deliveranc
 
 **What happens:** Vaiśampāyana accepts: hear in full detail, O king, the burning of this lac house and the Pāṇḍavas' deliverance, from my telling.
 
-**Word-by-word:** शृणु (hear) · विस्तरशः (in detail) · राजन् (O king) · वदतो मे (from me as I tell — store's form) · परन्तप (O scorcher of foes) · दाहम् (the burning) · जतुगृहस्य एतत् (of this lac house) · पाण्डवानां च मोक्षणम् (and the deliverance of the Pāṇḍavas)
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · विस्तरशः (indecl. — in full detail) · राजन् (voc. sg. m. of राजन् — O king) · वदतः (printed वदतो, read वदतः; pres. part. gen. sg. m. of √वद् — of me as I speak) · मे (gen. sg. of अस्मद् — of me) · परन्तप (voc. sg. m. of परन्तप — O scorcher of foes) · दाहम् (acc. sg. m. of दाह — the burning) · जतुगृहस्य (gen. sg. n. — of the lac house) · एतत् (acc. sg. n. of एतद् — this) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · च (indecl. — and) · मोक्षणम् (acc. sg. n. of मोक्षण — the deliverance)
 
 **Imagery, sound & craft:** The narrative contract countersigned: *śṛṇu vistaraśaḥ*—the answer verse matching the request verse phrase for phrase (1.154.19).
 
@@ -308,7 +308,7 @@ The frame listener interrupts: Janamejaya wants the whole burning and deliveranc
 
 **What happens:** The detailed tale opens with Duryodhana's proposal: lest danger come from the Pāṇḍavas, banish them by a clever expedient to Vāraṇāvata.
 
-**Word-by-word:** ततः (then) · दुर्योधनः राजा (Duryodhana the prince) · धृतराष्ट्रम् अभाषत (addressed Dhṛtarāṣṭra) · पाण्डवेभ्यः (from the Pāṇḍavas) · भयम् नः स्यात् (fear may befall us) · तान् विवासयताम् भवान् (let your honor banish them) · निपुणेन अभ्युपायेन (by a clever upāya, expedient) · नगरम् वारणावतम् (to the city Vāraṇāvata)
+**Word-by-word:** ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · राजा (nom. sg. m. of राजन् — the prince) · धृतराष्ट्रम् (acc. sg. m. — Dhṛtarāṣṭra) · अभाषत (imperfect 3 sg. of अभि + √भाष् — spoke, addressed) · पाण्डवेभ्यः (abl. pl. m. — from the Pāṇḍavas) · भयम् (nom. sg. n. of भय — danger, fear) · नः (dat. pl. of अस्मद् — for us) · स्यात् (opt. 3 sg. of √अस् — may befall) · तान् (acc. pl. m. of तद् — them) · विवासयताम् (imper. 3 sg. causative of वि + √वस् — let him banish) · भवान् (nom. sg. m. of भवत् — your honour) · निपुणेन (instr. sg. m. — by a clever) · अभ्युपायेन (instr. sg. m. of अभ्युपाय — expedient) · नगरम् (acc. sg. n. of नगर — city) · वारणावतम् (acc. sg. n. — Vāraṇāvata)
 
 **Imagery, sound & craft:** Fear named as motive in the proposal's first clause—*bhayaṃ naḥ syāt*—the doctrine of perpetual vigilance (1.153.28) applied to his own cousins (1.154.20).
 

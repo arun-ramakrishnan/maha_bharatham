@@ -19,7 +19,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** The action at 1.207.1: Vaiśaṃpāyana says in the assembly, saying “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince secretly followed behind …”
 
-**Word-by-word:** धृष्टद्यम्नस्तु (uncertain) · पाञ्चाल्यः (uncertain) · पृष्ठतः (… + therefore (partial compound)) · कुरुनन्दनौ (Kuru + … (partial compound) + not (nom. sg.)) · अन्वगच्छत्तदा (not / un- + … + then (partial compound)) · यान्तौ (uncertain) · भार्गवस्य (… + of this (partial compound)) · निवेशने (in the dwelling)
+**Word-by-word:** धृष्टद्यम्नः (nom. sg. m. — Dhṛṣṭadyumna) · तु (indecl. — but/indeed) · पाञ्चाल्यः (nom. sg. m. — the Pañcāla prince) · पृष्ठतः (indecl. — behind) · कुरुनन्दनौ (nom. du. m. — the two scions of Kuru) · अन्वगच्छत् (imperf. 3 sg. of √गम् — followed) · तदा (indecl. — meanwhile) · यान्तौ (pres. part. nom. du. m. of √या — going) · भार्गवस्य (gen. sg. m. — of the potter) · निवेशने (loc. sg. n. — in the dwelling)
 
 **Imagery, sound & craft:** The verse paints “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince secretly followed behind” (1.207.1) — the weight falls on ‘meanwhile’
 
@@ -35,7 +35,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** 1.207.2 turns on The narrative's words: “Remaining unrecognized, he posted his men all around …” in the assembly
 
-**Word-by-word:** सोऽज्ञायमानः (uncertain) · पुरुषानवधाय (city (nom. sg.) + … + for slaying (partial compound)) · समन्ततः (together + not / un- + then / from that) · स्वयमारान्निलीनोऽभूद्धार्गवस्य (own + this one + … (partial compound)) · निवेशने (in the dwelling)
+**Word-by-word:** सः (nom. sg. m. — he) · अज्ञायमानः (pres. part. nom. sg. m. of √ज्ञा — unrecognized) · पुरुषान् (acc. pl. m. — men) · अवधाय (gerund of √धा — having posted) · समन्ततः (indecl. — all around) · स्वयम् (indecl. — himself) · आरात् (indecl. — nearby) · निलीनः (pp. nom. sg. m. of √ली — concealed) · अभूत् (aorist 3 sg. of √भू — became) · भार्गवस्य (gen. sg. m. — of the potter) · निवेशने (loc. sg. m. — in the dwelling)
 
 **Imagery, sound & craft:** 1.207.2 turns on the figure “Remaining unrecognized, he posted his men all around”; the weight falls on ‘remaining’
 
@@ -51,7 +51,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** What happens at 1.207.3 is The narrative's move: “At evening, Bhīma the crusher of foes, Jiṣṇu …”
 
-**Word-by-word:** सायं (she / that + whom) · च (and) · भीमस्तु (Bhīma (nom. sg.) + but / indeed) · रिपुप्रमाथी (subduer of foes) · जिष्णुर्यमौ (uncertain) · चापि (and also) · महानुभावौ (great + now / indeed + state / feeling (nom./acc. du.)) · भैक्षं (alms) · चरित्वा (uncertain) · तु (but / indeed) · युधिष्ठिराय (Yudhiṣṭhira (dat. sg.)) · निवेदयांचक्रुरदीनसत्वाः (uncertain)
+**Word-by-word:** सायं (indecl. — at evening) · च (indecl. — and) · भीमः (nom. sg. m. — Bhīma) · तु (indecl. — then) · रिपुप्रमाथी (nom. sg. m. — crusher of foes) · जिष्णुः (nom. sg. m. — Jiṣṇu) · यमौ (nom. du. m. — the two twins) · च (indecl. — and) · अपि (indecl. — also) · महानुभावौ (nom. du. m. — the two great-souled ones) · भैक्षं (acc. sg. n. — alms) · चरित्वा (gerund of √चर् — having gone about for alms) · तु (indecl. — but / indeed) · युधिष्ठिराय (dat. sg. m. — to Yudhiṣṭhira) · निवेदयाञ्चक्रुः (perfect 3 pl. of √विद् — presented) · अदीनसत्वाः (nom. pl. m. — undaunted in spirit)
 
 **Imagery, sound & craft:** The picture at 1.207.3 is built from “At evening, Bhīma the crusher of foes, Jiṣṇu” — the weight falls on ‘evening’
 
@@ -67,7 +67,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** Here (1.207.4) The narrative continues: “Then the generous Kuntī spoke timely words to …”
 
-**Word-by-word:** ततस्तु (then + but / indeed) · कुन्ती (Kuntī) · द्वुपदात्मजां (uncertain) · तामुवाच (her / that (nom. sg.) + or + and) · काले (at the time) · वचनं (words) · वदान्या (say! (acc. pl.) + who / which (f.)) · ततोऽग्रमादाय (then + … (partial compound) + who / which) · कुरुष्व (do!) · भद्रे (O gracious one) · बलिं (offering) · च (and) · विप्राय (sage / Brahmin (dat. sg.)) · च (and) · देहि (body (loc. sg.)) · भिक्षाम् (uncertain)
+**Word-by-word:** ततः (indecl. — then) · तु (indecl. — but/indeed) · कुन्ती (nom. sg. f. — Kuntī) · द्वुपदात्मजां (printed द्वुपदात्मजां, read द्रुपदात्मजाम्; acc. sg. f. — Drupada’s daughter) · ताम् (acc. sg. f. — her) · उवाच (perfect 3 sg. of √वच् — said) · काले (loc. sg. m. — at the time) · वचनं (acc. sg. n. — words) · वदान्या (nom. sg. f. — the generous one) · ततः (indecl. — then) · अग्रम् (acc. sg. n. — foremost portion) · आदाय (gerund of √दा — having taken) · कुरुष्व (imper. 2 sg. of √कृ — perform) · भद्रे (voc. sg. f. — O auspicious one) · बलिं (acc. sg. m. — offering) · च (indecl. — and) · विप्राय (dat. sg. m. — to a Brahmin) · च (indecl. — and) · देहि (imper. 2 sg. of √दा — give) · भिक्षाम् (acc. sg. f. — alms)
 
 **Imagery, sound & craft:** Sound and sight meet in “Then the generous Kuntī spoke timely words to” (1.207.4): the weight falls on ‘generous’
 
@@ -83,7 +83,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** What happens at 1.207.5 is The narrative's move: “’Give food to those people living round about …”
 
-**Word-by-word:** ये (who (pl.)) · चान्नमिच्छन्ति (uncertain) · ददस्व (uncertain) · तेभ्यः (uncertain) · परिश्रिता (uncertain) · ये (who (pl.)) · परितो (uncertain) · मनुष्याः (uncertain) · ततश्च (then + … (partial compound)) · शेषं (uncertain) · प्रविभज्य (uncertain) · शीघ्रमर्धं (uncertain) · चतुर्णां (uncertain) · मम (my) · चात्मनश्च (uncertain)
+**Word-by-word:** ये (nom. pl. m. — who) · च (indecl. — and) · अन्नम् (acc. sg. n. — food) · इच्छन्ति (pres. 3 pl. of √इष् — desire) · ददस्व (imper. 2 sg. of √दा — give) · तेभ्यः (dat./abl. pl. m. — to them) · परिश्रिता (printed परिश्रिता, read परिश्रिताः; nom. pl. m. — living round about) · ये (nom. pl. m. — who (pl.)) · परितो (printed परितो, read परितः; indecl. — around) · मनुष्याः (nom. pl. m. — people) · ततः (indecl. — then) · च (indecl. — and) · शेषं (acc. sg. n. — remainder) · प्रविभज्य (gerund of √भज् — having divided) · शीघ्रम् (acc. sg. n. — quickly) · अर्धम् (acc. sg. n. — half) · चतुर्णां (gen. pl. m. — of the four) · मम (gen. sg. — my) · च (indecl. — and) · आत्मनः (gen. sg. m. — yourself) · च (indecl. — and)
 
 **Imagery, sound & craft:** The picture at 1.207.5 is built from “’Give food to those people living round about” — the weight falls on ‘people’
 
@@ -99,7 +99,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** The narrative takes the scene at 1.207.6: “’And give the other half to Bhīma, O …”
 
-**Word-by-word:** अर्ध (uncertain) · तु (but / indeed) · भीमाय (Bhīma (dat. sg.)) · च (and) · देहि (body (loc. sg.)) · भद्रे (O gracious one) · य (who / which) · एष (this one) · नागर्षभतुल्यरूपः (uncertain) · गौरो (uncertain) · युवा (youth) · संहननोपपन्न (uncertain) · एषो (uncertain) · हि (for / indeed) · वीरो (the hero) · बहुभुक् (uncertain) · सदैव (uncertain)
+**Word-by-word:** अर्ध (printed अर्ध, read अर्धम्; acc. sg. n. — half) · तु (indecl. — but / indeed) · भीमाय (dat. sg. m. — to Bhīma) · च (indecl. — and) · देहि (imper. 2 sg. of √दा — give) · भद्रे (voc. sg. f. — O auspicious one) · य (printed य, read यः; nom. sg. m. — who) · एष (nom. sg. m. — this one) · नागर्षभतुल्यरूपः (nom. sg. m. — resembling a bull-elephant) · गौरो (printed गौरो, read गौरः; nom. sg. m. — fair-complexioned) · युवा (nom. sg. m. — young) · संहननोपपन्न (printed संहननोपपन्न, read संहननोपपन्नः; nom. sg. m. — compact of frame) · एषो (printed एषो, read एषः; nom. sg. m. — this one) · हि (indecl. — for / indeed) · वीरो (nom. sg. m. — the hero) · बहुभुक् (nom. sg. m. — prodigious eater) · सदा (indecl. — always) · एव (indecl. — indeed)
 
 **Imagery, sound & craft:** At 1.207.6 the image is “’And give the other half to Bhīma, O” — the weight falls on ‘auspicious’
 
@@ -115,7 +115,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** At 1.207.7 the scene moves when The narrative continues in the assembly: “That princess, glad of countenance and harboring no …”
 
-**Word-by-word:** सा (she / that) · हृष्टरूपैव (delighted + form + like) · तु (but / indeed) · राजपुत्री (the princess) · तस्या (of him / its (nom. sg. f. / instr.)) · वचः (words) · साध्वविशङ्कमाना (uncertain) · यथावदुक्तं (as + … (partial compound)) · प्रचकार (forth / very + made) · साध्वी (uncertain) · ते (they / your) · चापि (and also) · सर्वे (all) · बुभुजुस्तदन्नम् (uncertain)
+**Word-by-word:** सा (nom. sg. f. — she / that) · हृष्टरूपा (nom. sg. f. — glad of countenance) · एव (indecl. — indeed) · तु (indecl. — but / indeed) · राजपुत्री (nom. sg. f. — the princess) · तस्या (printed तस्या, read तस्याः; gen. sg. f. — her) · वचः (acc. sg. n. — words) · साधु (indecl. — rightly) · अविशङ्कमाना (pres. part. nom. sg. f. of √शङ्क् — harboring no misgiving) · यथावत् (indecl. — as instructed) · उक्तम् (printed उक्तं, read उक्तम्; pp. nom./acc. sg. n. of √वच् — instructed) · प्रचकार (perfect 3 sg. of √कृ — carried out) · साध्वी (nom. sg. f. — the virtuous woman) · ते (nom. pl. m. — they / your) · च (indecl. — and) · अपि (indecl. — also) · सर्वे (nom. pl. m. — all) · बुभुजुः (perfect 3 pl. of √भुज् — partook) · तत् (acc. sg. n. — that) · अन्नम् (acc. sg. n. — food)
 
 **Imagery, sound & craft:** Imagery in 1.207.7: “That princess, glad of countenance and harboring no” — the weight falls on ‘princess’
 
@@ -131,7 +131,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** Here (1.207.8) The narrative continues: “Then the spirited Sahadeva, son of Mādrī, prepared …”
 
-**Word-by-word:** कुशौस्तु (uncertain) · भूमौ (on the ground) · शयनं (bed) · चकार (made) · माद्रीपुत्रः (Mādrī + son (nom. sg.)) · सहदेवस्तपस्वी (Sahadeva (nom. sg.) + austerity + … (partial compound)) · अथात्मकीयान्यजिनानि (uncertain) · सर्वे (all) · संस्तीर्य (uncertain) · वीराः (hero (nom./acc. pl.)) · सुषुपुर्धरण्याम् (uncertain)
+**Word-by-word:** कुशैः (printed कुशौस्, read कुशैः; instr. pl. m. — with kuśa grass) · तु (indecl. — then) · भूमौ (loc. sg. f. — on the ground) · शयनं (acc. sg. n. — bed) · चकार (perfect 3 sg. of √कृ — made) · माद्रीपुत्रः (nom. sg. m. — son of Mādrī) · सहदेवः (nom. sg. m. — Sahadeva) · तपस्वी (nom. sg. m. — ascetic) · अथ (indecl. — then) · आत्मकीयानि (nom./acc. pl. n. — their own) · अजिनानि (nom./acc. pl. n. — deerskins) · सर्वे (nom. pl. m. — all) · संस्तीर्य (gerund of √स्तॄ — having spread) · वीराः (nom. pl. m. — the heroes) · सुषुपुः (perfect 3 pl. of √स्वप् — lay down) · धरण्याम् (loc. sg. f. — on the earth)
 
 **Imagery, sound & craft:** 1.207.8 turns on the figure “Then the spirited Sahadeva, son of Mādrī, prepared”; the weight falls on ‘spirited’
 
@@ -147,7 +147,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** The action at 1.207.9: The narrative continues in the assembly, saying “The heads of those foremost of the Kurus …”
 
-**Word-by-word:** अगस्त्यकान्तामभितो (uncertain) · दिशं (uncertain) · तु (but / indeed) · शिरांसि (uncertain) · तेषां (of them) · कुरुसत्तमानाम् (Kuru + … (partial compound) + him / that (gen. pl.)) · कुन्ती (Kuntī) · पुरस्तात्तु (city + … (partial compound) + but / indeed) · बभूव (became / was) · तेषां (of them) · पादान्तरे (uncertain) · चाथ (uncertain) · बभूव (became / was) · कृष्णा (Kṛṣṇā (Draupadī))
+**Word-by-word:** अगस्त्यकान्ताम् (acc. sg. f. — beloved of Agastya) · अभितो (printed अभितो, read अभितः; indecl. — towards) · दिशं (acc. sg. f. — quarter) · तु (indecl. — but / indeed) · शिरांसि (nom. pl. n. — heads) · तेषां (gen. pl. m. — of them) · कुरुसत्तमानाम् (gen. pl. m. — of the foremost Kurus) · कुन्ती (nom. sg. f. — Kuntī) · पुरस्तात् (indecl. — in front) · तु (indecl. — but/indeed) · बभूव (perfect 3 sg. of √भू — was) · तेषां (gen. pl. m. — of them) · पादान्तरे (loc. sg. n. — at their feet) · च (indecl. — and) · अथ (indecl. — then) · बभूव (perfect 3 sg. of √भू — became / was) · कृष्णा (nom. sg. f. — Kṛṣṇā (Draupadī))
 
 **Imagery, sound & craft:** Sound and sight meet in “The heads of those foremost of the Kurus” (1.207.9): the weight falls on ‘foremost’
 
@@ -163,7 +163,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** 1.207.10 records The narrative continues in the assembly — “She lay upon the ground with the sons …”
 
-**Word-by-word:** अशेत (uncertain) · भूमौ (on the ground) · सह (with) · पाण्डुपुत्रैः (uncertain) · पादोपधानीव (uncertain) · कृता (done (nom. sg. f. / instr.)) · कुशेषु (uncertain) · न (not) · तत्र (there) · दुःखं (sorrow) · मनसापि (with the mind + … (partial compound)) · तस्या (of him / its (nom. sg. f. / instr.)) · न (not) · चावमेने (uncertain) · कुरुपुङ्गवांस्तान् (Kuru + … (partial compound))
+**Word-by-word:** अशेत (imperf. 3 sg. of √शी — lay) · भूमौ (loc. sg. f. — on the ground) · सह (indecl. — with) · पाण्डुपुत्रैः (instr. pl. m. — with the sons of Pāṇḍu) · पादोपधानी (nom. sg. f. — footrest) · इव (indecl. — like) · कृता (pp. nom. sg. f. of √कृ — placed) · कुशेषु (loc. pl. m. — on the kuśa grass) · न (indecl. — not) · तत्र (indecl. — there) · दुःखं (acc. sg. n. — sorrow) · मनसा (instr. sg. n. — in mind) · अपि (indecl. — even) · तस्या (printed तस्या, read तस्याः; gen. sg. f. — her) · न (indecl. — not) · च (indecl. — and) · अवमेने (perfect 3 sg. of √मन् — despised) · कुरुपुङ्गवान् (acc. pl. m. — bulls of the Kurus) · तान् (acc. pl. m. — those)
 
 **Imagery, sound & craft:** 1.207.10 turns on the figure “She lay upon the ground with the sons”; the weight falls on ‘ground’
 
@@ -179,7 +179,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** At 1.207.11 the scene moves when The narrative continues in the assembly: “Those heroes there engaged in varied discourse concerning …”
 
-**Word-by-word:** ते (they / your) · तत्र (there) · शूराः (the heroes (nom. sg.)) · कथयांबभूवुः (they began to tell) · कथा (story) · विचित्राः (wondrous) · पृतनाधिकाराः (uncertain) · अखाणि (uncertain) · दिव्यानि (divine (n. pl.)) · रथांश्च (uncertain) · नागान् (uncertain) · खड्गान्गदाश्चापि (… + and also (partial compound)) · परश्वधांश्च (supreme / other + … (partial compound))
+**Word-by-word:** ते (nom. pl. m. — they / your) · तत्र (indecl. — there) · शूराः (nom. pl. m. — the heroes) · कथयांबभूवुः (perfect 3 pl. of √कथ् — began to tell) · कथा (printed कथा, read कथाः; acc. pl. f. — tales) · विचित्राः (acc. pl. f. — varied) · पृतनाधिकाराः (nom. pl. m. — relating to war and armies) · अखाणि (printed अखाणि, read अस्त्राणि; nom./acc. pl. n. — missiles) · दिव्यानि (nom./acc. pl. n. — celestial) · रथान् (acc. pl. m. — chariots) · च (indecl. — and) · नागान् (acc. pl. m. — elephants) · खड्गान् (acc. pl. m. — swords) · गदाः (acc. pl. f. — maces) · च (indecl. — and) · अपि (indecl. — also) · परश्वधान् (acc. pl. m. — battle-axes) · च (indecl. — and)
 
 **Imagery, sound & craft:** Imagery in 1.207.11: “Those heroes there engaged in varied discourse concerning” — the weight falls on ‘heroes’
 
@@ -195,7 +195,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** At 1.207.12 the narrative presses on The narrative: “The son of the Pañcāla king overheard those …”
 
-**Word-by-word:** तेषां (of them) · कथास्ताः (story (nom. sg.) + they (f.)) · परिकीर्त्यमानाः (uncertain) · पाञ्चालराजस्य (Pāñcāla + … (partial compound) + who / which) · सुतस्तदानीम् (son (nom. sg.) + then + … (partial compound)) · शुश्राव (heard) · कृष्णां (Kṛṣṇa (acc. sg. f.)) · च (and) · तदा (then) · निषण्णां (uncertain) · ते (they / your) · चापि (and also) · सर्वें (all (acc. sg.)) · ददृशुर्मनुष्याः (uncertain)
+**Word-by-word:** तेषां (gen. pl. m. — of them) · कथाः (acc. pl. f. — conversations) · ताः (acc. pl. f. — those) · परिकीर्त्यमानाः (pres. part. acc. pl. f. of √कीर्त् — being recounted) · पाञ्चालराजस्य (gen. sg. m. — of the Pañcāla king) · सुतः (nom. sg. m. — son) · तदानीम् (indecl. — at that time) · शुश्राव (perfect 3 sg. of √श्रु — heard) · कृष्णां (acc. sg. f. — Kṛṣṇā) · च (indecl. — and) · तदा (indecl. — then) · निषण्णां (pp. acc. sg. f. of √सद् — seated) · ते (nom. pl. m. — they / your) · च (indecl. — and) · अपि (indecl. — also) · सर्वें (printed सर्वें, read सर्वे; nom. pl. m. — all) · ददृशुः (perfect 3 pl. of √दृश् — beheld) · मनुष्याः (nom. pl. m. — people)
 
 **Imagery, sound & craft:** Imagery in 1.207.12: “The son of the Pañcāla king overheard those” — the weight falls on ‘overheard’
 
@@ -211,7 +211,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** 1.207.13 turns on The narrative's words: “Prince Dhṛṣṭadyumna, having heard all their conduct and …” in the assembly
 
-**Word-by-word:** धृष्ट्यम्रो (uncertain) · राजपुत्रस्तु (uncertain) · सर्व (all) · वृत्तं (conduct / what happened) · तेषां (of them) · कथितं (uncertain) · चैव (and indeed) · रात्रौ (at night) · सर्व (all) · राज्ञे (to the king) · द्रुपदायाखिलेन (uncertain) · निवेदयिष्यंस्त्वरितो (uncertain) · जगाम (went)
+**Word-by-word:** धृष्ट्यम्रो (printed धृष्ट्यम्रो, read धृष्टद्युम्नः; nom. sg. m. — Dhṛṣṭadyumna) · राजपुत्रः (nom. sg. m. — prince) · तु (indecl. — but/indeed) · सर्व (printed सर्व, read सर्वम्; acc. sg. n. — all) · वृत्तं (acc. sg. n. — conduct) · तेषां (gen. pl. m. — of them) · कथितं (pp. acc. sg. n. of √कथ् — spoken) · च (indecl. — and) · एव (indecl. — indeed) · रात्रौ (loc. sg. f. — at night) · सर्व (nom./voc. sg. m. — all) · राज्ञे (dat. sg. m. — to the king) · द्रुपदाय (dat. sg. m. — to Drupada) · अखिलेन (instr. sg. n. — in full) · निवेदयिष्यन् (fut. part. nom. sg. m. of √विद् — intending to report) · त्वरितः (printed त्वरितो, read त्वरितः; pp. nom. sg. m. of √त्वर् — hurried) · जगाम (perfect 3 sg. of √गम् — went)
 
 **Imagery, sound & craft:** The verse paints “Prince Dhṛṣṭadyumna, having heard all their conduct and” (1.207.13) — the weight falls on ‘prince’
 
@@ -227,7 +227,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** What happens at 1.207.14 is The narrative's move: “Meanwhile, the great-souled Pañcāla king, dejected in aspect …”
 
-**Word-by-word:** पाञ्चालराजस्तु (Pāñcāla + … (partial compound) + but / indeed) · विषण्णरूपस्तान्पाण्डवानप्रतिविन्दमानः (uncertain) · धृष्ट्युमनं (uncertain) · पर्यपृच्छन्महात्मा (… + great soul (partial compound)) · क्व (where?) · सा (she / that) · गता (gone (nom. sg. f. / instr.)) · केन (who? (pl.) + not) · नीता (uncertain) · च (and) · कृष्णा (Kṛṣṇā (Draupadī))
+**Word-by-word:** पाञ्चालराजः (nom. sg. m. — the Pañcāla king) · तु (indecl. — but/indeed) · विषण्णरूपः (nom. sg. m. — dejected in appearance) · तान् (acc. pl. m. — those) · पाण्डवान् (acc. pl. m. — Pāṇḍavas) · अप्रतिविन्दमानः (pres. part. nom. sg. m. of √विद् — not recognizing) · धृष्ट्युमनं (printed धृष्ट्युमनं, read धृष्टद्युम्नम्; acc. sg. m. — Dhṛṣṭadyumna) · पर्यपृच्छत् (imperf. 3 sg. of √प्रच्छ् — questioned) · महात्मा (nom. sg. m. — the great-souled one) · क्व (indecl. — where?) · सा (nom. sg. f. — she / that) · गता (pp. nom. sg. f. of √गम् — gone) · केन (instr. sg. m. — by whom) · नीता (pp. nom. sg. f. of √नी — led away) · च (indecl. — and) · कृष्णा (nom. sg. f. — Kṛṣṇā (Draupadī))
 
 **Imagery, sound & craft:** 1.207.14 turns on the figure “Meanwhile, the great-souled Pañcāla king, dejected in aspect”; the weight falls on ‘meanwhile’
 
@@ -243,7 +243,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** 1.207.15 records The narrative continues in the assembly — “’I trust she has not fallen to a …”
 
-**Word-by-word:** क्चिन्न (something? not) · शुद्रेण (uncertain) · न (not) · हीनजेन (with a low-born man) · वैश्येन (… + by which / whereby (partial compound)) · वा (or) · करदेनोपपन्ना (uncertain) · कच्चत्पदं (uncertain) · मूर्धि (on the head) · न (not) · पङ्कदिग्धं (uncertain) · क्चिन्न (something? not) · माला (uncertain) · पतिता (lord / husband + … (partial compound)) · स्मशाने (uncertain)
+**Word-by-word:** कच्चित् (printed क्चिन्, read कच्चित्; indecl. — whether) · न (indecl. — not) · शुद्रेण (instr. sg. m. — by a Śūdra) · न (indecl. — not) · हीनजेन (instr. sg. m. — by a low-born man) · वैश्येन (instr. sg. m. — by a Vaiśya) · वा (indecl. — or) · करदेन (instr. sg. m. — tax-paying) · उपपन्ना (pp. nom. sg. f. of √पद् — fallen to) · कच्चित् (printed कच्चत्, read कच्चित्; indecl. — whether) · पदम् (printed पदं, read पदम्; nom./acc. sg. n. — foot) · मूर्धि (printed मूर्धि, read मूर्ध्नि; loc. sg. n. — on the head) · न (indecl. — not) · पङ्कदिग्धं (nom./acc. sg. n. — mud-stained) · कच्चित् (printed क्चिन्, read कच्चित्; indecl. — whether) · न (indecl. — not) · माला (nom. sg. f. — garland) · पतिता (pp. nom. sg. f. of √पत् — fallen) · स्मशाने (loc. sg. n. — in the cremation ground)
 
 **Imagery, sound & craft:** At 1.207.15 the image is “’I trust she has not fallen to a” — the weight falls on ‘fallen’
 
@@ -259,7 +259,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** At 1.207.16 the scene moves when The narrative continues in the assembly: “’I trust that man is foremost of our …”
 
-**Word-by-word:** कच्चित्स (whether? + he / that) · वर्णप्रवरो (uncertain) · मनुष्य (uncertain) · उद्रिक्तवर्णोऽप्युत (uncertain) · एव (even / just) · कच्चित् (whether?) · क्चिन्न (something? not) · वामो (uncertain) · मम (my) · मूर्धि (on the head) · पादः (uncertain) · कृष्णाभिम्शेन (uncertain) · कृतोऽद्य (uncertain) · पुत्र (son)
+**Word-by-word:** कच्चित् (indecl. — whether) · सः (printed स, read सः; nom. sg. m. — he) · वर्णप्रवरो (printed वर्णप्रवरो, read वर्णप्रवरः; nom. sg. m. — foremost of our varṇa) · मनुष्य (printed मनुष्य, read मनुष्यः; nom. sg. m. — man) · उद्रिक्तवर्णः (nom. sg. m. — of elevated varṇa) · अपि (indecl. — also) · उत (indecl. — or) · एव (indecl. — even / just) · कच्चित् (indecl. — whether?) · कच्चित् (printed क्चिन्, read कच्चित्; indecl. — whether) · न (indecl. — not) · वामो (printed वामो, read वामः; nom. sg. m. — left) · मम (gen. sg. — my) · मूर्धि (printed मूर्धि, read मूर्ध्नि; loc. sg. n. — on the head) · पादः (nom. sg. m. — foot) · कृष्णाभिम्शेन (printed कृष्णाभिम्शेन, read कृष्णाभिमर्शेन; instr. sg. m. — through the taking of Kṛṣṇā) · कृतः (pp. nom. sg. m. of √कृ — placed) · अद्य (indecl. — today) · पुत्र (voc. sg. m. — son)
 
 **Imagery, sound & craft:** The verse paints “’I trust that man is foremost of our” (1.207.16) — the weight falls on ‘foremost’
 
@@ -275,7 +275,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** At 1.207.17 the scene moves when The narrative continues in the assembly: “’Shall I not rejoice in supreme delight, united …”
 
-**Word-by-word:** कच्चिन्न (uncertain) · तप्स्ये (uncertain) · परमप्रतीतः (supreme + … (partial compound)) · संयुज्य (uncertain) · पार्थेन (Pārtha (Arjuna) (instr. sg.)) · नर्षभेण (uncertain) · वदस्व (say! + … (partial compound)) · तत्त्वेन (uncertain) · महानुभाव (great + now / indeed + state / feeling) · कोऽसौ (who? + he / that (nom. sg.)) · विजेता (uncertain) · दुहितुर्ममाद्य (uncertain)
+**Word-by-word:** कच्चित् (indecl. — whether) · न (indecl. — not) · तप्स्ये (fut. 1 sg. of √तप् — shall rejoice) · परमप्रतीतः (nom. sg. m. — supremely delighted) · संयुज्य (gerund of √युज् — having united) · पार्थेन (instr. sg. m. — with the Pārtha) · नर्षभेण (printed नर्षभेण, read नरर्षभेण; instr. sg. m. — bull among men) · वदस्व (imper. 2 sg. of √वद् — tell) · तत्त्वेन (instr. sg. n. — truly) · महानुभाव (voc. sg. m. — O great-souled one) · कः (nom. sg. m. — who) · असौ (nom. sg. m. — this one) · विजेता (nom. sg. m. — winner) · दुहितुः (gen. sg. f. — of my daughter) · मम (gen. sg. — my) · अद्य (indecl. — today)
 
 **Imagery, sound & craft:** 1.207.17 turns on the figure “’Shall I not rejoice in supreme delight, united”; the weight falls on ‘rejoice’
 
@@ -291,7 +291,7 @@ Opening at 1.207.1 with “Meanwhile, Dhṛṣṭadyumna the Pañcāla prince se
 
 **What happens:** At 1.207.18 the narrative presses on The narrative: “’Are the sons of the Kuru hero, the …”
 
-**Word-by-word:** विचित्रवीर्यस्य (apart / very + … + of this (partial compound)) · सुतस्य (son (gen. sg.)) · कच्चित्कुरुप्रवीरस्य (whether? + … (partial compound) + who / which) · घ्रियन्ति (uncertain) · पुत्राः (sons) · कद्चित्तु (uncertain) · पार्थेन (Pārtha (Arjuna) (instr. sg.)) · यवीयसाऽद्य (uncertain) · धनुर्गृहीतं (uncertain) · निहतं (down / in + indeed + him / that) · च (and) · लक्ष्यम् (uncertain)
+**Word-by-word:** विचित्रवीर्यस्य (gen. sg. m. — of Vicitravīrya) · सुतस्य (gen. sg. m. — of the son) · कच्चित् (indecl. — whether) · कुरुप्रवीरस्य (gen. sg. m. — of the Kuru hero) · घ्रियन्ति (pres. 3 pl. of √धृ — are alive) · पुत्राः (nom. pl. m. — sons) · कद्चित् (indecl. — perhaps) · तु (indecl. — but/indeed) · पार्थेन (instr. sg. m. — by the Pārtha) · यवीयसा (instr. sg. m. — by the younger) · अद्य (indecl. — today) · धनुः (nom./acc. sg. n. — bow) · गृहीतम् (printed गृहीतं, read गृहीतम्; pp. nom./acc. sg. n. of √ग्रह् — seized) · निहतं (pp. nom./acc. sg. n. of √हन् — struck down) · च (indecl. — and) · लक्ष्यम् (nom./acc. sg. n. — target)
 
 **Imagery, sound & craft:** 1.207.18 turns on the figure “’Are the sons of the Kuru hero, the”; the weight falls on ‘vicitravīrya’
 

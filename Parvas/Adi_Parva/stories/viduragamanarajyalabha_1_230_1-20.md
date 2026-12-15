@@ -31,7 +31,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** The voice here is Nārada's, fixed on festival worlds: “Scarcely had the festival concluded when”.
 
-**Word-by-word:** उत्सवे (uncertain) · वृत्तमात्रे (vṛtt—a troop of followers or soldiers + amātre—without measure) · तु (but / indeed) · त्रैलोक्याकाङ्भिणावुभौ (uncertain) · मन्त्रयित्वा (mant—in comp. for 1. मद् + rayit—or + vā—or) · ततः (then / from that) · सेनां (N. of Indra 's wife) · तावाज्ञापयतां (uncertain) · तदा (then)
+**Word-by-word:** उत्सवे (loc. sg. m. — festival) · वृत्तमात्रे (loc. sg. m. — scarcely concluded: वृत्त + मात्र) · तु (indecl. — but) · त्रैलोक्याकाङ्क्षिणौ (nom. du. m. — coveting the three worlds: त्रैलोक्य + आकाङ्क्षिन्; printed त्रैलोक्याकाङ्भिणावुभौ) · उभौ (nom. du. m. — both) · मन्त्रयित्वा (gerund of √मन्त्र् — taking counsel) · ततः (indecl. — then) · सेनाम् (acc. sg. f. — army) · तौ (nom. du. m. of तद् — those two) · आज्ञापयताम् (imperf. 3 du. caus. of आ-√ज्ञा — gave orders; printed आज्ञापयतां) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The picture hangs on festival and worlds, set down in “Scarcely had the festival concluded when”.
 
@@ -47,7 +47,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** 1.230.2 has Nārada moves kinsmen: “Approved by their kinsmen and by”.
 
-**Word-by-word:** सुहृद्धिरप्यनुज्ञातौ (uncertain) · दैत्यैरवृद्वैश्च (uncertain) · मन्त्रिभिः (uncertain) · कृत्वा (having done / made) · प्रास्थानिकं (prā—forth- + sthānikaṃ—belonging to a place or site) · रात्रौ (at night) · मघासु (wealth) · ययतुस्तदा (ya—who / which + ya—who / which + tus—but / indeed + tadā—then)
+**Word-by-word:** सुहृद्भिः (instr. pl. m. — by kinsmen: सुहृद्; printed सुहृद्धिरप्यनुज्ञातौ) · अपि (indecl. — also) · अनुज्ञातौ (nom. du. m. pp. of अनु-√ज्ञा — approved) · दैत्यैः (instr. pl. m. — by Daityas) · वृद्धैः (instr. pl. m. — elder; printed अवृद्वैश्च) · च (indecl. — and) · मन्त्रिभिः (instr. pl. m. — ministers) · कृत्वा (gerund of √कृ — performing) · प्रास्थानिकम् (acc. sg. n. — departure rites) · रात्रौ (loc. sg. f. — by night) · मघासु (loc. pl. f. — under the Maghā asterism) · ययतुः (perf. 3 du. of √या — set out) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Sound and surface meet in kinsmen: “Approved by their kinsmen and by”.
 
@@ -63,7 +63,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** The verse opens with Nārada in play — “They marched forth with a mighty” — before attention shifts to army hands.
 
-**Word-by-word:** गदापट्टिशधारिण्या (uncertain) · शूलमुद्ररहस्तया (śūla—mn + mudra—joyous + rahas—a secret + tayā—by her) · प्रस्थितौ (set forth) · सह (with) · वर्मिण्या (varmiṇ—a kind of fish + yā—who / which (f.)) · महत्या (mah—[ cf. Gk. μέγ-ας + atyā—rapid) · दैत्यसेनया (daitya—Daitya + sai—he / that + na—not + yā—who / which (f.))
+**Word-by-word:** गदापट्टिशधारिण्या (instr. sg. f. — bearing maces and halberds: गदा + पट्टिश + धारिणी) · शूलमुद्गरहस्तया (instr. sg. f. — wielding spears and hammer-clubs in hand: शूल + मुद्गर + हस्ता; printed शूलमुद्ररहस्तया) · प्रस्थितौ (nom. du. m. pp. of प्र-√स्था — marched forth) · सह (indecl. — with) · वर्मिण्या (instr. sg. f. — armored: वर्मिन्) · महत्या (instr. sg. f. — mighty) · दैत्यसेनया (instr. sg. f. — Daitya army: दैत्य + सेना)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — army and hands in “They marched forth with a mighty”.
 
@@ -79,7 +79,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** What moves at 1.230.4 is the brothers with delight in hand: “Praised by bards with auspicious hymns”.
 
-**Word-by-word:** मङ्गलैः (uncertain) · स्तुतिभिश्चापि (uncertain) · विजयप्रतिसंहितैः (vi—apart- + jaya—victory + prati—against- + saṃ—together- + hitaiḥ—a causeway) · चारणैः (depending on a Vedic school) · स्तूयमानौ (uncertain) · तौ (the two / they) · जग्मतुः (the two went) · परया (supreme / other) · मुदा (with joy)
+**Word-by-word:** मङ्गलैः (instr. pl. n. — auspicious hymns) · स्तुतिभिः (instr. pl. f. — eulogies) · च (indecl. — and) · अपि (indecl. — also) · विजयप्रतिसंहितैः (instr. pl. m. — joined to victory: विजय + प्रतिसंहित) · चारणैः (instr. pl. m. — by bards) · स्तूयमानौ (nom. du. m. pres. part. pass. of √स्तु — being praised) · तौ (nom. du. m. of तद् — those two) · जग्मतुः (perf. 3 du. of √गम् — advanced) · परया (instr. sg. f. — supreme) · मुदा (instr. sg. f. — delight)
 
 **Imagery, sound & craft:** The concrete detail is delight: “Praised by bards with auspicious hymns”.
 
@@ -95,7 +95,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** “Leaping up into the sky, those” — so 1.230.5 sets the gods and gods in motion.
 
-**Word-by-word:** तावन्तरिक्षमु्ुत्य (uncertain) · दैत्यौ (the two daityas) · कामगमावुभौ (uncertain) · देवानामेव (devān—god + ām—toward- + eva—even / just) · भवनं (horoscope) · जग्मतुर्युद्धदुर्मदौ (uncertain)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · अन्तरिक्षम् (acc. sg. n. — into the sky; printed अन्तरिक्षमु्ुत्य) · उत्पत्य (gerund of उद्-√पत् — having leapt) · दैत्यौ (nom. du. m. — the two Daityas) · कामगमौ (nom. du. m. — going wherever they willed: काम + गम) · उभौ (nom. du. m. — both) · देवानाम् (gen. pl. m. — of the gods) · एव (indecl. — very) · भवनम् (acc. sg. n. — abode) · जग्मतुः (perf. 3 du. of √गम् — marched) · युद्धदुर्मदौ (nom. du. m. — maddened for battle: युद्ध + दुर्मद)
 
 **Imagery, sound & craft:** What the eye lands on is gods — “Leaping up into the sky, those”.
 
@@ -111,7 +111,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** Here the gods moves (boon gods): “Knowing of their approach and of”.
 
-**Word-by-word:** तयोरागमनं (tayo—g. वृषा दि + rāga—colour + manaṃ—mind) · ज्ञात्वा (having known) · वरदानं (the granting a boon or request) · च (and) · तत्प्रभोः (tat—that + pra—forth- + bhoḥ—in comp. for भोस्) · हित्वा (having left) · त्रिविष्टपं (uncertain) · जम्मुब्रह्मलोकं (uncertain) · ततः (then / from that) · सुराः (the image of a god)
+**Word-by-word:** तयोः (gen. du. m. of तद् — of those two) · आगमनम् (acc. sg. n. — approach) · ज्ञात्वा (gerund of √ज्ञा — knowing) · वरदानम् (acc. sg. n. — boon granted: वर + दान) · च (indecl. — and) · तत्प्रभोः (gen. sg. m. — of that lord: तद् + प्रभु) · हित्वा (gerund of √हा — abandoning) · त्रिविष्टपम् (acc. sg. n. — heaven: त्रि + विष्टप) · जग्मुः (perf. 3 pl. of √गम् — repaired; printed जम्मुब्रह्मलोकं) · ब्रह्मलोकम् (acc. sg. m. — to the world of Brahmā: ब्रह्मन् + लोक) · ततः (indecl. — then) · सुराः (nom. pl. m. — gods)
 
 **Imagery, sound & craft:** “Knowing of their approach and of”: the visible furniture of the verse is boon and gods.
 
@@ -127,7 +127,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** 1.230.7 brings Having forward on realm — “Having conquered Indra’s realm, those two”.
 
-**Word-by-word:** ताविन्द्रलोकं (uncertain) · निर्जित्य (having conquered) · यक्षरक्षोगणांस्तदा (uncertain) · खेचराण्यपि (uncertain) · भूतानि (bhu—aspirate of ब + tāni—those (n.)) · जघ्नतुस्तीव्रविक्रमौ (uncertain)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · इन्द्रलोकम् (acc. sg. m. — Indra's realm: इन्द्र + लोक) · निर्जित्य (gerund of निर्-√जि — having conquered) · यक्षरक्षोगणान् (acc. pl. m. — hosts of Yakṣas and Rākṣasas: यक्ष + रक्षस् + गण) · तदा (indecl. — then) · खेचराणि (acc. pl. n. — sky-ranging: खे + चर) · अपि (indecl. — also) · भूतानि (acc. pl. n. — beings) · जघ्नतुः (perf. 3 du. of √हन् — slew) · तीव्रविक्रमौ (nom. du. m. — of fierce prowess: तीव्र + विक्रम)
 
 **Imagery, sound & craft:** The picture hangs on realm, set down in “Having conquered Indra’s realm, those two”.
 
@@ -143,7 +143,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** the brothers conquered earth sea (1.230.8): “Having vanquished the Nāgas dwelling beneath”.
 
-**Word-by-word:** अन्तर्भूमिगतान्नागाञ्चित्वा (uncertain) · तौ (the two / they) · च (and) · महारथौ (a gr° chariot) · समुद्रवासिनीः (sa—he / that + mudra—joyous + vāsinīḥ—a Barleria with white flowers) · सर्वा (all (f.)) · म्मेच्छजातीर्विजिग्यतुः (uncertain)
+**Word-by-word:** अन्तर्भूमिगतान् (acc. pl. m. — dwelling beneath the earth: अन्तर् + भूमि + गत) · नागान् (acc. pl. m. — Nāgas; printed नागाञ्चित्वा) · जित्वा (gerund of √जि — having vanquished; printed चित्वा) · तौ (nom. du. m. of तद् — those two) · च (indecl. — and) · महारथौ (nom. du. m. — great chariot-warriors: महा + रथ) · समुद्रवासिनीः (acc. pl. f. — dwelling by the sea: समुद्र + वासिनी) · सर्वाः (acc. pl. f. — all) · म्लेच्छजातीः (acc. pl. f. — Mleccha tribes: म्लेच्छ + जाति; printed म्मेच्छजातीः) · विजिग्यतुः (perf. 3 du. of वि-√जि — conquered)
 
 **Imagery, sound & craft:** Sound and surface meet in earth and sea: “Having vanquished the Nāgas dwelling beneath”.
 
@@ -159,7 +159,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** The move at 1.230.9 is the brothers's — “Then, bent upon conquering the entire”.
 
-**Word-by-word:** ततः (then / from that) · सर्वां (all (f.)) · महीं (the earth) · जेतुमारब्धावुग्रशासनौ (jetu—in comp. irr. for °तृ + mā—do not / may not + rabdhāv—food + ugraśāsanau—severe in command) · सैनिकांश्च (uncertain) · समाहूय (sa—he / that + māhu—a cow + ya—who / which) · सुतीक्ष्णं (very sharp or pungent) · वाक्यमूचतुः (vāk—speech + yamū—whom + ca—and + tuḥ—but / indeed)
+**Word-by-word:** ततः (indecl. — then) · सर्वाम् (acc. sg. f. — entire) · महीम् (acc. sg. f. — earth) · जेतुम् (infinitive of √जि — to conquer) · आरब्धौ (nom. du. m. pp. of आ-√रभ् — bent upon) · उग्रशासनौ (nom. du. m. — of terrible command: उग्र + शासन) · सैनिकान् (acc. pl. m. — soldiers) · च (indecl. — and) · समाहूय (gerund of सम्-आ-√हू — having summoned) · सुतीक्ष्णम् (acc. sg. n. — harsh) · वाक्यम् (acc. sg. n. — speech) · ऊचतुः (perf. 3 du. of √वच् — spoke)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — earth and words in “Then, bent upon conquering the entire”.
 
@@ -175,7 +175,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** At 1.230.10, Nārada moves — “Royal sages through great sacrifices, and” — and the turn falls on sages gods.
 
-**Word-by-word:** राजर्षयो (uncertain) · महायजैर्हव्यकव्यैद्ध्रिजातयः (uncertain) · तेजो (N. of a man) · बलं (strength) · च (and) · देवानां (god) · वर्धयन्ति (they increase) · श्रियं (fortune) · तथा (so / thus)
+**Word-by-word:** राजर्षयः (nom. pl. m. — royal sages: राजन् + ऋषि) · महायज्ञैः (instr. pl. m. — through great sacrifices: महा + यज्ञ; printed महायजैर्) · हव्यकव्यैः (instr. pl. n. — with offerings to gods and ancestors: हव्य + कव्य) · द्विजातयः (nom. pl. m. — the twice-born; printed द्ध्रिजातयः) · तेजः (acc. sg. n. — splendor) · बलम् (acc. sg. n. — strength) · च (indecl. — and) · देवानाम् (gen. pl. m. — of the gods) · वर्धयन्ति (pres. 3 pl. caus. of √वृध् — increase) · श्रियम् (acc. sg. f. — prosperity) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The concrete detail is sages and gods: “Royal sages through great sacrifices, and”.
 
@@ -191,7 +191,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** Nārada is the mover at 1.230.11: “United together, all of us must”, which puts united means on the table.
 
-**Word-by-word:** तेषामेवं (teṣām—of them + evaṃ—thus) · प्रवृत्तानां (rotund) · सर्वेषामसुरद्धिषाम् (uncertain) · संभूय (being together) · सर्वैरस्माभिः (uncertain) · कार्यः (uncertain) · सर्वात्मना (the whole person) · वधः (one who kills)
+**Word-by-word:** तेषाम् (gen. pl. m. of तद् — of those) · एवम् (indecl. — thus) · प्रवृत्तानाम् (gen. pl. m. pp. of प्र-√वृत् — engaged) · सर्वेषाम् (gen. pl. m. — all) · असुरद्विषाम् (gen. pl. m. of असुरद्विष् — enemies of the Asuras: असुर + द्विष्; printed असुरद्धिषाम्) · संभूय (gerund of सम्-√भू — united) · सर्वैः (instr. pl. m. — by all) · अस्माभिः (instr. pl. of अस्मद् — by us) · कार्यः (nom. sg. m. — to be accomplished) · सर्वात्मना (instr. sg. m. — by every means: सर्व + आत्मन्) · वधः (nom. sg. m. — slaughter)
 
 **Imagery, sound & craft:** What the eye lands on is united and means — “United together, all of us must”.
 
@@ -207,7 +207,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** 1.230.12 has the brothers moves shore ocean: “Having thus instructed all their forces”.
 
-**Word-by-word:** एवं (thus) · सर्वान्समादिश्य (sarvān—all + sam—together- + ādiś—beginning + ya—who / which) · पूर्वतीरे (uncertain) · महोदधेः (uncertain) · क्रूरां (uncertain) · मतिं (thought) · समास्थाय (w.r. for सम-स्थ) · जग्मतुः (the two went) · सर्वतोमुखौं (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · सर्वान् (acc. pl. m. — all) · समादिश्य (gerund of सम्-आ-√दिश् — having instructed) · पूर्वतीरे (loc. sg. n. — on the eastern shore: पूर्व + तीर) · महोदधेः (gen. sg. m. of महोदधि — of the great ocean: महा + उदधि) · क्रूराम् (acc. sg. f. — cruel) · मतिम् (acc. sg. f. — resolve) · समास्थाय (gerund of सम्-आ-√स्था — having adopted) · जग्मतुः (perf. 3 du. of √गम् — marched) · सर्वतोमुखौ (nom. du. m. — in every direction: सर्वतस् + मुख; printed सर्वतोमुखौं)
 
 **Imagery, sound & craft:** “Having thus instructed all their forces”: the visible furniture of the verse is shore and ocean.
 
@@ -223,7 +223,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** The verse opens with Nārada in play — “Whoever among the twice-born offered sacrifices” — before attention shifts to whoever twice-born.
 
-**Word-by-word:** यज्ञैर्यजन्ति (uncertain) · ये (who (pl.)) · केचिद्याजयन्ति (ke—who? (pl.) + cid—in comp. for चित् + yājay—a sacrificer + anti—before) · च (and) · ये (who (pl.)) · द्विजाः (twice-born) · तान्सर्वान्ग्रसभं (uncertain) · हत्वा (the state of the letter ह) · बलिनौ (powerful) · जग्मतुस्ततः (uncertain)
+**Word-by-word:** यज्ञैः (instr. pl. m. — by sacrifices) · यजन्ति (pres. 3 pl. of √यज् — offer) · ये (nom. pl. m. of यद् — those who) · केचित् (nom. pl. m. — any) · याजयन्ति (pres. 3 pl. caus. of √यज् — officiate) · च (indecl. — and) · ये (nom. pl. m. of यद् — those who) · द्विजाः (nom. pl. m. — twice-born) · तान् (acc. pl. m. of तद् — those) · सर्वान् (acc. pl. m. — all) · ग्रसभम् (indecl. — by force; printed ग्रसभं) · हत्वा (gerund of √हन् — having slain) · बलिनौ (nom. du. m. — the mighty pair) · जग्मतुः (perf. 3 du. of √गम् — moved on) · ततः (indecl. — then)
 
 **Imagery, sound & craft:** The picture hangs on whoever and twice-born, set down in “Whoever among the twice-born offered sacrifices”.
 
@@ -239,7 +239,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** What moves at 1.230.14 is the sages with sages waters in hand: “In the hermitages of self-perfected sages”.
 
-**Word-by-word:** आश्रमेष्वग्निहोत्राणि (uncertain) · मुनीनां (uncertain) · भावितात्मनाम् (bhāv—the shadow of a gnomon + itā—ifc. gone + tman—one's own person + ām—toward-) · गृहीत्वा (having taken) · प्रक्षिपन्त्यप्सु (uncertain) · विश्रब्धं (confidingly) · सैनिकास्तयोः (sa—he / that + ini—N. of a Gandharva + kās—who? (f.) + tayoḥ—of the two)
+**Word-by-word:** आश्रमेषु (loc. pl. m. — in hermitages) · अग्निहोत्राणि (acc. pl. n. — Agnihotra fires: अग्नि + होत्र) · मुनीनाम् (gen. pl. m. — of sages) · भावितात्मनाम् (gen. pl. m. — self-perfected: भावित + आत्मन्) · गृहीत्वा (gerund of √ग्रह् — having seized) · प्रक्षिपन्ति (pres. 3 pl. of प्र-√क्षिप् — cast) · अप्सु (loc. pl. f. of अप् — into the waters) · विश्रब्धम् (indecl. — brazenly) · सैनिकाः (nom. pl. m. — soldiers) · तयोः (gen. du. m. of तद् — of those two)
 
 **Imagery, sound & craft:** Sound and surface meet in sages and waters: “In the hermitages of self-perfected sages”.
 
@@ -255,7 +255,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** “Even the curses uttered in wrath” — so 1.230.15 sets the brothers and wrath ascetics in motion.
 
-**Word-by-word:** तपोधनैश्च (tapo—austerity + dha—aspirate of the preceding letter + naiś—Vṛddhi form of निश् + ca—and) · ये (who (pl.)) · क्रुद्ैः (uncertain) · शापा (from a curse) · उक्ता (sentence) · महात्मभिः (mah—[ cf. Gk. μέγ-ας + ātmab—self + hiḥ—for / indeed) · नाक्रामन्त (they did not attack) · तयोस्तेऽपि (uncertain) · वरदाननिराकृताः (vara—stopping + dāna—the act of giving + nir—out- + ākṛtāḥ—arranged)
+**Word-by-word:** तपोधनैः (instr. pl. m. — by ascetics rich in austerity: तपस् + धन) · च (indecl. — and) · ये (nom. pl. m. of यद् — which) · क्रुद्धैः (instr. pl. m. pp. of √क्रुध् — in wrath; printed क्रुद्ैः) · शापाः (nom. pl. m. — curses) · उक्ताः (nom. pl. m. pp. of √वच् — uttered) · महात्मभिः (instr. pl. m. — by great-souled) · न (indecl. — not) · आक्रामन्त (imperf. 3 pl. of आ-√क्रम् — took effect; printed नाक्रामन्त) · तयोः (gen. du. m. of तद् — upon those two) · ते (nom. pl. m. of तद् — those) · अपि (indecl. — even) · वरदाननिराकृताः (nom. pl. m. pp. of निर्-आ-√कृ — rendered null by the boon: वरदान + निराकृत)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — wrath and ascetics in “Even the curses uttered in wrath”.
 
@@ -271,7 +271,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** Here Nārada moves (arrows): “When their curses failed to take”.
 
-**Word-by-word:** नाक्रामन्त (they did not attack) · यदा (when) · शापा (from a curse) · बाणा (arrow) · मुक्ताः (a pearl) · शिलास्विव (uncertain) · नियमान्संपरित्यज्य (ni—down- + yamān—whom + saṃ—together- + parit—around- + yajya—to be worshipped &c) · व्यद्रवन्त (uncertain) · द्विजातयः (dvi—du. two + jāta—born + yaḥ—who / which)
+**Word-by-word:** न (indecl. — not) · आक्रामन्त (imperf. 3 pl. of आ-√क्रम् — took effect; printed नाक्रामन्त) · यदा (indecl. — when) · शापाः (nom. pl. m. — curses) · बाणाः (nom. pl. m. — arrows) · मुक्ताः (nom. pl. m. pp. of √मुच् — shot) · शिलासु (loc. pl. f. — against rocks) · इव (indecl. — like) · नियमान् (acc. pl. m. — observances) · संपरित्यज्य (gerund of सम्-परि-√त्यज् — abandoning) · व्यद्रवन्त (imperf. 3 pl. of वि-√द्रु — fled in all directions) · द्विजातयः (nom. pl. m. — the twice-born)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like arrows shot against rocks, the twice-born abandoned their o” — arrows does the picturing.
 
@@ -287,7 +287,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** 1.230.17 brings the brothers forward on earth austerity — “Those on earth who were perfected”.
 
-**Word-by-word:** पृथिव्यां (on the earth) · ये (who (pl.)) · तपःसिद्धा (accomplished by penance) · दान्ताः (of an Apsaras) · शमपरायणाः (śam—in comp. for 2. शम् + aparā—the west + yaṇ—in comp. for यद् + āḥ—toward-) · तयोर्भयादुद्वुस्ते (uncertain) · वैनतेयादिवोरगाः (vai—indeed + na—not + te—they / your + yā—who / which (f.) + divor—in comp. for °वस् + agāḥ—a snake  L)
+**Word-by-word:** पृथिव्याम् (loc. sg. f. — on earth) · ये (nom. pl. m. of यद् — those who) · तपःसिद्धाः (nom. pl. m. — perfected in austerity: तपस् + सिद्ध) · दान्ताः (nom. pl. m. pp. of √दम् — self-controlled) · शमपरायणाः (nom. pl. m. — devoted to peace: शम + परायण) · तयोः (gen. du. m. of तद् — of the two) · भयात् (abl. sg. n. — from fear) · उद्विग्नाः (nom. pl. m. pp. of उद्-√विज् — terrified; printed उद्वुस्) · ते (nom. pl. m. of तद् — they; printed उद्वुस्ते) · वैनतेयात् (abl. sg. m. of वैनतेय — from Garuḍa) · इव (indecl. — like) · उरगाः (nom. pl. m. — serpents)
 
 **Imagery, sound & craft:** Pictured as “like serpents from Garuḍa”, the verse lets earth and austerity stand in for what is actually meant.
 
@@ -303,7 +303,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** Nārada became world (1.230.18): “With hermitages trampled and shattered, and”.
 
-**Word-by-word:** मथितैराश्रमैर्भग्रैविकीर्णकलशास्तुवैः (uncertain) · शून्यमासीज्जगत्सर्वं (uncertain) · कालेनेव (kālen—at the time + eva—even / just) · हतं (slain) · तदा (then)
+**Word-by-word:** मथितैः (instr. pl. m. pp. of √मथ् — trampled) · आश्रमैः (instr. pl. m. — hermitages) · भग्नैः (instr. pl. m. pp. of √भञ्ज् — shattered; printed भग्रै) · विकीर्णकलशस्रुवैः (instr. pl. m. — with scattered water-pots and ladles: विकीर्ण + कलश + स्रु; printed विकीर्णकलशास्तुवैः) · शून्यम् (nom. sg. n. — desolate) · आसीत् (imperf. 3 sg. of √अस् — became; printed आसीज्) · जगत् (nom. sg. n. — the world) · सर्वम् (nom. sg. n. — entire) · कालेन (instr. sg. m. — by Time) · इव (indecl. — as if) · हतम् (nom. sg. n. pp. of √हन् — struck down) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** “as if struck down by Time”: the comparison carries the sense, world supplying its weight.
 
@@ -319,7 +319,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** The move at 1.230.19 is sages's — “Then, O king, when the sages”.
 
-**Word-by-word:** ततो (then) · राजन्नदृश्यद्धि्षिभिश्च (uncertain) · महासुरौ (the great asuras) · उभौ (both) · विनिश्चयं (deciding) · कृत्वा (having done / made) · विकुर्वाते (vikurvā—id + te—they / your) · वधैषिणौ (vadha—one who kills + iṣi—seeking + ṇau—not)
+**Word-by-word:** ततः (indecl. — then) · राजन् (voc. sg. m. of राजन् — O king) · अदृश्यत् (imperf. 3 sg. of अ-√दृश् — became invisible; printed अदृश्यद्धि्षिभिश्च) · ऋषिभिः (instr. pl. m. — to the sages; printed द्धि्षिभिश्च) · च (indecl. — and) · महासुरौ (nom. du. m. — the two great Asuras) · उभौ (nom. du. m. — both) · विनिश्चयम् (acc. sg. m. — resolve: वि + निश्चय) · कृत्वा (gerund of √कृ — having made) · विकुर्वाते (pres.? 3 du. mid. of वि-√कृ — assumed forms) · वधैषिणौ (nom. du. m. — bent on slaughter: वध + एषिन्)
 
 **Imagery, sound & craft:** The picture hangs on sages and counsel, set down in “Then, O king, when the sages”.
 
@@ -335,7 +335,7 @@ The range opens at 1.230.1 with Nārada — scarcely had the festival concluded 
 
 **What happens:** At 1.230.20, Nārada moves — “Transforming themselves into rutting elephants with” — and the turn falls on elephants mountain.
 
-**Word-by-word:** प्रभिन्नकरटौ (pra—forth- + bhinna—split + karaṭau—an elephant's temple) · मत्तौ (any intoxicating drink) · भूत्वा (having become) · कुञ्चररूपिणौ (uncertain) · संलीनमपि (saṃ—together- + līnam—clung or pressed closely together + api—also / even) · दुर्गेषु (N. of a deity) · निन्यतुर्यमसादनम् (uncertain)
+**Word-by-word:** प्रभिन्नकरटौ (nom. du. m. — with temples split by ichor: प्रभिन्न + करट) · मत्तौ (nom. du. m. — rutting) · भूत्वा (gerund of √भू — having become) · कुञ्जररूपिणौ (nom. du. m. — having the form of elephants: कुञ्जर + रूपिन्; printed कुञ्चररूपिणौ) · संलीनम् (acc. sg. m. pp. of सम्-√ली — hidden) · अपि (indecl. — even) · दुर्गेषु (loc. pl. n. — in fastnesses) · निन्यतुः (perf. 3 du. caus. of नी — brought) · यमसादनम् (acc. sg. n. — to Yama's abode: यम + सादन)
 
 **Imagery, sound & craft:** Sound and surface meet in elephants and mountain: “Transforming themselves into rutting elephants with”.
 

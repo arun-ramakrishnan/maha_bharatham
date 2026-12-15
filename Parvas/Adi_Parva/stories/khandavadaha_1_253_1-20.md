@@ -19,7 +19,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** Narration carries 1.253.1: Arjuna — “Then Pāṇḍava Bībhatsu, displaying his supreme weapons, checked Indra’s” — with the circumstance “Then Pāṇḍava Bībhatsu, displaying his supreme weapons, checked Indra’s downpour of water with a shower …” setting the stage.
 
-**Word-by-word:** तस्याथ (of him / its (f. nom. / instr. sg.) + aspirate of the preceding letter) · वर्षतो (rains (voc. / m. nom. sg.)) · वारि (stagnant water (loc. sg.)) · पाण्डवः (Pāṇḍava) · प्रत्यवारयत् (uncertain) · शरवर्षेण (arrow + in the year (loc.) + the cerebral nasal) · बीभत्सुरुत्तमात्राणि (uncertain) · दर्शयन् (showing)
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · अथ (indecl. — then) · वर्षतः (printed वर्षतो, read वर्षतः; pres. part. gen. sg. m. of √वृष् — of the raining one) · वारि (acc. sg. n. — downpour) · पाण्डवः (nom. sg. m. — Pāṇḍava) · प्रत्यवारयत् (imperf. 3 sg. of prati + √वृ — checked) · शरवर्षेण (instr. sg. n. — with a shower of arrows) · बीभत्सुः (nom. sg. m. — Bībhatsu) · उत्तमास्त्राणि (printed उत्तमात्राणि, read उत्तमास्त्राणि; acc. pl. n. — supreme weapons) · दर्शयन् (pres. part. nom. sg. m. of √दृश् — showing)
 
 **Imagery, sound & craft:** 1.253.1 paints with “downpour of water with a shower of arrows”; the water there is the verse's visual anchor.
 
@@ -35,7 +35,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** Narration carries 1.253.2: Arjuna — “That immeasurable-souled Pāṇḍava covered the entire Khāṇḍava forest with” — with the circumstance “That immeasurable-souled Pāṇḍava covered the entire Khāṇḍava forest with multitudes of arrows, like the moon …” setting the stage.
 
-**Word-by-word:** खाण्डवं (the Khāṇḍava forest) · च (and) · वनं (forest (acc.)) · सर्वं (all / everything) · पाण्डवो (a Pāṇḍava (voc. / m. nom. sg.)) · बहुभिः (uncertain) · शरैः (with arrows) · प्राच्छादयदमेयात्मा (uncertain) · नीहारेणेव (uncertain) · चन्द्रमाः (moon)
+**Word-by-word:** खाण्डवम् (acc. sg. n. — Khāṇḍava) · च (indecl. — and) · वनम् (acc. sg. n. — forest) · सर्वम् (acc. sg. n. — all) · पाण्डवः (printed पाण्डवो, read पाण्डवः; nom. sg. m. — Pāṇḍava) · बहुभिः (instr. pl. m. — many) · शरैः (instr. pl. m. — arrows) · प्राच्छादयत् (imperf. 3 sg. of pra + √छद् — covered) · अमेयात्मा (nom. sg. m. — of immeasurable soul) · नीहारेण (instr. sg. m. — with mist) · इव (indecl. — like) · चन्द्रमाः (nom. sg. m. — moon)
 
 **Imagery, sound & craft:** 1.253.2 paints with “multitudes of arrows, like the moon shrouding the”; the arrows there is the verse's visual anchor.
 
@@ -51,7 +51,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** 1.253.3 proceeds by report: “Not a single creature could emerge from there as the sky was completely roofed over …”, crystallised in “Not a single creature could emerge from there as”.
 
-**Word-by-word:** न (not) · च (and) · स्म (indeed (past marker)) · किंचिच्छक्नोति (can do anything) · भूतं (a being / what has been) · निश्वरितुं (to come out / escape) · ततः (then) · संछाद्यमाने (uncertain) · खे (sky / ether (loc. sg.)) · बाणैरस्यता (arrow + a draught (of (gen. sg.)) + f. Lakṣmī) · सव्यसाचिना (by Savyasācin (Arjuna))
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · स्म (indecl. — particle) · किंचित् (nom. sg. n. of किंचित् — any) · शक्नोति (pres. 3 sg. of √शक् — was able) · भूतम् (nom. sg. n. — creature) · निश्वरितुम् (infinitive of nis + √वर् — to emerge) · ततः (indecl. — then) · संछाद्यमाने (pres. pass. part. loc. sg. n. of sam + √छद् — being covered) · खे (loc. sg. n. — in the sky) · बाणैः (instr. pl. m. — with arrows) · अस्यता (pres. part. instr. sg. m. of √अस् — by the shooter) · सव्यसाचिना (instr. sg. m. — by Savyasācin)
 
 **Imagery, sound & craft:** The picture in 1.253.3 is “over with arrows shot by Savyasācin” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -67,7 +67,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** The verse (1.253.4) shows Takṣaka in action — “gone to Kurukṣetra” — in the circumstance “Now the mighty Nāga king Takṣaka was not there while that forest was burning, for …”.
 
-**Word-by-word:** तक्षकस्तु (of Takṣaka (imper.)) · न (not) · तत्रासीन्नागराजो (there (f. nom. / instr. sg.) + a word used in learning letters (acc. sg. (sandhi)) + m. serpent-king (voc. / m. nom. sg.)) · महाबलः (mighty) · दह्यमाने (while burning (loc.)) · वने (in the forest) · तस्मिन्कुरुक्षेत्रं (uncertain) · गतो (gone) · हि (for / indeed) · सः (he / that (nom. sg.))
+**Word-by-word:** तक्षकः (nom. sg. m. — Takṣaka) · तु (indecl. — but) · न (indecl. — not) · तत्र (indecl. — there) · आसीत् (imperf. 3 sg. of √अस् — was) · नागराजः (nom. sg. m. — serpent king) · महाबलः (nom. sg. m. — mighty) · दह्यमाने (pres. pass. part. loc. sg. n. of √दह् — burning) · वने (loc. sg. n. — forest) · तस्मिन् (loc. sg. n. of तद् — in that) · कुरुक्षेत्रम् (acc. sg. n. — Kurukṣetra) · गतः (printed गतो, read गतः; pp. nom. sg. m. of √गम् — gone) · हि (indecl. — for) · सः (nom. sg. m. of तद् — he)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.4 at “forest was burning, for he had gone to”: the burning itself carries the verse's sensory weight.
 
@@ -83,7 +83,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** At 1.253.5 the telling itself moves: “His mighty son Aśvasena, however, was there, and he”; what has happened is “His mighty son Aśvasena, however, was there, and he made a fierce effort to free …”.
 
-**Word-by-word:** अश्वसेनोऽभवत्त्र (uncertain) · तक्षकस्य (of Takṣaka) · सुतो (son (voc. / m. nom. sg.)) · बली (mighty) · स (he / that) · यन्नमकरोत्तीव्रं (uncertain) · मोक्षार्थ (for the sake of release (acc.)) · जातवेदसः (of Jātavedas (Agni, gen.))
+**Word-by-word:** अश्वसेनः (nom. sg. m. — Aśvasena) · अभवत् (imperf. 3 sg. of √भू — became) · तत्र (printed त्र, read तत्र; indecl. — there) · तक्षकस्य (gen. sg. m. — of Takṣaka) · सुतः (printed सुतो, read सुतः; nom. sg. m. — son) · बली (nom. sg. m. — strong) · सः (nom. sg. m. of तद् — he) · यत्नम् (printed यन्नम्, read यत्नम्; acc. sg. m. — effort) · अकरोत् (imperf. 3 sg. of √कृ — made) · तीव्रम् (acc. sg. m. — fierce) · मोक्षार्थम् (printed मोक्षार्थ, read मोक्षार्थम्; acc. sg. n. — for release) · जातवेदसः (abl. sg. m. — from Jātavedas)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.5 at “from the fire”: the burning itself carries the verse's sensory weight.
 
@@ -99,7 +99,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** What happens at 1.253.6: “then his mother, a daughter of the serpents, swallowed” — the narration presents Arjuna amid “Hemmed in by Arjuna’s arrows, he could not get out; then his mother, a daughter …”.
 
-**Word-by-word:** न (not) · शशाक (he was able) · स (he / that) · निर्गन्तुं (to go out) · निरुद्धोऽर्जुनपत्रिभिः (uncertain) · मोक्षयामास (he released / rescued) · तं (him / that) · माता (mother) · निगीर्य (having swallowed (her son)) · भुजगात्मजा (daughter of a serpent (nom. f.))
+**Word-by-word:** न (indecl. — not) · शशाक (perfect 3 sg. of √शक् — was able) · सः (nom. sg. m. of तद् — he) · निर्गन्तुम् (infinitive of nir + √गम् — to go out) · निरुद्धः (pp. nom. sg. m. of ni + √रुध् — blocked) · अर्जुनपत्रिभिः (instr. pl. m. — by arrows of Arjuna) · मोक्षयामास (caus. perfect 3 sg. of √मुच् — released) · तम् (acc. sg. m. of तद् — him) · माता (nom. sg. f. — mother) · निगीर्य (gerund of ni + √गिर् — having swallowed) · भुजगात्मजा (nom. sg. f. — serpent daughter)
 
 **Imagery, sound & craft:** The named weapon — “by Arjuna’s arrows, he could not get out” — is practical, not ornamental: it is what will be raised, strung, or hurled next. (1.253.6)
 
@@ -115,7 +115,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** 1.253.7 is narrated action rather than speech: “She first swallowed his head, and while his tail”, unfolding as “She first swallowed his head, and while his tail was still being drawn in, the …”.
 
-**Word-by-word:** तस्य (of him / its) · पूर्वं (before) · शिरो (a sword (voc. / m. nom. sg.)) · ग्रस्तं (swallowed (acc. sg.)) · पुच्छमस्य (uncertain) · निगीर्यते (having swallowed (her son) (3du pres.)) · निगीर्य (having swallowed (her son)) · सोर्ध्वमक्रामत्सुतं (uncertain) · नागी (f. N. of a metre) · मुमुक्षया (uncertain)
+**Word-by-word:** तस्याः (gen. sg. f. of तद् — her) · पूर्वम् (indecl. — first) · शिरः (nom. sg. n. — head) · ग्रस्तम् (pp. nom. sg. n. of √ग्रस् — seized) · पुच्छम् (nom. sg. n. — tail) · अस्य (gen. sg. m. of इदम् — his) · निगीर्यते (pres. pass. 3 sg. of ni + √गिर् — is swallowed) · निगीर्य (gerund of ni + √गिर् — having swallowed) · सा (nom. sg. f. of तद् — she) · ऊर्ध्वम् (indecl. — upwards) · अक्रामत् (imperf. 3 sg. of √क्रम् — rose) · सुतम् (acc. sg. m. — son) · नागी (nom. sg. f. — serpent woman) · मुमुक्षया (instr. sg. f. — with desire to save)
 
 **Imagery, sound & craft:** The creature named in “in, the serpent-mother rose upward into the sky” belongs to the living landscape being described or threatened. (1.253.7)
 
@@ -131,7 +131,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** Narration carries 1.253.8: Arjuna — “As she ascended, Pāṇḍava severed her head with a” — with the circumstance “As she ascended, Pāṇḍava severed her head with a sharp, broad-bladed arrow; Indra, lord of …” setting the stage.
 
-**Word-by-word:** तस्याः (of her) · शरेण (uncertain) · तीक्ष्णेन (sharp (by (instr.))) · पृथुधारेण (uncertain) · पाण्डवः (Pāṇḍava) · शिरश्चिच्छेद (uncertain) · गच्छन्त्यास्तामपश्यच्छचीपतिः (uncertain)
+**Word-by-word:** तस्याः (gen. sg. f. of तद् — her) · शरेण (instr. sg. m. — with arrow) · तीक्ष्णेन (instr. sg. m. — sharp) · पृथुधारेण (instr. sg. m. — broad-edged) · पाण्डवः (nom. sg. m. — Pāṇḍava) · शिरः (acc. sg. n. — head) · चिच्छेद (perfect 3 sg. of √छिद् — cut off) · गच्छन्त्याः (pres. part. gen. sg. f. of √गम् — as she went) · ताम् (acc. sg. f. of तद् — her) · अपश्यत् (imperf. 3 sg. of √दृश् — beheld) · शचीपतिः (nom. sg. m. — lord of Śacī)
 
 **Imagery, sound & craft:** Imagery at 1.253.8 gathers around “sharp, broad-bladed arrow; Indra, lord of Śacī, beheld”: the weapon in hand is what the eye is asked to rest on.
 
@@ -147,7 +147,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** What happens at 1.253.9: “Eager to rescue him, the wielder of the thunderbolt” — the narration presents Arjuna amid “Eager to rescue him, the wielder of the thunderbolt bewildered Pāṇḍava at that moment with …”.
 
-**Word-by-word:** तं (him / that) · मुमोचयिषुर्वज्री (uncertain) · वातवर्षेण (or (imper.) + in the year (loc.) + the cerebral nasal) · पाण्डवम् (a Pāṇḍava (acc. sg.)) · मोहयामास (delusion (by (instr. f.)) + month) · तत्कालमश्वसेनस्त्वमुच्यत (uncertain)
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · मुमोचयिषुः (printed मुमोचयिषुर्, read मुमोचयिषुः; pres. part. nom. sg. m. of √मुच् — wishing to release) · वज्री (nom. sg. m. — thunderbolt-bearer) · वातवर्षेण (instr. sg. n. — with wind and rain) · पाण्डवम् (acc. sg. m. — Pāṇḍava) · मोहयामास (caus. perfect 3 sg. of √मुह् — bewildered) · तत्कालम् (indecl. — at that moment) · अश्वसेनः (nom. sg. m. — Aśvasena) · तु (indecl. — but) · अमुच्यत (imperf. pass. 3 sg. of √मुच् — was freed)
 
 **Imagery, sound & craft:** The picture in 1.253.9 is “wind and rain, and Aśvasena escaped” — the water set against the flames, concretely named rather than figuratively inflated.
 
@@ -163,7 +163,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** 1.253.10 proceeds by report: “Beholding that dreadful stratagem and realizing he had been outwitted by the serpent, Pāṇḍava sliced …”, crystallised in “Beholding that dreadful stratagem and realizing he had been”.
 
-**Word-by-word:** तां (her / that) · च (and) · मायां (Maya (acc. sg. f.)) · तदा (then) · दष्टा (bitten) · घोरां (dreadful (acc. f.)) · नागेन (a serpent (by (instr.))) · वञ्चितः (uncertain) · द्विधा (uncertain) · त्रिधा (in three ways) · च (and) · खगतान्प्राणिनः (sky / ether + gone (acc. pl.) + breath / life (loc. sg.) + our / us) · पाण्डवोच्छिनत् (uncertain)
+**Word-by-word:** ताम् (acc. sg. f. of तद् — that) · च (indecl. — and) · मायाम् (acc. sg. f. — illusion) · तदा (indecl. — then) · दृष्ट्वा (printed दष्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · घोराम् (acc. sg. f. — terrible) · नागेन (instr. sg. m. — by the serpent) · वञ्चितः (pp. nom. sg. m. of √वञ्च् — deceived) · द्विधा (indecl. — in two) · त्रिधा (indecl. — in three) · च (indecl. — and) · खगतान् (acc. pl. m. — airborne) · प्राणिनः (acc. pl. m. of प्राणिन् — creatures) · पाण्डवः (nom. sg. m. — Pāṇḍava) · अच्छिनत् (imperf. 3 sg. of √छिद् — cut)
 
 **Imagery, sound & craft:** 1.253.10 paints with “by the serpent, Pāṇḍava sliced airborne creatures into”; the serpent there is the verse's visual anchor.
 
@@ -179,7 +179,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** 1.253.11 is narrated action rather than speech: “Enraged, Bībhatsu, Agni, and Vāsudeva cursed that crooked-moving serpent”, unfolding as “Enraged, Bībhatsu, Agni, and Vāsudeva cursed that crooked-moving serpent: “You shall never find a resting …”.
 
-**Word-by-word:** शशाप (uncertain) · तं (him / that) · च (and) · संक्रुद्धो (enraged) · बीभत्सुर्जिह्मगामिनम् (uncertain) · पावको (Pāvaka (Agni)) · वासुदेवश्चाप्यप्रतिष्ठो (uncertain) · भविष्यसि (you will be)
+**Word-by-word:** शशाप (perfect 3 sg. of √शप् — cursed) · तम् (acc. sg. m. of तद् — him) · च (indecl. — and) · संक्रुद्धः (printed संक्रुद्धो, read संक्रुद्धः; pp. nom. sg. m. of sam + √क्रुध् — enraged) · बीभत्सुः (nom. sg. m. — Bībhatsu) · जिह्मगामिनम् (acc. sg. m. — crooked-going) · पावकः (printed पावको, read पावकः; nom. sg. m. — Agni) · वासुदेवः (nom. sg. m. — Vāsudeva) · च (indecl. — and) · अपि (indecl. — also) · अप्रतिष्ठः (nom. sg. m. — without support) · भविष्यसि (fut. 2 sg. of √भू — you will become)
 
 **Imagery, sound & craft:** The creature named in “that crooked-moving serpent: “You shall never find a” belongs to the living landscape being described or threatened. (1.253.11)
 
@@ -195,7 +195,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** What happens at 1.253.12: “Then Jiṣṇu, recalling that deception, grew furious, filled the” — the narration presents Indra amid “Then Jiṣṇu, recalling that deception, grew furious, filled the sky with swift arrows, and gave …”.
 
-**Word-by-word:** ततो (then) · जिष्णुः (uncertain) · सहस्राक्षं (the thousand-eyed one (Indra, acc.)) · खं (to the sky (acc.)) · वितत्याशुगैः (uncertain) · शरैः (with arrows) · योधयामास (uncertain) · संक्रुद्धो (enraged) · वञ्चनां (uncertain) · तामनुस्मरन् (her / that + not / un- + now / indeed (nom. sg.) + the world of death i.e. the earth (acc. sg. (sandhi)))
+**Word-by-word:** ततः (indecl. — then) · जिष्णुः (nom. sg. m. — conqueror) · सहस्राक्षम् (acc. sg. m. — thousand-eyed Indra) · खम् (acc. sg. n. — sky) · वितत्य (gerund of vi + √तन् — spreading) · आशुगैः (instr. pl. m. — swift arrows) · शरैः (instr. pl. m. — with arrows) · योधयामास (caus. perfect 3 sg. of √युध् — assailed) · संक्रुद्धः (printed संक्रुद्धो, read संक्रुद्धः; pp. nom. sg. m. — enraged) · वञ्चनाम् (acc. sg. f. — deceit) · ताम् (acc. sg. f. of तद् — that) · अनुस्मरन् (pres. part. nom. sg. m. of anu + √स्मृ — remembering)
 
 **Imagery, sound & craft:** The picture in 1.253.12 is “with swift arrows, and gave battle to the” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -211,7 +211,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** Narration carries 1.253.13: Arjuna — “Seeing Arjuna roused to fury in battle, the king” — with the circumstance “Seeing Arjuna roused to fury in battle, the king of the gods also loosed his …” setting the stage.
 
-**Word-by-word:** देवराजोऽपि (uncertain) · तं (him / that) · दृष्ट्या (by sight / at the sight) · संख्धं (uncertain) · समरेऽर्जुनम् (uncertain) · स्वमस्त्रमसृजत्तीत्रं (uncertain) · छादयित्वाऽखिलं (uncertain) · नभः (the month Śrāvaṇa (m. nom. sg.))
+**Word-by-word:** देवराजः (nom. sg. m. — king of gods) · अपि (indecl. — also) · तम् (acc. sg. m. of तद् — him) · दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — having seen) · संक्रुद्धम् (printed संख्धम्, read संक्रुद्धम्; pp. acc. sg. m. — enraged) · समरे (loc. sg. m. — in battle) · अर्जुनम् (acc. sg. m. — Arjuna) · स्वम् (acc. sg. n. — his own) · अस्त्रम् (acc. sg. n. — weapon) · असृजत् (imperf. 3 sg. of √सृज् — discharged) · तीव्रम् (acc. sg. n. — fierce) · छादयित्वा (gerund of √छद् — covering) · अखिलम् (acc. sg. n. — entire) · नभः (acc. sg. n. of नभस् — sky)
 
 **Imagery, sound & craft:** The named weapon — “his fierce weapon, covering the entire firmament” — is practical, not ornamental: it is what will be raised, strung, or hurled next. (1.253.13)
 
@@ -227,7 +227,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** What happens at 1.253.14: “Thereupon a thunderous wind arose, agitating all the oceans” — the narration presents the narration amid “Thereupon a thunderous wind arose, agitating all the oceans, and hovering in the sky, it …”.
 
-**Word-by-word:** ततो (then) · वायुर्महाघोषः (uncertain) · क्षोभयन्सर्वसागरान् (uncertain) · वियत्स्थो (apart / very + which / that (nom. sg.) + aspirate of the preceding letter (voc. / m. nom. sg.)) · जनयन्मेघाञ्चलधारासमाकुलान् (uncertain)
+**Word-by-word:** ततः (indecl. — then) · वायुः (nom. sg. m. — wind) · महाघोषः (nom. sg. m. — loud-roaring) · क्षोभयन् (caus. pres. part. nom. sg. m. of √क्षुभ् — agitating) · सर्वान् (acc. pl. m. — all) · सागरान् (acc. pl. m. — oceans) · वियत्स्थः (printed वियत्स्थो, read वियत्स्थः; nom. sg. m. — hovering in the sky) · जनयन् (caus. pres. part. nom. sg. m. of √जन् — generating) · मेघान् (acc. pl. m. — clouds) · अञ्चलधारासमाकुलान् (acc. pl. m. — filled with streaming showers)
 
 **Imagery, sound & craft:** The water-word “rain” in “torrents of rain” is set in direct tension with flame — the counter-element that the burning must overcome. (1.253.14)
 
@@ -243,7 +243,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** At 1.253.15 the telling itself moves: “And to counter those dreadful clouds discharging thunderbolts with”; what has happened is “And to counter those dreadful clouds discharging thunderbolts with the roar of lightning and thunder, …”.
 
-**Word-by-word:** ततोऽशनिमुचो (then + N. of Śiva + m. N. of a Cakra-vartin (voc. / m. nom. sg.)) · घोरांस्तडित्स्तनितनिःस्वनान् (uncertain) · तद्विघातार्थमसृजदर्जुनोऽप्यस्रमुत्तमम् (uncertain)
+**Word-by-word:** ततः (indecl. — then) · अशनिमुचः (nom. pl. m. — discharging thunderbolts) · घोरान् (acc. pl. m. — dreadful) · तडित्स्तनितनिःस्वनान् (acc. pl. m. — resounding with lightning and thunder) · तत् (acc. sg. n. of तद् — that) · विघातार्थम् (indecl. — to counter) · असृजत् (imperf. 3 sg. of √सृज् — discharged) · अर्जुनः (nom. sg. m. — Arjuna) · अपि (indecl. — also) · अस्त्रम् (printed अस्रम्, read अस्त्रम्; acc. sg. n. — weapon) · उत्तमम् (acc. sg. n. — supreme)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.15 at “a supreme weapon”: the weapon in hand carries the verse's sensory weight.
 
@@ -259,7 +259,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** 1.253.16 is narrated action rather than speech: “Skilled in resourcefulness, he consecrated the Vāyavya weapon with”, unfolding as “Skilled in resourcefulness, he consecrated the Vāyavya weapon with mantras; by it the force and …”.
 
-**Word-by-word:** वायव्यमभिमन्त्र्याथ (uncertain) · प्रतिपत्तिविशारदः (f. gaining + f. a kind of Alhagi (m. nom. sg.)) · तेनेन्द्राशनिमेघानां (uncertain) · वीर्यौजस्तद्धिनाशितम् (uncertain)
+**Word-by-word:** वायव्यम् (acc. sg. n. — Vāyavya weapon) · अभिमन्त्र्य (gerund of abhi + √मन्त्र् — having consecrated) · अथ (indecl. — then) · प्रतिपत्तिविशारदः (nom. sg. m. — skilled in resourcefulness) · तेन (instr. sg. n. of तद् — by that) · इन्द्राशनिमेघानाम् (gen. pl. m. — of the clouds with the thunderbolt of Indra) · वीर्यम् (nom. sg. n. — might) · ओजः (nom. sg. n. of ओजस् — energy) · तत् (nom. sg. n. of तद् — that) · हि (indecl. — for) · नाशितम् (pp. nom. sg. n. of √नश् — destroyed)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.16 at “the Vāyavya weapon with mantras; by it the”: the weapon in hand carries the verse's sensory weight.
 
@@ -275,7 +275,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** The verse (1.253.17) shows the narration in action — “in an instant the sky became tranquil, cleared of” — in the circumstance “Those torrents of water dried up and the lightnings vanished; in an instant the sky …”.
 
-**Word-by-word:** जलधाराश्च (uncertain) · ताः (they (f.)) · शोषं (drying up (acc. sg.)) · जग्मुर्नेशुश्च (uncertain) · विद्युतः (lightning (m. nom. sg.)) · क्षणेन (in an instant) · चाभवद्ध्योम (uncertain) · संप्रशान्तरजस्तमः (uncertain)
+**Word-by-word:** जलधाराः (nom. pl. f. — streams of water) · च (indecl. — and) · ताः (nom. pl. f. of तद् — those) · शोषम् (acc. sg. m. — drying up) · जग्मुः (perfect 3 pl. of √गम् — went) · नेशुः (perfect 3 pl. of √नश् — perished) · च (indecl. — and) · विद्युतः (nom. pl. f. — lightnings) · क्षणेन (instr. sg. m. — in a moment) · च (indecl. — and) · अभवत् (imperf. 3 sg. of √भू — became) · द्योम (nom. sg. n. — sky) · संप्रशान्तरजस्तमः (nom. sg. n. — calm and free of dust and darkness)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.17 at “torrents of water dried up and the lightnings”: the water set against the flames carries the verse's sensory weight.
 
@@ -291,7 +291,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** 1.253.18 proceeds by report: “Breezes blew cool and pleasant, the solar orb resumed its natural state, and the multiform …”, crystallised in “Breezes blew cool and pleasant, the solar orb resumed”.
 
-**Word-by-word:** सुखशीतानिलवहं (uncertain) · प्रकृतिस्थार्कमण्डलम् (uncertain) · निष्प्रतीकारहष्टश्च (uncertain) · हुतभुग्विविधाकृतिः (uncertain)
+**Word-by-word:** सुखशीतानिलवहम् (nom. sg. n. — bearing pleasant cool breezes) · प्रकृतिस्थम् (printed प्रकृतिस्था, read प्रकृतिस्थम्; nom. sg. n. — restored) · अर्कमण्डलम् (nom. sg. n. — orb of the sun) · निष्प्रतीकारहृष्टः (printed निष्प्रतीकारहष्टश्च, read निष्प्रतीकारहृष्टः; pp. nom. sg. m. — rejoiced without hindrance) · च (indecl. — and) · हुतभुक् (nom. sg. m. of हुतभुज् — Fire) · विविधाकृतिः (nom. sg. m. — of manifold forms)
 
 **Imagery, sound & craft:** The picture in 1.253.18 is “the multiform Fire rejoiced without hindrance” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -307,7 +307,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** At 1.253.19 the telling itself moves: “Drenched with streams of fat oozing from the bodies”; what has happened is “Drenched with streams of fat oozing from the bodies of creatures, that blazing Fire flared …”.
 
-**Word-by-word:** सिच्यमानो (uncertain) · वसौघैस्तैः (uncertain) · प्राणिनां (breath / life (loc. sg.) + f. the navel (-ṃ)) · देहनिःसृतैः (uncertain) · प्रजज्वालाथ (uncertain) · सोऽर्चिष्मान्स्वनादैः (uncertain) · पूरयञ्चगत् (uncertain)
+**Word-by-word:** सिच्यमानः (printed सिच्यमानो, read सिच्यमानः; pres. pass. part. nom. sg. m. of √सिच् — being drenched) · वसौघैः (instr. pl. m. — with streams of fat) · तैः (instr. pl. m. of तद् — by those) · प्राणिनाम् (gen. pl. m. — of creatures) · देहनिःसृतैः (pp. instr. pl. m. of nis + √सृ — issuing from bodies) · प्रजज्वाल (perfect 3 sg. of pra + √ज्वल् — blazed) · अथ (indecl. — then) · सः (nom. sg. m. of तद् — he) · अर्चिष्मान् (nom. sg. m. — blazing) · स्वनादैः (instr. pl. m. — with roars) · पूरयन् (pres. part. nom. sg. m. of √पूर् — filling) · जगत् (acc. sg. n. — world)
 
 **Imagery, sound & craft:** Fire is not decoration here: the fire named in “that blazing Fire flared up, filling the world” is the eating, burning force the whole episode is organised around. (1.253.19)
 
@@ -323,7 +323,7 @@ The range opens at 1.253.1, where Arjuna are placed before us in “checked Indr
 
 **What happens:** Narration carries 1.253.20: Garuḍa — “Beholding that forest fire guarded by the two Kṛṣṇas” — with the circumstance “Beholding that forest fire guarded by the two Kṛṣṇas, O great king, the winged creatures …” setting the stage.
 
-**Word-by-word:** कृष्णाभ्यां (Kṛṣṇa (instr./dat. du.)) · रक्षितं (protected (acc.)) · दृष्टया (seen (by (instr. f.))) · तं (him / that) · च (and) · दावमहङ्गताः (forest-fire (acc. sg.) + not / un- + indeed (?) + gone (pl.)) · खमुत्पेतुर्महाराज (to the sky (acc.) + they flew up + O great king) · सुपर्णाद्याः (uncertain) · पतत्त्रिणः (uncertain)
+**Word-by-word:** कृष्णाभ्याम् (instr. du. m. — by the two Kṛṣṇas) · रक्षितम् (pp. acc. sg. m. of √रक्ष् — guarded) · दृष्ट्वा (printed दृष्टया, read दृष्ट्वा; gerund of √दृश् — having seen) · तम् (acc. sg. m. of तद् — that) · च (indecl. — and) · दावम् (acc. sg. m. — forest-fire) · अहङ्गताः (nom. pl. m. — exulting) · खम् (acc. sg. n. — sky) · उत्पेतुः (perfect 3 pl. of ud + √पत् — flew up) · महाराज (voc. sg. m. — O great king) · सुपर्णाद्याः (nom. pl. m. — headed by Suparṇa) · पतत्त्रिणः (nom. pl. m. — winged creatures)
 
 **Imagery, sound & craft:** Fire is not decoration here: the fire named in “that forest fire guarded by the two Kṛṣṇas” is the eating, burning force the whole episode is organised around. (1.253.20)
 

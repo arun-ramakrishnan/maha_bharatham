@@ -22,7 +22,7 @@ The adhyāya's second movement opens with a promise already kept — the Sun's b
 
 **What happens:** The Sun's promise, already spoken, is restated as the frame: anything Vasiṣṭha asks, however hard to obtain, will be given.
 
-**Word-by-word:** यदिच्छसि महाभाग मत्तः प्रवदतां वर ("whatever you wish, O greatly fortunate one, from me, foremost of speakers") · तत्ते दद्यामभिप्रेतं यद्यपि स्यात्सुदुर्णभम् ("that desired thing I shall give you, even if it be very hard to obtain").
+**Word-by-word:** यत् (nom./acc. sg. n. of यद् — whatever) · इच्छसि (pres. 2 sg. of √इष् — you wish) · महाभाग (voc. sg. m. — O greatly fortunate one) · मत्तः (abl. sg. of अस्मद् — from me) · प्रवदतां (gen. pl. m. — of speakers) · वर (voc. sg. m. — O foremost) · तत् (nom./acc. sg. n. of तद् — that) · ते (dat. sg. of त्वम् — to you) · दद्याम् (printed दद्यां, read दद्याम्; opt. 1 sg. of √दा — I shall grant) · अभिप्रेतं (printed अभिप्रेतं, read अभिप्रेतम्; acc. sg. n. — cherished desire) · यदि (indecl. — if) · अपि (indecl. — even) · स्यात् (opt. 3 sg. of √अस् — it be) · सुदुर्लभम् (printed सुदुर्णभम्, read सुदुर्लभम्; nom. sg. n. — very hard to obtain)
 
 > एवमुक्तः स तेनर्षिर्वसिष्ठः संस्तुवन्गिरा। प्रणिपत्य विवस्वन्तं भानुमन्तमथाब्रवीत् ॥ २२ ॥
 
@@ -30,7 +30,7 @@ The adhyāya's second movement opens with a promise already kept — the Sun's b
 
 **What happens:** Vasiṣṭha does not answer at once; he praises, bows, and then speaks — the posture of a petitioner who has earned his ask.
 
-**Word-by-word:** एवमुक्तः स तेनर्षिर्वसिष्ठः संस्तुवन्गिरा ("thus addressed, that seer Vasiṣṭha, praising with speech") · प्रणिपत्य विवस्वन्तं भानुमन्तमथाब्रवीत् ("bowing down to radiant Vivasvat, then spoke").
+**Word-by-word:** एवं (printed एवं, read एवम्; indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · स (nom. sg. m. of तद् — he) · तेन (instr. sg. m. of तद् — by him) · ऋषिः (printed ऋषिर्, read ऋषिः; nom. sg. m. — seer) · वसिष्ठः (nom. sg. m. — Vasiṣṭha) · संस्तुवन् (pres. part. nom. sg. m. of सम् + √स्तु — praising) · गिरा (instr. sg. f. — with speech) · प्रणिपत्य (gerund of प्र-नि + √पत् — bowing down) · विवस्वन्तं (printed विवस्वन्तं, read विवस्वन्तम्; acc. sg. m. — Vivasvat) · भानुमन्तं (printed भानुमन्तं, read भानुमन्तम्; acc. sg. m. — radiant) · अथ (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 > योजनानां चतुष्पष्टिं निमेषात्त्रिशतं तथा। अश्वैरगच्छति नित्यं यस्तत्पार्श्वस्थोऽब्रवीदिदम् ॥ २३ ॥
 
@@ -38,7 +38,7 @@ The adhyāya's second movement opens with a promise already kept — the Sun's b
 
 **What happens:** The narrator fixes Vasiṣṭha's spatial position — beside the Sun's chariot — and the Sun's daily measure (364 yojanas in a nimeṣa), before the hymn begins.
 
-**Word-by-word:** योजनानां चतुष्पष्टिं ("three hundred and sixty-four yojanas") · निमेषात्त्रिशतं तथा ("and three hundred in the twinkling of an eye") · अश्वैरगच्छति नित्यं यस्तत्पार्श्वस्थोऽब्रवीदिदम् ("who daily travels with his steeds, standing beside whom he spoke this").
+**Word-by-word:** योजनानां (printed योजनानां, read योजनानाम्; gen. pl. n. — of yojanas) · चतुष्पष्टिं (acc. sg. f. — sixty-four) · निमेषात् (abl. sg. m. — in the twinkling) · त्रिशतं (printed त्रिशतं, read त्रिशतम्; acc. sg. n. — three hundred) · तथा (indecl. — and so) · अश्वैः (printed अश्वैर्, read अश्वैः; instr. pl. m. — with his steeds) · अगच्छति (imperf. 3 sg. of √गम् — travels) · नित्यं (printed नित्यं, read नित्यम्; indecl. — daily) · यः (nom. sg. m. of यद् — who) · तत्पार्श्वस्थः (printed तत्पार्श्वस्थो, read तत्पार्श्वस्थः; nom. sg. m. — standing beside him) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · इदम् (acc. sg. n. of इदम् — this)
 
 **Imagery, sound & craft:** The number 364 (catuṣpaṣṭi = 4×91? here read as 364) yojanas in a nimeṣa is not astronomy but liturgy — it makes the Sun's daily circuit a measurable grace before which a sage may stand and speak.
 
@@ -54,7 +54,7 @@ The hymn is a trinity of addresses — to the Unborn, to Vivasvat, to Savitṛ �
 
 **What happens:** First couplet: the Sun as Unborn (aja), purifier, world-soul, bull of dharma, and abode of creation/dissolution (sarga-pralaya-ālaya).
 
-**Word-by-word:** अजाय लोकत्रयपावनाय ("to the Unborn, Purifier of the three worlds") · भूतात्मने गोपतये वृषाय ("to the Soul of beings, Lord of rays, Bull of dharma") · सूर्याय सर्गप्रलयालयाय ("to Sūrya, abode of creation and dissolution") · नमो महाकारुणिकोत्तमाय ("obeisance to the supreme among the greatly compassionate").
+**Word-by-word:** अजाय (dat. sg. m. — to the Unborn) · लोकत्रयपावनाय (dat. sg. m. — to the Purifier of the three worlds) · भूतात्मने (dat. sg. m. — to the Soul of all beings) · गोपतये (dat. sg. m. — to the Lord of rays) · वृषाय (dat. sg. m. — to the Bull of dharma) · सूर्याय (dat. sg. m. — to Sūrya) · सर्गप्रलयालयाय (dat. sg. m. — to the abode of creation and dissolution) · नमः (printed नमो, read नमः; indecl. — obeisance) · महाकारुणिकोत्तमाय (dat. sg. m. — to the supreme among the greatly compassionate)
 
 > विवस्वते ज्ञानभृतेऽन्तरात्मने । जगत्प्रदीपाय जगन्द्धितैषिणे। स्वयंभुवे दीप्तसहस्रचक्षुषे । सुरोत्तमायामिततेजसे नमः ॥ २५ ॥
 
@@ -62,7 +62,7 @@ The hymn is a trinity of addresses — to the Unborn, to Vivasvat, to Savitṛ �
 
 **What happens:** Second couplet: Vivasvat as wisdom-bearer, inner self, lamp, well-wisher, self-existent, thousand-eyed.
 
-**Word-by-word:** विवस्वते ज्ञानभृतेऽन्तरात्मने ("to Vivasvat, bearer of wisdom, Indwelling Self") · जगत्प्रदीपाय जगन्द्धितैषिणे ("Lamp of the universe, Well-wisher of worlds") · स्वयंभुवे दीप्तसहस्रचक्षुषे ("Self-existent, of a thousand blazing eyes") · सुरोत्तमायामिततेजसे नमः ("to the foremost of gods, of boundless splendor, obeisance").
+**Word-by-word:** विवस्वते (dat. sg. m. — to Vivasvat) · ज्ञानभृते (dat. sg. m. — bearer of wisdom) · अन्तरात्मने (dat. sg. m. — to the Indwelling Self) · जगत्प्रदीपाय (dat. sg. m. — to the Lamp of the universe) · जगद्धितैषिणे (printed जगन्द्धितैषिणे, read जगद्धितैषिणे; dat. sg. m. — to the Well-wisher of all worlds) · स्वयंभुवे (dat. sg. m. — to the Self-existent One) · दीप्तसहस्रचक्षुषे (dat. sg. m. — to the One of a thousand blazing eyes) · सुरोत्तमाय (dat. sg. m. — to the foremost of the gods) · अमिततेजसे (dat. sg. m. — of boundless splendor) · नमः (indecl. — obeisance)
 
 > नमः सवित्रे जगदेकचक्षुषे । जगत्प्रसूतिस्थितिनाशहेतवे। त्रयीमयाय त्रिगुणात्मधारिणे । विरिञ्चनारायणशङ्करात्मने ॥ २६ ॥
 
@@ -70,7 +70,7 @@ The hymn is a trinity of addresses — to the Unborn, to Vivasvat, to Savitṛ �
 
 **What happens:** Third couplet: Savitṛ as sole eye, cause of sṛṣṭi-sthiti-nāśa, embodiment of the three Vedas, bearer of the three guṇas, and identity with the trimūrti.
 
-**Word-by-word:** नमः सवित्रे जगदेकचक्षुषे ("obeisance to Savitṛ, sole eye of the universe") · जगत्प्रसूतिस्थितिनाशहेतवे ("cause of birth, maintenance, destruction of worlds") · त्रयीमयाय त्रिगुणात्मधारिणे ("embodiment of the threefold Veda, bearer of the three guṇas") · विरिञ्चनारायणशङ्करात्मने ("whose self is Brahmā, Nārāyaṇa, Śaṅkara").
+**Word-by-word:** नमः (indecl. — obeisance) · सवित्रे (dat. sg. m. — to Savitṛ) · जगदेकचक्षुषे (dat. sg. m. — the sole eye of the universe) · जगत्प्रसूतिस्थितिनाशहेतवे (dat. sg. m. — cause of the birth, maintenance, and destruction of the worlds) · त्रयीमयाय (dat. sg. m. — embodiment of the threefold Veda) · त्रिगुणात्मधारिणे (dat. sg. m. — bearer of the three guṇas) · विरिञ्चनारायणशङ्करात्मने (dat. sg. m. — whose self is Brahmā, Nārāyaṇa, and Śaṅkara)
 
 **Imagery, sound & craft:** The hymn's architecture is triadic — aja/Vivasvat/Savitṛ — mapping the Sun onto creation (aja), preservation (Vivasvat as lamp and well-wisher), and dissolution (Savitṛ as cause of nāśa), with the trimūrti identification (1.189.26) collapsing the three into one self.
 
@@ -90,7 +90,7 @@ Sūrya answers the hymn with a boon (1.189.27), Vasiṣṭha names his ask (1.18
 
 **What happens:** The Sun accepts the hymn as a gift and returns it as a liturgy: the stuti will be recited in japa by devotees; the boon is open.
 
-**Word-by-word:** संस्तुतो वरदः सोऽहं वरं वरय सुव्रत ("praised, I am the giver of boons — choose a boon, O keeper of noble vows") · स्तुतिस्त्वयोक्ता भक्तानां जप्येयं वरदोऽस्म्यहम् ("the hymn uttered by you shall be recited in japa by devotees; I am the giver of boons").
+**Word-by-word:** संस्तुतः (printed संस्तुतो, read संस्तुतः; pp. nom. sg. m. of सम् + √स्तु — praised) · वरदः (nom. sg. m. — giver of boons) · सः (nom. sg. m. of तद् — that) · अहं (printed अहं, read अहम्; nom. sg. of अस्मद् — I) · वरं (printed वरं, read वरम्; acc. sg. m. — a boon) · वरय (imper. 2 sg. of √वृ — choose) · सुव्रत (voc. sg. m. — O keeper of noble vows) · स्तुतिः (printed स्तुतिस्, read स्तुतिः; nom. sg. f. — hymn) · त्वया (instr. sg. of त्वम् — by you) · उक्ता (pp. nom. sg. f. of √वच् — uttered) · भक्तानां (printed भक्तानां, read भक्तानाम्; gen. pl. m. — of devotees) · जप्या (gerundive nom. sg. f. — to be recited in japa) · इयं (printed इयं, read इयम्; nom. sg. f. of इदम् — this) · वरदः (nom. sg. m. — giver of boons) · अस्मि (pres. 1 sg. of √अस् — I am) · अहं (printed अहं, read अहम्; nom. sg. of अस्मद् — I)
 
 > [Kumbhakonam Vulgate only]
 >
@@ -102,7 +102,7 @@ Sūrya answers the hymn with a boon (1.189.27), Vasiṣṭha names his ask (1.18
 
 **What happens:** The ask is named: Tapatī, younger sister of Sāvitrī, for Saṃvaraṇa.
 
-**Word-by-word:** यैषा ते तपती नाम सावित्र्यवरजा सुता ("this daughter of yours named Tapatī, younger sister of Sāvitrī") · तां त्वां संवरणस्यार्थे वरयामि विभावसो ("her, of you, for Saṃvaraṇa's sake I ask, O Radiant One").
+**Word-by-word:** या (nom. sg. f. of यद् — she who) · एषा (nom. sg. f. of एतद् — this) · ते (gen. sg. of त्वम् — of yours) · तपती (nom. sg. f. — Tapatī) · नाम (indecl. — named) · सावित्र्यवरजा (nom. sg. f. — younger sister of Sāvitrī) · सुता (nom. sg. f. — daughter) · तां (printed तां, read ताम्; acc. sg. f. of तद् — her) · त्वां (printed त्वां, read त्वाम्; acc. sg. of त्वम् — you) · संवरणस्य (gen. sg. m. — of Saṃvaraṇa) · अर्थे (loc. sg. m. — for the sake) · वरयामि (pres. 1 sg. of √वृ — I ask) · विभावसो (voc. sg. m. — O Radiant One)
 
 > $$[ B O R I \, C E \ 1 . 1 6 3 . 1 ]$$
 >
@@ -112,7 +112,7 @@ Sūrya answers the hymn with a boon (1.189.27), Vasiṣṭha names his ask (1.18
 
 **What happens:** Vasiṣṭha adds the rationale: Saṃvaraṇa's credentials (great fame, dharma-artha knowledge, noble mind) make him a fitting husband.
 
-**Word-by-word:** स हि राजा बृहत्कीर्तिर्धर्मर्थविदुदारधीः ("that king is of vast renown, knower of dharma and artha, of noble mind") · युक्तः संवरणो भर्ता दुहितुस्ते विहङ्गम ("Saṃvaraṇa is a fitting husband for your daughter, O Sky-farer").
+**Word-by-word:** स (nom. sg. m. of तद् — that) · हि (indecl. — for) · राजा (nom. sg. m. — king) · बृहत्कीर्तिः (nom. sg. m. — of vast renown) · धर्मार्थवित् (printed धर्मर्थविद्, read धर्मार्थवित्; nom. sg. m. — knower of dharma and artha) · उदारधीः (nom. sg. m. — of noble mind) · युक्तः (pp. nom. sg. m. of √युज् — fitting) · संवरणः (printed संवरणो, read संवरणः; nom. sg. m. — Saṃvaraṇa) · भर्ता (nom. sg. m. — husband) · दुहितुः (printed दुहितुस्, read दुहितुः; gen. sg. f. — of your daughter) · ते (gen. sg. of त्वम् — your) · विहङ्गम (voc. sg. m. — O Sky-farer)
 
 > $$[ B O R I \, C E \ 1 . 1 6 3 . 2 ]$$
 >
@@ -124,7 +124,7 @@ Sūrya answers the hymn with a boon (1.189.27), Vasiṣṭha names his ask (1.18
 
 **What happens:** The Sun's assent is pre-decided ("dādānīty eva niścitaḥ"); he greets Vasiṣṭha warmly.
 
-**Word-by-word:** इत्युक्तः स तदा तेन ददानीत्येव निश्चितः ("thus addressed, he then, resolved 'I shall give,' indeed") · प्रत्यभाषत तं विप्रं प्रतिनन्द्य दिवाकरः ("greeting that Brāhmaṇa warmly, the Maker of Day").
+**Word-by-word:** इति (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · स (nom. sg. m. of तद् — he) · तदा (indecl. — then) · तेन (instr. sg. m. of तद् — by him) · ददानि (imper. 1 sg. of √दा — I shall give) · इति (indecl. — thus) · एव (indecl. — indeed) · निश्चितः (pp. nom. sg. m. of नि + √चि — resolved) · प्रत्यभाषत (imperf. 3 sg. of प्रति + √भाष् — spoke in reply) · तं (printed तं, read तम्; acc. sg. m. of तद् — to that) · विप्रं (printed विप्रं, read विप्रम्; acc. sg. m. — Brāhmaṇa) · प्रतिनन्द्य (gerund of प्रति + √नन्द् — having greeted warmly) · दिवाकरः (nom. sg. m. — Maker of Day)
 
 > वरः संवरणो राज्ञां त्वमूषीणां वरो मुने। तपती योषितां श्रेष्ठा किमन्यत्रापवर्जनात् ॥ ३१ ॥
 
@@ -132,7 +132,7 @@ Sūrya answers the hymn with a boon (1.189.27), Vasiṣṭha names his ask (1.18
 
 **What happens:** The Sun's reply is a triadic superlative: foremost king, foremost sage, foremost woman — the match is self-evident.
 
-**Word-by-word:** वरः संवरणो राज्ञां त्वमूषीणां वरो मुने ("Saṃvaraṇa is foremost among kings; you are foremost among sages, O Muni") · तपती योषितां श्रेष्ठा किमन्यत्रापवर्जनात् ("Tapatī is foremost of women; what else but to give her away?").
+**Word-by-word:** वरः (nom. sg. m. — foremost) · संवरणः (printed संवरणो, read संवरणः; nom. sg. m. — Saṃvaraṇa) · राज्ञां (printed राज्ञां, read राज्ञाम्; gen. pl. m. — of kings) · त्वं (printed त्वं, read त्वम्; nom. sg. of त्वम् — you) · ऋषीणां (printed ऊषीणां, read ऋषीणाम्; gen. pl. m. — of sages) · वरः (nom. sg. m. — foremost) · मुने (voc. sg. m. — O Muni) · तपती (nom. sg. f. — Tapatī) · योषितां (printed योषितां, read योषिताम्; gen. pl. f. — of women) · श्रेष्ठा (nom. sg. f. — foremost) · किं (printed किं, read किम्; nom./acc. sg. n. of किम् — what) · अन्यत्र (indecl. — else) · अपवर्जनात् (abl. sg. n. — than giving away)
 
 > ततः सर्वानवद्याङ्गीं तपतीं तपनः स्वयम्। ददौ संवरणस्यार्थे वसिष्ठाय महात्मने ॥ ३२ ॥
 
@@ -140,7 +140,7 @@ Sūrya answers the hymn with a boon (1.189.27), Vasiṣṭha names his ask (1.18
 
 **What happens:** The Sun gives Tapatī to Vasiṣṭha (as proxy/mediator) for Saṃvaraṇa's sake — the bride is entrusted to the sage.
 
-**Word-by-word:** ततः सर्वानवद्याङ्गीं तपतीं तपनः स्वयम् ("then the wholly faultless-limbed Tapatī, Tapana himself") · ददौ संवरणस्यार्थे वसिष्ठाय महात्मने ("bestowed for Saṃvaraṇa's sake upon the great-souled Vasiṣṭha").
+**Word-by-word:** ततः (indecl. — then) · सर्वानवद्याङ्गीं (printed सर्वानवद्याङ्गीं, read सर्वानवद्याङ्गीम्; acc. sg. f. — wholly faultless-limbed) · तपतीं (printed तपतीं, read तपतीम्; acc. sg. f. — Tapatī) · तपनः (nom. sg. m. — Tapana) · स्वयं (printed स्वयं, read स्वयम्; indecl. — himself) · ददौ (perfect 3 sg. of √दा — bestowed) · संवरणस्य (gen. sg. m. — of Saṃvaraṇa) · अर्थे (loc. sg. m. — for the sake) · वसिष्ठाय (dat. sg. m. — upon Vasiṣṭha) · महात्मने (dat. sg. m. — great-souled)
 
 **Imagery, sound & craft:** The gift runs through a mediator — Sun → Vasiṣṭha → Saṃvaraṇa — making the sage both priest and proxy, a pattern the next block (1.189.37–38) will make explicit: Saṃvaraṇa obtains his wife "solely through Vasiṣṭha's spiritual power."
 
@@ -154,7 +154,7 @@ Vasiṣṭha receives Tapatī and returns to the waiting king (1.189.33–34); S
 
 **What happens:** Vasiṣṭha receives the maiden and departs, returning to the king.
 
-**Word-by-word:** प्रतिजग्राह तां कन्यां महर्षिस्तपतीं तदा ("the great seer received that maiden Tapatī then") · वसिष्ठोऽथ विसृष्टस्तु पुनरेवाजगाम ह ("Vasiṣṭha, taking leave, came back again").
+**Word-by-word:** प्रतिजग्राह (perfect 3 sg. of प्रति + √ग्रह् — received) · तां (printed तां, read ताम्; acc. sg. f. of तद् — that) · कन्यां (printed कन्यां, read कन्याम्; acc. sg. f. — maiden) · महर्षिः (nom. sg. m. — great seer) · तपतीं (printed तपतीं, read तपतीम्; acc. sg. f. — Tapatī) · तदा (indecl. — then) · वसिष्ठः (printed वसिष्ठो, read वसिष्ठः; nom. sg. m. — Vasiṣṭha) · अथ (indecl. — then) · विसृष्टः (printed विसृष्टस्, read विसृष्टः; pp. nom. sg. m. of वि + √सृज् — taking leave) · तु (indecl. — indeed) · पुनः (indecl. — once more) · एव (indecl. — indeed) · आजगाम (perfect 3 sg. of आ + √गम् — came back) · ह (indecl. — indeed)
 
 > यत्र विख्यातकीर्तिः स कुरूणामृषभोऽभवत्। स राजा मन्मथाविष्टस्तद्गतेनान्तरात्मना ॥ ३४ ॥
 
@@ -162,7 +162,7 @@ Vasiṣṭha receives Tapatī and returns to the waiting king (1.189.33–34); S
 
 **What happens:** The king is waiting, love-struck (Manmatha-possessed), his inner self fixed on Tapatī.
 
-**Word-by-word:** यत्र विख्यातकीर्तिः स कुरूणामृषभोऽभवत् ("where that bull of the Kurus of wide renown was") · स राजा मन्मथाविष्टस्तद्गतेनान्तरात्मना ("that king, possessed by Manmatha, with inner self fixed on her").
+**Word-by-word:** यत्र (indecl. — where) · विख्यातकीर्तिः (nom. sg. m. — of wide renown) · स (nom. sg. m. of तद् — that) · कुरूणां (printed कुरूणां, read कुरूणाम्; gen. pl. m. — of the Kurus) · ऋषभः (nom. sg. m. — bull) · अभवत् (imperf. 3 sg. of √भू — was waiting) · स (nom. sg. m. of तद् — that) · राजा (nom. sg. m. — king) · मन्मथाविष्टः (pp. nom. sg. m. of आ + √विश् — possessed by Manmatha) · तद्गतेन (instr. sg. m. — fixed upon her) · अन्तरात्मना (instr. sg. m. — inner self)
 
 > दषट्टा च देवकन्यां तां तपतीं चारुहासिनीम्। वसिष्ठेन सहायान्तीं संहृष्टोऽभ्यधिकं बभौ ॥ ३५ ॥
 
@@ -170,7 +170,7 @@ Vasiṣṭha receives Tapatī and returns to the waiting king (1.189.33–34); S
 
 **What happens:** Saṃvaraṇa beholds Tapatī arriving with Vasiṣṭha and shines with exceeding joy.
 
-**Word-by-word:** दषट्टा च देवकन्यां तां तपतीं चारुहासिनीम् ("beholding that divine maiden Tapatī, sweetly smiling") · वसिष्ठेन सहायान्तीं संहृष्टोऽभ्यधिकं बभौ ("arriving with Vasiṣṭha, he shone with exceeding joy").
+**Word-by-word:** दृष्ट्वा (printed दषट्टा, read दृष्ट्वा; gerund of √दृश् — beholding) · च (indecl. — and) · देवकन्यां (printed देवकन्यां, read देवकन्याम्; acc. sg. f. — divine maiden) · तां (printed तां, read ताम्; acc. sg. f. of तद् — that) · तपतीं (printed तपतीं, read तपतीम्; acc. sg. f. — Tapatī) · चारुहासिनीं (printed चारुहासिनीं, read चारुहासिनीम्; acc. sg. f. — sweetly smiling) · वसिष्ठेन (instr. sg. m. — with Vasiṣṭha) · सह (indecl. — together) · आयान्तीं (printed आयान्तीं, read आयान्तीम्; pres. part. acc. sg. f. of आ + √या — arriving) · संहृष्टः (printed संहृष्टो, read संहृष्टः; pp. nom. sg. m. of सम् + √हृष् — exceedingly joyful) · अभ्यधिकं (printed अभ्यधिकं, read अभ्यधिकम्; indecl. — exceedingly) · बभौ (perfect 3 sg. of √भू — shone)
 
 > रुरुचे साऽधिकं सुभ्रापतन्ती नभस्तलात्। सौदामिनीव विभ्रष्टा द्योतयन्ती दिशस्त्विषा ॥ ३६ ॥
 
@@ -178,7 +178,7 @@ Vasiṣṭha receives Tapatī and returns to the waiting king (1.189.33–34); S
 
 **What happens:** Tapatī's descent is a radiance event — she outshines herself coming down from heaven like lightning illuminating the quarters.
 
-**Word-by-word:** रुरुचे साऽधिकं सुभ्रापतन्ती नभस्तलात् ("she shone the more, fair-browed, descending from the vault of heaven") · सौदामिनीव विभ्रष्टा द्योतयन्ती दिशस्त्विषा ("like a flash of lightning darting down, illuminating the quarters with her radiance").
+**Word-by-word:** रुरुचे (perfect 3 sg. of √रुच् — shone) · सा (nom. sg. f. of तद् — she) · अधिकं (printed अधिकं, read अधिकम्; indecl. — all the more) · सुभ्रा (nom. sg. f. — fair-browed) · आपतन्ती (pres. part. nom. sg. f. of आ + √पत् — descending) · नभस्तलात् (abl. sg. n. — from the vault of heaven) · सौदामिनी (nom. sg. f. — flash of lightning) · इव (indecl. — like) · विभ्रष्टा (pp. nom. sg. f. of वि + √भ्रंश् — darting down) · द्योतयन्ती (pres. part. nom. sg. f. of √द्युत् — illuminating) · दिशः (printed दिशस्, read दिशः; acc. pl. f. — the quarters) · त्विषा (instr. sg. f. — with her radiance)
 
 **Imagery, sound & craft:** The simile of descending lightning (saudāminī) makes Tapatī's arrival a cosmic illumination — the Sun's daughter literally lighting up the quarters as she descends.
 
@@ -192,7 +192,7 @@ The twelve-night vow ends, Vasiṣṭha returns, and the marriage is solemnized 
 
 **What happens:** The king's arduous twelve-night vow (kṛcchra dvādaśa-rātra) completes; Vasiṣṭha arrives.
 
-**Word-by-word:** कृच्छ्राद्वादशरात्रे तु तस्य राज्ञः समाहिते ("when that arduous twelve-night vow of the king was completed") · आजगाम विशुद्द्धात्मा वसिष्ठो भगवानृषिः ("the pure-souled, illustrious sage Vasiṣṭha arrived").
+**Word-by-word:** कृच्छ्रात् (printed कृच्छ्राद्, read कृच्छ्रात्; abl. sg. n. — from the arduous vow) · द्वादशरात्रे (loc. sg. n. — at the twelve-night rite) · तु (indecl. — indeed) · तस्य (gen. sg. m. of तद् — of that) · राज्ञः (gen. sg. m. — king) · समाहिते (pp. loc. sg. n. of सम्-आ + √धा — completed) · आजगाम (perfect 3 sg. of आ + √गम् — arrived) · विशुद्धात्मा (printed विशुद्द्धात्मा, read विशुद्धात्मा; nom. sg. m. — pure-souled) · वसिष्ठः (printed वसिष्ठो, read वसिष्ठः; nom. sg. m. — Vasiṣṭha) · भगवान् (nom. sg. m. — illustrious) · ऋषिः (nom. sg. m. — sage)
 
 > तपसाऽऽराध्य वरदं देवं गोपतिमीश्वरम्। लेभे संवरणो भार्यां वसिष्ठस्यैव तेजसा ॥ ३८ ॥
 
@@ -200,7 +200,7 @@ The twelve-night vow ends, Vasiṣṭha returns, and the marriage is solemnized 
 
 **What happens:** The causal chain is made explicit: Saṃvaraṇa obtains his wife through austerity (propitiating Gopati) and through Vasiṣṭha's spiritual power (tejas) — the sage is the instrument.
 
-**Word-by-word:** तपसाऽऽराध्य वरदं देवं गोपतिमीश्वरम् ("having propitiated through austerity the boon-giving Lord, the God Gopati, the Lord") · लेभे संवरणो भार्यां वसिष्ठस्यैव तेजसा ("Saṃvaraṇa obtained his wife solely through Vasiṣṭha's spiritual power").
+**Word-by-word:** तपसा (instr. sg. n. — through austerity) · आराध्य (printed ऽऽराध्य, read आराध्य; gerund of आ + √राध् — having propitiated) · वरदं (printed वरदं, read वरदम्; acc. sg. m. — boon-giving) · देवं (printed देवं, read देवम्; acc. sg. m. — God) · गोपतिं (printed गोपतिं, read गोपतिम्; acc. sg. m. — Gopati) · ईश्वरं (printed ईश्वरं, read ईश्वरम्; acc. sg. m. — Lord) · लेभे (perfect 3 sg. of √लभ् — obtained) · संवरणः (printed संवरणो, read संवरणः; nom. sg. m. — Saṃvaraṇa) · भार्यां (printed भार्यां, read भार्याम्; acc. sg. f. — wife) · वसिष्ठस्य (gen. sg. m. — of Vasiṣṭha) · एव (indecl. — solely) · तेजसा (instr. sg. n. — through spiritual power)
 
 > ततस्तस्मिन्गिरिश्रेष्ठ देवगन्धर्वसेविते। जग्राह विधिवत्पाणिं तपत्याः स नर्षभः ॥ ३९ ॥
 
@@ -208,7 +208,7 @@ The twelve-night vow ends, Vasiṣṭha returns, and the marriage is solemnized 
 
 **What happens:** The marriage is solemnized on the mountain frequented by gods and Gandharvas; he takes her hand (pāṇi-grahaṇa) according to rite.
 
-**Word-by-word:** ततस्तस्मिन्गिरिश्रेष्ठ देवगन्धर्वसेविते ("then, upon that foremost mountain frequented by gods and Gandharvas") · जग्राह विधिवत्पाणिं तपत्याः स नर्षभः ("that bull among men duly took Tapatī's hand").
+**Word-by-word:** ततः (indecl. — then) · तस्मिन् (loc. sg. m. of तद् — upon that) · गिरिश्रेष्ठे (printed गिरिश्रेष्ठ, read गिरिश्रेष्ठे; loc. sg. m. — foremost of mountains) · देवगन्धर्वसेविते (loc. sg. m. — frequented by gods and Gandharvas) · जग्राह (perfect 3 sg. of √ग्रह् — took) · विधिवत् (indecl. — duly) · पाणिं (printed पाणिं, read पाणिम्; acc. sg. m. — hand) · तपत्याः (gen. sg. f. — of Tapatī) · स (nom. sg. m. of तद् — he) · नरर्षभः (printed नर्षभः, read नरर्षभः; nom. sg. m. — bull among men)
 
 > वसिष्ठेनाभ्यनुज्ञातस्तस्मिन्नेव धराधरे। सोऽकामयत राजर्षिर्विहर्तुं सह भार्यया ॥ ४० ॥
 
@@ -216,7 +216,7 @@ The twelve-night vow ends, Vasiṣṭha returns, and the marriage is solemnized 
 
 **What happens:** Vasiṣṭha permits; the royal seer (rājarṣi) desires to sport (vihar) with his wife on that same mountain.
 
-**Word-by-word:** वसिष्ठेनाभ्यनुज्ञातस्तस्मिन्नेव धराधरे ("permitted by Vasiṣṭha, on that very mountain") · सोऽकामयत राजर्षिर्विहर्तुं सह भार्यया ("that royal seer desired to sport with his wife").
+**Word-by-word:** वसिष्ठेन (instr. sg. m. — by Vasiṣṭha) · अभ्यनुज्ञातः (printed अभ्यनुज्ञातस्, read अभ्यनुज्ञातः; pp. nom. sg. m. of अभि + √ज्ञा — permitted) · तस्मिन् (loc. sg. m. of तद् — upon that) · एव (indecl. — very) · धराधरे (loc. sg. m. — mountain) · सः (printed सो, read सः; nom. sg. m. of तद् — that) · अकामयत (imperf. 3 sg. of √कम् — desired) · राजर्षिः (printed राजर्षिर्, read राजर्षिः; nom. sg. m. — royal seer) · विहर्तुं (printed विहर्तुं, read विहर्तुम्; infinitive of वि + √हृ — to sport) · सह (indecl. — with) · भार्यया (instr. sg. f. — wife)
 
 **Significance:** The block closes the marriage arc and opens the honeymoon arc — permission granted, desire voiced, the mountain as honeymoon site. The next block (1.189.41–57) will show the cost of that sport: twelve years of absence, drought, and return.
 

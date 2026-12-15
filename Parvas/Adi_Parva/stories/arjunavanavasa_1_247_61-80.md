@@ -18,7 +18,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** Then Subhadrā, Keśava’s dear sister, gave birth to the renowned Saubhadra, even as Paulomī bore Jayanta.
 
 **What happens:** Subhadrā is put into motion: “Then Subhadrā, Keśava’s dear sister, gave birth to the renowned Saubhadra, even as Paulomī bore Jayanta..”
-**Word-by-word:** ततः — then; from that · सुभद्रा — Subhadrā · सौभद्रं — Saubhadra; Abhimanyu · केशवस्य — Keśava; Kṛṣṇa (gen., sg., m.) · प्रिया — प्रियाल See under √ 1. प्री below (nom., sg., f.) · स्वसा। — sister (nom., sg., f.) · जयन्तमिव — √ जि (acc., nominal derivative, sg.) + like, in the same manner as (indecl.) · पौलोमी — relating to or treating of Pulomā (nom., sg., f.) · ख्यातिमन्तमजीजनत् — renowned (acc., sg., m.) + to generate, beget, produce, create, cause (perf., sg., active)
+**Word-by-word:** ततः (indecl. — Then) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · सौभद्रं (acc. sg. m. of सौभद्र — Saubhadra) · केशवस्य (gen. sg. m. of केशव — Keśava’s) · प्रिया (nom. sg. f. of प्रिया — dear) · स्वसा (nom. sg. f. of स्वसृ — sister) · जयन्तम् (acc. sg. m. of जयन्त — Jayanta) · इव (indecl. — even as) · पौलोमी (nom. sg. f. of पौलोमी — Paulomī) · ख्यातिमन्तम् (acc. sg. m. of ख्यातिमत् — the renowned) · अजीजनत् (aor. 3 sg. of √जन् (caus.) — bore)
 
 **Imagery, sound & craft:** Concrete detail carries it: “Then Subhadrā, Keśava’s dear sister, gave birth to the renowned Saubhadra, even as Paulomī bore Jayanta.” — birth is interpreted through omen, body and name.
 
@@ -33,7 +33,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** Long-armed, broad-chested, bull-eyed, subduer of foes—Subhadrā brought forth the hero Abhimanyu, bull among men.
 
 **What happens:** The point is not abstract—Subhadrā acts here: “Long-armed, broad-chested, bull-eyed, subduer of foes—Subhadrā brought forth the hero Abhimanyu, bull among men..”
-**Word-by-word:** दीर्घबाहुं — l° -armed (acc., sg., m.) · महोरस्कं — broad-chested (nom., sg., n.) · सुभद्रा — Subhadrā · सुषुवे — gave birth to · वीरमभिमन्युं — a man, a brave or eminent man, hero, chief , etc. etc (nom., sg., n.) + Abhimanyu (acc., sg., m.) · नर्षभम् — the navel (nom., sg., f.) + a bull (acc., sg., m.)
+**Word-by-word:** दीर्घबाहुं (acc. sg. m. of दीर्घबाहु — Long-armed) · महोरस्कं (acc. sg. m. of महोरस्क — broad-chested) · वृषभाक्षम् (acc. sg. m. of वृषभाक्ष — bull-eyed) · अरिन्दमम् (acc. sg. m. of अरिन्दम — subduer of foes) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · सुषुवे (perf. 3 sg. middle of √सू — brought forth) · वीरम् (acc. sg. m. of वीर — the hero) · अभिमन्युं (acc. sg. m. of अभिमन्यु — Abhimanyu) · नर्षभम् (nom. sg. m. of नृषभ — bull among men)
 
 **Imagery, sound & craft:** The sense-field is sharply physical: “Long-armed, broad-chested, bull-eyed, subduer of foes—Subhadrā brought forth the hero Abhimanyu, bull among men.” — the exchange itself is the action.
 
@@ -48,7 +48,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** Because he was fearless and full of fiery spirit, they named that crusher of enemies, Arjuna’s son, Abhimanyu, foremost of men.
 
 **What happens:** The line makes Arjuna concrete: “Because he was fearless and full of fiery spirit, they named that crusher of enemies, Arjuna’s….”
-**Word-by-word:** अभीश्च — fearless (nom., sg., m.) + and (indecl.) · अभिमन्युरिति — Abhimanyu (nom., sg., m.) + इत्यै॑ See √ इ above (indecl.) · प्राहुरार्जुनिं — 2. प्राति , to fill (nom., sg., f.) + coition (perf., pl., active) + a descendant of Arjuna (acc., sg., m.) · पुरुषर्षभम् — = -पुंगव (acc., sg., m.)
+**Word-by-word:** अभीः (nom. sg. m. of अभी — fearless) · च (indecl. — and) · मन्युमान् (nom. sg. m. of मन्युमत् — full of fiery spirit) · च (indecl. — and) · एव (indecl. — indeed) · ततः (indecl. — because of that) · तम् (acc. sg. m. of तद् — that) · अरिमर्दनम् (acc. sg. m. of अरिमर्दन — crusher of enemies) · अभिमन्युः (nom. sg. m. of अभिमन्यु — Abhimanyu) · इति (indecl. — thus) · प्राहुः (perf. 3 pl. of √अह् — they named) · आर्जुनिम् (acc. sg. m. of आर्जुनि — Arjuna’s son) · पुरुषर्षभम् (acc. sg. m. of पुरुषर्षभ — foremost of men)
 
 **Imagery, sound & craft:** The line works through touch and scale: “Because he was fearless and full of fiery spirit, they named that crusher of enemies, Arjuna’s…”; birth is interpreted through omen, body and name.
 
@@ -63,7 +63,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** That supreme chariot-warrior was born to the Sātvata princess from Dhanañjaya like sacrificial fire churned forth at a rite from a _śamī_ -born fire-drill.
 
 **What happens:** The range turns on this move by Arjuna: “That supreme chariot-warrior was born to the Sātvata princess from Dhanañjaya like sacrificial fire churned forth….”
-**Word-by-word:** स — he · मखे — jocund, cheerful, sprightly, vigorous, active, restless (acc., du., f.) · निर्मथनेनेव — rubbing, churning, making butter, lighting a fire by rubbing two pieces of wood together or… (voc., du., n.) + otherwise (indecl.)
+**Word-by-word:** स (nom. sg. m. of तद् — That) · सात्वत्याम् (loc. sg. f. of सात्वती — to the Sātvata princess) · अतिरथः (nom. sg. m. of अतिरथ — supreme chariot-warrior) · संबभूव (perf. 3 sg. of सम् + √भू — was born) · धनञ्चयात् (abl. sg. m. of धनञ्जय — from Dhanañjaya) · मखे (loc. sg. m. of मख — at a rite) · निर्मथनेन (instr. sg. n. of निर्मथन — churned forth) · इव (indecl. — like) · शमीगर्भात् (abl. sg. m. of शमीगर्भ — from a śamī-born fire-drill) · हुताशनः (nom. sg. m. of हुताशन — sacrificial fire)
 
 **Imagery, sound & craft:** Sound and motion dominate: “That supreme chariot-warrior was born to the Sātvata princess from Dhanañjaya like sacrificial fire churned forth…” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -78,7 +78,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** At his birth, the majestic son of Kuntī, Yudhiṣṭhira, bestowed ten thousand cows and gold _niṣkas_ upon the twice-born, O Bhārata.
 
 **What happens:** What changes belongs to Kuntī: “At his birth, the majestic son of Kuntī, Yudhiṣṭhira, bestowed ten thousand cows and gold _niṣkas_….”
-**Word-by-word:** यस्मिञ्चाते — who, which, what, whichever, whatever, that, etc. etc (loc., sg., n.) + and (indecl.) + mf. the frame of a door, and (dat., sg., m.) · महातेजाः — of great radiance (voc., pl., m.) · कुन्तीपुत्रो — Kuntī (nom., sg., f.) + son (nom., sg., m.) · युधिष्ठिरः। — Yudhiṣṭhira · अयुतं — ten thousand; countless (nom., sg., n.) · गा — the soft guttural having the sound g in give (nom., sg., f.) · द्विजातिभ्यः — twice-born caste (dat., pl., m.) · भारत — O Bhārata
+**Word-by-word:** यस्मिन् (loc. sg. m. of यद् — when) · जाते (printed चाते, read जाते; pp. loc. sg. m. of √जन — he was born) · महातेजाः (nom. sg. m. of महातेजस् — the majestic) · कुन्तीपुत्रः (nom. sg. m. of कुन्तीपुत्र — the son of Kuntī) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · अयुतं (acc. sg. n. of अयुत — ten thousand) · गाः (acc. pl. f. of गो — cows) · द्विजातिभ्यः (dat. pl. m. of द्विजाति — upon the twice-born) · प्रादात् (aor. 3 sg. of प्र + √दा — bestowed) · निष्कांश् (acc. pl. m. of निष्क — gold niṣkas) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** The image is material rather than ornamental: “At his birth, the majestic son of Kuntī, Yudhiṣṭhira, bestowed ten thousand cows and gold _niṣkas_…”; objects are counted before feelings are named.
 
@@ -93,7 +93,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** From infancy he was dear to Vāsudeva and to all his fathers, even as the moon is dear to all creatures.
 
 **What happens:** Here the narrator narrows to Kṛṣṇa: “From infancy he was dear to Vāsudeva and to all his fathers, even as the moon….”
-**Word-by-word:** दयितो — cherished, beloved, dear (nom., nominal derivative, participle) · वासुदेवस्य — Vāsudeva; Kṛṣṇa (gen., sg., m.) · बाल्यात्प्रभृति — बा॑ल्य or बाल्य᳠ , n. boyhood, childhood, infancy (nominal derivative, sg., n.) + bringing forward, offering (indecl.) · चाभवत्। — and (voc., pl., m.) + mf n. being, present, etc. etc (nom., nominal derivative, sg.) · पितृणां — of fathers/ancestors · चैव — and indeed · सर्वेषां — of all · प्रजानामिव — subjects/offspring (gen., pl., f.) + like, in the same manner as (indecl.) · चन्द्रमाः — moon
+**Word-by-word:** दयितः (nom. sg. m. of दयित — dear) · वासुदेवस्य (gen. sg. m. of वासुदेव — to Vāsudeva) · बाल्यात् (abl. sg. n. of बाल्य — from infancy) · प्रभृति (indecl. — from) · च (indecl. — and) · अभवत् (imperf. 3 sg. of √भू — was) · पितृणां (gen. pl. m. of पितृ — his fathers) · च (indecl. — and) · एव (indecl. — also) · सर्वेषां (gen. pl. m. of सर्व — all) · प्रजानाम् (gen. pl. f. of प्रजा — creatures) · इव (indecl. — even as) · चन्द्रमाः (nom. sg. m. of चन्द्रमस् — the moon)
 
 **Imagery, sound & craft:** The visible field is organized by contrast: “From infancy he was dear to Vāsudeva and to all his fathers, even as the moon…” — violence is rendered as motion, sound and fluid.
 
@@ -108,7 +108,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** From his very birth Kṛṣṇa performed his auspicious rites, and the boy waxed in stature like the moon in the bright fortnight.
 
 **What happens:** The action begins with Kṛṣṇa: “From his very birth Kṛṣṇa performed his auspicious rites, and the boy waxed in stature like….”
-**Word-by-word:** जन्मप्रभृति — ever since birth (indecl.) · कृष्णश्च — and Kṛṣṇa · चक्रे — discus/wheel · तस्य — of him; its · क्रियाः — doing, performing, performance, occupation with , business, act, action, undertaking… (voc., pl., f.) · स — he · चापि — and also · ववृधे — trans. , to increase, augment, strengthen, cause to prosper or thrive (pres., sg., middle) · शुक्कुपक्षे — to shine, flame, gleam, glow, burn (voc., sg., m.) + to sound, make any noise, cry out, moan, cry , coo, hum etc., : 1. क॑वते , to move… (voc., sg., f.) + a wing, pinion , etc. etc (acc., du., f.) · यथा — as; how · शशी — moon
+**Word-by-word:** जन्मप्रभृति (indecl. — From his very birth) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · च (indecl. — and) · चक्रे (perf. 3 sg. middle of √कृ — performed) · तस्य (gen. sg. m. of तद् — his) · क्रियाः (acc. pl. f. of क्रिया — rites) · शुभाः (acc. pl. f. of शुभा — auspicious) · स (nom. sg. m. of तद् — and the boy) · च (indecl. — and) · अपि (indecl. — too) · ववृधे (perf. 3 sg. middle of √वृध् — waxed in stature) · बालः (nom. sg. m. of बाल — the boy) · शुक्लपक्षे (loc. sg. m. of शुक्लपक्ष — in the bright fortnight) · यथा (indecl. — like) · शशी (nom. sg. m. of शशिन् — the moon)
 
 **Imagery, sound & craft:** The verse measures the scene bodily: “From his very birth Kṛṣṇa performed his auspicious rites, and the boy waxed in stature like…” — birth is interpreted through omen, body and name.
 
@@ -123,7 +123,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** The foe-subduing knower of the Veda learned from Arjuna the entire four-footed, tenfold science of archery, both divine and human.
 
 **What happens:** The field of choices tightens around Arjuna: “The foe-subduing knower of the Veda learned from Arjuna the entire four-footed, tenfold science of archery….”
-**Word-by-word:** चतुष्पादं — quadruped, m. a quadruped, n. quadrupeds , animals (acc., sg., n.) · दशविधं — of 10 kinds, tenfold (nom., sg., n.) · अर्जुनाद्वेद — Arjuna (sg., m.) + Veda; knowledge (voc., sg., m.) · वेदज्ञः — knowing the Veda (nom., sg., m.) · सकलं — having a soft or low sound (nom., sg., n.) · दिव्यमानुषम् — ‘ d° man’, demi-god (acc., sg., m.)
+**Word-by-word:** चतुष्पादं (acc. sg. m. of चतुष्पाद — four-footed) · दशविधं (acc. sg. m. of दशविध — tenfold) · धनुर्वेदम् (acc. sg. m. of धनुर्वेद — science of archery) · अरिन्दमः (nom. sg. m. of अरिन्दम — foe-subduing) · अर्जुनात् (abl. sg. m. of अर्जुन — from Arjuna) · वेद (perf. 3 sg. of √विद् — learned) · वेदज्ञः (nom. sg. m. of वेदज्ञ — knower of the Veda) · सकलं (acc. sg. m. of सकल — the entire) · दिव्यमानुषम् (acc. sg. m. of दिव्यमानुष — divine and human)
 
 **Imagery, sound & craft:** The image turns quantity into pressure: “The foe-subduing knower of the Veda learned from Arjuna the entire four-footed, tenfold science of archery…”; arrows make architecture as readily as wounds.
 
@@ -138,7 +138,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** In the specialized sciences of missiles, in grace of form, and in every martial action, the mighty father instructed him in all refinements.
 
 **What happens:** The verse tracks the destruction through consequence: “In the specialized sciences of missiles, in grace of form, and in every martial action, the….”
-**Word-by-word:** विज्ञानेष्वपि — the act of distinguishing or discerning, understanding, comprehending, recognizing… (loc., pl., m.) + also; even (indecl.) · चाख्ाणां — and (nom., sg., f.) + a fountain, well, & (gen., pl., f.) · सौष्ठवे — excellence, superior goodness or beauty, extreme skilfulness, cleverness (voc., du., n.) · च — and · महाबलः। — greatly strong · क्रियास्वपि — doing, performing, performance, occupation with , business, act, action, undertaking… (loc., pl., f.) + also; even (indecl.) · सर्वासु — in all · विशेषानभ्यशिक्षयत् — distinction, difference between (acc., pl., m.) + fearless (nom., sg., f.) + to learn, acquire knowledge, study, practise, learn from , etc. etc (sg., active)
+**Word-by-word:** विज्ञानेषु (loc. pl. n. of विज्ञान — In the sciences) · अपि (indecl. — also) · च (indecl. — and) · अस्त्राणां (printed ख्ाणां, read अस्त्राणां; gen. pl. n. of अस्त्र — of missiles) · सौष्ठवे (loc. sg. n. of सौष्ठव — in grace of form) · च (indecl. — and) · महाबलः (nom. sg. m. of महाबल — the mighty father) · क्रियासु (loc. pl. f. of क्रिया — in actions) · अपि (indecl. — also) · च (indecl. — and) · सर्वासु (loc. pl. f. of सर्व — every) · विशेषान् (acc. pl. m. of विशेष — refinements) · अभ्यशिक्षयत् (imperf. 3 sg. of अभि + √शिक्ष् (caus.) — instructed)
 
 **Imagery, sound & craft:** Here the physical detail is diagnostic: “In the specialized sciences of missiles, in grace of form, and in every martial action, the…” — violence is rendered as motion, sound and fluid.
 
@@ -153,7 +153,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** In both scriptural mastery and practical execution he made him equal to himself; and Dhanañjaya rejoiced as he gazed upon his son Saubhadra.
 
 **What happens:** A small but decisive motion belongs to Arjuna: “In both scriptural mastery and practical execution he made him equal to himself.”
-**Word-by-word:** आगमे — arrival; scripture (acc., du., f.) · च — and · प्रयोगे — coming to a meal (acc., du., f.) · चक्रे — discus/wheel · तुतोष — was pleased · पुत्रं — son · सौभद्रं — Saubhadra; Abhimanyu · प्रेक्षमाणो — 2. प्राति , to fill (nom., sg., f.) + looking at, surveying (nom., nominal derivative, sg.) · धनञ्जयः — Dhanañjaya; Arjuna (nom., sg., m.)
+**Word-by-word:** आगमे (loc. sg. m. of आगम — In scriptural mastery) · च (indecl. — and) · प्रयोगे (loc. sg. m. of प्रयोग — in practical execution) · च (indecl. — and) · चक्रे (perf. 3 sg. middle of √कृ — made) · तुल्यम् (acc. sg. m. of तुल्य — equal) · इव (indecl. — as it were) · आत्मना (instr. sg. m. of आत्मन् — to himself) · तुतोष (perf. 3 sg. of √तुष् — rejoiced) · पुत्रं (acc. sg. m. of पुत्र — son) · सौभद्रं (acc. sg. m. of सौभद्र — Saubhadra) · प्रेक्षमाणः (pres. part. middle nom. sg. m. of प्र + √ईक्ष् — as he gazed upon) · धनञ्जयः (nom. sg. m. of धनञ्जय — Dhanañjaya)
 
 **Imagery, sound & craft:** The surface detail carries the stakes: “In both scriptural mastery and practical execution he made him equal to himself” — affection is staged in touch and recognition.
 
@@ -168,7 +168,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** Endowed with every perfection of frame, marked with all auspicious signs, unassailable, bull-shouldered, fierce as an open-mouthed serpent,
 
 **What happens:** The scene advances as the forest speaks or acts: “Endowed with every perfection of frame, marked with all auspicious signs, unassailable, bull-shouldered, fierce as an….”
-**Word-by-word:** सर्वलक्षणलक्षितम्। — ‘characterized by all marks’, of Śiva (acc., sg., m.) · दुर्धर्षमूषभस्कन्धं — d° to be assaulted or laid hold of, inviolable, inaccessible, unconquerable, dangerous… (voc., sg., n.) + f . a rat, mouse (voc., sg., m.) + aspirate of ब (voc., sg., n.) + the shoulder, upper part of the back or region from the neck to the shoulder-joint , etc. etc (acc., sg., m.) · व्यात्ताननमिवोरगम् — open-mouthed (nom., sg., n.) + like, in the same manner as (indecl.) + a serpent, snake (acc., sg., m.)
+**Word-by-word:** सर्वसंहननोपेतं (acc. sg. m. of सर्वसंहननोपेत — endowed with every perfection of frame) · सर्वलक्षणलक्षितम् (acc. sg. m. of सर्वलक्षणलक्षित — marked with all auspicious signs) · दुर्धर्षम् (acc. sg. m. of दुर्धर्ष — unassailable) · वृषभस्कन्धं (printed दुर्धर्षमूषभस्कन्धं, read वृषभस्कन्धं; acc. sg. m. of वृषभस्कन्ध — bull-shouldered) · इव (indecl. — as) · व्यात्ताननम् (acc. sg. m. of व्यात्तानन — open-mouthed) · उरगम् (acc. sg. m. of उरग — serpent)
 
 **Imagery, sound & craft:** Motion gives the picture its force: “Endowed with every perfection of frame, marked with all auspicious signs, unassailable, bull-shouldered, fierce as an…”; the forest is presented as living inventory, not backdrop.
 
@@ -183,7 +183,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** proud as a lion, a mighty bowman, striding like a rutting elephant, deep-voiced as thunder-drums, with a face like the full moon,
 
 **What happens:** The register shifts through the forest: “proud as a lion, a mighty bowman, striding like a rutting elephant, deep-voiced as thunder-drums, with….”
-**Word-by-word:** सिंहदर्प — having a lion's pride (voc., sg., n.) · महेष्वासं — a gr° archer (acc., sg., m.) · मेघदुन्दुभिनिर्घोषं — roaring as a cl° or a kettle-drum (nom., sg., n.)
+**Word-by-word:** सिंहदर्पं (acc. sg. m. of सिंहदर्प — proud as a lion) · महेष्वासं (acc. sg. m. of महेष्वास — a mighty bowman) · मत्तमातङ्गविक्रमम् (acc. sg. m. of मत्तमातङ्गविक्रम — striding like a rutting elephant) · मेघदुन्दुभिनिर्घोषं (acc. sg. m. of मेघदुन्दुभिनिर्घोष — deep-voiced as thunder-drums) · पूर्णचन्द्रनिभाननम् (acc. sg. m. of पूर्णचन्द्रनिभानन — with a face like the full moon)
 
 **Imagery, sound & craft:** The scene is built from countable things: “proud as a lion, a mighty bowman, striding like a rutting elephant, deep-voiced as thunder-drums, with…” — the forest is presented as living inventory, not backdrop.
 
@@ -198,7 +198,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** equal to Kṛṣṇa in valor, energy, beauty, and stature—thus did Bībhatsu behold his son, even as Maghavan beholds Arjuna himself.
 
 **What happens:** The argument is carried by Kṛṣṇa: “equal to Kṛṣṇa in valor, energy, beauty, and stature—thus did Bībhatsu behold his son, even as….”
-**Word-by-word:** कृष्णस्य — of Kṛṣṇa · शौर्ये — heroism, valour, prowess, might, etc. etc (voc., du., n.) · वीये — to go, approach (sg., passive, middle) · रूपे — any outward appearance or phenomenon or colour , form, shape, figure, etc. etc (acc., du., f.) · ददर्श — saw · पुत्रं — son · बीभत्सुर्मघवानिव — Bībhatsu like Maghavan/Indra · तं — him; it · यथा — as; how
+**Word-by-word:** कृष्णस्य (gen. sg. m. of कृष्ण — to Kṛṣṇa) · सदृशं (printed सद्दशं, read सदृशं; acc. sg. m. of सदृश — equal) · शौर्ये (loc. sg. n. of शौर्य — in valor) · वीर्ये (printed वीये, read वीर्ये; loc. sg. n. of वीर्य — energy) · रूपे (loc. sg. n. of रूप — beauty) · तथा (indecl. — and) · आकृतौ (loc. sg. f. of आकृति — stature) · ददर्श (perf. 3 sg. of √दृश् — beheld) · पुत्रं (acc. sg. m. of पुत्र — son) · बीभत्सुः (nom. sg. m. of बीभत्सु — Bībhatsu) · मघवान् (nom. sg. m. of मघवन् — Maghavan) · इव (indecl. — even as) · तं (acc. sg. m. of तद् — him) · यथा (indecl. — thus)
 
 **Imagery, sound & craft:** The verse gives the object a history: “equal to Kṛṣṇa in valor, energy, beauty, and stature—thus did Bībhatsu behold his son, even as…” — the exchange itself is the action.
 
@@ -213,7 +213,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** Pāñcālī too, of auspicious marks, obtained from her five husbands five heroic sons, noble as five mountains:
 
 **What happens:** The scene does not pause; Draupadī moves: “Pāñcālī too, of auspicious marks, obtained from her five husbands five heroic sons, noble as five….”
-**Word-by-word:** तु — but (indecl.) · पञ्चभ्यः — five, etc. etc (dat., pl.) · पतिभ्यः — a master, owner, possessor, lord, ruler, sovereign, etc. etc (dat., pl., f.) · लेभे — to take, seize, catch (pres., sg., middle) · पञ्च — five · सुतान्वीरा्रेष्ठान्पञ्चाचलानिव — son/daughter (acc., nominal derivative, participle) + a Śruti (nom., sg., f.) + for अरिन् below (gen., sg., m.) + the aspirate of the preceding consonant (acc., pl., m.) + mf n. spread out (nom., sg., f.) + mf n. not moving, immovable (acc., pl., n.) + the 3rd semivowel (indecl.)
+**Word-by-word:** पाञ्चाली (nom. sg. f. of पाञ्चाली — Pāñcālī) · अपि (indecl. — too) · तु (indecl. — but) · पञ्चभ्यः (dat. pl. of पञ्चन् — from her five) · पतिभ्यः (dat. pl. m. of पति — husbands) · शुभलक्षणा (nom. sg. f. of शुभलक्षणा — of auspicious marks) · लेभे (perf. 3 sg. middle of √लभ् — obtained) · पञ्च (indecl. — five) · सुतान् (acc. pl. m. of सुत — sons) · वीरान् (acc. pl. m. of वीर — heroic) · श्रेष्ठान् (printed वीरा्रेष्ठान्, read श्रेष्ठान्; acc. pl. m. of श्रेष्ठ — noble) · पञ्च (indecl. — five) · अचलान् (acc. pl. m. of अचल — mountains) · इव (indecl. — as)
 
 **Imagery, sound & craft:** The image keeps its cost in sight: “Pāñcālī too, of auspicious marks, obtained from her five husbands five heroic sons, noble as five…”; geography is converted into a weapon and back into debris.
 
@@ -228,7 +228,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** Prativindhya from Yudhiṣṭhira, Sutasoma from Vṛkodara, Śrutakarman from Arjuna, and Śatānīka, son of Nakula,
 
 **What happens:** The record fixes Yudhiṣṭhira at this point: “Prativindhya from Yudhiṣṭhira, Sutasoma from Vṛkodara, Śrutakarman from Arjuna, and Śatānīka, son of Nakula.”
-**Word-by-word:** सुतसोमं — one who has extracted the S° , offerer of a S° libation (nom., sg., n.) · वृकोदरात्। — ‘wolf-bellied’, of Bhīma (sg., m.) · च — and · नाकुलिम् — descendant of Nakula of Śatânīka (acc., sg., m.)
+**Word-by-word:** युधिष्ठिरात् (abl. sg. m. of युधिष्ठिर — from Yudhiṣṭhira) · प्रतिविन्ध्यं (acc. sg. m. of प्रतिविन्ध्य — Prativindhya) · सुतसोमं (acc. sg. m. of सुतसोम — Sutasoma) · वृकोदरात् (abl. sg. m. of वृकोदर — from Vṛkodara) · अर्जुनात् (abl. sg. m. of अर्जुन — from Arjuna) · श्रुतकर्माणं (acc. sg. m. of श्रुतकर्मन् — Śrutakarman) · शतानीकं (acc. sg. m. of शतानीक — Śatānīka) · च (indecl. — and) · नाकुलिम् (acc. sg. m. of नाकुलि — son of Nakula)
 
 **Imagery, sound & craft:** The detail is chosen for position as much as beauty: “Prativindhya from Yudhiṣṭhira, Sutasoma from Vṛkodara, Śrutakarman from Arjuna, and Śatānīka, son of Nakula” — the exchange itself is the action.
 
@@ -243,7 +243,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** and Śrutasena from Sahadeva—these five great chariot-warriors did Pāñcālī bring forth, even as Aditi bore the Ādityas.
 
 **What happens:** The step belongs to Draupadī, not to fate alone: “and Śrutasena from Sahadeva—these five great chariot-warriors did Pāñcālī bring forth, even as Aditi bore the….”
-**Word-by-word:** महारथान्। — a gr° chariot (acc., pl., m.) · सुषुवे — gave birth to · वीरानादित्यानदितिर्यथा — a man, a brave or eminent man, hero, chief , etc. etc (acc., pl., m.) + belonging to or coming from Aditi (acc., pl., m.) + having nothing to give, destitution (nom., sg., f.) + in which manner or way, according as, as, like , etc. etc (indecl.)
+**Word-by-word:** सहदेवात् (abl. sg. m. of सहदेव — from Sahadeva) · श्रुतसेनम् (acc. sg. m. of श्रुतसेन — Śrutasena) · एतान् (acc. pl. m. of एतद् — these) · पञ्च (indecl. — five) · महारथान् (acc. pl. m. of महारथ — great chariot-warriors) · पाञ्चाली (nom. sg. f. of पाञ्चाली — Pāñcālī) · सुषुवे (perf. 3 sg. middle of √सू — brought forth) · वीरान् (acc. pl. m. of वीर — heroic) · आदित्यान् (acc. pl. m. of आदित्य — the Ādityas) · यथा (indecl. — even as) · अदितिः (nom. sg. f. of अदिति — Aditi)
 
 **Imagery, sound & craft:** The verse makes a body or element speak: “and Śrutasena from Sahadeva—these five great chariot-warriors did Pāñcālī bring forth, even as Aditi bore the…” — wheels and speed organize the field of action.
 
@@ -258,7 +258,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** In accordance with the scriptures, the brahmins said to Yudhiṣṭhira concerning him: “In enduring the blows of foes, this child shall be a match for Mount Vindhya—Prativindhya.”
 
 **What happens:** A relation is redrawn by Yudhiṣṭhira: “In enduring the blows of foes, this child shall be a match for Mount Vindhya—Prativindhya..”
-**Word-by-word:** शास्तः — a chastiser, punisher (voc., sg., m.) · प्रतिविन्ध्यं — of a king who ruled over a particular part of the Vindhya mountains (acc., sg., m.) · तमूचुर्विप्रा — he f. she n. it, that, this , etc (acc., sg., m.) + to be accustomed (pres., pl., active) + Brahmin; sage (nom., sg., f.) · युधिष्ठिरम्। — Yudhiṣṭhira (acc., sg., m.) · प्रतिविन्ध्यो — of a king who ruled over a particular part of the Vindhya mountains (nom., sg., m.)
+**Word-by-word:** शास्त्रतः (printed शास्तः, read शास्त्रतः; indecl. — In accordance with the scriptures) · प्रतिविन्ध्यं (acc. sg. m. of प्रतिविन्ध्य — Prativindhya) · तं (acc. sg. m. of तद् — him) · ऊचुः (printed ऊचुर्, read ऊचुः; perf. 3 pl. of √वच् — said) · विप्राः (printed विप्रा, read विप्राः; nom. pl. m. of विप्र — the brahmins) · युधिष्ठिरम् (acc. sg. m. of युधिष्ठिर — to Yudhiṣṭhira) · परप्रहरणज्ञाने (loc. sg. n. of परप्रहरणज्ञान — in enduring the blows of foes) · प्रतिविन्ध्यः (nom. sg. m. of प्रतिविन्ध्य — Prativindhya) · भवति (pres. 3 sg. of √भू — shall be) · अयं (nom. sg. m. of इदम् — this child)
 
 **Imagery, sound & craft:** The sensory frame is directional: “In enduring the blows of foes, this child shall be a match for Mount Vindhya—Prativindhya.” — ritual speech and material carry the argument.
 
@@ -273,7 +273,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** When a thousand Soma-offerings had been pressed, she bore from Bhīmasena the mighty bowman Sutasoma, radiant as the sun and moon.
 
 **What happens:** The pressure becomes visible through Subhadrā: “When a thousand Soma-offerings had been pressed, she bore from Bhīmasena the mighty bowman Sutasoma, radiant….”
-**Word-by-word:** सुतेसोमसहस्रे — son/daughter (nom., nominal derivative, participle) + not Soma juice (voc., sg., n.) + thousand (acc., du., f.) · तु — but (indecl.) · सोमार्कसमतेजसम्। — Soma; Moon (voc., sg., n.) + belonging or relating to the sun (voc., sg., n.) + any, every (voc., sg., n.) + radiance; energy (acc., sg., m.) · सुतसोमं — one who has extracted the S° , offerer of a S° libation (nom., sg., n.) · महेष्वासं — a gr° archer (acc., sg., m.) · सुषुवे — gave birth to · भीमसेनतः — ‘having a formidable army’, of a Deva-gandharva (indecl.)
+**Word-by-word:** सुते (pp. loc. sg. m. of √सु — had been pressed) · सोमसहस्रे (loc. sg. m. of सोमसहस्र — a thousand Soma-offerings) · तु (indecl. — but) · सोमार्कसमतेजसं (acc. sg. m. of सोमार्कसमतेजस् — radiant as the sun and moon) · सुतसोमं (acc. sg. m. of सुतसोम — Sutasoma) · महेष्वासं (acc. sg. m. of महेष्वास — the mighty bowman) · सुषुवे (perf. 3 sg. middle of √सू — she bore) · भीमसेनतः (abl. sg. m. of भीमसेन — from Bhīmasena)
 
 **Imagery, sound & craft:** The picture depends on adjacency: “When a thousand Soma-offerings had been pressed, she bore from Bhīmasena the mighty bowman Sutasoma, radiant…” — arrows make architecture as readily as wounds.
 
@@ -288,7 +288,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** Born to the diadem-decked Arjuna after he had returned from performing famed and mighty deeds, that son became known as Śrutakarman.
 
 **What happens:** The episode’s logic requires this from Arjuna: “Born to the diadem-decked Arjuna after he had returned from performing famed and mighty deeds, that….”
-**Word-by-word:** श्रुतं — heard, listened to, heard about or of, taught, mentioned, orally transmitted or… (nom., nominal derivative, participle) · कर्म — action/rite (nom., sg., n.) · महत्कृत्वा — great large, big, huge, ample, extensive, long, abundant, numerous, considerable… (voc., sg., m.) + mf n. causing, effecting (nom., sg., m.) · निवृत्तेन — turned back; ceased (instr., sg., m.) · किरीटिना। — by the crowned one · जातः — born, brought into existence by , engendered by , etc (nom., nominal derivative, participle) · श्रुतकर्मा — of a son of Saha-deva (nom., sg., m.)
+**Word-by-word:** श्रुतं (acc. sg. n. of श्रुत — famed) · कर्म (acc. sg. n. of कर्मन् — deeds) · महत् (acc. sg. n. of महत् — mighty) · कृत्वा (gerund of √कृ — after performing) · निवृत्तेन (pp. instr. sg. m. of नि + √वृत् — returned) · किरीटिना (instr. sg. m. of किरीटिन् — by the diadem-decked Arjuna) · जातः (pp. nom. sg. m. of √जन् — Born) · पुत्रः (nom. sg. m. of पुत्र — son) · तथा (indecl. — thus) · इति (indecl. — so) · एवं (indecl. — in this way) · श्रुतकर्मा (nom. sg. m. of श्रुतकर्मन् — Śrutakarman) · ततः (indecl. — thereafter) · अभवत् (imperf. 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** The image is both instrument and threat: “Born to the diadem-decked Arjuna after he had returned from performing famed and mighty deeds, that…” — birth is interpreted through omen, body and name.
 
@@ -303,7 +303,7 @@ Subhadrā bears Saubhadra/Abhimanyu, long-armed and fiery-spirited; his name is 
 **Translation:** And Nakula named his fame-enhancing son Śatānīka after the high-souled royal sage of the Kuru lineage.
 
 **What happens:** A boundary is crossed by Subhadrā: “And Nakula named his fame-enhancing son Śatānīka after the high-souled royal sage of the Kuru lineage..”
-**Word-by-word:** राजर्षेः — royal sage (gen., sg., m.) · कौरव्यस्य — Kuru , descendant of Kuru (gen., sg., m.) · महात्मनः। — high-souled · चक्रे — discus/wheel · पुत्रं — son · नकुलः — of a colour (nom., sg., m.) · कीर्तिवर्धनम् — mention, making mention of, speech, report (m.) + the act of cutting or cutting off (nom., sg., n.)
+**Word-by-word:** शतानीकस्य (gen. sg. m. of शतानीक — Śatānīka) · राजर्षेः (gen. sg. m. of राजर्षि — royal sage) · कौरव्यस्य (gen. sg. m. of कौरव्य — of the Kuru lineage) · महात्मनः (gen. sg. m. of महात्मन् — high-souled) · चक्रे (perf. 3 sg. middle of √कृ — named) · पुत्रं (acc. sg. m. of पुत्र — son) · सनामानं (acc. sg. m. of सनामन् — of the same name) · नकुलः (nom. sg. m. of नकुल — Nakula) · कीर्तिवर्धनम् (acc. sg. m. of कीर्तिवर्धन — fame-enhancing)
 
 **Imagery, sound & craft:** The verse holds an object long enough to interpret it: “And Nakula named his fame-enhancing son Śatānīka after the high-souled royal sage of the Kuru lineage.” — birth is interpreted through omen, body and name.
 

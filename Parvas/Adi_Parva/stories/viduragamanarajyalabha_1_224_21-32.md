@@ -18,7 +18,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** the opposing warriors is placed inside the collision of the two armies: “He in whom steadfastness.”
 
-**Word-by-word:** **यस्मिन्धृतिरनुक्रोशः** — to froth up, foam; to heat or exert one's self (secure stem under the printed inflection) · **सत्यं** — truth; truly · **पाण्डवे** — a son or descendant of Pāṇḍu or a partisan of the Pāṇḍava s (secure stem under the printed inflection) · **स** — he; that · **रणे** — in battle · **कथम्** — how? in what manner? whence? (secure stem under the printed inflection)
+**Word-by-word:** यस्मिन् (loc. sg. m. of यद् — in whom) · धृतिः (nom. sg. f. — steadfastness) · अनुक्रोशः (nom. sg. m. — compassion) · क्षमा (nom. sg. f. — forbearance) · सत्यम् (nom. sg. n. — truth) · पराक्रमः (nom. sg. m. — valor) · नित्यानि (nom. pl. n. — ever-present) · पाण्डवे (loc. sg. m. — in the Pāṇḍava) · ज्येष्ठे (loc. sg. m. — eldest) · सः (nom. sg. m. of तद् — he) · जीयेत (opt. pass. 3 sg. of √जि — could be defeated) · रणे (loc. sg. m. — in battle) · कथम् (indecl. — how)
 
 **Imagery, sound & craft:** royal feast marks rank and presence; the listening assembly marks atmosphere.
 
@@ -34,7 +34,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** The action becomes legible through Kṛṣṇa/Vāsudeva and the collision of the two armies.
 
-**Word-by-word:** **येषां** — of whom; among which · **मन्त्री** — ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise (secure stem under the printed inflection) · **जनार्दनः** — ‘exciting or agitating men’, Viṣṇu or Kṛṣṇa (secure stem under the printed inflection) · **किं** — what? why? · **तैरजितं** — = तेर्° (secure stem under the printed inflection) · **च** — and · **सात्यकिः** — Sātyaki
+**Word-by-word:** येषाम् (gen. pl. m. of यद् — whose) · पक्षधरः (nom. sg. m. — partisan: पक्ष + धर) · रामः (nom. sg. m. — Balarāma) · येषाम् (gen. pl. m. of यद् — whose) · मन्त्री (nom. sg. m. — counselor) · जनार्दनः (nom. sg. m. — Janārdana) · किम् (nom. sg. n. of किम् — what) · नु (indecl. — indeed) · तैः (instr. pl. m. of तद् — by them) · अजितम् (nom. sg. n. pp. of √जि — unconquered) · सङ्खे (loc. sg. m. — in battle; printed स्को) · येषाम् (gen. pl. m. of यद् — whose) · पक्षे (loc. sg. m. — on side) · च (indecl. — and) · सात्यकिः (nom. sg. m. — Sātyaki)
 
 **Imagery, sound & craft:** Sound and sight meet around meeting weapons and dust, while the listening assembly supplies the background.
 
@@ -50,7 +50,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** A visible turn comes when Dhṛṣṭadyumna engages the dispute over one wife and five husbands.
 
-**Word-by-word:** **द्रुपदः** — Drupada · **श्वशुरो** — a father-in-law, husband's or wife's father , etc. etc (secure stem under the printed inflection) · **येषां** — of whom; among which · **स्यालाश्च** — the brother of a bride, a wife's brother , etc. etc (secure stem under the printed inflection) · **वीरा** — a Śruti (secure stem under the printed inflection) · **भ्रातरो** — in for भ्रू (secure stem under the printed inflection) · **द्रुपदात्मजाः** — of Kṛṣṇā or Draupadī , who is sometimes identified with Umā (secure stem under the printed inflection)
+**Word-by-word:** द्रुपदः (nom. sg. m. — Drupada) · श्वशुरः (nom. sg. m. — father-in-law) · येषाम् (gen. pl. m. of यद् — whose) · येषाम् (gen. pl. m. of यद् — whose) · स्यालाः (nom. pl. m. — brothers-in-law) · च (indecl. — and) · पार्षताः (nom. pl. m. — the Pārṣatas) · धृष्टद्यम्नमुखाः (nom. pl. m. — headed by Dhṛṣṭadyumna: धृष्टद्यम्न + मुख) · वीराः (nom. pl. m. — heroic) · भ्रातरः (nom. pl. m. — brothers) · द्रुपदात्मजाः (nom. pl. m. — the sons of Drupada: द्रुपद + आत्मज)
 
 **Imagery, sound & craft:** “They whose father-in-law is Drupada” asks the reader to see the court turning toward law before parsing the listening assembly.
 
@@ -66,7 +66,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** Kṛṣṇa/Vāsudeva occupies the foreground while the collision of the two armies supplies the pressure.
 
-**Word-by-word:** **चैद्यश्च** — चेदि (secure stem under the printed inflection) · **येषां** — of whom; among which · **भ्राता** — in for भ्रू (secure stem under the printed inflection) · **च** — and · **शिशुपालो** — Śiśupāla (secure stem under the printed inflection) · **सोऽशक्यतां** — 4. स्यति , to destroy, kill, finish, : सीयते , : साययति or सापयति , : सिषासति , : सेषीयते , सासाति , सासेति (after sandhi split) · **भारत** — O Bhārata
+**Word-by-word:** चैद्यः (nom. sg. m. — the Cedi king) · च (indecl. — and) · येषाम् (gen. pl. m. of यद् — whose) · भ्राता (nom. sg. m. — cousin; भ्रातृ) · च (indecl. — and) · शिशुपालः (nom. sg. m. — Śiśupāla) · महारथः (nom. sg. m. — great chariot-warrior) · सः (nom. sg. m. of तद् — he) · अशक्यताम् (acc. sg. f. — invincibility; printed सोऽशक्यतां) · च (indecl. — and) · विज्ञाय (gerund of वि-√ज्ञा — recognizing) · तेषाम् (gen. pl. m. of तद् — of them) · अग्रे (loc. sg. n. — precedence; printed तेषामग्रे) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata) · दायाद्यताम् (acc. sg. f. — right of inheritance; printed दायाद्यतां) · च (indecl. — and) · धर्मेण (instr. sg. m. — according to dharma; printed धमेण) · सम्यक् (indecl. — properly) · तेषु (loc. pl. m. of तद् — toward them) · समाचर (imper. 2 sg. of सम्-आ-√चर् — accord)
 
 **Imagery, sound & craft:** The image-field is carried by golden chariots; royal feast surrounds it with atmosphere.
 
@@ -82,7 +82,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** The narrative ties Purocana’s movement to the court’s recognition of royal birth.
 
-**Word-by-word:** **इदं** — this · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** इदम् (acc. sg. n. of इदम् — this) · निर्दिष्टम् (acc. sg. n. pp. of निर्-√दिश् — pointed out) · अयशः (nom. sg. n. of अयशस् — infamy) · पुरोचनकृतम् (nom. sg. n. — wrought by Purocana: पुरोचन + कृत) · महत् (nom. sg. n. — great) · तेषाम् (gen. pl. m. of तद् — of them) · अनुग्रहेण (instr. sg. m. — by showing favour) · अद्य (indecl. — today) · राजन् (voc. sg. m. of राजन् — O king) · प्रक्षालय (imper. 2 sg. caus. of प्र-√क्षल् — wash away) · आत्मनः (gen. sg. m. of आत्मन् — from yourself)
 
 **Imagery, sound & craft:** The image moves from royal feast outward to the listening assembly.
 
@@ -98,7 +98,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** The range’s larger problem reaches the disguised winner as the act of naming the disguised hero.
 
-**Word-by-word:** **सर्वेषां** — of all · **चैव** — and indeed · **नः** — to/for us; our · **जीवितं** — life; living · **च** — and · **परं** — supreme; farther; highest · **श्रेयः** — supreme good; better welfare
+**Word-by-word:** तेषाम् (gen. pl. m. of तद् — of them) · अनुग्रहः (nom. sg. m. — favour) · च (indecl. — and) · अयम् (nom. sg. m. of इदम् — this) · सर्वेषाम् (gen. pl. m. — of all) · च (indecl. — and) · एव (indecl. — indeed) · नः (gen. pl. of अस्मद् — our) · कुले (loc. sg. n. — in the lineage) · जीवितम् (nom. sg. n. — life) · च (indecl. — and) · परम् (nom. sg. n. — highest) · श्रेयः (nom. sg. n. of श्रेयस् — welfare) · क्षत्रस्य (gen. sg. n. — of Kṣatriya power) · च (indecl. — and) · विवर्धनम् (nom. sg. n. — flourishing: वि + वर्धन)
 
 **Imagery, sound & craft:** The verse works by contrast, setting a name replacing a disguise beside the listening assembly.
 
@@ -114,7 +114,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** The verse follows Drupada into the mythic or royal precedent, letting “Drupada too is a mighty king who bore” mark the shift.
 
-**Word-by-word:** **द्रुपदोऽपि** — Drupada (after sandhi split) · **नः** — to/for us; our · **पुरा** — formerly; long ago · **तस्य** — of him; his
+**Word-by-word:** द्रुपदः (nom. sg. m. — Drupada) · अपि (indecl. — too) · महान् (nom. sg. m. — mighty) · राजा (nom. sg. m. of राजन् — king) · कृतवैरः (nom. sg. m. — one who has borne enmity: कृत + वैर) · च (indecl. — and) · नः (gen. pl. of अस्मद् — toward us) · पुरा (indecl. — of old) · तस्य (gen. sg. m. of तद् — of him) · संग्रहणम् (nom. sg. n. — winning over) · राजन् (voc. sg. m. of राजन् — O king) · स्वपक्षस्य (gen. sg. m. — of our own faction: स्व + पक्ष) · विवर्धनम् (nom. sg. n. — augmentation)
 
 **Imagery, sound & craft:** The verse lets an old tale entering the hall absorb the action and the listening assembly witness it.
 
@@ -130,7 +130,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** Kṛṣṇa/Vāsudeva becomes the instrument through which the Pāṇḍavas’ military and allied strength advances.
 
-**Word-by-word:** **दाशार्हा** — Dāśārha; Yādava clan (secure stem under the printed inflection) · **विशांपते** — O lord of subjects; O people-lord · **यतः** — since; because; from which · **सर्वे** — all · **जयः** — conquering, winning See ऋतं -, कृतं -, धनं-जय॑ , पुरं -, शल्रुं (secure stem under the printed inflection)
+**Word-by-word:** बलवन्तः (nom. pl. m. — mighty) · च (indecl. — and) · दाशार्हाः (nom. pl. m. — the Dāśārhas) · बहवः (nom. pl. m. — numerous) · च (indecl. — and) · विशांपते (voc. sg. m. of विशांपति — O lord of the people) · यतः (indecl. — where) · कृष्णः (nom. sg. m. — Kṛṣṇa) · ततः (indecl. — there) · सर्वे (nom. pl. m. — all) · यतः (indecl. — where) · कृष्णः (nom. sg. m. — Kṛṣṇa) · ततः (indecl. — there) · जयः (nom. sg. m. — victory)
 
 **Imagery, sound & craft:** allied ranks ready for the next move defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -146,7 +146,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** The narrator lets Karṇa carry Karṇa’s argument from destiny into its next posture.
 
-**Word-by-word:** **यच्च** — and what · **शक्येत** — could be possible · **कार्यं** — task; duty; thing to be done · **को** — Oh no! (secure stem under the printed inflection) · **दैवशप्तस्तत्कार्यं** — mf n. or दैव॑ belonging to or coming from the gods, divine, celestial (secure stem under the printed inflection) · **विग्रहेण** — freed from ‘the Seizer’ Rāhu (secure stem under the printed inflection)
+**Word-by-word:** यत् (acc. sg. n. of यद् — which) · च (indecl. — and) · साम्ना (instr. sg. n. of सामन् — by conciliation; printed साम्रैव) · एव (indecl. — alone) · शक्येत (opt. pass. 3 sg. of √शक् — could be) · कार्यम् (nom. sg. n. — task) · साधयितुम् (infinitive caus. of √साध् — accomplished) · नृप (voc. sg. m. — O king) · कः (nom. sg. m. of किम् — what) · दैवशप्तः (nom. sg. m. pp. of √शप् — fate-cursed: दैव + शप्त) · तत् (acc. sg. n. of तद् — that) · कार्यम् (acc. sg. n. — task) · विग्रहेण (instr. sg. m. — by war) · समाचरेत् (opt. 3 sg. of सम्-आ-√चर् — would undertake)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting the unseen turn that no plan controls imply the listening assembly.
 
@@ -162,7 +162,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** The frame tightens around the report that the Pāṇḍavas are alive as the reporting spies acts.
 
-**Word-by-word:** **श्रुत्वा** — having heard · **च** — and · **जीवतः** — √ जीव् (secure stem under the printed inflection) · **पार्थान्पौरजानपदा** — Pārthas; sons of Pṛthā (secure stem under the printed inflection) · **जनाः** — ‘birth’, अ-जन , ‘the unborn’, Nārāyaṇa (secure stem under the printed inflection) · **कुरु** — Kuru; do!
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · च (indecl. — and) · जीवतः (acc. pl. m. pres. part. of √जीव् — alive) · पार्थान् (acc. pl. m. — the Pārthas) · पौरजानपदाः (nom. pl. m. — citizens of city and countryside: पौर + जानपद) · जनाः (nom. pl. m. — people) · बलवत् (indecl. — exceedingly) · दर्शने (loc. sg. n. — at the sight) · हृष्टाः (nom. pl. m. pp. of √हृष् — delighted) · तेषाम् (gen. pl. m. of तद् — of them) · राजन् (voc. sg. m. of राजन् — O king) · प्रियम् (acc. sg. n. — what is dear) · कुरु (imper. 2 sg. of √कृ — do)
 
 **Imagery, sound & craft:** the fortified city gives the image motion; the listening assembly fixes its scale.
 
@@ -178,7 +178,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** Karṇa moves the scene past general talk and into the court’s recognition of royal birth.
 
-**Word-by-word:** **कर्णश्च** — Karṇa (secure stem under the printed inflection) · **शकुनिश्चापि** — Śakuni (secure stem under the printed inflection) · **सौबलः** — Saubala/Śakuni · **दुष्परज्ञा** — in for दुस् (secure stem under the printed inflection) · **वचः** — in for व॑चस् (secure stem under the printed inflection)
+**Word-by-word:** दुर्योधनः (nom. sg. m. — Duryodhana) · च (indecl. — and) · कर्णः (nom. sg. m. — Karṇa) · च (indecl. — and) · शकुनिः (nom. sg. m. — Śakuni) · च (indecl. — and) · अपि (indecl. — also) · सौबलः (nom. sg. m. — the son of Subala) · अधर्मयुक्ताः (nom. pl. m. — unrighteous: अधर्म + युक्त) · दुष्प्रज्ञाः (nom. pl. m. — evil-minded: दुष् + प्रज्ञ; printed दुष्परज्ञा) · बालाः (nom. pl. m. — childish) · मा (indecl. — do not) · एषाम् (gen. pl. m. of इदम् — their) · वचः (acc. sg. n. of वचस् — words) · कृथाः (opt. 2 sg. of √कृ — heed)
 
 **Imagery, sound & craft:** faces reading conduct and the listening assembly make the abstraction of the speech physically present.
 
@@ -194,7 +194,7 @@ Vidura praises Yudhiṣṭhira’s steadfastness, lists Balarāma, Janārdana/K�
 
 **What happens:** At this point Duryodhana reshapes the mythic or royal precedent.
 
-**Word-by-word:** **वै** — indeed · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** उक्तम् (nom. sg. n. pp. of √वच् — said) · एतत् (nom. sg. n. of एतत् — this) · पुरा (indecl. — of old) · राजन् (voc. sg. m. of राजन् — O king) · मया (instr. sg. of अस्मद् — by me) · गुणवतः (gen. sg. m. — of the virtuous one) · तव (gen. sg. of युष्मद् — to you) · दुर्योधनापराधेन (instr. sg. m. — through Duryodhana's offense: दुर्योधन + अपराध) · प्रजा (nom. sg. f. — the subjects) · इयम् (nom. sg. f. of इदम् — these) · वै (indecl. — indeed) · विनङ्गति (fut. 3 pl. of वि-√नश् — will perish)
 
 **Imagery, sound & craft:** The diction makes an old tale entering the hall tactile and the listening assembly audible.
 

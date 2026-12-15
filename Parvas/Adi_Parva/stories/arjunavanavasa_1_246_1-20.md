@@ -31,7 +31,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on city maiden: “going there, Bībhatsu halted with the”.
 
-**Word-by-word:** क्रोशमात्रे (uncertain) · पुरस्यासीद्रोष्ठं (uncertain) · पार्थस्य (of Pārtha) · शोभनम् (a beautiful woman) · तत्रापि (tatr—that + āpi—an ally) · यात्वा (having who / which (f.)) · बीभत्सुर्निविष्टो (bībhatsur—Bībhatsu (Arjuna) + ni—down- + viṣṭo—the feces) · यदुकन्यया (yadu—N. of an ancient hero + kan—[ cf. का + ya—who / which + yā—who / which (f.))
+**Word-by-word:** क्रोशमात्रे (loc. sg. m. of क्रोशमात्र — At a distance of one krośa) · पुरस्य (gen. sg. n. of पुर — from the city) · आसीत् (imperf. 3 sg. of √अस् — lay) · गोष्ठं (printed रोष्ठं, read गोष्ठं; nom. sg. n. of गोष्ठ — cowherd station) · पार्थस्य (gen. sg. m. of पार्थ — belonging to Pārtha) · शोभनम् (nom. sg. n. of शोभन — lovely) · तत्र (indecl. — there) · अपि (indecl. — also) · यात्वा (gerund of √या — going) · बीभत्सुः (nom. sg. m. of बीभत्सु — Bībhatsu) · निविष्टः (pp. nom. sg. m. of नि + √विश् — halted) · यदुकन्यया (instr. sg. f. of यदुकन्या — with the Yadu maiden)
 
 **Imagery, sound & craft:** The picture hangs on city and maiden, set down in “going there, Bībhatsu halted with the”.
 
@@ -47,7 +47,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Arjuna takes the floor at 1.246.2 over honour words — “Then, paying warm honour to Subhadrā”.
 
-**Word-by-word:** ततः (then / from that) · सुभद्रां (Subhadrā) · सत्कृत्य (having honoured) · पार्थों (Pārtha (nom.)) · वचनमब्रवीत् (vaca—speaking + nam—not + abravīt—spoke) · गोपिकानां (the Mokṣaka tree) · तु (but / indeed) · वेषेण (veṣe—dress + ṇa—not) · गच्छ (go!) · त्वं (you) · वृजिनं (crooked / evil) · पुरम् (city)
+**Word-by-word:** ततः (indecl. — Then) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · सत्कृत्य (gerund of सत् + √कृ — paying warm honour) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · वचनम् (acc. sg. n. of वचन — words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · गोपिकानां (gen. pl. f. of गोपिका — of a cowherdess) · तु (indecl. — but) · वेषेण (instr. sg. m. of वेष — in the attire) · गच्छ (imper. 2 sg. of √गम् — Go) · त्वं (nom. sg. of त्वद् — you) · वृजिनं (acc. sg. n. of वृजिन — into the city) · पुरम् (acc. sg. n. of पुर — city)
 
 **Imagery, sound & craft:** Sound and surface meet in honour and words: “Then, paying warm honour to Subhadrā”.
 
@@ -63,7 +63,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** The verse opens with Draupadī in play — “Kṛṣṇā [Draupadī] is outspoken in her” — before attention shifts to speech counsel.
 
-**Word-by-word:** कामव्याहारिणी (singing sweetly) · कृष्णा (Kṛṣṇā) · रोचतां (roca—shining + tāṃ—her / that) · ते (they / your) · वचो (words) · मम (my) · दृष्टा (having seen) · तु (but / indeed) · परुषं (uncertain) · ब्रूयात्सह (uncertain) · तत्र (there) · मयागताम् (uncertain)
+**Word-by-word:** कामव्याहारिणी (nom. sg. f. of कामव्याहारिणी — outspoken in her speech) · कृष्णा (nom. sg. f. of कृष्णा — Kṛṣṇā) · रोचतां (imper. 3 sg. of √रुच् — let … find favour) · ते (gen. sg. of युष्मद् — with you) · वचो (nom. sg. n. of वचस् — counsel) · मम (gen. sg. of अस्मद् — my) · दृष्टा (pp. nom. sg. f. of √दृश् — having seen) · तु (indecl. — but) · परुषं (acc. sg. n. of परुष — harsh words) · ब्रूयात् (opt. 3 sg. of √ब्रू — might utter) · सह (indecl. — together) · तत्र (indecl. — there) · मया (instr. sg. of अस्मद् — with me) · आगताम् (pp. acc. sg. f. of आ + √गम् — arriving)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — speech and counsel in “Kṛṣṇā [Draupadī] is outspoken in her”.
 
@@ -79,7 +79,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** What moves at 1.246.4 is Arjuna with whereas arrive in hand: “Whereas seeing you arrive in humble”.
 
-**Word-by-word:** अन्यवेषेण (an—not- + ya—who / which + veṣe—dress + ṇa—not) · तु (but / indeed) · गतां (uncertain) · रष्ट्टा (uncertain) · सा (she / that) · त्वां (you (acc.)) · प्रियं (dear) · वदेत् (uncertain) · यत्तु (which / that) · सा (she / that) · प्रथमं (prat—forth- + hamaṃ—a partic. personification) · ब्रूयान्न (uncertain) · तस्यास्ति (uncertain) · निवर्तनम् (causing to turn back)
+**Word-by-word:** अन्यवेषेण (instr. sg. m. of अन्यवेष — in humble, unfamiliar garb) · तु (indecl. — whereas) · गतां (pp. acc. sg. f. of √गम् — arrive) · दृष्ट्वा (printed रष्ट्टा, read दृष्ट्वा; gerund of √दृश् — seeing) · सा (nom. sg. f. of तद् — she) · त्वां (acc. sg. of त्वद् — to you) · प्रियं (indecl. (प्रियम्) — kindly) · वदेत् (opt. 3 sg. of √वद् — will speak) · यत् (acc. sg. n. of यद् — whatever) · तु (indecl. — and) · सा (nom. sg. f. of तद् — she) · प्रथमं (indecl. — first) · ब्रूयात् (opt. 3 sg. of √ब्रू — utters) · न (indecl. — never) · तस्याः (gen. sg. f. of तद् — from that) · अस्ति (pres. 3 sg. of √अस् — is) · निवर्तनम् (nom. sg. n. of निवर्तन — going back)
 
 **Imagery, sound & craft:** The concrete detail is whereas and arrive: “Whereas seeing you arrive in humble”.
 
@@ -95,7 +95,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Subhadrā declares words outright: “Therefore cast aside all pride and”.
 
-**Word-by-word:** तस्मान्मानं (uncertain) · च (and) · दर्पं (Pride) · च (and) · व्यपनीय (uncertain) · स्वयं (himself) · व्रज (wandering) · तस्य (of him / its) · तद्धचनं (tad—that + dha—aspirate of the preceding letter + canaṃ—ifc) · श्रुत्वा (having heard) · सुभद्रा (Subhadrā) · प्रत्यभाषत (answered)
+**Word-by-word:** तस्मात् (indecl. (abl. of तद्) — Therefore) · मानं (acc. sg. m. of मान — pride) · च (indecl. — and) · दर्पं (acc. sg. m. of दर्प — haughtiness) · च (indecl. — and) · व्यपनीय (gerund of वि + अप + √नी — cast aside) · स्वयं (indecl. — by yourself) · व्रज (imper. 2 sg. of √व्रज — go forth) · तस्य (gen. sg. m. of तद् — of his) · तद् (acc. sg. n. of तद् — those) · वचनं (acc. sg. n. of वचन — words) · श्रुत्वा (gerund of √श्रु — hearing) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · प्रत्यभाषत (imperf. 3 sg. middle of प्रति + √भाष् — replied)
 
 **Imagery, sound & craft:** What the eye lands on is words — “Therefore cast aside all pride and”.
 
@@ -111,7 +111,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Here Subhadrā was (reply son): “I shall do exactly as you”.
 
-**Word-by-word:** एवमेतत्करिष्यामि (eva—even / just + me—my / to me + tat—that + kariṣyāmi—I shall do) · यथा (as) · त्वं (you) · पार्थ (Pārtha (Arjuna)) · भाषसे (bhāṣ—the shadow of a gnomon + ase—N. of a river) · सुभद्रावचनं (su—well- + bha—aspirate of ब + drā—accord. to some in AV. xi + vacanaṃ—words) · श्रुत्वा (having heard) · सुप्रीतः (great joy or delight) · पाकशासनिः (of Arjuna)
+**Word-by-word:** एवम् (indecl. — exactly) · एतत् (acc. sg. n. of एतद् — this) · करिष्यामि (fut. 1 sg. of √कृ — I shall do) · यथा (indecl. — as) · त्वं (nom. sg. of त्वद् — you) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · भाषसे (pres. 2 sg. middle of √भाष् — say) · सुभद्रा (gen. sg. f. of सुभद्रा — Subhadrā’s) · वचनं (acc. sg. n. of वचन — reply) · श्रुत्वा (gerund of √श्रु — hearing) · सुप्रीतः (nom. sg. m. of सुप्रीत — greatly delighted) · पाकशासनिः (nom. sg. m. of पाकशासनि — the son of Indra)
 
 **Imagery, sound & craft:** “I shall do exactly as you”: the visible furniture of the verse is reply and son.
 
@@ -127,7 +127,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** 1.246.7 brings Subhadrā forward on women — “Summoning the cowherds without delay, he”.
 
-**Word-by-word:** गोपालान्स (gopālān—‘earth-protector’ + sa—he / that) · समानीय (having brought) · त्वरितो (hurried) · वाक्यमब्रवीत् (vāk—speech + yam—whom + abravīt—spoke) · तरुण्यः (taruṇ—‘quick’ or subst. ‘speediness’ + yaḥ—who / which) · सन्ति (there are) · यावन्त्यस्ताः (yāvant—in comp. for यावत् + yas—who / which + tāḥ—they (f.)) · सर्वा (all (f.)) · ब्रजयोषितः (the women of Vraja)
+**Word-by-word:** गोपालान् (acc. pl. m. of गोपाल — the cowherds) · स (nom. sg. m. of तद् — he) · समानीय (gerund of सम् + आ + √नी — summoning) · त्वरितः (pp. nom. sg. m. of √त्वर् — without delay) · वाक्यम् (acc. sg. n. of वाक्य — words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · तरुण्यः (nom. pl. f. of तरुणी — young women) · सन्ति (pres. 3 pl. of √अस् — as dwell) · यावन्त्यः (nom. pl. f. of यावत् — as many) · ताः (nom. pl. f. of तद् — them) · सर्वाः (nom. pl. f. of सर्व — all) · व्रजयोषितः (printed ब्रजयोषितः, read व्रजयोषितः; nom. pl. f. of व्रजयोषित् — the women of Vraja)
 
 **Imagery, sound & craft:** The picture hangs on women, set down in “Summoning the cowherds without delay, he”.
 
@@ -143,7 +143,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Subhadrā moves city (1.246.8): “let them all come and accompany”.
 
-**Word-by-word:** आगच्छन्तु (āgac—= आगस् in अ॑न्-आग q.v + chan—the 7th consonant + tu—but / indeed) · गमिष्यन्त्या (uncertain) · भद्रया (with Subhadrā) · सह (with) · सङ्गताः (uncertain) · इन्द्रप्रस्थं (Indraprastha) · पुरवरं (‘chief town’) · कृष्णां (Kṛṣṇā) · द्रष्टं (to see) · यशस्विनीम् (the illustrious one (f.))
+**Word-by-word:** आगच्छन्तु (imper. 3 pl. of आ + √गम् — let them come) · गमिष्यन्त्या (fut. part. instr. sg. f. of √गम् — as she goes) · भद्रया (instr. sg. f. of भद्रा — Bhadrā) · सह (indecl. — accompanying) · सङ्गताः (nom. pl. f. of सङ्गता — together) · इन्द्रप्रस्थं (acc. sg. n. of इन्द्रप्रस्थ — Indraprastha) · पुरवरं (acc. sg. n. of पुरवर — the noble city) · कृष्णां (acc. sg. f. of कृष्णा — Kṛṣṇā) · द्रष्टं (infinitive of √दृश् — to behold) · यशस्विनीम् (acc. sg. f. of यशस्विन् — the illustrious)
 
 **Imagery, sound & craft:** Sound and surface meet in city: “let them all come and accompany”.
 
@@ -159,7 +159,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** The move at 1.246.9 is Subhadrā's — “and surrounded on every side by”; what follows in the same breath is and surrounded on every side by those cowherd maidens.
 
-**Word-by-word:** एतच्छुत्वा (uncertain) · तु (but / indeed) · गोपालैरानीता (gopāla—‘earth-protector’ + irā—a draught + nītā—leading or bringing) · ब्रजयोषितः (the women of Vraja) · ततस्ताभिः (tat—that + astāb—a missile + hiḥ—for / indeed) · परिवृतां (uncertain) · व्रजस्रीभिः (uncertain) · समन्ततः (N. of a grammar)
+**Word-by-word:** एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — Hearing) · तु (indecl. — and) · गोपालैः (instr. pl. m. of गोपाल — the cowherds) · आनीता (pp. nom. sg. f. of आ + √नी — brought) · व्रजयोषितः (printed ब्रजयोषितः, read व्रजयोषितः; nom. pl. f. of व्रजयोषित् — the women of the settlement) · ततः (indecl. — and) · ताभिः (instr. pl. f. of तद् — by those) · परिवृतां (pp. nom. sg. f. of परि + √वृत् — surrounded) · व्रजस्रीभिः (printed ब्रजस्रीभिः, read व्रजस्रीभिः; instr. pl. f. of व्रजस्री — cowherd maidens) · समन्ततः (indecl. — on every side)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — women and maidens in “and surrounded on every side by”.
 
@@ -175,7 +175,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** At 1.246.10, Subhadrā moves — “Pārtha hastily sent forth Subhadrā—clad in” — and the turn falls on sent forth.
 
-**Word-by-word:** सुभद्रां (Subhadrā) · त्वरमाणश्च (tvara—only + māṇaś—a species of plant + ca—and) · रक्तकौशेयवासिनीम् (raktakau—red + śeya—impers + vās—or + inīm—N. of a Gandharva) · पार्थः (Pārtha (Arjuna)) · प्रस्थापयामास (uncertain) · कृत्वा (having done / made) · गोपालिकावपुः (gopāli—N. of Śiva + kā—who? (f.) + vapuḥ—form)
+**Word-by-word:** सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · त्वरमाणः (pres. part. middle nom. sg. m. of √त्वर् — hastily) · च (indecl. — and) · रक्तकौशेयवासिनीम् (acc. sg. f. of रक्तकौशेयवासिनी — clad in red silk) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · प्रस्थापयामास (perf. 3 sg. of √स्था (caus.) — sent forth) · कृत्वा (gerund of √कृ — having assumed) · गोपालिकावपुः (nom. sg. m. of गोपालिकावपुस् — the guise of a cowherdess)
 
 **Imagery, sound & craft:** The concrete detail is sent and forth: “Pārtha hastily sent forth Subhadrā—clad in”.
 
@@ -191,7 +191,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Subhadrā is the mover at 1.246.11: “Shining all the more radiantly in”, which puts city on the table.
 
-**Word-by-word:** साऽधिकं (she / that + exceedingly) · तेन (by him / thereby) · रूपेण (by form) · शोभमाना (shining) · यशस्विनी (the illustrious woman) · गोपालिकामध्यगता (gopāli—N. of Śiva + kā—who? (f.) + madhyagatā—id) · प्रययौ (set out) · वृजिनं (crooked / evil) · पुरम् (city)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · अधिकं (indecl. — all the more) · तेन (instr. sg. n. of तद् — in that) · रूपेण (instr. sg. n. of रूप — attire) · शोभमाना (pres. part. middle nom. sg. f. of √शुभ् — shining) · यशस्विनी (nom. sg. f. of यशस्विन् — the illustrious lady) · गोपालिकामध्यगता (nom. sg. f. of गोपालिकामध्यगता — amid the cowherdesses) · प्रययौ (perf. 3 sg. of प्र + √या — walked) · वृजिनं (acc. sg. n. of वृजिन — the city) · पुरम् (acc. sg. n. of पुर — city)
 
 **Imagery, sound & craft:** What the eye lands on is city — “Shining all the more radiantly in”.
 
@@ -207,7 +207,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** 1.246.12 has Subhadrā entered palace wife: “and arriving at the noble palace”.
 
-**Word-by-word:** त्वरिता (hurried) · खाण्डवप्रस्थमाससाद (khāṇḍava—mn. sugar-candy + pras—forth- + tha—aspirate of the preceding letter + mā—do not / may not + sa—he / that + sāda—sitting) · विवेश (entered) · च (and) · भवनं (horoscope) · श्रेष्ठमासाद्य (śreṣṭham—the best + āsādya—= आ-सादयितव्य above) · वीरपत्री (uncertain) · वराङ्गना (uncertain)
+**Word-by-word:** त्वरिता (pp. nom. sg. f. of √त्वर् — Swiftly) · खाण्डवप्रस्थम् (acc. sg. n. of खाण्डवप्रस्थ — Khāṇḍavaprastha) · आससाद (perf. 3 sg. of आ + √सद् — reaching) · विवेश (perf. 3 sg. of √विश् — entered) · च (indecl. — and) · भवनं (acc. sg. n. of भवनं — palace) · श्रेष्ठम् (acc. sg. n. of श्रेष्ठ — noble) · आसाद्य (gerund of आ + √सद् — arriving at) · वीरपत्नी (printed वीरपत्री, read वीरपत्नी; nom. sg. f. of वीरपत्नी — that hero’s wife) · वराङ्गना (nom. sg. f. of वराङ्गना — fairest of women)
 
 **Imagery, sound & craft:** “and arriving at the noble palace”: the visible furniture of the verse is palace and wife.
 
@@ -223,7 +223,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** The verse opens with Subhadrā in play — “and Kuntī kissed the head of” — before attention shifts to eyes father.
 
-**Word-by-word:** ववन्दे (saluted) · पृथुताम्राक्षी (uncertain) · पृथां (Pṛthā) · भद्रा (Bhadrā (Subhadrā)) · पितृष्वसाम् (of the father's sister) · तां (her / that) · कुन्ती (Kuntī) · चारुसर्वाङ्गीमुपाजिघ्रत (uncertain) · मूर्धनि (the base)
+**Word-by-word:** ववन्दे (perf. 3 sg. middle of √वन्द् — bowed down) · पृथुताम्राक्षी (nom. sg. f. of पृथुताम्राक्षी — with large, copper-red eyes) · पृथां (acc. sg. f. of पृथा — to Pṛthā) · भद्रा (nom. sg. f. of भद्रा — Bhadrā) · पितृष्वसाम् (acc. sg. f. of पितृष्वसृ — her father’s sister) · तां (acc. sg. f. of तद् — that maiden) · कुन्ती (nom. sg. f. of कुन्ती — Kuntī) · चारुसर्वाङ्गीम् (acc. sg. f. of चारुसर्वाङ्गी — lovely in every limb) · उपाजिघ्रत (imperf. 3 sg. of उप + आ + √घ्रा — kissed) · मूर्धनि (loc. sg. m. of मूर्धन् — the head)
 
 **Imagery, sound & craft:** The picture hangs on eyes and father, set down in “and Kuntī kissed the head of”.
 
@@ -239,7 +239,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** What moves at 1.246.14 is Subhadrā with face in hand: “and filled with supreme affection, showered”.
 
-**Word-by-word:** प्रीत्या (with affection) · परमया (supreme) · युक्ता (N. of a plant) · आशीर्भिर्युञ्चताऽ्तुलाम् (uncertain) · ततोऽभिगम्य (then + bhi—aspirate of ब + gamya—to be gone or gone to) · त्वरिता (hurried) · पूर्णेन्दुसद्दशानना (pūrṇendu—the full moon + sad—in comp. for सत् + daśā—a wick + nanā—fam. expression for ‘mother’ RV. ix)
+**Word-by-word:** प्रीत्या (instr. sg. f. of प्रीति — affection) · परमया (instr. sg. f. of परमा — supreme) · युक्ता (pp. nom. sg. f. of √युज् — filled) · आशीर्भिः (instr. pl. f. of आशिस् — blessings) · युञ्चताऽ्तुलाम् (printed युञ्चताऽ्तुलाम्; imperf. 3 sg. middle of √युज् — showered upon that peerless bride) · ततः (indecl. — Then) · अभिगम्य (gerund of अभि + √गम् — hastening forward) · त्वरिता (pp. nom. sg. f. of √त्वर् — swift) · पूर्णेन्दुसदृशानना (printed पूर्णेन्दुसद्दशानना, read पूर्णेन्दुसदृशानना; nom. sg. f. of पूर्णेन्दुसदृशानना — with a face like the full moon)
 
 **Imagery, sound & craft:** “like the full moon”: the comparison carries the sense, face supplying its weight.
 
@@ -255,7 +255,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Bhadrā bowed low before Draupadī and says the thing that matters, sister: “Bhadrā bowed low before Draupadī and”.
 
-**Word-by-word:** ववन्दे (saluted) · द्रौपदीं (Draupadī) · भद्रा (Bhadrā (Subhadrā)) · प्रेष्याऽहमिति (having sent + ha—indeed + miti—accurate knowledge) · चाब्रवीत् (and said) · प्रत्युत्थाय (uncertain) · तदा (then) · कृष्णा (Kṛṣṇā) · स्वसारं (uncertain) · माधवस्य (Mādhavī) · च (and)
+**Word-by-word:** ववन्दे (perf. 3 sg. middle of √वन्द् — bowed low) · द्रौपदीं (acc. sg. f. of द्रौपदी — before Draupadī) · भद्रा (nom. sg. f. of भद्रा — Bhadrā) · प्रेष्या (nom. sg. f. of प्रेष्या — your handmaid) · अहम् (nom. sg. of अस्मद् — I am) · इति (indecl. — saying) · च (indecl. — and) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · प्रत्युत्थाय (gerund of प्रति + उत् + √स्था — Rising at once to greet her) · तदा (indecl. — then) · कृष्णा (nom. sg. f. of कृष्णा — Kṛṣṇā) · स्वसारं (acc. sg. f. of स्वसृ — sister) · माधवस्य (gen. sg. m. of माधव — of Mādhava) · च (indecl. — and)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — sister in “Bhadrā bowed low before Draupadī and”.
 
@@ -271,7 +271,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Here Bhadrā bowed low before Draupadī and spoke (mother): “and embracing her, spoke affectionately: “May”.
 
-**Word-by-word:** परिष्वज्यावदत्प्रीत्या (pariṣvajyā—having embraced + vadat—say! + prītyā—with affection) · निःसपत्नोस्तु (uncertain) · ते (they / your) · पतिः (lord / husband) · वीरसूर्भव (vīrasūr—‘hero-bearing’ + bhava—be! / become) · भद्रे (O gracious one) · त्वं (you) · भव (be! / become) · भर्तृप्रिया (devoted to one's master) · तथा (so / thus)
+**Word-by-word:** परिष्वज्य (gerund of परि + √स्वज् — embracing her) · अवदत् (imperf. 3 sg. of √वद् — spoke) · प्रीत्या (instr. sg. f. of प्रीति — affectionately) · निःसपत्नः (nom. sg. m. of निःसपत्न — without a rival) · अस्तु (imper. 3 sg. of √अस् — May … be) · ते (gen. sg. of युष्मद् — your) · पतिः (nom. sg. m. of पति — husband) · वीरसूः (nom. sg. f. of वीरसू — the mother of a hero) · भव (imper. 2 sg. of √भू — Become) · भद्रे (voc. sg. f. of भद्रा — O Bhadrā) · त्वं (nom. sg. of त्वद् — you) · भव (imper. 2 sg. of √भू — be) · भर्तृप्रिया (nom. sg. f. of भर्तृप्रिया — dear to your lord) · तथा (indecl. — ever)
 
 **Imagery, sound & craft:** The concrete detail is mother: “and embracing her, spoke affectionately: “May”.
 
@@ -287,7 +287,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Subhadrā declares uttered many outright: “and the delighted Bhadrā replied to”.
 
-**Word-by-word:** ओजसा (vitality) · निर्मिता (made) · बह्वीरुवाच (bahv—in comp. for बहु + īru—wind + vā—or + ca—and) · परमाशिषः (supreme blessings) · तथैव (just so) · मुदिता (joyful) · भद्रा (Bhadrā (Subhadrā)) · तामुवाच (tām—her / that + uvāca—said) · तथास्त्विति (uncertain)
+**Word-by-word:** ओजसा (instr. sg. n. of ओजस् — spiritual potency) · निर्मिता (pp. nom. sg. f. of निर् + √मा — made) · बह्वीः (acc. pl. f. of बह्वी — many) · उवाच (perf. 3 sg. of √वच् — uttered) · परमाशिषः (acc. pl. f. of परमाशिस् — supreme blessings) · तथैव (indecl. — So be it) · मुदिता (nom. sg. f. of मुदिता — delighted) · भद्रा (nom. sg. f. of भद्रा — Bhadrā) · तां (acc. sg. f. of तद् — to her) · उवाच (perf. 3 sg. of √वच् — replied) · तथास्तु (imper. 3 sg. of √अस् with तथा — So be it) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** What the eye lands on is uttered and many — “and the delighted Bhadrā replied to”.
 
@@ -303,7 +303,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** Vṛṣṇis spoke words praise (1.246.18): “Then Draupadī embraced the fair-faced daughter”.
 
-**Word-by-word:** ततः (then / from that) · सुभद्रां (Subhadrā) · वाष्गेयी (uncertain) · परिष्वज्य (having embraced) · शुभाननाम् (śubh—flashing or flitting past + ānan—mouth + ām—toward-) · अङ्के (uncertain) · निवेश्य (having placed) · मुदिता (joyful) · वसुदेवं (Vasudeva) · प्रशस्य (to be praised) · च (and)
+**Word-by-word:** ततः (indecl. — Then) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · वाष्गेयी (printed वाष्गेयी; nom. sg. f. — corrupt OCR, unrecovered) · परिष्वज्य (gerund of परि + √स्वज् — embraced) · शुभाननाम् (acc. sg. f. of शुभानना — the fair-faced) · अङ्के (loc. sg. m. of अङ्क — upon her lap) · निवेश्य (gerund of नि + √विश् (caus.) — seated) · मुदिता (nom. sg. f. of मुदिता — joyfully) · वसुदेवं (acc. sg. m. of वसुदेव — Vasudeva) · प्रशस्य (gerund of प्र + √शंस् — spoke words of praise) · च (indecl. — and)
 
 **Imagery, sound & craft:** “Then Draupadī embraced the fair-faced daughter”: the visible furniture of the verse is words and praise.
 
@@ -319,7 +319,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** The move at 1.246.19 is Subhadrā's — “Just then, within a moment, a”.
 
-**Word-by-word:** ततः (then / from that) · किलकिलाशब्दः (kila—play + kilā—play + śabdaḥ—sound / word) · क्षणेन (instr. in a moment) · समपद्यत (happened / became) · र्षादानर्तयोधानामासाद्य (uncertain) · वृजिनं (crooked / evil) · पुरम् (city)
+**Word-by-word:** ततः (indecl. — Just then) · किलकिलाशब्दः (nom. sg. m. of किलकिलाशब्द — a great shout of joy) · क्षणेन (instr. sg. m. of क्षण — within a moment) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — arose) · हर्षात् (printed र्षाद्, read हर्षात्; abl. sg. m. of हर्ष — from joy) · आनर्तयोधानां (gen. pl. m. of आनर्तयोध — of the Ānarta warriors) · आसाद्य (gerund of आ + √सद् — reaching) · वृजिनं (acc. sg. n. of वृजिन — the city) · पुरम् (acc. sg. n. of पुर — city)
 
 **Imagery, sound & craft:** The picture hangs on joy and city, set down in “Just then, within a moment, a”.
 
@@ -335,7 +335,7 @@ The range opens at 1.246.1 with Arjuna — at a distance of one _krośa_ from th
 
 **What happens:** At 1.246.20, the gods followed — “Resembling sons of the gods, with” — and the turn falls on sons gods.
 
-**Word-by-word:** देवपुत्रप्रकाशास्ते (deva—god + putra—son + pra—forth- + kā—who? (f.) + śās—command + te—they / your) · जाम्बूनदमयध्वजाः (jāmbu—fr. जम्ब + na—not + dama—ifc. ‘taming + ya—who / which + dhvajāḥ—a flag-staff) · पृष्ठतोऽनुययुः (uncertain) · पार्थं (Pārtha (Arjuna)) · पुरुहूतमिवामराः (puru—city + hūtam—calling + ivā—like + marāḥ—a mountain)
+**Word-by-word:** देवपुत्रप्रकाशाः (nom. pl. m. of देवपुत्रप्रकाश — Resembling sons of the gods) · ते (nom. pl. m. of तद् — they) · जाम्बूनदमयध्वजाः (nom. pl. m. of जाम्बूनदमयध्वज — with banners of pure gold) · पृष्ठतः (indecl. — behind) · अनुययुः (perf. 3 pl. of अनु + √या — followed) · पार्थं (acc. sg. m. of पार्थ — Pārtha) · पुरुहूतम् (acc. sg. m. of पुरुहूत — Puruhūta) · इव (indecl. — as) · अमराः (nom. pl. m. of अमर — the immortals)
 
 **Imagery, sound & craft:** Sound and surface meet in sons and gods: “Resembling sons of the gods, with”.
 

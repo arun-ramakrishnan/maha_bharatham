@@ -18,7 +18,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** Thus turned back from battle, those foremost monarchs skilled in warfare all departed to their respective quarters in amazement.
 
 **What happens:** The kings who came to the svayaṃvara, experts in war, turn back from the contest and go each to his own lodging, amazed.
-**Word-by-word:** एवम् — thus (indecl.) · ते — those (nom. pl. m.) · विनिवृत्ताः — turned back (pp. of वि + नि + √वृत्; nom. pl. m.) · तु — but, indeed (indecl.) · युद्धात् — from battle (abl. sg.) · युद्धविशारदाः — skilled in war (युद्ध + विशारद; nom. pl. m.) · यथावासम् — to each his own dwelling (यथा according to + वास dwelling; adverbial acc.) · ययुः — went (√या, perfect 3 pl.) · सर्वे — all (nom. pl.) · विस्मिताः — astonished (pp.; nom. pl. m.) · राजसत्तमाः — best of kings (राजन् + सत्तम; nom. pl. m.)
+**Word-by-word:** एवम् (indecl. — thus) · ते (nom. pl. m. — those) · विनिवृत्ताः (pp. nom. pl. m. of √वृत् — turned back) · तु (indecl. — but, indeed) · युद्धात् (abl. sg. n. — from battle) · युद्धविशारदाः (nom. pl. m. — skilled in war: युद्ध + विशारद) · यथावासम् (acc. sg. n. — to each his own dwelling: यथा according to + वास dwelling) · ययुः (perfect 3 pl. of √या — went) · सर्वे (nom. pl. m. — all) · विस्मिताः (pp. nom. pl. m. — astonished) · राजसत्तमाः (nom. pl. m. — best of kings: राजन् + सत्तम)
 
 **Imagery, sound & craft:** The verse is a dispersal: a crowd gathered by competition is sent home by a single adverb, यथावासम्, “each to his own place.” युद्धविशारदाः is ironic here, since the warriors have just been defeated not in war but by a youth, and then by a Brahmin claim. विस्मिताः is the last impression, astonishment.
 
@@ -33,7 +33,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** “The arena has ended in Brāhmaṇa triumph—Pāñcālī has been won by Brāhmaṇas!” Saying this, those who had assembled departed.
 
 **What happens:** The assembled crowd disperses, saying: “The arena is over, the Brahmins have won it; Pāñcālī has been obtained by the Brahmins.”
-**Word-by-word:** वृत्तः — has taken place, ended (pp. of √वृत्; nom. sg. m.) · ब्रह्मोत्तरः — turning to the Brahmins, Brahmin-first (ब्रह्म + उत्तर; nom. sg. m.) · रङ्गः — the arena, stage (nom. sg.) · पाञ्चाली — the Pāñcālī princess (nom. sg. f.) · ब्राह्मणैः वृता — obtained, chosen by the Brāhmaṇas (pp. of √वृ; nom. sg. f.) · इति ब्रुवन्तः — saying thus (pres. part.; nom. pl.) · प्रययुः ये तत्र आसन् समागताः (printed प्रयुर्ये तत्रासन्) — those who had assembled there departed (प्र + √या perfect 3 pl.; आसन् imperfect 3 pl. of √अस्)
+**Word-by-word:** वृत्तः (pp. nom. sg. m. of √वृत् — has taken place, ended) · ब्रह्मोत्तरः (nom. sg. m. — turning to the Brahmins, Brahmin-first: ब्रह्म + उत्तर) · रङ्गः (nom. sg. m. — the arena, stage) · पाञ्चाली (nom. sg. f. — the Pāñcālī princess) · ब्राह्मणैः (instr. pl. m. — by the Brāhmaṇas) · वृता (pp. nom. sg. f. of √वृ — obtained, chosen) · इति (indecl. — thus) · ब्रुवन्तः (pres. part. nom. pl. m. of √ब्रू — saying) · प्रययुः (printed प्रयुर्ये तत्रासन्; perfect 3 pl. of √या — departed) · ये (nom. pl. m. — those who) · तत्र (indecl. — there) · आसन् (imperf. 3 pl. of √अस् — had assembled) · समागताः (pp. nom. pl. m. — assembled)
 
 **Imagery, sound & craft:** The verse is a report of a rumor rather than an event: इति ब्रुवन्तः, “saying this.” ब्रह्मोत्तरः is ambiguous by design, meaning both “Brahmin-first” and “Brahmin-victorious,” and वृता (“chosen, won”) lets the crowd interpret the contest as a Brahmin triumph. The knights of the previous verse and the gossips of this one are two halves of the same dispersing crowd.
 
@@ -48,7 +48,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** Screened by Brāhmaṇas clad in _raurava_ deerskins, Bhīmasena and Dhanañjaya made their way out with difficulty.
 
 **What happens:** Bhīmasena and Dhanañjaya, hidden among Brāhmaṇas wearing raurava deerskins, make their way out with difficulty.
-**Word-by-word:** ब्राह्मणैः तु — but by Brāhmaṇas (instr. pl.) · प्रतिच्छन्नौ — concealed (pp. of प्रति + √छद्; dual) · रौरवाजिनवासिभिः — wearing raurava deerskins (रौरव + अजिन hide + वासिन् wearing; instr. pl.) · कृच्छ्रेण — with difficulty (instr. sg.) · जग्मतुः — went (√गम्, perfect 3 dual) · तौ तु — those two indeed (dual) · भीमसेनधनञ्जयौ — Bhīmasena and Dhanañjaya (dual)
+**Word-by-word:** ब्राह्मणैः (instr. pl. m. — by Brāhmaṇas) · तु (indecl. — but) · प्रतिच्छन्नौ (pp. nom. du. m. — concealed) · रौरवाजिनवासिभिः (instr. pl. m. — wearing raurava deerskins: रौरव + अजिन hide + वासिन् wearing) · कृच्छ्रेण (instr. sg. n. — with difficulty) · जग्मतुः (perfect 3 du. of √गम् — went) · तौ (nom. du. m. — those two) · तु (indecl. — indeed) · भीमसेनधनञ्जयौ (nom. du. m. — Bhīmasena and Dhanañjaya)
 
 **Imagery, sound & craft:** A small escape scene: प्रतिच्छन्नौ (“concealed”) and कृच्छ्रेण (“with difficulty”) give it tension, and the long instrumental रौरवाजिनवासिभिः turns the Brāhmaṇas into a moving screen of hides. The hero-names come last, so we learn who is escaping only after the escape has begun.
 
@@ -63,7 +63,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** Freed from the throng and bruised all over by foes, those two heroes among men shone forth, followed by Kṛṣṇā,
 
 **What happens:** Freed from the crush and bruised by their enemies, the two heroes shine there, followed by Kṛṣṇā.
-**Word-by-word:** विमुक्तौ — freed (pp.; dual) · जनसंबाधात् — from the press of the crowd (जन + संबाध; abl. sg.) · शत्रुभिः परिविक्षतौ — wounded all over by enemies (परि + विक्षत pp.; dual) · कृष्णया अनुगतौ — followed by Kṛṣṇā (instr. sg. f.; pp. of अनु + √गम्; dual) · तत्र — there (indecl.) · नृवीरौ तौ — those two heroes among men (नृ man + वीर; nom. dual) · विरेजतुः — shone forth (वि + √राज्, perfect 3 dual)
+**Word-by-word:** विमुक्तौ (pp. nom. du. m. — freed) · जनसंबाधात् (abl. sg. m. — from the press of the crowd: जन + संबाध) · शत्रुभिः (instr. pl. m. — by enemies) · परिविक्षतौ (pp. nom. du. m. — wounded all over) · कृष्णया (instr. sg. f. — by Kṛṣṇā) · अनुगतौ (pp. nom. du. m. of √गम् — followed) · तत्र (indecl. — there) · नृवीरौ (nom. du. m. — heroes among men: नृ man + वीर) · तौ (nom. du. m. — those two) · विरेजतुः (perfect 3 du. of √राज् — shone forth)
 
 **Imagery, sound & craft:** A rescue tableau: विमुक्तौ (“freed”) balances परिविक्षतौ (“bruised all over”), so victory and damage share the line. कृष्णयानुगतौ puts Draupadī behind them, a detail that transforms two fugitives into a procession. विरेजतुः, “shone,” is the verb of kings and heavenly bodies.
 
@@ -78,7 +78,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** like the moon and sun risen free of clouds on a full-moon night. Meanwhile, their mother brooded over many kinds of disaster.
 
 **What happens:** The two are like moon and sun risen free of clouds on a full-moon night; meanwhile their mother broods over manifold disasters.
-**Word-by-word:** पौर्णमास्याम् — on the full-moon night (loc. sg. f.) · घनैः मुक्तौ — freed from clouds (instr. pl. + pp.; dual) · चन्द्रसूर्यौ इव उदितौ — like the risen moon and sun (dual + इव + pp.; dual) · तेषाम् माता — their mother (nom. sg.) · बहुविधम् विनाशम् — many kinds of ruin (बहुविध manifold + विनाश destruction; acc. sg.) · पर्यचिन्तयत् — brooded over (परि + √चिन्त्, imperfect 3 sg.)
+**Word-by-word:** पौर्णमास्याम् (loc. sg. f. — on the full-moon night) · घनैः (instr. pl. m. — from clouds) · मुक्तौ (pp. nom. du. m. — freed) · चन्द्रसूर्यौ (nom. du. m. — the moon and sun) · इव (indecl. — like) · उदितौ (pp. nom. du. m. — risen) · तेषाम् (gen. pl. — their) · माता (nom. sg. f. — mother) · बहुविधम् (acc. sg. m. — many kinds of: बहुविध manifold) · विनाशम् (acc. sg. m. — ruin) · पर्यचिन्तयत् (imperf. 3 sg. of √चिन्त् — brooded over)
 
 **Imagery, sound & craft:** The simile चन्द्रसूर्याविवोदितौ is deliberately impossible, since moon and sun do not rise together on a full-moon night, and that impossibility gives the joy its fragility. The second half turns the light out: विनाशं पर्यचिन्तयत्, “brooded over ruin,” is dark and continuous.
 
@@ -93,7 +93,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** When her sons did not return and the alms-hour had passed, [she feared]: “Could the foremost Kurus have been recognized and slain by the Dhārtarāṣṭras?”
 
 **What happens:** When her sons fail to return and the alms-hour passes, she fears the foremost Kurus may have been recognized and killed by the Dhārtarāṣṭras.
-**Word-by-word:** अनागच्छत्सु पुत्रेषु — when the sons did not return (loc. absolute; pres. part. + loc. pl.) · भैक्षकाले च लङ्घिते — and the alms-hour had passed (भैक्ष + काल; लङ्घित pp.; loc. absolute) · धार्तराष्ट्रैः (printed धार्तराष्ट्रै्ता) — by the sons of Dhṛtarāṣṭra (instr. pl.) · च स्युः — might they be (optative 3 pl. of √अस्) · विज्ञाय कुरुपुङ्गवाः (printed …विज्ञाय) — having recognized the bull-like Kurus (gerund + nom. pl. m.)
+**Word-by-word:** अनागच्छत्सु (pres. part. loc. pl. m. of √गम् — not returning) · पुत्रेषु (loc. pl. m. — when the sons) · भैक्षकाले (loc. sg. m. — alms-hour: भैक्ष + काल) · च (indecl. — and) · लङ्घिते (pp. loc. sg. m. — had passed) · धार्तराष्ट्रैः (printed धार्तराष्ट्रै्ता; instr. pl. m. — by the sons of Dhṛtarāṣṭra) · च (indecl. — and) · स्युः (opt. 3 pl. of √अस् — might they be) · विज्ञाय (printed …विज्ञाय; gerund of √ज्ञा — having recognized) · कुरुपुङ्गवाः (nom. pl. m. — the bull-like Kurus)
 
 **Imagery, sound & craft:** The syntax is the mother’s: two absolute locatives (अनागच्छत्सु … लङ्घिते) pile up the conditions of delay, and then an optative स्युः, “might be,” opens the door to the worst. धार्तराष्ट्रैः against कुरुपुङ्गवाः sharpens the family split into two camps.
 
@@ -108,7 +108,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** “Or by fierce, deeply hostile Rākṣasas skilled in illusion? Has the counsel even of the great-souled Vyāsa turned out contrary?”
 
 **What happens:** Her fear widens from the cousins to Rākṣasas skilled in illusion, and even to the possibility that the great-souled Vyāsa’s counsel has gone wrong.
-**Word-by-word:** मायान्वितैः वा — or by those endowed with illusion (माया + अन्वित; instr. pl.) · रक्षोभिः सुघोरैः — by very fierce Rākṣasas (instr. pl.) · दृढवैरिभिः (printed र्टढवैरिभिः) — with firm enmity (दृढ firm + वैरिन् hostile; instr. pl.) · विपरीतम् मतम् जातम् — the counsel has turned out contrary (मत opinion; pp. of √जन्) · व्यासस्य अपि महात्मनः — even of the great-souled Vyāsa (gen. sg.)
+**Word-by-word:** मायान्वितैः (instr. pl. m. — endowed with illusion: माया + अन्वित) · वा (indecl. — or) · रक्षोभिः (instr. pl. m. — by Rākṣasas) · सुघोरैः (instr. pl. m. — very fierce) · दृढवैरिभिः (printed र्टढवैरिभिः; instr. pl. m. — with firm enmity: दृढ firm + वैरिन् hostile) · विपरीतम् (nom. sg. n. — contrary) · मतम् (nom. sg. n. — counsel: मत opinion) · जातम् (pp. nom. sg. n. of √जन् — has turned out) · व्यासस्य (gen. sg. m. — of Vyāsa) · अपि (indecl. — even) · महात्मनः (gen. sg. m. — great-souled)
 
 **Imagery, sound & craft:** वा (“or”) is the engine: one suspicion generates another. The verse climbs from human enemies to supernatural ones to the terrifying thought that a sage might be wrong. मायान्वितैः and विपरीतम् belong to the same vocabulary of deception.
 
@@ -123,7 +123,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** Thus brooded Pṛthā, overcome by maternal affection. _†_ Then, on that cloudy, overcast day when people were mostly indoors,
 
 **What happens:** Pṛthā broods in this way, wrapped in deep affection. Then, on an overcast, cloudy day when people are mostly indoors,
-**Word-by-word:** इत्येवम् — thus (indecl.) · चिन्तयामास — brooded (periphrastic perfect of √चिन्त्) · सुत्रेहावृता — overcome by strong affection (सु + स्नेह + आवृता pp.; nom. sg. f.) · पृथा — Pṛthā (nom. sg. f.) · ततः — then (indecl.) · सुप्तजनप्राये — when people were mostly asleep indoors (सुप्त + जन + प्राय; loc. sg.) · दुर्दिने (printed दर्दिने) — on an overcast day (loc. sg. n.) · मेघसंवृते (printed मेघसंप्रेते) — covered with clouds (मेघ + संवृत pp.; loc. sg. n.)
+**Word-by-word:** इत्येवम् (indecl. — thus) · चिन्तयामास (perfect 3 sg. of √चिन्त् — brooded) · सुत्रेहावृता (pp. nom. sg. f. — overcome by strong affection: सु + स्नेह + आवृता) · पृथा (nom. sg. f. — Pṛthā) · ततः (indecl. — then) · सुप्तजनप्राये (loc. sg. m. — when people were mostly asleep indoors: सुप्त + जन + प्राय) · दुर्दिने (printed दर्दिने; loc. sg. n. — on an overcast day) · मेघसंवृते (printed मेघसंप्रेते; loc. sg. n. — covered with clouds: मेघ + संवृत)
 
 **Imagery, sound & craft:** The verse is both a hinge and a weather report. सुत्रेहावृता makes affection a garment wrapped around her mind; दुर्दिने मेघसंवृते then lowers the whole scene into grey. The sentence is left unfinished, spilling into the next verse, exactly like the day’s dim afternoon.
 
@@ -138,7 +138,7 @@ The assembled kings leave the arena amazed, telling one another that Pāñcālī
 **Translation:** late in the afternoon, like the sun surrounded by clouds, Jiṣṇu, surrounded by Brāhmaṇas, entered that potter’s house.
 
 **What happens:** Late in the afternoon, like the sun wrapped in clouds, Jiṣṇu surrounded by Brāhmaṇas enters that potter’s house.
-**Word-by-word:** महति अथ अपराह्णे तु (printed महत्यथापराह्े) — then late in the afternoon (loc. sg.) · घनैः सूर्यः इव आवृतः — like the sun covered by clouds (instr. pl. + pp.; nom. sg. m.) · ब्राह्मणैः — with Brāhmaṇas (instr. pl.) · प्राविशत् — entered (प्र + √विश्, imperfect 3 sg.) · जिष्णुः — Jiṣṇu, Arjuna (nom. sg.) · भार्गववेश्म तत् — that potter’s house (भार्गव + वेश्म; acc. sg. n.; the EN renders भार्गववेश्म as “potter’s house”)
+**Word-by-word:** महति (loc. sg. — great) · अथ (indecl. — then) · अपराह्णे (printed महत्यथापराह्े; loc. sg. m. — late in the afternoon) · तु (indecl. — and) · घनैः (instr. pl. m. — by clouds) · सूर्यः (nom. sg. m. — the sun) · इव (indecl. — like) · आवृतः (pp. nom. sg. m. — covered) · ब्राह्मणैः (instr. pl. m. — with Brāhmaṇas) · प्राविशत् (imperf. 3 sg. of √विश् — entered) · जिष्णुः (nom. sg. m. — Jiṣṇu, Arjuna) · भार्गववेश्म (acc. sg. n. — potter’s house: भार्गव + वेश्म) · तत् (acc. sg. n. — that)
 
 **Imagery, sound & craft:** The simile is exact and ironic: Arjuna enters hidden inside a crowd as the sun enters hidden inside clouds, both present and invisible. ब्राह्मणैः repeats the instrument of 1.205.63, the screen of priests, and प्राविशत् brings the whole wandering party indoors at last.
 

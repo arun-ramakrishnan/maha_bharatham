@@ -108,7 +108,7 @@ The Druhyu curse begun at the close of the previous file is completed in topogra
 
 **What happens:** Rejected by four, and having cursed those Yadu-first [sons], [the king] went to Pūru, considering Pūru as never-transgressing.
 
-**Word-by-word:** प्रत्याख्यातः (nom. sg. m. — rejected) · चतुर्भिः (instr. pl. m. — by four) · च (indecl. — and) · शप्त्वा (gerund of √śap — having cursed) · तान् (acc. pl. m. — them) · यदुपूर्वकान् (acc. pl. m. — beginning with Yadu: यदु + पूर्वक) · पूरोः (gen. sg. m. — of Pūru) · सकाशम् (indecl. — near) · अगमन् (imperf. 3 pl. of √gam — went) · मत्वा (gerund of √man — having thought; printed मत्त्वा) · पूरुम् (acc. sg. m. — Pūru) · अलङ्कृतम् (acc. sg. m. — adorned; printed अलङ्कनम्)
+**Word-by-word:** प्रत्याख्यातः (nom. sg. m. — rejected) · चतुर्भिः (instr. pl. m. — by four) · च (indecl. — and) · शप्त्वा (gerund of √śap — having cursed) · तान् (acc. pl. m. — them) · यदुपूर्वकान् (acc. pl. m. — beginning with Yadu: यदु + पूर्वक) · पूरोः (gen. sg. m. — of Pūru) · सकाशम् (indecl. — near) · अगमन् (aor. 3 pl. of √gam — went) · मत्वा (gerund of √man — having thought; printed मत्त्वा) · पूरुम् (acc. sg. m. — Pūru) · अलङ्कृतम् (acc. sg. m. — adorned; printed अलङ्कनम्)
 
 **Imagery, sound & craft:** *Caturbhiḥ* counts the refusals; the narrative pauses to number its own rejections.
 

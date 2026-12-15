@@ -18,7 +18,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** Vaiśampāyana confronts the detail that governs the court’s recognition of royal birth.
 
-**Word-by-word:** **वृत्ते** — in the affair/event; having happened · **चैव** — and indeed · **सर्व** — all; whole · **एव** — indeed; just · **ते** — they; those · **पाण्डवान्वृतान्** — Pāṇḍava (secure stem under the printed inflection)
+**Word-by-word:** वृत्ते (loc. sg. n. pp. of √वृत् — when concluded) · स्वयंवरे (loc. sg. m. — at the svayaṃvara) · च (indecl. — and) · एव (indecl. — indeed) · राजानः (nom. pl. m. of राजन् — kings) · सर्वे (nom. pl. m. — all) · एव (indecl. — indeed) · ते (nom. pl. m. of तद् — those) · यथागतम् (indecl. — as they had come) · विप्रजग्मुः (perf. 3 pl. of वि-प्र-√गम् — departed) · विदित्वा (gerund of √विद् — having known) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · वृतान् (acc. pl. m. pp. of √वृ — chosen)
 
 **Imagery, sound & craft:** The verse lets faces reading conduct absorb the action and the listening assembly witness it.
 
@@ -34,7 +34,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** Karṇa moves the scene past general talk and into the aftermath of defeat and withdrawal.
 
-**Word-by-word:** **अथ** — now; then · **दुर्योधनो** — Duryodhana · **राजा** — king · **विमना** — despondent; downcast · **सह** — with · **अश्वत्थाम्ना** — by/with Aśvatthāman · **कर्णेन** — by Karṇa · **च** — and
+**Word-by-word:** अथ (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · राजा (nom. sg. m. of राजन् — king) · विमनाः (nom. sg. m. — dejected) · भ्रातृभिः (instr. pl. m. — with brothers) · सह (indecl. — together) · अश्वत्थाम्ना (instr. sg. m. — with Aśvatthāman) · मातुलेन (instr. sg. m. — with his maternal uncle) · कर्णेन (instr. sg. m. — with Karṇa) · च (indecl. — and) · कृपेण (instr. sg. m. — with Kṛpa) · च (indecl. — and)
 
 **Imagery, sound & craft:** roads back from the field dominates the foreground, and the listening assembly broadens the scene.
 
@@ -50,7 +50,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The verse follows Arjuna into the aftermath of defeat and withdrawal, letting “Having seen Śvetavāhana chosen by Draupadī” mark the shift.
 
-**Word-by-word:** **विनिवृत्तो** — turned back; withdrawn · **वृतं** — chosen; the chosen one · **श्वेतवाहनम्** — Śvetavāhana; “white vehicle,” Arjuna · **तं** — him; that · **तु** — but · **दुःशासनोऽब्रीडो** — Duḥśāsana (after sandhi split)
+**Word-by-word:** विनिवृत्तः (nom. sg. m. pp. of वि-नि-√वृत् — withdrawn) · वृतम् (acc. sg. m. pp. of √वृ — chosen) · दृष्ट्वा (gerund of √दृश् — having seen; printed दृष्ट्याद्रौपद्या) · द्रौपद्या (instr. sg. f. of द्रौपदी — by Draupadī) · श्वेतवाहनम् (acc. sg. m. — Śvetavāhana) · तम् (acc. sg. m. of तद् — to him) · तु (indecl. — but) · दुःशासनः (nom. sg. m. — Duḥśāsana) · अव्रीडः (nom. sg. m. — shameless; printed अब्रीडो) · मन्दंमन्दम् (indecl. — softly) · इव (indecl. — as if) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said)
 
 **Imagery, sound & craft:** roads back from the field and the listening assembly make the abstraction of the speech physically present.
 
@@ -66,7 +66,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** At this point Arjuna reshapes the act of naming the disguised hero.
 
-**Word-by-word:** **ब्राह्मणो** — relating to or given by a Brāhman , befitting or becoming a Br° , Brāhmanical (secure stem under the printed inflection) · **न** — not/no · **स्याद्विन्देत** — in for स्यात् (secure stem under the printed inflection) · **द्रौपदीं** — Draupadī · **हि** — for; indeed · **तं** — him; that
+**Word-by-word:** यदि (indecl. — if) · असौ (nom. sg. m. of असौ — that one) · ब्राह्मणः (nom. sg. m. — a brahmin) · न (indecl. — not) · स्यात् (opt. 3 sg. of √अस् — would be) · विन्देत (opt. 3 sg. of √विद् — would win) · द्रौपदीम् (acc. sg. f. — Draupadī) · न (indecl. — not) · सः (nom. sg. m. of तद् — he) · न (indecl. — not) · हि (indecl. — for) · तम् (acc. sg. m. of तद् — him) · तत्त्वतः (indecl. — truly) · राजन् (voc. sg. m. of राजन् — O king) · वेद (perf. 3 sg. of √विद् — knew) · कश्चित् (nom. sg. m. — anyone) · धनञ्जयम् (acc. sg. m. — Dhanañjaya)
 
 **Imagery, sound & craft:** The diction makes a name replacing a disguise tactile and the listening assembly audible.
 
@@ -82,7 +82,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The verse’s concrete step is Karṇa’s argument from destiny, set in motion by Karṇa.
 
-**Word-by-word:** **दैवं** — mf n. or दैव॑ belonging to or coming from the gods, divine, celestial (secure stem under the printed inflection) · **च** — and · **परमं** — supreme; highest · **मन्ये** — I think; I suppose · **पौरुषं** — manliness; prowess · **मन्त्रं** — ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise (secure stem under the printed inflection) · **पाण्डवाः** — Pāṇḍavas
+**Word-by-word:** दैवम् (nom. sg. n. — fate) · च (indecl. — and) · परमम् (nom. sg. n. — supreme) · मन्ये (pres. 1 sg. of √मन् — I deem) · पौरुषम् (nom. sg. n. — human effort) · च (indecl. — and) · अपि (indecl. — too) · अनर्थकम् (nom. sg. n. — futile) · धिक् (indecl. — fie) · अस्तु (imper. 3 sg. of √अस् — let it be) · पौरुषम् (nom. sg. n. — prowess) · मन्त्रम् (nom. sg. n. — counsel) · यत् (indecl. — since) · हरन्ति (pres. 3 pl. of √हृ — carry off; printed यद्द्धरन्तीह) · इह (indecl. — here) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** the unseen turn that no plan controls is the emblem; the listening assembly is the setting.
 
@@ -98,7 +98,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** Kuntī/Pṛthā intervenes where the ordered wedding rites matters most.
 
-**Word-by-word:** **नः** — to/for us; our · **पार्था** — Pārthas; sons of Pṛthā · **राज्ञां** — of kings · **च** — and · **द्रुपदात्मजाम्** — of Kṛṣṇā or Draupadī , who is sometimes identified with Umā (secure stem under the printed inflection) · **वामः** — the act of vomiting ज्वला दि (secure stem under the printed inflection) · **पृथासुतैः** — ‘son of P° ’, of Arjuna (secure stem under the printed inflection)
+**Word-by-word:** बद्ध्वा (gerund of √बन्ध् — having blindfolded; printed ब्द्धा) · चक्षूंषि (acc. pl. n. of चक्षुस् — eyes; printed चक्षेषि) · नः (acc. pl. of अस्मद् — our) · पार्थाः (nom. pl. m. — the Pārthas) · राज्ञाम् (gen. pl. m. of राजन् — of the kings) · च (indecl. — and) · द्रुपदात्मजाम् (acc. sg. f. — Drupada's daughter: द्रुपद + आत्मजा) · उद्वाह्य (gerund of उद्-√वह् — having married; printed उद्धाह्य) · राज्ञाम् (gen. pl. m. of राजन् — of the kings) · तैन्यस्तः (nom. sg. m. pp. of नि-√अस् — set upon; printed तैन्यस्तो, corrupt) · वामः (nom. sg. m. — left) · पादः (nom. sg. m. — foot) · पृथासुतैः (instr. pl. m. — by the sons of Pṛthā: पृथा + सुत)
 
 **Imagery, sound & craft:** the marriage-fire carries the verse’s pressure, while the listening assembly keeps it public.
 
@@ -114,7 +114,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The action points through Drupada’s court to the practical fact of the court’s recognition of royal birth.
 
-**Word-by-word:** **पौरुषं** — manliness; prowess · **गता** — gone; come to; situated · **ततः** — then; thereafter
+**Word-by-word:** विमुक्ताः (nom. pl. m. pp. of वि-√मुच् — released) · कथम् (indecl. — how) · एतेन (instr. sg. n. of एतद् — by this) · जतुवेश्महविर्भुजः (abl. sg. m. — from the fire of the lac house: जतु + वेश्म + हविर्भुज्) · अस्माकम् (gen. pl. of अस्मद् — our) · पौरुषम् (nom. sg. n. — prowess) · सत्त्वम् (nom. sg. n. — courage) · बुद्धिः (nom. sg. f. — intellect) · च (indecl. — and) · अपि (indecl. — too) · गता (nom. sg. f. pp. of √गम् — gone) · ततः (indecl. — from that moment)
 
 **Imagery, sound & craft:** The line’s visual force comes from a blazing altar against the listening assembly.
 
@@ -130,7 +130,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The scene asks what Purocana will do with the court’s recognition of royal birth; “We are ruined today” begins the answer.
 
-**Word-by-word:** **वयं** — we · **च** — and · **पाण्डवानेतान्स्वयं** — Pāṇḍava (secure stem under the printed inflection) · **हुताशने** — ‘ obl° -eater’, fire; etc (secure stem under the printed inflection)
+**Word-by-word:** वयम् (nom. pl. of अस्मद् — we) · हताः (nom. pl. m. pp. of √हन् — ruined; printed हता) · मातुल (voc. sg. m. — O uncle) · अद्य (indecl. — today; printed मातुलाद्य) · विश्वास्य (gerund of वि-√श्वस् — having trusted; printed विश्वस्य) · च (indecl. — and) · पुरोचनम् (acc. sg. m. — Purocana) · अदग्ध्वा (gerund of √दह् — without burning) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · एतान् (acc. pl. m. of एतद् — these) · स्वयम् (indecl. — himself) · दग्धः (nom. sg. m. pp. of √दह् — burned) · हुताशने (loc. sg. m. — in the fire)
 
 **Imagery, sound & craft:** The scene is staged with a blazing altar and closed by the listening assembly.
 
@@ -146,7 +146,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The frame tightens around the court’s recognition of royal birth as Drupada’s court acts.
 
-**Word-by-word:** **मन्येऽहं** — I think; I suppose (after sandhi split) · **पाण्डवा** — Pāṇḍava · **तेषां** — of them · **भयं** — fear · **मृत्योर्मुक्तानां** — मृत्-कण etc. See below (secure stem under the printed inflection) · **जतुवेश्मनः** — = -गेह (secure stem under the printed inflection)
+**Word-by-word:** मत्तः (abl. sg. of अस्मद् — than me) · मातुल (voc. sg. m. — O uncle) · मन्ये (pres. 1 sg. of √मन् — I deem) · अहम् (nom. sg. of अस्मद् — I) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · बुद्धिमत्तराः (nom. pl. m. — wiser) · तेषाम् (gen. pl. m. of तद् — for them) · न (indecl. — not) · अस्ति (pres. 3 sg. of √अस् — there is) · भयम् (nom. sg. n. — fear) · मृत्योः (gen. sg. m. of मृत्यु — of death) · मुक्तानाम् (gen. pl. m. pp. of √मुच् — released) · जतुवेश्मनः (abl. sg. n. of जतुवेश्मन् — from the lac house)
 
 **Imagery, sound & craft:** The image-field is carried by royal feast; fear on kings’ faces surrounds it with atmosphere.
 
@@ -162,7 +162,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The verse keeps the court’s recognition of royal birth close to Vidura’s present situation.
 
-**Word-by-word:** **एवं** — thus; so · **किरातीं** — a woman of the Kirāta tribe (secure stem under the printed inflection) · **च** — and · **विदुरं** — Vidura
+**Word-by-word:** एवम् (indecl. — thus) · संभाषमाणाः (nom. pl. m. pres. part. of सम्-√भाष् — conversing) · ते (nom. pl. m. of तद् — they) · निन्दन्तः (nom. pl. m. pres. part. of √निन्द् — blaming) · च (indecl. — and) · पुरोचनम् (acc. sg. m. — Purocana) · पञ्चपुत्राम् (acc. sg. f. — with five sons: पञ्च + पुत्र) · किरातीम् (acc. sg. f. — the Kirātī woman) · च (indecl. — and) · विदुरम् (acc. sg. m. — Vidura) · च (indecl. — and) · महामतिम् (acc. sg. m. — great-minded)
 
 **Imagery, sound & craft:** faces reading conduct marks rank and presence; the listening assembly marks atmosphere.
 
@@ -178,7 +178,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The episode’s pressure arrives at Drupada’s court through the court’s recognition of royal birth.
 
-**Word-by-word:** **विविशुर्हास्तिनपुरं** — for -विंश above (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** विविशुः (perf. 3 pl. of वि-√विश् — entered) · हास्तिनपुरम् (acc. sg. n. — Hāstinapura) · दीनाः (nom. pl. m. — wretched) · विगतचेतसः (nom. pl. m. — distraught in mind: वि + गत + चेतस्)
 
 **Imagery, sound & craft:** faces reading conduct and the listening assembly give the verse its visible grain; “they entered Hāstinapura, wretched and distraught in mind” places them in relation.
 
@@ -194,7 +194,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The narrator lets Drupada carry the court’s recognition of royal birth into its next posture.
 
-**Word-by-word:** **पार्थान्महौजसः** — Pārthas; sons of Pṛthā (secure stem under the printed inflection) · **च** — and · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** त्रस्ताः (nom. pl. m. pp. of √त्रस् — terrified) · विगतसंकल्पाः (nom. pl. m. — bereft of resolve: वि + गत + संकल्प) · दृष्ट्वा (gerund of √दृश् — having seen; printed दृष्टा) · पार्थान् (acc. pl. m. — the Pārthas) · महौजसः (acc. pl. m. — of great might) · मुक्तान् (acc. pl. m. pp. of √मुच् — freed) · हव्यभुजः (abl. sg. m. — from the fire: हव्य + भुज्) · च (indecl. — and) · संयुक्तान् (acc. pl. m. pp. of सम्-√युज् — allied) · द्रुपदेन (instr. sg. m. — with Drupada; printed द्रपदेन)
 
 **Imagery, sound & craft:** “terrified and stripped of resolve at seeing the” asks the reader to see a blazing altar before parsing the listening assembly.
 
@@ -210,7 +210,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The scene changes by making Dhṛṣṭadyumna answer the court’s recognition of royal birth.
 
-**Word-by-word:** **तु** — but · **तथैव** — even so; likewise · **च** — and · **शिखण्डिनम्** — Śikhaṇḍin (secure stem under the printed inflection)
+**Word-by-word:** धृष्टद्युम्नम् (acc. sg. m. — Dhṛṣṭadyumna; printed धृष्ट्यम्नं) · तु (indecl. — but) · संचिन्त्य (gerund of सम्-√चिन्त् — brooding upon) · तथैव (indecl. — likewise) · च (indecl. — and) · शिखण्डिनम् (acc. sg. m. — Śikhaṇḍin) · द्रुपदस्य (gen. sg. m. — of Drupada) · आत्मजान् (acc. pl. m. — sons: आत्म + ज) · च (indecl. — and) · अन्यान् (acc. pl. m. — others) · सर्वयुद्धविशारदान् (acc. pl. m. — skilled in all warfare: सर्व + युद्ध + विशारद)
 
 **Imagery, sound & craft:** faces reading conduct gives the verse rhythm; the listening assembly gives it depth.
 
@@ -226,7 +226,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** A visible turn comes when Draupadī/Kṛṣṇā engages the aftermath of defeat and withdrawal.
 
-**Word-by-word:** **द्रौपद्या** — by/with Draupadī · **पाण्डवान्वृतान्** — Pāṇḍava (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** विदुरः (nom. sg. m. — Vidura) · तु (indecl. — but) · अथ (indecl. — then; printed विदुरसत्वथ) · तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard; printed तार्श्रुत्वा) · द्रौपद्या (instr. sg. f. of द्रौपदी — by Draupadī) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · वृतान् (acc. pl. m. pp. of √वृ — chosen) · ब्रीडितान् (acc. pl. m. pp. of √व्रीड् — shamed; printed ब्रीडितान्) · धार्तराष्ट्रान् (acc. pl. m. — the Dhārtarāṣṭras) · च (indecl. — and) · भग्नदर्पान् (acc. pl. m. — whose pride was shattered: भग्न + दर्प; printed भग्रदर्पान्) · उपागतान् (acc. pl. m. pp. of upa-आ-√गम् — returned)
 
 **Imagery, sound & craft:** The image moves from roads back from the field outward to the listening assembly.
 
@@ -242,7 +242,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** Dhṛtarāṣṭra is placed inside the court’s recognition of royal birth: “went glad-hearted to Dhṛtarāṣṭra.”
 
-**Word-by-word:** **ततः** — then; thereafter · **क्षत्ता** — Kṣattṛ; Vidura · **धृतराष्ट्र** — Dhṛtarाष्ट्र · **विशांपते** — O lord of subjects; O people-lord · **उवाच** — said; spoke · **दिष्ट्या** — by good fortune; happily · **कुरवो** — O Kurus; Kurus · **इति** — thus; so (closing a quotation)
+**Word-by-word:** ततः (indecl. — then) · प्रीतमनाः (nom. sg. m. — glad-hearted: प्रीत + मनस्) · क्षत्ता (nom. sg. m. — the charioteer, Vidura) · धृतराष्ट्रम् (acc. sg. m. — to Dhṛtarāṣṭra; printed धृतराष्ट्र) · विशांपते (voc. sg. m. of विशांपति — O lord of the people) · उवाच (perf. 3 sg. of √वच् — said) · दिष्ट्या (instr. sg. f. — by good fortune) · कुरवः (nom. pl. m. — the Kurus) · वर्धन्ते (pres. 3 pl. of √वृध् — prosper; printed वर्धन्त) · इति (indecl. — thus) · विस्मितः (nom. sg. m. pp. of वि-√स्मि — amazed)
 
 **Imagery, sound & craft:** The sensory stress falls on faces reading conduct; the listening assembly extends it into the scene.
 
@@ -258,7 +258,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The range narrows to the court’s recognition of royal birth; Vidura supplies the action.
 
-**Word-by-word:** **वैचित्रवीर्स्तु** — = वैचित्र्य below (secure stem under the printed inflection) · **विदुरस्य** — of Vidura · **तत्** — that; because · **अब्रवीत्परमप्रीतो** — for words beginning thus See अब्-इन्धन , अब्-ज , etc (secure stem under the printed inflection) · **दिष्ट्या** — by good fortune; happily · **भारत** — O Bhārata
+**Word-by-word:** वैचित्रवीर्यः (nom. sg. m. — the son of Vicitravīrya; printed वैचित्रवीर्स्तु) · तु (indecl. — but) · नृपः (nom. sg. m. — the king) · निशम्य (gerund of नि-√शम् — hearing) · विदुरस्य (gen. sg. m. — of Vidura) · तत् (acc. sg. n. of तद् — that) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · परमप्रीतः (nom. sg. m. pp. of √प्री — exceedingly delighted) · दिष्ट्या (instr. sg. f. — what fortune) · दिष्ट्या (instr. sg. f. — what fortune) · इति (indecl. — thus) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** The central image is faces reading conduct; the listening assembly frames it for the court.
 
@@ -274,7 +274,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The turn is practical rather than ornamental: Drupada handles the court’s recognition of royal birth.
 
-**Word-by-word:** **मन्यते** — thinking one's self to be, passing for, appearing as (secure stem under the printed inflection) · **स** — he; that · **वृतं** — chosen; the chosen one · **पुत्रं** — son
+**Word-by-word:** मन्यते (pres. 3 sg. of √मन् — thinks) · सः (nom. sg. m. of तद् — he) · वृतम् (acc. sg. m. pp. of √वृ — chosen) · पुत्रम् (acc. sg. m. — son) · ज्येष्ठम् (acc. sg. m. — eldest; printed जयेष्ठं) · द्रुपदकन्यया (instr. sg. f. — by Drupada's daughter) · दुर्योधनम् (acc. sg. m. — Duryodhana) · अविज्ञानात् (abl. sg. n. — from ignorance) · प्राज्ञचक्षुः (nom. sg. m. — with eyes of wisdom: प्राज्ञ + चक्षुस्; printed प्ज्ञाचक्षु) · नरेश्वरः (nom. sg. m. — the lord of men)
 
 **Imagery, sound & craft:** faces reading conduct gives the image motion; the listening assembly fixes its scale.
 
@@ -290,7 +290,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** Draupadī/Kṛṣṇā becomes the instrument through which the royal gift-giving advances.
 
-**Word-by-word:** **अथ** — now; then · **द्रौपद्या** — by/with Draupadī · **वै** — indeed · **पुत्रं** — son · **दुर्योधनं** — Duryodhana · **तदा** — then; at that time
+**Word-by-word:** अथ (indecl. — then) · तु (indecl. — but) · आज्ञापयामास (perf. 3 sg. caus. of आ-√ज्ञा — ordered) · द्रौपद्याः (gen. sg. f. — for Draupadī; printed द्रौपद्या) · भूषणम् (acc. sg. n. — ornament) · बहु (acc. sg. n. — abundant) · आनीयताम् (imper. pass. 3 sg. of आ-√नी — let be brought) · वै (indecl. — indeed) · कृष्णा (nom. sg. f. — Kṛṣṇā) · इति (indecl. — thus) · पुत्रम् (acc. sg. m. — son) · दुर्योधनम् (acc. sg. m. — Duryodhana) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** golden ornaments defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -306,7 +306,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** The narrative ties Vidura’s movement to the court’s recognition of royal birth.
 
-**Word-by-word:** **अथ** — now; then · **स्म** — स्मा , a particle perhaps originally equivalent to ‘ever’, ‘always’ (secure stem under the printed inflection) · **पश्चाद्विदुर** — in for °चात् (secure stem under the printed inflection) · **इति** — thus; so (closing a quotation)
+**Word-by-word:** अथ (indecl. — then) · स्म (indecl. — indeed) · पश्चात् (indecl. — afterward) · विदुरः (nom. sg. m. — Vidura) · आचख्यौ (perf. 3 sg. of आ-√ख्या — told) · अम्बिकात्मजम् (acc. sg. m. — the son of Ambikā: अम्बिका + आत्मज) · कौरव्याः (nom. pl. m. — the Kauravyas) · इति (indecl. — thus) · सामान्यात् (abl. sg. n. — from the general term) · न (indecl. — not) · मन्येथाः (opt. 2 sg. of √मन् — you should think; printed मन्येथास्तव) · तव (gen. sg. of युष्मद् — your) · आत्मजान् (acc. pl. m. — sons)
 
 **Imagery, sound & craft:** “Only afterward did Vidura tell the son of” turns faces reading conduct into the verse’s hinge; the listening assembly gives the eye a resting place.
 
@@ -322,7 +322,7 @@ After the svayaṃvara the kings disperse. Duryodhana returns despondent with br
 
 **What happens:** A specific decision or event appears in the collision of the two armies; Draupadī/Kṛṣṇā embodies it.
 
-**Word-by-word:** **इति** — thus; so (closing a quotation) · **पाण्डुनन्दनाः** — Pāṇḍu (secure stem under the printed inflection) · **कृष्णया** — by Kṛṣṇā/Draupadī · **पार्था** — Pārthas; sons of Pṛthā · **राजसङ्गरात्** — belonging or relating to the quality रजस् , endowed with or influenced by the quality of passion, passionate (secure stem under the printed inflection)
+**Word-by-word:** वर्धन्त (pres. 3 pl. of √वृध् — prosper; printed वर्धन्त) · इति (indecl. — thus) · मत् (abl. sg. of अस्मद् — from my) · वाक्यात् (abl. sg. n. — speech; printed मद्धाक्यात्) · वर्धिताः (nom. pl. m. pp. of √वृध् — prospered; printed द्धर्धिताः) · पाण्डुनन्दनाः (nom. pl. m. — the sons of Pāṇḍu: पाण्डु + नन्दन) · कृष्णया (instr. sg. f. — by Kṛṣṇā) · संवृताः (nom. pl. m. pp. of सम्-√वृ — chosen) · पार्थाः (nom. pl. m. — the Pārthas) · विमुक्ताः (nom. pl. m. pp. of वि-√मुच् — released) · राजसङ्गरात् (abl. sg. m. — from the battle of kings: राज + सङ्गर)
 
 **Imagery, sound & craft:** The verse works by contrast, setting meeting weapons and dust beside the listening assembly.
 

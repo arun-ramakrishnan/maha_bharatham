@@ -22,7 +22,7 @@ The farewell liturgy: feet clasped in order of seniority, mothers circumambulate
 
 **What happens:** [Verse missing in the OCR slice; store cell verified against EN and quoted verbatim] The first farewell is bodily: mounting wind-yoked rathas (chariots), the brothers clasp Bhīṣma's pādau (feet) ārtavat (in sorrow) — homage paid to the one elder who could not protect them.
 
-**Word-by-word:** पाण्डवास्तु रथान्युक्तान् ("the Pāṇḍavas, the chariots yoked,") · सदश्वैरनिलोपमैः ("with steeds like the wind,") · आरोहमाणा ("mounting,") · भीष्मस्य पादौ जगृहुरार्तवत् ("Bhīṣma's feet they clasped, sorrowing")
+**Word-by-word:** पाण्डवाः (printed पाण्डवास्तु, read पाण्डवाः; nom. pl. m. — the Pāṇḍavas) · तु (indecl. — then) · रथान् (acc. pl. m. of रथ — chariots) · युक्तान् (pp. acc. pl. m. of √युज् — yoked) · सदश्वैः (instr. pl. m. of सदश्व — with noble steeds) · अनिलोपमैः (instr. pl. m. — swift as the wind) · आरोहमाणाः (pres. part. nom. pl. m. of आ + √रुह् — mounting) · भीष्मस्य (gen. sg. m. — of Bhīṣma) · पादौ (printed पादौं, read पादौ; acc. du. m. of पाद — the pair of feet) · जगृहुः (perf. 3 pl. of √ग्रह् — they clasped) · आर्तवत् (indecl. — in sorrow)
 
 > राज्ञश्च धृतराष्ट्रस्य द्रोणस्य च महात्मनः। अन्येषां चैव वृद्धानां कृपस्य विदुरस्य च ॥ २ ॥
 
@@ -30,7 +30,7 @@ The farewell liturgy: feet clasped in order of seniority, mothers circumambulate
 
 **What happens:** The litany of feet continues in seniority-order — the king who banished them, the guru whose fee-pact binds them, the elders, Kṛpa, Vidura — each pair of feet held in turn, no word recorded.
 
-**Word-by-word:** राज्ञश्च धृतराष्ट्रस्य ("and the king's — Dhṛtarāṣṭra's —") · द्रोणस्य च महात्मनः ("and Droṇa's, the great-souled,") · अन्येषां चैव वृद्धानाम् ("and of the other elders,") · कृपस्य विदुरस्य च ("and Kṛpa's and Vidura's")
+**Word-by-word:** राज्ञः (gen. sg. m. of राजन् — of the king) · च (indecl. — and) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · द्रोणस्य (gen. sg. m. — of Droṇa) · च (indecl. — and) · महात्मनः (gen. sg. m. — of the great-souled) · अन्येषाम् (gen. pl. m. of अन्य — of the other) · च (indecl. — and) · एव (indecl. — indeed) · वृद्धानाम् (gen. pl. m. of वृद्ध — elders) · कृपस्य (gen. sg. m. — of Kṛpa) · विदुरस्य (gen. sg. m. — of Vidura) · च (indecl. — and)
 
 > एवं सर्वान्कुरून्वृद्धानभिवाद्य यतब्रताः। समालिङ्ल समानान्वै बालैश्चाप्यभिवादिताः ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The farewell liturgy: feet clasped in order of seniority, mothers circumambulate
 
 **What happens:** The social order is walked through completely: elders saluted, equals (samatās) embraced, youths' obeisances received — the brothers take leave of the entire kin-ladder in a single formula of propriety.
 
-**Word-by-word:** एवं सर्वान्कुरून्वृद्धान् ("thus all the Kuru elders,") · अभिवाद्य यतब्रताः ("saluting, vow-keeping,") · समालिङ्गन् समानान्वै ("embracing their equals,") · बालैश्चाप्यभिवादिताः ("and saluted by the youths")
+**Word-by-word:** एवम् (indecl. — thus) · सर्वान् (acc. pl. m. of सर्व — all) · कुरून् (acc. pl. m. of कुरु — Kuru elders) · वृद्धान् (acc. pl. m. of वृद्ध — elders) · अभिवाद्य (gerund of अभि + √वद् — having saluted) · यतव्रताः (printed यतब्रताः, read यतव्रताः; nom. pl. m. — men of steadfast vows) · समालिङ्गन् (printed समालिङ्ल, read समालिङ्गन्; imperfect 3 pl. of सम् + आ + √लिङ्ग् — they embraced) · समानान् (acc. pl. m. of समान — their equals) · वै (indecl. — indeed) · बालैः (instr. pl. m. of बाल — by the youths) · च (indecl. — and) · अपि (indecl. — also) · अभिवादिताः (pp. nom. pl. m. causative of अभि + √वद् — saluted, receiving salutations)
 
 > सर्वा मातृस्तथाऽऽपृच्छ्य कृत्वा चैव प्रदक्षिणम्। प्रकृतीरपि सर्वाश्च प्रयुर्वारणावतम् ॥ ४ ॥
 
@@ -46,7 +46,7 @@ The farewell liturgy: feet clasped in order of seniority, mothers circumambulate
 
 **What happens:** The rite of departure: leave-taking of all the mātṛs (mothers), pradakṣiṇa (ritual circumambulation) around them and around the prakṛtis (subjects/court) — and then the road: prayayuḥ vāraṇāvatam (they went to Vāraṇāvata).
 
-**Word-by-word:** सर्वा मातॄस्तथाऽऽपृच्छ्य ("taking leave of all the mothers,") · कृत्वा चैव प्रदक्षिणम् ("making the circumambulation too,") · प्रकृतीरपि सर्वाश्च ("and all the subjects as well,") · प्रयुर्वारणावतम् ("they went to Vāraṇāvata")
+**Word-by-word:** सर्वाः (acc. pl. f. of सर्व — all) · मातृः (acc. pl. f. of मातृ — the mothers) · तथा (indecl. — and likewise) · आपृच्छ्य (gerund of आ + √पृच्छ् — having taken leave) · कृत्वा (gerund of √कृ — having made) · च (indecl. — and) · एव (indecl. — indeed) · प्रदक्षिणम् (acc. sg. n. of प्रदक्षिण — a circumambulation) · प्रकृतीः (acc. pl. f. of प्रकृति — around the subjects) · अपि (indecl. — also) · सर्वाः (acc. pl. f. of सर्व — all) · च (indecl. — and) · प्रायुः (printed प्रयुः, read प्रायुः; perf. 3 pl. of प्र + √या — they set out) · वारणावतम् (acc. sg. n. — to Vāraṇāvata)
 
 > विदुरश्च महाप्राज्ञस्तथास्ये कुरुपुङ्गवाः। नगराश्च पुरुषव्याधानवियुः शोकक्लान्तिताः ॥ ५ ॥
 
@@ -54,7 +54,7 @@ The farewell liturgy: feet clasped in order of seniority, mothers circumambulate
 
 **What happens:** The city itself walks out: Vidura mahāprājña (supremely wise), other kuru-puṅgavāḥ (foremost Kurus), and the nagara-jana (townsfolk) — śoka-karśitāḥ (wasted by grief) — follow the puruṣa-vyāghrān (tigers among men) on the road.
 
-**Word-by-word:** विदुरश्च महाप्राज्ञः ("and Vidura, supremely wise,") · तथास्ये कुरुपुङ्गवाः ("and the other foremost Kurus,") · नगराश्च पुरुषव्याधान् ("and the townsfolk the man-tigers,") · अन्वियुः शोकक्लान्तिताः ("followed, wasted by grief")
+**Word-by-word:** विदुरः (nom. sg. m. — Vidura) · च (indecl. — and) · महाप्राज्ञः (nom. sg. m. — supremely wise) · तथा (indecl. — and likewise) · अन्ये (printed तथास्ये, read अन्ये; nom. pl. m. of अन्य — other) · कुरुपुङ्गवाः (nom. pl. m. — foremost Kurus, bulls among the Kurus) · नगराः (nom. pl. m. of नगर — townsfolk) · च (indecl. — and) · पुरुषव्याघ्रान् (acc. pl. m. — those tigers among men) · अन्वियुः (imperfect 3 pl. of अनु + √इ — they followed) · शोकक्लान्तिताः (pp. nom. pl. m. of √क्लम् — wasted, exhausted with grief)
 
 **Imagery, sound & craft:** the sequence is a farewell in descending altitude — feet, embraces, circumambulation, and then a whole grieving city on foot behind chariots; the road itself is introduced before any word of protest, as if the text wants the image of departure first and its meaning second.
 
@@ -72,7 +72,7 @@ The city's fearless Brahmins say aloud what no elder will say: the king is crook
 
 **What happens:** The speakers are identified twice over: brāhmaṇāḥ nirbhayāḥ (fearless Brahmins) — the license for plain speech — and bhṛśa-duḥkhitāḥ (exceedingly grieved) at the sight of the dīnān (downcast) Pāṇḍu-sons.
 
-**Word-by-word:** तत्र केचिद्भुवन्ति स्म ब्राह्मणा निर्भयास्तदा ("there certain fearless Brahmins then spoke,") · दीनान्दृष्टा पाण्डुसुतान् ("seeing the sons of Pāṇḍu despondent,") · अतीव भृशदुःखिताः ("exceedingly sorrowful")
+**Word-by-word:** तत्र (indecl. — there) · केचित् (nom. pl. m. of किम् — certain ones) · भवन्ति (printed भुवन्ति, read भवन्ति; pres. 3 pl. of √भू — they were, spoke) · स्म (indecl. — indeed, past speaker particle) · ब्राह्मणाः (nom. pl. m. of ब्राह्मण — Brahmins) · निर्भयाः (nom. pl. m. — fearless) · तदा (indecl. — then) · दीनान् (acc. pl. m. — downcast) · दृष्ट्वा (gerund of √दृश् — having beheld) · पाण्डुसुतान् (acc. pl. m. — the sons of Pāṇḍu) · अतीव (indecl. — exceedingly) · भृशदुःखिताः (nom. pl. m. — deeply afflicted with sorrow)
 
 > विषमं प्यते राजा सर्वथा स सुमन्दधीः। कौरव्यो धृतराष्ट्रस्तु न च धर्मं प्रपश्यति ॥ ७ ॥
 
@@ -80,7 +80,7 @@ The city's fearless Brahmins say aloud what no elder will say: the king is crook
 
 **What happens:** The indictment opens with diagnosis: viṣamam paśyate (he sees crookedly) in every way; he is sumanda-dhīḥ (utterly dull-witted) — and the refusal: dharmaṃ na prapaśyati (he does not see dharma at all).
 
-**Word-by-word:** विषमं प्यते राजा ("crookedly the king sees,") · सर्वथा स सुमन्दधीः ("in every way he, of utterly dull wit,") · कौरव्यो धृतराष्ट्रस्तु ("the Kauravya Dhṛtarāṣṭra,") · न च धर्मं प्रपश्यति ("and dharma he does not see")
+**Word-by-word:** विषमम् (acc. sg. n. — crookedly) · पश्यते (printed प्यते, read पश्यते; pres. 3 sg. of √पश्य — he sees) · राजा (nom. sg. m. of राजन् — the king) · सर्वथा (indecl. — in every way) · सः (nom. sg. m. of तद् — he) · सुमन्दधीः (nom. sg. m. — utterly dull-witted) · कौरव्यः (nom. sg. m. — the Kauravya) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · तु (indecl. — indeed) · न (indecl. — not) · च (indecl. — and) · धर्मम् (acc. sg. m. of धर्म — dharma) · प्रपश्यति (pres. 3 sg. of प्र + √पश्य — he perceives)
 
 > न हि पापमपापात्मा रोचयिष्यति पाण्डवः। भीमो वा बलिनां श्रेष्ठः कौन्तेयो वा धनञ्चयः ॥ ८ ॥
 
@@ -88,7 +88,7 @@ The city's fearless Brahmins say aloud what no elder will say: the king is crook
 
 **What happens:** The defense by character: apāpātmā (the sinless-souled) Pāṇḍava would never rochayiṣyati (countenance) pāpa (evil) — nor Bhīma bali-nāṃ śreṣṭhaḥ (best of the strong), nor Kaunteya Dhanañjaya; the exile proves the exiles are innocent.
 
-**Word-by-word:** न हि पापमपापात्मा ("never would the sinless-souled,") · रोचयिष्यति पाण्डवः ("countenance evil — the Pāṇḍava,") · भीमो वा बलिनां श्रेष्ठः ("nor Bhīma, best of the strong,") · कौन्तेयो वा धनञ्चयः ("nor Kuntī's son Dhanañjaya")
+**Word-by-word:** न (indecl. — never, not) · हि (indecl. — indeed) · पापम् (acc. sg. n. of पाप — evil) · अपापात्मा (nom. sg. m. — the sinless-souled one) · रोचयिष्यति (fut. 3 sg. causative of √रुच् — would countenance) · पाण्डवः (nom. sg. m. — the Pāṇḍava) · भीमः (nom. sg. m. — Bhīma) · वा (indecl. — nor, or) · बलिनाम् (gen. pl. m. of बलिन् — of the strong) · श्रेष्ठः (nom. sg. m. — foremost) · कौन्तेयः (nom. sg. m. — son of Kuntī) · वा (indecl. — nor) · धनञ्जयः (nom. sg. m. — Dhanañjaya)
 
 > कुत एव महात्मानौ माद्रीपुत्रौ करिष्यतः। तान्राज्यं पितृतः प्राप्तान्धृतराष्ट्रो न मृष्यति ॥ ९ ॥
 
@@ -96,7 +96,7 @@ The city's fearless Brahmins say aloud what no elder will say: the king is crook
 
 **What happens:** The a fortiori completes and the motive is named: the mahātmānau Mādrī-putrau (great-souled Mādrī-sons) least of all; and the wound — rājyaṃ pitṛtaḥ prāptān (them, obtaining the kingdom from the father), dhṛtarāṣṭro na mṛṣyate (Dhṛtarāṣṭra cannot endure).
 
-**Word-by-word:** कुत एव महात्मानौ ("how much less the two great-souled,") · माद्रीपुत्रौ करिष्यतः ("the sons of Mādrī would do so,") · तान्राज्यं पितृतः प्राप्तान् ("them, gaining the kingdom from the father,") · धृतराष्ट्रो न मृष्यते ("Dhṛtarāṣṭra does not endure")
+**Word-by-word:** कुतः (printed कुत, read कुतः; indecl. — how much less) · एव (indecl. — indeed) · महात्मानौ (nom. du. m. — the two great-souled ones) · माद्रीपुत्रौ (nom. du. m. — the two sons of Mādrī) · करिष्यतः (fut. 3 du. of √कृ — would they do so) · तान् (acc. pl. m. of तद् — them) · राज्यम् (acc. sg. n. of राज्य — the kingdom) · पितृतः (indecl. — from their father) · प्राप्तान् (pp. acc. pl. m. of प्र + √आप् — having obtained, inheriting) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · न (indecl. — not) · मृष्यते (pres. 3 sg. pass. of √मृष् — does he endure, tolerate)
 
 > अधर्म्यमिदमत्यन्तं कथं भीष्मोऽनुमन्यते। विवास्यमानानस्थाने नगरे योऽभिमन्यते ॥ १० ॥
 
@@ -104,7 +104,7 @@ The city's fearless Brahmins say aloud what no elder will say: the king is crook
 
 **What happens:** The indictment widens to the conscience of the house: adharmyam idam atyantam (this utterly unrighteous deed) — kathaṃ bhīṣmo'numanyate (how does Bhīṣma approve?), he who concurs in their vivāsya-mānān (being banished) from the city?
 
-**Word-by-word:** अधर्म्यमिदमत्यन्तम् ("this deed utterly unrighteous,") · कथं भीष्मोऽनुमन्यते ("how does Bhīṣma approve?") · विवास्यमानानस्थाने ("them being banished unrightly,") · नगरे योऽभिमन्यते ("from the city — he who concurs")
+**Word-by-word:** अधर्म्यम् (nom. sg. n. — unrighteous) · इदम् (nom. sg. n. of इदम् — this) · अत्यन्तम् (indecl. — utterly) · कथम् (indecl. — how) · भीष्मः (nom. sg. m. — Bhīṣma) · अनुमन्यते (pres. 3 sg. of अनु + √मन् — does he approve) · विवास्यमानान् (pres. part. acc. pl. m. causative of वि + √वस् — being banished) · अस्थाने (loc. sg. n. of अस्थान — improperly, out of place) · नगरे (loc. sg. n. of नगर — from the city) · यः (nom. sg. m. of यद् — he who) · अभिमन्यते (pres. 3 sg. of अभि + √मन् — consents, concurs)
 
 > पितेव हि नृपोऽस्माकमभूच्छान्तनवः पुरा। विचित्रवीयों राजर्षिः पाण्डुश्च कुरुनन्दनः ॥ ११ ॥
 
@@ -112,7 +112,7 @@ The city's fearless Brahmins say aloud what no elder will say: the king is crook
 
 **What happens:** [Verse missing in the OCR slice; store cell verified against EN and quoted verbatim] The memory that indicts: like a father was the king of ours — Śantanu's son (Bhīṣma) of old, the rājarṣi (royal sage) Vicitravīrya, Pāṇḍu kuru-nandana (Kuru-delight) — the generation of fathers against the present refusal of fatherhood.
 
-**Word-by-word:** पितेव हि नृपोऽस्माकम् ("like a father of old was the king,") · अभूच्छान्तनवः पुरा ("Śantanu's son, of old,") · विचित्रवीयों राजर्षिः ("Vicitravīrya the royal seer,") · पाण्डुश्च कुरुनन्दनः ("and Pāṇḍu, Kuru's delight")
+**Word-by-word:** पिता (nom. sg. m. of पितृ — a father) · इव (indecl. — like) · हि (indecl. — indeed) · नृपः (nom. sg. m. — the king) · अस्माकम् (gen. pl. of अस्मद् — to us) · अभूत् (aor. 3 sg. of √भू — was) · शान्तनवः (nom. sg. m. — son of Śantanu) · पुरा (indecl. — of old) · विचित्रवीर्यः (printed विचित्रवीयों, read विचित्रवीर्यः; nom. sg. m. — Vicitravīrya) · राजर्षिः (nom. sg. m. — the royal sage) · पाण्डुः (nom. sg. m. — Pāṇḍu) · च (indecl. — and) · कुरुनन्दनः (nom. sg. m. — delight of the Kurus)
 
 > स तस्मिन्पुरुषव्याघ्रे देवभावं गते सति। राजपुत्रानिमान्बालान्धृतराष्ट्रो न मृष्यति ॥ १२ ॥
 
@@ -120,7 +120,7 @@ The city's fearless Brahmins say aloud what no elder will say: the king is crook
 
 **What happens:** The causal chain is stated flatly: that puruṣa-vyāghre (tiger among men) deva-bhāvaṃ gate (gone to the divine state), Dhṛtarāṣṭra cannot endure these bālān (young) rāja-putrān (princes) — grief for the dead father converted into hatred of the living sons.
 
-**Word-by-word:** स तस्मिन्पुरुषव्याघ्रे ("he — that tiger among men,") · देवभावं गते सति ("having gone to godhood,") · राजपुत्रानिमान्बालान् ("these young princes,") · धृतराष्ट्रो न मृष्यते ("Dhṛtarāṣṭra does not endure")
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तस्मिन् (loc. sg. m. of तद् — when that) · पुरुषव्याघ्रे (loc. sg. m. — tiger among men) · देवभावम् (acc. sg. m. of देवभाव — to the state of the gods) · गते (pp. loc. sg. m. of √गम् — having gone) · सति (pres. part. loc. sg. n. of √अस् — being so) · राजपुत्रान् (acc. pl. m. — royal princes) · इमान् (acc. pl. m. of इदम् — these) · बालान् (acc. pl. m. of बाल — young ones) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · न (indecl. — not) · मृष्यते (pres. 3 sg. pass. of √मृष् — tolerates, endures)
 
 > वयमेतदनिच्छन्तः सर्व एव पुरोत्तमात्। गृहान्विहाय गच्छामो यत्र गन्ता युधिष्ठिरः ॥ १३ ॥
 
@@ -128,7 +128,7 @@ The city's fearless Brahmins say aloud what no elder will say: the king is crook
 
 **What happens:** The pledge: anicchantāḥ (unwilling), all of us, from this purottamāt (best of cities) — gṛhān vihāya gacchāmaḥ (abandoning homes we go) yatra gacchati yudhiṣṭhiraḥ (wherever Yudhiṣṭhira goes) — the city offers to become an exiled electorate.
 
-**Word-by-word:** वयमेतदनिच्छन्तः ("we, not accepting this,") · सर्व एव पुरोत्तमात् ("all of us, from the best of cities,") · गृहान्विहाय गच्छामः ("abandoning homes we go,") · यत्र गन्ता युधिष्ठिरः ("wherever Yudhiṣṭhira goes")
+**Word-by-word:** वयम् (nom. pl. of अस्मद् — we) · एतत् (acc. sg. n. of एतद् — this) · अनिच्छन्तः (pres. part. nom. pl. m. of √इष् — unwilling, not accepting) · सर्वे (nom. pl. m. of सर्व — all) · एव (indecl. — indeed) · पुरोत्तमात् (abl. sg. n. of पुरोत्तम — from this best of cities) · गृहान् (acc. pl. n. of गृह — our homes) · विहाय (gerund of वि + √हा — having abandoned) · गच्छामः (pres. 1 pl. of √गम् — let us go) · यत्र (indecl. — wherever) · गन्ता (nom. sg. m. ktavatu of √गम् — will go) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira)
 
 **Imagery, sound & craft:** the speech is a public prosecutorial arc — diagnosis, defense-by-character, motive, complicity, and pledge — delivered in the street, to faces; its grammar keeps returning to the verb "see" (paśyate, prapaśyati, dṛṣṭā): the city can see what the blind king and the silent elders cannot, or will not.
 
@@ -146,7 +146,7 @@ Yudhiṣṭhira refuses the city's loyalty, converts obedience into a vow — an
 
 **What happens:** The reply is framed as deliberation: manasā dhyātvā (having reflected in mind), he — dharmarājaḥ (the dharma-king), duḥkha-karśitaḥ (wasted by grief) himself — addresses the duḥkhitān (grieving) paurān (citizens).
 
-**Word-by-word:** तांस्तथा वादिनः पौरान् ("them thus speaking, the citizens,") · दुःखितान्दुः्खकर्शितः ("grieved — himself grief-wasted,") · उवाच मनसा ध्यात्वा ("he addressed, having pondered in mind,") · धर्मराजो युधिष्ठिरः ("Dharmarāja Yudhiṣṭhira")
+**Word-by-word:** तान् (acc. pl. m. of तद् — to those) · तथा (indecl. — thus) · वादिनः (pres. part. acc. pl. m. of √वद् — speaking) · पौरान् (acc. pl. m. of पौर — citizens) · दुःखितान् (acc. pl. m. — sorrowful ones) · दुःखकर्शितः (printed दुः्खकर्शितः, read दुःखकर्शितः; pp. nom. sg. m. causative of √कृश् — himself wasted by grief) · उवाच (perf. 3 sg. of √वच् — spoke) · मनसा (instr. sg. n. of मनस् — in his mind) · ध्यात्वा (gerund of √ध्यै — having reflected) · धर्मराजः (nom. sg. m. — the righteous king) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira)
 
 > पिता मान्यो गुरुः श्रेष्ठो यदाह पृथिवीपतिः। अशङ्कमानैस्तत्कार्यमस्माभिरिति नो व्रतम् ॥ १५ ॥
 
@@ -154,7 +154,7 @@ Yudhiṣṭhira refuses the city's loyalty, converts obedience into a vow — an
 
 **What happens:** The doctrine of obedience: the king is pitā (father), mānyaḥ (revered), guruḥ śreṣṭhaḥ (supreme preceptor); whatever the pṛthivīpati (lord of earth) says, that work, aśaṅkamānaiḥ (without entertaining suspicion), must be done by us — iti naḥ vratam (this is our vow).
 
-**Word-by-word:** पिता मान्यो गुरुः श्रेष्ठो ("father — revered elder, supreme guru,") · यदाह पृथिवीपतिः ("whatever the lord of earth commands,") · अशङ्कमानैस्तत्कार्यम् ("that work without suspicion,") · अस्माभिरिति नो व्रतम् ("by us — this is our vow")
+**Word-by-word:** पिता (nom. sg. m. of पितृ — our father) · मान्यः (nom. sg. m. — revered elder) · गुरुः (nom. sg. m. of गुरु — supreme preceptor) · श्रेष्ठः (nom. sg. m. — supreme) · यत् (nom. sg. n. of यद् — whatever) · आह (perf. 3 sg. of √आह — he commands, says) · पृथिवीपतिः (nom. sg. m. — the lord of the earth) · अशङ्कमानैः (pres. part. instr. pl. m. of आ + √शङ्क् — without entertaining suspicion) · तत् (nom. sg. n. of तद् — that) · कार्यम् (nom. sg. n. of कार्य — the deed to be done) · अस्माभिः (instr. pl. of अस्मद् — by us) · इति (indecl. — thus) · नः (gen. pl. of अस्मद् — our) · व्रतम् (nom. sg. n. of व्रत — vow)
 
 > भवन्तः सुहृदोऽस्माकं यात कृत्वा प्रदक्षिणम्। प्रतिन्य तथाऽऽशीर्भिर्निवर्तध्वं यथागृहम् ॥ १६ ॥
 
@@ -162,7 +162,7 @@ Yudhiṣṭhira refuses the city's loyalty, converts obedience into a vow — an
 
 **What happens:** The refusal in courtesy-grammar: you are our suhṛdaḥ (true friends) — now make the pradakṣiṇa, bless us, and nivartadhvam yathā-gṛham (return each to your home); the offer of solidarity is dissolved with blessings.
 
-**Word-by-word:** भवन्तः सुहृदोऽस्माकम् ("you are our true friends,") · यात कृत्वा प्रदक्षिणम् ("go, making the circumambulation,") · प्रतिन्य तथाऽऽशीर्भिः ("rejoicing with blessings,") · निवर्तध्वं यथागृहम् ("return each to your home")
+**Word-by-word:** भवन्तः (nom. pl. m. of भवत् — you) · सुहृदः (nom. pl. m. of सुहृद् — true friends) · अस्माकम् (gen. pl. of अस्मद् — our) · यात (imper. 2 pl. of √या — go) · कृत्वा (gerund of √कृ — having made) · प्रदक्षिणम् (acc. sg. n. of प्रदक्षिण — a circumambulation) · प्रीत्या (printed प्रतिन्य, read प्रीत्या; instr. sg. f. of प्रीति — with joy, rejoicing) · तथा (indecl. — and likewise) · आशीर्भिः (instr. pl. f. of आशिस् — with blessings) · निवर्तध्वम् (imper. 2 pl. of नि + √वृत् — return) · यथागृहम् (indecl. — each to his own home)
 
 > यदा तु कार्यमस्माकं भवद्धिरुपपत्स्यते। तदा करिष्यथास्माकं प्रियाणि च हितानि च ॥ १७ ॥
 
@@ -170,7 +170,7 @@ Yudhiṣṭhira refuses the city's loyalty, converts obedience into a vow — an
 
 **What happens:** And the promise behind the refusal: yadā (when) our kārya (cause) is upapatSyate (served) by you — tadā (then) you shall do for us what is priyāṇi (dear) and hitāni (beneficial): the city's loyalty is banked, not declined.
 
-**Word-by-word:** यदा तु कार्यमस्माकम् ("when the work of ours,") · भवद्धिरुपपत्स्यते ("falls to be served by you,") · तदा करिष्यथास्माकम् ("then you shall do for us,") · प्रियाणि च हितानि च ("things dear and things beneficial")
+**Word-by-word:** यदा (indecl. — when) · तु (indecl. — indeed) · कार्यम् (nom. sg. n. of कार्य — our cause) · अस्माकम् (gen. pl. of अस्मद् — our) · भवद्धिः (instr. pl. of भवत् — by you) · उपपत्स्यते (fut. 3 sg. pass. of उप + √पद् — will be served, accomplished) · तदा (indecl. — then) · करिष्यथ (fut. 2 pl. of √कृ — you shall do) · अस्माकम् (gen. pl. of अस्मद् — for us) · प्रियाणि (acc. pl. n. of प्रिय — what is dear) · च (indecl. — and) · हितानि (acc. pl. n. of हित — what is beneficial) · च (indecl. — and)
 
 > एवमुक्तास्तदा पौराः कृत्वा चापि प्रदक्षिणम्। आशीर्भिश्चाभिनन्द्यैताञ्चग्मुर्गगरमेव हि ॥ १८ ॥
 
@@ -178,7 +178,7 @@ Yudhiṣṭhira refuses the city's loyalty, converts obedience into a vow — an
 
 **What happens:** Obedience on both sides: the citizens do exactly as told — pradakṣiṇam kṛtvā (circumambulating), āśīrbhiḥ abhinandya (rejoicing with blessings) — and return to the nagara (city), leaving the road to the exiles.
 
-**Word-by-word:** एवमुक्तास्तदा पौराः ("thus addressed, the citizens,") · कृत्वा चापि प्रदक्षिणम् ("making the circumambulation,") · आशीर्भिश्चाभिनन्द्यैतान् ("blessing them and rejoicing,") · चग्मुर्गगरमेव हि ("returned to the city indeed")
+**Word-by-word:** एवम् (indecl. — thus) · उक्ताः (pp. nom. pl. m. of √वच् — addressed) · तदा (indecl. — then) · पौराः (nom. pl. m. of पौर — the citizens) · कृत्वा (gerund of √कृ — having performed) · च (indecl. — and) · अपि (indecl. — also) · प्रदक्षिणम् (acc. sg. n. of प्रदक्षिण — circumambulation) · आशीर्भिः (instr. pl. f. of आशिस् — with blessings) · च (indecl. — and) · अभिनन्द्य (gerund causative of अभि + √नन्द् — having greeted joyfully) · एतान् (acc. pl. m. of एतद् — them) · चग्मुः (perf. 3 pl. of √गम् — they went, returned) · नगरम् (printed गगरम्, read नगरम्; acc. sg. n. of नगर — to the city) · एव (indecl. — indeed) · हि (indecl. — indeed)
 
 **Imagery, sound & craft:** the exchange is a formal inversion of 1.152's street-praise: then the citizens named Yudhiṣṭhira heir; now they offer themselves as exiles and are sent home — the same courtesies (pradakṣiṇa, āśīr) used twice to close the same subject; and the vow's grammar (aśaṅkamānaiḥ — "without entertaining suspicion") is the exact property the plotters' plan requires of him.
 
@@ -196,7 +196,7 @@ With the city gone, Vidura speaks — wise to wise, in the coded grammar the arc
 
 **What happens:** The stage clears before the speech: paukreṣu vinivṛtteṣu (the citizens turned back), Vidura — sarva-dharma-vit (knower of all dharma) — bodhayan (enlightening) the pāṇḍava-śreṣṭham (best of Pāṇḍavas), speaks.
 
-**Word-by-word:** पौरेषु विनिवृत्तेषु ("the citizens having turned back,") · विदुरः सर्वधर्मवित् ("Vidura, the all-dharma knower,") · बोधयन्पाण्डवश्रेष्ठम् ("enlightening the best of Pāṇḍavas,") · इदंवचनमब्रवीत् ("spoke this word")
+**Word-by-word:** पौरेषु (loc. pl. m. of पौर — the citizens) · विनिवृत्तेषु (pp. loc. pl. m. of वि + नि + √वृत् — having turned back) · विदुरः (nom. sg. m. — Vidura) · सर्वधर्मवित् (nom. sg. m. — knower of all dharma) · बोधयन् (pres. part. nom. sg. m. causative of √बुध् — enlightening) · पाण्डवश्रेष्ठम् (acc. sg. m. — the foremost of the Pāṇḍavas) · इदम् (acc. sg. n. of इदम् — these) · वचनम् (acc. sg. n. of वचन — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 > प्राज्ञः प्राज्ञं प्रलापज्ञः प्रलापज्ञमिदं वचः। यो जानाति परप्रज्ञां नीतिशास्तरानुसारिणीम्। विज्ञायेह तथा कुर्यादापदं निस्तरेद्यथा ॥ २० ॥
 
@@ -204,7 +204,7 @@ With the city gone, Vidura speaks — wise to wise, in the coded grammar the arc
 
 **What happens:** [Three-ṛc store cell quoted in full] The transmission protocol: prājñaḥ prājñam (wise to wise), pralāpa-jñaḥ (skilled in enigmatic speech) to pralāpa-jñam; the content: he who knows the para-prajñām (the other's design) nīti-śāstrānusāriṇīm (fashioned according to the treatises of policy) — having discerned it here, act so that āpadam nistareḥ (you escape the calamity).
 
-**Word-by-word:** प्राज्ञः प्राज्ञं प्रलापज्ञः ("wise to wise, enigma-skilled,") · प्रलापज्ञमिदं वचः ("to enigma-skilled this word,") · यो जानाति परप्रज्ञां नीतिशास्तरानुसारिणीम् ("he who knows the foe's design, treaty-scripture-conforming,") · विज्ञायेह तथा कुर्यादापदं निस्तरेद्यथा ("having discerned it here, so act — escape the calamity")
+**Word-by-word:** प्राज्ञः (nom. sg. m. — a wise man) · प्राज्ञम् (acc. sg. m. — to another wise man) · प्रलापज्ञः (nom. sg. m. — one skilled in enigmatic speech) · प्रलापज्ञम् (acc. sg. m. — to another skilled in enigmatic speech) · इदम् (acc. sg. n. of इदम् — this) · वचः (acc. sg. n. of वचस् — utterance) · यः (nom. sg. m. of यद् — he who) · जानाति (pres. 3 sg. of √ज्ञा — knows) · परप्रज्ञाम् (acc. sg. f. — the enemy's design) · नीतिशास्त्रानुसारिणीम् (printed नीतिशास्तरानुसारिणीम्, read नीतिशास्त्रानुसारिणीम्; acc. sg. f. — fashioned according to the treatises of policy) · विज्ञाय (gerund of वि + √ज्ञा — having discerned) · इह (indecl. — here) · तथा (indecl. — so) · कुर्यात् (opt. 3 sg. of √कृ — should act) · आपदम् (acc. sg. f. of आपद् — calamity) · निस्तरेत् (opt. 3 sg. of निस् + √तॄ — he may escape) · यथा (indecl. — in such a way that)
 
 **Imagery, sound & craft:** the verse announces its own cryptography — the pāda prājñaḥ prājñaṃ pralāpajñaḥ is a triple alliterative key-change after nineteen verses of plain speech; and its content names Kaṇika's manual exactly: the enemy's design is nīti-śāstrānusāriṇī — a page of 1.153 walking toward a wooden house.
 

@@ -22,7 +22,7 @@ The block opens with Arjuna's reaction and his request (1.190.1–4).
 
 **What happens:** Arjuna, hearing the Gandharva, shines with supreme devotion like the full moon.
 
-**Word-by-word:** स गन्धर्ववचः श्रुत्वा तत्तदा भरतर्षभ ("hearing that speech of the Gandharva then, O bull of the Bharatas") · अर्जुनः परया भत्त्या पूर्णचन्द्र इवाबभौ ("Arjuna shone with supreme devotion like the full moon").
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · गन्धर्ववचः (acc. sg. n. — speech of the Gandharva) · श्रुत्वा (gerund of √श्रु — hearing) · तत् (acc. sg. n. of तद् — that) · तदा (indecl. — at that time) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas) · अर्जुनः (nom. sg. m. — Arjuna) · परया (instr. sg. f. — supreme) · भक्त्या (printed भत्त्या, read भक्त्या; instr. sg. f. — devotion) · पूर्णचन्द्र (nom. sg. m. — full moon) · इव (indecl. — like) · अबभौ (printed अबभौ; perfect 3 sg. of √भा — shone)
 
 > उवाच च महेष्वासो गन्धर्वं कुरुसत्तमः। जातकौतूहलोऽतीव वसिष्ठस्य तपोबलात् ॥ २ ॥
 
@@ -30,7 +30,7 @@ The block opens with Arjuna's reaction and his request (1.190.1–4).
 
 **What happens:** Arjuna, curious about Vasiṣṭha's ascetic power, speaks to the Gandharva.
 
-**Word-by-word:** उवाच च महेष्वासो गन्धर्वं कुरुसत्तमः ("and the great bowman spoke to the Gandharva, best of the Kurus") · जातकौतूहलोऽतीव वसिष्ठस्य तपोबलात् ("filled with immense curiosity from Vasiṣṭha's ascetic power").
+**Word-by-word:** उवाच (perfect 3 sg. of √वच् — spoke) · च (indecl. — and) · महेष्वासः (printed महेष्वासो, read महेष्वासः; nom. sg. m. — great bowman) · गन्धर्वं (printed गन्धर्वं, read गन्धर्वम्; acc. sg. m. — to the Gandharva) · कुरुसत्तमः (nom. sg. m. — best of the Kurus) · जातकौतूहलः (printed जातकौतूहलो, read जातकौतूहलः; nom. sg. m. — filled with curiosity) · अतीव (indecl. — immensely) · वसिष्ठस्य (gen. sg. m. — of Vasiṣṭha) · तपोबलात् (abl. sg. n. — from ascetic power)
 
 > वसिष्ठ इति तस्यैतदरषेर्नाम त्वयेरितम्। एतदिच्छाम्यहं श्रोतुं यथावत्तद्धदस्व मे ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The block opens with Arjuna's reaction and his request (1.190.1–4).
 
 **What happens:** Arjuna asks to hear the full truth about Vasiṣṭha.
 
-**Word-by-word:** वसिष्ठ इति तस्यैतदरषेर्नाम त्वयेरितम् ("this name 'Vasiṣṭha' of that sage was uttered by you") · एतदिच्छाम्यहं श्रोतुं यथावत्तद्धदस्व मे ("this I desire to hear in full truth; tell me").
+**Word-by-word:** वसिष्ठ (nom. sg. m. — Vasiṣṭha) · इति (indecl. — thus) · तस्य (gen. sg. m. of तद् — of that) · एतत् (printed एतद्, read एतत्; nom. sg. n. of एतद् — this) · ऋषेः (printed अरषेर्, read ऋषेः; gen. sg. m. — of the sage) · नाम (nom. sg. n. — name) · त्वया (instr. sg. of त्वम् — by you) · ईरितं (printed ईरितं, read ईरितम्; pp. nom. sg. n. of √ईर् — uttered) · एतत् (printed एतद्, read एतत्; acc. sg. n. of एतद् — this) · इच्छामि (pres. 1 sg. of √इष् — I desire) · अहं (printed अहं, read अहम्; nom. sg. of अस्मद् — I) · श्रोतुं (printed श्रोतुं, read श्रोतुम्; infinitive of √श्रु — to hear) · यथावत् (indecl. — in full truth) · तत् (acc. sg. n. of तद् — that) · वदस्व (printed द्धदस्व, read वदस्व; imper. 2 sg. of √वद् — tell) · मे (dat. sg. of अस्मद् — to me)
 
 > य एष गन्धर्वपते पूर्वेषां नः पुरोहितः। आसीदेतन्ममाचक्ष्व क एष भगवानृषिः ॥ ४ ॥
 
@@ -46,7 +46,7 @@ The block opens with Arjuna's reaction and his request (1.190.1–4).
 
 **What happens:** Arjuna frames Vasiṣṭha as the family priest of the ancestors and asks for his identity.
 
-**Word-by-word:** य एष गन्धर्वपते पूर्वेषां नः पुरोहितः ("he who, O lord of Gandharvas, was family priest of our ancestors") · आसीदेतन्ममाचक्ष्व क एष भगवानृषिः ("declare to me who this blessed sage is").
+**Word-by-word:** यः (printed य, read यः; nom. sg. m. of यद् — he who) · एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · गन्धर्वपते (voc. sg. m. — O lord of Gandharvas) · पूर्वेषां (printed पूर्वेषां, read पूर्वेषाम्; gen. pl. m. — of ancestors) · नः (gen. pl. of अस्मद् — our) · पुरोहितः (nom. sg. m. — family priest) · आसीत् (printed आसीद्, read आसीत्; imperf. 3 sg. of √अस् — was) · एतत् (printed एतन्, read एतत्; acc. sg. n. of एतद् — this) · मम (gen. sg. of अस्मद् — to me) · आचक्ष्व (imper. 2 sg. of आ + √चक्ष् — declare) · कः (printed क, read कः; nom. sg. m. of किम् — who) · एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · भगवान् (nom. sg. m. — blessed) · ऋषिः (nom. sg. m. — sage)
 
 ## 1.190.5–7 — Vasiṣṭha's Identity: Conqueror of Desire and Wrath [Caitrarathaparva]
 
@@ -62,7 +62,7 @@ The Gandharva declares Vasiṣṭha's origin and his conquest of the senses (1.1
 
 **What happens:** Vasiṣṭha's identity: mind-born son of Brahmā, husband of Arundhatī; he conquered by austerity two unconquerable by immortals.
 
-**Word-by-word:** ब्रह्मणो मानसः पुत्रो वसिष्ठोऽरुन्धतीपतिः ("Vasiṣṭha, mind-born son of Brahmā, husband of Arundhatī") · तपसा निर्जितौ शश्वदजेयावमरैरपि ("perpetually conquered through austerity those unconquerable even by immortals").
+**Word-by-word:** ब्रह्मणः (printed ब्रह्मणो, read ब्रह्मणः; gen. sg. m. — of Brahmā) · मानसः (nom. sg. m. — mind-born) · पुत्रः (printed पुत्रो, read पुत्रः; nom. sg. m. — son) · वसिष्ठः (printed वसिष्ठो, read वसिष्ठः; nom. sg. m. — Vasiṣṭha) · अरुन्धतीपतिः (nom. sg. m. — husband of Arundhatī) · तपसा (instr. sg. n. — through austerity) · निर्जितौ (pp. nom. dual m. of निर् + √जि — conquered) · शश्वत् (indecl. — perpetually) · अजेयौ (nom. dual m. — unconquerable) · अमरैः (printed अमरैर्, read अमरैः; instr. pl. m. — by immortals) · अपि (indecl. — even)
 
 > कामक्रोधावुभौ यस्य चरणौ समुवाहतुः। इन्द्रियाणां वशकरो वशिष्ठ इति चोच्यते ॥ ६ ॥
 
@@ -70,7 +70,7 @@ The Gandharva declares Vasiṣṭha's origin and his conquest of the senses (1.1
 
 **What happens:** Desire and Wrath massaged his feet; he masters the senses (vaśa), hence "Vasiṣṭha."
 
-**Word-by-word:** कामक्रोधावुभौ यस्य चरणौ समुवाहतुः ("whose two feet both Desire and Wrath massaged") · इन्द्रियाणां वशकरो वशिष्ठ इति चोच्यते ("because he brings the senses under mastery (vaśa), he is called Vasiṣṭha").
+**Word-by-word:** कामक्रोधौ (printed कामक्रोधाव्, read कामक्रोधौ; nom. dual m. — Desire and Wrath) · उभौ (nom. dual m. — both) · यस्य (gen. sg. m. of यद् — whose) · चरणौ (nom. dual m. — two feet) · समुवाहतुः (perfect 3 dual of सम् + √वह् — massaged) · इन्द्रियाणां (printed इन्द्रियाणां, read इन्द्रियाणाम्; gen. pl. n. — of senses) · वशकरः (printed वशकरो, read वशकरः; nom. sg. m. — brings under mastery) · वशिष्ठः (printed वशिष्ठ, read वशिष्ठः; nom. sg. m. — Vasiṣṭha) · इति (indecl. — thus) · च (indecl. — and) · उच्यते (pres. pass. 3 sg. of √वच् — is called)
 
 > यथा कामश्च क्रोधश्च निर्जितावजितौ नरैः। जितारयो जिता लोकाः पन्थानश्च जिता दिशः ॥ ७ ॥
 
@@ -78,7 +78,7 @@ The Gandharva declares Vasiṣṭha's origin and his conquest of the senses (1.1
 
 **What happens:** The formula extends: as he conquered Desire and Wrath, so he conquers foes, worlds, paths, directions.
 
-**Word-by-word:** यथा कामश्च क्रोधश्च निर्जितावजितौ नरैः ("just as Desire and Wrath, unconquerable by mortals, were conquered") · जितारयो जिता लोकाः पन्थानश्च जिता दिशः ("his foes conquered, the worlds conquered, the paths and directions conquered").
+**Word-by-word:** यथा (indecl. — just as) · कामः (printed कामश्, read कामः; nom. sg. m. — Desire) · च (indecl. — and) · क्रोधः (printed क्रोधश्, read क्रोधः; nom. sg. m. — Wrath) · च (indecl. — and) · निर्जितौ (pp. nom. dual m. of निर् + √जि — conquered) · अजितौ (nom. dual m. — unconquered) · नरैः (instr. pl. m. — by mortals) · जितारयः (printed जितारयो, read जितारयः; nom. pl. m. — his foes conquered) · जिताः (printed जिता, read जिताः; pp. nom. pl. m. of √जि — conquered) · लोकाः (nom. pl. m. — worlds) · पन्थानः (printed पन्थानश्, read पन्थानः; nom. pl. m. — paths) · च (indecl. — and) · जिताः (printed जिता, read जिताः; pp. nom. pl. f. of √जि — conquered) · दिशः (nom. pl. f. — directions)
 
 **Imagery, sound & craft:** The etymology (vaśa → Vasiṣṭha) makes the sage's name a theory of mastery: one who masters the senses masters everything.
 
@@ -94,7 +94,7 @@ Vasiṣṭha's forbearance is his defining trait (1.190.8–10).
 
 **What happens:** Vasiṣṭha did not destroy the Kuśikas despite holding supreme righteous indignation at Viśvāmitra's offense.
 
-**Word-by-word:** यस्तु नोच्छेदनं चक्रे कुशिकानामुदारधीः ("that magnanimous one did not bring about extirpation of the Kuśikas") · विश्वामित्रापराधेन धारयन्मन्युमुत्तमम् ("holding supreme righteous indignation at Viśvāmitra's offense").
+**Word-by-word:** यः (printed यस्, read यः; nom. sg. m. of यद् — he who) · तु (indecl. — indeed) · न (indecl. — not) · उच्छेदनं (printed उच्छेदनं, read उच्छेदनम्; acc. sg. n. — extirpation) · चक्रे (perfect 3 sg. of √कृ — brought about) · कुशिकानां (printed कुशिकानां, read कुशिकानाम्; gen. pl. m. — of the Kuśikas) · उदारधीः (nom. sg. m. — magnanimous) · विश्वामित्रापराधेन (instr. sg. m. — by Viśvāmitra's offense) · धारयन् (pres. part. nom. sg. m. of √धृ — holding) · मन्युं (printed मन्युं, read मन्युम्; acc. sg. m. — indignation) · उत्तमं (printed उत्तमं, read उत्तमम्; acc. sg. m. — supreme)
 
 > पुत्रव्यसनसंतप्तः शक्तिमानप्यशक्तवत्। विश्वामित्रविनाशाय न चक्रे कर्म दारुणम् ॥ ९ ॥
 
@@ -102,7 +102,7 @@ Vasiṣṭha's forbearance is his defining trait (1.190.8–10).
 
 **What happens:** Scorched by grief for his sons, though capable, he acted powerless and did no terrible deed against Viśvāmitra.
 
-**Word-by-word:** पुत्रव्यसनसंतप्तः शक्तिमानप्यशक्तवत् ("scorched by grief over his sons' calamity, though capable, as if powerless") · विश्वामित्रविनाशाय न चक्रे कर्म दारुणम् ("performed no terrible deed for Viśvāmitra's destruction").
+**Word-by-word:** पुत्रव्यसनसंतप्तः (nom. sg. m. — scorched by grief over his sons' calamity) · शक्तिमान् (nom. sg. m. — capable) · अपि (indecl. — though) · अशक्तवत् (indecl. — as if powerless) · विश्वामित्रविनाशाय (dat. sg. m. — for Viśvāmitra's destruction) · न (indecl. — not) · चक्रे (perfect 3 sg. of √कृ — performed) · कर्म (acc. sg. n. — deed) · दारुणं (printed दारुणं, read दारुणम्; acc. sg. n. — terrible)
 
 > मृतांश्च पुनराहर्तु शक्तः पुत्रान्यमक्षयात्। कृतान्तं नातिचक्राम वेलामिव महोदधिः ॥ १० ॥
 
@@ -110,7 +110,7 @@ Vasiṣṭha's forbearance is his defining trait (1.190.8–10).
 
 **What happens:** Able to fetch his dead sons from Yama, he did not transgress Fate — like the ocean and its shore.
 
-**Word-by-word:** मृतांश्च पुनराहर्तु शक्तः पुत्रान्यमक्षयात् ("able to bring back his dead sons from Yama's abode") · कृतान्तं नातिचक्राम वेलामिव महोदधिः ("he did not transgress Fate, like the great ocean its shore").
+**Word-by-word:** मृतान् (printed मृतांश्, read मृतान्; acc. pl. m. — dead) · च (indecl. — and) · पुनराहर्तुम् (printed पुनराहर्तु, read पुनराहर्तुम्; infinitive of पुनर्-आ + √हृ — to bring back) · शक्तः (nom. sg. m. — able) · पुत्रान् (acc. pl. m. — sons) · यमक्षयात् (abl. sg. m. — from the abode of Yama) · कृतान्तं (printed कृतान्तं, read कृतान्तम्; acc. sg. m. — Fate) · न (indecl. — not) · अतिचक्राम (perfect 3 sg. of अति + √क्रम् — transgressed) · वेलां (printed वेलां, read वेलाम्; acc. sg. f. — its shore) · इव (indecl. — just as) · महोदधिः (nom. sg. m. — great ocean)
 
 **Imagery, sound & craft:** The ocean-shore simile (1.190.10) is the block's moral emblem: power held within limit is the sage's greatness.
 
@@ -124,7 +124,7 @@ Vasiṣṭha's utility to kingship: earth won, sacrifices performed (1.190.11–
 
 **What happens:** The Ikṣvāku monarchs, obtaining that self-conquered sage, won the entire earth.
 
-**Word-by-word:** यं प्राप्य विजितात्मानं महात्मानं नराधिपाः ("obtaining that self-conquered, great-souled sage, the lords of men") · इक्ष्वाकवो महीपाला लेभिरे पृथिवीमिमाम् ("the Ikṣvāku protectors of earth won this entire earth").
+**Word-by-word:** यं (printed यं, read यम्; acc. sg. m. of यद् — whom) · प्राप्य (gerund of प्र + √आप् — obtaining) · विजितात्मानं (printed विजितात्मानं, read विजितात्मानम्; acc. sg. m. — self-conquered) · महात्मानं (printed महात्मानं, read महात्मानम्; acc. sg. m. — great-souled) · नराधिपाः (nom. pl. m. — lords of men) · इक्ष्वाकवः (printed इक्ष्वाकवो, read इक्ष्वाकवः; nom. pl. m. — Ikṣvāku) · महीपालाः (printed महीपाला, read महीपालाः; nom. pl. m. — protectors of the earth) · लेभिरे (perfect 3 pl. of √लभ् — won) · पृथिवीं (acc. sg. f. — earth) · इमां (printed इमां, read इमाम्; acc. sg. f. of इदम् — this)
 
 > पुरोहितमिमं प्राप्य वसिष्ठमृषिसत्तमम्। ईजिरे क्रतुभिश्चैव नृपास्ते कुरुनन्दन ॥ १२ ॥
 
@@ -132,7 +132,7 @@ Vasiṣṭha's utility to kingship: earth won, sacrifices performed (1.190.11–
 
 **What happens:** Obtaining Vasiṣṭha as family priest, those kings performed great sacrifices.
 
-**Word-by-word:** पुरोहितमिमं प्राप्य वसिष्ठमृषिसत्तमम् ("obtaining this Vasiṣṭha, foremost of sages, as family priest") · ईजिरे क्रतुभिश्चैव नृपास्ते कुरुनन्दन ("those kings performed sacrifices, O delight of the Kurus").
+**Word-by-word:** पुरोहितं (printed पुरोहितं, read पुरोहितम्; acc. sg. m. — family priest) · इमं (printed इमं, read इमम्; acc. sg. m. of इदम् — this) · प्राप्य (gerund of प्र + √आप् — obtaining) · वसिष्ठं (printed वसिष्ठं, read वसिष्ठम्; acc. sg. m. — Vasiṣṭha) · ऋषिसत्तमं (printed ऋषिसत्तमं, read ऋषिसत्तमम्; acc. sg. m. — foremost of sages) · ईजिरे (perfect 3 pl. of √यज् — performed sacrifices) · क्रतुभिः (printed क्रतुभिस्, read क्रतुभिः; instr. pl. m. — with sacrifices) · च (indecl. — and) · एव (indecl. — indeed) · नृपाः (printed नृपास्, read नृपाः; nom. pl. m. — kings) · ते (nom. pl. m. of तद् — those) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus)
 
 > स हि तान्याजयामास सर्वान्नूपतिसत्तमान्। ब्रह्मर्षिः पाण्डवसश्रेष्ठ बृहस्पतिरिवामरान् ॥ १३ ॥
 
@@ -140,7 +140,7 @@ Vasiṣṭha's utility to kingship: earth won, sacrifices performed (1.190.11–
 
 **What happens:** Vasiṣṭha officiated at all their sacrifices, like Bṛhaspati for the gods.
 
-**Word-by-word:** स हि तान्याजयामास सर्वान्नूपतिसत्तमान् ("he indeed officiated at sacrifices for all those foremost kings") · ब्रह्मर्षिः पाण्डवसश्रेष्ठ बृहस्पतिरिवामरान् ("the Brahmin-sage, O best of Pāṇḍavas, like Bṛhaspati for the immortals").
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · हि (indecl. — for) · तान् (acc. pl. m. of तद् — those) · याजयामास (perfect 3 sg. of √यज् — officiated at sacrifices for) · सर्वान् (acc. pl. m. — all) · नृपतिसत्तमान् (printed नूपतिसत्तमान्, read नृपतिसत्तमान्; acc. pl. m. — foremost kings) · ब्रह्मर्षिः (nom. sg. m. — Brahmin-sage) · पाण्डवश्रेष्ठ (printed पाण्डवसश्रेष्ठ, read पाण्डवश्रेष्ठ; voc. sg. m. — O best of Pāṇḍavas) · बृहस्पतिः (printed बृहस्पतिर्, read बृहस्पतिः; nom. sg. m. — Bṛhaspati) · इव (indecl. — just as) · अमरान् (acc. pl. m. — for the immortals)
 
 ## 1.190.14–16 — The Counsel: Appoint a Family Priest [Caitrarathaparva]
 
@@ -152,7 +152,7 @@ The block closes with counsel to appoint a virtuous Brahmin as family priest (1.
 
 **What happens:** Counsel: seek a virtuous, dharma-devoted, Veda-knowing Brahmin as family priest.
 
-**Word-by-word:** तस्माद्धर्मप्रधानात्मा वेदधर्मविदीप्सितः ("therefore, one whose soul is dharma-principal, knower of Vedic dharma, worthy of esteem") · ब्राह्मणो गुणवान्कश्चित्पुरोधाः प्रतिदृश्यताम् ("let some virtuous Brahmin be sought as family priest").
+**Word-by-word:** तस्मात् (printed तस्माद्, read तस्मात्; abl. sg. n. of तद् — therefore) · धर्मप्रधानात्मा (nom. sg. m. — whose very soul is devoted to dharma) · वेदधर्मवित् (printed वेदधर्मविद्, read वेदधर्मवित्; nom. sg. m. — knower of Vedic dharma) · ईप्सितः (pp. nom. sg. m. of √आप् — esteemed) · ब्राह्मणः (printed ब्राह्मणो, read ब्राह्मणः; nom. sg. m. — Brahmin) · गुणवान् (nom. sg. m. — virtuous) · कश्चित् (printed कश्चित्, read कश्चित्; nom. sg. m. — some) · पुरोधाः (nom. sg. m. — family priest) · प्रतिदृश्यताम् (imper. 3 sg. of प्रति + √दृश् — let be sought out)
 
 > क्षत्रियेणाभिजातेन पृथिवीं जेतुमिच्छता। पूर्वं पुरोहितः कार्यः पार्थ राज्याभिवृद्धये ॥ १५ ॥
 
@@ -160,7 +160,7 @@ The block closes with counsel to appoint a virtuous Brahmin as family priest (1.
 
 **What happens:** A high-born Kṣatriya desiring to conquer earth must first appoint a family priest for the kingdom's prosperity.
 
-**Word-by-word:** क्षत्रियेणाभिजातेन पृथिवीं जेतुमिच्छता ("by a high-born Kṣatriya desiring to conquer the earth") · पूर्वं पुरोहितः कार्यः पार्थ राज्याभिवृद्धये ("first a family priest must be appointed, O Pārtha, for the prosperity of the kingdom").
+**Word-by-word:** क्षत्रियेण (instr. sg. m. — by a Kṣatriya) · अभिजातेन (instr. sg. m. — high-born) · पृथिवीं (acc. sg. f. — earth) · जेतुं (printed जेतुं, read जेतुम्; infinitive of √जि — to conquer) · इच्छता (pres. part. instr. sg. m. of √इष् — desiring) · पूर्वं (printed पूर्वं, read पूर्वम्; indecl. — first) · पुरोहितः (nom. sg. m. — family priest) · कार्यः (nom. sg. m. — should be appointed) · पार्थ (voc. sg. m. — O Pārtha) · राज्याभिवृद्धये (dat. sg. f. — for the prosperity of the kingdom)
 
 **Note on store vs extract:** The extract's SK line for 1.190.15 repeats 1.190.11's verse (KM page-boundary contamination); the store cell above is the authoritative Devanāgarī and matches the EN sense. Quoted verbatim from store.
 
@@ -170,7 +170,7 @@ The block closes with counsel to appoint a virtuous Brahmin as family priest (1.
 
 **What happens:** Spiritual power (brahma) must be placed at the forefront; a virtuous, sense-controlled, learned Brahmin knower of dharma-kāma-artha must become family priest.
 
-**Word-by-word:** महीं जिगीषता राज्ञा ब्रह्म कार्य पुरःस्कृतम् ("a king wishing to conquer the earth must place brahma (spiritual power) at the forefront") · तस्मात्पुरोहितः कश्चिद्गुणवान्विजितेन्द्रियः ("therefore some virtuous, sense-controlled family priest") · विद्धान्भवतु वो विप्रो धर्मकामार्थत्त्ववित् ("let a learned Brahmin become yours, knower of the truth of dharma, kāma, artha").
+**Word-by-word:** महीं (printed महीं, read महीम्; acc. sg. f. — earth) · जिगीषता (pres. part. instr. sg. m. of desid. √जि — wishing to conquer) · राज्ञा (instr. sg. m. — by a king) · ब्रह्म (nom./acc. sg. n. — spiritual power) · कार्यं (printed कार्य, read कार्यम्; nom. sg. n. — must be placed) · पुरःस्कृतं (printed पुरःस्कृतम्, read पुरःस्कृतम्; nom. sg. n. — at the forefront) · तस्मात् (abl. sg. n. of तद् — therefore) · पुरोहितः (nom. sg. m. — family priest) · कश्चित् (printed कश्चिद्, read कश्चित्; nom. sg. m. — some) · गुणवान् (nom. sg. m. — virtuous) · विजितेन्द्रियः (nom. sg. m. — sense-controlled) · विद्वान् (printed विद्धान्, read विद्वान्; nom. sg. m. — learned) · भवतु (imper. 3 sg. of √भू — let become) · वो (gen. pl. of युष्मद् — your) · विप्रः (printed विप्रो, read विप्रः; nom. sg. m. — Brahmin) · धर्मकामार्थतत्त्ववित् (printed धर्मकामार्थत्त्ववित्, read धर्मकामार्थतत्त्ववित्; nom. sg. m. — knower of the truth of dharma, kāma, and artha)
 
 **Imagery, sound & craft:** The counsel inverts the warrior's instinct: before conquest, appoint a priest; brahma (spiritual power) before kṣatra (martial power). The block is a miniature treatise on the hierarchy of powers.
 

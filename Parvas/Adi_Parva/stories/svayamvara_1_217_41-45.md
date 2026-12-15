@@ -18,7 +18,7 @@ Somadatti finishes surveying Drupada’s fort. The warrior-defended rampart, he 
 **Translation:** the warrior-defended rampart is praised by heroic builders of fortifications; and this city shines with a white wall filled with warriors,
 
 **What happens:** He says the warrior-defended rampart is praised by heroic fort-builders, and the city shines with a white wall full of warriors.
-**Word-by-word:** प्राकारकर्तृभिः वीरैः नु गर्भस्त्र पूजितः (printed नुगर्भस्त्र; the cell is corrupt, sense per the EN: the rampart manned by warriors is honoured) · तत् एतत् नरगर्भेण पाण्डरेण विराजते (printed नरगर्भेण पाण्डरेण) — by heroic rampart-builders it is praised; that city shines with a white [wall] filled with men
+**Word-by-word:** प्राकारकर्तृभिः (instr. pl. m. — by heroic rampart-builders) · वीरैः (instr. pl. m. — by warriors) · नु (indecl. — indeed) · गर्भस्त्र (printed नुगर्भस्त्र; the cell is corrupt, sense per the EN: the rampart manned by warriors is honoured; nom. sg. m. — rampart manned) · पूजितः (pp. nom. sg. m. — praised) · तत् (nom./acc. sg. n. — that city) · एतत् (nom./acc. sg. n. — this) · नरगर्भेण (printed नरगर्भेण पाण्डरेण; instr. sg. m. — filled with men) · पाण्डरेण (instr. sg. m. — white) · विराजते (pres. 3 sg. of √राज् — shines)
 **Imagery, sound & craft:** पाण्डरेण, “white,” is the one colour word, and विराजते, “shines,” makes the fortification almost beautiful; नरगर्भ, “wombed with men,” is a striking compound for a garrison.
 **The human moment:** The speaker is a warrior admiring a warrior’s city, and the admiration is what makes his advice believable.
 **Significance:** It closes the fort survey with the point that the wall is people as much as stone.
@@ -30,7 +30,7 @@ Somadatti finishes surveying Drupada’s fort. The warrior-defended rampart, he 
 **Translation:** encompassed on all sides by a wall many _tāla_ s high. The subjects of the high-souled Drupada are deeply devoted to him,
 
 **What happens:** The city is enclosed by a wall many tāla high, and the subjects of Drupada are devoted to him.
-**Word-by-word:** सालेन अनेकतालेन सर्वतः संवृतं पुरम् · अनुरक्ताः प्रकृतयः द्रुपदस्य महात्मनः (printed द्वुपदस्य) — the city enclosed on all sides by a wall many tālas high; the subjects of the great-souled Drupada are devoted
+**Word-by-word:** सालेन (instr. sg. m. — by a wall) · अनेकतालेन (instr. sg. m. — many tālas high) · सर्वतः (indecl. — on all sides) · संवृतं (pp. nom. sg. n. — enclosed) · पुरम् (nom./acc. sg. n. — the city) · अनुरक्ताः (pp. nom. pl. m. — are devoted) · प्रकृतयः (nom. pl. f. — the subjects) · द्रुपदस्य (printed द्वुपदस्य; gen. sg. m. — of Drupada) · महात्मनः (gen. sg. m. — great-souled)
 **Imagery, sound & craft:** The wall is measured in tālas, a concrete unit, and the second half turns from stone to loyalty, which is the more important defence.
 **The human moment:** A king’s people loving him is the one fortification that cannot be built, and the verse knows it.
 **Significance:** It supports the claim that Drupada’s city cannot be easily taken.
@@ -42,7 +42,7 @@ Somadatti finishes surveying Drupada’s fort. The warrior-defended rampart, he 
 **Translation:** all won over by gifts and honors, both outer and inner circles alike. And upon learning that these are besieged by kings of terrible valor,
 
 **What happens:** The subjects, outer and inner, are won by gifts and honours; and when kings of terrible valour besiege the city,
-**Word-by-word:** दानमानार्जिताः सर्वे बाह्याभ्यन्तरगाः च ये (printed सरवें) · प्रतिरुद्धान् इमान् ज्ञात्वा राजभिः भीमविक्रमैः (printed प्रतिरुद्रानिमाञ्ज्ञात्वा) — all won by gift and honour, those in the outer and inner circles; and knowing these [citizens] besieged by kings of dreadful valour
+**Word-by-word:** दानमानार्जिताः (pp. nom. pl. m. — won by gift and honour) · सर्वे (printed सरवें; nom. pl. m. — all) · बाह्याभ्यन्तरगाः (nom. pl. m. — those in the outer and inner circles) · च (indecl. — and) · ये (nom. pl. m. — those) · प्रतिरुद्धान् (printed प्रतिरुद्रानिमाञ्ज्ञात्वा; pp. acc. pl. m. — besieged) · इमान् (acc. pl. m. — these) · ज्ञात्वा (gerund of √ज्ञा — knowing) · राजभिः (instr. pl. m. — by kings) · भीमविक्रमैः (instr. pl. m. — of dreadful valour)
 **Imagery, sound & craft:** दानमान, “gift and honour,” are the classic means of winning loyalty, and the pairing with भीमविक्रमैः, “dreadful valour,” puts generosity and violence in one verse.
 **The human moment:** The line reveals that loyalty has been paid for, which is a more honest portrait of a kingdom than simple praise.
 **Significance:** It turns to the besiegers and so prepares the warning about the Dāśārhas.
@@ -54,7 +54,7 @@ Somadatti finishes surveying Drupada’s fort. The warrior-defended rampart, he 
 **Translation:** the Dāśārhas (Yādavas) will march forth with weapons raised high. Therefore, having made peace for the Dhārtarāṣṭra with the Pāṇḍavas,
 
 **What happens:** The Dāśārhas will come with raised weapons, so let them make peace between the Dhārtarāṣṭra and the Pāṇḍavas.
-**Word-by-word:** उपयास्यन्ति दाशार्हाः समुदग्र उच्छ्रितायुधाः (printed समुदग्रोच्छ्रितायुधाः) · तस्मात् सन्धिं वयं कृत्वा धार्तराष्ट्रस्य पाण्डवैः (printed धार्तराष्ट्रस्य पाण्डवैः) — the Dāśārhas will march up with weapons raised high; therefore let us make a pact for the Dhārtarāṣṭra with the Pāṇḍavas
+**Word-by-word:** उपयास्यन्ति (fut. 3 pl. of √या — will march up) · दाशार्हाः (nom. pl. m. — the Dāśārhas) · समुदग्र (nom. pl. m. — raised high) · उच्छ्रितायुधाः (printed समुदग्रोच्छ्रितायुधाः; nom. pl. m. — weapons raised high) · तस्मात् (abl. sg. n. — therefore) · सन्धिं (acc. sg. m. — a pact) · वयं (nom. pl. — we) · कृत्वा (gerund of √कृ — having made) · धार्तराष्ट्रस्य (printed धार्तराष्ट्रस्य पाण्डवैः; gen. sg. m. — for the Dhārtarāṣṭra) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas)
 **Imagery, sound & craft:** उच्छ्रितायुधाः, “with uplifted weapons,” is a compact picture of an army arriving, and सन्धि, “pact,” is the word the whole speech has been reaching toward.
 **The human moment:** Making peace on behalf of someone else, the Dhārtarāṣṭra, is an odd and generous construction, as if he were trying to save his family from itself.
 **Significance:** It is the practical recommendation that follows from the survey.
@@ -66,7 +66,7 @@ Somadatti finishes surveying Drupada’s fort. The warrior-defended rampart, he 
 **Translation:** let us return to our own kingdom, if my word be trusted. Let this counsel of mine be acted upon by all, if it pleases you; for this I deem well-done and conducive to the welfare of kings.”
 
 **What happens:** He asks them to accept his advice and return home, calling it safe for kings, and ends the adhyāya.
-**Word-by-word:** स्वराष्ट्रम् एव गच्छामः यदि आप्तं वचनं मम · एतत् मम मतं सर्वैः क्रियतां यदि रोचते · एतत् हि सुकृतं मन्ये क्षेमं च अपि महीभृताम् — let us go to our own kingdom if my word is trusted; let all act on this counsel of mine if it pleases; this I think well done and safe for kings
+**Word-by-word:** स्वराष्ट्रम् (acc. sg. n. — to our own kingdom) · एव (indecl. — indeed) · गच्छामः (pres. 1 pl. of √गम् — let us go) · यदि (indecl. — if) · आप्तं (pp. nom. sg. n. — trusted) · वचनं (nom. sg. n. — word) · मम (gen. sg. — my) · एतत् (nom./acc. sg. n. — this) · मम (gen. sg. — my) · मतं (nom./acc. sg. n. — counsel) · सर्वैः (instr. pl. m. — all) · क्रियतां (imper. 3 sg. of √कृ — let ... be acted on) · यदि (indecl. — if) · रोचते (pres. 3 sg. of √रुच् — it pleases) · एतत् (nom./acc. sg. n. — this) · हि (indecl. — indeed) · सुकृतं (pp. nom. sg. n. — well done) · मन्ये (pres. 1 sg. of √मन् — I think) · क्षेमं (nom./acc. sg. n. — safe) · च (indecl. — and) · अपि (indecl. — also) · महीभृताम् (gen. pl. m. — for kings)
 **Imagery, sound & craft:** The verse has three clauses and three times repeats the conditional “if it pleases/trusted,” which makes the speaker sound not imperious but almost apologetic.
 **The human moment:** He knows the war party is stronger in the room, and his hedging is the sound of a reasonable man who expects to lose the vote.
 **Significance:** It closes the adhyāya with peace still only a proposal, so the reader leaves the council undecided.

@@ -18,7 +18,7 @@ Trapped as the fire closes in, the Śārṅgaka chicks reason their way toward d
 **Translation:** In the burrow lies destruction from the mouse, while from the fire lies peril for creatures of the open sky; weighing both together, burning is far better than being devoured!
 
 **What happens:** The chicks weigh two ends: the burrow exposes them to the mouse, the open sky to the fire; having compared both, they judge burning the better death.
-**Word-by-word:** बिल (printed for बिले) — in the burrow (loc. sg. n.) · आखोः — of the mouse (gen. sg.) · विनाशः — destruction (nom. sg. m.) · स्यात् — would be (optative 3 sg. of √अस्) · अग्नेः — from the fire (gen./abl. sg.) · आकाशचारिणाम् — of those moving in the open sky (आकाश + चारिन्, gen. pl.) · अन्वक्ष्य (uncertain; likely अन्वीक्ष्य) — having weighed, considering (gerund of अनु + √ईक्ष्) · एतत् उभयम् — both of this, the two alternatives (nom./acc. sg. n.) · श्रेयान् — the better (श्रेयस्, nom. sg. m.) · दाहः — burning (nom. sg. m.) · न भक्षणम् — than being eaten (न + भक्षण, nom./acc. sg. n.)
+**Word-by-word:** बिले (printed बिल, read बिले; loc. sg. n. — in the burrow) · आखोः (printed आखोस्, read आखोः; gen. sg. m. of आखु — of the mouse) · विनाशः (nom. sg. m. — destruction) · स्यात् (opt. 3 sg. of √अस् — would be) · अग्नेः (gen. sg. m. of अग्नि — of the fire) · आकाशचारिणाम् (gen. pl. m. of आकाशचारिन् — of creatures moving in the open sky) · अन्वीक्ष्य (printed अन्वक्ष्यै, read अन्वीक्ष्य; gerund of अनु + √ईक्ष् — having weighed) · तत् (acc. sg. n. of तद् — that) · उभयम् (acc. sg. n. — both) · श्रेयान् (nom. sg. m. — better) · दाहः (printed दाहो, read दाहः; nom. sg. m. — burning) · न (indecl. — than) · भक्षणम् (nom. sg. n. — being devoured)
 
 **Imagery, sound & craft:** A balance structures the verse: बिल against आकाश, आखु against अग्नि, one destruction against another. Both halves are held in one sentence by एतत् उभयम्, “both of this,” and the comparison lands on श्रेयान्, a comparative (“better”) rather than a simple “good.” The last two words are blunt: न भक्षणम्, not to be eaten. The chicks speak with the precision of creatures who have already imagined both deaths.
 
@@ -33,7 +33,7 @@ Trapped as the fire closes in, the Śārṅgaka chicks reason their way toward d
 **Translation:** A shameful death would be ours if we were eaten by a mouse inside a hole, whereas surrendering the body to the Sacred Fire is commended by the wise!
 
 **What happens:** They name the worse death: to be eaten by a mouse inside a hole would be disgraceful, while giving up the body to the Fire is sanctioned by the learned.
-**Word-by-word:** गर्हितम् — contemptible, censured (pp. of √गर्ह्, nom. sg. n.) · मरणम् — death (nom. sg. n.) · नः — for us (gen. pl.) · स्यात् — would be (optative 3 sg.) · आखुना — by the mouse (instr. sg.) · भक्षिते बिले — when the burrow is consumed, in the eaten hole (loc. sg.) · शिष्टादिष्टः — approved by the learned (शिष्ट + आदिष्ट, pp. of आ + √दिश्, nom. sg. m.) · परित्यागः — abandonment, giving over (nom. sg. m.) · शरीरस्य — of the body (gen. sg.) · हुताशनात् — to the fire, “eater of offerings” (abl. sg.)
+**Word-by-word:** गर्हितम् (pp. nom. sg. n. of √गर्ह् — shameful) · मरणम् (nom. sg. n. — death) · नः (dat. pl. of अस्मद् — for us) · स्यात् (opt. 3 sg. of √अस् — would be) · आखुना (instr. sg. m. of आखु — by a mouse) · भक्षिते (pp. loc. sg. n. of √भक्ष् — eaten) · बिले (loc. sg. n. — in the burrow) · शिष्टादिष्टः (nom. sg. m. — approved by the wise) · परित्यागः (nom. sg. m. — abandonment / surrender) · शरीरस्य (gen. sg. n. of शरीर — of the body) · हुताशनात् (abl. sg. m. of हुताशन — to the Sacred Fire)
 
 **Imagery, sound & craft:** A hypothetical (स्यात्) gives way to a declared value: गर्हितम् set against शिष्टादिष्टः. The mouse is named in the instrumental as the agent of a shameful end, while the fire is हुताशन, “eater of offerings,” a name that already turns the body into something offered. परित्यागः, “letting go,” is quieter than “death”: it frames the choice as a gift rather than a defeat.
 
@@ -48,7 +48,7 @@ Trapped as the fire closes in, the Śārṅgaka chicks reason their way toward d
 **Translation:** Indeed, in death by fire a sure and steadfast passage to the world of Brahman is ordained.
 
 **What happens:** The reasoning closes on a promise: for one who dies in the fire there is a fixed path to the world of Brahman.
-**Word-by-word:** अग्निदाहे — in burning by fire (loc. sg. m.) · तु — but, on the other hand (indecl.) · नियतम् — assuredly, inevitably (pp. of नि + √यम्, used adverbially) · ब्रह्मलोके — in the world of Brahman (loc. sg.) · ध्रुवा — firm, sure (adj., nom. sg. f.) · गतिः — path, going (nom. sg. f.)
+**Word-by-word:** अग्निदाहे (loc. sg. m. — in burning by fire) · तु (indecl. — however) · नियतम् (indecl. — surely) · ब्रह्मलोके (loc. sg. m. — in the world of Brahman) · ध्रुवा (nom. sg. f. — sure and steadfast) · गतिः (nom. sg. f. — passage)
 
 **Imagery, sound & craft:** Short and oracular, almost a formula, the line sets its two locatives, अग्निदाहे and ब्रह्मलोके, at either end, so the sentence itself travels from the fire to Brahman’s world. ध्रुवा, “fixed,” answers the fragility of the chicks: everything else in the scene is unstable, but this destination is not. The तु marks the turn from the shameful death of the burrow to the ordered one of the fire.
 

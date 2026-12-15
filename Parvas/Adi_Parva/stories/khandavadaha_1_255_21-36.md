@@ -19,7 +19,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** Narration carries 1.255.21: Mandapāla — “Then the sage Mandapāla, wandering through that forest with” — with the circumstance “Then the sage Mandapāla, wandering through that forest with Lapitā, beheld Agni approaching to burn …” setting the stage.
 
-**Word-by-word:** ततोऽग्निं (uncertain) · खाण्डवं (the Khāṇḍava forest) · दग्धुमायान्तं (to burn (f. nom. / instr. sg.) + they go (acc. sg.)) · दृष्टवानृषिः (seen + or (acc. sg. (sandhi)) + the seer) · मन्दपालश्चरंस्तस्मिन्वने (uncertain) · लपितया (Lapitā (by (instr. f.))) · सह (with)
+**Word-by-word:** ततः (indecl. — then) · अग्निम् (acc. sg. m. — Agni) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · दग्धुम् (infinitive of √दह् — to burn) · आयान्तम् (pres. part. acc. sg. m. of आ + √या — approaching) · दृष्टवान् (pp. nom. sg. m. of √दृश् — beheld) · ऋषिः (nom. sg. m. — sage) · मन्दपालः (nom. sg. m. — Mandapāla) · चरन् (pres. part. nom. sg. m. of √चर् — wandering) · तस्मिन् (loc. sg. n. of तद् — in that) · वने (loc. sg. n. — forest) · लपितया (instr. sg. f. — with Lapitā) · सह (indecl. — together)
 
 **Imagery, sound & craft:** Imagery at 1.255.21 gathers around “through that forest with Lapitā, beheld Agni approaching”: the lay of the land is what the eye is asked to rest on.
 
@@ -35,7 +35,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** The verse (1.255.22) shows Agni in action — “Discerning Agni’s resolve and mindful of his own infant” — in the circumstance “Discerning Agni’s resolve and mindful of his own infant sons, that Brāhmaṇa seer among sages …”.
 
-**Word-by-word:** तं (him / that) · संकल्पं (uncertain) · विदित्वाग्र्ात्वा (uncertain) · पुत्रांश्च (uncertain) · बालकान् (child + who? (f.) (acc. sg. (sandhi))) · सोऽभितुष्टाव (uncertain) · विप्र्षित्राह्मणो (uncertain) · जातवेदसम् (Jātavedas (Agni) (acc. sg.))
+**Word-by-word:** तम् (acc. sg. m. of तद् — that) · संकल्पम् (acc. sg. m. — resolve) · विदित्वा (gerund of √विद् — having discerned) · आत्त्वा (printed अग्र्ात्वा, read आत्त्वा; gerund of आ + √दा — having taken to heart) · पुत्रान् (acc. pl. m. — sons) · च (indecl. — and) · बालकान् (acc. pl. m. — infant sons) · सः (nom. sg. m. of तद् — he) · अभितुष्टाव (perfect 3 sg. of abhi + √स्तु — praised) · विप्रर्षिः (printed विप्र्षि, read विप्रर्षिः; nom. sg. m. — sage among Brāhmaṇas) · ब्राह्मणः (printed त्राह्मणो, read ब्राह्मणः; nom. sg. m. — Brāhmaṇa) · जातवेदसम् (acc. sg. m. — Jātavedas)
 
 **Imagery, sound & craft:** The verse's picture at 1.255.22 rests on the concrete phrase “Discerning Agni’s resolve and mindful of his own”, held against “Discerning Agni’s resolve and mindful of his own infant sons”.
 
@@ -51,7 +51,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** 1.255.23 proceeds by report: “speaking on behalf of his sons, fearful before the mighty guardian of the world”, crystallised in “speaking on behalf of his sons, fearful before the”.
 
-**Word-by-word:** पुत्रान्प्रतिवदन्भीतो (sons (acc.) + back / toward + say! (acc. sg. (sandhi)) + f. fear (voc. / m. nom. sg.)) · लोकपालं (world-guardian (acc.)) · महौजसम् (n. great might or power (acc. sg.))
+**Word-by-word:** पुत्रान् (acc. pl. m. — for his sons) · प्रति (indecl. — on behalf of) · वदन् (pres. part. nom. sg. m. of √वद् — speaking) · भीतः (printed भीतो, read भीतः; pp. nom. sg. m. of √भी — fearful) · लोकपालम् (acc. sg. m. — guardian of the world) · महौजसम् (acc. sg. m. — of great might)
 
 **Imagery, sound & craft:** 1.255.23 works mainly through speech and report: “speaking on behalf of his sons, fearful before” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -67,7 +67,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** In 1.255.24, Mandapāla said to Agni, and the line that matters is “O Agni, you are the mouth of all the”.
 
-**Word-by-word:** त्वमग्ने (you + O Agni) · सर्वलोकानां (m. the whole world (gen. pl.)) · मुखं (face) · त्वमसि (you + f. N. of a river) · हव्यवाट् (the oblation-carrier (Agni))
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · अग्ने (voc. sg. m. of अग्नि — O Agni) · सर्वलोकानाम् (gen. pl. m. — of all the worlds) · मुखम् (nom. sg. n. — mouth) · त्वम् (nom. sg. of त्वद् — you) · असि (pres. 2 sg. of √अस् — are) · हव्यवाट् (nom. sg. m. of हव्यवह् — bearer of oblations)
 
 **Imagery, sound & craft:** The image-field of 1.255.24 is verbal: “O Agni, you are the mouth of all” summons the scene by statement, not by figure.
 
@@ -83,7 +83,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** Narration carries 1.255.25: the narration — “move, O Purifier. The seers call you One, and” — with the circumstance “Hidden within all living beings you move, O Purifier. The seers call you One, and …” setting the stage.
 
-**Word-by-word:** त्वमन्तः (you + m. the pin of an axle tree (than / from (abl.))) · सर्वभूतानां (of all beings) · गूढश्वरसि (uncertain) · पावक (fire (Pāvaka)) · त्वामेकमाहुः (uncertain) · कवयस्त्वामाहुस्तिविधं (uncertain) · पुनः (again)
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · अन्तः (indecl. — within) · सर्वभूतानाम् (gen. pl. n. of सर्वभूत — of all beings) · गूढः (printed गूढश्, read गूढः; nom. sg. m. — hidden) · चरसि (pres. 2 sg. of √चर् — move) · पावक (voc. sg. m. — O Pāvaka) · त्वाम् (acc. sg. of त्वद् — you) · एकम् (acc. sg. n. of एक — one) · आहुः (perfect 3 pl. of √अह् — call) · कवयः (nom. pl. m. — seers) · त्वाम् (acc. sg. of त्वद् — you) · आहुः (perfect 3 pl. of √अह् — call) · त्रिविधम् (acc. sg. n. — threefold) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** The image-field of 1.255.25 is verbal: “Hidden within all living beings you move, O” summons the scene by statement, not by figure.
 
@@ -99,7 +99,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** At 1.255.26 the telling itself moves: “having divided you eightfold, the sages appointed you the”; what has happened is “having divided you eightfold, the sages appointed you the carrier of sacrifice. The supreme seers …”.
 
-**Word-by-word:** त्वामष्टधा (uncertain) · कल्पयित्वा (uncertain) · यज्ञवाहमकल्पयन् (uncertain) · त्वया (by you) · विश्वमिदं (f. the earth (acc. sg.) + this) · सृष्टं (f. a kind of medicinal plant (acc. sg.)) · वदन्ति (they say) · परमर्षयः (the great seers)
+**Word-by-word:** त्वाम् (acc. sg. of त्वद् — you) · अष्टधा (indecl. — eightfold) · कल्पयित्वा (gerund of caus. √कॢप् — having divided) · यज्ञवाहम् (acc. sg. m. — carrier of sacrifice) · अकल्पयन् (imperf. 3 pl. of caus. √कॢप् — appointed) · त्वया (instr. sg. of त्वद् — by you) · विश्वम् (nom. sg. n. — universe) · इदम् (nom. sg. n. of इदम् — this) · सृष्टम् (pp. nom. sg. n. of √सृज् — created) · वदन्ति (pres. 3 pl. of √वद् — declare) · परमर्षयः (nom. pl. m. — supreme seers)
 
 **Imagery, sound & craft:** 1.255.26 offers no elaborate figure; “having divided you eightfold, the sages appointed you” is plainly pictured, and the plainness is the effect.
 
@@ -115,7 +115,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** The verse (1.255.27) shows the narration in action — “you, O Offerer-eater, the whole world would perish in” — in the circumstance “without you, O Offerer-eater, the whole world would perish in an instant. Bowing in homage …”.
 
-**Word-by-word:** त्वद्ते (uncertain) · हि (for / indeed) · जगत्कृत्त्रं (uncertain) · सद्यो (uncertain) · नश्येन्द्धुताशन (uncertain) · तुभ्यं (uncertain) · कृत्वा (having done) · नमो (m. pasture-ground (voc. / m. nom. sg.)) · विप्राः (sages) · स्वकर्मविजितां (own + not / un- + deed + apart / very + conquered (acc. sg.)) · गतिम् (uncertain)
+**Word-by-word:** त्वदृते (printed त्वद्ते, read त्वदृते; indecl. — without you) · हि (indecl. — for) · जगत् (nom. sg. n. — world) · कृत्स्नम् (nom. sg. n. — entire) · सद्यः (indecl. — immediately) · नश्येत् (opt. 3 sg. of √नश् — would perish) · हुताशन (voc. sg. m. — O Oblation-eater) · तुभ्यम् (dat. sg. of युष्मद् — to you) · कृत्वा (gerund of √कृ — offering) · नमः (printed नमो, read नमः; acc. sg. n. — homage) · विप्राः (voc. pl. m. — O Brāhmaṇas) · स्वकर्मविजिताम् (acc. sg. f. — won by their own deeds) · गतिम् (acc. sg. f. — goal)
 
 **Imagery, sound & craft:** The image-field of 1.255.27 is verbal: “without you, O Offerer-eater, the whole world would” summons the scene by statement, not by figure.
 
@@ -131,7 +131,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** At 1.255.28 the telling itself moves: “well. O Agni, they call you the rain-clouds hanging”; what has happened is “together with their wives and sons as well. O Agni, they call you the rain-clouds …”.
 
-**Word-by-word:** गच्छन्ति (they go) · सह (with) · पत्नीभिः (wife (instr. pl.)) · सुतैरपि (uncertain) · च (and) · शाश्वतीम् (eternal (acc. f.)) · त्वामग्ने (you (acc.) + O Agni) · जलदानाहुः (uncertain) · खेविषक्तान्सविद्युतः (uncertain)
+**Word-by-word:** गच्छन्ति (pres. 3 pl. of √गम् — go) · सह (indecl. — together) · पत्नीभिः (instr. pl. f. — with wives) · सुतैः (instr. pl. m. — with sons) · अपि (indecl. — also) · च (indecl. — and) · शाश्वतीम् (acc. sg. f. — eternal) · त्वाम् (acc. sg. of त्वद् — you) · अग्ने (voc. sg. m. of अग्नि — O Agni) · जलदान् (acc. pl. m. — rain-clouds) · आहुः (perfect 3 pl. of √अह् — call) · खे (loc. sg. n. — in the sky) · विषक्तान् (acc. pl. m. — hanging) · सविद्युतः (acc. pl. m. — with lightning)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.255.28 at “you the rain-clouds hanging in the sky with”: the water set against the flames carries the verse's sensory weight.
 
@@ -147,7 +147,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** At 1.255.29 the telling itself moves: “creatures. O Jātavedas of great splendor, by you alone”; what has happened is “flames issuing forth from you consume all creatures. O Jātavedas of great splendor, by you …”.
 
-**Word-by-word:** दहन्ति (uncertain) · सर्वभूतानि (all + beings) · त्वत्तो (uncertain) · निष्क्रम्य (uncertain) · हेतयः (weapons (acc.)) · जातवेदस्त्वयैवेदं (uncertain) · विश्वं (f. the earth (acc. sg.)) · सृष्टं (f. a kind of medicinal plant (acc. sg.)) · महाद्युते (great + f. splendour (loc. sg.))
+**Word-by-word:** दहन्ति (pres. 3 pl. of √दह् — consume) · सर्वभूतानि (acc. pl. n. — all beings) · त्वत्तः (abl. sg. of त्वद् — from you) · निष्क्रम्य (gerund of nis + √क्रम् — issuing forth) · हेतयः (nom. pl. f. — flames) · जातवेदः (voc. sg. m. of जातवेदस् — O Jātavedas) · त्वया (instr. sg. of त्वद् — by you) · एव (indecl. — alone) · इदम् (nom. sg. n. of इदम् — this) · विश्वम् (nom. sg. n. — universe) · सृष्टम् (pp. nom. sg. n. of √सृज् — created) · महाद्युते (voc. sg. m. of महाद्युत् — O greatly radiant)
 
 **Imagery, sound & craft:** The verse's picture at 1.255.29 rests on the concrete phrase “flames issuing forth from you consume all creatures”, held against “by you alone was this universe brought forth”.
 
@@ -163,7 +163,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** 1.255.30 is narrated action rather than speech: “every creature, moving and unmoving, is ordained by your”, unfolding as “every creature, moving and unmoving, is ordained by your own action. By you the waters …”.
 
-**Word-by-word:** तवैव (your + like) · कर्मविहितं (deed + f. procedure (acc. sg.)) · भूतं (a being / what has been) · सर्वं (all / everything) · चराचरम् (and + not / un- + m. the sun (f. nom. / instr. sg.) + and + not / un- + m. the sun (acc. sg.)) · त्वयापो (uncertain) · विहिताः (f. procedure (pl.)) · पूर्वं (before) · त्वयि (in you) · सर्वमिदं (all (acc. sg.) + this) · जगत् (world)
+**Word-by-word:** तव (gen. sg. of त्वद् — your) · एव (indecl. — indeed) · कर्म (acc. sg. n. — action) · विहितम् (pp. nom. sg. n. of vi + √धा — ordained) · भूतम् (nom. sg. n. — creature) · सर्वम् (nom. sg. n. — every) · चराचरम् (nom. sg. n. — moving and unmoving) · त्वया (instr. sg. of त्वद् — by you) · आपः (nom. pl. f. — waters) · विहिताः (pp. nom. pl. f. of vi + √धा — created) · पूर्वम् (indecl. — formerly) · त्वयि (loc. sg. of त्वद् — in you) · सर्वम् (nom. sg. n. — all) · इदम् (nom. sg. n. of इदम् — this) · जगत् (nom. sg. n. — universe)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.255.30 at “you the waters were created of old, and”: the water set against the flames carries the verse's sensory weight.
 
@@ -179,7 +179,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** What happens at 1.255.31: “In you offerings to the gods and to the” — the narration presents the narration amid “In you offerings to the gods and to the ancestors are duly established. You alone, …”.
 
-**Word-by-word:** त्वयि (in you) · हव्यं (oblation (acc.)) · च (and) · कव्यं (uncertain) · च (and) · यथावत्संप्रतिष्ठितम् (as + a son (acc. sg.) + established (acc.)) · त्वमेव (you indeed) · दहनो (f. N. of part of the moon's course (voc. / m. nom. sg.)) · देव (god) · त्वं (you) · धाता (m. layer (f. nom. / instr. sg.)) · त्वं (you) · बृहस्पतिः (uncertain)
+**Word-by-word:** त्वयि (loc. sg. of त्वद् — in you) · हव्यम् (nom. sg. n. — offering to the gods) · च (indecl. — and) · कव्यम् (nom. sg. n. — offering to the ancestors) · च (indecl. — and) · यथावत् (indecl. — duly) · संप्रतिष्ठितम् (pp. nom. sg. n. of सम् + pra + √स्था — established) · त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — alone) · दहनः (printed दहनो, read दहनः; nom. sg. m. — the Burner) · देव (voc. sg. m. — O god) · त्वम् (nom. sg. of त्वद् — you) · धाता (nom. sg. m. of धातृ — Dhātṛ) · त्वम् (nom. sg. of त्वद् — you) · बृहस्पतिः (nom. sg. m. — Bṛhaspati)
 
 **Imagery, sound & craft:** At 1.255.31 the craft lies in arrangement — “In you offerings to the gods and to” set against “you are Bṛhaspati” gives the verse its contour.
 
@@ -195,7 +195,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** At 1.255.32 the telling itself moves: “you are the twin Aśvins, Yama, Mitra, Soma, and”; what has happened is “you are the twin Aśvins, Yama, Mitra, Soma, and you are Anila the Wind”.
 
-**Word-by-word:** त्वमश्विनौ (you + horse (loc. sg.) + not (loc. sg.)) · यमौ (whom (du. (nom./acc.))) · मित्रः (N. of an Āditya (m. nom. sg.)) · सोमस्त्वमसि (uncertain) · चानिलः (and + not / un- + m. ‘a descendant of Anila ’ (m. nom. sg.))
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · अश्विनौ (nom. du. m. — the twin Aśvins) · यमौ (nom. du. m. — Yama) · मित्रः (nom. sg. m. — Mitra) · सोमः (nom. sg. m. — Soma) · त्वम् (nom. sg. of त्वद् — you) · असि (pres. 2 sg. of √अस् — are) · च (indecl. — and) · अनिलः (nom. sg. m. — Anila)
 
 **Imagery, sound & craft:** At 1.255.32 the craft lies in arrangement — “you are the twin Aśvins, Yama, Mitra, Soma” set against “and you are Anila the Wind” gives the verse its contour.
 
@@ -211,7 +211,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** The verse (1.255.33) shows Mandapāla in action — “Thus praised by Mandapāla on that occasion, the Fire-god” — in the circumstance “Thus praised by Mandapāla on that occasion, the Fire-god”.
 
-**Word-by-word:** एवं (thus) · स्तुतस्तदा (uncertain) · तेन (by him / thereby) · मन्दपालेन (Mandapāla (the sage) (by (instr.))) · पावकः (Pāvaka (Agni))
+**Word-by-word:** एवम् (indecl. — thus) · स्तुतः (pp. nom. sg. m. of √स्तु — praised) · तदा (indecl. — then) · तेन (instr. sg. m. of तद् — by him) · मन्दपालेन (instr. sg. m. — by Mandapāla) · पावकः (nom. sg. m. — Pāvaka)
 
 **Imagery, sound & craft:** Imagery at 1.255.33 gathers around “occasion, the Fire-god”: the burning itself is what the eye is asked to rest on.
 
@@ -227,7 +227,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** The verse (1.255.34) shows the narration in action — “was well pleased with that sage of boundless radiance” — in the circumstance “was well pleased with that sage of boundless radiance, O king, and spoke to him …”.
 
-**Word-by-word:** तुतोष (he was pleased) · तस्य (of him / its) · नृपते (m. ‘lord of men’ (loc. sg.)) · मुनेरमिततेजसः (uncertain) · उवाच (said) · चैनं (and him (acc.)) · प्रीतात्मा (uncertain) · किमिष्टं (what? / why? + f. N. of a plant (acc. sg.)) · करवाणि (what shall I do? (1sg opt.)) · ते (they / your)
+**Word-by-word:** तुतोष (perfect 3 sg. of √तुष् — was pleased) · तस्य (gen. sg. m. of तद् — with him) · नृपतेः (gen. sg. m. of नृपति — of the king) · मुनेः (gen. sg. m. of मुनि — sage) · अमिततेजसः (gen. sg. m. of अमिततेजस् — of boundless radiance) · उवाच (perfect 3 sg. of √वच् — spoke) · च (indecl. — and) · एनम् (acc. sg. m. of एतद् — to him) · प्रीतात्मा (nom. sg. m. — delighted in heart) · किम् (nom/acc. sg. n. of किम् — what) · इष्टम् (printed इष्ट, read इष्टम्; nom/acc. sg. n. — desired) · करवाणि (imper. 1 sg. of √कृ — may I do) · ते (gen. sg. of त्वद् — for you)
 
 **Imagery, sound & craft:** At 1.255.34 the craft lies in arrangement — “was well pleased with that sage of boundless” set against “was well pleased with that sage of boundless radiance” gives the verse its contour.
 
@@ -243,7 +243,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** Narration carries 1.255.35: Mandapāla — “With palms joined in reverence, Mandapāla said to the” — with the circumstance “With palms joined in reverence, Mandapāla said to the Bearer of Oblations: “As you burn …” setting the stage.
 
-**Word-by-word:** प्रदहन्खाण्डवं (uncertain) · दावं (forest-fire) · मम (my) · पुत्रान्विसर्जय (sons (acc.) + apart / very + m. one who emits or lets go + who / which)
+**Word-by-word:** प्रदहन् (pres. part. nom. sg. m. of pra + √दह् — burning) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · दावम् (acc. sg. m. — forest) · मम (gen. sg. of अस्मद् — my) · पुत्रान् (acc. pl. m. — sons) · विसर्जय (imper. 2 sg. of vi + √सृज् — spare)
 
 **Imagery, sound & craft:** 1.255.35 paints with “the Khāṇḍava forest, spare my sons!”; the forest there is the verse's visual anchor.
 
@@ -259,7 +259,7 @@ The range opens at 1.255.21, where Mandapāla are placed before us in “beheld 
 
 **What happens:** What happens at 1.255.36: “and for that reason, when the time came in” — the narration presents the narration amid “So be it,” promised the blessed Bearer of Oblations; and for that reason, when the …”.
 
-**Word-by-word:** तथेति (‘so be it’) · तत्प्रतिश्रुत्य (that + f. an echo + who / which) · भगवान्हव्यवाहनः (uncertain) · खाण्डवे (in Khāṇḍava (loc.)) · तेन (by him / thereby) · काले (at the time) · न (not) · प्रजज्वाल (uncertain) · दिधक्षया (f. desire to burn (by (instr. f.)))
+**Word-by-word:** तथेति (indecl. — so be it) · तत् (acc. sg. n. of तद् — that) · प्रतिश्रुत्य (gerund of prati + √श्रु — having promised) · भगवान् (nom. sg. m. — illustrious Lord) · हव्यवाहनः (nom. sg. m. — bearer of oblations) · खाण्डवे (loc. sg. n. — in Khāṇḍava) · तेन (instr. sg. m. of तद् — for that reason) · काले (loc. sg. m. — at that time) · न (indecl. — not) · प्रजज्वाल (perfect 3 sg. of pra + √ज्वल् — blazed forth) · दिधक्षया (instr. sg. f. — by desire to burn)
 
 **Imagery, sound & craft:** 1.255.36 paints with “did not blaze up with any desire to”; the blaze there is the verse's visual anchor.
 

@@ -191,7 +191,7 @@
 
 **What happens:** By softly reciting even a small portion of the Anukramaṇī at both twilights, one is at once freed from the stain — as much as is accumulated by day and by night.
 
-**Word-by-word:** उभे (acc./nom. du. f. of उभ — both) · सन्ध्ये (loc. du. f. — at the twilights) · जपन् (pres. part. nom. sg. m. of √जप् — muttering) · किञ्चित् (printed किंचित्; indecl. — a little) · सद्यः (indecl. — at once) · मुच्येत (pass. opt. 3 sg. of √मुच् — he is freed) · किल्विषात् (abl. sg. n. — from stain) · अनुक्रमण्या (instr. sg. f. — by the Anukramaṇikā) · यावत् (indecl. — as much as) · स्यात् (opt. 3 sg. of √अस् — might be) · अहोरात्र्या (printed अह्वारात्र्या; instr. sg. f. — by a day-and-night: अहस् + रात्रि) · च (indecl. — and) · संचितम् (pp. nom. sg. n. of सम् + √चि — accumulated)
+**Word-by-word:** उभे (acc./nom. du. f. of उभ — both) · सन्ध्ये (acc. du. f. — at the twilights) · जपन् (pres. part. nom. sg. m. of √जप् — muttering) · किञ्चित् (printed किंचित्; indecl. — a little) · सद्यः (indecl. — at once) · मुच्येत (pass. opt. 3 sg. of √मुच् — he is freed) · किल्विषात् (abl. sg. n. — from stain) · अनुक्रमण्या (instr. sg. f. — by the Anukramaṇikā) · यावत् (indecl. — as much as) · स्यात् (opt. 3 sg. of √अस् — might be) · अहोरात्र्या (printed अह्वारात्र्या; instr. sg. f. — by a day-and-night: अहस् + रात्रि) · च (indecl. — and) · संचितम् (pp. nom. sg. n. of सम् + √चि — accumulated)
 
 **Imagery, sound & craft:** *Kilviṣa* — stain — is the word for moral grime; the promise is *sadyaḥ*: immediate. The *sandhyā* times of minimal ritual effort receive maximal cleansing effect — the disproportion is the doctrine.
 

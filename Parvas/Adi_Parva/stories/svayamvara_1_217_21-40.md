@@ -114,7 +114,7 @@ Somadatta’s son answers Śakuni’s war counsel with statecraft instead of att
 **Translation:** Not merely by destiny did the subjects devote themselves to him with affection; whatever was pleasing to the heart, that he accomplished in action.
 
 **What happens:** He says the people’s affection is not fate but the Pāṇḍavas’ own action, doing what pleased the heart.
-**Word-by-word:** न (indecl. — not) · तु (indecl. — but) · केवलदैवेन (instr. sg. n. — by mere fate: केवल + दैव) · प्रजाः (nom. pl. f. — people) · भावेन (instr. sg. m. — with disposition) · भेजिरे (perf. 3 pl. of √bhaj — resort to) · यत् (acc. sg. n. — which; printed यद्ध) · अभूत् (imperf. 3 sg. of √bhū — was; printed भूव) · मनःकान्तम् (nom. sg. n. — dear to the mind: मनस् + कान्त) · कर्मणा (instr. sg. n. — by deed) · सः (nom. sg. m. — he) · चकार (perf. 3 sg. of √kṛ — did) · तत् (acc. sg. n. — that)
+**Word-by-word:** न (indecl. — not) · तु (indecl. — but) · केवलदैवेन (instr. sg. n. — by mere fate: केवल + दैव) · प्रजाः (nom. pl. f. — people) · भावेन (instr. sg. m. — with disposition) · भेजिरे (perf. 3 pl. of √bhaj — resort to) · यत् (acc. sg. n. — which; printed यद्ध) · अभूत् (aor. 3 sg. of √bhū — was; printed भूव) · मनःकान्तम् (nom. sg. n. — dear to the mind: मनस् + कान्त) · कर्मणा (instr. sg. n. — by deed) · सः (nom. sg. m. — he) · चकार (perf. 3 sg. of √kṛ — did) · तत् (acc. sg. n. — that)
 **Imagery, sound & craft:** The contrast केवलदैवेन … कर्मणा (“by fate alone … by action”) is the verse’s structure, and it is a precise little argument.
 **The human moment:** It is a compliment to effort, which is rarer in praise than compliments to birth.
 **Significance:** It supports the claim that the Pāṇḍavas’ popularity is earned and therefore durable.
@@ -198,7 +198,7 @@ Somadatta’s son answers Śakuni’s war counsel with statecraft instead of att
 **Translation:** For their sake both Kṛṣṇa and Saṅkarṣaṇa (Balarāma) are ever engaged! If you deem what is beneficial, or if my counsel be approved,
 
 **What happens:** He notes that Kṛṣṇa and Saṅkarṣaṇa are ever engaged on the Pāṇḍavas’ behalf, and asks whether his counsel or another’s is preferred.
-**Word-by-word:** येषाम् (gen. pl. m. — of whom) · अर्थे (loc. sg. m. — for the sake) · सदा (indecl. — always) · युक्तौ (nom. dual m. — engaged) · कृष्णसंकर्षणौ (nom. dual m. — Kṛṣṇa and Saṅkarṣaṇa) · उभौ (nom. dual m. — both) · श्रेयः (acc. sg. n. — good) · च (indecl. — and) · यदि (indecl. — if) · मन्यध्वम् (pres. 2 pl. of √man — you think) · मन्मतम् (acc. sg. n. — my opinion: मत् + मत) · यदि (indecl. — if) · वा (indecl. — or) · मतम् (acc. sg. n. — opinion)
+**Word-by-word:** येषाम् (gen. pl. m. — of whom) · अर्थे (loc. sg. m. — for the sake) · सदा (indecl. — always) · युक्तौ (nom. dual m. — engaged) · कृष्णसंकर्षणौ (nom. dual m. — Kṛṣṇa and Saṅkarṣaṇa) · उभौ (nom. dual m. — both) · श्रेयः (acc. sg. n. — good) · च (indecl. — and) · यदि (indecl. — if) · मन्यध्वम् (imper. 2 pl. of √man — you think) · मन्मतम् (acc. sg. n. — my opinion: मत् + मत) · यदि (indecl. — if) · वा (indecl. — or) · मतम् (acc. sg. n. — opinion)
 **Imagery, sound & craft:** The mention of the two Yādava brothers is the climax of the argument: it is not only the Pāṇḍavas’ strength but their divine allies that make attack hopeless.
 **The human moment:** The question at the end is polite and also pointed: do you want my advice or not?
 **Significance:** It bridges the argument to the practical recommendation of returning home.
@@ -210,7 +210,7 @@ Somadatta’s son answers Śakuni’s war counsel with statecraft instead of att
 **Translation:** let us make a pact with all the Pāṇḍavas and return whence we came. With lofty gateways and watchtowers and hundreds of raised platforms,
 
 **What happens:** He urges making a pact with the Pāṇḍavas and going home, then begins describing Drupada’s fortifications.
-**Word-by-word:** संविदम् (acc. sg. f. — agreement) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas) · स्वैः (instr. pl. m. — own; printed स्वैंः) · कृत्वा (gerund of √kṛ — having made) · याम (pres. 1 pl. of √yā — let us go) · यथागतम् (indecl. — as we came) · गोपुराट्टालकैः (instr. pl. n. — with gateways and watchtowers: गोपुर + अट्टालक) · उच्चैः (instr. pl. n. — high) · उपतल्पशतैः (instr. pl. n. — with hundreds of upper platforms: उप + तल्प + शत) · अपि (indecl. — also)
+**Word-by-word:** संविदम् (acc. sg. f. — agreement) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas) · स्वैः (instr. pl. m. — own; printed स्वैंः) · कृत्वा (gerund of √kṛ — having made) · याम (imper. 1 pl. of √yā — let us go) · यथागतम् (indecl. — as we came) · गोपुराट्टालकैः (instr. pl. n. — with gateways and watchtowers: गोपुर + अट्टालक) · उच्चैः (instr. pl. n. — high) · उपतल्पशतैः (instr. pl. n. — with hundreds of upper platforms: उप + तल्प + शत) · अपि (indecl. — also)
 **Imagery, sound & craft:** The verse moves from the counsel of peace straight into a tower-by-tower description of the city, which gives the peace an architectural weight.
 **The human moment:** Recommending peace after describing the enemy’s walls is a way of saying “look how strong they are” without saying it again.
 **Significance:** It begins the fortress description that supports the plea.

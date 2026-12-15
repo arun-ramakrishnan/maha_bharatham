@@ -22,7 +22,7 @@ The daughter offers herself as the means of deliverance.
 
 **What happens:** spoke them both to sorrow overcome frame whole her daughter parents afflicted two those lamentation exceeding hearing said Vaiśampāyana
 
-**Word-by-word:** तयोर्दुःखितयोर्वाक्यम् (Hearing the exceeding lamentation of those two afflicted parents) · अतिमात्रं निशम्य तु (hearing exceedingly) · ततो दुःखपरीताङ्गी (their daughter, her whole frame overcome with sorrow) · कन्या तावभ्यभाषत (spoke to them both)
+**Word-by-word:** तयोः (gen. du. m. of तद् — of those two) · दुःखितयोः (gen. du. m. of दुःखित — afflicted) · वाक्यम् (acc. sg. n. of वाक्य — lamentation) · अतिमात्रम् (acc. sg. n. of अतिमात्र — exceeding) · निशम्य (gerund of √शम् — hearing) · तु (indecl. — then) · ततः (indecl. — then) · दुःखपरीताङ्गी (nom. sg. f. of दुःखपरीताङ्गिन् — with her whole frame overcome with sorrow) · कन्या (nom. sg. f. of कन्या — daughter) · तौ (acc. du. m. of तद् — them both) · अभ्यभाषत (imperfect 3 sg. of √भाष् — spoke)
 
 > किमेवं भृशदुःखार्तौं रोरूयेतामनाथवत्। ममापि श्रूयतां वाक्यं श्रुत्वा च क्रियतां क्षमम् ॥ २ ॥
 
@@ -30,7 +30,7 @@ The daughter offers herself as the means of deliverance.
 
 **What happens:** fitting what do them heard having as well words my listen; protector no had as though distress in bitterly weep two you why
 
-**Word-by-word:** किमेवं भृशदुःखार्तौं (Why do you two weep so bitterly in distress) · रोरूयेतामनाथवत् (as though you had no protector) · ममापि श्रूयतां वाक्यं (Listen to my words as well) · श्रुत्वा च क्रियतां क्षमम् (and having heard them, do what is fitting)
+**Word-by-word:** किम् (indecl. — why) · एवम् (indecl. — thus) · भृशदुःखार्तौ (nom. du. m. of भृशदुःखार्त — bitterly distressed) · रोरूयेताम् (opt. 3 du. of √रुद् — would weep) · अनाथवत् (indecl. — like those without a protector) · मम (gen. sg. of अस्मद् — my) · अपि (indecl. — also) · श्रूयताम् (imperative 3 sg. of √श्रु — let it be heard) · वाक्यम् (nom. sg. n. of वाक्य — word) · श्रुत्वा (gerund of √श्रु — having heard) · च (indecl. — and) · क्रियताम् (imperative 3 sg. of √कृ — let it be done) · क्षमम् (nom. sg. n. of क्षम — fitting)
 
 > धर्मतोऽहं परित्याज्या युवयोर्नात्र संशयः। त्यक्तव्यां मां परित्यज्य त्राहि सर्वं मयैकया ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The daughter offers herself as the means of deliverance.
 
 **What happens:** alone me through everyone save and away given must who me up give therefore; doubt no there of this both you by away given be destined am I Dharma by
 
-**Word-by-word:** धर्मतोऽहं परित्याज्या (By Dharma I am destined to be given away) · युवयोर्नात्र संशयः (by you both—of this there is no doubt) · त्यक्तव्यां मां परित्यज्य (Therefore, give me up who must be given away) · त्राहि सर्वं मयैकया (and save everyone through me alone)
+**Word-by-word:** धर्मतः (indecl. — by Dharma) · अहम् (nom. sg. of अस्मद् — I) · परित्याज्या (gerundive nom. sg. f. of √त्यज् — destined to be given away) · युवयोः (gen. du. of युष्मद् — by you both) · न (indecl. — not) · अत्र (indecl. — in this) · संशयः (nom. sg. m. of संशय — doubt) · त्यक्तव्याम् (gerundive acc. sg. f. of √त्यज् — must be given away) · माम् (acc. sg. of अस्मद् — me) · परित्यज्य (gerund of √त्यज् — having given up) · त्राहि (imperative 2 sg. of √त्रै — save) · सर्वम् (acc. sg. n. of सर्व — everyone) · मया (instr. sg. of अस्मद् — through me) · एकया (instr. sg. f. of एक — alone)
 
 > इत्यर्थमिष्यतेऽपत्यं तारयिष्यति मामिति। अस्मिन्नुपस्थिते काले तरध्वं प्रववन्मया ॥ ४ ॥
 
@@ -46,7 +46,7 @@ The daughter offers herself as the means of deliverance.
 
 **What happens:** boat a as me means by over cross hour this come now has; across ferry will they thought the with desired are offspring reason very this for it is
 
-**Word-by-word:** इत्यर्थमिष्यतेऽपत्यं (It is for this very reason that offspring are desired) · तारयिष्यति मामिति (with the thought, 'They will ferry me across') · अस्मिन्नुपस्थिते काले (Now that this hour has come) · तरध्वं प्रववन्मया (cross over by means of me as by a boat)
+**Word-by-word:** इत्यर्थम् (indecl. — for this very reason) · इष्यते (pres. 3 sg. of √इष् — is desired) · अपत्यम् (nom. sg. n. of अपत्य — offspring) · तारयिष्यति (fut. 3 sg. of √तॄ — will ferry across) · माम् (acc. sg. of अस्मद् — me) · इति (indecl. — thus) · अस्मिन् (loc. sg. m. of इदम् — this) · उपस्थिते (pp. loc. sg. m. of √स्था — arrived) · काले (loc. sg. m. of काल — hour) · तरध्वम् (imperative 2 pl. of √तॄ — cross over) · प्लववत् (printed प्रववन्, read प्लववत्; indecl. — like a boat) · मया (instr. sg. of अस्मद् — by me)
 
 > इह वा तारयेदुर्गादुत वा प्रेत्य भारत। सर्वथा तारयेत्पुत्रः पुत्र इत्युच्यते बुधैः ॥ ५ ॥
 
@@ -54,7 +54,7 @@ The daughter offers herself as the means of deliverance.
 
 **What happens:** wise by called putra is way every in delivers who child Bhārata O hereafter the in or world this in peril from parent rescues one whether
 
-**Word-by-word:** इह वा तारयेदुर्गाद् (Whether one rescues a parent from peril in this world) · उत वा प्रेत्य भारत (or in the hereafter, O Bhārata) · सर्वथा तारयेत्पुत्रः (a child who delivers in every way) · पुत्र इत्युच्यते बुधैः (is called putra by the wise)
+**Word-by-word:** इह (indecl. — in this world) · वा (indecl. — or) · तारयेत् (printed तारयेदु, read तारयेत्; opt. 3 sg. of √तॄ — rescues) · दुर्गात् (abl. sg. n. of दुर्ग — from peril) · उत (indecl. — or) · वा (indecl. — or) · प्रेत्य (gerund of √इ — after departing) · भारत (voc. sg. m. of भारत — O Bhārata) · सर्वथा (indecl. — in every way) · तारयेत् (opt. 3 sg. of √तॄ — delivers) · पुत्रः (nom. sg. m. of पुत्र — child) · पुत्रः (nom. sg. m. of पुत्र — son) · इति (indecl. — thus) · उच्यते (pres. 3 sg. of √वच् — is called) · बुधैः (instr. pl. m. of बुध — by the wise)
 
 **Imagery, sound & craft:** Tārayiṣyati mām iti (4, "they will ferry me across") — the etymology of putra as ferryman; putra ity ucyate budhaiḥ (5, called putra by the wise) — the name as deliverer.
 
@@ -72,7 +72,7 @@ She weighs the consequences for the whole household.
 
 **What happens:** directly them rescue shall life father's saving by I myself; sons daughter's of hope in me to look ever forefathers our
 
-**Word-by-word:** आकाङ्गन्ते च दौहित्रान् (Our forefathers ever look to me in hope of a daughter's sons) · मयि नित्यं पितामहाः (ever look to me) · तत्स्वयं वै परित्रास्ये (I myself shall rescue them directly) · रक्षन्ती जीवितं पितुः (by saving my father's life)
+**Word-by-word:** आकाङ्क्षन्ते (printed आकाङ्गन्ते, read आकाङ्क्षन्ते; pres. 3 pl. of √काङ्क्ष् — look forward to) · च (indecl. — and) · दौहित्रान् (acc. pl. m. of दौहित्र — daughter's sons) · मयि (loc. sg. of अस्मद् — in me) · नित्यम् (indecl. — ever) · पितामहाः (nom. pl. m. of पितामह — forefathers) · तत् (indecl. — therefore) · स्वयम् (indecl. — myself) · वै (indecl. — indeed) · परित्रास्ये (fut. 1 sg. of √त्रै — I shall rescue) · रक्षन्ती (pres. part. nom. sg. f. of √रक्ष् — protecting) · जीवितम् (acc. sg. n. of जीवित — life) · पितुः (gen. sg. m. of पितृ — of father)
 
 > भ्राता च मम बालोऽयं गते लोकममुं त्वयि। अचिरेणैव कालेन विनझ्येत न संशयः ॥ ७ ॥
 
@@ -80,7 +80,7 @@ She weighs the consequences for the whole household.
 
 **What happens:** time short very within perish undoubtedly will mine brother little this world next the to depart you if
 
-**Word-by-word:** भ्राता च मम बालोऽयं (this little brother of mine) · गते लोकममुं त्वयि (If you depart to the next world) · अचिरेणैव कालेन (within a very short time) · विनझ्येत न संशयः (will undoubtedly perish)
+**Word-by-word:** भ्राता (nom. sg. m. of भ्रातृ — brother) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · बालः (nom. sg. m. of बाल — little) · अयम् (nom. sg. m. of इदम् — this) · गते (pp. loc. sg. m. of √गम् — gone) · लोकम् (acc. sg. m. of लोक — world) · अमुम् (acc. sg. m. of अदस् — yonder) · त्वयि (loc. sg. of युष्मद् — when you) · अचिरेण (instr. sg. n. of अचिर — brief) · एव (indecl. — indeed) · कालेन (instr. sg. m. of काल — time) · विनश्येत् (printed विनझ्येत, read विनश्येत्; opt. 3 sg. of √नश् — would perish) · न (indecl. — not) · संशयः (nom. sg. m. of संशय — doubt)
 
 > तातेपि हि गते स्वर्गं विनष्टे च ममानुजे। पिण्डः पितृणां व्युच्छिद्ये्त्तेषां विप्रियं भवेत् ॥ ८ ॥
 
@@ -88,7 +88,7 @@ She weighs the consequences for the whole household.
 
 **What happens:** forefathers to displeasing deeply would be which off cut be will offerings piṇḍa ancestral the perished has brother younger my and heaven to gone has father my when
 
-**Word-by-word:** तातेपि हि गते स्वर्गं (when my father has gone to heaven) · विनष्टे च ममानुजे (and my younger brother has perished) · पिण्डः पितृणां व्युच्छिद्ये्त् (the ancestral piṇḍa-offerings will be cut off) · तेषां विप्रियं भवेत् (which would be deeply displeasing to the forefathers)
+**Word-by-word:** ताते (loc. sg. m. of तात — father) · अपि (indecl. — also) · हि (indecl. — indeed) · गते (pp. loc. sg. m. of √गम् — gone) · स्वर्गम् (acc. sg. m. of स्वर्ग — to heaven) · विनष्टे (pp. loc. sg. m. of √नश् — perished) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · अनुजे (loc. sg. m. of अनुज — younger brother) · पिण्डः (nom. sg. m. of पिण्ड — ancestral piṇḍa-offering) · पितृणाम् (gen. pl. m. of पितृ — of the forefathers) · व्युच्छिद्येत् (printed व्युच्छिद्ये्त्, read व्युच्छिद्येत्; opt. 3 sg. of √छिद् — would be cut off) · तेषाम् (gen. pl. m. of तद् — to them) · विप्रियम् (nom. sg. n. of विप्रिय — displeasing) · भवेत् (opt. 3 sg. of √भू — would be)
 
 > पित्रा त्यक्ता तथा मात्रा भ्रात्रा चाहमसंशयम्। दुःखाद्युः्खतरं प्राप्य म्रियेयमतथोचिता ॥ ९ ॥
 
@@ -96,7 +96,7 @@ She weighs the consequences for the whole household.
 
 **What happens:** die and sorrow greater to sorrow from pass surely would hardship such to unaccustomed I too brother and mother father of bereft
 
-**Word-by-word:** पित्रा त्यक्ता तथा मात्रा (Bereft of father, mother) · भ्रात्रा चाहम् (and brother, I too) · असंशयम् (would surely) · दुःखाद्युः्खतरं प्राप्य (pass from sorrow to greater sorrow) · म्रियेयमतथोचिता (and die, unaccustomed to such hardship)
+**Word-by-word:** पित्रा (instr. sg. m. of पितृ — by father) · त्यक्ता (pp. nom. sg. f. of √त्यज् — abandoned) · तथा (indecl. — and) · मात्रा (instr. sg. f. of मातृ — by mother) · भ्रात्रा (instr. sg. m. of भ्रातृ — by brother) · च (indecl. — and) · अहम् (nom. sg. of अस्मद् — I) · असंशयम् (indecl. — without doubt) · दुःखात् (abl. sg. n. of दुःख — from sorrow) · दुःखतरम् (printed युः्खतरं, read दुःखतरम्; acc. sg. n. of दुःखतर — greater sorrow) · प्राप्य (gerund of √आप् — having reached) · म्रियेयम् (opt. 1 sg. of √मृ — I would die) · अतथोचिता (nom. sg. f. of अतथोचित — unaccustomed to such hardship)
 
 > त्वयि त्वरोगे निर्मुक्तो माता भ्राता च मे शिशुः। सन्तानश्चैव पिण्डश्च प्रतिष्ठास्यत्यसंशयम् ॥ १० ॥
 
@@ -104,7 +104,7 @@ She weighs the consequences for the whole household.
 
 **What happens:** doubt without secure stand will offerings ancestral and lineage our brother infant my mother peril this from delivered and safe remain you if whereas
 
-**Word-by-word:** त्वयि त्वरोगे निर्मुक्तो (if you remain safe and delivered from this peril) · माता भ्राता च मे शिशुः (my mother, my infant brother) · सन्तानश्चैव पिण्डश्च (our lineage, and the ancestral offerings) · प्रतिष्ठास्यत्यसंशयम् (will all stand secure without a doubt)
+**Word-by-word:** त्वयि (loc. sg. of युष्मद् — when you) · तु (indecl. — but) · अरोगे (loc. sg. m. of अरोग — healthy) · निर्मुक्ते (printed निर्मुक्तो, read निर्मुक्ते; pp. loc. sg. m. of √मुच् — delivered) · माता (nom. sg. f. of मातृ — mother) · भ्राता (nom. sg. m. of भ्रातृ — brother) · च (indecl. — and) · मे (gen. sg. of अस्मद् — my) · शिशुः (nom. sg. m. of शिशु — infant) · सन्तानः (nom. sg. m. of सन्तान — lineage) · च (indecl. — and) · एव (indecl. — also) · पिण्डः (nom. sg. m. of पिण्ड — ancestral offerings) · च (indecl. — and) · प्रतिष्ठास्यति (fut. 3 sg. of √स्था — will stand secure) · असंशयम् (indecl. — without doubt)
 
 **Imagery, sound & craft:** Dauhitrān... pitāmahāḥ (6, forefathers look to me for daughter's sons) — lineage through the daughter; piṇḍa... vyucchidyeta (8, piṇḍa-offerings cut off) — the ritual consequence of extinction.
 
@@ -122,7 +122,7 @@ She presses her claim with proverb and pathos.
 
 **What happens:** Dharma this to me appoint and sorrow from yourself free therefore; sorrow of source a is daughter say they and friend a wife self own one's is son
 
-**Word-by-word:** आत्मा पुत्रः (A son is one's own self) · सखी भार्या (a wife is a friend) · कृचछईं तु दुहिता किल (and a daughter, they say, is a source of sorrow) · स कृच्छ्रान्मोचयात्मानं (therefore, free yourself from sorrow) · मां च धरमे नियोजय (and appoint me to this Dharma)
+**Word-by-word:** आत्मा (nom. sg. m. of आत्मन् — one's own self) · पुत्रः (nom. sg. m. of पुत्र — son) · सखी (nom. sg. f. of सखी — friend) · भार्या (nom. sg. f. of भार्या — wife) · कृच्छ्रम् (printed कृचछईं, read कृच्छ्रम्; nom. sg. n. of कृच्छ्र — sorrow) · तु (indecl. — but) · दुहिता (nom. sg. f. of दुहितृ — daughter) · किल (indecl. — they say) · सः (nom. sg. m. of तद् — therefore) · कृच्छ्रात् (printed कृच्छ्रान्, read कृच्छ्रात्; abl. sg. n. of कृच्छ्र — from sorrow) · मोचय (imperative 2 sg. of √मुच् — free) · आत्मानम् (acc. sg. m. of आत्मन् — yourself) · माम् (acc. sg. of अस्मद् — me) · च (indecl. — and) · धर्मे (printed धरमे, read धर्मे; loc. sg. m. of धर्म — to this Dharma) · नियोजय (imperative 2 sg. of √युज् — appoint)
 
 > अनाथा कृपणा बाला यत्र क्वचन गामिनी। भविष्यामि त्वया तात विहीना कृपणा सदा ॥ १२ ॥
 
@@ -130,7 +130,7 @@ She presses her claim with proverb and pathos.
 
 **What happens:** forever miserable be shall I father O you of bereft; drives fate wherever wandering wretched helpless
 
-**Word-by-word:** अनाथा कृपणा बाला (Helpless, wretched, and wandering) · यत्र क्वचन गामिनी (wherever fate drives me) · भविष्यामि त्वया तात (bereft of you, O father, I shall) · विहीना कृपणा सदा (forever be miserable)
+**Word-by-word:** अनाथा (nom. sg. f. of अनाथ — helpless) · कृपणा (nom. sg. f. of कृपण — wretched) · बाला (nom. sg. f. of बाला — young girl) · यत्र (indecl. — wherever) · क्वचन (indecl. — anywhere) · गामिनी (nom. sg. f. of गामिनी — wandering) · भविष्यामि (fut. 1 sg. of √भू — I shall become) · त्वया (instr. sg. of युष्मद् — by you) · तात (voc. sg. m. of तात — O father) · विहीना (nom. sg. f. of विहीन — bereft) · कृपणा (nom. sg. f. of कृपण — miserable) · सदा (indecl. — forever)
 
 > अथवाहं करिष्यामि कुलस्यास्य विमोचनम्। फलसंस्था भविष्यामि कृत्वा कर्म सुदुष्करम् ॥ १३ ॥
 
@@ -138,7 +138,7 @@ She presses her claim with proverb and pathos.
 
 **What happens:** deed difficult most a performed having end fruitful a attain shall I family this of deliverance the effect if other hand on
 
-**Word-by-word:** अथवाहं करिष्यामि (On the other hand, if I effect) · कुलस्यास्य विमोचनम् (the deliverance of this family) · फलसंस्था भविष्यामि (I shall attain a fruitful end) · कृत्वा कर्म सुदुष्करम् (having performed a most difficult deed)
+**Word-by-word:** अथवा (indecl. — on the other hand) · अहम् (nom. sg. of अस्मद् — I) · करिष्यामि (fut. 1 sg. of √कृ — shall effect) · कुलस्य (gen. sg. n. of कुल — of family) · अस्य (gen. sg. n. of इदम् — this) · विमोचनम् (acc. sg. n. of विमोचन — deliverance) · फलसंस्था (nom. sg. f. of फलसंस्थ — attaining a fruitful end) · भविष्यामि (fut. 1 sg. of √भू — I shall become) · कृत्वा (gerund of √कृ — having performed) · कर्म (acc. sg. n. of कर्मन् — deed) · सुदुष्करम् (acc. sg. n. of सुदुष्कर — most difficult)
 
 > अथवा यास्यसे तत्र त्यक्त्वा मां द्विजसत्तम। पीडिताऽहं भविष्यामि तदवेक्षस्व मामपि ॥ १४ ॥
 
@@ -146,7 +146,7 @@ She presses her claim with proverb and pathos.
 
 **What happens:** me too for regard have therefore torment in plunged be shall I twice-born of best O behind me leaving there go you if or
 
-**Word-by-word:** अथवा यास्यसे तत्र (Or if you go there) · त्यक्त्वा मां द्विजसत्तम (leaving me behind, O best of the twice-born) · पीडिताऽहं भविष्यामि (I shall be plunged in torment) · तदवेक्षस्व मामपि (therefore, have regard for me too)
+**Word-by-word:** अथवा (indecl. — or) · यास्यसे (fut. 2 sg. of √या — you will go) · तत्र (indecl. — there) · त्यक्त्वा (gerund of √त्यज् — having left) · माम् (acc. sg. of अस्मद् — me) · द्विजसत्तम (voc. sg. m. of द्विजसत्तम — O best of the twice-born) · पीडिता (pp. nom. sg. f. of √पीड् — tormented) · अहम् (nom. sg. of अस्मद् — I) · भविष्यामि (fut. 1 sg. of √भू — I shall be) · तत् (indecl. — therefore) · अवेक्षस्व (imperative 2 sg. of √ईक्ष् — have regard for) · माम् (acc. sg. of अस्मद् — me) · अपि (indecl. — too)
 
 > तदस्मदर्थ धर्मार्थ प्रसवार्थं च सत्तम। आत्मानं परिरक्षस्व त्यक्तव्यां मां च संत्यज ॥ १५ ॥
 
@@ -154,7 +154,7 @@ She presses her claim with proverb and pathos.
 
 **What happens:** away given be destined am who me up give and yourself preserve noblest O lineage our of continuity the for and Dharma of sake the for our sake for
 
-**Word-by-word:** तदस्मदर्थ (For our sake) · धर्मार्थ (for the sake of Dharma) · प्रसवार्थं च (and for the continuity of our lineage) · सत्तम (O noblest one) · आत्मानं परिरक्षस्व (preserve yourself) · त्यक्तव्यां मां च संत्यज (and give up me, who am destined to be given away)
+**Word-by-word:** तत् (indecl. — therefore) · अस्मदर्थम् (printed अस्मदर्थ, read अस्मदर्थम्; acc. sg. m. of अस्मदर्थ — for our sake) · धर्मार्थम् (printed धर्मार्थ, read धर्मार्थम्; acc. sg. m. of धर्मार्थ — for the sake of Dharma) · प्रसवार्थम् (printed प्रसवार्थं, read प्रसवार्थम्; acc. sg. m. of प्रसवार्थ — for the continuity of our lineage) · च (indecl. — and) · सत्तम (voc. sg. m. of सत्तम — O noblest one) · आत्मानम् (acc. sg. m. of आत्मन् — yourself) · परिरक्षस्व (imperative 2 sg. of √रक्ष् — preserve) · त्यक्तव्याम् (gerundive acc. sg. f. of √त्यज् — who must be given away) · माम् (acc. sg. of अस्मद् — me) · च (indecl. — and) · संत्यज (imperative 2 sg. of √त्यज् — give up)
 
 **Imagery, sound & craft:** Ātmā putraḥ... duhitā kila (11, a son is one's self, a daughter sorrow) — the proverb she quotes against herself; phalasaṃsthā (13, fruitful end) — merit as recompense.
 
@@ -172,7 +172,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **What happens:** heaven to gone you have after if than misery greater what be could there; you past slip hour appointed the let not done be must inevitably matter a in
 
-**Word-by-word:** अवश्यकरणीये च (In a matter that must inevitably be done) · मा त्वां कालोत्यगादयम् (let not the appointed hour slip past you) · किं त्वतः परमं दुःखं (What greater misery could there be) · यद्धयं स्वर्गते त्वयि (than if, after you have gone to heaven)
+**Word-by-word:** अवश्यकरणीये (loc. sg. n. of अवश्यकरणीय — in what must inevitably be done) · च (indecl. — and) · मा (indecl. — let not) · त्वाम् (acc. sg. of युष्मद् — you) · कालः (nom. sg. m. of काल — appointed hour) · अत्यगात् (aorist 3 sg. of √गा — slip past) · अयम् (nom. sg. m. of इदम् — this) · किम् (nom. sg. n. of किम् — what) · तु (indecl. — but) · अतः (indecl. — than this) · परमम् (nom. sg. n. of परम — greater) · दुःखम् (nom. sg. n. of दुःख — misery) · यत् (printed यद्, read यत्; indecl. — that) · वयम् (printed धयं, read वयम्; nom. pl. of अस्मद् — we) · स्वर्गते (loc. sg. m. of स्वर्गत — gone to heaven) · त्वयि (loc. sg. of युष्मद् — when you)
 
 > याचमानाः परादन्नं परिधावेमहि श्ववत्। त्वयि त्वरोगे निर्मुक्ते क्रेशादस्मात्सबान्धवे। अमृतेव सती लोके भविष्यामि सुखान्विता ॥ १७ ॥
 
@@ -180,7 +180,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **What happens:** immortal as though joy with blessed world this in dwell shall I kin your with calamity this from unscathed freed are you if but others from food begging dogs like about roam should we
 
-**Word-by-word:** याचमानाः परादन्नं (we should roam about like dogs begging food from others?) · परिधावेमहि श्ववत् (like dogs) · त्वयि त्वरोगे निर्मुक्ते (But if you are freed unscathed) · क्रेशादस्मात्सबान्धवे (from this calamity along with your kin) · अमृतेव सती लोके (I shall dwell in this world blessed with joy, as though immortal) · भविष्यामि सुखान्विता (blessed with joy)
+**Word-by-word:** याचमानाः (pres. part. nom. pl. m. of √याच् — begging) · परात् (abl. sg. m. of पर — from others) · अन्नम् (acc. sg. n. of अन्न — food) · परिधावेमहि (opt. 1 pl. of √धाव् — we should roam about) · श्ववत् (indecl. — like dogs) · त्वयि (loc. sg. of युष्मद् — when you) · तु (indecl. — but) · अरोगे (loc. sg. m. of अरोग — unscathed) · निर्मुक्ते (pp. loc. sg. m. of √मुच् — freed) · क्लेशात् (printed क्रेशात्, read क्लेशात्; abl. sg. m. of क्लेश — from calamity) · अस्मात् (abl. sg. m. of इदम् — this) · सबान्धवे (loc. sg. m. of सबान्धव — along with your kin) · अमृता (nom. sg. f. of अमृत — immortal) · इव (indecl. — as though) · सती (pres. part. nom. sg. f. of √अस् — being) · लोके (loc. sg. m. of लोक — in the world) · भविष्यामि (fut. 1 sg. of √भू — I shall become) · सुखान्विता (nom. sg. f. of सुखान्वित — blessed with joy)
 
 > इतः प्रदाने देवाश्च पितरश्चेति नः श्रुतम्। त्वया दत्तेन तोयेन भविष्यति हिताय वै ॥ १८ ॥
 
@@ -188,7 +188,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **What happens:** good our to turn indeed shall they offer you libations water the through yet; pleased are forefathers nor gods neither giving such in heard we though
 
-**Word-by-word:** इतः प्रदाने (in such a giving) · देवाश्च पितरश्चेति (neither gods nor forefathers) · नः श्रुतम् (we have heard) · त्वया दत्तेन तोयेन (through the water-libations you offer) · भविष्यति हिताय वै (they shall indeed turn to our good)
+**Word-by-word:** इतः (indecl. — thus) · प्रदाने (loc. sg. n. of प्रदान — in giving) · देवाः (nom. pl. m. of देव — gods) · च (indecl. — and) · पितरः (nom. pl. m. of पितृ — forefathers) · च (indecl. — and) · इति (indecl. — thus) · नः (gen. pl. of अस्मद् — by us) · श्रुतम् (pp. nom. sg. n. of √श्रु — heard) · त्वया (instr. sg. of युष्मद् — by you) · दत्तेन (pp. instr. sg. n. of √दा — offered) · तोयेन (instr. sg. n. of तोय — water-libation) · भविष्यति (fut. 3 sg. of √भू — will turn) · हिताय (dat. sg. n. of हित — to good) · वै (indecl. — indeed)
 
 > इत्येतदुभयं तात निशाम्य तव यद्द्धितम्। तद्भ्यवस्य तथाम्बाया हितं स्वस्य सुतस्य च ॥ १९ ॥
 
@@ -196,7 +196,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **What happens:** son little your and yourself for mother for you for beneficial truly what upon resolve father O sides both weighing
 
-**Word-by-word:** इत्येतदुभयं (Weighing both sides) · तात निशाम्य (O father, resolve) · तव यद्द्धितम् (upon what is truly beneficial for you) · तद्भ्यवस्य तथाम्बाया (for mother) · हितं स्वस्य सुतस्य च (for yourself, and for your little son)
+**Word-by-word:** इति (indecl. — thus) · एतत् (acc. sg. n. of एतद् — this) · उभयम् (acc. sg. n. of उभय — both) · तात (voc. sg. m. of तात — O father) · निशाम्य (gerund of √शम् — having heard) · तव (gen. sg. of युष्मद् — for you) · यत् (nom. sg. n. of यद् — what) · हितम् (nom. sg. n. of हित — beneficial) · तत् (acc. sg. n. of तद् — that) · व्यवस्य (printed भ्यवस्य, read व्यवस्य; gerund of √सो — having resolved) · तथा (indecl. — as well) · अम्बायाः (printed अम्बाया, read अम्बायाः; gen. sg. f. of अम्बा — of mother) · हितम् (nom. sg. n. of हित — beneficial) · स्वस्य (gen. sg. m. of स्व — of yourself) · सुतस्य (gen. sg. m. of सुत — of son) · च (indecl. — and)
 
 > मातापित्रोश्च पुत्रास्तु भवितारो गुणान्विताः। न तु पुत्रस्य पितरौ पुनर्जातु भविष्यतः ॥ २० ॥
 
@@ -204,7 +204,7 @@ She closes with the urgency of the hour and the irreplaceability of parents.
 
 **What happens:** being into come again never can parents child a for but again born yet may children virtuous parents for
 
-**Word-by-word:** मातापित्रोश्च पुत्रास्तु (For parents, virtuous children) · भवितारो गुणान्विताः (may yet be born again) · न तु पुत्रस्य पितरौ (but for a child, parents) · पुनर्जातु भविष्यतः (can never again come into being)
+**Word-by-word:** मातापित्रोः (gen. du. of मातापितृ — of parents) · च (indecl. — and) · पुत्राः (nom. pl. m. of पुत्र — children) · तु (indecl. — but) · भवितारः (nom. pl. m. of भवितृ — will be born) · गुणान्विताः (nom. pl. m. of गुणान्वित — virtuous) · न (indecl. — not) · तु (indecl. — but) · पुत्रस्य (gen. sg. m. of पुत्र — for a child) · पितरौ (nom. du. m. of पितृ — parents) · पुनः (indecl. — again) · जातु (indecl. — ever) · भविष्यतः (fut. 3 du. of √भू — will come into being)
 
 **Imagery, sound & craft:** Śvavat (17, like dogs) — the degradation of begging; amṛteva (17, as though immortal) — joy as immortality.
 

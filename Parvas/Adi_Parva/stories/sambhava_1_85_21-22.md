@@ -20,7 +20,7 @@ Yayāti answers Aṣṭaka's question about eating without sin by prescribing th
 
 **What happens:** The measures are declared: eight morsels for the muni, sixteen for the forest-dweller, thirty-two for the householder, unmeasured for the student.
 
-**Word-by-word:** अष्टौ (nom. pl. m. — eight; printed अष्टी) · ग्रासाः (nom. pl. m. — morsels) · मुनेः (gen. sg. m. — of the sage) · प्रोक्ताः (nom. pl. m. — prescribed) · षोडश (nom. pl. m. — sixteen) · अरण्यवासिनः (gen. sg. m. — of the forest-dweller: अरण्य + वासिन्) · द्वात्रिंशत् (nom. pl. — thirty-two; printed द्धात्रिंशत्) · तु (indecl. — but) · गृहस्थस्य (gen. sg. m. — of the householder) · अमितम् (nom. sg. n. — unlimited) · ब्रह्मचारिणः (gen. sg. m. — of the celibate)
+**Word-by-word:** अष्टौ (nom. pl. m. — eight; printed अष्टी) · ग्रासाः (nom. pl. m. — morsels) · मुनेः (gen. sg. m. — of the sage) · प्रोक्ताः (nom. pl. m. — prescribed) · षोडश (nom. pl. m. — sixteen) · अरण्यवासिनः (gen. sg. m. — of the forest-dweller: अरण्य + वासिन्) · द्वात्रिंशत् (nom. sg. f. — thirty-two; printed द्धात्रिंशत्) · तु (indecl. — but) · गृहस्थस्य (gen. sg. m. — of the householder) · अमितम् (nom. sg. n. — unlimited) · ब्रह्मचारिणः (gen. sg. m. — of the celibate)
 
 **Imagery, sound & craft:** The numbers double — 8, 16, 32 — a clean ascending staircase, then the ladder breaks at the student: *amita*, unmeasured, where a number should be.
 

@@ -19,7 +19,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** What happens at 1.249.61: “Then the sacrificial session of that high-souled king took” — the narration presents the narration amid “Then the sacrificial session of that high-souled king took place in due order, at the …”.
 
-**Word-by-word:** ततः (then) · सत्रं (sacrificial session (acc.)) · समभवत्तस्य (like + be! / become + f. ‘gift’ (of (gen. sg.))) · राज्ञो (by the king (voc. / m. nom. sg.)) · महात्मनः (of the great-souled one) · यथाविधि (according to rule) · यथाकालं (m. the proper time (acc. sg.)) · यथोक्तं (as said) · बहुदक्षिणम् (uncertain)
+**Word-by-word:** ततः (indecl. — then) · सत्रम् (nom. sg. n. — sacrificial session) · समभवत् (imperf. 3 sg. of sam + √भू — commenced) · तस्य (gen. sg. m. of तद् — his) · राज्ञः (printed राज्ञो, read राज्ञः; gen. sg. m. of राजन् — of the king) · महात्मनः (gen. sg. m. of महात्मन् — great-souled) · यथाविधि (indecl. — according to rule) · यथाकालम् (indecl. — at the proper time) · यथोक्तम् (indecl. — as stated) · बहुदक्षिणम् (nom. sg. n. — rich in sacrificial gifts)
 
 **Imagery, sound & craft:** At 1.249.61 the craft lies in arrangement — “Then the sacrificial session of that high-souled king” set against “according to scriptural rule” gives the verse its contour.
 
@@ -35,7 +35,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** At 1.249.62 the telling itself moves: “When that high-souled monarch’s session was brought to completion”; what has happened is “When that high-souled monarch’s session was brought to completion, the officiating priests departed with the …”.
 
-**Word-by-word:** तस्मिन्परिसमाप्ते (uncertain) · तु (but / indeed) · राज्ञः (of the king) · सत्रे (at the sacrificial session (loc.)) · महात्मनः (of the great-souled one) · दुर्वाससाऽभ्यनुज्ञाता (uncertain) · विप्रतस्थुः (uncertain) · स्म (indeed (past marker)) · याजकाः (a royal elephant (pl.))
+**Word-by-word:** तस्मिन् (loc. sg. n. of तद् — when that) · परिसमाप्ते (pp. loc. sg. n. of pari + sam + √आप् — concluded) · तु (indecl. — then) · राज्ञः (gen. sg. m. of राजन् — of the king) · सत्रे (loc. sg. n. — session) · महात्मनः (gen. sg. m. of महात्मन् — great-souled) · दुर्वाससा (instr. sg. m. — by Durvāsas) · अभ्यनुज्ञाताः (printed अभ्यनुज्ञाता, read अभ्यनुज्ञाताः; pp. nom. pl. m. of abhi + anu + √ज्ञा — permitted) · विप्रतस्थुः (perfect 3 pl. of vi + pra + √स्था — departed) · स्म (indecl. — past marker) · याजकाः (nom. pl. m. — officiating priests)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.62 rests on the concrete phrase “When that high-souled monarch’s session was brought to”, held against “When that high-souled monarch’s session was brought to completion”.
 
@@ -51,7 +51,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** 1.249.63 proceeds by report: “along with all the consecrated participants and the mighty assessors. And that illustrious king too …”, crystallised in “along with all the consecrated participants and the mighty”.
 
-**Word-by-word:** ये (who (pl.)) · तत्र (there) · दीक्षिताः (f. preparation or consecration for a religious ceremony (loc. sg.) + they (f.)) · सर्वे (all) · सदस्याश्च (uncertain) · महौजसः (n. great might or power (m. nom. sg.)) · सोऽपि (uncertain) · राजन्महाभागः (king + f. N. of Dākṣāyaṇī in Mahâlaya (m. nom. sg.)) · स्वपुरं (own + not / un- + city) · प्राविशत्तदा (entered + then)
+**Word-by-word:** ये (nom. pl. m. of यद् — those who) · तत्र (indecl. — there) · दीक्षिताः (pp. nom. pl. m. of √दीक्ष् — consecrated) · सर्वे (nom. pl. m. — all) · सदस्याः (nom. pl. m. — assessors) · च (indecl. — and) · महौजसः (nom. pl. m. — of great might) · सः (nom. sg. m. of तद् — he) · अपि (indecl. — also) · राजा (printed राजन्, read राजा; nom. sg. m. — king) · महाभागः (nom. sg. m. — illustrious) · स्वपुरम् (acc. sg. n. — his city) · प्राविशत् (imperf. 3 sg. of pra + √विश् — entered) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.63 rests on the concrete phrase “along with all the consecrated participants and the”, held against “along with all the consecrated participants and the mighty assessors.”.
 
@@ -67,7 +67,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** At 1.249.64 the telling itself moves: “honored by illustrious Brāhmaṇas who had mastered the Vedas”; what has happened is “honored by illustrious Brāhmaṇas who had mastered the Vedas, praised by bards, and acclaimed by …”.
 
-**Word-by-word:** पूज्यमानो (uncertain) · महाभाग्राह्माणैवेदपारगैः (uncertain) · बन्दिभिः (uncertain) · स्तूयमानश्च (uncertain) · नागरैश्चाभिनन्दितः (uncertain)
+**Word-by-word:** पूज्यमानः (printed पूज्यमानो, read पूज्यमानः; pres. pass. part. nom. sg. m. of √पूज् — being honoured) · महाभागैः (instr. pl. m. — illustrious) · ब्राह्मणैः (printed ग्राह्माणै, read ब्राह्मणैः; instr. pl. m. — Brāhmaṇas) · वेदपारगैः (instr. pl. m. — learned in the Veda) · बन्दिभिः (instr. pl. m. — bards) · स्तूयमानः (pres. pass. part. nom. sg. m. of √स्तु — being praised) · च (indecl. — and) · नागरैः (instr. pl. m. — citizens) · च (indecl. — and) · अभिनन्दितः (pp. nom. sg. m. of abhi + √नन्द् — acclaimed)
 
 **Imagery, sound & craft:** At 1.249.64 the craft lies in arrangement — “honored by illustrious Brāhmaṇas who had mastered the” set against “honored by illustrious Brāhmaṇas who had mastered the Vedas” gives the verse its contour.
 
@@ -83,7 +83,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** The verse (1.249.65) shows Śvetakī in action — “Of such noble conduct was that royal sage Śvetakī” — in the circumstance “Of such noble conduct was that royal sage Śvetakī, best of kings; and after a …”.
 
-**Word-by-word:** एवंवृत्तः (thus + a troop of followers or soldiers (than / from (abl.))) · स (he / that) · राजर्षिः (a royal sage) · श्वेतकिर्नूपसत्तमः (uncertain) · कालेन (in due time) · महता (f. greatness) · चापि (and also) · ययौ (he went) · स्वर्गमभिष्टतः (uncertain)
+**Word-by-word:** एवंवृत्तः (nom. sg. m. — of such conduct) · सः (nom. sg. m. of तद् — he) · राजर्षिः (nom. sg. m. of राजर्षि — royal sage) · श्वेतकिः (printed श्वेतकिर्, read श्वेतकिः; nom. sg. m. — Śvetakī) · नृपसत्तमः (printed नूपसत्तमः, read नृपसत्तमः; nom. sg. m. — best of kings) · कालेन (instr. sg. m. — after time) · महता (instr. sg. m. — long) · च (indecl. — and) · अपि (indecl. — also) · ययौ (perfect 3 sg. of √या — went) · स्वर्गम् (acc. sg. m. — heaven) · अभिष्टुतः (printed अभिष्टतः, read अभिष्टुतः; pp. nom. sg. m. of abhi + √स्तु — extolled)
 
 **Imagery, sound & craft:** Imagery at 1.249.65 gathers around “ascended to heaven”: the light of the scene is what the eye is asked to rest on.
 
@@ -99,7 +99,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** Narration carries 1.249.66: the narration — “At that session of his, attended by all the” — with the circumstance “At that session of his, attended by all the officiating priests and assessors, Fire drank …” setting the stage.
 
-**Word-by-word:** ऋत्विग्भिः (by the officiating priests) · सहितः (accompanied) · सर्वैः (by all) · सदस्यैश्च (uncertain) · समन्वितः (accompanied) · तस्य (of him / its) · सत्रे (at the sacrificial session (loc.)) · पपौ (f. a nurse (du. (nom./acc.))) · वहिर्हवर्धादशवत्सरान् (uncertain)
+**Word-by-word:** ऋत्विग्भिः (instr. pl. m. of ऋत्विज् — by officiating priests) · सहितः (pp. nom. sg. m. of √सह् — accompanied) · सर्वैः (instr. pl. m. — all) · सदस्यैः (instr. pl. m. — assessors) · च (indecl. — and) · समन्वितः (pp. nom. sg. m. of sam + anu + √इ — attended) · तस्य (gen. sg. m. of तद् — his) · सत्रे (loc. sg. n. — session) · पपौ (perfect 3 sg. of √पा — drank) · वह्निः (printed वहिर्, read वह्निः; nom. sg. m. — Fire) · हविः (printed हवर्, read हविः; acc. sg. n. of हविस् — oblations) · द्वादश (indecl. — twelve) · वत्सरान् (acc. pl. m. — years)
 
 **Imagery, sound & craft:** 1.249.66 paints with “and assessors, Fire drank oblations for twelve full”; the fire there is the verse's visual anchor.
 
@@ -115,7 +115,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** Narration carries 1.249.67: the narration — “Through the uninterrupted streams of clarified butter poured in” — with the circumstance “Through the uninterrupted streams of clarified butter poured in that single-minded rite, Fire became utterly …” setting the stage.
 
-**Word-by-word:** सततं (always) · चाज्यधाराभिरैकात्ये (uncertain) · तत्र (there) · कर्मणि (by the act (loc. sg.)) · हविषा (oblation (instr.)? (f. nom. / instr. sg.)) · च (and) · ततो (then) · वह्धिः (uncertain) · परां (supreme / other (acc. sg. f.)) · तृप्तिमगच्छत (uncertain)
+**Word-by-word:** सततम् (indecl. — always) · च (indecl. — and) · आज्यधाराभिः (instr. pl. f. — with streams of clarified butter) · ऐकात्ये (loc. sg. n. — continuous rite) · तत्र (indecl. — there) · कर्मणि (loc. sg. n. of कर्मन् — rite) · हविषा (instr. sg. n. of हविस् — with oblation) · च (indecl. — and) · ततः (indecl. — then) · वह्निः (printed वह्धिः, read वह्निः; nom. sg. m. — Fire) · पराम् (acc. sg. f. — supreme) · तृप्तिम् (acc. sg. f. — satisfaction) · अगच्छत् (imperf. 3 sg. of √गम् — attained)
 
 **Imagery, sound & craft:** Imagery at 1.249.67 gathers around “single-minded rite, Fire became utterly surfeited with oblations”: the burning itself is what the eye is asked to rest on.
 
@@ -131,7 +131,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** At 1.249.68 the telling itself moves: “No longer did he desire to accept offerings from”; what has happened is “No longer did he desire to accept offerings from anyone else; pale and discolored, he …”.
 
-**Word-by-word:** न (not) · चैच्छत्पुनरादातुं (uncertain) · हविरन्यस्य (uncertain) · कस्यचित् (uncertain) · पाण्डुवर्णों (uncertain) · विवर्णश्च (uncertain) · न (not) · यथावत्प्रकाशते (as + an affix + f. brightness (loc. sg.))
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · ऐच्छत् (imperf. 3 sg. of √इष् — desired) · पुनः (indecl. — again) · आदातुम् (infinitive of ā + √दा — to take) · हविः (acc. sg. n. of हविस् — oblation) · अन्यस्य (gen. sg. m. — of another) · कस्यचित् (gen. sg. of किंचित् — anyone) · पाण्डुवर्णः (printed पाण्डुवर्णोम्, read पाण्डुवर्णः; nom. sg. m. — pale-coloured) · विवर्णः (nom. sg. m. — discoloured) · च (indecl. — and) · न (indecl. — not) · यथावत् (indecl. — as before) · प्रकाशते (pres. 3 sg. mid. of pra + √काश् — shone)
 
 **Imagery, sound & craft:** 1.249.68 offers no elaborate figure; “No longer did he desire to accept offerings” is plainly pictured, and the plainness is the effect.
 
@@ -147,7 +147,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** What happens at 1.249.69: “stripped of his radiance, a heavy languor took hold” — the narration presents the narration amid “Then a distemper arose in the illustrious Fire-god: stripped of his radiance, a heavy languor …”.
 
-**Word-by-word:** ततो (then) · भगवतो (uncertain) · वहेर्विकारः (uncertain) · समजायत (arose) · तेजसा (by radiance / power) · विप्रहीणश्च (uncertain) · ग्लानिश्चैनं (uncertain) · समाविशत् (uncertain)
+**Word-by-word:** ततः (indecl. — then) · भगवतः (printed भगवतो, read भगवतः; gen. sg. m. of भगवत् — of the Blessed One) · वह्नेः (printed वहेर्, read वह्नेः; gen. sg. m. of वह्नि — of Fire) · विकारः (nom. sg. m. — alteration) · समजायत (imperf. 3 sg. mid. of sam + √जन् — arose) · तेजसा (instr. sg. n. of तेजस् — of splendour) · विप्रहीणः (pp. nom. sg. m. of vi + pra + √हा — deprived) · च (indecl. — and) · ग्लानिः (nom. sg. f. — exhaustion) · च (indecl. — and) · एनम् (acc. sg. m. of इदम् — him) · समाविशत् (imperf. 3 sg. of sam + ā + √विश् — entered)
 
 **Imagery, sound & craft:** Imagery at 1.249.69 gathers around “the illustrious Fire-god: stripped of his radiance, a”: the burning itself is what the eye is asked to rest on.
 
@@ -163,7 +163,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** The verse (1.249.70) shows Brahmā in action — “Perceiving himself deprived of splendor, the consumer of oblations” — in the circumstance “Perceiving himself deprived of splendor, the consumer of oblations repaired to the holy abode of …”.
 
-**Word-by-word:** स (he / that) · लक्षयित्वा (uncertain) · चात्मानं (and + not / un- + himself) · तेजोहीनं (m. N. of a man (voc. / m. nom. sg.) + f. a female mouse (acc. sg.)) · हुताशनः (Hutāśana (Agni, oblation-eater)) · जगाम (went) · सदनं (m. or f. water (acc. sg.)) · पुण्यं (sacred / meritorious (acc. sg.)) · ब्रह्मणो (uncertain) · लोकपूजितम् (world + f. honour (loc. sg.) + him / that)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · लक्षयित्वा (gerund of √लक्ष् — having noticed) · च (indecl. — and) · आत्मानम् (acc. sg. m. of आत्मन् — himself) · तेजोहीनम् (acc. sg. m. — deprived of splendour) · हुताशनः (nom. sg. m. — Fire) · जगाम (perfect 3 sg. of √गम् — went) · सदनम् (acc. sg. n. — abode) · पुण्यम् (acc. sg. n. — holy) · ब्रह्मणः (gen. sg. m. of ब्रह्मन् — of Brahmā) · लोकपूजितम् (acc. sg. n. — revered by the worlds)
 
 **Imagery, sound & craft:** At 1.249.70 the craft lies in arrangement — “Perceiving himself deprived of splendor, the consumer of” set against “Perceiving himself deprived of splendor” gives the verse its contour.
 
@@ -179,7 +179,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** 1.249.71 is narrated action rather than speech: “words: ‘O Lord, supreme gratification was rendered to me”, unfolding as “There, addressing Brahmā who was seated within, he spoke these words: ‘O Lord, supreme gratification …”.
 
-**Word-by-word:** तत्र (there) · ब्रह्माणमासीनमिदं (uncertain) · वचनमब्रवीत् (words (acc. sg.) + said) · भगवन्परमा (uncertain) · प्रीतिः (joy / affection (nom. sg.)) · कृता (f. an abyss) · श्वेतकिना (m. N. of an ancient king + f. the navel) · मम (my)
+**Word-by-word:** तत्र (indecl. — there) · ब्रह्माणम् (acc. sg. m. of ब्रह्मन् — Brahmā) · आसीनम् (pres. part. acc. sg. m. of √आस् — seated) · इदम् (acc. sg. n. of इदम् — this) · वचनम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · भगवन् (voc. sg. m. of भगवत् — O Blessed Lord) · परमा (nom. sg. f. — supreme) · प्रीतिः (nom. sg. f. — satisfaction) · कृता (pp. nom. sg. f. of √कृ — shown) · श्वेतकिना (instr. sg. m. — by Śvetakī) · मम (gen. sg. of अस्मद् — for me)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.71 rests on the concrete phrase “There, addressing Brahmā who was seated within, he”, held against “supreme gratification was rendered to me by Śvetakī”.
 
@@ -195,7 +195,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** 1.249.72 is narrated action rather than speech: “strength, O Lord of the universe”, unfolding as “yet a severe distaste for food has come upon me, which I am unable to …”.
 
-**Word-by-word:** अरुचिश्चाभवत्तीव्रा (uncertain) · तां (her / that) · न (not) · शक्नोम्यपोहितुम् (uncertain) · तेजसा (by radiance / power) · विप्रहीणोऽस्मि (uncertain) · बलेन (with strength) · च (and) · जगत्पते (m. the lord of the world (loc. sg.))
+**Word-by-word:** अरुचिः (nom. sg. f. — aversion) · च (indecl. — and) · अभवत् (imperf. 3 sg. of √भू — arose) · तीव्रा (nom. sg. f. — intense) · ताम् (acc. sg. f. of तद् — it) · न (indecl. — not) · शक्नोमि (pres. 1 sg. of √शक् — I am able) · अपोहितुम् (infinitive of apa + √वह् — to dispel) · तेजसा (instr. sg. n. of तेजस् — of splendour) · विप्रहीणः (pp. nom. sg. m. of vi + pra + √हा — deprived) · अस्मि (pres. 1 sg. of √अस् — I am) · बलेन (instr. sg. n. — of strength) · च (indecl. — and) · जगत्पते (voc. sg. m. of जगत्पति — O Lord of the world)
 
 **Imagery, sound & craft:** At 1.249.72 the craft lies in arrangement — “yet a severe distaste for food has come” set against “yet a severe distaste for food has come upon me” gives the verse its contour.
 
@@ -211,7 +211,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** Narration carries 1.249.73: the narration — “By your grace I wish to regain my own” — with the circumstance “By your grace I wish to regain my own steady natural state.’ Hearing this from …” setting the stage.
 
-**Word-by-word:** इच्छेयं (f. wish (loc. sg.) + who / which (-ṃ)) · त्वत्प्रसादेन (uncertain) · स्वात्मनः (own + self (m. nom. sg.)) · प्रकृतिं (forth / very + f. the act of doing (-ṃ)) · स्थिराम् (f. a strong-minded woman (acc. sg. f.)) · एतच्छुत्वा (having heard this) · हुतवहाद्धगवान्सर्वलोककृत् (uncertain)
+**Word-by-word:** इच्छेयम् (opt. 1 sg. of √इष् — I wish) · त्वत्प्रसादेन (instr. sg. m. — by your grace) · स्वात्मनः (gen. sg. m. of स्वात्मन् — of my own self) · प्रकृतिम् (acc. sg. f. — nature) · स्थिराम् (acc. sg. f. — steady) · एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — having heard) · हुतवहात् (abl. sg. m. of हुतवह — from the Fire) · भगवान् (nom. sg. m. of भगवत् — the Blessed Lord) · सर्वलोककृत् (nom. sg. m. — maker of all worlds)
 
 **Imagery, sound & craft:** 1.249.73 works mainly through speech and report: “By your grace I wish to regain my” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -227,7 +227,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** Narration carries 1.249.74: the narration — “‘For twelve years, O mighty one, oblations poured through” — with the circumstance “addressed the Fire-god as though smiling: ‘For twelve years, O mighty one, oblations poured through …” setting the stage.
 
-**Word-by-word:** हव्यवाहमिदं (oblation-bearer (Agni) (acc. sg.) + this) · वाक्यमुवाच (speech + whom (nom. sg.) + or + and) · प्रहसन्निव (as if laughing) · त्वया (by you) · द्वादश (twelve) · वर्षाणि (uncertain) · वसोर्धाराहुतं (uncertain) · हविः (oblation)
+**Word-by-word:** हव्यवाहम् (acc. sg. m. of हव्यवह — Fire) · इदम् (acc. sg. n. of इदम् — this) · वाक्यम् (acc. sg. n. — speech) · उवाच (perfect 3 sg. of √वच् — said) · प्रहसन् (pres. part. nom. sg. m. of pra + √हस् — smiling) · इव (indecl. — as if) · त्वया (instr. sg. of त्वद् — by you) · द्वादश (indecl. — twelve) · वर्षाणि (acc. pl. n. — years) · वसोर्धाराहुतम् (nom. sg. n. — oblation offered in the Vasordhārā) · हविः (nom. sg. n. of हविस् — oblation)
 
 **Imagery, sound & craft:** Imagery at 1.249.74 gathers around “addressed the Fire-god as though smiling: ‘For twelve”: the burning itself is what the eye is asked to rest on.
 
@@ -243,7 +243,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** 1.249.75 proceeds by report: “were consumed by you; from that, O bearer of oblations, this languor suddenly entered you …”, crystallised in “from that, O bearer of oblations, this languor suddenly”.
 
-**Word-by-word:** उपयुक्तं (near / toward + fitting) · महाभाग (great + a part) · तेन (by him / thereby) · त्वां (you (acc.)) · ग्लानिराविशत् (uncertain) · तेजसा (by radiance / power) · विप्रहीणत्वात्सहसा (uncertain) · हव्यवाहन (oblation-bearer (Agni) + not)
+**Word-by-word:** उपयुक्तम् (pp. nom. sg. n. of upa + √युज् — consumed) · महाभाग (voc. sg. m. — O illustrious one) · तेन (instr. sg. n. of तद् — by that) · त्वाम् (acc. sg. of त्वद् — you) · ग्लानिः (nom. sg. f. — exhaustion) · आविशत् (imperf. 3 sg. of ā + √विश् — entered) · तेजसा (instr. sg. n. of तेजस् — in splendour) · विप्रहीणत्वात् (abl. sg. n. — from loss of splendour) · सहसा (indecl. — suddenly) · हव्यवाहन (voc. sg. m. — O bearer of oblations)
 
 **Imagery, sound & craft:** 1.249.75 offers no elaborate figure; “from that, O bearer of oblations, this languor” is plainly pictured, and the plainness is the effect.
 
@@ -259,7 +259,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** 1.249.76 is narrated action rather than speech: “grieve, O Fire—you shall be restored to your natural”, unfolding as “‘Do not grieve, O Fire—you shall be restored to your natural state; I shall dispel …”.
 
-**Word-by-word:** मागमस्त्वं (uncertain) · व्यथां (agitation / pain (acc.)) · वहे (f. a river (loc. sg.)) · प्रकृतिस्थो (restored to composure) · भविष्यसि (you will be) · अरुचिं (f. want of appetite (-ṃ)) · नाशयिष्येऽहं (uncertain) · समयं (time / agreement) · प्रतिपद्य (uncertain) · ते (they / your)
+**Word-by-word:** मा (indecl. — do not) · गमः (aorist 2 sg. of √गम् — go) · त्वम् (nom. sg. of त्वद् — you) · व्यथाम् (acc. sg. f. — suffering) · वहे (pres. 1 sg. mid. of √वह् — I bear) · प्रकृतिस्थः (printed प्रकृतिस्थो, read प्रकृतिस्थः; nom. sg. m. — restored to nature) · भविष्यसि (fut. 2 sg. of √भू — you will become) · अरुचिम् (acc. sg. f. — aversion) · नाशयिष्ये (caus. fut. 1 sg. of √नश् — I shall destroy) · अहम् (nom. sg. of अस्मद् — I) · समयम् (acc. sg. m. — occasion) · प्रतिपद्य (gerund of prati + √पद् — awaiting) · ते (gen. sg. of त्वद् — your)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.249.76 at “grieve, O Fire—you shall be restored to your”: the burning itself carries the verse's sensory weight.
 
@@ -275,7 +275,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** What happens at 1.249.77: “That terrible Khāṇḍava forest, abode of the enemies of” — the narration presents the narration amid “That terrible Khāṇḍava forest, abode of the enemies of the gods, which you once reduced …”.
 
-**Word-by-word:** पुरा (formerly) · देवनियोगेन (god + m. tying or fastening to (by (instr.))) · यत्त्वया (which / that + by you) · भस्मसात्कृतम् (uncertain) · आलयं (abode (acc.)) · देवशत्रूणां (uncertain) · सुघोरं (good / well + dreadful (acc. sg.)) · खाण्डवं (the Khāṇḍava forest) · वनम् (forest (acc.))
+**Word-by-word:** पुरा (indecl. — formerly) · देवनियोगेन (instr. sg. m. — by divine ordinance) · यत् (acc. sg. n. of यद् — which) · त्वया (instr. sg. of त्वद् — by you) · भस्मसात्कृतम् (pp. nom. sg. n. of √कृ — reduced to ashes) · आलयम् (acc. sg. m. — abode) · देवशत्रूणाम् (gen. pl. m. — of enemies of the gods) · सुघोरम् (acc. sg. n. — very terrible) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · वनम् (acc. sg. n. — forest)
 
 **Imagery, sound & craft:** 1.249.77 paints with “terrible Khāṇḍava forest, abode of the enemies of”; the forest there is the verse's visual anchor.
 
@@ -291,7 +291,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** What happens at 1.249.78: “now, O Vibhāvasu; satiated with their fat, you shall” — the narration presents the narration amid “all manner of creatures dwell there now, O Vibhāvasu; satiated with their fat, you shall …”.
 
-**Word-by-word:** तत्र (there) · सर्वाणि (all (n. pl.)) · सत्वानि (beings (acc.)) · निवसन्ति (down / in + a partic. metre (loc. sg.)) · विभावसो (O luminous one (Agni, voc.)) · तेषां (of them) · त्वं (you) · मेदसा (n. fat (f. nom. / instr. sg.)) · तृप्तः (f. N. of a plant (than / from (abl.))) · प्रकृतिस्थो (restored to composure) · भविष्यसि (you will be)
+**Word-by-word:** तत्र (indecl. — there) · सर्वाणि (nom. pl. n. — all) · सत्त्वानि (printed सत्वानि, read सत्त्वानि; nom. pl. n. — beings) · निवसन्ति (pres. 3 pl. of ni + √वस् — dwell) · विभावसो (voc. sg. m. of विभावसु — O Vibhāvasu) · तेषाम् (gen. pl. n. of तद् — of them) · त्वम् (nom. sg. of त्वद् — you) · मेदसा (instr. sg. n. of मेदस् — with fat) · तृप्तः (pp. nom. sg. m. of √तृप् — satisfied) · प्रकृतिस्थः (printed प्रकृतिस्थो, read प्रकृतिस्थः; nom. sg. m. — restored) · भविष्यसि (fut. 2 sg. of √भू — you will become)
 
 **Imagery, sound & craft:** The image-field of 1.249.78 is verbal: “satiated with their fat, you shall return to” summons the scene by statement, not by figure.
 
@@ -307,7 +307,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** 1.249.79 is narrated action rather than speech: “Go swiftly to burn it down, and thereby you”, unfolding as “Go swiftly to burn it down, and thereby you shall be freed from this affliction.’ …”.
 
-**Word-by-word:** गच्छ (go!) · शीघ्रं (quickly) · प्रदग्धुं (forth / very + to burn) · त्वं (you) · ततो (then) · मोक्ष्यसि (uncertain) · किल्विषात् (uncertain) · एतच्छुत्वा (having heard this) · तु (but / indeed) · वचनं (words (acc.)) · परमेष्ठिमुखाच्युतम् (uncertain)
+**Word-by-word:** गच्छ (imper. 2 sg. of √गम् — go) · शीघ्रम् (indecl. — quickly) · प्रदग्धुम् (infinitive of pra + √दह् — to burn) · त्वम् (nom. sg. of त्वद् — you) · ततः (indecl. — then) · मोक्ष्यसि (fut. 2 sg. of √मुच् — you shall be freed) · किल्विषात् (abl. sg. n. of किल्विष — from affliction) · एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — then) · वचनम् (acc. sg. n. — speech) · परमेष्ठिमुखाच्युतम् (pp. acc. sg. n. of √च्यु — fallen from the mouth of Parameṣṭhin)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.79 rests on the concrete phrase “Go swiftly to burn it down, and thereby”, held against “Go swiftly to burn it down”.
 
@@ -323,7 +323,7 @@ The range opens at 1.249.61, where the narration are placed before us in “Then
 
 **What happens:** What happens at 1.249.80: “reaching the Khāṇḍava forest and summoning his highest vigor” — the narration presents the narration amid “the consumer of oblations sped away with utmost velocity; reaching the Khāṇḍava forest and summoning …”.
 
-**Word-by-word:** उत्तमं (the best) · जवमास्थाय (uncertain) · प्रदुद्राव (m. a gift (loc. sg.) + fusing) · हुताशनः (Hutāśana (Agni, oblation-eater)) · आगम्य (uncertain) · खाण्डवं (the Khāṇḍava forest) · दावमुत्तमं (forest-fire (acc. sg.) + the best) · वीर्यमास्थितः (valour (acc.) (f. nom. / instr. sg.) + standing) · सहसा (with + she / that) · प्राज्वलद्याग्निः (uncertain) · क्रुद्धो (enraged) · वायुसमीरितः (uncertain)
+**Word-by-word:** उत्तमम् (acc. sg. m. — supreme) · जवम् (acc. sg. m. — speed) · आस्थाय (gerund of ā + √स्था — having assumed) · प्रदुद्राव (imperf. 3 sg. of pra + √द्रु — sped away) · हुताशनः (nom. sg. m. — Fire) · आगम्य (gerund of ā + √गम् — having come) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · दावम् (acc. sg. m. — forest-fire) · उत्तमम् (acc. sg. m. — mighty) · वीर्यम् (acc. sg. n. — valour) · आस्थितः (pp. nom. sg. m. of ā + √स्था — assuming) · सहसा (indecl. — suddenly) · प्राज्वलत् (imperf. 3 sg. of pra + √ज्वल् — blazed up) · अग्निः (printed याग्निः, read अग्निः; nom. sg. m. — Fire) · क्रुद्धः (printed क्रुद्धो, read क्रुद्धः; pp. nom. sg. m. of √क्रुध् — enraged) · वायुसमीरितः (pp. nom. sg. m. of vāyu + sam + √ईर् — fanned by the wind)
 
 **Imagery, sound & craft:** 1.249.80 paints with “highest vigor, Fire blazed up all at once”; the fire there is the verse's visual anchor.
 

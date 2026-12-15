@@ -22,7 +22,7 @@ Realizing that she had been gone a long time, Hiḍimba, lord of the rākṣasas
 
 **What happens:** Vaiśampāyana said realizing that she had been gone a long time Hiḍimba lord of the rākṣasas climbed down from that tree and came swiftly toward the Pāṇḍavas
 
-**Word-by-word:** तां विदित्वा चिरगतां (realizing that she had been gone a long time) · हिडिम्बो राक्षसेश्वरः (Hiḍimba, lord of the rākṣasas) · अवतीर्य द्रुमात्तस्मात् (climbed down from that tree) · आजगामाशु पाण्डवान् (came swiftly toward the Pāṇḍavas)
+**Word-by-word:** ताम् (acc. sg. f. of तद् — her) · विदित्वा (gerund of √विद् — having known) · चिरगताम् (acc. sg. f. — long delayed) · हिडिम्बः (nom. sg. m. — Hiḍimba) · राक्षसेश्वरः (nom. sg. m. — lord of the Rākṣasas) · अवतीर्य (gerund of अव + √तॄ — having descended) · द्रुमात् (abl. sg. m. of द्रुम — from the tree) · तस्मात् (abl. sg. m. of तद् — that) · आशु (indecl. — swiftly) · आजगाम (perf. 3 sg. of आ + √गम् — came) · पाण्डवान् (acc. pl. m. — to the Pāṇḍavas)
 
 > लोहिताक्षो महाबाहुरूर्ध्वकेशो महाननः। मेघसङ्घातवर्ष्मा च तीक्षणदंष्ट्रो भयानकः ॥ २ ॥
 
@@ -30,7 +30,7 @@ Realizing that she had been gone a long time, Hiḍimba, lord of the rākṣasas
 
 **What happens:** red-eyed mighty-armed with hair standing erect and a gaping maw his body was dark and massive as a bank of storm-clouds with sharp fangs and a terrifying aspect
 
-**Word-by-word:** लोहिताक्षो (red-eyed) · महाबाहुः (mighty-armed) · ऊर्ध्वकेशो (with hair standing erect) · महाननः (gaping maw) · मेघसङ्घातवर्ष्मा (dark and massive as a bank of storm-clouds) · तीक्षणदंष्ट्रो (with sharp fangs) · भयानकः (terrifying aspect)
+**Word-by-word:** लोहिताक्षः (nom. sg. m. — red-eyed) · महाबाहुः (nom. sg. m. — mighty-armed) · ऊर्ध्वकेशः (nom. sg. m. — with hair raised up) · महाननः (nom. sg. m. — great-faced) · मेघसङ्घातवर्ष्मा (nom. sg. m. — whose body is like massed clouds) · तीक्ष्णदंष्ट्रः (nom. sg. m. — sharp-fanged) · भयानकः (nom. sg. m. — frightful)
 
 > तलं तलेन संहत्य बाहू विक्षिप्य चासकृत्। उद्धक्नेत्रः संक्रुद्रो दन्तान्दन्तेषु निष्कुषन् ॥ ३ ॥
 
@@ -38,7 +38,7 @@ Realizing that she had been gone a long time, Hiḍimba, lord of the rākṣasas
 
 **What happens:** slapping palm against palm and repeatedly flinging out his arms the enraged demon rolled his bulging eyes and ground his teeth fiercely against one another
 
-**Word-by-word:** तलं तलेन संहत्य (slapping palm against palm) · बाहू विक्षिप्य चासकृत् (repeatedly flinging out his arms) · उद्धक्नेत्रः (rolled his bulging eyes) · संक्रुद्रो (enraged demon) · दन्तान्दन्तेषु निष्कुषन् (ground his teeth fiercely against one another)
+**Word-by-word:** तलम् (acc. sg. n. of तल — palm) · तलेन (instr. sg. n. of तल — with palm) · संहत्य (gerund of सम् + √हन् — clapping together) · बाहू (acc. du. m. of बाहु — arms) · विक्षिप्य (gerund of वि + √क्षिप् — flinging about) · च (indecl. — and) · असकृत् (indecl. — repeatedly) · उद्धक्नेत्रः (printed उद्धक्नेत्रः; corrupt — bulging-eyed) · संक्रुद्धः (pp. nom. sg. m. of सम् + √क्रुध् — enraged) · दन्तान् (acc. pl. m. of दन्त — teeth) · दन्तेषु (loc. pl. m. of दन्त — between teeth) · निष्कुषन् (pres. part. nom. sg. m. of निर् + √कुष् — gnashing)
 
 > कोऽद्य मे भोक्तुकामस्य विप्नं चरति दुर्मतिः। न बिभेति हिडिम्बी च प्रेषिता किमनागता ॥ ४ ॥
 
@@ -46,7 +46,7 @@ Realizing that she had been gone a long time, Hiḍimba, lord of the rākṣasas
 
 **What happens:** what fool dares to obstruct me today when I am eager to feast has Hiḍimbā no fear that though sent by me she has not returned
 
-**Word-by-word:** कोऽद्य मे भोक्तुकामस्य (what fool dares to obstruct me today when I am eager to feast) · विप्नं चरति दुर्मतिः (obstructs) · न बिभेति हिडिम्बी च (has Hiḍimbā no fear) · प्रेषिता किमनागता (that though sent by me she has not returned)
+**Word-by-word:** कः (nom. sg. m. of किम् — who) · अद्य (indecl. — today) · मे (gen. sg. of अस्मद् — my) · भोक्तुकामस्य (gen. sg. m. — eager to feast) · विप्नम् (acc. sg. n. — obstruction) · चरति (pres. 3 sg. of √चर् — practises) · दुर्मतिः (nom. sg. m. — fool) · न (indecl. — not) · बिभेति (pres. 3 sg. of √भी — fears) · हिडिम्बी (nom. sg. f. — Hiḍimbā) · च (indecl. — and) · प्रेषिता (pp. nom. sg. f. causative of प्र + √इष् — sent) · किम् (indecl. — why) · अनागता (pp. nom. sg. f. of अ + आ + √गम् — has not come)
 
 **Imagery, sound & craft:** megha-saṅghāta-varṣmā (2, storm-cloud body) — the Rākṣasa's weather-image; talaṃ talena (3, palm against palm) — the demon's own percussion.
 
@@ -64,7 +64,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** Vaiśampāyana said seeing him rushing forward in that hideous form the terrified Hiḍimbā spoke these words to Bhīmasena
 
-**Word-by-word:** तां विदित्वा चिरगतां (seeing him rushing forward) · हिडिम्बो राक्षसेश्वरः (Hiḍimba) · अवतीर्य द्रुमात्तस्मात् (in that hideous form) · आजगामाशु पाण्डवान् (the terrified Hiḍimbā spoke these words to Bhīmasena)
+**Word-by-word:** (repeated blockquote of 1.165.1 in the store cell; no store Sanskrit for the Translation verse — none is invented.)
 
 > आपतत्येष दुष्टात्मा संक्रुद्धः पुरुषादकः। साऽहं त्वां भ्रातृभिः सार्थं यद्भवीमि तथा कुरु ॥ ६ ॥
 
@@ -72,7 +72,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** here comes that wicked-souled man-eater in a fury do as I tell you along with your brothers
 
-**Word-by-word:** आपतत्येष (here comes) · दुष्टात्मा (that wicked-souled) · संक्रुद्धः पुरुषादकः (man-eater in a fury) · साऽहं त्वां (do as I tell you) · भ्रातृभिः सार्थं (along with your brothers) · यद्भवीमि तथा कुरु (do as I tell you)
+**Word-by-word:** आपतति (pres. 3 sg. of आ + √पत् — rushes) · एषः (nom. sg. m. of एतद् — this) · दुष्टात्मा (nom. sg. m. — wicked-souled) · संक्रुद्धः (pp. nom. sg. m. of सम् + √क्रुध् — enraged) · पुरुषादकः (nom. sg. m. — man-eater) · सा (nom. sg. f. of तद् — she) · अहम् (nom. sg. of अस्मद् — I) · त्वाम् (acc. sg. of त्वद् — you) · भ्रातृभिः (instr. pl. m. of भ्रातृ — with your brothers) · सह (indecl. — together) · यत् (nom. sg. n. of यद् — what) · ब्रवीमि (printed यद्भवीमि, read यद्ब्रवीमि; pres. 1 sg. of √ब्रू — I say) · तथा (indecl. — so) · कुरु (imper. 2 sg. of √कृ — do)
 
 > अहं कामगमा वीर रक्षोबलसमन्विता। आरुहेमां मम श्रोणिं नेष्यामि त्वां विहायसा ॥ ७ ॥
 
@@ -80,7 +80,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** I can travel wherever I wish O hero endowed as I am with rākṣasa strength climb upon my hip and I will carry you through the sky
 
-**Word-by-word:** अहं कामगमा (I can travel wherever I wish) · वीर (O hero) · रक्षोबलसमन्विता (endowed with rākṣasa strength) · आरुहेमां मम श्रोणिं (climb upon my hip) · नेष्यामि त्वां विहायसा (I will carry you through the sky)
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · कामगमा (nom. sg. f. — able to go at will) · वीर (voc. sg. m. of वीर — O hero) · रक्षोबलसमन्विता (nom. sg. f. — endowed with Rākṣasa strength) · आरुह (printed आरुहेमां, read आरुह; imper. 2 sg. of आ + √रुह् — mount) · इमाम् (acc. sg. f. of इदम् — this) · मम (gen. sg. of अस्मद् — my) · श्रोणिम् (acc. sg. f. of श्रोणि — hip) · नेष्यामि (fut. 1 sg. causative of √नी — I shall carry) · त्वाम् (acc. sg. of त्वद् — you) · विहायसा (instr. sg. n. of विहायस् — through the sky)
 
 > प्रबोधयैतान्संसुप्तान्मातरं च परन्तप। सर्वानेव गमिष्यामि गृहीत्वा वो विहायसा ॥ ८ ॥
 
@@ -88,7 +88,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** wake these sleeping brothers and your mother O scorcher of foes taking all of you I shall fly away through the heavens
 
-**Word-by-word:** प्रबोधयैतान्संसुप्तान् (wake these sleeping brothers) · मातरं च परन्तप (and your mother, O scorcher of foes) · सर्वानेव (taking all of you) · गमिष्यामि गृहीत्वा (I shall fly away) · वो विहायसा (through the heavens)
+**Word-by-word:** प्रबोधय (imper. 2 sg. causative of प्र + √बुध् — wake up) · एतान् (acc. pl. m. of एतद् — these) · सुप्तान् (pp. acc. pl. m. causative of √स्वप् — asleep) · मातरम् (acc. sg. f. of मातृ — and your mother) · च (indecl. — and) · परन्तप (voc. sg. m. — O scorcher of foes) · सर्वान् (acc. pl. m. of सर्व — all) · एव (indecl. — indeed) · गमिष्यामि (fut. 1 sg. of √गम् — I shall go) · गृहीत्वा (gerund of √ग्रह् — having taken) · वः (printed वो, read वः; acc. pl. of त्वद् — you all) · विहायसा (instr. sg. n. of विहायस् — through the sky)
 
 **Imagery, sound & craft:** vihāyasā (7–8, through the sky/heavens) — Hiḍimbā's rākṣasa power offered as escape; the flight offered is the inverse of Bhīma's ground-stand.
 
@@ -106,7 +106,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** do not be afraid O broad-hipped one he is nothing while I stand here I shall slay him right before your eyes O slender-waisted lady
 
-**Word-by-word:** मा भैस्त्वं (do not be afraid) · पृथुसुश्रोणि (O broad-hipped one) · नैष कश्चिन्मयि स्थिते (he is nothing while I stand here) · अहमेनं हनिष्यामि (I shall slay him) · पश्यन्त्यास्ते (right before your eyes) · सुमध्यमे (O slender-waisted lady)
+**Word-by-word:** मा (indecl. — do not) · भैः (printed भैस्त्वं, read भैः; aor. 2 sg. of √भी — fear) · त्वम् (nom. sg. of त्वद् — you) · पृथुश्रोणि (voc. sg. f. — O broad-hipped one) · न (indecl. — not) · एषः (nom. sg. m. of एतद् — is this) · कश्चित् (nom. sg. m. of किम् — any one) · मयि (loc. sg. of अस्मद् — while I am here) · स्थिते (loc. sg. f. — present, standing) · अहम् (nom. sg. of अस्मद् — I) · एनम् (acc. sg. m. of एतद् — him) · हनिष्यामि (fut. 1 sg. of √हन् — I shall slay) · पश्यन्त्याः (pres. part. gen. sg. f. of √दृश् — of you beholding) · ते (gen. sg. of त्वद् — your) · सुमध्यमे (voc. sg. f. — O slender-waisted one)
 
 > नायं प्रतिबलो भीरु राक्षसापसदो मम। सोढं युधि परिस्पन्दमथवा सर्वराक्षसाः ॥ १० ॥
 
@@ -114,7 +114,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** this vile wretch of a rākṣasa is no match for me O timid one nor could all the rākṣasas combined endure my onslaught in battle
 
-**Word-by-word:** नायं प्रतिबलो (this is no match) · भीरु (O timid one) · राक्षसापसदो मम (vile wretch of a rākṣasa of mine) · सोढं युधि परिस्पन्दम् (endure my onslaught in battle) · अथवा सर्वराक्षसाः (nor could all the rākṣasas combined)
+**Word-by-word:** न (indecl. — not) · अयम् (nom. sg. m. of इदम् — this) · प्रतिबलः (nom. sg. m. — a match, counter-force) · भीरु (voc. sg. f. — O timid one) · राक्षसापसदः (nom. sg. m. — this Rākṣasa wretch) · मम (gen. sg. of अस्मद् — my) · सोढुम् (infinitive of √सह् — to withstand) · युधि (loc. sg. n. of युध् — in battle) · परिस्पन्दम् (acc. sg. m. — the onrush) · अथवा (indecl. — or) · सर्वराक्षसाः (nom. pl. m. — all the Rākṣasas)
 
 > पश्य बाहू सुवृत्तौ मे हस्तिहस्तनिभाविमौ। ऊरू परिघसङ्काशौ संहतं चाप्युरो महत् ॥ ११ ॥
 
@@ -122,7 +122,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** look at these well-rounded arms of mine like the trunks of elephants my thighs like iron bludgeons and my broad compact chest
 
-**Word-by-word:** पश्य बाहू (look at these arms) · सुवृत्तौ मे (well-rounded of mine) · हस्तिहस्तनिभाविमौ (like the trunks of elephants) · ऊरू परिघसङ्काशौ (thighs like iron bludgeons) · संहतं चाप्युरो महत् (broad, compact chest)
+**Word-by-word:** पश्य (imper. 2 sg. of √दृश् — behold) · बाहू (acc. du. m. of बाहु — arms) · सुवृत्तौ (nom. du. m. — well-rounded) · मे (gen. sg. of अस्मद् — my) · हस्तिहस्तनिभौ (nom. du. m. — like elephant trunks) · इमौ (nom. du. m. of इदम् — these) · ऊरू (acc. du. m. of ऊरु — thighs) · परिघसङ्काशौ (nom. du. m. — like iron clubs) · संहतम् (acc. sg. n. — compact) · च (indecl. — and) · अपि (indecl. — also) · उरः (acc. sg. n. of उरस् — chest) · महत् (acc. sg. n. of महत् — great)
 
 > विक्रमं मे यथेन्द्रस्य साऽद्य द्रक्ष्यसि शोभने। माऽवमंस्थाः पृथुश्रोणि मत्वा मामिह मानुषम् ॥ १२ ॥
 
@@ -130,7 +130,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** today you shall witness my prowess like that of Indra O fair one do not underestimate me O broad-hipped lady thinking me a mere mortal here
 
-**Word-by-word:** विक्रमं मे (my prowess) · यथेन्द्रस्य (like that of Indra) · साऽद्य द्रक्ष्यसि (you shall witness today) · शोभने (O fair one) · माऽवमंस्थाः (do not underestimate) · पृथुश्रोणि (O broad-hipped lady) · मत्वा मामिह मानुषम् (thinking me a mere mortal here)
+**Word-by-word:** विक्रमम् (acc. sg. m. of विक्रम — prowess) · मे (gen. sg. of अस्मद् — my) · यथा (indecl. — like) · इन्द्रस्य (gen. sg. m. — of Indra) · सा (nom. sg. f. of तद् — you) · अद्य (indecl. — today) · द्रक्ष्यसि (fut. 2 sg. of √दृश् — you shall see) · शोभने (voc. sg. f. — O lovely one) · मा (indecl. — do not) · अवमंस्थाः (aor. 2 sg. of अव + √मन् — despise) · पृथुश्रोणि (voc. sg. f. — O broad-hipped one) · मत्वा (gerund of √मन् — having considered) · माम् (acc. sg. of अस्मद् — me) · इह (indecl. — here) · मानुषम् (acc. sg. m. — a mere man)
 
 **Imagery, sound & craft:** hasti-hasta-nibhau (11, elephant-trunk arms) — Bhīma's body read as weapon; yathendra (12, like Indra) — the boast's register.
 
@@ -148,7 +148,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** I do not underestimate you O tiger among men who look like a god rather I have myself witnessed the might of this rākṣasa against human beings
 
-**Word-by-word:** नावमन्ये (I do not underestimate) · नरव्याघर त्वामहं (you, O tiger among men) · देवरूपिणम् (who look like a god) · दृष्टप्रभावस्तु (rather I have myself witnessed) · मया मानुषेष्वेव (against human beings) · राक्षसः (the might of this rākṣasa)
+**Word-by-word:** न (indecl. — not) · अवमन्ये (pres. 1 sg. ātmanepada of अव + √मन् — I despise) · नरव्याघ्र (printed नरव्याघर, read नरव्याघ्र; voc. sg. m. — O tiger among men) · त्वाम् (acc. sg. of त्वद् — you) · अहम् (nom. sg. of अस्मद् — I) · देवरूपिणम् (acc. sg. m. — godlike in form) · दृष्टप्रभावः (pp. nom. sg. m. — whose might I have seen) · तु (indecl. — indeed) · मया (instr. sg. of अस्मद् — by me) · मानुषेषु (loc. pl. m. — among humans) · एव (indecl. — indeed) · राक्षसः (nom. sg. m. of राक्षस — a Rākṣasa)
 
 > तथा संजल्पतस्तस्य भीमसेनस्य भारत। वाचः शुश्राव ताः क्रुद्धो राक्षसः पुरुषादकः ॥ १४ ॥
 
@@ -156,7 +156,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** Vaiśampāyana said while Bhīmasena was speaking thus O Bhārata the enraged man-eating rākṣasa overheard those very words
 
-**Word-by-word:** तथा संजल्पतस्तस्य (while Bhīmasena was speaking thus) · भीमसेनस्य भारत (O Bhārata) · वाचः शुश्राव (overheard those very words) · ताः क्रुद्धो (the enraged) · राक्षसः पुरुषादकः (man-eating rākṣasa)
+**Word-by-word:** तथा (indecl. — so) · संजल्पतः (pres. part. gen. sg. m. causative of सम् + √जल्प् — speaking thus) · तस्य (gen. sg. m. of तद् — his) · भीमसेनस्य (gen. sg. m. — of Bhīmasena) · भारत (voc. sg. m. — O Bhārata) · वाचः (acc. pl. f. of वाच् — words) · शुश्राव (perf. 3 sg. of √श्रु — heard) · ताः (acc. pl. f. of तद् — those) · क्रुद्धः (pp. nom. sg. m. of √क्रुध् — enraged) · राक्षसः (nom. sg. m. of राक्षस — the Rākṣasa) · पुरुषादकः (nom. sg. m. — man-eater)
 
 > पश्य बाहू सुवृत्तौ मे हस्तिहस्तनिभाविमौ। ऊरू परिघसङ्काशौ संहतं चाप्युरो महत् ॥ १५ ॥
 
@@ -164,7 +164,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** and Hiḍimba beheld her human form her braids filled with garlands of flowers her face radiant as the full moon
 
-**Word-by-word:** पश्य बाहू (and Hiḍimba beheld) · सुवृत्तौ मे (her human form) · हस्तिहस्तनिभाविमौ (her braids filled with garlands of flowers) · ऊरू परिघसङ्काशौ (her face radiant) · संहतं चाप्युरो महत् (as the full moon)
+**Word-by-word:** (repeated blockquote of 1.165.11 in the store cell; no store Sanskrit for the Translation verse — none is invented.)
 
 > सुभ्रूनासाक्षिकेशान्तां सुकुमारनखत्वचम्। सर्वाभरणसंयुक्तां सुसूक्ष्माम्बरधारिणीम् ॥ १६ ॥
 
@@ -172,7 +172,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** with lovely brows nose eyes and locks delicate nails and skin decked in every ornament and clad in the finest gossamer robes
 
-**Word-by-word:** सुभ्रूनासाक्षिकेशान्तां (lovely brows, nose, eyes, and locks) · सुकुमारनखत्वचम् (delicate nails and skin) · सर्वाभरणसंयुक्तां (decked in every ornament) · सुसूक्ष्माम्बरधारिणीम् (clad in the finest gossamer robes)
+**Word-by-word:** सुभ्रूनासाक्षिकेशान्ताम् (acc. sg. f. — her with lovely brows, nose, eyes and locks) · सुकुमारनखत्वचम् (acc. sg. f. — delicate nails and skin) · सर्वाभरणसंयुक्ताम् (acc. sg. f. — decked with every ornament) · सुसूक्ष्माम्बरधारिणीम् (acc. sg. f. — clad in the finest gossamer robes)
 
 > तां तथा मानुषं रूपं बिभ्रतीं सुमनोहरम्। पुंस्कामां शङ्कमानश्च चुक्रोध पुरुषादकः ॥ १७ ॥
 
@@ -180,7 +180,7 @@ Vaiśampāyana said: Seeing him rushing forward in that hideous form, the terrif
 
 **What happens:** seeing her wearing that utterly captivating human form the man-eater suspected that she lusted after a man and he flew into a rage
 
-**Word-by-word:** तां तथा मानुषं रूपं (seeing her wearing that human form) · बिभ्रतीं सुमनोहरम् (utterly captivating) · पुंस्कामां शङ्कमानश्च (suspected that she lusted after a man) · चुक्रोध पुरुषादकः (the man-eater flew into a rage)
+**Word-by-word:** ताम् (acc. sg. f. of तद् — her) · तथा (indecl. — so) · मानुषम् (acc. sg. n. — a human) · रूपम् (acc. sg. n. of रूप — form) · बिभ्रतीम् (pres. part. acc. sg. f. of √भृ — wearing) · सुमनोहरम् (acc. sg. n. — utterly captivating) · पुंस्कामाम् (acc. sg. f. — lusting after a man) · शङ्कमानः (pres. part. nom. sg. m. ātmanepada of √शङ्क् — suspecting) · च (indecl. — and) · चुक्रोध (perf. 3 sg. of √क्रुध् — flew into a rage) · पुरुषादकः (nom. sg. m. — the man-eater)
 
 **Imagery, sound & craft:** candra iva (15, full-moon face) — Hiḍimbā's beauty now seen by her brother, not Bhīma; the same body read as offense.
 
@@ -198,7 +198,7 @@ Furious with his sister, O best of the Kurus, the rākṣasa opened his huge eye
 
 **What happens:** furious with his sister O best of the Kurus the rākṣasa opened his huge eyes wide and spoke these words to her
 
-**Word-by-word:** संक्रुद्धो राक्षसस्तस्या (furious with his sister) · भगिन्याः कुरुसत्तम (O best of the Kurus) · उत्फाल्य विपुले नेत्रे (opened his huge eyes wide) · ततस्तामिदमब्रवीत् (spoke these words to her)
+**Word-by-word:** संक्रुद्धः (pp. nom. sg. m. of सम् + √क्रुध् — furious) · राक्षसः (nom. sg. m. of राक्षस — the rākṣasa) · तस्याः (gen. sg. f. of तद् — his sister's) · भगिन्याः (gen. sg. f. of भगिनी — sister) · कुरुसत्तम (voc. sg. m. — O best of the Kurus) · उत्फाल्य (gerund of उत् + √फल् — opening wide) · विपुले (acc. du. n. — huge) · नेत्रे (acc. du. n. of नेत्र — eyes) · ततः (indecl. — then) · ताम् (acc. sg. f. of तद् — her) · इदम् (acc. sg. n. of इदम् — these words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 > को हि मे भोक्तुकामस्य विप्नं चरति दुर्मतिः। न बिभेषि हिडिम्बे किं मत्कोपाद्धिप्रमोहिता ॥ १९ ॥
 
@@ -206,7 +206,7 @@ Furious with his sister, O best of the Kurus, the rākṣasa opened his huge eye
 
 **What happens:** what fool dares to obstruct me today when I am eager to feast have you no fear of my wrath Hiḍimbā that you are so utterly infatuated
 
-**Word-by-word:** को हि मे भोक्तुकामस्य (what fool dares to obstruct me today when I am eager to feast) · विप्नं चरति दुर्मतिः (obstructs) · न बिभेषि हिडिम्बे (have you no fear, Hiḍimbā) · किं मत्कोपाद्धिप्रमोहिता (that you are so utterly infatuated)
+**Word-by-word:** कः (nom. sg. m. of किम् — what) · हि (indecl. — indeed) · मे (gen. sg. of अस्मद् — my) · भोक्तुकामस्य (gen. sg. m. — eager to feast) · विप्नम् (acc. sg. n. — obstruction) · चरति (pres. 3 sg. of √चर् — practises) · दुर्मतिः (nom. sg. m. — fool) · न (indecl. — not) · बिभेषि (pres. 2 sg. of √भी — do you fear) · हिडिम्बे (voc. sg. f. — O Hiḍimbā) · किम् (indecl. — why) · मत्कोपात् (abl. sg. m. — from my wrath) · विप्रमोहिता (pp. nom. sg. f. of वि + प्र + √मुह् — utterly infatuated)
 
 > धिक्त्वामसति पुंस्कामे मम विप्रियकारिणि। पूर्वेषां राक्षसेन्द्राणां सर्वेषामयशस्करि ॥ २० ॥
 
@@ -214,7 +214,7 @@ Furious with his sister, O best of the Kurus, the rākṣasa opened his huge eye
 
 **What happens:** shame on you unchaste woman lusting after a man doing what is hateful to me bringing dishonor upon all the rākṣasa lords of old
 
-**Word-by-word:** धिक्त्वामसति (shame on you, unchaste woman) · पुंस्कामे (lusting after a man) · मम विप्रियकारिणि (doing what is hateful to me) · पूर्वेषां राक्षसेन्द्राणां (upon all the rākṣasa lords of old) · सर्वेषामयशस्करि (bringing dishonor)
+**Word-by-word:** धिक् (indecl. — shame on) · त्वाम् (acc. sg. of त्वद् — you) · असति (voc. sg. f. — O unchaste woman) · पुंस्कामे (voc. sg. f. — lusting after a man) · मम (gen. sg. of अस्मद् — to me) · विप्रियकारिणि (voc. sg. f. — doing what is hateful) · पूर्वेषाम् (gen. pl. m. — of the lords of old) · राक्षसेन्द्राणाम् (gen. pl. m. — of the Rākṣasa lords) · सर्वेषाम् (gen. pl. m. of सर्व — of all) · अयशस्करि (voc. sg. f. — O dishonor-bringer)
 
 **Imagery, sound & craft:** utphālya vipule netre (18, huge eyes opened wide) — the rage's physical signature; dhik tvām (20, shame on you) — the brother's moral vocabulary.
 

@@ -31,7 +31,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** Dhṛtarāṣṭra is the mover at 1.227.101: “What can the wicked sons of”, which puts sons rule on the table.
 
-**Word-by-word:** धार्तराष्ट्रा (N. of a serpent-demon) · दुराचाराः (bad behaviour) · किं (what? / why?) · करिष्यन्ति (they will do) · पाण्डवान् (Pāṇḍava) · यथेष्टं (as desired) · पालय (protect!) · जगच्छ्श्वद्धर्मधुरं (uncertain) · वह (uncertain)
+**Word-by-word:** धार्तराष्ट्राः (nom. pl. m. — the sons of Dhṛtarāṣṭra) · दुराचाराः (nom. pl. m. — wicked: दुर् + आचार) · किम् (acc. sg. n. of किम् — what) · करिष्यन्ति (fut. 3 pl. of √कृ — can do) · पाण्डवान् (acc. pl. m. — against the Pāṇḍavas) · यथेष्टम् (indecl. — as you please: यथा + इष्ट) · पालय (imper. 2 sg. caus. of √पाल् — rule) · जगत् (acc. sg. n. of जगत् — the earth) · शश्वत् (indecl. — ever; printed श्श्वद्) · धर्मधुरम् (acc. sg. n. — yoke of dharma: धर्म + धुर) · वह (imper. 2 sg. of √वह् — bear)
 
 **Imagery, sound & craft:** What the eye lands on is sons and rule — “What can the wicked sons of”.
 
@@ -47,7 +47,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** 1.227.102 has Nārada moves heart brahmins: “Again and again, with joyful heart”.
 
-**Word-by-word:** पुनः (again) · पुनश्च (in comp. for पुनर् + ca—and) · संहर्षाद्भाह्मणान्भर (uncertain) · पौरव (uncertain) · अद्यैव (this very day) · नारदः (Nārada) · श्रीमानागमिष्यति (śri—or श्रै + mā—do not / may not + na—not + gamiṣyati—will go) · सत्वरः (sa—he / that + tvaraḥ—only)
+**Word-by-word:** पुनः (indecl. — again) · पुनः (indecl. — again) · च (indecl. — and) · संहर्षात् (abl. sg. m. — with joy) · ब्राह्मणान् (acc. pl. m. — the Brahmins; printed भाह्मणान्भर) · भर (imper. 2 sg. of √भृ — support) · पौरव (voc. sg. m. — O Paurava) · अद्य (indecl. — today) · एव (indecl. — indeed; printed अद्यैव) · नारदः (nom. sg. m. — Nārada) · श्रीमान् (nom. sg. m. — illustrious) · आगमिष्यति (fut. 3 sg. of आ-√गम् — will arrive) · सत्वरः (nom. sg. m. — in haste)
 
 **Imagery, sound & craft:** “Again and again, with joyful heart”: the visible furniture of the verse is heart and brahmins.
 
@@ -63,7 +63,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** The verse opens with Kuntī in play — “accept his words and carry out” — before attention shifts to words.
 
-**Word-by-word:** आदत्स्व (uncertain) · तस्य (of him / its) · वाक्यानि (vāk—speech + yā—who / which (f.) + ni—down-) · शासनं (rule / order) · कुरु (Kuru) · तस्य (of him / its) · वै (indeed) · एवमुक्त्वा (having said this) · ततः (then / from that) · कुन्तीमभिवाद्य (kuntīm—a spear + abhivādya—having saluted) · जनार्दनः (Janārdana (Kṛṣṇa))
+**Word-by-word:** आदत्स्व (imper. 2 sg. mid. of आ-√दा — accept) · तस्य (gen. sg. m. of तद् — his) · वाक्यानि (acc. pl. n. — words) · शासनम् (acc. sg. n. — instruction) · कुरु (imper. 2 sg. of √कृ — carry out) · तस्य (gen. sg. m. of तद् — his) · वै (indecl. — indeed) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · ततः (indecl. — then) · कुन्तीम् (acc. sg. f. — to Kuntī) · अभिवाद्य (gerund of अभि-√वद् — having bowed) · जनार्दनः (nom. sg. m. — Janārdana)
 
 **Imagery, sound & craft:** The picture hangs on words, set down in “accept his words and carry out”.
 
@@ -79,7 +79,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** What moves at 1.227.104 is the verse with tones take in hand: “and spoke in gentle tones: ‘I”.
 
-**Word-by-word:** उवाच (said) · श्लक्ष्णया (N. of a river) · वाचा (speech) · गमिष्यामि (I will go) · नमोस्तु (in comp. for °मस् + tu—but/indeed) · ते (they / your)
+**Word-by-word:** उवाच (perf. 3 sg. of √वच् — said) · श्लक्ष्णया (instr. sg. f. — gentle) · वाचा (instr. sg. f. of वाच् — voice) · गमिष्यामि (fut. 1 sg. of √गम् — I shall go) · नमः (nom. sg. n. of नमस् — salutation) · अस्तु (imper. 3 sg. of √अस् — let be; printed नमोस्तु) · ते (gen. sg. of युष्मद् — to you)
 
 **Imagery, sound & craft:** Sound and surface meet in tones and take: “and spoke in gentle tones: ‘I”.
 
@@ -95,7 +95,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** Kuntī says the thing that matters, house: “‘The affliction I suffered when we”.
 
-**Word-by-word:** जातुषं (uncertain) · गृहमासाद्य (gṛh—only ifc. ‘seizing’ + am—not- + āsādya—= आ-सादयितव्य above) · मया (by me) · प्राप्तं (reached) · यदानघ (ya—who / which + dānag—the act of giving + ha—indeed)
+**Word-by-word:** जातुषम् (acc. sg. n. — of lac) · गृहम् (acc. sg. n. — house) · आसाद्य (gerund of आ-√सद् — having reached) · मया (instr. sg. of अस्मद् — by me) · प्राप्तम् (nom. sg. n. pp. of प्र-√आप् — encountered) · यत् (nom. sg. n. of यद् — which; printed यदानघ) · अनघ (voc. sg. m. — O sinless one)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — house in “‘The affliction I suffered when we”.
 
@@ -111,7 +111,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** Here Kuntī was (ocean sorrow): “was known in full to you”.
 
-**Word-by-word:** आर्येण (by the noble one) · समभिज्ञातं (uncertain) · त्वया (by you) · वै (indeed) · यदुपुङ्गव (uncertain) · त्वया (by you) · नाथेन (protector / lord) · गोविन्द (Bṛhaspati) · दुःखं (sorrow) · तीर्णं (one who has crossed) · महत्तरम् (mahat—great + taram—‘quick’ or subst. ‘speediness’)
+**Word-by-word:** आर्येण (instr. sg. m. — by the noble one) · समभिज्ञातम् (nom. sg. n. pp. of सम्-अभि-√ज्ञा — known in full) · त्वया (instr. sg. of युष्मद् — by you) · वै (indecl. — indeed) · यदुपुङ्गव (voc. sg. m. — O bull among the Yadus: यदु + पुङ्गव) · त्वया (instr. sg. of युष्मद् — by you) · नाथेन (instr. sg. m. — as protector) · गोविन्द (voc. sg. m. — O Govinda) · दुःखम् (nom. sg. n. — sorrow) · तीर्णम् (nom. sg. n. pp. of √तॄ — crossed) · महत्तरम् (nom. sg. n. — mighty)
 
 **Imagery, sound & craft:** The concrete detail is ocean and sorrow: “was known in full to you”.
 
@@ -127,7 +127,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** 1.227.107 brings Kuntī forward on indeed protector — “all my sorrows subside at the”.
 
-**Word-by-word:** त्वं (you) · हि (for / indeed) · नाथस्त्वनाथानां (uncertain) · दरिद्राणां (uncertain) · विशेषतः (especially) · सर्वदुःखानि (sarva—all + duḥ—in comp. for दुस् + khā—a fountain + ni—down-) · शाम्यन्ति (uncertain) · तव (your) · संदर्शनान्मम (saṃdarśanān—the act of looking steadfastly gazing + mama—my)
+**Word-by-word:** त्वम् (nom. sg. of युष्मद् — you) · हि (indecl. — indeed) · नाथः (nom. sg. m. — protector) · तु (indecl. — but; printed नाथस्त्वनाथानां) · अनाथानाम् (gen. pl. m. — of the protectorless) · दरिद्राणाम् (gen. pl. m. — of the destitute) · विशेषतः (indecl. — especially) · सर्वदुःखानि (nom. pl. n. — all sorrows: सर्व + दुःख) · शाम्यन्ति (pres. 3 pl. of √शम् — subside) · तव (gen. sg. of युष्मद् — of you) · संदर्शनात् (abl. sg. n. — at the sight: सम् + दर्शन) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** What the eye lands on is indeed and protector — “all my sorrows subside at the”.
 
@@ -143,7 +143,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** Kuntī moves keep memory (1.227.108): “Keep these Pāṇḍavas ever in your”.
 
-**Word-by-word:** स्मरस्वैनान्महाप्राज्ञ (smar—indeed (past marker) + as—not- + vainān—N. of a Sāman + mahā—great + prājña—wise) · तेन (by him / thereby) · जीवन्ति (live) · पाण्डवाः (the Pāṇḍavas)
+**Word-by-word:** स्मरस्व (imper. 2 sg. mid. of √स्मृ — remember) · एनान् (acc. pl. m. of एनद् — these; printed स्मरस्वैनान्महाप्राज्ञ) · महाप्राज्ञ (voc. sg. m. — O supremely wise one) · तेन (instr. sg. n. of तद् — by that) · जीवन्ति (pres. 3 pl. of √जीव् — live) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** “Keep these Pāṇḍavas ever in your”: the visible furniture of the verse is keep and memory.
 
@@ -159,7 +159,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on father sister: “Saying ‘I shall do so,’ taking”.
 
-**Word-by-word:** करिष्यामीति (uncertain) · चामन्त्र्य (ca—and + man—in comp. for 1. मद् + trya—before vowels = त्रि॑) · अभिवाद्य (having saluted) · पितृष्वसाम् (of the father's sister) · गमनाय (for departure) · मतिं (thought) · चक्रे (made / did) · वासुदेवः (Vāsudeva (Kṛṣṇa)) · सहानुगः (with followers)
+**Word-by-word:** करिष्यामि (fut. 1 sg. of √कृ — I shall do) · इति (indecl. — thus) · च (indecl. — and; printed चामन्त्र्य) · आमन्त्र्य (gerund of आ-√मन्त्र् — taking leave) · अभिवाद्य (gerund of अभि-√वद् — having bowed) · पितृष्वसारम् (acc. sg. f. — father's sister; printed पितृष्वसाम्) · गमनाय (dat. sg. n. — to depart) · मतिम् (acc. sg. f. — mind) · चक्रे (perf. 3 sg. mid. of √कृ — set) · वासुदेवः (nom. sg. m. — Vāsudeva) · सहानुगः (nom. sg. m. — together with followers: सह + अनुग)
 
 **Imagery, sound & craft:** The picture hangs on father and sister, set down in “Saying ‘I shall do so,’ taking”.
 
@@ -175,7 +175,7 @@ The range opens at 1.227.101 with Dhṛtarāṣṭra — what can the wicked son
 
 **What happens:** At 1.227.110, (Balarāma) departed — “Having thus established the Kauravas (Pāṇḍavas)” — and the turn falls on consent.
 
-**Word-by-word:** तान्निवेश्य (uncertain) · ततो (then) · वीरः (hero) · सह (with) · रामेण (by Rāma) · कौरवान् (Kaurava) · ययौ (went) · द्वारवतीं (N. of the capital of Kṛṣṇa) · राजन्पाण्डवानुमते (rājan—O king + pāṇḍa—w.r. for पाण्ड्य and पाण्डु + vā—or + nu—now / indeed + mate—thought) · तदा (then)
+**Word-by-word:** तान् (acc. pl. m. of तद् — them) · निवेश्य (gerund caus. of नि-√विश् — having established) · ततः (indecl. — then) · वीरः (nom. sg. m. — hero) · सह (indecl. — with) · रामेण (instr. sg. m. — Rāma) · कौरवान् (acc. pl. m. — the Kauravas) · ययौ (perf. 3 sg. of √या — departed) · द्वारवतीम् (acc. sg. f. — to Dvāravatī) · राजन् (voc. sg. m. of राजन् — O king) · पाण्डवानुमते (loc. sg. n. — with the Pāṇḍavas' consent: पाण्डव + अनुमत) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Sound and surface meet in consent: “Having thus established the Kauravas (Pāṇḍavas)”.
 

@@ -119,7 +119,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** Śantanu gone to heaven, Bhīṣma, abiding in Satyavatī's counsel, established Citrāṅgada, subduer of foes, in the kingdom.
 
-**Word-by-word:** स्वर्गते (loc. sg. m. — gone to heaven) · शान्तनौ (loc. sg. m. — when Śantanu) · भीष्मः (nom. sg. m. — Bhīṣma) · चित्राङ्गदम् (acc. sg. m. — Citrāṅgada) · अरिन्दमम् (acc. sg. m. — foe-subduing) · स्थापयामास (perf. 3 sg. of caus. √sthā — placed) · वै (indecl. — indeed) · राज्ये (loc. sg. n. — in the kingdom) · सत्यवत्या (gen. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
+**Word-by-word:** स्वर्गते (loc. sg. m. — gone to heaven) · शान्तनौ (loc. sg. m. — when Śantanu) · भीष्मः (nom. sg. m. — Bhīṣma) · चित्राङ्गदम् (acc. sg. m. — Citrāṅgada) · अरिन्दमम् (acc. sg. m. — foe-subduing) · स्थापयामास (perf. 3 sg. of caus. √sthā — placed) · वै (indecl. — indeed) · राज्ये (loc. sg. n. — in the kingdom) · सत्यवत्या (instr. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
 
 **Imagery, sound & craft:** *satyavatyāḥ mate sthitaḥ* closes at third position — the sentence bows to the mother before it seats the son.
 
@@ -235,7 +235,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **What happens:** In that tumultuous melee, thick with weapon-showers, the Gandharva superior in illusion slew the heroic best of the Kurus.
 
-**Word-by-word:** तस्मिन् (loc. sg. m. — in that) · विमर्दे (loc. sg. m. — clash) · तुमुले (loc. sg. m. — tumultuous) · शस्त्रवर्षसमाकुले (loc. sg. m. — filled with a rain of weapons: शस्त्र weapon + वर्ष rain + समाकुल filled; printed शख्खवर्ष) · मायाधिकः (nom. sg. m. — superior in māyā: माया illusion + अधिक superior) · अवधीत् (imperf. 3 sg. of √han — killed) · धीरम् (acc. sg. m. — brave) · गन्धर्वः (nom. sg. m. — gandharva) · कुरुसत्तमम् (acc. sg. m. — best of the Kurus)
+**Word-by-word:** तस्मिन् (loc. sg. m. — in that) · विमर्दे (loc. sg. m. — clash) · तुमुले (loc. sg. m. — tumultuous) · शस्त्रवर्षसमाकुले (loc. sg. m. — filled with a rain of weapons: शस्त्र weapon + वर्ष rain + समाकुल filled; printed शख्खवर्ष) · मायाधिकः (nom. sg. m. — superior in māyā: माया illusion + अधिक superior) · अवधीत् (aor. 3 sg. of √han — killed) · धीरम् (acc. sg. m. — brave) · गन्धर्वः (nom. sg. m. — gandharva) · कुरुसत्तमम् (acc. sg. m. — best of the Kurus)
 
 **Imagery, sound & craft:** *māyā-adhikaḥ* — decided not by strength (both *balavat*) but by illusion: the tie broken by artifice.
 

@@ -18,7 +18,7 @@ Karṇa’s tale continues: Mahākarṇi’s greed, having seized everything, st
 
 **What happens:** The range narrows to the court’s recognition of royal birth; Drupada’s court supplies the action.
 
-**Word-by-word:** **च** — and · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · आदाय (gerund of आ-√दा — having seized) · च (indecl. — and) · लुब्धस्य (gen. sg. m. — of the greedy man) · लोभात् (abl. sg. m. — from greed) · लोभः (nom. sg. m. — greed) · अभ्यवर्धत (imperf. 3 sg. mid. of अभि-√वृध् — grew greater) · तथा (indecl. — thus) · हि (indecl. — for) · सर्वम् (acc. sg. n. — everything) · आदाय (gerund of आ-√दा — having taken) · राज्यम् (acc. sg. n. — kingdom) · अस्य (gen. sg. m. of इदम् — his) · जिहीर्षति (pres. 3 sg. desid. of √हृ — sought to seize)
 
 **Imagery, sound & craft:** The scene is staged with royal feast and closed by the listening assembly.
 
@@ -34,7 +34,7 @@ Karṇa’s tale continues: Mahākarṇi’s greed, having seized everything, st
 
 **What happens:** At this point the reporting spies reshapes the report that the Pāṇḍavas are alive.
 
-**Word-by-word:** **च** — and · **यतमानोऽपि** — 6. पियति , to go, move (after sandhi split) · **न** — not/no · **नः** — to/for us; our
+**Word-by-word:** हीनस्य (gen. sg. m. — of the deprived one) · करणैः (instr. pl. n. — by faculties) · सर्वैः (instr. pl. n. — all) · उच्छ्वासपरमस्य (gen. sg. m. — of one reduced to breathing: उच्छ्वास + परम; printed उच्छासपरमस्य) · च (indecl. — and) · यतमानः (nom. sg. m. pres. part. mid. of √यत् — striving) · अपि (indecl. — even) · तत् (acc. sg. n. of तद् — that) · राज्यम् (acc. sg. n. — kingdom) · न (indecl. — not) · शशाक (perf. 3 sg. of √शक् — could) · इति (indecl. — thus) · नः (gen. pl. of अस्मद् — by us) · श्रुतम् (nom. sg. n. pp. of √श्रु — heard)
 
 **Imagery, sound & craft:** royal feast and the listening assembly give the verse its visible grain; “Yet even though he strove” places them in relation.
 
@@ -50,7 +50,7 @@ Karṇa’s tale continues: Mahākarṇi’s greed, having seized everything, st
 
 **What happens:** The verse follows Karṇa into Karṇa’s argument from destiny, letting “What else could explain it” mark the shift.
 
-**Word-by-word:** **तस्य** — of him; his · **सा** — she; that woman · **यदि** — if · **ते** — they; those · **राज्यं** — kingdom; royal power · **भविष्यति** — will be; will become · **विशांपते** — O lord of subjects; O people-lord
+**Word-by-word:** किम् (nom. sg. n. of किम् — what) · अन्यत् (nom. sg. n. of अन्य — else) · हिता (nom. sg. f. pp. of √धा — ordained) · नूनम् (indecl. — surely; printed नूनं) · तस्य (gen. sg. m. of तद् — for him) · सा (nom. sg. f. of तद् — that) · पुरुषेन्द्रता (nom. sg. f. — lordliness over men: पुरुष + इन्द्रता) · यदि (indecl. — if) · ते (gen. sg. of युष्मद् — for you) · विहितम् (nom. sg. n. pp. of वि-√धा — ordained) · राज्यम् (nom. sg. n. — kingdom) · भविष्यति (fut. 3 sg. of √भू — will be) · विशांपते (voc. sg. m. of विशांपति — O lord of the people)
 
 **Imagery, sound & craft:** The image-field is carried by the unseen turn that no plan controls; the listening assembly surrounds it with atmosphere.
 
@@ -66,7 +66,7 @@ Karṇa’s tale continues: Mahākarṇi’s greed, having seized everything, st
 
 **What happens:** The action points through Drupada’s court to the practical fact of the court’s recognition of royal birth.
 
-**Word-by-word:** **स्थास्यते** — to stand, stand firmly, station one's self, stand upon, get upon, take up a position on , etc. etc (secure stem under the printed inflection) · **त्वयि** — in you · **अतोऽन्यथा** — otherwise than this · **चेद्धिहितं** — = च , ‘and’ (secure stem under the printed inflection) · **न** — not/no
+**Word-by-word:** मिषतः (gen. sg. m. pres. part. of √मिष् — while the world looks on) · सर्वलोकस्य (gen. sg. m. — of the whole world: सर्व + लोक) · स्थास्यते (fut. mid. 3 sg. of √स्था — will remain) · त्वयि (loc. sg. of युष्मद् — with you) · तत् (nom. sg. n. of तद् — that) · ध्रुवम् (indecl. — surely; printed तद्द्भुवम्) · अतः (indecl. — hence) · अन्यथा (indecl. — otherwise; printed अतोऽन्यथा) · चेत् (indecl. — if) · विहितम् (nom. sg. n. pp. of वि-√धा — ordained; printed द्धिहितं) · यतमानः (nom. sg. m. pres. part. of √यत् — striving) · न (indecl. — not) · लप्स्यसे (fut. 2 sg. of √लभ् — you will obtain)
 
 **Imagery, sound & craft:** The verse’s craft is compression: faces reading conduct and the listening assembly do the narrative work.
 
@@ -82,7 +82,7 @@ Karṇa’s tale continues: Mahākarṇi’s greed, having seized everything, st
 
 **What happens:** The action becomes legible through Drupada’s court and the court’s recognition of royal birth.
 
-**Word-by-word:** **एवं** — thus; so · **मन्त्रिणां** — = मन्त्रिन् , a king's counsellor, minister (secure stem under the printed inflection) · **चैव** — and indeed · **च** — and
+**Word-by-word:** एवम् (indecl. — thus) · विद्वान् (nom. sg. m. of विद्वस् — O wise one; printed विद्धन्) · उपादत्त (imper. 2 sg. of उप-आ-√दा — discern; printed उपादत्त्व) · मन्त्रिणाम् (gen. pl. m. of मन्त्रिन् — of ministers) · साध्वसाधुताम् (acc. sg. f. — goodness and wickedness: साधु + असाधुता) · दुष्टानाम् (gen. pl. m. — of the wicked) · च (indecl. — and) · एव (indecl. — also) · बोद्धव्यम् (nom. sg. n. — to be understood) · अदुष्टानाम् (gen. pl. m. — of the upright) · च (indecl. — and) · भाषितम् (nom. sg. n. pp. of √भाष् — speech)
 
 **Imagery, sound & craft:** faces reading conduct gives the image motion; the listening assembly fixes its scale.
 
@@ -98,7 +98,7 @@ Karṇa’s tale continues: Mahākarṇi’s greed, having seized everything, st
 
 **What happens:** Droṇa intervenes where the court’s recognition of royal birth matters most.
 
-**Word-by-word:** **ते** — they; those · **पाण्डवहेतोस्त्वं** — a son or descendant of Pāṇḍu or a partisan of the Pāṇḍava s (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** विद्मः (pres. 1 pl. of √विद् — we know; printed विद्न) · ते (gen. sg. of युष्मद् — of you) · भावदोषेण (instr. sg. m. — from malice of heart: भाव + दोष) · यत् (indecl. — for which) · अर्थम् (acc. sg. m. — purpose) · इदम् (nom. sg. n. of इदम् — this) · उच्यते (pres. pass. 3 sg. of √वच् — is spoken) · दुष्ट (voc. sg. m. — O wicked one) · पाण्डवहेतोः (gen. sg. m. — on account of the Pāṇḍavas: पाण्डव + हेतु; printed पाण्डवहेतोस्त्वं) · त्वम् (nom. sg. of युष्मद् — you) · दोषम् (acc. sg. m. — fault) · आख्यापयसि (pres. 2 sg. caus. of आ-√ख्या — you expose) · उत (indecl. — indeed)
 
 **Imagery, sound & craft:** The picture is compact: faces reading conduct, then the listening assembly.
 
@@ -114,7 +114,7 @@ Karṇa’s tale continues: Mahākarṇi’s greed, having seized everything, st
 
 **What happens:** The narrative ties Karṇa’s movement to the act of naming the disguised hero.
 
-**Word-by-word:** **हितं** — benefit; welfare; dear · **तु** — but · **परमं** — supreme; highest · **कर्ण** — Karṇa · **अथ** — now; then · **त्वं** — you · **मन्यसे** — you think; you consider · **ब्रूहि** — tell! state!
+**Word-by-word:** हितम् (acc. sg. n. — good) · तु (indecl. — but) · परमम् (acc. sg. n. — supreme) · कर्ण (voc. sg. m. — O Karṇa) · ब्रवीमि (pres. 1 sg. of √ब्रू — I speak) · कुलवर्धनम् (acc. sg. n. — promoting the lineage: कुल + वर्धन) · अथ (indecl. — then) · त्वम् (nom. sg. of युष्मद् — you) · मन्यसे (pres. 2 sg. of √मन् — consider) · दुष्टम् (acc. sg. n. — wicked) · ब्रूहि (imper. 2 sg. of √ब्रू — speak) · यत् (nom. sg. n. of यद् — what) · परमम् (nom. sg. n. — supreme) · हितम् (nom. sg. n. — good)
 
 **Imagery, sound & craft:** a name replacing a disguise and the listening assembly make the abstraction of the speech physically present.
 
@@ -130,7 +130,7 @@ Karṇa’s tale continues: Mahākarṇi’s greed, having seized everything, st
 
 **What happens:** Drupada’s court becomes the instrument through which the court’s recognition of royal birth advances.
 
-**Word-by-word:** **अतोऽन्यथा** — otherwise than this · **परं** — supreme; farther; highest · **कुरवो** — O Kurus; Kurus · **वै** — indeed · **मे** — of/to me; my · **मतिः** — mind; opinion; resolve
+**Word-by-word:** अतः (indecl. — hence) · अन्यथा (indecl. — otherwise) · चेत् (indecl. — if) · क्रियते (pres. pass. 3 sg. of √कृ — is done) · यत् (acc. sg. n. of यद् — what) · ब्रवीमि (pres. 1 sg. of √ब्रू — I declare) · परम् (acc. sg. n. — supreme) · हितम् (acc. sg. n. — good) · कुरवः (nom. pl. m. — the Kurus) · वै (indecl. — indeed) · विनङ्गन्ति (fut. 3 pl. of वि-√नश् — will perish) · नचिरेण (indecl. — before long: न + चिर) · एव (indecl. — indeed) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. — conviction)
 
 **Imagery, sound & craft:** The diction makes faces reading conduct tactile and the listening assembly audible.
 

@@ -18,7 +18,7 @@ Agni tells Droṇa that his utterance is Brahman itself, grants his desire, and 
 **Translation:** Agni said: You are indeed a true sage, O Droṇa—what you have uttered is Brahman itself! I shall fulfill your desire, and you have nothing to fear!
 
 **What happens:** Agni is put into motion: “You are indeed a true sage, O Droṇa—what you have uttered is Brahman itself! I shall….”
-**Word-by-word:** ऋषिद्रोणस्त्वमसि — of a place (nom., sg., m.) + one, several (voc., sg., n.) + the stalk of the Nyctanthes Arbor Tristis (voc., sg., f.) · वै — indeed · ब्रह्मतद्भ्याहतं — Brahmā/Brahman; O Brahmin (voc., sg., n.) + he f. she n. it, that, this , etc (indecl.) + to fear, be afraid of , etc. etc (instr., sg., f.) + unhurt, uninjured (nom., sg., n.) · त्वया। — by you · ईप्सितं — wished, desired (acc., nominal derivative, participle) · ते — they; those · करिष्यामि — to do, make, perform, accomplish, cause, effect, prepare, undertake, etc (sg., active) · न — not · च — and · विद्यते — exists; is present · भयम् — fear
+**Word-by-word:** ऋषिद्रोणः (printed ऋषिद्रोणस्, read ऋषिद्रोणः; nom. sg. m. — sage Droṇa) · त्वम् (nom. sg. of त्वद् — you) · असि (pres. 2 sg. of √अस् — are) · वै (indecl. — indeed) · ब्रह्म (nom. sg. n. — Brahman) · तत् (nom. sg. n. of तद् — that) · व्याहृतम् (printed भ्याहतम्, read व्याहृतम्; pp. nom. sg. n. of वि + आ + √हृ — uttered) · त्वया (instr. sg. of त्वद् — by you) · ईप्सितम् (pp. acc. sg. n. of √ईप्स् — desired) · ते (gen. sg. of त्वद् — your) · करिष्यामि (fut. 1 sg. of √कृ — I shall fulfil) · न (indecl. — not) · च (indecl. — and) · ते (gen. sg. of त्वद् — for you) · विद्यते (pres. 3 sg. mid. of √विद् — exists) · भयम् (nom. sg. n. — fear)
 
 **Imagery, sound & craft:** Concrete detail carries it: “You are indeed a true sage, O Droṇa—what you have uttered is Brahman itself! I shall…” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -33,7 +33,7 @@ Agni tells Droṇa that his utterance is Brahman itself, grants his desire, and 
 **Translation:** Long ago Mandapāla commended you all to me, saying: “Spare my little sons while burning the forest!”
 
 **What happens:** The point is not abstract—Mandapāla acts here: “Spare my little sons while burning the forest!.”
-**Word-by-word:** मन्दपालेन — by Mandapāla · वै — indeed · यूयं — soup, pease-soup, broth (acc., nominal derivative, sg.) · मम — my; of me · पूर्व — former · निवेदिताः। — made known, announced, told, represented, entrusted, presented, given (nom., pl., m.) · वर्जयेः — to bend, turn (bened., sg., active) · पुत्रकान्मह्यं — little son (sg., m.) + highly honoured (acc., nominal derivative, sg.) · स्म — past-tense marker; did/repeatedly · ह — indeed (particle)
+**Word-by-word:** मन्दपालेन (instr. sg. m. of मन्दपाल — by Mandapāla) · वै (indecl. — indeed) · यूयम् (nom. pl. of युष्मद् — you) · मम (gen. sg. of अस्मद् — to me) · पूर्व (indecl. — formerly) · निवेदिताः (pp. nom. pl. m. of नि + √विद् — commended) · वर्जयेः (opt. 2 sg. of caus. √वृज् — should spare) · पुत्रकान् (acc. pl. m. — little sons) · मह्यम् (dat. sg. of अस्मद् — to me) · दहन् (pres. part. nom. sg. m. of √दह् — while burning) · दावम् (acc. sg. m. — forest) · इति (indecl. — saying) · स्म (indecl. — indeed) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The sense-field is sharply physical: “Spare my little sons while burning the forest!” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -48,7 +48,7 @@ Agni tells Droṇa that his utterance is Brahman itself, grants his desire, and 
 **Translation:** Both that word of his, O Droṇa, and what you have spoken here carry the utmost weight with me. Speak— what shall I do for you? I am deeply pleased with your hymn, O best of Brāhmaṇas; may blessings be upon you!
 
 **What happens:** The line makes Agni concrete: “Both that word of his, O Droṇa, and what you have spoken here carry the utmost….”
-**Word-by-word:** तस्य — of him; its · तद्धचनं — he f. she n. it, that, this , etc (indecl.) + indeed (particle) (indecl.) + and (indecl.) + not (nom., sg., n.) · द्रोण — a wooden vessel, bucket, trough etc (voc., sg., n.) · त्वया — by you · यच्चेह — going, moving, etc. etc (acc., nominal derivative, sg.) + and (indecl.) + in this place, here (indecl.) · भाषितम्। — spoken, uttered, said (acc., nominal derivative, participle) · मे — of/to me · गरीयस्तु — heavier (voc., sg., n.) + but (indecl.) · ब्रूहि — to speak, say, tell , etc. etc (imperf., sg., active) · किं — what? why? · करवाणि — I shall do · ते। — they; those
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · तत् (nom. sg. n. of तद् — that) · वचनम् (printed धचनम्, read वचनम्; nom. sg. n. — word) · द्रोण (voc. sg. m. — O Droṇa) · त्वया (instr. sg. of त्वद् — by you) · यत् (nom. sg. n. of यद् — what) · च (indecl. — and) · इह (indecl. — here) · भाषितम् (pp. nom. sg. n. of √भाष् — spoken) · उभयम् (nom. sg. n. — both) · मे (gen. sg. of अस्मद् — to me) · गरीयः (printed गरीयस्, read गरीयः; nom. sg. n. — weightier) · तु (indecl. — but) · ब्रूहि (imper. 2 sg. of √ब्रू — speak) · किम् (indecl. — what) · करवाणि (imper. 1 sg. of √कृ — may I do) · ते (gen. sg. of त्वद् — for you) · भृशम् (indecl. — deeply) · प्रीतः (pp. nom. sg. m. of √प्री — pleased) · अस्मि (pres. 1 sg. of √अस् — I am) · भद्रम् (nom. sg. n. — blessing) · ते (gen. sg. of त्वद् — to you) · ब्रह्मन् (printed ब्रह्मम्, read ब्रह्मन्; voc. sg. m. — O Brāhmaṇa) · स्तोत्रेण (instr. sg. n. — by your hymn) · सत्तम (voc. sg. m. — O best)
 
 **Imagery, sound & craft:** The line works through touch and scale: “Both that word of his, O Droṇa, and what you have spoken here carry the utmost…”; wheels and speed organize the field of action.
 
@@ -63,7 +63,7 @@ Agni tells Droṇa that his utterance is Brahman itself, grants his desire, and 
 **Translation:** Droṇa said: These wild cats, O Bright One, constantly terrify us; burn them to ashes, O Oblation-eater, together with all their kin!
 
 **What happens:** The range turns on this move by Droṇa: “These wild cats, O Bright One, constantly terrify us.”
-**Word-by-word:** इमे — these · मार्जारकाः — a cat (nom., pl., m.) · शुक्र — bright; Śukra · नः। — of/to us · एतान्कुरुष्व — this, this here, here (acc., pl., m.) + to do, make, perform, accomplish, cause, effect, prepare, undertake, etc (imperf., sg., middle) · दग्धांस्तवं — burnt; burned (acc., nominal derivative, participle) + hymn; praise (acc., sg., m.) · हुताशन — receiver of oblations; fire/Agni (voc., sg., m.) · सबान्धवान् — having kindred or relations (acc., pl., m.)
+**Word-by-word:** इमे (nom. pl. m. of इदम् — these) · मार्जारकाः (nom. pl. m. — wild cats) · शुक्र (voc. sg. m. — O Bright One) · नित्यम् (indecl. — constantly) · उद्रेजयन्ति (caus. pres. 3 pl. of उद् + √रेज् — terrify) · नः (acc. pl. of अस्मद् — us) · एतान् (acc. pl. m. of एतद् — these) · कुरुष्व (imper. 2 sg. mid. of √कृ — make) · दग्धान् (printed दग्धांस्, read दग्धान्; pp. acc. pl. m. of √दह् — burned) · स्तवम् (acc. sg. m. — praise) · हुताशन (voc. sg. m. — O Oblation-eater) · सबान्धवान् (acc. pl. m. — together with their kin)
 
 **Imagery, sound & craft:** Sound and motion dominate: “These wild cats, O Bright One, constantly terrify us” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -78,7 +78,7 @@ Agni tells Droṇa that his utterance is Brahman itself, grants his desire, and 
 **Translation:** Vaiśampāyana said: Doing just as requested and taking leave of the Śārṅgaka chicks, the blazing Fire-god went on burning the Khāṇḍava forest, O Janamejaya.
 
 **What happens:** What changes belongs to Vaiśampāyana: “Doing just as requested and taking leave of the Śārṅgaka chicks, the blazing Fire-god went on….”
-**Word-by-word:** तथा — thus · ददाह — burned · खाण्डवं — Khāṇḍava forest · दावं — forest; woodland · जनमेजय — Janamejaya (voc., sg., m.)
+**Word-by-word:** तथा (indecl. — thus) · तत् (acc. sg. n. of तद् — that) · कृतवान् (pp. nom. sg. m. of √कृ — did) · अग्निः (printed अग्रिः, read अग्निः; nom. sg. m. — Fire-god) · अभ्यनुज्ञाय (gerund of अभि + अनु + √ज्ञा — having taken leave of) · शार्ङ्गकान् (printed शार्ज्कान्, read शार्ङ्गकान्; acc. pl. m. — Śārṅgaka chicks) · ददाह (perfect 3 sg. of √दह् — burned) · खाण्डवम् (acc. sg. n. — Khāṇḍava forest) · दावम् (acc. sg. m. — forest) · समिद्धः (printed समिद्द्धो, read समिद्धः; pp. nom. sg. m. of सम् + √इध् — blazing) · जनमेजय (voc. sg. m. — O Janamejaya)
 
 **Imagery, sound & craft:** The image is material rather than ornamental: “Doing just as requested and taking leave of the Śārṅgaka chicks, the blazing Fire-god went on…”; the fire is tactile—appetite, tongue and furnace at once.
 

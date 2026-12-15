@@ -20,7 +20,7 @@ Vaiśampāyana said: passing Pāṇḍu of beholding, sages great godlike, couns
 
 **What happens:** pāṇḍoḥ uparamaṃ dṛṣṭvā devakalpāḥ maharṣayaḥ (Pāṇḍu passing seeing, godlike great sages) · tataḥ mantra-vidaḥ sarve mantryāṃcakrire mithas (then counsel masters all deliberated together themselves among)
 
-**Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · पाण्डोरुपरमं दृष्ट्वा (seeing the passing of Pāṇḍu) · देवकल्पा महर्षयः (the godlike great sages) · ततो मन्त्रविदः सर्वे (then, all masters of sacred counsel) · मन्त्रयांचक्रिरे मिथः (deliberated together among themselves)
+**Word-by-word:** वैशंपायनः (nom. sg. m. of वैशंपायन — Vaiśampāyana) · उवाच (perfect 3 sg. of √वच् — said) · पाण्डोः (gen. sg. m. of पाण्डु — of Pāṇḍu) · उपरमम् (acc. sg. m. of उपरम — the passing) · दृष्ट्वा (gerund of √दृश् — having seen) · देवकल्पाः (nom. pl. m. of देवकल्प — godlike) · महर्षयः (nom. pl. m. of महर्षि — great sages) · ततः (indecl. — then) · मन्त्रविदः (nom. pl. m. of मन्त्रविद् — masters of counsel) · सर्वे (nom. pl. m. of सर्व — all) · मन्त्रयांचक्रिरे (perfect 3 pl. of √कृ — deliberated) · मिथः (indecl. — among themselves)
 
 > पाण्डोरुपरमं दृष्ट्वा देवकल्पा महर्षयः। ततो मन्त्रविदः सर्वे मन्त्रयांचक्रिरे मिथः ॥ १ ॥
 
@@ -28,7 +28,7 @@ Vaiśampāyana said: passing Pāṇḍu of beholding, sages great godlike, couns
 
 **What happens:** tāpasāḥ ūcuḥ (ascetics said) · hitvā rājyaṃ ca rāṣṭraṃ ca saḥ mahātmā mahā-yaśāḥ (kingdom realm abandoning that high souled great renown) · asmin sthāne tapaḥ taptvā tāpasān śaraṇaṃ gataḥ (in this very place austerities practiced, refuge ascetics with took)
 
-**Word-by-word:** तापसा ऊचुः (the ascetics said) · हित्वा राज्यं च राष्ट्रं च (having abandoned kingdom and realm) · स महात्मा महायशाः (that high-souled king of great renown) · अस्मिस्थाने तपस्तप्त्वा (practiced austerities in this very place) · तापसाञ्शरणं गतः (and took refuge with the ascetics)
+**Word-by-word:** तापसाः (nom. pl. m. of तापस — ascetics) · ऊचुः (perfect 3 pl. of √वच् — said) · हित्वा (gerund of √हा — having abandoned) · राज्यम् (acc. sg. n. of राज्य — kingdom) · च (indecl. — and) · राष्ट्रम् (acc. sg. n. of राष्ट्र — realm) · च (indecl. — and) · सः (nom. sg. m. of तद् — that) · महात्मा (nom. sg. m. of महात्मन् — high-souled king) · महायशाः (nom. sg. m. of महायशस् — of great renown) · अस्मिन् (loc. sg. m. of इदम् — in this) · स्थाने (loc. sg. n. of स्थान — place) · तपः (acc. sg. n. of तपस् — austerity) · तप्त्वा (gerund of √तप् — having practised) · तापसान् (acc. pl. m. of तापस — the ascetics) · शरणम् (acc. sg. n. of शरण — refuge) · गतः (pp. nom. sg. m. of √गम् — gone)
 
 > पाण्डोरुपरमं दृष्ट्वा देवकल्पा महर्षयः। ततो मन्त्रविदः सर्वे मन्त्रयांचक्रिरे मिथः ॥ १ ॥
 
@@ -36,7 +36,7 @@ Vaiśampāyana said: passing Pāṇḍu of beholding, sages great godlike, couns
 
 **What happens:** saḥ jāta-mātrān putrān ca dārān ca bhavatām iha (newly born sons and wives your here having) · upadāya? — prādād upanidhiṃ rājā pāṇḍuḥ svargam itaḥ gataḥ (entrusted as sacred deposit king Pāṇḍu hence to heaven departed)
 
-**Word-by-word:** स जातमात्रान्पुत्रांश्च (having entrusted [to you here] his newly born sons) · दारांश्च भवतामिह (and his wives [as a deposit] here [with you]) · प्रादायोपनिधिं राजा (king [Pāṇḍu, having given this] as a sacred deposit) · पाण्डुः स्वर्गमितो गतः (has departed hence to heaven)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · जातमात्रान् (acc. pl. m. of जातमात्र — just-born) · पुत्रान् (acc. pl. m. of पुत्र — sons) · च (indecl. — and) · दारान् (acc. pl. m. of दार — wives) · च (indecl. — and) · भवताम् (gen. pl. m. of युष्मद् — with you) · इह (indecl. — here) · प्रादाय (gerund of √दा — having entrusted) · उपनिधिम् (acc. sg. m. of उपनिधि — as a deposit) · राजा (nom. sg. m. of राजन् — king) · पाण्डुः (nom. sg. m. of पाण्डु — Pāṇḍu) · स्वर्गम् (acc. sg. m. of स्वर्ग — to heaven) · इतः (indecl. — hence) · गतः (pp. nom. sg. m. of √गम् — departed)
 
 **Imagery, sound & craft:** Upanidhi (3, sacred deposit) — the widows and infants as a bailment, entrusted goods under forest guardianship; mantra-vid (1, counsel-knowers) — the deliberators titled masters of sacred counsel, decision as mantra.
 
@@ -54,7 +54,7 @@ Sons these of soul noble supremely that, wife his and, remains bodily with, taki
 
 **What happens:** tasya imān ātmajān dehaṃ bhāryāṃ ca su-mahātmanaḥ (of his these sons, body, and wife supremely noble soul's) · grāhya? — svam? — sva-rāṣṭraṃ gṛhya gacchāmaḥ dharmaḥ eṣaḥ hi naḥ smṛtaḥ (taking to own kingdom journey let us, dharma ours remembered this indeed)
 
-**Word-by-word:** तस्येमानात्मजान्देहम् (taking these sons of that supremely noble soul, [along with] the bodily remains) · भार्यां च सुमहात्मनः (and his wife) · स्वराष्ट्रं गृह्य गच्छामो (let us journey to his own kingdom) · धर्म एष हि नः स्मृतः (for this is remembered as our dharma)
+**Word-by-word:** तस्य (gen. sg. m. of तद् — of that supremely noble soul) · इमान् (acc. pl. m. of इदम् — these) · आत्मजान् (acc. pl. m. of आत्मज — sons) · देहम् (acc. sg. m. of देह — the bodily remains) · भार्याम् (acc. sg. f. of भार्या — wife) · च (indecl. — and) · सुमहात्मनः (gen. sg. m. of सुमहात्मन् — of the great-souled one) · स्वराष्ट्रम् (acc. sg. n. of स्वराष्ट्र — to his own kingdom) · गृह्य (gerund of √ग्रह् — having taken) · गच्छामः (pres. 1 pl. of √गम् — let us journey) · धर्मः (nom. sg. m. of धर्म — dharma) · एषः (nom. sg. m. of एतद् — this) · हि (indecl. — indeed) · नः (gen. pl. of अस्मद् — our) · स्मृतः (pp. nom. sg. m. of √स्मृ — remembered)
 
 > तस्येमानात्मजान्देहं भार्यां च सुमहात्मनः। स्वराष्ट्रं गृह्य गच्छामो धर्म एष हि नः स्मृतः ॥ ४ ॥
 
@@ -62,7 +62,7 @@ Sons these of soul noble supremely that, wife his and, remains bodily with, taki
 
 **What happens:** te parasparam āmantrya devakalpāḥ maharṣayaḥ (thus conferred with one another, godlike great sages) · pāṇḍoḥ putrān puraskṛtya nagaraṃ nāga-sāhvayam (elephant named city toward, fore Pāṇḍu sons placing, set out)
 
-**Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · ते परस्परमामन्त्र्य (having thus conferred with one another) · देवकल्पा महर्षयः (those godlike great sages) · पाण्डोः पुत्रान्पुरस्कृत्य (placing Pāṇḍu's sons at their fore) · नगरं नागसाह्वयम् (set out toward the elephant-named city)
+**Word-by-word:** वैशंपायनः (nom. sg. m. of वैशंपायन — Vaiśampāyana) · उवाच (perfect 3 sg. of √वच् — said) · ते (nom. pl. m. of तद् — those) · परस्परम् (indecl. — with one another) · आमन्त्र्य (gerund of √मन्त्र् — having thus conferred) · देवकल्पाः (nom. pl. m. of देवकल्प — godlike) · महर्षयः (nom. pl. m. of महर्षि — great sages) · पाण्डोः (gen. sg. m. of पाण्डु — of Pāṇḍu) · पुत्रान् (acc. pl. m. of पुत्र — sons) · पुरस्कृत्य (gerund of √कृ — placing at their fore) · नगरम् (acc. sg. n. of नगर — city) · नागसाह्वयम् (acc. sg. n. of नागसाह्वय — the elephant-named city)
 
 > तस्येमानात्मजान्देहं भार्यां च सुमहात्मनः। स्वराष्ट्रं गृह्य गच्छामो धर्म एष हि नः स्मृतः ॥ ४ ॥
 
@@ -70,7 +70,7 @@ Sons these of soul noble supremely that, wife his and, remains bodily with, taki
 
 **What happens:** udāra-manasah siddhāḥ gamane cakrire manaḥ (noble minded Siddhas hearts set going upon) · bhīṣmāya pāṇḍavān dātuṃ dhṛtarāṣṭrāya ca eva hi (Bhīṣma to deliver Pāṇḍavas and Dhṛtarāṣṭra to as well)
 
-**Word-by-word:** उदारमनसः सिद्धा (those noble-minded Siddhas) · गमने चक्रिरे मनः (set their hearts upon going) · भीष्माय पाण्डवान्दातुम् (in order to deliver the Pāṇḍavas to Bhīṣma) · धृतराष्ट्राय चैव हि (and to Dhṛtarāṣṭra as well)
+**Word-by-word:** उदारमनसः (nom. pl. m. of उदारमनस् — noble-minded) · सिद्धाः (nom. pl. m. of सिद्ध — perfected ones) · गमने (loc. sg. n. of गमन — in going) · चक्रिरे (perfect 3 pl. of √कृ — set) · मनः (acc. sg. n. of मनस् — their minds) · भीष्माय (dat. sg. m. of भीष्म — to Bhīṣma) · पाण्डवान् (acc. pl. m. of पाण्डव — the Pāṇḍavas) · दातुम् (infinitive of √दा — to deliver) · धृतराष्ट्राय (dat. sg. m. of धृतराष्ट्र — to Dhṛtarāṣṭra) · च (indecl. — and) · एव (indecl. — indeed) · हि (indecl. — indeed)
 
 **Imagery, sound & craft:** Puraskṛtya (5, placing at fore) — the toddlers led as vanguard, children as standard-bearers of the procession; dharmaḥ smṛtaḥ (4, remembered as our dharma) — duty recalled, not invented, under grief.
 
@@ -88,7 +88,7 @@ Instant very that at ascetics all departed, with them taking, sons his wife his 
 
 **What happens:** tasmin eva kṣaṇe sarve tān ādāya pratasthire (instant very that at all departed, taking those with) · pāṇḍoḥ dārān ca putrān ca śarīre te ca tāpasāḥ (Pāṇḍu wife sons and bodies two those ascetics)
 
-**Word-by-word:** तस्मिन्नेव क्षणे सर्वे (at that very instant, all those ascetics) · तानादाय प्रतस्थिरे (departed, taking with them) · पाण्डोर्दारांश्च पुत्रांश्च (Pāṇḍu's wife, his sons) · शरीरे ते च तापसाः (and those two bodies)
+**Word-by-word:** तस्मिन् (loc. sg. m. of तद् — at that) · एव (indecl. — very) · क्षणे (loc. sg. m. of क्षण — instant) · सर्वे (nom. pl. m. of सर्व — all) · तान् (acc. pl. m. of तद् — them) · आदाय (gerund of √दा — having taken) · प्रतस्थिरे (perfect 3 pl. of √स्था — departed) · पाण्डोः (gen. sg. m. of पाण्डु — of Pāṇḍu) · दारान् (acc. pl. m. of दार — wife) · च (indecl. — and) · पुत्रान् (acc. pl. m. of पुत्र — sons) · च (indecl. — and) · शरीरे (acc. du. n. of शरीर — two bodies) · ते (nom. pl. m. of तद् — those) · च (indecl. — and) · तापसाः (nom. pl. m. of तापस — ascetics)
 
 > तस्मिन्नेव क्षणे सर्वे तानादाय प्रतस्थिरे। पाण्डोर्दारांश्च पुत्रांश्च शरीरे ते च तापसाः ॥ ७ ॥
 
@@ -96,7 +96,7 @@ Instant very that at ascetics all departed, with them taking, sons his wife his 
 
 **What happens:** sukhinī sā purā bhūtvā satataṃ putra-vatsalā (ease in lived formerly though she, sons ever devoted) · prapannā dīrgham adhvānaṃ saṃkṣiptaṃ tad amanyata (long road entered yet short deemed that)
 
-**Word-by-word:** सुखिनी सा पुरा भूत्वा (though she had formerly lived in ease) · सततं पुत्रवत्सला (Kuntī, ever devoted to her sons) · प्रपन्ना दीर्घमध्वानम् (entered upon the long road) · संक्षिप्तं तदमन्यत (and yet deemed that journey short)
+**Word-by-word:** सुखिनी (nom. sg. f. of सुखिनी — though she had formerly lived) · सा (nom. sg. f. of तद् — she) · पुरा (indecl. — formerly) · भूत्वा (gerund of √भू — having been) · सततम् (indecl. — ever) · पुत्रवत्सला (nom. sg. f. of पुत्रवत्सला — devoted to her sons) · प्रपन्ना (pp. nom. sg. f. of √पद् — entered upon) · दीर्घम् (acc. sg. m. of दीर्घ — the long) · अध्वानम् (acc. sg. m. of अध्वन् — road) · संक्षिप्तम् (acc. sg. n. of संक्षिप्त — short) · तत् (acc. sg. n. of तद् — that) · अमन्यत (imperfect 3 sg. of √मन — deemed)
 
 > तस्मिन्नेव क्षणे सर्वे तानादाय प्रतस्थिरे। पाण्डोर्दारांश्च पुत्रांश्च शरीरे ते च तापसाः ॥ ७ ॥
 
@@ -104,7 +104,7 @@ Instant very that at ascetics all departed, with them taking, sons his wife his 
 
 **What happens:** sā tu adīrgheṇa kālena samprāptā kurujāṅgalam (long not time in Kurujaṅgala reached then she) · vardhamāna-pura-dvāram āsasāda yaśasvinī (city Vardhamāna gate arrived illustrious lady)
 
-**Word-by-word:** सा त्वदीर्घेण कालेन (in no long time) · संप्राप्ता कुरुजाङ्गलम् (that illustrious lady reached Kurujāṅgala) · वर्धमानपुरद्वारम् (and arrived at the Vardhamāna gate of the city) · आससाद यशस्विनी
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तु (indecl. — but) · अदीर्घेण (instr. sg. m. of अदीर्घ — in no long) · कालेन (instr. sg. m. of काल — time) · संप्राप्ता (pp. nom. sg. f. of √आप् — reached) · कुरुजाङ्गलम् (acc. sg. n. of कुरुजाङ्गल — Kurujāṅgala) · वर्धमानपुरद्वारम् (acc. sg. n. of वर्धमानपुरद्वार — the Vardhamāna city-gate) · आससाद (perfect 3 sg. of √सद् — arrived at) · यशस्विनी (nom. sg. f. of यशस्विनी — illustrious lady)
 
 **Imagery, sound & craft:** Saṃkṣiptaṃ amanyata (8, deemed [the road] contracted) — maternal absorption compressing geography; tasminn eva kṣaṇe (7, at that very instant) — departure without lag, deliberation to motion in one breath.
 
@@ -122,7 +122,7 @@ Gatekeeper to said ascetics: announce us to king the! Going at once, assembly ro
 
 **What happens:** dvāriṇaṃ tāpasāḥ ūcuḥ rājānaṃ ca prakāśaya (gatekeeper ascetics said: Announce us to king) · te tu gatvā kṣaṇenaiva sabhāyāṃ viniveditāḥ (going at once they, moment in a assembly royal announced)
 
-**Word-by-word:** द्वारिणं तापसा ऊचुः (the ascetics said to the gatekeeper) · राजानं च प्रकाशय (announce us to the king) · ते तु गत्वा क्षणेनैव (going at once, they) · सभायां विनिवेदिताः (were announced in the royal assembly within a moment)
+**Word-by-word:** द्वारिणम् (acc. sg. m. of द्वारिन् — to the gatekeeper) · तापसाः (nom. pl. m. of तापस — the ascetics) · ऊचुः (perfect 3 pl. of √वच् — said) · राजानम् (acc. sg. m. of राजन् — to the king) · च (indecl. — and) · प्रकाशय (imperative 2 sg. of √काश् — announce) · ते (nom. pl. m. of तद् — they) · तु (indecl. — but) · गत्वा (gerund of √गम् — going) · क्षणेन (instr. sg. m. of क्षण — in a moment) · एव (indecl. — indeed) · सभायाम् (loc. sg. f. of सभा — in the assembly) · विनिवेदिताः (pp. nom. pl. m. of √विद् — were announced)
 
 > द्वारिणं तापसा ऊचू राजानं च प्रकाशय। ते तु गत्वा क्षणेनैव सभायां विनिवेदिताः ॥ १० ॥
 
@@ -130,7 +130,7 @@ Gatekeeper to said ascetics: announce us to king the! Going at once, assembly ro
 
 **What happens:** taṃ cāraṇa-sahasrāṇāṃ munīnām āgamaṃ tadā (thousands Cāraṇas of sages arrival then that hearing) · śrutvā nāga-pure nṛṇāṃ vismayaḥ samapadyata (elephant city in people among astonishment great arose)
 
-**Word-by-word:** तं चारणसहस्राणाम् (hearing then of that arrival of thousands of Cāraṇas) · मुनीनामागमं तदा (and sages) · श्रुत्वा नागपुरे नृणाम् (great astonishment arose among the people in the elephant-named city) · विस्मयः समपद्यत
+**Word-by-word:** तम् (acc. sg. m. of तद् — that) · चारणसहस्राणाम् (gen. pl. m. of चारणसहस्र — of thousands of Cāraṇas) · मुनीनाम् (gen. pl. m. of मुनि — of sages) · आगमम् (acc. sg. m. of आगम — arrival) · तदा (indecl. — then) · श्रुत्वा (gerund of √श्रु — hearing) · नागपुरे (loc. sg. n. of नागपुर — in the elephant-named city) · नृणाम् (gen. pl. m. of नर — among people) · विस्मयः (nom. sg. m. of विस्मय — great astonishment) · समपद्यत (imperfect 3 sg. of √पद् — arose)
 
 > द्वारिणं तापसा ऊचू राजानं च प्रकाशय। ते तु गत्वा क्षणेनैव सभायां विनिवेदिताः ॥ १० ॥
 
@@ -138,7 +138,7 @@ Gatekeeper to said ascetics: announce us to king the! Going at once, assembly ro
 
 **What happens:** muhūrta-udite āditye sarve bāla-puraskṛtāḥ (sun muhūrta risen when, all children first placing) · sadārāḥ tāpasān draṣṭuṃ niryayuḥ puravāsinaḥ (wives with accompanied ascetics behold to went out townsfolk)
 
-**Word-by-word:** मुहूतोदित आदित्ये (when the sun had risen for a muhūrta) · सर्वे बालपुरस्कृताः (all the townsfolk, placing their children first) · सदारास्तापसंदृष्टुम् (accompanied by their wives, went out to behold the ascetics) · निर्ययुः पुरवासिनः
+**Word-by-word:** मुहूर्तोदिते (pp. loc. sg. m. of मुहूर्तोदित — when risen a muhūrta) · आदित्ये (loc. sg. m. of आदित्य — the sun) · सर्वे (nom. pl. m. of सर्व — all) · बालपुरस्कृताः (nom. pl. m. of बालपुरस्कृत — placing their children first) · सदाराः (nom. pl. m. of सदार — accompanied by their wives) · तापसन्दृष्टुम् (infinitive of √दृश् — to behold the ascetics) · निर्ययुः (perfect 3 pl. of √या — went out) · पुरवासिनः (nom. pl. m. of पुरवासिन् — city-dwellers)
 
 **Imagery, sound & craft:** Kṣaṇenaiva viniveditāḥ (10, announced in a mere moment) — palace machinery instantaneous before forest authority; bāla-puraskṛtāḥ (12, children placed first) — townsfolk mirroring the sages' fore-placing sons (5).
 
@@ -156,7 +156,7 @@ Conveyances multitudes on mounted women of throngs and Kṣatriyas of throngs, B
 
 **What happens:** strī-saṅghāḥ kṣatra-saṅghāḥ ca yāna-saṅga-samāsthitāḥ (women throngs Kṣatriya throngs too conveyances multitudes mounted on) · brāhmaṇaiḥ saha nirjagmuḥ brāhmaṇānāṃ ca yoṣitaḥ (Brāhmaṇas with together issued forth Brāhmaṇa wives and)
 
-**Word-by-word:** स्त्रीसङ्घाः क्षत्रसङ्घाश्च (throngs of women and throngs of Kṣatriyas) · यानसङ्गसमास्थिताः (mounted upon multitudes of conveyances) · ब्राह्मणैः सह निर्जग्मुः (issued forth together with Brāhmaṇas) · ब्राह्मणानां च योषितः (and the wives of Brāhmaṇas)
+**Word-by-word:** स्त्रीसङ्घाः (nom. pl. m. of स्त्रीसङ्घ — throngs of women) · क्षत्रसङ्घाः (nom. pl. m. of क्षत्रसङ्घ — throngs of Kṣatriyas) · च (indecl. — and) · यानसङ्गसमास्थिताः (nom. pl. m. of यानसङ्गसमास्थित — mounted upon multitudes of conveyances) · ब्राह्मणैः (instr. pl. m. of ब्राह्मण — together with Brahmins) · सह (indecl. — with) · निर्जग्मुः (perfect 3 pl. of √गम् — issued forth) · ब्राह्मणानाम् (gen. pl. m. of ब्राह्मण — and the wives of Brahmins) · च (indecl. — and) · योषितः (nom. pl. f. of योषित् — wives)
 
 > स्त्रीसङ्गाः क्षत्रसङ्काश्च यानसङ्गसमास्थिताः। ब्राह्मणैः सह निर्जग्मुब्राह्मणानां च योषितः ॥ १३ ॥
 
@@ -164,7 +164,7 @@ Conveyances multitudes on mounted women of throngs and Kṣatriyas of throngs, B
 
 **What happens:** tathā vaideśa? — vaiśya-śūdra-saṅghānāṃ mahān vyatikaraḥ abhavat (likewise Vaiśya Śūdra throngs vast mingling came to be) · na kaścit akarot īrṣyām abhavaḥ? — abhavaḥ? abhavan dharma-buddhayaḥ (none felt envy ill will, dharma thoughts in fixed all were)
 
-**Word-by-word:** तथा वैश्यशुद्रसङ्घानाम् (likewise [of] throngs of Vaiśyas and Śūdras) · महान्व्यतिकरोऽभवत् (there was a vast mingling) · न कश्चिदकरोदीर्ष्याम् (yet no one felt envy) · अभवन्धर्मबुद्धयः (for all were fixed in thoughts of dharma)
+**Word-by-word:** तथा (indecl. — likewise) · वैश्यशुद्रसङ्घानाम् (gen. pl. m. of वैश्यशुद्रसङ्घ — of throngs of Vaiśyas and Śūdras) · महान् (nom. sg. m. of महत् — vast) · व्यतिकरः (nom. sg. m. of व्यतिकर — mingling) · अभवत् (imperfect 3 sg. of √भू — was) · न (indecl. — not) · कश्चित् (nom. sg. m. of किम् — anyone) · अकरोत् (imperfect 3 sg. of √कृ — felt) · ईर्ष्याम् (acc. sg. f. of ईर्ष्या — envy) · अभवन् (imperfect 3 pl. of √भू — were) · धर्मबुद्धयः (nom. pl. m. of धर्मबुद्धि — fixed in thoughts of dharma)
 
 > स्त्रीसङ्गाः क्षत्रसङ्काश्च यानसङ्गसमास्थिताः। ब्राह्मणैः सह निर्जग्मुब्राह्मणानां च योषितः ॥ १३ ॥
 
@@ -172,7 +172,7 @@ Conveyances multitudes on mounted women of throngs and Kṣatriyas of throngs, B
 
 **What happens:** tathā bhīṣmaḥ śāntanavaḥ somadattaḥ atha bāhlikaḥ (so too Śaṃtanu son Bhīṣma Somadatta and Bāhlika) · prajñā-cakṣuḥ ca rājarṣiḥ kṣattā ca viduraḥ svayam (wisdom eyed royal sage, and Kṣattṛ himself Vidura)
 
-**Word-by-word:** तथा भीष्मः शान्तनवः (so too went out Bhīṣma son of Śaṃtanu) · सोमदत्तोऽथ बाह्लिकः (Somadatta and Bāhlika) · प्रजञाचक्षुश्च राजर्षिः (the royal sage whose eyes were wisdom [Dhṛtarāṣṭra]) · क्षत्ता च विदुरः स्वयम् (and Vidura the Kṣattṛ himself)
+**Word-by-word:** तथा (indecl. — so too) · भीष्मः (nom. sg. m. of भीष्म — Bhīṣma) · शान्तनवः (nom. sg. m. of शान्तनव — son of Śaṃtanu) · सोमदत्तः (nom. sg. m. of सोमदत्त — Somadatta) · अथ (indecl. — and) · बाह्लिकः (nom. sg. m. of बाह्लिक — Bāhlika) · प्रज्ञाचक्षुः (printed प्रजञाचक्षुश्च, read प्रज्ञाचक्षुः; nom. sg. m. of प्रज्ञाचक्षुस् — whose eyes are wisdom) · च (indecl. — and) · राजर्षिः (nom. sg. m. of राजर्षि — the royal sage) · क्षत्ता (nom. sg. m. of क्षत्तृ — the Kṣattṛ) · च (indecl. — and) · विदुरः (nom. sg. m. of विदुर — Vidura) · स्वयम् (indecl. — himself)
 
 **Imagery, sound & craft:** Vyatikara (14, mingling) — varṇa-crowd interpenetration without friction; prajñācakṣuḥ rājarṣi (15, wisdom-eyed royal sage) — the blind Dhṛtarāṣṭra's epithet entered in the procession list.
 
@@ -190,7 +190,7 @@ Forth came too Gāndhārī, Kausalyā illustrious, goddess Satyavatī, ladies ro
 
 **What happens:** sā ca satyavatī devī kausalyā ca yaśasvinī (Lady Satyavatī and illustrious Kausalyā too) · rāja-dāraiḥ parivṛtā gāndhārī ca api niryayau (royal ladies surrounded by, Gāndhārī too came forth)
 
-**Word-by-word:** सा च सत्यवती देवी (and Lady Satyavatī) · कौसल्या च यशस्विनी (the illustrious Kausalyā) · राजदारैः परिवृता (surrounded by the royal ladies) · गान्धारी चापि निर्ययौ (Gāndhārī too, came forth)
+**Word-by-word:** सा (nom. sg. f. of तद् — and) · च (indecl. — and) · सत्यवती (nom. sg. f. of सत्यवती — Satyavatī) · देवी (nom. sg. f. of देवी — Lady) · कौसल्या (nom. sg. f. of कौसल्या — Kausalyā) · च (indecl. — and) · यशस्विनी (nom. sg. f. of यशस्विनी — illustrious) · राजदारैः (instr. pl. m. of राजदार — surrounded by the royal ladies) · परिवृता (pp. nom. sg. f. of √वृ — surrounded) · गान्धारी (nom. sg. f. of गान्धारी — Gāndhārī) · च (indecl. — and) · अपि (indecl. — too) · निर्ययौ (perfect 3 sg. of √या — came forth)
 
 > सा च सत्यवती देवी कौसल्या च यशस्विनी। राजदारैः परिवृता गान्धारी चापि निर्ययौं ॥ १६ ॥
 
@@ -198,7 +198,7 @@ Forth came too Gāndhārī, Kausalyā illustrious, goddess Satyavatī, ladies ro
 
 **What happens:** dhṛtarāṣṭrasya dāyādāḥ duryodhana-purogamāḥ (Dhṛtarāṣṭra sons hundred heir numbering, Duryodhana led by) · bhūṣitāḥ bhūṣaṇaiḥ citraiḥ śata-saṅkhya viniryayuḥ (various ornaments adorned issued forth)
 
-**Word-by-word:** धृतराष्ट्रस्य दायादाः (the sons of Dhṛtarāṣṭra) · दुर्योधनपुरोगमाः (numbering a hundred and led by Duryodhana) · भूषिता भूषणैश्चित्रैः (adorned with varied ornaments) · शतसङ्ख्या विनिर्ययुः (also issued forth)
+**Word-by-word:** धृतराष्ट्रस्य (gen. sg. m. of धृतराष्ट्र — of Dhṛtarāṣṭra) · दायादाः (nom. pl. m. of दायाद — heirs) · दुर्योधनपुरोगमाः (nom. pl. m. of दुर्योधनपुरोगम — led by Duryodhana) · भूषिताः (pp. nom. pl. m. of √भूष् — adorned) · भूषणैः (instr. pl. n. of भूषण — with ornaments) · चित्रैः (instr. pl. n. of चित्र — varied) · शतसङ्ख्याः (nom. pl. m. of शतसङ्ख्य — numbering a hundred) · विनिर्ययुः (perfect 3 pl. of √या — issued forth)
 
 > सा च सत्यवती देवी कौसल्या च यशस्विनी। राजदारैः परिवृता गान्धारी चापि निर्ययौं ॥ १६ ॥
 
@@ -206,7 +206,7 @@ Forth came too Gāndhārī, Kausalyā illustrious, goddess Satyavatī, ladies ro
 
 **What happens:** tān maharṣi-gaṇān dṛṣṭvā śirobhiḥ abhivādya ca (great sages hosts beholding, heads with bowing saluting) · upa upaviviśuḥ sarve kauravyāḥ sa-purohitāḥ (together sat down all Kauravas domestic priests their with)
 
-**Word-by-word:** तान्महर्षिगणान्दृष्ट्वा (beholding those hosts of great sages) · शिरोभिरभिवाद्य च (and saluting them with bowed heads) · उपोपविविशुः सर्वे (all the Kauravas together sat down) · कौरव्याः सपुरोहिताः (with their domestic priests)
+**Word-by-word:** तान् (acc. pl. m. of तद् — those) · महर्षिगणान् (acc. pl. m. of महर्षिगण — hosts of great sages) · दृष्ट्वा (gerund of √दृश् — beholding) · शिरोभिः (instr. pl. n. of शिरस् — with bowed heads) · अभिवाद्य (gerund of √वद् — saluting them) · च (indecl. — and) · उपोपविविशुः (perfect 3 pl. of √विश् — sat down) · सर्वे (nom. pl. m. of सर्व — all) · कौरव्याः (nom. pl. m. of कौरव्य — the Kauravas) · सपुरोहिताः (nom. pl. m. of सपुरोहित — with their domestic priests)
 
 **Imagery, sound & craft:** Śata-saṅkhya (17, hundred-numbered) — Duryodhana's hundred displayed as counter-host to the five arriving sons; śirobhiḥ abhivādya (18, saluting with heads) — royal bows as reception grammar.
 
@@ -224,7 +224,7 @@ Manner same in, earth touching their heads with, low bowing saluting having, dow
 
 **What happens:** tathaiva śirasā bhūmau abhivādya praṇamya ca (same manner heads earth touching bowing saluting having) · upa upaviviśuḥ sarve paura-jānapadāḥ api (town country citizens all also seated themselves)
 
-**Word-by-word:** तथैव शिरसा भूमाव् (in the same manner, with heads touching the earth) · अभिवाद्य प्रणम्य च (having bowed low and saluted) · उपोपविविशुः सर्वे (all the citizens also seated themselves) · पौरजानपदा अपि (of town and country)
+**Word-by-word:** तथा (indecl. — in the same manner) · एव (indecl. — indeed) · शिरसा (instr. sg. n. of शिरस् — with heads) · भूमौ (loc. sg. f. of भू — touching the earth) · अभिवाद्य (gerund of √वद् — having bowed low) · प्रणम्य (gerund of √नम् — and saluted) · च (indecl. — and) · उपोपविविशुः (perfect 3 pl. of √विश् — seated themselves) · सर्वे (nom. pl. m. of सर्व — all) · पौरजानपदाः (nom. pl. m. of पौरजानपद — citizens) · अपि (indecl. — also)
 
 > तथैव शिरसा भूमावभिवाद्य प्रणम्य च। उपोपविविशुः सर्वे पौरजानपदा अपि ॥ १९ ॥
 
@@ -232,7 +232,7 @@ Manner same in, earth touching their heads with, low bowing saluting having, dow
 
 **What happens:** tam akūjam abhijñāya janāughaṃ sarvaśas tadā (multitude vast wholly hushed on every side perceiving then) · pūjayitvā yathānyāyaṃ pādyena arghyeṇa ca prabho (feet water and guest offerings with duly honored having, O lord)
 
-**Word-by-word:** तमकूजमभिज्ञाय (perceiving that vast multitude to be wholly hushed) · जनौघं सर्वशस्तदा (on every side then) · पूजयित्वा यथान्यायम् (having honored them duly) · पाद्येनार्ध्येण च प्रभो (with water for the feet and guest-offerings, O lord)
+**Word-by-word:** तम् (acc. sg. m. of तद् — that) · अकूजम् (acc. sg. m. of अकूज — hushed) · अभिज्ञाय (gerund of √ज्ञा — perceiving) · जनौघम् (acc. sg. m. of जनौघ — multitude) · सर्वशः (indecl. — on every side) · तदा (indecl. — then) · पूजयित्वा (gerund of √पूज् — having honoured them duly) · यथान्यायम् (indecl. — duly) · पाद्येन (instr. sg. n. of पाद्य — with water for the feet) · अर्घ्येण (instr. sg. n. of अर्घ्य — with guest-offerings) · च (indecl. — and) · प्रभो (voc. sg. m. of प्रभु — O lord)
 
 **Imagery, sound & craft:** Akūjam janāugham (20, the soundless crowd-mass) — astonishment quieting a city, hush as reception's climax; pādyena arghyeṇa (20, with foot-water and guest-offering) — the ritual welcome begun before testimony.
 

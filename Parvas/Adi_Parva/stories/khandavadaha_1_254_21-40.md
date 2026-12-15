@@ -19,7 +19,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** 1.254.21 proceeds by report: “by Yakṣas, Rākṣasas, Gandharvas, men, Kinnaras, and serpents. Therefore, O Vāsava, it is fitting that …”, crystallised in “Therefore, O Vāsava, it is fitting that you depart”.
 
-**Word-by-word:** यक्षराक्षसगन्धर्वनरकिन्नरपन्नगैः (uncertain) · तस्मादितः (uncertain) · सुरैः (uncertain) · सार्थं (together with) · गन्तुमर्हसि (uncertain) · वासव (Vāsava (Indra))
+**Word-by-word:** यक्षराक्षसगन्धर्वनरकिन्नरपन्नगैः (instr. pl. m. — with Yakṣas, Rākṣasas, Gandharvas, men, Kinnaras and serpents) · तस्मात् (abl. sg. n. of तद् — from that) · इतः (indecl. — hence) · सुरैः (instr. pl. m. — with gods) · सार्थम् (indecl. — together) · गन्तुम् (infinitive of √गम् — to go) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · वासव (voc. sg. m. — O Vāsava)
 
 **Imagery, sound & craft:** Imagery at 1.254.21 gathers around “Kinnaras, and serpents. Therefore, O Vāsava, it is”: the creatures present is what the eye is asked to rest on.
 
@@ -35,7 +35,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** What happens at 1.254.22: “and recognize that this destruction of Khāṇḍava is ordained” — the narration presents the narration amid “and recognize that this destruction of Khāṇḍava is ordained by fate.” Hearing these words and …”.
 
-**Word-by-word:** दिष्टं (f. direction (acc. sg.)) · चाप्यनुप्वैतत्खाण्डवस्य (uncertain) · विनाशनम् (without + N. of Śiva (acc. sg.)) · इति (thus) · वाक्यमुपश्रुत्य (uncertain) · तथ्यमित्यमरेश्वरः (uncertain)
+**Word-by-word:** दिष्टम् (pp. nom. sg. n. of √दिश् — ordained) · च (indecl. — and) · अपि (indecl. — indeed) · अनुबुध्येत (printed अनुप्वैतत्, read अनुबुध्येत; opt. 3 sg. of anu + √बुध् — should recognize) · खाण्डवस्य (gen. sg. n. — of Khāṇḍava) · विनाशनम् (nom. sg. n. — destruction) · इति (indecl. — thus) · वाक्यम् (acc. sg. n. — speech) · उपश्रुत्य (gerund of upa + √श्रु — having heard) · तथ्यम् (acc. sg. n. — true) · इति (indecl. — thus) · अमरेश्वरः (nom. sg. m. — lord of the immortals)
 
 **Imagery, sound & craft:** The verse's picture at 1.254.22 rests on the concrete phrase “and recognize that this destruction of Khāṇḍava is”, held against “the Lord of the Immortals”.
 
@@ -51,7 +51,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** At 1.254.23 the telling itself moves: “cast aside anger and resentment and set out for”; what has happened is “cast aside anger and resentment and set out for heaven. Seeing that great-souled one depart, …”.
 
-**Word-by-word:** क्रोधामर्षौं (uncertain) · समुत्सृज्य (together + up + producing + who / which) · संप्रतस्थे (he / that (-ṃ) + forth / very + n. that which is stationary (loc. sg.)) · दिवं (sky / day (base) (acc. sg.)) · तदा (then) · तं (him / that) · प्रस्थितं (f. setting out (acc. sg.)) · महात्मानं (the great-souled one (acc.)) · समवेक्ष्य (having observed) · दिवौकसः (the sky-dwellers (gods))
+**Word-by-word:** क्रोधामर्षौ (acc. du. m. — anger and resentment) · समुत्सृज्य (gerund of sam + ud + √सृज् — having cast aside) · संप्रतस्थे (perfect 3 sg. mid. of sam + pra + √स्था — set out) · दिवम् (acc. sg. n. — heaven) · तदा (indecl. — then) · तम् (acc. sg. m. of तद् — him) · प्रस्थितम् (pp. acc. sg. m. of pra + √स्था — departed) · महात्मानम् (acc. sg. m. of महात्मन् — great soul) · समवेक्ष्य (gerund of sam + ava + √ईक्ष् — having observed) · दिवौकसः (nom. pl. m. — denizens of heaven)
 
 **Imagery, sound & craft:** The light-word 'heaven' in "out for heaven. Seeing that great-souled one depart" gives the verse its brightness, the sky against which the scene is held. (1.254.23)
 
@@ -67,7 +67,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** 1.254.24 proceeds by report: “followed Purandara together with their hosts, O king. Beholding the king of the gods thus …”, crystallised in “followed Purandara together with their hosts, O king. Beholding”.
 
-**Word-by-word:** सहिताः (accompanied) · सेनया (with the army) · राजन्ननुजम्मुः (uncertain) · पुरन्दरम् (Indra (city-destroyer) (acc. sg.)) · देवराजं (king of gods (Indra, acc.)) · तदा (then) · यान्तं (they go (acc. sg.)) · सह (with) · देवैरवेक्ष्य (uncertain) · तु (but / indeed)
+**Word-by-word:** सहिताः (pp. nom. pl. m. of √सह् — together) · सेनया (instr. sg. f. — with army) · राजन् (voc. sg. m. — O king) · अनुजग्मुः (printed अनुजम्मुः, read अनुजग्मुः; perfect 3 pl. of anu + √गम् — followed) · पुरन्दरम् (acc. sg. m. — Indra) · देवराजम् (acc. sg. m. — king of gods) · तदा (indecl. — then) · यान्तम् (pres. part. acc. sg. m. of √या — going) · सह (indecl. — together) · देवैः (instr. pl. m. — with gods) · अवेक्ष्य (gerund of ava + √ईक्ष् — having observed) · तु (indecl. — indeed)
 
 **Imagery, sound & craft:** 1.254.24 offers no elaborate figure; “followed Purandara together with their hosts, O king” is plainly pictured, and the plainness is the effect.
 
@@ -83,7 +83,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** At 1.254.25 the telling itself moves: “the heroes Vāsudeva and Arjuna let forth a mighty”; what has happened is “the heroes Vāsudeva and Arjuna let forth a mighty lion-roar. Once the king of the …”.
 
-**Word-by-word:** वासुदेवार्जुनौ (uncertain) · वीरौ (the two heroes) · सिंहनादं (m. a lion's roar (-ṃ)) · विनेदतुः (uncertain) · देवराजे (m. ‘king of the gods’ (loc. sg.)) · गते (gone (loc.) / departure) · राजन्प्रहृष्टी (king + forth / very + delighted (nom. sg. f.)) · केशवार्जुनौ (uncertain)
+**Word-by-word:** वासुदेवार्जुनौ (nom. du. m. — Vāsudeva and Arjuna) · वीरौ (nom. du. m. — heroes) · सिंहनादम् (acc. sg. m. — lion-roar) · विनेदतुः (perfect 3 du. of vi + √नद् — they two roared) · देवराजे (loc. sg. m. — when the king of gods) · गते (pp. loc. sg. m. of √गम् — gone) · राजन् (voc. sg. m. — O king) · प्रहृष्टौ (printed प्रहृष्टी, read प्रहृष्टौ; pp. nom. du. m. of pra + √हृष् — delighted) · केशवार्जुनौ (nom. du. m. — Keśava and Arjuna)
 
 **Imagery, sound & craft:** At 1.254.25 the craft lies in arrangement — “the heroes Vāsudeva and Arjuna let forth a” set against “Keśava and Arjuna” gives the verse its contour.
 
@@ -99,7 +99,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** 1.254.26 proceeds by report: “fearlessly drove on the burning of the forest. Having dispersed the gods as the wind …”, crystallised in “fearlessly drove on the burning of the forest. Having”.
 
-**Word-by-word:** निर्विशङ्कं (uncertain) · वनं (forest (acc.)) · वीरौ (the two heroes) · दाहयामासतुस्तदा (place of cremation (by (instr. f.)) + month + but / indeed (nom. sg.) + then) · स (he / that) · मारुत (a mountain (imper.)) · इवाभ्राणि (uncertain) · नाशयित्वाऽर्जुनः (uncertain) · सुरान् (good / well + giving (acc. sg. (sandhi)))
+**Word-by-word:** निर्विशङ्कम् (indecl. — fearlessly) · वनम् (acc. sg. n. — forest) · वीरौ (nom. du. m. — heroes) · दाहयामासतुः (caus. perfect 3 du. of √दह् — they two caused to burn) · तदा (indecl. — then) · सः (printed स, read सः; nom. sg. m. of तद् — he) · मारुतः (printed मारुत, read मारुतः; nom. sg. m. — wind) · इव (indecl. — like) · अभ्राणि (acc. pl. n. — clouds) · नाशयित्वा (caus. gerund of √नश् — having scattered) · अर्जुनः (nom. sg. m. — Arjuna) · सुरान् (acc. pl. m. — gods)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.254.26 at “on the burning of the forest. Having dispersed”: the burning itself carries the verse's sensory weight.
 
@@ -115,7 +115,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** 1.254.27 is narrated action rather than speech: “struck down the embodied dwellers of Khāṇḍava with volleys”, unfolding as “struck down the embodied dwellers of Khāṇḍava with volleys of shafts. Not a single creature …”.
 
-**Word-by-word:** व्यधमच्छरसङ्घातैदेहिनः (uncertain) · खाण्डवालयान् (Khāṇḍava (f. nom. / instr. sg.) + f. N. of a Yoginī (acc. sg. (sandhi))) · न (not) · च (and) · स्म (indeed (past marker)) · किंचिच्छक्नोति (can do anything) · भूतं (a being / what has been) · निश्वरितुं (to come out / escape) · ततः (then)
+**Word-by-word:** व्यधमत् (imperf. 3 sg. of √व्यध् — pierced) · शरसङ्घातैः (instr. pl. m. — with masses of arrows) · देहिनः (acc. pl. m. of देहिन् — embodied beings) · खाण्डवालयान् (acc. pl. m. — dwellers of Khāṇḍava) · न (indecl. — not) · च (indecl. — and) · स्म (indecl. — particle) · किंचित् (nom. sg. n. of किंचित् — any) · शक्नोति (pres. 3 sg. of √शक् — was able) · भूतम् (nom. sg. n. — creature) · निश्वरितुम् (infinitive of nis + √वर् — to escape) · ततः (indecl. — then)
 
 **Imagery, sound & craft:** The image-field of 1.254.27 is verbal: “struck down the embodied dwellers of Khāṇḍava with” summons the scene by statement, not by figure.
 
@@ -131,7 +131,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** At 1.254.28 the telling itself moves: “cut to pieces by the arrows discharged by Savyasācin”; what has happened is “cut to pieces by the arrows discharged by Savyasācin. Even mighty beings in that battle …”.
 
-**Word-by-word:** संछिद्यमानमिषुभिरस्यता (uncertain) · सव्यसाचिना (by Savyasācin (Arjuna)) · नाशक्रुवंश्च (uncertain) · भूतानि (beings) · महान्त्यपि (uncertain) · रणेऽर्जुनम् (uncertain)
+**Word-by-word:** संछिद्यमानम् (pres. pass. part. acc. sg. m. of sam + √छिद् — being cut) · इषुभिः (instr. pl. m. — by arrows) · अस्यता (pres. part. instr. sg. m. of √अस् — by the shooter) · सव्यसाचिना (instr. sg. m. — by Savyasācin) · न (indecl. — not) · अशक्नुवन् (printed अशक्रुवन्, read अशक्नुवन्; imperf. 3 pl. of √शक् — were able) · च (indecl. — and) · भूतानि (nom. pl. n. — beings) · महान्ति (nom. pl. n. — great) · अपि (indecl. — even) · रणे (loc. sg. m. — in battle) · अर्जुनम् (acc. sg. m. — Arjuna)
 
 **Imagery, sound & craft:** The picture in 1.254.28 is “by the arrows discharged by Savyasācin. Even mighty” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -147,7 +147,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** 1.254.29 is narrated action rather than speech: “with a single shaft he pierced a hundred, and”, unfolding as “look upon Arjuna of unerring weapons, let alone fight him; with a single shaft he …”.
 
-**Word-by-word:** निरीक्षितुममोघास्तरं (uncertain) · योद्धुं (uncertain) · चापि (and also) · कुतो (a Sautra root (voc. / m. nom. sg.)) · रणे (in battle) · शतं (hundred) · चैकेन (and (loc. sg.) + who? (pl.) + not) · विव्याध (apart / very + m. ‘one who pierces or wounds’) · शतेनैकं (uncertain) · पतत्रिणाम् (uncertain)
+**Word-by-word:** निरीक्षितुम् (infinitive of nir + √ईक्ष् — to look at) · अमोघास्त्रम् (printed अमोघास्तरम्, read अमोघास्त्रम्; acc. sg. m. — of unerring weapons) · योद्धुम् (infinitive of √युध् — to fight) · च (indecl. — and) · अपि (indecl. — also) · कुतः (indecl. — how much less) · रणे (loc. sg. m. — in battle) · शतम् (acc. sg. n. — a hundred) · च (indecl. — and) · एकेन (instr. sg. m. — with one) · विव्याध (perfect 3 sg. of √व्यध् — pierced) · शतेन (instr. sg. m. — with a hundred) · एकम् (acc. sg. m. — one) · पतत्रिणाम् (gen. pl. m. of पतत्रिन् — of winged creatures)
 
 **Imagery, sound & craft:** The picture in 1.254.29 is “pierced a hundred, and with a hundred shafts” — the sheer scale named, concretely named rather than figuratively inflated.
 
@@ -163,7 +163,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** At 1.254.30 the telling itself moves: “Lifeless, they fell into the fire as if struck”; what has happened is “Lifeless, they fell into the fire as if struck down by Time itself; nor did …”.
 
-**Word-by-word:** व्यसवस्तेऽपतन्नग्री (uncertain) · साक्षात्कालहता (uncertain) · इव (like) · न (not) · चालभन्त (uncertain) · ते (they / your) · शर्म (uncertain) · रोधःसु (uncertain) · विषमेषु (m. ‘five-arrowed’) · च (and)
+**Word-by-word:** व्यसवः (nom. pl. m. — lifeless) · ते (nom. pl. m. of तद् — they) · अपतन् (imperf. 3 pl. of √पत् — fell) · अग्नौ (printed नग्री, read अग्नौ; loc. sg. m. of अग्नि — in the fire) · साक्षात्कालहताः (printed साक्षात्कालहता, read साक्षात्कालहताः; pp. nom. pl. m. of √हन् — struck down by Time itself) · इव (indecl. — as if) · न (indecl. — not) · च (indecl. — and) · आलभन्त (imperf. 3 pl. mid. of √लभ् — obtained) · ते (nom. pl. m. of तद् — they) · शर्म (acc. sg. n. of शर्मन् — refuge) · रोधःसु (loc. pl. m. — on the banks) · विषमेषु (loc. pl. n. — on the uneven ground) · च (indecl. — and)
 
 **Imagery, sound & craft:** 1.254.30 paints with “into the fire as if struck down by”; the fire there is the verse's visual anchor.
 
@@ -179,7 +179,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** Narration carries 1.254.31: the narration — “Torment arose even in the abodes of the Pitṛs” — with the circumstance “Torment arose even in the abodes of the Pitṛs and the gods, and throngs of …” setting the stage.
 
-**Word-by-word:** पितृदेवनिवासेषु (uncertain) · सन्तापश्चाप्यजायत (uncertain) · भूतसङ्घाश्च (uncertain) · बहवो (many) · दीनाश्चक्कर्महास्वनम् (uncertain)
+**Word-by-word:** पितृदेवनिवासेषु (loc. pl. m. — abodes of ancestors and gods) · सन्तापः (nom. sg. m. — torment) · च (indecl. — and) · अपि (indecl. — also) · अजायत (imperf. 3 sg. mid. of √जन् — arose) · भूतसङ्घाः (nom. pl. m. — hosts of beings) · च (indecl. — and) · बहवः (printed बहवो, read बहवः; nom. pl. m. — many) · दीनाः (nom. pl. m. — wretched) · चक्रुः (perfect 3 pl. of √कृ — raised) · महास्वनम् (acc. sg. m. — mighty clamour)
 
 **Imagery, sound & craft:** At 1.254.31 the craft lies in arrangement — “Torment arose even in the abodes of the” set against “and throngs of wretched creatures raised a mighty clamor” gives the verse its contour.
 
@@ -195,7 +195,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** What happens at 1.254.32: “at that sound even the fishes dwelling in the” — the narration presents the narration amid “Elephants screamed in agony, along with deer and hyenas; at that sound even the fishes …”.
 
-**Word-by-word:** रुरुदुर्वारणाश्चैव (uncertain) · तथा (so / thus) · मृगतरक्षवः (uncertain) · तेन (by him / thereby) · शब्देन (sound / word (by (instr.))) · वित्रेसुर्गङ्गोदधिचरा (uncertain) · झषाः (m. a large fish (pl.))
+**Word-by-word:** रुरुदुः (perfect 3 pl. of √रुद् — wept) · वारणाः (nom. pl. m. — elephants) · च (indecl. — and) · एव (indecl. — indeed) · तथा (indecl. — likewise) · मृगाः (printed मृग, read मृगाः; nom. pl. m. — deer) · तरक्षवः (nom. pl. m. — hyenas) · तेन (instr. sg. m. of तद् — by that) · शब्देन (instr. sg. m. — sound) · वित्रेसुः (perfect 3 pl. of vi + √त्रस् — trembled) · गङ्गोदधिचराः (nom. pl. m. — moving in the Gaṅgā and ocean) · झषाः (nom. pl. m. — fish)
 
 **Imagery, sound & craft:** 1.254.32 paints with “Elephants screamed in agony, along with deer and”; the elephants there is the verse's visual anchor.
 
@@ -211,7 +211,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** At 1.254.33 the telling itself moves: “Hosts of Vidyādharas as well, and whatever forest-dwellers lived”; what has happened is “Hosts of Vidyādharas as well, and whatever forest-dwellers lived there—none could gaze upon mighty-armed Arjuna …”.
 
-**Word-by-word:** विद्याधरगणाश्चैव (uncertain) · ये (who (pl.)) · च (and) · तत्र (there) · वनौकसः (m. = next + he / that (nom. sg.)) · न (not) · त्वर्जुनं (uncertain) · महाबाहो (great + arm (base in compound) (voc. / m. nom. sg.)) · नापि (uncertain) · कृष्णं (Kṛṣṇa (acc. sg.)) · जनार्दनम् (O Janārdana (Kṛṣṇa) (acc. sg.))
+**Word-by-word:** विद्याधरगणाः (nom. pl. m. — hosts of Vidyādharas) · च (indecl. — and) · एव (indecl. — indeed) · ये (nom. pl. m. of यद् — those who) · च (indecl. — and) · तत्र (indecl. — there) · वनौकसः (nom. pl. m. — forest-dwellers) · न (indecl. — not) · तु (indecl. — but) · अर्जुनम् (acc. sg. m. — Arjuna) · महाबाहो (voc. sg. m. — O mighty-armed) · न (indecl. — nor) · अपि (indecl. — even) · कृष्णम् (acc. sg. m. — Kṛṣṇa) · जनार्दनम् (acc. sg. m. — Janārdana)
 
 **Imagery, sound & craft:** The ground itself is pictured: “and whatever forest-dwellers lived there—none could gaze upon” fixes where the action stands, forest, bank, or hillside. (1.254.33)
 
@@ -227,7 +227,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** At 1.254.34 the telling itself moves: “much less do battle with them. And those few”; what has happened is “much less do battle with them. And those few Rākṣasas, Dānavas, and Nāgas who banded …”.
 
-**Word-by-word:** निरीक्षितुं (f. looking at (loc. sg.) + but / indeed (-ṃ)) · वै (indeed) · शक्नोति (he can) · कश्चद्योद्धुं (uncertain) · कुतः (a Sautra root (m. nom. sg.)) · पुनः (again) · एकायनगता (one (to (dat.)) + not + gone (nom. sg. f. / instr.)) · येऽपि (uncertain) · निष्पेतुस्त्र (uncertain) · केचन (who? (pl.) + and + not)
+**Word-by-word:** निरीक्षितुम् (infinitive of nir + √ईक्ष् — to look at) · वै (indecl. — indeed) · शक्नोति (pres. 3 sg. of √शक् — was able) · कश्चित् (printed कश्चद्, read कश्चित्; nom. sg. m. of किंचित् — anyone) · योद्धुम् (infinitive of √युध् — to fight) · कुतः (indecl. — how much less) · पुनः (indecl. — then) · एकायनगताः (nom. pl. m. — resorting to one path) · ये (nom. pl. m. of यद् — who) · अपि (indecl. — even) · निष्पेतुः (perfect 3 pl. of nis + √पत् — escaped) · ते (printed त्र, read ते; nom. pl. m. of तद् — they) · केचन (nom. pl. m. of किंचित् — some)
 
 **Imagery, sound & craft:** At 1.254.34 the craft lies in arrangement — “much less do battle with them. And those” set against “much less do battle with them. And those few Rākṣasas” gives the verse its contour.
 
@@ -243,7 +243,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** Narration carries 1.254.35: Kṛṣṇa — “with heads and bodies cloven by the discus’s velocity” — with the circumstance “Hari slew with his discus; with heads and bodies cloven by the discus’s velocity, they …” setting the stage.
 
-**Word-by-word:** राक्षसा (O Rākṣasas) · दानवा (O Dānava) · नागा (a serpent (f. nom. / instr. sg.)) · जघ्ने (uncertain) · चक्रेण (with the discus) · तान्हरिः (f. Lakṣmī (acc. sg. (sandhi)) + Hari) · ते (they / your) · तु (but / indeed) · भिन्नशिरोदेहाश्चक्रवेगाद्रतासवः (uncertain)
+**Word-by-word:** राक्षसाः (printed राक्षसा, read राक्षसाः; nom. pl. m. — Rākṣasas) · दानवाः (nom. pl. m. — Dānavas) · नागाः (nom. pl. m. — Nāgas) · जघ्ने (perfect 3 sg. mid. of √हन् — slew) · चक्रेण (instr. sg. n. of चक्र — with discus) · तान् (acc. pl. m. of तद् — them) · हरिः (nom. sg. m. — Hari) · ते (nom. pl. m. of तद् — they) · तु (indecl. — but) · भिन्नशिरोदेहाः (nom. pl. m. — with heads and bodies severed) · चक्रवेगात् (abl. sg. m. — from the speed of the discus) · हतासवः (printed रतासवः, read हतासवः; nom. pl. m. — deprived of life)
 
 **Imagery, sound & craft:** 1.254.35 paints with “with his discus; with heads and bodies cloven”; the discus there is the verse's visual anchor.
 
@@ -259,7 +259,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** The verse (1.254.36) shows the narration in action — “while other huge-bodied creatures tumbled into the blazing Fire-god” — in the circumstance “while other huge-bodied creatures tumbled into the blazing Fire-god. Satiated with torrents of flesh and …”.
 
-**Word-by-word:** पेतुरन्ये (uncertain) · महाकायाः (f. N. of one of the Mātṛ s attending on Skanda (pl.)) · प्रदीप्ते (in the blazing (forest, loc.)) · वसुरेतसि (m. fire or the god of fire (loc. sg.)) · स (he / that) · मांसरुधिरौचैश्च (uncertain) · वसाभिश्चापि (uncertain) · तर्पितः (uncertain)
+**Word-by-word:** पेतुः (perfect 3 pl. of √पत् — fell) · अन्ये (nom. pl. m. — others) · महाकायाः (nom. pl. m. — huge-bodied) · प्रदीप्ते (pp. loc. sg. m. of pra + √दीप् — blazing) · वसुरेतसि (loc. sg. m. — in the Fire) · सः (printed स, read सः; nom. sg. m. of तद् — he) · मांसरुधिरौघैः (printed मांसरुधिरौचैः, read मांसरुधिरौघैः; instr. pl. m. — with streams of flesh and blood) · च (indecl. — and) · वसाभिः (instr. pl. f. — with fats) · च (indecl. — and) · अपि (indecl. — also) · तर्पितः (pp. nom. sg. m. of √तृप् — satisfied)
 
 **Imagery, sound & craft:** The picture in 1.254.36 is “the blazing Fire-god. Satiated with torrents of flesh” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -275,7 +275,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** 1.254.37 is narrated action rather than speech: “Agni rose high into the sky and became smokeless—blazing-eyed”, unfolding as “Agni rose high into the sky and became smokeless—blazing-eyed, blazing-tongued, with a wide-flaming cavernous mouth”.
 
-**Word-by-word:** उपर्याकाशगो (uncertain) · भूत्वा (having become) · विधूमः (apart / very + smoke (m. nom. sg.)) · समपद्यत (happened / became) · दीप्ताक्षो (splendour (f. nom. / instr. sg.) + m. a field (voc. / m. nom. sg.)) · दीप्तजिद्वश्च (uncertain) · संप्रदीप्तमहाननः (together + f. light (acc. sg.) + not / un- + alas (acc. sg. (sandhi)) + m. the pin of an axle tree (m. nom. sg.))
+**Word-by-word:** उपर्याकाशगः (printed उपर्याकाशगो, read उपर्याकाशगः; nom. sg. m. — moving aloft in the sky) · भूत्वा (gerund of √भू — having become) · विधूमः (nom. sg. m. — smokeless) · समपद्यत (imperf. 3 sg. mid. of sam + √पद् — became) · दीप्ताक्षः (printed दीप्ताक्षो, read दीप्ताक्षः; nom. sg. m. — blazing-eyed) · दीप्तजिह्वः (printed दीप्तजिद्वः, read दीप्तजिह्वः; nom. sg. m. — with blazing tongue) · च (indecl. — and) · संप्रदीप्तमहाननः (nom. sg. m. — with a great blazing mouth)
 
 **Imagery, sound & craft:** Imagery at 1.254.37 gathers around “and became smokeless—blazing-eyed, blazing-tongued, with a wide-flaming cavernous”: the burning itself is what the eye is asked to rest on.
 
@@ -291,7 +291,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** Narration carries 1.254.38: Kṛṣṇa — “with fiery upstanding locks and tawny eyes, drinking the” — with the circumstance “with fiery upstanding locks and tawny eyes, drinking the fat of living creatures. Having attained …” setting the stage.
 
-**Word-by-word:** दीप्ोर्ध्वकेशः (uncertain) · पिङ्गाक्षः (uncertain) · पिबन्प्राणभृतां (uncertain) · वसाम् (m. or n. dwelling (acc. sg. f.)) · तां (her / that) · स (he / that) · कृष्णार्जुनकृतां (uncertain) · सुधां (the nectar or honey of flowers (acc. sg. f.)) · प्राप्य (having reached) · हुताशनः (Hutāśana (Agni, oblation-eater))
+**Word-by-word:** दीप्तोर्ध्वकेशः (printed दीप्ोर्ध्वकेशः, read दीप्तोर्ध्वकेशः; nom. sg. m. — with blazing upstanding hair) · पिङ्गाक्षः (nom. sg. m. — tawny-eyed) · पिबन् (pres. part. nom. sg. m. of √पा — drinking) · प्राणभृताम् (gen. pl. m. of प्राणभृत् — of living creatures) · वसाम् (acc. sg. f. — fat) · ताम् (acc. sg. f. of तद् — that) · सः (printed स, read सः; nom. sg. m. of तद् — he) · कृष्णार्जुनकृताम् (pp. acc. sg. f. of √कृ — made by Kṛṣṇa and Arjuna) · सुधाम् (acc. sg. f. — nectar) · प्राप्य (gerund of pra + √आप् — having obtained) · हुताशनः (nom. sg. m. — Fire)
 
 **Imagery, sound & craft:** At 1.254.38 the craft lies in arrangement — “with fiery upstanding locks and tawny eyes, drinking” set against “with fiery upstanding locks and tawny eyes” gives the verse its contour.
 
@@ -307,7 +307,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** Narration carries 1.254.39: Maya — “grew joyful and content, reaching supreme satisfaction. Just then” — with the circumstance “grew joyful and content, reaching supreme satisfaction. Just then Madhusūdana saw an Asura named Maya” setting the stage.
 
-**Word-by-word:** बभूव (became / was) · मुदितस्तृप्तः (uncertain) · परां (supreme / other (acc. sg. f.)) · निर्वृतिमागतः (completion / joy + m. a magian (3du)) · तथाऽसुरं (so / thus + the image of a god (acc. sg.)) · मयं (Maya (acc.)) · नाम (by name / indeed) · तक्षकस्य (of Takṣaka) · निवेशनात् (uncertain)
+**Word-by-word:** बभूव (perfect 3 sg. of √भू — became) · मुदितः (pp. nom. sg. m. of √मुद् — delighted) · तृप्तः (pp. nom. sg. m. of √तृप् — satisfied) · पराम् (acc. sg. f. — supreme) · निर्वृतिम् (acc. sg. f. — bliss) · आगतः (pp. nom. sg. m. of ā + √गम् — attained) · तथा (indecl. — then) · असुरम् (acc. sg. m. — Asura) · मयम् (acc. sg. m. — Maya) · नाम (indecl. — named) · तक्षकस्य (gen. sg. m. — of Takṣaka) · निवेशनात् (abl. sg. n. — from the dwelling)
 
 **Imagery, sound & craft:** The verse's picture at 1.254.39 rests on the concrete phrase “grew joyful and content, reaching supreme satisfaction. Just”, held against “grew joyful and content”.
 
@@ -323,7 +323,7 @@ The first step, at 1.254.21, is Indra — “it is fitting that you depart from 
 
 **What happens:** 1.254.40 proceeds by report: “suddenly fleeing out of Takṣaka’s dwelling; and Agni, whose charioteer is the wind, eager to …”, crystallised in “and Agni, whose charioteer is the wind, eager to”.
 
-**Word-by-word:** विप्रद्रवन्तं (uncertain) · सहसा (with + she / that) · ददर्श (saw) · मधुसूदनः (Madhusūdana (Kṛṣṇa)) · तमग्निः (him / that + Agni) · प्रार्थयामास (uncertain) · दिधक्षुर्वातसारथिः (uncertain)
+**Word-by-word:** विप्रद्रवन्तम् (pres. part. acc. sg. m. of vi + pra + √द्रु — fleeing away) · सहसा (indecl. — suddenly) · ददर्श (perfect 3 sg. of √दृश् — saw) · मधुसूदनः (nom. sg. m. — Madhusūdana) · तम् (acc. sg. m. of तद् — him) · अग्निः (nom. sg. m. — Fire) · प्रार्थयामास (perfect 3 sg. of pra + √अर्थ् — chased after) · दिधक्षुः (pres. part. nom. sg. m. of √दह् — wishing to burn) · वातसारथिः (nom. sg. m. — whose charioteer is the Wind)
 
 **Imagery, sound & craft:** 1.254.40 offers no elaborate figure; “and Agni, whose charioteer is the wind, eager” is plainly pictured, and the plainness is the effect.
 

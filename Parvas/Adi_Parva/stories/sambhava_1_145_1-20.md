@@ -20,7 +20,7 @@ Vaiśampāyana said: with the Kuru prince and Bhīma, foremost of the strong, st
 
 **What happens:** Vaiśaṃpāyana said: arena in standing, strong of foremost Bhīma and, Kuru prince the with, crowd that as-if split in two became, partisanship driven affection by
 
-**Word-by-word:** कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे (Vaiśaṃpāyana said: With the Kuru prince and Bhīma, foremost of the strong) · पक्षपातकृतस्नेहः स द्विधेवाभवञ्जनः (standing in the arena, the assembly split as it were in two, their affection driven by partisanship.)
+**Word-by-word:** कुरुराजे (loc. sg. m. — in the Kuru king) · हि (indecl. — indeed) · रङ्गस्थे (loc. sg. m. — standing in the arena) · भीमे (loc. sg. m. — Bhīma) · च (indecl. — and) · बलिनां (gen. pl. m. — of the strong) · वरे (loc. sg. m. of वर — foremost) · पक्षपातकृतस्नेहः (nom. sg. m. — whose affection is made by partisanship) · सः (printed स, read सः; nom. sg. m. — that) · द्विधा (indecl. — in two) · इव (indecl. — as it were) · अभवत् (imperfect 3 sg. of √भू — became) · जनः (nom. sg. m. of जन — the crowd)
 
 > कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे। पक्षपातकृतस्नेहः स द्विधेवाभवञ्जनः ॥ १ ॥
 
@@ -28,7 +28,7 @@ Vaiśampāyana said: with the Kuru prince and Bhīma, foremost of the strong, st
 
 **What happens:** victory Kuru king O! victory Bhīma O! — erupted suddenly roars men's wide very, loud thunderous
 
-**Word-by-word:** जय हे कुरुराजेति जय हे भीम इत्युत (‘Victory, O Kuru king!’ ‘Victory) · पुरुषाणां सुविपुलाः प्रणादाः सहसोत्थिताः (O Bhīma!’—loud, thunderous roars of men suddenly erupted from the crowd.)
+**Word-by-word:** जयः (nom. sg. m. of जय — victory) · हे (indecl. — O) · कुरुराज (voc. sg. m. — O Kuru king) · इति (indecl. — thus) · जयः (nom. sg. m. of जय — victory) · हे (indecl. — O) · भीम (voc. sg. m. — O Bhīma) · इति (indecl. — thus) · उत (indecl. — indeed) · पुरुषाणां (gen. pl. m. of पुरुष — of men) · सुविपुलाः (nom. pl. m. — very vast) · प्रणादाः (nom. pl. m. — roars) · सहसा (indecl. — suddenly) · उत्थिताः (nom. pl. m. — arisen)
 
 > कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे। पक्षपातकृतस्नेहः स द्विधेवाभवञ्जनः ॥ १ ॥
 
@@ -36,7 +36,7 @@ Vaiśampāyana said: with the Kuru prince and Bhīma, foremost of the strong, st
 
 **What happens:** then ocean churning-tempest resembling arena beholding, Bhāradvāja wise the, son dear his to Aśvatthāman spoke
 
-**Word-by-word:** ततः क्षब्धार्णवनिभं रङ्गमालोक्य बुद्धिमान् (Then) · भारद्धाजः प्रियं पुत्रमश्वत्थामानमब्रवीत् (beholding the arena resembling a tempestuous ocean, the wise Bhāradvāja spoke to his dear son Aśvatthāman:)
+**Word-by-word:** ततः (indecl. — then) · क्षब्धार्णवनिभं (acc. sg. m. — resembling a churned ocean) · रङ्गम् (acc. sg. m. of रङ्ग — the arena) · आलोक्य (gerund of आ + √लोक् — beholding) · बुद्धिमान् (nom. sg. m. of बुद्धिमत् — the wise) · भारद्वाजः (printed भारद्धाजः, read भारद्वाजः; nom. sg. m. — Bhāradvāja) · प्रियं (acc. sg. m. — dear) · पुत्रम् (acc. sg. m. of पुत्र — son) · अश्वत्थामानम् (acc. sg. m. — Aśvatthāman) · अब्रवीत् (imperfect 3 sg. of आ + √ब्रू — spoke)
 
 > कुरुराजे हि रङ्गस्थे भीमे च बलिनां वरे। पक्षपातकृतस्नेहः स द्विधेवाभवञ्जनः ॥ १ ॥
 
@@ -44,7 +44,7 @@ Vaiśampāyana said: with the Kuru prince and Bhīma, foremost of the strong, st
 
 **What happens:** restrain these two, might greatly heroes trained thoroughly both! riot arena in let not be, Duryodhana Bhīma-born this
 
-**Word-by-word:** वारयैतौ महावीयौ कृतयोग्यावुभावपि (‘Restrain both of these greatly mighty) · मा भूद्रङ्गप्रकोपोऽयं भीमदुर्योधनोद्धवः (thoroughly trained heroes! Let no riot erupt in this arena born of Bhīma and Duryodhana!’)
+**Word-by-word:** वारय (imperative 2 sg. of caus. √वृ — restrain) · एतौ (acc. du. m. — these two) · महावीर्यौ (printed महावीयौ, read महावीर्यौ; acc. du. m. — of great might) · कृतयोग्यौ (acc. du. m. — thoroughly trained) · उभौ (acc. du. m. — both) · अपि (indecl. — indeed) · मा (indecl. — not) · भूत् (aorist 3 sg. of √भू — let there be) · रङ्गप्रकोपः (nom. sg. m. — agitation of the arena) · अयं (nom. sg. m. — this) · भीमदुर्योधनोद्धवः (nom. sg. m. — arisen from Bhīma and Duryodhana)
 
 **Imagery, sound & craft:** Pakṣapāta-kṛta-sneha (1, partisanship-made affection) — love reorganized by faction; praṇāda (2, roar) thunderous — cheering as weather-system braced for violence.
 
@@ -62,7 +62,7 @@ Vaiśampāyana said: rising swiftly, Aśvatthāman checked them both, saying: it
 
 **What happens:** Vaiśampāyana said: swiftly rising, both checked Aśvatthāman, saying thus: command guru's it is, Bhīma O! decree guru's, Gāndhārī son O! enough fury trained-display of, enough rashness of!
 
-**Word-by-word:** तत उत्थाय वेगेन अश्वत्थामा न्यवारयत् · गुरोराज्ञा भीम इति गान्धारे गुरुशासनम् · अलं शिक्षाकृतं वेगमलं साहसमित्युत (Vaiśaṃpāyana said: Rising swiftly, Aśvatthāman checked them both, saying: ‘It is the preceptor’s command, O Bhīma! O son of Gāndhārī, it is the guru’s decree! Enough of this display of trained fury, enough of rashness!’)
+**Word-by-word:** ततः (indecl. — then) · उत्थाय (gerund of उत् + √स्था — having risen) · वेगेन (instr. sg. m. of वेग — swiftly) · अश्वत्थामा (nom. sg. m. — Aśvatthāman) · न्यवारयत् (imperfect 3 sg. of नि + आ + caus. √वृ — restrained) · गुरोः (gen. sg. m. of गुरु — of the guru) · आज्ञा (instr. sg. f. of आज्ञा — by the command) · भीम (voc. sg. m. — O Bhīma) · इति (indecl. — thus) · गान्धारे (voc. sg. m. — O son of Gāndhārī) · गुरुशासनम् (nom. sg. n. — the guru's command) · अलं (indecl. — enough) · शिक्षाकृतम् (acc. sg. m. — made by training) · वेगम् (acc. sg. m. of वेग — impetus) · अलं (indecl. — enough) · साहसम् (acc. sg. n. of साहस — rashness) · इति (indecl. — thus) · उत (indecl. — indeed)
 
 > तत उत्थाय वेगेन अश्वत्थामा न्यवारयत्। गुरोराज्ञा भीम इति गान्धारे गुरुशासनम्। अलं शिक्षाकृतं वेगमलं साहसमित्युत ॥ ५ ॥
 
@@ -70,7 +70,7 @@ Vaiśampāyana said: rising swiftly, Aśvatthāman checked them both, saying: it
 
 **What happens:** then raised-mace both, son preceptor's by restrained, tides towering with oceans mighty two like, age's end winds churned by
 
-**Word-by-word:** ततस्तावुद्यतगदौ गुरुपुत्रेण वारितौ (Then those two with raised maces were restrained by the preceptor’s son) · युगान्तानिलसंक्षुब्धौ महावेलाविवार्णवौ (like two mighty oceans with towering tides churned by the winds at the end of an age.)
+**Word-by-word:** ततः (indecl. — then) · तौ (nom. du. m. — those two) · उद्यतगदौ (nom. du. m. — with raised maces) · गुरुपुत्रेण (instr. sg. m. — by the guru's son) · वारितौ (nom. du. m. — restrained) · युगान्तानिलसंक्षुब्धौ (nom. du. m. — churned by end-of-age winds) · महावेलौ (nom. du. m. — of great swell) · इव (indecl. — like) · अर्णवौ (nom. du. m. of अर्णव — oceans)
 
 > तत उत्थाय वेगेन अश्वत्थामा न्यवारयत्। गुरोराज्ञा भीम इति गान्धारे गुरुशासनम्। अलं शिक्षाकृतं वेगमलं साहसमित्युत ॥ ५ ॥
 
@@ -78,7 +78,7 @@ Vaiśampāyana said: rising swiftly, Aśvatthāman checked them both, saying: it
 
 **What happens:** then Droṇa, arena courtyard into stepping, instruments orchestra silencing — thunderclouds great like roaring — words these spoke
 
-**Word-by-word:** ततो रङ्गङ्गणगतो द्रोणो वचनमब्रवीत् (Then Droṇa) · निवार्य वादित्रगणं महामेघनिभस्वनम् (stepping into the courtyard of the arena and silencing the orchestra of instruments that roared like great thunderclouds, spoke these words:)
+**Word-by-word:** ततः (indecl. — then) · रङ्गाङ्गणगतः (printed रङ्गङ्गणगतो, read रङ्गाङ्गणगतः; nom. sg. m. — gone into the arena court) · द्रोणः (nom. sg. m. — Droṇa) · वचनम् (acc. sg. n. of वचन — words) · अब्रवीत् (imperfect 3 sg. of आ + √ब्रू — spoke) · निवार्य (gerund of नि + आ + √वृ — having silenced) · वादित्रगणम् (acc. sg. m. — the host of instruments) · महामेघनिभस्वनम् (acc. sg. m. — roaring like great clouds)
 
 > तत उत्थाय वेगेन अश्वत्थामा न्यवारयत्। गुरोराज्ञा भीम इति गान्धारे गुरुशासनम्। अलं शिक्षाकृतं वेगमलं साहसमित्युत ॥ ५ ॥
 
@@ -86,7 +86,7 @@ Vaiśampāyana said: rising swiftly, Aśvatthāman checked them both, saying: it
 
 **What happens:** dearer me to son own my than who, weapons all in skilled, brother younger Indra's Indra to equal, Pārtha that beheld now let be!
 
-**Word-by-word:** यो मे पुत्रात्त्रियतरः सर्वशखविशारदः (‘He who is dearer to me than my own son) · ऐन्द्रिन्द्रानुजसमः स पार्थो दृश्यतामिति (skilled in all weapons, the son of Indra and equal to Indra’s younger brother Viṣṇu—let that Pārtha now be beheld!’)
+**Word-by-word:** यः (nom. sg. m. — who) · मे (gen. sg. of अस्मद् — to me) · पुत्रात् (abl. sg. m. of पुत्र — than a son) · प्रियतरः (nom. sg. m. — dearer) · सर्वशस्त्रविशारदः (printed सर्वशखविशारदः, read सर्वशस्त्रविशारदः; nom. sg. m. — skilled in all weapons) · ऐन्द्रः (nom. sg. m. — Indra's son) · इन्द्रानुजसमः (printed ऐन्द्रिन्द्रानुजसमः, read इन्द्रानुजसमः; nom. sg. m. — equal to Indra's younger brother) · सः (nom. sg. m. — that one) · पार्थः (nom. sg. m. — Pārtha) · दृश्यताम् (imperative 3 sg. pass. of √दृश् — let him be seen) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** Guror ājñā guru-śāsanam (5, guru's command, guru's decree) doubled — authority repeated as lever; yugāntānila-saṃkṣubdhau (6, age-end-wind-churned) oceans restrained.
 
@@ -104,7 +104,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **What happens:** word preceptor's at, rites auspicious having performed, youth entered the — guards finger arm- lizard skin bound with, quiver full with, bow in hand
 
-**Word-by-word:** आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा (At the preceptor’s word, having performed auspicious rites) · ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः (the youth entered—wearing lizard-skin arm- and finger-guards, with full quiver and bow in hand,)
+**Word-by-word:** आचार्यवचनेन (instr. sg. n. — by the preceptor's word) · अथ (indecl. — then) · कृतस्वस्त्ययनः (nom. sg. m. — having performed auspicious rites) · युवा (nom. sg. m. — the youth) · बद्धगोधाङ्गुलित्राणः (printed ब्द्धरगोधाङ्गलित्राणः, read बद्धगोधाङ्गुलित्राणः; nom. sg. m. — with lizard-skin finger-guards bound on) · पूर्णतूणः (nom. sg. m. — with full quiver) · सकार्मुकः (nom. sg. m. — with his bow)
 
 > आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा। ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः ॥ ९ ॥
 
@@ -112,7 +112,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **What happens:** armor golden clad in, Phālguna appeared them before, cloud rain dark like sun with accompanied, rainbow lightning evening twilight with
 
-**Word-by-word:** काञ्चनं कवचं बिभ्रत्प्रत्यद्ृश्यत फाल्गुनः (clad in golden armor, Phālguna appeared before them like a dark rain-cloud accompanied by the sun) · सार्कः सेन्द्रायुधतडित्ससभ्ध्य इव तोयदः (a rainbow, lightning, and the evening twilight.)
+**Word-by-word:** काञ्चनं (acc. sg. n. — golden) · कवचं (acc. sg. n. of कवच — armour) · बिभ्रत् (nom. sg. m. pres. part. of √भृ — wearing) · प्रत्यदृश्यत (printed प्रत्यद्ृश्यत, read प्रत्यदृश्यत; imperfect 3 sg. pass. of प्रति + आ + √दृश् — appeared) · फाल्गुनः (nom. sg. m. — Phālguna) · सार्कः (nom. sg. m. — with the sun) · सेन्द्रायुधतडित् (nom. sg. m. — with rainbow and lightning) · ससन्ध्यः (printed ससभ्ध्य, read ससन्ध्यः; nom. sg. m. — with twilight) · इव (indecl. — like) · तोयदः (nom. sg. m. of तोयद — a rain-cloud)
 
 > आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा। ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः ॥ ९ ॥
 
@@ -120,7 +120,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **What happens:** then excitement rapturous wave whole arena through swept, instruments musical sounded conches with, sides every on
 
-**Word-by-word:** ततः सर्वस्य रङ्गस्य समुत्पिञ्चलकोऽभवत् (Then a wave of rapturous excitement swept through the entire arena) · प्रावाद्यन्त च वाद्यानि सशङ्कानि समन्ततः (and musical instruments along with conches were sounded on every side.)
+**Word-by-word:** ततः (indecl. — then) · सर्वस्य (gen. sg. m. — of the whole) · रङ्गस्य (gen. sg. m. of रङ्ग — arena) · समुत्पिञ्जलकः (printed समुत्पिञ्चलकः, read समुत्पिञ्जलकः; nom. sg. m. — a surging commotion) · अभवत् (imperfect 3 sg. of √भू — became) · प्रावाद्यन्त (imperfect 3 pl. pass. of प्र + √वाद् — were played) · च (indecl. — and) · वाद्यानि (nom. pl. n. of वाद्य — instruments) · सशङ्खानि (nom. pl. n. — with conches) · समन्ततः (indecl. — on all sides)
 
 > आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा। ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः ॥ ९ ॥
 
@@ -128,7 +128,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **What happens:** spectators exclaimed: Kuntī son illustrious here is! Pāṇḍava middle the here is! son great Indra's here is! Kurus protector the here is!
 
-**Word-by-word:** एष कुन्तीसुतः श्रीमानेष मध्यमपाण्डवः · एष पुत्रो महेन्द्रस्य कुरूणामेष रक्षिता (The spectators exclaimed: ‘Here is the illustrious son of Kuntī! Here is the middle Pāṇḍava! Here is the son of great Indra! Here is the protector of the Kurus!’)
+**Word-by-word:** एषः (nom. sg. m. — this) · कुन्तीसुतः (nom. sg. m. — Kuntī's son) · श्रीमान् (nom. sg. m. of श्रीमत् — illustrious) · एषः (nom. sg. m. — this) · मध्यमपाण्डवः (nom. sg. m. — the middle Pāṇḍava) · एषः (nom. sg. m. — this) · पुत्रः (nom. sg. m. of पुत्र — son) · महेन्द्रस्य (gen. sg. m. — of Mahendra) · कुरूणां (gen. pl. m. of कुरु — of the Kurus) · एषः (nom. sg. m. — this) · रक्षिता (nom. sg. m. of रक्षितृ — protector)
 
 > आचार्यवचनेनाथ कृतस्वस्त्ययनो युवा। ब्द्धरगोधाङ्गलित्राणः पूर्णतूणः सकार्मुकः ॥ ९ ॥
 
@@ -136,7 +136,7 @@ At the preceptor's word, having performed auspicious rites, the youth entered �
 
 **What happens:** here is weapons-versed of foremost! here is dharma upholders best of! treasury supreme here too conduct good wisdom and of virtuous the among!
 
-**Word-by-word:** एषोऽखविदुषां श्रेष्ठ एष धर्मभृतां वरः · एष शीलवतां चापि शीलज्ञाननिधिः परः (‘Here is the foremost of those versed in weapons! Here is the best of upholders of dharma! Here too is the supreme treasury of good conduct and wisdom among the virtuous!’)
+**Word-by-word:** एषः (nom. sg. m. — this) · अस्त्रविदुषाम् (printed अखविदुषां, read अस्त्रविदुषाम्; gen. pl. m. — of those versed in weapons) · श्रेष्ठः (nom. sg. m. of श्रेष्ठ — foremost) · एषः (nom. sg. m. — this) · धर्मभृताम् (gen. pl. m. — of upholders of dharma) · वरः (nom. sg. m. of वर — best) · एषः (nom. sg. m. — this) · शीलवताम् (gen. pl. m. of शीलवत् — of the virtuous) · च (indecl. — and) · अपि (indecl. — also) · शीलज्ञाननिधिः (nom. sg. m. — treasury of virtue and knowledge) · परः (nom. sg. m. — supreme)
 
 **Imagery, sound & craft:** Godha-aṅguli-trāṇa (9, lizard-skin guards) — equipment specified to the reptile; sa-arka sa-indrāyudha-tadit sa-sandhya toyadaḥ (10, cloud with sun rainbow lightning twilight) — one body containing the whole storm-sky.
 
@@ -154,7 +154,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **What happens:** Vaiśampāyana said: praises tumultuous such uttered spectators by heard sides all on, bosom Kuntī's drenched tears with were, milk breast flowing mingled with
 
-**Word-by-word:** इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः (Vaiśaṃpāyana said: Such tumultuous praises uttered by the spectators were heard on all sides) · कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् (and Kuntī’s bosom was drenched with tears mingled with flowing breast-milk.)
+**Word-by-word:** इति (indecl. — thus) · एवं (indecl. — in this way) · तुमुलाः (printed तुमुला, read तुमुलाः; nom. pl. f. — tumultuous) · वाचः (nom. pl. f. of वाच् — words) · शुश्रुवुः (perfect 3 pl. of √श्रु — were heard) · प्रेक्षकैः (instr. pl. m. of प्रेक्षक — by the spectators) · ईरिताः (printed प्रेक्षकेरिताः, read ईरिताः; nom. pl. f. — uttered) · कुन्त्याः (gen. sg. f. of कुन्ती — of Kuntī) · प्रस्रवसंयुक्तैः (instr. pl. m. — mingled with milk-flow) · अस्रैः (instr. pl. n. of अस्र — by tears) · क्रिन्नम् (nom. sg. n. — wet) · उरः (nom. sg. n. of उरस् — breast) · अभवत् (imperfect 3 sg. of √भू — became)
 
 > इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः। कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् ॥ १४ ॥
 
@@ -162,7 +162,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **What happens:** ears filled roar mighty that with, Dhṛtarāṣṭra men best of, mind delighted in, Vidura to spoke then
 
-**Word-by-word:** तेन शब्देन महता पूर्णश्रुतिरथाब्रवीत् (His ears filled with that mighty roar, Dhṛtarāṣṭra) · धृतराष्ट्रो नरसश्रेष्ठो विदुरं हृष्टमानसः (best of men, delighted in mind, then spoke to Vidura:)
+**Word-by-word:** तेन (instr. sg. m. — by that) · शब्देन (instr. sg. m. of शब्द — roar) · महता (instr. sg. m. — mighty) · पूर्णश्रुतिः (nom. sg. m. — with ears filled) · अथ (indecl. — then) · अब्रवीत् (imperfect 3 sg. of आ + √ब्रू — spoke) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · नरश्रेष्ठः (printed नरसश्रेष्ठो, read नरश्रेष्ठः; nom. sg. m. — best of men) · विदुरं (acc. sg. m. — Vidura) · हृष्टमानसः (nom. sg. m. — delighted in mind)
 
 > इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः। कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् ॥ १४ ॥
 
@@ -170,7 +170,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **What happens:** roar tremendous this what, Kṣattṛ O, ocean churning like, suddenly risen arena in, sky vault splitting as if?
 
-**Word-by-word:** क्षत्तः क्षब्धार्णवनिभः किमेष सुमहास्वनः (‘O Kṣattṛ, what is this tremendous roar) · सहसैवोत्थितो र्गे भिन्दन्निव नभस्तलम् (like a churning ocean, that has suddenly risen in the arena as if splitting the vault of the sky?’)
+**Word-by-word:** क्षत्तः (voc. sg. m. of क्षत्तृ — O Kṣattṛ) · क्षब्धार्णवनिभः (nom. sg. m. — like a churned ocean) · किम् (nom. sg. n. — what) · एषः (nom. sg. m. — this) · सुमहास्वनः (nom. sg. m. — great roar) · सहसा (indecl. — suddenly) · एव (indecl. — indeed) · उत्थितः (nom. sg. m. — arisen) · रङ्गे (printed र्गे, read रङ्गे; loc. sg. m. of रङ्ग — in the arena) · भिन्दन् (nom. sg. m. pres. part. of √भिद् — splitting) · इव (indecl. — like) · नभस्तलम् (acc. sg. n. — the vault of sky)
 
 > इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः। कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् ॥ १४ ॥
 
@@ -178,7 +178,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **What happens:** Vidura said: Pārtha it is, king great O, Phālguna, Pāṇḍu son, armor clad in arena into descended has — roar mighty hence this!
 
-**Word-by-word:** एष पार्थों महाराज फाल्गुनः पाण्डुनन्दनः (Vidura said: ‘O great king, it is Pārtha) · अवतीर्णः सकवचस्त्रैष सुमहास्वनः (Phālguna, son of Pāṇḍu, who has descended into the arena clad in armor—hence this mighty roar!’)
+**Word-by-word:** एषः (nom. sg. m. — this) · पार्थः (printed पार्थों, read पार्थः; nom. sg. m. — Pārtha) · महाराज (voc. sg. m. — O great king) · फाल्गुनः (nom. sg. m. — Phālguna) · पाण्डुनन्दनः (nom. sg. m. — Pāṇḍu's son) · अवतीर्णः (nom. sg. m. — descended) · सकवचः (nom. sg. m. — in armour) · तु (indecl. — indeed) · एषः (nom. sg. m. — this) · सुमहास्वनः (nom. sg. m. — great roar)
 
 > इत्येवं तुमुला वाचः शुश्रुवुः प्रेक्षकेरिताः। कुन्त्याः प्रस्रवसंयुक्तीरस्रैः क्रिन्नमुरोऽभवत् ॥ १४ ॥
 
@@ -186,7 +186,7 @@ Vaiśampāyana said: such tumultuous praises uttered by the spectators were hear
 
 **What happens:** Dhṛtarāṣṭra said: blessed I am! favored I am! protected I am, mind great O, fires Pāṇḍava three these by, stick fire Pṛthā's kindled from
 
-**Word-by-word:** धन्योऽस्म्यनुगृहीतोऽस्मि रक्षितोऽस्मि महामते (Dhṛtarāṣṭra said: ‘Blessed am I! Favored am I! Protected am I) · पृथारणिसमुद्धूतैखिभिः पाण्डववह्िभिः (O great-minded one, by these three Pāṇḍava fires kindled from the fire-stick of Pṛthā!’)
+**Word-by-word:** धन्यः (nom. sg. m. — blessed) · अस्मि (pres. 1 sg. of √अस् — I am) · अनुगृहीतः (nom. sg. m. — favoured) · अस्मि (pres. 1 sg. of √अस् — I am) · रक्षितः (nom. sg. m. — protected) · अस्मि (pres. 1 sg. of √अस् — I am) · महामते (voc. sg. m. — O great-minded) · पृथारणिसमुद्धूतैः (instr. pl. m. — kindled from Pṛthā as the fire-stick) · त्रिभिः (printed पृथारणिसमुद्धूतैखिभिः, read त्रिभिः; instr. pl. m. — by three) · पाण्डववह्निभिः (printed पाण्डववह्िभिः, read पाण्डववह्निभिः; instr. pl. m. — by the Pāṇḍava fires)
 
 **Imagery, sound & craft:** Prasrava-saṃyukta aśraiḥ (14, by tears joined with breast-milk-flow) — nirveda's physiology: milk and tears one liquid; pṛthā-araṇi-samuddhūta (18, kindled from Pṛthā's fire-stick) — sons as sacrificial fires from one mother-stick.
 
@@ -204,7 +204,7 @@ Vaiśampāyana said: when that jubilant arena had somehow settled back to order,
 
 **What happens:** Vaiśampāyana said: arena jubilant that, order back settled somehow when, preceptor his before displayed Bībhatsu, dexterity supreme weapons of his
 
-**Word-by-word:** तस्मिन्प्रमुदिते रङ्गे कथंचित्प्रत्युपस्थिते (Vaiśaṃpāyana said: When that jubilant arena had somehow settled back to order) · दर्शयामास बीभत्सुराचार्यायाख्लाघवम् (Bībhatsu displayed before his preceptor his supreme dexterity in weapons.)
+**Word-by-word:** तस्मिन् (loc. sg. m. — when that) · प्रमुदिते (loc. sg. m. — jubilant) · रङ्गे (loc. sg. m. of रङ्ग — arena) · कथंचित् (indecl. — somehow) · प्रत्युपस्थिते (loc. sg. m. — being settled) · दर्शयामास (perfect 3 sg. caus. of √दृश् — displayed) · बीभत्सुः (nom. sg. m. — Bībhatsu) · आचार्याय (dat. sg. m. of आचार्य — to the preceptor) · अस्त्रलाघवम् (printed अख्लाघवम्, read अस्त्रलाघवम्; acc. sg. n. — dexterity of weapons)
 
 > तस्मिन्प्रमुदिते रङ्गे कथंचित्प्रत्युपस्थिते। दर्शयामास बीभत्सुराचार्यायाख्लाघवम् ॥ १९ ॥
 
@@ -212,7 +212,7 @@ Vaiśampāyana said: when that jubilant arena had somehow settled back to order,
 
 **What happens:** weapon Āgneya with fire conjured he; water with Vāruṇa created he; wind with Vāyavya raised he; clouds rain with Pārjanya summoned he
 
-**Word-by-word:** आग्रेयेनासृजद्धद्धिं वारुणेनासृजत्पयः (With the Āgneya weapon he conjured fire; with the Vāruṇa he created water) · वायव्येनासृजद्धह्वि पार्जन्येनासृजन्द्धनान् (with the Vāyavya he raised the wind; and with the Pārjanya he summoned rain-clouds.)
+**Word-by-word:** आग्नेयेन (instr. sg. m. — with the Āgneya weapon) · असृजत् (imperfect 3 sg. of √सृज् — created) · अग्निम् (printed असृजद्धद्धिं, read अग्निम्; acc. sg. m. of अग्नि — fire) · वारुणेन (instr. sg. m. — with the Vāruṇa weapon) · असृजत् (imperfect 3 sg. of √सृज् — created) · पयः (acc. sg. n. of पयस् — water) · वायव्येन (instr. sg. m. — with the Vāyavya weapon) · असृजत् (printed असृजद्धह्वि, read असृजत्; imperfect 3 sg. of √सृज् — created) · वह्निम् (printed वह्निं; corrupt — object conjured with the Vāyavya weapon, uncertain reading) · पार्जन्येन (instr. sg. m. — with the Pārjanya weapon) · असृजत् (printed असृजन्द्धनान्, read असृजत्; imperfect 3 sg. of √सृज् — created) · घनान् (printed द्धनान्, read घनान्; acc. pl. m. of घन — rain-clouds)
 
 **Imagery, sound & craft:** Kathañcit pratyupasthite (19, somehow settled-back) — order restored by exhaustion, not decree; āgneya-vāruṇa-vāyavya-pārjanya (20) — elemental tetrad conjured in four clauses.
 

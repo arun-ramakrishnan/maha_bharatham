@@ -22,7 +22,7 @@ The counter-conspiracy opens in three moves: the prince burns, the plotters plot
 
 **What happens:** [missing-in-OCR verse; store cell quoted] The frame resumes: Duryodhana looks — lakṣayitvā — at what the brothers have become (Bhīma's strength "more than life," Arjuna's learned arts) and burns (paryatapyata), evil-minded (durmānāḥ).
 
-**Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · प्राणाधिकं भीमसेनं (Bhīmasena, more-than-life) · कृतविद्यं धनञ्जयम् (Dhanañjaya, his arts perfected) · दुर्योधनो लक्षयित्वा (Duryodhana, on observing) · पर्यतप्यत दुर्मनाः (burned in torment, evil-minded)
+**Word-by-word:** वैशम्पायनः (printed वैशंपायन, read वैशम्पायनः; nom. sg. m. — Vaiśampāyana) · उवाच (perfect 3 sg. of √वच् — said) · प्राणाधिकं (acc. sg. m. — dearer than life) · भीमसेनं (acc. sg. m. — Bhīmasena) · कृतविद्यं (acc. sg. m. — whose learning is accomplished) · धनञ्जयम् (acc. sg. m. — Dhanañjaya) · दुर्योधनः (printed दुर्योधनो, read दुर्योधनः; nom. sg. m. — Duryodhana) · लक्षयित्वा (gerund caus. of √लक्ष् — having marked) · पर्यतप्यत (imperfect 3 sg. of परि + √तप् — burned with grief) · दुर्मनाः (nom. sg. m. — evil-minded)
 
 > ततो वैकर्तनः कर्णः शकुनिश्चापि सौबलः। अनेकैरभ्युपायैस्ते जिघांसन्ति स्म पाण्डवान् ॥ २ ॥
 
@@ -30,7 +30,7 @@ The counter-conspiracy opens in three moves: the prince burns, the plotters plot
 
 **What happens:** The kill-verb is explicit: Karṇa (vaihartana, "of Kṛtavīrya's line") and Śakuni Subala's son join the prince, bent (jighāṃsanti sma) on slaying the Pāṇḍavas by many abhyupāyas — stratagems.
 
-**Word-by-word:** ततो वैकर्तनः कर्णः (then Karṇa, of Kṛtavīrya's line) · शकुनिश्चापि सौबलः (and Śakuni, Subala's son) · अनेकैरभ्युपायैस्ते (by many a stratagem they) · जिघांसन्ति स्म पाण्डवान् (were set on slaughtering the Pāṇḍavas)
+**Word-by-word:** ततः (indecl. — then) · वैकर्तनः (nom. sg. m. — son of Kṛtavīrya) · कर्णः (nom. sg. m. — Karṇa) · शकुनिः (nom. sg. m. — Śakuni) · च (indecl. — and) · अपि (indecl. — also) · सौबलः (nom. sg. m. — son of Subala) · अनेकैः (instr. pl. m. — by many) · अभ्युपायैः (instr. pl. m. of अभ्युपाय — stratagems) · ते (nom. pl. m. — they) · जिघांसन्ति (pres. 3 pl. desiderative caus. of √हन् — seek to slay) · स्म (indecl. — did) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas)
 
 > पाण्डवा अपि तत्सर्वं प्रतिचक्गुर्यथाबलम्। उद्भावनमकुर्वन्तो विदुरस्य मते स्थिताः ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The counter-conspiracy opens in three moves: the prince burns, the plotters plot
 
 **What happens:** The Pāṇḍavas' answer is triple: counter all of it (praticakruḥ), each to the measure of their strength; publish nothing (no udāvana — no public exposure); and stand fixed in Vidura's thinking. Defense without denunciation.
 
-**Word-by-word:** पाण्डवा अपि तत्सर्वं (the Pāṇḍavas too, all that) · प्रतिचक्गुर्यथाबलम् (countered, according to their strength) · उद्भावनमकुर्वन्तो (not making a public outcry) · विदुरस्य मते स्थिताः (standing in Vidura's counsel)
+**Word-by-word:** पाण्डवाः (printed पाण्डवा, read पाण्डवाः; nom. pl. m. — the Pāṇḍavas) · अपि (indecl. — also) · तत् (acc. sg. n. — all that) · सर्वम् (acc. sg. n. — all) · प्रतिचक्रुः (printed प्रतिचक्गुः, read प्रतिचक्रुः; perfect 3 pl. of प्रति + √कृ — countered) · यथाबलम् (indecl. — to their strength) · उद्भावनम् (acc. sg. n. — public exposure) · अकुर्वन्तः (nom. pl. m. pres. part. of √कृ — making none) · विदुरस्य (gen. sg. m. — of Vidura) · मते (loc. sg. n. of मति — in the thinking) · स्थिताः (nom. pl. m. — standing firm)
 
 **Imagery, sound & craft:** the verbs are pure politics — लक्षयित्वा (observe), जिघांसन्ति (seek to kill), प्रतिचक्रुः (counter), स्थिताः (stand) — a whole cold war in four verb-forms; the desiderative जिघांसन्ति (2) gives the plotters' intent its grammar before any deed exists.
 
@@ -56,7 +56,7 @@ Before any rite, the city consecrates the eldest Pāṇḍava in talk — at cro
 
 **What happens:** The paurāḥ (citizens) see the brothers as guṇaiḥ samuditān — heaped with virtues — and begin narrating their guṇas in saṃsatsus (assemblies), publicly, continuously (kathayāñcakrire, iterative).
 
-**Word-by-word:** गुणैः समुदितान्दृष्ठा (beholding them, heaped with virtues) · पौराः पाण्डुसुतांस्तदा (the citizens then, the sons of Pāṇḍu) · कथयाञ्चक्रिरे तेषां गुणान्संसत्सु भारत (kept proclaiming their qualities in the assemblies, O Bhārata)
+**Word-by-word:** गुणैः (instr. pl. m. of गुण — with virtues) · समुदितान् (printed समुदितान्दृष्ठा, read समुदितान्; acc. pl. m. — heaped with them) · दृष्ट्वा (gerund of √दृश् — having seen) · पौराः (nom. pl. m. of पौर — the citizens) · पाण्डुसुतान् (acc. pl. m. — Pāṇḍu's sons) · तदा (indecl. — then) · कथयाञ्चक्रिरे (perfect 3 pl. caus. of √कथ् — narrated) · तेषाम् (gen. pl. m. — of them) · गुणान् (acc. pl. m. of गुण — virtues) · संसत्सु (loc. pl. f. of संसद् — in assemblies) · भारत (voc. sg. m. — O Bhārata)
 
 > राज्यप्राप्तिं च संप्राप्तं जयेष्ठं पाण्डुसुतं तदा। कथयन्ति स्म संभूय चत्वरेषु सभासु च ॥ ५ ॥
 
@@ -64,7 +64,7 @@ Before any rite, the city consecrates the eldest Pāṇḍava in talk — at cro
 
 **What happens:** The verdict narrows to one man and one office: the jyeṣṭha (eldest) Pāṇḍu-son is saṃprāpta (arrived) at the attainment of the kingdom — declared in catvaras (crossroads) and sabhās (halls), the two media of public opinion.
 
-**Word-by-word:** राज्यप्राप्तिं च संप्राप्तं (arrived at the attainment of the kingdom) · जयेष्ठं पाण्डुसुतं तदा (the eldest son of Pāṇḍu then) · कथयन्ति स्म संभूय (they kept saying, gathering together) · चत्वरेषु सभासु च (in the crossroads and in the halls)
+**Word-by-word:** राज्यप्राप्तिं (acc. sg. f. — attainment of the kingdom) · च (indecl. — and) · संप्राप्तम् (acc. sg. m. — arrived) · ज्येष्ठं (printed जयेष्ठं, read ज्येष्ठम्; acc. sg. m. of ज्येष्ठ — the eldest) · पाण्डुसुतं (acc. sg. m. — Pāṇḍu's son) · तदा (indecl. — then) · कथयन्ति (pres. 3 pl. caus. of √कथ् — proclaim) · स्म (indecl. — did) · संभूय (gerund of सम् + √भू — having gathered) · चत्वरेषु (loc. pl. n. of चत्वर — in crossroads) · सभासु (loc. pl. f. of सभा — in halls) · च (indecl. — and)
 
 **Imagery, sound & craft:** the iterative verbs (कथयाञ्चक्रिरे, कथयन्ति स्म, 4–5) turn gossip into institutional fact — public opinion rendered as grammar of repetition; the venue-list (संसत्सु → चत्वरेषु सभासु च) moves upward from gossip-spot to state hall.
 
@@ -82,7 +82,7 @@ The crowd's argument is a legal syllogism: two disqualifications, one candidate,
 
 **What happens:** The first disqualification, in the citizens' voice: praṇāśacakṣuḥ — deprived of the eye even of wisdom (a cruelty of phrasing: not merely sightless but wisdom-blind) — Dhṛtarāṣṭra never got the kingdom before; how now?
 
-**Word-by-word:** प्रजञाश्चक्षुरचक्ष्टाद् (from loss of the eye even of wisdom) · धृतराष्ट्रो जनेश्वरः (Dhṛtarāṣṭra, lord of men) · राज्यं न प्राप्तवान्पूर्वं (the kingdom did not get of old) · स कथं नृपतिर्भवेत् (how could he become a king?)
+**Word-by-word:** प्रज्ञाचक्षुः (printed प्रजञाश्चक्षुः, read प्रज्ञाचक्षुः; nom. sg. m. — deprived of the wisdom-eye) · अचक्षुः (printed अचक्ष्टाद्, read अचक्षुः; nom. sg. m. — blind) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · जनेश्वरः (nom. sg. m. — lord of men) · राज्यं (acc. sg. n. of राज्य — the kingdom) · न (indecl. — not) · प्राप्तवान् (nom. sg. m. — obtained) · पूर्वं (indecl. — before) · सः (nom. sg. m. — he) · कथं (indecl. — how) · नृपतिः (nom. sg. m. — a king) · भवेत् (optative 3 sg. of √भू — might be)
 
 > तथा शान्तनवो भीष्मः सत्यसन्धो महाव्रतः। प्रत्याख्याय पुरा राज्यं न स जातु ग्रहीष्यति ॥ ७ ॥
 
@@ -90,7 +90,7 @@ The crowd's argument is a legal syllogism: two disqualifications, one candidate,
 
 **What happens:** The second disqualification closes the only other door: Bhīṣma — satyasandha (true-bound), mahāvrata (of the great vow) — renounced it of old and will never take it; his own virtue seals the succession shut.
 
-**Word-by-word:** तथा शान्तनवो भीष्मः (likewise Bhīṣma, Śantanu's son) · सत्यसन्धो महाव्रतः (true to his bond, of the great vow) · प्रत्याख्याय पुरा राज्यं (having refused of old the kingdom) · न स जातु ग्रहीष्यति (he will never take it)
+**Word-by-word:** तथा (indecl. — likewise) · शान्तनवः (nom. sg. m. — son of Śantanu) · भीष्मः (nom. sg. m. — Bhīṣma) · सत्यसन्धः (printed सत्यसन्धो, read सत्यसन्धः; nom. sg. m. — true-bound) · महाव्रतः (nom. sg. m. — of the great vow) · प्रत्याख्याय (gerund of प्रति + आ + √ख्या — having renounced) · पुरा (indecl. — of old) · राज्यं (acc. sg. n. of राज्य — the kingdom) · न (indecl. — not) · सः (nom. sg. m. — he) · जातु (indecl. — ever) · ग्रहीष्यति (future 3 sg. of √ग्रह् — will take)
 
 > ते वयं पाण्डवज्येष्ठ तरुणं वृद्द्धशीलिनम्। अभिषिजञ्चाम साध्वद्य सत्यकारुण्यवेदिनम् ॥ ८ ॥
 
@@ -98,7 +98,7 @@ The crowd's argument is a legal syllogism: two disqualifications, one candidate,
 
 **What happens:** The conclusion is a collective imperative: abhiṣiñcāma — "let us anoint" — the eldest Pāṇḍava, taruṇa (young) yet vṛddhaśīla (old-in-conduct), knower of truth and compassion; the citizens speak the coronation into being.
 
-**Word-by-word:** ते वयं पाण्डवज्येष्ठ (we then — the eldest of the Pāṇḍavas) · तरुणं वृद्द्धशीलिनम् (young of years, old of conduct) · अभिषिजञ्चाम साध्वद्य (let us consecrate rightly, today) · सत्यकारुण्यवेदिनम् (the knower of truth and of compassion)
+**Word-by-word:** ते (nom. pl. m. — they) · वयं (nom. pl. of अस्मद् — we) · पाण्डवज्येष्ठ (voc. sg. m. — O eldest Pāṇḍava) · तरुणं (acc. sg. m. — young) · वृद्धशीलिनम् (printed वृद्द्धशीलिनम्, read वृद्धशीलिनम्; acc. sg. m. — old in conduct) · अभिषिञ्चाम (printed अभिषिजञ्चाम, read अभिषिञ्चाम; pres. 1 pl. caus. of अभि + √सिञ्च् — let us anoint) · साधु (indecl. — well) · अद्य (indecl. — today) · सत्यकारुण्यवेदिनम् (acc. sg. m. — knower of truth and compassion)
 
 > स हि भीष्मं शान्तनवं धृतराष्ट्रं च धर्मवित्। सपुत्रं विविधैभोगै्योजयिष्यति पूजयन् ॥ ९ ॥
 
@@ -106,7 +106,7 @@ The crowd's argument is a legal syllogism: two disqualifications, one candidate,
 
 **What happens:** The citizens' promissory note: the dharmavit (knower of dharma) will yojayiṣyati — join to honors and comforts — Bhīṣma, Dhṛtarāṣṭra, and his sons: the rival house's own welfare is made the argument for crowning its rival.
 
-**Word-by-word:** स हि भीष्मं शान्तनवं (he indeed — Bhīṣma, Śantanu's son) · धृतराष्ट्रं च धर्मवित् (and Dhṛtarāṣṭra — the dharma-knower) · सपुत्रं विविधैभोगै्योजयिष्यति (with sons, with varied enjoyments he will fit them out) · पूजयन् (honoring)
+**Word-by-word:** सः (nom. sg. m. — he) · हि (indecl. — indeed) · भीष्मं (acc. sg. m. — Bhīṣma) · शान्तनवं (acc. sg. m. — son of Śantanu) · धृतराष्ट्रं (acc. sg. m. — Dhṛtarāṣṭra) · च (indecl. — and) · धर्मवित् (nom. sg. m. — knower of dharma) · सपुत्रं (acc. sg. m. — with his sons) · विविधैः (instr. pl. m. — with manifold) · भोगैः (printed भोगै्योजयिष्यति, read भोगैः; instr. pl. m. of भोग — enjoyments) · योजयिष्यति (future 3 sg. caus. of √युज् — will join to honours) · पूजयन् (nom. sg. m. pres. part. caus. of √पूज् — honouring)
 
 **Imagery, sound & craft:** the syllogism is marked for the ear — न प्राप्तवान् / कथं भवेत् (6), न जातु ग्रहीष्यति (7), अभिषिजञ्चाम (8) — two negatives and one imperative; and the phrase अचक्षुष्टाद् ("from lack of eye," 6) quietly equates blindness with disqualification, the citizen-speech Duryodhana will quote back harder.
 
@@ -124,7 +124,7 @@ The frame resumes; the burn becomes a walk — from the assembly to his father's
 
 **What happens:** Hearing the jalpatām (chatterers) — defined by their devotion to Yudhiṣṭhira — the durmatiḥ prince burns again (paryatapyata), the same verb as 1.152.1: the burn is the block's meter.
 
-**Word-by-word:** तेषां दुर्योधनः श्रुत्वा (of these, Duryodhana having heard) · तानि वाक्यानि जल्पताम् (those words of the talkers) · युधिष्ठिरानुरक्तानां (devoted to Yudhiṣṭhira) · पर्यतप्यत दुर्मतिः (he burned in torment, wicked-minded)
+**Word-by-word:** तेषां (gen. pl. m. — of them) · दुर्योधनः (nom. sg. m. — Duryodhana) · श्रुत्वा (gerund of √श्रु — having heard) · तानि (acc. pl. n. — those) · वाक्यानि (acc. pl. n. of वाक्य — words) · जल्पताम् (gen. pl. m. pres. part. of √जल्प् — of the chatterers) · युधिष्ठिरानुरक्तानाम् (gen. pl. m. — devoted to Yudhiṣṭhira) · पर्यतप्यत (imperfect 3 sg. of परि + √तप् — burned) · दुर्मतिः (nom. sg. m. — evil-minded)
 
 > स तप्यमानो दुष्टात्मा तेषां वाचो न चक्षमे। ईर्ष्यया चापि संतप्तो धृतराष्ट्रमुपागमत् ॥ ११ ॥
 
@@ -132,7 +132,7 @@ The frame resumes; the burn becomes a walk — from the assembly to his father's
 
 **What happens:** [missing-in-OCR verse; store cell quoted] The burn becomes motion: he cannot cakṣame — endure — their words; scorched by īrṣyā (jealousy), he upāgamat — goes straight to — Dhṛtarāṣṭra.
 
-**Word-by-word:** स तप्यमानो दुष्टात्मा (he, burning, evil-souled) · तेषां वाचो न चक्षमे (their words he could not endure) · ईर्ष्यया चापि संतप्तो (with envy also scorched) · धृतराष्ट्रमुपागमत् (he went up to Dhṛtarāṣṭra)
+**Word-by-word:** सः (nom. sg. m. — he) · तप्यमानः (nom. sg. m. pres. part. pass. of √तप् — burning) · दुष्टात्मा (nom. sg. m. — evil-souled) · तेषां (gen. pl. m. — of them) · वाचः (acc. pl. f. of वाच् — words) · न (indecl. — not) · चक्षमे (perfect 3 sg. of √क्षम् — could endure) · ईर्ष्यया (instr. sg. f. of ईर्ष्या — by jealousy) · च (indecl. — and) · अपि (indecl. — also) · संतप्तः (nom. sg. m. — scorched) · धृतराष्ट्रम् (acc. sg. m. — Dhṛtarāṣṭra) · उपागमत् (imperfect 3 sg. of उप + आ + √गम् — went to)
 
 > ततो विरहितं दृष्टा पितरं प्रतिपूज्य सः। पौरानुरागसंतप्तः पश्चादिदमभाषत ॥ १२ ॥
 
@@ -140,7 +140,7 @@ The frame resumes; the burn becomes a walk — from the assembly to his father's
 
 **What happens:** The staging matters: the father is vihita (apart, alone) — no witnesses, no Vidura; the son first performs reverence (pratipūjya), then, scorched by the paurāṇurāga (the citizens' love for another), speaks.
 
-**Word-by-word:** ततो विरहितं दृष्टा (then finding him alone, apart) · पितरं प्रतिपूज्य सः (his father having reverenced) · पौरानुरागसंतप्तः (scorched by the citizens' devotion) · पश्चादिदमभाषत (afterwards spoke this)
+**Word-by-word:** ततः (indecl. — then) · विरहितं (acc. sg. m. — alone) · दृष्ट्वा (gerund of √दृश् — having seen) · पितरं (acc. sg. m. of पितृ — father) · प्रतिपूज्य (gerund of प्रति + √पूज् — having honoured him) · सः (nom. sg. m. — he) · पौरानुरागसंतप्तः (nom. sg. m. — scorched by the citizens' love) · पश्चाद् (indecl. — afterwards) · इदम् (acc. sg. n. — this) · अभाषत (imperfect 3 sg. of √भाष् — spoke)
 
 **Imagery, sound & craft:** the root tap burns through all three verses — पर्यतप्यत, संतप्तो, संतप्तः (10–12) — the son is a fire crossing a corridor; and the sequence reverence-first (प्रतिपूज्य, 12) then accusation is the son's whole political method in miniature.
 
@@ -158,7 +158,7 @@ Duryodhana's speech begins as intelligence briefing — what "they" say, what Bh
 
 **What happens:** The same facts, re-tinted: the citizens' words, praised by the narrator as devotion, become aśivā girāḥ (inauspicious words) of jalpatām (prattlers); "disregarding you and Bhīṣma" — the two disqualifications of 1.152.6–7 now recited as insults.
 
-**Word-by-word:** श्रुता मे जल्पतां तात ("heard by me, O father, of the talkers") · पौराणामशिवा गिरः ("the citizens' inauspicious words") · त्वामनादृत्य भीष्मं च ("disregarding you and Bhīṣma") · पतिमिच्छन्ति पाण्डवम् ("as lord they desire the Pāṇḍava")
+**Word-by-word:** श्रुताः (nom. pl. f. — heard) · मे (gen. sg. of अस्मद् — by me) · जल्पताम् (gen. pl. m. pres. part. of √जल्प् — of the chatterers) · तात (voc. sg. m. — O father) · पौराणाम् (gen. pl. m. of पौर — of the citizens) · अशिवाः (printed अशिवा, read अशिवाः; nom. pl. f. — inauspicious) · गिरः (nom. pl. f. of गिर् — words) · त्वाम् (acc. sg. of त्वद् — you) · अनादृत्य (gerund of अन + आ + √दृ — having disregarded) · भीष्मं (acc. sg. m. — Bhīṣma) · च (indecl. — and) · पतिं (acc. sg. m. of पति — lord) · इच्छन्ति (pres. 3 pl. of √इष् — desire) · पाण्डवम् (acc. sg. m. — the Pāṇḍava)
 
 > मतमेतद्च भीष्मस्य न स राज्यं बुभुक्षति। अस्माकं तु परां पीडां चिकीर्षन्ति पुरे जनाः ॥ १४ ॥
 
@@ -166,7 +166,7 @@ Duryodhana's speech begins as intelligence briefing — what "they" say, what Bh
 
 **What happens:** The inference widens the enemy: Bhīṣma's renunciation (bubhukṣati — he does not hunger for the kingdom) is read as endorsement; and the citizens' praise becomes intent — they cikīrṣanti (seek to inflict) parāṃ pīḍām, supreme suffering, on us.
 
-**Word-by-word:** मतमेतद्च भीष्मस्य ("this is the view also of Bhīṣma") · न स राज्यं बुभुक्षति ("he does not hunger for the kingdom") · अस्माकं तु परां पीडां ("of us, moreover, supreme suffering") · चिकीर्षन्ति पुरे जनाः ("the people in the city seek to inflict")
+**Word-by-word:** मतम् (nom. sg. n. of मत — opinion) · एतत् (printed मतमेतद्च, read एतत्; nom. sg. n. — this) · च (indecl. — and) · भीष्मस्य (gen. sg. m. — of Bhīṣma) · न (indecl. — not) · सः (nom. sg. m. — he) · राज्यं (acc. sg. n. of राज्य — the kingdom) · बुभुक्षति (pres. 3 sg. desiderative of √भुज् — hungers for) · अस्माकं (gen. pl. of अस्मद् — for us) · तु (indecl. — but) · परां (acc. sg. f. — supreme) · पीडां (acc. sg. f. of पीडा — suffering) · चिकीर्षन्ति (pres. 3 pl. desiderative caus. of √कृ — seek to inflict) · पुरे (loc. sg. n. of पुर — in the city) · जनाः (nom. pl. m. of जन — the people)
 
 **Imagery, sound & craft:** the speech weaponizes the narrator's own lexicon: the citizens' praise (guṇān kathayāñcakrire, 4) returns as jalpatām aśivā girāḥ (13) — same speech, opposite sign; the desidarative verbs बुभुक्षति and चिकीर्षन्ति (14) make intention itself the crime.
 
@@ -184,7 +184,7 @@ The heart of the petition: the blindness grievance, then dynastic arithmetic —
 
 **What happens:** [store cell duplicates 1.152.11's Sanskrit — KM slice-boundary duplicate; the EN renders the true grievance verse] The grievance is historical, not current: Pāṇḍu got the kingdom by his own virtues; you, through the flaw of blindness, failed to obtain what was yours. The insult is installed at the root of the dynasty's story.
 
-**Word-by-word:** [store SK duplicates v11: स तप्यमानो दुष्टात्मा (he, burning, evil-souled) · तेषां वाचो न चक्षमे (their words he could not endure) · ईर्ष्यया चापि संतप्तो (scorched with envy) · धृतराष्ट्रमुपागमत् (he went to Dhṛtarāṣṭra)] — EN's grievance ("Pāṇḍu received the kingdom by his own virtues; you, through the flaw of blindness, failed to obtain yours") has no separate Sanskrit cell in the store.
+**Word-by-word:** (English-only verse; the store Sanskrit cell duplicates verse 11 of this file — no per-word Devanāgarī gloss possible, and none is invented.)
 
 > स एष पाण्डोर्दायाद्यं यदि प्राप्नोति पाण्डवः। तस्य पुत्रो ध्रुवं प्राप्तस्तस्य तस्यापि चापरः ॥ १६ ॥
 
@@ -192,7 +192,7 @@ The heart of the petition: the blindness grievance, then dynastic arithmetic —
 
 **What happens:** The arithmetic of permanence: dāyādya (inheritance) is generational — if the Pāṇḍava gets it, his son gets it dhruvam (surely), then his son's son; the crown is imagined as an infinite Pāṇḍava series.
 
-**Word-by-word:** स एष पाण्डोर्दायाद्यं ("this, the inheritance of Pāṇḍu,") · यदि प्राप्नोति पाण्डवः ("if the Pāṇḍava obtains it,") · तस्य पुत्रो ध्रुवं प्राप्तस्तस्य ("his son surely obtains it, then his") · तस्य तस्यापि चापरः ("of his, of his too — and yet another")
+**Word-by-word:** सः (nom. sg. m. — he) · एषः (nom. sg. m. — this) · पाण्डोः (gen. sg. m. of पाण्डु — of Pāṇḍu) · दायाद्यं (acc. sg. n. of दायाद्य — inheritance right) · यदि (indecl. — if) · प्राप्नोति (pres. 3 sg. of प्र + √आप् — obtains) · पाण्डवः (nom. sg. m. — the Pāṇḍava) · तस्य (gen. sg. m. — his) · पुत्रः (nom. sg. m. of पुत्र — son) · ध्रुवं (indecl. — surely) · प्राप्तः (nom. sg. m. — will have obtained it) · तस्य (gen. sg. m. — his) · तस्य (gen. sg. m. — his) · अपि (indecl. — also) · च (indecl. — and) · अपरः (nom. sg. m. — the next)
 
 > ते वयं राजवंशेन हीनाः सह सुतैरपि। अवज्ञाता भविष्यामो लोकस्य जगतीपते ॥ १७ ॥
 
@@ -200,7 +200,7 @@ The heart of the petition: the blindness grievance, then dynastic arithmetic —
 
 **What happens:** The counter-future: hīnāḥ — cut off from the rājavaṃśa (royal line) — with our sons, we shall be avajñātā (held in naught) by the world; exile is imagined not as loss of land but of regard.
 
-**Word-by-word:** ते वयं राजवंशेन हीनाः ("we then, deprived of the royal line,") · सह सुतैरपि ("together with our sons,") · अवज्ञाता भविष्यामो ("we shall become the disregarded,") · लोकस्य जगतीपते ("of the world, O lord of the earth")
+**Word-by-word:** ते (nom. pl. m. — they) · वयं (nom. pl. of अस्मद् — we) · राजवंशेन (instr. sg. m. — from the royal line) · हीनाः (nom. pl. m. — cut off) · सह (indecl. — with) · सुतैः (instr. pl. m. of सुत — with sons) · अपि (indecl. — also) · अवज्ञाताः (printed अवज्ञाता, read अवज्ञाताः; nom. pl. m. — held in naught) · भविष्यामः (future 1 pl. of √भू — we shall be) · लोकस्य (gen. sg. m. of लोक — by the world) · जगतीपते (voc. sg. m. of जगतीपति — O lord of the earth)
 
 > सततं निरयं प्राप्ताः परपिण्डोपजीविनः। न भवेम यथा राजंस्तथा नीतिर्विधीयताम् ॥ १८ ॥
 
@@ -208,7 +208,7 @@ The heart of the petition: the blindness grievance, then dynastic arithmetic —
 
 **What happens:** The demand is one word — nītiḥ vidhīyatām, "let policy be devised" — against the fate-image: niraya (wretched downfall) forever, parapiṇḍopajīvinaḥ, living on the rice-balls of another — the beggar's dread as dynasty's future.
 
-**Word-by-word:** सततं निरयं प्राप्ताः ("forever, into wretchedness fallen,") · परपिण्डोपजीविनः ("living on another's scraps,") · न भवेम यथा राजं ("let us not so be, O king,") · तथा नीतिर्विधीयताम् ("in such wise let policy be devised")
+**Word-by-word:** सततं (indecl. — continually) · निरयं (acc. sg. m. of निरय — downfall) · प्राप्ताः (nom. pl. m. — fallen into) · परपिण्डोपजीविनः (nom. pl. m. — living on another's rice-balls) · न (indecl. — not) · भवेम (optative 1 pl. of √भू — may we not be) · यथा (indecl. — that) · राजन् (voc. sg. m. — O king) · तथा (indecl. — so) · नीतिः (nom. sg. f. of नीति — policy) · विधीयताम् (imperative 3 sg. pass. caus. of वि + √धा — let be devised)
 
 > यदि त्वं हि पुरा राजन्निदं राज्यमवाप्तवान्। ध्रुवं प्राप्स्याम च वयं राज्यमप्यवशे जने ॥ १९ ॥
 
@@ -216,7 +216,7 @@ The heart of the petition: the blindness grievance, then dynastic arithmetic —
 
 **What happens:** The petition's closing syllogism: had you gotten the kingdom then, we should have secured it now — even with the people unswayed; the son blames his father's loss for the family's exposure, converting sympathy into instruction.
 
-**Word-by-word:** यदि त्वं हि पुरा राजन्निदं राज्यमवाप्तवान् ("if you indeed, O king, of old this kingdom had obtained,") · ध्रुवं प्राप्स्याम च वयं ("surely we should obtain,") · राज्यमप्यवशे जने ("the kingdom too, though the people be unsubdued")
+**Word-by-word:** यदि (indecl. — if) · त्वं (nom. sg. of त्वद् — you) · हि (indecl. — indeed) · पुरा (indecl. — long ago) · राजन् (voc. sg. m. — O king) · इदं (acc. sg. n. — this) · राज्यम् (acc. sg. n. of राज्य — kingdom) · अवाप्तवान् (nom. sg. m. — had obtained) · ध्रुवं (indecl. — surely) · प्राप्स्याम (printed प्राप्स्याम, read प्राप्स्यामः; future 1 pl. of प्र + √आप् — we shall obtain) · च (indecl. — and) · वयम् (nom. pl. of अस्मद् — we) · राज्यम् (acc. sg. n. of राज्य — the kingdom) · अपि (indecl. — even) · अवशे (loc. sg. m. — in the unswayed) · जने (loc. sg. m. of जन — people)
 
 **Imagery, sound & craft:** the speech descends the social ladder in its images — king (16), lineage (17), beggar at another's door (18) — its three futures graded by fear; and the pronoun-arithmetic is the engine: तस्य पुत्रो… तस्य तस्यापि चापरः (16), a dynasty counted in his-his-his while we sits uncounted.
 
@@ -234,7 +234,7 @@ The answer is deferred by exactly one verse — and that deferral is the scene's
 
 **What happens:** The king hears his son's words (īdṛśam, "such as these") and ponders — saṃcintya — one muhūrta (a moment, ~48 minutes of royal silence compressed to a particle) before answering; the hesitation is the confession.
 
-**Word-by-word:** धृतराष्ट्रस्तु पुत्रस्य (Dhṛtarāṣṭra, of his son) · श्रुत्वा वचनमीद्टशम् (having heard such words) · मुहूर्तमिव संचिन्त्य (for a moment, as it were, having pondered) · दुर्योधनमथाब्रवीत् (then to Duryodhana he said)
+**Word-by-word:** धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · तु (indecl. — but) · पुत्रस्य (gen. sg. m. of पुत्र — of his son) · श्रुत्वा (gerund of √श्रु — having heard) · वचनम् (acc. sg. n. of वचन — words) · ईदृशम् (printed वचनमीद्टशम्, read ईदृशम्; acc. sg. n. — such) · मुहूर्तम् (acc. sg. m. of मुहूर्त — a moment) · इव (indecl. — as it were) · संचिन्त्य (gerund of सम् + √चिन्त् — having pondered) · दुर्योधनम् (acc. sg. m. — Duryodhana) · अथ (indecl. — then) · अब्रवीत् (imperfect 3 sg. of आ + √ब्रू — spoke)
 
 **Imagery, sound & craft:** the whole verse is a pause rendered as grammar — मुहूर्तमिव संचिन्त्य (20), the optative of hesitation (iva, "as it were") — one breath between petition and reply, and the narrator makes sure we count it.
 

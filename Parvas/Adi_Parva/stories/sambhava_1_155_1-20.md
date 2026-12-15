@@ -26,7 +26,7 @@ Duryodhana's plan for the population is executed quietly: subjects won over by w
 
 **What happens:** Duryodhana and his brothers win over all the subjects with gifts—except Yuyutsu, pointedly excluded.
 
-**Word-by-word:** ततः दुर्योधनः राजा (then Duryodhana the prince) · सर्वाः तु प्रकृतीः (all the subjects indeed) · शनैः (gradually) · अर्थमानप्रदानाभ्याम् (by gifts of artha, wealth, and māna, honor) · संजहार (won over, gathered in) · सहानुजः (with his younger brothers) · युयुत्सुम् अपनीय एकम् (setting aside one, Yuyutsu) · धार्तराष्ट्रम् सहोदरम् (the brother of Dhṛtarāṣṭra's begetting)
+**Word-by-word:** ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · राजा (nom. sg. m. of राजन् — the prince) · सर्वाः (acc. pl. f. of सर्व — all) · तु (indecl. — indeed) · प्रकृतीः (acc. pl. f. of प्रकृति — the subjects) · शनैः (indecl. — gradually) · अर्थमानप्रदानाभ्याम् (instr. du. n. — by gifts of wealth and honour) · सञ्जहार (perf. 3 sg. of सम् + √हृ — he won over, gathered in) · सहानुजः (nom. sg. m. — together with his younger brothers) · युयुत्सुम् (acc. sg. m. — Yuyutsu) · अपनीय (gerund of अप + √नी — having set aside) · एकम् (acc. sg. m. of एक — only, the one excluded) · धार्तराष्ट्रम् (acc. sg. m. — son of Dhṛtarāṣṭra) · सहोदरम् (acc. sg. m. — his own brother)
 
 **Imagery, sound & craft:** The exclusion clause does the characterization: one brother omitted from the buyout because he alone cannot be bought—or trusted (1.155.1).
 
@@ -40,7 +40,7 @@ Duryodhana's plan for the population is executed quietly: subjects won over by w
 
 **What happens:** Certain skilled ministers, at Dhṛtarāṣṭra's prompting, begin praising delightful Vāraṇāvata.
 
-**Word-by-word:** धृतराष्ट्रप्रेरिताः तु (prompted by Dhṛtarāṣṭra — store's form) · केचित् कुशलमन्त्रिणः (some skillful ministers) · कथयाञ्चक्रिरे (began to tell) · रम्यम् नगरम् वारणावतम् (the delightful city Vāraṇāvata)
+**Word-by-word:** धृतराष्ट्रप्रेरिताः (printed धृतराष्ट्रप्रुक्ताः, read धृतराष्ट्रप्रेरिताः; pp. nom. pl. m. causative of प्र + √ईर् — prompted by Dhṛtarāṣṭra) · तु (indecl. — indeed) · केचित् (nom. pl. m. of किम् — certain ones) · कुशलमन्त्रिणः (nom. pl. m. — skillful ministers) · कथयाञ्चक्रिरे (perf. 3 pl. causative of √कथ् — they began to tell) · रम्यम् (acc. sg. n. — delightful) · नगरम् (acc. sg. n. of नगर — city) · वारणावतम् (acc. sg. n. — Vāraṇāvata)
 
 **Imagery, sound & craft:** *Ke cit*, "certain ones"—the anonymous chorus, an astroturf campaign with a royal prompter (1.155.2).
 
@@ -54,7 +54,7 @@ Duryodhana's plan for the population is executed quietly: subjects won over by w
 
 **What happens:** The ministers' refrain: Paśupati's grand, most-enchanting-on-earth festival is now at hand in Vāraṇāvata.
 
-**Word-by-word:** अयम् समाजः (this festival-assembly) · सुमहान् (very grand) · रमणीयतमो भुवि (most delightful on earth) · उपस्थितः (has come at hand) · पशुपतेः (of Paśupati, the Lord of Beasts, Śiva) · नगरे वारणावते (in the city Vāraṇāvata)
+**Word-by-word:** अयम् (nom. sg. m. of इदम् — this) · समाजः (nom. sg. m. of समाज — festival, assembly) · सुमहान् (nom. sg. m. — very grand) · रमणीयतमः (nom. sg. m. — most delightful) · भुवि (loc. sg. f. of भू — on earth) · उपस्थितः (pp. nom. sg. m. of उप + √स्था — now at hand) · पशुपतेः (gen. sg. m. — of Paśupati) · नगरे (loc. sg. n. of नगर — in the city) · वारणावते (loc. sg. n. — in Vāraṇāvata)
 
 **Imagery, sound & craft:** A god's festival as bait—*upa-sthitaḥ*, arrived within reach—the sacred calendar weaponized into an itinerary (1.155.3).
 
@@ -68,7 +68,7 @@ Duryodhana's plan for the population is executed quietly: subjects won over by w
 
 **What happens:** The praise completes—jewel-strewn, holy, charming—and the verse discloses the source: tales spun at Dhṛtarāṣṭra's word.
 
-**Word-by-word:** सर्वरत्नसमाकीर्णे (strewn with all jewels — store's form) · पुण्यदेशे (in the holy land) · मनोरमे (charming to the mind) · इत्येवम् (thus indeed) · धृतराष्ट्रस्य वचनात् (at Dhṛtarāṣṭra's word) · अयञ्चक्रिरे कथाः (they spun the tales — store's form)
+**Word-by-word:** सर्वरत्नसमाकीर्णे (printed सर्वरन्रसमाकीर्णे, read सर्वरत्नसमाकीर्णे; loc. sg. m. — strewn with every kind of jewel) · पुण्यदेशे (loc. sg. m. of पुण्यदेश — in a sacred region) · मनोरमे (loc. sg. m. — charming to the mind) · इति (indecl. — thus) · एवम् (indecl. — in this way) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · वचनात् (abl. sg. n. of वचन — at his word) · अचक्रिरे (printed अयक्रिरे, read अचक्रिरे; perf. 3 pl. of √कृ — they spun, made) · कथाः (acc. pl. f. of कथा — tales)
 
 **Imagery, sound & craft:** *Vacanāc*, "from the word"—the propaganda's pedigree printed at the end of the couplet like a colophon (1.155.4).
 
@@ -86,7 +86,7 @@ The repetition works: the Pāṇḍu-sons' minds bend toward going (1.155.5). Th
 
 **What happens:** Under repeated praise, the Pāṇḍu-sons' minds incline toward going to Vāraṇāvata.
 
-**Word-by-word:** कथ्यमाने तथा रम्ये (thus being told of, delightful) · नगरे वारणावते (the city Vāraṇāvata) · गमने (in going) · पाण्डुपुत्राणाम् (of the sons of Pāṇḍu) · जज्ञे तत्र मतिः नृप (their mind turned toward it, O king — store's मतिर्नूप of matis nṛpa)
+**Word-by-word:** कथ्यमाने (pres. part. loc. sg. n. pass. of √कथ् — as it was being told) · तथा (indecl. — thus) · रम्ये (loc. sg. n. — delightful) · नगरे (loc. sg. n. of नगर — in the city) · वारणावते (loc. sg. n. — Vāraṇāvata) · गमने (loc. sg. n. of गमन — in going there) · पाण्डुपुत्राणाम् (gen. pl. m. — of the sons of Pāṇḍu) · जज्ञे (perf. 3 sg. of √जन् — arose, was born) · तत्र (indecl. — there) · मतिः (nom. sg. f. of मति — the inclination of mind) · नृप (printed नूप, read नृप; voc. sg. m. of नृप — O king)
 
 **Imagery, sound & craft:** *Jajñe*, the mind's quiet birth-toward—the persuasion takes root without a single direct request (1.155.5).
 
@@ -100,7 +100,7 @@ The repetition works: the Pāṇḍu-sons' minds bend toward going (1.155.5). Th
 
 **What happens:** Judging their curiosity born, the son of Ambikā—Dhṛtarāṣṭra—approaches the Pāṇḍavas and speaks.
 
-**Word-by-word:** यदा तद् अमन्यत नृपो (when the king judged — store's form त्वमन्यत) · जातकौतूहलाः इति (that curiosity was born in them) · उवाच एतान् एत्य (having approached these, he spoke) · तदा पाण्डवान् अम्बिकासुतः (then to the Pāṇḍavas, the son of Ambikā)
+**Word-by-word:** यदा (indecl. — when) · तु (printed त्वमन्यत, read तु; indecl. — indeed) · अमन्यत (printed त्वमन्यत, read अमन्यत; imperfect 3 sg. of √मन् — he judged) · नृपः (nom. sg. m. — the king) · जातकौतूहलाः (nom. pl. m. — their curiosity awakened) · इति (indecl. — that) · उवाच (perf. 3 sg. of √वच् — he spoke) · एतान् (acc. pl. m. of एतद् — to these) · एत्य (gerund of ए + √इ — having approached) · तदा (indecl. — then) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · अम्बिकासुतः (nom. sg. m. — the son of Ambikā)
 
 **Imagery, sound & craft:** *Jāta-kautūhala*, "curiosity born"—a birth the king has midwifed through his ministers (1.155.6).
 
@@ -114,7 +114,7 @@ The repetition works: the Pāṇḍu-sons' minds bend toward going (1.155.5). Th
 
 **What happens:** The king's opening recital: you have studied all the scriptures here in full, and the weapon-sciences from Droṇa and from Gautama Śaradvat.
 
-**Word-by-word:** अधीतानि च शास्त्राणि (the śāstras have been studied) · युष्माभिः इह कृत्स्नशः (by you here, completely) · अयुध्यानि च तथा (and the weapon-sciences — store's असत्राणि) · द्रोणात् द्रौतमाच्च शरद्वतः (from Droṇa and from Gautama Śaradvat — store's forms)
+**Word-by-word:** अधीतानि (pp. nom. pl. n. of अधि + √इ — studied) · च (indecl. — and) · शास्त्राणि (printed शास्राणि, read शास्त्राणि; nom. pl. n. of शास्त्र — the scriptures) · युष्माभिः (instr. pl. of युष्मद् — by you) · इह (indecl. — here) · कृत्स्नशः (printed कृत्त्रशः, read कृत्स्नशः; indecl. — in their entirety) · अस्त्राणि (printed असत्राणि, read अस्त्राणि; nom. pl. n. of अस्त्र — the weapon-sciences) · च (indecl. — and) · तथा (indecl. — likewise) · द्रोणात् (abl. sg. m. — from Droṇa) · गौतमात् (printed द्रौतमात्, read गौतमात्; abl. sg. m. — from Gautama) · च (indecl. — and) · शरद्वतः (printed शरद्धतः, read शरद्वतः; gen. sg. m. of शरद्वत् — son of Śaradvat)
 
 **Imagery, sound & craft:** An education audit recited like a diploma: teachers named, curricula totaled (1.155.7).
 
@@ -128,7 +128,7 @@ The repetition works: the Pāṇḍu-sons' minds bend toward going (1.155.5). Th
 
 **What happens:** The frame completes: you are kṛta-kṛtya, experts in all knowledges; so, dear sons, I ever ponder the kingdom's protection, governance, and welfare.
 
-**Word-by-word:** कृतकृत्याः भवन्तस्तु (you, having your tasks fulfilled) · सर्वविद्याविशारदाः (skilled in every vidyā, branch of knowledge) · सोऽहमेवम् गते ताताः (things being thus, dear sons) · चिन्तयामि समन्ततः (I ponder from every side) · रक्षणे व्यवहारे च (in protection and in governance) · राज्यस्य सततम् हिते (and the constant welfare of the kingdom)
+**Word-by-word:** कृतकृत्याः (nom. pl. m. — having fulfilled your training) · भवन्तः (nom. pl. m. of भवत् — you) · तु (indecl. — indeed) · सर्वविद्याविशारदाः (nom. pl. m. — accomplished in all branches of knowledge) · सः (nom. sg. m. of तद् — therefore) · अहम् (nom. sg. of अस्मद् — I) · एवम् (indecl. — thus) · गते (loc. sg. n. pp. of √गम् — matters standing thus) · ताताः (voc. pl. m. of तात — O dear sons) · चिन्तयामि (pres. 1 sg. causative of √चिन्त् — I ponder) · समन्ततः (indecl. — from every side) · रक्षणे (loc. sg. n. of रक्षण — in protection) · व्यवहारे (loc. sg. m. of व्यवहार — in governance) · च (indecl. — and) · राज्यस्य (gen. sg. n. of राज्य — of the kingdom) · सततम् (indecl. — constantly) · हिते (loc. sg. n. of हित — in welfare)
 
 **Imagery, sound & craft:** Tri-pāda cell in the store—two pādas of praise for one pāda of purpose: the compliment carries the counsel (1.155.8).
 
@@ -146,7 +146,7 @@ The invitation proper repeats the ministers' chorus as the king's own ("my men t
 
 **What happens:** The king relays the chorus as hearsay: my men keep telling me Vāraṇāvata is the world's most delightful city.
 
-**Word-by-word:** मम एते पुरुषाः नित्यम् (these men of mine, ever) · कथयन्ति पुनःपुनः (tell again and again) · रमणीयतमम् लोके (most delightful in the world) · नगरम् वारणावतम् (the city Vāraṇāvata)
+**Word-by-word:** मम (gen. sg. of अस्मद् — of mine) · एते (nom. pl. m. of एतद् — these) · पुरुषाः (nom. pl. m. of पुरुष — men) · नित्यम् (indecl. — constantly) · कथयन्ति (pres. 3 pl. causative of √कथ् — tell) · पुनः (indecl. — again) · पुनः (indecl. — again) · रमणीयतमम् (acc. sg. n. — most delightful) · लोके (loc. sg. m. of लोक — in the world) · नगरम् (acc. sg. n. of नगर — the city) · वारणावतम् (acc. sg. n. — Vāraṇāvata)
 
 **Imagery, sound & craft:** *Punaḥpunaḥ*—the very repetition that worked on the princes is reenacted in the king's mouth, hearsay laundering authorship (1.155.9).
 
@@ -160,7 +160,7 @@ The invitation proper repeats the ministers' chorus as the king's own ("my men t
 
 **What happens:** The invitation: if you approve the festival, go with your troops and kinsmen and sport there like the immortals.
 
-**Word-by-word:** ते ताताः (therefore, dear sons) · यदि मन्यध्वम् उत्सवम् (if you approve the festival) · वारणावते (at Vāraṇāvata) · सगणाः सान्वयाश्चैव (with your gaṇa-troops and anvaya-kinsmen) · विहरध्वम् यथाऽमराः (sport as the immortals do)
+**Word-by-word:** ते (nom. pl. m. of तद् — you) · ताताः (voc. pl. m. of तात — O dear sons) · यदि (indecl. — if) · मन्यध्वम् (imper. 2 pl. of √मन् — you approve, think well) · उत्सवम् (acc. sg. m. of उत्सव — the festival) · वारणावते (loc. sg. n. — at Vāraṇāvata) · सगणाः (nom. pl. m. — with your troops) · सान्वयाः (nom. pl. m. — with your kinsmen) · च (indecl. — and) · एव (indecl. — indeed) · विहरध्वम् (imper. 2 pl. of वि + √हृ — sport, enjoy yourselves) · यथा (indecl. — as) · अमराः (nom. pl. m. — the immortals)
 
 **Imagery, sound & craft:** *Yathāmarāḥ*, "as the gods"—the phrase Pāṇḍu's own wandering once wore; divine likeness offered at a Śiva festival (1.155.10).
 
@@ -174,7 +174,7 @@ The invitation proper repeats the ministers' chorus as the king's own ("my men t
 
 **What happens:** The spending instruction: give jewels freely, everywhere, to Brahmins and bards—be radiant as gods.
 
-**Word-by-word:** ब्राह्मणेभ्यश्च रत्नानि (jewels to the Brahmins) · गायनेभ्यश्च सर्वशः (and to the singers on every side) · प्रयच्छध्वम् यथाकामम् (give as you desire) · देवा इव सुवर्चसः (like gods of bright splendor)
+**Word-by-word:** ब्राह्मणेभ्यः (dat. pl. m. of ब्राह्मण — upon the Brahmins) · च (indecl. — and) · रत्नानि (acc. pl. n. of रत्न — jewels) · गायनेभ्यः (dat. pl. m. of गायन — upon the singers) · च (indecl. — and) · सर्वशः (indecl. — on every side, freely) · प्रयच्छध्वम् (imper. 2 pl. of प्र + √यम् — bestow) · यथाकामम् (indecl. — as you desire) · देवाः (nom. pl. m. of देव — gods) · इव (indecl. — like) · सुवर्चसः (nom. pl. m. — radiant, bright-splendoured)
 
 **Imagery, sound & craft:** Generosity scripted to the ounce—*yathākāmam*, "as you wish," from the man who has chosen everything (1.155.11).
 
@@ -188,7 +188,7 @@ The invitation proper repeats the ministers' chorus as the king's own ("my men t
 
 **What happens:** The promise of return: sport a while, taste supreme joy, and come back happy to Hāstinapura.
 
-**Word-by-word:** कंचित्कालम् विहृत्य एवम् (having sported for some time thus) · अनुभूय पराम् मुदम् (having experienced supreme joy) · इदम् वै हास्तिनपुरम् (to this Hāstinapura indeed) · सुखिनः पुनरेष्यथ (you shall return happy)
+**Word-by-word:** कञ्चित् (acc. sg. m. of किम् — some) · कालम् (acc. sg. m. of काल — time) · विहृत्य (gerund of वि + √हृ — having sported) · एवम् (indecl. — thus) · अनुभूय (gerund of अनु + √भू — having experienced) · पराम् (acc. sg. f. of पर — supreme) · मुदम् (acc. sg. f. of मुद् — delight) · इदम् (acc. sg. n. of इदम् — this) · वै (indecl. — indeed) · हास्तिनपुरम् (acc. sg. n. — Hāstinapura) · सुखिनः (nom. pl. m. — happy) · पुनः (indecl. — again) · एष्यथ (fut. 2 pl. of √इ — you shall return)
 
 **Imagery, sound & craft:** *Kiñcit kālam*—"for a while"—the same temporal anesthesia as the hope-chain (1.153.110): a duration no one measures (1.155.12).
 
@@ -202,7 +202,7 @@ The invitation proper repeats the ministers' chorus as the king's own ("my men t
 
 **What happens:** The final instruction: dwell there devoted to protection; no ill-sign, no disgrace will come to you there, O scorchers of foes.
 
-**Word-by-word:** निवसध्वम् च तत्रैव (and dwell right there) · संरक्षणपरायणाः (wholly devoted to protection) · वैलक्षण्यम् न वै तत्र (no ill-sign, no disgrace there indeed) · भविष्यति परन्तपाः (will befall, O scorchers of foes)
+**Word-by-word:** निवसध्वम् (imper. 2 pl. of नि + √वस् — dwell) · च (indecl. — and) · तत्र (indecl. — there) · एव (indecl. — indeed) · संरक्षणपरायणाः (nom. pl. m. — devoted to protecting) · वैलक्षण्यम् (nom. sg. n. — cause for distress, ill-sign) · न (indecl. — not) · वै (indecl. — surely) · तत्र (indecl. — there) · भविष्यति (fut. 3 sg. of √भू — will there be) · परन्तपाः (voc. pl. m. of परन्तप — O scorchers of foes)
 
 **Imagery, sound & craft:** *Vai-lakṣaṇya*, the ill-sign—ironic benediction from the man arranging one; the vocative *parantapāḥ*, scorchers of foes, warming its literal sense (1.155.13).
 
@@ -220,7 +220,7 @@ Yudhiṣṭhira's acceptance is clear-sighted surrender: he understands the king
 
 **What happens:** Yudhiṣṭhira—knowing the king's intent and his own ally-lessness—answers, "So be it."
 
-**Word-by-word:** धृतराष्ट्रस्य तम् कामम् (that intent of Dhṛtarāṣṭra) · अनुबुध्य युधिष्ठिरः (having understood, Yudhiṣṭhira) · आत्मनश्च असहायत्वम् (and his own helplessness) · तथा इति प्रत्युवाच तम् (replied to him, "so it is")
+**Word-by-word:** धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · तम् (acc. sg. m. of तद् — that) · कामम् (acc. sg. m. of काम — intent) · अनुबुध्य (gerund of अनु + √बुध् — having understood) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · आत्मनः (gen. sg. m. of आत्मन् — his own) · च (indecl. — and) · असहायत्वम् (acc. sg. n. — lack of allies) · तथा (indecl. — so) · इति (indecl. — thus) · प्रत्युवाच (perf. 3 sg. of प्रति + √वच् — he replied) · तम् (acc. sg. m. of तद् — to him)
 
 **Imagery, sound & craft:** *Tathā iti*—the emptiest assent in the epic, spoken by the man who sees most: agreement as information, not illusion (1.155.14).
 
@@ -234,7 +234,7 @@ Yudhiṣṭhira's acceptance is clear-sighted surrender: he understands the king
 
 **What happens:** The farewell rounds begin: Bhīṣma, Vidura the great-minded, Droṇa, Bāhlika, Somadatta.
 
-**Word-by-word:** ततः भीष्मम् शान्तनवम् (then to Bhīṣma the Śantanava) · विदुरम् च महामतिम् (and Vidura the great-minded) · द्रोणम् च बाह्लिकम् चैव (and Droṇa and Bāhlika) · सोमदत्तम् च कौरवम् (and Somadatta the Kaurava)
+**Word-by-word:** ततः (indecl. — then, to) · भीष्मम् (acc. sg. m. — Bhīṣma) · शान्तनवम् (acc. sg. m. — son of Śantanu) · विदुरम् (acc. sg. m. — Vidura) · च (indecl. — and) · महामतिम् (acc. sg. m. — the great-minded) · द्रोणम् (acc. sg. m. — Droṇa) · च (indecl. — and) · बाह्लिकम् (acc. sg. m. — Bāhlika) · च (indecl. — and) · एव (indecl. — indeed) · सोमदत्तम् (acc. sg. m. — Somadatta) · च (indecl. — and) · कौरवम् (acc. sg. m. — the Kaurava)
 
 **Imagery, sound & craft:** A roster read like an inheritance—five elders in genitive, the departure already feeling posthumous (1.155.15).
 
@@ -248,7 +248,7 @@ Yudhiṣṭhira's acceptance is clear-sighted surrender: he understands the king
 
 **What happens:** The rounds continue: Kṛpa, the preceptor's son Aśvatthāman, Bhūriśravas, other honored ones, ministers, and Brahmins rich in austerity.
 
-**Word-by-word:** कृपम् आचार्यपुत्रम् च (Kṛpa and the ācārya's son, Aśvatthāman) · भूरिश्रवसम् एव च (and Bhūriśravas too) · मान्यान् अन्यान् अमात्यांश्च (other honored ones and ministers) · ब्राह्मणांश्च तपोधनान् (and Brahmins, their wealth being tapas)
+**Word-by-word:** कृपम् (acc. sg. m. — Kṛpa) · आचार्यपुत्रम् (acc. sg. m. — the preceptor's son) · च (indecl. — and) · भूरिश्रवसम् (acc. sg. m. — Bhūriśravas) · एव (indecl. — indeed) · च (indecl. — and) · मान्यान् (acc. pl. m. of मान्य — other honoured elders) · अन्यान् (acc. pl. m. of अन्य — other) · अमात्यान् (acc. pl. m. of अमात्य — ministers) · च (indecl. — and) · ब्राह्मणान् (acc. pl. m. of ब्राह्मण — Brahmins) · च (indecl. — and) · तपोधनान् (acc. pl. m. — whose wealth is austerity)
 
 **Imagery, sound & craft:** *Tapo-dhanān*, "their wealth is austerity"—a coinage in which the elder class's whole economy is named (1.155.16).
 
@@ -262,7 +262,7 @@ Yudhiṣṭhira's acceptance is clear-sighted surrender: he understands the king
 
 **What happens:** Priests, citizens, illustrious Gāndhārī; the feet of all the mothers and Vidura's wives touched—then Yudhiṣṭhira speaks softly, downcast.
 
-**Word-by-word:** पुरोहितान् च पौरान् च (the purohita-priests and the townsfolk) · गान्धारीम् च यशस्विनीम् (and the illustrious Gāndhārī) · सर्वाः मातृः उपस्पृष्ठाः (all the mothers having been approached at the feet — store's form) · विदुरस्य च योषितः (and Vidura's wives) · युधिष्ठिरः शनैः दीनः (Yudhiṣṭhira, softly, dejected) · उवाच इदम् वचः तदा (spoke this word then)
+**Word-by-word:** पुरोहितान् (acc. pl. m. of पुरोहित — the royal priests) · च (indecl. — and) · पौरान् (acc. pl. m. of पौर — the citizens) · च (indecl. — and) · गान्धारीम् (acc. sg. f. — Gāndhārī) · च (indecl. — and) · यशस्विनीम् (acc. sg. f. — the illustrious) · सर्वाः (acc. pl. f. of सर्व — all) · मातृः (printed मातृरुपस्पृष्ठा, read मातृः; acc. pl. f. of मातृ — the mothers) · उपस्पृष्ट्वा (printed उपस्पृष्ठा, read उपस्पृष्ट्वा; gerund of उप + √स्पृश् — having touched their feet) · विदुरस्य (gen. sg. m. — of Vidura) · च (indecl. — and) · योषितः (acc. pl. f. of योषित् — the wives) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · शनैः (indecl. — softly) · दीनः (nom. sg. m. — downcast) · उवाच (perf. 3 sg. of √वच् — he spoke) · इदम् (acc. sg. n. of इदम् — these) · वचः (acc. sg. n. of वचस् — words) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The verbs of touch—*upaspraṣṭa*, feet taken—before the soft speech: the body says goodbye while the mouth speaks logistics (1.155.17).
 
@@ -280,7 +280,7 @@ The announcement is obedience on its face: at Dhṛtarāṣṭra's command we sh
 
 **What happens:** Yudhiṣṭhira announces the trip as pure obedience: at Dhṛtarāṣṭra's command, we go with our troops to delightful, crowded Vāraṇāvata.
 
-**Word-by-word:** रमणीये जनाकीर्णे (delightful, people-crowded) · नगरे वारणावते (in the city Vāraṇāvata) · सगणाः तत्र यास्यामो (with our gaṇa-troops we shall go there) · धृतराष्ट्रस्य शासनात् (by Dhṛtarāṣṭra's command)
+**Word-by-word:** रमणीये (loc. sg. n. — delightful) · जनाकीर्णे (loc. sg. n. — crowded with people) · नगरे (loc. sg. n. of नगर — in the city) · वारणावते (loc. sg. n. — Vāraṇāvata) · सगणाः (nom. pl. m. — with our retinues) · तत्र (indecl. — there) · यास्यामः (fut. 1 pl. of √या — we shall go) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · शासनात् (abl. sg. n. of शासन — by his command)
 
 **Imagery, sound & craft:** *Śāsanāt*, "by command"—the compliance that blames the commander; obedience framed as another's will (1.155.18).
 
@@ -294,7 +294,7 @@ The announcement is obedience on its face: at Dhṛtarāṣṭra's command we sh
 
 **What happens:** The request for blessing: with cheerful minds utter auspicious words—strengthened by your blessings, no evil can overpower us.
 
-**Word-by-word:** प्रसन्नमनसः सर्वे (with cheerful minds, all of you) · पुण्याः वाचः विमुञ्चत (release holy words) · आशीर्भिः बृंहितान् अस्मान् (us strengthened by blessings — store's garbled form) · न पापम् प्रसहिष्यते (no evil will overpower)
+**Word-by-word:** प्रसन्नमनसः (nom. pl. m. — with cheerful minds) · सर्वे (nom. pl. m. of सर्व — all of you) · पुण्याः (acc. pl. f. of पुण्य — auspicious) · वाचः (acc. pl. f. of वाच् — words) · विमुञ्चत (imper. 2 pl. of वि + √मुच् — utter, release) · आशीर्भिः (instr. pl. f. of आशिस् — by blessings) · बृंहितान् (printed बृूहितान्, read बृंहितान्; pp. acc. pl. m. causative of √बृह् — strengthened) · अस्मान् (acc. pl. of अस्मद् — us) · न (indecl. — not) · पापम् (nom. sg. n. of पाप — evil) · प्रसहिष्यते (fut. 3 sg. of प्र + √सह — will overpower)
 
 **Imagery, sound & craft:** *Vimuc*, "release"—words as arrows loosed for protection; blessing drafted as the journey's only armor (1.155.19).
 
@@ -308,7 +308,7 @@ The announcement is obedience on its face: at Dhṛtarāṣṭra's command we sh
 
 **What happens:** Addressed thus by the son of Pāṇḍu, all the Kauravas, cheerful-faced, bless the Pāṇḍavas in return.
 
-**Word-by-word:** एवमुक्ताः तु ते सर्वे (thus addressed, all those) · पाण्डुपुत्रेण कौरवाः (Kauravas by the son of Pāṇḍu) · प्रसन्नवदनाः भूत्वा (becoming of cheerful face) · ते अन्ववर्तन्त पाण्डवान् (they honored the Pāṇḍavas in return)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ताः (pp. nom. pl. m. of √वच् — addressed) · तु (indecl. — indeed) · ते (nom. pl. m. of तद् — those) · सर्वे (nom. pl. m. of सर्व — all) · पाण्डुपुत्रेण (instr. sg. m. — by the son of Pāṇḍu) · कौरवाः (nom. pl. m. — the Kauravas) · प्रसन्नवदनाः (nom. pl. m. — with cheerful countenances) · भूत्वा (gerund of √भू — having become) · ते (nom. pl. m. of तद् — they) · अन्ववर्तन्त (imperfect 3 pl. of अनु + √वृत् — they honoured in return) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** *Prasanna-vadanāḥ*—the cheerful faces return Yudhiṣṭhira's request with the same word (*prasanna*) he had asked for: the blessing symmetrical, the knowledge asymmetrical (1.155.20).
 

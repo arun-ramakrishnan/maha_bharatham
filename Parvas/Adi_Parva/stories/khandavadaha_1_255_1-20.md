@@ -19,7 +19,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** At 1.255.1 Janamejaya puts the question directly to Brāhmaṇa: “this, O Brāhmaṇa!”. The verse is built around that asking.
 
-**Word-by-word:** किमर्थं (why?) · शार्ज्रकानग्नर्न (uncertain) · ददाह (he burned) · तथा (so / thus) · गते (gone (loc.) / departure) · तस्मिन्वने (in that forest) · दह्यमाने (while burning (loc.)) · ब्रह्यन्नेत्प्रचक्ष्व (uncertain) · मे (my / to me)
+**Word-by-word:** किमर्थम् (indecl. — why) · शार्ङ्गकान् (printed शार्ज्रकान्, read शार्ङ्गकान्; acc. pl. m. — Śārṅgakas) · अग्निः (printed अग्नर्, read अग्निः; nom. sg. m. — Agni) · न (indecl. — not) · ददाह (perfect 3 sg. of √दह् — burned) · तथा (indecl. — likewise) · गते (pp. loc. sg. m. of √गम् — gone) · तस्मिन् (loc. sg. n. of तद् — in that) · वने (loc. sg. n. — forest) · दह्यमाने (pres. pass. part. loc. sg. n. of √दह् — burning) · ब्रह्मन् (printed ब्रह्यन्, read ब्रह्मन्; voc. sg. m. — O Brāhmaṇa) · एतत् (acc. sg. n. of एतद् — this) · प्रचक्ष्व (imper. 2 sg. mid. of pra + √चक्ष् — declare) · मे (gen. sg. of अस्मद् — to me)
 
 **Imagery, sound & craft:** Imagery at 1.255.1 gathers around “when that forest was being consumed in such”: the lay of the land is what the eye is asked to rest on.
 
@@ -35,7 +35,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** Narration carries 1.255.2: Aśvasena — “recounted, O Brāhmaṇa, but that of the Śārṅgakas has” — with the circumstance “The reason for the sparing of Aśvasena and of the Dānava Maya has been recounted, …” setting the stage.
 
-**Word-by-word:** अदाहे (not / un- + place of cremation (loc. sg.)) · ह्यश्वसेनस्य (uncertain) · दानवस्य (Dānava (of (gen. sg.))) · मयस्य (Maya (the Dānava architect) (of (gen. sg.))) · च (and) · कारणं (n. cause (acc. sg.)) · कीर्तितं (good report + him / that) · ब्रह्मज्शार्ग्रकाणां (uncertain) · न (not) · कीर्तितम् (good report + him / that)
+**Word-by-word:** अदाहे (loc. sg. m. — non-burning) · हि (indecl. — for) · अश्वसेनस्य (gen. sg. m. — of Aśvasena) · दानवस्य (gen. sg. m. — of the Dānava) · मयस्य (gen. sg. m. — of Maya) · च (indecl. — and) · कारणम् (nom. sg. n. — reason) · कीर्तितम् (pp. nom. sg. n. of √कीर्त् — recounted) · ब्रह्मन् (printed ब्रह्मज्, read ब्रह्मन्; voc. sg. m. — O Brāhmaṇa) · शार्ङ्गकाणाम् (printed शार्ग्रकाणाम्, read शार्ङ्गकाणाम्; gen. pl. m. — of the Śārṅgakas) · न (indecl. — not) · कीर्तितम् (pp. nom. sg. n. of √कीर्त् — recounted)
 
 **Imagery, sound & craft:** 1.255.2 works mainly through speech and report: “The reason for the sparing of Aśvasena and” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -51,7 +51,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** The verse (1.255.3) shows the narration in action — “wondrous, O Brāhmaṇa, is this deliverance of the Śārṅgakas!” — in the circumstance “Truly wondrous, O Brāhmaṇa, is this deliverance of the Śārṅgakas! Recount how they escaped destruction …”.
 
-**Word-by-word:** तदेतद्भुतं (that + this + the shadow of a gnomon (loc. sg.) + him / that) · ब्रह्मज्शार्ग्रकाणामनामयम् (uncertain) · कीर्तयस्वाग्निसंमर्दे (uncertain) · कथं (how?) · ते (they / your) · न (not) · विनाशिताः (m. utter loss (loc. sg.) + they (f.))
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · एतत् (acc. sg. n. of एतद् — this) · भूतम् (printed भुतम्, read भूतम्; pp. nom. sg. n. of √भू — happened) · ब्रह्मन् (printed ब्रह्मज्, read ब्रह्मन्; voc. sg. m. — O Brāhmaṇa) · शार्ङ्गकाणाम् (printed शार्ग्रकाणाम्, read शार्ङ्गकाणाम्; gen. pl. m. — of the Śārṅgakas) · अनामयम् (acc. sg. n. — deliverance) · कीर्तयस्व (imper. 2 sg. mid. of √कीर्त् — recount) · अग्निसंमर्दे (loc. sg. m. — in the conflagration of fire) · कथम् (indecl. — how) · ते (nom. pl. m. of तद् — they) · न (indecl. — not) · विनाशिताः (pp. nom. pl. m. of vi + √नश् — destroyed)
 
 **Imagery, sound & craft:** Imagery at 1.255.3 gathers around “onslaught of fire”: the burning itself is what the eye is asked to rest on.
 
@@ -67,7 +67,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** The verse (1.255.4) shows Agni in action — “Why Agni did not burn the Śārṅgakas when the” — in the circumstance “Why Agni did not burn the Śārṅgakas when the forest was in that plight—all of …”.
 
-**Word-by-word:** यदर्थं (uncertain) · शार्ज्रकानग्नर्न (uncertain) · ददाह (he burned) · तथा (so / thus) · गते (gone (loc.) / departure) · तत्ते (that (mid.)) · सर्वं (all / everything) · प्रवक्ष्यामि (uncertain) · यथा (as) · भूतमरिन्दम (uncertain)
+**Word-by-word:** यदर्थम् (indecl. — for which purpose) · शार्ङ्गकान् (printed शार्ज्रकान्, read शार्ङ्गकान्; acc. pl. m. — Śārṅgakas) · अग्निः (printed अग्नर्, read अग्निः; nom. sg. m. — Agni) · न (indecl. — not) · ददाह (perfect 3 sg. of √दह् — burned) · तथा (indecl. — likewise) · गते (pp. loc. sg. m. of √गम् — gone) · तत् (acc. sg. n. of तद् — that) · ते (gen. sg. of त्वद् — to you) · सर्वम् (acc. sg. n. — all) · प्रवक्ष्यामि (fut. 1 sg. of pra + √वच् — I shall tell) · यथा (indecl. — as) · भूतम् (pp. nom. sg. n. of √भू — happened) · अरिन्दम (voc. sg. m. — O destroyer of foes)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.255.4 at “when the forest was in that plight—all of”: the lay of the land carries the verse's sensory weight.
 
@@ -83,7 +83,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** 1.255.5 is narrated action rather than speech: “Foremost among knowers of dharma, an ascetic of sharpened”, unfolding as “Foremost among knowers of dharma, an ascetic of sharpened vows, there lived a learned great …”.
 
-**Word-by-word:** धर्मज्ञानां (dharma / duty + knowledge (acc. sg. f.)) · मुख्यतमस्तपस्वी (uncertain) · संशितब्रतः (uncertain) · आसीन्महर्षिः (uncertain) · श्रुतवान्मन्दपाल (heard + or (acc. sg. (sandhi)) + Mandapāla (the sage)) · इति (thus) · श्रुतः (heard (m. nom. sg.))
+**Word-by-word:** धर्मज्ञानाम् (gen. pl. m. of धर्मज्ञ — of those knowing dharma) · मुख्यतमः (nom. sg. m. — foremost) · तपस्वी (nom. sg. m. — ascetic) · संशितव्रतः (printed संशितब्रतः, read संशितव्रतः; nom. sg. m. — of firm vows) · आसीत् (imperf. 3 sg. of √अस् — was) · महर्षिः (nom. sg. m. — great sage) · श्रुतवान् (nom. sg. m. — learned) · मन्दपालः (nom. sg. m. — Mandapāla) · इति (indecl. — thus) · श्रुतः (pp. nom. sg. m. of √श्रु — renowned)
 
 **Imagery, sound & craft:** 1.255.5 works mainly through speech and report: “Foremost among knowers of dharma, an ascetic of” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -99,7 +99,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** 1.255.6 is narrated action rather than speech: “king—devoted to Vedic study, delighting in dharma, austere, and”, unfolding as “He followed the path of the celibate sages, O king—devoted to Vedic study, delighting in …”.
 
-**Word-by-word:** स (he / that) · मार्गमाश्रितो (uncertain) · राजन्नषीणामूर्ध्वरेतसाम् (uncertain) · स्वाध्यायवान्धर्मरतस्तपस्वी (uncertain) · विजितेन्द्रियः (uncertain)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · मार्गम् (acc. sg. m. — path) · आश्रितः (pp. nom. sg. m. of आ + √श्रि — resorting to) · राजन् (voc. sg. m. — O king) · ऋषीणाम् (printed षीणाम्, read ऋषीणाम्; gen. pl. m. of ऋषि — of sages) · ऊर्ध्वरेतसाम् (gen. pl. m. of ऊर्ध्वरेतस् — of celibate sages) · स्वाध्यायवान् (nom. sg. m. — devoted to recitation) · धर्मरतः (printed धर्मरतः, read धर्मरतः; pp. nom. sg. m. of √रम् — devoted to dharma) · तपस्वी (nom. sg. m. — ascetic) · विजितेन्द्रियः (nom. sg. m. — with senses conquered)
 
 **Imagery, sound & craft:** At 1.255.6 the craft lies in arrangement — “He followed the path of the celibate sages” set against “He followed the path of the celibate sages” gives the verse its contour.
 
@@ -115,7 +115,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** What happens at 1.255.7: “body, O Bhārata, he journeyed to the world of” — the narration presents the narration amid “Having reached the farthest shore of austerity and cast off his mortal body, O Bhārata, …”.
 
-**Word-by-word:** स (he / that) · गत्वा (having gone) · तपसः (austerity (m. nom. sg.)) · पारं (f. N. of a river (acc. sg.)) · देहमुत्सृज्य (body + up + producing + who / which) · भारत (Bhārata (descendant of Bharata)) · जगाम (went) · पितृलोकाय (uncertain) · न (not) · लेभे (he obtained) · तत्र (there) · तत्फलम् (that + the kernel or seed of a fruit (acc. sg.))
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · गत्वा (gerund of √गम् — having gone) · तपसः (gen. sg. n. of तपस् — of austerity) · पारम् (acc. sg. n. — farthest shore) · देहम् (acc. sg. n. — body) · उत्सृज्य (gerund of ud + √सृज् — having cast off) · भारत (voc. sg. m. — O Bhārata) · जगाम (perfect 3 sg. of √गम् — went) · पितृलोकाय (dat. sg. m. — to the world of ancestors) · न (indecl. — not) · लेभे (perfect 3 sg. mid. of √लभ् — obtained) · तत्र (indecl. — there) · तत्फलम् (acc. sg. n. — its fruit)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.255.7 at “the farthest shore of austerity and cast off”: the lay of the land carries the verse's sensory weight.
 
@@ -131,7 +131,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** The verse (1.255.8) shows the narration in action — “Seeing that even the worlds won by his austerity” — in the circumstance “Seeing that even the worlds won by his austerity yielded no fruit, he questioned the …”.
 
-**Word-by-word:** स (he / that) · लोकानफलान्दृष्ठा (uncertain) · तपसा (by austerity) · निर्जितानपि (without + conquered (acc. sg. (sandhi)) + also) · पप्रच्छ (uncertain) · धर्मराजस्य (m. ‘king of justice’ (of (gen. sg.))) · समीपस्थान्दिवौकसः (uncertain)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · लोकान् (acc. pl. m. — worlds) · अफलान् (acc. pl. m. — fruitless) · दृष्ट्वा (printed दृष्ठा, read दृष्ट्वा; gerund of √दृश् — having seen) · तपसा (instr. sg. n. — by austerity) · निर्जितान् (pp. acc. pl. m. of nir + √जि — mastered) · अपि (indecl. — though) · पप्रच्छ (perfect 3 sg. of √प्रच्छ् — asked) · धर्मराजस्य (gen. sg. m. — of Dharmarāja) · समीपस्थान् (acc. pl. m. — standing near) · दिवौकसः (acc. pl. m. — celestials)
 
 **Imagery, sound & craft:** The verse's picture at 1.255.8 rests on the concrete phrase “Seeing that even the worlds won by his”, held against “he questioned the celestials standing beside King Dharma”.
 
@@ -147,7 +147,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** At 1.255.9 Mandapāla puts the question directly: “Why are these worlds—earned by my own austerity—closed off”. The verse is built around that asking.
 
-**Word-by-word:** किमर्थमावृता (what? / why? + for the sake / purpose (acc.) (f. nom. / instr. sg.) + a troop of followers or soldiers (f. nom. / instr. sg.)) · लोका (world (f. nom. / instr. sg.)) · ममैते (my (loc. sg.) + they / your) · तपसाऽर्जिताः (uncertain) · किं (what? / why?) · मया (by me) · न (not) · कृतं (done) · तत्र (there) · यस्यैतत्कर्मणः (who / which (nom. sg.) + who / which (loc. sg.) + that + by the act (m. nom. sg.)) · फलम् (the kernel or seed of a fruit (acc. sg.))
+**Word-by-word:** किमर्थम् (indecl. — why) · आवृताः (printed आवृता, read आवृताः; pp. nom. pl. m. of ā + √वृ — withheld) · लोकाः (printed लोका, read लोकाः; nom. pl. m. — worlds) · मम (gen. sg. of अस्मद् — my) · एते (nom. pl. m. of एतद् — these) · तपसा (instr. sg. n. — by austerity) · अर्जिताः (pp. nom. pl. m. of √अर्ज् — earned) · किम् (indecl. — what) · मया (instr. sg. of अस्मद् — by me) · न (indecl. — not) · कृतम् (pp. nom. sg. n. of √कृ — done) · तत्र (indecl. — there) · यस्य (gen. sg. n. of यद् — of which) · एतत् (nom. sg. n. of एतद् — this) · कर्मणः (gen. sg. n. of कर्मन् — of action) · फलम् (nom. sg. n. — fruit)
 
 **Imagery, sound & craft:** 1.255.9 offers no elaborate figure; “Why are these worlds—earned by my own austerity—closed” is plainly pictured, and the plainness is the effect.
 
@@ -163,7 +163,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** The verse (1.255.10) shows the narration in action — “I shall return and perform whatever deed is the” — in the circumstance “I shall return and perform whatever deed is the cause of this obstruction to the …”.
 
-**Word-by-word:** तत्राहं (that + an eclipse or (acc. sg.)) · तत्करिष्यामि (that + I will do) · यदर्थमिदमावृतम् (uncertain) · फलमेतस्य (the kernel or seed of a fruit (acc. sg.) + of a variegated colour (of (gen. sg.))) · तपसः (austerity (m. nom. sg.)) · कथयध्वं (uncertain) · दिवौकसः (the sky-dwellers (gods))
+**Word-by-word:** तत्र (indecl. — there) · अहम् (nom. sg. of अस्मद् — I) · तत् (acc. sg. n. of तद् — that) · करिष्यामि (fut. 1 sg. of √कृ — I shall do) · यदर्थम् (indecl. — for which purpose) · इदम् (acc. sg. n. of इदम् — this) · आवृतम् (pp. nom. sg. n. of ā + √वृ — withheld) · फलम् (acc. sg. n. — fruit) · एतस्य (gen. sg. n. of एतद् — of this) · तपसः (gen. sg. n. of तपस् — of austerity) · कथयध्वम् (imper. 2 pl. of √कथ् — tell) · दिवौकसः (voc. pl. m. — O celestials)
 
 **Imagery, sound & craft:** 1.255.10 offers no elaborate figure; “I shall return and perform whatever deed is” is plainly pictured, and the plainness is the effect.
 
@@ -179,7 +179,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** The action at 1.255.11 is The gods's command to Brāhmaṇa: “Hear, O Brāhmaṇa, by what means human beings are”.
 
-**Word-by-word:** ऋणिनो (uncertain) · मानवा (do not / may not + not + or) · ब्रह्मञ्ायन्ते (uncertain) · येन (by which / whereby) · तच्छणु (uncertain) · क्रियाभिर्ब्रह्मचर्येण (uncertain) · प्रजया (forth / very + f. Sesbania aegyptiaca) · च (and) · न (not) · संशयः (doubt)
+**Word-by-word:** ऋणिनः (printed ऋणिनो, read ऋणिनः; nom. pl. m. of ऋणिन् — debtors) · मानवाः (printed मानवा, read मानवाः; nom. pl. m. — human beings) · जायन्ते (printed ब्रह्मञ्ायन्ते, read जायन्ते; pres. pass. 3 pl. of √जन् — are born) · येन (instr. sg. n. of यद् — by which) · तत् (acc. sg. n. of तद् — that) · शृणु (printed शणु, read शृणु; imper. 2 sg. of √श्रु — hear) · क्रियाभिः (instr. pl. f. — by rites) · ब्रह्मचर्येण (instr. sg. n. — by celibate studentship) · प्रजया (instr. sg. f. — by offspring) · च (indecl. — and) · न (indecl. — not) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** 1.255.11 works mainly through speech and report: “and through progeny—there is no doubt” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -195,7 +195,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** The verse (1.255.12) shows the narration in action — “All of this is discharged by sacrifice, by austerity” — in the circumstance “All of this is discharged by sacrifice, by austerity, and by sons. You are an …”.
 
-**Word-by-word:** तदपाक्रियते (uncertain) · सर्वं (all / everything) · यज्ञेन (uncertain) · तपसा (by austerity) · सुतैः (son (instr. pl.)) · तपस्वी (uncertain) · यज्ञकृद्यासि (uncertain) · न (not) · च (and) · ते (they / your) · विद्यते (exists) · प्रजा (uncertain)
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · अपाक्रियते (pres. pass. 3 sg. of apa + ā + √कृ — is discharged) · सर्वम् (nom. sg. n. — all) · यज्ञेन (instr. sg. m. — by sacrifice) · तपसा (instr. sg. n. — by austerity) · सुतैः (instr. pl. m. — with sons) · तपस्वी (nom. sg. m. — ascetic) · यज्ञकृत् (nom. sg. m. — performer of sacrifices) · असि (printed यासि, read असि; pres. 2 sg. of √अस् — you are) · न (indecl. — not) · च (indecl. — and) · ते (gen. sg. of त्वद् — your) · विद्यते (pres. 3 sg. mid. of √विद् — exists) · प्रजा (nom. sg. f. — offspring)
 
 **Imagery, sound & craft:** 1.255.12 works mainly through speech and report: “All of this is discharged by sacrifice, by” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -211,7 +211,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** The verse (1.255.13) shows the narration in action — “These worlds of yours are closed off solely on” — in the circumstance “These worlds of yours are closed off solely on account of progeny; beget offspring, and …”.
 
-**Word-by-word:** त (uncertain) · इमे (these) · प्रसवस्यार्थें (uncertain) · तव (your) · लोकाः (worlds) · समावृताः (covered (pl.)) · प्रजायस्व (uncertain) · ततो (then) · लोकानुपभोक्ष्यसि (uncertain) · पुष्कलान् (uncertain)
+**Word-by-word:** त (indecl. — so) · इमे (nom. pl. m. of इदम् — these) · प्रसवस्यार्थे (printed प्रसवस्यार्थेम्, read प्रसवस्यार्थे; loc. sg. m. — for the sake of progeny) · तव (gen. sg. of त्वद् — your) · लोकाः (nom. pl. m. — worlds) · समावृताः (pp. nom. pl. m. of sam + ā + √वृ — reserved) · प्रजायस्व (imper. 2 sg. mid. of pra + √जन् — beget offspring) · ततः (printed ततो, read ततः; indecl. — then) · लोकान् (acc. pl. m. — worlds) · उपभोक्ष्यसि (fut. 2 sg. of upa + √भुज् — you shall enjoy) · पुष्कलान् (acc. pl. m. — abundant)
 
 **Imagery, sound & craft:** At 1.255.13 the craft lies in arrangement — “These worlds of yours are closed off solely” set against “and then you shall enjoy abundant worlds” gives the verse its contour.
 
@@ -227,7 +227,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** Narration carries 1.255.14: the narration — “Scripture declares that a son delivers his father from” — with the circumstance “Scripture declares that a son delivers his father from the hell named _Put_ ; therefore …” setting the stage.
 
-**Word-by-word:** पुन्नाम्रो (uncertain) · नरकात्पुत्रेत्रायते (uncertain) · पितरं (father) · श्रुतिः (uncertain) · तस्मादपत्यसन्ताने (uncertain) · यतस्व (uncertain) · ब्रह्मसत्तम (uncertain)
+**Word-by-word:** पुंनाम्नः (printed पुन्नाम्रो, read पुंनाम्नः; gen. sg. m. — of the one named Put) · नरकात् (abl. sg. m. — from hell) · पुत्रे (loc. sg. m. — through a son) · त्रायते (pres. 3 sg. mid. of √त्रै — protects) · पितरम् (acc. sg. m. — father) · श्रुतिः (nom. sg. f. — scripture) · तस्मात् (indecl. — therefore) · अपत्यसन्ताने (loc. sg. m. — for progeny and lineage) · यतस्व (imper. 2 sg. mid. of √यत् — strive) · ब्रह्मसत्तम (voc. sg. m. — O best of Brāhmaṇas)
 
 **Imagery, sound & craft:** At 1.255.14 the craft lies in arrangement — “Scripture declares that a son delivers his father” set against “therefore strive for the continuation of lineage” gives the verse its contour.
 
@@ -243,7 +243,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** What happens at 1.255.15: “Hearing those words of the celestials, Mandapāla pondered, “Where” — the narration presents Mandapāla amid “Hearing those words of the celestials, Mandapāla pondered, “Where might offspring be obtained most swiftly …”.
 
-**Word-by-word:** तच्छुत्वा (having heard that) · मन्दपालस्तु (uncertain) · वचस्तेषां (word + of them) · दिवौकसाम् (of the sky-dwellers) · क्व (where?) · नु (now / indeed) · शीघ्रमपत्यं (f. Croton Polyandrum or Tiglium (acc. sg.) + offspring (-ṃ)) · स्याद्धहुलं (uncertain) · चेत्यचिन्तयत् (uncertain)
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · मन्दपालः (nom. sg. m. — Mandapāla) · तु (indecl. — but) · वचः (acc. sg. n. of वचस् — words) · तेषाम् (gen. pl. m. of तद् — of those) · दिवौकसाम् (gen. pl. m. of दिवौकस् — of celestials) · क्व (indecl. — where) · नु (indecl. — now) · शीघ्रम् (indecl. — quickly) · अपत्यम् (nom. sg. n. — offspring) · स्यात् (opt. 3 sg. of √अस् — would be) · बहुलम् (printed हहुलम्, read बहुलम्; nom. sg. n. — abundant) · च (indecl. — and) · इति (indecl. — thus) · चिन्तयत् (imperf. 3 sg. of √चिन्त् — thought)
 
 **Imagery, sound & craft:** The verse's picture at 1.255.15 rests on the concrete phrase “Hearing those words of the celestials, Mandapāla pondered”, held against “Where might offspring be obtained most swiftly and in abundance?”.
 
@@ -259,7 +259,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** 1.255.16 is narrated action rather than speech: “taking the form of a Śārṅgaka bird, he united”, unfolding as “Reflecting thus, he thought of birds as creatures of abundant progeny; taking the form of …”.
 
-**Word-by-word:** स (he / that) · चिन्तयन्नभ्यगच्छत्सुबहुप्रसवान्खगान् (uncertain) · शार्जगिकां (uncertain) · शार्ग्रको (uncertain) · भूत्वा (having become) · जरितां (Jaritā (acc.)) · समुपेयिवान् (like (loc. sg.) + drink (loc. sg.) + or (acc. sg. (sandhi)))
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · चिन्तयन् (pres. part. nom. sg. m. of √चिन्त् — thinking) · अभ्यगच्छत् (imperf. 3 sg. of abhi + √गम् — approached) · सुबहुप्रसवान् (acc. pl. m. — having many offspring) · खगान् (acc. pl. m. — birds) · शार्ङ्गिकाम् (printed शार्जगिकाम्, read शार्ङ्गिकाम्; acc. sg. f. — Śārṅgikā) · शार्ङ्गकः (printed शार्ग्रको, read शार्ङ्गकः; nom. sg. m. — Śārṅgaka bird) · भूत्वा (gerund of √भू — having become) · जरिताम् (acc. sg. f. — Jaritā) · समुपेयिवान् (perfect part. nom. sg. m. of sam + upa + √इ — approached)
 
 **Imagery, sound & craft:** The picture in 1.255.16 is “thought of birds as creatures of abundant progeny” — the creatures present, concretely named rather than figuratively inflated.
 
@@ -275,7 +275,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** What happens at 1.255.17: “away to Lapitā” — the narration presents Lapitā amid “Upon her he begot four sons, speakers of the Veda; then, abandoning them right there, …”.
 
-**Word-by-word:** तस्यां (in her / in that (loc. f.)) · पुत्रानजनयच्चतुरो (uncertain) · ब्रह्मवादिनः (m. discourse on or explanation of sacred texts (loc. sg.) + our / us) · तानपास्य (uncertain) · स (he / that) · तत्रैव (there + like) · जगाम (went) · लपितां (Lapitā (acc.)) · प्रति (toward / each)
+**Word-by-word:** तस्याम् (loc. sg. f. of तद् — in her) · पुत्रान् (acc. pl. m. — sons) · अजनयत् (imperf. 3 sg. of √जन् — begot) · चतुरः (printed चतुरो, read चतुरः; acc. pl. m. — four) · ब्रह्मवादिनः (acc. pl. m. — learned in Brahman) · तान् (acc. pl. m. of तद् — those) · अपास्य (gerund of apa + √अस् — having cast aside) · सः (nom. sg. m. of तद् — he) · तत्र (indecl. — there) · एव (indecl. — indeed) · जगाम (perfect 3 sg. of √गम् — went) · लपिताम् (acc. sg. f. — Lapitā) · प्रति (indecl. — towards)
 
 **Imagery, sound & craft:** The verse's picture at 1.255.17 rests on the concrete phrase “then, abandoning them right there, he went away”, held against “Upon her he begot four sons”.
 
@@ -291,7 +291,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** 1.255.18 proceeds by report: “leaving those infant sons still within their eggs in the forest together with their mother. …”, crystallised in “Lapitā, O Bhārata”.
 
-**Word-by-word:** बालान्स (f. a female child (acc. sg. (sandhi)) + he / that) · तानण्डगतान्सह (uncertain) · मात्रा (by the mother) · मुनिर्वने (uncertain) · तस्मिन्गते (uncertain) · महाभागे (f. N. of Dākṣāyaṇī in Mahâlaya (loc. sg.)) · लपितां (Lapitā (acc.)) · प्रति (toward / each) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** बालान् (acc. pl. m. — young ones) · तान् (acc. pl. m. of तद् — those) · अण्डगतान् (acc. pl. m. — lying in eggs) · सह (indecl. — together) · मात्रा (instr. sg. f. — with mother) · मुनिः (nom. sg. m. — sage) · वने (loc. sg. n. — in the forest) · तस्मिन् (loc. sg. m. of तद् — that) · गते (pp. loc. sg. m. of √गम् — departed) · महाभागे (loc. sg. m. of महाभाग — great-souled) · लपिताम् (acc. sg. f. — Lapitā) · प्रति (indecl. — towards) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** Imagery at 1.255.18 gathers around “in the forest together with their mother. Once”: the lay of the land is what the eye is asked to rest on.
 
@@ -307,7 +307,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** Narration carries 1.255.19: Jaritā — “Jaritā, bound by maternal love, was filled with deep” — with the circumstance “Jaritā, bound by maternal love, was filled with deep anxiety. Those little sages—still in their …” setting the stage.
 
-**Word-by-word:** अपत्यस्नेहसंयुक्ता (m. love for one's own children + joined (f. nom. / instr. sg.)) · जरिता (Jaritā (the Śārṅgaka mother-bird)) · बह्मचिन्तयत् (uncertain) · तेन (by him / thereby) · त्यक्तानसंत्याज्यानृषीनण्डगतान्वने (uncertain)
+**Word-by-word:** अपत्यस्नेहसंयुक्ता (nom. sg. f. — filled with love for offspring) · जरिता (nom. sg. f. — Jaritā) · बहु (printed बह्म, read बहु; indecl. — much) · चिन्तयत् (imperf. 3 sg. of √चिन्त् — thought) · तेन (instr. sg. m. of तद् — by him) · त्यक्तान् (pp. acc. pl. m. of √त्यज् — left) · असंत्याज्यान् (acc. pl. m. — not to be abandoned) · ऋषीन् (acc. pl. m. of ऋषि — sages) · अण्डगतान् (acc. pl. m. — lying in eggs) · वने (loc. sg. n. — in the forest)
 
 **Imagery, sound & craft:** The ground itself is pictured: “in the forest, forsaken by him though unfit” fixes where the action stands, forest, bank, or hillside. (1.255.19)
 
@@ -323,7 +323,7 @@ The range opens at 1.255.1, where Janamejaya are placed before us in “Why did 
 
 **What happens:** Narration carries 1.255.20: Jaritā — “overwhelmed by affection, she reared them by her own” — with the circumstance “Jaritā, stricken with sorrow for her children, would not abandon in Khāṇḍava; overwhelmed by affection, …” setting the stage.
 
-**Word-by-word:** न (not) · जही (uncertain) · पुत्रशोकार्ता (uncertain) · जरिता (Jaritā (the Śārṅgaka mother-bird)) · खाण्डवे (in Khāṇḍava (loc.)) · सुतान् (son / daughter (acc. sg. (sandhi))) · बभार (uncertain) · चैतान्संजातान्स्वृत्या (uncertain) · स्नेहविक्कुवा (uncertain)
+**Word-by-word:** न (indecl. — not) · जह्यात् (printed जही, read जह्यात्; opt. 3 sg. of √हा — would abandon) · पुत्रशोकार्ता (nom. sg. f. — afflicted with grief for her sons) · जरिता (nom. sg. f. — Jaritā) · खाण्डवे (loc. sg. n. — in Khāṇḍava) · सुतान् (acc. pl. m. — sons) · बभार (perfect 3 sg. of √भृ — bore) · च (indecl. — and) · एतान् (acc. pl. m. of एतद् — these) · संजातान् (acc. pl. m. — grown) · स्ववृत्त्या (printed स्वृत्या, read स्ववृत्त्या; instr. sg. f. — by her own effort) · स्नेहविक्लवा (printed स्नेहविक्कुवा, read स्नेहविक्लवा; nom. sg. f. — overwhelmed with affection)
 
 **Imagery, sound & craft:** The image-field of 1.255.20 is verbal: “overwhelmed by affection, she reared them by her” summons the scene by statement, not by figure.
 

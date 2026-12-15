@@ -22,7 +22,7 @@ Nandinī's fury escalates into creation of armies (1.191.41–45).
 
 **What happens:** Struck and driven, with wrath-reddened eyes, she gathers greater fury.
 
-**Word-by-word:** कशाग्रदण्डाभिहता काल्यमाना ततस्ततः ("struck by whip-tips and staves, driven to and fro") · क्रोधरक्तेक्षणा क्रोधं भूय एव समाददे ("with wrath-reddened eyes, she gathered fury yet more").
+**Word-by-word:** कशाग्रदण्डाभिहता (nom. sg. f. — struck by whip-tips and staves) · काल्यमाना (pres. pass. part. nom. sg. f. of √कल् — driven) · ततस्ततः (indecl. — to and fro) · क्रोधरक्तेक्षणा (nom. sg. f. — with wrath-reddened eyes) · क्रोधं (printed क्रोधं, read क्रोधम्; acc. sg. m. — fury) · भूयः (printed भूय, read भूयः; indecl. — yet more) · एव (indecl. — indeed) · समाददे (perfect 3 sg. of सम्-आ + √दा — gathered)
 
 **Note:** 1.191.41 was marked missing_sk in the extract; the store cell above is quoted verbatim.
 
@@ -32,7 +32,7 @@ Nandinī's fury escalates into creation of armies (1.191.41–45).
 
 **What happens:** Like the midday sun, her body blazes with rage; she showers glowing embers from her tail.
 
-**Word-by-word:** आदित्य इव मध्याह्े क्रोधदीप्तवपुर्बभौ ("like the midday sun, her body blazed with rage") · अङ्गारवर्षं मुञ्चन्ती मुहुर्वालधितो महत् ("showering a mighty rain of glowing embers from her tail").
+**Word-by-word:** आदित्यः (printed आदित्य, read आदित्यः; nom. sg. m. — the sun) · इव (indecl. — like) · मध्याह्ने (printed मध्याह्े, read मध्याह्ने; loc. sg. n. — at midday) · क्रोधदीप्तवपुः (nom. sg. n. — whose body blazed with rage) · बभौ (perfect 3 sg. of √भू — blazed) · अङ्गारवर्षं (printed अङ्गारवर्षं, read अङ्गारवर्षम्; acc. sg. n. — a rain of glowing embers) · मुञ्चन्ती (pres. part. nom. sg. f. of √मुच् — showering) · मुहुः (printed मुहुर्, read मुहुः; indecl. — repeatedly) · वालधितः (printed वालधितो, read वालधितः; abl. sg. m. — from her tail) · महत् (acc. sg. n. — mighty)
 
 **KM page-boundary contamination:** The store cell for 1.191.42 in store191.txt carries a _†_ marker appending 1.191.43's text. The two verses are quoted separately below; the contamination is disclosed, not corrected.
 
@@ -42,7 +42,7 @@ Nandinī's fury escalates into creation of armies (1.191.41–45).
 
 **What happens:** From tail: Pahlavas; udder: Drāviḍas and Śakas; womb: Yavanas; dung: Śabaras.
 
-**Word-by-word:** असृजत्पह्लवान्पुच्छात्रस्रवाद्याविडाञ्छकान् ("from tail created Pahlavas, from udder Drāviḍas and Śakas") · योनिदेशाद्च यवनाञशकृतः शबरान्बहून् ("from womb Yavanas, from dung numerous Śabaras").
+**Word-by-word:** असृजत् (imperf. 3 sg. of √सृज् — created) · पह्लवान् (acc. pl. m. — Pahlavas) · पुच्छात् (abl. sg. m. — from her tail) · प्रस्रवात् (printed रस्रवाद्, read प्रस्रवात्; abl. sg. m. — from her udder) · द्राविडान् (printed द्याविडान्, read द्राविडान्; acc. pl. m. — Drāviḍas) · शकान् (acc. pl. m. — Śakas) · योनिदेशात् (printed योनिदेशाद्, read योनिदेशात्; abl. sg. m. — from her womb) · च (indecl. — and) · यवनान् (printed यवनाञ्, read यवनान्; acc. pl. m. — Yavanas) · शकृतः (abl. sg. n. — from her dung) · शबरान् (acc. pl. m. — Śabaras) · बहून् (acc. pl. m. — numerous)
 
 > मूत्रतश्चासृजत्कांश्चिच्छबरांश्चैव पार्श्वतः। पौष्ट्रान्किरातान्यवनान्सिंहलान्बर्बरान्खसान् ॥ ४४ ॥
 
@@ -50,7 +50,7 @@ Nandinī's fury escalates into creation of armies (1.191.41–45).
 
 **What happens:** From urine: certain Śabaras; from flanks: Pauṇḍras, Kirātas, Yavanas, Siṃhalas, Barbaras, Khasas.
 
-**Word-by-word:** मूत्रतश्चासृजत्कांश्चिच्छबरांश्चैव पार्श्वतः ("from urine she created certain Śabaras, and from flanks") · पौष्ट्रान्किरातान्यवनान्सिंहलान्बर्बरान्खसान् ("Pauṇḍras, Kirātas, Yavanas, Siṃhalas, Barbaras, Khasas").
+**Word-by-word:** मूत्रतः (abl. sg. n. — from her urine) · च (indecl. — and) · असृजत् (imperf. 3 sg. of √सृज् — created) · कान् (acc. pl. m. of किम् — certain) · चित् (indecl. — some) · शबरान् (acc. pl. m. — Śabaras) · च (indecl. — and) · एव (indecl. — also) · पार्श्वतः (indecl. — from her flanks) · पौण्ड्रान् (printed पौष्ट्रान्, read पौण्ड्रान्; acc. pl. m. — Pauṇḍras) · किरातान् (acc. pl. m. — Kirātas) · यवनान् (acc. pl. m. — Yavanas) · सिंहलान् (acc. pl. m. — Siṃhalas) · बर्बरान् (acc. pl. m. — Barbaras) · खसान् (acc. pl. m. — Khasas)
 
 **KM page-boundary contamination:** The store cell for 1.191.44 in store191.txt carries a _†_ marker appending 1.191.45's text. The two verses are quoted separately below; the contamination is disclosed, not corrected.
 
@@ -60,7 +60,7 @@ Nandinī's fury escalates into creation of armies (1.191.41–45).
 
 **What happens:** Cibukas, Pulindas, Cīnas, Hūṇas, Keralas — from her froth, many kinds of Mlecchas.
 
-**Word-by-word:** (store cell for 1.191.45 in store191.txt carries the Devanāgarī of 1.191.41 — KM page-boundary contamination; quoted verbatim per store-authoritative rule) · कशाग्रदण्डाभिहता काल्यमाना ततस्ततः ("struck by whip-tips and staves, driven to and fro") · क्रोधरक्तेक्षणा क्रोधं भूय एव समाददे ("with wrath-reddened eyes, she gathered fury yet more").
+**Word-by-word:** कशाग्रदण्डाभिहता (nom. sg. f. — struck by whip-tips and staves) · काल्यमाना (pres. pass. part. nom. sg. f. of √कल् — driven) · ततस्ततः (indecl. — to and fro) · क्रोधरक्तेक्षणा (nom. sg. f. — with wrath-reddened eyes) · क्रोधं (printed क्रोधं, read क्रोधम्; acc. sg. m. — fury) · भूयः (printed भूय, read भूयः; indecl. — yet more) · एव (indecl. — indeed) · समाददे (perfect 3 sg. of सम्-आ + √दा — gathered)
 
 **Store/EN mismatch disclosure:** The store cell's Devanāgarī for 1.191.45 repeats 1.191.41's verse, while the store cell's English gloss corresponds to the froth/Mlecchas line. The Devanāgarī is quoted verbatim per the store-authoritative rule; the contamination is disclosed, not corrected. The English gloss (froth → Mlecchas) is carried as translated.
 
@@ -76,7 +76,7 @@ Viśvāmitra's army is routed, but no one is killed (1.191.46–51).
 
 **What happens:** By those vast armies — diverse Mlecchas in varied armor with varied weapons—
 
-**Word-by-word:** तैर्विसृष्टर्महासैन्यैर्नानाम्मेच्छगणैस्तदा ("by those sent-forth vast armies, diverse hosts of Mlecchas then") · नानावरणसंछन्नैर्ानायुधधरैस्तथा ("clad in varied armor, bearing varied weapons").
+**Word-by-word:** तैः (printed तैर्, read तैः; instr. pl. n. of तद् — by those) · विसृष्टैः (printed विसृष्टर्, read विसृष्टैः; pp. instr. pl. n. of वि + √सृज् — sent forth) · महासैन्यैः (printed महासैन्यैर्, read महासैन्यैः; instr. pl. n. — vast armies) · नाना (indecl. — diverse) · म्लेच्छगणैः (printed म्मेच्छगणैस्, read म्लेच्छगणैः; instr. pl. m. — hosts of Mlecchas) · तदा (indecl. — then) · नानावरणसंछन्नैः (printed नानावरणसंछन्नैर्, read नानावरणसंछन्नैः; pp. instr. pl. m. of सम् + √छद् — clad in varied armor) · नानायुधधरैः (printed ानायुधधरैस्, read नानायुधधरैः; instr. pl. m. — bearing varied weapons) · तथा (indecl. — and so)
 
 > अवाकीर्यत संखब्धैर्विश्वामित्रस्य पश्यतः। एकैकश्च तदा योधः पञ्चभिः सप्तभिर्वृतः ॥ ४७ ॥
 
@@ -84,7 +84,7 @@ Viśvāmitra's army is routed, but no one is killed (1.191.46–51).
 
 **What happens:** His host overwhelmed before his eyes; each warrior surrounded by five or seven.
 
-**Word-by-word:** अवाकीर्यत संखब्धैर्विश्वामित्रस्य पश्यतः ("overwhelmed by the combined ones, as Viśvāmitra looked on") · एकैकश्च तदा योधः पञ्चभिः सप्तभिर्वृतः ("each warrior then surrounded by five or seven").
+**Word-by-word:** अवाकीर्यत (imperf. 3 sg. of √कॄ — overwhelmed) · संरब्धैः (printed संखब्धैर्, read संरब्धैः; pp. instr. pl. m. of सम् + √रभ् — enraged) · विश्वामित्रस्य (gen. sg. m. — of Viśvāmitra) · पश्यतः (pres. part. gen. sg. m. of √दृश् — as he looked on) · एकैकः (printed एकैकश्, read एकैकः; nom. sg. m. — each single) · च (indecl. — and) · तदा (indecl. — then) · योधः (nom. sg. m. — warrior) · पञ्चभिः (instr. pl. n. — by five) · सप्तभिः (printed सप्तभिर्, read सप्तभिः; instr. pl. n. — by seven) · वृतः (pp. nom. sg. m. of √वृ — surrounded)
 
 > अस्रवर्षेण महता वध्यमानं बलं तदा। प्रभग्नं सर्वतखस्तं विश्वामित्रस्य पश्यतः ॥ ४८ ॥
 
@@ -92,7 +92,7 @@ Viśvāmitra's army is routed, but no one is killed (1.191.46–51).
 
 **What happens:** Smitten by a mighty rain of missiles, the army breaks in terror on every side.
 
-**Word-by-word:** अस्रवर्षेण महता वध्यमानं बलं तदा ("the army being struck by a mighty rain of missiles then") · प्रभग्नं सर्वतखस्तं विश्वामित्रस्य पश्यतः ("was routed on every side, as Viśvāmitra looked on").
+**Word-by-word:** अस्त्रवर्षेण (printed अस्रवर्षेण, read अस्त्रवर्षेण; instr. sg. m. — by a rain of missiles) · महता (instr. sg. m. — mighty) · वध्यमानं (printed वध्यमानं, read वध्यमानम्; pres. pass. part. nom. sg. n. of √वध् — being struck) · बलं (printed बलं, read बलम्; nom. sg. n. — army) · तदा (indecl. — then) · प्रभग्नं (printed प्रभग्नं, read प्रभग्नम्; pp. nom. sg. n. of प्र + √भञ्ज् — routed) · सर्वतोभयस्तम् (printed सर्वतखस्तं, unclear, conjectural read सर्वतोभयस्तम्; indecl. — in terror on every side) · विश्वामित्रस्य (gen. sg. m. — of Viśvāmitra) · पश्यतः (pres. part. gen. sg. m. of √दृश् — as he looked on)
 
 **KM page-boundary contamination:** The store cell for 1.191.48 in store191.txt carries a _†_ marker appending 1.191.49's text. The two verses are quoted separately below; the contamination is disclosed, not corrected.
 
@@ -102,7 +102,7 @@ Viśvāmitra's army is routed, but no one is killed (1.191.46–51).
 
 **What happens:** His fourfold army, exceedingly hard to withstand, utterly routed, vanquished by the milch cow.
 
-**Word-by-word:** तस्य तच्चतुरङ्गं वै बलं परमदुःसहम् ("his that fourfold army, exceedingly hard to withstand") · प्रभग्नं सर्वतो घोरं पयस्विन्या विनिर्जितम् ("was routed on all sides terribly, vanquished by the milch cow").
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · तत् (nom. sg. n. of तद् — that) · चतुरङ्गं (printed चतुरङ्गं, read चतुरङ्गम्; nom. sg. n. — fourfold) · वै (indecl. — indeed) · बलं (printed बलं, read बलम्; nom. sg. n. — army) · परमदुःसहं (printed परमदुःसहं, read परमदुःसहम्; nom. sg. n. — exceedingly hard to withstand) · प्रभग्नं (printed प्रभग्नं, read प्रभग्नम्; pp. nom. sg. n. of प्र + √भञ्ज् — routed) · सर्वतः (printed सर्वतो, read सर्वतः; indecl. — on all sides) · घोरं (printed घोरं, read घोरम्; acc. sg. n. — terribly) · पयस्विन्या (instr. sg. f. — by the milch cow) · विनिर्जितं (printed विनिर्जितं, read विनिर्जितम्; pp. nom. sg. n. of वि-निर् + √जि — vanquished)
 
 > न च प्राणैर्वियुज्यन्ते केचित्त्रास्य सैनिकाः। विश्वामित्रस्य संक्रुद्दैर्वासिष्टैर्भरतर्षभ ॥ ५० ॥
 
@@ -110,7 +110,7 @@ Viśvāmitra's army is routed, but no one is killed (1.191.46–51).
 
 **What happens:** Not a single soldier deprived of life by Vasiṣṭha's enraged warriors.
 
-**Word-by-word:** न च प्राणैर्वियुज्यन्ते केचित्त्रास्य सैनिकाः ("and no one of his soldiers was deprived of life") · विश्वामित्रस्य संक्रुद्दैर्वासिष्टैर्भरतर्षभ ("by Vasiṣṭha's enraged ones, O bull of the Bharatas").
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · प्राणैः (printed प्राणैर्, read प्राणैः; instr. pl. m. — of life) · वियुज्यन्ते (pres. pass. 3 pl. of वि + √युज् — deprived of) · केचित् (printed केचित्त्रास्य? read केचित्; nom. pl. m. — any) · तस्य (printed त्रास्य, read तस्य; gen. sg. m. of तद् — his) · सैनिकाः (nom. pl. m. — soldiers) · विश्वामित्रस्य (gen. sg. m. — of Viśvāmitra) · संक्रुद्धैः (printed संक्रुद्दैर्, read संक्रुद्धैः; pp. instr. pl. m. of सम् + √क्रुध् — enraged) · वासिष्ठैः (printed वासिष्टैर्, read वासिष्ठैः; instr. pl. m. — by Vasiṣṭha's warriors) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas)
 
 > सा गौस्तत्सकलं सैन्यं कालयामास दूरतः। विश्वामित्रस्य तत्सैन्यं काल्यमानं त्रियोजनम् ॥ ५१ ॥
 
@@ -118,7 +118,7 @@ Viśvāmitra's army is routed, but no one is killed (1.191.46–51).
 
 **What happens:** That cow drives the entire army far away; chased for three yojanas.
 
-**Word-by-word:** सा गौस्तत्सकलं सैन्यं कालयामास दूरतः ("that cow drove that entire army far away") · विश्वामित्रस्य तत्सैन्यं काल्यमानं त्रियोजनम् ("Viśvāmitra's that army, chased for three yojanas").
+**Word-by-word:** सा (nom. sg. f. of तद् — that) · गौः (printed गौस्, read गौः; nom. sg. f. — cow) · तत् (nom./acc. sg. n. of तद् — that) · सकलं (printed सकलं, read सकलम्; acc. sg. n. — entire) · सैन्यं (printed सैन्यं, read सैन्यम्; acc. sg. n. — army) · कालयामास (perfect 3 sg. of √कल् — drove) · दूरतः (indecl. — far away) · विश्वामित्रस्य (gen. sg. m. — of Viśvāmitra) · तत् (nom./acc. sg. n. of तद् — that) · सैन्यं (printed सैन्यं, read सैन्यम्; acc. sg. n. — army) · काल्यमानं (printed काल्यमानं, read काल्यमानम्; pres. pass. part. acc. sg. n. of √कल् — chased) · त्रियोजनं (printed त्रियोजनं, read त्रियोजनम्; acc. sg. n. — for three yojanas)
 
 ## 1.191.52–60 — Viśvāmitra's Celestial Weapons; Vasiṣṭha Repels Them [Caitrarathaparva]
 
@@ -130,7 +130,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** Screaming and distraught, finding no protector; Viśvāmitra, seeing this, overcome with wrath, fills heaven and earth.
 
-**Word-by-word:** क्रोशमानं भयोद्धियसंत्रातारं नाध्यगच्छत ("screaming, distraught with terror, found no protector") · विश्वामित्रस्ततो दष्ट्टा क्रोधाविष्टः स रोदसी ("Viśvāmitra then, seeing, overcome with wrath, [filled] heaven and earth").
+**Word-by-word:** क्रोशमानं (printed क्रोशमानं, read क्रोशमानम्; pres. part. acc. sg. n. of √क्रुश् — screaming) · भयोद्विग्नं (printed भयोद्धिय, read भयोद्विग्नम्; pp. acc. sg. n. of वि + √द्विग् — distraught with terror) · संत्रातारं (printed संत्रातारं, read संत्रातारम्; acc. sg. m. — protector) · न (indecl. — not) · अध्यगच्छत् (imperf. 3 sg. of अधि + √गम् — found) · विश्वामित्रः (printed विश्वामित्रस्, read विश्वामित्रः; nom. sg. m. — Viśvāmitra) · ततः (printed ततो, read ततः; indecl. — then) · दृष्ट्वा (printed दष्ट्टा, read दृष्ट्वा; gerund of √दृश् — seeing) · क्रोधाविष्टः (pp. nom. sg. m. of आ + √विश् — overcome with wrath) · स (nom. sg. m. of तद् — he) · रोदसी (nom./acc. dual f. — heaven and earth)
 
 **KM page-boundary contamination:** The store cell for 1.191.52 in store191.txt carries a _†_ marker appending 1.191.53–55's text. The four verses are quoted separately below; the contamination is disclosed, not corrected.
 
@@ -140,7 +140,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** He rained showers of arrows upon Vasiṣṭha, along with iron shafts, razor-arrows, broad-headed spears.
 
-**Word-by-word:** ववर्ष शरवर्षाणि वसिष्ठे मुनिसत्तमे ("rained showers of arrows upon Vasiṣṭha, foremost of sages") · घोररूपांश्च नाराचान्क्चुरान्भल्लान्महामुनिः ("and dreadful iron shafts, razor-arrows, broad-headed spears, O great sage").
+**Word-by-word:** ववर्ष (perfect 3 sg. of √वृष् — rained) · शरवर्षाणि (acc. pl. n. — showers of arrows) · वसिष्ठे (loc. sg. m. — upon Vasiṣṭha) · मुनिसत्तमे (loc. sg. m. — foremost of sages) · घोररूपान् (printed घोररूपांश्, read घोररूपान्; acc. pl. m. — dreadful) · च (indecl. — and) · नाराचान् (acc. pl. m. — iron shafts) · क्षुरान् (printed क्चुरान्, read क्षुरान्; acc. pl. m. — razor-arrows) · भल्लान् (acc. pl. m. — broad-headed spears) · महामुनिः (nom. sg. m. — great sage)
 
 > विश्वामित्रप्रयुक्तांस्तान्वैणवेन व्यमोचयत्। वसिष्ठस्य तदा दृष्ट्टा कर्मकौशलमाहवे ॥ ५४ ॥
 
@@ -148,7 +148,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** He warded off those missiles with his bamboo staff; beholding Vasiṣṭha's skill in battle—
 
-**Word-by-word:** विश्वामित्रप्रयुक्तांस्तान्वैणवेन व्यमोचयत् ("those discharged by Viśvāmitra, he warded off with his bamboo staff") · वसिष्ठस्य तदा दृष्ट्टा कर्मकौशलमाहवे ("beholding Vasiṣṭha's skill in battle then").
+**Word-by-word:** विश्वामित्रप्रयुक्तान् (printed विश्वामित्रप्रयुक्तांस्, read विश्वामित्रप्रयुक्तान्; pp. acc. pl. m. of प्र + √युज् — discharged by Viśvāmitra) · तान् (acc. pl. m. of तद् — those) · वैणवेन (instr. sg. n. — with his bamboo staff) · व्यमोचयत् (imperf. 3 sg. of वि + √मुच् — warded off) · वसिष्ठस्य (gen. sg. m. — Vasiṣṭha's) · तदा (indecl. — then) · दृष्ट्वा (printed दृष्ट्टा, read दृष्ट्वा; gerund of √दृश् — beholding) · कर्मकौशलं (printed कर्मकौशलं, read कर्मकौशलम्; acc. sg. n. — skill) · आहवे (loc. sg. m. — in battle)
 
 > विश्वामित्रोऽपि कोपेन भूयः शत्रुनिपातनः। दिव्यासखरवर्ष तस्मै स प्राहिणोन्मुनये रुषा ॥ ५५ ॥
 
@@ -156,7 +156,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** Viśvāmitra, slayer of foes, in renewed fury dispatches celestial weapons against the sage in rage.
 
-**Word-by-word:** विश्वामित्रोऽपि कोपेन भूयः शत्रुनिपातनः ("Viśvāmitra too, in anger again, slayer of foes") · दिव्यासखरवर्ष तस्मै स प्राहिणोन्मुनये रुषा ("a shower of celestial weapons he dispatched against the sage, in rage").
+**Word-by-word:** विश्वामित्रः (printed विश्वामित्रो, read विश्वामित्रः; nom. sg. m. — Viśvāmitra) · अपि (indecl. — too) · कोपेन (instr. sg. m. — in anger) · भूयः (indecl. — again) · शत्रुनिपातनः (nom. sg. m. — slayer of foes) · दिव्यास्त्रवर्षं (printed दिव्यासखरवर्ष, read दिव्यास्त्रवर्षम्; acc. sg. m. — a shower of celestial weapons) · तस्मै (dat. sg. m. of तद् — against him) · सः (nom. sg. m. of तद् — he) · प्राहिणोत् (printed प्राहिणोन्, read प्राहिणोत्; imperf. 3 sg. of प्र + √हि — dispatched) · मुनये (dat. sg. m. — against the sage) · रुषा (instr. sg. f. — in rage)
 
 > आग्नेयं वारुणं चैन्द्रं याम्यं वायव्यमेव च। तिरस्कृत्य महात्मानं वसिष्ठं ब्रह्मणः सुतम् ॥ ५६ ॥
 
@@ -164,7 +164,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** The fire weapon, the water weapon, Indra's, Yama's, and Vāyu's — discharged at Vasiṣṭha, son of Brahmā.
 
-**Word-by-word:** आग्नेयं वारुणं चैन्द्रं याम्यं वायव्यमेव च ("the fire weapon, the water weapon, Indra's, Yama's, and Vāyu's") · तिरस्कृत्य महात्मानं वसिष्ठं ब्रह्मणः सुतम् ("overshadowing the great-souled Vasiṣṭha, son of Brahmā"). (Judge fix: blockquote restored to store cell 1.191.56 verbatim; the earlier rendering had substituted 1.191.16-derived text.)
+**Word-by-word:** आग्नेयं (printed आग्नेयं, read आग्नेयम्; acc. sg. n. — the fire weapon) · वारुणं (printed वारुणं, read वारुणम्; acc. sg. n. — the water weapon) · च (indecl. — and) · ऐन्द्रं (printed ऐन्द्रं, read ऐन्द्रम्; acc. sg. n. — Indra's) · याम्यं (printed याम्यं, read याम्यम्; acc. sg. n. — Yama's) · वायव्यं (printed वायव्यं, read वायव्यम्; acc. sg. n. — Vāyu's) · एव (indecl. — indeed) · च (indecl. — and) · तिरस्कृत्य (gerund of तिरस् + √कृ — despising) · महात्मानं (printed महात्मानं, read महात्मानम्; acc. sg. m. — great-souled) · वसिष्ठं (printed वसिष्ठं, read वसिष्ठम्; acc. sg. m. — Vasiṣṭha) · ब्रह्मणः (gen. sg. m. — of Brahmā) · सुतं (printed सुतं, read सुतम्; acc. sg. m. — son)
 
 **Store/EN match note:** Store cell 1.191.56 is clean — its Devanāgarī (celestial weapons: आग्नेयं वारुणं चैन्द्रं याम्यं वायव्यमेव च …) matches its English gloss. The extract's own SK row at 1.191.56 carries the 1.191.16 cow-description text (extract contamination), which had been wrongly quoted at render time; the blockquote now follows the store cell verbatim.
 
@@ -174,7 +174,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** Emitting flames on every side, those weapons rushed forth like the terrible rays of the sun at the end of the eon.
 
-**Word-by-word:** अख्राणि सर्वतो ज्वालां विसृजन्ति प्रपेदिरे ("emitting flames on every side, they rushed forth") · युगान्तसमये घोराः पतङ्गस्येव रश्मयः ("like terrible rays of the sun at the end of the eon").
+**Word-by-word:** अस्त्राणि (printed अख्राणि, read अस्त्राणि; nom. pl. n. — weapons) · सर्वतः (printed सर्वतो, read सर्वतः; indecl. — on every side) · ज्वालां (printed ज्वालां, read ज्वालाम्; acc. sg. f. — flames) · विसृजन्ति (pres. 3 pl. of वि + √सृज् — emitting) · प्रपेदिरे (perfect 3 pl. of प्र + √पद् — rushed forth) · युगान्तसमये (loc. sg. m. — at the end of the eon) · घोराः (nom. pl. m. — terrible) · पतङ्गस्य (gen. sg. m. — of the sun) · इव (indecl. — like) · रश्मयः (nom. pl. m. — rays)
 
 > वसिष्ठोऽपि महातेजा ब्रह्मशक्तिप्रयुक्तया। यष्ट्या निवारयामास सर्वाण्यसत्राणि स स्मयन् ॥ ५८ ॥
 
@@ -182,7 +182,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** Vasiṣṭha, of mighty splendor, with Brahma-charged staff, smilingly wards off all weapons.
 
-**Word-by-word:** वसिष्ठोऽपि महातेजा ब्रह्मशक्तिप्रयुक्तया ("Vasiṣṭha too, of mighty splendor, with Brahma-power deployed") · यष्ट्या निवारयामास सर्वाण्यसत्राणि स स्मयन् ("with his staff warded off all weapons, smiling").
+**Word-by-word:** वसिष्ठः (printed वसिष्ठो, read वसिष्ठः; nom. sg. m. — Vasiṣṭha) · अपि (indecl. — too) · महातेजाः (printed महातेजा, read महातेजाः; nom. sg. m. — of mighty splendor) · ब्रह्मशक्तिप्रयुक्तया (instr. sg. f. — charged with Brahma-power) · यष्ट्या (instr. sg. f. — with his staff) · निवारयामास (perfect 3 sg. of √वृ — warded off) · सर्वाणि (acc. pl. n. — all) · अस्त्राणि (printed असत्राणि, read अस्त्राणि; acc. pl. n. — weapons) · स (nom. sg. m. of तद् — he) · स्मयन् (pres. part. nom. sg. m. of √स्मि — smiling)
 
 > ततस्ते भस्मसाद्भूताः पतन्ति स्म महीतले। अपोह्य दिव्यान्यसत्राणि वसिष्ठो वाक्यमब्रवीत् ॥ ५९ ॥
 
@@ -190,7 +190,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** Reduced to ashes, they fall to earth; Vasiṣṭha, having repelled the celestial weapons, speaks.
 
-**Word-by-word:** ततस्ते भस्मसाद्भूताः पतन्ति स्म महीतले ("then those, reduced to ashes, fell to the earth") · अपोह्य दिव्यान्यसत्राणि वसिष्ठो वाक्यमब्रवीत् ("having repelled the celestial weapons, Vasiṣṭha spoke words").
+**Word-by-word:** ततः (printed ततस्, read ततः; indecl. — then) · ते (nom. pl. n. of तद् — those) · भस्मसात् (printed भस्मसाद्, read भस्मसात्; indecl. — to ashes) · भूताः (pp. nom. pl. m. of √भू — reduced) · पतन्ति (pres. 3 pl. of √पत् — fell) · स्म (indecl. — past auxiliary) · महीतले (loc. sg. n. — upon the earth) · अपोह्य (gerund of अप + √ऊह् — having repelled) · दिव्यानि (acc. pl. n. — celestial) · अस्त्राणि (printed असत्राणि, read अस्त्राणि; acc. pl. n. — weapons) · वसिष्ठः (printed वसिष्ठो, read वसिष्ठः; nom. sg. m. — Vasiṣṭha) · वाक्यं (printed वाक्यं, read वाक्यम्; acc. sg. n. — words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 > निर्जितोऽसि महाराज दुरात्मन्गाधिनन्दन। यदि तेऽस्ति परं शौर्यं तद्दर्शय मयि स्थिते ॥ ६० ॥
 
@@ -198,7 +198,7 @@ Viśvāmitra rains weapons; Vasiṣṭha repels them (1.191.52–60).
 
 **What happens:** You are vanquished, O great king, wicked-souled son of Gādhi! If you have supreme valor, display it while I stand here.
 
-**Word-by-word:** निर्जितोऽसि महाराज दुरात्मन्गाधिनन्दन ("you are vanquished, O great king, wicked-souled son of Gādhi") · यदि तेऽस्ति परं शौर्यं तद्दर्शय मयि स्थिते ("if you have supreme valor, display it while I stand here").
+**Word-by-word:** निर्जितः (printed निर्जितो, read निर्जितः; pp. nom. sg. m. of निर् + √जि — vanquished) · असि (pres. 2 sg. of √अस् — you are) · महाराज (voc. sg. m. — O great king) · दुरात्मन् (voc. sg. m. — wicked-souled) · गाधिनन्दन (voc. sg. m. — son of Gādhi) · यदि (indecl. — if) · ते (gen. sg. of त्वम् — you have) · अस्ति (pres. 3 sg. of √अस् — there is) · परं (printed परं, read परम्; nom. sg. n. — supreme) · शौर्यं (printed शौर्यं, read शौर्यम्; nom. sg. n. — valor) · तत् (acc. sg. n. of तद् — it) · दर्शय (imper. 2 sg. of √दृश् — display) · मयि (loc. sg. of अस्मद् — while I) · स्थिते (pp. loc. sg. m. of √स्था — stand here)
 
 **Imagery, sound & craft:** The block's arc: from Nandinī's bovine cosmogony (43–45) to the cosmic weapon-contest (56–58) to the sage's calm challenge (60). Vasiṣṭha smiles (58) while weapons reduce to ashes — the forbearance of 1.190.8–10 and 1.191.36 made manifest.
 

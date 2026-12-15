@@ -150,7 +150,7 @@ BORI CE apparatus: KM ch. 106 ↔ BORI CE ch. 93 — v4 = BORI CE 1.93.1–2 (+ 
 
 **What happens:** For the world's welfare, the incomparable all-desire-yielding cow — righteous Varuṇa-son obtains her as sacrificial cow.
 
-**Word-by-word:** अनुग्रहार्थम् (indecl. — for the welfare: अनुग्रह welfare + अर्थ for) · जगतः (gen. sg. m. — of the world) · सर्वकामदुहाम् (acc. sg. f. — yielding every desire: सर्व all + काम desire + दुह् yielding) · वराम् (acc. sg. f. — excellent) · ताम् (acc. sg. f. of तद् — that) · लेभे (perf. 3 sg. mid. of √लभ् — obtained) · गाम् (acc. sg. f. — cow) · तु (indecl. — but) · धर्मात्मा (nom. sg. m. — righteous-souled: धर्म + आत्मन्) · होमधेनुम् (acc. sg. f. — sacrificial cow: होम sacrifice + धेनु cow) · सः (nom. sg. m. of तद् — that) · वारुणिः (nom. sg. m. — son of Varuṇa)
+**Word-by-word:** अनुग्रहार्थम् (indecl. — for the welfare: अनुग्रह welfare + अर्थ for) · जगतः (gen. sg. m. — of the world) · सर्वकामदुहाम् (gen. pl. f. — yielding every desire: सर्व all + काम desire + दुह् yielding) · वराम् (acc. sg. f. — excellent) · ताम् (acc. sg. f. of तद् — that) · लेभे (perf. 3 sg. mid. of √लभ् — obtained) · गाम् (acc. sg. f. — cow) · तु (indecl. — but) · धर्मात्मा (nom. sg. m. — righteous-souled: धर्म + आत्मन्) · होमधेनुम् (acc. sg. f. — sacrificial cow: होम sacrifice + धेनु cow) · सः (nom. sg. m. of तद् — that) · वारुणिः (nom. sg. m. — son of Varuṇa)
 
 **Imagery, sound & craft:** *sarva-kāma-duhām* — "yielding every desire": the kāmadhenu epithet turned adjective; the cow is a wish-machine with a goddess for a mother.
 

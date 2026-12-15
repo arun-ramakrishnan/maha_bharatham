@@ -164,7 +164,7 @@ Four laments for lost excellence (1.182.13); day-night brooding on burned Arjuna
 
 **What happens:** The theological turn: Time (kāla) cannot be crossed; his public vow stands broken; the question "what now?" hangs.
 
-**Word-by-word:** किम् (indecl. — what) · आश्चर्यम् (nom. sg. n. — wonder) · इतः (abl. sg. n. of इदम् — beyond this) · लोके (loc. sg. m. — in the world) · कालः (nom. sg. m. — Time) · हि (indecl. — indeed) · दुरतिक्रमः (nom. sg. m. — insurmountable: दुर् + अतिक्रम) · मिथ्याप्रतिज्ञः (nom. sg. m. — one whose vow is false: मिथ्या + प्रतिज्ञ) · लोकेषु (loc. pl. m. — before the worlds) · किम् (indecl. — what) · करिष्यामि (fut. 1 sg. of √कृ — shall I do) · सांप्रतम् (indecl. — now)
+**Word-by-word:** किम् (indecl. — what) · आश्चर्यम् (nom. sg. n. — wonder) · इतः (indecl. — beyond this) · लोके (loc. sg. m. — in the world) · कालः (nom. sg. m. — Time) · हि (indecl. — indeed) · दुरतिक्रमः (nom. sg. m. — insurmountable: दुर् + अतिक्रम) · मिथ्याप्रतिज्ञः (nom. sg. m. — one whose vow is false: मिथ्या + प्रतिज्ञ) · लोकेषु (loc. pl. m. — before the worlds) · किम् (indecl. — what) · करिष्यामि (fut. 1 sg. of √कृ — shall I do) · सांप्रतम् (indecl. — now)
 
 **Imagery, sound & craft:** the four-fold अहो (alas) is drum-beat lament; the third verse pivots from bodies to cosmology — kāla as the wall no one climbs; the self-indictment "false to my vow" is spoken before the citizens he just summoned.
 **The human moment:** grief with a conscience: he mourns not just men but his own broken word — shame braided into sorrow.
@@ -186,7 +186,7 @@ Drupada recalls honoring Yāja and Upayāja in anguish (1.182.16) — for a Bhā
 
 **What happens:** The double commission is restated to the public — slayer and bride — with the world as witness and Yāja as source.
 
-**Word-by-word:** भारद्वाजस्य (printed भारद्धाजस्य, read भारद्वाजस्य; gen. sg. m. — of Bhāradvāja) · हन्तारम् (acc. sg. m. of हन्तृ — slayer) · देवीम् (printed देवीं, read देवीम्; acc. sg. f. — queen) · च (indecl. — and) · अपि (indecl. — indeed) · अर्जुनस्य (gen. sg. m. — of Arjuna) · वै (indecl. — indeed) · लोकः (nom. sg. m. — world) · तत् (acc. sg. n. of तद् — that) · वेद (pres. 3 sg. of √विद् — knows) · यद्यपि (indecl. — even if) · तथा (indecl. — so) · याजेन (instr. sg. m. — from Yāja) · मे (instr. sg. of अस्मद् — by me) · श्रुतम् (pp. nom. sg. n. of √श्रु — heard)
+**Word-by-word:** भारद्वाजस्य (printed भारद्धाजस्य, read भारद्वाजस्य; gen. sg. m. — of Bhāradvāja) · हन्तारम् (acc. sg. m. of हन्तृ — slayer) · देवीम् (printed देवीं, read देवीम्; acc. sg. f. — queen) · च (indecl. — and) · अपि (indecl. — indeed) · अर्जुनस्य (gen. sg. m. — of Arjuna) · वै (indecl. — indeed) · लोकः (nom. sg. m. — world) · तत् (acc. sg. n. of तद् — that) · वेद (perf. 3 sg. of √विद् — knows) · यद्यपि (indecl. — even if) · तथा (indecl. — so) · याजेन (instr. sg. m. — from Yāja) · मे (instr. sg. of अस्मद् — by me) · श्रुतम् (pp. nom. sg. n. of √श्रु — heard)
 
 **Imagery, sound & craft:** the recollection compresses adhyāya 181 into two sentences — the guest's tale folds back onto itself, story inside story now inside confession.
 **The human moment:** a man auditing his own memory for what the fire cost him; the witness he cites is the officiant he paid.

@@ -31,7 +31,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** The voice here is Vargā's, fixed on refuge wealth: “‘Then, deeply distressed, we all took”.
 
-**Word-by-word:** ततो (then) · वयं (we) · प्रव्यथिताः (affrighted) · सर्वा (all (f.)) · भारतसत्तम (bhār—the shadow of a gnomon + atasat—the soul + tama—him / that) · अयाम (not a path) · शरणं (refuge) · विप्रं (sage / Brahmin) · तं (him / that) · तपोधनमच्युतम् (tapo—austerity + dha—aspirate of the preceding letter + na—not + mac—in comp. for 1. मद् + yutam—uniting)
+**Word-by-word:** ततः (indecl. — then) · वयं (nom. pl. of अस्मद् — we) · प्रव्यथिताः (pp. nom. pl. f. of प्र + √व्यथ् — deeply distressed) · सर्वाः (nom. pl. f. of सर्व — all) · भारतसत्तम (voc. sg. m. of भारतसत्तम — O best of the Bharatas) · अयाम (imperf. 1 pl. of √या — we went) · शरणं (acc. sg. n. of शरण — for refuge) · विप्रं (acc. sg. m. of विप्र — to the brahmin) · तं (acc. sg. m. of तद् — that) · तपोधनम् (acc. sg. m. of तपोधन — whose wealth is austerity) · अच्युतम् (acc. sg. m. of अच्युत — unshakable)
 
 **Imagery, sound & craft:** The picture hangs on refuge and wealth, set down in “‘Then, deeply distressed, we all took”.
 
@@ -47,7 +47,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** 1.237.2 has Vargā moves beauty youth: “Intoxicated by beauty, youth, and the”.
 
-**Word-by-word:** रूपेण (by form) · वयसा (by age) · चैव (and indeed) · कन्दर्पेण (kan—[ cf. का + darpe—Pride + ṇa—not) · च (and) · दर्पिताः (made proud) · अयुक्तं (not being yoked) · कृतवत्यः (kṛt—only ifc + avat—down- + yaḥ—who / which) · स्म (indeed (past marker)) · क्षन्तुमर्हसि (you ought to forgive) · नो (not / nor) · द्विज (twice-born)
+**Word-by-word:** रूपेण (instr. sg. n. of रूप — by beauty) · वयसा (instr. sg. n. of वयस् — by youth) · च (indecl. — and) · एव (indecl. — indeed) · कन्दर्पेण (instr. sg. m. of कन्दर्प — by the god of love) · च (indecl. — and) · दर्पिताः (pp. nom. pl. f. of √दृप् (caus.) — intoxicated) · अयुक्तम् (acc. sg. n. of अयुक्त — what is improper) · कृतवत्यः (pp. nom. pl. f. of √कृ — have done) · स्म (indecl. — past marker) · क्षन्तुम् (infinitive of √क्षम् — to forgive) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · नः (acc. pl. of अस्मद् — us) · द्विज (voc. sg. m. of द्विज — O twice-born)
 
 **Imagery, sound & craft:** Sound and surface meet in beauty and youth: “Intoxicated by beauty, youth, and the”.
 
@@ -63,7 +63,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** The verse opens with Vargā in play — “This very act is already punishment” — before attention shifts to punishment enough.
 
-**Word-by-word:** एष (this one) · एव (even / just) · वधोऽस्माकं (uncertain) · स्वयं (himself) · प्राप्तस्तपोधन (prāptas—reached + tapo—austerity + dha—aspirate of the preceding letter + na—not) · यद्धयं (uncertain) · संशितात्मानं (saṃś—together- + itāt—ifc. gone + mānaṃ—a species of plant) · प्रलोब्धुं (uncertain) · त्वामिहागताः (tvām—you (acc.) + ihāgatāḥ—come or arrived hither)
+**Word-by-word:** एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · एव (indecl. — very) · वधः (nom. sg. m. of वध — punishment) · अस्माकं (gen. pl. of अस्मद् — for us) · स्वयं (indecl. — itself) · प्राप्तः (pp. nom. sg. m. of प्र + √आप् — has come) · तपोधन (voc. sg. m. of तपोधन — O ascetic) · यत् (indecl. — that) · हि (indecl. — indeed) · अयं (nom. sg. m. of इदम् — this one) · संशितात्मानं (acc. sg. m. of संशितात्मन् — firm in self-control) · प्रलोब्धुं (infinitive of प्र + √लुभ् — to seduce) · त्वां (acc. sg. of त्वद् — you) · इह (indecl. — here) · आगताः (pp. nom. pl. f. of आ + √गम् — we came)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — punishment and enough in “This very act is already punishment”.
 
@@ -79,7 +79,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** What moves at 1.237.4 is Vargā with men women in hand: “Righteous men hold that women are”.
 
-**Word-by-word:** अवध्यास्तु (uncertain) · स्त्रियः (women) · सृष्टा (a kind of medicinal plant) · मन्यन्ते (they think) · धर्मचारिणः (observing the l°) · तस्माद्द्धमेण (uncertain) · वर्ध (lead) · त्वं (you) · नास्मान्हिंसितुमर्हसि (na—not + smān—indeed (past marker) + hiṃsi—injuring + tum—but / indeed + arhasi—you should)
+**Word-by-word:** अवध्याः (nom. pl. f. of अवध्य — not to be slain) · तु (indecl. — indeed) · स्त्रियः (nom. pl. f. of स्त्री — women) · सृष्टाः (pp. nom. pl. f. of √सृज् — created) · मन्यन्ते (pres. 3 pl. middle of √मन् — hold) · धर्मचारिणः (nom. pl. m. of धर्मचारिन् — righteous men) · तस्मात् (indecl. — therefore) · धर्मेण (printed द्धमेण, read धर्मेण; instr. sg. m. of धर्म — in dharma) · वर्ध (imper. 2 sg. of √वृध् — flourish) · त्वं (nom. sg. of त्वद् — you) · न (indecl. — not) · अस्मान् (acc. pl. of अस्मद् — us) · हिंसितुम् (infinitive of √हिंस् — to harm) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** The concrete detail is men and women: “Righteous men hold that women are”.
 
@@ -95,7 +95,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** “let this saying of the wise” — so 1.237.5 sets brahmin and dharma in motion.
 
-**Word-by-word:** सर्वभूतेषु (being everywhere) · धर्मेज्ञं (uncertain) · मैत्रं (uncertain) · ब्राह्मणमुच्यते (uncertain) · सत्यं (uncertain) · भवतु (being/was) · कल्याणं (auspicious) · एष (this one) · वादो (speaking) · मनीषिणाम् (manīṣiṇ—thoughtful + ām—toward-)
+**Word-by-word:** सर्वभूतेषु (loc. pl. n. of सर्वभूत — among all beings) · धर्मज्ञं (printed धर्मेज्ञं, read धर्मज्ञं; acc. sg. m. of धर्मज्ञ — knower of dharma) · मैत्रं (acc. sg. m. of मैत्र — friend) · ब्राह्मणम् (acc. sg. m. of ब्राह्मण — a brahmin) · उच्यते (pres. 3 sg. pass. of √वच् — is declared) · सत्यं (nom. sg. n. of सत्य — true) · भवतु (imper. 3 sg. of √भू — let it be) · कल्याणं (nom. sg. n. of कल्याण — auspicious) · एष (nom. sg. m. of एतद् — this) · वादः (nom. sg. m. of वाद — saying) · मनीषिणाम् (gen. pl. m. of मनीषिन् — of the wise)
 
 **Imagery, sound & craft:** What the eye lands on is dharma — “let this saying of the wise”.
 
@@ -111,7 +111,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** Here Vargā moves (refuge): “we have sought refuge in you”.
 
-**Word-by-word:** शरणं (refuge) · च (and) · प्रपन्नानां (arrived at) · शिष्टाः (order) · कुर्वन्ति (uncertain) · पालनम् (pāla—a herdsman + nam—not) · शरणंत्वां (śaraṇaṃ—refuge + tvāṃ—you (acc.)) · प्रपन्नाः (arrived at) · स्म (indeed (past marker)) · तस्मात्त्ं (uncertain) · क्षन्तुमर्हसि (you ought to forgive)
+**Word-by-word:** शरणं (acc. sg. n. of शरण — refuge) · च (indecl. — and) · प्रपन्नानां (gen. pl. m. of प्रपन्न — of those who seek refuge) · शिष्टाः (nom. pl. m. of शिष्ट — the noble) · कुर्वन्ति (pres. 3 pl. of √कृ — always do) · पालनम् (acc. sg. n. of पालन — protection) · शरणं (acc. sg. n. of शरण — refuge) · त्वां (acc. sg. of त्वद् — in you) · प्रपन्नाः (pp. nom. pl. m. of प्र + √पद् — have sought) · स्म (indecl. — past marker) · तस्मात् (indecl. — therefore) · त्वं (printed त्ं, read त्वं; nom. sg. of त्वद् — you) · क्षन्तुम् (infinitive of √क्षम् — to forgive) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** “we have sought refuge in you”: the visible furniture of the verse is refuge.
 
@@ -127,7 +127,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on grace: “Addressed thus, that righteous brahmin of”.
 
-**Word-by-word:** एवमुक्तः (thus addressed) · स (he / that) · धर्मात्मा (the dharma-souled one) · ब्राह्मणः (Brahmin) · शुभकर्मकृत् (śubha—flashing or flitting past + karma—deed + kṛt—only ifc) · प्रसादं (favour) · कृतवान्वीर (kṛt—only ifc + avān—down- + vīra—hero) · रविसोमसमप्रभः (ravi—the sun + sau—he / that + mas—= मास् in चन्द्र॑-मस् + am—not- + aprabhaḥ—obscure)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · स (nom. sg. m. of तद् — he) · धर्मात्मा (nom. sg. m. of धर्मात्मन् — the righteous one) · ब्राह्मणः (nom. sg. m. of ब्राह्मण — brahmin) · शुभकर्मकृत् (nom. sg. m. of शुभकर्मकृत् — of pure deeds) · प्रसादं (acc. sg. m. of प्रसाद — grace) · कृतवान् (pp. nom. sg. m. of √कृ — showed) · वीर (voc. sg. m. of वीर — O warrior) · रविसोमसमप्रभः (nom. sg. m. of रविसोमसमप्रभ — radiant as the sun and moon)
 
 **Imagery, sound & craft:** The picture hangs on grace, set down in “Addressed thus, that righteous brahmin of”.
 
@@ -143,7 +143,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** The brahmin takes the floor at 1.237.8 over words — “yet this ‘hundred’ of mine is”.
 
-**Word-by-word:** शतं (hundred) · शतसहस्रं (sg. or pl. a h° thousand) · तु (but / indeed) · सर्वमक्षय्यवाचकम् (sarva—all + makṣay—the concealing of one's own defects + ya—who / which + vāc—a word + akam—the suffix अक) · परिमाणं (measuring) · शतं (hundred) · त्वेतन्नेदमक्षय्यवाचकम् (uncertain)
+**Word-by-word:** शतं (nom. sg. n. of शत — a hundred) · शतसहस्रं (nom. sg. n. of शतसहस्र — a hundred thousand) · तु (indecl. — but) · सर्वम् (nom. sg. n. of सर्व — all) · अक्षय्यवाचकम् (nom. sg. n. of अक्षय्यवाचक — terms for the endless) · परिमाणं (nom. sg. n. of परिमाण — measure) · शतं (nom. sg. n. of शत — the hundred) · तु (indecl. — but) · एतत् (nom. sg. n. of एतद् — this) · न (indecl. — not) · इदम् (nom. sg. n. of इदम् — this) · अक्षय्यवाचकम् (nom. sg. n. of अक्षय्यवाचक — a term for the endless)
 
 **Imagery, sound & craft:** Sound and surface meet in words: “yet this ‘hundred’ of mine is”.
 
@@ -159,7 +159,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** The move at 1.237.9 is The brahmin's — “And when a foremost among men”.
 
-**Word-by-word:** यदा (when) · च (and) · वो (your / you (pl.)) · ग्राहभूता (having become a crocodile) · गृह्यन्तीः (gṛhy—only ifc. ‘seizing’ + antīḥ—an oven) · पुरुषाञ्चले (uncertain) · उत्कर्षति (uncertain) · जलात्तस्मात्स्थलं (uncertain) · पुरुषसत्तमः (best of men)
+**Word-by-word:** यदा (indecl. — when) · च (indecl. — and) · वः (gen. pl. of त्वद् — of you) · ग्राहभूताः (nom. pl. f. of ग्राहभूता — as crocodiles) · गृह्यन्तीः (pres. part. acc. pl. f. of √ग्रह् — seizing) · पुरुषान् (acc. pl. m. of पुरुष — men) · जले (printed ...चले, read जले; loc. sg. n. of जल — in the water) · उत्कर्षति (pres. 3 sg. of उत् + √कृष् — drags out) · जलात् (abl. sg. n. of जल — from the water) · तस्मात् (abl. sg. n. of तद् — from that) · स्थलं (acc. sg. n. of स्थल — onto dry land) · पुरुषसत्तमः (nom. sg. m. of पुरुषसत्तम — a foremost among men)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — men and land in “And when a foremost among men”.
 
@@ -175,7 +175,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** At 1.237.10, The brahmin moves — “then all of you shall regain” — and the turn falls on falsehood.
 
-**Word-by-word:** तदा (then) · यूयं (you (pl.)) · पुनः (again) · सर्वाः (all (f. pl.)) · स्वं (his own) · रूपं (form) · प्रतिपत्स्यथ (pratipat—N. of a prince + sya—pron. base of 3rd person + tha—aspirate of the preceding letter) · अनृतं (falsehood) · नोक्तपूर्व (uncertain) · मे (my / to me) · हसतापि (ha—indeed + sa—he / that + tāpi—heating) · कदाचन (kadā—when? + ca—and + na—not)
+**Word-by-word:** तदा (indecl. — then) · यूयं (nom. pl. of युष्मद् — you) · पुनः (indecl. — again) · सर्वाः (nom. pl. f. of सर्व — all) · स्वं (acc. sg. n. of स्व — your own) · रूपं (acc. sg. n. of रूप — form) · प्रतिपत्स्यथ (fut. 2 pl. of प्रति + √पद् — shall regain) · अनृतं (nom. sg. n. of अनृत — falsehood) · न (indecl. — never) · उक्तपूर्वम् (nom. sg. n. of उक्तपूर्व — spoken before) · मे (instr. sg. of अस्मद् — by me) · हसता (instr. sg. m. of हसत् — in jest) · अपि (indecl. — even) · कदाचन (indecl. — ever)
 
 **Imagery, sound & craft:** The concrete detail is falsehood: “then all of you shall regain”.
 
@@ -191,7 +191,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** The brahmin is the mover at 1.237.11: “`“And` `from` `that` `time` `onward,` `all`”, which puts name women on the table.
 
-**Word-by-word:** तानि (those (n.)) · सर्वाणि (all (n. pl.)) · तीर्थानि (shrines) · ततः (then / from that) · प्रभृति (a throw or stroke) · चैव (and indeed) · ह (indeed) · नारीतीर्थानि (nārī—woman + tīrthā—ford / shrine + ni—down-) · नाम्नेह (nāmne—by name + ha—indeed) · ख्यातिं (‘declaration’) · यास्यन्ति (uncertain) · सर्वशः (from all sides) · पुण्यानि (merits) · च (and) · भविष्यन्ति (they will be) · पावनानि (pāvan—drinking + āni—mouth) · मनीषिणां (uncertain)
+**Word-by-word:** तानि (nom. pl. n. of तद् — those) · सर्वाणि (nom. pl. n. of सर्व — all) · तीर्थानि (nom. pl. n. of तीर्थ — tīrthas) · ततः (indecl. — from that) · प्रभृति (indecl. — onward) · च (indecl. — and) · एव (indecl. — indeed) · ह (indecl. — indeed) · नारीतीर्थानि (nom. pl. n. of नारीतीर्थ — Nārītīrthas) · नाम्ना (instr. sg. n. of नामन् — by the name) · इह (indecl. — here) · ख्यातिं (acc. sg. f. of ख्याति — renown) · यास्यन्ति (fut. 3 pl. of √या — shall win) · सर्वशः (indecl. — everywhere) · पुण्यानि (nom. pl. n. of पुण्य — sacred) · च (indecl. — and) · भविष्यन्ति (fut. 3 pl. of √भू — shall become) · पावनानि (nom. pl. n. of पावन — purifying) · मनीषिणाम् (gen. pl. m. of मनीषिन् — for the wise)
 
 **Imagery, sound & craft:** What the eye lands on is name and women — “`“And` `from` `that` `time` `onward,` `all`”.
 
@@ -207,7 +207,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** Vargā speaks, and bowing reverence is the burden: “Then, bowing in reverence to that”.
 
-**Word-by-word:** ततोऽभिवाद्य (then + having saluted) · तं (him / that) · विप्रं (sage / Brahmin) · कृत्वा (having done / made) · चापि (and also) · प्रदक्षिणम् (circumambulation) · अचिन्तयामोऽपसृत्य (uncertain) · तस्माद्देशात्सुदुःखिताः (uncertain)
+**Word-by-word:** ततः (indecl. — then) · अभिवाद्य (gerund of अभि + √वद् — having saluted) · तं (acc. sg. m. of तद् — him) · विप्रं (acc. sg. m. of विप्र — brahmin) · कृत्वा (gerund of √कृ — having made) · च (indecl. — and) · अपि (indecl. — also) · प्रदक्षिणम् (acc. sg. n. of प्रदक्षिण — circumambulation) · अचिन्तयामः (imperf. 1 pl. of चिन्त् (caus.) of √चिन्त् — we reflected) · अपसृत्य (gerund of अप + √सृ — having departed) · तस्मात् (abl. sg. m. of तद् — from that) · देशात् (abl. sg. m. of देश — place) · सुदुःखिताः (nom. pl. f. of सुदुःखिता — deeply sorrowful)
 
 **Imagery, sound & craft:** “Then, bowing in reverence to that”: the visible furniture of the verse is bowing and reverence.
 
@@ -223,7 +223,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** The verse opens with Vargā in play — “Where indeed might we all, within” — before attention shifts to might beauty.
 
-**Word-by-word:** क्व (where?) · नु (now / indeed) · नाम (by name / indeed) · वयं (we) · सर्वाः (all (f. pl.)) · कालेनाल्पेन (uncertain) · तं (him / that) · नरम् (man) · समागच्छेम (uncertain) · यो (who) · नस्तद्रूपमापादयेत्पुनः (nastad—the nose + rūpa—form + mā—do not / may not + pād—also ifc + ayet—a vocative particle + punaḥ—again)
+**Word-by-word:** क्व (indecl. — where) · नु (indecl. — indeed) · नाम (indecl. — pray) · वयं (nom. pl. of अस्मद् — we) · सर्वाः (nom. pl. f. of सर्व — all) · कालेन (instr. sg. m. of काल — within a time) · अल्पेन (instr. sg. m. of अल्प — short) · तं (acc. sg. m. of तद् — that) · नरं (acc. sg. m. of नर — man) · समागच्छेम (opt. 1 pl. of सम् + आ + √गम् — might we encounter) · यः (nom. sg. m. of यद् — who) · नः (gen. pl. of अस्मद् — our) · तत् (acc. sg. n. of तद् — that) · रूपम् (acc. sg. n. of रूप — form) · आपादयेत् (opt. 3 sg. of आ + √पद् (caus.) — would restore) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** The picture hangs on might and beauty, set down in “Where indeed might we all, within”.
 
@@ -239,7 +239,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** What moves at 1.237.14 is Nārada with pondered moment in hand: “Hardly had we pondered thus for”.
 
-**Word-by-word:** ता (uncertain) · वयं (we) · चिन्तयित्वैव (uncertain) · मुहूर्तादिव (muhūrtā—N. of a daughter of Dakṣa + diva—heaven) · भारत (Bhārata (descendant of Bharata)) · दृष्टवत्यो (dṛṣṭa—seen + vat—an affix + yo—who) · महाभागं (mahā—great + bhāgaṃ—a part) · देवर्षिमुत (uncertain) · नारदम् (Nārada)
+**Word-by-word:** ताः (nom. pl. f. of तद् — those) · वयं (nom. pl. of अस्मद् — we) · चिन्तयित्वा (gerund of √चिन्त् (caus.) — having pondered) · एव (indecl. — just) · मुहूर्तात् (abl. sg. m. of मुहूर्त — after a moment) · इव (indecl. — as if) · भारत (voc. sg. m. of भारत — O Bhārata) · दृष्टवत्यः (pp. nom. pl. f. of √दृश् — having beheld) · महाभागं (acc. sg. m. of महाभाग — illustrious) · देवर्षिम् (acc. sg. m. of देवर्षि — divine sage) · उत (indecl. — indeed) · नारदम् (acc. sg. m. of नारद — Nārada)
 
 **Imagery, sound & craft:** Sound and surface meet in pondered and moment: “Hardly had we pondered thus for”.
 
@@ -255,7 +255,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** “Overjoyed at seeing that divine seer” — so 1.237.15 sets Arjuna and overjoyed seer in motion.
 
-**Word-by-word:** संप्रृष्टाः (uncertain) · स्म (indeed (past marker)) · तं (him / that) · दृष्ट्या (by sight / at the sight) · देवर्षिममितद्युतिम् (devarṣi—N. of Śiva + mami—my + tad—that + yutim—uniting) · अभिवाद्य (having saluted) · च (and) · तं (him / that) · पार्थ (Pārtha (Arjuna)) · स्थिताः (standing) · स्म (indeed (past marker)) · ब्रीडिताननाः (uncertain)
+**Word-by-word:** संहृष्टाः (printed संप्रृष्टाः, read संहृष्टाः; pp. nom. pl. f. of सम् + √हृष् — overjoyed) · स्म (indecl. — past marker) · तं (acc. sg. m. of तद् — him) · दृष्ट्या (instr. sg. f. of दृष्टि — at the sight) · देवर्षिम् (acc. sg. m. of देवर्षि — divine sage) · अमितद्युतिम् (acc. sg. m. of अमितद्युति — of boundless splendor) · अभिवाद्य (gerund of अभि + √वद् — having saluted) · च (indecl. — and) · तं (acc. sg. m. of तद् — him) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · स्थिताः (pp. nom. pl. f. of √स्था — stood) · स्म (indecl. — past marker) · व्रीडिताननाः (printed ब्रीडिताननाः, read व्रीडिताननाः; nom. pl. f. of व्रीडितानन — with bashful faces)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — overjoyed and seer in “Overjoyed at seeing that divine seer”.
 
@@ -271,7 +271,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** Here Vargā asked (sorrow words): “‘He asked us the root of”.
 
-**Word-by-word:** स (he / that) · नोऽपृच्छद्युःखमूलमुक्तवत्यो (uncertain) · वयं (we) · च (and) · तम् (him / that) · श्रुत्वा (having heard) · तत्र (there) · यथावृत्तमिदं (ya—who / which + thā—aspirate of the preceding letter + vṛt—a troop of followers or soldiers + tam—him / that + idaṃ—this) · वचनमब्रवीत् (vaca—speaking + nam—not + abravīt—spoke)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · नः (acc. pl. of अस्मद् — us) · अपृच्छत् (imperf. 3 sg. of √प्रच्छ् — asked) · दुःखमूलम् (printed युःखमूलम्, read दुःखमूलम्; acc. sg. n. of दुःखमूल — the root of sorrow) · उक्तवत्यः (pp. nom. pl. f. of √वच् — having told) · वयं (nom. pl. of अस्मद् — we) · च (indecl. — and) · तम् (acc. sg. m. of तद् — him) · श्रुत्वा (gerund of √श्रु — having heard) · तत्र (indecl. — there) · यथावृत्तम् (acc. sg. n. of यथावृत्त — all that had occurred) · इदं (acc. sg. n. of इदम् — these) · वचनम् (acc. sg. n. of वचन — words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** The concrete detail is sorrow and words: “‘He asked us the root of”.
 
@@ -287,7 +287,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** 1.237.17 brings Vargā forward on ocean shore — “go to them without delay!”.
 
-**Word-by-word:** दक्षिणे (on the right) · सागरानूपे (sā—she / that + garān—swallowing + ūpe—a kind of Nidhana) · पञ्च (five) · तीर्थानि (shrines) · सन्ति (there are) · वै (indeed) · पुण्यानि (merits) · रमणीयानि (rama—pleasing + ṇi—down- + yā—who / which (f.) + ni—down-) · तानि (those (n.)) · गच्छत (uncertain) · मा (do not / may not) · चिरं (for a long time)
+**Word-by-word:** दक्षिणे (loc. sg. m. of दक्षिण — on the southern) · सागरानूपे (loc. sg. m. of सागरानूप — ocean shore) · पञ्च (nom. pl. n. of पञ्चन् — five) · तीर्थानि (nom. pl. n. of तीर्थ — tīrthas) · सन्ति (pres. 3 pl. of √अस् — there are) · वै (indecl. — indeed) · पुण्यानि (nom. pl. n. of पुण्य — sacred) · रमणीयानि (nom. pl. n. of रमणीय — delightful) · तानि (acc. pl. n. of तद् — to them) · गच्छत (imper. 2 pl. of √गम् — go) · मा (indecl. — not) · चिरं (acc. sg. n. of चिर used adverbially — long)
 
 **Imagery, sound & craft:** What the eye lands on is ocean and shore — “go to them without delay!”.
 
@@ -303,7 +303,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** Arjuna moves men son (1.237.18): “There, before long, the tiger among”.
 
-**Word-by-word:** तत्राशु (tat—that + rāśu—a measure of quantity) · पुरुषव्याघ्रः (tiger among men) · पाण्डवेयो (id) · धनञ्चयः (Dhanañjaya (Arjuna)) · मोक्षयिष्यति (uncertain) · शुद्धात्मा (śuddhāt—cleansed + mā—do not / may not) · दुःखादस्मान्न (duḥ—in comp. for दुस् + khād—a fountain + asmān—us + na—not) · संशयः (doubt)
+**Word-by-word:** तत्र (indecl. — there) · आशु (indecl. — before long) · पुरुषव्याघ्रः (nom. sg. m. of पुरुषव्याघ्र — tiger among men) · पाण्डवेयः (nom. sg. m. of पाण्डवेय — son of Pāṇḍu) · धनञ्जयः (printed धनञ्चयः, read धनञ्जयः; nom. sg. m. of धनञ्जय — Dhanañjaya) · मोक्षयिष्यति (fut. 3 sg. of √मुच् (caus.) — will deliver) · शुद्धात्मा (nom. sg. m. of शुद्धात्मन् — pure of soul) · दुःखात् (abl. sg. n. of दुःख — from misery) · अस्मान् (acc. pl. of अस्मद् — us) · न (indecl. — not) · संशयः (nom. sg. m. of संशय — doubt)
 
 **Imagery, sound & craft:** “There, before long, the tiger among”: the visible furniture of the verse is men and son.
 
@@ -319,7 +319,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** The voice here is Having's, fixed on words: “Hearing his words, O hero, we”.
 
-**Word-by-word:** इत्युक्त्वा (uncertain) · नारदः (Nārada) · सर्वास्त्रैवान्तरधीयत (sarvāstra—having all weapons + ivān—like + tarad—a kind of a duck + hi—for / indeed + yata—which / that) · तस्य (of him / its) · सर्वा (all (f.)) · वयं (we) · वीर (hero) · श्रुत्वा (having heard) · वाक्यमितो (vāk—speech + ya—who / which + mito—anything set up or erected) · गताः (gone) · तदिदं (tad—that + idaṃ—this) · सत्यमेवाद्य (uncertain) · मोक्षिताहं (uncertain) · त्वयाऽनघ (by you + O sinless one)
+**Word-by-word:** इत्युक्त्वा (gerund of इति + √वच् — having said this) · नारदः (nom. sg. m. of नारद — Nārada) · सर्वाः (nom. pl. f. of सर्व — all of them) · तत्रैव (printed ...स्त्रैव, read तत्रैव; indecl. तत्र + एव — there itself) · अन्तरधीयत (imperf. 3 sg. middle of अन्तर् + √धा — vanished) · तस्य (gen. sg. m. of तद् — his) · सर्वाः (nom. pl. f. of सर्व — all) · वयं (nom. pl. of अस्मद् — we) · वीर (voc. sg. m. of वीर — O hero) · श्रुत्वा (gerund of √श्रु — having heard) · वाक्यम् (acc. sg. n. of वाक्य — words) · इतः (indecl. — here) · गताः (pp. nom. pl. f. of √गम् — came) · तत् (nom. sg. n. of तद् — that) · इदं (nom. sg. n. of इदम् — this) · सत्यम् (nom. sg. n. of सत्य — true) · एव (indecl. — indeed) · अद्य (indecl. — today) · मोक्षिता (pp. nom. sg. f. of √मुच् (caus.) — freed) · अहं (nom. sg. of अस्मद् — I) · त्वया (instr. sg. of त्वद् — by you) · अनघ (voc. sg. m. of अनघ — O sinless one)
 
 **Imagery, sound & craft:** The picture hangs on words, set down in “Hearing his words, O hero, we”.
 
@@ -335,7 +335,7 @@ The range opens at 1.237.1 with Vargā — ‘Then, deeply distressed, we all to
 
 **What happens:** At 1.237.20, Having moves — “Here in the water dwell those” — and the turn falls on water dwell.
 
-**Word-by-word:** एतास्तु (a hind + tu—but/indeed) · मम (my) · ताः (they (f.)) · सख्यश्चतस्रोऽन्या (uncertain) · जले (in water) · श्रिताः (going to) · कुरु (Kuru) · कर्म (deed) · शुभं (in comp. for शुभम्) · वीर (hero) · एताः (a hind) · सर्वा (all (f.)) · विमोक्षय (having the being loosened or undone)
+**Word-by-word:** एताः (nom. pl. f. of एतद् — these) · तु (indecl. — and) · मम (gen. sg. of अस्मद् — my) · ताः (nom. pl. f. of तद् — those) · सख्यः (nom. pl. f. of सखी — companions) · चतस्रः (nom. pl. f. of चतसृ — four) · अन्याः (nom. pl. f. of अन्य — other) · जले (loc. sg. n. of जल — in the water) · श्रिताः (pp. nom. pl. f. of √श्रि — dwelling) · कुरु (imper. 2 sg. of √कृ — perform) · कर्म (acc. sg. n. of कर्मन् — deed) · शुभं (acc. sg. n. of शुभ — noble) · वीर (voc. sg. m. of वीर — O hero) · एताः (nom. pl. f. of एतद् — them) · सर्वाः (nom. pl. f. of सर्व — all) · विमोक्षय (imper. 2 sg. of √मुच् (caus.) — deliver)
 
 **Imagery, sound & craft:** Sound and surface meet in water and dwell: “Here in the water dwell those”.
 

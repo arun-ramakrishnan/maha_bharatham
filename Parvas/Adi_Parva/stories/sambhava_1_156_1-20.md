@@ -22,7 +22,7 @@ Duryodhana's joy at the departure (1.156.1) crystallizes into a resolution taken
 
 **What happens:** The frame-verse registers the plot's emotional fact: the lawful dispatch of the Pāṇḍavas is, to Duryodhana, pure joy — because he knows what the dispatch is for.
 
-**Word-by-word:** धृतराष्ट्रप्रयुक्तेषु पाण्डुपुत्रेषु भारत (when the sons of Pāṇḍu had been dispatched by Dhṛtarāṣṭra, O Bharata) · दुर्योधनः परम् हर्षम् अगच्छत् (Duryodhana felt supreme delight) · सः दुरात्मवान् (that evil-minded one).
+**Word-by-word:** धृतराष्ट्रप्रयुक्तेषु (loc. pl. m. of धृतराष्ट्रप्रयुक्त — when dispatched by Dhṛtarāṣṭra) · पाण्डुपुत्रेषु (loc. pl. m. of पाण्डुपुत्र — the sons of Pāṇḍu) · भारत (voc. sg. m. of भरत — O Bharata) · दुर्योधनः (nom. sg. m. of दुर्योधन — Duryodhana) · परमम् (acc. sg. m. of परम — supreme) · हर्षम् (acc. sg. m. of हर्ष — delight) · अगच्छत् (imperfect 3 sg. of √गम् — felt) · सः (nom. sg. m. of तद् — that) · दुरात्मा (nom. sg. m. of दुरात्मन् — evil-minded one)
 
 > दहने सह पुत्रायाः कुन्त्या मतिमकुर्वत। मन्त्रयित्वा स तैः सार्धं दुरात्मा धृतराष्ट्रजः ॥ २ ॥
 
@@ -30,7 +30,7 @@ Duryodhana's joy at the departure (1.156.1) crystallizes into a resolution taken
 
 **What happens:** The arson plot is formally resolved by the three architects of the Pāṇḍavas' ruin, in counsel together.
 
-**Word-by-word:** ततः सुबलपुत्रश्च कर्णदुर्योधनौ अपि (then the son of Subala, and Karṇa and Duryodhana too) · दहने सहपुत्रायाः कुन्त्याः मतिम् अकुर्वत (resolved upon the burning of Kuntī together with her sons) · मन्त्रयित्वा सः तैः सार्धम् (having taken counsel with them) · दुरात्मा धृतराष्ट्रजः (the evil-minded son of Dhṛtarāṣṭra).
+**Word-by-word:** ततः (indecl. — then) · सुबलपुत्रः (nom. sg. m. of सुबलपुत्र — the son of Subala) · च (indecl. — and) · कर्णदुर्योधनौ (nom. du. m. of कर्णदुर्योधन — Karṇa and Duryodhana too) · अपि (indecl. — too) · दहने (loc. sg. n. of दहन — upon the burning) · सहपुत्रायाः (gen. sg. f. of सहपुत्रा — together with her sons) · कुन्त्याः (gen. sg. f. of कुन्ती — of Kuntī) · मतिम् (acc. sg. f. of मति — resolution) · अकुर्वत (imperfect 3 pl. of √कृ — resolved) · मन्त्रयित्वा (gerund of √मन्त्र् — having taken counsel) · सः (nom. sg. m. of तद् — he) · तैः (instr. pl. m. of तद् — with them) · सार्धम् (indecl. — together with) · दुरात्मा (nom. sg. m. of दुरात्मन् — the evil-minded) · धृतराष्ट्रजः (nom. sg. m. of धृतराष्ट्रज — son of Dhṛtarāṣṭra)
 
 > स पुरोचनमेकान्तमानीय भरतर्षभ। गृहीत्वा दक्षिणे पाणौ सचिवं वाक्यमब्रवीत् ॥ ३ ॥
 
@@ -38,7 +38,7 @@ Duryodhana's joy at the departure (1.156.1) crystallizes into a resolution taken
 
 **What happens:** Duryodhana stages the commission as a rite: privacy, then the ritual grasp of the right hand — the gesture of a sworn transaction — before a word is uttered.
 
-**Word-by-word:** सः पुरोचनम् एकान्तम् आनीय भरतर्षभ (leading Purocana to a secluded place, O bull of the Bharatas) · गृहीत्वा दक्षिणे पाणौ (grasping him by the right hand) · सचिवम् वाक्यम् अब्रवीत् (spoke these words to his counselor).
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · पुरोचनम् (acc. sg. m. of पुरोचन — Purocana) · एकान्तम् (acc. sg. m. of एकान्त — to a secluded place) · आनीय (gerund of √नी — leading) · भरतर्षभ (voc. sg. m. of भरतर्षभ — O bull of the Bharatas) · गृहीत्वा (gerund of √ग्रह् — grasping) · दक्षिणे (loc. sg. m. of दक्षिण — by the right) · पाणौ (loc. sg. m. of पाणि — hand) · सचिवम् (acc. sg. m. of सचिव — to his counselor) · वाक्यम् (acc. sg. n. of वाक्य — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 > ममेयं वसुसंपूर्णा पुरोचन वसुन्धरा। यथैव भविता तात तथा त्वं द्रष्ट्रमर्हसि ॥ ४ ॥
 
@@ -46,7 +46,7 @@ Duryodhana's joy at the departure (1.156.1) crystallizes into a resolution taken
 
 **What happens:** The commission's premise is stated as settled fact: the earth already belongs to Duryodhana; Purocana's task is only to make reality agree with the claim.
 
-**Word-by-word:** मम इयम् वसुसंपूर्णा पुरोचन वसुन्धरा (this wealth-filled earth, O Purocana, is mine) · यथा एव भविता तात (that it becomes so indeed, dear friend) · तथा त्वम् द्रष्ट्रम् अर्हसि (you ought to see to it).
+**Word-by-word:** मम (gen. sg. of अस्मद् — mine) · इयम् (nom. sg. f. of इदम् — this) · वसुसम्पूर्णा (nom. sg. f. of वसुसम्पूर्णा — wealth-filled) · पुरोचन (voc. sg. m. of पुरोचन — O Purocana) · वसुन्धरा (nom. sg. f. of वसुन्धरा — earth) · यथा (indecl. — that it becomes) · एव (indecl. — indeed) · भविता (future 3 sg. of √भू — becomes so) · तात (voc. sg. m. of तात — dear friend) · तथा (indecl. — so) · त्वम् (nom. sg. of त्वद् — you) · द्रष्टुम् (infinitive of √दृश् — to see) · अर्हसि (pres. 2 sg. of √अर्ह् — ought)
 
 **Imagery:** The block opens in interiors — delight in the heart, counsel among three, a secluded spot, a gripped hand — and then moves outward through architecture: walls, plaster, beams, a doorway. The imagery of the whole adhyāya is the imagery of building, and every element of it is combustible.
 
@@ -64,7 +64,7 @@ Flattery binds the instrument (1.156.5); the terms are secrecy and uprooting of 
 
 **What happens:** Duryodhana names Purocana his most trusted ally — trust being, in this plot, not a virtue honored but an asset spent.
 
-**Word-by-word:** न हि मे कश्चित् अन्यः अस्ति विश्वासिकतरस्त्वया (I have no one more trustworthy than you) · सहायः येन सन्धाय (an ally with whom, joining hands) · मन्त्रयेयम् यथा त्वया (I might take counsel as with you).
+**Word-by-word:** न (indecl. — not) · हि (indecl. — indeed) · मे (dat. sg. of अस्मद् — I have) · कश्चित् (nom. sg. m. of किम् — no one) · अन्यः (nom. sg. m. of अन्य — any other) · अस्ति (pres. 3 sg. of √अस् — is) · विश्वासिकतरः (nom. sg. m. of विश्वासिकतर — more trustworthy) · त्वया (instr. sg. of त्वद् — than you) · सहायः (nom. sg. m. of सहाय — an ally) · येन (instr. sg. m. of यद् — with whom) · सन्धाय (gerund of √धा — joining hands) · मन्त्रयेयम् (optative 1 sg. of √मन्त्र् — I might take counsel) · यथा (indecl. — as) · त्वया (instr. sg. of त्वद् — with you)
 
 > संरक्ष तात मन्त्रं च सपत्नांश्च ममोद्धर। निपुणेनाभ्युपायेन यद्भवीमि तथा कुरु ॥ ६ ॥
 
@@ -72,7 +72,7 @@ Flattery binds the instrument (1.156.5); the terms are secrecy and uprooting of 
 
 **What happens:** The commission's two operative verbs: guard (the counsel) and uproot (the rivals) — obedience to be executed by clever means, exactly as instructed.
 
-**Word-by-word:** संरक्ष तात मन्त्रम् च (guard this mantra — secret counsel — dear friend) · सपत्नाम् श्च मम उद्धर (and uproot my rivals) · निपुणेन अभ्युपायेन (by a clever expedient) · यद् भवीमि तथा कुरु (do exactly as I say).
+**Word-by-word:** संरक्ष (imperative 2 sg. of √रक्ष् — guard) · तात (voc. sg. m. of तात — dear friend) · मन्त्रम् (acc. sg. m. of मन्त्र — this secret counsel) · च (indecl. — and) · सपत्नान् (acc. pl. m. of सपत्न — my rivals) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · उद्धर (imperative 2 sg. of √हृ — uproot) · निपुणेन (instr. sg. m. of निपुण — by a clever) · अभ्युपायेन (instr. sg. m. of अभ्युपाय — expedient) · यथा (indecl. — as) · भवीमि (pres. 1 sg. of √भू — I say) · तथा (indecl. — so) · कुरु (imperative 2 sg. of √कृ — do exactly)
 
 > पाण्डवा धृतराष्ट्रण प्रेषिता वारणावतम्। उत्सवे विहरिष्यन्ति धृतराष्ट्रस्य शासनात् ॥ ७ ॥
 
@@ -80,7 +80,7 @@ Flattery binds the instrument (1.156.5); the terms are secrecy and uprooting of 
 
 **What happens:** Duryodhana recites the pretext as established fact: the victims will travel lawfully, at the king's command, to the festival manufactured for them in adhyāya 155.
 
-**Word-by-word:** पाण्डवाः धृतराष्ट्रेण प्रेषिताः वारणावतम् (the Pāṇḍavas, sent by Dhṛtarāṣṭra to Vāraṇāvata) · उत्सवे विहरिष्यन्ति (they will sport at the festival) · धृतराष्ट्रस्य शासनात् (under Dhṛtarāṣṭra's command).
+**Word-by-word:** पाण्डवाः (nom. pl. m. of पाण्डव — the Pāṇḍavas) · धृतराष्ट्रेण (instr. sg. m. of धृतराष्ट्र — by Dhṛtarāṣṭra) · प्रेषिताः (pp. nom. pl. m. of √प्रेष् — sent) · वारणावतम् (acc. sg. n. of वारणावत — to Vāraṇāvata) · उत्सवे (loc. sg. m. of उत्सव — at the festival) · विहरिष्यन्ति (future 3 pl. of √हृ — they will sport) · धृतराष्ट्रस्य (gen. sg. m. of धृतराष्ट्र — of Dhṛtarāṣṭra) · शासनात् (abl. sg. n. of शासन — under command)
 
 > स त्वं रासभयुक्तेन स्यन्दनेनाशुगामिना। वारणावतमद्यैव यथा यासि तथा कुरु ॥ ८ ॥
 
@@ -88,7 +88,7 @@ Flattery binds the instrument (1.156.5); the terms are secrecy and uprooting of 
 
 **What happens:** The first concrete order: same-day departure by the fast mule-chariot, so that the house is ready before the guests arrive.
 
-**Word-by-word:** सः त्वम् रासभयुक्तेन स्यन्दनेन आशुगामिना (in a swift chariot yoked to mules) · वारणावतम् अद्य एव (to Vāraṇāvata this very day) · यथा यासि तथा कुरु (arrange it so that you go).
+**Word-by-word:** सः (nom. sg. m. of तद् — that) · त्वम् (nom. sg. of त्वद् — you) · रासभयुक्तेन (instr. sg. m. of रासभयुक्त — yoked to mules) · स्यन्दनेन (instr. sg. m. of स्यन्दन — in a swift chariot) · आशुगामिना (instr. sg. m. of आशुगामिन् — swift-going) · वारणावतम् (acc. sg. n. of वारणावत — to Vāraṇāvata) · अद्य (indecl. — this very day) · एव (indecl. — very) · यथा (indecl. — so that) · यासि (aorist 2 sg. of √या — go) · तथा (indecl. — so) · कुरु (imperative 2 sg. of √कृ — arrange it)
 
 ## 1.156.9–13 — The Anatomy of the Trap [Saṃbhavaparva]
 
@@ -100,7 +100,7 @@ Five verses of pure construction manual: the site and shell (1.156.9), the incen
 
 **What happens:** The trap is specified as architecture: a caturśāla (four-winged mansion), rich and well-enclosed, sited on the city's edge — splendid enough to delight, isolated enough to burn unobserved.
 
-**Word-by-word:** तत्र गत्वा (going there) · चतुःशालम् गृहम् परमसंवृतम् (a well-enclosed four-winged mansion — caturśāla) · नगरोपान्तम् आश्रित्य (resting on the outskirts of the city) · कारयेथाः महाधनम् (have a richly costly one built).
+**Word-by-word:** तत्र (indecl. — there) · गत्वा (gerund of √गम् — going) · चतुःशालम् (acc. sg. n. of चतुःशाल — a four-winged) · गृहम् (acc. sg. n. of गृह — mansion) · परमसंवृतम् (pp. acc. sg. n. of परमसंवृत — well-enclosed) · नगरोपान्तम् (acc. sg. m. of नगरोपान्त — resting on the outskirts of the city) · आश्रित्य (gerund of √श्रि —) · कारयेथाः (optative 2 sg. of √कृ — have a richly costly one built) · महाधनम् (acc. sg. n. of महाधन — costly)
 
 > शणसर्जरसादीनि यानि द्रव्याणि कानिचित्। आग्रेयान्युत सन्तीह तानि तत्र प्रदापय ॥ १० ॥
 
@@ -108,7 +108,7 @@ Five verses of pure construction manual: the site and shell (1.156.9), the incen
 
 **What happens:** The house is to be filled with every combustible available: hemp, sarja-resin, and all such materials.
 
-**Word-by-word:** शणसर्जरसादीनि यानि द्रव्याणि कानिचित् (whatever substances there are — hemp, resin, and the like) · आग्रेयानि उत सन्ति इह (incendiary ones existing here) · तानि तत्र प्रदापय (have them placed inside it).
+**Word-by-word:** शणसर्जरसादीनि (acc. pl. n. of शणसर्जरसादि — hemp, resin, and the like) · यानि (nom. pl. n. of यद् — whatever) · द्रव्याणि (nom. pl. n. of द्रव्य — substances there are) · कानिचित् (nom. pl. n. of किम् — whatever) · आग्नेयानि (nom. pl. n. of आग्नेय — incendiary ones) · उत (indecl. — ) · सन्ति (pres. 3 pl. of √अस् — existing) · इह (indecl. — here) · तानि (acc. pl. n. of तद् — them) · तत्र (indecl. — inside it) · प्रदापय (imperative 2 sg. of √आप् — have them placed)
 
 > बल्वजेन च संमिश्रं मधूच्छिष्टेन चैव हि। सर्पिस्तैलवसाभिश्च लाक्षया चाप्यनल्पया। मृत्तिकां मिश्रयित्वा त्वं लेपं कुड्येषु दापय ॥ ११ ॥
 
@@ -116,7 +116,7 @@ Five verses of pure construction manual: the site and shell (1.156.9), the incen
 
 **What happens:** Even the plaster is weaponized: clay kneaded with balvaja grass, beeswax, ghee, oil, fat, and plenty of lac, spread on the walls.
 
-**Word-by-word:** बल्वजेन च संमिश्रम् मधूच्छिष्टेन च एव हि (mixed with balvaja grass and with beeswax — madhūcchiṣṭa) · सर्पिस्तैलवसाभिश्च लाक्षया च अपि अनल्पया (and with clarified butter, oil, fat, and abundant lac) · मृत्तिकाम् मिश्रयित्वा त्वम् (mixing the clay yourself) · लेपम् कुड्येषु दापय (have the plaster applied to the walls).
+**Word-by-word:** बल्वजेन (instr. sg. n. of बल्वज — with balvaja grass) · च (indecl. — and) · सम्मिश्रम् (pp. acc. sg. n. of √मिश्र् — mixed) · मधूच्छिष्टेन (instr. sg. n. of मधूच्छिष्ट — with beeswax) · च (indecl. — and) · एव (indecl. — indeed) · हि (indecl. — ) · सर्पिस्तैलवसाभिः (instr. pl. f. of सर्पिस्तैलवसा — with clarified butter, oil, fat) · च (indecl. — and) · लाक्षया (instr. sg. f. of लाक्षा — with lac) · च (indecl. — and) · अपि (indecl. — ) · अनल्पया (instr. sg. f. of अनल्पा — abundant) · मृत्तिकाम् (acc. sg. f. of मृत्तिका — clay) · मिश्रयित्वा (gerund of √मिश्र् — mixing) · त्वम् (nom. sg. of त्वद् — yourself) · लेपम् (acc. sg. m. of लेप — plaster) · कुड्येषु (loc. pl. n. of कुड्य — to the walls) · दापय (imperative 2 sg. of √आपा — have applied)
 
 > शणं तैलं घृतं चैव जतु दारूणि चैव हि। तस्मिन्वेश्मनि सर्वाणि निक्षिपेथाः समन्ततः ॥ १२ ॥
 
@@ -124,7 +124,7 @@ Five verses of pure construction manual: the site and shell (1.156.9), the incen
 
 **What happens:** The combustibles — hemp, oil, ghee, lac (jatu), dry timber — are to be hidden in every part of the house, not stockpiled in one place.
 
-**Word-by-word:** शणम् तैलम् घृतम् च एव जतु दारूणि च एव हि (hemp, oil, ghee, lac, and dry wood) · तस्मिन् वेश्मनि सर्वाणि समन्ततः (all of them, everywhere, in that dwelling) · निक्षिपेथाः (have them placed).
+**Word-by-word:** शणम् (acc. sg. n. of शण — hemp) · तैलम् (acc. sg. n. of तैल — oil) · घृतम् (acc. sg. n. of घृत — ghee) · च (indecl. — and) · एव (indecl. — ) · जतु (nom. sg. n. of जतु — lac) · दारूणि (acc. pl. n. of दारु — dry wood) · च (indecl. — and) · एव (indecl. — ) · हि (indecl. — ) · तस्मिन् (loc. sg. n. of तद् — in that) · वेश्मनि (loc. sg. n. of वेश्मन् — dwelling) · सर्वाणि (acc. pl. n. of सर्व — all of them) · समन्ततः (indecl. — everywhere) · निक्षिपेथाः (optative 2 sg. of √क्षिप् — have them placed)
 
 > लाक्षाशणमधूच्छिष्टवेष्टितानि मृदापि च। लेपयित्वा गुरूण्याशु दारुयन्त्राणि दापय ॥ १३ ॥
 
@@ -132,7 +132,7 @@ Five verses of pure construction manual: the site and shell (1.156.9), the incen
 
 **What happens:** The structural members themselves are wrapped in lac, hemp, and beeswax and plastered over with clay, then installed quickly.
 
-**Word-by-word:** लाक्षाशणमधूच्छिष्टवेष्टितानि मृदा अपि च (wrapped in lac, hemp, and beeswax, and with clay too) · लेपयित्वा गुरूणि आशु (having plastered the heavy ones swiftly) · दारुयन्त्राणि दापय (have the wooden apparatus set in place).
+**Word-by-word:** लाक्षाशणमधूच्छिष्टवेष्टितानि (acc. pl. n. of लाक्षाशणमधूच्छिष्टवेष्टित — wrapped in lac, hemp, and beeswax) · मृदा (instr. sg. f. of मृद् — with clay too) · अपि (indecl. — too) · च (indecl. — and) · लेपयित्वा (gerund of √लिप् — having plastered) · गुरूणि (acc. pl. n. of गुरु — the heavy ones) · आशु (indecl. — swiftly) · दारुयन्त्राणि (acc. pl. n. of दारुयन्त्र — the wooden apparatus) · दापय (imperative 2 sg. of √आपा — have set in place)
 
 ## 1.156.14–17 — Camouflage and Hospitality [Saṃbhavaparva]
 
@@ -144,7 +144,7 @@ The camouflage clause (1.156.14), the welcome (1.156.15), the comforts calibrate
 
 **What happens:** The one engineering constraint that governs all the others: the house must read as innocent even to victims who examine it — the Pāṇḍavas themselves are anticipated as inspectors.
 
-**Word-by-word:** यथा च तत् न पश्येरन् परीक्षन्तः अपि पाण्डवाः (so that the Pāṇḍavas, even while inspecting, do not perceive it) · आग्नेयम् इति तत्कार्यम् (that the work is of fire — āgneya, combustible) · अपि च अन्ये अपि मानवाः (nor other men either).
+**Word-by-word:** यथा (indecl. — so that) · च (indecl. — and) · तत् (acc. sg. n. of तद् — it) · न (indecl. — do not) · पश्येरन् (optative 3 pl. of √दृश् — perceive) · परीक्षन्तः (pres. part. nom. pl. m. of √ईक्ष् — even while inspecting) · अपि (indecl. — even) · पाण्डवाः (nom. pl. m. of पाण्डव — the Pāṇḍavas) · आग्नेयम् (nom. sg. n. of आग्नेय — of fire) · इति (indecl. — that) · तत् (nom. sg. n. of तद् — that work) · कार्यम् (nom. sg. n. of कार्य — work) · अपि (indecl. — nor) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — other) · अपि (indecl. — either) · मानवाः (nom. pl. m. of मानव — men)
 
 > वेश्मन्येवं कृते तत्र कृत्वा तान्परमार्चितान्। वासयेथाः पाण्डवेयान्कुन्तीं च ससुहञ्जनाम् ॥ १५ ॥
 
@@ -152,7 +152,7 @@ The camouflage clause (1.156.14), the welcome (1.156.15), the comforts calibrate
 
 **What happens:** Hospitality is scripted in advance: maximal honors at the reception, then lodging of the whole household — Kuntī included — inside the trap.
 
-**Word-by-word:** वेश्मनि एवम् कृते तत्र (when the house is thus completed) · कृत्वा तान् परमार्चितान् (having honored them in the highest degree) · वासयेथाः पाण्डवेयान् कुन्तीम् च ससुहज्जनाम् (lodge the sons of Pāṇḍu and Kuntī with their attached folk).
+**Word-by-word:** वेश्मनि (loc. sg. n. of वेश्मन् — when the house) · एवम् (indecl. — thus) · कृते (pp. loc. sg. n. of √कृ — is completed) · तत्र (indecl. — there) · कृत्वा (gerund of √कृ — having honored) · तान् (acc. pl. m. of तद् — them) · परमार्चितान् (pp. acc. pl. m. of परमार्चित — in the highest degree) · वासयेथाः (optative 2 sg. of √वस् — lodge) · पाण्डवेयान् (acc. pl. m. of पाण्डवेय — the sons of Pāṇḍu) · कुन्तीम् (acc. sg. f. of कुन्ती — and Kuntī) · च (indecl. — and) · ससुहज्जनाम् (acc. sg. f. of ससुहज्जना — with their attached folk)
 
 > आसनानि च दिव्यानि यानानि शयनानि न। विधातव्यानि पाण्डूनां यथा तुष्येद्च मे पिता ॥ १६ ॥
 
@@ -160,7 +160,7 @@ The camouflage clause (1.156.14), the welcome (1.156.15), the comforts calibrate
 
 **What happens:** The comfort budget is specified — divine seats, vehicles, beds — and its political purpose named: the luxury is calibrated to satisfy Dhṛtarāṣṭra, the plot's necessary witness.
 
-**Word-by-word:** आसनानि च दिव्यानि यानानि शयनानि च (splendid seats, carriages, and beds) · विधातव्यानि पाण्डूनाम् (they must be provided for the sons of Pāṇḍu) · यथा तुष्येत् च मे पिता (so that my father too is pleased).
+**Word-by-word:** आसनानि (acc. pl. n. of आसन — splendid seats) · च (indecl. — and) · दिव्यानि (acc. pl. n. of दिव्य — splendid) · यानानि (acc. pl. n. of यान — carriages) · शयनानि (acc. pl. n. of शयन — and beds) · च (indecl. — and) · विधातव्यानि (nom. pl. n. of विधातव्य — must be provided) · पाण्डूनाम् (gen. pl. m. of पाण्डु — for the sons of Pāṇḍu) · यथा (indecl. — so that) · तुष्येत् (optative 3 sg. of √तुष् — is pleased) · च (indecl. — too) · मे (dat. sg. of अस्मद् — my) · पिता (nom. sg. m. of पितृ — father)
 
 > यथा च तन्न जानन्ति नगरे वारणावते। यथा रमेरन्विस्रब्धा नगरे वारणावते। तथा सर्वं विधातव्यं यावत्कालस्य पर्ययः ॥ १७ ॥
 
@@ -168,7 +168,7 @@ The camouflage clause (1.156.14), the welcome (1.156.15), the comforts calibrate
 
 **What happens:** The standing order: total perception management in Vāraṇāvata — no suspicion, undivided delight in perfect trust — maintained until the moment chosen for the fire.
 
-**Word-by-word:** यथा च तत् न जानन्ति नगरे वारणावते (so that they do not know it in the city of Vāraṇāvata) · यथा रमेरन् विस्रब्धाः नगरे वारणावते (so they take delight, fully trusting, in the city) · तथा सर्वम् विधातव्यम् (thus everything must be arranged) · यावत् कालस्य पर्ययः (until the appointed time arrives).
+**Word-by-word:** यथा (indecl. — so that) · च (indecl. — and) · तत् (acc. sg. n. of तद् — it) · न (indecl. — do not) · जानन्ति (pres. 3 pl. of √ज्ञा — know it) · नगरे (loc. sg. n. of नगर — in the city) · वारणावते (loc. sg. n. of वारणावत — of Vāraṇāvata) · यथा (indecl. — so that they) · रमेरन् (optative 3 pl. of √रम् — take delight) · विस्रब्धाः (pp. nom. pl. m. of विस्रब्ध — fully trusting) · नगरे (loc. sg. n. of नगर — in the city) · वारणावते (loc. sg. n. of वारणावत — of Vāraṇāvata) · तथा (indecl. — thus) · सर्वम् (acc. sg. n. of सर्व — everything) · विधातव्यम् (nom. sg. n. of विधातव्य — must be arranged) · यावत् (indecl. — until) · कालस्य (gen. sg. m. of काल — of the appointed time) · पर्ययः (nom. sg. m. of पर्यय — arrives)
 
 ## 1.156.18–20 — The Doorway and the Pledge [Saṃbhavaparva]
 
@@ -180,7 +180,7 @@ The kill clause fires the house from its door (1.156.18); the alibi is pre-writt
 
 **What happens:** The strike condition and strike point are fixed: wait for sleep inside total trust, then ignite from the doorway — the single exit.
 
-**Word-by-word:** ज्ञात्वा च तान् सुविश्वस्तान् अशयानान् अनकुतोभयान् (knowing them completely trusting, asleep, fearing from no quarter) · अग्निस्त्वया ततो देयो (then fire is to be given by you) · द्वारतः तस्य वेश्मनः (starting from the doorway of that house).
+**Word-by-word:** ज्ञात्वा (gerund of √ज्ञा — knowing) · च (indecl. — and) · तान् (acc. pl. m. of तद् — them) · सुविश्वस्तान् (pp. acc. pl. m. of सुविश्वस्त — completely trusting) · अशयानान् (pres. part. acc. pl. m. of √शी — asleep) · अनकुतोभयान् (acc. pl. m. of अनकुतोभय — fearing from no quarter) · अग्निः (nom. sg. m. of अग्नि — then fire) · त्वया (instr. sg. of त्वद् — by you) · ततः (indecl. — then) · देयः (nom. sg. m. of √दा — is to be given) · द्वारतः (indecl. — from the doorway) · तस्य (gen. sg. n. of तद् — of that) · वेश्मनः (gen. sg. n. of वेश्मन् — house)
 
 > दग्धानेवं स्वके गेहे दाहिताः पाण्डवा इति। न गर्हयेयुरस्मान्वै पाण्डवार्थाय क्हिचित् ॥ १९ ॥
 
@@ -188,7 +188,7 @@ The kill clause fires the house from its door (1.156.18); the alibi is pre-writt
 
 **What happens:** The plan includes its own alibi: the fire's public meaning — accidental death in one's own house — is composed before the fire exists, guaranteeing impunity.
 
-**Word-by-word:** दग्धान् एवम् स्वके गेहे दाहिताः पाण्डवा इति (the Pāṇḍavas thus burned, scorched, in their own house — so it will be said) · न गर्हयेयुः अस्मान् वै पाण्डवार्थाय क्हिचित् (they will never censure us on the Pāṇḍavas' account).
+**Word-by-word:** दग्धान् (pp. acc. pl. m. of √दह् — the Pāṇḍavas thus burned) · एवम् (indecl. — thus) · स्वके (loc. sg. n. of स्वक — in their own) · गेहे (loc. sg. n. of गेह — house) · दाहिताः (pp. nom. pl. m. of √दह् — scorched) · पाण्डवाः (nom. pl. m. of पाण्डव — the Pāṇḍavas) · इति (indecl. — so it will be said) · न (indecl. — they will never) · गर्हयेयुः (optative 3 pl. of √गर्ह् — censure) · अस्मान् (acc. pl. of अस्मद् — us) · वै (indecl. — indeed) · पाण्डवार्थाय (dat. sg. m. of पाण्डवार्थ — on the Pāṇḍavas' account) · कुतश्चित् (printed क्हिचित्, read कुतश्चित्; indecl. — ever)
 
 > स तथेति प्रतिज्ञाय कौरवाय पुरोचनः। प्रायाद्रासभयुक्तेन स्यन्दनेनाशुगामिना ॥ २० ॥
 
@@ -196,7 +196,7 @@ The kill clause fires the house from its door (1.156.18); the alibi is pre-writt
 
 **What happens:** Purocana closes the contract with the plot's ritual word — tathā, "so be it" — and leaves for Vāraṇāvata the same day, in the same chariot Duryodhana prescribed.
 
-**Word-by-word:** सः तथा इति प्रतिज्ञाय कौरवाय पुरोचनः (saying "so be it," Purocana pledged himself to the Kaurava) · प्रायात् रासभयुक्तेन स्यन्दनेन आशुगामिना (he set forth in the swift chariot yoked to mules).
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तथा (indecl. — saying thus) · इति (indecl. — ) · प्रतिज्ञाय (gerund of √ज्ञा — Purocana pledged) · कौरवाय (dat. sg. m. of कौरव — to the Kaurava) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana) · प्रायात् (imperfect 3 sg. of √या — set forth) · रासभयुक्तेन (instr. sg. m. of रासभयुक्त — yoked to mules) · स्यन्दनेन (instr. sg. m. of स्यन्दन — in a swift chariot) · आशुगामिना (instr. sg. m. of आशुगामिन् — swift-going)
 
 **Imagery:** The block's imagery runs from the interior of a delighted heart (1.156.1) to the interior of a sealed house packed with hemp, lac, and waxed beams — two interiors, one occupied by joy, the other built to be filled with sleep and then fire. The doorway (1.156.18) is the block's bleakest image: the one aperture in the paramasaṃvṛta (well-enclosed) mansion, designated not as entrance for guests but as the point where their escape is closed.
 

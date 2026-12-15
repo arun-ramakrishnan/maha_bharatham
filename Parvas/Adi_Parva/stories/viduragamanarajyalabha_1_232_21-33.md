@@ -31,7 +31,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** Brahmā is the mover at 1.232.21: “Then the Grandsire arrived there together”, which puts fear gods on the table.
 
-**Word-by-word:** पातालमगमत्सर्वो (pāt—sin + āla—spawn + maga—a magian + matsar—the king of the Matsyas + vo—your / you (pl.)) · विषादभयकम्पितः (viṣā—a kind of aconite + dabha—deceiving + ya—who / which + kampitaḥ—trembling) · ततः (then / from that) · पितामहस्तत्र (pitā—father + mah—[ cf. Gk. μέγ-ας + as—not- + tatra—there) · सहदेवैरमहर्षिभिः (uncertain)
+**Word-by-word:** पातालम् (acc. sg. n. — to Pātāla) · अगमत् (aor. 3 sg. of √गम् — went; printed पातालमगमत्सर्वो) · सर्वम्? (nom. sg. n. — all; printed सर्वो) · विषादभयकम्पितम् (nom. sg. n. pp. of √कम्प् — trembling with dejection and fear: विषाद + भय + कम्पित) · ततः (indecl. — then) · पितामहः (nom. sg. m. — the Grandsire) · तत्र (indecl. — there) · सह (indecl. — together; printed सहदेवैरमहर्षिभिः) · देवैः (instr. pl. m. — with the gods) · महर्षिभिः (instr. pl. m. — with great sages: महा + ऋषि)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — fear and gods in “Then the Grandsire arrived there together”.
 
@@ -47,7 +47,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** 1.232.22 has Tilottamā moves boon: “Pure of soul, honoring Tilottamā, the”.
 
-**Word-by-word:** आजगाम (came) · विशुद्द्धात्मा (uncertain) · पूजयंश्च (uncertain) · तिलोत्तमाम् (Tilottamā) · वरेण (with a boon) · च्छन्दयामास (assumed (a disguise)) · भगवान्प्रपितामहः (bha—aspirate of ब + gavān—in Ved. comp. for गो॑ + pra—forth- + pitā—father + mah—[ cf. Gk. μέγ-ας + aḥ—not-)
+**Word-by-word:** आजगाम (perf. 3 sg. of आ-√गम् — arrived) · विशुद्धात्मा (nom. sg. m. — pure of soul: विशुद्ध + आत्मन्; printed विशुद्द्धात्मा) · पूजयन् (nom. sg. m. pres. part. of √पूज् — honoring) · च (indecl. — and) · तिलोत्तमाम् (acc. sg. f. — Tilottamā) · वरेण (instr. sg. m. — with a boon) · च्छन्दयामास (perf. 3 sg. caus. of √चन्द् — offered) · भगवान् (nom. sg. m. of भगवत् — the Blessed) · प्रपितामहः (nom. sg. m. — Great-Grandsire: प्र + पितामह)
 
 **Imagery, sound & craft:** The concrete detail is boon: “Pure of soul, honoring Tilottamā, the”.
 
@@ -63,7 +63,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** Grandsire declares boon worlds outright: “Desiring to grant a boon, the”.
 
-**Word-by-word:** वरं (boon / excellent) · दित्सुः (uncertain) · स (he / that) · तत्रैनां (uncertain) · प्रीतः (pleased) · प्राह (said) · पितामहः (grandfather (Bhīṣma)) · आदित्यचरिताँल्लोकान्विचरिष्यसि (uncertain) · भामिनि (O passionate lady)
+**Word-by-word:** वरम् (acc. sg. m. — boon) · दित्सुः (nom. sg. m. — desiring to grant) · सः (nom. sg. m. of तद् — he) · तत्र (indecl. — there) · एनाम् (acc. sg. f. of एनद् — to her; printed तत्रैनां) · प्रीतः (nom. sg. m. pp. of √प्री — pleased) · प्राह (perf. 3 sg. of √ब्रू? — spoke) · पितामहः (nom. sg. m. — the Grandsire) · आदित्यचरितान् (acc. pl. m. — traversed by the Ādityas: आदित्य + चरित; printed आदित्यचरिताँल्लोकान्) · लोकान् (acc. pl. m. — worlds) · विचरिष्यसि (fut. 2 sg. of वि-√चर् — you shall roam) · भामिनि (voc. sg. f. — O radiant lady)
 
 **Imagery, sound & craft:** What the eye lands on is boon and worlds — “Desiring to grant a boon, the”.
 
@@ -79,7 +79,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** What moves at 1.232.24 is Brahmā with boon worlds in hand: “And because of your splendor, no”.
 
-**Word-by-word:** तेजसा (radiance / power) · च (and) · सुदुष्टां (su—well- + duṣṭāṃ—a bad or unchaste woman) · त्वां (you (acc.)) · न (not) · करिष्यति (will do) · कश्चन (anyone) · एवं (thus) · तस्यै (of him / its) · वरं (boon / excellent) · दत्वा (having given) · सर्वलोकपितामहः (‘progenitor of all creatures’)
+**Word-by-word:** तेजसा (instr. sg. n. — because of your splendor) · च (indecl. — and) · सुदृष्टाम्? (acc. sg. f. — able to look steadily; printed सुदुष्टां) · त्वाम् (acc. sg. of युष्मद् — you) · न (indecl. — not) · करिष्यति (fut. 3 sg. of √कृ — shall be able) · कश्चन (nom. sg. m. — anyone) · एवम् (indecl. — thus) · तस्यै (dat. sg. f. of तद् — to her) · वरम् (acc. sg. m. — boon) · दत्त्वा (gerund of √दा — having granted) · सर्वलोकपितामहः (nom. sg. m. — Grandsire of all worlds: सर्व + लोक + पितामह)
 
 **Imagery, sound & craft:** “And because of your splendor, no”: the visible furniture of the verse is boon and worlds.
 
@@ -95,7 +95,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** “Thus those two, though united and” — so 1.232.25 sets Grandsire and worlds in motion.
 
-**Word-by-word:** इन्द्रेत्रैलोक्यमाधाय (uncertain) · ब्रह्मलोकं (the world of Brahmā) · गतः (gone) · प्रभुः (lord) · एवं (thus) · तौ (the two / they) · सहितौ (accompanied) · भूत्वा (having become) · सर्वार्थेष्वेकनिश्चयौ (uncertain)
+**Word-by-word:** इन्द्रे (loc. sg. m. — to Indra) · त्रैलोक्यम् (acc. sg. n. — the three worlds: त्रि + लोक; printed इन्द्रेत्रैलोक्यमाधाय) · आधाय (gerund of आ-√धा — having restored) · ब्रह्मलोकम् (acc. sg. m. — to Brahmaloka: ब्रह्मन् + लोक) · गतः (nom. sg. m. pp. of √गम् — returned) · प्रभुः (nom. sg. m. — lord) · एवम् (indecl. — thus) · तौ (nom. du. m. of तद् — those two) · सहितौ (nom. du. m. pp. of सह् — united) · भूत्वा (gerund of √भू — having become) · सर्वार्थेषु (loc. pl. m. — in all matters: सर्व + अर्थ) · एकनिश्चयौ (nom. du. m. — of one resolve: एक + निश्चय)
 
 **Imagery, sound & craft:** The picture hangs on worlds, set down in “Thus those two, though united and”.
 
@@ -111,7 +111,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** Here Grandsire slew (slew rage): “Therefore, out of affection, I tell”.
 
-**Word-by-word:** तिलोत्तमार्थं (tilottamār—Tilottamā + thaṃ—aspirate of the preceding letter) · संक्रुद्धावन्योन्यमभिजन्नतुः (uncertain) · तस्माद्भवीमि (uncertain) · वः (your) · स्नेहात्सर्वान्भरतसत्तमाः (snehāt—oil + sarvān—all + bhar—aspirate of ब + atasa—the soul + ttam—‘gift’ + āḥ—toward-)
+**Word-by-word:** तिलोत्तमार्थम् (acc. sg. m. — for the sake of Tilottamā: तिलोत्तमा + अर्थ) · संक्रुद्धौ (nom. du. m. pp. of सम्-√क्रुध् — in rage) · अन्योन्यम् (indecl. — one another) · अभिजघ्नतुः (perf. 3 du. of अभि-√हन् — slew; printed अभिजन्नतुः) · तस्मात् (abl. sg. n. of तद् — therefore; printed तस्माद्भवीमि) · भवति? (voc.? — O) · वः (gen. pl. of युष्मद् — to you) · स्नेहात् (abl. sg. m. — out of affection) · सर्वान् (acc. pl. m. — all) · भरतसत्तमाः (voc. pl. m. — O best of the Bharatas: भरत + सत्तम)
 
 **Imagery, sound & craft:** Sound and surface meet in slew and rage: “Therefore, out of affection, I tell”.
 
@@ -127,7 +127,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** 1.232.27 brings Draupadī forward on desire — “blessings upon you, if you desire”.
 
-**Word-by-word:** यथा (as) · वो (your / you (pl.)) · नात्र (not here) · भेदः (division) · स्यात्सर्वेषां (syāt—pron. base of 3rd person + sarveṣāṃ—of all) · द्रौपदीकृते (dra—accord. to some in AV. xi + upadī—a parasitical plant + kṛte—done / for) · तथा (so / thus) · कुरुत (? g. हस्त्य्-आदि) · भद्रं (good / auspicious) · वो (your / you (pl.)) · मम (my) · चेत्त्रियमिच्छथ (uncertain)
+**Word-by-word:** यथा (indecl. — so that) · वः (gen. pl. of युष्मद् — among you) · न (indecl. — not) · अत्र (indecl. — here) · भेदः (nom. sg. m. — dissension) · स्यात् (opt. 3 sg. of √अस् — may arise) · सर्वेषाम् (gen. pl. m. — of all) · द्रौपदीकृते (loc. sg. n. — on account of Draupadī: द्रौपदी + कृते) · तथा (indecl. — such) · कुरुत (imper. 2 pl. of √कृ — make) · भद्रम् (nom. sg. n. — blessings) · वः (gen. pl. of युष्मद् — upon you) · मम (gen. sg. of अस्मद् — to me) · चेत् (indecl. — if) · प्रियम् (acc. sg. n. — what is dear; printed चेत्त्रियमिच्छथ) · इच्छथ (pres. 2 pl. of √इष् — you desire)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — desire in “blessings upon you, if you desire”.
 
@@ -143,7 +143,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** It is Vaiśampāyana who carries 1.232.28, on addressed sage: “Thus addressed by the great sage”.
 
-**Word-by-word:** एवमुक्ता (thus addressed) · महात्मानो (great souls) · नारदेन (Nārada) · महर्षिणा (uncertain) · समयं (time / agreement) · चक्रिरे (they made) · राजंस्तेऽन्योन्यवशमागताः (uncertain) · समक्षं (before the eyes) · तस्य (of him / its) · देवर्षेरनारदस्यामितौजसः (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ताः (nom. pl. m. pp. of √वच् — addressed; printed एवमुक्ता) · महात्मानः (nom. pl. m. — great-souled) · नारदेन (instr. sg. m. — by Nārada) · महर्षिणा (instr. sg. m. — by the great sage: महा + ऋषि) · समयम् (acc. sg. m. — covenant) · चक्रिरे (perf. 3 pl. mid. of √कृ — established) · राजन् (voc. sg. m. of राजन् — O king; printed राजंस्तेऽन्योन्यवशमागताः) · ते (nom. pl. m. of तद् — those) · अन्योन्यवशम् (acc. sg. m. — yielding to one another's goodwill: अन्योन्य + वश) · आगताः (nom. pl. m. pp. of आ-√गम् — become) · समक्षम् (indecl. — in the presence) · तस्य (gen. sg. m. of तद् — of that) · देवर्षेः (gen. sg. m. of देवर्षि — celestial seer: देव + ऋषि) · नारदस्य (gen. sg. m. — Nārada; printed अनारदस्य) · अमितौजसः (gen. sg. m. of अमितौजस् — of immeasurable splendor: अमित + ओजस्)
 
 **Imagery, sound & craft:** The concrete detail is addressed and sage: “Thus addressed by the great sage”.
 
@@ -159,7 +159,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** The move at 1.232.29 is Draupadī's — “whoever among us intrudes upon another”; what follows in the same breath is whoever among us intrudes upon another while seated with Draupadī shall dwell in the fores.
 
-**Word-by-word:** एकैकस्य (one by one) · गृहे (in the house) · कृष्णा (Kṛṣṇā) · वसेद्धर्षमकल्मषा (uncertain) · द्रौपद्या (dra—accord. to some in AV. xi + upad—near- + yā—who / which (f.)) · नः (our / us) · सहासीनानन्योन्यं (sa—he / that + hāsi—mocking + nānan—N. of a man + yonyaṃ—forming a womb or receptacle) · योऽभिदर्शयेत् (uncertain) · स (he / that) · नो (not / nor) · द्वादश (twelve) · मासानि (mā—do not / may not + sā—she / that + ni—down-) · ब्रह्मचारी (brahma—a priest + cārī—a particular step) · वने (in the forest) · वसेत् (uncertain)
+**Word-by-word:** एकैकस्य (gen. sg. m. — of each one: एक + एक) · गृहे (loc. sg. n. — in the house) · कृष्णा (nom. sg. f. — Kṛṣṇā) · वसेत् (opt. 3 sg. of √वस् — shall dwell) · वर्षम्? (acc. sg. n. — for a year; printed वसेद्धर्षमकल्मषा) · अकल्मषा (nom. sg. f. — stainless) · द्रौपद्या (instr. sg. f. — with Draupadī) · नः (gen. pl. of अस्मद् — among us; printed नः सहासीनानन्योन्यं) · सहासीनान्? (acc. pl. m. — while seated together; printed सहासीनानन्योन्यं) · अन्योन्यम् (acc. sg. m. — one another) · यः (nom. sg. m. of यद् — whoever) · अभिदर्शयेत् (opt. 3 sg. caus.? of अभि-√दृश् — intrudes upon) · सः (nom. sg. m. of तद् — he) · नः (gen. pl. of अस्मद् — of us) · द्वादश (acc. pl. n. — twelve) · मासानि (acc. pl. n. — months) · ब्रह्मचारी (nom. sg. m. — celibate ascetic) · वने (loc. sg. n. — in the forest) · वसेत् (opt. 3 sg. of √वस् — shall dwell)
 
 **Imagery, sound & craft:** What the eye lands on is house and forest — “whoever among us intrudes upon another”.
 
@@ -175,7 +175,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** At 1.232.30, Nārada made — “When that covenant had been made” — and the turn falls on covenant made.
 
-**Word-by-word:** कृते (done / for) · तु (but / indeed) · समये (at the time) · तस्मिन्पाण्डवैर्धर्मचारिभिः (uncertain) · नारदोऽप्यगमत्प्रीत (uncertain) · इष्टं (voluntarily) · देशं (country) · महामुनिः (a gr° Muni or sage)
+**Word-by-word:** कृते (loc. sg. m. pp. of √कृ — when made) · तु (indecl. — but) · समये (loc. sg. m. — covenant) · तस्मिन् (loc. sg. m. of तद् — that) · पाण्डवैः (instr. pl. m. — by the Pāṇḍavas) · धर्मचारिभिः (instr. pl. m. — righteous: धर्म + चारिन्) · नारदः (nom. sg. m. — Nārada) · अपि (indecl. — also) · अगमत् (aor. 3 sg. of √गम् — departed) · प्रीतः (nom. sg. m. pp. of √प्री — pleased) · इष्टम् (acc. sg. m. pp. of √इष् — desired) · देशम् (acc. sg. m. — to the abode) · महामुनिः (nom. sg. m. — great sage: महा + मुनि)
 
 **Imagery, sound & craft:** “When that covenant had been made”: the visible furniture of the verse is covenant and made.
 
@@ -191,7 +191,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** Nārada is the mover at 1.232.31: “Thus in former times was that”, which puts times covenant on the table.
 
-**Word-by-word:** एवं (thus) · तैः (uncertain) · समयः (through) · पूर्व (uncertain) · कृतो (only ifc) · नारदचोदितैः (nār—Vṛddhi form of नृ in comp + ada—chiefly ifc + coditaiḥ—caused to move quickly) · न (not) · चाभिद्यन्त (uncertain) · ते (they / your) · सर्वे (all) · तदान्योन्येन (tadān—that + yonye—forming a womb or receptacle + na—not) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** एवम् (indecl. — thus) · तैः (instr. pl. m. of तद् — by them) · समयः (nom. sg. m. — covenant) · पूर्वम् (indecl. — in former times) · कृतः (nom. sg. m. pp. of √कृ — made) · नारदचोदितैः (instr. pl. m. pp. of √चुद् — urged by Nārada: नारद + चोदित) · न (indecl. — not) · च (indecl. — and) · अभिद्यन्त (imperf. 3 pl. mid. of आ-√भिद् — fell into division; printed चाभिद्यन्त) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. — all) · तदा (indecl. — then) · अन्योन्येन (instr. sg. n. — with one another) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** The picture hangs on times and covenant, set down in “Thus in former times was that”.
 
@@ -207,7 +207,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** 1.232.32 has Vaiśampāyana rejoiced men: “all this has been related to”.
 
-**Word-by-word:** अभ्यनन्दन्त (uncertain) · ते (they / your) · सर्वें (all) · तदान्योन्यं (tadān—that + yonyaṃ—forming a womb or receptacle) · च (and) · पाण्डवाः (the Pāṇḍavas) · एतद्धिस्तरशः (uncertain) · सर्वमाख्यातं (sarva—all + mā—do not / may not + khyātaṃ—named) · ते (they / your) · नराधिप (O lord of men)
+**Word-by-word:** अभ्यनन्दन्त (imperf. 3 pl. of अभि-√नन्द् — rejoiced) · ते (nom. pl. m. of तद् — those) · सर्वे (nom. pl. m. — all; printed सर्वें) · तदा (indecl. — then) · अन्योन्यम् (acc. sg. m. — in one another) · च (indecl. — and) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · एतत् (nom/acc sg n of एतद् — this; printed एतद्धिस्तरशः) · हि (indecl. — indeed) · विस्तरशः (indecl. — in detail) · सर्वम् (nom/acc sg n — all) · आख्यातम् (nom/acc sg n pp. of आ-√ख्या — related) · ते (gen. sg. of युष्मद् — to you) · नराधिप (voc. sg. m. — O lord of men: नर + अधिप)
 
 **Imagery, sound & craft:** Sound and surface meet in men: “all this has been related to”.
 
@@ -223,7 +223,7 @@ The range opens at 1.232.21 with Brahmā — all of them fled to Pātāla, tremb
 
 **What happens:** The verse opens with Janamejaya in play — “just as it came to pass” — before attention shifts to came pass.
 
-**Word-by-word:** काले (at the time) · च (and) · तस्मिन्संपन्ने (tasmin—in him/that + saṃ—together- + panne—fallen) · यथावञ्जनमेजय (yat—which / that + hāvañ—calling + jana—people + me—my / to me + jaya—victory)
+**Word-by-word:** काले (loc. sg. m. — in that time) · च (indecl. — and) · तस्मिन् (loc. sg. m. of तद् — that) · संपन्ने (loc. sg. m. pp. of सम्-√पद् — come to pass) · यथावत् (indecl. — just as; printed यथावञ्जनमेजय) · जनमेजय (voc. sg. m. — O Janamejaya)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — came and pass in “just as it came to pass”.
 

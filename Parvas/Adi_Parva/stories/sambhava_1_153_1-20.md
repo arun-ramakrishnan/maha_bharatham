@@ -22,7 +22,7 @@ The arc's secret is finally said aloud — and it is said by the king, in the gr
 
 **What happens:** The news that opens the arc's councils is, again, the Pāṇḍavas' excellence — bala risen, tejas great; the king's response is ātura — distressed — and his state is cintā (anxious thought), the insomnia of 1.151.55 become procedure.
 
-**Word-by-word:** श्रुत्वा पाण्डुसुतान्वीरान् (having heard — the sons of Pāṇḍu, the heroes) · बलोद्रिक्तान्महौजसः (risen in strength, of great splendor) · धृतराष्ट्रो महीपालः (Dhṛtarāṣṭra, the earth-guarding king) · चिन्तामगमदातुरः (fell into anxious thought, distressed)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · पाण्डुसुतान् (acc. pl. m. — the sons of Pāṇḍu) · वीरान् (acc. pl. m. of वीर — heroes) · बलोद्रिक्तान् (acc. pl. m. — overflowing with strength) · महौजसः (acc. pl. m. — of mighty splendor) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · महीपालः (nom. sg. m. — the earth-guarding king) · चिन्ताम् (acc. sg. f. of चिन्ता — into anxious thought) · अगमत् (imperfect 3 sg. of √गम् — fell) · आतुरः (nom. sg. m. — distressed)
 
 > तत आहूय मन्त्रज्ञं राजशास्रार्थवित्तमम्। कणिकं मन्त्रिणां श्रेष्ठं धृतराष्ट्रोऽब्रवीद्धचः ॥ २ ॥
 
@@ -30,7 +30,7 @@ The arc's secret is finally said aloud — and it is said by the king, in the gr
 
 **What happens:** The king assembles expertise: Kaṇika is mantrajña (knower of counsel) and master of the rājaśāstra (royal science — the technology of power); the narrator calls the king dhācaḥ — of dharma-soul — even as he sets the plot in motion.
 
-**Word-by-word:** तत आहूय मन्त्रज्ञम् (then summoning the counsel-knower) · राजशास्रार्थवित्तमम् (the knower of the royal science's sense) · कणिकं मन्त्रिणां श्रेष्ठम् (Kaṇika, best of ministers) · धृतराष्ट्रोऽब्रवीद्धचः (Dhṛtarāṣṭra said — dharma-souled)
+**Word-by-word:** ततः (indecl. — then) · आहूय (gerund of आ + √ह्वे — summoning) · मन्त्रज्ञम् (acc. sg. m. — the knower of counsel) · राजशास्त्रार्थवित्तमम् (printed राजशास्रार्थवित्तमम्, read राजशास्त्रार्थवित्तमम्; acc. sg. m. — supreme knower of the royal science) · कणिकम् (acc. sg. m. — Kaṇika) · मन्त्रिणाम् (gen. pl. m. of मन्त्रिन् — of ministers) · श्रेष्ठम् (acc. sg. m. — best) · धृतराष्ट्रः (printed धृतराष्ट्र, read धृतराष्ट्रः; nom. sg. m. — Dhṛtarāṣṭra) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · वचः (printed धचः, read वचः; acc. sg. n. of वचस् — words)
 
 > उत्सक्ताः पाण्डवा नित्यं तेभ्योऽसूये द्विजोत्तम। तत्र मे निश्चिततमं सन्धिविग्रहकारणम्। कणिक त्वं ममाचक्ष्व करिष्ये वचनं तव ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The arc's secret is finally said aloud — and it is said by the king, in the gr
 
 **What happens:** The confession, first-person: "I bear envy toward them" (tebhyo'sūye). The request is procedural — the nishchitatama (most decisive) cause of sandhi-vigraha (peace or war) — and the submission total: "I shall do your word."
 
-**Word-by-word:** उत्सक्ताः पाण्डवा नित्यं ("exalted ever are the Pāṇḍavas,") · तेभ्योऽसूये द्विजोत्तम ("toward them I bear envy, O best of twice-born") · तत्र मे निश्चिततमं ("in this, to me, the most decisive") · सन्धिविग्रहकारणम् ("cause of peace or of war") · कणिक त्वं ममाचक्ष्व करिष्ये वचनं तव ("O Kaṇika, tell me; your word I shall do")
+**Word-by-word:** उत्सक्ताः (nom. pl. m. — ever exalted, ascendant) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · नित्यम् (indecl. — ever) · तेभ्यः (dat. pl. of तद् — toward them) · असूये (pres. 1 sg. of √असूय् — I bear envy) · द्विजोत्तम (voc. sg. m. — O best of twice-born) · तत्र (indecl. — in this matter) · मे (gen. sg. of अस्मद् — to me) · निश्चिततमम् (acc. sg. n. — the most decisive) · सन्धिविग्रहकारणम् (acc. sg. n. — the cause of peace or war) · कणिक (voc. sg. m. — O Kaṇika) · त्वम् (nom. sg. of त्वद् — you) · मम (gen. sg. of अस्मद् — to me) · आचक्ष्व (imper. 2 sg. of आ + √चक्ष् — tell) · करिष्ये (fut. 1 sg. of √कृ — I shall do) · वचनम् (acc. sg. n. of वचन — bidding) · तव (gen. sg. of त्वद् — your)
 
 **Imagery, sound & craft:** the verse is a petition form — statement of grievance (utsaktāḥ), confession of passion (asūye), request for science (kāraṇam), oath of obedience (kariṣye vacanaṃ tava); the whole conspiracy compressed into one courtier's audience.
 
@@ -56,7 +56,7 @@ The arc's secret is finally said aloud — and it is said by the king, in the gr
 
 **What happens:** [KM-only verse] The four — Duryodhana, Śakuni, Karṇa, Duḥśāsana — approach and honor (upasaṃgṛhya) Kaṇika, identified as the mantriṇa of saubala — the minister of the Subala-son (Śakuni's own counselor).
 
-**Word-by-word:** दुर्योधनोऽथ शकुनिः ("then Duryodhana and Śakuni") · कर्णदुःशासनावपि ("and Karṇa and Duḥśāsana too") · कणिकं ह्युपसंगृह्य ("approaching Kaṇika with honor,") · मन्त्रिणं सौबलस्य च ("the minister of the son of Subala")
+**Word-by-word:** दुर्योधनः (nom. sg. m. — Duryodhana) · अथ (indecl. — then, meanwhile) · शकुनिः (nom. sg. m. — Śakuni) · कर्णदुःशासनौ (nom. du. m. — Karṇa and Duḥśāsana) · अपि (indecl. — also) · कणिकम् (acc. sg. m. — Kaṇika) · हि (indecl. — indeed) · उपसंगृह्य (gerund of उप + सम् + √ग्रह् — having approached with honor) · मन्त्रिणम् (acc. sg. m. of मन्त्रिन् — the minister) · सौबलस्य (gen. sg. m. — of Subala's son, Śakuni) · च (indecl. — and)
 
 > प्रचछुर्भरतश्रेष्ठ पाण्डवानप्रति नैकधा। प्रबुद्धाः पाण्डवा नित्यं सर्वे तेभ्यस्त्रस्यामहे ॥ ५ ॥
 
@@ -64,7 +64,7 @@ The arc's secret is finally said aloud — and it is said by the king, in the gr
 
 **What happens:** The four's brief is dread: praṛṛuchuḥ (they asked) repeatedly (nekadhā, many-ways); their confession is the quartet's — "the Pāṇḍavas are ever prabuddhāḥ (wide awake); we all traśyāmahe (live in dread) of them."
 
-**Word-by-word:** प्रचछुर्भरतश्रेष्ठ पाण्डवानप्रति नैकधा ("they asked, O best of Bhāratas, the Pāṇḍavas' case in many a way") · प्रबुद्धाः पाण्डवा नित्यं ("wide awake ever are the Pāṇḍavas,") · सर्वे तेभ्यस्त्रस्यामहे ("we all live in dread of them")
+**Word-by-word:** पप्रच्छुः (printed प्रचछुः, read पप्रच्छुः; perf. 3 pl. of प्र + √पृच्छ् — they asked) · भरतश्रेष्ठ (voc. sg. m. — O best of the Bharatas) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · प्रति (indecl. — regarding) · नैकधा (indecl. — in manifold ways) · प्रबुद्धाः (nom. pl. m. — ever vigilant, wide awake) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · नित्यम् (indecl. — ever) · सर्वे (nom. pl. m. of सर्व — all of us) · तेभ्यः (abl. pl. of तद् — of them) · त्रस्यामहे (pres. 1 pl. atmanepada of √त्रस् — we live in dread)
 
 > अनूनं सर्वपक्षाणां यद्धवे्क्षेमकारकम्। भारद्धाज तदाचक्ष्व करिष्यामः कथं वयम् ॥ ६ ॥
 
@@ -72,7 +72,7 @@ The arc's secret is finally said aloud — and it is said by the king, in the gr
 
 **What happens:** The request is collective-security: anūnam — undiminished — kṣema for sarva-pakṣāṇām, all our factions; they address the minister as Bhāradvāja (his patronymic here) and ask the single operational question: kathaṃ vayam — how shall we act?
 
-**Word-by-word:** अनूनं सर्वपक्षाणां ("undiminished, for all our factions,") · यद्भवेत्क्षेमकारकम् ("what would work weal and safety,") · भारद्धाज तदाचक्ष्व ("that, O Bhāradvāja, tell thou,") · करिष्यामः कथं वयम् ("how shall we act?")
+**Word-by-word:** अनूनम् (acc. sg. n. — undiminished) · सर्वपक्षाणाम् (gen. pl. m. — of all our factions) · यद् (nom. sg. n. of यद् — what) · भवेत् (opt. 3 sg. of √भू — would be) · क्षेमकारकम् (nom. sg. n. — bringing undiminished security) · भारद्वाज (printed भारद्धाज, read भारद्वाज; voc. sg. m. — O Bhāradvāja) · तद् (acc. sg. n. of तद् — that) · आचक्ष्व (imper. 2 sg. of आ + √चक्ष् — tell us) · करिष्यामः (fut. 1 pl. of √कृ — shall we proceed) · कथम् (indecl. — how) · वयम् (nom. pl. of अस्मद् — we)
 
 **Imagery, sound & craft:** the deputation is a mirror of 1.152.2's quartet (Duryodhana, Śakuni, Karṇa + now Duḥśāsana named) — the plotters move as a unit; and their vocabulary is institutional (pakṣa, kṣema) while their fear is animal (traśyāmahe).
 
@@ -90,7 +90,7 @@ The manual opens with its master-principle: power displayed beats power used, an
 
 **What happens:** The teacher's mood is noted: prasanna-manāḥ — pleased at being asked; his speech is tīkṣṇa (sharp) and its content is the rājaśāstra-ārtha-darśanam — the seeing-forth of the royal science's meaning.
 
-**Word-by-word:** स प्रसन्नमनास्तेन ("he, pleased in mind at that,") · परिपृष्टो द्विजोत्तमः ("being questioned, O best of twice-born,") · उवाच वचनं तीक्ष्णम् ("uttered a word sharp,") · राजशास्त्रार्थदर्शनम् ("the royal science's meaning revealing")
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · प्रसन्नमनाः (nom. sg. m. — pleased in mind) · तेन (instr. sg. n. of तद् — thus, by him) · परिपृष्टः (pp. nom. sg. m. of परि + √पृच्छ् — questioned) · द्विजोत्तमः (nom. sg. m. — the best of twice-born) · उवाच (perf. 3 sg. of √वच् — uttered) · वचनम् (acc. sg. n. of वचन — a word) · तीक्ष्णम् (acc. sg. n. — sharp) · राजशास्त्रार्थदर्शनम् (acc. sg. n. — revealing the sense of the royal science)
 
 > शृणु राजन्निदं तत्र प्रोच्यमानं मयानघ। न मेऽभ्यसूया कर्तव्या श्रुत्वैतत्कुरुसत्तम ॥ ८ ॥
 
@@ -98,7 +98,7 @@ The manual opens with its master-principle: power displayed beats power used, an
 
 **What happens:** The disclaimer before the doctrine: the teacher demands immunity (na me'bhyasūyā — no malice toward me) — nīti spoken freely requires a sovereign who will not shoot the scientist; the king's own asūyā (1.153.3) is answered with a plea against abhyasūyā.
 
-**Word-by-word:** शृणु राजन्निदं तत्र ("hear, O king, this here") · प्रोच्यमानं मयानघ ("being declared by me, O sinless one") · न मेऽभ्यसूया कर्तव्या ("let there be no malice at me") · श्रुत्वैतत्कुरुसत्तम ("having heard this, O best of Kurus")
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — hear) · राजन् (voc. sg. m. of राजन् — O king) · इदम् (acc. sg. n. of इदम् — this) · तत्र (indecl. — there, on this matter) · प्रोच्यमानम् (pres. part. acc. sg. n. of प्र + √वच् — being declared) · मया (instr. sg. of अस्मद् — by me) · अनघ (voc. sg. m. — O sinless one) · न (indecl. — not) · मे (gen. sg. of अस्मद् — at me) · अभ्यसूया (nom. sg. f. of अभ्यसूया — malice, offense) · कर्तव्या (gerundive nom. sg. f. of √कृ — to be made) · श्रुत्वा (gerund of √श्रु — having heard) · एतत् (acc. sg. n. of एतद् — this) · कुरुसत्तम (voc. sg. m. — O best of the Kurus)
 
 > नित्यमुद्यतदण्डः स्यान्नित्यं विवृतपौरुषः। अच्छिद्रश्छिद्रदर्शी स्यात्परेषां विवरानुगः ॥ ९ ॥
 
@@ -106,7 +106,7 @@ The manual opens with its master-principle: power displayed beats power used, an
 
 **What happens:** The first maxim triples: danda (rod) ever raised; pauruṣa (manliness) ever displayed; and the double doctrine of chidra (flaw/weak spot) — acchidraḥ (flawless) oneself, chidradarśī (flaw-seeing) of others, following their vivara (hollows).
 
-**Word-by-word:** नित्यमुद्यतदण्डः स्यात् ("ever let the rod be raised,") · नित्यं विवृतपौरुषः ("ever let manliness be displayed,") · अच्छिद्रश्छिद्रदर्शी स्यात् ("flawless oneself, flaw-seeing let one be,") · परेषां विवरानुगः ("the hollows of others tracking")
+**Word-by-word:** नित्यम् (indecl. — ever) · उद्यतदण्डः (nom. sg. m. — with the rod raised) · स्यात् (opt. 3 sg. of √अस् — let one be) · नित्यम् (indecl. — ever) · विवृतपौरुषः (nom. sg. m. — with manliness displayed) · अच्छिद्रः (nom. sg. m. — flawless oneself) · छिद्रदर्शी (nom. sg. m. — flaw-seeing) · स्यात् (opt. 3 sg. of √अस् — let one be) · परेषाम् (gen. pl. m. of पर — of others) · विवरानुगः (nom. sg. m. — tracking the weak points)
 
 > नित्यमुद्यतदण्डाद्द्धि भृशमुद्धिजते जनः। तस्मात्सर्वाणि कार्याणि दण्डेनैव विधारयेत् ॥ १० ॥
 
@@ -114,7 +114,7 @@ The manual opens with its master-principle: power displayed beats power used, an
 
 **What happens:** The proof and the conclusion: people tremble (bhṛśam uddhijate) before the raised rod; therefore — the maxim's ruthless extension — uphold sarvāṇi kāryāṇi (ALL affairs) by daṇḍa alone (deṇenaiva).
 
-**Word-by-word:** नित्यमुद्यतदण्डाद्द्धि ("at the rod ever raised indeed") · भृशमुद्धिजते जनः ("exceedingly men tremble,") · तस्मात्सर्वाणि कार्याणि ("therefore all affairs whatsoever") · दण्डेनैव विधारयेत् ("by the rod alone one should sustain")
+**Word-by-word:** नित्यमुद्यतदण्डात् (abl. sg. m. — before the ever-raised rod) · हि (indecl. — indeed) · भृशम् (indecl. — exceedingly) · उद्विजते (pres. 3 sg. pass. of उद् + √विज् — men tremble) · जनः (nom. sg. m. of जन — people) · तस्मात् (abl. sg. n. of तद् — therefore) · सर्वाणि (nom. pl. n. of सर्व — all) · कार्याणि (nom. pl. n. of कार्य — affairs) · दण्डेन (instr. sg. m. of दण्ड — by the rod) · एव (indecl. — alone) · विधारयेत् (opt. 3 sg. causative of वि + √धृ — one should uphold)
 
 **Imagery, sound & craft:** the maxim is built on the body: rod raised, chest displayed, eyes hunting hollows — the king as permanent posture; the logic is pure deterrence (fear precedes and replaces action), and the only clause is "alone" (eva).
 
@@ -132,7 +132,7 @@ The doctrine turns to armor and exception: hide the weak spot, buy the priests, 
 
 **What happens:** The tortoise-maxim: one's chidra must be invisible while the other's chidra is the road in (anv-iyāt, pursue through it); the kūrma (tortoise) gives the posture — limbs drawn in, the soft place guarded.
 
-**Word-by-word:** नास्य च्छिद्रं परः पश्येत् ("one's flaw let no other see,") · छिद्रेण परमन्वियात् ("through the flaw let one pursue the other,") · गूहेत्कूर्म इवाङ्गानि ("like a tortoise let one hide the limbs,") · रक्षेद्धिवरमात्मनः ("let one guard the tender place of oneself")
+**Word-by-word:** न (indecl. — let no) · अस्य (gen. sg. of इदम् — one's) · छिद्रम् (acc. sg. n. of छिद्र — weak spot) · परः (nom. sg. m. of पर — rival) · पश्येत् (opt. 3 sg. of √दृश् — let him see) · छिद्रेण (instr. sg. n. of छिद्र — through the weak spot) · परम् (acc. sg. m. of पर — the rival) · अन्वियात् (opt. 3 sg. of अनु + √इ — let one pursue) · गूहेत् (opt. 3 sg. of √गुह् — let one hide) · कूर्मः (nom. sg. m. of कूर्म — a tortoise) · इव (indecl. — like) · अङ्गानि (acc. pl. n. of अङ्ग — its limbs) · रक्षेत् (opt. 3 sg. of √रक्ष् — let one guard) · विवरम् (acc. sg. n. of विवर — the tender place) · आत्मनः (gen. sg. of आत्मन् — of oneself)
 
 > नित्यं च ब्राह्मणाः पूज्या नृपेण हितमिच्छता। सृष्टो नृपो हि विप्राणां पालने दुष्टनिग्रहे ॥ १२ ॥
 
@@ -140,7 +140,7 @@ The doctrine turns to armor and exception: hide the weak spot, buy the priests, 
 
 **What happens:** The piety-clause in power's grammar: honor Brahmins — because it pays (hitam icchatā, desiring one's own weal); and the king's job-description is delivered as creation-theology: made for vipra-protection and duṣṭa-nigraha (restraint of the wicked).
 
-**Word-by-word:** नित्यं च ब्राह्मणाः पूज्या ("ever are Brahmins to be honored") · नृपेण हितमिच्छता ("by the king seeking his own good,") · सृष्टो नृपो हि विप्राणाम् ("created indeed is the king for the Brahmins'") · पालने दुष्टनिग्रहे ("protection — and the restraining of the wicked")
+**Word-by-word:** नित्यम् (indecl. — ever) · च (indecl. — and) · ब्राह्मणाः (nom. pl. m. of ब्राह्मण — Brahmins) · पूज्याः (gerundive nom. pl. m. of √पूज् — to be honored) · नृपेण (instr. sg. m. of नृप — by the king) · हितम् (acc. sg. n. of हित — his own welfare) · इच्छता (pres. part. instr. sg. m. of √इष् — desiring) · सृष्टः (pp. nom. sg. m. of √सृज् — created) · नृपः (nom. sg. m. of नृप — the king) · हि (indecl. — for) · विप्राणाम् (gen. pl. m. of विप्र — of Brahmins) · पालने (loc. sg. n. of पालन — for the protection) · दुष्टनिग्रहे (loc. sg. m. — and the restraint of the wicked)
 
 > उभाभ्यां वर्धते धर्मों धर्मवृद्भ्या जितावुभौ। लोकश्चायं परश्चैव ततो धर्मं समाचरेत् ॥ १३ ॥
 
@@ -148,7 +148,7 @@ The doctrine turns to armor and exception: hide the weak spot, buy the priests, 
 
 **What happens:** The dharma-clause: by both (protection and restraint) dharma grows; by dharma's growth both lokas are won — so practice dharma. The manual buys the moral vocabulary it will spend.
 
-**Word-by-word:** उभाभ्यां वर्धते धर्मः ("by both of these dharma increases,") · धर्मवृद्ध्या जितावुभौ ("by dharma's growth both are won,") · लोकश्चायं परश्चैव ("the world this and the other too,") · ततो धर्मं समाचरेत् ("therefore dharma one should practice")
+**Word-by-word:** उभाभ्याम् (instr. du. of उभ — by both, protection and restraint) · वर्धते (pres. 3 sg. of √वृध् — increases) · धर्मः (nom. sg. m. of धर्म — dharma) · धर्मवृद्ध्या (instr. sg. f. — by the growth of dharma) · जितौ (nom. du. m. — both are won) · उभौ (nom. du. m. of उभ — both worlds) · लोकः (nom. sg. m. of लोक — the world) · च (indecl. — and) · अयम् (nom. sg. m. of इदम् — this) · परः (nom. sg. m. of पर — the other) · च (indecl. — and) · एव (indecl. — too) · ततः (printed ततो, read ततः; indecl. — therefore) · धर्मम् (acc. sg. m. of धर्म — dharma) · समाचरेत् (opt. 3 sg. of सम् + आ + √चर् — one should practice)
 
 > कृतापराधं पुरुषं दृष्ट्रा यः क्षमते नृपः। तेनावमानमाप्नोति पापं चेह परत्र च ॥ १४ ॥
 
@@ -156,7 +156,7 @@ The doctrine turns to armor and exception: hide the weak spot, buy the priests, 
 
 **What happens:** The anti-mercy clause: forgiving the offender (kṛtāparādham) earns avamāna (contempt) — and pāpa in both worlds; mercy is priced as double loss, temporal and cosmic.
 
-**Word-by-word:** कृतापराधं पुरुषं दृष्ट्रा ("having seen the man of offense done,") · यः क्षमते नृपः ("he who forgives — the king —") · तेनावमानमाप्नोति ("by that he gains contempt,") · पापं चेह परत्र च ("and sin here and hereafter")
+**Word-by-word:** कृतापराधम् (acc. sg. m. — who has committed an offense) · पुरुषम् (acc. sg. m. of पुरुष — a man) · दृष्ट्वा (gerund of √दृश् — having seen) · यः (nom. sg. m. of यद् — who) · क्षमते (pres. 3 sg. of √क्षम् — forgives) · नृपः (nom. sg. m. of नृप — the king) · तेन (instr. sg. n. of तद् — thereby) · अवमानम् (acc. sg. n. of अवमान — contempt) · आप्नोति (pres. 3 sg. of √आप् — incurs) · पापम् (acc. sg. n. of पाप — sin) · च (indecl. — and) · इह (indecl. — here) · परत्र (indecl. — hereafter) · च (indecl. — and)
 
 > यो विभूतिमवाप्योचै राज्ञो विकुरुतेऽधमः। तमानयित्वा हत्वा च दद्याद्दीनाय तद्धनम् ॥ १५ ॥
 
@@ -164,7 +164,7 @@ The doctrine turns to armor and exception: hide the weak spot, buy the priests, 
 
 **What happens:** The case-study is the block's live wire: the man enriched by the king who turns against him (vikurute) — brought near (ānayitvā), slain, his wealth redistributed to the dīna (destitute). The maxim describes exactly the story the Pāṇḍavas could tell in reverse.
 
-**Word-by-word:** यो विभूतिमवाप्योचै ("who, having gotten high fortune,") · राज्ञो विकुरुतेऽधमः ("turns against the king — the base one,") · तमानयित्वा हत्वा च ("him having brought near and slain,") · दद्याद्दीनाय तद्धनम् ("his wealth let one give to the destitute")
+**Word-by-word:** यः (nom. sg. m. of यद् — who) · विभूतिम् (acc. sg. f. of विभूति — high fortune from the king) · अवाप्य (gerund of अव + √आप् — having attained) · उच्चैः (indecl. — high, highly) · राज्ञः (gen. sg. m. of राजन् — of the king) · विकुरुते (pres. 3 sg. of वि + √कृ — turns hostile) · अधमः (printed विकुरुतेऽधमः, read अधमः; nom. sg. m. — the base wretch) · तम् (acc. sg. m. of तद् — him) · आनयित्वा (gerund causative of आ + √नी — having brought near) · हत्वा (gerund of √हन् — having slain) · च (indecl. — and) · दद्यात् (opt. 3 sg. of √दा — one should give) · दीनाय (dat. sg. m. of दीन — to the destitute) · तत् (acc. sg. n. of तद् — his) · धनम् (acc. sg. n. of धन — wealth)
 
 **Imagery, sound & craft:** the sequence walks from biology to theology to jurisprudence — tortoise (11), creation (12), two worlds (13), contempt-and-sin (14), kill-and-redistribute (15); the manual's piety (12–13) brackets its brutality, each soft verse financing a hard one.
 
@@ -182,7 +182,7 @@ The doctrine closes its first movement with administration and its master-rule o
 
 **What happens:** Personnel doctrine: if appointees on bhṛti (pay) will not stay vaśa (under control), replace them with āptān (trustworthy) men, covids (experts) in dharma and artha — loyalty first, competence a close second.
 
-**Word-by-word:** नो चेद्धुरि नियुक्ता ये ("if those appointed on pay,") · स्थास्यन्ति वशमात्मनः ("will not remain under one's control,") · राजा नियुञ्ज्यात्पुरुषान् ("the king should install men,") · आप्तान्धर्मारथकोविदान् ("trustworthy, versed in dharma and artha")
+**Word-by-word:** नो (indecl. — if not) · चेद् (indecl. — if) · धुरि (loc. sg. f. of धुर् — in high office) · नियुक्ताः (pp. nom. pl. m. of नि + √युज् — appointed) · ये (nom. pl. m. of यद् — who) · स्थास्यन्ति (fut. 3 pl. of √स्था — will remain) · वशम् (acc. sg. m. of वश — under control) · आत्मनः (gen. sg. of आत्मन् — one's own) · राजा (nom. sg. m. of राजन् — the king) · नियुञ्ज्यात् (opt. 3 sg. of नि + √युज् — should appoint) · पुरुषान् (acc. pl. m. of पुरुष — men) · आप्तान् (acc. pl. m. of आप्त — trustworthy) · धर्मार्थकोविदान् (printed धर्मारथकोविदान्, read धर्मार्थकोविदान्; acc. pl. m. — skilled in dharma and artha)
 
 > ये नियुक्तास्तथा केचिद्रष्ट्र वा यदि वा पुरम्। ग्रामं जनपदं वापि बाधेयुर्यदि वा न वा ॥ १७ ॥
 
@@ -190,7 +190,7 @@ The doctrine closes its first movement with administration and its master-rule o
 
 **What happens:** The audit question, exhaustive in scale — rāṣṭra, pura, grāma, janapada — and open-ended in verdict: bādheyuḥ (they oppress), yadi vā na vā (or whether they do not).
 
-**Word-by-word:** ये नियुक्तास्तथा केचित् ("those appointed — and whether any,") · राष्ट्रं वा यदि वा पुरम् ("a realm, or whether a city,") · ग्रामं जनपदं वापि ("a village, or a province even,") · बाधेयुर्यदि वा न वा ("they oppress — or whether not")
+**Word-by-word:** ये (nom. pl. m. of यद् — those who) · नियुक्ताः (pp. nom. pl. m. of नि + √युज् — are appointed) · तथा (indecl. — so, over) · केचित् (nom. pl. m. of किम् — some) · राष्ट्रम् (acc. sg. n. of राष्ट्र — a realm) · वा (indecl. — or) · यदि (indecl. — whether) · वा (indecl. — or) · पुरम् (acc. sg. n. of पुर — a city) · ग्रामम् (acc. sg. n. of ग्राम — a village) · जनपदम् (acc. sg. n. of जनपद — a province) · वा (indecl. — or) · अपि (indecl. — even) · बाधेयुः (opt. 3 pl. of √बाध् — they oppress) · यदि (indecl. — whether) · वा (indecl. — or) · न (indecl. — not) · वा (indecl. — or)
 
 > परीक्षणार्थं विसृजेदानतांश्छन्नरूपिणः। परीक्ष्य पापकं जह्याद्धनमादाय सर्वशः ॥ १८ ॥
 
@@ -198,7 +198,7 @@ The doctrine closes its first movement with administration and its master-rule o
 
 **What happens:** The surveillance protocol: send ānatān (humble, bowed) agents channa-rūpiṇaḥ (disguised in form); after parīkṣā (testing), the pāpaka (wicked one) is slain or removed, his dhanam seized sarvaśaḥ — entirely.
 
-**Word-by-word:** परीक्षणार्थं विसृजेत् ("for the sake of testing let one send out,") · आनतांश्छन्नरूपिणः ("humble ones, of hidden form,") · परीक्ष्य पापकं जह्यात् ("having tested, the wicked one let him slay,") · धनमादाय सर्वशः ("his wealth taking entirely")
+**Word-by-word:** परीक्षणार्थम् (acc. sg. m. — for testing) · विसृजेत् (opt. 3 sg. of वि + √सृज् — he should dispatch) · आनतान् (acc. pl. m. — humble agents) · छन्नरूपिणः (acc. pl. m. — disguised in form) · परीक्ष्य (gerund of परि + √ईक्ष् — having tested) · पापकम् (acc. sg. m. — the wicked official) · जह्यात् (opt. 3 sg. of √हा — he should remove) · धनम् (acc. sg. n. of धन — his wealth) · आदाय (gerund of आ + √दा — having confiscated) · सर्वशः (indecl. — entirely)
 
 > नासम्यकृत्यकारी स्यादुपक्रम्य कदाचन। कण्टको ह्यपि दुश्छिन्न आस्रावं जनयेच्चिरम् ॥ १९ ॥
 
@@ -206,7 +206,7 @@ The doctrine closes its first movement with administration and its master-rule o
 
 **What happens:** The master-rule of thoroughness: never be an asamyaṃ-kṛtyakārī (a by-halves doer) after upakramya (undertaking); the image is surgical — a duśchinna kaṇṭaka (badly drawn thorn) breeds āsrāva (oozing) for long. Half-deeds are wounds that never close.
 
-**Word-by-word:** नासम्यकृत्यकारी स्यात् ("let one not be a doer by halves,") · उपक्रम्य कदाचन ("having undertaken, ever,") · कण्टको ह्यपि दुश्छिन्न ("even a thorn, badly extracted,") · आस्रावं जनयेच्चिरम् ("causes an oozing for a long time")
+**Word-by-word:** न (indecl. — never) · असम्यकृत्यकारी (nom. sg. m. — one who executes by halves) · स्यात् (opt. 3 sg. of √अस् — let one be) · उपक्रम्य (gerund of उप + √क्रम् — having undertaken) · कदाचन (indecl. — ever) · कण्टकः (nom. sg. m. of कण्टक — a thorn) · हि (indecl. — indeed) · अपि (indecl. — even) · दुश्छिन्नः (pp. nom. sg. m. of दुस् + √छिद् — badly extracted) · आस्रावम् (acc. sg. m. of आस्राव — an oozing sore) · जनयेत् (opt. 3 sg. causative of √जन् — would cause) · चिरम् (acc. sg. n. adv. — for a long time)
 
 > वधमेव प्रशंसन्ति शत्रूणामपकारिणाम्। सुविदीर्णं सुविक्रान्तं सुयुद्द्धं सुपलायितम् ॥ २० ॥
 
@@ -214,7 +214,7 @@ The doctrine closes its first movement with administration and its master-rule o
 
 **What happens:** The movement ends on praise-grammar: the vadhá (slaying) of apakāriṇām (harm-doing) foes alone is praised — and praised in four su- compounds: well-pierced, well-advanced, well-fought, well-routed; thoroughness glorified.
 
-**Word-by-word:** वधमेव प्रशंसन्ति ("the slaying alone they praise,") · शत्रूणामपकारिणाम् ("of foes that work harm,") · सुविदीर्णं सुविक्रान्तं ("well-pierced, well-advanced,") · सुयुद्द्धं सुपलायितम् ("well-fought, well-routed")
+**Word-by-word:** वधम् (acc. sg. m. of वध — the slaying) · एव (indecl. — alone) · प्रशंसन्ति (pres. 3 pl. of प्र + √शंस् — the wise praise) · शत्रूणाम् (gen. pl. m. of शत्रु — of foes) · अपकारिणाम् (gen. pl. m. — of harm-doers) · सुविदीर्णम् (acc. sg. n. — well-pierced) · सुविक्रान्तम् (acc. sg. n. — well-advanced) · सुयुद्धम् (printed सुयुद्द्धम्, read सुयुद्धम्; acc. sg. n. — well-fought) · सुपलायितम् (acc. sg. n. — well-routed)
 
 **Imagery, sound & craft:** the section's verbs are all bureaucratic until the last — appoint, test, send, seize — then the register snaps to war-poetry's fourfold सु- alliteration (20); and the thorn-simile (19) is the block's one image of the body, placed exactly where the doctrine admits stakes.
 

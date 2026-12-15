@@ -20,7 +20,7 @@ After his young brother Citrāṅgada is slain, Bhīṣma protects the kingdom a
 
 **What happens:** Vaiśampāyana said: After his young brother Citrāṅgada was slain, O Kaurava, Bhīṣma protected that kingdom, abiding by the counsel of Satyavatī.
 
-**Word-by-word:** हते (loc. sg. m. — slain) · चित्राङ्गदे (loc. sg. m. — Citrāṅgada) · भीष्मः (nom. sg. m. — Bhīṣma) · बाले (loc. sg. m. — young) · भ्रातरि (loc. sg. m. — brother) · कौरव (voc. sg. m. — O descendant of Kuru) · पालयामास (perf. 3 sg. of caus. √pāl — protected) · तत् (acc. sg. n. — that) · राज्यम् (acc. sg. n. — kingdom) · सत्यवत्या (gen. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
+**Word-by-word:** हते (loc. sg. m. — slain) · चित्राङ्गदे (loc. sg. m. — Citrāṅgada) · भीष्मः (nom. sg. m. — Bhīṣma) · बाले (loc. sg. m. — young) · भ्रातरि (loc. sg. m. — brother) · कौरव (voc. sg. m. — O descendant of Kuru) · पालयामास (perf. 3 sg. of caus. √pāl — protected) · तत् (acc. sg. n. — that) · राज्यम् (acc. sg. n. — kingdom) · सत्यवत्या (instr. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
 
 > हते चित्राङ्गदे भीष्मो बाले भ्रातरि कौरव। पालयामास तद्राज्यं सत्यवत्या मते स्थितः ॥ १ ॥
 
@@ -28,7 +28,7 @@ After his young brother Citrāṅgada is slain, Bhīṣma protects the kingdom a
 
 **What happens:** Seeing his younger brother Vicitravīrya dwelling in matchless comfort and now attaining youth, Bhīṣma, foremost of the wise, set his mind upon arranging Vicitravīrya’s marriage.
 
-**Word-by-word:** हते (loc. sg. m. — slain) · चित्राङ्गदे (loc. sg. m. — Citrāṅgada) · भीष्मः (nom. sg. m. — Bhīṣma) · बाले (loc. sg. m. — young) · भ्रातरि (loc. sg. m. — brother) · कौरव (voc. sg. m. — O descendant of Kuru) · पालयामास (perf. 3 sg. of caus. √pāl — protected) · तत् (acc. sg. n. — that) · राज्यम् (acc. sg. n. — kingdom) · सत्यवत्या (gen. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
+**Word-by-word:** हते (loc. sg. m. — slain) · चित्राङ्गदे (loc. sg. m. — Citrāṅgada) · भीष्मः (nom. sg. m. — Bhīṣma) · बाले (loc. sg. m. — young) · भ्रातरि (loc. sg. m. — brother) · कौरव (voc. sg. m. — O descendant of Kuru) · पालयामास (perf. 3 sg. of caus. √pāl — protected) · तत् (acc. sg. n. — that) · राज्यम् (acc. sg. n. — kingdom) · सत्यवत्या (instr. sg. f. — of Satyavatī) · मते (loc. sg. n. — in the opinion) · स्थितः (nom. sg. m. — standing)
 
 **Imagery, sound & craft:** Pālayāmāsa... satyavatyāḥ mate sthitaḥ (1) — protection while standing in Satyavatī's counsel: the regent rules from inside the mother's advice, a kingdom administered from the women's side of the palace.
 

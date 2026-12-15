@@ -19,7 +19,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** 1.202.21 records The narrator continues in the assembly — “When those Kṣatriyas had thus withdrawn on every …”
 
-**Word-by-word:** एवं (thus) · तेषु (among them) · निवृत्तेषु (down / in + … + among them (partial compound)) · क्षत्रियेषु (kṣatriya (loc. pl.)) · समन्ततः (together + not / un- + then / from that) · चेदीनामधिपो (uncertain) · वीरो (the hero) · बलवानन्तकोपमः (strength + … (partial compound))
+**Word-by-word:** एवं (indecl. — thus) · तेषु (loc. pl. m. — among them) · निवृत्तेषु (pp. loc. pl. m. of √निवृत् — withdrawn) · क्षत्रियेषु (loc. pl. m. — among the Kṣatriyas) · समन्ततः (indecl. — on every side) · चेदीनामधिपो (nom. sg. m. — lord of the Cedis) · वीरो (nom. sg. m. — heroic) · बलवान् (nom. sg. m. — mighty) · अन्तकोपमः (nom. sg. m. — equal to Death)
 
 **Imagery, sound & craft:** The picture at 1.202.21 is built from “When those Kṣatriyas had thus withdrawn on every” — the weight falls on ‘kṣatriyas’
 
@@ -35,7 +35,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** 1.202.22 turns on The narrative's words: “the wise and radiant Śiśupāla, son of Damaghoṣa …” in the assembly
 
-**Word-by-word:** दमघोषात्मजो (uncertain) · धीमाज्शिशुपालो (uncertain) · महाद्युतिः (great + … (partial compound)) · धनुषोऽभ्याशमागम्य (uncertain) · तस्थौ (stood) · राज्ञां (by the king (acc. sg.)) · समक्षतः (together + … + therefore (partial compound))
+**Word-by-word:** दमघोषात्मजो (nom. sg. m. — son of Damaghoṣa) · धीमान् (nom. sg. m. — wise) · शिशुपालः (nom. sg. m. — Śiśupāla) · महाद्युतिः (nom. sg. m. — greatly radiant) · धनुषः (gen. sg. n. — of the bow) · अभ्याशम् (acc. sg. m. — near) · आगम्य (gerund of √गम् — having approached) · तस्थौ (perfect 3 sg. of √स्था — stood) · राज्ञां (gen. pl. m. — of kings) · समक्षतः (indecl. — in the presence of)
 
 **Imagery, sound & craft:** 1.202.22 turns on the figure “the wise and radiant Śiśupāla, son of Damaghoṣa”; the weight falls on ‘radiant’
 
@@ -51,7 +51,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** 1.202.23 records The narrative continues in the assembly — “As he tried to string it, the bow …”
 
-**Word-by-word:** तदप्यारोप्यमाणं (uncertain) · तु (but / indeed) · माषमात्रऽभ्यताडयत् (uncertain) · धनुषा (with the bow) · पीड्यमानस्तु (uncertain) · जानुभ्यामगमन्महीम् (uncertain)
+**Word-by-word:** तत् (nom. sg. n. — that) · अपि (indecl. — also) · आरोप्यमाणम् (pres. part. nom. sg. n. of √रुह् — being strung) · तु (indecl. — but / indeed) · माषमात्र (printed माषमात्रऽ, read माषमात्रे; loc. sg. n. — within a black-gram’s breadth) · अभ्यताडयत् (aorist 3 sg. of √ताड् — struck back) · धनुषा (instr. sg. n. — with the bow) · पीड्यमानः (pres. part. nom. sg. m. of √पीड् — overwhelmed) · तु (indecl. — but) · जानुभ्याम् (instr. du. n. — on his knees) · अगमत् (aorist 3 sg. of √गम् — went) · महीम् (acc. sg. f. — to the earth)
 
 **Imagery, sound & craft:** Imagery in 1.202.23: “As he tried to string it, the bow” — the weight falls on ‘string’
 
@@ -67,7 +67,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** The narrative takes the scene at 1.202.24: “Rising then, that king departed straight for his …”
 
-**Word-by-word:** तत (then) · उत्थाय (having risen) · राजा (king) · स (he / that) · स्वराष्ट्राण्यभिजग्मिवान् (uncertain) · ततो (then) · राजा (king) · जरासन्धो (uncertain) · महावीयों (great + … (partial compound)) · महाबलः (mighty)
+**Word-by-word:** तत (indecl. — then) · उत्थाय (gerund — having risen) · राजा (nom. sg. m. — king) · स (nom. sg. m. — he / that) · स्वराष्ट्राणि (acc. pl. n. — his own dominions) · अभिजग्मिवान् (perfect part. nom. sg. m. of √गम् — having gone to) · ततो (indecl. — then) · राजा (nom. sg. m. — king) · जरासन्धो (nom. sg. m. — Jarāsandha) · महावीयों (printed महावीयों, read महावीर्यः; nom. sg. m. — of great valour) · महाबलः (nom. sg. m. — of immense strength)
 
 **Imagery, sound & craft:** 1.202.24 makes “Rising then, that king departed straight for his” the visual centre, the weight falls on ‘rising’
 
@@ -83,7 +83,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** The verse (1.202.25) gives The narrative the floor: “conch-necked, broad-shouldered, with the stride of a rutting …”
 
-**Word-by-word:** कम्बुग्रीवः (uncertain) · पृथुव्यंसो (uncertain) · मत्तवारणविक्रमः (uncertain) · मत्तवारणताम्राक्षो (uncertain) · मत्तवारणवेगवान् (uncertain)
+**Word-by-word:** कम्बुग्रीवः (nom. sg. m. — conch-necked) · पृथुव्यंसो (nom. sg. m. — broad-shouldered) · मत्तवारणविक्रमः (nom. sg. m. — with the stride of a rutting elephant) · मत्तवारणताम्राक्षो (nom. sg. m. — copper-eyed like a rutting elephant) · मत्तवारणवेगवान् (nom. sg. m. — impetuous as a rutting elephant)
 
 **Imagery, sound & craft:** The line “conch-necked, broad-shouldered, with the stride of a rutting” gives 1.202.25 its picture — the weight falls on ‘necked’
 
@@ -99,7 +99,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** 1.202.26 turns on The narrative's words: “Approaching the bow, he stood immovable as a …” in the assembly
 
-**Word-by-word:** धनुषोऽभ्याशमागत्य (… + having come (partial compound)) · तस्थौ (stood) · गिरिरिवाचलः (uncertain) · धनुरारोप्यमाणं (the bow being strung) · तु (but / indeed) · सर्षपमात्रेऽभ्यताडयत् (uncertain)
+**Word-by-word:** धनुषः (gen. sg. n. — of the bow) · अभ्याशम् (acc. sg. m. — near) · आगत्य (gerund of √गम् — having come) · तस्थौ (perfect 3 sg. of √स्था — stood) · गिरिः (nom. sg. m. — mountain) · इव (indecl. — like) · अचलः (nom. sg. m. — immovable) · धनुः (nom. sg. n. — bow) · आरोप्यमाणम् (pres. part. nom. sg. n. of √रुह् — being strung) · तु (indecl. — but / indeed) · सर्षपमात्रे (loc. sg. n. — within a mustard-seed’s breadth) · अभ्यताडयत् (aorist 3 sg. of √ताड् — struck back)
 
 **Imagery, sound & craft:** 1.202.26 makes “Approaching the bow, he stood immovable as a” the visual centre, the weight falls on ‘approaching’
 
@@ -115,7 +115,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** The narrative takes the scene at 1.202.27: “Then Śalya of great valour, the mighty king …”
 
-**Word-by-word:** ततः (then / from that) · शल्यो (Śalya) · महावीयों (great + … (partial compound)) · मद्रराजो (uncertain) · महाबलः (mighty) · धनुरारोप्यमाणं (the bow being strung) · तु (but / indeed) · मुद्रमात्रेऽभ्यताडयत् (uncertain)
+**Word-by-word:** ततः (indecl. — then / from that) · शल्यो (nom. sg. m. — Śalya) · महावीयों (printed महावीयों, read महावीर्यः; nom. sg. m. — of great valour) · मद्रराजो (nom. sg. m. — king of Madra) · महाबलः (nom. sg. m. — mighty) · धनुः (nom. sg. n. — bow) · आरोप्यमाणम् (pres. part. nom. sg. n. of √रुह् — being strung) · तु (indecl. — but / indeed) · मुद्रमात्रे (printed मुद्रमात्रे, read मुद्गमात्रे; loc. sg. n. — within a mung-bean’s breadth) · अभ्यताडयत् (aorist 3 sg. of √ताड् — struck back)
 
 **Imagery, sound & craft:** 1.202.27 makes “Then Śalya of great valour, the mighty king” the visual centre, the weight falls on ‘valour’
 
@@ -131,7 +131,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** At 1.202.28 the narrative presses on The narrative: “Straightway he set out for his own kingdom …”
 
-**Word-by-word:** तदैवागात्स्वयं (… + himself / herself (partial compound)) · राज्यं (kingdom) · पश्चादनवलोकयन् (uncertain) · इदं (this) · धनुर्वरं (… + boon / excellent (partial compound)) · कोऽद्य (uncertain) · सज्यं (strung (bow)) · कुर्वीत (uncertain) · पार्थिवः (earth-lord / king (nom. sg.))
+**Word-by-word:** तदा (indecl. — then) · एव (indecl. — just) · अगात् (aorist 3 sg. of √गम् — went) · स्वयम् (indecl. — of his own) · राज्यं (acc. sg. n. — kingdom) · पश्चात् (indecl. — back) · अनवलोकयन् (pres. part. nom. sg. m. of √लोक् — not looking) · इदं (acc. sg. n. — this) · धनुर्वरं (acc. sg. n. — foremost bow) · कः (nom. sg. m. — who) · अद्य (indecl. — today) · सज्यं (acc. sg. n. — strung) · कुर्वीत (opt. 3 sg. of √कृ — could string) · पार्थिवः (nom. sg. m. — king)
 
 **Imagery, sound & craft:** The line “Straightway he set out for his own kingdom” gives 1.202.28 its picture — the weight falls on ‘straightway’
 
@@ -147,7 +147,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** At 1.202.29 the narrative presses on The narrative: “Yet resolving this in his mind, he paused …”
 
-**Word-by-word:** इति (thus) · निश्चित्य (uncertain) · मनसा (with the mind) · भूय (uncertain) · एव (even / just) · स्थितस्तदा (… + then (partial compound)) · ततो (then) · दुर्योधनो (Duryodhana) · राजा (king) · धार्तराष्ट्रः (uncertain) · परन्तपः (… + austerity (partial compound))
+**Word-by-word:** इति (indecl. — thus) · निश्चित्य (gerund of √चित् — having resolved) · मनसा (instr. sg. n. — with the mind) · भूय (indecl. — again) · एव (indecl. — even / just) · स्थितः (pp. nom. sg. m. of √स्था — paused) · तदा (indecl. — then) · ततो (indecl. — then) · दुर्योधनो (nom. sg. m. — Duryodhana) · राजा (nom. sg. m. — king) · धार्तराष्ट्रः (nom. sg. m. — son of Dhṛtarāṣṭra) · परन्तपः (nom. sg. m. — scorcher of foes)
 
 **Imagery, sound & craft:** Sound and sight meet in “Yet resolving this in his mind, he paused” (1.202.29): the weight falls on ‘resolving’
 
@@ -163,7 +163,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** The narrative takes the scene at 1.202.30: “proud, accomplished in heavy weapons, and endowed with …”
 
-**Word-by-word:** मानी (uncertain) · दढाखसंपन्नः (uncertain) · सर्वैश्च (all + … (partial compound) + and) · नृपलक्षणैः (king + … (partial compound) + moment (instr. pl.)) · उत्थितः (uncertain) · सहसा (with + she / that) · तत्र (there) · भ्रातृमध्ये (uncertain) · महाबलः (mighty)
+**Word-by-word:** मानी (nom. sg. m. — proud) · दढाखसंपन्नः (printed दढाखसंपन्नः, read दृढास्त्रसंपन्नः; pp. nom. sg. m. of √सम्पद् — accomplished in heavy weapons) · सर्वैः (instr. pl. m. — all) · च (indecl. — and) · नृपलक्षणैः (instr. pl. n. — royal marks) · उत्थितः (pp. nom. sg. m. of √स्था — risen) · सहसा (instr. sg. n. — suddenly) · तत्र (indecl. — there) · भ्रातृमध्ये (loc. sg. m. — amid his brothers) · महाबलः (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** The line “proud, accomplished in heavy weapons, and endowed with” gives 1.202.30 its picture — the weight falls on ‘accomplished’
 
@@ -179,7 +179,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** Here (1.202.31) The narrative continues: “Gazing joyfully at Draupadī, he approached the bow …”
 
-**Word-by-word:** विलोक्य (having looked) · द्रौपदीं (Draupadī (acc. sg.)) · हृष्टो (uncertain) · धनुषोऽभ्याशमागमत् (uncertain) · स (he / that) · बभौ (shone) · धनुरादाय (… + having taken (partial compound)) · शक्रश्चापधरो (uncertain) · यथा (as)
+**Word-by-word:** विलोक्य (gerund — having looked) · द्रौपदीं (acc. sg. f. — Draupadī (acc. sg.)) · हृष्टो (read हृष्टः; pp. nom. sg. m. of √हृष् — joyfully) · धनुषः (gen. sg. n. — of the bow) · अभ्याशम् (acc. sg. m. — near) · आगमत् (aorist 3 sg. of √गम् — approached) · स (nom. sg. m. — he / that) · बभौ (perfect 3 sg. of √भा — shone) · धनुः (acc. sg. n. — bow) · आदाय (gerund of √दा — having taken) · शक्रः (nom. sg. m. — Śakra) · चापधरः (nom. sg. m. — bearing his bow) · यथा (indecl. — as)
 
 **Imagery, sound & craft:** The verse paints “Gazing joyfully at Draupadī, he approached the bow” (1.202.31) — the weight falls on ‘gazing’
 
@@ -195,7 +195,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** Here (1.202.32) The narrative continues: “He attempted to string the bow, and it …”
 
-**Word-by-word:** धनुरारोपयामास (uncertain) · तिलमात्रेऽभ्यताडयत् (uncertain) · आरोप्यमाणं (uncertain) · तद्राजा (that + king) · धनुषा (with the bow) · बलिना (uncertain) · तदा (then)
+**Word-by-word:** धनुः (acc. sg. n. — bow) · आरोपयामास (perfect 3 sg. of √रुह् — attempted to string) · तिलमात्रे (loc. sg. n. — within a sesame-seed’s breadth) · अभ्यताडयत् (aorist 3 sg. of √ताड् — struck back) · आरोप्यमाणं (pres. part. nom. sg. n. of √रुह् — being strung) · तद्राजा (nom. sg. m. — that king) · धनुषा (instr. sg. n. — with the bow) · बलिना (instr. sg. n. — mighty) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The picture at 1.202.32 is built from “He attempted to string the bow, and it” — the weight falls on ‘attempted’
 
@@ -211,7 +211,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** What happens at 1.202.33 is The narrative's move: “Struck between his fingers, he fell flat upon …”
 
-**Word-by-word:** उत्तानशय्यमपतदङ्गुल्यन्तरताडितः (uncertain) · स (he / that) · ययौ (went) · ताडितस्तेन (… + by him / thereby (partial compound)) · ब्रीडन्निव (uncertain) · नराधिपः (O lord of men (nom. sg.))
+**Word-by-word:** उत्तानशय्यम् (acc. sg. f. — flat on his back) · अपतत् (imperf. 3 sg. of √पत् — fell) · अङ्गुल्यन्तरताडितः (pp. nom. sg. m. of √ताड् — struck between the fingers) · स (nom. sg. m. — he / that) · ययौ (perfect 3 sg. of √या — went) · ताडितः (pp. nom. sg. m. of √ताड् — struck) · तेन (instr. sg. m. — by it) · ब्रीडन् (pres. part. nom. sg. m. of √ब्रीड् — ashamed) · इव (indecl. — as though) · नराधिपः (nom. sg. m. — lord of men)
 
 **Imagery, sound & craft:** 1.202.33 makes “Struck between his fingers, he fell flat upon” the visual centre, the weight falls on ‘struck’
 
@@ -227,7 +227,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** 1.202.34 records The narrative continues in the assembly — “Then Karṇa, son of Vikartana, the bull of …”
 
-**Word-by-word:** ततो (then) · वैकर्तनः (the son of the sun (Karṇa)) · कर्णों (Karṇa (acc. sg.)) · वृषा (uncertain) · वै (indeed) · सूतनन्दनः (uncertain) · धनुरभ्याशमागम्य (uncertain) · तोलयामास (uncertain) · तब्द्धनुः (… + bow (partial compound))
+**Word-by-word:** ततो (indecl. — then) · वैकर्तनः (nom. sg. m. — the son of the sun (Karṇa)) · कर्णों (read कर्णः; nom. sg. m. — Karṇa) · वृषा (nom. sg. m. — bull) · वै (indecl. — indeed) · सूतनन्दनः (nom. sg. m. — son of the Sūta) · धनुः (nom./acc. sg. n. — bow) · अभ्याशम् (acc. sg. m. — near) · आगम्य (gerund of √गम् — having approached) · तोलयामास (perfect 3 sg. of √तुल् — hefted) · तत् (acc. sg. n. — that) · धनुः (acc. sg. n. — bow)
 
 **Imagery, sound & craft:** The picture at 1.202.34 is built from “Then Karṇa, son of Vikartana, the bull of” — the weight falls on ‘vikartana’
 
@@ -243,7 +243,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** 1.202.35 turns on The narrative's words: “Even as he strove to string it, the …” in the assembly
 
-**Word-by-word:** तं (him / that) · चाप्यारोप्यमाणं (uncertain) · तद्रोममात्रेऽभ्यताडयत् (uncertain) · त्रैलोक्यविजयी (uncertain) · कर्णः (Karṇa) · सत्वे (uncertain) · त्रैलोक्यविश्रुतः (uncertain)
+**Word-by-word:** तं (acc. sg. m. — him / that) · च (indecl. — and) · अपि (indecl. — even) · आरोप्यमाणम् (pres. part. nom. sg. n. of √रुह् — being strung) · तत् (nom. sg. n. — it) · रोममात्रे (loc. sg. n. — within a hair’s breadth) · अभ्यताडयत् (aorist 3 sg. of √ताड् — struck back) · त्रैलोक्यविजयी (nom. sg. m. — conqueror of the three worlds) · कर्णः (nom. sg. m. — Karṇa) · सत्वे (loc. sg. n. — in spirit) · त्रैलोक्यविश्रुतः (nom. sg. m. — famed throughout the three worlds)
 
 **Imagery, sound & craft:** Imagery in 1.202.35: “Even as he strove to string it, the” — the weight falls on ‘strove’
 
@@ -259,7 +259,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** At 1.202.36 the narrative presses on The narrative: “Even he has been flung back by the …”
 
-**Word-by-word:** धनुषा (with the bow) · सोऽपि (uncertain) · निर्धूत (uncertain) · इति (thus) · सर्वे (all) · भयाकुलाः (fear (nom. sg. f. / instr.) + family (nom./acc. pl.)) · एवं (thus) · कर्णे (Karṇa (loc. sg.)) · विनिर्धूते (uncertain) · धनुषा (with the bow) · च (and) · नृपोत्तमाः (best of kings)
+**Word-by-word:** धनुषा (instr. sg. n. — with the bow) · सः (nom. sg. m. — he) · अपि (indecl. — even) · निर्धूत (read निर्धूतः; pp. nom. sg. m. of √धू — flung back) · इति (indecl. — thus) · सर्वे (nom. pl. m. — all) · भयाकुलाः (nom. pl. m. — fear-stricken) · एवं (indecl. — thus) · कर्णे (loc. sg. m. — Karṇa) · विनिर्धूते (pp. loc. sg. m. of √धू — repulsed) · धनुषा (instr. sg. n. — with the bow) · च (indecl. — and) · नृपोत्तमाः (nom. pl. m. — best of kings)
 
 **Imagery, sound & craft:** At 1.202.36 the image is “Even he has been flung back by the” — the weight falls on ‘seized’
 
@@ -275,7 +275,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** In 1.202.37 The narrative continues, and the line runs “could not even lift their eyes, their lotus-faces …”
 
-**Word-by-word:** चक्चर्भिरपि (uncertain) · नापश्यन्विनम्रमुखपङ्कजाः (uncertain) · दृष्ट्टा (seen (OCR variant)) · कर्ण (Karṇa) · विनिर्धूतं (uncertain) · लोके (in the world) · वीरा (hero (nom. sg. f. / instr.)) · नृपोत्तमाः (best of kings)
+**Word-by-word:** चक्षुर्भिः (printed चक्चर्भिः, read चक्षुर्भिः; instr. pl. n. — with eyes) · अपि (indecl. — even) · न (indecl. — not) · अपश्यन् (imperf. 3 pl. of √दृश् — saw) · विनम्रमुखपङ्कजाः (nom. pl. m. — with lotus-faces bowed down) · दृष्ट्टा (printed दृष्ट्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · कर्ण (printed कर्ण, read कर्णं; acc. sg. m. — Karṇa) · विनिर्धूतं (pp. acc. sg. m. of √धू — repulsed) · लोके (loc. sg. m. — in the world) · वीरा (read वीराः; nom. pl. m. — heroic) · नृपोत्तमाः (nom. pl. m. — best of kings)
 
 **Imagery, sound & craft:** Imagery in 1.202.37: “could not even lift their eyes, their lotus-faces” — the weight falls on ‘seeing’
 
@@ -291,7 +291,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** What happens at 1.202.38 is The narrative's move: “lost all hope of lifting the bow or …”
 
-**Word-by-word:** निराशा (uncertain) · धनुरुद्धारे (uncertain) · द्रौपदीसंगमेऽपि (uncertain) · च (and)
+**Word-by-word:** निराशा (read निराशाः; nom. pl. m. — hopeless) · धनुरुद्धारे (loc. sg. m. — in lifting the bow) · द्रौपदीसंगमे (loc. sg. m. — in union with Draupadī) · अपि (indecl. — also) · च (indecl. — and)
 
 **Imagery, sound & craft:** At 1.202.38 the image is “lost all hope of lifting the bow or” — the weight falls on ‘lifting’
 
@@ -307,7 +307,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** The verse (1.202.39) gives The narrative the floor: “In that bewildered assembly, when the lords of …”
 
-**Word-by-word:** तस्मिंस्तु (uncertain) · संभ्रान्तजने (uncertain) · समाजे (uncertain) · निक्षिप्तवादेषु (uncertain) · जनाधिपेषु (uncertain) · कुन्तीसुतो (uncertain) · जिष्णुरियेष (uncertain) · कर्तुं (to do) · सज्यं (strung (bow)) · धनुस्तत्सशरं (uncertain) · च (and) · वीरः (hero)
+**Word-by-word:** तस्मिन् (loc. sg. m. — in that) · तु (indecl. — but) · संभ्रान्तजने (loc. sg. m. — among the bewildered people) · समाजे (loc. sg. m. — in the assembly) · निक्षिप्तवादेषु (loc. pl. m. — when boasts had been cast aside) · जनाधिपेषु (loc. pl. m. — among the lords of men) · कुन्तीसुतो (nom. sg. m. — son of Kuntī) · जिष्णुः (nom. sg. m. — Jiṣṇu) · इयेष (perfect 3 sg. of √इष् — resolved) · कर्तुं (infinitive — to do) · सज्यं (acc. sg. n. — strung) · धनुः (acc. sg. n. — bow) · तत् (acc. sg. n. — that) · सशरम् (acc. sg. n. — with arrows) · च (indecl. — and) · वीरः (nom. sg. m. — hero)
 
 **Imagery, sound & craft:** At 1.202.39 the image is “In that bewildered assembly, when the lords of” — the weight falls on ‘bewildered’
 
@@ -323,7 +323,7 @@ Opening at 1.202.21 with “When those Kṣatriyas had thus withdrawn”, the ra
 
 **What happens:** 1.202.40 records The narrative continues in the assembly — “Then the foremost of gods and Dānavas, the …”
 
-**Word-by-word:** ततो (then) · वरिष्ठः (uncertain) · सुरदानवाना (uncertain) · मुदारधीर्ृष्णिकुलप्रवीरः (with joy + … (partial compound) + hero) · जहर्ष (… + joy (partial compound)) · रामेण (by Rāma) · स (he / that) · पीड्य (uncertain) · हस्तं (indeed (nom. sg.) + him / that) · हस्तंगतां (indeed (nom. sg.) + him / that + gone (acc. sg. f.)) · पाण्डुसुतस्य (… + of him / its (partial compound)) · मत्वा (uncertain)
+**Word-by-word:** ततो (indecl. — then) · वरिष्ठः (nom. sg. m. — foremost) · सुरदानवाना (printed सुरदानवाना, read सुरदानवानाम्; gen. pl. m. — of gods and Dānavas) · मुदारधीर्ृष्णिकुलप्रवीरः (nom. sg. m. — noble-minded hero of the Vṛṣṇi line) · जहर्ष (perfect 3 sg. of √हृष् — rejoiced) · रामेण (instr. sg. m. — by Rāma) · स (nom. sg. m. — he / that) · पीड्य (gerund of √पीड् — having pressed) · हस्तं (acc. sg. m. — hand) · हस्तंगतां (acc. sg. f. — come into his grasp) · पाण्डुसुतस्य (gen. sg. m. — of Pāṇḍu’s son) · मत्वा (gerund of √मन् — considering)
 
 **Imagery, sound & craft:** 1.202.40 turns on the figure “Then the foremost of gods and Dānavas, the”; the weight falls on ‘foremost’
 

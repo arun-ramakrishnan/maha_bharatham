@@ -104,7 +104,7 @@ Group of verses 29–30 of adhyāya 194.
 
 **What happens:** ‘By your gracious favour, O revered lady, may the kṣatriya order depart in wholeness; desisting from sinful deeds, let us all go forth together.
 
-**Word-by-word:** भगवत्याः (gen. sg. f. of भगवती — of the Blessed Lady) · प्रसादेन (instr. sg. m. — by the grace) · गच्छेत् (opt. 3 sg. of √गम् — may go) · क्षत्रम् (printed षत्रम्, read क्षत्रम् — nom./acc. sg. n. — Kṣatriya order) · अनामयम् (nom./acc. sg. n. — free from disease, safety: अन् not + आमय illness) · उपारम्य (gerund of उप + आ + √रम् — having desisted) · च (indecl. — and) · गच्छेम (opt. 1 pl. of √गम् — may we go) · सहिताः (pp. nom. pl. m. of सह् — together) · पापकर्मणः (nom. pl. m. — evildoers: पाप evil + कर्मन् deed)
+**Word-by-word:** भगवत्याः (gen. sg. f. of भगवती — of the Blessed Lady) · प्रसादेन (instr. sg. m. — by the grace) · गच्छेत् (opt. 3 sg. of √गम् — may go) · क्षत्रम् (printed षत्रम्, read क्षत्रम् — nom./acc. sg. n. — Kṣatriya order) · अनामयम् (nom./acc. sg. n. — free from disease, safety: अन् not + आमय illness) · उपारम्य (gerund of उप + आ + √रम् — having desisted) · च (indecl. — and) · गच्छेम (opt. 1 pl. of √गम् — may we go) · सहिताः (pp. nom. pl. m. of सह् — together) · पापकर्मणः (abl. sg. n. — evildoers: पाप evil + कर्मन् deed)
 
 > सपुत्रा त्वं प्रसादं नः कर्तुमरहसि शोभने। पुनर्दृष्टिप्रदानेन राज्ञः संत्रातुमर्हसि
 

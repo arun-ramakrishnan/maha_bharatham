@@ -31,7 +31,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** Kṛṣṇa is the mover at 1.238.21: “Madhusūdana heard that the unconquered Bībhatsu”, which puts region on the table.
 
-**Word-by-word:** प्रभासदेशं (pra—forth- + bhā—the shadow of a gnomon + sa—he / that + deśaṃ—country) · संप्राप्तं (well reached or attained) · बीभत्सुमपराजितम् (bībhatsum—Bībhatsu (Arjuna) + aparā—the west + jit—ifc + am—not-) · तीर्थान्यनुचरन्तं (tīrthān—ford / shrine + ya—who / which + nu—now / indeed + ca—and + ran—or रण् + taṃ—him / that) · तं (him / that) · शुश्राव (heard) · मधुसूदनः (Madhusūdana (Kṛṣṇa))
+**Word-by-word:** प्रभासदेशं (acc. sg. m. of प्रभासदेश — the region of Prabhāsa) · संप्राप्तं (pp. acc. sg. m. of सम् + प्र + आप् — reached) · बीभत्सुम् (acc. sg. m. of बीभत्सु — Bībhatsu) · अपराजितम् (acc. sg. m. of अपराजित — unconquered) · तीर्थानि (acc. pl. n. of तीर्थ — tīrthas) · अनुचरन्तं (pres. part. acc. sg. m. of अनु + √चर् — wandering among) · तं (acc. sg. m. of तद् — him) · शुश्राव (perf. 3 sg. of √श्रु — heard) · मधुसूदनः (nom. sg. m. of मधुसूदन — Madhusūdana)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — region in “Madhusūdana heard that the unconquered Bībhatsu”.
 
@@ -47,7 +47,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** 1.238.22 has Kṛṣṇa went son: “Upon the word of his scouts”.
 
-**Word-by-word:** चाराणां (uncertain) · चैव (and indeed) · वचनादेकाकी (vaca—speaking + nāde—any sound or tone + kākī—a female crow) · स (he / that) · जनार्दनः (Janārdana (Kṛṣṇa)) · तत्राभ्यगच्छत्कौन्तेयं (uncertain) · महात्मानं (great soul (acc.)) · स (he / that) · माधवः (Mādhavī)
+**Word-by-word:** चाराणां (gen. pl. m. of चार — of scouts) · च (indecl. — and) · एव (indecl. — indeed) · वचनात् (abl. sg. n. of वचन — upon the word) · एकाकी (nom. sg. m. of एकाकिन् — alone) · स (nom. sg. m. of तद् — he) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana) · तत्र (indecl. — there) · अभ्यगच्छत् (imperf. 3 sg. of अभि + √गम् — approached) · कौन्तेयं (acc. sg. m. of कौन्तेय — Kuntī’s son) · महात्मानं (acc. sg. m. of महात्मन् — great-souled) · स (nom. sg. m. of तद् — he) · माधवः (nom. sg. m. of माधव — Mādhava)
 
 **Imagery, sound & craft:** The concrete detail is son: “Upon the word of his scouts”.
 
@@ -63,7 +63,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** The verse opens with Kṛṣṇa in play — “and Kṛṣṇa and the Pāṇḍava beheld” — before attention shifts to beheld prabhāsa.
 
-**Word-by-word:** दद्दशाते (daddaś—N. of various kings + āte—the frame of a door) · तदान्योन्यं (tadān—that + yonyaṃ—forming a womb or receptacle) · प्रभासे (at Prabhāsa) · कृष्णपाण्डवौ (kṛṣṇa—Kṛṣṇa + pāṇḍa—w.r. for पाण्ड्य and पाण्डु + vau—indeed)
+**Word-by-word:** ददृशाते (printed दद्दशाते, read ददृशाते; perf. 3 du. middle of √दृश् — beheld) · तदा (indecl. — then) · अन्योन्यं (acc. sg. — each other) · प्रभासे (loc. sg. m. of प्रभास — at Prabhāsa) · कृष्णपाण्डवौ (nom. du. m. of कृष्णपाण्डव — Kṛṣṇa and the Pāṇḍava)
 
 **Imagery, sound & craft:** What the eye lands on is beheld and prabhāsa — “and Kṛṣṇa and the Pāṇḍava beheld”.
 
@@ -79,7 +79,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** What moves at 1.238.24 is the sages with forest sages in hand: “Embracing one another and inquiring after”.
 
-**Word-by-word:** तावन्योन्यं (tāvan—in comp. for °वत् + yonyaṃ—forming a womb or receptacle) · समाश्चिष्य (uncertain) · पृष्ट्या (a side-horse) · च (and) · कुशलं (well) · वने (in the forest) · आस्तां (ās—toward- + tāṃ—her / that) · प्रियसखायौ (pri—forth- + ya—who / which + sa—he / that + khā—a fountain + yau—who / which) · तौ (the two / they) · नरनारायणावृषी (uncertain)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · अन्योन्यं (acc. sg. — one another) · समाश्लिष्य (printed समाश्चिष्य, read समाश्लिष्य; gerund of सम् + आ + √श्लिष् — having embraced) · पृष्ट्वा (printed पृष्ट्या, read पृष्ट्वा; gerund of √प्रच्छ् — having asked) · च (indecl. — and) · कुशलं (acc. sg. n. of कुशल — welfare) · वने (loc. sg. n. of वन — in the forest) · आस्तां (imper. 3 du. middle of √आस् — sat together) · तौ (nom. du. m. of तद् — those two) · नरनारायणौ (nom. du. m. of नरनारायण — Nara and Nārāyaṇa) · ऋषी (nom. du. m. of ऋषि — the two sages)
 
 **Imagery, sound & craft:** “Embracing one another and inquiring after”: the visible furniture of the verse is forest and sages.
 
@@ -95,7 +95,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** “Then Vāsudeva questioned Arjuna closely about” — so 1.238.25 sets Arjuna and questioned about in motion.
 
-**Word-by-word:** ततोऽर्जुनं (then + Arjuna) · वासुदेवस्तां (vā—or + su—well- + devas—god + tāṃ—her / that) · चर्या (going about) · पर्यपृच्छत (uncertain) · किमर्थं (why?) · पाण्डवैतानि (pāṇḍa—w.r. for पाण्ड्य and पाण्डु + vai—indeed + tāni—those (n.)) · तीर्थान्यनुचरस्युत (uncertain)
+**Word-by-word:** ततः (indecl. — then) · अर्जुनं (acc. sg. m. of अर्जुन — Arjuna) · वासुदेवः (nom. sg. m. of वासुदेव — Vāsudeva) · चर्यां (printed चर्या, read चर्यां; acc. sg. f. of चर्या — about his wandering) · पर्यपृच्छत् (imperf. 3 sg. of परि + √प्रच्छ् — questioned closely) · किमर्थं (indecl. — for what reason) · पाण्डव (voc. sg. m. of पाण्डव — O Pāṇḍava) · एतानि (acc. pl. n. of एतद् — these) · तीर्थानि (acc. pl. n. of तीर्थ — tīrthas) · अनुचरसि (pres. 2 sg. of अनु + √चर् — you are roaming) · उत (indecl. — indeed)
 
 **Imagery, sound & craft:** The picture hangs on questioned and about, set down in “Then Vāsudeva questioned Arjuna closely about”.
 
@@ -111,7 +111,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** Vārṣṇeya takes the floor at 1.238.26 over recounted everything — “hearing it, the mighty Vārṣṇeya replied”.
 
-**Word-by-word:** ततोऽर्जुनो (then + Arjuna) · यथावृत्तं (as happened or occurred) · सर्वमाख्यातवांस्तदा (uncertain) · श्रुत्वोवाच (śrut—hearing + vo—your / you (pl.) + vā—or + ca—and) · च (and) · वारष्णय (vāraṣ—mn. sg. and pl. a hair-sieve + ṇa—not + ya—who / which) · एवमेतदिति (eva—even / just + me—my / to me + tad—that + iti—thus) · प्रभुः (lord)
+**Word-by-word:** ततः (indecl. — then) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · यथावृत्तं (acc. sg. n. of यथावृत्त — exactly as it had happened) · सर्वम् (acc. sg. n. of सर्व — everything) · आख्यातवान् (pp. nom. sg. m. of आ + √ख्या — recounted) · तदा (indecl. — then) · श्रुत्वा (gerund of √श्रु — having heard) · उवाच (perf. 3 sg. of √वच् — replied) · च (indecl. — and) · वार्ष्णेयः (printed वारष्णय, read वार्ष्णेयः; nom. sg. m. of वार्ष्णेय — Vārṣṇeya) · एवम् (indecl. — even so) · एतत् (nom. sg. n. of एतद् — this) · इति (indecl. — thus) · प्रभुः (nom. sg. m. of प्रभु — the mighty one)
 
 **Imagery, sound & craft:** Sound and surface meet in recounted and everything: “hearing it, the mighty Vārṣṇeya replied”.
 
@@ -127,7 +127,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** 1.238.27 brings Kṛṣṇa forward on having sported — “Having sported at Prabhāsa as they”.
 
-**Word-by-word:** तौ (the two / they) · विहत्य (having torn up) · यथाकामं (ya—who / which + thā—aspirate of the preceding letter + kāmaṃ—desire) · प्रभासे (at Prabhāsa) · कृष्णपाण्डवौ (kṛṣṇa—Kṛṣṇa + pāṇḍa—w.r. for पाण्ड्य and पाण्डु + vau—indeed) · महीधरं (‘ e° bearing’) · रैवतकं (Mount Raivata) · वासायैवाभिजग्मतुः (vā—or + sā—she / that + ya—who / which + ivā—like + bhi—aspirate of ब + jagmatuḥ—the two went)
+**Word-by-word:** तौ (nom. du. m. of तद् — the two) · विहृत्य (printed विहत्य, read विहृत्य; gerund of वि + √हृ — having sported) · यथाकामं (indecl. — as they pleased) · प्रभासे (loc. sg. m. of प्रभास — at Prabhāsa) · कृष्णपाण्डवौ (nom. du. m. of कृष्णपाण्डव — Kṛṣṇa and the Pāṇḍava) · महीधरं (acc. sg. m. of महीधर — Mount) · रैवतकं (acc. sg. m. of रैवतक — Raivataka) · वासाय (dat. sg. m. of वास — for staying) · एव (indecl. — indeed) · अभिजग्मतुः (perf. 3 du. of अभि + √गम् — proceeded)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — having and sported in “Having sported at Prabhāsa as they”.
 
@@ -143,7 +143,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** Kṛṣṇa moves mountain food (1.238.28): “Already beforehand, at Kṛṣṇa’s command, attendants”.
 
-**Word-by-word:** पूर्वमेव (previously) · तु (but / indeed) · कृष्णस्य (Kṛṣṇa) · वचनात्तं (vacanāt—words + taṃ—him / that) · महीधरम् (‘ e° bearing’) · पुरुषा (a person) · मण्डयाञ्चक्रुरुपजहश्च (uncertain) · भोजनम् (bho—aspirate of ब + janam—people)
+**Word-by-word:** पूर्वम् (indecl. — already) · एव (indecl. — beforehand) · तु (indecl. — and) · कृष्णस्य (gen. sg. m. of कृष्ण — Kṛṣṇa’s) · वचनात् (abl. sg. n. of वचन — at the command) · तं (acc. sg. m. of तद् — that) · महीधरम् (acc. sg. m. of महीधर — mountain) · पुरुषाः (nom. pl. m. of पुरुष — attendants) · मण्डयाञ्चक्रुः (perf. 3 pl. of √मण्ड् (caus.) — had decorated) · उपजहुः (printed उपजहश्, read उपजहुः; perf. 3 pl. of उप + √हृ — brought forth) · च (indecl. — and) · भोजनम् (acc. sg. n. of भोजन — food)
 
 **Imagery, sound & craft:** The concrete detail is mountain and food: “Already beforehand, at Kṛṣṇa’s command, attendants”.
 
@@ -159,7 +159,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** The move at 1.238.29 is Arjuna's — “Accepting and enjoying everything, Arjuna the”.
 
-**Word-by-word:** प्रतिगृह्यार्जुनः (prati—against- + gṛhy—only ifc. ‘seizing’ + ārjunaḥ—N. of Indra) · सर्वमुपभुज्य (uncertain) · च (and) · पाण्डवः (Pāṇḍava) · सहैव (sa—he / that + ha—indeed + iva—like) · वासुदेवेन (Vāsudeva (Kṛṣṇa)) · दृष्टवान्नटनर्तकान् (uncertain)
+**Word-by-word:** प्रतिगृह्य (gerund of प्रति + √ग्रह् — having accepted) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · सर्वम् (acc. sg. n. of सर्व — everything) · उपभुज्य (gerund of उप + √भुज् — having enjoyed) · च (indecl. — and) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava) · सह (indecl. — together) · एव (indecl. — indeed) · वासुदेवेन (instr. sg. m. of वासुदेव — with Vāsudeva) · दृष्टवान् (pp. nom. sg. m. of √दृश् — watched) · नटनर्तकान् (acc. pl. m. of नटनर्तक — actors and dancers)
 
 **Imagery, sound & craft:** What the eye lands on is accepting and enjoying — “Accepting and enjoying everything, Arjuna the”.
 
@@ -175,7 +175,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** At 1.238.30, Having honored — “Having honored and dismissed them all” — and the turn falls on having honored.
 
-**Word-by-word:** अभ्यनुज्ञाय (having permitted) · तान्सर्वानर्चयित्वा (uncertain) · च (and) · पाण्डवः (Pāṇḍava) · सत्कृतं (done well) · शयनं (bed) · दिव्यमभ्यगच्छन्महामतिः (uncertain)
+**Word-by-word:** अभ्यनुज्ञाय (gerund of अभि + अनु + √ज्ञा — having dismissed) · तान् (acc. pl. m. of तद् — them) · सर्वान् (acc. pl. m. of सर्व — all) · अर्चयित्वा (caus. gerund of √अर्च् — having honored) · च (indecl. — and) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava) · सत्कृतं (pp. acc. sg. n. of सत् + √कृ — richly appointed) · शयनं (acc. sg. n. of शयन — couch) · दिव्यम् (acc. sg. n. of दिव्य — celestial) · अभ्यगच्छत् (imperf. 3 sg. of अभि + √गम् — retired to) · महामतिः (nom. sg. m. of महामति — that high-minded one)
 
 **Imagery, sound & craft:** “Having honored and dismissed them all”: the visible furniture of the verse is having and honored.
 
@@ -191,7 +191,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** Vārṣṇeya is the mover at 1.238.31: “Then, reclining there upon that splendid”, which puts mountains forests on the table.
 
-**Word-by-word:** ततस्तत्र (tat—that + as—not- + tatra—there) · महाबाहुः (long-armed) · शयानः (lying down) · शयने (in bed) · शुभे (O auspicious one) · तीर्थानां (of shrines) · पल्वलानां ([ cf. Gk. πηλός) · च (and) · पर्वतानां (of mountains) · च (and) · दर्शनम् (uncertain) · आपगानां (of rivers) · वनानां (of the forests) · च (and) · कथयामास (told) · सात्वते (pl)
+**Word-by-word:** ततः (indecl. — then) · तत्र (indecl. — there) · महाबाहुः (nom. sg. m. of महाबाहु — the mighty-armed) · शयानः (pres. part. middle nom. sg. m. of √शी — reclining) · शयने (loc. sg. n. of शयन — upon the couch) · शुभे (loc. sg. n. of शुभ — splendid) · तीर्थानां (gen. pl. n. of तीर्थ — of tīrthas) · पल्वलानां (gen. pl. n. of पल्वल — pools) · च (indecl. — and) · पर्वतानां (gen. pl. m. of पर्वत — mountains) · च (indecl. — and) · दर्शनम् (acc. sg. n. of दर्शन — the seeing) · आपगानां (gen. pl. f. of आपगा — rivers) · वनानां (gen. pl. n. of वन — forests) · च (indecl. — and) · कथयामास (perf. 3 sg. of √कथ् (caus.) — told) · सात्वते (dat. sg. m. of सात्वत — to the Sātvata)
 
 **Imagery, sound & craft:** The picture hangs on mountains and forests, set down in “Then, reclining there upon that splendid”.
 
@@ -207,7 +207,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** 1.238.32 has Janamejaya was son: “Even as he was speaking thus”.
 
-**Word-by-word:** एवं (thus) · स (he / that) · कथयन्नेव (uncertain) · निद्रया (sleep) · जनमेजय (Janamejaya) · कौन्तेयोऽपि (the son of Kuntī + also / even) · हतस्तस्मिञ्शयने (uncertain) · स्वर्गसन्निभे (uncertain)
+**Word-by-word:** एवं (indecl. — thus) · स (nom. sg. m. of तद् — he) · कथयन् (pres. part. nom. sg. m. of √कथ् (caus.) — speaking) · एव (indecl. — even) · निद्रया (instr. sg. f. of निद्रा — by sleep) · जनमेजय (voc. sg. m. of जनमेजय — O Janamejaya) · कौन्तेयः (nom. sg. m. of कौन्तेय — Kuntī’s son) · अपि (indecl. — also) · हतः (pp. nom. sg. m. of √हन् — overcome) · तस्मिन् (loc. sg. n. of तद् — upon that) · शयने (loc. sg. n. of शयन — bed) · स्वर्गसन्निभे (loc. sg. n. of स्वर्गसन्निभ — heaven-like)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like bed” — son does the picturing.
 
@@ -223,7 +223,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** The verse opens with Vārṣṇeya in play — “Awakened at dawn by sweet singing” — before attention shifts to praise.
 
-**Word-by-word:** मधुरेणैव (madhure—Anethum Sowa or Panmorium + ṇa—not + iva—like) · गीतेन (a song) · वीणाशब्देन (vi—apart- + ṇa—not + śabde—sound / word + na—not) · चैव (and indeed) · ह (indeed) · प्रबोध्यमानो (pra—forth- + bodhya—to be known or understood + mā—do not / may not + no—not / nor) · बुबुधे (uncertain) · स्तुतिभिर्मङ्गलैस्तथा (uncertain)
+**Word-by-word:** मधुरेण (instr. sg. n. of मधुर — sweet) · एव (indecl. — very) · गीतेन (instr. sg. n. of गीत — by singing) · वीणाशब्देन (instr. sg. m. of वीणाशब्द — by the sound of the vīṇā) · च (indecl. — and) · एव (indecl. — also) · ह (indecl. — indeed) · प्रबोध्यमानः (pres. part. pass. nom. sg. m. of प्र + √बुध् — awakened) · बुबुधे (perf. 3 sg. middle of √बुध् — awoke) · स्तुतिभिः (instr. pl. f. of स्तुति — by hymns) · मङ्गलैः (instr. pl. m. of मङ्गल — auspicious) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — praise in “Awakened at dawn by sweet singing”.
 
@@ -239,7 +239,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** What moves at 1.238.34 is Kṛṣṇa with having performed in hand: “Having performed his morning duties and”.
 
-**Word-by-word:** स (he / that) · कृत्वाऽवश्यकार्याणि (having done / made + vaśyak—to be subjected &c + āryā—a name of Pārvatī + ṇi—down-) · वाष्गेयेनाभिनन्दितः (uncertain) · वार्ष्गेयं (uncertain) · समनुज्ञाप्य (uncertain) · तत्र (there) · वासमरोचयत् (vā—or + sa—he / that + maro—a mountain + ca—and + yat—which / that)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · कृत्वा (gerund of √कृ — having performed) · अवश्यकार्याणि (acc. pl. n. of अवश्यकार्य — his morning duties) · वार्ष्णेयेन (printed वाष्गेयेन, read वार्ष्णेयेन; instr. sg. m. of वार्ष्णेय — by Vārṣṇeya) · अभिनन्दितः (pp. nom. sg. m. of अभि + √नन्द् — greeted warmly) · वार्ष्णेयं (printed वार्ष्गेयं, read वार्ष्णेयं; acc. sg. m. of वार्ष्णेय — Vārṣṇeya) · समनुज्ञाप्य (gerund of सम् + अनु + √ज्ञा — having asked leave) · तत्र (indecl. — there) · वासम् (acc. sg. m. of वास — staying) · अरोचयत् (imperf. 3 sg. of √रुच् (caus.) — chose)
 
 **Imagery, sound & craft:** The concrete detail is having and performed: “Having performed his morning duties and”.
 
@@ -255,7 +255,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** “then, swiftly taking leave of Pārtha” — so 1.238.35 sets Kṛṣṇa and chariot in motion.
 
-**Word-by-word:** तथेत्युक्त्वा (uncertain) · वासुदेवो (Vāsudeva) · भोजनं (bho—aspirate of ब + janaṃ—people) · वै (indeed) · शशास (ruled) · ह (indeed) · यतिरूपधरं (yati—‘a striver’ + rūpadharaṃ—having the form or shape of) · पार्थं (Pārtha (Arjuna)) · विसृज्य (having dismissed) · सहसा (powerful) · हरिः (Hari) · रथेन (chariot) · काञ्चनाङ्गेन (with golden limbs) · द्वारकामभिजग्मिवान् (uncertain)
+**Word-by-word:** तथेति (indecl. — “so be it”) · उक्त्वा (gerund of √वच् — having said) · वासुदेवः (nom. sg. m. of वासुदेव — Vāsudeva) · भोजनं (acc. sg. n. of भोजन — meals) · वै (indecl. — indeed) · शशास (perf. 3 sg. of √शास् — gave orders) · ह (indecl. — indeed) · यतिरूपधरं (acc. sg. m. of यतिरूपधर — him in ascetic guise) · पार्थं (acc. sg. m. of पार्थ — Pārtha) · विसृज्य (gerund of वि + √सृज् — taking leave of) · सहसा (indecl. — swiftly) · हरिः (nom. sg. m. of हरि — Hari) · रथेन (instr. sg. m. of रथ — in a chariot) · काञ्चनाङ्गेन (instr. sg. m. of काञ्चनाङ्ग — golden-bodied) · द्वारकाम् (acc. sg. f. of द्वारका — toward Dvārakā) · अभिजग्मिवान् (perf. 3 sg. of अभि + √गम् — drove off)
 
 **Imagery, sound & craft:** What the eye lands on is chariot — “then, swiftly taking leave of Pārtha”.
 
@@ -271,7 +271,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** Here Janamejaya moves (meanwhile dvārakā): “Meanwhile, Dvārakā had been splendidly adorned”.
 
-**Word-by-word:** अलङ्गता (uncertain) · द्वारका (Dvārakā) · तु (but / indeed) · बभूव (was / became) · जनमेजय (Janamejaya)
+**Word-by-word:** अलङ्कृता (printed अलङ्गता, read अलङ्कृता; pp. nom. sg. f. of अलम् + √कृ — adorned) · द्वारका (nom. sg. f. of द्वारका — Dvārakā) · तु (indecl. — meanwhile) · बभूव (perf. 3 sg. of √भू — had been) · जनमेजय (voc. sg. m. of जनमेजय — O Janamejaya)
 
 **Imagery, sound & craft:** “Meanwhile, Dvārakā had been splendidly adorned”: the visible furniture of the verse is meanwhile and dvārakā.
 
@@ -287,7 +287,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** 1.238.37 brings Vārṣṇeya forward on eager behold — “and eager to behold Govinda, the”.
 
-**Word-by-word:** दिदक्षन्तश्च (uncertain) · गोविन्दं (Bṛhaspati) · द्वारकावासिनो (dvā—old nom. du. of द्व + rakā—the sun gem + vās—or + ino—N. of a Gandharva) · जनाः (people) · नरेन्द्रमार्गमाजग्मुस्तूर्णं (uncertain) · शतसहस्रशः (śata—any very large number + sahasraś—thousand + aḥ—not-)
+**Word-by-word:** दिदक्षन्तः (pres. part. nom. pl. m. of √दृक्ष् (desid. of √दृश्) — eager to behold) · च (indecl. — and) · गोविन्दं (acc. sg. m. of गोविन्द — Govinda) · द्वारकावासिनः (nom. pl. m. of द्वारकावासिन् — the inhabitants of Dvārakā) · जनाः (nom. pl. m. of जन — people) · नरेन्द्रमार्गम् (acc. sg. m. of नरेन्द्रमार्ग — the royal highway) · आजग्मुः (perf. 3 pl. of आ + √गम् — flocked) · तूर्णं (indecl. — swiftly) · शतसहस्रशः (indecl. — by hundreds of thousands)
 
 **Imagery, sound & craft:** The picture hangs on eager and behold, set down in “and eager to behold Govinda, the”.
 
@@ -303,7 +303,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** Vṛṣṇis stood unable endure (1.238.38): “Unable to endure separation from Govinda”.
 
-**Word-by-word:** क्षणार्धमपि (kṣa—a field + ṇār—Vṛddhi form of नृ in comp + dham—aspirate of the preceding letter + api—also / even) · वार्ष्णेया (of Cekitāna) · गोविन्दविरहाक्षमाः (govinda—Bṛhaspati + virahā—abandonment + kṣa—a field + māḥ—do not / may not) · कौतूहलसमाविष्टा (kautu—v.l. for कोड्य q.v + ha—indeed + lasa—shining + mā—do not / may not + viṣṭā—the feces) · भृशमुत्परेक्य (uncertain) · संस्थिताः (standing)
+**Word-by-word:** क्षणार्धम् (acc. sg. m. of क्षणार्ध — half a moment) · अपि (indecl. — even) · वार्ष्णेयाः (nom. pl. m. of वार्ष्णेय — the Vṛṣṇis) · गोविन्दविरहाक्षमाः (nom. pl. m. of गोविन्दविरहाक्षम — unable to endure separation from Govinda) · कौतूहलसमाविष्टाः (printed ...विष्टा, read ...विष्टाः; nom. pl. m. of कौतूहलसमाविष्ट — filled with eagerness) · भृशम् (indecl. — intently) · उत्प्रेक्ष्य (printed उत्परेक्य, read उत्प्रेक्ष्य; gerund of उत् + प्र + √ईक्ष् — gazing intently) · संस्थिताः (pp. nom. pl. m. of सम् + √स्था — stood)
 
 **Imagery, sound & craft:** Sound and surface meet in unable and endure: “Unable to endure separation from Govinda”.
 
@@ -319,7 +319,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** The move at 1.238.39 is the Yādava chiefs's — “On the viewing balconies there were”.
 
-**Word-by-word:** अवलोकेषु (before the) · नारीणां (of women) · सहस्राणि (sa—he / that + ha—indeed + srā—[ cf. Gk. ρ῾έω + ṇi—down-) · शतानि (śatā—in comp. for शत + ni—down-) · च (and) · भोजवृष्यन्धकानां (bhojav—Bhoja + ṛṣyan—ऋश्य or + dhakānāṃ—nom. fr. दघ् or दह्) · च (and) · समवायो (coming or meeting together) · महानभूत् (mahān—great + abhūt—became)
+**Word-by-word:** अवलोकेषु (loc. pl. m. of अवलोक — on the viewing balconies) · नारीणां (gen. pl. f. of नारी — of women) · सहस्राणि (nom. pl. n. of सहस्र — thousands) · शतानि (nom. pl. n. of शत — hundreds) · च (indecl. — and) · भोजवृष्ण्यन्धकानां (printed वृष्य, read वृष्णि; gen. pl. m. of भोजवृष्ण्यन्धक — of Bhojas, Vṛṣṇis and Andhakas) · च (indecl. — and) · समवायः (nom. sg. m. of समवाय — assembly) · महान् (nom. sg. m. of महत् — vast) · अभूत् (aor. 3 sg. of √भू — gathered)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — women and assembly in “On the viewing balconies there were”.
 
@@ -335,7 +335,7 @@ The range opens at 1.238.21 with Kṛṣṇa — madhusūdana heard that the unc
 
 **What happens:** At 1.238.40, Andhakas was — “Honored thus by all the sons” — and the turn falls on sons salutation.
 
-**Word-by-word:** स (he / that) · तथा (so / thus) · सत्कृतः (done well) · सर्वैभोजवृष्ण्यन्धकात्मजैः (sarvai—all + bhoja—Bhoja + vṛṣṇyan—manly + dha—aspirate of the preceding letter + kātm—a prefix implying contempt + ajaiḥ—a drove) · अभिवाद्याभिवाद्यांश्च (uncertain) · सर्वैश्च (uncertain) · प्रतिनन्दितः (saluted or accepted kindly or cheerfully)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · तथा (indecl. — thus) · सत्कृतः (pp. nom. sg. m. of सत् + √कृ — honored) · सर्वैः (instr. pl. m. of सर्व — by all) · भोजवृष्ण्यन्धकात्मजैः (instr. pl. m. of भोजवृष्ण्यन्धकात्मज — by the sons of the Bhojas, Vṛṣṇis and Andhakas) · अभिवाद्य (gerund of अभि + √वद् — having saluted) · अभिवाद्यांश् (acc. pl. m. of अभिवाद्य — those worthy of salutation) · च (indecl. — and) · सर्वैः (instr. pl. m. of सर्व — by all) · च (indecl. — and) · प्रतिनन्दितः (pp. nom. sg. m. of प्रति + √नन्द् — warmly welcomed)
 
 **Imagery, sound & craft:** The concrete detail is sons and salutation: “Honored thus by all the sons”.
 

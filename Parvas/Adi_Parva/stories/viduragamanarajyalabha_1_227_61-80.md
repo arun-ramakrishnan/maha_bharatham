@@ -31,7 +31,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** the verse is the mover at 1.227.61: “that foremost of cities shone like”, which puts white clouds on the table.
 
-**Word-by-word:** पाण्डुराभ्रप्रकाशेन (by the radiance of pale clouds) · हिमरश्मिनिभेन (hima—cold + raśmi—a measuring cord + ni—down- + bhe—aspirate of ब + na—not) · च (and) · शुशुभे (shone) · तत्पुरस्रष्ठ (that city's fashioner) · नागैर्भोगवती (Bhogavatī guarded by the Nāgas) · यथा (as)
+**Word-by-word:** पाण्डुराभ्रप्रकाशेन (instr. sg. m. — bright as white clouds: पाण्डुर + अभ्र + प्रकाश) · हिमरश्मिनिभेन (instr. sg. m. — lustrous as the cool-rayed moon: हिम + रश्मि + निभ) · च (indecl. — and) · शुशुभे (perf. 3 sg. mid. of √शुभ् — shone) · तत् (nom. sg. n. of तद् — that) · पुरश्रेष्ठम् (nom. sg. n. — foremost of cities: पुर + श्रेष्ठ; printed पुरस्रष्ठ) · नागैः (instr. pl. m. — by the Nāgas) · भोगवती (nom. sg. f. — Bhogavatī) · यथा (indecl. — like)
 
 **Imagery, sound & craft:** Pictured as “like Bhogavatī guarded by the Nāgas”, the verse lets white and clouds stand in for what is actually meant.
 
@@ -47,7 +47,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** 1.227.62 has It was graced lofty: “It was graced with lofty mansions”.
 
-**Word-by-word:** द्विपक्षगरुडप्रख्यद्वारैः (with gates like a two-winged Garuḍa) · सौधैश्च (and with mansions) · शोभितम् (adorned) · गुप्तमभ्रचयप्रख्यैरगोपुरैर्मन्दरोपमैः (guarded by cloud-heaped gate-towers like Mandara)
+**Word-by-word:** द्विपक्षगरुडप्रख्यद्वारैः (instr. pl. m. — with gateways whose double wings resembled Garuḍa: द्वि + पक्ष + गरुड + प्रख्य + द्वार) · सौधैः (instr. pl. m. — with mansions) · च (indecl. — and) · शोभितम् (nom. sg. n. pp. of √शुभ् — graced) · गुप्तम् (nom. sg. n. pp. of √गुप् — guarded) · अभ्रचयप्रख्यैः (instr. pl. m. — cloud-like: अभ्र + चय + प्रख्य) · अगोपुरैः (instr. pl. m. — with gate-towers) · मन्दरोपमैः (instr. pl. m. — rivalling Mount Mandara: मन्दर + उपम)
 
 **Imagery, sound & craft:** “like gate-towers rivalling Mount Mandara”: the comparison carries the sense, graced and lofty supplying its weight.
 
@@ -63,7 +63,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** The verse opens with the verse in play — “Well-defended with diverse impenetrable towers stocked” — before attention shifts to weapons serpents.
 
-**Word-by-word:** विविधैरपि (in manifold ways also) · निर्विद्वैः (nir—out- + vi—apart- + dvaiḥ—Vṛddhi form for द्वि in comp) · शस्त्रोपेतैः (possessed of weapons) · सुसंवृतैः (well covered or veiled or dressed) · शक्तिभिश्चावृतं (śakti—power + bhiścā—N. of a woman + vṛtaṃ—concealed) · तन्द्धि (tand—in comp. for त॑द् + dhi—aspirate of the preceding letter) · द्विजिह्वैरिव (as if two-tongued) · पन्नगैः (Cerasus Puddum)
+**Word-by-word:** विविधैः (instr. pl. m. — diverse) · अपि (indecl. — also) · निर्विधैः (instr. pl. m. — impenetrable; printed निर्विद्वैः) · शस्त्रोपेतैः (instr. pl. m. — stocked with weapons: शस्त्र + उपेत) · सुसंवृतैः (instr. pl. m. pp. of सु-सम्-√वृ — well-defended) · शक्तिभिः (instr. pl. f. — with lances) · च (indecl. — and) · आवृतम् (nom. sg. n. pp. of आ-√वृ — ringed; printed चावृतं) · तत् (nom. sg. n. of तद् — it) · हि (indecl. — indeed; printed तन्द्धि) · द्विजिह्वैः (instr. pl. m. — double-tongued: द्वि + जिह्व) · इव (indecl. — like) · पन्नगैः (instr. pl. m. — by serpents)
 
 **Imagery, sound & craft:** The likeness “like double-tongued serpents” fixes weapons and serpents in the mind rather than stating it bare.
 
@@ -79,7 +79,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** What moves at 1.227.64 is the brothers with furnished watch-turrets in hand: “Furnished with watch-turrets manned by trained”.
 
-**Word-by-word:** तल्पैश्चाभ्यासिकैर्यु्तं (and furnished with rest-couches) · शुशुभे (shone) · योधरक्षितम् (yo—who + dha—aspirate of the preceding letter + rakṣi—in comp. for रक्षिन् + tam—him / that) · तीक्ष्णाङ्कशशतघ्नीभिर्यन्त्रजालैश्च (and with sharp engines and nets of machines) · शोभितम् (adorned)
+**Word-by-word:** तल्पैः (instr. pl. m. — with watch-turrets) · च (indecl. — and) · अभ्यासिकैः (instr. pl. m. — trained; printed चाभ्यासिकैर्यु्तं) · युक्तम् (nom. sg. n. pp. of √युज् — furnished) · शुशुभे (perf. 3 sg. mid. of √शुभ् — shone) · योधरक्षितम् (nom. sg. n. — protected by warriors: योध + रक्षित) · तीक्ष्णाङ्कुशशतघ्नीभिः (instr. pl. f. — with sharp hooks and śataghnī engines: तीक्ष्ण + अङ्कुश + शतघ्नी; printed तीक्ष्णाङ्कशशतघ्नीभिः) · यन्त्रजालैः (instr. pl. n. — with networks of machines: यन्त्र + जाल) · च (indecl. — and) · शोभितम् (nom. sg. n. pp. of √शुभ् — adorned)
 
 **Imagery, sound & craft:** The concrete detail is furnished and watch-turrets: “Furnished with watch-turrets manned by trained”.
 
@@ -95,7 +95,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** “That finest of cities gleamed with” — so 1.227.65 sets the verse and finest cities in motion.
 
-**Word-by-word:** आयसैश्च (and with iron (engines)) · महाचक्रैः (a great wheel) · शुशुभे (shone) · तत्पुरोत्तमम् (tat—that + puro—in comp. for पुरस् + ttam—‘gift’ + am—not-) · सुविभक्तमहारथ्यं (a well-divided great road) · देवताबाधवर्जितम् (devat—god + ābādha—pressing towards + varjitam—excluded)
+**Word-by-word:** आयसैः (instr. pl. n. — iron) · च (indecl. — and) · महाचक्रैः (instr. pl. n. — great wheels: महा + चक्र) · शुशुभे (perf. 3 sg. mid. of √शुभ् — gleamed) · तत् (nom. sg. n. of तद् — that) · पुरोत्तमम् (nom. sg. n. — finest of cities: पुर + उत्तम) · सुविभक्तमहारथ्यम् (nom. sg. n. — with well-divided royal thoroughfares: सु + विभक्त + महा + रथ्या) · देवताबाधवर्जितम् (nom. sg. n. — free from divine calamity: देवता + बाध + वर्जित)
 
 **Imagery, sound & craft:** What the eye lands on is finest and cities — “That finest of cities gleamed with”.
 
@@ -111,7 +111,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** Here Indraprastha shone (beauty heaven): “Resplendent with diverse white-plastered palaces of”.
 
-**Word-by-word:** विरोचमानं (vi—apart- + roca—shining + mānaṃ—a species of plant) · विविधैः (vi—apart- + vi—apart- + dhaiḥ—aspirate of the preceding letter) · पाण्डुरैर्भवनोत्तमैः (with noble pale mansions) · तत्त्रिविष्टपसंकाशमिन्द्रप्रस्थं (that Indraprastha like heaven itself) · व्यरोचत (shone)
+**Word-by-word:** विरोचमानम् (nom. sg. n. pres. part. mid. of वि-√रुच् — resplendent) · विविधैः (instr. pl. n. — diverse) · पाण्डुरैः (instr. pl. n. — white-plastered) · भवनोत्तमैः (instr. pl. n. — with best palaces: भवन + उत्तम) · तत् (nom. sg. n. of तद् — that) · त्रिविष्टपसंकाशम् (nom. sg. n. — like Triviṣṭapa: त्रिविष्टप + संकाश) · इन्द्रप्रस्थम् (nom. sg. n. — Indraprastha) · व्यरोचत (imperf. 3 sg. mid. of वि-√रुच् — shone)
 
 **Imagery, sound & craft:** “like Triviṣṭapa (Indra’s heaven)”: the comparison carries the sense, beauty and heaven supplying its weight.
 
@@ -127,7 +127,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** 1.227.67 brings the verse forward on palace — “On a lovely, auspicious spot within”.
 
-**Word-by-word:** मेघवृन्दमिवाकाशे (megha—a mass + vṛndam—a bunch + ivā—like + kāśe—‘the becoming visible) · विद्द्धं (planted) · विद्युत्समावृतम् (enveloped in radiance) · तत्र (there) · रम्ये (night) · शिवे (blessed / Śiva) · देशे (country) · कौरव्यस्य (O descendant of Kuru) · निवेशनम् (dwelling)
+**Word-by-word:** मेघवृन्दम् (nom. sg. n. — a mass of clouds: मेघ + वृन्द) · इव (indecl. — like) · आकाशे (loc. sg. m. — in the sky; printed इवाकाशे) · विद्धम् (nom. sg. n. pp. of √व्यध् — laced; printed विद्द्धं) · विद्युत्समावृतम् (nom. sg. n. — wreathed with lightning: विद्युत् + समावृत) · तत्र (indecl. — there) · रम्ये (loc. sg. m. — lovely) · शिवे (loc. sg. m. — auspicious) · देशे (loc. sg. m. — spot) · कौरव्यस्य (gen. sg. m. — of the Kaurava king) · निवेशनम् (nom. sg. n. — palace)
 
 **Imagery, sound & craft:** The likeness “like a mass of clouds in the sky laced and” fixes palace in the mind rather than stating it bare.
 
@@ -143,7 +143,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** the verse moves treasure wealth (1.227.68): “filled with treasure and rivalling the”, and then thither came Brahmins, O king, foremost among knowers of all the Vedas.
 
-**Word-by-word:** शुशुभे (shone) · धनसंपूर्ण (dha—aspirate of the preceding letter + na—not + saṃ—together- + pūrṇa—filled) · धनाध्यक्षक्षयोपमम् (like a treasurer's hoard) · तत्रागच्छन्द्धिजा (there came the twice-born) · राजन्सर्ववेदविदां (O king, of the knowers of all the Vedas) · वराः (stopping)
+**Word-by-word:** शुशुभे (perf. 3 sg. mid. of √शुभ् — shone) · धनसंपूर्णम् (nom. sg. n. — filled with treasure: धन + संपूर्ण; printed धनसंपूर्ण) · धनाध्यक्षक्षयोपमम् (nom. sg. n. — rivalling the abode of Kubera: धनाध्यक्ष + क्षय + उपम) · तत्र (indecl. — thither) · आगच्छन् (imperf. 3 pl. of आ-√गम् — came; printed तत्रागच्छन्द्धिजा) · द्विजाः (nom. pl. m. — Brahmins; printed द्धिजा) · राजन् (voc. sg. m. of राजन् — O king) · सर्ववेदविदाम् (gen. pl. m. — of knowers of all the Vedas: सर्व + वेद + विद्) · वराः (nom. pl. m. — foremost)
 
 **Imagery, sound & craft:** Sound and surface meet in treasure and wealth: “filled with treasure and rivalling the”.
 
@@ -159,7 +159,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** The move at 1.227.69 is the verse's — “Merchants too arrived from every direction”; what follows in the same breath is merchants too arrived from every direction in quest of wealth.
 
-**Word-by-word:** निवासं (clothing) · रोचयन्ति (rocay—shining + anti—before) · स्म (indeed (past marker)) · सर्वभाषाविदस्तथा (and knowers of all languages likewise) · वणिजश्चाययुस्तत्र (and merchants came there) · नानादिग्भ्यो (na—not + na—not + digb—in comp. for 2. दिश् + hyo—in comp. for ह्यस्) · धनार्थिनः (‘ w° -seeking’)
+**Word-by-word:** निवासम् (acc. sg. m. — residence) · रोचयन्ति (pres. 3 pl. caus. of √रुच् — delighted in) · स्म (indecl. — indeed) · सर्वभाषाविदः (nom. pl. m. — masters of every language: सर्व + भाषा + विद्) · तथा (indecl. — likewise) · वणिजः (nom. pl. m. of वणिज् — merchants) · च (indecl. — and) · आययुः (perf. 3 pl. of आ-√या — arrived; printed आययुस्तत्र) · तत्र (indecl. — there) · नानादिग्भ्यः (abl. pl. f. — from every direction: नाना + दिश्) · धनार्थिनः (nom. pl. m. — in quest of wealth: धन + अर्थिन्)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — home and wealth in “Merchants too arrived from every direction”.
 
@@ -175,7 +175,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** At 1.227.70, the verse came — “and experts in every craft and” — and the turn falls on city.
 
-**Word-by-word:** सर्वशिल्पविदस्तत्र (sarva—all + śilpa—any manual art or craft + vidas—= prec + tatra—there) · वासायाभ्यागमंस्तदा (then came for dwelling) · उद्यानानि (ud—up- + yā—who / which (f.) + na—not + ni—down-) · च (and) · रम्याणि (delightful) · नगरस्य (city) · समन्ततः (N. of a grammar)
+**Word-by-word:** सर्वशिल्पविदः (nom. pl. m. — experts in every craft: सर्व + शिल्प + विद्) · तत्र (indecl. — there) · वासाय (dat. sg. m. — to take up residence) · अभ्यागमन् (imperf. 3 pl. of अभि-आ-√गम् — came; printed अभ्यागमंस्तदा) · तदा (indecl. — then) · उद्यानानि (nom. pl. n. — pleasure-gardens) · च (indecl. — and) · रम्याणि (nom. pl. n. — enchanting) · नगरस्य (gen. sg. n. — of the city) · समन्ततः (indecl. — all around)
 
 **Imagery, sound & craft:** The concrete detail is city: “and experts in every craft and”.
 
@@ -191,7 +191,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** the verse is the mover at 1.227.71: “abounding in mango, hog-plum, _nīpa_, _aśoka_”, which puts abounding mango on the table.
 
-**Word-by-word:** आम्रैराम्रातकैर्नीपैरशोकैश्चम्पकैस्तथा (with mango, āmrātaka, nīpa, aśoka and campaka trees) · पुन्नागैर्नागपुष्पैश्च (with punnāga and nāgapuṣpa trees) · लकुचैः (the fruit of this tree) · पनसैस्तथा (and with panasa trees)
+**Word-by-word:** आम्रैः (instr. pl. m. — with mangoes) · आम्रातकैः (instr. pl. m. — with hog-plums) · नीपैः (instr. pl. m. — with nīpa) · अशोकैः (instr. pl. m. — with aśoka) · चम्पकैः (instr. pl. m. — with campaka) · तथा (indecl. — and) · पुन्नागैः (instr. pl. m. — with punnāga) · नागपुष्पैः (instr. pl. m. — with nāgapuṣpa: नाग + पुष्प) · च (indecl. — and) · लकुचैः (instr. pl. m. — with lakuca) · पनसैः (instr. pl. m. — with jackfruit) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** What the eye lands on is abounding and mango — “abounding in mango, hog-plum, _nīpa_, _aśoka_”.
 
@@ -207,7 +207,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** 1.227.72 has the verse moves śāla palmyra: “with _śāla_, palmyra, _tamāla_, _bakula_, and”.
 
-**Word-by-word:** शालतालतमालैश्च (and with śāla, tāla and tamāla trees) · बकुलैश्च (and with bakula trees) · सकेतकैः (sa—he / that + ke—who? (pl.) + takaiḥ—rushing along) · मनोहरैः (yellow jasmine or Jasminum Grandiflorum) · सुपुष्पैश्च (and with fine flowers) · फलभारावनामितैः (pha—aspirate of प + labh—[ Gk. λάφ-υρον + ārā—a shoemaker's awl or knife + vanā—forest + mitaiḥ—anything set up or erected)
+**Word-by-word:** शालतालतमालैः (instr. pl. m. — with śāla, palmyra, tamāla: शाल + ताल + तमाल) · च (indecl. — and) · बकुलैः (instr. pl. m. — with bakula) · च (indecl. — and) · सकेतकैः (instr. pl. m. — with ketaka) · मनोहरैः (instr. pl. m. — enchanting) · सुपुष्पैः (instr. pl. m. — thickly blossomed: सु + पुष्प) · च (indecl. — and) · फलभारावनामितैः (instr. pl. m. — bowed under the weight of fruit: फल + भार + अवनामित)
 
 **Imagery, sound & craft:** “with _śāla_, palmyra, _tamāla_, _bakula_, and”: the visible furniture of the verse is śāla and palmyra.
 
@@ -223,7 +223,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** The verse opens with the verse in play — “with eastern myrobalan, _lodhra_, and flowering” — before attention shifts to eastern myrobalan.
 
-**Word-by-word:** प्राचीनामलकैलोंध्रैरङ्कोलैश्च (with ancient āmalaka, lodhra and aṅkola trees) · सुपुष्पितैः (having beautiful flowers) · जम्बूभिः (uncertain) · पाटलाभिश्च (uncertain) · कुब्जकैरतिमुक्तकैः (kubjakai—hump-backed + rati—rest + muktakaiḥ—detached)
+**Word-by-word:** प्राचीनामलकैः (instr. pl. m. — with eastern myrobalan: प्राचीनामलक; printed प्राचीनामलकैलोंध्रैः) · लोध्रैः (instr. pl. m. — with lodhra) · अङ्कोलैः (instr. pl. m. — with aṅkola) · च (indecl. — and) · सुपुष्पितैः (instr. pl. m. pp. of √पुष्प् — well-flowered) · जम्बूभिः (instr. pl. f. — with rose-apples) · पाटलाभिः (instr. pl. f. — with pāṭalā) · च (indecl. — and) · कुब्जकैः (instr. pl. m. — with kubjaka) · अतिमुक्तकैः (instr. pl. m. — with atimuktaka)
 
 **Imagery, sound & craft:** The picture hangs on eastern and myrobalan, set down in “with eastern myrobalan, _lodhra_, and flowering”.
 
@@ -239,7 +239,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** What moves at 1.227.74 is the verse with flowers birds in hand: “with oleander, celestial _pārijāta_, and many”.
 
-**Word-by-word:** करवीरैः (Oleander) · पारिजातैरन्यैश्च (uncertain) · विविधद्रुमैः (vi—apart- + vi—apart- + dha—aspirate of the preceding letter + drumaiḥ—a tree) · नित्यपुष्पफलोपेतैर्नानाद्धिजगणायुतैः (uncertain)
+**Word-by-word:** करवीरैः (instr. pl. m. — with oleander) · पारिजातैः (instr. pl. m. — with pārijāta) · अन्यैः (instr. pl. m. — with other) · च (indecl. — and) · विविधद्रुमैः (instr. pl. m. — with various trees: विविध + द्रुम) · नित्यपुष्पफलोपेतैः (instr. pl. m. — ever bearing flowers and fruit: नित्य + पुष्प + फल + उपेत) · नानाद्विजगणायुतैः (instr. pl. m. — thronged with flocks of varied birds: नाना + द्विज + गण + आयुत; printed नानाद्धिजगणायुतैः)
 
 **Imagery, sound & craft:** Sound and surface meet in flowers and birds: “with oleander, celestial _pārijāta_, and many”.
 
@@ -255,7 +255,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** “resounding with impassioned peacocks and ever-enraptured” — so 1.227.75 sets the verse and resounding impassioned in motion.
 
-**Word-by-word:** मत्तबर्हिणसंघुष्टकोकिलैश्च (uncertain) · सदामदैः (alw° excited with joy) · गृहैरादर्शविमलैर्विविधैश्च (uncertain) · लतागृहैः (latā—Latā + gṛhaiḥ—only ifc. ‘seizing’)
+**Word-by-word:** मत्तबर्हिणसंघुष्टैः (instr. pl. m. — resounding with impassioned peacocks: मत्त + बर्हिण + संघुष्ट; printed मत्तबर्हिणसंघुष्टकोकिलैश्च) · कोकिलैः (instr. pl. m. — with koels) · च (indecl. — and) · सदामदैः (instr. pl. m. — ever-enraptured: सदा + मद) · गृहैः (instr. pl. n. — with pavilions) · आदर्शविमलैः (instr. pl. n. — spotless as mirrors: आदर्श + विमल) · विविधैः (instr. pl. n. — varied) · च (indecl. — and) · लतागृहैः (instr. pl. n. — with vine-clad bowers: लता + गृह)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — resounding and impassioned in “resounding with impassioned peacocks and ever-enraptured”.
 
@@ -271,7 +271,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** Here the verse moves (charming picture-galleries): “with charming picture-galleries, artificial pleasure-hills, and”.
 
-**Word-by-word:** मनोहरैश्चित्रगृहैस्तथाऽजगतिपर्वतैः (uncertain) · वापीभिर्विविधाभिश्च (uncertain) · पूर्णाभिः (uncertain) · परमाम्भसा (para—supreme / other + mām—me + bha—aspirate of ब + sā—she / that)
+**Word-by-word:** मनोहरैः (instr. pl. n. — charming) · चित्रगृहैः (instr. pl. n. — picture-galleries: चित्र + गृह) · तथा (indecl. — and) · अजगतिपर्वतैः (instr. pl. m. — artificial pleasure-hills; printed तथाऽजगतिपर्वतैः) · वापीभिः (instr. pl. f. — with step-wells) · विविधाभिः (instr. pl. f. — diverse) · च (indecl. — and) · पूर्णाभिः (instr. pl. f. pp. of √पॄ — brimful) · परमाम्भसा (instr. sg. n. — with purest water: परम + अम्भस्)
 
 **Imagery, sound & craft:** The concrete detail is charming and picture-galleries: “with charming picture-galleries, artificial pleasure-hills, and”.
 
@@ -287,7 +287,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** 1.227.77 brings the verse forward on birds — “with exceedingly lovely lakes fragrant with”.
 
-**Word-by-word:** सरोभिरतिरम्यैश्च (uncertain) · पद्मोत्पलसुगन्धिभिः (uncertain) · हंसकारण्डवयुतैश्चक्रवाकोपशोभितैः (uncertain)
+**Word-by-word:** सरोभिः (instr. pl. n. of सरस् — with lakes) · अतिरम्यैः (instr. pl. n. — exceedingly lovely) · च (indecl. — and) · पद्मोत्पलसुगन्धिभिः (instr. pl. n. — fragrant with day-lotuses and water-lilies: पद्म + उत्पल + सुगन्धि) · हंसकारण्डवयुतैः (instr. pl. n. — frequented by geese and ducks: हंस + कारण्डव + युत) · चक्रवाकोपशोभितैः (instr. pl. n. — graced by cakravāka birds: चक्रवाक + उपशोभित)
 
 **Imagery, sound & craft:** What the eye lands on is birds — “with exceedingly lovely lakes fragrant with”.
 
@@ -303,7 +303,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** the verse moves many charming (1.227.78): “There too were many charming lotus-ponds”.
 
-**Word-by-word:** रम्याश्च (night + ca—and) · विविधास्त्र (uncertain) · पुष्करिण्यो (puṣkariṇ—abounding in lotuses + yo—who) · वनावृताः (vanā—forest + vṛt—a troop of followers or soldiers + āḥ—toward-) · तडागानि (taḍāgā—a trap + ni—down-) · च (and) · रम्याणि (delightful) · बृहन्ति (large) · सुबहूनि (very many) · च (and)
+**Word-by-word:** रम्याः (nom. pl. f. — charming) · च (indecl. — and) · विविधाः (nom. pl. f. — various) · तत्र (indecl. — there) · पुष्करिण्यः (nom. pl. f. — lotus-ponds) · वनावृताः (nom. pl. f. pp. of आ-√वृ — bordered by groves: वन + आवृत) · तडागानि (nom. pl. n. — reservoirs) · च (indecl. — and) · रम्याणि (nom. pl. n. — delightful) · बृहन्ति (nom. pl. n. — vast) · सुबहूनि (nom. pl. n. — numerous) · च (indecl. — and)
 
 **Imagery, sound & craft:** “There too were many charming lotus-ponds”: the visible furniture of the verse is many and charming.
 
@@ -319,7 +319,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** The move at 1.227.79 is the verse's — “A river named Nandinī fondly embraced”.
 
-**Word-by-word:** नदी (river) · च (and) · नन्दिनी (a daughter) · नाम (by name / indeed) · सा (she / that) · पुरीमुपगूहति (purīm—the city + upagu—N. of a king + hati—striking) · चातुर्वरणर्यसमाकीर्णमन्यैः (uncertain) · शिल्पिभिरावृतम् (śilpi—in comp. for शिल्पिन् + bhirā—N. of a man + vṛt—a troop of followers or soldiers + am—not-)
+**Word-by-word:** नदी (nom. sg. f. — river) · च (indecl. — and) · नन्दिनी (nom. sg. f. — Nandinī) · नाम (indecl. — named) · सा (nom. sg. f. of तद् — she) · पुरीम् (acc. sg. f. — city) · उपगूहति (pres. 3 sg. of उप-√गुह् — embraced) · चातुर्वर्ण्यसमाकीर्णम् (acc. sg. n. — thronged with all four varṇas: चातुर्वर्ण्य + समाकीर्ण; printed चातुर्वरणर्यसमाकीर्णम्) · अन्यैः (instr. pl. m. — by other) · शिल्पिभिः (instr. pl. m. — artisans) · आवृतम् (acc. sg. n. pp. of आ-√वृ — filled)
 
 **Imagery, sound & craft:** The picture hangs on river and city, set down in “A river named Nandinī fondly embraced”.
 
@@ -335,7 +335,7 @@ The range opens at 1.227.61 with the verse — bright as white clouds and lustro
 
 **What happens:** At 1.227.80, the verse fashioned — “ever frequented by the virtuous, fashioned” — and the turn falls on frequented virtuous.
 
-**Word-by-word:** सर्वदाभिसृतं (uncertain) · सद्भिः (sadb—in comp. for सत् + hiḥ—for / indeed) · कारितं (kāri—an artist + taṃ—him / that) · विश्वकर्मणा (by Viśvakarman) · उपभोगसमृद्वैश्च (upa—near- + bhoga—the expanded hood of a snake + sa—he / that + mṛd—earth + vaiś—indeed + ca—and) · सर्वद्रव्यसमावृतम् (sarva—all + dra—accord. to some in AV. xi + vyasam—swordless + āvṛt—turning towards or home + am—not-)
+**Word-by-word:** सर्वदा (indecl. — ever) · अभिसृतम् (acc. sg. n. pp. of अभि-√सृ — frequented) · सद्भिः (instr. pl. m. pres. part. of √अस् — by the virtuous) · कारितम् (acc. sg. n. pp. of √कृ — fashioned) · विश्वकर्मणा (instr. sg. m. of विश्वकर्मन् — by Viśvakarman) · उपभोगसमृद्धैः (instr. pl. m. — overflowing with rich comforts: उपभोग + समृद्ध; printed उपभोगसमृद्वैश्च) · च (indecl. — and) · सर्वद्रव्यसमावृतम् (acc. sg. n. — stocked with every kind of goods: सर्व + द्रव्य + समावृत)
 
 **Imagery, sound & craft:** Sound and surface meet in frequented and virtuous: “ever frequented by the virtuous, fashioned”.
 

@@ -31,7 +31,7 @@ The range opens at 1.238.41 with the verse — urged onward with marks of honor 
 
 **What happens:** the verse is the mover at 1.238.41: “Urged onward with marks of honor”, which puts urged onward on the table.
 
-**Word-by-word:** कुमारैः (son) · सर्वशो (uncertain) · वीरः (hero) · सत्कारेणाभिचोदितः (satkāre—hospitable treatment + ṇa—not + bhi—aspirate of ब + coditaḥ—caused to move quickly) · समानवयसः (sa—he / that + mā—do not / may not + na—not + vayas—a web + aḥ—not-) · सर्वानाश्चिष्य (uncertain) · स (he / that) · पुनःपुनः (N. of a river)
+**Word-by-word:** कुमारैः (instr. pl. m. of कुमार — by the young princes) · सर्वशः (indecl. — on every side) · वीरः (nom. sg. m. — hero) · सत्कारेण (instr. sg. m. of सत्कार — with marks of honor) · अभिचोदितः (pp. nom. sg. m. of अभि + √चुद् — urged onward) · समानवयसः (acc. pl. m. of समानवयस् — peers of equal age) · सर्वान् (acc. pl. m. of सर्व — all) · आश्लिष्य (printed आश्चिष्य; gerund of आ + √श्लिष् — having embraced) · सः (nom. sg. m. of तद् — he) · पुनःपुनः (indecl. — again and again)
 
 **Imagery, sound & craft:** What the eye lands on is urged and onward — “Urged onward with marks of honor”.
 
@@ -47,7 +47,7 @@ The range opens at 1.238.41 with the verse — urged onward with marks of honor 
 
 **What happens:** 1.238.42 has Kṛṣṇa entered palace: “Then the mighty Kṛṣṇa entered his”.
 
-**Word-by-word:** कृष्णः (Kṛṣṇa) · स्वभवनं (uncertain) · रम्यं (delightful) · प्रविवेश (entered) · महाबलः (mighty) · प्रभासादागतं (pra—forth- + bhā—the shadow of a gnomon + sādā—sitting + gataṃ—gone) · देव्यः (divine power) · सर्वाः (all (f. pl.)) · कृष्णमपूजयन् (kṛṣṇam—Kṛṣṇa + apu—also / even + jayan—victory)
+**Word-by-word:** कृष्णः (nom. sg. m. — Kṛṣṇa) · स्वभवनम् (acc. sg. n. of स्वभवन — his own palace) · रम्यम् (acc. sg. n. — delightful) · प्रविवेश (perfect 3 sg. of प्र + √विश् — entered) · महाबलः (nom. sg. m. — mighty) · प्रभासात् (abl. sg. m. of प्रभास — from Prabhāsa) · आगतम् (pp. acc. sg. m. of आ + √गम् — returned) · देव्यः (nom. pl. f. of देवी — queens) · सर्वाः (nom. pl. f. of सर्व — all) · कृष्णम् (acc. sg. m. — Kṛṣṇa) · अपूजयन् (imperfect 3 pl. causative of √पूज् — worshiped)
 
 **Imagery, sound & craft:** “Then the mighty Kṛṣṇa entered his”: the visible furniture of the verse is palace.
 

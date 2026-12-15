@@ -31,7 +31,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** The voice here is Drupada's, fixed on joy alliance: “I too feel supreme joy in”.
 
-**Word-by-word:** एवमेतन्महाप्राज्ञ (eva—even / just + me—my / to me + tan—in comp. for त॑द् + mahā—great + prājña—wise) · यथात्थ (ya—who / which + thāt—aspirate of the preceding letter + tha—aspirate of the preceding letter) · विदुराद्य (Vidura today) · माम् (me) · ममापि (mine also (mama api)) · परमो (supreme) · हर्षः (joy) · संबन्धेऽस्मिन्कृते (in the alliance + in this made/when made) · प्रभो (O lord)
+**Word-by-word:** एवम् (indecl. — thus) · एतत् (nom. sg. n. of एतत् — this; printed एवमेतन्महाप्राज्ञ) · महाप्राज्ञ (voc. sg. m. — O greatly wise one) · यथा (indecl. — as) · आत्थ (perf. 2 sg. of √अह् — you have said) · विदुर (voc. sg. m. — O Vidura) · अद्य (indecl. — today) · माम् (acc. sg. of अस्मद् — to me) · मम (gen. sg. of अस्मद् — my) · अपि (indecl. — too) · परमः (nom. sg. m. — supreme) · हर्षः (nom. sg. m. — joy) · संबन्धे (loc. sg. m. — in the alliance) · अस्मिन् (loc. sg. m. of इदम् — this) · कृते (loc. sg. m. pp. of √कृ — formed; printed संबन्धेऽस्मिन्कृते) · प्रभो (voc. sg. m. of प्रभु — O lord)
 
 **Imagery, sound & craft:** The picture hangs on joy and alliance, set down in “I too feel supreme joy in”.
 
@@ -47,7 +47,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** 1.226.2 has Drupada moves indeed altogether: “yet it is not proper for”.
 
-**Word-by-word:** गमनं (going) · चापि (and also) · युक्तं (proper) · स्याद्दृढमेषां (syād—in comp. for स्यात् + dṛḍha—or mfn + meṣāṃ—small cardamoms) · महात्मनाम् (of great souls) · न (not) · तु (but / indeed) · तावन्मया (tāvan—in comp. for °वत् + mayā—by me) · युक्तमेतद्धक्तुं (fitting to say this) · स्वयं (himself) · गिरा (instr. of 1. गि॑र्)
+**Word-by-word:** गमनम् (nom. sg. n. — departure) · च (indecl. — and) · अपि (indecl. — also) · युक्तम् (nom. sg. n. — fitting) · स्यात् (opt. 3 sg. of √अस् — would be) · दृढम् (indecl. — altogether) · एषाम् (gen. pl. m. of इदम् — for them) · महात्मनाम् (gen. pl. m. — great-souled) · न (indecl. — not) · तु (indecl. — but) · तावत् (indecl. — so much) · मया (instr. sg. of अस्मद् — by me) · युक्तम् (nom. sg. n. — proper) · एतत् (nom. sg. n. of एतत् — this; printed एतद्धक्तुं) · वक्तुम् (infinitive of √वच् — to declare) · स्वयम् (indecl. — of my own) · गिरा (instr. sg. f. of गिर् — voice)
 
 **Imagery, sound & craft:** Sound and surface meet in indeed and altogether: “yet it is not proper for”.
 
@@ -63,7 +63,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** The verse opens with Kuntī in play — “When the heroic Yudhiṣṭhira son of” — before attention shifts to son bulls.
 
-**Word-by-word:** यदा (when) · तु (but / indeed) · मन्यते (thinks) · वीरः (hero) · कुन्तीपुत्रो (son of Kuntī) · युधिष्ठिरः (Yudhiṣṭhira) · भीमसेनार्जुनौ (Bhīmasena and Arjuna (dual)) · चैव (and indeed) · यमौ (whom) · च (and) · पुरुषर्षभौ (O bull among men)
+**Word-by-word:** यदा (indecl. — when) · तु (indecl. — but) · मन्यते (pres. 3 sg. mid. of √मन् — approves) · वीरः (nom. sg. m. — heroic) · कुन्तीपुत्रः (nom. sg. m. — the son of Kuntī) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · भीमसेनार्जुनौ (nom. du. m. — Bhīmasena and Arjuna) · च (indecl. — and) · एव (indecl. — also) · यमौ (nom. du. m. — the twins) · च (indecl. — and) · पुरुषर्षभौ (nom. du. m. — bulls among men: पुरुष + ऋषभ)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — son and bulls in “When the heroic Yudhiṣṭhira son of”.
 
@@ -79,7 +79,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** What moves at 1.226.4 is Drupada with dharma tigers in hand: “for those two tigers among men”.
 
-**Word-by-word:** रामकृष्णौ (rāma—Rāma (Balarāma) + kṛṣṇau—du. Kṛṣṇa and Arjuna) · च (and) · धर्मज्ञौ (knowers of dharma (dual)) · तदा (then) · गच्छन्तु (let them go) · पाण्डवाः (the Pāṇḍavas) · एतौ (of a variegated colour) · हि (for / indeed) · पुरुषव्याघ्रावेषां (puruṣavyāghrāv—tigers among men + eṣāṃ—of these) · प्रियहिते (at once agreeable and salutary) · रतौ (N. of the mother of Day)
+**Word-by-word:** रामकृष्णौ (nom. du. m. — Rāma and Kṛṣṇa) · च (indecl. — and) · धर्मज्ञौ (nom. du. m. — knowers of dharma: धर्म + ज्ञ) · तदा (indecl. — then) · गच्छन्तु (imper. 3 pl. of √गम् — let depart) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · एतौ (nom. du. m. of एतद् — these two) · हि (indecl. — for) · पुरुषव्याघ्रौ (nom. du. m. — tigers among men: पुरुष + व्याघ्र) · एषाम् (gen. pl. m. of इदम् — their) · प्रियहिते (loc. sg. n. — in pleasure and welfare: प्रिय + हित) · रतौ (nom. du. m. pp. of √रम् — devoted)
 
 **Imagery, sound & craft:** The concrete detail is dharma and tigers: “for those two tigers among men”.
 
@@ -95,7 +95,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** Yudhiṣṭhira declares king followers outright: “whatever you affectionately instruct us, that”.
 
-**Word-by-word:** परवन्तो (parav—supreme / other + anto—end) · वयं (we) · राजंस्त्वयि (O king, in you) · सर्वे (all) · सहानुगाः (together with followers) · यथा (as) · वक्ष्यसि (you will say) · नः (our / us) · प्रीत्या (with affection) · तत्करिष्यामहे (tat—that + kariṣyā—to be done + mahe—[ cf. Gk. μέγ-ας) · वयम् (we)
+**Word-by-word:** परवन्तः (nom. pl. m. — dependent) · वयम् (nom. pl. of अस्मद् — we) · राजन् (voc. sg. m. of राजन् — O king; printed राजंस्त्वयि) · त्वयि (loc. sg. of युष्मद् — upon you) · सर्वे (nom. pl. m. — all) · सहानुगाः (nom. pl. m. — with followers: सह + अनुग) · यथा (indecl. — as) · वक्ष्यसि (fut. 2 sg. of √वच् — you will instruct) · नः (acc. pl. of अस्मद् — us) · प्रीत्या (instr. sg. f. — affectionately) · तत् (acc. sg. n. of तद् — that; printed तत्करिष्यामहे) · करिष्यामहे (fut. 1 pl. mid. of √कृ — we shall do) · वयम् (nom. pl. of अस्मद् — we)
 
 **Imagery, sound & craft:** What the eye lands on is king and followers — “whatever you affectionately instruct us, that”.
 
@@ -111,7 +111,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** Vaiśampāyana speaks, and dharma is the burden: “Then Vāsudeva spoke: “Going pleases me—or”.
 
-**Word-by-word:** ततोऽब्रवीद्धासुदेवो (then Vāsudeva said) · गमनं (going) · रोचते (pleases) · मम (my) · यथा (as) · वा (or) · मन्यते (thinks) · राजा (king) · द्रुपदः (Drupada) · सर्वधर्मवित् (knower of all dharma)
+**Word-by-word:** ततः (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke; printed ततोऽब्रवीद्धासुदेवो) · वासुदेवः (nom. sg. m. — Vāsudeva; printed हासुदेवो) · गमनम् (nom. sg. n. — going) · रोचते (pres. 3 sg. mid. of √रुच् — pleases) · मम (gen. sg. of अस्मद् — me) · यथा (indecl. — as) · वा (indecl. — or) · मन्यते (pres. 3 sg. mid. of √मन् — deems) · राजा (nom. sg. m. of राजन् — king) · द्रुपदः (nom. sg. m. — Drupada) · सर्वधर्मवित् (nom. sg. m. — knower of all dharma: सर्व + धर्म + विद्)
 
 **Imagery, sound & craft:** “Then Vāsudeva spoke: “Going pleases me—or”: the visible furniture of the verse is dharma.
 
@@ -127,7 +127,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** The voice here is Drupada's, fixed on men: “Whatever the heroic, mighty-armed Dāśārha, Supreme”.
 
-**Word-by-word:** यथैव (ya—who / which + tha—aspirate of the preceding letter + iva—like) · मन्यते (thinks) · वीरो (the hero) · दाशार्हः (Dāśārha) · पुरुषोत्तमः (the supreme person) · प्राप्तकालं (at the right time) · महाबाहुः (long-armed) · सा (she / that) · बुद्धिनिश्चिता (buddhi—intellect + niś—for निस् + citā—a layer) · मम (my)
+**Word-by-word:** यथा (indecl. — as) · एव (indecl. — indeed; printed यथैव) · मन्यते (pres. 3 sg. mid. of √मन् — deems) · वीरः (nom. sg. m. — heroic) · दाशार्हः (nom. sg. m. — the Dāśārha) · पुरुषोत्तमः (nom. sg. m. — Supreme among Men: पुरुष + उत्तम) · प्राप्तकालम् (acc. sg. n. — timely) · महाबाहुः (nom. sg. m. — the mighty-armed one) · सा (nom. sg. f. of तद् — that) · बुद्धिः (nom. sg. f. — resolve) · निश्चिता (nom. sg. f. pp. of निर्-√चि — settled) · मम (gen. sg. of अस्मद् — of me)
 
 **Imagery, sound & craft:** The picture hangs on men, set down in “Whatever the heroic, mighty-armed Dāśārha, Supreme”.
 
@@ -143,7 +143,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** Kṛṣṇa moves sons (1.226.8): “For just as the illustrious Kaunteyas”, and then of this there is no doubt.
 
-**Word-by-word:** यथैव (ya—who / which + tha—aspirate of the preceding letter + iva—like) · हि (for / indeed) · महाभागाः (N. of Dākṣāyaṇī in Mahâlaya) · कौन्तेया (Kaunteya) · मम (my) · सांप्रतम् (fitly) · तथैव (just so) · वासुदेवस्य (of Vāsudeva) · पाण्डुपुत्रा (a son of Pāṇḍu) · न (not) · संशयः (doubt)
+**Word-by-word:** यथा (indecl. — as) · एव (indecl. — indeed; printed यथैव) · हि (indecl. — for) · महाभागाः (nom. pl. m. — illustrious) · कौन्तेयाः (nom. pl. m. — the Kaunteyas) · मम (gen. sg. of अस्मद् — mine) · सांप्रतम् (indecl. — at present) · तथा (indecl. — so) · एव (indecl. — indeed; printed तथैव) · वासुदेवस्य (gen. sg. m. — of Vāsudeva) · पाण्डुपुत्राः (nom. pl. m. — the sons of Pāṇḍu) · न (indecl. — not) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** Sound and surface meet in sons: “For just as the illustrious Kaunteyas”.
 
@@ -159,7 +159,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** The move at 1.226.9 is Kuntī's — “Not even Yudhiṣṭhira, son of Kuntī”.
 
-**Word-by-word:** न (not) · तद्द्भ्यायति (he meditates on that) · कौन्तेयः (Kaunteya) · पाण्डुपुत्रो (a son of Pāṇḍu) · युधिष्ठिरः (Yudhiṣṭhira) · यथैषां (as of these) · पुरुषव्याघ्रः (tiger among men) · श्रेयो (in comp. for श्रेयस्) · ध्यायति (meditates) · केशवः (Keśava (Kṛṣṇa))
+**Word-by-word:** न (indecl. — not) · तत् (indecl. — so much; printed तद्द्भ्यायति) · ध्यायति (pres. 3 sg. of √ध्यै — contemplates) · कौन्तेयः (nom. sg. m. — the Kaunteya) · पाण्डुपुत्रः (nom. sg. m. — the son of Pāṇḍu) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · यथा (indecl. — as) · एषाम् (gen. pl. m. of इदम् — for them) · पुरुषव्याघ्रः (nom. sg. m. — tiger among men) · श्रेयः (acc. sg. n. of श्रेयस् — welfare) · ध्यायति (pres. 3 sg. of √ध्यै — contemplates) · केशवः (nom. sg. m. — Keśava)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — son and men in “Not even Yudhiṣṭhira, son of Kuntī”.
 
@@ -175,7 +175,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** It is Vaiśampāyana who carries 1.226.10, on head earth: “touching Pṛthā’s feet, he bowed his”.
 
-**Word-by-word:** पृथायास्तु (pṛthā—Pṛthā + yās—who / which (f.) + tu—but / indeed) · ततो (then) · वेश्म (in comp. for वेश्मन्) · प्रविवेश (entered) · महामतिः (great-minded) · पादौ (feet) · स्पृष्टा (touched) · पृथायास्तु (pṛthā—Pṛthā + yās—who / which (f.) + tu—but / indeed) · शिरसा (with the head) · च (and) · महीं (the earth) · गतः (gone)
+**Word-by-word:** पृथायाः (gen. sg. f. — of Pṛthā) · तु (indecl. — but) · ततः (indecl. — then) · वेश्म (acc. sg. n. — chamber) · प्रविवेश (perf. 3 sg. of प्र-√विश् — entered) · महामतिः (nom. sg. m. — the greatly wise one) · पादौ (acc. du. m. — feet) · स्पृष्ट्वा (gerund of √स्पृश् — having touched; printed स्पृष्टा) · पृथायाः (gen. sg. f. — of Pṛthā) · तु (indecl. — but) · शिरसा (instr. sg. n. of शिरस् — with head) · च (indecl. — and) · महीम् (acc. sg. f. — to the earth; printed महीं) · गतः (nom. sg. m. pp. of √गम् — bent)
 
 **Imagery, sound & craft:** The concrete detail is head and earth: “touching Pṛthā’s feet, he bowed his”.
 
@@ -191,7 +191,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** Kuntī is the mover at 1.226.11: “Seeing her brother-in-law, Kuntī wept again”, which puts brother-in-law wept on the table.
 
-**Word-by-word:** दृष्ट्या (by sight / at the sight) · तु (but / indeed) · देवरं (the brother-in-law) · कुन्ती (Kuntī) · शुशोच (grieved) · च (and) · मुहुर्मुहुः (muhur—मु॑हु or मुहु॑ + muhuḥ—in comp. = मुहुर्)
+**Word-by-word:** दृष्ट्वा (gerund of √दृश् — having seen; printed दृष्ट्या) · तु (indecl. — but) · देवरम् (acc. sg. m. — brother-in-law) · कुन्ती (nom. sg. f. — Kuntī) · शुशोच (perf. 3 sg. of √शुच् — wept) · च (indecl. — and) · मुहुः (indecl. — again and again) · मुहुः (indecl. — again and again)
 
 **Imagery, sound & craft:** What the eye lands on is brother-in-law and wept — “Seeing her brother-in-law, Kuntī wept again”.
 
@@ -207,7 +207,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** Kuntī speaks, and son sons is the burden: “O son of Vicitravīrya, your sons”.
 
-**Word-by-word:** वैचित्रवीर्य (son of Vicitravīrya) · ते (they / your) · पुत्राः (sons) · कर्थचिज्जीवितास्त्वया (kept alive somehow by you)
+**Word-by-word:** वैचित्रवीर्य (voc. sg. m. — O son of Vicitravīrya) · ते (nom. pl. m. of तद् — your) · पुत्राः (nom. pl. m. — sons) · कथंचित् (indecl. — somehow; printed कर्थचिज्जीवितास्त्वया) · जीविताः (nom. pl. m. pp. of √जीव् — kept alive) · त्वया (instr. sg. of युष्मद् — by you)
 
 **Imagery, sound & craft:** “O son of Vicitravīrya, your sons”: the visible furniture of the verse is son and sons.
 
@@ -223,7 +223,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** The verse opens with Kuntī in play — “By your grace, dead as they” — before attention shifts to grace house.
 
-**Word-by-word:** कूर्मी (a female tortoise) · चिन्तयते (cin—in comp. for चित् + taya—g. वृषा दि + te—they / your) · पुत्रान्यत्र (putrān—son + yatra—where) · वा (or) · तत्र (there) · संमता (N. of a daughter of Marutta)
+**Word-by-word:** कूर्मी (nom. sg. f. — mother tortoise) · चिन्तयते (pres. 3 sg. mid. of √चिन्त् — thinks of) · पुत्रान् (acc. pl. m. — her young) · यत्र (indecl. — wherever) · वा (indecl. — or) · तत्र (indecl. — there) · संमता (nom. sg. f. pp. of सम्-√मन् — fixed)
 
 **Imagery, sound & craft:** The picture hangs on grace and house, set down in “By your grace, dead as they”.
 
@@ -239,7 +239,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** What moves at 1.226.14 is Kuntī with sons in hand: “and her offspring grow and thrive”.
 
-**Word-by-word:** चिन्तया (consideration) · वर्धिताः (cut off) · पुत्रा (son) · यथा (as) · कुशलिनस्तथा (kuśali—N. of a woman g. बाह्व्-आदि + nas—not + tat—that + hā—alas) · तव (your) · पुत्रास्तु (but sons) · जीवन्ति (live) · त्वद्धत्त्या (by killing you) · भरतर्षभ (O bull of the Bhāratas)
+**Word-by-word:** चिन्तया (instr. sg. f. — by thought) · वर्धिताः (nom. pl. m. pp. of √वृध् — grown) · पुत्राः (nom. pl. m. — offspring) · यथा (indecl. — as) · कुशलिनः (nom. pl. m. — thriving) · तथा (indecl. — so) · तव (gen. sg. of युष्मद् — your) · पुत्राः (nom. pl. m. — sons) · तु (indecl. — but) · जीवन्ति (pres. 3 pl. of √जीव् — live) · त्वत् (abl. sg. of युष्मद् — through your; printed त्वद्धत्त्या) · भक्त्या (instr. sg. f. — devotion) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas: भरत + ऋषभ)
 
 **Imagery, sound & craft:** Sound and surface meet in sons: “and her offspring grow and thrive” — “and her offspring grow and thrive”.
 
@@ -255,7 +255,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** “Just as the foster-bird ever rears” — so 1.226.15 sets Kuntī and safety sons in motion.
 
-**Word-by-word:** यथा (as) · परभृतः (‘nourished by another’) · पुत्रानरिष्टा (putr—or पुद् + āna—mouth + riṣṭā—injury) · वर्धयेत्सदा (vardhayet—should increase + sadā—always) · तथैव (just so) · पुत्रास्तु (but sons) · मम (my) · त्वया (by you) · तात (dear one) · सुरक्षिताः (well protected)
+**Word-by-word:** यथा (indecl. — as) · परभृतः (nom. sg. m. of परभृत् — the cuckoo) · पुत्रान् (acc. pl. m. — young) · अरिष्टा (nom. sg. f. pp. of अ-√रिष् — unharmed) · वर्धयेत् (opt. caus. 3 sg. of √वृध् — rears) · सदा (indecl. — always) · तथैव (indecl. — even so) · पुत्राः (nom. pl. m. — sons) · तु (indecl. — but) · मम (gen. sg. of अस्मद् — my) · त्वया (instr. sg. of युष्मद् — by you) · तात (voc. sg. m. — O dear one) · सुरक्षिताः (nom. pl. m. pp. of सु-√रक्ष् — well-protected)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — safety and sons in “Just as the foster-bird ever rears”.
 
@@ -271,7 +271,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** Here Kuntī moves (many hardships): “beyond this I do not know”.
 
-**Word-by-word:** क्लेशास्तु (but hardships) · बहवः (many) · प्राप्तास्तथा (attained thus) · प्राणान्तिका (prāṇānti—‘ l° -end’ + kā—who? (f.)) · मया (by me) · अतः (therefore) · परं (supreme) · न (not) · जानामि (I know) · कर्तव्यं (to be done) · ज्ञातुमर्हसि (jñātum—to know + arhasi—you should)
+**Word-by-word:** क्लेशाः (nom. pl. m. — hardships) · तु (indecl. — but) · बहवः (nom. pl. m. — many) · प्राप्ताः (nom. pl. m. pp. of प्र-√आप् — endured) · तथा (indecl. — and) · प्राणान्तिकाः (nom. pl. m. — life-threatening: प्राण + अन्तिक) · मया (instr. sg. of अस्मद् — by me) · अतः (indecl. — hence) · परम् (indecl. — beyond) · न (indecl. — not) · जानामि (pres. 1 sg. of √ज्ञा — I know) · कर्तव्यम् (nom. sg. n. — what ought to be done) · ज्ञातुम् (infinitive of √ज्ञा — to know) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** The concrete detail is many and hardships: “beyond this I do not know”.
 
@@ -287,7 +287,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** Vidura declares sons worlds outright: “in no long time they shall”.
 
-**Word-by-word:** न (not) · विनश्यन्ति (they perish) · लोकेषु (in the worlds) · तव (your) · पुत्रा (son) · महाबलाः (Sida Cordifolia and Rhombifolia) · अचिरेणैव (acire—not of long duration + ṇa—not + iva—like) · कालेन (in time) · स्वराज्यस्था (svarājyas—independent dominion or sovereignty + thā—aspirate of the preceding letter) · भवन्ति (are) · ते (they / your)
+**Word-by-word:** न (indecl. — not) · विनश्यन्ति (pres. 3 pl. of वि-√नश् — perish) · लोकेषु (loc. pl. m. — in the worlds) · तव (gen. sg. of युष्मद् — your) · पुत्राः (nom. pl. m. — sons) · महाबलाः (nom. pl. m. — mighty) · अचिरेण (instr. sg. m. — short; printed अचिरेणैव) · एव (indecl. — indeed) · कालेन (instr. sg. m. — time) · स्वराज्यस्थाः (nom. pl. m. — established in their own kingdom: स्व + राज्य + स्थ) · भवन्ति (pres. 3 pl. of √भू — become) · ते (nom. pl. m. of तद् — they)
 
 **Imagery, sound & craft:** What the eye lands on is sons and worlds — “in no long time they shall”.
 
@@ -303,7 +303,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** Vidura moves kinsmen (1.226.18): “together with all their kinsmen—do not”.
 
-**Word-by-word:** बान्धवैः (by kinsmen) · सहिताः (accompanied) · सर्वें (all) · न (not) · शोकं (grief) · कुरु (Kuru) · माधवि (Mādhavī)
+**Word-by-word:** बान्धवैः (instr. pl. m. — with kinsmen) · सहिताः (nom. pl. m. pp. of सह् — together) · सर्वे (nom. pl. m. — all; printed सर्वें) · न (indecl. — not) · शोकम् (acc. sg. m. — grief) · कुरु (imper. 2 sg. of √कृ — do) · माधवि (voc. sg. f. of माधवी — O Mādhavī)
 
 **Imagery, sound & craft:** “together with all their kinsmen—do not”: the visible furniture of the verse is kinsmen.
 
@@ -319,7 +319,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on leave great-souled: “Then, given leave by the great-souled”.
 
-**Word-by-word:** ततस्ते (tat—that + as—not- + te—they / your) · समनुज्ञाता (permitted) · द्रुपदेन (Drupada) · महात्मना (great soul)
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. of तद् — they) · समनुज्ञाताः (nom. pl. m. pp. of सम्-अनु-√ज्ञा — given leave) · द्रुपदेन (instr. sg. m. — by Drupada) · महात्मना (instr. sg. m. — great-souled)
 
 **Imagery, sound & craft:** The picture hangs on leave and great-souled, set down in “Then, given leave by the great-souled”.
 
@@ -335,7 +335,7 @@ The range opens at 1.226.1 with Drupada — it is just so, O greatly wise Vidura
 
 **What happens:** At 1.226.20, Vidura moves — “the Pāṇḍavas, Kṛṣṇa, and the greatly” — and the turn falls on the matter at hand.
 
-**Word-by-word:** आदाय (having taken) · द्रौपदीं (Draupadī) · कृष्णां (Kṛṣṇā) · कुन्तीं (Kuntī) · चैव (and indeed) · यशस्विनीम् (the illustrious one (f.))
+**Word-by-word:** आदाय (gerund of आ-√दा — taking) · द्रौपदीम् (acc. sg. f. — Draupadī) · कृष्णाम् (acc. sg. f. — Kṛṣṇā) · कुन्तीम् (acc. sg. f. — Kuntī) · च (indecl. — and) · एव (indecl. — indeed; printed चैव) · यशस्विनीम् (acc. sg. f. — illustrious)
 
 **Imagery, sound & craft:** Sound and surface meet in the pictured thing: “the Pāṇḍavas, Kṛṣṇa, and the greatly”.
 

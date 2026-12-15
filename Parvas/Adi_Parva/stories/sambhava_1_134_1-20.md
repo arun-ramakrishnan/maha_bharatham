@@ -20,7 +20,7 @@ Janamejaya: what age in Elephant-named City Pāṇḍavas arrived? God-born they
 
 **What happens:** janamejaya uvāca (Janamejaya said) · kasmin vayasi samprāptāḥ pāṇḍavāḥ gaja-sāhvyam (at what age did Pāṇḍavas arrive in Elephant-named City) · samapadyanta devebhyaḥ (born from gods) · teṣām āyuḥ ca kiṃ param (what full span of their lives)
 
-**Word-by-word:** कस्मिन्वयसि संप्राप्ताः (at what age did they arrive) · पाण्डवा गजसाह्यम् (the Pāṇḍavas in the Elephant-named City) · समपद्यन्त देवेभ्यः (born as they were from the gods) · तेषामायुश्च किं परम् (what too was the full span of their lives?)
+**Word-by-word:** कस्मिन् (loc. sg. n. of किम् — at what) · वयसि (loc. sg. n. of वयस् — age) · संप्राप्ताः (pp. nom. pl. m. of √आप् — attained) · पाण्डवाः (nom. pl. m. of पाण्डव — Pāṇḍavas) · गजसाह्यम् (acc. sg. n. of गजसाह्य — aid of elephants) · समपद्यन्त (imperfect 3 pl. of √पद् — attained) · देवेभ्यः (dat. pl. m. of देव — from the gods) · तेषाम् (gen. pl. m. of तद् — of them) · आयुः (nom. sg. n. of आयुस् — lifespan) · च (indecl. — and) · किम् (nom. sg. n. of किम् — what) · परम् (nom. sg. n. of परम — supreme)
 
 > कस्मिन्वयसि संप्राप्ताः पाण्डवा गजसाह्यम्। समपद्यन्त देवेभ्यस्तेषामायुश्च किं परम् ॥ १ ॥
 
@@ -28,7 +28,7 @@ Janamejaya: what age in Elephant-named City Pāṇḍavas arrived? God-born they
 
 **What happens:** vaiśampāyana uvāca (Vaiśampāyana said) · śṛṇu kaurava-nandana (hear, O delight of Kurus) · pāṇḍavānām iha āyuṣyam (here full lifespan of Pāṇḍavas) · jagāma hāstinapuraṃ ṣoḍaśa-abdaḥ yudhiṣṭhiraḥ (Yudhiṣṭhira sixteen went to Hāstinapura)
 
-**Word-by-word:** पाण्डवानामिहायुष्यम् (the full lifespan of the Pāṇḍavas as told here) · शृणु कौरवनन्दन (hear, O delight of the Kurus) · जगाम हास्तिनपुरम् (Yudhiṣṭhira was ... when he went to Hāstinapura) · षोडशाब्दो युधिष्ठिरः (sixteen years old, Yudhiṣṭhira)
+**Word-by-word:** पाण्डवानाम् (gen. pl. m. of पाण्डव — of the Pāṇḍavas) · इह (indecl. — here) · आयुष्यम् (acc. sg. n. of आयुष्य — lifespan) · शृणु (imperative 2 sg. of √श्रु — hear) · कौरवनन्दन (voc. sg. m. of कौरवनन्दन — O joy of the Kurus) · जगाम (perfect 3 sg. of √गम् — went) · हास्तिनपुरम् (acc. sg. n. of हास्तिनपुर — to Hastinapura) · षोडशाब्दः (nom. sg. m. of षोडशाब्द — sixteen years old) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira)
 
 > कस्मिन्वयसि संप्राप्ताः पाण्डवा गजसाह्यम्। समपद्यन्त देवेभ्यस्तेषामायुश्च किं परम् ॥ १ ॥
 
@@ -36,7 +36,7 @@ Janamejaya: what age in Elephant-named City Pāṇḍavas arrived? God-born they
 
 **What happens:** bhīmasenaḥ pañcadaśaḥ (Bhīmasena fifteen) · bībhatsaḥ vai caturdaśaḥ (Bībhatsu fourteen) · trayodaśa-abdau ca yamau (twin brothers thirteen) · jagmatuḥ nāga-sāhvyam (journeyed to Elephant-named City)
 
-**Word-by-word:** भीमसेनः पञ्चदशः (Bhīmasena was fifteen) · बीभत्सुरवै चतुर्दशः (Bībhatsu was fourteen) · त्रयोदशाब्दौ च यमौ (and the twin brothers were thirteen years old) · जग्मतुर्नागसाह्वयम् (when they journeyed to the Elephant-named City)
+**Word-by-word:** भीमसेनः (nom. sg. m. of भीमसेन — Bhīmasena) · पञ्चदशः (nom. sg. m. of पञ्चदश — fifteen) · बीभत्सुः (printed बीभत्सुरवै, read बीभत्सुः; nom. sg. m. of बीभत्सु — Arjuna) · एव (printed बीभत्सुरवै, read एव; indecl. — indeed) · चतुर्दशः (nom. sg. m. of चतुर्दश — fourteen) · त्रयोदशाब्दौ (nom. du. m. of त्रयोदशाब्द — thirteen years old) · च (indecl. — and) · यमौ (nom. du. m. of यम — the twins) · जग्मतुः (perfect 3 du. of √गम् — went) · नागसाह्वयम् (acc. sg. n. of नागसाह्वय — to Nāgasāhvaya)
 
 **Imagery, sound & craft:** Kasmin vayasi (1, at what age) — the frame's biographical audit opening the adhyāya; gaja-sāhvyam (1, Elephant-named) — Hastinapura by its elephant-name, destination as riddle.
 
@@ -54,7 +54,7 @@ There thirteen years Dhṛtarāṣṭra-sons with dwelt; lac-house escaping afte
 
 **What happens:** tatra trayodaśa-abdāni dhārtarāṣṭraiḥ saha uṣitāḥ (there thirteen years with Dhātarāṣṭras dwelt) · ṣaṇmāsān ca ātuṣagṛhāt muktāḥ (six months escaping lac-house freed) · jātaḥ ghaṭotkacaḥ (Ghaṭotkaca born)
 
-**Word-by-word:** तत्र त्रयोदशाब्दानि (there they dwelt for thirteen years) · धार्तराष्ट्रः सहोषिताः (together with the sons of Dhṛtarāṣṭra) · षण्मासांश्चातुषगृहान्मुक्ताः (for six months after escaping the house of lac) · जातो घटोत्कचः (during which time Ghaṭotkaca was born)
+**Word-by-word:** तत्र (indecl. — there) · त्रयोदशाब्दानि (acc. pl. n. of त्रयोदशाब्द — thirteen years) · धार्तराष्ट्राः (nom. pl. m. of धार्तराष्ट्र — Dhṛtarāṣṭra's sons) · सह (indecl. — together) · उषिताः (pp. nom. pl. m. of √वस् — dwelt) · षण्मासान् (acc. pl. m. of षण्मास — six months) · च (indecl. — and) · चातुषगृहान् (printed चातुषगृहान्मुक्ता, read चातुषगृहान्; acc. pl. m. of चातुषगृह — four houses) · मुक्ताः (pp. nom. pl. m. of √मुच् — freed) · जातः (pp. nom. sg. m. of √जन् — born) · घटोत्कचः (nom. sg. m. of घटोत्कच — Ghaṭotkacha)
 
 > तत्र त्रयोदशाब्दानि धार्तराष्ट्रः सहोषिताः। षण्मासाञ्चातुषगृहान्मुक्ता जातो घटोत्कचः ॥ ४ ॥
 
@@ -62,7 +62,7 @@ There thirteen years Dhṛtarāṣṭra-sons with dwelt; lac-house escaping afte
 
 **What happens:** ṣaṇmāsān ekacakrāyāṃ (six months in Ekacakrā) · varṣaṃ pāñcālake gṛhe (year in Pāñcāla king's house) · dhārtarāṣṭraiḥ saha uṣitvā pañca varṣāṇi bhārata (five years more with Dhātarāṣṭras dwelt, O Bhārata)
 
-**Word-by-word:** षण्मासानेकचक्रायाम् (six months in Ekacakrā) · वर्षं पाञ्चालके गृहे (and one full year in the house of the Pāñcāla king) · धार्तराष्ट्रः सहोषित्वा (and then, O Bhārata, they dwelt) · पञ्च वर्षाणि भारत (five years more alongside the sons of Dhṛtarāṣṭra)
+**Word-by-word:** षण्मासान् (acc. pl. m. of षण्मास — six months) · एकचक्रायाम् (loc. sg. f. of एकचक्रा — in Ekacakrā) · वर्षम् (acc. sg. n. of वर्ष — a year) · पाञ्चालके (loc. sg. n. of पाञ्चालक — in the Pāñcāla) · गृहे (loc. sg. n. of गृह — house) · धार्तराष्ट्राः (nom. pl. m. of धार्तराष्ट्र — Dhṛtarāṣṭra's sons) · सह (indecl. — together) · उषित्वा (gerund of √वस् — having dwelt) · पञ्च (nom. pl. n. of पञ्चन् — five) · वर्षाणि (acc. pl. n. of वर्ष — years) · भारत (voc. sg. m. of भारत — O Bharata)
 
 > तत्र त्रयोदशाब्दानि धार्तराष्ट्रः सहोषिताः। षण्मासाञ्चातुषगृहान्मुक्ता जातो घटोत्कचः ॥ ४ ॥
 
@@ -70,7 +70,7 @@ There thirteen years Dhṛtarāṣṭra-sons with dwelt; lac-house escaping afte
 
 **What happens:** indraprasth e vasantaḥ te trīṇi varṣāṇi viṃśatim (Indraprastha dwelling twenty-three years) · dvādaśa-abdān atha ekaṃ ca (twelve years then and one) · babhūvuḥ dyūta-nirjitāḥ (were dice-defeated)
 
-**Word-by-word:** इन्द्रप्रस्थे वसन्तस्ते (dwelling in Indraprastha) · त्रीणि वर्षाणि विंशतिम् (for twenty-three years) · द्वादशाब्दानथैकं च (then defeated at dice... twelve years in the forest followed by one year) · बभूवर्यूतनिर्जिताः (they were then defeated at dice)
+**Word-by-word:** इन्द्रप्रस्थे (loc. sg. n. of इन्द्रप्रस्थ — in Indraprastha) · वसन्तः (pres. part. nom. pl. m. of √वस् — dwelling) · ते (nom. pl. m. of तद् — they) · त्रीणि (acc. pl. n. of त्रि — three) · वर्षाणि (acc. pl. n. of वर्ष — years) · विंशतिम् (acc. sg. f. of विंशति — twenty) · द्वादशाब्दान् (acc. pl. m. of द्वादशाब्द — twelve years) · अथ (indecl. — then) · एकम् (acc. sg. n. of एक — one) · च (indecl. — and) · बभूवुः (perfect 3 pl. of √भू — became) · द्यूतनिर्जिताः (printed बभूवर्यूतनिर्जिताः, read द्यूतनिर्जिताः; pp. nom. pl. m. of द्यूतनिर्जित — defeated in gambling)
 
 **Imagery, sound & craft:** Khaṇḍa-style life-accounting: the whole Mahābhārata arc compressed into residential arithmetic (13 + 0.5 + 0.5 + 1 + 5 + 23 + 12 + 1).
 
@@ -88,7 +88,7 @@ Sea-girt earth thirty-six years enjoyed having, king, great-souled those wholly 
 
 **What happens:** bhuktvā ṣaṭtriṃśataṃ rājan sāgara-antāṃ vasundharām (having enjoyed sea-girt earth thirty-six years, O king) · māsaiḥ ṣaḍbhiḥ mahātmānaḥ (in six months great-souled ones) · sarve kṛṣṇa-parāyaṇāḥ (all wholly devoted to Kṛṣṇa) · (departure implied) gatāḥ (departed)
 
-**Word-by-word:** भुक्त्वा षट्त्रिंशतं राजन् (having enjoyed ... for thirty-six years, O king) · सागरान्तां वसुन्धराम् (the sea-girt earth) · मासैः षद्धिर्महात्मानः (those great-souled ones, in six months) · सर्वे कृष्णपरायणाः (all wholly devoted to Kṛṣṇa, departed)
+**Word-by-word:** भुक्त्वा (gerund of √भुज् — having enjoyed) · षट्त्रिंशतम् (acc. sg. n. of षट्त्रिंशत् — thirty-six) · राजन् (voc. sg. m. of राजन् — O king) · सागरान्ताम् (acc. sg. f. of सागरान्ता — ocean-bounded) · वसुन्धराम् (acc. sg. f. of वसुन्धरा — earth) · मासैः (instr. pl. m. of मास — months) · षड्भिः (instr. pl. m. of षष् — six) · महात्मानः (nom. pl. m. of महात्मन् — great-souled) · सर्वे (nom. pl. m. of सर्व — all) · कृष्णपरायणाः (nom. pl. m. of कृष्णपरायण — devoted to Krishna)
 
 > भुक्त्वा षट्विंशतं राजन्सागरान्तां वसुन्धराम्। मासैः षद्धिर्महात्मानः सर्वे कृष्णपरायणाः ॥ ७ ॥
 
@@ -96,7 +96,7 @@ Sea-girt earth thirty-six years enjoyed having, king, great-souled those wholly 
 
 **What happens:** rājye parīkṣitaṃ sthāpya (establishing Parīkṣit on throne) · diṣṭāṃ gatim avāpruvan (destined goal attained) · evaṃ yudhiṣṭhirasya āsīt āyuḥ aṣṭa-uttaraṃ śatam (thus Yudhiṣṭhira's span hundred-and-eight)
 
-**Word-by-word:** राज्ये परीक्षितं स्थाप्य (establishing Parīkṣit upon the throne) · दिष्टां गतिमवाप्रुवन् (and attaining their destined celestial goal) · एवं युधिष्ठिरस्यासीद् (thus, Yudhiṣṭhira's full span of life was) · आयुरष्टोत्तरं शतम् (one hundred and eight years)
+**Word-by-word:** राज्ये (loc. sg. n. of राज्य — in the kingdom) · परीक्षितम् (acc. sg. m. of परीक्षित् — Parīkṣit) · स्थाप्य (gerund of √स्था — having installed) · दिष्टाम् (acc. sg. f. of दिष्ट — ordained) · गतिम् (acc. sg. f. of गति — course) · अवाप्नुवन् (imperfect 3 pl. of √आप् — attained) · एवम् (indecl. — thus) · युधिष्ठिरस्य (gen. sg. m. of युधिष्ठिर — of Yudhiṣṭhira) · आसीत् (imperfect 3 sg. of √अस् — was) · आयुः (nom. sg. n. of आयुस् — lifespan) · अष्टोत्तरम् (nom. sg. n. of अष्टोत्तर — one hundred and eight) · शतम् (nom. sg. n. of शत — a hundred)
 
 > भुक्त्वा षट्विंशतं राजन्सागरान्तां वसुन्धराम्। मासैः षद्धिर्महात्मानः सर्वे कृष्णपरायणाः ॥ ७ ॥
 
@@ -104,7 +104,7 @@ Sea-girt earth thirty-six years enjoyed having, king, great-souled those wholly 
 
 **What happens:** arjunāt keśavaḥ jyeṣṭhaḥ tri-bhiḥ māsaiḥ mahā-dyutiḥ (Keśava older than Arjuna by three months, great splendor) · kṛṣṇāt saṅkarṣaṇaḥ jyeṣṭhaḥ tribhiḥ māsaiḥ mahā-balaḥ (Saṅkarṣaṇa older than Kṛṣṇa by three months, mighty)
 
-**Word-by-word:** अर्जुनात्केशवो ज्येष्ठः (Keśava was older than Arjuna) · त्रिभिर्मासैर्महाद्युतिः (by three months, of great splendor) · कृष्णात्संकर्षणो ज्येष्ठः (mighty Saṅkarṣaṇa was older than Kṛṣṇa) · त्रिभिर्मासैर्महाबलः (by three months)
+**Word-by-word:** अर्जुनात् (abl. sg. m. of अर्जुन — than Arjuna) · केशवः (nom. sg. m. of केशव — Keśava) · ज्येष्ठः (nom. sg. m. of ज्येष्ठ — elder) · त्रिभिः (printed ज्येष्ठसखिभिर्मासैः, read त्रिभिः; instr. pl. m. of त्रि — with three) · मासैः (instr. pl. m. of मास — months) · महाद्युतिः (nom. sg. m. of महाद्युतिः — greatly radiant) · कृष्णात् (abl. sg. m. of कृष्ण — than Krishna) · संकर्षणः (nom. sg. m. of संकर्षण — Saṃkarṣaṇa) · ज्येष्ठः (nom. sg. m. of ज्येष्ठ — elder) · त्रिभिः (instr. pl. m. of त्रि — with three) · मासैः (instr. pl. m. of मास — months) · महाबलः (nom. sg. m. of महाबल — mighty)
 
 **Imagery, sound & craft:** Aṣṭottaraṃ śatam (8, hundred-and-eight) — Yudhiṣṭhira's total as sacred number; tri-bhiḥ māsaiḥ (9, by three months) twice — elder-brotherhood measured in months, not years.
 
@@ -122,7 +122,7 @@ Meanwhile great-energy Pāṇḍu five sons mountain upon beholding exceedingly 
 
 **What happens:** pāṇḍuḥ pañca-mahā-tejāḥ (Pāṇḍu great energy) · tān paśyan parvatre sutān (beholding five sons on mountain) · reme saḥ kāśyapa-yutaḥ pathnībhyāṃ subhṛśam tadā (delighted exceedingly with two wives, Kāśyapa accompanied, then)
 
-**Word-by-word:** पाण्डुः पञ्चमहातेजाः (meanwhile, Pāṇḍu of great energy) · तान्पश्यन्पर्वते सुतान् (beholding those five sons upon the mountain) · रेमे स काश्यपयुतः (delighted exceedingly there, accompanied by the sage Kāśyapa) · पत्नीभ्यां सुभृशं तदा (with his two wives then)
+**Word-by-word:** पाण्डुः (nom. sg. m. of पाण्डु — Pāṇḍu) · पञ्चमहातेजाः (nom. sg. m. of पञ्चमहातेजस् — of five great splendours) · तान् (acc. pl. m. of तद् — them) · पश्यन् (pres. part. nom. sg. m. of √दृश् — seeing) · पर्वते (loc. sg. m. of पर्वत — in the mountain) · सुतान् (acc. pl. m. of सुत — sons) · रेमे (perfect 3 sg. of √रम् — delighted) · सः (nom. sg. m. of तद् — he) · काश्यपयुतः (nom. sg. m. of काश्यपयुत — joined with Kāśyapa) · पत्नीभ्याम् (instr. du. f. of पत्नी — with his wives) · सुभृशम् (indecl. — greatly) · तदा (indecl. — then)
 
 > पाण्डुः पञ्चमहातेजास्तान्पश्यन्पर्वते सुतान्। रेमे स काश्यपयुतः पत्नीभ्यां सुभृशं तदा ॥ १० ॥
 
@@ -130,7 +130,7 @@ Meanwhile great-energy Pāṇḍu five sons mountain upon beholding exceedingly 
 
 **What happens:** supuṣpita-vane kāle pravṛtte madhu-mādhave (blossoming-woods season, spring set in) · pūrṇe caturdaśe varṣe phalgunasya ca dhīmataḥ (wise Phalguna's fourteenth year completed)
 
-**Word-by-word:** सुपुष्पितवने काले (in the season of blossoming woods) · प्रवृत्ते मधुमाधवे (when spring had set in; store प्रवृ्त print) · पूर्णे चतुर्दशे वर्षे (had completed his fourteenth year) · फल्गुनस्य च धीमतः (wise Phalguna's)
+**Word-by-word:** सुपुष्पितवने (loc. sg. n. of सुपुष्पितवन — in the blossoming forest) · काले (loc. sg. m. of काल — at the time) · प्रवृत्ते (pp. loc. sg. m. of √वृत् — having set in) · मधुमाधवे (loc. sg. m. of मधुमाधव — in springtime) · पूर्णे (pp. loc. sg. n. of √पॄ — complete) · चतुर्दशे (loc. sg. n. of चतुर्दश — fourteenth) · वर्षे (loc. sg. n. of वर्ष — year) · फल्गुनस्य (gen. sg. m. of फल्गुन — of Phalguna) · च (indecl. — and) · धीमतः (gen. sg. m. of धीमत् — wise)
 
 > पाण्डुः पञ्चमहातेजास्तान्पश्यन्पर्वते सुतान्। रेमे स काश्यपयुतः पत्नीभ्यां सुभृशं तदा ॥ १० ॥
 
@@ -138,7 +138,7 @@ Meanwhile great-energy Pāṇḍu five sons mountain upon beholding exceedingly 
 
 **What happens:** yasmin ṛkṣe samutpannaḥ pārthaḥ tasya ca dhīmataḥ (on asterism under which wise Pārtha born) · tasmin uttara-phalgunyāṃ pravṛtte svasti-vācane (on that Uttaraphalgunī, auspicious benedictions begun)
 
-**Word-by-word:** यस्मिन्नृक्षे समुत्पन्नः (on that very asterism under which) · पार्थस्तस्य च धीमतः (wise Pārtha was born) · तस्मिन्नुत्तरफल्गुन्याम् (on that Uttaraphalgunī) · प्रवृत्ते स्वस्तिवाचने (while auspicious benedictions were being performed)
+**Word-by-word:** यस्मिन् (loc. sg. m. of यद् — on which) · ऋक्षे (loc. sg. n. of ऋक्ष — asterism) · समुत्पन्नः (pp. nom. sg. m. of √पद् — born) · पार्थः (nom. sg. m. of पार्थ — Arjuna) · तस्य (gen. sg. m. of तद् — his) · च (indecl. — and) · धीमतः (gen. sg. m. of धीमत् — wise) · तस्मिन् (loc. sg. m. of तद् — in that) · उत्तरफल्गुन्याम् (loc. sg. f. of उत्तरफल्गुनी — in Uttaraphalgunī) · प्रवृत्ते (pp. loc. sg. m. of √वृत् — having set in) · स्वस्तिवाचने (loc. sg. n. of स्वस्तिवाचन — at the auspicious recitation)
 
 **Imagery, sound & craft:** Supuṣpita-vane kāle (11, blossoming-woods season) — spring as scenic trigger; uttara-phalgunyāṃ (12) — Arjuna's birth-star returning as the day's asterism, nativity rhyming with itself.
 
@@ -156,7 +156,7 @@ Guarding of unmindful momentarily Kuntī, brāhmaṇa-feeding engrossed, family 
 
 **What happens:** rakṣaṇe vismṛtā kuntī vyagrā brāhmaṇa-bhojane (Kuntī unmindful of guarding, engrossed feeding brahmins) · purohitena sahitān brāhmaṇān paryaveṣayat (with family priest serving brahmins)
 
-**Word-by-word:** रक्षणे विस्मृता कुन्ती (Kuntī became momentarily unmindful of guarding Pāṇḍu) · व्यग्रा ब्राह्मणभोजने (engrossed in feeding the brāhmaṇas) · पुरोहितेन सहितान् (along with the family priest) · ब्राह्मणान्पर्यवेषयत् (as she served the brāhmaṇas)
+**Word-by-word:** रक्षणे (loc. sg. n. of रक्षण — in care) · विस्मृता (pp. nom. sg. f. of √स्मृ — forgotten) · कुन्ती (nom. sg. f. of कुन्ती — Kuntī) · व्यग्रा (nom. sg. f. of व्यग्रा — engrossed) · ब्राह्मणभोजने (loc. sg. n. of ब्राह्मणभोजन — in feeding Brahmins) · पुरोहितेन (instr. sg. m. of पुरोहित — by the priest) · सहितान् (pp. acc. pl. m. of √सह् — accompanied) · ब्राह्मणान् (acc. pl. m. of ब्राह्मण — Brahmins) · पर्यवेषयत् (imperfect 3 sg. of √विच् — served)
 
 > रक्षणे विस्मृता कुन्ती व्यग्रा ब्राह्मणभोजने। पुरोहितेन सहितान्त्राह्मणान्पर्यवेषयत् ॥ १३ ॥
 
@@ -164,7 +164,7 @@ Guarding of unmindful momentarily Kuntī, brāhmaṇa-feeding engrossed, family 
 
 **What happens:** darśanīyān tataḥ putrān pāṇḍuḥ pañca mahāvane (beholding five handsome sons in great forest) · tān paśyan paravate ramye (seeing them on lovely mountain) · sva-bāhu-balam āśritaḥ (relying on own arm strength lived)
 
-**Word-by-word:** दर्शनीयांस्ततः पुत्रान् (beholding those five handsome sons) · पाण्डुः पञ्च महावने (Pāṇḍu, in the great forest) · तान्पश्यन्पर्वते रम्ये (seeing them upon that lovely mountain) · स्वबाहुबलमाश्रितः (Pāṇḍu lived relying on the strength of his own arms)
+**Word-by-word:** दर्शनीयान् (acc. pl. m. of दर्शनीय — handsome) · ततः (indecl. — then) · पुत्रान् (acc. pl. m. of पुत्र — sons) · पाण्डुः (nom. sg. m. of पाण्डु — Pāṇḍu) · पञ्च (acc. pl. m. of पञ्चन् — five) · महावने (loc. sg. n. of महावन — in the great forest) · तान् (acc. pl. m. of तद् — them) · पश्यन् (pres. part. nom. sg. m. of √दृश् — seeing) · पर्वते (loc. sg. m. of पर्वत — in the mountain) · रम्ये (loc. sg. m. of रम्य — delightful) · स्वबाहुबलम् (acc. sg. n. of स्वबाहुबल — his own arm strength) · आश्रितः (pp. nom. sg. m. of √श्रि — relying)
 
 **Imagery, sound & craft:** Rakṣaṇe vismṛtā (13, forgetful of guarding) — the wife's lapse stated in five syllables; sva-bāhu-bala-āśritaḥ (14, relying on own arm-strength) — the curse-conditioned man's self-sufficiency.
 
@@ -182,7 +182,7 @@ Once flowering woods season in — spring, creatures enchanter all — forest ki
 
 **What happens:** supuṣpita-vane kāle kadācin madhu-mādhave (once in flowering-woods season, spring) · bhūta-saṃmohane (enchanter of all creatures) · rājā sa-bhāryaḥ vyacarat vanam (king with wife wandered forest)
 
-**Word-by-word:** सुपुष्पितवने काले (once, in the season of flowering woods) · कदाचिन्मधुमाधवे (in spring) · भूतसंमोहने (the enchanter of all creatures) · राजा सभार्यो व्यचरद्वनम् (the king wandered through the forest accompanied by his wife)
+**Word-by-word:** सुपुष्पितवने (loc. sg. n. of सुपुष्पितवन — in the blossoming forest) · काले (loc. sg. m. of काल — at the time) · कदाचित् (indecl. — once) · मधुमाधवे (loc. sg. m. of मधुमाधव — in springtime) · भूतसंमोहने (loc. sg. n. of भूतसंमोहन — bewildering creatures) · राजा (nom. sg. m. of राजन् — king) · सभार्यः (nom. sg. m. of सभार्य — with his wife) · व्यचरत् (imperfect 3 sg. of √चर् — wandered) · वनम् (acc. sg. n. of वन — the forest)
 
 > सुपुष्पितवने काले कदाचिन्मधुमाधवे। भूतसंमोहने राजा सभार्यो व्यचरद्वनम् ॥ १५ ॥
 
@@ -190,7 +190,7 @@ Once flowering woods season in — spring, creatures enchanter all — forest ki
 
 **What happens:** palāśaiḥ tilakaiḥ cūtaiḥ campakaiḥ pāribhadrakaiḥ (palāśa tilaka mango campaka pāribhadraka trees adorned) · anyaiḥ ca bahubhiḥ vṛkṣaiḥ phala-puṣpa-samṛddhibhiḥ (many other fruit-blossom-rich trees)
 
-**Word-by-word:** पलाशैस्तिलकैश्चूतैश्चम्पकैः पारिभद्रकैः (adorned with palāśa, tilaka, mango, campaka, and pāribhadraka trees) · अन्यैश्च बहुभिर्वृक्षैः (and many other trees) · फलपुष्पसमृद्द्धिभिः (rich with fruit and blossom)
+**Word-by-word:** पलाशैः (instr. pl. m. of पलाश — with palāśa trees) · तिलकैः (instr. pl. m. of तिलक — with tilaka trees) · चूतैः (instr. pl. m. of चूत — with mango trees) · चम्पकैः (instr. pl. m. of चम्पक — with campaka trees) · पारिभद्रकैः (instr. pl. m. of पारिभद्रक — with pāribhadraka trees) · अन्यैः (instr. pl. m. of अन्य — with other) · बहुभिः (instr. pl. m. of बहु — with many) · वृक्षैः (instr. pl. m. of वृक्ष — trees) · फलपुष्पसमृद्धिभिः (printed फलपुष्पसमृद्द्धिभिः, read फलपुष्पसमृद्धिभिः; instr. pl. f. of फलपुष्पसमृद्धि — with rich fruit and blossom)
 
 > सुपुष्पितवने काले कदाचिन्मधुमाधवे। भूतसंमोहने राजा सभार्यो व्यचरद्वनम् ॥ १५ ॥
 
@@ -198,7 +198,7 @@ Once flowering woods season in — spring, creatures enchanter all — forest ki
 
 **What happens:** jala-sthānaiḥ ca vividhaiḥ padminībhih ca śobhitam (varied pools lotus ponds graced) · pāṇḍoḥ vanaṃ tat samprekṣya (beholding that forest, Pāṇḍu) · prajajñe hṛdi manmathaḥ (love awakened in heart)
 
-**Word-by-word:** जलस्थानैश्च विविधैः (and graced with varied pools) · पद्मिनीभिश्च शोभितम् (and lotus ponds) · पाण्डोर्वनं तत्संप्रेक्य (beholding that forest, Pāṇḍu) · प्रजज्ञे हदि मन्मथः (love was awakened in Pāṇḍu's heart)
+**Word-by-word:** जलस्थानैः (instr. pl. n. of जलस्थान — with water places) · च (indecl. — and) · विविधैः (instr. pl. n. of विविध — various) · पद्मिनीभिः (instr. pl. f. of पद्मिनी — with lotus ponds) · च (indecl. — and) · शोभितम् (pp. acc. sg. n. of √शुभ् — adorned) · पाण्डोः (gen. sg. m. of पाण्डु — of Pāṇḍu) · वनम् (acc. sg. n. of वन — forest) · तत् (acc. sg. n. of तद् — that) · संप्रेक्ष्य (gerund of √ईक्ष् — having beheld) · प्रजज्ञे (perfect 3 sg. of √जन् — arose) · हदि (loc. sg. n. of हृद् — in the heart) · मन्मथः (nom. sg. m. of मन्मथ — love)
 
 **Imagery, sound & craft:** Bhūta-saṃmohana (15, creature-enchanter) — spring as spellcaster; the tree-catalogue (16: palāśa, tilaka, mango, campaka, pāribhadraka) — flora as aphrodisiac inventory; vasanta-kāma equation (17, forest→Manmatha).
 
@@ -216,7 +216,7 @@ Gladdened mind there wandering immortal like as, him Mādrī alone followed afte
 
 **What happens:** praḥṛṣṭa-manasaṃ tatra vicarantaṃ yathā amaram (wandering gladdened mind like immortal there) · tam mādry anujagāma ekā (Mādrī alone followed him) · vasanaṃ bibhratī śubham (wearing lovely garment)
 
-**Word-by-word:** प्रहृष्टमनसं तत्र (as he wandered there with a gladdened mind) · विचरन्तं यथाऽमरम् (like an immortal) · तं माद्रयनुजगामैका (Mādrī alone followed after him) · वसनं बिभ्रती शुभम् (wearing a lovely garment)
+**Word-by-word:** प्रहृष्टमनसम् (acc. sg. m. of प्रहृष्टमनस् — cheerful-minded) · तत्र (indecl. — there) · विचरन्तम् (pres. part. acc. sg. m. of √चर् — wandering) · यथा (indecl. — as) · अमरम् (acc. sg. m. of अमर — an immortal) · तम् (acc. sg. m. of तद् — him) · माद्री (nom. sg. f. of माद्री — Mādrī) · अनुजगाम (imperfect 3 sg. of √गम् — followed) · एका (nom. sg. f. of एक — alone) · वसनम् (acc. sg. n. of वसन — garment) · बिभ्रती (pres. part. nom. sg. f. of √भृ — wearing) · शुभम् (acc. sg. n. of शुभ — lovely)
 
 > प्रहृष्टमनसं तत्र विचरन्तं यथाऽमरम्। तं माद्रयनुजगामैका वसनं बिभ्रती शुभम् ॥ १८ ॥
 
@@ -224,7 +224,7 @@ Gladdened mind there wandering immortal like as, him Mādrī alone followed afte
 
 **What happens:** samīkṣamāṇaḥ saḥ tu tāṃ vayaḥ-sthāṃ tanu-vāsasam (gazing on her in youth bloom, gossamer clad) · tasya kāmaḥ pravavṛte (his passion blazed up) · gahane agniḥ iva ud-gataḥ (like fire in dense thicket breaking out)
 
-**Word-by-word:** समीक्षमाणः स तु ताम् (gazing upon her) · वयःस्थां तनुवाससम् (in the bloom of youth, clad in gossamer raiment) · तस्य कामः प्रववृते (his passion blazed up) · गहनेऽग्निरिवोद्गतः (like a fire breaking out in a dense thicket)
+**Word-by-word:** समीक्षमाणः (pres. part. nom. sg. m. of √ईक्ष् — beholding) · सः (nom. sg. m. of तद् — he) · तु (indecl. — but) · ताम् (acc. sg. f. of तद् — her) · वयःस्थाम् (acc. sg. f. of वयःस्था — youthful) · तनुवाससम् (acc. sg. f. of तनुवासस् — thin-clad) · तस्य (gen. sg. m. of तद् — his) · कामः (nom. sg. m. of काम — desire) · प्रववृते (perfect 3 sg. of √वृत् — flared up) · गहने (loc. sg. n. of गहन — in the thicket) · अग्निः (nom. sg. m. of अग्नि — fire) · इव (indecl. — like) · उद्गतः (pp. nom. sg. m. of √गम् — risen)
 
 > प्रहृष्टमनसं तत्र विचरन्तं यथाऽमरम्। तं माद्रयनुजगामैका वसनं बिभ्रती शुभम् ॥ १८ ॥
 
@@ -232,7 +232,7 @@ Gladdened mind there wandering immortal like as, him Mādrī alone followed afte
 
 **What happens:** rahasi ekāṃ tu tāṃ dṛṣṭvā (seeing lotus-eyed lady alone in secluded spot) · rājā rajīva-locanām (king) · na śaśāka niyantuṃ tam kāmaṃ kāma-vaśī-kṛtaḥ (could not restrain passion, desire-mastered)
 
-**Word-by-word:** रहस्येकां तु तां दृष्टा (seeing that lotus-eyed lady alone in a secluded spot) · राजा राजीवलोचनाम् (the king) · न शशाक नियन्तुं तम् (could no longer restrain that passion) · कामं कामवशीकृतः (mastered by desire)
+**Word-by-word:** रहसि (loc. sg. n. of रहस् — in secret) · एकाम् (acc. sg. f. of एक — alone) · तु (indecl. — but) · ताम् (acc. sg. f. of तद् — her) · दृष्ट्वा (gerund of √दृश् — having seen) · राजा (nom. sg. m. of राजन् — king) · राजीवलोचनाम् (acc. sg. f. of राजीवलोचना — lotus-eyed) · न (indecl. — not) · शशाक (perfect 3 sg. of √शक् — was able) · नियन्तुम् (infinitive of √यम् — to restrain) · तम् (acc. sg. m. of तद् — that) · कामम् (acc. sg. m. of काम — desire) · कामवशीकृतः (pp. nom. sg. m. of कामवशीकृत — overcome by desire)
 
 **Imagery, sound & craft:** Yathā amaram (18, like an immortal) — the cursed king godlike-gladdened on the fatal walk; tanu-vāsas (19, gossamer-clad) — thinness of garment as thinness of restraint; gahane agniḥ (19, fire in thicket) — kāma as wildfire in dry season.
 

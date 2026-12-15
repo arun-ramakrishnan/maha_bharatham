@@ -44,7 +44,7 @@ The tale opens at Gaṅgādvāra with the sage's vow (1.180.1), broken in a sing
 
 **What happens:** The kaumāra-brahmacarya (celibacy from boyhood) yields after long restraint; the seed falls and is preserved in a droṇa (wooden vessel) — the name to be.
 
-**Word-by-word:** तस्याम् (loc. sg. f. of तद् — upon her) · संसक्तमनसः (nom. sg. m. — with mind fixed: संसक्त + मनस्) · कौमारब्रह्मचारिणः (gen. sg. m. — of one practicing celibacy from boyhood: कौमार + ब्रह्मचारिन्) · चिरस्य (gen. sg. m. — after a long time) · रेतः (nom. sg. n. — seed) · चस्कन्द (perf. 3 sg. of √स्कन्द् — fell forth) · तत् (acc. sg. n. of तद् — it) · ऋषिः (printed ऋषि; nom. sg. m. — the sage) · द्रोणे (loc. sg. m. — in the wooden vessel) · आदधे (perf. 3 sg. middle of आ + √धा — placed)
+**Word-by-word:** तस्याम् (loc. sg. f. of तद् — upon her) · संसक्तमनसः (gen. sg. m. — with mind fixed: संसक्त + मनस्) · कौमारब्रह्मचारिणः (gen. sg. m. — of one practicing celibacy from boyhood: कौमार + ब्रह्मचारिन्) · चिरस्य (gen. sg. m. — after a long time) · रेतः (nom. sg. n. — seed) · चस्कन्द (perf. 3 sg. of √स्कन्द् — fell forth) · तत् (acc. sg. n. of तद् — it) · ऋषिः (printed ऋषि; nom. sg. m. — the sage) · द्रोणे (loc. sg. m. — in the wooden vessel) · आदधे (perf. 3 sg. middle of आ + √धा — placed)
 
 **Imagery, sound & craft:** the block's fourth involuntary birth begins not with fire or altar but with wind and water — a vessel of wood against the arc's vessels of metal and flame; the child is named by the container that caught him.
 **The human moment:** a lifetime of discipline undone in one riverside instant, and the sage's solution is not shame but preservation.

@@ -31,7 +31,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** Kṛṣṇa is the mover at 1.241.61: “afterward I shall learn all your”, which puts joy news on the table.
 
-**Word-by-word:** कृष्णायापि (kṛṣṇāy—Kṛṣṇā + āpi—an ally) · तथा (so / thus) · भ्रे (in comp. for भ्रू) · प्रहर्षं (pra—forth- + harṣaṃ—joy) · कारयामि (uncertain) · ते (they / your) · पश्चाज्जानामि (uncertain) · ते (they / your) · वार्तां (vār—stagnant water + tāṃ—her / that) · मा (do not / may not) · शोकं (grief) · कुरु (Kuru) · भामिनि (O passionate lady)
+**Word-by-word:** कृष्णाय (dat. sg. m. of कृष्ण — for Kṛṣṇa) · अपि (indecl. — as well) · तथा (indecl. — so) · भद्रे (printed भ्रे, read भद्रे; voc. sg. f. of भद्रा — O Bhadrā) · प्रहर्षं (acc. sg. m. of प्रहर्ष — great joy) · कारयामि (pres. 1 sg. of √कृ (caus.) — I shall bring about) · ते (gen. sg. of त्वद् — your) · पश्चात् (indecl. — afterward) · जानामि (pres. 1 sg. of √ज्ञा — I shall learn) · ते (gen. sg. of त्वद् — your) · वार्तां (acc. sg. f. of वार्ता — all your news) · मा (indecl. — do not) · शोकं (acc. sg. m. of शोक — grieve) · कुरु (imper. 2 sg. of √कृ — do) · भामिनि (voc. sg. f. of भामिनी — O lovely one)
 
 **Imagery, sound & craft:** The picture hangs on joy and news, set down in “afterward I shall learn all your”.
 
@@ -47,7 +47,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** 1.241.62 has Subhadrā moves mother happiness: “Having spoken thus, that mother, ever”.
 
-**Word-by-word:** एवमुक्त्वा (having said this) · तु (but / indeed) · सा (she / that) · माता (mother) · भद्रायाः (Bhadrā (Subhadrā)) · प्रियकारिणी (showing kindness to) · निवेदयामास (ni—down- + vai—indeed + dayā—compassion + mā—do not / may not + sa—he / that) · तदा (then) · भद्रामानकदुन्दुभेः (bha—aspirate of ब + drā—accord. to some in AV. xi + mā—do not / may not + naka—N. of a man + dundub—id + heḥ—O!)
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · तु (indecl. — and) · सा (nom. sg. f. of तद् — that) · माता (nom. sg. f. of मातृ — mother) · भद्रायाः (gen. sg. f. of भद्रा — Bhadrā’s) · प्रियकारिणी (nom. sg. f. of प्रियकारिणी — ever seeking happiness) · निवेदयामास (perf. 3 sg. of नि + √विद् (caus.) — reported) · तदा (indecl. — then) · भद्राम् (acc. sg. f. of भद्रा — Subhadrā’s condition) · आनकदुन्दुभेः (gen. sg. m. of आनकदुन्दुभि — to Ānakadundubhi)
 
 **Imagery, sound & craft:** Sound and surface meet in mother and happiness: “Having spoken thus, that mother, ever”.
 
@@ -63,7 +63,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** The verse opens with Subhadrā in play — “‘Bhadrā is unwell, and we have” — before attention shifts to alone private.
 
-**Word-by-word:** रहस्येकासना (rahas—a secret + ye—who (pl.) + kā—who? (f.) + sanā—in comp. for सत्) · तत्र (there) · भद्राऽस्वस्थेति (uncertain) · चाब्रवीत् (and said) · आरामे (in the garden) · तु (but / indeed) · यतिः (ascetic) · श्रीमानर्जुनश्चेति (uncertain) · नः (our / us) · श्रुतम् (hearing)
+**Word-by-word:** रहसि (indecl. — in private) · एकासना (nom. sg. f. of एकासना — seated alone) · तत्र (indecl. — with him) · भद्रा (nom. sg. f. of भद्रा — Bhadrā) · अस्वस्था (nom. sg. f. of अस्वस्था — is unwell) · इति (indecl. — thus) · च (indecl. — and) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · आरामे (loc. sg. m. of आराम — in the garden) · तु (indecl. — and) · यतिः (nom. sg. m. of यति — ascetic) · श्रीमान् (nom. sg. m. of श्रीमत् — glorious) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · च (indecl. — and) · इति (indecl. — that) · नः (gen. pl. of अस्मद् — by us) · श्रुतम् (pp. nom. sg. n. of √श्रु — we have heard)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — alone and private in “‘Bhadrā is unwell, and we have”.
 
@@ -79,7 +79,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** What moves at 1.241.64 is Kṛṣṇa with kinsmen in hand: “Let this be communicated to Akrūra”.
 
-**Word-by-word:** अक्कुराय (uncertain) · च (and) · कृष्णाय (Nom. P. °यति) · आहुकाय (N. of a king) · च (and) · सात्यकेः (uncertain) · निवेद्यतां (ni—down- + vedya—notorious + tāṃ—her / that) · महाप्राज्ञ (mahā—great + prājña—wise) · श्रोतव्यं (to be heard) · यदि (if) · बान्धवैः (by kinsmen)
+**Word-by-word:** अक्रूराय (printed अक्कुराय, read अक्रूराय; dat. sg. m. of अक्रूर — to Akrūra) · च (indecl. — and) · कृष्णाय (dat. sg. m. of कृष्ण — to Kṛṣṇa) · आहुकाय (dat. sg. m. of आहुक — to Āhuka) · च (indecl. — and) · सात्यकेः (gen. sg. m. of सात्यकि — Sātyaki) · निवेद्यतां (imper. 3 sg. pass. of नि + √विद् (caus.) — let this be communicated) · महाप्राज्ञ (voc. sg. m. of महाप्राज्ञ — O greatly wise one) · श्रोतव्यं (fut. part. nom. sg. n. of √श्रु — ought to be heard) · यदि (indecl. — if) · बान्धवैः (instr. pl. m. of बान्धव — by our kinsmen)
 
 **Imagery, sound & craft:** The concrete detail is kinsmen: “Let this be communicated to Akrūra”.
 
@@ -95,7 +95,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** “_Vaiśampāyana_ _said:_ Hearing this, Vasudeva informed” — so 1.241.65 sets Kṛṣṇa and counsel in motion.
 
-**Word-by-word:** वसुदेवस्तु (Vasudeva + tu—but/indeed) · तच्छुत्वा (having heard that) · अक्कराहुकयोस्तथा (uncertain) · निवेदयित्वा (uncertain) · कृष्णेन (Kṛṣṇa) · मन्त्रयामास (mant—in comp. for 1. मद् + rayā—quick motion + mā—do not / may not + sa—he / that) · तैस्तदा (uncertain)
+**Word-by-word:** वसुदेवः (nom. sg. m. of वसुदेव — Vasudeva) · तु (indecl. — and) · तत् (acc. sg. n. of तद् — this) · श्रुत्वा (gerund of √श्रु — hearing) · अक्रूराहुकयोः (printed अक्कराहुकयोः, read अक्रूराहुकयोः; gen. du. m. of अक्रूराहुक — Akrūra and Āhuka) · तथा (indecl. — and) · निवेदयित्वा (gerund of नि + √विद् (caus.) — informed) · कृष्णेन (instr. sg. m. of कृष्ण — with Kṛṣṇa) · मन्त्रयामास (perf. 3 sg. of √मन्त्र् (denom.) — took counsel) · तैः (instr. pl. m. of तद् — with them) · तदा (indecl. — at once)
 
 **Imagery, sound & craft:** What the eye lands on is counsel — “_Vaiśampāyana_ _said:_ Hearing this, Vasudeva informed”.
 
@@ -111,7 +111,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** Here Gada moves (duty): “Resolved on ‘this is to be”.
 
-**Word-by-word:** इदं (this) · कार्यमिदं (uncertain) · कृत्यमिदमेवेति (uncertain) · निश्चितः (N. of a river) · अक्रूरश्चोग्रसेनश्च (uncertain) · सात्यकिश्च (uncertain) · गदस्तथा (gadas—Gada + tat—that + hā—alas)
+**Word-by-word:** इदं (nom. sg. n. of इदम् — this) · कार्यम् (nom. sg. n. of कार्य — is to be done) · इदं (nom. sg. n. of इदम् — this) · कृत्यम् (nom. sg. n. of कृत्य — is the duty) · इदम् (nom. sg. n. of इदम् — this) · एव (indecl. — alone) · इति (indecl. — thus) · निश्चितः (pp. nom. sg. m. of निः + √चि — resolved) · अक्रूरः (nom. sg. m. of अक्रूर — Akrūra) · च (indecl. — and) · उग्रसेनः (nom. sg. m. of उग्रसेन — Ugrasena) · च (indecl. — and) · सात्यकिः (nom. sg. m. of सात्यकि — Sātyaki) · च (indecl. — and) · गदः (nom. sg. m. of गद — Gada) · तथा (indecl. — as well)
 
 **Imagery, sound & craft:** “Resolved on ‘this is to be”: the visible furniture of the verse is duty.
 
@@ -127,7 +127,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** 1.241.67 brings Kṛṣṇa forward on pṛthuśravas śini — “Pṛthuśravas and Kṛṣṇa, together with Śini”.
 
-**Word-by-word:** पृथुश्रवाश्च (uncertain) · कृष्णश्च (and Kṛṣṇa) · सहिताः (accompanied) · शिनिना (by Śini) · मुहुः (in comp. = मुहुर्) · रुक्मिणी (Rukmiṇī) · सत्यभामा (Satyabhāmā) · च (and) · देवकी (Devakī) · रोहिणी (uncertain) · तथा (so / thus)
+**Word-by-word:** पृथुश्रवाः (nom. sg. m. of पृथुश्रवस् — Pṛthuśravas) · च (indecl. — and) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · च (indecl. — and) · सहिताः (nom. pl. m. of सहित — together) · शिनिना (instr. sg. m. of शिनि — with Śini) · मुहुः (indecl. — repeatedly) · रुक्मिणी (nom. sg. f. of रुक्मिणी — Rukmiṇī) · सत्यभामा (nom. sg. f. of सत्यभामा — Satyabhāmā) · च (indecl. — and) · देवकी (nom. sg. f. of देवकी — Devakī) · रोहिणी (nom. sg. f. of रोहिणी — Rohiṇī) · तथा (indecl. — as well)
 
 **Imagery, sound & craft:** The picture hangs on pṛthuśravas and śini, set down in “Pṛthuśravas and Kṛṣṇa, together with Śini”.
 
@@ -143,7 +143,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** Vasudeva moves counsel (1.241.68): “joined with Vasudeva and abiding by”.
 
-**Word-by-word:** वसुदेवेन (Vasudeva) · सहिताः (accompanied) · पुरोहितमते (puro—in comp. for पुरस् + hi—for / indeed + tam—him / that + ate—beyond-) · स्थिताः (standing) · विवाहं (leading away) · मन्त्रयामासुद्धादशेऽहनि (mant—in comp. for 1. मद् + rayā—quick motion + mās—do not / may not + ud—up- + dhā—in 2. तिरो-धा॑ + daśe—ifc. for °शा + or f. a weapon) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** वसुदेवेन (instr. sg. m. of वसुदेव — with Vasudeva) · सहिताः (pp. nom. pl. m. of सहित — joined) · पुरोहितमते (loc. sg. n. of पुरोहितमत — by the counsel of the royal priest) · स्थिताः (pp. nom. pl. m. of √स्था — abiding) · विवाहं (acc. sg. m. of विवाह — the marriage) · मन्त्रयामासुः (perf. 3 pl. of √मन्त्र् (denom.) — planned) · द्वादशे (printed द्धादशे, read द्वादशे; loc. sg. m. of द्वादश — for the twelfth) · अहनि (loc. sg. n. of अहन् — day) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** Sound and surface meet in counsel: “joined with Vasudeva and abiding by”.
 
@@ -159,7 +159,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** The move at 1.241.69 is Kṛṣṇa's — “Desiring to celebrate Subhadrā’s wedding unknown”.
 
-**Word-by-word:** अज्ञातं (uncertain) · रौहिणेयस्य (Rauhiṇeya (Balarāma)) · उद्द्धवस्य (uncertain) · च (and) · भारत (Bhārata (descendant of Bharata)) · विवाहं (leading away) · तु (but / indeed) · सुभद्रायाः (of Subhadrā) · कर्तुकामो (desirous or intending to do) · गदाग्रजः (‘elder brother of Gada ’)
+**Word-by-word:** अज्ञातं (pp. nom. sg. n. of अ + √ज्ञा — unknown) · रौहिणेयस्य (gen. sg. m. of रौहिणेय — to Balarāma) · उद्धवस्य (printed उद्द्धवस्य, read उद्धवस्य; gen. sg. m. of उद्धव — and Uddhava) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata) · विवाहं (acc. sg. m. of विवाह — wedding) · तु (indecl. — and) · सुभद्रायाः (gen. sg. f. of सुभद्रा — Subhadrā’s) · कर्तुकामः (nom. sg. m. of कर्तुकाम — desiring to celebrate) · गदाग्रजः (nom. sg. m. of गदाग्रज — Kṛṣṇa the elder brother of Gada)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — brother in “Desiring to celebrate Subhadrā’s wedding unknown”.
 
@@ -175,7 +175,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** At 1.241.70, Subhadrā moves — “proclaimed a grand thirty-four-day festival in” — and the turn falls on festival worship.
 
-**Word-by-word:** महादेवस्य (‘the gr° deity’) · पूजार्थं (pūjār—honour + thaṃ—aspirate of the preceding letter) · महोत्सव (the god of love) · इति (thus) · ब्रुवन् (saying) · चतुखरिंशदहोरात्रं (uncertain) · सुभद्र्तिप्रशान्तये (uncertain)
+**Word-by-word:** महादेवस्य (gen. sg. m. of महादेव — Mahādeva’s) · पूजार्थं (acc. sg. m. of पूजार्थ — in honor of worship) · महोत्सव (acc. sg. m. of महोत्सव — grand festival) · इति (indecl. — thus) · ब्रुवन् (pres. part. nom. sg. m. of √ब्रू — proclaiming) · चतुस्त्रिंशदहोरात्रं (printed चतुखरिंशदहोरात्रं, read चतुस्त्रिंशदहोरात्रं; acc. sg. n. of चतुस्त्रिंशदहोरात्र — thirty-four-day) · सुभद्रातिप्रशान्तये (printed सुभद्र्तिप्रशान्तये, read सुभद्रातिप्रशान्तये; dat. sg. f. of सुभद्रातिप्रशान्ति — in order to relieve Subhadrā’s distress)
 
 **Imagery, sound & craft:** The concrete detail is festival and worship: “proclaimed a grand thirty-four-day festival in”.
 
@@ -191,7 +191,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** Arjuna is the mover at 1.241.71: “For the sake of Savyasācin, he”, which puts city on the table.
 
-**Word-by-word:** नगरे (city) · घोषयामास (ghoṣa—indistinct noise + yā—who / which (f.) + mā—do not / may not + sa—he / that) · हितार्थं (for the benefit) · सव्यसाचिनः (Savyasācin (Arjuna)) · इतश्चतुर्थे (itaś—ifc. gone + ca—and + tur—running a race + the—aspirate of the preceding letter) · त्वहनि (uncertain) · अन्तर्द्ीपं (the inner island) · तु (but / indeed) · गम्यताम् (accessibility)
+**Word-by-word:** नगरे (loc. sg. n. of नगर — throughout the city) · घोषयामास (perf. 3 sg. of √घुष् (caus.) — had it proclaimed) · हितार्थं (acc. sg. m. of हितार्थ — for the sake) · सव्यसाचिनः (gen. sg. m. of सव्यसाचिन् — of Savyasācin) · इतः (indecl. — from today) · चतुर्थे (loc. sg. m. of चतुर्थ — on the fourth) · तु (indecl. — and) · अहनि (loc. sg. n. of अहन् — day) · अन्तर्द्वीपं (printed अन्तर्द्ीपं, read अन्तर्द्वीपं; acc. sg. m. of अन्तर्द्वीप — for Antardvīpa) · तु (indecl. — and) · गम्यताम् (imper. 3 sg. pass. of √गम् — let all depart)
 
 **Imagery, sound & craft:** What the eye lands on is city — “For the sake of Savyasācin, he”.
 
@@ -207,7 +207,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** 1.241.72 has Yādavas set forth wives sons: “With wives, retinues, sons, and kinsmen”.
 
-**Word-by-word:** सदारैः (accompanied by a wife) · सानुयात्रैश्च (uncertain) · सपुत्रैः (sa—he / that + putraiḥ—son) · सहबान्धवैः (with relatives) · गन्तव्यं (to be gone) · सर्ववर्मैश्च (uncertain) · गन्तव्यं (to be gone) · सर्वयादवैः (sarva—all + yā—who / which (f.) + davaiḥ—fire)
+**Word-by-word:** सदारैः (instr. pl. m. of सदार — with wives) · सानुयात्रैः (instr. pl. m. of सानुयात्र — with retinues) · च (indecl. — and) · सपुत्रैः (instr. pl. m. of सपुत्र — with sons) · सहबान्धवैः (instr. pl. m. of सहबान्धव — and kinsmen) · गन्तव्यं (fut. part. nom. sg. n. of √गम् — let all set forth) · सर्ववर्णैः (printed सर्ववर्मैश्च, read सर्ववर्णैः; instr. pl. m. of सर्ववर्ण — by all men of every station) · च (indecl. — and) · गन्तव्यं (fut. part. nom. sg. n. of √गम् — let all set forth) · सर्वयादवैः (instr. pl. m. of सर्वयादव — all Yādavas)
 
 **Imagery, sound & craft:** “With wives, retinues, sons, and kinsmen”: the visible furniture of the verse is wives and sons.
 
@@ -223,7 +223,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** The verse opens with the verse in play — “then for all the Daśārhas in” — before attention shifts to instructed carried.
 
-**Word-by-word:** एवमुक्तास्तु (thus addressed + tu—but/indeed) · ते (they / your) · सर्वे (all) · तथा (so / thus) · चक्रुश्च (= °क्र॑ ‘a wheel’ + ca—and) · सर्वशः (from all sides) · ततः (then / from that) · सर्वदशार्हाणामन्तर्द्धीपे (uncertain) · च (and) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** एवम् (indecl. — thus) · उक्ताः (pp. nom. pl. m. of √वच् — instructed) · तु (indecl. — and) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. of सर्व — all) · तथा (indecl. — so) · चक्रुः (perf. 3 pl. of √कृ — carried it out) · च (indecl. — and) · सर्वशः (indecl. — in every detail) · ततः (indecl. — then) · सर्वदशार्हाणां (gen. pl. m. of सर्वदशार्ह — for all the Daśārhas) · अन्तर्द्वीपे (printed अन्तर्द्धीपे, read अन्तर्द्वीपे; loc. sg. m. of अन्तर्द्वीप — in Antardvīpa) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** The picture hangs on instructed and carried, set down in “then for all the Daśārhas in”.
 
@@ -239,7 +239,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** What moves at 1.241.74 is Kṛṣṇa with festival in hand: “a supreme festival lasted for thirty-four”.
 
-**Word-by-word:** चतुस्त्रंशदहोरात्रं (uncertain) · बभूव (was / became) · परमोत्सवः (uncertain) · कृष्णरामाहुकाक्रूरप्र्युप्रशिनिसत्यकाः (uncertain)
+**Word-by-word:** चतुस्त्रिंशदहोरात्रं (printed चतुस्त्रंशदहोरात्रं, read चतुस्त्रिंशदहोरात्रं; nom. sg. n. of चतुस्त्रिंशदहोरात्र — lasting thirty-four days and nights) · बभूव (perf. 3 sg. of √भू — lasted) · परमोत्सवः (nom. sg. m. of परमोत्सव — a supreme festival) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · रामः (nom. sg. m. of राम — Rāma) · आहुकः (nom. sg. m. of आहुक — Āhuka) · अक्रूरः (nom. sg. m. of अक्रूर — Akrūra) · प्रद्युम्नः (printed प्र्युप्र, read प्रद्युम्नः; nom. sg. m. of प्रद्युम्न — Pradyumna) · शिनिः (nom. sg. m. of शिनि — Śini) · सत्यकः (nom. sg. m. of सत्यक — and Satyaka)
 
 **Imagery, sound & craft:** Sound and surface meet in festival: “a supreme festival lasted for thirty-four”.
 
@@ -255,7 +255,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** “along with the Kukuras, Andhakas, and” — so 1.241.75 sets the Yādava chiefs and ocean brahmins in motion.
 
-**Word-by-word:** समुद्रं (ocean) · प्रयुर्ष्टाः (uncertain) · कुकुरान्धकवृष्णयः (kukurān—N. of a plant and perfume + dhaka—nom. fr. दघ् or दह् + vṛṣṇa—N. of a man + yaḥ—who / which) · युक्तयन्त्रपताकाभि्ृष्णयो (uncertain) · ब्राह्मणैः (Brahmin) · सह (with)
+**Word-by-word:** समुद्रं (acc. sg. m. of समुद्र — for the ocean) · प्रहृष्टाः (printed प्रयुर्ष्टाः, read प्रहृष्टाः; nom. pl. m. of प्र + √हृष् — joyfully) · कुकुरान्धकवृष्णयः (nom. pl. m. of कुकुरान्धकवृष्णि — the Kukuras, Andhakas, and Vṛṣṇis) · युक्तयन्त्रपताकाभिः (instr. pl. f. of युक्तयन्त्रपताका — on vessels rigged with contrivances and banners) · वृष्णयः (nom. pl. m. of वृष्णि — the Vṛṣṇis) · ब्राह्मणैः (instr. pl. m. of ब्राह्मण — with Brahmins) · सह (indecl. — along)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — ocean and brahmins in “along with the Kukuras, Andhakas, and”.
 
@@ -271,7 +271,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** Here the citizens moves (citizens ocean): “then hastily approaching him who is”.
 
-**Word-by-word:** समुद्रं (ocean) · प्रयुनौंभिः (uncertain) · सर्वे (all) · पुरनिवासिनः (pura—city + ni—down- + vās—or + inaḥ—N. of a Gandharva) · ततस्त्वरितमागत्य (tat—that + as—not- + tvari—haste + tam—him / that + āgat—= आगस् in अ॑न्-आग q.v + ya—who / which) · दाशार्हगणपूजितम् (dāśārha—Dāśārha + gaṇa—a flock + pūji—honour + tam—him / that)
+**Word-by-word:** समुद्रं (acc. sg. m. of समुद्र — upon the ocean) · प्रययुः (printed प्रयु, read प्रययुः; perf. 3 pl. of प्र + √या — sailed out) · नौभिः (instr. pl. f. of नौ — in boats) · सर्वे (nom. pl. m. of सर्व — all) · पुरनिवासिनः (nom. pl. m. of पुरनिवासिन् — the citizens) · ततः (indecl. — then) · त्वरितम् (indecl. — hastily) · आगत्य (gerund of आ + √गम् — approaching) · दाशार्हगणपूजितम् (acc. sg. m. of दाशार्हगणपूजित — him who is worshiped by the Daśārha host)
 
 **Imagery, sound & craft:** The concrete detail is citizens and ocean: “then hastily approaching him who is”.
 
@@ -287,7 +287,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** Subhadrā declares vow outright: “Subhadrā spoke to lotus-eyed Kṛṣṇa at”.
 
-**Word-by-word:** सुभद्रा (Subhadrā) · पुण्डरीकाक्षमब्रवीद्यतिशासनात् (uncertain) · कृत्यवान्द्वादशाहानि (kṛt—only ifc + yavān—the first half of a month + dvā—old nom. du. of द्व + daśā—a wick + hā—alas + ni—down-) · स्थाता (uncertain) · स (he / that) · भगवानिह (bha—aspirate of ब + gav—in Ved. comp. for गो॑ + āni—mouth + ha—indeed)
+**Word-by-word:** सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · पुण्डरीकाक्षम् (acc. sg. m. of पुण्डरीकाक्ष — lotus-eyed Kṛṣṇa) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · यतिशासनात् (abl. sg. n. of यतिशासन — at the ascetic’s prompting) · कृत्यवान् (nom. sg. m. of कृत्यवत् — has a vow to fulfill) · द्वादश (indecl. — twelve) · अहानि (acc. pl. n. of अहन् — days) · स्थाता (nom. sg. m. of स्थातृ — will remain) · सः (nom. sg. m. of तद् — that) · भगवान् (nom. sg. m. of भगवत् — revered sage) · इह (indecl. — here)
 
 **Imagery, sound & craft:** What the eye lands on is vow — “Subhadrā spoke to lotus-eyed Kṛṣṇa at”.
 
@@ -303,7 +303,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** Hṛṣīkeśa speaks, and attendance is the burden: “While he stays here, who shall”.
 
-**Word-by-word:** तिष्ठतस्तस्य (tiṣṭhat—stand! + as—not- + tasya—of him / its) · कः (who? / what?) · कुर्यादुपस्थानविधिं (uncertain) · सदा (always) · तमुवाच (tam—him / that + uvāca—said) · हषीकेशः (uncertain) · कस्त्वदन्यो (uncertain) · विशेषतः (especially)
+**Word-by-word:** तिष्ठतः (pres. part. gen. sg. m. of √स्था — while he stays) · तस्य (gen. sg. m. of तद् — his) · कः (nom. sg. m. of किम् — who) · कुर्यात् (opt. 3 sg. of √कृ — shall perform) · उपस्थानविधिं (acc. sg. m. of उपस्थानविधि — the rite of attendance) · सदा (indecl. — constantly) · तम् (acc. sg. m. of तद् — to her) · उवाच (perf. 3 sg. of √वच् — replied) · हृषीकेशः (printed हषीकेशः, read हृषीकेशः; nom. sg. m. of हृषीकेश — Hṛṣīkeśa) · कः (nom. sg. m. of किम् — who) · त्वत् (abl. sg. of त्वद् — besides you) · अन्यः (nom. sg. m. of अन्य — else) · विशेषतः (indecl. — indeed)
 
 **Imagery, sound & craft:** “While he stays here, who shall”: the visible furniture of the verse is attendance.
 
@@ -319,7 +319,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** The move at 1.241.79 is Hṛṣīkeśa's — “is fit to attend upon that”.
 
-**Word-by-word:** तमृषि (tam—him / that + ṛṣi—seer) · प्रत्युपस्थातुमितो (uncertain) · नाहति (does not say) · माधवि (Mādhavī) · त्वमेवास्मन्मतेनाद्य (tvam—you + evā—even / just + sman—indeed (past marker) + mate—thought + nādya—= prec. mfn) · महर्षर्वशवर्तिनी (uncertain)
+**Word-by-word:** तम् (acc. sg. m. of तद् — upon that) · ऋषिं (acc. sg. m. of ऋषि — sage) · प्रत्युपस्थातुम् (infinitive of प्रति + उप + √स्था — is fit to attend) · इतः (indecl. — here) · न (indecl. — not) · अर्हति (printed नाहति, read नार्हति; pres. 3 sg. of √अर्ह् — is fit) · माधवि (voc. sg. f. of माधवी — O Mādhavī) · त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — indeed) · अस्मन्मतेन (instr. sg. n. of अस्मन्मत — by our express consent) · अद्य (indecl. — today) · महर्षेः (gen. sg. m. of महर्षि — of the great sage) · वशवर्तिनी (printed महर्षर्वशवर्तिनी, read महर्षेर्वशवर्तिनी; nom. sg. f. of वशवर्तिनी — remain devoted)
 
 **Imagery, sound & craft:** The picture hangs on consent, set down in “is fit to attend upon that”.
 
@@ -335,7 +335,7 @@ The range opens at 1.241.61 with Kṛṣṇa — and Kṛṣṇa as well, O Bhad
 
 **What happens:** At 1.241.80, Hṛṣīkeśa moves — “and perform every duty with an” — and the turn falls on duty eye.
 
-**Word-by-word:** कुरु (Kuru) · सर्वाणि (all (n. pl.)) · कार्याणि (uncertain) · कीर्ति (good report) · धर्ममवेक्ष्य (dhar—aspirate of the preceding letter + mamav—my + ekṣya—p. having looked at) · च (and) · तस्य (of him / its) · चातिथिमुख्यस्य (ca—and + tithi—fire + mukhyasya—N. of the residence of Varuṇa) · सर्वेषां (of all) · च (and) · तपस्विनाम् (tapas—austerity + vin—in comp. for 3. विष् + ām—toward-)
+**Word-by-word:** कुरु (imper. 2 sg. of √कृ — perform) · सर्वाणि (acc. pl. n. of सर्व — every) · कार्याणि (acc. pl. n. of कार्य — duty) · कीर्ति (acc. sg. f. of कीर्ति — fame) · धर्मम् (acc. sg. m. of धर्म — dharma) · अवेक्ष्य (gerund of अव + √ईक्ष् — with an eye to) · च (indecl. — and) · तस्य (gen. sg. m. of तद् — for that) · च (indecl. — and) · अतिथिमुख्यस्य (gen. sg. m. of अतिथिमुख्य — foremost of guests) · सर्वेषां (gen. pl. m. of सर्व — for all) · च (indecl. — and) · तपस्विनाम् (gen. pl. m. of तपस्विन् — ascetics)
 
 **Imagery, sound & craft:** Sound and surface meet in duty and eye: “and perform every duty with an”.
 

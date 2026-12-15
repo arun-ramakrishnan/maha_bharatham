@@ -22,7 +22,7 @@ While they lay sleeping there, a Rākṣasa named Hiḍimba was perched in a ś�
 
 **What happens:** Vaiśampāyana said while they lay sleeping there a Rākṣasa named Hiḍimba was perched in a śāla tree not far from that stretch of forest
 
-**Word-by-word:** तत्र तेषु शयानेषु (while they lay sleeping there) · हिडिम्बो नाम राक्षसः (a Rākṣasa named Hiḍimba) · अविदूरे वनात्तस्मात् (not far from that stretch of forest) · शालवृक्षं समाश्रितः (was perched in a śāla tree)
+**Word-by-word:** तत्र (indecl. — there) · तेषु (loc. pl. m. of तद् — those) · शयानेषु (pres. part. loc. pl. m. of √शी — lying asleep) · हिडिम्बः (nom. sg. m. — Hiḍimba) · नाम (indecl. — by name) · राक्षसः (nom. sg. m. of राक्षस — a Rākṣasa) · अविदूरे (indecl. — not far) · वनात् (abl. sg. n. of वन — from the forest) · तस्मात् (abl. sg. n. of तद् — that) · शालवृक्षम् (acc. sg. m. — a śāla tree) · समाश्रितः (pp. nom. sg. m. of सम् + आ + √श्रि — perched upon)
 
 > क्रूरो मानुषमांसादो महावीर्यपराक्रमः। प्रावृद्वलधरस्यामः पिङ्गाक्षो दारुणाकृतिः ॥ २ ॥
 
@@ -30,7 +30,7 @@ While they lay sleeping there, a Rākṣasa named Hiḍimba was perched in a ś�
 
 **What happens:** cruel a devourer of human flesh of immense prowess and valor dark as a monsoon raincloud tawny-eyed and dreadful in form
 
-**Word-by-word:** क्रूरो (cruel) · मानुषमांसादो (devourer of human flesh) · महावीर्यपराक्रमः (of immense prowess and valor) · प्रावृद्वलधरस्यामः (dark as a monsoon raincloud) · पिङ्गाक्षो (tawny-eyed) · दारुणाकृतिः (dreadful in form)
+**Word-by-word:** क्रूरः (nom. sg. m. — cruel) · मानुषमांसादः (nom. sg. m. — a man-flesh eater) · महावीर्यपराक्रमः (nom. sg. m. — of great vigor and valor) · प्रावृद्वलधरश्यामः (nom. sg. m. — dark as a rainy-season cloud) · पिङ्गाक्षः (nom. sg. m. — tawny-eyed) · दारुणाकृतिः (nom. sg. m. — terrible in form)
 
 > दष्ट्राकरालवदनः करालो भीमदर्शनः। लम्बस्फिग्लम्बजठरो रक्तस्मश्रुशिरोरुहः ॥ ३ ॥
 
@@ -38,7 +38,7 @@ While they lay sleeping there, a Rākṣasa named Hiḍimba was perched in a ś�
 
 **What happens:** with a face made hideous by protruding fangs grim and terrifying to behold with drooping buttocks a pendulous belly and red beard and hair
 
-**Word-by-word:** दष्ट्राकरालवदनः (face hideous with protruding fangs) · करालो भीमदर्शनः (grim and terrifying to behold) · लम्बस्फिग्लम्बजठरो (drooping buttocks, pendulous belly) · रक्तस्मश्रुशिरोरुहः (red beard and hair)
+**Word-by-word:** दष्ट्राकरालवदनः (nom. sg. m. — with fanged, dreadful face) · करालः (nom. sg. m. — dreadful) · भीमदर्शनः (nom. sg. m. — frightful to behold) · लम्बस्फिग्लम्बजठरः (nom. sg. m. — with long buttocks and long belly) · रक्तस्मश्रुशिरोरुहः (nom. sg. m. — with red moustache and hair)
 
 > महावृक्षगलस्कन्धः शङ्कुकरणों विभीषणः। यद्दच्छया तानपश्यत्पाण्डुपुत्रान्महारथान् ॥ ४ ॥
 
@@ -46,7 +46,7 @@ While they lay sleeping there, a Rākṣasa named Hiḍimba was perched in a ś�
 
 **What happens:** his neck and shoulders thick as great tree trunks spike-eared and frightful by chance he espied those mighty-charioted sons of Pāṇḍu
 
-**Word-by-word:** महावृक्षगलस्कन्धः (neck and shoulders thick as great tree trunks) · शङ्कुकरणों (spike-eared) · विभीषणः (frightful) · यद्दच्छया (by chance) · तानपश्यत्पाण्डुपुत्रान्महारथान् (he espied those mighty-charioted sons of Pāṇḍu)
+**Word-by-word:** महावृक्षगलस्कन्धः (nom. sg. m. — his neck and shoulders like a great tree) · शङ्कुकरणः (printed शङ्कुकरणों, read शङ्कुकरणः; nom. sg. m. — with spike-like ears) · विभीषणः (nom. sg. m. — terrifying) · यदृच्छया (printed यद्दच्छया, read यदृच्छया; indecl. — by chance) · तान् (acc. pl. m. of तद् — them) · अपश्यत् (imperfect 3 sg. of √दृश् — saw) · पाण्डुपुत्रान् (acc. pl. m. — the sons of Pāṇḍu) · महारथान् (acc. pl. m. — great chariot-warriors)
 
 > विरूपरूपः पिङ्गाक्षः करालो घोरदर्शनः। पिशितेप्सुः क्षुधार्तोऽथ जघ्रे गन्धं यदृच्छया ॥ ५ ॥
 
@@ -54,7 +54,7 @@ While they lay sleeping there, a Rākṣasa named Hiḍimba was perched in a ś�
 
 **What happens:** deformed of body yellow-eyed fierce and ghastly of aspect craving flesh and tormented by hunger he caught their scent by chance
 
-**Word-by-word:** विरूपरूपः (deformed of body) · पिङ्गाक्षः (yellow-eyed) · करालो घोरदर्शनः (fierce and ghastly of aspect) · पिशितेप्सुः (craving flesh) · क्षुधार्तोऽथ (tormented by hunger) · जघ्रे गन्धं यदृच्छया (caught their scent by chance)
+**Word-by-word:** विरूपरूपः (nom. sg. m. — ugly-formed) · पिङ्गाक्षः (nom. sg. m. — tawny-eyed) · करालः (nom. sg. m. — dreadful) · घोरदर्शनः (nom. sg. m. — horrible to see) · पिशितेप्सुः (nom. sg. m. — desiring flesh) · क्षुधार्तः (pp. nom. sg. m. — afflicted by hunger) · अथ (indecl. — then) · जघ्रे (perf. 3 sg. ātmanepada of √घ्रा — smelled) · गन्धम् (acc. sg. m. of गन्ध — the scent) · यदृच्छया (indecl. — by chance)
 
 **Imagery, sound & craft:** prāvṛd-valadhara-śyāmaḥ (2, monsoon-raincloud dark) — the Rākṣasa's first simile; mahā-vṛkṣa-gala-skandhaḥ (4, tree-trunk neck and shoulders) — a body read as forest timber.
 
@@ -72,7 +72,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** raising his fingers to scratch his head shaking his coarse matted locks and yawning with his cavernous mouth he looked at them again and again
 
-**Word-by-word:** ऊर्ध्वाङ्गुलिः (raising his fingers) · स कण्ड्य (to scratch) · धुन्व्रक्षाञ्शिरोरुहान् (shaking his coarse, matted locks) · जूम्भमाणो महावक्त्रः (yawning with his cavernous mouth) · पुनःपुनरवेक्ष्य च (he looked at them again and again)
+**Word-by-word:** ऊर्ध्वाङ्गुलिः (nom. sg. m. — with fingers raised) · कण्ड्यन् (printed कण्ड्यन्धुन्व्रक्षान्, read कण्ड्यन्; pres. part. nom. sg. m. of √कण्डू — scratching) · धुन्वन् (pres. part. nom. sg. m. of √धू — shaking) · व्रक्षान् (acc. pl. m. — the trees) · जृम्भमाणः (printed जूम्भमाणो, read जृम्भमाणः; pres. part. nom. sg. m. ātmanepada of √जृम्भ् — yawning) · महावक्त्रः (nom. sg. m. — great-mouthed) · पुनःपुनः (indecl. — again and again) · अवेक्ष्य (gerund of अव + √ईक्ष् — having looked around)
 
 > हृष्टो मानुषमांसस्य महाकायो महाबलः। आघ्राय मानुषं गन्धं भगिनीमिदमब्रवीत् ॥ ७ ॥
 
@@ -80,7 +80,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** delighted at the prospect of human flesh that huge-bodied mighty Rākṣasa inhaled the human scent and spoke to his sister
 
-**Word-by-word:** हृष्टो मानुषमांसस्य (delighted at the prospect of human flesh) · महाकायो महाबलः (huge-bodied, mighty) · आघ्राय मानुषं गन्धं (inhaled the human scent) · भगिनीमिदमब्रवीत् (spoke to his sister)
+**Word-by-word:** हृष्टः (pp. nom. sg. m. of √हृष् — delighted) · मानुषमांसस्य (gen. sg. n. — of human flesh) · महाकायः (nom. sg. m. — huge-bodied) · महाबलः (nom. sg. m. — mighty) · आघ्राय (gerund of आ + √घ्रा — having smelt) · मानुषम् (acc. sg. m. — human) · गन्धम् (acc. sg. m. of गन्ध — scent) · भगिनीम् (acc. sg. f. of भगिनी — his sister) · इदम् (acc. sg. n. of इदम् — this) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 > उपपन्नं चिरस्याद्य भक्ष्यं मम मनःप्रियम्। जिघ्रतः प्रसुता स्नेहाज्जिह्वा पर्येति मे मुखात् ॥ ८ ॥
 
@@ -88,7 +88,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** after a long time a meal dear to my heart has come my way today as I sniff it my mouth waters with grease and my tongue darts all around my lips
 
-**Word-by-word:** उपपन्नं चिरस्याद्य (after a long time, today) · भक्ष्यं मम मनःप्रियम् (a meal dear to my heart) · जिघ्रतः प्रसुता स्नेहात् (as I sniff it, my mouth waters with grease) · जिह्वा पर्येति मे मुखात् (my tongue darts all around my lips)
+**Word-by-word:** उपपन्नम् (pp. acc. sg. n. of उप + √पद् — come about, obtained) · चिरस्य (gen. sg. m. — after long time) · अद्य (indecl. — today) · भक्ष्यम् (nom. sg. n. of भक्ष्य — food) · मम (gen. sg. of अस्मद् — my) · मनःप्रियम् (acc. sg. n. — pleasing to the mind) · जिघ्रतः (pres. part. gen. sg. m. of √घ्रा — of me smelling) · प्रस्रुता (printed प्रसुता, read प्रस्रुता; pp. nom. sg. f. of प्र + √स्रु — streaming) · स्नेहात् (abl. sg. m. of स्नेह — from moisture) · जिह्वा (nom. sg. f. of जिह्वा — the tongue) · पर्येति (pres. 3 sg. of परि + √इ — soaks around, wets) · मे (gen. sg. of अस्मद् — my) · मुखात् (abl. sg. n. of मुख — from the mouth)
 
 > अष्टौ दंष्ट्राः सुतीक्ष्णाग्राश्चिरस्यापातदुःसहाः। देहेषु मञ्जयिष्यामि स्रिग्धेषु पिशितेषु च ॥ ९ ॥
 
@@ -96,7 +96,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** these eight sharp-tipped fangs of mine unbearable in their strike I shall sink at last into tender bodies and succulent flesh
 
-**Word-by-word:** अष्टौ दंष्ट्राः (these eight fangs) · सुतीक्ष्णाग्राः (sharp-tipped) · चिरस्यापातदुःसहाः (unbearable in their strike, at last) · देहेषु मञ्जयिष्यामि (I shall sink into bodies) · स्रिग्धेषु पिशितेषु च (tender and succulent flesh)
+**Word-by-word:** अष्टौ (nom. pl. f. of अष्टन् — eight) · दंष्ट्राः (nom. pl. f. of दंष्ट्रा — fangs) · सुतीक्ष्णाग्राः (nom. pl. f. — sharp-pointed) · चिरस्य (gen. sg. m. — after long time) · आपातदुःसहाः (nom. pl. f. — hard to endure in attack) · देहेषु (loc. pl. m. of देह — in bodies) · मञ्जयिष्यामि (fut. 1 sg. causative of √मज्ज् — I shall plunge) · स्निग्धेषु (printed स्रिग्धेषु, read स्निग्धेषु; loc. pl. n. — juicy) · पिशितेषु (loc. pl. n. of पिशित — in fleshes) · च (indecl. — and)
 
 > आक्रम्य मानुषं कण्ठमाच्छिद्य धमनीमपि। उष्णं नवं प्रपास्यामि फेनिलं रुधिरं बहु ॥ १० ॥
 
@@ -104,7 +104,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** seizing a human throat and ripping open the artery I shall drink deep of warm fresh frothy blood in abundance
 
-**Word-by-word:** आक्रम्य मानुषं कण्ठम् (seizing a human throat) · आच्छिद्य धमनीमपि (ripping open the artery) · उष्णं नवं (warm, fresh) · प्रपास्यामि (I shall drink deep) · फेनिलं रुधिरं बहु (frothy blood in abundance)
+**Word-by-word:** आक्रम्य (gerund of आ + √क्रम् — having seized) · मानुषम् (acc. sg. m. — a human) · कण्ठम् (acc. sg. m. of कण्ठ — throat) · आच्छिद्य (gerund of आ + √छिद् — having severed) · धमनीम् (acc. sg. f. of धमनी — the artery) · अपि (indecl. — also) · उष्णम् (acc. sg. n. — hot) · नवम् (acc. sg. n. of नव — fresh) · प्रपास्यामि (fut. 1 sg. of प्र + √पा — I shall drink) · फेनिलम् (acc. sg. n. — foaming) · रुधिरम् (acc. sg. n. of रुधिर — blood) · बहु (acc. sg. n. — much)
 
 **Imagery, sound & craft:** aṣṭau daṃṣṭrāḥ sutīkṣṇāgrāḥ (9, eight sharp fangs) — the enumeration of appetite; uṣṇaṃ navaṃ... phenilaṃ rudhiraṃ (10, warm fresh frothy blood) — the feast's sensory register.
 
@@ -122,7 +122,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** go and find out who these people are lying asleep in the forest a powerful human scent delights my nostrils
 
-**Word-by-word:** गच्छ जानीहि (go and find out) · के त्वेते शेरते वनमाश्रिताः (who these people are lying asleep in the forest) · मानुषो बलवान्गन्धो (a powerful human scent) · प्राणं तर्पयतीव मे (delights my nostrils)
+**Word-by-word:** गच्छ (imper. 2 sg. of √गम् — go) · जानीहि (imper. 2 sg. of √ज्ञा — find out) · के (nom. pl. m. of किम् — who) · एते (printed त्वेते, read एते; nom. pl. m. of एतद् — these) · शेरते (pres. 3 pl. of √शी — lie asleep) · वनम् (acc. sg. n. of वन — in the forest) · आश्रिताः (pp. nom. pl. m. of आ + √श्रि — resorting to) · मानुषः (nom. sg. m. — a human) · बलवान् (nom. sg. m. — powerful) · गन्धः (nom. sg. m. of गन्ध — scent) · प्राणम् (acc. sg. m. of प्राण — the breath) · तर्पयति (pres. 3 sg. causative of √तृप् — delights) · इव (indecl. — as it were) · मे (gen. sg. of अस्मद् — my)
 
 > हत्वैतान्मानुषान्सर्वानानयस्व ममान्तिकम्। अस्मद्धिषयसुप्तेभ्यो नैतेभ्यो भयमस्ति ते ॥ १२ ॥
 
@@ -130,7 +130,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** kill all these humans and bring them straight to me you have nothing to fear from them asleep as they are in our domain
 
-**Word-by-word:** हत्वैतान्मानुषान्सर्वान् (kill all these humans) · आनयस्व ममान्तिकम् (bring them straight to me) · अस्मद्धिषयसुप्तेभ्यः (asleep as they are in our domain) · नैतेभ्यो भयमस्ति ते (you have nothing to fear from them)
+**Word-by-word:** हत्वा (gerund of √हन् — having slain) · एतान् (acc. pl. m. of एतद् — these) · मानुषान् (acc. pl. m. — humans) · सर्वान् (acc. pl. m. of सर्व — all) · आनयस्व (imper. 2 sg. causative of आ + √नी — bring) · मम (gen. sg. of अस्मद् — my) · अन्तिकम् (acc. sg. n. of अन्तिक — presence) · अस्मद्विषयसुप्तेभ्यः (printed अस्मद्धिषयसुप्तेभ्यो, read अस्मद्विषयसुप्तेभ्यः; dat. pl. m. — from those asleep in our domain) · न (indecl. — no) · एतेभ्यः (dat. pl. of एतद् — from these) · भयम् (nom. sg. n. of भय — fear) · अस्ति (pres. 3 sg. of √अस् — is) · ते (dat. sg. of त्वद् — for you)
 
 > एषामुत्कृत्य मांसानि मानुषाणां यथेष्टतः। भक्षयिष्याव सहितौ कुरु पूर्णं वचो मम ॥ १३ ॥
 
@@ -138,7 +138,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** carving up the flesh of these mortals to our heart's content we two shall feast together carry out my bidding completely
 
-**Word-by-word:** एषामुत्कृत्य मांसानि (carving up the flesh of these mortals) · मानुषाणां यथेष्टतः (to our heart's content) · भक्षयिष्याव सहितौ (we two shall feast together) · कुरु पूर्णं वचो मम (carry out my bidding completely)
+**Word-by-word:** एषाम् (gen. pl. of एतद् — of these) · उत्कृत्य (gerund of उत् + √कृत् — having carved up) · मांसानि (acc. pl. n. of मांस — the flesh) · मानुषाणाम् (gen. pl. m. — of humans) · यथेष्टतः (indecl. — to our heart's content) · भक्षयिष्यावहे (fut. 1 du. ātmanepada of √भक्ष् — we two shall feast) · सहितौ (nom. du. m. — together) · कुरु (imper. 2 sg. of √कृ — fulfil) · पूर्णम् (acc. sg. n. — complete) · वचः (acc. sg. n. of वचस् — bidding) · मम (gen. sg. of अस्मद् — my)
 
 > भक्षयित्वा च मांसानि मानुषाणां प्रकामतः। नृत्याव सहितावावां दत्ततालावनेकशः ॥ १४ ॥
 
@@ -146,7 +146,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** and after devouring human flesh to our full desire we shall dance together again and again clapping out the beat
 
-**Word-by-word:** भक्षयित्वा च मांसानि (after devouring flesh) · मानुषाणां प्रकामतः (to our full desire) · नृत्याव सहितावावां (we shall dance together) · दत्ततालावनेकशः (clapping out the beat, again and again)
+**Word-by-word:** भक्षयित्वा (gerund causative of √भक्ष् — after devouring) · च (indecl. — and) · मांसानि (acc. pl. n. of मांस — flesh) · मानुषाणाम् (gen. pl. m. — of humans) · प्रकामतः (indecl. — to our full desire) · नृत्याव (fut. 1 du. of √नृत् — we two shall dance) · सहितौ (nom. du. m. — together) · आवाम् (nom. du. of अस्मद् — we two) · दत्ततालौ (nom. du. m. — having clapped the beat) · अनेकशः (indecl. — again and again)
 
 > गच्छ जानीहि के त्वेते शेरते वनमाश्रिताः। मानुषो बलवान्गन्धो प्राणं तर्पयतीव मे ॥ १५ ॥
 
@@ -154,7 +154,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** Vaiśampāyana said addressed thus by Hiḍimba in that great forest the Rākṣasī Hiḍimbā understood her brother's words and hurried off at once
 
-**Word-by-word:** गच्छ जानीहि (understood and hurried off) · के त्वेते शेरते वनमाश्रिताः (addressed thus by Hiḍimba in that great forest) · मानुषो बलवान्गन्धो (the Rākṣasī Hiḍimbā) · प्राणं तर्पयतीव मे (understood her brother's words)
+**Word-by-word:** (repeated blockquote of 1.164.11; no store Sanskrit for the Translation verse — none invented)
 
 **Imagery, sound & craft:** nṛtyāva sahitāv āvāṃ dattatālāv anekaśaḥ (14, dancing and clapping) — appetite as festivity; the brother's command is total and cheerful.
 
@@ -172,7 +172,7 @@ Leaping from tree to tree toward the Pāṇḍavas, she reached the spot in the 
 
 **What happens:** leaping from tree to tree toward the Pāṇḍavas she reached the spot in the forest where the sons of Pāṇḍu lay asleep
 
-**Word-by-word:** आप्नुत्याप्रुत्य च तरून् (leaping from tree to tree) · अगच्छत्पाण्डवान्प्रति (toward the Pāṇḍavas) · जगाम तत्र यत्र स्म (she reached the spot where) · शेरते पाण्डवा वने (the sons of Pāṇḍu lay asleep in the forest)
+**Word-by-word:** आप्लुत्य (printed आप्नुत्य, read आप्लुत्य; gerund of आ + √प्लु — having leaped) · आप्लुत्य (printed आप्रुत्य, read आप्लुत्य; gerund of आ + √प्लु — having leaped on) · च (indecl. — and) · तरून् (acc. pl. m. of तरु — from tree to tree) · अगच्छत् (imperfect 3 sg. of √गम् — proceeded) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · प्रति (indecl. — toward) · जगाम (perf. 3 sg. of √गम् — reached) · तत्र (indecl. — there) · यत्र (indecl. — where) · स्म (indecl. — were) · शेरते (pres. 3 pl. of √शी — lay asleep) · पाण्डवाः (nom. pl. m. — the sons of Pāṇḍu) · वने (loc. sg. n. of वन — in the forest)
 
 > ददर्श तत्र सा गत्वा पाण्डवान्पृथया सह। शयानान्भीमसेनं च जाग्रतं त्वपराजितम् ॥ १७ ॥
 
@@ -180,7 +180,7 @@ Leaping from tree to tree toward the Pāṇḍavas, she reached the spot in the 
 
 **What happens:** arriving there she saw the Pāṇḍavas lying asleep together with Pṛthā and unconquerable Bhīmasena keeping watch awake
 
-**Word-by-word:** ददर्श तत्र सा गत्वा (arriving there, she saw) · पाण्डवान्पृथया सह (the Pāṇḍavas lying asleep together with Pṛthā) · शयानान् (lying asleep) · भीमसेनं च जाग्रतं (and Bhīmasena keeping watch awake) · त्वपराजितम् (unconquerable)
+**Word-by-word:** ददर्श (perf. 3 sg. of √दृश् — saw) · तत्र (indecl. — there) · सा (nom. sg. f. of तद् — she) · गत्वा (gerund of √गम् — having arrived) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · पृथया (instr. sg. f. — with Pṛthā) · सह (indecl. — together) · शयानान् (pp. acc. pl. m. of √शी — lying asleep) · भीमसेनम् (acc. sg. m. — Bhīmasena) · च (indecl. — and) · जाग्रतम् (acc. sg. m. — awake, keeping watch) · तु (indecl. — but) · अपरजितम् (printed त्वपराजितम्, read अपरजितम्; acc. sg. m. — unconquerable)
 
 > उपास्यमानान्भीमेन रूपयौवनशालिनः। सुकुमारांश्च पार्थान्सा व्यायामेन च कर्शितान् ॥ १८ ॥
 
@@ -188,7 +188,7 @@ Leaping from tree to tree toward the Pāṇḍavas, she reached the spot in the 
 
 **What happens:** she beheld the sons of Pṛthā endowed with beauty and youth delicate yet worn down by exertion attended upon by Bhīma
 
-**Word-by-word:** उपास्यमानान्भीमेन (attended upon by Bhīma) · रूपयौवनशालिनः (endowed with beauty and youth) · सुकुमारांश्च पार्थान् (the delicate sons of Pṛthā) · सा व्यायामेन च कर्शितान् (worn down by exertion)
+**Word-by-word:** उपास्यमानान् (pres. part. acc. pl. m. causative of उप + √आस् — attended upon) · भीमेन (instr. sg. m. — by Bhīma) · रूपयौवनशालिनः (acc. pl. m. — endowed with beauty and youth) · सुकुमारान् (acc. pl. m. — delicate) · च (indecl. — and) · पार्थान् (acc. pl. m. — the sons of Pṛthā) · सा (nom. sg. f. of तद् — she) · व्यायामेन (instr. sg. m. of व्यायाम — by exertion) · च (indecl. — and) · कर्शितान् (pp. acc. pl. m. causative of √कृश् — worn down)
 
 > (No Devanāgarī blockquote: the store cell for 1.164.19 carries SK: None — quoted from English only; disclosed in the Pipeline Note.)
 
@@ -196,7 +196,7 @@ Leaping from tree to tree toward the Pāṇḍavas, she reached the spot in the 
 
 **What happens:** plunged in hardship along with their eldest brother though fierce crushers of foes and fierce though she was she gazed upon that handsome prince
 
-**Word-by-word:** (English-only verse; no store Sanskrit cell.)
+**Word-by-word:** (English-only verse; no store Sanskrit cell — no per-word Devanāgarī gloss possible, and none is invented.)
 
 > दृष्ट्रैव भीमसेनं सा सालस्कन्धमिवोद्यतम्। राक्षसी कामयामास रूपेणाप्रतिमं भुवि ॥ २० ॥
 
@@ -204,7 +204,7 @@ Leaping from tree to tree toward the Pāṇḍavas, she reached the spot in the 
 
 **What happens:** the very instant she beheld Bhīmasena tall and stalwart like a towering śāla trunk peerless in beauty upon earth the Rākṣasī desired him
 
-**Word-by-word:** दृष्ट्रैव (the very instant) · भीमसेनं सा (she beheld Bhīmasena) · सालस्कन्धमिवोद्यतम् (tall and stalwart like a towering śāla trunk) · राक्षसी कामयामास (the Rākṣasī desired him) · रूपेणाप्रतिमं भुवि (peerless in beauty upon earth)
+**Word-by-word:** दृष्ट्वा (printed दृष्ट्रैव, read दृष्ट्वा; gerund of √दृश् — having beheld) · एव (indecl. — the very instant) · भीमसेनम् (acc. sg. m. — Bhīmasena) · सा (nom. sg. f. of तद् — she) · सालस्कन्धम् (acc. sg. m. — like a śāla trunk) · इव (indecl. — like) · उद्यतम् (pp. acc. sg. m. of उद् + √यम् — towering, stalwart) · राक्षसी (nom. sg. f. of राक्षसी — the Rākṣasī) · कामयामास (perf. 3 sg. causative of √कम् — desired) · रूपेण (instr. sg. n. of रूप — in beauty) · अप्रतिमम् (acc. sg. m. — peerless) · भुवि (loc. sg. f. of भू — upon earth)
 
 **Imagery, sound & craft:** sāla-skandham ivodyatam (20, śāla trunk) — Bhīma's body read as timber, echoing Hiḍimba's tree-trunk neck (4); the Rākṣasī's desire is instant and total.
 

@@ -20,7 +20,7 @@ Yudhiṣṭhira ratifies his mother's plan — with one operational clause: the 
 
 **What happens:** The protest of adhyāya 176 is withdrawn: the plan is ratified as deliberate compassion.
 
-**Word-by-word:** उपपन्नमिदम् मातः (this is right, O mother) त्वया (by you) यत् बुद्धिपूर्वकम् (as done with deliberation) · आर्तस्य ब्राह्मणस्य (for the distressed Brāhmaṇa) एतत् अनुक्रोशात् इदम् कृतम् (this was done out of compassion)
+**Word-by-word:** उपपन्नम् (nom. sg. n. — fitting) · इदम् (nom. sg. n. — this) · मातः (voc. sg. f. of मातृ — O mother) · आर्तस्य (gen. sg. m. — of the afflicted) · ब्राह्मणस्य (gen. sg. m. — Brāhmaṇa)
 
 > ध्रुवमेष्यति भीमोऽयं निहत्य पुरुषादकम्। सर्वथा ब्राह्मणस्यार्थे यदनुक्रोशवत्यसि ॥ २ ॥
 
@@ -28,7 +28,7 @@ Yudhiṣṭhira ratifies his mother's plan — with one operational clause: the 
 
 **What happens:** The wager is restated as certainty: Bhīma returns, the man-eater slain.
 
-**Word-by-word:** ध्रुवम् एष्यति भीमः अयम् (surely this Bhīma will return) निहत्य पुरुषादकम् (having slain the man-eater) · सर्वथा ब्राह्मणस्यार्थे (wholly for the Brāhmaṇa's sake) यत् अनुक्रोशवत्यसि (since you are compassionate — as stored यदनुक्रोशवत्यसि)
+**Word-by-word:** ध्रुवम् (indecl. — surely) · एष्यति (future 3 sg. of √या — will come) · भीमः (nom. sg. m. — Bhīma) · अयम् (nom. sg. m. — this one) · सर्वथा (indecl. — by all means) · ब्राह्मणस्य (gen. sg. m. — of the Brāhmaṇa) · अर्थे (loc. sg. m. of अर्थ — for the sake)
 
 > यथा त्विदं न विन्देयुर्नरा नगरवासिनः। तथाऽयं ब्राह्मणो वाच्यः परिग्राह्यश्च यत्नतः ॥ ३ ॥
 
@@ -36,7 +36,7 @@ Yudhiṣṭhira ratifies his mother's plan — with one operational clause: the 
 
 **What happens:** The one clause of command: the Brāhmaṇa must be pledged to secrecy.
 
-**Word-by-word:** यथा तु इदम् न विन्देयुः (so that they do not learn of this) नराः नगरवासिनः (the men dwelling in the town) · तथा अयम् ब्राह्मणः वाच्यः परिग्राह्यश्च यत्नतः (thus this Brāhmaṇa is to be instructed and pledged-with, carefully)
+**Word-by-word:** यथा (indecl. — so that) · तु (indecl. — but) · इदम् (nom. sg. n. — this) · न (indecl. — not) · विन्देयुः (optative 3 pl. pass. of √विद् — might learn) · तथा (indecl. — so) · अयम् (nom. sg. m. — this) · ब्राह्मणः (nom. sg. m. — Brāhmaṇa) · वाच्यः (nom. sg. m. — to be told) · परिग्राह्यः (printed परिग्राह्यश्च, read परिग्राह्यः; nom. sg. m. — to be won over) · च (indecl. — and) · यत्नतः (indecl. — carefully)
 
 > युधिष्ठिरेण संमन्त्य ब्राह्मणार्थमरिन्दम। कुन्ती प्रविश्य तान्सर्वान्मन्त्रयामास भारत ॥ ४ ॥
 
@@ -44,7 +44,7 @@ Yudhiṣṭhira ratifies his mother's plan — with one operational clause: the 
 
 **What happens:** Strategy session: the consultation moves indoors, family-only.
 
-**Word-by-word:** युधिष्ठिरेण संमन्त्य (having consulted with Yudhiṣṭhira) ब्राह्मणार्थम् अरिन्दम (for the Brāhmaṇa's sake, O foe-subduer) · कुन्ती प्रविश्य तान्सर्वान् (Kuntī entering, all of them) मन्त्रयामास भारत (took counsel, O Bhārata)
+**Word-by-word:** युधिष्ठिरेण (instr. sg. m. — by Yudhiṣṭhira) · संमन्त्र्य (gerund of सम् + √मन्त्र् — having consulted) · कुन्ती (nom. sg. f. — Kuntī) · प्रविश्य (gerund of प्र + √विश् — having entered) · तान् (acc. pl. m. — them) · सर्वान् (acc. pl. m. — all)
 
 **Imagery, sound & craft:** capitulation framed as praise — the eldest cannot say "I was wrong," so he says "rightly and deliberately"; the secrecy-clause is his only surviving share of command.
 **The human moment:** a family converting a mother's wager into household policy in a single night.
@@ -60,7 +60,7 @@ At dawn Bhīma sets the terms to the Brāhmaṇa himself: deliverance for father
 
 **What happens:** Daybreak, and the tribute walks to the host to arrange its own delivery.
 
-**Word-by-word:** अथ रात्र्यां व्यतीतायाम् (when the night had passed) भीमसेनः महाबलः (Bhīmasena of great might) · ब्राह्मणम् समुपागम्य (approaching the Brāhmaṇa) वचः च इदम् उवाच ह (spoke this word)
+**Word-by-word:** अथ (indecl. — then) · रात्र्याम् (loc. sg. f. of रात्रि — when night) · व्यतीतायाम् (loc. sg. f. — had passed) · ब्राह्मणम् (acc. sg. m. — the Brāhmaṇa) · समुपागम्य (gerund of सम् + उप + आ + √गम् — having approached)
 
 > आपदस्त्वां विमोक्ष्येऽहं सपुत्रं ब्रह्मण प्रियम्। 1मा भैषी राक्षसात्तस्मान्मां ददातु बलिं भवान् ॥ ६ ॥
 
@@ -68,7 +68,7 @@ At dawn Bhīma sets the terms to the Brāhmaṇa himself: deliverance for father
 
 **What happens:** The offer formalized: deliverance pledged, fear forbidden, Bhīma named as the balī (tribute).
 
-**Word-by-word:** आपदः त्वाम् विमोक्ष्येऽहम् (I shall deliver you from calamity) सपुत्रम् ब्रह्मणः प्रियम् (with the dear son, O brahmin) · मा भैषी राक्षसात् तस्मात् (fear not that Rākṣasa — as stored with a stray leading digit "1मा") माम् ददातु बलिम् भवान् (may you give me as the tribute)
+**Word-by-word:** आपदः (abl. sg. f. of आपद् — from danger) · त्वाम् (acc. sg. of त्वद् — you) · विमोक्ष्ये (future 1 sg. caus. of वि + √मुच् — I shall free) · अहम् (nom. sg. of अस्मद् — I) · मा (indecl. — not) · भैषीः (printed भैषी, read भैषीः; aorist 2 sg. of √भी — fear thou) · राक्षसात् (abl. sg. m. — from the Rākṣasa) · तस्मात् (abl. sg. m. — that)
 
 > इद मामशितं कर्तु प्रयतस्व सकृद्गहे। अथात्मानं प्रदास्यामि तस्मै घोराय रक्षसे ॥ ७ ॥
 
@@ -76,7 +76,7 @@ At dawn Bhīma sets the terms to the Brāhmaṇa himself: deliverance for father
 
 **What happens:** The strange precondition: one meal in the house — the tribute must be well-fed first.
 
-**Word-by-word:** इदम् माम् अशितम् कर्तुम् (to have me fed) प्रयतस्व सकृत् गृहे (make effort, once, in the house) · अथ आत्मानम् प्रदास्यामि (then I shall offer myself) तस्मै घोराय राक्षसे (to that dreadful Rākṣasa)
+**Word-by-word:** इदम् (acc. sg. n. — this) · माम् (acc. sg. of अस्मद् — me) · अशितम् (acc. sg. m. — having eaten) · कर्तुम् (infinitive of √कृ — to make) · अथ (indecl. — then) · आत्मानम् (acc. sg. m. of आत्मन् — myself) · प्रदास्यामि (future 1 sg. of प्र + √दा — I shall give)
 
 > त्वरध्वं किं विलम्बध्वे मा चिरं कुरुतानघाः। व्यवस्येयं मनः प्राणैर्युष्मान्क्षितुमद्य वै ॥ ८ ॥
 
@@ -84,7 +84,7 @@ At dawn Bhīma sets the terms to the Brāhmaṇa himself: deliverance for father
 
 **What happens:** Urgency imposed: heart and prāṇas pledged to same-day protection.
 
-**Word-by-word:** त्वरध्वम् किम् विलम्बध्वे (hasten — why delay) मा चिरम् कुरुत अनघाः (do not tarry, O sinless ones) · व्यवस्य एयं मनः प्राणैः (resolved in mind with life-breaths — as stored व्यवस्येयं) युष्मान् क्षितुम् अद्य वै (to guard you today indeed)
+**Word-by-word:** त्वरध्वम् (imperative 2 pl. of √त्वर् — hurry) · किम् (indecl. — why) · विलम्बध्वे (pres. 2 pl. of वि + √लम्ब् — do you delay) · व्यवस्यत (printed व्यवस्य एयं, read व्यवस्यत; imperative 2 pl. of वि + अव + √सो — decide ye) · मनः (nom. sg. n. of मनस् — heart) · प्राणैः (instr. pl. m. of प्राण — with lives)
 
 **Imagery, sound & craft:** the volunteer reverses the sacrifice's grammar — the offering dictates its own ritual, down to the meal; imperative verbs (त्वरध्वम्… मा चिरं कुरुत) put the guest in command of the household that feeds him.
 **The human moment:** the boy whose death was agonized over in adhyāya 176 briskly schedules his own last supper.
@@ -100,7 +100,7 @@ The Brāhmaṇa informs his friends and serves fine food (1.177.9); the townsfol
 
 **What happens:** Secrecy honored among friends; the feast commissioned.
 
-**Word-by-word:** एवमुक्तः स भीमेन (addressed thus by Bhīma) ब्राह्मणः भरतर्षभ (the Brāhmaṇa, O bull of the Bharatas) · सुहदाम् तत् समाख्याय (informing his friends) ददौ अन्नम् सुसंस्कृतम् (gave finely prepared food)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · सः (nom. sg. m. — he) · भीमेन (instr. sg. m. — by Bhīma) · सुहृदाम् (gen. pl. m. of सुहृद् — of friends) · तत् (acc. sg. n. — that) · समाख्याय (gerund of सम् + आ + √ख्या — having told)
 
 > पिशितोदनमाजह्रथास्मै पुरवासिनः। सघृतं सोपदंशं च सूपैर्नानाविधैः सह ॥ १० ॥
 
@@ -108,7 +108,7 @@ The Brāhmaṇa informs his friends and serves fine food (1.177.9); the townsfol
 
 **What happens:** The town mobilizes its kitchens: piśita-odana (meat-rice), ghee, relishes, broths.
 
-**Word-by-word:** पिशितोदनम् आजह्रुः तस्मै पुरवासिनः (the town-dwellers brought meat-rice for him) · सघृतम् सोपदंशम् च (with ghee and relishes) सूपैः नानाविधैः सह (with broths of many kinds)
+**Word-by-word:** पिशितोदनम् (acc. sg. n. — meat-rice) · आजह्रुः (perfect 3 pl. of आ + √हृ — brought) · तस्मै (dat. sg. m. — for him) · पुरवासिनः (nom. pl. m. — the townsfolk) · सघृतम् (acc. sg. n. — with ghee) · सोपदंशम् (acc. sg. n. — with relishes) · च (indecl. — and)
 
 > तदाऽशित्वा भीमसेनो मांसानि विविधानि च। मोदकानि च मुख्यानि चित्रोदनचयान्बहून् ॥ ११ ॥
 
@@ -116,7 +116,7 @@ The Brāhmaṇa informs his friends and serves fine food (1.177.9); the townsfol
 
 **What happens:** The appetite performs: meats, modakas (sweetmeats), heaps of seasoned rice.
 
-**Word-by-word:** तदा अशित्वा भीमसेनः (then Bhīmasena having eaten) मांसानि विविधानि च (assorted meats) · मोदकानि च मुख्यानि (and chief sweetmeats) चित्रोदनचयान् बहून् (many heaps of varied rice)
+**Word-by-word:** तदा (indecl. — then) · अशित्वा (gerund of √अश् — having eaten) · भीमसेनः (nom. sg. m. — Bhīmasena) · मोदकानि (acc. pl. n. — sweetmeats) · च (indecl. — and) · मुख्यानि (acc. pl. n. — chief choicest)
 
 > ततोऽपिबद्दधिघटान्सुबहुन्द्रोणसंमितान्। तस्य भुक्तवतः पौरा यथावत्समुपार्जितान् ॥ १२ ॥
 
@@ -124,7 +124,7 @@ The Brāhmaṇa informs his friends and serves fine food (1.177.9); the townsfol
 
 **What happens:** Curds by the droṇa (bushel-measure); the collected tribute-share is handed over.
 
-**Word-by-word:** ततः अपिबत् दधिघटान् (then he drank curd-jars) सुबहून् द्रोणसंमितान् (very many, droṇa-measured) · तस्य भुक्तवतः पौराः (for him who had eaten, the townsmen) यथावत् समुपार्जितान् (the share duly collected)
+**Word-by-word:** ततः (indecl. — then) · अपिबत् (imperfect 3 sg. of √पा — drank) · दधिघटान् (acc. pl. m. — jars of curd) · तस्य (gen. sg. m. — of him) · भुक्तवतः (gen. sg. m. — having eaten) · पौराः (nom. pl. m. — the townsfolk)
 
 **Imagery, sound & craft:** a larder-list as suspense — every jar of curds is a countdown; the town feeds the man it believes is dying with the same abundance it feeds the ogre.
 **The human moment:** the brāhmaṇa's friends feeding their "sacrifice" with a tenderness the secret does not allow them to explain.
@@ -140,7 +140,7 @@ The gladdened town delivers the heaped share, sauce-and-curd-drenched (1.177.13)
 
 **What happens:** The tribute is transferred with joy; the cart is loaded by night's end.
 
-**Word-by-word:** उपजह्रुः उर्भृतम् भागम् (they brought the heaped share) समृद्धमनसाः तदा (their minds enriched — as stored समृद्धमनसस्तदा) · ततः रात्र्याम् व्यतीतायām (then, the night passed) सव्यञ्जनदध्यधिष्ठितम् (drenched in sauces and curds — as stored सव्यञ्जनदभधिष्ठुतम्)
+**Word-by-word:** उपजह्रुः (perfect 3 pl. of उप + √हृ — brought up) · उरुभृतम् (printed उर्भृतम्, read उरुभृतम्; acc. sg. m. — the laden tribute) · भागम् (acc. sg. m. of भाग — share) · ततः (indecl. — then) · रात्र्याम् (loc. sg. f. of रात्रि — in the night) · व्यतीतायाम् (printed व्यतीतायām, read व्यतीतायाम्; loc. sg. f. — having passed)
 
 > समारुह्यान्नसंपूर्णं शकटं स वृकोदरः। प्रययौं तूर्यनिर्घोषैः पौरैश्च परिवारितः ॥ १४ ॥
 
@@ -148,7 +148,7 @@ The gladdened town delivers the heaped share, sauce-and-curd-drenched (1.177.13)
 
 **What happens:** Mounting the anna-sampūrṇa (food-filled) cart, Vṛkodara departs amid music and escort.
 
-**Word-by-word:** समारुह्य अन्नसंपूर्णम् (having mounted, filled with food) शकटम् स वृकोदरः (the cart, that Vṛkodara) · प्रययौ तूर्यनिर्घोषैः (he went forth with instrument-blare) पौरैश्च परिवारितः (surrounded by the townsmen)
+**Word-by-word:** समारुह्य (gerund of सम् + आ + √रुह् — having mounted) · अन्नसंपूर्णम् (acc. sg. m. — food-filled) · प्रययौ (perfect 3 sg. of प्र + √या — departed) · तूर्यनिर्घोषैः (instr. pl. m. — amid trumpet blasts)
 
 **Imagery, sound & craft:** two verses of procession — the epic gives a death-march the pomp of a wedding; the cart's cargo (sauces, curds) is a menu, the escort a guard of honor for a man they think is dying.
 **The human moment:** joy and doom sharing the same cart-axle; the town's music is grief played in the wrong key.
@@ -164,7 +164,7 @@ The crowd's verdict: "handsome, matchless, stalwart, a hearty eater — about to
 
 **What happens:** The townsfolk eulogize the "victim": the eater (odana/odrika as stored) offering himself to the Rākṣasa.
 
-**Word-by-word:** आत्मानम् एव ओद्रिकः भूतः (himself become the rice-eater — as stored ओद्रिको) राक्षसाय प्रदास्यति (he will offer to the Rākṣasa) · तत् प्राप्स्यति स्वर्गम् (he will then attain heaven) हन्त ओद्रिकः युवा (ah, the young eater — as stored) (sense per the English: the townsfolk's praise; store cell verbatim — see Pipeline Note)
+**Word-by-word:** आत्मानम् (acc. sg. m. of आत्मन् — himself) · एव (indecl. — even) · ओद्रिकः (nom. sg. m. — the eater) · भूतः (nom. sg. m. — become) · तत् (acc. sg. n. — that) · प्राप्स्यति (future 3 sg. of प्र + √आप् — will attain) · स्वर्गम् (acc. sg. m. — heaven)
 
 > वाग्भिरेवंप्रकाराभिः स्तूयमानो वृकोदरः। चुचोद स बलीवदौं युक्तौ सर्वाङ्गकालकौ ॥ १६ ॥
 
@@ -172,7 +172,7 @@ The crowd's verdict: "handsome, matchless, stalwart, a hearty eater — about to
 
 **What happens:** Praised, he drives: the pair of all-black oxen gets its only epithet in the tale.
 
-**Word-by-word:** वाग्भिः एवंप्रकाराभिः (with words of such a kind) स्तूयमानः वृकोदरः (being praised, Vṛkodara) · चुचोद स बलीवर्दौ युक्तौ (he urged the ox-pair — as stored बलीवदौं) युक्तौ सर्वाङ्गकालकौ (yoked, black in every limb)
+**Word-by-word:** वाग्भिः (instr. pl. f. of वाच् — with words) · एवंप्रकाराभिः (instr. pl. f. — of this kind) · चुचोद (perfect 3 sg. caus. of √चुद् — urged) · सः (nom. sg. m. — he) · बलीवर्दौ (acc. du. m. — the pair of oxen) · युक्तौ (acc. du. m. — yoked)
 
 > वादित्राणां प्रवादेन ततस्तं पुरुषादकम्। अभ्यगच्छत्सुसंहष्टः सर्वत्र मनुजैर्वृतः ॥ १७ ॥
 
@@ -180,7 +180,7 @@ The crowd's verdict: "handsome, matchless, stalwart, a hearty eater — about to
 
 **What happens:** The parade completes: instruments, crowds, joy — aimed at the man-eater.
 
-**Word-by-word:** वादित्राणाम् प्रवादेन (with the sounding of the instruments) ततः तम् पुरुषादकम् (then toward the man-eater) · अभ्यगच्छत् सुसंहृष्टः (he went greatly rejoicing — as stored सुसंहष्टः) सर्वत्र मनुजैर्वृतः (surrounded everywhere by men)
+**Word-by-word:** वादित्राणाम् (gen. pl. n. — of instruments) · प्रवादेन (instr. sg. m. — by the playing) · अभ्यगच्छत् (imperfect 3 sg. of अभि + आ + √गम् — proceeded) · सुसंहृष्टः (nom. sg. m. — exceeding joyful)
 
 **Imagery, sound & craft:** a funeral oration for a living man, delivered while he drives; the "hearty eater" praise lands as dark comedy — the town praises the appetite it fears will not survive.
 **The human moment:** a city cheering its own deception; joy given where the town thinks grief is due.
@@ -196,7 +196,7 @@ The crowd halts in terror; Bhīma goes the last stretch alone (1.177.18); far so
 
 **What happens:** The escort dissolves: fear stops the town at the boundary; Bhīma proceeds single.
 
-**Word-by-word:** संप्राप्य स च तम् देशम् (having reached that region) एकाकी समुपाययौ (he went on alone) · पुरुषादभयाद्धीताः (terrified by fear of the man-eater) तत्रैव आसीत् जनव्रजः (the herd of people stood right there)
+**Word-by-word:** संप्राप्य (gerund of सम् + प्र + √आप् — having reached) · सः (nom. sg. m. — he) · च (indecl. — and) · तम् (acc. sg. m. — that) · देशम् (acc. sg. m. of देश — place) · पुरुषादभयात् (printed पुरुषादभयाद्धीताः, read पुरुषादभयात्; abl. sg. m. — from fear of men) · भीताः (nom. pl. m. — afraid)
 
 > स गत्वा दूरमध्वानं दक्षिणामभितो दिशम्। यतोपदिष्टमुद्देशे ददर्श विपुलं द्रुमम् ॥ १९ ॥
 
@@ -204,7 +204,7 @@ The crowd halts in terror; Bhīma goes the last stretch alone (1.177.18); far so
 
 **What happens:** Long road south; the rendezvous appears — the indicated vast tree.
 
-**Word-by-word:** सः गत्वा दूरम् अध्वानम् (having gone far the road) दक्षिणाम् अभितः दिशम् (the southern quarter) · यत्र उपदिष्टम् उद्देशे (at the spot indicated) ददर्श विपुलम् द्रुमम् (he beheld a vast tree)
+**Word-by-word:** सः (nom. sg. m. — he) · गत्वा (gerund of √गम् — having gone) · दूरम् (acc. sg. m. — far) · अध्वानम् (acc. sg. m. of अध्वन् — the road) · यत्र (indecl. — where) · उपदिष्टम् (nom. sg. n. — indicated) · उद्देशे (loc. sg. m. of उद्देश्य — at the spot)
 
 > केशमज्जास्थिमेदोभिर्बाहुरुचरणैरपि। आद्रैः शुष्कैश्च संकीर्णमभितोऽथ वनस्पतिम् ॥ २० ॥
 
@@ -212,7 +212,7 @@ The crowd halts in terror; Bhīma goes the last stretch alone (1.177.18); far so
 
 **What happens:** The tree is the ogre's ledger: body-parts itemized, fresh and dried — years of tribute archived.
 
-**Word-by-word:** केशमज्जास्थिमेदोभिः (with hair, marrow, bones, fat) बाहुभिः ऊरुचरणैरपि (with arms, thighs, and feet too) · आर्द्रैः शुष्कैश्च संकीर्णम् (strewn with wet and dried) अभितः अथ वनस्पतिम् (all around — a forest giant)
+**Word-by-word:** केशमज्जास्थिमेदोभिः (instr. pl. — by hairs, marrow, bones and fat) · आर्द्रैः (instr. pl. m. — fresh) · शुष्कैः (printed शुष्कैश्च, read शुष्कैः; instr. pl. m. — and dried) · च (indecl. — and) · संकीर्णम् (nom. sg. n. — strewn)
 
 **Imagery, sound & craft:** the adhyāya ends by changing genres — from banquet-comedy to horror-inventory; the compound list (hair/marrow/bones/fat, arms/thighs/feet, wet/dry) is the ogre's accounting laid out at his door.
 **The human moment:** the crowd's fear is named exactly where it lives — at the town-limit; the boy goes on where a city's courage stops.

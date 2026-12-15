@@ -31,7 +31,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on hero boundless: “Then that hero of boundless prowess”.
 
-**Word-by-word:** सोऽपरान्तेषु (N. of a river + ‘the last end’) · तीर्थानि (shrines) · पुण्यान्यायतनानि (holy shrines) · च (and) · सर्वाण्येवानुपूर्वयेण (uncertain) · जगामामितविक्रमः (jagāmā—went + mit—anything set up or erected + avi—down- + kramaḥ—a step)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · अपरान्तेषु (loc. pl. m. of अपरान्त — along the western coast) · तीर्थानि (acc. pl. n. of तीर्थ — tīrthas) · पुण्यानि (acc. pl. n. of पुण्य — sacred) · आयतनानि (acc. pl. n. of आयतन — shrines) · च (indecl. — and) · सर्वाणि (acc. pl. n. of सर्व — all) · एव (indecl. — indeed) · अनुपूर्व्येण (printed अनुपूर्वयेण, read अनुपूर्व्येण; instr. sg. n. of अनुपूर्व्य — in due order) · जगाम (perf. 3 sg. of √गम् — visited) · अमितविक्रमः (nom. sg. m. of अमितविक्रम — of boundless prowess)
 
 **Imagery, sound & craft:** The picture hangs on hero and boundless, set down in “Then that hero of boundless prowess”.
 
@@ -47,7 +47,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** 1.238.2 has Vaiśampāyana moves ocean: “Having visited all the tīrthas and”.
 
-**Word-by-word:** समुद्रे (in the ocean) · पश्चिमे (paśc—only Pres. Ā. P. प॑श्यति + ime—these) · यानि (which (n. pl.)) · तीर्थान्यायतनानि (shrines and temples) · च (and) · तानि (those (n.)) · सर्वाणि (all (n. pl.)) · गत्वा (having gone) · स (he / that) · प्रभासमुपजग्मिवान् (uncertain)
+**Word-by-word:** समुद्रे (loc. sg. m. of समुद्र — along the ocean) · पश्चिमे (loc. sg. m. of पश्चिम — western) · यानि (acc. pl. n. of यद् — whatever) · तीर्थानि (acc. pl. n. of तीर्थ — tīrthas) · आयतनानि (acc. pl. n. of आयतन — sanctuaries) · च (indecl. — and) · तानि (acc. pl. n. of तद् — them) · सर्वाणि (acc. pl. n. of सर्व — all) · गत्वा (gerund of √गम् — having visited) · स (nom. sg. m. of तद् — he) · प्रभासम् (acc. sg. m. of प्रभास — Prabhāsa) · उपजग्मिवान् (perf. 3 sg. of उप + √गम् — arrived at)
 
 **Imagery, sound & craft:** Sound and surface meet in ocean: “Having visited all the tīrthas and”.
 
@@ -63,7 +63,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** The verse opens with Subhadrā in play — “There at night he recalled what” — before attention shifts to beauty.
 
-**Word-by-word:** चिन्तयामास (thought) · रात्रौ (at night) · तु (but / indeed) · गदेन (Gada) · कथितं (told) · पुरा (formerly) · सुभद्रायाश्च (and of Subhadrā) · माधुर्यरूपसंपद्गुणानि (mādhurya—sweetness + rūpa—form + saṃ—together- + padgu—going on foot + ṇa—not + ni—down-) · च (and)
+**Word-by-word:** चिन्तयामास (perf. 3 sg. of √चिन्त् (caus.) — recalled) · रात्रौ (loc. sg. f. of रात्रि — at night) · तु (indecl. — then) · गदेन (instr. sg. m. of गद — by Gada) · कथितं (pp. acc. sg. n. of √कथ् — told) · पुरा (indecl. — formerly) · सुभद्रायाः (gen. sg. f. of सुभद्रा — of Subhadrā) · च (indecl. — and) · माधुर्यरूपसंपद्गुणानि (acc. pl. n. of माधुर्यरूपसंपद्गुण — sweetness, beauty, riches and virtues) · च (indecl. — and)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — beauty in “There at night he recalled what”.
 
@@ -79,7 +79,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** What moves at 1.238.4 is Vaiśampāyana with might in hand: “He pondered how he might win”.
 
-**Word-by-word:** प्राप्तु (reached) · तां (her / that) · चिन्तयामास (thought) · कोऽत्रोपायो (who? + atro—here + pāyo—N. of a man) · भवेदिति (bha—aspirate of ब + vediti—acquaintance or familiarity with) · वेषवैकृत्यमापन्नः (veṣa—dress + vai—indeed + kṛt—only ifc + ya—who / which + mā—do not / may not + pannaḥ—fallen) · परिब्राजकरूपधृत् (parib—around- + rājaka—illuminating + rūpa—form + dhṛt—holding)
+**Word-by-word:** प्राप्तुं (infinitive of √आप् — to win) · तां (acc. sg. f. of तद् — her) · चिन्तयामास (perf. 3 sg. of √चिन्त् (caus.) — pondered) · कः (nom. sg. m. of किम् — what) · अत्र (indecl. — here) · उपायः (nom. sg. m. of उपाय — stratagem) · भवेत् (opt. 3 sg. of √भू — might be) · इति (indecl. — thus) · वेषवैकृत्यम् (acc. sg. n. of वेषवैकृत्य — alteration of appearance) · आपन्नः (pp. nom. sg. m. of आ + √पद् — having assumed) · परिब्राजकरूपधृत् (nom. sg. m. of परिब्राजकरूपधृत् — wearing the guise of a wandering ascetic)
 
 **Imagery, sound & craft:** The concrete detail is might: “He pondered how he might win”.
 
@@ -95,7 +95,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** “so that, unrecognized by the Kukuras” — so 1.238.5 sets the Yādava chiefs and might in motion.
 
-**Word-by-word:** कुकुरान्धकवृष्णीनामज्ञातो (uncertain) · वेषधारणात् (veṣa—dress + dhā—in 2. तिरो-धा॑ + raṇāt—or रन्) · भ्रममाणश्चरन्मैक्षं (uncertain) · परिव्राजकवेषवान् (uncertain)
+**Word-by-word:** कुकुरान्धकवृष्णीनां (gen. pl. m. of कुकुरान्धकवृष्णि — by the Kukuras, Andhakas and Vṛṣṇis) · अज्ञातः (pp. nom. sg. m. of अ + √ज्ञा — unrecognized) · वेषधारणात् (abl. sg. n. of वेषधारण — because of wearing the disguise) · भ्रममाणः (pres. part. middle nom. sg. m. of √भ्रम् — roaming) · चरन् (pres. part. nom. sg. m. of √चर् — moving about) · भैक्षं (printed मैक्षं, read भैक्षं; acc. sg. n. of भैक्ष — alms) · परिव्राजकवेषवान् (nom. sg. m. of परिव्राजकवेषवत् — in the garb of a mendicant)
 
 **Imagery, sound & craft:** What the eye lands on is might — “so that, unrecognized by the Kukuras”.
 
@@ -111,7 +111,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** Here Kṛṣṇa moves (sister): “‘By whatever stratagem I can, I”.
 
-**Word-by-word:** येनकेनाप्युपायेन (by whatever means) · प्रविश्य (having entered) · च (and) · गृहं (house) · महत् (great) · दृष्ट्या (by sight / at the sight) · सुभद्रां (Subhadrā) · कृष्णस्य (Kṛṣṇa) · भगिनीमेकसुन्दरीम् (bhag—aspirate of ब + ini—N. of a Gandharva + meka—a goat + sund—a Sautra root meaning ‘to shine + arīm—v.l. for अरिन् below)
+**Word-by-word:** येन (instr. sg. n. of यद् — by whatever) · केन (instr. sg. n. of किम् — means) · अपि (indecl. — ever) · उपायेन (instr. sg. m. of उपाय — stratagem) · प्रविश्य (gerund of प्र + √विश् — entering) · च (indecl. — and) · गृहं (acc. sg. n. of गृह — mansion) · महत् (acc. sg. n. of महत् — great) · दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — beholding) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · कृष्णस्य (gen. sg. m. of कृष्ण — Kṛṣṇa’s) · भगिनीम् (acc. sg. f. of भगिनी — sister) · एकसुन्दरीम् (acc. sg. f. of एकसुन्दरी — peerlessly lovely)
 
 **Imagery, sound & craft:** “‘By whatever stratagem I can, I”: the visible furniture of the verse is sister.
 
@@ -127,7 +127,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** 1.238.7 brings Kṛṣṇa forward on mind — “and having learned Vāsudeva’s mind, I”.
 
-**Word-by-word:** वासुदेवमतं (vā—or + su—well- + devama—god + taṃ—him / that) · ज्ञात्वा (having known) · करिष्यामि (I shall do) · हितं (hi—for / indeed + taṃ—him / that) · शुभम् (auspicious) · 1एवं (uncertain) · विनिश्चयं (deciding) · कृत्वा (having done / made) · दीक्षितो (uncertain) · वै (indeed) · तदाऽभवत् (then + being/was)
+**Word-by-word:** वासुदेवमतं (acc. sg. n. of वासुदेवमत — Vāsudeva’s mind) · ज्ञात्वा (gerund of √ज्ञा — having learned) · करिष्यामि (fut. 1 sg. of √कृ — I shall do) · हितं (acc. sg. n. of हित — beneficial) · शुभम् (acc. sg. n. of शुभ — auspicious) · एवं (indecl. — thus) · विनिश्चयं (acc. sg. m. of विनिश्चय — firm resolve) · कृत्वा (gerund of √कृ — having formed) · दीक्षितः (pp. nom. sg. m. of √दीक्ष् — initiated) · वै (indecl. — indeed) · तदा (indecl. — then) · अभवत् (imperf. 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** The picture hangs on mind, set down in “and having learned Vāsudeva’s mind, I”.
 
@@ -143,7 +143,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** Arjuna entered bearing triple (1.238.8): “bearing the triple staff, shaven-headed, carrying”.
 
-**Word-by-word:** त्रिदण्डी (uncertain) · मुष्डितः (uncertain) · कुष्डी (uncertain) · अक्षमालाङ्गलीयकः (akṣamālāṅ—a string or rosary of beads + gali—‘oozing’ + ya—who / which + kaḥ—who? / what?) · योगभारं (the burden of yoga) · वहन्पार्थो (uncertain) · वटवृक्षस्य (vaṭa—a sort of bird + vṛkṣa—the trunk of a tree + sya—pron. base of 3rd person) · कोटरम् (mn)
+**Word-by-word:** त्रिदण्डी (nom. sg. m. of त्रिदण्डिन् — bearing the triple staff) · मुण्डितः (printed मुष्डितः, read मुण्डितः; pp. nom. sg. m. of √मुण्ड् — shaven-headed) · कुण्डी (printed कुष्डी, read कुण्डी; nom. sg. m. of कुण्डिन् — carrying a water-pot) · अक्षमालाङ्गलीयकः (nom. sg. m. of अक्षमालाङ्गलीयक — with rosary and ring) · योगभारं (acc. sg. m. of योगभार — the ascetic’s yoga-burden) · वहन् (pres. part. nom. sg. m. of √वह् — shouldering) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · वटवृक्षस्य (gen. sg. m. of वटवृक्ष — of the banyan tree) · कोटरम् (acc. sg. n. of कोटर — hollow)
 
 **Imagery, sound & craft:** Sound and surface meet in bearing and triple: “bearing the triple staff, shaven-headed, carrying”.
 
@@ -159,7 +159,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** The move at 1.238.9 is Arjuna's — “As Indra poured down rain, Bībhatsu”.
 
-**Word-by-word:** प्रविशांश्चैव (uncertain) · बीभत्सुर्वृष्टिं (bībhatsur—Bībhatsu (Arjuna) + vṛṣṭiṃ—वृष्टि॑ or वृ॑ष्टि) · वर्षति (rains) · वासवे (in the dwelling) · चिन्तयामास (thought) · देवेशं (‘chief of the g° ’) · केशवं (Keśava (Kṛṣṇa)) · क्रेशनाशनम् (uncertain)
+**Word-by-word:** प्रविशन् (pres. part. nom. sg. m. of प्र + √विश् — entering) · च (indecl. — and) · एव (indecl. — indeed) · बीभत्सुः (nom. sg. m. of बीभत्सु — Bībhatsu) · वृष्टिं (acc. sg. f. of वृष्टि — rain) · वर्षति (pres. part. loc. sg. m. of √वृष् — while raining) · वासवे (loc. sg. m. of वासव — Indra) · चिन्तयामास (perf. 3 sg. of √चिन्त् (caus.) — meditated upon) · देवेशं (acc. sg. m. of देवेश — Lord of the gods) · केशवं (acc. sg. m. of केशव — Keśava) · क्लेशनाशनम् (printed क्रेशनाशनम्, read क्लेशनाशनम्; acc. sg. m. of क्लेशनाशन — destroyer of affliction)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — shelter and gods in “As Indra poured down rain, Bībhatsu”.
 
@@ -175,7 +175,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** At 1.238.10, Satyabhāmā moves — “Perceiving his thought, Keśava beheld him” — and the turn falls on perceiving thought.
 
-**Word-by-word:** केशवश्चिन्तितं (ke—who? (pl.) + śavaś—mn + cint—in comp. for चित् + itaṃ—ifc. gone) · ज्ञात्वा (having known) · दिव्यज्ञानेन (uncertain) · दष्टवान् (uncertain) · शयानः (lying down) · शयने (in bed) · दिव्ये (divine) · सत्यभामासहायवान् (satyabhāmā—Satyabhāmā + sa—he / that + hā—alas + yavān—the first half of a month)
+**Word-by-word:** केशवः (nom. sg. m. of केशव — Keśava) · चिन्तितं (pp. acc. sg. n. of √चिन्त् — thought) · ज्ञात्वा (gerund of √ज्ञा — having perceived) · दिव्यज्ञानेन (instr. sg. n. of दिव्यज्ञान — through divine knowledge) · दृष्टवान् (printed दष्टवान्, read दृष्टवान्; pp. nom. sg. m. of √दृश् — beheld) · शयानः (pres. part. middle nom. sg. m. of √शी — reclining) · शयने (loc. sg. n. of शयन — on the couch) · दिव्ये (loc. sg. n. of दिव्य — celestial) · सत्यभामासहायवान् (nom. sg. m. of सत्यभामासहायवत् — with Satyabhāmā by his side)
 
 **Imagery, sound & craft:** The concrete detail is perceiving and thought: “Perceiving his thought, Keśava beheld him”.
 
@@ -191,7 +191,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** Kṛṣṇa is the mover at 1.238.11: “thereupon Satyabhāmā addressed the Supreme Person:”, which puts king laughed on the table.
 
-**Word-by-word:** केशवः (Keśava (Kṛṣṇa)) · सहसा (powerful) · राजञ्जहास (rājañ—in comp. for 1. राजन् + jahā—N. of a plant + sa—he / that) · च (and) · ननन्द (rejoiced) · च (and) · पुनः (again) · पुनः (again) · सत्यभामा (Satyabhāmā) · चाब्रवीत्पुरुषोत्तमम् (cābravīt—and said + puruṣo—a person + ttam—‘gift’ + am—not-)
+**Word-by-word:** केशवः (nom. sg. m. of केशव — Keśava) · सहसा (indecl. — suddenly) · राजन् (voc. sg. m. of राजन् — O king) · जहास (perf. 3 sg. of √हस् — laughed aloud) · च (indecl. — and) · ननन्द (perf. 3 sg. of √नन्द् — rejoiced) · च (indecl. — and) · पुनः (indecl. — again) · पुनः (indecl. — and again) · सत्यभामा (nom. sg. f. of सत्यभामा — Satyabhāmā) · च (indecl. — thereupon) · अब्रवीत् (imperf. 3 sg. of √ब्रू — addressed) · पुरुषोत्तमम् (acc. sg. m. of पुरुषोत्तम — the Supreme Person)
 
 **Imagery, sound & craft:** What the eye lands on is king and laughed — “thereupon Satyabhāmā addressed the Supreme Person:”.
 
@@ -207,7 +207,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** 1.238.12 has Vaiśampāyana moves lord absorbed: “‘O Lord, absorbed in thought while”.
 
-**Word-by-word:** भगर्वंश्चिन्तयाविष्टः (uncertain) · शयने (in bed) · शयितः (reposed) · सुखम् (happiness) · भवान्बहुप्रकारेण (bhavān—you (honorific) + bahuprakāre—of many kinds + ṇa—not) · जहास (jahā—N. of a plant + sa—he / that) · च (and) · पुनः (again) · पुनः (again)
+**Word-by-word:** भगवन् (printed भगर्वंश्, read भगवन्; voc. sg. m. of भगवत् — O Lord) · चिन्तया (instr. sg. f. of चिन्ता — in thought) · आविष्टः (pp. nom. sg. m. of आ + √विश् — absorbed) · शयने (loc. sg. n. of शयन — upon the couch) · शयितः (pp. nom. sg. m. of √शी — lying) · सुखम् (indecl. — comfortably) · भवान् (nom. sg. m. of भवत् — you) · बहुप्रकारेण (instr. sg. m. of बहुप्रकार — in many ways) · जहास (perf. 3 sg. of √हस् — have laughed) · च (indecl. — and) · पुनः (indecl. — again) · पुनः (indecl. — and again)
 
 **Imagery, sound & craft:** “‘O Lord, absorbed in thought while”: the visible furniture of the verse is lord and absorbed.
 
@@ -223,7 +223,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** The verse opens with Kṛṣṇa in play — “If it is fit to be” — before attention shifts to gods.
 
-**Word-by-word:** श्रोतव्यं (to be heard) · यदि (if) · वा (or) · कृष्ण (Kṛṣṇa) · प्रसादो (clearness of style) · यदि (if) · ते (they / your) · मयि (in me) · वक्तुमर्हसि (vaktum—to say + arhasi—you should) · देवेश (‘chief of the g° ’) · तच्छ्रोतुं (uncertain) · कामयाम्यहम् (kā—who? (f.) + mayām—by me + ya—who / which + ham—indeed)
+**Word-by-word:** श्रोतव्यं (nom. sg. n. of श्रोतव्य — fit to be heard) · यदि (indecl. — if) · वा (indecl. — indeed) · कृष्ण (voc. sg. m. of कृष्ण — O Kṛṣṇa) · प्रसादः (nom. sg. m. of प्रसाद — favor) · यदि (indecl. — if) · ते (gen. sg. of त्वद् — your) · मयि (loc. sg. of अस्मद् — upon me) · वक्तुम् (infinitive of √वच् — to tell) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · देवेश (voc. sg. m. of देवेश — O Lord of the gods) · तत् (acc. sg. n. of तद् — that) · श्रोतुं (infinitive of √श्रु — to hear) · कामयामि (pres. 1 sg. of √कम् (caus.) — I long) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** The picture hangs on gods, set down in “If it is fit to be”.
 
@@ -239,7 +239,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** The Blessed Lord takes the floor at 1.238.14 over father sister — “‘My father’s sister’s son, Arjuna, the”.
 
-**Word-by-word:** पितृष्वसुर्यः (uncertain) · पुत्रो (son) · मे (my / to me) · भीमसेनानुजोऽर्जुनः (uncertain) · तीर्थयात्रां (tīrtha—ford / shrine + yātrāṃ—going) · गतः (gone) · पार्थः (Pārtha (Arjuna)) · कारणात्समयात्तदा (kā—who? (f.) + raṇāt—or रन् + sa—he / that + mayāt—N. of various teachers and authors + tadā—then)
+**Word-by-word:** पितृष्वसुर्यः (nom. sg. m. of पितृष्वसुर्य — son of my father’s sister) · पुत्रः (nom. sg. m. of पुत्र — son) · मे (gen. sg. of अस्मद् — my) · भीमसेनानुजः (nom. sg. m. of भीमसेनानुज — younger brother of Bhīmasena) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · तीर्थयात्रां (acc. sg. f. of तीर्थयात्रा — pilgrimage) · गतः (pp. nom. sg. m. of √गम् — gone forth) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · कारणात् (abl. sg. n. of कारण — by reason) · समयात् (abl. sg. m. of समय — of a solemn compact) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Sound and surface meet in father and sister: “‘My father’s sister’s son, Arjuna, the”.
 
@@ -255,7 +255,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** “At the close of his pilgrimage” — so 1.238.15 sets Bharata and beauty earth in motion.
 
-**Word-by-word:** तीर्थयात्रासमाप्तौ (tīrtha—ford / shrine + yātrā—going + sam—together- + āptau—reached) · तु (but / indeed) · निवृत्तो (ceasing) · निशि (loc. of निश्) · भारतः (Bhārata (descendant of Bharata)) · सुभद्रां (Subhadrā) · चिन्तयामास (thought) · रूपेणाप्रतिमां (rūpe—form + ṇa—not + prati—against- + māṃ—me) · भुवि (on the earth)
+**Word-by-word:** तीर्थयात्रासमाप्तौ (loc. sg. f. of तीर्थयात्रासमाप्ति — at the close of the pilgrimage) · तु (indecl. — then) · निवृत्तः (pp. nom. sg. m. of नि + √वृत् — returned) · निशि (loc. sg. f. of निश् — at night) · भारतः (nom. sg. m. of भारत — that Bharata) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · चिन्तयामास (perf. 3 sg. of √चिन्त् (caus.) — began thinking of) · रूपेण (instr. sg. n. of रूप — in beauty) · अप्रतिमां (acc. sg. f. of अप्रतिमा — matchless) · भुवि (loc. sg. f. of भू — upon the earth)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — beauty and earth in “At the close of his pilgrimage”.
 
@@ -271,7 +271,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** Here The Blessed Lord moves (maiden form): “‘Thinking only of that auspicious maiden”.
 
-**Word-by-word:** चिन्तयन्नेव (uncertain) · तां (her / that) · भद्रां (Bhadrā (Subhadrā)) · यतिरूपधरोऽर्जुनः (yati—‘a striver’ + rūpa—form + dharo—‘bearer + Arjuna) · यतिरूपप्रतिच्छन्नो (yati—‘a striver’ + rūpa—form + pratic—against- + chan—the 7th consonant + no—not / nor) · द्वारकां (Dvārakā) · प्राप्य (having reached) · माधवीम् (Mādhavī)
+**Word-by-word:** चिन्तयन् (pres. part. nom. sg. m. of √चिन्त् (caus.) — thinking) · एव (indecl. — only) · तां (acc. sg. f. of तद् — of her) · भद्रां (acc. sg. f. of भद्रा — auspicious maiden) · यतिरूपधरः (nom. sg. m. of यतिरूपधर — wearing an ascetic’s guise) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · यतिरूपप्रतिच्छन्नः (nom. sg. m. of यतिरूपप्रतिच्छन्न — concealed in an ascetic’s form) · द्वारकां (acc. sg. f. of द्वारका — Dvārakā) · प्राप्य (gerund of प्र + √आप् — having reached) · माधवीम् (acc. sg. f. of माधवी — of Mādhava)
 
 **Imagery, sound & craft:** The concrete detail is maiden and form: “‘Thinking only of that auspicious maiden”.
 
@@ -287,7 +287,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** 1.238.17 brings The Blessed Lord forward on mind heart — “seeing that fair-complexioned lady by whatever”.
 
-**Word-by-word:** येनकेनाप्युपायेन (by whatever means) · दृष्ट्या (by sight / at the sight) · तु (but / indeed) · वरवर्णिनीम् (the fair-complexioned) · वासुदेवमतं (vā—or + su—well- + devama—god + taṃ—him / that) · ज्ञात्वा (having known) · प्रयतिष्ये (pra—forth- + ya—who / which + tiṣye—N. of a heavenly archer) · मनोरथम् (fancy)
+**Word-by-word:** येन (instr. sg. n. of यद् — by whatever) · केन (instr. sg. n. of किम् — means) · अपि (indecl. — ever) · उपायेन (instr. sg. m. of उपाय — stratagem) · दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — seeing) · तु (indecl. — then) · वरवर्णिनीम् (acc. sg. f. of वरवर्णिनी — fair-complexioned lady) · वासुदेवमतं (acc. sg. n. of वासुदेवमत — Vāsudeva’s mind) · ज्ञात्वा (gerund of √ज्ञा — having learned) · प्रयतिष्ये (fut. 1 sg. middle of प्र + √यत् — I shall strive) · मनोरथम् (acc. sg. m. of मनोरथ — heart’s desire)
 
 **Imagery, sound & craft:** What the eye lands on is mind and heart — “seeing that fair-complexioned lady by whatever”.
 
@@ -303,7 +303,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** Arjuna moves son (1.238.18): “Thus resolved, Pārtha the son of”.
 
-**Word-by-word:** एवं (thus) · व्यवसितः (finished) · पार्थों (Pārtha (nom.)) · यतिलिङ्गेन (by the ascetic's staff) · पाण्डवः (Pāṇḍava) · छायायां (uncertain) · वटवृक्षस्य (vaṭa—a sort of bird + vṛkṣa—the trunk of a tree + sya—pron. base of 3rd person) · वृष्टिं (वृष्टि॑ or वृ॑ष्टि) · वर्षति (rains) · वासवे (in the dwelling)
+**Word-by-word:** एवं (indecl. — thus) · व्यवसितः (pp. nom. sg. m. of वि + अव + √सो — resolved) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · यतिलिङ्गेन (instr. sg. n. of यतिलिङ्ग — in the outward marks of an ascetic) · पाण्डवः (nom. sg. m. of पाण्डव — the son of Pāṇḍu) · छायायां (loc. sg. f. of छाया — in the shade) · वटवृक्षस्य (gen. sg. m. of वटवृक्ष — of the banyan tree) · वृष्टिं (acc. sg. f. of वृष्टि — rain) · वर्षति (pres. part. loc. sg. m. of √वृष् — while pouring) · वासवे (loc. sg. m. of वासव — Indra)
 
 **Imagery, sound & craft:** “Thus resolved, Pārtha the son of”: the visible furniture of the verse is son.
 
@@ -319,7 +319,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** The move at 1.238.19 is The Blessed Lord's — “Know, my beloved, that this is”; what follows in the same breath is know, my beloved, that this is why you see me laughing with joy!’.
 
-**Word-by-word:** योगभारं (the burden of yoga) · वहन्नेव (uncertain) · मानसं (mā—do not / may not + na—not + saṃ—together-) · दुःखमाप्तवान् (uncertain) · एतदर्थं (on this account) · विजानीहि (vi—apart- + jānī—a mother + hi—for / indeed) · हसन्तं (ha—indeed + san—in comp. for सत् + taṃ—him / that) · मां (me) · मुदा (with joy) · प्रिये (dear)
+**Word-by-word:** योगभारं (acc. sg. m. of योगभार — the ascetic’s burden) · वहन् (pres. part. nom. sg. m. of √वह् — bearing) · एव (indecl. — even) · मानसं (acc. sg. m. of मानस — mental) · दुःखम् (acc. sg. n. of दुःख — distress) · आप्तवान् (pp. nom. sg. m. of √आप् — enduring) · एतदर्थं (indecl. — for this reason) · विजानीहि (imper. 2 sg. of वि + √ज्ञा — know) · हसन्तं (pres. part. acc. sg. m. of √हस् — laughing) · मां (acc. sg. of अस्मद् — me) · मुदा (instr. sg. f. of मुद् — with joy) · प्रिये (voc. sg. f. of प्रिया — O beloved)
 
 **Imagery, sound & craft:** The picture hangs on mind and joy, set down in “Know, my beloved, that this is”.
 
@@ -335,7 +335,7 @@ The range opens at 1.238.1 with Vaiśampāyana — then that hero of boundless p
 
 **What happens:** At 1.238.20, Satyabhāmā moves — “Saying ‘Go see your brother,’ he” — and the turn falls on brother.
 
-**Word-by-word:** भ्रातरं (uncertain) · तव (your) · पश्येति (paśy—only Pres. Ā. P. प॑श्यति + eti—arrival) · सत्यभामां (Satyabhāmā) · व्यसर्जयत् (uncertain) · तत (then) · उत्थाय (having risen) · शयनात्प्रस्थितो (śayanāt—lying down + pra—forth- + sthito—standing) · मधुसूदनः (Madhusūdana (Kṛṣṇa))
+**Word-by-word:** भ्रातरं (acc. sg. m. of भ्रातृ — brother) · तव (gen. sg. of त्वद् — your) · पश्य (imper. 2 sg. of √दृश् — see) · इति (indecl. — thus) · सत्यभामां (acc. sg. f. of सत्यभामा — Satyabhāmā) · व्यसर्जयत् (imperf. 3 sg. of √सृज् (caus.) — dismissed) · ततः (indecl. — then) · उत्थाय (gerund of उद् + √स्था — rising) · शयनात् (abl. sg. n. of शयन — from the couch) · प्रस्थितः (pp. nom. sg. m. of प्र + √स्था — set forth) · मधुसूदनः (nom. sg. m. of मधुसूदन — Madhusūdana)
 
 **Imagery, sound & craft:** Sound and surface meet in brother: “Saying ‘Go see your brother,’ he”.
 

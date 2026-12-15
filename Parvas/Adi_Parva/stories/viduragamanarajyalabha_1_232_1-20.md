@@ -31,7 +31,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** The voice here is Nārada's, fixed on earth worlds: “Having conquered the earth, free of”.
 
-**Word-by-word:** जित्वा (having conquered) · तु (but / indeed) · पृथिवीं (the earth) · दैत्यौ (the two daityas) · निःसपत्नरौ (uncertain) · गतव्यथौ (freed from pain) · कृत्वा (having done / made) · त्रैलोक्यमव्यग्रं (uncertain) · कृतकृत्यौ (kṛt—only ifc + akṛtyau—not to be done) · बभूवतुः (babhūva—was / became + tuḥ—but / indeed)
+**Word-by-word:** जित्वा (gerund of √जि — having conquered) · तु (indecl. — but) · पृथिवीम् (acc. sg. f. — earth) · दैत्यौ (nom. du. m. — the two Daityas) · निःसपत्नौ (nom. du. m. — free of rivals: निः + सपत्न; printed निःसपत्नरौ) · गतव्यथौ (nom. du. m. — rid of anxiety: गत + व्यथा) · कृत्वा (gerund of √कृ — having brought) · त्रैलोक्यम् (acc. sg. n. — the three worlds: त्रि + लोक) · अव्यग्रम् (acc. sg. n. — under undisputed sway; printed अव्यग्रं) · कृतकृत्यौ (nom. du. m. — deeming their work accomplished: कृत + कृत्य) · बभूवतुः (perf. 3 du. of √भू — became)
 
 **Imagery, sound & craft:** The picture hangs on earth and worlds, set down in “Having conquered the earth, free of”.
 
@@ -47,7 +47,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** 1.232.2 has the gods attained gods: “Seizing all the treasures of gods”.
 
-**Word-by-word:** देवगन्धर्वयक्षाणां (uncertain) · नागपार्थिवरक्षसाम् (nāga—N. of the numbers 7 + pārthi—Pārtha (Arjuna) + vara—stopping + kṣa—a field + sām—she / that) · आदाय (having taken) · सर्वरत्नानि (sarva—all + ratnā—a jewel + ni—down-) · परां (a foreign country) · तुष्टिमुपागतौ (tuṣṭim—satisfied + upā—near- + gatau—gone)
+**Word-by-word:** देवगन्धर्वयक्षाणाम् (gen. pl. m. — of gods, Gandharvas and Yakṣas: देव + गन्धर्व + यक्ष) · नागपार्थिवरक्षसाम् (gen. pl. m. — of Nāgas, kings and Rākṣasas: नाग + पार्थिव + रक्षस्) · आदाय (gerund of आ-√दा — seizing) · सर्वरत्नानि (acc. pl. n. — all treasures: सर्व + रत्न) · पराम् (acc. sg. f. — supreme; printed परां) · तुष्टिम् (acc. sg. f. — contentment) · उपागतौ (nom. du. m. pp. of उप-आ-√गम् — attained)
 
 **Imagery, sound & craft:** Sound and surface meet in gods: “Seizing all the treasures of gods”.
 
@@ -63,7 +63,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** The verse opens with Nārada in play — “When there were none left here” — before attention shifts to left oppose.
 
-**Word-by-word:** यदा (when) · न (not) · प्रतिषेद्धारस्तयोः (uncertain) · सन्तीह (sant—in comp. for सत् + īha—attempt) · केचन (ke—who? (pl.) + ca—and + na—not) · निरुद्योगौ (id) · तदा (then) · भूत्वा (having become) · विजह्हातेऽमराविव (the two abandoned like immortals)
+**Word-by-word:** यदा (indecl. — when) · न (indecl. — not) · प्रतिषेद्धारः (nom. pl. m. — opposer: प्रति-√सिध्) · तयोः (gen. du. m. — of them) · सन्ति (pres. 3 pl. of √अस् — were) · इह (indecl. — here) · केचन (nom. pl. m. — any) · निरुद्योगौ (nom. du. m. — giving up exertion: निर् + उद्योग) · तदा (indecl. — then) · भूत्वा (gerund of √भू — having become) · विजह्हाते (perf. 3 du. of वि-√हा — sported) · अमरौ (nom. du. m. — like immortals; printed अमराविव) · इव (indecl. — like)
 
 **Imagery, sound & craft:** The likeness “like immortals” fixes left and oppose in the mind rather than stating it bare.
 
@@ -79,7 +79,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** What moves at 1.232.4 is Nārada with women foods in hand: “With women, garlands, perfumes, abundant foods”.
 
-**Word-by-word:** स्रीभिर्माल्यैश्च (uncertain) · गन्धैश्च (uncertain) · भक्ष्यभोज्यैः (bhakṣya—to be eaten + bhojyaiḥ—a procuress) · सुपुष्कलैः (very copious) · पानैश्च (and with drinks) · विविधैर्हद्यैः (uncertain) · परां (a foreign country) · प्रीतिमवापतुः (uncertain)
+**Word-by-word:** स्त्रीभिः (instr. pl. f. — with women; printed स्रीभिर्माल्यैश्च) · माल्यैः (instr. pl. n. — with garlands) · च (indecl. — and) · गन्धैः (instr. pl. m. — with perfumes) · च (indecl. — and) · भक्ष्यभोज्यैः (instr. pl. n. — with foods and delicacies: भक्ष्य + भोज्य) · सुपुष्कलैः (instr. pl. n. — abundant) · पानैः (instr. pl. n. — with drinks) · च (indecl. — and) · विविधैः (instr. pl. n. — varied) · हृद्यैः (instr. pl. n. — delightful; printed हद्यैः) · पराम् (acc. sg. f. — supreme) · प्रीतिम् (acc. sg. f. — pleasure) · अवापतुः (perf. 3 du. of अव-√आप् — attained)
 
 **Imagery, sound & craft:** The concrete detail is women and foods: “With women, garlands, perfumes, abundant foods”.
 
@@ -95,7 +95,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** “In inner-palace pleasure-groves, on mountains, and” — so 1.232.5 sets Nārada and mountains forests in motion.
 
-**Word-by-word:** अन्तःपुरवनोद्याने (antaḥ—end + purav—city + anod—no + yāne—leading) · पर्वतेषु (a rock) · वनेषु (forest) · च (and) · यथेप्सितेषु (agreeable to wish) · देशेषु (province) · विजह्हातेऽमराविव (the two abandoned like immortals)
+**Word-by-word:** अन्तःपुरवनोद्याने (loc. sg. n. — in inner-palace pleasure-groves: अन्तःपुर + वन + उद्यान) · पर्वतेषु (loc. pl. m. — on mountains) · वनेषु (loc. pl. n. — in forests) · च (indecl. — and) · यथेप्सितेषु (loc. pl. m. — wherever desired: यथा + ईप्सित) · देशेषु (loc. pl. m. — in places) · विजह्हाते (perf. 3 du. of वि-√हा — disported themselves) · अमरौ (nom. du. m. — like immortals) · इव (indecl. — like)
 
 **Imagery, sound & craft:** Pictured as “like immortals in whatever places they desired”, the verse lets mountains and forests stand in for what is actually meant.
 
@@ -111,7 +111,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** Here Nārada went (pleasure mountain): “Then one day they went for”.
 
-**Word-by-word:** ततः (then / from that) · कदाचिद्विन्यस्य (kadā—when? + cid—in comp. for चित् + vin—in comp. for 3. विष् + ya—who / which + sya—pron. base of 3rd person) · प्रस्थे (going on a march or journey) · समशिलातले (sam—together- + aśilā—stoneless + tale—the part underneath) · पुष्पिताग्रेषु (N. of a metre) · सालेषु (a wall) · विहारमभिजग्मतुः (vi—apart- + hā—alas + rama—pleasing + bhi—aspirate of ब + jagmatuḥ—the two went)
+**Word-by-word:** ततः (indecl. — then) · कदाचित् (indecl. — one day) · विन्यस्य (gerund of वि-नि-√अस्? — having placed) · प्रस्थे (loc. sg. m. — on a plateau) · समशिलातले (loc. sg. n. — on a level rocky surface: सम + शिलातल) · पुष्पिताग्रेषु (loc. pl. m. — with blossoming tips: पुष्पित + अग्र) · सालेषु (loc. pl. m. — amid śāla trees) · विहारम् (acc. sg. m. — for pleasure) · अभिजग्मतुः (perf. 3 du. of अभि-√गम् — went)
 
 **Imagery, sound & craft:** “Then one day they went for”: the visible furniture of the verse is pleasure and mountain.
 
@@ -127,7 +127,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** 1.232.7 brings the brothers forward on women seats — “When all celestial delights had been”.
 
-**Word-by-word:** दिव्येषु (divine) · सर्वकामेषु (pl. all kinds of desires) · समानीतेषु (brought together or near) · तावुभौ (uncertain) · वरासनेषु (an excellent or chief seat) · संहृष्टौ (bristling) · सह (with) · स्त्रीभिर्निषीदतुः (uncertain)
+**Word-by-word:** दिव्येषु (loc. pl. n. — celestial) · सर्वकामेषु (loc. pl. m. — all delights: सर्व + काम) · समानीतेषु (loc. pl. n. pp. of सम्-आ-√नी — brought together) · तौ (nom. du. m. of तद् — those two) · उभौ (nom. du. m. — both) · वरासनेषु (loc. pl. n. — upon splendid seats: वर + आसन) · संहृष्टौ (nom. du. m. pp. of सम्-√हृष् — joyfully) · सह (indecl. — with) · स्त्रीभिः (instr. pl. f. — women) · निषीदतुः (perf. 3 du. of नि-√सद् — sat down)
 
 **Imagery, sound & craft:** The picture hangs on women and seats, set down in “When all celestial delights had been”.
 
@@ -143,7 +143,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** Nārada moves women music (1.232.8): “Then the women waited upon them”.
 
-**Word-by-word:** ततो (then) · वादित्रनृत्ताभ्यामुपातिष्ठन्त (uncertain) · तौ (the two / they) · सश्रियः (sa—he / that + śri—or श्रै + yaḥ—who / which) · गीतैश्च (uncertain) · स्तुतिसंयुक्तैः (stuti—N. of Durgā + saṃ—together- + yuktaiḥ—N. of a plant) · प्रीत्या (with affection) · समुपजग्मिरे (samup—a metre containing 76 syllables + ajag—a drove + mire—a limit)
+**Word-by-word:** ततः (indecl. — then) · वादित्रनृत्ताभ्याम् (instr. du. n. — with music and dance: वादित्र + नृत्त) · उपातिष्ठन्त (imperf. 3 pl. mid. of उप-आ-√स्था — waited upon) · तौ (acc. du. m. of तद् — them) · सश्रियः (nom. pl. f. — the women; printed सश्रियः) · गीतैः (instr. pl. n. — with songs) · च (indecl. — and) · स्तुतिसंयुक्तैः (instr. pl. n. pp. of सम्-√युज् — joined to praise: स्तुति + संयुक्त) · प्रीत्या (instr. sg. f. — lovingly) · समुपजग्मिरे (perf. 3 pl. mid. of सम्-उप-√गम् — approached)
 
 **Imagery, sound & craft:** Sound and surface meet in women and music: “Then the women waited upon them”.
 
@@ -159,7 +159,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** The move at 1.232.9 is Tilottamā's — “Just then Tilottamā came into that”.
 
-**Word-by-word:** ततस्तिलोत्तमा (tat—that + as—not- + tilottamā—Tilottamā) · तत्र (there) · वने (in the forest) · पुष्पाणि (puṣpā—N. of the town Campā + ṇi—down-) · चिन्वती (cin—in comp. for चित् + vatī—an affix) · वेषं (dress) · सा (she / that) · क्षिप्तमाधाय (kṣipta—thrown + mā—do not / may not + dhā—in 2. तिरो-धा॑ + ya—who / which) · रक्तेनैकेन (rakte—lac + nai—Vṛddhi form of नि in comp + ke—who? (pl.) + na—not) · वाससा (vā—or + sa—he / that + sā—she / that)
+**Word-by-word:** ततः (indecl. — then) · तिलोत्तमा (nom. sg. f. — Tilottamā) · तत्र (indecl. — there) · वने (loc. sg. n. — in the forest) · पुष्पाणि (acc. pl. n. — flowers) · चिन्वती (nom. sg. f. pres. part. of √चि — gathering) · वेषम् (acc. sg. m. — attire) · सा (nom. sg. f. of तद् — she) · क्षिप्तम् (acc. sg. m. pp. of √क्षिप् — provocative) · आधाय (gerund of आ-√धा — assuming) · रक्तेन (instr. sg. n. — red) · एकेन (instr. sg. n. — single) · वाससा (instr. sg. n. of वासस् — garment)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — forest and flowers in “Just then Tilottamā came into that”.
 
@@ -175,7 +175,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** At 1.232.10, the brothers moves — “Plucking karṇikāra blossoms that grew along” — and the turn falls on plucking karṇikāra.
 
-**Word-by-word:** नदीतीरेषु (na—not + dīti—splendour + reṣu—id) · जातान्सा (jātān—born + sā—she / that) · कर्णिकारान्प्रचिन्वती (karṇi—a kind of arrow + kārān—binding + pra—forth- + cin—in comp. for चित् + vatī—an affix) · शनैर्जगाम (śanair—in comp. for शनैस् + jagāma—went) · तं (him / that) · देशं (country) · यत्रास्तां (yatr—which / that + ās—toward- + tāṃ—her / that) · तौ (the two / they) · महासुरौ (the great asuras)
+**Word-by-word:** नदीतीरेषु (loc. pl. n. — along the riverbanks: नदी + तीर) · जातान् (acc. pl. m. pp. of √जन् — growing) · सा (nom. sg. f. of तद् — she) · कर्णिकारान् (acc. pl. m. — karṇikāra blossoms) · प्रचिन्वती (nom. sg. f. pres. part. of प्र-√चि — plucking) · शनैः (indecl. — slowly) · जगाम (perf. 3 sg. of √गम् — walked) · तम् (acc. sg. m. of तद् — that) · देशम् (acc. sg. m. — spot) · यत्र (indecl. — where) · आस्ताम् (imperf? perf? 3 du. of √आस् — were seated) · तौ (nom. du. m. of तद् — those two) · महासुरौ (nom. du. m. — great Asuras: महा + असुर)
 
 **Imagery, sound & craft:** The concrete detail is plucking and karṇikāra: “Plucking karṇikāra blossoms that grew along”.
 
@@ -191,7 +191,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** the brothers is the mover at 1.232.11: “Having drunk choice liquor, with the”, which puts eyes maiden on the table.
 
-**Word-by-word:** तौ (the two / they) · तु (but / indeed) · पीत्वा (having drunk) · वरं (boon / excellent) · पानं (drink) · मदरक्तान्तलोचनौ (with eyes reddened by passion) · दृष्टैव (dṛṣṭa—seen + iva—like) · तां (her / that) · वरारोहां (the fair-hipped lady) · व्यथितौ (distressed) · संबभूवतुः (saṃ—together- + babhūva—was / became + tuḥ—but / indeed)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · तु (indecl. — but) · पीत्वा (gerund of √पा — having drunk) · वरम् (acc. sg. m. — choice) · पानम् (acc. sg. n. — liquor) · मदरक्तान्तलोचनौ (nom. du. m. — with eye-corners reddened by intoxication: मद + रक्त + अन्त + लोचन) · दृष्ट्वा (gerund of √दृश् — on beholding; printed दृष्टैव) · एव (indecl. — instantly) · ताम् (acc. sg. f. of तद् — her) · वरारोहाम् (acc. sg. f. — fair-hipped maiden) · व्यथितौ (nom. du. m. pp. of √व्यथ् — smitten) · संबभूवतुः (perf. 3 du. of सम्-√भू — became)
 
 **Imagery, sound & craft:** What the eye lands on is eyes and maiden — “Having drunk choice liquor, with the”.
 
@@ -207,7 +207,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** 1.232.12 has Leaving went seats desire: “Leaving their seats, they rose and”.
 
-**Word-by-word:** तावुत्थायासनं (uncertain) · हित्वा (having left) · जग्मतुर्यत्र (uncertain) · सा (she / that) · स्थिता (standing) · उभौ (both) · च (and) · कामसंमत्तावुभौ (kā—who? (f.) + masaṃ—measure + mattāv—any intoxicating drink + ubhau—both) · प्रार्थयतश्च (uncertain) · ताम् (her / that)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · उत्थाय (gerund of उद्-√स्था — rising; printed तावुत्थायासनं) · आसनम् (acc. sg. n. — seat) · हित्वा (gerund of √हा — leaving) · जग्मतुः (perf. 3 du. of √गम् — went) · यत्र (indecl. — where) · सा (nom. sg. f. of तद् — she) · स्थिता (nom. sg. f. pp. of √स्था — stood) · उभौ (nom. du. m. — both) · च (indecl. — and) · कामसंमत्तौ (nom. du. m. pp. of सम्-√मद् — maddened by desire: काम + संमत्त) · उभौ (nom. du. m. — both) · प्रार्थयतः (imperf? pres? 3 du. of √प्रार्थ् — wooed) · च (indecl. — and) · ताम् (acc. sg. f. of तद् — her)
 
 **Imagery, sound & craft:** “Leaving their seats, they rose and”: the visible furniture of the verse is seats and desire.
 
@@ -223,7 +223,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** The verse opens with Tilottamā in play — “Sunda seized that fair-browed maiden by” — before attention shifts to maiden.
 
-**Word-by-word:** दक्षिणे (on the right) · तां (her / that) · करे (uncertain) · सुम्रूं (uncertain) · सुन्दो (a Sautra root meaning ‘to shine) · जग्राह (took) · पाणिना (with the hand) · उपसुन्दोपि (uncertain) · जग्राह (took) · वामे (a beautiful woman) · पाणौ (loc. of 2. पाणि in comp) · तिलोत्तमाम् (Tilottamā)
+**Word-by-word:** दक्षिणे (loc. sg. n. — right; printed दक्षिणे) · ताम् (acc. sg. f. of तद् — her) · करे (loc. sg. m. — hand) · सुभ्रूम् (acc. sg. f. — fair-browed maiden; printed सुम्रूं) · सुन्दः (nom. sg. m. — Sunda) · जग्राह (perf. 3 sg. of √ग्रह् — seized) · पाणिना (instr. sg. m. — with hand) · उपसुन्दः (nom. sg. m. — Upasunda; printed उपसुन्दोपि) · अपि (indecl. — likewise) · जग्राह (perf. 3 sg. of √ग्रह् — seized) · वामे (loc. sg. n. — left) · पाणौ (loc. sg. m. — hand; printed पाणौ) · तिलोत्तमाम् (acc. sg. f. — Tilottamā)
 
 **Imagery, sound & craft:** The picture hangs on maiden, set down in “Sunda seized that fair-browed maiden by”.
 
@@ -239,7 +239,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** What moves at 1.232.14 is Nārada with boon strength in hand: “Intoxicated by the boon granted to”.
 
-**Word-by-word:** वरप्रदानमत्तौ (vara—stopping + pra—forth- + dāna—the act of giving + mattau—any intoxicating drink) · तावौरसेन (uncertain) · बलेन (with strength) · च (and) · धनरत्रमदाभ्यां (uncertain) · च (and) · सुरापानमदेन (surā—the image of a god + pāna—drinking + made—hilarity + na—not) · च (and)
+**Word-by-word:** वरप्रदानमत्तौ (nom. du. m. — intoxicated by the boon granted: वर + प्रदान + मत्त; printed वरप्रदानमत्तौ) · तौ (nom. du. m. of तद् — those two) · औरसेन (instr. sg. n. — innate) · बलेन (instr. sg. n. — by strength) · च (indecl. — and) · धनरत्नमदाभ्याम् (instr. du. m. — by the pride of wealth and jewels: धन + रत्न + मद; printed धनरत्रमदाभ्यां) · च (indecl. — and) · सुरापानमदेन (instr. sg. m. — by the intoxication of liquor: सुरा + पान + मद) · च (indecl. — and)
 
 **Imagery, sound & craft:** Sound and surface meet in boon and strength: “Intoxicated by the boon granted to”.
 
@@ -255,7 +255,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** “maddened by all these intoxications together” — so 1.232.15 sets Nārada and maddened intoxications in motion.
 
-**Word-by-word:** तौ (the two / they) · तु (but / indeed) · पीत्वा (having drunk) · वरं (boon / excellent) · पानं (drink) · मदरक्तान्तलोचनौ (with eyes reddened by passion) · दर्ट्रैव (uncertain) · तां (her / that) · वरारोहां (the fair-hipped lady) · व्यथितौ (distressed) · संबभूवतुः (saṃ—together- + babhūva—was / became + tuḥ—but / indeed)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · तु (indecl. — but) · पीत्वा (gerund of √पा — having drunk) · वरम् (acc. sg. m. — choice) · पानम् (acc. sg. n. — liquor) · मदरक्तान्तलोचनौ (nom. du. m. — with eye-corners reddened by intoxication: मद + रक्त + अन्त + लोचन) · दृष्ट्वा (gerund of √दृश् — on beholding; printed दर्ट्रैव) · एव (indecl. — instantly) · ताम् (acc. sg. f. of तद् — her) · वरारोहाम् (acc. sg. f. — fair-hipped maiden) · व्यथितौ (nom. du. m. pp. of √व्यथ् — smitten) · संबभूवतुः (perf. 3 du. of सम्-√भू — became)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — maddened and intoxications in “maddened by all these intoxications together”.
 
@@ -271,7 +271,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** Here Nārada declared (wife): “She is my wife and your”.
 
-**Word-by-word:** मम (my) · भार्या (wife) · तव (your) · गुरुरिति (uncertain) · सुन्दोऽभ्यभाषत (uncertain) · मम (my) · भार्या (wife) · तव (your) · वधूरुपसुन्दोऽभ्यभाषत (uncertain)
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · भार्या (nom. sg. f. — wife) · तव (gen. sg. of युष्मद् — your) · गुरुः (nom. sg. f. of गुरु? — elder brother's wife) · इति (indecl. — thus) · सुन्दः (nom. sg. m. — Sunda) · अभ्यभाषत (imperf. 3 sg. mid. of अभि-√भाष् — declared) · मम (gen. sg. of अस्मद् — my) · भार्या (nom. sg. f. — wife) · तव (gen. sg. of युष्मद् — your) · वधूः (nom. sg. f. — daughter-in-law) · उपसुन्दः (nom. sg. m. — Upasunda) · अभ्यभाषत (imperf. 3 sg. mid. of अभि-√भाष् — declared)
 
 **Imagery, sound & craft:** The concrete detail is wife: “She is my wife and your”.
 
@@ -287,7 +287,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** 1.232.17 brings Nārada forward on beauty — “maddened by her beauty, they lost”.
 
-**Word-by-word:** नैषा (Vṛddhi form of निष्) · तव (your) · ममैषेति (uncertain) · ततस्तौ (tat—that + as—not- + tau—the two / they) · मन्युराविशत् (uncertain) · तस्या (of him / its) · रूपेण (by form) · संमत्तौ (in the great frenzy) · विगतस्नेहसौहदौ (vi—apart- + gata—gone + sne—[ cf. Gk. νάω + ha—indeed + sau—he / that + hadau—in the heart)
+**Word-by-word:** न (indecl. — not) · एषा (nom. sg. f. of एतद् — she; printed नैषा) · तव (gen. sg. of युष्मद् — yours) · मम (gen. sg. of अस्मद् — mine) · एषा (nom. sg. f. of एतद् — she) · इति (indecl. — thus; printed एषेति) · ततः (indecl. — then) · तौ (acc. du. m. of तद् — the two) · मन्युः (nom. sg. m. — fury) · आविशत् (imperf? aor. 3 sg. of आ-√विश् — entered) · तस्याः (gen. sg. f. of तद् — her) · रूपेण (instr. sg. n. — by beauty) · संमत्तौ (nom. du. m. pp. of सम्-√मद् — maddened) · विगतस्नेहसौहार्दौ (nom. du. m. — devoid of affection and brotherhood: विगत + स्नेह + सौहार्द; printed विगतस्नेहसौहदौ)
 
 **Imagery, sound & craft:** What the eye lands on is beauty — “maddened by her beauty, they lost”.
 
@@ -303,7 +303,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** Nārada moves desire (1.232.18): “and grasping those dreadful maces, deluded”, and then and grasping those dreadful maces, deluded by desire for her.
 
-**Word-by-word:** तस्या (of him / its) · हेतोर्गदे (uncertain) · भीमे (Bhīma) · संगृह्नीतामुभौ (saṃ—together- + gṛh—only ifc. ‘seizing’ + ni—down- + tām—her / that + ubhau—both) · तदा (then) · प्रगृह्य (pra—forth- + gṛh—only ifc. ‘seizing’ + ya—who / which) · च (and) · गदे (Gada) · भीमे (Bhīma) · तस्यां (in her) · तौ (the two / they) · काममोहितौ (kā—who? (f.) + mamo—my + hi—for / indeed + tau—the two / they)
+**Word-by-word:** तस्याः (gen. sg. f. of तद् — for her) · हेतोः (gen. sg. m. of हेतु — sake) · गदे (acc. du. f. — terrible maces) · भीमे (acc. du. f. — dreadful) · संगृह्णीताम्? (perf.? — snatched up; printed संगृह्नीतामुभौ) · उभौ (nom. du. m. — both) · तदा (indecl. — then) · प्रगृह्य (gerund of प्र-√ग्रह् — grasping) · च (indecl. — and) · गदे (acc. du. f. — maces) · भीमे (acc. du. f. — dreadful) · तस्याम् (loc. sg. f. of तद् — for her) · तौ (nom. du. m. of तद् — those two) · काममोहितौ (nom. du. m. pp. of √मुह् — deluded by desire: काम + मोहित)
 
 **Imagery, sound & craft:** “and grasping those dreadful maces, deluded”: the visible furniture of the verse is desire.
 
@@ -319,7 +319,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** The move at 1.232.19 is Nārada's — “smitten by the maces, those two”; what follows in the same breath is smitten by the maces, those two fearful brothers fell to the ground.
 
-**Word-by-word:** अहंपूर्वमहंपूर्वमित्यन्योन्यं (ahaṃ—I + pūrvam—before + ahaṃ—I + pūrvam—before + ityan—to be gone to or towards + yonyaṃ—forming a womb or receptacle) · निजघ्चतुः (uncertain) · तौ (the two / they) · गदाभिहतौ (gadā—a series of sentences + bhi—aspirate of ब + ha—indeed + tau—the two / they) · भीमौ (Bhīma) · पेततुर्धरणीतले (uncertain)
+**Word-by-word:** अहंपूर्वम् (indecl. — I first; printed अहंपूर्वमहंपूर्वमित्यन्योन्यं) · अहंपूर्वम् (indecl. — I first) · इति (indecl. — thus) · अन्योन्यम् (indecl. — one another) · निजघ्नतुः (perf. 3 du. of √हन् — struck down; printed निजघ्चतुः) · तौ (nom. du. m. of तद् — those two) · गदाभिहतौ (nom. du. m. pp. of अभि-√हन् — smitten by the maces: गदा + अभिहत) · भीमौ (nom. du. m. — terrible) · पेततुः (perf. 3 du. of √पत् — fell) · धरणीतले (loc. sg. n. — to the ground: धरणी + तल)
 
 **Imagery, sound & craft:** The picture hangs on brothers, set down in “smitten by the maces, those two”.
 
@@ -335,7 +335,7 @@ The range opens at 1.232.1 with Nārada — having conquered the earth, free of 
 
 **What happens:** At 1.232.20, Nārada moves — “Then those women fled in panic” — and the turn falls on limbs women.
 
-**Word-by-word:** रुधिरेणावसिक्ताङ्गौ (uncertain) · द्वाविवार्कौं (uncertain) · नभक्युतौ (na—not + bhak—aspirate of ब + yutau—uniting) · ततस्ता (tat—that + astā—a missile) · विद्वुता (uncertain) · नार्यः (N. of a man) · स (he / that) · च (and) · दैत्यगणस्तथा (daitya—Daitya + gaṇas—a flock + tat—that + hā—alas)
+**Word-by-word:** रुधिरेण (instr. sg. n. — with blood) · अवसिक्ताङ्गौ (nom. du. m. pp. of अव-√सिच् — with limbs drenched: अवसिक्त + अङ्ग; printed रुधिरेणावसिक्ताङ्गौ) · द्वौ (nom. du. m. of द्वि — two; printed द्वाविवार्कौं) · इव (indecl. — like) · अर्कौ (nom. du. m. — suns) · नभःच्युतौ? (nom. du. m. pp. of च्यु — fallen from the sky: नभस् + च्युत; printed नभक्युतौ) · ततः (indecl. — then) · ताः (nom. pl. f. of तद् — those) · विद्रुताः (nom. pl. f. pp. of वि-√द्रु — fled in panic; printed विद्वुता) · नार्यः (nom. pl. f. — women) · सः (nom. sg. m. of तद् — that) · च (indecl. — and) · दैत्यगणः (nom. sg. m. — Daitya host: दैत्य + गण) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like two suns fallen from the sky” — limbs and women does the picturing.
 

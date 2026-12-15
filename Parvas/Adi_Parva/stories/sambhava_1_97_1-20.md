@@ -192,7 +192,7 @@ Vaiśampāyana said: seeing the host of sages depart, she took her son by the ha
 
 **What happens:** In form and in beauty, in body and in radiance — equal to Duṣyanta indeed is this [boy]: whose son would he be?
 
-**Word-by-word:** पुनः (indecl. — again) · पुनः (indecl. — repeatedly) · अवोचन् (printed अवोचंस्, read अवोचन्; imperf. 3 pl. of √वच् — spoke) · ते (nom. pl. m. of तद् — they) · शाकुन्तलगुणान् (acc. pl. m. — Guṇas of Śakuntala's son: शाकुन्तल + गुण) · अपि (printed गुणानपि, split अपि; indecl. — also) · सिंहेक्षणः (nom. sg. m. — lion-eyed: सिंह + ईक्षण) · सिंहदुष्ट्रः (printed सिंहदुष्ट्रः; nom. sg. m. — lion-necked: सिंह + दुष्ट्र) · सिंहस्कन्धः (nom. sg. m. — lion-shouldered: सिंह + स्कन्ध) · महाभुजः (printed महाभुजः; nom. sg. m. — great-armed: महा + भुज)
+**Word-by-word:** पुनः (indecl. — again) · पुनः (indecl. — repeatedly) · अवोचन् (printed अवोचंस्, read अवोचन्; aor. 3 pl. of √वच् — spoke) · ते (nom. pl. m. of तद् — they) · शाकुन्तलगुणान् (acc. pl. m. — Guṇas of Śakuntala's son: शाकुन्तल + गुण) · अपि (printed गुणानपि, split अपि; indecl. — also) · सिंहेक्षणः (nom. sg. m. — lion-eyed: सिंह + ईक्षण) · सिंहदुष्ट्रः (printed सिंहदुष्ट्रः; nom. sg. m. — lion-necked: सिंह + दुष्ट्र) · सिंहस्कन्धः (nom. sg. m. — lion-shouldered: सिंह + स्कन्ध) · महाभुजः (printed महाभुजः; nom. sg. m. — great-armed: महा + भुज)
 
 **Imagery, sound & craft:** The rhetorical question answers itself: resemblance is proof presented as puzzle.
 

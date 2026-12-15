@@ -234,7 +234,7 @@ That wise King Śantanu, honoured by the gods and royal sages, was righteous-sou
 
 **What happens:** Free of attachment and hatred, moon-pleasing to see; sun-like in splendour, wind-like in speed, Death-like in wrath, earth-like in forbearance.
 
-**Word-by-word:** अरागद्वेषसंयुक्तः (nom. sg. m. — free from attachment and hatred: अ without + राग attachment + द्वेष hatred + संयुक्त joined; printed अरागद्धेषसंयुक्तः) · सोमवत् (indecl. — like the moon) · प्रियदर्शनः (nom. sg. m. — pleasing to behold) · तेजसा (instr. sg. n. — in splendour) · सूर्यकल्पः (nom. sg. m. — sun-like) · अभूत् (imperf. 3 sg. of √bhū — was) · वायुवेगसमः (nom. sg. m. — equal to the wind's speed: वायु wind + वेग speed + सम equal) · जवे (loc. sg. m. — in speed) · अन्तकप्रतिमः (nom. sg. m. — equal to Death) · कोपे (loc. sg. m. — in anger) · क्षमया (instr. sg. f. — in forbearance) · पृथिवीसमः (nom. sg. m. — earth-equal)
+**Word-by-word:** अरागद्वेषसंयुक्तः (nom. sg. m. — free from attachment and hatred: अ without + राग attachment + द्वेष hatred + संयुक्त joined; printed अरागद्धेषसंयुक्तः) · सोमवत् (indecl. — like the moon) · प्रियदर्शनः (nom. sg. m. — pleasing to behold) · तेजसा (instr. sg. n. — in splendour) · सूर्यकल्पः (nom. sg. m. — sun-like) · अभूत् (aor. 3 sg. of √bhū — was) · वायुवेगसमः (nom. sg. m. — equal to the wind's speed: वायु wind + वेग speed + सम equal) · जवे (loc. sg. m. — in speed) · अन्तकप्रतिमः (nom. sg. m. — equal to Death) · कोपे (loc. sg. m. — in anger) · क्षमया (instr. sg. f. — in forbearance) · पृथिवीसमः (nom. sg. m. — earth-equal)
 
 **Imagery, sound & craft:** A simile-armoury in one verse — moon, sun, wind, Death, earth: five cosmic standards mustered to measure one king.
 

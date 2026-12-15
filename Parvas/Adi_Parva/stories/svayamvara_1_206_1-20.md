@@ -19,7 +19,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** At 1.206.1 the narrative presses on Vaiśaṃpāyana: “Having gone to that potter’s workshop, those two …”
 
-**Word-by-word:** गत्वा (having gone) · तु (but / indeed) · तां (her / that) · भार्गवकर्मशालां (the workshop of Bhārgava) · पार्थौं (uncertain) · पृथां (Pṛthā (Kuntī)) · प्राप्य (having reached) · महानुभावौ (great + now / indeed + state / feeling (nom./acc. du.)) · तां (her / that) · याज्ञसेनीं (Yājñasenī (Draupadī)) · परमप्रतीतौ (supreme + … (partial compound) + the two / they) · भिक्षेत्यथावेदयतां (uncertain) · नराग्यौ (the two foremost men)
+**Word-by-word:** गत्वा (gerund of √गम् — having gone) · तु (indecl. — but / indeed) · तां (acc. sg. f. — her) · भार्गवकर्मशालां (acc. sg. f. — potter’s workshop) · पार्थौं (printed पार्थौं, read पार्थौ; nom. du. m. — the two sons of Pṛthā) · पृथां (acc. sg. f. — Pṛthā (Kuntī)) · प्राप्य (gerund of √आप् — having reached) · महानुभावौ (nom. du. m. — great-souled) · तां (acc. sg. m. — her / that) · याज्ञसेनीं (acc. sg. f. — Yājñasenī (Draupadī)) · परमप्रतीतौ (nom. du. m. — greatly delighted) · भिक्षा (nom. sg. f. — alms) · इति (indecl. — as) · अथ (indecl. — then) · अवेदयतां (printed अवेदयतां, read अवेदयताम्; imperf. 3 du. of √विद् — announced) · नराग्यौ (printed नराग्यौ, read नराग्र्यौ; nom. du. m. — the two foremost men)
 
 **Imagery, sound & craft:** The verse paints “Having gone to that potter’s workshop, those two” (1.206.1) — the weight falls on ‘potter’
 
@@ -35,7 +35,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** In 1.206.2 The narrative continues, and the line runs “Remaining inside the hut and not looking at …”
 
-**Word-by-word:** कुटीगता (uncertain) · सा (she / that) · त्वनवेक्ष्य (uncertain) · पुत्रौ (son (nom./acc. du.)) · प्रोवाच (uncertain) · भुङ्केति (‘eat!’) · समेत्य (having come together) · सर्वे (all) · पश्चाद्य (uncertain) · कुन्ती (Kuntī) · प्रसमीक्ष्य (forth / very + having observed) · कृष्णां (Kṛṣṇa (acc. sg. f.)) · कष्टं (uncertain) · मया (by me) · भाषितमित्युवाच (… + youth (partial compound) + and)
+**Word-by-word:** कुटीगता (nom. sg. f. — remaining in the hut) · सा (nom. sg. f. — she / that) · तु (indecl. — and) · अनवेक्ष्य (gerund of √ईक्ष् — not looking at) · पुत्रौ (acc. du. m. — her two sons) · प्रोवाच (perfect 3 sg. of √वच् — said) · भुङ्केति (imper. 2 pl. of √भुज् — enjoy!) · समेत्य (gerund of √इ — having come together) · सर्वे (nom. pl. m. — all) · पश्चाद्य (printed पश्चाद्य, read पश्चात्; indecl. — afterwards) · कुन्ती (nom. sg. f. — Kuntī) · प्रसमीक्ष्य (gerund of √ईक्ष् — having beheld) · कृष्णां (acc. sg. f. — Kṛṣṇā (Draupadī)) · कष्टं (acc. sg. n. — grievous thing) · मया (instr. sg. — by me) · भाषितम् (pp. nom./acc. sg. n. of √भाष् — spoken) · इति (indecl. — thus) · उवाच (perfect 3 sg. of √वच् — exclaimed)
 
 **Imagery, sound & craft:** The line “Remaining inside the hut and not looking at” gives 1.206.2 its picture — the weight falls on ‘remaining’
 
@@ -51,7 +51,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** The action at 1.206.3: The narrative continues in the assembly, saying “Fearful of _adharma_ and pondering deeply, Kuntī took …”
 
-**Word-by-word:** साऽधर्मभीता (she / that + dharma / duty + … (partial compound)) · परिचिन्तयन्ती (uncertain) · तां (her / that) · याज्ञसेनीं (Yājñasenī (Draupadī)) · परमप्रतीताम् (supreme + … (partial compound) + her / that) · पाणौ (uncertain) · गृहीत्वोपजगाम (house (nom. sg. f.) + … + went (partial compound)) · कुन्ती (Kuntī) · युधिष्ठिरं (Yudhiṣṭhira (acc. sg.)) · वाक्यमुवाच (speech / sentence (acc. sg.) + or + and) · चेदम् (uncertain)
+**Word-by-word:** सा (nom. sg. f. — she) · अधर्मभीता (nom. sg. f. — fearful of adharma) · परिचिन्तयन्ती (pres. part. nom. sg. f. of √चिन्त् — pondering) · तां (acc. sg. f. — that) · याज्ञसेनीं (acc. sg. f. — Yājñasenī (Draupadī)) · परमप्रतीताम् (acc. sg. f. — deeply composed) · पाणौ (loc. sg. m. — by the hand) · गृहीत्वा (gerund of √ग्रह् — having taken) · उपजगाम (perfect 3 sg. of √गम् — approached) · कुन्ती (nom. sg. f. — Kuntī) · युधिष्ठिरं (acc. sg. m. — Yudhiṣṭhira (acc. sg.)) · वाक्यम् (acc. sg. n. — speech) · उवाच (perfect 3 sg. of √वच् — spoke) · च (indecl. — and) · इदम् (acc. sg. n. — this)
 
 **Imagery, sound & craft:** Sound and sight meet in “Fearful of _adharma_ and pondering deeply, Kuntī took” (1.206.3): the weight falls on ‘fearful’
 
@@ -67,7 +67,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** The verse (1.206.4) gives Kuntī the floor: “’This daughter of King Drupada has been entrusted …”
 
-**Word-by-word:** इयं (uncertain) · तु (but / indeed) · कन्या (maiden) · द्रुपदस्य (Drupada (gen. sg.)) · राज्ञस्तवानुजाभ्यां (uncertain) · मयि (in me) · संनिसृष्टा (uncertain) · यथोचितं (uncertain) · पुत्र (son) · मयाऽपि (by me + … (partial compound)) · चोक्तं (uncertain) · समेत्य (having come together) · भुङ्केति (‘eat!’) · नृप (king) · प्रमादात् (uncertain)
+**Word-by-word:** इयं (nom. sg. f. — this) · तु (indecl. — but / indeed) · कन्या (nom. sg. f. — maiden) · द्रुपदस्य (gen. sg. m. — Drupada (gen. sg.)) · राज्ञः (gen. sg. m. — of the king) · तव (gen. sg. — your) · अनुजाभ्यां (printed अनुजाभ्यां, read अनुजाभ्याम्; instr. du. m. — by your two younger brothers) · मयि (loc. sg. — in me) · संनिसृष्टा (pp. nom. sg. f. of √सृज् — entrusted) · यथोचितं (acc. sg. n. — as is proper) · पुत्र (voc. sg. m. — son) · मया (instr. sg. — by me) · अपि (indecl. — too) · च (indecl. — and) · उक्तम् (pp. nom./acc. sg. n. of √वच् — spoken) · समेत्य (gerund — having come together) · भुङ्केति (imper. 2 pl. of √भुज् — enjoy!) · नृप (voc. sg. m. — king) · प्रमादात् (abl. sg. m. — out of inadvertence)
 
 **Imagery, sound & craft:** 1.206.4 makes “’This daughter of King Drupada has been entrusted” the visual centre, the weight falls on ‘daughter’
 
@@ -83,7 +83,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** Here (1.206.5) The narrative continues: “’Tell me, O bull of the Kurus, how …”
 
-**Word-by-word:** मया (by me) · कथं (how?) · नानृतमुक्तमद्य (… + today (partial compound)) · भवेत्कुरूणामृषभ (may be + … (partial compound) + indeed) · ब्रवीहि (uncertain) · पञ्चालराजस्य (five (nom. sg. f. / instr.) + … + of this (partial compound)) · सुतामधमो (daughter + … (partial compound)) · न (not) · चोपवर्तेत (uncertain) · न (not) · विभ्रमेच्च (uncertain)
+**Word-by-word:** मया (instr. sg. — by me) · कथं (indecl. — how?) · न (indecl. — not) · अनृतम् (nom./acc. sg. n. — falsehood) · उक्तम् (pp. nom./acc. sg. n. of √वच् — spoken) · अद्य (indecl. — today) · भवेत् (opt. 3 sg. of √भू — may be) · कुरूणाम् (gen. pl. m. — of the Kurus) · ऋषभ (voc. sg. m. — O bull) · ब्रवीहि (imper. 2 sg. of √ब्रू — tell) · पञ्चालराजस्य (gen. sg. m. — of the Pañcāla king) · सुताम् (acc. sg. f. — daughter) · अधर्मः (printed अधमो, read अधर्मः; nom. sg. m. — adharma) · न (indecl. — not) · च (indecl. — and) · उपवर्तेत (opt. 3 sg. of √वृत् — may overtake) · न (indecl. — not) · विभ्रमेत् (printed विभ्रमेच्, read विभ्रमेत्; opt. 3 sg. of √भ्रम् — cause to stray) · च (indecl. — and)
 
 **Imagery, sound & craft:** 1.206.5 turns on the figure “’Tell me, O bull of the Kurus, how”; the weight falls on ‘speech’
 
@@ -99,7 +99,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** In 1.206.6 Vaiśaṃpāyana says, and the line runs “by his mother, that wise king, hero among …”
 
-**Word-by-word:** स (he / that) · एवमुक्तो (thus + … (partial compound)) · मतिमान्नवीरो (thought + … (partial compound) + the hero) · मात्रा (by the mother) · मुहूर्त (a moment) · तु (but / indeed) · विचिन्त्य (having thought) · राजा (king) · कुन्तीं (Kuntī) · समाश्वास्य (uncertain) · कुरुप्रवीरो (Kuru + … (partial compound) + the hero) · धनञ्जयं (Dhanañjaya (Arjuna) (acc. sg.)) · वाक्यमिदं (speech / sentence (acc. sg.) + this) · बभाषे (spoke)
+**Word-by-word:** स (nom. sg. m. — he / that) · एवम् (indecl. — thus) · उक्तः (printed उक्तो, read उक्तः; pp. nom. sg. m. of √वच् — addressed) · मतिमान् (nom. sg. m. — wise) · नवीरः (printed नवीरो, read नृवीरः; nom. sg. m. — hero among men) · मात्रा (instr. sg. f. — by the mother) · मुहूर्त (acc./voc. sg. m. — a moment) · तु (indecl. — but / indeed) · विचिन्त्य (gerund of √चिन्त् — having reflected) · राजा (nom. sg. m. — king) · कुन्तीं (acc. sg. f. — Kuntī) · समाश्वास्य (gerund of √श्वस् — having comforted) · कुरुप्रवीरो (nom. sg. m. — foremost of the Kurus) · धनञ्जयं (acc. sg. m. — Dhanañjaya (Arjuna) (acc. sg.)) · वाक्यम् (acc. sg. n. — words) · इदम् (acc. sg. n. — these) · बभाषे (perfect 3 sg. of √भाष् — spoke)
 
 **Imagery, sound & craft:** 1.206.6 turns on the figure “by his mother, that wise king, hero among”; the weight falls on ‘mother’
 
@@ -115,7 +115,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** 1.206.7 records The narrative continues addressing Phālguna — “’By you, O Phālguna, has Yājñasenī been won …”
 
-**Word-by-word:** त्वया (by you) · जिता (conquered) · फाल्गुन (uncertain) · याज्ञसेनी (uncertain) · त्वयैव (uncertain) · शोभिष्यति (uncertain) · राजपुत्री (the princess) · प्रज्वाल्यतामग्निरमित्रसाह (uncertain) · गृहाण (uncertain) · पाणिं (uncertain) · विधिवत्त्वमस्याः (… + you (partial compound) + of this (nom./acc. pl.))
+**Word-by-word:** त्वया (instr. sg. — by you) · जिता (pp. nom. sg. f. of √जि — won) · फाल्गुन (voc. sg. m. — O Phālguna) · याज्ञसेनी (nom. sg. f. — Yājñasenī) · त्वया (instr. sg. — by you) · एव (indecl. — alone) · शोभिष्यति (fut. 3 sg. of √शुभ् — will shine) · राजपुत्री (nom. sg. f. — the princess) · प्रज्वाल्यताम् (imper. 3 sg. of √ज्वल् — let be kindled) · अग्निः (nom. sg. m. — fire) · अमित्रसाह (voc. sg. m. — O crusher of foes) · गृहाण (imper. 2 sg. of √ग्रह् — take) · पाणिं (acc. sg. m. — hand) · विधिवत् (indecl. — according to rite) · त्वम् (nom. sg. — you) · अस्याः (gen. sg. f. — her)
 
 **Imagery, sound & craft:** The verse paints “’By you, O Phālguna, has Yājñasenī been won” (1.206.7) — the weight falls on ‘phālguna’
 
@@ -131,7 +131,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** At 1.206.8 the scene moves when Arjuna says in the assembly: “’Do not make me a sharer in _adharma_ …”
 
-**Word-by-word:** मा (do not / may not) · मां (me) · नरेन्द्र (O king) · त्वमधर्मभाजं (you + … (partial compound)) · कृथा (uncertain) · न (not) · धर्मोऽयमशिष्टदृष्टः (uncertain) · भवान्निवेश्यः (you (honorific) + … (partial compound) + who / which) · प्रथमं (uncertain) · ततोऽयं (then + whom) · भीमो (uncertain) · महाबाहुरचिन्त्यकर्मा (great + arm + … (partial compound))
+**Word-by-word:** मा (indecl. — do not) · मां (acc. sg. — me) · नरेन्द्र (voc. sg. m. — O lord of men) · त्वम् (nom. sg. — you) · अधर्मभाजम् (printed अधर्मभाजं, read अधर्मभाजम्; acc. sg. m. — sharer in adharma) · कृथा (aorist 2 sg. of √कृ — make) · न (indecl. — not) · धर्मः (nom. sg. m. — dharma) · अयम् (nom. sg. m. — this) · अशिष्टदृष्टः (nom. sg. m. — not sanctioned by the righteous) · भवान् (nom. sg. m. — you) · निवेश्यः (nom. sg. m. — to be married) · प्रथमं (acc. sg. n. — first) · ततः (indecl. — then) · अयम् (nom. sg. m. — this one) · भीमो (printed भीमो, read भीमः; nom. sg. m. — Bhīma) · महाबाहुः (nom. sg. m. — mighty-armed) · अचिन्त्यकर्मा (nom. sg. m. — of unimaginable deeds)
 
 **Imagery, sound & craft:** At 1.206.8 the image is “’Do not make me a sharer in _adharma_” — the weight falls on ‘sharer’
 
@@ -147,7 +147,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** The action at 1.206.9: The narrative continues in the assembly, saying “’then I, and after me Nakula, and lastly …”
 
-**Word-by-word:** अहं (I) · ततो (then) · नकुलोऽनन्तरं (uncertain) · मे (my / to me) · पश्चादयं (… + this one (partial compound)) · सहदेवस्तरस्वी (with + god + … (partial compound)) · वृकोदरोऽहं (uncertain) · च (and) · यमौ (whom (nom./acc. du.)) · च (and) · राजन्नियं (king + down / in + whom) · च (and) · कन्या (maiden) · भवतो (be! / become + … (partial compound)) · नियोज्याः (uncertain)
+**Word-by-word:** अहं (nom. sg. — I) · ततो (indecl. — then) · नकुलः (nom. sg. m. — Nakula) · अनन्तरं (acc. sg. n. — after) · मे (gen. sg. — my / to me) · पश्चात् (indecl. — lastly) · अयम् (nom. sg. m. — this) · सहदेवः (nom. sg. m. — Sahadeva) · तरस्वी (nom. sg. m. — spirited) · वृकोदरः (nom. sg. m. — Vṛkodara) · अहम् (nom. sg. — I) · च (indecl. — and) · यमौ (nom. du. m. — the twins) · च (indecl. — and) · राजन् (voc. sg. m. — O king) · इयं (nom. sg. f. — this) · च (indecl. — and) · कन्या (nom. sg. f. — maiden) · भवतो (printed भवतो, read भवतः; gen. sg. m. — your) · नियोज्याः (nom. pl. m. — subject to command)
 
 **Imagery, sound & craft:** The verse paints “’then I, and after me Nakula, and lastly” (1.206.9) — the weight falls on ‘nakula’
 
@@ -163,7 +163,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** At 1.206.10 the scene moves when The narrative continues in the assembly: “’In this situation, deliberate and do whatever is …”
 
-**Word-by-word:** एवं (thus) · गते (gone (loc. sg.)) · यत्करणीयमत्र (which / that + … + here (partial compound)) · धर्म्यं (uncertain) · यशस्यं (who / which +  (nom. sg.) + whom) · कुरु (Kuru) · तद्धिचिन्त्य (uncertain) · पाञ्चालराजस्य (Pāñcāla + … (partial compound) + who / which) · हितं (for / indeed + him / that) · च (and) · यत्स्यात्प्रशाधि (uncertain) · सर्वे (all) · स्म (indeed (past marker)) · वशे (under control) · स्थितास्ते (uncertain)
+**Word-by-word:** एवं (indecl. — thus) · गते (pp. loc. sg. n. of √गम् — being so) · यत् (nom./acc. sg. n. — whatever) · करणीयम् (nom./acc. sg. n. — to be done) · अत्र (indecl. — in this matter) · धर्म्यं (nom./acc. sg. n. — righteous) · यशस्यं (nom./acc. sg. n. — conducive to renown) · कुरु (imper. 2 sg. of √कृ — do) · तत् (acc. sg. n. — that) · हि (indecl. — indeed) · चिन्त्य (gerund of √चिन्त् — having considered) · पाञ्चालराजस्य (gen. sg. m. — Pāñcāla + … (partial compound) + who / which) · हितं (nom./acc. sg. n. — beneficial) · च (indecl. — and) · यत् (nom. sg. n. — whatever) · स्यात् (opt. 3 sg. of √भू — may be) · प्रशाधि (imper. 2 sg. of √शास् — issue your decree) · सर्वे (nom. pl. m. — all) · स्म (indecl. — indeed (past marker)) · वशे (loc. sg. m. — under control) · स्थिताः (pp. nom. pl. m. of √स्था — standing) · ते (gen. sg. m. — your)
 
 **Imagery, sound & craft:** Imagery in 1.206.10: “’In this situation, deliberate and do whatever is” — the weight falls on ‘situation’
 
@@ -179,7 +179,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** 1.206.11 records Vaiśaṃpāyana says in the assembly — “Understanding Jiṣṇu’s words filled with devotion and affection …”
 
-**Word-by-word:** जिष्णोर्वचनमाज्ञाय (uncertain) · भक्तिस्नेहसमन्वितम् (uncertain) · दृष्टिं (uncertain) · निवेशयामासुः (uncertain) · पाञ्चाल्यां (Pāñcāla (loc. sg. f.)) · पाण्डुनन्दनाः (uncertain)
+**Word-by-word:** जिष्णोः (gen. sg. m. — of Jiṣṇu) · वचनम् (acc. sg. n. — words) · आज्ञाय (gerund of √ज्ञा — having understood) · भक्तिस्नेहसमन्वितम् (acc. sg. n. — filled with devotion and affection) · दृष्टिं (acc. sg. f. — gaze) · निवेशयामासुः (perfect 3 pl. of √विश् — fixed) · पाञ्चाल्यां (loc. sg. f. — upon Pāñcālī) · पाण्डुनन्दनाः (nom. pl. m. — the sons of Pāṇḍu)
 
 **Imagery, sound & craft:** 1.206.11 turns on the figure “Understanding Jiṣṇu’s words filled with devotion and affection”; the weight falls on ‘understanding’
 
@@ -195,7 +195,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** Here (1.206.12) The narrative continues: “Beholding the illustrious Kṛṣṇā looking on there, all …”
 
-**Word-by-word:** दष्ट्ा (bitten) · ते (they / your) · तत्र (there) · पश्यन्तीं (see! + … (partial compound)) · सर्वे (all) · कृष्णां (Kṛṣṇa (acc. sg. f.)) · यशस्विनीम् (the illustrious one (f.)) · संप्रक्ष्यान्योन्यमासीना (uncertain) · हृदयैस्तामधारयन् (heart + … (partial compound))
+**Word-by-word:** दष्ट्ा (printed दष्ट्ा, read दृष्ट्वा; gerund of √दृश् — having beheld) · ते (nom. pl. m. — they / your) · तत्र (indecl. — there) · पश्यन्तीं (pres. part. acc. sg. f. of √दृश् — looking on) · सर्वे (nom. pl. m. — all) · कृष्णां (acc. sg. f. — Kṛṣṇā) · यशस्विनीम् (acc. sg. f. — the illustrious) · संप्रेक्ष्य (printed संप्रक्ष्य, read संप्रेक्ष्य; gerund of √ईक्ष् — having glanced) · अन्योन्यम् (acc. sg. m. — one another) · आसीनाः (printed आसीना, read आसीनाः; pres. part. nom. pl. m. of √आस् — seated) · हृदयैः (instr. pl. n. — within their hearts) · ताम् (acc. sg. f. — her) · अधारयन् (imperf. 3 pl. of √धृ — held)
 
 **Imagery, sound & craft:** The picture at 1.206.12 is built from “Beholding the illustrious Kṛṣṇā looking on there, all” — the weight falls on ‘illustrious’
 
@@ -211,7 +211,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** 1.206.13 records The narrative continues in the assembly — “For as all those heroes of immeasurable energy …”
 
-**Word-by-word:** तेषां (of them) · तु (but / indeed) · द्रौपदीं (Draupadī (acc. sg.)) · दषट्टा (bitten (OCR variant)) · सर्वेषाममितौजसाम् (of all + … (partial compound)) · संप्रमध्येन्द्रियग्रामं (uncertain) · प्रादुरासीन्मनोभवः (uncertain)
+**Word-by-word:** तेषां (gen. pl. m. — of them) · तु (indecl. — but / indeed) · द्रौपदीं (acc. sg. f. — Draupadī (acc. sg.)) · दषट्टा (printed दषट्टा, read दृष्ट्वा; gerund of √दृश् — having beheld) · सर्वेषाम् (gen. pl. m. — of all) · अमितौजसाम् (gen. pl. m. — of immeasurable energy) · संप्रमथ्य (printed संप्रमध्ये, read संप्रमथ्य; gerund of √मथ् — having churned) · इन्द्रियग्रामं (acc. sg. m. — host of senses) · प्रादुः (indecl. — manifest) · आसीत् (imperf. 3 sg. of √अस् — arose) · मनोभवः (nom. sg. m. — Manobhava (the god of love))
 
 **Imagery, sound & craft:** The picture at 1.206.13 is built from “For as all those heroes of immeasurable energy” — the weight falls on ‘heroes’
 
@@ -227,7 +227,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** 1.206.14 turns on The narrative's words: “Indeed, the desirable form of Pāñcālī had been …” in the assembly
 
-**Word-by-word:** काम्यं (uncertain) · हि (for / indeed) · रूपं (form (acc. sg.)) · पाञ्चाल्या (Pāñcāla (instr. sg. f.)) · विधात्रा (uncertain) · विहितं (apart / very + for / indeed + him / that) · स्वयम् (himself / herself) · बभूवाधिकमन्याभ्यः (uncertain) · सर्वभूतमनोहरम् (all + … (partial compound))
+**Word-by-word:** काम्यं (nom. sg. n. — desirable) · हि (indecl. — for / indeed) · रूपं (nom. sg. n. — form) · पाञ्चाल्या (printed पाञ्चाल्या, read पाञ्चाल्याः; gen. sg. f. — of Pāñcālī) · विधात्रा (instr. sg. m. — by the Creator) · विहितं (pp. nom. sg. n. of √धा — fashioned) · स्वयम् (indecl. — himself) · बभूव (perfect 3 sg. of √भू — was) · अधिकम् (acc. sg. n. — surpassing) · अन्याभ्यः (abl. pl. f. — than other women) · सर्वभूतमनोहरम् (nom. sg. n. — enchanting every living being)
 
 **Imagery, sound & craft:** 1.206.14 makes “Indeed, the desirable form of Pāñcālī had been” the visual centre, the weight falls on ‘indeed’
 
@@ -243,7 +243,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** The narrative takes the scene at 1.206.15: “Discerning their outward signs and inner feelings, Yudhiṣṭhira …”
 
-**Word-by-word:** तेषामाकारभावज्ञः (of them + … (partial compound) + state / feeling + … (partial compound)) · कुन्तीपुत्रो (son of Kuntī) · युधिष्ठिरः (Yudhiṣṭhira) · द्वैपायनवचः (… + words (partial compound)) · कृत्त्रं (uncertain) · सस्मार (uncertain) · मनुजर्षभः (uncertain)
+**Word-by-word:** तेषाम् (gen. pl. m. — of them) · आकारभावज्ञः (nom. sg. m. — knowing their gestures and feelings) · कुन्तीपुत्रो (nom. sg. m. — son of Kuntī) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · द्वैपायनवचः (acc. sg. n. — words of Dvaipāyana) · कृत्त्रं (printed कृत्त्रं, read कृत्स्नम्; acc. sg. n. — in full) · सस्मार (perfect 3 sg. of √स्मृ — recalled) · मनुजर्षभः (nom. sg. m. — bull among men)
 
 **Imagery, sound & craft:** At 1.206.15 the image is “Discerning their outward signs and inner feelings, Yudhiṣṭhira” — the weight falls on ‘discerning’
 
@@ -259,7 +259,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** Here (1.206.16) The narrative continues: “Fearing mutual dissension, the king spoke to his …”
 
-**Word-by-word:** अब्रवीत्सहितान्भ्रातृन्मिथो (said + accompanied + … (partial compound)) · भेदभयान्नपः (uncertain) · सर्वेषां (of all) · द्रौपदी (Draupadī) · भार्या (wife) · भविष्यति (will be) · हि (for / indeed) · नः (our / us) · शुभा (uncertain)
+**Word-by-word:** अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · सहितान् (pp. acc. pl. m. of √सह् — assembled) · भ्रातृन् (acc. pl. m. — brothers) · मिथः (indecl. — mutually) · भेदभयात् (abl. sg. n. — from fear of dissension) · नृपः (printed नपः, read नृपः; nom. sg. m. — the king) · सर्वेषां (gen. pl. m. — of all) · द्रौपदी (nom. sg. f. — Draupadī) · भार्या (nom. sg. f. — wife) · भविष्यति (fut. 3 sg. of √भू — will be) · हि (indecl. — for / indeed) · नः (gen. pl. — our / us) · शुभा (nom. sg. f. — auspicious)
 
 **Imagery, sound & craft:** 1.206.16 makes “Fearing mutual dissension, the king spoke to his” the visual centre, the weight falls on ‘fearing’
 
@@ -275,7 +275,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** At 1.206.17 the narrative presses on Janamejaya: “’Why did Keśava, though present and fully capable …”
 
-**Word-by-word:** सताऽपि (uncertain) · शक्तेन (capable) · च (and) · केशवेन (Keśava (Kṛṣṇa) (instr. sg.)) · सज्यं (strung (bow)) · धनुस्तन्न (uncertain) · कृतं (done) · किमर्थम् (uncertain) · विद्द्धं (uncertain) · च (and) · लक्ष्यं (target) · न (not) · च (and) · कस्य (whose?) · हेतोराचक्ष्व (uncertain) · तन्मे (uncertain) · द्विपदां (uncertain) · वरिष्ठ (uncertain)
+**Word-by-word:** सता (instr. sg. m. — being present) · अपि (indecl. — though) · शक्तेन (instr. sg. m. — capable) · च (indecl. — and) · केशवेन (instr. sg. m. — Keśava (Kṛṣṇa) (instr. sg.)) · सज्यं (nom./acc. sg. n. — strung) · धनुः (nom./acc. sg. n. — bow) · तत् (nom./acc. sg. n. — that) · न (indecl. — not) · कृतं (pp. nom./acc. sg. n. of √कृ — made) · किमर्थम् (indecl. — why) · विद्द्धं (printed विद्द्धं, read विद्धम्; pp. nom./acc. sg. n. of √व्यध् — pierced) · च (indecl. — and) · लक्ष्यं (nom./acc. sg. n. — target) · न (indecl. — not) · च (indecl. — and) · कस्य (gen. sg. m. — of what) · हेतोः (gen. sg. m. — reason) · आचक्ष्व (imper. 2 sg. of √चक्ष् — tell) · तत् (acc. sg. n. — this) · मे (dat. sg. — to me) · द्विपदां (gen. pl. m. — of bipeds) · वरिष्ठ (voc. sg. m. — O foremost)
 
 **Imagery, sound & craft:** Sound and sight meet in “’Why did Keśava, though present and fully capable” (1.206.17): the weight falls on ‘keśava’
 
@@ -291,7 +291,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** The action at 1.206.18: Vaiśaṃpāyana says in the assembly, saying “’Though fully capable, Kṛṣṇa did not string that …”
 
-**Word-by-word:** शक्तेन (capable) · कृष्णेन (Kṛṣṇa (instr. sg.)) · च (and) · कार्मुकं (uncertain) · तन्नारोपितं (uncertain) · ज्ञातुकामेन (uncertain) · पार्थान् (Pārtha (Arjuna) (acc. pl.)) · परिश्रवादेव (around + … + god (partial compound)) · बभूव (became / was) · लोके (in the world) · जीवन्ति (live) · पार्था (Pārtha (Arjuna) (nom. sg. f. / instr.)) · इति (thus) · निश्चयोऽस्य (uncertain)
+**Word-by-word:** शक्तेन (instr. sg. m. — capable) · कृष्णेन (instr. sg. m. — Kṛṣṇa (instr. sg.)) · च (indecl. — and) · कार्मुकं (nom./acc. sg. n. — bow) · तत् (nom./acc. sg. n. — that) · न (indecl. — not) · आरोपितम् (printed आरोपितं, read आरोपितम्; pp. nom./acc. sg. n. of √रुह् — strung) · ज्ञातुकामेन (instr. sg. m. — desirous of knowing) · पार्थान् (acc. pl. m. — the Pārthas) · परिश्रवात् (abl. sg. m. — from report) · एव (indecl. — alone) · बभूव (perfect 3 sg. of √भू — became / was) · लोके (loc. sg. m. — in the world) · जीवन्ति (pres. 3 pl. of √जीव् — live) · पार्था (printed पार्था, read पार्थाः; nom. pl. m. — the Pārthas) · इति (indecl. — thus) · निश्चयः (printed निश्चयो, read निश्चयः; nom. sg. m. — certainty) · अस्य (gen. sg. m. — his)
 
 **Imagery, sound & craft:** Imagery in 1.206.18: “’Though fully capable, Kṛṣṇa did not string that” — the weight falls on ‘though’
 
@@ -307,7 +307,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** 1.206.19 turns on The narrative's words: “’Seeing the other kings incapable of bending that …” in the assembly
 
-**Word-by-word:** अन्यानशक्तान्नूपतीन्समीक्ष्य (not / un- + … + having observed (partial compound)) · स्वयंवरे (himself / herself + … (partial compound)) · कार्मुकेणोत्तमेन (uncertain) · धनञ्जयस्तद्द्धनुरेकवीरः (Dhanañjaya (Arjuna) (nom. sg.) + that + … + hero (partial compound)) · सज्यं (strung (bow)) · करोतीत्यभिवीक्ष्य (uncertain) · कृष्णः (Kṛṣṇa)
+**Word-by-word:** अन्यान् (acc. pl. m. — other) · अशक्तान् (acc. pl. m. — incapable) · नृपतीन् (printed नूपतीन्, read नृपतीन्; acc. pl. m. — kings) · समीक्ष्य (gerund of √ईक्ष् — having observed) · स्वयंवरे (loc. sg. m. — at the svayaṃvara) · कार्मुकेण (instr. sg. n. — with the bow) · उत्तमेन (instr. sg. n. — supreme) · धनञ्जयः (nom. sg. m. — Dhanañjaya) · तत् (acc. sg. n. — that) · धनुः (acc. sg. n. — bow) · एकवीरः (nom. sg. m. — matchless hero) · सज्यं (acc. sg. n. — strung) · करोति (pres. 3 sg. of √कृ — would make) · इति (indecl. — that) · अभिवीक्ष्य (gerund of √ईक्ष् — having reflected) · कृष्णः (nom. sg. m. — Kṛṣṇa)
 
 **Imagery, sound & craft:** 1.206.19 makes “’Seeing the other kings incapable of bending that” the visual centre, the weight falls on ‘seeing’
 
@@ -323,7 +323,7 @@ Opening at 1.206.1 with “Having gone to that potter’s workshop”, the range
 
 **What happens:** Here (1.206.20) The narrative continues: “’Thinking thus to himself and seeking by various …”
 
-**Word-by-word:** इति (thus) · स्वयं (himself) · वासुदेवो (Vāsudeva) · विचिन्त्य (having thought) · पार्थान्विवित्सन्विविधैरुपायैः (uncertain) · न (not) · तद्द्धनुः (… + bow (partial compound)) · सज्यमियेष (uncertain) · कर्तु (to do) · बभूवुरस्येष्टतमा (uncertain) · हि (for / indeed) · पार्थाः (the Pārthas)
+**Word-by-word:** इति (indecl. — thus) · स्वयं (indecl. — to himself) · वासुदेवो (nom. sg. m. — Vāsudeva) · विचिन्त्य (gerund of √चिन्त् — having thought) · पार्थान् (acc. pl. m. — the Pārthas) · विवित्सन् (pres. part. nom. sg. m. of √विद् — wishing to identify) · विविधैः (instr. pl. m. — various) · उपायैः (instr. pl. m. — by means) · न (indecl. — not) · तत् (acc. sg. n. — that) · धनुः (acc. sg. n. — bow) · सज्यम् (acc. sg. n. — strung) · इयेष (perfect 3 sg. of √इष् — wished) · कर्तु (printed कर्तु, read कर्तुम्; infinitive of √कृ — to make) · बभूवुः (perfect 3 pl. of √भू — were) · अस्य (gen. sg. m. — to him) · इष्टतमाः (printed इष्टतमा, read इष्टतमाः; nom. pl. m. — dearest) · हि (indecl. — for / indeed) · पार्थाः (nom. pl. m. — the Pārthas)
 
 **Imagery, sound & craft:** The line “’Thinking thus to himself and seeking by various” gives 1.206.20 its picture — the weight falls on ‘thinking’
 

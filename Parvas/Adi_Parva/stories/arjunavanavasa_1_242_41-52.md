@@ -31,7 +31,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** Subhadrā is the mover at 1.242.41: “Bhadrā was a fitting match for”, which puts beauty youth on the table.
 
-**Word-by-word:** सा (she / that) · जिष्णुमधिकं (jiṣṇum—Jiṣṇu (Arjuna) + adhikaṃ—exceedingly) · भेजे (took (seat)) · सुभद्रा (Subhadrā) · चारुदर्शना (fair to look on) · पार्थस्य (of Pārtha) · सद्दशी (uncertain) · भद्रा (Bhadrā (Subhadrā)) · रूपेण (by form) · वयसा (by age) · तथा (so / thus)
+**Word-by-word:** सा (nom. sg. f. of तद् — that) · जिष्णुम् (acc. sg. m. of जिष्णु — to Jiṣṇu) · अधिकं (indecl. — exceedingly) · भेजे (perf. 3 sg. middle of √भज् — devoted herself) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · चारुदर्शना (nom. sg. f. of चारुदर्शना — lovely) · पार्थस्य (gen. sg. m. of पार्थ — for Pārtha) · सदृशी (printed सद्दशी, read सदृशी; nom. sg. f. of सदृशी — a fitting match) · भद्रा (nom. sg. f. of भद्रा — Bhadrā) · रूपेण (instr. sg. n. of रूप — in beauty) · वयसा (instr. sg. n. of वयस् — in youth) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** What the eye lands on is beauty and youth — “Bhadrā was a fitting match for”.
 
@@ -47,7 +47,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** 1.242.42 has Arjuna spoke form gods: “And Pārtha too is a fitting”.
 
-**Word-by-word:** सुभद्रायाश्च (and of Subhadrā) · पार्थोऽपि (Pārtha (nom.) + also / even) · सद्ृशो (like) · रूपलक्षणैः (rūpa—form + lakṣa—or n + ṇaiḥ—Vṛddhi form of निः) · इत्यूचुश्च (uncertain) · तदा (then) · देवाः (gods) · प्रीताः (pleased) · सेन्द्रपुरोगमाः (sendra—accompanied by or together with Indra + purog—in comp. for पुरस् + am—not- + āḥ—toward-)
+**Word-by-word:** सुभद्रायाः (gen. sg. f. of सुभद्रा — for Subhadrā) · च (indecl. — and) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · अपि (indecl. — too) · सदृशः (nom. sg. m. of सदृश — a fitting match) · रूपलक्षणैः (instr. pl. n. of रूपलक्षण — in form and auspicious marks) · इति (indecl. — thus) · ऊचुः (perf. 3 pl. of √वच् — spoke) · च (indecl. — and) · तदा (indecl. — then) · देवाः (nom. pl. m. of देव — the gods) · प्रीताः (pp. nom. pl. m. of √प्री — delighted) · सेन्द्रपुरोगमाः (nom. pl. m. of सेन्द्रपुरोगमा — headed by Indra)
 
 **Imagery, sound & craft:** “And Pārtha too is a fitting”: the visible furniture of the verse is form and gods.
 
@@ -63,7 +63,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** The verse opens with Apsarases in play — “Having thus established them in matrimony” — before attention shifts to gods.
 
-**Word-by-word:** एवं (thus) · निवेश्य (having placed) · देवास्ते (devās—Hibiscus Mutabilis or Marsilia Quadrifolia + te—they / your) · गन्धर्वैः (Durgā) · साप्सरोगणैः (sāp—strong form of 2. सप् q.v + sa—he / that + roga—a diseased spot + ṇaiḥ—Vṛddhi form of निः) · आमन्त्रय (uncertain) · यादवाः (the Yādavas) · सर्वे (all) · विप्रजम्मुर्यथागतम् (uncertain)
+**Word-by-word:** एवं (indecl. — thus) · निवेश्य (gerund of नि + √विश् (caus.) — having established) · देवाः (nom. pl. m. of देव — those gods) · ते (nom. pl. m. of तद् — those) · गन्धर्वैः (instr. pl. m. of गन्धर्व — together with the Gandharvas) · साप्सरोगणैः (instr. pl. m. of साप्सरोगण — and hosts of Apsarases) · आमन्त्र्य (printed आमन्त्रय, read आमन्त्र्य; gerund of आ + √मन्त्र् (caus.) — took leave of) · यादवाः (nom. pl. m. of यादव — all the Yādavas) · सर्वे (nom. pl. m. of सर्व — all) · विप्रजग्मुः (printed विप्रजम्मुर्, read विप्रजग्मुः; perf. 3 pl. of वि + प्र + √गम् — departed) · यथागतम् (indecl. — whence they had come)
 
 **Imagery, sound & craft:** The picture hangs on gods, set down in “Having thus established them in matrimony”.
 
@@ -79,7 +79,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** What moves at 1.242.44 is Arjuna with delight in hand: “The Yādavas too, having taken leave”.
 
-**Word-by-word:** यादवाः (the Yādavas) · पार्थमामन्त्य (pārtha—Pārtha (Arjuna) + mā—do not / may not + mant—in comp. for 1. मद् + ya—who / which) · अन्तर्द्रीपं (inner island) · गतास्तदा (uncertain) · वासुदेवस्तदा (vā—or + su—well- + devas—god + tadā—then) · पार्थमुवाच (pārtham—Pārtha (Arjuna) + uvāca—said) · यदुनन्दनः (N. of Akrūra)
+**Word-by-word:** यादवाः (nom. pl. m. of यादव — the Yādavas) · पार्थम् (acc. sg. m. of पार्थ — of Pārtha) · आमन्त्र्य (gerund of आ + √मन्त्र् (caus.) — having taken leave) · अन्तर्द्वीपं (printed अन्तर्द्रीपं, read अन्तर्द्वीपं; acc. sg. m. of अन्तर्द्वीप — to Antardvīpa) · गताः (pp. nom. pl. m. of √गम् — returned) · तदा (indecl. — then) · वासुदेवः (nom. sg. m. of वासुदेव — Vāsudeva) · तदा (indecl. — thereupon) · पार्थम् (acc. sg. m. of पार्थ — to Pārtha) · उवाच (perf. 3 sg. of √वच् — spoke) · यदुनन्दनः (nom. sg. m. of यदुनन्दन — delight of the Yadus)
 
 **Imagery, sound & craft:** Sound and surface meet in delight: “The Yādavas too, having taken leave”.
 
@@ -95,7 +95,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** “Having dwelt here for twenty-two days” — so 1.242.45 sets Having and chariot in motion.
 
-**Word-by-word:** द्वाविंशद्दिवसान्पार्थ (uncertain) · इहोष्य (uncertain) · भरतर्षभ (O bull of the Bhāratas) · मामकं (mā—do not / may not + makaṃ—mn. g. अर्धर्चा दि) · रथमारुह्य (ratha—chariot + mā—do not / may not + ruh—rising + ya—who / which) · शैव्यसुग्रीवयोजितम् (uncertain)
+**Word-by-word:** द्वाविंशत् (indecl. — twenty-two) · दिवसान् (acc. pl. m. of दिवस — days) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · इह (indecl. — here) · उष्य (gerund of √वस् — having dwelt) · भरतर्षभ (voc. sg. m. of भरतर्षभ — bull of the Bharatas) · मामकं (acc. sg. m. of मामक — my own) · रथम् (acc. sg. m. of रथ — chariot) · आरुह्य (gerund of आ + √रुह् — mount) · शैव्यसुग्रीवयोजितम् (acc. sg. m. of शैव्यसुग्रीवयोजित — yoked with Śaibya and Sugrīva)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — chariot in “Having dwelt here for twenty-two days”.
 
@@ -111,7 +111,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** Here Subhadrā moves (palace): “Meanwhile, dwell self-restrained in the guise”.
 
-**Word-by-word:** सुभद्रया (Subhadrā) · सुखं (happiness) · पार्थ (Pārtha (Arjuna)) · खाण्डवप्रस्थमाविश (Khāṇḍavaprastha entered) · यादवैः (Yādava) · सहितः (accompanied) · पश्चादागमिष्यामि (paś—only Pres. Ā. P. प॑श्यति + cādā—a Gaṇa of Pāṇ. 1-4 + gamiṣyāmi—I will go) · भारत (Bhārata (descendant of Bharata)) · यतिवेषेण (yati—‘a striver’ + veṣe—dress + ṇa—not) · नियतो (the fixed order of things) · वस (or n. dwelling) · त्वं (you) · रुक्मिणीगृहे (rukmi—in comp. for रुक्मिन् + ṇi—down- + gṛhe—in the house)
+**Word-by-word:** सुभद्रया (instr. sg. f. of सुभद्रा — with Subhadrā) · सुखं (indecl. — happily) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · खाण्डवप्रस्थम् (acc. sg. m. of खाण्डवप्रस्थ — Khāṇḍavaprastha) · आविश (imper. 2 sg. of आ + √विश् — enter) · यादवैः (instr. pl. m. of यादव — with the Yādavas) · सहितः (nom. sg. m. of सहित — accompanied) · पश्चात् (indecl. — afterward) · आगमिष्यामि (fut. 1 sg. of आ + √गम् — I shall come) · भारत (voc. sg. m. of भारत — O Bhārata) · यतिवेषेण (instr. sg. m. of यतिवेष — in the guise of an ascetic) · नियतः (pp. nom. sg. m. of नि + √यम् — self-restrained) · वस (imper. 2 sg. of √वस् — dwell) · त्वं (nom. sg. of त्वद् — you) · रुक्मिणीगृहे (loc. sg. n. of रुक्मिणीगृह — in Rukmiṇī’s palace)
 
 **Imagery, sound & craft:** The concrete detail is palace: “Meanwhile, dwell self-restrained in the guise”.
 
@@ -127,7 +127,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** Vaiśampāyana declares having antardvīpa outright: “Having completed his marriage, Pārtha then”.
 
-**Word-by-word:** एवमुक्त्वा (having said this) · प्रचक्राम (uncertain) · अन्तर्द्ीपं (the inner island) · जनार्दनः (Janārdana (Kṛṣṇa)) · कृतोद्धाहस्ततः (uncertain) · पार्थः (Pārtha (Arjuna)) · कृतकार्योऽभवत्तदा (an attained object + bha—aspirate of ब + vat—an affix + tadā—then)
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · प्रचक्राम (perf. 3 sg. of प्र + √क्रम् — set out) · अन्तर्द्वीपं (printed अन्तर्द्ीपं, read अन्तर्द्वीपं; acc. sg. m. of अन्तर्द्वीप — for Antardvīpa) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana) · कृतोद्वाहः (printed कृतोद्धाहस्, read कृतोद्वाहः; nom. sg. m. of कृतोद्वाह — having completed his marriage) · ततः (indecl. — then) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · कृतकार्यः (nom. sg. m. of कृतकार्य — his purpose fulfilled) · अभवत् (imperf. 3 sg. of √भू — felt) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** What the eye lands on is having and antardvīpa — “Having completed his marriage, Pārtha then”.
 
@@ -143,7 +143,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** Arjuna became affection became (1.242.48): “The affection of high-souled Pārtha became”.
 
-**Word-by-word:** तस्यां (in her) · चोपगतो (uncertain) · भावः (state / feeling) · पार्थस्य (of Pārtha) · सुमहात्मनः (very magnanimous) · तस्मिन्भावः (tasmin—in him/that + bhā—the shadow of a gnomon + vaḥ—your) · सुभद्राया (of Subhadrā) · अन्योन्यं (mutually) · समवर्धत (uncertain)
+**Word-by-word:** तस्यां (loc. sg. f. of तद् — upon her) · च (indecl. — and) · उपगतः (pp. nom. sg. m. of उप + √गम् — became deeply fixed) · भावः (nom. sg. m. of भाव — affection) · पार्थस्य (gen. sg. m. of पार्थ — of Pārtha) · सुमहात्मनः (gen. sg. m. of सुमहात्मन् — high-souled) · तस्मिन् (loc. sg. m. of तद् — for him) · भावः (nom. sg. m. of भाव — affection) · सुभद्रायाः (gen. sg. f. of सुभद्रा — of Subhadrā) · अन्योन्यं (indecl. — in return) · समवर्धत (imperf. 3 sg. middle of सम् + √वृध् — grew ever greater)
 
 **Imagery, sound & craft:** “The affection of high-souled Pārtha became”: the visible furniture of the verse is affection and became.
 
@@ -159,7 +159,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** The move at 1.242.49 is Bharatas's — “Thus that heroic bull of the”.
 
-**Word-by-word:** स (he / that) · तथा (so / thus) · युयुजे (uncertain) · वीरो (the hero) · भद्रया (with Subhadrā) · भरतर्षभः (bull of the Bhāratas) · अभिनिष्पन्नया (abhi—toward- + niṣ—for निस् + panna—fallen + yā—who / which (f.)) · रामः (Rāma) · सीतयेव (uncertain) · समन्वितः (accompanied)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · तथा (indecl. — thus) · युयुजे (perf. 3 sg. middle of √युज् — was united) · वीरः (nom. sg. m. of वीर — heroic) · भद्रया (instr. sg. f. of भद्रा — with Bhadrā) · भरतर्षभः (nom. sg. m. of भरतर्षभ — bull of the Bharatas) · अभिनिष्पन्नया (instr. sg. f. of अभिनिष्पन्ना — with the accomplished) · रामः (nom. sg. m. of राम — Rāma) · सीतया (instr. sg. f. of सीता — with Sītā) · इव (indecl. — even as) · समन्वितः (pp. nom. sg. m. of सम् + अनु + √इ — united)
 
 **Imagery, sound & craft:** The picture hangs on bull and bharatas, set down in “Thus that heroic bull of the”.
 
@@ -175,7 +175,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** At 1.242.50, Arjuna moves — “Moreover, Jiṣṇu recognized her to be” — and the turn falls on beauty gods.
 
-**Word-by-word:** अपि (also / even) · जिष्णुर्विज्ञे (uncertain) · तां (her / that) · हीं (uncertain) · श्रियं (fortune) · सन्नतिक्रियाम् (san—in comp. for सत् + nati—bending + kriyām—bodily action) · देवतानां (deity) · वरस्त्रीणां (uncertain) · रूपेण (by form) · सदृशीं (uncertain) · सतीम् (n. a kind of sacrificial vessel)
+**Word-by-word:** अपि (indecl. — moreover) · जिष्णुः (nom. sg. m. of जिष्णु — Jiṣṇu) · विज्ञाय (printed विज्ञे, read विज्ञाय; gerund of वि + √ज्ञा — recognized) · तां (acc. sg. f. of तद् — her) · ह्रीं (printed हीं, read ह्रीं; acc. sg. f. of ह्री — Modesty) · श्रियं (acc. sg. f. of श्री — Fortune) · सन्नतिक्रियाम् (acc. sg. f. of सन्नतिक्रिया — and humble devotion) · देवतानां (gen. pl. f. of देवता — of the gods) · वरस्त्रीणां (gen. pl. f. of वरस्त्री — foremost ladies) · रूपेण (instr. sg. n. of रूप — in beauty) · सदृशीं (acc. sg. f. of सदृशी — equal) · सतीम् (acc. sg. f. of सती — a virtuous woman)
 
 **Imagery, sound & craft:** Sound and surface meet in beauty and gods: “Moreover, Jiṣṇu recognized her to be”.
 
@@ -191,7 +191,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** Vaiśampāyana is the mover at 1.242.51: “Endowed by nature with grace and”, which puts nature grace on the table.
 
-**Word-by-word:** स (he / that) · प्रकृत्या (pra—forth- + kṛt—only ifc + yā—who / which (f.)) · श्रिया (with fortune) · दीप्या (uncertain) · संदिदीपे (uncertain) · तयाऽधिकम् (by her + exceedingly) · उद्यत्सहस्रदीप्तांशुः (ud—up- + yat—which / that + sahasra—thousand + dīptāṃśuḥ—‘hot-rayed’) · शरदीव (uncertain) · दिवाकरः (‘day-maker’)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · प्रकृत्या (instr. sg. f. of प्रकृति — by nature) · श्रिया (instr. sg. f. of श्री — with grace) · दीप्त्या (printed दीप्या, read दीप्त्या; instr. sg. f. of दीप्ति — with radiance) · संदिदीपे (perf. 3 sg. middle of सम् + √दीप् — blazed) · तया (instr. sg. f. of तद् — through her) · अधिकम् (indecl. — all the more) · उद्यत्सहस्रदीप्तांशुः (nom. sg. m. of उद्यत्सहस्रदीप्तांशु — with its thousand blazing rays) · शरदि (loc. sg. f. of शरद् — in autumn) · इव (indecl. — like) · दिवाकरः (nom. sg. m. of दिवाकर — the sun)
 
 **Imagery, sound & craft:** The likeness “like the rising sun with its thousand blazing rays in” fixes nature and grace in the mind rather than stating it bare.
 
@@ -207,7 +207,7 @@ The range opens at 1.242.41 with Subhadrā — that lovely Subhadrā devoted her
 
 **What happens:** 1.242.52 has Vaiśampāyana remained men maidens: “And that illustrious lady, deeply enamored”.
 
-**Word-by-word:** सा (she / that) · तु (but / indeed) · तं (him / that) · मनुजव्याघ्रमनुरक्ता (manuja—‘ Manu -born’ + vyāghra—a tiger + manu—thinking + raktā—lac) · यशस्विनी (the illustrious woman) · कन्यापुरगता (kan—[ cf. का + yā—who / which (f.) + pura—city + gatā—gone) · भूत्वा (having become) · तत्परा (tat—that + parā—a foreign country) · समपद्यत (happened / became)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तु (indecl. — and) · तं (acc. sg. m. of तद् — of him) · मनुजव्याघ्रम् (acc. sg. m. of मनुजव्याघ्र — tiger among men) · अनुरक्ता (nom. sg. f. of अनुरक्ता — deeply enamored) · यशस्विनी (nom. sg. f. of यशस्विनी — illustrious lady) · कन्यापुरगता (nom. sg. f. of कन्यापुरगता — remained within the maidens’ quarters) · भूत्वा (gerund of √भू — having become) · तत्परा (nom. sg. f. of तत्परा — wholly devoted to him) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — became)
 
 **Imagery, sound & craft:** The concrete detail is men and maidens: “And that illustrious lady, deeply enamored”.
 

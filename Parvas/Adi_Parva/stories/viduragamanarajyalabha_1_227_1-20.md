@@ -31,7 +31,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on sons: “Then Duryodhana’s queen, the daughter of”.
 
-**Word-by-word:** दु्ोधनस्य (uncertain) · महिषी (uncertain) · काशिराजसुता (kāśi—‘shining’ + rāja—in comp. for 1. राजन् + sutā—daughter) · तदा (then) · धृतराष्ट्रस्य (of Dhṛtarāṣṭra) · पुत्राणां (of sons) · वधूभिः (vadhūb—a daughter-in-law + hiḥ—for / indeed) · सहिता (accompanied) · तदा (then)
+**Word-by-word:** दुर्योधनस्य (gen. sg. m. — of Duryodhana; printed दु्ोधनस्य) · महिषी (nom. sg. f. — queen) · काशिराजसुता (nom. sg. f. — the daughter of the king of Kāśī: काशिराज + सुता) · तदा (indecl. — then) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra) · पुत्राणाम् (gen. pl. m. — of the sons) · वधूभिः (instr. pl. f. — with the daughters-in-law) · सहिता (nom. sg. f. pp. of सह् — accompanied) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The picture hangs on sons, set down in “Then Duryodhana’s queen, the daughter of”.
 
@@ -47,7 +47,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** 1.227.2 has Śrī honored welcomed virtuous: “welcomed the virtuous Pāñcālī like a”.
 
-**Word-by-word:** पाञ्चालीं (the Pañcāla princess (acc.)) · प्रतिजग्राह (prati—against- + jagrāha—took) · साध्वीं (a chaste or virtuous woman) · श्रियमिवापराम् (śri—or श्रै + yam—whom + ivā—like + parām—a foreign country) · पूजयामास (honoured) · पूजाहां (uncertain) · शचीदेवीमिवागताम् (śacī—Śacī + devīmi—goddess + vāga—in comp. for वाच् + tām—her / that)
+**Word-by-word:** पाञ्चालीम् (acc. sg. f. — the Pāñcālī) · प्रतिजग्राह (perf. 3 sg. of प्रति-√ग्रह् — welcomed) · साध्वीम् (acc. sg. f. — virtuous) · श्रियम् (acc. sg. f. of श्री — Goddess Śrī) · इव (indecl. — like) · अपराम् (acc. sg. f. — a second; printed श्रियमिवापराम्) · पूजयामास (perf. 3 sg. caus. of √पूज् — honoured) · पूजार्हाम् (acc. sg. f. — worthy of worship: पूजा + अर्ह; printed पूजाहां) · शचीदेवीम् (acc. sg. f. — the goddess Śacī: शची + देवी) · इव (indecl. — as though; printed शचीदेवीमिवागताम्) · आगताम् (acc. sg. f. pp. of आ-√गम् — arrived)
 
 **Imagery, sound & craft:** “like a second Goddess Śrī, and honored the worshipful lady”: the comparison carries the sense, welcomed and virtuous supplying its weight.
 
@@ -63,7 +63,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** The verse opens with Kuntī in play — “and Gāndhārī, bestowing blessings upon them” — before attention shifts to bowed down.
 
-**Word-by-word:** ववन्दे (saluted) · तत्र (there) · गान्धारीं (N. of a Vidyā - devī) · कृष्णया (Kṛṣṇa) · सह (with) · माधवी (Mādhavī (Subhadrā)) · आशिषश्च (uncertain) · प्रयुक्त्वा (pra—forth- + yukt—or युत् + vā—or) · तु (but / indeed) · पाञ्चालीं (the Pañcāla princess (acc.)) · परिषस्वजे (embraced)
+**Word-by-word:** ववन्दे (perf. 3 sg. mid. of √वन्द् — bowed) · तत्र (indecl. — there) · गान्धारीम् (acc. sg. f. — Gāndhārī) · कृष्णया (instr. sg. f. — with Kṛṣṇā) · सह (indecl. — together) · माधवी (nom. sg. f. — Mādhavī) · आशिषः (acc. pl. f. of आशिस् — blessings) · च (indecl. — and) · प्रयुक्त्वा (gerund of प्र-√युज् — bestowing) · तु (indecl. — but) · पाञ्चालीम् (acc. sg. f. — the Pāñcālī) · परिषस्वजे (perf. 3 sg. mid. of परि-√स्वञ्ज् — embraced)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — bowed and down in “and Gāndhārī, bestowing blessings upon them”.
 
@@ -79,7 +79,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** What moves at 1.227.4 is Draupadī with heart death in hand: “Even as she embraced lotus-eyed Kṛṣṇā”.
 
-**Word-by-word:** परिष्वज्यैव (pariṣvajya—having embraced + iva—like) · गान्धारी (N. of a Vidyā - devī) · कृष्णां (Kṛṣṇā) · कमललोचनाम् (N. of a woman) · पुत्राणां (of sons) · मम (my) · पाञ्चाली (the Pañcāla princess (Draupadī)) · मृत्युरेवेत्यमन्यत (mṛtyu—death + rev—or रेब् + etya—p. having come near &c + man—in comp. for 1. मद् + yata—which / that)
+**Word-by-word:** परिष्वज्य (gerund of परि-√स्वञ्ज् — having embraced) · एव (indecl. — just; printed परिष्वज्यैव) · गान्धारी (nom. sg. f. — Gāndhārī) · कृष्णाम् (acc. sg. f. — Kṛṣṇā) · कमललोचनाम् (acc. sg. f. — lotus-eyed: कमल + लोचना) · पुत्राणाम् (gen. pl. m. — for the sons) · मम (gen. sg. of अस्मद् — my) · पाञ्चाली (nom. sg. f. — the Pāñcālī) · मृत्युः (nom. sg. m. — Death) · एव (indecl. — verily; printed मृत्युरेवेत्यमन्यत) · इति (indecl. — thus) · अमन्यत (imperf. 3 sg. mid. of √मन् — thought)
 
 **Imagery, sound & craft:** The concrete detail is heart and death: “Even as she embraced lotus-eyed Kṛṣṇā”.
 
@@ -95,7 +95,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** Subala declares pondering daughter outright: “Pondering deeply, the daughter of Subala”.
 
-**Word-by-word:** संचिन्त्य (having reflected) · विदुरं (Vidura) · प्राह (said) · युक्तितः (or युत् (ppp)) · सुबलात्मजा (su—well- + bal—only Intens. बल्बलीति + ātmajā—a daughter) · कुन्तीं (Kuntī) · राजसुतां (a princess) · क्षत्तः (the charioteer / Vidura) · सवधूं (sa—he / that + vadhūṃ—a daughter-in-law) · सपरिच्छदाम् (sa—he / that + paric—around- + chad—the 7th consonant + ām—toward-)
+**Word-by-word:** संचिन्त्य (gerund of सम्-√चिन्त् — pondering) · विदुरम् (acc. sg. m. — to Vidura) · प्राह (perf. 3 sg. of √अह् — said) · युक्तितः (indecl. — discreetly) · सुबलात्मजा (nom. sg. f. — the daughter of Subala: सुबल + आत्मजा) · कुन्तीम् (acc. sg. f. — Kuntī) · राजसुताम् (acc. sg. f. — the princess: राज + सुता) · क्षत्तः (voc. sg. m. of क्षत्तृ — O Kṣattṛ) · सवधूम् (acc. sg. f. — with her daughter-in-law: स + वधू) · सपरिच्छदाम् (acc. sg. f. — with her retinue: स + परिच्छद)
 
 **Imagery, sound & craft:** What the eye lands on is pondering and daughter — “Pondering deeply, the daughter of Subala”.
 
@@ -111,7 +111,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** Here Subala moves (palace): “be conducted swiftly to Pāṇḍu’s palace”.
 
-**Word-by-word:** पाण्डोर्निवेशनं (uncertain) · शीघ्रं (quickly) · नीयतां (ni—down- + ya—who / which + tāṃ—her / that) · यदि (if) · रोचते (pleases) · करणेन (doing) · मुहूर्तेन (a moment) · नक्षत्रेण (na—not + kṣatre—kṣatra / royal power + ṇa—not) · शुभे (O auspicious one) · तिथौ (fire)
+**Word-by-word:** पाण्डोः (gen. sg. m. of पाण्डु — of Pāṇḍu; printed पाण्डोर्निवेशनं) · निवेशनम् (acc. sg. n. — palace) · शीघ्रम् (indecl. — swiftly) · नीयताम् (imper. pass. 3 sg. of √नी — let be conducted) · यदि (indecl. — if) · रोचते (pres. 3 sg. mid. of √रुच् — pleases) · करणेन (instr. sg. n. — with an auspicious karaṇa) · मुहूर्तेन (instr. sg. m. — muhūrta) · नक्षत्रेण (instr. sg. n. — lunar mansion) · शुभे (loc. sg. n. — auspicious) · तिथौ (loc. sg. m. — tithi)
 
 **Imagery, sound & craft:** “be conducted swiftly to Pāṇḍu’s palace”: the visible furniture of the verse is palace.
 
@@ -127,7 +127,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** 1.227.7 brings Vidura forward on sons house — “Thus Kuntī will dwell happily with”.
 
-**Word-by-word:** यथा (as) · सुखं (happiness) · तथा (so / thus) · कुन्ती (Kuntī) · रंस्यते (uncertain) · स्वगृहे (o° 's own house) · सुतैः (son) · तथेत्येव (uncertain) · तदा (then) · क्षत्ता (the charioteer / Vidura) · कारयामास (caused to be made) · तत्तथा (tat—that + tat—that + hā—alas)
+**Word-by-word:** यथा (indecl. — as) · सुखम् (indecl. — happily) · तथा (indecl. — so) · कुन्ती (nom. sg. f. — Kuntī) · रंस्यते (fut. 3 sg. mid. of √रम् — will dwell) · स्वगृहे (loc. sg. n. — in her own house: स्व + गृह) · सुतैः (instr. pl. m. — with her sons) · तथा (indecl. — so; printed तथेत्येव) · इति (indecl. — thus) · एव (indecl. — indeed) · तदा (indecl. — then) · क्षत्ता (nom. sg. m. — Kṣattṛ) · कारयामास (perf. 3 sg. caus. of √कृ — arranged) · तत् (acc. sg. n. of तद् — that) · तथा (indecl. — accordingly; printed तत्तथा)
 
 **Imagery, sound & craft:** The picture hangs on sons and house, set down in “Thus Kuntī will dwell happily with”.
 
@@ -143,7 +143,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** Subala honored kinsmen (1.227.8): “Then their kinsmen honored the Pāṇḍavas”.
 
-**Word-by-word:** पूजयामासुरत्यर्थं (uncertain) · बान्धवाः (kinsmen) · पाण्डवांस्तदा (uncertain) · नागराः (citizens) · श्रेणिमुख्याश्च (śre—or श्रै + ṇi—down- + mukhyāś—N. of the residence of Varuṇa + ca—and) · पूजयन्ति (uncertain) · स्म (indeed (past marker)) · पाण्डवान् (Pāṇḍava)
+**Word-by-word:** पूजयामासुः (perf. 3 pl. caus. of √पूज् — honoured) · अत्यर्थम् (indecl. — most abundantly) · बान्धवाः (nom. pl. m. — kinsmen) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · तदा (indecl. — then) · नागराः (nom. pl. m. — the townsfolk) · श्रेणिमुख्याः (nom. pl. m. — guild-masters: श्रेणि + मुख्य) · च (indecl. — and) · पूजयन्ति (pres. 3 pl. caus. of √पूज् — honour) · स्म (indecl. — indeed) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** Sound and surface meet in kinsmen: “Then their kinsmen honored the Pāṇḍavas”.
 
@@ -159,7 +159,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** The move at 1.227.9 is Dhṛtarāṣṭra's — “Bhīṣma, Droṇa, Kṛpa, Karṇa, and Bāhlīka”.
 
-**Word-by-word:** भीष्मो (Bhīṣma) · द्रोणः (Droṇa) · कृपः (Kṛpa) · कर्णों (uncertain) · बाह्लीकः (Bāhlīka) · ससुतस्तदा (sa—he / that + sutas—son + tadā—then) · शासनाद्द्धतराष्ट्रस्य (uncertain) · अकुर्वन्नतिथिक्रियाम् (uncertain)
+**Word-by-word:** भीष्मः (nom. sg. m. — Bhīṣma) · द्रोणः (nom. sg. m. — Droṇa) · कृपः (nom. sg. m. — Kṛpa) · कर्णः (nom. sg. m. — Karṇa; printed कर्णों) · बाह्लीकः (nom. sg. m. — Bāhlīka) · ससुतः (nom. sg. m. — with his son: स + सुत) · तदा (indecl. — then) · शासनात् (abl. sg. n. — upon the command) · धृतराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra; printed शासनाद्द्धतराष्ट्रस्य) · अकुर्वन् (imperf. 3 pl. of √कृ — performed) · अतिथिक्रियाम् (acc. sg. f. — rites of hospitality: अतिथि + क्रिया)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — son and hospitality in “Bhīṣma, Droṇa, Kṛpa, Karṇa, and Bāhlīka”.
 
@@ -175,7 +175,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** At 1.227.10, Vidura moves — “While those great-souled Pāṇḍavas were thus” — and the turn falls on great-souled dwelling.
 
-**Word-by-word:** एवं (thus) · विहरतां (vi—apart- + ha—indeed + ratāṃ—N. of the mother of Day) · तेषां (of them) · पाण्डवानां (of the Pāṇḍavas) · महात्मनाम् (of great souls) · नेता (leader) · सर्वस्य (all) · कार्यस्य (uncertain) · विदुरो (Vidura) · राजशासनात् (a royal edict or order)
+**Word-by-word:** एवम् (indecl. — thus) · विहरताम् (gen. pl. m. pres. part. of वि-√हृ — dwelling happily) · तेषाम् (gen. pl. m. of तद् — while those) · पाण्डवानाम् (gen. pl. m. — Pāṇḍavas) · महात्मनाम् (gen. pl. m. — great-souled) · नेता (nom. sg. m. — director) · सर्वस्य (gen. sg. n. — of all) · कार्यस्य (gen. sg. n. — affairs) · विदुरः (nom. sg. m. — Vidura) · राजशासनात् (abl. sg. n. — by the king's decree: राज + शासन)
 
 **Imagery, sound & craft:** The concrete detail is great-souled and dwelling: “While those great-souled Pāṇḍavas were thus”.
 
@@ -191,7 +191,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** Dhṛtarāṣṭra is the mover at 1.227.11: “When those great-souled heroes, accompanied by”, which puts son on the table.
 
-**Word-by-word:** विश्रान्तास्ते (uncertain) · महात्मानः (great-souled ones) · कंचित्कालं (for some time) · सकेशवाः (sa—he / that + ke—who? (pl.) + śavāḥ—mn) · आहूता (called) · धृतराष्ट्रेण (by Dhṛtarāṣṭra) · राज्ञा (by the king) · शान्तनवेन (uncertain) · च (and)
+**Word-by-word:** विश्रान्ताः (nom. pl. m. pp. of वि-√श्रम् — rested) · ते (nom. pl. m. of तद् — those) · महात्मानः (nom. pl. m. — great-souled) · कंचित् (acc. sg. m. of किंचित् — some) · कालम् (acc. sg. m. — time) · सकेशवाः (nom. pl. m. — accompanied by Keśava: स + केशव) · आहूताः (nom. pl. m. pp. of आ-√हू — summoned) · धृतराष्ट्रेण (instr. sg. m. — by Dhṛtarāṣṭra) · राज्ञा (instr. sg. m. of राजन् — by the king) · शान्तनवेन (instr. sg. m. — by the son of Śāntanu) · च (indecl. — and)
 
 **Imagery, sound & craft:** What the eye lands on is son — “When those great-souled heroes, accompanied by”.
 
@@ -207,7 +207,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** Dhṛtarāṣṭra speaks, and son brothers is the burden: “‘O son of Kuntī, together with”.
 
-**Word-by-word:** भ्रातृभिः (by brothers) · सह (with) · कौन्तेय (Kaunteya) · निबोधेदं (uncertain) · वचो (words) · मम (my) · पाण्डुना (by Pāṇḍu) · वर्धितं (cut off) · राज्यं (kingdom) · पाण्डुना (by Pāṇḍu) · पालितं (guarded) · जगत् (world)
+**Word-by-word:** भ्रातृभिः (instr. pl. m. — with brothers) · सह (indecl. — together) · कौन्तेय (voc. sg. m. — O Kaunteya) · निबोध (imper. 2 sg. of नि-√बुध् — hear) · इदम् (acc. sg. n. of इदम् — this) · वचः (acc. sg. n. of वचस् — speech) · मम (gen. sg. of अस्मद् — of mine) · पाण्डुना (instr. sg. m. — by Pāṇḍu) · वर्धितम् (nom. sg. n. pp. of √वृध् — expanded) · राज्यम् (nom. sg. n. — kingdom) · पाण्डुना (instr. sg. m. — by Pāṇḍu) · पालितम् (nom. sg. n. pp. of √पाल् — protected) · जगत् (nom. sg. n. of जगत् — world)
 
 **Imagery, sound & craft:** “‘O son of Kuntī, together with”: the visible furniture of the verse is son and brothers.
 
@@ -223,7 +223,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** The verse opens with Arjuna in play — “Acting under my command, O Kaunteya” — before attention shifts to brother men.
 
-**Word-by-word:** शासनान्मम (śās—command + anān—not- + mama—my) · कौन्तेय (Kaunteya) · मम (my) · भ्राता (brother) · महाबलः (mighty) · कृतवान्दुष्करं (kṛt—only ifc + avān—down- + duṣkaraṃ—hard to be done or borne) · कर्म (deed) · नित्यमेव (nityam—always + eva—even / just) · विशांपते (O lord of the people)
+**Word-by-word:** शासनात् (abl. sg. n. — under the command) · मम (gen. sg. of अस्मद् — my) · कौन्तेय (voc. sg. m. — O Kaunteya) · मम (gen. sg. of अस्मद् — my) · भ्राता (nom. sg. m. of भ्रातृ — brother) · महाबलः (nom. sg. m. — mighty) · कृतवान् (perf. part. nom. sg. m. of √कृ — performed) · दुष्करम् (acc. sg. n. — difficult) · कर्म (acc. sg. n. of कर्मन् — deed) · नित्यम् (indecl. — ever) · एव (indecl. — indeed) · विशांपते (voc. sg. m. of विशांपति — O lord of the people)
 
 **Imagery, sound & craft:** The picture hangs on brother and men, set down in “Acting under my command, O Kaunteya”.
 
@@ -239,7 +239,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** What moves at 1.227.14 is Kuntī with son sons in hand: “Therefore you too, O son of”.
 
-**Word-by-word:** तस्मात्त्वमपि (uncertain) · कौन्तेय (Kaunteya) · शासनं (rule / order) · कुरु (Kuru) · मा (do not / may not) · चिरम् (for a long time) · मम (my) · पुत्रा (son) · दुरात्मानः (dur—hard- + ātmā—self + naḥ—our / us) · सर्वेऽहंकारसंयुताः (all + ahaṃ—I + kā—who? (f.) + rasaṃ—water + yutāḥ—uniting)
+**Word-by-word:** तस्मात् (indecl. — therefore) · त्वम् (nom. sg. of युष्मद् — you) · अपि (indecl. — too) · कौन्तेय (voc. sg. m. — O Kaunteya) · शासनम् (acc. sg. n. — command) · कुरु (imper. 2 sg. of √कृ — carry out) · मा (indecl. — do not) · चिरम् (indecl. — delay) · मम (gen. sg. of अस्मद् — my) · पुत्राः (nom. pl. m. — sons) · दुरात्मानः (nom. pl. m. — wicked: दुर् + आत्मन्) · सर्वे (nom. pl. m. — all) · अहंकारसंयुताः (nom. pl. m. — filled with arrogance: अहंकार + संयुत; printed सर्वेऽहंकारसंयुताः)
 
 **Imagery, sound & craft:** Sound and surface meet in son and sons: “Therefore you too, O son of”.
 
@@ -255,7 +255,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** “they will never obey my commands” — so 1.227.15 sets Dhṛtarāṣṭra and never obey in motion.
 
-**Word-by-word:** शासनं (rule / order) · न (not) · करिष्यन्ति (they will do) · मम (my) · नित्यं (always) · युधिष्ठिर (Yudhiṣṭhira) · स्वकार्यनिरतैर्नित्यमवलिप्ैर्दुरात्मभिः (uncertain)
+**Word-by-word:** शासनम् (acc. sg. n. — command) · न (indecl. — not) · करिष्यन्ति (fut. 3 pl. of √कृ — will obey) · मम (gen. sg. of अस्मद् — my) · नित्यम् (indecl. — ever) · युधिष्ठिर (voc. sg. m. — O Yudhiṣṭhira) · स्वकार्यनिरतैः (instr. pl. m. — bent on their own ends: स्व + कार्य + निरत) · नित्यम् (indecl. — ever) · अवलिप्तैः (instr. pl. m. pp. of अव-√लिप् — haughty; printed अवलिप्ैर्दुरात्मभिः) · दुरात्मभिः (instr. pl. m. — evil-minded: दुर् + आत्मन्)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — never and obey in “they will never obey my commands”.
 
@@ -271,7 +271,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** Here Dhṛtarāṣṭra moves (strife arise): “‘Let no strife arise again—go and”.
 
-**Word-by-word:** पुनर्वै (punar—again + vai—indeed) · विग्रहो (vi—apart- + graho—[ cf. Zd. gerep) · मा (do not / may not) · भूत्खाण्डवप्रस्थमाविश (uncertain) · न (not) · हि (for / indeed) · वो (your / you (pl.)) · वसतस्तत्र (vasat—or n. dwelling + as—not- + tatra—there) · कश्चिच्छक्तः (uncertain) · प्रबाधितुम् (pra—forth- + bādhi—a harasser + tum—but / indeed)
+**Word-by-word:** पुनः (indecl. — again) · वै (indecl. — indeed) · विग्रहः (nom. sg. m. — strife) · मा (indecl. — let not) · भूत् (aor. 3 sg. of √भू — arise) · खाण्डवप्रस्थम् (acc. sg. n. — Khāṇḍavaprastha) · आविश (imper. 2 sg. of आ-√विश् — enter) · न (indecl. — not) · हि (indecl. — for) · वः (gen. pl. of युष्मद् — of you) · वसतः (gen. sg. m. pres. part. of √वस् — while dwelling) · तत्र (indecl. — there) · कश्चित् (nom. sg. m. — anyone) · शक्तः (nom. sg. m. — able) · प्रबाधितुम् (infinitive of प्र-√बाध् — to molest)
 
 **Imagery, sound & craft:** The concrete detail is strife and arise: “‘Let no strife arise again—go and”.
 
@@ -287,7 +287,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** 1.227.17 brings Dhṛtarāṣṭra forward on gods kingdom — “Receive half the kingdom and enter”.
 
-**Word-by-word:** संरक्ष्यमाणान्पार्थेन (sa—he / that + ṃrakṣya—ill-feeling + māṇān—a species of plant + pārthe—Pārtha (Arjuna) + na—not) · त्रिदशानिव (uncertain) · वज्रिणा (uncertain) · अर्धराज्यं (ardha—Ved. side + rājyaṃ—kingdom) · तु (but / indeed) · संप्राप्य (to be fully attained to) · खाण्डवप्रस्थमाविश (Khāṇḍavaprastha entered)
+**Word-by-word:** संरक्ष्यमाणान् (acc. pl. m. pres. part. pass. of सम्-√रक्ष् — being protected) · पार्थेन (instr. sg. m. — by Pārtha) · त्रिदशान् (acc. pl. m. — the gods) · इव (indecl. — even as) · वज्रिणा (instr. sg. m. of वज्रिन् — by the thunderbolt-wielder) · अर्धराज्यम् (acc. sg. n. — half the kingdom: अर्ध + राज्य) · तु (indecl. — but) · संप्राप्य (gerund of सम्-प्र-√आप् — receiving) · खाण्डवप्रस्थम् (acc. sg. n. — Khāṇḍavaprastha) · आविश (imper. 2 sg. of आ-√विश् — enter)
 
 **Imagery, sound & craft:** What the eye lands on is gods and kingdom — “Receive half the kingdom and enter”.
 
@@ -303,7 +303,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** Kṛṣṇa moves approves carried (1.227.18): “If Keśava approves of this, it”.
 
-**Word-by-word:** केशवो (Keśava (Kṛṣṇa)) · यदि (if) · मन्यते (thinks) · तत्कर्तव्यमसंशयम् (tat—that + kartav—separation + ya—who / which + mas—= मास् in चन्द्र॑-मस् + aṃśa—partition + yam—whom)
+**Word-by-word:** केशवः (nom. sg. m. — Keśava) · यदि (indecl. — if) · मन्यते (pres. 3 sg. mid. of √मन् — approves) · तत् (nom. sg. n. of तद् — that) · कर्तव्यम् (nom. sg. n. — to be carried out) · असंशयम् (indecl. — without doubt)
 
 **Imagery, sound & craft:** “If Keśava approves of this, it”: the visible furniture of the verse is approves and carried.
 
@@ -319,7 +319,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on seats: “Accepting that proposal and bowing down”.
 
-**Word-by-word:** प्रतिगृह्य (having accepted) · तु (but / indeed) · तद्धाक्यं (that named) · नृपं (king) · सर्वे (all) · प्रणम्य (having bowed) · च (and) · वासुदेवेन (Vāsudeva (Kṛṣṇa)) · संमन्य (saṃ—together- + man—in comp. for 1. मद् + ya—who / which) · पाण्डवाः (the Pāṇḍavas) · समुपाविशन् (settled down)
+**Word-by-word:** प्रतिगृह्य (gerund of प्रति-√ग्रह् — accepting) · तु (indecl. — but) · तत् (acc. sg. n. of तद् — that) · वाक्यम् (acc. sg. n. — proposal; printed तद्धाक्यं) · नृपम् (acc. sg. m. of नृप — the king) · सर्वे (nom. pl. m. — all) · प्रणम्य (gerund of प्र-√नम् — having bowed) · च (indecl. — and) · वासुदेवेन (instr. sg. m. — with Vāsudeva) · संमन्य (gerund of सम्-√मन् — having consulted) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · समुपाविशन् (imperf. 3 pl. of सम्-उप-आ-√विश् — took their seats)
 
 **Imagery, sound & craft:** The picture hangs on seats, set down in “Accepting that proposal and bowing down”.
 
@@ -335,7 +335,7 @@ The range opens at 1.227.1 with Duryodhana — then Duryodhana’s queen, the da
 
 **What happens:** Dhṛtarāṣṭra takes the floor at 1.227.20 over delight — “this very day I shall have”.
 
-**Word-by-word:** अभिषेकस्य (anointing) · संभारान्क्षत्तरानय (saṃ—together- + bhārān—heavy work + kṣat—a field + tarā—‘quick’ or subst. ‘speediness’ + na—not + ya—who / which) · मा (do not / may not) · चिरम् (for a long time) · अभिषिक्तं (sprinkled) · करिष्यामि (I shall do) · ह्यद्य (uncertain) · वै (indeed) · कुरुनन्दनम् (a descendant of Kuru)
+**Word-by-word:** अभिषेकस्य (gen. sg. m. — for the consecration) · संभारान् (acc. pl. m. — requisites) · क्षत्तः (voc. sg. m. of क्षत्तृ — O Kṣattṛ; printed क्षत्तरानय) · आनय (imper. 2 sg. of आ-√नी — bring) · मा (indecl. — do not) · चिरम् (indecl. — delay) · अभिषिक्तम् (acc. sg. m. pp. of अभि-√सिच् — anointed) · करिष्यामि (fut. 1 sg. of √कृ — I shall make) · हि (indecl. — indeed) · अद्य (indecl. — today) · वै (indecl. — indeed) · कुरुनन्दनम् (acc. sg. m. — the delight of the Kurus: कुरु + नन्दन)
 
 **Imagery, sound & craft:** Sound and surface meet in delight: “this very day I shall have”.
 

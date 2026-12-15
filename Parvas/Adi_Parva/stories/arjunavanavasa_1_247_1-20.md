@@ -18,7 +18,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Vaiśampāyana said: Then, when the great festival of the Vṛṣṇis had concluded, the wielder of conch, discus, and mace heard that Bhadrā had been carried off by Arjuna.
 
 **What happens:** Vaiśampāyana is put into motion: “Then, when the great festival of the Vṛṣṇis had concluded, the wielder of conch, discus, and….”
-**Word-by-word:** अथ — then; now (indecl.) · शुश्राव — heard · निर्वृत्ते — on conclusion; ended · वृष्णीनां — of the Vṛṣṇis · परमोत्सवे। — at the great festival · अर्जुनेन — by Arjuna · हतां — carried off/taken · शङ्करचक्रगदाधरः — holder of conch, discus and mace; Kṛṣṇa
+**Word-by-word:** अथ (indecl. — Then) · शुश्राव (perf. 3 sg. of √श्रु — heard) · निर्वृत्ते (loc. sg. m. of निर्वृत्त — when … had concluded) · वृष्णीनां (gen. pl. m. of वृष्णि — of the Vṛṣṇis) · परमोत्सवे (loc. sg. m. of परमोत्सव — the great festival) · अर्जुनेन (instr. sg. m. of अर्जुन — by Arjuna) · हृतां (printed हतां, read हृतां; pp. acc. sg. f. of √हृ — carried off) · भद्रां (acc. sg. f. of भद्रा — Bhadrā) · शङ्खचक्रगदाधरः (printed शङ्करचक्रगदाधरः, read शङ्खचक्रगदाधरः; nom. sg. m. of शङ्खचक्रगदाधर — the wielder of conch, discus, and mace)
 
 **Imagery, sound & craft:** Concrete detail carries it: “Then, when the great festival of the Vṛṣṇis had concluded, the wielder of conch, discus, and…” — the discus joins rotation, return and spectacle.
 
@@ -33,7 +33,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Already beforehand a surmise had arisen among the citizens: that the bull of the Bharatas had been hosted there with Vāsudeva’s full knowledge.
 
 **What happens:** The point is not abstract—Kṛṣṇa acts here: “Already beforehand a surmise had arisen among the citizens:.”
-**Word-by-word:** पुरस्तादेव — before, forward, in or from the front, in the first place, in the beginning, etc. etc (indecl.) + indeed (indecl.) · पौराणां — of the citizens · संशयः — surmise; doubt · समजायत। — arose; was born · जानता — √ ज्ञा (instr., nominal derivative, sg.) · वासुदेवेन — by Vāsudeva · वासितो — hosted/entertained · भरतर्षभः — bull among Bharatas
+**Word-by-word:** पुरस्तात् (indecl. — Already beforehand) · एव (indecl. — already) · पौराणां (gen. pl. m. of पौर — among the citizens) · संशयः (nom. sg. m. of संशय — a surmise) · समजायत (imperf. 3 sg. middle of सम् + √जन् — had arisen) · जानता (pres. part. instr. sg. m. of √ज्ञा — with … full knowledge) · वासुदेवेन (instr. sg. m. of वासुदेव — Vāsudeva) · वासितः (pp. nom. sg. m. of √वास् (caus.) — had been hosted) · भरतर्षभः (nom. sg. m. of भरतर्षभ — the bull of the Bharatas)
 
 **Imagery, sound & craft:** The sense-field is sharply physical: “Already beforehand a surmise had arisen among the citizens:” — the city is choreographed as a ritual surface.
 
@@ -48,7 +48,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** For it was now known to the people how earlier, through Vipṛthu, Arjuna had been conciliated, granted leave, and united with Bhadrā;
 
 **What happens:** The line makes Arjuna concrete: “For it was now known to the people how earlier, through Vipṛthu, Arjuna had been conciliated….”
-**Word-by-word:** लोकस्य — world; people (gen., sg., m.) · विदितं — known, understood, learnt, perceived, known as , etc. etc (acc., nominal derivative, participle) · ह्यद्य — ah! oh! alas l etc (indecl.) + 2. अ॑त्ति , आद , अत्स्यति , अत्तुम् , to eat, consume, devour, अ॑त्तवे , : आद॑यति and °ते… (indecl.) · पूर्व — former · विपृथुना — Vipṛthu (instr., sg., m.) · यथा। — as; how · सान्त्वयित्वाभ्यनुज्ञातो — consolation, conciliation, mild or gentle language or words + assented to, approved (nom., sg., m.) · भद्रया — with Bhadrā/Subhadrā · सह — with · सङ्गतः — sticking, clinging to, touch, contact with , etc. etc (indecl.)
+**Word-by-word:** लोकस्य (gen. sg. m. of लोक — to the people) · विदितं (pp. nom. sg. n. of √विद् — known) · हि (indecl. — for) · अद्य (indecl. — now) · पूर्व (indecl. — earlier) · विपृथुना (instr. sg. m. of विपृथु — through Vipṛthu) · यथा (indecl. — how) · सान्त्वयित्वा (gerund (caus.) of √सान्त्व् — had been conciliated) · अभ्यनुज्ञातः (pp. nom. sg. m. of अभि + अनु + √ज्ञा — granted leave) · भद्रया (instr. sg. f. of भद्रा — with Bhadrā) · सह (indecl. — united) · सङ्गतः (pp. nom. sg. m. of सम् + √गम् — united)
 
 **Imagery, sound & craft:** The line works through touch and scale: “For it was now known to the people how earlier, through Vipṛthu, Arjuna had been conciliated…”; the exchange itself is the action.
 
@@ -63,7 +63,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** and how the Garuḍa-bannered Lord, wishing to bestow his own long-eyed sister upon the deserving Pārtha, lord of princes,
 
 **What happens:** The range turns on this move by Arjuna: “and how the Garuḍa-bannered Lord, wishing to bestow his own long-eyed sister upon the deserving Pārtha….”
-**Word-by-word:** दित्सता — wishing to give · सोदरां — own sister · तस्मै — to him · पतत्त्रिवरकेतुना। — by Garuḍa-bannered lord · अर्हते — deserving · पार्थिवन्द्राय — to lord of princes · पार्थायायतलोचनाम् — to Pārtha, long-eyed (OCR)
+**Word-by-word:** दित्सता (pres. part. instr. sg. m. of √दा (desid.) — wishing to bestow) · सोदरां (acc. sg. f. of सोदरा — his own sister) · तस्मै (dat. sg. m. of तद् — upon him) · पतत्त्रिवरकेतुना (instr. sg. m. of पतत्त्रिवरकेतु — by the Garuḍa-bannered lord) · अर्हते (dat. sg. m. of अर्हत् — deserving) · पार्थिवेन्द्राय (dat. sg. m. of पार्थिवेन्द्र — lord of princes) · पार्थाय (dat. sg. m. of पार्थ — Pārtha) · आयतलोचनाम् (acc. sg. f. of आयतलोचना — long-eyed)
 
 **Imagery, sound & craft:** Sound and motion dominate: “and how the Garuḍa-bannered Lord, wishing to bestow his own long-eyed sister upon the deserving Pārtha…” — the exchange itself is the action.
 
@@ -78,7 +78,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** had honored that foremost of the Pāṇḍavas and sent him forth, so that Bībhatsu was escorted with Bhadrā to his own city.
 
 **What happens:** What changes belongs to Arjuna: “had honored that foremost of the Pāṇḍavas and sent him forth, so that Bībhatsu was escorted….”
-**Word-by-word:** सत्कृत्य — honoring · पाण्डवश्रेष्ठ — ‘best of the sons of Pāṇḍu ’, of Yudhi-ṣṭhira (voc., sg., m.) · चार्जुनम्। — and Arjuna · भद्रया — with Bhadrā/Subhadrā · सह — with · बीभत्सुः — Bībhatsu; Arjuna (nom., sg., m.) · प्रापितो — caused to attain to or arrive at, led, conveyed or conducted to or into, possessed of (nom., sg., m.) · पुरम् — only पूर्भि॑स् , in abundance, abundantly (acc., sg., f.)
+**Word-by-word:** सत्कृत्य (gerund of सत् + √कृ — honoring) · पाण्डवश्रेष्ठ (voc. sg. m. of पाण्डवश्रेष्ठ — foremost of the Pāṇḍavas) · प्रेषयामास (printed प्ेषयामास; perf. 3 sg. of √प्रेष् (caus.) — sent him forth) · च (indecl. — and) · अर्जुनम् (acc. sg. m. of अर्जुन — Arjuna) · भद्रया (instr. sg. f. of भद्रा — with Bhadrā) · सह (indecl. — with) · बीभत्सुः (nom. sg. m. of बीभत्सु — Bībhatsu) · प्रापितः (pp. nom. sg. m. of √प्राप् (caus.) — was escorted) · निजकं (acc. sg. n. of निजक — his own) · पुरम् (acc. sg. n. of पुर — city)
 
 **Imagery, sound & craft:** The image is material rather than ornamental: “had honored that foremost of the Pāṇḍavas and sent him forth, so that Bībhatsu was escorted…”; the city is choreographed as a ritual surface.
 
@@ -93,7 +93,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Thus did all the citizens speak on every side. Meanwhile, the lotus-eyed Lord heard that Arjuna had reached his own foremost city—
 
 **What happens:** Here the narrator narrows to Arjuna: “Thus did all the citizens speak on every side..”
-**Word-by-word:** इति — thus · पौरजनाः — townspeople · वदन्ति — say · च — and · समन्ततः। — on all sides · श्रुत्वा — having heard · तु — but (indecl.) · पुण्डरीकाक्षः — ‘ l° -eyed’, of Viṣṇu or Kṛṣṇa (nom., sg., m.) · स्वपुरोत्तमम् — o° 's own city (voc., sg., n.) + most, in the highest degree (indecl.)
+**Word-by-word:** इति (indecl. — Thus) · पौरजनाः (nom. pl. m. of पौरजन — did all the citizens) · सर्वे (printed सर्वें, read सर्वे; nom. pl. m. of सर्व — all) · वदन्ति (pres. 3 pl. of √वद् — speak) · च (indecl. — and) · समन्ततः (indecl. — on every side) · श्रुत्वा (gerund of √श्रु — heard) · तु (indecl. — Meanwhile) · पुण्डरीकाक्षः (nom. sg. m. of पुण्डरीकाक्ष — the lotus-eyed Lord) · संप्राप्तं (pp. acc. sg. m. of सम् + प्र + √आप् — had reached) · स्वपुरोत्तमम् (acc. sg. n. of स्वपुरोत्तम — his own foremost city)
 
 **Imagery, sound & craft:** The visible field is organized by contrast: “Thus did all the citizens speak on every side.” — the city is choreographed as a ritual surface.
 
@@ -108,7 +108,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** that Arjuna, best of the Pāṇḍavas, had arrived at Indraprastha. Desiring to travel to Khāṇḍavaprastha, Keśava took counsel.
 
 **What happens:** The action begins with Arjuna: “that Arjuna, best of the Pāṇḍavas, had arrived at Indraprastha..”
-**Word-by-word:** अर्जुनं — Arjuna · पाण्डवश्रेष्ठमिन्द्रप्रस्थगतं — foremost Pāṇḍava arrived at Indraprastha · तथा। — thus · यियासुः — desiring to go · खाण्डवप्रस्थममन्त्रयत — took counsel about Khāṇḍavaprastha · केशवः — Keśava; Kṛṣṇa
+**Word-by-word:** अर्जुनं (acc. sg. m. of अर्जुन — that Arjuna) · पाण्डवश्रेष्ठम् (acc. sg. m. of पाण्डवश्रेष्ठ — best of the Pāṇḍavas) · इन्द्रप्रस्थगतं (acc. sg. m. of इन्द्रप्रस्थगत — had arrived at Indraprastha) · तथा (indecl. — thus) · यियासुः (nom. sg. m. of √या (desid.) — Desiring to travel) · खाण्डवप्रस्थम् (acc. sg. n. of खाण्डवप्रस्थ — to Khāṇḍavaprastha) · अमन्त्रयत (imperf. 3 sg. middle of √मन्त्र् — took counsel) · केशवः (nom. sg. m. of केशव — Keśava)
 
 **Imagery, sound & craft:** The verse measures the scene bodily: “that Arjuna, best of the Pāṇḍavas, had arrived at Indraprastha.” — the forest is presented as living inventory, not backdrop.
 
@@ -123,7 +123,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** First honoring King Āhuka, Madhusūdana—together with Vipṛthu, Akrūra, Saṅkarṣaṇa, and Viḍūratha—
 
 **What happens:** The field of choices tightens around Kṛṣṇa: “First honoring King Āhuka, Madhusūdana—together with Vipṛthu, Akrūra, Saṅkarṣaṇa, and Viḍūratha—.”
-**Word-by-word:** पूर्वं — before; formerly · सत्कृत्य — honoring · राजानमाहुकं — king (acc., sg., m.) + Ahuka (acc., sg., m.) · मधुसूदनः। — Madhusūdana; Kṛṣṇa · तथा — thus · विपृथुमक्रूरं — Vipṛthu (acc., sg., m.) + not cruel, gentle (nom., sg., n.)
+**Word-by-word:** पूर्वं (indecl. — First) · सत्कृत्य (gerund of सत् + √कृ — honoring) · राजानम् (acc. sg. m. of राजन् — King) · आहुकं (acc. sg. m. of आहुक — Āhuka) · मधुसूदनः (nom. sg. m. of मधुसूदन — Madhusūdana) · तथा (indecl. — and) · विपृथुम् (acc. sg. m. of विपृथु — Vipṛthu) · अक्रूरं (acc. sg. m. of अक्रूर — Akrūra) · संकर्षण (acc. sg. m. of संकर्षण — Saṅkarṣaṇa) · विडूरथौ (printed विद्वरथौ, read विडूरथौ; acc. du. m. of विडूरथ — Viḍūratha)
 
 **Imagery, sound & craft:** The image turns quantity into pressure: “First honoring King Āhuka, Madhusūdana—together with Vipṛthu, Akrūra, Saṅkarṣaṇa, and Viḍūratha—”; the exchange itself is the action.
 
@@ -138,7 +138,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** deliberated with those elders whom he had duly revered from the start; having consulted with Saṅkarṣaṇa, the high-souled Lord received his consent.
 
 **What happens:** The verse tracks Balarāma through consequence: “deliberated with those elders whom he had duly revered from the start.”
-**Word-by-word:** मन्त्रयामास — sacred formula (imperf., pl., active) + mouth, jaws (nom., sg., n.) · तैः — he f. she n. it, that, this , etc (instr., pl., n.) · पुरस्तादभिमानितैः। — before, forward, in or from the front, in the first place, in the beginning, etc. etc (indecl.) + copulation, sexual intercourse (instr., pl., n.) · ह्यनुज्ञातो — ah! oh! alas l etc (indecl.) + assented to, permitted, allowed (nom., sg., m.) · महामनाः — gr° -minded, high- m° , magnanimous (nom., sg., m.)
+**Word-by-word:** मन्त्रयामास (perf. 3 sg. of √मन्त्र् — deliberated) · तैः (instr. pl. m. of तद् — with those) · सार्धं (indecl. — together) · पुरस्तात् (indecl. — from the start) · अभिमानितैः (pp. instr. pl. m. of अभि + √मान् (caus.) — duly revered) · संकर्षणेन (instr. sg. m. of संकर्षण — with Saṅkarṣaṇa) · संमन्त्य (gerund of सम् + √मन्त्र् — having consulted) · हि (indecl. — indeed) · अनुज्ञातः (pp. nom. sg. m. of अनु + √ज्ञा — received his consent) · महामनाः (nom. sg. m. of महामनस् — the high-souled Lord)
 
 **Imagery, sound & craft:** Here the physical detail is diagnostic: “deliberated with those elders whom he had duly revered from the start” — the sky itself becomes a measure of scale.
 
@@ -153,7 +153,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Well pleased by the delighted Vṛṣṇi king, Janārdana took his leave with formal permission and ordered the host to be marshaled.
 
 **What happens:** A small but decisive motion belongs to Kṛṣṇa: “Well pleased by the delighted Vṛṣṇi king, Janārdana took his leave with formal permission and ordered….”
-**Word-by-word:** संप्रीतः — completely satisfied or pleased, delighted (nom., sg., m.) · प्रीयमाणेन — being pleased; loved (instr., nominal derivative, sg.) · वृष्णिराज्ञा — manly, vigorous, powerful, strong, mighty, great (loc., sg., n.) + king (instr., sg., m.) · जनार्दनः। — Janārdana; Kṛṣṇa · अभिमन्त्रयाभ्यनुज्ञातो — one who refers all objects to self (m.) + in this manner, thus (indecl.) + assented to, approved (nom., sg., m.) · योजयामास — to yoke or join or fasten or harness , etc. etc (imperf., pl., active) + mouth, jaws (nom., sg., n.) · वाहिनीम् — conveying along, driving along (acc., sg., f.)
+**Word-by-word:** संप्रीतः (pp. nom. sg. m. of सम् + √प्री — Well pleased) · प्रीयमाणेन (pres. part. middle instr. sg. m. of √प्री — delighted) · वृष्णिराज्ञा (instr. sg. m. of वृष्णिराज — by the Vṛṣṇi king) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana) · अभिमन्त्र्य (gerund of अभि + √मन्त्र् — took his leave) · अभ्यनुज्ञातः (pp. nom. sg. m. of अभि + अनु + √ज्ञा — with formal permission) · योजयामास (perf. 3 sg. of √युज् (caus.) — ordered … to be marshaled) · वाहिनीम् (acc. sg. f. of वाहिनी — the host)
 
 **Imagery, sound & craft:** The surface detail carries the stakes: “Well pleased by the delighted Vṛṣṇi king, Janārdana took his leave with formal permission and ordered…” — affection is staged in touch and recognition.
 
@@ -168,7 +168,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Then, ascending their vehicles, the illustrious Dāśārhas, filled with joy, raised a lion’s roar in an instant.
 
 **What happens:** The scene advances as the forest speaks or acts: “Then, ascending their vehicles, the illustrious Dāśārhas, filled with joy, raised a lion’s roar in an….”
-**Word-by-word:** ततस्तु — then indeed · यानान्यासाद्य — reaching their vehicles · दाशार्हाणां — of the Dāśārhas · यशस्विनाम्। — illustrious · सिंहनादः — lion-roar · प्रहृष्टानां — rejoicing · क्षणेन — in a moment · समपद्यत — arose; occurred
+**Word-by-word:** ततः (indecl. — Then) · तु (indecl. — indeed) · यानानि (acc. pl. n. of यान — their vehicles) · आसाद्य (gerund of आ + √सद् — ascending) · दाशार्हाणां (gen. pl. m. of दाशार्ह — of the Dāśārhas) · यशस्विनाम् (gen. pl. m. of यशस्विन् — illustrious) · सिंहनादः (nom. sg. m. of सिंहनाद — a lion’s roar) · प्रहृष्टानां (gen. pl. m. of प्रहृष्ट — filled with joy) · क्षणेन (instr. sg. m. of क्षण — in an instant) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — was raised)
 
 **Imagery, sound & craft:** Motion gives the picture its force: “Then, ascending their vehicles, the illustrious Dāśārhas, filled with joy, raised a lion’s roar in an…”; the forest is presented as living inventory, not backdrop.
 
@@ -183,7 +183,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Yoking fine steeds, riding-teams, chariots, and elephants, the Vṛṣṇis made ready in supreme delight.
 
 **What happens:** The register shifts through the forest: “Yoking fine steeds, riding-teams, chariots, and elephants, the Vṛṣṇis made ready in supreme delight..”
-**Word-by-word:** योजयन्तः — yoking · सदश्वांस्तु — with steeds · यानयुग्यं — fit teams/vehicles · रथांस्तथा। — and chariots · गजांश्च — an elephant (acc., pl., m.) + and (indecl.) · परमप्रीताः — exceedingly rejoiced (nom., pl., m.) · वृष्णयः — वृष्णि॑ or वृ॑ष्णि , mfn. manly, strong, powerful, mighty (voc., pl., f.)
+**Word-by-word:** योजयन्तः (pres. part. caus. nom. pl. m. of √युज् — Yoking) · सदश्वान् (acc. pl. m. of सदश्व — fine steeds) · तु (indecl. — and) · यानयुग्यं (acc. sg. n. of यानयुग्य — riding-teams) · रथान् (acc. pl. m. of रथ — chariots) · तथा (indecl. — and) · गजान् (acc. pl. m. of गज — elephants) · च (indecl. — and) · परमप्रीताः (nom. pl. m. of परमप्रीत — in supreme delight) · समपद्यन्त (imperf. 3 pl. middle of सम् + √पद् — made ready) · वृष्णयः (nom. pl. m. of वृष्णि — the Vṛṣṇis)
 
 **Imagery, sound & craft:** The scene is built from countable things: “Yoking fine steeds, riding-teams, chariots, and elephants, the Vṛṣṇis made ready in supreme delight.” — the forest is presented as living inventory, not backdrop.
 
@@ -198,7 +198,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Accompanied by the Vṛṣṇi and Andhaka chiefs, heroic great chariot-warriors, and surrounded by brothers, princes, and warriors by the hundreds,
 
 **What happens:** The argument is carried by Kṛṣṇa/Keśava: “Accompanied by the Vṛṣṇi and Andhaka chiefs, heroic great chariot-warriors, and surrounded by brothers, princes, and….”
-**Word-by-word:** सह — with · वीरैर्महारथैः। — a man, a brave or eminent man, hero, chief , etc. etc (instr., pl., n.) + a gr° chariot (instr., pl., n.) · भ्रातृभिश्च — a brother , etc. etc (instr., pl., m.) + and (indecl.) · कुमारैश्च — a child, boy, youth (instr., pl., n.) + and (indecl.) · शतशो — by or in h° , a h° times (indecl.) · वृतः — chosen (nom., nominal derivative, participle)
+**Word-by-word:** वृष्ण्यन्धकमहामात्रैः (instr. pl. m. of वृष्ण्यन्धकमहामात्र — by the Vṛṣṇi and Andhaka chiefs) · सह (indecl. — Accompanied) · वीरैः (instr. pl. m. of वीर — heroic) · महारथैः (instr. pl. m. of महारथ — great chariot-warriors) · भ्रातृभिः (instr. pl. m. of भ्रातृ — by brothers) · च (indecl. — and) · कुमारैः (instr. pl. m. of कुमार — princes) · च (indecl. — and) · योधैः (instr. pl. m. of योध — warriors) · च (indecl. — and) · शतशः (indecl. — by the hundreds) · वृतः (pp. nom. sg. m. of √वृ — surrounded)
 
 **Imagery, sound & craft:** The verse gives the object a history: “Accompanied by the Vṛṣṇi and Andhaka chiefs, heroic great chariot-warriors, and surrounded by brothers, princes, and…” — wheels and speed organize the field of action.
 
@@ -213,7 +213,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** guarded on every side by a vast army, Śauri set forth; and thither went the glorious, far-famed Dānapati,
 
 **What happens:** The scene does not pause; Kṛṣṇa/Keśava moves: “guarded on every side by a vast army, Śauri set forth.”
-**Word-by-word:** सैन्येन — belonging to or proceeding from an army (instr., sg., m.) · महता — by/with great · शौरिरभिगुप्तः — Śauri; Kṛṣṇa/Balarāma lineage (nom., sg., m.) + guarded, protected (nom., sg., m.) · समन्ततः। — on all sides · तत्र — there · दानपतिः — lord of gifts (nom., sg., m.) · श्रीमाञ्चगाम — prosperous; glorious (nom., sg., m.) + and (indecl.) + a song (pl., active) · स — he · महायशाः — of great fame
+**Word-by-word:** सैन्येन (instr. sg. n. of सैन्य — by a vast army) · महता (instr. sg. n. of महत् — vast) · शौरिः (nom. sg. m. of शौरि — Śauri) · अभिगुप्तः (pp. nom. sg. m. of अभि + √गुप् — guarded) · समन्ततः (indecl. — on every side) · तत्र (indecl. — thither) · दानपतिः (nom. sg. m. of दानपति — Dānapati) · श्रीमान् (nom. sg. m. of श्रीमत् — the glorious) · जगाम (printed चगाम, read जगाम; perf. 3 sg. of √गम् — went) · स (nom. sg. m. of तद् — he) · महायशाः (nom. sg. m. of महायशस् — far-famed)
 
 **Imagery, sound & craft:** The image keeps its cost in sight: “guarded on every side by a vast army, Śauri set forth”; the exchange itself is the action.
 
@@ -228,7 +228,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Akrūra, foe-subduing commander of the Vṛṣṇi heroes, along with the mighty-splendored Anādhṛṣṭi and the renowned Uddhava,
 
 **What happens:** The record fixes Kṛṣṇa/Keśava at this point: “Akrūra, foe-subduing commander of the Vṛṣṇi heroes, along with the mighty-splendored Anādhṛṣṭi and the renowned Uddhava.”
-**Word-by-word:** ततस्तु — then indeed · यानान्यासाद्य — reaching their vehicles · दाशार्हाणां — of the Dāśārhas · यशस्विनाम्। — illustrious · सिंहनादः — lion-roar · प्रहृष्टानां — rejoicing · क्षणेन — in a moment · समपद्यत — arose; occurred
+**Word-by-word:** ततः (indecl. — Then) · तु (indecl. — indeed) · यानानि (acc. pl. n. of यान — their vehicles) · आसाद्य (gerund of आ + √सद् — ascending) · दाशार्हाणां (gen. pl. m. of दाशार्ह — of the Dāśārhas) · यशस्विनाम् (gen. pl. m. of यशस्विन् — illustrious) · सिंहनादः (nom. sg. m. of सिंहनाद — a lion’s roar) · प्रहृष्टानां (gen. pl. m. of प्रहृष्ट — filled with joy) · क्षणेन (instr. sg. m. of क्षण — in an instant) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — was raised)
 
 **Imagery, sound & craft:** The detail is chosen for position as much as beauty: “Akrūra, foe-subduing commander of the Vṛṣṇi heroes, along with the mighty-splendored Anādhṛṣṭi and the renowned Uddhava” — the exchange itself is the action.
 
@@ -243,7 +243,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** the very disciple of Bṛhaspati, great in intellect and noble-minded; Satyaka and Sātyaki, and Kṛtavarman the Sātvata;
 
 **What happens:** The step belongs to Kṛṣṇa/Keśava, not to fate alone: “the very disciple of Bṛhaspati, great in intellect and noble-minded.”
-**Word-by-word:** साक्षाद्धहस्पतेः — directly of Bṛhaspati (OCR) · शिष्यो — disciple · महाबुद्धिर्महामनाः। — great intellect and noble mind · सत्यकः — = सत्य (nom., sg., m.) · सात्यकिश्चैव — of Yuyudhāna (nom., sg., m.) + and (nom., sg., f.) + indeed (indecl.) · कृतवर्मा — of several princes, especially of a son of Hṛdika and of a son of Kanaka or Dhanaka (nom., sg., m.) · च — and
+**Word-by-word:** साक्षात् (indecl. — the very) · बृहस्पतेः (printed द्धहस्पतेः, read बृहस्पतेः; gen. sg. m. of बृहस्पति — of Bṛhaspati) · शिष्यः (nom. sg. m. of शिष्य — disciple) · महाबुद्धिः (nom. sg. m. of महाबुद्धि — great in intellect) · महामनाः (nom. sg. m. of महामनस् — noble-minded) · सत्यकः (nom. sg. m. of सत्यक — Satyaka) · सात्यकिः (nom. sg. m. of सात्यकि — Sātyaki) · च (indecl. — and) · एव (indecl. — even) · कृतवर्मा (nom. sg. m. of कृतवर्मन् — Kṛtavarman) · च (indecl. — and) · सात्वतः (nom. sg. m. of सात्वत — the Sātvata)
 
 **Imagery, sound & craft:** The verse makes a body or element speak: “the very disciple of Bṛhaspati, great in intellect and noble-minded” — hunger makes cosmology bodily.
 
@@ -258,7 +258,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** Pradyumna and Sāmba, Niśaṅku and Śaṅku; the valiant Cārudeṣṇa, Jhillī, and Vipṛthu;
 
 **What happens:** A relation is redrawn by Kṛṣṇa/Keśava: “Pradyumna and Sāmba, Niśaṅku and Śaṅku.”
-**Word-by-word:** साम्बश्च — Sāmba (nom., sg., m.) + and (indecl.) · निशाङ्गुः — night (acc., sg., f.) + cow; earth; ray (nom., sg., m.) · शङ्कुरेव — Śaṅku (nom., sg., m.) + indeed (indecl.) · च। — and · चारुदेष्णश्च — Cārudeṣṇa (nom., sg., m.) + and (indecl.) · विक्रान्तो — ‘valiant’, a hero (voc., sg., m.) · झिल्ली — Jhillī (nom., sg., f.) · च — and
+**Word-by-word:** प्रद्युम्नश्चैव (printed प्र्यप्र्चैव, read प्रद्युम्नश्चैव; nom. sg. m. of प्रद्युम्न + indecl. च + indecl. एव — Pradyumna and) · साम्बः (nom. sg. m. of साम्ब — Sāmba) · च (indecl. — and) · निशङ्कुः (printed निशाङ्गुः, read निशङ्कुः; nom. sg. m. of निशङ्कु — Niśaṅku) · शङ्कुः (printed शङ्कुर्, read शङ्कुः; nom. sg. m. of शङ्कु — Śaṅku) · एव (indecl. — and) · च (indecl. — and) · चारुदेष्णः (nom. sg. m. of चारुदेष्ण — Cārudeṣṇa) · च (indecl. — and) · विक्रान्तः (nom. sg. m. of विक्रान्त — the valiant) · झिल्ली (nom. sg. f. of झिल्ली — Jhillī) · विपृथुः (printed विप्थुः, read विपृथुः; nom. sg. m. of विपृथु — Vipṛthu) · एव (indecl. — and) · च (indecl. — and)
 
 **Imagery, sound & craft:** The sensory frame is directional: “Pradyumna and Sāmba, Niśaṅku and Śaṅku” — the exchange itself is the action.
 
@@ -273,7 +273,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** mighty-armed Sāraṇa and Gada, foremost of the wise—these and many other Vṛṣṇis, Bhojas, and Andhakas
 
 **What happens:** The pressure becomes visible through Kṛṣṇa/Keśava: “mighty-armed Sāraṇa and Gada, foremost of the wise—these and many other Vṛṣṇis, Bhojas, and Andhakas.”
-**Word-by-word:** महाबाहुर्गदश्च — long-armed (nom., sg., m.) + a sentence (nom., sg., m.) + and (indecl.) · वरः। — boon; choice (nom., sg., m.) · एते — these · चान्ये — and others · च — and · बहवो — many · वृष्णिभोजान्धकास्तथा — manly, vigorous, powerful, strong, mighty, great (loc., sg., n.) + bestowing enjoyment, bountiful, liberal (voc., sg., m.) + blind (nom., pl., m.) + in that manner, so, thus , etc (indecl.)
+**Word-by-word:** सारणः (nom. sg. m. of सारण — Sāraṇa) · च (indecl. — and) · महाबाहुः (nom. sg. m. of महाबाहु — mighty-armed) · गदः (nom. sg. m. of गद — Gada) · च (indecl. — and) · विदुषां (gen. pl. m. of विद्वस् — of the wise) · वरः (nom. sg. m. of वर — foremost) · एते (nom. pl. m. of एतद् — these) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · च (indecl. — and) · बहवः (nom. pl. m. of बहु — many) · वृष्णिभोजान्धकाः (nom. pl. m. of वृष्णिभोजान्धक — Vṛṣṇis, Bhojas, and Andhakas) · तथा (indecl. — too)
 
 **Imagery, sound & craft:** The picture depends on adjacency: “mighty-armed Sāraṇa and Gada, foremost of the wise—these and many other Vṛṣṇis, Bhojas, and Andhakas” — the exchange itself is the action.
 
@@ -288,7 +288,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** came to Khāṇḍavaprastha bearing abundant bridal wealth, carrying gifts, with Pṛthu and the Vṛṣṇis at their head.
 
 **What happens:** The episode’s logic requires this from the forest: “came to Khāṇḍavaprastha bearing abundant bridal wealth, carrying gifts, with Pṛthu and the Vṛṣṇis at their….”
-**Word-by-word:** आजग्मुः — arrived · खाण्डवप्रस्थमादाय — Khāṇḍavaprastha (acc., sg., m.) + taking, seizing (indecl.) · हरणं — carrying off; abduction · उपहारं — offering, oblation (acc., sg., m.) · समादाय — taking up
+**Word-by-word:** आजग्मुः (perf. 3 pl. of आ + √गम् — came) · खाण्डवप्रस्थम् (acc. sg. n. of खाण्डवप्रस्थ — to Khāṇḍavaprastha) · आदाय (gerund of आ + √दा — bearing) · हरणं (acc. sg. n. of हरण — bridal wealth) · बहु (acc. sg. n. of बहु — abundant) · उपहारं (acc. sg. m. of उपहार — gifts) · समादाय (gerund of सम् + आ + √दा — carrying) · पृथुवृष्णिपुरोगमाः (nom. pl. m. of पृथुवृष्णिपुरोगम — with Pṛthu and the Vṛṣṇis at their head)
 
 **Imagery, sound & craft:** The image is both instrument and threat: “came to Khāṇḍavaprastha bearing abundant bridal wealth, carrying gifts, with Pṛthu and the Vṛṣṇis at their…” — the forest is presented as living inventory, not backdrop.
 
@@ -303,7 +303,7 @@ The Vṛṣṇi festival has only just closed when Kṛṣṇa hears that Bhadr�
 **Translation:** They marched forth with lion-roars, eager to behold Subhadrā; and in no long time those Yādavas, accompanied by Kṛṣṇa, reached the city of the Pārthas and attained supreme delight.
 
 **What happens:** A boundary is crossed by Subhadrā: “They marched forth with lion-roars, eager to behold Subhadrā.”
-**Word-by-word:** प्रययुः — before (indecl.) + going, a car (pres., pl., active) · सिंहनादेन — a lion's roar (instr., sg., m.) · ते — they; those · कालेन — in time · कृष्णेन — Kṛṣṇa (instr., sg., m.) · सह — with · पुरमासाद्य — only पूर्भि॑स् , in abundance, abundantly (acc., sg., f.) + = आ-सादयितव्य above (indecl.) · पार्थानां — Pārtha; son of Pṛthā, Arjuna (gen., pl., n.) · परां — supreme
+**Word-by-word:** प्रययुः (perf. 3 pl. of प्र + √या — They marched forth) · सिंहनादेन (instr. sg. m. of सिंहनाद — with lion-roars) · सुभद्राम् (acc. sg. f. of सुभद्रा — Subhadrā) · अवलोककाः (nom. pl. m. of अवलोकक — eager to behold) · ते (nom. pl. m. of तद् — those) · त्वदीघेण (printed त्वदीघेण; instr. sg. m. — corrupt OCR, in no long time) · कालेन (instr. sg. m. of काल — time) · कृष्णेन (instr. sg. m. of कृष्ण — Kṛṣṇa) · सह (indecl. — accompanied by) · यादवाः (nom. pl. m. of यादव — Yādavas) · पुरम् (acc. sg. n. of पुर — the city) · आसाद्य (gerund of आ + √सद् — reached) · पार्थानां (gen. pl. m. of पार्थ — of the Pārthas) · परां (acc. sg. f. of परा — supreme) · प्रीतिम् (acc. sg. f. of प्रीति — delight) · अवाप्नुवन् (imperf. 3 pl. of अव + √आप् — attained)
 
 **Imagery, sound & craft:** The verse holds an object long enough to interpret it: “They marched forth with lion-roars, eager to behold Subhadrā” — the forest is presented as living inventory, not backdrop.
 

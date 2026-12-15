@@ -19,7 +19,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** Here (1.205.21) The narrator continues: “To him speaking thus, Phālguna replied: “I am …”
 
-**Word-by-word:** तमेवंवादिनं (him / that + thus + … (partial compound)) · तत्र (there) · फाल्गुनः (uncertain) · प्रत्यभाषत (answered) · नास्मि (I am not) · कर्ण (Karṇa) · धनुर्वेदो (uncertain) · नास्मि (I am not) · रामः (Rāma) · प्रतापवान् (valiant)
+**Word-by-word:** तम् (acc. sg. m. — him) · एवंवादिनम् (pres. part. acc. sg. m. of √वद् — speaking thus) · तत्र (indecl. — there) · फाल्गुनः (nom. sg. m. — Phālguna (Arjuna)) · प्रत्यभाषत (imperf. 3 sg. of √भाष् — replied) · न (indecl. — not) · अस्मि (pres. 1 sg. of √अस् — I am) · कर्ण (voc. sg. m. — Karṇa) · धनुर्वेदो (printed धनुर्वेदो, read धनुर्वेदः; nom. sg. m. — the Science of Archery) · न (indecl. — not) · अस्मि (pres. 1 sg. of √अस् — I am) · रामः (nom. sg. m. — Rāma) · प्रतापवान् (nom. sg. m. — valiant)
 
 **Imagery, sound & craft:** Sound and sight meet in “To him speaking thus, Phālguna replied: “I am” (1.205.21): the weight falls on ‘speaking’
 
@@ -35,7 +35,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** The action at 1.205.22: The narrative continues in the assembly, saying “I am a Brāhmaṇa, foremost of warriors, best …”
 
-**Word-by-word:** ब्राह्मणोऽस्मि (the Brahmin + indeed (past marker) (loc. sg.)) · युधां (uncertain) · श्रेष्ठः (uncertain) · सर्वशस्भूतां (all + … (partial compound)) · वरः (boon / best) · ब्राह्मे (uncertain) · पौरन्दरे (uncertain) · चासख्रे (uncertain) · निष्ठितोगुरुशासनात् (down / in + … + by the order (partial compound))
+**Word-by-word:** ब्राह्मणः (nom. sg. m. — a Brāhmaṇa) · अस्मि (pres. 1 sg. of √अस् — I am) · युधां (gen. pl. f. — of warriors) · श्रेष्ठः (nom. sg. m. — foremost) · सर्वशस्भूतां (printed सर्वशस्भूतां, read सर्वशस्त्रभृताम्; gen. pl. m. — of all weapon-bearers) · वरः (nom. sg. m. — best) · ब्राह्मे (loc. sg. n. — in the Brahmā missile) · पौरन्दरे (loc. sg. n. — in the Pāurandara missile) · च (indecl. — and) · अस्त्रे (printed आसख्रे, read अस्त्रे; loc. sg. n. — in the missile) · निष्ठितः (printed निष्ठितो, read निष्ठितः; pp. nom. sg. m. of √स्था — perfected) · गुरुशासनात् (abl. sg. n. — through the preceptor’s instruction)
 
 **Imagery, sound & craft:** 1.205.22 makes “I am a Brāhmaṇa, foremost of warriors, best” the visual centre, the weight falls on ‘brāhmaṇa’
 
@@ -51,7 +51,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** The verse (1.205.23) gives The narrative the floor: “I stand here today to conquer you in …”
 
-**Word-by-word:** स्थितोऽस्म्यद्य (… + today (partial compound)) · रणे (in battle) · जेतुं (uncertain) · त्वां (you (acc.)) · वै (indeed) · वीर (hero) · स्थिरो (uncertain) · भव (be! / become) · निर्जितोऽस्मीति (uncertain) · वा (or) · ब्रूहि (uncertain) · ततो (then) · ब्रज (uncertain) · यथासुखम् (as + happiness (acc. sg.))
+**Word-by-word:** स्थितः (pp. nom. sg. m. of √स्था — standing) · अस्मि (pres. 1 sg. of √अस् — I am) · अद्य (indecl. — today) · रणे (loc. sg. m. — in battle) · जेतुं (infinitive of √जि — to conquer) · त्वां (acc. sg. — you) · वै (indecl. — indeed) · वीर (voc. sg. m. — hero) · स्थिरो (printed स्थिरो, read स्थिरः; nom. sg. m. — firm) · भव (imper. 2 sg. of √भू — be! / become) · निर्जितः (pp. nom. sg. m. of √जि — defeated) · अस्मि (pres. 1 sg. of √अस् — I am) · इति (indecl. — thus) · वा (indecl. — or) · ब्रूहि (imper. 2 sg. of √ब्रू — declare) · ततो (indecl. — then) · ब्रज (printed ब्रज, read व्रज; imper. 2 sg. of √व्रज् — depart) · यथासुखम् (indecl. — at your ease)
 
 **Imagery, sound & craft:** Sound and sight meet in “I stand here today to conquer you in” (1.205.23): the weight falls on ‘conquer’
 
@@ -67,7 +67,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** The action at 1.205.24: Vaiśampāyana says in the assembly, saying “n thus, the Pāṇḍava severed Karṇa’s bow; taking …”
 
-**Word-by-word:** एवमुक्त्वाऽथ (having said this + … (partial compound) + indeed) · कर्णस्य (Karṇa (gen. sg.)) · धनुश्चिच्छेद (uncertain) · पाण्डवः (Pāṇḍava) · ततोऽन्यद्धनुरादाय (then + … (partial compound) + who / which) · संयोद्धुं (uncertain) · सन्दधे (uncertain) · शरम् (arrow (acc. sg.))
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · अथ (indecl. — then) · कर्णस्य (gen. sg. m. — Karṇa (gen. sg.)) · धनुः (acc. sg. n. — bow) · चिच्छेद (perfect 3 sg. of √छिद् — severed) · पाण्डवः (nom. sg. m. — Pāṇḍava) · ततः (indecl. — then) · अन्यत् (acc. sg. n. — another) · धनुः (acc. sg. n. — bow) · आदाय (gerund of √दा — having taken) · संयोद्धुं (printed संयोद्धुं, read संयोद्धुम्; infinitive of √युध् — to fight) · सन्दधे (perfect 3 sg. of √धा — fitted) · शरम् (acc. sg. m. — arrow (acc. sg.))
 
 **Imagery, sound & craft:** At 1.205.24 the image is “n thus, the Pāṇḍava severed Karṇa’s bow; taking” — the weight falls on ‘spoken’
 
@@ -83,7 +83,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** Here (1.205.25) The narrative continues: “Seeing that too, Kaunteya Arjuna cut that bow …”
 
-**Word-by-word:** दृष्ट्या (by sight / at the sight) · तद्यापि (uncertain) · कौन्तेयश्छित्वा (Kaunteya (son of Kuntī) + … (partial compound) + or) · तद्द्धनुराशुगैः (uncertain) · तथा (so / thus) · वैकर्तनं (Karṇa (son of the sun)) · कर्ण (Karṇa) · बिभेद (uncertain) · समरेऽर्जुनः (in battle + … (partial compound) + our / us)
+**Word-by-word:** दृष्ट्या (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — having seen) · तत् (acc. sg. n. — that) · अपि (indecl. — too) · कौन्तेयः (nom. sg. m. — Kaunteya) · छित्वा (gerund of √छिद् — having cut) · तत् (acc. sg. n. — that) · धनुः (acc. sg. n. — bow) · आशुगैः (instr. pl. m. — with swift shafts) · तथा (indecl. — likewise) · वैकर्तनं (acc. sg. m. — Karṇa (son of the sun)) · कर्ण (printed कर्ण, read कर्णं; acc. sg. m. — Karṇa) · बिभेद (perfect 3 sg. of √भिद् — pierced) · समरे (loc. sg. m. — in battle) · अर्जुनः (nom. sg. m. — Arjuna)
 
 **Imagery, sound & craft:** The picture at 1.205.25 is built from “Seeing that too, Kaunteya Arjuna cut that bow” — the weight falls on ‘seeing’
 
@@ -99,7 +99,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** Here (1.205.26) The narrative continues: “Then Karṇa Rādheya, his bow shattered and his …”
 
-**Word-by-word:** ततः (then / from that) · कर्णस्तु (Karṇa (nom. sg.) + but / indeed) · राधेयः (uncertain) · छिन्नधन्वा (uncertain) · महाबलः (mighty) · शरैरतीव (arrow + … (partial compound)) · विद्धाङ्गः (uncertain) · पलायनमथाकरोत् (uncertain)
+**Word-by-word:** ततः (indecl. — then / from that) · कर्णः (nom. sg. m. — Karṇa) · तु (indecl. — but) · राधेयः (nom. sg. m. — Rādheya (Karṇa)) · छिन्नधन्वा (nom. sg. m. — with bow shattered) · महाबलः (nom. sg. m. — mighty) · शरैः (instr. pl. m. — by arrows) · अतीव (indecl. — exceedingly) · विद्धाङ्गः (nom. sg. m. — with limbs pierced) · पलायनम् (acc. sg. n. — flight) · अथ (indecl. — then) · अकरोत् (imperf. 3 sg. of √कृ — took)
 
 **Imagery, sound & craft:** 1.205.26 turns on the figure “Then Karṇa Rādheya, his bow shattered and his”; the weight falls on ‘rādheya’
 
@@ -115,7 +115,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** In 1.205.27 The narrative continues, and the line runs “Returning in a moment with a bow and …”
 
-**Word-by-word:** पुनरायान्मुहू्तेन (again + … (partial compound) + not) · गृहीत्वा (having seized) · सशरं (he / that + arrow (acc. sg.)) · धनुः (bow) · ववर्ष (he rained) · शरवर्षाणि (arrow + … (partial compound)) · पार्थं (Pārtha (Arjuna) (acc. sg.)) · वैकर्तनस्तथा (indeed + … + so / thus (partial compound))
+**Word-by-word:** पुनः (indecl. — again) · आयात् (imperf. 3 sg. of √या — returned) · मुहूर्तेन (printed मुहू्तेन, read मुहूर्तेन; instr. sg. m. — in a moment) · गृहीत्वा (gerund of √ग्रह् — having seized) · सशरं (acc. sg. n. — with arrows) · धनुः (acc. sg. n. — bow) · ववर्ष (perfect 3 sg. of √वृष् — he rained) · शरवर्षाणि (acc. pl. n. — showers of shafts) · पार्थं (acc. sg. m. — Pārtha (Arjuna) (acc. sg.)) · वैकर्तनः (nom. sg. m. — Vaikartana) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** Imagery in 1.205.27: “Returning in a moment with a bow and” — the weight falls on ‘returning’
 
@@ -131,7 +131,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** The action at 1.205.28: The narrative continues in the assembly, saying “Kaunteya struck down those nets of arrows with …”
 
-**Word-by-word:** तानि (those (n.)) · वै (indeed) · शरजालानि (arrow + … (partial compound)) · कौन्तेयोऽभ्यहनच्छरैः (the son of Kuntī + … (partial compound)) · ज्ञात्वा (having known) · सर्वाऽशरान्योरान्कर्णोऽधावद्युतं (all (f.) + … (partial compound)) · बहिः (uncertain)
+**Word-by-word:** तानि (acc. pl. n. — those) · वै (indecl. — indeed) · शरजालानि (acc. pl. n. — nets of arrows) · कौन्तेयः (nom. sg. m. — Kaunteya) · अभ्यहनत् (imperf. 3 sg. of √हन् — struck down) · शरैः (instr. pl. m. — with shafts) · ज्ञात्वा (gerund of √ज्ञा — having known) · सर्वान् (acc. pl. m. — all) · शरान् (acc. pl. m. — arrows) · घोरान् (printed योरान्, read घोरान्; acc. pl. m. — dread) · कर्णः (nom. sg. m. — Karṇa) · अधावत् (imperf. 3 sg. of √धाव् — fled) · द्रुतम् (printed द्युतं, read द्रुतम्; indecl. — swiftly) · बहिः (indecl. — outside)
 
 **Imagery, sound & craft:** At 1.205.28 the image is “Kaunteya struck down those nets of arrows with” — the weight falls on ‘kaunteya’
 
@@ -147,7 +147,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** 1.205.29 records The narrative continues in the assembly — “Deeming Brāhmaṇa power invincible then, the great car-warrior …”
 
-**Word-by-word:** ब्राह्मं (uncertain) · तेजस्तदाऽजय्यं (radiance / power + … (partial compound)) · मन्यमानो (uncertain) · महारथः (great + chariot (nom. sg.)) · अपरस्मिन्वनोद्देशे (not / un- + supreme / other + … (partial compound)) · वीरौ (hero (nom./acc. du.)) · शल्यवृकोदरौ (Śalya + Vṛkodara (Bhīma) (nom./acc. du.))
+**Word-by-word:** ब्राह्मं (acc. sg. n. — Brāhmaṇa) · तेजः (acc. sg. n. — power) · तदा (indecl. — then) · अजय्यम् (acc. sg. n. — invincible) · मन्यमानो (printed मन्यमानो, read मन्यमानः; pres. part. nom. sg. m. of √मन् — deeming) · महारथः (nom. sg. m. — great car-warrior) · अपरस्मिन् (loc. sg. m. — in another) · वनोद्देशे (loc. sg. m. — quarter of the grounds) · वीरौ (nom. du. m. — the two heroes) · शल्यवृकोदरौ (nom. du. m. — Śalya and Vṛkodara (Bhīma))
 
 **Imagery, sound & craft:** The line “Deeming Brāhmaṇa power invincible then, the great car-warrior” gives 1.205.29 its picture — the weight falls on ‘deeming’
 
@@ -163,7 +163,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** The verse (1.205.30) gives The narrative the floor: “both mighty, accomplished in combat through skill and …”
 
-**Word-by-word:** बलिनौ (strength (loc. sg.) + not (nom. sg.)) · युद्धसंपन्नी (battle + … (partial compound)) · विद्यया (uncertain) · च (and) · बलेन (with strength) · च (and) · अन्योन्यमाह्यन्तौ (uncertain) · तु (but / indeed) · मत्ताविव (intoxicated + … (partial compound)) · महागजौ (great + elephant (nom./acc. du.))
+**Word-by-word:** बलिनौ (nom. du. m. — the two mighty) · युद्धसंपन्नी (printed युद्धसंपन्नी, read युद्धसम्पन्नौ; nom. du. m. — accomplished in combat) · विद्यया (instr. sg. f. — through skill) · च (indecl. — and) · बलेन (instr. sg. m. — through strength) · च (indecl. — and) · अन्योन्यम् (acc. sg. m. — one another) · आह्वयन्तौ (printed आह्यन्तौ, read आह्वयन्तौ; pres. part. nom. du. m. of √ह्वे — challenging) · तु (indecl. — but / indeed) · मत्तौ (nom. du. m. — rutting) · इव (indecl. — like) · महागजौ (nom. du. m. — giant elephants)
 
 **Imagery, sound & craft:** The line “both mighty, accomplished in combat through skill and” gives 1.205.30 its picture — the weight falls on ‘mighty’
 
@@ -179,7 +179,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** At 1.205.31 the narrative presses on The narrative: “Striking one another with fists and knees, with …”
 
-**Word-by-word:** मुष्टिभिर्जानुभिश्चैव (… + and indeed (partial compound)) · निघ्नन्तावितरेतरम् (uncertain) · प्रकर्षणाकर्षणयोरभ्याकर्षविकर्षणैः (uncertain)
+**Word-by-word:** मुष्टिभिः (instr. pl. m. — with fists) · जानुभिः (instr. pl. n. — with knees) · च (indecl. — and) · एव (indecl. — also) · निघ्नन्तौ (pres. part. nom. du. m. of √हन् — striking) · इतरेतरम् (acc. sg. m. — one another) · प्रकर्षणाकर्षणयोः (loc. du. n. — in pulling and drawing) · अभ्याकर्षविकर्षणैः (instr. pl. n. — with headlong slams and lateral twists)
 
 **Imagery, sound & craft:** The verse paints “Striking one another with fists and knees, with” (1.205.31) — the weight falls on ‘striking’
 
@@ -195,7 +195,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** The verse (1.205.32) gives The narrative the floor: “they wrenched each other about and pounded with …”
 
-**Word-by-word:** आचकर्षतुरन्योन्यं (uncertain) · मुष्टिभिश्चापि (… + and also (partial compound)) · जप्नतुः (uncertain) · ततश्चटचटाशब्दः (then + … (partial compound) + sound / word (nom. sg.)) · सुघोरो (uncertain) · ह्यभवत्तयोः (… + of the two (partial compound))
+**Word-by-word:** आचकर्षतुः (perfect 3 du. of √कृष् — wrenched) · अन्योन्यं (acc. sg. m. — each other) · मुष्टिभिः (instr. pl. m. — with fists) · च (indecl. — and) · अपि (indecl. — also) · जप्नतुः (printed जप्नतुः, read जघ्नतुः; perfect 3 du. of √हन् — struck) · ततः (indecl. — then) · चटचटाशब्दः (nom. sg. m. — crackling sound) · सुघोरो (printed सुघोरो, read सुघोरः; nom. sg. m. — terrifying) · हि (indecl. — indeed) · अभवत् (imperf. 3 sg. of √भू — arose) · तयोः (gen. du. m. — of those two)
 
 **Imagery, sound & craft:** 1.205.32 makes “they wrenched each other about and pounded with” the visual centre, the weight falls on ‘wrenched’
 
@@ -211,7 +211,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** In 1.205.33 The narrative continues, and the line runs “They battered each other with blows like falling …”
 
-**Word-by-word:** पाषाणसंपातनिभैः (uncertain) · प्रहारैरभिजप्नतुः (uncertain) · मुहूर्त (a moment) · तौ (the two / they) · तदाऽन्योन्यं (then + … (partial compound)) · समरे (in battle) · पर्यकर्षताम् (uncertain)
+**Word-by-word:** पाषाणसंपातनिभैः (instr. pl. m. — like falling boulders) · प्रहारैः (instr. pl. m. — with blows) · अभिजघ्नतुः (printed अभिजप्नतुः, read अभिजघ्नतुः; perfect 3 du. of √हन् — battered) · मुहूर्त (acc./voc. sg. m. — a moment) · तौ (nom. du. m. — the two / they) · तदाऽन्योन्यं (printed तदाऽन्योन्यं, read तदा अन्योन्यम्; acc. sg. m. — then each other) · समरे (loc. sg. m. — in battle) · पर्यकर्षताम् (imperf. 3 du. of √कृष् — dragged around)
 
 **Imagery, sound & craft:** 1.205.33 makes “They battered each other with blows like falling” the visual centre, the weight falls on ‘battered’
 
@@ -227,7 +227,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** Here (1.205.34) The narrative continues: “Then Bhīma, lifting Śalya up with both arms …”
 
-**Word-by-word:** ततो (then) · भीमः (Bhīma) · समुक्क्षिप्य (uncertain) · बाहुभ्यां (arm (instr. du.)) · शल्यमाहवे (uncertain) · अपातयत्कुरुश्रेष्ठो (uncertain) · ब्राह्मणा (Brahmin (nom. sg. f. / instr.)) · जहसुस्तदा (… + then (partial compound))
+**Word-by-word:** ततो (indecl. — then) · भीमः (nom. sg. m. — Bhīma) · समुक्क्षिप्य (gerund of √क्षिप् — having lifted up) · बाहुभ्यां (instr. du. m. — with both arms) · शल्यम् (acc. sg. m. — Śalya) · आहवे (loc. sg. m. — in battle) · अपातयत् (imperf. 3 sg. of √पत् — hurled down) · कुरुश्रेष्ठः (printed कुरुश्रेष्ठो, read कुरुश्रेष्ठः; nom. sg. m. — foremost of the Kurus) · ब्राह्मणा (printed ब्राह्मणा, read ब्राह्मणाः; nom. pl. m. — Brāhmaṇas) · जहसुः (perfect 3 pl. of √हस् — laughed) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Imagery in 1.205.34: “Then Bhīma, lifting Śalya up with both arms” — the weight falls on ‘lifting’
 
@@ -243,7 +243,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** The verse (1.205.35) gives The narrative the floor: “There Bhīmasena, bull among men, performed a marvel …”
 
-**Word-by-word:** तत्राश्चर्यं (uncertain) · भीमसेनश्चकार (Bhīma (nom. sg.) + … + made (partial compound)) · पुरुषर्षभः (O bull among men (nom. sg.)) · यच्छल्यं (uncertain) · पातितं (uncertain) · भूमौ (on the ground) · नावधीद्धलिनं (uncertain) · बली (strength (nom. sg. f.))
+**Word-by-word:** तत्र (indecl. — there) · आश्चर्यं (acc. sg. n. — marvel) · भीमसेनः (nom. sg. m. — Bhīmasena) · चकार (perfect 3 sg. of √कृ — performed) · पुरुषर्षभः (nom. sg. m. — bull among men) · यत् (indecl. — that) · शल्यं (acc. sg. m. — Śalya) · पातितं (pp. acc. sg. m. of √पत् — felled) · भूमौ (loc. sg. f. — on the ground) · न (indecl. — not) · अवधीत् (aorist 3 sg. of √वध् — slew) · बलिनम् (printed धलिनं, read बलिनम्; acc. sg. m. — mighty) · बली (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** The line “There Bhīmasena, bull among men, performed a marvel” gives 1.205.35 its picture — the weight falls on ‘bhīmasena’
 
@@ -259,7 +259,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** The verse (1.205.36) gives The narrative the floor: “When Śalya was felled by Bhīmasena and Karṇa …”
 
-**Word-by-word:** पातिते (uncertain) · भीमसेनेन (Bhīmasena (instr. sg.)) · शल्ये (Śalya (loc. sg.)) · कर्णे (Karṇa (loc. sg.)) · च (and) · शङ्किते (uncertain) · विस्मयः (wonder (nom. sg.)) · परमो (supreme / other + … (partial compound)) · जज्ञे (uncertain) · सर्वेषां (of all) · पश्यतां (see! + her / that) · नृणाम् (uncertain)
+**Word-by-word:** पातिते (pp. loc. sg. m. of √पत् — felled) · भीमसेनेन (instr. sg. m. — Bhīmasena (instr. sg.)) · शल्ये (loc. sg. m. — Śalya (loc. sg.)) · कर्णे (loc. sg. m. — Karṇa (loc. sg.)) · च (indecl. — and) · शङ्किते (pp. loc. sg. m. of √शङ्क् — apprehensive) · विस्मयः (nom. sg. m. — wonder (nom. sg.)) · परमो (printed परमो, read परमः; nom. sg. m. — supreme) · जज्ञे (perfect 3 sg. of √जन् — arose) · सर्वेषां (gen. pl. m. — among all) · पश्यतां (pres. part. gen. pl. m. of √दृश् — of the onlookers) · नृणाम् (gen. pl. m. — of men)
 
 **Imagery, sound & craft:** Imagery in 1.205.36: “When Śalya was felled by Bhīmasena and Karṇa” — the weight falls on ‘felled’
 
@@ -275,7 +275,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** 1.205.37 records The narrative continues in the assembly — “Then, before the watching assembly of kings, Bhīma …”
 
-**Word-by-word:** ततो (then) · राजसमूहस्य (… + of this (partial compound)) · पश्यतो (see! + … (partial compound)) · वृक्षमारुजत् (uncertain) · ततस्तु (then + but / indeed) · भीमं (Bhīma (acc. sg.)) · संज्ञाभिर्वारयामास (uncertain) · धर्मराट् (dharma / duty + … (partial compound))
+**Word-by-word:** ततो (indecl. — then) · राजसमूहस्य (gen. sg. m. — of the assembly of kings) · पश्यतो (printed पश्यतो, read पश्यतः; pres. part. gen. sg. m. of √दृश् — watching) · वृक्षम् (acc. sg. m. — tree) · आरुजत् (aorist 3 sg. of √रुज् — snapped) · ततः (indecl. — then) · तु (indecl. — but) · भीमं (acc. sg. m. — Bhīma (acc. sg.)) · संज्ञाभिः (instr. pl. f. — with signs) · वारयामास (perfect 3 sg. of √वृ — checked) · धर्मराट् (nom. sg. m. — Dharmarāja)
 
 **Imagery, sound & craft:** The picture at 1.205.37 is built from “Then, before the watching assembly of kings, Bhīma” — the weight falls on ‘before’
 
@@ -291,7 +291,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** In 1.205.38 The narrative continues, and the line runs “Reading his brother’s gestures, the Pāṇḍava desisted. Meanwhile …”
 
-**Word-by-word:** आकारज्ञस्तथा (… + so / thus (partial compound)) · भ्रातुः (uncertain) · पाण्डवोऽपि (uncertain) · न्यवर्तत (… + then (partial compound)) · धर्मराजश्च (dharma / duty + … (partial compound) + and) · कौरव्य (O descendant of Kuru) · दुर्योधनममर्षणम् (Duryodhana + my + … (partial compound))
+**Word-by-word:** आकारज्ञः (nom. sg. m. — knowing gestures) · तथा (indecl. — so) · भ्रातुः (gen. sg. m. — of his brother) · पाण्डवः (nom. sg. m. — Pāṇḍava) · अपि (indecl. — also) · न्यवर्तत (imperf. 3 sg. of √वृत् — desisted) · धर्मराजः (nom. sg. m. — Dharmarāja) · च (indecl. — and) · कौरव्य (voc. sg. m. — O descendant of Kuru) · दुर्योधनम् (acc. sg. m. — Duryodhana) · अमर्षणम् (acc. sg. m. — intolerant)
 
 **Imagery, sound & craft:** The line “Reading his brother’s gestures, the Pāṇḍava desisted. Meanwhile” gives 1.205.38 its picture — the weight falls on ‘reading’
 
@@ -307,7 +307,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** 1.205.39 records The narrative continues in the assembly — “and engaged him in combat amid the assembly …”
 
-**Word-by-word:** अयोधयत्सभामध्ये (uncertain) · पस्यतां (uncertain) · वै (indeed) · महीक्षिताम् (of earth-rulers) · ततो (then) · दुर्योधनस्तं (Duryodhana (nom. sg.) + him / that) · तु (but / indeed) · ह्यवज्ञाय (uncertain) · युधिष्ठिरम् (Yudhiṣṭhira (acc. sg.))
+**Word-by-word:** अयोधयत् (imperf. 3 sg. of √युध् — engaged in combat) · सभामध्ये (loc. sg. n. — in the midst of the assembly) · पस्यतां (printed पस्यतां, read पश्यताम्; pres. part. gen. pl. m. of √दृश् — looking on) · वै (indecl. — indeed) · महीक्षिताम् (gen. pl. m. — of earth-rulers) · ततो (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · तम् (acc. sg. m. — him) · तु (indecl. — but / indeed) · हि (indecl. — indeed) · अवज्ञाय (gerund of √ज्ञा — having despised) · युधिष्ठिरम् (acc. sg. m. — Yudhiṣṭhira (acc. sg.))
 
 **Imagery, sound & craft:** The picture at 1.205.39 is built from “and engaged him in combat amid the assembly” — the weight falls on ‘engaged’
 
@@ -323,7 +323,7 @@ Opening at 1.205.21 with “To him speaking thus, Phālguna replied”, the rang
 
 **What happens:** 1.205.40 turns on The narrative's words: “the mighty Suyodhana declined to fight with him …” in the assembly
 
-**Word-by-word:** नायोधयत्तदा (… + then (partial compound)) · तेन (by him / thereby) · बलवान्वै (strength + … (partial compound) + indeed) · सुयोधनः (uncertain) · एतस्मिन्नन्तरेऽविध्यद्धाणेनानतपर्वणा (uncertain)
+**Word-by-word:** न (indecl. — not) · अयोधयत् (imperf. 3 sg. of √युध् — fought) · तदा (indecl. — then) · तेन (instr. sg. m. — with him) · बलवान् (nom. sg. m. — mighty) · वै (indecl. — indeed) · सुयोधनः (nom. sg. m. — Suyodhana) · एतस्मिन् (loc. sg. n. — in this) · अन्तरे (loc. sg. n. — interval) · अविध्यत् (imperf. 3 sg. of √व्यध् — pierced) · बाणेन (printed द्धाणेन, read बाणेन; instr. sg. m. — with an arrow) · अनतपर्वणा (instr. sg. m. — smooth-jointed)
 
 **Imagery, sound & craft:** The line “the mighty Suyodhana declined to fight with him” gives 1.205.40 its picture — the weight falls on ‘mighty’
 

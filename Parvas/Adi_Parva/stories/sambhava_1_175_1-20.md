@@ -22,7 +22,7 @@ Kuntī forbids the Brāhmaṇa's despair and offers a son.
 
 **What happens:** Rākṣasa that from deliverance for here found been has remedy sure a terror this over manner any in despair to way give must not you said Kuntī
 
-**Word-by-word:** न विषादस्त्वया कार्यो (You must not give way to despair) · भयादस्मात्कथंचन (in any manner over this terror) · उपायः परिदृष्टोऽत्र (a sure remedy has been found here) · तस्मान्मोक्षाय रक्षसः (for deliverance from that Rākṣasa)
+**Word-by-word:** न (indecl. — not) · विषादः (nom. sg. m. of विषाद — despair) · त्वया (instr. sg. of त्वद् — by you) · कार्यः (nom. sg. m. — to be made) · भयात् (abl. sg. n. of भय — from fear) · अस्मात् (abl. sg. n. — this) · कथंचन (indecl. — in any way) · उपायः (nom. sg. m. of उपाय — remedy) · परिदृष्टः (printed परिदृष्टोऽत्र, read परिदृष्टः; nom. sg. m. — found) · अत्र (indecl. — here) · तस्मात् (abl. sg. m. — therefore) · रक्षसः (gen. sg. m. of रक्षस् — of the Rākṣasa) · मोक्षाय (dat. sg. m. of मोक्ष — for deliverance)
 
 > नैव स्वयं सपुत्रस्य गमनं तत्र रोचये। एकस्तव सुतो बालः कन्या चैका तपस्विनी। न चैतयोस्तथा पत्या गमनं तव रोचये ॥ २ ॥
 
@@ -30,7 +30,7 @@ Kuntī forbids the Brāhmaṇa's despair and offers a son.
 
 **What happens:** thither going wife your of or them either of approve not I; helpless poor one and boy young one have you; son your with yourself there going of at all approve not I
 
-**Word-by-word:** नैव स्वयं सपुत्रस्य (I do not at all approve of your going there yourself with your son) · गमनं तत्र रोचये (approve of going there) · एकस्तव सुतो बालः (You have one young boy) · कन्या चैका तपस्विनी (and one poor, helpless daughter) · न चैतयोस्तथा पत्या (I do not approve of either of them, or of your wife) · गमनं तव रोचये (going thither)
+**Word-by-word:** न (indecl. — not) · एव (indecl. — indeed) · स्वयम् (indecl. — yourself) · सपुत्रस्य (gen. sg. m. — of you with your son) · गमनं (acc. sg. n. of गमन — going) · तत्र (indecl. — thither) · रोचये (pres. 1 sg. caus. of √रुच् — I approve) · एकः (nom. sg. m. — one) · तव (gen. sg. of त्वद् — your) · सुतः (printed सुतो, read सुतः; nom. sg. m. of सुत — son) · बालः (nom. sg. m. — a boy) · कन्या (nom. sg. f. — a girl) · च (indecl. — and) · एका (nom. sg. f. — one) · तपस्विनी (nom. sg. f. — an ascetic girl) · न (indecl. — not) · च (indecl. — and) · एतयोः (gen. du. — of these two) · तथा (indecl. — likewise) · पत्या (instr. sg. m. of पति — with the husband) · गमनं (acc. sg. n. of गमन — going) · तव (gen. sg. of त्वद् — your) · रोचये (pres. 1 sg. caus. of √रुच् — I approve)
 
 > मम पञ्च सुता ब्रह्मंस्तेषामेको गमिष्यति। त्वदर्थ बलिमादाय तस्य पापस्य रक्षसः ॥ ३ ॥
 
@@ -38,7 +38,7 @@ Kuntī forbids the Brāhmaṇa's despair and offers a son.
 
 **What happens:** Rākṣasa wicked that for tribute the carrying stead your in go shall them of one Brāhmaṇa O sons five have I
 
-**Word-by-word:** मम पञ्च सुता (I have five sons) · ब्रह्मंस्तेषामेको गमिष्यति (O Brāhmaṇa; one of them shall go) · त्वदर्थ बलिमादाय (in your stead, carrying the tribute) · तस्य पापस्य रक्षसः (for that wicked Rākṣasa)
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · पञ्च (indecl. — five) · सुताः (nom. pl. m. of सुत — sons) · ब्रह्मन् (printed ब्रह्मंस्तेषामेको, read ब्रह्मन्; voc. sg. m. — O Brāhmaṇa) · तेषाम् (gen. pl. m. — of them) · एकः (nom. sg. m. — one) · गमिष्यति (future 3 sg. of √गम् — shall go) · त्वदर्थं (printed त्वदर्थ, read त्वदर्थम्; acc. sg. m. — for your sake) · बलिम् (acc. sg. m. of बलि — tribute) · आदाय (gerund of आ + √दा — carrying) · तस्य (gen. sg. m. — of that) · पापस्य (gen. sg. m. — wicked) · रक्षसः (gen. sg. m. of रक्षस् — Rākṣasa)
 
 **Imagery, sound & craft:** Mam pañca sutā (3, I have five sons) — Kuntī's surplus as solution; tvadarthaṃ balim ādāya (3, carrying the tribute in your stead) — substitution as Dharma.
 
@@ -56,7 +56,7 @@ The Brāhmaṇa refuses to sacrifice a Brāhmaṇa.
 
 **What happens:** benefit own my for life his of guest a and Brāhmaṇa a depriving this do never will I life preserve to desiring said Brāhmaṇa
 
-**Word-by-word:** नाहमेतत्करिष्यामि (I will never do this) · जीवितार्थी कथंचन (Desiring to preserve my own life) · ब्राह्मणस्यातिथेश्चैव (depriving a Brāhmaṇa and a guest) · स्वार्थे प्राणान्वियोजयन् (of his life for my own benefit)
+**Word-by-word:** न (indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · एतत् (acc. sg. n. — this) · करिष्यामि (future 1 sg. of √कृ — will do) · जीवितार्थी (nom. sg. m. — desiring life) · कथंचन (indecl. — ever) · ब्राह्मणस्य (gen. sg. m. — of a Brāhmaṇa) · अतिथेः (gen. sg. m. of अतिथि — of a guest) · च (indecl. — and) · एव (indecl. — indeed) · स्वार्थे (loc. sg. m. of स्वार्थ — for my own benefit) · प्राणान् (acc. pl. m. of प्राण — lives) · वियोजयन् (nom. sg. m. pres. part. caus. of वि + √युज् — depriving)
 
 > न त्वेतदकुलीनासु नाधर्मिष्ठासु विद्यते। यद्भा्मणार्थं विसृजेदात्मानमपि चात्मजम् ॥ ५ ॥
 
@@ -64,7 +64,7 @@ The Brāhmaṇa refuses to sacrifice a Brāhmaṇa.
 
 **What happens:** sake Brāhmaṇa's a for son even and myself sacrifice to duty own my is rather found thing such a is folk unrighteous or ignoble among even not
 
-**Word-by-word:** न त्वेतदकुलीनासु (Not even among ignoble folk) · नाधर्मिष्ठासु विद्यते (nor among unrighteous folk is such a thing found) · यद्भा्मणार्थं विसृजेद् (it is my own duty to sacrifice) · आत्मानमपि चात्मजम् (myself, and even my son, for a Brāhmaṇa's sake)
+**Word-by-word:** न (indecl. — not) · तु (indecl. — but) · एतत् (nom. sg. n. — this) · अकुलीनासु (printed न त्वेतदकुलीनासु, read अकुलीनासु; loc. pl. f. — among the ignoble) · न (indecl. — not) · अधर्मिष्ठासु (loc. pl. f. — among the unrighteous) · विद्यते (pres. 3 sg. pass. of √विद् — is found) · यत् (indecl. — that) · ब्राह्मणार्थम् (printed भा्मणार्थं, read ब्राह्मणार्थम्; acc. sg. m. — for a Brāhmaṇa's sake) · विसृजेत् (optative 3 sg. of वि + √सृज् — would sacrifice) · आत्मानम् (acc. sg. m. of आत्मन् — himself) · अपि (indecl. — even) · च (indecl. — and) · आत्मजम् (acc. sg. m. — his son)
 
 > आत्मनस्तु वधः श्रेयो बोद्धव्यमिति रोचते। ब्रह्मवध्यात्मवध्या वा श्रेयानात्मवधो मम ॥ ६ ॥
 
@@ -72,7 +72,7 @@ The Brāhmaṇa refuses to sacrifice a Brāhmaṇa.
 
 **What happens:** me to preferable is death own my death Brāhmaṇa of slaying the between me to death own my better course the as recognized be to is death own my
 
-**Word-by-word:** आत्मनस्तु वधः श्रेयो (My own death is the better course) · बोद्धव्यमिति रोचते (to be recognized as such—thus I judge) · ब्रह्मवध्यात्मवध्या वा (between the slaying of a Brāhmaṇa and my own death) · श्रेयानात्मवधो मम (my own death is preferable to me)
+**Word-by-word:** आत्मनः (gen. sg. m. of आत्मन् — of myself) · तु (indecl. — but) · वधः (nom. sg. m. of वध — death) · श्रेयः (nom. sg. n. — preferable) · बोद्धव्यम् (nom. sg. n. — to be recognised) · इति (indecl. — thus) · रोचते (pres. 3 sg. of √रुच् — seems good to me) · ब्रह्मवध्यात् (printed ब्रह्मवध्यात्मवध्या, read ब्रह्मवध्यात्; abl. sg. m. — than a Brāhmaṇa's slaying) · वा (indecl. — or) · श्रेयान् (nom. sg. m. — preferable) · आत्मवधः (nom. sg. m. — my own death) · मम (gen. sg. of अस्मद् — my)
 
 > ब्रह्मवध्या परं पापं निष्कृतिर्नात्र विद्यते। अबु्द्धिपूर्वं कृत्वापि प्रत्यवायो हि विद्यते ॥ ७ ॥
 
@@ -80,7 +80,7 @@ The Brāhmaṇa refuses to sacrifice a Brāhmaṇa.
 
 **What happens:** ensues harm spiritual grave unwittingly committed if even exists expiation no for which sin supreme the is Brāhmaṇa of slaying the
 
-**Word-by-word:** ब्रह्मवध्या परं पापं (The slaying of a Brāhmaṇa is the supreme sin) · निष्कृतिर्नात्र विद्यते (for which no expiation exists) · अबु्द्धिपूर्वं कृत्वापि (even if committed unwittingly) · प्रत्यवायो हि विद्यते (grave spiritual harm ensues)
+**Word-by-word:** ब्रह्मवधः (printed ब्रह्मवध्या, read ब्रह्मवधः; nom. sg. m. — slaying of a Brāhmaṇa) · परं (nom. sg. n. — supreme) · पापं (nom. sg. n. of पाप — sin) · निष्कृतिः (nom. sg. f. of निष्कृति — expiation) · न (indecl. — not) · अत्र (indecl. — here) · विद्यते (pres. 3 sg. of √विद् — exists) · अबुद्धिपूर्वम् (printed अबु्द्धिपूर्वं, read अबुद्धिपूर्वम्; acc. sg. n. — unwittingly) · कृत्वा (gerund of √कृ — having committed) · अपि (indecl. — even) · प्रत्यवायः (nom. sg. m. — spiritual harm) · हि (indecl. — indeed) · विद्यते (pres. 3 sg. of √विद् — exists)
 
 > न त्वहं वधमाकाङ्गे स्वयमेवात्मनः शुभे। परैः कृते वधे पापं न किंचिन्मयि विद्यते ॥ ८ ॥
 
@@ -88,7 +88,7 @@ The Brāhmaṇa refuses to sacrifice a Brāhmaṇa.
 
 **What happens:** me to attaches sin whatsoever no others by inflicted is death when lady auspicious O hand own my by death own my seek not I yet
 
-**Word-by-word:** न त्वहं वधमाकाङ्गे (Yet I do not seek my own death) · स्वयमेवात्मनः (by my own hand) · शुभे (O auspicious lady) · परैः कृते वधे (when death is inflicted by others) · पापं न किंचिन्मयि विद्यते (no sin whatsoever attaches to me)
+**Word-by-word:** न (indecl. — not) · तु (indecl. — but) · अहम् (nom. sg. of अस्मद् — I) · वधम् (acc. sg. m. of वध — death) · आकाङ्क्षे (pres. 1 sg. of आ + √काङ्क्ष् — seek) · स्वयम् (indecl. — myself) · एव (indecl. — indeed) · आत्मनः (gen. sg. m. of आत्मन् — of myself) · शुभे (voc. sg. f. — O auspicious lady) · परैः (instr. pl. m. — by others) · कृते (loc. sg. m. — when inflicted) · वधे (loc. sg. m. of वध — death) · पापं (nom. sg. n. of पाप — sin) · न (indecl. — not) · किंचित् (printed किंचिन्मयि, read किंचित्; nom. sg. n. — any) · मयि (loc. sg. of अस्मद् — in me) · विद्यते (pres. 3 sg. of √विद् — attaches)
 
 > अभिसंधौ कृते तस्मन्त्रा्मणस्य वधे मया। निष्कृतिं न प्रपश्यामि नृशंसं क्षुद्रमेव च ॥ ९ ॥
 
@@ -96,7 +96,7 @@ The Brāhmaṇa refuses to sacrifice a Brāhmaṇa.
 
 **What happens:** base utterly and cruel be would it for it atonement no see I Brāhmaṇa of slaying the to consent deliberate give to were I
 
-**Word-by-word:** अभिसंधौ कृते तस्मन् (Were I to give deliberate consent) · त्रा्मणस्य वधे मया (to the slaying of a Brāhmaṇa) · निष्कृतिं न प्रपश्यामि (I see no atonement for it) · नृशंसं क्षुद्रमेव च (it would be cruel and utterly base)
+**Word-by-word:** अभिसन्धौ (loc. sg. m. of अभिसन्धि — with deliberate intent) · कृते (loc. sg. m. — made) · तस्मिन् (loc. sg. m. — that) · ब्राह्मणस्य (printed त्रा्मणस्य, read ब्राह्मणस्य; gen. sg. m. — of a Brāhmaṇa) · वधे (loc. sg. m. of वध — slaying) · मया (instr. sg. of अस्मद् — by me) · निष्कृतिं (acc. sg. f. — expiation) · न (indecl. — not) · प्रपश्यामि (pres. 1 sg. of प्र + √दृश् — I see) · नृशंसं (acc. sg. n. — cruel) · क्षुद्रम् (acc. sg. n. — base) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** Brahmavadhyā paraṃ pāpam (7, brahminicide the supreme sin) — the absolute prohibition; nṛśaṃsaṃ kṣudram (9, cruel and base) — the moral cost of consent.
 
@@ -114,7 +114,7 @@ He closes his refusal on the authority of the ancients.
 
 **What happens:** wise by condemned deeds cruel are petitioner a slaying and refuge seeking suppliant a or home one's to come who one forsaking
 
-**Word-by-word:** आगतस्य गृहं त्यागः (Forsaking one who has come to one's home) · तथैव शरणार्थिनः (or a suppliant seeking refuge) · याचमानस्य च वधो (and slaying a petitioner) · नृशंसो गर्हितो बुधैः (are cruel deeds condemned by the wise)
+**Word-by-word:** आगतस्य (gen. sg. m. — of one come) · गृहम् (acc. sg. n. of गृह — to the home) · त्यागः (nom. sg. m. of त्याग — forsaking) · तथैव (printed तथैव, read तथा एव; indecl. — likewise) · शरणार्थिनः (gen. sg. m. — of a refuge-seeker) · याचमानस्य (gen. sg. m. pres. part. of √याच् — of a petitioner) · च (indecl. — and) · वधः (nom. sg. m. of वध — slaying) · नृशंसः (nom. sg. m. — cruel) · गर्हितः (nom. sg. m. — condemned) · बुधैः (instr. pl. m. of बुध — by the wise)
 
 > कुर्यान्न निन्दितं कर्म न नृशंसं करथंचन। इति पूर्वे महात्मान आपद्दधर्मविदो विदुः ॥ ११ ॥
 
@@ -122,7 +122,7 @@ He closes his refusal on the authority of the ancients.
 
 **What happens:** declared distress of law the knew who ancients great-souled the so; way any in cruel a nor deed blameworthy a commit never must one
 
-**Word-by-word:** कुर्यान्न निन्दितं कर्म (One must never commit a blameworthy deed) · न नृशंसं करथंचन (nor a cruel one in any way) · इति पूर्वे महात्मान (so have the great-souled ancients) · आपद्दधर्मविदो विदुः (who knew the law of distress declared)
+**Word-by-word:** कुर्यात् (printed कुर्यान्न, read कुर्यात्; optative 3 sg. of √कृ — one should commit) · न (indecl. — not) · निन्दितं (acc. sg. n. — blameworthy) · कर्म (acc. sg. n. of कर्मन् — deed) · न (indecl. — not) · नृशंसं (acc. sg. n. — cruel) · कथंचन (printed करथंचन, read कथंचन; indecl. — ever) · इति (indecl. — thus) · पूर्वे (nom. pl. m. — the ancients) · महात्मानः (printed महात्मान, read महात्मानः; nom. pl. m. — great-souled) · आपद्धर्मविदः (printed आपद्दधर्मविदो, read आपद्धर्मविदः; nom. pl. m. — knowers of the law in distress) · विदुः (perfect 3 pl. of √विद् — knew)
 
 > श्रेयांस्तु सहदारस्य विनाशोऽद्य मम स्वयम्। ब्राह्मणस्य वधं नाहमनुमंस्ये कदाचन ॥ १२ ॥
 
@@ -130,7 +130,7 @@ He closes his refusal on the authority of the ancients.
 
 **What happens:** Brāhmaṇa a of slaying the to consent shall never I; wife my with together destruction own my today is better
 
-**Word-by-word:** श्रेयांस्तु (Better today) · सहदारस्य विनाशोऽद्य मम स्वयम् (is my own destruction together with my wife) · ब्राह्मणस्य वधं (to the slaying of a Brāhmaṇa) · नाहमनुमंस्ये कदाचन (never shall I consent)
+**Word-by-word:** श्रेयान् (printed श्रेयांस्तु, read श्रेयान्; nom. sg. m. — preferable) · तु (indecl. — but) · सहदारस्य (gen. sg. m. — with my wife) · विनाशः (nom. sg. m. of विनाश — destruction) · अद्य (indecl. — today) · मम (gen. sg. of अस्मद् — my) · स्वयम् (indecl. — by myself) · ब्राह्मणस्य (gen. sg. m. — of a Brāhmaṇa) · वधं (acc. sg. m. of वध — slaying) · न (indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · अनुमंस्ये (future 1 sg. of अनु + √मन् — shall consent to) · कदाचन (indecl. — ever)
 
 **Imagery, sound & craft:** Āpad-dharma (11, law of distress) — the ethical framework of calamity; sahadārasya vināśaḥ (12, destruction together with wife) — the household's shared fate.
 
@@ -148,7 +148,7 @@ Kuntī reassures the Brāhmaṇa about her son's power.
 
 **What happens:** sons hundred had I if even unwanted be son of any nor Brāhmaṇa O conviction firm my too this said Kuntī
 
-**Word-by-word:** ममाप्येषा मतिः (This too is my firm conviction) · ब्रह्मन्विप्रा रक्ष्या इति स्थिरा (O Brāhmaṇa, that Brāhmaṇas must be protected) · न चाप्यनिष्टः पुत्रो मे (nor would any son of mine be unwanted) · यदि पुत्रशतं भवेत् (even if I had a hundred sons)
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · अपि (indecl. — also) · एषा (nom. sg. f. — this) · मतिः (nom. sg. f. of मति — conviction) · ब्रह्मन् (printed ब्रह्मन्विप्रा, read ब्रह्मन्; voc. sg. m. — O Brāhmaṇa) · विप्राः (nom. pl. m. of विप्र — Brāhmaṇas) · रक्ष्याः (nom. pl. m. — to be protected) · इति (indecl. — thus) · स्थिरा (nom. sg. f. — firm) · न (indecl. — not) · च (indecl. — and) · अपि (indecl. — also) · अनिष्टः (nom. sg. m. — unwanted) · पुत्रः (nom. sg. m. of पुत्र — son) · मे (gen. sg. of अस्मद् — my) · यदि (indecl. — even if) · पुत्रशतम् (nom. sg. n. — a hundred sons) · भवेत् (optative 3 sg. of √भू — there were)
 
 > न चासौ राक्षसः शक्तो मम पुत्रविनाशने। वीर्यवान्मन्त्रसि्द्धश्च तेजस्वी च सुतो मम ॥ १४ ॥
 
@@ -156,7 +156,7 @@ Kuntī reassures the Brāhmaṇa about her son's power.
 
 **What happens:** energy with radiant and mantras in accomplished mighty is son my destroying son my of capable is Rākṣasa that nor
 
-**Word-by-word:** न चासौ राक्षसः शक्तो (Nor is that Rākṣasa capable) · मम पुत्रविनाशने (of destroying my son) · वीर्यवान्मन्त्रसि्द्धश्च (my son is mighty, accomplished in mantras) · तेजस्वी च सुतो मम (and radiant with energy)
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · असौ (nom. sg. m. — that) · राक्षसः (nom. sg. m. — Rākṣasa) · शक्तः (nom. sg. m. — capable) · मम (gen. sg. of अस्मद् — of) · पुत्रविनाशने (loc. sg. n. — in destroying my son) · वीर्यवान् (nom. sg. m. — mighty) · मन्त्रसिद्धः (printed मन्त्रसि्द्धश्च, read मन्त्रसिद्धः; nom. sg. m. — accomplished in mantras) · च (indecl. — and) · तेजस्वी (nom. sg. m. — radiant with energy) · च (indecl. — and) · सुतः (nom. sg. m. of सुत — son) · मम (gen. sg. of अस्मद् — my)
 
 > रक्षसाय च तत्सर्वं प्रापयित्व्यं भोजनम्। मोक्षयित्व्यं चात्मानमिति मे निश्चिता मतिः ॥ १५ ॥
 
@@ -164,7 +164,7 @@ Kuntī reassures the Brāhmaṇa about her son's power.
 
 **What happens:** conviction settled my is such himself free also will and Rākṣasa the to food all that deliver will he
 
-**Word-by-word:** रक्षसाय च तत्सर्वं (He will deliver all that food to the Rākṣasa) · प्रापयित्व्यं भोजनम् (deliver the food) · मोक्षयित्व्यं चात्मानम् (and will also free himself) · इति मे निश्चिता मतिः (such is my settled conviction)
+**Word-by-word:** रक्षसाय (dat. sg. m. of रक्षस् — to the Rākṣasa) · च (indecl. — and) · तत् (nom. sg. n. — all that) · सर्वम् (nom. sg. n. — all) · प्रापयितव्यम् (nom. sg. n. gerundive caus. of प्र + √आप् — to be delivered) · भोजनम् (nom. sg. n. of भोजन — food) · मोक्षयितव्यम् (nom. sg. n. gerundive caus. of √मुच् — to be freed) · च (indecl. — and) · आत्मानम् (acc. sg. m. of आत्मन् — himself) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · निश्चिता (nom. sg. f. — settled) · मतिः (nom. sg. f. of मति — conviction)
 
 > समागताश्च वीरेण दृष्टपूर्वाश्च राक्षसाः। बलवन्तो महाकाया निहताश्चाप्यनेकशः ॥ १६ ॥
 
@@ -172,7 +172,7 @@ Kuntī reassures the Brāhmaṇa about her son's power.
 
 **What happens:** over times many slain been and him by encountered been before hero this met have Rākṣasas huge-bodied mighty
 
-**Word-by-word:** समागताश्च वीरेण (Mighty Rākṣasas have met this hero) · दृष्टपूर्वाश्च राक्षसाः (been encountered by him before) · बलवन्तो महाकाया (huge-bodied) · निहताश्चाप्यनेकशः (and been slain many times over)
+**Word-by-word:** समागताः (nom. pl. m. — met) · च (indecl. — and) · वीरेण (instr. sg. m. of वीर — with the hero) · दृष्टपूर्वाः (nom. pl. m. — seen before) · च (indecl. — and) · राक्षसाः (nom. pl. m. — Rākṣasas) · बलवन्तः (nom. pl. m. of बलवत् — mighty) · महाकायाः (nom. pl. m. — huge-bodied) · निहताः (nom. pl. m. — slain) · च (indecl. — and) · अपि (indecl. — also) · अनेकशः (indecl. — many times over)
 
 > न त्विदं केषुचिद्भहान्व्याहर्तव्यं कथंचन। विद्यार्थिनो हि मे पुत्रान्विप्रकुर्युः कुतूहलात् ॥ १७ ॥
 
@@ -180,7 +180,7 @@ Kuntī reassures the Brāhmaṇa about her son's power.
 
 **What happens:** curiosity out of sons my pester would lore esoteric of seekers for; all at anyone to spoken of be must not this yet
 
-**Word-by-word:** न त्विदं केषुचिद्भहान् (Yet this must not be spoken of to anyone at all) · व्याहर्तव्यं कथंचन (must not be spoken) · विद्यार्थिनो हि मे पुत्रान् (for seekers of esoteric lore would pester my sons) · विप्रकुर्युः कुतूहलात् (out of curiosity)
+**Word-by-word:** न (indecl. — not) · तु (indecl. — but) · इदं (nom. sg. n. — this) · केषुचित् (printed केषुचिद्भहान्; corrupt — to anyone at all) · व्याहर्तव्यम् (nom. sg. n. gerundive of वि + आ + √हृ — to be spoken) · कथंचन (indecl. — ever) · विद्यार्थिनः (nom. pl. m. — lore-seekers) · हि (indecl. — indeed) · मे (gen. sg. of अस्मद् — my) · पुत्रान् (acc. pl. m. of पुत्र — sons) · विप्रकुर्युः (optative 3 pl. of वि + प्र + √कृ — would pester) · कुतूहलात् (abl. sg. n. of कुतूहल — from curiosity)
 
 > गुरुणा चाननुज्ञातो ग्राहयेद्यः सुतो मम। न स कुर्यात्तथा कार्यं विद्ययेति सतां मतम् ॥ १८ ॥
 
@@ -188,7 +188,7 @@ Kuntī reassures the Brāhmaṇa about her son's power.
 
 **What happens:** virtuous of view the is such knowledge that with efficacy same the achieve not would he permission preceptor's his without lore such impart to were mine of son any if and
 
-**Word-by-word:** गुरुणा चाननुज्ञातो (without his preceptor's permission) · ग्राहयेद्यः सुतो मम (if any son of mine were to impart such lore) · न स कुर्यात्तथा कार्यं (he would not achieve the same efficacy) · विद्ययेति सतां मतम् (with that knowledge—such is the view of the virtuous)
+**Word-by-word:** गुरुणा (instr. sg. m. of गुरु — by the preceptor) · च (indecl. — and) · अननुज्ञातः (nom. sg. m. — unpermitted) · ग्राहयेत् (optative 3 sg. caus. of √ग्रह् — would impart) · यः (nom. sg. m. — whoever) · सुतः (nom. sg. m. of सुत — son) · मम (gen. sg. of अस्मद् — my) · न (indecl. — not) · सः (nom. sg. m. — he) · कुर्यात् (optative 3 sg. of √कृ — would achieve) · तथा (indecl. — the same) · कार्यम् (acc. sg. n. of कार्य — effect) · विद्यया (instr. sg. f. of विद्या — by that knowledge) · इति (indecl. — thus) · सताम् (gen. pl. m. of सत् — of the virtuous) · मतम् (nom. sg. n. of मत — view)
 
 **Imagery, sound & craft:** Mantra-siddhaḥ (14, accomplished in mantras) — Bhīma's esoteric power; vidyārthinaḥ (17, seekers of lore) — the danger of publicity.
 
@@ -206,7 +206,7 @@ The Brāhmaṇa accepts Kuntī's words; Bhīma is dispatched.
 
 **What happens:** words nectar-like her honored and rejoiced wife his with together Brāhmaṇa that Pṛthā by thus addressed said Vaiśampāyana
 
-**Word-by-word:** एवमुक्तस्तु पृथया (Addressed thus by Pṛthā) · स विप्रो भार्यया सह (that Brāhmaṇa together with his wife) · हृष्टः संपूजयामास (rejoiced and honored) · तद्धाक्यममृतोपमम् (her nectar-like words)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (nom. sg. m. — addressed) · तु (indecl. — but) · पृथया (instr. sg. f. — by Pṛthā) · सः (nom. sg. m. — he) · विप्रः (nom. sg. m. — the Brāhmaṇa) · भार्यया (instr. sg. f. of भार्या — with his wife) · सह (indecl. — together) · हृष्टः (nom. sg. m. — rejoicing) · संपूजयामास (perfect 3 sg. caus. of सम् + √पूज् — honoured) · तत् (acc. sg. n. — that) · वाक्यम् (acc. sg. n. of वाक्य — speech) · अमृतोपमम् (acc. sg. n. — nectar-like)
 
 > ततः कुन्ती च विप्रश्च सहितावनिलात्मजम्। तमब्रूतां कुरुष्वेति स तथेत्यब्रवीच्च तौ ॥ २० ॥
 
@@ -214,7 +214,7 @@ The Brāhmaṇa accepts Kuntī's words; Bhīma is dispatched.
 
 **What happens:** both them to replied he "so be it" saying "do this" Vāyu of son the to together Brāhmaṇa and Kuntī then
 
-**Word-by-word:** ततः कुन्ती च विप्रश्च (Then Kuntī and the Brāhmaṇa) · सहितावनिलात्मजम् (together spoke to the son of Vāyu) · तमब्रूतां कुरुष्वेति (saying, "Do this") · स तथेत्यब्रवीच्च तौ (and he replied to them both, "So be it")
+**Word-by-word:** ततः (indecl. — then) · कुन्ती (nom. sg. f. — Kuntī) · च (indecl. — and) · विप्रः (printed विप्रश्च, read विप्रः; nom. sg. m. — the Brāhmaṇa) · च (indecl. — and) · सहितौ (nom. du. m. — together) · अनिलात्मजम् (acc. sg. m. — the son of Vāyu) · तम् (acc. sg. m. — him) · अब्रूतां (imperfect 3 du. of √ब्रू — said to) · कुरुष्व (imperative 2 sg. of √कृ — do it) · इति (indecl. — thus) · सः (nom. sg. m. — he) · तथा (indecl. — so) · इति (indecl. — thus) · अब्रवीत् (imperfect 3 sg. of आ + √ब्रू — said) · च (indecl. — and) · तौ (acc. du. m. — to them both)
 
 **Imagery, sound & craft:** Amṛtopamam (19, nectar-like) — Kuntī's speech as reviving draught; tatheti (20, "So be it") — Bhīma's laconic acceptance.
 

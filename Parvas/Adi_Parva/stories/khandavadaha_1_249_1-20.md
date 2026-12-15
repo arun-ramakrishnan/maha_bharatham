@@ -18,7 +18,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Vaiśampāyana said: He spoke to Arjuna and to Vāsudeva of the Sātvatas, those two foremost heroes of the world standing near the Khāṇḍava forest:
 
 **What happens:** Vaiśampāyana is put into motion: “He spoke to Arjuna and to Vāsudeva of the Sātvatas, those two foremost heroes of the….”
-**Word-by-word:** चैव — and indeed · वासुदेवं — Vāsudeva · च — and · सात्वतम्। — Sātvata · लोकप्रवीरौ — world; people (voc., sg., m.) + preceding or surpassing heroes (acc., du., m.) · खाण्डवस्य — of Khāṇḍava · समीपतः — near
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · अर्जुनम् (acc. sg. m. — Arjuna) · च (indecl. — and) · एव (indecl. — also) · वासुदेवम् (acc. sg. m. — Vāsudeva) · च (indecl. — and) · सात्वतम् (acc. sg. m. — Sātvata) · लोकप्रवीरौ (acc. du. m. — the two foremost heroes of the world) · तिष्ठन्तौ (pres. part. acc. du. m. of √स्था — standing) · खाण्डवस्य (gen. sg. n. — of Khāṇḍava) · समीपतः (indecl. — near)
 
 **Imagery, sound & craft:** Concrete detail carries it: “He spoke to Arjuna and to Vāsudeva of the Sātvatas, those two foremost heroes of the…” — the forest is presented as living inventory, not backdrop.
 
@@ -33,7 +33,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** “I am a Brāhmaṇa of prodigious appetite, ever eating without measure. I beg of you, O Vārṣṇeya and Pārtha: grant me one full satiety.”
 
 **What happens:** The point is not abstract—Arjuna acts here: “I am a Brāhmaṇa of prodigious appetite, ever eating without measure. I beg of you, O….”
-**Word-by-word:** ब्राह्मणो — Brāhmaṇa · सदा। — always · भिक्षे — the act of begging or asking , etc. etc (voc., sg., f.) · तृप्तिं — satisfaction, contentment, and ix, 113, 10 etc (acc., sg., m.)
+**Word-by-word:** ब्राह्मणः (printed ब्राह्मणो, read ब्राह्मणः; nom. sg. m. — a Brāhmaṇa) · बहुभोक्ता (nom. sg. m. — one who eats much) · अस्मि (pres. 1 sg. of √अस् — I am) · भुञ्जे (printed भुझ्चे, read भुञ्जे; pres. 1 sg. mid. of √भुज् — I eat) · अपरिमितम् (acc. sg. n. — immeasurable) · सदा (indecl. — always) · भिक्षे (pres. 1 sg. of √भिक्ष् — I beg) · वार्ष्णेयपार्थौ (printed वारष्णेयपार्थौ, read वार्ष्णेयपार्थौ; voc. du. m. — O Vārṣṇeya and Pārtha) · वाम् (dat. du. of युष्मद् — to you two) · एकाम् (acc. sg. f. of एक — one) · तृप्तिम् (acc. sg. f. — satisfaction) · प्रयच्छतम् (imper. 2 du. of pra + √यम् — grant)
 
 **Imagery, sound & craft:** The sense-field is sharply physical: “I am a Brāhmaṇa of prodigious appetite, ever eating without measure. I beg of you, O…” — hunger makes cosmology bodily.
 
@@ -48,7 +48,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Thus addressed, Kṛṣṇa and the Pāṇḍava replied to him: “With what food would your reverence be satisfied? We shall exert ourselves to provide that food.”
 
 **What happens:** The line makes Kṛṣṇa concrete: “With what food would your reverence be satisfied? We shall exert ourselves to provide that food..”
-**Word-by-word:** एवमुक्तौ — thus addressed (two) · तमब्रूतां — = तमस् (voc., sg., n.) + to speak, say, tell , etc. etc (imperf., sg., middle) · कृष्णपाण्डवौ। — Kṛṣṇa (voc., sg., n.) + Pāṇḍava (acc., du., m.) · केनान्नेन — by what? (indecl.) + food (instr., sg., m.) · भवास्तृप्येत्तस्यान्नस्य — coming into existence, birth, production, origin (nom., pl., m.) + to satisfy one's self, become satiated or satisfied, be pleased with , etc (acc., nominal derivative, du.) + √ 1. and √ 3. दा (gen., sg., m.) + having food, one who gets food (gen., sg., m.) · यतावहे — going, moving, etc. etc (du., middle)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तौ (pp. nom. du. m. of √वच् — addressed) · तम् (acc. sg. m. of तद् — him) · अब्रूताम् (imperf. 3 du. of √ब्रू — they two said) · ततः (indecl. — then) · तौ (nom. du. m. of तद् — those two) · कृष्णपाण्डवौ (nom. du. m. — Kṛṣṇa and Pāṇḍava) · केन (instr. sg. n. of किम् — with what) · अन्नेन (instr. sg. n. — food) · भवान् (nom. sg. m. of भवत् — your reverence) · तृप्येत् (opt. 3 sg. of √तृप् — may be satisfied) · तस्य (gen. sg. n. of तद् — of that) · अन्नस्य (gen. sg. n. of अन्न — food) · यतावहे (pres. 1 du. of √यत् — we two shall strive)
 
 **Imagery, sound & craft:** The line works through touch and scale: “With what food would your reverence be satisfied? We shall exert ourselves to provide that food.”; hunger makes cosmology bodily.
 
@@ -63,7 +63,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Thus spoken to, that illustrious one then addressed those two heroes who were asking, “What food shall be prepared?”
 
 **What happens:** The range turns on this move by Agni/Pāvaka: “What food shall be prepared?.”
-**Word-by-word:** एवमुक्तः — thus addressed · स — he · ततः। — then; from that · तदा — then · वीरौ — the two heroes · किमन्नं — what? how? whence? wherefore? why? (indecl.) + food (nom., sg., n.) · क्रियतामिति — to do, make, perform, accomplish, cause, effect, prepare, undertake, etc (imperf., sg., passive) + इत्यै॑ See √ इ above (indecl.)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · सः (nom. sg. m. of तद् — he) · भगवान् (nom. sg. m. — illustrious Lord) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · तौ (nom. du. m. of तद् — those two) · उभौ (nom. du. m. — both) · ततः (indecl. — then) · भाषमाणौ (pres. part. nom. du. m. of √भाष् — speaking) · तदा (indecl. — then) · वीरौ (nom. du. m. — two heroes) · किम् (acc. sg. n. of किम् — what) · अन्नम् (nom. sg. n. — food) · क्रियताम् (imper. pass. 3 sg. of √कृ — let it be prepared) · इति (indecl. — saying)
 
 **Imagery, sound & craft:** Sound and motion dominate: “What food shall be prepared?” — hunger makes cosmology bodily.
 
@@ -78,7 +78,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** The Brāhmaṇa said: “It is not ordinary food that I desire to eat—know me to be Pāvaka, the Fire. Grant me, you two, the food that befits my nature.”
 
 **What happens:** What changes belongs to Agni: “It is not ordinary food that I desire to eat—know me to be Pāvaka, the Fire….”
-**Word-by-word:** नाहमन्नं — binding, tying (acc., sg., m.) + food (nom., sg., n.) · बुभुक्षे — desire of enjoying anything (voc., sg., f.) · वै — indeed · पावकं — Pāvaka; fire · मां — me · यदन्नमनुरूपं — eating which food (nom., sg., n.) + conformably, according (indecl.) · मे — of/to me · तद्युवां — he f. she n. it, that, this , etc (loc., sg., n.) + the sixth letter of the alphabet (loc., sg., f.)
+**Word-by-word:** न (indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · अन्नम् (acc. sg. n. — food) · बुभुक्षे (pres. 1 sg. mid. of desiderative √भुज् — I desire to eat) · वै (indecl. — indeed) · पावकम् (acc. sg. m. — Pāvaka (Fire)) · माम् (acc. sg. of अस्मद् — me) · निबोधतम् (imper. 2 du. of नि + √बुध् — know/recognize) · यत् (acc. sg. n. of यद् — whatever) · अन्नम् (nom. sg. n. — food) · अनुरूपम् (nom. sg. n. — suitable to me) · मे (gen. sg. of अस्मद् — for me) · तत् (acc. sg. n. of तद् — that) · युवाम् (nom. du. of युष्मद् — you two) · संप्रयच्छतम् (imper. 2 du. of सम् + pra + √यम् — grant)
 
 **Imagery, sound & craft:** The image is material rather than ornamental: “It is not ordinary food that I desire to eat—know me to be Pāvaka, the Fire…”; the fire is tactile—appetite, tongue and furnace at once.
 
@@ -93,7 +93,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** “Indra ever protects this Khāṇḍava forest, and I am unable to burn it while it is guarded by that mighty one.
 
 **What happens:** Here the narrator narrows to Indra: ““Indra ever protects this Khāṇḍava forest, and I am unable to burn it while it is….”
-**Word-by-word:** इदमिन्द्रः — अय॑म् , इय॑म् , इद॑म् , this, this here, referring to something near the speaker (indecl.) + Indra (nom., sg., m.) · सदा — always · दावं — forest; woodland · खाण्डवं — Khāṇḍava forest · परिरक्षति। — guards · न — not · च — and · दग्धुं — to burn · रक्ष्यमाणं — being protected · महात्मना — by the high-souled one
+**Word-by-word:** इदम् (acc. sg. n. of इदम् — this) · इन्द्रः (nom. sg. m. — Indra) · सदा (indecl. — always) · दावम् (acc. sg. m. — forest) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · परिरक्षति (pres. 3 sg. of pari + √रक्ष् — protects) · न (indecl. — not) · च (indecl. — and) · शक्नोमि (pres. 1 sg. of √शक् — I am able) · अहम् (nom. sg. of अस्मद् — I) · दग्धुम् (infinitive of √दह् — to burn) · रक्ष्यमाणम् (pres. pass. part. acc. sg. n. of √रक्ष् — being protected) · महात्मना (instr. sg. m. of महात्मन् — by the great-souled one)
 
 **Imagery, sound & craft:** The visible field is organized by contrast: ““Indra ever protects this Khāṇḍava forest, and I am unable to burn it while it is…” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -108,7 +108,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** His friend, the serpent Takṣaka, dwells here constantly with his retinue; for his sake the wielder of the thunderbolt guards the woods.
 
 **What happens:** The action begins with Takṣaka: “His friend, the serpent Takṣaka, dwells here constantly with his retinue.”
-**Word-by-word:** वसत्यत्र — or n. dwelling, residence (voc., sg., m.) + ‘there’ (indecl.) · सखा — a friend, assistant, companion, etc. etc (nom., sg., m.) · तस्य — of him; its · तक्षकः — Takṣaka (nom., sg., m.) · पन्नगः — serpent (nom., sg., m.) · सदा। — always · सगणस्तत्कृते — having troops or flocks, attended by followers, accompanied by , etc. etc (nom., sg., m.) + therefore (indecl.) · दावं — forest; woodland · परिरक्षति — guards · वज्जभृत् — thunderbolt-bearer; Indra
+**Word-by-word:** वसति (pres. 3 sg. of √वस् — dwells) · अत्र (indecl. — here) · सखा (nom. sg. m. of सखि — friend) · तस्य (gen. sg. m. of तद् — his) · तक्षकः (nom. sg. m. — Takṣaka) · पन्नगः (nom. sg. m. — serpent) · सदा (indecl. — always) · सगणः (printed सगणस्, read सगणः; nom. sg. m. — with his retinue) · तत्कृते (indecl. — for his sake) · दावम् (acc. sg. m. — forest) · परिरक्षति (pres. 3 sg. of pari + √रक्ष् — protects) · वज्रभृत् (printed वज्जभृत्, read वज्रभृत्; nom. sg. m. — thunderbolt-bearer (Indra))
 
 **Imagery, sound & craft:** The verse measures the scene bodily: “His friend, the serpent Takṣaka, dwells here constantly with his retinue” — the forest is presented as living inventory, not backdrop.
 
@@ -123,7 +123,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Incidentally, many other creatures too are protected there on his account; though eager to burn it, I cannot consume it because of Śakra’s might.
 
 **What happens:** The field of choices tightens around Indra: “Incidentally, many other creatures too are protected there on his account.”
-**Word-by-word:** तत्र — there · भूतान्यनेकानि — being; creature (nom., nominal derivative, participle) + not one, many, much (voc., pl., n.) · प्रसङ्गतः। — when the occasion presents itself, occasionally, incidentally (indecl.) · तं — him; it · दिधक्षर्न — °धक् , wishing to burn (instr., sg., m.) + the eighth vowel of the alphabet (indecl.) + not (indecl.) · शक्नोमि — I am able · दग्धुं — to burn · शक्रस्य — Śakra; Indra (gen., sg., m.) · तेजसा — by radiance
+**Word-by-word:** तत्र (indecl. — there) · भूतानि (nom. pl. n. — creatures) · अनेकानि (nom. pl. n. — many) · रक्ष्यन्ते (pres. pass. 3 pl. of √रक्ष् — are protected) · अस्य (gen. sg. m. of इदम् — on his account) · प्रसङ्गतः (indecl. — on account of) · तम् (acc. sg. m. of तद् — it) · दिधक्षुः (printed दिधक्षर्, read दिधक्षुः; nom. sg. m. of desiderative √दह् — wishing to burn) · न (indecl. — not) · शक्नोमि (pres. 1 sg. of √शक् — I am able) · दग्धुम् (infinitive of √दह् — to burn) · शक्रस्य (gen. sg. m. of शक्र — of Śakra) · तेजसा (instr. sg. n. — by the might)
 
 **Imagery, sound & craft:** The image turns quantity into pressure: “Incidentally, many other creatures too are protected there on his account”; the fire is tactile—appetite, tongue and furnace at once.
 
@@ -138,7 +138,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Whenever he sees me blazing up, he pours down rain from his clouds; therefore I am unable to burn the forest I long to devour.
 
 **What happens:** The verse tracks Agni/Pāvaka through consequence: “Whenever he sees me blazing up, he pours down rain from his clouds.”
-**Word-by-word:** स — he · मां — me · प्रज्वलितं — kindled; blazing (nom., sg., n.) · दृष्ट्रा — having seen (OCR) · ततो — then · दग्धुं — to burn · न — not · शक्नोमि — I am able · दिधक्षु्दावमीप्सितम् — desiring to burn (nom., sg., n.) + forest-fire; forest (nom., sg., n.) + wished, desired (acc., nominal derivative, participle)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · माम् (acc. sg. of अस्मद् — me) · प्रज्वलितम् (pp. acc. sg. m. of pra + √ज्वल् — blazing) · दृष्ट्वा (printed दृष्ट्रा, read दृष्ट्वा; gerund of √दृश् — having seen) · मेघाम्भोभिः (instr. pl. n. of मेघाम्भस् — with cloud-waters) · प्रवर्षति (pres. 3 sg. of pra + √वृष् — rains down) · ततः (indecl. — then) · दग्धुम् (infinitive of √दह् — to burn) · न (indecl. — not) · शक्नोमि (pres. 1 sg. of √शक् — I am able) · दिधक्षुः (printed दिधक्षु, read दिधक्षुः; nom. sg. m. of desiderative √दह् — wishing to burn) · दावम् (acc. sg. m. — forest) · ईप्सितम् (pp. acc. sg. m. of √ईप्स् — desired)
 
 **Imagery, sound & craft:** Here the physical detail is diagnostic: “Whenever he sees me blazing up, he pours down rain from his clouds” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -153,7 +153,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Joined with you two, masters of celestial weapons, as my helpers, I shall burn this Khāṇḍava forest—this is the meal I have chosen.”
 
 **What happens:** A small but decisive motion belongs to Agni/Pāvaka: “Joined with you two, masters of celestial weapons, as my helpers, I shall burn this Khāṇḍava….”
-**Word-by-word:** स — he · युवाभ्यां — to/by you two · समागतः। — come together, met, encountered, joined, assembled (nom., sg., m.) · दहेयं — to burn, consume by fire, scorch, roast, etc (bened., sg., active) · खाण्डवं — Khāṇḍava forest · वृतं — chosen (nom., nominal derivative, participle) · मया — by me
+**Word-by-word:** स (nom. sg. m. of तद् — he) · युवाभ्याम् (instr. du. of युष्मद् — with you two) · सहायाभ्याम् (instr. du. m. of सहाय — as helpers) · अस्त्रविद्भ्याम् (printed अखविद्भ्याम्, read अस्त्रविद्भ्याम्; instr. du. m. of अस्त्रविद् — masters of weapons) · समागतः (pp. nom. sg. m. of सम् + आ + √गम् — joined) · दहेयम् (opt. 1 sg. of √दह् — I shall burn) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · दावम् (acc. sg. m. — forest) · एतत् (acc. sg. n. of एतद् — this) · अन्नम् (acc. sg. n. — food) · वृतम् (pp. acc. sg. n. of √वृ — chosen) · मया (instr. sg. of अस्मद् — by me)
 
 **Imagery, sound & craft:** The surface detail carries the stakes: “Joined with you two, masters of celestial weapons, as my helpers, I shall burn this Khāṇḍava…” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -168,7 +168,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** “For you two, foremost masters of weapons, will thoroughly ward off on every side those streams of water and the creatures trying to flee.”
 
 **What happens:** The scene advances as Agni/Pāvaka speaks or acts: “For you two, foremost masters of weapons, will thoroughly ward off on every side those streams….”
-**Word-by-word:** युवां — you two · ह्युदकधारास्ता — indeed; for (indecl.) + a gush or flow of water (voc., pl., f.) + Lakṣmī (nom., sg., f.) · भूतानि — creatures · च — and · समन्ततः। — on all sides · उत्तमाखविदौ — a particle of doubt or deliberation (voc., participle, sg.) + any relationship based upon an oblation offered in common (voc., sg., n.) + to know, understand, perceive, learn, become or be acquainted with, be conscious of, have a… (acc., du., m.) · वारयिष्यथः — to cover, screen, veil, conceal, hide, surround, obstruct, etc. etc (du., active)
+**Word-by-word:** युवाम् (nom. du. of युष्मद् — you two) · हि (indecl. — for) · उदकधाराः (printed उदकधारास्, read उदकधाराः; nom. pl. f. — streams of water) · ताः (nom. pl. f. of तद् — those) · भूतानि (nom. pl. n. — creatures) · च (indecl. — and) · समन्ततः (indecl. — all around) · उत्तमास्त्रविदौ (printed उत्तमाखविदौ, read उत्तमास्त्रविदौ; nom. du. m. — two foremost masters of weapons) · सम्यक् (indecl. — thoroughly) · सर्वतः (indecl. — on all sides) · वारयिष्यथः (fut. 2 du. of caus. √वृ — you two will ward off)
 
 **Imagery, sound & craft:** Motion gives the picture its force: “For you two, foremost masters of weapons, will thoroughly ward off on every side those streams…”; water shifts between protection and property.
 
@@ -183,7 +183,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Janamejaya said: “Why did the illustrious Agni desire to burn the Khāṇḍava forest, protected as it was by Mahendra and filled with diverse creatures?
 
 **What happens:** The register shifts through Janamejaya: ““Why did the illustrious Agni desire to burn the Khāṇḍava forest, protected as it was by….”
-**Word-by-word:** किमर्थं — why; for what · खाण्डवं — Khāṇḍava forest · रक्ष्यमाणं — being protected · महेन्द्रेण — the great Indra , etc. etc (instr., sg., m.) · नानासत्वसमायुतम् — coin (indecl.) + living, breathing (nom., sg., n.) + joined or brought together, gathered, collected (nom., sg., n.)
+**Word-by-word:** किमर्थम् (indecl. — why) · भगवान् (nom. sg. m. — illustrious Lord) · अग्निः (nom. sg. m. — Agni) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · दग्धुम् (infinitive of √दह् — to burn) · इच्छति (pres. 3 sg. of √इष् — wishes) · रक्ष्यमाणम् (pres. pass. part. acc. sg. n. of √रक्ष् — being protected) · महेन्द्रेण (instr. sg. m. of महेन्द्र — by Mahendra) · नानासत्त्वसमायुतम् (printed नानासत्वसमायुतम्, read नानासत्त्वसमायुतम्; acc. sg. n. — filled with various creatures)
 
 **Imagery, sound & craft:** The scene is built from countable things: ““Why did the illustrious Agni desire to burn the Khāṇḍava forest, protected as it was by…” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -198,7 +198,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** No trivial cause seems likely to me, O Brāhmaṇa, for why the bearer of oblations, filled with wrath, burned Khāṇḍava.
 
 **What happens:** The argument is carried by the fire: “No trivial cause seems likely to me, O Brāhmaṇa, for why the bearer of oblations, filled….”
-**Word-by-word:** न — not · ह्येतत्कारणं — ah! oh! alas l etc (indecl.) + this, this here, here (indecl.) + cause, reason, the cause of anything (nom., sg., n.) · ब्रह्मन्नल्पं — Brahmā/Brahman; O Brahmin (voc., sg., m.) + little (indecl.) · संप्रतिभाति — directly over, against or opposite, close in front of (indecl.) + shining, appearing etc (loc., nominal derivative, sg.) · मे। — of/to me · यद्ददाह — going, moving, etc. etc (nom., nominal derivative, sg.) + to burn, consume by fire, scorch, roast, etc (pres., sg., active) · खाण्डवं — Khāṇḍava forest · हव्यवाहनः — carrier of oblations; Agni
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for) · एतत् (nom. sg. n. of एतद् — this) · कारणम् (nom. sg. n. — cause) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · अल्पम् (nom. sg. n. — trivial) · संप्रतिभाति (pres. 3 sg. of सम् + प्रति + √भा — appears) · मे (gen. sg. of अस्मद् — to me) · यत् (indecl. — because) · ददाह (perfect 3 sg. of √दह् — burned) · सुसंक्रुद्धः (nom. sg. m. — greatly enraged) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · हव्यवाहनः (nom. sg. m. — bearer of oblations)
 
 **Imagery, sound & craft:** The verse gives the object a history: “No trivial cause seems likely to me, O Brāhmaṇa, for why the bearer of oblations, filled…” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -213,7 +213,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** I wish to hear this in full and in truth, O sage—how the burning of Khāṇḍava came to pass of old.”
 
 **What happens:** The scene does not pause; Agni/Pāvaka moves: “I wish to hear this in full and in truth, O sage—how the burning of Khāṇḍava….”
-**Word-by-word:** एतद्धिस्तरशो — this, this here, here (indecl.) + 6. धियति to hold . Prob. formed √ 1. धा , of which it is the weak form (nom., sg., m.) + an affix forming the degree of adjectives and rarely of substantives (indecl.) + the first of the three sibilants (nom., sg., m.) · ब्रह्मन्श्रोतुमिच्छामि — Brahmā/Brahman; O Brahmin (voc., sg., m.) + hearing (acc., sg., m.) + to cause to move quickly, let fly, throw, cast, swing (sg., active) · खाण्डवस्य — of Khāṇḍava · पुरा — formerly · दाहो — burning (nom., sg., m.) · यथा — as; how · समभवन्मुने — any, every (voc., sg., n.) + mf n. being, present, etc. etc (nom., nominal derivative, sg.) + sage/muni (voc., sg., f.)
+**Word-by-word:** एतत् (acc. sg. n. of एतद् — this) · हि (indecl. — for) · विस्तरशः (printed स्तरशो, read विस्तरशः; indecl. — in full) · ब्रह्मन् (voc. sg. m. — O Brāhmaṇa) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामि (pres. 1 sg. of √इष् — I wish) · तत्त्वतः (indecl. — truly) · खाण्डवस्य (gen. sg. n. — of Khāṇḍava) · पुरा (indecl. — formerly) · दाहः (printed दाहो, read दाहः; nom. sg. m. — burning) · यथा (indecl. — how) · समभवत् (imperf. 3 sg. of सम् + √भू — came to pass) · मुने (voc. sg. m. of मुनि — O sage)
 
 **Imagery, sound & craft:** The image keeps its cost in sight: “I wish to hear this in full and in truth, O sage—how the burning of Khāṇḍava…”; the fire is tactile—appetite, tongue and furnace at once.
 
@@ -228,7 +228,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Vaiśampāyana said: “Hear from me as I recount all this exactly as it happened, O king—the reason why Agni burned Khāṇḍava, O lord of earth.”
 
 **What happens:** The record fixes Vaiśampāyana at this point: “Hear from me as I recount all this exactly as it happened, O king—the reason why….”
-**Word-by-word:** युवां — you two · ह्युदकधारास्ता — indeed; for (indecl.) + a gush or flow of water (voc., pl., f.) + Lakṣmī (nom., sg., f.) · भूतानि — creatures · च — and · समन्ततः। — on all sides · उत्तमाखविदौ — a particle of doubt or deliberation (voc., participle, sg.) + any relationship based upon an oblation offered in common (voc., sg., n.) + to know, understand, perceive, learn, become or be acquainted with, be conscious of, have a… (acc., du., m.) · वारयिष्यथः — to cover, screen, veil, conceal, hide, surround, obstruct, etc. etc (du., active)
+**Word-by-word:** युवाम् (nom. du. of युष्मद् — you two) · हि (indecl. — for) · उदकधाराः (printed उदकधारास्, read उदकधाराः; nom. pl. f. — streams of water) · ताः (nom. pl. f. of तद् — those) · भूतानि (nom. pl. n. — creatures) · च (indecl. — and) · समन्ततः (indecl. — all around) · उत्तमास्त्रविदौ (printed उत्तमाखविदौ, read उत्तमास्त्रविदौ; nom. du. m. — two foremost masters of weapons) · सम्यक् (indecl. — thoroughly) · सर्वतः (indecl. — on all sides) · वारयिष्यथः (fut. 2 du. of caus. √वृ — you two will ward off)
 
 **Imagery, sound & craft:** The detail is chosen for position as much as beauty: “Hear from me as I recount all this exactly as it happened, O king—the reason why…” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -243,7 +243,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** “Come, I shall narrate to you, O best of men, that ancient tale praised by the sages, which brought about the destruction of Khāṇḍava.
 
 **What happens:** The step belongs to Agni/Pāvaka, not to fate alone: ““Come, I shall narrate to you, O best of men, that ancient tale praised by the….”
-**Word-by-word:** ते — they; those · कथयिष्यामि — to converse with any one (sg., active) · कथामिमां — conversation, speech, talking together (acc., sg., f.) + this one. See इद॑म् (acc., sg., f.) · नरसश्रेष्ठ — not (indecl.) + the sap or juice of plants, Juice of fruit, any liquid or fluid, the best or finest or… (voc., sg., m.) + mf n. most splendid or beautiful, most beautiful of or among (voc., sg., n.) · खाण्डवस्य — of Khāṇḍava · विनाशिनीम् — perishing, perishable (acc., sg., f.)
+**Word-by-word:** हन्त (indecl. — come) · ते (gen. sg. of त्वद् — to you) · कथयिष्यामि (fut. 1 sg. of caus. √कथ् — I shall narrate) · पौराणीम् (acc. sg. f. — ancient) · ऋषिसंस्तुताम् (acc. sg. f. — praised by sages) · कथाम् (acc. sg. f. — tale) · इमाम् (acc. sg. f. of इदम् — this) · नरश्रेष्ठ (printed नरसश्रेष्ठ, read नरश्रेष्ठ; voc. sg. m. — O best of men) · खाण्डवस्य (gen. sg. n. — of Khāṇḍava) · विनाशिनीम् (acc. sg. f. — destructive)
 
 **Imagery, sound & craft:** The verse makes a body or element speak: ““Come, I shall narrate to you, O best of men, that ancient tale praised by the…” — the forest is presented as living inventory, not backdrop.
 
@@ -258,7 +258,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** Of old, O king, there was heard of a monarch equal to Indra, famed by the name of Śvetakī, endowed with strength and valor,
 
 **What happens:** A relation is redrawn by Indra: “Of old, O king, there was heard of a monarch equal to Indra, famed by the….”
-**Word-by-word:** श्रूयते — to hear, listen or attend to anything , give ear to any one , hear or learn anything about… (sg., passive, middle) · हरिहयोपमः। — a horse of Indra (voc., sg., m.) + mf n. uppermost, highest (nom., sg., m.) · श्वेतकिर्नाम — Śvetaki (nom., sg., m.) + by name named, called, etc. etc (indecl.) · विख्यातो — generally known, notorious, famous, celebrated (nom., sg., m.)
+**Word-by-word:** पौराणः (nom. sg. m. — ancient) · श्रूयते (pres. pass. 3 sg. of √श्रु — is heard) · राजन् (voc. sg. m. — O king) · राजा (nom. sg. m. — king) · हरिहयोपमः (nom. sg. m. — equal to Indra) · श्वेतकिः (printed श्वेतकिर्, read श्वेतकिः; nom. sg. m. — Śvetakī) · नाम (indecl. — by name) · विख्यातः (printed विख्यातो, read विख्यातः; nom. sg. m. — famed) · बलविक्रमसंयुतः (nom. sg. m. — endowed with strength and valor)
 
 **Imagery, sound & craft:** The sensory frame is directional: “Of old, O king, there was heard of a monarch equal to Indra, famed by the…” — birth is interpreted through omen, body and name.
 
@@ -273,7 +273,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** a wise sacrificer and lord of gifts such as no other ever was. That king then undertook a twelve-year sacrificial consecration.
 
 **What happens:** The pressure becomes visible through Agni/Pāvaka: “a wise sacrificer and lord of gifts such as no other ever was..”
-**Word-by-word:** दानपतिर्धीमान्यथा — lord of gifts (nom., sg., m.) + wise (nom., sg., m.) + in which manner or way, according as, as, like , etc. etc (indecl.) · कश्चन। — what? how? whence? wherefore? why? (nom., sg., m.) + and not, also not, even not, not even (indecl.) · जग्राह — seized · दीक्षां — initiation (acc., sg., f.) · स — he · नृपः — king (nom., sg., m.) · तदा — then
+**Word-by-word:** यज्वा (printed यज्चवा, read यज्वा; nom. sg. m. — sacrificer) · दानपतिः (printed दानपतिर्, read दानपतिः; nom. sg. m. — lord of gifts) · धीमान् (nom. sg. m. — wise) · यथा (indecl. — such that) · न (indecl. — not) · अन्यः (nom. sg. m. — another) · अस्ति (pres. 3 sg. of √अस् — exists) · कश्चन (nom. sg. m. — anyone) · जग्राह (perfect 3 sg. of √ग्रह् — undertook) · दीक्षाम् (acc. sg. f. — initiation) · स (nom. sg. m. of तद् — he) · नृपः (nom. sg. m. — king) · तदा (indecl. — then) · द्वादशवार्षिकीम् (acc. sg. f. — twelve-year)
 
 **Imagery, sound & craft:** The picture depends on adjacency: “a wise sacrificer and lord of gifts such as no other ever was.” — objects are counted before feelings are named.
 
@@ -288,7 +288,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** To that great session of his there constantly came great ṛṣis and thousands of Brāhmaṇas learned in the Vedas and Vedāṅgas.
 
 **What happens:** The episode’s logic requires this from Agni/Pāvaka: “To that great session of his there constantly came great ṛṣis and thousands of Brāhmaṇas learned….”
-**Word-by-word:** तस्य — of him; its · सत्रे — in the sacrificial session · सदा — always · तस्मिन्समागच्छन्महर्षयः। — he f. she n. it, that, this , etc (loc., sg., n.) + a year See समा p.1153 (nom., sg., f.) + √ गम् (nom., nominal derivative, sg.) + great seer (voc., pl., m.) · वेदवेदाङ्गविद्धांसो — Veda; knowledge (voc., sg., m.) + Vedāṅga (voc., sg., n.) + pierced, perforated, penetrated, stabbed, struck, wounded, beaten, torn, hurt, injured… (acc., nominal derivative, participle) + he f. she n. it, that, this , etc (nom., sg., m.) · ब्राह्मणाश्च — Brahmin (voc., pl., m.) + and (indecl.) · सहस्रशः — by thousands
+**Word-by-word:** तस्य (gen. sg. m. of तद् — of that) · सत्रे (loc. sg. n. — in the session) · सदा (indecl. — always) · तस्मिन् (loc. sg. n. of तद् — in that) · समागच्छन् (imperf. 3 pl. of सम् + आ + √गम् — came) · महर्षयः (nom. pl. m. — great sages) · वेदवेदाङ्गविद्वांसः (printed वेदवेदाङ्गविद्धांसो, read वेदवेदाङ्गविद्वांसः; nom. pl. m. — learned in the Vedas and Vedāṅgas) · ब्राह्मणाः (nom. pl. m. — Brāhmaṇas) · च (indecl. — and) · सहस्रशः (indecl. — by thousands)
 
 **Imagery, sound & craft:** The image is both instrument and threat: “To that great session of his there constantly came great ṛṣis and thousands of Brāhmaṇas learned…” — ritual speech and material carry the argument.
 
@@ -303,7 +303,7 @@ The Brāhmaṇa tells Arjuna and Vāsudeva that he is a boundless eater begging 
 **Translation:** And he worshipped with great sacrifices and Vedic rites rich in priestly gifts.”
 
 **What happens:** A boundary is crossed by Agni/Pāvaka: “And he worshipped with great sacrifices and Vedic rites rich in priestly gifts.”.”
-**Word-by-word:** ईजे — to worship, adore, honour (pres., sg., middle) · च — and · स — he · महायजैः — great, mighty, strong, abundant (dat., sg., m.) + the 3rd palatal letter (instr., pl., n.) · क्रतुभिश्चाप्तदक्षिणैः — ritual; resolve (nom., sg., n.) + of a woman (nom., sg., f.) + having proper gifts or furnished with abundant gifts (instr., pl., n.)
+**Word-by-word:** ईजे (perfect 3 sg. mid. of √यज् — worshipped) · च (indecl. — and) · स (nom. sg. m. of तद् — he) · महायजैः (instr. pl. m. — with great sacrifices) · क्रतुभिः (instr. pl. m. — with rites) · च (indecl. — and) · आप्तदक्षिणैः (instr. pl. m. — rich in sacrificial gifts)
 
 **Imagery, sound & craft:** The verse holds an object long enough to interpret it: “And he worshipped with great sacrifices and Vedic rites rich in priestly gifts.”” — objects are counted before feelings are named.
 

@@ -18,7 +18,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The frame tightens around the royal reception and feast as Drupada acts.
 
-**Word-by-word:** **दिष्ट्या** — by good fortune; happily · **द्रुपदेन** — by Drupada · **च** — and
+**Word-by-word:** दिष्ट्या (instr. sg. f. — by good fortune) · कुशलिनः (nom. pl. m. — safe, well) · राजन् (voc. sg. m. of राजन् — O king) · पूजिताः (nom. pl. m. pp. of √पूज् — honoured) · द्रुपदेन (instr. sg. m. — by Drupada) · च (indecl. — and)
 
 **Imagery, sound & craft:** vessels of royal food dominates the foreground, and the listening assembly broadens the scene.
 
@@ -34,7 +34,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The range narrows to the court’s recognition of royal birth; Vidura supplies the action.
 
-**Word-by-word:** **तु** — but · **वचनं** — speech; words · **विदुरस्य** — of Vidura · **नराधिपः** — = next; etc (secure stem under the printed inflection)
+**Word-by-word:** एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — having heard; printed एतच्छुत्वा) · तु (indecl. — but) · वचनम् (acc. sg. n. — speech) · विदुरस्य (gen. sg. m. — of Vidura) · नराधिपः (nom. sg. m. — the lord of men: नर + अधिप) · आकारच्छादनार्थाय (dat. sg. m. — for concealing his demeanour: आकार + छादन + अर्थ) · दिष्ट्या (instr. sg. f. — what fortune) · दिष्ट्या (instr. sg. f. — what fortune) · इति (indecl. — thus) · च (indecl. — and) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said)
 
 **Imagery, sound & craft:** The verse lets faces reading conduct absorb the action and the listening assembly witness it.
 
@@ -50,7 +50,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The verse keeps the court’s recognition of royal birth close to Vidura’s present situation.
 
-**Word-by-word:** **एवं** — thus; so · **विदुर** — Vidura · **भद्रं** — blessing; safety; good fortune · **ते** — they; those · **यदि** — if · **पाण्डवाः** — Pāṇḍavas · **न** — not/no · **मे** — of/to me; my
+**Word-by-word:** एवम् (indecl. — thus) · विदुर (voc. sg. m. — O Vidura) · भद्रम् (nom. sg. n. — blessing) · ते (gen. sg. of युष्मद् — to you) · यदि (indecl. — if) · जीवन्ति (pres. 3 pl. of √जीव् — live) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · न (indecl. — not) · ममौ (loc. sg. m. — in the body; printed ममौ मे तनौ, corrupt) · मे (gen. sg. of अस्मद् — my) · तनौ (loc. sg. m. of तनु — in the body) · प्रीतिः (nom. sg. f. — joy) · त्वत् (abl. sg. of युष्मद् — from your) · त्वद्वाक्यामृतसंभवा (nom. sg. f. — born of the nectar of your words; printed त्वद्धाक्यामृतसंभवा)
 
 **Imagery, sound & craft:** The scene is staged with faces reading conduct and closed by the listening assembly.
 
@@ -66,7 +66,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The narrator lets Drupada carry the court’s recognition of royal birth into its next posture.
 
-**Word-by-word:** **तेषां** — of them · **द्रुपदेन** — by Drupada · **च** — and · **बभूव** — became; was
+**Word-by-word:** साधु (indecl. — well) · आचारतया (instr. sg. f. — by conduct; printed साध्वाचारतया) · तेषाम् (gen. pl. m. of तद् — of them) · संबन्धः (nom. sg. m. — alliance) · द्रुपदेन (instr. sg. m. — with Drupada) · च (indecl. — and) · बभूव (perf. 3 sg. of √भू — became) · परमश्लाघ्यः (nom. sg. m. — supremely praiseworthy; printed परमश्नाध्यो) · दिष्ट्या (instr. sg. f. — what fortune) · दिष्ट्या (instr. sg. f. — what fortune) · इति (indecl. — thus) · च (indecl. — and) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said)
 
 **Imagery, sound & craft:** The image-field is carried by faces reading conduct; the listening assembly surrounds it with atmosphere.
 
@@ -82,7 +82,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** the disguised winner is placed inside the act of naming the disguised hero: “Born in the lineage of Vasu.”
 
-**Word-by-word:** **मात्स्यके** — मात्स्य (secure stem under the printed inflection) · **च** — and · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** अन्ववाये (loc. sg. m. — in the lineage) · वसोः (gen. sg. m. of वसु — of Vasu) · जातः (nom. sg. m. pp. of √जन् — born) · प्रवरे (loc. sg. m. — in the noble) · मात्स्यके (loc. sg. m. — Matsya) · कुले (loc. sg. n. — family) · वृत्तविद्यातपोवृद्धः (nom. sg. m. — grown in conduct, learning and austerity: वृत्त + विद्या + तपस् + वृद्ध) · पार्थिवानाम् (gen. pl. m. — of kings) · च (indecl. — and) · संमतः (nom. sg. m. pp. of सम्-√मन् — esteemed)
 
 **Imagery, sound & craft:** The verse works by contrast, setting a name replacing a disguise beside the listening assembly.
 
@@ -98,7 +98,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** Drupada’s court moves the scene past general talk and into the court’s recognition of royal birth.
 
-**Word-by-word:** **तथा** — thus; in that way · **सर्वें** — all · **तेषां** — of them · **बहवः** — many; numerous
+**Word-by-word:** पुत्राः (nom. pl. m. — sons) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — his) · तथा (indecl. — likewise) · पौत्राः (nom. pl. m. — grandsons) · सर्वे (nom. pl. m. — all; printed सर्वें) · सुचरितव्रताः (nom. pl. m. — steadfast in virtuous vows: सु + चरित + व्रत) · तेषाम् (gen. pl. m. of तद् — of them) · संबन्धिनः (nom. pl. m. — kinsmen) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · बहवः (nom. pl. m. — many) · सुमहाबलाः (nom. pl. m. — of exceeding might: सु + महा + बल)
 
 **Imagery, sound & craft:** “his sons and grandsons are all steadfast in” turns faces reading conduct into the verse’s hinge; the listening assembly gives the eye a resting place.
 
@@ -114,7 +114,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** Vidura becomes the instrument through which the court’s recognition of royal birth advances.
 
-**Word-by-word:** **यथैव** — just as; exactly as · **पाण्डोः** — गौरा दि (secure stem under the printed inflection) · **ततोऽप्यभ्यधिका** — then; from that (after sandhi split) · **मम** — of me; my · **मे** — of/to me; my · **मता** — मतं-ग etc. See under √ मन् , p. 783, col. 1 (secure stem under the printed inflection)
+**Word-by-word:** यथा (indecl. — as) · एव (indecl. — indeed) · पाण्डोः (gen. sg. m. of पाण्डु — of Pāṇḍu) · पुत्राः (nom. pl. m. — sons) · ते (nom. pl. m. of तद् — they) · ततः (indecl. — than that) · अपि (indecl. — even) · अभ्यधिकाः (nom. pl. m. — more) · मम (gen. sg. of अस्मद् — of me) · सा (nom. sg. f. of तद् — that) · इयम् (nom. sg. f. of इदम् — this) · अभ्यधिका (nom. sg. f. — greater) · अन्येभ्यः (abl. pl. m. — than others) · वृत्तिः (nom. sg. f. — affection; printed वृत्तर्विदुर) · विदुर (voc. sg. m. — O Vidura) · मे (gen. sg. of अस्मद् — to me) · मता (nom. sg. f. pp. of √मन् — deemed)
 
 **Imagery, sound & craft:** “Just as they are Pāṇḍu’s sons” asks the reader to see royal feast before parsing the listening assembly.
 
@@ -130,7 +130,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The scene changes by making Vidura answer the court’s recognition of royal birth.
 
-**Word-by-word:** **पाण्डुपुत्रेषु** — a son of Pāṇḍu , any one of the Pāṇḍava princes (secure stem under the printed inflection) · **न** — not/no · **साऽन्यत्र** — she; that woman (after sandhi split) · **क्षत्तः** — O Kṣattṛ (Vidura) · **सत्यं** — truth; truly · **ते** — they; those
+**Word-by-word:** या (nom. sg. f. of यद् — which) · प्रीतिः (nom. sg. f. — love) · पाण्डुपुत्रेषु (loc. pl. m. — for the sons of Pāṇḍu: पाण्डु + पुत्र) · न (indecl. — not) · सा (nom. sg. f. of तद् — that) · अन्यत्र (indecl. — elsewhere) · मम (gen. sg. of अस्मद् — for me) · अभिभो (voc. sg. m. of अभिभु — O lord) · नित्यः (nom. sg. m. — constant) · अयम् (nom. sg. m. of इदम् — this) · चिन्तितः (nom. sg. m. pp. of √चिन्त् — thought) · क्षत्तः (voc. sg. m. of क्षत्तृ — O Kṣattṛ) · सत्यम् (acc. sg. n. — truth) · सत्येन (instr. sg. n. — by truth) · ते (gen. sg. of युष्मद् — to you) · शपे (pres. 1 sg. of √शप् — I swear)
 
 **Imagery, sound & craft:** The picture is compact: faces reading conduct, then the listening assembly.
 
@@ -146,7 +146,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The narrative ties Duryodhana’s movement to Somadatti’s policy analysis.
 
-**Word-by-word:** **वीराः** — heroes; warriors · **पाण्डुपुत्रा** — a son of Pāṇḍu , any one of the Pāṇḍava princes (secure stem under the printed inflection) · **महारथाः** — great chariot-warriors · **मित्रवन्तोऽभवन्पुत्रा** — is. ‘ Mitra 's wood’, of a forest (secure stem under the printed inflection)
+**Word-by-word:** यत् (indecl. — since) · ते (nom. pl. m. of तद् — those) · कुशलिनः (nom. pl. m. — safe) · वीराः (nom. pl. m. — heroic) · पाण्डुपुत्राः (nom. pl. m. — sons of Pāṇḍu) · महारथाः (nom. pl. m. — great chariot-warriors) · मित्रवन्तः (nom. pl. m. — possessing allies) · अभवन् (imperf. 3 pl. of √भू — became) · पुत्राः (nom. pl. m. — sons) · दुर्योधनमुखाः (nom. pl. m. — headed by Duryodhana: दुर्योधन + मुख) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting golden chariots imply royal feast.
 
@@ -162,7 +162,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** the reporting spies intervenes where the report that the Pāṇḍavas are alive matters most.
 
-**Word-by-word:** **मया** — by me · **यदा** — when · **पाण्डुसुता** — Pāṇḍu (secure stem under the printed inflection) · **इति** — thus; so (closing a quotation) · **तदाऽदह्यं** — then; at that time (after sandhi split) · **दिवारात्रं** — स्वरादि , by day (secure stem under the printed inflection) · **न** — not/no · **स्वपामि** — mf n. own, one's own, my own, thy own, his own, her own, our own, their own etc. , etc. etc (secure stem under the printed inflection)
+**Word-by-word:** मया (instr. sg. of अस्मद् — by me) · श्रुतम् (nom. sg. n. pp. of √श्रु — heard) · यदा (indecl. — when) · वह्नेः (gen. sg. m. of वह्नि — by fire; printed वहेर्) · दग्धाः (nom. pl. m. pp. of √दह् — burned) · पाण्डुसुताः (nom. pl. m. — sons of Pāṇḍu) · इति (indecl. — thus) · तदा (indecl. — then) · अदह्यम् (imperf. 1 sg. of √दह् — I burned) · दिवारात्रम् (indecl. — day and night: दिवा + रात्रि) · न (indecl. — not) · भोक्ष्ये (fut. 1 sg. of √भुज् — I will eat) · न (indecl. — not) · स्वपामि (pres. 1 sg. of √स्वप् — I sleep) · च (indecl. — and)
 
 **Imagery, sound & craft:** Sound and sight meet around a blazing altar, while royal feast supplies the background.
 
@@ -178,7 +178,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The episode’s pressure arrives at Vidura through Somadatti’s policy analysis.
 
-**Word-by-word:** **मे** — of/to me; my · **पुत्रा** — sons · **इव** — like; as · **त्त्वतः** — √ 1. and √ 3. दा (secure stem under the printed inflection) · **शृणु** — hear! listen! · **क्षत्तः** — O Kṣattṛ (Vidura) · **सुता** — daughter; son · **मम** — of me; my
+**Word-by-word:** असहायाः (nom. pl. m. — helpless) · च (indecl. — and) · मे (gen. sg. of अस्मद् — my) · पुत्राः (nom. pl. m. — sons) · लूनपक्षाः (nom. pl. m. — with clipped wings: लून + पक्ष) · इव (indecl. — like) · द्विजाः (nom. pl. m. — birds; द्वि + ज) · तत्त्वतः (indecl. — truly; printed त्त्वतः) · शृणु (imper. 2 sg. of √श्रु — hear) · मे (gen. sg. of अस्मद् — from me) · क्षत्तः (voc. sg. m. of क्षत्तृ — O Kṣattṛ) · सुसहायाः (nom. pl. m. — with strong allies: सु + सहाय) · सुताः (nom. pl. m. — sons) · मम (gen. sg. of अस्मद् — my) · अद्य (indecl. — today) · वै (indecl. — indeed) · स्थिरसाम्राज्यम् (nom. sg. n. — firm sovereignty: स्थिर + साम्राज्य) · आचन्द्रार्कम् (indecl. — as long as moon and sun: आ + चन्द्र + अर्क) · मम (gen. sg. of अस्मद् — my) · अभवत् (imperf. 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** The central image is a full moon; the listening assembly frames it for the court.
 
@@ -194,7 +194,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The verse’s concrete step is the court’s recognition of royal birth, set in motion by Drupada.
 
-**Word-by-word:** **को** — Oh no! (secure stem under the printed inflection) · **हि** — for; indeed · **क्षत्तः** — O Kṣattṛ (Vidura) · **न** — not/no
+**Word-by-word:** कः (nom. sg. m. of किम् — who) · हि (indecl. — for) · द्रुपदम् (acc. sg. m. — Drupada; printed द्ुपदम्) · आसाद्य (gerund of आ-√सद् — having gained) · मित्रम् (acc. sg. m. — as ally) · क्षत्तः (voc. sg. m. of क्षत्तृ — O Kṣattṛ) · सबान्धवम् (acc. sg. m. — with his kinsmen: स + बान्धव) · न (indecl. — not) · बुभूषेत् (opt. 3 sg. of √भू — would wish to prosper) · भवेन (instr. sg. m. — with prosperity) · अर्थी (nom. sg. m. — desiring) · गतश्रीः (nom. sg. m. — stripped of fortune: गत + श्री) · अपि (indecl. — even) · पार्थिवः (nom. sg. m. — king)
 
 **Imagery, sound & craft:** faces reading conduct and the listening assembly give the verse its visible grain; “For what king, O Kṣattṛ” places them in relation.
 
@@ -210,7 +210,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** Instead of leaving the court’s recognition of royal birth abstract, the verse gives it to Vidura.
 
-**Word-by-word:** **तं** — him; that · **तथा** — thus; in that way · **भाषमाणं** — for भास (secure stem under the printed inflection) · **तु** — but · **विदुरः** — Vidura · **ते** — they; those · **राजञ्छतं** — = राजन् 1 , a king, sovereign, chief or best of its kind (secure stem under the printed inflection) · **समाः** — a year See समा p.1153 (secure stem under the printed inflection)
+**Word-by-word:** तम् (acc. sg. m. of तद् — to him) · तथा (indecl. — thus) · भाषमाणम् (acc. sg. m. pres. part. of √भाष् — speaking) · तु (indecl. — but) · विदुरः (nom. sg. m. — Vidura) · प्रत्यभाषत (imperf. 3 sg. of प्रति-√भाष् — replied) · नित्यम् (indecl. — always) · भवतु (imper. 3 sg. of √भू — let it be) · ते (gen. sg. of युष्मद् — your) · बुद्धिः (nom. sg. f. — disposition) · एषा (nom. sg. f. of एतद् — this) · राजन् (voc. sg. m. of राजन् — O king) · शतम् (acc. sg. n. — a hundred) · समाः (acc. pl. f. of समा — years) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · प्रययौ (perf. 3 sg. of प्र-√या — departed) · राजन् (voc. sg. m. of राजन् — O king) · विदुरः (nom. sg. m. — Vidura) · स्वम् (acc. sg. n. of स्व — his own) · निवेशनम् (acc. sg. n. — dwelling)
 
 **Imagery, sound & craft:** faces reading conduct gives the verse rhythm; the listening assembly gives it depth.
 
@@ -226,7 +226,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** Karṇa confronts the detail that governs the court’s recognition of royal birth.
 
-**Word-by-word:** **ततो** — then; from that · **राधेयश्च** — Rādheya; son of Rādhā, Karṇa (secure stem under the printed inflection) · **विशांपते** — O lord of subjects; O people-lord · **धृतराष्ट्रमुपागम्य** — Dhṛtarाष्ट्र (secure stem under the printed inflection) · **वचोऽब्रूतामिदं** — in for 1. वचस् (after sandhi split) · **तदा** — then; at that time
+**Word-by-word:** ततः (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · च (indecl. — and) · अपि (indecl. — also) · राधेयः (nom. sg. m. — Rādheya) · च (indecl. — and) · विशांपते (voc. sg. m. of विशांपति — O lord of the people) · धृतराष्ट्रम् (acc. sg. m. — to Dhṛtarāṣṭra) · उपागम्य (gerund of upa-आ-√गम् — having approached) · वचः (acc. sg. n. of वचस् — words) · अब्रूताम् (imperf. 3 du. of √ब्रू — the two spoke) · इदम् (acc. sg. n. of इदम् — this) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** faces reading conduct is the emblem; the listening assembly is the setting.
 
@@ -242,7 +242,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** A specific decision or event appears in the court’s recognition of royal birth; Vidura embodies it.
 
-**Word-by-word:** **विदुरस्य** — of Vidura · **त्वां** — you (accusative) · **वक्तुं** — in for वक्तुम् (secure stem under the printed inflection) · **न** — not/no · **किं** — what? why? · **चिकीर्षितम्** — ‘intended to be done, designed’, purpose, design, intention (secure stem under the printed inflection)
+**Word-by-word:** सविधे (loc. sg. n. — in the presence; printed सविभृतौ) · विदुरस्य (gen. sg. m. — of Vidura) · त्वाम् (acc. sg. of युष्मद् — you) · दोषम् (acc. sg. m. — fault) · वक्तुम् (infinitive of √वच् — to speak) · न (indecl. — not) · शक्नुवः (pres. 1 du. of √शक् — the two of us could) · विविक्तौ (nom. du. m. — in private; printed विवक्रामिति) · वक्ष्यावः (fut. 1 du. of √वच् — we two shall speak; printed वयावः) · किम् (nom. sg. n. of किम् — what) · त्वया (instr. sg. of युष्मद् — by you) · एवम् (indecl. — thus) · चिकीर्षितम् (nom. sg. n. pp. of √कृ — intended)
 
 **Imagery, sound & craft:** the palace halls defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -258,7 +258,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** At this point Vidura reshapes the court’s recognition of royal birth.
 
-**Word-by-word:** **मन्यसे** — you think; you consider · **च** — and · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** सपत्नवृद्धिम् (acc. sg. f. — the rise of rivals: सपत्न + वृद्धि; printed सपत्नवृद्द्धि) · यत् (indecl. — that) · तात (voc. sg. m. — O father) · मन्यसे (pres. 2 sg. of √मन् — you deem) · वृद्धिम् (acc. sg. f. — rise) · आत्मनः (gen. sg. m. of आत्मन् — of yourself) · अभिष्टौषि (pres. 2 sg. of अभि-√स्तु — you praise) · च (indecl. — and) · यत् (indecl. — that) · क्षत्तुः (gen. sg. m. of क्षत्तृ — of Kṣattṛ) · समीपे (loc. sg. n. — in the presence) · द्विपदांवर (voc. sg. m. — best of men: द्विपद + वर; printed द्धिपदांवर)
 
 **Imagery, sound & craft:** The image moves from faces reading conduct outward to the listening assembly.
 
@@ -274,7 +274,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The scene asks what Vidura’s inventory of allies will do with the Pāṇḍavas’ military and allied strength; “When one course ought to be taken” begins the answer.
 
-**Word-by-word:** **अन्यस्मिन्नूप** — अम् , n. inexhaustibleness (secure stem under the printed inflection) · **कर्तव्ये** — and कर्तव्य᳠ mfn. to be done or made or accomplished etc (secure stem under the printed inflection) · **तेषां** — of them · **हि** — for; indeed · **कर्तव्यस्तात** — and कर्तव्य᳠ mfn. to be done or made or accomplished etc (secure stem under the printed inflection)
+**Word-by-word:** अन्यस्मिन् (loc. sg. n. of अन्य — in one) · नु (indecl. — now; printed नूप) · कर्तव्ये (loc. sg. n. — when ought to be done) · त्वम् (nom. sg. of युष्मद् — you) · अन्यत् (acc. sg. n. of अन्य — another) · कुरुषे (pres. 2 sg. of √कृ — you do) · अनघ (voc. sg. m. — O blameless one) · तेषाम् (gen. pl. m. of तद् — of them) · बलविघातः (nom. sg. m. — destruction of strength: बल + विघात) · हि (indecl. — for) · कर्तव्यः (nom. sg. m. — to be done) · तात (voc. sg. m. — O father) · नित्यशः (indecl. — continually)
 
 **Imagery, sound & craft:** allied ranks ready for the next move marks rank and presence; the listening assembly marks atmosphere.
 
@@ -290,7 +290,7 @@ Vidura tells Dhṛtarāṣṭra that the Pāṇḍavas are safe and honored by D
 
 **What happens:** The action points through Drupada’s court to the practical fact of the court’s recognition of royal birth.
 
-**Word-by-word:** **ते** — they; those · **वयं** — we · **मन्त्रयामहे** — ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise (secure stem under the printed inflection) · **यथा** — as; just as · **नो** — to/for us; not · **न** — not/no
+**Word-by-word:** ते (nom. pl. m. of तद् — those) · वयम् (nom. pl. of अस्मद् — we) · प्राप्तकालस्य (gen. sg. m. — of what is timely: प्राप्त + काल) · चिकीर्षाम् (acc. sg. f. — what is to be done) · मन्त्रयामहे (pres. 1 pl. of √मन्त्रय — we deliberate) · यथा (indecl. — so that) · नः (acc. pl. of अस्मद् — us) · न (indecl. — not) · ग्रसेयुः (opt. 3 pl. of √ग्रस् — they swallow) · ते (nom. pl. m. of तद् — they) · सपुत्रबलबान्धवान् (acc. pl. m. — with sons, armies and kinsmen: स + पुत्र + बल + बान्धव)
 
 **Imagery, sound & craft:** The verse’s craft is compression: the fortified city and the listening assembly do the narrative work.
 

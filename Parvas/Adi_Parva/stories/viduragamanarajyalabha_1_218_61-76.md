@@ -18,7 +18,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The range narrows to the collision of the two armies; the opposing warriors supplies the action.
 
-**Word-by-word:** **परेऽप्यभिययुर्ष्टाः** — later, farther, in future, afterwards (after sandhi split) · **पुरं** — city; fortress · **पौरसुखावहाः** — ‘filler, increaser’, of Soma (secure stem under the printed inflection) · **तेषां** — of them · **वै** — indeed · **पाण्डवैः** — by/with the Pāṇḍavas · **सह** — with
+**Word-by-word:** परे (nom. pl. m. — the others) · अपि (indecl. — too) · अभिययुः (perf. 3 pl. of abhi-√yā — went up to) · इष्टाः (nom. pl. m. pp. of √इष् — well-pleased; printed र्ष्टाः) · पुरम् (acc. sg. n. — the city) · पौरसुखावहाः (nom. pl. m. — bringing joy to the townsfolk: पौर + सुख + आवह) · मुहूर्तम् (acc. sg. m. — a moment) · अभवत् (imperf. 3 sg. of √भू — lasted) · युद्धम् (nom. sg. n. — battle) · तेषाम् (gen. pl. m. — of them) · वै (indecl. — indeed) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas) · सह (indecl. — together)
 
 **Imagery, sound & craft:** The image moves from the fortified city outward to the listening assembly.
 
@@ -34,7 +34,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** At this point Kṛṣṇa/Vāsudeva reshapes the collision of the two armies.
 
-**Word-by-word:** **वै** — indeed · **महारथाः** — great chariot-warriors · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** यावत् (indecl. — as soon as) · तत् (nom. sg. n. of तद् — that) · युद्धम् (nom. sg. n. — battle) · अभवत् (imperf. 3 sg. of √भू — arose; printed रमभवत्) · महत् (nom. sg. n. — great) · देवासुरोपमम् (nom. sg. n. — like the gods and asuras: देव + असुर + उपम) · तावत् (indecl. — so soon) · एव (indecl. — even) · अभवत् (imperf. 3 sg. of √भू — became) · शान्तम् (nom. sg. n. pp. of √शम् — stilled) · निवृत्ताः (nom. pl. m. pp. of नि-√वृत् — turned back) · वै (indecl. — indeed) · महारथाः (nom. pl. m. — great chariot-warriors)
 
 **Imagery, sound & craft:** Sound and sight meet around golden chariots, while royal feast supplies the background.
 
@@ -50,7 +50,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The frame tightens around the court’s recognition of royal birth as Dhṛṣṭadyumna acts.
 
-**Word-by-word:** **सर्वे** — all · **द्रुपदं** — Drupada · **च** — and
+**Word-by-word:** सुव्रतम् (acc. sg. m. — the well-vowed one) · चक्रिरे (perf. 3 pl. of √कृ — made, hailed) · सर्वे (nom. pl. m. — all) · सुवृताम् (acc. sg. f. — well-chosen; printed सुवृताम्) · अब्रुवन् (imperf. 3 pl. of √ब्रू — called) · वधूम् (acc. sg. f. — the bride) · कृतार्थम् (acc. sg. m. — one whose aim is achieved: कृत + अर्थ) · द्रुपदम् (acc. sg. m. — Drupada) · च (indecl. — and) · ऊचुः (perf. 3 pl. of √वच् — said) · धृष्टद्युम्नम् (acc. sg. m. — Dhṛṣṭadyumna; printed र्ष्युमनं) · च (indecl. — and) · पार्षतम् (acc. sg. m. — the son of Pṛṣata)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting faces reading conduct imply the listening assembly.
 
@@ -66,7 +66,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** Instead of leaving the aftermath of defeat and withdrawal abstract, the verse gives it to Karṇa.
 
-**Word-by-word:** **शकुनिः** — Śakuni · **सिन्धुराजश्च** — ‘king of rivers’, the ocean (secure stem under the printed inflection) · **कर्णदुर्योधनावपि** — Karṇa (secure stem under the printed inflection) · **तेषां** — of them · **वाचा** — by/with speech · **तु** — but
+**Word-by-word:** शकुनिः (nom. sg. m. — Śakuni) · सिन्धुराजः (nom. sg. m. — the king of Sindhu: सिन्धु + राज) · च (indecl. — and) · कर्णदुर्योधनौ (nom. du. m. — Karṇa and Duryodhana) · अपि (indecl. — also) · तेषाम् (gen. pl. m. — of them) · तदा (indecl. — then) · अभवत् (imperf. 3 sg. of √भू — arose) · दुःखम् (nom. sg. n. — grief; printed युःखं) · हृदि (loc. sg. n. — in the heart) · वाचा (instr. sg. f. — with speech) · तु (indecl. — however) · न (indecl. — not) · अब्रुवन् (imperf. 3 pl. of √ब्रू — they spoke)
 
 **Imagery, sound & craft:** The verse works by contrast, setting roads back from the field beside the listening assembly.
 
@@ -82,7 +82,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The turn is practical rather than ornamental: Drupada’s court handles the court’s recognition of royal birth.
 
-**Word-by-word:** **ततः** — then; thereafter · **सर्व** — all; whole · **एव** — indeed; just · **धार्तराष्ट्रा** — mf n. belonging to Dhṛtarāṣṭra (secure stem under the printed inflection) · **हि** — for; indeed · **ते** — they; those · **सर्वे** — all · **गता** — gone; come to; situated
+**Word-by-word:** ततः (indecl. — then) · प्रयाताः (nom. pl. m. pp. of प्र-√या — departed) · राजानः (nom. pl. m. of राजन् — kings) · सर्वे (nom. pl. m. — all) · एव (indecl. — indeed) · यथागतम् (indecl. — as they had come) · धार्तराष्ट्राः (nom. pl. m. — the Dhārtarāṣṭras) · हि (indecl. — for) · ते (nom. pl. m. of तद् — those) · सर्वे (nom. pl. m. — all) · गताः (nom. pl. m. pp. of √गम् — gone) · नागपुरम् (acc. sg. n. — Nāgapura) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The diction makes faces reading conduct tactile and the listening assembly audible.
 
@@ -98,7 +98,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The range’s larger problem reaches Kṛṣṇa/Vāsudeva as the report that the Pāṇḍavas are alive.
 
-**Word-by-word:** **प्रागेव** — 2. प्राति , to fill (secure stem under the printed inflection) · **पूर्निरोधात्तु** — in for 3. पुर् before (secure stem under the printed inflection) · **पाण्डवैरश्वसादिनः** — a son or descendant of Pāṇḍu or a partisan of the Pāṇḍava s (secure stem under the printed inflection)
+**Word-by-word:** प्राक् (indecl. — before) · एव (indecl. — even) · पुरनिरोधात् (abl. sg. m. — from the siege of the city; printed पूर्निरोधात्तु) · तु (indecl. — but) · पाण्डवैः (instr. pl. m. — by the Pāṇḍavas) · अश्वसादिनः (nom. pl. m. — horsemen: अश्व + सादिन्) · प्रेषिताः (nom. pl. m. pp. of प्र-√इष् — sent) · गच्छत (imper. 2 pl. of √गम् — go) · अरिष्टान् (acc. pl. m. — unharmed) · अस्मान् (acc. pl. of अस्मद् — us) · आख्यात (imper. 2 pl. of आ-√ख्या — report) · शौरये (dat. sg. m. — to Śauri)
 
 **Imagery, sound & craft:** The verse lets the fortified city absorb the action and horse-trampling speed witness it.
 
@@ -114,7 +114,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The scene changes by making Kṛṣṇa/Vāsudeva answer the court’s recognition of royal birth.
 
-**Word-by-word:** **तेऽचिरेणैव** — they; those (after sandhi split) · **संकर्षणोपेन्द्री** — Saṅkarṣaṇa; Balarāma (secure stem under the printed inflection) · **वचनं** — speech; words
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · अचिरेण (instr. sg. m. — brief) · एव (indecl. — indeed) · कालेन (instr. sg. m. — with time) · संप्राप्ताः (nom. pl. m. pp. of सम्-प्र-√आप् — reached) · यादवीम् (acc. sg. f. — Yādava) · पुरीम् (acc. sg. f. — city) · ऊचुः (perf. 3 pl. of √वच् — said) · संकर्षणोपेन्द्रौ (acc. du. m. — Saṅkarṣaṇa and Upendra; printed न्द्री) · वचनम् (acc. sg. n. — words) · वचनक्षमौ (acc. du. m. — both capable of speech: वचन + क्षम)
 
 **Imagery, sound & craft:** “In a very short time they reached the” asks the reader to see the fortified city before parsing the listening assembly.
 
@@ -130,7 +130,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The action points through the reporting spies to the practical fact of the report that the Pāṇḍavas are alive.
 
-**Word-by-word:** **कुशलं** — welfare; well-being; skill · **पाण्डवाः** — Pāṇḍavas · **स्मान्धकवृष्णयः** — स्म , a particle perhaps originally equivalent to ‘ever’, ‘always’ (secure stem under the printed inflection)
+**Word-by-word:** कुशलम् (acc. sg. n. — welfare) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · सर्वान् (acc. pl. m. — to all) · आहुः (perf. 3 pl. of √अह् — said) · स्म (indecl. — indeed) · अन्धकवृष्णयः (nom. pl. m. — the Andhakas and Vṛṣṇis; printed स्मान्धक) · आत्मनः (acc. pl. m. of आत्मन् — themselves) · च (indecl. — and) · अहतान् (acc. pl. m. pp. of अ-√हन् — unstruck, unhurt) · आहुः (perf. 3 pl. of √अह् — they reported) · विमुक्तान् (acc. pl. m. pp. of वि-√मुच् — released) · च (indecl. — and) · अतुषात् (abl. sg. n. — from the lac house; printed चातुषात्) · गृहात् (abl. sg. n. — from the house)
 
 **Imagery, sound & craft:** a messenger’s arriving words and the listening assembly make the abstraction of the speech physically present.
 
@@ -146,7 +146,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** Draupadī/Kṛṣṇā is placed inside the report that the Pāṇḍavas are alive: “They report that in the assembly they have.”
 
-**Word-by-word:** **द्रौपदीं** — Draupadī · **राजीवलोचनाम्** — of a daughter of Jarāsaṃdha (secure stem under the printed inflection) · **सद्दशीं** — in for सत् (secure stem under the printed inflection) · **सर्वैः** — by all
+**Word-by-word:** समाजे (loc. sg. m. — in the assembly) · द्रौपदीम् (acc. sg. f. — Draupadī) · लब्धाम् (acc. sg. f. pp. of √लभ् — won) · आहुः (perf. 3 pl. of √अह् — they reported) · राजीवलोचनाम् (acc. sg. f. — lotus-eyed: राजीव + लोचना) · आत्मनः (gen. sg. m. of आत्मन् — of themselves) · सदृशीम् (acc. sg. f. — equal; printed सद्दशीं) · सर्वैः (instr. pl. m. — with all) · शीलवृत्तसमाधिभिः (instr. pl. m. — with virtue, conduct and composure: शील + वृत्त + समाधि)
 
 **Imagery, sound & craft:** The picture is compact: a messenger’s arriving words, then the listening assembly.
 
@@ -162,7 +162,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The narrative ties Kṛṣṇa/Vāsudeva’s movement to the report that the Pāṇḍavas are alive.
 
-**Word-by-word:** **तच्छुत्वा** — having heard that · **वचनं** — speech; words · **वचः** — in for व॑चस् (secure stem under the printed inflection) · **तु** — but
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · वचनम् (acc. sg. n. — speech) · कृष्णः (nom. sg. m. — Kṛṣṇa) · तान् (acc. pl. m. of तद् — to them) · उवाच (perf. 3 sg. of √वच् — said) · उत्तरम् (acc. sg. n. — answering) · वचः (acc. sg. n. of वचस् — words) · सर्वम् (acc. sg. n. — all) · एतत् (acc. sg. n. of एतद् — this) · अहम् (nom. sg. of अस्मद् — I) · जाने (pres. 1 sg. of √ज्ञा — I know) · वधात् (abl. sg. m. — from the slaying) · तस्य (gen. sg. m. of तद् — of that) · तु (indecl. — indeed) · रक्षसः (gen. sg. m. of रक्षस् — rākṣasa)
 
 **Imagery, sound & craft:** a messenger’s arriving words and the listening assembly give the verse its visible grain; “Hearing that message, Kṛṣṇa spoke in reply” places them in relation.
 
@@ -178,7 +178,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** A specific decision or event appears in the collision of the two armies; Kṛṣṇa/Vāsudeva embodies it.
 
-**Word-by-word:** **माधवश्चतुरङ्गिणीम्** — Mādhava; Kṛṣṣा (secure stem under the printed inflection) · **पाञ्चालनगरीं** — Pañcāla (secure stem under the printed inflection) · **प्रति** — toward; against; in return
+**Word-by-word:** ततः (indecl. — then) · उद्योजयामास (perf. 3 sg. caus. of उद्-√युज् — mustered) · माधवः (nom. sg. m. — Mādhava) · चतुरङ्गिणीम् (acc. sg. f. — four-limbed, complete) · सेनाम् (acc. sg. f. — army) · उपानयत् (imperf. 3 sg. of upa-आ-√नी — led near) · तूर्णम् (indecl. — swiftly) · पाञ्चालनगरीम् (acc. sg. f. — the city of Pāñcāla) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** The central image is the fortified city; a river of armies frames it for the court.
 
@@ -194,7 +194,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The action becomes legible through Kṛṣṇa/Vāsudeva and the court’s recognition of royal birth.
 
-**Word-by-word:** **ततः** — then; thereafter · **संकर्षणश्चैव** — Saṅkarṣaṇa; Balarāma (secure stem under the printed inflection) · **केशवश्च** — Keśava; Kṛṣṇa (secure stem under the printed inflection) · **यादवैः** — Yādava (secure stem under the printed inflection) · **सह** — with · **पाण्डवानभिजग्मतुः** — Pāṇḍava (secure stem under the printed inflection)
+**Word-by-word:** ततः (indecl. — then) · संकर्षणः (nom. sg. m. — Saṅkarṣaṇa) · च (indecl. — and) · एव (indecl. — indeed) · केशवः (nom. sg. m. — Keśava) · च (indecl. — and) · महाबलः (nom. sg. m. — greatly mighty) · यादवैः (instr. pl. m. — with the Yādavas) · सह (indecl. — together) · सर्वैः (instr. pl. m. — with all) · च (indecl. — and) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · अभिजग्मतुः (perf. 3 du. of abhi-√गम् — the two went to)
 
 **Imagery, sound & craft:** faces reading conduct defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -210,7 +210,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The scene asks what Kuntī/Pṛthā will do with the royal gift-giving; “Having honored and bowed to their paternal aunt” begins the answer.
 
-**Word-by-word:** **नत्वा** — bent, bowed, curved, inclined, inclining, etc. etc (inflected form) · **चैव** — and indeed · **तु** — but · **द्रौपदीं** — Draupadī
+**Word-by-word:** पितृष्वसारम् (acc. sg. f. — paternal aunt) · संपूज्य (gerund of सम्-√पूज् — having honoured) · नत्वा (gerund of √नम् — having bowed) · च (indecl. — and) · एव (indecl. — also) · तु (indecl. — and) · यादवीम् (acc. sg. f. — the Yādava woman) · द्रौपदीम् (acc. sg. f. — Draupadī) · भूषणैः (instr. pl. n. — with ornaments) · शुभ्रैः (instr. pl. n. — radiant) · भूषयित्वा (gerund caus. of √भूष् — having adorned) · यथाविधि (indecl. — according to custom)
 
 **Imagery, sound & craft:** gleaming weapons dominates the foreground, and golden ornaments broadens the scene.
 
@@ -226,7 +226,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** Drupada occupies the foreground while the royal reception and feast supplies the pressure.
 
-**Word-by-word:** **पाण्डवान्हर्षयित्वा** — Pāṇḍava (secure stem under the printed inflection) · **तु** — but · **तान्** — Lakṣmī (secure stem under the printed inflection) · **राज्ञा** — by/with the king · **द्वुपदेन** — by Drupada (OCR-normalized) · **महात्मना** — by the great-souled one
+**Word-by-word:** पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · हर्षयित्वा (gerund caus. of √हृष् — having gladdened) · तु (indecl. — and) · पूजयामासतुः (perf. 3 du. caus. of √पूज् — the two honoured) · च (indecl. — and) · तान् (acc. pl. m. of तद् — them) · न्यायतः (indecl. — duly) · पूजितौ (nom. du. m. pp. of √पूज् — honoured) · राज्ञा (instr. sg. m. of राजन् — by the king) · द्रुपदेन (instr. sg. m. — by Drupada; printed द्वुपदेन) · महात्मना (instr. sg. m. — high-souled)
 
 **Imagery, sound & craft:** vessels of royal food carries the verse’s pressure, while the listening assembly keeps it public.
 
@@ -242,7 +242,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The narrator lets the Pāñcāla attendants carry the royal reception and feast into its next posture.
 
-**Word-by-word:** **माधवश्चतुरङ्गिणीम्** — Mādhava; Kṛṣṣा (secure stem under the printed inflection) · **पाञ्चालनगरीं** — Pañcāla (secure stem under the printed inflection) · **प्रति** — toward; against; in return
+**Word-by-word:** ततः (indecl. — then) · उद्योजयामास (perf. 3 sg. caus. of उद्-√युज् — mustered) · माधवः (nom. sg. m. — Mādhava) · चतुरङ्गिणीम् (acc. sg. f. — four-limbed, complete) · सेनाम् (acc. sg. f. — army) · उपानयत् (imperf. 3 sg. of upa-आ-√नी — led near) · तूर्णम् (indecl. — swiftly) · पाञ्चालनगरीम् (acc. sg. f. — the city of Pāñcāla) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** The sensory stress falls on the fortified city; the listening assembly extends it into the scene.
 
@@ -258,7 +258,7 @@ The Pāṇḍavas and Pāñcālas return joyfully; the rival kings leave grievin
 
 **What happens:** The episode’s pressure arrives at Drupada’s court through the court’s recognition of royal birth.
 
-**Word-by-word:** **इति** — thus; so (closing a quotation) · **श्रीमन्महाभारते** — Śrī; prosperity/goddess (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** इति (indecl. — thus) · श्रीमन्महाभारते (loc. sg. n. — in the illustrious Mahābhārata: श्रीमत् + महाभारत) · आदिपर्वणि (loc. sg. n. — in the Ādiparva) · विदुरागमनराज्यलाभपर्वणि (loc. sg. n. — in the Vidurāgamanarājyalābha-parva) · अष्टादशाधिकद्विशततमः (nom. sg. m. — two hundred and eighteenth; printed द्धिशततमः) · अध्यायः (nom. sg. m. — chapter) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** The image-field is carried by faces reading conduct; the listening assembly surrounds it with atmosphere.
 

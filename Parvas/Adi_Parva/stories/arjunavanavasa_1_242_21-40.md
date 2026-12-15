@@ -31,7 +31,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** Vaiśampāyana says the thing that matters, words eyes: “Hearing Arjuna’s words, Subhadrā silently thought”.
 
-**Word-by-word:** अर्जुनस्य (Arjuna) · वचः (words) · श्रुत्वा (having heard) · चिन्तयन्ती (uncertain) · जनार्दनम् (Janārdana (Kṛṣṇa)) · नोवाच (no—not / nor + vā—or + ca—and) · किंचिद्धचनं (kiṃ—what? / why? + cid—in comp. for चित् + dha—aspirate of the preceding letter + canaṃ—ifc) · बाष्पदूषितलोचना (bāṣpa—steam + dūṣi—corrupting + talo—the part underneath + canā—ifc)
+**Word-by-word:** अर्जुनस्य (gen. sg. m. of अर्जुन — Arjuna’s) · वचः (acc. sg. n. of वचस् — words) · श्रुत्वा (gerund of √श्रु — hearing) · चिन्तयन्ती (pres. part. nom. sg. f. of √चिन्त् (caus.) — silently thought) · जनार्दनम् (acc. sg. m. of जनार्दन — of Janārdana) · न (indecl. — not) · उवाच (perf. 3 sg. of √वच् — spoke) · किंचित् (indecl. — a single) · वचनं (printed धचनं, read वचनं; acc. sg. n. of वचन — word) · बाष्पदूषितलोचना (nom. sg. f. of बाष्पदूषितलोचना — her eyes clouded with tears)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — words and eyes in “Hearing Arjuna’s words, Subhadrā silently thought”.
 
@@ -47,7 +47,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** 1.242.22 has Arjuna entered father: “Raving in the delirium of passion”.
 
-**Word-by-word:** रागोन्मादप्रलापी (uncertain) · सन्नर्जुनो (sann—in comp. for सत् + arjuno—Arjuna) · जयतां (jaya—victory + tāṃ—her / that) · वरः (boon / best) · चिन्तयामास (thought) · पितरं (father) · प्रविश्य (having entered) · च (and) · लतागृहम् (latā—Latā + gṛh—only ifc. ‘seizing’ + am—not-)
+**Word-by-word:** रागोन्मादप्रलापी (nom. sg. m. of रागोन्मादप्रलापिन् — raving in the delirium of passion) · सन् (pres. part. nom. sg. m. of √अस् — being) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · जयतां (gen. pl. m. of जयत् — of victors) · वरः (nom. sg. m. of वर — foremost) · चिन्तयामास (perf. 3 sg. of √चिन्त् (caus.) — meditated) · पितरं (acc. sg. m. of पितृ — upon his father) · प्रविश्य (gerund of प्र + √विश् — entered) · च (indecl. — and) · लतागृहम् (acc. sg. n. of लतागृह — a bower of creepers)
 
 **Imagery, sound & craft:** The concrete detail is father: “Raving in the delirium of passion”.
 
@@ -63,7 +63,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** The verse opens with Arjuna in play — “Perceiving that Kaunteya was thinking of” — before attention shifts to sages.
 
-**Word-by-word:** चिन्तयानं (cint—in comp. for चित् + ayānaṃ—not moving) · तु (but / indeed) · कौन्तेयं (Kaunteya) · मत्वा (uncertain) · शच्या (with Śacī) · शचीपतिः (lord of Śacī (Indra)) · सहितो (accompanied) · नारदाद्यैश्च (uncertain) · मुनिभिश्च (uncertain) · महामनाः (N. of a king)
+**Word-by-word:** चिन्तयानं (pres. part. middle acc. sg. m. of √चिन्त् (caus.) — thinking) · तु (indecl. — that) · कौन्तेयं (acc. sg. m. of कौन्तेय — Kaunteya) · मत्वा (gerund of √मन् — perceiving) · शच्या (instr. sg. f. of शची — Śacī) · शचीपतिः (nom. sg. m. of शचीपति — lord of Śacī) · सहितः (nom. sg. m. of सहित — accompanied) · नारदाद्यैः (instr. pl. m. of नारदादि — by Nārada and others) · च (indecl. — and) · मुनिभिः (instr. pl. m. of मुनि — great sages) · च (indecl. — and) · महामनाः (nom. sg. m. of महामनस् — the high-souled)
 
 **Imagery, sound & craft:** What the eye lands on is sages — “Perceiving that Kaunteya was thinking of”.
 
@@ -79,7 +79,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** What moves at 1.242.24 is Vaiśampāyana with gandharvas apsarases in hand: “together with Gandharvas, Apsarases, Cāraṇas, and”.
 
-**Word-by-word:** गन्धर्वैरप्सरोभिश्च (uncertain) · चारणैश्चापि (cāra—going + ṇaiś—Vṛddhi form of निश् + cāpi—and also) · गुह्यकैः (uncertain) · अरुन्धत्या (arun—the sun + dhat—aspirate of the preceding letter + yā—who / which (f.)) · वसिष्ठेन (vasiṣ—or f + ṭhe—the aspirate of the preceding consonant + na—not) · ह्याजगाम (uncertain) · कुशस्थलीम् (N. of the town Kānyakubja)
+**Word-by-word:** गन्धर्वैः (instr. pl. m. of गन्धर्व — with Gandharvas) · अप्सरोभिः (instr. pl. f. of अप्सरस् — Apsarases) · च (indecl. — and) · चारणैः (instr. pl. m. of चारण — Cāraṇas) · च (indecl. — and) · अपि (indecl. — as well as) · गुह्यकैः (instr. pl. m. of गुह्यक — Guhyakas) · अरुन्धत्या (instr. sg. f. of अरुन्धती — Arundhatī) · वसिष्ठेन (instr. sg. m. of वसिष्ठ — Vasiṣṭha) · हि (indecl. — and) · आजगाम (perf. 3 sg. of आ + √गम् — descended) · कुशस्थलीम् (acc. sg. f. of कुशस्थली — to Kuśasthalī)
 
 **Imagery, sound & craft:** “together with Gandharvas, Apsarases, Cāraṇas, and”: the visible furniture of the verse is gandharvas and apsarases.
 
@@ -95,7 +95,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** “And Janārdana, perceiving what Subhadrā had” — so 1.242.25 sets Kṛṣṇa and heart in motion.
 
-**Word-by-word:** चिन्तितं (thought) · च (and) · सुभद्रायाश्चिन्तयित्वा (subhadrāyāś—of Subhadrā + cint—in comp. for चित् + ayit—a vocative particle + vā—or) · जनार्दनः (Janārdana (Kṛṣṇa)) · निद्रयापहतज्ञानं (ni—down- + dray—accord. to some in AV. xi + āpa—obtaining + ha—indeed + tajñ—in comp. for त॑द् + ānaṃ—mouth) · रौहिणेयं (the son of Rohiṇī (Balarāma)) · विना (without) · तदा (then)
+**Word-by-word:** चिन्तितं (pp. acc. sg. n. of √चिन्त् (caus.) — what had been thought) · च (indecl. — and) · सुभद्रायाः (gen. sg. f. of सुभद्रा — of Subhadrā) · चिन्तयित्वा (gerund of √चिन्त् (caus.) — perceiving) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana) · निद्रया (instr. sg. f. of निद्रा — by sleep) · अपहृतज्ञानं (acc. sg. m. of अपहृतज्ञान — whose awareness had been carried off) · रौहिणेयं (acc. sg. m. of रौहिणेय — Rauhiṇeya) · विना (indecl. — without) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The picture hangs on heart, set down in “And Janārdana, perceiving what Subhadrā had”.
 
@@ -111,7 +111,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** Here Vasudeva moves (accompanied akrūra): “Accompanied by Akrūra, Śini, Satyaka, and”.
 
-**Word-by-word:** सहाक्रूरेण (sa—he / that + hā—alas + krūreṇa—by the cruel one) · शिनिना (by Śini) · सत्यकेन (uncertain) · गदेन (Gada) · च (and) · वसुदेवेन (Vasudeva) · देवक्या (id) · आहूकेन (āhu—said + ke—who? (pl.) + na—not) · च (and) · धीमता (by the wise one)
+**Word-by-word:** सह (indecl. — accompanied by) · अक्रूरेण (instr. sg. m. of अक्रूर — Akrūra) · शिनिना (instr. sg. m. of शिनि — Śini) · सत्यकेन (instr. sg. m. of सत्यक — Satyaka) · गदेन (instr. sg. m. of गद — Gada) · च (indecl. — and) · वसुदेवेन (instr. sg. m. of वसुदेव — Vasudeva) · देवक्या (instr. sg. f. of देवकी — Devakī) · आहूकेन (instr. sg. m. of आहूक — Āhuka) · च (indecl. — and) · धीमता (instr. sg. m. of धीमत् — the wise)
 
 **Imagery, sound & craft:** Sound and surface meet in accompanied and akrūra: “Accompanied by Akrūra, Śini, Satyaka, and”.
 
@@ -127,7 +127,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** 1.242.27 brings [Kṛṣṇa] forward on gods city — “Having honored Nārada and the other”.
 
-**Word-by-word:** आजगाम (came) · पुरीं (the city) · रात्रौ (at night) · द्वारकां (Dvārakā) · स्वजनैर्वृतः (svaja—or स्वञ्ज् + nair—Vṛddhi form of निर् + vṛt—a troop of followers or soldiers + aḥ—not-) · पूजयित्वा (having honoured) · तु (but / indeed) · देवेशो (‘chief of the g° ’) · नारदादीन्महायशाः (uncertain)
+**Word-by-word:** आजगाम (perf. 3 sg. of आ + √गम् — came) · पुरीं (acc. sg. f. of पुरी — to the city) · रात्रौ (loc. sg. f. of रात्रि — by night) · द्वारकां (acc. sg. f. of द्वारका — Dvārakā) · स्वजनैः (instr. pl. m. of स्वजन — by his kinsmen) · वृतः (pp. nom. sg. m. of √वृ — surrounded) · पूजयित्वा (gerund of √पूज् (caus.) — having honored) · तु (indecl. — and) · देवेशः (nom. sg. m. of देवेश — Lord of the Gods) · नारदादीन् (acc. pl. m. of नारदादि — Nārada and the others) · महायशाः (nom. sg. m. of महायशस् — the greatly renowned)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — gods and city in “Having honored Nārada and the other”.
 
@@ -143,7 +143,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** Kṛṣṇa replied gods (1.242.28): “and having exchanged courteous inquiries of”.
 
-**Word-by-word:** कुशलप्रश्नमुक्त्वा (kuśa—grass + lapr—[ cf. Gk. ὀ-λοφ-ύρομαι + aśnam—‘eating’ + uktvā—p. having spoken or said) · तु (but / indeed) · देवेन्द्रेणाभियाचितः (devendre—‘chief of the g° ’ + ṇa—not + bhi—aspirate of ब + yā—who / which (f.) + citaḥ—piled up) · वैवाहिकीं (marriage-related) · क्रियां (bodily action) · कृष्णः (Kṛṣṇa) · स (he / that) · तथेत्येवमुक्तवान् (uncertain)
+**Word-by-word:** कुशलप्रश्नम् (acc. sg. m. of कुशलप्रश्न — courteous inquiries of well-being) · उक्त्वा (gerund of √वच् — having exchanged) · तु (indecl. — and) · देवेन्द्रेण (instr. sg. m. of देवेन्द्र — by the Lord of the Gods) · अभियाचितः (pp. nom. sg. m. of अभि + √याच् — entreated) · वैवाहिकीं (acc. sg. f. of वैवाहिकी — for the marriage) · क्रियां (acc. sg. f. of क्रिया — ceremony) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · सः (nom. sg. m. of तद् — he) · तथा (indecl. — “So be it”) · इति (indecl. — thus) · एवम् (indecl. — thus) · उक्तवान् (pp. nom. sg. m. of √वच् — replied)
 
 **Imagery, sound & craft:** The concrete detail is gods: “and having exchanged courteous inquiries of”.
 
@@ -159,7 +159,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** The move at 1.242.29 is [Indra]'s — “Āhuka and Vasudeva, together with Akrūra”.
 
-**Word-by-word:** आहुको (N. of a king) · वसुदेवश्च (Vasudeva + ca—and) · सहाक्रूरः (sahāk—the earth + rūraḥ—hot) · ससात्यकिः (uncertain) · अभिप्रणम्य (abhi—toward- + pra—forth- + ṇam—not + ya—who / which) · शिरसा (with the head) · पाकशासनमब्रुवन् (pākaśāsanam—of Arjuna + abruvan—they spoke) · देवदेव (‘the god of gods’) · नमस्तेस्तु (na—not + mas—= मास् in चन्द्र॑-मस् + tes—they / your + tu—but / indeed) · लोकनाथ (‘lord of worlds’) · जगत्पते (the lord of the world)
+**Word-by-word:** आहुकः (nom. sg. m. of आहुक — Āhuka) · वसुदेवः (nom. sg. m. of वसुदेव — Vasudeva) · च (indecl. — and) · सह (indecl. — together with) · अक्रूरः (nom. sg. m. of अक्रूर — Akrūra) · ससात्यकिः (nom. sg. m. of ससात्यकि — and Sātyaki) · अभिप्रणम्य (gerund of अभि + प्र + √नम् — bowing low) · शिरसा (instr. sg. n. of शिरस् — with their heads) · पाकशासनम् (acc. sg. m. of पाकशासन — to the Chastiser of Pāka) · अब्रुवन् (imperf. 3 pl. of √ब्रू — spoke) · देवदेव (voc. sg. m. of देवदेव — O God of gods) · नमः (indecl. — salutations) · ते (dat. sg. of त्वद् — to you) · अस्तु (imper. 3 sg. of √अस् — be) · लोकनाथ (voc. sg. m. of लोकनाथ — O Lord of the worlds) · जगत्पते (voc. sg. m. of जगत्पति — Master of the universe)
 
 **Imagery, sound & craft:** What the eye lands on is gods and worlds — “Āhuka and Vasudeva, together with Akrūra”.
 
@@ -175,7 +175,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** At 1.242.30, Vaiśampāyana moves — “we have been shown great grace” — and the turn falls on kinsmen grace.
 
-**Word-by-word:** वयं (we) · धन्याः (a nurse) · स्म (indeed (past marker)) · सहितैर्बान्धवैः (uncertain) · सहिताः (accompanied) · प्रभो (O lord) · कृतप्रसादास्तु (uncertain) · वयं (we) · तव (your) · वाक्येन (speech / sentence) · विश्वजित् (all-conquering)
+**Word-by-word:** वयं (nom. pl. of अस्मद् — we) · धन्याः (nom. pl. m. of धन्य — blessed) · स्म (indecl. — are) · सहितैः (instr. pl. m. of सहित — united) · बान्धवैः (instr. pl. m. of बान्धव — with our kinsmen) · सहिताः (nom. pl. m. of सहित — together) · प्रभो (voc. sg. m. of प्रभु — O Lord) · कृतप्रसादाः (nom. pl. m. of कृतप्रसाद — shown great grace) · तु (indecl. — indeed) · वयं (nom. pl. of अस्मद् — we) · तव (gen. sg. of त्वद् — your) · वाक्येन (instr. sg. n. of वाक्य — by words) · विश्वजित् (voc. sg. m. of विश्वजित् — O conqueror of all)
 
 **Imagery, sound & craft:** “we have been shown great grace”: the visible furniture of the verse is kinsmen and grace.
 
@@ -191,7 +191,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on sages: “Having thus spoken, propitiated him, and”.
 
-**Word-by-word:** एवमुक्त्वा (having said this) · प्रसाद्यैनं (uncertain) · पूजयित्वा (having honoured) · प्रयत्नतः (persevering effort) · महेन्द्रशासनात्सर्वे (mahendra—Mahendra (Indra) + śās—command + anāt—not- + sarve—all) · सहिता (accompanied) · ऋषिभिस्तदा (ṛṣib—seer + his—for / indeed + tadā—then)
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · प्रसाद्य (gerund of √प्रसद् (caus.) — having propitiated) · एनं (acc. sg. m. of एनद् — him) · पूजयित्वा (gerund of √पूज् (caus.) — worshipped) · प्रयत्नतः (indecl. — with great care) · महेन्द्रशासनात् (abl. sg. n. of महेन्द्रशासन — at Mahendra’s command) · सर्वे (nom. pl. m. of सर्व — all of them) · सहिताः (nom. pl. m. of सहित — joined) · ऋषिभिः (instr. pl. m. of ऋषि — with the sages) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The picture hangs on sages, set down in “Having thus spoken, propitiated him, and”.
 
@@ -207,7 +207,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** 1.242.32 has Vaiśampāyana moves son: “caused the marriage of Śakra’s son”.
 
-**Word-by-word:** विवाहं (leading away) · कारयामासुः (kā—who? (f.) + rayā—quick motion + mā—do not / may not + suḥ—well-) · शक्रपुत्रस्य (uncertain) · शाख्तः (uncertain) · अरुन्धती (a medicinal climbing plant) · शची (Śacī) · देवी (goddess) · रुक्मिणी (Rukmiṇī) · देवकी (Devakī) · तथा (so / thus)
+**Word-by-word:** विवाहं (acc. sg. m. of विवाह — the marriage) · कारयामासुः (perf. 3 pl. of √कृ (caus.) — caused to be performed) · शक्रपुत्रस्य (gen. sg. m. of शक्रपुत्र — of Śakra’s son) · शास्त्रतः (printed शाख्तः, read शास्त्रतः; indecl. — in accordance with the scriptures) · अरुन्धती (nom. sg. f. of अरुन्धती — Arundhatī) · शची (nom. sg. f. of शची — goddess Śacī) · देवी (nom. sg. f. of देवी — goddess) · रुक्मिणी (nom. sg. f. of रुक्मिणी — Rukmiṇī) · देवकी (nom. sg. f. of देवकी — Devakī) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** Sound and surface meet in son: “caused the marriage of Śakra’s son”.
 
@@ -223,7 +223,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** The verse opens with Arjuna in play — “together with celestial women, performed all” — before attention shifts to women.
 
-**Word-by-word:** दिव्यत्रीभिश्च (uncertain) · सहिताः (accompanied) · सुभद्रायाः (of Subhadrā) · शुभाः (auspicious) · क्रियाः (rites) · अर्जुनेऽपि (Arjuna + also / even) · तथा (so / thus) · सर्वाः (all (f. pl.)) · क्रिया (bodily action) · भद्राः (Bhadrā (Subhadrā)) · प्रयोजयन् (pra—forth- + yo—who + jayan—victory)
+**Word-by-word:** दिव्यस्त्रीभिः (printed दिव्यत्रीभिश्, read दिव्यस्त्रीभिः; instr. pl. f. of दिव्यस्त्री — with celestial women) · च (indecl. — and) · सहिताः (nom. pl. f. of सहिता — together) · सुभद्रायाः (gen. sg. f. of सुभद्रा — for Subhadrā) · शुभाः (acc. pl. f. of शुभा — auspicious) · क्रियाः (acc. pl. f. of क्रिया — bridal rites) · अर्जुने (loc. sg. m. of अर्जुन — for Arjuna) · अपि (indecl. — likewise) · तथा (indecl. — likewise) · सर्वाः (acc. pl. f. of सर्व — all) · क्रियाः (acc. pl. f. of क्रिया — ceremonies) · भद्राः (acc. pl. f. of भद्रा — blessed) · प्रयोजयन् (imperf. 3 pl. of प्र + √युज् (caus.) — performed)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — women in “together with celestial women, performed all”.
 
@@ -239,7 +239,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** What moves at 1.242.34 is Nārada with sage kāśyapa in hand: “The great sage Kāśyapa served as”.
 
-**Word-by-word:** महर्षिः (a great Ṛṣi) · काश्यपो (id) · होता (uncertain) · सदस्या (‘present in the sacrificial enclosure’) · नारदादयः (nār—Vṛddhi form of नृ in comp + adā—chiefly ifc + dayaḥ—compassion) · पुण्याशिषः (puṇyāś—holy basil + iṣaḥ—seeking) · प्रयोक्तारः (uncertain) · सर्वे (all) · ते (they / your) · हि (for / indeed) · तदार्जुने (tad—that + ārjune—N. of Indra)
+**Word-by-word:** महर्षिः (nom. sg. m. of महर्षि — the great sage) · काश्यपः (nom. sg. m. of काश्यप — Kāśyapa) · होता (nom. sg. m. of होतृ — served as the hotṛ priest) · सदस्याः (nom. pl. m. of सदस्य — officiating sadasyas) · नारदादयः (nom. pl. m. of नारदादि — Nārada and the others) · पुण्याशिषः (acc. pl. f. of पुण्याशिस् — sacred benedictions) · प्रयोक्तारः (nom. pl. m. of प्रयोक्तृ — pronouncing) · सर्वे (nom. pl. m. of सर्व — all) · ते (nom. pl. m. of तद् — of them) · हि (indecl. — indeed) · तदा (indecl. — then) · अर्जुने (loc. sg. m. of अर्जुन — upon Arjuna)
 
 **Imagery, sound & craft:** The concrete detail is sage and kāśyapa: “The great sage Kāśyapa served as”.
 
@@ -255,7 +255,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** “Then Mahendra, accompanied by the guardians” — so 1.242.35 sets the gods and worlds gods in motion.
 
-**Word-by-word:** अभिषेकं (consecration) · तदा (then) · कृत्वा (having done / made) · महेन्द्रः (Mahendra (Indra)) · पाकशासनिम् (of Arjuna) · लोकपालैस्तु (uncertain) · सहितः (accompanied) · सर्वदेवैरभिष्ट्टतः (uncertain)
+**Word-by-word:** अभिषेकं (acc. sg. m. of अभिषेक — consecration) · तदा (indecl. — then) · कृत्वा (gerund of √कृ — performed) · महेन्द्रः (nom. sg. m. of महेन्द्र — Mahendra) · पाकशासनिम् (acc. sg. m. of पाकशासनि — of Pākaśāsani) · लोकपालैः (instr. pl. m. of लोकपाल — by the guardians of the worlds) · तु (indecl. — and) · सहितः (nom. sg. m. of सहित — accompanied) · सर्वदेवैः (instr. pl. m. of सर्वदेव — by all the gods) · अभिष्टुतः (printed अभिष्ट्टतः, read अभिष्टुतः; pp. nom. sg. m. of अभि + √स्तु — praised)
 
 **Imagery, sound & craft:** What the eye lands on is worlds and gods — “Then Mahendra, accompanied by the guardians”.
 
@@ -271,7 +271,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** Here Arjuna moves (diadem earrings): “Having adorned Pārtha with diadem, armlets”.
 
-**Word-by-word:** किरीटाङ्गदहाराद्यैहस्ताभरणकुण्डलैः (uncertain) · भूषयित्वा (having adorned) · तदा (then) · पार्थं (Pārtha (Arjuna)) · द्वितीयमिव (dviti—‘second’ + yam—whom + iva—like) · वासवम् (belonging to Vāsava (Indra))
+**Word-by-word:** किरीटाङ्गदहाराद्यैः (instr. pl. n. of किरीटाङ्गदहारादि — with diadem, armlets, necklaces) · हस्ताभरणकुण्डलैः (instr. pl. n. of हस्ताभरणकुण्डल — bracelets, and earrings) · भूषयित्वा (gerund of √भूष् (caus.) — having adorned) · तदा (indecl. — then) · पार्थं (acc. sg. m. of पार्थ — Pārtha) · द्वितीयम् (acc. sg. m. of द्वितीय — a second) · इव (indecl. — like) · वासवम् (acc. sg. m. of वासव — Vāsava)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like a second Vāsava” — diadem and earrings does the picturing.
 
@@ -287,7 +287,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** 1.242.37 brings Purandara forward on son delight — “Goddess Śacī, together with Arundhatī and”.
 
-**Word-by-word:** पुत्रं (son) · परिष्वज्य (having embraced) · तदा (then) · प्रीतिमाप (prītim—pleased + āpa—obtaining) · पुरन्दरः (puran—city + daraḥ—‘splitting) · शची (Śacī) · देवी (goddess) · तदा (then) · भद्रामरुन्धत्यादिभिस्तथा (uncertain)
+**Word-by-word:** पुत्रं (acc. sg. m. of पुत्र — his son) · परिष्वज्य (gerund of परि + √स्वञ्ज् — embraced) · तदा (indecl. — then) · प्रीतिम् (acc. sg. f. of प्रीति — delight) · आप (perf. 3 sg. of √आप् — attained) · पुरन्दरः (nom. sg. m. of पुरन्दर — Purandara) · शची (nom. sg. f. of शची — Goddess Śacī) · देवी (nom. sg. f. of देवी — goddess) · तदा (indecl. — then) · भद्राम् (acc. sg. f. of भद्रा — Bhadrā) · अरुन्धत्यादिभिः (instr. pl. f. of अरुन्धत्यादि — together with Arundhatī and the others) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** The picture hangs on son and delight, set down in “Goddess Śacī, together with Arundhatī and”.
 
@@ -303,7 +303,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** Subhadrā moves women ornaments (1.242.38): “and the Yādava women, accompanied by”.
 
-**Word-by-word:** कारयामास (caused to be made) · वैवाह्यमङ्गलानि (vai—indeed + vāhyam—N. of a river + aṅgal—limb / body + āni—mouth) · यादवस्त्रियः (yā—who / which (f.) + dava—fire + striyaḥ—women) · सहाप्सरोभिर्मुदिता (uncertain) · भूषयित्वा (having adorned) · स्वभूषणैः (svabhū—self-existent + ṣaṇaiḥ—in comp. for षष्)
+**Word-by-word:** कारयामास (perf. 3 sg. of √कृ (caus.) — performed) · वैवाह्यमङ्गलानि (acc. pl. n. of वैवाह्यमङ्गल — auspicious wedding rites) · यादवस्त्रियः (nom. pl. f. of यादवस्त्री — the Yādava women) · सह (indecl. — accompanied) · अप्सरोभिः (instr. pl. f. of अप्सरस् — by Apsarases) · मुदिताः (nom. pl. f. of मुदिता — joyful) · भूषयित्वा (gerund of √भूष् (caus.) — adorned) · स्वभूषणैः (instr. pl. n. of स्वभूषण — with her own ornaments)
 
 **Imagery, sound & craft:** Sound and surface meet in women and ornaments: “and the Yādava women, accompanied by”.
 
@@ -319,7 +319,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** The move at 1.242.39 is Subhadrā's — “Thus the marriage ceremony, endowed with”; what follows in the same breath is thus the marriage ceremony, endowed with every virtue, flourished in splendor.
 
-**Word-by-word:** पौलोमीमिव (paulomīm—relating to or treating of Pulomā + iva—like) · मन्यन्ते (they think) · सुभद्रां (Subhadrā) · त्र (uncertain) · योषितः (a woman) · ततो (then) · विवाहो (leading away) · ववृधे (uncertain) · कृतः (done) · सर्वगुणान्वितः (sarva—all + guṇānvitaḥ—id)
+**Word-by-word:** पौलोमीम् (acc. sg. f. of पौलोमी — Paulomī) · इव (indecl. — like) · मन्यन्ते (pres. 3 pl. of √मन् — deemed) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · तत्र (printed त्र, read तत्र; indecl. — there) · योषितः (nom. pl. f. of योषित् — the women) · ततः (indecl. — thus) · विवाहः (nom. sg. m. of विवाह — the marriage ceremony) · ववृधे (perf. 3 sg. middle of √वृध् — flourished) · कृतः (pp. nom. sg. m. of √कृ — performed) · सर्वगुणान्वितः (nom. sg. m. of सर्वगुणान्वित — endowed with every virtue)
 
 **Imagery, sound & craft:** The likeness “like Paulomī [Śacī] herself” fixes women in the mind rather than stating it bare.
 
@@ -335,7 +335,7 @@ The range opens at 1.242.21 with Arjuna — hearing Arjuna’s words, Subhadrā 
 
 **What happens:** At 1.242.40, Arjuna shone — “Having taken her hand ( _pāṇigrahaṇa_” — and the turn falls on having hand.
 
-**Word-by-word:** तस्याः (of her) · पाणि (a place of sale) · गृहीत्वा (having taken) · तु (but / indeed) · मन्त्रैहोंमपुरस्कृतम् (uncertain) · सुभद्रया (Subhadrā) · बभौ (shone) · जिष्णुः (Jiṣṇu (Arjuna)) · शच्या (with Śacī) · इव (like) · शचीपतिः (lord of Śacī (Indra))
+**Word-by-word:** तस्याः (gen. sg. f. of तद् — her) · पाणिं (acc. sg. m. of पाणि — hand) · गृहीत्वा (gerund of √ग्रह् — having taken) · तु (indecl. — and) · मन्त्रैः (instr. pl. m. of मन्त्र — with Vedic mantras) · होमपुरस्कृतम् (acc. sg. m. of होमपुरस्कृत — preceded by fire-offerings) · सुभद्रया (instr. sg. f. of सुभद्रा — beside Subhadrā) · बभौ (perf. 3 sg. of √भा — shone resplendent) · जिष्णुः (nom. sg. m. of जिष्णु — Jiṣṇu) · शच्या (instr. sg. f. of शची — beside Śacī) · इव (indecl. — like) · शचीपतिः (nom. sg. m. of शचीपति — Śacī’s lord)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like Śacī’s lord beside Śacī” — having and hand does the picturing.
 

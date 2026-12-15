@@ -31,7 +31,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** Brahmā is the mover at 1.231.21: “Bowing to Brahmā with joined palms”, which puts words on the table.
 
-**Word-by-word:** ब्रह्माणं (uncertain) · सा (she / that) · नमस्कृत्य (having saluted) · प्राञ्जलिर्वाक्यमब्रवीत् (uncertain) · किं (what? / why?) · कार्यं (uncertain) · मयि (in me) · भूतेश (‘lord of beings’) · येनास्म्यद्येह (uncertain) · निर्मिता (made)
+**Word-by-word:** ब्रह्माणम् (acc. sg. m. of ब्रह्मन् — Brahmā) · सा (nom. sg. f. of तद् — she) · नमस्कृत्य (gerund of नमस्-√कृ — bowing) · प्राञ्जलिः (nom. sg. f. — with joined palms) · वाक्यम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · किम् (nom. sg. n. of किम् — what) · कार्यम् (nom. sg. n. — task) · मयि (loc. sg. of अस्मद् — mine) · भूतेश (voc. sg. m. — O Lord of Beings: भूत + ईश) · येन (instr. sg. n. of यद् — for which) · अस्मि (pres. 1 sg. of √अस् — I have been; printed अस्म्यद्येह) · अद्य (indecl. — today) · इह (indecl. — here) · निर्मिता (nom. sg. f. pp. of निर्-√मा — created)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — words in “Bowing to Brahmā with joined palms”.
 
@@ -47,7 +47,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** It is The Grandsire who carries 1.231.22, on beauty: “Go to the two Asuras Sunda”.
 
-**Word-by-word:** गच्छ (go!) · सुन्दोपसुन्दाभ्यामसुराभ्यां (uncertain) · तिलोत्तमे (Tilottamā) · प्रार्थनीयेन (to be desired or wished for) · रूपेण (by form) · कुरु (Kuru) · भद्रे (O gracious one) · प्रलोभनम् (causing to lust after)
+**Word-by-word:** गच्छ (imper. 2 sg. of √गम् — go) · सुन्दोपसुन्दाभ्याम् (dat. du. m. — to Sunda and Upasunda: सुन्द + उपसुन्द) · असुराभ्याम् (dat. du. m. — to the two Asuras) · तिलोत्तमे (voc. sg. f. — O Tilottamā) · प्रार्थनीयेन (instr. sg. n. — desirable) · रूपेण (instr. sg. n. — by beauty) · कुरु (imper. 2 sg. of √कृ — work) · भद्रे (voc. sg. f. — O fair one) · प्रलोभनम् (acc. sg. n. — seduction)
 
 **Imagery, sound & craft:** The concrete detail is beauty: “Go to the two Asuras Sunda”.
 
@@ -63,7 +63,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** The verse opens with the brothers in play — “Act in such a way that” — before attention shifts to wealth beauty.
 
-**Word-by-word:** त्वत्कृते (made or composed by thee) · दर्शनादेव (from the very sight) · रूपसंपत्कृतेन (uncertain) · वै (indeed) · विरोधः (opposition) · स्याद्यथा (syād—in comp. for स्यात् + ya—who / which + thā—aspirate of the preceding letter) · ताभ्यामन्योन्येन (uncertain) · तथा (so / thus) · कुरु (Kuru)
+**Word-by-word:** त्वत्कृते (loc. sg. n. — on your account: त्वत् + कृत) · दर्शनात् (abl. sg. n. — from the mere sight) · एव (indecl. — alone) · रूपसंपत्कृतेन (instr. sg. m. — by the creation of her beauty: रूपसंपद् + कृत) · वै (indecl. — indeed) · विरोधः (nom. sg. m. — strife) · स्यात् (opt. 3 sg. of √अस् — may arise) · यथा (indecl. — so that) · ताभ्याम् (instr. du. m. of तद् — between those two) · अन्योन्येन (instr. sg. n. — with one another) · तथा (indecl. — thus) · कुरु (imper. 2 sg. of √कृ — act)
 
 **Imagery, sound & craft:** What the eye lands on is wealth and beauty — “Act in such a way that”.
 
@@ -79,7 +79,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** Nārada speaks, and assembly gods is the burden: “Having assented with “So be it”.
 
-**Word-by-word:** सा (she / that) · तथेति (‘so be it’) · प्रतिज्ञाय (having promised) · नमस्कृत्य (having saluted) · पितामहम् (the grandfather) · चकार (made) · मण्डलं (circle/orb) · तत्र (there) · विबुधानां (vi—apart- + budhānāṃ—awaking) · प्रदक्षिणम् (circumambulation)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तथा (indecl. — so) · इति (indecl. — thus; printed तथेति) · प्रतिज्ञाय (gerund of प्रति-√ज्ञा — assenting) · नमस्कृत्य (gerund of नमस्-√कृ — bowing) · पितामहम् (acc. sg. m. — to the Grandsire) · चकार (perf. 3 sg. of √कृ — performed) · मण्डलम् (acc. sg. n. — circuit) · तत्र (indecl. — there) · विबुधानाम् (gen. pl. m. — of the gods) · प्रदक्षिणम् (acc. sg. n. — clockwise circumambulation; printed प्रदक्षिणं)
 
 **Imagery, sound & craft:** “Having assented with “So be it”: the visible furniture of the verse is assembly and gods.
 
@@ -95,7 +95,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** “The Blessed Lord sat facing east” — so 1.231.25 sets Lord and gods sages in motion.
 
-**Word-by-word:** प्राङ्गुखो (uncertain) · भगवानास्ते (bha—aspirate of ब + gavān—in Ved. comp. for गो॑ + ās—toward- + te—they / your) · दक्षिणेन (instr. on the right or south) · महेश्वरः (a great lord) · देवाश्चैवोत्तरेणासन्सर्वतस्त्वृषयोऽभवन् (uncertain)
+**Word-by-word:** प्राङ्मुखः (nom. sg. m. — facing east: प्राङ् + मुख; printed प्राङ्गुखो) · भगवान् (nom. sg. m. of भगवत् — the Blessed Lord) · आस्ते (pres. 3 sg. mid. of √आस् — sat) · दक्षिणेन (indecl. — to the south) · महेश्वरः (nom. sg. m. — Maheśvara) · देवाः (nom. pl. m. — gods) · च (indecl. — and) · एव (indecl. — indeed; printed चैवोत्तरेणासन्) · उत्तरेण (indecl. — to the north) · आसन् (imperf. 3 pl. of √आस् — were seated) · सर्वतः (indecl. — all around) · तु (indecl. — but) · ऋषयः (nom. pl. m. — sages; printed त्वृषयोऽभवन्) · अभवन् (imperf. 3 pl. of √भू — were)
 
 **Imagery, sound & craft:** The picture hangs on gods and sages, set down in “The Blessed Lord sat facing east”.
 
@@ -111,7 +111,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** Here Nārada was (performing clockwise): “As she was performing that clockwise”.
 
-**Word-by-word:** कुर्व्त्यां (uncertain) · तु (but / indeed) · तदा (then) · तत्र (there) · मण्डलं (circle/orb) · तत्प्रदक्षिणम् (tat—that + pra—forth- + dakṣi—pl. N. of a family + ṇam—not) · इन्द्रः (Indra) · स्थाणुश्च (uncertain) · भगवान्धैयेण (bha—aspirate of ब + gavān—in Ved. comp. for गो॑ + dhai—aspirate of the preceding letter + ye—who (pl.) + ṇa—not) · तु (but / indeed) · परिच्युतौ (fallen or descended from)
+**Word-by-word:** कुर्वत्याम् (loc. sg. f. pres. part. of √कृ — as she was performing; printed कुर्व्त्यां) · तु (indecl. — but) · तदा (indecl. — then) · तत्र (indecl. — there) · मण्डलम् (acc. sg. n. — in a circle) · तत् (acc. sg. n. of तद् — that) · प्रदक्षिणम् (acc. sg. n. — clockwise circuit; printed तत्प्रदक्षिणम्) · इन्द्रः (nom. sg. m. — Indra) · स्थाणुः (nom. sg. m. — Sthāṇu) · च (indecl. — and) · भगवान् (nom. sg. m. of भगवत् — the Blessed Lord) · धैर्येण (instr. sg. n. — from steadfastness; printed धैयेण) · तु (indecl. — but) · परिच्युतौ (nom. du. m. pp. of परि-√च्यु — fell away)
 
 **Imagery, sound & craft:** Sound and surface meet in performing and clockwise: “As she was performing that clockwise”.
 
@@ -127,7 +127,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** 1.231.27 brings Nārada forward on face eyes — “Of him who longed exceedingly to”.
 
-**Word-by-word:** द्रष्टुकामस्य (wishing to see) · चात्यर्थं (uncertain) · गतायां (having gone (loc. abs.)) · पार्श्तस्तथा (uncertain) · अन्यदञ्चितपद्याक्षं (uncertain) · दक्षिणं (uncertain) · निःसृतं (gone forth) · मुखम् (face)
+**Word-by-word:** द्रष्टुकामस्य (gen. sg. m. — of him longing to behold: द्रष्टुम् + काम) · च (indecl. — and) · अत्यर्थम् (indecl. — exceedingly) · गतायाम् (loc. sg. f. pp. of √गम् — as she passed) · पार्श्वतः (indecl. — to his side; printed पार्श्तस्तथा) · तथा (indecl. — thus) · अन्यत् (nom. sg. n. — another) · अञ्चितपद्माक्षम् (nom. sg. n. — with lovely lotus eyes: अञ्चित + पद्म + अक्ष; printed अञ्चितपद्याक्षं) · दक्षिणम् (nom. sg. n. — to the south) · निःसृतम् (nom. sg. n. pp. of निर्-√सृ — emerged) · मुखम् (nom. sg. n. — face)
 
 **Imagery, sound & craft:** The likeness “like eyes” fixes face and eyes in the mind rather than stating it bare.
 
@@ -143,7 +143,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** Nārada moves face (1.231.28): “and as she went to his”, and then and as she went to his northern side, a northern face came forth.
 
-**Word-by-word:** पृष्ठतः (the upper side) · परिवर्तन्त्यां (uncertain) · पश्चिमं (paśc—only Pres. Ā. P. प॑श्यति + imaṃ—this (m. acc.)) · निःसृतं (gone forth) · मुखम् (face) · गतायां (having gone (loc. abs.)) · चोत्तरं (uncertain) · पार्श्रमुत्तरं (uncertain) · निःसृतं (gone forth) · मुखम् (face)
+**Word-by-word:** पृष्ठतः (indecl. — behind) · परिवर्तन्त्याम् (loc. sg. f. pres. part. of परि-√वृत् — as she turned around) · पश्चिमम् (nom. sg. n. — western) · निःसृतम् (nom. sg. n. pp. of निर्-√सृ — emerged) · मुखम् (nom. sg. n. — face) · गतायाम् (loc. sg. f. pp. of √गम् — as she went) · च (indecl. — and) · उत्तरम् (acc. sg. n. — northern) · पार्श्वम् (acc. sg. n. — to the side; printed पार्श्रमुत्तरं) · उत्तरम् (nom. sg. n. — northern) · निःसृतम् (nom. sg. n. pp. of निर्-√सृ — emerged) · मुखम् (nom. sg. n. — face)
 
 **Imagery, sound & craft:** The concrete detail is face: “and as she went to his”.
 
@@ -159,7 +159,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** The move at 1.231.29 is Nārada's — “For great Indra too, a thousand”.
 
-**Word-by-word:** महेन्द्रस्यापि (uncertain) · नेत्राणां (nai—Vṛddhi form of नि in comp + trāṇāṃ—id) · पृष्ठतः (the upper side) · पार्श्तोग्रतः (uncertain) · रक्तान्तानां (having red extremities) · विशालानां (colocynth) · सहस्रं (thousand) · सर्वतोऽभवत् (in comp. for सर्वतस् + being/was)
+**Word-by-word:** महेन्द्रस्य (gen. sg. m. — of great Indra: महा + इन्द्र) · अपि (indecl. — also) · नेत्राणाम् (gen. pl. n. — eyes) · पृष्ठतः (indecl. — behind) · पार्श्वतः (indecl. — to the sides; printed पार्श्तोग्रतः) · अग्रतः (indecl. — in front) · रक्तान्तानाम् (gen. pl. n. — with reddened corners: रक्त + अन्त) · विशालानाम् (gen. pl. n. — large) · सहस्रम् (nom. sg. n. — a thousand) · सर्वतः (indecl. — all around; printed सर्वतोऽभवत्) · अभवत् (imperf. 3 sg. of √भू — sprang forth)
 
 **Imagery, sound & craft:** What the eye lands on is eyes — “For great Indra too, a thousand”.
 
@@ -175,7 +175,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** At 1.231.30, Nārada moves — “Thus in ancient times did Sthāṇu” — and the turn falls on ancient times.
 
-**Word-by-word:** एवं (thus) · चतुर्मुखः (‘four-faced’) · स्थाणुर्महादेवोऽभवत्पुरा (uncertain) · तथा (so / thus) · सहस्नेत्रश्च (sa—he / that + has—indeed + netraś—eye + ca—and) · बभूव (was / became) · बलसूदनः (destroying armies)
+**Word-by-word:** एवम् (indecl. — thus) · चतुर्मुखः (nom. sg. m. — four-faced: चतुर् + मुख) · स्थाणुः (nom. sg. m. — Sthāṇu) · महादेवः (nom. sg. m. — Mahādeva) · अभवत् (imperf. 3 sg. of √भू — became) · पुरा (indecl. — in ancient times) · तथा (indecl. — and thus) · सहस्रनेत्रः (nom. sg. m. — thousand-eyed: सहस्र + नेत्र; printed सहस्नेत्रश्च) · च (indecl. — and) · बभूव (perf. 3 sg. of √भू — became) · बलसूदनः (nom. sg. m. — the slayer of Bala: बल + सूदन)
 
 **Imagery, sound & craft:** “Thus in ancient times did Sthāṇu”: the visible furniture of the verse is ancient and times.
 
@@ -191,7 +191,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** sages is the mover at 1.231.31: “Likewise the faces of the hosts”, which puts gods sages on the table.
 
-**Word-by-word:** तथा (so / thus) · देवनिकायानां (host or assembly of gods) · महर्षीणां (uncertain) · च (and) · सर्वशः (from all sides) · मुखानि (mukhā—face + ni—down-) · चाभ्यवर्तन्त (uncertain) · येन (by which / whereby) · याति (gone) · तिलोत्तमा (Tilottamā)
+**Word-by-word:** तथा (indecl. — likewise) · देवनिकायानाम् (gen. pl. m. — of the hosts of gods: देव + निकायानाम्) · महर्षीणाम् (gen. pl. m. — of great sages: महा + ऋषि) · च (indecl. — and) · सर्वशः (indecl. — in every direction) · मुखानि (nom. pl. n. — faces) · च (indecl. — and) · अभ्यवर्तन्त (imperf. 3 pl. mid. of अभि-√वृत् — turned; printed चाभ्यवर्तन्त) · येन (adv. — toward wherever) · याति (pres. 3 sg. of √या — went) · तिलोत्तमा (nom. sg. f. — Tilottamā)
 
 **Imagery, sound & craft:** The picture hangs on gods and sages, set down in “Likewise the faces of the hosts” — “Likewise the faces of the hosts”.
 
@@ -207,7 +207,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** 1.231.32 has Brahmā moves form: “The gaze of nearly all those”.
 
-**Word-by-word:** तस्या (of him / its) · गात्रे (on the body) · निपतिता (flown or fallen down) · दृष्टिस्तेषां (dṛṣṭis—seeing + teṣāṃ—of them) · महात्मनाम् (of great souls) · सर्वेषामेव (sarveṣ—all + ām—toward- + eva—even / just) · भूयिष्ठमृते (bhūyiṣṭham—for the most part + ṛte—ऋति or ऋ॑ति f. going) · देवं (god) · पितामहम् (the grandfather)
+**Word-by-word:** तस्याः (gen. sg. f. of तद् — of her) · गात्रे (loc. sg. n. — upon her form) · निपतिता (nom. sg. f. pp. of नि-√पत् — fallen) · दृष्टिः (nom. sg. f. — gaze) · तेषाम् (gen. pl. m. of तद् — of those) · महात्मनाम् (gen. pl. m. — great-souled) · सर्वेषाम् (gen. pl. m. — of all) · एव (indecl. — indeed) · भूयिष्ठम् (indecl. — nearly) · ऋते (indecl. — except) · देवम् (acc. sg. m. — the god) · पितामहम् (acc. sg. m. — the Grandsire)
 
 **Imagery, sound & craft:** Sound and surface meet in form: “The gaze of nearly all those”.
 
@@ -223,7 +223,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** The verse opens with the gods in play — “As she departed, all the gods” — before attention shifts to gods sages.
 
-**Word-by-word:** गच्छन्त्यां (uncertain) · तु (but / indeed) · तया (by her) · सर्वे (all) · देवाश्च (Hibiscus Mutabilis or Marsilia Quadrifolia + ca—and) · परमर्षयः (the great seers) · कृतमित्येव (kṛta—done + mity—anything set up or erected + eva—even / just) · तत्कार्यं (uncertain) · मेनिरे (they thought) · रूपसंपदा (rūpa—form + saṃ—together- + padā—foot / word)
+**Word-by-word:** गच्छन्त्याम् (loc. sg. f. pres. part. of √गम् — as she departed) · तु (indecl. — but) · तया (instr. sg. f. of तद् — by her) · सर्वे (nom. pl. m. — all) · देवाः (nom. pl. m. — gods) · च (indecl. — and) · परमर्षयः (nom. pl. m. — supreme sages: परम + ऋषि) · कृतम् (nom. sg. n. pp. of √कृ — accomplished) · इति (indecl. — thus) · एव (indecl. — indeed) · तत् (nom. sg. n. of तद् — that) · कार्यम् (nom. sg. n. — task) · मेनिरे (perf. 3 pl. mid. of √मन् — deemed) · रूपसंपदा (instr. sg. f. — through her wealth of beauty: रूप + संपदा)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — gods and sages in “As she departed, all the gods”.
 
@@ -239,7 +239,7 @@ The range opens at 1.231.21 with Brahmā — bowing to Brahmā with joined palms
 
 **What happens:** What moves at 1.231.34 is Grandsire with worlds gods in hand: “When Tilottamā had gone, the Creator”.
 
-**Word-by-word:** तिलोत्तमायां (uncertain) · तस्यां (in her) · तु (but / indeed) · गतायां (having gone (loc. abs.)) · लोकभावनः (loka—world + bhā—the shadow of a gnomon + vanaḥ—forest) · कृतं (done) · कार्यमिति (uncertain) · श्रीमानब्रवीच्च (uncertain) · पितामहः (grandfather (Bhīṣma)) · सर्वान्विसर्जयामास (sarvān—all + vi—apart- + sarja—one who emits or lets go + yā—who / which (f.) + mā—do not / may not + sa—he / that) · देवानृषिगणांश्च (uncertain) · तान् (uncertain)
+**Word-by-word:** तिलोत्तमायाम् (loc. sg. f. — Tilottamā) · तस्याम् (loc. sg. f. of तद् — when she) · तु (indecl. — but) · गतायाम् (loc. sg. f. pp. of √गम् — had gone) · लोकभावनः (nom. sg. m. — Creator of the worlds: लोक + भावन) · कृतम् (nom. sg. n. pp. of √कृ — accomplished) · कार्यम् (nom. sg. n. — task) · इति (indecl. — thus) · श्रीमान् (nom. sg. m. — glorious) · अब्रवीत् (imperf. 3 sg. of √ब्रू — declared; printed अब्रवीच्च) · च (indecl. — and) · पितामहः (nom. sg. m. — the Grandsire) · सर्वान् (acc. pl. m. — all) · विसर्जयामास (perf. 3 sg. caus. of वि-√सृज् — dismissed) · देवान् (acc. pl. m. — gods) · ऋषिगणान् (acc. pl. m. — hosts of sages: ऋषि + गण) · च (indecl. — and) · तान् (acc. pl. m. of तद् — those)
 
 **Imagery, sound & craft:** The concrete detail is worlds and gods: “When Tilottamā had gone, the Creator”.
 

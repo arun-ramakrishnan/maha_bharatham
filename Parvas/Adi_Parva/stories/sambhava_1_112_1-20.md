@@ -62,7 +62,7 @@ Satyavatī certifies him (5–6): you know all dharmas in brief and detail, the 
 
 **What happens:** You know all dharmas, O knower of dharma, both in brief and in detail; you know the manifold Vedic revelations and all the Vedāṅgas in their entirety.
 
-**Word-by-word:** वेत्थ (pres. 2 sg. of √विद् — you know) · धर्मान् (printed धर्मांश्, read धर्मान्; acc. pl. m. — dharmas) · च (indecl. — and) · धर्मज्ञ (voc. sg. m. — O knower of dharma: धर्म + ज्ञ) · समासेन (instr. sg. m. — in brief) · इतरेण (instr. sg. m. — in detail) · च (indecl. — and) · विविधाः (acc. pl. f. — manifold) · त्वम् (nom. sg. of त्वद् — you) · श्रुतीः (acc. pl. f. — Vedic revelations) · वेत्थ (pres. 2 sg. of √विद् — you know) · वेदाङ्गानि (acc. pl. n. — Vedāṅgas: वेद + अङ्ग) · च (indecl. — and) · सर्वशः (indecl. — in entirety)
+**Word-by-word:** वेत्थ (perf. 2 sg. of √विद् — you know) · धर्मान् (printed धर्मांश्, read धर्मान्; acc. pl. m. — dharmas) · च (indecl. — and) · धर्मज्ञ (voc. sg. m. — O knower of dharma: धर्म + ज्ञ) · समासेन (instr. sg. m. — in brief) · इतरेण (instr. sg. m. — in detail) · च (indecl. — and) · विविधाः (acc. pl. f. — manifold) · त्वम् (nom. sg. of त्वद् — you) · श्रुतीः (acc. pl. f. — Vedic revelations) · वेत्थ (perf. 2 sg. of √विद् — you know) · वेदाङ्गानि (acc. pl. n. — Vedāṅgas: वेद + अङ्ग) · च (indecl. — and) · सर्वशः (indecl. — in entirety)
 
 > वेत्थ धर्मांश्च धर्मज्ञ समासेनेतरेण च। विविधास्त्वं श्रुतीर्वेत्थ वेदाङ्गानि च सर्वशः ॥ ५ ॥
 

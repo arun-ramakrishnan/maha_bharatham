@@ -31,7 +31,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** Having is the mover at 1.228.21: “Having attained supreme Brahmanic splendor hard”, which puts palace earth on the table.
 
-**Word-by-word:** प्राप्यदुष्रापमन्येन (prāpya—having reached + duṣr—in comp. for दुस् + āpa—obtaining + man—in comp. for 1. मद् + ye—who (pl.) + na—not) · ब्रह्मवर्चसमुत्तमम् (brahma—a priest + varca—N. of an ancient sage + sam—together- + uttamam—most) · भवने (in comp. for भवत्) · भूमिपालस्य (bhūmi—a territory + pāla—a herdsman + sya—pron. base of 3rd person) · बृहस्पतिरिवाप्नुतः (uncertain)
+**Word-by-word:** प्राप्य (gerund of प्र-√आप् — having attained) · दुष्प्रापम् (acc. sg. n. — hard to reach; printed प्राप्यदुष्रापमन्येन) · अन्येन (instr. sg. m. — by another) · ब्रह्मवर्चसम् (acc. sg. n. — Brahmanic splendor: ब्रह्म + वर्चस्) · उत्तमम् (acc. sg. n. — supreme) · भवने (loc. sg. n. — at the palace) · भूमिपालस्य (gen. sg. m. — of the lord of the earth: भूमि + पाल) · बृहस्पतिः (nom. sg. m. — Bṛhaspati) · इव (indecl. — like) · आप्नुतः? (pres. part.? — alighted; printed अप्नुतः)
 
 **Imagery, sound & craft:** Pictured as “like Bṛhaspati himself”, the verse lets palace and earth stand in for what is actually meant.
 
@@ -47,7 +47,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** 1.228.22 has the brothers moves shore: “He had crossed to the far”.
 
-**Word-by-word:** संहितायां (uncertain) · च (and) · सर्वेषां (of all) · स्थितस्योपस्थितस्य (uncertain) · च (and) · 1द्विपदस्य (uncertain) · च (and) · धर्मस्य (of dharma) · क्रमधर्मस्य (krama—a step + dhar—aspirate of the preceding letter + mas—= मास् in चन्द्र॑-मस् + ya—who / which) · पारगः (uncertain)
+**Word-by-word:** संहितायाम् (loc. sg. f. — in Saṃhitā recitation) · च (indecl. — and) · सर्वेषाम् (gen. pl. m. — of all) · स्थितस्य (gen. sg. m. pp. of √स्था — of the sthita mode) · उपस्थितस्य (gen. sg. m. pp. of उप-√स्था — of the upasthita mode) · च (indecl. — and) · द्विपदस्य (gen. sg. n. — of the two-word pada order: द्वि + पद; printed 1द्विपदस्य) · च (indecl. — and) · धर्मस्य (gen. sg. m. — of the dharma) · क्रमधर्मस्य (gen. sg. m. — of krama recitation rules: क्रम + धर्म) · पारगः (nom. sg. m. — crossed to the far shore)
 
 **Imagery, sound & craft:** The concrete detail is shore: “He had crossed to the far”.
 
@@ -63,7 +63,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** The verse opens with the verse in play — “ever accomplished and knowing what ought” — before attention shifts to knew gāthā.
 
-**Word-by-word:** गाथा (verse) · सामानुसामज्ञः (uncertain) · साम्रां (uncertain) · परमवल्गुनाम् (param—supreme + aval—down- + gunām—Sanseviera Roxburghiana) · आत्मनः (self) · सर्वमोक्षिभ्यः (uncertain) · कृतिमान्कृत्यवित्सदा (uncertain)
+**Word-by-word:** गाथा (acc. pl. f. — the gāthās) · सामानुसामज्ञः (nom. sg. m. — knowing the sāmans and anusāmans: साम + अनुसाम + ज्ञ) · साम्नाम्? (gen. pl. n. — of chants; printed साम्रां) · परमवल्गुनाम्? (gen. pl. n. — most melodious; printed परमवल्गुनाम्) · आत्मनः (gen. sg. m. — of the self) · सर्वमोक्षिभ्यः (dat. pl. m. — to all seekers of liberation: सर्व + मोक्षिन्) · कृतिमान् (nom. sg. m. — accomplished) · कृत्यवित् (nom. sg. m. — knowing what ought to be done: कृत्य + विद्) · सदा (indecl. — ever)
 
 **Imagery, sound & craft:** What the eye lands on is knew and gāthā — “ever accomplished and knowing what ought”.
 
@@ -79,7 +79,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** What moves at 1.228.24 is the verse with esteemed mastery in hand: “Esteemed as the foremost of the”.
 
-**Word-by-word:** यजुर्मर्बहुविधर्मतो (uncertain) · मतिमतां (uncertain) · वरः (boon / best) · विदितार्थः (viditār—N. of a Jaina goddess + thaḥ—aspirate of the preceding letter) · समश्चैव (uncertain) · च्छेत्ता (uncertain) · निगमसंशयान् (niga—bound + masaṃ—measure + śayān—a place of rest or repose)
+**Word-by-word:** यजुर्मर्बहुविधर्मतः? (— manifold Yajus-dharmas; printed यजुर्मर्बहुविधर्मतो) · मतिमताम् (gen. pl. m. — of the wise) · वरः (nom. sg. m. — foremost) · विदितार्थः (nom. sg. m. — knowing the true purport: विदित + अर्थ) · समः (nom. sg. m. — equanimous) · च (indecl. — and) · एव (indecl. — indeed) · छेत्ता (nom. sg. m. of छेत्तृ — severer) · निगमसंशयान् (acc. pl. m. — doubts concerning the Vedas: निगम + संशय)
 
 **Imagery, sound & craft:** “Esteemed as the foremost of the”: the visible furniture of the verse is esteemed and mastery.
 
@@ -95,7 +95,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** “Ever cutting away doubt in etymological” — so 1.228.25 sets the verse and dharma in motion.
 
-**Word-by-word:** अर्थनिर्वचने (artha—mn + nir—out- + vacane—words) · नित्यं (always) · संशयच्छिदसंशयः (saṃś—together- + ayac—going + chi—abuse + dasaṃ—a demon + śayaḥ—a place of rest or repose) · प्रकृत्या (pra—forth- + kṛt—only ifc + yā—who / which (f.)) · धर्मकुशलो (dharma—dharma / duty + kuśalo—N. of a woman g. बाह्व्-आदि) · दाता (part) · धर्मविशारदः (dharma—dharma / duty + viśāradaḥ—a kind of Alhagi)
+**Word-by-word:** अर्थनिर्वचने (loc. sg. n. — in etymological exposition: अर्थ + निर्वचन) · नित्यम् (indecl. — ever) · संशयच्छित् (nom. sg. m. — cutting away doubt: संशय + छिद्; printed संशयच्छिदसंशयः) · असंशयः (nom. sg. m. — free from doubt: अ + संशय) · प्रकृत्या (instr. sg. f. — naturally) · धर्मकुशलः (nom. sg. m. — skilled in dharma: धर्म + कुशल) · दाता (nom. sg. m. of दातृ — generous) · धर्मविशारदः (nom. sg. m. — learned in sacred law: धर्म + विशारद)
 
 **Imagery, sound & craft:** The picture hangs on dharma, set down in “Ever cutting away doubt in etymological”.
 
@@ -111,7 +111,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** Here He was (words): “He was versed in elision (”.
 
-**Word-by-word:** लोपेनागमधरमेण (lope—breaking + nāgam—N. of the numbers 7 + adha—or अ॑धा ind + rame—pleasing + ṇa—not) · संक्रमेण (saṃ—together- + krame—a step + ṇa—not) · च (and) · वृत्तिषु (vṛtt—a troop of followers or soldiers + iṣu—arrow) · एकशब्दांश्च (uncertain) · नानार्थानेकार्थांश्च (uncertain) · पृथक्कतान् (uncertain)
+**Word-by-word:** लोपेन (instr. sg. m. — by elision) · आगमधर्मेण (instr. sg. m. — by the rules of augments: आगम + धर्म; printed लोपेनागमधरमेण) · संक्रमेण (instr. sg. m. — by transition) · च (indecl. — and) · वृत्तिषु (loc. pl. f. — in formations) · एकशब्दान् (acc. pl. m. — single words: एक + शब्द) · च (indecl. — and) · नानार्थान् (acc. pl. m. — bearing multiple senses: नाना + अर्थ) · एकार्थान् (acc. pl. m. — sharing a single sense: एक + अर्थ; printed एकार्थांश्च पृथक्कतान्) · च (indecl. — and) · पृथक्कृतान्? (acc. pl. m. pp. of पृथक्-√कृ — distinct; printed पृथक्कतान्)
 
 **Imagery, sound & craft:** Sound and surface meet in words: “He was versed in elision (”.
 
@@ -127,7 +127,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** 1.228.27 brings the sages forward on worlds assembly — “he stood as an authority in”.
 
-**Word-by-word:** पृथगर्थाभिधानांश्च (uncertain) · प्रयोगानन्ववेक्षिता (pra—forth- + yogān—N. of a Śakti + anvave—to encourage + kṣitā—for 2. क्षिति) · प्रमाणभूतो (‘authoritative’) · लोकेषु (in the worlds) · सर्वाधिकरणेषु (pl. all occasions) · च (and)
+**Word-by-word:** पृथगर्थाभिधानान् (acc. pl. m. — conveying separate meanings: पृथक् + अर्थ + अभिधान) · च (indecl. — and) · प्रयोगान् (acc. pl. m. — usages) · अन्ववेक्षिता (nom. sg. m. of अनु-अव-√ईक्ष्? — examiner; printed अन्ववेक्षिता) · प्रमाणभूतः (nom. sg. m. — authority: प्रमाण + भूत) · लोकेषु (loc. pl. m. — in the worlds) · सर्वाधिकरणेषु (loc. pl. n. — in all assemblies: सर्व + अधिकरण) · च (indecl. — and)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — worlds and assembly in “he stood as an authority in”.
 
@@ -143,7 +143,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** Ever honored honored learned (1.228.28): “Ever honored by the learned for”.
 
-**Word-by-word:** सर्वर्णविकारेषु (sarvar—all + ṇa—not + vi—apart- + kā—who? (f.) + reṣu—id) · नित्यं (always) · कुशलपूजितः (kuśa—grass + lapū—[ cf. Gk. ὀ-λοφ-ύρομαι + jit—ifc + aḥ—not-) · स्वरेऽस्वरे (noisy + noisy) · च (and) · विविधे (vi—apart- + vi—apart- + dhe—aspirate of the preceding letter) · वृत्तेषु (turned) · विविधेषु (in various) · च (and)
+**Word-by-word:** सर्ववर्णविकारेषु (loc. pl. m. — in all phonetic modifications of letters: सर्व + वर्ण + विकार; printed सर्वर्णविकारेषु) · नित्यम् (indecl. — ever) · कुशलपूजितः (nom. sg. m. pp. of √पूज् — honored by the learned: कुशल + पूजित) · स्वरे (loc. sg. m. — in vowel) · अस्वरे (loc. sg. m. — in consonant: अ + स्वर) · च (indecl. — and) · विविधे (loc. sg. m. — diverse) · वृत्तेषु (loc. pl. n. — in meters) · विविधेषु (loc. pl. n. — varied) · च (indecl. — and)
 
 **Imagery, sound & craft:** The concrete detail is honored and learned: “Ever honored by the learned for”.
 
@@ -159,7 +159,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** The move at 1.228.29 is the verse's — “he was versed in all equal”.
 
-**Word-by-word:** समस्थानेषु (a partic. posture in Yoga) · सर्वेषु (all) · समाम्नायेषु (mention together) · धातुषु (dhāt—aspirate of the preceding letter + uṣu—bdellium) · उद्देश्यानां (to be illustrated or explained) · समाख्याता (declared) · सर्वमाख्यातमुद्धिशन् (sarva—all + mā—do not / may not + khyātam—named + uddhiś—the seat of a carriage + an—not-)
+**Word-by-word:** समस्थानेषु (loc. pl. n. — in places of articulation: सम् + स्थान) · सर्वेषु (loc. pl. n. — all) · समाम्नायेषु (loc. pl. m. — in traditional lists: सम् + आम्नाय) · धातुषु (loc. pl. m. — of verbal roots) · उद्देश्यानाम् (gen. pl. n. — of subjects to be expounded: उद् + देश्य) · समाख्याता (nom. sg. m. of सम्-आ-√ख्या — expounder) · सर्वम् (acc. sg. n. — every) · आख्यातम् (acc. sg. n. — finite verb) · उद्दिशन् (nom. sg. m. pres. part. of उद्-√दिश् — expounding; printed उद्धिशन्)
 
 **Imagery, sound & craft:** What the eye lands on is versed and equal — “he was versed in all equal”.
 
@@ -175,7 +175,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** At 1.228.30, the verse moves — “Knowing the truth in speakers’ intentions” — and the turn falls on truth words.
 
-**Word-by-word:** अभिसन्धिषु (uncertain) · तत्त्वज्ञः (uncertain) · पदान्यङ्गान्यनुस्मरन् (uncertain) · कालधर्मेण (kāla—time + dhar—aspirate of the preceding letter + me—my / to me + ṇa—not) · निर्दिष्टं (pointed out) · यथार्थं (ibc. or) · च (and) · विचारयन् (vi—apart- + ca—and + rayan—quick motion)
+**Word-by-word:** अभिसन्धिषु (loc. pl. m. — in intentions: अभि + सन्धि) · तत्त्वज्ञः (nom. sg. m. — knowing the truth: तत्त्व + ज्ञ) · पदानि (acc. pl. n. — words) · अङ्गानि (acc. pl. n. — grammatical constituents) · अनुस्मरन् (nom. sg. m. pres. part. of अनु-√स्मृ — mindful of) · कालधर्मेण (instr. sg. m. — by the law of time: काल + धर्म) · निर्दिष्टम् (acc. sg. n. pp. of निर्-√दिश् — prescribed) · यथार्थम् (indecl. — accurately: यथा + अर्थ) · च (indecl. — and) · विचारयन् (nom. sg. m. pres. part. caus. of √चर् — weighing)
 
 **Imagery, sound & craft:** “Knowing the truth in speakers’ intentions”: the visible furniture of the verse is truth and words.
 
@@ -191,7 +191,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** the verse is the mover at 1.228.31: “He knew both what men intend”, which puts men speech on the table.
 
-**Word-by-word:** चिकीर्षितं (what was intended) · च (and) · यो (who) · वेत्ता (knower) · यथा (as) · लोकेन (world) · संवृतम् (covering) · विभाषितं (admitting an alternative) · च (and) · समयं (time / agreement) · भाषितं (spoken) · हृदयंगमम् (hṛd—[ cf. Gk. καρδία + ayaṃg—this one + am—not- + am—not-)
+**Word-by-word:** चिकीर्षितम् (acc. sg. n. — what men intend to do) · च (indecl. — and) · यः (nom. sg. m. of यद् — who) · वेत्ता (nom. sg. m. of वेत्तृ — knew) · यथा (indecl. — how) · लोकेन (instr. sg. m. — by worldly convention) · संवृतम् (acc. sg. n. pp. of सम्-√वृ — veiled) · विभाषितम् (acc. sg. n. pp. of वि-√भाष् — distinct conventions) · च (indecl. — and) · समयम् (acc. sg. m. — convention) · भाषितम् (acc. sg. n. pp. of √भाष् — discoursed) · हृदयंगमम् (acc. sg. n. — captivating the heart: हृदयम् + गम)
 
 **Imagery, sound & craft:** The picture hangs on men and speech, set down in “He knew both what men intend”.
 
@@ -207,7 +207,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** 1.228.32 has the verse moves knower application: “Knower of the application of accent”.
 
-**Word-by-word:** आत्मने (dat. in comp. for आत्मन्) · च (and) · परस्मै (dat) · च (and) · स्वरसंस्कारयोगवित् (uncertain) · एषां (of these) · स्वराणां (uncertain) · ज्ञाता (uncertain) · च (and) · बो्धा (knowing) · प्रवचनः (one who exposes) · स्वराट् (uncertain)
+**Word-by-word:** आत्मने (dat. sg. m. — for the ātmanepada) · च (indecl. — and) · परस्मै (dat. sg. m. — for the parasmaipada) · च (indecl. — and) · स्वरसंस्कारयोगवित् (nom. sg. m. — knowing the application of accent and grammatical refinement: स्वर + संस्कार + योग + विद्) · एषाम् (gen. pl. m. of एतद् — of these) · स्वराणाम् (gen. pl. m. — accents) · ज्ञाता (nom. sg. m. of ज्ञातृ — knower) · च (indecl. — and) · बोधा? (nom. sg. m. — illumined; printed बो्धा) · प्रवचनः (nom. sg. m. — expounder) · स्वराट् (nom. sg. m. — self-luminous: स्व + राज्)
 
 **Imagery, sound & craft:** Sound and surface meet in knower and application: “Knower of the application of accent”.
 
@@ -223,7 +223,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** The verse opens with the verse in play — “He discerned the unity and multiplicity” — before attention shifts to discerned unity.
 
-**Word-by-word:** विज्ञाता (known) · चोक्तवाक्यानामेकतां (uncertain) · बहुतां (numerousness) · तथा (so / thus) · बोद्द्धा (uncertain) · हि (for / indeed) · परमार्थांश्च (uncertain) · विविधांश्च (uncertain) · व्यतिक्रमान् (going or passing by)
+**Word-by-word:** विज्ञाता (nom. sg. m. of वि-√ज्ञा — discerned) · च (indecl. — and) · उक्तवाक्यानाम् (gen. pl. n. — of spoken sentences: उक्त + वाक्य) · एकताम् (acc. sg. f. — unity) · बहुताम् (acc. sg. f. — multiplicity) · तथा (indecl. — likewise) · बोद्धा (nom. sg. m. of बुध् — comprehended; printed बोद्द्धा) · हि (indecl. — indeed) · परमार्थान् (acc. pl. m. — supreme truths: परम + अर्थ) · च (indecl. — and) · विविधान् (acc. pl. m. — various) · च (indecl. — and) · व्यतिक्रमान् (acc. pl. m. — transgressions)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — discerned and unity in “He discerned the unity and multiplicity”.
 
@@ -239,7 +239,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** What moves at 1.228.34 is the verse with standpoint non-difference in hand: “Both from the standpoint of non-difference”.
 
-**Word-by-word:** अभेदतश्च (uncertain) · बहुशो (uncertain) · बहुशश्चापि (uncertain) · भेदतः (bhe—aspirate of ब + dat—often ifc + aḥ—not-) · वक्ता (speech) · विविधवाक्यानां (vi—apart- + vi—apart- + dha—aspirate of the preceding letter + vākyānāṃ—speech / sentence) · नानादेशसमीक्षिता (na—not + na—not + deśa—province + sam—together- + īkṣitā—seen)
+**Word-by-word:** अभेदतः (abl./indecl. — from the standpoint of non-difference: अ + भेद) · च (indecl. — and) · बहुशः (indecl. — in manifold ways) · बहुशः (indecl. — manifoldly) · च (indecl. — and) · अपि (indecl. — also) · भेदतः (indecl. — from the standpoint of difference) · वक्ता (nom. sg. m. of वक्तृ — speaker) · विविधवाक्यानाम् (gen. pl. n. — of diverse discourses: विविध + वाक्य) · नानादेशसमीक्षिता (nom. sg. m. — observer of many regions: नाना + देश + समीक्षितृ)
 
 **Imagery, sound & craft:** The concrete detail is standpoint and non-difference: “Both from the standpoint of non-difference”.
 
@@ -255,7 +255,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** “He examined the fivefold augments and” — so 1.228.35 sets He and examined fivefold in motion.
 
-**Word-by-word:** पञ्चागमांश्च (uncertain) · विविधानादेशांश्च (uncertain) · समीक्षिता (well looked at) · नानार्थकुशलस्तत्र (na—not + nār—Vṛddhi form of नृ in comp + tha—aspirate of the preceding letter + kuśal—grass + as—not- + tatra—there) · त्द्धितेषु (uncertain) · च (and) · कृत्त्रशः (uncertain)
+**Word-by-word:** पञ्चागमान् (acc. pl. m. — the fivefold augments: पञ्च + आगम) · च (indecl. — and) · विविधान् (acc. pl. m. — manifold) · आदेशान् (acc. pl. m. — substitutions) · च (indecl. — and) · समीक्षिता (nom. sg. m. — examiner) · नानार्थकुशलः (nom. sg. m. — skilled in polysemy: नाना + अर्थ + कुशल) · तत्र (indecl. — there) · तद्धितेषु (loc. pl. n. — in taddhita suffixes: तद्धित; printed त्द्धितेषु) · च (indecl. — and) · कृत्स्नशः? (indecl. — entirely; printed कृत्त्रशः)
 
 **Imagery, sound & craft:** What the eye lands on is examined and fivefold — “He examined the fivefold augments and”.
 
@@ -271,7 +271,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** Here the verse moves (speech): “He adorned speech in letter, accent”.
 
-**Word-by-word:** परिभूषयिता (uncertain) · वाचां (speech) · वर्णतः (a cover) · स्वरतोऽर्थतः (the state of + mn) · प्रत्ययं (belief) · च (and) · समाख्याता (declared) · नियतं (ni—down- + ya—who / which + taṃ—him / that) · प्रतिधातुकम् (prat—forth- + idh—ifc. lighting + ātuk—= आडू q.v + am—not-)
+**Word-by-word:** परिभूषयिता (nom. sg. m. — adorner) · वाचाम् (gen. pl. f. of वाच् — of speech) · वर्णतः (indecl. — in letter) · स्वरतः (indecl. — in accent) · अर्थतः (indecl. — in meaning) · प्रत्ययम् (acc. sg. m. — suffix) · च (indecl. — and) · समाख्याता (nom. sg. m. — expounder) · नियतम् (acc. sg. m. — fixed) · प्रतिधातुकम् (acc. sg. m. — pertaining to every root: प्रति + धातु + क)
 
 **Imagery, sound & craft:** “He adorned speech in letter, accent”: the visible furniture of the verse is speech.
 
@@ -287,7 +287,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** 1.228.37 brings Yudhiṣṭhira forward on salutation — “Seeing that sage arrived, Yudhiṣṭhira rose”.
 
-**Word-by-word:** पञ्च (five) · चाक्षरजातानि (ca—and + kṣar—a field + ajā—N. of Prakṛti + tāni—those (n.)) · स्वरसंज्ञानि (uncertain) · यानि (which (n. pl.)) · च (and) · तमागतमृषि (tam—him / that + āga—= आगस् in अ॑न्-आग q.v + tam—him / that + ṛṣi—seer) · दष्ट्या (bitten (OCR variant)) · प्रत्युद्रम्याभिवाद्य (uncertain) · च (and)
+**Word-by-word:** पञ्च (acc. pl. n. — five) · च (indecl. — and) · अक्षरजातानि (acc. pl. n. — classes of syllables: अक्षर + जात) · स्वरसंज्ञानि (acc. pl. n. — designated as vowels: स्वर + संज्ञा) · यानि (acc. pl. n. of यद् — those which) · च (indecl. — and) · तम् (acc. sg. m. of तद् — him) · आगतम् (acc. sg. m. pp. of आ-√गम् — arrived) · ऋषिम् (acc. sg. m. — sage; printed ऋषि दष्ट्या) · दृष्ट्वा (gerund of √दृश् — seeing; printed दष्ट्या) · प्रत्युद्रम्य (gerund of प्रति-उद्-√द्रम्? — rising to meet; printed प्रत्युद्रम्य) · अभिवाद्य (gerund of अभि-√वद् — bowing) · च (indecl. — and)
 
 **Imagery, sound & craft:** The picture hangs on salutation, set down in “Seeing that sage arrived, Yudhiṣṭhira rose”.
 
@@ -303,7 +303,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** sage sat seat (1.228.38): “Yudhiṣṭhira offered him a splendid seat”.
 
-**Word-by-word:** आसनं (ās—toward- + anaṃ—or अन्) · रुचिरं (beautiful) · तस्मै (to him) · प्रददौ (gave) · स (he / that) · युधिष्ठिरः (Yudhiṣṭhira) · कृष्णाजिनोत्तरे (uncertain) · तस्मिन्नुपविष्टो (tasminn—in him/that + upa—near- + viṣṭo—the feces) · महानृषिः (mahān—great + ṛṣiḥ—seer)
+**Word-by-word:** आसनम् (acc. sg. n. — seat) · रुचिरम् (acc. sg. n. — splendid) · तस्मै (dat. sg. m. of तद् — to him) · प्रददौ (perf. 3 sg. of प्र-√दा — offered) · सः (nom. sg. m. of तद् — he) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · कृष्णाजिनोत्तरे (loc. sg. n. — overlaid with black antelope skin: कृष्णाजिन + उत्तर) · तस्मिन् (loc. sg. n. of तद् — upon it) · उपविष्टः (nom. sg. m. pp. of उप-√विश् — seated) · महानृषिः (nom. sg. m. — great sage: महा + ऋषि; printed महानृषिः)
 
 **Imagery, sound & craft:** Sound and surface meet in seat: “Yudhiṣṭhira offered him a splendid seat”.
 
@@ -319,7 +319,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** The move at 1.228.39 is Yudhiṣṭhira's — “receiving that worship, the sage was”; what follows in the same breath is receiving that worship, the sage was then delighted at heart.
 
-**Word-by-word:** प्रादाद्युधिष्ठिरो (uncertain) · धीमान्राज्यं (uncertain) · तस्मै (to him) · न्यवेदयत् (uncertain) · प्रतिगृह्य (having accepted) · तु (but / indeed) · तां (her / that) · पूजामृषिः (pūjām—worship + ṛṣiḥ—seer) · प्रीतमनास्तदा (pri—forth- + tam—him / that + an—not- + ās—toward- + tadā—then)
+**Word-by-word:** प्रादात् (aor. 3 sg. of प्र-√दा — offered; printed प्रादाद्) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · धीमान् (nom. sg. m. — wise) · राज्यम् (acc. sg. n. — kingdom) · तस्मै (dat. sg. m. of तद् — to him) · न्यवेदयत् (imperf. 3 sg. caus. of नि-√विद् — placed) · प्रतिगृह्य (gerund of प्रति-√ग्रह् — receiving) · तु (indecl. — but) · ताम् (acc. sg. f. of तद् — that) · पूजाम् (acc. sg. f. — worship) · ऋषिः (nom. sg. m. — sage) · प्रीतमनाः (nom. sg. m. — delighted at heart: प्रीत + मनस्) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — kingdom and worship in “receiving that worship, the sage was”.
 
@@ -335,7 +335,7 @@ The range opens at 1.228.21 with Having — having attained supreme Brahmanic sp
 
 **What happens:** At 1.228.40, Yudhiṣṭhira said — “Having gladdened him with blessings, he” — and the turn falls on seat.
 
-**Word-by-word:** आशीर्भिर्वरधयित्वा (uncertain) · च (and) · तमुवाचास्यतामिति (tam—him / that + uvācā—said + sya—pron. base of 3rd person + tām—her / that + iti—thus) · निषसादाभ्यनुज्ञातस्ततो (uncertain) · राजा (king) · युधिष्ठिरः (Yudhiṣṭhira)
+**Word-by-word:** आशीर्भिः (instr. pl. f. of आशिस् — with blessings) · वरधयित्वा? (gerund caus.? — gladdening; printed वरधयित्वा) · च (indecl. — and) · तम् (acc. sg. m. of तद् — him) · उवाच (perf. 3 sg. of √वच् — said) · आस्यताम् (imper. pass. 3 sg. of √आस् — be seated) · इति (indecl. — thus) · निषसाद (perf. 3 sg. of नि-√सद् — took his seat) · अभ्यनुज्ञातः (nom. sg. m. pp. of अभि-अनु-√ज्ञा — permitted) · ततः (indecl. — then) · राजा (nom. sg. m. of राजन् — king) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira)
 
 **Imagery, sound & craft:** The concrete detail is seat: “Having gladdened him with blessings, he”.
 

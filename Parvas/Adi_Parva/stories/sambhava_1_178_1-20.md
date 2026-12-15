@@ -22,7 +22,7 @@ Baka dies roaring (1.178.1); his kinsfolk rush from his dwelling (1.178.2); his 
 
 **What happens:** The death-cry: the ogre roars once more, mountain-like, and dies.
 
-**Word-by-word:** ततः स भग्नपार्शाङ्गः (then, his ribs and limbs shattered) नदित्वा भैरवं रवम् (uttering a terrifying roar) · शैलराजप्रतीकाशः (resembling a king of mountains) गतासुः अभवत् (gave up his life)
+**Word-by-word:** ततः (indecl. — then) · सः (nom. sg. m. — he) · भग्नपार्श्वाङ्गः (printed भग्नपार्शाङ्गः, read भग्नपार्श्वाङ्गः; nom. sg. m. — with sides and limbs broken) · शैलराजप्रतीकाशः (nom. sg. m. — resembling a mountain king)
 
 > तेन शब्देन वित्रस्तो जनस्तस्याथ रक्षसः। निष्पपात गृहाद्राजन्सहैव परिचारिभिः ॥ २ ॥
 
@@ -30,7 +30,7 @@ Baka dies roaring (1.178.1); his kinsfolk rush from his dwelling (1.178.2); his 
 
 **What happens:** The death-cry empties the dwelling — kinsfolk and attendants rush out.
 
-**Word-by-word:** तेन शब्देन वित्रस्तः (terrified by that cry) जनः तस्य अथ रक्षसः (the kinsfolk of that Rākṣasa then) · निष्पपात गृहात् राजन् (rushed forth from the dwelling, O king) सह एव परिचारिभिः (together with his attendants)
+**Word-by-word:** तेन (instr. sg. m. — by that) · शब्देन (instr. sg. m. of शब्द — cry) · वित्रस्तः (nom. sg. m. — terrified) · निष्पपात (perfect 3 sg. of निर् + √पत् — rushed out) · गृहात् (abl. sg. n. of गृह — from the house) · राजन् (voc. sg. m. — O king)
 
 > बकानुजस्तदा राजन्मभीमं शरणमेयिवान्। ततस्तु निहतं दृष्टा राक्षसेन्द्रं महाबलम्। राक्षसाः परमत्रस्ता भीमं शरणमाययुः ॥ ३ ॥
 
@@ -38,7 +38,7 @@ Baka dies roaring (1.178.1); his kinsfolk rush from his dwelling (1.178.2); his 
 
 **What happens:** The ogre's brother bows; the Rākṣasas, terrified, seek shelter with the killer.
 
-**Word-by-word:** बकानुजः तदा राजन् (Baka's younger brother then, O king) भीमम् शरणम् एयिवान् (sought refuge with Bhīma) · ततः तु निहतम् दृष्ट्वा (and seeing slain) राक्षसेन्द्रम् महाबलम् (the mighty lord of Rākṣasas) राक्षसाः परमत्रस्ताः (the Rākṣasas, exceedingly frightened) भीमम् शरणम् आययुः (came to Bhīma for shelter)
+**Word-by-word:** बकानुजः (nom. sg. m. — Baka's younger brother) · तदा (indecl. — then) · राजन् (voc. sg. m. — O king) · ततः (indecl. — then) · तु (indecl. — but) · निहतम् (acc. sg. m. — slain) · दृष्ट्वा (gerund of √दृश् — having seen)
 
 **Imagery, sound & craft:** the death-cry is the fight's last sound; the ogre dies mountain-like, roaring.
 **The human moment:** the killer becomes the refuge — the same hands that snapped a spine now shelter the slain's brother.
@@ -54,7 +54,7 @@ Bhīma reassures and binds the Rākṣasas to a compact (1.178.4); never harm hu
 
 **What happens:** The hero reassures the terrified Rākṣasas and binds them by compact.
 
-**Word-by-word:** तान् भीतान् विगतज्ञानान् (those terrified, bewildered ones) भीमः प्रहरतां वरः (Bhīma, foremost of strikers) · सांत्वयामास बलवान् (the mighty one reassured) समये च न्यवेशयत् (and bound them to a compact)
+**Word-by-word:** तान् (acc. pl. m. — them) · भीतान् (acc. pl. m. — terrified) · विगतज्ञानान् (acc. pl. m. — bereft of their senses) · सांत्वयामास (perfect 3 sg. caus. of √सांत्व् — consoled) · बलवान् (nom. sg. m. of बलवत् — the strong one)
 
 > न हिंस्या मानुषा भूयो युष्माभिरिति कर्हिचित्। हिंसतां हि वधः शीघ्रमेवमेव भवेदिति ॥ ५ ॥
 
@@ -62,7 +62,7 @@ Bhīma reassures and binds the Rākṣasas to a compact (1.178.4); never harm hu
 
 **What happens:** The compact's terms: no harm to humans; the penalty is Baka's fate.
 
-**Word-by-word:** न हिंस्याः मानुषाः भूयः (never again shall humans be harmed) युष्माभिः इति कर्हिचित् (by you, at any time) · हिंसताम् हि वधः शीघ्रम् (for whoever harms, death swiftly) एवम् एव भवेत् इति (just like this shall be)
+**Word-by-word:** न (indecl. — not) · हिंस्याः (optative 3 sg. pass. of √हिंस् — may you harm) · मानुषाः (acc. pl. m. of मानुष — humans) · भूयः (indecl. — again) · हिंसताम् (gen. pl. m. pres. part. of √हिंस् — of those harming) · हि (indecl. — indeed) · वधः (nom. sg. m. of वध — death) · शीघ्रम् (nom. sg. n. — swift)
 
 > तस्य तद्धचनं श्रुत्वा तानि रक्षांसि भारत। एवमस्त्विति तं प्राहुर्जगृहुः समयं च तम् ॥ ६ ॥
 
@@ -70,7 +70,7 @@ Bhīma reassures and binds the Rākṣasas to a compact (1.178.4); never harm hu
 
 **What happens:** The Rākṣasas accept: "So be it."
 
-**Word-by-word:** तस्य तत् वचनम् श्रुत्वा (hearing those words of his) तानि रक्षांसि भारत (those Rākṣasas, O Bhārata) · एवम् अस्तु इति तम् प्राहुः (replied "so be it" to him) जगृहुः समयम् च तम् (and accepted that compact)
+**Word-by-word:** तस्य (gen. sg. m. — his) · तत् (acc. sg. n. — that) · वचनम् (acc. sg. n. of वचन — word) · श्रुत्वा (gerund of √श्रु — having heard) · एवम् (indecl. — so) · अस्तु (imperative 3 sg. of √अस् — be it) · इति (indecl. — thus) · तम् (acc. sg. m. — him) · प्राहुः (perfect 3 pl. of प्र + √आह् — said)
 
 > सगणस्तु बकभ्राता प्राणमत्पाण्डवं तदा। ततः प्रभृति रक्षांसि तत्र सौम्यानि भारत। नगरे प्रत्यदृश्यन्त नरैर्नगरवासिभिः ॥ ७ ॥
 
@@ -78,7 +78,7 @@ Bhīma reassures and binds the Rākṣasas to a compact (1.178.4); never harm hu
 
 **What happens:** Baka's brother bows; from that day the Rākṣasas are seen gentle.
 
-**Word-by-word:** सगणः तु बकभ्राता (Baka's brother, with his followers) प्राणमत् पाण्डवम् तदा (bowed to the Pāṇḍava then) · ततः प्रभृति रक्षांसि (from that day the Rākṣasas) तत्र सौम्यानि भारत (there gentle, O Bhārata) नगरे प्रत्यदृश्यन्त (were seen in the city) नरैः नगरवासिभिः (by the men, the townsfolk)
+**Word-by-word:** सगणः (nom. sg. m. — with his company) · तु (indecl. — but) · बकभ्राता (nom. sg. m. — Baka's brother) · ततः (indecl. — then) · प्रभृति (indecl. — from that day) · रक्षांसि (nom. pl. n. of रक्षस् — the Rākṣasas)
 
 **Imagery, sound & craft:** the compact is a treaty signed in terror; "just like this" points at the corpse.
 **The human moment:** the ogre's brother bows to his brother's killer — submission as survival.
@@ -94,7 +94,7 @@ Bhīma drags the corpse to the gate, making playful gestures (1.178.8); casts it
 
 **What happens:** The hero drags the corpse to the gate, making playful gestures; the body is mangled — ears, eyes, tongue burst, senseless from throat-crushing.
 
-**Word-by-word:** ततः भीमः तम् आदाय (then Bhīma, taking him) गतासुम् पुरुषादकम् (the lifeless man-eater) · निष्कर्ण-नेत्रम् निर्जिह्वम् (ears and eyes burst out, tongue gone — as stored निष्कर्णनेत्रं निर्जिद्वं) निःसंज्ञम् कण्ठपीडनात् (senseless from the crushing of the throat) · कुर्वन् बहुविधाम् चेष्टाम् (making playful gestures) पुरद्वारम् अकर्षत (dragged to the city gate — as stored पुरद्धारमकर्षत)
+**Word-by-word:** ततः (indecl. — then) · भीमः (nom. sg. m. — Bhīma) · तम् (acc. sg. m. — him) · आदाय (gerund of आ + √दा — having seized) · निष्कर्णनेत्रम् (printed निष्कर्ण-नेत्रम्, read निष्कर्णनेत्रम्; acc. sg. m. — earless and eyeless) · निर्जिह्वम् (acc. sg. m. — tongueless) · कुर्वन् (nom. sg. m. pres. part. of √कृ — making) · बहुविधाम् (acc. sg. f. — manifold) · चेष्टाम् (acc. sg. f. of चेष्टा — gesture)
 
 > द्वारदेशे विनिक्षिप्य पुरमागात्स मारुतिः। स एव राक्षसो नूनं पुनरायाति नः पुरीम् ॥ ९ ॥
 
@@ -102,7 +102,7 @@ Bhīma drags the corpse to the gate, making playful gestures (1.178.8); casts it
 
 **What happens:** The corpse is cast down at the gate; the townsfolk mistake the returning hero for the Rākṣasa.
 
-**Word-by-word:** द्वारदेशे विनिक्षिप्य (casting down at the gate-precinct) पुरम् आगात् स मारुतिः (that son of Marut entered the city) · स एव राक्षसः नूनम् (surely that very Rākṣasa) पुनः आयाति नः पुरीम् (is coming back to our city)
+**Word-by-word:** द्वारदेशे (loc. sg. m. — at the gate-region) · विनिक्षिप्य (gerund caus. of वि + नि + √क्षिप् — having cast down) · सः (nom. sg. m. — he) · एव (indecl. — indeed) · राक्षसः (nom. sg. m. — the Rākṣasa) · नूनम् (indecl. — surely)
 
 > सबालवृद्धाः पुरुषा इति भीताः प्रदुद्वुः। ततो भीमो बकं हत्वा गत्वा ब्राह्मणवेश्म तत् ॥ १० ॥
 
@@ -110,7 +110,7 @@ Bhīma drags the corpse to the gate, making playful gestures (1.178.8); casts it
 
 **What happens:** The men, children, and aged flee in terror; Bhīma returns to the Brāhmaṇa's house.
 
-**Word-by-word:** सबालवृद्धाः पुरुषाः (men with children and aged) इति भीताः प्रदुद्रुवुः (thus frightened, fled) · ततः भीमः बकम् हत्वा (then Bhīma, having slain Baka) गत्वा ब्राह्मणवेश्म तत् (went to that Brāhmaṇa's house)
+**Word-by-word:** सबालवृद्धाः (nom. pl. m. — with children and the aged) · पुरुषाः (nom. pl. m. of पुरुष — men) · ततः (indecl. — then) · भीमः (nom. sg. m. — Bhīma) · बकम् (acc. sg. m. — Baka) · हत्वा (gerund of √हन् — having slain)
 
 **Imagery, sound & craft:** the drag is a parody of triumph — playful gestures with a mangled corpse; the gate becomes a stage.
 **The human moment:** the townsfolk's panic is the fight's echo — they cannot tell rescuer from monster in the dark.
@@ -126,7 +126,7 @@ Bhīma restores the oxen and cart (1.178.11); recounts the battle to his mother 
 
 **What happens:** The tribute's property is returned; the Brāhmaṇa is told to go quietly inside.
 
-**Word-by-word:** बलीवर्दौ च शकटम् (the two oxen and the cart) ब्राह्मणाय न्यवेदयत् (restored to the Brāhmaṇa) · तृष्णीम् अन्तर्गृहम् गच्छ (go quietly inside the house) इति अभिधाय द्विजोत्तमम् (thus telling the foremost of twice-born)
+**Word-by-word:** बलीवर्दौ (acc. du. m. — the pair of oxen) · च (indecl. — and) · शकटम् (acc. sg. n. of शकट — the cart) · तृष्णीम् (indecl. — quietly) · अन्तर्गृहम् (acc. sg. n. — inside the house) · गच्छ (imperative 2 sg. of √गम् — go)
 
 > मातृभ्रातृसमक्षं च गत्वा शयनमेव च। आचचक्षेऽथ तत्सर्वं रात्रौ युद्धरमभूद्यथा ॥ १२ ॥
 
@@ -134,7 +134,7 @@ Bhīma restores the oxen and cart (1.178.11); recounts the battle to his mother 
 
 **What happens:** Bhīma recounts the whole battle to his mother and brothers from his bed.
 
-**Word-by-word:** मातृ-भ्रातृ-समक्षम् च (in the presence of mother and brothers) गत्वा शयनम् एव च (and going to bed) · आचचक्षे अथ तत् सर्वम् (then recounted all that) रात्रौ युद्धम् अभूत् यथा (how the battle had unfolded in the night)
+**Word-by-word:** मातृभ्रातृसमक्षम् (printed मातृ-भ्रातृ-समक्षम्, read मातृभ्रातृसमक्षम्; acc. sg. n. — in the presence of mother and brothers) · च (indecl. — and) · आचचक्षे (perfect 3 sg. of आ + √चक्ष् — told) · अथ (indecl. — then) · तत् (acc. sg. n. — that) · सर्वम् (acc. sg. n. — all)
 
 **Imagery, sound & craft:** the restitution is quiet — oxen, cart, a whispered "go inside" — against the night's noise.
 **The human moment:** the hero's only testimony is to his mother and brothers, in bed, at night.
@@ -150,7 +150,7 @@ At dawn the citizens see the slain Rākṣasa (1.178.13); their hair stands on e
 
 **What happens:** At early dawn the citizens see the Rākṣasa slain and blood-drenched.
 
-**Word-by-word:** ततः नराः विनिष्क्रान्ताः (then men going forth) नगरात् कल्यम् एव तु (from the city at early dawn) · ददृशुः निहतम् भूमौ (beheld slain upon the ground) राक्षसम् रुधिरोक्षितम् (the Rākṣasa drenched in blood)
+**Word-by-word:** ततः (indecl. — then) · नराः (nom. pl. m. of नर — men) · विनिष्क्रान्ताः (nom. pl. m. — issued forth) · ददृशुः (perfect 3 pl. of √दृश् — saw) · निहतम् (acc. sg. m. — slain) · भूमौ (loc. sg. f. of भूमि — on the ground)
 
 > तमद्रिकूटसदृशं विनिकीर्ण भयानकम्। दृष्टा संहृष्टरोमाणो बभूवुस्तत्र नागराः ॥ १४ ॥
 
@@ -158,7 +158,7 @@ At dawn the citizens see the slain Rākṣasa (1.178.13); their hair stands on e
 
 **What happens:** The sight of the mountain-like, mangled giant makes their hair stand on end.
 
-**Word-by-word:** तम् अद्रिकूटसदृशम् (that one like a mountain peak) विनिकीर्णम् भयानकम् (mangled, dreadful) · दृष्ट्वा संहृष्टरोमाणः (beholding, hair standing on end) बभूवुः तत्र नागराः (the citizens there were)
+**Word-by-word:** तम् (acc. sg. m. — him) · अद्रिकूटसदृशम् (acc. sg. m. — like a mountain peak) · दृष्ट्वा (gerund of √दृश् — having seen) · संहृष्टरोमाणः (nom. pl. m. — hair standing on end)
 
 > बलीवर्दौं च शकटं ब्राह्मणाय न्यवेदयत्। तृष्णीमन्तर्गृहं गच्छेत्यभिधाय द्विजोत्तमम् ॥ १५ ॥
 
@@ -166,7 +166,7 @@ At dawn the citizens see the slain Rākṣasa (1.178.13); their hair stands on e
 
 **What happens:** The store cell for this verse carries the oxen/cart restitution line (1.178.11) rather than the news-spreading line — a KM page-boundary contamination; the English line is quoted as stored in the extract, and the cell is disclosed in the Recension Note.
 
-**Word-by-word:** (store cell 1.178.15, quoted verbatim despite the mismatch) बलीवर्दौं च शकटं ब्राह्मणाय न्यवेदयत् (the two oxen and the cart restored to the Brāhmaṇa) · तृष्णीमन्तर्गृहं गच्छेत्यभिधाय द्विजोत्तमम् (go quietly inside the house, thus telling the foremost of twice-born)
+**Word-by-word:** (English-only verse; the store Sanskrit cell carries a fragment of verse 11 of this file, not this verse — no per-word Devanāgarī gloss possible, and none is invented.)
 
 > तत्राजम्मुर्वकं द्रष्ट्रं स्त्रीवृद्धकुमारकाः। ततस्ते विस्मिताः सर्वें कर्म दषट्ाऽतिमानुषम्। दैवतान्यर्चयाञ्चक्रुः प्रार्थितानि पुरा भयात् ॥ १६ ॥
 
@@ -174,7 +174,7 @@ At dawn the citizens see the slain Rākṣasa (1.178.13); their hair stands on e
 
 **What happens:** Thousands come with women, elders, children to see Baka; astounded by the superhuman feat, they worship the deities they had prayed to in fear.
 
-**Word-by-word:** तत्र आजग्मुः उर्वकम् (there came in a crowd) द्रष्टुम् स्त्री-वृद्ध-कुमारकाः (to see, women, elders, children) · ततः ते विस्मिताः सर्वे (then they, all amazed) कर्म दृष्ट्वा अतिमानुषम् (seeing the superhuman deed) दैवतानि अर्चयाञ्चक्रुः (worshiped the deities) प्रार्थितानि पुरा भयात् (prayed to formerly in fear)
+**Word-by-word:** तत्र (indecl. — there) · आजग्मुः (perfect 3 pl. of आ + √गम् — came) · उर्वकम् (printed उर्वकम्; corrupt — in thousands, uncertain reading) · ततः (indecl. — then) · ते (nom. pl. m. — they) · विस्मिताः (nom. pl. m. — astounded) · सर्वे (nom. pl. m. — all)
 
 **Imagery, sound & craft:** the dawn sight reverses the night — the terror that fled becomes a crowd that worships.
 **The human moment:** hair standing on end is the body's memory of the monster; worship is the mind's reply.
@@ -190,7 +190,7 @@ The citizens question the Brāhmaṇa (1.178.17–18); he credits a mantra-accom
 
 **What happens:** The citizens reckon whose turn it was for the tribute and question the Brāhmaṇa.
 
-**Word-by-word:** ततः प्रगणयामासुः (then they reckoned) कस्य वारः अद्य भोजने (whose turn today for the food) · ज्ञात्वा च आगम्य तम् विप्रम् (and learning, coming to that Brāhmaṇa) प्रच्छुः सर्वे एव ते (all of them questioned)
+**Word-by-word:** ततः (indecl. — then) · प्रगणयामासुः (perfect 3 pl. caus. of प्र + √गण् — reckoned up) · ज्ञात्वा (gerund of √ज्ञा — having learned) · च (indecl. — and) · आगम्य (gerund of आ + √गम् — having come to) · तम् (acc. sg. m. — him) · विप्रम् (acc. sg. m. of विप्र — the Brāhmaṇa)
 
 > एवं पृष्टः स बहुशो रक्षमाणश्च पाण्डवान्। उवाच नागरान्सर्वानिदं विप्र्षभस्तदा ॥ १८ ॥
 
@@ -198,7 +198,7 @@ The citizens question the Brāhmaṇa (1.178.17–18); he credits a mantra-accom
 
 **What happens:** The Brāhmaṇa, guarding the Pāṇḍavas' secret, speaks to all the citizens.
 
-**Word-by-word:** एवम् पृष्टः स बहुशः (questioned thus repeatedly) रक्षमाणः च पाण्डवान् (and guarding the Pāṇḍavas) · उवाच नागरान् सर्वान् (spoke to all the citizens) इदम् विप्रर्षभः तदा (this, that bull among Brāhmaṇas, then)
+**Word-by-word:** एवम् (indecl. — thus) · पृष्टः (nom. sg. m. — questioned) · सः (nom. sg. m. — he) · बहुशः (indecl. — many times) · उवाच (perfect 3 sg. of √वच् — spoke) · नागरान् (acc. pl. m. — the citizens) · सर्वान् (acc. pl. m. — all)
 
 > आज्ञापितं मामशने रुदन्तं सह बन्धुभिः। ददर्श ब्राह्मणः कश्चिन्मन्त्रसिद्धो महामनाः ॥ १९ ॥
 
@@ -206,7 +206,7 @@ The citizens question the Brāhmaṇa (1.178.17–18); he credits a mantra-accom
 
 **What happens:** The cover story begins: a mantra-accomplished Brāhmaṇa saw the weeping Brāhmaṇa.
 
-**Word-by-word:** आज्ञापितम् माम् अशने (commanded for the food-tribute, me) रुदन्तम् सह बन्धुभिः (weeping with kinsmen) · ददर्श ब्राह्मणः कश्चित् (a certain Brāhmaṇa saw) मन्त्रसिद्धः महामनाः (accomplished in mantras, great-souled)
+**Word-by-word:** आज्ञापितम् (nom. sg. n. — commanded) · माम् (acc. sg. of अस्मद् — me) · अशने (loc. sg. n. of अशन — for eating) · ददर्श (perfect 3 sg. of √दृश् — saw) · ब्राह्मणः (nom. sg. m. — a Brāhmaṇa) · कश्चित् (nom. sg. m. — a certain)
 
 > परिपृच्छ्य स मां पूर्वं परिक्केशं पुरस्य च। अब्रवीद्वाह्मणश्रेष्ठो विश्वास्य प्रहसन्निव ॥ २० ॥
 
@@ -214,7 +214,7 @@ The citizens question the Brāhmaṇa (1.178.17–18); he credits a mantra-accom
 
 **What happens:** The cover story continues: the Brāhmaṇa inquired, reassured, and spoke smilingly (the speech continues in 1.178.21–22).
 
-**Word-by-word:** परिपृच्छ्य स मां पूर्वम् (first inquiring of me) परिक्केशम् पुरस्य च (the affliction of the city too — as stored परिक्केशं) · अब्रवीत् ब्राह्मणश्रेष्ठः (that best of Brāhmaṇas said) विश्वास्य प्रहसन्निव (reassuring, as though smiling)
+**Word-by-word:** परिपृच्छ्य (gerund of परि + √पृच्छ् — having inquired) · सः (nom. sg. m. — he) · माम् (acc. sg. of अस्मद् — me) · पूर्वम् (indecl. — first) · अब्रवीत् (imperfect 3 sg. of आ + √ब्रू — spoke) · ब्राह्मणश्रेष्ठः (nom. sg. m. — best of Brāhmaṇas)
 
 **Imagery, sound & craft:** the cover story is a mirror of the truth — a Brāhmaṇa of mantras, smiling reassurance, a mission into Baka's forest — the epic lets the lie borrow the shape of the deed.
 **The human moment:** the Brāhmaṇa guards the Pāṇḍavas' secret even under repeated questioning; loyalty as silence.

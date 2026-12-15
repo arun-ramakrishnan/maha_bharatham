@@ -252,7 +252,7 @@ Vaiśampāyana said: thus having consecrated his beloved son in the kingdom, tha
 
 **What happens:** And a full thousand years thus-conducted was the king; a water-eater for thirty autumns he was, speech-and-mind restrained.
 
-**Word-by-word:** पूर्णम् (printed पूर्णं; acc. sg. n. — full) · वर्षसहस्रम् (acc. sg. n. — a thousand years: वर्ष year + सहस्र thousand) · च (indecl. — and) · एवंवृत्तिः (printed एवंवृत्तिरभून्नूपः; nom. sg. m. — thus-conducted: एवम् thus + वृत्ति conduct) · अभूत् (printed अभून्; imperf. 3 sg. of √भू — was) · नृपः (printed नूपः; nom. sg. m. — king) · अब्भक्षः (nom. sg. m. — water-eater: अप् water + भक्ष eater) · शरदः (printed शरदस्तिंशदासीन्; acc. pl. f. — autumns) · त्रिंशत् (printed तिंशद्; acc. — thirty) · आसीत् (printed आसीन्; imperf. 3 sg. of √अस् — was) · नियतवाङ्मनाः (printed नियतवाङ्गनाः; nom. sg. m. — of restrained speech and mind: नियत restrained + वाच् speech + मनस् mind)
+**Word-by-word:** पूर्णम् (printed पूर्णं; acc. sg. n. — full) · वर्षसहस्रम् (acc. sg. n. — a thousand years: वर्ष year + सहस्र thousand) · च (indecl. — and) · एवंवृत्तिः (printed एवंवृत्तिरभून्नूपः; nom. sg. m. — thus-conducted: एवम् thus + वृत्ति conduct) · अभूत् (printed अभून्; aor. 3 sg. of √भू — was) · नृपः (printed नूपः; nom. sg. m. — king) · अब्भक्षः (nom. sg. m. — water-eater: अप् water + भक्ष eater) · शरदः (printed शरदस्तिंशदासीन्; acc. pl. f. — autumns) · त्रिंशत् (printed तिंशद्; acc. — thirty) · आसीत् (printed आसीन्; imperf. 3 sg. of √अस् — was) · नियतवाङ्मनाः (printed नियतवाङ्गनाः; nom. sg. m. — of restrained speech and mind: नियत restrained + वाच् speech + मनस् mind)
 
 **Imagery, sound & craft:** Duration does the boasting: a thousand years, then thirty autumns — the calendar itself becomes the austerity's measure.
 

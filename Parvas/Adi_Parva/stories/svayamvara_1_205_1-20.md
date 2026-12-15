@@ -19,7 +19,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** 1.205.1 records Vaiśampāyana says in the assembly — “Waving their deerskins and water-pots, the foremost Brāhmaṇas …”
 
-**Word-by-word:** दुर्योधनो (Duryodhana) · दुर्विषहो (Durviṣaha) · दुर्मुखो (Durmukha) · दुष्रधर्षणः (uncertain) · विविंशतिर्विकर्णश्च (Viviṃśati and Vikarṇa) · सहो (Saha) · दुःशासनस्तथा (… + so / thus (partial compound))
+**Word-by-word:** दुर्योधनो (nom. sg. m. — Duryodhana) · दुर्विषहो (nom. sg. m. — Durviṣaha) · दुर्मुखो (nom. sg. m. — Durmukha) · दुष्रधर्षणः (printed दुष्रधर्षणः, read दुष्प्रधर्षणः; nom. sg. m. — Duṣpradharṣaṇa) · विविंशतिः (nom. sg. m. — Viviṃśati) · विकर्णः (nom. sg. m. — Vikarṇa) · च (indecl. — and) · सहो (nom. sg. m. — Saha) · दुःशासनः (nom. sg. m. — Duḥśāsana) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The picture at 1.205.1 is built from “Waving their deerskins and water-pots, the foremost Brāhmaṇas” — the weight falls on ‘waving’
 
@@ -35,7 +35,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** Here (1.205.2) The narrative continues: “Smiling lightly at the Brāhmaṇas speaking thus, Arjuna …”
 
-**Word-by-word:** युयुत्सुर्वायुवेगश्च (Yuyutsu and Vāyuvega) · भीमवेगरवस्तथा (Bhīma + … + so / thus (partial compound)) · उग्रायुधो (Ugrāyudha) · बलाकी (Balākī) · च (and) · करकायुर्विरोचनः (Karakāyu and Virocana)
+**Word-by-word:** युयुत्सुः (nom. sg. m. — Yuyutsu) · वायुवेगः (nom. sg. m. — Vāyuvega) · च (indecl. — and) · भीमवेगरवः (nom. sg. m. — Bhīmavegarava) · तथा (indecl. — likewise) · उग्रायुधो (nom. sg. m. — Ugrāyudha) · बलाकी (nom. sg. m. — Balākī) · च (indecl. — and) · करकायुः (nom. sg. m. — Karakāyu) · विरोचनः (nom. sg. m. — Virocana)
 
 **Imagery, sound & craft:** The line “Smiling lightly at the Brāhmaṇas speaking thus, Arjuna” gives 1.205.2 its picture — the weight falls on ‘smiling’
 
@@ -51,7 +51,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** At 1.205.3 the narrative presses on The narrative: “Scattering them with hundreds of straight-flying arrows, I …”
 
-**Word-by-word:** कुण्डकश्चित्रसेनश्च (Kuṇḍaka and Citrasena) · सुवर्चाः (Suvarcas) · कनकध्वजः (Kanakadhvaja) · नन्दको (Nandaka) · बाहुशाली (arm + … (partial compound)) · च (and) · तुहुण्डो (Tuhuṇḍa) · विकटस्तथा (apart / very + … + so / thus (partial compound))
+**Word-by-word:** कुण्डकः (nom. sg. m. — Kuṇḍaka) · चित्रसेनः (nom. sg. m. — Citrasena) · च (indecl. — and) · सुवर्चाः (nom. sg. m. — Suvarcas) · कनकध्वजः (nom. sg. m. — Kanakadhvaja) · नन्दको (nom. sg. m. — Nandaka) · बाहुशाली (nom. sg. m. — Bāhuśālī) · च (indecl. — and) · तुहुण्डो (nom. sg. m. — Tuhuṇḍa) · विकटः (nom. sg. m. — Vikaṭa) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The verse paints “Scattering them with hundreds of straight-flying arrows, I” (1.205.3) — the weight falls on ‘scattering’
 
@@ -67,7 +67,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The narrative takes the scene at 1.205.4: “So saying, the mighty hero bent that bow …”
 
-**Word-by-word:** एते (these) · चान्ये (and others) · च (and) · बहवो (many) · धार्तराष्ट्रा (the sons of Dhṛtarāṣṭra) · महाबलाः (great + strength (nom./acc. pl.)) · कर्णेन (Karṇa (instr. sg.)) · सहिता (accompanied) · वीरास्त्वदर्थं (the heroes for your sake) · समुपागताः (together + … + come (partial compound))
+**Word-by-word:** एते (nom. pl. m. — these) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · च (indecl. — and) · बहवो (printed बहवो, read बहवः; nom. pl. m. — many) · धार्तराष्ट्रा (printed धार्तराष्ट्रा, read धार्तराष्ट्राः; nom. pl. m. — the sons of Dhṛtarāṣṭra) · महाबलाः (nom. pl. m. — mighty) · कर्णेन (instr. sg. m. — Karṇa (instr. sg.)) · सहिता (printed सहिता, read सहिताः; nom. pl. m. — accompanied) · वीराः (nom. pl. m. — heroes) · त्वदर्थम् (acc. sg. n. — for your sake) · समुपागताः (pp. nom. pl. m. of √गम् — come together)
 
 **Imagery, sound & craft:** Sound and sight meet in “So saying, the mighty hero bent that bow” (1.205.4): the weight falls on ‘mighty’
 
@@ -83,7 +83,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The narrative takes the scene at 1.205.5: “Then, seeing the battle-maddened Kṣatriyas headed by Karṇa …”
 
-**Word-by-word:** असङ्कजाता (uncertain) · महात्मानः (great souls) · पार्थिवाः (earth-lord / king (nom./acc. pl.)) · क्षत्रियर्षभाः (kṣatriya + … (partial compound) + alas (nom. sg.)) · शकुनिः (Śakuni) · सौबलश्चैव (he / that (nom. sg.) + … + and indeed (partial compound)) · वृषकोऽथ (and Vṛṣaka) · बृहद्धलः (Bṛhaddhala)
+**Word-by-word:** असङ्कजाता (printed असङ्कजाता, read असङ्कजाताः; nom. pl. m. — fearless) · महात्मानः (nom. pl. m. — great-souled) · पार्थिवाः (nom. pl. m. — kings) · क्षत्रियर्षभाः (nom. pl. m. — bulls among Kṣatriyas) · शकुनिः (nom. sg. m. — Śakuni) · सौबलः (nom. sg. m. — son of Subala) · च (indecl. — and) · एव (indecl. — also) · वृषकः (nom. sg. m. — Vṛṣaka) · अथ (indecl. — and) · बृहद्धलः (nom. sg. m. — Bṛhaddhala)
 
 **Imagery, sound & craft:** The picture at 1.205.5 is built from “Then, seeing the battle-maddened Kṣatriyas headed by Karṇa” — the weight falls on ‘seeing’
 
@@ -99,7 +99,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** What happens at 1.205.6 is The narrative's move: “Those kings eager for battle uttered harsh words …”
 
-**Word-by-word:** ऊचुश्च (and said) · वाचः (or + and (nom. sg.)) · परुषास्ते (uncertain) · राजानो (king + not / nor) · युयुत्सवः (uncertain) · आहवे (uncertain) · हि (for / indeed) · द्विजस्यापि (twice-born + … (partial compound)) · वधो (uncertain) · दृष्टो (uncertain) · युयुत्सतः (… + therefore (partial compound))
+**Word-by-word:** ऊचुः (perfect 3 pl. of √वच् — said) · च (indecl. — and) · वाचः (acc. pl. f. — words) · परुषाः (acc. pl. f. — harsh) · ते (nom. pl. m. — those) · राजानो (read राजानः; nom. pl. m. — kings) · युयुत्सवः (nom. pl. m. — eager for battle) · आहवे (loc. sg. m. — in combat) · हि (indecl. — for / indeed) · द्विजस्य (gen. sg. m. — of a Brāhmaṇa) · अपि (indecl. — even) · वधो (printed वधो, read वधः; nom. sg. m. — slaying) · दृष्टो (printed दृष्टो, read दृष्टः; pp. nom. sg. m. of √दृश् — sanctioned) · युयुत्सतः (pres. part. gen. sg. m. of √युध् — eager to fight)
 
 **Imagery, sound & craft:** The line “Those kings eager for battle uttered harsh words” gives 1.205.6 its picture — the weight falls on ‘battle’
 
@@ -115,7 +115,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The narrative takes the scene at 1.205.7: “n thus, the monarchs suddenly charged the Brāhmaṇas …”
 
-**Word-by-word:** इत्येवमुक्त्वा (… + having said this (partial compound)) · राजानः (kings) · सहसा (with + she / that) · दुद्रवर्द्धिजान् (uncertain) · ततः (then / from that) · कर्णों (Karṇa (acc. sg.)) · महातेजा (great + … (partial compound)) · जिष्णुं (uncertain) · प्रति (toward / each) · ययौ (went) · रणे (in battle)
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · राजानः (nom. pl. m. — kings) · सहसा (instr. sg. n. — suddenly) · दुद्रवुः (printed दुद्रवर्, read दुद्रवुः; perfect 3 pl. of √द्रु — charged) · द्विजान् (printed द्धिजान्, read द्विजान्; acc. pl. m. — the Brāhmaṇas) · ततः (indecl. — then / from that) · कर्णों (printed कर्णों, read कर्णः; nom. sg. m. — Karṇa) · महातेजा (printed महातेजा, read महातेजाः; nom. sg. m. — greatly effulgent) · जिष्णुं (acc. sg. m. — Jiṣṇu) · प्रति (indecl. — toward) · ययौ (perfect 3 sg. of √या — went) · रणे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** Sound and sight meet in “n thus, the monarchs suddenly charged the Brāhmaṇas” (1.205.7): the weight falls on ‘monarchs’
 
@@ -131,7 +131,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The narrative takes the scene at 1.205.8: “Eager for combat, like a tusker charging a …”
 
-**Word-by-word:** युद्धार्थी (uncertain) · वासिताहेतोर्गजः (uncertain) · प्रतिगजं (back / toward + elephant (acc. sg.)) · यथा (as) · भीमसेनं (Bhīmasena (acc. sg.)) · ययौ (went) · शल्यो (Śalya) · मद्राणामीश्वरो (uncertain) · बली (strength (nom. sg. f.))
+**Word-by-word:** युद्धार्थी (nom. sg. m. — eager for combat) · वासिताहेतोः (gen. sg. m. — for the sake of a female elephant in rut) · गजः (nom. sg. m. — elephant) · प्रतिगजं (acc. sg. m. — rival elephant) · यथा (indecl. — as) · भीमसेनं (acc. sg. m. — Bhīmasena (acc. sg.)) · ययौ (perfect 3 sg. of √या — went) · शल्यो (nom. sg. m. — Śalya) · मद्राणामीश्वरो (printed मद्राणामीश्वरो, read मद्राणामीश्वरः; nom. sg. m. — lord of the Madras) · बली (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** The picture at 1.205.8 is built from “Eager for combat, like a tusker charging a” — the weight falls on ‘combat’
 
@@ -147,7 +147,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** 1.205.9 records The narrative continues in the assembly — “Duryodhana and all the rest, encountering the Brāhmaṇas …”
 
-**Word-by-word:** दुर्योधनादयः (uncertain) · सर्वें (all (acc. sg.)) · ब्राह्मणैः (Brahmin (instr. pl.)) · सह (with) · संगताः (together + gone (nom./acc. pl.)) · मृदुपूर्वमयत्नेन (uncertain) · प्रत्युध्यंस्तदाऽऽहवे (uncertain)
+**Word-by-word:** दुर्योधनादयः (nom. pl. m. — Duryodhana and the rest) · सर्वें (printed सर्वें, read सर्वे; nom. pl. m. — all) · ब्राह्मणैः (instr. pl. m. — Brahmin (instr. pl.)) · सह (indecl. — with) · संगताः (pp. nom. pl. m. of √गम् — encountering) · मृदुपूर्वम् (indecl. — gently) · अयत्नेन (instr. sg. m. — without exertion) · प्रत्युध्यन् (imperf. 3 pl. of √युध् — fought back) · तदा (indecl. — then) · आहवे (loc. sg. m. — in the fray)
 
 **Imagery, sound & craft:** The picture at 1.205.9 is built from “Duryodhana and all the rest, encountering the Brāhmaṇas” — the weight falls on ‘duryodhana’
 
@@ -163,7 +163,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** 1.205.10 records The narrative continues in the assembly — “Then the glorious Arjuna, drawing his mighty bow …”
 
-**Word-by-word:** ततोऽर्जुनः (then + … (partial compound) + our / us) · प्रत्यविध्यदापतन्तं (uncertain) · शितैः (uncertain) · शरैः (with arrows) · कर्णं (Karṇa (acc. sg.)) · वैकर्तनं (Karṇa (son of the sun)) · श्रीमान्विकृष्य (uncertain) · बलवद्धनुः (strength + … (partial compound) + now / indeed (nom. sg.))
+**Word-by-word:** ततः (indecl. — then) · अर्जुनः (nom. sg. m. — Arjuna) · प्रत्यविध्यत् (imperf. 3 sg. of √व्यध् — pierced) · आपतन्तम् (pres. part. acc. sg. m. of √पत् — charging) · शितैः (instr. pl. m. — sharp) · शरैः (instr. pl. m. — arrows) · कर्णं (acc. sg. m. — Karṇa (acc. sg.)) · वैकर्तनं (acc. sg. m. — Karṇa, son of the sun) · श्रीमान् (nom. sg. m. — glorious) · विकृष्य (gerund of √कृष् — having drawn) · बलवत् (acc. sg. n. — mighty) · धनुः (acc. sg. n. — bow)
 
 **Imagery, sound & craft:** 1.205.10 turns on the figure “Then the glorious Arjuna, drawing his mighty bow”; the weight falls on ‘glorious’
 
@@ -179,7 +179,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** At 1.205.11 the scene moves when The narrative continues in the assembly: “Staggered by the force of those sharp, fiercely …”
 
-**Word-by-word:** तेषां (of them) · शराणां (uncertain) · वेगेन (uncertain) · शितानां (uncertain) · तिग्मतेजसाम् (uncertain) · विमुह्यमानो (uncertain) · राधेयो (uncertain) · यत्नात्तमनुधावति (uncertain)
+**Word-by-word:** तेषां (gen. pl. m. — of them) · शराणां (gen. pl. m. — of the arrows) · वेगेन (instr. sg. m. — by the force) · शितानां (gen. pl. m. — sharp) · तिग्मतेजसाम् (gen. pl. m. — fiercely radiant) · विमुह्यमानो (pres. part. nom. sg. m. of √मुह् — staggered) · राधेयो (printed राधेयो, read राधेयः; nom. sg. m. — Rādheya (Karṇa)) · यत्नात् (abl. sg. m. — with effort) · तम् (acc. sg. m. — him) · अनुधावति (pres. 3 sg. of √धाव् — pursues)
 
 **Imagery, sound & craft:** Sound and sight meet in “Staggered by the force of those sharp, fiercely” (1.205.11): the weight falls on ‘staggered’
 
@@ -195,7 +195,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The verse (1.205.12) gives The narrative the floor: “Both of them, beyond description in lightness of …”
 
-**Word-by-word:** तावुभावप्यनिर्देश्यौ (uncertain) · लाघवाञ्चयतां (uncertain) · वरौं (the two best (acc. sg.)) · अयुध्येतां (uncertain) · सुसंस्थ्धावन्योन्यविजिगीषिणौ (uncertain)
+**Word-by-word:** तौ (nom. du. m. — those two) · उभौ (nom. du. m. — both) · अपि (indecl. — also) · अनिर्देश्यौ (nom. du. m. — beyond description) · लाघवाञ्चयतां (gen. pl. m. — of victors in lightness) · वरौं (printed वरौं, read वरौ; nom. du. m. — the two foremost) · अयुध्येतां (printed अयुध्येतां, read अयुध्येताम्; imperf. 3 du. of √युध् — fought) · सुसंस्थ्धावन्योन्यविजिगीषिणौ (nom./acc. du. m. — each eager to conquer the other)
 
 **Imagery, sound & craft:** Imagery in 1.205.12: “Both of them, beyond description in lightness of” — the weight falls on ‘beyond’
 
@@ -211,7 +211,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The action at 1.205.13: The narrative continues in the assembly, saying “See my counter-stroke! See the strength of my …”
 
-**Word-by-word:** कृते (done / for) · प्रतिकृतं (back / toward + done) · पश्य (see!) · पश्य (see!) · बाहुबलं (arm + strength) · च (and) · मे (my / to me) · इति (thus) · शूरार्थवचनैरभाषेतां (uncertain) · परस्परम् (supreme / other (nom. sg.) + supreme)
+**Word-by-word:** कृते (pp. loc. sg. n. of √कृ — done) · प्रतिकृतं (pp. acc. sg. n. of √कृ — counter-stroke) · पश्य (imper. 2 sg. of √दृश् — see!) · पश्य (imper. 2 sg. of √पश् — see!) · बाहुबलं (acc. sg. n. — strength of my arms) · च (indecl. — and) · मे (gen. sg. — my / to me) · इति (indecl. — thus) · शूरार्थवचनैः (instr. pl. n. — with heroic challenges) · अभाषेतां (printed अभाषेतां, read अभाषेताम्; imperf. 3 du. of √भाष् — taunted) · परस्परम् (indecl. — one another)
 
 **Imagery, sound & craft:** At 1.205.13 the image is “See my counter-stroke! See the strength of my” — the weight falls on ‘counter’
 
@@ -227,7 +227,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** At 1.205.14 the scene moves when The narrative continues in the assembly: “Recognizing the unrivaled prowess of Arjuna’s arms on …”
 
-**Word-by-word:** ततोऽर्जुनस्य (then + … (partial compound) + who / which) · भुजयोर्वीर्यमप्रतिमं (… + this (m. acc.) (partial compound)) · भुवि (on the earth) · ज्ञात्वा (having known) · वैकर्तनः (the son of the sun (Karṇa)) · कर्णः (Karṇa) · संखब्धः (uncertain) · समयोधयत् (uncertain)
+**Word-by-word:** ततः (indecl. — then) · अर्जुनस्य (gen. sg. m. — of Arjuna) · भुजयोः (gen. du. m. — of the arms) · वीर्यम् (acc. sg. n. — prowess) · अप्रतिमम् (acc. sg. n. — unrivaled) · भुवि (loc. sg. f. — on the earth) · ज्ञात्वा (gerund of √ज्ञा — having known) · वैकर्तनः (nom. sg. m. — the son of the sun (Karṇa)) · कर्णः (nom. sg. m. — Karṇa) · संखब्धः (printed संखब्धः, read संरब्धः; pp. nom. sg. m. of √रभ् — with redoubled fury) · समयोधयत् (imperf. 3 sg. of √युध् — fought on)
 
 **Imagery, sound & craft:** Sound and sight meet in “Recognizing the unrivaled prowess of Arjuna’s arms on” (1.205.14): the weight falls on ‘recognizing’
 
@@ -243,7 +243,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The action at 1.205.15: The narrative continues in the assembly, saying “Countering those swift arrows loosed by Arjuna, he …”
 
-**Word-by-word:** अर्जुनेन (Arjuna (instr. sg.)) · प्रयुक्तांस्तान्बाणान्वेगवतस्तदा (… + then (partial compound)) · प्रतिहत्य (toward / each + … (partial compound) + who / which) · ननादोच्चैः (uncertain) · सैन्यानि (he / that + … + which (n. pl.) (partial compound)) · तदपूजयन् (uncertain)
+**Word-by-word:** अर्जुनेन (instr. sg. m. — Arjuna (instr. sg.)) · प्रयुक्तान् (pp. acc. pl. m. of √युज् — loosed) · तान् (acc. pl. m. — those) · बाणान् (acc. pl. m. — arrows) · वेगवतः (acc. pl. m. — swift) · तदा (indecl. — then) · प्रतिहत्य (gerund of √हन् — having struck back) · ननाद (perfect 3 sg. of √नद् — roared) · उच्चैः (indecl. — aloud) · सैन्यानि (nom. pl. n. — armies) · तत् (acc. sg. n. — that) · अपूजयन् (imperf. 3 pl. of √पूज् — applauded)
 
 **Imagery, sound & craft:** 1.205.15 makes “Countering those swift arrows loosed by Arjuna, he” the visual centre, the weight falls on ‘countering’
 
@@ -259,7 +259,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** Karṇa takes the scene at 1.205.16: “I am pleased, O foremost of Brāhmaṇas, with …”
 
-**Word-by-word:** तुष्यामि (uncertain) · ते (they / your) · विप्रमुख्य (sage / Brahmin + … (partial compound) + who / which) · भुजवीर्यस्य (… + of this (partial compound)) · संयुगे (in battle) · अविषादस्य (not / un- + … + of this (partial compound)) · चैवास्य (and (loc. sg.) + or (nom. sg.) + who / which) · शस्राख्विजयस्य ( (nom. sg.) + … + of this (partial compound)) · च (and)
+**Word-by-word:** तुष्यामि (pres. 1 sg. of √तुष् — I am pleased) · ते (gen. sg. — your) · विप्रमुख्य (voc. sg. m. — O foremost of Brāhmaṇas) · भुजवीर्यस्य (gen. sg. n. — of the prowess of your arms) · संयुगे (loc. sg. m. — in battle) · अविषादस्य (gen. sg. m. — of freedom from despondency) · च (indecl. — and) · एव (indecl. — also) · अस्य (gen. sg. m. — of this) · शस्राख्विजयस्य (printed शस्राख्विजयस्य, read शस्त्रास्त्रविजयस्य; gen. sg. m. — of mastery of weapons and missiles) · च (indecl. — and)
 
 **Imagery, sound & craft:** Imagery in 1.205.16: “I am pleased, O foremost of Brāhmaṇas, with” — the weight falls on ‘pleased’
 
@@ -275,7 +275,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** Here (1.205.17) The narrative continues: “Are you the Science of Archery incarnate, or …”
 
-**Word-by-word:** किं (what? / why?) · त्वं (you) · साक्षाद्धनुर्वेदो (uncertain) · रामो (Rāma) · वा (or) · विप्रसत्तम (sage / Brahmin + … (partial compound)) · अथ (now / then) · साक्षाद्द्धरिहयः (uncertain) · साक्षाद्धा (uncertain) · विष्णुरच्युतः (Viṣṇu + … (partial compound))
+**Word-by-word:** किं (indecl. — are?) · त्वं (nom. sg. — you) · साक्षात् (indecl. — incarnate) · धनुर्वेदः (printed धनुर्वेदो, read धनुर्वेदः; nom. sg. m. — the Science of Archery) · रामो (nom. sg. m. — Rāma) · वा (indecl. — or) · विप्रसत्तम (voc. sg. m. — O best of Brāhmaṇas) · अथ (indecl. — or) · साक्षात् (indecl. — in person) · हरिहयः (printed द्धरिहयः, read हरिहयः; nom. sg. m. — Harihaya) · साक्षात् (indecl. — in person) · वा (indecl. — or) · विष्णुः (nom. sg. m. — Viṣṇu) · अच्युतः (nom. sg. m. — Acyuta)
 
 **Imagery, sound & craft:** Sound and sight meet in “Are you the Science of Archery incarnate, or” (1.205.17): the weight falls on ‘science’
 
@@ -291,7 +291,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The narrative takes the scene at 1.205.18: “Relying on your arm-strength to conceal your true …”
 
-**Word-by-word:** आत्मप्रच्छादनार्थ (self + … (partial compound) + indeed) · वै (indeed) · बाहुवीर्यमुपाश्रितः (arm + valor + … (partial compound)) · विप्ररूपं (apart / very + forth / very + form (acc. sg.)) · विधायेदं (uncertain) · मन्ये (I think) · मां (me) · प्रतियुध्यसे (toward / each + … (partial compound))
+**Word-by-word:** आत्मप्रच्छादनार्थ (printed आत्मप्रच्छादनार्थ, read आत्मप्रच्छादनार्थम्; acc. sg. n. — for concealing yourself) · वै (indecl. — indeed) · बाहुवीर्यम् (acc. sg. n. — arm-strength) · उपाश्रितः (pp. nom. sg. m. of √श्रि — relying on) · विप्ररूपं (acc. sg. n. — Brāhmaṇa disguise) · विधाय (gerund of √धा — having assumed) · इदं (acc. sg. n. — this) · मन्ये (pres. 1 sg. of √मन् — I think) · मां (acc. sg. — me) · प्रतियुध्यसे (pres. 2 sg. of √युध् — fight against)
 
 **Imagery, sound & craft:** The verse paints “Relying on your arm-strength to conceal your true” (1.205.18) — the weight falls on ‘relying’
 
@@ -307,7 +307,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** The narrative takes the scene at 1.205.19: “For no man other than Śacī’s lord himself …”
 
-**Word-by-word:** न (not) · हि (for / indeed) · मामाहवे (uncertain) · क्रुद्धमन्यः (uncertain) · साक्षाच्छचीपतेः (uncertain) · पुमान्योधयितुं (uncertain) · शक्तः (able) · पाण्डवाद्धा (from the Pāṇḍava) · किरीटिनः (the diadem-wearer (Arjuna))
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for / indeed) · माम् (acc. sg. — me) · आहवे (loc. sg. m. — in battle) · क्रुद्धम् (acc. sg. m. — enraged) · अन्यः (nom. sg. m. — other) · साक्षात् (indecl. — in person) · शचीपतेः (gen. sg. m. — of Śacī’s lord) · पुमान् (nom. sg. m. — man) · योधयितुं (printed योधयितुं, read योधयितुम्; infinitive of √युध् — to fight) · शक्तः (nom. sg. m. — able) · पाण्डवात् (abl. sg. m. — than the Pāṇḍava) · वा (indecl. — or) · किरीटिनः (abl. sg. m. — than the diadem-wearer (Arjuna))
 
 **Imagery, sound & craft:** At 1.205.19 the image is “For no man other than Śacī’s lord himself” — the weight falls on ‘diadem’
 
@@ -323,7 +323,7 @@ Opening at 1.205.1 with “Waving their deerskins and water-pots, the”, the ra
 
 **What happens:** 1.205.20 records The narrative continues in the assembly — “Yet all the Pāṇḍavas, including Arjuna, were burned …”
 
-**Word-by-word:** दग्धा (uncertain) · जतुगृहे (… + in the house (partial compound)) · सर्वे (all) · पाण्डवाः (the Pāṇḍavas) · सार्जुनास्तदा (she / that + … + then (partial compound)) · विनार्जुनं (without + … (partial compound)) · वा (or) · समरे (in battle) · मां (me) · निहन्तुमशक्रुवन् (uncertain)
+**Word-by-word:** दग्धा (printed दग्धा, read दग्धाः; pp. nom. pl. m. of √दह् — burned) · जतुगृहे (loc. sg. n. — in the lacquer house) · सर्वे (nom. pl. m. — all) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · सार्जुनाः (nom. pl. m. — including Arjuna) · तदा (indecl. — then) · विना (indecl. — without) · अर्जुनं (acc. sg. m. — Arjuna) · वा (indecl. — or) · समरे (loc. sg. m. — in battle) · मां (acc. sg. — me) · निहन्तुं (printed निहन्तुं, read निहन्तुम्; infinitive of √हन् — to slay) · अशक्रुवन् (printed अशक्रुवन्, read अशक्नुवन्; imperf. 3 pl. of √शक् — were unable)
 
 **Imagery, sound & craft:** 1.205.20 makes “Yet all the Pāṇḍavas, including Arjuna, were burned” the visual centre, the weight falls on ‘pāṇḍavas’
 

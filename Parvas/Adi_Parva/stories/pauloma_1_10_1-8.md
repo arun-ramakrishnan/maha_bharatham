@@ -91,7 +91,7 @@ Ruru states the case against the serpent in his own words: his wife, dear as his
 
 **What happens:** On hearing this, Ruru doesn't kill the snake, because he realizes it is a sage frightened of him.
 
-**Word-by-word:** इति (indecl. — thus) · श्रुत्वा (gerund of √श्रु — having heard) · वचः (acc. sg. n. — word) · तस्य (gen. sg. m. of तद् — his) · डुण्डुभस्य (gen. sg. m. — of the ḍuṇḍubha) · रुरुः (nom. sg. m. — Ruru) · तदा (indecl. — then) · न (indecl. — not) · अवधीत् (imperfect 3 sg. of √हन् — struck down) · भयसंविग्नम् (printed भयसंविग्रम्; acc. sg. m. pp. सम् + वि + √गम् — terrified) · ऋषिम् (acc. sg. m. — the sage) · मत्वा (printed मत्त्वाऽथ; gerund of √मन् — having thought) · अथ (indecl. — then) · डुण्डुभम् (acc. sg. m. — the ḍuṇḍubha)
+**Word-by-word:** इति (indecl. — thus) · श्रुत्वा (gerund of √श्रु — having heard) · वचः (acc. sg. n. — word) · तस्य (gen. sg. m. of तद् — his) · डुण्डुभस्य (gen. sg. m. — of the ḍuṇḍubha) · रुरुः (nom. sg. m. — Ruru) · तदा (indecl. — then) · न (indecl. — not) · अवधीत् (aorist 3 sg. of √हन् — struck down) · भयसंविग्नम् (printed भयसंविग्रम्; acc. sg. m. pp. सम् + वि + √गम् — terrified) · ऋषिम् (acc. sg. m. — the sage) · मत्वा (printed मत्त्वाऽथ; gerund of √मन् — having thought) · अथ (indecl. — then) · डुण्डुभम् (acc. sg. m. — the ḍuṇḍubha)
 
 **Imagery, sound & craft:** The verse is plotted as a reversal from 1.9.28: there, *jighāṃsuḥ kupitaḥ* raised the staff; here, *na avadhīt* lowers it. The cause is a change of *seeing* — *matvā*, "having taken him for" — not a change of rule.
 

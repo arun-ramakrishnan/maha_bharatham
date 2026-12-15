@@ -19,7 +19,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** What happens at 1.259.1: “O Kauravya, Mandapāla too kept worrying about his little” — the narration presents Mandapāla amid “O Kauravya, Mandapāla too kept worrying about his little sons; even though he had spoken …”.
 
-**Word-by-word:** मन्दपालोऽपि (Mandapāla too) · कौरव्य (O descendant of Kuru) · चिन्तयामास (thought) · पुत्रकान् (f. = next (acc. sg. (sandhi))) · उक्त्वाऽपि (uncertain) · च (and) · स (he / that) · तिग्मांशुं (uncertain) · नैव (not at all) · शर्माधिगच्छति (uncertain)
+**Word-by-word:** मन्दपालः (printed मन्दपालो, read मन्दपालः; nom. sg. m. — Mandapāla) · अपि (indecl. — too) · कौरव्य (voc. sg. m. — O Kauravya) · चिन्तयामास (perfect 3 sg. of √चिन्त् — thought) · पुत्रकान् (acc. pl. m. — little sons) · उक्त्वा (gerund of √वच् — having said) · अपि (indecl. — too) · च (indecl. — and) · सः (printed स, read सः; nom. sg. m. of तद् — he) · तिग्मांशुम् (acc. sg. m. — fierce-rayed Agni) · न (indecl. — not) · एव (indecl. — at all) · शर्म (acc. sg. n. — peace) · अधिगच्छति (pres. 3 sg. of adhi + √गम् — obtains)
 
 **Imagery, sound & craft:** 1.259.1 works mainly through speech and report: “even though he had spoken to the fierce-rayed” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -35,7 +35,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** Narration carries 1.259.2: Lapitā — “thus to Lapitā: “O Lapitā, how indeed can my” — with the circumstance “Tormented for the sake of his sons, he spoke thus to Lapitā: “O Lapitā, how …” setting the stage.
 
-**Word-by-word:** स (he / that) · तप्यमानः (uncertain) · पुत्रार्थे (uncertain) · लपितामिदमब्रवीत् (Lapitā (acc. sg. f.) + this + said) · कथं (how?) · नु (now / indeed) · शक्ताः (power (pl.)) · शरणे (n. falling asunder (loc. sg.)) · लपिते (Lapitā (loc. sg.)) · मम (my) · पुत्रकाः (m. a little son (pl.))
+**Word-by-word:** सः (printed स, read सः; nom. sg. m. of तद् — he) · तप्यमानः (pres. pass. part. nom. sg. m. of √तप् — tormented) · पुत्रार्थे (loc. sg. m. — for the sake of his sons) · लपिताम् (acc. sg. f. — Lapitā) · इदम् (acc. sg. n. of इदम् — this) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · कथम् (indecl. — how) · नु (indecl. — indeed) · शक्ताः (nom. pl. m. — able) · शरणे (loc. sg. n. — to safety) · लपिते (voc. sg. f. — O Lapitā) · मम (gen. sg. of अस्मद् — my) · पुत्रकाः (voc. pl. m. — O sons)
 
 **Imagery, sound & craft:** The image-field of 1.259.2 is verbal: “O Lapitā, how indeed can my little sons” summons the scene by statement, not by figure.
 
@@ -51,7 +51,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** At 1.259.3 the telling itself moves: “As the fire grows ever fiercer and the wind”; what has happened is “As the fire grows ever fiercer and the wind blows swiftly, my sons will be …”.
 
-**Word-by-word:** वर्धमाने (increasing (loc. sg.)) · हुतवहे (uncertain) · वाते (the sun (loc. sg.)) · चाशु (and + not / un- + eating (loc. sg.)) · प्रवायति (forth / very + a thread (3sg pres.)) · असमर्था (not / un- + together + purpose / wealth (f. nom. / instr. sg.)) · विमोक्षाय (m. the being loosened or undone (to (dat.))) · भविष्यन्ति (they will be) · ममात्मजाः (uncertain)
+**Word-by-word:** वर्धमाने (pres. part. loc. sg. m. of √वृध् — growing) · हुतवहे (loc. sg. m. — in the oblation-bearer) · वाते (loc. sg. m. — wind) · च (indecl. — and) · आशु (indecl. — swiftly) · प्रवायति (pres. 3 sg. of pra + √वा — blows forth) · असमर्थाः (printed असमर्था, read असमर्थाः; nom. pl. m. — unable) · विमोक्षाय (dat. sg. m. — for escape) · भविष्यन्ति (fut. 3 pl. of √भू — will be) · मम (gen. sg. of अस्मद् — my) · आत्मजाः (nom. pl. m. — sons)
 
 **Imagery, sound & craft:** 1.259.3 paints with “As the fire grows ever fiercer and the”; the fire there is the verse's visual anchor.
 
@@ -67,7 +67,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** 1.259.4 is narrated action rather than speech: “How, indeed, will their poor distressed mother fare, unable”, unfolding as “How, indeed, will their poor distressed mother fare, unable to save them, overwhelmed with grief …”.
 
-**Word-by-word:** कथं (how?) · त्वशक्ता (uncertain) · त्राणाय (uncertain) · माता (mother) · तेषां (of them) · तपस्विनी (f. a female devotee) · भविष्यति (it will be) · हि (for / indeed) · शोकार्ता (uncertain) · पुत्रत्राणमपश्यती (uncertain)
+**Word-by-word:** कथम् (indecl. — how) · तु (indecl. — indeed) · अशक्ता (nom. sg. f. — unable) · त्राणाय (dat. sg. n. — for protection) · माता (nom. sg. f. — mother) · तेषाम् (gen. pl. m. of तद् — of them) · तपस्विनी (nom. sg. f. — ascetic woman) · भविष्यति (fut. 3 sg. of √भू — will be) · हि (indecl. — indeed) · शोकार्ता (nom. sg. f. — afflicted with grief) · पुत्रत्राणम् (acc. sg. n. — rescue of her sons) · अपश्यती (pres. part. nom. sg. f. of apa + √दृश् — not seeing)
 
 **Imagery, sound & craft:** 1.259.4 offers no elaborate figure; “How, indeed, will their poor distressed mother fare” is plainly pictured, and the plainness is the effect.
 
@@ -83,7 +83,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** What happens at 1.259.5: “How must she be rushing about, crying out and” — the narration presents the narration amid “How must she be rushing about, crying out and grieving in manifold ways over my …”.
 
-**Word-by-word:** कथमुङ्डीयनेऽशक्तान्पतने (uncertain) · च (and) · ममात्मजान् (uncertain) · सन्तप्यमाना (uncertain) · बहुधा (in many ways) · वाशमाना (f. a species of plant (acc. sg.) + mouth (f. nom. / instr. sg.)) · प्रधावती (uncertain)
+**Word-by-word:** कथम् (indecl. — how) · उड्डीयने (printed उङ्डीयने, read उड्डीयने; loc. sg. n. — in flying upward) · अशक्तान् (acc. pl. m. — unable) · पतने (loc. sg. n. — in fluttering) · च (indecl. — and) · मम (gen. sg. of अस्मद् — my) · आत्मजान् (acc. pl. m. — sons) · सन्तप्यमाना (pres. pass. part. nom. sg. f. of sam + √तप् — grieving) · बहुधा (indecl. — manifoldly) · वाशमाना (pres. part. nom. sg. f. of √वाश् — crying out) · प्रधावती (pres. part. nom. sg. f. of pra + √धाव् — rushing about)
 
 **Imagery, sound & craft:** 1.259.5 works mainly through speech and report: “How must she be rushing about, crying out” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -99,7 +99,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** The verse (1.259.6) shows Jaritāri in action — “How is my son Jaritāri? How is Sārisṛkka? How” — in the circumstance “How is my son Jaritāri? How is Sārisṛkka? How are Stambamitra and Droṇa, and how …”.
 
-**Word-by-word:** जरितारिः (Jaritāri) · कथं (how?) · पुत्रः (the son) · सारिसृक्ः (uncertain) · कथं (how?) · च (and) · मे (my / to me) · स्तम्बमित्रः (a sheaf of corn + N. of an Āditya (m. nom. sg.)) · कथं (how?) · द्रोणः (Droṇa) · कथं (how?) · सा (she / that) · च (and) · तपस्विनी (f. a female devotee)
+**Word-by-word:** जरितारिः (nom. sg. m. — Jaritāri) · कथम् (indecl. — how) · पुत्रः (nom. sg. m. — son) · सारिसृक्कः (printed सारिसृक्ः, read सारिसृक्कः; nom. sg. m. — Sārisṛkka) · कथम् (indecl. — how) · च (indecl. — and) · मे (gen. sg. of अस्मद् — my) · स्तम्बमित्रः (nom. sg. m. — Stambamitra) · कथम् (indecl. — how) · द्रोणः (nom. sg. m. — Droṇa) · कथम् (indecl. — how) · सा (nom. sg. f. of तद् — that) · च (indecl. — and) · तपस्विनी (nom. sg. f. — ascetic woman)
 
 **Imagery, sound & craft:** At 1.259.6 the craft lies in arrangement — “How is my son Jaritāri? How is Sārisṛkka?” set against “and how is that poor ascetic mother?” gives the verse its contour.
 
@@ -115,7 +115,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** Narration carries 1.259.7: Mandapāla — “O Bhārata, as the sage Mandapāla lamented thus in” — with the circumstance “O Bhārata, as the sage Mandapāla lamented thus in the forest, Lapitā replied to him …” setting the stage.
 
-**Word-by-word:** लालप्यमानं (uncertain) · तमृषिं (him / that + seer (-ṃ)) · मन्दपालं (Mandapāla (acc.)) · तथा (so / thus) · वने (in the forest) · लपिता (Lapitā) · प्रत्युवाचेदं (uncertain) · सासूयमिव (she / that (nom. sg.) + whom + like) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** लालप्यमानम् (pres. part. acc. sg. m. of √लप् — lamenting) · तम् (acc. sg. m. of तद् — him) · ऋषिम् (acc. sg. m. — sage) · मन्दपालम् (acc. sg. m. — Mandapāla) · तथा (indecl. — thus) · वने (loc. sg. n. — in the forest) · लपिता (nom. sg. f. — Lapitā) · प्रत्युवाच (perfect 3 sg. of prati + √वच् — replied) · इदम् (acc. sg. n. of इदम् — this) · सासूयम् (acc. sg. n. — with sarcasm) · इव (indecl. — like) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** The picture in 1.259.7 is “in the forest, Lapitā replied to him with” — the lay of the land, concretely named rather than figuratively inflated.
 
@@ -131,7 +131,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** At 1.259.8 the telling itself moves: “You have no need to worry over those sons”; what has happened is “You have no need to worry over those sons whom you yourself called sages; they …”.
 
-**Word-by-word:** न (not) · ते (they / your) · पुत्रेष्वेक्षाऽस्ति (uncertain) · यानृषीनुक्तवानसि (uncertain) · तेजस्विनो (radiant one (voc. / m. nom. sg.)) · वीर्यवन्तो (uncertain) · न (not) · तेषां (of them) · ज्वलनाद्धयम् (uncertain)
+**Word-by-word:** न (indecl. — not) · ते (gen. sg. of त्वद् — your) · पुत्रेषु (loc. pl. m. — in sons) · ईक्षा (printed एक्षा, read ईक्षा; nom. sg. f. — concern) · अस्ति (printed ऽस्ति, read अस्ति; pres. 3 sg. of √अस् — there is) · यान् (acc. pl. m. of यद् — whom) · ऋषीन् (acc. pl. m. — sages) · उक्तवान् (pp. nom. sg. m. of √वच् — called) · असि (pres. 2 sg. of √अस् — you are) · तेजस्विनः (printed तेजस्विनो, read तेजस्विनः; nom. pl. m. — radiant) · वीर्यवन्तः (printed वीर्यवन्तो, read वीर्यवन्तः; nom. pl. m. — mighty) · न (indecl. — not) · तेषाम् (gen. pl. m. of तद् — for them) · ज्वलनात् (abl. sg. m. — from fire) · भयम् (printed हयम्, read भयम्; nom. sg. n. — fear)
 
 **Imagery, sound & craft:** The picture in 1.259.8 is “from the fire” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -147,7 +147,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** Narration carries 1.259.9: Agni — “them to Agni right in my presence, and the” — with the circumstance “You yourself entrusted them to Agni right in my presence, and the great-souled Fire promised, …” setting the stage.
 
-**Word-by-word:** त्वयाऽग्रौ (uncertain) · ते (they / your) · परीताश्च (uncertain) · स्वयं (himself) · हि (for / indeed) · मम (my) · सन्निधौ (he / that (acc. sg. (sandhi)) + m. setting down or serving up (du. (nom./acc.))) · प्रतिश्रुतं (f. an echo (acc. sg.)) · तथा (so / thus) · चेति (and thus) · ज्वलनेन (the blazing one (Agni) (by (instr.))) · महात्मना (by the great-souled one)
+**Word-by-word:** त्वया (instr. sg. of त्वद् — by you) · अग्नौ (printed अग्रौ, read अग्नौ; loc. sg. m. — to Agni) · ते (nom. pl. m. of तद् — they) · परीताः (pp. nom. pl. m. of pari + √इ — entrusted) · च (indecl. — and) · स्वयम् (indecl. — yourself) · हि (indecl. — for) · मम (gen. sg. of अस्मद् — my) · सन्निधौ (loc. sg. m. — in the presence) · प्रतिश्रुतम् (pp. nom. sg. n. of prati + √श्रु — promised) · तथा (indecl. — likewise) · च (indecl. — and) · इति (indecl. — thus) · ज्वलनेन (instr. sg. m. — by the Fire) · महात्मना (instr. sg. m. of महात्मन् — by the great-souled one)
 
 **Imagery, sound & craft:** Imagery at 1.259.9 gathers around “the great-souled Fire promised, ‘So be it!’”: the burning itself is what the eye is asked to rest on.
 
@@ -163,7 +163,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** Narration carries 1.259.10: the narration — “hence your mind is not truly anxious about protecting” — with the circumstance “A Guardian of the World will not make false the word he has spoken; hence …” setting the stage.
 
-**Word-by-word:** लोकपालो (world-guardian (voc. / m. nom. sg.)) · न (not) · तां (her / that) · वाचमुक्त्वा (a word (acc. sg.) + having spoken) · मिथ्या (uncertain) · करिष्यति (will do) · समक्षं (before the eyes) · बन्धुकृत्ये (n. the duty of a kinsman (loc. sg.)) · न (not) · तेन (by him / thereby) · ते (they / your) · स्वस्थ (healthy / self-abiding) · मानसम् (do not / may not (acc. sg. (sandhi)) + f. N. of a river (acc. sg.))
+**Word-by-word:** लोकपालः (printed लोकपालो, read लोकपालः; nom. sg. m. — world-guardian) · न (indecl. — not) · ताम् (acc. sg. f. of तद् — that) · वाचम् (acc. sg. f. — word) · उक्त्वा (gerund of √वच् — having spoken) · मिथ्या (indecl. — false) · करिष्यति (fut. 3 sg. of √कृ — will make) · समक्षम् (indecl. — before) · बन्धुकृत्ये (loc. sg. n. — in protecting kinsfolk) · न (indecl. — not) · तेन (instr. sg. n. of तद् — hence) · ते (gen. sg. of त्वद् — your) · स्वस्थम् (printed स्वस्थ, read स्वस्थम्; nom. sg. n. — at ease) · मानसम् (nom. sg. n. — mind)
 
 **Imagery, sound & craft:** At 1.259.10 the craft lies in arrangement — “hence your mind is not truly anxious about” set against “[you are thinking of her alone]!” gives the verse its contour.
 
@@ -179,7 +179,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** The verse (1.259.11) shows the narration in action — “It is only thinking of her, my rival, that” — in the circumstance “It is only thinking of her, my rival, that you torment yourself! Surely your affection …”.
 
-**Word-by-word:** तामेव (her / that + indeed) · तु (but / indeed) · ममामित्रां (my (f. nom. / instr. sg.) + N. of an Āditya (acc. sg. f.)) · चिन्तयन्परितप्यसे (uncertain) · ध्रुवं (uncertain) · मयि (in me) · न (not) · ते (they / your) · स्रेहो (uncertain) · यथा (as) · तस्यां (in her / in that (loc. f.)) · पुराऽभवत् (uncertain)
+**Word-by-word:** ताम् (acc. sg. f. of तद् — her) · एव (indecl. — indeed) · तु (indecl. — but) · मम (gen. sg. of अस्मद् — my) · अमित्राम् (acc. sg. f. — rival) · चिन्तयन् (pres. part. nom. sg. m. of √चिन्त् — thinking) · परितप्यसे (pres. 2 sg. of pari + √तप् — you torment yourself) · ध्रुवम् (indecl. — surely) · मयि (loc. sg. of अस्मद् — in me) · न (indecl. — not) · ते (gen. sg. of त्वद् — your) · स्नेहः (printed स्रेहो, read स्नेहः; nom. sg. m. — affection) · यथा (indecl. — as) · तस्याम् (loc. sg. f. of तद् — in her) · पुरा (indecl. — formerly) · अभवत् (imperf. 3 sg. of √भू — was)
 
 **Imagery, sound & craft:** The image-field of 1.259.11 is verbal: “It is only thinking of her, my rival” summons the scene by statement, not by figure.
 
@@ -195,7 +195,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** The verse (1.259.12) shows the narration in action — “It is never right for one who has supporters” — in the circumstance “It is never right for one who has supporters and the power to act to …”.
 
-**Word-by-word:** नहि (not + for / indeed) · पक्षवता (a symbol. N. of the number two + an affix (f. nom. / instr. sg.)) · न्याय्यं (uncertain) · निःस्नेहेन (f. Linum Usitatissimum (by (instr.))) · सुहङ्जने (good / well + indeed (?) + people (loc. sg.)) · पीड्यमान (uncertain) · उपद्रष्ट्रं (uncertain) · शक्तेनात्मा (capable (abl. sg.) + do not / may not) · कथंचन (how? + and + not)
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for) · पक्षवता (instr. sg. m. — one with supporters) · न्याय्यम् (nom. sg. n. — right) · निःस्नेहेन (instr. sg. m. — cold-heartedly) · सुहृज्जने (printed सुहङ्जने, read सुहृज्जने; loc. sg. m. — among loved ones) · पीड्यमान (pres. pass. part. of √पीड् — oppressed) · उपद्रष्टुम् (printed उपद्रष्ट्रम्, read उपद्रष्टुम्; infinitive of upa + √दृश् — to look on) · शक्तेन (instr. sg. m. — by one able) · आत्मा (nom. sg. m. — self) · कथंचन (indecl. — in any way)
 
 **Imagery, sound & craft:** At 1.259.12 the craft lies in arrangement — “It is never right for one who has” set against “It is never right for one who has supporters and” gives the verse its contour.
 
@@ -211,7 +211,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** 1.259.13 is narrated action rather than speech: “then to Jaritā herself, for whose sake you grieve”, unfolding as “Go then to Jaritā herself, for whose sake you grieve so! I too shall wander …”.
 
-**Word-by-word:** गच्छ (go!) · त्वं (you) · जरितामेव (Jaritā (the Śārṅgaka mother-bird) (acc. sg. f.) + indeed) · यदर्थं (uncertain) · परितप्यसे (uncertain) · चरिष्याम्यहमप्येका (uncertain) · यथा (as) · कुपुरुषाश्रिता (m. a low or miserable man (f. nom. / instr. sg.) + f. approach (f. nom. / instr. sg.))
+**Word-by-word:** गच्छ (imper. 2 sg. of √गम् — go) · त्वम् (nom. sg. of त्वद् — you) · जरिताम् (acc. sg. f. — to Jaritā) · एव (indecl. — alone) · यदर्थम् (indecl. — for whose sake) · परितप्यसे (pres. 2 sg. of pari + √तप् — you torment yourself) · चरिष्यामि (fut. 1 sg. of √चर् — shall wander) · अहम् (nom. sg. of अस्मद् — I) · अपि (indecl. — too) · एका (nom. sg. f. — alone) · यथा (indecl. — as) · कुपुरुषाश्रिता (nom. sg. f. — depending on a worthless man)
 
 **Imagery, sound & craft:** 1.259.13 offers no elaborate figure; “Go then to Jaritā herself, for whose sake” is plainly pictured, and the plainness is the effect.
 
@@ -227,7 +227,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** Imperative mood drives 1.259.14: Mandapāla bids “I act for the sake of offspring, and my”.
 
-**Word-by-word:** नाहमेवं (obstruction (acc. sg.) + thus) · चरे (and + not / un- + m. the sun (loc. sg.)) · लोके (in the world) · यथा (as) · त्वमभिमन्यसे (uncertain) · अपत्यहेतोर्विचरे (uncertain) · तच्च (and that) · कृच्छ्रगतं (uncertain) · मम (my)
+**Word-by-word:** न (indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · एवम् (indecl. — thus) · चरे (pres. 1 sg. mid. of √चर् — move) · लोके (loc. sg. m. — in the world) · यथा (indecl. — as) · त्वम् (nom. sg. of त्वद् — you) · अभिमन्यसे (pres. 2 sg. mid. of abhi + √मन् — suppose) · अपत्यहेतोः (abl. sg. m. — for the sake of offspring) · विचरे (pres. 1 sg. mid. of vi + √चर् — act) · तत् (nom. sg. n. of तद् — that) · च (indecl. — and) · कृच्छ्रगतम् (nom. sg. n. — fallen into peril) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** 1.259.14 offers no elaborate figure; “I act for the sake of offspring, and” is plainly pictured, and the plainness is the effect.
 
@@ -243,7 +243,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** 1.259.15 is narrated action rather than speech: “He who abandons what already exists to cling to”, unfolding as “He who abandons what already exists to cling to a future prospect is a fool; …”.
 
-**Word-by-word:** भूतं (a being / what has been) · हित्वा (having left) · च (and) · भाव्यर्थें (uncertain) · योऽवलम्बेत्स (uncertain) · मन्दधीः (uncertain) · अवमन्येत (down + I think (imper.)) · तं (him / that) · लोको (world (voc. / m. nom. sg.)) · यथेच्छसि (uncertain) · तथा (so / thus) · कुरु (Kuru)
+**Word-by-word:** भूतम् (nom. sg. n. — existing) · हित्वा (gerund of √हा — having abandoned) · च (indecl. — and) · भाव्यर्थे (printed भाव्यर्थेम्, read भाव्यर्थे; loc. sg. m. — future prospect) · यः (printed यो, read यः; nom. sg. m. of यद् — who) · अवलम्बेत (printed ऽवलम्बेत, read अवलम्बेत; opt. 3 sg. of ava + √लम्ब् — would cling) · सः (printed स, read सः; nom. sg. m. of तद् — he) · मन्दधीः (nom. sg. m. — fool) · अवमन्येत (opt. 3 sg. of ava + √मन् — would despise) · तम् (acc. sg. m. of तद् — him) · लोकः (printed लोको, read लोकः; nom. sg. m. — world) · यथेच्छसि (pres. 2 sg. of √इष् — as you wish) · तथा (indecl. — likewise) · कुरु (imper. 2 sg. of √कृ — do)
 
 **Imagery, sound & craft:** The image-field of 1.259.15 is verbal: “He who abandons what already exists to cling” summons the scene by statement, not by figure.
 
@@ -259,7 +259,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** At 1.259.16 the telling itself moves: “See how this blazing fire, licking up the forest”; what has happened is “See how this blazing fire, licking up the forest trees, engenders an inauspicious anguish in …”.
 
-**Word-by-word:** एष (this one) · हि (for / indeed) · प्रज्वलन्नग्निलेलिहानो (blazing (acc. sg. (sandhi)) + fire + f. a partic. Mudra or position of the fingers (voc. / m. nom. sg.)) · महीरुहान् (trees (acc. pl.)) · आविग्ने (uncertain) · हदि (in the heart) · सन्तापं (he / that (acc. sg. (sandhi)) + heating (acc. sg.)) · जनयत्यशिवं (people + which / that + who / which + blessed / Śiva (acc. sg.)) · मम (my)
+**Word-by-word:** एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · हि (indecl. — for) · प्रज्वलन् (pres. part. nom. sg. m. of pra + √ज्वल् — blazing) · अग्निः (nom. sg. m. — Agni) · लेलिहानः (printed लेलिहानो, read लेलिहानः; pres. part. nom. sg. m. of √लिह् — licking) · महीरुहान् (acc. pl. m. — trees) · आविग्ने (loc. sg. n. — agitated) · हृदि (printed हदि, read हृदि; loc. sg. n. of हृद् — in the heart) · सन्तापम् (acc. sg. m. — anguish) · जनयति (pres. 3 sg. of √जन् — engenders) · अशिवम् (acc. sg. m. — inauspicious) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** 1.259.16 paints with “this blazing fire, licking up the forest trees”; the fire there is the verse's visual anchor.
 
@@ -275,7 +275,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** 1.259.17 proceeds by report: “Hearing her husband’s words, Lapitā became sorrowful; devoted to her husband, she then sought to …”, crystallised in “devoted to her husband, she then sought to console”.
 
-**Word-by-word:** भर्तु्हि (uncertain) · वाक्यं (sentence / words (acc.)) · सा (she / that) · श्रुत्वा (having heard) · लपिता (Lapitā) · दुःखिताऽभवत् (uncertain) · सान्त्वयामास (she / that (acc. sg. (sandhi)) + by you + month) · च (and) · पुनः (again) · पतिं (husband) · पतिपरायणा (lord / husband + refuge (f. nom. / instr. sg.))
+**Word-by-word:** भर्तुः (printed भर्तु्हि, read भर्तुः; gen. sg. m. — of her husband) · हि (indecl. — indeed) · वाक्यम् (acc. sg. n. — words) · सा (nom. sg. f. of तद् — she) · श्रुत्वा (gerund of √श्रु — having heard) · लपिता (nom. sg. f. — Lapitā) · दुःखिता (nom. sg. f. — sorrowful) · अभवत् (imperf. 3 sg. of √भू — became) · सान्त्वयामास (perfect 3 sg. of √सान्त्व् — consoled) · च (indecl. — and) · पुनः (indecl. — once more) · पतिम् (acc. sg. m. — husband) · पतिपरायणा (nom. sg. f. — devoted to her husband)
 
 **Imagery, sound & craft:** The verse's picture at 1.259.17 rests on the concrete phrase “devoted to her husband, she then sought to”, held against “she then sought to console him once more”.
 
@@ -291,7 +291,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** 1.259.18 is narrated action rather than speech: “Meanwhile, once the fire had passed beyond that spot”, unfolding as “Meanwhile, once the fire had passed beyond that spot, Jaritā, yearning for her children, hastened …”.
 
-**Word-by-word:** तस्माद्देशादतिक्रान्ते (uncertain) · ज्वलने (the blazing one (Agni) (loc. sg.)) · जरिता (Jaritā (the Śārṅgaka mother-bird)) · पुनः (again) · जगाम (went) · पुत्रकानेव (f. = next (acc. sg. (sandhi)) + indeed) · जरिता (Jaritā (the Śārṅgaka mother-bird)) · पुत्रगृद्धिनी (greedy for her son (f.))
+**Word-by-word:** तस्मात् (abl. sg. n. of तद् — from that) · देशात् (abl. sg. m. — from the place) · अतिक्रान्ते (pp. loc. sg. m. of ati + √क्रम् — passed beyond) · ज्वलने (loc. sg. m. — fire) · जरिता (nom. sg. f. — Jaritā) · पुनः (indecl. — once more) · जगाम (perfect 3 sg. of √गम् — went) · पुत्रकान् (acc. pl. m. — to her little sons) · एव (indecl. — indeed) · जरिता (nom. sg. f. — Jaritā) · पुत्रगृद्धिनी (nom. sg. f. — yearning for her sons)
 
 **Imagery, sound & craft:** The picture in 1.259.18 is “once the fire had passed beyond that spot” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -307,7 +307,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** 1.259.19 is narrated action rather than speech: “She beheld all her sons in the forest safe”, unfolding as “She beheld all her sons in the forest safe, unharmed, and delivered from the fire, …”.
 
-**Word-by-word:** सा (she / that) · तान्कुशलिनः (f. Lakṣmī (acc. sg. (sandhi)) + skilful (loc. sg.) + our / us) · सर्वान्विमुक्ताञ्चातवेदसः (uncertain) · रोरूयमाणान्दद्ृशे (uncertain) · वने (in the forest) · पुत्रान्निरामयान् (sons (acc.) (acc. sg. (sandhi)) + a draught (acc. sg. f.) + not / un- + who / which (f.) (acc. sg. (sandhi)))
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तान् (acc. pl. m. of तद् — those) · कुशलिनः (acc. pl. m. of कुशलिन् — safe) · सर्वान् (acc. pl. m. — all) · विमुक्तान् (pp. acc. pl. m. of vi + √मुच् — released) · च (indecl. — and) · हुतवेदसः (printed आतवेदसः, read हुतवेदसः; abl. sg. m. — from the fire) · रोरूयमाणान् (pres. part. acc. pl. m. of √रू — weeping aloud) · ददृशे (printed दद्ृशे, read ददृशे; perfect 3 sg. mid. of √दृश् — beheld) · वने (loc. sg. n. — in the forest) · पुत्रान् (acc. pl. m. — sons) · निरामयान् (acc. pl. m. — free from harm)
 
 **Imagery, sound & craft:** 1.259.19 paints with “from the fire, weeping aloud for her”; the fire there is the verse's visual anchor.
 
@@ -323,7 +323,7 @@ The range opens at 1.259.1, where Mandapāla are placed before us in “even tho
 
 **What happens:** At 1.259.20 the telling itself moves: “At the sight of them she shed tears again”; what has happened is “At the sight of them she shed tears again and again, for seeing them alive …”.
 
-**Word-by-word:** अश्रूणि (uncertain) · मुमुचे (uncertain) · तेषां (of them) · दर्शनात्सा (uncertain) · पुनःपुनः (again and again) · न (not) · श्रुद्धेयं (uncertain) · ततस्तेषां (then + of them) · दर्शनं (uncertain) · वै (indeed) · पुनःपुनः (again and again)
+**Word-by-word:** अश्रूणि (acc. pl. n. — tears) · मुमुचे (perfect 3 sg. mid. of √मुच् — shed) · तेषाम् (gen. pl. m. of तद् — of them) · दर्शनात् (abl. sg. n. — at sight) · सा (nom. sg. f. of तद् — she) · पुनःपुनः (indecl. — again and again) · न (indecl. — not) · श्रद्धेयम् (nom. sg. n. — credible) · ततः (indecl. — then) · तेषाम् (gen. pl. m. of तद् — of them) · दर्शनम् (nom. sg. n. — seeing) · वै (indecl. — indeed) · पुनःपुनः (indecl. — again and again)
 
 **Imagery, sound & craft:** 1.259.20 works mainly through speech and report: “At the sight of them she shed tears” is a spoken picture, and its force is in the saying rather than in simile.
 

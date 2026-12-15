@@ -31,7 +31,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on men army: “By the command of the lord”.
 
-**Word-by-word:** शासनात्पुरुषेन्द्रस्य (śās—command + anāt—not- + puruṣendra—‘lord of men’ + sya—pron. base of 3rd person) · बलेन (with strength) · महता (greatness) · बली (only Intens. बल्बलीति) · गिरौ (on the mountain) · रैवतके (on Mount Raivata) · नित्यं (always) · बभूव (was / became) · विप्थुश्रवाः (uncertain)
+**Word-by-word:** शासनात् (abl. sg. n. of शासन — by the command) · पुरुषेन्द्रस्य (gen. sg. m. of पुरुषेन्द्र — of the lord of men) · बलेन (instr. sg. n. of बल — with a great army) · महता (instr. sg. n. of महत् — great) · बली (nom. sg. m. of बलिन् — the mighty) · गिरौ (loc. sg. m. of गिरि — on the mountain) · रैवतके (loc. sg. m. of रैवतक — Mount Raivataka) · नित्यं (indecl. — permanently) · बभूव (perf. 3 sg. of √भू — was stationed) · विपृथुश्रवाः (printed विप्थुश्रवाः, read विपृथुश्रवाः; nom. sg. m. of विपृथुश्रवस् — Vipṛthuśravas)
 
 **Imagery, sound & craft:** The picture hangs on men and army, set down in “By the command of the lord”.
 
@@ -47,7 +47,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** 1.244.2 has Balarāma moves city strength: “During Vāsudeva’s absence abroad, that enhancer”.
 
-**Word-by-word:** प्रवासे (dwelling abroad) · वासुदेवस्य (of Vāsudeva) · तस्मिन्हलधरोपमः (tasmin—in him/that + hala—mn + dha—aspirate of the preceding letter + ropam—acute or racking pain + aḥ—not-) · संबभूव (saṃ—together- + babhūva—was / became) · तदा (then) · गोप्ता (uncertain) · पुरस्य (city) · पुरवर्धनः (pura—city + vardha—lead + naḥ—our / us)
+**Word-by-word:** प्रवासे (loc. sg. m. of प्रवास — during the absence abroad) · वासुदेवस्य (gen. sg. m. of वासुदेव — Vāsudeva’s) · तस्मिन् (loc. sg. m. of तद् — during that) · हलधरोपमः (nom. sg. m. of हलधरोपम — equal to Balarāma, the Wielder of the Plough) · संबभूव (perf. 3 sg. of सम् + √भू — served as) · तदा (indecl. — then) · गोप्ता (nom. sg. m. of गोप्तृ — the guardian) · पुरस्य (gen. sg. f. of पुर् — of the city) · पुरवर्धनः (nom. sg. m. of पुरवर्धन — enhancer of the city)
 
 **Imagery, sound & craft:** Sound and surface meet in city and strength: “During Vāsudeva’s absence abroad, that enhancer”.
 
@@ -63,7 +63,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** The verse opens with Vipṛthuśravas in play — “Learning of the Pāṇḍava’s departure and” — before attention shifts to city.
 
-**Word-by-word:** प्राप्य (having reached) · पाण्डवनिर्याणं (pāṇḍa—w.r. for पाण्ड्य and पाण्डु + vanir—wish + yāṇaṃ—leading) · निर्ययौ (went forth) · विपृ्थुश्रवाः (vi—apart- + pṛthuśravāḥ—w.r. for next) · निशम्य (having heard) · पुरनिर्घोषं (pura—city + nir—out- + ghoṣaṃ—indistinct noise) · स्वमनीकमचोदयत् (svam—his own + anīk—the double panel of a door + ama—impetuosity + coda—an implement for driving horses + yat—which / that)
+**Word-by-word:** प्राप्य (gerund of प्र + √आप् — learning) · पाण्डवनिर्याणं (acc. sg. n. of पाण्डवनिर्याण — of the Pāṇḍava’s departure) · निर्ययौ (perf. 3 sg. of निर् + √या — marched forth) · विपृथुश्रवाः (printed विपृ्थुश्रवाः, read विपृथुश्रवाः; nom. sg. m. of विपृथुश्रवस् — Vipṛthuśravas) · निशम्य (gerund of नि + √शम् — hearing) · पुरनिर्घोषं (acc. sg. m. of पुरनिर्घोष — the commotion within the city) · स्वमनीकम् (acc. sg. n. of स्वमनीक — his own host) · अचोदयत् (imperf. 3 sg. of √चुद् (caus.) — urged forward)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — city in “Learning of the Pāṇḍava’s departure and”.
 
@@ -79,7 +79,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** What moves at 1.244.4 is Vaiśampāyana with men gate in hand: “Intercepting him upon the highway, he”.
 
-**Word-by-word:** सोऽभिपत्य (N. of a river + bhi—aspirate of ब + patya—falling) · तदाध्वानं (tadā—then + dhvānaṃ—any sound or tone) · ददर्श (saw) · पुरुषर्षभम् (O bull among men) · निःसृतं (gone forth) · द्वारकाद्धारादंशुमन्तमिवाम्बरात् (uncertain)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · अभिपत्य (gerund of अभि + √पत् — intercepting) · तम् (acc. sg. m. of तद् — him) · तदा (indecl. — then) · अध्वानं (acc. sg. m. of अध्वन् — upon the highway) · ददर्श (perf. 3 sg. of √दृश् — beheld) · पुरुषर्षभम् (acc. sg. m. of पुरुषर्षभ — that bull among men) · निःसृतं (pp. acc. sg. m. of निः + √सृ — emerging) · द्वारकाद्वारात् (printed द्वारकाद्धाराद्, read द्वारकाद्वारात्; abl. sg. n. of द्वारकाद्वार — from the gate of Dvārakā) · अंशुमन्तम् (acc. sg. m. of अंशुमत् — the radiant sun) · इव (indecl. — like) · अम्बरात् (abl. sg. n. of अम्बर — from the sky)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like the radiant sun issuing from the sky” — men and gate does the picturing.
 
@@ -95,7 +95,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** “Gazing upon that bowman Pārtha, who” — so 1.244.5 sets Arjuna and gazing bowman in motion.
 
-**Word-by-word:** सविद्युतमिवाम्भोदं (uncertain) · प्रेक्षतां (pre—forth- + kṣa—a field + tāṃ—her / that) · तं (him / that) · धनुर्घरम् (dhanurg—in comp. for °नुस् + haram—Hari (Kṛṣṇa)) · पार्थमानर्तयोधानां (pārtha—Pārtha (Arjuna) + mānar—a species of plant + tayo—g. वृषा दि + dhānāṃ—aspirate of the preceding letter) · विस्मयः (wonder) · समपद्यत (happened / became)
+**Word-by-word:** सविद्युतम् (acc. sg. m. of सविद्युत् — streaked with lightning) · इव (indecl. — like) · अम्भोदं (acc. sg. m. of अम्भोद — a rain-cloud) · प्रेक्षतां (gen. pl. m. of प्रेक्षत् — of those gazing) · तं (acc. sg. m. of तद् — upon that) · धनुर्धरम् (printed धनुर्घरम्, read धनुर्धरम्; acc. sg. m. of धनुर्धर — that bowman) · पार्थम् (acc. sg. m. of पार्थ — Pārtha) · आनर्तयोधानां (gen. pl. m. of आनर्तयोध — of the warriors of Ānarta) · विस्मयः (nom. sg. m. of विस्मय — astonishment) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — were filled)
 
 **Imagery, sound & craft:** Pictured as “like a rain-cloud streaked with lightning, the warriors of Ānart”, the verse lets gazing and bowman stand in for what is actually meant.
 
@@ -111,7 +111,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** Here Subhadrā was (elephants delight): “Beholding that surging host of chariots”.
 
-**Word-by-word:** उदीर्णरथनागाश्वमनीकमभिवीक्ष्य (uncertain) · तत् (that) · उवाच (said) · परमप्रीता (exceedingly pleased) · सुभद्रा (Subhadrā) · भद्रभाषिणी (speaking kindly)
+**Word-by-word:** उदीर्णरथनागाश्वमनीकम् (acc. sg. n. of उदीर्णरथनागाश्वमनीक — that surging host of chariots, elephants, and steeds) · अभिवीक्ष्य (gerund of अभि + वि + √ईक्ष् — beholding) · तत् (acc. sg. n. of तद् — that) · उवाच (perf. 3 sg. of √वच् — spoke) · परमप्रीता (nom. sg. f. of परमप्रीता — filled with supreme delight) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · भद्रभाषिणी (nom. sg. f. of भद्रभाषिणी — the auspicious-spoken)
 
 **Imagery, sound & craft:** “Beholding that surging host of chariots”: the visible furniture of the verse is elephants and delight.
 
@@ -127,7 +127,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** 1.244.7 brings Vaiśampāyana forward on desire men — “It has long been my cherished”.
 
-**Word-by-word:** संग्रहीतुमभिप्रायो (saṃ—together- + grahī—[ cf. Zd. gerep + tum—but / indeed + abhi—toward- + prā—forth- + yo—who) · दीर्घकालकृतो (dīrghakāla—a l° time + kṛto—only ifc) · मम (my) · युध्यमानस्य (yudh—in comp. for 2. युध् + ya—who / which + mā—do not / may not + na—not + sya—pron. base of 3rd person) · सङ्गामे (uncertain) · रथं (chariot) · तव (your) · नर्षभ (uncertain)
+**Word-by-word:** संग्रहीतुम् (infinitive of सम् + √ग्रह् — to hold) · अभिप्रायः (nom. sg. m. of अभिप्राय — cherished desire) · दीर्घकालकृतः (nom. sg. m. of दीर्घकालकृत — long-standing) · मम (gen. sg. of अस्मद् — my) · युध्यमानस्य (gen. sg. m. of युध्यमान — while you do battle) · सङ्गामे (loc. sg. m. of सङ्गाम — in the fray) · रथं (acc. sg. m. of रथ — of your chariot) · तव (gen. sg. of त्वद् — your) · नर्षभ (voc. sg. m. of नरर्षभ — O bull among men)
 
 **Imagery, sound & craft:** The picture hangs on desire and men, set down in “It has long been my cherished”.
 
@@ -143,7 +143,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** Arjuna moves splendour radiance (1.244.8): “I have been trained to serve”.
 
-**Word-by-word:** ओजस्तेजोद्युतिबलैरन्वितस्य (uncertain) · महात्मनः (of the great soul) · पार्थ (Pārtha (Arjuna)) · ते (they / your) · सारथित्वेन (the office of a charioteer &c) · भविता (bhav—aspirate of ब + itā—ifc. gone) · शिक्षितास्म्यहम् (śikṣitāsm—N. of a woman + ya—who / which + ham—indeed)
+**Word-by-word:** ओजस्तेजोद्युतिबलैः (instr. pl. n. of ओजस्तेजोद्युतिबल — with vigour, splendour, radiance, and might) · अन्वितस्य (gen. sg. m. of अन्वित — endowed) · महात्मनः (gen. sg. m. of महात्मन् — great-souled warrior) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · ते (gen. sg. of त्वद् — your) · सारथित्वेन (instr. sg. n. of सारथित्व — as charioteer) · भविता (nom. sg. m. of भवितृ (periphr. fut.) — to serve) · शिक्षिता (nom. sg. f. of शिक्षिता — trained) · अस्मि (pres. 1 sg. of √अस् — I am) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** Sound and surface meet in splendour and radiance: “I have been trained to serve”.
 
@@ -159,7 +159,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** Thus says the thing that matters, men army: “Thus addressed, that bull among men”.
 
-**Word-by-word:** एवमुक्तः (thus addressed) · प्रियां (dear (f.)) · प्रीतः (pleased) · प्रत्युवाच (prat—forth- + yuvā—youth + ca—and) · नर्षभः (bull among men) · चोदयाश्वानसंसक्तान्विशन्तु (uncertain) · विपृथोर्बलम् (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · प्रियां (acc. sg. f. of प्रिया — to his beloved) · प्रीतः (pp. nom. sg. m. of √प्री — pleased) · प्रत्युवाच (perf. 3 sg. of प्रति + √वच् — replied) · नर्षभः (nom. sg. m. of नरर्षभ — that bull among men) · चोदय (imper. 2 sg. of √चुद् (caus.) — drive) · अश्वान् (acc. pl. m. of अश्व — the steeds) · असंसक्तान् (acc. pl. m. of असंसक्त — unhesitatingly) · विशन्तु (imper. 3 pl. of √विश् — let them plunge) · विपृथोः (gen. sg. m. of विपृथु — Vipṛthu’s) · बलम् (acc. sg. n. of बल — army)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — men and army in “Thus addressed, that bull among men”.
 
@@ -175,7 +175,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** At 1.244.10, Subhadrā moves — “Behold the strength of my arms” — and the turn falls on strength arms.
 
-**Word-by-word:** बहुभिर्युध्यमानस्य (uncertain) · तावकान्विजिघांसतः (uncertain) · पश्य (behold!) · बाहुबलं (power or strength of a°) · भद्रे (O gracious one) · शरान्विक्षिपतो (śarān—arrows + vi—apart- + kṣi—a field + pato—flying) · मम (my)
+**Word-by-word:** बहुभिः (instr. pl. m. of बहु — against this multitude) · युध्यमानस्य (gen. sg. m. of युध्यमान — as I fight) · तावकान् (acc. pl. m. of तावक — your kinsmen) · विजिघांसतः (desid. pres. part. gen. sg. m. of वि + √हन् — eager to vanquish) · पश्य (imper. 2 sg. of √दृश् — behold) · बाहुबलं (acc. sg. n. of बाहुबल — the strength of my arms) · भद्रे (voc. sg. f. of भद्रा — O Bhadrā) · शरान् (acc. pl. m. of शर — arrows) · विक्षिपतः (pres. part. gen. sg. m. of वि + √क्षिप् — as I loose) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** The concrete detail is strength and arms: “Behold the strength of my arms”.
 
@@ -191,7 +191,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** Vaiśampāyana declares addressed bull outright: “Thus addressed by Pārtha, O bull”.
 
-**Word-by-word:** एवमुक्ता (thus addressed) · तदा (then) · भद्रा (Bhadrā (Subhadrā)) · पार्थेन (Pārtha (Arjuna)) · भरतर्षभ (O bull of the Bhāratas) · चुचोद (uncertain) · साश्वान्संहष्टा (uncertain) · ते (they / your) · ततो (then) · विविशुर्बलम् (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · तदा (indecl. — then) · भद्रा (nom. sg. f. of भद्रा — Bhadrā) · पार्थेन (instr. sg. m. of पार्थ — by Pārtha) · भरतर्षभ (voc. sg. m. of भरतर्षभ — O bull of the Bharatas) · चुचोद (perf. 3 sg. of √चुद् (caus.) — urged on) · साश्वान् (acc. pl. m. of साश्व — the steeds) · संहृष्टा (printed संहष्टा, read संहृष्टा; nom. sg. f. of संहृष्टा — the joyful) · ते (nom. pl. m. of तद् — they) · ततः (indecl. — straight) · विविशुः (perf. 3 pl. of √विश् — plunged) · बलम् (acc. sg. n. of बल — into the host)
 
 **Imagery, sound & craft:** What the eye lands on is addressed and bull — “Thus addressed by Pārtha, O bull”.
 
@@ -207,7 +207,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** 1.244.12 has Arjuna moves army banners: “Then Vipṛthu’s jubilant army, resounding with”.
 
-**Word-by-word:** तदाहतमहावाद्यं (uncertain) · समुदग्रध्वजायुतम् (sam—together- + udagra—having the top elevated or upwards + dhvajā—a flag-staff + yutam—uniting) · अनीकं (mn) · विपृथोर्ष्टं (uncertain) · पार्थमेवान्ववर्तत (uncertain)
+**Word-by-word:** तदा (indecl. — then) · आहतमहावाद्यं (nom. sg. n. of आहतमहावाद्य — resounding with great war-drums) · समुदग्रध्वजायुतम् (nom. sg. n. of समुदग्रध्वजायुत — bristling with ten thousand lofty banners) · अनीकं (nom. sg. n. of अनीक — army) · विपृथोः (gen. sg. m. of विपृथु — Vipṛthu’s) · हृष्टं (printed ष्टं, read हृष्टं; pp. nom. sg. n. of √हृष् — jubilant) · पार्थम् (acc. sg. m. of पार्थ — upon Pārtha) · एव (indecl. — indeed) · अन्ववर्तत (imperf. 3 sg. of अनु + √वृत् — closed in upon)
 
 **Imagery, sound & craft:** “Then Vipṛthu’s jubilant army, resounding with”: the visible furniture of the verse is army and banners.
 
@@ -223,7 +223,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** The verse opens with Arjuna in play — “In chariots of varied forms drawn” — before attention shifts to arrows.
 
-**Word-by-word:** रथैर्बहुविधाकारैः (uncertain) · सदश्वै्च (a good horse + ca—and) · महाजवैः (mahāj—great + avaiḥ—down-) · किरन्तः (uncertain) · शरवर्षाणि (showers of arrows) · परिवब्रुर्धनञ्जयम् (uncertain)
+**Word-by-word:** रथैः (instr. pl. m. of रथ — in chariots) · बहुविधाकारैः (instr. pl. m. of बहुविधाकार — of varied forms) · सदश्वैः (instr. pl. m. of सदश्व — drawn by swift, noble steeds) · च (indecl. — and) · महाजवैः (instr. pl. m. of महाजव — swift) · किरन्तः (nom. pl. m. of किरत् — raining down) · शरवर्षाणि (acc. pl. n. of शरवर्ष — showers of arrows) · परिवव्रुः (printed परिवब्रुर्, read परिवव्रुः; perf. 3 pl. of परि + √वृ — they surrounded) · धनञ्जयम् (acc. sg. m. of धनञ्जय — Dhanañjaya)
 
 **Imagery, sound & craft:** The picture hangs on arrows, set down in “In chariots of varied forms drawn”.
 
@@ -239,7 +239,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** What moves at 1.244.14 is Vaiśampāyana with weapons arms in hand: “Checking their weapons with a celestial”.
 
-**Word-by-word:** तेषामखत्राणि (teṣā—among them + mak—g. स्वर्-आदि + ha—indeed + trāṇi—protected) · संवार्य (having restrained) · दिव्यास्त्रेण (uncertain) · महास्वित् (uncertain) · आवृणोन्महदाकाशं (uncertain) · शरैः (with arrows) · परपुरञ्जयः (para—supreme / other + purañ—city + jayaḥ—victory)
+**Word-by-word:** तेषाम् (gen. pl. m. of तद् — their) · अस्त्राणि (printed अखत्राणि, read अस्त्राणि; acc. pl. n. of अस्त्र — weapons) · संवार्य (gerund of सम् + √वृ — checking) · दिव्यास्त्रेण (instr. sg. m. of दिव्यास्त्र — with a celestial missile) · महास्त्रवित् (printed महास्वित्, read महास्त्रवित्; nom. sg. m. of महास्त्रविद् — master of supreme arms) · आवृणोत् (imperf. 3 sg. of आ + √वृ — veiled) · महत् (acc. sg. n. of महत् — vast) · आकाशं (acc. sg. n. of आकाश — sky) · शरैः (instr. pl. m. of शर — with his shafts) · परपुरञ्जयः (nom. sg. m. of परपुरञ्जय — conqueror of hostile cities)
 
 **Imagery, sound & craft:** Sound and surface meet in weapons and arms: “Checking their weapons with a celestial”.
 
@@ -255,7 +255,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** “With his sharpened arrows, the mighty-armed” — so 1.244.15 sets Vaiśampāyana and arrows in motion.
 
-**Word-by-word:** तेषां (of them) · बाणान्महाबाहुर्मुकुटान्यङ्गदानि (uncertain) · च (and) · चिच्छेद (uncertain) · निशितैर्बाणैः (uncertain) · शराश्चैव (uncertain) · धनूंषि (bows) · च (and)
+**Word-by-word:** तेषां (gen. pl. m. of तद् — their) · बाणान् (acc. pl. m. of बाण — shafts) · महाबाहुः (nom. sg. m. of महाबाहु — mighty-armed hero) · मुकुटानि (acc. pl. n. of मुकुट — diadems) · अङ्गदानि (acc. pl. n. of अङ्गद — armlets) · च (indecl. — and) · चिच्छेद (perf. 3 sg. of √छिद् — sliced apart) · निशितैः (instr. pl. m. of निशित — with sharpened) · बाणैः (instr. pl. m. of बाण — arrows) · शरान् (acc. pl. m. of शर — arrows) · च (indecl. — and) · एव (indecl. — too) · धनूंषि (acc. pl. n. of धनुस् — bows) · च (indecl. — and)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — arrows in “With his sharpened arrows, the mighty-armed”.
 
@@ -271,7 +271,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** Here Arjuna moves (unwilling slay): “Unwilling to slay his adversaries, Pārtha”.
 
-**Word-by-word:** युगानीषान्वरूथानि (uncertain) · यन्त्राणि (yan—in comp. for यद् + trāṇi—protected) · विविधानि (various) · च (and) · अजिघांसन्परान्पार्थश्चिच्छेद (uncertain) · निशितैः (night) · शरैः (with arrows)
+**Word-by-word:** युगानि (acc. pl. n. of युग — yokes) · ईषान् (acc. pl. f. of ईषा — chariot-poles) · वरूथानि (acc. pl. n. of वरूथ — fender-guards) · यन्त्राणि (acc. pl. n. of यन्त्र — gear) · विविधानि (acc. pl. n. of विविध — varied) · च (indecl. — and) · अजिघांसन् (desid. pres. part. nom. sg. m. of √हन् — unwilling to slay) · परान् (acc. pl. m. of पर — adversaries) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · चिच्छेद (perf. 3 sg. of √छिद् — cut asunder) · निशितैः (instr. pl. m. of निशित — whetted) · शरैः (instr. pl. m. of शर — shafts)
 
 **Imagery, sound & craft:** The concrete detail is unwilling and slay: “Unwilling to slay his adversaries, Pārtha”.
 
@@ -287,7 +287,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** 1.244.17 brings Arjuna forward on armour — “Having stripped those great chariot-warriors of”.
 
-**Word-by-word:** विधनुष्कान्विकवचान्विरथांश्च (uncertain) · महारथान् (a gr° chariot) · कृत्वा (having done / made) · पार्थः (Pārtha (Arjuna)) · प्रियां (dear (f.)) · प्रीतः (pleased) · प्रेक्ष्यतामित्यदर्शयत् (uncertain)
+**Word-by-word:** विधनुष्कान् (acc. pl. m. of विधनुष्क — stripped of bows) · विकवचान् (acc. pl. m. of विकवच — armour) · विरथांश् (acc. pl. m. of विरथ — and cars) · च (indecl. — and) · महारथान् (acc. pl. m. of महारथ — those great chariot-warriors) · कृत्वा (gerund of √कृ — having made) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · प्रियां (acc. sg. f. of प्रिया — to his beloved) · प्रीतः (pp. nom. sg. m. of √प्री — the delighted) · प्रेक्ष्यताम् (imper. 3 sg. pass. of प्र + √ईक्ष् — “Look”) · इति (indecl. — saying) · अदर्शयत् (imperf. 3 sg. of √दृश् (caus.) — showed)
 
 **Imagery, sound & craft:** What the eye lands on is armour — “Having stripped those great chariot-warriors of”.
 
@@ -303,7 +303,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** Subhadrā tells Arjuna heart in so many words: “Witnessing that wondrous feat, Subhadrā said”.
 
-**Word-by-word:** सा (she / that) · दृष्टा (having seen) · महदाश्चर्यं (very surprising) · सुभद्रा (Subhadrā) · पार्थमब्रवीत् (pārtham—Pārtha (Arjuna) + abravīt—spoke) · अवाप्तार्थाऽस्मि (uncertain) · भद्रं (good / auspicious) · ते (they / your) · याहि (go!) · पार्थ (Pārtha (Arjuna)) · यथासुखम् (the moon)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · दृष्ट्वा (printed दृष्टा, read दृष्ट्वा; gerund of √दृश् — witnessing) · महत् (acc. sg. n. of महत् — that wondrous) · आश्चर्यं (acc. sg. n. of आश्चर्य — feat) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · पार्थम् (acc. sg. m. of पार्थ — to Pārtha) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · अवाप्तार्था (nom. sg. f. of अवाप्तार्था — my heart’s wish is fulfilled) · अस्मि (pres. 1 sg. of √अस् — I am) · भद्रं (nom. sg. n. of भद्र — blessings) · ते (gen. sg. of त्वद् — upon you) · याहि (imper. 2 sg. of √या — proceed) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · यथासुखम् (indecl. — at your ease)
 
 **Imagery, sound & craft:** “Witnessing that wondrous feat, Subhadrā said”: the visible furniture of the verse is heart.
 
@@ -319,7 +319,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** The move at 1.244.19 is Subhadrā's — “Seeing his army thus checked by”.
 
-**Word-by-word:** स (he / that) · सक्तं (uncertain) · पाण्डुपुत्रेण (pāṇḍu—w.r. for पाण्ड्य and पाण्डु + putr—or पुद् + eṇa—a pronom. base) · समीक्ष्य (having observed) · विपृ्थुर्बलम् (vipṛthur—v.l. for वि-पथ॑ + bal—only Intens. बल्बलीति + am—not-) · त्वरमाणोऽभिसंक्रम्य (tvara—only + mā—do not / may not + ṇo—not / nor + bhi—aspirate of ब + saṃ—together- + kramya—to be treated or attended medically) · स्थीयतामित्यभाषत (uncertain)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · सक्तं (acc. sg. n. of सक्त — thus checked) · पाण्डुपुत्रेण (instr. sg. m. of पाण्डुपुत्र — by Pāṇḍu’s son) · समीक्ष्य (gerund of सम् + ईक्ष् — seeing) · विपृथुः (printed विपृ्थुर्, read विपृथुः; nom. sg. m. of विपृथु — Vipṛthu) · बलम् (acc. sg. n. of बल — his army) · त्वरमाणः (pres. part. nom. sg. m. of √त्वर् — hastening) · अभिसंक्रम्य (gerund of अभि + सम् + √क्रम् — forward) · स्थीयताम् (imper. 3 sg. pass. of √स्था — stand fast) · इति (indecl. — saying) · अभाषत (imperf. 3 sg. middle of √भाष् — called out)
 
 **Imagery, sound & craft:** The picture hangs on army and son, set down in “Seeing his army thus checked by”.
 
@@ -335,7 +335,7 @@ The range opens at 1.244.1 with Kṛṣṇa — by the command of the lord of me
 
 **What happens:** At 1.244.20, Subhadrā moves — “Thereupon the Yādavas did not transgress” — and the turn falls on ocean shore.
 
-**Word-by-word:** ततः (then / from that) · सेनापतेर्वाक्यं (uncertain) · नात्यवर्तन्त (uncertain) · यादवाः (the Yādavas) · सागरे (an ocean) · मारुतो्धूता (mā—do not / may not + ruto—sounded + dhūtā—a wife) · वेलामिव (velām—limit + iva—like) · महोर्मयः (uncertain)
+**Word-by-word:** ततः (indecl. — thereupon) · सेनापतेः (gen. sg. m. of सेनापति — commander’s) · वाक्यं (acc. sg. n. of वाक्य — word) · नात्यवर्तन्त (imperf. 3 pl. of न + अति + √वृत् — did not transgress) · यादवाः (nom. pl. m. of यादव — the Yādavas) · सागरे (loc. sg. m. of सागर — of the ocean) · मारुतोधूताः (printed मारुतो्धूता, read मारुतोधूताः; nom. pl. m. of मारुतोधूत — whipped by the wind) · वेलाम् (acc. sg. f. of वेला — the shore) · इव (indecl. — just as) · महोर्मयः (nom. pl. m. of महोर्मि — the great waves)
 
 **Imagery, sound & craft:** Sound and surface meet in ocean and shore: “Thereupon the Yādavas did not transgress”.
 

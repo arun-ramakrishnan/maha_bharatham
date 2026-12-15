@@ -19,7 +19,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** Narration carries 1.253.21: Garuḍa — “Garutmat swooped down from the sky upon Kṛṣṇa and” — with the circumstance “Garutmat swooped down from the sky upon Kṛṣṇa and Pāṇḍava, eager to strike them with …” setting the stage.
 
-**Word-by-word:** गरुत्मान्वज्जसदृशैः (uncertain) · पक्षतुण्डनखैस्तथा (a symbol. N. of the number two + beak + talon / nail (instr. pl.) + so / thus) · प्र्तुकामो (uncertain) · न्यपतदाकाशात्कृष्णपाण्डवौ (uncertain)
+**Word-by-word:** गरुत्मान् (nom. sg. m. of गरुत्मत् — winged one) · वज्रसदृशैः (printed वज्जसदृशैः, read वज्रसदृशैः; instr. pl. m. — resembling thunderbolts) · पक्षतुण्डनखैः (instr. pl. m. — with wings, beaks and talons) · तथा (indecl. — likewise) · प्रतिकामः (printed प्र्तुकामो, read प्रतिकामः; nom. sg. m. — eager) · न्यपतत् (imperf. 3 sg. of ni + √पत् — swooped down) · आकाशात् (abl. sg. m. — from the sky) · कृष्णपाण्डवौ (acc. du. m. — Kṛṣṇa and Pāṇḍava)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.21 at “from the sky upon Kṛṣṇa and Pāṇḍava, eager”: the light of the scene carries the verse's sensory weight.
 
@@ -35,7 +35,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** What happens at 1.253.22: “Likewise, hosts of serpents with blazing mouths rushed near” — the narration presents Arjuna amid “Likewise, hosts of serpents with blazing mouths rushed near Pāṇḍava, spewing forth dreadful venom”.
 
-**Word-by-word:** तथैवोरगसङ्गाताः (uncertain) · पाण्डवस्य (a Pāṇḍava (of (gen. sg.))) · समीपतः (from nearby) · उत्सृजन्तो (up + producing + m. end (voc. / m. nom. sg.)) · विषं (poison (acc.)) · घोरं (dreadful (acc.)) · निपेतुर्ज्वलिताननाः (uncertain)
+**Word-by-word:** तथा (indecl. — likewise) · एव (indecl. — indeed) · उरगसङ्घाताः (printed उरगसङ्गाताः, read उरगसङ्घाताः; nom. pl. m. — hosts of serpents) · पाण्डवस्य (gen. sg. m. — of Pāṇḍava) · समीपतः (indecl. — near) · उत्सृजन्तः (printed उत्सृजन्तो, read उत्सृजन्तः; pres. part. nom. pl. m. of ud + √सृज् — emitting) · विषम् (acc. sg. n. — poison) · घोरम् (acc. sg. n. — dreadful) · निपेतुः (perfect 3 pl. of ni + √पत् — fell) · ज्वलिताननाः (nom. pl. m. — blazing-mouthed)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.22 at “serpents with blazing mouths rushed near Pāṇḍava, spewing”: the burning itself carries the verse's sensory weight.
 
@@ -51,7 +51,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.23 is narrated action rather than speech: “Pārtha sliced them to pieces with arrows bathed in”, unfolding as “Pārtha sliced them to pieces with arrows bathed in the fire of his wrath, and …”.
 
-**Word-by-word:** तांश्चकर्त (and them (acc. pl.) + separation) · शरैः (with arrows) · पार्थः (Pārtha (Arjuna)) · सरोषाग्रिसमुक्षितैः (uncertain) · विविशुश्चापि (uncertain) · तं (him / that) · दीप्तं (splendour (acc. sg.)) · देहाभावाय (body (f. nom. / instr. sg.) + state / feeling (to (dat.))) · पावकम् (fire (Pāvaka) (acc. sg.))
+**Word-by-word:** तान् (acc. pl. m. of तद् — them) · चकर्त (perfect 3 sg. of √कृत् — cut) · शरैः (instr. pl. m. — with arrows) · पार्थः (nom. sg. m. — Pārtha) · सरोषाग्निसमुक्षितैः (printed सरोषाग्रिसमुक्षितैः, read सरोषाग्निसमुक्षितैः; instr. pl. m. — fired with wrathful flame) · विविशुः (perfect 3 pl. of √विश् — entered) · च (indecl. — and) · अपि (indecl. — also) · तम् (acc. sg. m. of तद् — that) · दीप्तम् (pp. acc. sg. m. of √दीप् — blazing) · देहाभावाय (dat. sg. m. — for dissolution of the body) · पावकम् (acc. sg. m. — Fire)
 
 **Imagery, sound & craft:** 1.253.23 paints with “in the fire of his wrath, and they”; the fire there is the verse's visual anchor.
 
@@ -67,7 +67,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** What happens at 1.253.24: “Then gods, together with Gandharvas, Yakṣas, Rākṣasas, and Pannagas” — the narration presents the narration amid “Then gods, together with Gandharvas, Yakṣas, Rākṣasas, and Pannagas, sprang upward eager for battle, uttering …”.
 
-**Word-by-word:** ततः (then) · सुराः (the gods) · सगन्धर्वा (with Gandharvas) · यक्षराक्षसपन्नगाः (Yakṣas, Rākṣasas, and serpents) · उत्पेतुर्नादमतुलमुत्सृजन्तो (uncertain) · रणार्थिनः (desiring battle)
+**Word-by-word:** ततः (indecl. — then) · सुराः (nom. pl. m. — gods) · सगन्धर्वाः (printed सगन्धर्वा, read सगन्धर्वाः; nom. pl. m. — with the Gandharvas) · यक्षराक्षसपन्नगाः (nom. pl. m. — Yakṣas, Rākṣasas and serpents) · उत्पेतुः (perfect 3 pl. of ud + √पत् — flew up) · नादम् (acc. sg. m. — roar) · अतुलम् (acc. sg. m. — incomparable) · उत्सृजन्तः (printed उत्सृजन्तो, read उत्सृजन्तः; pres. part. nom. pl. m. of ud + √सृज् — sending forth) · रणार्थिनः (nom. pl. m. — desirous of battle)
 
 **Imagery, sound & craft:** 1.253.24 works mainly through speech and report: “Then gods, together with Gandharvas, Yakṣas, Rākṣasas, and” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -83,7 +83,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.25 is narrated action rather than speech: “With arms raised wielding iron lances, discuses, stones, and”, unfolding as “With arms raised wielding iron lances, discuses, stones, and slings, their energy inflamed with wrath, …”.
 
-**Word-by-word:** अयःकणपचक्रास्मभुशुण्ड्युद्यतबाहवः (uncertain) · कृष्णपार्थौं (Kṛṣṇa and Pārtha (acc.)) · जिघांसन्तः (desiring to kill (pl.)) · क्रोधसंमूर्च्छितौजसः (fainted with anger? (du. (nom./acc.)) + f. exhaustion (m. nom. sg.))
+**Word-by-word:** अयःकणपचक्रास्मभुशुण्ड्युद्यतबाहवः (nom. pl. m. — with arms upraised holding iron maces, discs, stones and clubs) · कृष्णपार्थौ (printed कृष्णपार्थौम्, read कृष्णपार्थौ; acc. du. m. — Kṛṣṇa and Pārtha) · जिघांसन्तः (pres. part. nom. pl. m. of √हन् — wishing to slay) · क्रोधसंमूर्च्छितौजसः (nom. pl. m. — whose might is inflamed with wrath)
 
 **Imagery, sound & craft:** At 1.253.25 the craft lies in arrangement — “With arms raised wielding iron lances, discuses, stones” set against “With arms raised wielding iron lances” gives the verse its contour.
 
@@ -99,7 +99,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.26 is narrated action rather than speech: “As they shouted boasts and loosed a hail of”, unfolding as “As they shouted boasts and loosed a hail of weapons, Bībhatsu lopped off their heads …”.
 
-**Word-by-word:** तेषामतिव्याहरतां (of them + not / un- + m. N. of a Brāhman (f. nom. / instr. sg.) + necklace + her / that) · शख्खरवर्षं (uncertain) · प्रमुञ्चताम् (uncertain) · प्रममाथोत्तमाङ्गानि (uncertain) · बीभत्सुर्निशितैः (uncertain) · शरैः (with arrows)
+**Word-by-word:** तेषाम् (gen. pl. m. of तद् — of them) · अतिव्याहरताम् (pres. part. gen. pl. m. of ati + vi + ā + √वच् — shouting) · शस्त्रवर्षम् (printed शख्खरवर्षम्, read शस्त्रवर्षम्; acc. sg. n. — shower of weapons) · प्रमुञ्चताम् (pres. part. gen. pl. m. of pra + √मुच् — as they loosed) · प्रममाथ (perfect 3 sg. of pra + √मथ् — crushed) · उत्तमाङ्गानि (acc. pl. n. — heads) · बीभत्सुः (nom. sg. m. — Bībhatsu) · निशितैः (instr. pl. m. — sharp) · शरैः (instr. pl. m. — arrows)
 
 **Imagery, sound & craft:** 1.253.26 paints with “with sharpened arrows”; the arrows there is the verse's visual anchor.
 
@@ -115,7 +115,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** Narration carries 1.253.27: Kṛṣṇa — “And Kṛṣṇa of exceeding radiance, destroyer of foes, wrought” — with the circumstance “And Kṛṣṇa of exceeding radiance, destroyer of foes, wrought a mighty slaughter among the hosts …” setting the stage.
 
-**Word-by-word:** कृष्णश्च (and Kṛṣṇa) · सुमहातेजाश्चक्रेणारिविनाशनः (uncertain) · दैत्यदानवसङ्गानां (m. a son of Diti + Dānava + he / that (?) + n. singing (acc. sg. f.)) · चकार (made) · कदनं (slaughter (acc.)) · महत् (great)
+**Word-by-word:** कृष्णः (nom. sg. m. — Kṛṣṇa) · च (indecl. — and) · सुमहातेजाः (nom. sg. m. — of great splendour) · चक्रेण (instr. sg. n. of चक्र — with discus) · अरिविनाशनः (nom. sg. m. — destroyer of foes) · दैत्यदानवसङ्घानाम् (printed दैत्यदानवसङ्गानाम्, read दैत्यदानवसङ्घानाम्; gen. pl. m. — of hosts of Daityas and Dānavas) · चकार (perfect 3 sg. of √कृ — made) · कदनम् (acc. sg. n. — slaughter) · महत् (acc. sg. n. — great)
 
 **Imagery, sound & craft:** 1.253.27 paints with “with his discus”; the discus there is the verse's visual anchor.
 
@@ -131,7 +131,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.28 proceeds by report: “Others, pierced by arrows and driven back by the force of the discus, stood checked …”, crystallised in “Others, pierced by arrows and driven back by the”.
 
-**Word-by-word:** अथापरे (now / then (f. nom. / instr. sg.) + supreme / other (loc. sg.)) · शरैर्विद्धाश्चक्रवेगेरितास्तथा (uncertain) · वेलामिव (n. a garden (acc. sg. f.) + like) · समासाद्य (having approached) · व्यतिष्ठन्नमितौजसः (uncertain)
+**Word-by-word:** अथ (indecl. — then) · अपरे (nom. pl. m. — others) · शरैः (instr. pl. m. — with arrows) · विद्धाः (pp. nom. pl. m. of √व्यध् — pierced) · चक्रवेगेरिताः (pp. nom. pl. m. of √ईर् — driven by the discus speed) · तथा (indecl. — likewise) · वेलाम् (acc. sg. f. — shore) · इव (indecl. — like) · समासाद्य (gerund of sam + ā + √सद् — having reached) · व्यतिष्ठन् (imperf. 3 pl. of vi + √स्था — stood) · अमितौजसः (nom. pl. m. — of immeasurable might)
 
 **Imagery, sound & craft:** The named weapon — “pierced by arrows and driven back by the” — is practical, not ornamental: it is what will be raised, strung, or hurled next. (1.253.28)
 
@@ -147,7 +147,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** What happens at 1.253.29: “Then Śakra, supreme lord of the thirty gods, fiercely” — the narration presents Indra amid “Then Śakra, supreme lord of the thirty gods, fiercely enraged, mounted his white elephant and …”.
 
-**Word-by-word:** ततः (then) · शक्रोऽतिसंक्रुद्धश्रिदशानां (uncertain) · महेश्वरः (m. a great lord (m. nom. sg.)) · पाण्डुरं (f. Glycine Debilis (acc. sg.)) · गजमास्थाय (elephant + do not / may not (nom. sg.) + aspirate of the preceding letter (to (dat.))) · तावुभौ (uncertain) · समुपाद्रवत् (uncertain)
+**Word-by-word:** ततः (indecl. — then) · शक्रः (nom. sg. m. — Śakra) · अतिसंक्रुद्धः (printed अतिसंक्रुद्धः, read अतिसंक्रुद्धः; pp. nom. sg. m. — highly enraged) · त्रिदशानाम् (printed श्रिदशानाम्, read त्रिदशानाम्; gen. pl. m. — of the gods) · महेश्वरः (nom. sg. m. — great lord) · पाण्डुरम् (acc. sg. m. — white) · गजम् (acc. sg. m. — elephant) · आस्थाय (gerund of ā + √स्था — mounting) · तौ (acc. du. m. of तद् — those two) · उभौ (acc. du. m. — both) · समुपाद्रवत् (imperf. 3 sg. of sam + upa + ā + √द्रु — rushed upon)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.29 at “his white elephant and rushed at those two”: the creatures present carries the verse's sensory weight.
 
@@ -163,7 +163,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** The verse (1.253.30) shows the narration in action — “Swiftly seizing his thunderbolt, that slayer of Asuras unleashed” — in the circumstance “Swiftly seizing his thunderbolt, that slayer of Asuras unleashed the Vajra missile and declared to …”.
 
-**Word-by-word:** वेगेनाशनिमादाय (uncertain) · वज्जमस्तरं (uncertain) · च (and) · सोऽसूजत् (uncertain) · हतावेताविति (uncertain) · प्राह (said) · सुरानसुरसूदनः (uncertain)
+**Word-by-word:** वेगेन (instr. sg. m. — swiftly) · अशनिम् (acc. sg. f. — thunderbolt) · आदाय (gerund of ā + √दा — taking) · वज्रमस्त्रम् (printed वज्जमस्तरम्, read वज्रमस्त्रम्; acc. sg. n. — thunderbolt weapon) · च (indecl. — and) · सः (nom. sg. m. of तद् — he) · असृजत् (imperf. 3 sg. of √सृज् — hurled) · हतौ (pp. nom. du. m. of √हन् — slain) · एतौ (nom. du. m. of एतद् — these two) · इति (indecl. — thus) · प्राह (perfect 3 sg. of √आह् — said) · सुरान् (acc. pl. m. — to the gods) · असुरसूदनः (nom. sg. m. — slayer of Asuras)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.30 at “the Vajra missile and declared to the gods”: the weapon in hand carries the verse's sensory weight.
 
@@ -179,7 +179,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** Narration carries 1.253.31: the narration — “Then, beholding the great thunderbolt upraised by the king” — with the circumstance “Then, beholding the great thunderbolt upraised by the king of the gods, the other celestials …” setting the stage.
 
-**Word-by-word:** ततः (then) · समुद्यतां (together + f. raising (acc. sg. f.)) · दृष्टा (seen) · देवेन्द्रेण (uncertain) · महाशनिम् (great +  (acc. sg. (sandhi)) + interj. MaitrS) · जगृहुः (they seized / took) · सर्वशत्राणि (uncertain) · स्वानि (one's own) · स्वानि (one's own) · सुरास्तथा (good / well + m. uproar (imper.) + aspirate of the preceding letter (f. nom. / instr. sg.))
+**Word-by-word:** ततः (indecl. — then) · समुद्यताम् (pp. acc. sg. f. of sam + ud + √यत् — upraised) · दृष्ट्वा (printed दृष्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · देवेन्द्रेण (instr. sg. m. — by Indra) · महाशनिम् (acc. sg. f. — great thunderbolt) · जगृहुः (perfect 3 pl. of √ग्रह् — seized) · सर्वशस्त्राणि (printed सर्वशत्राणि, read सर्वशस्त्राणि; acc. pl. n. — all weapons) · स्वानि (acc. pl. n. — their own) · स्वानि (acc. pl. n. — their own) · सुराः (nom. pl. m. — gods) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The image-field of 1.253.31 is verbal: “Then, beholding the great thunderbolt upraised by the” summons the scene by statement, not by figure.
 
@@ -195,7 +195,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** The verse (1.253.32) shows Varuṇa in action — “Yama took up the staff of Time, O king” — in the circumstance “Yama took up the staff of Time, O king, and the lord of wealth his …”.
 
-**Word-by-word:** कालदण्डं (m. the staff of death (acc. sg.)) · यमो (whom (voc. / m. nom. sg.)) · राजन् (king) · गदां (Gada (acc. sg. f.)) · चैव (and indeed) · धनेश्वरः (m. ‘treasure-lord’ (m. nom. sg.)) · पाशांश्च (uncertain) · तत्र (there) · वरुणो (Varuṇa (voc. / m. nom. sg.)) · विचित्रां (f. a white deer (acc. sg. f.)) · च (and) · तथाऽशनिम् (so / thus +  (acc. sg. (sandhi)) + interj. MaitrS)
+**Word-by-word:** कालदण्डम् (acc. sg. m. — rod of Time) · यमः (printed यमो, read यमः; nom. sg. m. — Yama) · राजन् (voc. sg. m. — O king) · गदाम् (acc. sg. f. — mace) · च (indecl. — and) · एव (indecl. — indeed) · धनेश्वरः (nom. sg. m. — lord of wealth) · पाशान् (acc. pl. m. — nooses) · च (indecl. — and) · तत्र (indecl. — there) · वरुणः (printed वरुणो, read वरुणः; nom. sg. m. — Varuṇa) · विचित्राम् (acc. sg. f. — wondrous) · च (indecl. — and) · तथा (indecl. — likewise) · अशनिम् (acc. sg. f. — thunderbolt)
 
 **Imagery, sound & craft:** The picture in 1.253.32 is “wealth his mace, while Varuṇa seized his nooses” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -211,7 +211,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.33 proceeds by report: “Skanda, grasping his spear, stood unmoving like Mount Meru, and the two Aśvins also took …”, crystallised in “Skanda, grasping his spear, stood unmoving like Mount Meru”.
 
-**Word-by-word:** स्कन्दः (m. anything which jumps or hops (m. nom. sg.)) · शक्तिं (power (-ṃ)) · समादाय (together + having taken) · तस्थौ (he stood) · मेरुरिवाचलः (uncertain) · ओषधीर्दीप्यमानाश्च (uncertain) · जगृहातेऽश्विनावपि (uncertain)
+**Word-by-word:** स्कन्दः (nom. sg. m. — Skanda) · शक्तिम् (acc. sg. f. — spear) · समादाय (gerund of sam + ā + √दा — taking) · तस्थौ (perfect 3 sg. of √स्था — stood) · मेरुः (nom. sg. m. — Meru) · इव (indecl. — like) · अचलः (nom. sg. m. — mountain) · ओषधीः (acc. pl. f. — herbs) · दीप्यमानाः (pres. part. nom. pl. f. of √दीप् — blazing) · च (indecl. — and) · जगृहाते (perfect 3 du. of √ग्रह् — the two took) · अश्विनौ (nom. du. m. — the two Aśvins) · अपि (indecl. — also)
 
 **Imagery, sound & craft:** Imagery at 1.253.33 gathers around “took up blazing medicinal herbs”: the burning itself is what the eye is asked to rest on.
 
@@ -227,7 +227,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** At 1.253.34 the telling itself moves: “Dhātṛseized a bow, Jaya a pestle-club, and mighty Tvaṣṭṛin”; what has happened is “Dhātṛseized a bow, Jaya a pestle-club, and mighty Tvaṣṭṛin his wrath laid hold of a …”.
 
-**Word-by-word:** जगृहे (he took) · च (and) · धनुर्धाता (uncertain) · मुसलं (uncertain) · तु (but / indeed) · जयस्तथा (victory (nom. sg.) + that + alas) · पर्वतं (mountain (acc.)) · चापि (and also) · जग्राह (seized) · क्रुद्धस्वष्टा (uncertain) · महाबलः (mighty)
+**Word-by-word:** जगृहे (perfect 3 sg. mid. of √ग्रह् — took) · च (indecl. — and) · धनुः (acc. sg. n. — bow) · धाता (nom. sg. m. — Dhātṛ) · मुसलम् (acc. sg. n. — pestle) · तु (indecl. — but) · जयः (nom. sg. m. — Jaya) · तथा (indecl. — likewise) · पर्वतम् (acc. sg. m. — mountain) · च (indecl. — and) · अपि (indecl. — also) · जग्राह (perfect 3 sg. of √ग्रह् — seized) · क्रुद्धः (printed क्रुद्धस्, read क्रुद्धः; pp. nom. sg. m. of √क्रुध् — enraged) · त्वष्टा (nom. sg. m. — Tvaṣṭṛ) · महाबलः (nom. sg. m. — mighty)
 
 **Imagery, sound & craft:** 1.253.34 paints with “Dhātṛseized a bow, Jaya a pestle-club, and mighty”; the bow there is the verse's visual anchor.
 
@@ -243,7 +243,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.35 proceeds by report: “Aṃśa took up a spear, the god Mṛtyu a battle-axe, and Aryaman too strode forth …”, crystallised in “Aṃśa took up a spear, the god Mṛtyu a”.
 
-**Word-by-word:** अंशस्तु (uncertain) · शक्तिं (power (-ṃ)) · जग्राह (seized) · मृत्युर्देवः (uncertain) · परश्वधम् (uncertain) · प्रगृह्य (forth / very + having grasped) · परिघं (around + f. a stroke (acc. sg.)) · घोरं (dreadful (acc.)) · विचचारार्यमा (uncertain) · अपि (also / even)
+**Word-by-word:** अंशः (nom. sg. m. — Aṃśa) · तु (indecl. — but) · शक्तिम् (acc. sg. f. — spear) · जग्राह (perfect 3 sg. of √ग्रह् — seized) · मृत्युः (nom. sg. m. — Death) · देवः (nom. sg. m. — god) · परश्वधम् (acc. sg. m. — axe) · प्रगृह्य (gerund of pra + √ग्रह् — having seized) · परिघम् (acc. sg. m. — iron bludgeon) · घोरम् (acc. sg. m. — dreadful) · विचचार (perfect 3 sg. of vi + √चर् — ranged) · अर्यमा (nom. sg. m. — Aryaman) · अपि (indecl. — also)
 
 **Imagery, sound & craft:** The picture in 1.253.35 is “up a spear, the god Mṛtyu a battle-axe” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -259,7 +259,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.36 proceeds by report: “Mitra stood firm grasping a razor-edged discus, while Pūṣan, Bhaga, and Savitṛ, filled with wrath, …”, crystallised in “Mitra stood firm grasping a razor-edged discus, while Pūṣan”.
 
-**Word-by-word:** मित्रश्च (uncertain) · क्षुरपर्यन्तं (uncertain) · चक्रमादाय (a potter's wheel (acc. sg.) + having taken) · तस्थिवान् (n. that which is stationary (loc. sg.) + or (acc. sg. (sandhi))) · पूषा (f. N. of the third Kalā of the moon) · भगश्च (uncertain) · संक्रुद्धरः (uncertain) · सविता (uncertain) · च (and) · विशांपते (O lord of the people)
+**Word-by-word:** मित्रः (nom. sg. m. — Mitra) · च (indecl. — and) · क्षुरपर्यन्तम् (acc. sg. n. — razor-edged) · चक्रम् (acc. sg. n. — discus) · आदाय (gerund of ā + √दा — taking) · तस्थिवान् (perfect part. nom. sg. m. of √स्था — stood) · पूषा (nom. sg. m. — Pūṣan) · भगः (nom. sg. m. — Bhaga) · च (indecl. — and) · संक्रुद्धाः (printed संक्रुद्धरः, read संक्रुद्धाः; pp. nom. pl. m. of sam + √क्रुध् — enraged) · सविता (nom. sg. m. — Savitṛ) · च (indecl. — and) · विशांपते (voc. sg. m. — O lord of men)
 
 **Imagery, sound & craft:** The picture in 1.253.36 is “a razor-edged discus, while Pūṣan, Bhaga, and Savitṛ” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -275,7 +275,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.37 proceeds by report: “Rushed upon Kṛṣṇa and Pārtha with bows and swords raised; so too did the Rudras, …”, crystallised in “Rushed upon Kṛṣṇa and Pārtha with bows and swords”.
 
-**Word-by-word:** रुद्राश्च (uncertain) · वसवश्चैव (uncertain) · मरुतश्च (uncertain) · महाबलाः (the mighty-armed)
+**Word-by-word:** रुद्राः (nom. pl. m. — Rudras) · च (indecl. — and) · वसवः (nom. pl. m. — Vasus) · च (indecl. — and) · एव (indecl. — indeed) · मरुतः (nom. pl. m. — Maruts) · च (indecl. — and) · महाबलाः (nom. pl. m. — mighty)
 
 **Imagery, sound & craft:** The verse's picture at 1.253.37 rests on the concrete phrase “Rushed upon Kṛṣṇa and Pārtha with bows and”, held against “Rushed upon Kṛṣṇa and Pārtha with bows and swords raised”.
 
@@ -291,7 +291,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** 1.253.38 proceeds by report: “As well as the Viśvedevas and the Sādhyas, blazing with their own splendor; these and …”, crystallised in “As well as the Viśvedevas and the Sādhyas, blazing”.
 
-**Word-by-word:** विश्वेदेवास्तथा (f. the earth (loc. sg.) + and the gods likewise) · साध्या (f. N. of a daughter of Dakṣa and wife of Dharma or Manu) · दीप्यमानाः (uncertain) · स्वतेजसा (own + n. absence of brightness or vigour (f. nom. / instr. sg.)) · एते (these (nom. pl.)) · चान्ये (and others) · च (and) · बहवो (many) · देवास्तौ (uncertain) · पुरुषोत्तमौ (uncertain)
+**Word-by-word:** विश्वेदेवाः (nom. pl. m. — Viśvedevas) · तथा (indecl. — likewise) · साध्याः (printed साध्या, read साध्याः; nom. pl. m. — Sādhyas) · दीप्यमानाः (pres. part. nom. pl. m. of √दीप् — blazing) · स्वतेजसा (instr. sg. n. — with their own splendour) · एते (nom. pl. m. of एतद् — these) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · च (indecl. — and) · बहवः (printed बहवो, read बहवः; nom. pl. m. — many) · देवाः (nom. pl. m. — gods) · तौ (nom. du. m. of तद् — those two) · पुरुषोत्तमौ (nom. du. m. — the two supreme men)
 
 **Imagery, sound & craft:** The picture in 1.253.38 is “the Sādhyas, blazing with their own splendor; these” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -307,7 +307,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** Narration carries 1.253.39: Kṛṣṇa — “Advanced against those two supreme men, Kṛṣṇa and Pārtha” — with the circumstance “Advanced against those two supreme men, Kṛṣṇa and Pārtha, eager to slay them; then wondrous …” setting the stage.
 
-**Word-by-word:** कृष्णपार्थौ (Kṛṣṇa and Pārtha (the two)) · जिघांसन्तः (desiring to kill (pl.)) · प्रतीयुर्विविधायुधाः (uncertain) · तत्राद्धुतान्यदृश्यन्त (uncertain) · निमित्तानि (down / in + f. anything set up or erected + those (n.)) · महाहवे (great + fire or the god of fire (loc. sg.))
+**Word-by-word:** कृष्णपार्थौ (acc. du. m. — Kṛṣṇa and Pārtha) · जिघांसन्तः (pres. part. nom. pl. m. of √हन् — wishing to slay) · प्रति (indecl. — towards) · ईयुः (printed ईयुर्, read ईयुः; perfect 3 pl. of √इ — advanced) · विविधायुधाः (nom. pl. m. — bearing various weapons) · तत्र (indecl. — there) · अद्भुतानि (printed अद्धुतानि, read अद्भुतानि; nom. pl. n. — wondrous) · अदृश्यन्त (imperf. pass. 3 pl. of √दृश् — were seen) · निमित्तानि (nom. pl. n. — portents) · महाहवे (loc. sg. m. — in the great battle)
 
 **Imagery, sound & craft:** The image-field of 1.253.39 is verbal: “Advanced against those two supreme men, Kṛṣṇa and” summons the scene by statement, not by figure.
 
@@ -323,7 +323,7 @@ The first step, at 1.253.21, is Garuḍa — “Garutmat swooped down from the s
 
 **What happens:** Narration carries 1.253.40: Indra — “yet beholding Śakra thus enraged along with all the” — with the circumstance “Resembling the end of the age and bewildering all beings; yet beholding Śakra thus enraged …” setting the stage.
 
-**Word-by-word:** युगान्तसमरूपाणि (uncertain) · भूतसंमोहनानि (again (imper.) + he / that (-ṃ) + delusion (acc. sg. (sandhi)) + mouth (loc. sg.)) · च (and) · तथा (so / thus) · दृष्ट्या (by sight / at the sight) · सुसंख्धं (uncertain) · शक्रं (Śakra (Indra) (acc. sg.)) · देवैः (god (instr. pl.)) · सहाच्युतौ (uncertain)
+**Word-by-word:** युगान्तसमरूपाणि (nom. pl. n. — resembling the end of an age) · भूतसंमोहनानि (nom. pl. n. — bewildering beings) · च (indecl. — and) · तथा (indecl. — likewise) · दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — having seen) · सुसंरब्धम् (printed सुसंख्धम्, read सुसंरब्धम्; pp. acc. sg. m. — highly enraged) · शक्रम् (acc. sg. m. — Śakra) · देवैः (instr. pl. m. — with gods) · सह (indecl. — together) · अच्युतौ (nom. du. m. — the two Acyutas)
 
 **Imagery, sound & craft:** 1.253.40 works mainly through speech and report: “yet beholding Śakra thus enraged along with all” is a spoken picture, and its force is in the saying rather than in simile.
 

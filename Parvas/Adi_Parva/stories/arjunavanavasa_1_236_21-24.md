@@ -31,7 +31,7 @@ The range opens at 1.236.21 with the verse — ‘we descended to that spot with
 
 **What happens:** the verse is the mover at 1.236.21: “‘we descended to that spot with”, which puts desire austerity on the table.
 
-**Word-by-word:** अवतीर्णाः (alighted) · स्म (indeed (past marker)) · तं (him / that) · देशं (country) · तपोविघ्नचिकीर्षया (tapo—austerity + vighna—a breaker + cikīrṣayā—desire for) · अहं (I) · च (and) · सौरभेयी (Saurabheyī) · च (and) · समीची (Samīcī) · बुद्धुदा (uncertain) · लता (Latā)
+**Word-by-word:** अवतीर्णाः (pp. nom. pl. f. of अव + √तॄ — descended) · स्म (indecl. — past marker) · तं (acc. sg. m. of तद् — that) · देशं (acc. sg. m. of देश — spot) · तपोविघ्नचिकीर्षया (instr. sg. f. of तपोविघ्नचिकीर्षा — with the desire to obstruct his austerity) · अहं (nom. sg. of अस्मद् — I) · च (indecl. — and) · सौरभेयी (nom. sg. f. of सौरभेयी — Saurabheyī) · च (indecl. — and) · समीची (nom. sg. f. of समीची — Samīcī) · बुद्बुदा (printed बुद्धुदा, read बुद्बुदा; nom. sg. f. of बुद्बुदा — Budbudā) · लता (nom. sg. f. of लता — Latā)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — desire and austerity in “‘we descended to that spot with”.
 
@@ -47,7 +47,7 @@ The range opens at 1.236.21 with the verse — ‘we descended to that spot with
 
 **What happens:** 1.236.22 has the verse moves approached brahmin: “All together we approached that brahmin”.
 
-**Word-by-word:** यौगपद्येन (simultaneously) · तं (him / that) · विप्रमभ्यगच्छाम (uncertain) · भारत (Bhārata (descendant of Bharata)) · गायन्त्योऽथ (agā—a snake  L + yant—in comp. for यद् + yo—who + aspirate of the preceding letter) · हसन्त्यश्च (ha—indeed + santyaś—bestowing gifts + ca—and) · लोभयित्वा (uncertain) · च (and) · तं (him / that) · द्विजं (twice-born)
+**Word-by-word:** यौगपद्येन (instr. sg. n. of यौगपद्य — all together) · तं (acc. sg. m. of तद् — that) · विप्रम् (acc. sg. m. of विप्र — brahmin) · अभ्यगच्छाम (imperf. 1 pl. of अभि + √गम् — we approached) · भारत (voc. sg. m. of भारत — O Bharata) · गायन्त्यः (pres. part. nom. pl. f. of √गै — singing) · अथ (indecl. — and) · हसन्त्यः (pres. part. nom. pl. f. of √हस् — laughing) · च (indecl. — and) · लोभयित्वा (caus. gerund of √लुभ् — seeking to entice) · च (indecl. — and) · तं (acc. sg. m. of तद् — him) · द्विजं (acc. sg. m. of द्विज — twice-born sage)
 
 **Imagery, sound & craft:** The concrete detail is approached and brahmin: “All together we approached that brahmin”.
 
@@ -63,7 +63,7 @@ The range opens at 1.236.21 with the verse — ‘we descended to that spot with
 
 **What happens:** The verse opens with the verse in play — “unshaken, that man of mighty splendor” — before attention shifts to mind austerity.
 
-**Word-by-word:** स (he / that) · च (and) · नास्मासु (I am not) · कृतवान्मनो (kṛt—only ifc + avān—down- + mano—in comp. for मनस्) · वीर (hero) · कथंचन (kathaṃ—how? + ca—and + na—not) · नाकम्पत (nākam—the sun + pata—flying) · महातेजाः (of great radiance) · स्थितस्तपसि (sthitas—standing + tapasi—austerity) · निर्मले (nir—out- + male—camphor)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · च (indecl. — yet) · न (indecl. — not) · अस्मासु (loc. pl. of अस्मद् — toward us) · कृतवान् (pp. nom. sg. m. of √कृ — turned) · मनः (printed मनो, read मनः; acc. sg. n. of मनस् — his mind) · वीर (voc. sg. m. of वीर — O hero) · कथंचन (indecl. — in the slightest) · नाकम्पत (imperf. 3 sg. of √कम्प् — was not shaken) · महातेजाः (nom. sg. m. of महातेजस् — of mighty splendor) · स्थितः (pp. nom. sg. m. of √स्था — remained firm) · तपसि (loc. sg. n. of तपस् — in austerity) · निर्मले (loc. sg. n. of निर्मल — spotless)
 
 **Imagery, sound & craft:** What the eye lands on is mind and austerity — “unshaken, that man of mighty splendor”.
 
@@ -79,7 +79,7 @@ The range opens at 1.236.21 with the verse — ‘we descended to that spot with
 
 **What happens:** What moves at 1.236.24 is the verse with anger crocodiles in hand: “Then that brahmin, provoked to anger”.
 
-**Word-by-word:** सोऽशपत्कुपितोऽस्मांस्तु (N. of a river + śapat—a curse + kupito—provoked + as—not- + māṃs—flesh + tu—but / indeed) · ब्राह्मणः (Brahmin) · क्षत्रियर्षभ (uncertain) · ग्राहभूता (having become a crocodile) · जले (in water) · यूयं (you (pl.)) · चरिष्यथ (ca—and + riṣ—injury or an injurer + ya—who / which + tha—aspirate of the preceding letter) · शतं (hundred) · समाः (together-)
+**Word-by-word:** सः (nom. sg. m. of तद् — that brahmin) · अशपत् (imperf. 3 sg. of √शप् — cursed) · कुपितः (pp. nom. sg. m. of √कुप् — provoked to anger) · अस्मान् (acc. pl. of अस्मद् — us) · तु (indecl. — then) · ब्राह्मणः (nom. sg. m. of ब्राह्मण — brahmin) · क्षत्रियर्षभ (voc. sg. m. of क्षत्रियर्षभ — O bull of the kṣatriyas) · ग्राहभूताः (nom. pl. f. of ग्राहभूता — having become crocodiles) · जले (loc. sg. n. of जल — in the waters) · यूयं (nom. pl. of युष्मद् — you) · चरिष्यथ (fut. 2 pl. of √चर् — shall roam) · शतं (acc. sg. n. of शत — a hundred) · समाः (acc. pl. f. of समा — years)
 
 **Imagery, sound & craft:** “Then that brahmin, provoked to anger”: the visible furniture of the verse is anger and crocodiles.
 

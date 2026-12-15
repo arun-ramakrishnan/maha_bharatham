@@ -152,7 +152,7 @@ Filled with joy and sorrow for father and son, she weeps (1.96.21); the boy asks
 
 **What happens:** Pleased with devoted wives, the gods — bestowers of every boon — show them grace and deliver them from calamities.
 
-**Word-by-word:** पतिव्रतानाम् (gen. pl. f. — of devoted wives) · देवाः (nom. pl. m. — gods) · वै (indecl. — indeed) · तुष्टाः (pp. nom. pl. m. of √तुष् — pleased) · सर्ववरप्रदाः (nom. pl. m. — bestowers of every boon: सर्व + वर + प्रद) · प्रसादम् (acc. sg. m. — grace) · च (indecl. — and) · करिष्यन्ति (fut. 3 pl. of √कृ — will show) · आपदः (abl. pl. f. of आपद् — from calamities) · मोक्षयन्ति (causative pres. 3 pl. of √मुच् — release) · च (indecl. — and)
+**Word-by-word:** पतिव्रतानाम् (gen. pl. f. — of devoted wives) · देवाः (nom. pl. m. — gods) · वै (indecl. — indeed) · तुष्टाः (pp. nom. pl. m. of √तुष् — pleased) · सर्ववरप्रदाः (nom. pl. m. — bestowers of every boon: सर्व + वर + प्रद) · प्रसादम् (acc. sg. m. — grace) · च (indecl. — and) · करिष्यन्ति (fut. 3 pl. of √कृ — will show) · आपदः (acc. pl. f. of आपद् — from calamities) · मोक्षयन्ति (causative pres. 3 pl. of √मुच् — release) · च (indecl. — and)
 
 **Imagery, sound & craft:** Boon-bestowing pleased gods: grace-economics of devoted wives.
 

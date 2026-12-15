@@ -19,7 +19,7 @@ At 1.254.41 the movement begins with Maya: “Assuming a bodily form with matted
 
 **What happens:** At 1.254.41 the telling itself moves: “Assuming a bodily form with matted locks and roaring”; what has happened is “Assuming a bodily form with matted locks and roaring like a thundercloud, recognizing Maya as …”.
 
-**Word-by-word:** शरीरवाञ्चटी (uncertain) · भूत्वा (having become) · नदन्निव (m. noise (acc. sg. (sandhi)) + like) · बलाहकः (strength (f. nom. / instr. sg.) + indeed + who? / what?) · विज्ञाय (uncertain) · दानवेन्द्राणां (uncertain) · मयं (Maya (acc.)) · वै (indeed) · शिल्पिनां (any manual art or craft (loc. sg.) + f. the navel (-ṃ)) · वरम् (stopping (acc. sg.))
+**Word-by-word:** शरीरवान् (nom. sg. m. — possessing a body) · जटी (printed चटी, read जटी; nom. sg. m. — with matted locks) · भूत्वा (gerund of √भू — having become) · नदन् (pres. part. nom. sg. m. of √नद् — roaring) · इव (indecl. — like) · बलाहकः (nom. sg. m. — thundercloud) · विज्ञाय (gerund of वि + √ज्ञा — having recognized) · दानवेन्द्राणाम् (gen. pl. m. of दानवेन्द्र — of the lords of the Dānavas) · मयम् (acc. sg. m. of मय — Maya) · वै (indecl. — indeed) · शिल्पिनाम् (gen. pl. m. of शिल्पिन् — of craftsmen) · वरम् (acc. sg. m. — foremost, best)
 
 **Imagery, sound & craft:** At 1.254.41 the craft lies in arrangement — “Assuming a bodily form with matted locks and” set against “recognizing Maya as the foremost artisan among the Dānava lords” gives the verse its contour.
 
@@ -35,7 +35,7 @@ At 1.254.41 the movement begins with Maya: “Assuming a bodily form with matted
 
 **What happens:** 1.254.42 is narrated action rather than speech: “Vāsudeva stood poised with discus upraised, intent on slaying”, unfolding as “Vāsudeva stood poised with discus upraised, intent on slaying him. Seeing that uplifted discus and …”.
 
-**Word-by-word:** जिघांसुर्वासुदेवस्तं (uncertain) · चक्रमुद्यम्य (a potter's wheel (acc. sg.) + up + whom + who / which) · धिष्ठितः (uncertain) · स (he / that) · चक्रमुद्यतं (a potter's wheel (acc. sg.) + f. raising (acc. sg.)) · दृष्ट्रा (having seen) · दिधक्षन्तं (uncertain) · च (and) · पावकम् (fire (Pāvaka) (acc. sg.))
+**Word-by-word:** जिघांसुः (nom. sg. m. of desiderative √हन् — wishing to slay) · वासुदेवः (nom. sg. m. — Vāsudeva) · तम् (acc. sg. m. of तद् — him) · चक्रम् (acc. sg. n. — discus) · उद्यम्य (gerund of उद् + √यम् — having raised) · धिष्ठितः (pp. nom. sg. m. — poised) · सः (nom. sg. m. of तद् — he) · चक्रम् (acc. sg. n. — discus) · उद्यतम् (pp. acc. sg. n. of उद् + √यम् — raised) · दृष्ट्वा (printed दृष्ट्रा, read दृष्ट्वा; gerund of √दृश् — having seen) · दिधक्षन्तम् (pres. part. acc. sg. m. of desiderative √दह् — wishing to burn) · च (indecl. — and) · पावकम् (acc. sg. m. — Fire-god)
 
 **Imagery, sound & craft:** The named weapon — “poised with discus upraised, intent on slaying him” — is practical, not ornamental: it is what will be raised, strung, or hurled next. (1.254.42)
 
@@ -51,7 +51,7 @@ At 1.254.41 the movement begins with Maya: “Assuming a bodily form with matted
 
 **What happens:** At 1.254.43 the telling itself moves: “Maya cried out, “Run to me, Arjuna! Save me!”; what has happened is “Maya cried out, “Run to me, Arjuna! Save me!” Hearing his terrified cry, Dhanañjaya said, …”.
 
-**Word-by-word:** अभिधावार्जुनेत्येवं (uncertain) · मयस्राहीति (uncertain) · चाब्रवीत् (and said) · तस्य (of him / its) · भीतस्वनं (uncertain) · श्रुत्वा (having heard) · मा (do not / may not) · भैरिति (uncertain) · धनंजयः (Dhanañjaya (Arjuna))
+**Word-by-word:** अभिधाव (imper. 2 sg. of अभि + √धाव् — run to my aid) · अर्जुन (voc. sg. m. — O Arjuna) · इति (indecl. — saying) · एवम् (indecl. — thus) · मयः (nom. sg. m. — Maya) · त्राहि (printed स्राहि, read त्राहि; imper. 2 sg. of √त्रै — save me) · इति (indecl. — saying) · च (indecl. — and) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · तस्य (gen. sg. m. of तद् — his) · भीतस्वनम् (acc. sg. m. — terrified cry) · श्रुत्वा (gerund of √श्रु — having heard) · मा (indecl. — do not) · भैः (aorist 2 sg. of √भी — fear) · इति (indecl. — saying) · धनंजयः (nom. sg. m. — Dhanañjaya)
 
 **Imagery, sound & craft:** The image-field of 1.254.43 is verbal: “Maya cried out, “Run to me, Arjuna! Save” summons the scene by statement, not by figure.
 
@@ -67,7 +67,7 @@ At 1.254.41 the movement begins with Maya: “Assuming a bodily form with matted
 
 **What happens:** The scene at 1.254.44 turns on Thus Pārtha's utterance — “life, O Bhārata; full of compassion, Pārtha told Maya” — addressed to Bhārata, with “Maya as though restoring him to life, O Bhārata; full of compassion, Pārtha told Maya, …” as its burden.
 
-**Word-by-word:** प्रत्युवाच (uncertain) · मयं (Maya (acc.)) · पार्थो (Pārtha (Arjuna)) · जीवयन्निव (uncertain) · भारत (Bhārata (descendant of Bharata)) · तं (him / that) · न (not) · भेतव्यमित्याह (uncertain) · मयं (Maya (acc.)) · पार्थो (Pārtha (Arjuna)) · दयापरः (compassion + supreme / other (m. nom. sg.))
+**Word-by-word:** प्रत्युवाच (perfect 3 sg. of prati + √वच् — answered) · मयम् (acc. sg. m. of मय — Maya) · पार्थः (nom. sg. m. — Pārtha) · जीवयन् (caus. pres. part. nom. sg. m. of √जीव् — reviving) · इव (indecl. — as though) · भारत (voc. sg. m. — O Bhārata) · तम् (acc. sg. m. of तद् — him) · न (indecl. — not) · भेतव्यम् (gerundive nom. sg. n. of √भी — to be feared) · इति (indecl. — saying) · आह (perfect 3 sg. of √अह् — said) · मयम् (acc. sg. m. of मय — Maya) · पार्थः (nom. sg. m. — Pārtha) · दयापरः (nom. sg. m. — full of compassion)
 
 **Imagery, sound & craft:** At 1.254.44 the craft lies in arrangement — “full of compassion, Pārtha told Maya, “You need” set against “Maya as though restoring him to life” gives the verse its contour.
 
@@ -83,7 +83,7 @@ At 1.254.41 the movement begins with Maya: “Assuming a bodily form with matted
 
 **What happens:** The verse (1.254.45) shows Arjuna in action — “sanctuary to Maya, the brother of Namuci, Dāśārha did” — in the circumstance “Once Pārtha had granted sanctuary to Maya, the brother of Namuci, Dāśārha did not wish …”.
 
-**Word-by-word:** तं (him / that) · पार्थेनाभये (by Pārtha (Arjuna) (f. nom. / instr. sg.) + fear (loc. sg.)) · दत्ते (given (loc. sg.)) · नमुचेर्भातरं (uncertain) · मयम् (Maya (the Dānava architect) (acc. sg.)) · न (not) · हन्तुमैच्छद्दाशार्हः (uncertain) · पावको (Pāvaka (Agni)) · न (not) · ददाह (he burned) · च (and)
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · पार्थेन (instr. sg. m. — by Pārtha) · अभये (loc. sg. n. — in sanctuary) · दत्ते (pp. loc. sg. n. of √दा — granted) · नमुचेः (gen. sg. m. of नमुचि — of Namuci) · भ्रातरम् (printed भातरम्, read भ्रातरम्; acc. sg. m. — brother) · मयम् (acc. sg. m. of मय — Maya) · न (indecl. — not) · हन्तुम् (infinitive of √हन् — to slay) · ऐच्छत् (imperf. 3 sg. of √इष् — wished) · दाशार्हः (nom. sg. m. — Dāśārha (Kṛṣṇa)) · पावकः (nom. sg. m. — Pāvaka (Agni)) · न (indecl. — not) · ददाह (perfect 3 sg. of √दह् — burned) · च (indecl. — and)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.254.45 at “did the Fire-god burn him”: the burning itself carries the verse's sensory weight.
 
@@ -99,7 +99,7 @@ At 1.254.41 the movement begins with Maya: “Assuming a bodily form with matted
 
 **What happens:** 1.254.46 is narrated action rather than speech: “Guarded from Pākaśāsana by Kṛṣṇa and Pārtha, the wise”, unfolding as “Guarded from Pākaśāsana by Kṛṣṇa and Pārtha, the wise Fire-god burned that forest for fifteen …”.
 
-**Word-by-word:** तद्धनं (that wealth (acc.)) · पावको (Pāvaka (Agni)) · धीमान्दिनानि (uncertain) · दश (ten) · पञ्च (five) · च (and) · ददाह (he burned) · कृष्णपार्थाभ्यां (Kṛṣṇa + Pārtha (Arjuna) (instr./dat. du.)) · रक्षितः (f. N. of an Apsaras (m. nom. sg.)) · पाकशासनात् (Pākaśāsana (Indra) (abl. sg.))
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · वनम् (printed धनम्, read वनम्; acc. sg. n. — forest) · पावकः (nom. sg. m. — Fire-god) · धीमान् (nom. sg. m. — wise) · दिनानि (acc. pl. n. — days) · दश (indecl. — ten) · पञ्च (indecl. — five) · च (indecl. — and) · ददाह (perfect 3 sg. of √दह् — burned) · कृष्णपार्थाभ्याम् (instr. du. m. — by Kṛṣṇa and Pārtha) · रक्षितः (pp. nom. sg. m. — guarded/protected) · पाकशासनात् (abl. sg. m. — from Pākaśāsana (Indra))
 
 **Imagery, sound & craft:** Imagery at 1.254.46 gathers around “the wise Fire-god burned that forest for fifteen”: the burning itself is what the eye is asked to rest on.
 
@@ -115,7 +115,7 @@ At 1.254.41 the movement begins with Maya: “Assuming a bodily form with matted
 
 **What happens:** The verse (1.254.47) shows Agni in action — “While that forest was burning, Agni spared six beings” — in the circumstance “While that forest was burning, Agni spared six beings: Aśvasena, Maya, and four Śārṅgaka birds”.
 
-**Word-by-word:** तस्मिन्वने (in that forest) · दह्ममाने (uncertain) · षडग्नि्न (uncertain) · ददाह (he burned) · च (and) · अश्वसेनं (Aśvasena (acc.)) · मयं (Maya (acc.)) · चैव (and indeed) · चतुरः (uncertain) · शार्ज्रकांस्तथा (uncertain)
+**Word-by-word:** तस्मिन् (loc. sg. n. — in that) · वने (loc. sg. n. — forest) · दह्यमाने (printed दह्ममाने, read दह्यमाने; pres. pass. part. loc. sg. n. of √दह् — burning) · षट् (acc. pl. m. — six) · अग्निः (nom. sg. m. — Agni) · न (indecl. — not) · ददाह (perfect 3 sg. of √दह् — burned) · च (indecl. — and) · अश्वसेनम् (acc. sg. m. — Aśvasena) · मयम् (acc. sg. m. of मय — Maya) · च (indecl. — and) · एव (indecl. — also) · चतुरः (acc. pl. m. — four) · शार्ङ्गकान् (printed शार्ज्रकान्, read शार्ङ्गकान्; acc. pl. m. — Śārṅgakas) · तथा (indecl. — as well)
 
 **Imagery, sound & craft:** The picture in 1.254.47 is “forest was burning, Agni spared six beings: Aśvasena” — the burning itself, concretely named rather than figuratively inflated.
 

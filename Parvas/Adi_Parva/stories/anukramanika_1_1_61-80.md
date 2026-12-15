@@ -29,7 +29,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The vision's human chapter opens with the two great royal stems — Yayāti's and Ikṣvāku's lineages, and royal sages everywhere: many dynasties, vast creations of beings.
 
-**Word-by-word:** ययाति-इक्ष्वाकुवंशः च (nom. sg. m. — and the lineage of Yayāti and Ikṣvāku) · राजर्षीणाम् च सर्वशः (gen. pl. m. + indecl. — and of the royal seers in full) · संभूताः (pp. nom. pl. m. of सम् + √भू — arisen) · बहवः वंशाः (nom. pl. m. — many lineages) · भूतसर्गाः (nom. pl. m. — creations of beings) · सुविस्तराः (nom. pl. m. — very extensive)
+**Word-by-word:** ययाति-इक्ष्वाकुवंशः (nom. sg. m. — the lineage of Yayāti and Ikṣvāku) · च (indecl. — and) · राजर्षीणाम् (gen. pl. m. — of the royal seers) · च (indecl. — and) · सर्वशः (indecl. — in full) · संभूताः (pp. nom. pl. m. of सम् + √भू — arisen) · बहवः (nom. pl. m. — many) · वंशाः (nom. pl. m. — lineages) · भूतसर्गाः (nom. pl. m. — creations of beings) · सुविस्तराः (nom. pl. m. — very extensive)
 
 **Imagery, sound & craft:** The verse names the two great genealogical stems and generalizes to all royal sages. The epic's scope is announced as genealogical: the whole world of kings. *Vaṃśa* — lineage, bamboo — carries its image quietly: dynasties are canes in one thicket, jointed generation on generation. Placing Ikṣvāku (Solar) beside Yayāti (Lunar) promises both great rivers of kingship will flow through this text.
 
@@ -47,7 +47,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** A catalogue without verbs: all abodes of beings, the threefold esoteric mystery, the Vedas, Yoga with realization, and dharma, artha, kāma.
 
-**Word-by-word:** भूतस्थानानि (nom. pl. n. — abodes of beings) · सर्वाणि (nom. pl. n. — all) · रहस्यम् (nom. sg. n. — secret) · त्रिविधम् (nom. sg. n. — threefold) · च यत् (indef. pronoun n. sg. — and what) · वेदाः (nom. pl. m. — the Vedas) · योगः सविज्ञानः (nom. sg. m. — yoga together with knowledge) · धर्मः अर्थः कामः एव च (nom. sg. m. each + indecl. — dharma, artha and kāma too)
+**Word-by-word:** भूतस्थानानि (nom. pl. n. — abodes of beings) · सर्वाणि (nom. pl. n. — all) · रहस्यम् (nom. sg. n. — secret) · त्रिविधम् (nom. sg. n. — threefold) · च (indecl. — and) · यत् (nom. sg. n. — what) · वेदाः (nom. pl. m. — the Vedas) · योगः (nom. sg. m. — yoga) · सविज्ञानः (nom. sg. m. — together with knowledge) · धर्मः (nom. sg. m. — dharma) · अर्थः (nom. sg. m. — artha) · कामः (nom. sg. m. — kāma) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The verse is a catalogue of the work's topics: being, mystery, Veda, Yoga, the three aims of life. The scope is total — ontological, esoteric, and practical. The verbless list accumulates like the epithet-chains of the invocation (1.1.29–30): contents piled until the sheer mass makes the claim. Note the aims stop at three — kāma closes the human list; liberation will be the epic's undertow, not its table of contents.
 
@@ -65,7 +65,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The manifold treatises joined to the three aims, and the ordering of worldly life entire — "all that the sage beheld."
 
-**Word-by-word:** धर्मार्थकामयुक्तानि (nom. pl. n. — joined with dharma, artha and kāma) · शास्त्राणि विविधानि च (nom. pl. n. — and various scriptures) · लोकयात्राविधानम् च (nom. sg. n. — and the ordering of the world’s course) · सर्वम् तत् (nom. sg. n. — all that) · दृष्टवान् (pp. nom. sg. m. of √दृश् via sandhi ददृष्टवान्; printed तदृष्टवान्) · ऋषिः (nom. sg. m. — the seer)
+**Word-by-word:** धर्मार्थकामयुक्तानि (nom. pl. n. — joined with dharma, artha and kāma) · शास्त्राणि (nom. pl. n. — scriptures) · विविधानि (nom. pl. n. — various) · च (indecl. — and) · लोकयात्राविधानम् (nom. sg. n. — the ordering of the world’s course) · च (indecl. — and) · सर्वम् (acc. sg. n. — all) · तत् (acc. sg. n. — that) · दृष्टवान् (printed तदृष्टवान्; pp. nom. sg. m. of √दृश् — saw) · ऋषिः (nom. sg. m. — the seer)
 
 **Imagery, sound & craft:** The verse completes the intellectual scope: treatises and worldly order. The verb *dṛṣṭavān* — "beheld" — returns to the vision: the sage saw all this. Knowledge here is not compiled but *seen*, continuous with verses 41–42's yogic beholding: the encyclopedia's warrant is the seer's eye. *Lokayātrā* is the lovely compound — the world's "going-on," its traffic and procession — and *vidhāna*, its ordering-arrangement, promises the text will show how the procession is kept in order.
 
@@ -83,7 +83,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The political and literary inventory: the statecraft and full expanse of the Bharata lineage, chronicles accompanied by expositions, and diverse revelations.
 
-**Word-by-word:** नीतिः (nom. sg. f. — conduct, policy) · भरतवंशस्य (gen. sg. m. — of the Bhārata lineage) · विस्तारः च एव सर्वशः (nom. sg. m. + indecl. — and the full expansion) · इतिहासाः सव्याख्याः (nom. pl. m. — histories with explanations) · विविधाः श्रुतयः अपि च (nom. pl. f. — and various sacred traditions too)
+**Word-by-word:** नीतिः (nom. sg. f. — conduct, policy) · भरतवंशस्य (gen. sg. m. — of the Bhārata lineage) · विस्तारः (nom. sg. m. — expansion) · च (indecl. — and) · एव (indecl. — indeed) · सर्वशः (indecl. — in full) · इतिहासाः (nom. pl. m. — histories) · सव्याख्याः (printed सवैयाख्या; nom. pl. m. — with explanations) · विविधाः (nom. pl. f. — various) · श्रुतयः (nom. pl. f. — sacred traditions) · अपि (indecl. — also) · च (indecl. — and)
 
 **Imagery, sound & craft:** The verse names the epic's own genres: polity (*nīti*), lineage (*vaṃśa*), history (*itihāsa*), revelation (*śruti*). The scope is literary as well as cosmic. *Itihāsāḥ sa-vyākhyāḥ* — histories *with their commentaries* — even promises exegesis inside the work: the text will explain itself. The verb-less catalogue continues its drumbeat; by now the omission of verbs itself asserts that the work simply *contains* these things.
 
@@ -101,7 +101,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The catalogue is sealed with a definition: all this, passed in due order, is the work's defining scope — the chronicle stated briefly; the detail will follow.
 
-**Word-by-word:** इह (indecl. — here) · सर्वम् (nom. sg. n. — all) · अनुक्रान्तम् (pp. nom. sg. n. of अनु + √क्रम् — enumerated) · उक्तम् (pp. nom. sg. n. of √वच् — declared) · ग्रन्थस्य लक्षणम् (nom. sg. n. — the characteristic of the work) · संक्षेपेण (instr. sg. m. — in brief) · इतिहासस्य (gen. sg. m. — of the history) · ततः (indecl. — then) · वक्ष्यति (future 3 sg. of √वच् — he will state) · विस्तरम् (acc. sg. m. — at length)
+**Word-by-word:** इह (indecl. — here) · सर्वम् (nom. sg. n. — all) · अनुक्रान्तम् (pp. nom. sg. n. of अनु + √क्रम् — enumerated) · उक्तम् (pp. nom. sg. n. of √वच् — declared) · ग्रन्थस्य (gen. sg. m. — of the work) · लक्षणम् (nom. sg. n. — characteristic) · संक्षेपेण (instr. sg. m. — in brief) · इतिहासस्य (gen. sg. m. — of the history) · ततः (indecl. — then) · वक्ष्यति (future 3 sg. of √वच् — he will state) · विस्तरम् (acc. sg. m. — at length)
 
 **Imagery, sound & craft:** The verse is the epic's self-description: this is the *lakṣaṇa* — the defining scope — of the grantha. The brief is stated; the detail will follow. The Anukramaṇikā is precisely this enumeration. *Anukrāntam* is the chapter's own etymology performed: *anu-krama*, "after-stepping," the stepping-through of contents that gives the Anukramaṇikā its name. The text names its own method in the act of using it.
 
@@ -119,7 +119,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The textual theory in one verse: the sage expanded this great knowledge, and also proclaimed it abridged — for the learned prize mastery of both condensation and elaboration.
 
-**Word-by-word:** विस्तीर्य (printed विस्ती्य; gerund of वि + √स्तॄ — having spread out) · एतत् महत् ज्ञानम् (nom. sg. n. — this great knowledge) · ऋषिः (nom. sg. m. — the seer) · संक्षिप्य च (gerund of सम् + √क्षिप् — having condensed) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · इष्टम् हि (pp. nom. sg. n. + indecl. — for it is desired) · विदुषाम् (gen. pl. m. — by the learned) · लोके (loc. sg. m. — in the world) · समासव्यासधारणम् (nom. sg. n. — holding both concisely and at length)
+**Word-by-word:** विस्तीर्य (printed विस्ती्य; gerund of वि + √स्तॄ — having spread out) · एतत् (nom. sg. n. — this) · महत् (nom. sg. n. — great) · ज्ञानम् (nom. sg. n. — knowledge) · ऋषिः (nom. sg. m. — the seer) · संक्षिप्य (gerund of सम् + √क्षिप् — having condensed) · च (indecl. — and) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · इष्टम् (pp. nom. sg. n. of √इष् — desired) · हि (indecl. — for) · विदुषाम् (gen. pl. m. — by the learned) · लोके (loc. sg. m. — in the world) · समासव्यासधारणम् (nom. sg. n. — holding both concisely and at length)
 
 **Imagery, sound & craft:** The verse is the textual theory: the same knowledge in two forms. The word *vyāsa* puns on the sage's name — the "expansion" is his nature. *Samāsa* and *vyāsa* are also grammatical terms (compound and analysis), so the verse quietly aligns textual abridgement with linguistic condensation: the epic obeys the laws of Sanskrit itself. *Dhāraṇam*, "holding," makes mastery a retention — the scholar carries both forms in memory.
 
@@ -137,7 +137,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The recitation traditions are recorded: some brāhmaṇas study the Bhārata from Manu's opening, others from Āstīka's, still others from Uparicara's.
 
-**Word-by-word:** मन्वादि (nom. sg. n. — beginning with Manu) · भारतम् (acc. sg. n. — the Bhārata) · केचित् (nom. pl. m. — some) · आस्तीकादि (nom. sg. n. — beginning with Āstīka) · तथा अपरे (nom. pl. m. — others likewise) · तथा उपरिचरादि (nom. sg. n. — and beginning with Uparicara) · अन्ये विप्राः (nom. pl. m. — other Brahmins) · सम्यक् अधीयिरे (perfect 3 pl. middle of अधि + √इ — studied properly)
+**Word-by-word:** मन्वादि (acc. sg. n. — beginning with Manu) · भारतम् (acc. sg. n. — the Bhārata) · केचित् (nom. pl. m. — some) · आस्तीकादि (acc. sg. n. — beginning with Āstīka) · तथा (indecl. — likewise) · अपरे (nom. pl. m. — others) · तथा (indecl. — and) · उपरिचरादि (acc. sg. n. — beginning with Uparicara) · अन्ये (nom. pl. m. — other) · विप्राः (nom. pl. m. — Brahmins) · सम्यक् (indecl. — properly) · अधीयिरे (perfect 3 pl. middle of अधि + √इ — studied)
 
 **Imagery, sound & craft:** The verse records the traditional recitation openings: Manu, Āstīka, Uparicara — three different starting points of the epic. The text's transmission is not monolithic; it has schools. Each opening is a different door into the same house: Manu's cosmogony-genealogy (the very vision of verses 41–60), Āstīka's snake-sacrifice frame, Uparicara's Cedi king — the three traditional *upodghātas*. *Samyak*, "duly," certifies all three as proper study.
 
@@ -155,7 +155,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** A portrait of the scholarly community at work: the wise illuminate the Saṃhitā's manifold knowledge — some skilled in expounding, others in retaining the text.
 
-**Word-by-word:** विविधम् संहिताज्ञानम् (nom. sg. n. — various knowledge of the collections) · दीपयन्ति (causative present 3 pl. of √दीप् — they illuminate) · मनीषिणः (nom. pl. m. — the intelligent) · व्याख्यातुम् कुशलाः केचित् (nom. pl. m. — some skilled in expounding) · ग्रन्थान् धारयितुम् परे (printed वन्थान्; infinitive of √धृ + nom. pl. m. परे — others [skilled] in holding the text in memory)
+**Word-by-word:** विविधम् (nom. sg. n. — various) · संहिताज्ञानम् (nom. sg. n. — knowledge of the collections) · दीपयन्ति (causative present 3 pl. of √दीप् — they illuminate) · मनीषिणः (nom. pl. m. — the intelligent) · व्याख्यातुम् (infinitive of वि + आ + √ख्या — to expound) · कुशलाः (nom. pl. m. — skilled) · केचित् (nom. pl. m. — some) · ग्रन्थान् (printed वन्थान्; acc. pl. m. — the texts) · धारयितुम् (infinitive of √धृ — to hold) · परे (nom. pl. m. — others)
 
 **Imagery, sound & craft:** The verse divides the learned by gift: *vyākhyā*, exposition, and *dhāraṇa*, retention. The epic's survival depends on both. *Dīpayanti*, "they kindle, illuminate," casts scholarship as lamp-lighting — knowledge kept alight by being carried. The pairing is the institution's anatomy: commentators who explain and memorizers who preserve, two orders of mind serving one text.
 
@@ -173,7 +173,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The composition formula recurs, now in its transmission context: through tapas and brahmacarya, having divided the eternal Veda, Satyavatī's son composed this sacred Itihāsa.
 
-**Word-by-word:** तपसा (instr. sg. n. — by austerity) · ब्रह्मचर्येण (instr. sg. n. — by chastity) · व्यस्य (uncertain; gerund, perhaps वि + √अस् or for विभज्य — having arranged, divided) · वेदम् सनातनम् (acc. sg. m. — the eternal Veda) · इतिहासम् इमम् (acc. sg. m. — this history) · चक्रे (perfect 3 sg. middle of √कृ — made) · पुण्यम् (acc. sg. m. — holy) · सत्यवतीसुतः (nom. sg. m. — the son of Satyavatī)
+**Word-by-word:** तपसा (instr. sg. n. — by austerity) · ब्रह्मचर्येण (instr. sg. n. — by chastity) · व्यस्य (uncertain; gerund, perhaps वि + √अस् or for विभज्य — having arranged, divided) · वेदम् (acc. sg. m. — the Veda) · सनातनम् (acc. sg. m. — eternal) · इतिहासम् (acc. sg. m. — the history) · इमम् (acc. sg. m. — this) · चक्रे (perfect 3 sg. middle of √कृ — made) · पुण्यम् (acc. sg. m. — holy) · सत्यवतीसुतः (printed सत्यवतीत्सुतः; nom. sg. m. — the son of Satyavatī)
 
 **Imagery, sound & craft:** The verse repeats the composition formula (as at 1.1.39), this time attaching it to the transmission context. The dual feat — Veda-division and Bhārata-composition — is the epic's charter. The repetition itself is craft: the text tolls its origin-formula at each structural joint, the way a bell is struck again at each hour. *Vyāsa* the name *means* the divider (*vi-asya*) — the verse's *vyasya* ("having divided") makes the etymology audible.
 
@@ -191,7 +191,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The mandate verse: the learned son of Parāśara, Brahmarṣi of sharpened vows, righteous — acting at his mother's command and at sagacious Gaṅgeya's (Bhīṣma's).
 
-**Word-by-word:** पराशरात्मजः (nom. sg. m. — son of Parāśara) · विद्वान् (nom. sg. m. — the learned) · ब्रह्मर्षिः (nom. sg. m. — Brahmarṣi) · संशितव्रतः (nom. sg. m. — of firm vows) · मातुः नियोगात् (abl. sg. m. — at his mother’s command) · धर्मात्मा (nom. sg. m. — the righteous one) · गाङ्गेयस्य च धीमतः (gen. sg. m. — and of the wise Gāṅgeya, Bhīṣma)
+**Word-by-word:** पराशरात्मजः (nom. sg. m. — son of Parāśara) · विद्वान् (printed विद्धान्; nom. sg. m. — the learned) · ब्रह्मर्षिः (printed त्रह्मर्षिः; nom. sg. m. — Brahmarṣi) · संशितव्रतः (nom. sg. m. — of firm vows) · मातुः (gen. sg. f. — of the mother) · नियोगात् (abl. sg. m. — at the command) · धर्मात्मा (nom. sg. m. — the righteous one) · गाङ्गेयस्य (gen. sg. m. — of Gāṅgeya, Bhīṣma) · च (indecl. — and) · धीमतः (gen. sg. m. — of the wise)
 
 **Imagery, sound & craft:** The verse is the mandate: Vyāsa acts at the command of Satyavatī (his mother) and Bhīṣma (Gaṅgā's son) — the two figures who will frame the epic's dynastic story. The sentence continues into the next verse. *Niyoga* is the loaded word — appointment, injunction, also the levirate duty of the next verse: the same word commands both text and progeny, binding authorship and dynasty in one obligation. *Saṃśita-vrataḥ*, "of whetted vows," returns from 1.1.6.
 
@@ -209,7 +209,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The dynastic pivot: Kṛṣṇa Dvaipāyana, in Vicitravīrya's field, engendered three Kaurava heirs — like the three sacred fires.
 
-**Word-by-word:** क्षेत्रे (loc. sg. n. — in the field) · विचित्रवीर्यस्य (gen. sg. m. — of Vicitravīrya) · कृष्णद्वैपायनः (nom. sg. m. — Kṛṣṇa Dvaipāyana) · पुरा (indecl. — of old) · त्रीन् अग्नीन् इव (acc. pl. m. — like three fires; printed अग्रीन्) · कौरव्यान् (acc. pl. m. — the Kaurava sons) · अजनयामास (periphrastic perfect of the causative of √जन् — he caused to be born) · वीर्यवान् (nom. sg. m. — the mighty)
+**Word-by-word:** क्षेत्रे (loc. sg. n. — in the field) · विचित्रवीर्यस्य (gen. sg. m. — of Vicitravīrya) · कृष्णद्वैपायनः (printed कृष्णद्ैपायनः; nom. sg. m. — Kṛṣṇa Dvaipāyana) · पुरा (indecl. — of old) · त्रीन् (acc. pl. m. — three) · अग्नीन् (printed अग्रीन्; acc. pl. m. — fires) · इव (indecl. — like) · कौरव्यान् (acc. pl. m. — the Kaurava sons) · अजनयामास (periphrastic perfect 3 sg. of causative √जन् — he caused to be born) · वीर्यवान् (nom. sg. m. — the mighty)
 
 **Imagery, sound & craft:** The verse is the epic's dynastic pivot: Vyāsa, by niyoga, fathers the three heirs — Dhṛtarāṣṭra, Pāṇḍu, Vidura — like three sacred fires. The simile is ritual: the heirs are fires of the lineage. *Kṣetra*, "field," is the text's own agricultural metaphor for the wife as field and the husband as seed-sower — the verse keeps the metaphor dead-serious: lineage is husbandry, and the dying king's field must be sown. The three fires — gārhapatya, āhavanīya, dakṣiṇāgni — make the three sons altar-flames of the house.
 
@@ -227,7 +227,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The niyoga done, the names now spoken — Dhṛtarāṣṭra, Pāṇḍu, Vidura — Vyāsa departs once more to his hermitage for austerity.
 
-**Word-by-word:** उत्पाद्य (gerund of उत् + √पद् causative — having produced) · धृतराष्ट्रम् च (acc. sg. m. — Dhṛtarāṣṭra) · पाण्डुम् (acc. sg. m. — Pāṇḍu) · विदुरम् एव च (acc. sg. m. — and Vidura) · जगाम तपसे (perfect 3 sg. of √गम् + dat. sg. n. तपस् — went for austerity) · धीमान् (nom. sg. m. — the wise) · पुनरेव (indecl. — again) · आश्रमम् प्रति (acc. sg. m. + indecl. — towards the hermitage)
+**Word-by-word:** उत्पाद्य (gerund of उत् + √पद् causative — having produced) · धृतराष्ट्रम् (acc. sg. m. — Dhṛtarāṣṭra) · च (indecl. — and) · पाण्डुम् (acc. sg. m. — Pāṇḍu) · विदुरम् (acc. sg. m. — Vidura) · एव (indecl. — and) · च (indecl. — and) · जगाम (perfect 3 sg. of √गम् — went) · तपसे (dat. sg. n. — for austerity) · धीमान् (nom. sg. m. — the wise) · पुनरेव (printed युनरेव; indecl. — again) · आश्रमम् (acc. sg. m. — hermitage) · प्रति (indecl. — towards)
 
 **Imagery, sound & craft:** The verse is the return: the niyoga done, Vyāsa re-enters the ascetic life. His kingship of the lineage is complete; his work is the text. The naming deferred from verse 71 arrives now — three names in a row like three doorways opening onto three fates. *Punar eva*, "once more," stresses the rhythm of the sage's life: duty discharged in the world, then the hermitage resumed, as before.
 
@@ -245,7 +245,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The proclamation is timed after the heirs' lifetimes: born, grown, and gone to the highest state — then the great sage proclaimed the Bhārata in this human world.
 
-**Word-by-word:** तेषु जातेषु (loc. pl. m. — when they were born) · वृद्धेषु (printed वृद्द्देषु; loc. pl. m. — grown) · गतेषु परमाम् गतिम् (loc. pl. m. + acc. sg. f. — gone to the highest goal) · अब्रवीत् भारतम् (imperfect 3 sg. of √ब्रू + acc. sg. n. — spoke the Bhārata) · लोके मानुषे अस्मिन् (loc. sg. m. — in this human world) · महान् ऋषिः (nom. sg. m. — the great seer)
+**Word-by-word:** तेषु (loc. pl. m. — when they) · जातेषु (pp. loc. pl. m. of √जन् — born) · वृद्धेषु (printed वृद्द्देषु; pp. loc. pl. m. of √वृध् — grown) · गतेषु (pp. loc. pl. m. of √गम् — gone) · परमाम् (acc. sg. f. — highest) · गतिम् (acc. sg. f. — goal) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · भारतम् (acc. sg. n. — the Bhārata) · लोके (loc. sg. m. — in the world) · मानुषे (loc. sg. m. — human) · अस्मिन् (loc. sg. m. — this) · महान् (nom. sg. m. — great) · ऋषिः (nom. sg. m. — seer)
 
 **Imagery, sound & craft:** The verse times the proclamation: after the heirs' lifetimes. The epic is told to the human world when its protagonists have passed — the perspective is retrospective, complete. The locative absolutes — *jāteṣu... vṛddheṣu... gateṣu* — tick off a whole biography in grammar: born, grown, gone. Only when the story is *finished* can it be told whole; the teller's world is the world of aftermath.
 
@@ -263,7 +263,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The frame's hinge closes: questioned by Janamejaya and by brāhmaṇas in their thousands, Vyāsa commands his seated-nearby disciple Vaiśampāyana.
 
-**Word-by-word:** जनमेजयेन पृष्टः सन् (nom. sg. m. of pres. part. of √प्रच्छ् in passive sense — being asked by Janamejaya) · ब्राह्मणैः च सहस्रशः (instr. pl. m. + indecl. — and by thousands of Brahmins) · शशास (perfect 3 sg. of √शास् — instructed) · शिष्यम् (acc. sg. m. — the pupil) · आसीनम् (pres. part. acc. sg. m. of √आस् — seated) · वैशांपायनम् (acc. sg. m. — Vaiśampāyana) · अन्तिके (loc. sg. n. — near)
+**Word-by-word:** जनमेजयेन (instr. sg. m. — by Janamejaya) · पृष्टः (pp. nom. sg. m. of √प्रच्छ् — asked) · सन् (pres. part. nom. sg. m. of √अस् — being) · ब्राह्मणैः (printed त्राह्मणैः; instr. pl. m. — by Brahmins) · च (indecl. — and) · सहस्रशः (indecl. — by thousands) · शशास (perfect 3 sg. of √शास् — instructed) · शिष्यम् (acc. sg. m. — the pupil) · आसीनम् (pres. part. acc. sg. m. of √आस् — seated) · वैशांपायनम् (acc. sg. m. — Vaiśampāyana) · अन्तिके (loc. sg. n. — near)
 
 **Imagery, sound & craft:** The verse is the frame's hinge: the question (Janamejaya) and the command (Vaiśampāyana). The recitation is authorized — a commanded telling. *Śaśāsa* — "he commanded, instructed, ruled" — is the verb of kings and teachers alike: the recitation that follows proceeds under orders, as a realm proceeds under a king. The disciple already seated *antike*, "at hand," has been waiting in the text since verse 18 — the command merely formalizes the boy's presence.
 
@@ -281,7 +281,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The recitation scene: urging again and again in the sacrifice's ritual intervals, Vaiśampāyana makes the king seated with the priests hear the Bhārata.
 
-**Word-by-word:** सः (nom. sg. m. — he) · सदस्यैः सह (instr. pl. m. + indecl. — together with the assembly members) · आसीनम् (acc. sg. m. pres. part. of √आस् — seated) · श्रावयामास भारतम् (periphrastic perfect causative of √श्रु + acc. sg. n. — caused the Bhārata to be heard) · कर्मान्तरेषु यज्ञस्य (loc. pl. n. — during the intervals of the sacrifice) · चोद्यमानः पुनः पुनः (nom. sg. m. pres. part. of चुद् causative + indecl. — urged again and again)
+**Word-by-word:** सः (nom. sg. m. — he) · सदस्यैः (instr. pl. m. — assembly members) · सह (indecl. — together with) · आसीनम् (pres. part. acc. sg. m. of √आस् — seated) · श्रावयामास (periphrastic perfect 3 sg. of causative √श्रु — caused to be heard) · भारतम् (acc. sg. n. — the Bhārata) · कर्मान्तरेषु (loc. pl. n. — during the intervals) · यज्ञस्य (gen. sg. m. — of the sacrifice) · चोद्यमानः (pres. part. nom. sg. m. of √चुद् causative — urged) · पुनः (indecl. — again) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** The verse is the recitation scene: the king and priests hear the tale in the intervals of the sacrifice. The frame is complete — the epic is a sacrificial interlude. The causative *śrāvayāmāsa* — "he *made* him hear" — keeps the command-structure audible: hearing itself is administered. And *punaḥ punaḥ*, "again and again," describes the rhythm of a twelve-year telling in the gaps of rite — the epic filling the silences of sacrifice.
 
@@ -299,7 +299,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The content-catalogue turns moral: Vyāsa duly recounted the Kuru lineage's expansion, Gāndhārī's dharma-character, Vidura's wisdom, and Kuntī's fortitude.
 
-**Word-by-word:** विस्तारम् कुरुवंशस्य (acc. sg. m. — the expansion of the Kuru lineage) · गान्धार्याः धर्मशीलताम् (acc. sg. f. — the virtue of Gāndhārī) · क्षत्तुः प्रज्ञाम् (acc. sg. f. — the wisdom of Kṣattṛ, Vidura) · धृतिम् कुन्त्याः (acc. sg. f. — the steadfastness of Kuntī) · सम्यक् द्वैपायनः अब्रवीत् (imperfect 3 sg. of √ब्रू — Dvaipāyana properly declared; printed द्रैपायनो)
+**Word-by-word:** विस्तारम् (acc. sg. m. — the expansion) · कुरुवंशस्य (gen. sg. m. — of the Kuru lineage) · गान्धार्याः (gen. sg. f. — of Gāndhārī) · धर्मशीलताम् (acc. sg. f. — the virtue) · क्षत्तुः (gen. sg. m. — of Kṣattṛ, Vidura) · प्रज्ञाम् (acc. sg. f. — wisdom) · धृतिम् (acc. sg. f. — steadfastness) · कुन्त्याः (gen. sg. f. — of Kuntī) · सम्यक् (indecl. — properly) · द्वैपायनः (printed द्रैपायनो; nom. sg. m. — Dvaipāyana) · अब्रवीत् (imperfect 3 sg. of √ब्रू — declared)
 
 **Imagery, sound & craft:** The verse is a catalogue of virtues attached to persons: lineage, righteousness, wisdom, fortitude. The epic's moral palette is sketched. Four accusatives hang on the single verb *abravīt* at the verse's end — the syntax itself enumerates before it concludes, as the epic will. *Dharma-śīlatā* for Gāndhārī is a quiet marvel: the blindfolded queen of the doomed house praised first for dharma — the text insists on her rectitude before its catastrophe.
 
@@ -317,7 +317,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The moral triad completes: the Blessed Sage proclaimed Vāsudeva's supreme majesty, the Pāṇḍavas' truthfulness, and the wicked conduct of the Dhārtarāṣṭras.
 
-**Word-by-word:** वासुदेवस्य माहात्म्यम् (nom. sg. n. — the greatness of Vāsudeva) · पाण्डवानाम् च सत्यताम् (acc. sg. f. — and the truthfulness of the Pāṇḍavas) · दुर्वृतम् धार्तराष्ट्राणाम् (nom. sg. n. — the misconduct of the Dhārtarāṣṭras) · उक्तवान् (nom. sg. m. periphrastic perfect of √वच् — told) · भगवान् ऋषिः (nom. sg. m. — the blessed seer)
+**Word-by-word:** वासुदेवस्य (gen. sg. m. — of Vāsudeva) · माहात्म्यम् (acc. sg. n. — the greatness) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · च (indecl. — and) · सत्यताम् (acc. sg. f. — truthfulness) · दुर्वृतम् (acc. sg. n. — the misconduct) · धार्तराष्ट्राणाम् (gen. pl. m. — of the Dhārtarāṣṭras) · उक्तवान् (pp. nom. sg. m. of √वच् — told) · भगवान् (nom. sg. m. — blessed) · ऋषिः (nom. sg. m. — seer)
 
 **Imagery, sound & craft:** The verse is a moral triad: Vāsudeva's majesty, the Pāṇḍavas' truth, the Dhārtarāṣṭras' wickedness. The epic's ethical geometry is drawn. The three abstract nouns — *māhātmya*, *satyatā*, *durvṛtta* — ascend and crash in one line: divinity, virtue, vice. And the speaker is *bhagavān ṛṣiḥ*, the Blessed Sage — Vyāsa with the god-title returned (cf. 1.1.33), as if the inventory itself were a benediction.
 
@@ -335,7 +335,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The first size-specification: this work — a hundred thousand verses of righteous deeds, with its subordinate narratives — is the supreme Bhārata, fit to be heard.
 
-**Word-by-word:** इदम् (nom. sg. n. — this) · शतसहस्रम् तु (nom. sg. n. — a hundred thousand) · श्लोकानाम् (gen. pl. m. — of verses) · पुण्यकर्मणाम् (gen. pl. n. — of holy deeds) · उपाख्यानैः सह (instr. pl. n. — with sub-stories) · ज्ञेयम् (gerundive nom. sg. n. of √ज्ञा — to be known) · श्राव्यम् (gerundive nom. sg. n. of √श्रु — to be heard) · भारतम् उत्तमम् (nom. sg. n. — the best Bhārata)
+**Word-by-word:** इदम् (nom. sg. n. — this) · शतसहस्रम् (nom. sg. n. — a hundred thousand) · तु (indecl. — but) · श्लोकानाम् (gen. pl. m. — of verses) · पुण्यकर्मणाम् (gen. pl. n. — of holy deeds) · उपाख्यानैः (instr. pl. n. — with sub-stories) · सह (indecl. — with) · ज्ञेयम् (gerundive nom. sg. n. of √ज्ञा — to be known) · श्राव्यम् (gerundive nom. sg. n. of √श्रु — to be heard) · भारतम् (nom. sg. n. — the Bhārata) · उत्तमम् (nom. sg. n. — best)
 
 **Imagery, sound & craft:** The verse is the first specification of the text's size: 100,000 verses with the subordinate tales. The number is the epic's traditional claim. *Śata-sahasra* — "a hundred thousand" — lands with the weight of the whole tradition behind it: the ocean-text, epics within the epic, *upākhyānas* nested like cities in a kingdom. *Śrāvya*, "to-be-heard," keeps the work's oral being vocal even in its bibliographic self-description.
 
@@ -353,7 +353,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The second specification: a Bhārata-saṃhitā of twenty-four thousand verses — that much alone, without subordinate tales, is the Bhārata, say the learned.
 
-**Word-by-word:** चतुर्विंशतिसाहस्रीम् (acc. sg. f. — of twenty-four thousand) · चक्रे भारतसंहिताम् (perfect 3 sg. middle of √कृ + acc. sg. f. — made the Bhārata collection) · उपाख्यानैः विना (instr. pl. n. + indecl. — without the sub-stories) · तावत् (indecl. — for that much) · भारतम् प्रोच्यते बुधैः (passive 3 sg. of प्र + √वच् + instr. pl. m. — is called Bhārata by the wise)
+**Word-by-word:** चतुर्विंशतिसाहस्रीम् (printed चतुर्विशतिसाहस्रीं; acc. sg. f. — twenty-four thousand) · चक्रे (perfect 3 sg. middle of √कृ — made) · भारतसंहिताम् (acc. sg. f. — the Bhārata collection) · उपाख्यानैः (instr. pl. n. — with sub-stories) · विना (indecl. — without) · तावत् (indecl. — for that much) · भारतम् (printed धारतम्; nom. sg. n. — Bhārata) · प्रोच्यते (pres. pass. 3 sg. of प्र + √वच् — is called) · बुधैः (instr. pl. m. — by the wise)
 
 **Imagery, sound & craft:** The verse is the textual architecture's second specification: 24,000 verses, without the subordinate tales. The learned distinguish this core from the larger work. The ocean (78) is now drained to its river: the *saṃhitā* proper, the narrative spine. *Budhaiḥ*, "by the learned," certifies the distinction socially — this is not the poet's fancy but the scholars' usage, the *dhāraṇa*-community's shelving system (68).
 
@@ -371,7 +371,7 @@ The vision has reached the human world, and now Sauti defines the epic's own sco
 
 **What happens:** The third specification: thereafter the sage made a further condensation of a hundred and fifty verses — the Anukramaṇikā chapter, the events-summary of all the parvas.
 
-**Word-by-word:** ततः (indecl. — then) · अध्यर्धशतम् (nom. sg. n. — a hundred and fifty) · भूयः (indecl. — further) · संक्षेपम् (acc. sg. m. — abridgement) · कृतवान् ऋषिः (nom. sg. m. periphrastic perfect of √कृ — the seer made) · अनुक्रमणिकाध्यायम् (acc. sg. m. — the chapter of the index) · वृत्तान्तम् सर्वपर्वणाम् (acc. sg. m. — the account of all the parvans)
+**Word-by-word:** ततः (indecl. — then) · अध्यर्धशतम् (nom. sg. n. — a hundred and fifty) · भूयः (indecl. — further) · संक्षेपम् (acc. sg. m. — abridgement) · कृतवान् (pp. nom. sg. m. of √कृ — made) · ऋषिः (nom. sg. m. — the seer) · अनुक्रमणिकाध्यायम् (acc. sg. m. — the chapter of the index) · वृत्तान्तम् (acc. sg. m. — the account) · सर्वपर्वणाम् (gen. pl. n. — of all the parvans)
 
 **Imagery, sound & craft:** The verse is the third specification: the 150-verse Anukramaṇikā — the table of contents of all parvas. The verse names the chapter we are in. The cascade 100,000 → 24,000 → 150 performs the *samāsa* of verse 66 twice over, each stage a compression of the last, until the whole epic stands epitomized in the very list now beginning. *Adhyardha-śatam*, "a hundred and fifty," is oddly precise — the table of contents counts itself.
 

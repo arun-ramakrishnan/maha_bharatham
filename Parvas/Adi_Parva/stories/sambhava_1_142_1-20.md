@@ -20,7 +20,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **What happens:** Vaiśampāyana said: guru that received Bhīṣma, Pāṇḍu sons with together; grandsons those all bringing forward, wealth kinds various with
 
-**Word-by-word:** प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह (Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of Pāṇḍu) · पौत्रानादाय तान्सर्वान्वसूनि विविधानि च (bringing forward all those grandsons along with various kinds of wealth,)
+**Word-by-word:** प्रतिजग्राह (aorist 3 sg. of √ग्रह् — received) · तम् (acc. sg. m. of तद् — that) · भीष्मः (nom. sg. m. of भीष्म — Bhīṣma) · गुरुम् (acc. sg. m. of गुरु — preceptor) · पाण्डुसुतैः (instr. pl. m. of पाण्डुसुत — together with the sons of Pāṇḍu) · सह (indecl. — together with) · पौत्रान् (acc. pl. m. of पौत्र — grandsons) · आदाय (gerund of √दा — bringing forward) · तान् (acc. pl. m. of तद् — those) · सर्वान् (acc. pl. m. of सर्व — all) · वसूनि (acc. pl. n. of वसु — wealth) · विविधानि (acc. pl. n. of विविध — various) · च (indecl. — along with)
 
 > प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह। पौत्रानादाय तान्सर्वान्वसूनि विविधानि च ॥ १ ॥
 
@@ -28,7 +28,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **What happens:** disciple your are these saying, Droṇa to offered formally he, king O; then Droṇa words these spoke Bhīṣma to, wise of foremost to
 
-**Word-by-word:** शिष्य इति ददौ राजन्द्रोणाय विधिपूर्वकम् (he formally offered them to Droṇa, O king) · तदा द्रोणोऽब्रवीद्धाक्यं भीष्मं बुद्धिमतां वरम् (saying, “These are your disciples.” Then Droṇa spoke these words to Bhīṣma, foremost of the wise:)
+**Word-by-word:** शिष्याः (nom. pl. m. of शिष्य — disciples) · इति (indecl. — saying thus) · ददौ (aorist 3 sg. of √दा — he formally offered them) · राजन् (voc. sg. m. of राजन् — O king) · द्रोणाय (dat. sg. m. of द्रोण — to Droṇa) · विधिपूर्वकम् (acc. sg. n. of विधिपूर्वक — formally) · तदा (indecl. — then) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · वाक्यम् (acc. sg. n. of वाक्य — these words) · भीष्मम् (acc. sg. m. of भीष्म — to Bhīṣma) · बुद्धिमताम् (gen. pl. m. of बुद्धिमत् — of the wise) · वरम् (acc. sg. m. of वर — foremost)
 
 > प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह। पौत्रानादाय तान्सर्वान्वसूनि विविधानि च ॥ १ ॥
 
@@ -36,7 +36,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **What happens:** here abides already Kṛpa, preceptor as — weapons in skilled, wise by esteemed; here remain I if, resentment into fall will Brāhmaṇa that
 
-**Word-by-word:** कृपस्तिष्ठति चाचार्यः शस्तज्ञः प्राज्ञसंमतः (Kṛpa already abides here as preceptor—skilled in weapons and esteemed by the wise. If I remain here) · मयि तिष्ठति चेद्धिप्रो वैमनस्यं गमिष्यति (that Brāhmaṇa will fall into resentment.)
+**Word-by-word:** कृपः (nom. sg. m. of कृप — Kṛpa) · तिष्ठति (pres. 3 sg. of √स्था — already abides) · च (indecl. — already) · आचार्यः (nom. sg. m. of आचार्य — as preceptor) · शस्त्रज्ञः (nom. sg. m. of शस्त्रज्ञ — skilled in weapons) · प्राज्ञसम्मतः (nom. sg. m. of प्राज्ञसम्मत — esteemed by the wise) · मयि (loc. sg. of अस्मद् — if I) · तिष्ठति (pres. 3 sg. of √स्था — remain) · चेत् (indecl. — if) · विप्रः (nom. sg. m. of विप्र — that Brāhmaṇa) · वैमनस्यम् (acc. sg. n. of वैमनस्य — into resentment) · गमिष्यति (future 3 sg. of √गम् — will fall)
 
 > प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह। पौत्रानादाय तान्सर्वान्वसूनि विविधानि च ॥ १ ॥
 
@@ -44,7 +44,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **What happens:** therefore, wealth modest some asking you from, gladly accepting, hermitage own my to return shall I, came as I just — king O
 
-**Word-by-word:** युष्मान्किंचिच्च याचित्वा धनं संगृह्य हर्षितः (Therefore, asking some modest wealth from you and accepting it gladly) · स्वमाश्रमपदं राजन्गमिष्यामि यथागतम् (O king, I shall return to my own hermitage just as I came.)
+**Word-by-word:** युष्मान् (acc. pl. of त्वद् — from you) · किञ्चित् (acc. sg. n. of किम् — some modest) · च (indecl. — therefore) · याचित्वा (gerund of √याच् — asking) · धनम् (acc. sg. n. of धन — wealth) · सङ्गृह्य (gerund of √ग्रह् — accepting) · हर्षितः (pp. nom. sg. m. of √हृष् — gladly) · स्वम् (acc. sg. n. of स्व — my own) · आश्रमपदम् (acc. sg. n. of आश्रमपद — hermitage) · राजन् (voc. sg. m. of राजन् — O king) · गमिष्यामि (future 1 sg. of √गम् — I shall return) · यथागतम् (acc. sg. n. of यथागत — just as I came)
 
 **Imagery, sound & craft:** Vidhi-pūrvakam (2, with due form) — offering of boys as legal instrument; yathāgatam (4, as-I-came) — the guest's exit quoted before the guest has stayed: Droṇa negotiates leaving from the threshold.
 
@@ -62,7 +62,7 @@ When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, 
 
 **What happens:** thus spoken when foremost Brāhmaṇas' of was, Bhīṣma best strikers of, Droṇa addressed, preceptors chief, weapon-knowers of foremost
 
-**Word-by-word:** एवमुक्ते तु विप्रेन्रं भीष्मः प्रहरतां वरः (When the foremost of Brāhmaṇas had spoken thus, Bhīṣma) · अब्रवीद्रोणमाचार्यमुख्यं शस्त्रविदां वरम् (best of strikers, addressed Droṇa, chief of preceptors and foremost of those learned in weapons:)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ते (pp. loc. sg. m. of √वच् — when had spoken) · तु (indecl. — when) · विप्रेन्द्रे (printed विप्रेन्रं, read विप्रेन्द्रे; loc. sg. m. of विप्रेन्द्र — when the foremost of Brāhmaṇas had) · भीष्मः (nom. sg. m. of भीष्म — Bhīṣma) · प्रहरताम् (gen. pl. m. of प्रहरत् — best of strikers) · वरः (nom. sg. m. of वर — best) · अब्रवीत् (imperfect 3 sg. of √ब्रू — addressed) · द्रोणम् (acc. sg. m. of द्रोण — Droṇa) · आचार्यमुख्यम् (acc. sg. m. of आचार्यमुख्य — chief of preceptors) · शस्त्रविदाम् (gen. pl. m. of शस्त्रविद् — foremost of those learned in weapons) · वरम् (acc. sg. m. of वर — foremost)
 
 > एवमुक्ते तु विप्रेन्रं भीष्मः प्रहरतां वरः। अब्रवीद्रोणमाचार्यमुख्यं शस्त्रविदां वरम् ॥ ५ ॥
 
@@ -70,7 +70,7 @@ When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, 
 
 **What happens:** here let remain Kṛpa, honored maintained ever by me; grandsons my of guru be you however, preceptor deemed you by me are; boys these accept, weapons celestial in skilled them make ever
 
-**Word-by-word:** कृपस्तिष्ठतु पूज्यश्च भर्तव्यश्च मया सदा · त्वं गुरुर्भव पौत्राणामाचार्यस्त्वं मतो मम · प्रतिगृह्ीष्व पुत्रांस्त्वमस्तज्ञान्कुरु वै सदा (Let Kṛpa remain here, honored and ever maintained by me; you, however, be the guru of my grandsons, for you are deemed the preceptor by me. Accept these boys and make them ever skilled in celestial weapons.)
+**Word-by-word:** कृपः (nom. sg. m. of कृप — Kṛpa) · तिष्ठतु (imperative 3 sg. of √स्था — let remain) · पूज्यः (nom. sg. m. of पूज्य — honored) · च (indecl. — and) · भर्तव्यः (nom. sg. m. of भर्तव्य — ever maintained) · च (indecl. — and) · मया (instr. sg. of अस्मद् — by me) · सदा (indecl. — ever) · त्वम् (nom. sg. of त्वद् — you) · गुरुः (nom. sg. m. of गुरु — guru) · भव (imperative 2 sg. of √भू — be) · पौत्राणाम् (gen. pl. m. of पौत्र — of my grandsons) · आचार्यः (nom. sg. m. of आचार्य — preceptor) · त्वम् (nom. sg. of त्वद् — you) · मतः (pp. nom. sg. m. of √मन् — deemed) · मम (gen. sg. of अस्मद् — by me) · प्रतिगृह्णीष्व (imperative 2 sg. of √ग्रह् — accept) · पुत्रान् (acc. pl. m. of पुत्र — these boys) · त्वम् (nom. sg. of त्वद् — you) · अस्त्रज्ञान् (acc. pl. m. of अस्त्रज्ञ — skilled in celestial weapons) · कुरु (imperative 2 sg. of √कृ — make them) · वै (indecl. — ever) · सदा (indecl. — ever)
 
 > एवमुक्ते तु विप्रेन्रं भीष्मः प्रहरतां वरः। अब्रवीद्रोणमाचार्यमुख्यं शस्त्रविदां वरम् ॥ ५ ॥
 
@@ -78,7 +78,7 @@ When the foremost of Brāhmaṇas had spoken thus, Bhīṣma, best of strikers, 
 
 **What happens:** Vaiśampāyana said: then honored duly Bhīṣma by, Droṇa men foremost of, splendor great in rested, Kurus house in revered
 
-**Word-by-word:** ततः संपूजितो द्रोणो भीष्मेण द्विपदां वरः (Vaiśampāyana said: Then Droṇa, foremost of men) · विशश्राम महातेजाः पूजितः कुरुवेश्मनि (duly honored by Bhīṣma, rested in great splendor, revered in the house of the Kurus.)
+**Word-by-word:** ततः (indecl. — then) · सम्पूजितः (pp. nom. sg. m. of सम्पूजित — duly honored) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · भीष्मेण (instr. sg. m. of भीष्म — by Bhīṣma) · द्विपदाम् (printed द्विपदां, read द्विपदाम्; gen. pl. m. of द्विपद — of men) · वरः (nom. sg. m. of वर — foremost) · विशश्राम (imperfect 3 sg. of √श्रम् — rested) · महातेजाः (nom. sg. m. of महातेजस् — in great splendor) · पूजितः (pp. nom. sg. m. of पूजित — revered) · कुरुवेश्मनि (loc. sg. n. of कुरुवेश्मन् — in the house of the Kurus)
 
 **Imagery, sound & craft:** Bhartyas (6, to-be-maintained) — Kṛpa's salary guaranteed eternally: household engineering by stipend; sampūjita viśaśrāma (7, honored he rested) — the guest's first night as settled splendour.
 
@@ -96,7 +96,7 @@ When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and o
 
 **What happens:** rested had preceptor that when, grandsons Kuru brought forth Bhīṣma, discipleship as offered them, riches manifold with
 
-**Word-by-word:** विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान् (When that preceptor had rested) · शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च (Bhīṣma brought forth his Kuru grandsons and offered them as disciples along with manifold riches.)
+**Word-by-word:** विश्रान्ते (printed विश्रान्तेऽध, read विश्रान्ते अथ; pp. loc. sg. m. of √श्रम् — when had rested) · अथ (indecl. — then) · गुरौ (loc. sg. m. of गुरु — when that preceptor had) · तस्मिन् (loc. sg. m. of तद् — that) · पौत्रान् (acc. pl. m. of पौत्र — his Kuru grandsons) · आदाय (gerund of √दा — brought forth) · कौरवान् (acc. pl. m. of कौरव — Kuru) · शिष्यत्वेन (instr. sg. n. of शिष्यत्व — as disciples) · ददौ (aorist 3 sg. of √दा — offered them) · भीष्मः (nom. sg. m. of भीष्म — Bhīṣma) · वसूनि (acc. pl. n. of वसु — riches) · विविधानि (acc. pl. n. of विविध — manifold) · च (indecl. — along with)
 
 > विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान्। शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च ॥ ८ ॥
 
@@ -104,7 +104,7 @@ When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and o
 
 **What happens:** house furnished well, wealth grain teeming with, presented gladly Bhāradvāja to lord the, joyfully
 
-**Word-by-word:** गृहं च सुपरिच्छन्नं धनधान्यसमाकुलम् (And the lord joyfully presented to Bhāradvāja a well-furnished) · भारद्धाजाय सुप्रीतः प्रत्यपादयत प्रभुः (finely plastered house teeming with wealth and grain.)
+**Word-by-word:** गृहम् (acc. sg. n. of गृह — a house) · च (indecl. — and) · सुपरिच्छन्नम् (pp. acc. sg. n. of सुपरिच्छन्न — well-furnished) · धनधान्यसमाकुलम् (acc. sg. n. of धनधान्यसमाकुल — teeming with wealth and grain) · भारद्वाजाय (dat. sg. m. of भारद्वाज — to Bhāradvāja) · सुप्रीतः (pp. nom. sg. m. of सुप्रीत — joyfully) · प्रत्यपादयत् (imperfect 3 sg. of √पद् — presented) · प्रभुः (nom. sg. m. of प्रभु — the lord)
 
 > विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान्। शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च ॥ ८ ॥
 
@@ -112,7 +112,7 @@ When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and o
 
 **What happens:** disciples Kuru those accepted bowman mighty gladly — both Pāṇḍavas and Dhṛtarāṣṭra sons — heart delighted with Droṇa
 
-**Word-by-word:** स ताज्शिष्यान्महेष्वासः प्रतिजग्राह कौरवान् · पाण्डवान्धार्तराष्ट्राश्च द्रोणो मुदितमानसः (That mighty bowman gladly accepted those Kuru disciples— both the Pāṇḍavas and the sons of Dhṛtarāṣṭra— with a delighted heart.)
+**Word-by-word:** सः (nom. sg. m. of तद् — that) · तान् (acc. pl. m. of तद् — those) · शिष्यान् (acc. pl. m. of शिष्य — Kuru disciples) · महेष्वासः (nom. sg. m. of महेष्वास — that mighty bowman) · प्रतिजग्राह (aorist 3 sg. of √ग्रह् — gladly accepted) · कौरवान् (acc. pl. m. of कौरव — the Kuru) · पाण्डवान् (acc. pl. m. of पाण्डव — the Pāṇḍavas) · धार्तराष्ट्रान् (acc. pl. m. of धार्तराष्ट्र — and the sons of Dhṛtarāṣṭra) · च (indecl. — and) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · मुदितमानसः (nom. sg. m. of मुदितमानस — with a delighted heart)
 
 > विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान्। शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च ॥ ८ ॥
 
@@ -120,7 +120,7 @@ When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and o
 
 **What happens:** all them accepted having, Droṇa gratified heart in, alone private in, words these spoke discipleship rites performed had who those to
 
-**Word-by-word:** प्रतिगृह्य च तान्सर्वान्द्रोणो वचनमब्रवीत् (Having accepted all of them, Droṇa) · रहस्येकः प्रतीतात्मा कृतोपसदनांस्तथा (gratified at heart and alone in private, spoke these words to those who had performed the rites of discipleship:)
+**Word-by-word:** प्रतिगृह्य (gerund of √ग्रह् — having accepted) · च (indecl. — and) · तान् (acc. pl. m. of तद् — all of them) · सर्वान् (acc. pl. m. of सर्व — all) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · वचनम् (acc. sg. n. of वचन — these words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · रहसि (loc. sg. n. of रहस् — in private) · एकः (nom. sg. m. of एक — alone) · प्रतीतात्मा (nom. sg. m. of प्रतीतात्मन् — gratified at heart) · कृतोपसदनान् (acc. pl. m. of कृतोपसदन — to those who had performed the rites of discipleship) · तथा (indecl. — thus)
 
 **Imagery, sound & craft:** Gṛham suparicchannam (9, well-furnished house) — the flour-water father's address becomes a stocked home; pratijagrāha (10, he accepted) — the verb of reception completing 1.141's welcome.
 
@@ -138,7 +138,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **What happens:** Droṇa said: purpose cherished certain a heart my in revolves; weapons mastered once, grant me it you must — now speak, sinless ones O
 
-**Word-by-word:** कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते (Droṇa said: “A certain cherished purpose revolves within my heart. Once you have mastered weapons) · कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः (you must grant it to me—speak now, O sinless ones.)
+**Word-by-word:** कार्यम् (nom. sg. n. of कार्य — a purpose) · मे (gen. sg. of अस्मद् — my) · काङ्क्षितम् (pp. nom. sg. n. of √काङ्क्ष् — cherished) · किञ्चित् (nom. sg. n. of किम् — a certain) · हृदि (loc. sg. n. of हृदय — within my heart) · सम्परिवर्तते (pres. 3 sg. of √वृत् — revolves) · कृतास्त्रैः (instr. pl. n. of कृतास्त्र — once you have mastered weapons) · देयम् (nom. sg. n. of √दा — must be granted) · मे (dat. sg. of अस्मद् — to me) · तत् (nom. sg. n. of तद् — that) · एतत् (nom. sg. n. of एतद् — this) · वदत (imperative 2 pl. of √वद् — speak now) · अनघाः (voc. pl. m. of अनघ — O sinless ones)
 
 > कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते। कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः ॥ १२ ॥
 
@@ -146,7 +146,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **What happens:** Vaiśampāyana said: princes Kuru those hearing that, silent remained, people of lord O; Arjuna alone however, all pledged, foes scorcher O, it fulfill to
 
-**Word-by-word:** तच्छुत्वा कौरवेयास्ते तूष्णीमासन्विशांपते (Vaiśampāyana said: Hearing that, those Kuru princes remained silent, O lord of the people) · अर्जुनस्तु ततः सर्वं प्रतिज्ञे परन्तप (Arjuna alone, however, O scorcher of foes, pledged to fulfill it all.)
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — hearing that) · कौरवेयाः (nom. pl. m. of कौरवेय — those Kuru princes) · ते (nom. pl. m. of तद् — those) · तूष्णीम् (indecl. — remained silent) · आसन् (imperfect 3 pl. of √अस् — remained) · विशाम्पते (voc. sg. m. of विशाम्पति — O lord of the people) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna alone) · तु (indecl. — however) · ततः (indecl. — then) · सर्वम् (acc. sg. n. of सर्व — all) · प्रतिज्ञे (perfect 3 sg. of √ज्ञा — pledged) · परन्तप (voc. sg. m. of परन्तप — O scorcher of foes)
 
 > कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते। कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः ॥ १२ ॥
 
@@ -154,7 +154,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **What happens:** then Arjuna head on kissing again again, embracing affectionately him, joy with wept he
 
-**Word-by-word:** ततोऽर्जुनं तदा मूर्धि समाघ्राय पुनः पुनः (Then Droṇa kissed Arjuna’s head again and again) · प्रीतिपूर्वं परिष्वज्य प्ररुरोद मुदा तदा (embraced him affectionately, and wept tears of joy.)
+**Word-by-word:** ततः (indecl. — then) · अर्जुनम् (acc. sg. m. of अर्जुन — Arjuna) · तदा (indecl. — then) · मूर्धि (loc. sg. m. of मूर्धन् — head) · समाघ्राय (gerund of √घ्रा — kissed) · पुनः (indecl. — again) · पुनः (indecl. — again and again) · प्रीतिपूर्वम् (acc. sg. n. of प्रीतिपूर्व — affectionately) · परिष्वज्य (gerund of √ष्वञ्ज् — embraced him) · प्ररुरोद (perfect 3 sg. of √रुद् — wept) · मुदा (instr. sg. f. of मुद् — tears of joy) · तदा (indecl. — then)
 
 > कार्यं मे काङ्गितं किंचिन्द्धदि संपरिवर्तते। कृतास्रैस्त्त्रदेयं मे तदेतद्धदतानघाः ॥ १२ ॥
 
@@ -162,7 +162,7 @@ Droṇa said: a certain cherished purpose revolves within my heart; once you hav
 
 **What happens:** Aśvatthāman summoning, words these spoke Droṇa: companion your know Pārtha to be — by me given, received be let such as
 
-**Word-by-word:** अश्वत्थामानमाहूय द्रोणो वचनमब्रवीत् (Summoning Aśvatthāman, Droṇa spoke these words: “Know Pārtha to be your companion) · सखायं वि्द्धि ते पार्थं मया दत्तः प्रगृह्मताम् (given by me, let him be received as such.)
+**Word-by-word:** अश्वत्थामानम् (acc. sg. m. of अश्वत्थामन् — Aśvatthāman) · आहूय (gerund of √ह्वे — summoning) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · वचनम् (acc. sg. n. of वचन — these words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · सखायम् (acc. sg. m. of सखि — companion) · विद्धि (imperative 2 sg. of √विद् — know) · ते (dat. sg. of त्वद् — your) · पार्थम् (acc. sg. m. of पार्थ — Pārtha) · मया (instr. sg. of अस्मद् — by me) · दत्तः (pp. nom. sg. m. of √दा — given) · प्रगृह्यताम् (printed प्रगृह्मताम्, read प्रगृह्यताम्; imperative 3 sg. of √ग्रह् — let him be received as such)
 
 **Imagery, sound & craft:** Kāryam me kāṅkṣitam (12, my desired task) — the vow of 1.141 fulfilled-vow now invoiced as dakṣiṇā-to-come; mūrdhni samāghrāya punar punaḥ (14, smelling/kissing the head again and again) — affection exceeding pedagogy, tears as signature.
 
@@ -180,7 +180,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **What happens:** excellent excellent exclaimed Pārtha, embracing him, thus spoke: from day this onward, Brāhmaṇas foremost O, command your at wholly am I, dharma by
 
-**Word-by-word:** साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत् (Excellent, excellent!” exclaimed Pārtha, embracing him) · अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः (and spoke thus: “From this day onward, O foremost of Brāhmaṇas, I am wholly at your command by dharma.)
+**Word-by-word:** साधु (indecl. — excellent) · साधु (indecl. — excellent) · इति (indecl. — thus) · तम् (acc. sg. m. of तद् — him) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · परिष्वज्य (gerund of √ष्वञ्ज् — embracing him) · इदम् (acc. sg. n. of इदम् — thus) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · अद्यप्रभृति (indecl. — from this day onward) · विप्रेन्द्र (voc. sg. m. of विप्रेन्द्र — O foremost of Brāhmaṇas) · परवान् (nom. sg. m. of परवत् — wholly at your command) · अस्मि (pres. 1 sg. of √अस् — I am) · धर्मतः (indecl. — by dharma)
 
 > साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
 
@@ -188,7 +188,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **What happens:** disciple your I am, grace your by live I, twice-born best O; thus having spoken, feet teacher's clasped Pārtha then, Pāṇḍava
 
-**Word-by-word:** शिष्योऽहं त्वत्प्रसादेन जीवामि द्विजसत्तम (I am your disciple, and I live by your grace) · इत्युक्त्वा तु तदा पार्थः पादौ जग्राह पाण्डवः (O best of the twice-born.” Having spoken thus, Pārtha the Pāṇḍava clasped his teacher’s feet.)
+**Word-by-word:** शिष्यः (nom. sg. m. of शिष्य — your disciple) · अहम् (nom. sg. of अस्मद् — I) · त्वत्प्रसादेन (instr. sg. m. of त्वत्प्रसाद — by your grace) · जीवामि (pres. 1 sg. of √जिव् — I live) · द्विजसत्तम (voc. sg. m. of द्विजसत्तम — O best of the twice-born) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · तु (indecl. — ) · तदा (indecl. — then) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · पादौ (acc. du. m. of पाद — his teacher's feet) · जग्राह (perfect 3 sg. of √ग्रह् — clasped) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava)
 
 > साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
 
@@ -196,7 +196,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **What happens:** then Droṇa weapons manifold in instructed Pāṇḍu sons, celestial human both, mighty the
 
-**Word-by-word:** ततो द्रोणः पाण्डुपुत्रानस्त्राणि विविधानि च (Then the mighty Droṇa instructed the sons of Pāṇḍu in manifold weapons) · ग्राहयामास दिव्यानि मानुषाणि च वीर्यवान् (both celestial and human.)
+**Word-by-word:** ततः (indecl. — then) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · पाण्डुपुत्रान् (acc. pl. m. of पाण्डुपुत्र — the sons of Pāṇḍu) · अस्त्राणि (acc. pl. n. of अस्त्र — in manifold weapons) · विविधानि (acc. pl. n. of विविध — manifold) · च (indecl. — and) · ग्राहयामास (perfect 3 sg. of √ग्रह् — instructed) · दिव्यानि (acc. pl. n. of दिव्य — celestial) · मानुषाणि (acc. pl. n. of मानुष — human) · च (indecl. — both) · वीर्यवान् (nom. sg. m. of वीर्यवत् — the mighty Droṇa)
 
 > साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
 
@@ -204,7 +204,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **What happens:** princes other too, together assembling, Bharatas bull O, Droṇa approached, twice-born best, weapons mastery seeking for
 
-**Word-by-word:** राजपुत्रास्तथा चान्ये समेत्य भरतर्षभ (Other princes too, assembling together, O bull of the Bharatas) · अभिजग्मुस्ततो द्रोणमस्रार्थे द्विजसत्तमम् (approached Droṇa, the foremost of Brāhmaṇas, seeking mastery of weapons.)
+**Word-by-word:** राजपुत्राः (nom. pl. m. of राजपुत्र — other princes) · तथा (indecl. — too) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — other) · समेत्य (gerund of √इ — assembling together) · भरतर्षभ (voc. sg. m. of भरतर्षभ — O bull of the Bharatas) · अभिजग्मुः (aorist 3 pl. of √गम् — approached) · ततः (indecl. — then) · द्रोणम् (acc. sg. m. of द्रोण — Droṇa) · अस्त्रार्थे (loc. sg. m. of अस्त्रार्थ — seeking mastery of weapons) · द्विजसत्तमम् (acc. sg. m. of द्विजसत्तम — the foremost of Brāhmaṇas)
 
 > साधुसाध्िति तं पार्थः परिष्वज्येदमब्रवीत्। अद्यप्रभृति विप्रेन्द्र परवानस्मि धर्मतः ॥ १६ ॥
 
@@ -212,7 +212,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **What happens:** Vṛṣṇis Andhakas too, lands diverse from kings, son charioteer's Rādheya and, preceptor Droṇa to came then at that time
 
-**Word-by-word:** वृष्णयश्चान्धकाश्चैव नानादेश्याश्च पार्थिवाः (Vṛṣṇis and Andhakas, kings from diverse lands) · सूतपुत्रश्च राधेयो गुरुं द्रोणमियात्तदा (and Rādheya, the charioteer’s son, likewise came to the preceptor Droṇa at that time.)
+**Word-by-word:** वृष्णयः (nom. pl. m. of वृष्णि — Vṛṣṇis) · च (indecl. — and) · अन्धकाः (nom. pl. m. of अन्धक — Andhakas) · च (indecl. — and) · एव (indecl. — ) · नानादेश्याः (nom. pl. m. of नानादेश्य — kings from diverse lands) · च (indecl. — and) · पार्थिवाः (nom. pl. m. of पार्थिव — kings) · सूतपुत्रः (nom. sg. m. of सूतपुत्र — the charioteer's son) · च (indecl. — and) · राधेयः (nom. sg. m. of राधेय — Rādheya) · गुरुम् (acc. sg. m. of गुरु — to the preceptor) · द्रोणम् (acc. sg. m. of द्रोण — Droṇa) · इयात् (aorist 3 sg. of √इ — likewise came) · तदा (indecl. — at that time)
 
 **Imagery, sound & craft:** Paravān asmi dharmataḥ (16, wholly at-your-command by dharma) — obedience constitutionalized; pādau jagraha (17, he seized the feet) — śaraṇāgati grammar sealing the pledge.
 

@@ -150,7 +150,7 @@ Aṣṭaka asks how the householder conducting himself aright fulfils his duties
 
 **What happens:** Aṣṭaka said: "How indeed, dwelling in the forest, is the village behind [one's back]? Or dwelling in the village, how is the forest behind [one's back]?"
 
-**Word-by-word:** कथम् (printed कर्थं; indecl. — how) · स्वित् (printed स्विद्; indecl. — indeed) · वसतः (printed हसतो; gen. sg. m. pres. ppl. of √वस् — of one dwelling) · अरण्ये (loc. sg. n. — in the forest) · ग्रामः (printed ग्रामो; nom. sg. m. — village) · भवति (pres. 3 sg. of √भू — becomes) · पृष्ठतः (indecl. — behind) · ग्रामे (loc. sg. m. — in the village) · वा (indecl. — or) · वसतः (nom. sg. m. pres. ppl. of √वस् — dwelling) · अरण्यम् (printed अरण्यं; nom. sg. n. — forest) · कथम् (printed कथं; indecl. — how) · भवति (pres. 3 sg. of √भू — becomes) · पृष्ठतः (indecl. — behind)
+**Word-by-word:** कथम् (printed कर्थं; indecl. — how) · स्वित् (printed स्विद्; indecl. — indeed) · वसतः (printed हसतो; gen. sg. m. pres. ppl. of √वस् — of one dwelling) · अरण्ये (loc. sg. n. — in the forest) · ग्रामः (printed ग्रामो; nom. sg. m. — village) · भवति (pres. 3 sg. of √भू — becomes) · पृष्ठतः (indecl. — behind) · ग्रामे (loc. sg. m. — in the village) · वा (indecl. — or) · वसतः (gen. sg. m. pres. ppl. of √वस् — dwelling) · अरण्यम् (printed अरण्यं; nom. sg. n. — forest) · कथम् (printed कथं; indecl. — how) · भवति (pres. 3 sg. of √भू — becomes) · पृष्ठतः (indecl. — behind)
 
 **Imagery, sound & craft:** The paradox repeated as question: *pṛṣṭhataḥ* tolls twice, demanding its mechanism.
 

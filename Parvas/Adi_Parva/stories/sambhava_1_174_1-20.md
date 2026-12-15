@@ -22,7 +22,7 @@ Kuntī asks the root of sorrow; the Brāhmaṇa answers.
 
 **What happens:** removed be can indeed if it remove would I know once springs sorrow root what from truly know wish I said Kuntī
 
-**Word-by-word:** कुतोमूलमिदं दुःखं (from what root this sorrow springs) · ज्ञातुमिच्छामि तत्त्वतः (I wish to know truly) · विदित्वाप्यपकर्षेयं (once I know it, I would remove it) · शक्यं चेदपकर्षितुम् (if indeed it can be removed)
+**Word-by-word:** कुतोमूलमिदं (कुतः मूलम् इदम्; abl. sg. of कुतस् + nom. sg. n. + nom. sg. n. of इदम् — from what root this) · दुःखं (nom. sg. n. of दुःख — sorrow) · ज्ञातुमिच्छामि (ज्ञातुम् इच्छामि; infinitive of √ज्ञा + pres. 1 sg. of √इष् — I wish to know) · तत्त्वतः (indecl. — in truth) · विदित्वाप्यपकर्षेयं (विदित्वा अपि अपकर्षेयम्; gerund of √विद् + indecl. + optative 1 sg. caus. of अप + √कृष् — having known, I would remove) · शक्यं (gerundive nom. sg. n. of √शक् — possible) · चेदपकर्षितुम् (चेत् अपकर्षितुम्; indecl. + infinitive caus. of अप + √कृष् — if to remove)
 
 > उपपन्नं सतामेतद्यद्भवीषि तपोधने। न तु दुःखमिदं शक्यं मानुषेण व्यपोहितुम् ॥ २ ॥
 
@@ -30,7 +30,7 @@ Kuntī asks the root of sorrow; the Brāhmaṇa answers.
 
 **What happens:** being human any by dispelled be cannot sorrow this yet austerity rich woman O virtuous of worthy altogether say you what said Brāhmaṇa
 
-**Word-by-word:** उपपन्नं सतामेतद् (What you say is altogether worthy of the virtuous) · यद्भवीषि तपोधने (O woman rich in austerity) · न तु दुःखमिदं शक्यं (yet this sorrow cannot be dispelled) · मानुषेण व्यपोहितुम् (by any human being)
+**Word-by-word:** उपपन्नं (pp. nom. sg. n. of उप + √पद् — proper) · सतामेतद् (सताम् एतत्; gen. pl. m. of सत् + nom. sg. n. of एतद् — of the virtuous this) · यद्भवीषि (यत् भवीषि; nom. sg. n. of यद् + pres. 2 sg. of √भू — which you say) · तपोधने (voc. sg. n. of तपोधन — O rich in austerity) · न (indecl. — not) · तु (indecl. — but) · दुःखमिदं (दुःखम् इदम्; nom. sg. n. — this sorrow) · शक्यं (gerundive nom. sg. n. of √शक् — possible) · मानुषेण (instr. sg. m. of मानुष — by a human being) · व्यपोहितुम् (infinitive of वि + अप + √ऊह् — to dispel)
 
 > तथापि तत्त्वमाख्यास्ये दुःखस्यैतस्य संभवम्। शक्यं वा यदि वाऽशक्यं शृणु भद्रे यथातथम् ॥ ३ ॥
 
@@ -38,7 +38,7 @@ Kuntī asks the root of sorrow; the Brāhmaṇa answers.
 
 **What happens:** is it as just lady blessed O listen not or remedied be can whether grief this of origin the truly you to recount shall I nevertheless
 
-**Word-by-word:** तथापि तत्त्वमाख्यास्ये (Nevertheless, I shall recount to you truly) · दुःखस्यैतस्य संभवम् (the origin of this grief) · शक्यं वा यदि वाऽशक्यं (whether it can be remedied or not) · शृणु भद्रे यथातथम् (listen, O blessed lady, just as it is)
+**Word-by-word:** तथापि (indecl. — nevertheless) · तत्त्वमाख्यास्ये (तत्त्वम् आख्यास्ये; acc. sg. n. + future 1 sg. mid. of आ + √ख्या — I shall recount the truth) · दुःखस्यैतस्य (दुःखस्य एतस्य; gen. sg. n. — of this sorrow) · संभवम् (acc. sg. m. of संभव — the origin) · शक्यं (gerundive nom. sg. n. of √शक् — possible) · वा (indecl. — or) · यदि (indecl. — if) · वाऽशक्यं (वा अशक्यम्; indecl. + gerundive nom. sg. n. — or impossible) · शृणु (imperative 2 sg. of √श्रु — hear) · भद्रे (voc. sg. f. of भद्रा — O blessed lady) · यथातथम् (indecl. — just as it is)
 
 **Imagery, sound & craft:** Tapodhane (2, woman rich in austerity) — Kuntī's ascetic credit; yathātatham (3, just as it is) — the promise of unvarnished truth.
 
@@ -56,7 +56,7 @@ The Brāhmaṇa describes the Rākṣasa and his cave.
 
 **What happens:** cave his lies Yamunā beside cavern a in here from gavyūti single a of distance the at; Baka named Rākṣasa a dwells city this near
 
-**Word-by-word:** समीपे नगरस्यास्य (Near this city) · वको वसति राक्षसः (dwells a Rākṣasa named Baka) · इतो गव्यूतिमात्रेऽस्ति (at the distance of a single gavyūti from here) · यमुनागह्वरे गुहा (in a cavern beside the Yamunā, lies his cave)
+**Word-by-word:** समीपे (indecl. — nearby, loc. sg. n. of समीप — near) · नगरस्यास्य (नगरस्य अस्य; gen. sg. n. + gen. sg. of इदम् — of this city) · वको (printed वको, read वकः; nom. sg. m. of वक — Baka) · वसति (pres. 3 sg. of √वस् — dwells) · राक्षसः (nom. sg. m. of राक्षस — a Rākṣasa) · इतो (indecl. — from here) · गव्यूतिमात्रेऽस्ति (गव्यूतिमात्रे अस्ति; loc. sg. n. + pres. 3 sg. of √अस् — at a gavyūti's distance is) · यमुनागह्वरे (loc. sg. m. — in a Yamunā thicket) · गुहा (nom. sg. f. of गुहा — a cave)
 
 > तस्यां घोरः स वसति जिघांसुः पुरुषादकः। बकाभिधानो दुष्टात्मा राक्षसानां कुलाधमः ॥ ५ ॥
 
@@ -64,7 +64,7 @@ The Brāhmaṇa describes the Rākṣasa and his cave.
 
 **What happens:** race Rākṣasa the of vilest the creature wicked-souled named Baka man-eater murderous dreadful that cave that in dwells
 
-**Word-by-word:** तस्यां घोरः स वसति (In that cave dwells that dreadful) · जिघांसुः पुरुषादकः (murderous man-eater) · बकाभिधानो दुष्टात्मा (the wicked-souled creature named Baka) · राक्षसानां कुलाधमः (the vilest of the Rākṣasa race)
+**Word-by-word:** तस्यां (loc. sg. f. of तद् — in that) · घोरः (nom. sg. m. of घोर — dreadful) · स (nom. sg. m. of तद् — he) · वसति (pres. 3 sg. of √वस् — dwells) · जिघांसुः (desiderative part. nom. sg. m. of √हन् — murderous) · पुरुषादकः (nom. sg. m. of पुरुषादक — man-eater) · बकाभिधानो (बकाभिधानः; nom. sg. m. — named Baka) · दुष्टात्मा (nom. sg. m. of दुष्टात्मन् — wicked-souled) · राक्षसानां (gen. pl. m. of राक्षस — of Rākṣasas) · कुलाधमः (nom. sg. m. — vilest of the race)
 
 > ईशो जनपदस्यास्य पुरस्य च महाबलः। पुष्टो मानुषमांसेन दुर्बु्धिः पुरुषादकः ॥ ६ ॥
 
@@ -72,7 +72,7 @@ The Brāhmaṇa describes the Rākṣasa and his cave.
 
 **What happens:** man-eater wicked-minded a is flesh human on fattened city and district this of lord mighty that
 
-**Word-by-word:** ईशो जनपदस्यास्य (That mighty lord of this district) · पुरस्य च महाबलः (and city) · पुष्टो मानुषमांसेन (fattened on human flesh) · दुर्बु्धिः पुरुषादकः (is a wicked-minded man-eater)
+**Word-by-word:** ईशो (nom. sg. m. of ईश — lord) · जनपदस्यास्य (जनपदस्य अस्य; gen. sg. m. + gen. sg. of इदम् — of this district) · पुरस्य (gen. sg. n. of पुर — of the city) · च (indecl. — and) · महाबलः (nom. sg. m. of महाबल — mighty) · पुष्टो (pp. nom. sg. m. of √पुष् — fattened) · मानुषमांसेन (instr. sg. n. — on human flesh) · दुर्बु्धिः (printed दुर्बु्धिः, read दुर्बुद्धिः; nom. sg. m. of दुर्बुद्धि — ill-minded) · पुरुषादकः (nom. sg. m. of पुरुषादक — man-eater)
 
 > प्रबलः कामरूपी च राक्षसस्तु महाबलः। तेनोपसृष्टा नगरी वर्षमद्य त्रयोदशम् ॥ ७ ॥
 
@@ -80,7 +80,7 @@ The Brāhmaṇa describes the Rākṣasa and his cave.
 
 **What happens:** years thirteen for city this afflicted has Rākṣasa mighty that will at form any assume able and powerful
 
-**Word-by-word:** प्रबलः कामरूपी च (Powerful and able to assume any form at will) · राक्षसस्तु महाबलः (that mighty Rākṣasa) · तेनोपसृष्टा नगरी (has now afflicted this city) · वर्षमद्य त्रयोदशम् (for thirteen years)
+**Word-by-word:** प्रबलः (nom. sg. m. of प्रबल — powerful) · कामरूपी (nom. sg. m. of कामरूपिन् — form-assuming at will) · च (indecl. — and) · राक्षसस्तु (राक्षसः तु; nom. sg. m. + indecl. — the Rākṣasa indeed) · महाबलः (nom. sg. m. of महाबल — mighty) · तेनोपसृष्टा (तेन उपसृष्टा; instr. sg. m. + pp. nom. sg. f. of उप + √सृज् — by him afflicted) · नगरी (nom. sg. f. of नगरी — the city) · वर्षमद्य (वर्षम् अद्य; acc. sg. n. + indecl. — the year, today) · त्रयोदशम् (acc. sg. n. of त्रयोदश — thirteenth)
 
 **Imagery, sound & craft:** Kāmarūpī (7, able to assume any form at will) — the Rākṣasa's Protean menace; kulādhamaḥ (5, vilest of the race) — the bottom of the Rākṣasa hierarchy.
 
@@ -98,7 +98,7 @@ The Brāhmaṇa describes the failed propitiation.
 
 **What happens:** man-eater wicked-souled fierce that by devoured are we yet beings other any of or armies hostile of fear no have we him through
 
-**Word-by-word:** तत्कृते परचक्राद्च (Through him we have no fear of hostile armies) · भूतेभ्यश्च न नो भयम् (or of any other beings) · पुरुषादेन रौद्रेण (by that fierce man-eater) · भक्ष्यमाणा दुरात्मना (we are devoured by that wicked-souled one)
+**Word-by-word:** तत्कृते (तत्कृते; loc. sg. n. — on his account) · परचक्राद्च (printed परचक्राद्च, read परचक्रात् च; abl. sg. n. + indecl. — from hostile armies and) · भूतेभ्यश्च (भूतेभ्यः च; abl. pl. n. + indecl. — and from beings) · न (indecl. — not) · नो (gen. sg. of अस्मद् — of us) · भयम् (nom. sg. n. of भय — fear) · पुरुषादेन (instr. sg. m. of पुरुषाद — by the man-eater) · रौद्रेण (instr. sg. m. of रौद्र — fierce) · भक्ष्यमाणा (pres. pass. part. nom. pl. f. of √भक्ष् — being devoured) · दुरात्मना (instr. sg. m. of दुरात्मन् — by the wicked-souled)
 
 > अनाथा नगरी नाथं त्रातारं नाधिगच्छति। गुहायां च वसंस्तत्र बाधते सततं जनम् ॥ ९ ॥
 
@@ -106,7 +106,7 @@ The Brāhmaṇa describes the failed propitiation.
 
 **What happens:** people the torments ceaselessly he cave his in there dwelling deliverer or lord no finds city helpless this
 
-**Word-by-word:** अनाथा नगरी (This helpless city) · नाथं त्रातारं नाधिगच्छति (finds no lord or deliverer) · गुहायां च वसंस्तत्र (dwelling there in his cave) · बाधते सततं जनम् (he ceaselessly torments the people)
+**Word-by-word:** अनाथा (nom. sg. f. of अनाथ — lordless) · नगरी (nom. sg. f. of नगरी — the city) · नाथं (acc. sg. m. of नाथ — a lord) · त्रातारं (acc. sg. m. of त्रातृ — a deliverer) · नाधिगच्छति (न अधिगच्छति; indecl. + pres. 3 sg. of अधि + √गम् — does not find) · गुहायां (loc. sg. f. of गुहा — in the cave) · च (indecl. — and) · वसंस्तत्र (वसन् तत्र; pres. part. nom. sg. m. of √वस् + indecl. — dwelling there) · बाधते (pres. 3 sg. mid. of √बाध् — he torments) · सततं (indecl. — constantly) · जनम् (acc. sg. m. of जन — the people)
 
 > स्रियो बालांश्च वृद्द्धांश यूनश्चापि दुरात्मवान्। अत्र मन्त्रैश्च होमैश्च भोजनैश्च स राक्षसः ॥ १० ॥
 
@@ -114,7 +114,7 @@ The Brāhmaṇa describes the failed propitiation.
 
 **What happens:** Rākṣasa that food of offerings and oblations mantras with here; evil-minded that youths and aged children women
 
-**Word-by-word:** स्रियो बालांश्च वृद्द्धांश (women, children, the aged) · यूनश्चापि दुरात्मवान् (and youths alike, that evil-minded one) · अत्र मन्त्रैश्च होमैश्च (Here, with mantras, oblations) · भोजनैश्च स राक्षसः (and offerings of food, that Rākṣasa)
+**Word-by-word:** स्रियो (printed स्रियो, read स्त्रियो; acc. pl. f. of स्त्री — women) · बालांश्च (बालान् च; acc. pl. m. + indecl. — and children) · वृद्द्धांश (printed वृद्द्धांश, read वृद्धान् च; acc. pl. m. — and the aged) · यूनश्चापि (यूनः च अपि; acc. pl. m. + indecl. — and youths too) · दुरात्मवान् (nom. sg. m. of दुरात्मवत् — the ill-souled) · अत्र (indecl. — here) · मन्त्रैश्च (मन्त्रैः च; instr. pl. m. + indecl. — and with mantras) · होमैश्च (होमैः च; instr. pl. m. + indecl. — and with oblations) · भोजनैश्च (भोजनैः च; instr. pl. n. + indecl. — and with foods) · स (nom. sg. m. of तद् — he) · राक्षसः (nom. sg. m. of राक्षस — the Rākṣasa)
 
 > ईडितो द्विजमुख्यैश्च पूजितश्च दुरात्मवान्। यदा च सकलानेवं प्रसूदयति राक्षसः ॥ ११ ॥
 
@@ -122,7 +122,7 @@ The Brāhmaṇa describes the failed propitiation.
 
 **What happens:** Rākṣasa the indiscriminately everyone slaughtering on went still Rākṣasa wicked-souled that Brāhmaṇas foremost the by propitiated and praised though
 
-**Word-by-word:** ईडितो द्विजमुख्यैश्च (though praised by the foremost Brāhmaṇas) · पूजितश्च दुरात्मवान् (and propitiated, that wicked-souled one) · यदा च सकलानेवं (still went on slaughtering everyone indiscriminately) · प्रसूदयति राक्षसः (that Rākṣasa)
+**Word-by-word:** ईडितो (pp. nom. sg. m. of √ईड् — praised) · द्विजमुख्यैश्च (द्विजमुख्यैः च; instr. pl. m. + indecl. — and by chief Brāhmaṇas) · पूजितश्च (पूजितः च; pp. nom. sg. m. of √पूज् + indecl. — and honoured) · दुरात्मवान् (nom. sg. m. of दुरात्मवत् — the ill-souled) · यदा (indecl. — when) · च (indecl. — and) · सकलानेवं (सकलान् एवम्; acc. pl. m. + indecl. — all thus) · प्रसूदयति (pres. 3 sg. caus. of प्र + √सूद् — he slaughtered) · राक्षसः (nom. sg. m. of राक्षस — the Rākṣasa)
 
 **Imagery, sound & craft:** Para-cakrād... bhayam (8, no fear of hostile armies) — the grim trade; anāthā nagarī (9, helpless city) — the city's orphanhood.
 
@@ -140,7 +140,7 @@ The Brāhmaṇas bind Baka to a tribute agreement.
 
 **What happens:** you give regularly shall we Rākṣasa O random at slay not; agreement to him bound Brāhmaṇas all then
 
-**Word-by-word:** अथैनं ब्राह्मणाः सर्वे (Then all the Brāhmaṇas) · समये समयोजयन् (bound him to an agreement) · मा स्म कामाद्वधी रक्षो (Do not slay us at random, O Rākṣasa) · दास्यामस्ते सदा वयं (We shall regularly give you)
+**Word-by-word:** अथैनं (अथ एनम्; indecl. + acc. sg. m. of एनद् — then him) · ब्राह्मणाः (nom. pl. m. of ब्राह्मण — the Brāhmaṇas) · सर्वे (nom. pl. m. of सर्व — all) · समये (loc. sg. m. of समय — to a compact) · समयोजयन् (imperfect 3 pl. caus. of सम् + √युज् — they bound) · मा (indecl. prohibitive — do not) · स्म (indecl. — ever) · कामाद्वधी (कामात् वधीः; abl. sg. m. + aorist 2 sg. of √वध् — slay at random) · रक्षो (voc. sg. n. of रक्षस् — O Rākṣasa) · दास्यामस्ते (दास्यामः ते; future 1 pl. of √दा + gen. sg. of युष्मद् — we shall give you) · सदा (indecl. — always) · वयं (nom. pl. of अस्मद् — we)
 
 > पर्यायेण यथाकाममिह मांसोदनं प्रभो। अन्नं मांससमायुक्तं तिलचूर्णसमन्वितम् ॥ १३ ॥
 
@@ -148,7 +148,7 @@ The Brāhmaṇas bind Baka to a tribute agreement.
 
 **What happens:** ground sesame with seasoned flesh with grain cooked sesame ground with seasoned flesh with grain cooked lord O desire your according to turns by
 
-**Word-by-word:** पर्यायेण यथाकामम् (by turns, according to your desire) · इह मांसोदनं प्रभो (rice mixed with meat, O lord) · अन्नं मांससमायुक्तं (cooked grain with flesh) · तिलचूर्णसमन्वितम् (and seasoned with ground sesame)
+**Word-by-word:** पर्यायेण (instr. sg. m. of पर्याय — in turn) · यथाकामम् (indecl. — as desired) · इह (indecl. — here) · मांसोदनं (acc. sg. n. — rice with meat) · प्रभो (voc. sg. m. of प्रभु — O lord) · अन्नं (acc. sg. n. of अन्न — grain) · मांससमायुक्तं (acc. sg. n. — joined with flesh) · तिलचूर्णसमन्वितम् (acc. sg. n. — accompanied by sesame powder)
 
 > सर्पिषा च समायुक्तं व्यञ्चनैश्च समन्वितम्। सूपांस्रीन्सतिलान्पिण्डाँल्लाजापूपसुरासवान् ॥ १४ ॥
 
@@ -156,7 +156,7 @@ The Brāhmaṇas bind Baka to a tribute agreement.
 
 **What happens:** liquors fermented and spirits cakes sweet grain parched cakes sesame broths kinds three side-dishes with garnished butter clarified with rich
 
-**Word-by-word:** सर्पिषा च समायुक्तं (rich with clarified butter) · व्यञ्चनैश्च समन्वितम् (and garnished with side-dishes) · सूपांस्रीन्सतिलान् (three kinds of broths, sesame-cakes) · पिण्डाँल्लाजापूपसुरासवान् (parched grain, sweet cakes, spirits, and fermented liquors)
+**Word-by-word:** सर्पिषा (instr. sg. n. of सर्पिस् — with clarified butter) · च (indecl. — and) · समायुक्तं (pp. acc. sg. n. of सम् + आ + √युज् — joined) · व्यञ्चनैश्च (व्यञ्चनैः च; instr. pl. n. + indecl. — and with side-dishes) · समन्वितम् (pp. acc. sg. n. of सम् + अनु + √इ — accompanied) · सूपांस्रीन्सतिलान् (printed सूपांस्रीन् सतिलान्, read सूपान् त्रीन् सतिलान्; acc. pl. m. — three broths with sesame) · पिण्डाँल्लाजापूपसुरासवान् (पिण्डान् लाजापूपसुरासवान्; acc. pl. m. — cakes, parched grain, sweetmeats, liquors)
 
 > शृताशृतान्पानकुम्भान्स्थूलमांसं शृताशृतम्। वनमाहिषवाराहभाल्लुकं च शृताशृतम् ॥ १५ ॥
 
@@ -164,7 +164,7 @@ The Brāhmaṇas bind Baka to a tribute agreement.
 
 **What happens:** raw and cooked both bear boar buffalo wild raw and cooked both meat cuts thick drinks unboiled and boiled jars
 
-**Word-by-word:** शृताशृतान्पानकुम्भान् (jars of boiled and unboiled drinks) · स्थूलमांसं शृताशृतम् (thick cuts of meat both cooked and raw) · वनमाहिषवाराहभाल्लुकं (wild buffalo, boar, and bear) · च शृताशृतम् (both cooked and raw)
+**Word-by-word:** शृताशृतान्पानकुम्भान् (शृताशृतान् पानकुम्भान्; acc. pl. m. — jars of drink boiled and raw) · स्थूलमांसं (acc. sg. n. — coarse meat) · शृताशृतम् (pp. acc. sg. n. of √श्रि and अ + pp. — cooked and raw) · वनमाहिषवाराहभाल्लुकं (acc. sg. n. — wild buffalo, boar and bear) · च (indecl. — and) · शृताशृतम् (pp. acc. sg. n. — cooked and raw)
 
 > सर्पिः कुम्भांश्च विविधान्दधिकुम्भांस्तथा बहून्। सद्यःसिन्द्रसमायुक्तं तिलचूर्णैः समाकुलम् ॥ १६ ॥
 
@@ -172,7 +172,7 @@ The Brāhmaṇas bind Baka to a tribute agreement.
 
 **What happens:** ground sesame with richly strewn dishes cooked freshly together curds of jars many and butter clarified of jars diverse
 
-**Word-by-word:** सर्पिः कुम्भांश्च विविधान् (diverse jars of clarified butter) · दधिकुम्भांस्तथा बहून् (and many jars of curds) · सद्यःसिन्द्रसमायुक्तं (together with freshly cooked dishes) · तिलचूर्णैः समाकुलम् (richly strewn with ground sesame)
+**Word-by-word:** सर्पिः (acc. pl. n. of सर्पिस् — clarified butter) · कुम्भांश्च (कुम्भान् च; acc. pl. m. + indecl. — and jars) · विविधान् (acc. pl. m. of विविध — diverse) · दधिकुम्भांस्तथा (दधिकुम्भान् तथा; acc. pl. m. + indecl. — curd-jars likewise) · बहून् (acc. pl. m. of बहु — many) · सद्यःसिन्द्रसमायुक्तं (printed सद्यःसिन्द्रसमायुक्तं, read सद्यःसिद्धसमायुक्तम्; acc. sg. n. — joined with freshly cooked food) · तिलचूर्णैः (instr. pl. n. — with sesame powder) · समाकुलम् (pp. acc. sg. n. of सम् + आ + √कुल् — heaped)
 
 > कुलाच्च पुरुषं चैकं बलीवर्दौं च कालकौ। प्राप्स्यसि त्वमसंक्रुद्रो रक्षोभागं प्रकल्पितम् ॥ १७ ॥
 
@@ -180,7 +180,7 @@ The Brāhmaṇas bind Baka to a tribute agreement.
 
 **What happens:** share Rākṣasa's appointed this receive shall you anger without oxen black two along with household a from being human one and
 
-**Word-by-word:** कुलाच्च पुरुषं चैकं (and one human being from a household) · बलीवर्दौं च कालकौ (along with two black oxen) · प्राप्स्यसि त्वमसंक्रुद्रो (Without anger you shall receive) · रक्षोभागं प्रकल्पितम् (this appointed Rākṣasa's share)
+**Word-by-word:** कुलाच्च (कुलात् च; abl. sg. n. + indecl. — and from a household) · पुरुषं (acc. sg. m. of पुरुष — a man) · चैकं (च एकम्; indecl. + acc. sg. m. of एक — and one) · बलीवर्दौं (acc. du. m. of बलीवर्द — two oxen) · च (indecl. — and) · कालकौ (acc. du. m. of कालक — black) · प्राप्स्यसि (future 2 sg. of प्र + √आप् — you shall obtain) · त्वमसंक्रुद्रो (त्वम् असंक्रुद्धः; nom. sg. of युष्मद् + pp. nom. sg. m. of अ + सम् + √क्रुध् — you, unangered) · रक्षोभागं (acc. sg. m. of रक्षोभाग — the Rākṣasa's share) · प्रकल्पितम् (pp. acc. sg. n. of प्र + √क्लृप् — appointed)
 
 > तिष्ठेह समयेऽस्माकमित्ययाचन्त तं द्विजाः। बाढमित्येव तद्रक्षस्तद्धचः प्रत्यगृह्मत ॥ १८ ॥
 
@@ -188,7 +188,7 @@ The Brāhmaṇas bind Baka to a tribute agreement.
 
 **What happens:** proposal their accepted Rākṣasa that "so be it" saying; Brāhmaṇas the thus him entreated compact our by here abide
 
-**Word-by-word:** तिष्ठेह समयेऽस्माकम् (Abide here by our compact) · इत्ययाचन्त तं द्विजाः (thus the Brāhmaṇas entreated him) · बाढमित्येव (Saying "So be it") · तद्रक्षस्तद्धचः प्रत्यगृह्मत (that Rākṣasa accepted their proposal)
+**Word-by-word:** तिष्ठेह (तिष्ठ इह; imperative 2 sg. of √स्था + indecl. — abide here) · समयेऽस्माकम् (समये अस्माकम्; loc. sg. m. + gen. pl. of अस्मद् — by our compact) · इत्ययाचन्त (इति अयाचन्त; indecl. + imperfect 3 pl. mid. of √याच् — thus they entreated) · तं (acc. sg. m. of तद् — him) · द्विजाः (nom. pl. m. of द्विज — the twice-born) · बाढमित्येव (बाढम् इति एव; indecl. — "agreed," thus indeed) · तद्रक्षस्तद्धचः (तत् रक्षः तद्वचः; nom. sg. n. + acc. sg. n. — that Rākṣasa, that word) · प्रत्यगृह्मत (imperfect 3 sg. mid. of प्रति + √ग्रह् — accepted)
 
 **Imagery, sound & craft:** Māṃsodanaṃ (13, rice mixed with meat) — the tribute as feast; bāḍham ity eva (18, "So be it") — the Rākṣasa's casual assent.
 
@@ -206,7 +206,7 @@ The Brāhmaṇa closes on the human cost of the compact.
 
 **What happens:** portion appointed that with content remains one mighty the compact that by abiding raiders forest and armies hostile from us guards he
 
-**Word-by-word:** परचक्राटवीकेभ्यो (from hostile armies and forest raiders) · रक्षणं स करोति च (He guards us) · तस्मिन्भागे सुनिर्दिष्टे (with that appointed portion) · स्थितः स समये बली (abiding by that compact, the mighty one remains content)
+**Word-by-word:** परचक्राटवीकेभ्यो (परचक्राटवीकेभ्यः; abl. pl. m. — from hostile armies and forest-raiders) · रक्षणं (acc. sg. n. of रक्षण — protection) · स (nom. sg. m. of तद् — he) · करोति (pres. 3 sg. of √कृ — makes) · च (indecl. — and) · तस्मिन्भागे (तस्मिन् भागे; loc. sg. m. — in that portion) · सुनिर्दिष्टे (loc. sg. m. pp. of सु + निर् + √दिश् — well-indicated) · स्थितः (pp. nom. sg. m. of √स्था — standing) · स (nom. sg. m. of तद् — he) · समये (loc. sg. m. of समय — at the compact) · बली (nom. sg. m. of बलिन् — the strong one)
 
 > एकैकं चैव पुरुषं संप्रयच्छन्ति वेतनम्। स वारो बहुभिरवर्षेर्भवत्यसुकरो नरैः ॥ २० ॥
 
@@ -214,7 +214,7 @@ The Brāhmaṇa closes on the human cost of the compact.
 
 **What happens:** bear to men for impossible comes round turn dreadful that years many of course over and wage his as being human one over hands turn in household each
 
-**Word-by-word:** एकैकं चैव पुरुषं (Each household in turn hands over one human being) · संप्रयच्छन्ति वेतनम् (as his wage) · स वारो बहुभिरवर्षेर् (and over the course of many years) · भवत्यसुकरो नरैः (that dreadful turn comes round, impossible for men to bear)
+**Word-by-word:** एकैकं (acc. sg. m. of एकैक — one by one) · चैव (च एव; indecl. — and indeed) · पुरुषं (acc. sg. m. of पुरुष — a man) · संप्रयच्छन्ति (pres. 3 pl. of सम् + प्र + √या — they hand over) · वेतनम् (acc. sg. n. of वेतन — as wage) · स (nom. sg. m. of तद् — that) · वारो (nom. sg. m. of वार — turn) · बहुभिरवर्षेः (बहुभिः अब्दैः; instr. pl. n. + instr. pl. m. — after many years) · भवत्यसुकरो (भवति असुकरः; pres. 3 sg. of √भू + nom. sg. m. — becomes hard to bear) · नरैः (instr. pl. m. of नर — by men)
 
 **Imagery, sound & craft:** Vāro... asukaro naraiḥ (20, that dreadful turn... impossible for men to bear) — the rhythm of sacrifice.
 

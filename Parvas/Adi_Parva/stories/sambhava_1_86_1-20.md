@@ -268,7 +268,7 @@ Aṣṭaka asks which of sun and moon first attains equality with the gods (1.86
 
 **What happens:** Pratardana gives him his worlds — 'may whatever worlds are mine become yours' — bidding him ascend swiftly, free from delusion.
 
-**Word-by-word:** तान् (acc. pl. m. — them) · ते (gen. sg. — to you) · ददानि (pres. 1 sg. of √dā — I give) · मा (indecl. — do not) · प्रपत (imper. 2 sg. — fall) · प्रपातम् (acc. sg. m. — fall) · ये (nom. pl. m. — which) · मे (gen. sg. — my) · लोकाः (nom. pl. m. — worlds) · तव (gen. sg. — your) · ते (nom. pl. m. — they) · वै (indecl. — indeed) · भवन्तु (imper. 3 pl. of √bhū — let them be) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · यदि (indecl. — if) · वा (indecl. — or) · दिवि (loc. sg. f. — in heaven) · श्रिताः (nom. pl. m. — resorted) · तान् (acc. pl. m. — them) · आक्रम (imper. 2 sg. — ascend) · क्षिप्रम् (indecl. — swiftly) · अपेतमोहः (nom. sg. m. — whose delusion has departed)
+**Word-by-word:** तान् (acc. pl. m. — them) · ते (gen. sg. — to you) · ददानि (imper. 1 sg. of √dā — I give) · मा (indecl. — do not) · प्रपत (imper. 2 sg. — fall) · प्रपातम् (acc. sg. m. — fall) · ये (nom. pl. m. — which) · मे (gen. sg. — my) · लोकाः (nom. pl. m. — worlds) · तव (gen. sg. — your) · ते (nom. pl. m. — they) · वै (indecl. — indeed) · भवन्तु (imper. 3 pl. of √bhū — let them be) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · यदि (indecl. — if) · वा (indecl. — or) · दिवि (loc. sg. f. — in heaven) · श्रिताः (nom. pl. m. — resorted) · तान् (acc. pl. m. — them) · आक्रम (imper. 2 sg. — ascend) · क्षिप्रम् (indecl. — swiftly) · अपेतमोहः (nom. sg. m. — whose delusion has departed)
 
 **Imagery, sound & craft:** The same rope is thrown again, upward, from another pair of hands.
 

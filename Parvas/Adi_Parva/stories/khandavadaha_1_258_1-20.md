@@ -19,7 +19,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** 1.258.1 records Jaritāri said — “then, when the hour of crisis overtakes him, he” — advancing the matter stated as “The wise man stays vigilant before the hour of crisis arrives; then, when the hour …”.
 
-**Word-by-word:** पुरतः (city (than / from (abl.))) · कृच्ट्रकालस्य (uncertain) · धीमाञ्चागर्ति (uncertain) · पुरुषः (a person (m. nom. sg.)) · स (he / that) · कृच्छ्रकालं (m. a season of difficulty or of danger (acc. sg.)) · संप्राप्य (together + having reached) · व्यथां (agitation / pain (acc.)) · नैवैति (not at all + thus) · कर्हिचित् (uncertain)
+**Word-by-word:** पुरतः (indecl. — before) · कृच्छ्रकालस्य (printed कृच्ट्रकालस्य, read कृच्छ्रकालस्य; gen. sg. m. — of the hour of crisis) · धीमान् (nom. sg. m. of धीमत् — wise) · च (indecl. — and) · आगतिः (printed आगर्ति, read आगतिः; nom. sg. f. — coming) · पुरुषः (nom. sg. m. — man) · सः (nom. sg. m. of तद् — he) · कृच्छ्रकालम् (acc. sg. m. — hour of crisis) · संप्राप्य (gerund of sam + pra + √आप् — encountering) · व्यथाम् (acc. sg. f. — suffering) · न (indecl. — not) · एव (indecl. — indeed) · एति (pres. 3 sg. of √इ — goes) · कर्हिचित् (indecl. — ever)
 
 **Imagery, sound & craft:** The verse's picture at 1.258.1 rests on the concrete phrase “then, when the hour of crisis overtakes him”, held against “when the hour of crisis overtakes him”.
 
@@ -35,7 +35,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** Narration carries 1.258.2: the narration — “But the muddle-minded man who fails to foresee a” — with the circumstance “But the muddle-minded man who fails to foresee a crisis until it is upon him …” setting the stage.
 
-**Word-by-word:** यस्तु (who / which (nom. sg.) + but) · कृच्छ्रमनुप्राप्तं (uncertain) · विचेता (apart / very + Nom (f. nom. / instr. sg.)) · नावबुध्यते (uncertain) · स (he / that) · कृच्छकाले (uncertain) · व्यथितो (agitated (voc. / m. nom. sg.)) · न (not) · श्रेयो (uncertain) · विन्दते (uncertain) · महत् (great)
+**Word-by-word:** यः (nom. sg. m. of यद् — who) · तु (indecl. — but) · कृच्छ्रम् (acc. sg. n. — crisis) · अनुप्राप्तम् (pp. acc. sg. n. of anu + pra + √आप् — arrived) · विचेता (nom. sg. m. — muddle-minded) · न (indecl. — not) · अवबुध्यते (pres. 3 sg. mid. of ava + √बुध् — understands) · सः (nom. sg. m. of तद् — he) · कृच्छ्रकाले (loc. sg. m. — at the moment of peril) · व्यथितः (printed व्यथितो, read व्यथितः; pp. nom. sg. m. of √व्यथ् — agitated) · न (indecl. — not) · श्रेयः (acc. sg. n. of श्रेयस् — welfare) · विन्दते (pres. 3 sg. mid. of √विद् — obtains) · महत् (acc. sg. n. — great)
 
 **Imagery, sound & craft:** The verse's picture at 1.258.2 rests on the concrete phrase “But the muddle-minded man who fails to foresee”, held against “But the muddle-minded man who fails to foresee a crisis”.
 
@@ -51,7 +51,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** The scene at 1.258.3 turns on Sārisṛkva's utterance — “a single discerning hero surely suffices to save many—of” — with “You are steadfast and wise, and this is a mortal crisis for us; a single …” as its burden.
 
-**Word-by-word:** धीरस्त्वमसि (uncertain) · मेधावी (uncertain) · प्राणकृच्छ्रमिदं (n. peril of life (acc. sg.) + this) · च (and) · नः (our / us) · प्राज्ञः (wise (m. nom. sg.)) · शूरो (hero (voc. / m. nom. sg.)) · बहूनां (many (n. pl.) (acc. sg. f.)) · हि (for / indeed) · भवत्येको (uncertain) · न (not) · संशयः (doubt)
+**Word-by-word:** धीरः (nom. sg. m. — steadfast) · त्वम् (nom. sg. of त्वद् — you) · असि (pres. 2 sg. of √अस् — are) · मेधावी (nom. sg. m. — wise) · प्राणकृच्छ्रम् (nom. sg. n. — mortal crisis) · इदम् (nom. sg. n. of इदम् — this) · च (indecl. — and) · नः (gen. pl. of अस्मद् — our) · प्राज्ञः (nom. sg. m. — wise) · शूरः (printed शूरो, read शूरः; nom. sg. m. — hero) · बहूनाम् (gen. pl. m. — of many) · हि (indecl. — for) · भवति (pres. 3 sg. of √भू — is) · एकः (nom. sg. m. — one) · न (indecl. — not) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** The image-field of 1.258.3 is verbal: “a single discerning hero surely suffices to save” summons the scene by statement, not by figure.
 
@@ -67,7 +67,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** The turn at 1.258.4 is interrogative: Stambamitra asks, “it is the eldest who delivers from distress. If”.
 
-**Word-by-word:** ज्येष्ठस्तातो (uncertain) · भवति (he becomes / is) · वै (indeed) · ज्येष्ठो (f. the eldest wife (voc. / m. nom. sg.)) · मुञ्चति (uncertain) · कृच्छ्रतः (f. painful or dangerous state (m. nom. sg.)) · ज्येष्ठश्चेन्न (uncertain) · प्रजानाति (uncertain) · कनीयान्किं (uncertain) · करिष्यति (will do)
+**Word-by-word:** ज्येष्ठः (nom. sg. m. — eldest) · तातः (nom. sg. m. — father) · भवति (pres. 3 sg. of √भू — is) · वै (indecl. — indeed) · ज्येष्ठः (printed ज्येष्ठो, read ज्येष्ठः; nom. sg. m. — eldest) · मुञ्चति (pres. 3 sg. of √मुच् — delivers) · कृच्छ्रतः (indecl. — from distress) · ज्येष्ठः (nom. sg. m. — eldest) · चेत् (indecl. — if) · न (indecl. — not) · प्रजानाति (pres. 3 sg. of pra + √ज्ञा — knows) · कनीयान् (nom. sg. m. of कनीयस् — younger) · किम् (indecl. — what) · करिष्यति (fut. 3 sg. of √कृ — will do)
 
 **Imagery, sound & craft:** 1.258.4 works mainly through speech and report: “it is the eldest who delivers from distress” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -83,7 +83,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** Droṇa holds 1.258.5: “seven-tongued and fierce, licking all before him, he creeps”. Around those words the verse arranges “The golden-seeded Fire comes rushing swiftly toward our abode; seven-tongued and fierce, licking all before …”.
 
-**Word-by-word:** हिरण्यरेतास्त्वरितो (uncertain) · ज्वलन्नायाति (the blazing one (Agni) (acc. sg. (sandhi)) + he comes) · नः (our / us) · क्षयम् (decay / loss (acc. sg.)) · सप्तजिह्लाननः (uncertain) · क्रूरो (f. a variety of Punarnavā with red blossoms (voc. / m. nom. sg.)) · लेलिहानो (f. a partic. Mudra or position of the fingers (voc. / m. nom. sg.)) · विसर्पति (m. creeping along or about (3sg pres.))
+**Word-by-word:** हिरण्यरेताः (nom. sg. m. — golden-seeded) · त्वरितः (pp. nom. sg. m. of √त्वर् — swift) · ज्वलन् (pres. part. nom. sg. m. of √ज्वल् — blazing) · आयाति (pres. 3 sg. of ā + √या — approaches) · नः (gen. pl. of अस्मद् — our) · क्षयम् (acc. sg. m. — abode) · सप्तजिह्वाननः (printed सप्तजिह्लाननः, read सप्तजिह्वाननः; nom. sg. m. — seven-tongued) · क्रूरः (printed क्रूरो, read क्रूरः; nom. sg. m. — fierce) · लेलिहानः (printed लेलिहानो, read लेलिहानः; pres. part. nom. sg. m. of √लिह् — licking) · विसर्पति (pres. 3 sg. of vi + √सर्प् — creeps)
 
 **Imagery, sound & craft:** Fire is not decoration here: the fire named in “The golden-seeded Fire comes rushing swiftly toward our” is the eating, burning force the whole episode is organised around. (1.258.5)
 
@@ -99,7 +99,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** What happens at 1.258.6: “Having thus conferred among themselves, O king, those little” — the narration presents Mandapāla amid “Having thus conferred among themselves, O king, those little sons of Mandapāla grew composed and …”.
 
-**Word-by-word:** एवं (thus) · संभाष्य (together + n. speaking) · तेऽन्योन्यं (uncertain) · मन्दपालस्य (Mandapāla (the sage) (of (gen. sg.))) · पुत्रकाः (m. a little son (pl.)) · तुष्ट्रवुः (uncertain) · प्रयता (intention (f. nom. / instr. sg.)) · भूत्वा (having become) · यथाऽग्निं (uncertain) · शृणु (hear!) · पार्थिव (earth-lord (king))
+**Word-by-word:** एवम् (indecl. — thus) · संभाष्य (gerund of sam + √भाष् — having conversed) · ते (nom. pl. m. of तद् — they) · अन्योन्यम् (indecl. — mutually) · मन्दपालस्य (gen. sg. m. — of Mandapāla) · पुत्रकाः (nom. pl. m. — little sons) · तुष्टुवुः (printed तुष्ट्रवुः, read तुष्टुवुः; perfect 3 pl. of √स्तु — praised) · प्रयताः (printed प्रयता, read प्रयताः; pp. nom. pl. m. of pra + √यत् — composed) · भूत्वा (gerund of √भू — having become) · यथा (indecl. — as) · अग्निम् (acc. sg. m. — Agni) · शृणु (imper. 2 sg. of √श्रु — hear) · पार्थिव (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** 1.258.6 offers no elaborate figure; “Having thus conferred among themselves, O king, those” is plainly pictured, and the plainness is the effect.
 
@@ -115,7 +115,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** The scene at 1.258.7 turns on Jaritāri's utterance — “the waters are your womb, O bright One, and” — with “O blazing Fire, you are the very soul of Wind and the body of all …” as its burden.
 
-**Word-by-word:** आत्माऽसि (uncertain) · वायोर्ज्वलन (uncertain) · शरीरमसि (body (1pl)) · वीरुधाम् (a branch (acc. sg. f.)) · योनिरापश्च (uncertain) · ते (they / your) · शुक्रं (Śukra (Venus) (acc. sg.)) · योनिस्त्वमसि (who + out + you + f. N. of a river) · चाम्भसः (uncertain)
+**Word-by-word:** आत्मा (nom. sg. m. of आत्मन् — soul) · असि (pres. 2 sg. of √अस् — you are) · वायोः (gen. sg. m. of वायु — of the wind) · ज्वलन (voc. sg. m. — O blazing Fire) · शरीरम् (nom. sg. n. — body) · असि (pres. 2 sg. of √अस् — you are) · वीरुधाम् (gen. pl. f. of वीरुध् — of plants) · योनिः (nom. sg. f. — source) · आपः (nom. pl. f. — waters) · च (indecl. — and) · ते (gen. sg. of त्वद् — your) · शुक्रम् (nom. sg. n. — seed) · योनिः (nom. sg. f. — source) · त्वम् (nom. sg. of त्वद् — you) · असि (pres. 2 sg. of √अस् — are) · च (indecl. — and) · अम्भसः (gen. sg. n. of अम्भस् — of water)
 
 **Imagery, sound & craft:** Fire is not decoration here: the fire named in “O blazing Fire, you are the very soul” is the eating, burning force the whole episode is organised around. (1.258.7)
 
@@ -131,7 +131,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** Narration carries 1.258.8: the narration — “Upward, downward, behind, and on every side your flames” — with the circumstance “Upward, downward, behind, and on every side your flames creep forth, O mighty-powered One, like …” setting the stage.
 
-**Word-by-word:** ऊर्ध्वं (also f. the upper region (acc. sg.)) · चाधश्च (uncertain) · सर्पन्ति (serpent (3pl)) · पृष्ठतः (the upper side (than / from (abl.))) · पार्श्रतस्तथा (uncertain) · अर्चिषस्ते (uncertain) · महावीर्य (great + valor) · रश्मयः (uncertain) · सवितुर्यथा (uncertain)
+**Word-by-word:** ऊर्ध्वम् (indecl. — upwards) · च (indecl. — and) · अधः (indecl. — downwards) · च (indecl. — and) · सर्पन्ति (pres. 3 pl. of √सृप् — creep) · पृष्ठतः (indecl. — from behind) · पार्श्वतः (printed पार्श्रतस्, read पार्श्वतः; indecl. — from the sides) · तथा (indecl. — likewise) · अर्चिषः (nom. pl. f. of अर्चिस् — flames) · ते (gen. sg. of त्वद् — your) · महावीर्य (voc. sg. m. — O mighty-powered One) · रश्मयः (nom. pl. m. — rays) · सवितुः (gen. sg. m. of सवितृ — of Savitṛ) · यथा (indecl. — like)
 
 **Imagery, sound & craft:** Imagery at 1.258.8 gathers around “of the Sun!”: the light of the scene is what the eye is asked to rest on.
 
@@ -147,7 +147,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** 1.258.9: Sārisṛkva issues the instruction to Smokebannered One — “grown, O Smokebannered One! We have no protector other”. What follows depends on its being carried out.
 
-**Word-by-word:** माता (mother) · प्रणष्टा (uncertain) · पितरं (father) · न (not) · विद्नः (uncertain) · पक्षा (a symbol. N. of the number two (f. nom. / instr. sg.)) · जाता (born (f.)) · नैव (not at all) · नो (not / nor) · धूमकेतो (smoke + a house (voc. / m. nom. sg.)) · न (not) · नस्नाता (uncertain) · विद्यते (exists) · वै (indeed) · त्वदन्यस्तस्मादस्मांस्राहि (uncertain) · बालांस्त्वमग्ने (uncertain)
+**Word-by-word:** माता (nom. sg. f. — mother) · प्रणष्टा (pp. nom. sg. f. of pra + √नश् — lost) · पितरम् (acc. sg. m. — father) · न (indecl. — not) · विद्मः (printed विद्नः, read विद्मः; pres. 1 pl. of √विद् — we know) · पक्षाः (printed पक्षा, read पक्षाः; nom. pl. m. — wings) · जाताः (printed जाता, read जाताः; pp. nom. pl. m. of √जन् — grown) · न (indecl. — not) · एव (indecl. — at all) · नः (gen. pl. of अस्मद् — our) · धूमकेतो (voc. sg. m. of धूमकेतु — O smoke-bannered Fire) · न (indecl. — not) · नः (gen. pl. of अस्मद् — for us) · त्राता (printed स्नाता, read त्राता; nom. sg. m. of त्रातृ — protector) · विद्यते (pres. 3 sg. mid. of √विद् — exists) · वै (indecl. — indeed) · त्वदन्यः (nom. sg. m. — other than you) · तस्मात् (indecl. — therefore) · अस्मान् (acc. pl. of अस्मद् — us) · त्राहि (printed स्राहि, read त्राहि; imper. 2 sg. of √त्रै — protect) · बालान् (acc. pl. m. — young ones) · त्वम् (nom. sg. of त्वद् — you) · अग्ने (voc. sg. m. of अग्नि — O Agni)
 
 **Imagery, sound & craft:** 1.258.9 works mainly through speech and report: “Our mother is gone, our father we do” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -163,7 +163,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** Narration carries 1.258.10: Agni — “yours, O Agni, and by those seven flames of” — with the circumstance “By that auspicious form of yours, O Agni, and by those seven flames of yours, …” setting the stage.
 
-**Word-by-word:** यदग्ने (uncertain) · ते (they / your) · शिवं (blessed / Śiva (acc. sg.)) · रूपं (form (acc. sg.)) · ये (who (pl.)) · च (and) · ते (they / your) · सप्त (ifc) · हेतयः (weapons (acc.)) · तेन (by him / thereby) · नः (our / us) · परिपाहि (uncertain) · त्वमार्तान्नः (uncertain) · शरणैषिणः (uncertain)
+**Word-by-word:** यत् (nom. sg. n. of यद् — which) · अग्ने (voc. sg. m. of अग्नि — O Agni) · ते (gen. sg. of त्वद् — your) · शिवम् (acc. sg. n. — auspicious) · रूपम् (acc. sg. n. — form) · ये (nom. pl. m. of यद् — which) · च (indecl. — and) · ते (gen. sg. of त्वद् — your) · सप्त (indecl. — seven) · हेतयः (nom. pl. f. of हेति — flames) · तेन (instr. sg. n. of तद् — by that) · नः (acc. pl. of अस्मद् — us) · परिपाहि (imper. 2 sg. of pari + √पा — protect) · त्वम् (nom. sg. of त्वद् — you) · आर्तान् (printed आर्ताम्, read आर्तान्; pp. acc. pl. m. of √ऋ — afflicted) · नः (acc. pl. of अस्मद् — us) · शरणैषिणः (acc. pl. m. — seeking refuge)
 
 **Imagery, sound & craft:** The verse's picture at 1.258.10 rests on the concrete phrase “By that auspicious form of yours, O Agni”, held against “us who are afflicted and seeking your refuge!”.
 
@@ -179,7 +179,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** Narration carries 1.258.11: Agni — “alone, O Jātavedas, give forth heat; there is no” — with the circumstance “You alone, O Jātavedas, give forth heat; there is no other heater among the rays, …” setting the stage.
 
-**Word-by-word:** त्वमेवैकस्तपसे (uncertain) · जातवेदो (born + f. N. of a river (voc. / m. nom. sg.)) · नान्यस्तप्ता (uncertain) · विद्यते (exists) · गोषु (uncertain) · देव (god) · ऋषीनस्मान्बालकान्पालयस्व (uncertain) · परेणास्मान्प्रेहि (uncertain) · वै (indeed) · हव्यवाह (oblation-bearer (Agni))
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — alone) · एकः (nom. sg. m. — one) · तपसे (dat. sg. n. of तपस् — for heat) · जातवेदः (printed जातवेदो, read जातवेदः; voc. sg. m. — O Jātavedas) · न (indecl. — not) · अन्यः (nom. sg. m. — another) · तप्ता (nom. sg. m. — heater) · विद्यते (pres. 3 sg. mid. of √विद् — exists) · गोषु (loc. pl. m. of गो — among rays) · देव (voc. sg. m. — O god) · ऋषीन् (acc. pl. m. — sages) · अस्मान् (acc. pl. of अस्मद् — us) · बालकान् (acc. pl. m. — children) · पालयस्व (imper. 2 sg. of √पाल् — protect) · परेण (indecl. — beyond) · अस्मान् (acc. pl. of अस्मद् — us) · प्रेहि (imper. 2 sg. of pra + √इ — go forward) · वै (indecl. — indeed) · हव्यवाह (voc. sg. m. — O oblation-bearer)
 
 **Imagery, sound & craft:** The image-field of 1.258.11 is verbal: “there is no other heater among the rays” summons the scene by statement, not by figure.
 
@@ -195,7 +195,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** In 1.258.12, Stambamitra said to Agni, and the line that matters is “O Agni, you alone are all things, and in”.
 
-**Word-by-word:** सर्वमग्ने (all (acc. sg.) + O Agni) · त्वमेवैकस्त्वयि (uncertain) · सर्वमिदं (all (acc. sg.) + this) · जगत् (world) · त्वं (you) · धारयसि (aspirate of the preceding letter (f. nom. / instr. sg.) + quick motion (2sg)) · भूतानि (beings) · भुवनं (world (acc. sg.)) · त्वं (you) · बिभर्षि (uncertain) · च (and)
+**Word-by-word:** सर्वम् (nom. sg. n. — all) · अग्ने (voc. sg. m. — O Agni) · त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — alone) · एकः (nom. sg. m. — one) · त्वयि (loc. sg. of त्वद् — in you) · सर्वम् (nom. sg. n. — all) · इदम् (nom. sg. n. of इदम् — this) · जगत् (nom. sg. n. — world) · त्वम् (nom. sg. of त्वद् — you) · धारयसि (pres. 2 sg. of √धृ — sustain) · भूतानि (acc. pl. n. — beings) · भुवनम् (acc. sg. n. — world) · त्वम् (nom. sg. of त्वद् — you) · बिभर्षि (pres. 2 sg. of √भृ — sustain) · च (indecl. — and)
 
 **Imagery, sound & craft:** 1.258.12 offers no elaborate figure; “O Agni, you alone are all things, and” is plainly pictured, and the plainness is the effect.
 
@@ -211,7 +211,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** At 1.258.13 the telling itself moves: “You are Agni, you are the Oblation-bearer, and you”; what has happened is “You are Agni, you are the Oblation-bearer, and you alone are the supreme oblation; the …”.
 
-**Word-by-word:** त्वमग्निर्व्यवाहस्त्वं (uncertain) · त्वमेव (you indeed) · परमं (supreme (acc. sg.)) · हविः (oblation) · मनीषिणस्त्वां (uncertain) · जानन्ति (n. birth (3pl)) · बहुधा (in many ways) · चैकधापि (uncertain) · च (and)
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · अग्निः (nom. sg. m. — fire) · हव्यवाहः (printed व्यवाहस्, read हव्यवाहः; nom. sg. m. — oblation-bearer) · त्वम् (nom. sg. of त्वद् — you) · त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — indeed) · परमम् (nom. sg. n. — supreme) · हविः (nom. sg. n. — oblation) · मनीषिणः (nom. pl. m. — sages) · त्वाम् (acc. sg. of त्वद् — you) · जानन्ति (pres. 3 pl. of √ज्ञा — know) · बहुधा (indecl. — in many ways) · च (indecl. — and) · एकधा (indecl. — in one way) · अपि (indecl. — also) · च (indecl. — and)
 
 **Imagery, sound & craft:** 1.258.13 offers no elaborate figure; “You are Agni, you are the Oblation-bearer, and” is plainly pictured, and the plainness is the effect.
 
@@ -227,7 +227,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** The verse (1.258.14) shows Agni in action — “worlds, O Oblation-bearer, when the appointed time arrives you” — in the circumstance “Having created these three worlds, O Oblation-bearer, when the appointed time arrives you blaze up …”.
 
-**Word-by-word:** सृष्ट्या (uncertain) · लोकांशत्रीनिमान्हव्यवाह (uncertain) · काले (at the time) · प्राप्ते (reached (loc. sg.)) · पचसि (you cook) · पुनः (again) · समिद्धः (uncertain) · त्वं (you) · सर्वस्य (all (of (gen. sg.))) · भुवनस्य (world (of (gen. sg.))) · प्रसूतिस्त्वमेवाग्ने (uncertain) · भवसि (be! / become (2sg)) · पुनः (again) · प्रतिष्ठा (f. resistance (f. nom. / instr. sg.))
+**Word-by-word:** सृष्ट्वा (printed सृष्ट्या, read सृष्ट्वा; gerund of √सृज् — having created) · लोकान् (acc. pl. m. — worlds) · त्रीन् (acc. pl. m. — three) · इमान् (acc. pl. m. of इदम् — these) · हव्यवाह (voc. sg. m. — O oblation-bearer) · काले (loc. sg. m. — in time) · प्राप्ते (pp. loc. sg. m. of pra + √आप् — arrived) · पचसि (pres. 2 sg. of √पच् — consume) · पुनः (indecl. — again) · समिद्धः (pp. nom. sg. m. of sam + √इध् — kindled) · त्वम् (nom. sg. of त्वद् — you) · सर्वस्य (gen. sg. n. of सर्व — of all) · भुवनस्य (gen. sg. n. — of the world) · प्रसूतिः (nom. sg. f. — source) · त्वम् (nom. sg. of त्वद् — you) · एव (indecl. — indeed) · अग्ने (voc. sg. m. — O Agni) · भवसि (pres. 2 sg. of √भू — you are) · पुनः (indecl. — again) · प्रतिष्ठा (nom. sg. f. — final resting place)
 
 **Imagery, sound & craft:** 1.258.14 paints with “arrives you blaze up again and dissolve them”; the blaze there is the verse's visual anchor.
 
@@ -243,7 +243,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** Droṇa holds 1.258.15: “within, O Lord of the universe, you are the”. Around those words the verse arranges “Entering within, O Lord of the universe, you are the food eaten by living beings, …”.
 
-**Word-by-word:** त्वमन्नं (you (acc. sg. (sandhi)) + not (-ṃ)) · प्राणिभिर्भुक्तमन्तर्भूंतो (uncertain) · जगत्पते (m. the lord of the world (loc. sg.)) · नित्यप्रवृद्धः (uncertain) · पचसि (you cook) · त्वयि (in you) · सर्वं (all / everything) · प्रतिष्ठितम् (established (acc.))
+**Word-by-word:** त्वम् (nom. sg. of त्वद् — you) · अन्नम् (nom. sg. n. — food) · प्राणिभिः (instr. pl. m. — by living beings) · भुक्तम् (pp. nom. sg. n. of √भुज् — eaten) · अन्तर्भूतः (printed अन्तर्भूंतो, read अन्तर्भूतः; pp. nom. sg. m. of antar + √भू — entered within) · जगत्पते (voc. sg. m. — O lord of the world) · नित्यप्रवृद्धः (nom. sg. m. — ever-growing) · पचसि (pres. 2 sg. of √पच् — consume) · त्वयि (loc. sg. of त्वद् — in you) · सर्वम् (nom. sg. n. — all) · प्रतिष्ठितम् (pp. nom. sg. n. of prati + √स्था — established)
 
 **Imagery, sound & craft:** The image-field of 1.258.15 is verbal: “Entering within, O Lord of the universe, you” summons the scene by statement, not by figure.
 
@@ -259,7 +259,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** What happens at 1.258.16: “Sun, O Jātavedas, you draw up with your rays” — the narration presents Agni amid “Becoming the Sun, O Jātavedas, you draw up with your rays all the waters of …”.
 
-**Word-by-word:** सूर्यो (the sun (voc. / m. nom. sg.)) · भूत्वा (having become) · रस्मिभिर्जातवेदो (uncertain) · भूमेरम्भो (a territory (loc. sg.) + a bamboo (voc. / m. nom. sg.)) · भूमिजातात्रसांश्च (uncertain) · विश्वानादाय (f. the earth (acc. sg. (sandhi)) + having taken) · पुनरुत्सृज्य (again + up + producing + who / which) · काले (at the time) · दृष्ट्या (by sight / at the sight) · वृष्ट्या (uncertain) · भावयसीह (state / feeling + who / which (nom. sg.) + indeed) · शुक्र (Śukra (Venus))
+**Word-by-word:** सूर्यः (printed सूर्यो, read सूर्यः; nom. sg. m. — Sun) · भूत्वा (gerund of √भू — having become) · रश्मिभिः (printed रस्मिभिर्, read रश्मिभिः; instr. pl. m. — with rays) · जातवेदः (voc. sg. m. — O Jātavedas) · भूमेः (gen. sg. f. — of the earth) · अम्भः (acc. sg. n. of अम्भस् — waters) · भूमिजातान् (printed भूमिजातात्, read भूमिजातान्; pp. acc. pl. m. of भूमि + √जन् — born of earth) · रसान् (acc. pl. m. — saps) · च (indecl. — and) · विश्वान् (acc. pl. m. — all) · आदाय (gerund of ā + √दा — taking) · पुनः (indecl. — again) · उत्सृज्य (gerund of ud + √सृज् — releasing) · काले (loc. sg. m. — in time) · दृष्ट्या (instr. sg. f. — by sight) · वृष्ट्या (instr. sg. f. — as rain) · भावयसि (caus. pres. 2 sg. of √भू — quicken) · इह (indecl. — here) · शुक्र (voc. sg. m. — O bright one)
 
 **Imagery, sound & craft:** The picture in 1.258.16 is “season as rain, you bring all things to” — the water set against the flames, concretely named rather than figuratively inflated.
 
@@ -275,7 +275,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** What happens at 1.258.17: “again, O Bright One, spring forth these green-leaved plants” — the narration presents the narration amid “From you again, O Bright One, spring forth these green-leaved plants, the lotus-ponds, and the …”.
 
-**Word-by-word:** त्वत्त (uncertain) · एताः (of a variegated colour (pl.)) · पुनः (again) · शुक्र (Śukra (Venus)) · वीरुधो (a branch (voc. / m. nom. sg.)) · हरितच्छदाः (uncertain) · जायन्ते (uncertain) · पुष्करिण्यश्च (uncertain) · सुभद्श्च (uncertain) · महोदधिः (uncertain)
+**Word-by-word:** त्वत्तः (printed त्वत्त, read त्वत्तः; abl. sg. of त्वद् — from you) · एताः (nom. pl. f. of एतद् — these) · पुनः (indecl. — again) · शुक्र (voc. sg. m. — O bright one) · वीरुधः (printed वीरुधो, read वीरुधः; nom. pl. f. of वीरुध् — plants) · हरितच्छदाः (nom. pl. f. — green-leaved) · जायन्ते (pres. pass. 3 pl. of √जन् — are born) · पुष्करिण्यः (nom. pl. f. — lotus ponds) · च (indecl. — and) · सुभद्राः (printed सुभद्र, read सुभद्राः; nom. pl. f. — lovely) · च (indecl. — and) · महोदधिः (nom. sg. m. — great ocean)
 
 **Imagery, sound & craft:** The picture in 1.258.17 is “again, O Bright One, spring forth these green-leaved” — the light of the scene, concretely named rather than figuratively inflated.
 
@@ -291,7 +291,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** At 1.258.18 the telling itself moves: “dwelling, O Sharp-rayed One, is Varuṇa’s own resort; be”; what has happened is “This very dwelling, O Sharp-rayed One, is Varuṇa’s own resort; be an auspicious protector to …”.
 
-**Word-by-word:** इदं (this) · वै (indeed) · सद्म (uncertain) · तिग्मांशो (uncertain) · वरुणस्य (Varuṇa (of (gen. sg.))) · परायणम् (refuge (acc.)) · शिवख्ाता (blessed / Śiva + f. an artificial pond) · भवास्माकं (uncertain) · माऽस्मानद्य (do not / may not + indeed (past marker) (acc. pl.) + today) · विनाशय (m. utter loss + who / which)
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · वै (indecl. — indeed) · सद्म (nom. sg. n. — abode) · तिग्मांशो (voc. sg. m. — O sharp-rayed One) · वरुणस्य (gen. sg. m. — of Varuṇa) · परायणम् (nom. sg. n. — resort) · शिवत्राता (printed शिवखाता, read शिवत्राता; nom. sg. m. — auspicious protector) · भव (imper. 2 sg. of √भू — be) · अस्माकम् (gen. pl. of अस्मद् — our) · मा (indecl. — do not) · अस्मान् (acc. pl. of अस्मद् — us) · अद्य (indecl. — today) · विनाशय (caus. imper. 2 sg. of √नश् — destroy)
 
 **Imagery, sound & craft:** 1.258.18 offers no elaborate figure; “This very dwelling, O Sharp-rayed One, is Varuṇa’s” is plainly pictured, and the plainness is the effect.
 
@@ -307,7 +307,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** The verse (1.258.19) shows the narration in action — “O tawny-eyed, red-necked, black-pathed Oblation-eater, pass on beyond us” — in the circumstance “O tawny-eyed, red-necked, black-pathed Oblation-eater, pass on beyond us and spare us, as you spare …”.
 
-**Word-by-word:** पिङ्गाक्ष (uncertain) · लोहितग्रीव (n. a kind of borax (imper.) + m. the neck) · कृष्णवर्त्मन्दुताशन (uncertain) · परेण (uncertain) · प्रेहि (uncertain) · मुञ्चास्मान्सागरस्य (uncertain) · गृहानिव (house (acc. pl.) + like)
+**Word-by-word:** पिङ्गाक्ष (voc. sg. m. — O tawny-eyed) · लोहितग्रीव (voc. sg. m. — O red-necked) · कृष्णवर्त्मन् (voc. sg. m. — O black-pathed) · हुताशन (printed दुताशन, read हुताशन; voc. sg. m. — O oblation-eater) · परेण (indecl. — beyond) · प्रेहि (imper. 2 sg. of pra + √इ — go forward) · मुञ्च (imper. 2 sg. of √मुच् — release) · अस्मान् (acc. pl. of अस्मद् — us) · सागरस्य (gen. sg. m. — of the ocean) · गृहान् (acc. pl. m. — dwelling) · इव (indecl. — like)
 
 **Imagery, sound & craft:** At 1.258.19 the craft lies in arrangement — “O tawny-eyed, red-necked, black-pathed Oblation-eater, pass on beyond” set against “as you spare the abodes of the Ocean!” gives the verse its contour.
 
@@ -323,7 +323,7 @@ The first step, at 1.258.1, is Jaritāri — “The wise man stays vigilant befo
 
 **What happens:** Narration carries 1.258.20: Droṇa — “promise to Mandapāla—spoke to Droṇa” — with the circumstance “Addressed thus by Droṇa, the expounder of Brahman, Jātavedas—delighted in heart and mindful of his …” setting the stage.
 
-**Word-by-word:** एवमुक्तो (thus addressed (voc. / m. nom. sg.)) · जातवेदा (born + f. N. of a river) · द्रोणेन (by Droṇa) · ब्रह्मवादिना (m. discourse on or explanation of sacred texts (loc. sg.) + f. the navel) · द्रोणमाह (Droṇa (acc. sg.) + said) · प्रतीतात्मा (uncertain) · मन्दपालप्रतिज्ञया (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (printed उक्तो, read उक्तः; pp. nom. sg. m. of √वच् — addressed) · जातवेदाः (printed जातवेदा, read जातवेदाः; nom. sg. m. — Jātavedas) · द्रोणेन (instr. sg. m. — by Droṇa) · ब्रह्मवादिना (instr. sg. m. — by the Brāhmaṇa) · द्रोणम् (acc. sg. m. — Droṇa) · आह (perfect 3 sg. of √आह् — said) · प्रतीतात्मा (nom. sg. m. — delighted in heart) · मन्दपालप्रतिज्ञया (instr. sg. f. — by promise to Mandapāla)
 
 **Imagery, sound & craft:** The image-field of 1.258.20 is verbal: “Addressed thus by Droṇa, the expounder of Brahman” summons the scene by statement, not by figure.
 

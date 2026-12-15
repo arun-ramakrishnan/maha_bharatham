@@ -24,7 +24,7 @@ The block opens with Arjuna's question and the lineage of Viśvāmitra (1.191.1�
 
 **What happens:** Arjuna asks the cause of enmity between the two sages in the divine hermitage.
 
-**Word-by-word:** किंनिमित्तम् (nom./acc. sg. n. — for what cause?: किम् what + निमित्त cause) · अभूत् (imperfect 3 sg. of √भू — arose) · वैरम् (nom./acc. sg. n. — enmity; printed वैरं) · विश्वामित्रवसिष्ठयोः (gen. dual m. — of Viśvāmitra and Vasiṣṭha) · वसतोः (gen. dual m. pres. part. of √वस् — of the two dwelling) · आश्रमे (loc. sg. m. — in the hermitage) · दिव्ये (loc. sg. m. — divine) · शंस (impv. 2 sg. of √शंस् — tell) · नः (gen. pl. of अस्मद् — to us) · सर्वम् (nom./acc. sg. n. — all; printed सर्वमेव) · एव (indecl. — indeed) · तत् (nom./acc. sg. n. of तद् — that)
+**Word-by-word:** किंनिमित्तम् (nom./acc. sg. n. — for what cause?: किम् what + निमित्त cause) · अभूत् (aorist 3 sg. of √भू — arose) · वैरम् (nom./acc. sg. n. — enmity; printed वैरं) · विश्वामित्रवसिष्ठयोः (gen. dual m. — of Viśvāmitra and Vasiṣṭha) · वसतोः (gen. dual m. pres. part. of √वस् — of the two dwelling) · आश्रमे (loc. sg. m. — in the hermitage) · दिव्ये (loc. sg. m. — divine) · शंस (impv. 2 sg. of √शंस् — tell) · नः (gen. pl. of अस्मद् — to us) · सर्वम् (nom./acc. sg. n. — all; printed सर्वमेव) · एव (indecl. — indeed) · तत् (nom./acc. sg. n. of तद् — that)
 
 > $$[ B O R I \, C E \ 1 . 1 6 5 . 1 ]$$
 >

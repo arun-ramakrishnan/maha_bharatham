@@ -18,7 +18,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The verse follows Droṇa into the report that the Pāṇḍavas are alive, letting “By those summoned for counsel who desire your” mark the shift.
 
-**Word-by-word:** **मन्त्राय** — ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise (secure stem under the printed inflection) · **च** — and · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** मन्त्राय (dat. sg. m. — for counsel) · समुपानीतैः (instr. pl. m. pp. of सम्-उप-आ-√नी — summoned) · धृतराष्ट्र (voc. sg. m. — O Dhṛtarāṣṭra) · हितैः (instr. pl. m. — seeking welfare) · नृप (voc. sg. m. of नृप — O king; printed नूप) · धर्म्यम् (nom. sg. n. — righteous) · अर्थ्यम् (nom. sg. n. — beneficial) · यशस्यम् (nom. sg. n. — fame-bringing) · च (indecl. — and) · वाच्यम् (nom. sg. n. — to be spoken) · इति (indecl. — thus) · अनुशुश्रुम (perf. 1 pl. of अनु-√श्रु — we have heard)
 
 **Imagery, sound & craft:** The line’s visual force comes from a messenger’s arriving words against the listening assembly.
 
@@ -34,7 +34,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** Kuntī/Pṛthā is placed inside Vyāsa’s authoritative instruction: “My judgment too, O dear one.”
 
-**Word-by-word:** **भीष्मस्य** — of Bhīṣma · **महात्मनः** — great-souled; of the great soul · **कौन्तेया** — Kuntī , of Yudhiṣṭhira , Bhīma-sena , and Arjuna (secure stem under the printed inflection) · **धर्म** — Dharma; also duty · **एष** — this; this man
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · अपि (indecl. — too) · एषा (nom. sg. f. of एतद् — this) · मतिः (nom. sg. f. — opinion) · तात (voc. sg. m. — O father) · या (nom. sg. f. of यद् — which) · भीष्मस्य (gen. sg. m. — of Bhīṣma) · महात्मनः (gen. sg. m. — great-souled) · संविभज्य (gerund of सम्-वि-√भज् — having allotted; printed संविभज्यास्तु) · अस्तु (imper. 3 sg. of √अस् — let it be) · कौन्तेयाः (nom. pl. m. — the Kaunteyas; printed कौन्तेया) · धर्मः (nom. sg. m. — dharma) · एषः (nom. sg. m. of एतद् — this) · सनातनः (nom. sg. m. — eternal)
 
 **Imagery, sound & craft:** The diction makes the teacher’s raised authority tactile and the listening assembly audible.
 
@@ -50,7 +50,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** Drupada moves the scene past general talk and into the royal gift-giving.
 
-**Word-by-word:** **भारत** — O Bhārata · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** प्रेष्यताम् (imper. pass. 3 sg. of प्र-√इष् — let be sent) · द्रुपदाय (dat. sg. m. — to Drupada) · आशु (indecl. — swiftly) · नरः (nom. sg. m. — a man) · कश्चित् (nom. sg. m. — some) · प्रियंवदः (nom. sg. m. — speaking kindly; printed त्रियंवदः) · बहुलम् (acc. sg. n. — abundant) · रत्नम् (acc. sg. n. — jewels; printed रत्नरमादाय) · आदाय (gerund of आ-√दा — taking) · तेषाम् (gen. pl. m. of तद् — for them) · अर्थाय (dat. sg. m. — for the sake)
 
 **Imagery, sound & craft:** The verse works by contrast, setting golden ornaments beside the listening assembly.
 
@@ -66,7 +66,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The range’s larger problem reaches the royal giver as the royal gift-giving.
 
-**Word-by-word:** **मिथः** — in for मिथस् (secure stem under the printed inflection) · **कृत्यं** — activity; duty · **च** — and · **तस्मै** — to him · **स** — he; that · **वसु** — Vasu; a class of gods · **गच्छतु** — √ गम् (secure stem under the printed inflection) · **तथा** — thus; in that way
+**Word-by-word:** मिथः (indecl. — mutually) · कृत्यम् (acc. sg. n. — what is to be done) · च (indecl. — and) · तस्मै (dat. sg. m. of तद् — to him) · सः (nom. sg. m. of तद् — he) · आदाय (gerund of आ-√दा — taking) · वसु (acc. sg. n. — wealth) · गच्छतु (imper. 3 sg. of √गम् — let him go) · वृद्धिम् (acc. sg. f. — prosperity) · च (indecl. — and) · परमाम् (acc. sg. f. — highest) · ब्रूयात् (opt. 3 sg. of √ब्रू — should declare) · संयोगोद्भवाम् (acc. sg. f. — born of the alliance: संयोग + उद्भव; printed त्संयोगोद्धवां) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** piled royal wealth gives the image motion; the listening assembly fixes its scale.
 
@@ -82,7 +82,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The range narrows to the court’s recognition of royal birth; Dhṛṣṭadyumna supplies the action.
 
-**Word-by-word:** **त्वां** — you (accusative) · **तथा** — thus; in that way · **चैव** — and indeed · **च** — and · **भारत** — O Bhārata
+**Word-by-word:** संप्रीयमाणम् (acc. sg. m. pres. part. pass. of सम्-√प्री — being reconciled) · त्वाम् (acc. sg. of युष्मद् — you) · ब्रूयात् (opt. 3 sg. of √ब्रू — should tell) · राजन् (voc. sg. m. of राजन् — O king) · दुर्योधनम् (acc. sg. m. — Duryodhana) · तथा (indecl. — also) · असकृत् (indecl. — repeatedly; printed असकृद्मुपदे) · द्रुपदम् (acc. sg. m. — Drupada; printed मुपदे) · च (indecl. — and) · धृष्टद्युम्नम् (acc. sg. m. — Dhṛṣṭadyumna; printed धृष्ट्युम्े) · च (indecl. — and) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** The verse lets royal feast absorb the action and the listening assembly witness it.
 
@@ -98,7 +98,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The verse keeps the court’s recognition of royal birth close to Kuntī/Pṛthā’s present situation.
 
-**Word-by-word:** **च** — and · **कौन्तेयान्माद्रीपुत्रौ** — Kuntī , of Yudhiṣṭhira , Bhīma-sena , and Arjuna (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** उचितत्वम् (acc. sg. n. — propriety) · प्रियत्वम् (acc. sg. n. — loveliness) · च (indecl. — and) · योगस्य (gen. sg. m. — of the union) · अपि (indecl. — also) · च (indecl. — and) · वर्णयेत् (opt. caus. 3 sg. of √वर्ण् — should extol) · पुनः (indecl. — again) · पुनः (indecl. — again) · च (indecl. — and) · कौन्तेयान् (acc. pl. m. — the Kaunteyas) · माद्रीपुत्रौ (acc. du. m. — the two sons of Mādrī) · च (indecl. — and) · सान्त्वयन् (nom. sg. m. pres. part. caus. of √सान्त्व् — conciliating)
 
 **Imagery, sound & craft:** royal feast defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -114,7 +114,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** Instead of leaving the royal gift-giving abstract, the verse gives it to Draupadī/Kṛṣṇā.
 
-**Word-by-word:** **च** — and · **राजेन्द्र** — O king of kings · **द्रौपद्याः** — by/with Draupadī (secure stem under the printed inflection)
+**Word-by-word:** हिरण्मयानि (acc. pl. n. — golden) · शुभ्राणि (acc. pl. n. — radiant) · बहूनि (acc. pl. n. — many) · आभरणानि (acc. pl. n. — ornaments) · च (indecl. — and) · वचनात् (abl. sg. n. — at the command) · तव (gen. sg. of युष्मद् — your) · राजेन्द्र (voc. sg. m. — O lord of kings: राज + इन्द्र) · द्रौपद्यै (dat. sg. f. of द्रौपदी — to Draupadī; printed द्रौपद्याः) · संप्रयच्छतु (imper. 3 sg. of सम्-प्र-√यम् — let him present)
 
 **Imagery, sound & craft:** The picture is compact: golden ornaments, then the listening assembly.
 
@@ -130,7 +130,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** Kuntī/Pṛthā becomes the instrument through which the royal gift-giving advances.
 
-**Word-by-word:** **तथा** — thus; in that way · **द्रुपदपुत्राणां** — of Dhṛṣṭa-dyumna (secure stem under the printed inflection) · **सर्वेषां** — of all · **पाण्डवानां** — of the Pāṇḍavas · **च** — and · **कुन्त्या** — by Kuntī · **युक्तानि** — युक्ति etc. See 2, 3 (secure stem under the printed inflection) · **यानि** — which; those (neut. pl.)
+**Word-by-word:** तथा (indecl. — likewise) · द्रुपदपुत्राणाम् (gen. pl. m. — of the sons of Drupada) · सर्वेषाम् (gen. pl. m. — all) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · च (indecl. — and) · सर्वेषाम् (gen. pl. m. — all) · कुन्त्याः (gen. sg. f. — of Kuntī; printed कुन्त्या) · युक्तानि (acc. pl. n. — fitting) · यानि (acc. pl. n. of यद् — whatever) · च (indecl. — and)
 
 **Imagery, sound & craft:** The central image is a bull’s strength; the listening assembly frames it for the court.
 
@@ -146,7 +146,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** Drupada intervenes where the royal gift-giving matters most.
 
-**Word-by-word:** **दत्त्वा** — √ दा (secure stem under the printed inflection) · **तानि** — those (neuter plural) · **पाण्डवान्संप्रहर्षय** — Pāṇḍava (secure stem under the printed inflection) · **एवं** — thus; so · **द्रुपदं** — Drupada · **पाण्डवैः** — by/with the Pāṇḍavas · **सह** — with · **सोऽनन्तरं** — 4. स्यति , to destroy, kill, finish, : सीयते , : साययति or सापयति , : सिषासति , : सेषीयते , सासाति , सासेति (after sandhi split)
+**Word-by-word:** दत्त्वा (gerund of √दा — having given) · तानि (acc. pl. n. of तद् — those) · महार्हाणि (acc. pl. n. — precious) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · संप्रहर्षय (imper. 2 sg. caus. of सम्-प्र-√हृष् — delight) · एवम् (indecl. — thus) · सान्त्वसमायुक्तम् (acc. sg. m. — joined with conciliatory words: सान्त्व + सम + युक्त) · द्रुपदम् (acc. sg. m. — Drupada) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas) · सह (indecl. — together) · उक्त्वा (gerund of √वच् — having addressed) · सः (nom. sg. m. of तद् — he) · अनन्तरम् (indecl. — next) · ब्रूयात् (opt. 3 sg. of √ब्रू — should speak) · तेषाम् (gen. pl. m. of तद् — of them) · आगमनम् (acc. sg. n. — coming) · प्रति (indecl. — about)
 
 **Imagery, sound & craft:** The scene is staged with royal garments and closed by the listening assembly.
 
@@ -162,7 +162,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** Karṇa confronts the detail that governs Rudra’s boon.
 
-**Word-by-word:** **गच्छतु** — √ गम् (secure stem under the printed inflection) · **दुःशासनो** — Duḥśāsana · **पाण्डवानिह** — Pāṇḍava (secure stem under the printed inflection)
+**Word-by-word:** अनुज्ञातेषु (loc. pl. m. pp. of अनु-√ज्ञा — granted leave) · वीरेषु (loc. pl. m. — when the heroes) · बलम् (nom. sg. n. — escort) · गच्छतु (imper. 3 sg. of √गम् — let go) · शोभनम् (nom. sg. n. — splendid) · दुःशासनः (nom. sg. m. — Duḥśāsana) · विकर्णः (nom. sg. m. — Vikarṇa) · च (indecl. — and) · अपि (indecl. — also) · आनेतुम् (infinitive of आ-√नी — to bring) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas) · इह (indecl. — here)
 
 **Imagery, sound & craft:** The sensory stress falls on a granted wish taking form; the listening assembly extends it into the scene.
 
@@ -178,7 +178,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The narrator lets the Pāñcāla attendants carry the royal reception and feast into its next posture.
 
-**Word-by-word:** **ततस्ते** — then they · **पाण्डवाः** — Pāṇḍavas · **पूज्यमानाः** — = °जनीय; etc (secure stem under the printed inflection) · **सदा** — always · **त्वया** — by you · **स्थास्यन्ति** — to stand, stand firmly, station one's self, stand upon, get upon, take up a position on , etc. etc (secure stem under the printed inflection)
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. of तद् — those) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · श्रेष्ठाः (nom. pl. m. — foremost) · पूज्यमानाः (nom. pl. m. pres. part. pass. of √पूज् — honoured) · सदा (indecl. — always) · त्वया (instr. sg. of युष्मद् — by you) · प्रकृतीनाम् (gen. pl. f. — of the subjects) · अनुमते (loc. sg. n. pp. of अनु-√मन् — with approval) · पदे (loc. sg. n. — in the station) · स्थास्यन्ति (fut. 3 pl. of √स्था — will take their place) · पैतृके (loc. sg. n. — paternal)
 
 **Imagery, sound & craft:** vessels of royal food carries the verse’s pressure, while the listening assembly keeps it public.
 
@@ -194,7 +194,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** Bhīṣma occupies the foreground while the court’s recognition of royal birth supplies the pressure.
 
-**Word-by-word:** **महाराज** — O great king · **तेषु** — among them; in those · **चैव** — and indeed · **हि** — for; indeed · **मन्ये** — I think; I suppose · **भीष्मेण** — by Bhīṣma · **सह** — with · **भारत** — O Bhārata
+**Word-by-word:** एतत् (nom. sg. n. of एतत् — this) · तव (gen. sg. of युष्मद् — by you) · महाराज (voc. sg. m. of महाराजन् — O great king) · तेषु (loc. pl. m. of तद् — toward them) · पुत्रेषु (loc. pl. m. — sons) · च (indecl. — and) · एव (indecl. — also) · हि (indecl. — indeed) · वृत्तम् (nom. sg. n. pp. of √वृत् — conduct) · औपयिकम् (nom. sg. n. — proper) · मन्ये (pres. 1 sg. of √मन् — I consider) · भीष्मेण (instr. sg. m. — with Bhīṣma) · सह (indecl. — together) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** royal feast is the emblem; the listening assembly is the setting.
 
@@ -210,7 +210,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The action becomes legible through Karṇa and the royal gift-giving.
 
-**Word-by-word:** **न** — not/no · **मन्त्रयेतां** — ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise (secure stem under the printed inflection) · **त्वच्छ्रेयः** — 6. °चति , to cover (secure stem under the printed inflection) · **ततः** — then; thereafter
+**Word-by-word:** योजितौ (nom. du. m. pp. of √युज् — endowed) · अर्थमानाभ्याम् (instr. du. m. — with wealth and honour: अर्थ + मान; printed अर्थमानाभ्यां) · सर्वकार्येषु (loc. pl. n. — in all affairs: सर्व + कार्य) · अनन्तरौ (nom. du. m. — intimate) · न (indecl. — not) · मन्त्रयेताम् (opt. 3 du. of √मन्त्रय — the two should counsel) · त्वत् (abl. sg. of युष्मद् — your; printed त्वच्छ्रेयः) · श्रेयः (acc. sg. n. of श्रेयस् — welfare) · किम् (nom. sg. n. of किम् — what) · अद्भुततरम् (nom. sg. n. — more astonishing) · ततः (indecl. — than that)
 
 **Imagery, sound & craft:** piled royal wealth dominates the foreground, and the listening assembly broadens the scene.
 
@@ -226,7 +226,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The narrative ties the authoritative seer’s movement to Vyāsa’s authoritative instruction.
 
-**Word-by-word:** **यो** — who; whichever · **वै** — indeed · **नाम** — name; by name · **कथं** — how; why · **कुर्यात्सतां** — 6. कुरति , to utter a sound (secure stem under the printed inflection) · **मतम्** — मतं-ग etc. See under √ मन् , p. 783, col. 1 (secure stem under the printed inflection)
+**Word-by-word:** दुष्टेन (instr. sg. n. — wicked) · मनसा (instr. sg. n. of मनस् — with mind) · यः (nom. sg. m. of यद् — he who) · वै (indecl. — indeed) · प्रच्छन्नेन (instr. sg. n. pp. of प्र-√छद् — concealed) · अन्तरात्मना (instr. sg. m. — with inner self: अन्तर + आत्मन्) · ब्रूयात् (opt. 3 sg. of √ब्रू — speaks) · निःश्रेयसम् (acc. sg. n. — supreme good) · नाम (indecl. — supposedly) · कथम् (indecl. — how) · कुर्यात् (opt. 3 sg. of √कृ — could fulfill) · सताम् (gen. pl. m. pres. part. of √अस् — of the good) · मतम् (acc. sg. n. pp. of √मन् — judgment)
 
 **Imagery, sound & craft:** the teacher’s raised authority marks rank and presence; the listening assembly marks atmosphere.
 
@@ -242,7 +242,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The scene changes by making Karṇa answer Karṇa’s argument from destiny.
 
-**Word-by-word:** **न** — not/no · **वा** — or · **हि** — for; indeed · **दुःखं** — sorrow; pain · **यदि** — if
+**Word-by-word:** न (indecl. — not) · मित्राणि (nom. pl. n. — friends) · अर्थकृच्छ्रेषु (loc. pl. n. — in crises of fortune: अर्थ + कृच्छ्र) · श्रेयसे (dat. sg. n. of श्रेयस् — for prosperity) · च (indecl. — or) · इतराय (dat. sg. n. — for the opposite) · वा (indecl. — or) · विधिपूर्वम् (indecl. — preceded by fate: विधि + पूर्व; printed विधिपूर्व) · हि (indecl. — for) · सर्वस्य (gen. sg. m. — of every creature) · दुःखम् (nom. sg. n. — sorrow) · वा (indecl. — or) · यदि (indecl. — if) · वा (indecl. — or) · सुखम् (nom. sg. n. — happiness)
 
 **Imagery, sound & craft:** The verse’s craft is compression: royal feast and the listening assembly do the narrative work.
 
@@ -258,7 +258,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The turn is practical rather than ornamental: Karṇa handles Karṇa’s argument from destiny.
 
-**Word-by-word:** **सर्वं** — all; whole · **विन्दति** — finding, getting, gaining (inflected form) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** कृतप्रज्ञः (nom. sg. m. — wise: कृत + प्रज्ञ) · अकृतप्रज्ञः (nom. sg. m. — foolish: अ + कृत + प्रज्ञ) · बालः (nom. sg. m. — young) · वृद्धः (nom. sg. m. — old; printed वृद्द्धश्च) · च (indecl. — and) · मानवः (nom. sg. m. — human being) · ससहायः (nom. sg. m. — aided: स + सहाय) · असहायः (nom. sg. m. — unaided: अ + सहाय) · च (indecl. — and) · सर्वम् (nom. sg. n. — everything) · सर्वत्र (indecl. — everywhere) · विन्दति (pres. 3 sg. of √विद् — obtains)
 
 **Imagery, sound & craft:** Sound and sight meet around the unseen turn that no plan controls, while the listening assembly supplies the background.
 
@@ -274,7 +274,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** At this point Vyāsa’s story-figure reshapes the mythic or royal precedent.
 
-**Word-by-word:** **हि** — for; indeed · **पुरा** — formerly; long ago · **राजा** — king
+**Word-by-word:** श्रूयते (pres. pass. 3 sg. of √श्रु — it is heard) · हि (indecl. — indeed) · पुरा (indecl. — of old) · कश्चित् (nom. sg. m. — a certain) · अम्बुवीच (nom. sg. m. — Ambuvīca) · इति (indecl. — named) · ईश्वरः (nom. sg. m. — lord) · आसीत् (imperf. 3 sg. of √अस् — was) · राजगृहे (loc. sg. n. — in Rājagṛha) · राजा (nom. sg. m. of राजन् — king) · मागधानाम् (gen. pl. m. — of the Magadhans) · महीक्षिताम् (gen. pl. m. of महीक्षित् — of monarchs)
 
 **Imagery, sound & craft:** an old tale entering the hall and the listening assembly make the abstraction of the speech physically present.
 
@@ -290,7 +290,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The frame tightens around Somadatti’s policy analysis as Somadatti acts.
 
-**Word-by-word:** **स** — he; that · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · हीनः (nom. sg. m. — deprived) · करणैः (instr. pl. n. — of faculties) · सर्वैः (instr. pl. n. — all) · उच्छवासपरमः (nom. sg. m. — reduced merely to breathing: उच्छवास + परम) · नृपः (nom. sg. m. — king) · अमात्यसंस्थः (nom. sg. m. — dependent on the minister: अमात्य + संस्थ) · सर्वेषु (loc. pl. n. — in all) · कार्येषु (loc. pl. n. — affairs) · एव (indecl. — indeed) · अभवत् (imperf. 3 sg. of √भू — became) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The image moves from royal feast outward to the listening assembly.
 
@@ -306,7 +306,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The scene asks what Somadatti will do with Somadatti’s policy analysis; “His minister Mahākarṇi became sole master then” begins the answer.
 
-**Word-by-word:** **स** — he; that · **मन्यमानोऽवमन्यते** — thinking one's self to be, passing for, appearing as (secure stem under the printed inflection) · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · अमात्यः (nom. sg. m. — minister) · महाकर्णिः (nom. sg. m. — Mahākarṇi) · बभूव (perf. 3 sg. of √भू — became) · एकेश्वरः (nom. sg. m. — sole master: एक + ईश्वर) · तदा (indecl. — then) · सः (nom. sg. m. of तद् — he) · लब्धबलम् (acc. sg. m. — as having gained power: लब्ध + बल) · आत्मानम् (acc. sg. m. of आत्मन् — himself) · मन्यमानः (nom. sg. m. pres. part. mid. of √मन् — regarding) · अवमन्यते (pres. 3 sg. of अव-√मन् — treated with contempt)
 
 **Imagery, sound & craft:** royal feast and the listening assembly give the verse its visible grain; “His minister Mahākarṇi became sole master then” places them in relation.
 
@@ -322,7 +322,7 @@ Droṇa agrees with Bhīṣma that Kuntī’s sons must receive their share and 
 
 **What happens:** The episode’s pressure arrives at the royal giver through the royal gift-giving.
 
-**Word-by-word:** **स** — he; that · **रत्नधनानि** — = -धा॑ (secure stem under the printed inflection) · **च** — and · **स्वयं** — oneself; of one’s own accord · **तदा** — then; at that time
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · राज्ञः (gen. sg. m. of राजन् — of the king) · उपभोग्यानि (acc. pl. n. — objects of enjoyment) · स्त्रियः (acc. pl. f. of स्त्री — women; printed श्रियो) · रत्नधनानि (acc. pl. n. — jewels and wealth: रत्न + धन) · च (indecl. — and) · आददे (perf. 3 sg. mid. of आ-√दा — seized) · सर्वशः (indecl. — completely) · मूढः (nom. sg. m. — fool) · ऐश्वर्यम् (acc. sg. n. — sovereignty) · च (indecl. — and) · स्वयम् (indecl. — himself) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting golden ornaments imply the listening assembly.
 

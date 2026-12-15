@@ -22,7 +22,7 @@ The political frame of the whole arc is laid here: recognition, consultation, de
 
 **What happens:** Dhṛtarāṣṭra reaches the conclusion he has resisted: Yudhiṣṭhira can guard the realm. The frame-narrator Vaiśampāyana addresses Janamejaya as "best of kings" while describing a king's judgment of another's son.
 
-**Word-by-word:** धृतराष्ट्रसतु राजेन्द्र (But Dhṛtarāṣṭra, O best of kings) · यदा कौरवनन्दनम् (when the joy of the Kurus) · युधिष्ठिरं विजानन्वै (truly recognized Yudhiṣṭhira) · समर्थं राज्यरक्षणे (as capable in the protecting of the kingdom)
+**Word-by-word:** धृतराष्ट्रः (nom. sg. m. of धृतराष्ट्र — Dhṛtarāṣṭra) · तु (indecl. — but) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O best of kings) · यदा (indecl. — when) · कौरवनन्दनम् (acc. sg. m. of कौरवनन्दन — the joy of the Kurus) · युधिष्ठिरम् (acc. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · विजानन् (pres. part. nom. sg. m. of √ज्ञा — truly recognized) · वै (indecl. — truly) · समर्थम् (acc. sg. m. of समर्थ — as capable) · राज्यरक्षणे (loc. sg. n. of राज्यरक्षण — in protecting the kingdom)
 
 > यौवराज्याभिषेकार्थममन्त्रयत मन्त्रिभिः। ते तु बुद्धान्वतप्यन्त धृतराष्ट्रात्मजास्तदा ॥ २ ॥
 
@@ -30,7 +30,7 @@ The political frame of the whole arc is laid here: recognition, consultation, de
 
 **What happens:** The machinery of succession starts — ministers are consulted for the yuvarāja (heir-apparent) abhiṣeka (anointing). The hundred sons of Dhṛtarāṣṭra hear of it and burn.
 
-**Word-by-word:** यौवराज्याभिषेकार्थम् (for the purpose of consecration as heir-apparent) · अमन्त्रयत मन्त्रिभिः (he deliberated with the ministers) · ते तु बुद्धान्वतप्यन्त (they then, on learning of it, were consumed with grief) · धृतराष्ट्रात्मजास्तदा (the sons of Dhṛtarāṣṭra at that time)
+**Word-by-word:** यौवराज्याभिषेकार्थम् (acc. sg. m. of यौवराज्याभिषेकार्थ — for the purpose of consecration as heir-apparent) · अमन्त्रयत (imperfect 3 sg. of √मन्त्र् — he deliberated) · मन्त्रिभिः (instr. pl. m. of मन्त्रिन् — with the ministers) · ते (nom. pl. m. of तद् — they then) · तु (indecl. — then) · बुद्ध्वा (gerund of √बुध् — on learning of it) · अतप्यन्त (imperfect 3 pl. of √तप् — were consumed with grief) · धृतराष्ट्रात्मजाः (nom. pl. m. of धृतराष्ट्रात्मज — the sons of Dhṛtarāṣṭra) · तदा (indecl. — at that time)
 
 > ततः संवत्सरस्यान्ते यौवराज्याय पार्थिव। स्थापितो धृतराष्ट्रेण पाण्डुपुत्रो युधिष्ठिरः ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The political frame of the whole arc is laid here: recognition, consultation, de
 
 **What happens:** A full year passes between decision and deed. Dhṛtarāṣṭra himself performs the installation — the text is careful to make the act his, not seized.
 
-**Word-by-word:** ततः संवत्सरस्यान्ते (then, at the end of the year) · यौवराज्याय पार्थिव (unto the office of heir-apparent, O monarch) · स्थापितो धृतराष्ट्रेण (was installed by Dhṛtarāṣṭra) · पाण्डुपुत्रो युधिष्ठिरः (Yudhiṣṭhira, the son of Pāṇḍu)
+**Word-by-word:** ततः (indecl. — then) · संवत्सरस्य (gen. sg. m. of संवत्सर — at the end of the year) · अन्ते (loc. sg. m. of अन्त — end) · यौवराज्याय (dat. sg. n. of यौवराज्य — unto the office of heir-apparent) · पार्थिव (voc. sg. m. of पार्थिव — O monarch) · स्थापितः (pp. nom. sg. m. of √स्था — was installed) · धृतराष्ट्रेण (instr. sg. m. of धृतराष्ट्र — by Dhṛtarāṣṭra) · पाण्डुपुत्रः (nom. sg. m. of पाण्डुपुत्र — Yudhiṣṭhira, the son of Pāṇḍu) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira)
 
 > ततोऽदीघेण कालेन कुन्तीपुत्रो युधिष्ठिरः। पितुरन्तर्दधे कीर्ति शीलवृत्तसमाधिभिः ॥ ४ ॥
 
@@ -46,7 +46,7 @@ The political frame of the whole arc is laid here: recognition, consultation, de
 
 **What happens:** The new heir immediately outgrows the office: his śīla (character), vṛtta (conduct), and samādhi (collectedness) bury Pāṇḍu's fame in the memory. Legitimacy is confirmed by merit.
 
-**Word-by-word:** ततोऽदीघेण कालेन (then within no long time) · कुन्तीपुत्रो युधिष्ठिरः (Kuntī's son Yudhiṣṭhira) · पितुरन्तर्दधे कीर्ति (placed his father's fame into eclipse) · शीलवृत्तसमाधिभिः (by character, conduct, and steadfast mind)
+**Word-by-word:** ततः (indecl. — then) · अदीर्घेण (instr. sg. m. of अदीर्घ — within no long) · कालेन (instr. sg. m. of काल — time) · कुन्तीपुत्रः (nom. sg. m. of कुन्तीपुत्र — Kuntī's son) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · पितुः (gen. sg. m. of पितृ — placed his father's) · अन्तर्दध (perfect 3 sg. of √धा — into eclipse) · कीर्तिम् (acc. sg. f. of कीर्ति — fame) · शीलवृत्तसमाधिभिः (instr. pl. m. of शीलवृत्तसमाधि — by character, conduct and steadfast mind)
 
 **Imagery, sound & craft:** the section works by understatement — the eldest brother's rise is told in administrative verbs (अमन्त्रयत "he consulted," स्थापितो "was installed"), and the year's delay is one quiet clause; the grief of Dhṛtarāṣṭra's sons gets half a verse (2), the eclipse of the dead father's kīrti (fame) one verb, अन्तर्दधे "he placed within, concealed" (4).
 
@@ -64,7 +64,7 @@ A two-portrait gallery: Bhīma schooled by Saṅkarṣaṇa (Balarāma, Kṛṣ�
 
 **What happens:** While the court handles succession, Bhīma (Vṛkodara, "wolf-bellied") trains ceaselessly under Balarāma (Saṅkarṣaṇa) — the one master of the mace.
 
-**Word-by-word:** असियुन्द्धे गदायुद्धे (in sword-fighting and in mace-fighting) · रथयुद्धे च पाण्डवः (and in chariot-fighting, the Pāṇḍava) · संकर्षणादशिक्षद्धै (was taught without pause by Saṅkarṣaṇa) · शश्वच्छिक्षां वृकोदरः (continual instruction, Vṛkodara)
+**Word-by-word:** असियुद्धे (loc. sg. n. of असियुद्ध — in sword-fighting) · गदायुद्धे (loc. sg. n. of गदायुद्ध — in mace-fighting) · रथयुद्धे (loc. sg. n. of रथयुद्ध — in chariot-fighting) · च (indecl. — and) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava) · संकर्षणात् (abl. sg. m. of संकर्षण — by Saṅkarṣaṇa) · अशिक्षत् (imperfect 3 sg. of √शिक्ष् — was taught) · शश्वत् (indecl. — without pause) · शिक्षाम् (acc. sg. f. of शिक्षा — continual instruction) · वृकोदरः (nom. sg. m. of वृकोदर — Vṛkodara)
 
 > समाप्तशिक्षो भीमस्तु द्युत्सेनसमो बले। पराक्रमेण संपन्नो भ्रातृणामचरद्धशे ॥ ६ ॥
 
@@ -72,7 +72,7 @@ A two-portrait gallery: Bhīma schooled by Saṅkarṣaṇa (Balarāma, Kṛṣ�
 
 **What happens:** The pupil outgrows the syllabus: his strength now equals Dyumatsena's (a royal byword for bodily might). Yet the verse ends on discipline — the strongest brother walks first in obedience.
 
-**Word-by-word:** समाप्तशिक्षो भीमस्तु (his training brought to completion, Bhīma) · द्युत्सेनसमो बले (equal to Dyumatsena in strength) · पराक्रमेण संपन्नो (endowed with valor) · भ्रातृणामचरद्धशे (moved in the obedience of his brothers)
+**Word-by-word:** समाप्तशिक्षः (nom. sg. m. of समाप्तशिक्ष — his training brought to completion) · भीमः (nom. sg. m. of भीम — Bhīma) · तु (indecl. — but) · द्युमत्सेनसमः (printed द्युत्सेनसमो, read द्युमत्सेनसमः; nom. sg. m. of द्युमत्सेनसम — equal to Dyumatsena) · बले (loc. sg. n. of बल — in strength) · पराक्रमेण (instr. sg. m. of पराक्रम — endowed with valor) · संपन्नः (pp. nom. sg. m. of √पद् — endowed) · भ्रातृणाम् (gen. pl. m. of भ्रातृ — of his brothers) · अचरत् (imperfect 3 sg. of √चर् — moved) · वशे (loc. sg. m. of वश — in obedience)
 
 > प्रगाढदृढमुष्टित्वे लाघवे वेधने तथा। शषुरनाराचभल्लानां विपाठानां च तत्त्ववित् ॥ ७ ॥
 
@@ -80,7 +80,7 @@ A two-portrait gallery: Bhīma schooled by Saṅkarṣaṇa (Balarāma, Kṛṣ�
 
 **What happens:** The catalogue turns to Arjuna's hands: grip, speed, penetration — and the taxonomy of the quiver, each arrow-type named and known "to its truth" (tattva).
 
-**Word-by-word:** प्रगाढदृढमुष्टित्वे (in depth and firmness of the fist) · लाघवे वेधने तथा (in lightness of hand and in piercing the mark) · शषुरनाराचभल्लानां (of razor-edged shafts, iron bolts, and crescent-headed arrows) · विपाठानां च तत्त्ववित् (and of broad-barbed darts the knower of their essence)
+**Word-by-word:** प्रगाढदृढमुष्टित्वे (loc. sg. n. of प्रगाढदृढमुष्टित्व — in depth and firmness of the fist) · लाघवे (loc. sg. n. of लाघव — in lightness of hand) · वेधने (loc. sg. n. of वेधन — in piercing the mark) · तथा (indecl. — and) · शराणाम् (printed शषुरनाराचभल्लानाम्, read शराणाम्; gen. pl. m. of शर — of razor-edged shafts) · नाराचभल्लानाम् (gen. pl. m. of नाराचभल्ल — iron bolts and crescent-headed arrows) · विपाठानाम् (gen. pl. m. of विपाठ — and of broad-barbed darts) · च (indecl. — and) · तत्त्ववित् (nom. sg. m. of तत्त्वविद् — the knower of their essence)
 
 > ऋजुवक्रविशालानां प्रयोक्ता फाल्गुनोऽभवत्। लाघवे सौष्ठवे चैव नान्यः कश्चन विद्यते ॥ ८ ॥
 
@@ -88,7 +88,7 @@ A two-portrait gallery: Bhīma schooled by Saṅkarṣaṇa (Balarāma, Kṛṣ�
 
 **What happens:** Arjuna (Phālguna — the Pāṇḍava born under the Phālgunī asterism) becomes the master-wielder of straight, crooked, and broad arrows; in ease and grace of bearing no other archer exists.
 
-**Word-by-word:** ऋजुवक्रविशालानां (of straight, curved, and broad ones) · प्रयोक्ता फाल्गुनोऽभवत् (Phālguna became the wielder) · लाघवे सौष्ठवे चैव (in nimbleness and in grace of form) · नान्यः कश्चन विद्यते (no other anyone exists)
+**Word-by-word:** ऋजुवक्रविशालानाम् (gen. pl. m. of ऋजुवक्रविशाल — of straight, curved and broad ones) · प्रयोक्ता (nom. sg. m. of प्रयोक्तृ — the wielder) · फाल्गुनः (nom. sg. m. of फाल्गुन — Phālguna) · अभवत् (imperfect 3 sg. of √भू — became) · लाघवे (loc. sg. n. of लाघव — in nimbleness) · सौष्ठवे (loc. sg. n. of सौष्ठव — and in grace of form) · च (indecl. — and) · एव (indecl. — indeed) · न (indecl. — no) · अन्यः (nom. sg. m. of अन्य — other) · कश्चन (nom. sg. m. of किम् — anyone) · विद्यते (pres. 3 sg. of √विद् — exists)
 
 **Imagery, sound & craft:** weapon-names stack in compound chains (शषुरनाराचभल्लानां विपाठानां, 7) — the verse itself behaves like a quiver being inventoried; the twins लाघवे/सौष्ठवे (8) match Bhīma's बले/पराक्रमेण (6), a deliberate symmetry of the two warrior-brothers.
 
@@ -106,7 +106,7 @@ Droṇa's speech begins as a genealogy of the bow-science (dhānuḥveda): Agast
 
 **What happens:** Droṇa first settles the verdict privately (none equals Bībhatsu — Arjuna's sobriquet, "the shunner of the dreadful"), then goes public before the Kuru assembly, addressing him as Guḍākeśa ("conqueror of sleep").
 
-**Word-by-word:** बीभत्सुसदृशो लोक इति द्रोणो व्यवस्थितः ("in the world none is Bībhatsu's equal" — so Droṇa settled it in himself) · ततोऽब्रवीद्गुडाकेशं (then he addressed Guḍākeśa) · द्रोणः कौरवसंसदि (Droṇa, in the assembly of the Kurus)
+**Word-by-word:** बीभत्सुसदृशः (nom. sg. m. of बीभत्सुसदृश — none is Bībhatsu's equal) · लोके (loc. sg. m. of लोक — in the world) · इति (indecl. — thus) · द्रोणः (nom. sg. m. of द्रोण — Droṇa settled it in himself) · व्यवस्थितः (pp. nom. sg. m. of √स्था — settled) · ततः (indecl. — then) · अब्रवीत् (imperfect 3 sg. of √ब्रू — addressed) · गुडाकेशम् (acc. sg. m. of गुडाकेश — Guḍākeśa) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · कौरवसंसदि (loc. sg. f. of कौरवसंसद् — in the assembly of the Kurus)
 
 > अगस्त्यस्य धनुर्वेदे शिष्यो मम गुरुः पुरा। अग्निवेश्य इति ख्यातस्तस्य शिष्योऽस्मि भारत ॥ १० ॥
 
@@ -114,7 +114,7 @@ Droṇa's speech begins as a genealogy of the bow-science (dhānuḥveda): Agast
 
 **What happens:** Droṇa anchors his authority in the dhānuḥveda (bow-science) lineage: Agastya's disciple Agniveśya taught him. Knowledge is presented as an unbroken chain of disciples.
 
-**Word-by-word:** अगस्त्यस्य धनुर्वेदे (in the bow-science of Agastya's line) · शिष्यो मम गुरुः पुरा (of old, the teacher of my teacher) · अग्निवेश्य इति ख्यातः (known to fame as Agniveśya) · तस्य शिष्योऽस्मि भारत (his disciple am I, O Bhārata)
+**Word-by-word:** अगस्त्यस्य (gen. sg. m. of अगस्त्य — of Agastya) · धनुर्वेदे (loc. sg. m. of धनुर्वेद — in the bow-science) · शिष्यः (nom. sg. m. of शिष्य — disciple) · मम (gen. sg. of अस्मद् — my) · गुरुः (nom. sg. m. of गुरु — the teacher of my teacher) · पुरा (indecl. — of old) · अग्निवेश्यः (nom. sg. m. of अग्निवेश्य — known to fame as Agniveśya) · इति (indecl. — thus) · ख्यातः (pp. nom. sg. m. of √ख्या — known) · तस्य (gen. sg. m. of तद् — his) · शिष्यः (nom. sg. m. of शिष्य — disciple) · अस्मि (pres. 1 sg. of √अस् — am I) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 > तीर्थात्तीर्थं गमयितुमहमेतत्समुद्यतः। तपसा यन्मया प्राप्तममोघमशनिप्रभम् ॥ ११ ॥
 
@@ -122,7 +122,7 @@ Droṇa's speech begins as a genealogy of the bow-science (dhānuḥveda): Agast
 
 **What happens:** Droṇa declares his intent: to move the weapon tīrthāt tīrtham — "from ford to ford," vessel to vessel, like sanctified water passed hand to hand. The astra (incantation-activated missile) is amogha ("unfailing") and blazes like Indra's bolt.
 
-**Word-by-word:** तीर्थात्तीर्थं गमयितुम् (to make it go from ford to ford — vessel to vessel) · अहमेतत्समुद्यतः (I am bent upon this) · तपसा यन्मया प्राप्तम् (which I won by my austerity) · अमोघमशनिप्रभम् (the unfailing, thunderbolt-radiant one)
+**Word-by-word:** तीर्थात् (abl. sg. n. of तीर्थ — from ford to) · तीर्थम् (acc. sg. n. of तीर्थ — ford) · गमयितुम् (infinitive of √गम् — to make it go) · अहम् (nom. sg. of अस्मद् — I) · एतत् (acc. sg. n. of एतद् — this) · समुद्यतः (pp. nom. sg. m. of √यम् — am bent upon this) · तपसा (instr. sg. n. of तपस् — which I won by my austerity) · यत् (nom. sg. n. of यद् — which) · मया (instr. sg. of अस्मद् — by me) · प्राप्तम् (pp. nom. sg. n. of √आप् — won) · अमोघम् (acc. sg. n. of अमोघ — the unfailing) · अशनिप्रभम् (acc. sg. n. of अशनिप्रभ — thunderbolt-radiant one)
 
 > अस्तं ब्रह्मशिरो नाम यद्दहेत्पृथिवीमपि। ददता गुरुणा चोक्तं न मनुष्येष्विदंत्वया ॥ १२ ॥
 
@@ -130,7 +130,7 @@ Droṇa's speech begins as a genealogy of the bow-science (dhānuḥveda): Agast
 
 **What happens:** The weapon is named: the Brahmaśiras astra ("Brahma-head"), able to burn the earth itself. Its charter forbids use against human foes — the founding restriction of the whole story.
 
-**Word-by-word:** अस्तं ब्रह्मशिरो नाम (the missile named Brahmaśiras) · यद्दहेत्पृथिवीमपि (which would burn even the earth) · ददता गुरुणा चोक्तं (spoken by my guru in the giving) · न मनुष्येष्विदंत्वया (this, by you, not against mortals)
+**Word-by-word:** अस्त्रम् (acc. sg. n. of अस्त्र — the missile) · ब्रह्मशिरः (nom. sg. n. of ब्रह्मशिरस् — named Brahmaśiras) · नाम (indecl. — named) · यत् (nom. sg. n. of यद् — which) · दहेत् (optative 3 sg. of √दह् — would burn) · पृथिवीम् (acc. sg. f. of पृथिवी — even the earth) · अपि (indecl. — even) · ददता (pres. part. instr. sg. m. of √दा — spoken by my guru in the giving) · गुरुणा (instr. sg. m. of गुरु — by my guru) · च (indecl. — and) · उक्तम् (pp. nom. sg. n. of √वच् — spoken) · न (indecl. — not) · मनुष्येषु (loc. pl. m. of मनुष्य — against mortals) · इदम् (acc. sg. n. of इदम् — this) · त्वया (instr. sg. m. of युष्मद् — by you)
 
 **Imagery, sound & craft:** the lineage speech moves upward in value — from name (अग्निवेश्य, 10) to water-rite (तीर्थात्तीर्थम्, 11) to fire (यद्दहेत्पृथिवीमपि, 12); the pun under अस्तं ब्रह्मशिरो नाम (12) quietly rhymes "weapon" and "head," the missile literally bearing Brahmā's crest.
 
@@ -148,7 +148,7 @@ The charter's loophole is named (fight only the hidden, superhuman foe), Arjuna 
 
 **What happens:** The guru's rule is completed — never against mortals of little might; but whatever antarhita bhūta (a hidden, unseen being) attacks, that may be destroyed. Droṇa is addressed by his own patronymic Bhāradvāja, "son of Bharadvāja," quoting his teacher's voice.
 
-**Word-by-word:** भारद्वाज विमोक्तव्यम् (O Bhāradvāja, it is not to be let loose) · अल्पवी्येषु संयुगे (upon the little-mighty in battle) · यद्यदन्तर्हितं भूतं (whatever being, unmanifest and hidden) · किंचिद्युद्धेत्वया सह (should whatsoever fight against you)
+**Word-by-word:** भारद्वाज (voc. sg. m. of भारद्वाज — O Bhāradvāja) · विमोक्तव्यम् (nom. sg. n. of विमोक्तव्य — it is not to be let loose) · अल्पवीर्येषु (loc. pl. m. of अल्पवीर्य — upon the little-mighty) · संयुगे (loc. sg. m. of संयुग — in battle) · यत् (nom. sg. n. of यद् — whatever) · अन्तर्हितम् (pp. nom. sg. n. of अन्तर्हित — unmanifest) · भूतम् (nom. sg. n. of भूत — being) · किंचित् (nom. sg. n. of किम् — whatsoever) · युद्ध्येत् (optative 3 sg. of √युध् — should fight) · त्वया (instr. sg. m. of युष्मद् — against you) · सह (indecl. — with)
 
 > महातेजस्त्वमेतेन हन्याः शस्त्रेण संयुगे। त्वया प्राप्तमिदं वीर दिव्यं नान्योऽर्हति त्विदम् ॥ १४ ॥
 
@@ -156,7 +156,7 @@ The charter's loophole is named (fight only the hidden, superhuman foe), Arjuna 
 
 **What happens:** The licence and the compliment in one breath: with this weapon the great-splendored pupil may slay the superhuman aggressor — for he has earned (prāpta) it; no other deserves it.
 
-**Word-by-word:** महातेजस्त्वमेतेन हन्याः शस्त्रेण संयुगे (O one of great radiance, with this weapon you may slay it in battle) · त्वया प्राप्तमिदं वीर (by you this has been won, O hero) · दिव्यं नान्योऽर्हति त्विदम् (this divine one — no other is worthy of it)
+**Word-by-word:** महातेजः (voc. sg. m. of महातेजस् — O one of great radiance) · त्वम् (nom. sg. of युष्मद् — you) · एतेन (instr. sg. m. of एतद् — with this) · हन्याः (optative 2 sg. of √हन् — may slay it) · शस्त्रेण (instr. sg. n. of शस्त्र — weapon) · संयुगे (loc. sg. m. of संयुग — in battle) · त्वया (instr. sg. m. of युष्मद् — by you) · प्राप्तम् (pp. nom. sg. n. of √आप् — this has been won) · इदम् (acc. sg. n. of इदम् — this) · वीर (voc. sg. m. of वीर — O hero) · दिव्यम् (acc. sg. n. of दिव्य — this divine one) · न (indecl. — not) · अन्यः (nom. sg. m. of अन्य — other) · अर्हति (pres. 3 sg. of √अर्ह् — is worthy of it) · तु (indecl. — but) · इदम् (acc. sg. n. of इदम् — this)
 
 > समयस्तु त्वया रक्ष्यो मुनिसृष्टो विशांपते। आचार्यदक्षिणां देहि ज्ञातिग्रामस्य पश्यतः ॥ १५ ॥
 
@@ -164,7 +164,7 @@ The charter's loophole is named (fight only the hidden, superhuman foe), Arjuna 
 
 **What happens:** The gift is made conditional on the samaya (compact) laid down by the muni (sage) — and the ācāryadakṣiṇā (teacher's fee) is demanded publicly, "while the circle of kinsmen watches." The demand itself is the scene's spectacle.
 
-**Word-by-word:** समयस्तु त्वया रक्ष्यो (the compact must be guarded by you) · मुनिसृष्टो विशांपते (created by the sage, O lord of the people) · आचार्यदक्षिणां देहि (give the teacher's fee) · ज्ञातिग्रामस्य पश्यतः (while the company of kinsmen looks on)
+**Word-by-word:** समयः (nom. sg. m. of समय — the compact) · तु (indecl. — must be) · त्वया (instr. sg. m. of युष्मद् — by you) · रक्ष्यः (nom. sg. m. of रक्ष्य — guarded) · मुनिसृष्टः (pp. nom. sg. m. of मुनिसृष्ट — created by the sage) · विशांपते (voc. sg. m. of विशांपति — O lord of the people) · आचार्यदक्षिणाम् (acc. sg. f. of आचार्यदक्षिणा — the teacher's fee) · देहि (imperative 2 sg. of √दा — give) · ज्ञातिग्रामस्य (gen. sg. m. of ज्ञातिग्राम — while the company of kinsmen) · पश्यतः (pres. part. gen. sg. m. of √दृश् — looks on)
 
 **Imagery, sound & craft:** the legal vocabulary thickens — विमोक्तव्यम् "is not to be loosed," रक्ष्यो "must be guarded" — a charter read aloud; the fee scene is staged in front of ज्ञातिग्राम (the kinsman-community), witnesses made part of the contract (15).
 
@@ -182,7 +182,7 @@ Two verses close the deal: the pupil's promise, the teacher's counter-condition,
 
 **What happens:** Arjuna's pledge is a bare "I shall give" (dadānīti) — and Droṇa at once names what he wants: a mutual-battle clause. If the guru ever attacks, the pupil must fight back, unflinching.
 
-**Word-by-word:** ददानीति प्रतिज्ञाते फाल्गुनेनाब्रवीद्गुरुः (when Phālguna had pledged "I shall give," the guru said) · युद्धेऽहं प्रतियोद्धव्यो (if I fight, you must counter-fight) · युध्यमानस्त्वयाऽनघ (O sinless one, when I am fighting against you)
+**Word-by-word:** ददामि (pres. 1 sg. of √दा — I shall give) · इति (indecl. — thus) · प्रतिज्ञाते (pp. loc. sg. m. of प्रतिज्ञात — when pledged) · फाल्गुनेन (instr. sg. m. of फाल्गुन — by Phālguna) · अब्रवीत् (imperfect 3 sg. of √ब्रू — [the guru] said) · गुरुः (nom. sg. m. of गुरु — the guru) · युद्धे (loc. sg. n. of युद्ध — if I fight) · अहम् (nom. sg. of अस्मद् — I) · प्रतियोद्धव्यः (nom. sg. m. of प्रतियोद्धव्य — you must counter-fight) · युध्यमानः (pres. part. nom. sg. m. of √युध् — when I am fighting against you) · त्वया (instr. sg. m. of युष्मद् — against you) · अनघ (voc. sg. m. of अनघ — O sinless one)
 
 > तथेति च प्रतिज्ञाय द्रोणाय कुरुपुङ्गवः। उपसंगृह्य चरणावुपतस्थे विनीतवत् ॥ १७ ॥
 
@@ -190,7 +190,7 @@ Two verses close the deal: the pupil's promise, the teacher's counter-condition,
 
 **What happens:** The bull of the Kurus (kurupuṅgava) says tatheti — "so be it" — and seals the word with the body: feet clasped, standing in vinītavat (disciplined humility).
 
-**Word-by-word:** तथेति च प्रतिज्ञाय (having pledged "so be it") · द्रोणाय कुरुपुङ्गवः (to Droṇa, O bull of the Kurus) · उपसंगृह्य चरणाव् (taking hold of the feet) · उपतस्थे विनीतवत् (he stood before him in humility)
+**Word-by-word:** तथा (indecl. — so be it) · इति (indecl. — thus) · च (indecl. — and) · प्रतिज्ञाय (gerund of √ज्ञा — having pledged) · द्रोणाय (dat. sg. m. of द्रोण — to Droṇa) · कुरुपुङ्गवः (nom. sg. m. of कुरुपुङ्गव — O bull of the Kurus) · उपसंगृह्य (gerund of √ग्रह् — taking hold) · चरणौ (acc. du. m. of चरण — of the feet) · उपतस्थे (perfect 3 sg. of √स्था — he stood before him) · विनीतवत् (indecl. — in humility)
 
 **Imagery, sound & craft:** the transaction is all verbs of promising — प्रतिज्ञाते, प्रतिज्ञाय — mirrored by verbs of touching, उपसंगृह्य चरणाव् (17); pledge and prostration rhyme, word answered by body.
 
@@ -208,7 +208,7 @@ Payment made, Droṇa embraces Arjuna and settles old accounts: the ancient prom
 
 **What happens:** The embrace (samāliṅga) opens the settlement. Droṇa recalls the promise made long ago to Pārtha: no man in the world would be made his equal.
 
-**Word-by-word:** द्रोणो जगाद वचनं समालिङ्क तु फाल्गुनम् (embracing Phālguna, Droṇa spoke the word) · यन्मयोक्तं पुरा पार्थ (which I spoke of old, O Pārtha) · तव लोके नरं क्वचित् (that in the world, no man anywhere…)
+**Word-by-word:** द्रोणः (nom. sg. m. of द्रोण — Droṇa) · जगाद (perfect 3 sg. of √गद् — spoke) · वचनम् (acc. sg. n. of वचन — the word) · समालिङ्ग्य (printed समालिङ्क, read समालिङ्ग्य; gerund of √लिङ्ग् — embracing) · तु (indecl. — but) · फाल्गुनम् (acc. sg. m. of फाल्गुन — Phālguna) · यत् (nom. sg. n. of यद् — which) · मया (instr. sg. of अस्मद् — by me) · उक्तम् (pp. nom. sg. n. of √वच् — I spoke of old) · पुरा (indecl. — of old) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · तव (gen. sg. of युष्मद् — that) · लोके (loc. sg. m. of लोक — in the world) · नरम् (acc. sg. m. of नर — no man) · क्वचित् (indecl. — anywhere)
 
 > सदृशं कारये नैव सर्वप्रहरणे युधि। तत्कृतं च मया सम्यक्तव तुल्यो न वर्तते ॥ १९ ॥
 
@@ -216,7 +216,7 @@ Payment made, Droṇa embraces Arjuna and settles old accounts: the ancient prom
 
 **What happens:** The old vow is audited and closed: made-your-equal never happened; no equal exists. The fee has been collected; the account between teacher and pupil is, on Droṇa's side, fully paid.
 
-**Word-by-word:** सदृशं कारये नैव सर्वप्रहरणे युधि (…your equal in the wielding of all weapons in battle) · तत्कृतं च मया सम्यक् (that I have done rightly and fully) · तव तुल्यो न वर्तते (no one equal to you exists)
+**Word-by-word:** सदृशम् (acc. sg. m. of सदृश — your equal) · कारयेत् (printed कारये, read कारयेत्; optative 3 sg. of √कृ — shall make) · न (indecl. — no) · एव (indecl. — indeed) · सर्वप्रहरणे (loc. sg. n. of सर्वप्रहरण — in the wielding of all weapons) · युधि (loc. sg. n. of युध् — in battle) · तत् (nom. sg. n. of तद् — that) · कृतम् (pp. nom. sg. n. of √कृ — I have done) · च (indecl. — and) · मया (instr. sg. of अस्मद् — by me) · सम्यक् (indecl. — rightly and fully) · तव (gen. sg. of युष्मद् — your) · तुल्यः (nom. sg. m. of तुल्य — equal) · न (indecl. — no one) · वर्तते (pres. 3 sg. of √वृत् — exists)
 
 > देवा युधि न शक्तास्त्वां योद्धुं दैत्या न दानवाः। नाहं त्वत्तो विशिष्टोऽस्मि किं पुनर्मानवा रणे ॥ २० ॥
 
@@ -224,7 +224,7 @@ Payment made, Droṇa embraces Arjuna and settles old accounts: the ancient prom
 
 **What happens:** The verdict widens to the three worlds: gods, Daityas (sons of Diti), and Dānavas (sons of Danu) cannot stand against him. Then the stunning clause — Droṇa counts himself out of the comparison ("not even I stand above you") — and the rhetorical floor drops: what then of men?
 
-**Word-by-word:** देवा युधि न शक्तास्त्वां योद्धुं (the gods in battle are not able to fight you) · दैत्या न दानवाः (nor the Daityas nor the Dānavas) · नाहं त्वत्तो विशिष्टोऽस्मि (not even I am superior to you) · किं पुनर्मानवा रणे (what then of mortals in the fray?)
+**Word-by-word:** देवाः (nom. pl. m. of देव — the gods) · युधि (loc. sg. n. of युध् — in battle) · न (indecl. — not) · शक्ताः (nom. pl. m. of शक्त — able) · त्वाम् (acc. sg. of युष्मद् — to fight you) · योद्धुम् (infinitive of √युध् — to fight) · दैत्याः (nom. pl. m. of दैत्य — nor the Daityas) · न (indecl. — nor) · दानवाः (nom. pl. m. of दानव — the Dānavas) · न (indecl. — not even) · अहम् (nom. sg. of अस्मद् — I) · त्वत्तः (abl. sg. of युष्मद् — than you) · विशिष्टः (pp. nom. sg. m. of √शिष् — superior) · अस्मि (pres. 1 sg. of √अस् — I am) · किम् (indecl. — what) · पुनः (indecl. — then) · मानवाः (nom. pl. m. of मानव — of mortals) · रणे (loc. sg. m. of रण — in the fray)
 
 **Imagery, sound & craft:** the ladder of comparison descends the cosmos — देवाः → दैत्या न दानवाः → अहम् → मानवाः (20) — each rung announced with न; the teacher formally abdicates the top of the hierarchy he himself just built.
 

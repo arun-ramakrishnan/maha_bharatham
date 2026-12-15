@@ -19,7 +19,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** The verse (1.251.21) shows Arjuna in action — “exerting his strength, he grasped it and joined the” — in the circumstance “exerting his strength, he grasped it and joined the bow with its string. As the …”.
 
-**Word-by-word:** जग्राह (seized) · बलमास्थाय (strength + do not / may not (nom. sg.) + aspirate of the preceding letter (to (dat.))) · ज्यया (uncertain) · च (and) · युयुजे (uncertain) · धनुः (bow) · मौर्व्यां (uncertain) · तु (but / indeed) · योज्यमानायां (uncertain) · बलिना (uncertain) · पाण्डवेन (a Pāṇḍava (by (instr.))) · ह (indeed)
+**Word-by-word:** जग्राह (perfect 3 sg. of √ग्रह् — seized) · बलम् (acc. sg. n. — strength) · आस्थाय (gerund of ā + √स्था — assuming) · ज्यया (instr. sg. f. — with bowstring) · च (indecl. — and) · युयुजे (perfect 3 sg. mid. of √युज् — joined) · धनुः (acc. sg. n. — bow) · मौर्व्याम् (loc. sg. f. — on the bowstring) · तु (indecl. — and) · योज्यमानायाम् (pres. pass. part. loc. sg. f. of √युज् — being fastened) · बलिना (instr. sg. m. — strong) · पाण्डवेन (instr. sg. m. — by Pāṇḍava) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The named weapon — “joined the bow with its string. As the” — is practical, not ornamental: it is what will be raised, strung, or hurled next. (1.251.21)
 
@@ -35,7 +35,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** At 1.251.22 the telling itself moves: “the minds of all who heard its resounding twang”; what has happened is “the minds of all who heard its resounding twang were sorely agitated. Having obtained the …”.
 
-**Word-by-word:** येऽशृण्वन्कूजितं (uncertain) · तत्र (there) · तेषां (of them) · वै (indeed) · व्यथितं (agitated (acc. sg.)) · मनः (mind) · लब्वा (uncertain) · रथं (chariot) · धनुश्चैव (uncertain) · तथाऽक्षय्ये (and in the imperishable (loc.)) · महेषुधी (the great chariot-warrior / great archer)
+**Word-by-word:** ये (nom. pl. m. of यद् — those who) · अशृण्वन् (imperf. 3 pl. of √श्रु — heard) · कूजितम् (acc. sg. n. — twang) · तत्र (indecl. — there) · तेषाम् (gen. pl. m. of तद् — of them) · वै (indecl. — indeed) · व्यथितम् (pp. nom. sg. n. of √व्यथ् — agitated) · मनः (nom. sg. n. of मनस् — mind) · लब्ध्वा (printed लब्वा, read लब्ध्वा; gerund of √लभ् — having obtained) · रथम् (acc. sg. m. — chariot) · धनुः (acc. sg. n. — bow) · च (indecl. — and) · एव (indecl. — and) · तथा (indecl. — likewise) · अक्षय्ये (nom. du. f. — two inexhaustible) · महेषुधी (nom. du. f. of महेषुधि — two great quivers)
 
 **Imagery, sound & craft:** Imagery at 1.251.22 gathers around “chariot, the bow, and the two inexhaustible great”: the weapon in hand is what the eye is asked to rest on.
 
@@ -51,7 +51,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** At 1.251.23 the telling itself moves: “gave to Kṛṣṇa the thunderbolt-hubbed discus”; what has happened is “the son of Kuntī became ready and overjoyed for the task of aiding Agni. Then …”.
 
-**Word-by-word:** बभूव (became / was) · कल्यः (f. praise (m. nom. sg.)) · कौन्तेयः (Kaunteya (son of Kuntī) (m. nom. sg.)) · प्रृरष्टः (uncertain) · साह्यकर्मणि (in the act of helping (loc.)) · वज्जनाभं (uncertain) · ततश्चक्रं (uncertain) · ददौ (gave) · कृष्णाय (Kṛṣṇa (to (dat.))) · पावकः (Pāvaka (Agni))
+**Word-by-word:** बभूव (perfect 3 sg. of √भू — became) · कल्यः (nom. sg. m. — ready) · कौन्तेयः (nom. sg. m. — son of Kuntī) · प्रहृष्टः (printed प्रृरष्टः, read प्रहृष्टः; pp. nom. sg. m. of pra + √हृष् — delighted) · साह्यकर्मणि (loc. sg. n. — in the work of aiding) · वज्रनाभम् (printed वज्जनाभम्, read वज्रनाभम्; acc. sg. n. — thunderbolt-naved) · ततः (indecl. — then) · चक्रम् (acc. sg. n. — discus) · ददौ (perfect 3 sg. of √दा — gave) · कृष्णाय (dat. sg. m. — to Kṛṣṇa) · पावकः (nom. sg. m. — Fire)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.23 at “the thunderbolt-hubbed discus”: the weapon in hand carries the verse's sensory weight.
 
@@ -67,7 +67,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** 1.251.24 proceeds by report: “his own beloved fiery weapon ( _āgneya astra_ ); and Kṛṣṇa too became fully equipped. …”, crystallised in “this, O Madhusūdana”.
 
-**Word-by-word:** आग्नेयमस्त्रं (uncertain) · दयितं (f. a wife (acc. sg.)) · स (he / that) · च (and) · कल्योऽभवत्तदा (uncertain) · अब्रवीत्पावकश्चैवमेतेन (uncertain) · मधुसूदन (Madhusūdana)
+**Word-by-word:** आग्नेयम् (acc. sg. n. — fiery) · अस्त्रम् (acc. sg. n. — weapon) · दयितम् (pp. acc. sg. n. of √दय् — beloved) · सः (nom. sg. m. of तद् — he) · च (indecl. — and) · कल्यः (printed कल्यो, read कल्यः; nom. sg. m. — ready) · अभवत् (imperf. 3 sg. of √भू — became) · तदा (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · पावकः (nom. sg. m. — Fire) · च (indecl. — and) · एवम् (indecl. — thus) · एतेन (instr. sg. n. of एतद् — by this) · मधुसूदन (voc. sg. m. — O slayer of Madhu)
 
 **Imagery, sound & craft:** 1.251.24 paints with “beloved fiery weapon ( _āgneya astra_ ); and”; the weapon there is the verse's visual anchor.
 
@@ -83,7 +83,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** At 1.251.25 the telling itself moves: “you shall without doubt vanquish even non-human foes in”; what has happened is “you shall without doubt vanquish even non-human foes in battle; with this, among men and …”.
 
-**Word-by-word:** अमानुषानपि (uncertain) · रणे (in battle) · जेष्यसि (uncertain) · त्वमसंशयम् (you + m. absence of doubt (acc. sg.)) · अनेन (by this) · तु (but / indeed) · मनुष्याणां (uncertain) · देवानामपि (god (gen. pl.) + also) · चाहवे (N. of a dynasty (loc. sg.))
+**Word-by-word:** अमानुषान् (acc. pl. m. — non-human beings) · अपि (indecl. — even) · रणे (loc. sg. m. — in battle) · जेष्यसि (fut. 2 sg. of √जि — you shall vanquish) · त्वम् (nom. sg. of त्वद् — you) · असंशयम् (indecl. — without doubt) · अनेन (instr. sg. n. of एतद् — by this) · तु (indecl. — but) · मनुष्याणाम् (gen. pl. m. — of men) · देवानाम् (gen. pl. m. — of gods) · अपि (indecl. — even) · च (indecl. — and) · आहवे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** 1.251.25 works mainly through speech and report: “you shall without doubt vanquish even non-human foes” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -99,7 +99,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** The verse (1.251.26) shows the narration in action — “you shall be preeminent over Rākṣasas, Piśācas, Daityas, and” — in the circumstance “you shall be preeminent over Rākṣasas, Piśācas, Daityas, and Nāgas, and foremost without doubt in …”.
 
-**Word-by-word:** रक्षःपिशाचदैत्यानां (uncertain) · नागानां (a serpent (gen. pl.)) · चाधिकस्तथा (uncertain) · भविष्यसि (you will be) · न (not) · सन्देहः (doubt (nom.)) · प्रवरोऽपि (uncertain) · निबर्हणे (down / in + only (loc. sg.))
+**Word-by-word:** रक्षःपिशाचदैत्यानाम् (gen. pl. m. — of Rākṣasas, Piśācas and Daityas) · नागानाम् (gen. pl. m. — of Nāgas) · च (indecl. — and) · अधिकः (nom. sg. m. — superior) · तथा (indecl. — likewise) · भविष्यसि (fut. 2 sg. of √भू — you will become) · न (indecl. — not) · सन्देहः (nom. sg. m. — doubt) · प्रवरः (nom. sg. m. — chief) · अपि (indecl. — even) · निबर्हणे (loc. sg. n. of निबर्हण — in destruction)
 
 **Imagery, sound & craft:** The verse's picture at 1.251.26 rests on the concrete phrase “you shall be preeminent over Rākṣasas, Piśācas, Daityas”, held against “and foremost without doubt in their destruction”.
 
@@ -115,7 +115,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** What happens at 1.251.27: “foes, O Mādhava, it shall slay them irresistibly in” — the narration presents Kṛṣṇa amid “Whenever hurled by you in battle at your foes, O Mādhava, it shall slay them …”.
 
-**Word-by-word:** क्षिप्तं (thrown (acc.)) · क्षिप्तं (thrown (acc.)) · रणे (in battle) · चैत्त्वया (uncertain) · माधव (O Mādhava (Kṛṣṇa)) · शत्रुषु (uncertain) · हत्वाऽप्रतिहतं (having slain + f. a stroke (acc. sg.)) · स्को (uncertain) · पाणिमेष्यति (uncertain) · ते (they / your) · पुनः (again)
+**Word-by-word:** क्षिप्तम् (acc. sg. n. of √क्षिप् — hurled) · क्षिप्तम् (acc. sg. n. of √क्षिप् — hurled) · रणे (loc. sg. m. — in battle) · च (indecl. — and) · एव (indecl. — surely) · त्वया (instr. sg. of त्वद् — by you) · माधव (voc. sg. m. — O Mādhava) · शत्रुषु (loc. pl. m. — among foes) · हत्वा (gerund of √हन् — having slain) · अप्रतिहतम् (indecl. — irresistibly) · स्को (nom. sg. n. — the discus) · पाणिम् (acc. sg. m. — hand) · एष्यति (fut. 3 sg. of ā + √इ — will return) · ते (gen. sg. of त्वद् — your) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** At 1.251.27 the craft lies in arrangement — “Whenever hurled by you in battle at your” set against “Whenever hurled by you in battle at your foes” gives the verse its contour.
 
@@ -131,7 +131,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** At 1.251.28 the telling itself moves: “And Lord Varuṇa gave to him the terrible mace”; what has happened is “And Lord Varuṇa gave to him the terrible mace named Kaumodakī, roaring like a thunderbolt …”.
 
-**Word-by-word:** वरुणश्च (uncertain) · ददौं (gave (-ṃ)) · तस्मै (to him) · गदामशनिनिःस्वनाम् (uncertain) · दैत्यान्तकरणीं (uncertain) · घोरां (dreadful (acc. f.)) · नाम्रा (uncertain) · कौमोदकीं (uncertain) · प्रभुः (lord)
+**Word-by-word:** वरुणः (nom. sg. m. — Varuṇa) · च (indecl. — and) · ददौ (printed ददौं, read ददौ; perfect 3 sg. of √दा — gave) · तस्मै (dat. sg. m. of तद् — to him) · गदाम् (acc. sg. f. — mace) · अशनिनिःस्वनाम् (acc. sg. f. — resounding like a thunderbolt) · दैत्यान्तकरणीम् (acc. sg. f. — destroying Daityas) · घोराम् (acc. sg. f. — terrible) · नाम्ना (printed नाम्रा, read नाम्ना; instr. sg. n. of नामन् — by name) · कौमोदकीम् (acc. sg. f. — Kaumodakī) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** The picture in 1.251.28 is “the terrible mace named Kaumodakī, roaring like a” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -147,7 +147,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** Narration carries 1.251.29: Arjuna — “banners—spoke to Pāvaka” — with the circumstance “Then Arjuna and Acyuta—overjoyed, skilled in _astras_, furnished with weapons, mounted on chariots, and bearing …” setting the stage.
 
-**Word-by-word:** ततः (then) · पावकमब्रूतां (uncertain) · प्रहष्टावर्जुनाच्युतौ (uncertain) · कृतास्त्रौ (uncertain) · शख्संपन्नौ (uncertain) · रथिनौ (chariot-warrior (du. (nom./acc.))) · ध्वजिनावपि (uncertain)
+**Word-by-word:** ततः (indecl. — then) · पावकम् (acc. sg. m. — Fire) · अब्रूताम् (imperf. 3 du. of √ब्रू — the two said) · प्रहृष्टौ (printed प्रहष्टौ, read प्रहृष्टौ; pp. nom. du. m. of pra + √हृष् — delighted) · अर्जुनाच्युतौ (nom. du. m. — Arjuna and Acyuta) · कृतास्त्रौ (nom. du. m. — skilled in astras) · शस्त्रसम्पन्नौ (printed शख्संपन्नौ, read शस्त्रसम्पन्नौ; pp. nom. du. m. of शस्त्र + sam + √पद् — accomplished in weapons) · रथिनौ (nom. du. m. — chariot-warriors) · ध्वजिनौ (nom. du. m. — bearing banners) · अपि (indecl. — even)
 
 **Imagery, sound & craft:** At 1.251.29 the craft lies in arrangement — “Then Arjuna and Acyuta—overjoyed, skilled in _astras_, furnished” set against “Then Arjuna and Acyuta” gives the verse its contour.
 
@@ -163,7 +163,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** 1.251.30 proceeds by report: “O blessed Lord, we two are capable of fighting even all the gods and Asuras …”, crystallised in “O blessed Lord, we two are capable of fighting”.
 
-**Word-by-word:** कल्यौ (f. praise (du. (nom./acc.))) · स्वो (f. a woman of one's own caste (voc. / m. nom. sg.)) · भगवन्योद्द्वुमपि (uncertain) · सर्वैः (by all) · सुरासुरैः (by gods and asuras) · किं (what? / why?) · पुनर्वज्जिणैकेन (uncertain) · पन्नगार्थे (uncertain) · युयुत्सता (uncertain)
+**Word-by-word:** कल्यौ (nom. du. m. — capable) · स्वः (printed स्वो, read स्वः; pres. 1 du. of √अस् — we two are) · भगवन् (voc. sg. m. of भगवत् — O Blessed Lord) · योद्धुम् (printed योद्द्वुम्, read योद्धुम्; infinitive of √युध् — to fight) · अपि (indecl. — even) · सर्वैः (instr. pl. m. — all) · सुरासुरैः (instr. pl. m. — gods and demons) · किम् (indecl. — what) · पुनः (indecl. — then) · वज्रिणा (instr. sg. m. of वज्रिन् — by the thunderbolt-bearer) · एकेन (instr. sg. m. — alone) · पन्नगार्थे (loc. sg. m. — for a serpent) · युयुत्सता (pres. part. instr. sg. m. of √युध् — eager to fight)
 
 **Imagery, sound & craft:** Imagery at 1.251.30 gathers around “for a serpent’s sake?”: the creatures present is what the eye is asked to rest on.
 
@@ -179,7 +179,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** 1.251.31 gives the floor to Arjuna speaking onward: “With discus in hand, the mighty Hṛṣīkeśa ranging in”.
 
-**Word-by-word:** चक्रपाणिर्षीकेशो (uncertain) · विचरन्युधि (apart / very + wandering + in battle) · वीर्यवान् (possessed of valour) · चक्रेण (with the discus) · भस्मसात्सर्वं (uncertain) · विसृष्टेन (emission (by (instr.))) · तु (but / indeed) · वीर्यवान् (possessed of valour) · त्रिषु (among the three) · लोकेषु (in the worlds) · तन्नास्ति (the two / they (acc. sg. (sandhi)) + is not) · यन्न (uncertain) · कुर्याञ्जनार्दनः (uncertain)
+**Word-by-word:** चक्रपाणिः (nom. sg. m. — discus-bearer) · हृषीकेशः (printed षीकेशो, read हृषीकेशः; nom. sg. m. — Hṛṣīkeśa) · विचरन् (pres. part. nom. sg. m. of vi + √चर् — ranging) · युधि (loc. sg. n. — in battle) · वीर्यवान् (nom. sg. m. — mighty) · चक्रेण (instr. sg. n. of चक्र — with discus) · भस्मसात् (indecl. — to ashes) · सर्वम् (acc. sg. n. — all) · विसृष्टेन (pp. instr. sg. n. of vi + √सृज् — hurled) · तु (indecl. — and) · वीर्यवान् (nom. sg. m. — mighty) · त्रिषु (loc. pl. n. — three) · लोकेषु (loc. pl. m. — worlds) · तत् (nom. sg. n. of तद् — that) · नास्ति (pres. 3 sg. of न + √अस् — is not) · यत् (nom. sg. n. of यद् — which) · न (indecl. — not) · कुर्यात् (opt. 3 sg. of √कृ — could do) · जनार्दनः (nom. sg. m. — Janārdana)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.31 at “With discus in hand, the mighty Hṛṣīkeśa ranging”: the weapon in hand carries the verse's sensory weight.
 
@@ -195,7 +195,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** At 1.251.32 the telling itself moves: “battle, O Pāvaka”; what has happened is “Taking up the Gāṇḍīva bow and the two inexhaustible great quivers, I too am able …”.
 
-**Word-by-word:** गाण्डीवं (the Gāṇḍīva bow) · धनुरादाय (uncertain) · तथाऽक्षय्ये (and in the imperishable (loc.)) · महेषुधी (the great chariot-warrior / great archer) · अहमप्युत्सहे (uncertain) · लोकान्विजेतुं (uncertain) · युधि (in battle) · पावक (fire (Pāvaka))
+**Word-by-word:** गाण्डीवम् (acc. sg. n. — Gāṇḍīva) · धनुः (acc. sg. n. — bow) · आदाय (gerund of ā + √दा — taking) · तथा (indecl. — likewise) · अक्षय्ये (nom. du. f. — two inexhaustible) · महेषुधी (nom. du. f. of महेषुधि — two great quivers) · अहम् (nom. sg. of अस्मद् — I) · अपि (indecl. — also) · उत्सहे (pres. 1 sg. mid. of √सह् — am eager) · लोकान् (acc. pl. m. — worlds) · विजेतुम् (infinitive of vi + √जि — to conquer) · युधि (loc. sg. n. — in battle) · पावक (voc. sg. m. — O Fire)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.32 at “the Gāṇḍīva bow and the two inexhaustible great”: the weapon in hand carries the verse's sensory weight.
 
@@ -211,7 +211,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** 1.251.33 proceeds by report: “Surrounding this forest on every side, O mighty Lord, blaze forth at will this very …”, crystallised in “Surrounding this forest on every side, O mighty Lord”.
 
-**Word-by-word:** कामं (desire) · संप्रज्वलाद्यैव (uncertain) · कल्यौ (f. praise (du. (nom./acc.))) · स्वः (f. a woman of one's own caste (m. nom. sg.)) · साह्यकर्मणि (in the act of helping (loc.))
+**Word-by-word:** कामम् (indecl. — at will) · संप्रज्वल (imper. 2 sg. of sam + pra + √ज्वल् — blaze up) · अद्य (indecl. — today) · एव (indecl. — even) · कल्यौ (nom. du. m. — ready) · स्वः (pres. 1 du. of √अस् — we two are) · साह्यकर्मणि (loc. sg. n. — in the work of aiding)
 
 **Imagery, sound & craft:** 1.251.33 paints with “mighty Lord, blaze forth at will this very”; the blaze there is the verse's visual anchor.
 
@@ -227,7 +227,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** 1.251.34 is narrated action rather than speech: “If Great Indra should rashly come with his hosts”, unfolding as “If Great Indra should rashly come with his hosts to protect Khāṇḍava, he shall witness …”.
 
-**Word-by-word:** यदि (if) · खाण्डवमेष्यति (Khāṇḍava (acc. sg.) + this one (pres.)) · प्रमादा (m. intoxication (f. nom. / instr. sg.)) · त्सगणो (uncertain) · वा (or) · परिरक्षितुं (around + to protect) · महेन्द्रः (m. the great Indra (m. nom. sg.)) · शरताडितगात्रकुण्डलानां (uncertain) · कदनं (slaughter (acc.)) · द्रक्ष्यति (accord. to some in AV. xi + m. a field (pres.)) · देववाहिनीनाम् (uncertain)
+**Word-by-word:** यदि (indecl. — if) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · एष्यति (fut. 3 sg. of ā + √इ — will come) · प्रमादात् (printed प्रमादा, read प्रमादात्; abl. sg. m. — rashly) · सगणः (printed त्सगणो, read सगणः; nom. sg. m. — with his host) · वा (indecl. — or) · परिरक्षितुम् (infinitive of pari + √रक्ष् — to protect) · महेन्द्रः (nom. sg. m. — great Indra) · शरताडितगात्रकुण्डलानाम् (gen. pl. f. — of those whose bodies and earrings are struck by arrows) · कदनम् (acc. sg. n. — slaughter) · द्रक्ष्यति (fut. 3 sg. of √दृश् — will witness) · देववाहिनीनाम् (gen. pl. f. — of divine armies)
 
 **Imagery, sound & craft:** The picture in 1.251.34 is “pierced by arrows” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -243,7 +243,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** What happens at 1.251.35: “Thus addressed by Dāśārha (Kṛṣṇa) and Arjuna, the blessed” — the narration presents Kṛṣṇa amid “Thus addressed by Dāśārha (Kṛṣṇa) and Arjuna, the blessed Lord assumed his fiery form and …”.
 
-**Word-by-word:** एवमुक्तः (thus addressed) · स (he / that) · भगवान्दाशाहेणार्जुनेन (uncertain) · च (and) · तैजसं (the two / they (loc. sg.) + f. exhaustion (acc. sg.)) · रूपमास्थाय (form + do not / may not (nom. sg.) + aspirate of the preceding letter (to (dat.))) · दावं (forest-fire) · दग्धुं (to burn) · प्रचक्रमे (n. an army in motion + my / to me)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · सः (nom. sg. m. of तद् — he) · भगवान् (nom. sg. m. of भगवत् — Blessed Lord) · दाशार्हेण (printed दाशाहेण, read दाशार्हेण; instr. sg. m. — by Dāśārha) · अर्जुनेन (instr. sg. m. — by Arjuna) · च (indecl. — and) · तैजसम् (acc. sg. n. — fiery) · रूपम् (acc. sg. n. — form) · आस्थाय (gerund of ā + √स्था — assuming) · दावम् (acc. sg. m. — forest-fire) · दग्धुम् (infinitive of √दह् — to burn) · प्रचक्रमे (perfect 3 sg. mid. of pra + √क्रम् — began)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.35 at “burn the forest”: the lay of the land carries the verse's sensory weight.
 
@@ -259,7 +259,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** 1.251.36 proceeds by report: “Surrounding it on every side, the seven-flamed Fire then burned the Khāṇḍava forest, presenting the …”, crystallised in “Surrounding it on every side, the seven-flamed Fire then”.
 
-**Word-by-word:** सर्वतः (from all sides) · परिवार्याथ (uncertain) · सप्तर्चिरज्वलनस्तथा (uncertain) · ददाह (he burned) · खाण्डवं (the Khāṇḍava forest) · दावं (forest-fire) · युगान्तमिव (m. the end of the yoke (acc. sg.) + like) · दर्शयन् (showing)
+**Word-by-word:** सर्वतः (indecl. — on all sides) · परिवार्य (gerund of pari + √वृ — having encompassed) · अथ (indecl. — then) · सप्तर्चिरज्वलनस्तथा (nom. sg. m. — the seven-flamed Fire then) · ददाह (perfect 3 sg. of √दह् — burned) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · दावम् (acc. sg. m. — forest-fire) · युगान्तम् (acc. sg. m. — end of the age) · इव (indecl. — like) · दर्शयन् (pres. part. nom. sg. m. of √दृश् — showing)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.251.36 at “the seven-flamed Fire then burned the Khāṇḍava forest”: the burning itself carries the verse's sensory weight.
 
@@ -275,7 +275,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** What happens at 1.251.37: “Encompassing and penetrating that forest, O bull of the” — the narration presents the narration amid “Encompassing and penetrating that forest, O bull of the Bharatas, with a roar like thunderclouds, …”.
 
-**Word-by-word:** प्रतिगृह्य (having accepted) · समाविश्य (uncertain) · तद्धनं (that wealth (acc.)) · भरतर्षभ (O bull of the Bhāratas) · मेघस्तनितनिर्घोषः (n. ‘cloud-rumbling’ + without + Ghoṣa (m. nom. sg.)) · सर्वभूतान्यकम्पयत् (uncertain)
+**Word-by-word:** प्रतिगृह्य (gerund of prati + √ग्रह् — surrounding) · समाविश्य (gerund of sam + ā + √विश् — having entered) · तद्वनम् (printed तद्धनम्, read तद्वनम्; acc. sg. n. — that forest) · भरतर्षभ (voc. sg. m. — bull among the Bharatas) · मेघस्तनितनिर्घोषः (nom. sg. m. — thundering like clouds) · सर्वभूतानि (acc. pl. n. — all creatures) · अकम्पयत् (caus. imperf. 3 sg. of √कम्प् — made tremble)
 
 **Imagery, sound & craft:** 1.251.37 paints with “penetrating that forest, O bull of the Bharatas”; the forest there is the verse's visual anchor.
 
@@ -291,7 +291,7 @@ The first step, at 1.251.21, is Arjuna — “exerting his strength”. The rang
 
 **What happens:** 1.251.38 proceeds by report: “And the form of that burning forest shone forth, O Bhārata, like Mount Meru, king …”, crystallised in “forth, O Bhārata, like Mount Meru, king of mountains”.
 
-**Word-by-word:** दह्यतस्तस्य (uncertain) · च (and) · बभौ (shone) · रूपं (form (acc. sg.)) · दावस्य (of the forest-fire) · भारत (Bhārata (descendant of Bharata)) · मेरोरिव (uncertain) · नगेन्द्रस्य (uncertain) · कीर्णस्यांशुमतोंशुभिः (uncertain)
+**Word-by-word:** दह्यतः (pres. pass. part. gen. sg. m. of √दह् — of the burning) · तस्य (gen. sg. m. of तद् — of that) · च (indecl. — and) · बभौ (perfect 3 sg. of √भा — shone) · रूपम् (nom. sg. n. — form) · दावस्य (gen. sg. m. — of the forest-fire) · भारत (voc. sg. m. — O Bhārata) · मेरोः (gen. sg. m. of मेरु — of Meru) · इव (indecl. — like) · नगेन्द्रस्य (gen. sg. m. — of the lord of mountains) · कीर्णस्य (pp. gen. sg. m. of √कॄ — strewn) · अंशुमतः (gen. sg. m. of अंशुमत् — of the radiant sun) · अंशुभिः (instr. pl. m. of अंशु — with rays)
 
 **Imagery, sound & craft:** 1.251.38 paints with “of that burning forest shone forth, O Bhārata”; the burning there is the verse's visual anchor.
 

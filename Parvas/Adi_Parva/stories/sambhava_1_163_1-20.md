@@ -28,7 +28,7 @@ $$[ B O R I \, C E \ 1 . 1 3 8 . 1 ]$$
 
 **What happens:** striding him; thigh-rush wind-impelled; forest with trees and branches; reeling whirling seemed.
 
-**Word-by-word:** तेन विक्रममाणेन ("as he strode forth") · ऊरुवेगसमीरितम् ("driven by the rush of wind from his thighs") · वनं सवृक्षविटपम् ("the forest with all its trees and branches") · व्याघूर्णितम् इव अभवत् ("seemed to reel and whirl")
+**Word-by-word:** तेन (instr. sg. m. of तद् — by him, Bhīma) · विक्रममाणेन (pres. part. instr. sg. m. of वि + √क्रम् — striding forth) · ऊरुवेगसमीरितम् (acc. sg. n. — impelled by the rush of wind from his thighs) · वनम् (acc. sg. n. of वन — the forest) · सवृक्षविटपम् (acc. sg. n. — with its trees and branches) · व्याघूर्णितम् (pp. acc. sg. n. of वि + आ + √घूर्ण् — reeling, whirling) · इव (indecl. — as if) · अभवत् (imperfect 3 sg. of √भू — became, seemed)
 
 > । जङ्कावातो ववौ चास्य शुचिशुक्रागमे यथा। | आवर्जितालतावृक्षं मार्गं चक्रे महाबलः ॥ २ ॥
 
@@ -36,7 +36,7 @@ $$[ B O R I \, C E \ 1 . 1 3 8 . 1 ]$$
 
 **What happens:** shank-gale rose; summer months Jyeṣṭha Āṣāḍha advent like; flattened creepers trees; path made; mighty hero.
 
-**Word-by-word:** जङ्घावातः ववौ च अस्य ("a gale rose from his striding shanks") · शुचिशुक्रागमे यथा ("like the tempest at the advent of Jyeṣṭha and Āṣāḍha") · आवर्जितालतावृक्षम् ("flattening creepers and trees") · मार्गं चक्रे महाबलः ("the mighty hero cleared a path")
+**Word-by-word:** जङ्घावातः (nom. sg. m. — a gale from his shanks) · ववौ (perf. 3 sg. of √वा — rose, blew) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — his) · शुचिशुक्रागमे (loc. sg. m. — at the advent of Jyeṣṭha and Āṣāḍha) · यथा (indecl. — like) · आवर्जितालतावृक्षम् (acc. sg. n. — creepers and trees flattened) · मार्गम् (acc. sg. m. of मार्ग — a path) · चक्रे (perf. 3 sg. of √कृ — made, cleared) · महाबलः (nom. sg. m. — the mighty hero)
 
 **Imagery, sound & craft:** the thigh-gale (1) and the summer-tempest simile (2) make Bhīma's body meteorological—the epic's wind-god's son (1.161.28) now literally moving weather; the BORI placard at 1 marks the verse as present in the CE.
 
@@ -54,7 +54,7 @@ The march's violence and its cost.
 
 **What happens:** trampling flowering fruit-bearing forest-giants; snapping thickets; along his path growing; pressed onward.
 
-**Word-by-word:** स मृद्रन् पुष्पितान् च एव ("trampling flowering ones") · फलितान् च वनस्पतीन् ("and fruit-bearing forest giants") · अवरुज्य ययौ गुल्मान् ("snapping the thickets") · पथः तस्य समीपजान् ("that grew along his path")
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · मृद्नन् (printed मृद्रन्, read मृद्नन्; pres. part. nom. sg. m. of √मृद् — trampling) · पुष्पितान् (acc. pl. m. — flowering ones) · च (indecl. — and) · एव (indecl. — indeed) · फलितान् (acc. pl. m. — fruit-bearing ones) · वनस्पतीन् (acc. pl. m. of वनस्पति — forest giants, trees) · अवरुज्य (gerund of अव + √रुज् — snapping) · ययौ (perf. 3 sg. of √या — pressed onward) · गुल्मान् (acc. pl. m. of गुल्म — the thickets) · पथः (gen. sg. m. of पथिन् — of his path) · तस्य (gen. sg. m. of तद् — his) · समीपजान् (acc. pl. m. — grown near, along)
 
 > । स रोषित इव क्रुद्रो वने भञ्जन्महाद्रुमान्। । त्रिप्रसुतमदः शुष्मी षष्टिवर्षों मतङ्गराट् ॥ ४ ॥
 
@@ -62,7 +62,7 @@ The march's violence and its cost.
 
 **What happens:** like provoked wrathful; sixty-year elephant-lord; in forest shattering great trees; three-stream rut; blazing vigor.
 
-**Word-by-word:** स रोषितः इव क्रुद्रः ("like a provoked, wrathful one") · वने भञ्जन् महाद्रुमान् ("shattering great trees in the forest") · त्रिप्रसुतमदः शुष्मी ("blazing with vigor, streaming rut from three points") · षष्टिवर्षः मतङ्गराट् ("a sixty-year-old lord of elephants")
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · रोषितः (pp. nom. sg. m. causative of √रुष् — provoked) · इव (indecl. — like) · क्रुद्धः (pp. nom. sg. m. of √क्रुध् — wrathful) · वने (loc. sg. n. of वन — in the forest) · भञ्जन् (pres. part. nom. sg. m. of √भञ्ज् — shattering) · महाद्रुमान् (acc. pl. m. — great trees) · त्रिप्रसुतमदः (nom. sg. m. — streaming rut from three points) · शुष्मी (nom. sg. m. — blazing with vigor) · षष्टिवर्षः (nom. sg. m. — sixty years old) · मतङ्गराट् (nom. sg. m. — lord of elephants)
 
 > गच्छतस्तस्य वेगेन ताक्ष्यमारुतरंहसः। भीमस्य पाण्डुपुत्राणां मूच्छेव समजायत ॥ ५ ॥
 
@@ -70,7 +70,7 @@ The march's violence and its cost.
 
 **What happens:** his speed; Garuḍa Wind-swift; Pāṇḍu sons; swoon-like arose.
 
-**Word-by-word:** गच्छतः तस्य वेगेन ("such was his speed") · ताक्ष्यमारुतरंहसः ("swift as Garuḍa and the Wind") · भीमस्य पाण्डुपुत्राणाम् ("of Bhīma, of the sons of Pāṇḍu") · मूर्छा इव समजायत ("almost fell into a swoon")
+**Word-by-word:** गच्छतः (pres. part. gen. sg. m. of √गम् — of him going) · तस्य (gen. sg. m. of तद् — his) · वेगेन (instr. sg. m. of वेग — by the speed) · तार्क्ष्यमारुतरंहसः (gen. sg. m. — swift as Garuḍa and the Wind) · भीमस्य (gen. sg. m. — of Bhīma) · पाण्डुपुत्राणाम् (gen. pl. m. — of the sons of Pāṇḍu) · मूर्छा (nom. sg. f. of मूर्छा — a swoon) · इव (indecl. — like) · समजायत (imperfect 3 sg. pass. of सम् + आ + √जन् — arose)
 
 **Imagery, sound & craft:** the elephant-lord (4) and the Garuḍa/Wind (5) make Bhīma a composite of the epic's mobile powers—elephant, eagle, wind—and the swoon (5) is the family's biological receipt for superhuman speed.
 
@@ -88,7 +88,7 @@ The march meets water and the mother's fragility.
 
 **What happens:** repeatedly swimming; broad far-banked waters; arms as rafts; hidden paths; Dhṛtarāṣṭra's sons' fear.
 
-**Word-by-word:** असकृत् यापि संतीर्य ("repeatedly swimming across") · दूरपारं भुजप्रवैः ("broad, far-banked waters, using their arms as rafts") · पथि प्रच्छन्नम् आसेदुः ("kept to hidden paths") · धार्तराष्ट्रभयात् तदा ("in fear of Dhṛtarāṣṭra's sons")
+**Word-by-word:** असकृत् (indecl. — repeatedly) · अपि (indecl. — also) · संतीर्य (gerund causative of सम् + √तृ — having swum across) · दूरपारम् (acc. sg. n. — broad, far-banked waters) · भुजप्लवैः (printed भुजप्रवैः, read भुजप्लवैः; instr. pl. m. — using their arms as rafts) · पथि (loc. sg. m. of पथिन् — on the path) · प्रच्छन्नम् (acc. sg. n. — hidden) · आसेदुः (perf. 3 pl. of आ + √सद् — they kept to, resorted to) · धार्तराष्ट्रभयात् (abl. sg. n. — in fear of Dhṛtarāṣṭra's sons) · तदा (indecl. — then)
 
 > कृच्छ्रेण मातरं चैव सुकुमारीं यशस्विनीम्। अवहत्स तु पृष्ठेन रोधःसु विषमेषु च ॥ ७ ॥
 
@@ -96,7 +96,7 @@ The march meets water and the mother's fragility.
 
 **What happens:** with great effort; delicate illustrious mother; on back carried; steep embankments; rugged uneven.
 
-**Word-by-word:** कृच्छ्रेण मातरं च एव ("with great effort, his mother") · सुकुमारीं यशस्विनीम् ("delicate, illustrious") · अवहत् स तु पृष्ठेन ("he carried on his back") · रोधःसु विषमेषु च ("over steep embankments and rugged, uneven ground")
+**Word-by-word:** कृच्छ्रेण (instr. sg. n. of कृच्छ्र — with great effort) · मातरम् (acc. sg. f. of मातृ — his mother) · च (indecl. — and) · एव (indecl. — indeed) · सुकुमारीम् (acc. sg. f. — delicate) · यशस्विनीम् (acc. sg. f. — illustrious) · अवहत् (imperfect 3 sg. of अव + √वह् — carried) · सः (nom. sg. m. of तद् — he) · तु (indecl. — indeed) · पृष्ठेन (instr. sg. n. of पृष्ठ — upon his back) · रोधःसु (loc. pl. n. of रोधस् — over embankments) · विषमेषु (loc. pl. n. — rugged, uneven) · च (indecl. — and)
 
 **Imagery, sound & craft:** the arms-as-rafts (6) and the mother on the back (7) are the march's two physical images—water crossed by swimming, the mother carried by strength; the contrast between the brothers' hardihood and Kuntī's delicacy is the block's emotional engine.
 
@@ -114,7 +114,7 @@ The march ends in a hostile landscape.
 
 **What happens:** reached forest-region; scant roots fruits water; fierce birds beasts; terrible; evening; bull of Bharatas.
 
-**Word-by-word:** अगमत् च वनोदेशम् ("by evening he reached a forest region") · अल्पमूलफलोदकम् ("scant in roots, fruits, and water") · क्रूरपक्षिमृगम् घोरम् ("teeming with fierce birds and beasts, terrible") · सायाह्ने भरतर्षभ ("in the evening, O bull of the Bharatas")
+**Word-by-word:** अगमत् (imperfect 3 sg. of √गम् — reached) · च (indecl. — and) · वनोदेशम् (acc. sg. m. — a forest region) · अल्पमूलफलोदकम् (acc. sg. n. — scant in roots, fruits, and water) · क्रूरपक्षिमृगम् (acc. sg. n. — teeming with fierce birds and beasts) · घोरम् (acc. sg. n. — terrible) · सायाह्ने (printed सायाह्े, read सायाह्ने; loc. sg. n. of सायाह्न — in the evening) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas)
 
 > घोरा समभवत्सन्ध्या दारुणा मृगपक्षिणः। अप्रकाशा दिशः सर्वा वातैरासन्ननार्तवैः ॥ ९ ॥
 
@@ -122,7 +122,7 @@ The march ends in a hostile landscape.
 
 **What happens:** dreadful twilight arose; beasts birds ferocious; all quarters unlit; by unseasonal violent winds.
 
-**Word-by-word:** घोरा समभवत् सन्ध्या ("dreadful twilight arose") · दारुणाः मृगपक्षिणः ("wild beasts and birds grew ferocious") · अप्रकाशाः दिशः सर्वाः ("every quarter of the sky unlit") · वातैः आसन्ननार्तवैः ("by violent, unseasonal gales")
+**Word-by-word:** घोरा (nom. sg. f. — dreadful) · समभवत् (imperfect 3 sg. of सम् + √भू — arose, fell) · सन्ध्या (nom. sg. f. — twilight) · दारुणाः (nom. pl. m. — ferocious) · मृगपक्षिणः (nom. pl. m. — beasts and birds) · अप्रकाशाः (nom. pl. f. — unlit) · दिशः (nom. pl. f. of दिश् — the quarters) · सर्वाः (nom. pl. f. of सर्व — every) · वातैः (instr. pl. m. of वात — by gales) · आसन्ननार्तवैः (instr. pl. m. — violent, unseasonal)
 
 > । शीर्णपर्णफलै राजन्बहुगुल्मक्षुपद्रुमैः। । भग्रावभुग्रभूयिष्टर्नानाद्रुमसमाकुलैः ॥ १० ॥
 
@@ -130,7 +130,7 @@ The march ends in a hostile landscape.
 
 **What happens:** fallen leaves fruit strewn; O king; dense thickets shrubs trees; mostly snapped bent tangled.
 
-**Word-by-word:** शीर्णपर्णफलैः ("strewn with fallen leaves and fruit") · राजन् ("O king") · बहुगुल्मक्षुपद्रुमैः ("choked with dense thickets, shrubs, and trees") · भग्रावभग्नभूयिष्टैः नानाद्रुमसमाकुलैः ("most of them snapped, bent, and tangled together")
+**Word-by-word:** शीर्णपर्णफलैः (instr. pl. n. — with fallen leaves and fruit) · राजन् (voc. sg. m. of राजन् — O king) · बहुगुल्मक्षुपद्रुमैः (instr. pl. m. — with dense thickets, shrubs, and trees) · भग्नावभग्नभूयिष्टैः (printed भग्रावभुग्रभूयिष्टैः, read भग्नावभग्नभूयिष्टैः; instr. pl. n. — mostly snapped and bent) · नानाद्रुमसमाकुलैः (instr. pl. n. — crowded with various trees)
 
 **Imagery, sound & craft:** the forest (8–10) is the anti-forest—scant water, fierce beasts, unseasonal gales, snapped trees—and twilight (9) is the march's first environmental enemy; the landscape answers the family's flight with hostility.
 
@@ -148,7 +148,7 @@ Thirst stops the family; the mother speaks.
 
 **What happens:** by exhaustion thirst; Kauravyas tormented; by heavy sleep; could not go then.
 
-**Word-by-word:** ते श्रमेण च कौरव्याः ("those scions of Kuru, by exhaustion") · तृष्णया च प्रपीडिताः ("and tormented by thirst") · न अशक्रुवन् तदा गन्तुम् ("could not go then") · निद्रया च प्रवृद्धया ("and overcome by heavy sleep")
+**Word-by-word:** ते (nom. pl. m. of तद् — those) · श्रमेण (instr. sg. m. of श्रम — by exhaustion) · च (indecl. — and) · कौरव्याः (nom. pl. m. — scions of Kuru) · तृष्णया (instr. sg. f. of तृष्णा — by thirst) · च (indecl. — and) · प्रपीडिताः (pp. nom. pl. m. causative of प्र + √पीड् — tormented) · न (indecl. — not) · अशक्रुवन् (imperfect 3 pl. of √शक् — could) · तदा (indecl. — then) · गन्तुम् (infinitive of √गम् — to go) · निद्रया (instr. sg. f. of निद्रा — by sleep) · च (indecl. — and) · प्रवृद्धया (instr. sg. f. — heavy, grown great)
 
 > | न्यविशन्त हि ते सर्वें निरास्वादे महावने। । रात्र्यामेव गतास्तूर्णं चतुर्विंशतियोजनम्। । ततस्तृषा परिक्कुन्ता कुन्ती वचनमब्रवीत् ॥ १२ ॥
 
@@ -156,7 +156,7 @@ Thirst stops the family; the mother speaks.
 
 **What happens:** paused all; in joyless great forest; night swiftly; twenty-four yojanas gone; then thirst-stricken Kuntī spoke.
 
-**Word-by-word:** न्यविशन्त हि ते सर्वे ("they paused, all of them") · निरास्वादे महावने ("in that dreary, inhospitable forest") · रात्र्याम् एव गताः तूर्णम् ("having swiftly covered in a single night") · चतुर्विंशति योजनम् ("twenty-four yojanas") · ततः तृषा परिक्लान्ता कुन्ती ("then Kuntī, parched and worn out with thirst") · वचनम् अब्रवीत् ("spoke these words")
+**Word-by-word:** न्यविशन्त (imperfect 3 pl. of नि + √विश् — paused, settled) · हि (indecl. — indeed) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. of सर्व — all) · निरास्वादे (loc. sg. n. — dreary, inhospitable) · महावने (loc. sg. n. — in the great forest) · रात्र्याम् (loc. sg. f. of रात्रि — in a single night) · एव (indecl. — indeed) · गताः (pp. nom. pl. m. of √गम् — gone, covered) · तूर्णम् (indecl. — swiftly) · चतुर्विंशतियोजनम् (acc. sg. n. — twenty-four yojanas) · ततः (indecl. — then) · तृषया (printed तृषा, read तृषया; instr. sg. f. of तृषा — by thirst) · परिक्लान्ता (printed परिक्कुन्ता, read परिक्लान्ता; pp. nom. sg. f. of परि + √क्लम् — worn out) · कुन्ती (nom. sg. f. — Kuntī) · वचनम् (acc. sg. n. of वचन — words) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 > 1 माता सती पाण्डवानां पञ्चानां मध्यतः स्थिता। | तृष्णया हि परीताऽहमनाथेव महावने ॥ १३ ॥
 
@@ -164,7 +164,7 @@ Thirst stops the family; the mother speaks.
 
 **What happens:** mother being of five Pāṇḍavas; in midst standing; thirst overcome I; protectorless woman like; great forest.
 
-**Word-by-word:** माता सती पाण्डवानाम् ("though I am the mother of the Pāṇḍavas") · पञ्चानाम् मध्यतः स्थिता ("and stand in the midst of the five") · तृष्णया हि परीता अहम् ("I am overcome by thirst") · अनाथा इव महावने ("like a woman without protectors in this great forest")
+**Word-by-word:** माता (nom. sg. f. — mother) · सती (pres. part. nom. sg. f. of √अस् — being) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · पञ्चानाम् (gen. pl. m. of पञ्चन् — of the five) · मध्यतः (indecl. — in the midst) · स्थिता (pp. nom. sg. f. of √स्था — standing) · तृष्णया (instr. sg. f. of तृष्णा — by thirst) · हि (indecl. — indeed) · परीता (pp. nom. sg. f. of परि + √इ — overcome) · अहम् (nom. sg. of अस्मद् — I) · अनाथा (nom. sg. f. — without protectors) · इव (indecl. — like) · महावने (loc. sg. n. — in this great forest)
 
 > । इतः परं तु शक्ताहं गन्तुं च न पदात्पदम्। | शयिष्ये वृक्षमूलेऽत्र धार्तराष्ट्रा हरन्तु माम् ॥ १४ ॥
 
@@ -172,7 +172,7 @@ Thirst stops the family; the mother speaks.
 
 **What happens:** from here further; strength none; step by step; beneath tree lie; Dhṛtarāṣṭra's sons take me.
 
-**Word-by-word:** इतः परं तु शक्ता अहम् न ("I have no strength from here onward") · गन्तुं च न पदात् पदम् ("not even one step from step") · शयिष्ये वृक्षमूले अत्र ("I will lie down beneath this tree") · धार्तराष्ट्राः हरन्तु माम् ("let the sons of Dhṛtarāṣṭra take me")
+**Word-by-word:** इतः (indecl. — from here) · परम् (acc. sg. n. — further) · तु (indecl. — indeed) · शक्ता (nom. sg. f. — able) · अहम् (nom. sg. of अस्मद् — I) · न (indecl. — not) · गन्तुम् (infinitive of √गम् — to go) · च (indecl. — and) · न (indecl. — not) · पदात् (abl. sg. n. of पाद — from step) · पदम् (acc. sg. n. of पाद — a step) · शयिष्ये (fut. 1 sg. of √शी — I will lie down) · वृक्षमूले (loc. sg. n. — beneath this tree) · अत्र (indecl. — here) · धार्तराष्ट्राः (nom. pl. m. — the sons of Dhṛtarāṣṭra) · हरन्तु (imper. 3 pl. of √हृ — let them take) · माम् (acc. sg. of अस्मद् — me)
 
 > । शृणु भीम वचो मह्यं तव बाहुबलात्पुरः। । स्थातुं न शक्ताः कौरव्याः किं बिभेषि पृथासुत ॥ १५ ॥
 
@@ -180,7 +180,7 @@ Thirst stops the family; the mother speaks.
 
 **What happens:** listen Bhīma my words; your arm-might before; Kauravas cannot stand; why afraid son of Pṛthā.
 
-**Word-by-word:** शृणु भीम वचः मह्यम् ("listen to my words, Bhīma") · तव बाहुबलात् पुरः ("before the might of your arms") · स्थातुं न शक्ताः कौरव्याः ("the Kauravas cannot stand") · किं बिभेषि पृथासुत ("why are you afraid, son of Pṛthā?")
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — listen) · भीम (voc. sg. m. — O Bhīma) · वचः (acc. sg. n. of वचस् — my words) · मह्यम् (dat. sg. of अस्मद् — my) · तव (gen. sg. of त्वद् — your) · बाहुबलात् (abl. sg. n. — before the might of your arms) · पुरः (indecl. — in front) · स्थातुम् (infinitive of √स्था — to stand) · न (indecl. — not) · शक्ताः (nom. pl. m. — able) · कौरव्याः (nom. pl. m. — the Kauravas) · किम् (indecl. — why) · बिभेषि (pres. 2 sg. of √भी — are you afraid) · पृथासुत (voc. sg. m. — O son of Pṛthā)
 
 > | अन्यो रथो न मेऽस्तीह भीमसेनादृते भुवि। 1 धार्तराष्ट्राद्क्था भीरुर्न मां स्वप्तुमिहेच्छसि ॥ १६ ॥
 
@@ -188,7 +188,7 @@ Thirst stops the family; the mother speaks.
 
 **What happens:** no other chariot earth; besides Bhīmasena; Dhṛtarāṣṭra's son fear vain; me sleep here not want.
 
-**Word-by-word:** अन्यः रथः न मे अस्ति इह ("I have no other chariot here") · भीमसेनात् ऋते भुवि ("on earth besides Bhīmasena") · धार्तराष्ट्रात् भीरुः ("you fear Dhṛtarāṣṭra's son in vain") · न मां स्वप्तुम् इह इच्छसि ("and will not let me sleep here")
+**Word-by-word:** अन्यः (nom. sg. m. of अन्य — other) · रथः (nom. sg. m. of रथ — chariot) · न (indecl. — not) · मे (gen. sg. of अस्मद् — my) · अस्ति (pres. 3 sg. of √अस् — is) · इह (indecl. — here) · भीमसेनात् (abl. sg. m. — besides Bhīmasena) · ऋते (indecl. — besides, without) · भुवि (loc. sg. f. of भू — on earth) · धार्तराष्ट्रात् (abl. sg. m. — from Dhṛtarāṣṭra's son) · भीरुः (nom. sg. m. — you fear in vain) · न (indecl. — not) · माम् (acc. sg. of अस्मद् — me) · स्वप्तुम् (infinitive of √स्वप् — to sleep) · इह (indecl. — here) · इच्छसि (pres. 2 sg. of √इष् — you wish, will let)
 
 **Imagery, sound & craft:** Kuntī's speech (13–16) is the block's emotional center: the mother of five calling herself protectorless (13), offering herself to the enemy (14), and naming Bhīma her only chariot (16); the "why are you afraid?" (15) inverts the family's usual hierarchy—here the mother commands the son.
 
@@ -208,7 +208,7 @@ The wind's son becomes the watcher.
 
 **What happens:** Bhīma's back seated; thus; anguished heart; weeping; forest road; sleep's sway entered.
 
-**Word-by-word:** भीमपृष्ठस्थिता च एत्थम् ("perched upon Bhīma's back, thus") · दूयमानेन चेतसा ("with an anguished heart") · निशि अध्वनि रुदन्ती सा ("weeping along the forest road at night") · निद्रावशम् उपागता ("fell under the sway of sleep")
+**Word-by-word:** भीमपृष्ठस्थिता (nom. sg. f. — perched upon Bhīma's back) · च (indecl. — and) · एत्थम् (indecl. — thus) · दूयमानेन (pres. part. instr. sg. n. causative of √दू — by anguished) · चेतसा (instr. sg. n. of चेतस् — with heart) · निशि (loc. sg. n. of निश् — at night) · अध्वनि (loc. sg. m. of अध्वन् — along the road) · रुदन्ती (pres. part. nom. sg. f. of √रुद् — weeping) · सा (nom. sg. f. of तद् — she) · निद्रावशम् (acc. sg. m. — under the sway of sleep) · उपागता (pp. nom. sg. f. of उप + आ + √गम् — fallen, come to)
 
 > । तच्छुत्वा भीमसेनस्य मातृस्नेहातप्रजल्पितम्। 1 कारुण्येन मनस्तप्तं गमनायोपचक्रमे ॥ १८ ॥
 
@@ -216,7 +216,7 @@ The wind's son becomes the watcher.
 
 **What happens:** hearing that; Bhīmasena's; maternal love-spoken; compassion; heart burned; to find resting place set about.
 
-**Word-by-word:** तत् श्रुत्वा भीमसेनस्य ("hearing that, Bhīmasena's") · मातृस्नेहात् प्रजल्पितम् ("her piteous murmurings out of maternal love") · कारुण्येन मनः तप्तम् ("heart burned with compassion") · गमनाय उपचक्रमे ("set about finding a resting place")
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · भीमसेनस्य (gen. sg. m. — of Bhīmasena) · मातृस्नेहात् (abl. sg. m. — from maternal love) · प्रजल्पितम् (acc. sg. n. — murmurings, speech) · कारुण्येन (instr. sg. n. of कारुण्य — with compassion) · मनः (nom. sg. n. of मनस् — heart, mind) · तप्तम् (pp. nom. sg. n. of √तप् — burned) · गमनाय (dat. sg. n. of गमन — for going out, to find rest) · उपचक्रमे (perf. 3 sg. of उप + √क्रम् — set about)
 
 > ततो भीमो वनं घोरं प्रविश्य विजनं महत्। न्यग्रोधं विपुलच्छायं रमणीयं ददर्श ह ॥ १९ ॥
 
@@ -224,7 +224,7 @@ The wind's son becomes the watcher.
 
 **What happens:** then Bhīma; dreadful forest; entered; vast deserted; lovely banyan; broad shade; beheld.
 
-**Word-by-word:** ततः भीमः वनं घोरम् ("then Bhīma, a dreadful forest") · प्रविश्य विजनं महत् ("entering a vast, deserted one") · न्यग्रोधम् विपुलच्छायम् ("a banyan with broad shade") · रमणीयं ददर्श ह ("beheld, lovely")
+**Word-by-word:** ततः (indecl. — then) · भीमः (nom. sg. m. — Bhīma) · वनम् (acc. sg. n. of वन — a forest) · घोरम् (acc. sg. n. — dreadful) · प्रविश्य (gerund of प्र + √विश् — having entered) · विजनम् (acc. sg. n. — deserted) · महत् (acc. sg. n. of महत् — vast) · न्यग्रोधम् (acc. sg. m. — a banyan tree) · विपुलच्छायम् (acc. sg. m. — with broad shade) · रमणीयम् (acc. sg. m. — lovely) · ददर्श (perf. 3 sg. of √दृश् — beheld) · ह (indecl. — indeed)
 
 > तत्र निक्षिप्य तान्सर्वानुवाच भरतर्षभः। पानीयं मृगयामीह तावद्धिश्रम्यतामिह ॥ २० ॥
 
@@ -232,7 +232,7 @@ The wind's son becomes the watcher.
 
 **What happens:** there laying all; bull of Bharatas said; water search I here; meanwhile rest here.
 
-**Word-by-word:** तत्र निक्षिप्य तान् सर्वान् ("laying them all down there") · उवाच भरतर्षभः ("said the bull of the Bharatas") · पानीयं मृगयामि इह ("I shall search for water here") · तावत् विश्रम्यताम् इह ("rest here for a while")
+**Word-by-word:** तत्र (indecl. — there) · निक्षिप्य (gerund causative of नि + √क्षिप् — having laid down) · तान् (acc. pl. m. of तद् — them) · सर्वान् (acc. pl. m. of सर्व — all) · उवाच (perf. 3 sg. of √वच् — spoke) · भरतर्षभः (nom. sg. m. — the bull of the Bharatas) · पानीयम् (acc. sg. n. of पानीय — water) · मृगयामि (pres. 1 sg. denominative of √मृग् — I shall search for) · इह (indecl. — here) · तावत् (indecl. — for a while) · विश्रम्यताम् (imper. 3 sg. pass. of वि + √श्रम् — let there be rest) · इह (indecl. — here)
 
 **Imagery, sound & craft:** the banyan (19) with its broad shade is the block's only shelter—after the anti-forest (8–10), one tree; Bhīma's words (20) are the wind-god's son's first care: water, not combat; the compassion (18) is the march's true climax.
 

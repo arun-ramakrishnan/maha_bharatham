@@ -31,7 +31,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on words dharma: “When all the Vṛṣṇis had repeatedly”.
 
-**Word-by-word:** उक्तवन्तो (uncertain) · यथावीर्यमसकृत्सर्ववृष्णयः (yathāvīrya—of whatever strength + masa—measure + kṛt—only ifc + sarva—all + vṛṣṇa—N. of a man + yaḥ—who / which) · ततोऽब्रवीद्धासुदेवो (then Vāsudeva said) · वाक्यं (speech / sentence) · धर्मार्थसंयुतम् (dharmārtha—du. religious merit and wealth + saṃ—together- + yutam—uniting)
+**Word-by-word:** उक्तवन्तः (pp. nom. pl. m. of √वच् (perf. part.) — having spoken) · यथावीर्यम् (indecl. — according to their martial pride) · असकृत् (indecl. — repeatedly) · सर्व (nom. pl. m. in comp. of सर्व -- all) · वृष्णयः (nom. pl. m. of वृष्णि — the Vṛṣṇis) · ततः (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — uttered) · वासुदेवः (printed द्धासुदेवो, read वासुदेवः; nom. sg. m. of वासुदेव — Vāsudeva) · वाक्यं (acc. sg. n. of वाक्य — words) · धर्मार्थसंयुतम् (acc. sg. n. of धर्मार्थसंयुत — rooted in both dharma and polity)
 
 **Imagery, sound & craft:** The picture hangs on words and dharma, set down in “When all the Vṛṣṇis had repeatedly”.
 
@@ -47,7 +47,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** 1.245.2 has I said counsel: “What I said earlier was not”.
 
-**Word-by-word:** मयोक्तं (mayok—in comp. for मयस् + taṃ—him / that) · न (not) · श्रुतं (heard) · पूर्वं (before) · सहितैः (accompanied) · सर्वयादवैः (sarva—all + yā—who / which (f.) + davaiḥ—fire) · अतिक्रान्तमतिक्रान्तं (ati—beyond- + krānta—gone + mati—thought + krāntaṃ—gone) · न (not) · निवर्तेत (uncertain) · कर्हिचित् (uncertain) · शृणुध्वं (uncertain) · सहिताः (accompanied) · सर्वे (all) · मम (my) · वाक्यं (speech / sentence) · सहेतुकम् (id)
+**Word-by-word:** मया (instr. sg. of अस्मद् — by me) · उक्तं (pp. nom. sg. n. of √वच् — what was said) · न (indecl. — not) · श्रुतं (pp. nom. sg. n. of √श्रु — heeded) · पूर्वं (indecl. — earlier) · सहितैः (pp. instr. pl. m. of सहित — by the assembled) · सर्व (instr. pl. m. in comp. of सर्व -- all) · यादवैः (instr. pl. m. of यादव — Yādavas) · अतिक्रान्तम् (pp. nom. sg. n. of अति + √क्रम् — what is past) · अतिक्रान्तं (pp. nom. sg. n. of अति + √क्रम् — is past) · न (indecl. — never) · निवर्तेत (opt. 3 sg. middle of नि + √वृत् — can be undone) · कर्हिचित् (indecl. — ever) · शृणुध्वं (imper. 2 pl. of √श्रु — listen) · सहिताः (pp. nom. pl. m. of सहित — together) · सर्वे (nom. pl. m. of सर्व — all) · मम (gen. sg. of अस्मद् — my) · वाक्यं (acc. sg. n. of वाक्य — counsel) · सहेतुकम् (acc. sg. n. of सहेतुक — reasoned)
 
 **Imagery, sound & craft:** Sound and surface meet in counsel: “What I said earlier was not”.
 
@@ -63,7 +63,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** The verse opens with Vaiśampāyana in play — “on the contrary, he has paid” — before attention shifts to lineage honour.
 
-**Word-by-word:** नावमानं (uncertain) · कुलस्यास्य (kula—family + syā—pron. base of 3rd person + sya—pron. base of 3rd person) · गुडाकेशः (‘thick-haired’) · प्रयुक्तवान् (pra—forth- + yuk—or युत् + tavān—your) · संमानोऽभ्यधिकस्तेन (uncertain) · प्रयुक्तोऽयं (yoked + whom) · न (not) · संशयः (doubt)
+**Word-by-word:** न (indecl. — no) · अवमानं (acc. sg. m. of अवमान — insult) · कुलस्य (gen. sg. n. of कुल — to this lineage) · अस्य (gen. sg. n. of इदम् — this) · गुडाकेशः (nom. sg. m. of गुडाकेश — Guḍākeśa) · प्रयुक्तवान् (pp. nom. sg. m. of प्र + √युज् (perf. part.) — has offered) · संमानः (nom. sg. m. of संमान — honour) · अभ्यधिकः (nom. sg. m. of अभ्यधिक — extraordinary) · तेन (instr. sg. m. of तद् — by him) · प्रयुक्तः (pp. nom. sg. m. of प्र + √युज् — has been paid) · अयं (nom. sg. m. of इदम् — this) · न (indecl. — not) · संशयः (nom. sg. m. of संशय — doubt)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — lineage and honour in “on the contrary, he has paid”.
 
@@ -79,7 +79,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** What moves at 1.245.4 is Arjuna with wealth in hand: “and the Pāṇḍava also deems a”.
 
-**Word-by-word:** अर्थलुब्धान्न (artha—mn + lubdhān—bewildered + na—not) · वः (your) · पार्थों (Pārtha (nom.)) · मन्यते (thinks) · सात्वतान्सदा (sā—she / that + tvatān—in comp. for 2. त्व॑ + sadā—always) · स्वयंवरमनाधृष्यं (svayaṃ—himself + vara—stopping + manā—devotion + dhṛṣyaṃ—assailable) · मन्यते (thinks) · चापि (and also) · पाण्डवः (Pāṇḍava)
+**Word-by-word:** अर्थलुब्धान् (acc. pl. m. of अर्थलुब्ध — greedy for wealth) · न (indecl. — never) · वः (acc. pl. of युष्मद् — you) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · मन्यते (pres. 3 sg. middle of √मन् — regards) · सात्वतान् (acc. pl. m. of सात्वत — Sātvatas) · सदा (indecl. — ever) · स्वयंवरम् (acc. sg. m. of स्वयंवर — a svayaṃvara) · अनाधृष्यं (acc. sg. m. of अनाधृष्य — too unpredictable to trust) · मन्यते (pres. 3 sg. middle of √मन् — deems) · च (indecl. — and) · अपि (indecl. — also) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava)
 
 **Imagery, sound & craft:** The concrete detail is wealth: “and the Pāṇḍava also deems a”.
 
@@ -95,7 +95,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** “And who among noble men would” — so 1.245.5 sets Vaiśampāyana and men maiden in motion.
 
-**Word-by-word:** प्रदानमपि (pra—forth- + dānam—gift + api—also / even) · कन्यायाः (maiden) · पशुवत्को (paśu—see + vat—an affix + ko—who?) · नु (now / indeed) · मन्यते (thinks) · विक्रयं (uncertain) · चाप्यपत्यस्य (uncertain) · कः (who? / what?) · कुर्यात्पुरुषो (uncertain) · भुवि (on the earth)
+**Word-by-word:** प्रदानम् (acc. sg. n. of प्रदान — the giving) · अपि (indecl. — even) · कन्यायाः (gen. sg. f. of कन्या — of a maiden) · पशुवत् (indecl. — like cattle) · कः (nom. sg. m. of किम् — who) · नु (indecl. — indeed) · मन्यते (pres. 3 sg. middle of √मन् — would countenance) · विक्रयं (acc. sg. m. of विक्रय — sale) · च (indecl. — and) · अपि (indecl. — also) · अपत्यस्य (gen. sg. n. of अपत्य — offspring) · कः (nom. sg. m. of किम् — what man) · कुर्यात् (opt. 3 sg. of √कृ — would do) · पुरुषः (nom. sg. m. of पुरुष — man) · भुवि (loc. sg. f. of भू — on earth)
 
 **Imagery, sound & craft:** Pictured as “like cattle? What man on earth would ever sell his”, the verse lets men and maiden stand in for what is actually meant.
 
@@ -111,7 +111,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** Here Arjuna moves (maiden dharma): “for kṣatriyas, forcible abduction by valour”.
 
-**Word-by-word:** एतान्दोषांस्तु (uncertain) · कौन्तेयो (the son of Kuntī) · दष्टवानिति (uncertain) · मे (my / to me) · मतिः (thought) · तु (but / indeed) · वीर्येण (vīrye—valor + ṇa—not) · प्रशस्तं (praised) · हरणं (seizure/abduction) · बलात् (only Intens. बल्बलीति) · अतः (therefore) · प्रसह्य (by force) · हतवान्कन्यां (ha—indeed + tavān—your + kanyāṃ—maiden) · धर्मेण (by dharma) · पाण्डवः (Pāṇḍava)
+**Word-by-word:** एतान् (acc. pl. m. of एतद् — these) · दोषान् (acc. pl. m. of दोष — flaws) · तु (indecl. — very) · कौन्तेयः (nom. sg. m. of कौन्तेय — Kaunteya) · दृष्टवान् (printed दष्टवान्, read दृष्टवान्; pp. nom. sg. m. of √दृश् (perf. part.) — perceived) · इति (indecl. — that) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. of मति — conviction) · क्षत्रियाणां (gen. pl. m. of क्षत्रिय — for kṣatriyas) · तु (indecl. — but) · वीर्येण (instr. sg. n. of वीर्य — by valour) · प्रशस्तं (pp. nom. sg. n. of प्र + √शंस् — commended) · हरणं (nom. sg. n. of हरण — abduction) · बलात् (indecl. (abl. of बल) — by force) · अतः (indecl. — therefore) · प्रसह्य (gerund of प्र + √सह् — forcibly) · हृतवान् (printed हतवान्, read हृतवान्; pp. nom. sg. m. of √हृ (perf. part.) — carried off) · कन्यां (acc. sg. f. of कन्या — the maiden) · धर्मेण (instr. sg. m. of धर्म — in accordance with dharma) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava)
 
 **Imagery, sound & craft:** “for kṣatriyas, forcible abduction by valour”: the visible furniture of the verse is maiden and dharma.
 
@@ -127,7 +127,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** 1.245.7 brings Subhadrā forward on alliance — “This alliance is wholly fitting, for”.
 
-**Word-by-word:** उचितश्चैव (ucitaś—delightful + ca—and + iva—like) · संबन्धः (alliance) · सुभद्रा (Subhadrā) · च (and) · यशस्विनी (the illustrious woman) · एष (this one) · चापीद्ृशः (cāpi—and also + dṛś—[ cf. Gk. δέρκομαι + aḥ—not-) · पार्थः (Pārtha (Arjuna)) · प्रसह्य (by force) · हतवानतः (ha—indeed + tavā—your + nataḥ—bent)
+**Word-by-word:** उचितः (pp. nom. sg. m. of √उच् — fitting) · च (indecl. — and) · एव (indecl. — wholly) · संबन्धः (nom. sg. m. of संबन्ध — alliance) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · च (indecl. — and) · यशस्विनी (nom. sg. f. of यशस्विन् — illustrious) · एष (nom. sg. m. of एतद् — this one) · च (indecl. — and) · अपि (indecl. — too) · ईदृशः (printed ईद्ृशः, read ईदृशः; nom. sg. m. of ईदृश् — such a one) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · प्रसह्य (gerund of प्र + √सह् — by force) · हृतवान् (printed हतवान्, read हृतवान्; pp. nom. sg. m. of √हृ (perf. part.) — seized) · अतः (indecl. — that is why)
 
 **Imagery, sound & craft:** The picture hangs on alliance, set down in “This alliance is wholly fitting, for”.
 
@@ -143,7 +143,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** Arjuna moves lineage son (1.245.8): “Born in the lineage of Bharata”.
 
-**Word-by-word:** भरतस्यान्वये (bharat—bearing + asyān—of this + vaye—a branch) · जातं (born) · शान्तनोश्च (uncertain) · यशस्विनः (the illustrious) · कुन्तिभोजात्मजापुत्रं (kunti—pl. N. of a people + bhoj—in अ-भोग्-घ॑न् q.v + ātmajā—a daughter + putraṃ—son) · का (who? (f.)) · बुभूषेत (uncertain) · नार्जुनम् (uncertain)
+**Word-by-word:** भरतस्य (gen. sg. m. of भरत — of Bharata) · अन्वये (loc. sg. m. of अन्वय — in the lineage) · जातं (pp. acc. sg. m. of √जन् — born) · शान्तनोः (gen. sg. m. of शान्तनु — of Śantanu) · च (indecl. — and) · यशस्विनः (gen. sg. m. of यशस्विन् — the famed) · कुन्तिभोज (gen. sg. m. of कुन्तिभोज -- Kuntibhoja) · आत्मजा (gen. sg. f. of आत्मजा -- daughter) · पुत्रं (acc. sg. m. of पुत्र — son) · का (nom. sg. f. of किम् — who) · बुभूषेत (opt. 3 sg. of √भू (desid.) — would desire) · न (indecl. — not) · अर्जुनम् (acc. sg. m. of अर्जुन — Arjuna)
 
 **Imagery, sound & craft:** Sound and surface meet in lineage and son: “Born in the lineage of Bharata”.
 
@@ -159,7 +159,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** The move at 1.245.9 is Arjuna's — “I see no one who could”.
 
-**Word-by-word:** न (not) · तं (him / that) · पश्यामि (paś—only Pres. Ā. P. प॑श्यति + yāmi—a road) · यः (who / which) · पार्थं (Pārtha (Arjuna)) · विजयेत (uncertain) · रणे (in battle) · बलात् (only Intens. बल्बलीति) · वर्जयित्वा (uncertain) · विरूपाक्षं (vi—apart- + rūpā—N. of a river + kṣaṃ—a field) · भगनेत्रहरं (uncertain) · हरम् (Hari (Kṛṣṇa))
+**Word-by-word:** न (indecl. — no) · तं (acc. sg. m. of तद् — one) · पश्यामि (pres. 1 sg. of √दृश् (पश्य) — I see) · यः (nom. sg. m. of यद् — who) · पार्थं (acc. sg. m. of पार्थ — Pārtha) · विजयेत (opt. 3 sg. of वि + √जि — could conquer) · रणे (loc. sg. m. of रण — in battle) · बलात् (indecl. (abl. of बल) — by force) · वर्जयित्वा (gerund of वर्जय (√वृज्, caus.) — save) · विरूपाक्षं (acc. sg. m. of विरूपाक्ष — the three-eyed) · भगनेत्रहरं (acc. sg. m. of भगनेत्रहर — the destroyer of Bhaga’s eyes) · हरम् (acc. sg. m. of हर — Hara [Śiva])
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — eyes in “I see no one who could”.
 
@@ -175,7 +175,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** At 1.245.10, Vaiśampāyana moves — “even throughout all the worlds including” — and the turn falls on worlds chariot.
 
-**Word-by-word:** अपि (also / even) · सर्वेषु (all) · लोकेषु (in the worlds) · सेन्द्रुद्रेषु (sendru—accompanied by or together with Indra + dreṣu—accord. to some in AV. xi) · मारिष (Amaranthus Oleraceus) · स (he / that) · च (and) · नाम (by name / indeed) · रथस्तादङ्गदीयास्ते (uncertain) · च (and) · वाजिनः (belonging to the Vājin s)
+**Word-by-word:** अपि (indecl. — even) · सर्वेषु (loc. pl. m. of सर्व — all) · लोकेषु (loc. pl. m. of लोक — throughout the worlds) · सेन्द्ररुद्रेषु (printed सेन्द्रुद्रेषु, read सेन्द्ररुद्रेषु; loc. pl. m. of सेन्द्ररुद्र — including Indra and the Rudras) · मारिष (voc. sg. m. of मारिष — O worthy kinsman) · स (nom. sg. m. of तद् — that) · च (indecl. — and) · नाम (indecl. — indeed) · रथस्तादङ्गदीयास्ते (printed रथस्तादङ्गदीयास्ते, corrupt; nom. sg. m. of रथ + nom. pl. m. of मदीय + nom. pl. m. of तद् — the chariot is of that kind, mine, and those) · च (indecl. — and) · वाजिनः (nom. pl. m. of वाजिन् — steeds)
 
 **Imagery, sound & craft:** The concrete detail is worlds and chariot: “even throughout all the worlds including”.
 
@@ -191,7 +191,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** Arjuna is the mover at 1.245.11: “and Pārtha is a swift-shooting warrior—”, which puts weapons on the table.
 
-**Word-by-word:** मम (my) · श्ं (uncertain) · विशेषेण (or ibc) · तूणौ (tu—but / indeed + ṇau—not) · चाक्षयसायकौ (uncertain) · योद्द्धा (uncertain) · पार्थश्च (and Pārtha) · शीघ्राखः (śīghrā—Croton Polyandrum or Tiglium + khaḥ—the second consonant of the alphabet) · को (who?) · नु (now / indeed) · तेन (by him / thereby) · समो (equal) · भवेत् (may be) · तमभिद्रुत्य (tam—him / that + abhidrut—to run up to or near + ya—who / which) · सान्त्वेन (mild) · परमेण (para—supreme / other + me—my / to me + ṇa—not) · धनञ्चयम् (Dhanañjaya (Arjuna))
+**Word-by-word:** मम (gen. sg. of अस्मद् — Mine) · श्ं (printed श्ं; indecl. (corrupt OCR, unrecovered)) · विशेषेण (instr. sg. m. of विशेष — especially) · तूणौ (nom. du. m. of तूण — the two quivers) · च (indecl. — and) · अक्षयसायकौ (nom. du. m. of अक्षयसायक — of inexhaustible arrows) · योद्धा (printed योद्द्धा, read योद्धा; nom. sg. m. of योद्धृ — warrior) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · च (indecl. — and) · शीघ्राखः (printed शीघ्राखः; nom. sg. m. (corrupt OCR, unrecovered)) · कः (nom. sg. m. of किम् — who) · नु (indecl. — indeed) · तेन (instr. sg. m. of तद् — him) · समः (nom. sg. m. of सम — equal) · भवेत् (opt. 3 sg. of √भू — could be) · तम् (acc. sg. m. of तद् — him) · अभिद्रुत्य (gerund of अभि + √द्रु — hasten after) · सान्त्वेन (instr. sg. n. of सान्त्व — with conciliation) · परमेण (instr. sg. n. of परम — supreme) · धनञ्चयम् (acc. sg. m. of धनञ्जय — Dhanañjaya)
 
 **Imagery, sound & craft:** What the eye lands on is weapons — “and Pārtha is a swift-shooting warrior—”.
 
@@ -207,7 +207,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** 1.245.12 has Arjuna moves counsel city: “and bring him back joyfully—this is”.
 
-**Word-by-word:** यदि (if) · निर्जित्य (having conquered) · वः (your) · पार्थो (Pārtha (nom.)) · बलाद्रच्छेत्स्वकं (uncertain) · पुरं (city)
+**Word-by-word:** यदि (indecl. — if) · निर्जित्य (gerund of निर् + √जि — having conquered) · वः (acc. pl. of युष्मद् — you) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · बलात् (indecl. (abl. of बल) — by force) · रच्छेत् (printed रच्छेत्; opt. 3 sg. (corrupt OCR, unrecovered)) · स्वकं (acc. sg. n. of स्वक — his own) · पुरं (acc. sg. n. of पुर — city)
 
 **Imagery, sound & craft:** “and bring him back joyfully—this is”: the visible furniture of the verse is counsel and city.
 
@@ -223,7 +223,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** The verse opens with Kṛṣṇa in play — “whereas in conciliation there is no” — before attention shifts to fame father.
 
-**Word-by-word:** प्रणस्येद्धो (uncertain) · यशः (fame) · सद्यो (in comp. for सद्यस्) · न (not) · तु (but / indeed) · सान्त्वे (mild) · पराजयः (defeat) · पितृष्वसायाः (pitṛṣ—du + vas—[ cf. वसर् in वसर्-हन् + āyāḥ—income) · पुत्रो (son) · मे (my / to me) · संबन्धं (alliance) · ना्हति (does not say) · द्विषाम् (cardamoms) · तच्छुत्वा (having heard that) · वासुदेवस्य (of Vāsudeva) · तथा (so / thus) · कर्तु (to do) · जनाधिप (uncertain)
+**Word-by-word:** प्रणश्येत् (printed प्रणस्येद्धो, read प्रणश्येद्धि; opt. 3 sg. of प्र + √नश् — would perish) · यशः (nom. sg. n. of यशस् — fame) · सद्यः (printed सद्यो; indecl. (in comp. for सद्यस्) — in an instant) · न (indecl. — no) · तु (indecl. — whereas) · सान्त्वे (loc. sg. n. of सान्त्व — in conciliation) · पराजयः (nom. sg. m. of पराजय — defeat) · पितृष्वसायाः (gen. sg. f. of पितृष्वसृ — of my father’s sister) · पुत्रः (nom. sg. m. of पुत्र — son) · मे (gen. sg. of अस्मद् — my) · संबन्धं (acc. sg. m. of संबन्ध — alliance) · न (indecl. — not) · अर्हति (printed ना्हति, read नार्हति; pres. 3 sg. of √अर्ह् — deserves) · द्विषाम् (gen. pl. m. of द्विष् — of enemies) · तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — hearing) · वासुदेवस्य (gen. sg. m. of वासुदेव — Vāsudeva’s) · तथा (indecl. — accordingly) · कर्तु (infinitive of √कृ — to act) · जनाधिप (voc. sg. m. of जनाधिप — O lord of men)
 
 **Imagery, sound & craft:** The picture hangs on fame and father, set down in “whereas in conciliation there is no”.
 
@@ -239,7 +239,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** What moves at 1.245.14 is Yādavas with yādavas made in hand: “those Yādavas made ready to set”.
 
-**Word-by-word:** उद्योगं (the act of undertaking anything) · कृतवन्तस्ते (kṛtav—done + antas—end + te—they / your) · भेरीं (kettledrum) · सन्नाद्य (san—in comp. for सत् + nādya—= prec. mfn) · यादवाः (the Yādavas) · अर्जुनस्तु (Arjuna + tu—but/indeed) · तदा (then) · श्रुत्वा (having heard) · भेरीसन्नादनं (uncertain) · महत् (great)
+**Word-by-word:** उद्योगं (acc. sg. m. of उद्योग — readiness) · कृतवन्तः (pp. nom. pl. m. of √कृ (perf. part.) — made) · ते (nom. pl. m. of तद् — those) · भेरीं (acc. sg. f. of भेरी — kettle-drum) · सन्नाद्य (gerund (caus.) of सम् + √नद् — sounding) · यादवाः (nom. pl. m. of यादव — the Yādavas) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · तु (indecl. — but) · तदा (indecl. — then) · श्रुत्वा (gerund of √श्रु — hearing) · भेरीसन्नादनं (acc. sg. n. of भेरीसन्नादन — thunder of drums) · महत् (acc. sg. n. of महत् — great)
 
 **Imagery, sound & craft:** Sound and surface meet in yādavas and made: “those Yādavas made ready to set”.
 
@@ -255,7 +255,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** “the son of Kuntī, hastening on—spoke” — so 1.245.15 sets Arjuna and son kinsmen in motion.
 
-**Word-by-word:** कौन्तेयस्त्वरमाणस्तु (kaunte—? MaitrS. iv + yas—who / which + tvara—only + mā—do not / may not + ṇas—not + tu—but / indeed) · सुभद्रामभ्यभाषत (uncertain) · आयान्ति (uncertain) · वृष्णयः (the Vṛṣṇis) · सर्वे (all) · ससुहञ्जनबान्धवाः (uncertain)
+**Word-by-word:** कौन्तेयः (nom. sg. m. of कौन्तेय — the son of Kuntī) · त्वरमाणः (pres. part. middle nom. sg. m. of √त्वर् — hastening on) · तु (indecl. — but) · सुभद्राम् (acc. sg. f. of सुभद्रा — to Subhadrā) · अभ्यभाषत (imperf. 3 sg. of अभि + √भाष् (ā.) — spoke to) · आयान्ति (pres. 3 pl. of आ + √या — are coming) · वृष्णयः (nom. pl. m. of वृष्णि — the Vṛṣṇis) · सर्वे (nom. pl. m. of सर्व — all) · ससुहृज्जनबान्धवाः (printed ससुहञ्जनबान्धवाः, read ससुहृज्जनबान्धवाः; nom. pl. m. of ससुहृज्जनबान्धव — together with their friends and kinsmen)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — son and kinsmen in “the son of Kuntī, hastening on—spoke”.
 
@@ -271,7 +271,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** Here Vaiśampāyana moves (eyes): “Eager to fight for your sake”.
 
-**Word-by-word:** त्वदर्थं (on thy account) · योद्द्वुकामास्ते (uncertain) · मदरक्तान्तलोचनाः (mada—hilarity + raktān—lac + talo—the part underneath + canāḥ—ifc) · प्रमत्तानशुचीन्मूढान्सुरामत्तान्नराधमान् (uncertain)
+**Word-by-word:** त्वदर्थं (indecl. (त्वद् + अर्थम्) — for your sake) · योद्धुकामाः (printed योद्द्वुकामास्, read योद्धुकामास्; nom. pl. m. of योद्धुकाम — eager to fight) · ते (nom. pl. m. of तद् — those) · मदरक्तान्तलोचनाः (nom. pl. m. of मदरक्तान्तलोचना — their eyes red with wine) · प्रमत्तान् (acc. pl. m. of प्रमत्त — reckless) · अशुचीन् (acc. pl. m. of अशुचि — impure) · मूढान् (acc. pl. m. of मूढ — deluded) · सुरामत्तान् (acc. pl. m. of सुरामत्त — liquor-maddened) · नराधमान् (acc. pl. m. of नराधम — wretches)
 
 **Imagery, sound & craft:** The concrete detail is eyes: “Eager to fight for your sake”.
 
@@ -287,7 +287,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** 1.245.17 brings Vaiśampāyana forward on men — “with my finest shafts I shall”.
 
-**Word-by-word:** वमनं (hemp) · पानशीलांस्तान्करिष्यामि (uncertain) · शरोत्तमैः (best of arrows) · उताहो (uncertain) · वा (or) · मदोन्मत्तान्नयिष्यामि (uncertain) · यमक्षयम् (Y° 's abode)
+**Word-by-word:** वमनं (acc. sg. n. of वमन — disgorging) · पानशीलान् (acc. pl. m. of पानशील — those drunkards) · तान् (acc. pl. m. of तद् — those) · करिष्यामि (fut. 1 sg. of √कृ — I shall make) · शरोत्तमैः (instr. pl. m. of शरोत्तम — with my finest shafts) · उताहो (indecl. — or else) · वा (indecl. — or) · मदोन्मत्तान् (acc. pl. m. of मदोन्मत्त — wine-crazed men) · नयिष्यामि (fut. 1 sg. of √नी — dispatch) · यमक्षयम् (acc. sg. m. of यमक्षय — to the abode of Yama)
 
 **Imagery, sound & craft:** What the eye lands on is men — “with my finest shafts I shall”.
 
@@ -303,7 +303,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** Arjuna turned chariot (1.245.18): “Having spoken thus to his beloved”, and then seeing him turn back, Subhadrā was seized with terror.
 
-**Word-by-word:** एवमुक्त्वा (having said this) · प्रियां (dear (f.)) · पार्थों (Pārtha (nom.)) · न्यवर्तत (uncertain) · महाबलः (mighty) · निवर्तमानं (ni—down- + varta—the urethra + mānaṃ—a species of plant) · रष्टुडैव (uncertain) · सुभद्रा (Subhadrā) · त्रस्ततां (trasta—quivering + tāṃ—her / that) · गता (gone)
+**Word-by-word:** एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having spoken) · प्रियां (acc. sg. f. of प्रिया — beloved) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · न्यवर्तत (imperf. 3 sg. middle of नि + √वृत् — turned around) · महाबलः (nom. sg. m. of महाबल — the mighty) · निवर्तमानं (pres. part. middle acc. sg. m. of नि + √वृत् — turning back) · दृष्ट्वैव (printed रष्टुडैव, read दृष्ट्वैव; gerund of √दृश् + एव — seeing him) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · त्रस्ततां (acc. sg. f. of त्रस्तता — terror) · गता (pp. nom. sg. f. of √गम् — was seized with)
 
 **Imagery, sound & craft:** “Having spoken thus to his beloved”: the visible furniture of the verse is chariot.
 
@@ -319,7 +319,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** The move at 1.245.19 is Arjuna's — “Subhadrā has become the seed of”; what follows in the same breath is subhadrā has become the seed of strife for the destruction of the Vṛṣṇis!”—.
 
-**Word-by-word:** एवं (thus) · मा (do not / may not) · वद (say!) · पार्थेति (uncertain) · पादयोः (Nom. P. °यति) · पतिता (fallen) · तदा (then) · सुभद्रा (Subhadrā) · तु (but / indeed) · कलिर्जाता (kalir—symbolical expression for the number 1 + jātā—a daughter) · वृष्णीनां (of the Vṛṣṇis) · निधनाय (ni—down- + dha—aspirate of the preceding letter + na—not + ya—who / which) · च (and)
+**Word-by-word:** एवं (indecl. — thus) · मा (indecl. — do not) · वद (imper. 2 sg. of √वद् — speak) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · इति (indecl. — she cried) · पादयोः (loc. du. m. of पाद — at his feet) · पतिता (pp. nom. sg. f. of √पत् — falling) · तदा (indecl. — then) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · तु (indecl. — indeed) · कलिः (nom. sg. m. of कलि — the seed of strife) · जाता (pp. nom. sg. f. of √जन् — has become) · वृष्णीनां (gen. pl. m. of वृष्णि — for the Vṛṣṇis) · निधनाय (dat. sg. n. of निधन — for the destruction) · च (indecl. — and)
 
 **Imagery, sound & craft:** The picture hangs on speak and cried, set down in “Subhadrā has become the seed of”.
 
@@ -335,7 +335,7 @@ The range opens at 1.245.1 with Kṛṣṇa — when all the Vṛṣṇis had re
 
 **What happens:** At 1.245.20, the citizens moves — “Saying such words, O lord, the” — and the turn falls on words citizens.
 
-**Word-by-word:** एवं (thus) · ब्रुवन्तः (bruvant—saying + aḥ—not-) · पौरास्ते (uncertain) · ह्यपवादरताः (uncertain) · प्रभो (O lord) · मम (my) · शोकं (grief) · वर्धयन्ति (they increase) · तस्मान्नाशं (uncertain) · न (not) · चिन्तये (cin—in comp. for चित् + taye—g. वृषा दि) · परिवादभयान्मुक्ता (parivāda—blame + bhayān—fear + muktā—a pearl) · त्वत्रसादाद्भवाम्यहम् (uncertain)
+**Word-by-word:** एवं (indecl. — such) · ब्रुवन्तः (pres. part. nom. pl. m. of √ब्रू — saying) · पौराः (nom. pl. m. of पौर — citizens) · ते (nom. pl. m. of तद् — those) · हि (indecl. — only) · अपवादरताः (nom. pl. m. of अपवादरत — slander-loving) · प्रभो (voc. sg. m. of प्रभु — O lord) · मम (gen. sg. of अस्मद् — my) · शोकं (acc. sg. m. of शोक — grief) · वर्धयन्ति (pres. 3 pl. of √वृध् (caus.) — will increase) · तस्मात् (indecl. (abl. of तद्) — therefore) · नाशं (acc. sg. m. of नाश — their ruin) · न (indecl. — not) · चिन्तये (pres. 1 sg. middle of √चिन्त् — I can bear the thought) · परिवादभयात् (printed परिवादभयान्, read परिवादभयात्; abl. sg. n. of परिवादभय — from the dread of reproach) · मुक्ता (pp. nom. sg. f. of √मुच् — freed) · त्वत्प्रसादात् (printed त्वत्रसादाद्, read त्वत्प्रसादाद्; abl. sg. m. of त्वत्प्रसाद — by your grace) · भवामि (pres. 1 sg. of √भू — let me be) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** Sound and surface meet in words and citizens: “Saying such words, O lord, the”.
 

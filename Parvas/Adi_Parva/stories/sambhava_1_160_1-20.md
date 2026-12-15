@@ -22,7 +22,7 @@ The murderer's clock and the victim's clock read the same smile — and both str
 
 **What happens:** The trigger armed: seeing them sumanasaḥ (cheerful-minded), pari-saṃvatsara-uṣitān (dwelling a full year), saṃlakṣya (judging) them viśvastān iva (as if trusting) — Purocanaḥ harṣam cakre (rejoiced): the performance of 1.159.18–19 has succeeded perfectly — on its target.
 
-**Word-by-word:** तांस्तु दृष्ट्या सुमनसः ("seeing them — cheerful-minded,") · परिसंवत्सरोषितान् ("dwelling a full year,") · विश्वस्तानिव संलक्ष्य ("judging them as if trusting,") · हर्षं चक्रे पुरोचनः ("Purocana rejoiced")
+**Word-by-word:** तान् (acc. pl. m. of तद् — them) · तु (indecl. — but) · दृष्ट्वा (gerund of √दृश् — seeing) · सुमनसः (acc. pl. m. of सुमनस् — cheerful-minded) · परिसंवत्सरोषितान् (pp. acc. pl. m. of परिसंवत्सरोषित — dwelling a full year) · विश्वस्तान् (pp. acc. pl. m. of विश्वस्त — trusting) · इव (indecl. — as if) · संलक्ष्य (gerund of √लक्ष् — judging them as if) · हर्षम् (acc. sg. m. of हर्ष — delight) · चक्रे (perfect ātmane 3 sg. of √कृ — rejoiced) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana)
 
 > स तु संचिन्तयामास प्रहष्टेनान्तरात्मना। प्राप्तकालमिदं मन्ये पाण्डवानां विनाशने ॥ २ ॥
 
@@ -30,7 +30,7 @@ The murderer's clock and the victim's clock read the same smile — and both str
 
 **What happens:** The murderer's syllogism: prahṛṣṭena antarātmanā (with a delighted inner self) he reflects — prāptakālam idam manye ("I deem this the arrived time") pāṇḍavānāṃ vināśane (for the Pāṇḍavas' destruction): the mask read as truth, the trap scheduled.
 
-**Word-by-word:** स तु संचिन्तयामास ("he reflected — and,") · प्रहृष्टेनान्तरात्मना ("with a delighted inner self,") · प्राप्तकालमिदं मन्ये ("'I deem this the arrived time,") · पाण्डवानां विनाशने ("for the destruction of the Pāṇḍavas'")
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तु (indecl. — but) · संचिन्तयामास (perfect 3 sg. caus. of √चिन्त् — he reflected) · प्रहृष्टेन (pp. instr. sg. m. of प्रहृष्ट — with a delighted) · अन्तरात्मना (instr. sg. m. of अन्तरात्मन् — inner self) · प्राप्तकालम् (acc. sg. n. of प्राप्तकाल — the arrived time) · इदम् (acc. sg. n. of इदम् — this) · मन्ये (pres. ātmane 1 sg. of √मन् — I deem) · पाण्डवानाम् (gen. pl. m. of पाण्डव — for the destruction of the Pāṇḍavas) · विनाशने (loc. sg. n. of विनाशन — for destruction)
 
 > तमस्यान्तर्गतं भावं विज्ञाय कुरुपुङ्गवः। चिन्तयामास मतिमान्धर्मपुत्रो युधिष्ठिरः ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The murderer's clock and the victim's clock read the same smile — and both str
 
 **What happens:** The counter-read: tam asya antargatam bhāvam (that intent hidden within him) vijñāya (discerning) — the kuru-puṅgavaḥ (best of Kurus), dharma-putraḥ (son of Dharma), cintayāmāsa (deliberated): the same smile decoded a second time, by the one it was performed for.
 
-**Word-by-word:** तमस्यान्तर्गतं भावम् ("that intent hidden within him,") · विज्ञाय कुरुपुङ्गवः ("discerning — best of Kurus,") · चिन्तयामास मतिमान् ("the wise one deliberated,") · धर्मपुत्रो युधिष्ठिरः ("the son of Dharma — Yudhiṣṭhira")
+**Word-by-word:** तमस्य (gen. sg. m. of तद् — within him) · अन्तर्गतम् (pp. acc. sg. m. of अन्तर्गत — hidden) · भावम् (acc. sg. m. of भाव — that intent) · विज्ञाय (gerund of √ज्ञा — discerning) · कुरुपुङ्गवः (nom. sg. m. of कुरुपुङ्गव — best of Kurus) · चिन्तयामास (perfect 3 sg. caus. of √चिन्त् — deliberated) · मतिमान् (nom. sg. m. of मतिमत् — the wise one) · धर्मपुत्रः (nom. sg. m. of धर्मपुत्र — the son of Dharma) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira)
 
 **Imagery, sound & craft:** three verses, one scene, two windows into the same smile: Purocana reads viśvastān iva ("as if trusting") and rejoices; Yudhiṣṭhira reads antargatam bhāvam ("the intent hidden within") and deliberates; the craft's symmetry — cintayāmāsa answering saṃcintayāmāsa — makes the scene a duel of readings, and the year's whole performance (1.159.18–20) the prize both men believe they have won.
 
@@ -56,7 +56,7 @@ The decode-king becomes the attack's author: the plan includes the enemy's death
 
 **What happens:** The council of five: seeing Purocana tathā hṛṣṭe (thus exultant), the kaunteyaḥ (son of Kuntī), dharma-vit (knower of Dharma), addresses Bhīmasena, Arjunau ca ubhau (and Arjuna — both), yamau (the twins): the family's inner cabinet convened at the plot's zero-hour.
 
-**Word-by-word:** पुरोचने तथा हृष्टे ("Purocana thus exultant — seeing,") · कौन्तेयोऽथ युधिष्ठिरः ("then the son of Kuntī — Yudhiṣṭhira,") · भीमसेनार्जुनौ चोभौ ("Bhīmasena and Arjuna — both,") · यमौ प्रोवाच धर्मवित् ("the twins — he addressed — knower of Dharma")
+**Word-by-word:** पुरोचने (loc. sg. m. of पुरोचन — Purocana) · तथा (indecl. — thus) · हृष्टे (pp. loc. sg. m. of √हृष् — exultant) · कौन्तेयः (nom. sg. m. of कौन्तेय — the son of Kuntī) · अथ (indecl. — then) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · भीमसेनार्जुनौ (nom. du. m. of भीमसेनार्जुन — Bhīmasena and Arjuna) · च (indecl. — and) · उभौ (nom. du. m. of उभ — both) · यमौ (acc. du. m. of यम — the twins) · प्रोवाच (perfect 3 sg. of √वच् — he addressed) · धर्मवित् (nom. sg. m. of धर्मवित् — knower of Dharma)
 
 > अस्मानयं सुविश्वस्तान्वेत्ति पापः पुरोचनः। वञ्चितोऽयं नृशंसात्मा कालं मन्ये पलायने ॥ ५ ॥
 
@@ -64,7 +64,7 @@ The decode-king becomes the attack's author: the plan includes the enemy's death
 
 **What happens:** The verdict: "he knows us as su-viśvastān (wholly trusting)" — vañcitaḥ (outwitted) is this nṛśaṃsātmā (cruel-souled one) — "kālam manye palāyane (I deem the time for flight)": the year of theatre declared successful, the exit ordered.
 
-**Word-by-word:** अस्मानयं सुविश्वस्तान् ("us — this one [knows as] wholly trusting,") · वेत्ति पापः पुरोचनः ("— the wicked Purocana,") · वञ्चितोऽयं नृशंसात्मा ("outwitted is this cruel-souled one,") · कालं मन्ये पलायने ("I deem the time for flight")
+**Word-by-word:** अस्मान् (acc. pl. of अस्मद् — us) · अयम् (nom. sg. m. of इदम् — this one) · सुविश्वस्तान् (pp. acc. pl. m. of सुविश्वस्त — wholly trusting) · वेत्ति (pres. 2 sg. of √विद् — knows as) · पापः (nom. sg. m. of पाप — the wicked) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana) · वञ्चितः (pp. nom. sg. m. of √वञ्च् — outwitted) · अयम् (nom. sg. m. of इदम् — this) · नृशंसात्मा (nom. sg. m. of नृशंसात्मन् — cruel-souled one) · कालम् (acc. sg. m. of काल — the time) · मन्ये (pres. ātmane 1 sg. of √मन् — I deem) · पलायने (loc. sg. n. of पलायन — for flight)
 
 > आयुधागारमादीप्य दग्ध्वा चैव पुरोचनम्। षट्राणिनो निधायेह द्रवामोऽनभिलक्षिताः ॥ ६ ॥
 
@@ -72,7 +72,7 @@ The decode-king becomes the attack's author: the plan includes the enemy's death
 
 **What happens:** The plan, in one breath: āyudhāgāram ādīpya (the armory set afire), dagdhvā (burning) Purocanam — ṣaṭ prāṇinaḥ (six living beings) nidhāya (leaving behind) — dravāmaḥ (let us flee) anabhilakṣitāḥ (unperceived): the counter-plot includes the jailer's death and a body-count that will make the murder believable.
 
-**Word-by-word:** आयुधागारमादीप्य ("the armory having set afire,") · दग्ध्वा चैव पुरोचनम् ("and having burned Purocana,") · षट्प्राणिनो निधायेह ("six living beings leaving behind here,") · द्रवामोऽनभिलक्षिताः ("let us flee — unperceived")
+**Word-by-word:** आयुधागारम् (acc. sg. n. of आयुधागार — the armory) · आदीप्य (gerund of √दीप् — having set afire) · दग्ध्वा (gerund of √दह् — having burned) · च (indecl. — and) · एव (indecl. — ) · पुरोचनम् (acc. sg. m. of पुरोचन — Purocana) · षट् (nom. pl. n. of षष् — six) · प्राणिनः (acc. pl. m. of प्राणिन् — living beings) · निधाय (gerund of √धा — leaving behind) · इह (indecl. — here) · द्रवामः (pres. 1 pl. of √द्रु — let us flee) · अनभिलक्षिताः (pp. nom. pl. m. of अनभिलक्षित — unperceived)
 
 **Imagery, sound & craft:** the order is a mirror of the enemy's: fire, target, schedule — Kaṇika's manual (1.153) recited by its intended victims, down to the arithmetic of ṣaṭ prāṇinaḥ, "six living beings," the plan's coldest noun; the craft gives the deed no debate — the block that agonized over flight for nine files now issues it in three verses.
 
@@ -90,7 +90,7 @@ The escape's cover-story is dharma itself: a mother's charity-feast fills the ho
 
 **What happens:** The cover-feast: dāna-apadeśena (under the pretext of charity), Kuntī cakre (arranges) a brāhmaṇa-bhojanam (feeding of Brahmins) niśi (at night) — and ājagmuḥ (there came) yoṣitaḥ (women): the house fills, on the murder-eve, with the town's own families.
 
-**Word-by-word:** अथ दानापदेशेन ("then — under the pretext of charity,") · कुन्ती ब्राह्मणभोजनम् ("Kuntī — a feeding of Brahmins —") · चक्रे निशि महाराज ("made at night — O great king,") · आजग्मुस्तत्र योषितः ("women came there")
+**Word-by-word:** अथ (indecl. — then) · दानापदेशेन (instr. sg. m. of दानापदेश — under the pretext of charity) · कुन्ती (nom. sg. f. of कुन्ती — Kuntī) · ब्राह्मणभोजनम् (acc. sg. n. of ब्राह्मणभोजन — a feeding of Brahmins) · चक्रे (perfect ātmane 3 sg. of √कृ — made) · निशि (loc. sg. f. of निश् — at night) · महाराज (voc. sg. m. of महाराज — O great king) · आजग्मुः (aorist 3 pl. of √गम् — came) · तत्र (indecl. — there) · योषितः (nom. pl. f. of योषित् — women)
 
 > ता विहत्य यथाकामं भुक्त्वा पीत्वा च भारत। जग्मुर्निशि गृहानेव समनुज्ञाप्य माधवीम् ॥ ८ ॥
 
@@ -98,7 +98,7 @@ The escape's cover-story is dharma itself: a mother's charity-feast fills the ho
 
 **What happens:** The feast completes: vihṛtya (enjoying) yathā-kāmam (at will), bhuktvā pītvā (eating, drinking) — they jagmuḥ (went) home niśi (at night), samanujñāpya (taking leave of) Mādhavīm: the guests leave satisfied — and the house, at last, is a stage with its audience dismissed.
 
-**Word-by-word:** ता विहृत्य यथाकामम् ("they — enjoying at will,") · भुक्त्वा पीत्वा च भारत ("having eaten and drunk — O Bhārata,") · जग्मुर्निशि गृहानेव ("at night they went home,") · समनुज्ञाप्य माधवीम् ("taking leave of Mādhavī")
+**Word-by-word:** ताः (nom. pl. f. of तद् — they) · विहृत्य (gerund of √हृ — enjoying at will) · यथाकामम् (acc. sg. n. of यथाकाम — at will) · भुक्त्वा (gerund of √भुज् — having eaten) · पीत्वा (gerund of √पा — and drunk) · च (indecl. — and) · भारत (voc. sg. m. of भरत — O Bhārata) · जग्मुः (perfect 3 pl. of √गम् — went) · निशि (loc. sg. f. of निश् — at night) · गृहान् (acc. pl. m. of गृह — home) · एव (indecl. — ) · समनुज्ञाप्य (gerund of √ज्ञा — taking leave of) · माधवीम् (acc. sg. f. of माधवी — Mādhavī)
 
 **Imagery, sound & craft:** the two verses are the plot's quietest cruelty and its perfect crime-scene management: a dāna (charity) that is really a curtain-drop — guests drawn in to testify to the family's happiness, then released; the craft makes dharma's own liturgy (the Brahmin-feast) the murder-night's instrument, as hospitality armed the trap in 1.158, so charity empties it for the burning.
 
@@ -116,7 +116,7 @@ The enemy's own spy becomes the escape's raw material — six lives, delivered b
 
 **What happens:** The spy introduced: Purocana-praṇihitā (employed by Purocana), the niṣādī (Niṣāda woman), duṣṭa-hṛdayā (wicked-hearted), nityam antaracāriṇī (ever moving within — inside spy), serving Pṛthām (Pṛthā — Kuntī) sadā (always): the plot's eye inside the house, trusted by its target.
 
-**Word-by-word:** पुरोचनप्रणिहिता ("employed by Purocana,") · पृथां या सेवते सदा ("who attends upon Pṛthā always,") · निषादी दुष्टहृदया ("the Niṣāda woman — wicked-hearted,") · नित्यमन्तरचारिणी ("ever an inside-moveer")
+**Word-by-word:** पुरोचनप्रणिहिता (pp. nom. sg. f. of पुरोचनप्रणिहित — employed by Purocana) · पृथाम् (acc. sg. f. of पृथा — upon Pṛthā) · या (nom. sg. f. of यद् — who) · सेवते (pres. ātmane 3 sg. of √सेव् — attends upon) · सदा (indecl. — always) · निषादी (nom. sg. f. of निषादी — the Niṣāda woman) · दुष्टहृदया (nom. sg. f. of दुष्टहृदया — wicked-hearted) · नित्यम् (indecl. — ever an inside-moveer) · अन्तरचारिणी (nom. sg. f. of अन्तरचारिणी — an inside-moveer)
 
 > निषादी पञ्चपुत्रा सा तस्मिन्भोज्ये यद्दच्छया। पुराभ्यासकृतस्नेहा सखी कुन्त्याः सुतैः सह ॥ १० ॥
 
@@ -124,7 +124,7 @@ The enemy's own spy becomes the escape's raw material — six lives, delivered b
 
 **What happens:** The convergence: the pañca-putrā (five-sonned) woman comes to the bhojye (feast) yadṛcchayā (by chance) — purā abhyāsa-kṛta-snehā (her friendship cultivated of old), sakhī (friend) of Kuntī's, sutaiḥ saha (with her sons): the spy's cover of intimacy brings her, and her children, to the fatal night.
 
-**Word-by-word:** निषादी पञ्चपुत्रा सा ("the Niṣāda woman — five-sonned,") · तस्मिन्भोज्ये यदृच्छया ("to that feast — by chance,") · पुराभ्यासकृतस्नेहा ("her friendship long cultivated,") · सखी कुन्त्याः सुतैः सह ("Kuntī's friend — with her sons")
+**Word-by-word:** निषादी (nom. sg. f. of निषादी — the Niṣāda woman) · पञ्चपुत्रा (nom. sg. f. of पञ्चपुत्रा — five-sonned) · सा (nom. sg. f. of तद् — she) · तस्मिन् (loc. sg. n. of तद् — to that) · भोज्ये (loc. sg. n. of भोज्य — feast) · यदृच्छया (instr. sg. f. of यदृच्छा — by chance) · पुराभ्यासकृतस्नेहा (nom. sg. f. of पुराभ्यासकृतस्नेहा — her friendship long cultivated) · सखी (nom. sg. f. of सखि — friend) · कुन्त्याः (gen. sg. f. of कुन्ती — Kuntī's) · सुतैः (instr. pl. m. of सुत — with her sons) · सह (indecl. — with)
 
 > आनीय मधुमूलानि फलानि विविधानि च। अन्नार्थिनी समभ्यागात्सपुत्रा कालचोदिता। सुपापा पञ्चपुत्रा च सा पृथायाः सखी मता ॥ ११ ॥
 
@@ -132,7 +132,7 @@ The enemy's own spy becomes the escape's raw material — six lives, delivered b
 
 **What happens:** Fate's grammar: bringing madhu-mūlāni (honey and roots), phalāni vivadhāni (various fruits), annārthinī (desiring food) — samabyāgāt (she arrived) saputrā (with her sons) kāla-coditā (impelled by Fate): the epic names the agent of the deaths that will be read as hers.
 
-**Word-by-word:** आनीय मधुमूलानि ("bringing honey and roots,") · फलानि विविधानि च ("and various fruits,") · अन्नार्थिनी समभ्यागात् ("desiring food she arrived,") · सपुत्रा कालचोदिता ("with her sons — impelled by Fate") · सुपापा पञ्चपुत्रा च ("very sinful — five-sonned — and,") · सा पृथायाः सखी मता ("she — reckoned Pṛthā's friend")
+**Word-by-word:** आनीय (gerund of √नी — bringing) · मधुमूलानि (acc. pl. n. of मधुमूल — honey and roots) · फलानि (acc. pl. n. of फल — and various fruits) · विविधानि (acc. pl. n. of विविध — various) · च (indecl. — and) · अन्नार्थिनी (nom. sg. f. of अन्नार्थिनी — desiring food) · समभ्यागात् (imperfect 3 sg. of √गम् — she arrived) · सपुत्रा (nom. sg. f. of सपुत्रा — with her sons) · कालचोदिता (pp. nom. sg. f. of कालचोदिता — impelled by Fate) · सुपापा (nom. sg. f. of सुपापा — very sinful) · पञ्चपुत्रा (nom. sg. f. of पञ्चपुत्रा — five-sonned) · च (indecl. — and) · सा (nom. sg. f. of तद् — she) · पृथायाः (gen. sg. f. of पृथा — Pṛthā's) · सखी (nom. sg. f. of सखि — friend) · मता (pp. nom. sg. f. of √मन् — reckoned)
 
 > सा पीत्वा मदिरां मत्ता सपुत्रा मदविद्वला। सह सर्वैः सुतै राजंस्तस्मिन्नेव निवेशने ॥ १२ ॥
 
@@ -140,7 +140,7 @@ The enemy's own spy becomes the escape's raw material — six lives, delivered b
 
 **What happens:** The six settle: having drunk madirām (liquor), mattā (intoxicated), mada-vidhvalā (overcome with drink) saputrā (with her sons) — she lies down saha sarvaiḥ sutaiḥ (with all her children) tasminn eva niveśane (in that very dwelling): the corpse-count assembles itself at the murder-house's tables.
 
-**Word-by-word:** सा पीत्वा मदिरां मत्ता ("she — having drunk liquor — intoxicated,") · सपुत्रा मदविद्वला ("with her sons — overcome with drink,") · सह सर्वैः सुतैराजन् ("with all her sons — O king,") · तस्मिन्नेव निवेशने ("in that very dwelling [she lay]")
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · पीत्वा (gerund of √पा — having drunk) · मदिराम् (acc. sg. f. of मदिरा — liquor) · मत्ता (pp. nom. sg. f. of √मद् — intoxicated) · सपुत्रा (nom. sg. f. of सपुत्रा — with her sons) · मदविद्वला (nom. sg. f. of मदविद्वला — overcome with drink) · सह (indecl. — with) · सर्वैः (instr. pl. m. of सर्व — with all) · सुतैः (instr. pl. m. of सुत — her sons) · राजन् (voc. sg. m. of राजन् — O king) · तस्मिन् (loc. sg. n. of तद् — in that) · एव (indecl. — very) · निवेशने (loc. sg. n. of निवेशन — dwelling)
 
 **Imagery, sound & craft:** four verses build the pyre's victims out of the plot's own architecture: the spy's intimacy (sakhī, friend), her hunger (annārthinī), her gifts (honey, roots, fruit), her drink — each detail doubling as the mechanism of her family's selection; the craft's single devastating word is kāla-coditā ("impelled by Fate"), which converts the cold arithmetic of 1.160.6 into destiny's grammar and lets the epic disown, without falsifying, what its heroes have planned.
 
@@ -158,7 +158,7 @@ The executioner's threefold duty: confirm the sleepers, ignite the sleeper, purg
 
 **What happens:** The conditions: she suṣvāpa (slept) vigata-jñānā (consciousness-gone), mṛta-kalpā (as if dead) — and atha (then): pravāte tumule (a fierce gale blowing), niśi (at night), supte jane (the people asleep): weather, darkness, and the city's unconsciousness — every accomplice of arson aligned.
 
-**Word-by-word:** सुष्वाप विगतज्ञाना ("she slept — consciousness gone,") · मृतकल्पा नराधिप ("as if dead — O lord of men,") · अथ प्रवाते तुमुले ("then — the gale fierce,") · निशि सुप्ते जने तदा ("at night — the people asleep — then")
+**Word-by-word:** सुष्वाप (perfect 3 sg. of √स्वप् — she slept) · विगतज्ञाना (nom. sg. f. of विगतज्ञाना — consciousness gone) · मृतकल्पा (nom. sg. f. of मृतकल्पा — as if dead) · नराधिप (voc. sg. m. of नराधिप — O lord of men) · अथ (indecl. — then) · प्रवाते (loc. sg. m. of प्रवात — the gale fierce) · तुमुले (loc. sg. m. of तुमुल — fierce) · निशि (loc. sg. f. of निश् — at night) · सुप्ते (pp. loc. sg. m. of √स्वप् — asleep) · जने (loc. sg. m. of जन — the people) · तदा (indecl. — then)
 
 > तदुपादीपयद्ीमः शेते यत्र पुरोचनः। ततो जतुगृहद्धारं दीपयामास पाण्डवः ॥ १४ ॥
 
@@ -166,7 +166,7 @@ The executioner's threefold duty: confirm the sleepers, ignite the sleeper, purg
 
 **What happens:** The ignition: Bhīmaḥ upādīpayat (set fire) — śete yatra Purocanaḥ (where Purocana lay sleeping) — tataḥ (then) the jatu-gṛha-dvāram (lac-house doorway) dīpayāmāsa (he ignited): the jailer's bed and the house's mouth, fired in sequence.
 
-**Word-by-word:** तदुपादीपयद्भीमः ("him Bhīma set afire — the place,") · शेते यत्र पुरोचनः ("where lay Purocana,") · ततो जतुगृहद्वारम् ("then the lac-house doorway,") · दीपयामास पाण्डवः ("he ignited — the son of Pāṇḍu")
+**Word-by-word:** तत् (acc. sg. n. of तद् — that place) · उपादीपयत् (imperfect caus. 3 sg. of √दीप् — set afire) · भीमः (nom. sg. m. of भीम — Bhīma) · शेते (pres. ātmane 3 sg. of √शी — where lay) · यत्र (indecl. — where) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana) · ततः (indecl. — then) · जतुगृहद्वारम् (acc. sg. n. of जतुगृहद्वार — the lac-house doorway) · दीपयामास (perfect caus. 3 sg. of √दीप् — he ignited) · पाण्डवः (nom. sg. m. of पाण्डव — the son of Pāṇḍu)
 
 > समन्ततो ददौ पश्चादग्निं तत्र निवेशने। पूर्वमेव गृहं शोध्य भीमसेनो महामतिः ॥ १५ ॥
 
@@ -174,7 +174,7 @@ The executioner's threefold duty: confirm the sleepers, ignite the sleeper, purg
 
 **What happens:** The purge-clause: fire set samantataḥ (on every side) paścāt (afterward) — pūrvam eva (first indeed) the gṛham (house) śodhya (purged, checked-and-cleared) — by Bhīmasenaḥ mahāmatiḥ (the great-minded): the deed's author confirms no unintended life remains before the flames close.
 
-**Word-by-word:** समन्ततो ददौ पश्चात् ("on every side he set — afterward,") · अग्निं तत्र निवेशने ("fire — there — in the dwelling,") · पूर्वमेव गृहं शोध्य ("first indeed — the house purged,") · भीमसेनो महामतिः ("Bhīmasena — the great-minded")
+**Word-by-word:** समन्ततः (indecl. — on every side) · ददौ (aorist 3 sg. of √दा — he set) · पश्चात् (indecl. — afterward) · अग्निम् (acc. sg. m. of अग्नि — fire) · तत्र (indecl. — there) · निवेशने (loc. sg. n. of निवेशन — in the dwelling) · पूर्वम् (indecl. — first indeed) · एव (indecl. — indeed) · गृहम् (acc. sg. n. of गृह — the house) · शोध्य (gerund of √शुध् caus. — purged) · भीमसेनः (nom. sg. m. of भीमसेन — Bhīmasena) · महामतिः (nom. sg. m. of महामति — the great-minded)
 
 **Imagery, sound & craft:** the sequence is executioner-perfect: gale (draft), sleeper (target), doorway (seal), perimeter (envelopment), and between the last two the block's most quietly horrifying participle — śodhya, "having purged" — the arsonist doing the housekeeping of his own murder; the craft grants Bhīma no fury here, only procedure: mahāmatiḥ, "great-minded," the adjectives of intelligence attached to an act of killing.
 
@@ -192,7 +192,7 @@ The riddle's last clause pays: the burrow-dwellers go under, the fire roars over
 
 **What happens:** The descent: Kuntīm sahitām (Kuntī together) with the Pāṇḍavaiḥ (Pāṇḍavas) prāveśayat (he caused to enter) tad-bilam (that burrow); dattvā agnim (having set fire) sahasā (swiftly) — Bhīmaḥ (the wise one) the gṛhe tat-paritaḥ (house — around it): the family goes below as the fire goes around.
 
-**Word-by-word:** पाण्डवैः सहितां कुन्तीम् ("Kuntī — with the Pāṇḍavas —") · प्रावेशयत्तद्बिलम् ("he caused to enter that burrow,") · दत्वाग्निं सहसा भीमो ("having set fire swiftly — Bhīma,") · गृहे तत्परितः सुधीः ("the house — around it — the wise one")
+**Word-by-word:** पाण्डवैः (instr. pl. m. of पाण्डव — with the Pāṇḍavas) · सहिताम् (pp. acc. sg. f. of सहित — accompanied) · कुन्तीम् (acc. sg. f. of कुन्ती — Kuntī) · प्रावेशयत् (imperfect caus. 3 sg. of √विश् — he caused to enter) · तत् (indecl. — that) · बिलम् (acc. sg. n. of बिल — burrow) · दत्त्वा (gerund of √दा — having set) · अग्निम् (acc. sg. m. of अग्नि — fire) · सहसा (indecl. — swiftly) · भीमः (nom. sg. m. of भीम — Bhīma) · गृहे (loc. sg. n. of गृह — the house) · तत् (acc. sg. n. of तद् — around it) · परितः (indecl. — around) · सुधीः (nom. sg. m. of सुधी — the wise one)
 
 > गृहस्थं द्रविणं गृह्य निर्जगाम बिलेन सः। ज्ञात्वा तु तद्गहं सर्वमादीप्तं पाण्डुनन्दनाः ॥ १७ ॥
 
@@ -200,7 +200,7 @@ The riddle's last clause pays: the burrow-dwellers go under, the fire roars over
 
 **What happens:** The exit with inheritance: gṛha-stham draviṇam (the house-kept wealth) gṛhya (taking) — nirjagāma (he went out) bilena (through the burrow); jñātvā (knowing) the tad-gṛham (that house) sarvam ādīptam (all ablaze) — the pāṇḍu-nandanāḥ (sons of Pāṇḍu): they leave carrying the enemy's provision for their funeral.
 
-**Word-by-word:** गृहस्थं द्रविणं गृह्य ("the house-kept wealth — taking,") · निर्जगाम बिलेन सः ("he went out — through the burrow,") · ज्ञात्वा तु तद्गृहं सर्वम् ("knowing — that house — all,") · आदीप्तं पाण्डुनन्दनाः ("ablaze — the sons of Pāṇḍu")
+**Word-by-word:** गृहस्थम् (acc. sg. n. of गृहस्थ — the house-kept) · द्रविणम् (acc. sg. n. of द्रविण — wealth) · गृह्य (gerund of √ग्रह् — taking) · निर्जगाम (aorist 3 sg. of √गम् — he went out) · बिलेन (instr. sg. n. of बिल — through the burrow) · सः (nom. sg. m. of तद् — he) · ज्ञात्वा (gerund of √ज्ञा — knowing) · तु (indecl. — as) · तत् (acc. sg. n. of तद् — that) · गृहम् (acc. sg. n. of गृह — house) · सर्वम् (acc. sg. n. of सर्व — all) · आदीप्तम् (pp. acc. sg. n. of √दीप् — ablaze) · पाण्डुनन्दनाः (nom. pl. m. of पाण्डुनन्दन — the sons of Pāṇḍu)
 
 > सुरङ्गां विविशुस्तूर्ण मात्रा सार्धमरिन्दमाः। ततः प्रतापः सुमहाञ्छब्दश्चैव विभावसोः ॥ १८ ॥
 
@@ -208,7 +208,7 @@ The riddle's last clause pays: the burrow-dwellers go under, the fire roars over
 
 **What happens:** The crossing: the suraṅgām (underground passage) viviśuḥ (they entered) tūrṇam (swiftly) mātrā sārdham (with the mother) — arindamāḥ (subduers of foes); tataḥ (then): pratāpaḥ sumahān (a mighty heat) and śabdaḥ (a roar) of the vibhāvasoḥ (fire): the murder's festival, audible from beneath.
 
-**Word-by-word:** सुरङ्गां विविशुस्तूर्णम् ("the underground passage they entered — swiftly,") · मात्रा सार्धमरिन्दमाः ("with the mother — subduers of foes,") · ततः प्रतापः सुमहान् ("then the heat — mighty,") · शब्दश्चैव विभावसोः ("and the roar — of the fire")
+**Word-by-word:** सुरङ्गाम् (acc. sg. f. of सुरङ्गा — the underground passage) · विविशुः (perfect 3 pl. of √विश् — they entered) · तूर्णम् (indecl. — swiftly) · मात्रा (instr. sg. f. of मातृ — with the mother) · सार्धम् (indecl. — together) · अरिन्दमाः (nom. pl. m. of अरिन्दम — subduers of foes) · ततः (indecl. — then) · प्रतापः (nom. sg. m. of प्रताप — the heat) · सुमहान् (nom. sg. m. of सुमहत् — mighty) · शब्दः (nom. sg. m. of शब्द — the roar) · च (indecl. — and) · एव (indecl. — ) · विभावसोः (gen. sg. m. of विभावसु — of the fire)
 
 **Imagery, sound & craft:** the escape is scored vertically: the fire's pratāpa (heat) and śabda (roar) above, the family moving in the dark below, the wealth on their backs; the craft's irony is spatial — the house Duryodhana built to be their tomb becomes their exit's ceiling, and Vidura's burrow-dwellers (1.157.22) pass beneath the very hutāśana that "does not burn them."
 
@@ -226,7 +226,7 @@ The loving town arrives first at the truth — and instantly, publicly, indicts 
 
 **What happens:** The awakening: prādurāsīt (there arose) — bubudhe (it awoke) — saḥ jana-brajaḥ (that throng of townsfolk); tad avekṣya (beholding) the gṛham dīptam (house blazing), āhuḥ (they cried out) — the paurāḥ (citizens) kṛśa-ānanāḥ (anguished-faced, lean-faced): the city's love arrives as grief at the wrong funeral.
 
-**Word-by-word:** प्रादुरासीत्तदा तेन ("there appeared — then — by it,") · बुबुधे स जनब्रजः ("awakened — that throng of townsfolk,") · तदवेक्ष्य गृहं दीप्तम् ("beholding — that house — blazing,") · आहुः पौराः कृशाननाः ("cried out — the citizens — anguished-faced")
+**Word-by-word:** प्रादुरासीत् (aorist 3 sg. of √आस् — there appeared) · तदा (indecl. — then) · तेन (instr. sg. m. of तद् — by it) · बुबुधे (perfect ātmane 3 sg. of √बुध् — awakened) · सः (nom. sg. m. of तद् — that) · जनव्रजः (printed जनब्रजः, read जनव्रजः; nom. sg. m. of जनव्रज — throng of townsfolk) · तत् (acc. sg. n. of तद् — beholding) · अवेक्ष्य (gerund of √ईक्ष् — beholding) · गृहम् (acc. sg. n. of गृह — that house) · दीप्तम् (pp. acc. sg. n. of √दीप् — blazing) · आहुः (perfect 3 pl. of √आह् — cried out) · पौराः (nom. pl. m. of पौर — the citizens) · कृशाननाः (printed कृशाननाः, read कृशाननाः; nom. pl. m. of कृशानन — anguished-faced)
 
 > दुर्योधनप्रयुक्तेन पापेनाकृतबुद्धिना। गृहमात्मविनाशाय कारितं दाहितं च तत् ॥ २० ॥
 
@@ -234,7 +234,7 @@ The loving town arrives first at the truth — and instantly, publicly, indicts 
 
 **What happens:** The verdict: "by the pāpena (wicked) akṛta-buddhinā (uncultured-minded) Duryodhana-prayuktena (instigated by Duryodhana) — gṛham (the house) ātma-vināśāya (for his own destruction) kāritam (was caused to be built) dāhitam ca (and burned)": the crowd reads the arson as backfire in one breath — Duryodhana named, the plot decoded, the boomerang pronounced.
 
-**Word-by-word:** दुर्योधनप्रयुक्तेन ("by him instigated by Duryodhana,") · पापेनाकृतबुद्धिना ("by the wicked — uncultured-minded,") · गृहमात्मविनाशाय ("the house — for his own destruction,") · कारितं दाहितं च तत् ("was caused to be built — and burned")
+**Word-by-word:** दुर्योधनप्रयुक्तेन (instr. sg. m. of दुर्योधनप्रयुक्त — by him instigated by Duryodhana) · पापेन (instr. sg. m. of पाप — by the wicked) · अकृतबुद्धिना (instr. sg. m. of अकृतबुद्धि — uncultured-minded) · गृहम् (nom. sg. n. of गृह — the house) · आत्मविनाशाय (dat. sg. m. of आत्मविनाश — for his own destruction) · कारितम् (pp. nom. sg. n. of √कृ — was caused to be built) · दाहितम् (pp. nom. sg. n. of √दह् — and burned) · च (indecl. — and) · तत् (nom. sg. n. of तद् — that)
 
 **Imagery, sound & craft:** the city's first sentence about the fire is a complete forensic analysis: instigator (Duryodhana), agent (the wicked officer), motive (ātma-vināśāya — his own destruction), verdict (built, and burned, as backfire); the craft's genius is that the citizens solve in one wail the mystery the epic spent nine adhyāyas assembling — they are wrong about the bodies, right about everything else, and their kṛśa-ānanāḥ (anguished faces) will become the false funerals of 1.162.
 

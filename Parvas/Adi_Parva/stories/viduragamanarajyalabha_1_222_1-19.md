@@ -18,7 +18,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** Bhīṣma moves the scene past general talk and into the court’s recognition of royal birth.
 
-**Word-by-word:** **भीष्म** — Bhīṣma · **उवाच** — said; spoke · **न** — not/no · **विग्रहो** — freed from ‘the Seizer’ Rāhu (secure stem under the printed inflection) · **मे** — of/to me; my · **पाण्डुपुत्रैः** — a son of Pāṇḍu , any one of the Pāṇḍava princes (secure stem under the printed inflection) · **कथंचन** — in any way; by no means · **यथैव** — just as; exactly as
+**Word-by-word:** भीष्म (nom. sg. m. — Bhīṣma) · उवाच (perf. 3 sg. of √वच् — said) · न (indecl. — not) · रोचते (pres. 3 sg. of √रुच् — pleases) · विग्रहः (nom. sg. m. — war) · मे (gen. sg. of अस्मद् — me) · पाण्डुपुत्रैः (instr. pl. m. — with the sons of Pāṇḍu) · कथंचन (indecl. — in any way) · यथा (indecl. — as) · एव (indecl. — indeed; printed यथैव) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · मे (gen. sg. of अस्मद् — to me) · तथा (indecl. — so) · पाण्डुः (nom. sg. m. — Pāṇḍu) · असंशयम् (indecl. — without doubt; printed पाण्डुरसंशयम्)
 
 **Imagery, sound & craft:** faces reading conduct gives the image motion; the listening assembly fixes its scale.
 
@@ -34,7 +34,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** Kuntī/Pṛthā confronts the detail that governs the court’s recognition of royal birth.
 
-**Word-by-word:** **गान्धार्याश्च** — गन्ध्° कच्छा दि and सिन्ध्व्-आदि (secure stem under the printed inflection) · **यथा** — as; just as · **कुन्तीसुता** — a son of Kuntī (secure stem under the printed inflection) · **मम** — of me; my · **च** — and · **ते** — they; those · **धृतराष्ट्र** — Dhṛtarाष्ट्र · **तथा** — thus; in that way
+**Word-by-word:** गान्धार्याः (gen. sg. f. — of Gāndhārī) · च (indecl. — and; printed गान्धार्याश्च) · यथा (indecl. — as) · पुत्राः (nom. pl. m. — sons) · तथा (indecl. — so) · कुन्तीसुताः (nom. pl. m. — the sons of Kuntī) · मम (gen. sg. of अस्मद् — mine) · यथा (indecl. — as) · च (indecl. — and) · मम (gen. sg. of अस्मद् — by me) · ते (nom. pl. m. of तद् — they) · रक्ष्याः (nom. pl. m. — to be protected) · धृतराष्ट्र (voc. sg. m. — O Dhṛtarāṣṭra) · तथा (indecl. — so) · तव (gen. sg. of युष्मद् — by you)
 
 **Imagery, sound & craft:** “Just as Gāndhārī’s sons are mine” asks the reader to see faces reading conduct before parsing the listening assembly.
 
@@ -50,7 +50,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** Duryodhana becomes the instrument through which the court’s recognition of royal birth advances.
 
-**Word-by-word:** **यथा** — as; just as · **च** — and · **मम** — of me; my · **तथा** — thus; in that way · **ते** — they; those
+**Word-by-word:** यथा (indecl. — as) · च (indecl. — and) · मम (gen. sg. of अस्मद् — by me) · राज्ञः (gen. sg. m. of राजन् — by the king) · च (indecl. — and) · तथा (indecl. — so) · दुर्योधनस्य (gen. sg. m. — by Duryodhana) · ते (gen. sg. of युष्मद् — your) · तथा (indecl. — so) · कुरूणाम् (gen. pl. m. — of the Kurus) · सर्वेषाम् (gen. pl. m. — all) · अन्येषाम् (gen. pl. m. — of others) · अपि (indecl. — also) · पार्थिव (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** The verse works by contrast, setting faces reading conduct beside the listening assembly.
 
@@ -66,7 +66,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The narrator lets the peace-party carry the case for peace and rightful sharing into its next posture.
 
-**Word-by-word:** **एवं** — thus; so · **गते** — gone; in the state of · **विग्रहं** — freed from ‘the Seizer’ Rāhu (secure stem under the printed inflection) · **तैर्न** — = तेर्° (secure stem under the printed inflection) · **सन्धाय** — in for सत् (secure stem under the printed inflection) · **राज्यं** — kingdom; royal power
+**Word-by-word:** एवम् (indecl. — thus) · गते (loc. sg. n. pp. of √गम् — when it stands) · विग्रहम् (acc. sg. m. — war) · तैः (instr. pl. m. of तद् — with them) · न (indecl. — not) · रोचे (pres. 1 sg. mid. of √रुच् — I approve) · सन्धाय (gerund of सम्-√धा — making peace) · वीरैः (instr. pl. m. — with heroes) · दीयताम् (imper. pass. 3 sg. of √दा — let be given) · अर्धभूमिः (nom. sg. f. — half the land: अर्ध + भूमि) · तेषाम् (gen. pl. m. of तद् — of them) · अपि (indecl. — also) · इदम् (nom. sg. n. of इदम् — this) · प्रपितामहानाम् (gen. pl. m. — of the great-grandfathers) · राज्यम् (nom. sg. n. — kingdom) · पितुः (gen. sg. m. of पितृ — of their father) · च (indecl. — and) · एव (indecl. — too) · कुरूत्तमानाम् (gen. pl. m. — of the foremost Kurus: कुरु + उत्तम)
 
 **Imagery, sound & craft:** royal feast marks rank and presence; the listening assembly marks atmosphere.
 
@@ -82,7 +82,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** Instead of leaving the court’s recognition of royal birth abstract, the verse gives it to Duryodhana.
 
-**Word-by-word:** **दुर्योधन** — Duryodhana · **यथा** — as; just as · **राज्यं** — kingdom; royal power · **मम** — of me; my · **तेऽपि** — they; those (after sandhi split) · **पश्यन्ति** — mf n. seeing, beholding, rightly understanding (inflected form) · **पाण्डवाः** — Pāṇḍavas
+**Word-by-word:** दुर्योधन (voc. sg. m. — O Duryodhana) · यथा (indecl. — as) · राज्यम् (acc. sg. n. — kingdom) · त्वम् (nom. sg. of युष्मद् — you) · इदम् (acc. sg. n. of इदम् — this) · तात (voc. sg. m. — O child) · पश्यसि (pres. 2 sg. of √दृश् — regard) · मम (gen. sg. of अस्मद् — my) · पैतृकम् (acc. sg. n. — paternal) · इति (indecl. — thus) · एवम् (indecl. — so) · ते (nom. pl. m. of तद् — those) · अपि (indecl. — too) · पश्यन्ति (pres. 3 pl. of √दृश् — regard) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** The central image is faces reading conduct; the listening assembly frames it for the court.
 
@@ -98,7 +98,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The narrative ties the peace-party’s movement to the case for peace and rightful sharing.
 
-**Word-by-word:** **यदि** — if · **राज्यं** — kingdom; royal power · **न** — not/no · **ते** — they; those · **एव** — indeed; just · **भारतस्यापि** — O Bhārata (secure stem under the printed inflection) · **कस्यचित्** — to beam, shine, : चनीकसीति , चनीकस्यते (secure stem under the printed inflection)
+**Word-by-word:** यदि (indecl. — if) · राज्यम् (acc. sg. n. — kingdom) · न (indecl. — not) · ते (nom. pl. m. of तद् — they) · प्राप्ताः (nom. pl. m. pp. of प्र-√आप् — obtained) · पाण्डवेयाः (nom. pl. m. — the Pāṇḍavas) · यशस्विनः (nom. pl. m. — illustrious) · कुतः (indecl. — how) · एव (indecl. — indeed) · तव (gen. sg. of युष्मद् — to you) · अपि (indecl. — also) · इदम् (nom. sg. n. of इदम् — this) · भारतस्य (gen. sg. m. — of a Bharata) · अपि (indecl. — or) · कस्यचित् (gen. sg. m. of कश्चित् — of anyone)
 
 **Imagery, sound & craft:** an offered half-share and the listening assembly make the abstraction of the speech physically present.
 
@@ -114,7 +114,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** A specific decision or event appears in Vyāsa’s authoritative instruction; the authoritative seer embodies it.
 
-**Word-by-word:** **च** — and · **राज्यं** — kingdom; royal power · **त्वं** — you · **तेऽपि** — they; those (after sandhi split) · **मे** — of/to me; my · **मतिः** — mind; opinion; resolve
+**Word-by-word:** अधमेण (instr. sg. m. — unfairly) · च (indecl. — and) · राज्यम् (acc. sg. n. — kingdom) · त्वम् (nom. sg. of युष्मद् — you) · प्राप्तवान् (perf. part. nom. sg. m. of प्र-√आप् — acquired) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas: भरत + ऋषभ) · ते (nom. pl. m. of तद् — they) · अपि (indecl. — too) · राज्यम् (acc. sg. n. — kingdom) · अनुप्राप्ताः (nom. pl. m. pp. of अनु-प्र-√आप् — attained) · पूर्वम् (indecl. — earlier) · एव (indecl. — indeed; printed पूर्वमेवेति) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. — judgment)
 
 **Imagery, sound & craft:** a bull’s strength is the emblem; the listening assembly is the setting.
 
@@ -130,7 +130,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** the peace-party occupies the foreground while the case for peace and rightful sharing supplies the pressure.
 
-**Word-by-word:** **एतद्द्धि** — for this indeed (OCR-corrupt sandhi) · **पुरुषव्याघ्र** — tiger among men · **हितं** — benefit; welfare; dear · **च** — and
+**Word-by-word:** मधुरेण (instr. sg. n. — with sweetness) · एव (indecl. — alone; printed मधुरेणैव) · राज्यस्य (gen. sg. n. — of the kingdom) · तेषाम् (gen. pl. m. of तद् — to them) · अर्धम् (nom. sg. n. — half; printed अर्ध) · प्रदीयताम् (imper. pass. 3 sg. of प्र-√दा — let be given) · एतत् (nom. sg. n. of एतद् — this; printed एतद्द्धि) · हि (indecl. — for) · पुरुषव्याघ्र (voc. sg. m. — O tiger among men: पुरुष + व्याघ्र) · हितम् (nom. sg. n. — beneficial) · सर्वजनस्य (gen. sg. m. — for all people: सर्व + जन) · च (indecl. — and)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting an offered half-share imply the listening assembly.
 
@@ -146,7 +146,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The action points through Drupada’s court to the practical fact of the court’s recognition of royal birth.
 
-**Word-by-word:** **अतोऽन्यथा** — otherwise than this · **न** — not/no · **हितं** — benefit; welfare; dear · **नो** — to/for us; not · **भविष्यति** — will be; will become · **संशयः** — doubt; uncertainty
+**Word-by-word:** अतः (indecl. — hence) · अन्यथा (indecl. — otherwise; printed अतोऽन्यथा) · चेत् (indecl. — if) · क्रियते (pres. pass. 3 sg. of √कृ — is done) · न (indecl. — not) · हितम् (nom. sg. n. — for good) · नः (gen. pl. of अस्मद् — of us) · भविष्यति (fut. 3 sg. of √भू — will be) · तव (gen. sg. of युष्मद् — to you) · अपि (indecl. — also) · अकीर्तिः (nom. sg. f. — infamy) · सकला (nom. sg. f. — utter) · भविष्यति (fut. 3 sg. of √भू — will befall) · न (indecl. — not) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** The picture is compact: faces reading conduct, then the listening assembly.
 
@@ -162,7 +162,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The range narrows to the Pāṇḍavas’ military and allied strength; Vidura’s inventory of allies supplies the action.
 
-**Word-by-word:** **परमं** — supreme; highest · **जीवितं** — life; living · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** कीर्तिरक्षणम् (acc. sg. n. — protection of fame: कीर्ति + रक्षण) · आतिष्ठ (imper. 2 sg. of आ-√स्था — take your stand on) · कीर्तिः (nom. sg. f. — fame; printed कीर्ति्हि) · हि (indecl. — for) · परमम् (nom. sg. n. — supreme) · बलम् (nom. sg. n. — strength) · नष्टकीर्तेः (gen. sg. m. — of one whose fame is destroyed: नष्ट + कीर्ति) · मनुष्यस्य (gen. sg. m. — of a man) · जीवितम् (nom. sg. n. pp. of √जीव् — life) · हि (indecl. — for) · अफलम् (nom. sg. n. — fruitless; printed अफळं) · स्मृतम् (nom. sg. n. pp. of √स्मृ — declared)
 
 **Imagery, sound & craft:** The verse’s craft is compression: allied ranks ready for the next move and the listening assembly do the narrative work.
 
@@ -178,7 +178,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The verse keeps the court’s recognition of royal birth close to Drupada’s court’s present situation.
 
-**Word-by-word:** **न** — not/no · **प्रणश्यति** — णशति , to reach, attain (secure stem under the printed inflection) · **गान्धारे** — in Gāndhāra
+**Word-by-word:** यावत् (indecl. — as long as) · कीर्तिः (nom. sg. f. — fame) · मनुष्यस्य (gen. sg. m. — of a man) · न (indecl. — not) · प्रणश्यति (pres. 3 sg. of प्र-√नश् — perishes) · कौरव (voc. sg. m. — O Kaurava) · तावत् (indecl. — so long) · जीवति (pres. 3 sg. of √जीव् — lives) · गान्धारे (voc. sg. m. of गान्धारि — O son of Gāndhārī) · नष्टकीर्तिः (nom. sg. m. — whose fame is destroyed: नष्ट + कीर्ति) · तु (indecl. — but) · नश्यति (pres. 3 sg. of √नश् — perishes)
 
 **Imagery, sound & craft:** faces reading conduct carries the verse’s pressure, while the listening assembly keeps it public.
 
@@ -194,7 +194,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** the disguised winner intervenes where the act of naming the disguised hero matters most.
 
-**Word-by-word:** **तमिमं** — = °मी (secure stem under the printed inflection) · **समुपातिष्ठ** — a metre containing 76 syllables (secure stem under the printed inflection) · **धर्मं** — dharma; right duty · **अनुरूपं** — corresponding; fitting · **कुरु** — Kuru; do!
+**Word-by-word:** तम् (acc. sg. m. of तद् — that) · इमम् (acc. sg. m. of इदम् — this) · समुपातिष्ठ (imper. 2 sg. of सम्-उप-आ-√स्था — follow) · धर्मम् (acc. sg. m. — dharma) · कुरुकुलोचितम् (acc. sg. m. — befitting the Kuru lineage: कुरु + कुल + उचित) · अनुरूपम् (acc. sg. m. — worthy) · महाबाहो (voc. sg. m. of महाबाहु — O mighty-armed one) · पूर्वेषाम् (gen. pl. m. — of ancestors) · आत्मनः (gen. sg. m. of आत्मन् — your own) · कुरु (imper. 2 sg. of √कृ — act)
 
 **Imagery, sound & craft:** The diction makes a name replacing a disguise tactile and the listening assembly audible.
 
@@ -210,7 +210,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** Kuntī/Pṛthā is placed inside the court’s recognition of royal birth: “By good fortune the Pārthas survive.”
 
-**Word-by-word:** **दिष्ट्या** — by good fortune; happily · **भ्रियन्ते** — in for भ्रू (secure stem under the printed inflection) · **पार्था** — Pārthas; sons of Pṛthā · **हि** — for; indeed · **जीवति** — √ जीव् (secure stem under the printed inflection) · **सा** — she; that woman · **पृथा** — Pṛthā/Kuntī · **पुरोचनः** — Purocana
+**Word-by-word:** दिष्ट्या (instr. sg. f. — by good fortune) · भ्रियन्ते (pres. pass. 3 pl. of √भृ — survive) · पार्थाः (nom. pl. m. — the Pārthas) · हि (indecl. — indeed) · दिष्ट्या (instr. sg. f. — by good fortune) · जीवति (pres. 3 sg. of √जीव् — lives) · सा (nom. sg. f. of तद् — she) · पृथा (nom. sg. f. — Pṛthā) · दिष्ट्या (instr. sg. f. — by good fortune) · पुरोचनः (nom. sg. m. — Purocana) · पापः (nom. sg. m. — wicked) · न (indecl. — not) · सकामः (nom. sg. m. — with his wish unfulfilled: स + काम) · अत्ययम् (acc. sg. m. — destruction) · गतः (nom. sg. m. pp. of √गम् — gone)
 
 **Imagery, sound & craft:** faces reading conduct and the listening assembly give the verse its visible grain; “By good fortune the Pārthas survive” places them in relation.
 
@@ -226,7 +226,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The action becomes legible through Drupada’s court and the court’s recognition of royal birth.
 
-**Word-by-word:** **कुन्तिभोजसुतासुताः** — of a Yādava prince; etc (secure stem under the printed inflection) · **गान्धारे** — in Gāndhāra · **न** — not/no · **शक्रोम्यभिवीक्षितुम्** — Śakra; Indra (secure stem under the printed inflection)
+**Word-by-word:** यदा (indecl. — when) · आप्रभृति (indecl. — ever since; printed यदाप्रभृति) · दग्धाः (nom. pl. m. pp. of √दह् — burned) · ते (nom. pl. m. of तद् — those) · कुन्तिभोजसुतासुताः (nom. pl. m. — the sons of Kuntibhoja's daughter: कुन्तिभोज + सुता + सुत) · तदा (indecl. — then) · आप्रभृति (indecl. — onward; printed तदाप्रभृति) · गान्धारे (voc. sg. m. of गान्धारि — O son of Gāndhārī) · न (indecl. — not) · शक्नोमि (pres. 1 sg. of √शक् — I am able) · अभिवीक्षितुम् (infinitive of अभि-वि-√ईक्ष् — to look upon)
 
 **Imagery, sound & craft:** The image-field is carried by faces reading conduct; the listening assembly surrounds it with atmosphere.
 
@@ -242,7 +242,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The range’s larger problem reaches Kuntī/Pṛthā as the report that the Pāṇḍavas are alive.
 
-**Word-by-word:** **लोके** — in the world; among people · **कुन्तीं** — Kuntी · **न** — not/no · **चापि** — and also · **तथा** — thus; in that way · **यथा** — as; just as · **त्वां** — you (accusative) · **पुरुषव्याघ्र** — tiger among men
+**Word-by-word:** लोके (loc. sg. m. — in the world) · प्राणभूताम् (acc. sg. f. — living being; printed प्राणभूतां) · किंचित् (acc. sg. n. of किंचित् — any) · श्रुत्वा (gerund of √श्रु — having heard; printed किंचिच्छुत्वा) · कुन्तीम् (acc. sg. f. — Kuntī) · तथागताम् (acc. sg. f. — reduced to such a state: तथा + गत) · न (indecl. — not) · च (indecl. — and) · अपि (indecl. — also) · दोषेण (instr. sg. m. — with blame) · तथा (indecl. — so much) · लोकः (nom. sg. m. — the world) · मन्येत् (opt. 3 sg. of √मन् — would impute) · पुरोचनम् (acc. sg. m. — Purocana) · यथा (indecl. — as) · त्वाम् (acc. sg. of युष्मद् — you) · पुरुषव्याघ्र (voc. sg. m. — O tiger among men) · लोकः (nom. sg. m. — the world) · दोषेण (instr. sg. m. — with blame) · गच्छति (pres. 3 sg. of √गम् — regards)
 
 **Imagery, sound & craft:** The image moves from royal feast outward to the listening assembly.
 
@@ -258,7 +258,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The verse follows Drupada’s court into the court’s recognition of royal birth, letting “Therefore, their being alive is the destroyer of” mark the shift.
 
-**Word-by-word:** **जीवितं** — life; living · **तेषां** — of them · **तव** — of you; your · **महाराज** — O great king · **पाण्डवानां** — of the Pāṇḍavas · **च** — and
+**Word-by-word:** तत् (indecl. — therefore) · इदम् (nom. sg. n. of इदम् — this) · जीवितम् (nom. sg. n. pp. of √जीव् — being alive) · तेषाम् (gen. pl. m. of तद् — of them) · तव (gen. sg. of युष्मद् — your) · किल्बिषनाशनम् (nom. sg. n. — destroyer of sin: किल्बिष + नाशन) · संमन्तव्यम् (nom. sg. n. — to be welcomed) · महाराज (voc. sg. m. of महाराजन् — O great king) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · च (indecl. — and) · दर्शनम् (nom. sg. n. — sight)
 
 **Imagery, sound & craft:** The verse lets royal feast absorb the action and the listening assembly witness it.
 
@@ -274,7 +274,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The scene asks what Drupada’s court will do with the court’s recognition of royal birth; “Nor indeed, while those heroes live” begins the answer.
 
-**Word-by-word:** **न** — not/no · **चापि** — and also · **तेषां** — of them · **वीराणां** — a Śruti (secure stem under the printed inflection) · **कुरुनन्दन** — O delight of the Kurus · **वज्ञभृता** — or 10. वाजयति , to prepare the way, to trim or feather an arrow , . Another √ वज् or उज् , ‘to be hard or strong’, ma… (secure stem under the printed inflection) · **स्वयं** — oneself; of one’s own accord
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · अपि (indecl. — also) · तेषाम् (gen. pl. m. of तद् — of them) · वीराणाम् (gen. pl. m. — heroes) · जीवताम् (gen. pl. m. pres. part. of √जीव् — while living) · कुरुनन्दन (voc. sg. m. — O delight of the Kurus: कुरु + नन्दन) · पित्र्यः (nom. sg. m. — paternal) · अंशः (nom. sg. m. — share) · शक्यः (nom. sg. m. — able) · आदातुम् (infinitive of आ-√दा — to be taken) · अपि (indecl. — even) · वज्रभृता (instr. sg. m. — by the thunderbolt-wielder: वज्र + भृत्; printed वज्ञभृता) · स्वयम् (indecl. — himself)
 
 **Imagery, sound & craft:** faces reading conduct defines the episode’s scale; the listening assembly keeps it grounded.
 
@@ -290,7 +290,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The frame tightens around the court’s recognition of royal birth as Drupada’s court acts.
 
-**Word-by-word:** **ते** — they; those · **सर्वेऽवस्थिता** — all (after sandhi split) · **सर्वे** — all · **विशेषतः** — especially; particularly
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. — all) · अवस्थिताः (nom. pl. m. pp. of अव-√स्था — stand firm) · धर्मे (loc. sg. m. — in righteousness; printed धरमें) · सर्वे (nom. pl. m. — all) · च (indecl. — and) · एव (indecl. — indeed) · एकचेतसः (nom. pl. m. — of one mind: एक + चेतस्) · अधर्मेण (instr. sg. m. — unrighteously) · निरस्ताः (nom. pl. m. pp. of निर्-√अस् — driven out) · च (indecl. — and) · तुल्ये (loc. sg. n. — in an equal) · राज्ये (loc. sg. n. — kingdom) · विशेषतः (indecl. — especially)
 
 **Imagery, sound & craft:** The line’s visual force comes from faces reading conduct against the listening assembly.
 
@@ -306,7 +306,7 @@ Bhīṣma says war with Pāṇḍu’s sons does not please him: Pāṇḍu is l
 
 **What happens:** The episode’s pressure arrives at Drupada’s court through the court’s recognition of royal birth.
 
-**Word-by-word:** **यदि** — if · **कार्यं** — task; duty; thing to be done · **प्रियं** — प्रियाल See under √ 1. प्री below (secure stem under the printed inflection) · **च** — and · **मे** — of/to me; my · **कर्तव्यं** — to be done; duty
+**Word-by-word:** यदि (indecl. — if) · धर्मः (nom. sg. m. — righteousness) · त्वया (instr. sg. of युष्मद् — by you) · कार्यः (nom. sg. m. — to be practiced) · यदि (indecl. — if) · कार्यम् (nom. sg. n. — to be done) · प्रियम् (nom. sg. n. — dear) · च (indecl. — and) · मे (gen. sg. of अस्मद् — to me) · क्षेमम् (nom. sg. n. — welfare) · च (indecl. — and) · यदि (indecl. — if) · कर्तव्यम् (nom. sg. n. — to be secured) · तेषाम् (gen. pl. m. of तद् — to them) · अर्धम् (nom. sg. n. — half; printed अर्ध) · प्रदीयताम् (imper. pass. 3 sg. of प्र-√दा — let be given)
 
 **Imagery, sound & craft:** “If righteousness is to be practiced by you” turns faces reading conduct into the verse’s hinge; the listening assembly gives the eye a resting place.
 

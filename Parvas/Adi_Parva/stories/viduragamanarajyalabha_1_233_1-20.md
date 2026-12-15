@@ -31,7 +31,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on sway might: “Having thus established their compact, the”.
 
-**Word-by-word:** एवं (thus) · ते (they / your) · समयं (time / agreement) · कृत्वा (having done / made) · न्यवसंस्त्र (uncertain) · पाण्डवाः (the Pāṇḍavas) · वशे (under control) · शस्तप्रतापेन (śast—reciting + apratāpe—want of brilliancy + na—not) · कुर्वन्तोऽन्यान्महीक्षितः (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · ते (nom. pl. m. of तद् — those) · समयम् (acc. sg. m. — compact) · कृत्वा (gerund of √कृ — having established) · न्यवसन् (imperf. 3 pl. of नि-√वस् — dwelt) · तत्र (indecl. — there; printed न्यवसंस्त्र) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · वशे (loc. sg. m. — under their sway) · शस्त्रप्रतापेन (instr. sg. m. — by the might of their arms: शस्त्र + प्रताप; printed शस्तप्रतापेन) · कुर्वन्तः (nom. pl. m. pres. part. of √कृ — bringing) · अन्यान् (acc. pl. m. — other) · महीक्षितः (acc. pl. m. — kings: मही + क्षित्)
 
 **Imagery, sound & craft:** The picture hangs on sway and might, set down in “Having thus established their compact, the”.
 
@@ -47,7 +47,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** 1.233.2 has Draupadī became lions men: “Kṛṣṇā became devoted and obedient to”.
 
-**Word-by-word:** तेषां (of them) · मनुजसिंहानां (manuja—‘ Manu -born’ + siṃhānāṃ—a partic. grass or plant) · पञ्चानाममितौजसाम् (pañcā—five + na—not + mami—my + tauj—the two / they + as—not- + ām—toward-) · बभूव (was / became) · कृष्णा (Kṛṣṇā) · सर्वेषां (of all) · पार्थानां (Pārtha (Arjuna)) · वशवर्तिनी (subject to his will)
+**Word-by-word:** तेषाम् (gen. pl. m. of तद् — of those) · मनुजसिंहानाम् (gen. pl. m. — lions among men: मनुज + सिंह) · पञ्चानाम् (gen. pl. m. of पञ्चन् — of the five) · अमितौजसाम् (gen. pl. m. of अमितौजस् — of boundless energy: अमित + ओजस्) · बभूव (perf. 3 sg. of √भू — became) · कृष्णा (nom. sg. f. — Kṛṣṇā) · सर्वेषाम् (gen. pl. m. of सर्व — of all) · पार्थानाम् (gen. pl. m. — of the Pārthas) · वशवर्तिनी (nom. sg. f. — obedient: वश + वर्तिनी)
 
 **Imagery, sound & craft:** Sound and surface meet in lions and men: “Kṛṣṇā became devoted and obedient to”.
 
@@ -63,7 +63,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** The verse opens with They in play — “They rejoiced exceedingly in her, and” — before attention shifts to elephants.
 
-**Word-by-word:** ते (they / your) · तया (by her) · तैश्च (uncertain) · सा (she / that) · वीरैः (hero) · पतिभिः (patib—lord / husband + hiḥ—for / indeed) · सह (with) · पञ्चभिः (pañcab—five + hiḥ—for / indeed) · बभूव (was / became) · परमप्रीता (exceedingly pleased) · नागैरिव (uncertain) · सरस्वती (saras—‘anything flowing or fluid’ + vatī—an affix)
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · तया (instr. sg. f. of तद् — with her) · तैः (instr. pl. m. of तद् — with them) · च (indecl. — and) · सा (nom. sg. f. of तद् — she) · वीरैः (instr. pl. m. — heroic) · पतिभिः (instr. pl. m. — husbands) · सह (indecl. — together) · पञ्चभिः (instr. pl. m. — five) · बभूव (perf. 3 sg. of √भू — rejoiced) · परमप्रीता (nom. sg. f. — exceedingly delighted: परम + प्रीता) · नागैः (instr. pl. m. — elephants) · इव (indecl. — like) · सरस्वती (nom. sg. f. — Sarasvatī)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — elephants in “They rejoiced exceedingly in her, and”.
 
@@ -79,7 +79,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** What moves at 1.233.4 is Vaiśampāyana with dharma joy in hand: “While the high-souled Pāṇḍavas walked in”.
 
-**Word-by-word:** वर्तमानेषु (turning) · धमेण (dha—aspirate of the preceding letter + me—my / to me + ṇa—not) · पाण्डवेषु (Pāṇḍava) · महात्मसु (mah—[ cf. Gk. μέγ-ας + ātma—self + su—well-) · व्यवर्धन्कुरवः (uncertain) · सर्वे (all) · हीनदोषाः (hi—for / indeed + na—not + doṣāḥ—evening) · सुखान्विताः (attended with h°)
+**Word-by-word:** वर्तमानेषु (loc. pl. m. pres. part. of √वृत् — walking) · धर्मेण (instr. sg. m. — in dharma; printed धमेण) · पाण्डवेषु (loc. pl. m. — while the Pāṇḍavas) · महात्मसु (loc. pl. m. — high-souled) · व्यवर्धन् (imperf. 3 pl. of वि-√वृध् — prospered) · कुरवः (nom. pl. m. — Kurus) · सर्वे (nom. pl. m. — all) · हीनदोषाः (nom. pl. m. — free from fault: हीन + दोष) · सुखान्विताः (nom. pl. m. — filled with joy: सुख + अन्वित)
 
 **Imagery, sound & craft:** The concrete detail is dharma and joy: “While the high-souled Pāṇḍavas walked in”.
 
@@ -95,7 +95,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** “Then, after a long time had” — so 1.233.5 sets Vaiśampāyana and people cattle in motion.
 
-**Word-by-word:** अथ (now / then) · दीघेण (uncertain) · कालेन (in time) · ब्राह्मणस्य (Brahmin) · विशांपते (O lord of the people) · कस्यचित्तस्करा (uncertain) · जहुः (N. of a son of Puṣpavat) · केचिद्वा (ke—who? (pl.) + cid—in comp. for चित् + vā—or) · नृपसत्तम (O best of kings)
+**Word-by-word:** अथ (indecl. — then) · दीर्घेण (instr. sg. m. — long) · कालेन (instr. sg. m. — after time) · ब्राह्मणस्य (gen. sg. m. — of a brāhmaṇa) · विशाम् (gen. pl. f. of विश् — of the people) · पते (voc. sg. m. of पति — O lord; printed विशांपते) · कस्यचित् (gen. sg. m. of कश्चित् — of a certain) · तस्कराः (nom. pl. m. — thieves; printed कस्यचित्तस्करा) · जहुः (perf. 3 pl. of √हा — carried off) · केचित् (nom. pl. m. — certain) · वा (indecl. — or) · नृपसत्तम (voc. sg. m. — O best of kings: नृप + सत्तम)
 
 **Imagery, sound & craft:** What the eye lands on is people and cattle — “Then, after a long time had”.
 
@@ -111,7 +111,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** Here Vaiśampāyana was (wealth wrath): “As his wealth was being carried”.
 
-**Word-by-word:** हियमाणे (being abandoned) · धने (in wealth) · तस्मिन्त्राह्मणः (uncertain) · क्रोधमूर्च्छितः (uncertain) · आगम्य (having come) · खाण्डवप्रस्थमुदक्रोशत्स (uncertain) · पाण्डवान् (Pāṇḍava)
+**Word-by-word:** ह्रियमाणे (loc. sg. n. pres. part. pass. of √हृ — as wealth was being carried off; printed हियमाणे) · धने (loc. sg. n. — wealth) · तस्मिन् (loc. sg. n. of तद् — that) · ब्राह्मणः (nom. sg. m. — the brāhmaṇa; printed त्राह्मणः) · क्रोधमूर्च्छितः (nom. sg. m. — overcome with wrath: क्रोध + मूर्च्छित) · आगम्य (gerund of आ-√गम् — coming) · खाण्डवप्रस्थम् (acc. sg. n. — to Khāṇḍavaprastha) · उदक्रोशत् (imperf. 3 sg. of उद्-√क्रुश् — cried out; printed उदक्रोशत्स) · सः (nom. sg. m. of तद् — he) · पाण्डवान् (acc. pl. m. — against the Pāṇḍavas)
 
 **Imagery, sound & craft:** “As his wealth was being carried”: the visible furniture of the verse is wealth and wrath.
 
@@ -127,7 +127,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** 1.233.7 brings Vaiśampāyana forward on men realm — “My cattle-wealth is being carried off”.
 
-**Word-by-word:** हरियते (ha—indeed + riya—Nom. P. °यति + te—they / your) · गोधनं (possession of cows) · क्षु्रैनृशंसैरकृतात्मभिः (uncertain) · प्रसह्य (by force) · चास्मद्धिषयादभ्यधावत (uncertain) · पाण्डवाः (the Pāṇḍavas)
+**Word-by-word:** ह्रियते (pres. pass. 3 sg. of √हृ — is being carried off) · गोधनम् (nom. sg. n. — cattle-wealth: गो + धन) · क्षुद्रैः (instr. pl. m. — by base men; printed क्षु्रै) · नृशंसैः (instr. pl. m. — cruel) · अकृतात्मभिः (instr. pl. m. — undisciplined: अ + कृतात्मन्) · प्रसह्य (indecl. — by force) · च (indecl. — and; printed प्रसह्य चास्मद्धिषयादभ्यधावत) · अस्मद्विषयात् (abl. sg. m. — from our realm: अस्मद् + विषय; printed अस्मद्धिषयात्) · अभ्यधावत (imper. 2 pl. of अभि-√धाव् — rush out in pursuit) · पाण्डवाः (voc. pl. m. — O Pāṇḍavas)
 
 **Imagery, sound & craft:** The picture hangs on men and realm, set down in “My cattle-wealth is being carried off”.
 
@@ -143,7 +143,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** Vaiśampāyana moves sacrificial offering (1.233.8): “The sacrificial offering of a tranquil”, and then a lowly jackal tramples the empty den of a tiger!.
 
-**Word-by-word:** ब्राह्मणस्य (Brahmin) · प्रशान्तस्य (tranquillized) · हविर्वाङ्गैः (uncertain) · प्रलुप्यते (uncertain) · शार्दूलस्य (a lion) · गुहां (Hemionitis cordifolia) · शून्यां (a hollow reed) · नीचः (below) · क्रोष्टाभिमर्दति (uncertain)
+**Word-by-word:** ब्राह्मणस्य (gen. sg. m. — of a brāhmaṇa) · प्रशान्तस्य (gen. sg. m. pp. of प्र-√शम् — tranquil) · हविः (nom. sg. n. of हविस् — sacrificial offering) · वायसैः (instr. pl. m. — by crows; printed वाङ्गैः) · प्रलुप्यते (pres. pass. 3 sg. of प्र-√लुप् — is plundered) · शार्दूलस्य (gen. sg. m. — of a tiger) · गुहाम् (acc. sg. f. — den) · शून्याम् (acc. sg. f. — empty) · नीचः (nom. sg. m. — lowly) · क्रोष्टा (nom. sg. m. of क्रोष्टृ — jackal) · अभिमर्दति (pres. 3 sg. of अभि-√मर्द् — tramples; printed क्रोष्टाभिमर्दति)
 
 **Imagery, sound & craft:** Sound and surface meet in sacrificial and offering: “The sacrificial offering of a tranquil”.
 
@@ -159,7 +159,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** The move at 1.233.9 is Vaiśampāyana's — “A king who takes the sixth”.
 
-**Word-by-word:** अरक्षितारं (uncertain) · राजानं (king (acc.)) · बलिषद्भागहारिणम् (bal—only Intens. बल्बलीति + iṣad—seeking + bhāg—the shadow of a gnomon + ahāriṇ—g. ग्राह्य्-आदि q.v + am—not-) · तमाहुः (uncertain) · सर्वलोकस्य (the whole world) · समग्रं (sam—together- + agraṃ—in front) · पापचारिणम् (wrong-doing)
+**Word-by-word:** अरक्षितारम् (acc. sg. m. of अरक्षितृ — failing to protect) · राजानम् (acc. sg. m. of राजन् — king) · बलिषड्भागहारिणम् (acc. sg. m. — taking the sixth part as tribute: बलि + षड्भाग + हारिन्; printed बलिषद्भागहारिणम्) · तम् (acc. sg. m. of तद् — him) · आहुः (perf. 3 pl. of √अह् — call) · सर्वलोकस्य (gen. sg. m. — of the entire world: सर्व + लोक) · समग्रम् (acc. sg. m. — entire) · पापचारिणम् (acc. sg. m. — bearer of sin: पाप + चारिन्)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — world in “A king who takes the sixth”.
 
@@ -175,7 +175,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** At 1.233.10, Vaiśampāyana moves — “With a brāhmaṇa’s property stolen by” — and the turn falls on dharma wealth.
 
-**Word-by-word:** ब्राह्मणस्वे (the property of Br°) · हते (a violated woman) · चोरैर्धर्मा्थें (uncertain) · च (and) · विलोपिते (vi—apart- + lopi—breaking + te—they / your) · रोरूयमाणे (roru—a partic. part of the body + ya—who / which + māṇe—a species of plant) · च (and) · मयि (in me) · क्रियतां (uncertain) · हस्तधारणा (supporting)
+**Word-by-word:** ब्राह्मणस्वे (loc. sg. n. — a brāhmaṇa's property: ब्राह्मण + स्व) · हते (loc. sg. n. pp. of √हन् — stolen) · चोरैः (instr. pl. m. — by thieves) · धर्मार्थे (loc. sg. n. — dharma and wealth: धर्म + अर्थ; printed धर्मा्थें) · च (indecl. — and) · विलोपिते (loc. sg. n. pp. of वि-√लुप् — destroyed) · रोरूयमाणे (loc. sg. m. pres. part. mid. of √रु — weeping aloud) · च (indecl. — and) · मयि (loc. sg. of अस्मद् — before me) · क्रियताम् (imper. pass. 3 sg. of √कृ — let be done) · हस्तधारणा (nom. sg. f. — extending the hand: हस्त + धारणा)
 
 **Imagery, sound & craft:** The concrete detail is dharma and wealth: “With a brāhmaṇa’s property stolen by”.
 
@@ -191,7 +191,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** Vaiśampāyana declares son words outright: “Nearby, the Pāṇḍava Dhanañjaya, son of”.
 
-**Word-by-word:** रोरूयमाणस्याभ्याशे (uncertain) · भृशं (greatly) · विप्रस्य (sage / Brahmin) · पाण्डवः (Pāṇḍava) · तानि (those (n.)) · वाक्यानि (vāk—speech + yā—who / which (f.) + ni—down-) · शुश्राव (heard) · कुन्तीपुत्रो (son of Kuntī) · धनञ्जयः (Dhanañjaya (Arjuna))
+**Word-by-word:** रोरूयमाणस्य (gen. sg. m. pres. part. mid. of √रु — of him weeping loudly; printed रोरूयमाणस्याभ्याशे) · अभ्याशे (loc. sg. m. — nearby) · भृशम् (indecl. — bitterly) · विप्रस्य (gen. sg. m. — of the brāhmaṇa) · पाण्डवः (nom. sg. m. — the Pāṇḍava) · तानि (acc. pl. n. of तद् — those) · वाक्यानि (acc. pl. n. — words) · शुश्राव (perf. 3 sg. of √श्रु — heard) · कुन्तीपुत्रः (nom. sg. m. — son of Kuntī: कुन्ती + पुत्र) · धनञ्जयः (nom. sg. m. — Dhanañjaya)
 
 **Imagery, sound & craft:** What the eye lands on is son and words — “Nearby, the Pāṇḍava Dhanañjaya, son of”.
 
@@ -207,7 +207,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** 1.233.12 has Vaiśampāyana heard fear weapons: “The moment he heard them, the”.
 
-**Word-by-word:** श्रुत्वैव (having just heard) · च (and) · महाबाहुर्मा (mahā—great + bāhur—arm + mā—do not / may not) · भैरित्याह (uncertain) · तं (him / that) · द्विजम् (twice-born) · आयुधानि (weapons) · च (and) · यत्रासन्पाण्डवानां (yat—which / that + rāsan—uproar + pāṇḍa—w.r. for पाण्ड्य and पाण्डु + vānāṃ—a quail) · महात्मनां (of great souls)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard; printed श्रुत्वैव) · एव (indecl. — the moment) · च (indecl. — and) · महाबाहुः (nom. sg. m. — mighty-armed: महा + बाहु) · मा (indecl. — do not) · भैः (aor. 2 sg. of √भी — fear) · इति (indecl. — thus) · आह (perf. 3 sg. of √अह् — said) · तम् (acc. sg. m. of तद् — to him) · द्विजम् (acc. sg. m. — twice-born) · आयुधानि (nom. pl. n. — weapons) · च (indecl. — and) · यत्र (indecl. — where) · आसन् (imperf. 3 pl. of √आस् — were kept) · पाण्डवानाम् (gen. pl. m. — of the Pāṇḍavas) · महात्मनाम् (gen. pl. m. — high-souled)
 
 **Imagery, sound & craft:** “The moment he heard them, the”: the visible furniture of the verse is fear and weapons.
 
@@ -223,7 +223,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** The verse opens with Yudhiṣṭhira in play — “hence the Pāṇḍava was unable either” — before attention shifts to king unable.
 
-**Word-by-word:** कृष्णया (Kṛṣṇa) · सह (with) · तत्रास्ते (tatr—that + ās—toward- + te—they / your) · धर्मराजो (‘king of justice’) · युधिष्ठिरः (Yudhiṣṭhira) · संप्रवेशाय (entering into together) · चाशक्तो (ca—and + śakto—able) · गमनाय (for departure) · च (and) · पाण्डवः (Pāṇḍava)
+**Word-by-word:** कृष्णया (instr. sg. f. — with Kṛṣṇā) · सह (indecl. — together) · तत्र (indecl. — there) · आस्ते (pres. 3 sg. mid. of √आस् — sat) · धर्मराजः (nom. sg. m. — King Dharma: धर्म + राजन्) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · संप्रवेशाय (dat. sg. m. — to enter: सम् + प्रवेश) · च (indecl. — and) · अशक्तः (nom. sg. m. — unable) · गमनाय (dat. sg. n. — to depart) · च (indecl. — and) · पाण्डवः (nom. sg. m. — the Pāṇḍava)
 
 **Imagery, sound & craft:** The picture hangs on king and unable, set down in “hence the Pāṇḍava was unable either”.
 
@@ -239,7 +239,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** What moves at 1.233.14 is Kuntī with son sorrow in hand: “Goaded again and again by the”.
 
-**Word-by-word:** तस्य (of him / its) · चार्तस्य (uncertain) · तैर्वाक्यैश्चोद्यमानः (uncertain) · पुनःपुनः (N. of a river) · आक्रन्दे (crying) · तत्र (there) · कौन्तेयश्चिन्तयामास (kaunteyaś—Kaunteya + cin—in comp. for चित् + tayā—by her + mā—do not / may not + sa—he / that) · दुःखितः (pained)
+**Word-by-word:** तस्य (gen. sg. m. of तद् — of that) · आर्तस्य (gen. sg. m. — distressed) · तैः (instr. pl. n. of तद् — by those) · वाक्यैः (instr. pl. n. — by words) · चोद्यमानः (nom. sg. m. pres. part. pass. caus. of √चुद् — goaded) · पुनः (indecl. — again) · पुनः (indecl. — again) · आक्रन्दे (loc. sg. m. — in the courtyard) · तत्र (indecl. — there) · कौन्तेयः (nom. sg. m. — the son of Kuntī) · चिन्तयामास (perf. 3 sg. caus. of √चिन्त् — reflected) · दुःखितः (nom. sg. m. pp. of √दुःख् — in sorrow)
 
 **Imagery, sound & craft:** Sound and surface meet in son and sorrow: “Goaded again and again by the”.
 
@@ -255,7 +255,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** “While the wealth of this ascetic” — so 1.233.15 sets Vaiśampāyana and wealth duty in motion.
 
-**Word-by-word:** हियमाणे (being abandoned) · धने (in wealth) · तस्मिन्त्राह्मणस्य (uncertain) · तपस्विनः (tapas—austerity + vi—apart- + naḥ—our / us) · अश्रुप्रमार्जनं (wiping away tears) · तस्य (of him / its) · कर्तव्यमिति (kartav—separation + ya—who / which + miti—accurate knowledge) · निश्चयः (niś—for निस् + ca—and + yaḥ—who / which)
+**Word-by-word:** ह्रियमाणे (loc. sg. n. pres. part. pass. of √हृ — being carried off) · धने (loc. sg. n. — wealth) · तस्मिन् (loc. sg. n. of तद् — that) · ब्राह्मणस्य (gen. sg. m. — of the brāhmaṇa; printed त्राह्मणस्य) · तपस्विनः (gen. sg. m. — ascetic) · अश्रुप्रमार्जनम् (nom. sg. n. — wiping away the tears: अश्रु + प्रमार्जन) · तस्य (gen. sg. m. of तद् — his) · कर्तव्यम् (nom. sg. n. — duty) · इति (indecl. — thus) · निश्चयः (nom. sg. m. — settled resolve)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — wealth and duty in “While the wealth of this ascetic”.
 
@@ -271,7 +271,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** Here Vaiśampāyana moves (gate): “A grievous adharma born of neglect”.
 
-**Word-by-word:** उप्रेक्षणजोऽधर्मः (uncertain) · सुमहान्स्यान्महीपतेः (su—well- + mahān—great + syān—pron. base of 3rd person + mahīpa—‘earth-protector’ + teḥ—they / your) · यद्यस्य (uncertain) · रुदतो (rud—[ cf. Lat. rudere + ato—beyond-) · द्वारि ([ cf. 1. दुर्) · न (not) · करोम्यद्य (uncertain) · रक्षणम् (‘protector’)
+**Word-by-word:** उपेक्षणजः (nom. sg. m. — born of neglect: उपेक्षण + ज; printed उप्रेक्षणजः) · अधर्मः (nom. sg. m. — adharma; printed उप्रेक्षणजोऽधर्मः) · सुमहान् (nom. sg. m. — very great) · स्यात् (opt. 3 sg. of √अस् — would fall) · महीपतेः (gen. sg. m. — upon the king: मही + पति) · यदि (indecl. — if) · अस्य (gen. sg. m. of इदम् — of this man) · रुदतः (gen. sg. m. pres. part. of √रुद् — weeping) · द्वारि (loc. sg. n. — at the gate) · न (indecl. — not) · करोमि (pres. 1 sg. of √कृ — I make) · अद्य (indecl. — today; printed करोम्यद्य) · रक्षणम् (acc. sg. n. — protection)
 
 **Imagery, sound & craft:** The concrete detail is gate: “A grievous adharma born of neglect”.
 
@@ -287,7 +287,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** 1.233.17 brings Vaiśampāyana forward on power world — “Disbelief in our power to protect”.
 
-**Word-by-word:** अनास्तिक्यं (atheism) · च (and) · सर्वेषामस्माकमपि (uncertain) · रक्षणे (‘protector’) · प्रतितिष्ठेत (uncertain) · लोकेऽस्मिन्नधर्मश्चैव (in the world + as—not- + minna—become fat + dharmaś—dharma / duty + ca—and + iva—like) · नो (not / nor) · भवेत् (may be)
+**Word-by-word:** अनास्तिक्यम् (nom. sg. n. — disbelief; printed अनास्तिक्यं) · च (indecl. — and) · सर्वेषाम् (gen. pl. m. of सर्व — of all) · अस्माकम् (gen. pl. of अस्मद् — in us) · अपि (indecl. — also) · रक्षणे (loc. sg. n. — in protection) · प्रतितिष्ठेत (opt. 3 sg. of प्रति-√स्था — would take root) · लोके (loc. sg. m. — in the world) · अस्मिन् (loc. sg. m. of इदम् — this) · अधर्मः (nom. sg. m. — adharma) · च (indecl. — and) · एव (indecl. — surely; printed चैव) · नः (gen. pl. of अस्मद् — ours) · भवेत् (opt. 3 sg. of √भू — would be)
 
 **Imagery, sound & craft:** What the eye lands on is power and world — “Disbelief in our power to protect”.
 
@@ -303,7 +303,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** Vaiśampāyana moves enter king (1.233.18): “If I enter without taking the”.
 
-**Word-by-word:** अनापृच्ख्य (uncertain) · तु (but / indeed) · राजानं (king (acc.)) · गते (gone) · मयि (in me) · न (not) · संशयः (doubt) · अजातशत्रोर्नुपतर्मयि (uncertain) · चैवानृतं (ca—and + ivān—like + ṛtaṃ—right) · भवेत् (may be)
+**Word-by-word:** अनापृच्छ्य (gerund of आ-√प्रच्छ् — without taking leave) · तु (indecl. — but) · राजानम् (acc. sg. m. of राजन् — the king) · गते (loc. sg. n. pp. of √गम् — when gone) · मयि (loc. sg. of अस्मद् — I) · न (indecl. — no) · संशयः (nom. sg. m. — doubt) · अजातशत्रोः (gen. sg. m. — of Ajātaśatru: अ + जातशत्रु) · नृपतेः (gen. sg. m. of नृपति — king; printed नुपतर्मयि) · मयि (loc. sg. of अस्मद् — toward me) · च (indecl. — and) · एव (indecl. — surely; printed चैवानृतं) · अनृतम् (nom. sg. n. — untruth) · भवेत् (opt. 3 sg. of √भू — would be)
 
 **Imagery, sound & craft:** “If I enter without taking the”: the visible furniture of the verse is enter and king.
 
@@ -319,7 +319,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** The move at 1.233.19 is Vaiśampāyana's — “yet every other penalty is trivial”; what follows in the same breath is yet every other penalty is trivial compared to wronging the king through neglect.
 
-**Word-by-word:** अनुप्रवेशे (at the entry) · राज्ञस्तु (uncertain) · वनवासो (dwelling or residence in a forest) · भवेन्मम (uncertain) · सर्वमन्यत्परिहतं (sarva—all + man—in comp. for 1. मद् + yat—which / that + pari—around- + ha—indeed + taṃ—him / that) · धर्षणात्तु (offending + tu—but/indeed) · महीपतेः (mahīpa—‘earth-protector’ + teḥ—they / your)
+**Word-by-word:** अनुप्रवेशे (loc. sg. m. — upon intruding: अनु + प्रवेश) · राज्ञः (gen. sg. m. of राजन् — upon the king) · तु (indecl. — but) · वनवासः (nom. sg. m. — forest exile: वन + वास) · भवेत् (opt. 3 sg. of √भू — will be) · मम (gen. sg. of अस्मद् — my) · सर्वम् (nom. sg. n. — every) · अन्यत् (nom. sg. n. — other penalty; printed अन्यत्परिहतं) · परिहृतम् (nom. sg. n. pp. of परि-√हृ — trivial; printed परिहतं) · धर्षणात् (abl. sg. n. — compared to wronging; printed धर्षणात्तु) · तु (indecl. — but) · महीपतेः (gen. sg. m. — of the king: मही + पति)
 
 **Imagery, sound & craft:** The picture hangs on forest, set down in “yet every other penalty is trivial”.
 
@@ -335,7 +335,7 @@ The range opens at 1.233.1 with Vaiśampāyana — having thus established their
 
 **What happens:** At 1.233.20, Vaiśampāyana moves — “Whether grievous blame or even death” — and the turn falls on blame death.
 
-**Word-by-word:** अधरमों (uncertain) · वै (indeed) · महानस्तु (mah—[ cf. Gk. μέγ-ας + ānas—mouth + tu—but / indeed) · वने (in the forest) · वा (or) · मरणं (the act of dying) · मम (my) · शरीरस्य (any solid body) · विनाशेन (utter loss) · धर्म (dharma / duty) · एव (even / just) · विशिष्यते (viśiṣya—without pupils + te—they / your)
+**Word-by-word:** अधर्मः (nom. sg. m. — adharma; printed अधरमों) · वै (indecl. — indeed) · महान् (nom. sg. m. — great) · अस्तु (imper. 3 sg. of √अस् — let be) · वने (loc. sg. n. — in the forest) · वा (indecl. — or) · मरणम् (nom. sg. n. — death) · मम (gen. sg. of अस्मद् — mine) · शरीरस्य (gen. sg. n. — of the body) · विनाशेन (instr. sg. m. — at the destruction: वि + नाश) · धर्मः (nom. sg. m. — dharma) · एव (indecl. — alone) · विशिष्यते (pres. pass. 3 sg. of वि-√शिष् — is supreme)
 
 **Imagery, sound & craft:** Sound and surface meet in blame and death: “Whether grievous blame or even death”.
 

@@ -19,7 +19,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** The scene at 1.260.1 turns on Mandapāla's utterance — “I myself petitioned the Fire-god for your deliverance, and” — with “I myself petitioned the Fire-god for your deliverance, and the great-souled Agni pledged to me, …” as its burden.
 
-**Word-by-word:** युष्माकमपवर्गार्थं (uncertain) · विज्प्तो (uncertain) · ज्वलनो (the blazing one (Agni) (voc. / m. nom. sg.)) · मया (by me) · अग्निना (by Agni) · च (and) · तथेत्येव (uncertain) · प्रतिज्ञातं (back / toward + kin (acc. sg.)) · महात्मना (by the great-souled one)
+**Word-by-word:** युष्माकम् (gen. pl. of युष्मद् — your) · अपवर्गार्थम् (acc. sg. n. — for deliverance) · विज्ञप्तः (printed विज्प्तो, read विज्ञप्तः; pp. nom. sg. m. of vi + √ज्ञा — petitioned) · ज्वलनः (printed ज्वलनो, read ज्वलनः; nom. sg. m. — Fire) · मया (instr. sg. of अस्मद् — by me) · अग्निना (instr. sg. m. — by Agni) · च (indecl. — and) · तथा (indecl. — so) · इति (indecl. — thus) · एव (indecl. — indeed) · प्रतिज्ञातम् (pp. nom. sg. n. of prati + √ज्ञा — promised) · महात्मना (instr. sg. m. of महात्मन् — by the great-souled one)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.260.1 at “petitioned the Fire-god for your deliverance, and the”: the burning itself carries the verse's sensory weight.
 
@@ -35,7 +35,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** What happens at 1.260.2: “Knowing Agni’s pledge, your mother’s knowledge of righteousness, and” — the narration presents Agni amid “Knowing Agni’s pledge, your mother’s knowledge of righteousness, and your own supreme spiritual power, I …”.
 
-**Word-by-word:** अग्नेवचनमाज्ञाय (uncertain) · मातुर्धर्मज्ञतां (uncertain) · च (and) · वः (your) · भवतां (of you (hon.)) · च (and) · परं (supreme) · वीर्य (valor) · पूर्व (former / earlier) · नाहमिहागतः (obstruction (1sg) + alas + gone)
+**Word-by-word:** अग्नेः (printed अग्ने, read अग्नेः; gen. sg. m. of अग्नि — of Agni) · वचनम् (acc. sg. n. — word) · आज्ञाय (gerund of ā + √ज्ञा — having understood) · मातुः (gen. sg. f. — of mother) · धर्मज्ञताम् (acc. sg. f. — knowledge of dharma) · च (indecl. — and) · वः (gen. pl. of युष्मद् — your) · भवताम् (gen. pl. m. of भवत् — of you) · च (indecl. — and) · परम् (acc. sg. n. — supreme) · वीर्यम् (printed वीर्य, read वीर्यम्; nom. sg. n. — power) · पूर्वम् (indecl. — earlier) · न (indecl. — not) · अहम् (nom. sg. of अस्मद् — I) · इह (indecl. — here) · आगतः (pp. nom. sg. m. of ā + √गम् — come)
 
 **Imagery, sound & craft:** At 1.260.2 the craft lies in arrangement — “Knowing Agni’s pledge, your mother’s knowledge of righteousness” set against “your mother’s knowledge of righteousness” gives the verse its contour.
 
@@ -51,7 +51,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** The verse (1.260.3) shows Agni in action — “even Agni recognizes you as sages, and that supreme” — in the circumstance “Harbor no grief in your hearts toward me, little sons; even Agni recognizes you as …”.
 
-**Word-by-word:** न (not) · सन्तापो (he / that (acc. sg. (sandhi)) + heating (voc. / m. nom. sg.)) · हि (for / indeed) · वः (your) · कार्यः (task / business (m. nom. sg.)) · पुत्रका (f. = next) · हदि (in the heart) · मां (me (acc.)) · प्रति (toward / each) · ऋषीन्वेद (uncertain) · हुताशोऽपि (uncertain) · ब्रह्य (uncertain) · तद्धिदितं (uncertain) · च (and) · वः (your)
+**Word-by-word:** न (indecl. — not) · सन्तापः (printed सन्तापो, read सन्तापः; nom. sg. m. — grief) · हि (indecl. — for) · वः (gen. pl. of युष्मद् — your) · कार्यः (nom. sg. m. — to be harboured) · पुत्रकाः (printed पुत्रका, read पुत्रकाः; voc. pl. m. — little sons) · हृदि (printed हदि, read हृदि; loc. sg. n. of हृद् — in the heart) · माम् (acc. sg. of अस्मद् — me) · प्रति (indecl. — towards) · ऋषीन् (acc. pl. m. — sages) · वेद (perfect 3 sg. of √विद् — knows) · हुताशः (nom. sg. m. — Fire) · अपि (indecl. — also) · ब्रह्म (printed ब्रह्य, read ब्रह्म; nom. sg. n. — Brahman) · तत् (nom. sg. n. of तद् — that) · हि (indecl. — for) · विदितम् (printed दितम्, read विदितम्; pp. nom. sg. n. of √विद् — known) · च (indecl. — and) · वः (gen. pl. of युष्मद् — by you)
 
 **Imagery, sound & craft:** At 1.260.3 the craft lies in arrangement — “even Agni recognizes you as sages, and that” set against “and that supreme Brahman is well known to you” gives the verse its contour.
 
@@ -67,7 +67,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** At 1.260.4 the telling itself moves: “Having thus reassured his sons, the twice-born Mandapāla took”; what has happened is “Having thus reassured his sons, the twice-born Mandapāla took his wife and sons and departed …”.
 
-**Word-by-word:** एवमाश्वासितान्पुत्रान्भार्यामादाय (uncertain) · स (he / that) · द्विजः (twice-born (m. nom. sg.)) · मन्दपालस्ततो (uncertain) · देशादन्यं (uncertain) · देशं (country) · जगाम (went) · ह (indeed)
+**Word-by-word:** एवम् (indecl. — thus) · आश्वासितान् (pp. acc. pl. m. of ā + √श्वस् — reassured) · पुत्रान् (acc. pl. m. — sons) · भार्याम् (acc. sg. f. — wife) · आदाय (gerund of ā + √दा — taking) · सः (printed स, read सः; nom. sg. m. of तद् — he) · द्विजः (nom. sg. m. — twice-born) · मन्दपालः (nom. sg. m. — Mandapāla) · ततः (indecl. — then) · देशात् (abl. sg. m. — from the place) · अन्यम् (acc. sg. m. — another) · देशम् (acc. sg. m. — place) · जगाम (perfect 3 sg. of √गम् — went) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The image-field of 1.260.4 is verbal: “Having thus reassured his sons, the twice-born Mandapāla” summons the scene by statement, not by figure.
 
@@ -83,7 +83,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** At 1.260.5 the telling itself moves: “Meanwhile, the blazing, fierce-rayed Lord Agni, aided by the”; what has happened is “Meanwhile, the blazing, fierce-rayed Lord Agni, aided by the two Kṛṣṇas [Kṛṣṇa and Arjuna], burned …”.
 
-**Word-by-word:** भगवानपि (uncertain) · तिग्मांशुः (uncertain) · समिन्द्धः (uncertain) · खाण्डवं (the Khāṇḍava forest) · ततः (then) · ददाह (he burned) · सह (with) · कृष्णाभ्यां (Kṛṣṇa (instr./dat. du.)) · जनयञ्जगतो (uncertain) · हितम् (benefit (acc.))
+**Word-by-word:** भगवान् (nom. sg. m. of भगवत् — Blessed Lord) · अपि (indecl. — also) · तिग्मांशुः (nom. sg. m. — fierce-rayed one) · समिद्धः (printed समिन्द्धः, read समिद्धः; pp. nom. sg. m. of sam + √इध् — kindled) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · ततः (indecl. — then) · ददाह (perfect 3 sg. of √दह् — burned) · सह (indecl. — with) · कृष्णाभ्याम् (instr. du. m. — the two Kṛṣṇas) · जनयन् (printed जनयञ्, read जनयन्; caus. pres. part. nom. sg. m. of √जन् — bringing about) · जगतः (gen. sg. n. — of the world) · हितम् (acc. sg. n. — welfare)
 
 **Imagery, sound & craft:** Imagery at 1.260.5 gathers around “Meanwhile, the blazing, fierce-rayed Lord Agni, aided by”: the burning itself is what the eye is asked to rest on.
 
@@ -99,7 +99,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** The verse (1.260.6) shows Agni in action — “himself to Arjuna” — in the circumstance “Having drunk the streams of marrow and fat flowing there, Agni attained supreme satiety and …”.
 
-**Word-by-word:** वसामेदोवहाः (fat + n. a vessel conveying fat (pl.)) · कुल्यास्तत्र (uncertain) · पीत्वा (having drunk) · च (and) · पावकः (Pāvaka (Agni)) · जगाम (went) · परमां (supreme (acc. sg. f.)) · तृप्तिं (f. satisfaction (-ṃ)) · दर्शयामास (he showed) · चार्जुनम् (and + not / un- + Arjuna (acc. sg.))
+**Word-by-word:** वसामेदोवहाः (nom. pl. f. — bearing streams of fat and marrow) · कुल्याः (printed कुल्यास्, read कुल्याः; nom. pl. f. — streams) · तत्र (indecl. — there) · पीत्वा (gerund of √पा — having drunk) · च (indecl. — and) · पावकः (nom. sg. m. — Fire) · जगाम (perfect 3 sg. of √गम् — went) · परमाम् (acc. sg. f. — supreme) · तृप्तिम् (acc. sg. f. — satisfaction) · दर्शयामास (caus. perfect 3 sg. of √दृश् — revealed) · च (indecl. — and) · अर्जुनम् (acc. sg. m. — to Arjuna)
 
 **Imagery, sound & craft:** The verse's picture at 1.260.6 rests on the concrete phrase “Having drunk the streams of marrow and fat”, held against “Agni attained supreme satiety and revealed himself to Arjuna”.
 
@@ -115,7 +115,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** 1.260.7 proceeds by report: “Then the Lord Purandara [Indra], descending from the sky surrounded by the hosts of Maruts, …”, crystallised in “thus to Pārtha and Keśava”.
 
-**Word-by-word:** ततोऽन्तरिक्षाद्गवानवतीर्य (uncertain) · पुरन्दरः (Indra (city-destroyer) (m. nom. sg.)) · मरुद्रणैर्वृतः (uncertain) · पार्थं (Pārtha (acc.)) · केशवं (O Keśava (Kṛṣṇa) (acc. sg.)) · चेदमब्रवीत् (m. pl. N. of a people (acc. sg.) + said)
+**Word-by-word:** ततः (indecl. — then) · अन्तरिक्षात् (abl. sg. n. — from the sky) · गगनात् (printed गवान्, read गगनात्; abl. sg. n. — sky) · अवतीर्य (gerund of ava + √तॄ — having descended) · पुरन्दरः (nom. sg. m. — Indra) · मरुद्गणैः (printed मरुद्रणैः, read मरुद्गणैः; instr. pl. m. — hosts of Maruts) · वृतः (pp. nom. sg. m. of √वृ — attended) · पार्थम् (acc. sg. m. — Pārtha) · केशवम् (acc. sg. m. — Keśava) · च (indecl. — and) · इदम् (acc. sg. n. of इदम् — this) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.260.7 at “from the sky surrounded by the hosts of”: the light of the scene carries the verse's sensory weight.
 
@@ -131,7 +131,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** The verse (1.260.8) shows the narration in action — “You two have accomplished a feat difficult even for” — in the circumstance “You two have accomplished a feat difficult even for the immortals! I am well pleased—choose …”.
 
-**Word-by-word:** कृतं (done) · युवाभ्यां (youth (instr./dat. du.)) · कर्मेदममरैरपि (uncertain) · दुष्करम् (uncertain) · वरं (boon / excellent) · वृणीतं (uncertain) · तुष्टोऽस्मि (pleased (voc. / m. nom. sg.) + indeed (past marker) (loc. sg.)) · दुर्लभं (uncertain) · पुरुषेष्विह (uncertain)
+**Word-by-word:** कृतम् (pp. nom. sg. n. of √कृ — done) · युवाभ्याम् (instr. du. of युष्मद् — by you two) · कर्म (nom. sg. n. — deed) · इदम् (nom. sg. n. of इदम् — this) · अमरैः (instr. pl. m. — by gods) · अपि (indecl. — even) · दुष्करम् (nom. sg. n. — difficult) · वरम् (acc. sg. m. — boon) · वृणीतम् (imper. 2 du. of √वृ — choose) · तुष्टः (printed तुष्टो, read तुष्टः; pp. nom. sg. m. of √तुष् — pleased) · अस्मि (pres. 1 sg. of √अस् — I am) · दुर्लभम् (nom. sg. n. — rare) · पुरुषेषु (loc. pl. m. — among men) · इह (indecl. — here)
 
 **Imagery, sound & craft:** 1.260.8 offers no elaborate figure; “You two have accomplished a feat difficult even” is plainly pictured, and the plainness is the effect.
 
@@ -147,7 +147,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** Pārtha holds 1.260.9: “Śakra for all his celestial weapons, and the resplendent”. Around those words the verse arranges “Śakra for all his celestial weapons, and the resplendent Śakra appointed a future time for …”.
 
-**Word-by-word:** पार्थस्तु (Pārtha (Arjuna) (nom. sg.) + but) · वरयामास (m. N. of a man (acc. sg. f.) + he sat / was) · शक्रादस्त्राणि (uncertain) · सर्वशः (in every way / from all sides) · प्रदातुं (forth / very + n. part (-ṃ)) · तच्च (and that) · शक्रस्तु (Śakra (Indra) (nom. sg.) + but) · कालं (time (acc.)) · चक्रे (made / did) · महाद्युतिः (uncertain)
+**Word-by-word:** पार्थः (nom. sg. m. — Pārtha) · तु (indecl. — but) · वरयामास (perfect 3 sg. of √वृ — asked for) · शक्रात् (abl. sg. m. — from Śakra) · अस्त्राणि (acc. pl. n. — weapons) · सर्वशः (indecl. — all) · प्रदातुम् (infinitive of pra + √दा — to give) · तत् (acc. sg. n. of तद् — that) · च (indecl. — and) · शक्रः (nom. sg. m. — Śakra) · तु (indecl. — but) · कालम् (acc. sg. m. — time) · चक्रे (perfect 3 sg. mid. of √कृ — appointed) · महाद्युतिः (nom. sg. m. — of great brilliance)
 
 **Imagery, sound & craft:** 1.260.9 offers no elaborate figure; “Śakra for all his celestial weapons, and the” is plainly pictured, and the plainness is the effect.
 
@@ -163,7 +163,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** 1.260.10 proceeds by report: “When the Blessed Lord Mahādeva [Śiva] shall be pleased with you, O Pāṇḍava, then shall …”, crystallised in “you, O Pāṇḍava, then shall I bestow upon you”.
 
-**Word-by-word:** यदा (when) · प्रसन्नो (f. propitiating (voc. / m. nom. sg.)) · भगवान्महादेवो (uncertain) · भविष्यति (it will be) · तदातुभ्यं (uncertain) · प्रदास्यामि (forth / very + will give? (1sg)) · पाण्डवा्त्राणि (uncertain) · सर्वशः (in every way / from all sides)
+**Word-by-word:** यदा (indecl. — when) · प्रसन्नः (printed प्रसन्नो, read प्रसन्नः; pp. nom. sg. m. of pra + √सद् — pleased) · भगवान् (nom. sg. m. of भगवत् — Blessed Lord) · महादेवः (nom. sg. m. — great god) · भविष्यति (fut. 3 sg. of √भू — will be) · तदा (indecl. — then) · तुभ्यम् (dat. sg. of युष्मद् — to you) · प्रदास्यामि (fut. 1 sg. of pra + √दा — I shall give) · पाण्डव (voc. sg. m. — O Pāṇḍava) · अस्त्राणि (acc. pl. n. — weapons) · सर्वशः (indecl. — all)
 
 **Imagery, sound & craft:** At 1.260.10 the craft lies in arrangement — “When the Blessed Lord Mahādeva [Śiva] shall be” set against “then shall I bestow upon you all my celestial weapons” gives the verse its contour.
 
@@ -179,7 +179,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** At 1.260.11 the telling itself moves: “and on account of your great austerity, I too”; what has happened is “I myself shall know that appointed time, O delight of the Kurus; and on account …”.
 
-**Word-by-word:** अहमेव (I + indeed) · च (and) · तं (him / that) · कालं (time (acc.)) · वेत्स्यामि (uncertain) · कुरुनन्दन (m. a descendant of Kuru) · तपसा (by austerity) · महता (f. greatness) · चापि (and also) · दास्यामि (will give? (1sg)) · भवतोऽप्यहम् (uncertain)
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · एव (indecl. — indeed) · च (indecl. — and) · तम् (acc. sg. m. of तद् — that) · कालम् (acc. sg. m. — time) · वेत्स्यामि (fut. 1 sg. of √विद् — shall know) · कुरुनन्दन (voc. sg. m. — joy of the Kurus) · तपसा (instr. sg. n. — by austerity) · महता (instr. sg. n. — great) · च (indecl. — and) · अपि (indecl. — also) · दास्यामि (fut. 1 sg. of √दा — I shall give) · भवतः (gen. sg. m. of भवत् — your) · अपि (indecl. — also) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** The image-field of 1.260.11 is verbal: “and on account of your great austerity, I” summons the scene by statement, not by figure.
 
@@ -195,7 +195,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** The verse (1.260.12) shows Agni in action — “receive, O Dhanañjaya” — in the circumstance “All the weapons of Agni, all the weapons of Vāyu, and all my own celestial …”.
 
-**Word-by-word:** आग्रेयानि (uncertain) · च (and) · सर्वाणि (all (n. pl.)) · वायव्यानि (a thread + m. one of the five vital airs (loc. sg.)) · च (and) · सर्वशः (in every way / from all sides) · मदीयानि (f. any agricultural implement + which (n. pl.)) · च (and) · सर्वाणि (all (n. pl.)) · ग्रहीष्यसि (uncertain) · धनञ्जय (Dhanañjaya (Arjuna))
+**Word-by-word:** आग्नेयानि (printed आग्रेयानि, read आग्नेयानि; acc. pl. n. — weapons of Agni) · च (indecl. — and) · सर्वाणि (acc. pl. n. — all) · वायव्यानि (acc. pl. n. — weapons of Vāyu) · च (indecl. — and) · सर्वशः (indecl. — all) · मदीयानि (nom. pl. n. — my) · च (indecl. — and) · सर्वाणि (acc. pl. n. — all) · ग्रहीष्यसि (fut. 2 sg. of √ग्रह् — you shall take) · धनञ्जय (voc. sg. m. — O Dhanañjaya)
 
 **Imagery, sound & craft:** At 1.260.12 the craft lies in arrangement — “All the weapons of Agni, all the weapons” set against “and all my own celestial weapons you shall receive” gives the verse its contour.
 
@@ -211,7 +211,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** 1.260.13 is narrated action rather than speech: “and the Lord of the Gods gladly granted that”, unfolding as “Vāsudeva, for his part, chose eternal friendship with Pārtha; and the Lord of the Gods …”.
 
-**Word-by-word:** वासुदेवोऽपि (uncertain) · जग्राह (seized) · प्रीतिं (joy / affection (-ṃ)) · पार्थेन (by Pārtha (Arjuna)) · शाश्वतीम् (eternal (acc. f.)) · ददौं (gave (-ṃ)) · सुरपतिश्चैव (uncertain) · वरं (boon / excellent) · कृष्णाय (Kṛṣṇa (to (dat.))) · धीमते (by the wise one (loc. sg.))
+**Word-by-word:** वासुदेवः (nom. sg. m. — Vāsudeva) · अपि (indecl. — also) · जग्राह (perfect 3 sg. of √ग्रह् — accepted) · प्रीतिम् (acc. sg. f. — joy) · पार्थेन (instr. sg. m. — by Pārtha) · शाश्वतीम् (acc. sg. f. — eternal) · ददौ (printed ददौं, read ददौ; perfect 3 sg. of √दा — gave) · सुरपतिः (nom. sg. m. — lord of the gods) · च (indecl. — and) · एव (indecl. — indeed) · वरम् (acc. sg. m. — boon) · कृष्णाय (dat. sg. m. — to Kṛṣṇa) · धीमते (dat. sg. m. of धीमत् — to the wise)
 
 **Imagery, sound & craft:** 1.260.13 offers no elaborate figure; “and the Lord of the Gods gladly granted” is plainly pictured, and the plainness is the effect.
 
@@ -227,7 +227,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** 1.260.14 is narrated action rather than speech: “Having thus granted boons to both of them, the”, unfolding as “Having thus granted boons to both of them, the Lord of the Maruts, together with …”.
 
-**Word-by-word:** एवं (thus) · दत्त्वा (having given) · वरं (boon / excellent) · ताभ्यां (by / for the two) · सह (with) · देवैर्मरुत्पतिः (uncertain) · हुताशनमनुज्ञाप्य (uncertain) · जगामत्रिदिवं (went + f. cardamoms (acc. sg.)) · प्रभुः (lord)
+**Word-by-word:** एवम् (indecl. — thus) · दत्त्वा (gerund of √दा — having given) · वरम् (acc. sg. m. — boon) · ताभ्याम् (instr. du. m. of तद् — to both) · सह (indecl. — with) · देवैः (instr. pl. m. — by gods) · मरुत्पतिः (nom. sg. m. — lord of the Maruts) · हुताशनम् (acc. sg. m. — Fire) · अनुज्ञाप्य (gerund of anu + √ज्ञा — having taken leave) · जगाम (perfect 3 sg. of √गम् — went) · त्रिदिवम् (acc. sg. n. — heaven) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** The light-word 'heaven' in "returned to heaven" gives the verse its brightness, the sky against which the scene is held. (1.260.14)
 
@@ -243,7 +243,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** 1.260.15 is narrated action rather than speech: “And Agni, having burned that forest together with its”, unfolding as “And Agni, having burned that forest together with its beasts and birds over twenty-one days …”.
 
-**Word-by-word:** पावकश्च (uncertain) · तदा (then) · दावं (forest-fire) · दग्ध्वा (uncertain) · समृगपक्षिणम् (uncertain) · अहोभिरेकविंशद्धिविरराम (uncertain) · सुतर्पितः (uncertain)
+**Word-by-word:** पावकः (nom. sg. m. — Fire) · च (indecl. — and) · तदा (indecl. — then) · दावम् (acc. sg. m. — forest-fire) · दग्ध्वा (gerund of √दह् — having burned) · समृगपक्षिणम् (acc. sg. m. — with beasts and birds) · अहोभिः (printed अहोभिर्, read अहोभिः; instr. pl. n. — days) · एकविंशत्या (printed एकविंशद्धि, read एकविंशत्या; instr. sg. f. — twenty-one) · विरराम (perfect 3 sg. of vi + √रम् — ceased) · सुतर्पितः (pp. nom. sg. m. — well-satisfied)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.260.15 at “days], ceased blazing, thoroughly satiated”: the burning itself carries the verse's sensory weight.
 
@@ -259,7 +259,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** At 1.260.16 the telling itself moves: “spoke to Acyuta [Kṛṣṇa] and Arjuna”; what has happened is “Having consumed the flesh and drunk the fat and blood, Agni, filled with supreme delight, …”.
 
-**Word-by-word:** जग्ध्वा (uncertain) · मांसानि (n. flesh + mouth (loc. sg.)) · पीत्वा (having drunk) · च (and) · मेदांसि (uncertain) · रुधिराणि (uncertain) · च (and) · युक्तः (joined / fitting (m. nom. sg.)) · परमया (supreme (by (instr. f.))) · प्रीत्या (with affection) · तावुवाचाच्युतार्जुनौ (uncertain)
+**Word-by-word:** जग्ध्वा (gerund of √अद् — having eaten) · मांसानि (acc. pl. n. — meats) · पीत्वा (gerund of √पा — having drunk) · च (indecl. — and) · मेदांसि (acc. pl. n. of मेदस् — fats) · रुधिराणि (acc. pl. n. — blood) · च (indecl. — and) · युक्तः (pp. nom. sg. m. of √युज् — possessed) · परमया (instr. sg. f. — supreme) · प्रीत्या (instr. sg. f. — with joy) · तौ (acc. du. m. of तद् — those two) · उवाच (perfect 3 sg. of √वच् — addressed) · अच्युतार्जुनौ (acc. du. m. — Acyuta and Arjuna)
 
 **Imagery, sound & craft:** At 1.260.16 the craft lies in arrangement — “Having consumed the flesh and drunk the fat” set against “Having consumed the flesh and drunk the fat and blood” gives the verse its contour.
 
@@ -275,7 +275,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** What happens at 1.260.17: “By you two foremost of men I have been” — the narration presents the narration amid “By you two foremost of men I have been thoroughly satiated to my heart’s content. …”.
 
-**Word-by-word:** युवाभ्यां (youth (instr./dat. du.)) · पुरुषाग्याभ्यां (uncertain) · तर्पितोऽस्मि (uncertain) · यथासुखम् (at ease / as desired) · अनुजानामि (after / along + people (1sg)) · वां (or (-ṃ)) · वीरौ (the two heroes) · चरतं (he wanders (acc. sg.)) · यत्र (where) · वाञ्छितम् (uncertain)
+**Word-by-word:** युवाभ्याम् (instr. du. of युष्मद् — by you two) · पुरुषाग्र्याभ्याम् (printed पुरुषाग्याभ्याम्, read पुरुषाग्र्याभ्याम्; instr. du. m. — best of men) · तर्पितः (printed तर्पितो, read तर्पितः; pp. nom. sg. m. of √तृप् — satisfied) · अस्मि (pres. 1 sg. of √अस् — I am) · यथासुखम् (indecl. — as desired) · अनुजानामि (pres. 1 sg. of anu + √ज्ञा — give leave) · वाम् (dat. du. of युष्मद् — to you two) · वीरौ (voc. du. m. — O heroes) · चरतम् (imper. 2 du. of √चर् — go) · यत्र (indecl. — wherever) · वाञ्छितम् (pp. nom. sg. n. of √वाञ्छ् — desired)
 
 **Imagery, sound & craft:** The verse's picture at 1.260.17 rests on the concrete phrase “By you two foremost of men I have”, held against “O heroes: go wherever you desire!”.
 
@@ -291,7 +291,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** At 1.260.18 the telling itself moves: “This divine bow Gāṇḍīva, these two inexhaustible great quivers”; what has happened is “This divine bow Gāṇḍīva, these two inexhaustible great quivers, and this ape-bannered chariot are yours …”.
 
-**Word-by-word:** गाण्डिवं (uncertain) · च (and) · धनुर्दिव्यमक्षय्यौ (uncertain) · च (and) · महेषुधी (the great chariot-warrior / great archer) · कपिध्वजो (m. N. of Arjuna (voc. / m. nom. sg.)) · रथश्चायं (uncertain) · तव (your) · दत्तो (given (voc. / m. nom. sg.)) · महामते (great + thought (loc. sg.))
+**Word-by-word:** गाण्डीवम् (printed गाण्डिवम्, read गाण्डीवम्; nom. sg. n. — Gāṇḍīva) · च (indecl. — and) · धनुः (nom. sg. n. — bow) · दिव्यम् (acc. sg. n. — divine) · अक्षय्यौ (nom. du. f. — two inexhaustible) · च (indecl. — and) · महेषुधी (nom. du. f. — two great quivers) · कपिध्वजः (printed कपिध्वजो, read कपिध्वजः; nom. sg. m. — ape-bannered one) · रथः (nom. sg. m. — chariot) · च (indecl. — and) · अयम् (nom. sg. m. of इदम् — this) · तव (gen. sg. of त्वद् — your) · दत्तः (printed दत्तो, read दत्तः; pp. nom. sg. m. of √दा — given) · महामते (voc. sg. m. — O great-minded one)
 
 **Imagery, sound & craft:** The picture in 1.260.18 is “This divine bow Gāṇḍīva, these two inexhaustible great” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -307,7 +307,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** 1.260.19 proceeds by report: “With this very bow and this chariot, O Bhārata, you shall conquer your foes in …”, crystallised in “chariot, O Bhārata, you shall conquer your foes in”.
 
-**Word-by-word:** अनेन (by this) · धनुषा (with the bow) · चैव (and indeed) · रथेनानेन (on the chariot (acc. sg. (sandhi)) + mouth (by (instr.))) · भारत (Bhārata (descendant of Bharata)) · विजेष्यसि (uncertain) · रणे (in battle) · शत्रून्सदेवासुरमानुषान् (uncertain)
+**Word-by-word:** अनेन (instr. sg. n. of इदम् — with this) · धनुषा (instr. sg. n. — bow) · च (indecl. — and) · एव (indecl. — indeed) · रथेन (instr. sg. m. — chariot) · अनेन (instr. sg. m. of इदम् — this) · भारत (voc. sg. m. — O Bhārata) · विजेष्यसि (fut. 2 sg. of vi + √जि — you shall conquer) · रणे (loc. sg. m. — in battle) · शत्रून् (acc. pl. m. — enemies) · सदेवासुरमानुषान् (acc. pl. m. — including gods, Asuras and men)
 
 **Imagery, sound & craft:** The picture in 1.260.19 is “this very bow and this chariot, O Bhārata” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -323,7 +323,7 @@ The first step, at 1.260.1, is Mandapāla — “I myself petitioned the Fire-go
 
 **What happens:** 1.260.20 proceeds by report: “Thus given leave by the great-souled Agni, Arjuna, Vāsudeva, and the Dānava Maya”, crystallised in “Thus given leave by the great-souled Agni, Arjuna, Vāsudeva”.
 
-**Word-by-word:** एवं (thus) · तौ (the two / they) · समनुज्ञातौ (together + after / along + kin (du. (nom./acc.))) · पावकेन (fire (Pāvaka) (by (instr.))) · महात्मना (by the great-souled one) · अर्जुनो (Arjuna) · वासुदेवश्च (Vāsudeva (Kṛṣṇa) + and) · दानवश्च (uncertain) · मयस्तथा (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · तौ (nom. du. m. of तद् — those two) · समनुज्ञातौ (pp. nom. du. m. of sam + anu + √ज्ञा — given leave) · पावकेन (instr. sg. m. — by Fire) · महात्मना (instr. sg. m. of महात्मन् — great-souled) · अर्जुनः (printed अर्जुनो, read अर्जुनः; nom. sg. m. — Arjuna) · वासुदेवः (nom. sg. m. — Vāsudeva) · च (indecl. — and) · दानवः (nom. sg. m. — Dānava) · च (indecl. — and) · मयः (printed मयस्, read मयः; nom. sg. m. — Maya) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** 1.260.20 offers no elaborate figure; “Thus given leave by the great-souled Agni, Arjuna” is plainly pictured, and the plainness is the effect.
 

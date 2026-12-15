@@ -31,7 +31,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** Brahmā says the thing that matters, death: “choose some other condition of death”.
 
-**Word-by-word:** ऋतेऽमरत्वं (uncertain) · युवयोः (longing for you both) · सर्वमुक्तं (uncertain) · भविष्यति (will be) · अन्यद्गुणीतं (anyad—other + guṇī—in comp. for °ण॑ + taṃ—him / that) · मृत्योश्च (uncertain) · विधानममरैः (vi—apart- + dhā—in 2. तिरो-धा॑ + nam—not + am—not- + araiḥ—v.l. for अरिन् below) · समम् (together / equally)
+**Word-by-word:** ऋते (indecl. — except; printed ऋतेऽमरत्वं) · अमरत्वम् (acc. sg. n. — immortality) · युवयोः (gen. du. of युष्मद् — of you two) · सर्वम् (nom. sg. n. — everything) · उक्तम् (nom. sg. n. pp. of √वच् — spoken) · भविष्यति (fut. 3 sg. of √भू — shall come to pass) · अन्यत् (acc. sg. n. — other) · वृणीतम् (imper. 2 du. mid. of √वृ — choose; printed गुणीतं) · मृत्योः (gen. sg. m. of मृत्यु — of death) · च (indecl. — and) · विधानम् (acc. sg. n. — condition) · अमरैः (instr. pl. m. — with immortals) · समम् (indecl. — equal)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — death in “choose some other condition of death”.
 
@@ -47,7 +47,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** 1.229.22 has Brahmā was austerity dominion: “Since this great austerity was undertaken”.
 
-**Word-by-word:** प्रभविष्याव (uncertain) · इति (thus) · यन्महदभ्युद्यतं (uncertain) · तपः (austerity) · युवयोहेतुनानेन (yuvayo—longing for you both + he—O! + tu—but / indeed + na—not + nai—Vṛddhi form of नि in comp + na—not) · नामरत्वं (uncertain) · विधीयते (vi—apart- + dhi—aspirate of the preceding letter + ya—who / which + te—they / your)
+**Word-by-word:** प्रभविष्यावः (fut. 1 du. of प्र-√भू — we shall attain dominion; printed प्रभविष्याव) · इति (indecl. — thus) · यत् (nom. sg. n. of यद् — which) · महत् (nom. sg. n. — great) · अभ्युद्यतम् (nom. sg. n. pp. of अभि-उद्-√यम् — undertaken) · तपः (nom. sg. n. of तपस् — austerity) · युवयोः (gen. du. of युष्मद् — of you two) · हेतुना (instr. sg. m. — for this reason) · अनेन (instr. sg. n. of इदम् — this) · न (indecl. — not) · अमरत्वम् (nom. sg. n. — immortality; printed नामरत्वं) · विधीयते (pres. pass. 3 sg. of वि-√धा — is ordained)
 
 **Imagery, sound & craft:** The concrete detail is austerity and dominion: “Since this great austerity was undertaken”.
 
@@ -63,7 +63,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** The verse opens with the Daityas in play — “for that reason, O lords of” — before attention shifts to penance worlds.
 
-**Word-by-word:** त्रैलोक्यविजयार्थाय (for conquering the three worlds) · भवद्भ्यामास्थितं (uncertain) · तपः (austerity) · हेतुनाऽनेन (he—O! + tunā—v.l. for त॑न + nai—Vṛddhi form of नि in comp + na—not) · दैत्ेन्द्री (uncertain) · न (not) · वां (uncertain) · कामं (desire) · करोम्यहम् (uncertain)
+**Word-by-word:** त्रैलोक्यविजयार्थाय (dat. sg. n. — for the conquest of the three worlds: त्रैलोक्य + विजय + अर्थ) · भवद्भ्याम् (instr. du. of भवत् — by you two) · आस्थितम् (nom. sg. n. pp. of आ-√स्था — undertaken) · तपः (nom. sg. n. of तपस् — austerity) · हेतुना (instr. sg. m. — for this reason) · अनेन (instr. sg. n. of इदम् — this; printed हेतुनाऽनेन) · दैत्येन्द्रौ (voc. du. m. — O lords of the Daityas: दैत्य + इन्द्र; printed दैत्ेन्द्री) · न (indecl. — not) · वाम् (gen. du. of युष्मद् — of you two) · कामम् (acc. sg. m. — wish) · करोमि (pres. 1 sg. of √कृ — grant) · अहम् (nom. sg. of अस्मद् — I)
 
 **Imagery, sound & craft:** What the eye lands on is penance and worlds — “for that reason, O lords of”.
 
@@ -79,7 +79,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** Sunda and Upasunda speaks, and fear worlds is the burden: “May we have nothing to fear”.
 
-**Word-by-word:** त्रिषु (among the three) · लोकेषु (in the worlds) · यद्भूतं (uncertain) · किंचित्स्थावरजङ्गमम् (uncertain) · सर्वस्मान्नौ (sarva—all + smān—indeed (past marker) + nau—not) · भयं (fear) · न (not) · स्याद्ृतेऽन्योन्यं (syā—pron. base of 3rd person + dṛte—respected + mutually) · पितामह (a paternal grandfather)
+**Word-by-word:** त्रिषु (loc. pl. m. — in three) · लोकेषु (loc. pl. m. — worlds) · यत् (nom. sg. n. of यद् — whatever) · भूतम् (nom. sg. n. pp. of √भू — creature) · किंचित् (nom. sg. n. — any) · स्थावरजङ्गमम् (nom. sg. n. — moving or unmoving: स्थावर + जङ्गम) · सर्वस्मात् (abl. sg. n. of सर्व — from all) · नौ (gen. du. of अस्मद् — for us two) · भयम् (nom. sg. n. — fear) · न (indecl. — not) · स्यात् (opt. 3 sg. of √अस् — may be) · ऋते (indecl. — except; printed ऋतेऽन्योन्यं) · अन्योन्यम् (acc. sg. m. — one another) · पितामह (voc. sg. m. — O Grandsire)
 
 **Imagery, sound & craft:** “May we have nothing to fear”: the visible furniture of the verse is fear and worlds.
 
@@ -95,7 +95,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** The voice here is The Grandsire's, fixed on death: “and this condition of your death”.
 
-**Word-by-word:** यत्प्रार्थितं (yat—which / that + prārthitaṃ—wished for) · यथोक्तं (as said) · च (and) · काममेतद्ददानि (kā—who? (f.) + mame—my + tad—that + dadā—an exclamation + ni—down-) · वाम् (or) · मृत्योर्विधानमेतच्च (uncertain) · यथावद्धा (yat—which / that + hāvad—calling + dhā—in 2. तिरो-धा॑) · भविष्यति (will be)
+**Word-by-word:** यत् (acc. sg. n. of यद् — what) · प्रार्थितम् (acc. sg. n. pp. of प्र-√अर्थ् — requested) · यथा (indecl. — as) · उक्तम् (acc. sg. n. pp. of √वच् — spoken) · च (indecl. — and) · कामम् (acc. sg. m. — wish) · एतत् (acc. sg. n. of एतद् — this) · ददानि (imper. 1 sg. of √दा — let me grant) · वाम् (gen. du. of युष्मद् — to you two) · मृत्योः (gen. sg. m. of मृत्यु — of death) · विधानम् (nom. sg. n. — condition) · एतत् (nom. sg. n. of एतद् — this) · च (indecl. — and) · यथावत् (indecl. — precisely as stated; printed यथावद्धा) · भविष्यति (fut. 3 sg. of √भू — shall come to pass)
 
 **Imagery, sound & craft:** The picture hangs on death, set down in “and this condition of your death”.
 
@@ -111,7 +111,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** Nārada takes the floor at 1.229.26 over boon austerity — “Having granted them this boon and”.
 
-**Word-by-word:** ततः (then / from that) · पितामहो (a paternal grandfather) · दत्त्वा (having given) · वरमेतत्तदा (vara—stopping + me—my / to me + tat—that + tadā—then) · तयोः (of the two) · निवर्त्य (to be turned back) · तपसस्तौ (tapas—austerity + as—not- + tau—the two / they) · च (and) · ब्रह्मलोकं (the world of Brahmā) · जगाम (went) · ह (indeed)
+**Word-by-word:** ततः (indecl. — then) · पितामहः (nom. sg. m. — the Grandsire) · दत्त्वा (gerund of √दा — having granted) · वरम् (acc. sg. m. — boon) · एतत् (acc. sg. n. of एतद् — this) · तदा (indecl. — then) · तयोः (gen. du. m. of तद् — to them) · निवर्त्य (gerund caus. of नि-√वृत् — turning back) · तपसः (abl. sg. n. of तपस् — from austerity) · तौ (acc. du. m. of तद् — them) · च (indecl. — and) · ब्रह्मलोकम् (acc. sg. m. — to the world of Brahmā: ब्रह्मन् + लोक) · जगाम (perf. 3 sg. of √गम् — departed) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** Sound and surface meet in boon and austerity: “Having granted them this boon and”.
 
@@ -127,7 +127,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** 1.229.27 brings the brothers forward on brothers world — “Having obtained their boons, those two”.
 
-**Word-by-word:** लब्या (uncertain) · वराणि (Crataeva Roxburghii) · दैत्येन्द्रावथ (daityendrā—‘ D° s-prince’ + vat—an affix + ha—indeed) · तौ (the two / they) · भ्रातरावुभौ (uncertain) · अवध्यौ (not to be killed) · सर्वलोकस्य (the whole world) · स्वमेव (svam—his own + eva—even / just) · भवनं (horoscope) · गतौ (gone)
+**Word-by-word:** लब्ध्वा (gerund of √लभ् — having obtained; printed लब्या) · वरान् (acc. pl. m. — boons; printed वराणि) · दैत्येन्द्रौ (nom. du. m. — the two lords of the Daityas: दैत्य + इन्द्र; printed दैत्येन्द्रावथ) · अथ (indecl. — then) · तौ (nom. du. m. of तद् — those two) · भ्रातरौ (nom. du. m. — brothers) · उभौ (nom. du. m. — both) · अवध्यौ (nom. du. m. — unslayable) · सर्वलोकस्य (gen. sg. m. — by the entire world: सर्व + लोक) · स्वम् (acc. sg. m. — their own) · एव (indecl. — indeed) · भवनम् (acc. sg. n. — abode) · गतौ (nom. du. m. pp. of √गम् — repaired)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — brothers and world in “Having obtained their boons, those two”.
 
@@ -143,7 +143,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** the brothers returned kinsmen joy (1.229.28): “Beholding those two high-minded heroes returned”.
 
-**Word-by-word:** तौ (the two / they) · तु (but / indeed) · लब्धवरी (labdha—taken + varī—Asparagus Racemosus) · दृष्टा (having seen) · कृतकामी (uncertain) · मनस्विनौ (full of mind or sense) · सर्वः (all) · सुहञ्जनस्ताभ्यां (uncertain) · प्रहर्षमुपजग्मिवान् (uncertain)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · तु (indecl. — but) · लब्धवरौ (nom. du. m. — having won their boons: लब्ध + वर) · दृष्ट्वा (gerund of √दृश् — beholding) · कृतकामौ (nom. du. m. — desires fulfilled: कृत + काम) · मनस्विनौ (nom. du. m. — high-minded) · सर्वः (nom. sg. m. — all) · सुहृज्जनः (nom. sg. m. — kinsmen and friends: सुहृद् + जन; printed सुहञ्जनस्ताभ्यां) · ताभ्याम् (instr. du. m. of तद् — at those two) · प्रहर्षम् (acc. sg. m. — intense joy) · उपजग्मिवान् (perf. 3 sg. of उप-√गम् — attained)
 
 **Imagery, sound & craft:** The concrete detail is kinsmen and joy: “Beholding those two high-minded heroes returned”.
 
@@ -159,7 +159,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** The move at 1.229.29 is the brothers's — “Then cutting off their matted locks”.
 
-**Word-by-word:** ततस्तौ (tat—that + as—not- + tau—the two / they) · तु (but / indeed) · जटा (the hair twisted together) · भित्त्वा (uncertain) · मौलिनौ (mauli—the head + nau—not) · संबभूवतुः (saṃ—together- + babhūva—was / became + tuḥ—but / indeed) · महार्हाभरणोपेतौ (mahār—great + hā—alas + bhar—aspirate of ब + aṇop—no + etau—of a variegated colour) · विरजोम्बरधारिणौ (vi—apart- + rajom—in comp. for रजस् + bara—N. of Bala-rāma + dhār—in 2. तिरो-धा॑ + iṇau—N. of a Gandharva)
+**Word-by-word:** ततः (indecl. — then) · तौ (nom. du. m. of तद् — those two) · तु (indecl. — but) · जटाः (acc. pl. f. — matted locks) · भित्त्वा (gerund of √भिद् — having cut off) · मौलिनौ (nom. du. m. — crowned with diadems) · संबभूवतुः (perf. 3 du. of सम्-√भू — became) · महार्हाभरणोपेतौ (nom. du. m. — adorned with costly ornaments: महार्ह + आभरण + उपेत) · विरजोऽम्बरधारिणौ (nom. du. m. — clad in spotless garments: विरजस् + अम्बर + धारिन्)
 
 **Imagery, sound & craft:** What the eye lands on is ornaments and garments — “Then cutting off their matted locks”.
 
@@ -175,7 +175,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** At 1.229.30, Nārada made — “They inaugurated an unseasonal full-moon festival” — and the turn falls on festival kinsmen.
 
-**Word-by-word:** अकालकौमुदीं (an irregular festival) · चैव (and indeed) · चक्रतुः (ca—and + kratuḥ—desire) · सार्वकालिकीम् (uncertain) · नित्यः (a plough-share) · प्रमुदितः (delighted) · सर्वस्तयोश्चैव (uncertain) · सुहञ्जनः (uncertain)
+**Word-by-word:** अकालकौमुदीम् (acc. sg. f. — unseasonal Kāumudī festival: अकाल + कौमुदी) · च (indecl. — and) · एव (indecl. — indeed) · चक्रतुः (perf. 3 du. of √कृ — held) · सार्वकालिकीम् (acc. sg. f. — perpetual for all time) · नित्यः (nom. sg. m. — ever) · प्रमुदितः (nom. sg. m. pp. of प्र-√मुद् — overjoyed) · सर्वः (nom. sg. m. — all) · तयोः (gen. du. m. of तद् — of those two) · च (indecl. — and) · एव (indecl. — indeed; printed तयोश्चैव) · सुहृज्जनः (nom. sg. m. — kinsmen and friends: सुहृद् + जन; printed सुहञ्जनः)
 
 **Imagery, sound & craft:** “They inaugurated an unseasonal full-moon festival”: the visible furniture of the verse is festival and kinsmen.
 
@@ -191,7 +191,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** Nārada is the mover at 1.229.31: “Eat! Feast! Give! Enjoy! Sing! Drink!”—such”, which puts feast house on the table.
 
-**Word-by-word:** भक्ष्यतां (bhakṣya—to be eaten + tāṃ—her / that) · भुज्यतां (uncertain) · नित्यं (always) · दीयतां (uncertain) · रम्यतामिति (uncertain) · गीयतां (uncertain) · पीयतां (uncertain) · चेति (and thus) · शब्दश्चासीद्रहे (śabdaś—sound / word + cāsi—wrong spelling for चाष + dra—accord. to some in AV. xi + he—O!) · गृहे (in the house)
+**Word-by-word:** भक्ष्यताम् (imper. pass. 3 sg. of √भक्ष् — let it be eaten) · भुज्यताम् (imper. pass. 3 sg. of √भुज् — let it be feasted) · नित्यम् (indecl. — continually) · दीयताम् (imper. pass. 3 sg. of √दा — let it be given) · रम्यताम् (imper. pass. 3 sg. of √रम् — let it be enjoyed) · इति (indecl. — thus) · गीयताम् (imper. pass. 3 sg. of √गै — let it be sung) · पीयताम् (imper. pass. 3 sg. of √पा — let it be drunk) · च (indecl. — and) · इति (indecl. — thus) · शब्दः (nom. sg. m. — cry) · च (indecl. — and; printed शब्दश्चासीद्रहे) · आसीत् (imperf. 3 sg. of √अस् — resounded) · गृहे (loc. sg. n. — in house; printed रहे) · गृहे (loc. sg. n. — in house)
 
 **Imagery, sound & craft:** The picture hangs on feast and house, set down in “Eat! Feast! Give! Enjoy! Sing! Drink!”—such”.
 
@@ -207,7 +207,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** 1.229.32 has Daityas became hands music: “Everywhere filled with mighty uproars and”.
 
-**Word-by-word:** तत्रत्र (tatr—that + atra—here) · महानादैरुत्कृष्टतलनादितैः (uncertain) · हृष्टं (delighted) · प्रमुदितं (delighted) · सर्व (all) · दैत्यानामभवत्पुरम् (daityā—N. of plants + nāma—by name / indeed + bha—aspirate of ब + vat—an affix + puram—city)
+**Word-by-word:** तत्र (indecl. — there) · तत्र (indecl. — everywhere; printed तत्रत्र) · महानादैः (instr. pl. m. — with mighty uproars: महा + नाद) · उत्कृष्टतलनादितैः (instr. pl. m. — with loud clapping of palms: उत्कृष्ट + तल + नादित) · हृष्टम् (nom. sg. n. pp. of √हृष् — thrilled) · प्रमुदितम् (nom. sg. n. pp. of प्र-√मुद् — jubilant) · सर्वम् (nom. sg. n. — entire) · दैत्यानाम् (gen. pl. m. — of the Daityas) · अभवत् (imperf. 3 sg. of √भू — became) · पुरम् (nom. sg. n. — city)
 
 **Imagery, sound & craft:** Sound and surface meet in hands and music: “Everywhere filled with mighty uproars and”.
 
@@ -223,7 +223,7 @@ The range opens at 1.229.21 with Brahmā — except for immortality, everything 
 
 **What happens:** The verse opens with the Daityas in play — “Amid those manifold pastimes of the” — before attention shifts to amid manifold.
 
-**Word-by-word:** तैस्तर्विहार्बहुभिर्दैत्यानां (uncertain) · कामरूपिणाम् (kām—who? (f.) + arūpiṇ—shapeless + ām—toward-) · समाः (together-) · संक्रीडतां (saṃ—together- + krīḍa—playing + tāṃ—her / that) · तेषामहरेकमिवाभवत् (teṣām—of them + ahar—a sacrificial or festival day + ekam—one + ivā—like + bha—aspirate of ब + vat—an affix)
+**Word-by-word:** तैः (instr. pl. m. of तद् — with those; printed तैस्तर्विहार्बहुभिर्दैत्यानां) · तु (indecl. — indeed) · विहारैः (instr. pl. m. — pastimes) · बहुभिः (instr. pl. m. — manifold) · दैत्यानाम् (gen. pl. m. — of the Daityas) · कामरूपिणाम् (gen. pl. m. — shape-shifting: काम + रूपिन्) · समाः (nom. pl. f. — whole years) · संक्रीडताम् (gen. pl. m. pres. part. of सम्-√क्रीड् — in their revelry) · तेषाम् (gen. pl. m. of तद् — for them) · अहः (nom. sg. n. — a day) · एकम् (nom. sg. n. of एक — one) · इव (indecl. — as though) · अभवत् (imperf. 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** Pictured as “as though they were a single day”, the verse lets amid and manifold stand in for what is actually meant.
 

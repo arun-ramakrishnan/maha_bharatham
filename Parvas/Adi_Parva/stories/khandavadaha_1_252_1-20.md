@@ -19,7 +19,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** 1.252.1 is narrated action rather than speech: “Stationed in their two chariots on either side of”, unfolding as “Stationed in their two chariots on either side of the forest fire, those two foremost …”.
 
-**Word-by-word:** तौ (the two / they) · रथाभ्यां (chariot (instr./dat. du.)) · रथश्रेष्ठी (best charioteer (nom.)) · दावस्योभयतः (on both sides of the forest-fire) · स्थितौ (f. standing upright or firmly (du. (nom./acc.))) · दिक्षु (in the quarters (loc. pl.)) · सर्वासु (among all (loc. pl. f.)) · भूतानां (beings (acc. sg. f.)) · चक्राते (m. pl. N. of a people (loc. sg.)) · कदनं (slaughter (acc.)) · महत् (great)
+**Word-by-word:** तौ (nom. du. m. of तद् — they two) · रथाभ्याम् (instr. du. m. — in their two chariots) · रथश्रेष्ठी (nom. sg. m. — best of charioteers) · दावस्य (gen. sg. m. — of the forest fire) · उभयतः (indecl. — on both sides) · स्थितौ (pp. nom. du. m. of √स्था — stationed) · दिक्षु (loc. pl. f. — in the directions) · सर्वासु (loc. pl. f. — all) · भूतानाम् (gen. pl. n. — of beings) · चक्राते (perfect 3 du. of √कृ — they two wrought) · कदनम् (acc. sg. n. — slaughter) · महत् (acc. sg. n. — great)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.252.1 at “the forest fire, those two foremost of chariot-warriors”: the burning itself carries the verse's sensory weight.
 
@@ -35,7 +35,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** The verse (1.252.2) shows the narration in action — “Wherever living beings dwelling in Khāṇḍava were seen fleeing” — in the circumstance “Wherever living beings dwelling in Khāṇḍava were seen fleeing, those two supreme heroes rushed swiftly …”.
 
-**Word-by-word:** यत्र (where) · यत्र (where) · च (and) · दृश्यन्ते (they are seen) · प्राणिनः (living beings (acc.)) · खाण्डवालयाः (the dwellers of Khāṇḍava) · पलायन्तः (n. fleeing (than / from (abl.))) · प्रवीरौ (the two foremost heroes) · तौ (the two / they) · तत्रत्राभ्यधावताम् (the two hastened there)
+**Word-by-word:** यत्र (indecl. — wherever) · यत्र (indecl. — wherever) · च (indecl. — and) · दृश्यन्ते (pres. pass. 3 pl. of √दृश् — were seen) · प्राणिनः (nom. pl. m. of प्राणिन् — living beings) · खाण्डवालयाः (nom. pl. m. — dwellers of Khāṇḍava) · पलायन्तः (pres. part. nom. pl. m. of √पलाय् — fleeing) · प्रवीरौ (nom. du. m. — two heroes) · तौ (nom. du. m. of तद् — those two) · तत्र (indecl. — there) · अभ्यधावताम् (printed त्राभ्यधावताम्, read अभ्यधावताम्; imperf. 3 du. of अभि + √धाव् — rushed swiftly)
 
 **Imagery, sound & craft:** The verse's picture at 1.252.2 rests on the concrete phrase “Wherever living beings dwelling in Khāṇḍava were seen”, held against “Wherever living beings dwelling in Khāṇḍava were seen fleeing”.
 
@@ -51,7 +51,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** At 1.252.3 the telling itself moves: “those two foremost charioteers appeared as though whirling continuously”; what has happened is “None could discern any gap between their two swiftly moving chariots; those two foremost charioteers …”.
 
-**Word-by-word:** छिद्रं ( (loc. sg.) + accord. to some in AV. xi (acc. sg.)) · न (not) · स्म (indeed (past marker)) · प्रपश्यन्ति (forth / very + see! (3pl)) · रथयोराशुचारिणोः (of the two swiftly moving chariots (loc. du.)) · आवि्द्धावेव (uncertain) · दस्येते (will give? (loc. sg.) + they / your) · रथिनौ (chariot-warrior (du. (nom./acc.))) · तौ (the two / they) · रथोत्तमौ (m. an excellent chariot (du. (nom./acc.)))
+**Word-by-word:** छिद्रम् (acc. sg. n. — gap) · न (indecl. — not) · स्म (indecl. — at all) · प्रपश्यन्ति (pres. 3 pl. of pra + √पश्य् — could discern) · रथयोः (gen. du. m. — of the two chariots) · आशुचारिणोः (gen. du. m. of आशुचारिन् — of the swift-moving) · आविद्धौ (printed आवि्द्धौ, read आविद्धौ; pp. nom. du. m. of आ + √व्यध् — whirled) · एव (indecl. — just) · दृश्येते (printed दस्येते, read दृश्येते; pres. pass. 3 du. of √दृश् — were seen) · रथिनौ (nom. du. m. — the two chariot-warriors) · तौ (nom. du. m. of तद् — those two) · रथोत्तमौ (nom. du. m. — foremost chariot-warriors)
 
 **Imagery, sound & craft:** At 1.252.3 the craft lies in arrangement — “those two foremost charioteers appeared as though whirling” set against “those two foremost charioteers appeared as though whirling continuously in” gives the verse its contour.
 
@@ -67,7 +67,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** Narration carries 1.252.4: the narration — “As Khāṇḍava burned, creatures by the thousands sprang upward” — with the circumstance “As Khāṇḍava burned, creatures by the thousands sprang upward on every side, uttering terrifying cries” setting the stage.
 
-**Word-by-word:** खाण्डवे (in Khāṇḍava (loc.)) · दह्यमाने (while burning (loc.)) · तु (but / indeed) · भूतान्यथ (then beings (acc. pl.)) · सहस्रशः (by thousands) · उत्पेतुर्भैरवान्नादान्विनदन्तः (uncertain) · समन्ततः (together + m. end (than / from (abl.)))
+**Word-by-word:** खाण्डवे (loc. sg. n. — while Khāṇḍava) · दह्यमाने (pres. pass. part. loc. sg. n. of √दह् — was burning) · तु (indecl. — now) · भूतानि (nom. pl. n. — beings) · अथ (indecl. — then) · सहस्रशः (indecl. — by thousands) · उत्पेतुः (perfect 3 pl. of उद् + √पत् — sprang up) · भैरवान् (acc. pl. m. — terrifying) · नादान् (acc. pl. m. — cries) · विनदन्तः (pres. part. nom. pl. m. of वि + √नद् — roaring) · समन्ततः (indecl. — on all sides)
 
 **Imagery, sound & craft:** 1.252.4 paints with “As Khāṇḍava burned, creatures by the thousands sprang”; the burned there is the verse's visual anchor.
 
@@ -83,7 +83,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** At 1.252.5 the telling itself moves: “Many were scorched on one side, others were thoroughly”; what has happened is “Many were scorched on one side, others were thoroughly seared, while still others had their …”.
 
-**Word-by-word:** दग्धैकदेशा (uncertain) · बहवो (many) · निष्टप्ाश्च (uncertain) · तथाऽपरे (so / thus + supreme / other (loc. sg.)) · स्फुटिताक्षा (burst open (f. nom. / instr. sg.) + m. a field (f. nom. / instr. sg.)) · विशीर्णाश्च (and shattered) · विप्युताश्च (uncertain) · तथाऽपरे (so / thus + supreme / other (loc. sg.))
+**Word-by-word:** दग्धैकदेशाः (nom. pl. m. — scorched on one side) · बहवः (nom. pl. m. — many) · निष्टप्ताः (printed निष्टप्ाः, read निष्टप्ताः; pp. nom. pl. m. of निस् + √तप् — scorched) · च (indecl. — and) · तथा (indecl. — thus) · अपरे (nom. pl. m. — others) · स्फुटिताक्षाः (nom. pl. m. — with eyes burst) · विशीर्णाः (pp. nom. pl. m. of वि + √शॄ — shattered) · च (indecl. — and) · विप्लुताः (printed विप्युताः, read विप्लुताः; pp. nom. pl. m. of वि + √प्लु — frantic) · तथा (indecl. — thus) · अपरे (nom. pl. m. — others)
 
 **Imagery, sound & craft:** At 1.252.5 the craft lies in arrangement — “Many were scorched on one side, others were” set against “while still others had their eyes burst open” gives the verse its contour.
 
@@ -99,7 +99,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** What happens at 1.252.6: “unable to abandon them out of affection, they met” — the narration presents the narration amid “Some embraced their sons, and others their fathers and brothers; unable to abandon them out …”.
 
-**Word-by-word:** समालिङ्क (uncertain) · सुतानन्ये (son / daughter (acc. sg. (sandhi)) + others (nom. pl.)) · पितृभ्रातृनथाऽपरे (father and brother (acc. sg. (sandhi)) + now / then (f. nom. / instr. sg.) + supreme / other (loc. sg.)) · त्यक्तुं (to abandon / leave) · न (not) · शेकुः (uncertain) · स्नेहेन (oil (by (instr.))) · तत्रैव (there + like) · निधनं (f. pl. N. of partic. verses or formulas (acc. sg.)) · गताः (gone (pl.))
+**Word-by-word:** समालिङ्ग्य (printed समालिङ्क, read समालिङ्ग्य; gerund of सम् + आ + √लिङ्ग् — having embraced) · सुतान् (acc. pl. m. — sons) · अन्ये (nom. pl. m. — some) · पितृभ्रातृन् (acc. pl. m. — fathers and brothers) · अथ (indecl. — then) · अपरे (nom. pl. m. — others) · त्यक्तुम् (infinitive of √त्यज् — to abandon) · न (indecl. — not) · शेकुः (perfect 3 pl. of √शक् — were able) · स्नेहेन (instr. sg. m. — out of affection) · तत्रैव (indecl. — right there) · निधनम् (acc. sg. n. — death) · गताः (pp. nom. pl. m. of √गम् — went to their end)
 
 **Imagery, sound & craft:** At 1.252.6 the craft lies in arrangement — “unable to abandon them out of affection, they” set against “unable to abandon them out of affection” gives the verse its contour.
 
@@ -115,7 +115,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** 1.252.7 is narrated action rather than speech: “then, reeling violently in midair, they plunged back into”, unfolding as “Others, clenching their teeth, sprang up again and again; then, reeling violently in midair, they …”.
 
-**Word-by-word:** सन्दष्टदशनाश्चान्ये (uncertain) · समुत्पेतुरनेकशः (together + they flew up (acc. sg. (sandhi)) + one +  (nom. sg.)) · ततस्तेऽतीव (then they exceedingly) · घूर्णन्तः (n. moving to and fro (than / from (abl.))) · पुनरग्रौ (again + m. unmarried (du. (nom./acc.))) · प्रपेदिरे (uncertain)
+**Word-by-word:** सन्दष्टदशनाः (nom. pl. m. — clenching their teeth) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · समुत्पेतुः (perfect 3 pl. of सम् + उद् + √पत् — sprang up) · अनेकशः (indecl. — many times) · ततः (indecl. — then) · ते (nom. pl. m. of तद् — they) · अतीव (indecl. — greatly) · घूर्णन्तः (pres. part. nom. pl. m. of √घूर्ण् — reeling) · पुनः (indecl. — again) · अग्नौ (printed अग्रौ, read अग्नौ; loc. sg. m. of अग्नि — into the fire) · प्रपेदिरे (perfect 3 pl. mid. of pra + √पद् — plunged)
 
 **Imagery, sound & craft:** The picture in 1.252.7 is “into the fire” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -131,7 +131,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** What happens at 1.252.8: “With wings, eyes, and feet burnt away, writhing upon” — the narration presents the narration amid “With wings, eyes, and feet burnt away, writhing upon the ground, embodied creatures were seen …”.
 
-**Word-by-word:** दग्धपक्षाक्षिचरणा (uncertain) · विचेष्टन्तो (to struggle + m. end (voc. / m. nom. sg.)) · महीतले (n. the surface of the earth (loc. sg.)) · तत्रतत्र (there + there) · स्म (indeed (past marker)) · दृस्यन्ते (they are seen) · विनस्यन्तः (uncertain) · शरीरिणः (embodied beings (nom. pl.))
+**Word-by-word:** दग्धपक्षाक्षिचरणाः (nom. pl. m. — with wings, eyes and feet burnt) · विचेष्टन्तः (pres. part. nom. pl. m. of वि + √चेष्ट् — writhing) · महीतले (loc. sg. n. — on the earth's surface) · तत्रतत्र (indecl. — here and there) · स्म (indecl. — indeed) · दृश्यन्ते (printed दृस्यन्ते, read दृश्यन्ते; pres. pass. 3 pl. of √दृश् — were seen) · विनश्यन्तः (printed विनस्यन्तः, read विनश्यन्तः; pres. part. nom. pl. m. of वि + √नश् — perishing) · शरीरिणः (nom. pl. m. of शरीरिन् — embodied creatures)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.252.8 at “and feet burnt away, writhing upon the ground”: the burning itself carries the verse's sensory weight.
 
@@ -147,7 +147,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** 1.252.9 is narrated action rather than speech: “In the heated ponds brought to a boil by”, unfolding as “In the heated ponds brought to a boil by the fire, turtles and fish were …”.
 
-**Word-by-word:** जलाशयेषु (f. a kind of grass (loc. pl.)) · तप्तेषु (f. heat (loc. pl.)) · क्वाथ्यमानेषु (uncertain) · वह्विना (uncertain) · गतसत्वाः (with life gone (nom. pl.)) · स्म (indeed (past marker)) · दृस्यन्ते (they are seen) · कूर्ममत्स्याः (m. a tortoise + f. a female fish (pl.)) · समन्ततः (together + m. end (than / from (abl.)))
+**Word-by-word:** जलाशयेषु (loc. pl. m. — in the ponds) · तप्तेषु (pp. loc. pl. n. of √तप् — heated) · क्वाथ्यमानेषु (pres. pass. part. loc. pl. n. of √क्वथ् — being boiled) · वह्निना (printed वह्विना, read वह्निना; instr. sg. m. of वह्नि — by the fire) · गतसत्वाः (nom. pl. m. — lifeless) · स्म (indecl. — indeed) · दृश्यन्ते (printed दृस्यन्ते, read दृश्यन्ते; pres. pass. 3 pl. of √दृश् — were seen) · कूर्ममत्स्याः (nom. pl. m. — turtles and fish) · समन्ततः (indecl. — all around)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.252.9 at “by the fire, turtles and fish were seen”: the burning itself carries the verse's sensory weight.
 
@@ -163,7 +163,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** 1.252.10 is narrated action rather than speech: “Other creatures in that forest, their bodies blazing bright”, unfolding as “Other creatures in that forest, their bodies blazing bright, appeared like embodied fires in that …”.
 
-**Word-by-word:** शरीरैरपरे (others (fell) with (their) bodies) · दीप्ैदेहवन्त (m. a light (loc. sg.) + body + forest (imper.)) · इवाग्रयः (like (arrows) at the tips (?) (OCR)) · अदृस्यन्त (they were seen) · वने (in the forest) · तत्र (there) · प्राणिनः (living beings (acc.)) · प्राणिसंक्षये (breath / life (loc. sg.) + m. complete destruction or consumption (loc. sg.))
+**Word-by-word:** शरीरैः (instr. pl. n. — with their bodies) · अपरे (nom. pl. m. — others) · दीप्तैः (instr. pl. n. of √दीप् — blazing) · देहवन्तः (nom. pl. m. — embodied) · इव (indecl. — like) · अग्नयः (printed अग्रयः, read अग्नयः; nom. pl. m. of अग्नि — fires) · अदृश्यन्त (printed अदृस्यन्त, read अदृश्यन्त; imperf. 3 pl. mid. of √दृश् — were seen) · वने (loc. sg. n. — in the forest) · तत्र (indecl. — there) · प्राणिनः (nom. pl. m. — creatures) · प्राणिसंक्षये (loc. sg. m. — in the destruction of life)
 
 **Imagery, sound & craft:** Fire is not decoration here: the blazing named in “their bodies blazing bright, appeared like embodied fires” is the eating, burning force the whole episode is organised around. (1.252.10)
 
@@ -179,7 +179,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** 1.252.11 proceeds by report: “Some birds that soared upward Pārtha sliced to pieces with his arrows and cast down …”, crystallised in “Some birds that soared upward Pārtha sliced to pieces”.
 
-**Word-by-word:** कांश्चिदुत्पततः (some flying up (acc. pl.)) · पार्थः (Pārtha (Arjuna)) · शरैः (with arrows) · संछिद्य (having cut up) · खण्डशः (uncertain) · पातयामास (sin (by (instr. f.)) + month) · विहगान्प्रदीप्ते (birds in the blazing (forest, acc. pl.)) · वसुरेतसि (m. fire or the god of fire (loc. sg.))
+**Word-by-word:** कांश्चित् (acc. pl. m. of कश्चिद् — some) · उत्पततः (pres. part. acc. pl. m. of उद् + √पत् — flying up) · पार्थः (nom. sg. m. — Pārtha) · शरैः (instr. pl. m. — with arrows) · संछिद्य (gerund of सम् + √छिद् — having cut) · खण्डशः (indecl. — piece by piece) · पातयामास (perfect 3 sg. of caus. √पत् — caused to fall) · विहगान् (acc. pl. m. — birds) · प्रदीप्ते (loc. sg. m. — blazing) · वसुरेतसि (loc. sg. m. of वसुरेतस् — in the fire)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.252.11 at “the blazing fire”: the burning itself carries the verse's sensory weight.
 
@@ -195,7 +195,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** Narration carries 1.252.12: the narration — “Their entire bodies bristling with arrows, uttering mighty cries” — with the circumstance “Their entire bodies bristling with arrows, uttering mighty cries, they leaped aloft in their agony …” setting the stage.
 
-**Word-by-word:** ते (they / your) · शराचितसर्वाङ्गा (covered with arrows + all limbs (f. nom. / instr. sg.)) · निनदन्तो (uncertain) · महारवान् (uncertain) · ऊर्ध्वमुत्पत्य (also f. the upper region (acc. sg.) + up + n. falling) · वेगेन (a stream (by (instr.))) · निपेतुः (m. N. of a man (loc. sg.) + but / indeed (nom. sg.)) · खाण्डवे (in Khāṇḍava (loc.)) · पुनः (again)
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · शराचितसर्वाङ्गाः (nom. pl. m. — with all limbs covered with arrows) · निनदन्तः (pres. part. nom. pl. m. of नि + √नद् — crying aloud) · महारवान् (acc. pl. m. — loud cries) · ऊर्ध्वम् (indecl. — upward) · उत्पत्य (gerund of उद् + √पत् — having sprung up) · वेगेन (instr. sg. m. — with speed) · निपेतुः (perfect 3 pl. of नि + √पत् — fell) · खाण्डवे (loc. sg. n. — in Khāṇḍava) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** 1.252.12 paints with “bristling with arrows, uttering mighty cries, they leaped”; the arrows there is the verse's visual anchor.
 
@@ -211,7 +211,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** Narration carries 1.252.13: the narration — “The dreadful clamor of the forest-dwellers struck down in” — with the circumstance “The dreadful clamor of the forest-dwellers struck down in flocks by arrows resounded like the …” setting the stage.
 
-**Word-by-word:** शरैरभ्याहतानां (of those struck by arrows (gen. pl.)) · च (and) · सङ्घशः (in hosts / crowds) · स्म (indeed (past marker)) · वनौकसाम् (uncertain) · विरावः (f. a wife you (pl.)) · शुश्रुवे (was heard) · घोरः (dreadful (m. nom. sg.)) · समुद्रस्येव (as (the roar) of the ocean) · मथ्यतः (from (the fire's) being churned / from churning (?))
+**Word-by-word:** शरैः (instr. pl. m. — by arrows) · अभ्याहतानाम् (pp. gen. pl. m. of अभि + आ + √हन् — struck) · च (indecl. — and) · सङ्घशः (indecl. — in hosts) · स्म (indecl. — indeed) · वनौकसाम् (gen. pl. m. of वनौकस् — of forest-dwellers) · विरावः (nom. sg. m. — clamor) · शुश्रुवे (perfect 3 sg. mid. of √श्रु — was heard) · घोरः (nom. sg. m. — dreadful) · समुद्रस्य (gen. sg. m. — of the ocean) · इव (indecl. — like) · मथ्यतः (pres. pass. part. gen. sg. m. of √मथ् — being churned)
 
 **Imagery, sound & craft:** The picture in 1.252.13 is “flocks by arrows resounded like the roar of” — the weapon in hand, concretely named rather than figuratively inflated.
 
@@ -227,7 +227,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** At 1.252.14 the telling itself moves: “Great tongues of flame from the blazing fire shot”; what has happened is “Great tongues of flame from the blazing fire shot up into the sky, causing extreme …”.
 
-**Word-by-word:** वहेश्चापि (and of fire too (gen.)) · प्रदीप्तस्य (f. light (of (gen. sg.))) · खमुत्पेतर्महार्चिषः (uncertain) · जनयामासुरुद्लेगं (uncertain) · सुमहान्तं (good / well + great + him / that) · दिवौकसाम् (of the sky-dwellers)
+**Word-by-word:** वह्नेः (printed वहेश्, read वह्नेः; gen. sg. m. of वह्नि — of the fire) · च (indecl. — and) · अपि (indecl. — also) · प्रदीप्तस्य (pp. gen. sg. m. of pra + √दीप् — blazing) · खम् (acc. sg. n. — sky) · उत्पेतुः (perfect 3 pl. of उद् + √पत् — sprang up) · महार्चिषः (nom. pl. m. — great flames) · जनयामासुः (perfect 3 pl. of caus. √जन् — produced) · उद्वेगम् (printed उद्लेगम्, read उद्वेगम्; acc. sg. m. — consternation) · सुमहान्तम् (acc. sg. m. — very great) · दिवौकसाम् (gen. pl. m. of दिवौकस् — of the heaven-dwellers)
 
 **Imagery, sound & craft:** Imagery at 1.252.14 gathers around “the blazing fire shot up into the sky”: the burning itself is what the eye is asked to rest on.
 
@@ -243,7 +243,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** What happens at 1.252.15: “Scorched by those flames, all the great-souled gods, preceded” — the narration presents Indra amid “Scorched by those flames, all the great-souled gods, preceded by the sages, then went together …”.
 
-**Word-by-word:** तेनार्चिषा (uncertain) · सुसन्तप्ता (good / well + he / that (acc. sg. (sandhi)) + f. heat (f. nom. / instr. sg.)) · देवाः (the gods) · सर्षिपुरोगमाः (uncertain) · ततो (then) · जग्मुर्महात्मानः (uncertain) · सर्व (all) · एव (even / just) · दिवौकसः (the sky-dwellers (gods)) · शतक्रतुं (Indra (-ṃ)) · सहस्राक्षं (the thousand-eyed one (Indra, acc.)) · देवेशमसुरार्दनम् (uncertain)
+**Word-by-word:** तेन (instr. sg. n. of तद् — by that) · अर्चिषा (instr. sg. n. of अर्चिस् — flame) · सुसन्तप्ताः (pp. nom. pl. m. of सु + सम् + √तप् — thoroughly scorched) · देवाः (nom. pl. m. — gods) · सर्षिपुरोगमाः (nom. pl. m. — preceded by sages) · ततः (indecl. — then) · जग्मुः (perfect 3 pl. of √गम् — went) · महात्मानः (nom. pl. m. — great-souled) · सर्वे (printed सर्व, read सर्वे; nom. pl. m. of सर्व — all) · एव (indecl. — indeed) · दिवौकसः (nom. pl. m. of दिवौकस् — heaven-dwellers) · शतक्रतुम् (acc. sg. m. of शतक्रतु — Śatakratu) · सहस्राक्षम् (acc. sg. m. — thousand-eyed) · देवेशम् (acc. sg. m. — lord of gods) · असुरार्दनम् (acc. sg. m. — destroyer of Asuras)
 
 **Imagery, sound & craft:** The picture in 1.252.15 is “Śatakratu, the thousand-eyed lord of the celestials, destroyer” — the sheer scale named, concretely named rather than figuratively inflated.
 
@@ -259,7 +259,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** At 1.252.16 The gods puts the question directly: “are all these mortals being burned by Agni? Has”. The verse is built around that asking.
 
-**Word-by-word:** किं (what? / why?) · न्विमे (uncertain) · मानवाः (do not / may not (acc. sg. (sandhi)) + m. favour (pl.)) · सर्वे (all) · दह्यन्ते (uncertain) · चित्रभानुना (uncertain) · कच्चिन्न (uncertain) · संक्षयः (together + decay / loss (m. nom. sg.)) · प्राप्तो (obtained) · लोकानाममरेश्वर (uncertain)
+**Word-by-word:** किम् (indecl. — why) · नु (indecl. — indeed) · इमे (nom. pl. m. of इदम् — these) · मानवाः (nom. pl. m. — men) · सर्वे (nom. pl. m. of सर्व — all) · दह्यन्ते (pres. pass. 3 pl. of √दह् — are being burned) · चित्रभानुना (instr. sg. m. of चित्रभानु — by Citrabhānu/Agni) · कच्चित् (indecl. — whether) · न (indecl. — not) · संक्षयः (nom. sg. m. — destruction) · प्राप्तः (pp. nom. sg. m. of pra + √आप् — has come) · लोकानाम् (gen. pl. m. — of the worlds) · अमरेश्वर (voc. sg. m. — O lord of the immortals)
 
 **Imagery, sound & craft:** 1.252.16 paints with “mortals being burned by Agni? Has the dissolution”; the burned there is the verse's visual anchor.
 
@@ -275,7 +275,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** 1.252.17 proceeds by report: “Hearing that from them and beholding it himself, the slayer of Vṛtra, borne by tawny …”, crystallised in “Hearing that from them and beholding it himself, the”.
 
-**Word-by-word:** तच्छुत्वा (having heard that) · वृत्रहा (a thunder-cloud + alas) · तेभ्यः (uncertain) · स्वयमेवान्ववेक्ष्य (uncertain) · च (and) · खाण्डवस्य (of Khāṇḍava) · विमोक्षार्थं (apart / very + for the sake of release (acc.) (acc. sg.)) · प्रययौ (set out) · हरिवाहनः (m. ‘ Viṣṇu -bearer’ (m. nom. sg.))
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — having heard) · वृत्रहा (nom. sg. m. of वृत्रहन् — slayer of Vṛtra) · तेभ्यः (abl. pl. m. of तद् — from them) · स्वयम् (indecl. — himself) · एव (indecl. — indeed) · अन्ववेक्ष्य (gerund of अनु + अव + √ईक्ष् — having beheld) · च (indecl. — and) · खाण्डवस्य (gen. sg. n. — of Khāṇḍava) · विमोक्षार्थम् (acc. sg. n. — for the rescue) · प्रययौ (perfect 3 sg. of pra + √या — set forth) · हरिवाहनः (nom. sg. m. — borne by tawny steeds)
 
 **Imagery, sound & craft:** The image-field of 1.252.17 is verbal: “Hearing that from them and beholding it himself” summons the scene by statement, not by figure.
 
@@ -291,7 +291,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** What happens at 1.252.18: “Filling the entire sky with a mighty host of” — the narration presents Indra amid “Filling the entire sky with a mighty host of manifold cloud-chariots, Vāsava, lord of the …”.
 
-**Word-by-word:** आकाशं (the ether (acc. sg.)) · समवाकीर्य (uncertain) · प्रववर्ष (forth / very + he rained) · सुरेश्वरः (m. a lord of the gods (m. nom. sg.))
+**Word-by-word:** आकाशम् (acc. sg. n. — sky) · समवाकीर्य (gerund of सम् + अव + आ + √कॄ — having filled) · प्रववर्ष (imperf. 3 sg. of pra + √वृष् — rained down) · सुरेश्वरः (nom. sg. m. — lord of the gods)
 
 **Imagery, sound & craft:** 1.252.18 paints with “pour down rain”; the rain there is the verse's visual anchor.
 
@@ -307,7 +307,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** What happens at 1.252.19: “Then, urged on by the king of the gods” — the narration presents the narration amid “Then, urged on by the king of the gods, the rain-clouds discharged hundreds of thousands …”.
 
-**Word-by-word:** ततोऽक्षमात्रा (then + m. a field + by the mother) · व्यसृजन्धाराः (uncertain) · शतसहस्रशः (any very large number + by thousands) · चोदिता (uncertain) · देवराजेन (m. ‘king of the gods’ (by (instr.))) · जलदाः (m. ‘water-giver’ (pl.)) · खाण्डवं (the Khāṇḍava forest) · प्रति (toward / each)
+**Word-by-word:** ततः (indecl. — then) · अक्षमात्राः (nom. pl. f. — as thick as chariot-axles) · व्यसृजन् (imperf. 3 pl. of वि + √सृज् — discharged) · धाराः (nom. pl. f. — torrents) · शतसहस्रशः (indecl. — by hundreds of thousands) · चोदिताः (printed चोदिता, read चोदिताः; pp. nom. pl. f. of √चुद् — urged) · देवराजेन (instr. sg. m. — by the king of gods) · जलदाः (nom. pl. m. — rain-clouds) · खाण्डवम् (acc. sg. n. — toward Khāṇḍava) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.252.19 at “gods, the rain-clouds discharged hundreds of thousands of”: the water set against the flames carries the verse's sensory weight.
 
@@ -323,7 +323,7 @@ The range opens at 1.252.1, where the narration are placed before us in “those
 
 **What happens:** 1.252.20 is narrated action rather than speech: “Yet before reaching the ground, those torrents evaporated right”, unfolding as “Yet before reaching the ground, those torrents evaporated right in the sky through the fiery …”.
 
-**Word-by-word:** असंप्राप्तास्तु (uncertain) · ता (f. Lakṣmī) · धारास्तेजसा (uncertain) · जातवेदसः (of Jātavedas (Agni, gen.)) · ख (sky / ether) · एव (even / just) · समशुष्यन्त (uncertain) · न (not) · काश्चित्पावकं (uncertain) · गताः (gone (pl.))
+**Word-by-word:** असंप्राप्ताः (nom. pl. f. — not reaching) · तु (indecl. — but) · ताः (nom. pl. f. of तद् — those) · धाराः (nom. pl. f. — torrents) · तेजसा (instr. sg. n. — by the fiery energy) · जातवेदसः (gen. sg. m. of जातवेदस् — of Jātavedas) · खे (printed ख, read खे; loc. sg. n. — in the sky) · एव (indecl. — indeed) · समशुष्यन्त (imperf. 3 pl. of सम् + √शुष् — dried up) · न (indecl. — not) · काश्चित् (nom. pl. f. of कश्चिद् — any) · पावकम् (acc. sg. m. — fire) · गताः (pp. nom. pl. f. of √गम् — reached)
 
 **Imagery, sound & craft:** Imagery at 1.252.20 gathers around “reached the fire”: the burning itself is what the eye is asked to rest on.
 

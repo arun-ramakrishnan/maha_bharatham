@@ -31,7 +31,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** Subhadrā is the mover at 1.241.21: “Long before, in Subhadrā’s presence, the”, which puts majesty on the table.
 
-**Word-by-word:** पाण्डवस्य (Pāṇḍava) · सुभद्रायाः (of Subhadrā) · सकाशे (sa—he / that + kāśe—‘the becoming visible) · तु (but / indeed) · यशस्विनः (the illustrious) · समुत्पत्तिः (rising together) · प्रभावश्च (pra—forth- + bhāvaś—state / feeling + ca—and) · गदेन (Gada) · कथितः (told) · पुरा (formerly)
+**Word-by-word:** पाण्डवस्य (gen. sg. m. of पाण्डव — of the Pāṇḍava) · सुभद्रायाः (gen. sg. f. of सुभद्रा — in Subhadrā’s) · सकाशे (loc. sg. m. of सकाश — presence) · तु (indecl. — and) · यशस्विनः (gen. sg. m. of यशस्विन् — of the illustrious) · समुत्पत्तिः (nom. sg. f. of समुत्पत्ति — the birth) · प्रभावः (nom. sg. m. of प्रभाव — majesty) · च (indecl. — and) · गदेन (instr. sg. m. of गद — by Gada) · कथितः (pp. nom. sg. m. of √कथ् (caus.) — had been recounted) · पुरा (indecl. — long before)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — majesty in “Long before, in Subhadrā’s presence, the”.
 
@@ -47,7 +47,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** 1.241.22 has Arjuna moves roar thunderbolt: “Hearing even the roar of a”.
 
-**Word-by-word:** श्रुत्वा (having heard) · चाशनिनिर्घोषं (ca—and + śani—N. of Śiva + nir—out- + ghoṣaṃ—indistinct noise) · केशवेनापि (uncertain) · धीमता (by the wise one) · उपमामर्जुनं (upa—near- + mām—me + arjunaṃ—Arjuna) · कृत्वा (having done / made) · विस्तरः (extensive) · कथितः (told) · पुरा (formerly)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — hearing) · च (indecl. — and) · अशनिनिर्घोषं (acc. sg. m. of अशनिनिर्घोष — the roar of a thunderbolt) · केशवेन (instr. sg. m. of केशव — by Keśava) · अपि (indecl. — too) · धीमता (instr. sg. m. of धीमत् — wise) · उपमां (acc. sg. f. of उपमा — standard of comparison) · अर्जुनं (acc. sg. m. of अर्जुन — Arjuna) · कृत्वा (gerund of √कृ — making) · विस्तरः (nom. sg. m. of विस्तर — in detail) · कथितः (pp. nom. sg. m. of √कथ् (caus.) — narrated) · पुरा (indecl. — previously)
 
 **Imagery, sound & craft:** The concrete detail is roar and thunderbolt: “Hearing even the roar of a”.
 
@@ -63,7 +63,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** The verse opens with Arjuna in play — “And among the Vṛṣṇi bowmen, angry” — before attention shifts to vṛṣṇi bowmen.
 
-**Word-by-word:** क्रुद्रमानप्रलापश्च (uncertain) · वृष्णीनामर्जुनं (vṛṣṇīn—a mare + ām—toward- + arjunaṃ—Arjuna) · प्रति (against-) · पौरुषं (uncertain) · चोपमां (uncertain) · कृत्वा (having done / made) · प्रावर्तत (uncertain) · धनुष्मताम् (dhan—aspirate of the preceding letter + uṣma—heat + tām—her / that)
+**Word-by-word:** क्रुद्धमानप्रलापः (printed क्रुद्रमानप्रलापश्च, read क्रुद्धमानप्रलापः; nom. sg. m. of क्रुद्धमानप्रलाप — angry boasts) · च (indecl. — and) · वृष्णीनाम् (gen. pl. m. of वृष्णि — of the Vṛṣṇis) · अर्जुनं (acc. sg. m. of अर्जुन — Arjuna) · प्रति (indecl. — around) · पौरुषं (acc. sg. n. of पौरुष — prowess) · च (indecl. — and) · उपमां (acc. sg. f. of उपमा — benchmark) · कृत्वा (gerund of √कृ — making) · प्रावर्तत (imperf. 3 sg. of प्र + √वृत् — continually revolved) · धनुष्मताम् (gen. pl. m. of धनुष्मत् — among the bowmen)
 
 **Imagery, sound & craft:** What the eye lands on is vṛṣṇi and bowmen — “And among the Vṛṣṇi bowmen, angry”.
 
@@ -79,7 +79,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** What moves at 1.241.24 is Arjuna with mutual quarrels in hand: “Even in mutual quarrels and disputes”.
 
-**Word-by-word:** अन्योन्यकलहे (mutual quarrel) · चापि (and also) · विवादे (contest at law) · चापि (and also) · वृष्णयः (the Vṛṣṇis) · अर्जुनोपि (uncertain) · न (not) · मे (my / to me) · तुल्यः (uncertain) · कुतस्त्वमिति (kut—a Sautra root + as—not- + tvam—you + iti—thus) · चाब्रुवन् (and they spoke)
+**Word-by-word:** अन्योन्यकलहे (loc. sg. m. of अन्योन्यकलह — in mutual quarrels) · च (indecl. — and) · अपि (indecl. — even) · विवादे (loc. sg. m. of विवाद — in disputes) · च (indecl. — and) · अपि (indecl. — even) · वृष्णयः (nom. pl. m. of वृष्णि — the Vṛṣṇis) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · अपि (indecl. — even) · न (indecl. — not) · मे (gen. sg. of अस्मद् — my) · तुल्यः (nom. sg. m. of तुल्य — equal) · कुतः (indecl. — what then) · त्वम् (nom. sg. of त्वद् — you) · इति (indecl. — thus) · च (indecl. — and) · अब्रुवन् (imperf. 3 pl. of √ब्रू — would declare)
 
 **Imagery, sound & craft:** “Even in mutual quarrels and disputes”: the visible furniture of the verse is mutual and quarrels.
 
@@ -95,7 +95,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** “And taking their newborn sons in” — so 1.241.25 sets Arjuna and sons arms in motion.
 
-**Word-by-word:** जातांश्च (uncertain) · पुत्रान्मह्मन्त (putrān—son + mahm—[ cf. Gk. μέγ-ας + anta—end) · आशिषो (blessings) · वृष्णयोऽब्रुवन् (vṛṣṇa—N. of a man + yo—who + saying) · अर्जुनस्य (Arjuna) · समो (equal) · वीर्ये (valor) · भव (be! / become) · तात (dear one) · धनुर्धरः (dhanur—in comp. for °नुस् + dhar—aspirate of the preceding letter + aḥ—not-)
+**Word-by-word:** जातान् (pp. acc. pl. m. of √जन् — newborn) · च (indecl. — and) · पुत्रान् (acc. pl. m. of पुत्र — sons) · मह्मन्त (printed मह्मन्त; form not recoverable) · आशिषः (acc. pl. f. of आशिस् — this blessing) · वृष्णयः (nom. pl. m. of वृष्णि — the Vṛṣṇis) · अब्रुवन् (imperf. 3 pl. of √ब्रू — would pronounce) · अर्जुनस्य (gen. sg. m. of अर्जुन — to Arjuna) · समः (nom. sg. m. of सम — equal) · वीर्ये (loc. sg. n. of वीर्य — in valor) · भव (imper. 2 sg. of √भू — become) · तात (voc. sg. m. of तात — my boy) · धनुर्धरः (nom. sg. m. of धनुर्धर — an archer)
 
 **Imagery, sound & craft:** The picture hangs on sons and arms, set down in “And taking their newborn sons in”.
 
@@ -111,7 +111,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** Here Subhadrā moves (beauty): “Therefore Subhadrā loved that bull of”.
 
-**Word-by-word:** तस्मात्सुभद्रा (uncertain) · चकमे (desired) · पौरुषाद्भरतर्षभम् (uncertain) · सत्यसन्धस्य (uncertain) · रूपेण (by form) · चातुर्येण (ca—and + tur—running a race + ye—who (pl.) + ṇa—not) · च (and) · मोहिता (stupefied)
+**Word-by-word:** तस्मात् (abl. sg. n. of तद् — therefore) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · चकमे (perf. 3 sg. middle of √कम् — loved) · पौरुषात् (abl. sg. n. of पौरुष — for his heroism) · भरतर्षभम् (acc. sg. m. of भरतर्षभ — that bull of the Bharatas) · सत्यसन्धस्य (gen. sg. m. of सत्यसन्ध — of the truth-bound warrior) · रूपेण (instr. sg. n. of रूप — by the beauty) · चातुर्येण (instr. sg. n. of चातुर्य — and skill) · च (indecl. — and) · मोहिता (pp. nom. sg. f. of √मुह् (caus.) — captivated)
 
 **Imagery, sound & craft:** Sound and surface meet in beauty: “Therefore Subhadrā loved that bull of”.
 
@@ -127,7 +127,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** 1.241.27 brings Subhadrā forward on guests heart — “Hearing of him from throngs of”.
 
-**Word-by-word:** चारणातिथिसंघानां (ca—and + raṇ—or रन् + āti—[ cf. ADi and Lat. anas + thi—aspirate of the preceding letter + saṃ—together- + ghānāṃ—a stroke) · गदस्य (Gada) · च (and) · निशम्य (having heard) · सा (she / that) · अदृष्टे (or अ॑-दृष्ट  unseen) · कृतभावाभूत्सुभद्रा (uncertain) · भरतर्षभे (O bull of the Bhāratas)
+**Word-by-word:** चारणातिथिसंघानां (gen. pl. m. of चारणातिथिसंघ — from throngs of bards and guests) · गदस्य (gen. sg. m. of गद — from Gada) · च (indecl. — and) · निशम्य (gerund of नि + √शम् — hearing) · सा (nom. sg. f. of तद् — she) · अदृष्टे (loc. sg. m. of अदृष्ट — even before seeing him) · कृतभावा (nom. sg. f. of कृतभावा — had fixed her heart) · अभूत् (aor. 3 sg. of √भू — became) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · भरतर्षभे (loc. sg. m. of भरतर्षभ — upon that bull of the Bharatas)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — guests and heart in “Hearing of him from throngs of”.
 
@@ -143,7 +143,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** Whoever was question (1.241.28): “Whoever was seen mentioning Kurujāṅgala in”.
 
-**Word-by-word:** कीर्तयन्दद्दशे (uncertain) · यो (who) · यः (who / which) · कर्थचित्कुरुजाङ्गलम् (uncertain) · तं (him / that) · तमेव (tam—him / that + eva—even / just) · तदा (then) · भद्रा (Bhadrā (Subhadrā)) · बीभत्सुं (Bībhatsu (Arjuna)) · स्म (indeed (past marker)) · हि (for / indeed) · पृच्छति (uncertain)
+**Word-by-word:** कीर्तयन् (pres. part. nom. sg. m. of √कीर्त् (caus.) — mentioning) · ददृशे (printed दद्दशे, read ददृशे; perf. 3 sg. pass. of √दृश् — was seen) · यः (nom. sg. m. of यद् — whoever) · यः (nom. sg. m. of यद् — whoever) · कथंचित् (indecl. — in any way) · कुरुजाङ्गलम् (acc. sg. n. of कुरुजाङ्गल — Kurujāṅgala) · तं (acc. sg. m. of तद् — him) · तम् (acc. sg. m. of तद् — him) · एव (indecl. — eagerly) · तदा (indecl. — then) · भद्रा (nom. sg. f. of भद्रा — Bhadrā) · बीभत्सुं (acc. sg. m. of बीभत्सु — about Bībhatsu) · स्म (indecl. — past marker) · हि (indecl. — indeed) · पृच्छति (pres. 3 sg. of √प्रच्छ् — would question)
 
 **Imagery, sound & craft:** The concrete detail is question: “Whoever was seen mentioning Kurujāṅgala in”.
 
@@ -159,7 +159,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** The move at 1.241.29 is Pāṇḍava's — “Through such continual hearing and continual”.
 
-**Word-by-word:** अभीक्षणश्रवणादेवमभीक्ष्णपरिपृच्छनात् (uncertain) · प्रत्यक्ष (prat—forth- + ya—who / which + kṣa—a field) · इव (like) · भद्रायाः (Bhadrā (Subhadrā)) · पाण्डवः (Pāṇḍava) · प्रत्यपद्यत (uncertain)
+**Word-by-word:** अभीक्षणश्रवणात् (abl. sg. n. of अभीक्षणश्रवण — through continual hearing) · एवम् (indecl. — such) · अभीक्ष्णपरिपृच्छनात् (abl. sg. n. of अभीक्ष्णपरिपृच्छन — continual inquiry) · प्रत्यक्ष (nom. sg. m. of प्रत्यक्ष — vividly present) · इव (indecl. — as though) · भद्रायाः (gen. sg. f. of भद्रा — before Bhadrā’s eyes) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava) · प्रत्यपद्यत (imperf. 3 sg. middle of प्रति + √पद् — became)
 
 **Imagery, sound & craft:** Pictured as “as though vividly present before Bhadrā’s eyes”, the verse lets eyes stand in for what is actually meant.
 
@@ -175,7 +175,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** At 1.241.30, Arjuna became — “Beholding his serpent-like arms scarred with” — and the turn falls on arms.
 
-**Word-by-word:** भुजौ (the hand) · भुजगसङ्काशौ (uncertain) · ज्याघातेन (uncertain) · किणीकृतौ (kiṇi—Achyranthes aspera + kṛtau—only ifc) · पार्थोऽयमिति (Pārtha (nom.) + ya—who / which + miti—accurate knowledge) · पश्यन्त्या (paś—only Pres. Ā. P. प॑श्यति + yant—in comp. for यद् + yā—who / which (f.)) · निःसंशयमजायत (niḥ—for निस् + saṃ—together- + śayam—a place of rest or repose + ajā—N. of Prakṛti + yata—which / that)
+**Word-by-word:** भुजौ (nom. du. m. of भुज — his arms) · भुजगसङ्काशौ (acc. du. m. of भुजगसङ्काश — serpent-like) · ज्याघातेन (instr. sg. m. of ज्याघात — from the bowstring’s strike) · किणीकृतौ (acc. du. m. of किणीकृत — scarred with calluses) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · अयं (nom. sg. m. of इदम् — this) · इति (indecl. — saying) · पश्यन्त्या (pres. part. instr. sg. f. of √दृश् — beholding) · निःसंशयम् (indecl. — beyond doubt) · अजायत (imperf. 3 sg. middle of √जन् — she became)
 
 **Imagery, sound & craft:** “like arms scarred with calluses from the bowstring’s strike, she”: the comparison carries the sense, arms supplying its weight.
 
@@ -191,7 +191,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** Subhadrā is the mover at 1.241.31: “Just as she had heard that”, which puts form delight on the table.
 
-**Word-by-word:** यथारूपं (in a suitable way) · हि (for / indeed) · शुश्राव (heard) · सुभद्रा (Subhadrā) · भरतर्षभम् (O bull of the Bhāratas) · तथारूपमवेक्ष्यैनं (uncertain) · परां (a foreign country) · प्रीतिमवाप (uncertain) · सा (she / that)
+**Word-by-word:** यथारूपं (indecl. — just as) · हि (indecl. — indeed) · शुश्राव (perf. 3 sg. of √श्रु — had heard) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · भरतर्षभम् (acc. sg. m. of भरतर्षभ — that bull of the Bharatas) · तथारूपम् (acc. sg. m. of तथारूप — of that very form) · अवेक्ष्य (gerund of अव + √ईक्ष् — seeing) · एनं (acc. sg. m. of एनद् — him) · परां (acc. sg. f. of परा — supreme) · प्रीतिं (acc. sg. f. of प्रीति — delight) · अवाप (aor. 3 sg. of √आप् — attained) · सा (nom. sg. f. of तद् — she)
 
 **Imagery, sound & craft:** The picture hangs on form and delight, set down in “Just as she had heard that”.
 
@@ -207,7 +207,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** 1.241.32 has the verse sat approaching questioned: “One day, approaching him as he”.
 
-**Word-by-word:** सा (she / that) · कदाचिदुपासीनं (kadā—when? + cid—in comp. for चित् + upāsīnaṃ—seated near) · प्रच्छ (prac—forth- + cha—the 7th consonant) · कुरुनन्दनम् (a descendant of Kuru) · कथं (how?) · देशाश्च (uncertain) · चरिता (gone) · नानाजनपदाः (na—not + na—not + jana—people + padāḥ—foot / word) · कथम् (how?)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · कदाचित् (indecl. — one day) · उपासीनं (pp. acc. sg. m. of उप + √आस् — as he sat) · पप्रच्छ (printed प्रच्छ, read पप्रच्छ; perf. 3 sg. of √प्रच्छ् — questioned) · कुरुनन्दनम् (acc. sg. m. of कुरुनन्दन — the scion of the Kurus) · कथं (indecl. — how) · देशाः (nom. pl. m. of देश — the countries) · च (indecl. — and) · चरिताः (pp. nom. pl. m. of √चर् — traversed) · नानाजनपदाः (nom. pl. m. of नानाजनपद — the various realms) · कथम् (indecl. — how)
 
 **Imagery, sound & craft:** Sound and surface meet in approaching and questioned: “One day, approaching him as he”.
 
@@ -223,7 +223,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** The verse opens with the verse in play — “How were the lakes, the rivers” — before attention shifts to forests quarters.
 
-**Word-by-word:** सरांसि (uncertain) · सरितश्चैव (saritaś—flowing + ca—and + iva—like) · वनानि (forests) · च (and) · कथं (how?) · यते (which / that) · दिशः (direction) · काश्च (uncertain) · कथं (how?) · प्राप्ताश्वरता (prāptā—reached + śva—in comp. for 1. श्वन् + ratā—N. of the mother of Day) · भवता (by you (hon.)) · सदा (always)
+**Word-by-word:** सरांसि (acc. pl. n. of सरस् — the lakes) · सरितः (acc. pl. f. of सरित् — the rivers) · च (indecl. — and) · एव (indecl. — too) · वनानि (acc. pl. n. of वन — the forests) · च (indecl. — and) · कथं (indecl. — how) · यते (voc. sg. m. of यत — O ascetic) · दिशः (acc. pl. f. of दिश् — the quarters) · काः (acc. pl. f. of किम् — which) · च (indecl. — and) · कथं (indecl. — how) · प्राप्ताः (pp. nom. pl. f. of प्र + √आप् — did you reach) · चरता (printed श्वरता, read चरता; pres. part. instr. sg. m. of √चर् — while wandering) · भवता (instr. sg. m. of भवत् — by you) · सदा (indecl. — ever)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — forests and quarters in “How were the lakes, the rivers”.
 
@@ -239,7 +239,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** It is Thus who carries 1.241.34, on delight: “Thus addressed by her, speaking much”.
 
-**Word-by-word:** स (he / that) · तथोक्तस्तदा (uncertain) · भद्रां (Bhadrā (Subhadrā)) · बहुनर्मामृतं (uncertain) · ब्रुवन् (saying) · उवाच (said) · परमप्रीतस्तथा (parama—supreme + prītas—pleased + tat—that + hā—alas) · बहुविधाः (bahuvi—containing many birds + dhāḥ—in 2. तिरो-धा॑) · कथाः (stories)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · तथोक्तः (nom. sg. m. of तथोक्त — thus addressed) · तदा (indecl. — then) · भद्रां (acc. sg. f. of भद्रा — to Bhadrā) · बहुनर्मामृतं (acc. sg. n. of बहुनर्मामृत — much witty nectar-sweet banter) · ब्रुवन् (pres. part. nom. sg. m. of √ब्रू — speaking) · उवाच (perf. 3 sg. of √वच् — related) · परमप्रीतः (nom. sg. m. of परमप्रीत — with supreme delight) · तथा (indecl. — many) · बहुविधाः (acc. pl. f. of बहुविधा — varied) · कथाः (acc. pl. f. of कथा — tales)
 
 **Imagery, sound & craft:** The concrete detail is delight: “Thus addressed by her, speaking much”.
 
@@ -255,7 +255,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** “Hearing his diverse accounts of his” — so 1.241.35 sets Thus and world maiden in motion.
 
-**Word-by-word:** निशम्य (having heard) · विविधं (various) · तस्य (of him / its) · लोके (in the world) · चरितमात्मनः (cari—an animal + tam—him / that + ātma—self + naḥ—our / us) · तथा (so / thus) · परिगतो (gone round or through) · भावः (state / feeling) · कन्यायाः (maiden) · समपद्यत (happened / became)
+**Word-by-word:** निशम्य (gerund of नि + √शम् — hearing) · विविधं (acc. sg. n. of विविध — diverse) · तस्य (gen. sg. m. of तद् — his) · लोके (loc. sg. m. of लोक — in the world) · चरितम् (acc. sg. n. of चरित — deeds) · आत्मनः (gen. sg. m. of आत्मन् — of himself) · तथा (indecl. — thus) · परिगतः (pp. nom. sg. m. of परि + √गम् — completely absorbed) · भावः (nom. sg. m. of भाव — heart) · कन्यायाः (gen. sg. f. of कन्या — of the maiden) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — became)
 
 **Imagery, sound & craft:** What the eye lands on is world and maiden — “Hearing his diverse accounts of his”.
 
@@ -271,7 +271,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** Here Subhadrā moves (festival): “Then on a certain festival juncture”.
 
-**Word-by-word:** पर्वसन्धौ (parva—in comp. for °वन् + san—in comp. for सत् + dhau—aspirate of the preceding letter) · तु (but / indeed) · कस्मिंश्चित्सुभद्रा (uncertain) · भरतर्षभम् (O bull of the Bhāratas) · रहस्येकान्तमासाद्य (rahas—a secret + ye—who (pl.) + kāntam—beloved + āsādya—= आ-सादयितव्य above) · हर्षमाणाऽभ्यभाषत (uncertain)
+**Word-by-word:** पर्वसन्धौ (loc. sg. m. of पर्वसन्धि — on a festival juncture) · तु (indecl. — then) · कस्मिंश्चित् (loc. sg. m. of कश्चित् — a certain) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · भरतर्षभम् (acc. sg. m. of भरतर्षभ — that bull of the Bharatas) · रहसि (loc. sg. n. of रहस् — in private) · एकान्तम् (indecl. — alone) · आसाद्य (gerund of आ + √सद् — finding) · हर्षमाणा (pres. part. nom. sg. f. of √हृष् — joyfully) · अभ्यभाषत (imperf. 3 sg. middle of अभि + √भाष् — addressed him)
 
 **Imagery, sound & craft:** “Then on a certain festival juncture”: the visible furniture of the verse is festival.
 
@@ -287,7 +287,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** 1.241.37 brings Thus forward on reverence wandered — “‘As your reverence wandered through the”.
 
-**Word-by-word:** यतिना (by the ascetic) · चरता (ca—and + ratā—N. of the mother of Day) · देशान्खाण्डवप्रस्थवासिनी (deśān—province + khāṇḍava—mn. sugar-candy + pras—forth- + tha—aspirate of the preceding letter + vāsinī—a Barleria with white flowers) · कच्चिद्भगवता (uncertain) · दृष्टा (having seen) · पृथाऽस्माकं (uncertain) · पितृष्वसा (pitṛṣ—du + vasā—व॑सा or वसा॑)
+**Word-by-word:** यतिना (instr. sg. m. of यति — as your reverence) · चरता (pres. part. instr. sg. m. of √चर् — wandered) · देशान् (acc. pl. m. of देश — through the lands) · खाण्डवप्रस्थवासिनी (nom. sg. f. of खाण्डवप्रस्थवासिनी — who dwells in Khāṇḍavaprastha) · कच्चित् (indecl. — perchance) · भगवता (instr. sg. m. of भगवत् — by your reverence) · दृष्टा (pp. nom. sg. f. of √दृश् — seen) · पृथा (nom. sg. f. of पृथा — Pṛthā) · अस्माकं (gen. pl. of अस्मद् — our) · पितृष्वसा (nom. sg. f. of पितृष्वसृ — paternal aunt)
 
 **Imagery, sound & craft:** The picture hangs on reverence and wandered, set down in “‘As your reverence wandered through the”.
 
@@ -303,7 +303,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** Yudhiṣṭhira moves rejoicing brothers (1.241.38): “Was Yudhiṣṭhira seen rejoicing with all”.
 
-**Word-by-word:** भ्रातृभिः (by brothers) · प्रीयते (is pleased) · सर्वर्दृष्टः (sarvar—all + dṛṣṭaḥ—seen) · कश्चिद्युधिष्ठिरः (uncertain) · कच्चिद्धर्मपरो (uncertain) · भीमो (Bhīma) · धर्मराजस्य (‘king of justice’) · धीमतः (intelligent)
+**Word-by-word:** भ्रातृभिः (instr. pl. m. of भ्रातृ — with all his brothers) · प्रीयते (pres. 3 sg. of √प्री — rejoicing) · सर्वैः (printed सर्वर्, read सर्वैः; instr. pl. m. of सर्व — all) · दृष्टः (pp. nom. sg. m. of √दृश् — seen) · कश्चित् (indecl. — was) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · कच्चित् (indecl. — and is) · धर्मपरः (nom. sg. m. of धर्मपर — devoted to dharma) · भीमः (nom. sg. m. of भीम — Bhīma) · धर्मराजस्य (gen. sg. m. of धर्मराज — of the King of Dharma) · धीमतः (gen. sg. m. of धीमत् — wise)
 
 **Imagery, sound & craft:** Sound and surface meet in rejoicing and brothers: “Was Yudhiṣṭhira seen rejoicing with all”.
 
@@ -319,7 +319,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** The move at 1.241.39 is Arjuna's — “Has Dhanañjaya completed his term of”.
 
-**Word-by-word:** निवृत्तसमयः (ni—down- + vṛtt—a troop of followers or soldiers + as—not- + am—not- + ayaḥ—going) · कच्चिदपराधाद्द्धनञ्जयः (uncertain) · नियमे (restraining) · कामभोगानां (pl. gratification of desires) · वर्तमानः (turning) · प्रिये (dear) · रतः (N. of the mother of Day)
+**Word-by-word:** निवृत्तसमयः (nom. sg. m. of निवृत्तसमय — completed his term) · कच्चित् (indecl. — has) · अपराधात् (abl. sg. m. of अपराध — for his transgression) · धनञ्जयः (nom. sg. m. of धनञ्जय — Dhanañjaya) · नियमे (loc. sg. m. of नियम — in the restraint) · कामभोगानां (gen. pl. m. of कामभोग — of sensual pleasures) · वर्तमानः (pres. part. nom. sg. m. of √वृत् — abiding) · प्रिये (loc. sg. n. of प्रिय — in what is dear) · रतः (pp. nom. sg. m. of √रम् — delights)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — penance in “Has Dhanañjaya completed his term of”.
 
@@ -335,7 +335,7 @@ The range opens at 1.241.21 with Subhadrā — long before, in Subhadrā’s pre
 
 **What happens:** At 1.241.40, Arjuna moves — “Where indeed does Pārtha wander today” — and the turn falls on hardship.
 
-**Word-by-word:** क्व (where?) · नु (now / indeed) · पार्थश्वरत्यद्य (pārtha—Pārtha (Arjuna) + śvar—in comp. for 1. श्वन् + atyad—rapid + ya—who / which) · बहिः (in comp. for बहि॑स्) · स (he / that) · वसतीर्वसन् (uncertain) · सुखोचितो (accustomed to comfort or happiness) · ह्यदुःखाहों (uncertain) · दीर्घबाहुररिन्दमः (dīrghabāhur—l° -armed + arin—‘having spokes’ + damaḥ—ifc. ‘taming)
+**Word-by-word:** क्व (indecl. — where) · नु (indecl. — indeed) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · चरति (pres. 3 sg. of √चर् — wanders) · अद्य (indecl. — today) · बहिः (indecl. — abroad) · स (nom. sg. m. of तद् — he) · वसतीः (acc. pl. f. of वसति — lodgings) · वसन् (pres. part. nom. sg. m. of √वस् — dwelling) · सुखोचितः (nom. sg. m. of सुखोचित — accustomed to comfort) · हि (indecl. — and) · अदुःखार्हः (printed अदुःखाहों, read अदुःखार्हः; nom. sg. m. of अदुःखार्ह — undeserving of hardship) · दीर्घबाहुः (nom. sg. m. of दीर्घबाहु — that long-armed) · अरिन्दमः (nom. sg. m. of अरिन्दम — subduer of foes)
 
 **Imagery, sound & craft:** The concrete detail is hardship: “Where indeed does Pārtha wander today”.
 

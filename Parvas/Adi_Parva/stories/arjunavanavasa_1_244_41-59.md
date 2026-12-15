@@ -31,7 +31,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** Andhakas is the mover at 1.244.41: “Those tigers among men, the mighty”, which puts tigers men on the table.
 
-**Word-by-word:** भेजिरे (they took (seats)) · पुरुषव्याघ्रा (tigers among men) · वृष्ण्यन्धकमहारथाः (vṛṣṇyan—manly + dhak—nom. fr. दघ् or दह् + am—not- + ahā—the serpent of the sky + rathāḥ—chariot) · सिंहासनानि (lion-thrones) · शतशो (uncertain) · धिष्ण्यानीव (dhiṣṇyā—a meteor + nīva—a species of tree) · हुताशनाः (fires (nom. pl.))
+**Word-by-word:** भेजिरे (perf. 3 pl. middle of √भज् — took their seats) · पुरुषव्याघ्राः (nom. pl. m. of पुरुषव्याघ्र — tigers among men) · वृष्ण्यन्धकमहारथाः (nom. pl. m. of वृष्ण्यन्धकमहारथ — mighty chariot-warriors of the Vṛṣṇis and Andhakas) · सिंहासनानि (acc. pl. n. of सिंहासन — upon those lion-thrones) · शतशः (indecl. — by the hundreds) · धिष्ण्यानि (acc. pl. n. of धिष्ण्य — upon their hearths) · इव (indecl. — like) · हुताशनाः (nom. pl. m. of हुताशन — sacrificial fires)
 
 **Imagery, sound & craft:** Pictured as “like sacrificial fires upon their hearths”, the verse lets tigers and men stand in for what is actually meant.
 
@@ -47,7 +47,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** 1.244.42 has the gods moves assembly gods: “When they were seated together like”.
 
-**Word-by-word:** तेषां (of them) · समुपविष्टानां (seated) · देवानामिव (devān—god + ām—toward- + iva—like) · सन्नये (san—in comp. for सत् + na—not + ye—who (pl.)) · आचख्यौ (uncertain) · चेष्टितं (set in motion) · जिष्णोः (Jiṣṇu (Arjuna)) · सभापालः (the keeper of a public) · सहानुगः (with followers)
+**Word-by-word:** तेषां (gen. pl. m. of तद् — of them) · समुपविष्टानां (pp. gen. pl. m. of सम् + उप + √विश् — when they were seated) · देवानाम् (gen. pl. m. of देव — of the gods) · इव (indecl. — like) · सन्नये (loc. sg. m. of सन्नय — an assembly) · आचख्यौ (perf. 3 sg. of आ + √ख्या — recounted) · चेष्टितं (acc. sg. n. of चेष्टित — the deed) · जिष्णोः (gen. sg. m. of जिष्णु — of Jiṣṇu) · सभापालः (nom. sg. m. of सभापाल — the warden of the hall) · सहानुगः (nom. sg. m. of सहानुग — accompanied by his attendants)
 
 **Imagery, sound & craft:** “like an assembly of the gods, the warden of the”: the comparison carries the sense, assembly and gods supplying its weight.
 
@@ -63,7 +63,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** The verse opens with Arjuna in play — “Hearing that, those Vṛṣṇi heroes, their” — before attention shifts to eyes.
 
-**Word-by-word:** तच्छुत्वा (having heard that) · वृष्णिवीरास्ते (vṛṣṇi—Vṛṣṇi + vīrās—N. of the wife of Bharad-vāja + te—they / your) · मदसंरक्तलोचनाः (mada—hilarity + saṃ—together- + raktalo—Sanseviera Roxburghiana + canāḥ—ifc) · अमृष्यमाणाः (am—not- + ṛṣya—ऋश्य or + māṇāḥ—a species of plant) · पार्थस्य (of Pārtha) · समुत्येतुरहङ्कृताः (uncertain)
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · श्रुत्वा (gerund of √श्रु — hearing) · वृष्णिवीराः (nom. pl. m. of वृष्णिवीर — Vṛṣṇi heroes) · ते (nom. pl. m. of तद् — those) · मदसंरक्तलोचनाः (nom. pl. m. of मदसंरक्तलोचना — their eyes reddened with wine) · अमृष्यमाणाः (pres. part. middle nom. pl. m. of अ + √मृष् — unable to brook) · पार्थस्य (gen. sg. m. of पार्थ — Pārtha’s) · समुत्पेतुः (printed समुत्येतुर्, read समुत्पेतुः; perf. 3 pl. of सम् + उत् + √पत् — sprang up) · अहङ्कृताः (nom. pl. m. of अहङ्कृत — filled with wounded pride)
 
 **Imagery, sound & craft:** The picture hangs on eyes, set down in “Hearing that, those Vṛṣṇi heroes, their”.
 
@@ -79,7 +79,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** What moves at 1.244.44 is the verse with yoke chariots in hand: “Yoke the chariots at once! Bring”.
 
-**Word-by-word:** योजयध्चं (uncertain) · रथानाशु (rathā—chariot + nāśu—flight) · प्रासानाहरतेति (uncertain) · च (and) · धनूंषि (bows) · च (and) · महार्हाणि (mahār—great + hā—alas + ṇi—down-) · कवचानि (kava—a form substituted for क + ca—and + ni—down-) · बृहन्ति (large) · च (and)
+**Word-by-word:** योजयध्वं (printed योजयध्चं, read योजयध्वं; imper. 2 pl. of √युज् (caus.) — Yoke) · रथान् (acc. pl. m. of रथ — the chariots) · आशु (indecl. — at once) · प्रासान् (acc. pl. m. of प्रास — the spears) · आहरत (imper. 2 pl. of आ + √हृ — Bring out) · इति (indecl. — they cried) · च (indecl. — and) · धनूंषि (acc. pl. n. of धनुस् — the bows) · च (indecl. — and) · महार्हाणि (acc. pl. n. of महार्ह — priceless) · कवचानि (acc. pl. n. of कवच — suits of mail) · बृहन्ति (acc. pl. n. of बृहत् — stout) · च (indecl. — and)
 
 **Imagery, sound & craft:** Sound and surface meet in yoke and chariots: “Yoke the chariots at once! Bring”.
 
@@ -95,7 +95,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** “Some shouted to their charioteers, “Hitch” — so 1.244.45 sets the verse and hands in motion.
 
-**Word-by-word:** सूतानुच्यक्रुशुः (uncertain) · केचिद्रथान्योजयतेति (ke—who? (pl.) + cid—in comp. for चित् + rathān—chariot + yo—who + jayat—victory + eti—arrival) · च (and) · स्वयं (himself) · च (and) · तुरगान्केचिदयुञ्जन्हेमभूषितान् (uncertain)
+**Word-by-word:** सूतान् (acc. pl. m. of सूत — to their charioteers) · उच्चक्रुशुः (printed उच्यक्रुशुः, read उच्चक्रुशुः; perf. 3 pl. of उद् + √क्रुश् — shouted) · केचित् (nom. pl. m. of कश्चित् — some) · रथान् (acc. pl. m. of रथ — the cars) · योजयत (imper. 2 pl. of √युज् (caus.) — Hitch) · इति (indecl. — saying) · च (indecl. — and) · स्वयं (indecl. — with their own hands) · च (indecl. — and) · तुरगान् (acc. pl. m. of तुरग — their steeds) · केचित् (nom. pl. m. of कश्चित् — others) · अयुञ्जन् (imperf. 3 pl. of √युज् — began yoking) · हेमभूषितान् (acc. pl. m. of हेमभूषित — gold-caparisoned)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — hands in “Some shouted to their charioteers, “Hitch”.
 
@@ -111,7 +111,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** Here the verse arose (banners men): “As chariots, coats of mail, and”.
 
-**Word-by-word:** रथेष्वानीयमानेषु (ratheṣ—on the chariot + vā—or + ni—down- + ya—who / which + māneṣu—a species of plant) · कवचेषु (mn) · ध्वजेषु (on the banners) · च (and) · अभिक्रन्दे (a shout) · नृवीराणां (uncertain) · तदासीत्तुमुलं (tad—that + āsīt—was + tum—but / indeed + ulaṃ—a kind of wild animal) · महत् (great)
+**Word-by-word:** रथेषु (loc. pl. m. of रथ — as chariots) · आनीयमानेषु (pres. part. pass. loc. pl. m. of आ + √नी — were being brought forth) · कवचेषु (loc. pl. n. of कवच — coats of mail) · ध्वजेषु (loc. pl. m. of ध्वज — banners) · च (indecl. — and) · अभिक्रन्दे (loc. sg. m. of अभिक्रन्द — amid the shouting) · नृवीराणां (gen. pl. m. of नृवीर — of those heroic men) · तदा (indecl. — then) · आसीत् (imperf. 3 sg. of √अस् — arose) · तुमुलं (nom. sg. n. of तुमुल — uproar) · महत् (nom. sg. n. of महत् — mighty)
 
 **Imagery, sound & craft:** The concrete detail is banners and men: “As chariots, coats of mail, and”.
 
@@ -127,7 +127,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** 1.244.47 brings Balarāma forward on garland flowers — “Then Balarāma, wearing his garland of”.
 
-**Word-by-word:** वनमाली (vanam—forest (acc.) + ālī—a woman's female friend) · ततः (then / from that) · क्षीबः (uncertain) · कैलासशिखरोपमः (kailā—patr. Pravar + sa—he / that + śikha—N. of a serpent-demon + ropam—acute or racking pain + aḥ—not-) · नीलवासा (ni—down- + lavā—cutting + sā—she / that) · मदोत्सिक्त (uncertain) · इदं (this) · वचनमब्रवीत् (vaca—speaking + nam—not + abravīt—spoke)
+**Word-by-word:** वनमाली (nom. sg. m. of वनमालिन् — wearing his garland of wild flowers) · ततः (indecl. — then) · क्षीबः (nom. sg. m. of क्षीब — flushed with wine) · कैलासशिखरोपमः (nom. sg. m. of कैलासशिखरोपम — towering like a peak of Mount Kailāsa) · नीलवासाः (nom. sg. m. of नीलवासस् — clad in blue garments) · मदोत्सिक्तः (nom. sg. m. of मदोत्सिक्त — brimming with spirited pride) · इदं (acc. sg. n. of इदम् — these) · वचनम् (acc. sg. n. of वचन — words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke)
 
 **Imagery, sound & craft:** The likeness “like a peak of Mount Kailāsa, clad in blue garments” fixes garland and flowers in the mind rather than stating it bare.
 
@@ -143,7 +143,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** Kṛṣṇa moves mind (1.244.48): “What are you doing, O foolish”.
 
-**Word-by-word:** किमिदं (kim—what? / why? + idaṃ—this) · कुरुथाप्रज्ञास्तूष्णींभूते (uncertain) · जनार्दने (Janārdana (Kṛṣṇa)) · अस्य (of this) · भावमविज्ञाय (bhāv—the shadow of a gnomon + ama—impetuosity + vijñ—[ cf. Germ. wîchen + āya—income) · संक्रुद्रा (saṃk—together- + rudrā—a species of creeping plant) · मोघगर्जिताः (uncertain)
+**Word-by-word:** किम् (indecl. — What) · इदं (acc. sg. n. of इदम् — this) · कुरुथ (pres. 2 pl. of √कृ — are you doing) · अप्रज्ञाः (voc. pl. m. of अप्रज्ञा — O foolish ones) · तूष्णींभूते (loc. sg. m. of तूष्णींभूत — sits silent) · जनार्दने (loc. sg. m. of जनार्दन — Janārdana) · अस्य (gen. sg. m. of इदम् — his) · भावम् (acc. sg. m. of भाव — inner mind) · अविज्ञाय (gerund of अव + वि + √ज्ञा — without knowing) · संक्रुद्धाः (nom. pl. m. of संक्रुद्ध — in rage) · मोघगर्जिताः (nom. pl. m. of मोघगर्जिता — roaring in vain)
 
 **Imagery, sound & craft:** “What are you doing, O foolish”: the visible furniture of the verse is mind.
 
@@ -159,7 +159,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** The move at 1.244.49 is the verse's — “Let this great-minded one first declare”.
 
-**Word-by-word:** एष (this one) · तावदभिप्रायमाख्यातु (tāvad—in comp. for °वत् + abhi—toward- + prā—forth- + ya—who / which + mā—do not / may not + khyātu—named) · स्वं (his own) · महामतिः (great-minded) · यदस्य (when) · रुचिरं (beautiful) · कर्तु (to do) · तत्कुरुध्वमतन्द्रिताः (tat—that + kurud—Kuru + hvam—a name + atandri—free from lassitude + tāḥ—they (f.))
+**Word-by-word:** एष (nom. sg. m. of एतद् — this) · तावत् (indecl. — first) · अभिप्रायम् (acc. sg. m. of अभिप्राय — intention) · आख्यातु (imper. 3 sg. of आ + √ख्या — declare) · स्वं (acc. sg. m. of स्व — his own) · महामतिः (nom. sg. m. of महामति — great-minded one) · यत् (acc. sg. n. of यद् — whatever) · अस्य (gen. sg. m. of इदम् — him) · रुचिरं (nom. sg. n. of रुचिर — pleases) · कर्तु (infinitive of √कृ — to do) · तत् (acc. sg. n. of तद् — that) · कुरुध्वम् (imper. 2 pl. of √कृ — carry out) · अतन्द्रिताः (nom. pl. m. of अतन्द्रित — without sloth)
 
 **Imagery, sound & craft:** The picture hangs on declare and intention, set down in “Let this great-minded one first declare”.
 
@@ -175,7 +175,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** At 1.244.50, Balarāma moves — “Hearing from the Plough-Wielder those words” — and the turn falls on words.
 
-**Word-by-word:** ततस्ते (tat—that + as—not- + te—they / your) · तद्धचः (tad—that + dha—aspirate of the preceding letter + caḥ—and) · श्रुत्वा (having heard) · ग्राह्मरूपं (uncertain) · हलायुधात् (Halāyudha (Balarāma)) · तूष्णींभूतास्ततः (uncertain) · सर्वे (all) · साधुसाध्विति (sā—she / that + dhu—= 1. धू q.v + sādhv—in comp. for साधु + iti—thus) · चाब्रुवन् (and they spoke)
+**Word-by-word:** ततः (indecl. — then) · ते (nom. pl. m. of तद् — they) · तद् (acc. sg. n. of तद् — those) · वचः (acc. sg. n. of वचस् — words) · श्रुत्वा (gerund of √श्रु — hearing) · ग्राह्यरूपं (printed ग्राह्मरूपं, read ग्राह्यरूपं; acc. sg. n. of ग्राह्यरूप — worthy of acceptance) · हलायुधात् (abl. sg. m. of हलायुध — from the Plough-Wielder) · तूष्णींभूताः (nom. pl. m. of तूष्णींभूत — fell silent) · ततः (indecl. — then) · सर्वे (nom. pl. m. of सर्व — all) · साधु (indecl. — Well spoken) · साधु (indecl. — Well spoken) · इति (indecl. — thus) · च (indecl. — and) · अब्रुवन् (imperf. 3 pl. of √ब्रू — cried)
 
 **Imagery, sound & craft:** Sound and surface meet in words: “Hearing from the Plough-Wielder those words”.
 
@@ -191,7 +191,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** the assembly is the mover at 1.244.51: “Hearing the measured words of the”, which puts words seats on the table.
 
-**Word-by-word:** (English-only verse; no store Sanskrit cell.)
+**Word-by-word:** समं (acc. sg. n. of सम — measured) · वचः (acc. sg. n. of वचस् — words) · निशम्य (gerund of नि + √शम् — hearing) · एव (indecl. — indeed) · बलदेवस्य (gen. sg. m. of बलदेव — of Baladeva) · धीमतः (gen. sg. m. of धीमत् — wise) · पुनः (indecl. — once more) · एव (indecl. — again) · सभामध्ये (loc. sg. n. of सभामध्य — in the midst of the assembly hall) · सर्वे (nom. pl. m. of सर्व — all) · ते (nom. pl. m. of तद् — of them) · समुपाविशन् (imperf. 3 pl. of सम् + उप + √विश् — took their seats)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — words and seats in “Hearing the measured words of the”.
 
@@ -207,7 +207,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** 1.244.52 has Balarāma spoke words worlds: “Then Rāma, scorcher of foes, spoke”.
 
-**Word-by-word:** समं (together / equally) · वचो (words) · निशम्यैव (ni—down- + śam—in comp. for 2. शम् + ya—who / which + iva—like) · बलदेवस्य (Baladeva) · धीमतः (intelligent) · पुनरेव (punar—again + eva—even / just) · सभामध्ये (in society) · सर्वे (all) · ते (they / your) · समुपाविशन् (settled down) · ततोऽब्रवीद्ासुदेवं (uncertain) · वचो (words) · रामः (Rāma) · परन्तपः (paran—supreme / other + tapaḥ—austerity) · त्रैलोक्यनाथ (‘ T° -lord’) · हे (O!) · कृष्ण (Kṛṣṇa) · भूतभव्यभविष्यकृत् (bhūtabhavya—past and future + bha—aspirate of ब + viṣya—worthy of poison + kṛt—only ifc) · किमवागुपविष्टोऽसि (kima—what? / why? + vāg—in comp. for वाच् + upa—near- + viṣṭo—the feces + N. of a river) · प्रेक्षमाणो (looking on) · जनार्दन (Janārdana (Kṛṣṇa))
+**Word-by-word:** ततः (indecl. — then) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · वासुदेवं (printed ्ासुदेवं, read वासुदेवं; acc. sg. m. of वासुदेव — to Vāsudeva) · वचः (acc. sg. n. of वचस् — these words) · रामः (nom. sg. m. of राम — Rāma) · परन्तपः (nom. sg. m. of परन्तप — scorcher of foes) · त्रैलोक्यनाथ (voc. sg. m. of त्रैलोक्यनाथ — O Lord of the Three Worlds) · हे (indecl. — O) · कृष्ण (voc. sg. m. of कृष्ण — Kṛṣṇa) · भूतभव्यभविष्यकृत् (voc. sg. m. of भूतभव्यभविष्यकृत् — maker of past, present, and future) · किम् (indecl. — why) · अवाक् (indecl. — speechless) · उपविष्टः (pp. nom. sg. m. of उप + √विश् — do you sit) · असि (pres. 2 sg. of √अस् — are) · प्रेक्षमाणः (pres. part. middle nom. sg. m. of प्र + √ईक्ष् — merely looking on) · जनार्दन (voc. sg. m. of जनार्दन — O Janārdana)
 
 **Imagery, sound & craft:** The concrete detail is words and worlds: “Then Rāma, scorcher of foes, spoke”.
 
@@ -223,7 +223,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** The verse opens with Arjuna in play — “yet that wicked-minded stain upon his” — before attention shifts to lineage honour.
 
-**Word-by-word:** सत्कृतस्त्वत्कृते (satkṛtas—done well + tvat—in comp. for 2. त्व॑ + kṛte—done / for) · पार्थः (Pārtha (Arjuna)) · सर्वैरस्माभिरच्युत (uncertain) · न (not) · च (and) · सोऽ्हति (N. of a river + striking) · तां (her / that) · पूजां (worship) · दुर्बुद्धिः (weak-mindedness) · कुलपांसनः (uncertain)
+**Word-by-word:** सत्कृतः (pp. nom. sg. m. of सत् + √कृ — was honoured) · त्वत्कृते (loc. sg. n. of त्वत्कृत — for your sake) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · सर्वैः (instr. pl. m. of सर्व — by all) · अस्माभिः (instr. pl. of अस्मद् — of us) · अच्युत (voc. sg. m. of अच्युत — O Acyuta) · न (indecl. — not) · च (indecl. — yet) · सः (nom. sg. m. of तद् — he) · अर्हति (pres. 3 sg. of √अर्ह् — deserve) · तां (acc. sg. f. of तद् — that) · पूजां (acc. sg. f. of पूजा — honour) · दुर्बुद्धिः (nom. sg. m. of दुर्बुद्धि — wicked-minded) · कुलपांसनः (nom. sg. m. of कुलपांसन — stain upon his lineage)
 
 **Imagery, sound & craft:** What the eye lands on is lineage and honour — “yet that wicked-minded stain upon his”.
 
@@ -239,7 +239,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** What moves at 1.244.54 is the verse with house in hand: “What man anywhere, deeming himself born”.
 
-**Word-by-word:** को (who?) · हि (for / indeed) · तत्रैव (tat—that + raiva—N. of a king) · भुक्त्वान्नं (uncertain) · भाजनं (bhā—the shadow of a gnomon + janaṃ—people) · भेत्तुम्हति (uncertain) · मन्यमानः (man—in comp. for 1. मद् + ya—who / which + mā—do not / may not + naḥ—our / us) · कुले (family) · जातमात्मानं (jātam—born + ātmānaṃ—himself) · पुरुषः (a person) · क्वचित् (uncertain)
+**Word-by-word:** कः (nom. sg. m. of किम् — what man) · हि (indecl. — ever) · तत्र (indecl. — anywhere) · एव (indecl. — just) · भुक्त्वा (gerund of √भुज् — having eaten) · अन्नं (acc. sg. n. of अन्न — meal) · भाजनं (acc. sg. n. of भाजन — vessel) · भेत्तुम् (infinitive of √भिद् — to break) · अर्हति (pres. 3 sg. of √अर्ह् — would) · मन्यमानः (pres. part. middle nom. sg. m. of √मन् — deeming) · कुले (loc. sg. n. of कुल — of a noble house) · जातम् (pp. acc. sg. m. of √जन् — born) · आत्मानम् (acc. sg. m. of आत्मन् — himself) · पुरुषः (nom. sg. m. of पुरुष — man) · क्वचित् (indecl. — anywhere)
 
 **Imagery, sound & craft:** “What man anywhere, deeming himself born”: the visible furniture of the verse is house.
 
@@ -255,7 +255,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** “Desiring a marriage alliance, and mindful” — so 1.244.55 sets the verse and alliance hospitality in motion.
 
-**Word-by-word:** इच्छन्नेव (uncertain) · हि (for / indeed) · संबन्धं (alliance) · कृतं (done) · पूर्वं (before) · च (and) · मानयन् (mā—do not / may not + na—not + yan—in comp. for यद्) · को (who?) · हि (for / indeed) · नाम (by name / indeed) · भवेनार्थी (uncertain) · साहसेन (sā—she / that + ha—indeed + sai—he / that + na—not) · समाचरेत् (uncertain)
+**Word-by-word:** इच्छन् (pres. part. nom. sg. m. of √इष् — desiring) · एव (indecl. — ever) · हि (indecl. — and) · संबन्धं (acc. sg. m. of संबन्ध — a marriage alliance) · कृतं (pp. acc. sg. m. of √कृ — shown) · पूर्वं (acc. sg. m. of पूर्व — already) · च (indecl. — and) · मानयन् (pres. part. nom. sg. m. of √मान् (caus.) — mindful) · कः (nom. sg. m. of किम् — who) · हि (indecl. — ever) · नाम (indecl. — indeed) · भवेन (instr. sg. m. of भव — prosperity) · अर्थी (nom. sg. m. of अर्थिन् — that seeks) · साहसेन (instr. sg. m. of साहस — with such reckless violence) · समाचरेत् (opt. 3 sg. of सम् + आ + √चर् — would act)
 
 **Imagery, sound & craft:** The picture hangs on alliance and hospitality, set down in “Desiring a marriage alliance, and mindful”.
 
@@ -271,7 +271,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** Here Subhadrā moves (death): “Disdaining us and showing no regard”.
 
-**Word-by-word:** सोऽवमन्य (N. of a river + having hemp) · तथाऽस्माकमनादृत्य (uncertain) · च (and) · केशवम् (Keśava (Kṛṣṇa)) · प्रसह्य (by force) · हतवानद्य (ha—indeed + tavān—your + adya—today) · सुभद्रां (Subhadrā) · मृत्युमात्मनः (mṛtyu—death + mā—do not / may not + tman—one's own person + aḥ—not-)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · अवमन्य (gerund of अव + √मन् — disdaining) · तथा (indecl. — thus) · अस्माकं (gen. pl. of अस्मद् — us) · अनादृत्य (gerund of अन + आ + √दृ — showing no regard) · च (indecl. — even) · केशवम् (acc. sg. m. of केशव — for Keśava) · प्रसह्य (gerund of प्र + √सह् — forcibly) · हृतवान् (printed हतवान्, read हृतवान्; pp. nom. sg. m. of √हृ — has carried off) · अद्य (indecl. — today) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · मृत्युम् (acc. sg. m. of मृत्यु — his own death) · आत्मनः (gen. sg. m. of आत्मन् — own)
 
 **Imagery, sound & craft:** Sound and surface meet in death: “Disdaining us and showing no regard”.
 
@@ -287,7 +287,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** 1.244.57 brings the verse forward on head — “How can I endure his having”.
 
-**Word-by-word:** कथं (how?) · हि (for / indeed) · शिरसो (= शिरस् in सहस्र-शिरसो दर q.v) · मध्ये (a young woman) · कृतं (done) · तेन (by him / thereby) · पदं (foot / word) · मम (my) · मर्षयिष्यामि (uncertain) · गोविन्द (Bṛhaspati) · पादस्पर्शमिवोरगः (uncertain)
+**Word-by-word:** कथं (indecl. — how) · हि (indecl. — can) · शिरसः (gen. sg. n. of शिरस् — head) · मध्ये (loc. sg. n. of मध्य — squarely upon) · कृतं (pp. acc. sg. n. of √कृ — having planted) · तेन (instr. sg. m. of तद् — by him) · पदं (acc. sg. n. of पद — foot) · मम (gen. sg. of अस्मद् — my) · मर्षयिष्यामि (fut. 1 sg. of √मर्ष् — I endure) · गोविन्द (voc. sg. m. of गोविन्द — O Govinda) · पादस्पर्शम् (acc. sg. m. of पादस्पर्श — the touch of a foot) · इव (indecl. — any more than) · उरगः (nom. sg. m. of उरग — a serpent)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — head in “How can I endure his having”.
 
@@ -303,7 +303,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** Arjuna moves earth (1.244.58): “This very day I alone shall”.
 
-**Word-by-word:** अद्य (today) · निष्कौरवामेकः (niṣ—for निस् + kauravā—Kaurava + me—my / to me + kaḥ—who? / what?) · करिष्यामि (I shall do) · वसुन्धराम् (uncertain) · न (not) · हि (for / indeed) · मे (my / to me) · मर्षणीयोऽयमर्जुनस्य (to be forgiven or pardoned + yam—whom + arjuna—Arjuna + sya—pron. base of 3rd person) · व्यतिक्रमः (going or passing by)
+**Word-by-word:** अद्य (indecl. — This very day) · निष्कौरवाम् (acc. sg. f. of निष्कौरवा — devoid of Kauravas) · एकः (nom. sg. m. of एक — alone) · करिष्यामि (fut. 1 sg. of √कृ — shall make) · वसुन्धराम् (acc. sg. f. of वसुन्धरा — the earth) · न (indecl. — not) · हि (indecl. — indeed) · मे (gen. sg. of अस्मद् — to me) · मर्षणीयः (nom. sg. m. of मर्षणीय — unendurable) · अयं (nom. sg. m. of इदम् — this) · अर्जुनस्य (gen. sg. m. of अर्जुन — of Arjuna) · व्यतिक्रमः (nom. sg. m. of व्यतिक्रम — transgression)
 
 **Imagery, sound & craft:** The concrete detail is earth: “This very day I alone shall”.
 
@@ -319,7 +319,7 @@ The range opens at 1.244.41 with Andhakas — those tigers among men, the mighty
 
 **What happens:** The move at 1.244.59 is the Yādava chiefs's — “As he thundered thus with a”.
 
-**Word-by-word:** तं (him / that) · तथा (so / thus) · गर्जमानं (thundering (acc.)) · तु (but / indeed) · मेघदुन्दुभिनिःस्वनम् (with a sound like storm-clouds and kettle-drums) · अन्वपद्यन्त (uncertain) · ते (they / your) · सर्वे (all) · भोजवृष्ण्यन्धकास्तदा (the Bhojas, Vṛṣṇis and Andhakas then)
+**Word-by-word:** तं (acc. sg. m. of तद् — him) · तथा (indecl. — thus) · गर्जमानं (pres. part. middle acc. sg. m. of √गर्ज् — thundering) · तु (indecl. — and) · मेघदुन्दुभिनिःस्वनम् (acc. sg. m. of मेघदुन्दुभिनिःस्वन — with a voice like storm-clouds and kettle-drums) · अन्वपद्यन्त (imperf. 3 pl. middle of अनु + √पद् — roared their approval) · ते (nom. pl. m. of तद् — they) · सर्वे (nom. pl. m. of सर्व — all) · भोजवृष्ण्यन्धकाः (nom. pl. m. of भोजवृष्ण्यन्धक — the Bhojas, Vṛṣṇis, and Andhakas) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The likeness “like storm-clouds and kettle-drums, all those Bhojas, Vṛṣṇis, an” fixes approval in the mind rather than stating it bare.
 

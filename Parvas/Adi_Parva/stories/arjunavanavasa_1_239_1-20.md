@@ -31,7 +31,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on festival: “After a few days, O best”.
 
-**Word-by-word:** ततः (then / from that) · कतिपयाहस्य (uncertain) · तस्मिन्नैवतके (tasmin—in him/that + na—not + iva—like + take—rushing along) · गिरौ (on the mountain) · वृष्ण्यन्धकानामभवदुत्सवो (vṛṣṇyandhakā—the Vṛṣṇis and Andhakas + nāma—by name / indeed + bhava—be! / become + dut—anxiety + sa—he / that + vo—your / you (pl.)) · नृपसत्तम (O best of kings)
+**Word-by-word:** ततः (indecl. — then) · कतिपयाहस्य (gen. sg. n. of कतिपयाहन् — after a few days) · तस्मिन् (loc. sg. m. of तद् — upon that) · रैवतके (printed नैवतके, read रैवतके; loc. sg. m. of रैवतक — Raivataka) · गिरौ (loc. sg. m. of गिरि — mountain) · वृष्ण्यन्धकानां (gen. pl. m. of वृष्ण्यन्धक — of the Vṛṣṇis and Andhakas) · अभवत् (imperf. 3 sg. of √भू — took place) · उत्सवः (nom. sg. m. of उत्सव — festival) · नृपसत्तम (voc. sg. m. of नृपसत्तम — O best of kings)
 
 **Imagery, sound & craft:** The picture hangs on festival, set down in “After a few days, O best”.
 
@@ -47,7 +47,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** 1.239.2 has the Yādava chiefs moves mountain festival: “There, during that mountain festival, the”.
 
-**Word-by-word:** तत्र (there) · दानं (gift) · दुर्वीरा (dur—hard- + vīrā—N. of the wife of Bharad-vāja) · ब्राह्मणेभ्यः (to the Brahmins) · सहस्रशः (by thousands) · भोजवृष्यन्धकाश्चैव (uncertain) · महे ([ cf. Gk. μέγ-ας) · तस्य (of him / its) · गिरेस्तदा (uncertain)
+**Word-by-word:** तत्र (indecl. — there) · दानं (acc. sg. n. of दान — gifts) · ददुः (printed दुर्, read ददुः; perf. 3 pl. of √दा — bestowed) · वीराः (printed वीरा, read वीराः; nom. pl. m. of वीर — heroes) · ब्राह्मणेभ्यः (dat. pl. m. of ब्राह्मण — upon the Brahmins) · सहस्रशः (indecl. — by thousands) · भोजवृष्ण्यन्धकाः (printed वृष्य, read वृष्णि; nom. pl. m. of भोजवृष्ण्यन्धक — the Bhojas, Vṛṣṇis and Andhakas) · च (indecl. — and) · एव (indecl. — indeed) · महे (loc. sg. m. of मह — at the festival) · तस्य (gen. sg. m. of तद् — that) · गिरेः (gen. sg. m. of गिरि — mountain) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Sound and surface meet in mountain and festival: “There, during that mountain festival, the”.
 
@@ -63,7 +63,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** The verse opens with Vaiśampāyana in play — “On every side of that mountain” — before attention shifts to mountain region.
 
-**Word-by-word:** प्रासादै (palace) · रत्नचित्रैश्च (uncertain) · गिरेस्तस्य (uncertain) · समन्ततः (N. of a grammar) · स (he / that) · देशः (country) · शोभितो (uncertain) · राजन्कल्पवृक्षैश्च (uncertain) · सर्वशः (from all sides)
+**Word-by-word:** प्रासादैः (instr. pl. m. of प्रासाद — with pavilions) · रत्नचित्रैः (instr. pl. m. of रत्नचित्र — jewel-decked) · च (indecl. — and) · गिरेः (gen. sg. m. of गिरि — of the mountain) · तस्य (gen. sg. m. of तद् — that) · समन्ततः (indecl. — on every side) · स (nom. sg. m. of तद् — that) · देशः (nom. sg. m. of देश — region) · शोभितः (pp. nom. sg. m. of √शुभ् — shone) · राजन् (voc. sg. m. of राजन् — O king) · कल्पवृक्षैः (instr. pl. m. of कल्पवृक्ष — with wish-fulfilling trees) · च (indecl. — and) · सर्वशः (indecl. — all around)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — mountain and region in “On every side of that mountain”.
 
@@ -79,7 +79,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** What moves at 1.239.4 is Vaiśampāyana with musicians played in hand: “dancers danced, and singers sang melodious”.
 
-**Word-by-word:** वादित्राणि (vādi—speaking + trāṇi—protected) · च (and) · तत्रान्ये (tatrān—there + ye—who (pl.)) · वादकाः (uncertain) · समवादयन् (uncertain) · ननृतुर्नर्तकाश्चैव (uncertain) · जगुर्गेयानि (uncertain) · गायनाः (a talker)
+**Word-by-word:** वादित्राणि (acc. pl. n. of वादित्र — instruments) · च (indecl. — and) · तत्र (indecl. — there) · अन्ये (nom. pl. m. of अन्य — other) · वादकाः (nom. pl. m. of वादक — musicians) · समवादयन् (imperf. 3 pl. of √वद् (caus.) — played) · ननृतुः (perf. 3 pl. of √नृत् — danced) · नर्तकाः (nom. pl. m. of नर्तक — dancers) · च (indecl. — and) · एव (indecl. — indeed) · जगुः (perf. 3 pl. of √गै — sang) · गेयानि (acc. pl. n. of गेय — songs) · गायनाः (nom. pl. m. of गायन — singers)
 
 **Imagery, sound & craft:** The concrete detail is musicians and played: “dancers danced, and singers sang melodious”.
 
@@ -95,7 +95,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** “Adorned youths of the mighty Vṛṣṇis” — so 1.239.5 sets the Yādava chiefs and gold in motion.
 
-**Word-by-word:** अलङ्गताः (uncertain) · कुमाराश्च (kum—an interjection g. चा दि + ārāś—a shoemaker's awl or knife + ca—and) · वृष्णीनां (of the Vṛṣṇis) · सुमहौजसाम् (su—well- + mahaujas—great might or power + ām—toward-) · यानैर्हाटक्चित्रैश्च (uncertain) · चञ्चूर्यन्ते (uncertain) · स्म (indeed (past marker)) · सर्वशः (from all sides)
+**Word-by-word:** अलङ्कृताः (printed अलङ्गताः, read अलङ्कृताः; pp. nom. pl. m. of अलम् + √कृ — adorned) · कुमाराः (nom. pl. m. of कुमार — youths) · च (indecl. — and) · वृष्णीनां (gen. pl. m. of वृष्णि — of the Vṛṣṇis) · सुमहौजसाम् (gen. pl. m. of सुमहौजस् — of mighty power) · यानैः (instr. pl. n. of यान — in chariots) · हाटकचित्रैः (printed हाटक्चित्रैश्, read हाटकचित्रैः; instr. pl. m. of हाटकचित्र — inlaid with gold) · च (indecl. — and) · चञ्चूर्यन्ते (pres. 3 pl. middle of the denominative चञ्चूर्य — moved about gleamingly) · स्म (indecl. — past marker) · सर्वशः (indecl. — on every side)
 
 **Imagery, sound & craft:** What the eye lands on is gold — “Adorned youths of the mighty Vṛṣṇis”.
 
@@ -111,7 +111,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** Here Townsfolk came (wives): “Townsfolk too came by the hundreds”.
 
-**Word-by-word:** पौराश्च (uncertain) · पादचारेण (pād—also ifc + acāre—not pretty + ṇa—not) · यानैरुद्यावचैस्तथा (uncertain) · सदाराः (accompanied by a wife) · सानुयात्राश्च (sā—she / that + nu—now / indeed + yātrāś—going + ca—and) · शतशोऽथ (uncertain) · सहस्रशः (by thousands)
+**Word-by-word:** पौराः (nom. pl. m. of पौर — townsfolk) · च (indecl. — too) · पादचारेण (instr. sg. m. of पादचार — on foot) · यानैः (instr. pl. n. of यान — in carriages) · उद्यावचैः (instr. pl. n. of उद्यावच — with festal provisions) · तथा (indecl. — as well) · सदाराः (nom. pl. m. of सदार — accompanied by their wives) · सानुयात्राः (nom. pl. m. of सानुयात्र — with their retinues) · च (indecl. — and) · शतशः (indecl. — by hundreds) · अथ (indecl. — and) · सहस्रशः (indecl. — by thousands)
 
 **Imagery, sound & craft:** “Townsfolk too came by the hundreds”: the visible furniture of the verse is wives.
 
@@ -127,7 +127,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** 1.239.7 brings Balarāma forward on plow-bearer flushed — “Then the mighty Plow-bearer (Balarāma), flushed”.
 
-**Word-by-word:** ततो (then) · हलधरः (‘plough-holder’) · क्षीबो (uncertain) · रेवतीसहितः (rev—or रेब् + ati—beyond- + sa—he / that + hitaḥ—a causeway) · प्रभुः (lord) · अनुगम्यमानो (anu—after- + gamya—to be gone or gone to + mā—do not / may not + no—not / nor) · गन्धवैरचरत्त्र (uncertain) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** ततः (indecl. — then) · हलधरः (nom. sg. m. of हलधर — the Plow-bearer) · क्षीबः (nom. sg. m. of क्षीब — flushed with honey-wine) · रेवतीसहितः (nom. sg. m. of रेवतीसहित — accompanied by Revatī) · प्रभुः (nom. sg. m. of प्रभु — the mighty one) · अनुगम्यमानः (pres. part. pass. nom. sg. m. of अनु + √गम् — attended) · गन्धर्वैः (printed गन्धवैः, read गन्धर्वैः; instr. pl. m. of गन्धर्व — by Gandharvas) · अचरत् (imperf. 3 sg. of √चर् — roamed) · तत्र (printed त्र, read तत्र; indecl. — there) · भारत (voc. sg. m. of भारत — O Bhārata)
 
 **Imagery, sound & craft:** The picture hangs on plow-bearer and flushed, set down in “Then the mighty Plow-bearer (Balarāma), flushed”.
 
@@ -143,7 +143,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** the Yādava chiefs moves women song (1.239.8): “Likewise the valiant Ugrasena, king of”.
 
-**Word-by-word:** तथैव (just so) · राजा (king) · वृष्णीनामुग्रसेनः (uncertain) · प्रतापवान् (valiant) · अनुगीयमानो (anugi—N. of an Apsaras + ya—who / which + mā—do not / may not + no—not / nor) · गन्ध्वैः (uncertain) · स्त्रीसहस्रसहायवान् (strī—woman + sa—he / that + ha—indeed + sras—falling + ahā—the serpent of the sky + yavān—the first half of a month)
+**Word-by-word:** तथा (indecl. — likewise) · एव (indecl. — indeed) · राजा (nom. sg. m. of राजन् — the king) · वृष्णीनाम् (gen. pl. m. of वृष्णि — of the Vṛṣṇis) · उग्रसेनः (nom. sg. m. of उग्रसेन — Ugrasena) · प्रतापवान् (nom. sg. m. of प्रतापवत् — the valiant) · अनुगीयमानः (pres. part. pass. nom. sg. m. of अनु + √गै — praised in song) · गन्धर्वैः (printed गन्ध्वैः, read गन्धर्वैः; instr. pl. m. of गन्धर्व — by Gandharvas) · स्त्रीसहस्रसहायवान् (nom. sg. m. of स्त्रीसहस्रसहायवत् — attended by a thousand women)
 
 **Imagery, sound & craft:** Sound and surface meet in women and song: “Likewise the valiant Ugrasena, king of”.
 
@@ -159,7 +159,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** The move at 1.239.9 is the brothers's — “Pradyumna (son of Rukmiṇī) and Sāmba”.
 
-**Word-by-word:** रौक्मिणेयश्च (‘descendant of Rukmiṇī ’ + ca—and) · साम्बश्च (uncertain) · क्षीबौ (uncertain) · समरदुर्मदौ (uncertain) · दिव्यमाल्याम्बरधरौ (divya—divine + mālyām—Trigonella Corniculata + bara—N. of Bala-rāma + dharau—‘bearer) · विजहातेऽमराविव (vi—apart- + jahā—N. of a plant + te—they / your + amarāv—the residence of Indra + iva—like)
+**Word-by-word:** रौक्मिणेयः (nom. sg. m. of रौक्मिणेय — Pradyumna) · च (indecl. — and) · साम्बः (nom. sg. m. of साम्ब — Sāmba) · च (indecl. — and) · क्षीबौ (nom. du. m. of क्षीब — flushed with wine) · समरदुर्मदौ (nom. du. m. of समरदुर्मद — fierce in battle) · दिव्यमाल्याम्बरधरौ (nom. du. m. of दिव्यमाल्याम्बरधर — wearing celestial garlands and garments) · विजहाते (perf 3 du middle of वि + √हा — sported) · अमरौ (nom. du. m. of अमर — two immortals) · इव (indecl. — like)
 
 **Imagery, sound & craft:** Pictured as “like two immortals”, the verse lets son and garments stand in for what is actually meant.
 
@@ -175,7 +175,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** At 1.239.10, Gada moves — “Akrūra and Sāraṇa, Gada, Babhru, and” — and the turn falls on akrūra sāraṇa.
 
-**Word-by-word:** अक्रूरः (not cruel) · सारणश्चैव (sā—she / that + raṇaś—battle + ca—and + iva—like) · गदो (Gada) · बन्धुर्विदूरथः (bandhur—connection + vidu—intelligent + rathaḥ—chariot) · निशठश्चारुदेष्णश्च (niśa—for निस् + ṭhaś—the aspirate of the preceding consonant + cāru—going + deṣṇaś—giving + ca—and) · पृथुर्विपृथुरेव (uncertain) · च (and)
+**Word-by-word:** अक्रूरः (nom. sg. m. of अक्रूर — Akrūra) · सारणः (nom. sg. m. of सारण — Sāraṇa) · च (indecl. — and) · एव (indecl. — also) · गदः (nom. sg. m. of गद — Gada) · बन्धुः (nom. sg. m. of बन्धु — Babhru) · विदूरथः (nom. sg. m. of विदूरथ — Vidūratha) · निशठः (nom. sg. m. of निशठ — Niśaṭha) · चारुदेष्णः (nom. sg. m. of चारुदेष्ण — Cārudeṣṇa) · च (indecl. — and) · पृथुः (nom. sg. m. of पृथु — Pṛthu) · विपृथुः (nom. sg. m. of विपृथु — Vipṛthu) · एव (indecl. — as well) · च (indecl. — and)
 
 **Imagery, sound & craft:** The concrete detail is akrūra and sāraṇa: “Akrūra and Sāraṇa, Gada, Babhru, and”.
 
@@ -191,7 +191,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** Vaiśampāyana is the mover at 1.239.11: “—Satyaka and Sātyaki, Bhaṅgakāra and Mahārava”, which puts satyaka sātyaki on the table.
 
-**Word-by-word:** सत्यकः (uncertain) · सात्यकिश्चैव (uncertain) · भङ्गकारमहारवौ (bhaṅ—aspirate of ब + gakāra—the letter ग + mah—[ cf. Gk. μέγ-ας + āra—brass + vau—indeed) · हार्दिक्य (patr. of Kṛta-varman) · उ्द्धवश्चैव (ud—up- + dhavaś—Grislea Tomentosa or Anogeissus Latifolia + ca—and + iva—like) · ये (who (pl.)) · चान्ये (and others) · नानुकीर्तिताः (na—not + nu—now / indeed + kīrti—good report + tāḥ—they (f.))
+**Word-by-word:** सत्यकः (nom. sg. m. of सत्यक — Satyaka) · सात्यकिः (nom. sg. m. of सात्यकि — Sātyaki) · च (indecl. — and) · एव (indecl. — also) · भङ्गकारमहारवौ (nom. du. m. of भङ्गकारमहारव — Bhaṅgakāra and Mahārava) · हार्दिक्यः (nom. sg. m. of हार्दिक्य — Hārdikya) · उद्धवः (nom. sg. m. of उद्धव — Uddhava) · च (indecl. — and) · एव (indecl. — also) · ये (nom. pl. m. of यद् — those who) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · न (indecl. — not) · अनुकीर्तिताः (pp. nom. pl. m. of अनु + √कीर्त् — named here)
 
 **Imagery, sound & craft:** What the eye lands on is satyaka and sātyaki — “—Satyaka and Sātyaki, Bhaṅgakāra and Mahārava”.
 
@@ -207,7 +207,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** 1.239.12 has Vaiśampāyana moves women festival: “surrounded each by women and Gandharvas”.
 
-**Word-by-word:** एते (these) · परिवृताः (surrounded) · स्रीभिर्गन्ध्वैश्च (uncertain) · पृथक्पृथक् (uncertain) · तमुत्सवं (uncertain) · रैवतके (on Mount Raivata) · शोभयाञ्चक्रिरे (uncertain) · तदा (then)
+**Word-by-word:** एते (nom. pl. m. of एतद् — these) · परिवृताः (pp. nom. pl. m. of परि + √वृ — surrounded) · स्त्रीभिः (instr. pl. f. of स्त्री — by women) · गन्धर्वैः (printed गन्ध्वैश्, read गन्धर्वैः; instr. pl. m. of गन्धर्व — and Gandharvas) · च (indecl. — and) · पृथक्पृथक् (indecl. — each separately) · तम् (acc. sg. m. of तद् — that) · उत्सवं (acc. sg. m. of उत्सव — festival) · रैवतके (loc. sg. m. of रैवतक — upon Mount Raivataka) · शोभयाञ्चक्रिरे (perf. 3 pl. of √शुभ् (caus.) — graced) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** “surrounded each by women and Gandharvas”: the visible furniture of the verse is women and festival.
 
@@ -223,7 +223,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** The verse opens with (Kṛṣṇa) in play — “after bestowing gifts upon the twice-born” — before attention shifts to wives gifts.
 
-**Word-by-word:** वासुदेवो (Vāsudeva) · ययौं (went) · तत्र (there) · सह (with) · सत्रीभिर्मुदान्वितः (uncertain) · दत्त्वा (having given) · दानं (gift) · द्विजातिभ्यः (to the twice-born) · परिव्राजमपश्यत (pari—around- + vrājam—a domestic cock + apaśyata—saw)
+**Word-by-word:** वासुदेवः (nom. sg. m. of वासुदेव — Vāsudeva) · ययौ (perf. 3 sg. of √या — went) · तत्र (indecl. — there) · सह (indecl. — together) · स्त्रीभिः (instr. pl. f. of स्त्री — with his wives) · मुदान्वितः (nom. sg. m. of मुदान्वित — joyfully) · दत्त्वा (gerund of √दा — having bestowed) · दानं (acc. sg. n. of दान — gifts) · द्विजातिभ्यः (dat. pl. m. of द्विजाति — upon the twice-born) · परिव्राजम् (acc. sg. m. of परिव्राज् — the wandering ascetic) · अपश्यत (imperf. 3 sg. of √दृश् — beheld)
 
 **Imagery, sound & craft:** The picture hangs on wives and gifts, set down in “after bestowing gifts upon the twice-born”.
 
@@ -239,7 +239,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** What moves at 1.239.14 is Kṛṣṇa with marvel-filled spectacle in hand: “While that wondrous, marvel-filled spectacle was”.
 
-**Word-by-word:** चित्रकौतूहले (citrakau—a painter + tu—but / indeed + hale—mn) · तस्मिन्वर्तमाने (tasmin—in him/that + varta—the urethra + māne—a species of plant) · महाद्धुते (mahād—great + dhu—= 1. धू q.v + te—they / your) · वासुदेवश्च (Vāsudeva (Kṛṣṇa) + ca—and) · पार्थश्च (and Pārtha) · सहितौ (accompanied) · परिजग्मतुः (pari—around- + jagmatuḥ—the two went)
+**Word-by-word:** चित्रकौतूहले (loc. sg. m. of चित्रकौतूहल — wondrous spectacle) · तस्मिन् (loc. sg. m. of तद् — that) · वर्तमाने (pres. part. loc. sg. m. of √वृत् — being underway) · महति (loc. sg. n. of महत् — great) · हुते (loc. sg. n. of हुत — offering) · वासुदेवः (nom. sg. m. of वासुदेव — Vāsudeva) · च (indecl. — and) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · च (indecl. — and) · सहितौ (nom. du. m. of सहित — together) · परिजग्मतुः (perf. 3 du. of परि + √गम् — wandered about)
 
 **Imagery, sound & craft:** Sound and surface meet in marvel-filled and spectacle: “While that wondrous, marvel-filled spectacle was”.
 
@@ -255,7 +255,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** “Strolling there, the two of them” — so 1.239.15 sets Vasudeva and strolling beheld in motion.
 
-**Word-by-word:** तत्र (there) · चङ्कममाणौ (uncertain) · तौ (the two / they) · वसुदेवसुतां (vas—[ cf. वसर् in वसर्-हन् + ud—up- + eva—even / just + su—well- + tāṃ—her / that) · शुभाम् (desire) · अलङ्गतां (uncertain) · सखीमध्ये (sa—he / that + khi—the second consonant of the alphabet + madhye—a young woman) · भद्रां (Bhadrā (Subhadrā)) · दृशतुस्तदा (dṛśa—look + tus—but / indeed + tadā—then)
+**Word-by-word:** तत्र (indecl. — there) · चङ्क्रममाणौ (printed चङ्कममाणौ, read चङ्क्रममाणौ; pres. part. middle nom. du. m. of √क्रम् (intens.) — strolling) · तौ (nom. du. m. of तद् — the two) · वसुदेवसुतां (acc. sg. f. of वसुदेवसुता — Vasudeva’s daughter) · अलङ्कृतां (printed अलङ्गतां, read अलङ्कृतां; pp. acc. sg. f. of अलम् + √कृ — beautifully adorned) · सखीमध्ये (loc. sg. n. of सखीमध्य — in the midst of her companions) · भद्रां (acc. sg. f. of भद्रा — Bhadrā) · ददृशतुः (printed दृशतुस्, read ददृशतुः; perf. 3 du. of √दृश् — beheld) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — strolling and beheld in “Strolling there, the two of them”.
 
@@ -271,7 +271,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** Here Arjuna arose (desire mind): “and Kṛṣṇa noticed Pārtha with his”.
 
-**Word-by-word:** दृष्ट्रैव (just seen (OCR variant)) · तामर्जुनस्य (tām—her / that + arjuna—Arjuna + sya—pron. base of 3rd person) · कन्दर्पः (a kind of time) · समजायत (sam—together- + ajā—N. of Prakṛti + yata—which / that) · तं (him / that) · तदैकाग्रमनसं (uncertain) · कृष्णः (Kṛṣṇa) · पार्थमलक्षयत् (pārtha—Pārtha (Arjuna) + mala—camphor + kṣa—a field + yat—which / that)
+**Word-by-word:** दृष्ट्वा (printed दृष्ट्रा, read दृष्ट्वा; gerund of √दृश् — having beheld) · एव (indecl. — the moment) · ताम् (acc. sg. f. of तद् — her) · अर्जुनस्य (gen. sg. m. of अर्जुन — of Arjuna) · कन्दर्पः (nom. sg. m. of कन्दर्प — desire) · समजायत (imperf. 3 sg. middle of सम् + √जन् — arose) · तं (acc. sg. m. of तद् — him) · तदा (indecl. — then) · एकाग्रमनसं (acc. sg. m. of एकाग्रमनस् — with mind fixed single-pointedly) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · पार्थम् (acc. sg. m. of पार्थ — Pārtha) · अलक्षयत् (imperf. 3 sg. of √लक्ष् (caus.) — noticed)
 
 **Imagery, sound & craft:** The concrete detail is desire and mind: “and Kṛṣṇa noticed Pārtha with his”.
 
@@ -287,7 +287,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** That tiger among men declares men mind outright: “That tiger among men spoke as”.
 
-**Word-by-word:** अब्रवीत्पुरुषव्याघ्रः (abravīt—spoke + puruṣa—a person + vyāghraḥ—a tiger) · प्रहसन्निव (as if laughing) · भारत (Bhārata (descendant of Bharata)) · वनेचरस्य (vane—in the forest + ca—and + rasya—juicy) · किमिदं (kim—what? / why? + idaṃ—this) · कामेनालोड्यते (kāmen—according to desire + āloḍya—p. having stirred up or mixed + te—they / your) · मनः (mind)
+**Word-by-word:** अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · पुरुषव्याघ्रः (nom. sg. m. of पुरुषव्याघ्र — tiger among men) · प्रहसन् (pres. part. nom. sg. m. of प्र + √हस् — smiling playfully) · इव (indecl. — as if) · भारत (voc. sg. m. of भारत — O Bhārata) · वनेचरस्य (gen. sg. m. of वनेचर — of a forest-dweller) · किम् (nom. sg. n. of किम् — how) · इदं (nom. sg. n. of इदम् — this) · कामेन (instr. sg. m. of काम — by love) · आलोड्यते (pres. 3 sg. pass. of आ + √लुड् — is churned) · मनः (nom. sg. n. of मनस् — mind)
 
 **Imagery, sound & craft:** Pictured as “as if smiling playfully, O Bhārata: “How is it that”, the verse lets men and mind stand in for what is actually meant.
 
@@ -303,7 +303,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** That tiger among men moves sister name (1.239.18): “If your heart is set on”, and then _†_ Subhadrā by name—good fortune to you!—the beloved daughter of my father.
 
-**Word-by-word:** ममैषा (mama—my + iṣā—seeking) · भगिनी (uncertain) · पार्थ (Pārtha (Arjuna)) · सारणस्य (stretching out) · सहोदरी (sa—he / that + hau—and होहौ ind. vocative particles + darī—a hole in the ground) · सुभद्रा (Subhadrā) · नाम (by name / indeed) · भद्रं (good / auspicious) · ते (they / your) · पितुमे (pitu—once n + me—my / to me) · दयिता (a wife) · सुता (daughter) · यदि (if) · ते (they / your) · वर्तते (varta—the urethra + te—they / your) · बुद्धिर्वक्ष्यामि (buddhir—intellect + vakṣ—[ cf. Gk. ἀέξω + yāmi—a road) · पितरं (father) · स्वयम् (himself / herself)
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · एषा (nom. sg. f. of एतद् — this) · भगिनी (nom. sg. f. of भगिनी — sister) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · सारणस्य (gen. sg. m. of सारण — of Sāraṇa) · सहोदरी (nom. sg. f. of सहोदरी — full sister) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · नाम (indecl. — by name) · भद्रं (nom. sg. n. of भद्र — good fortune) · ते (gen. sg. of त्वद् — to you) · पितुः (printed पितुम्, read पितुः; gen. sg. m. of पितृ — of my father) · मे (gen. sg. of अस्मद् — my) · दयिता (nom. sg. f. of दयिता — beloved) · सुता (nom. sg. f. of सुता — daughter) · यदि (indecl. — if) · ते (gen. sg. of त्वद् — your) · वर्तते (pres. 3 sg. middle of √वृत् — is set) · बुद्धिः (nom. sg. f. of बुद्धि — heart) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall speak) · पितरं (acc. sg. m. of पितृ — to my father) · स्वयं (indecl. — myself)
 
 **Imagery, sound & craft:** “If your heart is set on”: the visible furniture of the verse is sister and name.
 
@@ -319,7 +319,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** The voice here is Arjuna's, fixed on sister beauty: “Daughter of Vasudeva and sister of”.
 
-**Word-by-word:** दुहिता (daughter) · वसुदेवस्य (Vasudeva) · वासुदेवस्य (of Vāsudeva) · च (and) · स्वसा (sister) · रूपेण (by form) · चैषा (and this) · संपन्ना (fallen or turned out well) · कमिवैषा (uncertain) · न (not) · मोहयेत् (uncertain)
+**Word-by-word:** दुहिता (nom. sg. f. of दुहितृ — daughter) · वसुदेवस्य (gen. sg. m. of वसुदेव — of Vasudeva) · वासुदेवस्य (gen. sg. m. of वासुदेव — of Vāsudeva) · च (indecl. — and) · स्वसा (nom. sg. f. of स्वसृ — sister) · रूपेण (instr. sg. n. of रूप — in beauty) · च (indecl. — and) · एषा (nom. sg. f. of एतद् — this one) · संपन्ना (pp. nom. sg. f. of सम् + √पद् — endowed) · कम् (acc. sg. m. of किम् — whom) · इव (indecl. — indeed) · एषा (nom. sg. f. of एतद् — she) · न (indecl. — not) · मोहयेत् (opt. 3 sg. of √मुह् (caus.) — would enchant)
 
 **Imagery, sound & craft:** The picture hangs on sister and beauty, set down in “Daughter of Vasudeva and sister of”.
 
@@ -335,7 +335,7 @@ The range opens at 1.239.1 with the Yādava chiefs — after a few days, O best 
 
 **What happens:** At 1.239.20, Arjuna moves — “Every blessing in my life would” — and the turn falls on blessing life.
 
-**Word-by-word:** कृतमेव (kṛt—only ifc + am—not- + eva—even / just) · तु (but / indeed) · कल्याणं (auspicious) · सर्वं (all / everything) · मम (my) · भवे्द्भुवम् (uncertain) · यदि (if) · स्यान्मम (syān—pron. base of 3rd person + mama—my) · वारष्णेयी (uncertain) · महिषीयं (mah—[ cf. Gk. μέγ-ας + iṣi—seeking + yaṃ—whom) · स्वसा (sister) · तव (your)
+**Word-by-word:** कृतम् (pp. nom. sg. n. of √कृ — accomplished) · एव (indecl. — surely) · तु (indecl. — indeed) · कल्याणं (nom. sg. n. of कल्याण — blessing) · सर्वं (nom. sg. n. of सर्व — every) · मम (gen. sg. of अस्मद् — my) · भवेत् (opt. 3 sg. of √भू — would be) · ध्रुवम् (printed भुवम्, read ध्रुवम्; indecl. — surely) · यदि (indecl. — if) · स्यात् (opt. 3 sg. of √अस् — were) · मम (gen. sg. of अस्मद् — my) · वार्ष्णेयी (nom. sg. f. of वार्ष्णेयी — Vārṣṇeyī) · महिषी (nom. sg. f. of महिषी — queen) · इयं (nom. sg. f. of इदम् — this) · स्वसा (nom. sg. f. of स्वसृ — sister) · तव (gen. sg. of त्वद् — your)
 
 **Imagery, sound & craft:** Sound and surface meet in blessing and life: “Every blessing in my life would”.
 

@@ -19,7 +19,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** What happens at 1.205.41 is The narrator's move: “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, slayer of foes; thereupon …”
 
-**Word-by-word:** दुर्योधनममित्रप्नं (uncertain) · धर्मराजो (Dharmarāja (Yudhiṣṭhira)) · युधिष्ठिरः (Yudhiṣṭhira) · ततो (then) · दुर्योधनः (Duryodhana) · क्रुद्धो (uncertain) · दण्डाहत (uncertain) · इवोरगः (uncertain)
+**Word-by-word:** दुर्योधनम् (acc. sg. m. — Duryodhana) · अमित्रघ्नम् (printed अमित्रप्नं, read अमित्रघ्नम्; acc. sg. m. — slayer of foes) · धर्मराजो (nom. sg. m. — Dharmarāja (Yudhiṣṭhira)) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · ततो (indecl. — then) · दुर्योधनः (nom. sg. m. — Duryodhana) · क्रुद्धो (printed क्रुद्धो, read क्रुद्धः; pp. nom. sg. m. of √क्रुध् — enraged) · दण्डाहत (printed दण्डाहत, read दण्डाहतः; pp. nom. sg. m. of √हन् — struck by a staff) · इव (indecl. — like) · उरगः (nom. sg. m. — serpent)
 
 **Imagery, sound & craft:** The line “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, slayer of foes; thereupon” gives 1.205.41 its picture — the weight falls on ‘dharmarāja’
 
@@ -35,7 +35,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** The narrative takes the scene at 1.205.42: “He fought back against the king with supreme …”
 
-**Word-by-word:** प्रत्ययुध्यत (uncertain) · राजानं (king (acc.)) · यत्नं (which / that + not (acc. sg.)) · परममास्थितः (supreme + do not / may not + standing) · छित्त्वा (uncertain) · राजा (king) · धनुः (bow) · सज्यं (strung (bow)) · धार्तराष्ट्रस्य (… + of this (partial compound)) · संयुगे (in battle)
+**Word-by-word:** प्रत्ययुध्यत (imperf. 3 sg. of √युध् — fought back) · राजानं (acc. sg. m. — king (acc.)) · यत्नं (acc. sg. m. — effort) · परमम् (acc. sg. m. — supreme) · आस्थितः (pp. nom. sg. m. of √स्था — undertaking) · छित्त्वा (gerund of √छिद् — having severed) · राजा (nom. sg. m. — king) · धनुः (acc. sg. n. — bow) · सज्यं (acc. sg. n. — strung) · धार्तराष्ट्रस्य (gen. sg. m. — of Dhṛtarāṣṭra’s son) · संयुगे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** The verse paints “He fought back against the king with supreme” (1.205.42) — the weight falls on ‘fought’
 
@@ -51,7 +51,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** The action at 1.205.43: The narrative continues in the assembly, saying “the king showered him with torrents of arrows …”
 
-**Word-by-word:** अभ्यवर्षच्छरौघैस्तं (uncertain) · स (he / that) · हित्वा (having left) · प्राद्रवद्रणम् (uncertain) · दुःशासनस्तु (uncertain) · संक्रुद्धः (uncertain) · सहदेवेन (Sahadeva (instr. sg.)) · पार्थिव (earth-lord / king)
+**Word-by-word:** अभ्यवर्षत् (imperf. 3 sg. of √वृष् — showered) · शरौघैः (instr. pl. m. — with torrents of arrows) · तम् (acc. sg. m. — him) · स (nom. sg. m. — he / that) · हित्वा (gerund of √हा — having left) · प्राद्रवत् (imperf. 3 sg. of √द्रु — fled) · रणम् (acc. sg. m. — the fray) · दुःशासनः (nom. sg. m. — Duḥśāsana) · तु (indecl. — but) · संक्रुद्धः (pp. nom. sg. m. of √क्रुध् — enraged) · सहदेवेन (instr. sg. m. — Sahadeva (instr. sg.)) · पार्थिव (voc. sg. m. — O monarch)
 
 **Imagery, sound & craft:** Sound and sight meet in “the king showered him with torrents of arrows” (1.205.43): the weight falls on ‘showered’
 
@@ -67,7 +67,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** 1.205.44 records The narrative continues in the assembly — “Having fought for a long time, vanquished by …”
 
-**Word-by-word:** युद्धा (battle (nom. sg. f. / instr.)) · च (and) · सुचिरं (good / well + for a long time) · कालं (time (acc.)) · सहदेवेन (Sahadeva (instr. sg.)) · निर्जितः (uncertain) · उत्सृज्य (uncertain) · च (and) · धनुः (bow) · सङ्को (uncertain) · जानुभ्यामवनीं (uncertain) · गतः (gone) · उत्थाय (having risen) · सोऽभिदुद्राव (uncertain) · सोसिं (uncertain) · जग्राह (seized) · चर्म (uncertain) · च (and)
+**Word-by-word:** युद्धा (printed युद्धा, read युद्ध्वा; gerund of √युध् — having fought) · च (indecl. — and) · सुचिरं (acc. sg. m. — very long) · कालं (acc. sg. m. — time) · सहदेवेन (instr. sg. m. — Sahadeva (instr. sg.)) · निर्जितः (pp. nom. sg. m. of √जि — vanquished) · उत्सृज्य (gerund of √सृज् — having dropped) · च (indecl. — and) · धनुः (acc. sg. n. — bow) · सङ्को (printed सङ्को, read सङ्ख्ये; loc. sg. m. — in combat) · जानुभ्याम् (instr. du. n. — on his knees) · अवनीं (printed अवनीं, read अवनीम्; acc. sg. f. — to the earth) · गतः (pp. nom. sg. m. of √गम् — gone) · उत्थाय (gerund — having risen) · सः (nom. sg. m. — he) · अभिदुद्राव (perfect 3 sg. of √द्रु — charged) · सः (nom. sg. m. — he) · असिम् (printed असिं, read असिम्; acc. sg. m. — sword) · जग्राह (perfect 3 sg. of √ग्रह् — seized) · चर्म (acc. sg. n. — shield) · च (indecl. — and)
 
 **Imagery, sound & craft:** Imagery in 1.205.44: “Having fought for a long time, vanquished by” — the weight falls on ‘fought’
 
@@ -83,7 +83,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** In 1.205.45 The narrative continues, and the line runs “That Kaurava was restrained by Vikarṇa and Citrasena …”
 
-**Word-by-word:** विकर्णचित्रसेनाभ्यां (uncertain) · निगृहीतश्च (uncertain) · कौरवः (Kaurava (nom. sg.)) · मा (do not / may not) · युद्धरमिति (battle + … (partial compound) + thus) · कौरव्य (O descendant of Kuru) · ब्राह्मणेनाबलेन (Brahmin (loc. sg.) + … + with strength (partial compound)) · वै (indeed)
+**Word-by-word:** विकर्णचित्रसेनाभ्यां (instr. du. m. — by Vikarṇa and Citrasena) · निगृहीतः (pp. nom. sg. m. of √ग्रह् — restrained) · च (indecl. — and) · कौरवः (nom. sg. m. — Kaurava (nom. sg.)) · मा (indecl. — do not) · युद्धम् (printed युद्धरम्, read युद्धम्; acc. sg. n. — battle) · इति (indecl. — thus) · कौरव्य (voc. sg. m. — O descendant of Kuru) · ब्राह्मणेन (instr. sg. m. — with a Brāhmaṇa) · अबलेन (instr. sg. m. — powerless) · वै (indecl. — indeed)
 
 **Imagery, sound & craft:** The line “That Kaurava was restrained by Vikarṇa and Citrasena” gives 1.205.45 its picture — the weight falls on ‘kaurava’
 
@@ -99,7 +99,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** 1.205.46 turns on The narrative's words: “Duḥsaha and Nakula were both poised to do …” in the assembly
 
-**Word-by-word:** दुःसहो (uncertain) · नकुलश्चोभौ (not + family + … (partial compound)) · युद्धं (battle) · कर्तु (to do) · समुद्यतौ (together + up + which / that (nom./acc. du.)) · तौ (the two / they) · दृष्ट्टा (seen (OCR variant)) · कौरवा (Kaurava (nom. sg. f. / instr.)) · युद्धं (battle) · वाक्यमूचुर्महाबलौ (speech / sentence + … (partial compound) + strength (nom./acc. du.))
+**Word-by-word:** दुःसहो (printed दुःसहो, read दुःसहः; nom. sg. m. — Duḥsaha) · नकुलः (nom. sg. m. — Nakula) · च (indecl. — and) · उभौ (nom. du. m. — both) · युद्धं (acc. sg. n. — battle) · कर्तु (infinitive of √कृ — to do) · समुद्यतौ (nom. du. m. — poised) · तौ (nom. du. m. — the two / they) · दृष्ट्टा (printed दृष्ट्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · कौरवा (printed कौरवा, read कौरवाः; nom. pl. m. — the Kauravas) · युद्धं (acc. sg. m. — battle) · वाक्यम् (acc. sg. n. — speech) · ऊचुः (perfect 3 pl. of √वच् — said) · महाबलौ (acc. du. m. — the two mighty warriors)
 
 **Imagery, sound & craft:** 1.205.46 turns on the figure “Duḥsaha and Nakula were both poised to do”; the weight falls on ‘duḥsaha’
 
@@ -115,7 +115,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** The narrative takes the scene at 1.205.47: “Desist, sirs! Why show cruelty toward Brāhmaṇas? These …”
 
-**Word-by-word:** निवर्तन्तां (uncertain) · भवन्तो (be! / become + … (partial compound)) · वै (indeed) · कुतो (uncertain) · विप्रेषु (sage / Brahmin (loc. pl.)) · क्रूरता (uncertain) · दुर्बला (bad / hard + strength (nom. sg. f. / instr.)) · ब्राह्मणाश्चेमे (and the Brahmins (loc. sg.) + my / to me) · भवन्तो (be! / become + … (partial compound)) · वै (indeed) · महाबलाः (great + strength (nom./acc. pl.))
+**Word-by-word:** निवर्तन्तां (printed निवर्तन्तां, read निवर्तन्ताम्; imper. 3 pl. of √वृत् — desist) · भवन्तो (printed भवन्तो, read भवन्तः; nom. pl. m. — you) · वै (indecl. — indeed) · कुतो (indecl. — why) · विप्रेषु (loc. pl. m. — toward Brāhmaṇas) · क्रूरता (nom. sg. f. — cruelty) · दुर्बला (printed दुर्बला, read दुर्बलाः; nom. pl. m. — weak) · ब्राह्मणाः (nom. pl. m. — Brāhmaṇas) · च (indecl. — and) · इमे (nom. pl. m. — these) · भवन्तो (nom. sg. m. — be! / become + … (partial compound)) · वै (indecl. — indeed) · महाबलाः (nom. pl. m. — mighty)
 
 **Imagery, sound & craft:** The verse paints “Desist, sirs! Why show cruelty toward Brāhmaṇas? These” (1.205.47) — the weight falls on ‘desist’
 
@@ -131,7 +131,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** 1.205.48 records The narrative continues in the assembly — “There are two fierce Brāhmaṇas here, equal to …”
 
-**Word-by-word:** द्वावत्र (… + here (partial compound)) · ब्राह्मणौ (Brahmin (nom./acc. du.)) · क्रूरी (uncertain) · वाय्वन्द्रसदृशौ (uncertain) · बले (strength (loc. sg.)) · ये (who (pl.)) · वा (or) · के (who? (pl.)) · वा (or) · नमस्तेभ्यो (uncertain) · गच्छामः (uncertain) · स्वपुरं (own + not / un- + city) · वयम् (we)
+**Word-by-word:** द्वौ (nom. du. m. — two) · अत्र (indecl. — here) · ब्राह्मणौ (nom. du. m. — two Brāhmaṇas) · क्रूरी (printed क्रूरी, read क्रूरौ; nom. du. m. — fierce) · वाय्वन्द्रसदृशौ (printed वाय्वन्द्रसदृशौ, read वाय्विन्द्रसदृशौ; nom. du. m. — equal to Vāyu and Indra) · बले (loc. sg. n. — in strength) · ये (nom. pl. m. — who (pl.)) · वा (indecl. — or) · के (nom. pl. m. — who?) · वा (indecl. — or) · नमः (indecl. — salutation) · तेभ्यः (printed तेभ्यो, read तेभ्यः; dat. pl. m. — to them) · गच्छामः (pres. 1 pl. of √गम् — let us go) · स्वपुरं (acc. sg. n. — own city) · वयम् (nom. pl. — we)
 
 **Imagery, sound & craft:** At 1.205.48 the image is “There are two fierce Brāhmaṇas here, equal to” — the weight falls on ‘fierce’
 
@@ -147,7 +147,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** At 1.205.49 the scene moves when The narrative continues in the assembly: “Speaking thus among themselves, the Kauravas withdrew; the …”
 
-**Word-by-word:** एवं (thus) · संभाषमाणास्ते (uncertain) · न्यवर्तन्ताथ (uncertain) · कौरवाः (Kaurava (nom./acc. pl.)) · जहपुर्बराह्मणास्तत्र (… + there (partial compound)) · समेतास्तत्र (together + … + there (partial compound)) · सङ्घशः (uncertain)
+**Word-by-word:** एवं (indecl. — thus) · संभाषमाणाः (pres. part. nom. pl. m. of √भाष् — speaking) · ते (nom. pl. m. — those) · न्यवर्तन्त (imperf. 3 pl. of √वृत् — withdrew) · अथ (indecl. — then) · कौरवाः (nom. pl. m. — Kauravas) · जहृषुः (printed जहपुः, read जहृषुः; perfect 3 pl. of √हृष् — rejoiced) · ब्राह्मणाः (printed बराह्मणास्, read ब्राह्मणाः; nom. pl. m. — Brāhmaṇas) · तत्र (indecl. — there) · समेताः (pp. nom. pl. m. of √इ — gathered) · तत्र (indecl. — there) · सङ्घशः (indecl. — in throngs)
 
 **Imagery, sound & craft:** Imagery in 1.205.49: “Speaking thus among themselves, the Kauravas withdrew; the” — the weight falls on ‘speaking’
 
@@ -163,7 +163,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** At 1.205.50 the narrative presses on The narrative: “Many Kṣatriyas then stood at the forefront of …”
 
-**Word-by-word:** बहुशस्ते (uncertain) · ततस्त्र (that + weapon) · क्षत्रिया (kṣatriya (nom. sg. f. / instr.)) · रणमूर्धनि (battle + … (partial compound)) · प्रेक्षमाणास्तथाऽतिष्ठन्त्राह्मणांश्च (uncertain) · समन्ततः (together + not / un- + then / from that)
+**Word-by-word:** बहुशः (indecl. — in large numbers) · ते (nom. pl. m. — those) · ततः (indecl. — then) · तु (printed त्र, read तु; indecl. — but) · क्षत्रिया (printed क्षत्रिया, read क्षत्रियाः; nom. pl. m. — Kṣatriyas) · रणमूर्धनि (loc. sg. m. — at the forefront of the battle) · प्रेक्षमाणाः (pres. part. nom. pl. m. of √ईक्ष् — gazing) · तथा (indecl. — thus) · अतिष्ठन् (imperf. 3 pl. of √स्था — stood) · ब्राह्मणान् (printed त्राह्मणान्, read ब्राह्मणान्; acc. pl. m. — the Brāhmaṇas) · च (indecl. — and) · समन्ततः (indecl. — all around)
 
 **Imagery, sound & craft:** 1.205.50 makes “Many Kṣatriyas then stood at the forefront of” the visual centre, the weight falls on ‘kṣatriyas’
 
@@ -179,7 +179,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** The verse (1.205.51) gives The narrative the floor: “Having attained victory, the Brāhmaṇas set out taking …”
 
-**Word-by-word:** ब्राह्मणाश्च (and the Brahmins) · जयं (victory) · प्राप्ताः (reached) · कन्यामादाय (maiden + … (partial compound) + who / which) · निर्ययुः (uncertain) · विजिते (uncertain) · भीमसेनेन (Bhīmasena (instr. sg.)) · शल्ये (Śalya (loc. sg.)) · कर्णे (Karṇa (loc. sg.)) · च (and) · निर्जिते (uncertain)
+**Word-by-word:** ब्राह्मणाः (nom. pl. m. — Brāhmaṇas) · च (indecl. — and) · जयं (acc. sg. m. — victory) · प्राप्ताः (pp. nom. pl. m. of √आप् — attained) · कन्याम् (acc. sg. f. — maiden) · आदाय (gerund of √दा — having taken) · निर्ययुः (perfect 3 pl. of √या — set out) · विजिते (pp. loc. sg. m. of √जि — defeated) · भीमसेनेन (instr. sg. m. — Bhīmasena (instr. sg.)) · शल्ये (loc. sg. m. — Śalya (loc. sg.)) · कर्णे (loc. sg. m. — Karṇa (loc. sg.)) · च (indecl. — and) · निर्जिते (pp. loc. sg. m. of √जि — vanquished)
 
 **Imagery, sound & craft:** At 1.205.51 the image is “Having attained victory, the Brāhmaṇas set out taking” — the weight falls on ‘attained’
 
@@ -195,7 +195,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** 1.205.52 turns on The narrative's words: “and when Duryodhana and Duḥśāsana had retreated from …” in the assembly
 
-**Word-by-word:** दुर्योधने (Duryodhana (loc. sg.)) · चापयाते (uncertain) · तथा (so / thus) · दुःशासने (uncertain) · रणात् (battle (abl. sg.)) · शङ्किताः (uncertain) · सर्वराजानः (all + king + our / us) · परिवब्रुवृकोदरम् (uncertain)
+**Word-by-word:** दुर्योधने (loc. sg. m. — Duryodhana (loc. sg.)) · च (indecl. — and) · अपयाते (pp. loc. sg. m. of √या — retreated) · तथा (indecl. — likewise) · दुःशासने (loc. sg. m. — Duḥśāsana) · रणात् (abl. sg. m. — from the fray) · शङ्किताः (pp. nom. pl. m. — apprehensive) · सर्वराजानः (nom. pl. m. — all the monarchs) · परिवव्रुः (printed परिवब्रु, read परिवव्रुः; perfect 3 pl. of √वृ — surrounded) · वृकोदरम् (acc. sg. m. — Vṛkodara)
 
 **Imagery, sound & craft:** 1.205.52 makes “and when Duryodhana and Duḥśāsana had retreated from” the visual centre, the weight falls on ‘duryodhana’
 
@@ -211,7 +211,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** 1.205.53 turns on The narrative's words: “Assembled there, they exclaimed: “Well done to these …” in the assembly
 
-**Word-by-word:** ऊचुश्च (and said) · सहितास्त्र (accompanied + … (partial compound)) · साध्विमौ (uncertain) · ब्राह्मणर्षभौ (Brahmin + … (partial compound) + indeed (nom. sg.)) · विज्ञायेतां (uncertain) · क्वजन्मानौ (where? + birth + not (nom. sg.)) · क्वनिवासौ (uncertain) · तथैव (just so) · च (and)
+**Word-by-word:** ऊचुः (perfect 3 pl. of √वच् — said) · च (indecl. — and) · सहिताः (pp. nom. pl. m. of √सह् — assembled) · तत्र (printed त्र, read तत्र; indecl. — there) · साधु (indecl. — well done) · इमौ (nom. du. m. — these two) · ब्राह्मणर्षभौ (nom. du. m. — the two foremost Brāhmaṇas) · विज्ञायेतां (printed विज्ञायेतां, read विज्ञायेताम्; opt. 3 sg. of √ज्ञा — let it be ascertained) · क्व (indecl. — where) · जन्मानौ (nom. du. m. — born) · क्व (indecl. — where) · निवासौ (nom. du. m. — dwelling) · तथैव (indecl. — just so) · च (indecl. — and)
 
 **Imagery, sound & craft:** 1.205.53 turns on the figure “Assembled there, they exclaimed: “Well done to these”; the weight falls on ‘assembled’
 
@@ -227,7 +227,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** At 1.205.54 the scene moves when The narrative continues in the assembly: “For who is able to match Rādhā’s son …”
 
-**Word-by-word:** को (who?) · हि (for / indeed) · राधासुतं (uncertain) · कर्णं (Karṇa (acc. sg.)) · शक्तो (uncertain) · योधयितुं (uncertain) · रणे (in battle) · अन्यत्र (not / un- + … + here (partial compound)) · रामाद्गोणाद्धा (uncertain) · पाण्डवाद्धा (from the Pāṇḍava) · किरीटिनः (the diadem-wearer (Arjuna))
+**Word-by-word:** को (printed को, read कः; nom. sg. m. — who) · हि (indecl. — for / indeed) · राधासुतं (acc. sg. m. — Rādhā’s son (Karṇa)) · कर्णं (acc. sg. m. — Karṇa (acc. sg.)) · शक्तो (printed शक्तो, read शक्तः; nom. sg. m. — able) · योधयितुं (printed योधयितुं, read योधयितुम्; infinitive of √युध् — to match) · रणे (loc. sg. m. — in battle) · अन्यत्र (indecl. — other than) · रामात् (abl. sg. m. — than Rāma) · द्रोणात् (printed गोणात्, read द्रोणात्; abl. sg. m. — than Droṇa) · वा (indecl. — or) · पाण्डवात् (abl. sg. m. — than the Pāṇḍava) · वा (indecl. — or) · किरीटिनः (abl. sg. m. — than the diadem-wearer (Arjuna))
 
 **Imagery, sound & craft:** The line “For who is able to match Rādhā’s son” gives 1.205.54 its picture — the weight falls on ‘battle’
 
@@ -243,7 +243,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** 1.205.55 records The narrative continues in the assembly — “Or Kṛṣṇa, son of Devakī, or Kṛpa, son …”
 
-**Word-by-word:** कृष्णाद्धा (uncertain) · देवकीपुत्रात्कृपाद्धापि (god + … (partial compound)) · शरद्धतः (arrow + … (partial compound) + therefore) · को (who?) · वा (or) · दुर्योधनं (Duryodhana (acc. sg.)) · शक्तः (able) · प्रतियोधयितुं (toward / each + … (partial compound)) · रणे (in battle)
+**Word-by-word:** कृष्णात् (abl. sg. m. — than Kṛṣṇa) · वा (indecl. — or) · देवकीपुत्रात् (abl. sg. m. — than Devakī’s son) · कृपात् (abl. sg. m. — than Kṛpa) · वा (indecl. — or) · अपि (indecl. — also) · शरद्धतः (printed शरद्धतः, read शारद्वतः; nom. sg. m. — son of Śaradvat) · को (printed को, read कः; nom. sg. m. — who) · वा (indecl. — or) · दुर्योधनं (acc. sg. m. — Duryodhana (acc. sg.)) · शक्तः (nom. sg. m. — able) · प्रतियोधयितुं (printed प्रतियोधयितुं, read प्रतियोधयितुम्; infinitive of √युध् — to oppose) · रणे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** 1.205.55 makes “Or Kṛṣṇa, son of Devakī, or Kṛpa, son” the visual centre, the weight falls on ‘devakī’
 
@@ -259,7 +259,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** At 1.205.56 the scene moves when The narrative continues in the assembly: “And likewise, who other than heroic Baladeva or …”
 
-**Word-by-word:** तथैव (just so) · मद्राधिपतिं (… + husband (partial compound)) · शल्यं (Śalya (acc. sg.)) · बलवतांवरम् (strength + … (partial compound)) · बलदेवादृते (strength + … (partial compound) + they / your) · वीरात्पाण्डवाद्धा (hero (abl. sg.) + from the Pāṇḍava) · वृकोदरात् (Vṛkodara (Bhīma) (abl. sg.))
+**Word-by-word:** तथैव (indecl. — likewise) · मद्राधिपतिं (acc. sg. m. — lord of the Madras) · शल्यं (acc. sg. m. — Śalya (acc. sg.)) · बलवतांवरम् (acc. sg. m. — foremost of the strong) · बलदेवात् (abl. sg. m. — than Baladeva) · ऋते (indecl. — except) · वीरात् (abl. sg. m. — heroic) · पाण्डवात् (abl. sg. m. — than the Pāṇḍava) · वा (indecl. — or) · वृकोदरात् (abl. sg. m. — than Vṛkodara (Bhīma))
 
 **Imagery, sound & craft:** Sound and sight meet in “And likewise, who other than heroic Baladeva or” (1.205.56): the weight falls on ‘likewise’
 
@@ -275,7 +275,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** At 1.205.57 the scene moves when The narrative continues in the assembly: “or other than heroic Duryodhana, could throw him …”
 
-**Word-by-word:** वीराह्यर्योधनाद्वाऽन्यः (uncertain) · शक्तः (able) · पातयितुं (to fell) · रणे (in battle) · क्रियतामवहारोऽस्माद्युद्धाद्भाह्मणसंवृतात् (uncertain)
+**Word-by-word:** वीरात् (abl. sg. m. — heroic) · दुर्योधनात् (printed ह्यर्योधनाद्, read दुर्योधनात्; abl. sg. m. — than Duryodhana) · वा (indecl. — or) · अन्यः (nom. sg. m. — other) · शक्तः (nom. sg. m. — able) · पातयितुं (infinitive of √पत् — to fell) · रणे (loc. sg. m. — in battle) · क्रियताम् (printed क्रियतां, read क्रियताम्; imper. 3 sg. of √कृ — let be made) · अवहारः (nom. sg. m. — withdrawal) · अस्मात् (abl. sg. n. — from this) · युद्धात् (abl. sg. n. — combat) · ब्राह्मणसंवृतात् (printed भाह्मणसंवृतात्, read ब्राह्मणसंवृतात्; abl. sg. n. — thronged with Brāhmaṇas)
 
 **Imagery, sound & craft:** The line “or other than heroic Duryodhana, could throw him” gives 1.205.57 its picture — the weight falls on ‘heroic’
 
@@ -291,7 +291,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** 1.205.58 turns on The narrative's words: “For Brāhmaṇas must always be protected, even when …” in the assembly
 
-**Word-by-word:** ब्राह्मणा (Brahmin (nom. sg. f. / instr.)) · हि (for / indeed) · सदा (always) · रक्ष्याः (uncertain) · सापराधाऽपिनित्यदा (she / that + supreme / other (nom. sg. f. / instr.) + … + when (partial compound)) · अथैनानुपलभ्येह (now / then + … (partial compound) + indeed) · पुनर्योत्स्याम (again + … (partial compound)) · हृष्टवत् (delighted + … (partial compound))
+**Word-by-word:** ब्राह्मणा (printed ब्राह्मणा, read ब्राह्मणाः; nom. pl. m. — Brāhmaṇas) · हि (indecl. — for / indeed) · सदा (indecl. — always) · रक्ष्याः (nom. pl. m. — to be protected) · सापराधाः (printed सापराधाऽ, read सापराधाः; nom. pl. m. — guilty) · अपि (indecl. — even) · नित्यदा (indecl. — always) · अथ (indecl. — then) · एनान् (acc. pl. m. — them) · उपलभ्य (gerund of √लभ् — having discovered) · इह (indecl. — now) · पुनः (indecl. — again) · योत्स्यामः (printed योत्स्याम, read योत्स्यामः; fut. 1 pl. of √युध् — we shall fight) · हृष्टवत् (indecl. — gladly)
 
 **Imagery, sound & craft:** 1.205.58 turns on the figure “For Brāhmaṇas must always be protected, even when”; the weight falls on ‘brāhmaṇas’
 
@@ -307,7 +307,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** At 1.205.59 the narrative presses on Vaiśampāyana: “Observing all those lords of earth speaking thus …”
 
-**Word-by-word:** तांस्तथावादिनः (her / that (nom. sg.) + so / thus + … (partial compound)) · सर्वान्प्रसमीक्ष्य (all (f.) + … (partial compound) + who / which) · क्षितीश्वरान् (uncertain) · अथान्यान्पुरुषांश्चापि (… + and also (partial compound)) · कृत्वा (having done) · तत्कर्म (that + deed) · संयुगे (in battle)
+**Word-by-word:** तान् (acc. pl. m. — those) · तथा (indecl. — thus) · वादिनः (acc. pl. m. — speaking) · सर्वान् (acc. pl. m. — all) · प्रसमीक्ष्य (gerund of √ईक्ष् — having observed) · क्षितीश्वरान् (acc. pl. m. — lords of earth) · अथ (indecl. — then) · अन्यान् (acc. pl. m. — other) · पुरुषान् (acc. pl. m. — heroes) · च (indecl. — and) · अपि (indecl. — also) · कृत्वा (gerund of √कृ — having done) · तत् (acc. sg. n. — that) · कर्म (acc. sg. n. — deed) · संयुगे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** The verse paints “Observing all those lords of earth speaking thus” (1.205.59) — the weight falls on ‘observing’
 
@@ -323,7 +323,7 @@ Opening at 1.205.41 with “Dharmarāja Yudhiṣṭhira [struck] Duryodhana, sla
 
 **What happens:** The action at 1.205.60: The narrative continues in the assembly, saying “beholding that deed of Bhīma and discerning those …”
 
-**Word-by-word:** तत्कर्म (that + deed) · भीमस्य (Bhīma (gen. sg.)) · समीक्ष्य (having observed) · कृष्णः (Kṛṣṇa) · कुन्तीसुतौ (Kuntī (nom. sg.) + the two / they) · तौ (the two / they) · परिशङ्कमानः (uncertain) · निवारयामास (uncertain) · महीपतींस्तान्धर्मेण (… + by dharma (partial compound)) · लब्धेत्यनुनीय (uncertain) · सर्वान् (all (acc. pl.))
+**Word-by-word:** तत् (acc. sg. n. — that) · कर्म (acc. sg. n. — deed) · भीमस्य (gen. sg. m. — Bhīma (gen. sg.)) · समीक्ष्य (gerund of √ईक्ष् — having observed) · कृष्णः (nom. sg. m. — Kṛṣṇa) · कुन्तीसुतौ (acc. du. m. — the two sons of Kuntī) · तौ (acc. du. m. — those two) · परिशङ्कमानः (pres. part. nom. sg. m. of √शङ्क् — suspecting) · निवारयामास (perfect 3 sg. of √वृ — restrained) · महीपतीन् (acc. pl. m. — monarchs) · तान् (acc. pl. m. — those) · धर्मेण (instr. sg. m. — righteously) · लब्धा (pp. nom. sg. f. of √लभ् — won) · इति (indecl. — thus) · अनुनीय (gerund of √नी — having conciliated) · सर्वान् (acc. pl. m. — all (acc. pl.))
 
 **Imagery, sound & craft:** The verse paints “beholding that deed of Bhīma and discerning those” (1.205.60) — the weight falls on ‘discerning’
 

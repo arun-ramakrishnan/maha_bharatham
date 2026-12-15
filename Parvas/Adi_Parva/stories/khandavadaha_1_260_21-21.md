@@ -19,7 +19,7 @@ The range opens at 1.260.21, where the narration are placed before us in “wand
 
 **What happens:** 1.260.21 proceeds by report: “—all three of them, O bull of the Bharatas, wandered about for a while and …”, crystallised in “all three of them, O bull of the Bharatas”.
 
-**Word-by-word:** परिक्रम्य (uncertain) · ततः (then) · सर्वे (all) · त्रयोऽपि (uncertain) · भरतर्षभ (O bull of the Bhāratas) · रमणीये (in a delightful place) · नदीकूले (river + n. a declivity (loc. sg.)) · सहिताः (accompanied) · समुपाविशन् (settled down)
+**Word-by-word:** परिक्रम्य (gerund of परि + √क्रम् — having wandered about) · ततः (indecl. — then) · सर्वे (nom. pl. m. of सर्व — all) · त्रयः (printed त्रयोऽपि; nom. pl. m. of त्रि — three) · अपि (indecl. — also) · भरतर्षभ (voc. sg. m. — O bull of the Bhāratas) · रमणीये (loc. sg. n. of रमणीय — delightful) · नदीकूले (loc. sg. n. of नदीकूल — on the riverbank) · सहिताः (nom. pl. m. of सहित — together) · समुपाविशन् (imperfect 3 pl. of सम् + उप + √विश् — sat down)
 
 **Imagery, sound & craft:** 1.260.21 paints with “a lovely riverbank”; the riverbank there is the verse's visual anchor.
 

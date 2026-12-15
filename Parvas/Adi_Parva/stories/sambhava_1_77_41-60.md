@@ -20,7 +20,7 @@
 
 **What happens:** "You are worthy of honour and respect to me, and elder, and a Brahmin lady indeed; yet more venerable to me than you is the royal sage — do you not know that?"
 
-**Word-by-word:** पूज्या (nom. sg. f. — worthy of worship) · असि (pres. 2 sg. of √as — you are) · मम (gen. sg. — my) · मान्या (nom. sg. f. — worthy of honour) · च (indecl. — and) · ज्येष्ठा (nom. sg. f. — elder) · च (indecl. — and) · ब्राह्मणी (nom. sg. f. — Brahmin woman) · हि (indecl. — for) · असि (pres. 2 sg. — you are) · त्वत्तः (abl. sg. — than you; printed त्वत्तो) · अपि (indecl. — even) · मे (gen. sg. — my) · पूज्यतमः (nom. sg. m. — most worthy of worship) · राजर्षिः (nom. sg. m. — royal sage) · किम् (indecl. — why) · न (indecl. — not) · वेत्थ (pres. 2 sg. of √vid — you know) · तत् (acc. sg. n. — that)
+**Word-by-word:** पूज्या (nom. sg. f. — worthy of worship) · असि (pres. 2 sg. of √as — you are) · मम (gen. sg. — my) · मान्या (nom. sg. f. — worthy of honour) · च (indecl. — and) · ज्येष्ठा (nom. sg. f. — elder) · च (indecl. — and) · ब्राह्मणी (nom. sg. f. — Brahmin woman) · हि (indecl. — for) · असि (pres. 2 sg. — you are) · त्वत्तः (abl. sg. — than you; printed त्वत्तो) · अपि (indecl. — even) · मे (gen. sg. — my) · पूज्यतमः (nom. sg. m. — most worthy of worship) · राजर्षिः (nom. sg. m. — royal sage) · किम् (indecl. — why) · न (indecl. — not) · वेत्थ (perf. 2 sg. of √vid — you know) · तत् (acc. sg. n. — that)
 
 **Imagery, sound & craft:** *Pūjyatamaḥ* — the superlative outranks: seniority itself is appealed against.
 

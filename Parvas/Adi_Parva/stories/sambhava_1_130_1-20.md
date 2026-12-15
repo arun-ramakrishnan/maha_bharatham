@@ -20,7 +20,7 @@ Janamejaya: from beginning recounted Dhṛtarāṣṭra hundred-sons birth sage-
 
 **What happens:** janamejaya uvāca (Janamejaya said) · tvaṃ kathitaṃ āditaḥ (you recounted from beginning) · dhṛtarāṣṭrasya putrāṇāṃ śatam (Dhṛtarāṣṭra's hundred sons) · ṛṣeḥ prasādāt (through sage's grace) · na ca kanyā prakīrtitā (yet no daughter proclaimed)
 
-**Word-by-word:** जनमेजय उवाच (Janamejaya said) · धृतराष्ट्रस्य पुत्राणाम् (you have recounted from the beginning the birth of Dhṛtarāṣṭra's hundred sons) · आदितः कथितं त्वया (recounted by you from the beginning) · ऋषेः प्रसादात्तु शतम् (through the sage's grace, a hundred) · न च कन्या प्रकीर्तिता (yet no daughter was then proclaimed)
+**Word-by-word:** जनमेजयः (nom. sg. m. of जनमेजय — Janamejaya) · उवाच (perfect 3 sg. of √वच् — said) · धृतराष्ट्रस्य (gen. sg. m. of धृतराष्ट्र — of Dhṛtarāṣṭra) · पुत्राणाम् (gen. pl. m. of पुत्र — of sons) · आदितः (indecl. — from the beginning) · कथितम् (pp. nom. sg. n. of √कथ् — told) · त्वया (instr. sg. m. of युष्मद् — by you) · ऋषेः (gen. sg. m. of ऋषि — of the sage) · प्रसादात् (abl. sg. m. of प्रसाद — by favour) · तु (indecl. — but) · शतम् (nom. sg. n. of शत — a hundred) · न (indecl. — not) · च (indecl. — and) · कन्या (nom. sg. f. of कन्या — a girl) · प्रकीर्तिता (pp. nom. sg. f. of √कॄत् — declared)
 
 > धृतराष्ट्रस्य पुत्राणामादितः कथितं त्वया। ऋषेः प्रसादात्तु शतं न च कन्या प्रकीर्तिता ॥ १ ॥
 
@@ -28,7 +28,7 @@ Janamejaya: from beginning recounted Dhṛtarāṣṭra hundred-sons birth sage-
 
 **What happens:** tvaṃ uktaḥ vaiśyā-putraḥ yuyutsuḥ ca (you spoke of Yuyutsu, Vaiśyā's son) · kanyā ca ekā śata-adhikā (one daughter beyond hundred) · gāndhāra-rāja-duhitā śata-putrā iti ca anagha (Gandhāra princess declared mother of hundred sons, O sinless one)
 
-**Word-by-word:** वैश्यापुत्रो युयुत्सुश्च (you spoke of Yuyutsu, the Vaiśyā's son) · कन्या चैका शताधिका (and one daughter beyond the hundred) · गान्धारराजदुहिता (yet the princess of Gandhāra) · शतपुत्रेति चानघ (was declared the mother of a hundred sons, O sinless one)
+**Word-by-word:** वैश्यापुत्रः (nom. sg. m. of वैश्यापुत्र — Vaiśya woman's son) · युयुत्सुः (nom. sg. m. of युयुत्सु — Yuyutsu) · च (indecl. — and) · कन्या (nom. sg. f. of कन्या — a girl) · च (indecl. — and) · एका (nom. sg. f. of एक — one) · शताधिका (nom. sg. f. of शताधिका — exceeding a hundred) · गान्धारराजदुहिता (nom. sg. f. of गान्धारराजदुहितृ — daughter of the king of Gāndhāra) · शतपुत्रा (nom. sg. f. of शतपुत्र — [she] of a hundred sons) · इति (indecl. — thus) · च (indecl. — and) · अनघ (voc. sg. m. of अनघ — O sinless one)
 
 > धृतराष्ट्रस्य पुत्राणामादितः कथितं त्वया। ऋषेः प्रसादात्तु शतं न च कन्या प्रकीर्तिता ॥ १ ॥
 
@@ -36,7 +36,7 @@ Janamejaya: from beginning recounted Dhṛtarāṣṭra hundred-sons birth sage-
 
 **What happens:** uktā maharṣiṇā tena vyāsena amita-tejasā (declared by great sage Vyāsa of boundless splendor) · kathaṃ tu idānīṃ bhagavan (how then now, O reverend one) · kanyāṃ tvaṃ tu bravīṣi me (do you tell me of a daughter?)
 
-**Word-by-word:** उक्ता महर्षिणा तेन (declared by that great sage) · व्यासेनामिततेजसा (Vyāsa of boundless splendor) · कथं त्विदानीं भगवन् (how then, O reverend one, do you now) · कन्यां त्वं तु ब्रवीषि मे (tell me of a daughter?)
+**Word-by-word:** उक्ता (pp. nom. sg. f. of √वच् — spoken) · महर्षिणा (instr. sg. m. of महर्षि — by the great seer) · तेन (instr. sg. m. of तद् — by him) · व्यासेन (instr. sg. m. of व्यास — by Vyāsa) · अमिततेजसा (instr. sg. m. of अमिततेजस् — of immeasurable brilliance) · कथम् (indecl. — how) · तु (indecl. — but) · इदानीम् (indecl. — now) · भगवन् (voc. sg. m. of भगवत् — O blessed one) · कन्याम् (acc. sg. f. of कन्या — a girl) · त्वम् (nom. sg. of युष्मद् — you) · तु (indecl. — but) · ब्रवीषि (pres. 2 sg. of √ब्रू — you say) · मे (gen. sg. of अस्मद् — to me)
 
 **Imagery, sound & craft:** Āditaḥ kathitaṃ (1, recounted from beginning) — the listener auditing the narrator's own census; kathaṃ tv idānīm (3, how then now) — the contradiction pressed as logic puzzle.
 
@@ -54,7 +54,7 @@ If flesh-mass hundred portions sage-great-by made, Subala-daughter again bear-of
 
 **What happens:** yadi bhāga-śataṃ peśī kṛtā tena maharṣiṇā (if mass divided into hundred portions by great sage) · na prajāsyati cet bhūyaḥ saubaleyī kathaṃ cana (if Subala's daughter did not desire to bear again)
 
-**Word-by-word:** यदि भागशतं पेशी (if the mass of flesh was divided into a hundred portions) · कृता तेन महर्षिणा (made so by that great sage) · न प्रजास्यति चेद्भूयः (and if Subala's daughter did not desire to bear offspring again) · सौबलेयी कर्थंचन (in any way)
+**Word-by-word:** यदि (indecl. — if) · भागशतम् (nom. sg. n. of भागशत — a hundred parts) · पेशी (nom. sg. f. of पेशी — lump) · कृता (pp. nom. sg. f. of √कृ — made) · तेन (instr. sg. m. of तद् — by him) · महर्षिणा (instr. sg. m. of महर्षि — by the great seer) · न (indecl. — not) · प्रजास्यति (future 3 sg. of √जन् — will bring forth) · चेत् (indecl. — if) · भूयः (indecl. — again) · सौबलेयी (nom. sg. f. of सौबलेयी — daughter of Subala) · कथम् (printed करथंचन, read कथम्; indecl. — how) · चन (printed करथंचन, read चन; indecl. — at all)
 
 > यदि भागशतं पेशी कृता तेन महर्षिणा।न प्रजास्यति चेद्भूयः सौबलेयी करथंचन ॥ ४ ॥
 
@@ -62,7 +62,7 @@ If flesh-mass hundred portions sage-great-by made, Subala-daughter again bear-of
 
 **What happens:** kathaṃ tu saṃbhavaḥ tasyāḥ duḥśalāyāḥ (how then birth of Duḥśalā come about) · vadasva me yathāvat iha vipra-ṛṣe (tell me truthfully, O brahmin sage) · paraṃ me atra kutūhalam (supreme curiosity mine herein)
 
-**Word-by-word:** कथं तु संभवस्तस्या (how then did the birth come about) · दुःशलाया वदस्व मे (of Duḥśalā — tell me) · यथावदिह विप्रर्षे (truthfully, O brahmin sage) · परं मेऽत्र कुतूहलम् (for my curiosity in this matter is supreme)
+**Word-by-word:** कथम् (indecl. — how) · तु (indecl. — but) · संभवः (nom. sg. m. of संभव — origin) · तस्याः (gen. sg. f. of तद् — of her) · दुःशलायाः (gen. sg. f. of दुःशला — of Duḥśalā) · वदस्व (imperative 2 sg. of √वद् — tell) · मे (gen. sg. of अस्मद् — to me) · यथावत् (indecl. — truly) · इह (indecl. — here) · विप्रर्षे (voc. sg. m. of विप्रर्षि — O seer among Brahmins) · परम् (acc. sg. n. of परम — utmost) · मे (gen. sg. of अस्मद् — my) · अत्र (indecl. — here) · कुतूहलम् (nom. sg. n. of कुतूहल — curiosity)
 
 **Imagery, sound & craft:** Paramaṃ kutūhalam (5, supreme curiosity) — Janamejaya's superlative appetite, the frame's recurring engine (compare 1.130.21 invitation).
 
@@ -80,7 +80,7 @@ Vaiśampāyana: well-framed question, Pāṇḍu-descendant; tell you I. Blessed
 
 **What happens:** vaiśampāyana uvāca (Vaiśampāyana said) · sādhu ayaṃ praśnaḥ uddiṣṭaḥ pāṇḍaveya (well-framed question, O descendant of Pāṇḍu) · bravīmi te (I shall tell you) · tāṃ māṃsa-peśīṃ bhagavān svayam eva mahā-tapāḥ (blessed great ascetic himself that flesh-mass)
 
-**Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · साध्वयं प्रश्न उद्दिष्टः (well-framed is this question) · पाण्डवेय ब्रवीमि ते (O descendant of Pāṇḍu; I shall tell you) · तां मांसपेशीं भगवान् (that mass of flesh, the blessed one) · स्वयमेव महातपाः (that blessed great ascetic himself [took])
+**Word-by-word:** वैशंपायनः (nom. sg. m. of वैशंपायन — Vaiśampāyana) · उवाच (perfect 3 sg. of √वच् — said) · साधु (indecl. — well) · अयम् (nom. sg. m. of इदम् — this) · प्रश्नः (nom. sg. m. of प्रश्न — question) · उद्दिष्टः (pp. nom. sg. m. of √दिश् — indicated) · पाण्डवेय (voc. sg. m. of पाण्डवेय — O descendant of Pāṇḍu) · ब्रवीमि (pres. 1 sg. of √ब्रू — I tell) · ते (gen. sg. of युष्मद् — to you) · ताम् (acc. sg. f. of तद् — that) · मांसपेशीम् (acc. sg. f. of मांसपेशी — lump of flesh) · भगवान् (nom. sg. m. of भगवत् — the blessed one) · स्वयम् (indecl. — himself) · एव (indecl. — indeed) · महातपाः (nom. sg. m. of महातपस् — greatly austere)
 
 > साध्वयं प्रश्न उद्दिष्टः पाण्डवेय ब्रवीमि ते। तां मांसपेशीं भगवान्स्वयमेव महातपाः ॥ ६ ॥
 
@@ -88,7 +88,7 @@ Vaiśampāyana: well-framed question, Pāṇḍu-descendant; tell you I. Blessed
 
 **What happens:** śītair adbhiḥ āsicya (sprinkled with cool water) · bhāgaṃ bhāgam akalpayat (apportioned piece by piece) · yaḥ yathā kalpitaḥ bhāgaḥ (each portion as fashioned) · taṃ taṃ dhātryā tathā nṛpa (nurse cast it so, O king)
 
-**Word-by-word:** शीताभिरद्भिर्धिरासिच्य (sprinkled it with cool water; store print kept) · भागं भागमकल्पयत् (and apportioned it piece by piece) · यो यथा कल्पितो भागः (each portion as it was fashioned) · तंत धात्र्या तथा नृप (the nurse [cast] it so, O king)
+**Word-by-word:** शीतैः (instr. pl. n. of शीत — with cold) · अद्भिः (printed अद्भधिरासिच्य, read अद्भिः; instr. pl. f. of अप् — with waters) · आसिच्य (gerund of √सिच् — having sprinkled) · भागम् (acc. sg. m. of भाग — part) · भागम् (acc. sg. m. of भाग — part) · अकल्पयत् (imperfect 3 sg. of √कॄप् — fashioned) · यः (nom. sg. m. of यद् — which) · यथा (indecl. — as) · कल्पितः (pp. nom. sg. m. of √कॄप् — fashioned) · भागः (nom. sg. m. of भाग — part) · तम् (acc. sg. m. of तद् — that) · तम् (printed तंत, read तम्; acc. sg. m. of तद् — that) · धात्र्या (instr. sg. f. of धात्री — by the nurse) · तथा (indecl. — so) · नृप (voc. sg. m. of नृप — O king)
 
 > साध्वयं प्रश्न उद्दिष्टः पाण्डवेय ब्रवीमि ते। तां मांसपेशीं भगवान्स्वयमेव महातपाः ॥ ६ ॥
 
@@ -96,7 +96,7 @@ Vaiśampāyana: well-framed question, Pāṇḍu-descendant; tell you I. Blessed
 
 **What happens:** ghṛta-pūrṇeṣu kuṇḍeṣu (into clarified-butter-filled jars) · eka-ekaṃ prākṣipat tadā (cast one by one then) · etasmin antare sādhvī gāndhārī sudṛḍha-vratā (meanwhile chaste Gāndhārī, vow-steadfast)
 
-**Word-by-word:** घृतपूर्णेषु कुण्डेषु (into the jars filled with clarified butter) · एकैकं प्राक्षिपत्तदा (cast one by one then) · एतस्मिन्नन्तरे साध्वी (meanwhile, the chaste one) · गान्धारी सुदृढव्रता (Gāndhārī, steadfast in her vows)
+**Word-by-word:** घृतपूर्णेषु (loc. pl. m. of घृतपूर्ण — in ghee-filled) · कुण्डेषु (loc. pl. n. of कुण्ड — vessels) · एकैकम् (acc. sg. m. of एकैक — each single one) · प्राक्षिपत् (imperfect 3 sg. of √क्षिप् — threw in) · तदा (indecl. — then) · एतस्मिन् (loc. sg. n. of एतद् — in this) · अन्तरे (loc. sg. n. of अन्तर — interval) · साध्वी (nom. sg. f. of साध्वी — virtuous) · गान्धारी (nom. sg. f. of गान्धारी — Gāndhārī) · सुदृढव्रता (nom. sg. f. of सुदृढव्रता — of firm vow)
 
 **Imagery, sound & craft:** Śītair adbhiḥ āsicya (7) — the cool-water sprinkling reprised from the division scene (1.129.36); bhāgaṃ bhāgam (7, piece by piece) — apportionment iterated.
 
@@ -114,7 +114,7 @@ Daughter-affection bond upon reflecting, fair-limbed illustrious sage to nothing
 
 **What happens:** duhituḥ sneha-saṃyogaṃ anudhyāya vara-aṅganā (reflecting on daughter-affection bond, fair-limbed) · na abravīt tam ṛṣiṃ kiṃcit gauravāt yaśasvinī (said nothing to sage out of reverence, illustrious) · manasā cintayat devī (thought in mind, noble lady) · etat putra-śataṃ mama (these hundred sons of mine)
 
-**Word-by-word:** दुहितुः स्नेहसंयोगम् (reflecting upon the bond of affection for a daughter) · अनुध्याय वराङ्गना (fair-limbed, illustrious woman) · नाब्रवीत्तमृषिं किंचित् (said nothing to the sage out of reverence) · गौरवाद्य यशस्विनी (illustrious [with reverence]) · मनसा चिन्तयद्देवी (yet the noble lady thought in her mind) · एतत्पुत्रशतं मम (these hundred sons of mine)
+**Word-by-word:** दुहितुः (gen. sg. f. of दुहितृ — of a daughter) · स्नेहसंयोगम् (acc. sg. m. of स्नेहसंयोग — union through affection) · अनुध्याय (gerund of √ध्यै — having reflected) · वराङ्गना (nom. sg. f. of वराङ्गना — excellent woman) · न (indecl. — not) · अब्रवीत् (imperfect 3 sg. of √ब्रू — said) · तम् (acc. sg. m. of तद् — to him) · ऋषिम् (acc. sg. m. of ऋषि — sage) · किंचित् (indecl. — anything) · गौरवात् (printed गौरवाद्य, read गौरवात्; abl. sg. n. of गौरव — from respect) · यशस्विनी (nom. sg. f. of यशस्विनी — famed) · मनसा (instr. sg. n. of मनस् — in mind) · चिन्तयत् (imperfect 3 sg. of √चिन्त् — thought) · देवी (nom. sg. f. of देवी — goddess) · एतत् (nom. sg. n. of एतद् — this) · पुत्रशतम् (nom. sg. n. of पुत्रशत — a hundred sons) · मम (gen. sg. of अस्मद् — my)
 
 > दुहितुः स्नेहसंयोगमनुध्याय वराङ्गना। नाब्रवीत्तमृषिं किंचिद्वौरवाद्य यशस्विनी। मनसा चिन्तयद्देवी एतत्पुत्रशतं मम ॥ ९ ॥
 
@@ -122,7 +122,7 @@ Daughter-affection bond upon reflecting, fair-limbed illustrious sage to nothing
 
 **What happens:** bhaviṣyati na saṃdehaḥ (will surely come to be, no doubt) · na bravīti anyathā muniḥ (sage never speaks otherwise) · mama iyaṃ paramā tuṣṭiḥ (my supreme delight) · duhitā me bhavet yadi (if daughter also mine were)
 
-**Word-by-word:** भविष्यति न संदेहो (will surely come to be — there is no doubt) · न ब्रवीत्यन्यथा मुनिः (for the sage never speaks otherwise) · ममेयं परमा तुष्टिः (yet it would be my supreme delight) · दुहिता मे भवेद्यदि (if I were also to have a daughter!)
+**Word-by-word:** भविष्यति (future 3 sg. of √भू — will be) · न (indecl. — not) · संदेहः (nom. sg. m. of संदेह — doubt) · न (indecl. — not) · ब्रवीति (pres. 3 sg. of √ब्रू — says) · अन्यथा (indecl. — otherwise) · मुनिः (nom. sg. m. of मुनि — sage) · मम (gen. sg. of अस्मद् — my) · इयम् (nom. sg. f. of इदम् — this) · परमा (nom. sg. f. of परमा — supreme) · तुष्टिः (nom. sg. f. of तुष्टि — satisfaction) · दुहिता (nom. sg. f. of दुहिता — daughter) · मे (gen. sg. of अस्मद् — my) · भवेत् (optative 3 sg. of √भू — would be) · यदि (indecl. — if)
 
 **Imagery, sound & craft:** Gauravāt na abravīt (9, out of reverence said nothing) — the boon-holder's wife petitioning at zero decibels; manasā cintayat (9, thought in mind) — the wish kept internal, therefore unspoken, therefore (by saṅkalpa logic) efficacious.
 
@@ -140,7 +140,7 @@ Girl-beyond-hundred one youngest-all will be; daughter's-son-born worlds-from th
 
 **What happens:** ekā śata-adhikā bālā bhaviṣyati kanīyasī (one girl beyond hundred youngest shall be) · tataḥ dauhitra-jāt lokāt (from daughter's-son-born worlds) · a-bāhyaḥ asau patiḥ mama (thereby husband not excluded)
 
-**Word-by-word:** एका शताधिका बाला (one girl beyond the hundred) · भविष्यति कनीयसी (will be the youngest of all) · ततो दौहित्रजाल्लोकाद् (thereby my husband shall not be excluded from the heavenly worlds won through a daughter's son) · अबाह्योऽसौ पतिर्मम (my husband [shall not be excluded])
+**Word-by-word:** एका (nom. sg. f. of एक — one) · शताधिका (nom. sg. f. of शताधिका — exceeding a hundred) · बाला (nom. sg. f. of बाला — a girl) · भविष्यति (future 3 sg. of √भू — will be) · कनीयसी (nom. sg. f. of कनीयसी — younger) · ततः (indecl. — then) · दौहित्रजात् (abl. sg. m. of दौहित्रज — from a daughter's son) · लोकात् (abl. sg. m. of लोक — from the world) · अबाह्यः (nom. sg. m. of अबाह्य — not outside) · असौ (nom. sg. m. of अदस् — that one) · पतिः (nom. sg. m. of पति — husband) · मम (gen. sg. of अस्मद् — my)
 
 > एका शताधिका बाला भविष्यति कनीयसी। ततो दौहित्रजाल्लोकादबाह्योऽसौ पतिर्मम ॥ ११ ॥
 
@@ -148,7 +148,7 @@ Girl-beyond-hundred one youngest-all will be; daughter's-son-born worlds-from th
 
 **What happens:** adhikā kila nārīṇāṃ prītiḥ jāmātṛ-jā bhavet (greater indeed women's affection born of son-in-law) · yadi nāma mama api syāt duhitā ekā śata-adhikā (if only mine too single daughter beyond hundred were)
 
-**Word-by-word:** अधिका किल नारीणाम् (greater indeed, it is said, is women's affection) · प्रीतिर्जामातृजा भवेत् (born of a son-in-law) · यदि नाम ममापि स्यात् (if only I too might have) · दुहितैका शताधिका (a single daughter beyond the hundred)
+**Word-by-word:** अधिका (nom. sg. f. of अधिका — greater) · किल (indecl. — indeed) · नारीणाम् (gen. pl. f. of नारी — of women) · प्रीतिः (nom. sg. f. of प्रीति — affection) · जामातृजा (nom. sg. f. of जामातृज — born from a son-in-law) · भवेत् (optative 3 sg. of √भू — would be) · यदि (indecl. — if) · नाम (indecl. — indeed) · मम (gen. sg. of अस्मद् — my) · अपि (indecl. — also) · स्यात् (optative 3 sg. of √अस् — would be) · दुहिता (nom. sg. f. of दुहिता — a daughter) · एका (nom. sg. f. of एक — one) · शताधिका (nom. sg. f. of शताधिका — exceeding a hundred)
 
 **Imagery, sound & craft:** Dauhitra-ja loka (11, worlds born of daughter's son) — soteriology by grandson: the husband's heaven routed through the daughter not yet conceived; jāmātṛ-jā prīti (12, son-in-law-born affection) — greater than son-born, the doctrine of the daughter's superiority.
 
@@ -166,7 +166,7 @@ Fulfilled-life I would feel, sons-and-daughter's-sons-surrounded. Truly austerit
 
 **What happens:** kṛta-kṛtyā bhaveyaṃ vai (life fulfilled I would feel) · putra-dauhitra-saṃvṛtā (surrounded by sons and daughter's sons) · yadi satyaṃ tapaḥ taptaṃ (if truly austerity practised) · dattaṃ vā api athavā hutam (or given, or offered oblations)
 
-**Word-by-word:** कृतकृत्या भवेयं वै (I would truly feel my life fulfilled) · पुत्रदौहित्रसंवृता (surrounded by sons and daughter's sons; store पुत्रदौहिन्र print) · यदि सत्यं तपस्तप्तम् (if I have truly practiced austerity) · दत्तं वाऽप्यथवा हुतम् (given gifts, or offered oblations)
+**Word-by-word:** कृतकृत्या (nom. sg. f. of कृतकृत्या — one who has done her duty) · भवेयम् (optative 1 sg. of √भू — I would be) · वै (indecl. — indeed) · पुत्रदौहित्रसंवृता (printed पुत्रदौहिन्रसंवृता, read पुत्रदौहित्रसंवृता; nom. sg. f. of पुत्रदौहित्रसंवृता — surrounded by sons and grandsons) · यदि (indecl. — if) · सत्यम् (nom. sg. n. of सत्य — true) · तपः (nom. sg. n. of तपस् — austerity) · तप्तम् (pp. nom. sg. n. of √तप् — practised) · दत्तम् (pp. nom. sg. n. of √दा — given) · वा (indecl. — or) · अपि (indecl. — also) · अथवा (indecl. — or else) · हुतम् (pp. nom. sg. n. of √हु — offered)
 
 > कृतकृत्या भवेयं वै पुत्रदौहिन्रसंवृता। यदि सत्यं तपस्तप्तं दत्तं वाऽप्यथवा हुतम् ॥ १३ ॥
 
@@ -174,7 +174,7 @@ Fulfilled-life I would feel, sons-and-daughter's-sons-surrounded. Truly austerit
 
 **What happens:** guravaḥ toṣitā vā api (or elders gratified) · tathā astu duhitā mama (then let daughter be mine) · etasmin eva kāle tu (at that very moment) · kṛṣṇa-dvaipāyanaḥ svayam (Kṛṣṇa Dvaipāyana himself)
 
-**Word-by-word:** गुरवस्तोषिता वापि (or gratified my elders) · तथाऽस्तु दुहिता मम (then let a daughter be mine!) · एतस्मिन्नेव काले तु (at that very moment) · कृष्णद्वैपायनः स्वयम् (Kṛṣṇa Dvaipāyana himself)
+**Word-by-word:** गुरवः (nom. pl. m. of गुरु — gurus) · तोषिताः (pp. nom. pl. m. of √तुष् — pleased) · वा (indecl. — or) · अपि (indecl. — also) · तथा (indecl. — so) · अस्तु (imperative 3 sg. of √अस् — let be) · दुहिता (nom. sg. f. of दुहिता — a daughter) · मम (gen. sg. of अस्मद् — my) · एतस्मिन् (loc. sg. n. of एतद् — in this) · एव (indecl. — indeed) · काले (loc. sg. m. of काल — at the time) · तु (indecl. — but) · कृष्णद्वैपायनः (nom. sg. m. of कृष्णद्वैपायन — Kṛṣṇadvaipāyana) · स्वयम् (indecl. — himself)
 
 **Imagery, sound & craft:** Yadi satyaṃ... tathā astu (13–14, if true... then let be) — the conditional merit-transfer: tapas, dāna, huta, guru-service tallied as capital for the wish; kṛta-kṛtyā (13, fulfilled-life) — the guest's audit-word (1.128.21) returned as self-verdict.
 
@@ -192,7 +192,7 @@ Blessed best-of-sages then flesh-mass was dividing; jars counted being as, great
 
 **What happens:** vyabhajat saḥ tadā peśīṃ (was dividing mass of flesh then) · bhagavān ṛṣi-sattamaḥ (blessed best of sages) · gaṇyamāneṣu kuṇḍeṣu (as jars being counted) · śate pūrṇe mahātmanā (when full hundred reached by great-souled one)
 
-**Word-by-word:** व्यभजत्स तदा पेशीं (the blessed best of sages was dividing the mass of flesh then) · भगवानृषिसत्तमः (blessed best of sages) · गण्यमानेषु कुण्डेषु (and as the jars were being counted) · शते पूर्णे महात्मना (when the full hundred had been reached by the great-souled one)
+**Word-by-word:** व्यभजत् (imperfect 3 sg. of √भज् — divided) · सः (nom. sg. m. of तद् — he) · तदा (indecl. — then) · पेशीम् (acc. sg. f. of पेशी — lump) · भगवान् (nom. sg. m. of भगवत् — the blessed one) · ऋषिसत्तमः (nom. sg. m. of ऋषिसत्तम — best of sages) · गण्यमानेषु (pres. part. loc. pl. m. of √गण् — being counted) · कुण्डेषु (loc. pl. n. of कुण्ड — vessels) · शते (loc. sg. n. of शत — hundred) · पूर्णे (pp. loc. sg. n. of √पॄ — complete) · महात्मना (instr. sg. m. of महात्मन् — by the great-souled one)
 
 > व्यभजत्स तदा पेशीं भगवानृषिसत्तमः। गण्यमानेषु कुण्डेषु शते पूर्णे महात्मना ॥ १५ ॥
 
@@ -200,7 +200,7 @@ Blessed best-of-sages then flesh-mass was dividing; jars counted being as, great
 
 **What happens:** abhavat ca aparaṃ khaṇḍaṃ (there remained yet another fragment) · vāma-haste tadā kila (in left hand then, it is said) · gaṇayitvā śataṃ pūrṇam aṃśānām (having counted full hundred portions) · āha saubalīm (spoke to Subala's daughter)
 
-**Word-by-word:** अभवच्यापरं खण्डं (there remained yet another fragment) · वामहस्ते तदा किल (in his left hand, it is said, then) · गणयित्वा शतं पूर्णम् (having counted the full hundred portions) · अंशानामाह सौबलीम् (he spoke to Subala's daughter)
+**Word-by-word:** अभवत् (imperfect 3 sg. of √भू — was) · च (indecl. — and) · अपरम् (acc. sg. m. of अपर — other) · खण्डम् (acc. sg. n. of खण्ड — piece) · वामहस्ते (loc. sg. m. of वामहस्त — in the left hand) · तदा (indecl. — then) · किल (indecl. — indeed) · गणयित्वा (gerund of √गण् — having counted) · शतम् (acc. sg. n. of शत — a hundred) · पूर्णम् (acc. sg. n. of पूर्ण — complete) · अंशानाम् (gen. pl. m. of अंश — of parts) · आह (perfect 3 sg. of √ब्रू — said) · सौबलीम् (acc. sg. f. of सौबली — Subala's daughter)
 
 > व्यभजत्स तदा पेशीं भगवानृषिसत्तमः। गण्यमानेषु कुण्डेषु शते पूर्णे महात्मना ॥ १५ ॥
 
@@ -208,7 +208,7 @@ Blessed best-of-sages then flesh-mass was dividing; jars counted being as, great
 
 **What happens:** vyāsa uvāca (Vyāsa said) · pūrṇaṃ putra-śataṃ tu etat (here full hundred sons) · na mithyā vāk udāhṛtā (no false word spoken) · daiva-yogāt ca bhāga-ekaḥ (by destiny's working one portion) · pariśiṣṭaḥ śatāt paraḥ (left over beyond hundred remains)
 
-**Word-by-word:** पूर्णं पुत्रशतं त्वेतत् (here is your full hundred of sons) · न मिथ्या वागुदाहता (no false word has been spoken) · दैवयोगाच्च भागैकः (yet by the working of destiny, one single portion) · परिशिष्टः शतात्परः (remains left over beyond the hundred)
+**Word-by-word:** व्यासः (nom. sg. m. of व्यास — Vyāsa) · उवाच (perfect 3 sg. of √वच् — said) · पूर्णम् (nom. sg. n. of पूर्ण — complete) · पुत्रशतम् (nom. sg. n. of पुत्रशत — a hundred sons) · तु (indecl. — but) · एतत् (nom. sg. n. of एतद् — this) · न (indecl. — not) · मिथ्या (indecl. — falsely) · वाक् (nom. sg. f. of वाच् — speech) · उदाहता (pp. nom. sg. f. of √हा — uttered) · दैवयोगात् (abl. sg. m. of दैवयोग — by fate's conjunction) · च (indecl. — and) · भागः (nom. sg. m. of भाग — part) · एकः (nom. sg. m. of एक — one) · परिशिष्टः (pp. nom. sg. m. of √शिष् — remaining) · शतात् (abl. sg. n. of शत — from a hundred) · परः (nom. sg. m. of पर — beyond)
 
 **Imagery, sound & craft:** Vāma-haste (16, in left hand) — the remainder located anatomically: not in the counting hand; daiva-yogāt (17, by destiny's conjuncture) — fate as bookkeeper of the leftover.
 
@@ -226,7 +226,7 @@ Daughter fortunate your this shall become, desired just as (18)! Vaiśampāyana 
 
 **What happens:** eṣā te subhagā kanyā bhaviṣyati yathā-īpsitā (this fortunate daughter yours shall become, just as desired)
 
-**Word-by-word:** एषा ते सुभगा कन्या (this shall become your fortunate daughter) · भविष्यति यथेप्सिता (just as you desired!)
+**Word-by-word:** एषा (nom. sg. f. of एतद् — this) · ते (gen. sg. of युष्मद् — your) · सुभगा (nom. sg. f. of सुभगा — fortunate) · कन्या (nom. sg. f. of कन्या — a girl) · भविष्यति (future 3 sg. of √भू — will be) · यथेप्सिता (printed यर्थेप्सिता, read यथेप्सिता; nom. sg. f. of यथेप्सिता — as desired)
 
 > एषा ते सुभगा कन्या भविष्यति यर्थेप्सिता ॥ १८ ॥
 
@@ -234,7 +234,7 @@ Daughter fortunate your this shall become, desired just as (18)! Vaiśampāyana 
 
 **What happens:** vaiśampāyana uvāca (Vaiśampāyana said) · tataḥ anyaṃ ghṛta-kumbhaṃ ca (then another jar of clarified butter) · samānāyya mahā-tapāḥ (having had brought, great ascetic)
 
-**Word-by-word:** वैशंपायन उवाच (Vaiśampāyana said) · ततोऽन्यं घृतकुम्भं च (then that great ascetic had another jar of clarified butter brought) · समानाय्य महातपाः (great ascetic [having brought])
+**Word-by-word:** वैशंपायनः (nom. sg. m. of वैशंपायन — Vaiśampāyana) · उवाच (perfect 3 sg. of √वच् — said) · ततः (indecl. — then) · अन्यम् (acc. sg. m. of अन्य — other) · घृतकुम्भम् (acc. sg. m. of घृतकुम्भ — ghee jar) · च (indecl. — and) · समानाय्य (gerund of √नी — having brought together) · महातपाः (nom. sg. m. of महातपस् — greatly austere)
 
 > एषा ते सुभगा कन्या भविष्यति यर्थेप्सिता ॥ १८ ॥
 
@@ -242,7 +242,7 @@ Daughter fortunate your this shall become, desired just as (18)! Vaiśampāyana 
 
 **What happens:** taṃ ca api prākṣipat tatra (placed that too therein) · kanyā-bhāgaṃ tapo-dhanaḥ (daughter-portion, sage rich in austerity) · saṃbhūtā ca eva kālena (born in due course) · sarveṣāṃ ca yavīyasī (youngest of them all)
 
-**Word-by-word:** तं चापि प्राक्षिपत्तत्र (and the sage rich in austerity placed that daughter-portion into it as well) · कन्याभागं तपोधनः (that daughter-portion) · संभूता चैव कालेन (in due course she was born) · सर्वेषां च यवीयसी (the youngest of them all)
+**Word-by-word:** तम् (acc. sg. m. of तद् — that) · च (indecl. — and) · अपि (indecl. — also) · प्राक्षिपत् (imperfect 3 sg. of √क्षिप् — threw) · तत्र (indecl. — there) · कन्याभागम् (acc. sg. m. of कन्याभाग — the girl's portion) · तपोधनः (nom. sg. m. of तपोधन — rich in austerity) · संभूता (pp. nom. sg. f. of √भू — born) · च (indecl. — and) · एव (indecl. — indeed) · कालेन (instr. sg. m. of काल — in time) · सर्वेषाम् (gen. pl. m. of सर्व — of all) · च (indecl. — and) · यवीयसी (nom. sg. f. of यवीयसी — youngest)
 
 **Imagery, sound & craft:** Yathā-īpsitā (18, just as desired) — Vyāsa ratifying the silent wish (9–14) as if spoken; yavīyasī (20, youngest) — the extra daughter closing the census as its junior (compare 1.130.11 forecast).
 

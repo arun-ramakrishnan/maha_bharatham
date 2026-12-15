@@ -31,7 +31,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** The voice here is Janamejaya's, fixed on kingdom wealth: “Having thus obtained that kingdom at”.
 
-**Word-by-word:** एवं (thus) · संप्राप्य (to be fully attained to) · राज्यं (kingdom) · तदिन्द्रप्रस्थे (tad—that + indra—Indra + pras—forth- + the—aspirate of the preceding letter) · तपोधन (tapo—austerity + dha—aspirate of the preceding letter + na—not) · अत (uncertain) · ऊर्ध्वं (upwards) · नरव्याघ्राः (= next) · किमकुर्वत (uncertain) · पाण्डवाः (the Pāṇḍavas)
+**Word-by-word:** एवम् (indecl. — thus) · संप्राप्य (gerund of सम्-प्र-√आप् — having obtained) · राज्यम् (acc. sg. n. — kingdom) · तत् (acc. sg. n. of तद् — that) · इन्द्रप्रस्थे (loc. sg. n. — at Indraprastha) · तपोधन (voc. sg. m. — O wealth of asceticism: तपस् + धन) · अतः (indecl. — from that) · ऊर्ध्वम् (indecl. — thereafter) · नरव्याघ्राः (nom. pl. m. — tigers among men: नर + व्याघ्र) · किम् (indecl. — what) · अकुर्वत (imperf. 3 pl. mid. of √कृ — did) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** The picture hangs on kingdom and wealth, set down in “Having thus obtained that kingdom at”.
 
@@ -47,7 +47,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** 1.228.2 has Draupadī moves wife conduct: “All of them were great-souled—all of”.
 
-**Word-by-word:** सर्व (all) · एव (even / just) · महात्मानः (great-souled ones) · सर्वे (all) · मम (my) · पितामहाः (a paternal grandfather) · द्रौपदी (Draupadī) · धर्मपत्री (uncertain) · च (and) · कथं (how?) · तानन्ववर्तत (uncertain)
+**Word-by-word:** सर्वे (nom. pl. m. — all) · एव (indecl. — indeed) · महात्मानः (nom. pl. m. — great-souled) · सर्वे (nom. pl. m. — all) · मम (gen. sg. of अस्मद् — my) · पितामहाः (nom. pl. m. — forefathers) · द्रौपदी (nom. sg. f. — Draupadī) · धर्मपत्नी (nom. sg. f. — lawful wife: धर्म + पत्नी; printed धर्मपत्री) · च (indecl. — and) · कथम् (indecl. — how) · तान् (acc. pl. m. of तद् — towards them) · अन्ववर्तत (imperf. 3 sg. mid. of अनु-√वृत् — conducted herself)
 
 **Imagery, sound & craft:** Sound and surface meet in wife and conduct: “All of them were great-souled—all of”.
 
@@ -63,7 +63,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** The verse opens with Draupadī in play — “And how did those bulls among” — before attention shifts to bulls men.
 
-**Word-by-word:** कथमासुश्च (uncertain) · कृष्णायामेकस्यां (uncertain) · ते (they / your) · नर्षभाः (uncertain) · वर्तमाना (the terminations of the present tense) · महाभागा (N. of Dākṣāyaṇī in Mahâlaya) · नाभिद्यन्त (uncertain) · परस्परम् (paras—beyond + param—supreme)
+**Word-by-word:** कथम् (indecl. — how) · आसुः (imperf. 3 pl. of √अस् — lived) · च (indecl. — and) · कृष्णायाम् (loc. sg. f. — in Kṛṣṇā) · एकस्याम् (loc. sg. f. — one single) · ते (nom. pl. m. of तद् — those) · नर्षभाः (nom. pl. m. — bulls of men; printed नर्षभाः = नृ + ऋषभाः) · वर्तमानाः (nom. pl. m. pres. part. of √वृत् — abiding) · महाभागाः (nom. pl. m. — illustrious) · न (indecl. — not) · अभिद्यन्त (imperf. 3 pl. mid. of आ-√भिद् — gave way) · परस्परम् (indecl. — mutually)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — bulls and men in “And how did those bulls among”.
 
@@ -79,7 +79,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** What moves at 1.228.4 is Draupadī with conduct in hand: “I wish to hear all of”.
 
-**Word-by-word:** श्रोतुमिच्छम्यहं (uncertain) · तत्र (there) · विस्तरेण (vi—apart- + stare—‘overthrower’ + ṇa—not) · यथातथम् (in conformity with truth or reality) · तेषां (of them) · चेष्टितमन्योन्यं (ceṣṭi—‘moving’ + tam—him / that + an—not- + yonyaṃ—forming a womb or receptacle) · युक्तानां (N. of a plant) · कृष्णया (Kṛṣṇa) · सह (with)
+**Word-by-word:** श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामि (pres. 1 sg. of √इष् — I wish) · अहम् (nom. sg. of अस्मद् — I) · तत्र (indecl. — in that matter) · विस्तरेण (instr. sg. m. — in full detail) · यथातथम् (indecl. — exactly as it happened) · तेषाम् (gen. pl. m. of तद् — of them) · चेष्टितम् (acc. sg. n. pp. of √चेष्ट् — conduct) · अन्योन्यम् (acc. sg. n. — mutually) · युक्तानाम् (gen. pl. m. pp. of √युज् — united) · कृष्णया (instr. sg. f. — with Kṛṣṇā) · सह (indecl. — together)
 
 **Imagery, sound & craft:** The concrete detail is conduct: “I wish to hear all of”.
 
@@ -95,7 +95,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** Vaiśampāyana declares city tigers outright: “Permitted by Dhṛtarāṣṭra, having entered that”.
 
-**Word-by-word:** धृतराष्ट्राभ्यनुज्ञाता (uncertain) · इन्द्रप्रसथं (indra—Indra + pra—forth- + sa—he / that + thaṃ—aspirate of the preceding letter) · प्रविश्य (having entered) · तत् (that) · रेमिरे (uncertain) · पुरुषव्याघ्राः (tigers among men (nom. pl.)) · कृष्णया (Kṛṣṇa) · सह (with) · पाण्डवाः (the Pāṇḍavas)
+**Word-by-word:** धृतराष्ट्राभ्यनुज्ञाताः (nom. pl. m. pp. of अभि-अनु-√ज्ञा — permitted by Dhṛtarāṣṭra: धृतराष्ट्र + अभ्यनुज्ञात) · इन्द्रप्रस्थम् (acc. sg. n. — Indraprastha; printed इन्द्रप्रसथं) · प्रविश्य (gerund of प्र-√विश् — having entered) · तत् (acc. sg. n. of तद् — that) · रेमिरे (perf. 3 pl. mid. of √रम् — rejoiced) · पुरुषव्याघ्राः (nom. pl. m. — tigers among men: पुरुष + व्याघ्र) · कृष्णया (instr. sg. f. — with Kṛṣṇā) · सह (indecl. — together) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** What the eye lands on is city and tigers — “Permitted by Dhṛtarāṣṭra, having entered that”.
 
@@ -111,7 +111,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** Here Having attained (kingdom truth): “Having attained the kingdom, the exceedingly”.
 
-**Word-by-word:** प्राप्य (having reached) · राज्यं (kingdom) · महातेजाः (of great radiance) · सत्यसन्धो (uncertain) · युधिष्ठिरः (Yudhiṣṭhira) · पालयामास (pāla—a herdsman + yā—who / which (f.) + mā—do not / may not + sa—he / that) · धरमेण (dha—aspirate of the preceding letter + rame—pleasing + ṇa—not) · पृथिवीं (the earth) · भ्रातृभिः (by brothers) · सह (with)
+**Word-by-word:** प्राप्य (gerund of प्र-√आप् — having attained) · राज्यम् (acc. sg. n. — kingdom) · महातेजाः (nom. sg. m. — greatly resplendent: महा + तेजस्) · सत्यसन्धः (nom. sg. m. — true in his resolve: सत्य + संध) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · पालयामास (perf. 3 sg. caus. of √पाल् — protected) · धर्मेण (instr. sg. m. — righteously; printed धरमेण) · पृथिवीम् (acc. sg. f. — the earth) · भ्रातृभिः (instr. pl. m. — with brothers) · सह (indecl. — together)
 
 **Imagery, sound & craft:** “Having attained the kingdom, the exceedingly”: the visible furniture of the verse is kingdom and truth.
 
@@ -127,7 +127,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** 1.228.7 brings Having forward on sons truth — “Having conquered their foes, those great-souled”.
 
-**Word-by-word:** जितारयो (jit—ifc + āra—brass + yo—who) · महात्मानः (great-souled ones) · सत्यधर्मपरायणाः (devoted to truth and virtue) · एवं (thus) · पुरमिदं (puram—city + idaṃ—this) · प्राप्य (having reached) · तत्रोषुः (uncertain) · पाण्डुनन्दनाः (pāṇḍu—w.r. for पाण्ड्य and पाण्डु + nandan—joy + āḥ—toward-)
+**Word-by-word:** जितारयः (nom. pl. m. — having conquered foes: जित + अरि) · महात्मानः (nom. pl. m. — great-souled) · सत्यधर्मपरायणाः (nom. pl. m. — devoted to truth and dharma: सत्य + धर्म + परायण) · एवम् (indecl. — thus) · पुरम् (acc. sg. n. — city) · इदम् (acc. sg. n. of इदम् — this) · प्राप्य (gerund of प्र-√आप् — having obtained) · तत्र (indecl. — there) · ऊषुः (perf. 3 pl. of √वस् — dwelt) · पाण्डुनन्दनाः (nom. pl. m. — sons of Pāṇḍu: पाण्डु + नन्दन)
 
 **Imagery, sound & craft:** The picture hangs on sons and truth, set down in “Having conquered their foes, those great-souled”.
 
@@ -143,7 +143,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** Bharatas sat citizens bulls (1.228.8): “Attending to all the affairs of”.
 
-**Word-by-word:** कुर्वाणाः (uncertain) · पौरकार्याणि (paurak—of Indra + āryā—a name of Pārvatī + ṇi—down-) · सर्वाणि (all (n. pl.)) · भरतर्षभाः (O bull of the Bhāratas) · आसांचक्रुर्महाहेषु (uncertain) · पार्थिवेष्वासनेषु (uncertain) · च (and)
+**Word-by-word:** कुर्वाणाः (nom. pl. m. pres. part. mid. of √कृ — attending to) · पौरकार्याणि (acc. pl. n. — affairs of the citizens: पौर + कार्य) · सर्वाणि (acc. pl. n. — all) · भरतर्षभाः (nom. pl. m. — bulls of the Bharatas: भरत + ऋषभ) · आसांचक्रुः (perf. 3 pl. of आस्? — sat) · महाहेषु? (loc. pl. m. — costly; printed महाहेषु) · पार्थिवेषु (loc. pl. m. — royal) · आसनेषु (loc. pl. n. — upon seats) · च (indecl. — and)
 
 **Imagery, sound & craft:** Sound and surface meet in citizens and bulls: “Attending to all the affairs of”.
 
@@ -159,7 +159,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** The move at 1.228.9 is Nārada's — “While those great-souled Pāṇḍavas were seated”.
 
-**Word-by-word:** तेषु (among them) · तत्रोपविष्टेषु (uncertain) · पाण्डवेषु (Pāṇḍava) · महात्मसु (mah—[ cf. Gk. μέγ-ας + ātma—self + su—well-) · आययौं (uncertain) · धर्मराजं (‘id.’ a just or righteous king) · तु (but / indeed) · द्रष्टुकामोऽथ (wishing to see + aspirate of the preceding letter) · नारदः (Nārada)
+**Word-by-word:** तेषु (loc. pl. m. of तद् — while they) · तत्र (indecl. — there) · उपविष्टेषु (loc. pl. m. pp. of उप-√विश् — were seated) · पाण्डवेषु (loc. pl. m. — the Pāṇḍavas) · महात्मसु (loc. pl. m. — great-souled) · आययौ (perf. 3 sg. of आ-√या — came) · धर्मराजम् (acc. sg. m. — King Dharma: धर्म + राजन्) · तु (indecl. — but; printed आययौं धर्मराजं तु) · द्रष्टुकामः (nom. sg. m. — eager to see: द्रष्टुम् + काम) · अथ (indecl. — then) · नारदः (nom. sg. m. — Nārada)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — dharma in “While those great-souled Pāṇḍavas were seated”.
 
@@ -175,7 +175,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** At 1.228.10, He came — “He came along the path frequented” — and the turn falls on seers.
 
-**Word-by-word:** पथा (a way) · नक्षत्रजुष्टेन (na—not + kṣatra—kṣatra / royal power + juṣṭe—also N. of a cow + na—not) · सुपर्णाचरितेन (su—well- + parṇā—a pinion + cari—an animal + te—they / your + na—not) · च (and) · चन्द्रसूर्यप्रकाशेन (candra—moon + sūrya—sun + pra—forth- + kāśe—‘the becoming visible + na—not) · सेवितेन (dwelt in) · महर्षिभिः (maharṣib—a great Ṛṣi + hiḥ—for / indeed)
+**Word-by-word:** पथा (instr. sg. m. of पथिन् — along the path) · नक्षत्रजुष्टेन (instr. sg. m. pp. of √जुष् — frequented by the constellations: नक्षत्र + जुष्ट) · सुपर्णाचरितेन (instr. sg. m. pp. of आ-√चर् — traversed by Suparṇa: सुपर्ण + आचरित) · च (indecl. — and) · चन्द्रसूर्यप्रकाशेन (instr. sg. m. — illumined by moon and sun: चन्द्र + सूर्य + प्रकाश) · सेवितेन (instr. sg. m. pp. of √सेव् — resorted to) · महर्षिभिः (instr. pl. m. — by great seers: महा + ऋषि)
 
 **Imagery, sound & craft:** The concrete detail is seers: “He came along the path frequented”.
 
@@ -191,7 +191,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** Vaiśampāyana is the mover at 1.228.11: “Traveling through the divine expanse of”, which puts austerity earth on the table.
 
-**Word-by-word:** नभस्स्थलेन (by the sky-plain) · दिव्येन (divine) · दुर्लभेनातपस्विनाम् (hard to obtain for the non-ascetic) · भूतार्चितो (worshipped by beings) · भूतधरा (earth-bearer) · राष्ट्रमन्दिरभूषिताम् (adorned by the royal palace)
+**Word-by-word:** नभःस्थलेन (instr. sg. n. — through the expanse of the sky: नभस् + स्थल; printed नभस्स्थलेन) · दिव्येन (instr. sg. m. — divine) · दुर्लभेन (instr. sg. m. — hard to attain) · अतपस्विनाम् (gen. pl. m. — to those without austerity: अ + तपस्विन्; printed अतपस्विनाम्) · भूतार्चितः (nom. sg. m. pp. of √अर्च् — revered by beings: भूत + अर्चित) · भूतधराम् (acc. sg. f. — upholding beings: भूत + धर) · राष्ट्रमन्दिरभूषिताम् (acc. sg. f. — adorned with kingdoms and mansions: राष्ट्र + मन्दिर + भूषित)
 
 **Imagery, sound & craft:** What the eye lands on is austerity and earth — “Traveling through the divine expanse of”.
 
@@ -207,7 +207,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** 1.228.12 has Vaiśampāyana came earth austerity: “Surveying the earth as he came”.
 
-**Word-by-word:** अवेक्षमाणो (ave—down- + kṣa—a field + mā—do not / may not + ṇo—not / nor) · द्युतिमानाजगाम (dyuti—splendour + mā—do not / may not + na—not + jagāma—went) · महातपाः (mah—[ cf. Gk. μέγ-ας + ātapāḥ—causing pain or affliction) · सर्ववेदान्तगो (uncertain) · विप्रः (sage / Brahmin) · सर्ववेदाङ्गपारगः (uncertain)
+**Word-by-word:** अवेक्षमाणः (nom. sg. m. pres. part. mid. of अव-√ईक्ष् — surveying) · द्युतिमान् (nom. sg. m. — radiant) · आजगाम (perf. 3 sg. of आ-√गम् — arrived) · महातपाः (nom. sg. m. — of mighty austerity: महा + तपस्) · सर्ववेदान्तगः (nom. sg. m. — reached the summit of all Vedānta: सर्व + वेदान्त + ग) · विप्रः (nom. sg. m. — brāhmaṇa) · सर्ववेदाङ्गपारगः (nom. sg. m. — crossed to the far shore of all Vedāṅgas: सर्व + वेदाङ्ग + पारग)
 
 **Imagery, sound & craft:** “Surveying the earth as he came”: the visible furniture of the verse is earth and austerity.
 
@@ -223,7 +223,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** The verse opens with sage in play — “Endowed with supreme austerity and encompassed” — before attention shifts to austerity penance.
 
-**Word-by-word:** परेण (farther) · तपसा (by austerity) · युक्तो (N. of a plant) · ब्राह्मेण (uncertain) · तपसा (by austerity) · वृतः (chosen) · नये (conduct) · नीतौ (leading or bringing) · च (and) · निष्णातो (deeply versed in) · विश्रुतश्च (vi—apart- + śrutaś—heard + ca—and) · महामुनिः (a gr° Muni or sage)
+**Word-by-word:** परेण (instr. sg. n. — with supreme) · तपसा (instr. sg. n. — austerity) · युक्तः (nom. sg. m. pp. of √युज् — endowed) · ब्राह्मेण (instr. sg. n. — Brahmanic) · तपसा (instr. sg. n. — austerity) · वृतः (nom. sg. m. pp. of √वृ — encompassed) · नये (loc. sg. m. — in statecraft) · नीतौ (loc. sg. f. — in polity) · च (indecl. — and) · निष्णातः (nom. sg. m. pp. of नि-√स्ना — thoroughly versed) · विश्रुतः (nom. sg. m. pp. of वि-√श्रु — renowned) · च (indecl. — and) · महामुनिः (nom. sg. m. — great sage: महा + मुनि)
 
 **Imagery, sound & craft:** The picture hangs on austerity and penance, set down in “Endowed with supreme austerity and encompassed”.
 
@@ -239,7 +239,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** What moves at 1.228.14 is Having with having attained in hand: “Having attained that which is higher”.
 
-**Word-by-word:** परात्परतरं (parāt—abl. of पर in comp + parataraṃ—superl. and compar. of पर) · प्राप्तो (obtained) · धर्मान्समभिजग्मिवान् (uncertain) · भावितात्मा (bhāv—the shadow of a gnomon + itāt—ifc. gone + mā—do not / may not) · गतरजाः (gatar—gone + ajāḥ—N. of Prakṛti) · शान्तो (Emblica Officinalis) · मृदुर्जुद्ध्धिजः (uncertain)
+**Word-by-word:** परात्परतरम् (acc. sg. n. — higher than the highest: परात् + परतर) · प्राप्तः (nom. sg. m. pp. of प्र-√आप् — having attained) · धर्मान् (acc. pl. m. — dharmas) · समभिजग्मिवान् (perf. 3 sg. of सम्-अभि-√गम् — fully mastered) · भावितात्मा (nom. sg. m. — purified in self: भावित + आत्मन्) · गतरजाः (nom. sg. m. — free from passion: गत + रजस्) · शान्तः (nom. sg. m. pp. of √शम् — tranquil) · मृदुः (nom. sg. m. — gentle) · जुद्ध्धिजः? (nom. sg. m. — upright; printed जुद्ध्धिजः) · च (indecl. — and)
 
 **Imagery, sound & craft:** Sound and surface meet in having and attained: “Having attained that which is higher”.
 
@@ -255,7 +255,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** “Resorted to through dharma by all” — so 1.228.15 sets the gods and dharma gods in motion.
 
-**Word-by-word:** नभस्स्थलेन (by the sky-plain) · दिव्येन (divine) · दुर्लभेनातपस्विनाम् (hard to obtain for the non-ascetic) · भूतार्चितो (worshipped by beings) · भूतधरा (earth-bearer) · राष्ट्रमन्दिरभूषिताम् (adorned by the royal palace)
+**Word-by-word:** नभःस्थलेन (instr. sg. n. — through the expanse of the sky: नभस् + स्थल; printed नभस्स्थलेन) · दिव्येन (instr. sg. m. — divine) · दुर्लभेन (instr. sg. m. — hard to attain) · अतपस्विनाम् (gen. pl. m. — to those without austerity) · भूतार्चितः (nom. sg. m. pp. of √अर्च् — revered by beings: भूत + अर्चित) · भूतधराम् (acc. sg. f. — upholding beings: भूत + धर) · राष्ट्रमन्दिरभूषिताम् (acc. sg. f. — adorned with kingdoms and mansions: राष्ट्र + मन्दिर + भूषित)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — dharma and gods in “Resorted to through dharma by all”.
 
@@ -271,7 +271,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** Here Vaiśampāyana moves (upholding bounds): “In every way upholding the bounds”.
 
-**Word-by-word:** सर्वथा (sarva—all + thā—aspirate of the preceding letter) · कृतमर्यादो (kṛt—only ifc + amar—impetuosity + yādo—in comp. for यादस्) · वेदेषु (N. of a river) · विविधेषु (in various) · च (and) · शतशः (by hundreds) · सोमपा (uncertain) · यज्ञे (uncertain) · पुण्ये (holy) · पुण्यकृदग्निचित् (uncertain)
+**Word-by-word:** सर्वथा (indecl. — in every way) · कृतमर्यादः (nom. sg. m. — upholding bounds: कृत + मर्याद) · वेदेषु (loc. pl. m. — in the Vedas) · विविधेषु (loc. pl. m. — diverse) · च (indecl. — and) · शतशः (indecl. — hundreds of times) · सोमपाः (nom. sg. m. — soma-drinker: सोम + पा) · यज्ञे (loc. sg. m. — in sacrifice) · पुण्ये (loc. sg. m. — holy) · पुण्यकृत् (nom. sg. m. — performer of pious rites: पुण्य + कृत्) · अग्निचित् (nom. sg. m. — builder of the fire-altar: अग्नि + चित्)
 
 **Imagery, sound & craft:** The concrete detail is upholding and bounds: “In every way upholding the bounds”.
 
@@ -287,7 +287,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** 1.228.17 brings sage forward on dharma — “Knower of the Ṛk, Sāman, and”.
 
-**Word-by-word:** ऋक्सामयजुषां (uncertain) · वेत्ता (knower) · न्यायदृग्धर्मकोविदः (nyāya—a lawsuit + dṛg—in comp. for 2. दृश् + dhar—aspirate of the preceding letter + mako—g. स्वर्-आदि + vidaḥ—= prec) · ऋजुरारोहबान्वृद्धो (uncertain) · भूयिष्ठपथिकोऽनघः (abhūyiṣṭha—few + pathi—for पथिन् in comp + ko—who? + na—not + ghaḥ—a stroke)
+**Word-by-word:** ऋक्सामयजुषाम् (gen. pl. n. — of the Ṛk, Sāman and Yajus: ऋक् + सामन् + यजुस्) · वेत्ता (nom. sg. m. of वेत्तृ — knower) · न्यायदृक् (nom. sg. m. — seer of Nyāya: न्याय + दृश्) · धर्मकोविदः (nom. sg. m. — expert in dharma: धर्म + कोविद) · ऋजुः (nom. sg. m. — upright) · आरोहवान्? (nom. sg. m. — stately of build; printed आरोहबान्) · वृद्धः (nom. sg. m. — venerable) · भूयिष्ठपथिकः (nom. sg. m. — tireless wanderer of many paths: भूयिष्ठ + पथिक) · अनघः (nom. sg. m. — sinless)
 
 **Imagery, sound & craft:** What the eye lands on is dharma — “Knower of the Ṛk, Sāman, and”.
 
@@ -303,7 +303,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** the brothers moves radiance garments (1.228.18): “Adorned with a sleek topknot and”.
 
-**Word-by-word:** श्नक्षणया (uncertain) · शिखयोपेतः (uncertain) · संपन्नः (fallen or turned out well) · परमत्विषा (parama—supreme + tviṣā—light) · अवदाते (ava—down- + dāte—part) · च (and) · सूक्ष्मे (sand) · च (and) · दिव्ये (divine) · च (and) · रचिते (produced) · शुभे (O auspicious one)
+**Word-by-word:** श्लक्ष्णशिखया (instr. sg. f. — with sleek topknot; printed श्नक्षणया शिखयोपेतः) · उपेतः (nom. sg. m. pp. of उप-√इ — adorned) · संपन्नः (nom. sg. m. pp. of सम्-√पद् — endowed) · परमत्विषा (instr. sg. f. — with supreme radiance: परम + त्विष्) · अवदाते (nom/acc du. n. — white) · च (indecl. — and) · सूक्ष्मे (nom/acc du. n. — gossamer-fine) · च (indecl. — and) · दिव्ये (nom/acc du. n. — divine) · च (indecl. — and) · रचिते (nom/acc du. n. pp. of √रच् — finely woven) · शुभे (nom/acc du. n. — auspicious)
 
 **Imagery, sound & craft:** “Adorned with a sleek topknot and”: the visible furniture of the verse is radiance and garments.
 
@@ -319,7 +319,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** The move at 1.228.19 is the brothers's — “two grand and supreme robes gifted”.
 
-**Word-by-word:** महेन्द्रद्ते (mahendrad—Mahendra (Indra) + te—they / your) · महती (the egg-plant) · बिभ्रत्परमवाससी (uncertain) · जाम्बूनदमये (jāmbu—fr. जम्ब + na—not + dama—ifc. ‘taming + ye—who (pl.)) · दिव्ये (divine) · गण्डूपदमुखे (gaṇḍū—oil + pada—foot / word + mukhe—the beak of a bird) · नवे (N. of a woman)
+**Word-by-word:** महेन्द्रदत्ते (nom/acc du. n. pp. of √दा — gifted by Mahendra: महेन्द्र + दत्त; printed महेन्द्रद्ते) · महती (acc. du. f. — grand) · बिभ्रत् (nom. sg. m. pres. part. of √भृ — wearing) · परमवाससी (acc. du. n. — supreme robes: परम + वासस्) · जाम्बूनदमये (nom/acc du. n. — of Jāmbūnada gold: जाम्बूनद + मय) · दिव्ये (nom/acc du. n. — divine) · गण्डूपदमुखे (nom/acc du. n. — shaped like earthworm mouths: गण्डूपद + मुख) · नवे (nom/acc du. n. — new)
 
 **Imagery, sound & craft:** The likeness “like the mouths of earthworms” fixes ornaments and gold in the mind rather than stating it bare.
 
@@ -335,7 +335,7 @@ The range opens at 1.228.1 with Janamejaya — having thus obtained that kingdom
 
 **What happens:** At 1.228.20, Vaiśampāyana moves — “wearing a pair of radiant, auspicious” — and the turn falls on earrings silver.
 
-**Word-by-word:** अग्यर्कसदृशे (uncertain) · दिव्ये (divine) · धारयन्कुण्डले (dhā—in 2. तिरो-धा॑ + rayan—quick motion + kuṇḍale—a bracelet) · शुभे (O auspicious one) · राजतच्छत्रमुच्छ्रित्य (rāja—in comp. for 1. राजन् + tacc—in comp. for त॑द् + hatram—hurtful + ucchritya—p. having erected or raised) · चित्रं (so as to be bright) · परमवर्चसम् (param—supreme + avar—down- + ca—and + sam—together-)
+**Word-by-word:** अग्न्यर्कसदृशे (nom/acc du. n. — like fire and sun: अग्नि + अर्क + सदृश; printed अग्यर्कसदृशे) · दिव्ये (nom/acc du. n. — divine) · धारयन् (nom. sg. m. pres. part. of √धृ — wearing) · कुण्डले (nom/acc du. n. — earrings) · शुभे (nom/acc du. n. — auspicious) · राजतच्छत्रम् (acc. sg. n. — silver parasol: राजत + छत्र) · उच्छ्रित्य? (gerund of उद्-√श्रि — holding aloft; printed उच्छ्रित्य) · चित्रम् (acc. sg. n. — variegated) · परमवर्चसम् (acc. sg. n. — of supreme splendor: परम + वर्चस्)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like fire and the sun, and holding aloft a variegated” — earrings and silver does the picturing.
 

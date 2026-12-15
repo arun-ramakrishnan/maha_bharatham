@@ -31,7 +31,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** Arjuna is the mover at 1.243.21: “thereupon a tumultuous uproar arose within”, which puts ornaments maidens on the table.
 
-**Word-by-word:** अलङ्कृत्य (uncertain) · तु (but / indeed) · कौन्तेयः (Kaunteya) · प्रयातुमुपचक्रमे (pra—forth- + yā—who / which (f.) + tum—but / indeed + upa—near- + ca—and + krame—a step) · ततः (then / from that) · कन्यापुरे (the women's apartments) · घोषस्तुमुलः (ghoṣas—indistinct noise + tum—but / indeed + ulaḥ—a kind of wild animal) · समपद्यत (happened / became)
+**Word-by-word:** अलङ्कृत्य (gerund of अलम् + √कृ — arrayed himself in ornaments) · तु (indecl. — and) · कौन्तेयः (nom. sg. m. of कौन्तेय — Kaunteya) · प्रयातुम् (infinitive of प्र + √या — to set out) · उपचक्रमे (perf. 3 sg. of उप + √क्रम् — prepared) · ततः (indecl. — thereupon) · कन्यापुरे (loc. sg. n. of कन्यापुर — within the maidens’ quarters) · घोषः (nom. sg. m. of घोष — uproar) · तुमुलः (nom. sg. m. of तुमुल — tumultuous) · समपद्यत (imperf. 3 sg. middle of सम् + √पद् — arose)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — ornaments and maidens in “thereupon a tumultuous uproar arose within”.
 
@@ -47,7 +47,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** 1.243.22 has Arjuna moves arrows sword: “Beholding the newlywed groom Pārtha bearing”.
 
-**Word-by-word:** दृष्ट्या (by sight / at the sight) · नववरं (uncertain) · पार्थं (Pārtha (Arjuna)) · बाणखङ्गधनुर्धरम् (uncertain) · अभीशुहस्तां (abhīśu—ray of light + has—indeed + tāṃ—her / that) · सुश्रोणीमर्जुनेन (su—well- + śroṇīm—rice-gruel + arjune—Arjuna + na—not) · रथे (on the chariot) · स्थिताम् (uncertain)
+**Word-by-word:** दृष्ट्वा (printed दृष्ट्या, read दृष्ट्वा; gerund of √दृश् — beholding) · नववरं (acc. sg. m. of नववर — the newlywed groom) · पार्थं (acc. sg. m. of पार्थ — Pārtha) · बाणखङ्गधनुर्धरम् (acc. sg. m. of बाणखङ्गधनुर्धर — bearing arrows, sword, and bow) · अभीशुहस्तां (acc. sg. f. of अभीशुहस्ता — with the reins in her hand) · सुश्रोणीम् (acc. sg. f. of सुश्रोणी — the shapely one) · अर्जुनेन (instr. sg. m. of अर्जुन — beside Arjuna) · रथे (loc. sg. m. of रथ — in the chariot) · स्थिताम् (pp. acc. sg. f. of √स्था — standing)
 
 **Imagery, sound & craft:** The concrete detail is arrows and sword: “Beholding the newlywed groom Pārtha bearing”.
 
@@ -63,7 +63,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** The verse opens with Kṛṣṇa in play — “the maidens spoke to the departing” — before attention shifts to maidens sister.
 
-**Word-by-word:** ऊचुः (said (pl.)) · कन्यास्तदा (kan—[ cf. का + yās—who / which (f.) + tadā—then) · यान्तीं (uncertain) · वासुदेवसहोदराम् (uncertain) · सर्वकामसमृद्द्धा (sarva—all + kā—who? (f.) + masa—measure + mṛdd—earth + dhā—in 2. तिरो-धा॑) · त्वं (you) · सुभद्रे (Subhadrā) · भद्रभाषिणि (O kindly speaker)
+**Word-by-word:** ऊचुः (perf. 3 pl. of √वच् — spoke) · कन्याः (nom. pl. f. of कन्या — the maidens) · तदा (indecl. — then) · यान्तीं (pres. part. acc. sg. f. of √या — to the departing) · वासुदेवसहोदराम् (acc. sg. f. of वासुदेवसहोदरा — full sister of Vāsudeva) · सर्वकामसमृद्धा (printed सर्वकामसमृद्द्धा, read सर्वकामसमृद्धा; nom. sg. f. of सर्वकामसमृद्धा — endowed with every desired blessing) · त्वं (nom. sg. of त्वद् — you) · सुभद्रे (voc. sg. f. of सुभद्रा — O Subhadrā) · भद्रभाषिणि (voc. sg. f. of भद्रभाषिणी — O sweetly speaking)
 
 **Imagery, sound & craft:** What the eye lands on is maidens and sister — “the maidens spoke to the departing”.
 
@@ -79,7 +79,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** What moves at 1.243.24 is Arjuna with sister women in hand: “Having won as your husband the”.
 
-**Word-by-word:** वासुदेवप्रियं (‘friend of V° ’) · लब्ध्वा (having obtained) · भर्तारं (husband) · वीरमर्जुनम् (vīram—hero + arjunam—Arjuna) · सर्वसीमन्तिनीनां (uncertain) · त्वां (you (acc.)) · श्रेष्ठां (an excellent woman) · कृष्णसहोदरीम् (kṛṣṇa—Kṛṣṇa + sa—he / that + hau—and होहौ ind. vocative particles + darīm—‘splitting)
+**Word-by-word:** वासुदेवप्रियं (acc. sg. m. of वासुदेवप्रिय — beloved of Vāsudeva) · लब्ध्वा (gerund of √लभ् — having won) · भर्तारं (acc. sg. m. of भर्तृ — as your husband) · वीरम् (acc. sg. m. of वीर — the heroic) · अर्जुनम् (acc. sg. m. of अर्जुन — Arjuna) · सर्वसीमन्तिनीनां (gen. pl. f. of सर्वसीमन्तिनी — among all wedded women) · त्वां (acc. sg. of त्वद् — you) · श्रेष्ठां (acc. sg. f. of श्रेष्ठा — foremost) · कृष्णसहोदरीम् (acc. sg. f. of कृष्णसहोदरी — O sister of Kṛṣṇa)
 
 **Imagery, sound & craft:** “Having won as your husband the”: the visible furniture of the verse is sister and women.
 
@@ -95,7 +95,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** “O greatly fortunate, sweetly speaking Subhadrā—because” — so 1.243.25 sets Arjuna and men in motion.
 
-**Word-by-word:** मन्यामहे (man—in comp. for 1. मद् + yā—who / which (f.) + mahe—[ cf. Gk. μέγ-ας) · महाभागे (N. of Dākṣāyaṇī in Mahâlaya) · सुभद्रे (Subhadrā) · भद्रभाषिणि (O kindly speaker) · यस्मात्सर्वमनुष्याणां (uncertain) · श्रेष्ठो (an excellent woman) · भर्ता (uncertain) · तवार्जुनः (uncertain)
+**Word-by-word:** मन्यामहे (pres. 1 pl. middle of √मन् — we deem) · महाभागे (voc. sg. f. of महाभागा — O greatly fortunate) · सुभद्रे (voc. sg. f. of सुभद्रा — Subhadrā) · भद्रभाषिणि (voc. sg. f. of भद्रभाषिणी — sweetly speaking) · यस्मात् (indecl. — because) · सर्वमनुष्याणां (gen. pl. m. of सर्वमनुष्य — of all men) · श्रेष्ठः (nom. sg. m. of श्रेष्ठ — the foremost) · भर्ता (nom. sg. m. of भर्तृ — your husband) · तव (gen. sg. of त्वद् — your) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna)
 
 **Imagery, sound & craft:** The picture hangs on men, set down in “O greatly fortunate, sweetly speaking Subhadrā—because”.
 
@@ -111,7 +111,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** Here Subhadrā moves (worlds home): “go forth, O Bhadrā, to your”.
 
-**Word-by-word:** उपपन्नस्त्वया (upa—near- + pannas—fallen + tvayā—by you) · वीरः (hero) · सर्वलोकमहारथः (sarva—all + loka—world + mah—[ cf. Gk. μέγ-ας + āra—brass + thaḥ—aspirate of the preceding letter) · हे (O!) · प्रयाहि (pra—forth- + yā—who / which (f.) + hi—for / indeed) · गृहान्मद्रे (gṛhān—only ifc. ‘seizing’ + madre—N. of a daughter of Raudrāśva) · सुहद्भिः (uncertain) · संगमोऽस्तु (connection or contact with + there must be or should be) · ते (they / your)
+**Word-by-word:** उपपन्नः (pp. nom. sg. m. of उप + √पद् — is a worthy match) · त्वया (instr. sg. of त्वद् — for you) · वीरः (nom. sg. m. of वीर — heroic) · सर्वलोकमहारथः (nom. sg. m. of सर्वलोकमहारथ — great chariot-warrior of all the worlds) · हे (indecl. — O) · भद्रे (printed मद्रे, read भद्रे; voc. sg. f. of भद्रा — O Bhadrā) · सुहृद्भिः (printed सुहद्भिः, read सुहृद्भिः; instr. pl. m. of सुहृद् — with friends and kin) · संगमः (nom. sg. m. of संगम — union) · अस्तु (imper. 3 sg. of √अस् — may be) · ते (gen. sg. of त्वद् — your)
 
 **Imagery, sound & craft:** Sound and surface meet in worlds and home: “go forth, O Bhadrā, to your”.
 
@@ -127,7 +127,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** Vaiśampāyana says the thing that matters, addressed cheered: “Thus addressed and cheered by her”.
 
-**Word-by-word:** एवमुक्ता (thus addressed) · प्रहृष्टाभिः (uncertain) · सखीभिः (with friends (f.)) · प्रतिनन्दिता (saluted or accepted kindly or cheerfully) · भद्रा (Bhadrā (Subhadrā)) · भद्रजवोपेतानश्वान्पुनरचोदयत् (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · उक्ता (pp. nom. sg. f. of √वच् — addressed) · प्रहृष्टाभिः (instr. pl. f. of प्रहृष्टा — by her delighted) · सखीभिः (instr. pl. f. of सखी — companions) · प्रतिनन्दिता (pp. nom. sg. f. of प्रति + √नन्द् (caus.) — cheered) · भद्रा (nom. sg. f. of भद्रा — Bhadrā) · भद्रजवोपेतान् (acc. pl. m. of भद्रजवोपेत — endowed with auspicious speed) · अश्वान् (acc. pl. m. of अश्व — steeds) · पुनः (indecl. — again) · अचोदयत् (imperf. 3 sg. of √चुद् (caus.) — urged onward)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — addressed and cheered in “Thus addressed and cheered by her”.
 
@@ -143,7 +143,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** Vaiśampāyana stood gate maidens (1.243.28): “Beside her stood a female attendant”, and then then, emerging from the resounding gate of the maidens’ quarters.
 
-**Word-by-word:** पार्श्े (uncertain) · चामरहस्ता (cāmara—coming from the Yak + hastā—the hand) · सा (she / that) · सखी (uncertain) · तस्याङ्गनाऽभवत् (uncertain) · ततः (then / from that) · कन्यापुरद्धारात्सघोषादभिनिःसृतम् (uncertain)
+**Word-by-word:** पार्श्वे (printed पार्श्े, read पार्श्वे; loc. sg. m. of पार्श्व — beside her) · चामरहस्ता (nom. sg. f. of चामरहस्ता — holding a chowrie whisk) · सा (nom. sg. f. of तद् — she) · सखी (nom. sg. f. of सखी — female attendant) · तस्याः (gen. sg. f. of तद् — of her) · अङ्गना (nom. sg. f. of अङ्गना — a woman) · अभवत् (imperf. 3 sg. of √भू — stood) · ततः (indecl. — then) · कन्यापुरद्वारात् (printed कन्यापुरद्धारात्, read कन्यापुरद्वारात्; abl. sg. n. of कन्यापुरद्वार — from the gate of the maidens’ quarters) · सघोषात् (abl. sg. n. of सघोष — resounding) · अभिनिःसृतम् (pp. acc. sg. m. of अभि + निः + √सृ — emerged)
 
 **Imagery, sound & craft:** The concrete detail is gate and maidens: “Beside her stood a female attendant”.
 
@@ -159,7 +159,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** The move at 1.243.29 is citizens's — “the people beheld that supreme chariot”.
 
-**Word-by-word:** ददृशुस्तं (uncertain) · रथ (chariot) · श्रेष्ठं (the best) · जना (‘birth’) · जीमूतनिस्वनम् (jīmūta—a mountain + ni—down- + svanam—a partic. Agni) · सुभद्रासङ्गहीतस्य (su—well- + bhad—aspirate of ब + rāsaṅ—uproar + gahi—pl. N. of a family + tasya—of him / its) · रथस्य (chariot) · महतः ([ cf. Gk. μέγ-ας) · स्वनम् (a partic. Agni)
+**Word-by-word:** ददृशुः (perf. 3 pl. of √दृश् — beheld) · तं (acc. sg. m. of तद् — that) · रथं (acc. sg. m. of रथ — chariot) · श्रेष्ठं (acc. sg. m. of श्रेष्ठ — supreme) · जनाः (nom. pl. m. of जन — the people) · जीमूतनिस्वनम् (acc. sg. m. of जीमूतनिस्वन — roaring like a thundercloud) · सुभद्रासङ्गृहीतस्य (printed सुभद्रासङ्गहीतस्य, read सुभद्रासङ्गृहीतस्य; gen. sg. m. of सुभद्रासङ्गृहीत — guided by Subhadrā) · रथस्य (gen. sg. m. of रथ — of that chariot) · महतः (gen. sg. m. of महत् — mighty) · स्वनम् (acc. sg. m. of स्वन — rumble)
 
 **Imagery, sound & craft:** Pictured as “like a thundercloud, and the citizens heard the mighty rumble”, the verse lets people and chariot stand in for what is actually meant.
 
@@ -175,7 +175,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** At 1.243.30, Arjuna moves — “Standing upon that supreme chariot driven” — and the turn falls on chariot.
 
-**Word-by-word:** मेघस्वनमिवाकाशे (me—my / to me + ghas—not used in pr + vanam—forest (acc.) + ivā—like + kāśe—‘the becoming visible) · शुश्रुवुः (uncertain) · पुरवासिनः (dwelling in a town) · सुभद्रया (Subhadrā) · तु (but / indeed) · संपन्ने (fallen or turned out well) · तिष्ठत्रथवरेऽर्जुनः (tiṣṭhat—stand! + ratha—chariot + vare—stopping + Arjuna)
+**Word-by-word:** मेघस्वनम् (acc. sg. m. of मेघस्वन — the rolling of rain-clouds) · इव (indecl. — like) · आकाशे (loc. sg. m. of आकाश — in the sky) · शुश्रुवुः (perf. 3 pl. of √श्रु — heard) · पुरवासिनः (nom. pl. m. of पुरवासिन् — the citizens) · सुभद्रया (instr. sg. f. of सुभद्रा — by Subhadrā) · तु (indecl. — and) · संपन्ने (loc. sg. m. of संपन्न? — driven skillfully) · तिष्ठन् (pres. part. nom. sg. m. of √स्था — standing) · रथवरे (loc. sg. m. of रथवर — upon that supreme chariot) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna)
 
 **Imagery, sound & craft:** “like the rolling of rain-clouds in the sky”: the comparison carries the sense, chariot supplying its weight.
 
@@ -191,7 +191,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** Subhadrā is the mover at 1.243.31: “the great chariot-warrior Pārtha shone brightly”, which puts shone resplendent on the table.
 
-**Word-by-word:** प्रबभौ (pra—forth- + babhau—shone) · च (and) · तयोपेतः (uncertain) · कैलास (N. of a mountain) · इव (like) · गङ्गया (Gaṅgā) · पार्थः (Pārtha (Arjuna)) · सुभद्रासहितो (su—well- + bha—aspirate of ब + drā—accord. to some in AV. xi + sa—he / that + hito—a causeway) · विरराज (uncertain) · महारथः (a gr° chariot)
+**Word-by-word:** प्रबभौ (perf. 3 sg. of प्र + √भा — shone resplendent) · च (indecl. — and) · तया (instr. sg. f. of तद् — with her) · उपेतः (pp. nom. sg. m. of उप + √इ — accompanied) · कैलासः (nom. sg. m. of कैलास — Mount Kailāsa) · इव (indecl. — like) · गङ्गया (instr. sg. f. of गङ्गा — by the Gaṅgā) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · सुभद्रासहितः (nom. sg. m. of सुभद्रासहित — accompanied by Subhadrā) · विरराज (perf. 3 sg. of वि + √राज् — shone brightly) · महारथः (nom. sg. m. of महारथ — the great chariot-warrior)
 
 **Imagery, sound & craft:** The likeness “like Mount Kailāsa adorned by the Gaṅgā” fixes shone and resplendent in the mind rather than stating it bare.
 
@@ -207,7 +207,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** 1.243.32 has Subhadrā moves śakra shines: “even as Śakra shines, O king”.
 
-**Word-by-word:** विराजते (vi—apart- + rāja—in comp. for 1. राजन् + te—they / your) · यथा (as) · शक्रो (a thunderbolt) · राजब्रच्या (uncertain) · समन्वितः (accompanied) · सुभद्रां (Subhadrā) · प्रेष्य (having sent) · पार्थेन (Pārtha (Arjuna)) · हियमाणां (being abandoned) · यशस्विनीम् (the illustrious one (f.))
+**Word-by-word:** विराजते (pres. 3 sg. middle of वि + √राज् — shines) · यथा (indecl. — even as) · शक्रः (nom. sg. m. of शक्र — Śakra) · राजन् (voc. sg. m. of राजन् — O king) · शच्या (printed ब्रच्या, read शच्या; instr. sg. f. of शची — with Śacī) · समन्वितः (pp. nom. sg. m. of सम् + अनु + √इ — united) · सुभद्रां (acc. sg. f. of सुभद्रा — the illustrious Subhadrā) · प्रेक्ष्य (printed प्रेष्य, read प्रेक्ष्य; gerund of प्र + √ईक्ष् — seeing) · पार्थेन (instr. sg. m. of पार्थ — by Pārtha) · हियमाणां (pres. part. pass. acc. sg. f. of √हा? — being carried off) · यशस्विनीम् (acc. sg. f. of यशस्विनी — the illustrious one)
 
 **Imagery, sound & craft:** Sound and surface meet in śakra and shines: “even as Śakra shines, O king”.
 
@@ -223,7 +223,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** The verse opens with Subhadrā in play — “many people rushed up raising joyful” — before attention shifts to people glory.
 
-**Word-by-word:** चक्गुः (uncertain) · किलकिलाशब्दानासाद्य (kila—play + kilā—play + śabdā—sound / word + nāsād—the nose + ya—who / which) · बहवो (many) · जनाः (people) · दाशार्हाणां (uncertain) · कुलस्य (family) · श्रीः (fortune) · सुभद्रा (Subhadrā) · भद्रभाषिणी (speaking kindly)
+**Word-by-word:** चक्रुः (printed चक्गुः, read चक्रुः; perf. 3 pl. of √कृ — raised) · किलकिलाशब्दान् (acc. pl. m. of किलकिलाशब्द — joyful kilakilā cries) · आसाद्य (gerund of आ + √सद् — rushing up) · बहवः (nom. pl. m. of बहु — many) · जनाः (nom. pl. m. of जन — people) · दाशार्हाणां (gen. pl. m. of दाशार्ह — of the Dāśārha) · कुलस्य (gen. sg. n. of कुल — lineage) · श्रीः (nom. sg. f. of श्री — glory) · सुभद्रा (nom. sg. f. of सुभद्रा — Subhadrā) · भद्रभाषिणी (nom. sg. f. of भद्रभाषिणी — the sweetly speaking)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — people and glory in “many people rushed up raising joyful”.
 
@@ -239,7 +239,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** What moves at 1.243.34 is Arjuna with wrath in hand: “is going willingly with the eager”.
 
-**Word-by-word:** अभिकामा (abhi—toward- + kā—who? (f.) + mā—do not / may not) · सकामेन (with desire) · पार्थेन (Pārtha (Arjuna)) · सह (with) · गच्छति (uncertain) · अथापरे (athā—now / then + pare—later) · तु (but / indeed) · संक्रुद्धा (greatly enraged) · गृह्लीत (uncertain) · प्रत (uncertain) · माचिरम् (mā—do not / may not + ciram—for a long time)
+**Word-by-word:** अभिकामा (nom. sg. f. of अभिकामा — willingly) · सकामेन (instr. sg. m. of सकाम — with the eager) · पार्थेन (instr. sg. m. of पार्थ — Pārtha) · सह (indecl. — with) · गच्छति (pres. 3 sg. of √गम् — is going) · अथ (indecl. — however) · अपरे (nom. pl. m. of अपर — others) · तु (indecl. — but) · संक्रुद्धाः (nom. pl. m. of संक्रुद्ध — filled with wrath) · गृह्णीत (printed गृह्लीत, read गृह्णीत; imper. 2 pl. of √ग्रह् — seize) · प्रहरत (printed प्रत, read प्रहरत; imper. 2 pl. of प्र + √हृ — strike) · मा (indecl. — not) · चिरम् (indecl. — for long)
 
 **Imagery, sound & craft:** The concrete detail is wrath: “is going willingly with the eager”.
 
@@ -255,7 +255,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** “and from those shouting on all” — so 1.243.35 sets Vaiśampāyana and weapons in motion.
 
-**Word-by-word:** इति (thus) · संवार्य (having restrained) · श्राणि (cooked) · ववर्षुरभितो (vavarṣu—he rained + rabh—or रम्भ् + ito—ifc. gone) · दिशम् (= दिश् 2 ifc) · इति (thus) · संभाषमाणानां (saṃ—together- + bhāṣ—the shadow of a gnomon + am—not- + āṇānāṃ—mouth) · स (he / that) · नादः (any sound or tone) · सुमहानभूत् (su—well- + mahān—great + abhūt—became)
+**Word-by-word:** इति (indecl. — and thus) · संवार्य (gerund of सम् + √वृ — having restrained) · शस्त्राणि (printed श्राणि, read शस्त्राणि; acc. pl. n. of शस्त्र — their weapons) · ववर्षुः (printed ववर्षुर्, read ववर्षुः; perf. 3 pl. of √वृष् — they showered) · अभितः (indecl. — from every direction) · दिशम् (acc. sg. f. of दिश् — direction) · इति (indecl. — and) · संभाषमाणानां (gen. pl. m. of सम् + √भाष् — from those shouting) · सः (nom. sg. m. of तद् — that) · नादः (nom. sg. m. of नाद — uproar) · सुमहान् (nom. sg. m. of सुमहत् — tremendous) · अभूत् (aor. 3 sg. of √भू — arose)
 
 **Imagery, sound & craft:** What the eye lands on is weapons — “and from those shouting on all”.
 
@@ -271,7 +271,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** Here Vaiśampāyana moves (arrows): “Roused by that clamor of the”.
 
-**Word-by-word:** स (he / that) · तेन (by him / thereby) · जनघोषेण (jana—people + ghoṣe—indistinct noise + ṇa—not) · वीरो (the hero) · गज (elephant) · इवार्दितः (uncertain) · ववर्ष (he rained) · शरवर्षाणि (showers of arrows) · न (not) · तु (but / indeed) · कंचन (uncertain) · रोषयत् (roṣa—anger + yat—which / that)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · तेन (instr. sg. m. of तद् — by that) · जनघोषेण (instr. sg. m. of जनघोष — clamor of the crowd) · वीरः (nom. sg. m. of वीर — heroic) · गजः (nom. sg. m. of गज — elephant) · इव (indecl. — like) · आर्दितः (pp. nom. sg. m. of √र्द्? — goaded) · ववर्ष (perf. 3 sg. of √वृष् — rained down) · शरवर्षाणि (acc. pl. n. of शरवर्ष — showers of arrows) · न (indecl. — not) · तु (indecl. — yet) · कंचन (acc. sg. m. of कश्चन — anyone) · रोषयत् (imperf. 3 sg. of √रुष् (caus.) — did provoke)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like a heroic elephant goaded to battle, he rained down” — arrows does the picturing.
 
@@ -287,7 +287,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** 1.243.37 brings Vaiśampāyana forward on arrows — “He loosed sharp arrows blazing with”.
 
-**Word-by-word:** मुमोच (uncertain) · निशितान्बाणान्दीप्यमानान्स्वतेजसा (uncertain) · प्रासादवरसङ्गेषु (prā—forth- + sā—she / that + dava—fire + rasaṅ—water + geṣu—N. of a Nāga) · हर्म्येषु (a stronghold) · भवनेषु (in comp. for भवत्) · च (and)
+**Word-by-word:** मुमोच (perf. 3 sg. of √मुच् — loosed) · निशितान् (acc. pl. m. of निशित — sharp) · बाणान् (acc. pl. m. of बाण — arrows) · दीप्यमानान् (pres. part. middle acc. pl. m. of √दीप् — blazing) · स्वतेजसा (instr. sg. n. of स्वतेजस् — with his own splendor) · प्रासादवरसङ्गेषु (loc. pl. m. of प्रासादवरसङ्ग — upon the rows of lofty palaces) · हर्म्येषु (loc. pl. n. of हर्म्य — mansions) · भवनेषु (loc. pl. n. of भवन — grand residences) · च (indecl. — and)
 
 **Imagery, sound & craft:** The picture hangs on arrows, set down in “He loosed sharp arrows blazing with”.
 
@@ -303,7 +303,7 @@ The range opens at 1.243.21 with Arjuna — having arrayed himself in ornaments,
 
 **What happens:** Vaiśampāyana moves ocean gate (1.243.38): “Having churned that foremost of cities”.
 
-**Word-by-word:** क्षोभयित्वा (uncertain) · पुरश्रेष्ठ (uncertain) · गरुत्मानिव (garut—for गुरु in अगरु q.v + mā—do not / may not + niva—g. ब्राह्मणा दि) · सागरम् (an ocean) · प्रेक्षत्रैवतकद्धारं (uncertain) · निर्ययौ (went forth) · भरतर्षभः (bull of the Bhāratas)
+**Word-by-word:** क्षोभयित्वा (gerund of √क्षुभ् (caus.) — having churned) · पुरश्रेष्ठ (acc. sg. m. of पुरश्रेष्ठ — that foremost of cities) · गरुत्मान् (nom. sg. m. of गरुत्मत् — Garuḍa) · इव (indecl. — even as) · सागरम् (acc. sg. m. of सागर — the ocean) · प्रेक्षन् (pres. part. nom. sg. m. of प्र + √ईक्ष् — gazing toward) · रैवतकद्वारं (printed रैवतकद्धारं, read रैवतकद्वारं; acc. sg. n. of रैवतकद्वार — the Raivataka gate) · निर्ययौ (perf. 3 sg. of निर् + √या — sallied forth) · भरतर्षभः (nom. sg. m. of भरतर्षभ — that bull of the Bharatas)
 
 **Imagery, sound & craft:** Sound and surface meet in ocean and gate: “Having churned that foremost of cities”.
 

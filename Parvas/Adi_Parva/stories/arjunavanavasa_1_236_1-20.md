@@ -31,7 +31,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on ocean ascetics: “Next, that bull of the Bharatas”.
 
-**Word-by-word:** ततः (then / from that) · समुद्रे (in the ocean) · तीर्थानि (shrines) · दक्षिणे (on the right) · भरतर्षभः (bull of the Bhāratas) · अभ्यगच्छत्सुपुण्यानि (uncertain) · शोभितानि (śobhi—distinguished merit + tāni—those (n.)) · तपस्विभिः (by ascetics)
+**Word-by-word:** ततः (indecl. — next) · समुद्रे (loc. sg. m. of समुद्र — along the ocean) · तीर्थानि (acc. pl. n. of तीर्थ — sacred fords) · दक्षिणे (loc. sg. m. of दक्षिण — southern) · भरतर्षभः (nom. sg. m. of भरतर्षभ — bull of the Bharatas) · अभ्यगच्छत् (imperf. 3 sg. of अभि + √गम् — approached) · सुपुण्यानि (acc. pl. n. of सुपुण्य — supremely sacred) · शोभितानि (pp. acc. pl. n. of √शुभ् — adorned) · तपस्विभिः (instr. pl. m. of तपस्विन् — by ascetics)
 
 **Imagery, sound & craft:** The picture hangs on ocean and ascetics, set down in “Next, that bull of the Bharatas”.
 
@@ -47,7 +47,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** 1.236.2 has Vaiśampāyana moves ascetics austerity: “There, however, the ascetics were avoiding”.
 
-**Word-by-word:** वर्जयन्ति (uncertain) · स्म (indeed (past marker)) · तीर्थानि (shrines) · तत्र (there) · पञ्च (five) · स्म (indeed (past marker)) · तापसाः (tāpa—heating + sāḥ—she / that) · अवकीर्णानि (ava—down- + kīrṇā—scattering + ni—down-) · यान्यासन्पुरस्तात्तु (yā—who / which (f.) + nyāsan—putting down or in + purastāt—before + tu—but / indeed) · तपस्विभिः (by ascetics)
+**Word-by-word:** वर्जयन्ति (pres. 3 pl. of √वृज् with स्म as past marker — were avoiding) · स्म (indecl. — past marker) · तीर्थानि (acc. pl. n. of तीर्थ — sacred fords) · तत्र (indecl. — there) · पञ्च (acc. pl. n. of पञ्चन् — five) · स्म (indecl. — past marker) · तापसाः (nom. pl. m. of तापस — the ascetics) · अवकीर्णानि (pp. acc. pl. n. of अव + √कॄ — thronged) · यानि (acc. pl. n. of यद् — which) · आसन् (imperf. 3 pl. of √अस् — were) · पुरस्तात् (indecl. — formerly) · तु (indecl. — but) · तपस्विभिः (instr. pl. m. of तपस्विन् — by practitioners of austerity)
 
 **Imagery, sound & craft:** Sound and surface meet in ascetics and austerity: “There, however, the ascetics were avoiding”.
 
@@ -63,7 +63,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** The verse opens with Vaiśampāyana in play — “These were Agastya-tīrtha, Saubhadra, the deeply” — before attention shifts to agastya-tīrtha saubhadra.
 
-**Word-by-word:** अगस्त्यतीर्थं (agastya—N. of Śiva + tīrthaṃ—ford / shrine) · सौभद्रं (relating to Subhadrā) · पौलोमं (relating to or treating of Pulomā) · च (and) · सुपावनम् (su—well- + pāvan—drinking + am—not-) · कारन्धमं (kā—who? (f.) + ran—or रण् + dhamaṃ—blowing) · प्रसन्नं (clear) · च (and) · हयमेधफलं (ha—indeed + ya—who / which + me—my / to me + dhap—aspirate of the preceding letter + halaṃ—mn) · च (and) · तत् (that)
+**Word-by-word:** अगस्त्यतीर्थं (acc. sg. n. of अगस्त्यतीर्थ — Agastya-tīrtha) · सौभद्रं (acc. sg. n. of सौभद्र — Saubhadra) · पौलोमं (acc. sg. n. of पौलोम — Pauloma) · च (indecl. — and) · सुपावनम् (acc. sg. n. of सुपावन — deeply purifying) · कारन्धमं (acc. sg. n. of कारन्धम — Kārandhama) · प्रसन्नं (acc. sg. n. of प्रसन्न — serene) · च (indecl. — and) · हयमेधफलं (acc. sg. n. of हयमेधफल — conferring the fruit of a horse-sacrifice) · च (indecl. — and) · तत् (acc. sg. n. of तद् — that)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — agastya-tīrtha and saubhadra in “These were Agastya-tīrtha, Saubhadra, the deeply”.
 
@@ -79,7 +79,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** What moves at 1.236.4 is Vaiśampāyana with waters in hand: “and also the great tīrtha of”.
 
-**Word-by-word:** भारद्धाजस्य (bhārad—heavy work + dhāj—in 2. तिरो-धा॑ + as—not- + ya—who / which) · तीर्थं (ford / shrine) · तु (but / indeed) · पापप्रशमनं (uncertain) · महत् (great) · एतानि (these (n.)) · पञ्च (five) · तीर्थानि (shrines) · ददर्श (saw) · कुरुसत्तमः (id)
+**Word-by-word:** भारद्वाजस्य (printed भारद्धाजस्य, read भारद्वाजस्य; gen. sg. m. of भारद्वाज — of Bhāradvāja) · तीर्थं (acc. sg. n. of तीर्थ — tīrtha) · तु (indecl. — and) · पापप्रशमनं (acc. sg. n. of पापप्रशमन — quelling sin) · महत् (acc. sg. n. of महत् — great) · एतानि (acc. pl. n. of एतद् — these) · पञ्च (acc. pl. n. of पञ्चन् — five) · तीर्थानि (acc. pl. n. of तीर्थ — sacred waters) · ददर्श (perf. 3 sg. of √दृश् — beheld) · कुरुसत्तमः (nom. sg. m. of कुरुसत्तम — best of the Kurus)
 
 **Imagery, sound & craft:** The concrete detail is waters: “and also the great tīrtha of”.
 
@@ -95,7 +95,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** “Noticing those tīrthas deserted and seeing” — so 1.236.5 sets the sages and sages dharma in motion.
 
-**Word-by-word:** विविक्तान्युपलक्ष्याथ (uncertain) · तानि (those (n.)) · तीर्थानि (shrines) · पाण्डवः (Pāṇḍava) · दृष्ट्या (by sight / at the sight) · च (and) · वर्ज्यमानानि (uncertain) · मुनिभिर्धर्मबुद्धिभिः (uncertain)
+**Word-by-word:** विविक्तानि (pp. acc. pl. n. of वि + √विच् — deserted) · उपलक्ष्य (gerund of उप + √लक्ष् — having noticed) · अथ (indecl. — then) · तानि (acc. pl. n. of तद् — those) · तीर्थानि (acc. pl. n. of तीर्थ — tīrthas) · पाण्डवः (nom. sg. m. of पाण्डव — the Pāṇḍava) · दृष्ट्या (instr. sg. f. of दृष्टि — at the sight) · च (indecl. — and) · वर्ज्यमानानि (pres. part. pass. acc. pl. n. of √वृज् — being shunned) · मुनिभिः (instr. pl. m. of मुनि — by sages) · धर्मबुद्धिभिः (instr. pl. m. of धर्मबुद्धि — whose intellects were fixed on dharma)
 
 **Imagery, sound & craft:** What the eye lands on is sages and dharma — “Noticing those tīrthas deserted and seeing”.
 
@@ -111,7 +111,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** Here Kurus asked (joy ascetics): “Then, with palms joined in reverence”.
 
-**Word-by-word:** तपस्विनस्ततोऽपृच्छत्प्राञ्जलिः (uncertain) · कुरुनन्दनः (a descendant of Kuru) · तीर्थानीमानि (tīrthā—ford / shrine + ni—down- + mā—do not / may not + ni—down-) · वर्ज्यन्ते (are avoided) · किमर्थ (having what aim? AitĀr) · ब्रह्मवादिभिः (brahma—a priest + vādib—speaking + hiḥ—for / indeed)
+**Word-by-word:** तपस्विनः (acc. pl. m. of तपस्विन् — the ascetics) · ततः (indecl. — then) · अपृच्छत् (imperf. 3 sg. of √प्रच्छ् — asked) · प्राञ्जलिः (nom. sg. m. of प्राञ्जलि — with joined palms) · कुरुनन्दनः (nom. sg. m. of कुरुनन्दन — joy of the Kurus) · तीर्थानि (nom. pl. n. of तीर्थ — tīrthas) · इमानि (nom. pl. n. of इदम् — these) · वर्ज्यन्ते (pres. 3 pl. pass. of √वृज् — are shunned) · किमर्थ (indecl. — for what reason) · ब्रह्मवादिभिः (instr. pl. m. of ब्रह्मवादिन् — by speakers of the Veda)
 
 **Imagery, sound & craft:** “Then, with palms joined in reverence”: the visible furniture of the verse is joy and ascetics.
 
@@ -127,7 +127,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** The voice here is The ascetics's, fixed on ascetics crocodiles: “For that reason, O delight of”.
 
-**Word-by-word:** ग्राहाः (a female spirit seizing men) · पञ्च (five) · वसन्त्ेषु (a partic. metre) · हरन्ति (ha—indeed + ranti—pleasure) · च (and) · तपोधनान् (Sphaeranthus mollis) · तत (then) · एतानि (these (n.)) · वर्ज्यन्ते (are avoided) · तीर्थानि (shrines) · कुरुनन्दन (a descendant of Kuru)
+**Word-by-word:** ग्राहाः (nom. pl. m. of ग्राह — crocodiles) · पञ्च (nom. pl. m. of पञ्चन् — five) · वसन्ति (printed वसन्त्े, read वसन्ति; pres. 3 pl. of √वस् — dwell) · हरन्ति (pres. 3 pl. of √हृ — carry off) · च (indecl. — and) · तपोधनान् (acc. pl. m. of तपोधन — those rich in austerity) · ततः (indecl. — for that reason) · एतानि (nom. pl. n. of एतद् — these) · वर्ज्यन्ते (pres. 3 pl. pass. of √वृज् — are avoided) · तीर्थानि (nom. pl. n. of तीर्थ — tīrthas) · कुरुनन्दन (voc. sg. m. of कुरुनन्दन — O delight of the Kurus)
 
 **Imagery, sound & craft:** The picture hangs on ascetics and crocodiles, set down in “For that reason, O delight of”.
 
@@ -143,7 +143,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** Vaiśampāyana takes the floor at 1.236.8 over words ascetics — “Hearing their words, the mighty-armed hero”.
 
-**Word-by-word:** तेषां (of them) · श्रुत्वा (having heard) · महाबाहुर्वार्यमाणस्तपोधनैः (uncertain) · जगाम (went) · तानि (those (n.)) · तीर्थानि (shrines) · द्रष्टं (to see) · पुरुषसत्तमः (best of men)
+**Word-by-word:** तेषां (gen. pl. m. of तद् — their) · श्रुत्वा (gerund of √श्रु — having heard) · महाबाहुः (nom. sg. m. of महाबाहु — the mighty-armed) · वार्यमाणः (pres. part. pass. nom. sg. m. of √वृ — though warned back) · तपोधनैः (instr. pl. m. of तपोधन — by the ascetics) · जगाम (perf. 3 sg. of √गम् — went) · तानि (acc. pl. n. of तद् — those) · तीर्थानि (acc. pl. n. of तीर्थ — tīrthas) · द्रष्टं (infinitive of √दृश् — to see) · पुरुषसत्तमः (nom. sg. m. of पुरुषसत्तम — best of men)
 
 **Imagery, sound & craft:** Sound and surface meet in words and ascetics: “Hearing their words, the mighty-armed hero”.
 
@@ -159,7 +159,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** The move at 1.236.9 is Saubhadra's — “Then, reaching Saubhadra, that foremost tīrtha”.
 
-**Word-by-word:** ततः (then / from that) · सौभद्रमासाद्य (sa—he / that + ubha—[ cf. Zd. uba + dram—accord. to some in AV. xi + āsādya—= आ-सादयितव्य above) · महर्षेस्तीर्थमुत्तम् (uncertain) · विगाह्य (to be plunged into or entered) · सहसा (powerful) · शूरः (hero) · स्रानं (uncertain) · चक्रे (made / did) · परन्तपः (paran—supreme / other + tapaḥ—austerity)
+**Word-by-word:** ततः (indecl. — then) · सौभद्रम् (acc. sg. n. of सौभद्र — Saubhadra) · आसाद्य (gerund of आ + √सद् — having reached) · महर्षेः (gen. sg. m. of महर्षि — of the great sage) · तीर्थम् (acc. sg. n. of तीर्थ — tīrtha) · उत्तमम् (acc. sg. n. of उत्तम — foremost) · विगाह्य (gerund of वि + √गाह् — having plunged in) · सहसा (indecl. — boldly) · शूरः (nom. sg. m. of शूर — the valorous one) · स्नानं (printed स्रानं, read स्नानं; acc. sg. n. of स्नान — bathing) · चक्रे (perf. 3 sg. middle of √कृ — began) · परन्तपः (nom. sg. m. of परन्तप — scorcher of foes)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — reaching and saubhadra in “Then, reaching Saubhadra, that foremost tīrtha”.
 
@@ -175,7 +175,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** At 1.236.10, Kuntī moves — “At once a huge aquatic monster—a” — and the turn falls on men son.
 
-**Word-by-word:** अथ (now / then) · तं (him / that) · पुरुषव्याघ्रमन्तर्जलचरो (puruṣa—a person + vyāghram—a tiger + antar—within + jalacaro—‘water-goer’) · महान् (great) · जग्राह (took) · चरणे (mn) · ग्राहः (a female spirit seizing men) · कुन्तीपुत्रं (kuntī—Kuntī + putraṃ—son) · धनञ्जयम् (Dhanañjaya (Arjuna))
+**Word-by-word:** अथ (indecl. — at once) · तं (acc. sg. m. of तद् — that) · पुरुषव्याघ्रम् (acc. sg. m. of पुरुषव्याघ्र — tiger among men) · अन्तर्जलचरः (nom. sg. m. of अन्तर्जलचर — aquatic monster) · महान् (nom. sg. m. of महत् — huge) · जग्राह (perf. 3 sg. of √ग्रह् — seized) · चरणे (loc. sg. m. of चरण — by the foot) · ग्राहः (nom. sg. m. of ग्राह — crocodile) · कुन्तीपुत्रं (acc. sg. m. of कुन्तीपुत्र — Kuntī’s son) · धनञ्जयम् (acc. sg. m. of धनञ्जय — Dhanañjaya)
 
 **Imagery, sound & craft:** The concrete detail is men and son: “At once a huge aquatic monster—a”.
 
@@ -191,7 +191,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** Kuntī is the mover at 1.236.11: “Grasping that thrashing water-dweller, the mighty-armed”, which puts son strength on the table.
 
-**Word-by-word:** स (he / that) · तमादाय (tam—him / that + ādā—beginning + ya—who / which) · कौन्तेयो (the son of Kuntī) · विस्फुरन्तं (vi—apart- + sphur—[ cf. Gk. σπαίρω + an—not- + taṃ—him / that) · जलेचरम् (jale—in water + caram—an animal) · उदतिष्ठन्महाबाहुर्बलेन (uncertain) · बलिनां (uncertain) · वरः (boon / best)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · तम् (acc. sg. m. of तद् — it) · आदाय (gerund of आ + √दा — having grasped) · कौन्तेयः (nom. sg. m. of कौन्तेय — the son of Kuntī) · विस्फुरन्तं (pres. part. acc. sg. m. of वि + √स्फुर् — thrashing) · जलेचरम् (acc. sg. m. of जलेचर — water-dweller) · उदतिष्ठत् (imperf. 3 sg. of उद् + √स्था — rose) · महाबाहुः (nom. sg. m. of महाबाहु — the mighty-armed) · बलेन (instr. sg. n. of बल — by strength) · बलिनां (gen. pl. m. of बलिन् — of the strong) · वरः (nom. sg. m. of वर — foremost)
 
 **Imagery, sound & craft:** What the eye lands on is son and strength — “Grasping that thrashing water-dweller, the mighty-armed”.
 
@@ -207,7 +207,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** 1.236.12 has Arjuna was instant crocodile: “The instant that crocodile was dragged”.
 
-**Word-by-word:** उत्कृष्ट (uncertain) · एव (even / just) · ग्राहस्तु (uncertain) · सोऽर्जुनेन (N. of a river + Arjuna) · यशस्विना (beautiful) · बभूव (was / became) · नारी (woman) · कल्याणी (auspicious lady) · सर्वाभरणभूषिता (adorned with all ornaments)
+**Word-by-word:** उत्कृष्टः (pp. nom. sg. m. of उत् + √कृष् — dragged up) · एव (indecl. — the instant) · ग्राहः (nom. sg. m. of ग्राह — crocodile) · तु (indecl. — indeed) · सः (nom. sg. m. of तद् — it) · अर्जुनेन (instr. sg. m. of अर्जुन — by Arjuna) · यशस्विना (instr. sg. m. of यशस्विन् — illustrious) · बभूव (perf. 3 sg. of √भू — became) · नारी (nom. sg. f. of नारी — woman) · कल्याणी (nom. sg. f. of कल्याणी — auspicious) · सर्वाभरणभूषिता (nom. sg. f. of सर्वाभरणभूषिता — adorned with every ornament)
 
 **Imagery, sound & craft:** “The instant that crocodile was dragged”: the visible furniture of the verse is instant and crocodile.
 
@@ -223,7 +223,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** The verse opens with Kuntī in play — “Seeing that great marvel, Kuntī’s son” — before attention shifts to form mind.
 
-**Word-by-word:** दीप्यमाना (uncertain) · श्रिया (with fortune) · राजन्दिव्यरूपा (rājan—O king + divya—divine + rūpā—N. of a river) · मनोरमा (mano—in comp. for मनस् + ramā—pleasing) · तदद्भुतं (tad—that + adbhutaṃ—extraordinary) · महदुरट्टा (mah—[ cf. Gk. μέγ-ας + adu—chiefly ifc + raṭṭā—N. of a princess) · कुन्तीपुत्रो (son of Kuntī) · धनञ्चयः (Dhanañjaya (Arjuna))
+**Word-by-word:** दीप्यमाना (pres. part. middle nom. sg. f. of √दीप् — blazing) · श्रिया (instr. sg. f. of श्री — with splendor) · राजन् (voc. sg. m. of राजन् — O king) · दिव्यरूपा (nom. sg. f. of दिव्यरूपा — of celestial form) · मनोरमा (nom. sg. f. of मनोरमा — captivating) · तत् (acc. sg. n. of तद् — that) · अद्भुतं (acc. sg. n. of अद्भुत — marvel) · महत् (acc. sg. n. of महत् — great) · दृष्ट्वा (printed दुरट्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · कुन्तीपुत्रः (nom. sg. m. of कुन्तीपुत्र — Kuntī’s son) · धनञ्जयः (nom. sg. m. of धनञ्जय — Dhanañjaya)
 
 **Imagery, sound & craft:** The picture hangs on form and mind, set down in “Seeing that great marvel, Kuntī’s son”.
 
@@ -239,7 +239,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** What moves at 1.236.14 is Vaiśampāyana with delight words in hand: “was filled with supreme delight and”.
 
-**Word-by-word:** तां (her / that) · खियं (khi—the second consonant of the alphabet + yaṃ—whom) · परमप्रीत (exceedingly rejoiced) · इदं (this) · वचनमब्रवीत् (vaca—speaking + nam—not + abravīt—spoke) · का (who? (f.)) · वै (indeed) · त्वमसि (tvam—you + asi—N. of a river) · कल्याणि (kalyā—praise + ṇi—down-) · कुतो (a Sautra root) · वाऽसि (or + N. of a river) · जलेचरी (jale—in water + carī—a young woman)
+**Word-by-word:** तां (acc. sg. f. of तद् — her) · स्त्रियं (printed खियं, read स्त्रियं; acc. sg. f. of स्त्री — woman) · परमप्रीतः (printed परमप्रीत, read परमप्रीतः; nom. sg. m. of परमप्रीत — filled with supreme delight) · इदं (acc. sg. n. of इदम् — these) · वचनम् (acc. sg. n. of वचन — words) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · का (nom. sg. f. of किम् — who) · वै (indecl. — indeed) · त्वम् (nom. sg. of त्वद् — you) · असि (pres. 2 sg. of √अस् — are) · कल्याणि (voc. sg. f. of कल्याणी — O auspicious lady) · कुतः (indecl. — why) · वा (indecl. — and) · असि (pres. 2 sg. of √अस् — are) · जलेचरी (nom. sg. f. of जलेचरी — dweller in the waters)
 
 **Imagery, sound & craft:** Sound and surface meet in delight and words: “was filled with supreme delight and”.
 
@@ -255,7 +255,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** “And for what reason did you” — so 1.236.15 sets Vaiśampāyana and reason commit in motion.
 
-**Word-by-word:** किमर्थं (why?) · च (and) · महत्पापमिदं (mahat—great + pāpam—badly + idaṃ—this) · कृतवती (kṛta—done + vatī—an affix) · पुरा (formerly)
+**Word-by-word:** किमर्थं (indecl. — for what reason) · च (indecl. — and) · महत् (acc. sg. n. of महत् — great) · पापम् (acc. sg. n. of पाप — sin) · इदं (acc. sg. n. of इदम् — this) · कृतवती (pp. nom. sg. f. of √कृ — committed) · पुरा (indecl. — in the past)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — reason and commit in “And for what reason did you”.
 
@@ -271,7 +271,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** It is Vargā who carries 1.236.16, on gods: “‘I am an apsaras, O mighty-armed”.
 
-**Word-by-word:** अप्सराऽस्मि (uncertain) · महाबाहो (long-armed) · देवारण्यविहारिणी (devā—Hibiscus Mutabilis or Marsilia Quadrifolia + raṇ—or रन् + ya—who / which + vi—apart- + hāriṇī—taking)
+**Word-by-word:** अप्सरा (nom. sg. f. of अप्सरस् — an apsaras) · अस्मि (pres. 1 sg. of √अस् — I am) · महाबाहो (voc. sg. m. of महाबाहु — O mighty-armed one) · देवारण्यविहारिणी (nom. sg. f. of देवारण्यविहारिणी — roaming the groves of the gods)
 
 **Imagery, sound & craft:** The concrete detail is gods: “‘I am an apsaras, O mighty-armed”.
 
@@ -287,7 +287,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** 1.236.17 brings Vargā forward on wealth strength — “I have four other companions, all”.
 
-**Word-by-word:** इृष्टा (uncertain) · धनपतेर्नित्यं (uncertain) · वर्गा (Vargā) · नाम (by name / indeed) · महाबल (mahā—great + bala—strength) · मम (my) · सख्यश्चतस्रोऽन्याः (uncertain) · सर्वाः (all (f. pl.)) · कामगमाः (kā—who? (f.) + maga—a magian + māḥ—do not / may not) · शुभाः (auspicious)
+**Word-by-word:** इष्टा (printed इृष्टा, read इष्टा; pp. nom. sg. f. of √इष् — beloved) · धनपतेः (gen. sg. m. of धनपति — of the Lord of Wealth) · नित्यं (indecl. — ever) · वर्गा (nom. sg. f. of वर्गा — Vargā) · नाम (indecl. — by name) · महाबल (voc. sg. m. of महाबल — O one of great strength) · मम (gen. sg. of अस्मद् — my) · सख्यः (nom. pl. f. of सखी — female friends) · चतस्रः (nom. pl. f. of चतसृ — four) · अन्याः (nom. pl. f. of अन्य — other) · सर्वाः (nom. pl. f. of सर्व — all) · कामगमाः (nom. pl. f. of कामगमा — able to travel at will) · शुभाः (nom. pl. f. of शुभा — auspicious)
 
 **Imagery, sound & craft:** What the eye lands on is wealth and strength — “I have four other companions, all”.
 
@@ -303,7 +303,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** I was journeying abode (1.236.18): “Together with them I was journeying”.
 
-**Word-by-word:** ताभिः (uncertain) · सार्थं (together with) · प्रयाताऽस्मि (set out + indeed (past marker)) · लोकपालनिवेशनम् (loka—world + pāla—a herdsman + ni—down- + vai—indeed + śanam—N. of Śiva) · ततः (then / from that) · पश्यामहे (paś—only Pres. Ā. P. प॑श्यति + yā—who / which (f.) + mahe—[ cf. Gk. μέγ-ας) · सर्वा (all (f.)) · ब्राह्मणं (Brahmin (acc.)) · संशितन्रतम् (saṃś—together- + itan—ifc. gone + ratam—N. of the mother of Day)
+**Word-by-word:** ताभिः (instr. pl. f. of तद् — with them) · सार्थं (indecl. — together with) · प्रयाता (pp. nom. sg. f. of प्र + √या — set out) · अस्मि (pres. 1 sg. of √अस् — I was) · लोकपालनिवेशनम् (acc. sg. n. of लोकपालनिवेशन — toward the abode of the world-guardian) · ततः (indecl. — when) · पश्यामहे (pres. 1 pl. middle of √दृश् — we beheld) · सर्वाः (nom. pl. f. of सर्व — all of us) · ब्राह्मणं (acc. sg. m. of ब्राह्मण — a brahmin) · संशितव्रतम् (printed संशितन्रतम्, read संशितव्रतम्; acc. sg. m. of संशितव्रत — of rigid vows)
 
 **Imagery, sound & craft:** “Together with them I was journeying”: the visible furniture of the verse is journeying and abode.
 
@@ -319,7 +319,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** The move at 1.236.19 is Vargā's — “By his very austerity, O king”; what follows in the same breath is by his very austerity, O king, that entire forest was enveloped in radiance.
 
-**Word-by-word:** रूपवन्तमधीयानमेकमेकान्तचारिणम् (uncertain) · तस्यैव (tasya—of him / its + iva—like) · तपसा (by austerity) · राजंस्तद्धनं (uncertain) · तेजसा (radiance / power) · वृतम् (a troop of followers or soldiers)
+**Word-by-word:** रूपवन्तम् (acc. sg. m. of रूपवत् — handsome) · अधीयानम् (pres. part. middle acc. sg. m. of अधि + √इ — reciting the Veda) · एकम् (acc. sg. m. of एक — alone) · एकान्तचारिणम् (acc. sg. m. of एकान्तचारिन् — living in solitude) · तस्य (gen. sg. m. of तद् — his) · एव (indecl. — very) · तपसा (instr. sg. n. of तपस् — by austerity) · राजन् (voc. sg. m. of राजन् — O king) · तत् (nom. sg. n. of तद् — that) · वनम् (printed धनं, read वनम्; nom. sg. n. of वन — forest) · तेजसा (instr. sg. n. of तेजस् — with radiance) · वृतम् (pp. nom. sg. n. of √वृ — enveloped)
 
 **Imagery, sound & craft:** The picture hangs on austerity and forest, set down in “By his very austerity, O king”.
 
@@ -335,7 +335,7 @@ The range opens at 1.236.1 with Vaiśampāyana — next, that bull of the Bharat
 
 **What happens:** At 1.236.20, Vargā moves — “Seeing his extraordinary austerity and his” — and the turn falls on region austerity.
 
-**Word-by-word:** आदित्य (having beginning) · इव (like) · तं (him / that) · देशं (country) · कृत्त्रं (uncertain) · सर्वं (all / everything) · व्यकाशयत् (uncertain) · तस्य (of him / its) · दृष्ट्या (by sight / at the sight) · तपस्तादृय्रूपं (uncertain) · चाद्भुतमुत्तमम् (uncertain)
+**Word-by-word:** आदित्यः (printed आदित्य, read आदित्यः; nom. sg. m. of आदित्य — the sun) · इव (indecl. — like) · तं (acc. sg. m. of तद् — that) · देशं (acc. sg. m. of देश — region) · कृत्स्नं (printed कृत्त्रं, read कृत्स्नं; acc. sg. n. of कृत्स्न — the whole) · सर्वं (acc. sg. n. of सर्व — entire) · व्यकाशयत् (imperf. 3 sg. of वि + √काश् — illuminated) · तस्य (gen. sg. m. of तद् — his) · दृष्ट्या (instr. sg. f. of दृष्टि — at the sight) · तपः (acc. sg. n. of तपस् — austerity) · तादृक् (printed तादृय्, read तादृक्; acc. sg. n. of तादृश् — such) · रूपं (acc. sg. n. of रूप — beauty) · च (indecl. — and) · अद्भुतम् (acc. sg. n. of अद्भुत — wondrous) · उत्तमम् (acc. sg. n. of उत्तम — unsurpassed)
 
 **Imagery, sound & craft:** Sound and surface meet in region and austerity: “Seeing his extraordinary austerity and his”.
 

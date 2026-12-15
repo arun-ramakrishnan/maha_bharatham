@@ -154,7 +154,7 @@ Duṣyanta declares his mind turns only toward a Kṣatriya maiden (1.92.21), be
 
 **What happens:** Śakuntalā begins: 'How this account came to me and how it happened of old — he who in the assembly of the good speaks himself otherwise than he is,'
 
-**Word-by-word:** यथा (indecl. — as) · अयम् (nom. sg. m. — this) · आगमः (nom. sg. m. — scripture) · मह्यम् (dat. sg. — to me) · यथा (indecl. — as) · च (indecl. — and) · इदम् (nom. sg. n. — this) · अभूत् (imperf. 3 sg. of √bhū — was) · पुरा (indecl. — formerly) · अन्यथा (indecl. — otherwise) · सन्तम् (acc. sg. m. — being) · आत्मानम् (acc. sg. m. — self) · अन्यथा (indecl. — otherwise) · सत्सु (loc. pl. m. — among the good) · भाषते (pres. 3 sg. of √bhāṣ — speaks)
+**Word-by-word:** यथा (indecl. — as) · अयम् (nom. sg. m. — this) · आगमः (nom. sg. m. — scripture) · मह्यम् (dat. sg. — to me) · यथा (indecl. — as) · च (indecl. — and) · इदम् (nom. sg. n. — this) · अभूत् (aor. 3 sg. of √bhū — was) · पुरा (indecl. — formerly) · अन्यथा (indecl. — otherwise) · सन्तम् (acc. sg. m. — being) · आत्मानम् (acc. sg. m. — self) · अन्यथा (indecl. — otherwise) · सत्सु (loc. pl. m. — among the good) · भाषते (pres. 3 sg. of √bhāṣ — speaks)
 
 **Imagery, sound & craft:** A maxim precedes the tale: misrepresenting oneself among the good brands the self-thief.
 

@@ -31,7 +31,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** Kṛṣṇa is the mover at 1.240.21: “tell me, O Janārdana, in what”, which puts guest city on the table.
 
-**Word-by-word:** यतिलिङ्गधरो (wearing the ascetic's staff) · विद्धान्देशातिथिरयं (viddhān—the act of piercing + deśā—province + tithi—fire + rayaṃ—quick motion) · द्विजः (twice-born) · वर्षमासनिवासार्थमागतो (varṣam—‘lasting’ or ‘produced by rain’ VS + ās—toward- + an—not- + ivā—like + sārtham—together with + āgato—come) · नः (our / us) · पुरं (city) · प्रति (against-) · स्थाने (in place) · यस्मिन्निवसतु (yas—who / which + minni—become fat + vas—[ cf. वसर् in वसर्-हन् + atu—beyond-) · तन्मे (tan—in comp. for त॑द् + me—my / to me) · ब्रूहि (uncertain) · जनार्दन (Janārdana (Kṛṣṇa))
+**Word-by-word:** यतिलिङ्गधरः (nom. sg. m. of यतिलिङ्गधर — wearing the emblems of an ascetic) · विद्वान् (printed विद्धान्, read विद्वान्; nom. sg. m. of विद्वस् — learned) · देशातिथिः (nom. sg. m. of देशातिथि — guest from afar) · अयं (nom. sg. m. of इदम् — this) · द्विजः (nom. sg. m. of द्विज — Brahmin) · वर्षमासनिवासार्थम् (acc. sg. n. of वर्षमासनिवासार्थ — to spend the monsoon months) · आगतः (pp. nom. sg. m. of आ + √गम् — has come) · नः (gen. pl. of अस्मद् — to our) · पुरं (acc. sg. f. of पुर् — city) · प्रति (indecl. — to) · स्थाने (loc. sg. n. of स्थान — in what place) · यस्मिन् (loc. sg. m. of यद् — in which) · निवसतु (imper. 3 sg. of नि + √वस् — he should reside) · तत् (acc. sg. n. of तद् — that) · मे (dat. sg. of अस्मद् — to me) · ब्रूहि (imper. 2 sg. of √ब्रू — tell) · जनार्दन (voc. sg. m. of जनार्दन — O Janārdana)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — guest and city in “tell me, O Janārdana, in what”.
 
@@ -47,7 +47,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** It is Kṛṣṇa who carries 1.240.22, on dharma delight: “_†_ “While you are present, O”.
 
-**Word-by-word:** त्वयि (in you) · स्थिते (standing) · महाभाग (mahā—great + bhāga—a part) · परवानस्मि (para—supreme / other + vā—or + na—not + smi—indeed (past marker)) · धर्मतः (dharma / duty) · स्वयं (himself) · तु (but / indeed) · रुचिरे (a. kind of pigment) · स्थाने (in place) · वासयर्यदुनन्दन (vās—or + ayar—going + yadu—N. of an ancient hero + nanda—joy + na—not)
+**Word-by-word:** त्वयि (loc. sg. of त्वद् — in you) · स्थिते (pp. loc. sg. m. of √स्था — present) · महाभाग (voc. sg. m. of महाभाग — O noble one) · परवान् (nom. sg. m. of परवत् — subject to your authority) · अस्मि (pres. 1 sg. of √अस् — I am) · धर्मतः (indecl. — by dharma) · स्वयं (indecl. — yourself) · तु (indecl. — but) · रुचिरे (loc. sg. n. of रुचिर — pleasing) · स्थाने (loc. sg. n. of स्थान — in a place) · वासयर् (printed वासयर्, read वासय; imper. 2 sg. of √वस् (caus.) — lodge) · यदुनन्दन (voc. sg. m. of यदुनन्दन — O delight of the Yadus)
 
 **Imagery, sound & craft:** The concrete detail is dharma and delight: “_†_ “While you are present, O”.
 
@@ -63,7 +63,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** The verse opens with Kṛṣṇa in play — “Pleased by those words, the mighty” — before attention shifts to words speech.
 
-**Word-by-word:** प्रीतः (pleased) · स (he / that) · तेन (by him / thereby) · वाक्येन (speech / sentence) · परिष्वज्य (having embraced) · जनार्दनम् (Janārdana (Kṛṣṇa)) · बलदेवोऽब्रवीद्धाक्यं (uncertain) · चिन्तयित्वा (having thought) · महाबलः (mighty)
+**Word-by-word:** प्रीतः (pp. nom. sg. m. of √प्री — pleased) · स (nom. sg. m. of तद् — he) · तेन (instr. sg. n. of तद् — by that) · वाक्येन (instr. sg. n. of वाक्य — speech) · परिष्वज्य (gerund of परि + √स्वञ्ज् — having embraced) · जनार्दनम् (acc. sg. m. of जनार्दन — Janārdana) · बलदेवः (nom. sg. m. of बलदेव — Baladeva) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · वाक्यं (printed धाक्यं, read वाक्यं; acc. sg. n. of वाक्य — speech) · चिन्तयित्वा (gerund of √चिन्त् (caus.) — after reflecting) · महाबलः (nom. sg. m. of महाबल — the mighty one)
 
 **Imagery, sound & craft:** What the eye lands on is words and speech — “Pleased by those words, the mighty”.
 
@@ -79,7 +79,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** What moves at 1.240.24 is Kṛṣṇa with pleasure in hand: “Let this wise one dwell for”.
 
-**Word-by-word:** आरामे (in the garden) · तु (but / indeed) · वसेन्द्रीमांश्चतुरो (uncertain) · वर्षमासकान् (varṣam—‘lasting’ or ‘produced by rain’ VS + ās—toward- + akān—the suffix अक) · कन्यागृहे (the women's apartments) · सुभद्राया (of Subhadrā) · भुक्त्वा (having enjoyed or eaten or possessed) · भोजनमिच्छया (bho—aspirate of ब + janam—people + icchayā—according to wish or desire)
+**Word-by-word:** आरामे (loc. sg. m. of आराम — in the garden) · तु (indecl. — but) · वसेत् (printed वसेन्, read वसेत्; opt. 3 sg. of √वस् — let him dwell) · धीमान् (printed द्रीमान्, read धीमान्; nom. sg. m. of धीमत् — the wise one) · चतुरः (acc. pl. m. of चतुर् — four) · वर्षमासकान् (acc. pl. m. of वर्षमासक — monsoon months) · कन्यागृहे (loc. sg. n. of कन्यागृह — in the maidens’ quarters) · सुभद्रायाः (abl. sg. f. of सुभद्रा — of Subhadrā) · भुक्त्वा (gerund of √भुज् — partaking) · भोजनम् (acc. sg. n. of भोजन — of meals) · इच्छया (instr. sg. f. of इच्छा — at his pleasure)
 
 **Imagery, sound & craft:** “Let this wise one dwell for”: the visible furniture of the verse is pleasure.
 
@@ -95,7 +95,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** “and with your consent, dear brother” — so 1.240.25 sets Kṛṣṇa and consent brother in motion.
 
-**Word-by-word:** लतागृहेषु (latā—Latā + gṛh—only ifc. ‘seizing’ + eṣu—this one) · वसतामिति (vas—[ cf. वसर् in वसर्-हन् + atā—beyond- + miti—accurate knowledge) · मे (my / to me) · धीयते (dhi—aspirate of the preceding letter + ya—who / which + te—they / your) · मतिः (thought) · लब्धानुज्ञास्त्वया (uncertain) · तात (dear one) · मन्यन्ते (they think) · सर्वयादवाः (sarva—all + yā—who / which (f.) + davāḥ—fire)
+**Word-by-word:** लतागृहेषु (loc. pl. n. of लतागृह — among the vine-bowers) · वसताम् (imper. 3 pl. middle of √वस् — let him stay) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · धीयते (pres. 3 sg. pass. of √धी? — is considered) · मतिः (nom. sg. f. of मति — opinion) · लब्धानुज्ञाः (nom. pl. m. of लब्धानुज्ञा — having received permission) · त्वया (instr. sg. of त्वद् — by you) · तात (voc. sg. m. of तात — dear brother) · मन्यन्ते (pres. 3 pl. of √मन् — will agree) · सर्वयादवाः (nom. pl. m. of सर्वयादव — all the Yādavas)
 
 **Imagery, sound & craft:** The picture hangs on consent and brother, set down in “and with your consent, dear brother”.
 
@@ -111,7 +111,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** Kṛṣṇa takes the floor at 1.240.26 over maidens quarters — “I do not think it proper”.
 
-**Word-by-word:** बलवान्दर्शनीयश्च (bal—only Intens. बल्बलीति + avān—down- + darśanīyaś—visible + ca—and) · वाग्मी (uncertain) · श्रीमान्बहुश्रुतः (uncertain) · कन्यापुरसमीपे (uncertain) · तु (but / indeed) · न (not) · युक्तमिति (yuk—or युत् + tam—him / that + iti—thus) · मे (my / to me) · मतिः (thought)
+**Word-by-word:** बलवान् (nom. sg. m. of बलवत् — strong) · दर्शनीयः (nom. sg. m. of दर्शनीय — handsome) · च (indecl. — and) · वाग्मी (nom. sg. m. of वाग्मिन् — eloquent) · श्रीमान् (nom. sg. m. of श्रीमत् — radiant) · बहुश्रुतः (nom. sg. m. of बहुश्रुत — deeply learned) · कन्यापुरसमीपे (loc. sg. n. of कन्यापुरसमीप — near the maidens’ quarters) · तु (indecl. — but) · न (indecl. — not) · युक्तम् (pp. nom. sg. n. of √युज् — proper) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. of मति — opinion)
 
 **Imagery, sound & craft:** Sound and surface meet in maidens and quarters: “I do not think it proper”.
 
@@ -127,7 +127,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** 1.240.27 brings Kṛṣṇa forward on dharma — “I shall not oppose what you”.
 
-**Word-by-word:** गुरुः (uncertain) · शास्ता (correction) · च (and) · नेता (leader) · च (and) · शास्त्रज्ञो (uncertain) · धर्मवित्तमः (dharma—dharma / duty + vi—apart- + ttam—‘gift’ + aḥ—not-) · त्वयोक्तं (spoken by you) · न (not) · विरुध्येहं (uncertain) · करिष्यामि (I shall do) · वचस्तव (vaca—speaking + stava—or n. a partic. substance)
+**Word-by-word:** गुरुः (nom. sg. m. of गुरु — elder) · शास्ता (nom. sg. m. of शास्तृ — instructor) · च (indecl. — and) · नेता (nom. sg. m. of नेतृ — guide) · च (indecl. — and) · शास्त्रज्ञः (nom. sg. m. of शास्त्रज्ञ — learned in scripture) · धर्मवित्तमः (nom. sg. m. of धर्मवित्तम — foremost among knowers of dharma) · त्वया (instr. sg. of त्वद् — by you) · उक्तं (pp. nom. sg. n. of √वच् — what is said) · न (indecl. — not) · विरुध्ये (pres. 1 sg. middle of वि + √रुध् — I oppose) · अहं (nom. sg. of अस्मद् — I) · करिष्यामि (fut. 1 sg. of √कृ — I shall carry out) · वचः (acc. sg. n. of वचस् — command) · तव (gen. sg. of त्वद् — your)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — dharma in “I shall not oppose what you”.
 
@@ -143,7 +143,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** Kṛṣṇa moves world (1.240.28): “for I am no judge of”.
 
-**Word-by-word:** शुभाशुभस्य (śubh—flashing or flitting past + āśu—eating + bha—aspirate of ब + sya—pron. base of 3rd person) · विज्ञाता (known) · नान्योऽस्मि (anān—not- + yo—who + indeed (past marker)) · भुवि (on the earth) · कश्चन (anyone)
+**Word-by-word:** शुभाशुभस्य (gen. sg. n. of शुभाशुभ — of good and ill) · विज्ञाता (nom. sg. m. of विज्ञातृ — a judge) · न (indecl. — not) · अन्यः (nom. sg. m. of अन्य — another) · अस्मि (pres. 1 sg. of √अस् — I am) · भुवि (loc. sg. f. of भुव् — in this world) · कश्चन (nom. sg. m. of कश्चन — anyone)
 
 **Imagery, sound & craft:** The concrete detail is world: “for I am no judge of”.
 
@@ -159,7 +159,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** Baladeva declares guest dharma outright: “_†_ “This illustrious guest from afar”.
 
-**Word-by-word:** अयं (this one) · देशातिथिः (O guest of the country) · श्रीमान्सर्वधर्मभृतां (uncertain) · वरः (boon / best) · धृतिमान्विनयोपेतः (uncertain) · सत्यवादी (uncertain) · जितेन्द्रियः (uncertain)
+**Word-by-word:** अयं (nom. sg. m. of इदम् — this) · देशातिथिः (nom. sg. m. of देशातिथि — guest from afar) · श्रीमान् (nom. sg. m. of श्रीमत् — illustrious) · सर्वधर्मभृतां (gen. pl. m. of सर्वधर्मभृत् — of upholders of dharma) · वरः (nom. sg. m. of वर — foremost) · धृतिमान् (nom. sg. m. of धृतिमत् — steadfast) · विनयोपेतः (nom. sg. m. of विनयोपेत — humble) · सत्यवादी (nom. sg. m. of सत्यवादिन् — truthful) · जितेन्द्रियः (nom. sg. m. of जितेन्द्रिय — master of his senses)
 
 **Imagery, sound & craft:** What the eye lands on is guest and dharma — “_†_ “This illustrious guest from afar”.
 
@@ -175,7 +175,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** At 1.240.30, Baladeva moves — “Bearing the marks of an ascetic” — and the turn falls on mind maidens.
 
-**Word-by-word:** यतिलिङ्गधरो (wearing the ascetic's staff) · ह्येष (for this) · को (who?) · विजानाति (vijān—[ cf. Germ. wîchen + āti—[ cf. ADi and Lat. anas) · मानसम् (mā—do not / may not + na—not + sam—together-) · त्वमिमं (tvam—you + imaṃ—this (m. acc.)) · पुण्डरीकाक्ष (‘ l° -eyed’) · नीत्वा (uncertain) · कन्यापुरं (the women's apartments) · शुभम् (auspicious)
+**Word-by-word:** यतिलिङ्गधरः (nom. sg. m. of यतिलिङ्गधर — bearing the marks of an ascetic) · हि (indecl. — for) · एषः (nom. sg. m. of एतद् — this one) · कः (nom. sg. m. of किम् — who) · विजानाति (pres. 3 sg. of वि + √ज्ञा — could doubt) · मानसम् (acc. sg. n. of मानस — his mind) · त्वम् (nom. sg. of त्वद् — you) · इमम् (acc. sg. m. of इदम् — him) · पुण्डरीकाक्ष (voc. sg. m. of पुण्डरीकाक्ष — O lotus-eyed one) · नीत्वा (gerund of √नी — having taken) · कन्यापुरं (acc. sg. n. of कन्यापुर — to the maidens’ quarters) · शुभम् (acc. sg. n. of शुभ — auspicious)
 
 **Imagery, sound & craft:** “Bearing the marks of an ascetic”: the visible furniture of the verse is mind and maidens.
 
@@ -191,7 +191,7 @@ The range opens at 1.240.21 with Kṛṣṇa — this learned Brahmin wearing th
 
 **What happens:** Baladeva is the mover at 1.240.31: “present him to Subhadrā at my”, which puts foods dishes on the table.
 
-**Word-by-word:** निवेदय (uncertain) · सुभद्रायै (Subhadrā) · मद्धाक्यपरिचोदितः (uncertain) · भक्ष्यै (to be eaten) · भोज्यैश्च (uncertain) · पानैश्च (and with drinks) · अन्नैरिष्टैश्च (uncertain) · पूजय (uncertain)
+**Word-by-word:** निवेदय (imper. 2 sg. of √निवेद् (caus.) — present) · सुभद्रायै (dat. sg. f. of सुभद्रा — to Subhadrā) · मद्वाक्यपरिचोदितः (printed मद्धाक्यपरिचोदितः, read मद्वाक्यपरिचोदितः; nom. sg. m. of मद्वाक्यपरिचोदित — at my command) · भक्ष्यै (instr. pl. n. of भक्ष्य — with foods) · भोज्यैः (instr. pl. n. of भोज्य — with dishes) · च (indecl. — and) · पानैः (instr. pl. n. of पान — with drinks) · च (indecl. — and) · अन्नैः (instr. pl. n. of अन्न — with rice) · इष्टैः (instr. pl. n. of इष्ट — with what he desires) · च (indecl. — and) · पूजय (imper. 2 sg. of √पूज् (caus.) — honor)
 
 **Imagery, sound & craft:** The picture hangs on foods and dishes, set down in “present him to Subhadrā at my”.
 

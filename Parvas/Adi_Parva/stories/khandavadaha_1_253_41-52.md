@@ -19,7 +19,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** At 1.253.41 the telling itself moves: “Fearless and invincible in battle, stood ready with strung”; what has happened is “Fearless and invincible in battle, stood ready with strung bows; as the gods came on, …”.
 
-**Word-by-word:** अभीतौ (f. fearlessness (du. (nom./acc.))) · युधि (in battle) · दुर्धषौं (bad / hard + aspirate of the preceding letter + the second of the three sibilants (-ṃ)) · तस्थतुः (the two stood) · सञ्जकार्मुकौ (with strung bows (the two)) · आगच्छतस्ततो (uncertain) · देवानुभौ (god (acc. pl.) + both) · युद्धविशारदौ (battle + f. a kind of Alhagi (du. (nom./acc.)))
+**Word-by-word:** अभीतौ (nom. du. m. — fearless) · युधि (loc. sg. n. — in battle) · दुर्धर्षौ (printed दुर्धषौम्, read दुर्धर्षौ; nom. du. m. — invincible) · तस्थतुः (perfect 3 du. of √स्था — the two stood) · सञ्जकार्मुकौ (nom. du. m. — with bows strung) · आगच्छतः (pres. part. acc. pl. m. of आ + √गम् — approaching) · ततः (indecl. — then) · देवान् (acc. pl. m. — the gods) · उभौ (nom. du. m. — both) · युद्धविशारदौ (nom. du. m. — skilled in war)
 
 **Imagery, sound & craft:** The image-field of 1.253.41 is verbal: “Fearless and invincible in battle, stood ready with” summons the scene by statement, not by figure.
 
@@ -35,7 +35,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** 1.253.42 is narrated action rather than speech: “Struck them back in wrath with arrows like thunderbolts”, unfolding as “Struck them back in wrath with arrows like thunderbolts; repeatedly were the gods baffled in …”.
 
-**Word-by-word:** असकृद्भग्रसंकल्पाः (uncertain) · सुराश्च (and the gods) · बहुशः (many times / in many ways) · कृताः (done (pl.))
+**Word-by-word:** असकृत् (indecl. — repeatedly) · भग्नसंकल्पाः (printed भग्रसंकल्पाः, read भग्नसंकल्पाः; nom. pl. m. — baffled in resolve) · सुराः (nom. pl. m. — the gods) · च (indecl. — and) · बहुशः (indecl. — many times) · कृताः (pp. nom. pl. m. of √कृ — made)
 
 **Imagery, sound & craft:** 1.253.42 paints with “wrath with arrows like thunderbolts; repeatedly were the”; the arrows there is the verse's visual anchor.
 
@@ -51,7 +51,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** Narration carries 1.253.43: Indra — “Abandoning the battlefield in terror, they took refuge with” — with the circumstance “Abandoning the battlefield in terror, they took refuge with Śakra alone; beholding the gods thus …” setting the stage.
 
-**Word-by-word:** भयाद्रणं (fear (f. nom. / instr. sg.) + accord. to some in AV. xi + the cerebral nasal (-ṃ)) · परित्यज्य (having abandoned) · शक्रमेवाभिशिश्रियुः (they resorted to Śakra himself) · दृष्ट्रा (having seen) · निवारितान्देवान्माधवेनार्जुनेन (uncertain) · च (and)
+**Word-by-word:** भयात् (abl. sg. n. — from fear) · रणम् (acc. sg. m. — battlefield) · परित्यज्य (gerund of pari + √त्यज् — having abandoned) · शक्रम् (acc. sg. m. — Śakra) · एव (indecl. — indeed) · अभिशिश्रियुः (perfect 3 pl. of abhi + √श्रि — took refuge with) · दृष्ट्वा (printed दृष्ट्रा, read दृष्ट्वा; gerund of √दृश् — having seen) · निवारितान् (printed निवारि, read निवारितान्; pp. acc. pl. m. of ni + √वृत् — repulsed) · देवान् (acc. pl. m. — the gods) · माधवेन (instr. sg. m. — by Mādhava) · अर्जुनेन (instr. sg. m. — by Arjuna) · च (indecl. — and)
 
 **Imagery, sound & craft:** At 1.253.43 the craft lies in arrangement — “Abandoning the battlefield in terror, they took refuge” set against “beholding the gods thus repulsed by Mādhava and Arjuna” gives the verse its contour.
 
@@ -67,7 +67,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** At 1.253.44 the telling itself moves: “and Śakra too, witnessing their prowess again and again”; what has happened is “The sages stationed in the sky were filled with amazement; and Śakra too, witnessing their …”.
 
-**Word-by-word:** आश्चर्यमगमंस्तत्र (wonder (acc.) + m. a snake  L + my (nom. sg.) + there) · मुनयो (the sages) · नभसि (the sky or atmosphere (loc. sg.)) · स्थिताः (standing) · शक्रश्चापि (and Śakra too) · तयोर्वीर्यमुपलभ्यासकृद्रणे (uncertain)
+**Word-by-word:** आश्चर्यम् (acc. sg. n. — marvel) · अगमन् (aorist 3 pl. of √गम् — attained) · तत्र (indecl. — there) · मुनयः (printed मुनयो, read मुनयः; nom. pl. m. — the sages) · नभसि (loc. sg. n. — in the sky) · स्थिताः (pp. nom. pl. m. of √स्था — stationed) · शक्रः (nom. sg. m. — Śakra) · च (indecl. — and) · अपि (indecl. — too) · तयोः (gen. du. m. of तद् — of the two) · वीर्यम् (acc. sg. n. — prowess) · उपलभ्य (gerund of upa + √लभ् — having observed) · असकृत् (indecl. — again and again) · रणे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.253.44 at “in the sky were filled with amazement; and”: the light of the scene carries the verse's sensory weight.
 
@@ -83,7 +83,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** What happens at 1.253.45: “then the chastiser of Pāka unleashed a tremendous shower” — the narration presents the narration amid “Became supremely delighted, yet continued to fight against them; then the chastiser of Pāka unleashed …”.
 
-**Word-by-word:** बभूव (became / was) · परमप्रीतो (exceedingly pleased (voc. / m. nom. sg.)) · भूयश्चैतावयोधयत् (uncertain) · ततोऽस्मवर्षं (then + indeed (past marker) + year / rain (-ṃ)) · सुमहद्ध्यसृजत्पाकशासनः (uncertain)
+**Word-by-word:** बभूव (perfect 3 sg. of √भू — became) · परमप्रीतः (printed परमप्रीतो, read परमप्रीतः; nom. sg. m. — exceedingly pleased) · भूयः (indecl. — again) · च (indecl. — and) · एतौ (acc. du. m. of एतद् — these two) · अयोधयत् (printed अवयोधयत्, read अयोधयत्; imperf. 3 sg. of caus. √युध् — fought against) · ततः (indecl. — then) · अश्मवर्षम् (acc. sg. m. — shower of stones) · सुमहत् (acc. sg. m. — very great) · हि (indecl. — for) · असृजत् (imperf. 3 sg. of √सृज् — unleashed) · पाकशासनः (nom. sg. m. — Pākaśāsana)
 
 **Imagery, sound & craft:** The verse's picture at 1.253.45 rests on the concrete phrase “then the chastiser of Pāka unleashed a tremendous”, held against “yet continued to fight against them”.
 
@@ -99,7 +99,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** At 1.253.46 the telling itself moves: “Desiring once more to test the prowess of Savyasācin”; what has happened is “Desiring once more to test the prowess of Savyasācin, he loosed it; deeply incensed, Arjuna …”.
 
-**Word-by-word:** भूय (again) · एव (even / just) · तदा (then) · वीर्यं (valour (acc.)) · जिज्ञासुः (uncertain) · सव्यसाचिनः (Savyasācin (Arjuna) (m. nom. sg.)) · तच्छरैर्जुनो (uncertain) · वर्षं (year (acc.)) · प्रतिज्लेऽत्यमर्षितः (exceedingly enraged in the answering water)
+**Word-by-word:** भूयः (printed भूय, read भूयः; indecl. — again) · एव (indecl. — indeed) · तदा (indecl. — then) · वीर्यम् (acc. sg. n. — prowess) · जिज्ञासुः (nom. sg. m. of desiderative √ज्ञा — desiring to test) · सव्यसाचिनः (gen. sg. m. of सव्यसाचिन् — of Savyasācin) · तत् (acc. sg. n. of तद् — that) · शरैः (instr. pl. m. — with arrows) · अर्जुनः (printed जुनो, read अर्जुनः; nom. sg. m. — Arjuna) · वर्षम् (acc. sg. n. — shower) · प्रतिजघ्ने (printed प्रतिज्ले, read प्रतिजघ्ने; perfect 3 sg. mid. of prati + √हन् — shattered) · अत्यमर्षितः (nom. sg. m. — deeply incensed)
 
 **Imagery, sound & craft:** 1.253.46 paints with “with his arrows”; the arrows there is the verse's visual anchor.
 
@@ -115,7 +115,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** Narration carries 1.253.47: Indra — “Seeing that downpour rendered futile, Śatakratu, chastiser of Pāka” — with the circumstance “Seeing that downpour rendered futile, Śatakratu, chastiser of Pāka, redoubled that shower of stones” setting the stage.
 
-**Word-by-word:** विफलं (apart / very + the kernel or seed of a fruit (acc. sg.)) · क्रियमाणं (being done (acc.)) · तत्समवेक्ष्य (that + having observed) · शतक्रतुः (Śatakratu (Indra)) · भूयः (again / more) · संवर्धयामास (together + n. lead (by (instr. f.)) + month) · तद्धर्षं (that + impatience (acc. sg.)) · पाकशासनः (Pākaśāsana (Indra))
+**Word-by-word:** विफलम् (nom/acc. sg. n. — futile) · क्रियमाणम् (pres. pass. part. acc. sg. n. of √कृ — being rendered) · तत् (acc. sg. n. of तद् — that) · समवेक्ष्य (gerund of सम् + ava + √ईक्ष् — having observed) · शतक्रतुः (nom. sg. m. — Śatakratu) · भूयः (indecl. — again) · संवर्धयामास (periphrastic perfect 3 sg. of caus. सम् + √वृध् — redoubled) · तत् (acc. sg. n. of तद् — that) · वर्षम् (printed हर्षम्, read वर्षम्; acc. sg. n. — shower) · पाकशासनः (nom. sg. m. — Pākaśāsana)
 
 **Imagery, sound & craft:** The picture in 1.253.47 is “Seeing that downpour rendered futile, Śatakratu, chastiser of” — the water set against the flames, concretely named rather than figuratively inflated.
 
@@ -131,7 +131,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** What happens at 1.253.48: “The son of Pākaśāsana reduced that stone-shower to naught” — the narration presents the narration amid “The son of Pākaśāsana reduced that stone-shower to naught with arrows of great velocity, thereby …”.
 
-**Word-by-word:** सोश्मवर्ष (uncertain) · महावेगैरिषुभिः (great + a stream (loc. sg.) + f. injury or an injurer (instr. pl.)) · पाकशासनिः (uncertain) · विलयं (destruction / dissolution (acc.)) · गमयामास (he caused to pass / spent) · हर्षयन्पितरं (joy + who / which (acc. sg. (sandhi)) + father) · तथा (so / thus)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · अश्मवर्षम् (acc. sg. m. — stone-shower) · महावेगैः (instr. pl. m. — of great velocity) · इषुभिः (instr. pl. m. — with arrows) · पाकशासनिः (nom. sg. m. — son of Pākaśāsana) · विलयम् (acc. sg. m. — to naught / destruction) · गमयामास (periphrastic perfect 3 sg. of caus. √गम् — reduced) · हर्षयन् (pres. part. nom. sg. m. of caus. √हृष् — delighting) · पितरम् (acc. sg. m. — father) · तथा (indecl. — thus)
 
 **Imagery, sound & craft:** 1.253.48 paints with “naught with arrows of great velocity, thereby delighting”; the arrows there is the verse's visual anchor.
 
@@ -147,7 +147,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** 1.253.49 is narrated action rather than speech: “Then, uprooting a huge tree-clad peak from Mount Mandara”, unfolding as “Then, uprooting a huge tree-clad peak from Mount Mandara with his two hands, Śakra hurled …”.
 
-**Word-by-word:** तत (then) · उत्पाट्य (having torn out) · पाणिभ्यां (m. a place of sale (instr. du.)) · मन्दराच्छिखरं (a peak from (Mount) Mandara (acc.)) · महत् (great) · सद्टुमं (uncertain) · व्यसृजच्छक्रो (Śakra poured forth) · जिघांसुः (desiring to kill) · पाण्डुनन्दनम् (uncertain)
+**Word-by-word:** ततः (printed तत, read ततः; indecl. — then) · उत्पाट्य (gerund of ut + √पट् — having uprooted) · पाणिभ्याम् (instr. du. m. — with both hands) · मन्दरात् (abl. sg. m. — from Mandara) · शिखरम् (acc. sg. n. — peak) · महत् (acc. sg. n. — huge) · सद्रुमम् (printed सद्टुमम्, read सद्रुमम्; acc. sg. m. — tree-clad) · व्यसृजत् (imperf. 3 sg. of vi + √सृज् — hurled) · शक्रः (printed शक्रो, read शक्रः; nom. sg. m. — Śakra) · जिघांसुः (nom. sg. m. of desiderative √हन् — wishing to slay) · पाण्डुनन्दनम् (acc. sg. m. — son of Pāṇḍu)
 
 **Imagery, sound & craft:** 1.253.49 works mainly through speech and report: “Then, uprooting a huge tree-clad peak from Mount” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -163,7 +163,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** What happens at 1.253.50: “Thereupon Arjuna shattered that mountain peak into a thousand” — the narration presents Arjuna amid “Thereupon Arjuna shattered that mountain peak into a thousand pieces with swift, straight-flying, fire-tipped arrows”.
 
-**Word-by-word:** ततोऽर्जुनो (then Arjuna) · वेगवद्धिज्वलिताग्रैरजिह्मागैः (uncertain) · शरैर्विध्वंसयामास (he destroyed (them) with arrows) · गिरेः (of the mountain) · शृङ्गं (peak (acc.)) · सहस्रधा (uncertain)
+**Word-by-word:** ततः (indecl. — thereupon) · अर्जुनः (printed अर्जुनो, read अर्जुनः; nom. sg. m. — Arjuna) · वेगवद्भिः (printed वेगवद्धि, read वेगवद्भिः; instr. pl. m. of वेगवत् — swift) · ज्वलिताग्रैः (instr. pl. m. — with blazing tips) · अजिह्मागैः (instr. pl. m. — straight-flying) · शरैः (instr. pl. m. — with arrows) · विध्वंसयामास (periphrastic perfect 3 sg. of caus. vi + √ध्वंस् — shattered) · गिरेः (gen. sg. m. — of the mountain) · शृङ्गम् (acc. sg. n. — peak) · सहस्रधा (indecl. — into a thousand pieces)
 
 **Imagery, sound & craft:** 1.253.50 paints with “swift, straight-flying, fire-tipped arrows”; the fire there is the verse's visual anchor.
 
@@ -179,7 +179,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** The verse (1.253.51) shows the narration in action — “The appearance of that crumbling mountain peak then resembled” — in the circumstance “The appearance of that crumbling mountain peak then resembled the vault of heaven breaking apart …”.
 
-**Word-by-word:** गिरेर्विशीर्यमाणस्य (uncertain) · तस्य (of him / its) · रूपं (form (acc. sg.)) · तदा (then) · बभौ (shone) · सार्कचन्द्रग्रहस्येव (uncertain) · नभसः (the sky or atmosphere (m. nom. sg.)) · परिशीर्यतः (of breaking apart (gen.))
+**Word-by-word:** गिरेः (gen. sg. m. — of the mountain) · विशीर्यमाणस्य (pres. pass. part. gen. sg. m. of vi + √शॄ — crumbling) · तस्य (gen. sg. m. of तद् — of that) · रूपम् (nom. sg. n. — appearance) · तदा (indecl. — then) · बभौ (perfect 3 sg. of √भा — appeared) · सार्कचन्द्रग्रहस्य (gen. sg. n. — with the sun, moon and planets) · इव (indecl. — like) · नभसः (gen. sg. n. — of the sky) · परिशीर्यतः (pres. pass. part. gen. sg. n. of pari + √शॄ — breaking apart)
 
 **Imagery, sound & craft:** The ground itself is pictured: “that crumbling mountain peak then resembled the vault” fixes where the action stands, forest, bank, or hillside. (1.253.51)
 
@@ -195,7 +195,7 @@ The range opens at 1.253.41, where the narration are placed before us in “Fear
 
 **What happens:** Narration carries 1.253.52: the narration — “Crashing down violently into the forest fire, that massive” — with the circumstance “Crashing down violently into the forest fire, that massive shattered crag slew countless creatures dwelling …” setting the stage.
 
-**Word-by-word:** तेनाभिपतता (by him / thereby (f. nom. / instr. sg.) + the shadow of a gnomon (loc. sg.) + he flies (f. nom. / instr. sg.)) · दावं (forest-fire) · शैलेन (rock / mountain (by (instr.))) · महता (f. greatness) · भृशम् (greatly / very) · शृङ्गेण (with the peak) · निहतास्तत्र (there slain) · प्राणिनः (living beings (acc.)) · खाण्डवालयाः (the dwellers of Khāṇḍava)
+**Word-by-word:** तेन (instr. sg. n. of तद् — by that) · अभिपतता (pres. part. instr. sg. m. of abhi + √पत् — crashing down) · दावम् (acc. sg. m. — into the forest fire) · शैलेन (instr. sg. m. — mountain crag) · महता (instr. sg. m. — great) · भृशम् (indecl. — violently) · शृङ्गेण (instr. sg. n. — by the peak) · निहताः (pp. nom. pl. m. of ni + √हन् — slain) · तत्र (indecl. — there) · प्राणिनः (nom. pl. m. — creatures) · खाण्डवालयाः (nom. pl. m. — dwellers of Khāṇḍava)
 
 **Imagery, sound & craft:** Imagery at 1.253.52 gathers around “the forest fire, that massive shattered crag slew”: the burning itself is what the eye is asked to rest on.
 

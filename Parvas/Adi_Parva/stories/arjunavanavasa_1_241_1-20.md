@@ -31,7 +31,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on pact joy: “_ Saying ‘So be it,’ Hari”.
 
-**Word-by-word:** स (he / that) · तथेति (‘so be it’) · प्रतिज्ञाय (having promised) · सहितो (accompanied) · यतिना (by the ascetic) · हरिः (Hari) · कृत्वा (having done / made) · तु (but / indeed) · संविदं (having consciousness) · तेन (by him / thereby) · प्रहृष्टः (erect) · केशवोऽभवत् (Keśava (Kṛṣṇa) + being/was)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · तथा (indecl. — so) · इति (indecl. — be it) · प्रतिज्ञाय (gerund of प्रति + √ज्ञा — having promised) · सहितः (nom. sg. m. of सहित — accompanied) · यतिना (instr. sg. m. of यति — by the ascetic) · हरिः (nom. sg. m. of हरि — Hari) · कृत्वा (gerund of √कृ — having made) · तु (indecl. — then) · संविदं (acc. sg. f. of संविद् — his pact) · तेन (instr. sg. m. of तद् — with him) · प्रहृष्टः (pp. nom. sg. m. of प्र + √हृष् — filled with joy) · केशवः (nom. sg. m. of केशव — Keśava) · अभवत् (imperf. 3 sg. of √भू — was)
 
 **Imagery, sound & craft:** The picture hangs on pact and joy, set down in “_ Saying ‘So be it,’ Hari”.
 
@@ -47,7 +47,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** 1.241.2 has Pāṇḍava entered mountain city: “Having roamed the mountain at will”.
 
-**Word-by-word:** पर्वते (a rock) · तौ (the two / they) · विहत्यैव (uncertain) · यथेष्टं (as desired) · कृष्णपाण्डवौ (kṛṣṇa—Kṛṣṇa + pāṇḍa—w.r. for पाण्ड्य and पाण्डु + vau—indeed) · तां (her / that) · पुरीं (the city) · प्रविवेशाथ (pra—forth- + vi—apart- + veśā—entrance + tha—aspirate of the preceding letter) · गृह्य (having grasped) · हस्तेन (an elephant's trunk) · पाण्डवम् (Pāṇḍava) · प्रविश्य (having entered) · च (and) · गृहं (house) · रम्यं (delightful) · सर्वभोगसमन्वितम् (endowed with every enjoyment)
+**Word-by-word:** पर्वते (loc. sg. m. of पर्वत — on the mountain) · तौ (nom. du. m. of तद् — the two) · विहृत्य (printed विहत्य, read विहृत्य; gerund of वि + √हृ — having roamed) · एव (indecl. — indeed) · यथेष्टं (indecl. — at will) · कृष्णपाण्डवौ (nom. du. m. of कृष्णपाण्डव — Kṛṣṇa and the Pāṇḍava) · तां (acc. sg. f. of तद् — that) · पुरीं (acc. sg. f. of पुरी — city) · प्रविवेश (perf. 3 sg. of प्र + √विश् — entered) · अथ (indecl. — then) · गृह्य (gerund of √ग्रह् — taking) · हस्तेन (instr. sg. m. of हस्त — by the hand) · पाण्डवम् (acc. sg. m. of पाण्डव — the Pāṇḍava) · प्रविश्य (gerund of प्र + √विश् — having entered) · च (indecl. — and) · गृहं (acc. sg. n. of गृह — palace) · रम्यं (acc. sg. n. of रम्य — lovely) · सर्वभोगसमन्वितम् (acc. sg. n. of सर्वभोगसमन्वित — furnished with every delight)
 
 **Imagery, sound & craft:** Sound and surface meet in mountain and city: “Having roamed the mountain at will”.
 
@@ -63,7 +63,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** The verse opens with Arjuna in play — “upon hearing Hṛṣīkeśa’s words, both queens” — before attention shifts to words delight.
 
-**Word-by-word:** पार्थमावेदयामास (pārtha—Pārtha (Arjuna) + mā—do not / may not + vai—indeed + dayā—compassion + mā—do not / may not + sa—he / that) · रुक्मिणीसत्यभामयोः (rukmiṇīs—Rukmiṇī + atya—rapid + bhā—the shadow of a gnomon + mayoḥ—in comp. for मयस्) · हषीकेशवचः (uncertain) · श्रुत्वा (having heard) · ते (they / your) · उभे ([ cf. Zd. uba) · चोचतुर्भृशम् (cau—and + ca—and + tur—running a race + bhṛśam—greatly)
+**Word-by-word:** पार्थम् (acc. sg. m. of पार्थ — Pārtha) · आवेदयामास (perf. 3 sg. of आ + √विद् (caus.) — announced) · रुक्मिणीसत्यभामयोः (gen. du. f. of रुक्मिणीसत्यभामा — to Rukmiṇī and Satyabhāmā) · हृषीकेशवचः (printed हषीकेशवचः, read हृषीकेशवचः; acc. sg. n. of हृषीकेशवचस् — Hṛṣīkeśa’s words) · श्रुत्वा (gerund of √श्रु — upon hearing) · ते (nom. du. f. of तद् — both queens) · उभे (nom. du. f. of उभ — both) · चोचतुः (perf. 3 du. of √उच् — spoke) · भृशम् (indecl. — with overflowing delight)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — words and delight in “upon hearing Hṛṣīkeśa’s words, both queens”.
 
@@ -79,7 +79,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** What moves at 1.241.4 is Arjuna with city in hand: “‘This great longing has long turned”.
 
-**Word-by-word:** मनोरथो (fancy) · महानेष (mahān—great + eṣa—this one) · हदि (in the heart) · नौ (not) · परिवर्तते (pari—around- + varta—the urethra + te—they / your) · कदा (when?) · द्रक्षाव (uncertain) · बीभत्सुं (Bībhatsu (Arjuna)) · पाण्डवं (Pāṇḍava) · पुरमागतम् (pura—city + mā—do not / may not + gatam—gone)
+**Word-by-word:** मनोरथः (nom. sg. m. of मनोरथ — longing) · महान् (nom. sg. m. of महत् — great) · एष (nom. sg. m. of एतद् — this) · हृदि (printed हदि, read हृदि; loc. sg. n. of हृद् — within our hearts) · नौ (gen. du. of अस्मद् — our) · परिवर्तते (pres. 3 sg. of परि + √वृत् — has turned) · कदा (indecl. — when) · द्रक्ष्याव (printed द्रक्षाव, read द्रक्ष्याव; fut. 1 du. of √दृश् — shall we behold) · बीभत्सुं (acc. sg. m. of बीभत्सु — Bībhatsu) · पाण्डवं (acc. sg. m. of पाण्डव — the Pāṇḍava) · पुरम् (acc. sg. f. of पुर् — to our city) · आगतम् (pp. acc. sg. m. of आ + √गम् — come)
 
 **Imagery, sound & craft:** The concrete detail is city: “‘This great longing has long turned”.
 
@@ -95,7 +95,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** “Seeing Rukmiṇī and Satyabhāmā rejoicing thus” — so 1.241.5 sets ascetic and rejoicing words in motion.
 
-**Word-by-word:** इत्येवं (thus) · हर्षमाणे (rejoicing (loc. dual)) · ते (they / your) · वदन्त्यौ (speaking (f. dual)) · सुभृशं (very vehement) · प्रियम् (agreeably) · रुक्मिणीसत्यभामे (Rukmiṇī and Satyabhāmā) · वै (indeed) · दृष्ठा (having seen) · प्रीतोऽभवद्यतिः (pleased + bhavad—in comp. for भवत् + yatiḥ—ascetic)
+**Word-by-word:** इति (indecl. — thus) · एवं (indecl. — so) · हर्षमाणे (pres. part. nom. du. f. of √हृष् — rejoicing) · ते (nom. du. f. of तद् — the two) · वदन्त्यौ (pres. part. nom. du. f. of √वद् — speaking) · सुभृशं (indecl. — exceedingly) · प्रियम् (acc. sg. n. of प्रिय — affectionate words) · रुक्मिणीसत्यभामे (nom. du. f. of रुक्मिणीसत्यभामा — Rukmiṇī and Satyabhāmā) · वै (indecl. — indeed) · दृष्ट्वा (printed दृष्ठा, read दृष्ट्वा; gerund of √दृश् — seeing) · प्रीतः (pp. nom. sg. m. of √प्री — pleased) · अभवत् (imperf. 3 sg. of √भू — was) · यतिः (nom. sg. m. of यति — the ascetic)
 
 **Imagery, sound & craft:** What the eye lands on is rejoicing and words — “Seeing Rukmiṇī and Satyabhāmā rejoicing thus”.
 
@@ -111,7 +111,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** Here Arjuna attained (rejoicing joy): “Amidst all who were rejoicing, Pārtha”.
 
-**Word-by-word:** सर्वेषां (of all) · हर्षमाणानां (of those rejoicing) · पार्थों (Pārtha (nom.)) · हर्षमुपागमत् (harṣam—joy + upāgamat—arrival) · प्राप्मज्ञातरूपेण (uncertain) · चागतं (ca—and + gataṃ—gone) · चार्जुनं (uncertain) · हरिः (Hari)
+**Word-by-word:** सर्वेषां (gen. pl. m. of सर्व — all) · हर्षमाणानां (pres. part. gen. pl. m. of √हृष् — who were rejoicing) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · हर्षम् (acc. sg. m. of हर्ष — joy) · उपागमत् (imperf. 3 sg. of उप + आ + √गम् — attained) · प्राप्तम् (printed प्राप्म, read प्राप्तम्; pp. acc. sg. m. of प्र + √आप् — arrived) · अज्ञातरूपेण (instr. sg. n. of अज्ञातरूप — in concealed form) · च (indecl. — and) · आगतं (pp. acc. sg. m. of आ + √गम् — who had come) · च (indecl. — and) · अर्जुनं (acc. sg. m. of अर्जुन — Arjuna) · हरिः (nom. sg. m. of हरि — Hari)
 
 **Imagery, sound & craft:** “Amidst all who were rejoicing, Pārtha”: the visible furniture of the verse is rejoicing and joy.
 
@@ -127,7 +127,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** 1.241.7 brings Vaiśampāyana forward on guest guests — “Having duly welcomed and affectionately honored”.
 
-**Word-by-word:** सत्कृत्य (having honoured) · पूज्यमानं (uncertain) · तु (but / indeed) · प्रीत्या (with affection) · चैव (and indeed) · ह्यपूजयत् (uncertain) · स (he / that) · तं (him / that) · प्रियातिथिं (fond of guests) · श्रेष्ठं (the best) · समीक्ष्य (having observed) · यतिमागतम् (yati—‘a striver’ + mā—do not / may not + gatam—gone)
+**Word-by-word:** सत्कृत्य (gerund of सत् + √कृ — having duly welcomed) · पूज्यमानं (pres. part. pass. acc. sg. m. of √पूज् (caus.) — honored) · तु (indecl. — and) · प्रीत्या (instr. sg. f. of प्रीति — with affection) · च (indecl. — and) · एव (indecl. — indeed) · हि (indecl. — for) · अपूजयत् (imperf. 3 sg. of √पूज् (caus.) — honored) · स (nom. sg. m. of तद् — he) · तं (acc. sg. m. of तद् — him) · प्रियातिथिं (acc. sg. m. of प्रियातिथि — dear guest) · श्रेष्ठं (acc. sg. m. of श्रेष्ठ — foremost) · समीक्ष्य (gerund of सम् + ईक्ष् — having looked upon) · यतिम् (acc. sg. m. of यति — ascetic) · आगतम् (pp. acc. sg. m. of आ + √गम् — who had come)
 
 **Imagery, sound & craft:** The picture hangs on guest and guests, set down in “Having duly welcomed and affectionately honored”.
 
@@ -143,7 +143,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** Speaking to Subhadrā, Then Kṛṣṇa presses sister guest — “Then Kṛṣṇa spoke thus to his”.
 
-**Word-by-word:** सोदर्यां (uncertain) · भगिनीं (sister) · कृष्णः (Kṛṣṇa) · सुभद्रामिदमब्रवीत् (Subhadrā said this) · अयं (this one) · देशातिथिर्भद्रे (deśātithir—‘land-guest’ + bha—aspirate of ब + dre—accord. to some in AV. xi) · संशितब्रतवानृषिः (uncertain)
+**Word-by-word:** सोदर्यां (acc. sg. f. of सोदर्य — his own full) · भगिनीं (acc. sg. f. of भगिनी — sister) · कृष्णः (nom. sg. m. of कृष्ण — Kṛṣṇa) · सुभद्रां (acc. sg. f. of सुभद्रा — to Subhadrā) · इदम् (acc. sg. n. of इदम् — thus) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · अयं (nom. sg. m. of इदम् — this) · देशातिथिः (nom. sg. m. of देशातिथि — wandering guest from afar) · भद्रे (voc. sg. f. of भद्रा — O auspicious one) · संशितव्रतवान् (printed संशितब्रतवान्, read संशितव्रतवान्; nom. sg. m. of संशितव्रतवत् — of strict vows) · ऋषिः (nom. sg. m. of ऋषि — sage)
 
 **Imagery, sound & craft:** Sound and surface meet in sister and guest: “Then Kṛṣṇa spoke thus to his”.
 
@@ -159,7 +159,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** The move at 1.241.9 is Then Kṛṣṇa's — “he is known even to our”; what follows in the same breath is he is known even to our elder brother, and this ascetic must be honored by you.
 
-**Word-by-word:** प्राप्रोतु (prā—forth- + pro—forth- + tu—but / indeed) · सततं (always) · पूजां (worship) · तव (your) · कन्यापुरे (the women's apartments) · वसन् (or n. dwelling) · आर्येण (by the noble one) · च (and) · परिज्ञातः (uncertain) · पूजनीयो (to be revered or worshipped) · यतिस्त्वया (yatis—‘a striver’ + tvayā—by you)
+**Word-by-word:** प्राप्नोतु (printed प्राप्रोतु, read प्राप्नोतु; imper. 3 sg. of प्र + √आप् — let him receive) · सततं (indecl. — constantly) · पूजां (acc. sg. f. of पूजा — worship) · तव (gen. sg. of त्वद् — your) · कन्यापुरे (loc. sg. n. of कन्यापुर — in your maiden quarters) · वसन् (pres. part. nom. sg. m. of √वस् — dwelling) · आर्येण (instr. sg. m. of आर्य — by our elder brother) · च (indecl. — and) · परिज्ञातः (pp. nom. sg. m. of परि + √ज्ञा — known) · पूजनीयः (nom. sg. m. of पूजनीय — must be honored) · यतिः (nom. sg. m. of यति — this ascetic) · त्वया (instr. sg. of त्वद् — by you)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — maiden and quarters in “he is known even to our”.
 
@@ -175,7 +175,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** At 1.241.10, Subhadrā moves — “O Vārṣṇeyī, lovingly sustain this ascetic” — and the turn falls on delicacies foods.
 
-**Word-by-word:** रागाद्भरस्व (rāgād—Eleusine Coracana + bhar—aspirate of ब + asva—having no property) · वाष्णेयि (uncertain) · भक्ष्यैभोज्यैर्यतिं (uncertain) · सदा (always) · एष (this one) · यद्यदृषिर्द्रयात्कार्यमेव (uncertain) · न (not) · संशयः (doubt)
+**Word-by-word:** रागात् (abl. sg. m. of राग — lovingly) · भरस्व (imper. 2 sg. of √भृ — sustain) · वाष्णेयि (voc. sg. f. of वाष्णेयी — O Vārṣṇeyī) · भक्ष्यैः (instr. pl. n. of भक्ष्य — with delicacies) · भोज्यैः (instr. pl. n. of भोज्य — with foods) · यतिं (acc. sg. m. of यति — this ascetic) · सदा (indecl. — at all times) · एष (nom. sg. m. of एतद् — this) · यद्यत् (acc. sg. n. of यद्यद् — whatever) · ऋषिः (nom. sg. m. of ऋषि — sage) · ब्रूयात् (printed द्रयात्, read ब्रूयात्; opt. 3 sg. of √ब्रू — may command) · कार्यम् (nom. sg. n. of कार्य — must be done) · एव (indecl. — surely) · न (indecl. — no) · संशयः (nom. sg. m. of संशय — doubt)
 
 **Imagery, sound & craft:** The concrete detail is delicacies and foods: “O Vārṣṇeyī, lovingly sustain this ascetic”.
 
@@ -207,7 +207,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** 1.241.12 has Then Kṛṣṇa moves maiden quarters: “used to dwell within the maiden”.
 
-**Word-by-word:** ते (they / your) · बभूवुर्दशार्ाणां (uncertain) · कन्यापुरनिवासिनः (kan—[ cf. का + yā—who / which (f.) + pura—city + ni—down- + vās—or + inaḥ—N. of a Gandharva) · तेभ्यो (uncertain) · भोज्यानि (bho—aspirate of ब + jyāni—oppression) · भक्ष्याणि (bhakṣyā—to be eaten + ṇi—down-) · यथाकालमतन्द्रिताः (ya—who / which + thā—aspirate of the preceding letter + kālam—time (acc.) + atandri—free from lassitude + tāḥ—they (f.)) · कन्यापुरगताः (kan—[ cf. का + yā—who / which (f.) + pura—city + gatāḥ—gone) · कन्याः (maiden) · प्रयच्छन्ति (pra—forth- + yacc—in comp. for यद् + hanti—the root or verb हन्) · यशस्विनि (beautiful)
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · बभूवुः (perf. 3 pl. of √भू — used to dwell) · दशार्हाणां (printed दशार्ाणां, read दशार्हाणां; gen. pl. m. of दशार्ह — of the Daśārhas) · कन्यापुरनिवासिनः (nom. pl. m. of कन्यापुरनिवासिन् — dwelling within the maiden quarters) · तेभ्यः (dat. pl. m. of तद् — to them) · भोज्यानि (acc. pl. n. of भोज्य — foods) · भक्ष्याणि (acc. pl. n. of भक्ष्य — delicacies) · यथाकालम् (indecl. — at the proper hours) · अतन्द्रिताः (nom. pl. f. of अतन्द्रित — ever diligent) · कन्यापुरगताः (nom. pl. f. of कन्यापुरगता — residing there) · कन्याः (nom. pl. f. of कन्या — the maidens) · प्रयच्छन्ति (pres. 3 pl. of प्र + √यच्छ् — offered) · यशस्विनि (voc. sg. f. of यशस्विनी — O illustrious one)
 
 **Imagery, sound & craft:** “used to dwell within the maiden”: the visible furniture of the verse is maiden and quarters.
 
@@ -223,7 +223,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** Kṛṣṇa hears sages conduct from Vaiśampāyana at 1.241.13: “‘I shall do just as you”, adding ‘I shall do just as you have told me, and I shall gladden this foremost of twice-born sage.
 
-**Word-by-word:** सा (she / that) · तथेत्यब्रवीत्कृष्णं (uncertain) · करिष्यामि (I shall do) · यथाऽऽत्थ (uncertain) · माम् (me) · तोषयिष्यामि (uncertain) · वृत्तेन (turned) · कर्मणा (by the deed) · च (and) · द्विजर्षभम् (uncertain)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · तथा (indecl. — so) · इति (indecl. — be it) · अब्रवीत् (imperf. 3 sg. of √ब्रू — replied) · कृष्णं (acc. sg. m. of कृष्ण — to Kṛṣṇa) · करिष्यामि (fut. 1 sg. of √कृ — I shall do) · यथा (indecl. — just as) · आत्थ (perf. 2 sg. of √अह् — you have told) · माम् (acc. sg. of अस्मद् — me) · तोषयिष्यामि (fut. 1 sg. of √तुष् (caus.) — I shall gladden) · वृत्तेन (instr. sg. n. of वृत्त — by my conduct) · कर्मणा (instr. sg. n. of कर्मन् — and service) · च (indecl. — and) · द्विजर्षभम् (acc. sg. m. of द्विजर्षभ — this foremost of twice-born sages)
 
 **Imagery, sound & craft:** The picture hangs on sages and conduct, set down in “‘I shall do just as you”.
 
@@ -239,7 +239,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** What moves at 1.241.14 is Arjuna with delicacies foods in hand: “Thus in that guise Dhanañjaya dwelt”.
 
-**Word-by-word:** एवमेतेन (eva—even / just + me—my / to me + te—they / your + na—not) · रूपेण (by form) · कंचित्कालं (for some time) · धनञ्जयः (Dhanañjaya (Arjuna)) · उवास (dwelt) · भक्ष्यैरभोज्यैश्च (uncertain) · भद्रया (with Subhadrā) · परमार्चितः (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · एतेन (instr. sg. n. of एतद् — in that) · रूपेण (instr. sg. n. of रूप — guise) · कंचित् (indecl. — some) · कालं (acc. sg. m. of काल — time) · धनञ्जयः (nom. sg. m. of धनञ्जय — Dhanañjaya) · उवास (perf. 3 sg. of √वस् — dwelt) · भक्ष्यैः (instr. pl. n. of भक्ष्य — with delicacies) · भोज्यैः (printed अभोज्यैः, read भोज्यैः; instr. pl. n. of भोज्य — and foods) · च (indecl. — and) · भद्रया (instr. sg. f. of भद्रा — by Bhadrā) · परमार्चितः (pp. nom. sg. m. of परम् + √अर्च् (caus.) — supremely honored)
 
 **Imagery, sound & craft:** Sound and surface meet in delicacies and foods: “Thus in that guise Dhanañjaya dwelt”.
 
@@ -255,7 +255,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** “And as he continually beheld Vāsudeva’s” — so 1.241.15 sets Kṛṣṇa and sister love in motion.
 
-**Word-by-word:** सखीभिः (with friends (f.)) · सहिता (accompanied) · भद्रे (O gracious one) · भवास्य (having in comp. before द् for भवत्) · वशवर्तिनी (subject to his will) · पुरा (formerly) · हि (for / indeed) · यतयो (ya—who / which + tayo—g. वृषा दि) · भद्रे (O gracious one) · ये (who (pl.)) · भैक्षार्थमनुव्रताः (uncertain)
+**Word-by-word:** सखीभिः (instr. pl. f. of सखी — companions) · सहिता (nom. sg. f. of सहिता — together with) · भद्रे (voc. sg. f. of भद्रा — O gracious one) · भव (imper. 2 sg. of √भू — be) · अस्य (gen. sg. m. of इदम् — his) · वशवर्तिनी (nom. sg. f. of वशवर्तिनी — subject to his will) · पुरा (indecl. — of old) · हि (indecl. — for) · यतयः (nom. pl. m. of यति — ascetics) · भद्रे (voc. sg. f. of भद्रा — O auspicious lady) · ये (nom. pl. m. of यद् — who) · भैक्षार्थम् (acc. sg. m. of भैक्षार्थ — to mendicancy) · अनुव्रताः (nom. pl. m. of अनुव्रत — devoted)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — sister and love in “And as he continually beheld Vāsudeva’s”.
 
@@ -271,7 +271,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** Here Arjuna moves (maiden sway): “Trying as it were to conceal”.
 
-**Word-by-word:** गूहयन्निव (uncertain) · चाकारमालोक्य (ca—and + kāram—binding + ālokya—p. having seen or looked at) · वरवर्णिनीम् (the fair-complexioned) · दीर्घमुष्णं (dīrgham—long + uṣṇaṃ—hotly) · विनिश्वस्य (vi—apart- + ni—down- + śva—in comp. for 1. श्वन् + sya—pron. base of 3rd person) · पार्थः (Pārtha (Arjuna)) · कामवशं (subjection to love) · गतः (gone)
+**Word-by-word:** गूहयन् (pres. part. caus. nom. sg. m. of √गुह् — trying to conceal) · इव (indecl. — as it were) · च (indecl. — and) · आकारम् (acc. sg. m. of आकार — outward bearing) · आलोक्य (gerund of आ + √लोक् — gazing upon) · वरवर्णिनीम् (acc. sg. f. of वरवर्णिनी — fair-complexioned maiden) · दीर्घम् (indecl. — long) · उष्णम् (indecl. — warm) · विनिश्वस्य (gerund of वि + नि + √श्वस् — having sighed) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · कामवशं (acc. sg. m. of कामवश — under the sway of love) · गतः (pp. nom. sg. m. of √गम् — fell)
 
 **Imagery, sound & craft:** The concrete detail is maiden and sway: “Trying as it were to conceal”.
 
@@ -287,7 +287,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** 1.241.17 brings Draupadī forward on earth beauty — “He deemed neither Kṛṣṇā Draupadī—Indrasenā herself”.
 
-**Word-by-word:** स (he / that) · कृष्णां (Kṛṣṇā) · द्रौपदीं (Draupadī) · मेने (N. of Vṛṣan-aśva) · न (not) · रूपे (form) · भद्रया (with Subhadrā) · समाम् (sa—he / that + mām—me) · प्राप्तां (uncertain) · भूमाविन्द्रसेनां (bhu—aspirate of ब + mā—do not / may not + vin—in comp. for 3. विष् + dra—accord. to some in AV. xi + senāṃ—N. of Indra 's wife) · साक्षाद्धा (sākṣād—in comp. for सा क्षात् + dhā—in 2. तिरो-धा॑) · वरुणात्मजाम् (‘ V° 's daughter’)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · कृष्णां (acc. sg. f. of कृष्णा — Kṛṣṇā) · द्रौपदीं (acc. sg. f. of द्रौपदी — Draupadī) · मेने (perf. 3 sg. middle of √मन् — deemed) · न (indecl. — not) · रूपे (loc. sg. n. of रूप — in beauty) · भद्रया (instr. sg. f. of भद्रा — to Bhadrā) · समाम् (acc. sg. f. of सम — equal) · प्राप्तां (pp. acc. sg. f. of प्र + √आप् — descended) · भूमौ (loc. sg. f. of भूमि — to earth) · इन्द्रसेनां (acc. sg. f. of इन्द्रसेना — Indrasenā) · साक्षात् (indecl. — herself) · ह (indecl. — indeed) · वरुणात्मजाम् (acc. sg. f. of वरुणात्मजा — Varuṇa’s daughter)
 
 **Imagery, sound & craft:** What the eye lands on is earth and beauty — “He deemed neither Kṛṣṇā Draupadī—Indrasenā herself”.
 
@@ -303,7 +303,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** Arjuna moves world (1.241.18): “‘Even if all the celestial nymphs”.
 
-**Word-by-word:** अतीतकाले (the past time or tense) · संप्राप्ते (well reached or attained) · सर्वास्तापि (sarvās—all (f.) + tāpi—heating) · सुरस्त्रियः (sura—the image of a god + striyaḥ—women) · न (not) · समा (together-) · भद्रया (with Subhadrā) · लोके (in the world) · इत्येवं (thus) · मन्यतेऽर्जुनः (thinks + Arjuna)
+**Word-by-word:** अतीतकाले (loc. sg. m. of अतीतकाल — of ages past) · संप्राप्ते (pp. loc. sg. m. of सम् + प्र + √आप् — were gathered together) · सर्वाः (nom. pl. f. of सर्व — all) · ताः (nom. pl. f. of तद् — those) · अपि (indecl. — even) · सुरस्त्रियः (nom. pl. f. of सुरस्त्री — celestial nymphs) · न (indecl. — none) · समा (nom. sg. f. of सम — equal) · भद्रया (instr. sg. f. of भद्रा — to Bhadrā) · लोके (loc. sg. m. of लोक — in the world) · इति (indecl. — thus) · एवं (indecl. — so) · मन्यते (pres. 3 sg. middle of √मन् — reflected) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna)
 
 **Imagery, sound & craft:** “‘Even if all the celestial nymphs”: the visible furniture of the verse is world.
 
@@ -319,7 +319,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** The move at 1.241.19 is Arjuna's — “Though the appointed term of his”.
 
-**Word-by-word:** अतीतसमये (atīta—gone by + sa—he / that + maye—N. of various teachers and authors) · काले (at the time) · सोदर्याणां (of the brothers) · धनञ्चयः (Dhanañjaya (Arjuna)) · न (not) · सस्मार (sa—he / that + smāra—remembrance) · सुभद्रायां (of Subhadrā) · कामाङ्कुशनिवारितः (kāmāṅ—‘wish + kuśa—grass + ni—down- + vār—stagnant water + itaḥ—ifc. gone)
+**Word-by-word:** अतीतसमये (loc. sg. m. of अतीतसमय — the appointed term had passed) · काले (loc. sg. m. of काल — time) · सोदर्याणां (gen. pl. m. of सोदर्य — of his brothers) · धनञ्जयः (nom. sg. m. of धनञ्जय — Dhanañjaya) · न (indecl. — not) · सस्मार (perf. 3 sg. of √स्मृ — did remember) · सुभद्रायां (loc. sg. f. of सुभद्रा — held fast in Subhadrā) · कामाङ्कुशनिवारितः (nom. sg. m. of कामाङ्कुशनिवारित — held fast by the goad of love)
 
 **Imagery, sound & craft:** The picture hangs on brothers and love, set down in “Though the appointed term of his”.
 
@@ -335,7 +335,7 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **What happens:** At 1.241.20, Arjuna rejoiced — “Watching Bhadrā delighting in playful sports” — and the turn falls on sports.
 
-**Word-by-word:** क्रीडारतिपरां (krīḍā—sport + rati—rest + parāṃ—a foreign country) · भद्रां (Bhadrā (Subhadrā)) · सखीगणसमावृताम् (sakhi—the husband of the wife's sister + gaṇa—a flock + sa—he / that + mā—do not / may not + vṛt—a troop of followers or soldiers + ām—toward-) · प्रीयते (is pleased) · स्मार्जुनः (uncertain) · पर्यन्स्वाहामिव (uncertain) · विभावसुः (abounding in light)
+**Word-by-word:** क्रीडारतिपरां (acc. sg. f. of क्रीडारतिपरा — delighting in playful sports) · भद्रां (acc. sg. f. of भद्रा — Bhadrā) · सखीगणसमावृताम् (acc. sg. f. of सखीगणसमावृता — amidst her circle of companions) · प्रीयते (pres. 3 sg. of √प्री — rejoiced) · स्म (indecl. — past marker) · अर्जुनः (nom. sg. m. of अर्जुन — Arjuna) · पश्यन् (printed पर्यन्, read पश्यन्; pres. part. nom. sg. m. of √दृश् — watching) · स्वाहाम् (acc. sg. f. of स्वाहा — Svāhā) · इव (indecl. — like) · विभावसुः (nom. sg. m. of विभावसु — Fire)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like Fire gazing upon Svāhā” — sports does the picturing.
 

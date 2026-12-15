@@ -26,7 +26,7 @@ The adhyāya opens on a morning split in two: Bhīma already gone toward the Rā
 
 **What happens:** The narrator snaps the link to Bhīma's vow: the moment it was spoken, his brothers came home from their begging rounds with the alms gathered.
 
-**Word-by-word:** करिष्य इति भीमेन प्रतिज्ञातेऽथ भारत ("'I shall do it' — when thus pledged by Bhīma, O Bhārata") · आजग्मुस्ते ततः सर्वे भैक्षमादाय पाण्डवाः ("then all those Pāṇḍavas arrived, bringing the alms (bhaikṣa)").
+**Word-by-word:** करिष्ये (printed करिष्य इति, read करिष्ये; future 1 sg. of √कृ — I shall do it) · इति (indecl. — thus) · भीमेन (instr. sg. m. — by Bhīma) · प्रतिज्ञाते (loc. sg. m. — when pledged) · अथ (indecl. — then) · भारत (voc. sg. m. — O Bhārata) · आजग्मुः (perfect 3 pl. of आ + √गम् — came) · ते (nom. pl. m. — they) · ततः (indecl. — then) · सर्वे (nom. pl. m. — all) · भैक्षम् (acc. sg. n. of भैक्ष — alms) · आदाय (gerund of आ + √दा — having taken) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas)
 
 > भीमसेनं ततो दृष्ट्रा आपूर्णवदनं तथा। बुबोध धर्मराजस्तु हषितं भीममच्युतम् ॥ २ ॥
 
@@ -34,7 +34,7 @@ The adhyāya opens on a morning split in two: Bhīma already gone toward the Rā
 
 **What happens:** Yudhiṣṭhira's eye catches what a face full to the brim means: a brother visibly thrilled.
 
-**Word-by-word:** भीमसेनं ततो दृष्ट्रा आपूर्णवदनं तथा ("then, seeing Bhīmasena of the brimming face") · बुबोध धर्मराजस्तु हषितं भीममच्युतम् ("Dharmarāja perceived Bhīma the infallible (acyuta) as thrilled (harṣita)").
+**Word-by-word:** भीमसेनं (acc. sg. m. — Bhīmasena) · ततः (indecl. — then) · दृष्ट्वा (gerund of √दृश् — having seen) · आपूर्णवदनं (acc. sg. m. — his face brimful) · तथा (indecl. — so) · बुबोध (perfect 3 sg. of √बुध् — understood) · धर्मराजः (printed धर्मराजस्तु, read धर्मराजः; nom. sg. m. — the king of dharma, Yudhiṣṭhira) · तु (indecl. — but) · हर्षितम् (printed हषितं, read हर्षितम्; acc. sg. m. — thrilled) · भीमम् (acc. sg. m. — Bhīma) · अच्युतम् (acc. sg. m. — the unwearied)
 
 > तोषस्य कारणं यत्तु मनसाऽचिन्तयद्गुरुः। स समीक्ष्य तदा राजन्योद्धुकामं युधिष्ठिरः ॥ ३ ॥
 
@@ -42,7 +42,7 @@ The adhyāya opens on a morning split in two: Bhīma already gone toward the Rā
 
 **What happens:** The eldest reasons from symptom to cause and lands on the diagnosis: battle-hunger.
 
-**Word-by-word:** तोषस्य कारणं यत्तु मनसाऽचिन्तयद्गुरुः ("what the cause of the delight might be, the elder pondered in his mind") · स समीक्ष्य तदा राजन्योद्धुकामं युधिष्ठिरः ("examining that then, Yudhiṣṭhira perceived him desirous of battle").
+**Word-by-word:** तोषस्य (gen. sg. m. of तोष — of joy) · कारणं (acc. sg. n. of कारण — the cause) · यत् (nom. sg. n. — what) · तु (indecl. — but) · मनसा (instr. sg. n. of मनस् — in mind) · अचिन्तयत् (imperfect 3 sg. caus. of √चिन्त् — pondered) · गुरुः (nom. sg. m. — the eldest) · सः (nom. sg. m. — he) · समीक्ष्य (gerund of सम् + आ + √ईक्ष् — having considered) · तदा (indecl. — then) · राजन् (voc. sg. m. — O king) · योद्धुकामम् (acc. sg. m. — battle-hungry) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira)
 
 **Imagery, sound & craft:** The face as a full vessel (āpūrṇa-vadana) — joy rendered as quantity, readable at a glance; the scene teaches its own method: everything that follows will be read from bearings and faces.
 
@@ -60,7 +60,7 @@ Yudhiṣṭhira does not ask his brother; he asks his mother, apart (1.176.4), a
 
 **What happens:** He needs no confession; the bearing tells him enough, and he goes straight to the one person who can explain it.
 
-**Word-by-word:** आकारेणैव तं ज्ञात्वा पाण्डुपुत्रो युधिष्ठिरः ("knowing him by his very bearing, Pāṇḍu's son Yudhiṣṭhira") · रहः समुपविझ्यैकः ("sitting down alone in private (rahas)") · ततः पप्रच्छ मातरम् ("then questioned his mother").
+**Word-by-word:** आकारेण (instr. sg. m. of आकार — by bearing) · एव (indecl. — alone) · तं (acc. sg. m. — him) · ज्ञात्वा (gerund of √ज्ञा — having known) · पाण्डुपुत्रः (nom. sg. m. — Pāṇḍu's son) · युधिष्ठिरः (nom. sg. m. — Yudhiṣṭhira) · रहः (indecl. — apart) · समुपविश्य (printed समुपविझ्यैकः, read समुपविश्य; gerund of सम् + उप + √विश् — having sat down) · एकः (nom. sg. m. — alone) · ततः (indecl. — then) · पप्रच्छ (perfect 3 sg. of प्र + √पृच्छ् — asked) · मातरम् (acc. sg. f. of मातृ — mother)
 
 > करिष्य इति भीमेन प्रतिज्ञातेऽथ भारत। आजग्मुस्ते ततः सर्वे भैक्षमादाय पाण्डवाः ॥ ५ ॥
 
@@ -68,7 +68,7 @@ Yudhiṣṭhira does not ask his brother; he asks his mother, apart (1.176.4), a
 
 **What happens:** The question that will govern the whole arc: was this sanctioned by consent, or self-launched?
 
-**Word-by-word:** (store cell repeats 1.176.1's text with renumbered ॥ ५ ॥ — KM page-boundary slice artifact; gloss mirrored from v1) · करिष्य इति भीमेन प्रतिज्ञातेऽथ भारत ("'I shall do it' — pledged by Bhīma, O Bhārata") · आजग्मुस्ते ततः सर्वे भैक्षमादाय पाण्डवाः ("all the Pāṇḍavas arrived bringing alms").
+**Word-by-word:** (English-only verse; the store Sanskrit cell duplicates verse 1 of this file — no per-word Devanāgarī gloss possible, and none is invented.)
 
 > ममैव वचनादेष करिष्यति परन्तपः। ब्राह्मणार्थे महत्कृत्यं मोक्षाय नगरस्य च ॥ ६ ॥
 
@@ -76,7 +76,7 @@ Yudhiṣṭhira does not ask his brother; he asks his mother, apart (1.176.4), a
 
 **What happens:** Kuntī answers the either/or by refusing it: the deed is at her bidding, and it is a great deed — for the brāhmaṇa and for the city.
 
-**Word-by-word:** ममैव वचनादेष करिष्यति परन्तपः ("at my very word he will do it, O scorcher of foes (parantapa)") · ब्राह्मणार्थे महत्कृत्यं मोक्षाय नगरस्य च ("a great deed for the brāhmaṇa's sake and for the city's deliverance (mokṣa)").
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · एव (indecl. — very) · वचनात् (abl. sg. n. of वचन — by the bidding) · एषः (nom. sg. m. — this one) · करिष्यति (future 3 sg. of √कृ — will do) · परन्तपः (nom. sg. m. — scorcher of foes) · ब्राह्मणार्थे (loc. sg. m. — for the Brāhmaṇa's sake) · महत् (nom. sg. n. — great) · कृत्यं (nom. sg. n. of कृत्य — deed) · मोक्षाय (dat. sg. m. of मोक्ष — for deliverance) · नगरस्य (gen. sg. n. of नगर — of the city) · च (indecl. — and)
 
 > बकाय कल्पितं पुत्र महान्तं बलिमुत्तमम्। भीमो भुनक्तु सुस्पष्टमप्येकाहं तपःसुतः ॥ ७ ॥
 
@@ -84,7 +84,7 @@ Yudhiṣṭhira does not ask his brother; he asks his mother, apart (1.176.4), a
 
 **What happens:** The sanction takes its precise shape: Bhīma shall eat the monster's own tribute, openly, for one day.
 
-**Word-by-word:** बकाय कल्पितं पुत्र महान्तं बलिमुत्तमम् ("the tribute (bali) prepared for Baka, O son, grand and choicest") · भीमो भुनक्तु सुस्पष्टमप्येकाहं तपःसुतः ("let Bhīma, son of austerity (tapaḥsuta), eat it very openly for a single day").
+**Word-by-word:** बकाय (dat. sg. m. — for Baka) · कल्पितं (acc. sg. m. — prepared) · पुत्र (voc. sg. m. — O son) · महान्तं (acc. sg. m. — grand) · बलिम् (acc. sg. m. of बलि — tribute) · उत्तमम् (acc. sg. m. — choicest) · भीमः (printed भीमो, read भीमः; nom. sg. m. — Bhīma) · भुनक्तु (imperative 3 sg. of √भुज् — let him enjoy) · सुस्पष्टम् (acc. sg. m. — openly) · अपि (indecl. — even) · एकाहम् (acc. sg. n. — for a single day) · तपःसुतः (nom. sg. m. — son of austerity)
 
 **Imagery, sound & craft:** A question (consent or own accord) answered before it is fully posed — Kuntī's ममैव ("at my very") lands as the emphatic first word of her speech.
 
@@ -102,7 +102,7 @@ Yudhiṣṭhira's protest opens with a taxonomy of rashness and a rule of the ri
 
 **What happens:** The objection names the deed three ways — harsh, reckless, impossible — and rules it out by maxim.
 
-**Word-by-word:** किमिदं साहसं तीक्ष्णं भवत्या दुष्करं कृतम् ("what sharp, hard-to-do venture (sahas) is this undertaken by you") · परित्यागं हि पुत्रस्य न प्रशंसन्ति साधवः ("the righteous (sādhavaḥ) never praise a son's abandonment (parityāga)").
+**Word-by-word:** किम् (indecl. — what) · इदं (nom. sg. n. — this) · साहसं (nom. sg. n. of साहस — rash deed) · तीक्ष्णं (nom. sg. n. — harsh) · भवत्या (instr. sg. f. of भवती — by you) · दुष्करं (nom. sg. n. — hard to do) · कृतम् (nom. sg. n. — done) · परित्यागम् (acc. sg. m. of परित्याग — abandoning) · हि (indecl. — indeed) · पुत्रस्य (gen. sg. m. of पुत्र — of a son) · न (indecl. — not) · प्रशंसन्ति (pres. 3 pl. of प्र + √शंस् — do approve) · साधवः (nom. pl. m. — the good)
 
 > कथं परसुतस्यारथे स्वसुतं त्यक्तुमिच्छसि। लोकवेदविरुद्द्धं हि पुत्रत्यागात्कृतं त्वया ॥ ९ ॥
 
@@ -110,7 +110,7 @@ Yudhiṣṭhira's protest opens with a taxonomy of rashness and a rule of the ri
 
 **What happens:** The protest turns to kin-arithmetic: her own son traded for another's, against world and Veda.
 
-**Word-by-word:** कथं परसुतस्यारथे स्वसुतं त्यक्तुमिच्छसि ("how do you wish to forsake your own son for another's son's sake") · लोकवेदविरुद्द्धं हि पुत्रत्यागात्कृतं त्वया ("the son-abandonment done by you is contrary to world-custom (loka) and the Veda").
+**Word-by-word:** कथं (indecl. — how) · परसुतस्यार्थे (printed परसुतस्यारथे, read परसुतस्यार्थे; loc. sg. m. — for another's son's sake) · स्वसुतं (acc. sg. m. — your own son) · त्यक्तुम् (infinitive of √त्यज् — to abandon) · इच्छसि (pres. 2 sg. of √इष् — do you wish) · लोकवेदविरुद्धम् (printed लोकवेदविरुद्द्धं, read लोकवेदविरुद्धम्; nom. sg. n. — contrary to world and Veda) · हि (indecl. — indeed) · पुत्रत्यागात् (abl. sg. m. — from abandoning a son) · कृतम् (nom. sg. n. — done) · त्वया (instr. sg. of त्वद् — by you)
 
 > यस्य बाहू समाश्रित्य सुखं सर्वे शयामहे। राज्यं चापहतं क्षु्ैराजिहीर्षामहे पुनः ॥ १० ॥
 
@@ -118,7 +118,7 @@ Yudhiṣṭhira's protest opens with a taxonomy of rashness and a rule of the ri
 
 **What happens:** First reliance: Bhīma's arms are the family's bedding — and the route by which the stolen kingdom is hoped for again.
 
-**Word-by-word:** यस्य बाहू समाश्रित्य सुखं सर्वे शयामहे ("relying on whose two arms we all sleep in comfort") · राज्यं चापहतं क्षु्ैराजिहीर्षामहे पुनः ("and the kingdom torn away by the base (kṣudra) — we desire it again").
+**Word-by-word:** यस्य (gen. sg. m. — on whose) · बाहू (acc. du. m. of बाहु — arms) · समाश्रित्य (gerund of सम् + आ + √श्रि — relying) · सुखम् (acc. sg. n. of सुख — ease) · सर्वे (nom. pl. m. — we all) · शयामहे (pres. 1 pl. of √शि — sleep) · राज्यम् (acc. sg. n. of राज्य — the kingdom) · च (indecl. — and) · अपहृतम् (printed चापहतं, read अपहृतम्; acc. sg. n. — stolen) · क्षुद्रैः (printed क्षु्ैराजिहीर्षामहे, read क्षुद्रैः; instr. pl. m. — by base men) · आजिहीर्षामहे (future 1 pl. desiderative of आ + √हृ — we shall seek to regain)
 
 > यस्य दुर्योधनो वीर्यं चिन्तयन्नमितौजसः। न शेते रजनीः सर्वा दुःखाच्छकुनिना सह ॥ ११ ॥
 
@@ -126,7 +126,7 @@ Yudhiṣṭhira's protest opens with a taxonomy of rashness and a rule of the ri
 
 **What happens:** Second reliance, inverted: Bhīma is the enemy's insomnia — Duryodhana cannot sleep for brooding on his prowess.
 
-**Word-by-word:** यस्य दुर्योधनो वीर्यं चिन्तयन्नमितौजसः ("brooding on whose prowess, Duryodhana of unmeasured energy (amitaujas)") · न शेते रजनीः सर्वा दुःखाच्छकुनिना सह ("through all nights he lies not sleeping, in anguish, together with Śakuni").
+**Word-by-word:** यस्य (gen. sg. m. — whose) · दुर्योधनः (nom. sg. m. — Duryodhana) · वीर्यम् (acc. sg. n. of वीर्य — prowess) · चिन्तयन् (nom. sg. m. pres. part. caus. of √चिन्त् — brooding on) · अमितौजसः (gen. sg. m. — of the boundlessly mighty) · न (indecl. — not) · शेते (pres. 3 sg. of √शि — sleeps) · रजनीः (acc. pl. f. of रजनी — nights) · सर्वाः (acc. pl. f. — all) · दुःखात् (abl. sg. n. of दुःख — from sorrow) · शकुनिना (instr. sg. m. — with Śakuni) · सह (indecl. — together)
 
 **Imagery, sound & craft:** The यस्य ("whose") litany begins — two reliances turned, first inward (our bedding), then outward (their sleeplessness).
 
@@ -144,7 +144,7 @@ The litany moves backward through their shared perils — the lac-house, Purocan
 
 **What happens:** Third reliance: their deliverance from the House of Lac and the slaying of Purocana are already his work.
 
-**Word-by-word:** यस्य वीरस्य वीर्येण मुक्ता जतुगृहाद्धयम् ("by whose hero's valor we were freed from the house of lac (jatugṛha)") · अन्येभ्यश्चैव पापेभ्यो निहतश्च पुरोचनः ("and from the other wicked ones, and Purocana was slain").
+**Word-by-word:** यस्य (gen. sg. m. — whose) · वीरस्य (gen. sg. m. of वीर — of the hero) · वीर्येण (instr. sg. n. of वीर्य — by might) · मुक्ताः (nom. pl. m. — freed) · जतुगृहात् (abl. sg. n. — from the lac house) · भयात् (printed जतुगृहाद्धयम्, read भयात्; abl. sg. n. of भय — from fear) · अन्येभ्यः (abl. pl. m. — from other) · च (indecl. — and) · एव (indecl. — indeed) · पापेभ्यः (abl. pl. n. — evils) · निहतः (nom. sg. m. — slain) · च (indecl. — and) · पुरोचनः (nom. sg. m. — Purocana)
 
 > यस्य वीर्यं समाश्रित्य वसुपूर्णां वसुन्धराम्। इमां मन्यामहे प्राप्तां निहत्य धृतराष्ट्रजान् ॥ १३ ॥
 
@@ -152,7 +152,7 @@ The litany moves backward through their shared perils — the lac-house, Purocan
 
 **What happens:** Fourth reliance: through his might the brothers already treat the earth as regained — once Dhṛtarāṣṭra's sons are slain.
 
-**Word-by-word:** यस्य वीर्यं समाश्रित्य वसुपूर्णां वसुन्धराम् ("relying on whose prowess, the earth (vasundharā) filled with wealth") · इमां मन्यामहे प्राप्तां निहत्य धृतराष्ट्रजान् ("this we count as already attained, once Dhṛtarāṣṭra's sons are slain").
+**Word-by-word:** यस्य (gen. sg. m. — whose) · वीर्यम् (acc. sg. n. of वीर्य — might) · समाश्रित्य (gerund of सम् + आ + √श्रि — relying on) · वसुपूर्णाम् (acc. sg. f. — rich-full) · वसुन्धराम् (acc. sg. f. of वसुन्धरा — the earth) · इमाम् (acc. sg. f. — this) · मन्यामहे (pres. 1 pl. of √मन् — we deem) · प्राप्ताम् (acc. sg. f. — regained) · निहत्य (gerund of नि + √हन् — having slain) · धृतराष्ट्रजान् (acc. pl. m. — Dhṛtarāṣṭra's sons)
 
 > तस्य व्यवसितस्त्यागो बुद्धिमास्थाय कां त्वया। कचिन्नु दुःखर्बुद्धिस्ते विलुप्ता गतचेतसः ॥ १४ ॥
 
@@ -160,7 +160,7 @@ The litany moves backward through their shared perils — the lac-house, Purocan
 
 **What happens:** The inventory stops; the prosecution turns from policy to competence — what judgment supports this, and is her mind still whole?
 
-**Word-by-word:** तस्य व्यवसितस्त्यागो बुद्धिमास्थाय कां त्वया ("his abandonment is resolved upon — by relying on what judgment, on your part?") · कचिन्नु दुःखर्बुद्धिस्ते विलुप्ता गतचेतसः ("is your mind perhaps sorrow-clouded, vanished, gone from sense (cetas)").
+**Word-by-word:** तस्य (gen. sg. m. — of him) · व्यवसितः (nom. sg. m. — resolved) · त्यागः (nom. sg. m. of त्याग — abandoning) · बुद्धिम् (acc. sg. f. of बुद्धि — judgment) · आस्थाय (gerund of आ + √स्था — resting on) · काम् (acc. sg. f. — what) · त्वया (instr. sg. of त्वद् — by you) · कच्चित् (indecl. — is it) · नु (indecl. — surely) · दुःखार्तबुद्धिः (printed दुःखर्बुद्धिस्ते, read दुःखार्तबुद्धिः; nom. sg. f. — distress-sickened in mind) · ते (gen. sg. of त्वद् — your) · विलुप्ता (nom. sg. f. — lost) · गतचेतसः (gen. sg. m. — of one whose senses are gone)
 
 **Imagery, sound & craft:** The यस्य anaphora is held through four verses and then snapped by a direct question — rhetoric turning from inventory to interrogation.
 
@@ -178,7 +178,7 @@ Kuntī's defense refuses both charges at once — no distress owed, no weakness 
 
 **What happens:** She rejects both premises: no distress is owed to Vṛkodara, and no weak-mindedness produced the resolve.
 
-**Word-by-word:** युधिष्ठिर न संतापस्त्वया कार्यो वृकोदरे ("Yudhiṣṭhira, no distress (santāpa) need be made by you over Vṛkodara") · न चायं बुद्धिदौर्बल्याद्यवसायः कृतो मया ("nor is this resolve (vyavasāya) of mine made from weakness of intellect (buddhi-daurbalya)").
+**Word-by-word:** युधिष्ठिर (voc. sg. m. — O Yudhiṣṭhira) · न (indecl. — not) · सन्तापः (nom. sg. m. of सन्ताप — grief) · त्वया (instr. sg. of त्वद् — by you) · कार्यः (nom. sg. m. — to be made) · वृकोदरे (loc. sg. m. — for Vṛkodara) · न (indecl. — not) · च (indecl. — and) · अयम् (nom. sg. m. — this) · बुद्धिदौर्बल्यात् (abl. sg. n. — from weakness of judgment) · व्यवसायः (nom. sg. m. of व्यवसाय — resolve) · कृतः (nom. sg. m. — made) · मया (instr. sg. of अस्मद् — by me)
 
 > न च शोकेन बुद्दधिः सा विलुप्ता गतचेतसः। इह विप्रस्य भवने वयं पुत्र सुखोषिताः। अज्ञाता धार्तराष्ट्राणां सत्कृता वीतमन्यवः ॥ १६ ॥
 
@@ -186,7 +186,7 @@ Kuntī's defense refuses both charges at once — no distress owed, no weakness 
 
 **What happens:** Grief has not clouded her mind; the household's happiness — honored, anonymous, unangered — is the fact she is weighing.
 
-**Word-by-word:** न च शोकेन बुद्दधिः सा विलुप्ता गतचेतसः ("nor has that mind been lost by grief, gone from sense") · इह विप्रस्य भवने वयं पुत्र सुखोषिताः ("here in the brāhmaṇa's house we have dwelt happily, O son") · अज्ञाता धार्तराष्ट्राणां सत्कृता वीतमन्यवः ("unknown to Dhṛtarāṣṭra's sons, honored, with anger departed (vīta-manyavaḥ)").
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · शोकेन (instr. sg. m. of शोक — by grief) · बुद्धिः (printed बुद्द्धिः, read बुद्धिः; nom. sg. f. of बुद्धि — judgment) · सा (nom. sg. f. — that) · विलुप्ता (nom. sg. f. — lost) · गतचेतसः (gen. sg. m. — of one gone in senses) · इह (indecl. — here) · विप्रस्य (gen. sg. m. — of the Brāhmaṇa) · भवने (loc. sg. n. of भवन — in the house) · वयं (nom. pl. of अस्मद् — we) · पुत्र (voc. sg. m. — O son) · सुखोषिताः (nom. pl. m. — happily dwelt) · अज्ञाताः (nom. pl. m. — unknown) · धार्तराष्ट्राणां (gen. pl. m. — to the Dhārtarāṣṭras) · सत्कृताः (nom. pl. m. — honoured) · वीतमन्यवः (nom. pl. m. — freed from anger)
 
 > तस्य प्रतिक्रिया पार्थ मयेयं प्रसमीक्षिता। एतावानेव पुरुषः कृतं यस्मिन्न नझ्यति ॥ १७ ॥
 
@@ -194,7 +194,7 @@ Kuntī's defense refuses both charges at once — no distress owed, no weakness 
 
 **What happens:** The defense turns from feeling to ethics: requital has been weighed, and the measure of a person is that a kindness done to him is never lost.
 
-**Word-by-word:** तस्य प्रतिक्रिया पार्थ मयेयं प्रसमीक्षिता ("this requital (pratikriyā) of him has been well-considered by me, O Pārtha") · एतावानेव पुरुषः कृतं यस्मिन्न नझ्यति ("a person is just so much: one in whom a good deed (kṛta) is not lost").
+**Word-by-word:** तस्य (gen. sg. m. — of him) · प्रतिक्रिया (nom. sg. f. — requital) · पार्थ (voc. sg. m. — O Pārtha) · मया (instr. sg. of अस्मद् — by me) · इयम् (nom. sg. f. — this) · प्रसमीक्षिता (nom. sg. f. — weighed) · एतावान् (nom. sg. m. — just so much) · एव (indecl. — alone) · पुरुषः (nom. sg. m. of पुरुष — a person) · कृतम् (nom. sg. n. — a kindness done) · यस्मिन् (loc. sg. m. — in whom) · न (indecl. — not) · नश्यति (printed नझ्यति, read नश्यति; pres. 3 sg. of √नश् — is lost)
 
 > यावच्च कुर्यादन्योऽस्य कुर्याद्धहुगुणं ततः। ब्राह्मणार्थे महान्धर्मों जानामीत्थं वृकोदरे ॥ १८ ॥
 
@@ -202,7 +202,7 @@ Kuntī's defense refuses both charges at once — no distress owed, no weakness 
 
 **What happens:** The maxim gains its multiplier — repay many times over — and its field: great dharma lives in the brāhmaṇa's cause.
 
-**Word-by-word:** यावच्च कुर्यादन्योऽस्य कुर्याद्धहुगुणं ततः ("whatever another does for him, he should do many times over") · ब्राह्मणार्थे महान्धर्मों जानामीत्थं वृकोदरे ("in the brāhmaṇa's cause is great dharma — thus I know of Vṛkodara").
+**Word-by-word:** यावत् (indecl. — however much) · च (indecl. — and) · कुर्यात् (optative 3 sg. of √कृ — should do) · अन्यः (nom. sg. m. — another) · अस्य (gen. sg. m. — to him) · कुर्यात् (optative 3 sg. of √कृ — should do) · बहुगुणम् (printed कुर्याद्धहुगुणं, read बहुगुणम्; acc. sg. n. — many times over) · ततः (indecl. — then) · ब्राह्मणार्थे (loc. sg. m. — in the Brāhmaṇa's cause) · महान् (printed महान्धर्मों, read महान्; nom. sg. m. — great) · धर्मः (nom. sg. m. of धर्म — dharma) · जानामि (pres. 1 sg. of √ज्ञा — I know) · इत्थम् (indecl. — thus) · वृकोदरे (loc. sg. m. — for Vṛkodara)
 
 **Imagery, sound & craft:** Rebuttal in mirror-form: to "sorrow-clouded" she answers "not grief"; to "abandonment" she answers "requital" — the same facts re-keyed to a different virtue.
 
@@ -220,7 +220,7 @@ The defense closes on evidence, not sentiment: two deliverances already witnesse
 
 **What happens:** Her faith is itemized: she saw the lac-house deliverance and the slaying of Hiḍimba; hence her complete confidence.
 
-**Word-by-word:** दष्या भीमस्य विक्रान्तं तदा जतुगृहे महत् ("having seen Bhīma's great prowess then at the house of lac") · हिडिम्बस्य वधाच्चैवं विश्वासो मे वृकोदरे ("and from the slaying of Hiḍimba, thus my confidence (viśvāsa) in Vṛkodara").
+**Word-by-word:** दृष्ट्या (printed दष्या, read दृष्ट्या; instr. sg. f. of दृष्टि — by seeing) · भीमस्य (gen. sg. m. — of Bhīma) · विक्रान्तम् (acc. sg. n. — prowess) · तदा (indecl. — then) · जतुगृहे (loc. sg. n. — in the lac house) · महत् (nom. sg. n. — great) · हिडिम्बस्य (gen. sg. m. — of Hiḍimba) · वधात् (abl. sg. m. of वध — from the slaying) · च (indecl. — and) · एवम् (indecl. — thus) · विश्वासः (nom. sg. m. of विश्वास — confidence) · मे (gen. sg. of अस्मद् — my) · वृकोदरे (loc. sg. m. — in Vṛkodara)
 
 > बाह्लोर्बलं हि भीमस्य नागायुतसमं महत्। येन यूयं गजप्रख्या निर्व्यूंढा वारणावतात् ॥ २० ॥
 
@@ -228,7 +228,7 @@ The defense closes on evidence, not sentiment: two deliverances already witnesse
 
 **What happens:** The final proof is the elephant-scale hyperbole — and the memory it measures: the night he carried them all out of Vāraṇāvata.
 
-**Word-by-word:** बाह्लोर्बलं हि भीमस्य नागायुतसमं महत् ("Bhīma's arm-strength (bāhu-bala) is great, equal to ten thousand elephants (nāgāyuta-sama)") · येन यूयं गजप्रख्या निर्व्यूंढा वारणावतात् ("by which you elephant-renowned ones were carried out of Vāraṇāvata").
+**Word-by-word:** बाह्वोः (printed बाह्लोर्बलं, read बाह्वोः; gen. du. m. of बाहु — of the arms) · बलम् (nom. sg. n. of बल — strength) · हि (indecl. — indeed) · भीमस्य (gen. sg. m. — of Bhīma) · नागायुतसमम् (nom. sg. n. — equal to ten thousand elephants) · महत् (nom. sg. n. — great) · येन (instr. sg. m. — by whom) · यूयम् (nom. pl. of त्वद् — you) · गजप्रख्याः (printed गजप्रख्या, read गजप्रख्याः; nom. pl. m. — like elephants) · निर्व्यूढाः (nom. pl. m. — carried out) · वारणावतात् (abl. sg. n. — from Vāraṇāvata)
 
 **Imagery, sound & craft:** Proof by inventory again — two witnessed deliverances (lac-house, Hiḍimba) and one zoological hyperbole (ten thousand elephants).
 

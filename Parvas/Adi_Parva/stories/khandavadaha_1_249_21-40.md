@@ -19,7 +19,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.21 proceeds by report: “Day after day, O king, his mind knew no other thought than the sacrificial session, …”, crystallised in “Day after day, O king, his mind knew no”.
 
-**Word-by-word:** तस्य (of him / its) · नान्याऽभवद्धुद्धि्दिवसे (uncertain) · दिवसे (on the day (loc.)) · नृप (king) · सत्रे (at the sacrificial session (loc.)) · क्रियासमारम्भे (bodily action + m. undertaking (loc. sg.)) · दानेषु (n. the act of giving (loc. pl.)) · विविधेषु (in various) · च (and)
+**Word-by-word:** तस्य (gen. sg. m. of तद् — his) · न (indecl. — not) · अन्या (nom. sg. f. — another) · अभवत् (imperf. 3 sg. of √भू — was) · बुद्धिः (printed हुद्धि्, read बुद्धिः; nom. sg. f. of बुद्धि — thought) · दिवसे (loc. sg. m. — day) · दिवसे (loc. sg. m. — after day) · नृप (voc. sg. m. — O king) · सत्रे (loc. sg. n. — in the session) · क्रियासमारम्भे (loc. sg. m. — in the commencement of rites) · दानेषु (loc. pl. n. — in gifts) · विविधेषु (loc. pl. n. — manifold) · च (indecl. — and)
 
 **Imagery, sound & craft:** 1.249.21 offers no elaborate figure; “Day after day, O king, his mind knew” is plainly pictured, and the plainness is the effect.
 
@@ -35,7 +35,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.22 proceeds by report: “Together with his officiating priests, that wise ruler sacrificed thus; until at length his priests, …”, crystallised in “Together with his officiating priests, that wise ruler sacrificed”.
 
-**Word-by-word:** ऋत्विग्भिः (by the officiating priests) · सहितो (accompanied) · धीमानेवमीजे (uncertain) · स (he / that) · भूमिपः (m. ‘earth-protector’ (m. nom. sg.)) · ततस्तु (then + but) · ऋत्विजश्चास्य (uncertain) · धूमव्याकुललोचनाः (uncertain)
+**Word-by-word:** ऋत्विग्भिः (instr. pl. m. of ऋत्विज् — with the officiating priests) · सहितः (pp. nom. sg. m. of सह् — accompanied) · धीमान् (nom. sg. m. — wise) · एवम् (indecl. — thus) · ईजे (perfect 3 sg. mid. of √यज् — sacrificed) · सः (nom. sg. m. of तद् — he) · भूमिपः (nom. sg. m. — king) · ततः (indecl. — then) · तु (indecl. — but) · ऋत्विजः (nom. pl. m. — officiating priests) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — his) · धूमव्याकुललोचनाः (nom. pl. m. — with eyes dimmed by smoke)
 
 **Imagery, sound & craft:** Imagery at 1.249.22 gathers around “distressed by smoke”: the burning itself is what the eye is asked to rest on.
 
@@ -51,7 +51,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.23 is narrated action rather than speech: “and exhausted by the long lapse of time, forsook”, unfolding as “and exhausted by the long lapse of time, forsook the king. Then the monarch sought …”.
 
-**Word-by-word:** कालेन (in due time) · महता (f. greatness) · खिन्नास्तत्यजुस्ते (uncertain) · नराधिपम् (O lord of men (acc. sg.)) · ततः (then) · प्रसादयामास (forth / very + she / that + compassion + do not / may not + he / that) · ऋत्विजस्तान्महीपतिः (uncertain)
+**Word-by-word:** कालेन (instr. sg. m. — with time) · महता (instr. sg. m. — long) · खिन्नाः (printed खिन्नास्, read खिन्नाः; pp. nom. pl. m. of √खिद् — wearied) · तत्यजुः (printed तत्यजुस्, read तत्यजुः; perfect 3 pl. of √त्यज् — forsook) · ते (nom. pl. m. of तद् — they) · नराधिपम् (acc. sg. m. — king) · ततः (indecl. — then) · प्रसादयामास (periphrastic perfect 3 sg. of caus. √सद् — propitiated) · ऋत्विजः (acc. pl. m. of ऋत्विज् — priests) · तान् (acc. pl. m. of तद् — those) · महीपतिः (nom. sg. m. — king)
 
 **Imagery, sound & craft:** 1.249.23 offers no elaborate figure; “and exhausted by the long lapse of time” is plainly pictured, and the plainness is the effect.
 
@@ -67,7 +67,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** Narration carries 1.249.24: the narration — “Afflicted with impaired eyesight, however, they would not return” — with the circumstance “Afflicted with impaired eyesight, however, they would not return to the rite. Then, with their …” setting the stage.
 
-**Word-by-word:** चक्षुर्विकलतां (uncertain) · प्रप्ता (uncertain) · न (not) · प्रपेदुश्च (uncertain) · ते (they / your) · क्रतुम् (uncertain) · ततस्तेषामनुमते (then + of them + f. assent (loc. sg.)) · तद्धिप्रैस्तु (uncertain) · नराधिपः (O lord of men (m. nom. sg.))
+**Word-by-word:** चक्षुर्विकलताम् (acc. sg. f. — impairment of eyesight) · प्राप्ताः (printed प्रप्ता, read प्राप्ताः; pp. nom. pl. m. of pra + √आप् — afflicted) · न (indecl. — not) · प्रपेदुः (printed प्रपेदुस्, read प्रपेदुः; perfect 3 pl. of pra + √पद् — returned) · च (indecl. — and) · ते (nom. pl. m. of तद् — they) · क्रतुम् (acc. sg. m. — to the rite) · ततः (indecl. — then) · तेषाम् (gen. pl. m. of तद् — of them) · अनुमते (loc. sg. n. — with consent) · तत् (nom. sg. n. of तद् — that) · हि (indecl. — indeed) · प्रैषः (printed प्रैस्, read प्रैषः; nom. sg. m. — behest) · तु (indecl. — but) · नराधिपः (nom. sg. m. — king)
 
 **Imagery, sound & craft:** The image-field of 1.249.24 is verbal: “Afflicted with impaired eyesight, however, they would not” summons the scene by statement, not by figure.
 
@@ -83,7 +83,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.25 proceeds by report: “brought the session to completion with other officiating priests. As he lived on in this …”, crystallised in “brought the session to completion with other officiating priests”.
 
-**Word-by-word:** सत्रं (sacrificial session (acc.)) · समापयामास (together + N. of a river (acc. sg. f.) + he sat / was) · ऋत्विग्भिरपरैः (uncertain) · सह (with) · तस्यैवंवर्तमानस्य (of him / its + like (-ṃ) + present / occurring (of (gen. sg.))) · कदाचित्कालपर्यये (at some time + m. the revolution or course of time (loc. sg.))
+**Word-by-word:** सत्रम् (acc. sg. n. — session) · समापयामास (periphrastic perfect 3 sg. of caus. सम् + आ + √आप् — completed) · ऋत्विग्भिः (instr. pl. m. — with officiating priests) · अपरैः (instr. pl. m. of अपर — other) · सह (indecl. — together) · तस्य (gen. sg. m. of तद् — of him) · एवम् (indecl. — thus) · वर्तमानस्य (pres. part. gen. sg. m. of √वृत् — conducting himself) · कदाचित् (indecl. — once) · कालपर्यये (loc. sg. m. — in the course of time)
 
 **Imagery, sound & craft:** At 1.249.25 the craft lies in arrangement — “brought the session to completion with other officiating” set against “in the course of time” gives the verse its contour.
 
@@ -99,7 +99,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** Narration carries 1.249.26: the narration — “when that high-souled king desired to celebrate a sacrificial” — with the circumstance “when that high-souled king desired to celebrate a sacrificial session lasting a full hundred years, …” setting the stage.
 
-**Word-by-word:** सत्रमाहर्तुकामस्य (sacrificial session (acc.) (f. nom. / instr. sg.) + m. ‘seizer’ + of desire) · संवत्सरशतं (year + hundred) · किल (m. play) · ऋत्विजो (uncertain) · नाभ्यपद्यन्त (uncertain) · समाहर्तु (together + day (nom.) (imper.)) · महात्मनः (of the great-souled one)
+**Word-by-word:** सत्रमाहर्तुकामस्य (gen. sg. m. — of him desirous of undertaking a session) · संवत्सरशतम् (acc. sg. n. — a full hundred years) · किल (indecl. — indeed) · ऋत्विजः (nom. pl. m. — officiating priests) · न (indecl. — not) · अभ्यपद्यन्त (imperf. 3 pl. mid. of अभि + √पद् — agreed) · समाहर्तुम् (printed समाहर्तु, read समाहर्तुम्; infinitive of सम् + आ + √हर् — to complete) · महात्मनः (gen. sg. m. of महात्मन् — of the great-souled king)
 
 **Imagery, sound & craft:** The picture in 1.249.26 is “a full hundred years, no priests would agree” — the sheer scale named, concretely named rather than figuratively inflated.
 
@@ -115,7 +115,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.27 is narrated action rather than speech: “That illustrious king, together with his friends, made great”, unfolding as “That illustrious king, together with his friends, made great efforts through prostration, gentle persuasion, and …”.
 
-**Word-by-word:** स (he / that) · च (and) · राजाऽकरोद्यत्नं (uncertain) · महान्तं (great + him / that) · ससुहङ्जनः (uncertain) · प्रणिपातेन (uncertain) · सान्त्वेन (uncertain) · दानेन (n. the act of giving (by (instr.))) · च (and) · महायशाः (greatly illustrious (f.) (pl.))
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · च (indecl. — and) · राजा (nom. sg. m. — king) · अकरोत् (imperf. 3 sg. of √कृ — made) · यत्नम् (acc. sg. m. — effort) · महान्तम् (acc. sg. m. — great) · ससुहृज्जनः (printed ससुहङ्जनः, read ससुहृज्जनः; nom. sg. m. — together with his friends) · प्रणिपातेन (instr. sg. m. — by humble submission) · सान्त्वेन (instr. sg. n. — by gentle persuasion) · दानेन (instr. sg. m. — by gifts) · च (indecl. — and) · महायशाः (nom. sg. m. — of great fame)
 
 **Imagery, sound & craft:** 1.249.27 offers no elaborate figure; “That illustrious king, together with his friends, made” is plainly pictured, and the plainness is the effect.
 
@@ -131,7 +131,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.28 proceeds by report: “and untiringly entreated the priests again and again; yet those priests of boundless energy would …”, crystallised in “yet those priests of boundless energy would not fulfill”.
 
-**Word-by-word:** ऋत्विजोऽनुनयामास (uncertain) · भूयो (again / more) · भूयस्त्वतन्द्रितः (n. the becoming or being more or much + f. lassitude (m. nom. sg.)) · ते (they / your) · चास्य (and + not / un- + face) · तमभिप्रायं (him / that + toward + forth + whom) · न (not) · चक्कुरमितौजसः (uncertain)
+**Word-by-word:** ऋत्विजः (acc. pl. m. of ऋत्विज् — priests) · अनुनयामास (periphrastic perfect 3 sg. of caus. अनु + √नी — conciliated) · भूयः (printed भूयो, read भूयः; indecl. — again) · भूयः (indecl. — again) · तु (indecl. — but) · अतन्द्रितः (printed त्वतन्द्रितः, read अतन्द्रितः; nom. sg. m. — unwearied) · ते (nom. pl. m. of तद् — they) · च (indecl. — and) · अस्य (gen. sg. m. of इदम् — his) · तम् (acc. sg. m. of तद् — that) · अभिप्रायम् (acc. sg. m. — purpose) · न (indecl. — not) · चक्रुः (perfect 3 pl. of √कृ — carried out) · अमितौजसः (nom. pl. m. — boundless in might)
 
 **Imagery, sound & craft:** The image-field of 1.249.28 is verbal: “yet those priests of boundless energy would not” summons the scene by statement, not by figure.
 
@@ -147,7 +147,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** What happens at 1.249.29: “‘If, O Brāhmaṇas, I were fallen from dharma and” — the narration presents the narration amid “Filled with wrath, that royal sage addressed them as they dwelt in their hermitages: ‘If, …”.
 
-**Word-by-word:** स (he / that) · चाश्रमस्थात्राजर्षिस्तानुवाच (uncertain) · रुषान्वितः (uncertain) · यद्यहं (uncertain) · पतितो (uncertain) · विप्राः (sages) · शुश्रूषायां (f. desire or wish to hear + who / which (f.) (-ṃ)) · न (not) · च (and) · स्थितः (standing)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · च (indecl. — and) · आश्रमस्थः (nom. sg. m. — abiding in his hermitage) · राजर्षिः (nom. sg. m. — royal sage) · तान् (acc. pl. m. of तद् — them) · उवाच (perfect 3 sg. of √वच् — addressed) · रुषान्वितः (nom. sg. m. — filled with anger) · यदि (indecl. — if) · अहम् (nom. sg. of अस्मद् — I) · पतितः (printed पतितो? pp. nom. sg. m. of √पत् — fallen) · विप्राः (voc. pl. m. — O Brāhmaṇas) · शुश्रूषायाम् (loc. sg. f. — in service) · न (indecl. — not) · च (indecl. — and) · स्थितः (pp. nom. sg. m. of √स्था — remained)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.29 rests on the concrete phrase “Filled with wrath, that royal sage addressed them”, held against “I were fallen from dharma and remiss in your service”.
 
@@ -163,7 +163,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.30 proceeds by report: “then I would deserve to be swiftly abandoned by you and despised by Brāhmaṇas; otherwise, …”, crystallised in “then I would deserve to be swiftly abandoned by”.
 
-**Word-by-word:** आशु (eating (loc. sg.)) · त्याज्योऽस्मि (uncertain) · युष्माभिर्वराह्मणैश्च (uncertain) · जुगुप्सितः (uncertain) · तन्नार्हथ (uncertain) · क्रतुश्रद्धां (uncertain) · व्याघातयितुमद्य (uncertain) · ताम् (her / that)
+**Word-by-word:** आशु (indecl. — quickly) · त्याज्यः (gerundive nom. sg. m. of √त्यज् — to be abandoned) · अस्मि (pres. 1 sg. of √अस् — I am) · युष्माभिः (instr. pl. of युष्मद् — by you) · ब्राह्मणैः (printed वराह्मणैः, read ब्राह्मणैः; instr. pl. m. — by Brāhmaṇas) · च (indecl. — and) · जुगुप्सितः (pp. nom. sg. m. of √जुगुप्स् — despised) · तत् (indecl. — therefore) · न (indecl. — not) · अर्हथ (pres. 2 pl. of √अर्ह् — you ought) · क्रतुश्रद्धाम् (acc. sg. f. — faith in the sacrifice) · व्याघातयितुम् (infinitive of वि + आ + √हन् — to obstruct) · अद्य (indecl. — now) · ताम् (acc. sg. f. of तद् — it)
 
 **Imagery, sound & craft:** 1.249.30 offers no elaborate figure; “then I would deserve to be swiftly abandoned” is plainly pictured, and the plainness is the effect.
 
@@ -179,7 +179,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** Narration carries 1.249.31: the narration — “you, O Brāhmaṇas—deign to show me grace” — with the circumstance “‘Nor is it right, O best of twice-born ones, to forsake me without cause; I …” setting the stage.
 
-**Word-by-word:** अस्थाने (n. non-permanency (loc. sg.)) · वा (or) · परित्यागं (separation from (acc. sg.)) · कर्तु (to do) · मे (my / to me) · द्विजसत्तमाः (twice-born + m. n. a kind of sacrificial vessel (imper.) + do not / may not (nom. sg.)) · प्रपन्न (uncertain) · एव (even / just) · वो (your / you (pl.)) · विप्राः (sages) · प्रसादं (favour) · कर्तुमर्थ (to do + purpose / wealth)
+**Word-by-word:** अस्थाने (loc. sg. n. — without cause) · वा (indecl. — or) · परित्यागम् (acc. sg. m. — abandonment) · कर्तुम् (printed कर्तु, read कर्तुम्; infinitive of √कृ — to make) · मे (gen. sg. of अस्मद् — of me) · द्विजसत्तमाः (voc. pl. m. — O best of twice-born) · प्रपन्नः (printed प्रपन्न, read प्रपन्नः; pp. nom. sg. m. of pra + √पद् — having taken refuge) · एव (indecl. — indeed) · वः (acc. pl. of युष्मद् — you) · विप्राः (voc. pl. m. — O Brāhmaṇas) · प्रसादम् (acc. sg. m. — grace) · कर्तुम् (infinitive of √कृ — to show) · अर्हथ (printed अर्थ, read अर्हथ; pres. 2 pl. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** The image-field of 1.249.31 is verbal: “‘Nor is it right, O best of twice-born” summons the scene by statement, not by figure.
 
@@ -195,7 +195,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** What happens at 1.249.32: “With soothing words, gifts, and the like, in truth” — the narration presents the narration amid “With soothing words, gifts, and the like, in truth and with due purpose, I shall …”.
 
-**Word-by-word:** सान्त्वदानादिभिर्वाक्यैस्त्त्वतः (uncertain) · कार्यवत्तया (f. any business or affair (by (instr. f.))) · प्रसादयित्वा (uncertain) · वक्ष्यामि (uncertain) · यन्नः (uncertain) · कार्यं (task (acc.)) · द्विजोत्तमाः (best of the twice-born)
+**Word-by-word:** सान्त्वदानादिभिः (instr. pl. n. — with soothing words, gifts and the like) · वाक्यैः (instr. pl. n. — with words) · तत्त्वतः (printed त्त्वतः, read तत्त्वतः; indecl. — in truth) · कार्यवत्तया (instr. sg. f. — by readiness to serve) · प्रसादयित्वा (gerund of caus. √सद् — having propitiated) · वक्ष्यामि (fut. 1 sg. of √वच् — I shall speak) · यत् (nom. sg. n. of यद् — what) · नः (gen. pl. of अस्मद् — by us) · कार्यम् (nom. sg. n. — is to be done) · द्विजोत्तमाः (voc. pl. m. — O foremost Brāhmaṇas)
 
 **Imagery, sound & craft:** The image-field of 1.249.32 is verbal: “With soothing words, gifts, and the like, in” summons the scene by statement, not by figure.
 
@@ -211,7 +211,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.33 is narrated action rather than speech: “Or else, if I am abandoned by you out”, unfolding as “Or else, if I am abandoned by you out of malice, O best of twice-born …”.
 
-**Word-by-word:** अथवाऽहं (now / then + or + indeed (acc. sg.)) · परित्यक्तो (uncertain) · भवद्धिद्धेषकारणात् (uncertain) · ऋत्विजोऽन्यान्गमिष्यामि (uncertain) · याजनार्थं (for the sake of sacrificing) · द्विजोत्तमाः (best of the twice-born)
+**Word-by-word:** अथवा (indecl. — or else) · अहम् (nom. sg. of अस्मद् — I) · परित्यक्तः (printed परित्यक्तो, read परित्यक्तः; pp. nom. sg. m. of pari + √त्यज् — abandoned) · भवद्भिः (printed भवद्धि, read भवद्भिः; instr. pl. of भवत् — by you) · द्वेषकारणात् (printed द्धेषकारणात्, read द्वेषकारणात्; abl. sg. n. — out of malice) · ऋत्विजः (acc. pl. m. of ऋत्विज् — priests) · अन्यान् (acc. pl. m. of अन्य — others) · गमिष्यामि (fut. 1 sg. of √गम् — I shall go) · याजनार्थम् (acc. sg. n. — for the purpose of officiating) · द्विजोत्तमाः (voc. pl. m. — O foremost Brāhmaṇas)
 
 **Imagery, sound & craft:** 1.249.33 works mainly through speech and report: “Or else, if I am abandoned by you” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -227,7 +227,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** The verse (1.249.34) shows the narration in action — “Having spoken these words, that king fell silent. When” — in the circumstance “Having spoken these words, that king fell silent. When they could not bring themselves to …”.
 
-**Word-by-word:** एतावदुक्त्वा (uncertain) · वचनं (words (acc.)) · विरराम (uncertain) · स (he / that) · पार्थिवः (earth-lord (king)) · यदा (when) · न (not) · शेकू (uncertain) · राजानं (king (acc.)) · याजनार्थं (for the sake of sacrificing) · परन्तप (scorcher of foes (epithet))
+**Word-by-word:** एतावत् (indecl. — so much) · उक्त्वा (gerund of √वच् — having spoken) · वचनम् (acc. sg. n. — words) · विरराम (perfect 3 sg. of वि + √रम् — desisted) · सः (nom. sg. m. of तद् — he) · पार्थिवः (nom. sg. m. — king) · यदा (indecl. — when) · न (indecl. — not) · शेकुः (printed शेकू, read शेकुः; perfect 3 pl. of √शक् — they could) · राजानम् (acc. sg. m. — king) · याजनार्थम् (acc. sg. n. — for officiating) · परन्तप (voc. sg. m. — O scorcher of foes)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.34 rests on the concrete phrase “Having spoken these words, that king fell silent”, held against “Having spoken these words”.
 
@@ -243,7 +243,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.35 proceeds by report: “those priests, filled with anger, said to that best of monarchs: ‘Your sacrifices, O foremost …”, crystallised in “‘Your sacrifices, O foremost of kings, go on without”.
 
-**Word-by-word:** ततस्ते (then (mid.)) · याजकाः (a royal elephant (pl.)) · क्रुद्धास्तमूचुर्नुपसत्तम् (uncertain) · तव (your) · कर्माण्यजस्रं (uncertain) · वै (indeed) · वर्तन्ते (they occur) · पार्थिवोत्तम (uncertain)
+**Word-by-word:** ततः (printed ततस्, read ततः; indecl. — then) · ते (nom. pl. m. of तद् — those) · याजकाः (nom. pl. m. — sacrificial priests) · क्रुद्धाः (pp. nom. pl. m. of √क्रुध् — enraged) · तम् (acc. sg. m. of तद् — him) · ऊचुः (perfect 3 pl. of √वच् — said) · नृपसत्तमम् (printed नुपसत्तम्, read नृपसत्तमम्; acc. sg. m. — best of kings) · तव (gen. sg. of त्वद् — your) · कर्माणि (nom. pl. n. — deeds) · अजस्रम् (indecl. — without pause) · वै (indecl. — indeed) · वर्तन्ते (pres. 3 pl. of √वृत् — continue) · पार्थिवोत्तम (voc. sg. m. — O best of kings)
 
 **Imagery, sound & craft:** At 1.249.35 the craft lies in arrangement — “‘Your sacrifices, O foremost of kings, go on” set against “said to that best of monarchs: ‘Your sacrifices” gives the verse its contour.
 
@@ -259,7 +259,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** At 1.249.36 the telling itself moves: “‘We are utterly exhausted from bearing the yoke of”; what has happened is “‘We are utterly exhausted from bearing the yoke of continuous ritual labor; worn out as …”.
 
-**Word-by-word:** ततो (then) · वयं (we) · परिश्रान्ताः (f. fatigue (pl.)) · सततं (always) · कर्मवाहिनः (deed + or + for / indeed + our / us) · श्रमादस्मात्परिश्रान्तान्स (uncertain) · त्वं (you) · नस्त्यक्तुमर्हसि (uncertain)
+**Word-by-word:** ततः (indecl. — then) · वयम् (nom. pl. of अस्मद् — we) · परिश्रान्ताः (pp. nom. pl. m. of pari + √श्रम् — worn out) · सततम् (indecl. — continually) · कर्मवाहिनः (nom. pl. m. — bearing the ritual work) · श्रमात् (abl. sg. m. of श्रम — from toil) · अस्मात् (abl. sg. n. of इदम् — this) · परिश्रान्तान् (pp. acc. pl. m. of pari + √श्रम् — worn out) · सः (nom. sg. m. of तद् — you) · त्वम् (nom. sg. of त्वद् — you) · नः (acc. pl. of अस्मद् — us) · त्यक्तुम् (infinitive of √त्यज् — to release) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought)
 
 **Imagery, sound & craft:** At 1.249.36 the craft lies in arrangement — “‘We are utterly exhausted from bearing the yoke” set against “worn out as we are by this toil” gives the verse its contour.
 
@@ -275,7 +275,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** What happens at 1.249.37: “go to Rudra’s presence—for he alone will officiate for” — the narration presents Rudra amid “In your delusion of mind and impatient haste, O sinless one, go to Rudra’s presence—for …”.
 
-**Word-by-word:** बुद्धिमोहं (m. confusion of mind (acc. sg.)) · समास्थाय (he / that + do not / may not (nom. sg.) + aspirate of the preceding letter (to (dat.))) · त्वरासंभावितोऽनघ (uncertain) · गच्छ (go!) · रुद्रसकाशं (Rudra + he / that + who? (f.) +  (acc. sg.)) · त्वं (you) · सहि (with (loc. sg.)) · त्वां (you (acc.)) · याजयिष्यति (he will officiate)
+**Word-by-word:** बुद्धिमोहम् (acc. sg. m. — confusion of mind) · समास्थाय (gerund of सम् + आ + √स्था — having resorted to) · त्वरासंभावितः (printed त्वरासंभावितो, read त्वरासंभावितः; nom. sg. m. — impelled by haste) · अनघ (voc. sg. m. — O sinless one) · गच्छ (imper. 2 sg. of √गम् — go) · रुद्रसकाशम् (acc. sg. m. — to Rudra's presence) · त्वम् (nom. sg. of त्वद् — you) · सः (nom. sg. m. of तद् — he) · हि (indecl. — for) · त्वाम् (acc. sg. of त्वद् — for you) · याजयिष्यति (fut. 3 sg. of caus. √यज् — will officiate for)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.37 rests on the concrete phrase “In your delusion of mind and impatient haste”, held against “In your delusion of mind and impatient haste”.
 
@@ -291,7 +291,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.38 is narrated action rather than speech: “going to Mount Kailāsa, he entered upon fierce austerity”, unfolding as “Hearing those taunting words, King Śvetakī grew deeply enraged; going to Mount Kailāsa, he entered …”.
 
-**Word-by-word:** साधिक्षेपं (m. accomplishment (loc. sg.) + m. a throw (acc. sg.)) · वचः (words) · श्रुत्वा (having heard) · संक्रुद्धः (enraged (m. nom. sg.)) · श्वेतकिर्नूपः (uncertain) · कैलासं (m. N. of a mountain (acc. sg.)) · पर्वतं (mountain (acc.)) · गत्वा (having gone) · तप (uncertain) · उग्रं (fierce (acc. sg.)) · समास्थितः (together + the kernel of a fruit (3du))
+**Word-by-word:** साधिक्षेपम् (acc. sg. n. — taunting) · वचः (acc. sg. n. — words) · श्रुत्वा (gerund of √श्रु — having heard) · संक्रुद्धः (pp. nom. sg. m. of सम् + √क्रुध् — enraged) · श्वेतकिः (printed श्वेतकिर्, read श्वेतकिः; nom. sg. m. — Śvetakī) · नृपः (printed नूपः, read नृपः; nom. sg. m. — king) · कैलासम् (acc. sg. m. — Kailāsa) · पर्वतम् (acc. sg. m. — mountain) · गत्वा (gerund of √गम् — having gone) · तपः (printed तप, read तपः; acc. sg. n. — austerity) · उग्रम् (acc. sg. n. — fierce) · समास्थितः (pp. nom. sg. m. of सम् + आ + √स्था — entered upon)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.38 rests on the concrete phrase “Hearing those taunting words, King Śvetakī grew deeply”, held against “King Śvetakī grew deeply enraged”.
 
@@ -307,7 +307,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** 1.249.39 proceeds by report: “Propitiating Mahādeva, self-controlled and steadfast in his vows, the king remained for a long time …”, crystallised in “Propitiating Mahādeva, self-controlled and steadfast in his vows, the”.
 
-**Word-by-word:** आराधयन्महादेवं (m. gratification + who / which (acc. sg. (sandhi)) + f. N. of a daughter of Devaka (acc. sg.)) · नियतः (f. the fixed order of things (m. nom. sg.)) · संशितन्नतः (uncertain) · उपवासपरो (near / toward + m. perfuming + supreme / other (voc. / m. nom. sg.)) · राजन्दीर्घकालमतिष्ठत (uncertain)
+**Word-by-word:** आराधयन् (pres. part. nom. sg. m. of caus. √राध् — propitiating) · महादेवम् (acc. sg. m. — Mahādeva) · नियतः (pp. nom. sg. m. of ni + √यम् — restrained) · संशितव्रतः (printed संशितन्नतः, read संशितव्रतः; nom. sg. m. — firm in his vows) · उपवासपरः (printed उपवासपरो, read उपवासपरः; nom. sg. m. — devoted to fasting) · राजन् (voc. sg. m. — O king) · दीर्घकालम् (acc. sg. m. — for a long time) · अतिष्ठत (imperf. 3 sg. of √स्था — remained)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.39 rests on the concrete phrase “Propitiating Mahādeva, self-controlled and steadfast in his vows”, held against “the king remained for a long time devoted to fasting”.
 
@@ -323,7 +323,7 @@ The first step, at 1.249.21, is the narration — “his mind knew no other thou
 
 **What happens:** The verse (1.249.40) shows the narration in action — “Sometimes only at the twelfth mealtime and sometimes at” — in the circumstance “Sometimes only at the twelfth mealtime and sometimes at the sixteenth did the king take …”.
 
-**Word-by-word:** कदाचिद्वादशे (at some time + or + ten (loc. sg.)) · काले (at the time) · कदाचिदपि (at some time + also) · षोडशे (uncertain) · आहारमकरोद्राजा (uncertain) · मूलानि (uncertain) · च (and) · फलानि (uncertain) · च (and)
+**Word-by-word:** कदाचित् (indecl. — sometimes) · द्वादशे (loc. sg. m. — at the twelfth) · काले (loc. sg. m. — mealtime) · कदाचित् (indecl. — sometimes) · अपि (indecl. — also) · षोडशे (loc. sg. m. — at the sixteenth) · आहारम् (acc. sg. m. — food) · अकरोत् (imperf. 3 sg. of √कृ — took) · राजा (nom. sg. m. — king) · मूलानि (acc. pl. n. — roots) · च (indecl. — and) · फलानि (acc. pl. n. — fruits) · च (indecl. — and)
 
 **Imagery, sound & craft:** The image-field of 1.249.40 is verbal: “Sometimes only at the twelfth mealtime and sometimes” summons the scene by statement, not by figure.
 

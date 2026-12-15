@@ -19,7 +19,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** The verse (1.249.41) shows Śvetakī in action — “With arms raised aloft and unblinking eyes, standing motionless” — in the circumstance “With arms raised aloft and unblinking eyes, standing motionless as a pillar, King Śvetakī remained …”.
 
-**Word-by-word:** ऊर्ध्वबाहुस्वनिमिषस्तिष्ठन्स्थाणुरिवाचलः (uncertain) · षण्मासानभवद्राजा (uncertain) · श्वेतकिः (uncertain) · सुसमाहितः (composed)
+**Word-by-word:** ऊर्ध्वबाहुः (nom. sg. m. — with arms raised) · अनिमिषः (nom. sg. m. — unblinking) · तिष्ठन् (pres. part. nom. sg. m. of √स्था — standing) · स्थाणुः (nom. sg. m. — pillar) · इव (indecl. — like) · अचलः (nom. sg. m. — motionless) · षण्मासान् (acc. pl. m. — for six months) · अभवत् (imperf. 3 sg. of √भू — became) · राजा (nom. sg. m. — king) · श्वेतकिः (nom. sg. m. — Śvetakī) · सुसमाहितः (pp. nom. sg. m. of sam + ā + √धा — concentrated)
 
 **Imagery, sound & craft:** At 1.249.41 the craft lies in arrangement — “With arms raised aloft and unblinking eyes, standing” set against “King Śvetakī remained deeply concentrated for six months” gives the verse its contour.
 
@@ -35,7 +35,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** At 1.249.42 the telling itself moves: “delight, O Bhārata”; what has happened is “Unto that tiger among kings thus practicing mighty austerity, Śaṅkara revealed himself in supreme delight, …”.
 
-**Word-by-word:** तं (him / that) · तथा (so / thus) · नृपशार्दूलं (king + a lion (acc. sg.)) · तप्यमानं (uncertain) · महत्तपः (great + austerity) · शङ्करः (uncertain) · परमप्रीत्या (supreme + with affection) · दर्शयामास (he showed) · भारत (Bhārata (descendant of Bharata))
+**Word-by-word:** तम् (acc. sg. m. of तद् — him) · तथा (indecl. — thus) · नृपशार्दूलम् (acc. sg. m. — tiger among kings) · तप्यमानम् (pres. part. acc. sg. m. of √तप् — practicing austerity) · महत् (acc. sg. n. — great) · तपः (acc. sg. n. — austerity) · शङ्करः (nom. sg. m. — Śaṅkara) · परमप्रीत्या (instr. sg. f. — with supreme delight) · दर्शयामास (caus. perfect 3 sg. of √दृश् — revealed himself) · भारत (voc. sg. m. — O Bhārata)
 
 **Imagery, sound & craft:** Imagery at 1.249.42 gathers around “Unto that tiger among kings thus practicing mighty”: the creatures present is what the eye is asked to rest on.
 
@@ -51,7 +51,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** What happens at 1.249.43: “‘I am pleased with your austerity, O tiger among” — the narration presents the narration amid “and the Lord spoke to him in a voice both tender and deep: ‘I am …”.
 
-**Word-by-word:** उवाच (said) · चैनं (and him (acc.)) · भगवान्त्रिग्धगम्भीरया (uncertain) · गिरा (mountain (f. nom. / instr. sg.)) · प्रीतोऽस्मि (pleased + indeed (past marker) (loc. sg.)) · नरशार्दूल (man + a lion) · तपसा (by austerity) · ते (they / your) · परन्तप (scorcher of foes (epithet))
+**Word-by-word:** उवाच (perfect 3 sg. of √वच् — said) · च (indecl. — and) · एनम् (acc. sg. m. of इदम् — to him) · भगवान् (nom. sg. m. of भगवत् — Blessed Lord) · स्निग्धगम्भीरया (printed त्रिग्धगम्भीरया, read स्निग्धगम्भीरया; instr. sg. f. — tender and deep) · गिरा (instr. sg. f. — with a voice) · प्रीतः (pp. nom. sg. m. of √प्री — pleased) · अस्मि (pres. 1 sg. of √अस् — I am) · नरशार्दूल (voc. sg. m. — tiger among men) · तपसा (instr. sg. n. — by austerity) · ते (gen. sg. of त्वद् — your) · परन्तप (voc. sg. m. — scorcher of foes)
 
 **Imagery, sound & craft:** The creature named in “austerity, O tiger among men, O scorcher of” belongs to the living landscape being described or threatened. (1.249.43)
 
@@ -67,7 +67,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** Narration carries 1.249.44: Rudra — “Choose a boon—may good fortune attend you—whatever you desire” — with the circumstance “Choose a boon—may good fortune attend you—whatever you desire, O king.’ Hearing that speech of …” setting the stage.
 
-**Word-by-word:** वरं (boon / excellent) · वृणीष्व (uncertain) · भद्रं (good / auspicious) · ते (they / your) · यं (whom) · त्वमिच्छसि (uncertain) · पार्थिव (earth-lord (king)) · एतच्छुत्वा (having heard this) · तु (but / indeed) · वचनं (words (acc.)) · रुद्रस्यामिततेजसः (uncertain)
+**Word-by-word:** वरम् (acc. sg. m. — boon) · वृणीष्व (imper. 2 sg. mid. of √वृ — choose) · भद्रम् (nom. sg. n. — good fortune) · ते (gen. sg. of त्वद् — to you) · यम् (acc. sg. m. of यद् — whatever) · त्वम् (nom. sg. of त्वद् — you) · इच्छसि (pres. 2 sg. of √इष् — desire) · पार्थिव (voc. sg. m. — O king) · एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — but) · वचनम् (acc. sg. n. — speech) · रुद्रस्य (gen. sg. m. — of Rudra) · अमिततेजसः (gen. sg. m. of अमिततेजस् — of immeasurable splendour)
 
 **Imagery, sound & craft:** The image-field of 1.249.44 is verbal: “Choose a boon—may good fortune attend you—whatever you” summons the scene by statement, not by figure.
 
@@ -83,7 +83,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** 1.249.45 is narrated action rather than speech: “‘If the Lord, bowed to by all the worlds”, unfolding as “the royal sage bowed low to the Great Soul and replied: ‘If the Lord, bowed …”.
 
-**Word-by-word:** प्रणिपत्य (uncertain) · महात्मानं (the great-souled one (acc.)) · राजर्षिः (a royal sage) · प्रत्यभाषत (answered) · यदि (if) · मे (my / to me) · भगवान्प्रीतः (the blessed one, pleased) · सर्वलोकनमस्कृतः (all + world + n. bow + done (m. nom. sg.))
+**Word-by-word:** प्रणिपत्य (gerund of pra + ni + √पत् — having bowed) · महात्मानम् (acc. sg. m. of महात्मन् — great soul) · राजर्षिः (nom. sg. m. of राजर्षि — royal sage) · प्रत्यभाषत (imperf. 3 sg. of prati + √भाष् — replied) · यदि (indecl. — if) · मे (gen. sg. of अस्मद् — me) · भगवान् (nom. sg. m. of भगवत् — Blessed Lord) · प्रीतः (pp. nom. sg. m. of √प्री — pleased) · सर्वलोकनमस्कृतः (nom. sg. m. — bowed to by all worlds)
 
 **Imagery, sound & craft:** 1.249.45 offers no elaborate figure; “‘If the Lord, bowed to by all the” is plainly pictured, and the plainness is the effect.
 
@@ -99,7 +99,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** Narration carries 1.249.46: the narration — “me, O God of gods, O Lord of the” — with the circumstance “‘do you yourself officiate for me, O God of gods, O Lord of the immortals!’ …” setting the stage.
 
-**Word-by-word:** स्वयं (himself) · मां (me (acc.)) · देवदेवेश (m. ‘lord of the chiefs of the gods’) · याजयस्व (uncertain) · सुरेश्वर (m. a lord of the gods) · एतच्छुत्वा (having heard this) · तु (but / indeed) · वचनं (words (acc.)) · राज्ञा (by the king) · तेन (by him / thereby) · प्रभाषितम् (m. declaration (loc. sg.) + him / that)
+**Word-by-word:** स्वयम् (indecl. — himself) · माम् (acc. sg. of अस्मद् — me) · देवदेवेश (voc. sg. m. — O Lord of gods) · याजयस्व (caus. imper. 2 sg. of √यज् — please officiate) · सुरेश्वर (voc. sg. m. — O Lord of the gods) · एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — but) · वचनम् (acc. sg. n. — speech) · राज्ञा (instr. sg. m. of राजन् — by the king) · तेन (instr. sg. m. of तद् — by him) · प्रभाषितम् (pp. nom. sg. n. of pra + √भाष् — spoken)
 
 **Imagery, sound & craft:** At 1.249.46 the craft lies in arrangement — “‘do you yourself officiate for me, O God” set against “‘do you yourself officiate for me” gives the verse its contour.
 
@@ -115,7 +115,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** At 1.249.47 the telling itself moves: “‘Officiating as a priest does not fall within our”; what has happened is “the gratified Lord spoke these words with a smile: ‘Officiating as a priest does not …”.
 
-**Word-by-word:** उवाच (said) · भगवान्प्रीतः (the blessed one, pleased) · स्मितपूर्वमिदं (uncertain) · वचः (words) · नास्माकमेतद्धिषये (uncertain) · वर्तते (he turns / exists) · याजनं (sacrificing (acc.)) · प्रति (toward / each)
+**Word-by-word:** उवाच (perfect 3 sg. of √वच् — said) · भगवान् (nom. sg. m. of भगवत् — Blessed Lord) · प्रीतः (pp. nom. sg. m. of √प्री — pleased) · स्मितपूर्वम् (indecl. — with a smile) · इदम् (acc. sg. n. of इदम् — this) · वचः (acc. sg. n. of वचस् — speech) · न (indecl. — not) · अस्माकम् (gen. pl. of अस्मद् — our) · एतत् (acc. sg. n. of एतद् — this) · विषये (printed द्धिषये, read विषये; loc. sg. m. — domain) · वर्तते (pres. 3 sg. mid. of √वृत् — falls) · याजनम् (nom. sg. n. — officiating as priest) · प्रति (indecl. — with regard to)
 
 **Imagery, sound & craft:** The image-field of 1.249.47 is verbal: “‘Officiating as a priest does not fall within” summons the scene by statement, not by figure.
 
@@ -131,7 +131,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** At 1.249.48 the telling itself moves: “yet since you have practiced mighty austerity desiring this”; what has happened is “yet since you have practiced mighty austerity desiring this boon, O king, I shall officiate …”.
 
-**Word-by-word:** त्वया (by you) · च (and) · सुमहत्तप्तं (good / well + great + f. heat (acc. sg.)) · तपो (austerity) · राजन्वरार्थिना (uncertain) · याजयिष्यामि (uncertain) · राजंस्त्वां (uncertain) · समयेन (together + m. going (by (instr.))) · परन्तप (scorcher of foes (epithet))
+**Word-by-word:** त्वया (instr. sg. of त्वद् — by you) · च (indecl. — and) · सुमहत् (acc. sg. n. — very great) · तप्तम् (pp. nom. sg. n. of √तप् — performed) · तपः (printed तपो, read तपः; nom. sg. n. — austerity) · राजन् (voc. sg. m. — O king) · वरार्थिना (instr. sg. m. — by one desiring a boon) · याजयिष्यामि (caus. fut. 1 sg. of √यज् — I shall officiate) · राजन् (voc. sg. m. — O king) · त्वाम् (acc. sg. of त्वद् — for you) · समयेन (instr. sg. m. — at the appointed time) · परन्तप (voc. sg. m. — scorcher of foes)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.48 rests on the concrete phrase “yet since you have practiced mighty austerity desiring”, held against “yet since you have practiced mighty austerity desiring this boon”.
 
@@ -147,7 +147,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** The verse (1.249.49) shows Agni in action — “if for twelve years, O foremost of kings, observing” — in the circumstance “if for twelve years, O foremost of kings, observing celibacy and concentration, you continually gratify …”.
 
-**Word-by-word:** समा (like (f. nom. / instr. sg.)) · द्वादश (twelve) · राजेन्द्र (O king of kings) · ब्रह्मचारी (m. a priest + f. a particular step) · समाहितः (together + f. placing or what is placed (m. nom. sg.)) · सततं (always) · त्वाज्यधाराभिर्यदि (uncertain) · तर्पयसेऽनलम् (uncertain)
+**Word-by-word:** समाः (printed समा, read समाः; nom. pl. f. — years) · द्वादश (nom. pl. f. — twelve) · राजेन्द्र (voc. sg. m. — O lord of kings) · ब्रह्मचारी (nom. sg. m. — observing chastity) · समाहितः (pp. nom. sg. m. of sam + ā + √धा — composed) · सततम् (indecl. — always) · त्वम् (printed त्वा, read त्वम्; nom. sg. of त्वद् — you) · आज्यधाराभिः (instr. pl. f. — with streams of clarified butter) · यदि (indecl. — if) · तर्पयसे (caus. pres. 2 sg. of √तृप् — gratify) · अनलम् (acc. sg. m. — Fire)
 
 **Imagery, sound & craft:** At 1.249.49 the craft lies in arrangement — “if for twelve years, O foremost of kings” set against “you continually gratify Agni with unbroken streams of clarified butter” gives the verse its contour.
 
@@ -163,7 +163,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** 1.249.50 is narrated action rather than speech: “then whatever desire you ask of me, you shall”, unfolding as “then whatever desire you ask of me, you shall obtain, O king.’ Thus addressed by …”.
 
-**Word-by-word:** कामं (desire) · प्रार्थयसे (uncertain) · यं (whom) · त्वं (you) · मत्तः (thought (than / from (abl.))) · प्राप्स्यसि (uncertain) · तं (him / that) · नृप (king) · एवमुक्तश्च (uncertain) · रुद्रेण (by Rudra) · श्वेतकिर्मनुजाधिपः (uncertain)
+**Word-by-word:** कामम् (indecl. — at will) · प्रार्थयसे (pres. 2 sg. mid. of pra + √अर्थ् — you ask) · यम् (acc. sg. m. of यद् — whatever) · त्वम् (nom. sg. of त्वद् — you) · मत्तः (abl. sg. of अस्मद् — from me) · प्राप्स्यसि (fut. 2 sg. of √आप् — you shall obtain) · तम् (acc. sg. m. of तद् — that) · नृप (voc. sg. m. — O king) · एवम् (indecl. — thus) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · च (indecl. — and) · रुद्रेण (instr. sg. m. — by Rudra) · श्वेतकिः (printed श्वेतकिर्, read श्वेतकिः; nom. sg. m. — Śvetakī) · मनुजाधिपः (nom. sg. m. — lord of men)
 
 **Imagery, sound & craft:** At 1.249.50 the craft lies in arrangement — “then whatever desire you ask of me, you” set against “then whatever desire you ask of me” gives the verse its contour.
 
@@ -179,7 +179,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** At 1.249.51 the telling itself moves: “performed all exactly as commanded by the Trident-bearer. When”; what has happened is “performed all exactly as commanded by the Trident-bearer. When the twelfth year was completed, Maheśvara …”.
 
-**Word-by-word:** तथा (so / thus) · चकार (made) · तत्सर्वं (all that (acc.)) · यथोक्तं (as said) · शूलपाणिना (uncertain) · पूर्णे (f. a flood (loc. sg.)) · तु (but / indeed) · द्वादशे (twelve (loc. sg.)) · वर्षे (in the year (loc.)) · पुनरायान्महेश्वरः (again (f. nom. / instr. sg.) + who / which (f.) (acc. sg. (sandhi)) + m. a great lord (m. nom. sg.))
+**Word-by-word:** तथा (indecl. — so) · चकार (perfect 3 sg. of √कृ — did) · तत् (acc. sg. n. of तद् — that) · सर्वम् (acc. sg. n. — all) · यथोक्तम् (indecl. — as commanded) · शूलपाणिना (instr. sg. m. of शूलपाणि — by the trident-bearer) · पूर्णे (pp. loc. sg. n. of √पॄ — completed) · तु (indecl. — indeed) · द्वादशे (loc. sg. n. — twelfth) · वर्षे (loc. sg. n. — year) · पुनः (indecl. — again) · आयात् (aorist 3 sg. of आ + √या — came) · महेश्वरः (nom. sg. m. — great lord)
 
 **Imagery, sound & craft:** 1.249.51 works mainly through speech and report: “performed all exactly as commanded by the Trident-bearer” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -195,7 +195,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** The verse (1.249.52) shows Śvetakī in action — “As soon as he beheld the king, Śaṅkara, creator” — in the circumstance “As soon as he beheld the king, Śaṅkara, creator of the worlds, supremely pleased, addressed …”.
 
-**Word-by-word:** दष्टैव (uncertain) · च (and) · स (he / that) · राजानं (king (acc.)) · शङ्करो (uncertain) · लोकभावनः (world + f. demonstration (m. nom. sg.)) · उवाच (said) · परमप्रीतः (exceedingly pleased (m. nom. sg.)) · श्वेतकिं (m. N. of an ancient king (-ṃ)) · नृपसत्तमम् (uncertain)
+**Word-by-word:** दृष्ट्वा (printed दष्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · एव (indecl. — as soon as) · च (indecl. — and) · सः (nom. sg. m. of तद् — he) · राजानम् (acc. sg. m. of राजन् — king) · शङ्करः (nom. sg. m. — Śaṅkara) · लोकभावनः (nom. sg. m. — creator of the worlds) · उवाच (perfect 3 sg. of √वच् — said) · परमप्रीतः (nom. sg. m. — extremely pleased) · श्वेतकिम् (acc. sg. m. — Śvetakī) · नृपसत्तमम् (acc. sg. m. — best of kings)
 
 **Imagery, sound & craft:** The image-field of 1.249.52 is verbal: “As soon as he beheld the king, Śaṅkara” summons the scene by statement, not by figure.
 
@@ -211,7 +211,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** 1.249.53 is narrated action rather than speech: “‘I am gratified, O best of kings, by this”, unfolding as “‘I am gratified, O best of kings, by this deed you have performed today. Yet …”.
 
-**Word-by-word:** तोषितोऽहं (uncertain) · नृपश्रेष्ठ (m. a kind of jujube) · त्वयेहाद्येन (uncertain) · कर्मणा (by the act) · याजनं (sacrificing (acc.)) · ब्राह्मणानां (Brahmin (gen. pl.)) · तु (but / indeed) · विधिदृष्टं (a grammatical rule or precept + seen (-ṃ)) · परन्तप (scorcher of foes (epithet))
+**Word-by-word:** तोषितः (pp. nom. sg. m. of √तुष् — satisfied) · अहम् (nom. sg. of अस्मद् — I) · नृपश्रेष्ठ (voc. sg. m. — best of kings) · त्वया (instr. sg. of त्वद् — by you) · इह (indecl. — here) · अद्य (printed अद्येन, read अद्य; indecl. — today) · कर्मणा (instr. sg. n. of कर्मन् — by deed) · याजनम् (nom. sg. n. — officiating as priest) · ब्राह्मणानाम् (gen. pl. m. — of Brāhmaṇas) · तु (indecl. — indeed) · विधिदृष्टम् (pp. nom. sg. n. of vi + √धा — prescribed by ordinance) · परन्तप (voc. sg. m. — scorcher of foes)
 
 **Imagery, sound & craft:** 1.249.53 works mainly through speech and report: “‘I am gratified, O best of kings, by” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -227,7 +227,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** At 1.249.54 the telling itself moves: “therefore I shall not officiate for you in person”; what has happened is “therefore I shall not officiate for you in person today, O scorcher of foes. However, …”.
 
-**Word-by-word:** अतोऽहं (uncertain) · त्वां (you (acc.)) · स्वयं (himself) · नाद्य (uncertain) · याजयामि (m. a sacrificer + a road (loc. sg.)) · परन्तप (scorcher of foes (epithet)) · ममांशस्तु (my (acc. sg. f.) + f. praise (loc. sg.)) · क्षितितले (n. the surface of the earth (loc. sg.)) · महाभागो (f. N. of Dākṣāyaṇī in Mahâlaya (voc. / m. nom. sg.)) · द्विजोत्तमः (best of twice-born (m. nom. sg.))
+**Word-by-word:** अतः (indecl. — therefore) · अहम् (nom. sg. of अस्मद् — I) · त्वाम् (acc. sg. of त्वद् — you) · स्वयम् (indecl. — myself) · नाद्य (indecl. — not today) · याजयामि (caus. pres. 1 sg. of √यज् — I officiate) · परन्तप (voc. sg. m. — scorcher of foes) · मम (gen. sg. of अस्मद् — my) · अंशः (nom. sg. m. — share) · तु (indecl. — but) · क्षितितले (loc. sg. n. — on the surface of the earth) · महाभागः (printed महाभागो, read महाभागः; nom. sg. m. — illustrious) · द्विजोत्तमः (nom. sg. m. — best of the twice-born)
 
 **Imagery, sound & craft:** The verse's picture at 1.249.54 rests on the concrete phrase “therefore I shall not officiate for you in”, held against “therefore I shall not officiate for you in person today”.
 
@@ -243,7 +243,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** What happens at 1.249.55: “he shall officiate for you at my command, O” — the narration presents the narration amid “famed as Durvāsas; he shall officiate for you at my command, O king of mighty …”.
 
-**Word-by-word:** दुर्वासा (bad / hard + m. perfuming (f. nom. / instr. sg.)) · इति (thus) · विख्यातः (f. fame (m. nom. sg.)) · स (he / that) · हि (for / indeed) · त्वां (you (acc.)) · याजयिष्यति (he will officiate) · मन्नियोगान्महातेजाः (uncertain) · संभाराः (provisions / materials) · संभ्रियन्तु (uncertain) · ते (they / your)
+**Word-by-word:** दुर्वासाः (printed दुर्वासा, read दुर्वासाः; nom. sg. m. — Durvāsas) · इति (indecl. — thus) · विख्यातः (pp. nom. sg. m. of vi + √ख्या — renowned) · सः (nom. sg. m. of तद् — he) · हि (indecl. — for) · त्वाम् (acc. sg. of त्वद् — for you) · याजयिष्यति (caus. fut. 3 sg. of √यज् — shall officiate) · मन्नियोगात् (abl. sg. m. — at my command) · महातेजाः (nom. sg. m. — of great splendour) · संभाराः (nom. pl. m. — requisites) · संभ्रियन्तु (pres. pass. imper. 3 pl. of sam + √भृ — let them be gathered) · ते (gen. sg. of त्वद् — your)
 
 **Imagery, sound & craft:** 1.249.55 works mainly through speech and report: “he shall officiate for you at my command” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -259,7 +259,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** 1.249.56 is narrated action rather than speech: “Hearing those words uttered by Rudra, he returned to”, unfolding as “Hearing those words uttered by Rudra, he returned to his own city and again assembled …”.
 
-**Word-by-word:** एतच्छुत्वा (having heard this) · तु (but / indeed) · वचनं (words (acc.)) · रुद्रेण (by Rudra) · समुदाहतम् (together + up + f. hitting (acc. sg.)) · स्वपुरं (own + not / un- + city) · पुनरागम्य (uncertain) · संभारान्युनरार्जयत् (uncertain)
+**Word-by-word:** एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — then) · वचनम् (acc. sg. n. — speech) · रुद्रेण (instr. sg. m. — by Rudra) · समुदाहृतम् (printed समुदाहतम्, read समुदाहृतम्; pp. acc. sg. n. of sam + ud + ā + √हृ — uttered) · स्वपुरम् (acc. sg. n. — his city) · पुनः (indecl. — again) · आगम्य (gerund of ā + √गम् — having returned) · संभारान् (acc. pl. m. — requisites) · पुनः (printed युनः, read पुनः; indecl. — again) · अर्जयत् (printed रार्जयत्, read अर्जयत्; caus. imperf. 3 sg. of √ऋज् — assembled)
 
 **Imagery, sound & craft:** The image-field of 1.249.56 is verbal: “Hearing those words uttered by Rudra, he returned” summons the scene by statement, not by figure.
 
@@ -275,7 +275,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** At 1.249.57 the telling itself moves: “Then, having gathered the supplies, the ruler of earth”; what has happened is “Then, having gathered the supplies, the ruler of earth approached Rudra once more, and standing …”.
 
-**Word-by-word:** ततः (then) · संभृतसंभारो (uncertain) · भूयो (again / more) · रुद्रमुपागमत् (uncertain) · उवाच (said) · च (and) · महीपालः (uncertain) · प्राञ्जलिः (uncertain) · प्रणतः (f. bending (m. nom. sg.)) · स्थितः (standing) · संभृता (f. collection (f. nom. / instr. sg.)) · मम (my) · संभाराः (provisions / materials) · सर्वोपकरणानि (uncertain) · च (and)
+**Word-by-word:** ततः (indecl. — then) · संभृतसंभारः (printed संभृतसंभारो, read संभृतसंभारः; nom. sg. m. — with requisites assembled) · भूयः (printed भूयो, read भूयः; indecl. — again) · रुद्रम् (acc. sg. m. — Rudra) · उपागमत् (imperf. 3 sg. of upa + ā + √गम् — approached) · उवाच (perfect 3 sg. of √वच् — said) · च (indecl. — and) · महीपालः (nom. sg. m. — king) · प्राञ्जलिः (nom. sg. m. — with folded palms) · प्रणतः (pp. nom. sg. m. of pra + √नम् — bowed) · स्थितः (pp. nom. sg. m. of √स्था — standing) · संभृताः (printed संभृता, read संभृताः; pp. nom. pl. m. of sam + √भृ — assembled) · मम (gen. sg. of अस्मद् — my) · संभाराः (nom. pl. m. — requisites) · सर्वोपकरणानि (nom. pl. n. — all implements) · च (indecl. — and)
 
 **Imagery, sound & craft:** At 1.249.57 the craft lies in arrangement — “Then, having gathered the supplies, the ruler of” set against “the ruler of earth approached Rudra once more” gives the verse its contour.
 
@@ -291,7 +291,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** 1.249.58 proceeds by report: “by your grace, O Mahādeva, let my consecration take place tomorrow.’ Hearing these words of …”, crystallised in “grace, O Mahādeva, let my consecration take place tomorrow.’”.
 
-**Word-by-word:** त्वत्प्रसादान्महादेव (uncertain) · श्वो (uncertain) · मे (my / to me) · दीक्षा (f. preparation or consecration for a religious ceremony) · भवेदिति ('it would be' — thus) · एतच्छुत्वा (having heard this) · तु (but / indeed) · वचनं (words (acc.)) · तस्य (of him / its) · राज्ञो (by the king (voc. / m. nom. sg.)) · महात्मनः (of the great-souled one)
+**Word-by-word:** त्वत्प्रसादात् (abl. sg. m. — by your grace) · महादेव (voc. sg. m. — O Mahādeva) · श्वः (printed श्वो, read श्वः; indecl. — tomorrow) · मे (gen. sg. of अस्मद् — my) · दीक्षा (nom. sg. f. — initiation) · भवेत् (opt. 3 sg. of √भू — may be) · इति (indecl. — thus) · एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — then) · वचनम् (acc. sg. n. — speech) · तस्य (gen. sg. m. of तद् — of that) · राज्ञः (printed राज्ञो, read राज्ञः; gen. sg. m. of राजन् — of the king) · महात्मनः (gen. sg. m. of महात्मन् — great-souled)
 
 **Imagery, sound & craft:** At 1.249.58 the craft lies in arrangement — “by your grace, O Mahādeva, let my consecration” set against “by your grace” gives the verse its contour.
 
@@ -307,7 +307,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** What happens at 1.249.59: “‘This illustrious king is Śvetakī, O best of twice-born” — the narration presents Rudra amid “Rudra summoned Durvāsas and spoke to him: ‘This illustrious king is Śvetakī, O best of …”.
 
-**Word-by-word:** दुर्वाससं (bad / hard + garment (acc. sg.)) · समाहूय (having summoned) · रुद्रो (Rudra (voc. / m. nom. sg.)) · वचनमब्रवीत् (words (acc. sg.) + said) · एष (this one) · राजा (king) · महाभागः (f. N. of Dākṣāyaṇī in Mahâlaya (m. nom. sg.)) · श्वेतकिर्द्धिजसत्तम (uncertain)
+**Word-by-word:** दुर्वाससम् (acc. sg. m. — Durvāsas) · समाहूय (gerund of sam + ā + √ह्वे — having summoned) · रुद्रः (printed रुद्रो, read रुद्रः; nom. sg. m. — Rudra) · वचनम् (acc. sg. n. — speech) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · राजा (nom. sg. m. — king) · महाभागः (nom. sg. m. — illustrious) · श्वेतकिः (printed श्वेतकिर्, read श्वेतकिः; nom. sg. m. — Śvetakī) · द्विजसत्तमः (printed द्धिजसत्तम, read द्विजसत्तमः; nom. sg. m. — best of the twice-born)
 
 **Imagery, sound & craft:** The image-field of 1.249.59 is verbal: “‘This illustrious king is Śvetakī, O best of” summons the scene by statement, not by figure.
 
@@ -323,7 +323,7 @@ The range opens at 1.249.41, where Śvetakī are placed before us in “King Śv
 
 **What happens:** The verse (1.249.60) shows Rudra in action — “replied to Rudra, ‘So be it!’” — in the circumstance “officiate for this monarch at my command, O chief of Brāhmaṇas.’ And the sage replied …”.
 
-**Word-by-word:** एनं (a pronom. base (acc. sg.)) · याजय (who / which (f.) + victory) · विप्रेनद्र (sage / Brahmin (by (instr.)) + accord. to some in AV. xi) · मन्नियोगेन (uncertain) · भूमिपम् (m. ‘earth-protector’ (acc. sg.)) · बाढमित्येव (uncertain) · वचनं (words (acc.)) · रुद्रं (Rudra (acc. sg.)) · त्वृषिरुवाच (uncertain) · ह (indeed)
+**Word-by-word:** एनम् (acc. sg. m. of इदम् — him) · याजय (caus. imper. 2 sg. of √यज् — officiate for) · विप्रेन्द्र (printed विप्रेनद्र, read विप्रेन्द्र; voc. sg. m. — O chief of Brāhmaṇas) · मन्नियोगेन (instr. sg. m. — at my command) · भूमिपम् (acc. sg. m. — king) · बाढम् (indecl. — yes) · इति (indecl. — thus) · एव (indecl. — indeed) · वचनम् (acc. sg. n. — word) · रुद्रम् (acc. sg. m. — Rudra) · ऋषिः (printed त्वृषिर्, read ऋषिः; nom. sg. m. — the sage) · उवाच (perfect 3 sg. of √वच् — said) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** At 1.249.60 the craft lies in arrangement — “officiate for this monarch at my command, O” set against “O chief of Brāhmaṇas.’ And the sage replied to Rudra” gives the verse its contour.
 

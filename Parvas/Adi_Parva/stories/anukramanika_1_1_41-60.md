@@ -29,7 +29,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The author enters the narrative of his own composition: Vyāsa — pure, rule-steadfast, tranquil-souled, abiding in tapas — contemplated, through dharma, the whole course of the Bhārata.
 
-**Word-by-word:** शुचिः (nom. sg. m. — pure) · सनियमः (nom. sg. m. — with restraints) · व्यासः (nom. sg. m. — Vyāsa) · शान्तात्मा (nom. sg. m. — of calmed self) · तपसि स्थितः (loc. sg. n. + pp. nom. sg. m. — standing in austerity) · भारतस्य इतिहासस्य (gen. sg. m. — of the Bhārata history) · धर्मेण (instr. sg. m. — by dharma) · अन्वीक्ष्य (gerund of अनु + वि + √ईक्ष् — having examined) · ताम् गतिम् (acc. sg. f. — that course, that state)
+**Word-by-word:** शुचिः (nom. sg. m. — pure) · सनियमः (nom. sg. m. — with restraints) · व्यासः (nom. sg. m. — Vyāsa) · शान्तात्मा (nom. sg. m. — of calmed self) · तपसि (loc. sg. n. — in austerity) · स्थितः (pp. nom. sg. m. of √स्था — standing) · भारतस्य (gen. sg. m. — of the Bhārata) · इतिहासस्य (gen. sg. m. — of the history) · धर्मेण (instr. sg. m. — by dharma) · अन्वीक्ष्य (gerund of अनु + वि + √ईक्ष् — having examined) · ताम् (acc. sg. f. — that) · गतिम् (acc. sg. f. — course, state)
 
 **Imagery, sound & craft:** The verse establishes the epic's composition as yogic vision, not literary invention. Four adjectives of discipline — purity, observance, tranquility, austerity — tune the seer like an instrument before the seeing begins; *anvīkṣya*, "having looked along," makes dharma itself the lens. The word *gatim* — course, trajectory — promises motion known in advance: Vyāsa does not invent the story's path, he beholds it whole.
 
@@ -47,7 +47,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** One compressed action: entering yoga through knowledge, he saw everything — to its very end.
 
-**Word-by-word:** प्रविश्य (gerund of प्र + √विश् — having entered) · योगम् (acc. sg. m. — yoga) · ज्ञानेन (instr. sg. n. — by knowledge) · सः (nom. sg. m. — he) · अपश्यत् (imperfect 3 sg. of √पश्? √दृश् — saw) · सर्वम् (acc. sg. n. — all) · अन्ततः (indecl. — from within, at the end)
+**Word-by-word:** प्रविश्य (gerund of प्र + √विश् — having entered) · योगम् (acc. sg. m. — yoga) · ज्ञानेन (instr. sg. n. — by knowledge) · सः (nom. sg. m. — he) · अपश्यत् (imperfect 3 sg. of √दृश् — saw) · सर्वम् (acc. sg. n. — all) · अन्ततः (indecl. — from within, at the end)
 
 **Imagery, sound & craft:** The verse is a single breath: *praviśya* (having entered), instrument (*jñānena*, by knowledge), vision (*apaśyat*, he saw), totality (*sarvam antataḥ*, all, to the end). The adverb *antataḥ* — "finally, to the limit" — carries the epic's scope in one word: the vision runs from the first darkness to the last dissolution, nothing outside it. The brevity itself performs mastery — what took a hundred thousand verses to tell is seen in an instant.
 
@@ -65,7 +65,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The vision's first object: darkness everywhere, light nowhere — and then, a single Mighty Egg, the imperishable seed of all creatures.
 
-**Word-by-word:** निष्प्रभे (loc. sg. n. — without radiance) · अस्मिन् (loc. sg. n. — in this) · निरालोके (loc. sg. n. — without light) · सर्वतः (indecl. — on all sides) · तमसा वृते (instr. sg. n. + pp. loc. sg. n. of √वृ — covered by darkness) · बृहदण्डम् (nom. sg. n. — the great egg) · अभूत् (imperfect 3 sg. of √भू — there was) · एकम् (nom. sg. n. — one) · प्रजानाम् बीजम् (nom. sg. n. — seed of creatures) · अव्ययम् (nom. sg. n. — imperishable)
+**Word-by-word:** निष्प्रभे (loc. sg. n. — without radiance) · अस्मिन् (loc. sg. n. — in this) · निरालोके (loc. sg. n. — without light) · सर्वतः (indecl. — on all sides) · तमसा (instr. sg. n. — by darkness) · वृते (pp. loc. sg. n. of √वृ — covered) · बृहदण्डम् (nom. sg. n. — the great egg) · अभूत् (aorist 3 sg. of √भू — there was) · एकम् (nom. sg. n. — one) · प्रजानाम् (gen. pl. f. — of creatures) · बीजम् (nom. sg. n. — seed) · अव्ययम् (nom. sg. n. — imperishable)
 
 **Imagery, sound & craft:** The verse is the cosmogonic pivot: three privatives — splendor-less, light-less, darkness-enveloped — then the Egg *becomes* (*abhūt*). *Aṇḍa*, the Egg, is the classical Vedic image of the universe's origin, and *bīja*, seed, pairs it with agriculture: the world is both hatched and grown. The darkness is total (*sarvataḥ*, "from every side") so that the Egg's emergence is the first event — before gods, before time, there is this one round germ.
 
@@ -83,7 +83,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The Egg is named the great divine originating cause at the age's dawn — and within it is *heard* the True Light, eternal Brahman.
 
-**Word-by-word:** युगस्य आदिनिमित्तम् (nom. sg. n. — the first cause of the age) · तत् महत् दिव्यम् (nom. sg. n. — that great, divine) · प्रचक्षत (present 3 pl. middle of प्र + √चक्ष् — they call) · यस्मिन् (printed व्यस्मिन्; loc. sg. n. — in which) · तत् श्रूयते (printed छूयते; passive 3 sg. of √श्रु — is heard) · सत्यम् ज्योतिः (nom. sg. n. — true light) · ब्रह्म सनातनम् (nom. sg. n. — eternal Brahman)
+**Word-by-word:** युगस्य (gen. sg. n. — of the age) · आदिनिमित्तम् (nom. sg. n. — the first cause) · तत् (nom. sg. n. — that) · महत् (nom. sg. n. — great) · दिव्यम् (nom. sg. n. — divine) · प्रचक्षत (present 3 pl. middle of प्र + √चक्ष् — they call) · यस्मिन् (printed व्यस्मिन्; loc. sg. n. — in which) · तत् (nom. sg. n. — that) · श्रूयते (printed छूयते; pres. pass. 3 sg. of √श्रु — is heard) · सत्यम् (nom. sg. n. — true) · ज्योतिः (nom. sg. n. — light) · ब्रह्म (nom. sg. n. — Brahman) · सनातनम् (nom. sg. n. — eternal)
 
 **Imagery, sound & craft:** The verse identifies the Egg with Brahman: within it is *heard* the True Light. *Śrūyate* — "is heard" — is the Vedic verb of revelation (*śruti*, scripture, is literally "the heard"): the Egg contains the revealed truth as sound within form. *Satyaṃ jyotiḥ* — "True Light" — fuses truth and luminosity: Brahman is not inferred but beheld, a light that is also veracity. The proclamation voice — "they proclaim" — enrolls the seers' tradition as witness.
 
@@ -101,7 +101,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The cosmogony reaches its limit-description: wondrous, unthinkable, everywhere same — the unmanifest subtle cause of the nature of being and non-being both.
 
-**Word-by-word:** अद्भुतम् च अपि (nom. sg. n. — and wondrous too) · अचिन्त्यम् (nom. sg. n. — inconceivable) · सर्वत्र (indecl. — everywhere) · समताम् (acc. sg. f. — equality) · मतम् (pp. nom. sg. n. of √मन् — thought) · अव्यक्तम् (nom. sg. n. — unmanifest) · कारणम् (nom. sg. n. — cause) · सूक्ष्मम् (nom. sg. n. — subtle) · यत् तत् (nom. sg. n. — that which) · सदसदात्मकम् (nom. sg. n. — having being and non-being as its nature)
+**Word-by-word:** अद्भुतम् (nom. sg. n. — wondrous) · च (indecl. — and) · अपि (indecl. — too) · अचिन्त्यम् (nom. sg. n. — inconceivable) · च (indecl. — and) · सर्वत्र (indecl. — everywhere) · समताम् (acc. sg. f. — equality) · मतम् (pp. nom. sg. n. of √मन् — thought) · अव्यक्तम् (nom. sg. n. — unmanifest) · कारणम् (nom. sg. n. — cause) · सूक्ष्मम् (printed सूक्षमम्; nom. sg. n. — subtle) · यत् (nom. sg. n. — which) · तत् (nom. sg. n. — that) · सदसदात्मकम् (nom. sg. n. — having being and non-being as its nature)
 
 **Imagery, sound & craft:** The verse is the climax of the cosmogonic description: the cause is unmanifest, subtle, beyond thought, of the nature of both being and non-being — the same Vedāntic formulation as the invocation at 1.1.30 (*sad-asataḥ param*). *Samatām gatam*, "gone to sameness everywhere," gives the cause an even, ocean-like stillness before anything stirs. The paradox is deliberate: the origin precedes the categories it will produce, so it can be described only by negating them in pairs.
 
@@ -119,7 +119,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** Inside the Egg, the creators are born: the Grandsire Brahmā, sole lord of creatures, preceptor of the gods — with Sthāṇu, Manu, Ka, and Parameṣṭhin.
 
-**Word-by-word:** यस्मिन् (loc. sg. n. — in whom) · पितामहः जज्ञे (perfect 3 sg. middle of √जन् — the Grandfather was born) · प्रभुः (nom. sg. m. — the lord) · एकः प्रजापतिः (nom. sg. m. — the one lord of creatures) · ब्रह्मा (nom. sg. m. — Brahmā) · सुरगुरुः (nom. sg. m. — teacher of the gods) · स्थाणुः (nom. sg. m. — the steadfast one, Śiva) · मनुः (nom. sg. m. — Manu) · कः (nom. sg. m. — Ka) · परमेष्ठी (nom. sg. m. — the supreme abode) · अथ (indecl. — then)
+**Word-by-word:** यस्मिन् (loc. sg. n. — in whom) · पितामहः (nom. sg. m. — the Grandfather) · जज्ञे (perfect 3 sg. middle of √जन् — was born) · प्रभुः (nom. sg. m. — the lord) · एकः (nom. sg. m. — the one) · प्रजापतिः (nom. sg. m. — lord of creatures) · ब्रह्मा (nom. sg. m. — Brahmā) · सुरगुरुः (nom. sg. m. — teacher of the gods) · स्थाणुः (nom. sg. m. — the steadfast one, Śiva) · मनुः (nom. sg. m. — Manu) · कः (nom. sg. m. — Ka) · परमेष्ठी (nom. sg. m. — the supreme abode) · अथ (indecl. — then)
 
 **Imagery, sound & craft:** The verse is a roll-call of cosmic creators born of the Egg: Brahmā, Śiva-as-Sthāṇu, Manu, Ka (a Prajāpati name), Parameṣṭhin. The genealogy of the divine hierarchy begins with a catalogue — names as worlds coming into being. *Ekaḥ prabhuḥ*, "the one lord," holds the plurality under a single sovereignty: many creators, one source.
 
@@ -137,7 +137,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The enumeration continues: Dakṣa son of Pracetas, his seven sons, and thereafter the twenty-one lords of creatures arising.
 
-**Word-by-word:** प्राचेतसः (nom. sg. m. — descendant of Pracetas) · तथा (indecl. — likewise) · दक्षः (nom. sg. m. — Dakṣa) · दक्षपुत्राः च सप्त वै (nom. pl. m. — and the seven sons of Dakṣa indeed) · ततः (indecl. — then) · प्रजानाम् पतयः (nom. pl. m. — lords of creatures) · प्राभवन् (imperfect 3 pl. of प्र + √भू — arose) · एकविंशतिः (nom. sg. f. — twenty-one)
+**Word-by-word:** प्राचेतसः (nom. sg. m. — descendant of Pracetas) · तथा (indecl. — likewise) · दक्षः (nom. sg. m. — Dakṣa) · दक्षपुत्राः (nom. pl. m. — sons of Dakṣa) · च (indecl. — and) · सप्त (nom. pl. m. — seven) · वै (indecl. — indeed) · ततः (indecl. — then) · प्रजानाम् (gen. pl. f. — of creatures) · पतयः (nom. pl. m. — lords) · प्राभवन् (imperfect 3 pl. of प्र + √भू — arose) · एकविंशतिः (nom. sg. f. — twenty-one)
 
 **Imagery, sound & craft:** The verse continues the genealogical enumeration: Dakṣa, his seven sons, the twenty-one Prajāpatis. The numbers are schematic — seven, twenty-one — the epic orders the divine world in sets, as a census orders a kingdom. *Prābhavan*, "they came into being," echoes the Egg's *abhūt*: creation proceeds by successive becomings, each list a wave from the same sea.
 
@@ -155,7 +155,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** Head of the census stands the Puruṣa of immeasurable soul, whom all sages know — then the Viśvedevas, Ādityas, Vasus, and the twin Aśvins.
 
-**Word-by-word:** पुरुषः च (nom. sg. m. — and the Person) · अप्रमेयात्मा (nom. sg. m. — of immeasurable self) · यम् (acc. sg. m. — whom) · सर्वम् (acc. sg. m. — all) · ऋषयः विदुः (perfect 3 pl. of √विद् — the sages know) · विश्वेदेवाः तथा (nom. pl. m. — the Viśvedevas likewise) · आदित्याः (nom. pl. m. — the Ādityas) · वसवः अथ (nom. pl. m. — the Vasus then) · अश्विनौ अपि (nom. dual m. — the Aśvins too)
+**Word-by-word:** पुरुषः (nom. sg. m. — the Person) · च (indecl. — and) · अप्रमेयात्मा (nom. sg. m. — of immeasurable self) · यम् (acc. sg. m. — whom) · सर्वम् (acc. sg. m. — all) · ऋषयः (nom. pl. m. — the sages) · विदुः (perfect 3 pl. of √विद् — know) · विश्वेदेवाः (nom. pl. m. — the Viśvedevas) · तथा (indecl. — likewise) · आदित्याः (nom. pl. m. — the Ādityas) · वसवः (nom. pl. m. — the Vasus) · अथ (indecl. — then) · अश्विनौ (nom. dual m. — the Aśvins) · अपि (indecl. — too)
 
 **Imagery, sound & craft:** The verse introduces the Puruṣa — the cosmic Person of the invocation (1.1.29) — followed by the divine classes: Viśvedevas, Ādityas, Vasus, Aśvins. The vision is a complete divine census, but headed by the immeasurable: the one being who exceeds the count crowns the countable hosts. *Yaṃ sarve ṛṣayo viduḥ* — "whom all sages know" — makes knowledge of Puruṣa the sages' common credential.
 
@@ -173,7 +173,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The census completes its middle register: Yakṣas, Sādhyas, Piśācas, Guhyakas, and the Pitṛs — and from them, the learned, disciplined foremost Brahmarṣis.
 
-**Word-by-word:** यक्षाः (nom. pl. m. — yakṣas) · साध्याः (nom. pl. m. — sādhyas) · पिशाचाः च (nom. pl. m. — piśācas) · गुह्यकाः (nom. pl. m. — guhyakas) · पितरः तथा (nom. pl. m. — the Fathers likewise) · ततः (indecl. — then) · प्रसूताः (pp. nom. pl. m. of प्र + √सू — born) · विद्वांसः (printed विद्धांसः; nom. pl. m. — the wise) · शिष्टाः (nom. pl. m. — the disciplined) · ब्रह्मर्षिसत्तमाः (nom. pl. m. — best of the Brahmarṣis)
+**Word-by-word:** यक्षाः (nom. pl. m. — yakṣas) · साध्याः (nom. pl. m. — sādhyas) · पिशाचाः (nom. pl. m. — piśācas) · च (indecl. — and) · गुह्यकाः (nom. pl. m. — guhyakas) · पितरः (nom. pl. m. — the Fathers) · तथा (indecl. — likewise) · ततः (indecl. — then) · प्रसूताः (pp. nom. pl. m. of प्र + √सू — born) · विद्वांसः (printed विद्धांसः; nom. pl. m. — the wise) · शिष्टाः (nom. pl. m. — the disciplined) · ब्रह्मर्षिसत्तमाः (nom. pl. m. — best of the Brahmarṣis)
 
 **Imagery, sound & craft:** The verse completes the divine census: the semi-divine and uncanny classes (Yakṣas, Piśācas, Guhyakas, Pitṛs) and then — pivoting — the foremost Brahmarṣis. The list descends from gods through spirits to seers, so that the seers themselves are part of the creation they behold: the vision includes the visionary's own order. *Śiṣṭāḥ*, "disciplined, cultivated," matches the *śuciḥ sa-niyamaḥ* of verse 41 — the Brahmarṣis are born already ordered.
 
@@ -191,7 +191,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** Many great sages, endowed with all virtues — and then the physical world itself: the waters, heaven, earth, wind, intermediate space, and the quarters.
 
-**Word-by-word:** महर्षयः च बहवः (nom. pl. m. — and many great seers) · सर्वैः गुणैः (instr. pl. m. — with all qualities) · समुदिताः (pp. nom. pl. m. of सम् + उद् + √इ — endowed) · आपः (printed आतो; nom. pl. f. — the waters) · द्यौः (nom. sg. f. — heaven) · पृथिवी (nom. sg. f. — earth) · वायुः (nom. sg. m. — wind) · अन्तरिक्षम् (nom. sg. n. — space) · दिशः तथा (nom. pl. f. — the directions likewise)
+**Word-by-word:** महर्षयः (nom. pl. m. — great seers) · च (indecl. — and) · बहवः (nom. pl. m. — many) · सर्वैः (instr. pl. m. — with all) · गुणैः (instr. pl. m. — qualities) · समुदिताः (pp. nom. pl. m. of सम् + उद् + √इ — endowed) · आपः (printed आतो; nom. pl. f. — the waters) · द्यौः (nom. sg. f. — heaven) · पृथिवी (nom. sg. f. — earth) · वायुः (nom. sg. m. — wind) · अन्तरिक्षम् (nom. sg. n. — space) · दिशः (nom. pl. f. — the directions) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The verse completes the creation list with the physical elements: waters, heaven, earth, wind, space, directions. The vision spans from the transcendent cause (45) through persons to the material frame persons inhabit. The elements arrive in the Vedic order — *āpaḥ* first, the waters, as in the hymns of creation — and *diśaḥ*, the quarters, close the list by giving the world its orientation.
 
@@ -209,7 +209,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** Time itself is born into the vision: years, seasons, months, fortnights, days and nights in due succession — and whatever else exists, all witnessed by the worlds.
 
-**Word-by-word:** संवत्सर ऋतवः (nom. pl. m. — years and seasons) · मासाः (nom. pl. m. — months) · पक्षाः (nom. pl. m. — fortnights) · अहोरात्रयः (nom. pl. m. — days and nights) · क्रमात् (abl. sg. m. — in order) · यत् यत् अन्यत् अपि (nom. sg. n. — whatever else) · तत् सर्वम् (nom. sg. n. — all that) · संभूतम् (pp. nom. sg. n. of सम् + √भू — born) · लोकसाक्षिकम् (nom. sg. n. — witnessed by the world)
+**Word-by-word:** संवत्सर (printed संवत्सर्तवो; nom. sg. m. — year) · ऋतवः (nom. pl. m. — seasons) · मासाः (nom. pl. m. — months) · पक्षाः (nom. pl. m. — fortnights) · अहोरात्रयः (nom. pl. m. — days and nights) · क्रमात् (abl. sg. m. — in order) · यत् (printed यद्यान्यदपि; nom. sg. n. — whatever) · यत् (nom. sg. n. — whatever) · अन्यत् (nom. sg. n. — else) · अपि (indecl. — also) · तत् (nom. sg. n. — that) · सर्वम् (nom. sg. n. — all) · संभूतम् (pp. nom. sg. n. of सम् + √भू — born) · लोकसाक्षिकम् (nom. sg. n. — witnessed by the world)
 
 **Imagery, sound & craft:** The verse introduces time itself as part of the creation — the measures of time are born. The descending scale — year, season, month, fortnight, day-night — ticks the cosmos into rhythm; *kramāt*, "in due succession," stresses order over chaos. The phrase *loka-sākṣikam*, "witnessed by the worlds," gives creation public, cosmic status: this is no private dream of Vyāsa's but the world's own witnessed origin.
 
@@ -227,7 +227,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The counterweight to creation: whatever movable or immovable being is seen — all is gathered back in when the age's dissolution arrives.
 
-**Word-by-word:** यत् इदम् (nom. sg. n. — what here) · दृश्यते (passive 3 sg. of √दृश् — is seen) · किंचित् (nom. sg. n. — anything) · भूतम् (nom. sg. n. — creature) · स्थावरजङ्गमम् (nom. sg. n. — moving and unmoving) · पुनः (indecl. — again) · संक्षिप्यते (passive 3 sg. of सम् + √क्षिप् — is contracted) · सर्वम् जगत् (nom. sg. n. — the whole world) · प्राप्ते युगक्षये (loc. sg. m. — when the dissolution of the age has come)
+**Word-by-word:** यत् (nom. sg. n. — what) · इदम् (nom. sg. n. — here) · दृश्यते (pres. pass. 3 sg. of √दृश् — is seen) · किंचित् (nom. sg. n. — anything) · भूतम् (nom. sg. n. — creature) · स्थावरजङ्गमम् (nom. sg. n. — moving and unmoving) · पुनः (indecl. — again) · संक्षिप्यते (pres. pass. 3 sg. of सम् + √क्षिप् — is contracted) · सर्वम् (nom. sg. n. — whole) · जगत् (nom. sg. n. — world) · प्राप्ते (pp. loc. sg. n. of √प्राप् — when come) · युगक्षये (loc. sg. m. — dissolution of the age)
 
 **Imagery, sound & craft:** The verse states the world's rhythm: creation, dissolution. The universe is gathered back in (*saṃkṣipyate*) at the age's end — the cosmogony is cyclical, an inhalation and exhalation. The pair *sthāvara-jaṅgama*, "standing and going" — plants and animals, still and moving — makes the withdrawal total: nothing visible is exempt. *Punaḥ*, "again," is the cycle's signature word.
 
@@ -245,7 +245,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The recurrence is sealed with a simile: as seasonal signs return identical at each season's turn, so do all existences reappear at the beginnings of the ages.
 
-**Word-by-word:** यथा (indecl. — as) · ऋतुषु (loc. pl. m. — in the seasons) · ऋतुलिङ्गानि (nom. pl. n. — the marks of the seasons) · नानारूपाणि (nom. pl. n. — of many forms) · पर्यये (loc. sg. m. — in their turning) · दृश्यन्ते (passive 3 pl. of √दृश् — are seen) · तानि तानि एव (nom. pl. n. — the very same) · तथा (indecl. — so) · भावाः (nom. pl. m. — states) · युगादिषु (loc. pl. m. — at the beginnings of ages)
+**Word-by-word:** यथा (indecl. — as) · ऋतुषु (loc. pl. m. — in the seasons) · ऋतुलिङ्गानि (printed ऋतुलिङ्गनि; nom. pl. n. — the marks of the seasons) · नानारूपाणि (nom. pl. n. — of many forms) · पर्यये (loc. sg. m. — in their turning) · दृश्यन्ते (pres. pass. 3 pl. of √दृश् — are seen) · तानि (nom. pl. n. — those) · तानि (nom. pl. n. — same) · एव (indecl. — very) · तथा (indecl. — so) · भावाः (nom. pl. m. — states) · युगादिषु (loc. pl. m. — at the beginnings of ages)
 
 **Imagery, sound & craft:** The verse is the simile of recurrence: as seasons return identical, so beings recur at the dawn of each age. The world's forms are eternal in their return. *Tāni tāny eva* — "those, those very ones" — hammers identity through repetition: spring is not like last spring, it *is* last spring. The agricultural year becomes the cosmos' own clock-face.
 
@@ -281,7 +281,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The divine population is numbered in descending cascade: thirty-three thousand, thirty-three hundred, and thirty-three — the creation of the gods, characterized in brief.
 
-**Word-by-word:** त्रयस्त्रिंशत्सहस्राणि (nom. pl. n. — thirty-three thousand) · त्रयस्त्रिंशच्छतानि च (nom. pl. n. — and thirty-three hundred) · त्रयस्त्रिंशत् च (nom. sg. f./n. — and thirty-three) · देवानाम् (gen. pl. m. — of the gods) · सृष्टिः (nom. sg. f. — creation) · संक्षेपलक्षणा (nom. sg. f. — characterized in brief)
+**Word-by-word:** त्रयस्त्रिंशत्सहस्राणि (nom. pl. n. — thirty-three thousand) · त्रयस्त्रिंशच्छतानि (printed त्रयस्तरिंशच्छतानि; nom. pl. n. — thirty-three hundred) · च (indecl. — and) · त्रयस्त्रिंशत् (printed त्रयस्त्रिंशद्य; nom. sg. f. — thirty-three) · च (indecl. — and) · देवानाम् (gen. pl. m. — of the gods) · सृष्टिः (nom. sg. f. — creation) · संक्षेपलक्षणा (nom. sg. f. — characterized in brief)
 
 **Imagery, sound & craft:** The verse gives the schematic number of the gods: 33,000 + 3,300 + 33. The number is a formula of cosmic order — the divine world is vast but numbered. The cascading repetition of *trayaḥ-triṃśat* performs the arithmetic it states, a drum-roll descending by powers of ten; *saṃkṣepa-lakṣaṇā*, "marked in brief," admits the count is a summary-device — the census-taker's shorthand for immensity.
 
@@ -299,7 +299,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The vision turns from cosmos to genealogy: the son of Heaven, then a litany of solar names — Bṛhadbhānu, Eye, Self, Radiant, Savitṛ, Ṛcīka, Arka, Bhānu, Āśāvaha, Ravi.
 
-**Word-by-word:** दिवः पुत्रः (nom. sg. m. — son of Dyu) · बृहद्भानुः (printed बृहद्धानुः; nom. sg. m. — of great radiance) · चक्षुरात्मा (nom. sg. m. — whose self is the eye) · विभावसुः (nom. sg. m. — Vibhāvasu) · सविता (nom. sg. m. — Savitar) · सः (nom. sg. m. — he) · ऋचीकः (nom. sg. m. — Ṛcīka) · अर्कः (nom. sg. m. — Arka) · भानुः (nom. sg. m. — Bhānu) · आशावहः (nom. sg. m. — Āśāvaha) · रविः (nom. sg. m. — Ravi, the sun)
+**Word-by-word:** दिवः (gen. sg. m. — of Heaven) · पुत्रः (nom. sg. m. — son) · बृहद्भानुः (printed बृहद्धानुः; nom. sg. m. — of great radiance) · चक्षुरात्मा (printed वक्षुरात्मा; nom. sg. m. — whose self is the eye) · विभावसुः (nom. sg. m. — Vibhāvasu) · सविता (nom. sg. m. — Savitar) · सः (nom. sg. m. — he) · ऋचीकः (nom. sg. m. — Ṛcīka) · अर्कः (printed ऽ्को; nom. sg. m. — Arka) · भानुः (nom. sg. m. — Bhānu) · आशावहः (nom. sg. m. — Āśāvaha) · रविः (nom. sg. m. — Ravi, the sun)
 
 **Imagery, sound & craft:** The verse is a list of solar names — epithets of the Sun as a single deity with many forms. The genealogy of light begins: the Sun's many names are his sons or aspects. The catalogue slows the vision to a chant — ten names like ten beads on a rosary, each a different facet of radiance. *Cakṣuḥ* and *ātmā* — Eye and Self — are the theologically loaded beads: the Sun sees all and is the self of all.
 
@@ -317,7 +317,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The solar names are gathered into a family: all sons of Vivasvat, Manu the youngest among them — and Devabhrāj's son remembered as Subhrāj.
 
-**Word-by-word:** पुत्राः विवस्वतः (nom. pl. m. — sons of Vivasvat) · सर्वे (nom. pl. m. — all) · मनुः तेषाम् (nom. sg. m. — Manu among them) · तथा अवरः (nom. sg. m. — and the later one) · देवभ्राट् (printed देवभ्राट्र; nom. sg. m. — Devabhrāj) · तनयः तस्य (nom. sg. m. — his son) · सुभ्राट् इति (nom. sg. m. — as Subhrāj) · ततः स्मृतः (pp. nom. sg. m. of √स्मृ — then remembered, called)
+**Word-by-word:** पुत्राः (nom. pl. m. — sons) · विवस्वतः (gen. sg. m. — of Vivasvat) · सर्वे (nom. pl. m. — all) · मनुः (nom. sg. m. — Manu) · तेषाम् (gen. pl. m. — among them) · तथा (indecl. — and) · अवरः (nom. sg. m. — the later one) · देवभ्राट् (printed देवभ्राट्र; nom. sg. m. — Devabhrāj) · तनयः (nom. sg. m. — son) · तस्य (gen. sg. m. — his) · सुभ्राट् (nom. sg. m. — Subhrāj) · इति (indecl. — thus) · ततः (indecl. — then) · स्मृतः (pp. nom. sg. m. of √स्मृ — remembered, called)
 
 **Imagery, sound & craft:** The verse is the hinge of the solar genealogy: Vivasvat's sons, with Manu the youngest — Manu, the progenitor of the human race, will lead to the epic's kings. Subhrāj continues the line. The youngest-son motif quietly does epic work: as the youngest of the Pāṇḍavas will carry the story's future, the youngest of the Sun's sons founds the human line — the lastborn as heir.
 
@@ -335,7 +335,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** Subhrāj begets three sons rich in progeny and learning — named, pointedly, Ten-Lights, Hundred-Lights, and Thousand-Lights.
 
-**Word-by-word:** सुभ्राजः (gen. sg. m. — of Subhrāj) · तु (indecl. — but) · त्रयः पुत्राः (nom. pl. m. — three sons) · प्रजावन्तः (nom. pl. m. — with offspring) · बहुश्रुताः (nom. pl. m. — very learned) · दशज्योतिः (nom. sg. m. — Daśajyotis) · शतज्योतिः (nom. sg. m. — Śatajyotis) · सहस्रज्योतिः एव च (nom. sg. m. — and Sahasrajyotis indeed)
+**Word-by-word:** सुभ्राजः (gen. sg. m. — of Subhrāj) · तु (indecl. — but) · त्रयः (nom. pl. m. — three) · पुत्राः (nom. pl. m. — sons) · प्रजावन्तः (nom. pl. m. — with offspring) · बहुश्रुताः (nom. pl. m. — very learned) · दशज्योतिः (nom. sg. m. — Daśajyotis) · शतज्योतिः (nom. sg. m. — Śatajyotis) · सहस्रज्योतिः (nom. sg. m. — Sahasrajyotis) · एव (indecl. — indeed) · च (indecl. — and)
 
 **Imagery, sound & craft:** The names encode arithmetic: Ten-Lights, Hundred-Lights, Thousand-Lights — the genealogy's numbers escalate, promising the multiplication of progeny. The sons are *jyotis*, lights, still — the solar substance persists in the names even as the line approaches men. *Prajāvantaḥ*, "possessed of progeny," states the promise the names make: these lights will multiply.
 
@@ -353,7 +353,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The arithmetic pays out: ten thousand sons to high-souled Daśajyoti, and ten times as many again to Śatajyoti.
 
-**Word-by-word:** दशपुत्रसहस्राणि (nom. pl. n. — ten thousand sons) · दशज्योतेः महात्मनः (gen. sg. m. — of the great-souled Daśajyotis) · ततः दशगुणाः च अन्ये (nom. pl. m. — and ten times as many others) · शतज्योतेः इह आत्मजाः (nom. pl. m. — sons of Śatajyotis here)
+**Word-by-word:** दशपुत्रसहस्राणि (nom. pl. n. — ten thousand sons) · दशज्योतेः (gen. sg. m. — of Daśajyotis) · महात्मनः (gen. sg. m. — of the great-souled) · ततः (indecl. — then) · दशगुणाः (nom. pl. m. — ten times) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · शतज्योतेः (gen. sg. m. — of Śatajyotis) · इह (indecl. — here) · आत्मजाः (nom. pl. m. — sons)
 
 **Imagery, sound & craft:** The verse continues the arithmetic: ten thousand, then ten times as many. The genealogical numbers swell, marking the scale of the lineages. The escalating *daśaguṇa* — "tenfold" — is the epic's favorite multiplier: each generation a decimal order larger, until genealogy becomes demography and the lineages of verse 60 are inevitable.
 
@@ -371,7 +371,7 @@ After the invocation, the epic turns to its own genesis. Sauti tells how Vyāsa,
 
 **What happens:** The escalation completes — ten times as many again from Sahasrajyoti — and the payoff lands: from them sprang this Kuru lineage, of the Yadus, and of Bharata.
 
-**Word-by-word:** भूयः (indecl. — furthermore) · ततः दशगुणाः (nom. pl. m. — ten times that) · सहस्रज्योतिषः सुताः (nom. pl. m. — sons of Sahasrajyotis) · तेभ्यः (abl. pl. m. — from them) · अयम् (nom. sg. m. — this) · कुरुवंशः च (nom. sg. m. — and the Kuru lineage) · यदूनाम् (gen. pl. m. — of the Yadus) · भरतस्य च (gen. sg. m. — and of Bharata)
+**Word-by-word:** भूयः (indecl. — furthermore) · ततः (indecl. — then) · दशगुणाः (nom. pl. m. — ten times) · सहस्रज्योतिषः (gen. sg. m. — of Sahasrajyotis) · सुताः (nom. pl. m. — sons) · तेभ्यः (abl. pl. m. — from them) · अयम् (nom. sg. m. — this) · कुरुवंशः (nom. sg. m. — the Kuru lineage) · च (indecl. — and) · यदूनाम् (gen. pl. m. — of the Yadus) · भरतस्य (gen. sg. m. — of Bharata) · च (indecl. — and)
 
 **Imagery, sound & craft:** The verse is the genealogical payoff: the solar line leads to the Kuru lineage, the Yadu lineage, and Bharata — the epic's own houses. The vision has arrived at the story's protagonists. *Ayaṃ*, "this," points with a finger: the lineage of the book in hand descends from the Sun through these lights. Cosmogony and dynastic history are one continuous descent.
 

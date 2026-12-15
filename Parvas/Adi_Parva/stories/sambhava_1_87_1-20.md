@@ -22,7 +22,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Vasumanas asks whether he has a world renowned in heaven or mid-region, deeming Yayāti a true knower of dharma's field.
 
-**Word-by-word:** पृच्छामि (pres. 1 sg. — I ask) · त्वाम् (acc. sg. — you) · वसुमान् (voc. sg. m. — O Vasumān) · औषदश्विः (voc. sg. m. — O Auṣadāśvi; printed औषदश्विर्) · यदि (indecl. — if) · अस्ति (pres. 3 sg. of √as — is) · लोकः (nom. sg. m. — world) · दिवि (loc. sg. f. — in heaven) · मे (gen. sg. — my) · नरेन्द्र (voc. sg. m. — O lord of men) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · प्रथितः (nom. sg. m. — famed) · महात्मन् (voc. sg. m. — O great soul) · क्षेत्रज्ञम् (acc. sg. m. — knower of the field) · त्वाम् (acc. sg. — you) · तस्य (gen. sg. m. — of that) · धर्मस्य (gen. sg. m. — dharma) · मन्ये (pres. 1 sg. — I consider)
+**Word-by-word:** पृच्छामि (pres. 1 sg. — I ask) · त्वाम् (acc. sg. — you) · वसुमान् (nom. sg. m. — O Vasumān) · औषदश्विः (nom. sg. m. — O Auṣadāśvi; printed औषदश्विर्) · यदि (indecl. — if) · अस्ति (pres. 3 sg. of √as — is) · लोकः (nom. sg. m. — world) · दिवि (loc. sg. f. — in heaven) · मे (gen. sg. — my) · नरेन्द्र (voc. sg. m. — O lord of men) · यदि (indecl. — if) · अन्तरिक्षे (loc. sg. n. — in the atmosphere) · प्रथितः (nom. sg. m. — famed) · महात्मन् (voc. sg. m. — O great soul) · क्षेत्रज्ञम् (acc. sg. m. — knower of the field) · त्वाम् (acc. sg. — you) · तस्य (gen. sg. m. — of that) · धर्मस्य (gen. sg. m. — dharma) · मन्ये (pres. 1 sg. — I consider)
 
 **Imagery, sound & craft:** The formula question arrives with a name and patronymic attached, a lineage presenting itself for audit.
 
@@ -54,7 +54,7 @@ Vasumanas asks whether he has a world renowned in heaven or mid-region (1.87.1) 
 
 **What happens:** Vasumanas gives him those worlds — 'fall not into the abyss' — bids him buy them even for a blade of grass if a gift is tainted in his eyes.
 
-**Word-by-word:** तान् (acc. pl. m. — them) · ते (gen. sg. — to you) · ददानि (pres. 1 sg. — I give) · मा (indecl. — do not) · प्रपत (imper. 2 sg. — fall) · प्रपातम् (acc. sg. m. — fall) · ये (nom. pl. m. — which) · मे (gen. sg. — my) · लोकाः (nom. pl. m. — worlds) · तव (gen. sg. — your) · ते (nom. pl. m. — they) · वै (indecl. — indeed) · भवन्तु (imper. 3 pl. of √bhū — let them be) · क्रीणीष्व (imper. 2 sg. of √krī — buy) · एतान् (acc. pl. m. — these) · तृणकेन (instr. sg. n. — with a blade of grass) · अपि (indecl. — even) · राजन् (voc. sg. m. — O king) · प्रतिग्रहः (nom. sg. m. — acceptance of gift) · ते (gen. sg. — your) · यदि (indecl. — if) · धीमन् (voc. sg. m. — O wise one) · प्रदुष्टः (nom. sg. m. — corrupted)
+**Word-by-word:** तान् (acc. pl. m. — them) · ते (gen. sg. — to you) · ददानि (imper. 1 sg. — I give) · मा (indecl. — do not) · प्रपत (imper. 2 sg. — fall) · प्रपातम् (acc. sg. m. — fall) · ये (nom. pl. m. — which) · मे (gen. sg. — my) · लोकाः (nom. pl. m. — worlds) · तव (gen. sg. — your) · ते (nom. pl. m. — they) · वै (indecl. — indeed) · भवन्तु (imper. 3 pl. of √bhū — let them be) · क्रीणीष्व (imper. 2 sg. of √krī — buy) · एतान् (acc. pl. m. — these) · तृणकेन (instr. sg. n. — with a blade of grass) · अपि (indecl. — even) · राजन् (voc. sg. m. — O king) · प्रतिग्रहः (nom. sg. m. — acceptance of gift) · ते (gen. sg. — your) · यदि (indecl. — if) · धीमन् (voc. sg. m. — O wise one) · प्रदुष्टः (nom. sg. m. — corrupted)
 
 **Imagery, sound & craft:** The blade of grass is held up as the cheapest coin that could turn gift into purchase.
 

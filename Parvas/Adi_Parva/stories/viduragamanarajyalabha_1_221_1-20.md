@@ -18,7 +18,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The turn is practical rather than ornamental: Karṇa handles the conspiracy against the Pāṇḍavas.
 
-**Word-by-word:** **दुर्योधन** — Duryodhana · **तव** — of you; your · **प्रज्ञा** — to find out, discover, perceive, learn; etc.: -ज्ञा पयति , to show or point out (secure stem under the printed inflection) · **न** — not/no · **सम्यगिति** — 10. समयति or स्तमयति , to be agitated or disturbed (secure stem under the printed inflection) · **मे** — of/to me; my · **मतिः** — mind; opinion; resolve · **ते** — they; those
+**Word-by-word:** दुर्योधन (voc. sg. m. — O Duryodhana) · तव (gen. sg. of युष्मद् — your) · प्रज्ञा (nom. sg. f. — judgment) · न (indecl. — not) · सम्यक् (indecl. — sound) · इति (indecl. — thus) · मे (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. — opinion) · न (indecl. — not) · हि (indecl. — for) · उपायेन (instr. sg. m. — by stratagem) · ते (nom. pl. m. of तद् — those) · शक्याः (nom. pl. m. — to be subdued) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · कुरुवर्धन (voc. sg. m. — O enhancer of the Kurus: कुरु + वर्धन)
 
 **Imagery, sound & craft:** golden ornaments carries the verse’s pressure, while the listening assembly keeps it public.
 
@@ -34,7 +34,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** Instead of leaving the court’s recognition of royal birth abstract, the verse gives it to Drupada’s court.
 
-**Word-by-word:** **हि** — for; indeed · **ते** — they; those · **तदा** — then; at that time · **न** — not/no · **चैव** — and indeed
+**Word-by-word:** पूर्वम् (indecl. — earlier) · एव (indecl. — indeed) · हि (indecl. — for) · ते (nom. pl. m. of तद् — they) · सूक्ष्मैः (instr. pl. m. — subtle) · उपायैः (instr. pl. m. — by devices) · यतिताः (nom. pl. m. pp. of √यत् — striven) · त्वया (instr. sg. of युष्मद् — by you) · निग्रहीतुम् (infinitive of नि-√ग्रह् — to suppress) · तदा (indecl. — then) · वीर (voc. sg. m. — O hero) · न (indecl. — not) · च (indecl. — and) · एव (indecl. — indeed) · शकिताः (nom. pl. m. pp. of √शक् — able) · त्वया (instr. sg. of युष्मद् — by you)
 
 **Imagery, sound & craft:** The picture is compact: faces reading conduct, then the listening assembly.
 
@@ -50,7 +50,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The action becomes legible through Drupada’s court and the court’s recognition of royal birth.
 
-**Word-by-word:** **तव** — of you; your · Other compound forms in this OCR line remain lexically uncertain and are not forced into glosses.
+**Word-by-word:** इह (indecl. — here) · एव (indecl. — just; printed इहैव) · वर्तमानाः (nom. pl. m. pres. part. of √वृत् — living) · ते (nom. pl. m. of तद् — they) · समीपे (loc. sg. n. — beside) · तव (gen. sg. of युष्मद् — you) · पार्थिव (voc. sg. m. — O king) · अजातपक्षाः (nom. pl. m. — unfledged: अ + जात + पक्ष) · शिशवः (nom. pl. m. — children) · शकिताः (nom. pl. m. pp. of √शक् — able) · न (indecl. — not) · एव (indecl. — at all) · बाधितुम् (infinitive of √बाध् — to harm)
 
 **Imagery, sound & craft:** “Even while living right here beside you” turns faces reading conduct into the verse’s hinge; the listening assembly gives the eye a resting place.
 
@@ -66,7 +66,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** Karṇa becomes the instrument through which Karṇa’s rejection of stratagem advances.
 
-**Word-by-word:** **सर्वशोऽद्य** — द्यस् See अ-द्य॑ , स-द्य॑स् (after sandhi split) · **ते** — they; those · **कौन्तेया** — Kuntī , of Yudhiṣṭhira , Bhīma-sena , and Arjuna (secure stem under the printed inflection)
+**Word-by-word:** जातपक्षाः (nom. pl. m. — fledged: जात + पक्ष) · विदेशस्थाः (nom. pl. m. — dwelling abroad: विदेश + स्थ) · विवृद्धाः (nom. pl. m. pp. of वि-√वृध् — grown strong) · सर्वशः (indecl. — in every way) · अद्य (indecl. — now) · ते (nom. pl. m. of तद् — they) · न (indecl. — not) · उपायसाध्याः (nom. pl. m. — to be mastered by trickery: उपाय + साध्य) · कौन्तेयाः (nom. pl. m. — the Kaunteyas) · मम (gen. sg. of अस्मद् — my) · एषा (nom. sg. f. of एतद् — this) · मतिः (nom. sg. f. — conviction) · अच्युता (nom. sg. f. — unwavering)
 
 **Imagery, sound & craft:** a hand raised against deceit is the emblem; the listening assembly is the setting.
 
@@ -82,7 +82,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The verse’s concrete step is Karṇa’s argument from destiny, set in motion by Karṇa.
 
-**Word-by-word:** **न** — not/no · **च** — and · **ते** — they; those · **व्यसनैयोक्तुं** — moving to and fro, wagging , , 3 (secure stem under the printed inflection)
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · ते (nom. pl. m. of तद् — they) · व्यसनैः (instr. pl. n. — with calamities) · योक्तुम् (infinitive of √युज् — to be plunged; printed योक्तुं) · शक्याः (nom. pl. m. — capable of being) · दिष्टकृतेन (instr. sg. n. — by destiny's decree: दिष्ट + कृत) · च (indecl. — and) · शकिताः (nom. pl. m. pp. of √शक् — empowered) · च (indecl. — and) · ईप्सवः (nom. pl. m. — eager) · च (indecl. — and) · एव (indecl. — indeed) · पितृपैतामहम् (acc. sg. n. — ancestral: पितृ + पैतामह) · पदम् (acc. sg. n. — throne)
 
 **Imagery, sound & craft:** The verse’s craft lies in letting the unseen turn that no plan controls imply the listening assembly.
 
@@ -98,7 +98,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** Duryodhana’s faction is placed inside the conspiracy against the Pāṇḍavas: “Dissension cannot be sown among them.”
 
-**Word-by-word:** **परस्परेण** — mf n. mutual, each other's (secure stem under the printed inflection) · **तेषु** — among them; in those · **ये** — those who; who · **न** — not/no · **परस्परम्** — one another, each other, with or from one another, one another's, mutually, reciprocally (secure stem under the printed inflection)
+**Word-by-word:** परस्परेण (instr. sg. m. — by mutual) · भेदः (nom. sg. m. — dissension) · च (indecl. — and) · न (indecl. — not) · आधातुम् (infinitive of आ-√धा — to be sown) · तेषु (loc. pl. m. of तद् — among them) · शक्यते (pres. pass. 3 sg. of √शक् — is possible) · एकस्याम् (loc. sg. f. of एक — in one; printed एकस्यां) · ये (nom. pl. m. of यद् — those who) · रताः (nom. pl. m. pp. of √रम् — delighting) · पत्याम् (loc. sg. f. — in a wife) · न (indecl. — not) · भिद्यन्ते (pres. pass. 3 pl. of √भिद् — split) · परस्परम् (indecl. — from one another)
 
 **Imagery, sound & craft:** The line’s visual force comes from whispered plans against the listening assembly.
 
@@ -114,7 +114,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The scene asks what Draupadī/Kṛṣṇā will do with the court’s recognition of royal birth; “Nor can Kṛṣṇā be alienated from them by” begins the answer.
 
-**Word-by-word:** **न** — not/no · **चापि** — and also · **कृष्णा** — Kṛṣṇā/Draupadī; also dark one · **शक्येत** — could be possible
+**Word-by-word:** न (indecl. — not) · च (indecl. — and) · अपि (indecl. — also) · कृष्णा (nom. sg. f. — Kṛṣṇā) · शक्येत (opt. pass. 3 sg. of √शक् — could be) · तेभ्यः (abl. pl. m. of तद् — from them) · भेदयितुम् (infinitive caus. of √भिद् — to be alienated) · परैः (instr. pl. m. — by outsiders) · परिद्यूनान् (acc. pl. m. pp. of परि-√दु — destitute; printed परिद्यूनान्वृतवती) · वृतवती (nom. sg. f. pp. of √वृ — she chose) · किम् (indecl. — how much less) · उत (indecl. — indeed; printed किमुताद्य) · अद्य (indecl. — now) · मृजावतः (acc. pl. m. — resplendent)
 
 **Imagery, sound & craft:** The verse lets faces reading conduct absorb the action and the listening assembly witness it.
 
@@ -130,7 +130,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The action points through Draupadī/Kṛṣṇā to the practical fact of Yudhiṣṭhira’s common-wife claim.
 
-**Word-by-word:** **तं** — him; that · **च** — and · **कृष्णा** — Kṛṣṇā/Draupadī; also dark one · **न** — not/no · **सा** — she; that woman
+**Word-by-word:** ईप्सितः (nom. sg. m. pp. of √इष् — cherished) · च (indecl. — and) · गुणः (nom. sg. m. — virtue) · स्त्रीणाम् (gen. pl. f. of स्त्री — of women; printed ख्ीणाम्) · एकस्याः (gen. sg. f. of एक — for one; printed एकस्या) · बहुभर्तृता (nom. sg. f. — having many husbands: बहु + भर्तृ + ता) · तम् (acc. sg. m. of तद् — that) · च (indecl. — and) · प्राप्तवती (nom. sg. f. pp. of प्र-√आप् — attained) · कृष्णा (nom. sg. f. — Kṛṣṇā) · न (indecl. — not) · सा (nom. sg. f. of तद् — she) · भेदयितुम् (infinitive caus. of √भिद् — to be turned against) · क्षमा (nom. sg. f. — able)
 
 **Imagery, sound & craft:** The diction makes hands joined at the fire tactile and the listening assembly audible.
 
@@ -146,7 +146,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The verse follows the royal giver into the royal gift-giving, letting “the Pāñcāla king is of noble vows” mark the shift.
 
-**Word-by-word:** **पाञ्चाल्यो** — O Pāñcālī · **न** — not/no · **स** — he; that · **राजा** — king · **कौन्तेयान्राज्यदानैरपि** — Kuntī , of Yudhiṣṭhira , Bhīma-sena , and Arjuna (secure stem under the printed inflection)
+**Word-by-word:** आर्यव्रतः (nom. sg. m. — of noble vows: आर्य + व्रत; printed आर्यत्रतश्च) · च (indecl. — and) · पाञ्चाल्यः (nom. sg. m. — the Pāñcāla) · न (indecl. — not) · सः (nom. sg. m. of तद् — he) · राजा (nom. sg. m. of राजन् — king) · धनप्रियः (nom. sg. m. — fond of wealth: धन + प्रिय) · न (indecl. — not) · संत्यक्ष्यति (fut. 3 sg. of सम्-√त्यज् — will abandon) · कौन्तेयान् (acc. pl. m. — the Kaunteyas) · राज्यदानैः (instr. pl. n. — with gifts of kingdoms: राज्य + दान) · अपि (indecl. — even) · ध्रुवम् (indecl. — surely)
 
 **Imagery, sound & craft:** piled royal wealth and the listening assembly make the abstraction of the speech physically present.
 
@@ -162,7 +162,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The episode’s pressure arrives at Duryodhana’s faction through the conspiracy against the Pāṇḍavas.
 
-**Word-by-word:** **तथाऽस्य** — thus; in that way (after sandhi split) · **पाण्डवान्** — a son or descendant of Pāṇḍu or a partisan of the Pāṇḍava s (secure stem under the printed inflection) · **मन्ये** — I think; I suppose · **कथंचन** — in any way; by no means
+**Word-by-word:** तथा (indecl. — so) · अस्य (gen. sg. m. of इदम् — his; printed तथाऽस्य) · पुत्रः (nom. sg. m. — son) · गुणवान् (nom. sg. m. — virtuous) · अनुरक्तः (nom. sg. m. pp. of अनु-√रञ्ज् — devoted) · च (indecl. — and) · पाण्डवान् (acc. pl. m. — to the Pāṇḍavas) · तस्मात् (indecl. — therefore) · न (indecl. — not) · उपायसाध्यान् (acc. pl. m. — conquerable by stratagem: उपाय + साध्य) · तान् (acc. pl. m. of तद् — them) · अहम् (nom. sg. of अस्मद् — I) · मन्ये (pres. 1 sg. of √मन् — deem) · कथंचन (indecl. — in any way)
 
 **Imagery, sound & craft:** The central image is golden ornaments; the listening assembly frames it for the court.
 
@@ -178,7 +178,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The verse keeps the court’s recognition of royal birth close to Drupada’s court’s present situation.
 
-**Word-by-word:** **इदं** — this · **पुरुषर्षभ** — = -पुंगव (secure stem under the printed inflection) · **विशांपते** — O lord of subjects; O people-lord
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · तु (indecl. — but) · अद्य (indecl. — today) · क्षमम् (nom. sg. n. — fitting) · कर्तुम् (infinitive of √कृ — to do) · अस्माकम् (gen. pl. of अस्मद् — for us) · पुरुषर्षभ (voc. sg. m. — O bull among men: पुरुष + ऋषभ) · यावत् (indecl. — so long as) · न (indecl. — not) · कृतमूलाः (nom. pl. m. — having struck root: कृत + मूल) · ते (nom. pl. m. of तद् — those) · पाण्डवेयाः (nom. pl. m. — the Pāṇḍavas) · विशांपते (voc. sg. m. of विशांपति — O lord of the people)
 
 **Imagery, sound & craft:** a bull’s strength gives the verse rhythm; the listening assembly gives it depth.
 
@@ -194,7 +194,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** A visible turn comes when the opposing warriors engages the collision of the two armies.
 
-**Word-by-word:** **अस्मत्पक्षो** — a base from which some forms of इद॑म् are formed (secure stem under the printed inflection) · **तेषां** — of them · **क्रियतां** — let it be done; let it be made · **मा** — do not
+**Word-by-word:** तावत् (indecl. — so long) · प्रहरणीयाः (nom. pl. m. — to be struck) · ते (nom. pl. m. of तद् — they) · तत् (nom. sg. n. of तद् — that) · तुभ्यम् (dat. sg. of युष्मद् — to you) · तात (voc. sg. m. — O father) · रोचताम् (imper. 3 sg. of √रुच् — let it please) · अस्मत्पक्षः (nom. sg. m. — our party: अस्मद् + पक्ष) · महान् (nom. sg. m. — great) · यावत् (indecl. — while) · यावत् (indecl. — while) · पाञ्चालकः (nom. sg. m. — the Pāñcāla) · लघुः (nom. sg. m. — slight) · तावत् (indecl. — so long) · प्रहरणम् (nom. sg. n. — the blow) · तेषाम् (gen. pl. m. of तद् — on them) · क्रियताम् (imper. pass. 3 sg. of √कृ — let it be dealt) · मा (indecl. — do not) · विचारय (imper. 2 sg. caus. of वि-√चर् — hesitate)
 
 **Imagery, sound & craft:** The verse works by contrast, setting royal feast beside the listening assembly.
 
@@ -210,7 +210,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The narrator lets Somadatti carry Somadatti’s policy analysis into its next posture.
 
-**Word-by-word:** **मित्राणि** — allies; friends · **च** — and · **तेषां** — of them · **गान्धारे** — in Gāndhāra · **तावद्धिक्रम** — in for °वत् (secure stem under the printed inflection)
+**Word-by-word:** वाहनानि (acc. pl. n. — vehicles) · प्रभूतानि (acc. pl. n. — abundant) · मित्राणि (acc. pl. n. — allies) · च (indecl. — and) · कुलानि (acc. pl. n. — clans) · च (indecl. — and) · यावत् (indecl. — before) · न (indecl. — not) · तेषाम् (gen. pl. m. of तद् — they) · गान्धारे (voc. sg. m. of गान्धारि — O son of Gāndhārī) · तावत् (indecl. — so long) · विक्रम (imper. 2 sg. of वि-√क्रम् — display valor; printed तावद्धिक्रम) · पार्थिव (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** the measure of allies and forces marks rank and presence; the listening assembly marks atmosphere.
 
@@ -226,7 +226,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** Drupada’s household moves the scene past general talk and into Drupada’s display of goods and weapons.
 
-**Word-by-word:** **यावद्च** — in for यावत् (secure stem under the printed inflection) · **राजा** — king · **पाञ्चाल्यो** — O Pāñcālī · **कुरुते** — ? हस्त्य्-आदि (secure stem under the printed inflection) · **मनः** — in for मनस् (secure stem under the printed inflection) · **सह** — with
+**Word-by-word:** यावत् (indecl. — before) · च (indecl. — and; printed यावद्च) · राजा (nom. sg. m. of राजन् — king) · पाञ्चाल्यः (nom. sg. m. — the Pāñcāla) · न (indecl. — not) · उद्यमे (loc. sg. m. — to enterprise; printed नोद्यमे) · कुरुते (pres. 3 sg. of √कृ — sets) · मनः (acc. sg. n. of मनस् — mind) · सह (indecl. — with) · पुत्रैः (instr. pl. m. — sons) · महावीर्यैः (instr. pl. m. — mighty: महा + वीर्य) · तावत् (indecl. — so long) · विक्रम (imper. 2 sg. of वि-√क्रम् — display valor; printed तावद्धिक्रम) · पार्थिव (voc. sg. m. — O king)
 
 **Imagery, sound & craft:** The image moves from rows of displayed objects outward to the listening assembly.
 
@@ -242,7 +242,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The range’s larger problem reaches Kṛṣṇa/Vāsudeva as the collision of the two armies.
 
-**Word-by-word:** **वारष्गेयः** — the hair of any animal's tail (secure stem under the printed inflection) · **पाञ्चाल्यसदनं** — O Pāñcālī (secure stem under the printed inflection) · **प्रति** — toward; against; in return
+**Word-by-word:** यावत् (indecl. — before) · न (indecl. — not) · आयाति (pres. 3 sg. of आ-√या — arrives) · वार्ष्णेयः (nom. sg. m. — Vārṣṇeya; printed वारष्गेयः) · कर्षन् (nom. sg. m. pres. part. of √कृष् — leading) · यादववाहिनीम् (acc. sg. f. — the Yādava army: यादव + वाहिनी) · राज्यार्थे (loc. sg. m. — for the sake of the kingdom: राज्य + अर्थ) · पाण्डवेयानाम् (gen. pl. m. — of the Pāṇḍavas) · पाञ्चाल्यसदनम् (acc. sg. n. — the Pāñcāla's palace: पाञ्चाल्य + सदन) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** the palace halls defines the episode’s scale; a river of armies keeps it grounded.
 
@@ -258,7 +258,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The range narrows to the royal gift-giving; Kṛṣṇa/Vāsudeva supplies the action.
 
-**Word-by-word:** **वसूनि** — goods; wealth · **च** — and · **पाण्डवार्थें** — Pāṇḍava (secure stem under the printed inflection) · **कथंचन** — in any way; by no means
+**Word-by-word:** वसूनि (acc. pl. n. — wealths) · विविधान् (acc. pl. m. — manifold) · भोगान् (acc. pl. m. — enjoyments) · राज्यम् (acc. sg. n. — kingdom) · एव (indecl. — even) · च (indecl. — and) · केवलम् (acc. sg. n. — entire) · न (indecl. — not) · अत्याज्यम् (nom. sg. n. — to be given up) · अस्ति (pres. 3 sg. of √अस् — there is) · कृष्णस्य (gen. sg. m. — of Kṛṣṇa) · पाण्डवार्थे (loc. sg. m. — for the sake of the Pāṇḍavas: पाण्डव + अर्थ; printed पाण्डवार्थें) · कथंचन (indecl. — in any way)
 
 **Imagery, sound & craft:** “Wealth, manifold enjoyments, even his entire kingdom—there is” asks the reader to see piled royal wealth before parsing the listening assembly.
 
@@ -274,7 +274,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** Indra/Śakra occupies the foreground while Karṇa’s rejection of stratagem supplies the pressure.
 
-**Word-by-word:** **विक्रमेण** — by valor; by prowess · **प्राप्ता** — attained; obtained · **भरतेन** — Bharata; descendant/kings (secure stem under the printed inflection) · **महात्मना** — by the great-souled one · **च** — and
+**Word-by-word:** विक्रमेण (instr. sg. m. — by valor) · मही (nom. sg. f. — the earth) · प्राप्ता (nom. sg. f. pp. of प्र-√आप् — won) · भरतेन (instr. sg. m. — by Bharata) · महात्मना (instr. sg. m. — great-souled) · विक्रमेण (instr. sg. m. — by valor) · च (indecl. — and) · लोकान् (acc. pl. m. — worlds) · त्रीन् (acc. pl. m. of त्रि — three) · जितवान् (perf. part. nom. sg. m. of √जि — conquered) · पाकशासनः (nom. sg. m. — Pākaśāsana: पाक + शासन)
 
 **Imagery, sound & craft:** The image-field is carried by royal feast; the listening assembly surrounds it with atmosphere.
 
@@ -290,7 +290,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The frame tightens around Karṇa’s rejection of stratagem as Karṇa acts.
 
-**Word-by-word:** **विक्रमं** — the absence of the Krama-pāṭha (secure stem under the printed inflection) · **च** — and · **विशांपते** — O lord of subjects; O people-lord · **स्वको** — mf n. = स्व 1, one's own, my own etc; etc (secure stem under the printed inflection) · **हि** — for; indeed · **धर्मः** — Dharma; also duty · **विक्रमः** — the absence of the Krama-pāṭha (secure stem under the printed inflection) · **पार्थिवर्षभ** — ‘king-bull’, an excellent king (secure stem under the printed inflection)
+**Word-by-word:** विक्रमम् (acc. sg. m. — valor) · च (indecl. — and) · प्रशंसन्ति (pres. 3 pl. of प्र-√शंस् — praise) · क्षत्रियस्य (gen. sg. m. — of a Kṣatriya) · विशांपते (voc. sg. m. of विशांपति — O lord of the people) · स्वकः (nom. sg. m. — one's own) · हि (indecl. — for) · धर्मः (nom. sg. m. — dharma) · शूराणाम् (gen. pl. m. — of heroes) · विक्रमः (nom. sg. m. — valor) · पार्थिवर्षभ (voc. sg. m. — O bull among kings: पार्थिव + ऋषभ)
 
 **Imagery, sound & craft:** a bull’s strength and the listening assembly give the verse its visible grain; “Men praise valor in a Kṣatriya” places them in relation.
 
@@ -306,7 +306,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** The narrative ties Drupada’s movement to the collision of the two armies.
 
-**Word-by-word:** **ते** — they; those · **वयं** — we · **चतुरङ्गिणा** — having 4 limbs (secure stem under the printed inflection) · **द्रुपदं** — Drupada · **पाण्डवान्** — a son or descendant of Pāṇḍu or a partisan of the Pāṇḍava s (secure stem under the printed inflection)
+**Word-by-word:** ते (indecl. — therefore) · बलेन (instr. sg. n. — with force) · वयम् (nom. pl. of अस्मद् — we) · राजन् (voc. sg. m. of राजन् — O king) · महता (instr. sg. n. — mighty) · चतुरङ्गिणा (instr. sg. n. — fourfold) · प्रमथ्य (gerund of प्र-√मथ् — having crushed) · द्रुपदम् (acc. sg. m. — Drupada) · शीघ्रम् (indecl. — swiftly; printed शीघरम्) · आनयाम (imper. 1 pl. of आ-√नी — let us bring; printed आनयामेह) · इह (indecl. — here) · पाण्डवान् (acc. pl. m. — the Pāṇḍavas)
 
 **Imagery, sound & craft:** Sound and sight meet around a river of armies, while the listening assembly supplies the background.
 
@@ -322,7 +322,7 @@ Karṇa says past tricks failed and that the Pāṇḍavas, now fledged and dest
 
 **What happens:** the opposing warriors confronts the detail that governs the collision of the two armies.
 
-**Word-by-word:** **न** — not/no · **हि** — for; indeed · **साम्ना** — mf n. relating to Sāman s (secure stem under the printed inflection) · **च** — and · **पाण्डवाः** — Pāṇḍavas
+**Word-by-word:** न (indecl. — not) · हि (indecl. — for) · साम्ना (instr. sg. n. of सामन् — by conciliation) · न (indecl. — not) · दानेन (instr. sg. n. — by gifts) · न (indecl. — not) · भेदेन (instr. sg. m. — by dissension) · च (indecl. — and) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · शक्याः (nom. pl. m. — to be) · साधयितुम् (infinitive caus. of √साध् — subdued) · तस्मात् (indecl. — therefore) · विक्रमेण (instr. sg. m. — by valor) · एव (indecl. — alone; printed विक्रमेणैव) · तान् (acc. pl. m. of तद् — them) · जहि (imper. 2 sg. of √हन् — slay)
 
 **Imagery, sound & craft:** The sensory stress falls on meeting weapons and dust; the listening assembly extends it into the scene.
 

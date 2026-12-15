@@ -18,7 +18,7 @@ Duryodhana says the Pāṇḍavas are vulnerable only until Drupada's trust is e
 
 **What happens:** Drupada occupies the foreground while the court’s recognition of royal birth supplies the pressure.
 
-**Word-by-word:** **पार्थिवर्षभे** — ‘king-bull’, an excellent king (secure stem under the printed inflection) · **हि** — for; indeed · **ते** — they; those · **न** — not/no · **ततः** — then; thereafter
+**Word-by-word:** यावत् (indecl. — so long as; printed याव्य) · अकृतविश्वासाः (nom. pl. m. — not yet trusting: अ + कृत + विश्वास; printed अकृतविश्वासा) · द्रुपदे (loc. sg. m. — in Drupada) · पार्थिवर्षभे (loc. sg. m. — bull among kings: पार्थिव + ऋषभ) · तावत् (indecl. — so long) · एव (indecl. — indeed) · हि (indecl. — for) · ते (nom. pl. m. of तद् — they) · शक्याः (nom. pl. m. — to be overcome) · न (indecl. — not) · शक्याः (nom. pl. m. — to be overcome) · तु (indecl. — but) · ततः (indecl. — thereafter) · परम् (indecl. — beyond)
 
 **Imagery, sound & craft:** The verse works by contrast, setting a bull’s strength beside the listening assembly.
 
@@ -34,7 +34,7 @@ Duryodhana says the Pāṇḍavas are vulnerable only until Drupada's trust is e
 
 **What happens:** The action points through Karṇa to the practical fact of the court’s recognition of royal birth.
 
-**Word-by-word:** **एषा** — this woman; she · **मम** — of me; my · **साध्वी** — virtuous woman · **वा** — or · **यदि** — if · **वाऽसाध्वी** — or (after sandhi split) · **किं** — what? why? · **राधेय** — Rādheya; son of Rādhā, Karṇa
+**Word-by-word:** एषा (nom. sg. f. of एतद् — this) · मम (gen. sg. of अस्मद् — my) · मतिः (nom. sg. f. — counsel) · तात (voc. sg. m. — O father) · निग्रहाय (dat. sg. m. — for suppression) · प्रवर्तते (pres. 3 sg. of प्र-√वृत् — proceeds) · साध्वी (nom. sg. f. — righteous) · वा (indecl. — or) · यदि (indecl. — if) · वा (indecl. — or) · असाध्वी (nom. sg. f. — unrighteous; printed वाऽसाध्वी) · किम् (acc. sg. n. of किम् — what) · वा (indecl. — then) · राधेय (voc. sg. m. — O Rādheya) · मन्यसे (pres. 2 sg. of √मन् — do you think)
 
 **Imagery, sound & craft:** faces reading conduct and the listening assembly make the abstraction of the speech physically present.
 

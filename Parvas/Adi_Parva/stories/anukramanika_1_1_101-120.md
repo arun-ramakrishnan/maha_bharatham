@@ -29,7 +29,7 @@
 
 **What happens:** Brahmā's praise opens with ophthalmology: for a world blind in darkness, wrapped in its own deeds, knowledge-salve has made a festival of the eye of intellect.
 
-**Word-by-word:** तमसा अन्धस्य (gen. sg. m. — of the world blinded by darkness) · लोकस्य (gen. sg. m. — of the world) · वेष्टितस्य (pp. gen. sg. m. of √वेष्ट् — enwrapped) · स्वकर्मभिः (instr. pl. n. — by its own deeds) · ज्ञानाञ्जनशलाकाभिः (instr. pl. f. — with the collyrium-sticks of knowledge) · बुद्धिनेत्रोत्सवः (nom. sg. m. — the festival of the eye of intellect) · कृतः (pp. nom. sg. m. of √कृ — made)
+**Word-by-word:** तमसा (instr. sg. n. of तमस् — by darkness) · अन्धस्य (gen. sg. m. — of the blind) · लोकस्य (gen. sg. m. — of the world) · वेष्टितस्य (pp. gen. sg. m. of √वेष्ट् — enwrapped) · स्वकर्मभिः (instr. pl. n. — by its own deeds) · ज्ञानाञ्जनशलाकाभिः (instr. pl. f. — with the collyrium-sticks of knowledge) · बुद्धिनेत्रोत्सवः (nom. sg. m. — the festival of the eye of intellect) · कृतः (pp. nom. sg. m. of √कृ — made)
 
 **Imagery, sound & craft:** The metaphor is medical and festive at once: the world is *andha*, blind, and knowledge is the collyrium-stick that opens the eye — but the cure is called an *utsava*, a festival. Illumination here is not grim doctrine but celebration: the epic does not lecture the blind world, it gives it a holiday of sight. *Veṣṭitasya sva-karmabhiḥ* adds the cause: the wrapping is self-made, deeds wound around the seer.
 
@@ -134,7 +134,7 @@
 
 **What happens:** The tree comes into flower and fruit: white blossoms of Karṇa, fragrance of Śalya, cooling shade in the Strīparva and Aiṣīka, and the great fruit — Śānti.
 
-**Word-by-word:** कर्णपर्वसितैः पुष्पैः (instr. pl. n. — with Karṇaparva as white flowers) · शल्यपर्वसुगन्धिभिः (instr. pl. n. — with Śalyaparva as fragrance) · स्त्रीपर्वैषीकविश्रामः (printed स्री; nom. sg. m. — with Strīparva and Aiṣīka as resting place) · शान्तिपर्वमहाफलः (nom. sg. m. — with Śāntiparva as great fruit)
+**Word-by-word:** कर्णपर्वसितैः (instr. pl. n. — with Karṇaparva as white) · पुष्पैः (instr. pl. n. — with flowers) · शल्यपर्वसुगन्धिभिः (instr. pl. n. — with Śalyaparva as fragrance) · स्त्रीपर्वैषीकविश्रामः (printed स्री; nom. sg. m. — with Strīparva and Aiṣīka as resting place) · शान्तिपर्वमहाफलः (nom. sg. m. — with Śāntiparva as great fruit)
 
 **Imagery, sound & craft:** The season turns with a moral botany: Karṇa — the tragic radiant hero — is white blossom; Śalya, the last commander, is fragrance, the scent that lingers after. The Strīparva and Aiṣīka, the women's lament over the fallen and its close, are the tree's shade: the one cool, grieving rest after the heat of battle. And the great fruit of the whole war-tree is Śānti — peace. The metaphor delivers the epic's thesis in an image: war blossoms, but peace is what it is *for*.
 
@@ -167,7 +167,7 @@
 
 **What happens:** The tree metaphor culminates: this imperishable Bhārata-tree will be the livelihood of all chief poets, as the rain-cloud is for all creatures.
 
-**Word-by-word:** सर्वेषाम् कविमुख्यानाम् (gen. pl. m. — of all chief poets) · उपजीव्यः (nom. sg. m. — livelihood, subsistence) · भविष्यति (future 3 sg. of √भू — will be) · पर्जन्यः इव (nom. sg. m. + indecl. — like the rain-cloud) · भूतानाम् (gen. pl. n. — of creatures) · अक्षयः (nom. sg. m. — imperishable) · भारतद्रुमः (nom. sg. m. — the Bhārata tree)
+**Word-by-word:** सर्वेषाम् (gen. pl. m. — of all) · कविमुख्यानाम् (gen. pl. m. — of the chief poets) · उपजीव्यः (nom. sg. m. — livelihood, subsistence) · भविष्यति (future 3 sg. of √भू — will be) · पर्जन्यः (nom. sg. m. — rain-cloud) · इव (indecl. — like) · भूतानाम् (gen. pl. n. — of creatures) · अक्षयः (nom. sg. m. — imperishable) · भारतद्रुमः (nom. sg. m. — the Bhārata tree)
 
 **Imagery, sound & craft:** The culminating image joins tree to rain-cloud: as Parjanya feeds every creature without diminution, so the epic feeds every poet after Vyāsa. *Akṣayaḥ*, "imperishable," is the tree's final epithet — the one quality no season can take. The verse is a charter: the Mahābhārata declares itself the commons of all future poets.
 
@@ -203,7 +203,7 @@
 
 **What happens:** The divine visit closes: having thus spoken, Brahmā, Bhagavān the world-creator, departs to his own dwelling with the hosts of sages and gods.
 
-**Word-by-word:** एवम् (indecl. — thus) · आभाष्य (gerund of आ + √भाष् — having addressed) · तम् (acc. sg. m. — him) · ब्रह्मा (nom. sg. m. — Brahmā) · जगाम (perfect 3 sg. of √गम् — went) · स्वम् निवेशनम् (acc. sg. n. — to his own dwelling) · भगवान् सः (nom. sg. m. — that blessed one) · जगत्स्रष्टा (nom. sg. m. — creator of the world) · ऋषिदेवगणैः सह (instr. pl. m. + indecl. — with the hosts of sages and gods)
+**Word-by-word:** एवम् (indecl. — thus) · आभाष्य (gerund of आ + √भाष् — having addressed) · तम् (acc. sg. m. — him) · ब्रह्मा (nom. sg. m. — Brahmā) · जगाम (perfect 3 sg. of √गम् — went) · स्वम् (acc. sg. n. of स्व — his own) · निवेशनम् (acc. sg. n. — dwelling) · भगवान् (nom. sg. m. of भगवत् — blessed one) · सः (nom. sg. m. of तद् — he) · जगत्स्रष्टा (nom. sg. m. — creator of the world) · ऋषिदेवगणैः (instr. pl. m. — with the hosts of sages and gods) · सह (indecl. — with)
 
 **Imagery, sound & craft:** The visit closes as it opened — in procession. The creator who came to bless now withdraws with his entire retinue, *ṛṣi-deva-gaṇa*, sages and gods together: the heavens empty out, and the work is left to its maker. The frame's divine ratification is complete; what follows is human (and one god) at a desk.
 
@@ -236,7 +236,7 @@
 
 **What happens:** Merely remembered, Gaṇeśāna — fulfiller of his devotees' thoughts — arrives exactly where Veda-Vyāsa stands.
 
-**Word-by-word:** स्मृतमात्रः (nom. sg. m. — merely remembered) · गणेशानः (nom. sg. m. — Gaṇeśāna) · भक्तचिन्तितपूरकः (nom. sg. m. — fulfiller of devotees’ thoughts) · तत्र अजगाम (imperfect 3 sg. of आ + √गम् — came there) · विप्लेशः (printed; probably विघ्नेशः, nom. sg. m. — the obstacle-lord) · वेदव्यासः (nom. sg. m. — Veda-Vyāsa) · यतः स्थितः (pp. nom. sg. m. of √स्था — where he stood)
+**Word-by-word:** स्मृतमात्रः (nom. sg. m. — merely remembered) · गणेशानः (nom. sg. m. — Gaṇeśāna) · भक्तचिन्तितपूरकः (nom. sg. m. — fulfiller of devotees’ thoughts) · तत्र (indecl. — there) · अजगाम (imperfect 3 sg. of आ + √गम् — came) · विप्लेशः (printed; probably विघ्नेशः, nom. sg. m. — the obstacle-lord) · वेदव्यासः (nom. sg. m. — Veda-Vyāsa) · यतः (indecl. — where) · स्थितः (pp. nom. sg. m. of √स्था — stood)
 
 **Imagery, sound & craft:** The divine physics is instantaneous: *smṛta-mātra*, "merely remembered," and arrival are simultaneous events — memory and presence collapse into one moment. His epithets do double duty: *bhakta-cintita-pūrakaḥ*, who completes a devotee's thought before it finishes forming, and *viśleṣa*, obstacle-remover, whose first obstacle removed is the poet's missing scribe.
 
@@ -254,7 +254,7 @@
 
 **What happens:** Worshipped and seated, Gaṇeśa is addressed by Vyāsa: be the scribe of this Bhārata, O gaṇa-leader, of the poem recited by me and conceived in my mind.
 
-**Word-by-word:** पूजितः च उपविष्टः च (pp. nom. sg. m. — worshipped and seated) · व्यासेन उक्तः (pp. nom. sg. m. of √वच् — addressed by Vyāsa) · तदा (indecl. — then) · अनघ (voc. sg. m. — O sinless one) · लेखकः (nom. sg. m. — scribe) · भारतस्य अस्य (gen. sg. m. — of this Bhārata) · भव त्वम् (imperative 2 sg. of √भू + nom. sg. — be you) · गणनायक (voc. sg. m. — O lord of the gaṇas) · मया एव (instr. sg. + indecl. — by me indeed) · प्रोच्यमानस्य (passive pres. part. gen. sg. m. of प्र + √वच् — being recited) · मनसा कल्पितस्य च (gen. sg. m. pp. of √कॢप् — and conceived by the mind)
+**Word-by-word:** पूजितः (pp. nom. sg. m. of √पूज् — worshipped) · च (indecl. — and) · उपविष्टः (pp. nom. sg. m. of उप + √विश् — seated) · च (indecl. — and) · व्यासेन (instr. sg. m. — by Vyāsa) · उक्तः (pp. nom. sg. m. of √वच् — addressed) · तदा (indecl. — then) · अनघ (voc. sg. m. — O sinless one) · लेखकः (nom. sg. m. — scribe) · भारतस्य (gen. sg. m. — of Bhārata) · अस्य (gen. sg. m. of इदम् — of this) · भव (imper. 2 sg. of √भू — be) · त्वम् (nom. sg. of त्वम् — you) · गणनायक (voc. sg. m. — O lord of the gaṇas) · मया (instr. sg. of अस्मद् — by me) · एव (indecl. — indeed) · प्रोच्यमानस्य (passive pres. part. gen. sg. m. of प्र + √वच् — being recited) · मनसा (instr. sg. n. of मनस् — by the mind) · कल्पितस्य (pp. gen. sg. m. of √कॢप् — conceived) · च (indecl. — and)
 
 **Imagery, sound & craft:** The office is named in one word: *lekhakaḥ*, scribe. The two conditions of the text are laid out like filings: it is *procyamāna*, being duly recited aloud, and *manasā kalpita*, conceived in the mind — speech and conception both exist; only writing is missing. Gaṇeśa is asked to become the third term: the hand. The poem's mode of existence is defined in the request itself.
 
@@ -272,7 +272,7 @@
 
 **What happens:** Hearing this, the obstacle-lord replies: if my stylus does not stop for even a moment while I write, then indeed I shall be the scribe.
 
-**Word-by-word:** श्रुत्वा एतत् (gerund of √श्रु + nom./acc. sg. n. — having heard this) · प्राह (perfect 3 sg. of √ब्रू — said) · विघ्नेशः (printed विघ्लेशो; nom. sg. m. — the obstacle-lord) · यदि (indecl. — if) · मे लेखनी (nom. sg. f. — my stylus) · क्षणम् (acc. sg. m. — for a moment) · लिखतः (gen. sg. m. pres. part. of √लिख् — of me writing) · न अवतिष्ठेत (optative 3 sg. of अव + √स्था — does not stop) · तदा (indecl. — then) · स्याम् (optative 1 sg. of √अस् — I would be) · लेखकः हि अहम् (nom. sg. m. + indecl. + nom. sg. — for I am the scribe)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · एतत् (nom./acc. sg. n. of एतद् — this) · प्राह (perfect 3 sg. of √ब्रू — said) · विघ्नेशः (printed विघ्लेशो; nom. sg. m. — the obstacle-lord) · यदि (indecl. — if) · मे (gen. sg. of अस्मद् — my) · लेखनी (nom. sg. f. — stylus) · क्षणम् (acc. sg. m. — for a moment) · लिखतः (gen. sg. m. pres. part. of √लिख् — of me writing) · न (indecl. — not) · अवतिष्ठेत (opt. 3 sg. of अव + √स्था — would stop) · तदा (indecl. — then) · स्याम् (optative 1 sg. of √अस् — I would be) · लेखकः (nom. sg. m. — scribe) · हि (indecl. — for) · अहम् (nom. sg. — I)
 
 **Imagery, sound & craft:** The condition is the pact's hinge: unbroken writing. Gaṇeśa does not ask for payment or praise — he asks for continuity, and places the burden of that continuity on the dictator's flow. The genitive present participle *likhataḥ*, "of me while writing," is grammatically exact: while-writing is the state the stylus must never leave.
 
@@ -290,7 +290,7 @@
 
 **What happens:** Vyāsa counters: do not write anywhere without having understood. Gaṇeśa says "Om" — and becomes the scribe.
 
-**Word-by-word:** व्यासः अपि (nom. sg. m. + indecl. — Vyāsa too) · उवाच (perfect 3 sg. of √वच् — said) · तम् देवम् (acc. sg. m. — to that god) · अबुद्ध्वा (gerund of अ + √बुध् — without having understood) · मा लिख (imperative 2 sg. of √लिख् with मा — do not write) · क्वचित् (indecl. — anywhere) · ॐ इति उक्त्वा (indecl. + gerund of √वच् — having said “Om”) · गणेशः अपि (nom. sg. m. — Gaṇeśa too) · बभूव (perfect 3 sg. of √भू — became) · किल (indecl. — indeed) · लेखकः (nom. sg. m. — scribe)
+**Word-by-word:** व्यासः (nom. sg. m. — Vyāsa) · अपि (indecl. — too) · उवाच (perfect 3 sg. of √वच् — said) · तम् (acc. sg. m. of तद् — that) · देवम् (acc. sg. m. — god) · अबुद्ध्वा (gerund of अ + √बुध् — without having understood) · मा (indecl. — do not) · लिख (imper. 2 sg. of √लिख् — write) · क्वचित् (indecl. — anywhere) · ॐ (indecl. — Om) · इति (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · गणेशः (nom. sg. m. — Gaṇeśa) · अपि (indecl. — too) · बभूव (perfect 3 sg. of √भू — became) · किल (indecl. — indeed) · लेखकः (nom. sg. m. — scribe)
 
 **Imagery, sound & craft:** The counter-condition makes the god a participant in meaning: he must understand what he writes — comprehension is made the price of transcription. The exchange is sealed by the smallest possible liturgy: *om uktvā*, having said "Om." The scribe is not a machine but a knower; the pact binds hand to understanding in a one-syllable assent.
 
@@ -323,7 +323,7 @@
 
 **What happens:** Eight thousand verses and eight hundred: I know them, Śuka knows them, and Sañjaya knows them — or does not know them.
 
-**Word-by-word:** अष्टौ श्लोकसहस्राणि (nom. pl. n. — eight thousand verses) · अष्टौ श्लोकशतानि च (nom. pl. n. — and eight hundred verses) · अहम् वेद्मि (present 1 sg. of √विद् — I know; printed वेद्धि) · शुकः वेत्ति (present 3 sg. — Śuka knows) · संजयः वेत्ति (present 3 sg. — Sañjaya knows) · वा न वा (indecl. — or not)
+**Word-by-word:** अष्टौ (nom. pl. n. — eight) · श्लोकसहस्राणि (nom. pl. n. — thousand verses) · अष्टौ (nom. pl. n. — eight) · श्लोकशतानि (nom. pl. n. — hundred verses) · च (indecl. — and) · अहम् (nom. sg. — I) · वेद्मि (pres. 1 sg. of √विद् — I know; printed वेद्धि) · शुकः (nom. sg. m. — Śuka) · वेत्ति (pres. 3 sg. of √विद् — knows) · संजयः (nom. sg. m. — Sañjaya) · वेत्ति (pres. 3 sg. of √विद् — knows) · वा (indecl. — or) · न (indecl. — not) · वा (indecl. — or)
 
 **Imagery, sound & craft:** The famous verse of the hidden ślokas: the count — 8,800 — is a secret shared by the poet, his son Śuka, and Sañjaya, and even Sañjaya's knowledge is left in doubt by the trailing *vā na vā*, "or not." The verse is the epic's signature riddle, placed at its very origin: the text begins by announcing the part of itself that no reader will ever fully hold.
 
@@ -341,7 +341,7 @@
 
 **What happens:** Even today, O sage, that tightly-woven cluster of verses cannot be broken, for the hiddenness and profundity of its meaning.
 
-**Word-by-word:** तत् श्लोककूटम् (nom. sg. n. — that cluster of verses) · अद्य अपि (indecl. — even today) · ग्रथितम् (pp. nom. sg. n. of √ग्रथ् — woven) · सुदृढम् (nom. sg. n. — very firm) · मुने (voc. sg. m. — O sage) · भेत्तुम् (infinitive of √भिद् — to break) · न शक्यते (passive 3 sg. of √शक् — cannot) · अर्थस्य (gen. sg. m. — of its meaning) · गूढत्वात् (abl. sg. n. — from hiddenness) · प्रश्रितस्य च (gen. sg. m. of pp. प्र + √श्रि — and of its profundity)
+**Word-by-word:** तत् (nom. sg. n. of तद् — that) · श्लोककूटम् (nom. sg. n. — cluster of verses) · अद्य (indecl. — today) · अपि (indecl. — even) · ग्रथितम् (pp. nom. sg. n. of √ग्रथ् — woven) · सुदृढम् (nom. sg. n. — very firm) · मुने (voc. sg. m. — O sage) · भेत्तुम् (infinitive of √भिद् — to break) · न (indecl. — not) · शक्यते (pres. pass. 3 sg. of √शक् — is able) · अर्थस्य (gen. sg. m. — of its meaning) · गूढत्वात् (abl. sg. n. — from hiddenness) · प्रश्रितस्य (pp. gen. sg. m. of प्र + √श्रि — of the profound) · च (indecl. — and)
 
 **Imagery, sound & craft:** The knot persists across millennia: *adyāpi*, "even now," telescopes the verse's present into ours — the cluster is still unbroken as we read. *Kūṭa* is a peak, a summit, a riddle-cluster: the image is of a woven peak of verses, *grathitam sudṛḍham*, firmly interwoven, whose meaning (*artha*) is *gūḍha*, hidden, and *praśrita*, profound. Some things in a text are meant to remain hidden.
 
@@ -359,7 +359,7 @@
 
 **What happens:** For the moment even omniscient Gaṇeśa sat pondering, in that very time Vyāsa composed many other verses.
 
-**Word-by-word:** सर्वज्ञः अपि (nom. sg. m. + indecl. — even omniscient) · गणेशः (nom. sg. m. — Gaṇeśa) · यत् क्षणम् (acc. sg. m. — the moment) · आस्ते विचारयन् (present 3 sg. middle of √आस् + pres. part. causative of वि + √चर्? √चिन्त्-like विचारयन् “pondering” — sits pondering) · तावत् कृते (loc. sg. n. of pp. of √कृ + indecl. तावत् — in that time) · व्यासः अपि (nom. sg. m. — Vyāsa too) · श्लोकान् अन्यान् बहून् अपि (acc. pl. m. — many other verses too)
+**Word-by-word:** सर्वज्ञः (nom. sg. m. — omniscient one) · अपि (indecl. — even) · गणेशः (nom. sg. m. — Gaṇeśa) · यत् (acc. sg. m. of यद् — which) · क्षणम् (acc. sg. m. — moment) · आस्ते (pres. 3 sg. middle of √आस् — sits) · विचारयन् (pres. part. nom. sg. m. of वि + √चर् — pondering) · तावत् (indecl. — meanwhile) · कृते (pp. loc. sg. n. of √कृ — done) · व्यासः (nom. sg. m. — Vyāsa) · अपि (indecl. — too) · श्लोकान् (acc. pl. m. — verses) · अन्यान् (acc. pl. m. — other) · बहून् (acc. pl. m. — many) · अपि (indecl. — too)
 
 **Imagery, sound & craft:** The pact works exactly as designed: whenever the knot forces the god to pause, the poet composes ahead in the pause. The race between divine contemplation and human invention is the epic's primal scene of composition — writing as a duet of pause and flow, staged at the origin of the text itself.
 

@@ -31,7 +31,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** king is the mover at 1.227.41: “Honored by the citizens, the king”, which puts citizens palace on the table.
 
-**Word-by-word:** प्रविवेश (entered) · तदा (then) · राजा (king) · नागरैः (na—not + garaiḥ—swallowing) · पूजितो (honoured) · गृहम् (house) · मूर्धाभिषिक्तं (having the head sprinkled) · कौन्तेयमभ्यगच्छन्त (uncertain) · कौरवाः (Kaurava)
+**Word-by-word:** प्रविवेश (perf. 3 sg. of प्र-√विश् — entered) · तदा (indecl. — then) · राजा (nom. sg. m. of राजन् — the king) · नागरैः (instr. pl. m. — by the citizens) · पूजितः (nom. sg. m. pp. of √पूज् — honoured) · गृहम् (acc. sg. n. — palace) · मूर्धाभिषिक्तम् (acc. sg. m. — consecrated upon the head: मूर्धन् + अभिषिक्त) · कौन्तेयम् (acc. sg. m. — the son of Kuntī) · अभ्यगच्छन्त (imperf. 3 pl. of अभि-√गम् — approached) · कौरवाः (nom. pl. m. — the Kauravas)
 
 **Imagery, sound & craft:** What the eye lands on is citizens and palace — “Honored by the citizens, the king”.
 
@@ -47,7 +47,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** Dhṛtarāṣṭra speaks, and sons grief is the burden: “Gāndhārī’s sons, however, were all plunged”.
 
-**Word-by-word:** गान्धारिपुत्राः (uncertain) · शोचन्तः (uncertain) · सर्वे (all) · ते (they / your) · सह (with) · बान्धवैः (by kinsmen) · ज्ञात्वा (having known) · शोकं (grief) · च (and) · पुत्राणां (of sons) · धृतराष्ट्रोऽत्रवीदिदं (uncertain)
+**Word-by-word:** गान्धारिपुत्राः (nom. pl. m. — the sons of Gāndhārī) · शोचन्तः (nom. pl. m. pres. part. of √शुच् — grieving) · सर्वे (nom. pl. m. — all) · ते (nom. pl. m. of तद् — they) · सह (indecl. — along) · बान्धवैः (instr. pl. m. — with kinsmen) · ज्ञात्वा (gerund of √ज्ञा — perceiving) · शोकम् (acc. sg. m. — grief) · च (indecl. — and) · पुत्राणाम् (gen. pl. m. — of his sons) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke; printed अत्रवीदिदं) · इदम् (acc. sg. n. of इदम् — this)
 
 **Imagery, sound & craft:** “Gāndhārī’s sons, however, were all plunged”: the visible furniture of the verse is sons and grief.
 
@@ -63,7 +63,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** The verse opens with Dhṛtarāṣṭra in play — “‘In the presence of Vāsudeva and” — before attention shifts to eyes.
 
-**Word-by-word:** समक्षं (before the eyes) · वासुदेवस्य (of Vāsudeva) · कुरूणां (uncertain) · च (and) · समक्षतः (visibility) · अभिषेकस्त्वया (abhiṣ—toward- + ekas—one + tvayā—by you) · प्राप्तो (obtained) · दुष्प्रापो (hard to attain) · ह्यकृतात्मभिः (uncertain)
+**Word-by-word:** समक्षम् (indecl. — in the presence) · वासुदेवस्य (gen. sg. m. — of Vāsudeva) · कुरूणाम् (gen. pl. m. — of the Kurus) · च (indecl. — and) · समक्षतः (indecl. — before the eyes) · अभिषेकः (nom. sg. m. — consecration) · त्वया (instr. sg. of युष्मद् — by you) · प्राप्तः (nom. sg. m. pp. of प्र-√आप् — attained) · दुष्प्रापः (nom. sg. m. — hard to win: दुस् + प्राप) · हि (indecl. — for) · अकृतात्मभिः (instr. pl. m. — by those lacking self-mastery: अ + कृतात्मन्)
 
 **Imagery, sound & craft:** The picture hangs on eyes, set down in “‘In the presence of Vāsudeva and”.
 
@@ -79,7 +79,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** What moves at 1.227.44 is Dhṛtarāṣṭra with depart king in hand: “you have achieved your goal, O”.
 
-**Word-by-word:** गच्छ (go!) · त्वमद्यैव (tvam—you + adya—today + iva—like) · नृप (king) · कृतकृत्योऽसि (kṛt—only ifc + akṛtyo—not to be done + N. of a river) · कौरव (Kaurava) · आयुः (uncertain) · पुरूरवा (purū—in comp. for °रु + ravā—song) · राजन्नहुषेण (rājann—O king + ahuṣ—only in परो॑-ऽहु q.v + eṇa—a pronom. base) · ययातिना (uncertain)
+**Word-by-word:** गच्छ (imper. 2 sg. of √गम् — depart) · त्वम् (nom. sg. of युष्मद् — you) · अद्य (indecl. — today) · एव (indecl. — indeed; printed अद्यैव) · नृप (voc. sg. m. — O king) · कृतकृत्यः (nom. sg. m. — one whose goal is achieved: कृत + कृत्य) · असि (pres. 2 sg. of √अस् — are) · कौरव (voc. sg. m. — O Kaurava) · आयुः (nom. sg. m. — Āyu) · पुरूरवाः (nom. sg. m. — Purūravas; printed पुरूरवा) · राजन् (voc. sg. m. of राजन् — O monarch) · नहुषेण (instr. sg. m. — with Nahuṣa) · ययातिना (instr. sg. m. — with Yayāti)
 
 **Imagery, sound & craft:** Sound and surface meet in depart and king: “you have achieved your goal, O”.
 
@@ -95,7 +95,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** “dwelt in that very Khāṇḍava, O” — so 1.227.45 sets Dhṛtarāṣṭra and dwelt khāṇḍava in motion.
 
-**Word-by-word:** त्रैव (uncertain) · निवसन्ति (ni—down- + vas—[ cf. वसर् in वसर्-हन् + anti—before) · स्म (indeed (past marker)) · खाण्डवे (mn. sugar-candy) · तु (but / indeed) · नृपोत्तम (uncertain) · राजधानी (id) · तु (but / indeed) · सर्वेषां (of all) · पौरवाणां (paura—of Indra + vāṇāṃ—a quail) · महाभुज (having long arms)
+**Word-by-word:** ते (nom. pl. m. of तद् — they; printed त्रैव) · निवसन्ति (pres. 3 pl. of नि-√वस् — dwell) · स्म (indecl. — indeed) · खाण्डवे (loc. sg. m. — in Khāṇḍava) · तु (indecl. — but) · नृपोत्तम (voc. sg. m. — O best of kings: नृप + उत्तम) · राजधानी (nom. sg. f. — capital) · तु (indecl. — and) · सर्वेषाम् (gen. pl. m. — of all) · पौरवाणाम् (gen. pl. m. — of the Pauravas) · महाभुज (voc. sg. m. — O mighty-armed one: महा + भुज)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — dwelt and khāṇḍava in “dwelt in that very Khāṇḍava, O”.
 
@@ -111,7 +111,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** Here It was (sages son): “It was laid waste by hosts”.
 
-**Word-by-word:** विनाशितं (vi—apart- + nāśi—flight + taṃ—him / that) · मुनिगणैलोंभाद्युधसुतस्य (uncertain) · वै (indeed) · तस्मात्त्वं (uncertain) · खाण्डवप्रस्थं (khāṇḍava—mn. sugar-candy + pras—forth- + thaṃ—aspirate of the preceding letter) · पुरं (city) · राष्ट्रं (kingdom) · च (and) · वर्धय (having lead)
+**Word-by-word:** विनाशितम् (nom. sg. n. pp. of वि-√नश् — laid waste) · मुनिगणैः (instr. pl. m. — by hosts of sages: मुनि + गण; printed मुनिगणैलोंभाद्) · लोभात् (abl. sg. m. — on account of greed) · बुधसुतस्य (gen. sg. m. — of Budha's son; printed युधसुतस्य) · वै (indecl. — indeed) · तस्मात् (indecl. — therefore) · त्वम् (nom. sg. of युष्मद् — you) · खाण्डवप्रस्थम् (acc. sg. n. — Khāṇḍavaprastha) · पुरम् (acc. sg. n. — city) · राष्ट्रम् (acc. sg. n. — realm) · च (indecl. — and) · वर्धय (imper. 2 sg. caus. of √वृध् — expand)
 
 **Imagery, sound & craft:** The concrete detail is sages and son: “It was laid waste by hosts”.
 
@@ -127,7 +127,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** 1.227.47 brings Dhṛtarāṣṭra forward on brahmins city — “Brahmins, Kṣatriyas, Vaiśyas, and Śūdras of”.
 
-**Word-by-word:** ब्राह्मणाः (Brahmins) · क्षत्रिया (N. of Durgā) · वैश्याः (pl. N. of a people) · शुद्राश्च (uncertain) · कृतलक्षणाः (kṛta—done + lakṣaṇ—or n + āḥ—toward-) · त्वद्धत्त्या (by killing you) · जन्तवश्चान्ये (uncertain) · भजन्त्येव (uncertain) · पुरं (city) · शुभम् (auspicious)
+**Word-by-word:** ब्राह्मणाः (nom. pl. m. — Brahmins) · क्षत्रियाः (nom. pl. m. — Kṣatriyas) · वैश्याः (nom. pl. m. — Vaiśyas) · शूद्राः (nom. pl. m. — Śūdras) · च (indecl. — and) · कृतलक्षणाः (nom. pl. m. — of noble character: कृत + लक्षण) · त्वत् (abl. sg. of युष्मद् — through your; printed त्वद्धत्त्या) · भक्त्या (instr. sg. f. — devotion) · जन्तवः (nom. pl. m. — folk) · च (indecl. — and) · अन्ये (nom. pl. m. — other) · भजन्ति (pres. 3 pl. of √भज् — resort to) · एव (indecl. — surely) · पुरम् (acc. sg. n. — city) · शुभम् (acc. sg. n. — auspicious)
 
 **Imagery, sound & craft:** What the eye lands on is brahmins and city — “Brahmins, Kṣatriyas, Vaiśyas, and Śūdras of”.
 
@@ -143,7 +143,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** Arjuna moves city country (1.227.48): “Therefore go forth, O sinless son”, and then therefore go forth, O sinless son of Kuntī, accompanied by your brothers.’.
 
-**Word-by-word:** पुरं (city) · राष्ट्र (kingdom) · समृद्धं (accomplished) · वै (indeed) · धनधान्यसमाकुलम् (dhan—aspirate of the preceding letter + adhān—or अ॑धा ind + ya—who / which + sa—he / that + mā—do not / may not + kulam—family) · तस्माद्रच्छस्व (uncertain) · कौन्तेय (Kaunteya) · भ्रातृभिः (by brothers) · सहितोऽनघ (accompanied + O sinless one)
+**Word-by-word:** पुरम् (nom. sg. n. — city) · राष्ट्रम् (nom. sg. n. — country; printed राष्ट्र) · समृद्धम् (nom. sg. n. pp. of सम्-√वृध् — flourishing) · वै (indecl. — indeed) · धनधान्यसमाकुलम् (nom. sg. n. — teeming with wealth and grain: धन + धान्य + समाकुल) · तस्मात् (indecl. — therefore) · गच्छस्व (imper. 2 sg. mid. of √गम् — go forth; printed रच्छस्व) · कौन्तेय (voc. sg. m. — O Kaunteya) · भ्रातृभिः (instr. pl. m. — by brothers) · सहितः (nom. sg. m. pp. of सह् — accompanied; printed सहितोऽनघ) · अनघ (voc. sg. m. — O sinless one)
 
 **Imagery, sound & craft:** “Therefore go forth, O sinless son”: the visible furniture of the verse is city and country.
 
@@ -159,7 +159,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on words elephants: “Accepting his words and bowing down”.
 
-**Word-by-word:** प्रतिगृह्य (having accepted) · तु (but / indeed) · तद्धाक्यं (that named) · तस्मै (to him) · सर्वे (all) · प्रणम्य (having bowed) · च (and) · रथैर्नागैर्ह्यैश्चापि (uncertain) · सहितास्तु (accompanied + tu—but/indeed) · पदातिभिः (uncertain)
+**Word-by-word:** प्रतिगृह्य (gerund of प्रति-√ग्रह् — accepting) · तु (indecl. — but) · तत् (acc. sg. n. of तद् — that) · वाक्यम् (acc. sg. n. — speech; printed तद्धाक्यं) · तस्मै (dat. sg. m. of तद् — to him) · सर्वे (nom. pl. m. — all) · प्रणम्य (gerund of प्र-√नम् — having bowed) · च (indecl. — and) · रथैः (instr. pl. m. — with chariots) · नागैः (instr. pl. m. — with elephants) · हयैः (instr. pl. m. — with horses; printed ह्यैश्चापि) · च (indecl. — and) · अपि (indecl. — also) · सहिताः (nom. pl. m. pp. of सह् — accompanied) · तु (indecl. — but) · पदातिभिः (instr. pl. m. — with foot-soldiers)
 
 **Imagery, sound & craft:** The picture hangs on words and elephants, set down in “Accepting his words and bowing down”.
 
@@ -175,7 +175,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** At 1.227.50, the citizens moves — “Seeing them depart, all the citizens” — and the turn falls on citizens.
 
-**Word-by-word:** प्रतस्थिरे (set out) · ततो (then) · घोषसंयुक्तैः (ghoṣa—indistinct noise + saṃ—together- + yuktaiḥ—N. of a plant) · स्यन्दनैवरैः (syanda—flowing + nai—Vṛddhi form of नि in comp + varaiḥ—stopping) · तान्दृष्ठा (uncertain) · नागराः (citizens) · सर्वे (all) · भक्त्या (not in the regular sense) · चैव (and indeed) · प्रतस्थिरे (set out)
+**Word-by-word:** प्रतस्थिरे (perf. 3 pl. mid. of प्रति-√स्था — set out) · ततः (indecl. — then) · घोषसंयुक्तैः (instr. pl. m. — with thunderous: घोष + संयुक्त) · स्यन्दनैः (instr. pl. m. — with chariots) · वरैः (instr. pl. m. — splendid; printed स्यन्दनैवरैः) · तान् (acc. pl. m. of तद् — them; printed तान्दृष्ठा) · दृष्ट्वा (gerund of √दृश् — having seen; printed दृष्ठा) · नागराः (nom. pl. m. — the citizens) · सर्वे (nom. pl. m. — all) · भक्त्या (instr. sg. f. — out of devotion) · च (indecl. — and) · एव (indecl. — indeed; printed चैव) · प्रतस्थिरे (perf. 3 pl. mid. of प्रति-√स्था — set forth)
 
 **Imagery, sound & craft:** Sound and surface meet in citizens: “Seeing them depart, all the citizens”.
 
@@ -191,7 +191,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** Dhṛtarāṣṭra is the mover at 1.227.51: “Seeing the townsfolk departing from the”, which puts city son on the table.
 
-**Word-by-word:** गच्छतः (go!) · पाण्डवैः (Pāṇḍava) · सार्थं (together with) · दृष्ट्रा (uncertain) · नागपुरालयात् (nāga—N. of the numbers 7 + purā—formerly + layāt—N. of a Yoginī) · पाण्डवैः (Pāṇḍava) · सहिता (accompanied) · गन्तुं (to go) · नार्हतेति (uncertain) · च (and) · नागरान् (na—not + garān—swallowing)
+**Word-by-word:** गच्छतः (gen. sg. m. pres. part. of √गम् — departing) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas) · सार्थम् (indecl. — in company; printed सार्थं) · दृष्ट्वा (gerund of √दृश् — having seen; printed दृष्ट्रा) · नागपुरालयान् (acc. pl. m. — the dwellers of the Elephant City: नागपुर + आलय; printed नागपुरालयात्) · पाण्डवैः (instr. pl. m. — with the Pāṇḍavas) · सहिताः (nom. pl. m. pp. of सह् — in company) · गन्तुम् (infinitive of √गम् — to go) · न (indecl. — not) · अर्हथ (pres. 2 pl. of √अर्ह् — you ought; printed नार्हतेति) · इति (indecl. — thus) · च (indecl. — and) · नागरान् (acc. pl. m. — the citizens)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — city and son in “Seeing the townsfolk departing from the”.
 
@@ -207,7 +207,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** 1.227.52 has Kṛṣṇa moves region head: “‘You must not depart in the”.
 
-**Word-by-word:** घोषयामास (ghoṣa—indistinct noise + yā—who / which (f.) + mā—do not / may not + sa—he / that) · नगरे (city) · धार्तराष्ट्रः (N. of a serpent-demon) · ससौबलः (sa—he / that + sau—he / that + bal—only Intens. बल्बलीति + aḥ—not-) · ततस्ते (tat—that + as—not- + te—they / your) · पाण्डवास्तत्र (pāṇḍa—w.r. for पाण्ड्य and पाण्डु + vās—or + tatra—there) · गत्वा (having gone) · कृष्णपुरोगमाः (kṛṣṇa—Kṛṣṇa + purog—in comp. for पुरस् + am—not- + āḥ—toward-)
+**Word-by-word:** घोषयामास (perf. 3 sg. caus. of √घुष् — proclaimed) · नगरे (loc. sg. n. — in the city) · धार्तराष्ट्रः (nom. sg. m. — the son of Dhṛtarāṣṭra) · ससौबलः (nom. sg. m. — with Sauvala, Śakuni: स + सौबल) · ततः (indecl. — then) · ते (nom. pl. m. of तद् — those) · पाण्डवाः (nom. pl. m. — the Pāṇḍavas) · तत्र (indecl. — there) · गत्वा (gerund of √गम् — having gone) · कृष्णपुरोगमाः (nom. pl. m. — with Kṛṣṇa at their head: कृष्ण + पुरोगम)
 
 **Imagery, sound & craft:** The concrete detail is region and head: “‘You must not depart in the”.
 
@@ -223,7 +223,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** The verse opens with Kṛṣṇa in play — “Then Vāsudeva, Lord of the universe” — before attention shifts to city heaven.
 
-**Word-by-word:** मण्डयाञ्चक्रिरे (they adorned) · तद्धै (tad—that + dhai—aspirate of the preceding letter) · पुरं (city) · स्वर्गादिव (svargā—in comp. for स्वर्गिन् + diva—heaven) · च्युतम् (moved) · वासुदेवो (Vāsudeva) · जगन्नाथश्चिन्तयामास (jagannā—a living being + thaś—aspirate of the preceding letter + cin—in comp. for चित् + tayā—by her + mā—do not / may not + sa—he / that) · वासवम् (belonging to Vāsava (Indra))
+**Word-by-word:** मण्डयाञ्चक्रिरे (perf. 3 pl. caus. of √मण्ड् — adorned) · तत् (acc. sg. n. of तद् — that; printed तद्धै) · वै (indecl. — indeed) · पुरम् (acc. sg. n. — city) · स्वर्गात् (abl. sg. m. — from heaven) · इव (indecl. — as if) · च्युतम् (acc. sg. n. pp. of √च्यु — fallen) · वासुदेवः (nom. sg. m. — Vāsudeva) · जगन्नाथः (nom. sg. m. — the Lord of the universe: जगत् + नाथ) · चिन्तयामास (perf. 3 sg. mid. of √चिन्त् — called to mind) · वासवम् (acc. sg. m. — Vāsava, Indra)
 
 **Imagery, sound & craft:** Pictured as “as though it had descended from heaven”, the verse lets city and heaven stand in for what is actually meant.
 
@@ -239,7 +239,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** What moves at 1.227.54 is Vaiśampāyana with city in hand: “Summoned by his thought, O king”.
 
-**Word-by-word:** महेन्द्रश्चिन्तितो (mahendraś—Mahendra (Indra) + cint—in comp. for चित् + ito—ifc. gone) · राजन्विश्वकर्माणमादिशत् (uncertain) · विश्वकर्मन्महाप्राज्ञ (vi—apart- + śva—in comp. for 1. श्वन् + karman—office + mahā—great + prājña—wise) · अद्यप्रभृति (from and after to-day) · तत्पुरम् (tat—that + puram—city)
+**Word-by-word:** महेन्द्रः (nom. sg. m. — great Indra) · चिन्तितः (nom. sg. m. pp. of √चिन्त् — summoned by thought) · राजन् (voc. sg. m. of राजन् — O king) · विश्वकर्माणम् (acc. sg. m. of विश्वकर्मन् — Viśvakarman) · आदिशत् (imperf. 3 sg. of आ-√दिश् — commanded) · विश्वकर्मन् (voc. sg. m. of विश्वकर्मन् — O Viśvakarman) · महाप्राज्ञ (voc. sg. m. — O supremely wise one) · अद्यप्रभृति (indecl. — from today forward: अद्य + प्रभृति) · तत् (nom. sg. n. of तद् — that) · पुरम् (nom. sg. n. — city)
 
 **Imagery, sound & craft:** “Summoned by his thought, O king”: the visible furniture of the verse is city.
 
@@ -255,7 +255,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** “shall be famed on earth as” — so 1.227.55 sets Viśvakarman and earth in motion.
 
-**Word-by-word:** इन्द्रप्रस्थमिति (indra—Indra + pras—forth- + tha—aspirate of the preceding letter + miti—accurate knowledge) · ख्यातं (named) · दिव्यं (divine) · भूम्यां (uncertain) · भविष्यति (will be) · महेन्द्रेशासनाद्त्वा (uncertain) · विश्वकर्मा (Viśvakarman) · तु (but / indeed) · केशवम् (Keśava (Kṛṣṇa))
+**Word-by-word:** इन्द्रप्रस्थम् (nom. sg. n. — Indraprastha) · इति (indecl. — as) · ख्यातम् (nom. sg. n. pp. of √ख्या — famed) · दिव्यम् (nom. sg. n. — divine) · भूम्याम् (loc. sg. f. — on earth) · भविष्यति (fut. 3 sg. of √भू — will be) · महेन्द्रशासनात् (abl. sg. n. — by the command of great Indra; printed महेन्द्रेशासनाद्त्वा) · गत्वा (gerund of √गम् — having gone; printed ...द्त्वा) · विश्वकर्मा (nom. sg. m. of विश्वकर्मन् — Viśvakarman) · तु (indecl. — but) · केशवम् (acc. sg. m. — to Keśava)
 
 **Imagery, sound & craft:** The picture hangs on earth, set down in “shall be famed on earth as”.
 
@@ -271,7 +271,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** Kṛṣṇa addresses Viśvakarman at 1.227.56 on bowing down: “and bowing down to him who”.
 
-**Word-by-word:** प्रणम्य (having bowed) · प्रणिपाताहं (pra—forth- + ṇi—down- + pāt—sin + āhaṃ—said) · किं (what? / why?) · करोमीत्यभाषत (uncertain) · वासुदेवस्तु (Vāsudeva (Kṛṣṇa) + tu—but/indeed) · तच्छुत्वा (having heard that) · विश्वकर्माणमूचिवान् (uncertain)
+**Word-by-word:** प्रणम्य (gerund of प्र-√नम् — bowing) · प्रणिपातः (nom. sg. m. — homage; printed प्रणिपाताहं) · अहम् (nom. sg. of अस्मद् — I) · किम् (acc. sg. n. of किम् — what) · करोमि (pres. 1 sg. of √कृ — shall I do) · इति (indecl. — thus; printed करोमीत्यभाषत) · अभाषत (imperf. 3 sg. mid. of √भाष् — asked) · वासुदेवः (nom. sg. m. — Vāsudeva) · तु (indecl. — but) · तत् (acc. sg. n. of तद् — this; printed तच्छुत्वा) · श्रुत्वा (gerund of √श्रु — having heard) · विश्वकर्माणम् (acc. sg. m. of विश्वकर्मन् — to Viśvakarman) · ऊचिवान् (perf. part. nom. sg. m. of √वच् — spoke)
 
 **Imagery, sound & craft:** Sound and surface meet in bowing and down: “and bowing down to him who”.
 
@@ -287,7 +287,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** 1.227.57 brings Kṛṣṇa forward on city — “‘Fashion for the Kuru king the”.
 
-**Word-by-word:** कुरुष्व (do!) · कुरुराजस्य (‘lord of the Kuru s’) · महेन्द्रपुरसन्निभम् (mahendra—Mahendra (Indra) + pura—city + san—in comp. for सत् + ni—down- + bham—aspirate of ब) · इन्द्रेण (by Indra) · कृतनामानमिन्द्रप्रस्थं (kṛtan—done + ām—toward- + ānam—mouth + indra—Indra + pras—forth- + thaṃ—aspirate of the preceding letter) · महापुरम् (a gr° fortress)
+**Word-by-word:** कुरुष्व (imper. 2 sg. mid. of √कृ — fashion) · कुरुराजस्य (gen. sg. m. — for the Kuru king: कुरु + राजन्) · महेन्द्रपुरसन्निभम् (acc. sg. n. — rivalling great Indra's city: महेन्द्र + पुर + सन्निभ) · इन्द्रेण (instr. sg. m. — by Indra) · कृतनामानम् (acc. sg. n. — named: कृत + नामन्) · इन्द्रप्रस्थम् (acc. sg. n. — Indraprastha) · महापुरम् (acc. sg. n. — great city: महा + पुर)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — city in “‘Fashion for the Kuru king the”.
 
@@ -303,7 +303,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** It is Vaiśampāyana who carries 1.227.58, on auspicious site: “Then, on a sacred and auspicious”.
 
-**Word-by-word:** ततः (then / from that) · पुण्ये (holy) · शिवे (blessed / Śiva) · देशे (country) · शान्तिं (peace) · कृत्वा (having done / made) · महारथाः (great chariot-warriors) · स्वस्तिवाच्य (uncertain) · यथान्यायमिन्द्रप्रस्थं (ya—who / which + thā—aspirate of the preceding letter + nyāyam—a lawsuit + indra—Indra + pras—forth- + thaṃ—aspirate of the preceding letter) · भवत्विति (bha—aspirate of ब + vatv—an affix + iti—thus)
+**Word-by-word:** ततः (indecl. — then) · पुण्ये (loc. sg. m. — sacred) · शिवे (loc. sg. m. — auspicious) · देशे (loc. sg. m. — site) · शान्तिम् (acc. sg. f. — propitiatory peace) · कृत्वा (gerund of √कृ — having performed) · महारथाः (nom. pl. m. — great chariot-warriors) · स्वस्तिवाच्य (gerund of स्वस्ति-√वच् — having pronounced the benediction) · यथान्यायम् (indecl. — traditionally: यथा + न्याय) · इन्द्रप्रस्थम् (nom. sg. n. — Indraprastha) · भवतु (imper. 3 sg. of √भू — may it be) · इति (indecl. — thus)
 
 **Imagery, sound & craft:** The concrete detail is auspicious and site: “Then, on a sacred and auspicious”.
 
@@ -319,7 +319,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** The move at 1.227.59 is Vaiśampāyana's — “and thereupon Viśvakarman built an incomparable”; what follows in the same breath is and thereupon Viśvakarman built an incomparable metropolis.
 
-**Word-by-word:** तत्पुरं (tat—that + puraṃ—city) · मापयामासुद्धैपायनपुरोगमाः (uncertain) · ततः (then / from that) · स (he / that) · विश्वकर्मा (Viśvakarman) · तु (but / indeed) · चकार (made) · पुरमुत्तमम् (puram—city + uttamam—most)
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · पुरम् (acc. sg. n. — city) · मापयामासुः (perf. 3 pl. caus. of √मा — had measured out; printed मापयामासुद्धैपायनपुरोगमाः) · द्वैपायनपुरोगमाः (nom. pl. m. — led by Dvaipāyana: द्वैपायन + पुरोगम; printed द्धैपायनपुरोगमाः) · ततः (indecl. — then) · सः (nom. sg. m. of तद् — he) · विश्वकर्मा (nom. sg. m. of विश्वकर्मन् — Viśvakarman) · तु (indecl. — but) · चकार (perf. 3 sg. of √कृ — built) · पुरम् (acc. sg. n. — city) · उत्तमम् (acc. sg. n. — incomparable)
 
 **Imagery, sound & craft:** What the eye lands on is city — “and thereupon Viśvakarman built an incomparable”.
 
@@ -335,7 +335,7 @@ The range opens at 1.227.41 with king — honored by the citizens, the king then
 
 **What happens:** At 1.227.60, Vaiśampāyana stood — “adorned with moats resembling oceans and” — and the turn falls on adorned moats.
 
-**Word-by-word:** सागरप्रतिरूपाभिः (sāgara—an ocean + prati—against- + rūpāb—N. of a river + hiḥ—for / indeed) · परिखाभिरलङ्क्तम् (uncertain) · प्राकारेण (prā—forth- + kāre—binding + ṇa—not) · च (and) · संपन्नं (fallen or turned out well) · दिवमावृत्य (diva—heaven + mā—do not / may not + vṛt—a troop of followers or soldiers + ya—who / which) · तिष्ठता (stands)
+**Word-by-word:** सागरप्रतिरूपाभिः (instr. pl. f. — resembling oceans: सागर + प्रतिरूप) · परिखाभिः (instr. pl. f. — with moats) · अलङ्कृतम् (nom. sg. n. pp. of अलम्-√कृ — adorned; printed अलङ्क्तम्) · प्राकारेण (instr. sg. m. — with a rampart) · च (indecl. — and) · संपन्नम् (nom. sg. n. pp. of सम्-√पद् — enclosed) · दिवम् (acc. sg. f. — the sky) · आवृत्य (gerund of आ-√वृ — covering) · तिष्ठता (instr. sg. m. pres. part. of √स्था — standing)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “as if covering the very sky” — adorned and moats does the picturing.
 

@@ -19,7 +19,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** 1.259.21 proceeds by report: “Thinking thus, Jaritā, yearning for her sons, spoke tenderly and went up to each of …”, crystallised in “Thinking thus, Jaritā, yearning for her sons, spoke tenderly”.
 
-**Word-by-word:** इति (thus) · मत्वाऽब्रवीद्धाक्यं (uncertain) · जरिता (Jaritā (the Śārṅgaka mother-bird)) · पुत्रगृद्धिनी (greedy for her son (f.)) · एकैकशश्च (uncertain) · पुत्रांस्तान्क्रोशमानान्वपद्यत (uncertain)
+**Word-by-word:** इति (indecl. — thus) · मत्वा (gerund of √मन् — thinking) · अब्रवीत् (imperf. 3 sg. of √ब्रू — spoke) · वाक्यम् (acc. sg. n. — speech) · जरिता (nom. sg. f. — Jaritā) · पुत्रगृद्धिनी (nom. sg. f. — yearning for her sons) · एकैकशः (indecl. — one by one) · च (indecl. — and) · पुत्रान् (acc. pl. m. — sons) · तान् (acc. pl. m. of तद् — those) · क्रोशमानान् (printed क्रोशमाना, read क्रोशमानान्; pres. part. acc. pl. m. of √क्रुश् — crying) · अन्वपद्यत (imperf. 3 sg. of anu + √पद् — went up to)
 
 **Imagery, sound & craft:** The image-field of 1.259.21 is verbal: “Thinking thus, Jaritā, yearning for her sons, spoke” summons the scene by statement, not by figure.
 
@@ -35,7 +35,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** Narration carries 1.259.22: Jaritā — “Embracing them tightly, Jaritā kissed them out of maternal” — with the circumstance “Embracing them tightly, Jaritā kissed them out of maternal love” setting the stage.
 
-**Word-by-word:** जरिता (Jaritā (the Śārṅgaka mother-bird)) · तु (but / indeed) · परिष्वज्युत्रस्नेहाच्युचुम्ब (uncertain) · ह (indeed)
+**Word-by-word:** जरिता (nom. sg. f. — Jaritā) · तु (indecl. — but) · परिष्वज्य (gerund of pari + √स्वञ्ज् — having embraced) · पुत्रस्नेहात् (printed उत्रस्नेहात्, read पुत्रस्नेहात्; abl. sg. m. — out of love for her sons) · चुचुम्ब (printed च्युचुम्ब, read चुचुम्ब; perfect 3 sg. of √चुम्ब् — kissed) · ह (indecl. — indeed)
 
 **Imagery, sound & craft:** The verse's picture at 1.259.22 rests on the concrete phrase “Embracing them tightly, Jaritā kissed them out of”, held against “Jaritā kissed them out of maternal love”.
 
@@ -51,7 +51,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** The verse (1.259.23) shows Mandapāla in action — “then, O Bhārata, Mandapāla also arrived suddenly; yet none” — in the circumstance “Just then, O Bhārata, Mandapāla also arrived suddenly; yet none of those sons greeted or …”.
 
-**Word-by-word:** ततोऽभ्यगच्छत्सहसा (uncertain) · मन्दपालोऽपि (Mandapāla too) · भारत (Bhārata (descendant of Bharata)) · अथ (now / then) · ते (they / your) · सर्व (all) · एवैनं (even / just + m. N. of a Gandharva (acc. sg.)) · नाभ्यनन्दंस्तदा (uncertain) · सुताः (son (pl.))
+**Word-by-word:** ततः (indecl. — then) · अभ्यगच्छत् (imperf. 3 sg. of abhi + √गम् — approached) · सहसा (indecl. — suddenly) · मन्दपालः (nom. sg. m. — Mandapāla) · अपि (indecl. — also) · भारत (voc. sg. m. — O Bhārata) · अथ (indecl. — then) · ते (nom. pl. m. of तद् — those) · सर्वे (printed सर्व, read सर्वे; nom. pl. m. — all) · एव (indecl. — indeed) · एनम् (acc. sg. m. of एतद् — him) · न (indecl. — not) · अभ्यनन्दन् (imperf. 3 pl. of abhi + √नन्द् — greeted) · तदा (indecl. — then) · सुताः (nom. pl. m. — sons)
 
 **Imagery, sound & craft:** The verse's picture at 1.259.23 rests on the concrete phrase “Just then, O Bhārata, Mandapāla also arrived suddenly”, held against “yet none of those sons greeted or welcomed him”.
 
@@ -67,7 +67,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** At 1.259.24 the telling itself moves: “Out of respect for Mandapāla’s seniority as father and”; what has happened is “Out of respect for Mandapāla’s seniority as father and especially his austerity, [acknowledging his stature, …”.
 
-**Word-by-word:** गुरुत्वान्मन्दपालस्य (uncertain) · तपसश्च (uncertain) · विशेषतः (especially) · अभिवादामहे (toward + speech / doctrine (acc. sg. f.) + the serpent of the sky (loc. sg.)) · सर्वे (all) · जातपक्षाः (born + a symbol. N. of the number two (pl.)) · प्रसादतः (favour (than / from (abl.)))
+**Word-by-word:** गुरुत्वात् (abl. sg. n. — from seniority) · मन्दपालस्य (gen. sg. m. — of Mandapāla) · तपसः (gen. sg. n. of तपस् — of austerity) · च (indecl. — and) · विशेषतः (indecl. — especially) · अभिवादामहे (pres. 1 pl. mid. of abhi + √वद् — we salute) · सर्वे (nom. pl. m. — all) · जातपक्षाः (nom. pl. m. — possessing wings) · प्रसादतः (abl. sg. m. — by grace)
 
 **Imagery, sound & craft:** The verse's picture at 1.259.24 rests on the concrete phrase “Out of respect for Mandapāla’s seniority as father”, held against “they thought:] “We all salute [you]”.
 
@@ -83,7 +83,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** 1.259.25 proceeds by report: “Greeting them as they spoke thus, the great ascetic Gautama embraced the boys, kissed them …”, crystallised in “Greeting them as they spoke thus, the great ascetic”.
 
-**Word-by-word:** एवमुक्तवतां (even / just + m. the smell of cow-dung (imper.) + an affix (acc. sg. f.)) · तेषां (of them) · अभिनन्द्य (to please + who / which) · महातपाः (uncertain) · परिष्वज्य (having embraced) · ततो (then) · मूर्धि (on the head) · उपाघ्राय (uncertain) · च (and) · बालकान् (child + who? (f.) (acc. sg. (sandhi))) · पुत्रान्स्वयं (sons (acc.) + himself / herself) · समाहूय (having summoned) · ततः (then) · प्रोवाच (uncertain) · गौतमः (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · उक्तवताम् (gen. pl. m. of उक्तवत् — of those who had spoken) · तेषाम् (gen. pl. m. of तद् — of them) · अभिनन्द्य (gerund of abhi + √नन्द् — having greeted) · महातपाः (nom. sg. m. — great ascetic) · परिष्वज्य (gerund of pari + √स्वञ्ज् — having embraced) · ततः (printed ततो, read ततः; indecl. — then) · मूर्धि (loc. sg. m. — on the head) · उपाघ्राय (gerund of upa + ā + √घ्रा — having kissed) · च (indecl. — and) · बालकान् (acc. pl. m. — children) · पुत्रान् (acc. pl. m. — sons) · स्वयम् (indecl. — himself) · समाहूय (gerund of sam + ā + √ह्वे — having called together) · ततः (indecl. — then) · प्रोवाच (perfect 3 sg. of pra + √वच् — spoke) · गौतमः (nom. sg. m. — Gautama)
 
 **Imagery, sound & craft:** Imagery at 1.259.25 gathers around “on the crown of their heads, and calling”: the finery on display is what the eye is asked to rest on.
 
@@ -99,7 +99,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** The scene at 1.259.26 turns on Though he's utterance — “each one of them and Jaritā again and again” — with “each one of them and Jaritā again and again with fond words, they said nothing …” as its burden.
 
-**Word-by-word:** लालप्यमानमेकैकं (uncertain) · जरितां (Jaritā (acc.)) · च (and) · पुनःपुनः (again and again) · न (not) · चैवोचुस्तदा (uncertain) · किंचित्तमृषिं (something + him / that + seer (-ṃ)) · साध्वसाधु (uncertain) · वा (or)
+**Word-by-word:** लालप्यमानम् (pres. part. acc. sg. m. of √लप् — speaking fondly) · एकैकम् (acc. sg. m. — each one) · जरिताम् (acc. sg. f. — Jaritā) · च (indecl. — and) · पुनःपुनः (indecl. — again and again) · न (indecl. — not) · च (indecl. — and) · एव (indecl. — indeed) · ऊचुः (perfect 3 pl. of √वच् — said) · तदा (indecl. — then) · किम् (indecl. — anything) · चित् (indecl. — at all) · तम् (acc. sg. m. of तद् — that) · ऋषिम् (acc. sg. m. — sage) · साध्वसाधु (acc. sg. n. — good or evil) · वा (indecl. — or)
 
 **Imagery, sound & craft:** 1.259.26 works mainly through speech and report: “each one of them and Jaritā again and” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -115,7 +115,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** The turn at 1.259.27 is interrogative: Mandapāla asks, “Which of these is your eldest son, and which”.
 
-**Word-by-word:** ज्येष्ठः (f. the eldest wife (m. nom. sg.)) · सुतस्ते (good / well + of him / its (mid.)) · कतमः (m. Strychnos Potatorum (1pl)) · कतमस्तस्य (m. Strychnos Potatorum (acc. sg.) + f. a missile (of (gen. sg.))) · चानुजः (uncertain) · मध्यमः (f. the womb (m. nom. sg.)) · कतमश्चैव (uncertain) · कनीयान्कतमश्च (uncertain) · ते (they / your)
+**Word-by-word:** ज्येष्ठः (nom. sg. m. — eldest) · सुतः (nom. sg. m. — son) · ते (gen. sg. of त्वद् — your) · कतमः (nom. sg. m. — which) · कतमः (printed कतमस्, read कतमः; nom. sg. m. — which) · तस्य (gen. sg. m. of तद् — of him) · च (indecl. — and) · अनुजः (nom. sg. m. — younger brother) · मध्यमः (nom. sg. m. — middle) · कतमः (nom. sg. m. — which) · च (indecl. — and) · एव (indecl. — indeed) · कनीयान् (nom. sg. m. of कनीयस् — youngest) · कतमः (nom. sg. m. — which) · च (indecl. — and) · ते (gen. sg. of त्वद् — your)
 
 **Imagery, sound & craft:** 1.259.27 offers no elaborate figure; “Which of these is your eldest son, and” is plainly pictured, and the plainness is the effect.
 
@@ -131,7 +131,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** Narration carries 1.259.28: Agni — “Why do you not answer me when I speak” — with the circumstance “Why do you not answer me when I speak to you in such distress? Though …” setting the stage.
 
-**Word-by-word:** एवं (thus) · ब्रुन्तं (uncertain) · दुःखार्तं (uncertain) · किं (what? / why?) · मां (me (acc.)) · न (not) · प्रतिभाषसे (back / toward + the shadow of a gnomon + the second of the three sibilants (2sg mid.)) · कृतवानस्मि (done + n. loveliness (1sg)) · हव्याशे (Rājat. m. ‘oblation-eater’ (loc. sg.)) · नैव (not at all) · शान्तिमितो (peace + f. anything set up or erected (voc. / m. nom. sg.)) · लभे (uncertain) · एवमुक्त्वा (having said this) · तु (but / indeed) · तां (her / that) · पत्रीं (uncertain) · मन्दपालस्तदाऽस्पृशत् (uncertain)
+**Word-by-word:** एवम् (indecl. — thus) · ब्रुवन्तम् (printed ब्रुन्तम्, read ब्रुवन्तम्; pres. part. acc. sg. m. of √ब्रू — speaking) · दुःखार्तम् (acc. sg. m. — distressed) · किम् (indecl. — why) · माम् (acc. sg. of अस्मद् — me) · न (indecl. — not) · प्रति (indecl. — toward) · भाषसे (pres. 2 sg. mid. of √भाष् — you speak) · कृतवान् (pp. nom. sg. m. of √कृ — done) · अस्मि (pres. 1 sg. of √अस् — I am) · हव्याशे (loc. sg. m. — in Agni) · न (indecl. — not) · एव (indecl. — at all) · शान्तिम् (acc. sg. f. — peace) · इतः (printed इतो, read इतः; indecl. — from this) · लभे (pres. 1 sg. mid. of √लभ् — obtain) · एवम् (indecl. — thus) · उक्त्वा (gerund of √वच् — having said) · तु (indecl. — though) · ताम् (acc. sg. f. of तद् — her) · पत्नीम् (printed पत्रीम्, read पत्नीम्; acc. sg. f. — wife) · मन्दपालः (printed मन्दपालस्, read मन्दपालः; nom. sg. m. — Mandapāla) · तदा (indecl. — then) · अस्पृशत् (imperf. 3 sg. of √स्पृश् — touched)
 
 **Imagery, sound & craft:** The verse's picture at 1.259.28 rests on the concrete phrase “Why do you not answer me when I”, held against “I find no peace from this!” Saying this”.
 
@@ -147,7 +147,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** In 1.259.29 the dialogue pivots on Jaritā's words “What concern have you with the eldest, or with” — a question that demands a decision.
 
-**Word-by-word:** किं (what? / why?) · नु (now / indeed) · ज्येष्ठेन (f. the eldest wife (by (instr.))) · ते (they / your) · कार्यं (task (acc.)) · किमनन्तरजेन (what? / why? + m. ‘next-born’ (by (instr.))) · ते (they / your) · किं (what? / why?) · वा (or) · मध्यमजातेन (f. a young woman (acc. sg.) + f. sham or bad merchandise (by (instr.))) · किं (what? / why?) · कनिष्ठेन (a younger wife (by (instr.))) · वा (or) · पुनः (again)
+**Word-by-word:** किम् (indecl. — what) · नु (indecl. — indeed) · ज्येष्ठेन (instr. sg. m. — with the eldest) · ते (gen. sg. of त्वद् — your) · कार्यम् (nom. sg. n. — concern) · किम् (indecl. — what) · अनन्तरजेन (instr. sg. m. — next-born son) · ते (gen. sg. of त्वद् — your) · किम् (indecl. — what) · वा (indecl. — or) · मध्यमजातेन (instr. sg. m. — middle-born) · किम् (indecl. — what) · कनिष्ठेन (instr. sg. m. — youngest) · वा (indecl. — or) · पुनः (indecl. — again)
 
 **Imagery, sound & craft:** At 1.259.29 the craft lies in arrangement — “What concern have you with the eldest, or” set against “What concern have you with the eldest” gives the verse its contour.
 
@@ -163,7 +163,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** What happens at 1.259.30: “You who abandoned me earlier when I was utterly” — the narration presents Lapitā amid “You who abandoned me earlier when I was utterly helpless—go back to that very Lapitā, …”.
 
-**Word-by-word:** यां (who / which (f.) (-ṃ)) · त्वं (you) · मां (me (acc.)) · सर्वतो (f. wholeness (voc. / m. nom. sg.)) · हीनामुत्सृज्यासि (uncertain) · गतः (gone) · पुरा (formerly) · तामेव (her / that + indeed) · लपितां (Lapitā (acc.)) · गच्छ (go!) · तरुणीं (a kind of pot-herb (-ṃ)) · चारुहासिनीम् (uncertain)
+**Word-by-word:** याम् (acc. sg. f. of यद् — whom) · त्वम् (nom. sg. of त्वद् — you) · माम् (acc. sg. of अस्मद् — me) · सर्वतः (indecl. — utterly) · हीनाम् (acc. sg. f. — helpless) · उत्सृज्य (gerund of ud + √सृज् — having abandoned) · असि (pres. 2 sg. of √अस् — you are) · गतः (pp. nom. sg. m. of √गम् — gone) · पुरा (indecl. — formerly) · ताम् (acc. sg. f. of तद् — that) · एव (indecl. — indeed) · लपिताम् (acc. sg. f. — Lapitā) · गच्छ (imper. 2 sg. of √गम् — go) · तरुणीम् (acc. sg. f. — youthful) · चारुहासिनीम् (acc. sg. f. — of lovely smile)
 
 **Imagery, sound & craft:** The image-field of 1.259.30 is verbal: “You who abandoned me earlier when I was” summons the scene by statement, not by figure.
 
@@ -179,7 +179,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** At 1.259.31 Mandapāla speaks: “In the hereafter there is nothing for women that”. The content carried by that speech (“In the hereafter there is nothing for women that destroys their highest good more than …”) is the verse's business.
 
-**Word-by-word:** न (not) · ख्ीणां (uncertain) · विद्यते (exists) · किंचिदमुत्र (something yonder?) · पुरुषान्तरात् (from another man) · सापत्नकमृते (uncertain) · लोके (in the world) · नान्यदर्थविनाशनम् (uncertain)
+**Word-by-word:** न (indecl. — not) · स्त्रीणाम् (printed ख्ीणाम्, read स्त्रीणाम्; gen. pl. f. — of women) · विद्यते (pres. 3 sg. mid. of √विद् — exists) · किंचित् (nom. sg. n. — anything) · अमुत्र (indecl. — in the hereafter) · पुरुषान्तरात् (abl. sg. m. — than another man) · सापत्नकम् (nom. sg. n. — jealousy of a co-wife) · ऋते (indecl. — without) · लोके (loc. sg. m. — in the world) · न (indecl. — not) · अन्यत् (nom. sg. n. of अन्य — another) · अर्थविनाशनम् (nom. sg. n. — destroying welfare)
 
 **Imagery, sound & craft:** 1.259.31 works mainly through speech and report: “In the hereafter there is nothing for women” is a spoken picture, and its force is in the saying rather than in simile.
 
@@ -195,7 +195,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** 1.259.32 proceeds by report: “Jealousy kindles the fire of enmity and causes intense agitation. Even she who was steadfast …”, crystallised in “Jealousy kindles the fire of enmity and causes intense”.
 
-**Word-by-word:** सुव्रता (f. a partic. fragrant plant) · चापि (and also) · कल्याणी (auspicious lady) · सर्वभूतेषु (uncertain) · विश्रुता (f. oozing (f. nom. / instr. sg.))
+**Word-by-word:** सुव्रता (nom. sg. f. — steadfast in vows) · च (indecl. — and) · अपि (indecl. — also) · कल्याणी (nom. sg. f. — auspicious lady) · सर्वभूतेषु (loc. pl. n. — among all beings) · विश्रुता (nom. sg. f. — renowned)
 
 **Imagery, sound & craft:** The picture in 1.259.32 is “kindles the fire of enmity and causes intense” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -211,7 +211,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** Narration carries 1.259.33: the narration — “Arundhatī herself once suspected the great-souled Vasiṣṭha, whose nature” — with the circumstance “—Arundhatī herself once suspected the great-souled Vasiṣṭha, whose nature was utterly pure and who was …” setting the stage.
 
-**Word-by-word:** अरुन्धती (f. a medicinal climbing plant) · महात्मानं (the great-souled one (acc.)) · वसिष्ठं (uncertain) · पर्यशङ्कत (uncertain) · विशुद्धभावमत्यन्तं (uncertain) · सदा (always) · प्रियहिते (dear + welfare (loc. sg.)) · रतम् (f. N. of the mother of Day (acc. sg.))
+**Word-by-word:** अरुन्धती (nom. sg. f. — Arundhatī) · महात्मानम् (acc. sg. m. of महात्मन् — great-souled) · वसिष्ठम् (acc. sg. m. — Vasiṣṭha) · पर्यशङ्कत (imperf. 3 sg. of pari + √शङ्क् — suspected) · विशुद्धभावम् (acc. sg. m. — pure-minded) · अत्यन्तम् (indecl. — utterly) · सदा (indecl. — ever) · प्रियहिते (loc. sg. n. — in what is dear and beneficial) · रतम् (acc. sg. m. — devoted)
 
 **Imagery, sound & craft:** The verse's picture at 1.259.33 rests on the concrete phrase “Arundhatī herself once suspected the great-souled Vasiṣṭha, whose”, held against “Arundhatī herself once suspected the great-souled Vasiṣṭha”.
 
@@ -227,7 +227,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** 1.259.34 is narrated action rather than speech: “because of that unworthy suspicion, she became smoky-red in”, unfolding as “She slighted that heroic sage who dwells amidst the Seven Seers; because of that unworthy …”.
 
-**Word-by-word:** सप्त्षिमध्यगं (uncertain) · वीरमवमेने (hero (acc. sg.) + down + speech (loc. sg.)) · च (and) · तं (him / that) · मुनिम् (uncertain) · अपध्यानेन (n. envy (by (instr.))) · सा (she / that) · तेन (by him / thereby) · धूमारुणसमप्रभा (uncertain) · लक्ष्याऽलक्ष्या (uncertain) · नाभिरूपा (the nave of a wheel + form (f. nom. / instr. sg.)) · निमित्तमिव (sign (acc. sg.) + like) · प्यति (uncertain)
+**Word-by-word:** सप्तर्षिमध्यगम् (printed सप्त्षिमध्यगम्, read सप्तर्षिमध्यगम्; acc. sg. m. — dwelling amidst the Seven Seers) · वीरम् (acc. sg. m. — hero) · अवमेने (perfect 3 sg. mid. of ava + √मन् — slighted) · च (indecl. — and) · तम् (acc. sg. m. of तद् — that) · मुनिम् (acc. sg. m. — sage) · अपध्यानेन (instr. sg. n. — by unworthy suspicion) · सा (nom. sg. f. of तद् — she) · तेन (instr. sg. m. of तद् — by that) · धूमारुणसमप्रभा (nom. sg. f. — smoky-red in hue) · लक्ष्या (pp. nom. sg. f. — visible) · अलक्ष्या (nom. sg. f. — barely visible) · न (indecl. — not) · अभिरूपा (nom. sg. f. — lovely-formed) · निमित्तम् (acc. sg. n. — omen) · इव (indecl. — like) · अभ्येति (printed प्यति, read अभ्येति; pres. 3 sg. of abhi + √इ — appears)
 
 **Imagery, sound & craft:** The picture in 1.259.34 is “no longer radiant, appearing like an ill omen” — the light of the scene, concretely named rather than figuratively inflated.
 
@@ -243,7 +243,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** The verse (1.259.35) shows Lapitā in action — “Just so, you too suspect me—though I am your” — in the circumstance “Just so, you too suspect me—though I am your well-wisher who came here for the …”.
 
-**Word-by-word:** न (not) · त्रीणां (of the three (f.)) · विद्यते (exists) · किंचिदमुत्र (something yonder?) · पुरुषान्तरात् (from another man) · सापत्नकमृते (uncertain) · लोके (in the world) · नान्यदर्थविनाशनम् (uncertain)
+**Word-by-word:** न (indecl. — not) · स्त्रीणाम् (printed त्रीणाम्, read स्त्रीणाम्; gen. pl. f. — of women) · विद्यते (pres. 3 sg. mid. of √विद् — exists) · किंचित् (nom. sg. n. — anything) · अमुत्र (indecl. — in the hereafter) · पुरुषान्तरात् (abl. sg. m. — than another man) · सापत्नकम् (nom. sg. n. — jealousy of a co-wife) · ऋते (indecl. — without) · लोके (loc. sg. m. — in the world) · न (indecl. — not) · अन्यत् (nom. sg. n. of अन्य — another) · अर्थविनाशनम् (nom. sg. n. — destroying welfare)
 
 **Imagery, sound & craft:** At 1.259.35 the craft lies in arrangement — “Just so, you too suspect me—though I am” set against “you too suspect me” gives the verse its contour.
 
@@ -259,7 +259,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** The verse (1.259.36) shows the narration in action — “for once a woman has borne sons, she no” — in the circumstance “A man should never place blind trust in a wife merely because she is his …”.
 
-**Word-by-word:** न (not) · हि (for / indeed) · भार्येति (uncertain) · विश्वासः (m. confidence (m. nom. sg.)) · कार्यः (task / business (m. nom. sg.)) · पुंसा (uncertain) · कथंचन (how? + and + not) · न (not) · हि (for / indeed) · कार्यमनुध्याति (uncertain) · नारी (woman) · पुत्रवती (uncertain) · सती (virtuous (f.) / being (f.))
+**Word-by-word:** न (indecl. — never) · हि (indecl. — for) · भार्या (nom. sg. f. — wife) · इति (indecl. — thinking) · विश्वासः (nom. sg. m. — trust) · कार्यः (nom. sg. m. — to be placed) · पुंसा (instr. sg. m. of पुंस् — by a man) · कथंचन (indecl. — in any way) · न (indecl. — never) · हि (indecl. — for) · कार्यम् (nom. sg. n. — duty) · अनुध्यायति (printed ध्याति, read अनुध्यायति; pres. 3 sg. of anu + √ध्यै — thinks of) · नारी (nom. sg. f. — woman) · पुत्रवती (nom. sg. f. — having sons) · सती (pres. part. nom. sg. f. of √अस् — being)
 
 **Imagery, sound & craft:** 1.259.36 offers no elaborate figure; “for once a woman has borne sons, she” is plainly pictured, and the plainness is the effect.
 
@@ -275,7 +275,7 @@ The range opens at 1.259.21, where Jaritā are placed before us in “spoke tend
 
 **What happens:** 1.259.37 proceeds by report: “Thereupon all those sons duly waited upon him with reverence, and he set about reassuring …”, crystallised in “Thereupon all those sons duly waited upon him with”.
 
-**Word-by-word:** ततस्ते (then (mid.)) · सर्व (all) · एवैनं (even / just + m. N. of a Gandharva (acc. sg.)) · पुत्राः (sons) · सम्यगुपासते (uncertain) · स (he / that) · च (and) · तानात्मजान्सर्वानाश्वासयितुमुद्यतः (uncertain)
+**Word-by-word:** ततः (indecl. — thereupon) · ते (nom. pl. m. of तद् — those) · सर्वे (printed सर्व, read सर्वे; nom. pl. m. — all) · एव (indecl. — indeed) · एनम् (acc. sg. m. of एतद् — him) · पुत्राः (nom. pl. m. — sons) · सम्यक् (indecl. — duly) · उपासते (pres. 3 pl. mid. of upa + √आस् — waited upon) · सः (printed स, read सः; nom. sg. m. of तद् — he) · च (indecl. — and) · तान् (acc. pl. m. of तद् — those) · आत्मजान् (acc. pl. m. — sons) · सर्वान् (acc. pl. m. — all) · आश्वासयितुम् (infinitive of ā + √श्वस् — to reassure) · उद्यतः (pp. nom. sg. m. of ud + √यत् — intent)
 
 **Imagery, sound & craft:** 1.259.37 works mainly through speech and report: “Thereupon all those sons duly waited upon him” is a spoken picture, and its force is in the saying rather than in simile.
 

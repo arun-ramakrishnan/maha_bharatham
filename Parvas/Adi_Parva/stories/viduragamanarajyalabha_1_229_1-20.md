@@ -31,7 +31,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** The voice here is Nārada's, fixed on brothers: “Listen to me, O Pārtha Yudhiṣṭhira”.
 
-**Word-by-word:** शृणु (listen!) · मे (my / to me) · विस्तरेणेममितिहासं (uncertain) · पुरातनम् (purā—formerly + tan—in comp. for त॑द् + am—not-) · भ्रातृभिः (by brothers) · सहितः (accompanied) · पार्थ (Pārtha (Arjuna)) · यथा (as) · वृत्तं (conduct / what happened) · युधिष्ठिर (Yudhiṣṭhira)
+**Word-by-word:** शृणु (imper. 2 sg. of √श्रु — listen) · मे (gen. sg. of अस्मद् — from me) · विस्तरेण (instr. sg. m. — in full detail) · इमम् (acc. sg. m. of इदम् — this) · इतिहासम् (acc. sg. m. — history) · पुरातनम् (acc. sg. m. — ancient) · भ्रातृभिः (instr. pl. m. — with brothers) · सहितः (nom. sg. m. pp. of सह् — together) · पार्थ (voc. sg. m. — O Pārtha) · यथा (indecl. — as) · वृत्तम् (nom. sg. n. pp. of √वृत् — occurred) · युधिष्ठिर (voc. sg. m. — O Yudhiṣṭhira)
 
 **Imagery, sound & craft:** The picture hangs on brothers, set down in “Listen to me, O Pārtha Yudhiṣṭhira”.
 
@@ -47,7 +47,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** 1.229.2 has the Daityas moves lineage: “Of old, in the lineage of”.
 
-**Word-by-word:** महासुरस्यान्ववाये (uncertain) · हिरण्यकशिपोः (hi—for / indeed + raṇ—or रन् + ya—who / which + kaśipoḥ—mn. a mat) · पुरा (formerly) · निकुम्भो (Croton Polyandrum) · नाम (by name / indeed) · दैत्यन्द्रस्तेजस्वी (daityan—Daitya + dras—accord. to some in AV. xi + teja—N. of a man + svī—in comp. for 1. स्व) · बलवानभूत् (bal—only Intens. बल्बलीति + avān—down- + abhūt—became)
+**Word-by-word:** महासुरस्य (gen. sg. m. — of the great Asura) · अन्ववाये (loc. sg. m. — in the lineage) · हिरण्यकशिपोः (gen. sg. m. of हिरण्यकशिपु — Hiraṇyakaśipu) · पुरा (indecl. — of old) · निकुम्भः (nom. sg. m. — Nikumbha) · नाम (indecl. — named) · दैत्येन्द्रः (nom. sg. m. — king of the Daityas: दैत्य + इन्द्र; printed दैत्यन्द्रः) · तेजस्वी (nom. sg. m. — resplendent) · बलवान् (nom. sg. m. — mighty) · अभूत् (aor. 3 sg. of √भू — there lived)
 
 **Imagery, sound & craft:** Sound and surface meet in lineage: “Of old, in the lineage of”.
 
@@ -63,7 +63,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** The verse opens with Sunda in play — “To him were born two sons” — before attention shifts to sons.
 
-**Word-by-word:** तस्य (of him / its) · पुत्री (a daughter) · महावीयों (uncertain) · जातौ (born) · भीमपराक्रमौ (possessing formidable power or prowess) · सुन्दोपसुन्दौ (Sunda and Upasunda) · दैत्यन्द्री (uncertain) · दारुणौ (दारुण॑ and) · क्रूरमानसौ (id)
+**Word-by-word:** तस्य (gen. sg. m. of तद् — to him) · पुत्रौ (nom. du. m. — two sons; printed पुत्री) · महावीर्यौ (nom. du. m. — of great prowess; printed महावीयों) · जातौ (nom. du. m. pp. of √जन् — born) · भीमपराक्रमौ (nom. du. m. — of terrible valor: भीम + पराक्रम) · सुन्दोपसुन्दौ (nom. du. m. — Sunda and Upasunda: सुन्द + उपसुन्द) · दैत्येन्द्रौ (nom. du. m. — lords of the Daityas: दैत्य + इन्द्र; printed दैत्यन्द्री) · दारुणौ (nom. du. m. — dread) · क्रूरमानसौ (nom. du. m. — cruel-minded: क्रूर + मानस)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — sons in “To him were born two sons”.
 
@@ -79,7 +79,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** What moves at 1.229.4 is Daityas with sorrow joy in hand: “Those two Daityas were of one”.
 
-**Word-by-word:** तावेकनिश्चयौ (uncertain) · दैत्यावेककार्यार्थसंमतौ (daityāv—N. of plants + ekak—one + āryār—a name of Pārvatī + tha—aspirate of the preceding letter + saṃ—together- + matau—thought) · निरन्तरमवर्तेतां (ni—down- + ran—or रण् + taram—‘quick’ or subst. ‘speediness’ + avar—down- + te—they / your + tāṃ—her / that) · समदुःखसुखावुभौ (sam—together- + aduḥkha—free from evil or trouble + su—well- + khāv—a fountain + ubhau—both)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · एकनिश्चयौ (nom. du. m. — of one resolve: एक + निश्चय) · दैत्यौ (nom. du. m. — Daityas) · एककार्यार्थसंमतौ (nom. du. m. — agreed on every purpose and deed: एक + कार्य + अर्थ + संमत) · निरन्तरम् (indecl. — without interruption) · अवर्तेताम् (imperf. 3 du. mid. of √वृत् — lived) · समदुःखसुखौ (nom. du. m. — sharing equally sorrow and joy: सम + दुःख + सुख) · उभौ (nom. du. m. — both)
 
 **Imagery, sound & craft:** The concrete detail is sorrow and joy: “Those two Daityas were of one”.
 
@@ -95,7 +95,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** “each did what pleased the other” — so 1.229.5 sets Nārada and pleased in motion.
 
-**Word-by-word:** विनाऽन्योन्यं (without + mutually) · न (not) · भुञ्चाते (uncertain) · विनाऽन्योन्यं (without + mutually) · न (not) · जल्पतः (a kind of disputation) · अन्योन्यस्य (अन्योन्य or अन्यो-ऽन्य mfn) · प्रियकरावन्योन्यस्य (priyak—dear + arāvan—‘not liberal’ + yonya—forming a womb or receptacle + sya—pron. base of 3rd person) · प्रियंवदौ (a kind of metre)
+**Word-by-word:** विना (indecl. — without; printed विनाऽन्योन्यं) · अन्योन्यम् (acc. sg. m. — one another) · न (indecl. — not) · भुञ्जाते (pres. 3 du. mid. of √भुज् — eat; printed भुञ्चाते) · विना (indecl. — without; printed विनाऽन्योन्यं) · अन्योन्यम् (acc. sg. m. — one another) · न (indecl. — not) · जल्पतः (pres. 3 du. of √जल्प् — speak) · अन्योन्यस्य (gen. sg. m. — of each other) · प्रियकरौ (nom. du. m. — doing what pleased: प्रिय + कर) · अन्योन्यस्य (gen. sg. m. — of each other) · प्रियंवदौ (nom. du. m. — speaking what was dear: प्रियम् + वद)
 
 **Imagery, sound & craft:** What the eye lands on is pleased — “each did what pleased the other”.
 
@@ -111,7 +111,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** Here the brothers moves (conduct): “Of one temperament and one conduct”.
 
-**Word-by-word:** एकशीलसमाचारौ (eka—one + śīl—N. of a man + as—not- + am—not- + ācārau—custom) · द्विधैवैकोऽभवत्कृतः (dvi—du. two + dha—aspirate of the preceding letter + ivai—like + ko—who? + bha—aspirate of ब + vat—an affix + kṛt—only ifc + aḥ—not-) · तौ (the two / they) · विवृद्ध्री (uncertain) · महावीर्यौं (uncertain) · कार्येष्वप्येकनिश्चयौ (uncertain)
+**Word-by-word:** एकशीलसमाचारौ (nom. du. m. — of one temperament and conduct: एक + शील + समाचार) · द्विधा (indecl. — in two) · एव (indecl. — indeed; printed द्विधैवैकोऽभवत्कृतः) · एकः (nom. sg. m. of एक — one) · अभवत् (imperf. 3 sg. of √भू — became) · कृतः (nom. sg. m. pp. of √कृ — made) · तौ (nom. du. m. of तद् — those two) · विवृद्धौ (nom. du. m. pp. of वि-√वृध् — grown; printed विवृद्ध्री) · महावीर्यौ (nom. du. m. — of great prowess) · कार्येषु (loc. pl. n. — in undertakings) · अपि (indecl. — also) · एकनिश्चयौ (nom. du. m. — of one resolve: एक + निश्चय)
 
 **Imagery, sound & craft:** “like a single being divided into two”: the comparison carries the sense, conduct supplying its weight.
 
@@ -127,7 +127,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** 1.229.7 brings Nārada forward on worlds mountain — “Fixing a single purpose—the conquest of”.
 
-**Word-by-word:** त्रैलोक्यविजयार्थाय (for conquering the three worlds) · समाधायैकनिश्चयम् (uncertain) · दीक्षां (uncertain) · कृत्वा (having done / made) · गतौ (gone) · विन्ध्यं (N. of a prince) · तावुग्रं (uncertain) · तेपतुस्तपः (uncertain)
+**Word-by-word:** त्रैलोक्यविजयार्थाय (dat. sg. n. — for the conquest of the three worlds: त्रैलोक्य + विजय + अर्थ) · समाधाय (gerund of सम्-आ-√धा — fixing) · एकनिश्चयम् (acc. sg. m. — single purpose: एक + निश्चय) · दीक्षाम् (acc. sg. f. — consecration) · कृत्वा (gerund of √कृ — having performed) · गतौ (nom. du. m. pp. of √गम् — repaired) · विन्ध्यम् (acc. sg. m. — to the Vindhya) · तौ (nom. du. m. of तद् — those two) · उग्रम् (acc. sg. n. — fierce) · तेपतुः (perf. 3 du. of √तप् — practiced) · तपः (acc. sg. n. of तपस् — austerity)
 
 **Imagery, sound & craft:** The picture hangs on worlds and mountain, set down in “Fixing a single purpose—the conquest of”.
 
@@ -143,7 +143,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** Nārada became penance garments (1.229.8): “For a long period they became”.
 
-**Word-by-word:** तौ (the two / they) · तु (but / indeed) · दीर्घेण (dīrghe—an oblong tank + ṇa—not) · कालेन (in time) · तपोयुक्तौ (engaged in austerities) · बभूवतुः (babhūva—was / became + tuḥ—but / indeed) · क्षुत्पिपासापरिश्रान्तौ (wearied by hunger and thirst) · जटावल्कलधारिणौ (jaṭā—the hair twisted together + valkala—mn + dhār—in 2. तिरो-धा॑ + iṇau—N. of a Gandharva)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · तु (indecl. — but) · दीर्घेण (instr. sg. m. — long) · कालेन (instr. sg. m. — by time) · तपोयुक्तौ (nom. du. m. — absorbed in penance: तपस् + युक्त) · बभूवतुः (perf. 3 du. of √भू — became) · क्षुत्पिपासापरिश्रान्तौ (nom. du. m. — worn down by hunger and thirst: क्षुत् + पिपासा + परिश्रान्त) · जटावल्कलधारिणौ (nom. du. m. — wearing matted locks and bark garments: जटा + वल्कल + धारिन्)
 
 **Imagery, sound & craft:** Sound and surface meet in penance and garments: “For a long period they became”.
 
@@ -159,7 +159,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** The move at 1.229.9 is Nārada's — “offering slices of their own flesh”; what follows in the same breath is offering slices of their own flesh into the fire, standing on the tips of their big toes.
 
-**Word-by-word:** मलोपचितसर्वाङ्गौी (uncertain) · वायुभक्षौ (vāyu—wind + bha—aspirate of ब + kṣau—a field) · बभूवतुः (babhūva—was / became + tuḥ—but / indeed) · आत्ममांसानि (ātma—self + māṃ—me + sā—she / that + ni—down-) · जुद्वन्ती (uncertain) · पादाङ्गष्ठाग्रधिष्ठितौ (uncertain) · ऊर्ध्वबाहू (uncertain) · चानिमिषौं (uncertain) · दीर्घकालं (a l° time) · धृतत्रतौ (dhṛt—holding + atra—here + tau—the two / they)
+**Word-by-word:** मलोपचितसर्वाङ्गौ (nom. du. m. — with all limbs caked in grime: मल + उपचित + सर्वाङ्ग) · वायुभक्षौ (nom. du. m. — subsisting on air: वायु + भक्ष) · बभूवतुः (perf. 3 du. of √भू — became) · आत्ममांसानि (acc. pl. n. — slices of their own flesh: आत्मन् + मांस) · जुह्वन्तौ (nom. du. m. pres. part. of √हु — offering; printed जुद्वन्ती) · पादाङ्गुष्ठाग्रधिष्ठितौ (nom. du. m. — standing on the tips of the big toes: पाद + अङ्गुष्ठ + अग्र + धिष्ठित) · ऊर्ध्वबाहू (nom. du. m. — arms uplifted: ऊर्ध्व + बाहु) · च (indecl. — and) · अनिमिषौ (nom. du. m. — unwinking: अन् + इमिष; printed अनिमिषौं) · दीर्घकालम् (acc. sg. m. — for a long time) · धृतव्रतौ (nom. du. m. — upholding their vow: धृत + व्रत; printed धृतत्रतौ)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — limbs and arms in “offering slices of their own flesh”.
 
@@ -175,7 +175,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** At 1.229.10, Nārada began — “Scorched for so long by the” — and the turn falls on power austerity.
 
-**Word-by-word:** तयोस्तपःप्रभावेण (uncertain) · दीर्घकालं (a l° time) · प्रतापितः (glowing heat (ppp)) · धूमं (smoke as a sternutatory) · प्रमुमुचे (pra—forth- + mumuce—N. of a Ṛṣi) · विन्ध्यस्तद्भुतमिवाभवत् (uncertain)
+**Word-by-word:** तयोः (gen. du. m. of तद् — of them) · तपःप्रभावेण (instr. sg. m. — by the power of their austerity: तपस् + प्रभाव) · दीर्घकालम् (acc. sg. m. — for a long time) · प्रतापितः (nom. sg. m. pp. caus. of प्र-√तप् — scorched) · धूमम् (acc. sg. m. — smoke) · प्रमुमुचे (perf. 3 sg. mid. of प्र-√मुच् — emitted) · विन्ध्यः (nom. sg. m. — the Vindhya) · तत् (nom. sg. n. of तद् — that) · अद्भुतम् (nom. sg. n. — a wonder; printed भूतम्) · इव (indecl. — like) · अभवत् (imperf. 3 sg. of √भू — became)
 
 **Imagery, sound & craft:** The concrete detail is power and austerity: “Scorched for so long by the”.
 
@@ -191,7 +191,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** the gods is the mover at 1.229.11: “Seeing their terrible austerity, the gods”, which puts austerity gods on the table.
 
-**Word-by-word:** ततो (then) · देवा (Hibiscus Mutabilis or Marsilia Quadrifolia) · भयं (fear) · जम्मुरुग्रं (uncertain) · दष्ट्या (bitten (OCR variant)) · तयोस्तपः (uncertain) · तपोविघातार्थमथो (uncertain) · देवा (Hibiscus Mutabilis or Marsilia Quadrifolia) · विम्मानि (vim—apart- + mā—do not / may not + ni—down-) · चक्रिरे (they made)
+**Word-by-word:** ततः (indecl. — then) · देवाः (nom. pl. m. — gods) · भयम् (acc. sg. n. — dread) · जग्मुः (perf. 3 pl. of √गम् — went) · उग्रम् (acc. sg. n. — terrible) · दृष्ट्वा (gerund of √दृश् — seeing; printed दष्ट्या) · तयोः (gen. du. m. of तद् — of them) · तपः (acc. sg. n. of तपस् — austerity) · तपोविघातार्थम् (acc. sg. m. — to obstruct their penance: तपस् + विघात + अर्थ) · अथ (indecl. — then) · उ (indecl. — then; printed अथो) · देवाः (nom. pl. m. — gods) · विघ्नानि (acc. pl. n. — obstacles; printed विम्मानि) · चक्रिरे (perf. 3 pl. mid. of √कृ — devised)
 
 **Imagery, sound & craft:** What the eye lands on is austerity and gods — “Seeing their terrible austerity, the gods”.
 
@@ -207,7 +207,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** 1.229.12 has the brothers moves jewels women: “Again and again they tempted the”.
 
-**Word-by-word:** रख्नैः (uncertain) · प्रलोभयामासुः (pra—forth- + lobha—perplexity + yā—who / which (f.) + mā—do not / may not + suḥ—well-) · खीभिश्चोभौ (khi—the second consonant of the alphabet + bhiśco—N. of a woman + bhau—aspirate of ब) · पुनःपुनः (N. of a river) · न (not) · च (and) · तौ (the two / they) · चक्रतुर्भङ्गं (uncertain) · त्रतस्य (uncertain) · सुमहाव्रतौ (su—well- + mahā—great + vra—accord. to some + tau—the two / they)
+**Word-by-word:** रत्नैः (instr. pl. n. — with jewels; printed रख्नैः) · प्रलोभयामासुः (perf. 3 pl. caus. of प्र-√लुभ् — tempted) · स्त्रीभिः (instr. pl. f. — with women; printed खीभिः) · च (indecl. — and) · उभौ (nom. du. m. — both) · पुनः (indecl. — again) · पुनः (indecl. — again) · न (indecl. — not) · च (indecl. — and) · तौ (nom. du. m. of तद् — those two) · चक्रतुः (perf. 3 du. of √कृ — made) · भङ्गम् (acc. sg. m. — breach) · व्रतस्य (gen. sg. n. of व्रत — of their austerity; printed त्रतस्य) · सुमहाव्रतौ (nom. du. m. — of mighty vows: सु + महाव्रत)
 
 **Imagery, sound & craft:** “Again and again they tempted the”: the visible furniture of the verse is jewels and women.
 
@@ -223,7 +223,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** The verse opens with the gods in play — “Then the gods conjured another illusion” — before attention shifts to gods sisters.
 
-**Word-by-word:** अथ (now / then) · मायां (illusion) · पुनर्देवास्तयोश्चक्रुरमहात्मनोः (uncertain) · भगिन्यो (uncertain) · मातरो (loc. of मातृ॑) · भार्यास्तयोश्चात्मजनस्तथा (uncertain)
+**Word-by-word:** अथ (indecl. — then) · मायाम् (acc. sg. f. — an illusion) · पुनः (indecl. — again) · देवाः (nom. pl. m. — gods) · तयोः (gen. du. m. of तद् — before those two) · चक्रुः (perf. 3 pl. of √कृ — conjured) · महात्मनोः (gen. du. m. — great-souled; printed अमहात्मनोः) · भगिन्यः (nom. pl. f. — sisters) · मातरः (nom. pl. f. — mothers) · भार्याः (nom. pl. f. — wives) · तयोः (gen. du. m. of तद् — of those two) · च (indecl. — and) · आत्मजनः (nom. sg. m. — kinsfolk: आत्मन् + जन) · तथा (indecl. — likewise)
 
 **Imagery, sound & craft:** The picture hangs on gods and sisters, set down in “Then the gods conjured another illusion”.
 
@@ -239,7 +239,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** What moves at 1.229.14 is Nārada with ornaments jewels in hand: “fleeing in terror and being struck”.
 
-**Word-by-word:** प्रपात्यमाना (pra—forth- + pāt—sin + ya—who / which + mānā—a species of plant) · विस्रस्ताः (fallen asunder or down) · शूलहस्तेन (śūla—mn + ha—indeed + stena—a kind of perfume) · रक्षसा (guarding) · भ्रष्टाभरणकेशान्ता (bhraṣṭā—a fallen or unchaste woman + bha—aspirate of ब + raṇ—or रन् + ake—the suffix अक + śāntā—Emblica Officinalis) · भ्रष्टाभरणवाससः (bhraṣṭā—a fallen or unchaste woman + bha—aspirate of ब + raṇ—or रन् + avā—down- + sa—he / that + saḥ—he / that)
+**Word-by-word:** प्रपात्यमानाः (nom. pl. f. pres. part. pass. caus. of प्र-√पत् — being struck down) · विस्रस्ताः (nom. pl. f. pp. of वि-√स्रंस् — fleeing in disarray) · शूलहस्तेन (instr. sg. m. — spear-bearing: शूल + हस्त) · रक्षसा (instr. sg. m. of रक्षस् — by a Rākṣasa) · भ्रष्टाभरणकेशान्ताः (nom. pl. f. — with ornaments and hair disheveled: भ्रष्ट + आभरण + केशान्त) · भ्रष्टाभरणवाससः (nom. pl. f. — with jewels and garments torn away: भ्रष्ट + आभरण + वासस्)
 
 **Imagery, sound & craft:** Sound and surface meet in ornaments and jewels: “fleeing in terror and being struck”.
 
@@ -255,7 +255,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** “Calling out to the two brothers” — so 1.229.15 sets the brothers and brothers women in motion.
 
-**Word-by-word:** अभिभाष्य (to be addressed) · ततः (then / from that) · सर्वास्ताहूत्राहेति (uncertain) · विचुक्रुशुः (uncertain) · न (not) · च (and) · तौ (the two / they) · चक्रतुर्भर्तॄन् (uncertain) · व्रतस्य (obedience) · सुमहाव्रतौ (su—well- + mahā—great + vra—accord. to some + tau—the two / they)
+**Word-by-word:** अभिभाष्य (gerund of अभि-√भाष् — addressing) · ततः (indecl. — then) · सर्वाः (nom. pl. f. — all) · ताः (nom. pl. f. of तद् — those women) · त्राहि (imper. 2 sg. of √त्रै — save; printed हूत्राहेति) · इति (indecl. — thus) · विचुक्रुशुः (perf. 3 pl. of वि-√क्रुश् — cried aloud) · न (indecl. — not) · च (indecl. — and) · तौ (nom. du. m. of तद् — those two) · चक्रतुः (perf. 3 du. of √कृ — made) · भङ्गम् (acc. sg. m. — breach; printed भर्तॄन्) · व्रतस्य (gen. sg. n. of व्रत — of their austerity) · सुमहाव्रतौ (nom. du. m. — of mighty vows: सु + महाव्रत)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — brothers and women in “Calling out to the two brothers”.
 
@@ -271,7 +271,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** Here the brothers moves (women): “When neither of the two felt”.
 
-**Word-by-word:** यदा (when) · क्षोभं (shaking) · नोपयाति (uncertain) · नार्तिमन्यतरस्तयोः (uncertain) · ततः (then / from that) · श्रियस्ता (śri—or श्रै + yastā—entrusted) · भूतं (bhu—aspirate of ब + taṃ—him / that) · च (and) · सर्वमन्तरधीयत (sarva—all + man—in comp. for 1. मद् + tarad—a kind of a duck + hi—for / indeed + yata—which / that)
+**Word-by-word:** यदा (indecl. — when) · क्षोभम् (acc. sg. m. — agitation) · न (indecl. — not) · उपयाति (pres. 3 sg. of उप-√या — felt) · न (indecl. — nor) · आर्तिम् (acc. sg. f. — distress) · अन्यतरः (nom. sg. m. — either one) · तयोः (gen. du. m. of तद् — of the two) · ततः (indecl. — then) · स्त्रियः (nom. pl. f. — the women; printed श्रियस्ता) · ताः (nom. pl. f. of तद् — those) · भूतम् (nom. sg. n. pp. of √भू — apparition) · च (indecl. — and) · सर्वम् (nom. sg. n. — all) · अन्तरधीयत (imperf. 3 sg. mid. of अन्तर्-√धा — vanished)
 
 **Imagery, sound & craft:** The concrete detail is women: “When neither of the two felt”.
 
@@ -287,7 +287,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** 1.229.17 brings Brahmā forward on worlds boon — “Then the Grandsire, the lord who”.
 
-**Word-by-word:** ततः (then / from that) · पितामहः (grandfather (Bhīṣma)) · साक्षादभिगम्य (sā—she / that + kṣā—a field + dabhi—deceiving + gamya—to be gone or gone to) · महासुरौ (the great asuras) · वरेण (with a boon) · च्छन्दयामास (assumed (a disguise)) · सर्वलोकहितः (the whole world (ppp)) · प्रभुः (lord)
+**Word-by-word:** ततः (indecl. — then) · पितामहः (nom. sg. m. — the Grandsire) · साक्षात् (indecl. — in person) · अभिगम्य (gerund of अभि-√गम् — approaching) · महासुरौ (acc. du. m. — the two great Asuras) · वरेण (instr. sg. m. — with a boon) · च्छन्दयामास (perf. 3 sg. caus. of √चन्द् — invited to choose) · सर्वलोकहितः (nom. sg. m. — seeking the welfare of all worlds: सर्व + लोक + हित) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** What the eye lands on is worlds and boon — “Then the Grandsire, the lord who”.
 
@@ -303,7 +303,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** Upasunda stood brothers (1.229.18): “Beholding the divine Grandsire, those two”.
 
-**Word-by-word:** ततः (then / from that) · सुन्दोपसुन्दौ (Sunda and Upasunda) · तौ (the two / they) · भ्रातरौ (the two brothers) · दृढविक्रमौ (of firm fortitude) · दष्ट्ा (bitten) · पितामहं (the grandfather) · देवं (god) · तस्थतुः (uncertain) · प्राञ्जली (uncertain) · तदा (then)
+**Word-by-word:** ततः (indecl. — then) · सुन्दोपसुन्दौ (nom. du. m. — Sunda and Upasunda: सुन्द + उपसुन्द) · तौ (nom. du. m. of तद् — those two) · भ्रातरौ (nom. du. m. — brothers) · दृढविक्रमौ (nom. du. m. — of steadfast valor: दृढ + विक्रम) · दृष्ट्वा (gerund of √दृश् — beholding; printed दष्ट्ा) · पितामहम् (acc. sg. m. — the Grandsire) · देवम् (acc. sg. m. — divine) · तस्थतुः (perf. 3 du. of √स्था — stood) · प्राञ्जली (nom. du. m. — with joined palms; printed प्राञ्जली) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** “Beholding the divine Grandsire, those two”: the visible furniture of the verse is brothers.
 
@@ -319,7 +319,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** The voice here is Then together they's, fixed on austerity: “Then together they addressed the lordly”.
 
-**Word-by-word:** ऊचतुश्च (uncertain) · प्रभुं (lord) · देवं (god) · ततस्तौ (tat—that + as—not- + tau—the two / they) · सहितौ (accompanied) · तदा (then) · आवयोस्तपसाऽनेन (uncertain) · यदि (if) · प्रीतः (pleased) · पितामहः (grandfather (Bhīṣma))
+**Word-by-word:** ऊचतुः (perf. 3 du. of √वच् — addressed) · च (indecl. — and) · प्रभुम् (acc. sg. m. — lordly) · देवम् (acc. sg. m. — god) · ततः (indecl. — then) · तौ (nom. du. m. of तद् — those two) · सहितौ (nom. du. m. pp. of सह् — together) · तदा (indecl. — then) · आवयोः (gen. du. of अस्मद् — of us two) · तपसा (instr. sg. n. of तपस् — with austerity) · अनेन (instr. sg. n. of इदम् — this; printed तपसाऽनेन) · यदि (indecl. — if) · प्रीतः (nom. sg. m. pp. of √प्री — pleased) · पितामहः (nom. sg. m. — Grandsire)
 
 **Imagery, sound & craft:** The picture hangs on austerity, set down in “Then together they addressed the lordly”.
 
@@ -335,7 +335,7 @@ The range opens at 1.229.1 with Nārada — listen to me, O Pārtha Yudhiṣṭh
 
 **What happens:** At 1.229.20, Then together they pleased — “may we become masters of illusion” — and the turn falls on weapons form.
 
-**Word-by-word:** मायाविदावखविदौ (mā—do not / may not + yā—who / which (f.) + vi—apart- + dāva—fire + kha—the second consonant of the alphabet + vidau—= prec) · बलिनौ (powerful) · कामरूपिणौ (assuming any shape at will) · उभावप्यमरौ (uncertain) · स्यावः (syā—pron. base of 3rd person + vaḥ—your) · प्रसन्नो (clear) · यदि (if) · नौ (not) · प्रभुः (lord)
+**Word-by-word:** मायाविदौ (nom. du. m. — masters of illusion: माया + विद्) · अस्त्रविदौ (nom. du. m. — masters of weapons: अस्त्र + विद्; printed अखविदौ) · बलिनौ (nom. du. m. — mighty) · कामरूपिणौ (nom. du. m. — able to assume any form at will: काम + रूपिन्) · उभौ (nom. du. m. — both) · अपि (indecl. — also) · अमरौ (nom. du. m. — immortal) · स्यावः (pres. 1 du. of √अस् — may we be) · प्रसन्नः (nom. sg. m. pp. of प्र-√सद् — pleased) · यदि (indecl. — if) · नौ (gen. du. of अस्मद् — with us) · प्रभुः (nom. sg. m. — lord)
 
 **Imagery, sound & craft:** Sound and surface meet in weapons and form: “may we become masters of illusion”.
 

@@ -19,7 +19,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** 1.201.1 turns on Dhṛṣṭadyumna's words: “Duryodhana, Durviṣaha, Durmukha, Duṣpradharṣaṇa, Viviṃśati, Vikarṇa, Saha, and …” in the assembly
 
-**Word-by-word:** दुर्योधनो (Duryodhana) · दुर्विषहो (Durviṣaha) · दुर्मुखो (Durmukha) · दुष्प्रधर्षणः (Duṣpradharṣaṇa) · विविंशतिर्विकर्णश्च (Viviṃśati and Vikarṇa) · सहो (Saha) · दुःशासनस्तथा (… + so / thus (partial compound))
+**Word-by-word:** दुर्योधनो (nom. sg. m. — Duryodhana) · दुर्विषहो (nom. sg. m. — Durviṣaha) · दुर्मुखो (nom. sg. m. — Durmukha) · दुष्प्रधर्षणः (nom. sg. m. — Duṣpradharṣaṇa) · विविंशतिः (nom. sg. m. — Viviṃśati) · विकर्णः (nom. sg. m. — Vikarṇa) · च (indecl. — and) · सहो (nom. sg. m. — Saha) · दुःशासनः (nom. sg. m. — Duḥśāsana) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** 1.201.1 makes “Duryodhana, Durviṣaha, Durmukha, Duṣpradharṣaṇa, Viviṃśati, Vikarṇa, Saha, and” the visual centre, the weight falls on ‘duryodhana’
 
@@ -35,7 +35,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** 1.201.2 records The narrative continues in the assembly — “Yuyutsu, Vāyuvega, Bhīmavegarava, Ugrāyudha, Balākī, Karakāyu, and Virocana …”
 
-**Word-by-word:** युयुत्सुर्वायुवेगश्च (Yuyutsu and Vāyuvega) · भीमवेगरवस्तथा (Bhīma + … + so / thus (partial compound)) · उग्रायुधो (Ugrāyudha) · बलाकी (Balākī) · च (and) · करकायुर्विरोचनः (Karakāyu and Virocana)
+**Word-by-word:** युयुत्सुः (nom. sg. m. — Yuyutsu) · वायुवेगः (nom. sg. m. — Vāyuvega) · च (indecl. — and) · भीमवेगरवः (nom. sg. m. — Bhīmavegarava) · तथा (indecl. — and) · उग्रायुधो (nom. sg. m. — Ugrāyudha) · बलाकी (nom. sg. m. — Balākī) · च (indecl. — and) · करकायुः (nom. sg. m. — Karakāyu) · विरोचनः (nom. sg. m. — Virocana)
 
 **Imagery, sound & craft:** Imagery in 1.201.2: “Yuyutsu, Vāyuvega, Bhīmavegarava, Ugrāyudha, Balākī, Karakāyu, and Virocana” — the weight falls on ‘yuyutsu’
 
@@ -51,7 +51,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** 1.201.3 records The narrative continues in the assembly — “Kuṇḍaka, Citrasena, Suvarcas, Kanakadhvaja, Nandaka, Bāhuśālī, Tuhuṇḍa, and …”
 
-**Word-by-word:** कुण्डकश्चित्रसेनश्च (Kuṇḍaka and Citrasena) · सुवर्चाः (Suvarcas) · कनकध्वजः (Kanakadhvaja) · नन्दको (Nandaka) · बाहुशाली (arm + … (partial compound)) · च (and) · तुहुण्डो (Tuhuṇḍa) · विकटस्तथा (apart / very + … + so / thus (partial compound))
+**Word-by-word:** कुण्डकः (nom. sg. m. — Kuṇḍaka) · चित्रसेनः (nom. sg. m. — Citrasena) · च (indecl. — and) · सुवर्चाः (nom. sg. m. — Suvarcas) · कनकध्वजः (nom. sg. m. — Kanakadhvaja) · नन्दको (nom. sg. m. — Nandaka) · बाहुशाली (nom. sg. m. — Bāhuśālī) · च (indecl. — and) · तुहुण्डो (nom. sg. m. — Tuhuṇḍa) · विकटः (nom. sg. m. — Vikaṭa) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** Imagery in 1.201.3: “Kuṇḍaka, Citrasena, Suvarcas, Kanakadhvaja, Nandaka, Bāhuśālī, Tuhuṇḍa, and” — the weight falls on ‘kuṇḍaka’
 
@@ -67,7 +67,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** At 1.201.4 the scene moves when The narrative continues in the assembly: “these and many other mighty sons of Dhṛtarāṣṭra …”
 
-**Word-by-word:** एते (these) · चान्ये (and others) · च (and) · बहवो (many) · धार्तराष्ट्रा (the sons of Dhṛtarāṣṭra) · महाबलाः (great + strength (nom./acc. pl.)) · कर्णेन (Karṇa (instr. sg.)) · सहिता (accompanied) · वीरास्त्वदर्थं (the heroes for your sake) · समुपागताः (together + … + come (partial compound))
+**Word-by-word:** एते (nom. pl. m. — these) · च (indecl. — and) · अन्ये (nom. pl. m. — others) · च (indecl. — and) · बहवो (read बहवः; nom. pl. m. — many) · धार्तराष्ट्रा (read धार्तराष्ट्राः; nom. pl. m. — the sons of Dhṛtarāṣṭra) · महाबलाः (nom. pl. m. — mighty) · कर्णेन (instr. sg. m. — with Karṇa) · सहिता (read सहिताः; nom. pl. m. — accompanied) · वीराः (nom. pl. m. — heroes) · त्वदर्थं (indecl. — for your sake) · समुपागताः (pp. nom. pl. m. of √गम् — have come)
 
 **Imagery, sound & craft:** 1.201.4 makes “these and many other mighty sons of Dhṛtarāṣṭra” the visual centre, the weight falls on ‘mighty’
 
@@ -83,7 +83,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** At 1.201.5 the scene moves when The narrative continues in the assembly: “Countless great-souled kings, bulls among kṣatriyas, are here …”
 
-**Word-by-word:** असङ्ाता (countless (OCR variant)) · महात्मानः (great souls) · पार्थिवाः (earth-lord / king (nom./acc. pl.)) · क्षत्रियर्षभाः (kṣatriya + … (partial compound) + alas (nom. sg.)) · शकुनिः (Śakuni) · सौबलश्चैव (he / that (nom. sg.) + … + and indeed (partial compound)) · वृषकोऽथ (and Vṛṣaka) · बृहद्धलः (Bṛhaddhala)
+**Word-by-word:** असङ्ाता (read असङ्ख्याताः; nom. pl. m. — countless) · महात्मानः (nom. pl. m. — great-souled) · पार्थिवाः (nom. pl. m. — kings) · क्षत्रियर्षभाः (nom. pl. m. — bulls among kṣatriyas) · शकुनिः (nom. sg. m. — Śakuni) · सौबलः (nom. sg. m. — Saubala (son of Subala)) · च (indecl. — and) · एव (indecl. — also) · वृषकः (nom. sg. m. — Vṛṣaka) · अथ (indecl. — and) · बृहद्धलः (nom. sg. m. — Bṛhaddhala)
 
 **Imagery, sound & craft:** 1.201.5 turns on the figure “Countless great-souled kings, bulls among kṣatriyas, are here”; the weight falls on ‘countless’
 
@@ -99,7 +99,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** In 1.201.6 The narrative continues, and the line runs “all these sons of the king of Gandhāra …”
 
-**Word-by-word:** एते (these) · गान्धारराजस्य (… + of this (partial compound)) · सुताः (son (nom./acc. pl.)) · सर्वे (all) · समागताः (together + come) · अश्वत्थामा (horse + … (partial compound) + do not / may not) · च (and) · भोजश्च (and Bhoja) · सर्वशखभृतां (all + … (partial compound)) · वरौ (the two best)
+**Word-by-word:** एते (nom. pl. m. — these) · गान्धारराजस्य (gen. sg. m. — of the king of Gandhāra) · सुताः (nom. pl. m. — sons) · सर्वे (nom. pl. m. — all) · समागताः (pp. nom. pl. m. of √गम् — have assembled) · अश्वत्थामा (nom. sg. m. — Aśvatthāman) · च (indecl. — and) · भोजः (nom. sg. m. — Bhoja) · च (indecl. — and) · सर्वशखभृतां (printed सर्वशखभृतां, read सर्वशस्त्रभृतां; gen. pl. m. — of all wielders of weapons) · वरौ (nom. du. m. — the two foremost)
 
 **Imagery, sound & craft:** Imagery in 1.201.6: “all these sons of the king of Gandhāra” — the weight falls on ‘gandhāra’
 
@@ -115,7 +115,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** The verse (1.201.7) gives The narrative the floor: “both great-souled and richly adorned, have gathered for …”
 
-**Word-by-word:** समवेतौ (assembled) · महात्मानौ (great soul + not (nom. sg.)) · त्वदर्थे (for your sake) · समलङ्गतौ (… + limb / body (partial compound) + the two / they) · बृहन्तो (Bṛhanta) · मणिमांश्चैव (… + and indeed (partial compound)) · दण्डधारश्च (and Daṇḍadhāra) · पार्थिवः (earth-lord / king (nom. sg.))
+**Word-by-word:** समवेतौ (pp. nom. du. m. of √इ — assembled) · महात्मानौ (nom. du. m. — great-souled) · त्वदर्थे (indecl. — for your sake) · समलङ्गतौ (printed समलङ्गतौ, read समलंकृतौ; pp. nom. du. m. of √अलंकृ — richly adorned) · बृहन्तो (read बृहन्तः; nom. sg. m. — Bṛhanta) · मणिमान् (nom. sg. m. — Maṇimān) · च (indecl. — and) · एव (indecl. — also) · दण्डधारः (nom. sg. m. — Daṇḍadhāra) · च (indecl. — and) · पार्थिवः (nom. sg. m. — king)
 
 **Imagery, sound & craft:** At 1.201.7 the image is “both great-souled and richly adorned, have gathered for” — the weight falls on ‘souled’
 
@@ -131,7 +131,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** 1.201.8 records The narrative continues in the assembly — “Sahadeva, Jayatsena, and King Meghasandhi; Virāṭa together with …”
 
-**Word-by-word:** सहदेवजयत्सेनौ (with + … (partial compound) + not (nom. sg.)) · मेघसन्धिश्च (and Meghasandhi) · पार्थिवः (earth-lord / king (nom. sg.)) · विराटः (Virāṭa (nom. sg.)) · सह (with) · पुत्राभ्यां (with the two sons) · शङ्गेनैवोत्तरेण (with Śaṅkha and Uttara) · च (and)
+**Word-by-word:** सहदेवजयत्सेनौ (nom. du. m. — Sahadeva and Jayatsena) · मेघसन्धिः (nom. sg. m. — Meghasandhi) · च (indecl. — and) · पार्थिवः (nom. sg. m. — king) · विराटः (nom. sg. m. — Virāṭa) · सह (indecl. — with) · पुत्राभ्यां (instr. du. m. — with his two sons) · शङ्गेन (printed शङ्गेन, read शङ्खेन; instr. sg. m. — with Śaṅkha) · एव (indecl. — also) · उत्तरेण (instr. sg. m. — with Uttara) · च (indecl. — and)
 
 **Imagery, sound & craft:** 1.201.8 turns on the figure “Sahadeva, Jayatsena, and King Meghasandhi; Virāṭa together with”; the weight falls on ‘sahadeva’
 
@@ -147,7 +147,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** At 1.201.9 the narrative presses on The narrative: “Vārdhakṣemi, Suśarman, and King Senābindu; Suketu with his …”
 
-**Word-by-word:** वार्धक्षेमिः (Vārdhakṣemi) · सुशर्मा (Suśarman) · च (and) · सेनाबिन्दुश्च (and Senābindu) · पार्थिवः (earth-lord / king (nom. sg.)) · सुकेतुः (good / well + who? (pl.) + but / indeed (nom. sg.)) · सह (with) · पुत्रेण (with the son) · सुनाम्ना (with Sunāman) · च (and) · सुवर्चसा (with Suvarcas)
+**Word-by-word:** वार्धक्षेमिः (nom. sg. m. — Vārdhakṣemi) · सुशर्मा (nom. sg. m. — Suśarman) · च (indecl. — and) · सेनाबिन्दुः (nom. sg. m. — Senābindu) · च (indecl. — and) · पार्थिवः (nom. sg. m. — king) · सुकेतुः (nom. sg. m. — Suketu) · सह (indecl. — with) · पुत्रेण (instr. sg. m. — with his son) · सुनाम्ना (instr. sg. m. — with Sunāman) · च (indecl. — and) · सुवर्चसा (instr. sg. m. — with Suvarcas)
 
 **Imagery, sound & craft:** The verse paints “Vārdhakṣemi, Suśarman, and King Senābindu; Suketu with his” (1.201.9) — the weight falls on ‘vārdhakṣemi’
 
@@ -163,7 +163,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** The narrative takes the scene at 1.201.10: “Sucitra, Sukumāra, Vṛka, Satyadhṛti, Sūryadhvaja, Rocamāna, Nīla, and …”
 
-**Word-by-word:** सुचित्रः (Sucitra) · सुकुमारश्च (and Sukumāra) · वृकः (Vṛka) · सत्यधृतिस्तथा (Satya + … + so / thus (partial compound)) · सूर्यध्वजो (sun + … (partial compound)) · रोचमानो (Rocamāna) · नीलश्चित्रायुधस्तथा (… + so / thus (partial compound))
+**Word-by-word:** सुचित्रः (nom. sg. m. — Sucitra) · सुकुमारः (nom. sg. m. — Sukumāra) · च (indecl. — and) · वृकः (nom. sg. m. — Vṛka) · सत्यधृतिः (nom. sg. m. — Satyadhṛti) · तथा (indecl. — and) · सूर्यध्वजः (nom. sg. m. — Sūryadhvaja) · रोचमानो (nom. sg. m. — Rocamāna) · नीलः (nom. sg. m. — Nīla) · चित्रायुधः (nom. sg. m. — Citrāyudha) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** 1.201.10 makes “Sucitra, Sukumāra, Vṛka, Satyadhṛti, Sūryadhvaja, Rocamāna, Nīla, and” the visual centre, the weight falls on ‘sucitra’
 
@@ -179,7 +179,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** At 1.201.11 the scene moves when The narrative continues in the assembly: “Aṃśumān, Cekitāna, the mighty Śreṇimān, and the valiant …”
 
-**Word-by-word:** अंशुमांश्चेकितानश्च (Aṃśumān and Cekitāna) · श्रेणिमांश्च (and Śreṇimān) · महाबलः (mighty) · समुद्रसेनपुत्रश्च (and the son of Samudrasena) · चन्द्रसेनः (moon + … (partial compound) + our / us) · प्रतापवान् (valiant)
+**Word-by-word:** अंशुमान् (nom. sg. m. — Aṃśumān) · चेकितानः (nom. sg. m. — Cekitāna) · च (indecl. — and) · श्रेणिमान् (nom. sg. m. — Śreṇimān) · च (indecl. — and) · महाबलः (nom. sg. m. — mighty) · समुद्रसेनपुत्रः (nom. sg. m. — son of Samudrasena) · च (indecl. — and) · चन्द्रसेनः (nom. sg. m. — Candrasena) · प्रतापवान् (nom. sg. m. — valiant)
 
 **Imagery, sound & craft:** At 1.201.11 the image is “Aṃśumān, Cekitāna, the mighty Śreṇimān, and the valiant” — the weight falls on ‘aṃśumān’
 
@@ -195,7 +195,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** The verse (1.201.12) gives The narrative the floor: “Jalasandha—both father and son—Vidaṇḍa and Daṇḍa; Pauṇḍraka Vāsudeva …”
 
-**Word-by-word:** जलसन्धः (Jalasandha) · पितापुत्रौ (father + son (nom./acc. du.)) · विदण्डो (Vidaṇḍa) · दण्ड (Daṇḍa) · एव (even / just) · च (and) · पौण्ड्रको (Pauṇḍraka) · वासुदेवश्च (or (nom. sg.) + god + … (partial compound)) · भगदत्तश्च (and Bhagadatta) · वीर्यवान् (valor + … (partial compound))
+**Word-by-word:** जलसन्धः (nom. sg. m. — Jalasandha) · पितापुत्रौ (nom. du. m. — father and son) · विदण्डो (nom. sg. m. — Vidaṇḍa) · दण्ड (printed दण्ड, read दण्डः; nom. sg. m. — Daṇḍa) · एव (indecl. — and) · च (indecl. — and) · पौण्ड्रको (nom. sg. m. — Pauṇḍraka) · वासुदेवः (nom. sg. m. — Vāsudeva) · च (indecl. — and) · भगदत्तः (nom. sg. m. — Bhagadatta) · च (indecl. — and) · वीर्यवान् (nom. sg. m. — heroic)
 
 **Imagery, sound & craft:** 1.201.12 makes “Jalasandha—both father and son—Vidaṇḍa and Daṇḍa; Pauṇḍraka Vāsudeva” the visual centre, the weight falls on ‘jalasandha’
 
@@ -211,7 +211,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** Here (1.201.13) The narrative continues: “the king of Kaliṅga, the king of Tāmralipta …”
 
-**Word-by-word:** कलिङ्गस्ताम्रलिप्तश्च (the Kaliṅga king + and the Tāmralipta king) · पत्तनाधिपतिस्तथा (… + so / thus (partial compound)) · मद्वराजस्तथा (… + so / thus (partial compound)) · शल्यः (Śalya (nom. sg.)) · सहपुत्रो (with + son) · महारथः (great + chariot (nom. sg.))
+**Word-by-word:** कलिङ्गः (nom. sg. m. — the Kaliṅga king) · ताम्रलिप्तः (nom. sg. m. — the Tāmralipta king) · च (indecl. — and) · पत्तनाधिपतिः (nom. sg. m. — the lord of Pattana) · तथा (indecl. — and) · मद्रराजः (printed मद्वराजः, read मद्रराजः; nom. sg. m. — the Madra king) · तथा (indecl. — and) · शल्यः (nom. sg. m. — Śalya) · सहपुत्रो (read सहपुत्रः; nom. sg. m. — with his sons) · महारथः (nom. sg. m. — great chariot-warrior)
 
 **Imagery, sound & craft:** The line “the king of Kaliṅga, the king of Tāmralipta” gives 1.201.13 its picture — the weight falls on ‘tāmralipta’
 
@@ -227,7 +227,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** 1.201.14 turns on The narrative's words: “the heroic Rukmāṅgada and Rukmaratha; Kauravya Somadatta and …” in the assembly
 
-**Word-by-word:** रुक्माङ्गदेन (with Rukmāṅgada) · वीरेण (with the hero) · तथा (so / thus) · रुक्मरथेन (… + on the chariot (partial compound) + not) · च (and) · कौरव्यः (O descendant of Kuru (nom. sg.)) · सोमदत्तश्च (and Somadatta) · पुत्रश्चास्य (son + … (partial compound) + who / which) · महारथः (great + chariot (nom. sg.))
+**Word-by-word:** रुक्माङ्गदेन (instr. sg. m. — with Rukmāṅgada) · वीरेण (instr. sg. m. — with the hero) · तथा (indecl. — and) · रुक्मरथेन (instr. sg. m. — with Rukmaratha) · च (indecl. — and) · कौरव्यः (nom. sg. m. — Kauravya) · सोमदत्तः (nom. sg. m. — Somadatta) · च (indecl. — and) · पुत्रः (nom. sg. m. — son) · च (indecl. — and) · अस्य (gen. sg. m. — his) · महारथः (nom. sg. m. — great chariot-warrior)
 
 **Imagery, sound & craft:** The verse paints “the heroic Rukmāṅgada and Rukmaratha; Kauravya Somadatta and” (1.201.14) — the weight falls on ‘heroic’
 
@@ -243,7 +243,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** The narrative takes the scene at 1.201.15: “the three assembled heroes Bhūri, Bhūriśravas, and Śala …”
 
-**Word-by-word:** समवेतास्त्रयः (together + … + three (partial compound)) · शूरा (the heroes) · भूरिरभूरिश्रवाः (uncertain) · शलः (Śala) · सुदक्षिणश्च (and Sudakṣiṇa) · काम्भोजो (the Kāmboja) · दृढधन्वा (Dṛḍhadhanvan) · च (and) · पौरवः (the Paurava)
+**Word-by-word:** समवेताः (pp. nom. pl. m. of √इ — assembled) · त्रयः (nom. pl. m. — three) · शूरा (read शूराः; nom. pl. m. — heroes) · भूरिः (nom. sg. m. — Bhūri) · भूरिश्रवाः (nom. sg. m. — Bhūriśravas) · शलः (nom. sg. m. — Śala) · सुदक्षिणः (nom. sg. m. — Sudakṣiṇa) · च (indecl. — and) · काम्भोजो (nom. sg. m. — the Kāmboja) · दृढधन्वा (nom. sg. m. — Dṛḍhadhanvan) · च (indecl. — and) · पौरवः (nom. sg. m. — the Paurava)
 
 **Imagery, sound & craft:** 1.201.15 turns on the figure “the three assembled heroes Bhūri, Bhūriśravas, and Śala”; the weight falls on ‘assembled’
 
@@ -259,7 +259,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** At 1.201.16 the scene moves when The narrative continues in the assembly: “Bṛhadbala, Suṣeṇa, Śibi the son of Uśīnara, the …”
 
-**Word-by-word:** बृहद्धलः (Bṛhaddhala) · सुषेणश्च (and Suṣeṇa) · शिबिरौशीनरस्तथा (… + so / thus (partial compound)) · पटच्चरनिहन्ता (slayer of the Paṭaccaras) · च (and) · कारूषाधिपतिस्तथा (who? (f.) + … + so / thus (partial compound))
+**Word-by-word:** बृहद्धलः (nom. sg. m. — Bṛhaddhala) · सुषेणः (nom. sg. m. — Suṣeṇa) · च (indecl. — and) · शिबिः (nom. sg. m. — Śibi) · औशीनरः (nom. sg. m. — son of Uśīnara) · तथा (indecl. — and) · पटच्चरनिहन्ता (nom. sg. m. — slayer of the Paṭaccaras) · च (indecl. — and) · कारूषाधिपतिः (nom. sg. m. — lord of the Karūṣas) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** The verse paints “Bṛhadbala, Suṣeṇa, Śibi the son of Uśīnara, the” (1.201.16) — the weight falls on ‘bṛhadbala’
 
@@ -275,7 +275,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** In 1.201.17 The narrative continues, and the line runs “Saṅkarṣaṇa [Balarāma], Vāsudeva [Kṛṣṇa], the heroic son of …”
 
-**Word-by-word:** सङ्कर्षणो (Saṅkarṣaṇa) · वासुदेवो (Vāsudeva) · रौक्मिणेयश्च (and the son of Rukmiṇī) · वीर्यवान् (valor + … (partial compound)) · साम्बश्च (and Sāmba) · चारुदेष्णश्च (and Cārudeṣṇa) · प्रद्युम्निः (Pradyumna) · सगदस्तथा (he / that + Gada (nom. sg.) + so / thus)
+**Word-by-word:** सङ्कर्षणो (nom. sg. m. — Saṅkarṣaṇa) · वासुदेवो (nom. sg. m. — Vāsudeva) · रौक्मिणेयः (nom. sg. m. — the son of Rukmiṇī) · च (indecl. — and) · वीर्यवान् (nom. sg. m. — heroic) · साम्बः (nom. sg. m. — Sāmba) · च (indecl. — and) · चारुदेष्णः (nom. sg. m. — Cārudeṣṇa) · च (indecl. — and) · प्रद्युम्निः (nom. sg. m. — Pradyumna’s son) · सगदः (nom. sg. m. — with Gada) · तथा (indecl. — and)
 
 **Imagery, sound & craft:** The line “Saṅkarṣaṇa [Balarāma], Vāsudeva [Kṛṣṇa], the heroic son of” gives 1.201.17 its picture — the weight falls on ‘karṣaṇa’
 
@@ -291,7 +291,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** The narrative takes the scene at 1.201.18: “Akrūra, Sātyaki, the great-minded Uddhava, Kṛtavarman son of …”
 
-**Word-by-word:** अक्कूरः (Akrūra) · सात्यकिश्चैव (she / that + … + and indeed (partial compound)) · उद्धवश्च (and Uddhava) · महामतिः (great + thought (nom. sg.)) · कृतवर्मा (Kṛtavarman) · च (and) · हार्दिक्यः (Kṛtavarman (son of Hṛdika)) · पृथर्विपृथुरेव (Pṛthu and Vipṛthu) · च (and)
+**Word-by-word:** अक्कूरः (nom. sg. m. — Akrūra) · सात्यकिः (nom. sg. m. — Sātyaki) · च (indecl. — and) · एव (indecl. — also) · उद्धवः (nom. sg. m. — Uddhava) · च (indecl. — and) · महामतिः (nom. sg. m. — great-minded) · कृतवर्मा (nom. sg. m. — Kṛtavarman) · च (indecl. — and) · हार्दिक्यः (nom. sg. m. — Hārdikya (son of Hṛdika)) · पृथुः (printed पृथर्, read पृथुः; nom. sg. m. — Pṛthu) · विपृथुः (nom. sg. m. — Vipṛthu) · एव (indecl. — also) · च (indecl. — and)
 
 **Imagery, sound & craft:** Imagery in 1.201.18: “Akrūra, Sātyaki, the great-minded Uddhava, Kṛtavarman son of” — the weight falls on ‘akrūra’
 
@@ -307,7 +307,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** The narrative takes the scene at 1.201.19: “Vidūratha, Kaṅka, Śaṅku with Gaveṣaṇa, Āśāvaha, Aniruddha, Samīka …”
 
-**Word-by-word:** विदूरथश्च (and Vidūratha) · कङ्कश्य (Kaṅka) · शङ्गश्च (and Śaṅku) · सगवेषणः (with Gaveṣaṇa) · आशावहोऽनिरुद्धश्च (Āśāvaha and Aniruddha) · समीकः (Samīka) · सारिमेजयः (Sārimejaya)
+**Word-by-word:** विदूरथः (nom. sg. m. — Vidūratha) · च (indecl. — and) · कङ्कश्य (nom. sg. m. — Kaṅka) · शङ्गः (printed शङ्गः, read शङ्कुः; nom. sg. m. — Śaṅku) · च (indecl. — and) · सगवेषणः (nom. sg. m. — with Gaveṣaṇa) · आशावहः (nom. sg. m. — Āśāvaha) · अनिरुद्धः (nom. sg. m. — Aniruddha) · च (indecl. — and) · समीकः (nom. sg. m. — Samīka) · सारिमेजयः (nom. sg. m. — Sārimejaya)
 
 **Imagery, sound & craft:** 1.201.19 turns on the figure “Vidūratha, Kaṅka, Śaṅku with Gaveṣaṇa, Āśāvaha, Aniruddha, Samīka”; the weight falls on ‘vidūratha’
 
@@ -323,7 +323,7 @@ Opening at 1.201.1 with “**Dhṛṣṭadyumna** **said:** Duryodhana, Durviṣ
 
 **What happens:** Here (1.201.20) The narrative continues: “the heroic Vātapati, Jhillī, Piṇḍāraka, and the valiant …”
 
-**Word-by-word:** वीरो (the hero) · वातपतिश्चैव (or + … + and indeed (partial compound)) · झिलीपिण्डारकस्तथा (… + so / thus (partial compound)) · उशीनरश्च (and Uśīnara) · विक्रान्तो (valiant) · वृष्णयस्ते (the Vṛṣṇis + they / your) · प्रकीर्तिताः (proclaimed)
+**Word-by-word:** वीरो (nom. sg. m. — the hero) · वातपतिः (nom. sg. m. — Vātapati) · च (indecl. — and) · एव (indecl. — also) · झिली (nom. sg. f. — Jhillī) · पिण्डारकः (nom. sg. m. — Piṇḍāraka) · तथा (indecl. — and) · उशीनरः (nom. sg. m. — Uśīnara) · च (indecl. — and) · विक्रान्तो (nom. sg. m. — valiant) · वृष्णयः (nom. pl. m. — the Vṛṣṇis) · ते (nom. pl. m. — these) · प्रकीर्तिताः (pp. nom. pl. m. of √कीर्त् — proclaimed)
 
 **Imagery, sound & craft:** The verse paints “the heroic Vātapati, Jhillī, Piṇḍāraka, and the valiant” (1.201.20) — the weight falls on ‘heroic’
 

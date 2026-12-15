@@ -19,7 +19,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** In 1.203.21 The narrator continues, and the line runs “Whether Brāhmaṇa or Kṣatriya, Vaiśya or Śūdra—whoever among …”
 
-**Word-by-word:** ब्राह्मणो (the Brahmin) · वाथ (uncertain) · राजन्यो (king + who) · वैश्यो (uncertain) · वा (or) · शुद्र (uncertain) · एव (even / just) · वा (or) · एतेषां (… + of these (partial compound)) · यो (who) · धनुःश्रेष्ठं (bow + … (partial compound)) · सज्यं (strung (bow)) · कुर्याद्विजोत्तम (uncertain)
+**Word-by-word:** ब्राह्मणो (printed ब्राह्मणो, read ब्राह्मणः; nom. sg. m. — a Brāhmaṇa) · वा (indecl. — or) · अथ (indecl. — or else) · राजन्यो (printed राजन्यो, read राजन्यः; nom. sg. m. — a Kṣatriya) · वैश्यो (printed वैश्यो, read वैश्यः; nom. sg. m. — a Vaiśya) · वा (indecl. — or) · शुद्र (printed शुद्र, read शूद्रः; nom. sg. m. — a Śūdra) · एव (indecl. — even / just) · वा (indecl. — or) · एतेषां (gen. pl. m. — of these) · यो (nom./voc. sg. m. — who) · धनुःश्रेष्ठं (acc. sg. n. — foremost bow) · सज्यं (acc. sg. n. — strung) · कुर्यात् (opt. 3 sg. of √कृ — would string) · द्विजोत्तम (voc. sg. m. — O best of the twice-born)
 
 **Imagery, sound & craft:** The picture at 1.203.21 is built from “Whether Brāhmaṇa or Kṣatriya, Vaiśya or Śūdra—whoever among” — the weight falls on ‘whether’
 
@@ -35,7 +35,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** Here (1.203.22) The narrative continues: “to him my sister shall be given; this …”
 
-**Word-by-word:** तस्मै (to him) · प्रदेया (uncertain) · भगिनी (uncertain) · सत्यमुक्तं (uncertain) · मया (by me) · वचः (words)
+**Word-by-word:** तस्मै (dat. sg. m. — to him) · प्रदेया (nom. sg. f. — to be given) · भगिनी (nom. sg. f. — sister) · सत्यम् (nom./acc. sg. n. — true) · उक्तम् (pp. nom./acc. sg. n. of √वच् — spoken) · मया (instr. sg. — by me) · वचः (nom./acc. sg. n. — word)
 
 **Imagery, sound & craft:** The picture at 1.203.22 is built from “to him my sister shall be given; this” — the weight falls on ‘sister’
 
@@ -51,7 +51,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** In 1.203.23 Vaiśampāyana says, and the line runs “Thereupon the Pāṇḍava of great splendor, unconquerable in …”
 
-**Word-by-word:** ततः (then / from that) · पश्चान्महातेजाः (… + great (partial compound) + radiant) · पाण्डवो (uncertain) · रणदुर्जयः (battle + … (partial compound) + who / which) · स (he / that) · त्द्धनुः (… + bow (partial compound)) · परिक्रम्य (uncertain) · प्रदक्षिणमथाकरोत् (circumambulation + … (partial compound))
+**Word-by-word:** ततः (indecl. — then / from that) · पश्चात् (indecl. — afterwards) · महातेजाः (nom. sg. m. — of great splendour) · पाण्डवो (printed पाण्डवो, read पाण्डवः; nom. sg. m. — Pāṇḍava) · रणदुर्जयः (nom. sg. m. — unconquerable in battle) · स (nom. sg. m. — he) · तत् (acc. sg. n. — that) · धनुः (acc. sg. n. — bow) · परिक्रम्य (gerund of √क्रम् — having walked around) · प्रदक्षिणम् (acc. sg. n. — clockwise) · अथ (indecl. — then) · अकरोत् (imperf. 3 sg. of √कृ — performed)
 
 **Imagery, sound & craft:** The picture at 1.203.23 is built from “Thereupon the Pāṇḍava of great splendor, unconquerable in” — the weight falls on ‘pāṇḍava’
 
@@ -67,7 +67,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** The action at 1.203.24: The narrative continues in the assembly, saying “Bowing his head to the boon-giving Lord Īśāna …”
 
-**Word-by-word:** प्रणम्य (having bowed) · शिरसा (with the head) · देवमीशानं (god + … (partial compound)) · वरदं (uncertain) · प्रभुम् (uncertain) · कृष्णं (Kṛṣṇa (acc. sg.)) · च (and) · मनसा (with the mind) · कृत्वा (having done) · जगृहे (… + in the house (partial compound)) · चार्जुनो (uncertain) · धनुः (bow)
+**Word-by-word:** प्रणम्य (gerund of √नम् — having bowed) · शिरसा (instr. sg. n. — with the head) · देवम् (acc. sg. m. — god) · ईशानम् (acc. sg. m. — Īśāna) · वरदं (acc. sg. m. — boon-giver) · प्रभुम् (acc. sg. m. — lord) · कृष्णं (acc. sg. m. — Kṛṣṇa (acc. sg.)) · च (indecl. — and) · मनसा (instr. sg. n. — with the mind) · कृत्वा (gerund of √कृ — having done) · जगृहे (perfect 3 sg. of √ग्रह् — took up) · च (indecl. — and) · अर्जुनः (printed अर्जुनो, read अर्जुनः; nom. sg. m. — Arjuna) · धनुः (acc. sg. n. — bow)
 
 **Imagery, sound & craft:** 1.203.24 turns on the figure “Bowing his head to the boon-giving Lord Īśāna”; the weight falls on ‘bowing’
 
@@ -83,7 +83,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** 1.203.25 turns on The narrative's words: “the very bow that those lion-like kings devoted …” in the assembly
 
-**Word-by-word:** तदा (then) · धनुर्वेदपरैन्सिंहैः (uncertain) · कृतं (done) · न (not) · सज्यं (strung (bow)) · महतोऽपि (great + … (partial compound)) · यन्नात् (uncertain)
+**Word-by-word:** तदा (indecl. — then) · धनुर्वेदपरैः (instr. pl. m. — devoted to archery) · नृसिंहैः (printed न्सिंहैः, read नृसिंहैः; instr. pl. m. — lion-like men) · कृतं (pp. nom./acc. sg. n. of √कृ — made) · न (indecl. — not) · सज्यं (nom./acc. sg. n. — strung) · महतः (abl. sg. m. — from great) · अपि (indecl. — even) · यन्नात् (printed यन्नात्, read यत्नात्; abl. sg. m. — effort)
 
 **Imagery, sound & craft:** Sound and sight meet in “the very bow that those lion-like kings devoted” (1.203.25): the weight falls on ‘devoted’
 
@@ -99,7 +99,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** At 1.203.26 the scene moves when The narrative continues in the assembly: “Then Arjuna, proud among the valiant, son of …”
 
-**Word-by-word:** तदर्जुनो (uncertain) · वीर्यवतां (valor + … (partial compound)) · सदर्प (uncertain) · स्तदैन्द्रिन्द्रावरजप्रभावः (uncertain) · सज्यं (strung (bow)) · च (and) · चक्रे (made / did) · निमिषान्तरेण (uncertain) · शरांश्च (uncertain) · जग्राह (seized) · दशार्थसङ्कान् (uncertain)
+**Word-by-word:** तदा (indecl. — then) · अर्जुनः (printed अर्जुनो, read अर्जुनः; nom. sg. m. — Arjuna) · वीर्यवतां (gen. pl. m. — among the valiant) · सदर्प (read सदर्पः; nom. sg. m. — proud) · स्तदैन्द्रिन्द्रावरजप्रभावः (nom. sg. m. — son of Indra, having the might of Indra’s younger brother) · सज्यं (acc. sg. n. — strung) · च (indecl. — and) · चक्रे (perfect 3 sg. of √कृ — strung) · निमिषान्तरेण (instr. sg. n. — in the blink of an eye) · शरान् (acc. pl. m. — arrows) · च (indecl. — and) · जग्राह (perfect 3 sg. of √ग्रह् — took up) · दशार्थसङ्कान् (acc. pl. m. — arrows)
 
 **Imagery, sound & craft:** Sound and sight meet in “Then Arjuna, proud among the valiant, son of” (1.203.26): the weight falls on ‘arjuna’
 
@@ -115,7 +115,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** In 1.203.27 The narrative continues, and the line runs “He pierced the target, and thoroughly pierced it …”
 
-**Word-by-word:** विव्याध (uncertain) · लक्ष्यं (target) · निपपात (uncertain) · तच्च (uncertain) · छिद्रेण (uncertain) · भूमौ (on the ground) · सहसातिविद्धम् (with + … (partial compound)) · ततोऽन्तरिक्षे (then + … (partial compound)) · च (and) · बभूव (became / was) · नादः (uncertain) · समाजमध्ये (uncertain) · च (and) · महान्निनादः (great + … (partial compound))
+**Word-by-word:** विव्याध (perfect 3 sg. of √व्यध् — pierced) · लक्ष्यं (acc. sg. n. — target) · निपपात (perfect 3 sg. of √पत् — fell down) · तत् (nom./acc. sg. n. — it) · च (indecl. — and) · छिद्रेण (instr. sg. n. — through the aperture) · भूमौ (loc. sg. f. — on the ground) · सहसा (instr. sg. n. — straightway) · अतिविद्धम् (pp. nom./acc. sg. n. of √व्यध् — thoroughly pierced) · ततः (indecl. — then) · अन्तरिक्षे (loc. sg. n. — in the sky) · च (indecl. — and) · बभूव (perfect 3 sg. of √भू — arose) · नादः (nom. sg. m. — roar) · समाजमध्ये (loc. sg. m. — in the midst of the assembly) · च (indecl. — and) · महान् (nom. sg. m. — mighty) · निनादः (nom. sg. m. — clamour)
 
 **Imagery, sound & craft:** Sound and sight meet in “He pierced the target, and thoroughly pierced it” (1.203.27): the weight falls on ‘pierced’
 
@@ -131,7 +131,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** In 1.203.28 The narrative continues, and the line runs “The gods rained down celestial blossoms upon the …”
 
-**Word-by-word:** पुष्पाणि (uncertain) · दिव्यानि (divine (n. pl.)) · ववर्ष (he rained) · देवः (god (nom. sg.)) · पार्थस्य (of Pārtha) · मूर्धि (on the head) · द्विषतां (of foes) · निहन्तुः (uncertain)
+**Word-by-word:** पुष्पाणि (acc. pl. n. — flowers) · दिव्यानि (acc. pl. n. — celestial) · ववर्ष (perfect 3 sg. of √वृष् — rained) · देवः (nom. sg. m. — the god) · पार्थस्य (gen. sg. m. — of Pārtha) · मूर्धि (printed मूर्धि, read मूर्ध्नि; loc. sg. m. — on the head) · द्विषतां (gen. pl. m. — of foes) · निहन्तुः (gen. sg. m. — of the slayer of foes)
 
 **Imagery, sound & craft:** The line “The gods rained down celestial blossoms upon the” gives 1.203.28 its picture — the weight falls on ‘rained’
 
@@ -147,7 +147,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** In 1.203.29 The narrative continues, and the line runs “Brāhmaṇas by the thousands waved their upper garments …”
 
-**Word-by-word:** चेलानि (uncertain) · विव्यधुस्तत्र (apart / very + … + there (partial compound)) · ब्राह्मणाश्च (and the Brahmins) · सहस्रशः (by thousands) · विलक्षितास्ततश्चक्कर्हाहाकारांश्च (uncertain) · सर्वशः (all +  (nom. sg.)) · न्यपतंश्चात्र (uncertain) · नभसः (uncertain) · समन्तात्पुष्पवृष्टयः (uncertain)
+**Word-by-word:** चेलानि (acc. pl. n. — garments) · विव्यधुः (perfect 3 pl. of √व्यध् — waved) · तत्र (indecl. — there) · ब्राह्मणाः (nom. pl. m. — Brāhmaṇas) · च (indecl. — and) · सहस्रशः (indecl. — by thousands) · विलक्षिताः (nom. pl. — bewildered) · ततः (indecl. — then) · चक्रुः (printed चक्कर्, read चक्रुः; perfect 3 pl. of √कृ — raised) · हाहाकारान् (acc. pl. m. — cries of dismay) · च (indecl. — and) · सर्वशः (indecl. — on every side) · न्यपतन् (imperf. 3 pl. of √पत् — fell down) · च (indecl. — and) · अत्र (indecl. — there) · नभसः (abl. sg. n. — from the sky) · समन्तात् (indecl. — all around) · पुष्पवृष्टयः (nom. pl. f. — showers of flowers)
 
 **Imagery, sound & craft:** The verse paints “Brāhmaṇas by the thousands waved their upper garments” (1.203.29) — the weight falls on ‘brāhmaṇas’
 
@@ -163,7 +163,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** Here (1.203.30) The narrative continues: “Musicians sounded hundred-part instruments, and throngs of Sūtas …”
 
-**Word-by-word:** शताङ्गानि (uncertain) · च (and) · तूर्याणि (uncertain) · वादकाः (uncertain) · समवादयन् (uncertain) · सूतमागधसङ्गाश्चाप्यस्तुवंस्तत्र (… + there (partial compound)) · सुस्वराः (uncertain)
+**Word-by-word:** शताङ्गानि (acc. pl. n. — hundred-part) · च (indecl. — and) · तूर्याणि (acc. pl. n. — instruments) · वादकाः (nom. pl. m. — musicians) · समवादयन् (imperf. 3 pl. of √वद् — sounded) · सूतमागधसङ्गाः (nom. pl. m. — throngs of Sūtas and Māgadhas) · च (indecl. — and) · अपि (indecl. — also) · अस्तुवन् (imperf. 3 pl. of √स्तु — praised) · तत्र (indecl. — there) · सुस्वराः (nom. pl. m. — sweet-voiced)
 
 **Imagery, sound & craft:** The verse paints “Musicians sounded hundred-part instruments, and throngs of Sūtas” (1.203.30) — the weight falls on ‘musicians’
 
@@ -179,7 +179,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** The verse (1.203.31) gives The narrative the floor: “Beholding him, Drupada, slayer of foes, was filled …”
 
-**Word-by-word:** तं (him / that) · दृष्टा (seen) · द्रुपदः (Drupada) · प्रीतो (uncertain) · बभूव (became / was) · रिपुसूदनः (uncertain) · सह (with) · सैन्यैश्च (uncertain) · पार्थस्य (of Pārtha) · साहाय्यार्थमियेष (uncertain) · सः (he / that (nom. sg.))
+**Word-by-word:** तं (acc. sg. m. — him / that) · दृष्टा (printed दृष्टा, read दृष्ट्वा; gerund of √दृश् — having seen) · द्रुपदः (nom. sg. m. — Drupada) · प्रीतो (printed प्रीतो, read प्रीतः; pp. nom. sg. m. of √प्री — pleased) · बभूव (perfect 3 sg. of √भू — became / was) · रिपुसूदनः (nom. sg. m. — slayer of foes) · सह (indecl. — with) · सैन्यैः (instr. pl. n. — with his troops) · च (indecl. — and) · पार्थस्य (gen. sg. m. — of Pārtha) · साहाय्यार्थम् (acc. sg. n. — for the purpose of aid) · इयेष (perfect 3 sg. of √इष् — desired) · सः (nom. sg. m. — he / that (nom. sg.))
 
 **Imagery, sound & craft:** The line “Beholding him, Drupada, slayer of foes, was filled” gives 1.203.31 its picture — the weight falls on ‘drupada’
 
@@ -195,7 +195,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** The verse (1.203.32) gives The narrative the floor: “As that mighty uproar swelled, Yudhiṣṭhira, foremost of …”
 
-**Word-by-word:** सार्थं (together with) · यमाभ्यां (who / which + do not / may not (instr. du.)) · पुरुषोत्तमाभ्याम् (uncertain)
+**Word-by-word:** सार्थं (indecl. — together with) · यमाभ्यां (instr. du. m. — with the twins) · पुरुषोत्तमाभ्याम् (instr. du. m. — with those best of men)
 
 **Imagery, sound & craft:** Imagery in 1.203.32: “As that mighty uproar swelled, Yudhiṣṭhira, foremost of” — the weight falls on ‘mighty’
 
@@ -211,7 +211,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** Here (1.203.33) The narrative continues: “Seeing the target pierced and beholding Pārtha like …”
 
-**Word-by-word:** विद्द्धं (uncertain) · तु (but / indeed) · लक्ष्यं (target) · प्रसमीक्ष्य (forth / very + having observed) · कृष्णा (Kṛṣṇā (Draupadī)) · पार्थं (Pārtha (Arjuna) (acc. sg.)) · च (and) · शक्रप्रतिमं (… + this (m. acc.) (partial compound)) · निरीक्ष्य (uncertain) · स्वभ्यस्तरूपापि (uncertain) · नवेव (uncertain) · नित्यं (always) · विनापि (without + … (partial compound)) · हासं (alas + he / that (acc. sg.)) · हसतीव (uncertain) · कन्या (maiden)
+**Word-by-word:** विद्द्धं (printed विद्द्धं, read विद्धम्; pp. acc. sg. n. of √व्यध् — pierced) · तु (indecl. — but / indeed) · लक्ष्यं (acc. sg. n. — target) · प्रसमीक्ष्य (gerund of √ईक्ष् — having observed) · कृष्णा (nom. sg. f. — Kṛṣṇā (Draupadī)) · पार्थं (acc. sg. m. — Pārtha (Arjuna) (acc. sg.)) · च (indecl. — and) · शक्रप्रतिमं (acc. sg. m. — … + this (m. acc.) (partial compound)) · निरीक्ष्य (gerund of √ईक्ष् — having beheld) · स्वभ्यस्तरूपा (nom. sg. f. — with familiar beauty) · अपि (indecl. — even) · नवा (nom. sg. f. — new) · इव (indecl. — as it were) · नित्यं (indecl. — always) · विना (indecl. — without) · अपि (indecl. — even) · हासं (acc. sg. m. — laughter) · हसती (pres. part. nom. sg. f. of √हस् — smiling) · इव (indecl. — as if) · कन्या (nom. sg. f. — maiden)
 
 **Imagery, sound & craft:** The picture at 1.203.33 is built from “Seeing the target pierced and beholding Pārtha like” — the weight falls on ‘seeing’
 
@@ -227,7 +227,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** The verse (1.203.34) gives The narrative the floor: “swaying as it were with emotion even without …”
 
-**Word-by-word:** मदादृतेऽपि (uncertain) · स्खलतीव (uncertain) · भावैर्वाचा (state / feeling + … (partial compound)) · विना (without) · व्याहरतीव (uncertain) · दृष्ट्या (by sight / at the sight) · आदाय (having taken) · शुक्रुं (uncertain) · वरमाल्यदाम (uncertain) · जगाम (went) · कुन्तीसुतमुत्स्मयन्ती (Kuntī + son + … (partial compound))
+**Word-by-word:** मदात् (abl. sg. m. — from wine) · ऋते (indecl. — without) · अपि (indecl. — even) · स्खलती (pres. part. nom. sg. f. of √स्खल् — swaying) · इव (indecl. — as it were) · भावैः (instr. pl. m. — with emotions) · वाचा (instr. sg. f. — speech) · विना (indecl. — without) · व्याहरती (pres. part. nom. sg. f. of √हृ — speaking) · इव (indecl. — as it were) · दृष्ट्या (instr. sg. f. — with her glances) · आदाय (gerund — having taken) · शुक्रुं (printed शुक्रुं, read शुक्लम्; acc. sg. n. — white) · वरमाल्यदाम (acc. sg. n. — wedding garland) · जगाम (perfect 3 sg. of √गम् — went) · कुन्तीसुतम् (acc. sg. m. — Kuntī’s son) · उत्स्मयन्ती (pres. part. nom. sg. f. of √स्मि — smiling proudly)
 
 **Imagery, sound & craft:** The line “swaying as it were with emotion even without” gives 1.203.34 its picture — the weight falls on ‘swaying’
 
@@ -243,7 +243,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** In 1.203.35 The narrative continues, and the line runs “Approaching and gazing upon him, Kṛṣṇā unhesitatingly cast …”
 
-**Word-by-word:** गत्वा (having gone) · च (and) · पश्चात्प्रसमीक्ष्य (… + having observed (partial compound)) · कृष्णा (Kṛṣṇā (Draupadī)) · पार्थस्य (of Pārtha) · वक्षस्यविशाङ्कमाना (uncertain) · क्षिप्त्वा (uncertain) · स्रजं (uncertain) · पार्थिववीरमध्ये (earth-lord / king + … (partial compound) + who (pl.)) · वराय (uncertain) · वन्ने (uncertain) · द्विजसङ्गमध्ये (twice-born + … (partial compound) + who (pl.))
+**Word-by-word:** गत्वा (gerund of √गम् — having gone) · च (indecl. — and) · पश्चात् (indecl. — afterwards) · प्रसमीक्ष्य (gerund of √ईक्ष् — having gazed) · कृष्णा (nom. sg. f. — Kṛṣṇā (Draupadī)) · पार्थस्य (gen. sg. m. — of Pārtha) · वक्षसि (loc. sg. n. — on the chest) · अविशङ्कमाना (printed अविशाङ्कमाना, read अविशङ्कमाना; pres. part. nom. sg. f. of √शङ्क् — not hesitating) · क्षिप्त्वा (gerund of √क्षिप् — having cast) · स्रजं (acc. sg. f. — garland) · पार्थिववीरमध्ये (loc. sg. m. — amid the royal heroes) · वराय (dat. sg. m. — as bridegroom) · वन्ने (printed वन्ने, read वव्रे; perfect 3 sg. of √वृ — chose) · द्विजसङ्गमध्ये (loc. sg. m. — amid the throng of Brāhmaṇas)
 
 **Imagery, sound & craft:** The verse paints “Approaching and gazing upon him, Kṛṣṇā unhesitatingly cast” (1.203.35) — the weight falls on ‘approaching’
 
@@ -259,7 +259,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** 1.203.36 turns on The narrative's words: “as Śacī chose the lord of the gods …” in the assembly
 
-**Word-by-word:** शचीव (Śacī + … (partial compound)) · देवेन्द्रमथाग्निदेवं (… + thus (partial compound)) · स्वाहेव (uncertain) · लक्ष्मीश्च (uncertain) · यथा (as) · मुकुन्दम् (uncertain) · उषेव (uncertain) · सूर्यं (sun (acc. sg.)) · मदनं (Madana (acc. sg.)) · रतीव (uncertain) · महेश्वरं (… + boon / excellent (partial compound)) · पर्वतराजपुत्री (… + the princess (partial compound))
+**Word-by-word:** शची (nom. sg. f. — Śacī) · इव (indecl. — as) · देवेन्द्रम् (acc. sg. m. — Indra, lord of the gods) · अथ (indecl. — then) · अग्निदेवम् (acc. sg. m. — Agni, the fire-god) · स्वाहा (nom. sg. f. — Svāhā) · इव (indecl. — as) · लक्ष्मीः (nom. sg. f. — Lakṣmī) · च (indecl. — and) · यथा (indecl. — as) · मुकुन्दम् (acc. sg. m. — Mukunda) · उषा (nom. sg. f. — Uṣā) · इव (indecl. — as) · सूर्यं (acc. sg. m. — the Sun) · मदनं (acc. sg. m. — Madana) · रती (nom. sg. f. — Rati) · इव (indecl. — as) · महेश्वरं (acc. sg. m. — Maheśvara) · पर्वतराजपुत्री (nom. sg. f. — the Mountain-king’s daughter)
 
 **Imagery, sound & craft:** The line “as Śacī chose the lord of the gods” gives 1.203.36 its picture — the weight falls on ‘lakṣmī’
 
@@ -275,7 +275,7 @@ Opening at 1.203.21 with “Whether Brāhmaṇa or Kṣatriya, Vaiśya or”, th
 
 **What happens:** The verse (1.203.37) gives The narrative the floor: “Having won her in the arena and received …”
 
-**Word-by-word:** स (he / that) · तामुपादाय (her / that + … + having taken (partial compound)) · विजित्य (uncertain) · रङ्गे (uncertain) · द्विजातिभिस्तैरभिपूज्यमानः (uncertain) · रङ्गन्निरक्रामदचिन्त्यकर्मा (uncertain) · पत्या (uncertain) · तया (by her) · चाप्यनुगम्यमानः (uncertain)
+**Word-by-word:** स (nom. sg. m. — he / that) · ताम् (acc. sg. f. — her) · उपादाय (gerund of √दा — having received) · विजित्य (gerund of √जि — having won) · रङ्गे (loc. sg. m. — in the arena) · द्विजातिभिः (instr. pl. m. — by the twice-born) · तैः (instr. pl. m. — by those) · अभिपूज्यमानः (pres. part. nom. sg. m. of √पूज् — being honored) · रङ्गात् (abl. sg. m. — from the arena) · निरक्रामत् (imperf. 3 sg. of √क्रम् — stepped forth) · अचिन्त्यकर्मा (nom. sg. m. — of inconceivable deeds) · पत्या (printed पत्या, read पत्न्या; instr. sg. f. — by that wife) · तया (instr. sg. f. — by her) · च (indecl. — and) · अपि (indecl. — also) · अनुगम्यमानः (pres. part. nom. sg. m. of √गम् — being followed)
 
 **Imagery, sound & craft:** The picture at 1.203.37 is built from “Having won her in the arena and received” — the weight falls on ‘received’
 

@@ -31,7 +31,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** the verse is the mover at 1.244.21: “Then that bull among men [Vipṛthu]”, which puts men chariot on the table.
 
-**Word-by-word:** ततो (then) · रथवरात्तूर्णमवरुह्य (rathavarāt—the best warrior + tūr—in comp. for 2. तु॑र् + ṇam—not + ava—down- + ruh—rising + ya—who / which) · नर्षभः (bull among men) · अभिगम्य (having approached) · नरव्याघ्रं (= next) · प्रहृष्टः (erect) · परिषस्वजे (embraced)
+**Word-by-word:** ततः (indecl. — then) · रथवरात् (abl. sg. m. of रथवर — from his splendid chariot) · तूर्णम् (indecl. — swiftly) · अवरुह्य (gerund of अव + √रुह् — descended) · नर्षभः (nom. sg. m. of नरर्षभ — that bull among men) · अभिगम्य (gerund of अभि + √गम् — approached) · नरव्याघ्रं (acc. sg. m. of नरव्याघ्र — that tiger among men) · प्रहृष्टः (pp. nom. sg. m. of प्र + √हृष् — joyfully) · परिषस्वजे (perf. 3 sg. middle of परि + √स्वञ्ज् — embraced)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — men and chariot in “Then that bull among men [Vipṛthu]”.
 
@@ -47,7 +47,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** 1.244.22 has Kṛṣṇa moves drawing near: “Through the Bearer of the Conch”.
 
-**Word-by-word:** सोऽब्रवीत्पार्थमासाद्य (N. of a river + abravīt—spoke + pārtham—Pārtha (Arjuna) + āsādya—= आ-सादयितव्य above) · दीर्घकालमिदं (dīrghakālam—a l° time + idaṃ—this) · तव (your) · निवासमभिजानामि (ni—down- + vā—or + sam—together- + abhi—toward- + jānāmi—I know) · शङ्कचक्रगदाधरात् (uncertain)
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · पार्थम् (acc. sg. m. of पार्थ — to Pārtha) · आसाद्य (gerund of आ + √सद् — drawing near) · दीर्घकालम् (indecl. — all along) · इदं (acc. sg. m. of इदम् — this) · तव (gen. sg. of त्वद् — your) · निवासम् (acc. sg. m. of निवास — sojourn) · अभिजानामि (pres. 1 sg. of अभि + √ज्ञा — I have known) · शङ्खचक्रगदाधरात् (printed शङ्कचक्रगदाधरात्, read शङ्खचक्रगदाधरात्; abl. sg. m. of शङ्खचक्रगदाधर — through the Bearer of the Conch, Discus, and Mace)
 
 **Imagery, sound & craft:** The concrete detail is drawing and near: “Through the Bearer of the Conch”.
 
@@ -63,7 +63,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** The verse opens with Subhadrā in play — “Nothing whatever of all that you” — before attention shifts to nothing done.
 
-**Word-by-word:** न (not) · मेऽस्त्यविदितं (uncertain) · किंचिद्यद्यदाचरितं (kiṃ—what? / why? + cidy—in comp. for चित् + adyad—today + ācar—N. of a man + itaṃ—ifc. gone) · त्वया (by you) · सुभद्रार्थं (su—well- + bhadrār—Bhadrā (Subhadrā) + thaṃ—aspirate of the preceding letter) · प्रलोभेन (allurement) · प्रीतस्तव (prīta—pleased + stava—or n. a partic. substance) · जनार्दनः (Janārdana (Kṛṣṇa))
+**Word-by-word:** न (indecl. — nothing) · मे (gen. sg. of अस्मद् — to me) · अस्ति (pres. 3 sg. of √अस् — is) · अविदितं (pp. nom. sg. n. of अ + √विद् — unknown) · किंचित् (indecl. — whatever) · यद्यद् (nom. sg. n. of यद्यद् — whatever) · आचरितं (pp. nom. sg. n. of आ + √चर् — has been done) · त्वया (instr. sg. of त्वद् — by you) · सुभद्रार्थं (indecl. — out of longing for Subhadrā) · प्रलोभेन (instr. sg. m. of प्रलोभ — longing) · प्रीतः (pp. nom. sg. m. of √प्री — well pleased) · तव (gen. sg. of त्वद् — with you) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana)
 
 **Imagery, sound & craft:** What the eye lands on is nothing and done — “Nothing whatever of all that you”.
 
@@ -79,7 +79,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** What moves at 1.244.24 is Kṛṣṇa with kinship brother in hand: “Having arrived in the guise of”.
 
-**Word-by-word:** प्राप्तस्य (reached) · यतिलिङ्गेन (by the ascetic's staff) · वासितस्य (infused) · धनञ्चय (Dhanañjaya (Arjuna)) · बन्धुमानसि (bandhu—connection + mā—do not / may not + nasi—id) · रामेण (by Rāma) · महेन्द्रावरजेन (mahendrā—N. of a river + varaj—stopping + ena—a pronom. base) · च (and)
+**Word-by-word:** प्राप्तस्य (pp. gen. sg. m. of प्र + √आप् — having arrived) · यतिलिङ्गेन (instr. sg. n. of यतिलिङ्ग — in the guise of an ascetic) · वासितस्य (pp. gen. sg. m. of √वस् (caus.) — been lodged) · धनञ्चय (voc. sg. m. of धनञ्जय — O Dhanañjaya) · बन्धुमान् (nom. sg. m. of बन्धुमत् — bound in kinship) · असि (pres. 2 sg. of √अस् — you are) · रामेण (instr. sg. m. of राम — with Balarāma) · महेन्द्रावरजेन (instr. sg. m. of महेन्द्रावरज — with the younger brother of Great Indra) · च (indecl. — and)
 
 **Imagery, sound & craft:** “Having arrived in the guise of”: the visible furniture of the verse is kinship and brother.
 
@@ -95,7 +95,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** “Indeed, Madhusūdana ever sought me alone” — so 1.244.25 sets Subhadrā and indeed sought in motion.
 
-**Word-by-word:** मामेव (mām—me + eva—even / just) · च (and) · सदाकाङ्गी (uncertain) · मन्त्रिणं (man—in comp. for 1. मद् + triṇaṃ—for तृण) · मधुसूदनः (Madhusūdana (Kṛṣṇa)) · अन्तरेण (amidst) · सुभद्रां (Subhadrā) · च (and) · त्वां (you (acc.)) · च (and) · तात (dear one) · धनञ्जय (Dhanañjaya (Arjuna))
+**Word-by-word:** माम् (acc. sg. of अस्मद् — me) · एव (indecl. — alone) · च (indecl. — and) · सदाकाङ्क्षी (printed सदाकाङ्गी, read सदाकाङ्क्षी; nom. sg. m. of सदाकाङ्क्षिन् — ever sought) · मन्त्रिणं (acc. sg. m. of मन्त्रिन् — as his confidant) · मधुसूदनः (nom. sg. m. of मधुसूदन — Madhusūdana) · अन्तरेण (indecl. — in the matter between) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · च (indecl. — and) · त्वां (acc. sg. of त्वद् — you) · च (indecl. — and) · तात (voc. sg. m. of तात — O dear) · धनञ्जय (voc. sg. m. of धनञ्जय — Dhanañjaya)
 
 **Imagery, sound & craft:** The picture hangs on indeed and sought, set down in “Indeed, Madhusūdana ever sought me alone”.
 
@@ -111,7 +111,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** Here Kṛṣṇa moves (chariot weapons): “Having appointed this very divine, splendid”.
 
-**Word-by-word:** इमं (this (m. acc.)) · रथवरं (the finest chariot) · दिव्यं (divine) · सर्वशखसमन्वितम् (sarvaśak—all-powerful + ha—indeed + sa—he / that + man—in comp. for 1. मद् + vi—apart- + tam—him / that) · इदमेवानुयात्रं (uncertain) · च (and) · निर्दिश्य (uncertain) · गदपूर्वजः (gada—Gada + pūrvajaḥ—born or produced before or formerly)
+**Word-by-word:** इमं (acc. sg. m. of इदम् — this) · रथवरं (acc. sg. m. of रथवर — splendid chariot) · दिव्यं (acc. sg. m. of दिव्य — divine) · सर्वशस्त्रसमन्वितम् (printed सर्वशखसमन्वितम्, read सर्वशस्त्रसमन्वितम्; acc. sg. m. of सर्वशस्त्रसमन्वित — equipped with all weapons) · इदम् (acc. sg. n. of इदम् — this) · एव (indecl. — very) · अनुयात्रं (acc. sg. n. of अनुयात्र — retinue) · च (indecl. — and) · निर्दिश्य (gerund of निर् + √दिश् — having appointed) · गदपूर्वजः (nom. sg. m. of गदपूर्वज — the elder brother of Gada)
 
 **Imagery, sound & craft:** Sound and surface meet in chariot and weapons: “Having appointed this very divine, splendid”.
 
@@ -127,7 +127,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** 1.244.27 brings Vṛṣṇis— forward on joy brothers — “Now let all your brothers behold”.
 
-**Word-by-word:** अन्तर्द्रीपं (inner island) · तदा (then) · वीर (hero) · गतो (gone) · वृष्णिसुखावहः (vṛṣṇi—Vṛṣṇi + su—well- + khā—a fountain + vahaḥ—a river) · दीर्घकालावरुद्धं (uncertain) · त्वां (you (acc.)) · संप्रप्तं (saṃ—together- + prap—forth- + taṃ—him / that) · प्रियया (dear) · सह (with)
+**Word-by-word:** अन्तर्द्वीपं (printed अन्तर्द्रीपं, read अन्तर्द्वीपं; acc. sg. m. of अन्तर्द्वीप — for Antardvīpa) · तदा (indecl. — then) · वीर (voc. sg. m. of वीर — O hero) · गतः (pp. nom. sg. m. of √गम् — departed) · वृष्णिसुखावहः (nom. sg. m. of वृष्णिसुखावह — bringer of joy to the Vṛṣṇis) · दीर्घकालावरुद्धं (acc. sg. m. of दीर्घकालावरुद्ध — so long kept away) · त्वां (acc. sg. of त्वद् — you) · संप्राप्तं (pp. acc. sg. m. of सम् + प्र + √आप् — returning) · प्रियया (instr. sg. f. of प्रिया — with your beloved) · सह (indecl. — with)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — joy and brothers in “Now let all your brothers behold”.
 
@@ -143,7 +143,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** Kṛṣṇa moves bow (1.244.28): “When the bull of the Daśārhas”, and then when the bull of the Daśārhas, the Wielder of the Śārṅga bow [Kṛṣṇa], returns.
 
-**Word-by-word:** पश्यन्तु (behold! + tu—but/indeed) · भ्रातरः (bhrā—in comp. for भ्रू + taraḥ—‘quick’ or subst. ‘speediness’) · सर्वे (all) · वज्जपाणिमिवामराः (uncertain) · आयाते (come) · तु (but / indeed) · दशार्हाणामृषभे (O bull of the Daśārhas) · शार्ज्रधन्वनि (uncertain)
+**Word-by-word:** पश्यन्तु (imper. 3 pl. of √दृश् — let them behold) · भ्रातरः (nom. pl. m. of भ्रातृ — your brothers) · सर्वे (nom. pl. m. of सर्व — all) · वज्रपाणिम् (printed वज्जपाणिम्, read वज्रपाणिम्; acc. sg. m. of वज्रपाणि — the Wielder of the Thunderbolt) · इव (indecl. — even as) · अमराः (nom. pl. m. of अमर — the immortals) · आयाते (loc. sg. m. of आयात — returns) · तु (indecl. — when) · दशार्हाणाम् (gen. pl. m. of दशार्ह — of the Daśārhas) · ऋषभे (loc. sg. m. of ऋषभ — the bull) · शार्ङ्गधन्वनि (printed शार्ज्रधन्वनि, read शार्ङ्गधन्वनि; loc. sg. m. of शार्ङ्गधन्वन् — the Wielder of the Śārṅga bow)
 
 **Imagery, sound & craft:** The concrete detail is bow: “When the bull of the Daśārhas”.
 
@@ -159,7 +159,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** The move at 1.244.29 is Subhadrā's — “Go safely along your road without”; what follows in the same breath is go safely along your road without mishap, and be happy, O Dhanañjaya!.
 
-**Word-by-word:** भद्रामनुगमिष्यन्ति (uncertain) · रत्नानि (jewels) · च (and) · वसूनि (treasures) · च (and) · अरिष्टं (uncertain) · याहि (go!) · पन्थानं (uncertain) · सुखी (uncertain) · भव (be! / become) · धनञ्जय (Dhanañjaya (Arjuna))
+**Word-by-word:** भद्राम् (acc. sg. f. of भद्रा — after Bhadrā) · अनुगमिष्यन्ति (fut. 3 pl. of अनु + √गम् — shall follow) · रत्नानि (nom. pl. n. of रत्न — gems) · च (indecl. — and) · वसूनि (nom. pl. n. of वसु — treasures) · च (indecl. — and) · अरिष्टं (indecl. — safely) · याहि (imper. 2 sg. of √या — go) · पन्थानं (acc. sg. m. of पथिन् — along your road) · सुखी (nom. sg. m. of सुखिन् — happy) · भव (imper. 2 sg. of √भू — be) · धनञ्जय (voc. sg. m. of धनञ्जय — O Dhanañjaya)
 
 **Imagery, sound & craft:** What the eye lands on is gems — “Go safely along your road without”.
 
@@ -175,7 +175,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** At 1.244.30, the verse moves — “May you, freed from sorrow, be” — and the turn falls on sorrow grief.
 
-**Word-by-word:** नष्टशोकैर्विशोकस्य (uncertain) · सुहृद्धिः (su—well- + hṛdd—[ cf. Gk. καρδία + hiḥ—for / indeed) · संगमोऽस्तु (connection or contact with + there must be or should be) · ते (they / your)
+**Word-by-word:** नष्टशोकैः (instr. pl. m. of नष्टशोक — with your dear ones whose grief is dispelled) · विशोकस्य (gen. sg. m. of विशोक — freed from sorrow) · सुहृद्भिः (instr. pl. m. of सुहृद् — with dear ones) · संगमः (nom. sg. m. of संगम — reunion) · अस्तु (imper. 3 sg. of √अस् — may be) · ते (gen. sg. of त्वद् — your)
 
 **Imagery, sound & craft:** “May you, freed from sorrow, be”: the visible furniture of the verse is sorrow and grief.
 
@@ -191,7 +191,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** The voice here is Vaiśampāyana's, fixed on counsel chariot: “abiding by Kṛṣṇa’s counsel, he ascended”.
 
-**Word-by-word:** ततो (then) · विपृथुमामन्त्रय (vi—apart- + pṛthu—Pṛthā + mā—do not / may not + mant—in comp. for 1. मद् + raya—quick motion) · पार्थः (Pārtha (Arjuna)) · प्रीतोऽभिवाद्य (pleased + having saluted) · च (and) · कृष्णस्य (Kṛṣṇa) · मतमास्थाय (having adopted the view) · कृष्णस्य (Kṛṣṇa) · रथमास्थितः (ratha—chariot + mā—do not / may not + sthitaḥ—stood / situated)
+**Word-by-word:** ततः (indecl. — thereupon) · विपृथुम् (acc. sg. m. of विपृथु — of Vipṛthu) · आमन्त्र्य (printed आमन्त्रय, read आमन्त्र्य; gerund of आ + √मन्त्र् (caus.) — took leave) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · प्रीतः (pp. nom. sg. m. of √प्री — delighted) · अभिवाद्य (gerund of अभि + √वद् — paid him respect) · च (indecl. — and) · कृष्णस्य (gen. sg. m. of कृष्ण — Kṛṣṇa’s) · मतम् (acc. sg. n. of मत — counsel) · आस्थाय (gerund of आ + √स्था — abiding) · कृष्णस्य (gen. sg. m. of कृष्ण — Kṛṣṇa’s) · रथम् (acc. sg. m. of रथ — own chariot) · आस्थितः (pp. nom. sg. m. of आ + √स्था — ascended)
 
 **Imagery, sound & craft:** The picture hangs on counsel and chariot, set down in “abiding by Kṛṣṇa’s counsel, he ascended”.
 
@@ -207,7 +207,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** 1.244.32 has Kṛṣṇa moves arranged beforehand: “which Kṛṣṇa had arranged for Pārtha”.
 
-**Word-by-word:** पूर्वमेव (previously) · तु (but / indeed) · पार्थाय (Pārtha (Arjuna)) · कृष्णेन (Kṛṣṇa) · विनियोजितम् (vi—apart- + ni—down- + yo—who + jit—ifc + am—not-) · सर्वरत्नरसुसंपूर्णं (sarva—all + ratna—a jewel + rasu—water + saṃ—together- + pūrṇaṃ—filled) · सर्वभोगसमन्वितम् (endowed with every enjoyment)
+**Word-by-word:** पूर्वम् (indecl. — beforehand) · एव (indecl. — already) · तु (indecl. — which) · पार्थाय (dat. sg. m. of पार्थ — for Pārtha) · कृष्णेन (instr. sg. m. of कृष्ण — by Kṛṣṇa) · विनियोजितम् (pp. acc. sg. m. of वि + नि + √युज् — arranged) · सर्वरत्नरसुसंपूर्णं (acc. sg. m. of सर्वरत्नरसुसंपूर्ण — richly stocked with every jewel) · सर्वभोगसमन्वितम् (acc. sg. m. of सर्वभोगसमन्वित — furnished with all comforts)
 
 **Imagery, sound & craft:** Sound and surface meet in arranged and beforehand: “which Kṛṣṇa had arranged for Pārtha”.
 
@@ -223,7 +223,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** The verse opens with the brothers in play — “In that golden-bodied chariot, duly fitted” — before attention shifts to chariot.
 
-**Word-by-word:** रथेन (chariot) · काञ्चनाङ्गेन (with golden limbs) · कल्पितेन (made) · यथाविधि (id) · शैव्यसुग्रीवयुक्तेन (uncertain) · किङ्गिणीजालमालिना (uncertain)
+**Word-by-word:** रथेन (instr. sg. m. of रथ — in that chariot) · काञ्चनाङ्गेन (instr. sg. m. of काञ्चनाङ्ग — golden-bodied) · कल्पितेन (pp. instr. sg. m. of √कल्प् (caus.) — duly fitted out) · यथाविधि (indecl. — duly) · शैव्यसुग्रीवयुक्तेन (instr. sg. m. of शैव्यसुग्रीवयुक्त — yoked with Śaibya and Sugrīva) · किङ्किणीजालमालिना (instr. sg. m. of किङ्किणीजालमालिन् — garlanded with a network of tinkling bells)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — chariot in “In that golden-bodied chariot, duly fitted”.
 
@@ -239,7 +239,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** What moves at 1.244.34 is Vaiśampāyana with radiance joy in hand: “equipped with every weapon, rumbling like”.
 
-**Word-by-word:** सर्वशस्त्रोपपन्नेन (uncertain) · जीमूतरवनादिना (jīmūta—a mountain + rava—song + nādinā—sounding) · ज्वलनार्चिःप्रकाशेन (uncertain) · द्विषतां (of foes) · हर्षनाशिना (harṣa—joy + na—not + śinā—N. of a man)
+**Word-by-word:** सर्वशस्त्रोपपन्नेन (instr. sg. m. of सर्वशस्त्रोपपन्न — equipped with every weapon) · जीमूतरवनादिना (instr. sg. m. of जीमूतरवनादिन् — rumbling like thunderclouds) · ज्वलनार्चिःप्रकाशेन (instr. sg. m. of ज्वलनार्चिःप्रकाश — glowing with the radiance of leaping flames) · द्विषतां (gen. pl. m. of द्विषत् — of foes) · हर्षनाशिना (instr. sg. m. of हर्षनाशिन् — destroying the joy)
 
 **Imagery, sound & craft:** “like thunderclouds, glowing with the radiance of leaping flames”: the comparison carries the sense, radiance and joy supplying its weight.
 
@@ -255,7 +255,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** “clad in mail and armour, girt” — so 1.244.35 sets Subhadrā and armour sword in motion.
 
-**Word-by-word:** सन्नद्रः (san—in comp. for सत् + na—not + draḥ—accord. to some in AV. xi) · कवची (uncertain) · खङ्गी (uncertain) · ब्द्धरगोधाङ्गलित्रवान् (uncertain) · युक्तः (N. of a plant) · सेनानुयात्रेण (sai—he / that + na—not + nu—now / indeed + yātre—going + ṇa—not) · रथमारोप्य (uncertain) · माधवीम् (Mādhavī) · रथेनाकाशगेनैव (rathe—on the chariot + na—not + kāśag—‘the becoming visible + ena—a pronom. base + iva—like) · प्रययौ (set out) · स्वपुरं (o° 's own city) · प्रति (against-)
+**Word-by-word:** सन्नद्धः (printed सन्नद्रः, read सन्नद्धः; nom. sg. m. of सन्नद्ध — clad in mail) · कवची (nom. sg. m. of कवचिन् — and armour) · खङ्गी (nom. sg. m. of खङ्गिन् — girt with a sword) · बद्धरगोधाङ्गुलित्रवान् (printed ब्द्धरगोधाङ्गलित्रवान्, read बद्धरगोधाङ्गुलित्रवान्; nom. sg. m. of बद्धरगोधाङ्गुलित्रवत् — wearing his leather arm-guard and finger-protectors) · युक्तः (pp. nom. sg. m. of √युज् — attended) · सेनानुयात्रेण (instr. sg. m. of सेनानुयात्र — by his martial escort) · रथम् (acc. sg. m. of रथ — onto the chariot) · आरोप्य (gerund of आ + √रुह् (caus.) — having lifted) · माधवीम् (acc. sg. f. of माधवी — Mādhavī) · रथेन (instr. sg. m. of रथ — in the chariot) · आकाशगेन (instr. sg. m. of आकाशग — aerial) · एव (indecl. — as if) · प्रययौ (perf. 3 sg. of प्र + √या — sped) · स्वपुरं (acc. sg. n. of स्वपुर — toward his own city) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** The likeness “as if in an aerial car” fixes armour and sword in the mind rather than stating it bare.
 
@@ -271,7 +271,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** Here Subhadrā moves (city): “Beholding Subhadrā thus being carried off”.
 
-**Word-by-word:** हियमाणां (being abandoned) · तु (but / indeed) · तां (her / that) · दषट्टा (bitten (OCR variant)) · सुभद्रां (Subhadrā) · सैनिका (relating or belonging to an army) · जनाः (people) · विक्रोशन्तोऽद्रवन्सर्वे (uncertain) · द्वारकामभितः (dvāra—door + kām—who? (f.) + abhit—toward- + aḥ—not-) · पुरीम् (the city)
+**Word-by-word:** हियमाणां (pres. part. pass. acc. sg. f. of √हा? — being carried off) · तु (indecl. — thus) · तां (acc. sg. f. of तद् — her) · दृष्ट्वा (printed दषट्टा, read दृष्ट्वा; gerund of √दृश् — beholding) · सुभद्रां (acc. sg. f. of सुभद्रा — Subhadrā) · सैनिकाः (nom. pl. m. of सैनिक — the armed guards) · जनाः (nom. pl. m. of जन — men) · विक्रोशन्तः (pres. part. nom. pl. m. of वि + √क्रुश् — crying out) · अद्रवन् (imperf. 3 pl. of √द्रु — ran) · सर्वे (nom. pl. m. of सर्व — all) · द्वारकाम् (acc. sg. f. of द्वारका — toward Dvārakā) · अभितः (indecl. — toward) · पुरीम् (acc. sg. f. of पुरी — city)
 
 **Imagery, sound & craft:** “Beholding Subhadrā thus being carried off”: the visible furniture of the verse is city.
 
@@ -287,7 +287,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** 1.244.37 brings Arjuna forward on assembly hall — “Arriving together before the assembly hall”.
 
-**Word-by-word:** ते (they / your) · समासाद्य (having approached) · सहिताः (accompanied) · सुधर्मामभितः (su—well- + dhar—aspirate of the preceding letter + mām—me + abhit—toward- + aḥ—not-) · सभाम् (assembly) · सभापालस्य (the keeper of a public) · तत्सर्वमाचख्युः (uncertain) · पार्थविक्रमम् (pārtha—Pārtha (Arjuna) + vi—apart- + kramam—a step)
+**Word-by-word:** ते (nom. pl. m. of तद् — they) · समासाद्य (gerund of सम् + आ + √सद् — arriving) · सहिताः (nom. pl. m. of सहित — together) · सुधर्माम् (acc. sg. f. of सुधर्मा — before the assembly hall Sudharmā) · अभितः (indecl. — before) · सभाम् (acc. sg. f. of सभा — assembly hall) · सभापालस्य (gen. sg. m. of सभापाल — to the warden of the hall) · तत् (acc. sg. n. of तद् — the entire) · सर्वम् (acc. sg. n. of सर्व — entire) · आचख्युः (perf. 3 pl. of आ + √ख्या — reported) · पार्थविक्रमम् (acc. sg. m. of पार्थविक्रम — exploit of Pārtha)
 
 **Imagery, sound & craft:** The picture hangs on assembly and hall, set down in “Arriving together before the assembly hall”.
 
@@ -303,7 +303,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** Vaiśampāyana moves words assembly (1.244.38): “Hearing their words, the warden of”.
 
-**Word-by-word:** तेषां (of them) · श्रुत्वा (having heard) · सभापालो (the keeper of a public) · भेरीं (kettledrum) · सान्नाहिकीं (uncertain) · ततः (then / from that) · समाजघ्ले (uncertain) · महाघोषां (Boswellia Thurifera) · जाम्बूनदपरिष्कृताम् (jāmbu—fr. जम्ब + nada—a roarer + pariṣ—around- + kṛt—only ifc + ām—toward-)
+**Word-by-word:** तेषां (gen. pl. m. of तद् — their) · श्रुत्वा (gerund of √श्रु — hearing) · सभापालः (nom. sg. m. of सभापाल — the warden of the assembly) · भेरीं (acc. sg. f. of भेरी — war-drum) · सान्नाहिकीं (acc. sg. f. of सान्नाहिकी — summoning warriors to arms) · ततः (indecl. — immediately) · समाजघ्ने (printed समाजघ्ले, read समाजघ्ने; perf. 3 sg. of सम् + आ + √हन् — struck) · महाघोषां (acc. sg. f. of महाघोषा — great-sounding) · जाम्बूनदपरिष्कृताम् (acc. sg. f. of जाम्बूनदपरिष्कृता — gold-adorned)
 
 **Imagery, sound & craft:** Sound and surface meet in words and assembly: “Hearing their words, the warden of”.
 
@@ -319,7 +319,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** The move at 1.244.39 is the Yādava chiefs's — “Aroused by that thunderous sound, the”.
 
-**Word-by-word:** क्षध्धास्तेनाथ (uncertain) · शब्देन (sound / word) · भोजवृष्ण्यन्धकास्तदा (the Bhojas, Vṛṣṇis and Andhakas then) · अन्तर्द्रीपात्समुत्पेतुः (uncertain) · सहसा (powerful) · सहितास्तदा (sa—he / that + hitās—a causeway + tadā—then) · अन्नपानमपास्याथ (an—not- + na—not + pānam—drink + apā—also / even + syā—pron. base of 3rd person + tha—aspirate of the preceding letter) · समापेतुः (sam—together- + āpe—obtaining + tuḥ—but / indeed) · समन्ततः (N. of a grammar)
+**Word-by-word:** क्षुब्धाः (printed क्षध्धास्, read क्षुब्धाः; nom. pl. m. of √क्षुभ् — aroused) · तेन (instr. sg. m. of तद् — by that) · अथ (indecl. — then) · शब्देन (instr. sg. m. of शब्द — thunderous sound) · भोजवृष्ण्यन्धकाः (nom. pl. m. of भोजवृष्ण्यन्धक — the Bhojas, Vṛṣṇis, and Andhakas) · तदा (indecl. — then) · अन्तर्द्वीपात् (printed अन्तर्द्रीपात्, read अन्तर्द्वीपात्; abl. sg. m. of अन्तर्द्वीप — from Antardvīpa) · समुत्पेतुः (perf. 3 pl. of सम् + उत् + √पत् — sprang up) · सहसा (indecl. — at once) · सहिताः (nom. pl. m. of सहित — together) · तदा (indecl. — then) · अन्नपानम् (acc. sg. n. of अन्नपान — food and drink) · अपास्य (gerund of अप + √अस् — abandoning) · अथ (indecl. — then) · समापेतुः (perf. 3 pl. of सम् + आ + √पत् — rushed in) · समन्ततः (indecl. — from every side)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — food in “Aroused by that thunderous sound, the”.
 
@@ -335,7 +335,7 @@ The range opens at 1.244.21 with the verse — then that bull among men [Vipṛt
 
 **What happens:** At 1.244.40, Vaiśampāyana stood — “There, golden-framed seats draped with sumptuous” — and the turn falls on seats gems.
 
-**Word-by-word:** तत्र (there) · जाम्बूनदाङ्गानि (uncertain) · स्पर्ध्यास्तरणवन्ति (uncertain) · च (and) · मणिविद्वुमचित्राणि (maṇ—in comp. for 1. मद् + ivi—like + dvu—original stem of द्वि q.v + maci—in comp. for 1. मद् + trāṇi—protected) · ज्वलिताग्निप्रभाणि (uncertain) · च (and)
+**Word-by-word:** तत्र (indecl. — there) · जाम्बूनदाङ्गानि (nom. pl. n. of जाम्बूनदाङ्ग — golden-framed) · स्पर्ध्यास्तरणवन्ति (nom. pl. n. of स्पर्ध्यास्तरणवत् — draped with sumptuous coverings) · च (indecl. — and) · मणिविद्रुमचित्राणि (printed मणिविद्वुमचित्राणि, read मणिविद्रुमचित्राणि; nom. pl. n. of मणिविद्रुमचित्र — inlaid with gems and coral) · ज्वलिताग्निप्रभाणि (nom. pl. n. of ज्वलिताग्निप्रभ — shining like blazing fire) · च (indecl. — and)
 
 **Imagery, sound & craft:** The image is a measuring likeness: “like blazing fire, stood arrayed” — seats and gems does the picturing.
 

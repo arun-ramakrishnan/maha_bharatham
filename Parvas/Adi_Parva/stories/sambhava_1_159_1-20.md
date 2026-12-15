@@ -22,7 +22,7 @@ The counter-plot acquires hands: Vidura sends a specialist, and the mleccha-ridd
 
 **What happens:** The new agent: Vidura's suhṛt-kaścit (certain friend) — a khanakaḥ (miner), kuśalaḥ (skilled) — meets the Pāṇḍavān vivekte (in private): the rescue's workforce arrives through the plot's blind spot, seclusion.
 
-**Word-by-word:** विदुरस्य सुहृत्कश्चित्खनकः ("a certain friend of Vidura — a miner,") · कुशलः क्वचित् ("skilled — somewhere —") · विविक्ते पाण्डवान्राजन् ("in private — the Pāṇḍavas — O king,") · इदं वचनमब्रवीत् ("spoke this word")
+**Word-by-word:** विदुरस्य (gen. sg. m. of विदुर — of Vidura) · सुहृत् (nom. sg. m. of सुहृद् — a friend) · कश्चित् (nom. sg. m. of किम् — a certain) · खनकः (nom. sg. m. of खनक — a miner) · कुशलः (nom. sg. m. of कुशल — skilled) · क्वचित् (indecl. — somewhere) · विविक्ते (loc. sg. n. of विविक्त — in private) · पाण्डवान् (acc. pl. m. of पाण्डव — the Pāṇḍavas) · राजन् (voc. sg. m. of राजन् — O king) · इदम् (acc. sg. n. of इदम् — this) · वचनम् (acc. sg. n. of वचन — word) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke)
 
 > प्रहितो विदुरेणास्मि खनकः कुशलो ह्यहम्। पाण्डवानां प्रियं कार्यमिति किं करवाणि वः ॥ २ ॥
 
@@ -30,7 +30,7 @@ The counter-plot acquires hands: Vidura sends a specialist, and the mleccha-ridd
 
 **What happens:** The credential and the offer: "dispatched by Vidura (prahito Vidureṇāsmi) with the command — the priyam kāryam (welfare-work) of the Pāṇḍavas must be done — kiṃ karavāṇi vaḥ (what shall I do for you?)": labor placed at the victims' disposal.
 
-**Word-by-word:** प्रहितो विदुरेणास्मि ("dispatched by Vidura am I —") · खनकः कुशलो ह्यहम् ("a skilled miner indeed,") · पाण्डवानां प्रियं कार्यमिति ("'the welfare of the Pāṇḍavas must be done,'") · किं करवाणि वः ("what shall I do for you?")
+**Word-by-word:** प्रहितः (pp. nom. sg. m. of प्रहित — dispatched) · विदुरेण (instr. sg. m. of विदुर — by Vidura) · अस्मि (pres. 1 sg. of √अस् — am I) · खनकः (nom. sg. m. of खनक — a miner) · कुशलः (nom. sg. m. of कुशल — skilled) · हि (indecl. — indeed) · अहम् (nom. sg. of अस्मद् — I) · पाण्डवानाम् (gen. pl. m. of पाण्डव — of the Pāṇḍavas) · प्रियम् (nom. sg. n. of प्रिय — welfare) · कार्यम् (nom. sg. n. of कार्य — must be done) · इति (indecl. — thus) · किम् (indecl. — what) · करवाणि (pres. 1 sg. of √कृ — shall I do) · वः (dat. pl. of त्वद् — for you)
 
 > प्रच्छन्नं विदुरेणोक्तं प्रियं यन्म्ेच्छभाषया। त्वया च तत्तथेत्युक्तमेतद्धिश्वासकारणम् ॥ ३ ॥
 
@@ -38,7 +38,7 @@ The counter-plot acquires hands: Vidura sends a specialist, and the mleccha-ridd
 
 **What happens:** The password: the prachannam (secret) priyam (message) spoken mleccha-bhāṣayā (in the Mleccha tongue), answered tathā iti ("so be it") — "let this be your viśvāsa-kāraṇam (cause of trust) in me": the riddle of 1.157.21–26 now functions as cryptographic credential, sender and receiver mutually verified.
 
-**Word-by-word:** प्रच्छन्नं विदुरेणोक्तम् ("secretly by Vidura spoken —") · प्रियं यन्म्लेच्छभाषया ("the message in the Mleccha tongue,") · त्वया च तत्तथेत्युक्तम् ("which by you was answered 'so be it,'") · एतद्धिश्वासकारणम् ("let this be the trust-token")
+**Word-by-word:** प्रच्छन्नम् (indecl. — secretly) · विदुरेण (instr. sg. m. of विदुर — by Vidura) · उक्तम् (pp. nom. sg. n. of √वच् — spoken) · प्रियम् (nom. sg. n. of प्रिय — the message) · यत् (nom. sg. n. of यद् — which) · म्लेच्छभाषया (instr. sg. f. of म्लेच्छभाषा — in the Mleccha tongue) · त्वया (instr. sg. of त्वद् — by you) · च (indecl. — which) · तत् (nom. sg. n. of तद् — that) · तथा (indecl. — so be it) · इति (indecl. — thus) · उक्तम् (pp. nom. sg. n. of √वच् — answered) · एतत् (nom. sg. n. of एतद् — this) · विश्वासकारणम् (nom. sg. n. of विश्वासकारण — the trust-token)
 
 **Imagery, sound & craft:** the miner scene is built on professional nouns — khanakaḥ (digger), kuśalaḥ (skilled), vivekte (in private) — and one borrowed miracle: the mleccha-code, taught on an open road, returns as a passphrase only two parties alive could know; the craft turns the arc's most dangerous eavesdropping-risk into its most secure channel.
 
@@ -56,7 +56,7 @@ The ambush is given its appointment: the fourteenth of the dark fortnight, at th
 
 **What happens:** The appointment: kṛṣṇa-pakṣe (the dark fortnight), caturdaśyām (on the fourteenth), rātrāv asyām (on that night), Purocanaḥ pradāsyati (will set) hutāśanam (fire) at bhavanasya tava dvāri (your mansion's doorway): the murder scheduled to the moon.
 
-**Word-by-word:** कृष्णपक्षे चतुर्दश्याम् ("on the fourteenth of the dark fortnight,") · रात्रावस्यां पुरोचनः ("on that night — Purocana —") · भवनस्य तव द्वारि ("at your mansion's doorway,") · प्रदास्यति हुताशनम् ("will set the fire")
+**Word-by-word:** कृष्णपक्षे (loc. sg. m. of कृष्णपक्ष — on the dark fortnight) · चतुर्दश्याम् (loc. sg. f. of चतुर्दशी — on the fourteenth) · रात्रौ (loc. sg. f. of रात्रि — on that night) · अस्याम् (loc. sg. f. of इदम् — on that night) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana) · भवनस्य (gen. sg. n. of भवन — at your mansion's doorway) · तव (gen. sg. of त्वद् — your) · द्वारि (loc. sg. n. of द्वार — doorway) · प्रदास्यति (future 3 sg. of √दा — will set) · हुताशनम् (acc. sg. m. of हुताशन — the fire)
 
 > मात्रा सह प्रदग्धव्याः पाण्डवाः पुरुषर्षभाः। इति व्यवसितं तस्य धार्तराष्ट्रस्य दुर्मतेः ॥ ५ ॥
 
@@ -64,7 +64,7 @@ The ambush is given its appointment: the fourteenth of the dark fortnight, at th
 
 **What happens:** The resolve quoted: "the puruṣa-ṛṣabhāḥ (bulls among men) must be pradagdha-vyāḥ (burned) mātrā saha (with the mother)" — vyavasitam (the settled resolve) of the dhārtarāṣṭrasya durmateḥ (evil-minded son of Dhṛtarāṣṭra): even the conspirators' sentence is delivered verbatim.
 
-**Word-by-word:** मात्रा सह प्रदग्धव्याः ("must be burned — with the mother —") · पाण्डवाः पुरुषर्षभाः ("the Pāṇḍavas — bulls among men,") · इति व्यवसितं तस्य ("such is the settled resolve of him,") · धार्तराष्ट्रस्य दुर्मतेः ("the son of Dhṛtarāṣṭra — evil-minded")
+**Word-by-word:** मात्रा (instr. sg. f. of मातृ — with the mother) · सह (indecl. — together) · प्रदग्धव्याः (nom. pl. m. of प्रदग्धव्य — must be burned) · पाण्डवाः (nom. pl. m. of पाण्डव — the Pāṇḍavas) · पुरुषर्षभाः (nom. pl. m. of पुरुषर्षभ — bulls among men) · इति (indecl. — such) · व्यवसितम् (pp. nom. sg. n. of व्यवसित — the settled resolve) · तस्य (gen. sg. m. of तद् — of him) · धार्तराष्ट्रस्य (gen. sg. m. of धार्तराष्ट्र — the son of Dhṛtarāṣṭra) · दुर्मतेः (gen. sg. m. of दुर्मति — evil-minded)
 
 **Imagery, sound & craft:** the horror arrives as calendar-grammar: fortnight, fourteenth, night, doorway — the fire reduced to an entry in an almanac; the craft quotes the murder-plot in direct speech (iti… the resolve), so the victims hear their own death-sentence in the enemy's own words — the epic hands the audience the conspiracy's minutes.
 
@@ -82,7 +82,7 @@ Yudhiṣṭhira verifies the credential — and hands the stranger the family's 
 
 **What happens:** The recognition: satya-dhṛtiḥ (steadfast-in-truth) Yudhiṣṭhira answers — abhijānāmi (I recognize) you, saumya (gentle one), as Vidurasya suhṛdam (a true friend of Vidura): the password accepted, the stranger admitted.
 
-**Word-by-word:** उवाच तं सत्यधृतिः ("to him spoke the steadfast-in-truth,") · कुन्तीपुत्रो युधिष्ठिरः ("the son of Kuntī — Yudhiṣṭhira,") · अभिजानामि सौम्य त्वाम् ("I recognize you — O gentle one,") · सुहदं विदुरस्य वै ("as a true friend of Vidura indeed")
+**Word-by-word:** उवाच (perfect 3 sg. of √वच् — spoke) · तम् (acc. sg. m. of तद् — to him) · सत्यधृतिः (nom. sg. m. of सत्यधृति — the steadfast-in-truth) · कुन्तीपुत्रः (nom. sg. m. of कुन्तीपुत्र — the son of Kuntī) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · अभिजानामि (pres. 1 sg. of √ज्ञा — I recognize) · सौम्य (voc. sg. m. of सौम्य — O gentle one) · त्वाम् (acc. sg. of त्वद् — you) · सुहृदम् (acc. sg. m. of सुहृद् — as a true friend) · विदुरस्य (gen. sg. m. of विदुर — of Vidura) · वै (indecl. — indeed)
 
 > शुचिमाप्तं प्रियं चैव सदा च दृढभक्तिकम्। न विद्यते कवेः किंचिदविज्ञातं प्रयोजनम् ॥ ७ ॥
 
@@ -90,7 +90,7 @@ Yudhiṣṭhira verifies the credential — and hands the stranger the family's 
 
 **What happens:** The friend's dossier: śucim (pure), āptam (trustworthy), priyam (dear), dṛḍha-bhaktikam (ever steadfast in devotion) — and the sage's omniscience: na vidyate kaveḥ kiṃcit avijñātam prayojanam (no purpose unknown to the kaviḥ exists): Vidura's foresight certified as total.
 
-**Word-by-word:** शुचिमाप्तं प्रियं चैव ("pure, trustworthy, dear, and,") · सदा च दृढभक्तिकम् ("ever — steadfast in devotion,") · न विद्यते कवेः किंचित् ("nothing exists for the seer,") · अविज्ञातं प्रयोजनम् ("unknown — as purpose")
+**Word-by-word:** शुचिम् (acc. sg. m. of शुचि — pure) · आप्तम् (acc. sg. m. of आप्त — trustworthy) · प्रियम् (acc. sg. m. of प्रिय — dear) · च (indecl. — and) · एव (indecl. — indeed) · सदा (indecl. — ever) · च (indecl. — and) · दृढभक्तिकम् (acc. sg. m. of दृढभक्तिक — steadfast in devotion) · न (indecl. — nothing) · विद्यते (pres. 3 sg. of √विद् — exists) · कवेः (gen. sg. m. of कवि — for the seer) · किञ्चित् (nom. sg. n. of किम् — nothing) · अविज्ञातम् (pp. nom. sg. n. of अविज्ञात — unknown as purpose) · प्रयोजनम् (nom. sg. n. of प्रयोजन — purpose)
 
 > यथा तस्य तथा नस्त्वं निर्विशेषा वयं त्वयि। भवतश्च यथा तस्य पालयास्मान्यथा कविः ॥ ८ ॥
 
@@ -98,7 +98,7 @@ Yudhiṣṭhira verifies the credential — and hands the stranger the family's 
 
 **What happens:** The transfer of trust: yathā tasya tathā naḥ tvam (as you are to him, so to us) — nirviśeṣāḥ (without distinction) we are in you; bhavataś ca yathā tasya (and as you are his) — pālayāsmān (protect us) yathā kaviḥ (as the seer does): the family re-parented, for this hour, to a miner.
 
-**Word-by-word:** यथा तस्य तथा नस्त्वम् ("as you are to him — so to us,") · निर्विशेषा वयं त्वयि ("without distinction we [rest] in you,") · भवतश्च यथा तस्य ("and as you are his,") · पालयास्मान्यथा कविः ("protect us — as the seer does")
+**Word-by-word:** यथा (indecl. — as) · तस्य (gen. sg. m. of तद् — to him) · तथा (indecl. — so) · नः (dat. pl. of अस्मद् — to us) · त्वम् (nom. sg. of त्वद् — you are) · निर्विशेषाः (nom. pl. m. of निर्विशेष — without distinction) · वयम् (nom. pl. of अस्मद् — we) · त्वयि (loc. sg. of त्वद् — in you) · भवतः (gen. sg. of भवत् — and you are his) · च (indecl. — and) · यथा (indecl. — as) · तस्य (gen. sg. m. of तद् — his) · पालय (imperative 2 sg. of √पाल् — protect) · अस्मान् (acc. pl. of अस्मद् — us) · यथा (indecl. — as) · कविः (nom. sg. m. of कवि — the seer does)
 
 **Imagery, sound & craft:** the exchange is a ritual of recognition: dossier (pure, trusted, dear, devoted), omniscience-clause (nothing unknown to the seer), then the merger-formula (nirviśeṣāḥ — without distinction); the craft renders trust as legal adoption — the miner becomes Vidura's proxy and the family becomes his charge, one sentence of identity doing the work of months of acquaintance.
 
@@ -116,7 +116,7 @@ Yudhiṣṭhira states the plot plainly for the first time — and the armory co
 
 **What happens:** The open confession: idam śaraṇam āgneyam (this fiery refuge) — mad-artham iti me matiḥ (for my destruction, is my conviction) — vihitam (contrived) by Purocanaḥ dhārtarāṣṭrasya śāsanāt (at the son of Dhṛtarāṣṭra's command): the decode of 1.158.13 now spoken aloud to an ally, with the chain of command named to its top.
 
-**Word-by-word:** इदं शरणमाग्नेयम् ("this fiery refuge,") · मदर्थमिति मे मतिः ("for my destruction — is my conviction,") · पुरोचनेन विहितम् ("contrived by Purocana,") · धार्तराष्ट्रस्य शासनात् ("at the command of Dhṛtarāṣṭra's son")
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · शरणम् (nom. sg. n. of शरण — refuge) · आग्नेयम् (nom. sg. n. of आग्नेय — fiery) · मदर्थम् (dat. sg. m. of मदर्थ — for my destruction) · इति (indecl. — is) · मे (dat. sg. of अस्मद् — my) · मतिः (nom. sg. f. of मति — conviction) · पुरोचनेन (instr. sg. m. of पुरोचन — by Purocana) · विहितम् (pp. nom. sg. n. of √धा — contrived) · धार्तराष्ट्रस्य (gen. sg. m. of धार्तराष्ट्र — of Dhṛtarāṣṭra's son) · शासनात् (abl. sg. n. of शासन — at the command)
 
 > स पापः कोशवांश्चैव ससहायश्च दुर्मतिः। अस्मानपि च पापात्मा नित्यकालं प्रबाधते ॥ १० ॥
 
@@ -124,7 +124,7 @@ Yudhiṣṭhira states the plot plainly for the first time — and the armory co
 
 **What happens:** The tormentor's ledger: saḥ pāpaḥ (that wicked one), kośavān (well-treasured), sa-sahāyaḥ (with confederates), durmatiḥ (evil-minded) — asmān (us) nitya-kālam (at all times) prabādhate (he torments): the enemy described by resources and constancy, matching 1.158.45's audit.
 
-**Word-by-word:** स पापः कोशवांश्चैव ("that wicked one — well-treasured,") · ससहायश्च दुर्मतिः ("with confederates — evil-minded,") · अस्मानपि च पापात्मा ("us too — the sinful-souled one,") · नित्यकालं प्रबाधते ("at all times torments")
+**Word-by-word:** सः (nom. sg. m. of तद् — that) · पापः (nom. sg. m. of पाप — wicked one) · कोशवान् (nom. sg. m. of कोशवत् — well-treasured) · च (indecl. — and) · एव (indecl. — ) · ससहायः (nom. sg. m. of ससहाय — with confederates) · च (indecl. — ) · दुर्मतिः (nom. sg. m. of दुर्मति — evil-minded) · अस्मान् (acc. pl. of अस्मद् — us) · अपि (indecl. — too) · च (indecl. — and) · पापात्मा (nom. sg. m. of पापात्मन् — the sinful-souled one) · नित्यकालम् (acc. sg. m. of नित्यकाल — at all times) · प्रबाधते (pres. 3 sg. of √बाध् — torments)
 
 > स भवान्मोक्षयत्वस्मान्यब्रेनास्माद्द्धुताशनात्। अस्मास्विह हि दग्धेषु सकामः स्यात्सुयोधनः ॥ ११ ॥
 
@@ -132,7 +132,7 @@ Yudhiṣṭhira states the plot plainly for the first time — and the armory co
 
 **What happens:** The plea: "may you deliver (mokṣaya) us from this hutāśanāt (fire)"; for if we are dagdheṣu (burned) here — sākāmaḥ (his desire fulfilled) syāt (would be) Suyodhanaḥ: rescue framed as denial-of-service to the plot.
 
-**Word-by-word:** स भवान्मोक्षयत्वास्मान् ("may you deliver us,") · अग्नेर्नास्माद्दहुताशनात् ("from this fire — from the flame,") · अस्मास्विह हि दग्धेषु ("if we are burned here,") · सकामः स्यात्सुयोधनः ("Suyodhana would have his desire")
+**Word-by-word:** सः (nom. sg. m. of तद् — you) · भवान् (nom. sg. m. of भवत् — may you) · मोक्षयतु (imperative caus. 3 sg. of √मुच् — may deliver) · अस्मान् (acc. pl. of अस्मद् — us) · अग्नेः (abl. sg. m. of अग्नि — from this fire) · नः (gen. pl. of अस्मद् — from this flame) · अस्मासु (loc. pl. of अस्मद् — if we) · इह (indecl. — here) · हि (indecl. — if) · दग्धेषु (pp. loc. pl. m. of √दह् — are burned) · सकामः (nom. sg. m. of सकाम — would have his desire) · स्यात् (optative 3 sg. of √अस् — would be) · सुयोधनः (nom. sg. m. of सुयोधन — Suyodhana)
 
 > समृद्धमायुधागारमिदं तस्य दुरात्मनः। वप्रान्तं निष्रतीकारमाश्रित्येदं कृतं महत् ॥ १२ ॥
 
@@ -140,7 +140,7 @@ Yudhiṣṭhira states the plot plainly for the first time — and the armory co
 
 **Translation:** 'This well-stocked armory of that wicked-souled man has been built on a grand scale right against the base of the rampart, leaving no way of escape.
 
-**Word-by-word:** समृद्धमायुधागारमिदम् ("this well-stocked armory,") · तस्य दुरात्मनः ("of that wicked-souled one,") · वप्रान्तं निष्क्रान्तिकारम् ("at the rampart's base — without exit,") · आश्रित्येदं कृतं महत् ("abutting — grandly built")
+**Word-by-word:** समृद्धम् (pp. nom. sg. n. of समृद्ध — well-stocked) · आयुधागारम् (nom. sg. n. of आयुधागार — armory) · इदम् (nom. sg. n. of इदम् — this) · तस्य (gen. sg. m. of तद् — of that) · दुरात्मनः (gen. sg. m. of दुरात्मन् — wicked-souled one) · वप्रान्तम् (acc. sg. m. of वप्रान्त — at the rampart's base) · निष्क्रान्तिकारम् (acc. sg. m. of निष्क्रान्तिकार — without exit) · आश्रित्य (gerund of √श्रि — abutting) · इदम् (acc. sg. n. of इदम् — this) · कृतम् (pp. nom. sg. n. of √कृ — built) · महत् (nom. sg. n. of महद् — grandly)
 
 **Imagery, sound & craft:** the four verses close the arc's epistemology: conviction (matiḥ), torment (prabādhate), plea (mokṣaya), architecture (āyudhāgāram); the craft's masterstroke is the armory — the house stocked with weapons against its rampart, an arsenal guarding a pyre — which turns Vidura's "inspect the walls" into a floor-plan with exactly one blank space: the ground beneath.
 
@@ -158,7 +158,7 @@ The arc's prophecy board reaches its square: what Vidura foresaw is now dated, a
 
 **What happens:** The identification: idam tad aśubham (this is that very evil) — karm cikīrṣitam (deed intended) — prāg eva (beforehand) Viduro veda (Vidura knew), tena (therefore) asmān anvabodhayat (he instructed us): foreknowledge claimed as completed credential, the riddle retroactively certified as intelligence.
 
-**Word-by-word:** इदं तदशुभं नूनम् ("this is that very evil — truly,") · तस्य कर्म चिकीर्षितम् ("his deed — intended —") · प्रागेव विदुरो वेद ("beforehand Vidura knew,") · तेनास्मानन्वबोधयत् ("therefore he instructed us")
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · तत् (nom. sg. n. of तद् — that very) · अशुभम् (nom. sg. n. of अशुभ — evil) · नूनम् (indecl. — truly) · तस्य (gen. sg. m. of तद् — his) · कर्म (nom. sg. n. of कर्मन् — deed) · चिकीर्षितम् (pp. nom. sg. n. of चिकीर्षित — intended) · प्राक् (indecl. — beforehand) · एव (indecl. — beforehand) · विदुरः (nom. sg. m. of विदुर — Vidura) · वेद (perfect 3 sg. of √विद् — knew) · तेन (instr. sg. m. of तद् — therefore) · अस्मान् (acc. pl. of अस्मद् — us) · अन्वबोधयत् (imperfect caus. 3 sg. of √बुध् — he instructed)
 
 > सेयमापदनुप्राप्ता क्षत्ता यां दृष्टवान्पुरा। पुरोचनस्याविदितानस्मांस्त्वं प्रतिमोचय ॥ १४ ॥
 
@@ -166,7 +166,7 @@ The arc's prophecy board reaches its square: what Vidura foresaw is now dated, a
 
 **What happens:** The commissioning: sā iyam āpadā (this calamity) anuprāptā (has arrived) — yām (which) the kṣattā (Kṣattṛ — Vidura) dṛṣṭavān purā (foresaw of old) — "deliver (pratimocaya) us secretly, a-vijitān? — unknown to Purocana" (avidi-tān: unperceived): prophecy expired into emergency.
 
-**Word-by-word:** सेयमापदनुप्राप्ता ("this calamity has arrived,") · क्षत्ता यां दृष्टवान्पुरा ("which the Kṣattṛ foresaw of old,") · पुरोचनस्याविदितान् ("unknown to Purocana,") · अस्मांस्त्वं प्रतिमोचय ("us — do you deliver")
+**Word-by-word:** सा (nom. sg. f. of तद् — this) · इयम् (nom. sg. f. of इदम् — this calamity) · आपत् (nom. sg. f. of आपद् — calamity) · अनुप्राप्ता (pp. nom. sg. f. of अनुप्राप्ता — has arrived) · क्षत्ता (nom. sg. m. of क्षत्तृ — the Kṣattṛ) · याम् (acc. sg. f. of यद् — which) · दृष्टवान् (perfect 3 sg. of √दृश् — foresaw) · पुरा (indecl. — of old) · पुरोचनस्य (gen. sg. m. of पुरोचन — unknown to Purocana) · अविदितान् (pp. acc. pl. m. of अविदित — unknown) · अस्मान् (acc. pl. of अस्मद् — us) · त्वम् (nom. sg. of त्वद् — do you) · प्रतिमोचय (imperative caus. 2 sg. of √मुच् — deliver)
 
 **Imagery, sound & craft:** two verses are pure hinge-grammar: tad (that), prāk (before), purā (of old) against anuprāptā (arrived) — the tenses do the drama; the craft's precision is the double secrecy: deliver us secretly from the man who must not know — the rescue inherits the plot's own methods (concealment, timing, silence).
 
@@ -184,7 +184,7 @@ The escape route is built in public view: a moat dug for the town, a burrow dug 
 
 **What happens:** The work begins: saḥ tathā iti pratiśrutya (assenting "so be it" — echoing Yudhiṣṭhira's own reply to Vidura, 1.157.26), the khanakaḥ yatnam āsthitaḥ (applied himself diligently); under the pretext of utkiran (excavating) the parikhām (moat) — cakāra (made) ca mahā-bilam (a great burrow): public works as cover for the escape-shaft.
 
-**Word-by-word:** स तथेति प्रतिश्रुत्य ("assenting — 'so be it,'") · खनको यत्नमास्थितः ("the miner applied himself with effort,") · परिखामुत्खनन् ("excavating the moat — under that pretext,") · चकार च महाबिलम् ("he made a great burrow")
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तथा (indecl. — so be it) · इति (indecl. — thus) · प्रतिश्रुत्य (gerund of √श्रु — assenting) · खनकः (nom. sg. m. of खनक — the miner) · यत्नम् (acc. sg. m. of यत्न — with effort) · आस्थितः (pp. nom. sg. m. of √स्था — applied himself) · परिखाम् (acc. sg. f. of परिखा — the moat under that pretext) · उत्खनन् (pres. part. nom. sg. m. of √खन् — excavating) · चकार (perfect 3 sg. of √कृ — he made) · च (indecl. — and) · महाबिलम् (acc. sg. n. of महाबिल — a great burrow)
 
 > चक्रे च वेश्मनस्तस्य मध्ये नातिमहद्धिलम्। कपाटयुक्तमज्ञातं समं भूम्याश्च भारत ॥ १६ ॥
 
@@ -192,7 +192,7 @@ The escape route is built in public view: a moat dug for the town, a burrow dug 
 
 **What happens:** The trapdoor: in the veśmanas tasya madhye (mansion's very middle) he made — nāti-mahad bilam (a not-too-large burrow), kapaṭa-yuktam (fitted with a wooden trapdoor), ajñātam (unknown), samam bhūmyāḥ (level with the earth): the door of rescue measured to be invisible.
 
-**Word-by-word:** चक्रे च वेश्मनस्तस्य मध्ये ("he made — in the mansion's middle,") · नातिमहद्बिलम् ("a not-too-large burrow,") · कपाटयुक्तमज्ञातम् ("trapdoor-fitted — unknown,") · समं भूम्याश्च भारत ("level with the earth — O Bhārata")
+**Word-by-word:** चक्रे (perfect ātmane 3 sg. of √कृ — he made) · च (indecl. — and) · वेश्मनः (gen. sg. n. of वेश्मन् — in the mansion's middle) · तस्य (gen. sg. n. of तद् — of the mansion) · मध्ये (loc. sg. n. of मध्य — middle) · नातिमहत् (nom. sg. n. of नातिमहत् — a not-too-large) · बिलम् (acc. sg. n. of बिल — burrow) · कपाटयुक्तम् (acc. sg. n. of कपाटयुक्त — trapdoor-fitted) · अज्ञातम् (pp. acc. sg. n. of अज्ञात — unknown) · समम् (indecl. — level) · भूम्याः (gen. sg. f. of भूमि — with the earth) · च (indecl. — ) · भारत (voc. sg. m. of भरत — O Bhārata)
 
 > पुरोचनभयादेव व्यदधात्संवृतं मुखम्। स तस्य तु गृहद्धारि वसत्यशुभधीः सदा। तत्र ते सायुधाः सर्वें वसन्ति स्म क्षपां नृप ॥ १७ ॥
 
@@ -200,7 +200,7 @@ The escape route is built in public view: a moat dug for the town, a burrow dug 
 
 **What happens:** The siege inside: for Purocana-bhayāt (fear of Purocana) the opening is kept saṃvṛtam (covered) — for that aśubha-dhīḥ (evil-minded one) vasati (dwells) at the gṛha-dvāri (house-door) sadā (always); and there, sāyudhāḥ (fully armed), sarve (all of them) pass every kṣapām (night): a family sleeping armed behind a covered trapdoor while the jailer naps at the threshold.
 
-**Word-by-word:** पुरोचनभयादेव ("out of fear of Purocana indeed,") · व्यदधात्संवृतं मुखम् ("he kept the mouth covered,") · स तस्य तु गृहद्वारि ("and he at the house's doorway —") · वसत्यशुभधीः सदा ("that evil-minded one dwells always") · तत्र ते सायुधाः सर्वे ("there they — all — fully armed,") · वसन्ति स्म क्षपां नृप ("passed the nights — O king")
+**Word-by-word:** पुरोचनभयात् (abl. sg. n. of पुरोचनभय — out of fear of Purocana) · एव (indecl. — indeed) · व्यदधात् (imperfect caus. 3 sg. of √धा — he kept) · संवृतम् (pp. acc. sg. n. of संवृत — covered) · मुखम् (acc. sg. n. of मुख — the mouth) · सः (nom. sg. m. of तद् — he) · तस्य (gen. sg. n. of तद् — at the house's) · तु (indecl. — and) · गृहद्वारि (loc. sg. n. of गृहद्वार — doorway) · वसति (pres. 3 sg. of √वस् — dwells) · अशुभधीः (nom. sg. m. of अशुभधी — that evil-minded one) · सदा (indecl. — always) · तत्र (indecl. — there) · ते (nom. pl. m. of तद् — they) · सायुधाः (nom. pl. m. of सायुध — fully armed) · सर्वे (nom. pl. m. of सर्व — all) · वसन्ति (pres. 3 pl. of √वस् — passed) · स्म (indecl. — indeed) · क्षपाम् (acc. sg. f. of क्षपा — the nights) · नृप (voc. sg. m. of नृप — O king)
 
 **Imagery, sound & craft:** the block's geometry is a cross-section: the city's moat above ground (the pretext), the mahā-bilam below (the reality), the trapdoor level with the floor (the secret), the jailer at the door (the pressure), the armed sleepers beneath (the resistance); the craft's echo — tathā iti (1.159.15) answering jñātam iti (1.157.26) — makes the miner's assent the rescue's twin of the code's receipt.
 
@@ -218,7 +218,7 @@ The survivors' discipline in three strokes: hunt by day, smile while drowning in
 
 **What happens:** The daily discipline: by divā (day) the Pāṇḍaveyāḥ roam mṛgayām (the hunt) vanaāt vanam (forest to forest) — viśvastavad (as if trusting) while aviśvastāḥ (utterly distrusting), vañcayantaḥ (outwitting) Purocanam: the mask (1.158.38) worn as routine.
 
-**Word-by-word:** दिवा चरन्ति मृगयाम् ("by day they roam the hunt,") · पाण्डवेया वनाद्वनम् ("the sons of Pāṇḍu — forest to forest,") · विश्वस्तवदविश्वस्ताः ("as if trusting — utterly distrusting,") · वञ्चयन्तः पुरोचनम् ("outwitting Purocana")
+**Word-by-word:** दिवा (indecl. — by day) · चरन्ति (pres. 3 pl. of √चर् — they roam) · मृगयाम् (acc. sg. f. of मृगया — the hunt) · पाण्डवेयाः (nom. pl. m. of पाण्डवेय — the sons of Pāṇḍu) · वनात् (abl. sg. n. of वन — from forest) · वनम् (acc. sg. n. of वन — to forest) · विश्वस्तवत् (indecl. — as if trusting) · अविश्वस्ताः (nom. pl. m. of अविश्वस्त — utterly distrusting) · वञ्चयन्तः (pres. part. nom. pl. m. of √वञ्च् — outwitting) · पुरोचनम् (acc. sg. m. of पुरोचन — Purocana)
 
 > अतुष्टास्तुष्टवद्राजन्नूषुः परमविस्मिताः ॥ १९ ॥
 
@@ -226,7 +226,7 @@ The survivors' discipline in three strokes: hunt by day, smile while drowning in
 
 **What happens:** The inner state: atuṣṭāḥ (unsatisfied — unhappy) yet tuṣṭavat (appearing content), ūṣuḥ (they dwelt) parama-vismitāḥ (in utmost vigilance-and-amazement): the family's condition in five words — grief performed as pleasure, wonder as watchfulness.
 
-**Word-by-word:** अतुष्टास्तुष्टवद्राजन् ("unhappy — yet appearing content — O king,") · ऊषुः परमविस्मिताः ("they dwelt — in utmost vigilance and amazement")
+**Word-by-word:** अतुष्टाः (nom. pl. m. of अतुष्ट — unhappy) · तुष्टवत् (indecl. — yet appearing content) · राजन् (voc. sg. m. of राजन् — O king) · ऊषुः (perfect 3 pl. of √वस् — they dwelt) · परमविस्मिताः (nom. pl. m. of परमविस्मित — in utmost vigilance and amazement)
 
 > न चैनानन्वबुध्यन्त नरा नगरवासिनः। अन्यत्र विदुरामात्यात्तस्मात्खनकसत्तमात् ॥ २० ॥
 
@@ -234,7 +234,7 @@ The survivors' discipline in three strokes: hunt by day, smile while drowning in
 
 **What happens:** The sealed performance: none of the nagara-vāsinaḥ (town-dwelling men) anvabudhyanta (perceived) them — anyatra (except) the Vidura-āmātyāt (minister of Vidura), that khanaka-sattamāt (foremost of miners): the conspiracy's knowledge held by exactly two men outside the house.
 
-**Word-by-word:** न चैनानन्वबुध्यन्त ("and none perceived them,") · नरा नगरवासिनः ("the men dwelling in the town,") · अन्यत्र विदुरामात्यात् ("except the minister of Vidura,") · तस्मात्खनकसत्तमात् ("that foremost of miners")
+**Word-by-word:** न (indecl. — and none) · च (indecl. — and) · एनान् (acc. pl. m. of एनद् — them) · अन्वबुध्यन्त (imperfect 3 pl. of √बुध् — perceived) · नराः (nom. pl. m. of नर — the men) · नगरवासिनः (nom. pl. m. of नगरवासिन् — dwelling in the town) · अन्यत्र (indecl. — except) · विदुरामात्यात् (abl. sg. m. of विदुरामात्य — the minister of Vidura) · तस्मात् (abl. sg. m. of तद् — that) · खनकसत्तमात् (abl. sg. m. of खनकसत्तम — foremost of miners)
 
 **Imagery, sound & craft:** three verses of doublings: trusting/distrusting, unhappy/content, seen/unseen — every phrase a mask over its twin; the craft gives the city one more role in the arc's theatre of innocence: even now, loving them, it reads the performance perfectly and knows nothing.
 

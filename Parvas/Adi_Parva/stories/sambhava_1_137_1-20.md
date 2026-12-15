@@ -183,7 +183,7 @@ BORI CE apparatus: no BORI CE divergence placards in this range (KM ch. 137).
 
 **What happens:** "'Then Kausalyā this distressed son-grief-tormented, forest-to having-taken, blessing to-thee, let-us-go if thou deemest…'"
 
-**Word-by-word:** तत् (indecl. — therefore) · कौसल्याम् (acc. sg. f. — Kausalyā) · इमाम् (acc. sg. f. — this) · आर्ताम् (acc. sg. f. — distressed) · पुत्रशोकाभिपीडिताम् (acc. sg. f. — afflicted by grief for her son: पुत्र + शोक + अभिपीडित) · वनम् (acc. sg. n. — forest) · आदाय (gerund of ā-√dā — taking) · भद्रम् (nom. sg. n. — blessing) · ते (gen. sg. — to you) · गच्छावः (imper. 1 dual of √gam — let us go) · यदि (indecl. — if) · मन्यसे (pres. 2 sg. of √man — you think)
+**Word-by-word:** तत् (indecl. — therefore) · कौसल्याम् (acc. sg. f. — Kausalyā) · इमाम् (acc. sg. f. — this) · आर्ताम् (acc. sg. f. — distressed) · पुत्रशोकाभिपीडिताम् (acc. sg. f. — afflicted by grief for her son: पुत्र + शोक + अभिपीडित) · वनम् (acc. sg. n. — forest) · आदाय (gerund of ā-√dā — taking) · भद्रम् (nom. sg. n. — blessing) · ते (gen. sg. — to you) · गच्छावः (pres. 1 dual of √gam — let us go) · यदि (indecl. — if) · मन्यसे (pres. 2 sg. of √man — you think)
 
 **Imagery, sound & craft:** The invitation phrased as option — if you deem it right — doom offered as choice, the forest as the queens' shared refuge.
 

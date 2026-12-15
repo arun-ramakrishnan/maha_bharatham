@@ -31,7 +31,7 @@ The range opens at 1.230.21 with the sages — becoming lions, and again tigers,
 
 **What happens:** the sages is the mover at 1.230.21: “Becoming lions, and again tigers, and”, which puts lions tigers on the table.
 
-**Word-by-word:** सिंही (lioness) · भूत्वा (having become) · पुनर्व्याघ्री (again tigresses) · पुनश्चान्तर्हितावुभौं (and again both vanished) · तैस्तैरुपायैस्ती (by those several stratagems) · क्रूरावृषीन्दृष्ठा (the cruel ones, having seen the sages) · निजप्नतुः (the two slew)
+**Word-by-word:** सिंहौ (nom. du. m. — lions; printed सिंही) · भूत्वा (gerund of √भू — having become) · पुनः (indecl. — again) · व्याघ्रौ (nom. du. m. — tigers; printed व्याघ्री) · पुनः (indecl. — again) · च (indecl. — and; printed पुनश्चान्तर्हितावुभौं) · अन्तर्हितौ (nom. du. m. pp. of अन्तर्-√धा — vanished) · उभौ (nom. du. m. — both) · तैः (instr. pl. m. of तद् — by those) · तैः (instr. pl. m. of तद् — various) · उपायैः (instr. pl. m. — stratagems) · तौ (nom. du. m. of तद् — those two; printed ती) · क्रूरौ (nom. du. m. — cruel) · ऋषीन् (acc. pl. m. — sages; printed ऋषीन्दृष्ठा) · दृष्ट्वा (gerund of √दृश् — having seen) · निजघ्नतुः (perf. 3 du. of √हन् — slew; printed निजप्नतुः)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — lions and tigers in “Becoming lions, and again tigers, and”.
 
@@ -47,7 +47,7 @@ The range opens at 1.230.21 with the sages — becoming lions, and again tigers,
 
 **What happens:** 1.230.22 has the verse moves earth: “Deprived of sacrifice and Vedic study”.
 
-**Word-by-word:** निवृत्तयज्ञस्वाध्याया (with sacrifice and recitation ceased) · प्रनष्टनृपतिद्विजा (pra—forth- + naṣṭa—lost + nṛpati—‘lord of men’ + dvijā—twice-born) · उत्सन्नोत्सवयज्ञा (with festivals and sacrifices destroyed) · च (and) · बभूव (was / became) · वसुधा (producing wealth) · तदा (then)
+**Word-by-word:** निवृत्तयज्ञस्वाध्याया (nom. sg. f. — with sacrifice and Vedic study ceased: निवृत्त + यज्ञ + स्वाध्याय) · प्रनष्टनृपतिद्विजा (nom. sg. f. — with kings and brāhmaṇas destroyed: प्रनष्ट + नृपति + द्विज) · उत्सन्नोत्सवयज्ञा (nom. sg. f. — with festivals and rites lost: उत्सन्न + उत्सव + यज्ञ) · च (indecl. — and) · बभूव (perf. 3 sg. of √भू — became) · वसुधा (nom. sg. f. — earth) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The concrete detail is earth: “Deprived of sacrifice and Vedic study”.
 
@@ -63,7 +63,7 @@ The range opens at 1.230.21 with the sages — becoming lions, and again tigers,
 
 **What happens:** The verse opens with the gods in play — “Filled with cries of woe and” — before attention shifts to worship gods.
 
-**Word-by-word:** हाहाभूता (hā—alas + hā—alas + bhūtā—भू॑ति or) · भयार्ता (distressed with f°) · च (and) · निवृत्तविपणापणा (with buying and selling ceased) · निवृत्तदेवकार्या (ceasing from sacrificial rites) · च (and) · पुण्योद्धाहविवर्जिता (devoid of auspicious marriages)
+**Word-by-word:** हाहाभूता (nom. sg. f. — filled with cries of woe: हाहा + भूता) · भयार्ता (nom. sg. f. — stricken with terror: भय + आर्ता) · च (indecl. — and) · निवृत्तविपणापणा (nom. sg. f. — with markets and commerce ceased: निवृत्त + विपण + आपण) · निवृत्तदेवकार्या (nom. sg. f. — devoid of worship of the gods: निवृत्त + देव + कार्या) · च (indecl. — and) · पुण्योद्वाहविवर्जिता (nom. sg. f. — bereft of auspicious weddings: पुण्य + उद्वाह + विवर्जित; printed पुण्योद्धाहविवर्जिता)
 
 **Imagery, sound & craft:** What the eye lands on is worship and gods — “Filled with cries of woe and”.
 
@@ -79,7 +79,7 @@ The range opens at 1.230.21 with the sages — becoming lions, and again tigers,
 
 **What happens:** What moves at 1.230.24 is the verse with earth in hand: “With agriculture and cattle-tending halted, cities”.
 
-**Word-by-word:** निवृत्तकृषिगोरक्षा (ni—down- + vṛtta—turned + kṛṣi—the cultivation of the soil personified + gorakṣā—tending or breeding cattle) · विध्वस्तनगराश्रमा (containing ruined cities and hermitages) · अस्थिकङ्कालसंकीर्णा (strewn with bones and skeletons) · भूर्बभूवोग्रदर्शना (the earth became terrible to behold)
+**Word-by-word:** निवृत्तकृषिगोरक्षा (nom. sg. f. — with agriculture and cattle-tending halted: निवृत्त + कृषि + गोरक्ष) · विध्वस्तनगराश्रमा (nom. sg. f. — with cities and hermitages laid waste: विध्वस्त + नगर + आश्रम) · अस्थिकङ्कालसंकीर्णा (nom. sg. f. — strewn with bones and skeletons: अस्थि + कङ्काल + संकीर्णा) · भूः (nom. sg. f. of भू — earth) · बभूव (perf. 3 sg. of √भू — became; printed भूर्बभूवोग्रदर्शना) · उग्रदर्शना (nom. sg. f. — dreadful to behold: उग्र + दर्शना)
 
 **Imagery, sound & craft:** “With agriculture and cattle-tending halted, cities”: the visible furniture of the verse is earth.
 
@@ -95,7 +95,7 @@ The range opens at 1.230.21 with the sages — becoming lions, and again tigers,
 
 **What happens:** “With ancestral rites suspended and devoid” — so 1.230.25 sets the verse and world in motion.
 
-**Word-by-word:** निवृत्तपितृकार्यं (with ancestral rites stopped) · च (and) · निर्वषट्कारमङ्गलम् (nir—out- + vaṣaṭkāram—the exclamation V° + aṅgal—limb / body + am—not-) · जगत्प्रतिभयाकारं (jagat—world + pratibhayākāraṃ—having a formidable aspect) · दुष्पेक्ष्यमभवत्तदा (duṣp—in comp. for दुस् + ekṣyam—p. having looked at + abhavat—was / became + tadā—then)
+**Word-by-word:** निवृत्तपितृकार्यम् (nom. sg. n. — with ancestral rites suspended: निवृत्त + पितृ + कार्य; printed निवृत्तपितृकार्यं) · च (indecl. — and) · निर्वषट्कारमङ्गलम् (nom. sg. n. — devoid of the vaṣaṭ-call and auspicious blessings: निर् + वषट्कार + मङ्गल) · जगत् (nom. sg. n. — the world) · प्रतिभयाकारम् (nom. sg. n. — having a terrifying aspect: प्रतिभय + आकार; printed प्रतिभयाकारं) · दुष्पेक्ष्यम् (nom. sg. n. — unbearable to look upon: दुस् + पेक्ष्य) · अभवत् (imperf. 3 sg. of √भू — became; printed अभवत्तदा) · तदा (indecl. — then)
 
 **Imagery, sound & craft:** The picture hangs on world, set down in “With ancestral rites suspended and devoid”.
 
@@ -111,7 +111,7 @@ The range opens at 1.230.21 with the sages — becoming lions, and again tigers,
 
 **What happens:** Here Sunda moves (heaven): “The moon and sun, the planets”.
 
-**Word-by-word:** चन्द्रादित्यौ (moon and sun) · ग्रहास्तारा (grah—[ cf. Zd. gerep + ās—toward- + tārā—the pupil of the eye) · नक्षत्राणि (na—not + kṣa—a field + trāṇi—protected) · दिवौकसः (N. of a Yakṣa) · जम्मुर्विषादं (they went to despair) · तत्कर्म (tat—that + karma—deed) · दृष्ट्या (by sight / at the sight) · सुन्दोपसुन्दयोः (of Sunda and Upasunda)
+**Word-by-word:** चन्द्रादित्यौ (nom. du. m. — the moon and sun: चन्द्र + आदित्य) · ग्रहाः (nom. pl. m. — planets) · ताराः (nom. pl. m. — stars) · नक्षत्राणि (nom. pl. n. — lunar mansions) · दिवौकसः (nom. pl. m. — dwellers of heaven: दिव + ओकस्) · जग्मुः (perf. 3 pl. of √गम् — fell; printed जम्मुर्विषादं) · विषादम् (acc. sg. m. — dejection) · तत्कर्म (acc. sg. n. — that deed: तद् + कर्म) · दृष्ट्वा (gerund of √दृश् — on beholding; printed दृष्ट्या) · सुन्दोपसुन्दयोः (gen. du. m. — of Sunda and Upasunda: सुन्द + उपसुन्द)
 
 **Imagery, sound & craft:** Sound and surface meet in heaven: “The moon and sun, the planets”.
 
@@ -127,7 +127,7 @@ The range opens at 1.230.21 with the sages — becoming lions, and again tigers,
 
 **What happens:** 1.230.27 brings Having forward on quarters seat — “Having thus conquered all the quarters”.
 
-**Word-by-word:** एवं (thus) · सर्वा (all (f.)) · दिशो (direction) · दैत्यौ (the two daityas) · जित्वा (having conquered) · क्रूरेण (by the cruel one) · कर्मणा (by the deed) · निःसपत्नौ (without a rival (dual)) · कुरुक्षेत्रे (Kurukṣetra) · निवेशमभिचक्रतुः (ni—down- + vai—indeed + śam—in comp. for 2. शम् + abhi—toward- + ca—and + kratuḥ—desire)
+**Word-by-word:** एवम् (indecl. — thus) · सर्वाः (acc. pl. f. — all) · दिशः (acc. pl. f. of दिश् — quarters) · दैत्यौ (nom. du. m. — the two Daityas) · जित्वा (gerund of √जि — having conquered) · क्रूरेण (instr. sg. n. — cruel) · कर्मणा (instr. sg. n. of कर्मन् — by deed) · निःसपत्नौ (nom. du. m. — without a rival: निः + सपत्न) · कुरुक्षेत्रे (loc. sg. n. — in Kurukṣetra: कुरु + क्षेत्र) · निवेशम् (acc. sg. m. — seat) · अभिचक्रतुः (perf. 3 du. of अभि-√कृ — established)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — quarters and seat in “Having thus conquered all the quarters”.
 

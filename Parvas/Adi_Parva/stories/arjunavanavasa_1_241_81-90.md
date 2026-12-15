@@ -31,7 +31,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** Subhadrā is the mover at 1.241.81: “Ever intent upon proper arrangements, O”, which puts service on the table.
 
-**Word-by-word:** संविधानपरा (saṃ—together- + vi—apart- + dhā—in 2. तिरो-धा॑ + na—not + parā—a foreign country) · भद्रे (O gracious one) · भव (be! / become) · त्वं (you) · वशवर्तिनी (subject to his will)
+**Word-by-word:** संविधानपरा (nom. sg. f. of संविधानपरा — ever intent upon proper arrangements) · भद्रे (voc. sg. f. of भद्रा — O Bhadrā) · भव (imper. 2 sg. of √भू — remain) · त्वं (nom. sg. of त्वद् — you) · वशवर्तिनी (nom. sg. f. of वशवर्तिनी — devoted to his service)
 
 **Imagery, sound & craft:** Here the verse shows rather than tells — service in “Ever intent upon proper arrangements, O”.
 
@@ -47,7 +47,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** It is Vaiśampāyana who carries 1.241.82, on having instructed: “_ Having thus instructed both the”.
 
-**Word-by-word:** एवमादिश्य (having beginning with such a one) · भिक्षुं (the mendicant) · च (and) · भद्रां (Bhadrā (Subhadrā)) · च (and) · मधुसूदनः (Madhusūdana (Kṛṣṇa)) · ययौं (went) · शङ्कुप्रणादेन (uncertain) · भेरीणां (of kettledrums) · निस्वनेन (N. of Agni) · च (and)
+**Word-by-word:** एवम् (indecl. — thus) · आदिश्य (gerund of आ + √दिश् — having instructed) · भिक्षुं (acc. sg. m. of भिक्षु — the mendicant) · च (indecl. — and) · भद्रां (acc. sg. f. of भद्रा — Bhadrā) · च (indecl. — and) · मधुसूदनः (nom. sg. m. of मधुसूदन — Madhusūdana) · ययौ (printed ययौं, read ययौ; perf. 3 sg. of √या — departed) · शङ्कुप्रणादेन (instr. sg. m. of शङ्कुप्रणाद — to the blare of conches) · भेरीणां (gen. pl. f. of भेरी — of kettledrums) · निस्वनेन (instr. sg. m. of निस्वन — and the booming) · च (indecl. — and)
 
 **Imagery, sound & craft:** The concrete detail is having and instructed: “_ Having thus instructed both the”.
 
@@ -63,7 +63,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** The verse opens with the Yādava chiefs in play — “Then, reaching the island, the Kukuras” — before attention shifts to island dharma.
 
-**Word-by-word:** ततस्तु (then) · द्वीपमासाद्य (dvīpam—in comp. = °पिन् + āsādya—= आ-सादयितव्य above) · दानधर्मपरायणाः (devoted to gift and dharma) · उग्रसेनमुखाश्चान्ये (uncertain) · विजहुः (they abandoned) · कुकुरान्धकाः (the blind Kukura)
+**Word-by-word:** ततः (indecl. — then) · तु (indecl. — and) · द्वीपम् (acc. sg. m. of द्वीप — the island) · आसाद्य (gerund of आ + √सद् — reaching) · दानधर्मपरायणाः (nom. pl. m. of दानधर्मपरायणा — devoted to charity and dharma) · उग्रसेनमुखाः (nom. pl. m. of उग्रसेनमुखा — headed by Ugrasena) · च (indecl. — and) · अन्ये (nom. pl. m. of अन्य — others) · विजहुः (perf. 3 pl. of वि + √हा — gave themselves over to delight) · कुकुरान्धकाः (nom. pl. m. of कुकुरान्धक — the Kukuras and Andhakas)
 
 **Imagery, sound & craft:** What the eye lands on is island and dharma — “Then, reaching the island, the Kukuras”.
 
@@ -79,7 +79,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** What moves at 1.241.84 is Vaiśampāyana with amid resounding in hand: “amid the resounding beat of war-drums”.
 
-**Word-by-word:** पटहानां (beginning) · प्रणादैश्च (praṇ—forth- + ādaiś—Ā. only p. pr + ca—and) · भेरीणां (of kettledrums) · निस्वनेन (N. of Agni) · च (and) · सप्तयोजनविस्तार (sapta—ifc + yo—who + jana—people + vistāra—becoming large or great) · आयतो (stretched) · दशयोजनम् (daśa—ifc. for °शा + yo—who + janam—people)
+**Word-by-word:** पटहानां (gen. pl. m. of पटह — war-drums) · प्रणादैः (instr. pl. m. of प्रणाद — resounding beat) · च (indecl. — and) · भेरीणां (gen. pl. f. of भेरी — kettledrums) · निस्वनेन (instr. sg. m. of निस्वन — roar) · च (indecl. — and) · सप्तयोजनविस्तारः (nom. sg. m. of सप्तयोजनविस्तार — seven yojanas in breadth) · आयतः (pp. nom. sg. m. of आ + √यम् — extended) · दशयोजनम् (nom. sg. n. of दशयोजन — ten yojanas)
 
 **Imagery, sound & craft:** “amid the resounding beat of war-drums”: the visible furniture of the verse is amid and resounding.
 
@@ -95,7 +95,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** “was that great island, adorned with” — so 1.241.85 sets the brothers and island mountains in motion.
 
-**Word-by-word:** बभूव (was / became) · स (he / that) · महाद्ीपः (mah—[ cf. Gk. μέγ-ας + ādīp—Caus. P. -दीपयति + aḥ—not-) · सपर्वतमहावनः (sa—he / that + parva—in comp. for °वन् + tam—him / that + ahā—the serpent of the sky + vanaḥ—forest) · सेतुपुष्करिणीजालैराक्रीडः (uncertain) · सर्वसात्वताम् (sarva—all + sā—she / that + tvat—in comp. for 2. त्व॑ + ām—toward-)
+**Word-by-word:** बभूव (perf. 3 sg. of √भू — was) · सः (nom. sg. m. of तद् — that) · महाद्वीपः (printed महाद्ीपः, read महाद्वीपः; nom. sg. m. of महाद्वीप — great island) · सपर्वतमहावनः (nom. sg. m. of सपर्वतमहावन — adorned with mountains and vast forests) · सेतुपुष्करिणीजालैः (instr. pl. n. of सेतुपुष्करिणीजाल — with networks of causeways and lotus-ponds) · आक्रीडः (nom. sg. m. of आक्रीड — a pleasure-ground) · सर्वसात्वतां (gen. pl. m. of सर्वसात्वत — of all the Sātvatas)
 
 **Imagery, sound & craft:** The picture hangs on island and mountains, set down in “was that great island, adorned with”.
 
@@ -111,7 +111,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** Here Kṛṣṇa was (delight): “With throngs of stepped wells, pools”.
 
-**Word-by-word:** वापीपल्वलस्वैश्च (vāpī—any pond + palvalas—[ cf. Gk. πηλός + vaiś—indeed + ca—and) · काननैश्च (kā—who? (f.) + na—not + naiś—Vṛddhi form of निश् + ca—and) · मनोरमैः (mano—in comp. for मनस् + ramaiḥ—pleasing) · वासुदेवस्य (of Vāsudeva) · क्रीडार्थं (krīḍār—sport + thaṃ—aspirate of the preceding letter) · योग्यः (preparation) · सर्वप्रहर्षतः (sarva—all + pra—forth- + harṣat—joy + aḥ—not-)
+**Word-by-word:** वापीपल्वलस्वैः (instr. pl. n. of वापीपल्वलस्व — with stepped wells and pools of its own) · च (indecl. — and) · काननैः (instr. pl. n. of कानन — enchanting groves) · च (indecl. — and) · मनोरमैः (instr. pl. n. of मनोरम — enchanting) · वासुदेवस्य (gen. sg. m. of वासुदेव — Vāsudeva’s) · क्रीडार्थं (acc. sg. m. of क्रीडार्थ — for sport) · योग्यः (nom. sg. m. of योग्य — fit) · सर्वप्रहर्षतः (nom. sg. m. of सर्वप्रहर्षत? — filled with every delight)
 
 **Imagery, sound & craft:** Sound and surface meet in delight: “With throngs of stepped wells, pools”.
 
@@ -127,7 +127,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** 1.241.87 brings the Yādava chiefs forward on island heaven — “Dear to the Kukuras, Andhakas, and”.
 
-**Word-by-word:** कुकुरान्धकवृष्णीनां (kukurān—N. of a plant and perfume + dhaka—nom. fr. दघ् or दह् + vṛṣṇīnāṃ—of the Vṛṣṇis) · तथा (so / thus) · प्रियकरस्तदा (pri—forth- + ya—who / which + karas—a deed + tadā—then) · बभूव (was / became) · परमोपेतस्रिविष्टप (uncertain) · इवापरः (ivā—like + paraḥ—in comp. for °रस्)
+**Word-by-word:** कुकुरान्धकवृष्णीनां (gen. pl. m. of कुकुरान्धकवृष्णि — to the Kukuras, Andhakas, and Vṛṣṇis) · तथा (indecl. — thus) · प्रियकरः (nom. sg. m. of प्रियकर — dear) · तदा (indecl. — then) · बभूव (perf. 3 sg. of √भू — became) · परमोपेतः (nom. sg. m. of परमोपेत — supremely endowed) · त्रिविष्टप (nom. sg. n. of त्रिविष्टप — heaven) · इव (indecl. — like) · अपरः (nom. sg. m. of अपर — a second)
 
 **Imagery, sound & craft:** The likeness “like a second heaven” fixes island and heaven in the mind rather than stating it bare.
 
@@ -143,7 +143,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** the Yādava chiefs moves dharma joy (1.241.88): “For thirty-four days and nights, devoted”.
 
-**Word-by-word:** चतुस्तरिंशदहोरात्रं (uncertain) · दानधर्मपरायणाः (devoted to gift and dharma) · उग्रसेनमुखाः (uncertain) · सर्वे (all) · विजहुः (they abandoned) · कुकुरान्धकाः (the blind Kukura)
+**Word-by-word:** चतुस्तरिंशदहोरात्रं (acc. sg. n. of चतुस्तरिंशदहोरात्र — for thirty-four days and nights) · दानधर्मपरायणाः (nom. pl. m. of दानधर्मपरायणा — devoted to charity and dharma) · उग्रसेनमुखाः (nom. pl. m. of उग्रसेनमुखा — headed by Ugrasena) · सर्वे (nom. pl. m. of सर्व — all) · विजहुः (perf. 3 pl. of वि + √हा — sported) · कुकुरान्धकाः (nom. pl. m. of कुकुरान्धक — the Kukuras and Andhakas)
 
 **Imagery, sound & craft:** The concrete detail is dharma and joy: “For thirty-four days and nights, devoted”.
 
@@ -159,7 +159,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** The move at 1.241.89 is Vaiśampāyana's — “Adorned with varied garlands and ornaments”.
 
-**Word-by-word:** विचित्रमाल्याभरणाश्चित्रगन्धानुलेपनाः (uncertain) · विहाराभिगताः (vihārā—arrangement or disposition + bhi—aspirate of ब + gatāḥ—gone) · सर्वे (all) · यादवा (Yādava) · हर्षसंयुताः (harṣa—joy + saṃ—together- + yutāḥ—uniting)
+**Word-by-word:** विचित्रमाल्याभरणाः (nom. pl. m. of विचित्रमाल्याभरणा — adorned with varied garlands and ornaments) · चित्रगन्धानुलेपनाः (nom. pl. m. of चित्रगन्धानुलेपना — anointed with fragrant pastes) · विहाराभिगताः (nom. pl. m. of विहाराभिगता — gave themselves over to pleasure-excursions) · सर्वे (nom. pl. m. of सर्व — all) · यादवाः (nom. pl. m. of यादव — the Yādavas) · हर्षसंयुताः (nom. pl. m. of हर्षसंयुता — filled with gladness)
 
 **Imagery, sound & craft:** What the eye lands on is ornaments and gladness — “Adorned with varied garlands and ornaments”.
 
@@ -175,7 +175,7 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **What happens:** At 1.241.90, Subhadrā moves — “Meanwhile, once the bull of the” — and the turn falls on dance song.
 
-**Word-by-word:** सुनृत्तगीतवादित्रै (uncertain) · रममाणास्तदाऽभवन् (uncertain) · प्रतियाते (prati—against- + yā—who / which (f.) + te—they / your) · दशार्हाणामृषभे (O bull of the Daśārhas) · शार्द्रधन्वनि (uncertain) · सुभद्रोद्धाहनं (uncertain) · पार्थः (Pārtha (Arjuna)) · प्राप्तकालममन्यत (prāpta—reached + kāla—time + maman—my + yata—which / that)
+**Word-by-word:** सुनृत्तगीतवादित्रैः (instr. pl. n. of सुनृत्तगीतवादित्र — in fine dance, song, and instrumental music) · रममाणाः (pres. part. nom. pl. m. of √रम् — delighting) · तदा (indecl. — then) · अभवन् (imperf. 3 pl. of √भू — became) · प्रतियाते (loc. sg. m. of प्रतियात — once had departed) · दशार्हाणाम् (gen. pl. m. of दशार्ह — of the Daśārhas) · ऋषभे (loc. sg. m. of ऋषभ — the bull) · शार्ङ्गधन्वनि (loc. sg. m. of शार्ङ्गधन्वन् — wielder of the Śārṅga bow) · सुभद्रोद्वाहनं (printed सुभद्रोद्धाहनं, read सुभद्रोद्वाहनं; acc. sg. n. of सुभद्रोद्वाहन — carrying off and wedding Subhadrā) · पार्थः (nom. sg. m. of पार्थ — Pārtha) · प्राप्तकालम् (acc. sg. m. of प्राप्तकाल — the appointed hour had arrived) · अमन्यत (imperf. 3 sg. middle of √मन् — judged)
 
 **Imagery, sound & craft:** “Meanwhile, once the bull of the”: the visible furniture of the verse is dance and song.
 

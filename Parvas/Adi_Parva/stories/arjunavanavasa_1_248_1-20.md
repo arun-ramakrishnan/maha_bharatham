@@ -18,7 +18,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Vaiśampāyana said: Dwelling in Indraprastha, they subdued other monarchs at the command of King Dhṛtarāṣṭra and of Bhīṣma, son of Śantanu.
 
 **What happens:** Vaiśampāyana is put into motion: “Dwelling in Indraprastha, they subdued other monarchs at the command of King Dhṛtarāṣṭra and of Bhīṣma….”
-**Word-by-word:** इन्द्रप्रस्थे — Indraprastha (voc., du., n.) · वसन्तस्ते — ‘brilliant ’, spring , etc. etc (voc., sg., m.) + a dependent, vassal (voc., sg., m.) · जघुरन्यान्नराधिपान्। — the 3rd palatal letter (voc., sg., n.) + 1. घवते , to utter or produce a peculiar sound (nom., sg., m.) + occasionally अन , the substitute for 3. अ , or अ privative (bened., sg., active) + lord of men (acc., pl., m.) · राज्ञः — of the king · शान्तनवस्य — calmed; pacified (voc., participle, sg.) + mf n. new, fresh, recent, young, modern , etc. etc (gen., sg., m.) · च — and
+**Word-by-word:** इन्द्रप्रस्थे (loc. sg. n. of इन्द्रप्रस्थ — Dwelling in Indraprastha) · वसन्तः (pres. part. nom. pl. m. of √वस् — Dwelling) · ते (nom. pl. m. of तद् — they) · जघ्नुः (printed जघुर, read जघ्नुः; perf. 3 pl. of √हन् — subdued) · अन्यान् (acc. pl. m. of अन्य — other) · नराधिपान् (acc. pl. m. of नराधिप — monarchs) · शासनात् (abl. sg. n. of शासन — at the command) · धृतराष्ट्रस्य (gen. sg. m. of धृतराष्ट्र — of Dhṛtarāṣṭra) · राज्ञः (gen. sg. m. of राजन् — King) · शान्तनवस्य (gen. sg. m. of शान्तनव — of Bhīṣma, son of Śantanu) · च (indecl. — and)
 
 **Imagery, sound & craft:** Concrete detail carries it: “Dwelling in Indraprastha, they subdued other monarchs at the command of King Dhṛtarāṣṭra and of Bhīṣma…” — the exchange itself is the action.
 
@@ -33,7 +33,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Taking refuge in Dharmarāja, whose marks and deeds were wholly auspicious, the entire world dwelt in happiness, as embodied beings dwell within their own bodies.
 
 **What happens:** The point is not abstract—Yudhiṣṭhira acts here: “Taking refuge in Dharmarāja, whose marks and deeds were wholly auspicious, the entire world dwelt in….”
-**Word-by-word:** आश्रित्य — the second vowel of the alphabet corresponding to the a in far (indecl.) + to lean on, rest on, recline against , cling to , be supported or fixed or depend on, abide… · धर्मराजानं — ‘id.’, of Yudhi-ṣṭhira (acc., sg., m.) · पुण्यलक्षणकर्माणं — cleaning, purifying (voc., du., n.) + a bad, inauspicious sign (voc., sg., n.) + action/rite (acc., sg., m.) · स्वदेहमिव — 1. सवति , °ते , to go, move (indecl.) + ‘bodiless’, the god of love (acc., sg., m.) + like, in the same manner as (indecl.) · देहिनः — having a body, corporeal (voc., pl., m.)
+**Word-by-word:** आश्रित्य (gerund of आ + √श्रि — Taking refuge in) · धर्मराजानं (acc. sg. m. of धर्मराज — Dharmarāja) · सर्वलोकः (nom. sg. m. of सर्वलोक — the entire world) · अवसत् (imperf. 3 sg. of √वस् — dwelt) · सुखम् (acc. sg. n. of सुख — in happiness) · पुण्यलक्षणकर्माणं (acc. sg. m. of पुण्यलक्षणकर्मन् — whose marks and deeds were wholly auspicious) · स्वदेहम् (acc. sg. n. of स्वदेह — their own bodies) · इव (indecl. — as) · देहिनः (nom. pl. m. of देहिन् — embodied beings)
 
 **Imagery, sound & craft:** The sense-field is sharply physical: “Taking refuge in Dharmarāja, whose marks and deeds were wholly auspicious, the entire world dwelt in…” — the exchange itself is the action.
 
@@ -48,7 +48,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** O bull of the Bharatas, he cultivated dharma, kāma, and artha in equal measure, honoring them like three kinsmen equal to himself, as a master of polity honors his peers.
 
 **What happens:** The line makes Yudhiṣṭhira/Dharmarāja concrete: “O bull of the Bharatas, he cultivated dharma, kāma, and artha in equal measure, honoring them….”
-**Word-by-word:** स — he · समं — in like manner, alike, equally, similarly, etc. etc (indecl.) · धर्मकामार्थान्सिषेवे — virtue, pleasure, and wealth (acc., pl., m.) + to dwell or stay near or in (pres., sg., middle) · भरतर्षभ। — bull among Bharatas · त्रीनिवात्मसमान्बन्धून्नीतिमानिव — त्र॑यस् f. तिस्र॑स् n. त्री॑णि 3 etc (acc., pl., n.) + or (indecl.) + equal to one's self (acc., pl., m.) + connection, relation, association, etc. etc (acc., pl., m.) + leading or bringing, guidance, management (acc., sg., f.) + occasionally अन , the substitute for 3. अ , or अ privative (du., active)
+**Word-by-word:** स (nom. sg. m. of तद् — he) · समं (indecl. — in equal measure) · धर्मकामार्थान् (acc. pl. m. of धर्मकामार्थ — dharma, kāma, and artha) · सिषेवे (perf. 3 sg. middle of √सेव् — cultivated) · भरतर्षभ (voc. sg. m. of भरतर्षभ — O bull of the Bharatas) · त्रीन् (acc. pl. m. of त्रि — them three) · इव (indecl. — like) · आत्मसमान् (acc. pl. m. of आत्मसम — equal to himself) · बन्धून् (acc. pl. m. of बन्धु — kinsmen) · नीतिमान् (nom. sg. m. of नीतिमत् — a master of polity) · इव (indecl. — as) · मानयन् (pres. part. caus. nom. sg. m. of √मान् — honoring)
 
 **Imagery, sound & craft:** The line works through touch and scale: “O bull of the Bharatas, he cultivated dharma, kāma, and artha in equal measure, honoring them…”; the exchange itself is the action.
 
@@ -63,7 +63,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Among those three—dharma, artha, and kāma—equally apportioned as though embodied upon earth, the king shone forth as a fourth.
 
 **What happens:** The range turns on this move by Yudhiṣṭhira/Dharmarāja: “Among those three—dharma, artha, and kāma—equally apportioned as though embodied upon earth, the king shone forth….”
-**Word-by-word:** तेषां — of them · समविभक्तानां — divided, equally, symmetrical (gen., pl., f.) · क्षितौ — earth (loc., sg., f.) · देहवतामिव। — furnished with a b° , embodied (gen., pl., f.) + like, in the same manner as (indecl.) · बभौ — shone · धर्मार्थकामानां — bearer, supporter, arranger (nom., sg., n.) + utility and desire, wealth and pleasure (gen., pl., f.) · इव — like, in the same manner as (indecl.) · पार्थिवः — king
+**Word-by-word:** तेषां (gen. pl. m. of तद् — Among those three) · समविभक्तानां (gen. pl. m. of समविभक्त — equally apportioned) · क्षितौ (loc. sg. f. of क्षिति — upon earth) · देहवताम् (gen. pl. m. of देहवत् — embodied) · इव (indecl. — as though) · बभौ (perf. 3 sg. of √भा — shone forth) · धर्मार्थकामानां (gen. pl. m. of धर्मार्थकाम — dharma, artha, and kāma) · चतुर्थः (nom. sg. m. of चतुर्थ — a fourth) · इव (indecl. — as) · पार्थिवः (nom. sg. m. of पार्थिव — the king)
 
 **Imagery, sound & craft:** Sound and motion dominate: “Among those three—dharma, artha, and kāma—equally apportioned as though embodied upon earth, the king shone forth…” — the exchange itself is the action.
 
@@ -78,7 +78,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** The virtuous subjects obtained in that lord of men a supreme student of the Vedas, a performer of great sacrifices, and a steadfast protector.
 
 **What happens:** What changes belongs to Yudhiṣṭhira/Dharmarāja: “The virtuous subjects obtained in that lord of men a supreme student of the Vedas, a….”
-**Word-by-word:** अध्येतारं — a student, reader (acc., sg., m.) · परं — supreme; after · वेदान्प्रयोक्तारं — Veda; knowledge (acc., pl., m.) + a hurler, shooter (acc., sg., m.) · महाध्वरे। — a great sacrifice (loc., sg., m.) · रक्षितारं — one who guards or protects, a guard, protector, watch, sentinel (acc., sg., m.) · तं — him; it
+**Word-by-word:** अध्येतारं (acc. sg. m. of अध्येतृ — a supreme student) · परं (acc. sg. m. of पर — supreme) · वेदान् (acc. pl. m. of वेद — of the Vedas) · प्रयोक्तारं (acc. sg. m. of प्रयोक्तृ — a performer) · महाध्वरे (loc. sg. m. of महाध्वर — of great sacrifices) · रक्षितारं (acc. sg. m. of रक्षितृ — a protector) · शुभौः (printed शुभौ; nom. pl. m. of शुभ — the virtuous) · लोकान् (printed ...ल्लोकाँल्, read लोकान्; acc. pl. m. of लोक — subjects) · लेभिरे (perf. 3 pl. middle of √लभ् — obtained) · तं (acc. sg. m. of तद् — in that) · जनाधिपम् (acc. sg. m. of जनाधिप — lord of men)
 
 **Imagery, sound & craft:** The image is material rather than ornamental: “The virtuous subjects obtained in that lord of men a supreme student of the Vedas, a…”; ritual speech and material carry the argument.
 
@@ -93,7 +93,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Through that protector of the earth, royal fortune found a firm foundation, intellect found its highest goal, and dharma in its entirety grew ever stronger.
 
 **What happens:** Here the narrator narrows to Yudhiṣṭhira/Dharmarāja: “Through that protector of the earth, royal fortune found a firm foundation, intellect found its highest….”
-**Word-by-word:** अधिष्ठानवती — standing by, being at hand, approach (voc., sg., n.) + an affix added to words to imply likeness or resemblance, and generally translatable by… (nom., sg., f.) · लक्ष्मीः — a mark, sign, token (nom., sg., f.) · परायणवती — occupying the principal point, most elevated (voc., du., n.) · धर्मस्तेनासीत्पृथिवीक्षिताम् — bearer, supporter, arranger (nom., sg., n.) + a thief, robber, etc. etc (voc., sg., m.) + Ah! Oh! etc (perf., sg., active) + dwelling on or ruling over the e° (gen., pl., f.)
+**Word-by-word:** अधिष्ठानवती (nom. sg. f. of अधिष्ठानवती — found a firm foundation) · लक्ष्मीः (nom. sg. f. of लक्ष्मी — royal fortune) · परायणवती (nom. sg. f. of परायणवती — found its highest goal) · मतिः (nom. sg. f. of मति — intellect) · वर्धमानः (pres. part. middle nom. sg. m. of √वृध् — grew ever stronger) · अखिलः (nom. sg. m. of अखिल — in its entirety) · धर्मः (nom. sg. m. of धर्म — dharma) · तेन (instr. sg. m. of तद् — Through that protector) · आसीत् (imperf. 3 sg. of √अस् — was) · पृथिवीक्षितां (gen. pl. m. of पृथिवीक्षित् — of the earth)
 
 **Imagery, sound & craft:** The visible field is organized by contrast: “Through that protector of the earth, royal fortune found a firm foundation, intellect found its highest…” — the exchange itself is the action.
 
@@ -108,7 +108,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Surrounded by his four brothers, the king shone with surpassing splendor, like a great sacrifice extended by the four Vedas in active ritual employment.
 
 **What happens:** The action begins with Yudhiṣṭhira/Dharmarāja: “Surrounded by his four brothers, the king shone with surpassing splendor, like a great sacrifice extended….”
-**Word-by-word:** भ्रातृभिः — a brother , etc. etc (instr., pl., m.) · सहितो — together with · राजा — king · चतुर्भिरधिकं — °त्वा॑रस् m. , °त्वा॑रि n. , 4 (instr., pl., n.) + exceedingly, too much (indecl.) · बभौ। — shone · वेदैरिव — Veda; knowledge (instr., pl., n.) + like, in the same manner as (indecl.) · महाध्वरः — a great sacrifice (nom., sg., m.)
+**Word-by-word:** भ्रातृभिः (instr. pl. m. of भ्रातृ — by his brothers) · सहितः (pp. nom. sg. m. of सहित — surrounded) · राजा (nom. sg. m. of राजन् — the king) · चतुर्भिः (instr. pl. m. of चतुर् — four) · अधिकं (indecl. — with surpassing splendor) · बभौ (perf. 3 sg. of √भा — shone) · प्रयुज्यमानैः (pres. part. pass. instr. pl. m. of प्र + √युज् — in active ritual employment) · विततः (pp. nom. sg. m. of वि + √तन् — extended) · वेदैः (instr. pl. m. of वेद — by the Vedas) · इव (indecl. — like) · महाध्वरः (nom. sg. m. of महाध्वर — a great sacrifice)
 
 **Imagery, sound & craft:** The verse measures the scene bodily: “Surrounded by his four brothers, the king shone with surpassing splendor, like a great sacrifice extended…” — ritual speech and material carry the argument.
 
@@ -123,7 +123,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Foremost Brāhmaṇas headed by Dhaumya, peers of Bṛhaspati, attended upon him on every side, as the immortals wait upon Prajāpati.
 
 **What happens:** The field of choices tightens around Dhaumya: “Foremost Brāhmaṇas headed by Dhaumya, peers of Bṛhaspati, attended upon him on every side, as the….”
-**Word-by-word:** तं — him; it · तु — but (indecl.) · धौम्यादयो — Dhaumya (sg., m.) + iron, metal, etc (nom., sg., n.) · विप्राः — Brahmins · परिवार्योपतस्थिरे। — round, around, about, round about (indecl.) + watery, aquatic (nom., nominal derivative, sg.) + away, off, back (indecl.) + to stand, stand firmly, station one's self, stand upon, get upon, take up a position on… (pres., pl., middle) · बृहस्पतिसमा — equal to Bṛ° , like Bṛ° (nom., sg., f.) · प्रजापतिमिवामराः — ‘lord of creatures’, of Savitṛ , Soma , Agni , Indra etc (acc., sg., m.) + like, in the same manner as (indecl.) + the residence of Indra (voc., pl., f.)
+**Word-by-word:** तं (acc. sg. m. of तद् — him) · तु (indecl. — but) · धौम्यादयः (nom. pl. m. of धौम्यादि — headed by Dhaumya) · विप्राः (nom. pl. m. of विप्र — Brāhmaṇas) · परिवार्य (gerund of परि + √वृ — attending on every side) · उपतस्थिरे (perf. 3 pl. middle of उप + √स्था — attended upon) · बृहस्पतिसमाः (printed बृहस्पतिसमा, read बृहस्पतिसमाः; nom. pl. m. of बृहस्पतिसम — peers of Bṛhaspati) · मुख्याः (nom. pl. m. of मुख्य — Foremost) · प्रजापतिम् (acc. sg. m. of प्रजापति — Prajāpati) · इव (indecl. — as) · अमराः (nom. pl. m. of अमर — the immortals)
 
 **Imagery, sound & craft:** The image turns quantity into pressure: “Foremost Brāhmaṇas headed by Dhaumya, peers of Bṛhaspati, attended upon him on every side, as the…”; the exchange itself is the action.
 
@@ -138,7 +138,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** In Dharmarāja, spotless as the full moon, both the eyes and the hearts of the subjects took equal delight in overflowing affection.
 
 **What happens:** The verse tracks Yudhiṣṭhira through consequence: “In Dharmarāja, spotless as the full moon, both the eyes and the hearts of the subjects….”
-**Word-by-word:** धर्मराजे — ‘king of justice’, of Yama (dat., sg., m.) · ह्यतिप्रीत्या — indeed; for (indecl.) + ind (indecl.) + in a state of joyful excitement, gladly, with joy (indecl.) · पूर्णचन्द्र — the full moon (voc., sg., m.) · इवामले। — like, in the same manner as (indecl.) + of the goddess Lakṣmī (acc., du., f.) · प्रजानां — subjects/offspring (gen., pl., f.) · रेमिरे — rejoiced/dwelt · नेत्राणि — a leader, guide (voc., pl., n.) · हृदयानि — heart (voc., pl., n.) · च — and
+**Word-by-word:** धर्मराजे (loc. sg. m. of धर्मराज — In Dharmarāja) · हि (indecl. — for) · अतिप्रीत्या (instr. sg. f. of अतिप्रीति — overflowing affection) · पूर्णचन्द्र (nom. sg. m. of पूर्णचन्द्र — the full moon) · इव (indecl. — like) · अमले (loc. sg. n. of अमल — spotless) · प्रजानां (gen. pl. f. of प्रजा — of the subjects) · रेमिरे (perf. 3 pl. middle of √रम् — took delight) · तुल्यं (indecl. — equal) · नेत्राणि (nom. pl. n. of नेत्र — the eyes) · हृदयानि (nom. pl. n. of हृदय — the hearts) · च (indecl. — and)
 
 **Imagery, sound & craft:** Here the physical detail is diagnostic: “In Dharmarāja, spotless as the full moon, both the eyes and the hearts of the subjects…” — affection is staged in touch and recognition.
 
@@ -153,7 +153,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Nor did the citizens rejoice merely from destiny or royal decree, but out of heartfelt devotion; for whatever was pleasing to their minds, he accomplished in deed.
 
 **What happens:** A small but decisive motion belongs to Yudhiṣṭhira/Dharmarāja: “Nor did the citizens rejoice merely from destiny or royal decree, but out of heartfelt devotion.”
-**Word-by-word:** न — not · तु — but (indecl.) · प्रजा — subjects/offspring · भावेन — becoming, being, existing, occurring, appearance (instr., sg., m.) · रेमिरे। — rejoiced/dwelt · कर्मणा — by action/rite · स — he · तत् — that
+**Word-by-word:** न (indecl. — Nor) · तु (indecl. — but) · केवलदैवेन (instr. sg. n. of केवलदैव — merely from destiny) · प्रजा (nom. sg. f. of प्रजा — the citizens) · भावेन (instr. sg. m. of भाव — heartfelt devotion) · रेमिरे (perf. 3 pl. middle of √रम् — rejoiced) · यद् (acc. sg. n. of यद् — whatever) · बभूव (printed भभूव, read बभूव; perf. 3 sg. of √भू — was) · मनःकान्तं (nom. sg. n. of मनःकान्त — pleasing to their minds) · कर्मणा (instr. sg. n. of कर्मन् — in deed) · स (nom. sg. m. of तद् — he) · चकार (perf. 3 sg. of √कृ — accomplished) · तत् (acc. sg. n. of तद् — that)
 
 **Imagery, sound & craft:** The surface detail carries the stakes: “Nor did the citizens rejoice merely from destiny or royal decree, but out of heartfelt devotion” — the city is choreographed as a ritual surface.
 
@@ -168,7 +168,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Never was a word improper, untruthful, unbearable, or displeasing known to issue from the wise Pārtha, whose speech was ever gracious.
 
 **What happens:** The scene advances as Arjuna speaks or acts: “Never was a word improper, untruthful, unbearable, or displeasing known to issue from the wise Pārtha….”
-**Word-by-word:** न — not · ह्युक्तं — what was said · चासत्यं — and untruth · नासह्यं — unbearable · च — and · वाऽप्रियम्। — or unpleasant · भाषितं — speech; what was said · चारुभाषस्य — of sweet speech · जज्ञे — was born · पार्थस्य — of Pārtha · धीमतः — wise
+**Word-by-word:** न (indecl. — Never) · हि (indecl. — ever) · उक्तं (pp. nom. sg. n. of √वच् — a word improper) · न (indecl. — not) · च (indecl. — and) · असत्यं (nom. sg. n. of असत्य — untruthful) · न (indecl. — not) · असह्यं (nom. sg. n. of असह्य — unbearable) · न (indecl. — not) · च (indecl. — and) · वा (indecl. — or) · अप्रियम् (nom. sg. n. of अप्रिय — displeasing) · भाषितं (pp. nom. sg. n. of √भाष् — word) · चारुभाषस्य (gen. sg. m. of चारुभाष — whose speech was ever gracious) · जज्ञे (perf. 3 sg. middle of √जन् — known) · पार्थस्य (gen. sg. m. of पार्थ — Pārtha) · धीमतः (gen. sg. m. of धीमत् — wise)
 
 **Imagery, sound & craft:** Motion gives the picture its force: “Never was a word improper, untruthful, unbearable, or displeasing known to issue from the wise Pārtha…”; affection is staged in touch and recognition.
 
@@ -183,7 +183,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Ever intent upon accomplishing the welfare of the entire world as well as his own, that king of mighty splendor rejoiced, O best of the Bharatas.
 
 **What happens:** The register shifts through Yudhiṣṭhira/Dharmarāja: “Ever intent upon accomplishing the welfare of the entire world as well as his own, that….”
-**Word-by-word:** स — he · हि — for; indeed · सर्वस्य — of all · लोकस्य — world; people (gen., sg., m.) · हितमात्मन — sent, impelled, urged on, set in motion etc (nom., nominal derivative, participle) + self; soul (nom., sg., n.) + not (indecl.) · एव — indeed · च। — and · रेमे — rejoiced/dwelt · भरतसत्तम — best of Bharatas
+**Word-by-word:** स (nom. sg. m. of तद् — he) · हि (indecl. — Ever) · सर्वस्य (gen. sg. m. of सर्व — of the entire) · लोकस्य (gen. sg. m. of लोक — world) · हितम् (acc. sg. n. of हित — welfare) · आत्मन (gen. sg. m. of आत्मन् — his own) · एव (indecl. — as well as) · च (indecl. — and) · चिकीर्षन् (pres. part. nom. sg. m. of √कृ (desid.) — intent upon accomplishing) · सुमहातेजाः (nom. sg. m. of सुमहातेजस् — that king of mighty splendor) · रेमे (perf. 3 sg. middle of √रम् — rejoiced) · भरतसत्तम (voc. sg. m. of भरतसत्तम — O best of the Bharatas)
 
 **Imagery, sound & craft:** The scene is built from countable things: “Ever intent upon accomplishing the welfare of the entire world as well as his own, that…” — affection is staged in touch and recognition.
 
@@ -198,7 +198,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Thus all the Pāṇḍavas dwelt in gladness, free from anxiety, scorching rival monarchs with the radiance of their own majesty.
 
 **What happens:** The argument is carried by Yudhiṣṭhira/Dharmarāja: “Thus all the Pāṇḍavas dwelt in gladness, free from anxiety, scorching rival monarchs with the radiance….”
-**Word-by-word:** तथा — thus · तु — but (indecl.) · मुदिताः — joyful · सर्वे — all · पाण्डवा — Pāṇḍava (nom., sg., f.) · स्वतेजसा — by own splendor
+**Word-by-word:** तथा (indecl. — Thus) · तु (indecl. — but) · मुदिताः (nom. pl. m. of मुदित — in gladness) · सर्वे (nom. pl. m. of सर्व — all) · पाण्डवाः (nom. pl. m. of पाण्डव — the Pāṇḍavas) · विगतज्वराः (printed विगतज्चराः, read विगतज्वराः; nom. pl. m. of विगतज्वर — free from anxiety) · अवसन् (imperf. 3 pl. of √वस् — dwelt) · पृथिवीपालान् (printed पृथिवीपालौंस्, read पृथिवीपालान्; acc. pl. m. of पृथिवीपाल — rival monarchs) · तापयन्तः (pres. part. caus. nom. pl. m. of √तप् — scorching) · स्वतेजसा (instr. sg. n. of स्वतेजस् — with the radiance of their own majesty)
 
 **Imagery, sound & craft:** The verse gives the object a history: “Thus all the Pāṇḍavas dwelt in gladness, free from anxiety, scorching rival monarchs with the radiance…” — the exchange itself is the action.
 
@@ -213,7 +213,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Then, after some days had passed, Bībhatsu said to Kṛṣṇa: “The hot summer days are upon us, Kṛṣṇa; let us go to the Yamunā.
 
 **What happens:** The scene does not pause; Arjuna moves: “Then, after some days had passed, Bībhatsu said to Kṛṣṇa:.”
-**Word-by-word:** ततः — then; from that · बीभत्सुः — Bībhatsu; Arjuna (nom., sg., f.) · कृष्णमब्रवीत्। — Kṛṣṇa (nom., sg., n.) + to speak, say, tell , etc. etc (sg., active) · कृष्ण — Kṛṣṇa (voc., sg., n.) · वर्तन्ते — remain; engage in · गच्छावो — to go, move, go away, set out, come, etc (du., active) · यमुनां — Yamunā (acc., sg., f.) · प्रति — toward
+**Word-by-word:** ततः (indecl. — Then) · कतिपयाहस्य (gen. sg. m. of कतिपयाह — after some days had passed) · बीभत्सुः (nom. sg. m. of बीभत्सु — Bībhatsu) · कृष्णम् (acc. sg. m. of कृष्ण — to Kṛṣṇa) · अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · उष्णानि (nom. pl. n. of उष्ण — The hot summer days) · कृष्ण (voc. sg. m. of कृष्ण — Kṛṣṇa) · वर्तन्ते (pres. 3 pl. middle of √वृत् — are upon us) · गच्छावः (pres. 1 du. of √गम् — let us go) · यमुनां (acc. sg. f. of यमुनā? यमुना — to the Yamunā) · प्रति (indecl. — toward)
 
 **Imagery, sound & craft:** The image keeps its cost in sight: “Then, after some days had passed, Bībhatsu said to Kṛṣṇa:”; water shifts between protection and property.
 
@@ -228,7 +228,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Surrounded by our friends, let us sport there, O Madhusūdana, and return in the evening; may this please you, O Janārdana.”
 
 **What happens:** The record fixes Yudhiṣṭhira/Dharmarāja at this point: “Surrounded by our friends, let us sport there, O Madhusūdana, and return in the evening.”
-**Word-by-word:** न — not · ह्युक्तं — what was said · चासत्यं — and untruth · नासह्यं — unbearable · च — and · वाऽप्रियम्। — or unpleasant · भाषितं — speech; what was said · चारुभाषस्य — of sweet speech · जज्ञे — was born · पार्थस्य — of Pārtha · धीमतः — wise
+**Word-by-word:** न (indecl. — Never) · हि (indecl. — ever) · उक्तं (pp. nom. sg. n. of √वच् — a word improper) · न (indecl. — not) · च (indecl. — and) · असत्यं (nom. sg. n. of असत्य — untruthful) · न (indecl. — not) · असह्यं (nom. sg. n. of असह्य — unbearable) · न (indecl. — not) · च (indecl. — and) · वा (indecl. — or) · अप्रियम् (nom. sg. n. of अप्रिय — displeasing) · भाषितं (pp. nom. sg. n. of √भाष् — word) · चारुभाषस्य (gen. sg. m. of चारुभाष — whose speech was ever gracious) · जज्ञे (perf. 3 sg. middle of √जन् — known) · पार्थस्य (gen. sg. m. of पार्थ — Pārtha) · धीमतः (gen. sg. m. of धीमत् — wise)
 
 **Imagery, sound & craft:** The detail is chosen for position as much as beauty: “Surrounded by our friends, let us sport there, O Madhusūdana, and return in the evening” — affection is staged in touch and recognition.
 
@@ -243,7 +243,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Vāsudeva said: “O son of Kuntī, this pleases me as well—that surrounded by our friends, O Pārtha, we should sport at ease in the waters.”
 
 **What happens:** The step belongs to Kṛṣṇa, not to fate alone: “O son of Kuntī, this pleases me as well—that surrounded by our friends, O Pārtha, we….”
-**Word-by-word:** कुन्तीमातर्ममाप्येतद्रोचते — ‘having Kuntī as his mother’, of Arjuna (voc., sg., m.) + the labial nasal (nom., sg., n.) + to obtain, gain, take possession of (bened., sg., passive) + to repent (voc., sg., m.) + to go (sg., middle) · यद्धयं — going, moving, etc. etc (nom., nominal derivative, sg.) + mf n. sucking. sipping, drinking (nom., sg., n.) · जले। — water (acc., du., f.) · पार्थ — Pārtha; son of Pṛthā, Arjuna (voc., sg., n.) · यथासुखम् — comfortably
+**Word-by-word:** कुन्तीमातः (voc. sg. m. of कुन्तीमातृ — O son of Kuntī) · मम (gen. sg. of अस्मद् — me) · अपि (indecl. — as well) · एतत् (nom. sg. n. of एतद् — this) · रोचते (pres. 3 sg. middle of √रुच् — pleases) · यत् (nom. sg. n. of यद् — that) · वयं (printed हयं, read वयं; nom. pl. of अस्मद् — we) · जले (loc. sg. n. of जल — in the waters) · सुहृज्जनवृताः (printed सुहञ्जनवृताः, read सुहृज्जनवृताः; nom. pl. m. of सुहृज्जनवृत — surrounded by our friends) · पार्थ (voc. sg. m. of पार्थ — O Pārtha) · विहरेम (opt. 1 pl. of वि + √हृ — should sport) · यथासुखम् (indecl. — at ease)
 
 **Imagery, sound & craft:** The verse makes a body or element speak: “O son of Kuntī, this pleases me as well—that surrounded by our friends, O Pārtha, we…” — affection is staged in touch and recognition.
 
@@ -258,7 +258,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Vaiśampāyana said: Taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out surrounded by their friends.
 
 **What happens:** A relation is redrawn by Vaiśampāyana: “Taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out….”
-**Word-by-word:** तौ — those two · धर्मराजमनुज्ञाप्य — ‘king of justice’, of Yama (acc., sg., m.) + to be allowed or permitted (voc., sg., n.) · च — and · भारत। — O Bhārata · जग्मतुः — went (two) · पार्थगोविन्दौ — Pārtha; son of Pṛthā, Arjuna (voc., sg., n.) + Govinda; Kṛṣṇa (acc., du., m.) · ततः — then; from that
+**Word-by-word:** आमन्त्र्य (printed आमन्र्य, read आमन्त्र्य; gerund of आ + √मन्त्र् — Taking leave of) · तौ (nom. du. m. of तद् — those two) · धर्मराजम् (acc. sg. m. of धर्मराज — Dharmarāja) · अनुज्ञाप्य (gerund of अनु + √ज्ञा (caus.) — receiving his permission) · च (indecl. — and) · भारत (voc. sg. m. of भारत — O Bhārata) · जग्मतुः (perf. 3 du. of √गम् — set out) · पार्थगोविन्दौ (nom. du. m. of पार्थगोविन्द — Pārtha and Govinda) · सुहृज्जनवृतौ (printed सुहज्जनवृतौ, read सुहृज्जनवृतौ; nom. du. m. of सुहृज्जनवृत — surrounded by their friends) · ततः (indecl. — then)
 
 **Imagery, sound & craft:** The sensory frame is directional: “Taking leave of Dharmarāja and receiving his permission, O Bhārata, Pārtha and Govinda then set out…” — the exchange itself is the action.
 
@@ -273,7 +273,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Sporting in Khāṇḍavaprastha and its groves, Mādhava beheld the divine river Yamunā, bordered by blossoming pleasure-gardens.
 
 **What happens:** The pressure becomes visible through Kṛṣṇa: “Sporting in Khāṇḍavaprastha and its groves, Mādhava beheld the divine river Yamunā, bordered by blossoming pleasure-gardens..”
-**Word-by-word:** काननेषु — grove; forest (loc., pl., m.) · च — and · माधवः। — Mādhava; Kṛṣṇa (nom., sg., m.) · पुष्पितोपवनां — flowering (nom., nominal derivative, participle) + without air, sheltered from wind (acc., sg., f.) · दिव्यां — divine (acc., sg., f.) · ददर्श — saw · यमुनां — Yamunā (acc., sg., f.) · नदीम् — a roarer, bellower, thunderer, crier, neigher etc (acc., sg., f.)
+**Word-by-word:** विहरन् (pres. part. nom. sg. m. of वि + √हृ — Sporting) · खाण्डवप्रस्थे (loc. sg. n. of खाण्डवप्रस्थ — in Khāṇḍavaprastha) · काननेषु (loc. pl. m. of कानन — groves) · च (indecl. — and) · माधवः (nom. sg. m. of माधव — Mādhava) · पुष्पितोपवनां (acc. sg. f. of पुष्पितोपवना — bordered by blossoming pleasure-gardens) · दिव्यां (acc. sg. f. of दिव्य — divine) · ददर्श (perf. 3 sg. of √दृश् — beheld) · यमुनां (acc. sg. f. of यमुनā? यमुना — river Yamunā) · नदीम् (acc. sg. f. of नदी — river)
 
 **Imagery, sound & craft:** The picture depends on adjacency: “Sporting in Khāṇḍavaprastha and its groves, Mādhava beheld the divine river Yamunā, bordered by blossoming pleasure-gardens.” — the forest is presented as living inventory, not backdrop.
 
@@ -288,7 +288,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Upon her bank, the bearer of sword and shield beheld the divine Khāṇḍava forest, enchanting in every season and an abode of all creatures.
 
 **What happens:** The episode’s logic requires this from the forest: “Upon her bank, the bearer of sword and shield beheld the divine Khāṇḍava forest, enchanting in….”
-**Word-by-word:** तस्यास्तीरे — he f. she n. it, that, this , etc (gen., sg., m.) + Ah! Oh! etc (indecl.) + bank; shore (nom., du., n.) · वनं — forest · दिव्यं — divine (nom., sg., n.) · आलयं — abode; sanctuary · सर्वभूतानां — being everywhere (gen., pl., f.) · खाण्डवं — Khāṇḍava forest · खङ्गचर्मभृत् — bearing sword and shield
+**Word-by-word:** तस्याः (gen. sg. f. of तद् — her) · तीरे (loc. sg. n. of तीर — upon bank) · वनं (acc. sg. n. of वन — forest) · दिव्यं (acc. sg. n. of दिव्य — divine) · सर्वर्तुसुमनोहरम् (printed सर्व्तुसुमनोहरम्, read सर्वर्तुसुमनोहरम्; acc. sg. n. of सर्वर्तुसुमनोहर — enchanting in every season) · आलयं (acc. sg. n. of आलय — abode) · सर्वभूतानां (gen. pl. n. of सर्वभूत — of all creatures) · खाण्डवं (acc. sg. n. of खाण्डव — Khāṇḍava) · खङ्गचर्मभृत् (nom. sg. m. of खङ्गचर्मभृत् — the bearer of sword and shield)
 
 **Imagery, sound & craft:** The image is both instrument and threat: “Upon her bank, the bearer of sword and shield beheld the divine Khāṇḍava forest, enchanting in…” — the forest is presented as living inventory, not backdrop.
 
@@ -303,7 +303,7 @@ From Indraprastha the Pāṇḍavas subdue hostile monarchs under Dhṛtarāṣ�
 **Translation:** Together with Savyasācin, he surveyed that entire region, teeming with bears, jackals, tigers, wolves, and black antelopes.
 
 **What happens:** A boundary is crossed by Arjuna: “Together with Savyasācin, he surveyed that entire region, teeming with bears, jackals, tigers, wolves, and black….”
-**Word-by-word:** ददर्श — saw · तं — him; it · देशं — point, region, spot, place, part, portion (nom., sg., n.) · सहितः — together with · सव्यसाचिना। — by the ambidextrous one; Arjuna · ऋक्षगोमायुशार्दूलवृककृष्णमृगान्वितम् — bald, bare (voc., sg., n.) + making sounds like cattle (nom., sg., n.) + a tiger, etc. etc (voc., sg., m.) + a wolf, etc. etc (voc., sg., m.) + the black antelope (voc., sg., m.) + gone along with (nom., sg., n.)
+**Word-by-word:** ददर्श (perf. 3 sg. of √दृश् — he surveyed) · तं (acc. sg. m. of तद् — that) · देशं (acc. sg. m. of देश — region) · कृत्स्नं (printed कृत्त्रं, read कृत्स्नं; acc. sg. m. of कृत्स्न — entire) · सहितः (pp. nom. sg. m. of सहित — Together) · सव्यसाचिना (instr. sg. m. of सव्यसाचिन् — with Savyasācin) · ऋक्षगोमायुशार्दूलवृककृष्णमृगान्वितम् (acc. sg. m. of ऋक्षगोमायुशार्दूलवृककृष्णमृगान्वित — teeming with bears, jackals, tigers, wolves, and black antelopes)
 
 **Imagery, sound & craft:** The verse holds an object long enough to interpret it: “Together with Savyasācin, he surveyed that entire region, teeming with bears, jackals, tigers, wolves, and black…” — the forest is presented as living inventory, not backdrop.
 

@@ -19,7 +19,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.1 is narrated action rather than speech: “Filled with despair, afflicted with constant exhaustion, and burning”, unfolding as “Filled with despair, afflicted with constant exhaustion, and burning with wrath, the fire-god (bearer of …”.
 
-**Word-by-word:** स (he / that) · तु (but / indeed) · नैराश्यमापन्नः (uncertain) · सदा (always) · ग्लानिसमन्वितः (uncertain) · पितामहमुपागच्छत्संक्रुद्धो (uncertain) · हव्यवाहनः (the oblation-carrier (Agni))
+**Word-by-word:** सः (nom. sg. m. of तद् — he) · तु (indecl. — but) · नैराश्यम् (acc. sg. n. — despair) · आपन्नः (pp. nom. sg. m. of ā + √पद् — fallen into) · सदा (indecl. — always) · ग्लानिसमन्वितः (nom. sg. m. — afflicted with exhaustion) · पितामहम् (acc. sg. m. — Grandfather) · उपागच्छत् (imperf. 3 sg. of upa + ā + √गम् — approached) · संक्रुद्धः (pp. nom. sg. m. of sam + √क्रुध् — enraged) · हव्यवाहनः (nom. sg. m. — Fire)
 
 **Imagery, sound & craft:** The picture in 1.250.1 is “wrath, the fire-god (bearer of oblations) approached the” — the burning itself, concretely named rather than figuratively inflated.
 
@@ -35,7 +35,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** The verse (1.250.2) shows Brahmā in action — “occurred to Brahmā; reflecting for a moment, the blessed” — in the circumstance “He duly reported all that had occurred to Brahmā; reflecting for a moment, the blessed …”.
 
-**Word-by-word:** तच्च (and that) · सर्वं (all / everything) · यथान्यायं (according to justice) · ब्रह्माणे (uncertain) · संन्यवेदयत् (uncertain) · उवाच (said) · चैनं (and him (acc.)) · भगवान्मुहूर्त (uncertain) · स (he / that) · विचिन्त्य (having thought) · तु (but / indeed)
+**Word-by-word:** तत् (acc. sg. n. of तद् — that) · च (indecl. — and) · सर्वम् (acc. sg. n. — all) · यथान्यायम् (indecl. — according to rule) · ब्रह्माणे (dat. sg. m. of ब्रह्मन् — to Brahmā) · संन्यवेदयत् (caus. imperf. 3 sg. of sam + ni + √विद् — reported) · उवाच (perfect 3 sg. of √वच् — said) · च (indecl. — and) · एनम् (acc. sg. m. of इदम् — to him) · भगवान् (nom. sg. m. of भगवत् — Blessed Lord) · मुहूर्तम् (acc. sg. n. — for a moment) · सः (nom. sg. m. of तद् — he) · विचिन्त्य (gerund of vi + √चिन्त् — having reflected) · तु (indecl. — then)
 
 **Imagery, sound & craft:** The image-field of 1.250.2 is verbal: “reflecting for a moment, the blessed Lord spoke” summons the scene by statement, not by figure.
 
@@ -51,7 +51,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.3 proceeds by report: “O sinless one, I have foreseen a means by which you shall consume it; wait …”, crystallised in “O sinless one, I have foreseen a means by”.
 
-**Word-by-word:** उपायः (uncertain) · परिदृष्टो (around + seen (voc. / m. nom. sg.)) · मे (my / to me) · यथा (as) · त्वं (you) · धक्ष्यसेऽनघ (uncertain) · कालं (time (acc.)) · च (and) · कंचिक्षमतां (uncertain) · ततस्तद्धक्ष्यते (uncertain) · भवान् (you (hon.))
+**Word-by-word:** उपायः (nom. sg. m. — remedy) · परिदृष्टः (printed परिदृष्टो, read परिदृष्टः; pp. nom. sg. m. of pari + √दृश् — perceived) · मे (gen. sg. of अस्मद् — by me) · यथा (indecl. — so that) · त्वम् (nom. sg. of त्वद् — you) · धक्ष्यसे (fut. 2 sg. mid. of √दह् — you shall burn) · अनघ (voc. sg. m. — O sinless one) · कालम् (acc. sg. m. — for a time) · च (indecl. — and) · कंचित् (acc. sg. m. of किंचित् — some) · क्षमताम् (imper. 3 sg. of √क्षम् — let him wait) · ततः (indecl. — then) · तत् (acc. sg. n. of तद् — that) · धक्ष्यते (fut. 3 sg. mid. of √दह् — will burn) · भवान् (nom. sg. m. of भवत् — you)
 
 **Imagery, sound & craft:** The image-field of 1.250.3 is verbal: “O sinless one, I have foreseen a means” summons the scene by statement, not by figure.
 
@@ -67,7 +67,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** What happens at 1.250.4: “joined by those two, O bearer of oblations, you” — the narration presents the narration amid “At that time Nara and Nārāyaṇa shall become your helpers; joined by those two, O …”.
 
-**Word-by-word:** भविष्यतः (it will be (m. nom. sg.)) · सहायौ (helper / help (du. (nom./acc.))) · ते (they / your) · नरनारायणौ (man + the Puruṣa -hymn (du. (nom./acc.))) · तदा (then) · ताभ्यां (by / for the two) · त्वं (you) · सहितो (accompanied) · दावं (forest-fire) · धक्ष्यसे (uncertain) · हव्यवाहन (oblation-bearer (Agni) + not)
+**Word-by-word:** भविष्यतः (fut. 3 du. of √भू — will be) · सहायौ (nom. du. m. — two helpers) · ते (gen. sg. of त्वद् — your) · नरनारायणौ (nom. du. m. — Nara and Nārāyaṇa) · तदा (indecl. — then) · ताभ्याम् (instr. du. m. of तद् — with those two) · त्वम् (nom. sg. of त्वद् — you) · सहितः (printed सहितो, read सहितः; pp. nom. sg. m. of √सह् — accompanied) · दावम् (acc. sg. m. — forest-fire) · धक्ष्यसे (fut. 2 sg. mid. of √दह् — you shall burn) · हव्यवाहन (voc. sg. m. — O bearer of oblations)
 
 **Imagery, sound & craft:** The picture in 1.250.4 is “consume the forest” — the lay of the land, concretely named rather than figuratively inflated.
 
@@ -83,7 +83,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.5 proceeds by report: “So be it,” Agni replied to Brahmā; and having come to know that the two …”, crystallised in “replied to Brahmā; and having come to know that”.
 
-**Word-by-word:** एवमस्त्विति (uncertain) · तं (him / that) · वदहिर्ब्रह्माणं (uncertain) · प्रत्यभाषत (answered) · संभूतौ (growth (du. (nom./acc.))) · तौ (the two / they) · विदित्वा (uncertain) · तु (but / indeed) · नरनारायणावृषी (uncertain)
+**Word-by-word:** एवम् (indecl. — so) · अस्तु (imper. 3 sg. of √अस् — let it be) · इति (indecl. — thus) · तम् (acc. sg. m. of तद् — that) · वह्निः (printed वदहिर्, read वह्निः; nom. sg. m. — Fire) · ब्रह्माणम् (acc. sg. m. of ब्रह्मन् — Brahmā) · प्रत्यभाषत (imperf. 3 sg. of prati + √भाष् — replied) · संभूतौ (pp. nom. du. m. of sam + √भू — born) · तौ (nom. du. m. of तद् — those two) · विदित्वा (gerund of √विद् — having known) · तु (indecl. — then) · नरनारायणौ (nom. du. m. — Nara and Nārāyaṇa) · ऋषी (nom. du. m. of ऋषि — the two sages)
 
 **Imagery, sound & craft:** The image-field of 1.250.5 is verbal: “and having come to know that the two” summons the scene by statement, not by figure.
 
@@ -99,7 +99,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** Narration carries 1.250.6: Agni — “After a long lapse of time, O king, recalling” — with the circumstance “After a long lapse of time, O king, recalling the words of the Self-Born One, …” setting the stage.
 
-**Word-by-word:** कालस्य (time (of (gen. sg.))) · महतो (great (voc. / m. nom. sg.)) · राजंस्तस्य (uncertain) · वाक्यं (sentence / words (acc.)) · स्वयंभुवः (f. a kind of shrub (m. nom. sg.)) · अनुस्मृत्य (uncertain) · जगामाथ (went (f. nom. / instr. sg.) + aspirate of the preceding letter) · पुनरेव (again + indeed) · पितामहम् (the grandfather)
+**Word-by-word:** कालस्य (gen. sg. m. — of time) · महतः (gen. sg. m. of महत् — great) · राजन् (voc. sg. m. — O king) · तस्य (gen. sg. m. of तद् — of him) · वाक्यम् (acc. sg. n. — word) · स्वयंभुवः (gen. sg. m. of स्वयंभू — of the Self-Born) · अनुस्मृत्य (gerund of anu + √स्मृ — recalling) · जगाम (perfect 3 sg. of √गम् — went) · अथ (indecl. — then) · पुनः (indecl. — again) · एव (indecl. — just) · पितामहम् (acc. sg. m. — Grandfather)
 
 **Imagery, sound & craft:** 1.250.6 offers no elaborate figure; “After a long lapse of time, O king” is plainly pictured, and the plainness is the effect.
 
@@ -115,7 +115,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.7 is narrated action rather than speech: “spoke: “O Agni, listen to how you shall consume”, unfolding as “Then Brahmā spoke: “O Agni, listen to how you shall consume the Khāṇḍava forest this …”.
 
-**Word-by-word:** अब्रवीच्च (uncertain) · तदा (then) · ब्रह्मा (Brahmā) · यथा (as) · त्वं (you) · धक्ष्यसेऽनल (uncertain) · खाण्डवं (the Khāṇḍava forest) · दावमद्यैव (forest-fire (acc. sg.) + today + like) · मिषतोऽस्य (uncertain) · शचीपतेः (uncertain)
+**Word-by-word:** अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · च (indecl. — and) · तदा (indecl. — then) · ब्रह्मा (nom. sg. m. — Brahmā) · यथा (indecl. — that) · त्वम् (nom. sg. of त्वद् — you) · धक्ष्यसे (fut. 2 sg. mid. of √दह् — you shall burn) · अनल (voc. sg. m. — O Fire) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · दावम् (acc. sg. m. — forest-fire) · अद्य (indecl. — today) · एव (indecl. — even) · मिषतः (pres. part. gen. sg. m. of √मिष् — while he looks on) · अस्य (gen. sg. m. of इदम् — of him) · शचीपतेः (gen. sg. m. of शचीपति — of Indra)
 
 **Imagery, sound & craft:** The ground itself is pictured: “the Khāṇḍava forest this very day, even as” fixes where the action stands, forest, bank, or hillside. (1.250.7)
 
@@ -131,7 +131,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** At 1.250.8 the telling itself moves: “Those two primeval gods Nara and Nārāyaṇa, O radiant”; what has happened is “Those two primeval gods Nara and Nārāyaṇa, O radiant Fire, have now descended into the …”.
 
-**Word-by-word:** नरनारायणौ (man + the Puruṣa -hymn (du. (nom./acc.))) · यौ (which two (nom. du. m.)) · तौ (the two / they) · पूर्वदेवौ (m. a primaeval deity (du. (nom./acc.))) · विभावसो (O luminous one (Agni, voc.)) · संप्राप्ती (together + reached (nom. sg. f.)) · मानुषे (human (loc. sg.)) · लोके (in the world) · कार्यार्थं (m. the object of a business or enterprise (acc. sg.)) · हि (for / indeed) · दिवौकसाम् (of the sky-dwellers)
+**Word-by-word:** नरनारायणौ (nom. du. m. — Nara and Nārāyaṇa) · यौ (nom. du. m. of यद् — who) · तौ (nom. du. m. of तद् — those two) · पूर्वदेवौ (nom. du. m. — ancient gods) · विभावसो (voc. sg. m. of विभावसु — O Vibhāvasu) · संप्राप्तौ (printed संप्राप्ती, read संप्राप्तौ; pp. nom. du. m. of sam + pra + √आप् — arrived) · मानुषे (loc. sg. m. — human) · लोके (loc. sg. m. — world) · कार्यार्थम् (acc. sg. n. — for the purpose of the task) · हि (indecl. — for) · दिवौकसाम् (gen. pl. m. — of the gods)
 
 **Imagery, sound & craft:** Imagery at 1.250.8 gathers around “O radiant Fire, have now descended into the”: the burning itself is what the eye is asked to rest on.
 
@@ -147,7 +147,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** Narration carries 1.250.9: Arjuna — “They are the two whom the world regards as” — with the circumstance “They are the two whom the world regards as Arjuna and Vāsudeva; go to those …” setting the stage.
 
-**Word-by-word:** अर्जुनं (Arjuna (acc.)) · वासुदेवं (Vāsudeva (acc.)) · च (and) · यौ (which two (nom. du. m.)) · तौ (the two / they) · लोकोऽभिमन्यते (world (voc. / m. nom. sg.) + the shadow of a gnomon (loc. sg.) + thinks) · तावेतौ (uncertain) · सहितावेहि (accompanied + m. a bird + for) · खाण्डवस्य (of Khāṇḍava) · समीपतः (from nearby)
+**Word-by-word:** अर्जुनम् (acc. sg. m. — Arjuna) · वासुदेवम् (acc. sg. m. — Vāsudeva) · च (indecl. — and) · यौ (nom. du. m. of यद् — who) · तौ (nom. du. m. of तद् — they) · लोकः (printed लोको, read लोकः; nom. sg. m. — the world) · अभिमन्यते (pres. 3 sg. mid. of abhi + √मन् — regards) · तौ (nom. du. m. of तद् — they) · एतौ (nom. du. m. of एतद् — these two) · सहितौ (pp. nom. du. m. of √सह् — together) · एहि (imper. 2 sg. of ā + √इ — go near) · खाण्डवस्य (gen. sg. n. — of Khāṇḍava) · समीपतः (indecl. — near)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.250.9 at “the Khāṇḍava forest”: the lay of the land carries the verse's sensory weight.
 
@@ -163,7 +163,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.10 proceeds by report: “Beg them for their assistance in burning Khāṇḍava; then you shall consume that forest even …”, crystallised in “then you shall consume that forest even though it”.
 
-**Word-by-word:** तौ (the two / they) · त्वं (you) · याचस्व (uncertain) · साहाय्ये (n. help (loc. sg.)) · दाहार्थं (uncertain) · खाण्डवस्य (of Khāṇḍava) · च (and) · ततो (then) · धक्ष्यसि (uncertain) · तं (him / that) · दावं (forest-fire) · रक्षितं (protected (acc.)) · त्रिदशैरपि (uncertain)
+**Word-by-word:** तौ (nom. du. m. of तद् — those two) · त्वम् (nom. sg. of त्वद् — you) · याचस्व (imper. 2 sg. mid. of √याच् — ask) · साहाय्ये (loc. sg. n. — for assistance) · दाहार्थम् (acc. sg. n. — for burning) · खाण्डवस्य (gen. sg. n. — of Khāṇḍava) · च (indecl. — and) · ततः (indecl. — then) · धक्ष्यसि (fut. 2 sg. of √दह् — you shall burn) · तम् (acc. sg. m. of तद् — that) · दावम् (acc. sg. m. — forest-fire) · रक्षितम् (pp. acc. sg. m. of √रक्ष् — guarded) · त्रिदशैः (instr. pl. m. — by the gods) · अपि (indecl. — even)
 
 **Imagery, sound & craft:** Imagery at 1.250.10 gathers around “assistance in burning Khāṇḍava; then you shall consume”: the burning itself is what the eye is asked to rest on.
 
@@ -179,7 +179,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.11 is narrated action rather than speech: “Those two, united, shall diligently check all the creatures”, unfolding as “Those two, united, shall diligently check all the creatures and even the king of the …”.
 
-**Word-by-word:** तौ (the two / they) · तु (but / indeed) · सत्वानि (beings (acc.)) · सर्वाणि (all (n. pl.)) · यत्नतो (which / that + f. bending (voc. / m. nom. sg.)) · वारयिष्यतः (uncertain) · देवराजं (king of gods (Indra, acc.)) · च (and) · सहितौ (accompanied (du. (nom./acc.))) · तत्र (there) · मे (my / to me) · नास्ति (is not) · संशयः (doubt)
+**Word-by-word:** तौ (nom. du. m. of तद् — they two) · तु (indecl. — but) · सत्त्वानि (printed सत्वानि, read सत्त्वानि; acc. pl. n. — beings) · सर्वाणि (acc. pl. n. — all) · यत्नतः (printed यत्नतो, read यत्नतः; indecl. — diligently) · वारयिष्यतः (caus. fut. 3 du. of √वृ — they two shall check) · देवराजम् (acc. sg. m. — king of the gods) · च (indecl. — and) · सहितौ (pp. nom. du. m. of √सह् — together) · तत्र (indecl. — there) · मे (gen. sg. of अस्मद् — my) · नास्ति (pres. 3 sg. of न + √अस् — there is no) · संशयः (nom. sg. m. — doubt)
 
 **Imagery, sound & craft:** The verse's picture at 1.250.11 rests on the concrete phrase “Those two, united, shall diligently check all the”, held against “of that I have no doubt”.
 
@@ -195,7 +195,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** The verse (1.250.12) shows Kṛṣṇa in action — “hastened to Kṛṣṇa and Pārtha and made the request” — in the circumstance “Hearing these words, the fire-god hastened to Kṛṣṇa and Pārtha and made the request”.
 
-**Word-by-word:** एतच्छुत्वा (having heard this) · तु (but / indeed) · वचनं (words (acc.)) · त्वरितो (hurried (voc. / m. nom. sg.)) · हव्यवाहनः (the oblation-carrier (Agni)) · कृष्णपार्थावुपागम्य (uncertain) · यमर्थं (whom + for the sake / purpose (acc.)) · त्वभ्यभाषत (uncertain)
+**Word-by-word:** एतत् (acc. sg. n. of एतद् — this) · श्रुत्वा (gerund of √श्रु — having heard) · तु (indecl. — then) · वचनम् (acc. sg. n. — speech) · त्वरितः (printed त्वरितो, read त्वरितः; pp. nom. sg. m. of √त्वर् — hurried) · हव्यवाहनः (nom. sg. m. — Fire) · कृष्णपार्थौ (acc. du. m. — Kṛṣṇa and Pārtha) · उपागम्य (gerund of upa + ā + √गम् — having approached) · यम् (acc. sg. m. of यद् — which) · अर्थम् (acc. sg. m. — purpose) · तु (indecl. — then) · अभ्यभाषत (imperf. 3 sg. mid. of abhi + √भाष् — addressed)
 
 **Imagery, sound & craft:** 1.250.12 paints with “words, the fire-god hastened to Kṛṣṇa and Pārtha”; the fire there is the verse's visual anchor.
 
@@ -211,7 +211,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** At 1.250.13 the telling itself moves: “spoke to Jātavedas”; what has happened is “which I have already recounted to you earlier, O best of kings. Hearing those words …”.
 
-**Word-by-word:** तं (him / that) · ते (they / your) · कथितवानस्मि (story (loc. sg.) + your (f. nom. / instr. sg.) + not + indeed (past marker) (loc. sg.)) · पूर्वमेव (previously) · नृपोत्तम (best of kings) · तच्छुत्वा (having heard that) · वचनं (words (acc.)) · त्वग्नेरबी (uncertain) · भत्सुर्जातवेदसम् (uncertain)
+**Word-by-word:** तम् (acc. sg. m. of तद् — that) · ते (gen. sg. of त्वद् — to you) · कथितवान् (pp. nom. sg. m. of √कथ् — have told) · अस्मि (pres. 1 sg. of √अस् — I am) · पूर्वम् (indecl. — formerly) · एव (indecl. — indeed) · नृपोत्तम (voc. sg. m. — best of kings) · तत् (acc. sg. n. of तद् — this) · श्रुत्वा (gerund of √श्रु — having heard) · वचनम् (acc. sg. n. — speech) · अग्नेः (printed त्वग्नेर्, read अग्नेः; gen. sg. m. of अग्नि — of Agni) · अभीभत्सुः (printed अबी, read अभीभत्सुः; nom. sg. m. — Abhībhatsu) · अभीभत्सुः (printed भत्सुर्, read अभीभत्सुः; nom. sg. m. — Abhībhatsu) · जातवेदसम् (acc. sg. m. — Jātavedas)
 
 **Imagery, sound & craft:** At 1.250.13 the craft lies in arrangement — “which I have already recounted to you earlier” set against “which I have already recounted to you earlier” gives the verse its contour.
 
@@ -227,7 +227,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** At 1.250.14 the telling itself moves: “O tiger among kings, words suited to the occasion—to”; what has happened is “O tiger among kings, words suited to the occasion—to the Fire who desired to burn …”.
 
-**Word-by-word:** अब्रवीन्नृपशार्दूल (uncertain) · तत्कालसद्दशं (uncertain) · वचः (words) · दिधक्षुं (uncertain) · खाण्डवं (the Khāṇḍava forest) · दावमकामस्य (forest-fire (acc. sg.) + not / un- + of desire) · शतक्रतोः (Indra (gen./loc. du.))
+**Word-by-word:** अब्रवीत् (imperf. 3 sg. of √ब्रू — said) · नृपशार्दूल (voc. sg. m. — tiger among kings) · तत्कालसदृशम् (printed तत्कालसद्दशम्, read तत्कालसदृशम्; acc. sg. n. — suited to the moment) · वचः (acc. sg. n. of वचस् — speech) · दिधक्षुम् (pres. part. acc. sg. m. of √दह् — wishing to burn) · खाण्डवम् (acc. sg. n. — Khāṇḍava) · दावम् (acc. sg. m. — forest-fire) · अकामस्य (gen. sg. m. — unwilling) · शतक्रतोः (gen. sg. m. of शतक्रतु — of Śatakratu)
 
 **Imagery, sound & craft:** Imagery at 1.250.14 gathers around “occasion—to the Fire who desired to burn the”: the burning itself is what the eye is asked to rest on.
 
@@ -243,7 +243,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.15 gives the floor to Arjuna speaking onward: “I possess many supreme and divine weapons ( _astras_”.
 
-**Word-by-word:** उत्तमास्त्राणि (uncertain) · मे (my / to me) · सन्ति (they are) · दिव्यानि (divine (n. pl.)) · च (and) · बहूनि (many (n. pl.)) · च (and) · यैरहं (uncertain) · शक्रयां (Śakra (Indra) (acc. sg. f.)) · योद्द्वुमपि (uncertain) · वज्जधरान्बहून् (uncertain)
+**Word-by-word:** उत्तमानि (printed उत्तमा, read उत्तमानि; nom. pl. n. — supreme) · अस्त्राणि (nom. pl. n. — weapons) · मे (gen. sg. of अस्मद् — my) · सन्ति (pres. 3 pl. of √अस् — there are) · दिव्यानि (nom. pl. n. — divine) · च (indecl. — and) · बहूनि (nom. pl. n. — many) · च (indecl. — and) · यैः (instr. pl. n. of यद् — by which) · अहम् (nom. sg. of अस्मद् — I) · शक्नुयाम् (printed शक्रयाम्, read शक्नुयाम्; opt. 1 sg. of √शक् — I would be able) · योद्धुम् (printed योद्द्वुम्, read योद्धुम्; infinitive of √युध् — to fight) · अपि (indecl. — even) · वज्रधरान् (printed वज्जधरान्, read वज्रधरान्; acc. pl. m. — thunderbolt-bearers) · बहून् (acc. pl. m. — many)
 
 **Imagery, sound & craft:** The verse's picture at 1.250.15 rests on the concrete phrase “I possess many supreme and divine weapons (”, held against “I possess many supreme and divine weapons ( _astras_ )”.
 
@@ -259,7 +259,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.16 is narrated action rather than speech: “Yet I have no bow, O blessed Lord, commensurate”, unfolding as “Yet I have no bow, O blessed Lord, commensurate with the might of my arms, …”.
 
-**Word-by-word:** धनुमे (wealth (loc. sg.) + my / to me) · नास्ति (is not) · भगवन्बाहुवीर्येण (uncertain) · संमितम् (f. equalization (acc. sg.)) · कुर्वतः (uncertain) · समरे (in battle) · यत्नं (effort (acc. sg.)) · वेगं (a stream (acc. sg.)) · यद्धिषहेन्मम (uncertain)
+**Word-by-word:** धनुः (nom. sg. n. — bow) · मे (gen. sg. of अस्मद् — my) · नास्ति (pres. 3 sg. of न + √अस् — there is no) · भगवन् (voc. sg. m. of भगवत् — O Blessed Lord) · बाहुवीर्येण (instr. sg. n. — with the might of my arms) · संमितम् (pp. nom. sg. n. of sam + √मा — equal) · कुर्वतः (pres. part. gen. sg. m. of √कृ — as I exert) · समरे (loc. sg. m. — in battle) · यत्नम् (acc. sg. m. — effort) · वेगम् (acc. sg. m. — speed) · यत् (nom. sg. n. of यद् — which) · धिषहेत् (printed धिषहेन्, read धिषहेत्; opt. 3 sg. of √सह् — could withstand) · मम (gen. sg. of अस्मद् — my)
 
 **Imagery, sound & craft:** 1.250.16 paints with “have no bow, O blessed Lord, commensurate with”; the bow there is the verse's visual anchor.
 
@@ -275,7 +275,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.17 proceeds by report: “I also need multitudes of inexhaustible arrows as I shoot rapidly, for no ordinary chariot …”, crystallised in “I also need multitudes of inexhaustible arrows as I”.
 
-**Word-by-word:** शरैश्च (uncertain) · मेऽर्थो (uncertain) · बहुभिरक्षयैः (uncertain) · क्षिप्रमस्यतः (uncertain) · न (not) · हि (for / indeed) · वोढं (uncertain) · रथः (chariot (m. nom. sg.)) · शक्तः (able) · शरान्मम (arrows + my) · यरथेप्सितान् (uncertain)
+**Word-by-word:** शरैः (instr. pl. m. — with arrows) · च (indecl. — and) · मे (gen. sg. of अस्मद् — my) · अर्थः (printed अर्थो, read अर्थः; nom. sg. m. — need) · बहुभिः (instr. pl. m. — many) · अक्षयैः (instr. pl. m. — inexhaustible) · क्षिप्रम् (indecl. — quickly) · अस्यतः (pres. part. gen. sg. m. of √अस् — as I shoot) · न (indecl. — not) · हि (indecl. — for) · वोढुम् (printed वोढम्, read वोढुम्; infinitive of √वह् — to carry) · रथः (nom. sg. m. — chariot) · शक्तः (pp. nom. sg. m. of √शक् — able) · शरान् (acc. pl. m. — arrows) · मम (gen. sg. of अस्मद् — my) · यथेप्सितान् (printed यरथेप्सितान्, read यथेप्सितान्; pp. acc. pl. m. — as desired)
 
 **Imagery, sound & craft:** 1.250.17 paints with “of inexhaustible arrows as I shoot rapidly, for”; the arrows there is the verse's visual anchor.
 
@@ -291,7 +291,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** At 1.250.18 the telling itself moves: “I wish for divine white steeds swift as the”; what has happened is “I wish for divine white steeds swift as the wind, and a chariot thundering like …”.
 
-**Word-by-word:** अश्वां्च (horse (acc. sg. f.) + and) · दिव्यानिच्छेयं (uncertain) · पाण्डुरान्वातरंहसः (uncertain) · रथं (chariot) · च (and) · मेघनिर्घोषं (a mass + without + Ghoṣa (acc. sg.)) · सूर्यप्रतिमतेजसम् (the sun + back / toward + thought (loc. sg.) + f. exhaustion (acc. sg.))
+**Word-by-word:** अश्वान् (printed अश्वां, read अश्वान्; acc. pl. m. — horses) · च (indecl. — and) · दिव्यान् (acc. pl. m. — divine) · इच्छेयम् (opt. 1 sg. of √इष् — I wish) · पाण्डुरान् (acc. pl. m. — white) · वातरंहसः (acc. pl. m. — swift as the wind) · रथम् (acc. sg. m. — chariot) · च (indecl. — and) · मेघनिर्घोषम् (acc. sg. m. — thundering like clouds) · सूर्यप्रतिमतेजसम् (acc. sg. m. — radiant as the sun)
 
 **Imagery, sound & craft:** Imagery at 1.250.18 gathers around “like a rain-cloud and radiant as the sun”: the water set against the flames is what the eye is asked to rest on.
 
@@ -307,7 +307,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** 1.250.19 is narrated action rather than speech: “Likewise, Kṛṣṇa has no weapon equal to his prowess”, unfolding as “Likewise, Kṛṣṇa has no weapon equal to his prowess, with which Mādhava might slay the …”.
 
-**Word-by-word:** तथा (so / thus) · कृष्णस्य (of Kṛṣṇa) · वीर्येण (by valour) · नायुधं (guidance (loc. sg.) + aspirate of the preceding letter (acc. sg.)) · विद्यते (exists) · समम् (together / equally) · येन (by which / whereby) · नागान्पिशाचांश्च (uncertain) · निहन्यान्माधवो (down / in + indeed (acc. sg. (sandhi)) + who / which (f.) (acc. sg. (sandhi)) + Mādhava (Kṛṣṇa)) · रणे (in battle)
+**Word-by-word:** तथा (indecl. — moreover) · कृष्णस्य (gen. sg. m. — of Kṛṣṇa) · वीर्येण (instr. sg. n. — by valour) · न (indecl. — not) · आयुधम् (nom. sg. n. — weapon) · विद्यते (pres. 3 sg. mid. of √विद् — exists) · समम् (nom. sg. n. — equal) · येन (instr. sg. n. of यद् — by which) · नागान् (acc. pl. m. — serpents) · पिशाचान् (acc. pl. m. — goblins) · च (indecl. — and) · निहन्यात् (printed निहन्यान्, read निहन्यात्; opt. 3 sg. of ni + √हन् — might slay) · माधवः (printed माधवो, read माधवः; nom. sg. m. — Mādhava) · रणे (loc. sg. m. — in battle)
 
 **Imagery, sound & craft:** Sound and sight meet in 1.250.19 at “has no weapon equal to his prowess, with”: the weapon in hand carries the verse's sensory weight.
 
@@ -323,7 +323,7 @@ The range opens at 1.250.1, where the narration are placed before us in “the f
 
 **What happens:** Narration carries 1.250.20: Indra — “Therefore, O blessed Lord, deign to declare the means” — with the circumstance “Therefore, O blessed Lord, deign to declare the means for accomplishing this task, whereby I …” setting the stage.
 
-**Word-by-word:** उपायं (uncertain) · कर्मसिद्ध्रौ (uncertain) · च (and) · भगवन्वक्तुम्हसि (uncertain) · निवारयेयं (down / in + mn. sg. and pl. a hair-sieve + who (pl.) + whom) · येनेन्द्रं (uncertain) · वर्षमाणं (year / rain + m. a species of plant (acc. sg.)) · महावने (n. a great forest (loc. sg.))
+**Word-by-word:** उपायम् (acc. sg. m. — means) · कर्मसिद्धौ (printed कर्मसिद्ध्रौ, read कर्मसिद्धौ; loc. sg. f. — for accomplishment of the task) · च (indecl. — and) · भगवन् (voc. sg. m. of भगवत् — O Blessed Lord) · वक्तुम् (infinitive of √वच् — to declare) · अर्हसि (pres. 2 sg. of √अर्ह् — you ought) · निवारयेयम् (caus. opt. 1 sg. of ni + √वृ — I may check) · येन (instr. sg. n. of यद् — by which) · इन्द्रम् (acc. sg. m. — Indra) · वर्षमाणम् (pres. part. acc. sg. m. of √वृष् — pouring rain) · महावने (loc. sg. n. — in the great forest)
 
 **Imagery, sound & craft:** The water-word “rain” in “he pours rain upon the great forest” is set in direct tension with flame — the counter-element that the burning must overcome. (1.250.20)
 

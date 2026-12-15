@@ -92,7 +92,7 @@
 
 **What happens:** "Who might sacrifice unwearied month by month a hundred years, and who is angry at no one at all — of the two, the non-angry [is] superior."
 
-**Word-by-word:** यः (nom. sg. m. — who) · यजेत् (opt. 3 sg. of √yaj — would sacrifice) · अपरिश्रान्तः (nom. sg. m. — unwearied: अ + परिश्रान्त) · मासिमासि (indecl. — month after month: मासि + मासि) · शतम् (acc. pl. n. — a hundred) · समाः (acc. pl. f. — years) · न (indecl. — not) · क्रुद्धः (nom. sg. m. — angry; printed क्रुद्धो) · यः (nom. sg. m. — who) · च (indecl. — and) · सर्वस्य (gen. sg. m. — with anyone) · तयोः (gen. dual m. — of the two) · अक्रोधनः (nom. sg. m. — non-angry) · अधिकः (nom. sg. m. — greater)
+**Word-by-word:** यः (nom. sg. m. — who) · यजेत् (opt. 3 sg. of √yaj — would sacrifice) · अपरिश्रान्तः (nom. sg. m. — unwearied: अ + परिश्रान्त) · मासिमासि (indecl. — month after month: मासि + मासि) · शतम् (acc. sg. n. — a hundred) · समाः (acc. pl. f. — years) · न (indecl. — not) · क्रुद्धः (nom. sg. m. — angry; printed क्रुद्धो) · यः (nom. sg. m. — who) · च (indecl. — and) · सर्वस्य (gen. sg. m. — with anyone) · तयोः (gen. dual m. — of the two) · अक्रोधनः (nom. sg. m. — non-angry) · अधिकः (nom. sg. m. — greater)
 
 **Imagery, sound & craft:** A century of sacrifice is weighed against a temperament — and loses.
 

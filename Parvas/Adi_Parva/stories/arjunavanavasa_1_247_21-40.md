@@ -18,7 +18,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Then King Yudhiṣṭhira, hearing that Mādhava had arrived, dispatched the twins at once to receive Kṛṣṇa with honor.
 
 **What happens:** Yudhiṣṭhira is put into motion: “Then King Yudhiṣṭhira, hearing that Mādhava had arrived, dispatched the twins at once to receive Kṛṣṇa….”
-**Word-by-word:** ततो — then · युधिष्ठिरो — Yudhiṣṭhira (nom., sg., m.) · राजा — king · श्रुत्वा — having heard · माधवमागतम्। — Mādhava; Kṛṣṇa (nom., sg., n.) + come, arrived (nom., sg., n.) · प्रतिग्रहार्थं — receiving, accepting, acceptance of gifts (voc., sg., m.) + mf n. , relating to a thing or object (nom., sg., n.) · कृष्णस्य — of Kṛṣṇa · यमौ — the twins; Nakula and Sahadeva
+**Word-by-word:** ततः (indecl. — Then) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — King Yudhiṣṭhira) · राजा (nom. sg. m. of राजन् — King) · श्रुत्वा (gerund of √श्रु — hearing) · माधवम् (acc. sg. m. of माधव — Mādhava) · आगतम् (pp. acc. sg. m. of आ + √गम् — had arrived) · प्रतिग्रहार्थं (acc. sg. m. of प्रतिग्रहार्थ — to receive) · कृष्णस्य (gen. sg. m. of कृष्ण — Kṛṣṇa) · यमौ (acc. du. m. of यम — the twins) · प्रास्थापयत् (imperf. 3 sg. of √स्था (caus.) — dispatched) · तदा (indecl. — at once)
 
 **Imagery, sound & craft:** Concrete detail carries it: “Then King Yudhiṣṭhira, hearing that Mādhava had arrived, dispatched the twins at once to receive Kṛṣṇa…” — the exchange itself is the action.
 
@@ -33,7 +33,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Welcomed by those two, the opulent Vṛṣṇi host entered Khāṇḍavaprastha, resplendent with banners and flags,
 
 **What happens:** The point is not abstract—the forest acts here: “Welcomed by those two, the opulent Vṛṣṇi host entered Khāṇḍavaprastha, resplendent with banners and flags.”
-**Word-by-word:** ताभ्यां — to/by those two · प्रतिगृहीतं — taken, received, accepted, married (nom., sg., n.) · तु — but (indecl.) · वृष्णिचक्रं — manly, vigorous, powerful, strong, mighty, great (loc., sg., n.) + discus (nom., sg., n.) · विवेश — entered · खाण्डवप्रस्थं — Khāṇḍavaprastha (acc., sg., m.) · पताकाध्वजशोभितम् — a flag or banner (nom., sg., f.) + banner (voc., sg., m.) + splendid, beautiful, adorned or embellished by (acc., nominal derivative, participle)
+**Word-by-word:** ताभ्यां (instr. du. m. of तद् — by those two) · प्रतिगृहीतं (pp. nom. sg. n. of प्रति + √ग्रह् — Welcomed) · तु (indecl. — but) · वृष्णिचक्रं (nom. sg. n. of वृष्णिचक्र — Vṛṣṇi host) · महर्द्धिमत् (printed महर्द्रिमत्, read महर्द्धिमत्; nom. sg. n. of महर्द्धिमत् — the opulent) · विवेश (perf. 3 sg. of √विश् — entered) · खाण्डवप्रस्थं (acc. sg. n. of खाण्डवप्रस्थ — Khāṇḍavaprastha) · पताकाध्वजशोभितम् (pp. acc. sg. n. of पताकाध्वजशोभित — resplendent with banners and flags)
 
 **Imagery, sound & craft:** The sense-field is sharply physical: “Welcomed by those two, the opulent Vṛṣṇi host entered Khāṇḍavaprastha, resplendent with banners and flags” — the forest is presented as living inventory, not backdrop.
 
@@ -48,7 +48,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** whose streets were swept and sprinkled, adorned with heaps of flowers, and perfumed with cool sandalwaters of sacred fragrance,
 
 **What happens:** The line makes the forest concrete: “whose streets were swept and sprinkled, adorned with heaps of flowers, and perfumed with cool sandalwaters….”
-**Word-by-word:** संमृष्टसिक्तपन्थानं — streets rubbed and sprinkled · पुष्प्रकरशोभितम्। — adorned with flower-heaps · रसैः — the sap or juice of plants, Juice of fruit, any liquid or fluid, the best or finest or… (instr., pl., n.) · पुण्यगन्धै्निषेवितम् — sweet-scented, fragrant (nom., sg., f.) + the eleventh vowel of the alphabet (indecl.) + visited, frequented, occupied, held, practised, observed, approached resorted to, attended… (nom., sg., n.)
+**Word-by-word:** संमृष्टसिक्तपन्थानं (acc. sg. m. of संमृष्टसिक्तपथिन् — whose streets were swept and sprinkled) · पुष्पप्रकरशोभितम् (pp. acc. sg. n. of पुष्पप्रकरशोभित — adorned with heaps of flowers) · चन्दनस्य (gen. sg. n. of चन्दन — sandal) · रसैः (instr. pl. m. of रस — waters) · शीतैः (instr. pl. m. of शीत — cool) · पुण्यगन्धैः (instr. pl. m. of पुण्यगन्ध — sacred fragrance) · निषेवितम् (pp. acc. sg. n. of नि + √सेव् — perfumed)
 
 **Imagery, sound & craft:** The line works through touch and scale: “whose streets were swept and sprinkled, adorned with heaps of flowers, and perfumed with cool sandalwaters…”; the forest is presented as living inventory, not backdrop.
 
@@ -63,7 +63,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** with fragrant aloes burning in every quarter, thronged with joyful, well-nourished citizens, and graced by merchants.
 
 **What happens:** The range turns on this move by the fire: “with fragrant aloes burning in every quarter, thronged with joyful, well-nourished citizens, and graced by merchants..”
-**Word-by-word:** दह्यताऽगुरुणा — burning aloes · चैव — and indeed · देशे — point, region, spot, place, part, portion (acc., du., n.) · सुगन्धिना। — fragrant · हृष्टपुष्टजनाकीर्णं — crowded with thriving people · वणिग्भिरुपशोभितम् — graced by merchants
+**Word-by-word:** दह्यता (pres. part. pass. instr. sg. n. of √दह् — burning) · अगुरुणा (instr. sg. n. of अगुरु — aloes) · च (indecl. — and) · एव (indecl. — indeed) · देशे (loc. sg. m. of देश) · देशे (loc. sg. m. of देश — in every quarter) · सुगन्धिना (instr. sg. n. of सुगन्धिन् — fragrant) · हृष्टपुष्टजनाकीर्णं (pp. acc. sg. n. of हृष्टपुष्टजनाकीर्ण — thronged with joyful, well-nourished citizens) · वणिग्भिः (instr. pl. m. of वणिज् — by merchants) · उपशोभितम् (pp. acc. sg. n. of उप + √शुभ् — graced)
 
 **Imagery, sound & craft:** Sound and motion dominate: “with fragrant aloes burning in every quarter, thronged with joyful, well-nourished citizens, and graced by merchants.” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -78,7 +78,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Mighty-armed Keśava, Supreme among Men, entered the city together with Rāma, accompanied by the Vṛṣṇis, Andhakas, and Bhojas.
 
 **What happens:** What changes belongs to Kṛṣṇa: “Mighty-armed Keśava, Supreme among Men, entered the city together with Rāma, accompanied by the Vṛṣṇis, Andhakas….”
-**Word-by-word:** प्रतिपेदे — entered · महाबाहुः — mighty-armed · सह — with · केशवः। — Keśava; Kṛṣṇa · भोजैः — bestowing enjoyment, bountiful, liberal (instr., pl., n.) · समेतः — come together, assembled, joined, united (nom., sg., m.)
+**Word-by-word:** प्रतिपेदे (perf. 3 sg. middle of प्रति + √पद् — entered) · महाबाहुः (nom. sg. m. of महाबाहु — Mighty-armed) · सह (indecl. — together) · रामेण (instr. sg. m. of राम — with Rāma) · केशवः (nom. sg. m. of केशव — Keśava) · वृष्ण्यन्धकैः (instr. pl. m. of वृष्ण्यन्धक — Vṛṣṇis and Andhakas) · तथा (indecl. — and) · भोजैः (instr. pl. m. of भोज — Bhojas) · समेतः (pp. nom. sg. m. of सम् + आ + √इत? समेत — accompanied) · पुरुषोत्तमः (nom. sg. m. of पुरुषोत्तम — Supreme among Men)
 
 **Imagery, sound & craft:** The image is material rather than ornamental: “Mighty-armed Keśava, Supreme among Men, entered the city together with Rāma, accompanied by the Vṛṣṇis, Andhakas…”; the city is choreographed as a ritual surface.
 
@@ -93,7 +93,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Revered by citizens and by brahmins in their thousands, he entered the king’s palace, rivaling the abode of Purandara.
 
 **What happens:** Here the narrator narrows to Indra: “Revered by citizens and by brahmins in their thousands, he entered the king’s palace, rivaling the….”
-**Word-by-word:** संपूज्यमानः — being honored · पौरैश्च — and citizens · ब्राह्मणैश्च — Brahmin (instr., pl., n.) + and (indecl.) · सहस्रशः। — by thousands · विवेश — entered · भवनं — a place of abode, mansion, home, house, palace, dwelling (nom., sg., n.) · राज्ञः — of the king
+**Word-by-word:** संपूज्यमानः (pres. part. pass. nom. sg. m. of सम् + √पूज् — Revered) · पौरैः (instr. pl. m. of पौर — by citizens) · च (indecl. — and) · ब्राह्मणैः (instr. pl. m. of ब्राह्मण — by brahmins) · च (indecl. — and) · सहस्रशः (indecl. — in their thousands) · विवेश (perf. 3 sg. of √विश् — he entered) · भवनं (acc. sg. n. of भवन — palace) · राज्ञः (gen. sg. m. of राजन् — the king’s) · पुरन्दरगृहोपमम् (acc. sg. n. of पुरन्दरगृहोपम — rivaling the abode of Purandara)
 
 **Imagery, sound & craft:** The visible field is organized by contrast: “Revered by citizens and by brahmins in their thousands, he entered the king’s palace, rivaling the…” — the city is choreographed as a ritual surface.
 
@@ -108,7 +108,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Yudhiṣṭhira met Rāma according to due custom, and kissing Keśava upon the crown of the head, embraced him with both arms.
 
 **What happens:** The action begins with Yudhiṣṭhira: “Yudhiṣṭhira met Rāma according to due custom, and kissing Keśava upon the crown of the head….”
-**Word-by-word:** युधिष्ठिरस्तु — Yudhiṣṭhira (nom., sg., m.) + but (indecl.) · समागच्छद्यथाविधि। — any, every (voc., sg., m.) + to go, move, go away, set out, come, etc (sg., active) + etc (indecl.) · मूर्धि — on the head · केशवमाघ्राय — Keśava; Kṛṣṇa (nom., sg., n.) + to smell anything (dat., sg., m.) · बाहुभ्यां — mf. the arm, the fore-arm, the arm between the elbow and the wrist , etc. etc (dat., du., f.)
+**Word-by-word:** युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · तु (indecl. — and) · रामेण (instr. sg. m. of राम — Rāma) · समागच्छत् (imperf. 3 sg. of सम् + आ + √गम् — met) · यथाविधि (indecl. — according to due custom) · मूर्धि (loc. sg. m. of मूर्धन् — upon the crown of the head) · केशवम् (acc. sg. m. of केशव — Keśava) · आघ्राय (gerund of आ + √घ्रा — kissing) · बाहुभ्यां (instr. du. m. of बाहु — with both arms) · परिषस्वजे (perf. 3 sg. middle of परि + √स्वज् — embraced)
 
 **Imagery, sound & craft:** The verse measures the scene bodily: “Yudhiṣṭhira met Rāma according to due custom, and kissing Keśava upon the crown of the head…” — affection is staged in touch and recognition.
 
@@ -123,7 +123,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Delighted, Govinda honored him with humility, and duly greeted Bhīma, tiger among men, in return.
 
 **What happens:** The field of choices tightens around Kṛṣṇa: “Delighted, Govinda honored him with humility, and duly greeted Bhīma, tiger among men, in return..”
-**Word-by-word:** तं — him; it · प्रीयमाणो — being pleased · गोविन्दो — Govinda; Kṛṣṇa (nom., sg., m.) · च — and · पुरुषव्याघ्रं — ‘man-tiger’, of a demon (acc., sg., m.) · विधिवत्प्रत्यपूजयत् — according to rule (indecl.) + in for प्रति (indecl.) + to honour, worship, revere, respect, regard (sg., active)
+**Word-by-word:** तं (acc. sg. m. of तद् — him) · प्रीयमाणः (pres. part. middle nom. sg. m. of √प्री — Delighted) · गोविन्दः (nom. sg. m. of गोविन्द — Govinda) · विनयेन (instr. sg. m. of विनय — with humility) · अभिपूजयन् (imperf. 3 sg. of अभि + √पूज् (caus.) — honored) · भीमं (acc. sg. m. of भीम — Bhīma) · च (indecl. — and) · पुरुषव्याघ्रं (acc. sg. m. of पुरुषव्याघ्र — tiger among men) · विधिवत् (indecl. — duly) · प्रत्यपूजयत् (imperf. 3 sg. of प्रति + √पूज् (caus.) — greeted in return)
 
 **Imagery, sound & craft:** The image turns quantity into pressure: “Delighted, Govinda honored him with humility, and duly greeted Bhīma, tiger among men, in return.”; the forest is presented as living inventory, not backdrop.
 
@@ -138,7 +138,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** And Kuntī’s son Yudhiṣṭhira received all those foremost Vṛṣṇis and Andhakas with hospitable honors, according to rule and order of arrival:
 
 **What happens:** The verse tracks Kuntī through consequence: “And Kuntī’s son Yudhiṣṭhira received all those foremost Vṛṣṇis and Andhakas with hospitable honors, according to….”
-**Word-by-word:** तांश्च — he f. she n. it, that, this , etc (acc., pl., m.) + and (indecl.) · वृष्ण्यन्धकश्रेष्ठान्कुन्तीपुत्रो — वृष्णि॑ or वृ॑ष्णि , mfn. manly, strong, powerful, mighty (nom., du., m.) + blind (voc., sg., m.) + mf n. most splendid or beautiful, most beautiful of or among (acc., pl., m.) + Kuntī (nom., sg., f.) + son (nom., sg., m.) · युधिष्ठिरः। — Yudhiṣṭhira · प्रतिजग्राह — accepted · सत्कारैर्यथाविधि — kind treatment, honour, favour, reverence (instr., pl., m.) + etc (indecl.) · यथागतम् — by the way one came (indecl.)
+**Word-by-word:** तान् (acc. pl. m. of तद् — all those) · च (indecl. — and) · वृष्ण्यन्धकश्रेष्ठान् (acc. pl. m. of वृष्ण्यन्धकश्रेष्ठ — foremost Vṛṣṇis and Andhakas) · कुन्तीपुत्रः (nom. sg. m. of कुन्तीपुत्र — Kuntī’s son) · युधिष्ठिरः (nom. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · प्रतिजग्राह (perf. 3 sg. of प्रति + √ग्रह् — received) · सत्कारैः (instr. pl. m. of सत्कार — with hospitable honors) · यथाविधि (indecl. — according to rule) · यथागतम् (indecl. — order of arrival)
 
 **Imagery, sound & craft:** Here the physical detail is diagnostic: “And Kuntī’s son Yudhiṣṭhira received all those foremost Vṛṣṇis and Andhakas with hospitable honors, according to…” — the exchange itself is the action.
 
@@ -153,7 +153,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** some he venerated as elders, some he treated as peers, some he greeted with affection, and by others he was reverently saluted.
 
 **What happens:** A small but decisive motion belongs to Yudhiṣṭhira: “some he venerated as elders, some he treated as peers, some he greeted with affection, and….”
-**Word-by-word:** गुरुवत्पूजयामास — honored as elders · कांश्चित्कांश्चिद्धयस्यवत्। — some as elders, some as peers · कैश्चिदप्यभिवादितः — what? how? whence? wherefore? why? (instr., pl., n.) + in for चित् (indecl.) + work (nom., du., n.) + saluted respectfully (nom., sg., m.)
+**Word-by-word:** गुरुवत् (indecl. — as elders) · पूजयामास (perf. 3 sg. of √पूज् (caus.) — venerated) · कांश्चित् (acc. pl. m. of कश्चित् — some) · कांश्चित् (acc. pl. m. of कश्चित् — some) · हयस्यवत् (printed हयस्यवत्, read वयस्यवत्; indecl. — as peers) · अभ्यवदत् (imperf. 3 sg. of अभि + √वद् — greeted) · प्रेम्णा (printed प्रम्णा, read प्रेम्णा; instr. sg. n. of प्रेमन् — with affection) · कैश्चित् (instr. pl. m. of कश्चित् — by others) · अपि (indecl. — also) · अभिवादितः (pp. nom. sg. m. of अभि + √वद् (caus.) — saluted)
 
 **Imagery, sound & craft:** The surface detail carries the stakes: “some he venerated as elders, some he treated as peers, some he greeted with affection, and…” — hunger makes cosmology bodily.
 
@@ -168,7 +168,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Then Pṛthā, the Pārthas, and Kṛṣṇā, filled with delight, attained supreme gladness of heart upon meeting the lotus-eyed Lord.
 
 **What happens:** The scene advances as Kuntī speaks or acts: “Then Pṛthā, the Pārthas, and Kṛṣṇā, filled with delight, attained supreme gladness of heart upon meeting….”
-**Word-by-word:** ततः — then; from that · पृथा — Pṛthā; Kuntī · च — and · पार्थाश्च — Pārtha; son of Pṛthā, Arjuna (nom., pl., m.) + and (indecl.) · मुदिताः — joyful · कृष्णया — Kṛṣṇa (instr., sg., f.) · सह। — with · पुण्डरीकाक्षमासाद्य — ‘ l° -eyed’, of Viṣṇu or Kṛṣṇa (nom., sg., n.) + = आ-सादयितव्य above (indecl.) · बभूवुर्मुदितेन्द्रियाः — earth (pres., pl., active) + joyful (voc., participle, sg.) + fit for or belonging to or agreeable to Indra (nom., pl., m.)
+**Word-by-word:** ततः (indecl. — Then) · पृथा (nom. sg. f. of पृथा — Pṛthā) · च (indecl. — and) · पार्थाः (nom. pl. m. of पार्थ — the Pārthas) · च (indecl. — and) · मुदिताः (nom. pl. m. of मुदित — filled with delight) · कृष्णया (instr. sg. f. of कृष्णा — Kṛṣṇā) · सह (indecl. — and) · पुण्डरीकाक्षम् (acc. sg. m. of पुण्डरीकाक्ष — the lotus-eyed Lord) · आसाद्य (gerund of आ + √सद् — upon meeting) · बभूवुः (perf. 3 pl. of √भू — attained) · मुदितेन्द्रियाः (nom. pl. m. of मुदितेन्द्रिय — with glad hearts)
 
 **Imagery, sound & craft:** Motion gives the picture its force: “Then Pṛthā, the Pārthas, and Kṛṣṇā, filled with delight, attained supreme gladness of heart upon meeting…”; affection is staged in touch and recognition.
 
@@ -183,7 +183,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Beholding Saṅkarṣaṇa and Janārdana arrived in joy, Pṛthā regarded her son Yudhiṣṭhira as truly blessed with kinsmen.
 
 **What happens:** The register shifts through Balarāma: “Beholding Saṅkarṣaṇa and Janārdana arrived in joy, Pṛthā regarded her son Yudhiṣṭhira as truly blessed with….”
-**Word-by-word:** हर्षादभिगतौ — approached with joy · संकर्षणजनार्दनौ। — Saṅkarṣaṇa and Janārdana · बन्धुमन्तं — having relations, etc. etc (acc., sg., m.) · पृथा — Pṛthā; Kuntī · पार्थं — Pārtha · युधिष्ठिरममन्यत — Yudhiṣṭhira (acc., sg., m.) + in for 1. मद् (pl., active)
+**Word-by-word:** हर्षात् (abl. sg. m. of हर्ष — in joy) · अभिगतौ (pp. acc. du. m. of अभि + √गम् — arrived) · दृष्ट्वा (printed रष्ट्टा, read दृष्ट्वा; gerund of √दृश् — Beholding) · संकर्षणजनार्दनौ (acc. du. m. of संकर्षणजनार्दन — Saṅkarṣaṇa and Janārdana) · बन्धुमन्तं (acc. sg. m. of बन्धुमत् — truly blessed with kinsmen) · पृथा (nom. sg. f. of पृथा — Pṛthā) · पार्थं (acc. sg. m. of पार्थ — her son) · युधिष्ठिरम् (acc. sg. m. of युधिष्ठिर — Yudhiṣṭhira) · अमन्यत (imperf. 3 sg. middle of √मन् — regarded)
 
 **Imagery, sound & craft:** The scene is built from countable things: “Beholding Saṅkarṣaṇa and Janārdana arrived in joy, Pṛthā regarded her son Yudhiṣṭhira as truly blessed with…” — affection is staged in touch and recognition.
 
@@ -198,7 +198,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Then Saṅkarṣaṇa and Akrūra, immeasurable in spirit and open-handed, presented a flood of wealth to the auspicious Subhadrā:
 
 **What happens:** The argument is carried by Balarāma: “Then Saṅkarṣaṇa and Akrūra, immeasurable in spirit and open-handed, presented a flood of wealth to the….”
-**Word-by-word:** ततः — then; from that · भद्रवत्यै — for Bhadrā · सुभद्रायै — for Subhadrā · धनौघमुपजहतुः — bow (loc., sg., f.) + the 4th consonant of the Sanskṛt alphabet (nom., sg., n.) + additional, accessory (voc., sg., n.) + winter (nom., sg., m.)
+**Word-by-word:** ततः (indecl. — Then) · सङ्कर्षण (printed सङ्कर्ण, read सङ्कर्षण; nom. sg. m. of सङ्कर्षण — Saṅkarṣaṇa) · अक्रूरौ (nom. du. m. of अक्रूर — Akrūra) · अप्रमेयौ (nom. du. m. of अप्रमेय — immeasurable in spirit) · अदीनौ (printed अदीनवत्, read अदीनौ; nom. du. m. of अदीन — open-handed) · भद्रवत्यै (dat. sg. f. of भद्रवती — to the auspicious) · सुभद्रायै (dat. sg. f. of सुभद्रा — Subhadrā) · धनौघम् (acc. sg. m. of धनौघ — a flood of wealth) · उपजहतुः (perf. 3 du. of उप + √हृ — presented)
 
 **Imagery, sound & craft:** The verse gives the object a history: “Then Saṅkarṣaṇa and Akrūra, immeasurable in spirit and open-handed, presented a flood of wealth to the…” — objects are counted before feelings are named.
 
@@ -213,7 +213,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** corals, necklaces, ornaments by the thousands, and carpets, rugs, and coverings headed by tiger-skins.
 
 **What happens:** The scene does not pause; the forest moves: “corals, necklaces, ornaments by the thousands, and carpets, rugs, and coverings headed by tiger-skins..”
-**Word-by-word:** प्रवालानि — corals · च — and · हाराणि — necklaces · भूषणानि — ornaments · सहस्रशः। — by thousands
+**Word-by-word:** प्रवालानि (acc. pl. n. of प्रवाल — corals) · च (indecl. — and) · हाराणि (acc. pl. n. of हार — necklaces) · भूषणानि (acc. pl. n. of भूषण — ornaments) · सहस्रशः (indecl. — by thousands) · कुथाः (nom. pl. f. of कुथा — carpets) · आस्तरान् (acc. pl. m. of आस्तर — rugs) · परिस्तोमान् (acc. pl. m. of परिस्तोम — coverings) · व्याघ्राजिनपुरस्कृतान् (acc. pl. m. of व्याघ्राजिनपुरस्कृत — headed by tiger-skins)
 
 **Imagery, sound & craft:** The image keeps its cost in sight: “corals, necklaces, ornaments by the thousands, and carpets, rugs, and coverings headed by tiger-skins.”; the forest is presented as living inventory, not backdrop.
 
@@ -228,7 +228,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** With diverse heaps of gems, and with beds, seats, and conveyances, Yudhiṣṭhira’s palace became ablaze with radiance.
 
 **What happens:** The record fixes Yudhiṣṭhira at this point: “With diverse heaps of gems, and with beds, seats, and conveyances, Yudhiṣṭhira’s palace became ablaze with….”
-**Word-by-word:** रत्नीघैर्दीप्तिप्रभमजायत। — mf. the elbow (nom., du., m.) + the 4th consonant of the Sanskṛt alphabet (instr., pl., n.) + blazing, flaming, hot, shining, bright, brilliant, splendid (voc., sg., f.) + light; splendor (nom., sg., n.) + to generate, beget, produce, create, cause (pl., active) · शयनासनयानैश्च — sleeping and sitting (voc., sg., n.) + leading, conducting (instr., pl., n.) + and (indecl.) · युधिष्ठिरनिवेशनम् — Yudhiṣṭhira (voc., sg., m.) + mf n. entering (nom., sg., n.)
+**Word-by-word:** विविधैः (instr. pl. m. of विविध — With diverse) · च (indecl. — and) · एव (indecl. — and) · रत्नौघैः (printed रत्नीघैर्, read रत्नौघैः; instr. pl. m. of रत्नौघ — heaps of gems) · दीप्तिप्रभम् (nom. sg. n. of दीप्तिप्रभ — ablaze with radiance) · अजायत (imperf. 3 sg. middle of √जन् — became) · शयनासनयानैः (instr. pl. n. of शयनासनयान — with beds, seats, and conveyances) · च (indecl. — and) · युधिष्ठिरनिवेशनम् (nom. sg. n. of युधिष्ठिरनिवेशन — Yudhiṣṭhira’s palace)
 
 **Imagery, sound & craft:** The detail is chosen for position as much as beauty: “With diverse heaps of gems, and with beds, seats, and conveyances, Yudhiṣṭhira’s palace became ablaze with…” — the fire is tactile—appetite, tongue and furnace at once.
 
@@ -243,7 +243,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** Then a supreme wedding festival, delightful to the young, was celebrated for seven nights in honor of auspicious Subhadrā.
 
 **What happens:** The step belongs to Subhadrā, not to fate alone: “Then a supreme wedding festival, delightful to the young, was celebrated for seven nights in honor….”
-**Word-by-word:** ततः — then; from that · प्रीतिकरो — causing pleasure to (nom., sg., m.) · भद्रवत्यै — for Bhadrā · सुभद्रायै — for Subhadrā · सप्तरात्रमवर्तत — a period of 7 nights , a week (nom., sg., n.) + surrounding, enclosing, obstructing (sg., middle)
+**Word-by-word:** ततः (indecl. — Then) · प्रीतिकरः (nom. sg. m. of प्रीतिकर — delightful) · यूनां (gen. pl. m. of युवन् — to the young) · विवाहपरमोत्सवः (nom. sg. m. of विवाहपरमोत्सव — a supreme wedding festival) · भद्रवत्यै (dat. sg. f. of भद्रवती — in honor of) · सुभद्रायै (dat. sg. f. of सुभद्रा — Subhadrā) · सप्तरात्रम् (nom. sg. n. of सप्तरात्र — for seven nights) · अवर्तत (imperf. 3 sg. middle of √वृत् — was celebrated)
 
 **Imagery, sound & craft:** The verse makes a body or element speak: “Then a supreme wedding festival, delightful to the young, was celebrated for seven nights in honor…” — affection is staged in touch and recognition.
 
@@ -258,7 +258,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** To them the far-famed Hṛṣīkeśa bestowed superb wealth for the groom’s party—Subhadrā’s bridal portion, the gift due from her kinsmen:
 
 **What happens:** A relation is redrawn by Kṛṣṇa: “To them the far-famed Hṛṣīkeśa bestowed superb wealth for the groom’s party—Subhadrā’s bridal portion, the gift….”
-**Word-by-word:** तेषां — of them · ददौ — gave · हृषीकेशो — Hṛṣīkeśa; Kṛṣṇa (nom., sg., m.) · धनमुत्तमम्। — wealth (nom., sg., n.) + most, in the highest degree (indecl.) · हरणं — carrying off; abduction · वै — indeed · ज्ञातिदेयं — known, ascertained, comprehended, perceived, understood (voc., sg., f.) + to be given or presented or granted or shown (nom., nominal derivative, sg.) · महायशाः — of great fame
+**Word-by-word:** तेषां (gen. pl. m. of तद् — To them) · ददौ (perf. 3 sg. of √दा — bestowed) · हृषीकेशः (nom. sg. m. of हृषीकेश — Hṛṣīkeśa) · जन्यार्थं (printed जन्याथं, read जन्यार्थं; acc. sg. m. of जन्यार्थ — for the groom’s party) · धनम् (acc. sg. n. of धन — wealth) · उत्तमम् (acc. sg. n. of उत्तम — superb) · हरणं (acc. sg. n. of हरण — bridal portion) · वै (indecl. — indeed) · सुभद्रायाः (gen. sg. f. of सुभद्रा — Subhadrā’s) · ज्ञातिदेयं (acc. sg. n. of ज्ञातिदेय — the gift due from her kinsmen) · महायशाः (nom. sg. m. of महायशस् — the far-famed)
 
 **Imagery, sound & craft:** The sensory frame is directional: “To them the far-famed Hṛṣīkeśa bestowed superb wealth for the groom’s party—Subhadrā’s bridal portion, the gift…” — objects are counted before feelings are named.
 
@@ -273,7 +273,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** a thousand golden-bodied chariots hung with garlands of bells, yoked with four steeds and manned by skilled, well-trained charioteers,
 
 **What happens:** The pressure becomes visible through Yudhiṣṭhira: “a thousand golden-bodied chariots hung with garlands of bells, yoked with four steeds and manned by….”
-**Word-by-word:** रथानां — chariot (gen., pl., f.) · चतुर्युजामुपेतानां — put to in a yoke of 4 (gen., pl., f.) + one who has come near or approached, one who has betaken himself to, approached , arrived… (gen., pl., f.) · सूतैः — urged, impelled etc (instr., nominal derivative, participle)
+**Word-by-word:** रथानां (gen. pl. m. of रथ — of chariots) · काञ्चनाङ्गानां (gen. pl. m. of काञ्चनाङ्ग — golden-bodied) · किङ्किणीजालमालिनाम् (gen. pl. m. of किङ्किणीजालमालिन् — hung with garlands of bells) · चतुर्युजाम् (gen. pl. m. of चतुर्युज् — yoked with four) · उपेतानां (gen. pl. m. of उपेत — with) · सूतैः (instr. pl. m. of सूत — charioteers) · कुशलशिक्षितैः (instr. pl. m. of कुशलशिक्षित — skilled, well-trained)
 
 **Imagery, sound & craft:** The picture depends on adjacency: “a thousand golden-bodied chariots hung with garlands of bells, yoked with four steeds and manned by…” — wheels and speed organize the field of action.
 
@@ -288,7 +288,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** did glorious Kṛṣṇa give, along with ten thousand milch cows of Mathurā, of auspicious luster,
 
 **What happens:** The episode’s logic requires this from Kṛṣṇa: “did glorious Kṛṣṇa give, along with ten thousand milch cows of Mathurā, of auspicious luster.”
-**Word-by-word:** सहस्रं — thousand · कृष्णो — Kṛṣṇa · गवामयुतमेव — cow; earth; ray (gen., pl., f.) + ten thousand; countless (nom., sg., n.) + indeed (indecl.) · च। — and · श्रीमान्माधुरदेश्यानां — prosperous; glorious (nom., sg., m.) + mf n. relating to or coming from Madhura or Madhurā (voc., sg., n.) + to be pointed or picked out, excellent in its kind, standard (gen., nominal derivative, pl.) · दोग्ध्रीणां — a milker (gen., pl., f.) · पुण्यवर्चसाम् — cleaning, purifying (nom., du., n.) + having no vigour or energy (gen., pl., f.)
+**Word-by-word:** सहस्रं (acc. sg. n. of सहस्र — a thousand) · प्रददौ (printed प्रददौं, read प्रददौ; perf. 3 sg. of प्र + √दा — give) · कृष्णो (nom. sg. m. of कृष्ण — Kṛṣṇa) · गवाम् (gen. pl. f. of गो — cows) · अयुतम् (acc. sg. n. of अयुत — ten thousand) · एव (indecl. — along with) · च (indecl. — and) · श्रीमान् (nom. sg. m. of श्रीमत् — glorious) · माधुरदेश्यानां (gen. pl. f. of माधुरदेशी — of Mathurā) · दोग्ध्रीणां (gen. pl. f. of दोग्ध्री — milch) · पुण्यवर्चसाम् (gen. pl. f. of पुण्यवर्चस् — of auspicious luster)
 
 **Imagery, sound & craft:** The image is both instrument and threat: “did glorious Kṛṣṇa give, along with ten thousand milch cows of Mathurā, of auspicious luster” — objects are counted before feelings are named.
 
@@ -303,7 +303,7 @@ Yudhiṣṭhira sends Nakula and Sahadeva ahead, and the Vṛṣṇi host enters
 **Translation:** and a thousand pure white mares gleaming like moonbeams, adorned with gold, did Janārdana bestow in love.
 
 **What happens:** A boundary is crossed by Kṛṣṇa: “and a thousand pure white mares gleaming like moonbeams, adorned with gold, did Janārdana bestow in….”
-**Word-by-word:** बडवानां — in truth, certainly (indecl.) + mfn (acc., sg., f.) · च — and · शुद्धानां — cleansed, cleared, clean, pure, clear, free from , bright, white, etc. etc (gen., nominal derivative, participle) · ददौ — gave · जनार्दनः — Janārdana; Kṛṣṇa · प्रीत्या — in a state of joyful excitement, gladly, with joy (indecl.) · सहस्रं — thousand · हेमभूषितम् — adorned with gold
+**Word-by-word:** बडवानां (gen. pl. f. of बडवा — mares) · च (indecl. — and) · शुद्धानां (gen. pl. f. of शुद्ध — pure white) · चन्द्रांशुसमवर्चसाम् (gen. pl. f. of चन्द्रांशुसमवर्चस् — gleaming like moonbeams) · ददौ (perf. 3 sg. of √दा — bestow) · जनार्दनः (nom. sg. m. of जनार्दन — Janārdana) · प्रीत्या (instr. sg. f. of प्रीति — in love) · सहस्रं (acc. sg. n. of सहस्र — a thousand) · हेमभूषितम् (pp. acc. sg. n. of हेमभूषित — adorned with gold)
 
 **Imagery, sound & craft:** The verse holds an object long enough to interpret it: “and a thousand pure white mares gleaming like moonbeams, adorned with gold, did Janārdana bestow in…” — objects are counted before feelings are named.
 

@@ -18,7 +18,7 @@ Kṛṣṇā bears Sahadeva’s son under a lunar mansion presided over by Fire,
 **Translation:** Then Kṛṣṇā gave birth to a son from Sahadeva under the lunar mansion ruled by Fire; therefore they know him as Śrutasena.
 
 **What happens:** Kṛṣṇā (Draupadī) gives birth to a son by Sahadeva under the fire-ruled lunar mansion, and because of that they call him Śrutasena.
-**Word-by-word:** ततः अजीजनत् — then she gave birth (causative/imperfect 3 sg. of √जन्) · कृष्णा — Kṛṣṇā, Draupadī (nom. sg. f.) · नक्षत्रे वह्निदैवते (printed वह्विदैवते) — under the lunar mansion whose deity is Fire (नक्षत्र loc. sg. n. + वह्नि fire + दैवत deity; the printed ह्व misreads ह्न) · सहदेवात् सुतं — a son from Sahadeva (abl. sg. + सुत acc. sg. m.) · तस्मात् — therefore · शुतसेन इति तं विदुः — they know him as “Śrutasena” (शुतसेन + इति + तं + विदुः, perfect 3 pl. of √विद्)
+**Word-by-word:** ततः (indecl. — Then) · अजीजनत् (aor. 3 sg. of √जन् (caus.) — gave birth) · कृष्णा (nom. sg. f. of कृष्णा — Kṛṣṇā) · नक्षत्रे (loc. sg. n. of नक्षत्र — under the lunar mansion) · वह्निदैवते (loc. sg. n. of वह्निदैवत — ruled by Fire) · सहदेवात् (abl. sg. m. of सहदेव — from Sahadeva) · सुतं (acc. sg. m. of सुत — a son) · तस्मात् (indecl. (abl. of तद्) — therefore) · श्रुतसेन (printed शुतसेन, read श्रुतसेन; nom. sg. m. of श्रुतसेन — Śrutasena) · इति (indecl. — as) · तं (acc. sg. m. of तद् — him) · विदुः (perf. 3 pl. of √विद् — they know)
 
 **Imagery, sound & craft:** A birth is compressed into a line of cause and name. The astronomical detail, नक्षत्रे वह्निदैवते, is not decoration: it explains तस्मात्, “therefore,” and the name श्रुतसेन. The verb अजीजनत् is causative in form (“caused to be born”), which quietly gives the mother the active role, and विदुः, “they know,” makes the name a social fact rather than a private one.
 
@@ -33,7 +33,7 @@ Kṛṣṇā bears Sahadeva’s son under a lunar mansion presided over by Fire,
 **Translation:** Born at intervals of one year, these illustrious sons of Draupadī grew up, O king of kings, devoted to one another’s welfare.
 
 **What happens:** These illustrious sons of Draupadī were born a year apart, O king of kings, and they grew up seeking one another’s good.
-**Word-by-word:** एकवर्षान्तराः तु एते — but these at intervals of one year (एक one + वर्ष year + अन्तर interval; nom. pl. m.) · द्रौपदेयाः यशस्विनः (printed द्रौपदेया यशस्विनः) — the illustrious sons of Draupadī (nom. pl. m.) · अन्वजायन्त — were born one after another (अनु + √जन्, imperfect 3 pl. middle) · राजेन्द्र — O lord of kings (voc. sg.) · परस्परहितैषिणः — desiring one another’s welfare (परस्पर + हित + एषिन्, nom. pl. m.)
+**Word-by-word:** एकवर्षान्तराः (nom. pl. m. of एकवर्षान्तर — Born at intervals of one year) · तु (indecl. — but) · एते (nom. pl. m. of एतद् — these) · द्रौपदेयाः (nom. pl. m. of द्रौपदेय — sons of Draupadī) · यशस्विनः (nom. pl. m. of यशस्विन् — illustrious) · अन्वजायन्त (imperf. 3 pl. middle of अनु + √जन् — grew up) · राजेन्द्र (voc. sg. m. of राजेन्द्र — O king of kings) · परस्परहितैषिणः (nom. pl. m. of परस्परहितैषिन् — devoted to one another’s welfare)
 
 **Imagery, sound & craft:** Time is measured, एकवर्षान्तराः, against a bond that grows across it, परस्परहितैषिणः. The vocative राजेन्द्र turns the narration outward to the listener, the way an epic bard keeps the king addressed. यशस्विनः, “illustrious,” is placed early so that the five brothers are praised before they have done anything.
 
@@ -48,7 +48,7 @@ Kṛṣṇā bears Sahadeva’s son under a lunar mansion presided over by Fire,
 **Translation:** Their birth-rites, tonsure, and sacred-thread investitures were duly performed in order by Dhaumya, O best of the Bharatas.
 
 **What happens:** Dhaumya, the family priest, carries out their birth-rites, tonsure and sacred-thread investiture in the proper sequence, O best of the Bharatas.
-**Word-by-word:** जातकर्माणि आनुपूर्व्यात् चूडोपनयनानि च (printed …द्यूडोपनयनानि) — birth-rites, tonsure and investiture in order (जातकर्मन् n. pl. + आनुपूर्व्य n. abl. “in succession” + चूडा tonsure + उपनयन initiation; n. pl.) · चकार विधिवत् धौम्यः तेषां भरतसत्तम (printed विधिवन्द्धौम्यस्तेषां) — Dhaumya performed them according to rule for them (चकार perfect 3 sg. + विधिवत् indecl. + धौम्य nom. sg. + तेषां gen. pl. + भरतसत्तम voc.)
+**Word-by-word:** जातकर्माणि (acc. pl. n. of जातकर्मन् — birth-rites) · आनुपूर्व्यात् (abl. sg. n. of आनुपूर्व्य — in order) · चूडोपनयनानि (acc. pl. n. of चूडोपनयन — tonsure, and sacred-thread investitures) · च (indecl. — and) · चकार (perf. 3 sg. of √कृ — performed) · विधिवत् (indecl. — duly) · धौम्यः (nom. sg. m. of धौम्य — Dhaumya) · तेषां (gen. pl. m. of तद् — for them) · भरतसत्तम (voc. sg. m. of भरतसत्तम — O best of the Bharatas)
 
 **Imagery, sound & craft:** A list of rituals, each a threshold: birth, hair, thread. आनुपूर्व्यात्, “in order,” is the key word; the verse is about sequence, not spectacle. The long compound piling the ceremonies together is released by चकार at the end as a single completed act.
 
@@ -63,7 +63,7 @@ Kṛṣṇā bears Sahadeva’s son under a lunar mansion presided over by Fire,
 **Translation:** Having completed their study of the Vedas with steadfast vows, they acquired the entire science of archery, divine and human, from Arjuna.
 
 **What happens:** Having finished Vedic study with vows well kept, the sons take up the entire science of archery, divine and human, from Arjuna.
-**Word-by-word:** कृत्वा च वेदाध्ययनम् ततः — having done Vedic study, then (gerund + ततः indecl.) · सुचरितव्रताः — whose vows are well performed (सु + चरित + व्रत; nom. pl. m.) · जगृहुः सर्वम् इष्वस्त्रम् अर्जुनात् दिव्यमानुषम् (printed इष्वसत्रम्) — they seized the whole missile science of arrows, divine and human, from Arjuna (√ग्रह् perfect 3 pl. + इषु arrow + अस्त्र missile; अर्जुनात् abl. + दिव्यमानुष adj.)
+**Word-by-word:** कृत्वा (gerund of √कृ — Having completed) · च (indecl. — and) · वेदाध्ययनम् (acc. sg. n. of वेदाध्ययन — their study of the Vedas) · ततः (indecl. — then) · सुचरितव्रताः (nom. pl. m. of सुचरितव्रत — with steadfast vows) · जगृहुः (perf. 3 pl. of √ग्रह् — they acquired) · सर्वम् (acc. sg. n. of सर्व — the entire) · इष्वस्त्रम् (printed इष्वसत्रम्, read इष्वस्त्रम्; acc. sg. n. of इष्वस्त्र — science of archery) · अर्जुनात् (abl. sg. m. of अर्जुन — from Arjuna) · दिव्यमानुषम् (acc. sg. n. of दिव्यमानुष — divine and human)
 
 **Imagery, sound & craft:** A transfer drives this verse, and it uses transfer-verbs: कृत्वा (“having done”) for the Vedas, जगृहुः (“they seized”) for arms. वेदाध्ययनम् precedes archery, so the weapon-science is framed as an extension of study rather than a break from it. सुचरितव्रताः puts discipline before skill, and अर्जुनात् names the teacher as the source of both kinds of archery, दिव्यमानुषम्.
 
@@ -78,7 +78,7 @@ Kṛṣṇā bears Sahadeva’s son under a lunar mansion presided over by Fire,
 **Translation:** Surrounded by these broad-chested, great-chariot sons, like children of the gods, the Pāṇḍavas attained supreme delight, O tiger among kings.
 
 **What happens:** The Pāṇḍavas, surrounded by these sons who are broad-chested and great chariot-warriors like children of the gods, attain joy, O tiger among kings.
-**Word-by-word:** दिव्यगर्भोपमैः पुत्रैः (printed पुत्रैव्…, the व् belonging to the next word) — with sons like divine-born children (दिव्य + गर्भ + उपम; instr. pl.) · व्यूढोरस्कैः (printed व्मूढ…) — with broad, firm chests (व्यूढ + उरस्क; instr. pl.) · महारथैः — with great chariot-warriors (instr. pl.) · अन्विताः (printed अन्विता) — attended by, surrounded (nom. pl. m.) · राजशार्दूल — O tiger among kings (voc.) · पाण्डवाः (printed पाण्डवा) — the Pāṇḍavas (nom. pl. m.) · मुदम् आप्नुवन् (printed आप्नुवन्) — attained joy (मुद् acc. sg. + √आप् imperfect 3 pl.)
+**Word-by-word:** दिव्यगर्भोपमैः (instr. pl. m. of दिव्यगर्भोपम — like children of the gods) · पुत्रैः (instr. pl. m. of पुत्र — sons) · व्यूढोरस्कैः (instr. pl. m. of व्यूढोरस्क — broad-chested) · महारथैः (instr. pl. m. of महारथ — great-chariot) · अन्विताः (nom. pl. m. of अन्वित — Surrounded) · राजशार्दूल (voc. sg. m. of राजशार्दूल — O tiger among kings) · पाण्डवाः (nom. pl. m. of पाण्डव — the Pāṇḍavas) · मुदम् (acc. sg. f. of मुद् — delight) · आप्नुवन् (imperf. 3 pl. of आ + √आप् — attained)
 
 **Imagery, sound & craft:** A closing tableau: a father surrounded by sons. The instruments pile up, दिव्यगर्भोपमैः, व्यूढोरस्कैः, महारथैः, and then the verb मुदमाप्नुवन् gathers them into a single feeling. राजशार्दूल, the lion-address, sets the small domestic joy inside the epic’s royal frame.
 

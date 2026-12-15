@@ -31,7 +31,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The teller states his errand plainly: he came *in order to see* — and what he sees is a company of the long-lived, Brahman become visible, radiant as sun and fire.
 
-**Word-by-word:** दिदृक्षुः (uncertain; printed दिद्क्षुः; nom. sg. m. desiderative of √दृश् — wishing to see) · आगतः (pp. nom. sg. m. of आ + √गम् — come) · तस्मात् (abl. sg. — from that place) · समीपम् (acc. sg. n. — near) · भवताम् (gen. pl. m. — of you) · इह (indecl. — here) · आयुष्मन्तः (voc. pl. m. — O long-lived ones) · सर्वे (nom. pl. m. — all) · एव (indecl. — indeed) · ब्रह्मभूताः (printed ब्रह्मभाता; nom. pl. m. of ब्रह्म + भूत — become Brahman) · हि (indecl. — for) · मे (gen. sg. — by me) · मताः (pp. nom. pl. m. of √मन् — regarded) · अस्मिन् यज्ञे (loc. sg. m. — in this sacrifice) · महाभागाः (printed महाभङ्गाः; voc. pl. m. — O greatly fortunate ones) · सूर्यपावकवर्चसः (nom. pl. m. — radiant as the sun and fire)
+**Word-by-word:** दिदृक्षुः (uncertain; printed दिद्क्षुः; nom. sg. m. desiderative of √दृश् — wishing to see) · आगतः (pp. nom. sg. m. of आ + √गम् — come) · तस्मात् (abl. sg. — from that place) · समीपम् (acc. sg. n. — near) · भवताम् (gen. pl. m. — of you) · इह (indecl. — here) · आयुष्मन्तः (voc. pl. m. — O long-lived ones) · सर्वे (nom. pl. m. — all) · एव (indecl. — indeed) · ब्रह्मभूताः (printed ब्रह्मभाता; nom. pl. m. of ब्रह्म + भूत — become Brahman) · हि (indecl. — for) · मे (gen. sg. — by me) · मताः (pp. nom. pl. m. of √मन् — regarded) · अस्मिन् (loc. sg. m. of इदम् — in this) · यज्ञे (loc. sg. m. — sacrifice) · महाभागाः (printed महाभङ्गाः; voc. pl. m. — O greatly fortunate ones) · सूर्यपावकवर्चसः (nom. pl. m. — radiant as the sun and fire)
 
 **Imagery, sound & craft:** The desiderative *didṛkṣuḥ* is the verse's jewel — Sanskrit's wanting-form turns a visit into a pilgrimage: Sauti came not to perform but to *see*, and the seeing is the point. The praise then climbs: long-lived, Brahman-become, greatly fortunate, sun-and-fire radiant — a crescendo of epithets that makes the assembly itself a kind of theophany. The teller's reverence frames the sages as objects of *darśana*, like deities in a temple.
 
@@ -67,7 +67,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The menu is spelled out: Purāṇa-collections, dharma-artha tales, or *itivṛtta* — "thus-it-happened," the chronicles of kings and sages.
 
-**Word-by-word:** पुराणसंहिताः (acc. pl. f. — the Purāṇa collections) · पुण्याः (acc. pl. f. — holy) · कथाः (acc. pl. f. — tales) · धर्मार्थसंश्रिताः (acc. pl. f. — resting on dharma and artha) · इतिवृत्तम् (nom./acc. sg. n. — history, account) · नरेन्द्राणाम् (gen. pl. m. — of the kings) · ऋषीणाम् च (gen. pl. m. — and of the sages) · महात्मनाम् (gen. pl. m. — of the great-souled)
+**Word-by-word:** पुराणसंहिताः (acc. pl. f. — the Purāṇa collections) · पुण्याः (acc. pl. f. — holy) · कथाः (acc. pl. f. — tales) · धर्मार्थसंश्रिताः (acc. pl. f. — resting on dharma and artha) · इतिवृत्तम् (nom./acc. sg. n. — history, account) · नरेन्द्राणाम् (gen. pl. m. — of the kings) · ऋषीणाम् (gen. pl. m. — of sages) · च (indecl. — and) · महात्मनाम् (gen. pl. m. — of the great-souled)
 
 **Imagery, sound & craft:** The verse is a one-line catalogue of Indian sacred genres — mythic Purāṇa, normative dharma-artha discourse, and historical *itivṛtta* — and the epic thus announces its own generic range before choosing: it will be all three at once. The word *itivṛtta* itself claims truth: this happened, thus. The teller's menu is a theory of literature in three items.
 
@@ -85,7 +85,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The sages answer with a specification of authorship: the Purāṇa proclaimed by the supreme sage Dvaipāyana, most holy, revered on hearing by gods and Brahmarṣis alike.
 
-**Word-by-word:** द्वैपायनेन (instr. sg. m. — by Dvaipāyana) · यत् प्रोक्तम् (printed प्रक्तं; pp. nom. sg. n. of प्र + √वच् — what was spoken) · पुराणम् (acc. sg. n. — the Purāṇa) · परमर्षिणा (instr. sg. m. — by the supreme seer) · सुपुण्यम् (printed सुपुर्…; nom. sg. n. — most holy) · ब्रह्मर्षिभिः च एव (instr. pl. m. — and by the Brahmarṣis indeed) · श्रुत्वा (gerund of √श्रु — having heard) · यत् अभिपूजितम् (pp. nom. sg. n. — which was revered)
+**Word-by-word:** द्वैपायनेन (instr. sg. m. — by Dvaipāyana) · यत् (nom. sg. n. of यद् — what) · प्रोक्तम् (printed प्रक्तं; pp. nom. sg. n. of प्र + √वच् — spoken) · पुराणम् (acc. sg. n. — the Purāṇa) · परमर्षिणा (instr. sg. m. — by the supreme seer) · सुपुण्यम् (printed सुपुर्…; nom. sg. n. — most holy) · ब्रह्मर्षिभिः (instr. pl. m. — by the Brahmarṣis) · च (indecl. — and) · एव (indecl. — indeed) · श्रुत्वा (gerund of √श्रु — having heard) · यत् (nom. sg. n. of यद् — which) · अभिपूजितम् (pp. nom. sg. n. — revered)
 
 **Imagery, sound & craft:** The request is a reverence in the grammatical form of a relative clause: the tale is identified by its author (*Dvaipāyana*), its rank (*paramarṣi*, supreme sage), and its reception (revered by gods and seers on hearing). The syntax suspends — the main verb of asking arrives only at verse 28 — so the request itself performs longing across four verses. Authorship, holiness, and divine reception are the three credentials demanded.
 
@@ -121,7 +121,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The request names its object at last: the Bhārata chronicle — sacred, textually sound, meaningful, refined in language, divine in speech, enriched by many sciences.
 
-**Word-by-word:** भारतस्य इतिहासस्य (gen. sg. m. — of the Bhārata history) · पुण्याम् (acc. sg. f. — holy) · ग्रन्थार्थसंयुताम् (acc. sg. f. — joined with text and meaning) · संस्कारोपगताम् (acc. sg. f. — accompanied by refinement) · ब्राह्मीम् (acc. sg. f. — the Brāhmī speech, scripture) · नानाशास्त्रोपबृंहिताम् (acc. sg. f. — enlarged by many sciences)
+**Word-by-word:** भारतस्य (gen. sg. m. — of Bhārata) · इतिहासस्य (gen. sg. m. — of the history) · पुण्याम् (acc. sg. f. — holy) · ग्रन्थार्थसंयुताम् (acc. sg. f. — joined with text and meaning) · संस्कारोपगताम् (acc. sg. f. — accompanied by refinement) · ब्राह्मीम् (acc. sg. f. — the Brāhmī speech, scripture) · नानाशास्त्रोपबृंहिताम् (acc. sg. f. — enlarged by many sciences)
 
 **Imagery, sound & craft:** The verse is the formal request, and it is a specification of *style*: textual integrity, refinement, divine speech, breadth of science. The epic is claimed as a literary and encyclopedic totality — *bhārata*, *itihāsa*, *saṃhitā* (verse 28) are its three names, and this verse supplies the adjectives: sacred, sound, refined, divine, enriched. *Saṃskāra* — the grammatical and stylistic polish of Sanskrit — promises that the vast tale is also a triumph of language.
 
@@ -139,7 +139,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The pedigree is restated as specification: the tale Vaiśampāyana recited exactly, for King Janamejaya, questioned at the session, by Dvaipāyana's command.
 
-**Word-by-word:** जनमेजयस्य राज्ञः (gen. sg. m. — of King Janamejaya) · याम् (acc. sg. f. — which) · वैशंपायनः (nom. sg. m. — Vaiśampāyana) · उक्तवान् (nom. sg. m. periphrastic perfect of √वच् — spoke) · यथावत् (indecl. — as it was) · सः ऋषिः (nom. sg. m. — that seer) · पृष्टः (pp. nom. sg. m. of √प्रच्छ् — asked) · सत्रे (loc. sg. n. — at the sacrifice) · द्वैपायनाज्ञया (instr. sg. f. — by Dvaipāyana’s command)
+**Word-by-word:** जनमेजयस्य (gen. sg. m. — of Janamejaya) · राज्ञः (gen. sg. m. — of the king) · याम् (acc. sg. f. — which) · वैशंपायनः (nom. sg. m. — Vaiśampāyana) · उक्तवान् (nom. sg. m. periphrastic perfect of √वच् — spoke) · यथावत् (indecl. — as it was) · सः (nom. sg. m. of तद् — that) · ऋषिः (nom. sg. m. — seer) · पृष्टः (pp. nom. sg. m. of √प्रच्छ् — asked) · सत्रे (loc. sg. n. — at the sacrifice) · द्वैपायनाज्ञया (instr. sg. f. — by Dvaipāyana’s command)
 
 **Imagery, sound & craft:** The transmission chain is fixed again, now as a condition of the request: Vyāsa's command (*ājñā*) authorizes, Vaiśampāyana's exactness (*yathāvat*) guarantees, Janamejaya's session occasions. The phrase *dvaipāyanājñayā* makes the recitation an act of obedience, not improvisation — the tale travels under orders. Accuracy is the repeated keynote: *yathāvat*, "as-it-was," the narrator's oath embedded in the audience's request.
 
@@ -157,7 +157,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The suspended request lands: the holy compilation of wondrous-deeded Vyāsa, joined to the four Vedas, dispelling the fear of sin — "that we desire to hear."
 
-**Word-by-word:** वेदैः चतुर्भिः (instr. pl. m. — with the four Vedas) · संयुक्ताम् (pp. acc. sg. f. — joined) · व्यासस्य अद्भुतकर्मणः (gen. sg. m. — of Vyāsa of wondrous deeds) · संहिताम् (acc. sg. f. — the collection) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामः (present 1 pl. of √इष् — we wish) · पुण्याम् (acc. sg. f. — holy) · पापभयापहाम् (acc. sg. f. — removing the fear of sin)
+**Word-by-word:** वेदैः (instr. pl. m. — with the Vedas) · चतुर्भिः (instr. pl. m. — four) · संयुक्ताम् (pp. acc. sg. f. — joined) · व्यासस्य (gen. sg. m. — of Vyāsa) · अद्भुतकर्मणः (gen. sg. m. — of wondrous deeds) · संहिताम् (acc. sg. f. — the collection) · श्रोतुम् (infinitive of √श्रु — to hear) · इच्छामः (present 1 pl. of √इष् — we wish) · पुण्याम् (acc. sg. f. — holy) · पापभयापहाम् (acc. sg. f. — removing the fear of sin)
 
 **Imagery, sound & craft:** Four verses of suspended genitives resolve into the single operative word *saṃhitā* — compilation, joined-together text — and its promised effect: *pāpa-bhayāpahā*, remover of the fear of sin. The request is framed as spiritual need, not curiosity: these sages want the text that frees from fear. *Saṃyuktā vedaiś caturbhiḥ* — "joined with the four Vedas" — claims for the epic the authority of scripture itself, the boldest warrant a hearer could demand.
 
@@ -193,7 +193,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The invocation completes its paradox: the source is being and non-being, the universe itself, and yet beyond both — Creator of high and low, ancient, supreme, imperishable.
 
-**Word-by-word:** असत् च सत् च एव च (nom. sg. n. — being and non-being) · यत् विश्वम् (printed यद्धिश्वं; nom. sg. n. — the universe) · सदसतः परम् (nom. sg. n. — beyond being and non-being) · परावराणाम् (gen. pl. m. — of high and low) · स्रष्टारम् (acc. sg. m. — creator) · पुराणम् (acc. sg. m. — ancient) · परमव्ययम् (acc. sg. m. — supreme and imperishable)
+**Word-by-word:** असत् (nom. sg. n. of असत् — non-being) · च (indecl. — and) · सत् (nom. sg. n. of सत् — being) · च (indecl. — and) · एव (indecl. — indeed) · च (indecl. — and) · यत् (printed यद्धिश्वं; nom. sg. n. of यद् — which) · विश्वम् (nom. sg. n. — universe) · सदसतः (gen./abl. sg. of सदसत् — of being and non-being) · परम् (nom./acc. sg. n. — beyond) · परावराणाम् (gen. pl. m. — of high and low) · स्रष्टारम् (acc. sg. m. — creator) · पुराणम् (acc. sg. m. — ancient) · परमव्ययम् (acc. sg. m. — supreme and imperishable)
 
 **Imagery, sound & craft:** The verse completes the Vedāntic paradox with classical exactness: the source is both *sat* and *asat*, and yet *sad-asataḥ param* — beyond existence and non-existence alike. This is the stock description of Brahman in the Upaniṣadic and Gītā traditions, here placed at the head of a war-epic: the Mahābhārata announces that its metaphysical frame is the highest theology available. The universal scope (*viśvam*) then narrows to creative agency (*sraṣṭāram parāvarāṇām*) — the Absolute as maker of gods and men.
 
@@ -229,7 +229,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The vow itself: "I shall expound" — the sacred doctrine of the great sage Vyāsa, of wondrous deeds, worshipped by all the worlds.
 
-**Word-by-word:** महर्षेः (printed महरषेः; gen. sg. m. — of the great seer) · पूजितस्य (gen. sg. m. — worshipped) · इह (indecl. — here) · सर्वलोकैः (instr. pl. m. — by all worlds) · महात्मनः (gen. sg. m. — of the great-souled) · प्रवक्ष्यामि (future 1 sg. of प्र + √वच् — I will proclaim) · मतम् (acc. sg. n. — thought, doctrine) · पुण्यम् (acc. sg. n. — holy) · व्यासस्य अद्भुतकर्मणः (gen. sg. m. — of Vyāsa of wondrous deeds)
+**Word-by-word:** महर्षेः (printed महरषेः; gen. sg. m. — of the great seer) · पूजितस्य (gen. sg. m. — worshipped) · इह (indecl. — here) · सर्वलोकैः (instr. pl. m. — by all worlds) · महात्मनः (gen. sg. m. — of the great-souled) · प्रवक्ष्यामि (future 1 sg. of प्र + √वच् — I will proclaim) · मतम् (acc. sg. n. — thought, doctrine) · पुण्यम् (acc. sg. n. — holy) · व्यासस्य (gen. sg. m. — of Vyāsa) · अद्भुतकर्मणः (gen. sg. m. — of wondrous deeds)
 
 **Imagery, sound & craft:** The verse is the teller's vow, built on the future *pravakṣyāmi* — the same verb-family as the contract of 1.1.3 (*vakṣyāmi*). The object expounded is *mataṃ* — doctrine, teaching — not entertainment: Sauti pledges himself to exposition, not performance. Vyāsa is ringed with superlatives — great sage, high-souled, wondrous of deed, worshipped by all worlds — so that the vow's object carries the full weight of the tradition.
 
@@ -247,7 +247,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** Homage to Vyāsa as *bhagavat*, the Blessed Lord of immeasurable splendor — by whose grace alone the teller will proclaim this narrative of Nārāyaṇa.
 
-**Word-by-word:** नमः (indecl. — homage) · भगवते (dat. sg. m. — to the Blessed One) · तस्मै व्यासाय (dat. sg. m. — to that Vyāsa) · अमिततेजसे (dat. sg. m. — of immeasurable splendor) · यस्य प्रसादात् (abl. sg. m. — by whose grace) · वक्ष्यामि (printed द्धक्ष्यामि; future 1 sg. of √वच् — I will speak) · नारायणकथाम् इमाम् (acc. sg. f. — this tale of Nārāyaṇa)
+**Word-by-word:** नमः (indecl. — homage) · भगवते (dat. sg. m. — to the Blessed One) · तस्मै (dat. sg. m. of तद् — to that) · व्यासाय (dat. sg. m. — to Vyāsa) · अमिततेजसे (dat. sg. m. — of immeasurable splendor) · यस्य (gen. sg. m. of यद् — whose) · प्रसादात् (abl. sg. m. — grace) · वक्ष्यामि (printed द्धक्ष्यामि; future 1 sg. of √वच् — I will speak) · नारायणकथाम् (acc. sg. f. — tale of Nārāyaṇa) · इमाम् (acc. sg. f. of इदम् — this)
 
 **Imagery, sound & craft:** The verse is devotional to the point of deification: Vyāsa is *bhagavat*, the title reserved for God, and the telling is *prasāda* — grace received, not skill displayed. The tale is named *Nārāyaṇa-kathā* — the narrative of Nārāyaṇa — so the epic's subject and its human author's divinity are bound in one couplet: the god is the story, the sage is the god's grace made audible.
 
@@ -265,7 +265,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** A hyperbolic comparison seals the devotion: neither perfect observance of all life-stages nor bathing in every sacred river bears fruit like hearing the Nārāyaṇa-kathā.
 
-**Word-by-word:** सर्वाश्रमाभिशमनम् (nom. sg. n. — the calming of all āśramas) · सर्वतीर्थावगाहनम् (nom. sg. n. — bathing in all sacred fords) · न तथा फलदम् (nom. sg. n. — not so fruitful) · सूते (voc. sg. m. — O Sūta) · नारायणकथा यथा (nom. sg. f. — as the story of Nārāyaṇa)
+**Word-by-word:** सर्वाश्रमाभिशमनम् (nom. sg. n. — the calming of all āśramas) · सर्वतीर्थावगाहनम् (nom. sg. n. — bathing in all sacred fords) · न (indecl. — not) · तथा (indecl. — so) · फलदम् (nom. sg. n. — fruitful) · सूते (voc. sg. m. — O Sūta) · नारायणकथा (nom. sg. f. — story of Nārāyaṇa) · यथा (indecl. — as)
 
 **Imagery, sound & craft:** The verse outbids the entire religious economy — every āśrama perfected, every tīrtha bathed in — and awards the palm to *hearing a story*. The claim is devotional hyperbole with a precise point: the tale itself *is* a tīrtha, a ford where merit is gained by immersion. The vocative *sūte* turns the doctrine back to the bard: you, the Sūta, carry the most purifying water there is.
 
@@ -283,7 +283,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The invocation closes with a truth-utterance (*satya-vākya*): nothing equals Nārāyaṇa, has been, or will be — and by that truth, the teller accomplishes all aims.
 
-**Word-by-word:** न अस्ति (indecl. + pres. 3 sg. of √अस् — there is not) · नारायणसमम् (nom. sg. n. — equal to Nārāyaṇa) · न भूतम् (nom. sg. n. — nor was there) · न भविष्यति (future 3 sg. of √भू — nor will there be) · एतेन सत्यवाक्येन (instr. sg. n. — by this true word) · सर्वार्थान् (acc. pl. m. — all aims) · साधयामि (present 1 sg. causative of √साध् — I accomplish) · अहम् (nom. sg. — I)
+**Word-by-word:** न (indecl. — not) · अस्ति (pres. 3 sg. of √अस् — is) · नारायणसमम् (nom. sg. n. — equal to Nārāyaṇa) · न (indecl. — not) · भूतम् (pp. nom. sg. n. of √भू — been) · न (indecl. — not) · भविष्यति (future 3 sg. of √भू — will be) · एतेन (instr. sg. n. of एतद् — by this) · सत्यवाक्येन (instr. sg. n. — true word) · सर्वार्थान् (acc. pl. m. — all aims) · साधयामि (present 1 sg. causative of √साध् — I accomplish) · अहम् (nom. sg. — I)
 
 **Imagery, sound & craft:** The verse is the *satya-vākya* — the truth-utterance as performative act: by stating the supreme truth, the speaker gains the power the truth describes. The triple tense — is not, was not, will not be — spreads Nārāyaṇa's uniqueness across all time, and *etena*, "by this," makes the utterance itself the instrument. Doctrine becomes spell: to say it truly is to be empowered by it.
 
@@ -301,7 +301,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** A threefold time-sweep: some poets narrated this chronicle before, others narrate it now, and still others shall narrate it on earth to come.
 
-**Word-by-word:** आचख्युः (perfect 3 pl. of आ + √ख्या — have told) · कवयः केचित् (nom. pl. m. — some poets) · संप्रति (indecl. — now) · आचक्षते (present 3 pl. middle of आ + √चक्ष् — they relate) · परे (nom. pl. m. — others) · आख्यास्यन्ति (future 3 pl. of आ + √ख्या — will tell) · तथैव (indecl. — likewise) · अन्ये (nom. pl. m. — others) · इतिहासम् इमम् (acc. sg. m. — this history) · भुवि (loc. sg. f. — on earth)
+**Word-by-word:** आचख्युः (perfect 3 pl. of आ + √ख्या — have told) · कवयः (nom. pl. m. — poets) · केचित् (nom. pl. m. of कश्चित् — some) · संप्रति (indecl. — now) · आचक्षते (present 3 pl. middle of आ + √चक्ष् — they relate) · परे (nom. pl. m. — others) · आख्यास्यन्ति (future 3 pl. of आ + √ख्या — will tell) · तथैव (indecl. — likewise) · अन्ये (nom. pl. m. — others) · इतिहासम् (acc. sg. m. — history) · इमम् (acc. sg. m. of इदम् — this) · भुवि (loc. sg. f. — on earth)
 
 **Imagery, sound & craft:** The verse is a threefold time-sweep — perfect, present, future — built on the single root √*khyā*, "to tell," hammered three times in three tenses. The epic is claimed as a permanent object of narration: always told, always to be told. *Kavayaḥ* — poets, seers — places the tellers among the ṛṣis: narration is a sacred office distributed across time.
 
@@ -319,7 +319,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The claim widens from tellers to the text itself: this great knowledge stands established in all three worlds, preserved by the twice-born in expanded and abridged forms alike.
 
-**Word-by-word:** इदम् (nom. sg. n. — this) · तु (indecl. — but) · त्रिषु लोकेषु (loc. pl. m. — in the three worlds) · महत् ज्ञानम् (nom. sg. n. — great knowledge) · प्रतिष्ठितम् (pp. nom. sg. n. — established) · विस्तरैः च (instr. pl. m. — by expansions) · समासैः च (instr. pl. m. — and by condensations) · धार्यते (passive 3 sg. of √धृ — is borne) · यत् (nom. sg. n. — which) · विजातिभिः (instr. pl. m. — by the wise)
+**Word-by-word:** इदम् (nom. sg. n. — this) · तु (indecl. — but) · त्रिषु (loc. pl. m. — in three) · लोकेषु (loc. pl. m. — worlds) · महत् (nom. sg. n. — great) · ज्ञानम् (nom. sg. n. — knowledge) · प्रतिष्ठितम् (pp. nom. sg. n. — established) · विस्तरैः (instr. pl. m. — by expansions) · च (indecl. — and) · समासैः (instr. pl. m. — by condensations) · च (indecl. — and) · धार्यते (pres. pass. 3 sg. of √धृ — is borne) · यत् (nom. sg. n. — which) · विजातिभिः (instr. pl. m. — by the wise)
 
 **Imagery, sound & craft:** The verse claims cosmic and institutional permanence in one stroke: establishment (*pratiṣṭhitam*) in the three worlds, preservation (*dhāryate*) by a scholarly community. The pair *vistara/samāsa* — expansion and abridgement — is the epic's own textual history in two words: a hundred-thousand-verse ocean and its digestible summaries, both carried by the twice-born. Few ancient texts theorize their own transmission so exactly.
 
@@ -337,7 +337,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** Literary self-praise: adorned with auspicious words and conventions divine and human, enriched with diverse meters, dear to the learned.
 
-**Word-by-word:** अलंकृतम् (printed अलङ्गतं; pp. nom. sg. n. of अलम् + √कृ — adorned) · शुभैः शब्दैः (instr. pl. m. — with auspicious words) · समयैः दिव्यमानुषैः (instr. pl. m. — with divine and human conventions) · छन्दोवृत्तैः च विविधैः (instr. pl. n. — and with various metres) · अन्वितम् (pp. nom. sg. n. — joined) · विदुषाम् प्रियम् (nom. sg. n. — dear to the learned)
+**Word-by-word:** अलंकृतम् (printed अलङ्गतं; pp. nom. sg. n. of अलम् + √कृ — adorned) · शुभैः (instr. pl. m. — auspicious) · शब्दैः (instr. pl. m. — with words) · समयैः (instr. pl. m. — with conventions) · दिव्यमानुषैः (instr. pl. m. — divine and human) · छन्दोवृत्तैः (instr. pl. n. — with metres) · च (indecl. — and) · विविधैः (instr. pl. n. — various) · अन्वितम् (pp. nom. sg. n. — joined) · विदुषाम् (gen. pl. m. — of the learned) · प्रियम् (nom. sg. n. — dear)
 
 **Imagery, sound & craft:** The verse is literary self-praise with a connoisseur's checklist: lexicon (*śabda*), decorum (*samaya*), prosody (*chanda-vṛtta*), and the verdict of the learned (*viduṣāṃ priyam*). "Conventions divine and human" claims the text obeys both celestial and mortal proprieties — it is at home in heaven and on earth. The epic that will be accused of formlessness by later critics here asserts its formal mastery in advance.
 
@@ -355,7 +355,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** The origin story in one verse: Vyāsa, by austerity and celibate discipline having divided the eternal Veda, composed this holy chronicle — Satyavatī's son.
 
-**Word-by-word:** तपसा (instr. sg. n. — by austerity) · ब्रह्मचर्येण (instr. sg. n. — by chastity) · व्यस्य (uncertain; gerund, perhaps वि + √अस् or for विभज्य — having arranged, divided) · वेदम् (acc. sg. m. — the Veda) · सनातनम् (acc. sg. m. — eternal) · इतिहासम् इमम् (acc. sg. m. — this history) · चक्रे (perfect 3 sg. middle of √कृ — made) · पुण्यम् (acc. sg. m. — holy) · सत्यवतीसुतः (nom. sg. m. — the son of Satyavatī)
+**Word-by-word:** तपसा (instr. sg. n. — by austerity) · ब्रह्मचर्येण (instr. sg. n. — by chastity) · व्यस्य (uncertain; gerund, perhaps वि + √अस् or for विभज्य — having arranged, divided) · वेदम् (acc. sg. m. — the Veda) · सनातनम् (acc. sg. m. — eternal) · इतिहासम् (acc. sg. m. — history) · इमम् (acc. sg. m. of इदम् — this) · चक्रे (perfect 3 sg. middle of √कृ — made) · पुण्यम् (acc. sg. m. — holy) · सत्यवतीसुतः (nom. sg. m. — the son of Satyavatī)
 
 **Imagery, sound & craft:** The verse is the epic's genesis compressed: tapas and brahmacarya — heat and chastity, the twin ascetic engines — produce both the edited Veda and this new text. The naming by mother (*satyavatī-sutaḥ*) keeps the human genealogy audible inside the divine author: the son of a ferryman's daughter and Parāśara composed scripture. Authorship here is ascetic labor, not inspiration alone.
 
@@ -373,7 +373,7 @@ Sauti's arrival is complete, and now the frame does its work. He greets the sage
 
 **What happens:** A final scene of composition: at the sacred foot of Himālaya, in a pure cave-dwelling, the righteous-souled one, body purified, seats himself on a mat of darbha grass.
 
-**Word-by-word:** पुण्ये (loc. sg. n. — holy) · हिमवतः पादे (loc. sg. m. — at the foot of Himavant) · मेध्ये (loc. sg. n. — pure) · गिरिगुहालये (loc. sg. n. — in a mountain-cave dwelling) · विशोध्य देहम् (gerund + acc. sg. m. — having purified his body) · धर्मात्मा (nom. sg. m. — the righteous one) · दर्भसंस्तरम् (acc. sg. m. — a bed of darbha grass) · आश्रितः (pp. nom. sg. m. of आ + √श्रि — resorting to)
+**Word-by-word:** पुण्ये (loc. sg. n. — holy) · हिमवतः (gen. sg. m. of हिमवत् — of Himavant) · पादे (loc. sg. m. — at the foot) · मेध्ये (loc. sg. n. — pure) · गिरिगुहालये (loc. sg. n. — in a mountain-cave dwelling) · विशोध्य (gerund of वि + √शुध् — having purified) · देहम् (acc. sg. m. — body) · धर्मात्मा (nom. sg. m. — the righteous one) · दर्भसंस्तरम् (acc. sg. m. — a bed of darbha grass) · आश्रितः (pp. nom. sg. m. of आ + √श्रि — resorting to)
 
 **Imagery, sound & craft:** The verse is a scene of composition rendered as landscape: the Himālaya's foot, the pure cave, purification, the darbha mat. Every element sanctifies the text's birth — locus, purity, posture. The darbha mat, seat of rite and meditation, turns the poet's desk into an altar: the epic is composed as a sacrifice is performed. Where 1.1.39 gave the labor (tapas), this verse gives the place — the wilderness hermitage as scripture's true home.
 
