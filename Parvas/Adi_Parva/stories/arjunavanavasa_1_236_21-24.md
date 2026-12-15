@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 236
+verse_start: 21
+verse_end: 24
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_236_21-24.md
+  title: arjunavanavasa_1_236_21-24.md
+---
+
 # Arjunavanavāsaparva 1.236.21–24 (Five Apsaras Turned Crocodiles by a Brahmin's Curse)
 > **Chain:** [« prev](#) · **1.236.21–24** · [next »](#) · thread: Arjunavanavāsaparva
 

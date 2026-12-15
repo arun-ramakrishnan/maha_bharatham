@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 243
+verse_start: 21
+verse_end: 38
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_243_21-38.md
+  title: arjunavanavasa_1_243_21-38.md
+---
+
 # Arjunavanavāsaparva 1.243.21–38 (Churning the City Even as Garuḍa Churns the Ocean)
 > **Chain:** [« prev](#) · **1.243.21–38** · [next »](#) · thread: Arjunavanavāsaparva
 

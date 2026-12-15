@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 216
+verse_start: 1
+verse_end: 19
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_216_1-19.md
+  title: svayamvara_1_216_1-19.md
+---
+
 # Svayaṃvaraparva 1.216.1–19 (Kuntī’s Blessing and Kṛṣṇa’s Gifts)
 
 > **Chain:** [« prev](#) · **1.216.1–19** · [next »](#) · thread: Svayaṃvaraparva

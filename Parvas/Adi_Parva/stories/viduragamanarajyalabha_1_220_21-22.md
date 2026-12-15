@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 220
+verse_start: 21
+verse_end: 22
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_220_21-22.md
+  title: viduragamanarajyalabha_1_220_21-22.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.220.21–22 (The conspiracy asks Karṇa’s judgment)
 > **Chain:** [« prev](#) · **1.220.21–22** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

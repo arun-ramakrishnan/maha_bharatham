@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 141
+verse_end: 160
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_141-160.md
+  title: anukramanika_1_1_141-160.md
+---
+
 # Anukramaṇikāparva — 1.1.141–160 (The Pāṇḍavas in Hastināpura; Arjuna and Draupadī; the Rājasūya; the Seeds of the Dice Game)
 > **Chain:** [« 1.1.121–140](anukramanika_1_1_121-140.md) · **1.1.141–160** · [1.1.161–180 »](anukramanika_1_1_161-180.md) · thread: Anukramaṇikāparva
 
@@ -414,7 +431,9 @@ The block is thus a compressed version of the epic's whole moral argument: prosp
 
 **What comes next:** the summary continues into 1.1.161–180 — Dhṛtarāṣṭra hears of Duryodhana's ruinous resolve (with Karṇa and Śakuni), dismisses Vidura, Bhīṣma, Droṇa, and Kṛpa, and confesses to Sañjaya his own doting blindness ("Helpless through blindness and out of paternal affection, I endure it all; I share the delusion of the senseless Duryodhana"), before the refrain "then I had no hope of victory" begins its tally of the Pāṇḍavas' triumphs. The Sabha's catastrophe and the dice game this block sets up lie beyond it; the Anukramaṇikāparva itself runs on to its close at 1.1.304.
 
-**Recension note:** Only 155 is KM-only † (App. I No. 1) in this block; all other verses are BORI CE-attested (141–154, 156–160), with noted variants at 141, 143, 146, 148, 157, 158.
+### Recension Note
+
+Only 155 is KM-only † (App. I No. 1) in this block; all other verses are BORI CE-attested (141–154, 156–160), with noted variants at 141, 143, 146, 148, 157, 158.
 
 **Embedding-confirmed resonances:**
 
@@ -424,4 +443,6 @@ The block is thus a compressed version of the epic's whole moral argument: prosp
 
 ---
 
-**Pipeline note:** Verses 141–145, 146–148, 153, 155, and 156–160 were concatenated in the DB (OCR marker-loss on pages 60–66); 149–152, 154 clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0050-0064.txt pages 60/62/64; even_0066-0080.txt page 66). English from md spreads 29–32. BORI CE tags per the edition's apparatus (all BORI CE-attested except 155 KM-only †).
+### Pipeline Note
+
+Verses 141–145, 146–148, 153, 155, and 156–160 were concatenated in the DB (OCR marker-loss on pages 60–66); 149–152, 154 clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0050-0064.txt pages 60/62/64; even_0066-0080.txt page 66). English from md spreads 29–32. BORI CE tags per the edition's apparatus (all BORI CE-attested except 155 KM-only †).

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 247
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_247_21-40.md
+  title: arjunavanavasa_1_247_21-40.md
+---
+
 # Arjunavanavāsaparva 1.247.21–40 (Reception in the Adorned City and Subhadrā’s Wedding)
 
 > **Chain:** [« prev](arjunavanavasa_1_247_1-20.md) · **1.247.21–40** · [next »](arjunavanavasa_1_247_41-60.md) · thread: Arjunavanavāsaparva

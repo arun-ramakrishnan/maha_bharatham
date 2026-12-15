@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 63
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_63_1-20.md
+  title: sambhava_1_63_1-20.md
+---
+
 # Saṃbhavaparva 1.63.1–20 (The Pūru Lineage Begins)
 > **Chain:** [« 1.62.41–56](sambhava_1_62_41-56.md) · **1.63.1–20** · [1.63.21–40 »](sambhava_1_63_21-40.md) · thread: Saṃbhavaparva
 

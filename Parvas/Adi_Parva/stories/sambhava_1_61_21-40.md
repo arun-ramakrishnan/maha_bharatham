@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 61
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_61_21-40.md
+  title: sambhava_1_61_21-40.md
+---
+
 # Saṃbhavaparva 1.61.21–40 (Escape, Hiḍimba, Ekacakrā, Draupadī, and the Founding of Indraprastha)
 > **Chain:** [« 1.61.1–20](sambhava_1_61_1-20.md) · **1.61.21–40** · [1.61.41–58 »](sambhava_1_61_41-58.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 101
+verse_end: 120
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_101-120.md
+  title: anukramanika_1_1_101-120.md
+---
+
 # Anukramaṇikāparva — 1.1.101–120 (Brahmā's Praise; the Addressingārata-Druma; the Gaṇeśa Scribe Pact)
 > **Chain:** [« 1.1.81–100](anukramanika_1_1_81-100.md) · **1.1.101–120** · [1.1.121–140 »](anukramanika_1_1_121-140.md) · thread: Anukramaṇikāparva
 
@@ -399,7 +416,9 @@ The story that emerges is the epic's own theory of itself: writing is a pact bet
 
 **What comes next:** after the pact, Sauti will describe the tree's fruit — enumerating the parvas in order, and then the great lineage of the Bhārata's transmission: Vyāsa teaches Śuka, then Vaiśampāyana, and the counts of the recensions in the worlds of the gods, the Pitṛs, and men.
 
-**Recension note:** All of 101–120 is KM-only †; the entire Gaṇeśa-scribe episode (116–120) is absent from the Śāradā-Kaśmīrī archetype and BORI CE constituted text (Appendix I, No. 1), though attested in both Chitrashala Nilakaṇṭha (1.1.79–83) and Kumbhakonam. 111's second line is unique to KM; 115 retains the exact genitive participle *लिखतः*.
+### Recension Note
+
+All of 101–120 is KM-only †; the entire Gaṇeśa-scribe episode (116–120) is absent from the Śāradā-Kaśmīrī archetype and BORI CE constituted text (Appendix I, No. 1), though attested in both Chitrashala Nilakaṇṭha (1.1.79–83) and Kumbhakonam. 111's second line is unique to KM; 115 retains the exact genitive participle *लिखतः*.
 
 **Embedding-confirmed resonances:**
 
@@ -409,4 +428,6 @@ The story that emerges is the epic's own theory of itself: writing is a pact bet
 
 ---
 
-**Pipeline note:** Verses 101–103 and 106–110 were concatenated in the DB (OCR marker-loss on pages 44/46); corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0034-0048.txt pages 44/46/48; even_0050-0064.txt page 50). English from md spreads 21–24 (lines 1781–1990). BORI CE: 101–120 all KM-only † — no BORI CE tag set for these rows.
+### Pipeline Note
+
+Verses 101–103 and 106–110 were concatenated in the DB (OCR marker-loss on pages 44/46); corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0034-0048.txt pages 44/46/48; even_0050-0064.txt page 50). English from md spreads 21–24 (lines 1781–1990). BORI CE: 101–120 all KM-only † — no BORI CE tag set for these rows.

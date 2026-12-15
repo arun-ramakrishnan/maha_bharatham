@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 93
+verse_start: 21
+verse_end: 29
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_93_21-29.md
+  title: sambhava_1_93_21-29.md
+---
+
 # Saṃbhavaparva 1.93.21–29 (The Birds Entrust Their Deposit; Śakuntalā Named)
 > **Chain:** [« 1.93.1–20](sambhava_1_93_1-20.md) · **1.93.21–29** · [1.94.1–20 »](sambhava_1_94_1-20.md) · thread: Saṃbhavaparva
 

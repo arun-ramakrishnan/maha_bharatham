@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 77
+verse_start: 61
+verse_end: 65
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_77_61-65.md
+  title: sambhava_1_77_61-65.md
+---
+
 # Saṃbhavaparva 1.77.61–65 (Unsated Youth; the Transfer of Old Age)
 > **Chain:** [« 1.77.41–60](sambhava_1_77_41-60.md) · **1.77.61–65** · [1.78.1–20 »](sambhava_1_78_1-20.md) · thread: Saṃbhavaparva
 

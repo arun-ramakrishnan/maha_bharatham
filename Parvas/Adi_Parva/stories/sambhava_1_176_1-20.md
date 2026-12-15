@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 176
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_176_1-20.md
+  title: sambhava_1_176_1-20.md
+---
+
 # Saṃbhavaparva 1.176.1–20 (Kuntī's Sanction; Yudhiṣṭhira's Objection)
 > **Chain:** [« 1.175.1–20](sambhava_1_175_1-20.md) · **1.176.1–20** · [1.176.21–30 »](sambhava_1_176_21-30.md) · thread: Saṃbhavaparva
 

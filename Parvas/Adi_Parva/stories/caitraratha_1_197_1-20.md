@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 197
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_197_1-20.md
+  title: caitraratha_1_197_1-20.md
+---
+
 # Caitrarathaparva 1.197.1–20 (Verses 1–20)
 > **Chain:** [« 1.196.21–23](caitraratha_1_196_21-23.md) · **1.197.1–20** · [1.197.21–24 »](caitraratha_1_197_21-24.md) · thread: Adi Parva
 
@@ -16,7 +33,7 @@ Group of verses 1–4 of adhyāya 197.
 
 > ॥ श्रीमन्महाभारते आदिपर्व – वैवाहिकपर्व ॥ ॥ १९७तमः अध्यायः — पराशरस्य राक्षससत्रं पुलस्त्यानुनयश्च ॥
 
-## गन्धर्व उवाच।
+> गन्धर्व उवाच।
 
 एवमुक्तः स विप्र्षिरवसिष्ठेन महात्मना। न्ययच्छदात्मनः क्रोधं सर्वलोकपराभवात्
 
@@ -26,7 +43,7 @@ Group of verses 1–4 of adhyāya 197.
 
 **Word-by-word:** श्रीमन्महाभारते (loc. sg. n. — in the blessed Mahābhārata: श्रीमत् + महाभारत) · आदिपर्व (loc. sg. n. — in the Ādiparva) · वैवाहिकपर्व (loc. sg. n. — in the Vaivāhikaparva) · १९७तमः (nom. sg. m. — the 197th) · अध्यायः (nom. sg. m. — chapter) · पराशरस्य (gen. sg. m. — of Parāśara) · राक्षससत्रम् (nom. sg. n. — the rākṣasa sacrifice: राक्षस rākṣasa + सत्र sacrifice) · पुलस्त्यानुनयः (nom. sg. m. — the conciliation of Pulastya: पुलस्त्य + अनुनय) · च (indecl. — and)
 
-## गन्धर्व उवाच।
+> गन्धर्व उवाच।
 
 एवमुक्तः स विप्र्षिरवसिष्ठेन महात्मना। न्ययच्छदात्मनः क्रोधं सर्वलोकपराभवात्
 

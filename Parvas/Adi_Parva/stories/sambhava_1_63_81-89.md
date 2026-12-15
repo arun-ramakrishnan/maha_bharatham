@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 63
+verse_start: 81
+verse_end: 89
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_63_81-89.md
+  title: sambhava_1_63_81-89.md
+---
+
 # Saṃbhavaparva 1.63.81–89 (The Thirteen Sons and the Line to Janamejaya)
 > **Chain:** [« 1.63.61–80](sambhava_1_63_61-80.md) · **1.63.81–89** · [1.65.1–20 »](sambhava_1_65_1-20.md) · thread: Saṃbhavaparva
 

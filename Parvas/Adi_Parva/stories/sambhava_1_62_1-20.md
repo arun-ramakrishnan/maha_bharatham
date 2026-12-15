@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 62
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_62_1-20.md
+  title: sambhava_1_62_1-20.md
+---
+
 # Saṃbhavaparva 1.62.1–20 (Praise of the Bhārata: Frame and Colophon)
 > **Chain:** [« 1.61.41–58](sambhava_1_61_41-58.md) · **1.62.1–20** · [1.62.21–40 »](sambhava_1_62_21-40.md) · thread: Saṃbhavaparva
 

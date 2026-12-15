@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 121
+verse_end: 140
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_121-140.md
+  title: parvasangraha_1_2_121-140.md
+---
+
 # Parvasaṅgrahaparva 1.2.121–140 — The Covenant's Price and the Sabhā's Dice
 > **Chain:** [« 1.2.101–120](parvasangraha_1_2_101-120.md) · **1.2.121–140** · [1.2.141–160 »](parvasangraha_1_2_141-160.md) · thread: Parvasaṅgrahaparva
 
@@ -277,8 +294,7 @@ The covenant snaps shut at once: entering for a Brahmin's sake, Phālguna seizes
 
 **What comes next:** [1.2.141–160](parvasangraha_1_2_141-160.md) — the forest years indexed (Kairāta through Sāvitrī) and the catalogue's turn toward the war-books' muster.
 
-## Recension note
-
+### Recension Note
 The Ādi-colophon numbers (130–131) vary by recension and manuscript — KM's 227/8,884 against BORI's differing tallies; the counts are tradition-specific, not doctrinal. The Sabhā-index (132–140) is stable across recensions in sequence; 138–139's rescue-split (sentence across the verse-break) is common to both. KM's *mahātmanā*-seals (129, 140) frame each book identically — the colophon habit is Southern-regular, BORI-irregular.
 
 **Embedding-confirmed resonances:**

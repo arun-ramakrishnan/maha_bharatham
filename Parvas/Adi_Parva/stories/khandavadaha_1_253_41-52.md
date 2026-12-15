@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 253
+verse_start: 41
+verse_end: 52
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_253_41-52.md
+  title: khandavadaha_1_253_41-52.md
+---
+
 # Khāṇḍavadāha 1.253.41–52 (The Gods Attack and a Shattered Crag Crashes into the Fire)
 
 > **Chain:** « prev · **1.253.41–52** · next » · thread: Khāṇḍavadāha

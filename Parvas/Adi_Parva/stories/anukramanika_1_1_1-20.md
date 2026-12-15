@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_1-20.md
+  title: anukramanika_1_1_1-20.md
+---
+
 # Anukramaṇikāparva — 1.1.1–20 (The Maṅgala; Sauti Arrives at Naimiṣāraṇya)
 > **Chain:** **1.1.1–20** · [1.1.21–40 »](anukramanika_1_1_21-40.md) · thread: Anukramaṇikāparva
 
@@ -403,7 +420,9 @@ The block is thus a triple frame: the epic as a *jaya* (victory-utterance) bless
 
 **What comes next:** Sauti's answer has established the setting; the epic will now unfold its own table of contents (the Anukramaṇikā's great enumeration) and move toward the tale of the snake-sacrifice itself.
 
-**Recension note:** Verses 2–4, 8, 14–15 are KM-only † (omitted in BORI CE). The Kumbhakonam recension preserves the fuller theological overture and the narrator's credential; BORI CE opens leaner. The BORI CE collation for 1–5 is given in the edition's apparatus (1→1.1.0; 5→1.1.1 with line 1 KM-only).
+### Recension Note
+
+Verses 2–4, 8, 14–15 are KM-only † (omitted in BORI CE). The Kumbhakonam recension preserves the fuller theological overture and the narrator's credential; BORI CE opens leaner. The BORI CE collation for 1–5 is given in the edition's apparatus (1→1.1.0; 5→1.1.1 with line 1 KM-only).
 
 **Embedding-confirmed resonances:**
 
@@ -413,4 +432,6 @@ The block is thus a triple frame: the epic as a *jaya* (victory-utterance) bless
 
 ---
 
-**Pipeline note:** Verses 6–15 were concatenated/garbled in the DB (OCR marker-loss on pages 6–10); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit (1.1.6–15). BORI CE mapping per the edition's apparatus. English from md spreads 1–4.
+### Pipeline Note
+
+Verses 6–15 were concatenated/garbled in the DB (OCR marker-loss on pages 6–10); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit (1.1.6–15). BORI CE mapping per the edition's apparatus. English from md spreads 1–4.

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 62
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_62_21-40.md
+  title: sambhava_1_62_21-40.md
+---
+
 # Saṃbhavaparva 1.62.21–40 (The Merit of the Bhārata, Concluded)
 > **Chain:** [« 1.62.1–20](sambhava_1_62_1-20.md) · **1.62.21–40** · [1.62.41–56 »](sambhava_1_62_41-56.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 114
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_114_1-20.md
+  title: sambhava_1_114_1-20.md
+---
+
 # Saṃbhavaparva 1.114.1–20 (Bhīṣma Proposes the Niyoga; Satyavatī's Secret: King Vasu)
 > **Chain:** [« 1.113.41–59](sambhava_1_113_41-59.md) · **1.114.1–20** · [1.114.21–40 »](sambhava_1_114_21-40.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 114, verses 1–20.

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 71
+verse_start: 21
+verse_end: 23
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_71_21-23.md
+  title: sambhava_1_71_21-23.md
+---
+
 # Saṃbhavaparva 1.71.21–23 (Kaca Departs; the Gods' Honour)
 > **Chain:** [« 1.71.1–20](sambhava_1_71_1-20.md) · **1.71.21–23** · [1.72.1–20 »](sambhava_1_72_1-20.md) · thread: Saṃbhavaparva
 

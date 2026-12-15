@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 191
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_191_1-20.md
+  title: caitraratha_1_191_1-20.md
+---
+
 # Caitrarathaparva 1.191.1–20 (Viśvāmitra's Royal Welcome and Nandinī)
 > **Chain:** [« 1.190.1–16](caitraratha_1_190_1-16.md) · **1.191.1–20** · [1.191.21–40 »](caitraratha_1_191_21-40.md) · thread: Adi Parva
 

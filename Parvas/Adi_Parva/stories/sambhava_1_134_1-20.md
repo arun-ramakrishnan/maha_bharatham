@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 134
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_134_1-20.md
+  title: sambhava_1_134_1-20.md
+---
+
 # Saṃbhavaparva 1.134.1–20 (The Lifespans Told; Spring on Śataśṛṅga)
 > **Chain:** [« 1.133.41–58](sambhava_1_133_41-58.md) · **1.134.1–20** · [1.134.21–40 »](sambhava_1_134_21-40.md) · thread: Saṃbhavaparva
 

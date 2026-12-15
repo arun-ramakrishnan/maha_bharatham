@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 183
+verse_start: 1
+verse_end: 12
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_183_1-12.md
+  title: sambhava_1_183_1-12.md
+---
+
 # Saṃbhavaparva 1.183.1–12 (Kuntī's Counsel and the Departure for Pañcāla)
 > **Chain:** [« 1.182.21–37](sambhava_1_182_21-37.md) · **1.183.1–12** · [1.184.1–17 »](sambhava_1_184_1-17.md) · thread: Saṃbhavaparva
 

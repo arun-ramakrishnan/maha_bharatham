@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 73
+verse_start: 21
+verse_end: 26
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_73_21-26.md
+  title: sambhava_1_73_21-26.md
+---
+
 # Saṃbhavaparva 1.73.21–26 (The Wound of Speech)
 > **Chain:** [« 1.73.1–20](sambhava_1_73_1-20.md) · **1.73.21–26** · [1.74.1–20 »](sambhava_1_74_1-20.md) · thread: Saṃbhavaparva
 

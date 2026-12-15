@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 194
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_194_1-20.md
+  title: caitraratha_1_194_1-20.md
+---
+
 # Caitrarathaparva 1.194.1–20 (Parāśara's Birth; The Bhṛgu Massacre)
 > **Chain:** [« 1.193.41–49](caitraratha_1_193_41-49.md) · **1.194.1–20** · [1.194.21–30 »](caitraratha_1_194_21-30.md) · thread: Adi Parva
 

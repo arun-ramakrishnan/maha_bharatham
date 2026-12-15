@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 185
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_185_1-20.md
+  title: sambhava_1_185_1-20.md
+---
+
 # Saṃbhavaparva 1.185.1–20 (The Road to Pañcāla and the Brāhmaṇas' Tale)
 > **Chain:** [« 1.184.1–17](sambhava_1_184_1-17.md) · **1.185.1–20** · [1.185.21–22 »](sambhava_1_185_21-22.md) · thread: Saṃbhavaparva
 

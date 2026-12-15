@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 137
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_137_1-20.md
+  title: sambhava_1_137_1-20.md
+---
+
 # Saṃbhavaparva 1.137.1–20 (Pāṇḍu's Śrāddha; Satyavatī Departs; the Boys at Play)
 > **Chain:** [« 1.136.21–35](sambhava_1_136_21-35.md) · **1.137.1–20** · [1.137.21–40 »](sambhava_1_137_21-40.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 137, verses 1–20.

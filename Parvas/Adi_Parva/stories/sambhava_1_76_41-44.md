@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 76
+verse_start: 41
+verse_end: 44
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_76_41-44.md
+  title: sambhava_1_76_41-44.md
+---
+
 # Saṃbhavaparva 1.76.41–44 (Yayāti Honours Śarmiṣṭhā; Her First Son Born)
 > **Chain:** [« 1.76.21–40](sambhava_1_76_21-40.md) · **1.76.41–44** · [1.77.1–20 »](sambhava_1_77_1-20.md) · thread: Saṃbhavaparva
 

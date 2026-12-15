@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 131
+verse_start: 1
+verse_end: 19
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_131_1-19.md
+  title: sambhava_1_131_1-19.md
+---
+
 # Saṃbhavaparva 1.131.1–19 (The Hundred Names in Seniority; Duḥśalā to Jayadratha)
 > **Chain:** [« 1.130.21–21](sambhava_1_130_21-21.md) · **1.131.1–19** · [1.132.1–20 »](sambhava_1_132_1-20.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 131, verses 1–19.

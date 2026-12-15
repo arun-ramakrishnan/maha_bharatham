@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 201
+verse_end: 220
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_201-220.md
+  title: anukramanika_1_1_201-220.md
+---
+
 # Anukramaṇikāparva — 1.1.201–220 (The War's Catalogue: Vows, Breaches, and the Grandsire)
 > **Chain:** [« 1.1.181–200](anukramanika_1_1_181-200.md) · **1.1.201–220** · [1.1.221–240 »](anukramanika_1_1_221-240.md) · thread: Anukramaṇikāparva
 
@@ -409,10 +426,14 @@ The emotional center is Abhimanyu (214–216): the boy's lone breach, his death 
 
 **What comes next:** Karṇa's battles and his sparing of Bhīma; the warriors who would not suffer Jayadratha; the spear spent on Ghaṭotkaca; Droṇa's fast and death; Nakula's duel; the Nārāyaṇa missile; the blood-drinking; Karṇa's death; Duryodhana's fall; the night raid; the Brahmaśiras; the curse; Gāndhārī's grief; the survivors; Sañjaya's consolation.
 
-**Recension note:** 207 is KM-only †; 203 is partially attested; all of 211–220 are BORI CE-attested. The block is among the most stable in the chapter.
+### Recension Note
+
+207 is KM-only †; 203 is partially attested; all of 211–220 are BORI CE-attested. The block is among the most stable in the chapter.
 
 **Embedding-confirmed resonances:** the war motifs here return only moderate hits; closest: "bhishma bed of arrows" → 1.163.54 (0.812), "abhimanyu killed" → 1.247.62 (0.763). Kept as marginal, not promoted.
 
 ---
 
-**Pipeline note:** Verses 201–205, 206–209, 211–213, 214–215, 216–220 were concatenated in the DB; corrected 2026-12-07 from OCR slices (pages 82–88). English from DB. BORI CE tags per apparatus (see header).
+### Pipeline Note
+
+Verses 201–205, 206–209, 211–213, 214–215, 216–220 were concatenated in the DB; corrected 2026-12-07 from OCR slices (pages 82–88). English from DB. BORI CE tags per apparatus (see header).

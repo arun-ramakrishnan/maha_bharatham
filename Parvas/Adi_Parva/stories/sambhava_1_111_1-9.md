@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 111
+verse_start: 1
+verse_end: 9
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_111_1-9.md
+  title: sambhava_1_111_1-9.md
+---
+
 # Saṃbhavaparva 1.111.1–9 (Vicitravīrya Weds Ambikā and Ambālikā; His Death)
 > **Chain:** [« 1.110.21–34](sambhava_1_110_21-34.md) · **1.111.1–9** · [1.112.1–20 »](sambhava_1_112_1-20.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 111, verses 1–9.

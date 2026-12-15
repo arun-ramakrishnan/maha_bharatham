@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 110
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_110_1-20.md
+  title: sambhava_1_110_1-20.md
+---
+
 # Saṃbhavaparva 1.110.1–20 (Ambā's Garland; No Refuge Under Bhīṣma's Fear)
 > **Chain:** [« 1.109.101–103](sambhava_1_109_101-103.md) · **1.110.1–20** · [1.110.21–34 »](sambhava_1_110_21-34.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 110, verses 1–20.

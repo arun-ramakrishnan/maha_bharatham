@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 245
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_245_1-20.md
+  title: arjunavanavasa_1_245_1-20.md
+---
+
 # Arjunavanavāsaparva 1.245.1–20 (Counsel Rooted in Dharma; Subhadrā's Grief Laid Before Arjuna)
 > **Chain:** [« prev](#) · **1.245.1–20** · [next »](#) · thread: Arjunavanavāsaparva
 

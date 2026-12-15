@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 189
+verse_start: 41
+verse_end: 57
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_189_41-57.md
+  title: caitraratha_1_189_41-57.md
+---
+
 # Caitrarathaparva 1.189.41–57 (Twelve Years of Drought and Return)
 > **Chain:** [« 1.189.21–40](caitraratha_1_189_21-40.md) · **1.189.41–57** · [1.190.1–16 »](caitraratha_1_190_1-16.md) · thread: Adi Parva
 

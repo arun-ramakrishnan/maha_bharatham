@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 230
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_230_1-20.md
+  title: viduragamanarajyalabha_1_230_1-20.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.230.1–20 (The Two Brothers Covet the Three Worlds)
 > **Chain:** [« prev](#) · **1.230.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

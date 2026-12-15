@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 188
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_188_1-20.md
+  title: caitraratha_1_188_1-20.md
+---
+
 # Caitrarathaparva 1.188.1–20 (Tapatī Reappears and the Gāndharva Rite)
 > **Chain:** [« 1.187.41–44](caitraratha_1_187_41-44.md) · **1.188.1–20** · [1.188.21–26 »](caitraratha_1_188_21-26.md) · thread: Adi Parva
 

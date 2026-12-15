@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 219
+verse_start: 21
+verse_end: 38
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_219_21-38.md
+  title: viduragamanarajyalabha_1_219_21-38.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.219.21–38 (Vidura reports; Dhṛtarāṣṭra conceals his mind)
 > **Chain:** [« prev](#) · **1.219.21–38** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

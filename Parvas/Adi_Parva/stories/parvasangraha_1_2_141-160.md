@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 141
+verse_end: 160
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_141-160.md
+  title: parvasangraha_1_2_141-160.md
+---
+
 # Parvasaṅgrahaparva 1.2.141–160 — The Forest Book Opens
 > **Chain:** [« 1.2.121–140](parvasangraha_1_2_121-140.md) · **1.2.141–160** · [1.2.161–180 »](parvasangraha_1_2_161-180.md) · thread: Parvasaṅgrahaparva
 
@@ -276,8 +293,7 @@ The Sabhā's colophon counts seventy-eight chapters and two thousand five hundre
 
 **What comes next:** [1.2.161–180](parvasangraha_1_2_161-180.md) — Nala at length, the pilgrimage circuit, and the forest's middle years.
 
-## Recension note
-
+### Recension Note
 Forest-march verses (143–150) stand substantially in both recensions; the Surabhi-tale (148) and Maitreya-curse (149) are common inheritance. The Kṛṣṇa-pacification (151) and Draupadī-lament (152) order is stable; BORI's Āraṇyaka-index compresses the Dvaitavana dialogues (155) where KM keeps both. The weapons-quest (157–159) and Bṛhadaśva-frame (160) are undisputed — Nala needs his doorway in every telling.
 
 **Embedding-confirmed resonances:**

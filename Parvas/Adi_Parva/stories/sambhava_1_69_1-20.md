@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 69
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_69_1-20.md
+  title: sambhava_1_69_1-20.md
+---
+
 # Saṃbhavaparva 1.69.1–20 (The Vaṃśa Begins: Dakṣa's Daughters; Manu and His Sons)
 > **Chain:** [« 1.68.161–167](sambhava_1_68_161-167.md) · **1.69.1–20** · [1.69.21–40 »](sambhava_1_69_21-40.md) · thread: Saṃbhavaparva
 

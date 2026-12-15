@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 96
+verse_start: 81
+verse_end: 83
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_96_81-83.md
+  title: sambhava_1_96_81-83.md
+---
+
 # Saṃbhavaparva 1.96.81–83 (The Sages Turn Back at the City)
 > **Chain:** [« 1.96.61–80](sambhava_1_96_61-80.md) · **1.96.81–83** · [1.97.1–20 »](sambhava_1_97_1-20.md) · thread: Saṃbhavaparva
 

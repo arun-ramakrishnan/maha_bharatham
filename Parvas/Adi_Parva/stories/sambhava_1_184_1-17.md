@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 184
+verse_start: 1
+verse_end: 17
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_184_1-17.md
+  title: sambhava_1_184_1-17.md
+---
+
 # Saṃbhavaparva 1.184.1–17 (Vyāsa's Counsel and Draupadī's Five-Husband Boon)
 > **Chain:** [« 1.183.1–12](sambhava_1_183_1-12.md) · **1.184.1–17** · [1.185.1–20 »](sambhava_1_185_1-20.md) · thread: Saṃbhavaparva
 
@@ -69,7 +86,9 @@ While the high-souled Pāṇḍavas are dwelling in disguise, Vyāsa, son of Sat
 
 **Significance:** Establishes the theological logic: a boon granted cannot be retracted, only explained. The next verses supply the explanation.
 
-**Recension note (store):** Store cell 1.184.11 SK is quoted verbatim; its EN line is contaminated— it appends verse 12's EN with a † marker (`_†_ **[1.184.12]** …`). This is a KM page-boundary contamination, not the dagger rule (which applies to 1.182.16, 1.199.11, 1.200.11). The clean EN for 1.184.11 is taken from the extract; store SK is quoted verbatim. Disclosed here and in the Pipeline Note.
+### Recension Note (store)
+
+Store cell 1.184.11 SK is quoted verbatim; its EN line is contaminated— it appends verse 12's EN with a † marker (`_†_ **[1.184.12]** …`). This is a KM page-boundary contamination, not the dagger rule (which applies to 1.182.16, 1.199.11, 1.200.11). The clean EN for 1.184.11 is taken from the extract; store SK is quoted verbatim. Disclosed here and in the Pipeline Note.
 
 ## 1.184.13–14 — Five Times Asked; Rebirth Fulfills It [Saṃbhavaparva]
 

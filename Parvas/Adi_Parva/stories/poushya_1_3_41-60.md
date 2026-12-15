@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: poushya
+adhyaya: 3
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/poushya_1_3_41-60.md
+  title: poushya_1_3_41-60.md
+---
+
 # Pauṣyaparva 1.3.41–60 — The Forbidden Foods, the Well, and the Hymn to the Aśvins
 > **Chain:** [« 1.3.21–40](poushya_1_3_21-40.md) · **1.3.41–60** · [1.3.61–80 »](poushya_1_3_61-80.md) · thread: Pauṣyaparva
 
@@ -286,8 +303,7 @@ Structurally, the block repeats the earlier Āruṇi panel: an impossible situat
 
 **What comes next:** [1.3.61–80](poushya_1_3_61-80.md) — the Aśvins answer the hymn; the blind boy's sight is restored, and the Dhaumya cycle moves toward its next wonder.
 
-## Recension note
-
+### Recension Note
 KM **1.3.41–60** corresponds to BORI CE roughly **1.3.46–69**, with significant drift: anchors at 44 (CE 1.3.46/39/48–49), 48 (CE 1.3.50/52–53), 52 (CE 1.3.59–61), 56 (CE 1.3.62–65), 60 (CE 1.3.66–69). The Aśvin hymn stanzas (55–60) are marked vulgate-only at several points in the OCR. Sanskrit blocks for verses 50, 53 and 59 are misattached to unrelated passages in this slice and are marked inline; the remaining seventeen verses carry usable Sanskrit. No KM-only † markers flagged in this range.
 
 **Structural resonances (embedding retrieval deferred):**

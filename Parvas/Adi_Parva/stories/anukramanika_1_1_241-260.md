@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 241
+verse_end: 260
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_241-260.md
+  title: anukramanika_1_1_241-260.md
+---
+
 # Anukramaṇikāparva — 1.1.241–260 (The Ten Survivors and Sañjaya's Consolation)
 > **Chain:** [« 1.1.221–240](anukramanika_1_1_221-240.md) · **1.1.241–260** · [1.1.261–280 »](anukramanika_1_1_261-280.md) · thread: Anukramaṇikāparva
 
@@ -404,10 +421,14 @@ The psychology is precise: the king's despair is answered not by argument but by
 
 **What comes next:** the roll-call closes with its last waves of names (261–265), then the moral verdict on the old kings, the doctrine of Time — the Kālavāda — and the king's assent (266–280).
 
-**Recension note:** All of 241–260 are BORI CE-attested (with partial attestations at 246, 249–251, 254). The roll of kings is one of the most stable passages in the chapter.
+### Recension Note
+
+All of 241–260 are BORI CE-attested (with partial attestations at 246, 249–251, 254). The roll of kings is one of the most stable passages in the chapter.
 
 **Embedding-confirmed resonances:** 1.1.256 (Nārada consoles Śvaitya, scorched by grief for his son) ↔ 1.227.42 (Dhṛtarāṣṭra, perceiving his sons' distress, speaks) — both seat grief in a father watching his sons. (The earlier labels "sanjaya consoles king" → 1.128.31 and "dhritarashtra laments" → 1.129.8 failed store verification — those verses are Śvetaketu defending his mother and Mādrī invoking Dharma — so the pair was replaced.)
 
 ---
 
-**Pipeline note:** Verses 242–243, 250, 251–252, 253–255, 256–258, 259–260 were concatenated in the DB; corrected 2026-12-07 from OCR slices (pages 96–102). English from DB. BORI CE tags per apparatus (see header).
+### Pipeline Note
+
+Verses 242–243, 250, 251–252, 253–255, 256–258, 259–260 were concatenated in the DB; corrected 2026-12-07 from OCR slices (pages 96–102). English from DB. BORI CE tags per apparatus (see header).

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 198
+verse_start: 21
+verse_end: 28
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_198_21-28.md
+  title: caitraratha_1_198_21-28.md
+---
+
 # Caitrarathaparva 1.198.21–28 (Verses 21–28)
 > **Chain:** [« 1.198.1–20](caitraratha_1_198_1-20.md) · **1.198.21–28** · [1.199.1–16 »](pancaka_1_199_1-16.md) · thread: Adi Parva
 

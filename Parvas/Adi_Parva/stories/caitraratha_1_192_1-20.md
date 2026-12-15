@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 192
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_192_1-20.md
+  title: caitraratha_1_192_1-20.md
+---
+
 # Caitrarathaparva 1.192.1–20 (Kalmāṣapāda and Śakti: The Curse)
 > **Chain:** [« 1.191.61–67](caitraratha_1_191_61-67.md) · **1.192.1–20** · [1.192.21–40 »](caitraratha_1_192_21-40.md) · thread: Adi Parva
 

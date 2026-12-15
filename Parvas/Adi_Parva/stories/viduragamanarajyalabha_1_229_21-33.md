@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 229
+verse_start: 21
+verse_end: 33
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_229_21-33.md
+  title: viduragamanarajyalabha_1_229_21-33.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.229.21–33 (Brahmā Grants All but Deathlessness)
 > **Chain:** [« prev](#) · **1.229.21–33** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

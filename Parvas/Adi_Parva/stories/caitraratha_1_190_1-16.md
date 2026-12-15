@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 190
+verse_start: 1
+verse_end: 16
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_190_1-16.md
+  title: caitraratha_1_190_1-16.md
+---
+
 # Caitrarathaparva 1.190.1–16 (Vasiṣṭha's Glory and the Counsel to Appoint a Family Priest)
 > **Chain:** [« 1.189.41–57](caitraratha_1_189_41-57.md) · **1.190.1–16** · [1.191.1–20 »](caitraratha_1_191_1-20.md) · thread: Adi Parva
 

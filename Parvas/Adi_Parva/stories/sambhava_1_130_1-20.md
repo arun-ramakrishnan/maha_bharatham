@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 130
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_130_1-20.md
+  title: sambhava_1_130_1-20.md
+---
+
 # Saṃbhavaparva 1.130.1–20 (Janamejaya's Question; the Leftover Portion)
 > **Chain:** [« 1.129.81–90](sambhava_1_129_81-90.md) · **1.130.1–20** · [1.130.21–21 »](sambhava_1_130_21-21.md) · thread: Saṃbhavaparva
 

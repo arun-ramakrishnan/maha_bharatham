@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 249
+verse_start: 81
+verse_end: 85
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_249_81-85.md
+  title: khandavadaha_1_249_81-85.md
+---
+
 # Khāṇḍavadāha 1.249.81–85 (Khāṇḍava Ablaze Seven Times, Seven Times Quenched by Indra)
 
 > **Chain:** « prev · **1.249.81–85** · next » · thread: Khāṇḍavadāha

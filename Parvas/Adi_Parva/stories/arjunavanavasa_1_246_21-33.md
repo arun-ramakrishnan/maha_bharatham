@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 246
+verse_start: 21
+verse_end: 33
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_246_21-33.md
+  title: arjunavanavasa_1_246_21-33.md
+---
+
 # Arjunavanavāsaparva 1.246.21–33 (The Daśārha Retinue Beheld; Glad Hearts at the Journey's End)
 > **Chain:** [« prev](#) · **1.246.21–33** · [next »](#) · thread: Arjunavanavāsaparva
 

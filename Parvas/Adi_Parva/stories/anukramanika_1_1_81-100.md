@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 81
+verse_end: 100
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_81-100.md
+  title: anukramanika_1_1_81-100.md
+---
+
 # Anukramaṇikāparva — 1.1.81–100 (Brahmā's Visit; the Inventory of the Epic; the Ratification)
 > **Chain:** [« 1.1.61–80](anukramanika_1_1_61-80.md) · **1.1.81–100** · [1.1.101–120 »](anukramanika_1_1_101-120.md) · thread: Anukramaṇikāparva
 
@@ -424,4 +441,6 @@ All twenty verses 1.1.81–100 are Kumbhakonam Vulgate-only, omitted from BORI C
 
 ---
 
-**Pipeline note:** Verses 81–82, 83–85, 86–90, 92–95, and 97–98 were concatenated in the DB (OCR marker-loss on pages 36–42); verse 91 was missing entirely; 96, 99, 100 were clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0034-0048.txt pages 36/38/40/42). English from md spreads 17–20 (lines 1416–1700). BORI CE: all twenty verses KM-only † (App. I, No. 1) — no BORI CE tag set for these rows. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.
+### Pipeline Note
+
+Verses 81–82, 83–85, 86–90, 92–95, and 97–98 were concatenated in the DB (OCR marker-loss on pages 36–42); verse 91 was missing entirely; 96, 99, 100 were clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0034-0048.txt pages 36/38/40/42). English from md spreads 17–20 (lines 1416–1700). BORI CE: all twenty verses KM-only † (App. I, No. 1) — no BORI CE tag set for these rows. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.

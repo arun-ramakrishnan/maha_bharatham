@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 133
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_133_1-20.md
+  title: sambhava_1_133_1-20.md
+---
+
 # Saṃbhavaparva 1.133.1–20 (Mādrī's Request; the Mantra Imparted; the Twins Born)
 > **Chain:** [« 1.132.61–66](sambhava_1_132_61-66.md) · **1.133.1–20** · [1.133.21–40 »](sambhava_1_133_21-40.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 133, verses 1–20.

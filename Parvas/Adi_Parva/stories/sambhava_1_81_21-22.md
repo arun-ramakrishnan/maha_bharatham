@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 81
+verse_start: 21
+verse_end: 22
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_81_21-22.md
+  title: sambhava_1_81_21-22.md
+---
+
 # Saṃbhavaparva 1.81.21–22 (The Charm of Gentle Speech; Honour the Worthy)
 > **Chain:** [« 1.81.1–20](sambhava_1_81_1-20.md) · **1.81.21–22** · [1.82.1–13 »](sambhava_1_82_1-13.md) · thread: Saṃbhavaparva
 

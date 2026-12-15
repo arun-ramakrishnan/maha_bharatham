@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 202
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_202_21-40.md
+  title: svayamvara_1_202_21-40.md
+---
+
 # Svayaṃvaraparva 1.202.21–40 (When those Kṣatriyas had thus withdrawn on every …)
 > **Chain:** [« prev](#) · **1.202.21–40** · [next »](#) · thread: Svayaṃvaraparva
 

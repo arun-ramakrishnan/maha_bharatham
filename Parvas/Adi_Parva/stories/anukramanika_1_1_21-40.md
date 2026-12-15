@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_21-40.md
+  title: anukramanika_1_1_21-40.md
+---
+
 # Anukramaṇikāparva — 1.1.21–40 (The Request for the Bhārata; the Invocation; Vyāsa's Composition)
 > **Chain:** [« 1.1.1–20](anukramanika_1_1_1-20.md) · **1.1.21–40** · [1.1.41–60 »](anukramanika_1_1_41-60.md) · thread: Anukramaṇikāparva
 
@@ -428,4 +445,6 @@ The block closes with the epic's theory of its own transmission. Poets past, pre
 
 ---
 
-**Pipeline note:** Verses 21–23, 26–28, 31–35, 36–40 were concatenated in the DB (OCR marker-loss on pages 12–18); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 5–8. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.
+### Pipeline Note
+
+Verses 21–23, 26–28, 31–35, 36–40 were concatenated in the DB (OCR marker-loss on pages 12–18); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 5–8. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.

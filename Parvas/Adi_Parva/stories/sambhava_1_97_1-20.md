@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 97
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_97_1-20.md
+  title: sambhava_1_97_1-20.md
+---
+
 # Saṃbhavaparva 1.97.1–20 (Alone Through the City; the Citizens' Praise; at the Gate)
 > **Chain:** [« 1.96.81–83](sambhava_1_96_81-83.md) · **1.97.1–20** · [1.97.21–32 »](sambhava_1_97_21-32.md) · thread: Saṃbhavaparva
 

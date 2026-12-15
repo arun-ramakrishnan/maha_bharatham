@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 101
+verse_end: 120
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_101-120.md
+  title: parvasangraha_1_2_101-120.md
+---
+
 # Parvasaṅgrahaparva 1.2.101–120 — The Lac House to the Shared Wife
 > **Chain:** [« 1.2.81–100](parvasangraha_1_2_81-100.md) · **1.2.101–120** · [1.2.121–140 »](parvasangraha_1_2_121-140.md) · thread: Parvasaṅgrahaparva
 
@@ -273,8 +290,7 @@ From Vyāsa's boon the Pāṇḍavas are born — Dhṛtarāṣṭra, Pāṇḍu
 
 **What comes next:** [1.2.121–140](parvasangraha_1_2_121-140.md) — the covenant's price (Arjuna's intrusion and exile), Subhadrā, and the Khāṇḍava burning told at length.
 
-## Recension note
-
+### Recension Note
 Early verses stand in both recensions through the Ekacakrā block; divergences cluster at the wedding: 107's second quarter, 109, 111, 116–117 (Five Indras), and 119–120 († Sunda) are KM fullness BORI compresses or drops. 104's *jatuveśma* (KM) against *jatugṛha* (BORI) is the block's cleanest synonym-variant — same house, different word. 115's quarter-variants are orthographic, not doctrinal.
 
 **Embedding-confirmed resonances:**

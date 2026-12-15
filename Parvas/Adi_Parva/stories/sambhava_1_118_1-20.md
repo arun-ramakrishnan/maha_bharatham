@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 118
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_118_1-20.md
+  title: sambhava_1_118_1-20.md
+---
+
 # Saṃbhavaparva 1.118.1–20 (The Triad Born; the Realm Prosperous under Bhīṣma)
 > **Chain:** [« 1.117.1–20](sambhava_1_117_1-20.md) · **1.118.1–20** · [1.118.21–33 »](sambhava_1_118_21-33.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 118, verses 1–20.

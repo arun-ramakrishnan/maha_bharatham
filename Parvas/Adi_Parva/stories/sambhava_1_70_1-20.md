@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 70
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_70_1-20.md
+  title: sambhava_1_70_1-20.md
+---
+
 # Saṃbhavaparva 1.70.1–20 (Kaca Goes to Śukra: the Gods' Embassy)
 > **Chain:** [« 1.69.61–61](sambhava_1_69_61-61.md) · **1.70.1–20** · [1.70.21–40 »](sambhava_1_70_21-40.md) · thread: Saṃbhavaparva
 

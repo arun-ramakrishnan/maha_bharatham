@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 232
+verse_start: 21
+verse_end: 33
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_232_21-33.md
+  title: viduragamanarajyalabha_1_232_21-33.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.232.21–33 (Flight to Pātāla; the Grandsire's Quiet Verdict)
 > **Chain:** [« prev](#) · **1.232.21–33** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

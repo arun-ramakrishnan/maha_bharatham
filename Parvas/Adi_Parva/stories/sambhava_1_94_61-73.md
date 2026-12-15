@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 94
+verse_start: 61
+verse_end: 73
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_94_61-73.md
+  title: sambhava_1_94_61-73.md
+---
+
 # Saṃbhavaparva 1.94.61–73 (Kaṇva's Blessing; the Queen Created)
 > **Chain:** [« 1.94.41–60](sambhava_1_94_41-60.md) · **1.94.61–73** · [1.95.1–20 »](sambhava_1_95_1-20.md) · thread: Saṃbhavaparva
 

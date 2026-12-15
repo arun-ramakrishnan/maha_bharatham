@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 245
+verse_start: 21
+verse_end: 36
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_245_21-36.md
+  title: arjunavanavasa_1_245_21-36.md
+---
+
 # Arjunavanavāsaparva 1.245.21–36 (Pārtha Resolves; the Road to Indraprastha Decided)
 > **Chain:** [« prev](#) · **1.245.21–36** · [next »](#) · thread: Arjunavanavāsaparva
 

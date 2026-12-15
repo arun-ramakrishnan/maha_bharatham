@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 73
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_73_1-20.md
+  title: sambhava_1_73_1-20.md
+---
+
 # Saṃbhavaparva 1.73.1–20 (The Forbearance Doctrine; the Daughter's Rejoinder)
 > **Chain:** [« 1.72.41–59](sambhava_1_72_41-59.md) · **1.73.1–20** · [1.73.21–26 »](sambhava_1_73_21-26.md) · thread: Saṃbhavaparva
 

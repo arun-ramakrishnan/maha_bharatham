@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 181
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_181_1-20.md
+  title: sambhava_1_181_1-20.md
+---
+
 # Saṃbhavaparva 1.181.1–20 (Drupada's Quest for a Slayer-Son: Yāja and Upayāja Found)
 > **Chain:** [« 1.180.21–32](sambhava_1_180_21-32.md) · **1.181.1–20** · [1.181.21–40 »](sambhava_1_181_21-40.md) · thread: Saṃbhavaparva
 

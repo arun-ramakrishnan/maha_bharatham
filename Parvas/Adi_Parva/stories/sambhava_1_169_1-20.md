@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 169
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_169_1-20.md
+  title: sambhava_1_169_1-20.md
+---
+
 # Saṃbhavaparva 1.169.1–20 (Ghaṭotkaca Born; Hiḍimbā’s Departure Foretold)
 > **Chain:** [« 1.168.41–54](sambhava_1_168_41-54.md) · **1.169.1–20** · [1.169.21–23 »](sambhava_1_169_21-23.md) · thread: Saṃbhavaparva
 

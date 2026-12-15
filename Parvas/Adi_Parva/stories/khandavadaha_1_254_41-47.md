@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 254
+verse_start: 41
+verse_end: 47
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_254_41-47.md
+  title: khandavadaha_1_254_41-47.md
+---
+
 # Khāṇḍavadāha 1.254.41–47 (Maya Recognised and Spared; Six Beings Survive the Burning)
 
 > **Chain:** « prev · **1.254.41–47** · next » · thread: Khāṇḍavadāha

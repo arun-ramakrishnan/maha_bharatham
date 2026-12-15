@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 99
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_99_1-20.md
+  title: sambhava_1_99_1-20.md
+---
+
 # Saṃbhavaparva 1.99.1–20 (Mustard Faults and Bilva Faults; Kali Enters the Son-Disowner)
 > **Chain:** [« 1.98.81–97](sambhava_1_98_81-97.md) · **1.99.1–20** · [1.99.21–40 »](sambhava_1_99_21-40.md) · thread: Saṃbhavaparva
 

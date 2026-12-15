@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 227
+verse_start: 81
+verse_end: 100
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_81-100.md
+  title: viduragamanarajyalabha_1_227_81-100.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.227.81–100 (A City Stocked with Every Kind of Goods)
 > **Chain:** [« prev](#) · **1.227.81–100** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

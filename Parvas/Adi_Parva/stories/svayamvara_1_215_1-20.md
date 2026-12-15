@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 215
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_215_1-20.md
+  title: svayamvara_1_215_1-20.md
+---
+
 # Svayaṃvaraparva 1.215.1–20 (Drupada Consents, and Yudhiṣṭhira Marries Kṛṣṇā)
 
 > **Chain:** [« prev](#) · **1.215.1–20** · [next »](#) · thread: Svayaṃvaraparva
@@ -35,7 +52,7 @@ Drupada yields. He admits he had tried to arrange things otherwise, but what is 
 **The human moment:** “Nothing here is fixed merely by one’s present act” is a father giving up the sense that he is responsible for what happens to his daughter.
 **Significance:** It completes Drupada’s shift from legal objection to fatalism, which is the emotional ground for the wedding.
 
-## 1.215.3 [Svayaṃvarpara]
+## 1.215.3 [Svayaṃvaraparva]
 
 > अनुज्ञातास्तु ते सरवे कृष्णेनामिततेजसा। आसनेषु महाहेषु निषेदुर्द्धिपदां वराः ॥ ३ ॥
 

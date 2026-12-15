@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 5
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-06T15:42:56Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_5_1-20.md
+  title: pauloma_1_5_1-20.md
+---
+
 # Paulomaparva — 1.5.1–20 (The Bhṛgu Lineage; Pulomā and the Coming of Puloman)
 > **Chain:** [« 1.4.1–11](pauloma_1_4_1-11.md) · **1.5.1–20** · [1.5.21–36 »](pauloma_1_5_21-36.md) · thread: Paulomaparva
 
@@ -426,4 +443,6 @@ KM 1.5.1 is a six-quarter verse whose middle line is vulgate-only (†); BORI CE
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 5 --lo 1 --hi 20` (missing_en=0; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 380–386 sliced by the tool; leading BORI apparatus labels stripped from the verse blocks. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used a mixed Translation/Analysis schema with a stray mid-file Storyline heading. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 5 --lo 1 --hi 20` (missing_en=0; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 380–386 sliced by the tool; leading BORI apparatus labels stripped from the verse blocks. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used a mixed Translation/Analysis schema with a stray mid-file Storyline heading. No commits (operator owns stgit).

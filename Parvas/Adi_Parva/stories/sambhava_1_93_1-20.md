@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 93
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_93_1-20.md
+  title: sambhava_1_93_1-20.md
+---
+
 # Saṃbhavaparva 1.93.1–20 (Menakā and Viśvāmitra; the Birth of Śakuntalā)
 > **Chain:** [« 1.92.41–57](sambhava_1_92_41-57.md) · **1.93.1–20** · [1.93.21–29 »](sambhava_1_93_21-29.md) · thread: Saṃbhavaparva
 

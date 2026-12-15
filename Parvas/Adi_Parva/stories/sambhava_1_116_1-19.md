@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 116
+verse_start: 1
+verse_end: 19
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_116_1-19.md
+  title: sambhava_1_116_1-19.md
+---
+
 # Saṃbhavaparva 1.116.1–19 (Māṇḍavya Impaled: the Curse Explained)
 > **Chain:** [« 1.115.41–47](sambhava_1_115_41-47.md) · **1.116.1–19** · [1.117.1–20 »](sambhava_1_117_1-20.md) · thread: Saṃbhavaparva
 

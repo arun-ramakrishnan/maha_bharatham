@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 12
+verse_start: 1
+verse_end: 9
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-08T12:59:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_12_1-9.md
+  title: pauloma_1_12_1-9.md
+---
+
 # Paulomaparva — 1.12.1–9 (Ruru Asks of Janamejaya; the Sage Vanishes; the Tale Goes Home)
 > **Chain:** [« 1.11.1–19](pauloma_1_11_1-19.md) · **1.12.1–9** · [1.13.1–20 »](astika_1_13_1-20.md) · thread: Paulomaparva
 
@@ -223,4 +240,6 @@ KM 1–3 correspond to BORI CE 1.12.1–3; KM 4 (the yogic vanishing) is vulgate
 
 ---
 
-**Pipeline note:** New render (the file was ⏳ in `COVERAGE.md`), and the last file of `pauloma_1_*`. Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 12 --lo 1 --hi 9` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 448/450. BORI CE collation notes from the edition's apparatus. The final `Chain:` link remains an anchor (`#`) because no further render exists yet — update when the Āstīka story is rendered. Rendered 2026-12-08 to the full locked template (doc/procedures/story_render.md §6). No commits (operator owns stgit).
+### Pipeline Note
+
+New render (the file was ⏳ in `COVERAGE.md`), and the last file of `pauloma_1_*`. Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 12 --lo 1 --hi 9` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 448/450. BORI CE collation notes from the edition's apparatus. The final `Chain:` link remains an anchor (`#`) because no further render exists yet — update when the Āstīka story is rendered. Rendered 2026-12-08 to the full locked template (doc/procedures/story_render.md §6). No commits (operator owns stgit).

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_41-60.md
+  title: parvasangraha_1_2_41-60.md
+---
+
 # Parvasaṅgrahaparva 1.2.41–60 — The Catalogue Opens: From Pauṣya to the Embassy
 > **Chain:** [« 1.2.21–40](parvasangraha_1_2_21-40.md) · **1.2.41–60** · [1.2.61–80 »](parvasangraha_1_2_61-80.md) · thread: Parvasaṅgrahaparva
 
@@ -272,8 +289,7 @@ The praise done, the catalogue begins — and it begins by naming itself. Let th
 
 **What comes next:** [1.2.61–80](parvasangraha_1_2_61-80.md) — the war-books' catalogue (Bhīṣma through Sauptika in index-form) and the turn toward phalaśruti.
 
-## Recension note
-
+### Recension Note
 The parva-names are stable across KM and BORI CE; order identical through Udyoga's threshold. 42's dittography is digitized-KM-only (single verse in both editions' manuscripts). 54's Mārkaṇḍeya-session title and 57's Rāma–Sāvitrī pairing are KM-fullness BORI compresses; the earrings/fire-drill/Virāṭa sequence (58) and Kīcaka/cattle/wedding triptych (59) stand verbatim in both.
 
 **Embedding-confirmed resonances:**

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 341
+verse_end: 360
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_341-360.md
+  title: parvasangraha_1_2_341-360.md
+---
+
 # Parvasaṅgrahaparva 1.2.341–360 — The Horse-Sacrifice, the Hermitage, and the Destruction of the Vṛṣṇis
 > **Chain:** [« 1.2.321–340](parvasangraha_1_2_321-340.md) · **1.2.341–360** · [1.2.361–380 »](parvasangraha_1_2_361-380.md) · thread: Parvasaṅgrahaparva
 
@@ -350,8 +367,7 @@ The argument is that the epic's ending is subtraction, not triumph. Every agency
 - The Mahāprasthāna and Svargārohaṇa close the eighteen books: the Pāṇḍavas' final journey and Yudhiṣṭhira's test.
 - The frame returns to Janamejaya's sacrifice and the completion of the recitation.
 
-## Recension note
-
+### Recension Note
 This stretch carries the batch's worst catalogue drift: the Sanskrit and English columns in the store are not aligned at 353–355 and 359 (the Sanskrit carries the iron-statue and funeral-rite passages, the English carries the count, Mausala and Gāndhārī material). The render records both rather than inventing a smooth reading. Chapter and verse counts (103/3,320 Āśvamedhika; 42/1,506 Āśramavāsa) follow the Kumbhakonam tradition and differ from BORI CE.
 
 ## Structural resonances

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_1-20.md
+  title: parvasangraha_1_2_1-20.md
+---
+
 # Parvasaṅgrahaparva 1.2.1–20 — Blood Lakes, a Boon, and the Arithmetic of Armies
 > **Chain:** [« 1.1.281–304](anukramanika_1_1_281-304.md) · **1.2.1–20** · [1.2.21–40 »](parvasangraha_1_2_21-40.md) · thread: Parvasaṅgrahaparva
 
@@ -264,8 +281,7 @@ The sages ask for the truth of Samantapañcaka — the field Sauti named and nev
 
 **What comes next:** [1.2.21–40](parvasangraha_1_2_21-40.md) — the tripling climbs (Gulma → Gaṇa → Vāhinī → Pṛtanā → Camū → Anīkinī → Akṣauhiṇī) and the chapter turns to its parva-list, the catalogue that names this upaparva.
 
-## Recension note
-
+### Recension Note
 BORI CE condenses the whole ancestor-encounter into a single verse (BORI CE 1.2.6), omitting Kumbhakonam's 1.2.7–9 (†); it compresses 1.2.16's opening hemistich and keeps 1.2.15's second half as BORI CE 1.2.11. The five-lakes narrative, the boon, and the name-etymology survive in both recensions — the divergence is the *moral elaboration* (remorse, grace, restraint), preserved in full only by the Southern text.
 
 **Embedding-confirmed resonances:**

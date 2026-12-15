@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 261
+verse_end: 280
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_261-280.md
+  title: anukramanika_1_1_261-280.md
+---
+
 # 1.1.261–280 — Anukramaṇikāparva: The Roll-Call Concludes, and Time's Doctrine
 > **Chain:** [« 1.1.241–260](anukramanika_1_1_241-260.md) · **1.1.261–280** · [1.1.281–304 »](anukramanika_1_1_281-304.md) · thread: Anukramaṇikāparva
 
@@ -398,10 +415,14 @@ The doctrine itself is a rare philosophical passage inside the epic's story-tell
 
 **What comes next:** The chapter closes with the Upaniṣad-framing (280); the *Anukramaṇikāparva* will conclude with the etymology of Mahābhārata and the meritorious power of study (281–304).
 
-**Recension note:** BORI CE attests 261–269, 271–275, 277, and (partially) 270; the despairing consolation cluster 276, 278–280 is KM-only † (BORI moves from 1.1.190 to 1.1.191). Half-śloka shifts noted inline; BORI CE 1.1.189 is a 6-pāda verse merging KM 275–276.
+### Recension Note
+
+BORI CE attests 261–269, 271–275, 277, and (partially) 270; the despairing consolation cluster 276, 278–280 is KM-only † (BORI moves from 1.1.190 to 1.1.191). Half-śloka shifts noted inline; BORI CE 1.1.189 is a 6-pāda verse merging KM 275–276.
 
 **Embedding-confirmed resonances:**
 - 1.1.266 ("Abandoning vast enjoyments… went to destruction") ↔ 1.79.23 (Bhīṣma's bed of arrows: the *śaratalpa* waits for the *uttarāyaṇa* — the same logic of kings who must let go).
 - 1.1.277 (Time fashions past/present/future) ↔ 1.129.8 (Dhṛtarāṣṭra's lament near the *gambhīrā* scene: "fate is supreme" — the same *daiva* refrain echoes).
 
-**Pipeline note (quotes added 2026-12-09 from shlokas.duckdb; 297/302 gloss typos fixed):** Sanskrit for 261–280 recovered from OCR pages 108–114 (even_0098-0112.txt, even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len) — all 20 verses re-split and updated. BORI CE mapping per apparatus above; KM-only † flagged.
+### Pipeline Note (quotes added 2026-12-09 from shlokas.duckdb; 297/302 gloss typos fixed)
+
+Sanskrit for 261–280 recovered from OCR pages 108–114 (even_0098-0112.txt, even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len) — all 20 verses re-split and updated. BORI CE mapping per apparatus above; KM-only † flagged.

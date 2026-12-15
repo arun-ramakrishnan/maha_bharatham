@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 237
+verse_start: 21
+verse_end: 38
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_237_21-38.md
+  title: arjunavanavasa_1_237_21-38.md
+---
+
 # Arjunavanavāsaparva 1.237.21–38 (The Crocodiles Freed; Paśupati's Liberating Seat)
 > **Chain:** [« prev](#) · **1.237.21–38** · [next »](#) · thread: Arjunavanavāsaparva
 

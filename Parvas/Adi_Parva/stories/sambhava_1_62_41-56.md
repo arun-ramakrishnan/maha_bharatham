@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 62
+verse_start: 41
+verse_end: 56
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_62_41-56.md
+  title: sambhava_1_62_41-56.md
+---
+
 # Saṃbhavaparva 1.62.41–56 (The Name Mahābhārata and the Final Blessing)
 > **Chain:** [« 1.62.21–40](sambhava_1_62_21-40.md) · **1.62.41–56** · [1.63.1–20 »](sambhava_1_63_1-20.md) · thread: Saṃbhavaparva
 

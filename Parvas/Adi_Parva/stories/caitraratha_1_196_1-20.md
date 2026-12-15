@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 196
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_196_1-20.md
+  title: caitraratha_1_196_1-20.md
+---
+
 # Caitrarathaparva 1.196.1–20 (Verses 1–20)
 > **Chain:** [« 1.195.21–22](caitraratha_1_195_21-22.md) · **1.196.1–20** · [1.196.21–23 »](caitraratha_1_196_21-23.md) · thread: Adi Parva
 
@@ -16,7 +33,7 @@ Group of verses 1–4 of adhyāya 196.
 
 > ॥ श्रीमन्महाभारते आदिपर्व – वैवाहिकपर्व ॥ ॥ १९६तमः अध्यायः – और्वेण क्रोधाग्नेः समुद्रे वडवामुखे निक्षेपः ॥
 
-## और्व उवाच।
+> और्व उवाच।
 
 उक्तवानस्मि यां क्रोधातप्रतिज्ञां पितरस्तदा। सर्वलोकविनाशाय न सा मे वितथा भवेत्
 
@@ -26,7 +43,7 @@ Group of verses 1–4 of adhyāya 196.
 
 **Word-by-word:** श्रीमन्महाभारते (loc. sg. n. — in the blessed Mahābhārata: श्रीमत् + महाभारत) · आदिपर्व (loc. sg. n. — in the Ādiparva: आदि + पर्वन्) · वैवाहिकपर्व (loc. sg. n. — in the Vaivāhikaparva) · १९६तमः (nom. sg. m. — the 196th) · अध्यायः (nom. sg. m. — chapter) · और्वेण (instr. sg. m. — by Aurva) · क्रोधाग्नेः (gen. sg. m. — of the fire of anger: क्रोध anger + अग्नि fire) · समुद्रे (loc. sg. m. — in the ocean) · वडवामुखे (loc. sg. n. — in the mare's mouth: वडवा mare + मुख mouth) · निक्षेपः (nom. sg. m. — deposit, placing)
 
-## और्व उवाच।
+> और्व उवाच।
 
 उक्तवानस्मि यां क्रोधातप्रतिज्ञां पितरस्तदा। सर्वलोकविनाशाय न सा मे वितथा भवेत्
 

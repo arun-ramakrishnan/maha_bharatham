@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 92
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_92_1-20.md
+  title: sambhava_1_92_1-20.md
+---
+
 # Saṃbhavaparva 1.92.1–20 (Śakuntalā Steps Forth; Duṣyanta's Questions)
 > **Chain:** [« 1.91.41–53](sambhava_1_91_41-53.md) · **1.92.1–20** · [1.92.21–40 »](sambhava_1_92_21-40.md) · thread: Saṃbhavaparva
 

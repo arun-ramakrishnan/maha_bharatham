@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 170
+verse_start: 1
+verse_end: 16
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_170_1-16.md
+  title: sambhava_1_170_1-16.md
+---
+
 # Saṃbhavaparva 1.170.1–16 (Journey to Ekacakrā; Vyāsa’s Counsel)
 > **Chain:** [« 1.169.21–23](sambhava_1_169_21-23.md) · **1.170.1–16** · [1.171.1–20 »](sambhava_1_171_1-20.md) · thread: Saṃbhavaparva
 

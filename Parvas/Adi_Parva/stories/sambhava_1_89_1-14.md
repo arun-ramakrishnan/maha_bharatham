@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 89
+verse_start: 1
+verse_end: 14
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_89_1-14.md
+  title: sambhava_1_89_1-14.md
+---
+
 # Saṃbhavaparva 1.89.1–14 (Janamejaya Asks; Duṣyanta's Ideal Rule)
 > **Chain:** [« 1.88.1–19](sambhava_1_88_1-19.md) · **1.89.1–14** · [1.90.1–20 »](sambhava_1_90_1-20.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 68
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_68_1-20.md
+  title: sambhava_1_68_1-20.md
+---
+
 # Saṃbhavaparva 1.68.1–20 (The Aṃśāvataraṇa Opens: Asuras Among Kings)
 > **Chain:** [« 1.67.61–78](sambhava_1_67_61-78.md) · **1.68.1–20** · [1.68.21–40 »](sambhava_1_68_21-40.md) · thread: Saṃbhavaparva
 

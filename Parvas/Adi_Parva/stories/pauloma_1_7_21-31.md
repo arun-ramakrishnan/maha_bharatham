@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 7
+verse_start: 21
+verse_end: 31
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T15:38:04Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_7_21-31.md
+  title: pauloma_1_7_21-31.md
+---
+
 # Paulomaparva — 1.7.21–31 (Brahmā's Ruling: The Curse Refined, the Rites Restored)
 > **Chain:** [« 1.7.1–20](pauloma_1_7_1-20.md) · **1.7.21–31** · [1.8.1–20 »](pauloma_1_8_1-20.md) · thread: Paulomaparva
 
@@ -264,4 +281,6 @@ Verses 21–31 are stable across the Kumbhakonam and BORI CE recensions; the fou
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 7 --lo 21 --hi 31` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain holds the shlokas write lock). SK from OCR even-pages 406/408. IAST gloss spacing hand-normalized where the md broke words across printed lines mid-gloss (glued spans checked: *vacanaṃ ślakṣṇaṃ*, *kriyāḥ*, *yathā pūrvaṃ*, *sūryāṃśubhiḥ spṛṣṭaṃ*). Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file already had the five modern layers but no combined SA. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 7 --lo 21 --hi 31` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain holds the shlokas write lock). SK from OCR even-pages 406/408. IAST gloss spacing hand-normalized where the md broke words across printed lines mid-gloss (glued spans checked: *vacanaṃ ślakṣṇaṃ*, *kriyāḥ*, *yathā pūrvaṃ*, *sūryāṃśubhiḥ spṛṣṭaṃ*). Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file already had the five modern layers but no combined SA. No commits (operator owns stgit).

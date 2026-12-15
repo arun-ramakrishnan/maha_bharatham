@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 94
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_94_1-20.md
+  title: sambhava_1_94_1-20.md
+---
+
 # Saṃbhavaparva 1.94.1–20 (The Proposal; Father's Rights; the Eight Forms)
 > **Chain:** [« 1.93.21–29](sambhava_1_93_21-29.md) · **1.94.1–20** · [1.94.21–40 »](sambhava_1_94_21-40.md) · thread: Saṃbhavaparva
 

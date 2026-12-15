@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 8
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T15:38:04Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_8_1-20.md
+  title: pauloma_1_8_1-20.md
+---
+
 # Paulomaparva — 1.8.1–20 (The Tale of Ruru: Pramadvarā's Betrothal and the Serpent's Bite)
 > **Chain:** [« 1.7.21–31](pauloma_1_7_21-31.md) · **1.8.1–20** · [1.8.21–27 »](pauloma_1_8_21-27.md) · thread: Paulomaparva
 
@@ -437,4 +454,6 @@ KM's running header keeps adhyāya 8 inside **Paulomaparvan**; the Ruru tale bel
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 8 --lo 1 --hi 20` (missing_en=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 412/414/416/418 sliced by the tool; verse 19's Devanāgarī marker is corrupted in the scan (page 418 prints **॥ ५९ ॥** for **१९**) so the extractor reports `missing_sk=[19]` — the shloka is recovered manually from the same page block, text unchanged from the prior render. BORI CE collation/variant notes from the edition's apparatus. Verse 4's OCR reading *brahmatruroḥ* is normalized to *brahmarṣeḥ* per the md gloss and context. Re-rendered 2026-12-08 to restore the full locked template (What happens / Word-by-word / Imagery / Human moment / Significance + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 8 --lo 1 --hi 20` (missing_en=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 412/414/416/418 sliced by the tool; verse 19's Devanāgarī marker is corrupted in the scan (page 418 prints **॥ ५९ ॥** for **१९**) so the extractor reports `missing_sk=[19]` — the shloka is recovered manually from the same page block, text unchanged from the prior render. BORI CE collation/variant notes from the edition's apparatus. Verse 4's OCR reading *brahmatruroḥ* is normalized to *brahmarṣeḥ* per the md gloss and context. Re-rendered 2026-12-08 to restore the full locked template (What happens / Word-by-word / Imagery / Human moment / Significance + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).

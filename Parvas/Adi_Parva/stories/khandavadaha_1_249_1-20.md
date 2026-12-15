@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 249
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_249_1-20.md
+  title: khandavadaha_1_249_1-20.md
+---
+
 # Khāṇḍavadāha 1.249.1–20 (The Fire’s Petition and the Origin of Śvetakī)
 
 > **Chain:** [« prev](arjunavanavasa_1_248_41-45.md) · **1.249.1–20** · [next »](khandavadaha_1_249_21-40.md) · thread: Khāṇḍavadāha

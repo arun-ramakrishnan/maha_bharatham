@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 154
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_154_1-20.md
+  title: sambhava_1_154_1-20.md
+---
+
 # Saṃbhavaparva 1.154.1–20 (The Lac House Foretold: Conspiracy, Boat, and False Funerals)
 > **Chain:** [« 1.153.101–115](sambhava_1_153_101-115.md) · **1.154.1–20** · [1.154.21–40 »](sambhava_1_154_21-40.md) · thread: Saṃbhavaparva
 

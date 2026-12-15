@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 141
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_141_1-20.md
+  title: sambhava_1_141_1-20.md
+---
+
 # Saṃbhavaparva 1.141.1–20 (Friend Claimed, Friendship refused: Droṇa's Vow and the Well)
 > **Chain:** [« 1.140.61–70](sambhava_1_140_61-70.md) · **1.141.1–20** · [1.141.21–40 »](sambhava_1_141_21-40.md) · thread: Saṃbhavaparva
 

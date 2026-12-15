@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 172
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_172_1-20.md
+  title: sambhava_1_172_1-20.md
+---
+
 # Saṃbhavaparva 1.172.1–20 (The Brāhmaṇī's Self-Offering)
 > **Chain:** [« 1.171.61–66](sambhava_1_171_61-66.md) · **1.172.1–20** · [1.172.21–40 »](sambhava_1_172_21-40.md) · thread: Saṃbhavaparva
 
@@ -22,7 +39,7 @@ The Brāhmaṇī opens by forbidding her husband's despair and asserting mortali
 
 **What happens:** said Brāhmaṇī; unlearned ordinary like grief yield never ought you; despair time no this learning of scholar for
 
-**Word-by-word:** न सन्तापस्त्वया कार्यः (You ought never to yield to grief) · प्राकृतेनेव क्हिचित् (like an ordinary, unlearned man) · न हि सन्तापकालोऽयं (this is no time for despair) · वैद्यस्य तव विद्यते (for a scholar of your learning)
+**Word-by-word:** न (indecl. — not) · सन्तापः (nom. sg. m. of सन्ताप — grief) · त्वया (instr. sg. of युष्मद् — by you) · कार्यः (nom. sg. m. of कार्य — to be made) · प्राकृतेन (instr. sg. m. of प्राकृत — by an ordinary man) · इव (indecl. — like) · क्वचित् (printed क्हिचित्, read क्वचित्; indecl. — ever) · न (indecl. — not) · हि (indecl. — for) · सन्तापकालः (nom. sg. m. of सन्तापकाल — time for grief) · अयम् (nom. sg. m. of इदम् — this) · वैद्यस्य (gen. sg. m. of वैद्य — for a scholar) · तव (gen. sg. of युष्मद् — your) · विद्यते (pres. 3 sg. of √विद् — exists)
 
 > अवश्यं निधनं सर्वैर्गन्तव्यमिह मानवैः। अवस्यभाविन्यर्थें वै संतापो नेह विद्यते ॥ २ ॥
 
@@ -30,7 +47,7 @@ The Brāhmaṇī opens by forbidding her husband's despair and asserting mortali
 
 **What happens:** mortals all by met must be inevitable death; sorrow give not should one decree unavoidable over therefore
 
-**Word-by-word:** अवश्यं निधनं (Death is inevitable) · सर्वैर्गन्तव्यमिह मानवैः (and must be met by all mortals in this world) · अवस्यभाविन्यर्थें वै (therefore, over an unavoidable decree) · संतापो नेह विद्यते (one should not give way to sorrow)
+**Word-by-word:** अवश्यम् (indecl. — inevitably) · निधनम् (nom. sg. n. of निधन — death) · सर्वैः (instr. pl. m. of सर्व — by all) · गन्तव्यम् (gerundive nom. sg. n. of √गम् — must be met) · इह (indecl. — in this world) · मानवैः (instr. pl. m. of मानव — by mortals) · अवश्यभाविनि (printed अवस्यभाविनि, read अवश्यभाविनि; loc. sg. m. of अवश्यभाविन् — unavoidable) · अर्थे (printed अर्थें, read अर्थे; loc. sg. m. of अर्थ — decree) · वै (indecl. — therefore) · संतापः (nom. sg. m. of संताप — grief) · न (indecl. — not) · इह (indecl. — here) · विद्यते (pres. 3 sg. of √विद् — is found)
 
 **Imagery, sound & craft:** Prākṛtena iva (1, like an ordinary man) — the learned/unlearned contrast as rebuke; avasya-bhāviny-arthe (2, over an unavoidable decree) — sorrow named as unavailing against fate.
 
@@ -48,7 +65,7 @@ She offers herself and declares a wife's highest duty.
 
 **What happens:** self's sake for desired daughter and son wife; there go shall I myself judgment clear with anguish cast off
 
-**Word-by-word:** भार्या पुत्रोऽध दुहिता (Wife, son, and daughter) · सर्वमात्मार्थमिष्यते (all are desired for the sake of one's own self) · व्यथां जहि सुबुद्ध्या (Cast off your anguish with clear judgment) · त्वं स्वयं यास्यामि तत्र च (for I myself shall go there)
+**Word-by-word:** भार्या (nom. sg. f. of भार्या — wife) · पुत्रः (nom. sg. m. of पुत्र — son) · अथ (printed अध, read अथ; indecl. — and) · दुहिता (nom. sg. f. of दुहितृ — daughter) · सर्वम् (nom. sg. n. of सर्व — all) · आत्मार्थम् (acc. sg. m. of आत्मार्थ — for one's own self) · इष्यते (pres. 3 sg. of √इष् — is desired) · व्यथाम् (acc. sg. f. of व्यथा — anguish) · जहि (imperative 2 sg. of √हन् — cast off) · सुबुद्ध्या (instr. sg. f. of सुबुद्धि — with clear judgment) · त्वम् (nom. sg. of युष्मद् — you) · स्वयम् (indecl. — myself) · यास्यामि (fut. 1 sg. of √या — I shall go) · तत्र (indecl. — there) · च (indecl. — and)
 
 > एतन्द्धि परमं नार्याः कार्य लोके सनातनम्। प्राणानपि परित्यज्य यद्ध्तुर्हितमाचरेत् ॥ ४ ॥
 
@@ -56,7 +73,7 @@ She offers herself and declares a wife's highest duty.
 
 **What happens:** world in woman's duty eternal highest indeed this; life own cost at even husband's welfare for act should that
 
-**Word-by-word:** एतन्द्धि परमं नार्याः (This indeed is the highest, eternal duty of a woman) · कार्य लोके सनातनम् (in this world) · प्राणानपि परित्यज्य (even at the cost of her own life) · यद्ध्तुर्हितमाचरेत् (that she should act for her husband's welfare)
+**Word-by-word:** एतत् (printed एतन्द्धि, read एतत्; nom. sg. n. of एतद् — this) · हि (indecl. — indeed) · परमम् (nom. sg. n. of परम — highest) · नार्याः (gen. sg. f. of नारी — of a woman) · कार्यम् (printed कार्य, read कार्यम्; nom. sg. n. of कार्य — duty) · लोके (loc. sg. m. of लोक — in the world) · सनातनम् (nom. sg. n. of सनातन — eternal) · प्राणान् (acc. pl. m. of प्राण — lives) · अपि (indecl. — even) · परित्यज्य (gerund of √त्यज् — having abandoned) · भर्तुः (printed यद्ध्तुः, read भर्तुः; gen. sg. m. of भर्तृ — husband) · हितम् (acc. sg. n. of हित — welfare) · आचरेत् (opt. 3 sg. of √चर् — she should act)
 
 > तच्च तत्र कृतं कर्म तवापीदं सुखावहम्। भवत्यमुत्र चाक्षय्यं लोकेऽस्मिंश्च यशस्करम् ॥ ५ ॥
 
@@ -64,7 +81,7 @@ She offers herself and declares a wife's highest duty.
 
 **What happens:** this renown and merit imperishable yields world next in happiness you to also brings there performed act such
 
-**Word-by-word:** तच्च तत्र कृतं कर्म (Such an act performed there) · तवापीदं सुखावहम् (will bring happiness to you as well) · भवत्यमुत्र चाक्षय्यं (it yields imperishable merit in the next world) · लोकेऽस्मिंश्च यशस्करम् (and renown in this)
+**Word-by-word:** तत् (nom. sg. n. of तद् — that) · च (indecl. — and) · तत्र (indecl. — there) · कृतम् (pp. nom. sg. n. of √कृ — performed) · कर्म (nom. sg. n. of कर्मन् — act) · तव (gen. sg. of युष्मद् — to you) · अपि (indecl. — also) · इदम् (nom. sg. n. of इदम् — this) · सुखावहम् (nom. sg. n. of सुखावह — bringing happiness) · भवति (pres. 3 sg. of √भू — becomes) · अमुत्र (indecl. — in the next world) · च (indecl. — and) · अक्षय्यम् (nom. sg. n. of अक्षय्य — imperishable) · लोके (loc. sg. m. of लोक — in the world) · अस्मिन् (loc. sg. m. of इदम् — this) · च (indecl. — and) · यशस्करम् (nom. sg. n. of यशस्कर — conferring renown)
 
 > एष चैव गुरुर्धमों यं प्रवक्ष्याम्यहं तव। अर्थश्च तव धर्मश्च भूयानत्र प्रदृश्यते ॥ ६ ॥
 
@@ -72,7 +89,7 @@ She offers herself and declares a wife's highest duty.
 
 **What happens:** abundance in seen clearly merit spiritual and good worldly both herein; you to declare shall now I that Dharma of point weighty too this
 
-**Word-by-word:** एष चैव गुरुर्धमों (This too is a weighty point of Dharma) · यं प्रवक्ष्याम्यहं तव (that I shall now declare to you) · अर्थश्च तव धर्मश्च (herein both your worldly good and your spiritual merit) · भूयानत्र प्रदृश्यते (are clearly seen in abundance)
+**Word-by-word:** एषः (printed एष, read एषः; nom. sg. m. of एतद् — this) · च (indecl. — and) · एव (indecl. — too) · गुरुः (nom. sg. m. of गुरु — weighty) · धर्मः (printed धमों, read धर्मः; nom. sg. m. of धर्म — point of Dharma) · यम् (acc. sg. m. of यद् — which) · प्रवक्ष्यामि (fut. 1 sg. of √वच् — I shall declare) · अहम् (nom. sg. of अस्मद् — I) · तव (gen. sg. of युष्मद् — to you) · अर्थः (nom. sg. m. of अर्थ — worldly good) · च (indecl. — and) · तव (gen. sg. of युष्मद् — your) · धर्मः (nom. sg. m. of धर्म — spiritual merit) · च (indecl. — and) · भूयान् (nom. sg. m. of भूयस् — abundant) · अत्र (indecl. — herein) · प्रदृश्यते (pres. 3 sg. of √दृश् — is clearly seen)
 
 **Imagery, sound & craft:** Paramaṃ nāryāḥ... sanātanam (4, highest eternal duty of a woman) — the absoluteness of the claim; prāṇān api parityajya (4, even at cost of life) — the price named.
 
@@ -90,7 +107,7 @@ She weighs her inability to raise the children alone.
 
 **What happens:** you through debt freed thus I son and daughter borne I; me in attained already sought wife for purpose
 
-**Word-by-word:** यदर्थमिष्यते भार्या (The purpose for which a wife is sought) · प्राप्तः सोऽर्थस्त्वया मयि (has already been attained by you in me) · कन्या चैका कुमारश्च (I have borne a daughter and a son) · कृताहमनृणा त्वया (and thus I have been freed from debt through you)
+**Word-by-word:** यदर्थम् (acc. sg. m. of यदर्थ — for which purpose) · इष्यते (pres. 3 sg. of √इष् — is sought) · भार्या (nom. sg. f. of भार्या — wife) · प्राप्तः (pp. nom. sg. m. of √आप् — attained) · सः (nom. sg. m. of तद् — that) · अर्थः (nom. sg. m. of अर्थ — purpose) · त्वया (instr. sg. of युष्मद् — by you) · मयि (loc. sg. of अस्मद् — in me) · कन्या (nom. sg. f. of कन्या — daughter) · च (indecl. — and) · एका (nom. sg. f. of एक — one) · कुमारः (nom. sg. m. of कुमार — son) · च (indecl. — and) · कृता (pp. nom. sg. f. of √कृ — made) · अहम् (nom. sg. of अस्मद् — I) · अनृणा (nom. sg. f. of अनृण — free from debt) · त्वया (instr. sg. of युष्मद् — by you)
 
 > समर्थः पोषणे चासि सुतयो रक्षणे तथा। न त्वहं सुतयोः शक्ता तथा रक्षणपोषणे ॥ ८ ॥
 
@@ -98,7 +115,7 @@ She weighs her inability to raise the children alone.
 
 **What happens:** nourish protect sustain not able I however; children two protect nourish capable fully you
 
-**Word-by-word:** समर्थः पोषणे चासि (You are fully capable of nourishing) · सुतयो रक्षणे तथा (and protecting our two children) · न त्वहं सुतयोः शक्ता (I, however, am not able) · तथा रक्षणपोषणे (to protect and sustain them as you can)
+**Word-by-word:** समर्थः (nom. sg. m. of समर्थ — capable) · पोषणे (loc. sg. n. of पोषण — in nourishing) · च (indecl. — and) · असि (pres. 2 sg. of √अस् — you are) · सुतयोः (printed सुतयो, read सुतयोः; gen. du. m. of सुत — of the two children) · रक्षणे (loc. sg. n. of रक्षण — in protecting) · तथा (indecl. — as well) · न (indecl. — not) · तु (indecl. — but) · अहम् (nom. sg. of अस्मद् — I) · सुतयोः (gen. du. m. of सुत — of the two children) · शक्ता (nom. sg. f. of शक्त — able) · तथा (indecl. — so) · रक्षणपोषणे (loc. sg. n. of रक्षणपोषण — in protecting and sustaining)
 
 > मम हि त्वद्धिहीनायाः सर्वप्राणधनेश्वर। कथं स्यातां सुतौ बालौ भरेयं च कथं त्वहम् ॥ ९ ॥
 
@@ -106,7 +123,7 @@ She weighs her inability to raise the children alone.
 
 **What happens:** how possibly support I and children young two become would what you of bereft am I if wealth life all lord O
 
-**Word-by-word:** मम हि त्वद्धिहीनायाः (if I am bereft of you) · सर्वप्राणधनेश्वर (O lord of all my life and wealth) · कथं स्यातां सुतौ बालौ (what would become of our two young children) · भरेयं च कथं त्वहम् (and how could I possibly support them?)
+**Word-by-word:** मम (gen. sg. of अस्मद् — my) · हि (indecl. — for) · त्वद्विहीनायाः (printed त्वद्धिहीनायाः, read त्वद्विहीनायाः; gen. sg. f. of त्वद्विहीन — bereft of you) · सर्वप्राणधनेश्वर (voc. sg. m. of सर्वप्राणधनेश्वर — O lord of all my life and wealth) · कथम् (indecl. — how) · स्याताम् (opt. 3 du. of √अस् — would become) · सुतौ (nom. du. m. of सुत — two children) · बालौ (nom. du. m. of बाल — young) · भरेयम् (printed भरेयं, read भरेयम्; opt. 1 sg. of √भृ — I could support) · च (indecl. — and) · कथम् (indecl. — how) · तु (indecl. — but) · अहम् (nom. sg. of अस्मद् — I)
 
 > कथं हि विधवाऽनाथा बालपुत्रा विना त्वया। मिथुनं जीवयिष्यामि स्थिता साधुगते पथि ॥ १० ॥
 
@@ -114,7 +131,7 @@ She weighs her inability to raise the children alone.
 
 **What happens:** virtuous by trodden path on remaining while alive pair this keep could I you without children small with widow helpless as indeed how
 
-**Word-by-word:** कथं हि विधवाऽनाथा (How indeed, as a helpless widow) · बालपुत्रा विना त्वया (with small children and without you) · मिथुनं जीवयिष्यामि (could I keep this pair alive) · स्थिता साधुगते पथि (while remaining on the path trodden by the virtuous?)
+**Word-by-word:** कथम् (indecl. — how) · हि (indecl. — indeed) · विधवा (nom. sg. f. of विधवा — widow) · अनाथा (nom. sg. f. of अनाथ — helpless) · बालपुत्रा (nom. sg. f. of बालपुत्र — with young children) · विना (indecl. — without) · त्वया (instr. sg. of युष्मद् — you) · मिथुनम् (acc. sg. n. of मिथुन — pair) · जीवयिष्यामि (fut. 1 sg. of √जीव् — I shall keep alive) · स्थिता (pp. nom. sg. f. of √स्था — remaining) · साधुगते (loc. sg. m. of साधुगत — trodden by the virtuous) · पथि (loc. sg. m. of पथिन् — on the path)
 
 **Imagery, sound & craft:** Mithunaṃ jīvayiṣyāmi (10, keep this pair alive) — the children as a "pair" to be sustained; anāthā vidhavā (10, helpless widow) — the triple deprivation.
 
@@ -132,7 +149,7 @@ She fears the daughter's fate without a husband's protection.
 
 **What happens:** guard able shall I how you with allied unfit arrogant men seeking daughter this ours come when
 
-**Word-by-word:** अहं कृतावलेपैश्च (When arrogant men) · प्रार्थ्यमानामिमां सुताम् (come seeking this daughter of ours) · अयुक्तैस्तव संबन्धे (unfit to be allied with you) · कथं शक्ष्यामि रक्षितुम् (how shall I be able to guard her?)
+**Word-by-word:** अहम् (nom. sg. of अस्मद् — I) · कृतावलेपैः (instr. pl. m. of कृतावलेप — arrogant) · च (indecl. — and) · प्रार्थ्यमानाम् (pres. part. acc. sg. f. of √प्रार्थ् — being sought) · इमाम् (acc. sg. f. of इदम् — this) · सुताम् (acc. sg. f. of सुता — daughter) · अयुक्तैः (instr. pl. m. of अयुक्त — unfit) · तव (gen. sg. of युष्मद् — with you) · संबन्धे (loc. sg. m. of संबन्ध — in alliance) · कथम् (indecl. — how) · शक्ष्यामि (fut. 1 sg. of √शक् — shall I be able) · रक्षितुम् (infinitive of √रक्ष् — to guard)
 
 > उत्सृष्टमामिषं भूमौ प्रार्थयन्ति यथा खगाः। प्रार्थयन्ति जनाः सर्वे पतिहीनां तथा स्त्रियम् ॥ १२ ॥
 
@@ -140,7 +157,7 @@ She fears the daughter's fate without a husband's protection.
 
 **What happens:** husband lost woman covet men all so; ground upon cast meat piece upon swoop birds as just
 
-**Word-by-word:** उत्सृष्टमामिषं भूमौ (a piece of meat cast upon the ground) · प्रार्थयन्ति यथा खगाः (Just as birds swoop upon) · प्रार्थयन्ति जनाः सर्वे (so do all men covet) · पतिहीनां तथा स्त्रियम् (a woman who has lost her husband)
+**Word-by-word:** उत्सृष्टम् (pp. acc. sg. n. of √सृज् — cast) · आमिषम् (acc. sg. n. of आमिष — piece of meat) · भूमौ (loc. sg. f. of भूमि — on the ground) · प्रार्थयन्ति (pres. 3 pl. of √प्रार्थ् — they swoop upon) · यथा (indecl. — just as) · खगाः (nom. pl. m. of खग — birds) · प्रार्थयन्ति (pres. 3 pl. of √प्रार्थ् — covet) · जनाः (nom. pl. m. of जन — men) · सर्वे (nom. pl. m. of सर्व — all) · पतिहीनाम् (acc. sg. f. of पतिहीन — husbandless) · तथा (indecl. — so) · स्त्रियम् (acc. sg. f. of स्त्री — woman)
 
 > साऽहं विचाल्यमाना वै प्रार्थ्यमाना दुरात्मभिः। स्थातुं पथि न शक्ष्यामि सञ्चनेष्टे द्विजोत्तम ॥ १३ ॥
 
@@ -148,7 +165,7 @@ She fears the daughter's fate without a husband's protection.
 
 **What happens:** twice-born best O good by cherished path upon firm stand unable shall I wicked by men solicited harassed
 
-**Word-by-word:** साऽहं विचाल्यमाना वै (Harassed) · प्रार्थ्यमाना दुरात्मभिः (and solicited on all sides by wicked men) · स्थातुं पथि न शक्ष्यामि (I shall be unable to stand firm upon the path) · सञ्चनेष्टे द्विजोत्तम (cherished by the good, O best of the twice-born)
+**Word-by-word:** सा (nom. sg. f. of तद् — she) · अहम् (nom. sg. of अस्मद् — I) · विचाल्यमाना (pres. part. nom. sg. f. of √चाल् — harassed) · वै (indecl. — indeed) · प्रार्थ्यमाना (pres. part. nom. sg. f. of √प्रार्थ् — solicited) · दुरात्मभिः (instr. pl. m. of दुरात्मन् — by wicked men) · स्थातुम् (infinitive of √स्था — to stand) · पथि (loc. sg. m. of पथिन् — on the path) · न (indecl. — not) · शक्ष्यामि (fut. 1 sg. of √शक् — I shall be able) · सज्जनेष्टे (printed सञ्चनेष्टे, read सज्जनेष्टे; loc. sg. m. of सज्जनेष्ट — cherished by the good) · द्विजोत्तम (voc. sg. m. of द्विजोत्तम — O best of the twice-born)
 
 > खरीजन्म गर्हितं नाथ लोके दुष्टजनाकुले। मातापित्रोर्वशे कन्या प्रौढा भर्तृवशे तथा ॥ १४ ॥
 
@@ -156,7 +173,7 @@ She fears the daughter's fate without a husband's protection.
 
 **What happens:** husband's under maturity in and parents' care under maiden as; wicked men thronged world in lord O birth woman's surrounds censure
 
-**Word-by-word:** खरीजन्म गर्हितं नाथ (Censure surrounds a woman's birth, O lord) · लोके दुष्टजनाकुले (in a world thronged with wicked men) · मातापित्रोर्वशे कन्या (as a maiden she is under her parents' care) · प्रौढा भर्तृवशे तथा (and in maturity under her husband's)
+**Word-by-word:** स्त्रीजन्म (printed खरीजन्म, read स्त्रीजन्म; nom. sg. n. of स्त्रीजन्म — a woman's birth) · गर्हितम् (nom. sg. n. of गर्हित — censured) · नाथ (voc. sg. m. of नाथ — O lord) · लोके (loc. sg. m. of लोक — in the world) · दुष्टजनाकुले (loc. sg. m. of दुष्टजनाकुल — thronged with wicked men) · मातापित्रोः (gen. du. of मातापितृ — of parents) · वशे (loc. sg. m. of वश — under the care) · कन्या (nom. sg. f. of कन्या — maiden) · प्रौढा (nom. sg. f. of प्रौढ — mature) · भर्तृवशे (loc. sg. m. of भर्तृवश — under the husband's care) · तथा (indecl. — and)
 
 > अभावे चानयोः पुत्रे स्वतन्त्रा स्त्री विरगर्हिता ॥ १५ ॥
 
@@ -164,7 +181,7 @@ She fears the daughter's fate without a husband's protection.
 
 **What happens:** reproached everywhere woman independent an; son upon depends she both of absence in
 
-**Word-by-word:** अभावे चानयोः (In the absence of both) · पुत्रे (she depends upon her son) · स्वतन्त्रा स्त्री (an independent woman) · विरगर्हिता (is everywhere reproached)
+**Word-by-word:** अभावे (loc. sg. m. of अभाव — in the absence) · च (indecl. — and) · अनयोः (gen. du. m. of इदम् — of both) · पुत्रे (loc. sg. m. of पुत्र — upon her son) · स्वतन्त्रा (nom. sg. f. of स्वतन्त्र — independent) · स्त्री (nom. sg. f. of स्त्री — woman) · विगर्हिता (printed विरगर्हिता, read विगर्हिता; pp. nom. sg. f. of √गर्ह् — reproached)
 
 > अनाथत्वं स्त्रियो द्वारं दुष्टानां विवृतं हि तत्। वखखण्डं घृताक्तं हि यथा संकृष्यते श्वभिः ॥ १६ ॥
 
@@ -172,7 +189,7 @@ She fears the daughter's fate without a husband's protection.
 
 **What happens:** dogs by apart torn is ghee soaked cloth strip like; wicked to door open indeed woman in helplessness
 
-**Word-by-word:** अनाथत्वं स्त्रियो द्वारं (Helplessness in a woman is indeed an open door) · दुष्टानां विवृतं हि तत् (to the wicked) · वखखण्डं घृताक्तं हि (like a strip of cloth soaked in ghee) · यथा संकृष्यते श्वभिः (that is torn apart by dogs)
+**Word-by-word:** अनाथत्वम् (nom. sg. n. of अनाथत्व — helplessness) · स्त्रियः (gen. sg. f. of स्त्री — of a woman) · द्वारम् (nom. sg. n. of द्वार — door) · दुष्टानाम् (gen. pl. m. of दुष्ट — of the wicked) · विवृतम् (pp. nom. sg. n. of √वृ — open) · हि (indecl. — indeed) · तत् (nom. sg. n. of तद् — that) · वस्त्रखण्डम् (printed वखखण्डं, read वस्त्रखण्डम्; acc. sg. n. of वस्त्रखण्ड — strip of cloth) · घृताक्तम् (pp. acc. sg. n. of √अञ्ज् — soaked in ghee) · हि (indecl. — indeed) · यथा (indecl. — just as) · संकृष्यते (pres. 3 sg. of √कृष् — is torn apart) · श्वभिः (instr. pl. m. of श्वन् — by dogs)
 
 **Imagery, sound & craft:** Utsṛṣṭam āmiṣaṃ bhūmau (12, meat cast on ground) — the simile of predatory men; ghee-soaked cloth torn by dogs (16) — vulnerability as appetizing.
 
@@ -190,7 +207,7 @@ She doubts her ability to raise the son and protect the daughter.
 
 **What happens:** could I ever guide forefathers and father of path onto lineage your of hope sole blameless boy this
 
-**Word-by-word:** कथं तव कुलस्यैकम् (How could I ever guide this sole hope of your lineage) · इमं बालमनागसम् (this blameless boy) · पितृपैतामहे मार्गे (onto the path of his father and forefathers) · नियोक्तुमहमुत्सहे (how could I ever guide)
+**Word-by-word:** कथम् (indecl. — how) · तव (gen. sg. of युष्मद् — your) · कुलस्य (gen. sg. n. of कुल — of lineage) · एकम् (acc. sg. n. of एक — sole) · इमम् (acc. sg. m. of इदम् — this) · बालम् (acc. sg. m. of बाल — boy) · अनागसम् (acc. sg. m. of अनागस् — blameless) · पितृपैतामहे (loc. sg. m. of पितृपैतामह — of father and forefathers) · मार्गे (loc. sg. m. of मार्ग — on the path) · नियोक्तुम् (infinitive of √युज् — to guide) · अहम् (nom. sg. of अस्मद् — I) · उत्सहे (pres. 1 sg. of √सह् — I am able)
 
 > कथं शक्ष्यामि बालेऽस्मिन्गुणानाधातुमीप्सितान्। अनाथे सर्वतो लुप्ते यथा त्वं धर्मदर्शिवान् ॥ १८ ॥
 
@@ -198,7 +215,7 @@ She doubts her ability to raise the son and protect the daughter.
 
 **What happens:** do could you Dharma seer a as support all of stripped fatherless left is boy little this in virtues desired instill able shall I how
 
-**Word-by-word:** कथं शक्ष्यामि (How shall I be able) · बालेऽस्मिन्गुणानाधातुमीप्सितान् (to instill the desired virtues in this little boy) · अनाथे सर्वतो लुप्ते (when he is left fatherless and stripped of all support) · यथा त्वं धर्मदर्शिवान् (as you—a seer of Dharma—could do?)
+**Word-by-word:** कथम् (indecl. — how) · शक्ष्यामि (fut. 1 sg. of √शक् — shall I be able) · बाले (loc. sg. m. of बाल — in this little boy) · अस्मिन् (loc. sg. m. of इदम् — this) · गुणान् (acc. pl. m. of गुण — virtues) · आधातुम् (infinitive of √धा — to instil) · ईप्सितान् (acc. pl. m. of ईप्सित — desired) · अनाथे (loc. sg. m. of अनाथ — fatherless) · सर्वतः (indecl. — entirely) · लुप्ते (pp. loc. sg. m. of √लुप् — stripped) · यथा (indecl. — as) · त्वम् (nom. sg. of युष्मद् — you) · धर्मदर्शिवान् (nom. sg. m. of धर्मदर्शिवत् — seer of Dharma)
 
 > इमामपि च ते बालामनाथां परिभूय माम्। अनहाः प्रार्थयिष्यन्ति शूद्रा वेदश्रुतिं यथा ॥ १९ ॥
 
@@ -206,7 +223,7 @@ She doubts her ability to raise the son and protect the daughter.
 
 **What happens:** revelation Vedic covet Śūdras as just yours daughter young this seek will men unworthy widow helpless as me scorning
 
-**Word-by-word:** इमामपि च ते बालाम् (this young daughter of yours) · अनाथां परिभूय माम् (scorning me as a helpless widow) · अनहाः प्रार्थयिष्यन्ति (unworthy men will seek) · शूद्रा वेदश्रुतिं यथा (just as Śūdras covet the Vedic revelation)
+**Word-by-word:** इमाम् (acc. sg. f. of इदम् — this) · अपि (indecl. — also) · च (indecl. — and) · ते (gen. sg. of युष्मद् — your) · बालाम् (acc. sg. f. of बाला — young daughter) · अनाथाम् (acc. sg. f. of अनाथ — helpless) · परिभूय (gerund of √भू — despising) · माम् (acc. sg. of अस्मद् — me) · अनहाः (printed अनहाः; corrupt — unworthy men) · प्रार्थयिष्यन्ति (fut. 3 pl. of √प्रार्थ् — will seek) · शूद्राः (printed शूद्रा, read शूद्राः; nom. pl. m. of शूद्र — Śūdras) · वेदश्रुतिम् (acc. sg. f. of वेदश्रुति — Vedic revelation) · यथा (indecl. — just as)
 
 > तां चेदहं न दित्सेयं सद्गुणैरुपबृंहिताम्। प्रमथ्यैनां हरेयुस्ते हविर्ध्वाङ्ला इवाध्वरात् ॥ २० ॥
 
@@ -214,7 +231,7 @@ She doubts her ability to raise the son and protect the daughter.
 
 **What happens:** altar from offering sacrificial snatch crows as force by off carry will they qualities noble with adorned is she give not if I
 
-**Word-by-word:** तां चेदहं न दित्सेयं (If I refuse to give her) · सद्गुणैरुपबृंहिताम् (adorned as she is with noble qualities) · प्रमथ्यैनां हरेयुस्ते (they will carry her off by force) · हविर्ध्वाङ्ला इवाध्वरात् (as crows snatch the sacrificial offering from the altar)
+**Word-by-word:** ताम् (acc. sg. f. of तद् — her) · चेत् (indecl. — if) · अहम् (nom. sg. of अस्मद् — I) · न (indecl. — not) · दित्सेयम् (printed दित्सेयं, read दित्सेयम्; opt. 1 sg. of √दा — should wish to give) · सद्गुणैः (instr. pl. m. of सद्गुण — with noble qualities) · उपबृंहिताम् (pp. acc. sg. f. of √बृह् — adorned) · प्रमथ्य (gerund of √मथ् — having seized by force) · एनाम् (acc. sg. f. of एनद् — her) · हरेयुः (opt. 3 pl. of √हृ — they would carry off) · ते (nom. pl. m. of तद् — they) · हविर्ध्वाङ्क्षाः (printed हविर्ध्वाङ्ला, read हविर्ध्वाङ्क्षाः; nom. pl. m. of हविर्ध्वाङ्क्ष — crows) · इव (indecl. — like) · अध्वरात् (abl. sg. m. of अध्वर — from the sacrifice)
 
 **Imagery, sound & craft:** Śūdrā vedasrutim yathā (19, as Śūdras covet Vedic revelation) — the simile of forbidden desire; haviḥ... iva (20, as crows snatch the offering) — sacrilege imagery.
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 143
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_143_1-20.md
+  title: sambhava_1_143_1-20.md
+---
+
 # Saṃbhavaparva 1.143.1–20 (The Vulture Test; the Crocodile Seizure; the Blindfold Porpoise)
 > **Chain:** [« 1.142.81–90](sambhava_1_142_81-90.md) · **1.143.1–20** · [1.143.21–27 »](sambhava_1_143_21-27.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 99
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_99_21-40.md
+  title: sambhava_1_99_21-40.md
+---
+
 # Saṃbhavaparva 1.99.21–40 (Truth Above a Hundred Sons; the Hermitage Threat)
 > **Chain:** [« 1.99.1–20](sambhava_1_99_1-20.md) · **1.99.21–40** · [1.99.41–48 »](sambhava_1_99_41-48.md) · thread: Saṃbhavaparva
 

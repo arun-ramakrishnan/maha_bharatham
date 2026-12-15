@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 77
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_77_41-60.md
+  title: sambhava_1_77_41-60.md
+---
+
 # Saṃbhavaparva 1.77.41–60 (Confrontation; Flight to Kāvya; the Curse of Old Age)
 > **Chain:** [« 1.77.21–40](sambhava_1_77_21-40.md) · **1.77.41–60** · [1.77.61–65 »](sambhava_1_77_61-65.md) · thread: Saṃbhavaparva
 

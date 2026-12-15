@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 228
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_228_1-20.md
+  title: viduragamanarajyalabha_1_228_1-20.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.228.1–20 (Janamejaya Asks; Nārada Arrives in Splendour)
 > **Chain:** [« prev](#) · **1.228.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 91
+verse_start: 41
+verse_end: 53
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_91_41-53.md
+  title: sambhava_1_91_41-53.md
+---
+
 # Saṃbhavaparva 1.91.41–53 (The Hermitage Resounding; Seats and Shrines; Entry)
 > **Chain:** [« 1.91.21–40](sambhava_1_91_21-40.md) · **1.91.41–53** · [1.92.1–20 »](sambhava_1_92_1-20.md) · thread: Saṃbhavaparva
 

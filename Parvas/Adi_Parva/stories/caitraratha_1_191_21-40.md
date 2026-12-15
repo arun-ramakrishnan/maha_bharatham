@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 191
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_191_21-40.md
+  title: caitraratha_1_191_21-40.md
+---
+
 # Caitrarathaparva 1.191.21–40 (Nandinī's Flight and Vasiṣṭha's Forbearance)
 > **Chain:** [« 1.191.1–20](caitraratha_1_191_1-20.md) · **1.191.21–40** · [1.191.41–60 »](caitraratha_1_191_41-60.md) · thread: Adi Parva
 

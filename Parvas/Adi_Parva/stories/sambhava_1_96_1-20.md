@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 96
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_96_1-20.md
+  title: sambhava_1_96_1-20.md
+---
+
 # Saṃbhavaparva 1.96.1–20 (Kaṇva Sends Mother and Son to Duṣyanta)
 > **Chain:** [« 1.95.21–36](sambhava_1_95_21-36.md) · **1.96.1–20** · [1.96.21–40 »](sambhava_1_96_21-40.md) · thread: Saṃbhavaparva
 

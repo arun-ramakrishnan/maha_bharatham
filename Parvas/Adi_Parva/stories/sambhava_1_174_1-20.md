@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 174
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_174_1-20.md
+  title: sambhava_1_174_1-20.md
+---
+
 # Saṃbhavaparva 1.174.1–20 (Bakāsura's Tribute)
 > **Chain:** [« 1.173.21–26](sambhava_1_173_21-26.md) · **1.174.1–20** · [1.174.21–31 »](sambhava_1_174_21-31.md) · thread: Saṃbhavaparva
 

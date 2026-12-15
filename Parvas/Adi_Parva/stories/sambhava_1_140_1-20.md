@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 140
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_140_1-20.md
+  title: sambhava_1_140_1-20.md
+---
+
 # Saṃbhavaparva 1.140.1–20 (Kṛpa's Origin: Śaradvat, Jālavatī, the Reed-Clump Twins)
 > **Chain:** [« 1.139.41–43](sambhava_1_139_41-43.md) · **1.140.1–20** · [1.140.21–40 »](sambhava_1_140_21-40.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 80
+verse_start: 1
+verse_end: 19
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_80_1-19.md
+  title: sambhava_1_80_1-19.md
+---
+
 # Saṃbhavaparva 1.80.1–19 (Yayāti's Forest Life; Fall and Suspension; the Later Tale Promised)
 > **Chain:** [« 1.79.41–44](sambhava_1_79_41-44.md) · **1.80.1–19** · [1.81.1–20 »](sambhava_1_81_1-20.md) · thread: Saṃbhavaparva
 

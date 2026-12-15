@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 70
+verse_start: 81
+verse_end: 81
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_70_81-81.md
+  title: sambhava_1_70_81-81.md
+---
+
 # Saṃbhavaparva 1.70.81 (Colophon of Adhyāya 70)
 > **Chain:** [« 1.70.61–80](sambhava_1_70_61-80.md) · **1.70.81–81** · [1.71.1–20 »](sambhava_1_71_1-20.md) · thread: Saṃbhavaparva
 

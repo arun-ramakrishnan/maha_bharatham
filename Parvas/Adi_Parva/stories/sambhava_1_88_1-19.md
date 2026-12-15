@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 88
+verse_start: 1
+verse_end: 19
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_88_1-19.md
+  title: sambhava_1_88_1-19.md
+---
+
 # Saṃbhavaparva 1.88.1–19 (Recital of Pūru's Line Down to Bharata)
 > **Chain:** [« 1.87.41–51](sambhava_1_87_41-51.md) · **1.88.1–19** · [1.89.1–14 »](sambhava_1_89_1-14.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 187
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_187_1-20.md
+  title: caitraratha_1_187_1-20.md
+---
+
 # Caitrarathaparva 1.187.1–20 (Tapatī and Saṃvaraṇa: The Question and the Sun's Choice)
 > **Chain:** [« 1.186.81–84](sambhava_1_186_81-84.md) · **1.187.1–20** · [1.187.21–40 »](caitraratha_1_187_21-40.md) · thread: Adi Parva
 

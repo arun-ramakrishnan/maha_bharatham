@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 260
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_260_1-20.md
+  title: khandavadaha_1_260_1-20.md
+---
+
 # Khāṇḍavadāha 1.260.1–20 (Mandapāla Explains His Petition and Leave Is Taken of Agni)
 
 > **Chain:** « prev · **1.260.1–20** · next » · thread: Khāṇḍavadāha

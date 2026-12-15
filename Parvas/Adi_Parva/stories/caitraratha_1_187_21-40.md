@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 187
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_187_21-40.md
+  title: caitraratha_1_187_21-40.md
+---
+
 # Caitrarathaparva 1.187.21–40 (Saṃvaraṇa Meets Tapatī on the Mountain)
 > **Chain:** [« 1.187.1–20](caitraratha_1_187_1-20.md) · **1.187.21–40** · [1.187.41–44 »](caitraratha_1_187_41-44.md) · thread: Adi Parva
 

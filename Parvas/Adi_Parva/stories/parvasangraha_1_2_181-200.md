@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 181
+verse_end: 200
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_181-200.md
+  title: parvasangraha_1_2_181-200.md
+---
+
 # Parvasaṅgrahaparva 1.2.181–200 — Kailāsa, Questions, and the Abducted Queen
 > **Chain:** [« 1.2.161–180](parvasangraha_1_2_161-180.md) · **1.2.181–200** · [1.2.201–220 »](parvasangraha_1_2_201-220.md) · thread: Parvasaṅgrahaparva
 
@@ -274,8 +291,7 @@ And their going and dwelling at Ārṣṭiṣeṇa's hermitage — and there Pā
 
 **What comes next:** [1.2.201–220](parvasangraha_1_2_201-220.md) — the forest's last wonders, Sāvitrī, and the turn to Virāṭa.
 
-## Recension note
-
+### Recension Note
 Kailāsa–Kubera–Arjuna-return (182–183) and Daitya-wars (184–185) are common inheritance; the weapon-display and Nārada's veto (186–187) stand in both. Nahuṣa (188–189) and Mārkaṇḍeya's Pṛthu–Matsya cluster (191–192) are stable; the Indradyumna/Āṅgirasa doublet (193–194 repeats Āṅgirasa) is KM's own — BORI tidies it, KM keeps both. Ghoṣayātrā (195–196) and Jayadratha (198–199) order is undisputed; Rāmāyaṇa (200) closes the movement in every telling.
 
 **Embedding-confirmed resonances:**

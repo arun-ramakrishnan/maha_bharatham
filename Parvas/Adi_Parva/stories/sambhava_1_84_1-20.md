@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 84
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_84_1-20.md
+  title: sambhava_1_84_1-20.md
+---
+
 # Saṃbhavaparva 1.84.1–20 (Why Heaven Is Abandoned; Entry into the Womb)
 > **Chain:** [« 1.83.21–23](sambhava_1_83_21-23.md) · **1.84.1–20** · [1.84.21–27 »](sambhava_1_84_21-27.md) · thread: Saṃbhavaparva
 

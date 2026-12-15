@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 7
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T13:24:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_7_1-20.md
+  title: pauloma_1_7_1-20.md
+---
+
 # Paulomaparva — 1.7.1–20 (Agni's Defense; the Rites Fail; the Gods Appeal to Brahmā)
 > **Chain:** [« 1.6.1–14](pauloma_1_6_1-14.md) · **1.7.1–20** · [1.7.21–31 »](pauloma_1_7_21-31.md) · thread: Paulomaparva
 
@@ -421,4 +438,6 @@ The pāda division and numbering of ch. 7 are stable; the witness-law (3–4), t
 
 ---
 
-**Pipeline note:** Full EN re-sliced from `Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md` spread lines 15781–16054 via `helpers/render_extract.py --parva 1 --adhyaya 7 --lo 1 --hi 20` (missing_en=0; missing_sk=[10]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from OCR pages 400/402/404/406; verse 10 recovered manually. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old five-layer schema with a one-line resonance paragraph. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from `Parvas/Adi_Parva/pdf_pipeline/Adhyayas_1_260.md` spread lines 15781–16054 via `helpers/render_extract.py --parva 1 --adhyaya 7 --lo 1 --hi 20` (missing_en=0; missing_sk=[10]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from OCR pages 400/402/404/406; verse 10 recovered manually. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old five-layer schema with a one-line resonance paragraph. No commits (operator owns stgit).

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 241
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_241_1-20.md
+  title: arjunavanavasa_1_241_1-20.md
+---
+
 # Arjunavanavāsaparva 1.241.1–20 (Kṛṣṇa's Pact with the Ascetic; Subhadrā Charged to Serve Him)
 > **Chain:** [« prev](#) · **1.241.1–20** · [next »](#) · thread: Arjunavanavāsaparva
 
@@ -21,7 +38,7 @@
 
 ## Storyline
 
-The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pledged his word and, having made his pact with the (“_ Saying ‘So be it,’ Hari”). By 1.241.7 the pressure has shifted to Vaiśampāyana on guest and guests (“Having duly welcomed and affectionately honored”), and at the midpoint Then Kṛṣṇa carries the action further (“for of old, O auspicious lady”). It closes at 1.241.20 with Arjuna — watching Bhadrā delighting in playful sports amidst her circle of companions, Arjuna rejoiced like Fire gazing (“Watching Bhadrā delighting in playful sports”), which leaves the disguised Arjuna in Subhadrā's apartments exactly there: service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
+The range opens at 1.241.1 with Kṛṣṇa — Saying ‘So be it,’ Hari pledged his word and, having made his pact with the (“Saying ‘So be it,’ Hari”). By 1.241.7 the pressure has shifted to Vaiśampāyana on guest and guests (“Having duly welcomed and affectionately honored”), and at the midpoint Then Kṛṣṇa carries the action further (“for of old, O auspicious lady”). It closes at 1.241.20 with Arjuna — watching Bhadrā delighting in playful sports amidst her circle of companions, Arjuna rejoiced like Fire gazing (“Watching Bhadrā delighting in playful sports”), which leaves the disguised Arjuna in Subhadrā's apartments exactly there: service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
 
 ## 1.241.1 [Arjunavanavāsaparva]
 
@@ -29,15 +46,15 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 **Translation:** _Vaiśampāyana said:_ Saying ‘So be it,’ Hari pledged his word and, having made his pact with the ascetic, Keśava was filled with great joy.
 
-**What happens:** The voice here is Vaiśampāyana's, fixed on pact joy: “_ Saying ‘So be it,’ Hari”.
+**What happens:** The voice here is Vaiśampāyana's, fixed on pact joy: “Saying ‘So be it,’ Hari”.
 
 **Word-by-word:** स (nom. sg. m. of तद् — he) · तथा (indecl. — so) · इति (indecl. — be it) · प्रतिज्ञाय (gerund of प्रति + √ज्ञा — having promised) · सहितः (nom. sg. m. of सहित — accompanied) · यतिना (instr. sg. m. of यति — by the ascetic) · हरिः (nom. sg. m. of हरि — Hari) · कृत्वा (gerund of √कृ — having made) · तु (indecl. — then) · संविदं (acc. sg. f. of संविद् — his pact) · तेन (instr. sg. m. of तद् — with him) · प्रहृष्टः (pp. nom. sg. m. of प्र + √हृष् — filled with joy) · केशवः (nom. sg. m. of केशव — Keśava) · अभवत् (imperf. 3 sg. of √भू — was)
 
-**Imagery, sound & craft:** The picture hangs on pact and joy, set down in “_ Saying ‘So be it,’ Hari”.
+**Imagery, sound & craft:** The picture hangs on pact and joy, set down in “Saying ‘So be it,’ Hari”.
 
-**The human moment:** The human pressure is joy — Kṛṣṇa feels it at pact joy: “_ Saying ‘So be it,’ Hari”.
+**The human moment:** The human pressure is joy — Kṛṣṇa feels it at pact joy: “Saying ‘So be it,’ Hari”.
 
-**Significance:** The bearing of 1.241.1 on the disguised Arjuna in Subhadrā's apartments lies in pact joy — “_ Saying ‘So be it,’ Hari” — for service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
+**Significance:** The bearing of 1.241.1 on the disguised Arjuna in Subhadrā's apartments lies in pact joy — “Saying ‘So be it,’ Hari” — for service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
 
 ## 1.241.2 [Arjunavanavāsaparva]
 
@@ -345,13 +362,13 @@ The range opens at 1.241.1 with Kṛṣṇa — _ Saying ‘So be it,’ Hari pl
 
 ## Story Analysis
 
-The block belongs to the disguised Arjuna in Subhadrā's apartments. It opens with Kṛṣṇa — “_ Saying ‘So be it,’ Hari” — and the early verses keep returning to pact and joy, so the terms of the episode are set before anyone has had to act on them. By 1.241.7 those terms are being tested by Vaiśampāyana (“Having duly welcomed and affectionately honored”), and the middle of the range turns on Then Kṛṣṇa: “for of old, O auspicious lady”.
+The block belongs to the disguised Arjuna in Subhadrā's apartments. It opens with Kṛṣṇa — “Saying ‘So be it,’ Hari” — and the early verses keep returning to pact and joy, so the terms of the episode are set before anyone has had to act on them. By 1.241.7 those terms are being tested by Vaiśampāyana (“Having duly welcomed and affectionately honored”), and the middle of the range turns on Then Kṛṣṇa: “for of old, O auspicious lady”.
 
 What carries the passage is the movement from speech to consequence. Arjuna brings the range toward its close — “Watching Bhadrā delighting in playful sports” — leaving Arjuna committed where Kṛṣṇa had only begun. Read whole, the disguised Arjuna in Subhadrā's apartments is advanced by accumulation here: names, objects and places recur until sports outweigh the opening situation, and service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
 
 ## The Arc, Scene by Scene
 
-1. **1.241.1–6 — Kṛṣṇa takes up pact and joy:** Kṛṣṇa made at “_ Saying ‘So be it,’ Hari”; by 1.241.6 the scene lands on Arjuna — “Amidst all who were rejoicing, Pārtha”.
+1. **1.241.1–6 — Kṛṣṇa takes up pact and joy:** Kṛṣṇa made at “Saying ‘So be it,’ Hari”; by 1.241.6 the scene lands on Arjuna — “Amidst all who were rejoicing, Pārtha”.
 2. **1.241.7–13 — Vaiśampāyana takes up guest and guests:** Vaiśampāyana honored at “Having duly welcomed and affectionately honored”; by 1.241.13 the scene lands on Kṛṣṇa — “‘I shall do just as you”.
 3. **1.241.14–20 — Arjuna takes up delicacies and foods:** Arjuna dwelt at “Thus in that guise Dhanañjaya dwelt”; by 1.241.20 the scene lands on Arjuna — “Watching Bhadrā delighting in playful sports”.
 
@@ -366,7 +383,7 @@ What carries the passage is the movement from speech to consequence. Arjuna brin
 
 ## Themes
 
-- **A pact kept in disguise** (1.241.1, 1.241.11) — first carried by Kṛṣṇa at 1.241.1: “_ Saying ‘So be it,’ Hari”; still at work at 1.241.11 — “for of old, O auspicious lady” — where Then Kṛṣṇa takes up service and ascetics again, so the theme grows out of the action.
+- **A pact kept in disguise** (1.241.1, 1.241.11) — first carried by Kṛṣṇa at 1.241.1: “Saying ‘So be it,’ Hari”; still at work at 1.241.11 — “for of old, O auspicious lady” — where Then Kṛṣṇa takes up service and ascetics again, so the theme grows out of the action.
 - **Praise rehearsed before the beloved** (1.241.8, 1.241.19) — first carried by Then Kṛṣṇa at 1.241.8: “Then Kṛṣṇa spoke thus to his”; still at work at 1.241.19 — “Though the appointed term of his” — where Arjuna takes up brothers and love again, so the theme grows out of the action.
 - **Service as the mask of wooing** (1.241.11, 1.241.20) — first carried by Then Kṛṣṇa at 1.241.11: “for of old, O auspicious lady”; still at work at 1.241.20 — “Watching Bhadrā delighting in playful sports” — where Arjuna takes up sports again, so the theme grows out of the action.
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: poushya
+adhyaya: 3
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/poushya_1_3_1-20.md
+  title: poushya_1_3_1-20.md
+---
+
 # Pauṣyaparva — 1.3.1–20 (Saramā's Curse; Janamejaya's Chaplain)
 > **Chain:** [« 1.2.381–396](parvasangraha_1_2_381-396.md) · **1.3.1–20** · [1.3.21–40 »](poushya_1_3_21-40.md) · thread: Pauṣyaparva
 
@@ -405,4 +422,6 @@ Deferred — the chapter-3 embedding pass was never run (server saturated during
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 3 --lo 1 --hi 20` (missing_en=0; missing_sk=[10,11,13,18,19,20]; `mismatch_vs_store=[1..20]` — the store's SK for ch. 3 was corrected from even-page OCR and re-applied 2026-12-07, so translations follow the md spread; store compare skipped — Vana embed chain holds the shlokas write lock). The prior file grouped verses 1–2, 3–4, 5–8 and 9–10 under collective headings and had two separate Story Analysis blocks; this render restores the locked full template: one heading and all six layers per verse, one combined Story Analysis. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 3 --lo 1 --hi 20` (missing_en=0; missing_sk=[10,11,13,18,19,20]; `mismatch_vs_store=[1..20]` — the store's SK for ch. 3 was corrected from even-page OCR and re-applied 2026-12-07, so translations follow the md spread; store compare skipped — Vana embed chain holds the shlokas write lock). The prior file grouped verses 1–2, 3–4, 5–8 and 9–10 under collective headings and had two separate Story Analysis blocks; this render restores the locked full template: one heading and all six layers per verse, one combined Story Analysis. No commits (operator owns stgit).

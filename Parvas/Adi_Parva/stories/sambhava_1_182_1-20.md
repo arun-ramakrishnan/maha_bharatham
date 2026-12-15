@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 182
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_182_1-20.md
+  title: sambhava_1_182_1-20.md
+---
+
 # Saṃbhavaparva 1.182.1–20 (The Lac-House Report: the Vow Believed Dead)
 > **Chain:** [« 1.181.41–60](sambhava_1_181_41-60.md) · **1.182.1–20** · [1.182.21–37 »](sambhava_1_182_21-37.md) · thread: Saṃbhavaparva
 

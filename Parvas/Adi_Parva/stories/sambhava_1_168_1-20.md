@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 168
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_168_1-20.md
+  title: sambhava_1_168_1-20.md
+---
+
 # Saṃbhavaparva 1.168.1–20 (Journey to Śālihotra's Lake; Vyāsa Arrives)
 > **Chain:** [« 1.167.41–44](sambhava_1_167_41-44.md) · **1.168.1–20** · [1.168.21–40 »](sambhava_1_168_21-40.md) · thread: Saṃbhavaparva
 

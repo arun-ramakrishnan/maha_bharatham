@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 151
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_151_1-20.md
+  title: sambhava_1_151_1-20.md
+---
+
 # Saṃbhavaparva 1.151.1–20 (Yudhiṣṭhira Installed; Droṇa Names His Fee)
 > **Chain:** [« 1.150.21–21](sambhava_1_150_21-21.md) · **1.151.1–20** · [1.151.21–40 »](sambhava_1_151_21-40.md) · thread: Saṃbhavaparva
 

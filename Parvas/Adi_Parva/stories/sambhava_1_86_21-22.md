@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 86
+verse_start: 21
+verse_end: 22
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_86_21-22.md
+  title: sambhava_1_86_21-22.md
+---
+
 # Saṃbhavaparva 1.86.21–22 (Dharma First; Vasumanas Speaks)
 > **Chain:** [« 1.86.1–20](sambhava_1_86_1-20.md) · **1.86.21–22** · [1.87.1–20 »](sambhava_1_87_1-20.md) · thread: Saṃbhavaparva
 

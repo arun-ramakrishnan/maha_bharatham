@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: astika
+adhyaya: 26
+verse_start: 1
+verse_end: 8
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-10T15:39:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/astika_1_26_1-8.md
+  title: astika_1_26_1-8.md
+---
+
 # 1.26.1–8 — Indra's Rain, and the Serpents' Arrival [Āstīkaparva]
 > **Chain:** [« 1.25.1–17](astika_1_25_1-17.md) · **1.26.1–8** · [1.27.1–16 »](astika_1_27_1-16.md) · thread: Āstīkaparva
 
@@ -167,9 +184,13 @@ This eight-verse block is a study in answered prayer: every element that torture
 
 **What comes next:** Drenched and delighted, the Nāgas reach Viśvakarman's island [1.27.1–16].
 
-**Recension note:** KM 1.26 is the short narrative bridge between Kadrū's hymn (KM/BORI 1.21 region) and the Rāmaṇīyaka bargain (BORI 1.23, marked at KM 1.27.2). The OCR excerpt preserves no BORI apparatus markers in this chapter; the rain-scene itself is told with the vulgate's characteristic compound-heavy weather language.
+### Recension Note
 
-**Pipeline note (6 word-level Sanskrit fixes across 5 rows, render-time 2026-12-11):** verse 1 कद्वा→कद्र्वा; 2 वर्षध्म→वर्षध्वं and विद्युदुळ्वलाः→विद्युदुज्ज्वलाः; 3 सुमहाद्धुतैः→सुमहाद्भुतैः; 4 सृजद्धिरतुलं→सृजद्भिरतुलं; 5 तैमेंघैः→तैर्मेघैः. Each is a non-word or print artifact whose intended reading is given by the italicised gloss in the English cell. Also recorded: the OCR markdown's Sanskrit for verse 1 was lost to page-misalignment; the store's cell is intact and is the blockquote's source. Kept: verse 6's locative वासवे ("when Vāsava rains") — grammatical, not a garble.
+KM 1.26 is the short narrative bridge between Kadrū's hymn (KM/BORI 1.21 region) and the Rāmaṇīyaka bargain (BORI 1.23, marked at KM 1.27.2). The OCR excerpt preserves no BORI apparatus markers in this chapter; the rain-scene itself is told with the vulgate's characteristic compound-heavy weather language.
+
+### Pipeline Note (6 word-level Sanskrit fixes across 5 rows, render-time 2026-12-11)
+
+verse 1 कद्वा→कद्र्वा; 2 वर्षध्म→वर्षध्वं and विद्युदुळ्वलाः→विद्युदुज्ज्वलाः; 3 सुमहाद्धुतैः→सुमहाद्भुतैः; 4 सृजद्धिरतुलं→सृजद्भिरतुलं; 5 तैमेंघैः→तैर्मेघैः. Each is a non-word or print artifact whose intended reading is given by the italicised gloss in the English cell. Also recorded: the OCR markdown's Sanskrit for verse 1 was lost to page-misalignment; the store's cell is intact and is the blockquote's source. Kept: verse 6's locative वासवे ("when Vāsava rains") — grammatical, not a garble.
 
 **Embedding-confirmed resonances:**
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 173
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_173_1-20.md
+  title: sambhava_1_173_1-20.md
+---
+
 # Saṃbhavaparva 1.173.1–20 (The Daughter's Plea)
 > **Chain:** [« 1.172.41–50](sambhava_1_172_41-50.md) · **1.173.1–20** · [1.173.21–26 »](sambhava_1_173_21-26.md) · thread: Saṃbhavaparva
 

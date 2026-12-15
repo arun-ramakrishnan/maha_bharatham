@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 212
+verse_start: 21
+verse_end: 28
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_212_21-28.md
+  title: svayamvara_1_212_21-28.md
+---
+
 # Svayaṃvaraparva 1.212.21–28 (A Vine Around the Tree: Nālāyanī’s Fidelity Ends and She Is Born as Kṛṣṇā)
 
 > **Chain:** [« prev](#) · **1.212.21–28** · [next »](#) · thread: Svayaṃvaraparva

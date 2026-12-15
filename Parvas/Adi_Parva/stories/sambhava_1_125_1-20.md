@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 125
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_125_1-20.md
+  title: sambhava_1_125_1-20.md
+---
+
 # Saṃbhavaparva 1.125.1–20 (Spotless Tapas; the Ascent Refused; No Doorway for the Childless)
 > **Chain:** [« 1.124.41–51](sambhava_1_124_41-51.md) · **1.125.1–20** · [1.125.21–24 »](sambhava_1_125_21-24.md) · thread: Saṃbhavaparva
 

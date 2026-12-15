@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 84
+verse_start: 21
+verse_end: 27
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_84_21-27.md
+  title: sambhava_1_84_21-27.md
+---
+
 # Saṃbhavaparva 1.84.21–27 (Aṣṭaka Asks of the Highest Worlds; Yayāti on Pride and the Ancient Refuge)
 > **Chain:** [« 1.84.1–20](sambhava_1_84_1-20.md) · **1.84.21–27** · [1.85.1–20 »](sambhava_1_85_1-20.md) · thread: Saṃbhavaparva
 

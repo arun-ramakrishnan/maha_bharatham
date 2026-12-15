@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 251
+verse_start: 21
+verse_end: 38
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_251_21-38.md
+  title: khandavadaha_1_251_21-38.md
+---
+
 # Khāṇḍavadāha 1.251.21–38 (Arjuna Strings the Gāṇḍīva and the Forest Fire Blazes)
 
 > **Chain:** « prev · **1.251.21–38** · next » · thread: Khāṇḍavadāha

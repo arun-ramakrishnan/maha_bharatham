@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 71
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_71_1-20.md
+  title: sambhava_1_71_1-20.md
+---
+
 # Saṃbhavaparva 1.71.1–20 (The Proposal Refused; the Twin Curses)
 > **Chain:** [« 1.70.81–81](sambhava_1_70_81-81.md) · **1.71.1–20** · [1.71.21–23 »](sambhava_1_71_21-23.md) · thread: Saṃbhavaparva
 

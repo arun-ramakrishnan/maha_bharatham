@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 221
+verse_end: 240
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_221-240.md
+  title: anukramanika_1_1_221-240.md
+---
+
 # Anukramaṇikāparva — 1.1.221–240 (Karṇa, Droṇa, the Night, and the Curse)
 > **Chain:** [« 1.1.201–220](anukramanika_1_1_201-220.md) · **1.1.221–240** · [1.1.241–260 »](anukramanika_1_1_241-260.md) · thread: Anukramaṇikāparva
 
@@ -415,10 +432,14 @@ The killing of Duryodhana (233–235) is the emotional pivot: the father's accou
 
 **What comes next:** the brief lament of Gāndhārī, the ten survivors, the king's faint, and Sañjaya's long consolation with the roll of ancient kings.
 
-**Recension note:** 228 is KM-only †; 226, 239–240 are partially attested; the rest are BORI CE-attested.
+### Recension Note
+
+228 is KM-only †; 226, 239–240 are partially attested; the rest are BORI CE-attested.
 
 **Embedding-confirmed resonances:** "gandhari lamenting" → 1.227.42 (0.835) and "sanjaya consoles" → 1.128.31 (0.762) cluster near this block's aftermath; retained as marginal echoes.
 
 ---
 
-**Pipeline note:** Verses 221–225, 226–228, 229–230, 231–235, 237–238, 239–240 were concatenated in the DB; corrected 2026-12-07 from OCR slices (pages 90–94). English from DB. BORI CE tags per apparatus (see header).
+### Pipeline Note
+
+Verses 221–225, 226–228, 229–230, 231–235, 237–238, 239–240 were concatenated in the DB; corrected 2026-12-07 from OCR slices (pages 90–94). English from DB. BORI CE tags per apparatus (see header).

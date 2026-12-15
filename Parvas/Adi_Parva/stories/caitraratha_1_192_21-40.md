@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 192
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_192_21-40.md
+  title: caitraratha_1_192_21-40.md
+---
+
 # Caitrarathaparva 1.192.21–40 (The Rākṣasa Possesses the King; The Fatal Meal)
 > **Chain:** [« 1.192.1–20](caitraratha_1_192_1-20.md) · **1.192.21–40** · [1.192.41–56 »](caitraratha_1_192_41-56.md) · thread: Adi Parva
 

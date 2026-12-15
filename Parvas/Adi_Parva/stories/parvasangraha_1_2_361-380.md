@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 361
+verse_end: 380
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_361-380.md
+  title: parvasangraha_1_2_361-380.md
+---
+
 # Parvasaṅgrahaparva 1.2.361–380 — The Great Departure, the Dog, and the Close of the Eighteen Books
 > **Chain:** [« 1.2.341–360](parvasangraha_1_2_341-360.md) · **1.2.361–380** · [1.2.381–396 »](parvasangraha_1_2_381-396.md) · thread: Parvasaṅgrahaparva
 
@@ -345,8 +362,7 @@ The argument is that the tale closes by being counted: the last parva is invento
 - The final sixteen verses close the Parvasaṅgraha with the total counts and the colophon that hands the narrative back to the Āstīka frame.
 - 1.3 (Pauṣyaparva) then resumes the story of Janamejaya's sacrifice and the serpent-lineage.
 
-## Recension note
-
+### Recension Note
 The Southern tradition keeps the Svargārohaṇa at five chapters and 209 verses and the Mahāprasthāna at three chapters and 320 verses; BORI CE's counts differ slightly. The Khila material (Harivaṃśa, Bhaviṣya) is counted here at 12,000 verses, a Southern-tradition figure.
 
 ## Structural resonances

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 177
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_177_1-20.md
+  title: sambhava_1_177_1-20.md
+---
+
 # Saṃbhavaparva 1.177.1–20 (The Feast of the Tribute and the Road to Baka)
 > **Chain:** [« 1.176.21–30](sambhava_1_176_21-30.md) · **1.177.1–20** · [1.177.21–40 »](sambhava_1_177_21-40.md) · thread: Saṃbhavaparva
 

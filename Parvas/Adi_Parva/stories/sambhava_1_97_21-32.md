@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 97
+verse_start: 21
+verse_end: 32
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_97_21-32.md
+  title: sambhava_1_97_21-32.md
+---
+
 # Saṃbhavaparva 1.97.21–32 (The Claim Stated; the King Denies)
 > **Chain:** [« 1.97.1–20](sambhava_1_97_1-20.md) · **1.97.21–32** · [1.98.1–20 »](sambhava_1_98_1-20.md) · thread: Saṃbhavaparva
 

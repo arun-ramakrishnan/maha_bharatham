@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 198
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_198_1-20.md
+  title: caitraratha_1_198_1-20.md
+---
+
 # Caitrarathaparva 1.198.1–20 (Verses 1–20)
 > **Chain:** [« 1.197.21–24](caitraratha_1_197_21-24.md) · **1.198.1–20** · [1.198.21–28 »](caitraratha_1_198_21-28.md) · thread: Adi Parva
 
@@ -16,7 +33,7 @@ Group of verses 1–4 of adhyāya 198.
 
 > ॥ श्रीमन्महाभारते आदिपर्व – वैवाहिकपर्व ॥ ॥ १९८तमः अध्यायः — ब्राह्मण्याः कल्माषपादशापो वसिष्ठनियोगश्च ॥
 
-## गन्धर्व उवाच।
+> गन्धर्व उवाच।
 
 1 पुनश्चैव महातेजा विश्वामित्रजिघांसया। । अग्निं संभृतवान्धोरं शाक्तेयः सुमहातपाः
 
@@ -26,7 +43,7 @@ Group of verses 1–4 of adhyāya 198.
 
 **Word-by-word:** श्रीमन्महाभारते (loc. sg. n. — in the blessed Mahābhārata) · आदिपर्व (loc. sg. n. — in the Ādiparva) · वैवाहिकपर्व (loc. sg. n. — in the Vaivāhikaparva) · १९८तमः (nom. sg. m. — the 198th) · अध्यायः (nom. sg. m. — chapter) · ब्राह्मण्याः (gen. sg. f. — of the brahmin woman) · कल्माषपादशापः (nom. sg. m. — the curse of Kalmāṣapāda: कल्माषपाद + शाप) · वसिष्ठनियोगः (nom. sg. m. — the appointment of Vasiṣṭha: वसिष्ठ + नियोग) · च (indecl. — and)
 
-## गन्धर्व उवाच।
+> गन्धर्व उवाच।
 
 1 पुनश्चैव महातेजा विश्वामित्रजिघांसया। । अग्निं संभृतवान्धोरं शाक्तेयः सुमहातपाः
 
@@ -42,7 +59,7 @@ Group of verses 1–4 of adhyāya 198.
 
 [Kumbhakonam Vulgate only]
 
-## अर्जुन उवाच।
+> अर्जुन उवाच।
 
 राज्ञा कल्माषपादेन गुरौ ब्रह्मविदां वरे। कारणं किं पुरस्कृत्य भार्या वै सन्नियोजिता
 
@@ -54,7 +71,7 @@ Group of verses 1–4 of adhyāya 198.
 
 [Kumbhakonam Vulgate only]
 
-## अर्जुन उवाच।
+> अर्जुन उवाच।
 
 राज्ञा कल्माषपादेन गुरौ ब्रह्मविदां वरे। कारणं किं पुरस्कृत्य भार्या वै सन्नियोजिता
 

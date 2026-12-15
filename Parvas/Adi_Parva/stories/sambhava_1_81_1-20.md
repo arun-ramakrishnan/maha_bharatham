@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 81
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_81_1-20.md
+  title: sambhava_1_81_1-20.md
+---
+
 # Saṃbhavaparva 1.81.1–20 (Śakra Questions Yayāti in Heaven; on Forbearing Speech)
 > **Chain:** [« 1.80.1–19](sambhava_1_80_1-19.md) · **1.81.1–20** · [1.81.21–22 »](sambhava_1_81_21-22.md) · thread: Saṃbhavaparva
 

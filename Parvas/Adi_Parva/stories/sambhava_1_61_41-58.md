@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 61
+verse_start: 41
+verse_end: 58
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_61_41-58.md
+  title: sambhava_1_61_41-58.md
+---
+
 # Sambhavaparva — 1.61.41–58 (The Epitome's End: From Six Suns to Svarga)
 > **Chain:** [« 1.61.21–40](sambhava_1_61_21-40.md) · **1.61.41–58** · [1.62.1–20 »](sambhava_1_62_1-20.md) · thread: Saṃbhavaparva
 

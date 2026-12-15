@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_41-60.md
+  title: anukramanika_1_1_41-60.md
+---
+
 # Anukramaṇikāparva — 1.1.41–60 (Vyāsa's Vision; the Cosmic Egg; the Wheel of Time; the Solar Lineages)
 > **Chain:** [« 1.1.21–40](anukramanika_1_1_21-40.md) · **1.1.41–60** · [1.1.61–80 »](anukramanika_1_1_61-80.md) · thread: Anukramaṇikāparva
 
@@ -425,4 +442,6 @@ Then the vision turns genealogical. The Sun's sons, Vivasvat's line, Manu the yo
 
 ---
 
-**Pipeline note:** Verses 41–44, 46–50, 51–52, 54–55, 56–58, 59–60 were concatenated in the DB (OCR marker-loss on pages 20–26); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 9–11. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.
+### Pipeline Note
+
+Verses 41–44, 46–50, 51–52, 54–55, 56–58, 59–60 were concatenated in the DB (OCR marker-loss on pages 20–26); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 9–11. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.

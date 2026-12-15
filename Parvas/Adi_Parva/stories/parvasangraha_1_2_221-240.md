@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 221
+verse_end: 240
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_221-240.md
+  title: parvasangraha_1_2_221-240.md
+---
+
 # Parvasaṅgrahaparva 1.2.221–240 — Armies Chosen, Peace Refused
 > **Chain:** [« 1.2.201–220](parvasangraha_1_2_201-220.md) · **1.2.221–240** · [1.2.241–260 »](parvasangraha_1_2_241-260.md) · thread: Parvasaṅgrahaparva
 
@@ -274,8 +291,7 @@ Where dull, ill-minded Duryodhana chose the army, while Dhanañjaya chose unfigh
 
 **What comes next:** [1.2.241–260](parvasangraha_1_2_241-260.md) — commanders crowned, rules written, and the field consecrated.
 
-## Recension note
-
+### Recension Note
 Choice-passages (221–223: army, Śalya) and embassy-opening (224–226) are common inheritance; Prajāgara-night (227–230) order is stable in both recensions. Peace-mission and refusal (231–232) stand everywhere; inset-tales (233–234) cluster identically. Theophany and chariot-counsel (235–236) are undisputed; muster-close (237–240: report, gear, march, Ulūka) is common to all tellings.
 
 **Embedding-confirmed resonances:**

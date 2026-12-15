@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 208
+verse_start: 21
+verse_end: 30
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_208_21-30.md
+  title: svayamvara_1_208_21-30.md
+---
+
 # Svayaṃvaraparva 1.208.21–30 (’”That indeed would be my good fortune fulfilled)
 > **Chain:** [« prev](#) · **1.208.21–30** · [next »](#) · thread: Svayaṃvaraparva
 

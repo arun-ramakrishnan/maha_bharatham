@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 83
+verse_start: 21
+verse_end: 23
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_83_21-23.md
+  title: sambhava_1_83_21-23.md
+---
+
 # Saṃbhavaparva 1.83.21–23 (The Fall from Nandana; the Smoke-Guide to Aṣṭaka's Sacrifice)
 > **Chain:** [« 1.83.1–20](sambhava_1_83_1-20.md) · **1.83.21–23** · [1.84.1–20 »](sambhava_1_84_1-20.md) · thread: Saṃbhavaparva
 

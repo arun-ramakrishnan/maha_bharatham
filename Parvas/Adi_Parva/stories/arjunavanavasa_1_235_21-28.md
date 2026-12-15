@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 235
+verse_start: 21
+verse_end: 28
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_235_21-28.md
+  title: arjunavanavasa_1_235_21-28.md
+---
+
 # Arjunavanavāsaparva 1.235.21–28 (Prabhañjana's Line; the Marriage with Citrāṅgadā)
 > **Chain:** [« prev](#) · **1.235.21–28** · [next »](#) · thread: Arjunavanavāsaparva
 

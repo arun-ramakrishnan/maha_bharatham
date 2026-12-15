@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 9
+verse_start: 21
+verse_end: 29
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T15:38:04Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_9_21-29.md
+  title: pauloma_1_9_21-29.md
+---
+
 # Paulomaparva — 1.9.21–29 (The Grant, the Rising, the Wedding, and the Vow)
 > **Chain:** [« 1.9.1–20](pauloma_1_9_1-20.md) · **1.9.21–29** · [1.10.1–8 »](pauloma_1_10_1-8.md) · thread: Paulomaparva
 
@@ -224,4 +241,6 @@ KM 1.9.21–24 correspond to BORI CE 1.9.11–14; the vow-and-confrontation unit
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 9 --lo 21 --hi 29` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 434–435. Duplicated chain header removed; next-file link corrected to `pauloma_1_10_1-8.md`. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 9 --lo 21 --hi 29` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 434–435. Duplicated chain header removed; next-file link corrected to `pauloma_1_10_1-8.md`. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).

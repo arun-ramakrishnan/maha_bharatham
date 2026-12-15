@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 83
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_83_1-20.md
+  title: sambhava_1_83_1-20.md
+---
+
 # Saṃbhavaparva 1.83.1–20 (Yayāti Fallen; Destiny the Stronger; the Worlds Lost)
 > **Chain:** [« 1.82.1–13](sambhava_1_82_1-13.md) · **1.83.1–20** · [1.83.21–23 »](sambhava_1_83_21-23.md) · thread: Saṃbhavaparva
 

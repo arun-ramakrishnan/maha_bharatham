@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 202
+verse_start: 41
+verse_end: 41
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_202_41-41.md
+  title: svayamvara_1_202_41-41.md
+---
+
 # Svayaṃvaraparva 1.202.41–41 (Unseen: only the Yadu heroes and the Pāṇḍava circle know who stands among the kings)
 > **Chain:** [« prev](#) · **1.202.41–41** · [next »](#) · thread: Svayaṃvaraparva
 

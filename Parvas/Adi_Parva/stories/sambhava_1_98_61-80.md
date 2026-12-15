@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 98
+verse_start: 61
+verse_end: 80
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_98_61-80.md
+  title: sambhava_1_98_61-80.md
+---
+
 # Saṃbhavaparva 1.98.61–80 (One Made Twofold; Her Birth Retold; Refuge Plea)
 > **Chain:** [« 1.98.41–60](sambhava_1_98_41-60.md) · **1.98.61–80** · [1.98.81–97 »](sambhava_1_98_81-97.md) · thread: Saṃbhavaparva
 

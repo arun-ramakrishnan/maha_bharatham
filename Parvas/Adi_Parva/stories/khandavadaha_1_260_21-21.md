@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 260
+verse_start: 21
+verse_end: 21
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_260_21-21.md
+  title: khandavadaha_1_260_21-21.md
+---
+
 # Khāṇḍavadāha 1.260.21–21 (Arjuna, Kṛṣṇa, and Maya Sit Down Together in the Hall)
 
 > **Chain:** « prev · **1.260.21–21** · next » · thread: Khāṇḍavadāha

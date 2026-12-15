@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 157
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_157_1-20.md
+  title: sambhava_1_157_1-20.md
+---
+
 # Saṃbhavaparva 1.157.1–20 (The Departure; the Citizens Speak; the Enigma Opens)
 > **Chain:** [« 1.156.21–22](sambhava_1_156_21-22.md) · **1.157.1–20** · [1.157.21–33 »](sambhava_1_157_21-33.md) · thread: Saṃbhavaparva
 

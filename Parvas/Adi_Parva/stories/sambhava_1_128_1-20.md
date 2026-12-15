@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 128
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_128_1-20.md
+  title: sambhava_1_128_1-20.md
+---
+
 # Saṃbhavaparva 1.128.1–20 (Dharma's Essence Declared; Uddālaka's Fierce Tapas)
 > **Chain:** [« 1.127.21–37](sambhava_1_127_21-37.md) · **1.128.1–20** · [1.128.21–40 »](sambhava_1_128_21-40.md) · thread: Saṃbhavaparva
 

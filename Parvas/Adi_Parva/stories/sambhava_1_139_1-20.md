@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 139
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_139_1-20.md
+  title: sambhava_1_139_1-20.md
+---
+
 # Saṃbhavaparva 1.139.1–20 (Bhīma Cast into the Serpent-Pool; the Search; Kuntī to Vidura)
 > **Chain:** [« 1.138.41–42](sambhava_1_138_41-42.md) · **1.139.1–20** · [1.139.21–40 »](sambhava_1_139_21-40.md) · thread: Saṃbhavaparva
 

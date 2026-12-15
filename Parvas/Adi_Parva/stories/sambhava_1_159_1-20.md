@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 159
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_159_1-20.md
+  title: sambhava_1_159_1-20.md
+---
+
 # Saṃbhavaparva 1.159.1–20 (The Miner; the Date of the Fire; the Tunnel Dug)
 > **Chain:** [« 1.158.41–49](sambhava_1_158_41-49.md) · **1.159.1–20** · [1.160.1–20 »](sambhava_1_160_1-20.md) · thread: Saṃbhavaparva
 

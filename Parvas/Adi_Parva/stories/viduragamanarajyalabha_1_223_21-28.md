@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 223
+verse_start: 21
+verse_end: 28
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_223_21-28.md
+  title: viduragamanarajyalabha_1_223_21-28.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.223.21–28 (Fate, ministers, and Droṇa’s warning)
 > **Chain:** [« prev](#) · **1.223.21–28** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

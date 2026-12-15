@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 188
+verse_start: 21
+verse_end: 26
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_188_21-26.md
+  title: caitraratha_1_188_21-26.md
+---
+
 # Caitrarathaparva 1.188.21–26 (Tapatī's Reciprocal Love and Self-Surrender)
 > **Chain:** [« 1.188.1–20](caitraratha_1_188_1-20.md) · **1.188.21–26** · [1.189.1–20 »](caitraratha_1_189_1-20.md) · thread: Adi Parva
 

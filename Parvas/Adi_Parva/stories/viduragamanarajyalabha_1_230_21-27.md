@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 230
+verse_start: 21
+verse_end: 27
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_230_21-27.md
+  title: viduragamanarajyalabha_1_230_21-27.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.230.21–27 (Lions, Tigers, and Vanished Forms)
 > **Chain:** [« prev](#) · **1.230.21–27** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

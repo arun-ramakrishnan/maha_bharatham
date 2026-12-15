@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 244
+verse_start: 41
+verse_end: 59
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_244_41-59.md
+  title: arjunavanavasa_1_244_41-59.md
+---
+
 # Arjunavanavāsaparva 1.244.41–59 (Balarāma's Thunder: the Theft Denounced Before the Assembly)
 > **Chain:** [« prev](#) · **1.244.41–59** · [next »](#) · thread: Arjunavanavāsaparva
 

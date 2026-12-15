@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 218
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_218_21-40.md
+  title: viduragamanarajyalabha_1_218_21-40.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.218.21–40 (The armies meet; Arjuna answers losses)
 > **Chain:** [« prev](#) · **1.218.21–40** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

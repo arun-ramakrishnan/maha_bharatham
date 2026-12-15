@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 77
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_77_1-20.md
+  title: sambhava_1_77_1-20.md
+---
+
 # Saṃbhavaparva 1.77.1–20 (Devayānī's Anger; Yadu and Turvasu; the Wine)
 > **Chain:** [« 1.76.41–44](sambhava_1_76_41-44.md) · **1.77.1–20** · [1.77.21–40 »](sambhava_1_77_21-40.md) · thread: Saṃbhavaparva
 

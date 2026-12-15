@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 82
+verse_start: 1
+verse_end: 13
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_82_1-13.md
+  title: sambhava_1_82_1-13.md
+---
+
 # Saṃbhavaparva 1.82.1–13 (Yayāti Falls from Heaven; Aṣṭaka Welcomes Him)
 > **Chain:** [« 1.81.21–22](sambhava_1_81_21-22.md) · **1.82.1–13** · [1.83.1–20 »](sambhava_1_83_1-20.md) · thread: Saṃbhavaparva
 

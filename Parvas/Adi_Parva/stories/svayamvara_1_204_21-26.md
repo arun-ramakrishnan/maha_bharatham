@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 204
+verse_start: 21
+verse_end: 26
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_204_21-26.md
+  title: svayamvara_1_204_21-26.md
+---
+
 # Svayaṃvaraparva 1.204.21–26 (Dāmodara Names the Disguised Pāṇḍavas for Halāyudha)
 > **Chain:** [« prev](#) · **1.204.21–26** · [next »](#) · thread: Svayaṃvaraparva
 

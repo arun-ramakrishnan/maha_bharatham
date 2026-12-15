@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 69
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_69_41-60.md
+  title: sambhava_1_69_41-60.md
+---
+
 # Saṃbhavaparva 1.69.41–60 (Yayāti's Plea; Pūru Takes the Old Age; the Gāthā on Desire)
 > **Chain:** [« 1.69.21–40](sambhava_1_69_21-40.md) · **1.69.41–60** · [1.69.61–61 »](sambhava_1_69_61-61.md) · thread: Saṃbhavaparva
 

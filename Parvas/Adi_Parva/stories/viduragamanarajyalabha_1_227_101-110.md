@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 227
+verse_start: 101
+verse_end: 110
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_101-110.md
+  title: viduragamanarajyalabha_1_227_101-110.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.227.101–110 (Kṛṣṇa's Charge: Rule, and Ever Bear the Yoke of Dharma)
 > **Chain:** [« prev](#) · **1.227.101–110** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

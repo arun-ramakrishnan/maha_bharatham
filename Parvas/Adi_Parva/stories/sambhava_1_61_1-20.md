@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 61
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_61_1-20.md
+  title: sambhava_1_61_1-20.md
+---
+
 # Saṃbhavaparva 1.61.1–20 (The Recital Opens: Envy, Poison, Serpents, and the House of Lac)
 > **Chain:** [« 1.60.21–24](astika_1_60_21-24.md) · **1.61.1–20** · [1.61.21–40 »](sambhava_1_61_21-40.md) · thread: Saṃbhavaparva
 
@@ -16,7 +33,7 @@ The epic proper begins with Vaiśaṃpāyana's voice: "Hear, O king, how the fiv
 
 ॥ श्रीमन्महाभारते आदिपर्व – आदिवंशावतरणपर्व ॥ ॥ ६१तमः अध्यायः – वैशम्पायनप्रोक्तो महाभारतसङ्गेपः ॥
 
-## वैशंपायन उवाच।
+> वैशंपायन उवाच।
 
 > शृणु राजन्यथा वीरा भ्रातरः पञ्च पाण्डवाः। विरोधमन्वगच्छन्त धार्तराष्टर्दुरात्मभिः
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 96
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_96_21-40.md
+  title: sambhava_1_96_21-40.md
+---
+
 # Saṃbhavaparva 1.96.21–40 (The Argument for Departure; the Escort Ordered)
 > **Chain:** [« 1.96.1–20](sambhava_1_96_1-20.md) · **1.96.21–40** · [1.96.41–60 »](sambhava_1_96_41-60.md) · thread: Saṃbhavaparva
 

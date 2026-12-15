@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 61
+verse_end: 80
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_61-80.md
+  title: parvasangraha_1_2_61-80.md
+---
+
 # Parvasaṅgrahaparva 1.2.61–80 — Embassies, Commanders, and the Peace of Instruction
 > **Chain:** [« 1.2.41–60](parvasangraha_1_2_41-60.md) · **1.2.61–80** · [1.2.81–100 »](parvasangraha_1_2_81-100.md) · thread: Parvasaṅgrahaparva
 
@@ -280,8 +297,7 @@ The catalogue stays with Udyoga's diplomacy: Dhṛtarāṣṭra's sleepless anxi
 
 **What comes next:** [1.2.81–100](parvasangraha_1_2_81-100.md) — the catalogue's turn to phalaśruti (the fruit of hearing) and the Āśramavāsa/Mausala beginnings of the end.
 
-## Recension note
-
+### Recension Note
 War-book titles and numerals stand identically in KM and BORI CE. BORI CE's Udyoga–Bhīṣma–Droṇa–Karṇa–Śalya–Sauptika–Strī–Śānti–Anuśāsana sequence matches KM's order throughout; divergences are compressional (six-quarter musters folded) rather than doctrinal. 70's divine-eye grant and Gītā-naming appear in both; 78's *I*-marked colophon in the KM digitization is a copyist's flourish, not a verse-variant.
 
 **Embedding-confirmed resonances:**

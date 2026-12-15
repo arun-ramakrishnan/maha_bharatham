@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 261
+verse_end: 280
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_261-280.md
+  title: parvasangraha_1_2_261-280.md
+---
+
 # Parvasaṅgrahaparva 1.2.261–280 — The End of Droṇa and the Book of Karṇa
 > **Chain:** [« 1.2.241–260](parvasangraha_1_2_241-260.md) · **1.2.261–280** · [1.2.281–300 »](parvasangraha_1_2_281-300.md) · thread: Parvasaṅgrahaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 253
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_253_21-40.md
+  title: khandavadaha_1_253_21-40.md
+---
+
 # Khāṇḍavadāha 1.253.21–40 (Garuḍa Swoops on the Two Kṛṣṇas and Śakra Rages)
 
 > **Chain:** « prev · **1.253.21–40** · next » · thread: Khāṇḍavadāha

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 247
+verse_start: 81
+verse_end: 85
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_247_81-85.md
+  title: arjunavanavasa_1_247_81-85.md
+---
+
 # Arjunavanavāsaparva 1.247.81–85 (Śrutasena Is Born and the Sons of Draupadī Are Raised as Archers)
 
 > **Chain:** [« prev](arjunavanavasa_1_247_61-80.md) · **1.247.81–85** · [next »](arjunavanavasa_1_248_1-20.md) · thread: Arjunavanavāsaparva

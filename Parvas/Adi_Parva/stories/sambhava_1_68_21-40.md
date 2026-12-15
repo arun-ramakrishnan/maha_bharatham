@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 68
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_68_21-40.md
+  title: sambhava_1_68_21-40.md
+---
+
 # Saṃbhavaparva 1.68.21–40 (The Descent Roll: Kings of the Earth)
 > **Chain:** [« 1.68.1–20](sambhava_1_68_1-20.md) · **1.68.21–40** · [1.68.41–60 »](sambhava_1_68_41-60.md) · thread: Saṃbhavaparva
 

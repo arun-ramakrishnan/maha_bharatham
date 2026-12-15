@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 249
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_249_41-60.md
+  title: khandavadaha_1_249_41-60.md
+---
+
 # Khāṇḍavadāha 1.249.41–60 (Śvetakī's Penance; Rudra Appoints Mandapāla to Officiate)
 
 > **Chain:** « prev · **1.249.41–60** · next » · thread: Khāṇḍavadāha

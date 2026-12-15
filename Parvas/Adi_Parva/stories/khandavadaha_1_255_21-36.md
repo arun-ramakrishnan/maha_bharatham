@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 255
+verse_start: 21
+verse_end: 36
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_255_21-36.md
+  title: khandavadaha_1_255_21-36.md
+---
+
 # Khāṇḍavadāha 1.255.21–36 (Mandapāla Finds Jaritā and Agni Promises to Spare Her Children)
 
 > **Chain:** « prev · **1.255.21–36** · next » · thread: Khāṇḍavadāha

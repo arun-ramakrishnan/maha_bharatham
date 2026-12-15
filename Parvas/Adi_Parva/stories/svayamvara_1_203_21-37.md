@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 203
+verse_start: 21
+verse_end: 37
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_203_21-37.md
+  title: svayamvara_1_203_21-37.md
+---
+
 # Svayaṃvaraparva 1.203.21–37 (Whether Brāhmaṇa or Kṣatriya, Vaiśya or Śūdra)
 > **Chain:** [« prev](#) · **1.203.21–37** · [next »](#) · thread: Svayaṃvaraparva
 

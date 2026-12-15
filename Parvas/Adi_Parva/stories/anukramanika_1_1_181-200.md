@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 181
+verse_end: 200
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_181-200.md
+  title: anukramanika_1_1_181-200.md
+---
+
 # Anukramaṇikāparva — 1.1.181–200 (The Refrain: Exile, Sacrifice, and the Coming War)
 > **Chain:** [« 1.1.161–180](anukramanika_1_1_161-180.md) · **1.1.181–200** · [1.1.201–220 »](anukramanika_1_1_201-220.md) · thread: Anukramaṇikāparva
 
@@ -402,10 +419,14 @@ The climax of the block is the descent into the war proper: Bhīṣma's ragged g
 
 **What comes next:** the war's full catalogue — Karṇa's battles, the night raid, Brahmaśiras, the curse, Gāndhārī's lament, the ten survivors, and Sañjaya's consolation with the roll of ancient kings.
 
-**Recension note:** 184, 186–188, 192–193, 199 are KM-only †; 188 is unique to KM (Bṛhadaśva episode); 200's pāda a comes from BORI CE 1.1.119. Partial attestations: 189, 196. BORI CE renumbers 197/198 in the reverse order (1.1.118/117).
+### Recension Note
+
+184, 186–188, 192–193, 199 are KM-only †; 188 is unique to KM (Bṛhadaśva episode); 200's pāda a comes from BORI CE 1.1.119. Partial attestations: 189, 196. BORI CE renumbers 197/198 in the reverse order (1.1.118/117).
 
 **Embedding-confirmed resonances:** queries for these motifs returned only weak-to-moderate hits (<0.84), none meeting the strong-resonance bar; the closest were "gandhari lamenting" → 1.227.42 (0.835) and "bhishma bed of arrows" → 1.79.23 (0.812), which are kept as marginal echoes but not promoted to the reading.
 
 ---
 
-**Pipeline note:** Verses 181–183, 184–185, 188–190, 191–195, 196–198, 199–200 were concatenated in the DB (OCR marker-loss on pages 76–80); corrected 2026-12-07 by splitting raw OCR lines into per-verse Sanskrit. English from DB (BORI-CE-style). BORI CE tags per apparatus (see header).
+### Pipeline Note
+
+Verses 181–183, 184–185, 188–190, 191–195, 196–198, 199–200 were concatenated in the DB (OCR marker-loss on pages 76–80); corrected 2026-12-07 by splitting raw OCR lines into per-verse Sanskrit. English from DB (BORI-CE-style). BORI CE tags per apparatus (see header).

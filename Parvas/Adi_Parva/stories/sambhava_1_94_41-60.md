@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 94
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_94_41-60.md
+  title: sambhava_1_94_41-60.md
+---
+
 # Saṃbhavaparva 1.94.41–60 (The Promise; the Confession)
 > **Chain:** [« 1.94.21–40](sambhava_1_94_21-40.md) · **1.94.41–60** · [1.94.61–73 »](sambhava_1_94_61-73.md) · thread: Saṃbhavaparva
 

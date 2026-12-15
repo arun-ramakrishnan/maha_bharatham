@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 281
+verse_end: 300
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_281-300.md
+  title: parvasangraha_1_2_281-300.md
+---
+
 # Parvasaṅgrahaparva 1.2.281–300 — The Book of Śalya and the Night of the Sauptika
 > **Chain:** [« 1.2.261–280](parvasangraha_1_2_261-280.md) · **1.2.281–300** · [1.2.301–320 »](parvasangraha_1_2_301-320.md) · thread: Parvasaṅgrahaparva
 

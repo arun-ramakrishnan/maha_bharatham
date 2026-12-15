@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 108
+verse_start: 1
+verse_end: 18
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_108_1-18.md
+  title: sambhava_1_108_1-18.md
+---
+
 # Saṃbhavaparva 1.108.1–18 (Śantanu Marries Satyavatī; Citrāṅgada Slain; Vicitravīrya Consecrated)
 > **Chain:** [« 1.107.121–124](sambhava_1_107_121-124.md) · **1.108.1–18** · [1.109.1–20 »](sambhava_1_109_1-20.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 108, verses 1–18.
@@ -71,7 +88,7 @@ The chapter synopsis announces the marriage of Śantanu and Satyavatī, the birt
 
 **Word-by-word:** ततः (indecl. — then) · शान्तनवः (nom. sg. m. — son of Śantanu) · धीमान् (nom. sg. m. — wise) · सत्यवत्याम् (loc. sg. f. — in Satyavatī) · अजायत (imperf. 3 sg. pass. of √jan — was born) · वीरः (nom. sg. m. — heroic) · चित्राङ्गदः (nom. sg. m. — Citrāṅgada) · नाम (indecl. — by name) · वीर्यवान् (nom. sg. m. — mighty) · पुरुषेश्वरः (nom. sg. m. — lord of men: पुरुष man + ईश्वर lord)
 
-**Imagery, sound & craft:** The son arrives pre-lauded — * vīra*, *vīryavān*, *puruṣeśvara* stacked like titles on a newborn.
+**Imagery, sound & craft:** The son arrives pre-lauded — *vīra*, *vīryavān*, *puruṣeśvara* stacked like titles on a newborn.
 
 **The human moment:** A first son is named and praised in one line — the dynasty already writing his legend before he can walk.
 

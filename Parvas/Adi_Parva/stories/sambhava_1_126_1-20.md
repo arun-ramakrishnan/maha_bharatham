@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 126
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_126_1-20.md
+  title: sambhava_1_126_1-20.md
+---
+
 # Saṃbhavaparva 1.126.1–20 (Vidura's Bride; Janamejaya's Questions; the Four Debts)
 > **Chain:** [« 1.125.21–24](sambhava_1_125_21-24.md) · **1.126.1–20** · [1.126.21–40 »](sambhava_1_126_21-40.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 126, verses 1–20.

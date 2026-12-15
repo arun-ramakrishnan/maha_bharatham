@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 79
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_79_1-20.md
+  title: sambhava_1_79_1-20.md
+---
+
 # Saṃbhavaparva 1.79.1–20 (A Thousand Years Borrowed; Desire Unquenched; Youth Returned)
 > **Chain:** [« 1.78.21–37](sambhava_1_78_21-37.md) · **1.79.1–20** · [1.79.21–40 »](sambhava_1_79_21-40.md) · thread: Saṃbhavaparva
 

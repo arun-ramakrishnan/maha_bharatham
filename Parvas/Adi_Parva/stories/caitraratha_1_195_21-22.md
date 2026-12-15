@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 195
+verse_start: 21
+verse_end: 22
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_195_21-22.md
+  title: caitraratha_1_195_21-22.md
+---
+
 # Caitrarathaparva 1.195.21–22 (Verses 21–22)
 > **Chain:** [« 1.195.1–20](caitraratha_1_195_1-20.md) · **1.195.21–22** · [1.196.1–20 »](caitraratha_1_196_1-20.md) · thread: Adi Parva
 

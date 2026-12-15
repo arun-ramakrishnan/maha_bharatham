@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 81
+verse_end: 100
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_81-100.md
+  title: parvasangraha_1_2_81-100.md
+---
+
 # Parvasaṅgrahaparva 1.2.81–100 — Hermitage, Iron Clubs, and the Origins Retold
 > **Chain:** [« 1.2.61–80](parvasangraha_1_2_61-80.md) · **1.2.81–100** · [1.2.101–120 »](parvasangraha_1_2_101-120.md) · thread: Parvasaṅgrahaparva
 
@@ -277,8 +294,7 @@ The catalogue closes the war-books and opens the supplement: the hermitage-dwell
 
 **What comes next:** [1.2.101–120](parvasangraha_1_2_101-120.md) — the catalogue's third movement: Yayāti's line, Śakuntalā at length, and the Pūru genealogy toward the Pāṇḍavas' birth.
 
-## Recension note
-
+### Recension Note
 The coda-block (81–85) stands in both recensions (BORI CE 1.2.67–71); KM's seconds halves at 83 (Kaṃsa) and 86 (second-pass opening) are Southern fullness. The recap-block (86–100) is KM's own composition: BORI keeps scattered parallels (88 → 1.2.37; 89-l2 → 1.2.38; 90 → 1.2.72–73; 92 → 1.2.74–75; 93 → 1.2.75–76; 94 → 1.2.76–77; 97 → 1.2.78 verbatim; 98 → 1.2.79; 99 → 1.2.80; 100 → 1.2.81) but no continuous recap — BORI omits 87, 91, 96 outright and relocates the rest. Spurious alignments flagged inline (86, 89-Maya).
 
 **Embedding-confirmed resonances:**

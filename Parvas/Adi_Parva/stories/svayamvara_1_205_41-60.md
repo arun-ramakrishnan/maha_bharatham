@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 205
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_205_41-60.md
+  title: svayamvara_1_205_41-60.md
+---
+
 # Svayaṃvaraparva 1.205.41–60 (Dharmarāja Yudhiṣṭhira [struck] Duryodhana, slayer of foes)
 > **Chain:** [« prev](#) · **1.205.41–60** · [next »](#) · thread: Svayaṃvaraparva
 

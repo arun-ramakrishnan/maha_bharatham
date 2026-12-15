@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 90
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_90_1-20.md
+  title: sambhava_1_90_1-20.md
+---
+
 # Saṃbhavaparva 1.90.1–20 (Janamejaya Asks Again; the Hunt Sets Out)
 > **Chain:** [« 1.89.1–14](sambhava_1_89_1-14.md) · **1.90.1–20** · [1.90.21–32 »](sambhava_1_90_21-32.md) · thread: Saṃbhavaparva
 

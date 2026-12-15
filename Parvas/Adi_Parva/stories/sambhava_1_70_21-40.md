@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 70
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_70_21-40.md
+  title: sambhava_1_70_21-40.md
+---
+
 # Saṃbhavaparva 1.70.21–40 (Five Hundred Years; the Murder; the First Revival)
 > **Chain:** [« 1.70.1–20](sambhava_1_70_1-20.md) · **1.70.21–40** · [1.70.41–60 »](sambhava_1_70_41-60.md) · thread: Saṃbhavaparva
 

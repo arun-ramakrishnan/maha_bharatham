@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 301
+verse_end: 320
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_301-320.md
+  title: parvasangraha_1_2_301-320.md
+---
+
 # Parvasaṅgrahaparva 1.2.301–320 — The Night-Slaughter, the Averted Brahmāstra, and the Opening of Strīparva
 > **Chain:** [« 1.2.281–300](parvasangraha_1_2_281-300.md) · **1.2.301–320** · [1.2.321–340 »](parvasangraha_1_2_321-340.md) · thread: Parvasaṅgrahaparva
 
@@ -356,6 +373,10 @@ _Provenance: Parvasaṅgrahaparva 1.2.301–320 — Kumbhakonam/Southern recensi
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 
 Embedding probes deferred (Sabhā embed server saturated). Structural resonances (all members store verses in this range): 1.2.301 ↔ 1.2.302 (the five sheltered survivors and the one named archer — annihilation and its exceptions in consecutive verses); 1.2.306 ↔ 1.2.307 (the supreme weapon loosed *apāṇḍavāya* and the missile that answers it — escalation and containment adjacent); 1.2.317 ↔ 1.2.319 (the wives' lament and Kṛṣṇa's appeasing of Gāndhārī — grief spoken, then grief answered).
+
+### Recension Note
+
+Kumbhakonam (Southern) recension. BORI CE apparatus: 301–310 ↔ BORI CE 1.2.185–193 (309 KM-only †); 311–320 drift across recensions in the Parvasaṅgraha catalogue. Verses 311, 313–314, 319 are Kumbhakonam-only † with no even-page Sanskrit recovered, rendered from English per the header apparatus.
 
 ### Pipeline note
 

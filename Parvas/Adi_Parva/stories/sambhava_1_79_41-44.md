@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 79
+verse_start: 41
+verse_end: 44
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_79_41-44.md
+  title: sambhava_1_79_41-44.md
+---
+
 # Saṃbhavaparva 1.79.41–44 (The Kingdom to Pūru; Forest Austerity; the Lineages of the Five Sons)
 > **Chain:** [« 1.79.21–40](sambhava_1_79_21-40.md) · **1.79.41–44** · [1.80.1–19 »](sambhava_1_80_1-19.md) · thread: Saṃbhavaparva
 

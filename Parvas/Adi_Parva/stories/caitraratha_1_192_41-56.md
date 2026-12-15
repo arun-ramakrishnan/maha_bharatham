@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 192
+verse_start: 41
+verse_end: 56
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_192_41-56.md
+  title: caitraratha_1_192_41-56.md
+---
+
 # Caitrarathaparva 1.192.41–56 (Śakti Slain; Vasiṣṭha's Failed Suicides)
 > **Chain:** [« 1.192.21–40](caitraratha_1_192_21-40.md) · **1.192.41–56** · [1.193.1–20 »](caitraratha_1_193_1-20.md) · thread: Adi Parva
 

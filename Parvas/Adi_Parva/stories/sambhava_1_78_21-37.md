@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 78
+verse_start: 21
+verse_end: 37
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_78_21-37.md
+  title: sambhava_1_78_21-37.md
+---
+
 # Saṃbhavaparva 1.78.21–37 (Druhyu's Riverless Land; Anu's Refusal; Pūru Takes the Old Age)
 > **Chain:** [« 1.78.1–20](sambhava_1_78_1-20.md) · **1.78.21–37** · [1.79.1–20 »](sambhava_1_79_1-20.md) · thread: Saṃbhavaparva
 

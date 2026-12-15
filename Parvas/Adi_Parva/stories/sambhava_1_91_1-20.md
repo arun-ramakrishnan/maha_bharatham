@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 91
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_91_1-20.md
+  title: sambhava_1_91_1-20.md
+---
+
 # Saṃbhavaparva 1.91.1–20 (The Chase; the Hermitage Forest)
 > **Chain:** [« 1.90.21–32](sambhava_1_90_21-32.md) · **1.91.1–20** · [1.91.21–40 »](sambhava_1_91_21-40.md) · thread: Saṃbhavaparva
 

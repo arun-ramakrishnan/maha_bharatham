@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 242
+verse_start: 41
+verse_end: 52
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_242_41-52.md
+  title: arjunavanavasa_1_242_41-52.md
+---
+
 # Arjunavanavāsaparva 1.242.41–52 (Bhadrā Wholly Devoted Beside the Tiger Among Men)
 > **Chain:** [« prev](#) · **1.242.41–52** · [next »](#) · thread: Arjunavanavāsaparva
 

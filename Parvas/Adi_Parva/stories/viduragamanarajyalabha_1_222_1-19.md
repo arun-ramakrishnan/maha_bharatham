@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 222
+verse_start: 1
+verse_end: 19
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_222_1-19.md
+  title: viduragamanarajyalabha_1_222_1-19.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.222.1–19 (Bhīṣma asks for half the kingdom)
 > **Chain:** [« prev](#) · **1.222.1–19** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

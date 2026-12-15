@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 102
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_102_1-20.md
+  title: sambhava_1_102_1-20.md
+---
+
 # Saṃbhavaparva 1.102.1–20 (Mahābhiṣak's Curse; the Vasus Meet Gaṅgā)
 > **Chain:** [« 1.101.61–63](sambhava_1_101_61-63.md) · **1.102.1–20** · [1.102.21–26 »](sambhava_1_102_21-26.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 241
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_241_41-60.md
+  title: arjunavanavasa_1_241_41-60.md
+---
+
 # Arjunavanavāsaparva 1.241.41–60 (The Disguised Arjuna Answers Subhadrā's Questions)
 > **Chain:** [« prev](#) · **1.241.41–60** · [next »](#) · thread: Arjunavanavāsaparva
 

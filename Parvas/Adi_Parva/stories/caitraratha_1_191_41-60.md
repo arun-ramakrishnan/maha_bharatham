@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 191
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_191_41-60.md
+  title: caitraratha_1_191_41-60.md
+---
+
 # Caitrarathaparva 1.191.41–60 (The Cow's Vengeance; Celestial Weapons Repelled)
 > **Chain:** [« 1.191.21–40](caitraratha_1_191_21-40.md) · **1.191.41–60** · [1.191.61–67 »](caitraratha_1_191_61-67.md) · thread: Adi Parva
 

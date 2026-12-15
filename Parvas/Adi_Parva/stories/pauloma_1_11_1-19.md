@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 11
+verse_start: 1
+verse_end: 19
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-08T12:59:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_11_1-19.md
+  title: pauloma_1_11_1-19.md
+---
+
 # Paulomaparva — 1.11.1–19 (The Ḍuṇḍubha's Tale: Khagama's Curse, the Prophecy, and *Ahiṃsā*)
 > **Chain:** [« 1.10.1–8](pauloma_1_10_1-8.md) · **1.11.1–19** · [1.12.1–9 »](pauloma_1_12_1-9.md) · thread: Paulomaparva
 
@@ -409,4 +426,6 @@ KM 1–5 correspond to BORI CE 1.11.1–5; 6–10 to CE 1.11.6–10 (KM 10 adds 
 
 ---
 
-**Pipeline note:** New render (the file was ⏳ in `COVERAGE.md`). Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 11 --lo 1 --hi 19` (missing_en=0; `missing_sk=[10,19]` — both markers corrupted in the scan: page 444 prints `॥ ५० ॥` for verse 10 and page 446 `॥ ५९ ॥` for verse 19; both shlokas recovered manually from `even_0434-0448.txt`, text per the edition's collation). Store compare skipped — Vana embed chain held the shlokas write lock. BORI CE collation/hemistich notes from the edition's apparatus. Rendered 2026-12-08 to the full locked template (doc/procedures/story_render.md §6). No commits (operator owns stgit).
+### Pipeline Note
+
+New render (the file was ⏳ in `COVERAGE.md`). Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 11 --lo 1 --hi 19` (missing_en=0; `missing_sk=[10,19]` — both markers corrupted in the scan: page 444 prints `॥ ५० ॥` for verse 10 and page 446 `॥ ५९ ॥` for verse 19; both shlokas recovered manually from `even_0434-0448.txt`, text per the edition's collation). Store compare skipped — Vana embed chain held the shlokas write lock. BORI CE collation/hemistich notes from the edition's apparatus. Rendered 2026-12-08 to the full locked template (doc/procedures/story_render.md §6). No commits (operator owns stgit).

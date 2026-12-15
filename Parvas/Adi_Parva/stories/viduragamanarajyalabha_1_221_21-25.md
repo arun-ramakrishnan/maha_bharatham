@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 221
+verse_start: 21
+verse_end: 25
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_221_21-25.md
+  title: viduragamanarajyalabha_1_221_21-25.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.221.21–25 (Dhṛtarāṣṭra summons the elders)
 > **Chain:** [« prev](#) · **1.221.21–25** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

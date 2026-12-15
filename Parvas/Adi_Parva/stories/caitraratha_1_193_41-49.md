@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 193
+verse_start: 41
+verse_end: 49
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_193_41-49.md
+  title: caitraratha_1_193_41-49.md
+---
+
 # Caitrarathaparva 1.193.41–49 (Aśmaka Born)
 > **Chain:** [« 1.193.21–40](caitraratha_1_193_21-40.md) · **1.193.41–49** · [1.194.1–20 »](caitraratha_1_194_1-20.md) · thread: Adi Parva
 

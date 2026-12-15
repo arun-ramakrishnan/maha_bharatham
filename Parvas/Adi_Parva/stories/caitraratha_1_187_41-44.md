@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 187
+verse_start: 41
+verse_end: 44
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_187_41-44.md
+  title: caitraratha_1_187_41-44.md
+---
+
 # Caitrarathaparva 1.187.41–44 (Tapatī's Silence and Vanishing)
 > **Chain:** [« 1.187.21–40](caitraratha_1_187_21-40.md) · **1.187.41–44** · [1.188.1–20 »](caitraratha_1_188_1-20.md) · thread: Adi Parva
 

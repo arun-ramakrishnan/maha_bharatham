@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 107
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_107_1-20.md
+  title: sambhava_1_107_1-20.md
+---
+
 # Saṃbhavaparva 1.107.1–20 (Śantanu's Virtues; the Ordered Kingdom)
 > **Chain:** [« 1.106.41–52](sambhava_1_106_41-52.md) · **1.107.1–20** · [1.107.21–40 »](sambhava_1_107_21-40.md) · thread: Saṃbhavaparva
 

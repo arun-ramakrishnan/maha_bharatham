@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 213
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_213_1-20.md
+  title: svayamvara_1_213_1-20.md
+---
+
 # Svayaṃvaraparva 1.213.1–20 (The Curse of Maudgalya and Rudra’s Boon of Five Husbands)
 
 > **Chain:** [« prev](#) · **1.213.1–20** · [next »](#) · thread: Svayaṃvaraparva

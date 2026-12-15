@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 147
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_147_1-20.md
+  title: sambhava_1_147_1-20.md
+---
+
 # Saṃbhavaparva 1.147.1–20 (Adhiratha Enters; Bhīma's Sneer; the Arena Breaks)
 > **Chain:** [« 1.146.41–46](sambhava_1_146_41-46.md) · **1.147.1–20** · [1.147.21–25 »](sambhava_1_147_21-25.md) · thread: Saṃbhavaparva
 

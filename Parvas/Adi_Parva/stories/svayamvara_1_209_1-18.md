@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 209
+verse_start: 1
+verse_end: 18
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_209_1-18.md
+  title: svayamvara_1_209_1-18.md
+---
+
 # Svayaṃvaraparva 1.209.1–18 (Drupada’s feast and the Hall of Weapons)
 
 > **Chain:** [« prev](#) · **1.209.1–18** · [next »](#) · thread: Svayaṃvaraparva

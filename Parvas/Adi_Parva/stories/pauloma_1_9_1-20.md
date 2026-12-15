@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 9
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T15:38:04Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_9_1-20.md
+  title: pauloma_1_9_1-20.md
+---
+
 # Paulomaparva — 1.9.1–20 (Ruru's Lament; the Bargain for Pramadvarā's Life)
 > **Chain:** [« 1.8.21–27](pauloma_1_8_21-27.md) · **1.9.1–20** · [1.9.21–29 »](pauloma_1_9_21-29.md) · thread: Paulomaparva
 
@@ -428,4 +445,6 @@ KM 1.9.13 (the "not false, but no span remains" ruling) is vulgate-only † — 
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 9 --lo 1 --hi 20` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 424–435. Verse 8 is the edition's bracketed narrative bridge, preserved as such. OCR corruptions normalized where evident (*tvanddhitaṃ* → *tvad-hitaṃ* in 12; *pramaddharā* → *pramadvarā* in the SK of 17/20/22). Duplicated chain header removed. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 9 --lo 1 --hi 20` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 424–435. Verse 8 is the edition's bracketed narrative bridge, preserved as such. OCR corruptions normalized where evident (*tvanddhitaṃ* → *tvad-hitaṃ* in 12; *pramaddharā* → *pramadvarā* in the SK of 17/20/22). Duplicated chain header removed. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).

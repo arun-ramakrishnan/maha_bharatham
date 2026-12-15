@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 161
+verse_end: 180
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_161-180.md
+  title: parvasangraha_1_2_161-180.md
+---
+
 # Parvasaṅgrahaparva 1.2.161–180 — Nala, Fords, and the Mountain of Flowers
 > **Chain:** [« 1.2.141–160](parvasangraha_1_2_141-160.md) · **1.2.161–180** · [1.2.181–200 »](parvasangraha_1_2_181-200.md) · thread: Parvasaṅgrahaparva
 
@@ -278,8 +295,7 @@ Right here the righteous, pathos-born tale of Nala — Damayantī's steadfastnes
 
 **What comes next:** [1.2.181–200](parvasangraha_1_2_181-200.md) — the forest's late wonders and the turn toward Virāṭa.
 
-## Recension note
-
+### Recension Note
 Nala-frame (160–162) and pilgrimage-list (163–166) order is stable across recensions; the Agastya–Ṛśyaśṛṅga–Rāma cluster (167–169) is common inheritance. Sukanyā (170–171) and Jantu (172) stand in both; Śibi (173) and Aṣṭāvakra (174–176) likewise. Gandhamādana–Hanumān–Jaṭāsura (177–180) is undisputed — the epics meet in every telling.
 
 **Embedding-confirmed resonances:**

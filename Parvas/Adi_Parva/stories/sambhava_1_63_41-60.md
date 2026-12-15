@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 63
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_63_41-60.md
+  title: sambhava_1_63_41-60.md
+---
+
 # Saṃbhavaparva 1.63.41–60 (From Saṃvaraṇa to the Pāṇḍavas' Parents)
 > **Chain:** [« 1.63.21–40](sambhava_1_63_21-40.md) · **1.63.41–60** · [1.63.61–80 »](sambhava_1_63_61-80.md) · thread: Saṃbhavaparva
 

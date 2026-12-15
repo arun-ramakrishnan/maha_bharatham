@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: poushya
+adhyaya: 3
+verse_start: 61
+verse_end: 80
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/poushya_1_3_61-80.md
+  title: poushya_1_3_61-80.md
+---
+
 # Pauṣyaparva 1.3.61–80 — The Aśvins Answer, and the Third Disciple
 > **Chain:** [« 1.3.41–60](poushya_1_3_41-60.md) · **1.3.61–80** · [1.3.81–100 »](poushya_1_3_81-100.md) · thread: Pauṣyaparva
 
@@ -285,8 +302,7 @@ The frame is then pulled tight. Janamejaya and Pauṣya arrive to choose Baida a
 
 **What comes next:** [1.3.81–100](poushya_1_3_81-100.md) — Baida's teaching and the return to Janamejaya's line of inquiry; the Pauṣyaparva moves toward its close.
 
-## Recension note
-
+### Recension Note
 KM **1.3.61–80** maps to BORI CE roughly **1.3.70–83**: 66→CE 1.3.70, 70→CE 1.3.73, 72→CE 1.3.75, 76→CE 1.3.77, 78→CE 1.3.81–82, 80→CE 1.3.83. Verses 67, 68 and 76 carry KM-vulgate-only markers in the OCR; 66, 70 and 72 carry CE cross-tags. The Aśvin hymn (61–66) is the archaic stratum of this adhyāya. KM-only † markers: the store cell for 1.3.74 carries the † marker (merged †74–75), in addition to the vulgate-only markers at 67, 68 and 76.
 
 **Structural resonances (embedding retrieval deferred):**

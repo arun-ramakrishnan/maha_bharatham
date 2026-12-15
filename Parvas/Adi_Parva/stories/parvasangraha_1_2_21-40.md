@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_21-40.md
+  title: parvasangraha_1_2_21-40.md
+---
+
 # Parvasaṅgrahaparva 1.2.21–40 — The Completed Count and the Glory of the Tale
 > **Chain:** [« 1.2.1–20](parvasangraha_1_2_1-20.md) · **1.2.21–40** · [1.2.41–60 »](parvasangraha_1_2_41-60.md) · thread: Parvasaṅgrahaparva
 
@@ -267,8 +284,7 @@ The tripling climbs past the Gulma: three Gulmas a Gaṇa, three Gaṇas a Vāhi
 
 **What comes next:** [1.2.41–60](parvasangraha_1_2_41-60.md) — the praise continues into the phalaśruti (the fruit of hearing) and the catalogue turns toward its parva-list proper.
 
-## Recension note
-
+### Recension Note
 Numerals are invariant: 21,870 / 21,870 / 109,350 / 65,610 and the eighteen stand identically in KM and BORI CE. BORI CE merges 33–34 into 1.2.29 (frame kept, opening titles dropped); relocates 37 → 1.2.240 and 38 → 1.2.241 (mid-parva-list); keeps 40's second half as 1.2.33 (†). The Southern text alone preserves the praise-cluster whole (35–40 unbroken) and the three doorway titles (Pauṣya, Pauloma, Āstīka) at 34.
 
 **Embedding-confirmed resonances:**

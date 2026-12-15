@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 63
+verse_start: 61
+verse_end: 80
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_63_61-80.md
+  title: sambhava_1_63_61-80.md
+---
+
 # Saṃbhavaparva 1.63.61–80 (Pāṇḍu's Death, the Five Brothers' Births, and Their Sons)
 > **Chain:** [« 1.63.41–60](sambhava_1_63_41-60.md) · **1.63.61–80** · [1.63.81–89 »](sambhava_1_63_81-89.md) · thread: Saṃbhavaparva
 

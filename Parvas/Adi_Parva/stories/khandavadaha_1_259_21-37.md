@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 259
+verse_start: 21
+verse_end: 37
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_259_21-37.md
+  title: khandavadaha_1_259_21-37.md
+---
+
 # Khāṇḍavadāha 1.259.21–37 (Jaritā Turns to Each Chick and Mandapāla Reassures His Sons)
 
 > **Chain:** « prev · **1.259.21–37** · next » · thread: Khāṇḍavadāha

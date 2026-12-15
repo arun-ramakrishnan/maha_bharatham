@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 68
+verse_start: 61
+verse_end: 80
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_68_61-80.md
+  title: sambhava_1_68_61-80.md
+---
+
 # Saṃbhavaparva 1.68.61–80 (The Krodhavaśa Names; Kaṃsa, Droṇa, Bhīṣma, and the Dvāpara Born)
 > **Chain:** [« 1.68.41–60](sambhava_1_68_41-60.md) · **1.68.61–80** · [1.68.81–100 »](sambhava_1_68_81-100.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 72
+verse_start: 41
+verse_end: 59
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_72_41-59.md
+  title: sambhava_1_72_41-59.md
+---
+
 # Saṃbhavaparva 1.72.41–59 (Śukra's Search; the Report; the Vindication)
 > **Chain:** [« 1.72.21–40](sambhava_1_72_21-40.md) · **1.72.41–59** · [1.73.1–20 »](sambhava_1_73_1-20.md) · thread: Saṃbhavaparva
 

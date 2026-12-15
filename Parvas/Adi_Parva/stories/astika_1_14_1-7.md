@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: astika
+adhyaya: 14
+verse_start: 1
+verse_end: 7
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-10T07:50:17Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/astika_1_14_1-7.md
+  title: astika_1_14_1-7.md
+---
+
 # 1.14.1–7 — The wedding of Jaratkāru: a namesake bride from the Nāga king [Āstīkaparva]
 > **Chain:** [« 1.13.21–36](astika_1_13_21-36.md) · **1.14.1–7** · [1.15.1–11 »](astika_1_15_1-11.md) · thread: Āstīkaparva
 
@@ -152,9 +169,13 @@ The block reads as a single comic-relief-into-providence movement. Jaratkāru's 
 
 ---
 
-**Recension note:** Adhyāya 14 in the KM vulgate maps onto the tail of BORI CE 1.13: 1.14.1→1.13.29, 1.14.2→1.13.30, 1.14.3→1.13.31, 1.14.4→1.13.32, 1.14.5→1.13.33, 1.14.6→1.13.34 — where BORI keeps only hemistichs 1 and 3 of the six-quarter stanza, the middle hemistich (*pratigṛhṇīṣva bhāryārthe mayā dattāṃ sumadhyamām*) being Kumbhakonam-only. 1.14.7 is a KM chapter-closing verse (also in Chitrashāla Nīlakaṇṭha), omitted by BORI, which merges the narrative into 1.13.35–37; the sage's acceptance recurs verbatim at BORI CE 1.13.37 = KM 1.15.3. KM-only speaker tags: †सौतिरुवाच before 1.14.1 and 1.14.7, †वासुकिरुवाच before 1.14.6.
+### Recension Note
 
-**Pipeline note (render-date fixes, 2026-12-10):** six of seven DB rows carried OCR garbles invisible to the four gated ingest metrics; all fixed against raw OCR pages + BORI CE md blocks + English glosses as witnesses, backup `db-backups/history/shlokas_20261210_120615.db.zst`, re-embed parva 1 (embedding_missing=0): **v2** duplication artifact stripped (row carried a v1 copy + doubled marker) and धनं→वनं; **v3** सनाम्रीति→सनाम्नीति; **v4** गृह्लीयामिति→गृह्णीयामिति, भवञ्चरत्कारोर्म→भवज्जरट्कारोर्म; **v5** किंनाम्री→किंनाम्नी; **v6** प्रतिगृह्लीष्व→प्रतिगृह्णीष्व, भार्याथे→भार्यार्थे; **v7** प्रादाद्धार्यार्थे→प्रादाद् भार्यार्थे. v1 needed no change.
+Adhyāya 14 in the KM vulgate maps onto the tail of BORI CE 1.13: 1.14.1→1.13.29, 1.14.2→1.13.30, 1.14.3→1.13.31, 1.14.4→1.13.32, 1.14.5→1.13.33, 1.14.6→1.13.34 — where BORI keeps only hemistichs 1 and 3 of the six-quarter stanza, the middle hemistich (*pratigṛhṇīṣva bhāryārthe mayā dattāṃ sumadhyamām*) being Kumbhakonam-only. 1.14.7 is a KM chapter-closing verse (also in Chitrashāla Nīlakaṇṭha), omitted by BORI, which merges the narrative into 1.13.35–37; the sage's acceptance recurs verbatim at BORI CE 1.13.37 = KM 1.15.3. KM-only speaker tags: †सौतिरुवाच before 1.14.1 and 1.14.7, †वासुकिरुवाच before 1.14.6.
+
+### Pipeline Note (render-date fixes, 2026-12-10)
+
+six of seven DB rows carried OCR garbles invisible to the four gated ingest metrics; all fixed against raw OCR pages + BORI CE md blocks + English glosses as witnesses, backup `db-backups/history/shlokas_20261210_120615.db.zst`, re-embed parva 1 (embedding_missing=0): **v2** duplication artifact stripped (row carried a v1 copy + doubled marker) and धनं→वनं; **v3** सनाम्रीति→सनाम्नीति; **v4** गृह्लीयामिति→गृह्णीयामिति, भवञ्चरत्कारोर्म→भवज्जरट्कारोर्म; **v5** किंनाम्री→किंनाम्नी; **v6** प्रतिगृह्लीष्व→प्रतिगृह्णीष्व, भार्याथे→भार्यार्थे; **v7** प्रादाद्धार्यार्थे→प्रादाद् भार्यार्थे. v1 needed no change.
 
 **Embedding-confirmed resonances:**
 - **The samaya fulfilled (1.13.33–34 → 1.14.4–6, sim=0.733):** the clause *sanāmnī yā bhavitrī me*, sworn to the ancestors in the pit, is quoted verbatim in 1.14.4 (*iti*) and satisfied by name in 1.14.6 — the retrieval surfaces the two halves of the contract as nearest neighbors, the vow and its payoff.

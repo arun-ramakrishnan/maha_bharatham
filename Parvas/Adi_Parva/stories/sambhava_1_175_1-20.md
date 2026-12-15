@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 175
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_175_1-20.md
+  title: sambhava_1_175_1-20.md
+---
+
 # Saṃbhavaparva 1.175.1–20 (Kuntī's Intervention; Bhīma Dispatched)
 > **Chain:** [« 1.174.21–31](sambhava_1_174_21-31.md) · **1.175.1–20** · [1.176.1–20 »](sambhava_1_176_1-20.md) · thread: Saṃbhavaparva
 

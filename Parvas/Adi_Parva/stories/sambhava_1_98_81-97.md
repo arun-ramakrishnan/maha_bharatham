@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 98
+verse_start: 81
+verse_end: 97
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_98_81-97.md
+  title: sambhava_1_98_81-97.md
+---
+
 # Saṃbhavaparva 1.98.81–97 (Double Abandonment; the King's Contempt)
 > **Chain:** [« 1.98.61–80](sambhava_1_98_61-80.md) · **1.98.81–97** · [1.99.1–20 »](sambhava_1_99_1-20.md) · thread: Saṃbhavaparva
 

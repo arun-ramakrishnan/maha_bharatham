@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 244
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_244_1-20.md
+  title: arjunavanavasa_1_244_1-20.md
+---
+
 # Arjunavanavāsaparva 1.244.1–20 (Vipṛthuśravas Commanding the Guard on Raivataka)
 > **Chain:** [« prev](#) · **1.244.1–20** · [next »](#) · thread: Arjunavanavāsaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 256
+verse_start: 21
+verse_end: 23
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_256_21-23.md
+  title: khandavadaha_1_256_21-23.md
+---
+
 # Khāṇḍavadāha 1.256.21–23 (The Śārṅgaka Chicks Choose Burning Over Being Eaten)
 
 > **Chain:** [« prev](khandavadaha_1_256_1-20.md) · **1.256.21–23** · [next »](khandavadaha_1_257_1-18.md) · thread: Khāṇḍavadāha

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 158
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_158_1-20.md
+  title: sambhava_1_158_1-20.md
+---
+
 # Saṃbhavaparva 1.158.1–20 (The Reception; the House Named Śiva; "This House Is Made of Fire")
 > **Chain:** [« 1.157.21–33](sambhava_1_157_21-33.md) · **1.158.1–20** · [1.158.21–40 »](sambhava_1_158_21-40.md) · thread: Saṃbhavaparva
 

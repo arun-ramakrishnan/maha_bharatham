@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 75
+verse_start: 41
+verse_end: 49
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_75_41-49.md
+  title: sambhava_1_75_41-49.md
+---
+
 # Saṃbhavaparva 1.75.41–49 (The Bestowal; the Terms for Śarmiṣṭhā; the Wedding)
 > **Chain:** [« 1.75.21–40](sambhava_1_75_21-40.md) · **1.75.41–49** · [1.76.1–20 »](sambhava_1_76_1-20.md) · thread: Saṃbhavaparva
 

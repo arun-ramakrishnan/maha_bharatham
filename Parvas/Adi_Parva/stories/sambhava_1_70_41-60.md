@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 70
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_70_41-60.md
+  title: sambhava_1_70_41-60.md
+---
+
 # Saṃbhavaparva 1.70.41–60 (Three Murders; the Ashes in Wine; the Voice in the Belly)
 > **Chain:** [« 1.70.21–40](sambhava_1_70_21-40.md) · **1.70.41–60** · [1.70.61–80 »](sambhava_1_70_61-80.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 95
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_95_1-20.md
+  title: sambhava_1_95_1-20.md
+---
+
 # Saṃbhavaparva 1.95.1–20 (Three Years' Waiting; Bharata Born Under Heaven's Shower)
 > **Chain:** [« 1.94.61–73](sambhava_1_94_61-73.md) · **1.95.1–20** · [1.95.21–36 »](sambhava_1_95_21-36.md) · thread: Saṃbhavaparva
 

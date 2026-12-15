@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 144
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_144_1-20.md
+  title: sambhava_1_144_1-20.md
+---
+
 # Saṃbhavaparva 1.144.1–20 (Education Complete: the Arena Measured and Seated)
 > **Chain:** [« 1.143.21–27](sambhava_1_143_21-27.md) · **1.144.1–20** · [1.144.21–40 »](sambhava_1_144_21-40.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 74
+verse_start: 21
+verse_end: 34
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_74_21-34.md
+  title: sambhava_1_74_21-34.md
+---
+
 # Saṃbhavaparva 1.74.21–34 (The Terms Dictated; the Servitude Accepted)
 > **Chain:** [« 1.74.1–20](sambhava_1_74_1-20.md) · **1.74.21–34** · [1.75.1–20 »](sambhava_1_75_1-20.md) · thread: Saṃbhavaparva
 

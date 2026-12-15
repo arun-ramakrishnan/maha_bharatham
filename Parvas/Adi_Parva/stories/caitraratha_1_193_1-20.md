@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 193
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_193_1-20.md
+  title: caitraratha_1_193_1-20.md
+---
+
 # Caitrarathaparva 1.193.1–20 (Vasiṣṭha's Wanderings; The Unborn Child)
 > **Chain:** [« 1.192.41–56](caitraratha_1_192_41-56.md) · **1.193.1–20** · [1.193.21–40 »](caitraratha_1_193_21-40.md) · thread: Adi Parva
 

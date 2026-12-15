@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 67
+verse_start: 61
+verse_end: 78
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_67_61-78.md
+  title: sambhava_1_67_61-78.md
+---
+
 # Saṃbhavaparva 1.67.61–78 (The Beasts' Families and the Chapter's Merit)
 > **Chain:** [« 1.67.41–60](sambhava_1_67_41-60.md) · **1.67.61–78** · [1.68.1–20 »](sambhava_1_68_1-20.md) · thread: Saṃbhavaparva
 

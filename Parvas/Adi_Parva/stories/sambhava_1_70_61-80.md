@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 70
+verse_start: 61
+verse_end: 80
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_70_61-80.md
+  title: sambhava_1_70_61-80.md
+---
+
 # Saṃbhavaparva 1.70.61–80 (The Lore Transferred; the Extraction; the Surā Curse)
 > **Chain:** [« 1.70.41–60](sambhava_1_70_41-60.md) · **1.70.61–80** · [1.70.81–81 »](sambhava_1_70_81-81.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 178
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_178_1-20.md
+  title: sambhava_1_178_1-20.md
+---
+
 # Saṃbhavaparva 1.178.1–20 (Baka's Death, the Compact, and the Cover Story)
 > **Chain:** [« 1.177.81–86](sambhava_1_177_81-86.md) · **1.178.1–20** · [1.178.21–30 »](sambhava_1_178_21-30.md) · thread: Saṃbhavaparva
 

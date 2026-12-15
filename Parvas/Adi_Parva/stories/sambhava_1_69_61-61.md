@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 69
+verse_start: 61
+verse_end: 61
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_69_61-61.md
+  title: sambhava_1_69_61-61.md
+---
+
 # Saṃbhavaparva 1.69.61 (Yayāti's Death-Fast and Heaven)
 > **Chain:** [« 1.69.41–60](sambhava_1_69_41-60.md) · **1.69.61–61** · [1.70.1–20 »](sambhava_1_70_1-20.md) · thread: Saṃbhavaparva
 

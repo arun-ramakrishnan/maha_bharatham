@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 227
+verse_start: 61
+verse_end: 80
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_227_61-80.md
+  title: viduragamanarajyalabha_1_227_61-80.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.227.61–80 (Indraprastha Gleaming Like Bhogavatī)
 > **Chain:** [« prev](#) · **1.227.61–80** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

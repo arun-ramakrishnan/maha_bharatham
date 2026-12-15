@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 85
+verse_start: 21
+verse_end: 22
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_85_21-22.md
+  title: sambhava_1_85_21-22.md
+---
+
 # Saṃbhavaparva 1.85.21–22 (The Measured Morsels; Good and Evil Understood)
 > **Chain:** [« 1.85.1–20](sambhava_1_85_1-20.md) · **1.85.21–22** · [1.86.1–20 »](sambhava_1_86_1-20.md) · thread: Saṃbhavaparva
 

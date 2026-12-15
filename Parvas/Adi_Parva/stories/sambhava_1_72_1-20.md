@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 72
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_72_1-20.md
+  title: sambhava_1_72_1-20.md
+---
+
 # Saṃbhavaparva 1.72.1–20 (The Garment Quarrel; the Well)
 > **Chain:** [« 1.71.21–23](sambhava_1_71_21-23.md) · **1.72.1–20** · [1.72.21–40 »](sambhava_1_72_21-40.md) · thread: Saṃbhavaparva
 

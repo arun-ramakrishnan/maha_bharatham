@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 67
+verse_start: 41
+verse_end: 60
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_67_41-60.md
+  title: sambhava_1_67_41-60.md
+---
+
 # Saṃbhavaparva 1.67.41–60 (Bhṛgu's Line and the Mothers of Beasts)
 > **Chain:** [« 1.67.21–40](sambhava_1_67_21-40.md) · **1.67.41–60** · [1.67.61–78 »](sambhava_1_67_61-78.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 161
+verse_end: 180
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_161-180.md
+  title: anukramanika_1_1_161-180.md
+---
+
 # Anukramaṇikāparva — 1.1.161–180 (The Lament Begins: The Blind King's First Vow)
 > **Chain:** [« 1.1.141–160](anukramanika_1_1_141-160.md) · **1.1.161–180** · [1.1.181–200 »](anukramanika_1_1_181-200.md) · thread: Anukramaṇikāparva
 
@@ -413,7 +430,9 @@ The chosen blows are the epic's great turning points: the svayamvara, the abduct
 
 **What comes next:** the catalogue continues — the brothers' trials in exile, the Virāṭa sojourn, the great war, the deaths of Bhīṣma, Droṇa, Karṇa, and the twins' revenge — each announced by the refrain, up to the final tally of the dead.
 
-**Recension note:** 175, 176–178, 180 are KM-only † (App. I No. 1); all others BORI CE-attested with noted variants. 165's third pāda recurs at BORI CE 1.1.184.
+### Recension Note
+
+175, 176–178, 180 are KM-only † (App. I No. 1); all others BORI CE-attested with noted variants. 165's third pāda recurs at BORI CE 1.1.184.
 
 **Embedding-confirmed resonances:**
 
@@ -423,4 +442,6 @@ The chosen blows are the epic's great turning points: the svayamvara, the abduct
 
 ---
 
-**Pipeline note:** Verses 161–162, 163–165, 166–170, 171–175, 176–177, 179–180 were concatenated in the DB (OCR marker-loss on pages 68–74); 178 clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0066-0080.txt pages 68/70/72/74). English from md spreads 33–36. BORI CE tags per the edition's apparatus (see header).
+### Pipeline Note
+
+Verses 161–162, 163–165, 166–170, 171–175, 176–177, 179–180 were concatenated in the DB (OCR marker-loss on pages 68–74); 178 clean. Corrected 2026-12-07 by splitting the raw OCR lines into per-verse Sanskrit (even_0066-0080.txt pages 68/70/72/74). English from md spreads 33–36. BORI CE tags per the edition's apparatus (see header).

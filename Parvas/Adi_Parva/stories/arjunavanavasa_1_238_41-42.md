@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 238
+verse_start: 41
+verse_end: 42
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_238_41-42.md
+  title: arjunavanavasa_1_238_41-42.md
+---
+
 # Arjunavanavāsaparva 1.238.41–42 (Embraces at Prabhāsa; the Queens Honour Kṛṣṇa)
 > **Chain:** [« prev](#) · **1.238.41–42** · [next »](#) · thread: Arjunavanavāsaparva
 

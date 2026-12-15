@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 61
+verse_end: 80
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_61-80.md
+  title: anukramanika_1_1_61-80.md
+---
+
 # Anukramaṇikāparva — 1.1.61–80 (The Scope of the Work; the Threefold Bhārata; the Kuru Heirs)
 > **Chain:** [« 1.1.41–60](anukramanika_1_1_41-60.md) · **1.1.61–80** · [1.1.81–100 »](anukramanika_1_1_81-100.md) · thread: Anukramaṇikāparva
 
@@ -430,4 +447,6 @@ The block closes with the work's moral and textual architecture. The exemplars a
 
 ---
 
-**Pipeline note:** Verses 62–65, 67–70, 72–75, 77–80 were concatenated in the DB (OCR marker-loss on pages 28–34); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 12–16. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.
+### Pipeline Note
+
+Verses 62–65, 67–70, 72–75, 77–80 were concatenated in the DB (OCR marker-loss on pages 28–34); corrected 2026-12-07 by splitting the raw OCR line into per-verse Sanskrit. BORI CE mapping per the edition's apparatus. English from md spreads 12–16. Backfilled 2026-12-09 to the locked 1.7-standard template: separate Translation layer, own-words What-happens, em-dash word-by-word, Imagery/sound/craft field, deepened per-verse analysis, restructured Story Analysis — Sanskrit quotes, headings, chain, and BORI notes preserved.

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: khandavadaha
+adhyaya: 252
+verse_start: 21
+verse_end: 22
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/khandavadaha_1_252_21-22.md
+  title: khandavadaha_1_252_21-22.md
+---
+
 # Khāṇḍavadāha 1.252.21–22 (Indra Storms the Fire and the Forest Turns Dreadful)
 
 > **Chain:** [« prev](khandavadaha_1_252_1-20.md) · **1.252.21–22** · [next »](khandavadaha_1_253_1-20.md) · thread: Khāṇḍavadāha

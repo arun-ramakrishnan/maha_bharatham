@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 204
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_204_1-20.md
+  title: svayamvara_1_204_1-20.md
+---
+
 # Svayaṃvaraparva 1.204.1–20 (As the king was about to bestow his …)
 > **Chain:** [« prev](#) · **1.204.1–20** · [next »](#) · thread: Svayaṃvaraparva
 

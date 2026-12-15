@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 189
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_189_21-40.md
+  title: caitraratha_1_189_21-40.md
+---
+
 # Caitrarathaparva 1.189.21–40 (Vasiṣṭha's Hymn to the Sun; Tapatī Bestowed)
 > **Chain:** [« 1.189.1–20](caitraratha_1_189_1-20.md) · **1.189.21–40** · [1.189.41–57 »](caitraratha_1_189_41-57.md) · thread: Adi Parva
 

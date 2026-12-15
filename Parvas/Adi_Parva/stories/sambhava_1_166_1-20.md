@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 166
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_166_1-20.md
+  title: sambhava_1_166_1-20.md
+---
+
 # Saṃbhavaparva 1.166.1–20 (Hiḍimbā Declares Her Love; Bhīma Refuses Aid)
 > **Chain:** [« 1.165.61–62](sambhava_1_165_61-62.md) · **1.166.1–20** · [1.166.21–40 »](sambhava_1_166_21-40.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 197
+verse_start: 21
+verse_end: 24
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_197_21-24.md
+  title: caitraratha_1_197_21-24.md
+---
+
 # Caitrarathaparva 1.197.21–24 (Verses 21–24)
 > **Chain:** [« 1.197.1–20](caitraratha_1_197_1-20.md) · **1.197.21–24** · [1.198.1–20 »](caitraratha_1_198_1-20.md) · thread: Adi Parva
 

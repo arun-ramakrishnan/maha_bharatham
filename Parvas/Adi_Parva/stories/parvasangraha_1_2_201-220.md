@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 201
+verse_end: 220
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_201-220.md
+  title: parvasangraha_1_2_201-220.md
+---
+
 # Parvasaṅgrahaparva 1.2.201–220 — Sāvitrī, the Count, and the Choice of Armies
 > **Chain:** [« 1.2.181–200](parvasangraha_1_2_181-200.md) · **1.2.201–220** · [1.2.221–240 »](parvasangraha_1_2_221-240.md) · thread: Parvasaṅgrahaparva
 
@@ -273,8 +290,7 @@ Right here too Sāvitrī proclaimed — and Karṇa's surrender of his earrings 
 
 **What comes next:** [1.2.221–240](parvasangraha_1_2_221-240.md) — embassies multiply, armies muster, and the war's machinery assembles.
 
-## Recension note
-
+### Recension Note
 Sāvitrī–Karṇa–Āraṇeya close (201–203) and Āraṇyaka colophon (204–205) are stable; Vairāṭa-opening (206–207: śamī, disguise) is common inheritance. Kīcaka (208) and spy-passages (209–210) stand in both; double-gograha (211–213) order is undisputed. Uttarā-wedding (214) and Vairāṭa colophon (215–217) likewise; Udyoga-opening (218–220: Upaplāvya, the offer) is common to all tellings.
 
 **Embedding-confirmed resonances:**

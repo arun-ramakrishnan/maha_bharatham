@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 179
+verse_start: 1
+verse_end: 12
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_179_1-12.md
+  title: sambhava_1_179_1-12.md
+---
+
 # Saṃbhavaparva 1.179.1–12 (The Guest Brāhmaṇa's Tale of Yājñasenī's Svayaṃvara)
 > **Chain:** [« 1.178.21–30](sambhava_1_178_21-30.md) · **1.179.1–12** · [1.180.1–20 »](sambhava_1_180_1-20.md) · thread: Saṃbhavaparva
 

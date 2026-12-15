@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 10
+verse_start: 1
+verse_end: 8
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-08T12:59:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_10_1-8.md
+  title: pauloma_1_10_1-8.md
+---
+
 # Paulomaparva — 1.10.1–8 (Ruru and the Ḍuṇḍubha: The Vow Examined)
 > **Chain:** [« 1.9.21–29](pauloma_1_9_21-29.md) · **1.10.1–8** · [1.11.1–19 »](pauloma_1_11_1-19.md) · thread: Paulomaparva
 
@@ -206,4 +223,6 @@ All eight units of the chapter are attested in BORI CE 1.10.1–8; the edition's
 
 ---
 
-**Pipeline note:** New render (the file was ⏳ in `COVERAGE.md`). Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 10 --lo 1 --hi 8` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 436/438. BORI CE collation notes from the edition's apparatus. Sanskrit OCR corruptions in verse 7 (*nāmnā ruro* in the scan) normalized to the vetted reading *nāmnā ṛṣir āsaṃ sahasrapāt* per the English translation. Rendered 2026-12-08 to the full locked template (doc/procedures/story_render.md §6). No commits (operator owns stgit).
+### Pipeline Note
+
+New render (the file was ⏳ in `COVERAGE.md`). Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 10 --lo 1 --hi 8` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 436/438. BORI CE collation notes from the edition's apparatus. Sanskrit OCR corruptions in verse 7 (*nāmnā ruro* in the scan) normalized to the vetted reading *nāmnā ṛṣir āsaṃ sahasrapāt* per the English translation. Rendered 2026-12-08 to the full locked template (doc/procedures/story_render.md §6). No commits (operator owns stgit).

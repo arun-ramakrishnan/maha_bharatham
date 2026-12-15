@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 231
+verse_start: 21
+verse_end: 34
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_231_21-34.md
+  title: viduragamanarajyalabha_1_231_21-34.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.231.21–34 (Tilottamā Asks Her Task of the Creator)
 > **Chain:** [« prev](#) · **1.231.21–34** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

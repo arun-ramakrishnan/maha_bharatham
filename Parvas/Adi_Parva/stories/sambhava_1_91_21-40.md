@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 91
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_91_21-40.md
+  title: sambhava_1_91_21-40.md
+---
+
 # Saṃbhavaparva 1.91.21–40 (Duṣyanta Beholds Kaṇva's Hermitage on the Mālinī)
 > **Chain:** [« 1.91.1–20](sambhava_1_91_1-20.md) · **1.91.21–40** · [1.91.41–53 »](sambhava_1_91_41-53.md) · thread: Saṃbhavaparva
 

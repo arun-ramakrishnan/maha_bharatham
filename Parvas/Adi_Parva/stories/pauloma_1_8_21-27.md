@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 8
+verse_start: 21
+verse_end: 27
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T15:38:04Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_8_21-27.md
+  title: pauloma_1_8_21-27.md
+---
+
 # Paulomaparva — 1.8.21–27 (The Death-Beauty of Pramadvarā; the Sages Gather)
 > **Chain:** [« 1.8.1–20](pauloma_1_8_1-20.md) · **1.8.21–27** · [1.9.1–20 »](pauloma_1_9_1-20.md) · thread: Paulomaparva
 
@@ -187,4 +204,6 @@ KM's running header keeps adhyāya 8 inside **Paulomaparvan**; the chapter close
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 8 --lo 21 --hi 27` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 420/422 sliced by the tool; three OCR corruptions in the 1.8.25 name-list normalized to the edition's vetted spellings (*śveta*, *kauṇakṛtsya*, *ārṣṭiṣeṇa*). Duplicated chain header removed and the next-file link corrected to `pauloma_1_9_1-20.md`. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 8 --lo 21 --hi 27` (missing_en=0, missing_sk=0; store compare skipped — Vana embed chain held the shlokas write lock). SK from raw OCR even-pages 420/422 sliced by the tool; three OCR corruptions in the 1.8.25 name-list normalized to the edition's vetted spellings (*śveta*, *kauṇakṛtsya*, *ārṣṭiṣeṇa*). Duplicated chain header removed and the next-file link corrected to `pauloma_1_9_1-20.md`. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier thin version came from batch aa7556f. No commits (operator owns stgit).

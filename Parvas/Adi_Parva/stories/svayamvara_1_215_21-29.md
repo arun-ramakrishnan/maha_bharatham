@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 215
+verse_start: 21
+verse_end: 29
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_215_21-29.md
+  title: svayamvara_1_215_21-29.md
+---
+
 # Svayaṃvaraparva 1.215.21–29 (The Remaining Marriages and the Wedding Gifts)
 
 > **Chain:** [« prev](#) · **1.215.21–29** · [next »](#) · thread: Svayaṃvaraparva

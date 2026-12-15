@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 224
+verse_start: 21
+verse_end: 32
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_224_21-32.md
+  title: viduragamanarajyalabha_1_224_21-32.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.224.21–32 (Vidura counts the Pāṇḍavas’ strength)
 > **Chain:** [« prev](#) · **1.224.21–32** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

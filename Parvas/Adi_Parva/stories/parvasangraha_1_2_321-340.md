@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 321
+verse_end: 340
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_321-340.md
+  title: parvasangraha_1_2_321-340.md
+---
+
 # Parvasaṅgrahaparva 1.2.321–340 — The Water-Rites, the Book of Peace, and the Book of Precept
 > **Chain:** [« 1.2.301–320](parvasangraha_1_2_301-320.md) · **1.2.321–340** · [1.2.341–360 »](parvasangraha_1_2_341-360.md) · thread: Parvasaṅgrahaparva
 
@@ -352,6 +369,10 @@ _Provenance: Parvasaṅgrahaparva 1.2.321–340 — Kumbhakonam/Southern recensi
 ### Embedding-confirmed resonances [Parvasaṅgrahaparva]
 
 Embedding probes deferred (Sabhā embed server saturated). Structural resonances (all members store verses in this range): 1.2.321 ↔ 1.2.340 (a confession that names the dead son, a revival that restores the living one — both verses answer death with continuation); 1.2.322 ↔ 1.2.325 (the book of grief named, then the book of intellect-enlargement prescribed — diagnosis and remedy adjacent); 1.2.332 ↔ 1.2.337 (remorse at the start of the dharmic consultation, certainty of dharma declared at its close).
+
+### Recension Note
+
+Kumbhakonam (Southern) recension. BORI CE apparatus: 321–325 ↔ BORI CE 1.2.201–205; 326–330 ↔ 1.2.206–210; 331–335 ↔ mixed with 331 KM-only †; 336–340 ↔ BORI CE 1.2.196–199 (drift across recensions). Verse 331 is Kumbhakonam-only † with no even-page Sanskrit recovered, rendered from English per the header apparatus.
 
 ### Pipeline note
 

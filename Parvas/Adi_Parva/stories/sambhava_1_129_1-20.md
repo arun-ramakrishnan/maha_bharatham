@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 129
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_129_1-20.md
+  title: sambhava_1_129_1-20.md
+---
+
 # Saṃbhavaparva 1.129.1–20 (Kuntī Invokes Dharma; Dharma Comes)
 > **Chain:** [« 1.128.61–68](sambhava_1_128_61-68.md) · **1.129.1–20** · [1.129.21–40 »](sambhava_1_129_21-40.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 129, verses 1–20.

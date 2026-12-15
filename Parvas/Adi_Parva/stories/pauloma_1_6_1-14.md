@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 6
+verse_start: 1
+verse_end: 14
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_6_1-14.md
+  title: pauloma_1_6_1-14.md
+---
+
 # Paulomaparva — 1.6.1–14 (Cyavana's Birth; the Curse on Agni)
 > **Chain:** [« 1.5.21–36](pauloma_1_5_21-36.md) · **1.6.1–14** · [1.7.1–20 »](pauloma_1_7_1-20.md) · thread: Paulomaparva
 
@@ -315,4 +332,6 @@ KM 1–4 match BORI CE closely; at verse 5 the KM four-quarter text expands into
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 6 --lo 1 --hi 14` (missing_en=0; missing_sk=[13]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 394/396/398; verse 13's shloka recovered manually from the prior render (OCR marker corrupted). The two earlier merged files (`1.6.1–10`, `1.6.11–14`) had duplicate Recension/resonance blocks and a partial second Story Analysis — consolidated here into one combined section. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis). No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 6 --lo 1 --hi 14` (missing_en=0; missing_sk=[13]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 394/396/398; verse 13's shloka recovered manually from the prior render (OCR marker corrupted). The two earlier merged files (`1.6.1–10`, `1.6.11–14`) had duplicate Recension/resonance blocks and a partial second Story Analysis — consolidated here into one combined section. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis). No commits (operator owns stgit).

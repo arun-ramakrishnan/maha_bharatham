@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 193
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_193_21-40.md
+  title: caitraratha_1_193_21-40.md
+---
+
 # Caitrarathaparva 1.193.21–40 (Vasiṣṭha Frees Kalmāṣapāda; Madayantī's Conception)
 > **Chain:** [« 1.193.1–20](caitraratha_1_193_1-20.md) · **1.193.21–40** · [1.193.41–49 »](caitraratha_1_193_41-49.md) · thread: Adi Parva
 

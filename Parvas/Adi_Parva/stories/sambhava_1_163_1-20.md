@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 163
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_163_1-20.md
+  title: sambhava_1_163_1-20.md
+---
+
 # Saṃbhavaparva 1.163.1–20 (The Night March; Kuntī's Thirst; The Banyan Tree)
 > **Chain:** [« 1.162.61–80](sambhava_1_162_61-80.md) · **1.163.1–20** · [1.163.21–40 »](sambhava_1_163_21-40.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 5
+verse_start: 21
+verse_end: 36
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_5_21-36.md
+  title: pauloma_1_5_21-36.md
+---
+
 # Paulomaparva — 1.5.21–36 (The Interrogation of Agni: Truth Under Duress)
 > **Chain:** [« 1.5.1–20](pauloma_1_5_1-20.md) · **1.5.21–36** · [1.6.1–14 »](pauloma_1_6_1-14.md) · thread: Paulomaparva
 
@@ -347,4 +364,6 @@ BORI CE maps KM 21–36 onto CE 1.5.17–32 with several KM-only † units (nota
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 5 --lo 21 --hi 36` (missing_en=0; missing_sk=[31]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 388/390/392; verse 31's shloka recovered manually from the page slice (marker corrupted as in the earlier render). Verse 35's Devanāgarī block cleansed of the previous verse's trailing text that the OCR extractor folded into it. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old Translation/Analysis/Significance schema. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 5 --lo 21 --hi 36` (missing_en=0; missing_sk=[31]; store compare skipped — Vana embed chain holds the shlokas write lock). SK from raw OCR even-pages 388/390/392; verse 31's shloka recovered manually from the page slice (marker corrupted as in the earlier render). Verse 35's Devanāgarī block cleansed of the previous verse's trailing text that the OCR extractor folded into it. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old Translation/Analysis/Significance schema. No commits (operator owns stgit).

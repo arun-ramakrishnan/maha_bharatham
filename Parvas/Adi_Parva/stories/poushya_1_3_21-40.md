@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: poushya
+adhyaya: 3
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/poushya_1_3_21-40.md
+  title: poushya_1_3_21-40.md
+---
+
 # Pauṣyaparva 1.3.21–40 — The Dam, the New Name, and the Boy Who Ate Poison
 > **Chain:** [« 1.3.1–20](poushya_1_3_1-20.md) · **1.3.21–40** · [1.3.41–60 »](poushya_1_3_41-60.md) · thread: Pauṣyaparva
 
@@ -286,8 +303,7 @@ Finally, the text's own fragility is part of the record. The OCR for 1.3.21–25
 
 **What comes next:** [1.3.41–60](poushya_1_3_41-60.md) — the guru forbids even the second alms; Upamanyu eats ārka leaves, loses his sight, and finds the well; the hymn to the Ādityas follows.
 
-## Recension note
-
+### Recension Note
 KM **1.3.21** expands the opening before BORI CE **1.3.19**; the CE mapping for this stretch runs 2→1.3.2, 3→1.3.3, 4–10→1.3.4–10, 11→1.3.11. In this range the OCR apparatus tags mark 21→**CE 1.3.19** and 29/30→**CE 1.3.28/1.3.29**; verses 25–28 carry partial attestation tags (soacciss / powiceiss / pasasam sig only) and verse 27 is vulgate-only. The 33–40 run maps approximately to **CE 1.3.33–38** with drift. No KM-only † markers in this range. Sanskrit verse-markers for 21–25 are duplicated/drifting in the OCR slice; verse 34 has no Sanskrit block; both gaps are flagged inline above.
 
 **Structural resonances (embedding retrieval deferred):**

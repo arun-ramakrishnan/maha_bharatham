@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 127
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_127_1-20.md
+  title: sambhava_1_127_1-20.md
+---
+
 # Saṃbhavaparva 1.127.1–20 (Kuntī's Refusal; the Tale of Vyuṣitāśva and Bhadrā Begun)
 > **Chain:** [« 1.126.41–42](sambhava_1_126_41-42.md) · **1.127.1–20** · [1.127.21–37 »](sambhava_1_127_21-37.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 127, verses 1–20.

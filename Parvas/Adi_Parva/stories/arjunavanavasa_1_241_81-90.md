@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: arjunavanavasa
+adhyaya: 241
+verse_start: 81
+verse_end: 90
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/arjunavanavasa_1_241_81-90.md
+  title: arjunavanavasa_1_241_81-90.md
+---
+
 # Arjunavanavāsaparva 1.241.81–90 (Duties Divided; Dance, Song, and Kṛṣṇa's Departure)
 > **Chain:** [« prev](#) · **1.241.81–90** · [next »](#) · thread: Arjunavanavāsaparva
 
@@ -45,15 +62,15 @@ The range opens at 1.241.81 with Subhadrā — ever intent upon proper arrangeme
 
 **Translation:** _Vaiśampāyana said:_ Having thus instructed both the alms-service and Bhadrā, Madhusūdana departed to the blare of conches and the booming of kettledrums.
 
-**What happens:** It is Vaiśampāyana who carries 1.241.82, on having instructed: “_ Having thus instructed both the”.
+**What happens:** It is Vaiśampāyana who carries 1.241.82, on having instructed: “Having thus instructed both the”.
 
 **Word-by-word:** एवम् (indecl. — thus) · आदिश्य (gerund of आ + √दिश् — having instructed) · भिक्षुं (acc. sg. m. of भिक्षु — the mendicant) · च (indecl. — and) · भद्रां (acc. sg. f. of भद्रा — Bhadrā) · च (indecl. — and) · मधुसूदनः (nom. sg. m. of मधुसूदन — Madhusūdana) · ययौ (printed ययौं, read ययौ; perf. 3 sg. of √या — departed) · शङ्कुप्रणादेन (instr. sg. m. of शङ्कुप्रणाद — to the blare of conches) · भेरीणां (gen. pl. f. of भेरी — of kettledrums) · निस्वनेन (instr. sg. m. of निस्वन — and the booming) · च (indecl. — and)
 
-**Imagery, sound & craft:** The concrete detail is having and instructed: “_ Having thus instructed both the”.
+**Imagery, sound & craft:** The concrete detail is having and instructed: “Having thus instructed both the”.
 
-**The human moment:** The stake for Subhadrā is having instructed itself: “_ Having thus instructed both the”.
+**The human moment:** The stake for Subhadrā is having instructed itself: “Having thus instructed both the”.
 
-**Significance:** Because having instructed is what Subhadrā takes up at 1.241.82 — “_ Having thus instructed both the” — the disguised Arjuna in Subhadrā's apartments cannot turn back: service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
+**Significance:** Because having instructed is what Subhadrā takes up at 1.241.82 — “Having thus instructed both the” — the disguised Arjuna in Subhadrā's apartments cannot turn back: service becomes a screen for wooing: food, attendance and Gada's praise prepare a revelation no one else can make.
 
 ## 1.241.83 [Arjunavanavāsaparva]
 
@@ -197,8 +214,8 @@ What carries the passage is the movement from speech to consequence. Vaiśampāy
 
 ## Character studies
 
-- **Subhadrā** (1.241.81, 1.241.82, 1.241.90) — an actor on stage in these verses: at 1.241.82 the text runs _ Having thus instructed both the alms-service and Bhadrā, Madhusūdana departed to the blare of conches and the booming of kettledrums. — “_ Having thus instructed both the”. In this block having instructed is Subhadrā's to carry.
-- **Vaiśampāyana** (1.241.82, 1.241.84, 1.241.89) — the narrator framing the action: at 1.241.82 the text runs _ Having thus instructed both the alms-service and Bhadrā, Madhusūdana departed to the blare of conches and the booming of kettledrums. — “_ Having thus instructed both the”. In this block having instructed is Vaiśampāyana's to carry.
+- **Subhadrā** (1.241.81, 1.241.82, 1.241.90) — an actor on stage in these verses: at 1.241.82 the text runs Having thus instructed both the alms-service and Bhadrā, Madhusūdana departed to the blare of conches and the booming of kettledrums. — “Having thus instructed both the”. In this block having instructed is Subhadrā's to carry.
+- **Vaiśampāyana** (1.241.82, 1.241.84, 1.241.89) — the narrator framing the action: at 1.241.82 the text runs Having thus instructed both the alms-service and Bhadrā, Madhusūdana departed to the blare of conches and the booming of kettledrums. — “Having thus instructed both the”. In this block having instructed is Vaiśampāyana's to carry.
 
 ## Themes
 

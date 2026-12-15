@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 65
+verse_start: 41
+verse_end: 57
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-12T11:23:27Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_65_41-57.md
+  title: sambhava_1_65_41-57.md
+---
+
 # Saṃbhavaparva 1.65.41–57 (The Gods Descend: Aṃśāvataraṇa)
 > **Chain:** [« 1.65.21–40](sambhava_1_65_21-40.md) · **1.65.41–57** · [1.66.1–20 »](sambhava_1_66_1-20.md) · thread: Saṃbhavaparva
 

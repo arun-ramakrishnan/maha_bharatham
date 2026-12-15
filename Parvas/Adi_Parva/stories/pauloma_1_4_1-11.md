@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: pauloma
+adhyaya: 4
+verse_start: 1
+verse_end: 11
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-06T15:42:56Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/pauloma_1_4_1-11.md
+  title: pauloma_1_4_1-11.md
+---
+
 # Paulomaparva — 1.4.1–11 (The Frame Opens: The Bard Offers, the Sages Defer to Śaunaka)
 > **Chain:** [« 1.3.181–185](poushya_1_3_181-185.md) · **1.4.1–11** · [1.5.1–20 »](pauloma_1_5_1-20.md) · thread: Paulomaparva
 
@@ -254,4 +271,6 @@ KM verse 1 is a vulgate expansion (†) preceding BORI CE 1.4.2; the collation m
 
 ---
 
-**Pipeline note:** Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 4 --lo 1 --hi 11` (missing_en=0; missing_sk=[11]; `mismatch_vs_store=[1..11]` — the store's Sanskrit for ch. 4 was corrected from OCR pages 376/378 and re-applied on 2026-12-07, so translations here follow the md spread and SK follows the raw OCR slice; store compare skipped because the Vana embed chain holds the shlokas write lock). Verse 11's shloka recovered manually from the prior render. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old Translation/Analysis/Significance schema. No commits (operator owns stgit).
+### Pipeline Note
+
+Full EN re-sliced from the md spread via `helpers/render_extract.py --parva 1 --adhyaya 4 --lo 1 --hi 11` (missing_en=0; missing_sk=[11]; `mismatch_vs_store=[1..11]` — the store's Sanskrit for ch. 4 was corrected from OCR pages 376/378 and re-applied on 2026-12-07, so translations here follow the md spread and SK follows the raw OCR slice; store compare skipped because the Vana embed chain holds the shlokas write lock). Verse 11's shloka recovered manually from the prior render. Re-rendered 2026-12-08 to restore the full locked template (all six per-verse layers + combined Story Analysis); the earlier file used the old Translation/Analysis/Significance schema. No commits (operator owns stgit).

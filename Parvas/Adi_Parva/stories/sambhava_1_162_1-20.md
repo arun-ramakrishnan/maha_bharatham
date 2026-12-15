@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 162
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_162_1-20.md
+  title: sambhava_1_162_1-20.md
+---
+
 # Saṃbhavaparva 1.162.1–20 (The False Funeral; Dhṛtarāṣṭra's Crocodile Tears)
 > **Chain:** [« 1.161.21–28](sambhava_1_161_21-28.md) · **1.162.1–20** · [1.162.21–40 »](sambhava_1_162_21-40.md) · thread: Saṃbhavaparva
 

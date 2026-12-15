@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: caitraratha
+adhyaya: 195
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T17:38:14Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/caitraratha_1_195_1-20.md
+  title: caitraratha_1_195_1-20.md
+---
+
 # Caitrarathaparva 1.195.1–20 (Verses 1–20)
 > **Chain:** [« 1.194.21–30](caitraratha_1_194_21-30.md) · **1.195.1–20** · [1.195.21–22 »](caitraratha_1_195_21-22.md) · thread: Adi Parva
 
@@ -16,7 +33,7 @@ Group of verses 1–4 of adhyāya 195.
 
 > श्रीमन्महाभारते आदिपर्व – वैवाहिकपर्व ॥ ॥ १९५तमः अध्यायः – और्वेण राज्ञां चक्षुःप्रदानं पितृभिः क्रोधशमनोपदेशश्च ॥
 
-## ब्राह्मण्युवाच।
+> ब्राह्मण्युवाच।
 
 नाहं गृह्मामि वस्ताता दृष्टीर्नास्मि रुषान्विता। अयं तु भार्गवो नूनमूरुजः कुपितोऽद्य वः
 
@@ -26,7 +43,7 @@ Group of verses 1–4 of adhyāya 195.
 
 **Word-by-word:** श्रीमन्महाभारते (loc. sg. n. — in the blessed Mahābhārata: श्रीमत् + महाभारत) · आदिपर्व (loc. sg. n. — in the Ādiparva: आदि + पर्वन्) · वैवाहिकपर्व (loc. sg. n. — in the Vaivāhikaparva) · १९५तमः (nom. sg. m. — the 195th) · अध्यायः (nom. sg. m. — chapter) · और्वेण (instr. sg. m. — by Aurva) · राज्ञाम् (gen. pl. m. — of kings) · चक्षुःप्रदानम् (nom. sg. n. — granting of sight: चक्षुस् sight + प्रदान granting) · पितृभिः (instr. pl. m. — by the forefathers) · क्रोधशमनोपदेशः (nom. sg. m. — counsel for the calming of anger: क्रोध anger + शमन calming + उपदेश counsel) · च (indecl. — and)
 
-## ब्राह्मण्युवाच।
+> ब्राह्मण्युवाच।
 
 नाहं गृह्मामि वस्ताता दृष्टीर्नास्मि रुषान्विता। अयं तु भार्गवो नूनमूरुजः कुपितोऽद्य वः
 

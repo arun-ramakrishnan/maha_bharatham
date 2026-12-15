@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 101
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_101_1-20.md
+  title: sambhava_1_101_1-20.md
+---
+
 # Saṃbhavaparva 1.101.1–20 (Bharata's Reign; the Sons Sent to Yama; Bhumanyu)
 > **Chain:** [« 1.100.41–42](sambhava_1_100_41-42.md) · **1.101.1–20** · [1.101.21–40 »](sambhava_1_101_21-40.md) · thread: Saṃbhavaparva
 

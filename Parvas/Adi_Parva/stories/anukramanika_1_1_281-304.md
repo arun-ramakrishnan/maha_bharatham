@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 281
+verse_end: 304
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_281-304.md
+  title: anukramanika_1_1_281-304.md
+---
+
 # 1.1.281–304 — Anukramaṇikāparva: The Merits of the Chapter and the Etymology of Mahābhārata
 > **Chain:** [« 1.1.261–280](anukramanika_1_1_261-280.md) · **1.1.281–304** · [1.2.1–20 »](parvasangraha_1_2_1-20.md) · thread: Anukramaṇikāparva
 
@@ -464,10 +481,14 @@ Then the myth of the weighing: the gods set the four Vedas (with their mysteries
 
 **What comes next:** none — this is the end of the section. With the etymology, the colophon, and the parva-conclusion verse, chapter 1 of the Adi Parva — the *Anukramaṇikāparva* — closes here at 1.1.304. The recital continues in the next chapter, the *Parvasaṅgraha* (1.2), which enumerates the contents of the eighteen parvas and the measure of the armies (akṣauhiṇī).
 
-**Recension note:** BORI CE attests 282–290, 291, 293–298, 300 (partial), 301–302; KM-only † units: 281a, 292, 299, 300a, 303, 304. Half-śloka phase shift across 292–300 (KM inserts 292; BORI condenses the weighing into 1.1.208).
+### Recension Note
+
+BORI CE attests 282–290, 291, 293–298, 300 (partial), 301–302; KM-only † units: 281a, 292, 299, 300a, 303, 304. Half-śloka phase shift across 292–300 (KM inserts 292; BORI condenses the weighing into 1.1.208).
 
 **Embedding-confirmed resonances:**
 - 1.1.283–285 (Vāsudeva as truth/ambrosia/Supreme Brahman) ↔ 1.79.23 and 1.5.1 (the hymn-like praise registers cluster around the same vocabulary of *sanātana*, *paramam*, *jyotiḥ*).
 - 1.1.302 (no act is a defilement, only the tainted intention) ↔ 1.5.31–36 (Agni's dilemma: he accepts the curse rather than taint his truth — the same intentionalist logic).
 
-**Pipeline note (quotes added 2026-12-09 from shlokas.duckdb; 297/302 gloss typos fixed):** Sanskrit for 281–304 recovered from OCR pages 116–124 (even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len across adjacent verses) — all 24 verses re-split and updated. BORI CE mapping per apparatus; KM-only † flagged. ch.1 (Anukramaṇikāparva) now fully covered: 1.1.1–304 ✅.
+### Pipeline Note (quotes added 2026-12-09 from shlokas.duckdb; 297/302 gloss typos fixed)
+
+Sanskrit for 281–304 recovered from OCR pages 116–124 (even_0114-0128.txt); DB rows had concatenated pairs (identical sk_len across adjacent verses) — all 24 verses re-split and updated. BORI CE mapping per apparatus; KM-only † flagged. ch.1 (Anukramaṇikāparva) now fully covered: 1.1.1–304 ✅.

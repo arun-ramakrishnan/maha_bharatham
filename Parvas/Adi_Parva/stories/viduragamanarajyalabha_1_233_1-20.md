@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: viduragamanarajyalabha
+adhyaya: 233
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/viduragamanarajyalabha_1_233_1-20.md
+  title: viduragamanarajyalabha_1_233_1-20.md
+---
+
 # Vidurāgamanarājyalābhaparva 1.233.1–20 (Peace at Indraprastha, and Dharma Supreme)
 > **Chain:** [« prev](#) · **1.233.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
 

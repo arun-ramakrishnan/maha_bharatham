@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 122
+verse_start: 1
+verse_end: 20
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_122_1-20.md
+  title: sambhava_1_122_1-20.md
+---
+
 # Saṃbhavaparva 1.122.1–20 (Bhīṣma Woos Mādrī for Pāṇḍu)
 > **Chain:** [« 1.121.1–14](sambhava_1_121_1-14.md) · **1.122.1–20** · [1.122.21–40 »](sambhava_1_122_21-40.md) · thread: Saṃbhavaparva
 Source: Adi Parva, Kumbhakonam (Southern) study edition, adhyāya 122, verses 1–20.

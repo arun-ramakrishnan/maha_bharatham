@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: svayamvara
+adhyaya: 201
+verse_start: 21
+verse_end: 24
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-14T09:09:12Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/svayamvara_1_201_21-24.md
+  title: svayamvara_1_201_21-24.md
+---
+
 # Svayaṃvaraparva 1.201.21–24 (The Kings Assemble and the Princess Is Told to Choose the Archer)
 > **Chain:** [« prev](#) · **1.201.21–24** · [next »](#) · thread: Svayaṃvaraparva
 

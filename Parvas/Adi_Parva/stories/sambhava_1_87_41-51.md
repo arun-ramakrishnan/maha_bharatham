@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 87
+verse_start: 41
+verse_end: 51
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_87_41-51.md
+  title: sambhava_1_87_41-51.md
+---
+
 # Saṃbhavaparva 1.87.41–51 (Śibi's Virtues; Yayāti Reveals Himself; Truth)
 > **Chain:** [« 1.87.21–40](sambhava_1_87_21-40.md) · **1.87.41–51** · [1.88.1–19 »](sambhava_1_88_1-19.md) · thread: Saṃbhavaparva
 

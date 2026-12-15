@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 105
+verse_start: 1
+verse_end: 18
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T08:55:32Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_105_1-18.md
+  title: sambhava_1_105_1-18.md
+---
+
 # Saṃbhavaparva 1.105.1–18 (Seven Sons Drowned; the Eighth Spared; Gaṅgā Revealed)
 > **Chain:** [« 1.104.1–17](sambhava_1_104_1-17.md) · **1.105.1–18** · [1.106.1–20 »](sambhava_1_106_1-20.md) · thread: Saṃbhavaparva
 

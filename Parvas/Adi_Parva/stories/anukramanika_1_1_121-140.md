@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: anukramanika
+adhyaya: 1
+verse_start: 121
+verse_end: 140
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/anukramanika_1_1_121-140.md
+  title: anukramanika_1_1_121-140.md
+---
+
 # Anukramaṇikāparva — 1.1.121–140 (The Tree's Fruit; the Transmission; the Twin Trees of the Lineage)
 > **Chain:** [« 1.1.101–120](anukramanika_1_1_101-120.md) · **1.1.121–140** · [1.1.141–160 »](anukramanika_1_1_141-160.md) · thread: Anukramaṇikāparva
 
@@ -420,7 +437,9 @@ The third movement is the Pāṇḍavas' origin: Pāṇḍu's conquests, his lov
 
 **What comes next:** the block ends with the Pāṇḍavas' arrival in Hastināpura; the next verses continue their upbringing, their virtues, and the path to the great assemblies — leading to Arjuna's winning of Draupadī, the Rājasūya, and the envy of Duryodhana.
 
-**Recension note:** Mixed attestation: 122, 125, 129–132, 138–140 are BORI CE-attested (with partial-KM hemistichs at 123, 133, 135, 136); 121, 124, 126–128, 134, 137 are KM-only † (App. I No. 1). 137's explicit narration of Pāṇḍu's death is a KM Southern expansion.
+### Recension Note
+
+Mixed attestation: 122, 125, 129–132, 138–140 are BORI CE-attested (with partial-KM hemistichs at 123, 133, 135, 136); 121, 124, 126–128, 134, 137 are KM-only † (App. I No. 1). 137's explicit narration of Pāṇḍu's death is a KM Southern expansion.
 
 **Embedding-confirmed resonances:**
 
@@ -430,4 +449,6 @@ The third movement is the Pāṇḍavas' origin: Pāṇḍu's conquests, his lov
 
 ---
 
-**Pipeline note:** Verses 121–125, 126–127, 132–133, 135, and 136–139 were concatenated in the DB (OCR marker-loss on pages 52–58); verse 131 was missing entirely; 128, 129, 130, 134, 140 clean. Corrected 2026-12-07 by splitting/backfilling from raw OCR (even_0050-0064.txt pages 52/54/56/58). English from md spreads 25–28. BORI CE tags per the edition's apparatus (mixed; see header).
+### Pipeline Note
+
+Verses 121–125, 126–127, 132–133, 135, and 136–139 were concatenated in the DB (OCR marker-loss on pages 52–58); verse 131 was missing entirely; 128, 129, 130, 134, 140 clean. Corrected 2026-12-07 by splitting/backfilling from raw OCR (even_0050-0064.txt pages 52/54/56/58). English from md spreads 25–28. BORI CE tags per the edition's apparatus (mixed; see header).

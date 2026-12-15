@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 92
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T06:55:19Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_92_21-40.md
+  title: sambhava_1_92_21-40.md
+---
+
 # Saṃbhavaparva 1.92.21–40 (The Origin Tale Told; Indra Commissions Menakā)
 > **Chain:** [« 1.92.1–20](sambhava_1_92_1-20.md) · **1.92.21–40** · [1.92.41–57 »](sambhava_1_92_41-57.md) · thread: Saṃbhavaparva
 

@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: parvasangraha
+adhyaya: 2
+verse_start: 241
+verse_end: 260
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-07T03:51:03Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/parvasangraha_1_2_241-260.md
+  title: parvasangraha_1_2_241-260.md
+---
+
 # Parvasaṅgrahaparva 1.2.241–260 — The Books of Udyoga, Bhīṣma, and Droṇa
 > **Chain:** [« 1.2.221–240](parvasangraha_1_2_221-240.md) · **1.2.241–260** · [1.2.261–280 »](parvasangraha_1_2_261-280.md) · thread: Parvasaṅgrahaparva
 

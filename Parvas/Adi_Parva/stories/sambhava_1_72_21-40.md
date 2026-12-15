@@ -1,3 +1,20 @@
+---
+type: story
+parva: adi
+upaparva: sambhava
+adhyaya: 72
+verse_start: 21
+verse_end: 40
+status: stable
+generated:
+  by: render_extract.py/v1
+  at: 2026-12-13T05:39:00Z
+sources:
+- id: story
+  resource: Parvas/Adi_Parva/stories/sambhava_1_72_21-40.md
+  title: sambhava_1_72_21-40.md
+---
+
 # Saṃbhavaparva 1.72.21–40 (The Hand Taken; the Refusal; the Message to Śukra)
 > **Chain:** [« 1.72.1–20](sambhava_1_72_1-20.md) · **1.72.21–40** · [1.72.41–59 »](sambhava_1_72_41-59.md) · thread: Saṃbhavaparva
 
