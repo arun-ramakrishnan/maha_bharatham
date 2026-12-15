@@ -25,6 +25,7 @@ work) and the path to scaling across the whole epic (>50K ślokas).
     `pymupdf4llm` (see §3).
 
 ### Extracted artifacts (all under `/home/arun/Research/sanathanam/Parvas/Adi_Parva/`)
+
 | File | Size | Meaning |
 |---|---|---|
 | `pdf_pipeline/Adhyayas_1_260.md` | 5.98 MB | full `pdf_conv_md.py` markdown, bilingual (Sanskrit even pages with U+FFFD garbage, English prose, apparatus) |
@@ -99,10 +100,12 @@ range. In the Kumbhakonam edition:
 ## 3. PDF pipeline status (the repo's `pdf_conv_md.py`)
 
 Run:
-```
+
+```bash
 .venv/bin/python3 helpers/pdf/pdf_conv_md.py \
   "<source.pdf>" <outdir> --max-pages 5000
 ```
+
 - `--max-pages 5000` required: default cap is 200; this PDF is 4,523 pages.
 - Local engine `pymupdf4llm` (2.2) handles the odd (English) pages.
 - **Verification FAILED** for the full run:
@@ -116,10 +119,12 @@ Run:
     numbers get mangled. Not a pipeline bug; a font-mapping issue in the
     PDF source.
 - **Fix confirmed**: re-run the Sanskrit-only pages with Indra OCR:
-  ```
+
+  ```bash
   .venv/bin/python3 helpers/pdf/pdf_conv_md.py page100.pdf page100_md \
     --engine indra --no-images
   ```
+
   - `--engine indra` = in-process ONNX Runtime OCR (models ~76 MB, first
     run downloads from HF; `INDRA_OCR_MODEL_DIR` to cache offline).
   - Result: clean Devanāgarī with verse numbers (`॥ २४१ ॥` etc.),
@@ -143,12 +148,12 @@ counts, ~75K in BORI). Plan:
    (Kumbhakonam number + BORI CE number + upaparva + adhyāya +
    Sanskrit text + English text + apparatus). The verify.json already
    gives per-page coverage per unit to catch OCR gaps.
- 3. **Embeddings / search (resolved 2026-12-07)**: hybrid pattern adopted —
-    `helpers/sana_query.py` (semantic + typed-key exact over verses),
-    `helpers/katha_query.py` (semantic over story renders), `helpers/doc_query.py`
-    (lexical v1 over docs), all under the federated `helpers/master_query.py`
-    with `helpers/fresh.py` as the composite freshness gate (`make search-fresh`).
-    (Historical options, kept for provenance:)
+3. **Embeddings / search (resolved 2026-12-07)**: hybrid pattern adopted —
+   `helpers/sana_query.py` (semantic + typed-key exact over verses),
+   `helpers/katha_query.py` (semantic over story renders), `helpers/doc_query.py`
+   (lexical v1 over docs), all under the federated `helpers/master_query.py`
+   with `helpers/fresh.py` as the composite freshness gate (`make search-fresh`).
+   (Historical options, kept for provenance:)
    - Option A: sentence-embeddings over the cleaned verse text (Sanskrit +
      English) in a vector store for semantic recall (repo pattern:
      `helpers/misc/master_query.py` federated index).

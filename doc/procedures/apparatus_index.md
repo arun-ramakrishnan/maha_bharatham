@@ -17,7 +17,7 @@ carry. This procedure owns that corpus: parse → apply → embed → serve.
 Table `apparatus` in `Parvas/database/katha.duckdb` (NOT a new DB — katha_fresh
 rebuilds only `sections`, so apparatus survives story rebuilds):
 
-```
+```text
 parva INT, kind TEXT,          -- chapter | spread | commentary
 adhyaya INT, verse_lo INT, verse_hi INT,
 upaparva TEXT, title TEXT, text TEXT,

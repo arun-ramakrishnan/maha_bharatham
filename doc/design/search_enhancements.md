@@ -401,4 +401,3 @@ matched spread text (was Adi junk under v1 lexical); sana context for
 "Uttanka earrings" back to correct spread 3.105; exact path smoke OK;
 all touched modules compile; total master apparatus query ~2.6 s
 (fold + lexical scan over 16,374 rows is the cost — accepted).
-

@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "story.v1.json",
+  "title": "sanathanam story frontmatter (OKF v0.2)",
+  "description": "Frontmatter contract for Parvas/<Name>_Parva/stories/*.md. COVERAGE.md is the reserved index/log file and stays frontmatter-free.",
+  "type": "object",
+  "required": [
+    "type",
+    "parva",
+    "upaparva",
+    "adhyaya",
+    "verse_start",
+    "verse_end",
+    "status",
+    "generated",
+    "sources"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "const": "story",
+      "description": "Document type; always 'story' for renders under stories/."
+    },
+    "parva": {
+      "type": "string",
+      "enum": ["adi", "sabha", "vana"],
+      "description": "Lowercase parva short name (PARVA_MAP in helpers/parva_io.py)."
+    },
+    "upaparva": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*$",
+      "minLength": 1,
+      "description": "Upaparva slug; must equal the filename prefix."
+    },
+    "adhyaya": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Adhyaya number; must equal the third filename field."
+    },
+    "verse_start": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "First verse number in the range; must equal the lower filename bound."
+    },
+    "verse_end": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Last verse number in the range; must equal the upper filename bound."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "stable", "deprecated"],
+      "description": "OKF lifecycle status (proposal §2.1; explicit key required in v1)."
+    },
+    "generated": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["by", "at"],
+      "description": "Producer of the prose layer (render/extract helper and model id, timestamp).",
+      "properties": {
+        "by": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/v[0-9]+$",
+          "minLength": 1,
+          "description": "Terse producer id, e.g. 'render_extract.py/v1' (no prose)."
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$",
+          "minLength": 1,
+          "description": "ISO-8601 generation timestamp in UTC ('Z' suffix)."
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Source anchor for this story render; exactly the story markdown itself (never scratch/store artifacts).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "resource"],
+        "properties": {
+          "id": {
+            "const": "story",
+            "description": "Stable source id for the story render itself."
+          },
+          "resource": {
+            "type": "string",
+            "pattern": "^Parvas/[A-Za-z0-9_-]+/stories/[A-Za-z0-9_.-]+\\.md$",
+            "minLength": 1,
+            "description": "Repo-relative path to this story markdown (Parvas/<Parva>_Parva/stories/<file>.md)."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Human-readable title for the source."
+          }
+        }
+      }
+    }
+  }
+}

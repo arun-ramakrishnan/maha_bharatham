@@ -10,8 +10,5 @@ Naming: lowercase snake_case, topical, optional `_YYYY_MM_DD` suffix
 
 ## Current live proposals
 
-- `wbw_uniform_rewrite_2026_12_14.md` — corpus-wide per-word Word-by-word
-  rewrite of 328 legacy files (DEFERRED 2026-12-14; more crucial work in
-  flight).
-- `validation_layer_2026_12_14.md` — OKF frontmatter, static checks and
-  md-lint ported from findata-graph (DEFERRED until Ādiparva wrap-up).
+*(none — both 2026-12-14 proposals were executed and archived on
+2026-12-15; see `../archive/README.md`.)*

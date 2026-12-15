@@ -6,6 +6,10 @@ Parvas/database/katha.duckdb. One row per section with parva, file, heading,
 verse_range (parsed from the first heading), text, and a bge-m3 Q8_0
 embedding (served @ :8734).
 
+The story's YAML frontmatter is not section text (sectionize starts at the
+first ## heading); its upaparva and adhyaya are read into per-row columns so
+katha_query can filter on them.  `file` is the header's sources[0].resource.
+
 Usage:
   katha_fresh.py --check         # report drift (exit 0 fresh / 1 stale)
   katha_fresh.py --apply         # full rebuild (drop + recreate; cached embeddings reused)
@@ -33,6 +37,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import embed_cache as ec
 import parva_io
+import validators.frontmatter_schema as fs
 
 HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 ROOT = parva_io.ROOT
@@ -160,6 +165,47 @@ def parse_sections():
     return out
 
 
+def _with_ordinal(rows, file_i, head_i):
+    """Rows keyed (file, heading, n): n = occurrence number in the given order.
+
+    A file may repeat an H2 (speaker lines rendered as headings, 1.195–1.200).
+    Keyed by (file, heading) alone the two sections share one row and the
+    diff never converges — each run sees the other body as the change — so
+    every repeated heading keeps its own section.
+    """
+    out, seen = {}, {}
+    for r in rows:
+        pair = (r[file_i], r[head_i])
+        n = seen.get(pair, 0)
+        seen[pair] = n + 1
+        out[(*pair, n)] = r
+    return out
+
+
+# frontmatter -> index columns (doc/okf/story.v1.json): the two scoping keys
+# katha_query exposes.  The header block itself is never section text.
+META_COLS = ("upaparva", "adhyaya")
+
+
+def story_meta():
+    """{rel: (upaparva, adhyaya)} from each story file's frontmatter header.
+
+    A file with no (or unparsable) frontmatter maps to (None, None); the
+    validation layer's frontmatter contract owns catching that.
+    """
+    out = {}
+    for _parva, rel in discover_stories():
+        fm = fs.parse_frontmatter((ROOT / rel).read_text(encoding="utf-8")) or {}
+        up, adh = fm.get("upaparva"), fm.get("adhyaya")
+        if adh is not None:
+            try:
+                adh = int(adh)
+            except (TypeError, ValueError):
+                raise ValueError(f"{rel}: frontmatter adhyaya is not an integer: {adh!r}") from None
+        out[rel] = (None if up is None else str(up), adh)
+    return out
+
+
 def stored_rows(con):
     """Current index as (parva, file, heading, verse_range, text, embedding)."""
     try:
@@ -185,6 +231,15 @@ def _ensure_text_hash(con):
             "UPDATE sections SET text_hash = ? WHERE id = ?",
             [(_sha(t), i) for t, i in rows],
         )
+
+
+def _ensure_meta_columns(con):
+    """Add the frontmatter columns to an index built before the story headers."""
+    cols = {r[0] for r in con.execute("DESCRIBE sections").fetchall()}
+    if "upaparva" not in cols:
+        con.execute("ALTER TABLE sections ADD COLUMN upaparva VARCHAR")
+    if "adhyaya" not in cols:
+        con.execute("ALTER TABLE sections ADD COLUMN adhyaya INTEGER")
 
 
 def _embed_new(shas_texts, cache, model, label, source=None):
@@ -215,6 +270,7 @@ def build(db_path, cache_path=None):
     if not parsed:
         print("no story files found")
         return 1
+    meta = story_meta()
 
     con = duckdb.connect(str(db_path))
     cache = ec.connect(cache_path)
@@ -235,14 +291,16 @@ def build(db_path, cache_path=None):
             verse_range VARCHAR,
             text VARCHAR,
             text_hash VARCHAR,
-            embedding FLOAT[]
+            embedding FLOAT[],
+            upaparva VARCHAR,
+            adhyaya INTEGER
         )"""
     )
     shas = [ec.text_sha(body) for _p, _r, _h, body in parsed]
     con.executemany(
-        "INSERT INTO sections (id, parva, file, heading, verse_range, text, text_hash) "
-        "VALUES (?, ?, ?, ?, ?, ?, ?)",
-        [(i, p, rel, h, parse_verse_range(h + "\n" + body[:240]), body, shas[i])
+        "INSERT INTO sections (id, parva, file, heading, verse_range, text, text_hash, "
+        "upaparva, adhyaya) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+        [(i, p, rel, h, parse_verse_range(h + "\n" + body[:240]), body, shas[i], *meta[rel])
          for i, (p, rel, h, body) in enumerate(parsed)],
     )
     have = _embed_new(list(zip(shas, [b for _p, _r, _h, b in parsed])), cache, model, "katha",
@@ -259,16 +317,17 @@ def build(db_path, cache_path=None):
 
 
 def update(db_path, cache_path=None):
-    """Incremental refresh: diff by (file, heading); touch only the deltas.
+    """Incremental refresh: diff by (file, heading, occurrence); touch only the deltas.
 
-    Natural key (file, heading) — assumes unique headings per file (the
-    verse-numbered ## headings guarantee this).  Falls back to a full
-    rebuild when there is no usable stored table.
+    Natural key (file, heading, occurrence) — a repeated H2 in one file keeps
+    two sections instead of merging into one row that never settles.  Falls
+    back to a full rebuild when there is no usable stored table.
     """
     parsed = parse_sections()
     if not parsed:
         print("no story files found")
         return 1
+    meta = story_meta()
 
     con = duckdb.connect(str(db_path))
     cache = ec.connect(cache_path)
@@ -276,9 +335,10 @@ def update(db_path, cache_path=None):
 
     try:
         _ensure_text_hash(con)
+        _ensure_meta_columns(con)
         stored_list = con.execute(
-            "SELECT id, parva, file, heading, verse_range, text, text_hash, embedding "
-            "FROM sections"
+            "SELECT id, parva, file, heading, verse_range, text, text_hash, embedding, "
+            "upaparva, adhyaya FROM sections ORDER BY id"
         ).fetchall()
     except duckdb.CatalogException:
         cache.close()
@@ -288,8 +348,10 @@ def update(db_path, cache_path=None):
         cache.close()
         con.close()
         return build(db_path, cache_path)
-    stored = {(r[2], r[3]): r for r in stored_list}
-    new_keys = {(rel, h) for _p, rel, h, _b in parsed}
+    # keyed (file, heading, occurrence): stored rows by id = document order
+    stored = _with_ordinal(stored_list, 2, 3)
+    live = _with_ordinal(parsed, 1, 2)
+    new_keys = set(live)
 
     # seed the cache from every stored vector so unchanged texts hit
     ec.store(cache,
@@ -305,9 +367,9 @@ def update(db_path, cache_path=None):
     next_id = con.execute(
         "SELECT COALESCE(MAX(id), -1) FROM sections").fetchone()[0] + 1
     changed, new = [], []
-    for p, rel, h, body in parsed:
+    for (rel, h, n), (p, _rel, _h, body) in live.items():
         sha = ec.text_sha(body)
-        r = stored.get((rel, h))
+        r = stored.get((rel, h, n))
         if r is None:
             new.append((p, rel, h, body, sha))
         elif r[6] != sha:
@@ -321,9 +383,10 @@ def update(db_path, cache_path=None):
         )
     for j, (p, rel, h, body, sha) in enumerate(new):
         con.execute(
-            "INSERT INTO sections (id, parva, file, heading, verse_range, text, text_hash) "
-            "VALUES (?, ?, ?, ?, ?, ?, ?)",
-            (next_id + j, p, rel, h, parse_verse_range(h + "\n" + body[:240]), body, sha),
+            "INSERT INTO sections (id, parva, file, heading, verse_range, text, text_hash, "
+            "upaparva, adhyaya) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (next_id + j, p, rel, h, parse_verse_range(h + "\n" + body[:240]), body, sha,
+             *meta[rel]),
         )
 
     # embed only changed/new texts; unchanged rows already hold vectors
@@ -345,21 +408,32 @@ def update(db_path, cache_path=None):
     for (i, _t, sha) in nulls:
         con.execute("UPDATE sections SET embedding = ? WHERE id = ?", (have[sha], i))
 
+    # header-only changes: the section text is untouched, so the text diff
+    # above never sees them — sync the frontmatter columns per file
+    stored_meta = {r[2]: (r[8], r[9]) for r in stored.values()}
+    meta_stale = {rel for rel, have in stored_meta.items() if rel in meta and have != meta[rel]}
+    for rel in sorted(meta_stale):
+        con.execute(
+            "UPDATE sections SET upaparva = ?, adhyaya = ? WHERE file = ?",
+            [*meta[rel], rel],
+        )
+
     con.execute("CREATE INDEX IF NOT EXISTS idx_sections_file ON sections(file)")
     cache.close()
     con.close()
     print(f"update: -{len(gone)} removed, {len(changed)} changed, {len(new)} new; "
-          f"{len(want)} texts embedded; sections={len(parsed)}", flush=True)
+          f"{len(want)} texts embedded; {len(meta_stale)} files meta-synced; "
+          f"sections={len(parsed)}", flush=True)
     return 0
 
 
 def check():
     """Content-aware drift check: live re-parse vs stored sections.
 
-    Fresh = every live section (file, heading) is stored with identical text
-    and there are no vanished sections.  Embedding coverage is reported but
-    does not gate here (a changed section re-embeds on --update via the
-    embed cache).
+    Fresh = every live section (file, heading) is stored with identical text,
+    there are no vanished sections, and every stored file's upaparva/adhyaya
+    match its live frontmatter.  Embedding coverage is reported but does not
+    gate here (a changed section re-embeds on --update via the embed cache).
     """
     if not KATHA_DB.exists():
         print(f"katha index missing ({KATHA_DB})")
@@ -374,23 +448,42 @@ def check():
         print(f"REFUSED: duckdb writer lock held ({e})")
         return 1
     try:
-        rows = con.execute("SELECT file, heading, text, embedding FROM sections").fetchall()
+        cols = {r[0] for r in con.execute("DESCRIBE sections").fetchall()}
+        has_meta = all(c in cols for c in META_COLS)
+        # a pre-header index has no meta columns: read NULLs so every file
+        # reports as drifted instead of crashing the gate.  The vector
+        # itself is never needed here — only whether it exists.
+        meta_sql = ", upaparva, adhyaya" if has_meta else ", NULL, NULL"
+        rows = con.execute(
+            f"SELECT file, heading, text, embedding IS NOT NULL{meta_sql} "
+            "FROM sections ORDER BY id"
+        ).fetchall()
     except duckdb.CatalogException:
         print("sections table missing")
         return 1
     finally:
         con.close()
-    stored = {(r[0], r[1]): (r[2], r[3]) for r in rows}
-    live = {(rel, h): body for _p, rel, h, body in parsed}
+    # same key as update(): (file, heading, occurrence), document order
+    stored = _with_ordinal(rows, 0, 1)
+    live = _with_ordinal(parsed, 1, 2)
     new = [k for k in live if k not in stored]
     gone = [k for k in stored if k not in live]
-    changed = [k for k in live if k in stored and stored[k][0] != live[k]]
-    emb = sum(1 for k in live if k in stored and stored[k][1] is not None)
+    changed = [k for k in live if k in stored and stored[k][2] != live[k][3]]
+    emb = sum(1 for k in live if k in stored and stored[k][3])
+    # frontmatter drift: a header edit leaves the section text identical, so
+    # it needs its own comparison, per file
+    live_meta = story_meta()
+    stored_meta = {r[0]: (r[4], r[5]) for r in rows}
+    meta_drift = sum(
+        1 for rel in live_meta if rel in stored_meta and stored_meta[rel] != live_meta[rel]
+    )
     print(f"sections: live={len(live)} stored={len(stored)} new={len(new)} "
-          f"gone={len(gone)} changed={len(changed)} embedded={emb}")
-    if new or gone or changed or emb < len(stored):
+          f"gone={len(gone)} changed={len(changed)} meta_drift={meta_drift} "
+          f"embedded={emb}")
+    stale = bool(new or gone or changed or meta_drift or emb < len(stored))
+    if stale:
         print("stale — run katha_fresh --update")
-    return 0 if not (new or gone or changed or emb < len(stored)) else 1
+    return 1 if stale else 0
 
 
 def main():

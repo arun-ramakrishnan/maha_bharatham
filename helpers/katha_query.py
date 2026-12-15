@@ -8,14 +8,23 @@ exists verbatim in the source.
 
 Modes:
   katha_query.py "<text>"      hybrid top-k section retrieval (default):
-                               bge semantic + lexical term-overlap, RRF-fused
+                                bge semantic + lexical term-overlap, RRF-fused
   katha_query.py --exact "Agni"  lexical substring match (no fuzzy fallback)
-  katha_query.py --list        list indexed files + sections
-  katha_query.py --stats       index status: rows, embedded, stale
+  katha_query.py --list        list indexed files + sections (with a
+                                --upaparva/--adhyaya/--file scope: one line
+                                per story file)
+  katha_query.py --stats       index status: rows, embedded, header columns
   katha_query.py --topk N      semantic mode result count (default 8)
   katha_query.py --parva N     filter by parva (default all)
+  katha_query.py --upaparva N  filter by the story header's upaparva
+  katha_query.py --adhyaya N   filter by the story header's adhyaya
+  katha_query.py --file TEXT   filter by a path fragment of the story file
+                                (its full path == the header's sources[0].resource)
 
-Exit codes: 0 ok; 1 index missing ifstale; 2 usage error.
+The header/path filters work in every mode and combine.
+
+Exit codes: 0 ok; 1 index missing, no --exact hit, or a header filter on an
+index built before the story headers; 2 usage error.
 """
 import argparse
 import re
@@ -37,6 +46,11 @@ HTTP_URL = "http://127.0.0.1:8734/v1/embeddings"
 ROOT = parva_io.ROOT
 KATHA_DB = ROOT / "Parvas" / "database" / "katha.duckdb"
 MISSING_HINT = "run `katha_fresh.py --apply` to build the index"
+# story-header columns promoted onto every section row by katha_fresh
+# (doc/okf/story.v1.json); an index built before the headers lacks them
+META_COLS = ("upaparva", "adhyaya")
+META_HINT = ("this index predates the story-header columns — run "
+             "`katha_fresh.py --update` (or `make katha-fresh`), then retry")
 
 # hybrid fusion constants — sana_query.py parity (RRF over a bge semantic
 # leg and a lexical term-overlap leg; lexical carries exact-name queries,
@@ -73,6 +87,58 @@ def embed_http(texts):
     return np.array([d["embedding"] for d in r.json()["data"]])
 
 
+def _scope(parva, upaparva=None, adhyaya=None, filesub=None):
+    """Optional scope as (conditions, params); AND-join the conditions."""
+    conds, params = [], []
+    for cond, val in (
+        ("parva = ?", parva),
+        ("upaparva = ?", upaparva),
+        ("adhyaya = ?", adhyaya),
+        ("file ILIKE ?", f"%{filesub}%" if filesub else None),
+    ):
+        if val:
+            conds.append(cond)
+            params.append(val)
+    return conds, params
+
+
+def _scope_label(conds, params):
+    """Human-readable scope for result lines, e.g. `upaparva=svayamvara`."""
+    out = []
+    for c, v in zip(conds, params, strict=True):
+        key = c.split()[0]
+        out.append(f"file~{v.strip('%')}" if key == "file" else f"{key}={v}")
+    return ", ".join(out)
+
+
+def _has_meta_cols(db):
+    """True once the index carries the story-header columns."""
+    cols = {r[0] for r in db.execute("DESCRIBE sections").fetchall()}
+    return all(c in cols for c in META_COLS)
+
+
+def _meta_ready(db, conds):
+    """False (after printing the hint) when a header filter meets an old index."""
+    if _has_meta_cols(db) or not any(c.startswith(META_COLS) for c in conds):
+        return True
+    print(META_HINT)
+    return False
+
+
+def _report_empty(db, conds, params):
+    """Footer for a scoped query whose SCOPE itself matches no section."""
+    where = " AND ".join(conds)
+    if not conds or db.execute(
+        f"SELECT COUNT(*) FROM sections WHERE {where}", params
+    ).fetchone()[0]:
+        return
+    print(f"the scope itself matches nothing: {_scope_label(conds, params)}")
+    if _has_meta_cols(db):
+        ups = [r[0] for r in db.execute(
+            "SELECT DISTINCT upaparva FROM sections ORDER BY 1").fetchall()]
+        print(f"indexed upaparvas ({len(ups)}): " + ", ".join(ups))
+
+
 def cmd_stats():
     if not KATHA_DB.exists():
         print(f"katha index missing ({KATHA_DB})\n{MISSING_HINT}")
@@ -84,43 +150,74 @@ def cmd_stats():
     print(f"sections       : {total}")
     print(f"embedded (vec) : {emb}")
     print(f"story files    : {files}")
+    if _has_meta_cols(db):
+        ups, adhs = db.execute(
+            "SELECT COUNT(DISTINCT upaparva), COUNT(DISTINCT adhyaya) FROM sections"
+        ).fetchone()
+        print(f"header cols    : upaparva {ups} distinct, adhyaya {adhs} distinct")
+    else:
+        print(f"header cols    : missing ({META_HINT})")
     db.close()
     return 0
 
 
-def cmd_list(parva):
+def cmd_list(parva, upaparva=None, adhyaya=None, filesub=None):
     db = db_connect()
-    sql = "SELECT file, heading, verse_range FROM sections"
-    if parva:
-        sql += " WHERE parva = ?"
-    rows = db.execute(sql, [parva] if parva else []).fetchall()
-    cur = None
-    for f, h, vr in rows:
-        if f != cur:
-            print(f"\n# {f}")
-            cur = f
-        print(f"  {h}  {vr or ''}")
+    conds, params = _scope(parva, upaparva, adhyaya, filesub)
+    if not _meta_ready(db, conds):
+        db.close()
+        return 1
+    where = (" WHERE " + " AND ".join(conds)) if conds else ""
+    if upaparva or adhyaya or filesub:
+        # a header/path scope is a browsing request: one line per story file
+        rows = db.execute(
+            f"SELECT file, COUNT(*) FROM sections{where} GROUP BY file ORDER BY file",
+            params,
+        ).fetchall()
+        for f, n in rows:
+            print(f"{f}  ({n} sections)")
+        _report_empty(db, conds, params)
+    else:
+        rows = db.execute(
+            f"SELECT file, heading, verse_range FROM sections{where} ORDER BY file, id",
+            params,
+        ).fetchall()
+        cur = None
+        for f, h, vr in rows:
+            if f != cur:
+                print(f"\n# {f}")
+                cur = f
+            print(f"  {h}  {vr or ''}")
     db.close()
     return 0
 
 
-def cmd_exact(term, parva):
+def cmd_exact(term, parva, upaparva=None, adhyaya=None, filesub=None):
     db = db_connect()
-    sql = "SELECT file, heading, verse_range, text FROM sections WHERE text ILIKE ?"
-    params = [f"%{term}%"]
-    if parva:
-        sql += " AND parva = ?"
-        params.append(parva)
-    sql += " ORDER BY file, heading LIMIT 20"
-    rows = db.execute(sql, params).fetchall()
+    conds, params = _scope(parva, upaparva, adhyaya, filesub)
+    if not _meta_ready(db, conds):
+        db.close()
+        return 1
+    where = " WHERE text ILIKE ?" + "".join(f" AND {c}" for c in conds)
+    params = [f"%{term}%", *params]
+    n = db.execute(f"SELECT COUNT(*) FROM sections{where}", params).fetchone()[0]
+    rows = db.execute(
+        f"SELECT file, heading, verse_range, text FROM sections{where} "
+        "ORDER BY file, id LIMIT 20",
+        params,
+    ).fetchall()
     if not rows:
         print(f"not in index: {term}")
+        _report_empty(db, conds, params[1:])
         db.close()
         return 1
     for f, h, vr, text in rows:
         print(f"[{vr or ''}] {f} :: {h}")
         snippet = " ".join(text.split())[:180]
         print(f"  {snippet}")
+    if n > len(rows):
+        print(f"… in {n} sections; showing the first {len(rows)} — "
+              "narrow with --adhyaya / --file")
     db.close()
     return 0
 
@@ -150,29 +247,25 @@ def _rrf_topk(legs, k, wlex=WLEX):
     return sorted(fused.items(), key=lambda kv: (-kv[1], kv[0]))
 
 
-def cmd_semantic(q, k, parva, wlex):
+def cmd_semantic(q, k, parva, wlex, upaparva=None, adhyaya=None, filesub=None):
     db = db_connect()
+    conds, params = _scope(parva, upaparva, adhyaya, filesub)
+    if not _meta_ready(db, conds):
+        db.close()
+        return 1
     vec = embed_http([q])[0]
     ncut = max(k * 5, 40)
+    tail = "".join(f" AND {c}" for c in conds)
     base = ("SELECT parva, file, heading, verse_range, text "
-            "FROM sections WHERE embedding IS NOT NULL")
-    args = []
-    if parva:
-        base += " AND parva = ?"
-        args.append(parva)
-    lex_rows = db.execute(base, args).fetchall()
+            f"FROM sections WHERE embedding IS NOT NULL{tail}")
 
     # semantic leg: SQL-side cosine cut over the same candidate space
     cossql = ("SELECT parva, file, heading, verse_range, text, "
               "list_cosine_similarity(CAST(embedding AS FLOAT[]), ?) AS sim "
-              "FROM sections WHERE embedding IS NOT NULL")
-    cargs = [vec.tolist()]
-    if parva:
-        cossql += " AND parva = ?"
-        cargs.append(parva)
-    cossql += " ORDER BY sim DESC LIMIT ?"
-    cargs.append(ncut)
-    cos_rows = db.execute(cossql, cargs).fetchall()
+              f"FROM sections WHERE embedding IS NOT NULL{tail}"
+              " ORDER BY sim DESC LIMIT ?")
+    cos_rows = db.execute(cossql, [vec.tolist(), *params, ncut]).fetchall()
+    lex_rows = db.execute(base, params).fetchall()
 
     # hybrid fusion (sana_query parity): bge cosine leg + lexical leg
     cos_leg = [(r[1], r[2]) for r in cos_rows]
@@ -186,7 +279,9 @@ def cmd_semantic(q, k, parva, wlex):
     for r in lex_rows:
         meta.setdefault((r[1], r[2]), r)
 
-    print(f"query: {q}  (hybrid: bge :8734 + lexical rrf over {len(lex_rows)} sections)\n")
+    scope = f"  scope: {_scope_label(conds, params)}" if conds else ""
+    print(f"query: {q}{scope}  "
+          f"(hybrid: bge :8734 + lexical rrf over {len(lex_rows)} sections)\n")
     for kx, fscore in fused[:k]:
         _pv, f, h, vr, text = meta[kx]
         sim = sim_by_key.get(kx)
@@ -196,6 +291,8 @@ def cmd_semantic(q, k, parva, wlex):
         snippet = " ".join(text.split())[:240]
         print(f"  {snippet}")
         print()
+    if not fused:
+        _report_empty(db, conds, params)
     db.close()
     return 0
 
@@ -210,18 +307,25 @@ def main():
     ap.add_argument("--wlex", type=float, default=WLEX,
                     help="lexical-leg weight in the RRF fusion (default 2.0)")
     ap.add_argument("--parva", type=int, default=0, help="filter by parva (0=all)")
+    ap.add_argument("--upaparva", metavar="NAME",
+                    help="filter by the story header's upaparva (e.g. svayamvara)")
+    ap.add_argument("--adhyaya", type=int, metavar="N",
+                    help="filter by the story header's adhyaya")
+    ap.add_argument("--file", metavar="TEXT",
+                    help="filter by a path fragment (e.g. svayamvara_1_217_41-45)")
     args = ap.parse_args()
+    scope = (args.upaparva, args.adhyaya, args.file)
 
     if args.stats:
         sys.exit(cmd_stats())
     if args.list:
-        sys.exit(cmd_list(args.parva))
+        sys.exit(cmd_list(args.parva, *scope))
     if args.exact:
-        sys.exit(cmd_exact(args.exact, args.parva))
+        sys.exit(cmd_exact(args.exact, args.parva, *scope))
     if not args.query:
         ap.print_help()
         sys.exit(2)
-    sys.exit(cmd_semantic(args.query, args.topk, args.parva, args.wlex))
+    sys.exit(cmd_semantic(args.query, args.topk, args.parva, args.wlex, *scope))
 
 
 if __name__ == "__main__":

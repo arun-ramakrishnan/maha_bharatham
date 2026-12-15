@@ -1,18 +1,18 @@
 ---
 title: "Corpus-wide per-word Word-by-word rewrite (328 files)"
-status: deferred
+status: executed
 filed: "2026-12-14"
 area: "Parvas/Adi_Parva/stories/ Word-by-word lines; doc/procedures/story_render.md rule 2"
 slices:
   - id: S1
     title: "Roman semicolon-style Word-by-word lines (278 files, 3,924 lines)"
-    status: proposed
+    status: executed 2026-12-15
   - id: S2
     title: "Devanāgarī phrase + EN hybrid Word-by-word lines (58 files, 292 lines)"
-    status: proposed
+    status: executed 2026-12-15
   - id: S3
     title: "Untagged/bare Word-by-word lines found by grammar audit (248 files, 3,902 lines)"
-    status: parked 2026-12-15
+    status: executed 2026-12-15
 ---
 
 # Corpus-wide per-word Word-by-word rewrite (328 files)
@@ -24,6 +24,18 @@ slices:
 Parked deliberately: more crucial work in flight (Ādiparva close-out, one
 `katha_fresh` pass, Sabha Parva setup). Revisit before Sabha renders reach
 batch scale, or whenever corpus consistency becomes a review criterion.
+
+## Update 2026-12-15 — EXECUTED (S3 done)
+
+S3 ran as the Word-by-word v3 rewrite on 2026-12-15: **314 files / 3,981
+Word-by-word line pairs** (sambhava 148, arjunavanavasa, viduragamanarajyalabha,
+khandavadaha, svayamvara, caitraratha, anukramanika + the keeper-tail files),
+every file PASS `helpers/story_check.py`. Landed in the `stories` stgit patch.
+Post-rewrite triage (2026-12-15): grammar-tag coverage 96.4%,
+agree-of-parsed 99.2%, 42 mismatch tokens in 21 files (label-fix pass
+pending). The full-corpus audit re-run is queued behind the in-flight
+katha refresh; a fresh cache-tag audit (GRAMMAR_CACHE_VERSION 5) will
+re-baseline coverage/mismatch for the whole corpus.
 
 ## Update 2026-12-15 — S1/S2 executed, S3 discovered
 

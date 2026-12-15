@@ -137,6 +137,10 @@ the federated `master_query` as the single front door.
 .venv/bin/python3 helpers/sana_query.py --exact 1.6.12 --parva 1
 # semantic top-k on our rendered stories (katha index must be fresh)
 .venv/bin/python3 helpers/katha_query.py "Agni's curse pays off" --topk 5
+# same search scoped to one upaparva / one adhyaya / one story file
+.venv/bin/python3 helpers/katha_query.py "Draupadī" --upaparva svayamvara --topk 5
+.venv/bin/python3 helpers/katha_query.py --list --adhyaya 202
+.venv/bin/python3 helpers/katha_query.py "Draupadī" --file svayamvara_1_202_41-41
 # federated: all legs at once
 .venv/bin/python3 helpers/master_query.py "Agni's curse pays off"
 # composite freshness gate: exit 0 if every leg is fresh

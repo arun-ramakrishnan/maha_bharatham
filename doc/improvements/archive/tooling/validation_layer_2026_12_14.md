@@ -1,21 +1,21 @@
 ---
 title: "Validation layer — OKF frontmatter, static checks, md-lint (port from findata-graph)"
-status: deferred
+status: executed
 filed: "2026-12-14"
 area: "doc/okf/, helpers/validators/, helpers/misc/markdown_lint.py, Makefile"
 slices:
   - id: S1
     title: "OKF story frontmatter schema + keys doc + backfill (666 files)"
-    status: proposed
+    status: executed 2026-12-15
   - id: S2
     title: "static_checks v1 (frontmatter contract, COVERAGE sync, chain links, headings)"
-    status: proposed
+    status: executed 2026-12-15
   - id: S3
     title: "markdown-lint wrapper + Tier-1 stories override"
-    status: proposed
+    status: executed 2026-12-15
   - id: S4
     title: "Makefile story-qa/validate wiring + docs"
-    status: proposed
+    status: executed 2026-12-15
 ---
 
 # Validation layer — OKF frontmatter, static checks, md-lint (port from findata-graph)
@@ -27,6 +27,31 @@ slices:
 (`doc/okf/*.v1.json`, `helpers/validators/{frontmatter_schema,verify_notes,static_checks}.py`,
 `helpers/misc/markdown_lint.py`) and sanathanam's existing
 `helpers/story_check.py` + `helpers/katha_fresh.py` gates.
+
+## Update 2026-12-15 — EXECUTED (S1–S4)
+
+All four slices were built and wired on 2026-12-15:
+
+- **S1** `doc/okf/story.v1.json` + `frontmatter_keys.md` (emitted by
+  `frontmatter_schema.py --emit-doc`) + `doc/okf/validation_layer.md`;
+  `backfill_frontmatter.py` wrote the header on all 665 story files
+  (type/parva/upaparva/adhyaya/verse_start/verse_end/status/generated/
+  sources; sources[0] names the story markdown itself) and owns
+  `--normalize-generated` (git first-add author time, UTC ISO `Z`).
+- **S2** `helpers/validators/static_checks.py` (frontmatter contract,
+  COVERAGE sync, chain links, note-heading levels, lint overlap) with
+  `--full` corpus mode; `normalize_headings.py` demoted the note
+  headings (Pipeline/Recension) to H3.
+- **S3** `helpers/misc/markdown_lint.py` (pinned markdownlint-cli2,
+  cache sidecar) with a Tier-1 stories override.
+- **S4** `make story-qa` / `make validate` targets; `make story-qa
+  FULL=1` green on 2026-12-15.
+- Bonus: `katha_fresh.py` promotes `upaparva`/`adhyaya` onto every
+  `sections` row, so the search legs can query them (findata's
+  doc_type/sector pattern).
+
+Headers landed in the `bulk_meta` stgit patch; the tooling in
+`okf_ontology`.
 
 ## 1. Motivation
 

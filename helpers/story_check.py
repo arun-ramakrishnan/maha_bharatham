@@ -177,7 +177,13 @@ def check_file(path):
     for name, pat in BLOCKS:
         if not re.search(pat, text, re.M | re.I):
             missing.append(name)
-    head = "\n".join(text.splitlines()[:6])
+    lines = text.splitlines()
+    if lines and lines[0].strip() == "---":
+        for i in range(1, len(lines)):
+            if lines[i].strip() == "---":
+                lines = lines[i + 1:]
+                break
+    head = "\n".join(lines[:6])
     if "**Chain:**" not in head and "CHAIN" not in missing:
         missing.append("CHAIN")
     nverses = len(HEAD_RE.findall(text))

@@ -1,0 +1,44 @@
+// doc/okf/.markdownlint-cli2.jsonc — markdownlint-cli2 v0.23.2
+// Validation layer S3 (proposal validation_layer_2026_12_14 §2.3).
+// LINT-ONLY: never run --fix (stories are generator co-owned).
+// No "globs" here: corpus globs live in helpers/misc/markdown_lint.py argv.
+{
+  "ignores": [
+    "**/node_modules/**",
+    "**/.venv/**",
+    "**/.cache/**",
+    "**/.git/**",
+    "db-backups/**",
+    "Parvas/database/**"
+  ],
+  "noBanner": true,
+  "noProgress": true,
+  "config": {
+    "default": true,
+    "MD004": false,
+    "MD013": false,
+    "MD022": false,
+    "MD029": false,
+    "MD032": false,
+    "MD036": false,
+    "MD033": false,
+    "MD060": false,
+    "MD050": "asterisk",
+    "MD055": "leading_and_trailing",
+    "MD024": { "siblings_only": true },
+    "MD025": { "front_matter_title": "" }
+  },
+  "overrides": [
+    {
+      "filter": ["Parvas/*/stories/**/*.md"],
+      "combine": "replace",
+      "config": {
+        "default": false,
+        "MD018": true,
+        "MD037": true,
+        "MD047": true,
+        "MD056": true
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@ For the next agent session: follow this file top to bottom.
 - The source edition is the **bilingual Kumbhakonam (Southern) facing-page
   study edition**: even pages = Sanskrit (Devanāgarī), odd pages = English,
   verse-by-verse BORI CE collation in the apparatus.
-- **Main source base**: https://itihasa.io/mahabharata (the AI-assisted
+- **Main source base**: <https://itihasa.io/mahabharata> (the AI-assisted
   study edition that generates these PDFs; colophon credits Gemini Neon /
   itihasa.io). This repo's inputs are the downloaded PDFs of that edition,
   one per parva.
@@ -43,10 +43,12 @@ For the next agent session: follow this file top to bottom.
 - **Even (Sanskrit) pages will extract as U+FFFD garbage** with the local
   engine — the font mapping in the PDF is broken. Do NOT use the local text
   layer for Sanskrit. Use Indra OCR over even pages:
+
   ```bash
   .venv/bin/python3 helpers/pdf/pdf_conv_md.py <evenpage>.pdf <out> \
     --engine indra --no-images
   ```
+
 - Full even-page OCR: `ocr_all_even.py` (batch, resumable 8-page chunks) →
   `ocr_sanskrit/even_*.txt`.
 
@@ -79,6 +81,7 @@ For the next agent session: follow this file top to bottom.
   the parva already has embedded rows unless `--force`), filling
   `english_folded` inline; `sanskrit` + `embedding` start NULL.
 - Verify row count against the edition's claim:
+
   ```bash
   python3 helpers/sana_query.py --parva 2 --status
   ```
@@ -416,7 +419,7 @@ Lessons:
   Detector: next-verse bleed tier added — a gloss sitting in the
   same-adhyāya v+1 SK cell is `near`, not mismatch (EN cells resliced at
   verse boundaries carry the next verse's translation; e.g. EN 1.70.31
-  carries v32's _agnihotra_ gloss) — SELFTEST 8/8, fingerprint
+  carries v32's *agnihotra* gloss) — SELFTEST 8/8, fingerprint
   `bfd61daacaa8`→`5e68d8003a59`. Baseline re-adopted
   (`doc/ingest_baseline.json`): P1 `dup_groups` 8→9 (the new group
   1.56.5/1.58.5 is KM genuinely repeating the verse — EN 1.58.5 witnesses
@@ -483,7 +486,7 @@ Lessons:
   (operator: "proceed with repairs first"): 26 + 3 READING rows
   (pauloma ch-7 EN-witnessed garbles incl. वहिः→वह्निः,
   द्धान्ता लोकाख्योऽनघाः→भ्रान्ता लोकास्त्रयोऽनघाः; full-cell fills
-  1.7.14 + 1.13.10; U+FFFD 1.1.142; `## `-polluted sanskrit stripped in
+  1.7.14 + 1.13.10; U+FFFD 1.1.142; `##`-polluted sanskrit stripped in
   17 cells; embedded newlines collapsed 1.2.164/1.77.11/1.79.11),
   `embedding_missing=0` re-embed after each. Blockquote re-sync:
   `helpers/render_resync.py` (audit/resync; scanner stops at `> **`

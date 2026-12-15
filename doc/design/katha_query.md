@@ -26,16 +26,24 @@ Use cases:
   `Word-by-word` / `Craft` / `The human moment` / `Significance`, Story Analysis,
   Recension note, Embedding resonances, Pipeline note). One row per markdown
   heading (##-level section), with the section text.
+- Row identity for the incremental refresh: `(file, heading, occurrence)`.
+  A repeated H2 in one file stays two sections instead of collapsing into one
+  row that never settles (2026-12-15: six files of Ādiparva 1.195–1.200 had
+  carried Sanskrit speaker lines as H2 headings until `normalize_headings.py`
+  demoted them).
 - Columns in `katha.duckdb`:
 
   | column | type | source |
   |---|---|---|
   | parva | INTEGER | filename/heading parse (`[Anukramaṇikāparva]` etc.) |
-  | file | VARCHAR | relative path under Parvas/ |
+  | file | VARCHAR | relative path under Parvas/ (== the story header's `sources[0].resource`) |
   | heading | VARCHAR | markdown heading text |
   | verse_range | VARCHAR | e.g. `1.1.261–280` parsed from first heading |
   | text | VARCHAR | full section body |
   | embedding | FLOAT[] | bge-m3 Q8_0 @ :8734 |
+  | text_hash | VARCHAR | sha256 of `text` — the incremental diff key |
+  | upaparva | VARCHAR | story header (`doc/okf/story.v1.json`), copied onto every section row |
+  | adhyaya | INTEGER | story header, copied onto every section row |
 
 - Skip: title-only headings, `![[]]` images, empty sections.
 
@@ -43,18 +51,39 @@ Use cases:
 
 `helpers/katha_query.py` (mirrors `sana_query.py` conventions):
 
-```
+```bash
 python3 helpers/katha_query.py "Agni's curse"          # semantic (default)
-python3 helpers/katha_query.py "curse" --exact         # substring/word
-python3 helpers/katha_query.py --list                  # index contents (files + sections)
-python3 helpers/katha_query.py --stats                 # row counts, coverage
-python3 helpers/katha_query.py --parva 1               # filter by parva
-python3 helpers/katha_query.py --rebuild               # rebuild index (long)
-python3 helpers/katha_query.py --check                 # staleness check, exit 1 if stale
+python3 helpers/katha_query.py "curse" --exact         # substring match
+python3 helpers/katha_query.py --list                  # every indexed section, grouped by file
+python3 helpers/katha_query.py --stats                 # row counts, coverage, header columns
+python3 helpers/katha_query.py --parva 1 --upaparva sambhava --adhyaya 145 --file sambhava_1_145_1-20
+                                                       # scope filters: valid in every mode, combinable
+python3 helpers/katha_query.py --list --upaparva svayamvara   # scoped --list: one line per story file
+python3 helpers/katha_fresh.py --update                # incremental refresh (`make katha-fresh`)
+python3 helpers/katha_fresh.py --check                 # staleness check, exit 1 if stale
 ```
 
-Output: ranked hits with `file:heading`, verse_range, similarity, and (optionally)
-a text excerpt via `--expand`.
+Output: ranked hits with `file:heading`, verse_range, similarity, and a text
+snippet. `--exact` prints the first 20 hits in file order and names the total.
+
+### 3a. Header and path scope (2026-12-15)
+
+Story files carry a frontmatter header (`doc/okf/story.v1.json`). The header
+block is never section text, so it is not embedded; two of its keys are copied
+onto every section row instead — the findata-graph `note_search` pattern, where
+each section row repeats the note's `doc_type`/`sector`:
+
+- `upaparva`, `adhyaya` — written by `katha_fresh.py`: `--update` syncs a
+  header-only edit per file with no re-embed, `--apply` writes them on a full
+  rebuild, and `--check` reports header drift as `meta_drift=`.
+- `file` — the full path, identical to the header's `sources[0].resource`;
+  `--file TEXT` filters on a path fragment.
+- `parva` — derived from the directory, as before.
+
+An index built before the headers lacks the two columns: a header filter then
+prints a hint and exits 1 rather than erroring, and `--stats` shows
+`header cols : missing`. `status`, `generated`, `verse_start` and `verse_end`
+are not indexed — `verse_range` already covers the verse bounds.
 
 ## 4. Rebuild / freshness
 

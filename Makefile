@@ -8,7 +8,7 @@ PARVA ?= 0
         bge-server bge-status bge-stop granite-server granite-status granite-stop query exact eval \
         sana-check sana-apply katha-check katha-fresh katha-query embed-gc \
         doc-fresh doc-query master-query search-fresh \
-        ingest-check preflight story-check \
+        ingest-check preflight story-check story-qa validate \
         maint maint-check snapshot db-backup
 
 help:
@@ -32,7 +32,7 @@ help:
 	@echo "  make sana-apply      sana leg fill (embed missing rows via :8734)"
 	@echo "  make katha-check     katha story-index drift report"
 	@echo "  make katha-fresh     katha story-index refresh, incremental by default (APPLY=1 = full rebuild)"
-	@echo '  make katha-query Q="..."  Search story renders'
+	@echo '  make katha-query Q="..."  Search story renders; scope with PARVA=N UPAPARVA=name ADHYAYA=N FILE=path-fragment'
 	@echo "  make preflight       Render-side store gate (cheap census vs baseline; PARVA=N)"
 	@echo "  make doc-fresh       doc leg index rebuild"
 	@echo '  make doc-query Q="..."    Search docs'
@@ -41,6 +41,8 @@ help:
 	@echo "  make search-fresh APPLY=1   Rebuild every stale leg"
 	@echo "  make ingest-check           Post-ingest census gate (NULLs, fragments, dup chunks) vs baseline"
 	@echo "  make story-check            Story-render structural gate: locked template blocks (PARVA=N renders)"
+	@echo "  make story-qa               Fast validation layer: static checks + keys doc + md-lint (FULL=1 corpus)"
+	@echo "  make validate               Pre-commit gate: story-check --changed + katha-check + story-qa"
 	@echo "  make maint                  db_maint (vacuum/analyze + dead-block census) + snapshot"
 	@echo "  make maint-check            Read-only health: dead-block census + ingest gate + katha drift"
 	@echo "  make embed-gc               Evict dead embed-cache rows (report-only; APPLY=1 deletes)"
@@ -100,8 +102,13 @@ katha-fresh: preflight story-check
 katha-check:
 	$(PY) $(H)/katha_fresh.py --check
 
+# header/path scope rides through when set (PARVA=0 = all, as elsewhere)
 katha-query:
-	$(PY) $(H)/katha_query.py "$(Q)"
+	$(PY) $(H)/katha_query.py "$(Q)" \
+		$(if $(filter-out 0,$(PARVA)),--parva $(PARVA),) \
+		$(if $(UPAPARVA),--upaparva $(UPAPARVA),) \
+		$(if $(ADHYAYA),--adhyaya $(ADHYAYA),) \
+		$(if $(FILE),--file "$(FILE)",)
 
 doc-fresh:
 	$(PY) $(H)/fresh.py --apply --legs doc
@@ -120,6 +127,19 @@ ingest-check:
 
 story-check:
 	$(PY) $(H)/story_check.py --parva $(if $(filter 0,$(PARVA)),1,$(PARVA)) $(if $(RANGE),--range $(RANGE),) $(if $(CHANGED),--changed,)
+
+# validation layer (proposal validation_layer_2026_12_14): S1 schema/keys,
+# S2 static checks, S3 md-lint. FULL=1 runs the whole corpus instead of the
+# git dirty scope for static checks / uncached raw md-lint.
+story-qa:
+	$(PY) $(H)/validators/static_checks.py $(if $(FULL),--full,)
+	$(PY) $(H)/validators/frontmatter_schema.py --check-doc
+	$(PY) $(H)/misc/markdown_lint.py $(if $(FULL),--full,)
+
+validate:
+	$(MAKE) story-check CHANGED=1
+	$(MAKE) katha-check
+	$(MAKE) story-qa
 
 # render-side gate: cheap store census (the GATED four), no OCR scan
 preflight:

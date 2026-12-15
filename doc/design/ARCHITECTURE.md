@@ -16,7 +16,7 @@ rendering runbook).
 | Component | Path | Role |
 |---|---|---|
 | vs database | `Parvas/Adi_Parva/adi.duckdb` | single corpus store (duckdb, single-writer) |
-| source base | https://itihasa.io/mahabharata | AI-assisted bilingual Kumbhakonam study edition (PDFs downloaded per parva under `/mnt/scratch/sync/Books/Sanskrit/MahaBharatha/`) |
+| source base | <https://itihasa.io/mahabharata> | AI-assisted bilingual Kumbhakonam study edition (PDFs downloaded per parva under `/mnt/scratch/sync/Books/Sanskrit/MahaBharatha/`) |
 | normalize | `helpers/normalize_verses.py` | md → unified `verses` table (shlokas.duckdb) |
 | sanskrit attach | `helpers/attach_sanskrit.py` | OCR slices → `verses.sanskrit` |
 | embed | `helpers/embed_verses.py` | bge-m3 vecs → `verses.embedding` (backend switch) |
@@ -27,7 +27,7 @@ rendering runbook).
 | query front door | `helpers/sana_query.py` | unified exact+semantic+status CLI (source verses) |
 | refresh | `helpers/sana_fresh.py` | check/apply drift (search-fresh equivalent) |
 | story-render index | `helpers/katha_fresh.py` + `Parvas/katha.duckdb` | section-level index of `stories/*.md` (`sections` table) |
-| story query | `helpers/katha_query.py` | semantic/exact search over rendered stories |
+| story query | `helpers/katha_query.py` | semantic/exact search over rendered stories; scope by parva, upaparva, adhyaya, or file path |
 | doc index | `helpers/fresh.py` + `Parvas/doc_index.duckdb` | `doc_index(path, line_no, line_text)` lexical v1 |
 | doc query | `helpers/doc_query.py` | ILIKE search over doc/design + doc/procedures |
 | federated front door | `helpers/master_query.py` | fans out to sana:katha:doc legs (grouped/--flat) |

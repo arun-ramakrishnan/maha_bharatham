@@ -65,15 +65,32 @@ def process(apply, force=False):
     for idx, (rng, fname) in enumerate(rows):
         path = STORIES / fname
         lines = path.read_text().splitlines(keepends=True)
-        if len(lines) > 1 and "**Chain:**" in lines[1] and not force:
+        body_start = 0
+        if lines and lines[0].strip() == "---":
+            for j in range(1, len(lines)):
+                if lines[j].strip() == "---":
+                    body_start = j + 1
+                    break
+        h1_idx = body_start
+        while h1_idx < len(lines) and not lines[h1_idx].startswith("# "):
+            h1_idx += 1
+        # Chain may sit immediately after H1 or after one blank line.
+        chain_idx = None
+        for j in range(h1_idx + 1, min(h1_idx + 4, len(lines))):
+            if "**Chain:**" in lines[j]:
+                chain_idx = j
+                break
+        if chain_idx is not None and not force:
             continue  # idempotent: nav already present
         nav = chain_line(idx, rows)
-        if len(lines) > 1 and "**Chain:**" in lines[1]:
-            lines[1] = nav  # --force: regenerate stale links
-        elif len(lines) > 1 and lines[1].strip() == "":
-            lines.insert(1, nav)
+        if chain_idx is None:
+            chain_idx = h1_idx + 1
+            if chain_idx < len(lines) and lines[chain_idx].strip() == "":
+                lines[chain_idx] = nav
+            else:
+                lines.insert(chain_idx, "\n" + nav)
         else:
-            lines.insert(1, "\n" + nav)
+            lines[chain_idx] = nav
         missing.append(fname)
         if apply:
             path.write_text("".join(lines))
