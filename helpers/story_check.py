@@ -209,7 +209,7 @@ def _cache_path(parva_dir: Path) -> Path:
     return parva_io.SHLOKAS_DB.parent / "story_check_cache.json"
 
 
-GRAMMAR_CACHE_VERSION = "4"  # bump when audit_grammar.py verdict logic changes
+GRAMMAR_CACHE_VERSION = "5"  # bump when audit_grammar.py verdict logic changes
 
 
 def _grammar_cache_path(parva_dir: Path) -> Path:

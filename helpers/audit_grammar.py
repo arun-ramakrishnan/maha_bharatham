@@ -101,7 +101,7 @@ VERB_CATEGORY_RE = {
     "infinitive": re.compile(r"\binfinitive\b"),
     "inf": re.compile(r"\binf\b\.?"),
 }
-PP_TAGS = {"kta", "ktavatu", "Satf", "SAnac", "kAnac", "Anac", "ktya", "tavyat", "tavya", "yat"}
+PP_TAGS = {"kta", "ktavatu", "Satf", "SAnac", "kAnac", "Anac", "ktya", "kftya", "tavyat", "tavya", "yat"}
 PARTICIPLE_WORDS = ("pp.", "pp ", "ppl", "past participle", "pres. part", "present participle",
                     "pres part", "past part", "fut. part", "future participle", "participle")
 PARTICIPLE_RE = re.compile(
