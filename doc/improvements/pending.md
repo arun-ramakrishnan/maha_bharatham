@@ -3,28 +3,18 @@
 Open items with their revisit triggers; executed work is recorded in
 `completed.md` and, when a proposal existed, in `archive/<area>/`.
 
-- **Corpus grammar audit re-run — DONE 2026-12-15 23:06**: full re-audit
-  under GRAMMAR_CACHE_VERSION 5 (all 665 files recomputed): 106,337
-  scored tokens — agree 88,732, no_parse 15,048, lacuna 1,848, skipped
-  680, limitation 656, mismatch 53; coverage 99.4% (v4 baseline 71.6%),
-  agree-of-parsed 99.21% (98.95%). Triage:
-  `Parvas/database/grammar_audit_triage.json` (untracked).
-
-- **Label-fix pass — 53 mismatches in 30 files + one missed file**: fix
-  the 53 label-edit candidates file by file
-  (`triage.json → label_edit_candidates.by_file`; first entry
-  sambhava_1_128_1-20 "निमित्तकृतम्" expected praTamAviBaktiH), and give
-  sambhava_1_174_21-31 the v3 rewrite (11 Word-by-word lines, 0
-  parseable tags — it slipped through the v3 slice) rather than
-  hand-fixing it. Recorded parser limitations (184 keys covering 656
-  tokens) stay out of the diff.
-
-- **Sabha Parva setup — untouched**: `Parvas/Sabha_Parva/stories/` has
-  only its COVERAGE.md. Render + judge + story_nav pass to follow the
-  Ādiparva pattern once the katha refresh lands.
-
-- **Katha refresh in flight (2026-12-15 night, run 4)**: full re-embed over
-  the header-carrying corpus (batch 57/337, checkpoint 912/5392 at 23:07);
-  log `/mnt/data/tmp/opencode/katha_fresh_20261215_run4.log`, completion
-  marker `/mnt/data/tmp/opencode/katha_fresh_20261215_run4.exit`. After it
-  lands: katha-check, then spot queries over `upaparva`/`adhyaya`.
+- **Sabha Parva story renders — parse layer complete (2026-12-16)**:
+  the store has parva 2 fully ingested — 4,383 verses across 103
+  adhyāyas, Sanskrit attached 4,383/4,383 (16 OCR stragglers fixed
+  today: 13 chunk re-OCRs at 400 DPI plus 9 danda-digit repairs under
+  verse-sequence logic, manifest at
+  `Parvas/Sabha_Parva/ocr_sanskrit/_danda_repair_20261216.json`),
+  embeddings 4,383/4,383, golden eval MRR@10 0.692 (27/30 exact,
+  `Parvas/Sabha_Parva/golden_queries.json`), end-to-end check green
+  (sana_fresh, exact 2.1.1, semantic query). Remaining: the story
+  layer — `Parvas/Sabha_Parva/stories/COVERAGE.md` ranges
+  `2.1.1 … 2.103.*` are all ⏳; render + judge + story_nav per
+  `doc/procedures/story_render.md` (katha picks the stories up
+  automatically once they exist). OCR note: indra-ocr cannot install
+  on CPython 3.15 (no onnxruntime wheel) — OCR runs use the throwaway
+  3.14 venv at `/mnt/data/tmp/opencode/venv-ocr314`.

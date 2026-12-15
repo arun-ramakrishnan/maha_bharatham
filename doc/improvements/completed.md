@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD041 -- first line is intentionally bold metadata, not a heading -->
 
-**Generated**: 2026-12-15
-**Total completed**: 3 items
+**Generated**: 2026-12-16
+**Total completed**: 4 items
 
 > **Note:** Full implementation details, code references, and rationale
 > are in `doc/improvements/archive/` (when archived) or in the trees they
@@ -52,8 +52,8 @@ changed-line pairs), every file PASS `helpers/story_check.py`.
 Full-corpus grammar audit re-run (2026-12-15 23:06, cache tag 5):
 665/665 PASS, coverage 99.4% (v4 baseline 71.6%), agree-of-parsed
 99.21% (98.95%); residual 53 label-edit mismatches in 30 files plus
-one missed file (sambhava_1_174_21-31, 11 lines) — the label-fix pass
-in `doc/improvements/pending.md`.
+one missed file (sambhava_1_174_21-31, 11 lines) — closed by the
+label-fix pass (entry 4).
 
 Proposal:
 `doc/improvements/archive/stories/wbw_uniform_rewrite_2026_12_14.md`
@@ -81,3 +81,33 @@ Headers landed in the `bulk_meta` stgit patch; tooling and docs in
 `okf_ontology`. Proposal:
 `doc/improvements/archive/tooling/validation_layer_2026_12_14.md`
 (status: executed).
+
+---
+
+## 4. Grammar label-fix pass: 53 → 15 mismatches, missed file rewritten
+
+**Date**: 2026-12-16
+**Status**: COMPLETE
+
+The 53 label-edit mismatches in 30 files (triage of the 2026-12-15
+23:06 audit) were cleared by four parallel fix lanes, plus a full v3
+rewrite of sambhava_1_174_21-31 — the one file below the 90% coverage
+gate (0.0% → 100.0%, 160 tagged items, five printed-corrupt forms
+marked). Every fix was verse-first: the translation and Sanskrit
+context judge the label, the parser serves as reference. Typical
+corrections: reduplicated perfects mislabelled aorist (ददौ, जगाम, आप,
+मुमोच), luṅ aorists mislabelled imperfect (अगमत्, अगात्), deliberative
+loṭ forms (करवाम, वसाम, गच्छाम, नृत्याव), liṭ 2 sg. (वेत्थ, आत्थ),
+case/number agreement fixes (महाबाहून् acc. pl., भक्ष्यमाणा sg. f.,
+जीवति locative, शङ्खचक्रगदाधरः nom.), and इयात् retagged as the Epic
+narrative-potential optative of √इ.
+
+Post-pass triage (2026-12-16 07:56): 106,497 scored tokens — coverage
+99.4%, agree-of-parsed 99.25%, coverage_gate 0 files,
+legacy_weak_render 0. The remaining 15 mismatches in 13 files were all
+verse-proven parser-lexicon gaps (स्त्रिया/तस्या Epic genitives,
+वारो/यो sandhi forms, रिरंसू desiderative sg., दुष्कृतिनः gen. pl.,
+निमित्तकृतम् nom. n., …); recorded the same day as 13 new
+`grammar_audit_limitations.json` v2 entries (12
+dictionary_paradigm_homograph, 1 parser_tag_gap; record now 197 keys /
+673 tokens). Final triage: 0 mismatches, 0 label-edit candidates.

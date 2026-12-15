@@ -1,0 +1,50 @@
+{
+ "generated": "2026-12-16T08:25:25",
+ "sources": {
+  "cache": "/home/arun/Research/sanathanam/Parvas/database/grammar_audit_cache.json",
+  "limitations": "/home/arun/Research/sanathanam/Parvas/database/grammar_audit_limitations.json"
+ },
+ "corpus": {
+  "files": 665,
+  "scored_tokens": 106497,
+  "verdicts": {
+   "agree": 88886,
+   "no_parse": 15088,
+   "lacuna": 1850,
+   "skipped": 632,
+   "limitation": 673
+  },
+  "coverage_pct": 99.4,
+  "agree_of_parsed_pct": 99.25
+ },
+ "coverage_gate": {
+  "min_pct": 90.0,
+  "low_coverage_files": 0,
+  "files": []
+ },
+ "limitations": {
+  "record": "/home/arun/Research/sanathanam/Parvas/database/grammar_audit_limitations.json",
+  "keys": 197,
+  "tokens_covered": 673,
+  "by_category": {
+   "parser_tag_gap": 7,
+   "dictionary_paradigm_homograph": 45,
+   "gender_variant": 82,
+   "numeral_or_compound_inflection": 63
+  }
+ },
+ "legacy_weak_render": {
+  "skipped_share_threshold": 0.3,
+  "files": 0,
+  "wbw_lines": 0,
+  "mismatch_tokens": 0,
+  "by_upaparvan": {},
+  "note": "Word-by-word lines lack parseable grammar tags / carry weak-render labels; deferred to the v3 rewrite slice, do not hand-fix."
+ },
+ "label_edit_candidates": {
+  "mismatch_tokens": 0,
+  "files": 0,
+  "by_file": {},
+  "note": "Pending review in step 1 (fix label vs record further parser limitation)."
+ }
+}

@@ -56,6 +56,13 @@ SESSION = requests.Session()
 SESSION.trust_env = False  # localhost servers: never route via env http_proxy
 SESSION.headers.update({"Connection": "close"})
 RETRIES = 5
+# bge-m3 tops out at 8192 tokens (~2.65 chars/token on Devanāgarī-heavy
+# sections); llama-server answers longer input with 400 ("input (9483
+# tokens) is larger than the max context size"), which killed run4 at
+# astika_1_58_1-34 (2026-12-16 00:03). Clip before posting: the few 10k+
+# char sections lose their tails in the vector, query snippets keep the
+# full text.
+EMBED_MAX_CHARS = int(os.environ.get("KATHA_EMBED_MAX_CHARS", "15000"))
 
 
 def discover_stories():
@@ -132,6 +139,10 @@ def embed_texts(texts, batch_no=None, nbatches=None):
     label = f" {batch_no}/{nbatches}" if batch_no is not None else ""
     t0 = time.time()
     for i, text in enumerate(texts):
+        if len(text) > EMBED_MAX_CHARS:
+            print(f"  embed: clipping {len(text)}-char text to {EMBED_MAX_CHARS} "
+                  f"(model context cap 8192 tokens)", flush=True)
+            text = text[:EMBED_MAX_CHARS]
         last_err = None
         for attempt in range(RETRIES):
             try:
