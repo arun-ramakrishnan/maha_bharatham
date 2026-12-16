@@ -1,21 +1,22 @@
 {
- "generated": "2026-12-16T08:25:25",
+ "generated": "2026-12-16T14:26:59",
  "sources": {
   "cache": "/home/arun/Research/sanathanam/Parvas/database/grammar_audit_cache.json",
   "limitations": "/home/arun/Research/sanathanam/Parvas/database/grammar_audit_limitations.json"
  },
  "corpus": {
-  "files": 665,
-  "scored_tokens": 106497,
+  "files": 684,
+  "scored_tokens": 110570,
   "verdicts": {
-   "agree": 88886,
-   "no_parse": 15088,
-   "lacuna": 1850,
-   "skipped": 632,
-   "limitation": 673
+   "agree": 92294,
+   "no_parse": 15627,
+   "lacuna": 1935,
+   "skipped": 664,
+   "limitation": 709,
+   "mismatch": 5
   },
   "coverage_pct": 99.4,
-  "agree_of_parsed_pct": 99.25
+  "agree_of_parsed_pct": 99.23
  },
  "coverage_gate": {
   "min_pct": 90.0,
@@ -24,11 +25,11 @@
  },
  "limitations": {
   "record": "/home/arun/Research/sanathanam/Parvas/database/grammar_audit_limitations.json",
-  "keys": 197,
-  "tokens_covered": 673,
+  "keys": 198,
+  "tokens_covered": 709,
   "by_category": {
    "parser_tag_gap": 7,
-   "dictionary_paradigm_homograph": 45,
+   "dictionary_paradigm_homograph": 46,
    "gender_variant": 82,
    "numeral_or_compound_inflection": 63
   }
@@ -42,9 +43,41 @@
   "note": "Word-by-word lines lack parseable grammar tags / carry weak-render labels; deferred to the v3 rewrite slice, do not hand-fix."
  },
  "label_edit_candidates": {
-  "mismatch_tokens": 0,
-  "files": 0,
-  "by_file": {},
+  "mismatch_tokens": 5,
+  "files": 3,
+  "by_file": {
+   "mantraparva_2_1_1-20.md": [
+    {
+     "token": "त्वत्कृते",
+     "label": "dat. sg. n. of त्वत्कृत",
+     "reason": "expected ['caturTIviBaktiH'] ekavacanam napuMsakaliNgam"
+    }
+   ],
+   "mantraparva_2_2_1-20.md": [
+    {
+     "token": "मूर्धा",
+     "label": "instr. sg. m. of मूर्धन्",
+     "reason": "expected ['tftIyAviBaktiH'] ekavacanam puMlliNgam"
+    }
+   ],
+   "mantraparva_2_13_1-20.md": [
+    {
+     "token": "आसन्",
+     "label": "perf. 3 pl. of √अस्",
+     "reason": "expected liw praTamapuruzaH bahuvacanam"
+    },
+    {
+     "token": "अनुकर्षम्",
+     "label": "printed अनुकर्ष, read अनुकर्षम्; nom. sg. m. of अनुकर्ष",
+     "reason": "expected ['praTamAviBaktiH'] ekavacanam puMlliNgam"
+    },
+    {
+     "token": "आसन्",
+     "label": "perf. 3 pl. of √अस्",
+     "reason": "expected liw praTamapuruzaH bahuvacanam"
+    }
+   ]
+  },
   "note": "Pending review in step 1 (fix label vs record further parser limitation)."
  }
 }

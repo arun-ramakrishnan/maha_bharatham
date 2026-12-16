@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-17",
+ "what": "bulk LLM judge pass over the 23 digvijaya-arc story files (Parvas/Sabha_Parva/stories/digvijayaparva_2_26_1-13 … 2_35_1-20)",
+ "authorized": "user ('go' on the judge pass; 'do wrap open items first' preceded it)",
+ "tool": "helpers/bulk_judge.py --parva 2 --dry-run (self-contained prompts: rubric + store evidence + render); prompts judged by harness reviewer sessions, max 2 concurrent (doc/procedures/story_render.md §8.2); prompts regenerated after every file fix so each verdict judges current text",
+ "tool_fix": "bulk_judge.py evidence fetch had hardcoded parva=1 (every Sabha prompt would judge against Adi verse cells); now derives the parva from the file's parva directory and labels evidence [2.x.y]",
+ "summary": "23/23 PASS. Two files failed first pass and were fixed and re-judged to PASS (fail histories below). No verse-level errors: every finding was a prose-level defect (invented detail, name form, fragment, grouping gap). A verdict holds only while sha256_at_verdict matches the file on disk.",
+ "files": [
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_26_1-13.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d68d94dafe6b1579b6774cd9154a51ebea751a223a12aa9a312166d26b1c67c1"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_27_1-25.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e9c95af3e2536433986bb31e202a9db079e5dd67bb0ed4c5c107b40438059c6c"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_28_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4884fd3a0127b9993c377ec66c36fdc238e2da1b5354ee82c2038bc57d286aba"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_28_21-29.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f866fd4c5b153cf217eed132cea5d94797a58df9c2d4c8c77df9641e824cc842"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_29_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "30ec66841f5fa8013acbd79e75c1b99754dec6232e9174e4ddfd050dfe5db0da"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_29_21-40.md",
+   "verdict": "PASS",
+   "rounds": 3,
+   "fail_history": [
+    "R1: title invented 'the Seven-Limbed Peaks' (no store verse in 2.29.21-40 mentions it) — removed from title",
+    "R2: 'Keturāla' in 17 places vs witnesses केतुमालम्/'Ketumāla' — replaced with Ketumāla, WbW gloss cleaned ('a northern varṣa (varṣa name)')",
+    "R3: Storyline 'the north-and-south Jambū river' unsupported (no verse gives the river's course) — 'north-and-south' removed"
+   ],
+   "sha256_at_verdict": "176ce0b32cbfe6b14843172e744966b99cfc42b778e27d7ea9ee766cd65bd412"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_29_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4ccf7b6fd04264087ee3e92f87eb88b95c643d5a6ec8734c71339e4b57f99ebd"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_29_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d7287aba097d4444230073e8e3a4d50eefecd4ace6132e48e734104605d4910e"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_30_1-16.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "b5330ca6aa8b92eebf4e324b633f6799014b08a8170b2becf8921da6ab248adf"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_31_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "fac0e35a3079dc3615da3104d556a4b89f48a35aa730bece3a924efe0a200ec1"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_31_21-31.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "6edb62c6543b62e13c82a218236b7996631e5d3772d63af008028a88de84ba94"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_32_1-20.md",
+   "verdict": "PASS",
+   "rounds": 2,
+   "fail_history": [
+    "R1: 2.32.3 What-happens invented king 'Karada' (करदम् = 'the tribute-payer', epithet of Dantavakra) — rewritten; Character studies lacked entry/grouping for Yudhiṣṭhira, Sukumāra/Sumitra, Śreṇimat, Kuntibhoja, Vinda/Anuvinda, Mārudha — grouping entry added; 2.32.19 What-happens broken fragment with plural 'challenges them' vs singular तम् — rewritten ('summons its lord to yield')"
+   ],
+   "sha256_at_verdict": "b306df4d89ee8b292c171d397cd2c26ae1652daba4bc9735e34aa85d7609cfa0"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_32_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "d78e59686fc0be8831417e26a47ee69408a15a1d4dca72d90b92dd0fb8524933"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_32_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "4ee3205c0cdb7cd0b00ec1b67460759ef5124df44700def85dd2c7bd85c32d6f"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_32_61-82.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "59d0911899d5a72cfe88f361152f9be7035722611d90407a746f475e430f2526"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_33_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "bbd30e82dcc7d2eadccde0c4075fabc31c66ea8dac51091a7baea67e3c3a7f87"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_33_21-33.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "e49f5c28645ba395a9b73445684ea4274bdaab54ee4111873c9bec6df4836c4b"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_34_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "8ffa7974c01615637bc8f9d7cee564d794b29633e10021194515498c1bf10445"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_34_21-40.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "f7cf38167bf4549ab50562d82509809ed16e6998288f9869ac236e24238df9f0"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_34_41-60.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "24b3d7c68232c669b367edf1f503569f03cb17368a78eaa626ea258ef673cdc4"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_34_61-80.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "22593a5fd12516671a7b4f31e60119a88bd42623e625f66d18e2208e01a6c19e"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_34_81-97.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "387c5e59bc3834862641a558d012169469132e23840147f7c426590d0d056a75"
+  },
+  {
+   "file": "Parvas/Sabha_Parva/stories/digvijayaparva_2_35_1-20.md",
+   "verdict": "PASS",
+   "rounds": 1,
+   "sha256_at_verdict": "390bc9a86538bd110608f3a128a4d0d749e9b8424ef3009e03778a9388b04c34"
+  }
+ ]
+}

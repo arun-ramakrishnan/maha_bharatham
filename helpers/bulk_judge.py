@@ -141,20 +141,31 @@ def file_span(path: Path):
     return int(m.group(1)), int(m.group(2)), int(m.group(3))
 
 
-def build_prompt(path: Path, max_evidence_chars: int = 12000) -> str:
+def parva_for(path: Path, default: int) -> int:
+    """Infer the parva number from a story path's parva directory, else default."""
+    for part in path.parts:
+        m = re.match(r"^(.+)_Parva$", part)
+        if m:
+            for num, names in parva_io.PARVA_MAP.items():
+                if any(n.replace(" ", "_") == m.group(1) for n in names):
+                    return num
+    return default
+
+
+def build_prompt(path: Path, parva: int = 1, max_evidence_chars: int = 12000) -> str:
     text = path.read_text(encoding="utf-8")
     span = file_span(path)
     evidence = []
     if span:
         adh, v1, v2 = span
         try:
-            rows = verse_rows(1, adh, v1, v2)
+            rows = verse_rows(parva, adh, v1, v2)
         except Exception:
             rows = []
         for v, sk, en in rows:
             sk = (sk or "")[:160]
             en = (en or "")[:260]
-            evidence.append(f"[1.{adh}.{v}] SK: {sk} | EN: {en}")
+            evidence.append(f"[{parva}.{adh}.{v}] SK: {sk} | EN: {en}")
         ev = "\n".join(evidence)
         if len(ev) > max_evidence_chars:
             ev = ev[:max_evidence_chars] + "\n…(truncated)"
@@ -222,7 +233,7 @@ def main(argv=None):
     if not files:
         raise SystemExit("no files to judge")
 
-    prompts = {f: build_prompt(f) for f in files}
+    prompts = {f: build_prompt(f, parva_for(f, a.parva)) for f in files}
 
     if a.dry_run:
         a.outdir.mkdir(parents=True, exist_ok=True)

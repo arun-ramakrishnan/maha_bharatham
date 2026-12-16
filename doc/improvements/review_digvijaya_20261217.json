@@ -1,0 +1,514 @@
+{
+ "review": "Digvijaya arc 2.26-2.35 (23 story files) - recorded independent rubric review",
+ "date": "2026-12-17",
+ "rubric": "doc/procedures/story_render.md section 8.1 / 8.1a (rule 10: a verdict is trusted only while sha256 matches the file on disk)",
+ "method": "Read-only reviewer sessions (A: batches 2.26-2.32.20 and 2.34.61-2.35; B: 2.32.21-2.34.60 until its provider usage limit; A then took B batch 3, re-checked all of B's files and gave every final verdict). Reviewers reported findings with fix pairs; the author verified quotes against the store blockquotes, applied pairs by script (each old string must occur exactly once), re-gated with story_check --grammar --no-cache, and had every file re-checked after its fixes. No story file was edited after its final verdict.",
+ "final_summary": {
+  "files": 23,
+  "pass": 22,
+  "pass_with_minor": 1,
+  "fail": 0,
+  "fix_edits_applied": 277
+ },
+ "first_verdict_summary": {
+  "pass": 1,
+  "pass_with_minor": 18,
+  "fail": 4,
+  "block_findings": 8,
+  "block_flagged_doubts": 5,
+  "note": "the 4 FAIL and all 8 BLOCK findings were Reviewer B's first pass on 2.32.21-40 .. 2.33.1-20 (southern-circuit completion claims, a role reversal, missing Character-studies entries, themes without quoted evidence); fixed and re-checked"
+ },
+ "gate_at_record": "story_check --parva 2 --grammar --no-cache: all 23 files PASS, grammar mismatch 0, coverage >= 97.8%; story_nav --check renders missing Chain: 0",
+ "open_items": [
+  "What happens echo (not fixed): 292 of 426 per-verse \"What happens\" lines repeat the Translation line (similarity > 0.9) in the 16 files 2.29.61-80 .. 2.35.1-20 rendered inline through build.py, plus 1 line (v. 55) in 2.29.41-60; the other 6 files have none. Disclosed in each affected file's Pipeline note. Awaiting the user's decision on a rewrite (293 lines in 17 files).",
+  "RESOLVED 2026-12-17 at the user's direction: the four 2.32.11 resonance bullets now read Sahadeva (the verse sits inside Sahadeva's southern digvijaya in both the Vulgate and the CE — 2.32.11 maps to CE 2.28.10 — and its context is the Narmadā/Māhiṣmatī route; \"aśvineya\" alone fits either twin, the context decides). Applied via pairs_AV.json; gate PASS.",
+  "CE 2.28.11: the chunk apparatus maps both 2.32.23 and 2.33.21 (line 2) to CE 2.28.11; both Recension notes say so; not checked against the printed CE text.",
+  "Residual mild rankings the reviewer judged fair reading (e.g. 2.30 \"the moral signature of this circuit\", 2.32 \"most characteristic act\", \"mature instrument\").",
+  "story_nav --check tests only that a Chain line exists, not that its links are correct (three 2.29 files passed with broken links; fixed by hand during this review).",
+  "Pre-existing grammar mismatches outside the arc, not touched: mantraparva_2_11_1-20 (1), 2_14_61-80 (1), 2_17_21-40 (2); jarasandhavadhaparva_2_21_1-20 (1), 2_25_61-80 (1) - all still PASS on coverage."
+ ],
+ "judge_entries": [
+  {
+   "file": "digvijayaparva_2_26_1-13.md",
+   "sha256": "45668378f6f1fe1eb3785df85f51af03255ef38d503ca62f9822a50e88a09686",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS",
+   "first_reviewer": "A",
+   "fix_edits": 0,
+   "fix_detail": {},
+   "what_happens_lines": 13,
+   "what_happens_echo_gt_0_9": 0,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_27_1-25.md",
+   "sha256": "55d993d72bc2605dfc3cc430a0130b63279b3c81a2440804275a3e09c97bb45d",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 4,
+   "fix_detail": {
+    "A1": 4
+   },
+   "what_happens_lines": 25,
+   "what_happens_echo_gt_0_9": 0,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_28_1-20.md",
+   "sha256": "e85bbefa1b5005ac6967fd7dd63357f617e456ae4d2e3bd161327bf792fd205e",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 10,
+   "fix_detail": {
+    "A1": 6,
+    "FN1": 1,
+    "headword": 1,
+    "reverted_reviewer_pairs": 2
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 0,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_28_21-29.md",
+   "sha256": "2fca8fe0b9d07d3b91d1ccfdba99d1f6b828be7c04cabde53c3c4b5ed0690bf4",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 8,
+   "fix_detail": {
+    "A1": 8
+   },
+   "what_happens_lines": 9,
+   "what_happens_echo_gt_0_9": 0,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_29_1-20.md",
+   "sha256": "199d11c2987467a509e9a159a657be20cc8b2ae74fcc47d6e6341302841f5d5b",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 15,
+   "fix_detail": {
+    "A2": 14,
+    "chain": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 0,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_29_21-40.md",
+   "sha256": "b67e3317abf526b7fece393f7a1cf16e7c16c069bd67ce5cc8c773b7c328c708",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 12,
+   "fix_detail": {
+    "A2": 10,
+    "AR1": 2
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 0,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_29_41-60.md",
+   "sha256": "d603ea0fbb1051c85aa17c727474697fdec1a5c31b9071e0f962d5353f4f4045",
+   "verdict": "PASS-WITH-MINOR",
+   "findings": [
+    "doubt: the \"Known gap\" sentence counts 1 of 20 \"What happens\" lines as repeating the Translation (similarity > 0.9); the reviewer counts 3 by a looser reading (vv. 52-54 at 0.75-0.87 similarity). Left as written; not an error in the verse matter."
+   ],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 20,
+   "fix_detail": {
+    "A2": 18,
+    "REC": 1,
+    "chain": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 1,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_29_61-80.md",
+   "sha256": "c7fde1693060a8f4c18c3f92cb89b3788973f6aedf6f4eb542a58c52e14e5e45",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 12,
+   "fix_detail": {
+    "A2": 10,
+    "AR1": 1,
+    "chain": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 20,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_30_1-16.md",
+   "sha256": "f66a6eacac77e943c326c18b9bf18b83e68c73c5499584707e00ae5dfa75c304",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 12,
+   "fix_detail": {
+    "A3": 12
+   },
+   "what_happens_lines": 16,
+   "what_happens_echo_gt_0_9": 14,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_31_1-20.md",
+   "sha256": "027d1bb9fb6102505183c51b71ead5ce7b8953af64fed997376b8179018dde54",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 16,
+   "fix_detail": {
+    "A3": 15,
+    "H2": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 18,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_31_21-31.md",
+   "sha256": "2ce2ab1592c24424b0289f89c27f4866ffc9537276a84b5ab6aadcd09312d103",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 11,
+   "fix_detail": {
+    "A3": 9,
+    "H1": 1,
+    "H2": 1
+   },
+   "what_happens_lines": 11,
+   "what_happens_echo_gt_0_9": 11,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_32_1-20.md",
+   "sha256": "bbb4b24553f9f7825ec7693b8625883b3fd77440632204d217f79bd923f230c7",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 11,
+   "fix_detail": {
+    "A3": 11
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 20,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_32_21-40.md",
+   "sha256": "d2a2f25a6f60b56ec1cf5eb6d240f1a9db7c0aff1f518f812252f0710cd20a8f",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "FAIL",
+   "first_reviewer": "B",
+   "fix_edits": 9,
+   "fix_detail": {
+    "AR2": 2,
+    "B1": 6,
+    "REC": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 19,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_32_41-60.md",
+   "sha256": "885106fde51c76de680b987496cab8cfa7b375644f603a7823693f5a449c9656",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "FAIL",
+   "first_reviewer": "B",
+   "fix_edits": 19,
+   "fix_detail": {
+    "AR2": 4,
+    "B1": 10,
+    "REC": 1,
+    "SPK": 4
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 20,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_32_61-82.md",
+   "sha256": "29c8b398cbba05a124a30ab77a00bcc5f451daf6aa4db8bcc5e1b02a0b236fe8",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "FAIL",
+   "first_reviewer": "B",
+   "fix_edits": 20,
+   "fix_detail": {
+    "B1": 20
+   },
+   "what_happens_lines": 22,
+   "what_happens_echo_gt_0_9": 22,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_33_1-20.md",
+   "sha256": "bb7fac91be4941a36419409619e7efc1fe7f0bbe32a5b417f1c33b840bb7176f",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "FAIL",
+   "first_reviewer": "B",
+   "fix_edits": 14,
+   "fix_detail": {
+    "AR2": 1,
+    "B1": 9,
+    "SPK": 3,
+    "hand": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 19,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_33_21-33.md",
+   "sha256": "e1f48cbd7bbde79b3abb5a94e229cfc4ef92154c492a08d89cfa199f59df3328",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "B",
+   "fix_edits": 12,
+   "fix_detail": {
+    "AR2": 2,
+    "B2": 8,
+    "H2": 1,
+    "REC": 1
+   },
+   "what_happens_lines": 13,
+   "what_happens_echo_gt_0_9": 13,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_34_1-20.md",
+   "sha256": "9b58510eb115d4fe788e88328452bc4e5bc6d8ce3f4b854ac81202e7fea1df43",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "B",
+   "fix_edits": 9,
+   "fix_detail": {
+    "AR2": 1,
+    "B2": 5,
+    "H2": 1,
+    "H3": 2
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 20,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_34_21-40.md",
+   "sha256": "3168b3c74514089b38cc8c112e1cf935c23f928f9dc377a92b53ffcfa33dfeca",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "B",
+   "fix_edits": 10,
+   "fix_detail": {
+    "AR2": 2,
+    "B2": 8
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 19,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_34_41-60.md",
+   "sha256": "34475c71ed8f11861c082a75f6897494034c11696cd948555e7116e139aa148f",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "B",
+   "fix_edits": 16,
+   "fix_detail": {
+    "AR2": 3,
+    "B2": 11,
+    "H2": 1,
+    "H3": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 20,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_34_61-80.md",
+   "sha256": "482ef40c4d22399b49d078524cfeafbca633c8bf51b7f1bc6cf8fbf24702b529",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 11,
+   "fix_detail": {
+    "A4": 10,
+    "AR2": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 20,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_34_81-97.md",
+   "sha256": "3174a120e4d207a5b0d9819f1817166c4c759f1b45e352b2f47754e5f2707a38",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 12,
+   "fix_detail": {
+    "A4": 8,
+    "AR2": 2,
+    "hand": 2
+   },
+   "what_happens_lines": 17,
+   "what_happens_echo_gt_0_9": 17,
+   "changed_since_review_start": true
+  },
+  {
+   "file": "digvijayaparva_2_35_1-20.md",
+   "sha256": "2627fb5cc23c01d291b7eb9e69916e803f67b185b8e2e1885d8794913018def2",
+   "verdict": "PASS",
+   "findings": [],
+   "first_verdict": "PASS-WITH-MINOR",
+   "first_reviewer": "A",
+   "fix_edits": 14,
+   "fix_detail": {
+    "A4": 13,
+    "hand": 1
+   },
+   "what_happens_lines": 20,
+   "what_happens_echo_gt_0_9": 20,
+   "changed_since_review_start": true
+  }
+ ],
+ "echo_by_file": {
+  "digvijayaparva_2_29_41-60.md": [
+   1,
+   20
+  ],
+  "digvijayaparva_2_29_61-80.md": [
+   20,
+   20
+  ],
+  "digvijayaparva_2_30_1-16.md": [
+   14,
+   16
+  ],
+  "digvijayaparva_2_31_1-20.md": [
+   18,
+   20
+  ],
+  "digvijayaparva_2_31_21-31.md": [
+   11,
+   11
+  ],
+  "digvijayaparva_2_32_1-20.md": [
+   20,
+   20
+  ],
+  "digvijayaparva_2_32_21-40.md": [
+   19,
+   20
+  ],
+  "digvijayaparva_2_32_41-60.md": [
+   20,
+   20
+  ],
+  "digvijayaparva_2_32_61-82.md": [
+   22,
+   22
+  ],
+  "digvijayaparva_2_33_1-20.md": [
+   19,
+   20
+  ],
+  "digvijayaparva_2_33_21-33.md": [
+   13,
+   13
+  ],
+  "digvijayaparva_2_34_1-20.md": [
+   20,
+   20
+  ],
+  "digvijayaparva_2_34_21-40.md": [
+   19,
+   20
+  ],
+  "digvijayaparva_2_34_41-60.md": [
+   20,
+   20
+  ],
+  "digvijayaparva_2_34_61-80.md": [
+   20,
+   20
+  ],
+  "digvijayaparva_2_34_81-97.md": [
+   17,
+   17
+  ],
+  "digvijayaparva_2_35_1-20.md": [
+   20,
+   20
+  ]
+ },
+ "post_record_edits": [
+  {
+   "date": "2026-12-17",
+   "trigger": "user (\"ok do rewrite now\")",
+   "what": "per-verse \"What happens\" lines rewritten where they repeated the Translation (293 lines in 17 files); the judge entries below cover the pre-rewrite text (their sha256 pin it)"
+  },
+  {
+   "date": "2026-12-17",
+   "trigger": "user (\"you can also fix item 2\")",
+   "what": "2.32.11 attribution fixed to Sahadeva in the four resonance bullets (files digvijayaparva_2_31_1-20.md, 2_31_21-31.md, 2_33_21-33.md, 2_34_1-20.md)"
+  },
+  {
+   "date": "2026-12-17",
+   "trigger": "rewrite executed (user: \"ok do rewrite now\")",
+   "what": "all 293 echoing per-verse \"What happens\" lines replaced across the 17 files (writer batches 1–4 verified against every verse, 29 author corrections for over-close lines; plus 20 skip-set lines found still echoing at token level, rewritten in-session); final token-level echo check (difflib ratio > 0.9): 0 of 319 What-happens lines in the 17 files; story_check --parva 2 --grammar PASS 23/23 mismatch 0; story_nav --check renders missing Chain: 0; Pipeline-note disclosures in the 17 files changed from \"Known gap, not fixed\" to the rewrite note",
+   "files": "digvijayaparva_2_29_41-60 … 2_35_1-20 (17 files)"
+  },
+  {
+   "date": "2026-12-17",
+   "trigger": "open item (c) wrap (user: \"do wrap open items first\")",
+   "what": "CE 2.28.11 double assignment resolved against the printed CE (GRETIL BORI CE, Tokunaga/Smith): CE 2.28.11 = K 2.32.23 verbatim; K 2.33.21 = CE appended units 2.28.53b@015_0056–0057 (verbatim); apparatus tag at even_0594-0608.txt:64 corrected (backup _pre_ce11fix_even_0594-0608.txt; logged in _store_repairs_20261216.json); Recension notes updated in digvijayaparva_2_32_21-40.md, digvijayaparva_2_33_21-33.md, digvijayaparva_2_33_1-20.md"
+  },
+  {
+   "date": "2026-12-17",
+   "trigger": "open items (d)/(e) wrap (user: \"do wrap open items first\")",
+   "what": "(d) helpers/story_nav.py rewritten: scans all Parvas/*/stories, --check validates chain-link content; corpus normalized via --apply --force (751 chain lines rewritten across Adi+Sabha; » links added, thread labels canonicalized); recheck 0 missing / 0 wrong. (e) grammar triage: 1 label fix (jarasandhavadhaparva_2_21_1-20 औशीनर्याम् acc.→loc.) + 5 limitation entries (grammar_audit_limitations.json now 213); the five files re-gated PASS mismatch=0. Note: pending.md's (e) list said mantraparva_2_25_61-80 — the real file is jarasandhavadhaparva_2_25_61-80."
+  },
+  {
+   "date": "2026-12-17",
+   "trigger": "judge pass (user: \"go\")",
+   "what": "bulk LLM judge pass over the 23 digvijaya arc files: 23/23 PASS (verdicts + sha256-at-verdict in doc/improvements/bulkjudge_digvijaya_20261217.json). Two files failed first pass and were fixed and re-judged: 2_32_1-20 (invented king 'Karada' for करदम् 'tribute-payer'; missing character-studies grouping; broken 2.32.19 fragment) and 2_29_21-40 (three successive prose inventions: 'Seven-Limbed Peaks' in title, 'Keturāla' ×17 vs केतुमालम्, invented 'north-and-south' Jambū river direction). bulk_judge.py bug fixed en route: evidence fetch hardcoded parva=1 → now derives parva from the file directory. NOTE: the sha256 values in the rubric-review judge_entries below are pre-judge-pass hashes; use bulkjudge_digvijaya_20261217.json for current hashes."
+  }
+ ]
+}

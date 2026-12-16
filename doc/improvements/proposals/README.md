@@ -10,5 +10,7 @@ Naming: lowercase snake_case, topical, optional `_YYYY_MM_DD` suffix
 
 ## Current live proposals
 
-*(none — both 2026-12-14 proposals were executed and archived on
-2026-12-15; see `../archive/README.md`.)*
+- `ocr_python315_onnxruntime_2026_12_16.md` — unblock indra-ocr on
+  CPython 3.15 (onnxruntime cp315 wheels); blocked upstream on
+  microsoft/onnxruntime#33271 / PR #33359. Interim: side venv
+  `venv-ocr314`.
