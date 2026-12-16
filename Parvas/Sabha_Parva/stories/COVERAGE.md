@@ -26,228 +26,228 @@ Recension note / Embedding-confirmed resonances).
 ## Adhyay 1 Mantraparva — Opening with the traditional invocation to Nārāyaṇa, Nara, and Sarasvatī, … (32)
 | Range | Status | File |
 |---|---|---|
-| 2.1.1–20 | ⏳ | mantraparva_2_1_1-20.md |
-| 2.1.21–32 | ⏳ | mantraparva_2_1_21-32.md |
+| 2.1.1–20 | ✅ | mantraparva_2_1_1-20.md |
+| 2.1.21–32 | ✅ | mantraparva_2_1_21-32.md |
 
 ## Adhyay 2 Mantraparva — Having dwelt happily at Khāṇḍavaprastha, Kṛṣṇa longs to behold his father … (40)
 | Range | Status | File |
 |---|---|---|
-| 2.2.1–20 | ⏳ | mantraparva_2_2_1-20.md |
-| 2.2.21–40 | ⏳ | mantraparva_2_2_21-40.md |
+| 2.2.1–20 | ✅ | mantraparva_2_2_1-20.md |
+| 2.2.21–40 | ✅ | mantraparva_2_2_21-40.md |
 
 ## Adhyay 3 Mantraparva — Maya asks Arjuna’s leave to journey north of Kailāsa toward Mount Maināka and … (40)
 | Range | Status | File |
 |---|---|---|
-| 2.3.1–20 | ⏳ | mantraparva_2_3_1-20.md |
-| 2.3.21–40 | ⏳ | mantraparva_2_3_21-40.md |
+| 2.3.1–20 | ✅ | mantraparva_2_3_1-20.md |
+| 2.3.21–40 | ✅ | mantraparva_2_3_21-40.md |
 
 ## Adhyay 4 Mantraparva — Having completed the matchless assembly hall, Maya promises Arjuna an … (47)
 | Range | Status | File |
 |---|---|---|
-| 2.4.1–20 | ⏳ | mantraparva_2_4_1-20.md |
-| 2.4.21–40 | ⏳ | mantraparva_2_4_21-40.md |
-| 2.4.41–47 | ⏳ | mantraparva_2_4_41-47.md |
+| 2.4.1–20 | ✅ | mantraparva_2_4_1-20.md |
+| 2.4.21–40 | ✅ | mantraparva_2_4_21-40.md |
+| 2.4.41–47 | ✅ | mantraparva_2_4_41-47.md |
 
 ## Adhyay 5 Mantraparva — While the great-souled Pāṇḍavas sit in their magnificent assembly hall … (132)
 | Range | Status | File |
 |---|---|---|
-| 2.5.1–20 | ⏳ | mantraparva_2_5_1-20.md |
-| 2.5.21–40 | ⏳ | mantraparva_2_5_21-40.md |
-| 2.5.41–60 | ⏳ | mantraparva_2_5_41-60.md |
-| 2.5.61–80 | ⏳ | mantraparva_2_5_61-80.md |
-| 2.5.81–100 | ⏳ | mantraparva_2_5_81-100.md |
-| 2.5.101–120 | ⏳ | mantraparva_2_5_101-120.md |
-| 2.5.121–132 | ⏳ | mantraparva_2_5_121-132.md |
+| 2.5.1–20 | ✅ | mantraparva_2_5_1-20.md |
+| 2.5.21–40 | ✅ | mantraparva_2_5_21-40.md |
+| 2.5.41–60 | ✅ | mantraparva_2_5_41-60.md |
+| 2.5.61–80 | ✅ | mantraparva_2_5_61-80.md |
+| 2.5.81–100 | ✅ | mantraparva_2_5_81-100.md |
+| 2.5.101–120 | ✅ | mantraparva_2_5_101-120.md |
+| 2.5.121–132 | ✅ | mantraparva_2_5_121-132.md |
 
 ## Adhyay 6 Mantraparva — Humbly accepting Nārada’s counsel on royal dharma while confessing the … (19)
 | Range | Status | File |
 |---|---|---|
-| 2.6.1–19 | ⏳ | mantraparva_2_6_1-19.md |
+| 2.6.1–19 | ✅ | mantraparva_2_6_1-19.md |
 
 ## Adhyay 7 Mantraparva — Nārada begins with Indra’s radiant, sky-borne assembly hall—a hundred and fifty … (31)
 | Range | Status | File |
 |---|---|---|
-| 2.7.1–20 | ⏳ | mantraparva_2_7_1-20.md |
-| 2.7.21–31 | ⏳ | mantraparva_2_7_21-31.md |
+| 2.7.1–20 | ✅ | mantraparva_2_7_1-20.md |
+| 2.7.21–31 | ✅ | mantraparva_2_7_21-31.md |
 
 ## Adhyay 8 Mantraparva — Turning southward to Yama’s solar-bright assembly hall built by Viśvakarman, … (41)
 | Range | Status | File |
 |---|---|---|
-| 2.8.1–20 | ⏳ | mantraparva_2_8_1-20.md |
-| 2.8.21–41 | ⏳ | mantraparva_2_8_21-41.md |
+| 2.8.1–20 | ✅ | mantraparva_2_8_1-20.md |
+| 2.8.21–41 | ✅ | mantraparva_2_8_21-41.md |
 
 ## Adhyay 9 Mantraparva — Nārada unveils Varuṇa’s radiant white assembly hall built by Viśvakarman … (34)
 | Range | Status | File |
 |---|---|---|
-| 2.9.1–20 | ⏳ | mantraparva_2_9_1-20.md |
-| 2.9.21–34 | ⏳ | mantraparva_2_9_21-34.md |
+| 2.9.1–20 | ✅ | mantraparva_2_9_1-20.md |
+| 2.9.21–34 | ✅ | mantraparva_2_9_21-34.md |
 
 ## Adhyay 10 Mantraparva — Nārada begins his description of Kubera’s sky-borne, snow-white assembly-hall, … (41)
 | Range | Status | File |
 |---|---|---|
-| 2.10.1–20 | ⏳ | mantraparva_2_10_1-20.md |
-| 2.10.21–41 | ⏳ | mantraparva_2_10_21-41.md |
+| 2.10.1–20 | ✅ | mantraparva_2_10_1-20.md |
+| 2.10.21–41 | ✅ | mantraparva_2_10_21-41.md |
 
 ## Adhyay 11 Mantraparva — Nārada begins his account of Brahmā’s ineffable, mind-born assembly-hall, … (62)
 | Range | Status | File |
 |---|---|---|
-| 2.11.1–20 | ⏳ | mantraparva_2_11_1-20.md |
-| 2.11.21–40 | ⏳ | mantraparva_2_11_21-40.md |
-| 2.11.41–62 | ⏳ | mantraparva_2_11_41-62.md |
+| 2.11.1–20 | ✅ | mantraparva_2_11_1-20.md |
+| 2.11.21–40 | ✅ | mantraparva_2_11_21-40.md |
+| 2.11.41–62 | ✅ | mantraparva_2_11_41-62.md |
 
 ## Adhyay 12 Mantraparva — Summarizing Nārada’s five-hall panorama, Yudhiṣṭhira notes that while earthly … (39)
 | Range | Status | File |
 |---|---|---|
-| 2.12.1–20 | ⏳ | mantraparva_2_12_1-20.md |
-| 2.12.21–39 | ⏳ | mantraparva_2_12_21-39.md |
+| 2.12.1–20 | ✅ | mantraparva_2_12_1-20.md |
+| 2.12.21–39 | ✅ | mantraparva_2_12_21-39.md |
 
 ## Adhyay 13 Mantraparva — Moved by Nārada’s report of Hariścandra’s splendor and Pāṇḍu’s message, … (60)
 | Range | Status | File |
 |---|---|---|
-| 2.13.1–20 | ⏳ | mantraparva_2_13_1-20.md |
-| 2.13.21–40 | ⏳ | mantraparva_2_13_21-40.md |
-| 2.13.41–60 | ⏳ | mantraparva_2_13_41-60.md |
+| 2.13.1–20 | ✅ | mantraparva_2_13_1-20.md |
+| 2.13.21–40 | ✅ | mantraparva_2_13_21-40.md |
+| 2.13.41–60 | ✅ | mantraparva_2_13_41-60.md |
 
 ## Adhyay 14 Mantraparva — Aﬀirming Yudhiṣṭhira’s worthiness for the Rājasūya, Kṛṣṇa surveys the … (80)
 | Range | Status | File |
 |---|---|---|
-| 2.14.1–20 | ⏳ | mantraparva_2_14_1-20.md |
-| 2.14.21–40 | ⏳ | mantraparva_2_14_21-40.md |
-| 2.14.41–60 | ⏳ | mantraparva_2_14_41-60.md |
-| 2.14.61–80 | ⏳ | mantraparva_2_14_61-80.md |
+| 2.14.1–20 | ✅ | mantraparva_2_14_1-20.md |
+| 2.14.21–40 | ✅ | mantraparva_2_14_21-40.md |
+| 2.14.41–60 | ✅ | mantraparva_2_14_41-60.md |
+| 2.14.61–80 | ✅ | mantraparva_2_14_61-80.md |
 
 ## Adhyay 15 Mantraparva — Praising Kṛṣṇa’s matchless insight, Yudhiṣṭhira reflects on the rarity of true … (27)
 | Range | Status | File |
 |---|---|---|
-| 2.15.1–20 | ⏳ | mantraparva_2_15_1-20.md |
-| 2.15.21–27 | ⏳ | mantraparva_2_15_21-27.md |
+| 2.15.1–20 | ✅ | mantraparva_2_15_1-20.md |
+| 2.15.21–27 | ✅ | mantraparva_2_15_21-27.md |
 
 ## Adhyay 16 Mantraparva — Calling Bhīma and Arjuna his two eyes and Kṛṣṇa his very mind, Yudhiṣṭhira … (17)
 | Range | Status | File |
 |---|---|---|
-| 2.16.1–17 | ⏳ | mantraparva_2_16_1-17.md |
+| 2.16.1–17 | ✅ | mantraparva_2_16_1-17.md |
 
 ## Adhyay 17 Mantraparva — Applauding Arjuna’s resolve, Kṛṣṇa declares that mortals know not the hour of … (65)
 | Range | Status | File |
 |---|---|---|
-| 2.17.1–20 | ⏳ | mantraparva_2_17_1-20.md |
-| 2.17.21–40 | ⏳ | mantraparva_2_17_21-40.md |
-| 2.17.41–65 | ⏳ | mantraparva_2_17_41-65.md |
+| 2.17.1–20 | ✅ | mantraparva_2_17_1-20.md |
+| 2.17.21–40 | ✅ | mantraparva_2_17_21-40.md |
+| 2.17.41–65 | ✅ | mantraparva_2_17_41-65.md |
 
 ## Adhyay 18 Mantraparva — Revealing herself as the shape-shifting rākṣasī Jarā, created by Brahmā as the … (14)
 | Range | Status | File |
 |---|---|---|
-| 2.18.1–14 | ⏳ | mantraparva_2_18_1-14.md |
+| 2.18.1–14 | ✅ | mantraparva_2_18_1-14.md |
 
 ## Adhyay 19 Mantraparva — The great sage Caṇḍakauśika returns to Magadha, accepts Bṛhadratha’s royal … (28)
 | Range | Status | File |
 |---|---|---|
-| 2.19.1–20 | ⏳ | mantraparva_2_19_1-20.md |
-| 2.19.21–28 | ⏳ | mantraparva_2_19_21-28.md |
+| 2.19.1–20 | ✅ | mantraparva_2_19_1-20.md |
+| 2.19.21–28 | ✅ | mantraparva_2_19_21-28.md |
 
 ## Adhyay 20 Jarāsandhavadhaparva — Opening the Jarāsandhavadhaparva, Kṛṣṇa declares that the hour of Jarāsandha’s … (30)
 | Range | Status | File |
 |---|---|---|
-| 2.20.1–20 | ⏳ | jarasandhavadhaparva_2_20_1-20.md |
-| 2.20.21–30 | ⏳ | jarasandhavadhaparva_2_20_21-30.md |
+| 2.20.1–20 | ✅ | jarasandhavadhaparva_2_20_1-20.md |
+| 2.20.21–30 | ✅ | jarasandhavadhaparva_2_20_21-30.md |
 
 ## Adhyay 21 Jarāsandhavadhaparva — From Mount Goratha, Kṛṣṇa points out the prosperous capital of Girivraja … (62)
 | Range | Status | File |
 |---|---|---|
-| 2.21.1–20 | ⏳ | jarasandhavadhaparva_2_21_1-20.md |
-| 2.21.21–40 | ⏳ | jarasandhavadhaparva_2_21_21-40.md |
-| 2.21.41–62 | ⏳ | jarasandhavadhaparva_2_21_41-62.md |
+| 2.21.1–20 | ✅ | jarasandhavadhaparva_2_21_1-20.md |
+| 2.21.21–40 | ✅ | jarasandhavadhaparva_2_21_21-40.md |
+| 2.21.41–62 | ✅ | jarasandhavadhaparva_2_21_41-62.md |
 
 ## Adhyay 22 Jarāsandhavadhaparva — Jarāsandha protests that he has done the three disguised visitors no wrong, … (48)
 | Range | Status | File |
 |---|---|---|
-| 2.22.1–20 | ⏳ | jarasandhavadhaparva_2_22_1-20.md |
-| 2.22.21–40 | ⏳ | jarasandhavadhaparva_2_22_21-40.md |
-| 2.22.41–48 | ⏳ | jarasandhavadhaparva_2_22_41-48.md |
+| 2.22.1–20 | ✅ | jarasandhavadhaparva_2_22_1-20.md |
+| 2.22.21–40 | ✅ | jarasandhavadhaparva_2_22_21-40.md |
+| 2.22.41–48 | ✅ | jarasandhavadhaparva_2_22_41-48.md |
 
 ## Adhyay 23 Jarāsandhavadhaparva — Asked by Janamejaya how the feud between Kṛṣṇa and Jarāsandha began, … (36)
 | Range | Status | File |
 |---|---|---|
-| 2.23.1–20 | ⏳ | jarasandhavadhaparva_2_23_1-20.md |
-| 2.23.21–36 | ⏳ | jarasandhavadhaparva_2_23_21-36.md |
+| 2.23.1–20 | ✅ | jarasandhavadhaparva_2_23_1-20.md |
+| 2.23.21–36 | ✅ | jarasandhavadhaparva_2_23_21-36.md |
 
 ## Adhyay 24 Jarāsandhavadhaparva — Invited by Kṛṣṇa to choose his opponent among the three, Jarāsandha passes over … (39)
 | Range | Status | File |
 |---|---|---|
-| 2.24.1–20 | ⏳ | jarasandhavadhaparva_2_24_1-20.md |
-| 2.24.21–39 | ⏳ | jarasandhavadhaparva_2_24_21-39.md |
+| 2.24.1–20 | ✅ | jarasandhavadhaparva_2_24_1-20.md |
+| 2.24.21–39 | ✅ | jarasandhavadhaparva_2_24_21-39.md |
 
 ## Adhyay 25 Jarāsandhavadhaparva — Bhīma resolves not to spare Jarāsandha, and Kṛṣṇa urges him to unleash Vāyu’s … (98)
 | Range | Status | File |
 |---|---|---|
-| 2.25.1–20 | ⏳ | jarasandhavadhaparva_2_25_1-20.md |
-| 2.25.21–40 | ⏳ | jarasandhavadhaparva_2_25_21-40.md |
-| 2.25.41–60 | ⏳ | jarasandhavadhaparva_2_25_41-60.md |
-| 2.25.61–80 | ⏳ | jarasandhavadhaparva_2_25_61-80.md |
-| 2.25.81–98 | ⏳ | jarasandhavadhaparva_2_25_81-98.md |
+| 2.25.1–20 | ✅ | jarasandhavadhaparva_2_25_1-20.md |
+| 2.25.21–40 | ✅ | jarasandhavadhaparva_2_25_21-40.md |
+| 2.25.41–60 | ✅ | jarasandhavadhaparva_2_25_41-60.md |
+| 2.25.61–80 | ✅ | jarasandhavadhaparva_2_25_61-80.md |
+| 2.25.81–98 | ✅ | jarasandhavadhaparva_2_25_81-98.md |
 
 ## Adhyay 26 Digvijayaparva — Sensing Yudhiṣṭhira’s quiet longing to fulfill Nārada’s counsel, Arjuna … (13)
 | Range | Status | File |
 |---|---|---|
-| 2.26.1–13 | ⏳ | digvijayaparva_2_26_1-13.md |
+| 2.26.1–13 | ✅ | digvijayaparva_2_26_1-13.md |
 
 ## Adhyay 27 Digvijayaparva — At Janamejaya’s eager request, Vaiśampāyana opens the detailed account of … (25)
 | Range | Status | File |
 |---|---|---|
-| 2.27.1–25 | ⏳ | digvijayaparva_2_27_1-25.md |
+| 2.27.1–25 | ✅ | digvijayaparva_2_27_1-25.md |
 
 ## Adhyay 28 Digvijayaparva — Accepting Bhagadatta’s gracious assent, Arjuna turns north toward Kubera’s … (29)
 | Range | Status | File |
 |---|---|---|
-| 2.28.1–20 | ⏳ | digvijayaparva_2_28_1-20.md |
-| 2.28.21–29 | ⏳ | digvijayaparva_2_28_21-29.md |
+| 2.28.1–20 | ✅ | digvijayaparva_2_28_1-20.md |
+| 2.28.21–29 | ✅ | digvijayaparva_2_28_21-29.md |
 
 ## Adhyay 29 Digvijayaparva — Crossing the White Mountain, Arjuna defeats Druma’s son in Kimpuruṣavarṣa, wins … (80)
 | Range | Status | File |
 |---|---|---|
-| 2.29.1–20 | ⏳ | digvijayaparva_2_29_1-20.md |
-| 2.29.21–40 | ⏳ | digvijayaparva_2_29_21-40.md |
-| 2.29.41–60 | ⏳ | digvijayaparva_2_29_41-60.md |
-| 2.29.61–80 | ⏳ | digvijayaparva_2_29_61-80.md |
+| 2.29.1–20 | ✅ | digvijayaparva_2_29_1-20.md |
+| 2.29.21–40 | ✅ | digvijayaparva_2_29_21-40.md |
+| 2.29.41–60 | ✅ | digvijayaparva_2_29_41-60.md |
+| 2.29.61–80 | ✅ | digvijayaparva_2_29_61-80.md |
 
 ## Adhyay 30 Digvijayaparva — Taking leave of Yudhiṣṭhira, Bhīma marches east with a mighty armored host, … (16)
 | Range | Status | File |
 |---|---|---|
-| 2.30.1–16 | ⏳ | digvijayaparva_2_30_1-16.md |
+| 2.30.1–16 | ✅ | digvijayaparva_2_30_1-16.md |
 
 ## Adhyay 31 Digvijayaparva — Resuming his eastern march from Cedi, Bhīma defeats Śreṇimat of Kumāra, … (31)
 | Range | Status | File |
 |---|---|---|
-| 2.31.1–20 | ⏳ | digvijayaparva_2_31_1-20.md |
-| 2.31.21–31 | ⏳ | digvijayaparva_2_31_21-31.md |
+| 2.31.1–20 | ✅ | digvijayaparva_2_31_1-20.md |
+| 2.31.21–31 | ✅ | digvijayaparva_2_31_21-31.md |
 
 ## Adhyay 32 Digvijayaparva — Honored by Yudhiṣṭhira, Sahadeva marches southward with a mighty host and … (82)
 | Range | Status | File |
 |---|---|---|
-| 2.32.1–20 | ⏳ | digvijayaparva_2_32_1-20.md |
-| 2.32.21–40 | ⏳ | digvijayaparva_2_32_21-40.md |
-| 2.32.41–60 | ⏳ | digvijayaparva_2_32_41-60.md |
-| 2.32.61–82 | ⏳ | digvijayaparva_2_32_61-82.md |
+| 2.32.1–20 | ✅ | digvijayaparva_2_32_1-20.md |
+| 2.32.21–40 | ✅ | digvijayaparva_2_32_21-40.md |
+| 2.32.41–60 | ✅ | digvijayaparva_2_32_41-60.md |
+| 2.32.61–82 | ✅ | digvijayaparva_2_32_61-82.md |
 
 ## Adhyay 33 Digvijayaparva — Eager to hear in full of Ghaṭotkaca’s mission to Laṅkā, Vibhīṣaṇa’s meeting, … (33)
 | Range | Status | File |
 |---|---|---|
-| 2.33.1–20 | ⏳ | digvijayaparva_2_33_1-20.md |
-| 2.33.21–33 | ⏳ | digvijayaparva_2_33_21-33.md |
+| 2.33.1–20 | ✅ | digvijayaparva_2_33_1-20.md |
+| 2.33.21–33 | ✅ | digvijayaparva_2_33_21-33.md |
 
 ## Adhyay 34 Digvijayaparva — Deliberating with his wise ministers on the southern shore, Sahadeva thinks of … (97)
 | Range | Status | File |
 |---|---|---|
-| 2.34.1–20 | ⏳ | digvijayaparva_2_34_1-20.md |
-| 2.34.21–40 | ⏳ | digvijayaparva_2_34_21-40.md |
-| 2.34.41–60 | ⏳ | digvijayaparva_2_34_41-60.md |
-| 2.34.61–80 | ⏳ | digvijayaparva_2_34_61-80.md |
-| 2.34.81–97 | ⏳ | digvijayaparva_2_34_81-97.md |
+| 2.34.1–20 | ✅ | digvijayaparva_2_34_1-20.md |
+| 2.34.21–40 | ✅ | digvijayaparva_2_34_21-40.md |
+| 2.34.41–60 | ✅ | digvijayaparva_2_34_41-60.md |
+| 2.34.61–80 | ✅ | digvijayaparva_2_34_61-80.md |
+| 2.34.81–97 | ✅ | digvijayaparva_2_34_81-97.md |
 
 ## Adhyay 35 Digvijayaparva — Marching westward from Khāṇḍavaprastha with a vast, earth-shaking host into the … (20)
 | Range | Status | File |
 |---|---|---|
-| 2.35.1–20 | ⏳ | digvijayaparva_2_35_1-20.md |
+| 2.35.1–20 | ✅ | digvijayaparva_2_35_1-20.md |
 
 ## Adhyay 36 Digvijayaparva — Under Yudhiṣṭhira’s truthful and righteous rule, the rains fall to heart’s … (56)
 | Range | Status | File |

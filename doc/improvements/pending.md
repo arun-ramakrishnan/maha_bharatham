@@ -45,7 +45,15 @@ Open items with their revisit triggers; executed work is recorded in
   (c) RESOLVED 2026-12-17: checked against the printed CE (GRETIL
   BORI CE, Tokunaga/Smith) — CE 2.28.11 is K 2.32.23 verbatim;
   K 2.33.21 = CE appended units 2.28.53b@015_0056–0057; apparatus
-  tag corrected, both Recension notes state the verified mapping; (d) RESOLVED 2026-12-17: story_nav.py rewritten — scans every Parvas/*/stories (not just Adi), --check validates chain LINK content (prev/next label+target, center range, thread), --apply --force regenerates canonical chains; corpus normalized: 751 chain lines rewritten, recheck 0 missing / 0 wrong;
+  tag corrected, both Recension notes state the verified mapping;
+  independently re-verified same day against GRETIL mbh_02_u.htm
+  (Smith revision): CE 2.28.11 "tato ratnāny upādāya purīṃ māhiṣmatīṃ
+  yayau / tatra nīlena rājñā sa cakre yuddhaṃ nararṣabhaḥ" = K 2.32.23
+  verbatim, and units @015_0056–0057 "dūtena tarasā coḷaṃ vijitya
+  dramiḷeśvaram / tato ratnāny upādāya pāṇḍyasya viṣayaṃ yayau" =
+  K 2.33.21 (only spelling variant dramiḷa vs Kumbhakonam द्रमिड) —
+  the shared formula "tato ratnāny upādāya … yayau" is what fooled the
+  original apparatus tag; (d) RESOLVED 2026-12-17: story_nav.py rewritten — scans every Parvas/*/stories (not just Adi), --check validates chain LINK content (prev/next label+target, center range, thread), --apply --force regenerates canonical chains; corpus normalized: 751 chain lines rewritten, recheck 0 missing / 0 wrong;
   (e) RESOLVED 2026-12-17: grammar triage done — 1 file-label fix (jarasandhavadhaparva_2_21_1-20 v.5 औशीनर्याम् acc.→loc. sg. f., agreeing with शूद्रायाम् in the same row and the begot-upon idiom) and 5 recorded parser limitations in Parvas/database/grammar_audit_limitations.json (now 213 entries): स्वयम्भुवः (2_11), गता (2_14_77), काक्षीवतः + अगमन् (2_17), भूरिणि (2_25_74). All five files re-gated: PASS, mismatch=0, coverage ≥ 96.8%. Edits made after the user's
   last stack refresh are uncommitted in the worktree (at the time of
   writing: the Review record paragraphs in all 23 files and the last
