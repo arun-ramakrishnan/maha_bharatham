@@ -131,7 +131,7 @@ The march ends in a hostile landscape.
 
 **What happens:** reached forest-region; scant roots fruits water; fierce birds beasts; terrible; evening; bull of Bharatas.
 
-**Word-by-word:** अगमत् (imperfect 3 sg. of √गम् — reached) · च (indecl. — and) · वनोदेशम् (acc. sg. m. — a forest region) · अल्पमूलफलोदकम् (acc. sg. n. — scant in roots, fruits, and water) · क्रूरपक्षिमृगम् (acc. sg. n. — teeming with fierce birds and beasts) · घोरम् (acc. sg. n. — terrible) · सायाह्ने (printed सायाह्े, read सायाह्ने; loc. sg. n. of सायाह्न — in the evening) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas)
+**Word-by-word:** अगमत् (aorist 3 sg. of √गम् — reached) · च (indecl. — and) · वनोदेशम् (acc. sg. m. — a forest region) · अल्पमूलफलोदकम् (acc. sg. n. — scant in roots, fruits, and water) · क्रूरपक्षिमृगम् (acc. sg. n. — teeming with fierce birds and beasts) · घोरम् (acc. sg. n. — terrible) · सायाह्ने (printed सायाह्े, read सायाह्ने; loc. sg. n. of सायाह्न — in the evening) · भरतर्षभ (voc. sg. m. — O bull of the Bharatas)
 
 > घोरा समभवत्सन्ध्या दारुणा मृगपक्षिणः। अप्रकाशा दिशः सर्वा वातैरासन्ननार्तवैः ॥ ९ ॥
 

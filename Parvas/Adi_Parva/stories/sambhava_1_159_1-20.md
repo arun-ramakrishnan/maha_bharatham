@@ -47,7 +47,7 @@ The counter-plot acquires hands: Vidura sends a specialist, and the mleccha-ridd
 
 **What happens:** The credential and the offer: "dispatched by Vidura (prahito Vidureṇāsmi) with the command — the priyam kāryam (welfare-work) of the Pāṇḍavas must be done — kiṃ karavāṇi vaḥ (what shall I do for you?)": labor placed at the victims' disposal.
 
-**Word-by-word:** प्रहितः (pp. nom. sg. m. of प्रहित — dispatched) · विदुरेण (instr. sg. m. of विदुर — by Vidura) · अस्मि (pres. 1 sg. of √अस् — am I) · खनकः (nom. sg. m. of खनक — a miner) · कुशलः (nom. sg. m. of कुशल — skilled) · हि (indecl. — indeed) · अहम् (nom. sg. of अस्मद् — I) · पाण्डवानाम् (gen. pl. m. of पाण्डव — of the Pāṇḍavas) · प्रियम् (nom. sg. n. of प्रिय — welfare) · कार्यम् (nom. sg. n. of कार्य — must be done) · इति (indecl. — thus) · किम् (indecl. — what) · करवाणि (pres. 1 sg. of √कृ — shall I do) · वः (dat. pl. of त्वद् — for you)
+**Word-by-word:** प्रहितः (pp. nom. sg. m. of प्रहित — dispatched) · विदुरेण (instr. sg. m. of विदुर — by Vidura) · अस्मि (pres. 1 sg. of √अस् — am I) · खनकः (nom. sg. m. of खनक — a miner) · कुशलः (nom. sg. m. of कुशल — skilled) · हि (indecl. — indeed) · अहम् (nom. sg. of अस्मद् — I) · पाण्डवानाम् (gen. pl. m. of पाण्डव — of the Pāṇḍavas) · प्रियम् (nom. sg. n. of प्रिय — welfare) · कार्यम् (nom. sg. n. of कार्य — must be done) · इति (indecl. — thus) · किम् (indecl. — what) · करवाणि (imperative 1 sg. of √कृ — shall I do) · वः (dat. pl. of त्वद् — for you)
 
 > प्रच्छन्नं विदुरेणोक्तं प्रियं यन्म्ेच्छभाषया। त्वया च तत्तथेत्युक्तमेतद्धिश्वासकारणम् ॥ ३ ॥
 
@@ -133,7 +133,7 @@ Yudhiṣṭhira states the plot plainly for the first time — and the armory co
 
 **What happens:** The open confession: idam śaraṇam āgneyam (this fiery refuge) — mad-artham iti me matiḥ (for my destruction, is my conviction) — vihitam (contrived) by Purocanaḥ dhārtarāṣṭrasya śāsanāt (at the son of Dhṛtarāṣṭra's command): the decode of 1.158.13 now spoken aloud to an ally, with the chain of command named to its top.
 
-**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · शरणम् (nom. sg. n. of शरण — refuge) · आग्नेयम् (nom. sg. n. of आग्नेय — fiery) · मदर्थम् (dat. sg. m. of मदर्थ — for my destruction) · इति (indecl. — is) · मे (dat. sg. of अस्मद् — my) · मतिः (nom. sg. f. of मति — conviction) · पुरोचनेन (instr. sg. m. of पुरोचन — by Purocana) · विहितम् (pp. nom. sg. n. of √धा — contrived) · धार्तराष्ट्रस्य (gen. sg. m. of धार्तराष्ट्र — of Dhṛtarāṣṭra's son) · शासनात् (abl. sg. n. of शासन — at the command)
+**Word-by-word:** इदम् (nom. sg. n. of इदम् — this) · शरणम् (nom. sg. n. of शरण — refuge) · आग्नेयम् (nom. sg. n. of आग्नेय — fiery) · मदर्थम् (acc. sg. m. of मदर्थ — for my destruction) · इति (indecl. — is) · मे (dat. sg. of अस्मद् — my) · मतिः (nom. sg. f. of मति — conviction) · पुरोचनेन (instr. sg. m. of पुरोचन — by Purocana) · विहितम् (pp. nom. sg. n. of √धा — contrived) · धार्तराष्ट्रस्य (gen. sg. m. of धार्तराष्ट्र — of Dhṛtarāṣṭra's son) · शासनात् (abl. sg. n. of शासन — at the command)
 
 > स पापः कोशवांश्चैव ससहायश्च दुर्मतिः। अस्मानपि च पापात्मा नित्यकालं प्रबाधते ॥ १० ॥
 

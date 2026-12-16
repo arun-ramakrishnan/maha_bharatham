@@ -45,7 +45,7 @@ Vaiśampāyana said: Bhīṣma received that preceptor together with the sons of
 
 **What happens:** disciple your are these saying, Droṇa to offered formally he, king O; then Droṇa words these spoke Bhīṣma to, wise of foremost to
 
-**Word-by-word:** शिष्याः (nom. pl. m. of शिष्य — disciples) · इति (indecl. — saying thus) · ददौ (aorist 3 sg. of √दा — he formally offered them) · राजन् (voc. sg. m. of राजन् — O king) · द्रोणाय (dat. sg. m. of द्रोण — to Droṇa) · विधिपूर्वकम् (acc. sg. n. of विधिपूर्वक — formally) · तदा (indecl. — then) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · वाक्यम् (acc. sg. n. of वाक्य — these words) · भीष्मम् (acc. sg. m. of भीष्म — to Bhīṣma) · बुद्धिमताम् (gen. pl. m. of बुद्धिमत् — of the wise) · वरम् (acc. sg. m. of वर — foremost)
+**Word-by-word:** शिष्याः (nom. pl. m. of शिष्य — disciples) · इति (indecl. — saying thus) · ददौ (perfect 3 sg. of √दा — he formally offered them) · राजन् (voc. sg. m. of राजन् — O king) · द्रोणाय (dat. sg. m. of द्रोण — to Droṇa) · विधिपूर्वकम् (acc. sg. n. of विधिपूर्वक — formally) · तदा (indecl. — then) · द्रोणः (nom. sg. m. of द्रोण — Droṇa) · अब्रवीत् (imperfect 3 sg. of √ब्रू — spoke) · वाक्यम् (acc. sg. n. of वाक्य — these words) · भीष्मम् (acc. sg. m. of भीष्म — to Bhīṣma) · बुद्धिमताम् (gen. pl. m. of बुद्धिमत् — of the wise) · वरम् (acc. sg. m. of वर — foremost)
 
 > प्रतिजग्राह तं भीष्मो गुरुं पाण्डुसुतैः सह। पौत्रानादाय तान्सर्वान्वसूनि विविधानि च ॥ १ ॥
 
@@ -113,7 +113,7 @@ When that preceptor had rested, Bhīṣma brought forth his Kuru grandsons and o
 
 **What happens:** rested had preceptor that when, grandsons Kuru brought forth Bhīṣma, discipleship as offered them, riches manifold with
 
-**Word-by-word:** विश्रान्ते (printed विश्रान्तेऽध, read विश्रान्ते अथ; pp. loc. sg. m. of √श्रम् — when had rested) · अथ (indecl. — then) · गुरौ (loc. sg. m. of गुरु — when that preceptor had) · तस्मिन् (loc. sg. m. of तद् — that) · पौत्रान् (acc. pl. m. of पौत्र — his Kuru grandsons) · आदाय (gerund of √दा — brought forth) · कौरवान् (acc. pl. m. of कौरव — Kuru) · शिष्यत्वेन (instr. sg. n. of शिष्यत्व — as disciples) · ददौ (aorist 3 sg. of √दा — offered them) · भीष्मः (nom. sg. m. of भीष्म — Bhīṣma) · वसूनि (acc. pl. n. of वसु — riches) · विविधानि (acc. pl. n. of विविध — manifold) · च (indecl. — along with)
+**Word-by-word:** विश्रान्ते (printed विश्रान्तेऽध, read विश्रान्ते अथ; pp. loc. sg. m. of √श्रम् — when had rested) · अथ (indecl. — then) · गुरौ (loc. sg. m. of गुरु — when that preceptor had) · तस्मिन् (loc. sg. m. of तद् — that) · पौत्रान् (acc. pl. m. of पौत्र — his Kuru grandsons) · आदाय (gerund of √दा — brought forth) · कौरवान् (acc. pl. m. of कौरव — Kuru) · शिष्यत्वेन (instr. sg. n. of शिष्यत्व — as disciples) · ददौ (perfect 3 sg. of √दा — offered them) · भीष्मः (nom. sg. m. of भीष्म — Bhīṣma) · वसूनि (acc. pl. n. of वसु — riches) · विविधानि (acc. pl. n. of विविध — manifold) · च (indecl. — along with)
 
 > विश्रान्तेऽध गुरौ तस्मिन्पौत्रानादाय कौरवान्। शिष्यत्वेन ददौ भीष्मो वसूनि विविधानि च ॥ ८ ॥
 
@@ -229,7 +229,7 @@ Excellent, excellent! exclaimed Pārtha, embracing him: from this day onward, O 
 
 **What happens:** Vṛṣṇis Andhakas too, lands diverse from kings, son charioteer's Rādheya and, preceptor Droṇa to came then at that time
 
-**Word-by-word:** वृष्णयः (nom. pl. m. of वृष्णि — Vṛṣṇis) · च (indecl. — and) · अन्धकाः (nom. pl. m. of अन्धक — Andhakas) · च (indecl. — and) · एव (indecl. — ) · नानादेश्याः (nom. pl. m. of नानादेश्य — kings from diverse lands) · च (indecl. — and) · पार्थिवाः (nom. pl. m. of पार्थिव — kings) · सूतपुत्रः (nom. sg. m. of सूतपुत्र — the charioteer's son) · च (indecl. — and) · राधेयः (nom. sg. m. of राधेय — Rādheya) · गुरुम् (acc. sg. m. of गुरु — to the preceptor) · द्रोणम् (acc. sg. m. of द्रोण — Droṇa) · इयात् (aorist 3 sg. of √इ — likewise came) · तदा (indecl. — at that time)
+**Word-by-word:** वृष्णयः (nom. pl. m. of वृष्णि — Vṛṣṇis) · च (indecl. — and) · अन्धकाः (nom. pl. m. of अन्धक — Andhakas) · च (indecl. — and) · एव (indecl. — ) · नानादेश्याः (nom. pl. m. of नानादेश्य — kings from diverse lands) · च (indecl. — and) · पार्थिवाः (nom. pl. m. of पार्थिव — kings) · सूतपुत्रः (nom. sg. m. of सूतपुत्र — the charioteer's son) · च (indecl. — and) · राधेयः (nom. sg. m. of राधेय — Rādheya) · गुरुम् (acc. sg. m. of गुरु — to the preceptor) · द्रोणम् (acc. sg. m. of द्रोण — Droṇa) · इयात् (optative 3 sg. of √इ — Epic narrative potential: likewise came) · तदा (indecl. — at that time)
 
 **Imagery, sound & craft:** Paravān asmi dharmataḥ (16, wholly at-your-command by dharma) — obedience constitutionalized; pādau jagraha (17, he seized the feet) — śaraṇāgati grammar sealing the pledge.
 

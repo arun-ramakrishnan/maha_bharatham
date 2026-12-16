@@ -39,7 +39,7 @@ The arc's secret is finally said aloud — and it is said by the king, in the gr
 
 **What happens:** The news that opens the arc's councils is, again, the Pāṇḍavas' excellence — bala risen, tejas great; the king's response is ātura — distressed — and his state is cintā (anxious thought), the insomnia of 1.151.55 become procedure.
 
-**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · पाण्डुसुतान् (acc. pl. m. — the sons of Pāṇḍu) · वीरान् (acc. pl. m. of वीर — heroes) · बलोद्रिक्तान् (acc. pl. m. — overflowing with strength) · महौजसः (acc. pl. m. — of mighty splendor) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · महीपालः (nom. sg. m. — the earth-guarding king) · चिन्ताम् (acc. sg. f. of चिन्ता — into anxious thought) · अगमत् (imperfect 3 sg. of √गम् — fell) · आतुरः (nom. sg. m. — distressed)
+**Word-by-word:** श्रुत्वा (gerund of √श्रु — having heard) · पाण्डुसुतान् (acc. pl. m. — the sons of Pāṇḍu) · वीरान् (acc. pl. m. of वीर — heroes) · बलोद्रिक्तान् (acc. pl. m. — overflowing with strength) · महौजसः (acc. pl. m. — of mighty splendor) · धृतराष्ट्रः (nom. sg. m. — Dhṛtarāṣṭra) · महीपालः (nom. sg. m. — the earth-guarding king) · चिन्ताम् (acc. sg. f. of चिन्ता — into anxious thought) · अगमत् (aorist 3 sg. of √गम् — fell) · आतुरः (nom. sg. m. — distressed)
 
 > तत आहूय मन्त्रज्ञं राजशास्रार्थवित्तमम्। कणिकं मन्त्रिणां श्रेष्ठं धृतराष्ट्रोऽब्रवीद्धचः ॥ २ ॥
 

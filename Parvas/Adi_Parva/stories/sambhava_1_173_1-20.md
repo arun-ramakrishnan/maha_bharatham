@@ -47,7 +47,7 @@ The daughter offers herself as the means of deliverance.
 
 **What happens:** fitting what do them heard having as well words my listen; protector no had as though distress in bitterly weep two you why
 
-**Word-by-word:** किम् (indecl. — why) · एवम् (indecl. — thus) · भृशदुःखार्तौ (nom. du. m. of भृशदुःखार्त — bitterly distressed) · रोरूयेताम् (opt. 3 du. of √रुद् — would weep) · अनाथवत् (indecl. — like those without a protector) · मम (gen. sg. of अस्मद् — my) · अपि (indecl. — also) · श्रूयताम् (imperative 3 sg. of √श्रु — let it be heard) · वाक्यम् (nom. sg. n. of वाक्य — word) · श्रुत्वा (gerund of √श्रु — having heard) · च (indecl. — and) · क्रियताम् (imperative 3 sg. of √कृ — let it be done) · क्षमम् (nom. sg. n. of क्षम — fitting)
+**Word-by-word:** किम् (indecl. — why) · एवम् (indecl. — thus) · भृशदुःखार्तौ (nom. du. m. of भृशदुःखार्त — bitterly distressed) · रोरूयेताम् (imperative 3 du. of √रुद् — would weep) · अनाथवत् (indecl. — like those without a protector) · मम (gen. sg. of अस्मद् — my) · अपि (indecl. — also) · श्रूयताम् (imperative 3 sg. of √श्रु — let it be heard) · वाक्यम् (nom. sg. n. of वाक्य — word) · श्रुत्वा (gerund of √श्रु — having heard) · च (indecl. — and) · क्रियताम् (imperative 3 sg. of √कृ — let it be done) · क्षमम् (nom. sg. n. of क्षम — fitting)
 
 > धर्मतोऽहं परित्याज्या युवयोर्नात्र संशयः। त्यक्तव्यां मां परित्यज्य त्राहि सर्वं मयैकया ॥ ३ ॥
 

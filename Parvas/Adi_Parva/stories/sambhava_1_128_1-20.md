@@ -173,7 +173,7 @@ Hear by whom and why established in full: great sage Uddālaka was, so heard (12
 
 **What happens:** śvetaketuḥ iti khyātaḥ (renowned as Śvetaketu) · putraḥ tasya abhavat muniḥ (his sage-son was) · maryādā iyam kṛtā tena dharmyā vai śvetaketunā (by that Śvetaketu this righteous boundary instituted)
 
-**Word-by-word:** श्वेतकेतुः (nom. sg. m. of श्वेतकेतु — Shvetaketu) · इति (indecl. — thus) · ख्यातः (pp. nom. sg. m. of √ख्या — known) · पुत्रः (nom. sg. m. of पुत्र — son) · तस्य (gen. sg. m. of तद् — his) · अभवत् (imperfect 3 sg. of √भू — was) · मुनिः (nom. sg. m. of मुनि — sage) · मर्यादा (nom. sg. f. of मर्यादा — boundary) · इयम् (nom. sg. f. of इदम् — this) · कृता (pp. nom. sg. f. of √कृ — made) · तेन (instr. sg. m. of तद् — by him) · धर्म्या (instr. sg. f. of धर्म्या — righteous) · वै (indecl. — indeed) · श्वेतकेतुना (instr. sg. m. of श्वेतकेतु — by Shvetaketu)
+**Word-by-word:** श्वेतकेतुः (nom. sg. m. of श्वेतकेतु — Shvetaketu) · इति (indecl. — thus) · ख्यातः (pp. nom. sg. m. of √ख्या — known) · पुत्रः (nom. sg. m. of पुत्र — son) · तस्य (gen. sg. m. of तद् — his) · अभवत् (imperfect 3 sg. of √भू — was) · मुनिः (nom. sg. m. of मुनि — sage) · मर्यादा (nom. sg. f. of मर्यादा — boundary) · इयम् (nom. sg. f. of इदम् — this) · कृता (pp. nom. sg. f. of √कृ — made) · तेन (instr. sg. m. of तद् — by him) · धर्म्या (nom. sg. f. of धर्म्य — righteous) · वै (indecl. — indeed) · श्वेतकेतुना (instr. sg. m. of श्वेतकेतु — by Shvetaketu)
 
 > स्थापिता येन यस्माच्च तन्मे विस्तरतः शृणु। बभूवोद्दालको नाम महर्षिरिति नः श्रुतम् ॥ १२ ॥
 

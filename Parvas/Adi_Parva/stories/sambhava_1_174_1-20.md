@@ -115,7 +115,7 @@ The Brāhmaṇa describes the failed propitiation.
 
 **What happens:** man-eater wicked-souled fierce that by devoured are we yet beings other any of or armies hostile of fear no have we him through
 
-**Word-by-word:** तत्कृते (तत्कृते; loc. sg. n. — on his account) · परचक्राद्च (printed परचक्राद्च, read परचक्रात् च; abl. sg. n. + indecl. — from hostile armies and) · भूतेभ्यश्च (भूतेभ्यः च; abl. pl. n. + indecl. — and from beings) · न (indecl. — not) · नो (gen. sg. of अस्मद् — of us) · भयम् (nom. sg. n. of भय — fear) · पुरुषादेन (instr. sg. m. of पुरुषाद — by the man-eater) · रौद्रेण (instr. sg. m. of रौद्र — fierce) · भक्ष्यमाणा (pres. pass. part. nom. pl. f. of √भक्ष् — being devoured) · दुरात्मना (instr. sg. m. of दुरात्मन् — by the wicked-souled)
+**Word-by-word:** तत्कृते (तत्कृते; loc. sg. n. — on his account) · परचक्राद्च (printed परचक्राद्च, read परचक्रात् च; abl. sg. n. + indecl. — from hostile armies and) · भूतेभ्यश्च (भूतेभ्यः च; abl. pl. n. + indecl. — and from beings) · न (indecl. — not) · नो (gen. pl. of अस्मद् — of us) · भयम् (nom. sg. n. of भय — fear) · पुरुषादेन (instr. sg. m. of पुरुषाद — by the man-eater) · रौद्रेण (instr. sg. m. of रौद्र — fierce) · भक्ष्यमाणा (pres. pass. part. nom. sg. f. of √भक्ष् — being devoured) · दुरात्मना (instr. sg. m. of दुरात्मन् — by the wicked-souled)
 
 > अनाथा नगरी नाथं त्रातारं नाधिगच्छति। गुहायां च वसंस्तत्र बाधते सततं जनम् ॥ ९ ॥
 

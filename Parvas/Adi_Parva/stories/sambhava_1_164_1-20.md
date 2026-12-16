@@ -163,7 +163,7 @@ Raising his fingers to scratch his head, shaking his coarse, matted locks, and y
 
 **What happens:** and after devouring human flesh to our full desire we shall dance together again and again clapping out the beat
 
-**Word-by-word:** भक्षयित्वा (gerund causative of √भक्ष् — after devouring) · च (indecl. — and) · मांसानि (acc. pl. n. of मांस — flesh) · मानुषाणाम् (gen. pl. m. — of humans) · प्रकामतः (indecl. — to our full desire) · नृत्याव (fut. 1 du. of √नृत् — we two shall dance) · सहितौ (nom. du. m. — together) · आवाम् (nom. du. of अस्मद् — we two) · दत्ततालौ (nom. du. m. — having clapped the beat) · अनेकशः (indecl. — again and again)
+**Word-by-word:** भक्षयित्वा (gerund causative of √भक्ष् — after devouring) · च (indecl. — and) · मांसानि (acc. pl. n. of मांस — flesh) · मानुषाणाम् (gen. pl. m. — of humans) · प्रकामतः (indecl. — to our full desire) · नृत्याव (imperative 1 du. of √नृत् — we two shall dance) · सहितौ (nom. du. m. — together) · आवाम् (nom. du. of अस्मद् — we two) · दत्ततालौ (nom. du. m. — having clapped the beat) · अनेकशः (indecl. — again and again)
 
 > गच्छ जानीहि के त्वेते शेरते वनमाश्रिताः। मानुषो बलवान्गन्धो प्राणं तर्पयतीव मे ॥ १५ ॥
 

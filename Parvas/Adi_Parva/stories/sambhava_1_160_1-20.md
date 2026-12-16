@@ -81,7 +81,7 @@ The decode-king becomes the attack's author: the plan includes the enemy's death
 
 **What happens:** The verdict: "he knows us as su-viśvastān (wholly trusting)" — vañcitaḥ (outwitted) is this nṛśaṃsātmā (cruel-souled one) — "kālam manye palāyane (I deem the time for flight)": the year of theatre declared successful, the exit ordered.
 
-**Word-by-word:** अस्मान् (acc. pl. of अस्मद् — us) · अयम् (nom. sg. m. of इदम् — this one) · सुविश्वस्तान् (pp. acc. pl. m. of सुविश्वस्त — wholly trusting) · वेत्ति (pres. 2 sg. of √विद् — knows as) · पापः (nom. sg. m. of पाप — the wicked) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana) · वञ्चितः (pp. nom. sg. m. of √वञ्च् — outwitted) · अयम् (nom. sg. m. of इदम् — this) · नृशंसात्मा (nom. sg. m. of नृशंसात्मन् — cruel-souled one) · कालम् (acc. sg. m. of काल — the time) · मन्ये (pres. ātmane 1 sg. of √मन् — I deem) · पलायने (loc. sg. n. of पलायन — for flight)
+**Word-by-word:** अस्मान् (acc. pl. of अस्मद् — us) · अयम् (nom. sg. m. of इदम् — this one) · सुविश्वस्तान् (pp. acc. pl. m. of सुविश्वस्त — wholly trusting) · वेत्ति (pres. 3 sg. of √विद् — knows as) · पापः (nom. sg. m. of पाप — the wicked) · पुरोचनः (nom. sg. m. of पुरोचन — Purocana) · वञ्चितः (pp. nom. sg. m. of √वञ्च् — outwitted) · अयम् (nom. sg. m. of इदम् — this) · नृशंसात्मा (nom. sg. m. of नृशंसात्मन् — cruel-souled one) · कालम् (acc. sg. m. of काल — the time) · मन्ये (pres. ātmane 1 sg. of √मन् — I deem) · पलायने (loc. sg. n. of पलायन — for flight)
 
 > आयुधागारमादीप्य दग्ध्वा चैव पुरोचनम्। षट्राणिनो निधायेह द्रवामोऽनभिलक्षिताः ॥ ६ ॥
 
@@ -191,7 +191,7 @@ The executioner's threefold duty: confirm the sleepers, ignite the sleeper, purg
 
 **What happens:** The purge-clause: fire set samantataḥ (on every side) paścāt (afterward) — pūrvam eva (first indeed) the gṛham (house) śodhya (purged, checked-and-cleared) — by Bhīmasenaḥ mahāmatiḥ (the great-minded): the deed's author confirms no unintended life remains before the flames close.
 
-**Word-by-word:** समन्ततः (indecl. — on every side) · ददौ (aorist 3 sg. of √दा — he set) · पश्चात् (indecl. — afterward) · अग्निम् (acc. sg. m. of अग्नि — fire) · तत्र (indecl. — there) · निवेशने (loc. sg. n. of निवेशन — in the dwelling) · पूर्वम् (indecl. — first indeed) · एव (indecl. — indeed) · गृहम् (acc. sg. n. of गृह — the house) · शोध्य (gerund of √शुध् caus. — purged) · भीमसेनः (nom. sg. m. of भीमसेन — Bhīmasena) · महामतिः (nom. sg. m. of महामति — the great-minded)
+**Word-by-word:** समन्ततः (indecl. — on every side) · ददौ (perfect 3 sg. of √दा — he set) · पश्चात् (indecl. — afterward) · अग्निम् (acc. sg. m. of अग्नि — fire) · तत्र (indecl. — there) · निवेशने (loc. sg. n. of निवेशन — in the dwelling) · पूर्वम् (indecl. — first indeed) · एव (indecl. — indeed) · गृहम् (acc. sg. n. of गृह — the house) · शोध्य (gerund of √शुध् caus. — purged) · भीमसेनः (nom. sg. m. of भीमसेन — Bhīmasena) · महामतिः (nom. sg. m. of महामति — the great-minded)
 
 **Imagery, sound & craft:** the sequence is executioner-perfect: gale (draft), sleeper (target), doorway (seal), perimeter (envelopment), and between the last two the block's most quietly horrifying participle — śodhya, "having purged" — the arsonist doing the housekeeping of his own murder; the craft grants Bhīma no fury here, only procedure: mahāmatiḥ, "great-minded," the adjectives of intelligence attached to an act of killing.
 

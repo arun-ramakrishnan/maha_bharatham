@@ -105,7 +105,7 @@ Flattery binds the instrument (1.156.5); the terms are secrecy and uprooting of 
 
 **What happens:** The first concrete order: same-day departure by the fast mule-chariot, so that the house is ready before the guests arrive.
 
-**Word-by-word:** सः (nom. sg. m. of तद् — that) · त्वम् (nom. sg. of त्वद् — you) · रासभयुक्तेन (instr. sg. m. of रासभयुक्त — yoked to mules) · स्यन्दनेन (instr. sg. m. of स्यन्दन — in a swift chariot) · आशुगामिना (instr. sg. m. of आशुगामिन् — swift-going) · वारणावतम् (acc. sg. n. of वारणावत — to Vāraṇāvata) · अद्य (indecl. — this very day) · एव (indecl. — very) · यथा (indecl. — so that) · यासि (aorist 2 sg. of √या — go) · तथा (indecl. — so) · कुरु (imperative 2 sg. of √कृ — arrange it)
+**Word-by-word:** सः (nom. sg. m. of तद् — that) · त्वम् (nom. sg. of त्वद् — you) · रासभयुक्तेन (instr. sg. m. of रासभयुक्त — yoked to mules) · स्यन्दनेन (instr. sg. m. of स्यन्दन — in a swift chariot) · आशुगामिना (instr. sg. m. of आशुगामिन् — swift-going) · वारणावतम् (acc. sg. n. of वारणावत — to Vāraṇāvata) · अद्य (indecl. — this very day) · एव (indecl. — very) · यथा (indecl. — so that) · यासि (pres. 2 sg. of √या — go) · तथा (indecl. — so) · कुरु (imperative 2 sg. of √कृ — arrange it)
 
 ## 1.156.9–13 — The Anatomy of the Trap [Saṃbhavaparva]
 
