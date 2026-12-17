@@ -152,5 +152,13 @@
    "rounds": 1,
    "sha256_at_verdict": "390bc9a86538bd110608f3a128a4d0d749e9b8424ef3009e03778a9388b04c34"
   }
+ ],
+ "post_verdict_edits": [
+  {
+   "date": "2026-12-17",
+   "trigger": "resonance fill completed after the katha refresh (user: \"ok do the resonance fill first\")",
+   "what": "digvijayaparva_2_29_21-40.md — the only arc file whose '### Embedding-confirmed resonances' section lacked katha-leg bullets (22/23 were filled pre-judge from the morning index) — got 2 katha bullets re-queried against the FRESH index (post 15:08 convergence): sibling digvijayaparva_2_29_1-20.md § 2.29.16-20 Meru Beheld (katha sim 0.809) and mantraparva_2_3_1-20.md § Story Analysis, Maya's gem-hoard (katha sim 0.794); thin hits (jarasandhavadhaparva kettledrums 0.818) kept dropped per the morning editorial line. File re-gated PASS mismatch 0; story_nav --check 0. NOTE: this edit supersedes the file's sha256_at_verdict above (the PASS verdict judged the pre-bullet text); the other 22 verdict hashes remain exact.",
+   "files": "digvijayaparva_2_29_21-40.md"
+  }
  ]
 }
