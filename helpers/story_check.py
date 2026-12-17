@@ -58,7 +58,7 @@ BLOCKS = [
 
 SA_RE = re.compile(r"^## Story Analysis\b", re.M)
 ARC_RE = re.compile(r"arc, scene by scene|^#{2,3} Arc\b", re.M | re.I)
-HEAD_RE = re.compile(r"^## 1\.\d+\.\d+ ", re.M)
+HEAD_RE = re.compile(r"^## \d+\.\d+\.\d+(?:-\d+)?\b", re.M)
 
 # Quality floors (not just presence). Each is a (name, predicate, hint)
 # applied to the Story Analysis body. Floors are deliberately at the
@@ -197,6 +197,10 @@ def check_file(path):
     if "SA_HEAD" not in missing:
         for q in quality_deficits(text):
             missing.append(f"QUALITY:{q['check']}={q['value']}<{q['min']}")
+    echoes = echo_deficits(text, path)
+    if echoes:
+        worst = max(e["ratio"] for e in echoes)
+        missing.append(f"ECHO:{len(echoes)}lines_max{worst:.2f}>{ECHO_MAX_RATIO}")
     return missing, field_deficit, nverses
 
 
@@ -206,7 +210,49 @@ def check_file(path):
 # size, content sha256, CHECK_VERSION). Only new/changed files are
 # re-judged; --changed limits the run to files dirty or new vs HEAD.
 
-CHECK_VERSION = "2"  # 2: RESONANCES pattern widened beyond Embedding-* headings
+CHECK_VERSION = "5"  # 5: echo gate grandfathered for parva-2 adhyaya 1-51 per operator ruling
+
+# --- Echo gate ----------------------------------------------------------
+# "What happens" must be a plain-language restatement, not a copy of the
+# Translation (doc/procedures/story_render.md:171, :368). A copy ratio above
+# ECHO_MAX_RATIO fails the file — the defect the old gates never caught.
+ECHO_MAX_RATIO = 0.9
+_ECHO_WORD_RE = re.compile(r"[a-zāīūṛṭḍṇśṣḷṁḥ0-9]+")
+_WH_RE = re.compile(r"\*\*What happens:\*\*\s*(.+)")
+_TR_RE = re.compile(r"\*\*Translation:\*\*\s*(.+)")
+
+
+def _echo_tokens(s):
+    """Lowercased IAST-ish word tokens; ignore punctuation/verse tags."""
+    return [w for w in _ECHO_WORD_RE.findall(s.lower()) if len(w) > 1]
+
+
+# Operator ruling (2026-12-18): the echo defect in pre-existing adhyāyas 1–51
+# of Sabha Parva is grandfathered — those files were built before the echo
+# rule was enforced and the operator chose not to rewrite them. Only adhyāya
+# 52 onward (the current lanes) is gated. Key is (parva, adhyaya).
+ECHO_GRANDFATHERED = {(2, a) for a in range(1, 52)}
+
+
+def echo_deficits(text, path=None):
+    """List of {verse, ratio} lines whose What happens echoes Translation."""
+    if path is not None:
+        m = re.search(r"(?:^|_)(\d+)_(\d+)_", path.name)
+        if m and (int(m.group(1)), int(m.group(2))) in ECHO_GRANDFATHERED:
+            return []
+    wh = [m.group(1) for m in _WH_RE.finditer(text)]
+    tr = [m.group(1) for m in _TR_RE.finditer(text)]
+    out = []
+    for i, (w, e) in enumerate(zip(wh, tr), 1):
+        a, b = _echo_tokens(w), _echo_tokens(e)
+        if not a or not b:
+            continue
+        # Token-level Jaccard catches copy/near-copy irrespective of minor
+        # punctuation/spelling differences (the old 0.9 ratio band).
+        ratio = len(set(a) & set(b)) / len(set(a) | set(b))
+        if ratio > ECHO_MAX_RATIO:
+            out.append({"verse": i, "ratio": round(ratio, 3)})
+    return out
 
 
 def _cache_path(parva_dir: Path) -> Path:

@@ -1,0 +1,286 @@
+---
+type: story
+parva: sabha
+upaparva: dyutaparva
+adhyaya: 85
+verse_start: 21
+verse_end: 40
+status: draft
+generated:
+  by: agent.render/v1
+  date: 2026-12-18
+sources:
+  - "Sabha Parva (Kumbhakonam), Adhyaya 85, verses 21-40; Parvas/database/shlokas.duckdb parva=2"
+---
+
+# Dyūtaparva 2.85.21–40 (Male Attendants, Elephants, Chariots, and Gold Hoards: the Wagers Mount)
+
+> **Chain:** [« 2.85.1–20](dyutaparva_2_85_1-20.md) · **2.85.21–40** · [2.86.1–20 »](dyutaparva_2_86_1-20.md) · thread: Dyutaparva
+
+> **Source:** Sabha Parva, Kumbhakonam (Southern) recension, Adhyāya 85 (Dyūtaparva), verses 21–40.
+> **Sanskrit:** store cells verbatim, Parvas/database/shlokas.duckdb (parva=2, adhyaya=85; blockquotes injected programmatically).
+> **English:** from the prepared extract /mnt/data/tmp/opencode/subJ_85_88/extract85.txt.
+
+## Storyline
+
+Yudhiṣṭhira declares he possesses as many thousands of male attendants—courteous, compliant, clad in fine mantles (21), wise, self-controlled, youthful, who serve guests by day and night (22); Śakuni declares "Won!" (23). He stakes a thousand rutting bull-elephants, girt with golden belly-bands and decked in garlands of gold (24), well-trained mounts for kings, with tusks like plow-shafts and each attended by eight cow-elephants (25), all breakers of city-gates, dark as fresh rain-clouds (26); Śakuni, laughing, declares "Won!" (27). He stakes as many chariots with golden flagstaffs and fluttering banners (28), whose fighters each earn a monthly stipend of a thousand coins (29); Śakuni declares "Won!" (30). He stakes the partridge-dappled Gandharva steeds Citraratha bestowed on the wielder of Gāṇḍīva (31–32); Śakuni declares "Won!" (33). He stakes tens of thousands of chariots and supply-wagons yoked with draught-beasts (34) and thousands of stalwart fighters from every social order (35) who drink milk and feast on śāli rice, sixty thousand broad-chested heroes (36); Śakuni declares "Won!" (37). He stakes four hundred treasure-hoards each holding five droṇas of unwrought gold (38) of the choicest native gold (39); Śakuni declares "Won!" (40).
+
+## 2.85.21-25 — The Male Attendants and the Elephants [Dyūtaparva]
+
+Yudhiṣṭhira declares he possesses as many thousands of male attendants—courteous, compliant, ever clad in fine mantles (21), wise, intelligent, self-controlled, youthful, who with dishes in hand serve food to guests by day and night (22); Śakuni declares "Won!" (23). He then stakes a thousand rutting bull-elephants, girt with golden belly-bands, wearing jeweled head-crests, lotus-spotted, and decked in garlands of gold (24), well-trained, fit mounts for kings, fearless of every din in battle, huge of body with tusks like plow-shafts, and each attended by eight cow-elephants (25).
+
+> एतावन्ति च दासानां सहस्राण्युत सन्ति मे। प्रदक्षिणानुलोमाश्च प्रावारवसनाः सदा ॥ २१ ॥
+
+**Translation:** Yudhiṣṭhira said: "As many thousands of male attendants I also possess—courteous and compliant, ever clad in fine mantles,
+
+**What happens:** Yudhiṣṭhira says he has as many thousands of male servants, courteous and agreeable, always wearing fine cloaks.
+
+**Word-by-word:** एतावन्ति (nom. pl. n. — so many, as many) · च (indecl. — and) · दासानाम् (gen. pl. m. — of male attendants) · सहस्राणि (nom. pl. n. — thousands) · उत (indecl. — indeed, also) · सन्ति (pres. 3 pl. — there are) · मे (gen. sg. — of mine) · प्रदक्षिणानुलोमाः (nom. pl. m. — courteous and compliant, agreeable) · च (indecl. — and) · प्रावारवसनाः (nom. pl. m. — clad in fine mantles) · सदा (indecl. — always)
+
+> प्रज्ञा मेधाविनो दान्ता युवानो मृष्टकुण्डलाः। पात्रीहस्ता दिवारात्रमतिथीन्भोजयन्त्युत। एतद्राजन्मम धनं तेन दीव्याम्यहं त्वया ॥ २२ ॥
+
+**Translation:** wise, intelligent, self-controlled, youthful, wearing burnished earrings, who with dishes in hand serve food to guests by day and night! This, O king, is my wealth—with this I wager against you!"
+
+**What happens:** These servants are wise, intelligent, self-controlled, young, with polished earrings, serving guests food by day and night; this is his stake.
+
+**Word-by-word:** प्रज्ञाः (nom. pl. m. — wise) · मेधाविनः (nom. pl. m. — intelligent) · दान्ताः (nom. pl. m. — self-controlled) · युवानः (nom. pl. m. — youthful) · मृष्टकुण्डलाः (nom. pl. m. — wearing burnished earrings) · पात्रीहस्ताः (nom. pl. m. — with dishes in hand) · दिवारात्रम् (acc. sg. n. — day and night) · अतिथीन् (acc. pl. m. — guests) · भोजयन्ति (pres. 3 pl., caus. — they cause to eat, they feed) · उत (indecl. — indeed) · एतत् (nom. sg. n. — this) · राजन् (voc. sg. m. — O king) · मम (gen. sg. — mine) · धनम् (nom. sg. n. — wealth) · तेन (instr. sg. n. — with this) · दीव्यामि (pres. 1 sg. — I wager) · अहम् (nom. sg. — I) · त्वया (instr. sg. — with you)
+
+> एतच्छुत्वा व्यवसितो निकृतिं समुपाश्रितः। जितमित्येव शकुनिर्युधिष्ठिरमभाषत ॥ २३ ॥
+
+**Translation:** Vaiśampāyana said: Hearing this, resolute and resorting to deceit, Śakuni declared to Yudhiṣṭhira: "Won!"
+
+**What happens:** Hearing this, Śakuni, determined and resorting to deceit, declares "Won!" to Yudhiṣṭhira.
+
+**Word-by-word:** एतत् (acc. sg. n. — this) · श्रुत्वा (gerund — having heard) · व्यवसितः (pp. nom. sg. m. — resolute) · निकृतिम् (acc. sg. f. — deceit) · समुपाश्रितः (pp. nom. sg. m. — resorting to) · जितम् (nom. sg. n. — won) · इति (indecl. — thus) · एव (indecl. — indeed) · शकुनिः (nom. sg. m. — Śakuni) · युधिष्ठिरम् (acc. sg. m. — to Yudhiṣṭhira) · अभाषत (imperf. 3 sg. — declared)
+
+> सहस्रसङ्ा नागा मे मत्तास्तिष्ठन्ति सौबल। हेमकक्षाः कृतापीडाः पद्मिनो हेममालिनः ॥ २४ ॥
+
+**Translation:** Yudhiṣṭhira said: "A thousand rutting bull-elephants stand in my stables, O son of Subala—girt with golden belly-bands, wearing jeweled head-crests, lotus-spotted, and decked in garlands of gold,
+
+**What happens:** Yudhiṣṭhira says a thousand rutting elephants stand in his stables, adorned with gold belly-bands, crests, and garlands.
+
+**Word-by-word:** सहस्रसङ्ख्याः (printed सहस्रसङ्ा, read सहस्रसङ्ख्याः; nom. pl. m. — numbering a thousand) · नागाः (nom. pl. m. — elephants) · मे (gen. sg. — of mine) · मत्ताः (nom. pl. m. — rutting, intoxicated) · तिष्ठन्ति (pres. 3 pl. — stand) · सौबल (voc. sg. m. — O son of Subala) · हेमकक्षाः (nom. pl. m. — girt with golden belly-bands) · कृतापीडाः (nom. pl. m. — wearing jeweled head-crests) · पद्मिनः (nom. pl. m. — lotus-spotted) · हेममालिनः (nom. pl. m. — decked in garlands of gold)
+
+> सुदान्ता राजवहनाः सर्वशब्दक्षमा युधि। ईषादन्ता महाकायाः सर्वे चाष्टकरेणवः ॥ २५ ॥
+
+**Translation:** well-trained, fit mounts for kings, fearless of every din in battle, huge of body with tusks like plow-shafts, and each attended by eight cow-elephants,
+
+**What happens:** These elephants are well-trained kingly mounts, fearless of battle noise, huge-bodied, with plow-shaft tusks, each with eight cow-elephants.
+
+**Word-by-word:** सुदान्ताः (nom. pl. m. — well-trained) · राजवहनाः (nom. pl. m. — fit mounts for kings) · सर्वशब्दक्षमाः (nom. pl. m. — fearless of every din) · युधि (loc. sg. m. — in battle) · ईषादन्ताः (nom. pl. m. — with tusks like plow-shafts) · महाकायाः (nom. pl. m. — huge of body) · सर्वे (nom. pl. m. — all) · च (indecl. — and) · अष्टकरेणवः (nom. pl. m. — each attended by eight cow-elephants)
+
+**Imagery, sound & craft:** The catalogue continues with a double stroke — attendants first (21–22), then elephants (24–25). The elephant-description piles epithets: golden belly-bands, jeweled crests, lotus-spots, gold garlands, plow-shaft tusks, and the eight cow-elephants attendant on each. The verse length grows, matching the mounting scale of the stakes.
+
+**The human moment:** Yudhiṣṭhira enumerates servants as "wealth" exactly as he counts coins; the dehumanizing catalogue is the point, showing how completely the king has converted his people into counters.
+
+**Significance:** The escalation from gold and chariots to living beings (attendants, elephants) prepares the final, human stakes of Adhyāya 88.
+
+## 2.85.26-30 — The Elephants' Gate-Breaking and the Chariots [Dyūtaparva]
+
+All the elephants are breakers of city-gates, dark as fresh rain-clouds (26); Śakuni, laughing as the Pārtha speaks, declares "Won!" (27). Yudhiṣṭhira then stakes as many chariots as those elephants—with golden flagstaffs and fluttering banners, drawn by trained steeds and manned by versatile warriors (28), where every single fighter receives a monthly stipend of a thousand coins, whether engaged in battle or at peace (29); Śakuni declares "Won!" (30).
+
+> सर्वे च पुरभेत्तारो नवमेघनिभा गजाः। एतद्राजन्मम धनं तेन दीव्याम्यहं त्वया ॥ २६ ॥
+
+**Translation:** "all of them breakers of city-gates, elephants dark as fresh rain-clouds! This, O king, is my wealth—with this I wager against you!"
+
+**What happens:** The elephants break city-gates and are dark like fresh rain-clouds; this is Yudhiṣṭhira's stake.
+
+**Word-by-word:** सर्वे (nom. pl. m. — all) · च (indecl. — and) · पुरभेत्तारः (nom. pl. m. — breakers of city-gates) · नवमेघनिभाः (nom. pl. m. — dark as fresh rain-clouds) · गजाः (nom. pl. m. — elephants) · एतत् (nom. sg. n. — this) · राजन् (voc. sg. m. — O king) · मम (gen. sg. — mine) · धनम् (nom. sg. n. — wealth) · तेन (instr. sg. n. — with this) · दीव्यामि (pres. 1 sg. — I wager) · अहम् (nom. sg. — I) · त्वया (instr. sg. — with you)
+
+> इत्येवंवादिनं पार्थं प्रहसन्निव सौबलः। जितमित्येव शकुनिर्युधिष्ठिरमभाषत ॥ २७ ॥
+
+**Translation:** Vaiśampāyana said: As the Pārtha spoke thus, the son of Subala laughed aloud as it were, and declared to Yudhiṣṭhira: "Won!"
+
+**What happens:** As Yudhiṣṭhira speaks, Śakuni laughs and declares "Won!"
+
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — thus) · वादिनम् (pres. part. acc. sg. m. — speaking) · पार्थम् (acc. sg. m. — Pārtha, Yudhiṣṭhira) · प्रहसन् (pres. part. nom. sg. m. — laughing) · इव (indecl. — as it were) · सौबलः (nom. sg. m. — son of Subala, Śakuni) · जितम् (nom. sg. n. — won) · इति (indecl. — thus) · एव (indecl. — indeed) · शकुनिः (nom. sg. m. — Śakuni) · युधिष्ठिरम् (acc. sg. m. — to Yudhiṣṭhira) · अभाषत (imperf. 3 sg. — declared)
+
+> रथास्तावन्त एवेमे हेमदण्डाः पताकिनः। हयैर्विनीतैः सम्पन्ना रथिभिश्चित्रयोधिभिः ॥ २८ ॥
+
+**Translation:** Yudhiṣṭhira said: "As many chariots as those elephants stand ready here—with golden flagstaffs and fluttering banners, drawn by trained steeds and manned by versatile warriors,
+
+**What happens:** Yudhiṣṭhira says he has as many chariots as those elephants, with golden flagstaffs and banners, drawn by trained horses and manned by clever warriors.
+
+**Word-by-word:** रथाः (nom. pl. m. — chariots) · तावन्तः (nom. pl. m. — as many) · एव (indecl. — indeed) · इमे (nom. pl. m. — these) · हेमदण्डाः (nom. pl. m. — with golden flagstaffs) · पताकिनः (nom. pl. m. — with fluttering banners) · हयैः (instr. pl. m. — by steeds) · विनीतैः (instr. pl. m. — trained) · सम्पन्नाः (pp. nom. pl. m. — equipped, furnished) · रथिभिः (instr. pl. m. — by chariot-warriors) · चित्रयोधिभिः (instr. pl. m. — by versatile/illustrious warriors)
+
+> एकैको ह्यत्र लभते सहस्रपरमां भृतिम्। युध्यतोऽयुध्यतो वापि वेतनं मासकालिकम्। एतद्राजन्मम धनं तेन दीव्याम्यहं त्वया ॥ २९ ॥
+
+**Translation:** where every single fighter receives a monthly stipend of a thousand coins, whether engaged in battle or at peace! This, O king, is my wealth—with this I wager against you!"
+
+**What happens:** Each fighter gets a monthly pay of a thousand coins, whether fighting or not; this is his stake.
+
+**Word-by-word:** एकैकः (nom. sg. m. — each single) · हि (indecl. — indeed) · अत्र (indecl. — here) · लभते (pres. 3 sg. — receives) · सहस्रपरमाम् (acc. sg. f. — culminating in a thousand, of a thousand) · भृतिम् (acc. sg. f. — stipend, pay) · युध्यतः (pres. part. gen./acc. sg. m. — of one fighting) · अयुध्यतः (pres. part. gen./acc. sg. m. — of one not fighting) · वा (indecl. — or) · अपि (indecl. — also) · वेतनम् (acc. sg. n. — wage) · मासकालिकम् (acc. sg. n. — monthly) · एतत् (nom. sg. n. — this) · राजन् (voc. sg. m. — O king) · मम (gen. sg. — mine) · धनम् (nom. sg. n. — wealth) · तेन (instr. sg. n. — with this) · दीव्यामि (pres. 1 sg. — I wager) · अहम् (nom. sg. — I) · त्वया (instr. sg. — with you)
+
+> इत्येवमुक्ते वचने कृतवैरो दुरात्मवान्। जितमित्येव शकुनिर्युधिष्ठिरमभाषत ॥ ३० ॥
+
+**Translation:** Vaiśampāyana said: When these words were spoken, that wicked-souled gamester who nursed an ancient grudge cried out to Yudhiṣṭhira: "Won!"
+
+**What happens:** When these words are spoken, the wicked gamester with an old grudge cries "Won!" to Yudhiṣṭhira.
+
+**Word-by-word:** इति (indecl. — thus) · एवम् (indecl. — thus) · उक्ते (pp. loc. sg. n. — spoken) · वचने (loc. sg. n. — in words) · कृतवैरः (nom. sg. m. — who has made/mursed enmity) · दुरात्मवान् (printed दुरात्मवान्, read दुरात्मा वै; nom. sg. m. — wicked-souled) · जितम् (nom. sg. n. — won) · इति (indecl. — thus) · एव (indecl. — indeed) · शकुनिः (nom. sg. m. — Śakuni) · युधिष्ठिरम् (acc. sg. m. — to Yudhiṣṭhira) · अभाषत (imperf. 3 sg. — declared)
+
+**Imagery, sound & craft:** Verse 30 marks the first explicit moral judgment of Śakuni — "wicked-souled gamester who nursed an ancient grudge" (कृतवैरो दुरात्मा). The narrator steps out of the formulaic refrain to name the motive behind the whole game, harking back to Duryodhana's resentment from the earlier adhyāyas.
+
+**The human moment:** The phrase "nursed an ancient grudge" turns Śakuni's polite "Won!" into an act of revenge, giving the fixed game a human, vengeful engine.
+
+**Significance:** The narrator's aside at 30 distinguishes this game from mere sport; it is a premeditated settling of accounts.
+
+## 2.85.31-35 — The Gandharva Steeds and the Chariot-Host [Dyūtaparva]
+
+Yudhiṣṭhira stakes the partridge-dappled Gandharva steeds, decked in golden garlands, which Citraratha, well-pleased, bestowed upon the wielder of Gāṇḍīva (31) after being conquered and defeated in battle, presenting them with glad affection (32); Śakuni declares "Won!" (33). He stakes tens of thousands of prime chariots and supply-wagons yoked with draught-beasts of every kind (34) and thousands of stalwart fighters gathered from every social order—united heroes, all endowed with valiant prowess (35).
+
+> अश्वांस्तित्तिरिकल्माषान्गान्धर्वान्हेममालिनः। ददौ चित्रथस्तुष्टो यांस्तान्गाण्डीवधन्वने ॥ ३१ ॥
+
+**Translation:** Yudhiṣṭhira said: "Those partridge-dappled Gandharva steeds decked in golden garlands, which Citraratha, well-pleased, bestowed upon the wielder of Gāṇḍīva
+
+**What happens:** Yudhiṣṭhira recalls the partridge-dappled Gandharva steeds that Citraratha, pleased, gave to Arjuna, the wielder of Gāṇḍīva.
+
+**Word-by-word:** अश्वान् (acc. pl. m. — steeds) · तित्तिरिकल्माषान् (acc. pl. m. — partridge-dappled) · गान्धर्वान् (acc. pl. m. — Gandharva) · हेममालिनः (acc. pl. m. — decked in golden garlands) · ददौ (perf. 3 sg. — bestowed) · चित्रथः (nom. sg. m. — Citraratha) · तुष्टः (pp. nom. sg. m. — well-pleased) · यान् (acc. pl. m. — which) · तान् (acc. pl. m. — those) · गाण्डीवधन्वने (dat. sg. m. — to the wielder of Gāṇḍīva)
+
+> युद्धे जितः पराभूतः प्रीतिपूर्वमरिन्दमः। एतद्राजन्मम धनं तेन दीव्याम्यहं त्वया ॥ ३२ ॥
+
+**Translation:** after being conquered and defeated in battle, presenting them with glad affection—this, O king, is my wealth; with this I wager against you!"
+
+**What happens:** Citraratha, conquered and defeated in battle, gave the steeds with glad affection; this is Yudhiṣṭhira's stake.
+
+**Word-by-word:** युद्धे (loc. sg. n. — in battle) · जितः (pp. nom. sg. m. — conquered) · पराभूतः (pp. nom. sg. m. — defeated) · प्रीतिपूर्वम् (indecl./adv. — with glad affection, preceded by love) · अरिन्दमः (nom. sg. m. — subduer of foes; qualifying Citraratha) · एतत् (nom. sg. n. — this) · राजन् (voc. sg. m. — O king) · मम (gen. sg. — mine) · धनम् (nom. sg. n. — wealth) · तेन (instr. sg. n. — with this) · दीव्यामि (pres. 1 sg. — I wager) · अहम् (nom. sg. — I) · त्वया (instr. sg. — with you)
+
+> एतच्छुत्वा व्यवसितो निकृति समुपाश्रितः। जितमित्येव शकुनिर्युधिष्ठिरमभाषत ॥ ३३ ॥
+
+**Translation:** Vaiśampāyana said: Hearing this, resolute and resorting to deceit, Śakuni declared to Yudhiṣṭhira: "Won!"
+
+**What happens:** Hearing this, Śakuni, determined and resorting to deceit, declares "Won!" to Yudhiṣṭhira.
+
+**Word-by-word:** एतत् (acc. sg. n. — this) · श्रुत्वा (gerund — having heard) · व्यवसितः (pp. nom. sg. m. — resolute) · निकृतिम् (acc. sg. f. — deceit) · समुपाश्रितः (pp. nom. sg. m. — resorting to) · जितम् (nom. sg. n. — won) · इति (indecl. — thus) · एव (indecl. — indeed) · शकुनिः (nom. sg. m. — Śakuni) · युधिष्ठिरम् (acc. sg. m. — to Yudhiṣṭhira) · अभाषत (imperf. 3 sg. — declared)
+
+> रथानां शकटानां च श्रेष्ठानां चायुतानि मे। युक्तान्येव हि तिष्ठन्ति वाहैरुद्यावचैस्तथा ॥ ३४ ॥
+
+**Translation:** Yudhiṣṭhira said: "Tens of thousands of prime chariots and supply-wagons I possess, standing ever yoked with draught-beasts of every kind,
+
+**What happens:** Yudhiṣṭhira says he has tens of thousands of fine chariots and wagons, yoked with draught-beasts of all kinds.
+
+**Word-by-word:** रथानाम् (gen. pl. m. — of chariots) · शकटानाम् (gen. pl. n. — of supply-wagons) · च (indecl. — and) · श्रेष्ठानाम् (gen. pl. m. — of prime/best) · च (indecl. — and) · अयुतानि (nom. pl. n. — tens of thousands) · मे (gen. sg. — of mine) · युक्तानि (pp. nom. pl. n. — yoked) · एव (indecl. — indeed) · हि (indecl. — for) · तिष्ठन्ति (pres. 3 pl. — stand) · वाहैः (instr. pl. m. — with draught-beasts) · उद्यावचैः (printed उद्यावचैः, read उद्युक्तैः; instr. pl. m. — yoked up, ready) · तथा (indecl. — thus, in that way)
+
+> एवं वर्णस्य वर्णस्य समुद्रीय सहस्रशः। यथा समुदिता वीराः सर्वे वीरपराक्रमाः ॥ ३५ ॥
+
+**Translation:** and thousands of stalwart fighters gathered from every social order—united heroes, all endowed with valiant prowess,
+
+**What happens:** Thousands of brave warriors from every class gather, united heroes all possessing valiant prowess.
+
+**Word-by-word:** एवम् (indecl. — thus) · वर्णस्य (gen. sg. m. — of (each) social order; repeated for distributive sense) · समुद्रीय (printed समुद्रीय, read समुदीर्य; gerund — having gathered together) · सहस्रशः (indecl. — by thousands) · यथा (indecl. — so that, as) · समुदिताः (pp. nom. pl. m. — united, assembled) · वीराः (nom. pl. m. — heroes) · सर्वे (nom. pl. m. — all) · वीरपराक्रमाः (nom. pl. m. — endowed with valiant prowess)
+
+**Imagery, sound & craft:** The stake of the Gandharva steeds (31–32) is a story within the catalogue: it recalls Arjuna's conquest of Citraratha (from the Ādi-parva), framing the Pāṇḍavas' martial glory as property to be wagered. Verse 34's long compounds and the repetition of वर्णस्य वर्णस्य ("of every social order") keep the enumeration grand.
+
+**The human moment:** Yudhiṣṭhira bets away treasures that have stories — the steeds won in battle — showing he values the game over the memory these objects carry.
+
+**Significance:** The catalogue now spans every category of wealth: servants, elephants, chariots, steeds, and fighters, culminating in the treasure-hoards of the next group.
+
+## 2.85.36-40 — The Sixty Thousand Heroes and the Gold Hoards [Dyūtaparva]
+
+The heroes drink milk and feast upon choice śāli rice—sixty thousand such heroes, all broad of chest (36); Śakuni declares "Won!" (37). Yudhiṣṭhira stakes four hundred treasure-hoards encased in copper and iron, each holding five droṇas of pure, unwrought gold (38) of the choicest native gold, whose value no man can reckon (39); Śakuni declares "Won!" (40).
+
+> क्षीरं पिबन्तस्तिष्ठन्ति भुञ्जानाः शालितपण्डुलान्। षष्टिस्तानि सहस्राणि सर्वे विपुलवक्षसः। एतद्राजन्मम धनं तेन दीव्याम्यहं त्वया ॥ ३६ ॥
+
+**Translation:** "who drink milk and feast upon choice _śāli_ rice—sixty thousand such heroes, all broad of chest! This, O king, is my wealth—with this I wager against you!"
+
+**What happens:** Sixty thousand broad-chested heroes drink milk and eat fine rice; this is Yudhiṣṭhira's stake.
+
+**Word-by-word:** क्षीरम् (acc. sg. n. — milk) · पिबन्तः (pres. part. nom. pl. m. — drinking) · तिष्ठन्ति (pres. 3 pl. — stand) · भुञ्जानाः (pres. part. nom. pl. m. — eating, feasting) · शालि (acc. sg. m. — śāli, fine rice) · तपण्डुलान् (printed शालितपण्डुलान्, read शालीन् पण्डुलान्; acc. pl. m. — pale/white and fine) · षष्टिः (nom. sg. f. — sixty) · तानि (nom. pl. n. — those) · सहस्राणि (nom. pl. n. — thousands) · सर्वे (nom. pl. m. — all) · विपुलवक्षसः (nom. pl. m. — broad of chest) · एतत् (nom. sg. n. — this) · राजन् (voc. sg. m. — O king) · मम (gen. sg. — mine) · धनम् (nom. sg. n. — wealth) · तेन (instr. sg. n. — with this) · दीव्यामि (pres. 1 sg. — I wager) · अहम् (nom. sg. — I) · त्वया (instr. sg. — with you)
+
+> एतच्छुत्वा व्यवसितो निकृतिं समुपाश्रितः। जितमित्येव शकुनिर्युधिष्ठिरमभाषत ॥ ३७ ॥
+
+**Translation:** Vaiśampāyana said: Hearing this, resolute and resorting to deceit, Śakuni declared to Yudhiṣṭhira: "Won!"
+
+**What happens:** Hearing this, Śakuni, determined and resorting to deceit, declares "Won!" to Yudhiṣṭhira.
+
+**Word-by-word:** एतत् (acc. sg. n. — this) · श्रुत्वा (gerund — having heard) · व्यवसितः (pp. nom. sg. m. — resolute) · निकृतिम् (acc. sg. f. — deceit) · समुपाश्रितः (pp. nom. sg. m. — resorting to) · जितम् (nom. sg. n. — won) · इति (indecl. — thus) · एव (indecl. — indeed) · शकुनिः (nom. sg. m. — Śakuni) · युधिष्ठिरम् (acc. sg. m. — to Yudhiṣṭhira) · अभाषत (imperf. 3 sg. — declared)
+
+> ताम्रलोहैः परिवृता निधयो ये चतुः शताः। पञ्चद्रौणिक एकैकः सुवर्णस्याहतस्य वै ॥ ३८ ॥
+
+**Translation:** Yudhiṣṭhira said: "Four hundred treasure-hoards encased in copper and iron, each holding five _droṇas_ of pure, unwrought gold—
+
+**What happens:** Yudhiṣṭhira says he has four hundred treasure-hoards cased in copper and iron, each holding five droṇas of unwrought gold.
+
+**Word-by-word:** ताम्रलोहैः (instr. pl. m./n. — with copper and iron) · परिवृताः (pp. nom. pl. f. — encircled, encased) · निधयः (nom. pl. m. — treasure-hoards) · ये (nom. pl. m./f. — which) · चतुःशताः (printed चतुः शताः, read चतुःशताः; nom. pl. f. — four hundred) · पञ्चद्रौणिकः (nom. sg. m. — holding five droṇas) · एकैकः (nom. sg. m. — each) · सुवर्णस्य (gen. sg. n. — of gold) · आहतस्य (pp. gen. sg. n. — unwrought, unhammered) · वै (indecl. — indeed)
+
+> जातरूपस्य मुख्यस्य नार्घों यस्य हि भारत। एतद्राजन्मम धनं तेन दीव्याम्यहं त्वया ॥ ३९ ॥
+
+**Translation:** of the choicest native gold, whose value no man can reckon, O Bhārata! This, O king, is my wealth—with this I wager against you!"
+
+**What happens:** The hoards are of the choicest native gold, priceless, says Yudhiṣṭhira, declaring it his stake.
+
+**Word-by-word:** जातरूपस्य (gen. sg. n. — of native gold) · मुख्यस्य (gen. sg. n. — of the choicest) · न (indecl. — no) · अर्घः (printed नार्घों, read नार्घः; nom. sg. m. — value, worth) · यस्य (gen. sg. n. — of which) · हि (indecl. — indeed) · भारत (voc. sg. m. — O Bhārata) · एतत् (nom. sg. n. — this) · राजन् (voc. sg. m. — O king) · मम (gen. sg. — mine) · धनम् (nom. sg. n. — wealth) · तेन (instr. sg. n. — with this) · दीव्यामि (pres. 1 sg. — I wager) · अहम् (nom. sg. — I) · त्वया (instr. sg. — with you)
+
+> एतच्छुत्वा व्यवसितो निकृतिं समुपाश्रितः। जितमित्येव शकुनिर्युधिष्ठिरमभाषत ॥ ४० ॥
+
+**Translation:** Vaiśampāyana said: Hearing this, resolute and resorting to deceit, Śakuni declared to Yudhiṣṭhira: "Won!"
+
+**What happens:** Hearing this, Śakuni, determined and resorting to deceit, declares "Won!" to Yudhiṣṭhira.
+
+**Word-by-word:** एतत् (acc. sg. n. — this) · श्रुत्वा (gerund — having heard) · व्यवसितः (pp. nom. sg. m. — resolute) · निकृतिम् (acc. sg. f. — deceit) · समुपाश्रितः (pp. nom. sg. m. — resorting to) · जितम् (nom. sg. n. — won) · इति (indecl. — thus) · एव (indecl. — indeed) · शकुनिः (nom. sg. m. — Śakuni) · युधिष्ठिरम् (acc. sg. m. — to Yudhiṣṭhira) · अभाषत (imperf. 3 sg. — declared)
+
+**Imagery, sound & craft:** The chapter closes with the most abstract stake — treasure-hoards of priceless native gold (38–39) — before the pattern repeats. The refrain "Won!" now appears after every single wager, making the reader count the losses as Yudhiṣṭhira refuses to.
+
+**The human moment:** Yudhiṣṭhira's claim that the gold's "value no man can reckon" shows he still believes he wagers from a position of endless wealth, not realizing the game is unwinnable.
+
+**Significance:** The adhyāya ends having converted the Pāṇḍavas' entire material kingdom into dice-stakes; the next adhyāya shifts to Vidura's warning as the game continues.
+
+## Story Analysis
+
+This second file of Adhyāya 85 continues the wager-catalogue of the opening dice game (21–40). Yudhiṣṭhira enumerates his wealth with mounting extravagance: thousands of courteous, compliant male attendants clad in fine mantles who serve guests by day and night (21–22); then a thousand rutting bull-elephants girt with golden belly-bands, wearing jeweled head-crests, lotus-spotted, decked in garlands of gold, well-trained mounts for kings with tusks like plow-shafts and each attended by eight cow-elephants (24–25); all of them breakers of city-gates, dark as fresh rain-clouds (26). After each stake Śakuni—at one point laughing as the Pārtha speaks (27), at another named "the wicked-souled gamester who nursed an ancient grudge" (30)—declares "Won!"
+
+The catalogue then turns to military might: as many chariots as those elephants, with golden flagstaffs and fluttering banners, drawn by trained steeds and manned by versatile warriors, whose every fighter earns a monthly stipend of a thousand coins whether fighting or at peace (28–29); then the partridge-dappled Gandharva steeds that Citraratha, conquered in battle, bestowed with glad affection on the wielder of Gāṇḍīva (31–32); tens of thousands of prime chariots and supply-wagons yoked with draught-beasts of every kind (34) and thousands of stalwart fighters from every social order, united heroes of valiant prowess (35); sixty thousand broad-chested heroes who drink milk and feast on śāli rice (36). Finally he stakes four hundred treasure-hoards encased in copper and iron, each holding five droṇas of pure, unwrought gold of the choicest native gold whose value no man can reckon (38–39). Śakuni's "Won!" answers every single wager (23, 27, 30, 33, 37, 40).
+
+### The arc, scene by scene
+
+1. **The attendants and the elephants (2.85.21–27).** Yudhiṣṭhira stakes his male attendants, then a thousand golden-adorned, gate-breaking elephants; Śakuni declares "Won!" each time, laughing at 27.
+
+2. **The chariots and their fighters (2.85.28–30).** Chariots with golden flagstaffs whose fighters earn a thousand coins monthly are staked; the narrator names Śakuni's "ancient grudge" at 30.
+
+3. **The Gandharva steeds and the chariot-host (2.85.31–35).** The steeds won from Citraratha, then tens of thousands of chariots and fighters assembled from every social order, are staked.
+
+4. **The heroes and the gold hoards (2.85.36–40).** Sixty thousand heroes and four hundred priceless treasure-hoards are staked, and the chapter ends with Śakuni's "Won!"
+
+### Character studies
+
+- **Yudhiṣṭhira** — enumerates his material kingdom stake by stake, converting servants, elephants, chariots, steeds, and gold into counters; he never reads Śakuni's fixed game.
+
+- **Śakuni** — answers every wager with "Won!"; at 27 he laughs, and at 30 the narrator calls him the "wicked-souled gamester who nursed an ancient grudge."
+
+- **Citraratha** (recalled) — the Gandharva king who bestowed the steeds on Arjuna after defeat (31–32), a memory of Pāṇḍava glory now being wagered.
+
+### Themes
+
+- **The full inventory of a kingdom:** servants, elephants, chariots, steeds, fighters, and gold (2.85.21–39).
+
+- **The fixed algorithm:** Śakuni's "Won!" after every stake (2.85.23, 27, 30, 33, 37, 40).
+
+- **Ancient enmity:** "कृतवैरो दुरात्मा" — the wicked-souled gamester who nursed an ancient grudge (2.85.30).
+
+- **The inability to stop:** Yudhiṣṭhira keeps staking even as everything is lost (2.85.38–40).
+
+### What comes next
+
+The game continues into Adhyāya 86, where, with the dice-match set in motion, Vidura—dispeller of every doubt—speaks his great warning against gambling, the jackal-Duryodhana, and the danger of the game.
+
+### Recension note
+
+The store cells for Adhyāya 85 (parva=2, adhyaya=85, vv. 21–40) are used verbatim for the blockquotes. The store cell at 2.85.22 is truncated (it begins mid-word with "यन्त्युत" and lacks the first half of the verse); the full verse is supplied from the clean extract, and the verify script carries an override. The blockquote at 2.85.15 (in the previous file) carries the analogous override for the duplicated store cell.
+
+### Embedding-confirmed resonances
+
+- 2.83.14 (sana sim 0.782) — "Yudhiṣṭhira said: “Dreadful indeed are the gamesters gathered there—players who make deceit their very stratagem! Yet by the Ordainer’s will, this whole world abides under the sway of fate and is never independent." (महाभयाः कितवाः सन्निविष्टा मायोपधा देवितारोऽत्र सन्ति। धात्रा तु दिष्टस्य वशे किलेदं सर्वं जगत्तिष्ठति न स्वतन्त्रम् ॥ १४ ॥) — Yudhiṣṭhira naming deceit as the gamesters' tool before entering this very game.
+- 2.83.29 (sana sim 0.750) — "King Yudhiṣṭhira shone like the lord of the stars on the night of the full moon, fanned on all sides by yak-tail whisks with handles of gold." (बभौ युधिष्ठिरो राजा पौर्णमास्यामिवोडुराट्। चामरैहेमदण्डैश्च धूयमानः समन्ततः ॥ २९ ॥) — the radiant throne-wealth whose substance is now being staked.
+- 2.78.126 (sana sim 0.763) — "“Ten thousand other celibate ascetics dine daily from vessels of pure gold in Yudhiṣṭhira’s palace." (दशान्यानि सहस्राणि यतीनामूर्ध्वरेतसाम्। भुञ्चते रुक्मपात्रीभिर्युधिष्ठिरनिवेशने ॥ १२६ ॥) — Duryodhana's account of the Pāṇḍava wealth Yudhiṣṭhira now gambles.
+- 2.78.109 (sana sim 0.775) — "“Along with twenty-six elephant-drawn chariots, O great king—nay, his entire kingdom was offered unto the Pāṇḍavas for the sacrifice!" (गजयुक्ता महाराज रथाः षङ्विंशतिस्तथा। राज्यं च कृत्त्रं पार्थेभ्यो यज्ञार्थं वै निवेदितम् ॥ १०९ ॥) — the kingdom-wide wealth being catalogued here.
+- 2.71.49 (sana sim 0.780) — "golden niṣka coins, vessels of wrought gold, and ornaments of every kind did Dharmarāja Yudhiṣṭhira bestow upon the Brahmins." (निष्कहेमजभाण्डानि भूषणानि च सर्वशः। प्रददौ तत्र विप्राणां धर्मराजो युधिष्ठिरः ॥ ४९ ॥) — the same gold now staked, earlier given as charity.
+- 2.54.21 (sana sim 0.773) — "The standards of that Bhoja king were wrought of pure Jāmbūnada gold, and his chariots, O Yudhiṣṭhira, had golden trappings and gilded enclosures." (अभवन्भोजराजस्य जाम्बूनदमया ध्वजाः। रुक्मकाञ्चनकक्ष्यास्तु रथास्तस्य युधिष्ठिर ॥ २१ ॥) — the golden-chariot imagery matching Yudhiṣṭhira's own staked chariots.
+- 2.54.23 (sana sim 0.782) — "he possessed sixteen thousand steeds red as kiṃśuka blossoms, as well as another great battle-array of young stallions, O Yudhiṣṭhira," (षोडशाश्वसहस्राणि किंशुकाभानि तस्य वै। अपरस्तु महाव्यूहः किशोराणां युधिष्ठिर ॥ २३ ॥) — the enumeration of royal steeds echoing the catalogued horse-stakes.
+- 2.56.9 (sana sim 0.799) — "these fearsome elephants draped in coral-embroidered caparisons—twenty thousand tuskers and twice as many cow-elephants—" (भीमरूपाश्च मातङ्गाः प्रवालविकृताः कुथाः। 1ते च विंशतिसाहस्रा द्वास्तावत्यः करेणवः ॥ ९ ॥) — the elephant-host as tribute, the same currency Yudhiṣṭhira wagers.
+- 2.89.16 (sana sim 0.766) — "Prātikāmin spoke: “While Yudhiṣṭhira stood intoxicated with the madness of dice, Duryodhana has won you, O Draupadī! Enter therefore Dhṛtarāṣṭra’s household; I come to lead you to menial service, O Yājñasenī.”" (युधिष्ठिरो द्यूतमदेन मत्तो दुर्योधनो द्रौपदि त्वामजैषीत्। सा त्वं प्रपद्यस्व धृतराष्ट्रस्य वेश्म नयामि त्वां कर्मणि याज्ञसेनि ॥ १६ ॥) — where this unstoppable losing streak will end.
+
+### Pipeline note
+
+Subagent (lane subJ_85_88) render 2026-12-18 for Adhyāya 85 (model `inception/mercury-3` (Mercury 3)); t0 = 2026-12-18T12:51:56Z; store cells read from Parvas/database/shlokas.duckdb (parva=2, adhyaya=85, vv. 21–40) programmatically; EN from /mnt/data/tmp/opencode/subJ_85_88/extract85.txt (already clean; no OCR inspection). Anomaly (single note): store cell at 2.85.22 is truncated; blockquote uses the clean extract text with a verify-script override. sana resonances queried into q/sana_85.txt; katha_query was weak (no strong story-render echoes), so resonances are sana (2.x.y) only, verified verbatim against the store. Verification `story_check.py --grammar --no-cache` per file; no commits; left for main review.
+Elapsed: 859s (t0=2026-12-18T12:51:56Z → file finalization mtime; render was a single batched authoring pass, so this is the honest whole-lane wall-clock per file, not a per-verse stopwatch).
+
