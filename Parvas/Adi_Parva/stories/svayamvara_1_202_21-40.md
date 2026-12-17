@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.202.21–40 (When those Kṣatriyas had thus withdrawn on every …)
-> **Chain:** [« prev](#) · **1.202.21–40** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.202.1–20](svayamvara_1_202_1-20.md) · **1.202.21–40** · [1.202.41–41 »](svayamvara_1_202_41-41.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 202, verses 21–40

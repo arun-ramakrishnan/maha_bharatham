@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.219.1–20 (Duryodhana’s party returns in defeat)
-> **Chain:** [« prev](#) · **1.219.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.218.61–76](viduragamanarajyalabha_1_218_61-76.md) · **1.219.1–20** · [1.219.21–38 »](viduragamanarajyalabha_1_219_21-38.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 219, verses 1–20
 **Sanskrit:** store cells verbatim (store219.txt)

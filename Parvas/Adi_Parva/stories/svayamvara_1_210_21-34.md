@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.210.21–34 (Whose Hand Shall Take Kṛṣṇā’s? Yudhiṣṭhira Invokes the Shared Vow)
 
-> **Chain:** [« prev](#) · **1.210.21–34** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.210.1–20](svayamvara_1_210_1-20.md) · **1.210.21–34** · [1.211.1–20 »](svayamvara_1_211_1-20.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 210, verses 21–34
 **Sanskrit:** store cells verbatim (store210.txt)

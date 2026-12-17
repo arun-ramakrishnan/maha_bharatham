@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.190.1–16 (Vasiṣṭha's Glory and the Counsel to Appoint a Family Priest)
-> **Chain:** [« 1.189.41–57](caitraratha_1_189_41-57.md) · **1.190.1–16** · [1.191.1–20 »](caitraratha_1_191_1-20.md) · thread: Adi Parva
+> **Chain:** [« 1.189.41–57](caitraratha_1_189_41-57.md) · **1.190.1–16** · [1.191.1–20 »](caitraratha_1_191_1-20.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.189.41–57](caitraratha_1_189_41-57.md) · **1.190.1–16** · [1.191.1–20 »](caitraratha_1_191_1-20.md) · thread: Caitrarathaparva
 

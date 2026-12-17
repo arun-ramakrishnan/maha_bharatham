@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.189.1–20 (Tapatī's Ascent and Vasiṣṭha's Embassy to the Sun)
-> **Chain:** [« 1.188.21–26](caitraratha_1_188_21-26.md) · **1.189.1–20** · [1.189.21–40 »](caitraratha_1_189_21-40.md) · thread: Adi Parva
+> **Chain:** [« 1.188.21–26](caitraratha_1_188_21-26.md) · **1.189.1–20** · [1.189.21–40 »](caitraratha_1_189_21-40.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.188.21–26](caitraratha_1_188_21-26.md) · **1.189.1–20** · [1.189.21–40 »](caitraratha_1_189_21-40.md) · thread: Caitrarathaparva
 

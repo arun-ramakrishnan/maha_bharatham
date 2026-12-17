@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.242.21–40 (Silence, Tears, and the Hand-Taking Joined to Her)
-> **Chain:** [« prev](#) · **1.242.21–40** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.242.1–20](arjunavanavasa_1_242_1-20.md) · **1.242.21–40** · [1.242.41–52 »](arjunavanavasa_1_242_41-52.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 242, verses 21–40

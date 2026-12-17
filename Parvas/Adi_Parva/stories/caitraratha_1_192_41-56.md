@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.192.41–56 (Śakti Slain; Vasiṣṭha's Failed Suicides)
-> **Chain:** [« 1.192.21–40](caitraratha_1_192_21-40.md) · **1.192.41–56** · [1.193.1–20 »](caitraratha_1_193_1-20.md) · thread: Adi Parva
+> **Chain:** [« 1.192.21–40](caitraratha_1_192_21-40.md) · **1.192.41–56** · [1.193.1–20 »](caitraratha_1_193_1-20.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.192.21–40](caitraratha_1_192_21-40.md) · **1.192.41–56** · [1.193.1–20 »](caitraratha_1_193_1-20.md) · thread: Caitrarathaparva
 

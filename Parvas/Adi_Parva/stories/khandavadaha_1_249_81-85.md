@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.249.81–85 (Khāṇḍava Ablaze Seven Times, Seven Times Quenched by Indra)
 
-> **Chain:** « prev · **1.249.81–85** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.249.61–80](khandavadaha_1_249_61-80.md) · **1.249.81–85** · [1.250.1–20 »](khandavadaha_1_250_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 249, verses 81–85  
 **Sanskrit:** store cells verbatim (store249.txt)  

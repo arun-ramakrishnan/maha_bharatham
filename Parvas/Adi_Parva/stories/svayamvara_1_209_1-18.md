@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.209.1–18 (Drupada’s feast and the Hall of Weapons)
 
-> **Chain:** [« prev](#) · **1.209.1–18** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.208.21–30](svayamvara_1_208_21-30.md) · **1.209.1–18** · [1.210.1–20 »](svayamvara_1_210_1-20.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 209, verses 1–18
 **Sanskrit:** store cells verbatim (store209.txt)

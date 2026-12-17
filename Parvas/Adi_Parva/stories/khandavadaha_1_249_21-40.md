@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.249.21–40 (Śvetakī's Unending Sacrifice and Agni's Failing Appetite)
 
-> **Chain:** « prev · **1.249.21–40** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.249.1–20](khandavadaha_1_249_1-20.md) · **1.249.21–40** · [1.249.41–60 »](khandavadaha_1_249_41-60.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 249, verses 21–40  
 **Sanskrit:** store cells verbatim (store249.txt)  

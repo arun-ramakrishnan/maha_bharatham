@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.224.1–20 (Vidura defends the elders)
-> **Chain:** [« prev](#) · **1.224.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.223.21–28](viduragamanarajyalabha_1_223_21-28.md) · **1.224.1–20** · [1.224.21–32 »](viduragamanarajyalabha_1_224_21-32.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 224, verses 1–20
 **Sanskrit:** store cells verbatim (store224.txt)

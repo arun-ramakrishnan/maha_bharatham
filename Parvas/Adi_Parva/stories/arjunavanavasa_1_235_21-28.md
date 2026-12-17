@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.235.21–28 (Prabhañjana's Line; the Marriage with Citrāṅgadā)
-> **Chain:** [« prev](#) · **1.235.21–28** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.235.1–20](arjunavanavasa_1_235_1-20.md) · **1.235.21–28** · [1.236.1–20 »](arjunavanavasa_1_236_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 235, verses 21–28

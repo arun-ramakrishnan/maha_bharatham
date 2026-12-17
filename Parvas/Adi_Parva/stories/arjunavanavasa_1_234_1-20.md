@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.234.1–20 (Arjuna Sets Forth; Ulūpī Speaks by the Gaṅgā)
-> **Chain:** [« prev](#) · **1.234.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.233.21–36](viduragamanarajyalabha_1_233_21-36.md) · **1.234.1–20** · [1.234.21–37 »](arjunavanavasa_1_234_21-37.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 234, verses 1–20

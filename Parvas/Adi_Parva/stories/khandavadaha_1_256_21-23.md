@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.256.21–23 (The Śārṅgaka Chicks Choose Burning Over Being Eaten)
 
-> **Chain:** [« prev](khandavadaha_1_256_1-20.md) · **1.256.21–23** · [next »](khandavadaha_1_257_1-18.md) · thread: Khāṇḍavadāha
+> **Chain:** [« 1.256.1–20](khandavadaha_1_256_1-20.md) · **1.256.21–23** · [1.257.1–18 »](khandavadaha_1_257_1-18.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 256, verses 21–23  
 **Sanskrit:** store cells verbatim (store256.txt)  

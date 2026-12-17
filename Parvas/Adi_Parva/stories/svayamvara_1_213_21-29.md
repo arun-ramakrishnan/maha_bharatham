@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.213.21–29 (The Woman Argues with Rudra, Then Goes to the Gaṅgā)
 
-> **Chain:** [« prev](#) · **1.213.21–29** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.213.1–20](svayamvara_1_213_1-20.md) · **1.213.21–29** · [1.214.1–20 »](svayamvara_1_214_1-20.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 213, verses 21–29
 **Sanskrit:** store cells verbatim (store213.txt)

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.236.21–24 (Five Apsaras Turned Crocodiles by a Brahmin's Curse)
-> **Chain:** [« prev](#) · **1.236.21–24** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.236.1–20](arjunavanavasa_1_236_1-20.md) · **1.236.21–24** · [1.237.1–20 »](arjunavanavasa_1_237_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 236, verses 21–24

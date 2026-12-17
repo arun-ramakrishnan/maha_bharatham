@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.222.1–19 (Bhīṣma asks for half the kingdom)
-> **Chain:** [« prev](#) · **1.222.1–19** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.221.21–25](viduragamanarajyalabha_1_221_21-25.md) · **1.222.1–19** · [1.223.1–20 »](viduragamanarajyalabha_1_223_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 222, verses 1–19
 **Sanskrit:** store cells verbatim (store222.txt)

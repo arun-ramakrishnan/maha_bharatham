@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.216.1–19 (Kuntī’s Blessing and Kṛṣṇa’s Gifts)
 
-> **Chain:** [« prev](#) · **1.216.1–19** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.215.21–29](svayamvara_1_215_21-29.md) · **1.216.1–19** · [1.217.1–20 »](svayamvara_1_217_1-20.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 216, verses 1–19
 **Sanskrit:** store cells verbatim (store216.txt)

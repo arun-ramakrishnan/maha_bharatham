@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.214.61–67 (Five Husbands Explained, and the Divine Secret Enjoined to Silence)
 
-> **Chain:** [« prev](#) · **1.214.61–67** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.214.41–60](svayamvara_1_214_41-60.md) · **1.214.61–67** · [1.215.1–20 »](svayamvara_1_215_1-20.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 214, verses 61–67
 **Sanskrit:** store cells verbatim (store214.txt)

@@ -17,7 +17,7 @@ sources:
 
 # Arjunavanavāsaparva 1.247.41–60 (A Dower like a River, Farewells, and Thirty-four Days of Companionship)
 
-> **Chain:** [« prev](arjunavanavasa_1_247_21-40.md) · **1.247.41–60** · [next »](arjunavanavasa_1_247_61-80.md) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.247.21–40](arjunavanavasa_1_247_21-40.md) · **1.247.41–60** · [1.247.61–80 »](arjunavanavasa_1_247_61-80.md) · thread: Arjunavanavasaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 247, verses 41–60  
 **Sanskrit:** store cells verbatim (store247.txt)  

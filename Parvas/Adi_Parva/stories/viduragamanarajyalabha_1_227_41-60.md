@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.41–60 (The Kauravas Pay Homage to the Consecrated King)
-> **Chain:** [« prev](#) · **1.227.41–60** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.227.21–40](viduragamanarajyalabha_1_227_21-40.md) · **1.227.41–60** · [1.227.61–80 »](viduragamanarajyalabha_1_227_61-80.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 227, verses 41–60

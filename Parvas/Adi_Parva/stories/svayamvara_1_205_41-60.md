@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.205.41–60 (Dharmarāja Yudhiṣṭhira [struck] Duryodhana, slayer of foes)
-> **Chain:** [« prev](#) · **1.205.41–60** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.205.21–40](svayamvara_1_205_21-40.md) · **1.205.41–60** · [1.205.61–69 »](svayamvara_1_205_61-69.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 205, verses 41–60

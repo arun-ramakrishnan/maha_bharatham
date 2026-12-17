@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.253.41–52 (The Gods Attack and a Shattered Crag Crashes into the Fire)
 
-> **Chain:** « prev · **1.253.41–52** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.253.21–40](khandavadaha_1_253_21-40.md) · **1.253.41–52** · [1.254.1–20 »](khandavadaha_1_254_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 253, verses 41–52  
 **Sanskrit:** store cells verbatim (store253.txt)  

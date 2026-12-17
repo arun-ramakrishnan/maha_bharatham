@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.1–20 (Dhṛtarāṣṭra Orders Yudhiṣṭhira's Consecration)
-> **Chain:** [« prev](#) · **1.227.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.226.41–45](viduragamanarajyalabha_1_226_41-45.md) · **1.227.1–20** · [1.227.21–40 »](viduragamanarajyalabha_1_227_21-40.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 227, verses 1–20

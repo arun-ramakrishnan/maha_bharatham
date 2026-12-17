@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.258.1–20 (Jaritāri's Doctrine of Vigilance and Agni Addressed as Droṇa)
 
-> **Chain:** « prev · **1.258.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.257.1–18](khandavadaha_1_257_1-18.md) · **1.258.1–20** · [1.258.21–25 »](khandavadaha_1_258_21-25.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 258, verses 1–20  
 **Sanskrit:** store cells verbatim (store258.txt)  

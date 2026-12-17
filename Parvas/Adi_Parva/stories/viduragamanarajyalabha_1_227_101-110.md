@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.101–110 (Kṛṣṇa's Charge: Rule, and Ever Bear the Yoke of Dharma)
-> **Chain:** [« prev](#) · **1.227.101–110** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.227.81–100](viduragamanarajyalabha_1_227_81-100.md) · **1.227.101–110** · [1.228.1–20 »](viduragamanarajyalabha_1_228_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 227, verses 101–110

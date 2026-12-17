@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.208.1–20 (Thus questioned, that prince Dhṛṣṭadyumna, foremost of the …)
-> **Chain:** [« prev](#) · **1.208.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.207.1–18](svayamvara_1_207_1-18.md) · **1.208.1–20** · [1.208.21–30 »](svayamvara_1_208_21-30.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 208, verses 1–20

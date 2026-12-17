@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.221.21–25 (Dhṛtarāṣṭra summons the elders)
-> **Chain:** [« prev](#) · **1.221.21–25** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.221.1–20](viduragamanarajyalabha_1_221_1-20.md) · **1.221.21–25** · [1.222.1–19 »](viduragamanarajyalabha_1_222_1-19.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 221, verses 21–25
 **Sanskrit:** store cells verbatim (store221.txt)

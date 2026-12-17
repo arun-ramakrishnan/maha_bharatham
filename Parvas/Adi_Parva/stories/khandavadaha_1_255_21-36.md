@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.255.21–36 (Mandapāla Finds Jaritā and Agni Promises to Spare Her Children)
 
-> **Chain:** « prev · **1.255.21–36** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.255.1–20](khandavadaha_1_255_1-20.md) · **1.255.21–36** · [1.256.1–20 »](khandavadaha_1_256_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 255, verses 21–36  
 **Sanskrit:** store cells verbatim (store255.txt)  

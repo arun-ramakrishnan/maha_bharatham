@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.187.1–20 (Tapatī and Saṃvaraṇa: The Question and the Sun's Choice)
-> **Chain:** [« 1.186.81–84](sambhava_1_186_81-84.md) · **1.187.1–20** · [1.187.21–40 »](caitraratha_1_187_21-40.md) · thread: Adi Parva
+> **Chain:** [« 1.186.81–84](sambhava_1_186_81-84.md) · **1.187.1–20** · [1.187.21–40 »](caitraratha_1_187_21-40.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.186.81–84](sambhava_1_186_81-84.md) · **1.187.1–20** · [1.187.21–40 »](caitraratha_1_187_21-40.md) · thread: Caitrarathaparva
 

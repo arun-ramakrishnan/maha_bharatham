@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.254.1–20 (Khāṇḍava's Dwellers Flee the Falling Crag as the Gods Intercede)
 
-> **Chain:** « prev · **1.254.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.253.41–52](khandavadaha_1_253_41-52.md) · **1.254.1–20** · [1.254.21–40 »](khandavadaha_1_254_21-40.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 254, verses 1–20  
 **Sanskrit:** store cells verbatim (store254.txt)  

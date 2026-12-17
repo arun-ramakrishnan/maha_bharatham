@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.218.21–40 (The armies meet; Arjuna answers losses)
-> **Chain:** [« prev](#) · **1.218.21–40** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.218.1–20](viduragamanarajyalabha_1_218_1-20.md) · **1.218.21–40** · [1.218.41–60 »](viduragamanarajyalabha_1_218_41-60.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 218, verses 21–40
 **Sanskrit:** store cells verbatim (store218.txt)

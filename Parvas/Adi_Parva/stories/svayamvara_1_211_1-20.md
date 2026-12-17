@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.211.1–20 (The Council Debates One Bride for Five Husbands)
 
-> **Chain:** [« prev](#) · **1.211.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.210.21–34](svayamvara_1_210_21-34.md) · **1.211.1–20** · [1.211.21–24 »](svayamvara_1_211_21-24.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 211, verses 1–20
 **Sanskrit:** store cells verbatim (store211.txt)

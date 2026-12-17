@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.215.21–29 (The Remaining Marriages and the Wedding Gifts)
 
-> **Chain:** [« prev](#) · **1.215.21–29** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.215.1–20](svayamvara_1_215_1-20.md) · **1.215.21–29** · [1.216.1–19 »](svayamvara_1_216_1-19.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 215, verses 21–29
 **Sanskrit:** store cells verbatim (store215.txt)

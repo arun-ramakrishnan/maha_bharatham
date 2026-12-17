@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.212.1–20 (Nālāyanī and the Sage Maudgalya)
 
-> **Chain:** [« prev](#) · **1.212.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.211.21–24](svayamvara_1_211_21-24.md) · **1.212.1–20** · [1.212.21–28 »](svayamvara_1_212_21-28.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 212, verses 1–20
 **Sanskrit:** store cells verbatim (store212.txt)

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.228.21–40 (The Sage Enthroned Beside the King)
-> **Chain:** [« prev](#) · **1.228.21–40** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.228.1–20](viduragamanarajyalabha_1_228_1-20.md) · **1.228.21–40** · [1.228.41–52 »](viduragamanarajyalabha_1_228_41-52.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 228, verses 21–40

@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.259.1–20 (Mandapāla Anxious for His Sons; Jaritā's Tears at Finding Them)
 
-> **Chain:** « prev · **1.259.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.258.21–25](khandavadaha_1_258_21-25.md) · **1.259.1–20** · [1.259.21–37 »](khandavadaha_1_259_21-37.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 259, verses 1–20  
 **Sanskrit:** store cells verbatim (store259.txt)  

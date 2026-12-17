@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.250.1–20 (Agni in Despair and Wrath Asks How Indra May Be Checked)
 
-> **Chain:** « prev · **1.250.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.249.81–85](khandavadaha_1_249_81-85.md) · **1.250.1–20** · [1.250.21–21 »](khandavadaha_1_250_21-21.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 250, verses 1–20  
 **Sanskrit:** store cells verbatim (store250.txt)  

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.233.21–36 (Dhanañjaya's Vow and the Twelve Months in the Forest)
-> **Chain:** [« prev](#) · **1.233.21–36** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.233.1–20](viduragamanarajyalabha_1_233_1-20.md) · **1.233.21–36** · [1.234.1–20 »](arjunavanavasa_1_234_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 233, verses 21–36

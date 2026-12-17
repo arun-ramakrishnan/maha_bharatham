@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.191.41–60 (The Cow's Vengeance; Celestial Weapons Repelled)
-> **Chain:** [« 1.191.21–40](caitraratha_1_191_21-40.md) · **1.191.41–60** · [1.191.61–67 »](caitraratha_1_191_61-67.md) · thread: Adi Parva
+> **Chain:** [« 1.191.21–40](caitraratha_1_191_21-40.md) · **1.191.41–60** · [1.191.61–67 »](caitraratha_1_191_61-67.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.191.21–40](caitraratha_1_191_21-40.md) · **1.191.41–60** · [1.191.61–67 »](caitraratha_1_191_61-67.md) · thread: Caitrarathaparva
 

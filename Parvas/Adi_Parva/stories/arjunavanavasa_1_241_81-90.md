@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.241.81–90 (Duties Divided; Dance, Song, and Kṛṣṇa's Departure)
-> **Chain:** [« prev](#) · **1.241.81–90** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.241.61–80](arjunavanavasa_1_241_61-80.md) · **1.241.81–90** · [1.242.1–20 »](arjunavanavasa_1_242_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 241, verses 81–90

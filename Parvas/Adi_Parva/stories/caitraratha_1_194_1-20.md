@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.194.1–20 (Parāśara's Birth; The Bhṛgu Massacre)
-> **Chain:** [« 1.193.41–49](caitraratha_1_193_41-49.md) · **1.194.1–20** · [1.194.21–30 »](caitraratha_1_194_21-30.md) · thread: Adi Parva
+> **Chain:** [« 1.193.41–49](caitraratha_1_193_41-49.md) · **1.194.1–20** · [1.194.21–30 »](caitraratha_1_194_21-30.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.193.41–49](caitraratha_1_193_41-49.md) · **1.194.1–20** · [1.194.21–30 »](caitraratha_1_194_21-30.md) · thread: Caitrarathaparva
 

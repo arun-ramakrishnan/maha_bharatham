@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.228.41–52 (Draupadī Receives the Sage; the Full Tale Desired)
-> **Chain:** [« prev](#) · **1.228.41–52** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.228.21–40](viduragamanarajyalabha_1_228_21-40.md) · **1.228.41–52** · [1.229.1–20 »](viduragamanarajyalabha_1_229_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 228, verses 41–52

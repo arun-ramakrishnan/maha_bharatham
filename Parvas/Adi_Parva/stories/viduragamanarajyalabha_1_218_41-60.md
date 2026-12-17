@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.218.41–60 (Bhīma fights from foot and Arjuna breaks Karṇa)
-> **Chain:** [« prev](#) · **1.218.41–60** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.218.21–40](viduragamanarajyalabha_1_218_21-40.md) · **1.218.41–60** · [1.218.61–76 »](viduragamanarajyalabha_1_218_61-76.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 218, verses 41–60
 **Sanskrit:** store cells verbatim (store218.txt)

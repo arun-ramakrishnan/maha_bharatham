@@ -17,7 +17,7 @@ sources:
 
 # Arjunavanavāsaparva 1.247.1–20 (The Vṛṣṇi Bridal Host Moves to Indraprastha)
 
-> **Chain:** « prev · **1.247.1–20** · [next »](arjunavanavasa_1_247_21-40.md) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.246.21–33](arjunavanavasa_1_246_21-33.md) · **1.247.1–20** · [1.247.21–40 »](arjunavanavasa_1_247_21-40.md) · thread: Arjunavanavasaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 247, verses 1–20  
 **Sanskrit:** store cells verbatim (store247.txt)  

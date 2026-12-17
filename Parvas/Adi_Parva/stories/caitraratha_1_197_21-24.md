@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.197.21–24 (Verses 21–24)
-> **Chain:** [« 1.197.1–20](caitraratha_1_197_1-20.md) · **1.197.21–24** · [1.198.1–20 »](caitraratha_1_198_1-20.md) · thread: Adi Parva
+> **Chain:** [« 1.197.1–20](caitraratha_1_197_1-20.md) · **1.197.21–24** · [1.198.1–20 »](caitraratha_1_198_1-20.md) · thread: Caitrarathaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 197, verses 21–24
 **Sanskrit:** store cells verbatim (store197.txt)

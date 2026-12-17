@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.193.41–49 (Aśmaka Born)
-> **Chain:** [« 1.193.21–40](caitraratha_1_193_21-40.md) · **1.193.41–49** · [1.194.1–20 »](caitraratha_1_194_1-20.md) · thread: Adi Parva
+> **Chain:** [« 1.193.21–40](caitraratha_1_193_21-40.md) · **1.193.41–49** · [1.194.1–20 »](caitraratha_1_194_1-20.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.193.21–40](caitraratha_1_193_21-40.md) · **1.193.41–49** · [1.194.1–20 »](caitraratha_1_194_1-20.md) · thread: Caitrarathaparva
 

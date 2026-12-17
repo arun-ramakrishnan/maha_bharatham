@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.207.1–18 (Meanwhile, Dhṛṣṭadyumna the Pañcāla prince secretly followed behind …)
-> **Chain:** [« prev](#) · **1.207.1–18** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.206.21–29](svayamvara_1_206_21-29.md) · **1.207.1–18** · [1.208.1–20 »](svayamvara_1_208_1-20.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 207, verses 1–18

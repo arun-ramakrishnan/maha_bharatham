@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.203.1–20 (When the kings had desisted from the task …)
-> **Chain:** [« prev](#) · **1.203.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.202.41–41](svayamvara_1_202_41-41.md) · **1.203.1–20** · [1.203.21–37 »](svayamvara_1_203_21-37.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 203, verses 1–20

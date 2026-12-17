@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.221.1–20 (Karṇa rejects stratagem and demands valor)
-> **Chain:** [« prev](#) · **1.221.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.220.21–22](viduragamanarajyalabha_1_220_21-22.md) · **1.221.1–20** · [1.221.21–25 »](viduragamanarajyalabha_1_221_21-25.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 221, verses 1–20
 **Sanskrit:** store cells verbatim (store221.txt)

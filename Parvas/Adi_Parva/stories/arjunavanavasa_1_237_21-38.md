@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.237.21–38 (The Crocodiles Freed; Paśupati's Liberating Seat)
-> **Chain:** [« prev](#) · **1.237.21–38** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.237.1–20](arjunavanavasa_1_237_1-20.md) · **1.237.21–38** · [1.238.1–20 »](arjunavanavasa_1_238_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 237, verses 21–38

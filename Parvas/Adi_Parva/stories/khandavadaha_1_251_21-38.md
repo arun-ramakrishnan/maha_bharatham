@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.251.21–38 (Arjuna Strings the Gāṇḍīva and the Forest Fire Blazes)
 
-> **Chain:** « prev · **1.251.21–38** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.251.1–20](khandavadaha_1_251_1-20.md) · **1.251.21–38** · [1.252.1–20 »](khandavadaha_1_252_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 251, verses 21–38  
 **Sanskrit:** store cells verbatim (store251.txt)  

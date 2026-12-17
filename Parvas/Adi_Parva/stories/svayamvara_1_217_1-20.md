@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.217.1–20 (The Kings Hear of the Pāṇḍavas, and Śakuni Urges War)
 
-> **Chain:** [« prev](#) · **1.217.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.216.1–19](svayamvara_1_216_1-19.md) · **1.217.1–20** · [1.217.21–40 »](svayamvara_1_217_21-40.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 217, verses 1–20
 **Sanskrit:** store cells verbatim (store217.txt)

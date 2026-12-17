@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.187.41–44 (Tapatī's Silence and Vanishing)
-> **Chain:** [« 1.187.21–40](caitraratha_1_187_21-40.md) · **1.187.41–44** · [1.188.1–20 »](caitraratha_1_188_1-20.md) · thread: Adi Parva
+> **Chain:** [« 1.187.21–40](caitraratha_1_187_21-40.md) · **1.187.41–44** · [1.188.1–20 »](caitraratha_1_188_1-20.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.187.21–40](caitraratha_1_187_21-40.md) · **1.187.41–44** · [1.188.1–20 »](caitraratha_1_188_1-20.md) · thread: Caitrarathaparva
 

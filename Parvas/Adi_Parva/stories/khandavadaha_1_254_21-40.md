@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.254.21–40 (Takṣaka's Wife Falls to the Fire and Aśvasena Flees)
 
-> **Chain:** « prev · **1.254.21–40** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.254.1–20](khandavadaha_1_254_1-20.md) · **1.254.21–40** · [1.254.41–47 »](khandavadaha_1_254_41-47.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 254, verses 21–40  
 **Sanskrit:** store cells verbatim (store254.txt)  

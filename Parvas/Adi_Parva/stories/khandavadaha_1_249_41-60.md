@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.249.41–60 (Śvetakī's Penance; Rudra Appoints Mandapāla to Officiate)
 
-> **Chain:** « prev · **1.249.41–60** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.249.21–40](khandavadaha_1_249_21-40.md) · **1.249.41–60** · [1.249.61–80 »](khandavadaha_1_249_61-80.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 249, verses 41–60  
 **Sanskrit:** store cells verbatim (store249.txt)  

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.191.1–20 (Viśvāmitra's Royal Welcome and Nandinī)
-> **Chain:** [« 1.190.1–16](caitraratha_1_190_1-16.md) · **1.191.1–20** · [1.191.21–40 »](caitraratha_1_191_21-40.md) · thread: Adi Parva
+> **Chain:** [« 1.190.1–16](caitraratha_1_190_1-16.md) · **1.191.1–20** · [1.191.21–40 »](caitraratha_1_191_21-40.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.190.1–16](caitraratha_1_190_1-16.md) · **1.191.1–20** · [1.191.21–40 »](caitraratha_1_191_21-40.md) · thread: Caitrarathaparva
 

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.231.1–20 (The Gods in Anguish; Tilottamā Fashioned Grain by Grain)
-> **Chain:** [« prev](#) · **1.231.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.230.21–27](viduragamanarajyalabha_1_230_21-27.md) · **1.231.1–20** · [1.231.21–34 »](viduragamanarajyalabha_1_231_21-34.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 231, verses 1–20

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.238.21–40 (At Prabhāsa Kṛṣṇa Hears That Bībhatsu Is Near)
-> **Chain:** [« prev](#) · **1.238.21–40** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.238.1–20](arjunavanavasa_1_238_1-20.md) · **1.238.21–40** · [1.238.41–42 »](arjunavanavasa_1_238_41-42.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 238, verses 21–40

@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.215.1–20 (Drupada Consents, and Yudhiṣṭhira Marries Kṛṣṇā)
 
-> **Chain:** [« prev](#) · **1.215.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.214.61–67](svayamvara_1_214_61-67.md) · **1.215.1–20** · [1.215.21–29 »](svayamvara_1_215_21-29.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 215, verses 1–20
 **Sanskrit:** store cells verbatim (store215.txt)

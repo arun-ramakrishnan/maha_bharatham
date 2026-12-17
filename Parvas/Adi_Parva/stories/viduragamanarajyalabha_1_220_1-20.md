@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.220.1–20 (Duryodhana’s plot against Bhīma)
-> **Chain:** [« prev](#) · **1.220.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.219.21–38](viduragamanarajyalabha_1_219_21-38.md) · **1.220.1–20** · [1.220.21–22 »](viduragamanarajyalabha_1_220_21-22.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 220, verses 1–20
 **Sanskrit:** store cells verbatim (store220.txt)

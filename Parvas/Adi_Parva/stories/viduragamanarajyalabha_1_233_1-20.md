@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.233.1–20 (Peace at Indraprastha, and Dharma Supreme)
-> **Chain:** [« prev](#) · **1.233.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.232.21–33](viduragamanarajyalabha_1_232_21-33.md) · **1.233.1–20** · [1.233.21–36 »](viduragamanarajyalabha_1_233_21-36.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 233, verses 1–20

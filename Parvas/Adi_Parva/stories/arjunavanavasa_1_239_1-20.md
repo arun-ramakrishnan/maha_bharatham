@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.239.1–20 (The Raivataka Festival; Arjuna Sees Subhadrā)
-> **Chain:** [« prev](#) · **1.239.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.238.41–42](arjunavanavasa_1_238_41-42.md) · **1.239.1–20** · [1.239.21–28 »](arjunavanavasa_1_239_21-28.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 239, verses 1–20

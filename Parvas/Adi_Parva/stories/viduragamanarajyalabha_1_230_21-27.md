@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.230.21–27 (Lions, Tigers, and Vanished Forms)
-> **Chain:** [« prev](#) · **1.230.21–27** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.230.1–20](viduragamanarajyalabha_1_230_1-20.md) · **1.230.21–27** · [1.231.1–20 »](viduragamanarajyalabha_1_231_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 230, verses 21–27

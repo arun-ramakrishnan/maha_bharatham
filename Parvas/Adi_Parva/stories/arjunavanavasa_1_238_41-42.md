@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.238.41–42 (Embraces at Prabhāsa; the Queens Honour Kṛṣṇa)
-> **Chain:** [« prev](#) · **1.238.41–42** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.238.21–40](arjunavanavasa_1_238_21-40.md) · **1.238.41–42** · [1.239.1–20 »](arjunavanavasa_1_239_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 238, verses 41–42

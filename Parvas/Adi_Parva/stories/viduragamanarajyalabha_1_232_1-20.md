@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.232.1–20 (The Daityas Undone by Desire)
-> **Chain:** [« prev](#) · **1.232.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.231.21–34](viduragamanarajyalabha_1_231_21-34.md) · **1.232.1–20** · [1.232.21–33 »](viduragamanarajyalabha_1_232_21-33.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 232, verses 1–20

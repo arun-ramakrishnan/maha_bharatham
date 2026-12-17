@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.256.1–20 (The Śārṅgaka Chicks Debate Fire, Mouse, and Hawk in Terror)
 
-> **Chain:** « prev · **1.256.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.255.21–36](khandavadaha_1_255_21-36.md) · **1.256.1–20** · [1.256.21–23 »](khandavadaha_1_256_21-23.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 256, verses 1–20  
 **Sanskrit:** store cells verbatim (store256.txt)  

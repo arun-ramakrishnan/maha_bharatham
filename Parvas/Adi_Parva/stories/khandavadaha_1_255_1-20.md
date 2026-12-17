@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.255.1–20 (Janamejaya Asks Why the Śārṅgakas Were Spared and Jaritā Grieves)
 
-> **Chain:** « prev · **1.255.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.254.41–47](khandavadaha_1_254_41-47.md) · **1.255.1–20** · [1.255.21–36 »](khandavadaha_1_255_21-36.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 255, verses 1–20  
 **Sanskrit:** store cells verbatim (store255.txt)  

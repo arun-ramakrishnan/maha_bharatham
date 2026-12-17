@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.236.1–20 (The Southern Tīrthas; the Crocodile Maiden Begins Her Tale)
-> **Chain:** [« prev](#) · **1.236.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.235.21–28](arjunavanavasa_1_235_21-28.md) · **1.236.1–20** · [1.236.21–24 »](arjunavanavasa_1_236_21-24.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 236, verses 1–20

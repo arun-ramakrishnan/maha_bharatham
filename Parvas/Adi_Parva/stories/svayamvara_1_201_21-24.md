@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.201.21–24 (The Kings Assemble and the Princess Is Told to Choose the Archer)
-> **Chain:** [« prev](#) · **1.201.21–24** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.201.1–20](svayamvara_1_201_1-20.md) · **1.201.21–24** · [1.202.1–20 »](svayamvara_1_202_1-20.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 201, verses 21–24

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.235.1–20 (The Gaṅgā-Bank Sages Receive the Traveller)
-> **Chain:** [« prev](#) · **1.235.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.234.21–37](arjunavanavasa_1_234_21-37.md) · **1.235.1–20** · [1.235.21–28 »](arjunavanavasa_1_235_21-28.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 235, verses 1–20

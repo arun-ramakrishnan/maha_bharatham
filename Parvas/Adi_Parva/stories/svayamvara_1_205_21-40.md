@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.205.21–40 (To him speaking thus, Phālguna replied)
-> **Chain:** [« prev](#) · **1.205.21–40** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.205.1–20](svayamvara_1_205_1-20.md) · **1.205.21–40** · [1.205.41–60 »](svayamvara_1_205_41-60.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 205, verses 21–40

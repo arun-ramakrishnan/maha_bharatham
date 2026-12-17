@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.249.61–80 (The Sacrificial Session Proceeds and Agni Departs Swiftly)
 
-> **Chain:** « prev · **1.249.61–80** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.249.41–60](khandavadaha_1_249_41-60.md) · **1.249.61–80** · [1.249.81–85 »](khandavadaha_1_249_81-85.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 249, verses 61–80  
 **Sanskrit:** store cells verbatim (store249.txt)  

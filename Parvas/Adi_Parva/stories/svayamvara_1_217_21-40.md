@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.217.21–40 (Somadatta Counsels Peace)
 
-> **Chain:** [« prev](#) · **1.217.21–40** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.217.1–20](svayamvara_1_217_1-20.md) · **1.217.21–40** · [1.217.41–45 »](svayamvara_1_217_41-45.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 217, verses 21–40
 **Sanskrit:** store cells verbatim (store217.txt)

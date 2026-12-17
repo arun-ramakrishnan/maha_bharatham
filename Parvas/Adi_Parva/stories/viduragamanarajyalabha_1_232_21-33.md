@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.232.21–33 (Flight to Pātāla; the Grandsire's Quiet Verdict)
-> **Chain:** [« prev](#) · **1.232.21–33** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.232.1–20](viduragamanarajyalabha_1_232_1-20.md) · **1.232.21–33** · [1.233.1–20 »](viduragamanarajyalabha_1_233_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 232, verses 21–33

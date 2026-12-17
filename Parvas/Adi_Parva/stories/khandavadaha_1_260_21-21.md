@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.260.21–21 (Arjuna, Kṛṣṇa, and Maya Sit Down Together in the Hall)
 
-> **Chain:** « prev · **1.260.21–21** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.260.1–20](khandavadaha_1_260_1-20.md) · **1.260.21–21** · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 260, verses 21–21  
 **Sanskrit:** store cells verbatim (store260.txt)  

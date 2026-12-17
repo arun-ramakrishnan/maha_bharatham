@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.226.41–45 (Hastinapura Welcomes Pāṇḍu Returned, as it Were)
-> **Chain:** [« prev](#) · **1.226.41–45** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.226.21–40](viduragamanarajyalabha_1_226_21-40.md) · **1.226.41–45** · [1.227.1–20 »](viduragamanarajyalabha_1_227_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 226, verses 41–45

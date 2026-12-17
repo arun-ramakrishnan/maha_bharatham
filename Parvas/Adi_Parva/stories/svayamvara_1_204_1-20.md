@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.204.1–20 (As the king was about to bestow his …)
-> **Chain:** [« prev](#) · **1.204.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.203.21–37](svayamvara_1_203_21-37.md) · **1.204.1–20** · [1.204.21–26 »](svayamvara_1_204_21-26.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 204, verses 1–20

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.230.1–20 (The Two Brothers Covet the Three Worlds)
-> **Chain:** [« prev](#) · **1.230.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.229.21–33](viduragamanarajyalabha_1_229_21-33.md) · **1.230.1–20** · [1.230.21–27 »](viduragamanarajyalabha_1_230_21-27.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 230, verses 1–20

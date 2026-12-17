@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.228.1–20 (Janamejaya Asks; Nārada Arrives in Splendour)
-> **Chain:** [« prev](#) · **1.228.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.227.101–110](viduragamanarajyalabha_1_227_101-110.md) · **1.228.1–20** · [1.228.21–40 »](viduragamanarajyalabha_1_228_21-40.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 228, verses 1–20

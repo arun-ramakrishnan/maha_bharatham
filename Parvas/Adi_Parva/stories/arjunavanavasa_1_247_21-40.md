@@ -17,7 +17,7 @@ sources:
 
 # Arjunavanavāsaparva 1.247.21–40 (Reception in the Adorned City and Subhadrā’s Wedding)
 
-> **Chain:** [« prev](arjunavanavasa_1_247_1-20.md) · **1.247.21–40** · [next »](arjunavanavasa_1_247_41-60.md) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.247.1–20](arjunavanavasa_1_247_1-20.md) · **1.247.21–40** · [1.247.41–60 »](arjunavanavasa_1_247_41-60.md) · thread: Arjunavanavasaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 247, verses 21–40  
 **Sanskrit:** store cells verbatim (store247.txt)  

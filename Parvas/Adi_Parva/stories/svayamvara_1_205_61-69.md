@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.205.61–69 (The Arena Empties, the Heroes Slip Out, and a Mother Waits)
-> **Chain:** [« prev](#) · **1.205.61–69** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.205.41–60](svayamvara_1_205_41-60.md) · **1.205.61–69** · [1.206.1–20 »](svayamvara_1_206_1-20.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 205, verses 61–69

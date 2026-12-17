@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.188.1–20 (Tapatī Reappears and the Gāndharva Rite)
-> **Chain:** [« 1.187.41–44](caitraratha_1_187_41-44.md) · **1.188.1–20** · [1.188.21–26 »](caitraratha_1_188_21-26.md) · thread: Adi Parva
+> **Chain:** [« 1.187.41–44](caitraratha_1_187_41-44.md) · **1.188.1–20** · [1.188.21–26 »](caitraratha_1_188_21-26.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.187.41–44](caitraratha_1_187_41-44.md) · **1.188.1–20** · [1.188.21–26 »](caitraratha_1_188_21-26.md) · thread: Caitrarathaparva
 

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.226.1–20 (Drupada's Glad Acceptance of the Alliance)
-> **Chain:** [« prev](#) · **1.226.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.225.21–28](viduragamanarajyalabha_1_225_21-28.md) · **1.226.1–20** · [1.226.21–40 »](viduragamanarajyalabha_1_226_21-40.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 226, verses 1–20

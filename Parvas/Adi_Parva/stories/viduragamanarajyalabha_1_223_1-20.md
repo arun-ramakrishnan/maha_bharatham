@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.223.1–20 (Droṇa’s peace embassy; Karṇa attacks the counselors)
-> **Chain:** [« prev](#) · **1.223.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.222.1–19](viduragamanarajyalabha_1_222_1-19.md) · **1.223.1–20** · [1.223.21–28 »](viduragamanarajyalabha_1_223_21-28.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 223, verses 1–20
 **Sanskrit:** store cells verbatim (store223.txt)

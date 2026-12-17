@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.258.21–25 (Agni Honors Droṇa and Burns the Wild Cats)
 
-> **Chain:** [« prev](khandavadaha_1_258_1-20.md) · **1.258.21–25** · [next »](khandavadaha_1_259_1-20.md) · thread: Khāṇḍavadāha
+> **Chain:** [« 1.258.1–20](khandavadaha_1_258_1-20.md) · **1.258.21–25** · [1.259.1–20 »](khandavadaha_1_259_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 258, verses 21–25  
 **Sanskrit:** store cells verbatim (store258.txt)  

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.203.21–37 (Whether Brāhmaṇa or Kṣatriya, Vaiśya or Śūdra)
-> **Chain:** [« prev](#) · **1.203.21–37** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.203.1–20](svayamvara_1_203_1-20.md) · **1.203.21–37** · [1.204.1–20 »](svayamvara_1_204_1-20.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 203, verses 21–37

@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.214.21–40 (The Former Indras Are the Pāṇḍavas, and Drupada Is Shown Their True Bodies)
 
-> **Chain:** [« prev](#) · **1.214.21–40** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.214.1–20](svayamvara_1_214_1-20.md) · **1.214.21–40** · [1.214.41–60 »](svayamvara_1_214_41-60.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 214, verses 21–40
 **Sanskrit:** store cells verbatim (store214.txt)

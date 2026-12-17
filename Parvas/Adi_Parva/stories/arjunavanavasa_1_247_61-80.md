@@ -17,7 +17,7 @@ sources:
 
 # Arjunavanavāsaparva 1.247.61–80 (Abhimanyu’s Birth and the Five Draupadeyas)
 
-> **Chain:** [« prev](arjunavanavasa_1_247_41-60.md) · **1.247.61–80** · [next »](arjunavanavasa_1_247_81-85.md) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.247.41–60](arjunavanavasa_1_247_41-60.md) · **1.247.61–80** · [1.247.81–85 »](arjunavanavasa_1_247_81-85.md) · thread: Arjunavanavasaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 247, verses 61–80  
 **Sanskrit:** store cells verbatim (store247.txt)  

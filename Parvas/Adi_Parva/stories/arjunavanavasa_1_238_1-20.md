@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.238.1–20 (The Western Coast Visited Tīrtha by Tīrtha)
-> **Chain:** [« prev](#) · **1.238.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.237.21–38](arjunavanavasa_1_237_21-38.md) · **1.238.1–20** · [1.238.21–40 »](arjunavanavasa_1_238_21-40.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 238, verses 1–20

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.225.21–28 (Vidura asks Drupada to grant leave)
-> **Chain:** [« prev](#) · **1.225.21–28** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.225.1–20](viduragamanarajyalabha_1_225_1-20.md) · **1.225.21–28** · [1.226.1–20 »](viduragamanarajyalabha_1_226_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 225, verses 21–28
 **Sanskrit:** store cells verbatim (store225.txt)

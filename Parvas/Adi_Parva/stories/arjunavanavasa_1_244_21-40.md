@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.244.21–40 (Golden Seats Arrayed in the Assembly Hall)
-> **Chain:** [« prev](#) · **1.244.21–40** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.244.1–20](arjunavanavasa_1_244_1-20.md) · **1.244.21–40** · [1.244.41–59 »](arjunavanavasa_1_244_41-59.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 244, verses 21–40

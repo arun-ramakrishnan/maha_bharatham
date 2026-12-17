@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.193.1–20 (Vasiṣṭha's Wanderings; The Unborn Child)
-> **Chain:** [« 1.192.41–56](caitraratha_1_192_41-56.md) · **1.193.1–20** · [1.193.21–40 »](caitraratha_1_193_21-40.md) · thread: Adi Parva
+> **Chain:** [« 1.192.41–56](caitraratha_1_192_41-56.md) · **1.193.1–20** · [1.193.21–40 »](caitraratha_1_193_21-40.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.192.41–56](caitraratha_1_192_41-56.md) · **1.193.1–20** · [1.193.21–40 »](caitraratha_1_193_21-40.md) · thread: Caitrarathaparva
 

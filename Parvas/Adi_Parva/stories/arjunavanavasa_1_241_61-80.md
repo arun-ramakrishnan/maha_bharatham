@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.241.61–80 (Take Courage, Fair One: Joy After Vasudeva Is Told)
-> **Chain:** [« prev](#) · **1.241.61–80** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.241.41–60](arjunavanavasa_1_241_41-60.md) · **1.241.61–80** · [1.241.81–90 »](arjunavanavasa_1_241_81-90.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 241, verses 61–80

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.246.21–33 (The Daśārha Retinue Beheld; Glad Hearts at the Journey's End)
-> **Chain:** [« prev](#) · **1.246.21–33** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.246.1–20](arjunavanavasa_1_246_1-20.md) · **1.246.21–33** · [1.247.1–20 »](arjunavanavasa_1_247_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 246, verses 21–33

@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.214.41–60 (Drupada Sees the Marvel, and Vyāsa Cites the Five-Husband Precedents)
 
-> **Chain:** [« prev](#) · **1.214.41–60** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.214.21–40](svayamvara_1_214_21-40.md) · **1.214.41–60** · [1.214.61–67 »](svayamvara_1_214_61-67.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 214, verses 41–60
 **Sanskrit:** store cells verbatim (store214.txt)

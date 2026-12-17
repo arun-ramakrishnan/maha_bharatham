@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.208.21–30 (’”That indeed would be my good fortune fulfilled)
-> **Chain:** [« prev](#) · **1.208.21–30** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.208.1–20](svayamvara_1_208_1-20.md) · **1.208.21–30** · [1.209.1–18 »](svayamvara_1_209_1-18.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 208, verses 21–30

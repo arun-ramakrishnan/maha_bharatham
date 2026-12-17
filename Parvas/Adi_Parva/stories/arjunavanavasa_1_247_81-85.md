@@ -17,7 +17,7 @@ sources:
 
 # Arjunavanavāsaparva 1.247.81–85 (Śrutasena Is Born and the Sons of Draupadī Are Raised as Archers)
 
-> **Chain:** [« prev](arjunavanavasa_1_247_61-80.md) · **1.247.81–85** · [next »](arjunavanavasa_1_248_1-20.md) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.247.61–80](arjunavanavasa_1_247_61-80.md) · **1.247.81–85** · [1.248.1–20 »](arjunavanavasa_1_248_1-20.md) · thread: Arjunavanavasaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 247, verses 81–85  
 **Sanskrit:** store cells verbatim (store247.txt)  

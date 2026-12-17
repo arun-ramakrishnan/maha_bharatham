@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.241.1–20 (Kṛṣṇa's Pact with the Ascetic; Subhadrā Charged to Serve Him)
-> **Chain:** [« prev](#) · **1.241.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.240.21–31](arjunavanavasa_1_240_21-31.md) · **1.241.1–20** · [1.241.21–40 »](arjunavanavasa_1_241_21-40.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 241, verses 1–20

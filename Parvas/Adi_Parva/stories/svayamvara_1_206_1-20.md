@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.206.1–20 (Having gone to that potter’s workshop, those two …)
-> **Chain:** [« prev](#) · **1.206.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.205.61–69](svayamvara_1_205_61-69.md) · **1.206.1–20** · [1.206.21–29 »](svayamvara_1_206_21-29.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 206, verses 1–20

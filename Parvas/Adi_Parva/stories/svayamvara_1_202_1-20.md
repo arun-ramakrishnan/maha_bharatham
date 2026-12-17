@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.202.1–20 (Those youthful kings, decked with ornaments and earrings …)
-> **Chain:** [« prev](#) · **1.202.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.201.21–24](svayamvara_1_201_21-24.md) · **1.202.1–20** · [1.202.21–40 »](svayamvara_1_202_21-40.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 202, verses 1–20

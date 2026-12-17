@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.244.1–20 (Vipṛthuśravas Commanding the Guard on Raivataka)
-> **Chain:** [« prev](#) · **1.244.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.243.21–38](arjunavanavasa_1_243_21-38.md) · **1.244.1–20** · [1.244.21–40 »](arjunavanavasa_1_244_21-40.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 244, verses 1–20

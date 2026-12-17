@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.201.1–20 (**Dhṛṣṭadyumna** **said)
-> **Chain:** [« prev](#) · **1.201.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.200.61–62](pancaka_1_200_61-62.md) · **1.201.1–20** · [1.201.21–24 »](svayamvara_1_201_21-24.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 201, verses 1–20

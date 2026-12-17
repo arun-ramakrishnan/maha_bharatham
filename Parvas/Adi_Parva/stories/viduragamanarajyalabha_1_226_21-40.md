@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.226.21–40 (The Return Journey to Hastinapura Begins)
-> **Chain:** [« prev](#) · **1.226.21–40** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.226.1–20](viduragamanarajyalabha_1_226_1-20.md) · **1.226.21–40** · [1.226.41–45 »](viduragamanarajyalabha_1_226_41-45.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 226, verses 21–40

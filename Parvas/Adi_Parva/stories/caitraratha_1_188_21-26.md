@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.188.21–26 (Tapatī's Reciprocal Love and Self-Surrender)
-> **Chain:** [« 1.188.1–20](caitraratha_1_188_1-20.md) · **1.188.21–26** · [1.189.1–20 »](caitraratha_1_189_1-20.md) · thread: Adi Parva
+> **Chain:** [« 1.188.1–20](caitraratha_1_188_1-20.md) · **1.188.21–26** · [1.189.1–20 »](caitraratha_1_189_1-20.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.188.1–20](caitraratha_1_188_1-20.md) · **1.188.21–26** · [1.189.1–20 »](caitraratha_1_189_1-20.md) · thread: Caitrarathaparva
 

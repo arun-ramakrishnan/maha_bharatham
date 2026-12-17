@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.212.21–28 (A Vine Around the Tree: Nālāyanī’s Fidelity Ends and She Is Born as Kṛṣṇā)
 
-> **Chain:** [« prev](#) · **1.212.21–28** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.212.1–20](svayamvara_1_212_1-20.md) · **1.212.21–28** · [1.213.1–20 »](svayamvara_1_213_1-20.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 212, verses 21–28
 **Sanskrit:** store cells verbatim (store212.txt)

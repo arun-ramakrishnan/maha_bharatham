@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.219.21–38 (Vidura reports; Dhṛtarāṣṭra conceals his mind)
-> **Chain:** [« prev](#) · **1.219.21–38** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.219.1–20](viduragamanarajyalabha_1_219_1-20.md) · **1.219.21–38** · [1.220.1–20 »](viduragamanarajyalabha_1_220_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 219, verses 21–38
 **Sanskrit:** store cells verbatim (store219.txt)

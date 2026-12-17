@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.243.21–38 (Churning the City Even as Garuḍa Churns the Ocean)
-> **Chain:** [« prev](#) · **1.243.21–38** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.243.1–20](arjunavanavasa_1_243_1-20.md) · **1.243.21–38** · [1.244.1–20 »](arjunavanavasa_1_244_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 243, verses 21–38

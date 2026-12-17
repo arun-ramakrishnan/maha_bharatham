@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.192.21–40 (The Rākṣasa Possesses the King; The Fatal Meal)
-> **Chain:** [« 1.192.1–20](caitraratha_1_192_1-20.md) · **1.192.21–40** · [1.192.41–56 »](caitraratha_1_192_41-56.md) · thread: Adi Parva
+> **Chain:** [« 1.192.1–20](caitraratha_1_192_1-20.md) · **1.192.21–40** · [1.192.41–56 »](caitraratha_1_192_41-56.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.192.1–20](caitraratha_1_192_1-20.md) · **1.192.21–40** · [1.192.41–56 »](caitraratha_1_192_41-56.md) · thread: Caitrarathaparva
 

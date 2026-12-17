@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.205.1–20 (Waving their deerskins and water-pots, the foremost Brāhmaṇas …)
-> **Chain:** [« prev](#) · **1.205.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.204.21–26](svayamvara_1_204_21-26.md) · **1.205.1–20** · [1.205.21–40 »](svayamvara_1_205_21-40.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 205, verses 1–20

@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.253.21–40 (Garuḍa Swoops on the Two Kṛṣṇas and Śakra Rages)
 
-> **Chain:** « prev · **1.253.21–40** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.253.1–20](khandavadaha_1_253_1-20.md) · **1.253.21–40** · [1.253.41–52 »](khandavadaha_1_253_41-52.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 253, verses 21–40  
 **Sanskrit:** store cells verbatim (store253.txt)  

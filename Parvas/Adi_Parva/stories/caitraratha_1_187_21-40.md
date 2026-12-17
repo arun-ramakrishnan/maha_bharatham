@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.187.21–40 (Saṃvaraṇa Meets Tapatī on the Mountain)
-> **Chain:** [« 1.187.1–20](caitraratha_1_187_1-20.md) · **1.187.21–40** · [1.187.41–44 »](caitraratha_1_187_41-44.md) · thread: Adi Parva
+> **Chain:** [« 1.187.1–20](caitraratha_1_187_1-20.md) · **1.187.21–40** · [1.187.41–44 »](caitraratha_1_187_41-44.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.187.1–20](caitraratha_1_187_1-20.md) · **1.187.21–40** · [1.187.41–44 »](caitraratha_1_187_41-44.md) · thread: Caitrarathaparva
 

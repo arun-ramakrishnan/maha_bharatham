@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.204.21–26 (Dāmodara Names the Disguised Pāṇḍavas for Halāyudha)
-> **Chain:** [« prev](#) · **1.204.21–26** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.204.1–20](svayamvara_1_204_1-20.md) · **1.204.21–26** · [1.205.1–20 »](svayamvara_1_205_1-20.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 204, verses 21–26

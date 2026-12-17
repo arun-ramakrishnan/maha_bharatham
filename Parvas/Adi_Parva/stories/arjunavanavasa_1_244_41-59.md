@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.244.41–59 (Balarāma's Thunder: the Theft Denounced Before the Assembly)
-> **Chain:** [« prev](#) · **1.244.41–59** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.244.21–40](arjunavanavasa_1_244_21-40.md) · **1.244.41–59** · [1.245.1–20 »](arjunavanavasa_1_245_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 244, verses 41–59

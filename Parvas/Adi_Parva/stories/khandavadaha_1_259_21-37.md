@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.259.21–37 (Jaritā Turns to Each Chick and Mandapāla Reassures His Sons)
 
-> **Chain:** « prev · **1.259.21–37** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.259.1–20](khandavadaha_1_259_1-20.md) · **1.259.21–37** · [1.260.1–20 »](khandavadaha_1_260_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 259, verses 21–37  
 **Sanskrit:** store cells verbatim (store259.txt)  

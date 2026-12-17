@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.224.21–32 (Vidura counts the Pāṇḍavas’ strength)
-> **Chain:** [« prev](#) · **1.224.21–32** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.224.1–20](viduragamanarajyalabha_1_224_1-20.md) · **1.224.21–32** · [1.225.1–20 »](viduragamanarajyalabha_1_225_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 224, verses 21–32
 **Sanskrit:** store cells verbatim (store224.txt)

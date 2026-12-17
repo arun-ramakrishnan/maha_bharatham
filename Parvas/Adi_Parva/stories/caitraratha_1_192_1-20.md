@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.192.1–20 (Kalmāṣapāda and Śakti: The Curse)
-> **Chain:** [« 1.191.61–67](caitraratha_1_191_61-67.md) · **1.192.1–20** · [1.192.21–40 »](caitraratha_1_192_21-40.md) · thread: Adi Parva
+> **Chain:** [« 1.191.61–67](caitraratha_1_191_61-67.md) · **1.192.1–20** · [1.192.21–40 »](caitraratha_1_192_21-40.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.191.61–67](caitraratha_1_191_61-67.md) · **1.192.1–20** · [1.192.21–40 »](caitraratha_1_192_21-40.md) · thread: Caitrarathaparva
 

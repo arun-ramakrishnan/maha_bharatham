@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.257.1–18 (Jaritā Tells of Hawk and Mouse and the Children's Piteous Cry)
 
-> **Chain:** « prev · **1.257.1–18** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.256.21–23](khandavadaha_1_256_21-23.md) · **1.257.1–18** · [1.258.1–20 »](khandavadaha_1_258_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 257, verses 1–18  
 **Sanskrit:** store cells verbatim (store257.txt)  

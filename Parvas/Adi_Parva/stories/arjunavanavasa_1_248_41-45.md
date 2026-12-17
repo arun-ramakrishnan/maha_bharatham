@@ -17,7 +17,7 @@ sources:
 
 # Arjunavanavāsaparva 1.248.41–45 (Two Heroes at Ease and the Fire-Bright Brāhmaṇa Who Comes to Burn Khāṇḍava)
 
-> **Chain:** [« prev](arjunavanavasa_1_248_21-40.md) · **1.248.41–45** · [next »](khandavadaha_1_249_1-20.md) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.248.21–40](arjunavanavasa_1_248_21-40.md) · **1.248.41–45** · [1.249.1–20 »](khandavadaha_1_249_1-20.md) · thread: Arjunavanavasaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 248, verses 41–45  
 **Sanskrit:** store cells verbatim (store248.txt)  

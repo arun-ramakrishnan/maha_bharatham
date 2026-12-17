@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.211.21–24 (Vyāsa Takes Drupada Aside)
 
-> **Chain:** [« prev](#) · **1.211.21–24** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.211.1–20](svayamvara_1_211_1-20.md) · **1.211.21–24** · [1.212.1–20 »](svayamvara_1_212_1-20.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 211, verses 21–24
 **Sanskrit:** store cells verbatim (store211.txt)

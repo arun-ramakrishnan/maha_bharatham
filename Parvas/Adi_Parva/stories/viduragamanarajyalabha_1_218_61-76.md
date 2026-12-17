@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.218.61–76 (The battle ends and Yādavas come)
-> **Chain:** [« prev](#) · **1.218.61–76** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.218.41–60](viduragamanarajyalabha_1_218_41-60.md) · **1.218.61–76** · [1.219.1–20 »](viduragamanarajyalabha_1_219_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 218, verses 61–76
 **Sanskrit:** store cells verbatim (store218.txt)

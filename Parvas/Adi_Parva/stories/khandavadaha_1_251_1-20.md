@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.251.1–20 (Varuṇa's Gifts: the Gāṇḍīva Bow Bestowed on Arjuna)
 
-> **Chain:** « prev · **1.251.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.250.21–21](khandavadaha_1_250_21-21.md) · **1.251.1–20** · [1.251.21–38 »](khandavadaha_1_251_21-38.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 251, verses 1–20  
 **Sanskrit:** store cells verbatim (store251.txt)  

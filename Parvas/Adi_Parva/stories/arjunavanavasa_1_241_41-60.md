@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.241.41–60 (The Disguised Arjuna Answers Subhadrā's Questions)
-> **Chain:** [« prev](#) · **1.241.41–60** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.241.21–40](arjunavanavasa_1_241_21-40.md) · **1.241.41–60** · [1.241.61–80 »](arjunavanavasa_1_241_61-80.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 241, verses 41–60

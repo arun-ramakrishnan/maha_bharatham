@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.213.1–20 (The Curse of Maudgalya and Rudra’s Boon of Five Husbands)
 
-> **Chain:** [« prev](#) · **1.213.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.212.21–28](svayamvara_1_212_21-28.md) · **1.213.1–20** · [1.213.21–29 »](svayamvara_1_213_21-29.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 213, verses 1–20
 **Sanskrit:** store cells verbatim (store213.txt)

@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.252.21–22 (Indra Storms the Fire and the Forest Turns Dreadful)
 
-> **Chain:** [« prev](khandavadaha_1_252_1-20.md) · **1.252.21–22** · [next »](khandavadaha_1_253_1-20.md) · thread: Khāṇḍavadāha
+> **Chain:** [« 1.252.1–20](khandavadaha_1_252_1-20.md) · **1.252.21–22** · [1.253.1–20 »](khandavadaha_1_253_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 252, verses 21–22  
 **Sanskrit:** store cells verbatim (store252.txt)  

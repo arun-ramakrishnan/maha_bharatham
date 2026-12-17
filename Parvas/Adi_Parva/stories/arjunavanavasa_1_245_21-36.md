@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.245.21–36 (Pārtha Resolves; the Road to Indraprastha Decided)
-> **Chain:** [« prev](#) · **1.245.21–36** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.245.1–20](arjunavanavasa_1_245_1-20.md) · **1.245.21–36** · [1.246.1–20 »](arjunavanavasa_1_246_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 245, verses 21–36

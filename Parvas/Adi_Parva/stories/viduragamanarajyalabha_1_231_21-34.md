@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.231.21–34 (Tilottamā Asks Her Task of the Creator)
-> **Chain:** [« prev](#) · **1.231.21–34** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.231.1–20](viduragamanarajyalabha_1_231_1-20.md) · **1.231.21–34** · [1.232.1–20 »](viduragamanarajyalabha_1_232_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 231, verses 21–34

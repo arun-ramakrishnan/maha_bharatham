@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.239.21–28 (What Mortal Means? Arjuna Confides in Janārdana)
-> **Chain:** [« prev](#) · **1.239.21–28** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.239.1–20](arjunavanavasa_1_239_1-20.md) · **1.239.21–28** · [1.240.1–20 »](arjunavanavasa_1_240_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 239, verses 21–28

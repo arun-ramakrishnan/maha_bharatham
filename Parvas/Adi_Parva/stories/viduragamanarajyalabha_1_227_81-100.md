@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.81–100 (A City Stocked with Every Kind of Goods)
-> **Chain:** [« prev](#) · **1.227.81–100** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.227.61–80](viduragamanarajyalabha_1_227_61-80.md) · **1.227.81–100** · [1.227.101–110 »](viduragamanarajyalabha_1_227_101-110.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 227, verses 81–100

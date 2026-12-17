@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.189.21–40 (Vasiṣṭha's Hymn to the Sun; Tapatī Bestowed)
-> **Chain:** [« 1.189.1–20](caitraratha_1_189_1-20.md) · **1.189.21–40** · [1.189.41–57 »](caitraratha_1_189_41-57.md) · thread: Adi Parva
+> **Chain:** [« 1.189.1–20](caitraratha_1_189_1-20.md) · **1.189.21–40** · [1.189.41–57 »](caitraratha_1_189_41-57.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.189.1–20](caitraratha_1_189_1-20.md) · **1.189.21–40** · [1.189.41–57 »](caitraratha_1_189_41-57.md) · thread: Caitrarathaparva
 

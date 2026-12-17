@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.241.21–40 (Gada's Praise of the Pāṇḍava Rings in Subhadrā's Ears)
-> **Chain:** [« prev](#) · **1.241.21–40** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.241.1–20](arjunavanavasa_1_241_1-20.md) · **1.241.21–40** · [1.241.41–60 »](arjunavanavasa_1_241_41-60.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 241, verses 21–40

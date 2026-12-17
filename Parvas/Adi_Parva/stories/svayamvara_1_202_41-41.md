@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.202.41–41 (Unseen: only the Yadu heroes and the Pāṇḍava circle know who stands among the kings)
-> **Chain:** [« prev](#) · **1.202.41–41** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.202.21–40](svayamvara_1_202_21-40.md) · **1.202.41–41** · [1.203.1–20 »](svayamvara_1_203_1-20.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 202, verses 41–41

@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.249.1–20 (The Fire’s Petition and the Origin of Śvetakī)
 
-> **Chain:** [« prev](arjunavanavasa_1_248_41-45.md) · **1.249.1–20** · [next »](khandavadaha_1_249_21-40.md) · thread: Khāṇḍavadāha
+> **Chain:** [« 1.248.41–45](arjunavanavasa_1_248_41-45.md) · **1.249.1–20** · [1.249.21–40 »](khandavadaha_1_249_21-40.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 249, verses 1–20  
 **Sanskrit:** store cells verbatim (store249.txt)  

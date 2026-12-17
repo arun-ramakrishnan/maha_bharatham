@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.225.1–20 (Dhṛtarāṣṭra sends Vidura to Pāñcāla)
-> **Chain:** [« prev](#) · **1.225.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.224.21–32](viduragamanarajyalabha_1_224_21-32.md) · **1.225.1–20** · [1.225.21–28 »](viduragamanarajyalabha_1_225_21-28.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 225, verses 1–20
 **Sanskrit:** store cells verbatim (store225.txt)

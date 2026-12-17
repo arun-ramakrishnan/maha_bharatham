@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.229.21–33 (Brahmā Grants All but Deathlessness)
-> **Chain:** [« prev](#) · **1.229.21–33** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.229.1–20](viduragamanarajyalabha_1_229_1-20.md) · **1.229.21–33** · [1.230.1–20 »](viduragamanarajyalabha_1_230_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 229, verses 21–33

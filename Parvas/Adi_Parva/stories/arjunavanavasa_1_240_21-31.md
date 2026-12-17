@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.240.21–31 (The Ascetic Guest Presented to Subhadrā)
-> **Chain:** [« prev](#) · **1.240.21–31** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.240.1–20](arjunavanavasa_1_240_1-20.md) · **1.240.21–31** · [1.241.1–20 »](arjunavanavasa_1_241_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 240, verses 21–31

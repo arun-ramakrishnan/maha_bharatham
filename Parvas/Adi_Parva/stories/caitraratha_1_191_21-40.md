@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.191.21–40 (Nandinī's Flight and Vasiṣṭha's Forbearance)
-> **Chain:** [« 1.191.1–20](caitraratha_1_191_1-20.md) · **1.191.21–40** · [1.191.41–60 »](caitraratha_1_191_41-60.md) · thread: Adi Parva
+> **Chain:** [« 1.191.1–20](caitraratha_1_191_1-20.md) · **1.191.21–40** · [1.191.41–60 »](caitraratha_1_191_41-60.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.191.1–20](caitraratha_1_191_1-20.md) · **1.191.21–40** · [1.191.41–60 »](caitraratha_1_191_41-60.md) · thread: Caitrarathaparva
 

@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvarpara 1.217.41–45 (The Rampart Praised, and the Call to Make Peace)
 
-> **Chain:** [« prev](#) · **1.217.41–45** · thread: Svayaṃvarparva
+> **Chain:** [« 1.217.21–40](svayamvara_1_217_21-40.md) · **1.217.41–45** · [1.218.1–20 »](viduragamanarajyalabha_1_218_1-20.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 217, verses 41–45
 **Sanskrit:** store cells verbatim (store217.txt)

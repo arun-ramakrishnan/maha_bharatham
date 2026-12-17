@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.210.1–20 (Drupada Questions the Brāhmaṇa Guests)
 
-> **Chain:** [« prev](#) · **1.210.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.209.1–18](svayamvara_1_209_1-18.md) · **1.210.1–20** · [1.210.21–34 »](svayamvara_1_210_21-34.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 210, verses 1–20
 **Sanskrit:** store cells verbatim (store210.txt)

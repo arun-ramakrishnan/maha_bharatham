@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.242.41–52 (Bhadrā Wholly Devoted Beside the Tiger Among Men)
-> **Chain:** [« prev](#) · **1.242.41–52** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.242.21–40](arjunavanavasa_1_242_21-40.md) · **1.242.41–52** · [1.243.1–20 »](arjunavanavasa_1_243_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 242, verses 41–52

@@ -17,7 +17,7 @@ sources:
 
 # Arjunavanavāsaparva 1.248.21–40 (Inside Khāṇḍava: Beauty, Beasts, and a Foreseen Burning)
 
-> **Chain:** [« prev](arjunavanavasa_1_248_1-20.md) · **1.248.21–40** · [next »](arjunavanavasa_1_248_41-45.md) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.248.1–20](arjunavanavasa_1_248_1-20.md) · **1.248.21–40** · [1.248.41–45 »](arjunavanavasa_1_248_41-45.md) · thread: Arjunavanavasaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 248, verses 21–40  
 **Sanskrit:** store cells verbatim (store248.txt)  

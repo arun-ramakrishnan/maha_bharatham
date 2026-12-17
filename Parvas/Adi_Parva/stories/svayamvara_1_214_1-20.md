@@ -17,7 +17,7 @@ sources:
 
 # Svayaṃvaraparva 1.214.1–20 (Indra’s Arrogance and the Cavern of the Former Indras)
 
-> **Chain:** [« prev](#) · **1.214.1–20** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.213.21–29](svayamvara_1_213_21-29.md) · **1.214.1–20** · [1.214.21–40 »](svayamvara_1_214_21-40.md) · thread: Svayamvaraparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 214, verses 1–20
 **Sanskrit:** store cells verbatim (store214.txt)

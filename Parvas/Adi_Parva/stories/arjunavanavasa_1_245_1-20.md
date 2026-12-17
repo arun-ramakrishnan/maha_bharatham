@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.245.1–20 (Counsel Rooted in Dharma; Subhadrā's Grief Laid Before Arjuna)
-> **Chain:** [« prev](#) · **1.245.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.244.41–59](arjunavanavasa_1_244_41-59.md) · **1.245.1–20** · [1.245.21–36 »](arjunavanavasa_1_245_21-36.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 245, verses 1–20

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.218.1–20 (Karna’s battle order)
-> **Chain:** [« prev](#) · **1.218.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.217.41–45](svayamvara_1_217_41-45.md) · **1.218.1–20** · [1.218.21–40 »](viduragamanarajyalabha_1_218_21-40.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 218, verses 1–20
 **Sanskrit:** store cells verbatim (store218.txt)

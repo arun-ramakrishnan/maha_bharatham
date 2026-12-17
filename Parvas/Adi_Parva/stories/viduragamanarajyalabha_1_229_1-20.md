@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.229.1–20 (Nārada Tells of Sunda and Upasunda)
-> **Chain:** [« prev](#) · **1.229.1–20** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.228.41–52](viduragamanarajyalabha_1_228_41-52.md) · **1.229.1–20** · [1.229.21–33 »](viduragamanarajyalabha_1_229_21-33.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 229, verses 1–20

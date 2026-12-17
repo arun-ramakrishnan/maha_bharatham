@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.252.1–20 (The Two Kṛṣṇas Guard the Fire and Indra's Rain Evaporates)
 
-> **Chain:** « prev · **1.252.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.251.21–38](khandavadaha_1_251_21-38.md) · **1.252.1–20** · [1.252.21–22 »](khandavadaha_1_252_21-22.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 252, verses 1–20  
 **Sanskrit:** store cells verbatim (store252.txt)  

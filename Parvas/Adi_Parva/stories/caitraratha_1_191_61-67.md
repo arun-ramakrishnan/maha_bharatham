@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.191.61–67 (Viśvāmitra's Renunciation and Attainment of Brahminhood)
-> **Chain:** [« 1.191.41–60](caitraratha_1_191_41-60.md) · **1.191.61–67** · [1.192.1–20 »](caitraratha_1_192_1-20.md) · thread: Adi Parva
+> **Chain:** [« 1.191.41–60](caitraratha_1_191_41-60.md) · **1.191.61–67** · [1.192.1–20 »](caitraratha_1_192_1-20.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.191.41–60](caitraratha_1_191_41-60.md) · **1.191.61–67** · [1.192.1–20 »](caitraratha_1_192_1-20.md) · thread: Caitrarathaparva
 

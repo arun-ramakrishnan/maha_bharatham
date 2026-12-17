@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.21–40 (The Summons and Anointing of the Eldest Pāṇḍava)
-> **Chain:** [« prev](#) · **1.227.21–40** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.227.1–20](viduragamanarajyalabha_1_227_1-20.md) · **1.227.21–40** · [1.227.41–60 »](viduragamanarajyalabha_1_227_41-60.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 227, verses 21–40

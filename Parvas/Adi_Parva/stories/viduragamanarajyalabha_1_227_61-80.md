@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.227.61–80 (Indraprastha Gleaming Like Bhogavatī)
-> **Chain:** [« prev](#) · **1.227.61–80** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.227.41–60](viduragamanarajyalabha_1_227_41-60.md) · **1.227.61–80** · [1.227.81–100 »](viduragamanarajyalabha_1_227_81-100.md) · thread: Viduragamanarajyalabhaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 227, verses 61–80

@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.242.1–20 (Arjuna Declares His Love to the Silent Mādhavī)
-> **Chain:** [« prev](#) · **1.242.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.241.81–90](arjunavanavasa_1_241_81-90.md) · **1.242.1–20** · [1.242.21–40 »](arjunavanavasa_1_242_21-40.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 242, verses 1–20

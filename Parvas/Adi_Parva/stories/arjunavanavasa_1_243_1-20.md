@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.243.1–20 (Resolved to Depart in White, Crowned by Mahendra)
-> **Chain:** [« prev](#) · **1.243.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.242.41–52](arjunavanavasa_1_242_41-52.md) · **1.243.1–20** · [1.243.21–38 »](arjunavanavasa_1_243_21-38.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 243, verses 1–20

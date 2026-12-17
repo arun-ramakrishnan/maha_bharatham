@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.193.21–40 (Vasiṣṭha Frees Kalmāṣapāda; Madayantī's Conception)
-> **Chain:** [« 1.193.1–20](caitraratha_1_193_1-20.md) · **1.193.21–40** · [1.193.41–49 »](caitraratha_1_193_41-49.md) · thread: Adi Parva
+> **Chain:** [« 1.193.1–20](caitraratha_1_193_1-20.md) · **1.193.21–40** · [1.193.41–49 »](caitraratha_1_193_41-49.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.193.1–20](caitraratha_1_193_1-20.md) · **1.193.21–40** · [1.193.41–49 »](caitraratha_1_193_41-49.md) · thread: Caitrarathaparva
 

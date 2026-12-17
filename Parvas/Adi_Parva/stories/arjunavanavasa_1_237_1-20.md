@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.237.1–20 (Vargā Pleads for Her Companions' Release)
-> **Chain:** [« prev](#) · **1.237.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.236.21–24](arjunavanavasa_1_236_21-24.md) · **1.237.1–20** · [1.237.21–38 »](arjunavanavasa_1_237_21-38.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 237, verses 1–20

@@ -17,7 +17,7 @@ sources:
 
 # Arjunavanavāsaparva 1.248.1–20 (Righteous Rule and a Summer Excursion to the Yamunā)
 
-> **Chain:** [« prev](arjunavanavasa_1_247_81-85.md) · **1.248.1–20** · [next »](arjunavanavasa_1_248_21-40.md) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.247.81–85](arjunavanavasa_1_247_81-85.md) · **1.248.1–20** · [1.248.21–40 »](arjunavanavasa_1_248_21-40.md) · thread: Arjunavanavasaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 248, verses 1–20  
 **Sanskrit:** store cells verbatim (store248.txt)  

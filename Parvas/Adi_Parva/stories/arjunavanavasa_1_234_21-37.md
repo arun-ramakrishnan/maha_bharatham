@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.234.21–37 (The Celibacy Vow Explained; Ulūpī's Boon Granted)
-> **Chain:** [« prev](#) · **1.234.21–37** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.234.1–20](arjunavanavasa_1_234_1-20.md) · **1.234.21–37** · [1.235.1–20 »](arjunavanavasa_1_235_1-20.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 234, verses 21–37

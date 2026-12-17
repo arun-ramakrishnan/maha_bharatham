@@ -16,7 +16,7 @@ sources:
 ---
 
 # Svayaṃvaraparva 1.206.21–29 (Kṛṣṇa and Balarāma Find the Pāṇḍavas and Take Their Leave)
-> **Chain:** [« prev](#) · **1.206.21–29** · [next »](#) · thread: Svayaṃvaraparva
+> **Chain:** [« 1.206.1–20](svayamvara_1_206_1-20.md) · **1.206.21–29** · [1.207.1–18 »](svayamvara_1_207_1-18.md) · thread: Svayamvaraparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 206, verses 21–29

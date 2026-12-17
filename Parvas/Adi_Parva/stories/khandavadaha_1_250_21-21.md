@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.250.21–21 (Arjuna Sets Terms with Agni: Human Valor for Divine Weapons)
 
-> **Chain:** [« prev](khandavadaha_1_250_1-20.md) · **1.250.21–21** · [next »](khandavadaha_1_251_1-20.md) · thread: Khāṇḍavadāha
+> **Chain:** [« 1.250.1–20](khandavadaha_1_250_1-20.md) · **1.250.21–21** · [1.251.1–20 »](khandavadaha_1_251_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 250, verses 21–21  
 **Sanskrit:** store cells verbatim (store250.txt)  

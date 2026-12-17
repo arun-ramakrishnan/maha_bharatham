@@ -16,7 +16,7 @@ sources:
 ---
 
 # Arjunavanavāsaparva 1.240.1–20 (Envoys Bear the Case; Yudhiṣṭhira Gives Consent)
-> **Chain:** [« prev](#) · **1.240.1–20** · [next »](#) · thread: Arjunavanavāsaparva
+> **Chain:** [« 1.239.21–28](arjunavanavasa_1_239_21-28.md) · **1.240.1–20** · [1.240.21–31 »](arjunavanavasa_1_240_21-31.md) · thread: Arjunavanavasaparva
 
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 240, verses 1–20

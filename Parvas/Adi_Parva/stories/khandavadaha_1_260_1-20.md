@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.260.1–20 (Mandapāla Explains His Petition and Leave Is Taken of Agni)
 
-> **Chain:** « prev · **1.260.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.259.21–37](khandavadaha_1_259_21-37.md) · **1.260.1–20** · [1.260.21–21 »](khandavadaha_1_260_21-21.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 260, verses 1–20  
 **Sanskrit:** store cells verbatim (store260.txt)  

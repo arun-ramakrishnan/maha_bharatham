@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.254.41–47 (Maya Recognised and Spared; Six Beings Survive the Burning)
 
-> **Chain:** « prev · **1.254.41–47** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.254.21–40](khandavadaha_1_254_21-40.md) · **1.254.41–47** · [1.255.1–20 »](khandavadaha_1_255_1-20.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 254, verses 41–47  
 **Sanskrit:** store cells verbatim (store254.txt)  

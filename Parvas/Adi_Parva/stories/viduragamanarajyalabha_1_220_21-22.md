@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.220.21–22 (The conspiracy asks Karṇa’s judgment)
-> **Chain:** [« prev](#) · **1.220.21–22** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.220.1–20](viduragamanarajyalabha_1_220_1-20.md) · **1.220.21–22** · [1.221.1–20 »](viduragamanarajyalabha_1_221_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 220, verses 21–22
 **Sanskrit:** store cells verbatim (store220.txt)

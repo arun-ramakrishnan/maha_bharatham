@@ -16,7 +16,7 @@ sources:
 ---
 
 # Caitrarathaparva 1.189.41–57 (Twelve Years of Drought and Return)
-> **Chain:** [« 1.189.21–40](caitraratha_1_189_21-40.md) · **1.189.41–57** · [1.190.1–16 »](caitraratha_1_190_1-16.md) · thread: Adi Parva
+> **Chain:** [« 1.189.21–40](caitraratha_1_189_21-40.md) · **1.189.41–57** · [1.190.1–16 »](caitraratha_1_190_1-16.md) · thread: Caitrarathaparva
 
 > **Chain:** [« 1.189.21–40](caitraratha_1_189_21-40.md) · **1.189.41–57** · [1.190.1–16 »](caitraratha_1_190_1-16.md) · thread: Caitrarathaparva
 

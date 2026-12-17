@@ -16,7 +16,7 @@ sources:
 ---
 
 # Vidurāgamanarājyalābhaparva 1.223.21–28 (Fate, ministers, and Droṇa’s warning)
-> **Chain:** [« prev](#) · **1.223.21–28** · [next »](#) · thread: Vidurāgamanarājyalābhaparva
+> **Chain:** [« 1.223.1–20](viduragamanarajyalabha_1_223_1-20.md) · **1.223.21–28** · [1.224.1–20 »](viduragamanarajyalabha_1_224_1-20.md) · thread: Viduragamanarajyalabhaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 223, verses 21–28
 **Sanskrit:** store cells verbatim (store223.txt)

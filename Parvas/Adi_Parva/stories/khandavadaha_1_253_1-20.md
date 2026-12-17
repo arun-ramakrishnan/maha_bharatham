@@ -17,7 +17,7 @@ sources:
 
 # Khāṇḍavadāha 1.253.1–20 (Arjuna Checks Indra's Waters as Garuḍa's Birds Mass Above)
 
-> **Chain:** « prev · **1.253.1–20** · next » · thread: Khāṇḍavadāha
+> **Chain:** [« 1.252.21–22](khandavadaha_1_252_21-22.md) · **1.253.1–20** · [1.253.21–40 »](khandavadaha_1_253_21-40.md) · thread: Khandavadahaparva
 
 **Source:** Kumbhakonam (Southern) study edition, adhyāya 253, verses 1–20  
 **Sanskrit:** store cells verbatim (store253.txt)  
